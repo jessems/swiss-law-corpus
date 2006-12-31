@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.1"
 title: "Gesetz über die Organisation des Staatsrates und der Verwaltung"
 lang: "fr"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/27532/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/27535/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5914"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ sur l’organisation du Conseil d’Etat et de l’administration
 
 Le Grand Conseil du canton de Fribourg
 Vu les articles 49 à 56 de la Constitution du canton de Fribourg du 7 mai
-1857 ;
+1857, auxquels se sont substitués les articles 85 et suivants et 106 et
+suivants de la Constitution du canton de Fribourg du 16 mai 2004 ;
 Vu le message du Conseil d’Etat du 8 janvier 2001 ;
 Sur la proposition de cette autorité,
 
@@ -38,7 +39,6 @@ Fonctions en général
 1 Dans le respect des compétences du Grand Conseil, le Conseil d’Etat
 remplit les fonctions suivantes :
 a) il gouverne le canton ;
-b) il dirige l’administration cantonale ;
 
 1
 
@@ -46,9 +46,15 @@ Organisation du Conseil d'Etat et de l'administration – L
 
 122.0.1
 
-c) il remplit des fonctions en matière législative ;
-d) il accomplit les actes d’exécution et de juridiction qui lui incombent ;
-e) il exerce les autres attributions qui lui sont confiées par la Constitution
+b)
+c)
+d)
+e)
+
+il dirige l’administration cantonale ;
+il remplit des fonctions en matière législative ;
+il accomplit les actes d’exécution et de juridiction qui lui incombent ;
+il exerce les autres attributions qui lui sont confiées par la Constitution
 et la loi.
 2 Il rend compte de ses activités au Grand Conseil et assure l’information
 du public.
@@ -82,8 +88,6 @@ b) il accomplit les tâches d’organisation et de gestion de l’administration
 qui lui sont dévolues par la présente loi et par la législation spéciale ;
 c) il assure, à l’échelon supérieur, l’information interne et la coordination
 des activités de l’administration ;
-d) il veille à favoriser les relations entre l’administration et la population ;
-
 1 A
 
 2
@@ -92,6 +96,7 @@ Organisation du Conseil d'Etat et de l'administration – L
 
 122.0.1
 
+d) il veille à favoriser les relations entre l’administration et la population ;
 e) il exerce sur l’administration une surveillance systématique ;
 f) il étudie l’opportunité de procéder à une décentralisation géographique
 lors de toute modification ou de tout déplacement d’éléments de
@@ -99,25 +104,26 @@ l’administration.
 2 Il contrôle les organes extérieurs à l’administration qui sont chargés de
 tâches administratives.
 Art. 5
+
 Fonctions législatives
+
 1 Le Conseil d’Etat participe à l’activité législative du Grand Conseil ; en
+
 particulier :
 a) il dirige en principe la phase préliminaire de la procédure législative ;
 b) il peut proposer de son propre chef tout projet de révision
 constitutionnelle ou de loi.
-2 Le Conseil d’Etat édicte les dispositions d’exécution des lois, ainsi que
-les dispositions dont l’adoption lui incombe en vertu d’une délégation
+2 Le Conseil d’Etat édicte les dispositions d’exécution des lois ainsi que, le
+cas échéant sous réserve du droit de veto du Grand Conseil, les
+dispositions dont l’adoption lui incombe en vertu d’une délégation
 expresse ; il peut déléguer cette compétence à l’une de ses Directions sur
 des points secondaires ou de nature essentiellement technique.
 3 Il répond aux consultations adressées au canton ; il peut déléguer cette
 compétence aux conditions fixées à l’alinéa 2.
 Art. 6
-
 Exécution et juridiction
-
 1 Le Conseil d’Etat pourvoit à l’exécution de la législation.
 2 Il accomplit lui-même les actes d’administration qui, en raison de leur
-
 importance ou de par la législation, ne peuvent être attribués ni délégués à
 une autre autorité.
 3 Il statue sur les recours administratifs dans les cas prévus par la loi.
@@ -125,10 +131,12 @@ Art. 7
 Information du Grand Conseil
 1 Le Conseil d’Etat présente chaque année au Grand Conseil, pour
 approbation, un rapport sur son activité et celle de l’administration
-cantonale.
-2 Dans l’intervalle, il fournit au Grand Conseil les rapports et les
-informations dont celui-ci a besoin pour accomplir ses tâches.
-
+cantonale ; il y rend compte de l’état de réalisation du programme de
+législature et des objectifs généraux de l’administration, ainsi que des
+suites données aux instruments parlementaires.
+2 Dans l’intervalle, il renseigne le Grand Conseil sur ces aspects chaque
+fois que celui-ci le demande et assure de manière générale son information,
+conformément à la législation qui régit cette autorité.
 3
 
 Organisation du Conseil d'Etat et de l'administration – L
@@ -169,8 +177,8 @@ leur Direction.
 Art. 11
 Début et fin des fonctions
 1 Les membres du Conseil d’Etat sont élus et assermentés conformément
-aux dispositions de la Constitution cantonale et de la loi sur l’exercice des
-droits politiques.
+aux dispositions de la Constitution, de la loi sur l’exercice des droits
+politiques et de la loi sur le Grand Conseil.
 2 Ils entrent en fonction dès leur assermentation.
 
 4
@@ -183,12 +191,20 @@ Organisation du Conseil d'Etat et de l'administration – L
 
 fonction de leurs successeur-e-s.
 Art. 12
-Indépendance et disponibilité
+Incompatibilités
 Les membres du Conseil d’Etat ne peuvent exercer aucune activité
 incompatible avec les exigences de disponibilité et d’indépendance
-requises par leurs fonctions ; l’article 6 de la loi du 15 juin 2004 relative au
-traitement et à la prévoyance professionnelle des conseillers d’Etat, des
-préfets et des juges cantonaux est en outre réservé.
+requises par leurs fonctions. En particulier, ils ne peuvent :
+a) exercer une activité lucrative accessoire ;
+b) occuper une fonction de direction, de surveillance ou de conseil dans
+une organisation ayant une activité économique, sauf dans les cas où ils
+représentent l’Etat (art. 54) ou d’autres intérêts cantonaux ;
+c) être membres de l’Assemblée fédérale, à moins que ce ne soit pour la
+fin de la législature cantonale en cours.
+2 Les incompatibilités tenant à la parenté sont celles qui sont prévues pour
+les membres des autorités judiciaires, applicables par analogie.
+1
+
 Art. 13
 Assistance personnelle
 Les membres du Conseil d’Etat bénéficient, dans les limites fixées par voie
@@ -199,21 +215,25 @@ Traitements et pensions
 Les traitements et pensions des membres du Conseil d’Etat sont fixés par
 une loi spéciale.
 Art. 15
-
 Récusation
-
 1 La récusation des membres du Conseil d’Etat est régie par les règles du
-
 code de procédure et de juridiction administrative, ainsi que par l’article 32
 al. 2 de la présente loi.
 2 Toutefois, pour les décisions qui n’entrent pas dans le champ
 d’application de ce code, les motifs de récusation sont limités aux cas dans
-lesquels les membres du Conseil d’Etat ou une personne avec laquelle ils
-se trouvent dans un rapport étroit de parenté, d’alliance, d’obligation ou de
-dépendance ont un intérêt personnel direct dans une affaire.
+lesquels les membres du Conseil d’Etat ainsi que leur conjoint ou
+conjointe, leur partenaire enregistré-e ou une autre personne avec laquelle
+ils se trouvent dans un rapport étroit de parenté, d’alliance, d’obligation ou
+de dépendance ont un intérêt personnel direct dans une affaire.
 Art. 16
 Rang
 Sous réserve de la préséance découlant de la présidence et de la viceprésidence, les membres du Conseil d’Etat prennent rang d’après le
+5
+
+Organisation du Conseil d'Etat et de l'administration – L
+
+122.0.1
+
 nombre d’années de fonction. Si ce nombre est le même, la préséance
 appartient au membre le plus âgé.
 Art. 17
@@ -222,24 +242,19 @@ Secret de fonction
 ils ont eu connaissance dans l’exercice de leurs fonctions et qui doivent le
 rester en raison de leur nature, des circonstances ou de prescriptions
 particulières.
-5
-
-Organisation du Conseil d'Etat et de l'administration – L
-
-122.0.1
-
-2 Les
-
-anciens membres du Conseil d’Etat restent liés par le secret de
+2 Les anciens membres du Conseil d’Etat restent liés par le secret de
 fonction.
 3 Le secret de fonction peut être levé par le Conseil d’Etat, notamment
 lorsqu’un de ses membres ou de ses anciens membres est appelé à déposer
-en justice ; l’autorisation n’est pas requise pour la communication de
-renseignements à une commission d’enquête parlementaire (art. 40f al. 3
-de la loi portant règlement du Grand Conseil).
+en justice ; la communication de renseignements au Grand Conseil et à ses
+organes dans les cas prévus par la législation sur le Grand Conseil demeure
+réservée.
 Art. 18
+
 Responsabilité pénale
+
 1 L’ouverture d’une poursuite pénale contre un membre du Conseil d’Etat
+
 est soumise à l’autorisation du Grand Conseil lorsqu’elle concerne un
 crime ou un délit commis dans l’exercice des fonctions.
 2 La requête d’autorisation formulée par l’autorité judiciaire compétente est
@@ -247,39 +262,43 @@ renvoyée à une commission spéciale ; celle-ci établit un rapport écrit apr�
 avoir entendu la personne concernée et recueilli les renseignements qu’elle
 estime nécessaires.
 3 Après avoir délibéré sur la base du rapport de la commission, le Grand
-Conseil statue au bulletin secret.
+Conseil statue au bulletin secret. L'autorisation n'est accordée que si elle a
+été décidée par la majorité des membres du Grand Conseil.
 4 Le Conseil d’Etat est immédiatement avisé par le Grand Conseil du dépôt
 de la requête d’autorisation ; au terme des travaux de la commission, il
 reçoit le rapport de celle-ci à titre d’information.
+5 L'immunité pour les propos tenus au Grand Conseil et devant les organes
+de celui-ci demeure réservée.
 Art. 19
-Responsabilité civile
-La responsabilité civile des membres du Conseil d’Etat est régie par la loi
+Responsabilité civile et responsabilité devant le Grand Conseil
+1 La responsabilité civile des membres du Conseil d’Etat est régie par la loi
 sur la responsabilité civile des collectivités publiques et de leurs agents.
-CHAPITRE 3
-Présidence et secrétariat
-Art. 20
-En général
-1 Le Conseil d’Etat est présidé par l’un de ses membres ; son secrétariat est
-assuré par le chancelier ou la chancelière d’Etat.
-2 Le président ou la présidente et le chancelier ou la chancelière collaborent
-en vue d’assurer la bonne marche du collège.
-3 Ils sont compétents pour signer conjointement au nom du Conseil d’Etat ;
-toutefois, celui-ci peut habiliter le chancelier ou la chancelière à signer
-seul-e certains actes.
-
+2 En outre, les membres du Conseil d’Etat répondent devant le Grand
+Conseil de leur gestion et des actes des personnes soumises à leur
+surveillance (art. 109 al. 2 de la Constitution).
 6
 
 Organisation du Conseil d'Etat et de l'administration – L
 
 122.0.1
 
+CHAPITRE 3
+Présidence et secrétariat
+Art. 20
+En général
+1 Le Conseil d’Etat est présidé par l’un de ses membres ; son secrétariat est
+dirigé par le chancelier ou la chancelière d’Etat.
+2 Le président ou la présidente et le chancelier ou la chancelière collaborent
+en vue d’assurer la bonne marche du collège.
+3 Ils sont compétents pour signer conjointement au nom du Conseil d’Etat ;
+toutefois, celui-ci peut habiliter le chancelier ou la chancelière à signer
+seul-e certains actes.
 Art. 21
 
 Présidence
 a) Election
 1 Le président ou la présidente est élu-e chaque année par le Grand Conseil,
-conformément à la Constitution et à la loi portant règlement du Grand
-Conseil.
+conformément à la Constitution et à la législation sur le Grand Conseil.
 2 En cas de vacance extraordinaire, l’élection ne vaut que pour la fin de
 l’année en cours ; une présidence d’une durée inférieure à six mois
 n’empêche pas la réélection.
@@ -304,50 +323,37 @@ cette tâche n’incombe pas à un membre déterminé ;
 b) exerce une surveillance générale sur la Chancellerie d’Etat ;
 c) représente le Conseil d’Etat, lorsque cette tâche n’est pas déléguée à
 une autre personne.
-Art. 24
-
-d) Suppléance
-
-1 La suppléance est assurée par un vice-président ou une vice-présidente,
-
-élu-e pour un an par le Conseil d’Etat.
-2 En cas de besoin, elle est exercée par le membre du Conseil d’Etat qui, en
-
-vertu des règles sur le rang, a la préséance.
-Art. 25
-
-Chancelier ou chancelière
-a) Engagement
-Le chancelier ou la chancelière d’Etat est engagé-e par le Conseil d’Etat.
-
 7
 
 Organisation du Conseil d'Etat et de l'administration – L
 
 122.0.1
 
-Art. 26
-b) Secrétariat du Conseil d’Etat
-1 Le chancelier ou la chancelière seconde le Conseil d’Etat dans
-l’accomplissement de ses tâches et assiste la présidence dans sa fonction de
-direction du collège.
-2 Il ou elle pourvoit à la tenue du procès-verbal des séances, veille au
-respect du protocole et a la garde des sceaux authentifiant les actes du
-Conseil d’Etat.
-3 Il ou elle assure l’information du public sur les affaires du Conseil d’Etat.
-Art. 27
-c) Autres fonctions
-En outre, le chancelier ou la chancelière :
-a) dirige la Chancellerie d’Etat et a envers elle les mêmes attributions
-qu’un ou une chef-fe de Direction envers celle-ci ;
-b) assure, en collaboration avec le Secrétariat du Grand Conseil, les
-relations entre le Conseil d’Etat et le Grand Conseil ;
-c) exerce les autres tâches qui lui sont attribuées par la législation ou qui
-lui sont déléguées.
-Art. 28
+Art. 24
 d) Suppléance
-La suppléance est assurée par un vice-chancelier ou une vice-chancelière,
-engagé-e par le Conseil d’Etat.
+1 La suppléance est assurée par un vice-président ou une vice-présidente,
+élu-e pour un an par le Conseil d’Etat.
+2 En cas de besoin, elle est exercée par le membre du Conseil d’Etat qui, en
+vertu des règles sur le rang, a la préséance.
+Art. 25
+
+Secrétariat
+a) Chancelier ou chancelière
+1 Le chancelier ou la chancelière d’Etat dirige le secrétariat du Conseil
+d’Etat ; il ou elle est engagé-e par ce dernier.
+2 Sa suppléance est assurée par un vice-chancelier ou une vice-chancelière,
+également engagé-e par le Conseil d’Etat.
+Art. 26
+b) Fonctions
+1 Le secrétariat seconde le Conseil d’Etat dans l’accomplissement de ses
+tâches et assiste la présidence dans sa fonction de direction du collège.
+2 Il pourvoit à la tenue du procès-verbal des séances, veille au respect du
+protocole et a la garde des sceaux authentifiant les actes du Conseil d’Etat.
+3 Il assure l’information du public sur les affaires du Conseil d’Etat.
+4 Il assure, en collaboration avec le Secrétariat du Grand Conseil, les
+relations entre le Conseil d’Etat et le Grand Conseil.
+Art. 27 et 28
+…
 CHAPITRE 4
 Fonctionnement du collège
 Art. 29
@@ -359,9 +365,6 @@ propositions écrites.
 2 Le droit de faire une proposition appartient aux membres du Conseil
 d’Etat, ainsi qu’au chancelier ou à la chancelière pour les affaires de la
 Chancellerie. Les articles 31 al. 2 et 61 al. 1 let. a sont en outre réservés.
-3 Les propositions doivent être transmises aux membres du Conseil d’Etat
-suffisamment tôt avant la séance du collège ; sont réservés les cas
-d’urgence.
 
 8
 
@@ -369,20 +372,25 @@ Organisation du Conseil d'Etat et de l'administration – L
 
 122.0.1
 
+3 Les propositions doivent être transmises aux membres du Conseil d’Etat
+
+suffisamment tôt avant la séance du collège ; sont réservés les cas
+d’urgence.
 Art. 30
+
 b) Procédure de corapport
+
 1 Lorsque l’importance ou la nature de l’affaire le justifie, les propositions
+
 font l’objet d’une procédure de corapport.
 2 La procédure de corapport doit permettre au Conseil d’Etat de concentrer
+
 ses délibérations sur les aspects essentiels de l’affaire.
 3 Le Conseil d’Etat précise les cas dans lesquels la procédure de corapport
 doit avoir lieu et en règle les modalités.
 Art. 31
-
 c) Délégations du Conseil d’Etat
-
 1 Afin de préparer ses délibérations et ses décisions dans certaines affaires,
-
 le Conseil d’Etat peut constituer des délégations, permanentes ou
 temporaires, qui comprennent au plus trois de ses membres.
 2 Les délégations informent régulièrement le Conseil d’Etat de l’état de
@@ -408,9 +416,6 @@ séances, sauf cas d’empêchement majeur.
 3 Le chancelier ou la chancelière prend part aux séances avec voix
 consultative ; le vice-chancelier ou la vice-chancelière assiste également
 aux séances.
-4 Les séances du Conseil d’Etat ne sont pas publiques ; les personnes
-présentes sont tenues de garder le secret sur les délibérations, à moins
-qu’elles n’en soient déliées par le Conseil d’Etat.
 
 9
 
@@ -418,6 +423,14 @@ Organisation du Conseil d'Etat et de l'administration – L
 
 122.0.1
 
+3bis Le ou la secrétaire général-e du Grand Conseil est invité-e à assister
+
+aux séances du Conseil d'Etat dans la mesure où cela est nécessaire pour
+assurer la coordination entre le Conseil d'Etat et le Grand Conseil.
+L'invitation mentionne spécifiquement les objets concernés.
+4 Les séances du Conseil d’Etat ne sont pas publiques ; les personnes
+présentes sont tenues de garder le secret sur les délibérations, à moins
+qu’elles n’en soient déliées par le Conseil d’Etat.
 Art. 34
 c) Situations particulières
 1 En cas d’urgence, lorsque la tenue d’une séance n’est pas possible, une
@@ -452,13 +465,6 @@ les cas réunir les voix de trois membres au moins.
 3 Sauf cas de récusation, l’abstention n’est pas admise.
 4 En cas d’égalité des voix, le vote du président ou de la présidente
 départage.
-Art. 38
-d) Elections et engagements
-Les votes relatifs aux élections et aux engagements de personnes sont
-soumis à la procédure ordinaire. Toutefois :
-a) le vote a lieu au bulletin secret si un membre le demande ;
-b) en cas d’égalité des voix, le vote du chef ou de la cheffe de la Direction
-concernée départage ; à défaut de Direction concernée, le sort décide.
 
 10
 
@@ -466,12 +472,19 @@ Organisation du Conseil d'Etat et de l'administration – L
 
 122.0.1
 
+Art. 38
+d) Elections et engagements
+Les votes relatifs aux élections et aux engagements de personnes sont
+soumis à la procédure ordinaire. Toutefois :
+a) le vote a lieu au bulletin secret si un membre le demande ;
+b) en cas d’égalité des voix, le vote du chef ou de la cheffe de la Direction
+concernée départage ; à défaut de Direction concernée, le sort décide.
 Art. 39
 e) Règles complémentaires
-Le Conseil d’Etat édicte au besoin des règles complémentaires sur la
-procédure de vote ; à défaut, les dispositions de la loi portant règlement du
-Grand Conseil s’appliquent par analogie, notamment en ce qui concerne
-l’ordre des votes.
+Le Conseil d'Etat édicte au besoin des règles complémentaires sur la
+procédure de vote ; à défaut, les dispositions de la législation sur le Grand
+Conseil s'appliquent par analogie, notamment en ce qui concerne l'ordre
+des votes.
 Art. 40
 f) Rapport d’une décision
 1 Une décision ne peut être rapportée que si elle n’a pas commencé à
@@ -482,12 +495,14 @@ mesure où elles n’ont pas déjà été communiquées à leurs destinataires.
 membres au moins.
 Art. 41
 Procès-verbal
-1 Les décisions et le résumé des délibérations du Conseil d’Etat sont
+décisions et le résumé des délibérations du Conseil d’Etat sont
 consignés dans un procès-verbal.
 2 Un membre du Conseil d’Etat a le droit de faire mentionner au procèsverbal son opposition à une décision, pour autant qu’il l’ait motivée lors de
 la discussion.
 3 Le procès-verbal des séances n’est pas public ; le Conseil d’Etat règle la
 communication des décisions prises par le collège.
+1 Les
+
 Art. 42
 Collégialité des décisions
 1 Les décisions émanent du Conseil d’Etat en tant que collège.
@@ -514,13 +529,16 @@ subordonnées ou rattachées administrativement.
 3 L’attribution de tâches à des commissions, ainsi qu’à des personnes ou
 institutions extérieures à l’administration, est réservée.
 Art. 44
+
 Principes généraux
-1 L’administration cantonale doit être organisée de manière rationnelle,
+cantonale doit être organisée de manière rationnelle,
 efficace et transparente.
 2 Le nombre d’unités administratives doit être limité dans toute la mesure
 du possible.
 3 L’organisation de l’administration est adaptée chaque fois que les
 circonstances le justifient.
+1 L’administration
+
 Art. 45
 
 Directions
@@ -532,11 +550,10 @@ celles que le Conseil d’Etat les charge de traiter.
 3 Elles surveillent, conformément aux articles 60 et 61, les unités qui leur
 sont subordonnées ou rattachées administrativement.
 4 Elles assurent l’information du public sur les affaires qui les concernent.
-
 Art. 46
 b) Attributions
 1 Les attributions et le nom des Directions sont fixés par le Conseil d’Etat
-dans un arrêté de portée générale.
+dans une ordonnance.
 2 La répartition des attributions tient compte :
 
 12
@@ -559,14 +576,18 @@ chef-fe de Direction.
 possible, des souhaits de ses membres ; toutefois, ceux-ci sont tenus
 d’accepter la Direction et la suppléance qui leur sont attribuées.
 Art. 48
+
 Chancellerie d’Etat
+
 1 La Chancellerie d’Etat est l’état-major du Conseil d’Etat ; elle en assume
-le secrétariat.
+
+le secrétariat conformément à l’article 26.
 2 La Chancellerie peut se voir confier des attributions complémentaires
-dans l’arrêté mentionné à l’article 46 al. 1.
-3 Les dispositions relatives à l’organisation et à la gestion des Directions
-sont applicables par analogie à la Chancellerie, à l’exclusion de
-l’article 50.
+dans l’ordonnance mentionnée à l’article 46 al. 1.
+3 A l’exclusion de l’article 50, les dispositions relatives à l’organisation et
+à la gestion des Directions sont applicables par analogie à la Chancellerie ;
+le chancelier ou la chancelière d’Etat exerce envers celle-ci les mêmes
+attributions qu’un ou une chef-fe de Direction envers cette dernière.
 Art. 49
 
 Unités administratives
@@ -576,20 +597,22 @@ attribuées par la législation ou qui leur sont déléguées ; en outre, elles
 collaborent aux tâches de la Direction dont elles relèvent.
 2 Elles sont subordonnées à leur Direction, à moins que la législation
 spéciale ne prévoie expressément un rattachement administratif.
+
 Art. 50
 b) Secrétariats généraux
 1 Chaque Direction dispose d’un secrétariat général, placé sous l’autorité
 d’un ou d’une secrétaire général-e.
 2 Les secrétariats généraux remplissent des fonctions d’appui à la conduite
 et à la gestion des Directions ; ils peuvent également se voir attribuer ou
-déléguer d’autres tâches, notamment en matière de support logistique et de
-représentation.
+
 13
 
 Organisation du Conseil d'Etat et de l'administration – L
 
 122.0.1
 
+déléguer d’autres tâches, notamment en matière de support logistique et de
+représentation.
 Art. 51
 c) Services centraux
 1 Les unités administratives qui exercent la fonction de service central sont
@@ -624,14 +647,6 @@ commissions ; il peut prévoir la soumission de leurs membres au secret de
 fonction.
 4 La durée des fonctions des membres des commissions est régie par la loi
 réglant la durée des fonctions publiques accessoires.
-Art. 54
-
-Représentation de l’Etat
-
-1 L’Etat est représenté au sein d’organismes extérieurs de droit public ou
-
-de droit privé si la législation spéciale le prévoit ou si le Conseil d’Etat le
-décide dans un cas déterminé.
 
 14
 
@@ -639,21 +654,26 @@ Organisation du Conseil d'Etat et de l'administration – L
 
 122.0.1
 
-2
-
-Les représentants et représentantes de l’Etat informent de manière
+Art. 54
+Représentation de l’Etat
+1 L’Etat est représenté au sein d’organismes extérieurs de droit public ou
+de droit privé si la législation spéciale le prévoit ou si le Conseil d’Etat le
+décide dans un cas déterminé.
+2 Les représentants et représentantes de l’Etat informent de manière
 adéquate le Conseil d’Etat de l’exécution de leur mandat.
 CHAPITRE 6
 Règles de gestion
 Art. 55
 Principes
-1 Les Directions et les unités administratives agissent de manière
+Les Directions et les unités administratives agissent de manière
 opportune et rationnelle, en respectant les principes de l’intérêt public, de
 la légalité, de l’égalité de traitement, de la proportionnalité, de la bonne foi
 et de l’interdiction de l’arbitraire.
 2 Elles sont gérées de façon à atteindre leurs objectifs et utilisent à cet effet
 leurs ressources de manière optimale ; en outre, elles orientent leurs
 prestations vers les attentes des destinataires de celles-ci.
+1
+
 Art. 56
 
 Conduite des unités administratives
@@ -673,10 +693,6 @@ b) Autres tâches de conduite
 tâches de conduite de leur unité ; en particulier, ils ou elles :
 a) veillent à une répartition rationnelle des tâches et des responsabilités ;
 b) assurent l’information et la coordination au sein de l’unité ;
-c) veillent à la collaboration avec les autres unités et assurent les relations
-externes ;
-d) réexaminent périodiquement l’organisation de leur unité, en vue de
-l’adapter à l’évolution des besoins.
 
 15
 
@@ -684,8 +700,11 @@ Organisation du Conseil d'Etat et de l'administration – L
 
 122.0.1
 
+c) veillent à la collaboration avec les autres unités et assurent les relations
+externes ;
+d) réexaminent périodiquement l’organisation de leur unité, en vue de
+l’adapter à l’évolution des besoins.
 2 La gestion des finances et la conduite du personnel sont régies par les lois
-
 y relatives.
 Art. 58
 Conduite des Directions
@@ -720,8 +739,6 @@ a) les objets qu’elles soumettent au Conseil d’Etat sont présentés par la
 Direction, qui peut cependant faire valoir son point de vue lors de cette
 présentation ;
 b) leur gestion est soumise à la surveillance de la Direction.
-2 La législation spéciale est réservée ; en particulier, elle régit
-exclusivement la surveillance des établissements personnalisés.
 
 16
 
@@ -729,6 +746,10 @@ Organisation du Conseil d'Etat et de l'administration – L
 
 122.0.1
 
+2
+
+La législation spéciale est réservée ; en particulier, elle régit
+exclusivement la surveillance des établissements personnalisés.
 Art. 62
 
 Collaboration
@@ -764,23 +785,20 @@ nécessaires ; ces projets doivent faire l’objet d’une procédure de
 consultation auprès des milieux intéressés.
 1
 
-Art. 65
-
-Octroi des compétences
-a) Répartition par le Conseil d’Etat
-1 Lorsque la répartition des compétences entre le Conseil d’Etat, les
-Directions et les unités administratives n’est pas prévue par la loi, le
-Conseil d’Etat fixe en principe cette répartition dans un arrêté de portée
-générale.
-
 17
 
 Organisation du Conseil d'Etat et de l'administration – L
 
 122.0.1
 
-2 Il tient compte, ce faisant, de l’importance matérielle et politique des
+Art. 65
 
+Octroi des compétences
+a) Répartition par le Conseil d’Etat
+1 Lorsque la répartition des compétences entre le Conseil d’Etat, les
+Directions et les unités administratives n’est pas prévue par la loi, le
+Conseil d’Etat fixe en principe cette répartition par voie d’ordonnance.
+2 Il tient compte, ce faisant, de l’importance matérielle et politique des
 compétences.
 3 Les actes pris par les Directions et les unités administratives sur la base
 de cette répartition le sont en leur nom propre.
@@ -789,7 +807,7 @@ b) Délégation
 1 Le Conseil d’Etat peut déléguer la compétence d’agir en son nom :
 a) lorsque la loi l’y autorise expressément ;
 b) ou lorsque la répartition des compétences n’est fixée ni dans la loi ni
-dans un arrêté de portée générale.
+dans une ordonnance.
 2 Les Directions peuvent déléguer aux unités qui leur sont subordonnées la
 compétence d’agir en leur nom.
 Art. 67
@@ -798,25 +816,18 @@ Le Conseil d’Etat édicte des règles générales relatives à l’octroi du d
 signature à l’intérieur des unités administratives.
 Art. 68
 d) Compétences financières et législatives
-1 En matière financière, la répartition et la délégation des compétences
+matière financière, la répartition et la délégation des compétences
 ainsi que l’octroi du droit de signature sont régis par la législation sur les
 finances de l’Etat.
 2 La délégation des compétences législatives est régie exclusivement par
 l’article 5 al. 2.
+1 En
+
 Art. 69
 Conflits de compétence
 Les conflits de compétence au sein de l’administration cantonale sont
 tranchés dans tous les cas conformément aux règles du code de procédure
 et de juridiction administrative.
-CHAPITRE 7
-Mesures d’exécution
-Art. 70
-Règles complémentaires
-Le Conseil d’Etat édicte des règles générales complémentaires sur
-l’organisation et la gestion de l’administration.
-2 Il veille à l’harmonisation entre ces règles et les dispositions sur la
-conduite du personnel.
-1
 
 18
 
@@ -824,17 +835,25 @@ Organisation du Conseil d'Etat et de l'administration – L
 
 122.0.1
 
+CHAPITRE 7
+Mesures d’exécution
+Art. 70
+Règles complémentaires
+1 Le Conseil d’Etat édicte des règles générales complémentaires sur
+l’organisation et la gestion de l’administration.
+2 Il veille à l’harmonisation entre ces règles et les dispositions sur la
+conduite du personnel.
 Art. 71
 Pouvoir d’organisation
 1 Dans les limites de la présente loi et de la législation spéciale, le Conseil
 d’Etat :
 a) crée ou supprime les unités administratives, à l’exception des
 établissements personnalisés ;
-b) fixe par un arrêté de portée générale l’organisation de chacune des
-Directions et de la Chancellerie d’Etat ;
-c) établit, sous la forme d’une annexe à cet arrêté, l’organigramme des
-Directions et de la Chancellerie d’Etat, en respectant les exigences de
-compréhensibilité, de transparence et d’informativité.
+b) fixe par voie d’ordonnance l’organisation de chacune des Directions et
+de la Chancellerie d’Etat ;
+c) établit, sous la forme d’une annexe à cette ordonnance, l’organigramme
+des Directions et de la Chancellerie d’Etat, en respectant les exigences
+de compréhensibilité, de transparence et d’informativité.
 2 Les Directions fixent l’organisation des unités qui leur sont
 subordonnées, conformément aux règles générales adoptées par le Conseil
 d’Etat.
@@ -851,12 +870,6 @@ d’exécution ;
 b) l’assistance et le conseil ;
 c) la collaboration et la coordination ;
 d) le contrôle administratif et de gestion.
-TITRE III
-Dispositions finales et transitoires
-Art. 73
-Abrogation
-La loi du 8 mai 1848 sur l’organisation du Conseil d’Etat et de ses
-Directions (RSF 122.0.1) est abrogée.
 
 19
 
@@ -864,6 +877,12 @@ Organisation du Conseil d'Etat et de l'administration – L
 
 122.0.1
 
+TITRE III
+Dispositions finales et transitoires
+Art. 73
+Abrogation
+La loi du 8 mai 1848 sur l’organisation du Conseil d’Etat et de ses
+Directions (RSF 122.0.1) est abrogée.
 Art. 74
 
 Modifications
@@ -895,10 +914,17 @@ Jusqu’à l’expiration du décret du 8 février 2000 concernant l’introduct
 dans l’administration cantonale, à titre expérimental, de la gestion par
 mandats de prestations, l’octroi de mandats de prestations à des unités
 administratives est régi par ce décret ainsi que par la législation spéciale.
+
+20
+
+Organisation du Conseil d'Etat et de l'administration – L
+
+122.0.1
+
 Art. 79
 Entrée en vigueur
 Le Conseil d’Etat est chargé de l’exécution de la présente loi dont il fixe la
 date d’entrée en vigueur. 1)
 1) Date d’entrée en vigueur : 1er janvier 2002 (ACE 11.12.2001)
 
-20
+21
