@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/18"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di animali della specie equina (Ordinanza sull'importazione di equini, OIEq)"
 short: "OIEq"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/18/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-18-20040101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/18/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-18-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,19 +14,21 @@ format: "pdf"
 Ordinanza
 concernente l’importazione di animali della specie equina
 (Ordinanza sull’importazione di equini, OIEq)
-del 7 dicembre 1998 (Stato 30 dicembre 2003)
+del 7 dicembre 1998 (Stato 27 giugno 2006)
 
 Il Consiglio federale svizzero,
-visti gli articoli 21 capoverso 2 e 177 capoverso 1 della legge del 29 aprile 19981
-sull’agricoltura (LAgr),2
+visto l’articolo 177 capoverso 1 della legge del 29 aprile 19981 sull’agricoltura
+(LAgr),2
 ordina:
-Art. 1
+Art. 13
 
 Campo d’applicazione
 
-La presente ordinanza si applica agli animali della specie equina, esclusi i riproduttori, gli animali da macello, i cavalli e gli asini selvatici delle voci di tariffa menzionate nell’allegato.
-Art. 23
-Art. 2a4
+La presente ordinanza si applica agli animali della specie equina delle voci di tariffa4
+menzionate nell’allegato. Essa non si applica agli animali da macello, ai cavalli e
+agli asini selvatici.
+Art. 25
+Art. 2a6
 
 Eccezione all’obbligo del permesso d’importazione
 
@@ -35,11 +37,36 @@ Art. 3
 
 Disposizioni particolari per l’importazione
 
-1 ... 5
-2 I puledri accompagnati dalla giumenta (fino all’età di sei mesi) possono essere im-
+1 ...7
+2 I puledri accompagnati dalla giumenta (fino all’età di sei mesi) possono essere
 
-portati all’aliquota di dazio del contingente (ADC), senza essere computati nella
+importati all’aliquota di dazio del contingente (ADC), senza essere computati nella
 quota del contingente doganale, se:
+
+RU 1999 107
+1
+RS 910.1
+2
+Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1°gen. 2007
+(RU 2006 2535).
+3
+Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1°gen. 2007
+(RU 2006 2535).
+4
+RS 632.10 allegato
+5
+Abrogato dal n. I dell’O del 21 set. 2001 (RU 2001 2511).
+6
+Introdotto dal n. I dell’O del 10 gen. 2001, in vigore dal 1° mar. 2001 (RU 2001 313).
+7
+Abrogato dal n. I dell’O del 21 set. 2001 (RU 2001 2511).
+
+1
+
+916.322.1
+
+Agricoltura
+
 a.
 
 la madre, gravida, è stata esportata con carta di passo; oppure
@@ -50,93 +77,64 @@ l’appartenenza del puledro alla giumenta da importare è comprovata e se il
 puledro è munito di un documento d’identificazione della corrispondente
 organizzazione d’allevamento riconosciuta.
 
-3 ... 6
-
-RU 1999 107
-1
-RS 910.1
-2
-Nuovo testo giusta il n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002
-(RU 2001 2511).
-3
-Abrogato dal n. I dell’O del 21 set. 2001 (RU 2001 2511).
-4
-Introdotto dal n. I dell’O del 10 gen. 2001, in vigore dal 1° mar. 2001 (RU 2001 313).
-5
-Abrogato dal n. I dell’O del 21 set. 2001 (RU 2001 2511).
-6
-Abrogato dal n. I dell’O del 21 set. 2001 (RU 2001 2511).
-
-1
-
-916.322.1
-Art. 47
-
-Agricoltura
-
-Assegnazione delle quote del contingente doganale per animali
-della specie equina, esclusi i riproduttori, gli asini, i muli e i bardotti
-
-1 Il contingente doganale parziale 1.1. (animali della specie equina, esclusi i ripro-
-
-duttori, gli asini, i muli e i bardotti) è messo all’asta.
-2 Il 50 per cento del contingente doganale parziale di cui al capoverso 1 è messo
-
-all’asta prima dell’inizio del periodo di contingentamento e l’altro 50 per cento nel
-primo semestre del periodo di contingentamento. L’Ufficio federale dell’agricoltura
-(Ufficio federale) può stabilire ogni volta la data, tenendo conto della situazione di
-mercato.
 3 ...8
 
-Art. 4a9
+Art. 49
 
-Assegnazione delle quote del contingente doganale per asini,
-muli e bardotti
+Assegnazione delle quote del contingente doganale
 
-Le quote del contingente doganale parziale 1.2. (asini, muli e bardotti) sono
-assegnate secondo l’ordine di accettazione delle dichiarazioni d’importazione.
+Le quote del contingente doganale 01 sono assegnate secondo l’ordine di accettazione delle dichiarazioni d’importazione.
+Art. 4a10
 Art. 5
 
 Esecuzione
 
-L’Ufficio federale esegue la presente ordinanza, nella misura in cui altre autorità non
-siano state incaricate della sua esecuzione.
-Art. 610
+L’Ufficio federale dell’agricoltura esegue la presente ordinanza, nella misura in cui
+altre autorità non siano state incaricate della sua esecuzione.
+Art. 611
 Art. 7
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-7
 8
 9
 10
+11
 
 2
 
-Nuovo testo giusta il n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002
-(RU 2001 2511).
-Abrogato dal n. I dell'O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5471).
-Introdotto dal n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002 (RU 2001 2511).
+Abrogato dal n. I dell’O del 21 set. 2001 (RU 2001 2511).
+Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1°gen. 2007
+(RU 2006 2535).
+Introdotto dal n. I dell’O del 21 set. 2001 (RU 2001 2511). Abrogato dal n. I dell’O
+del 9 giu. 2006, con effetto dal 1°gen. 2007 (RU 2006 2535).
 Abrogato dal n. I dell’O del 21 set. 2001 (RU 2001 2511).
 
 Importazione di equini
 
 916.322.1
-Allegato11
+Allegato12
 (art. 1)
 
 Voce di tariffa
 
-Designazione della merce
+Designazione degli animali
 
 0101.
 
 Cavalli, asini, muli e bardotti, vivi:
-– altri (esclusi i riproduttori di razza pura):
+– riproduttori di razza pura:
+– – cavalli:
+– – – importati nei limiti del contingente doganale (n. cont. 1)
+– – – altri (importati al di fuori del contingente doganale)
+– – asini:
+– – – importati nei limiti del contingente doganale (n. cont. 1)
+– – – altri (importati al di fuori del contingente doganale)
+– altri:
 – – asini, muli e bardotti:
-– – – altri (esclusi quelli da macello nonché gli emioni o onagri):
+– – – altri (esclusi quelli da macello e gli asini selvatici):
 – – – – importati nei limiti del contingente doganale (n. cont. 1)
 – – – – altri (importati al di fuori del contingente doganale)
 – – altri:
@@ -144,9 +142,14 @@ Cavalli, asini, muli e bardotti, vivi:
 – – – – importati nei limiti del contingente doganale (n. cont. 1)
 – – – – altri:
 – – – – – con un’altezza al garrese superiore a 1,48 m
-– – – – – con un’altezza al garrese superiore a 1,35 m
-ma non eccedente 1,48 m
+– – – – – con un’altezza al garrese superiore a 1,35 m, ma non eccedente
+1,48 m
 – – – – – con un’altezza al garrese non eccedente 1,35 m
+
+1011
+1019
+1021
+1029
 
 9021
 9029
@@ -155,10 +158,10 @@ ma non eccedente 1,48 m
 9097
 9098
 
-11
+12
 
-Nuovo testo giusta il n. 17 dell’all. all’O del 3 lug. 2001, in vigore dal 1° gen. 2002
-(RU 2001 2091).
+Nuovo testo giusta il n. II dell’O del 9 giu. 2006, in vigore dal 1°gen. 2007
+(RU 2006 2535).
 
 3
 
