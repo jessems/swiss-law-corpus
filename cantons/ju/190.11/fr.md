@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "190.11"
 title: "Loi sur les communes"
 lang: "fr"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/50084/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/50086/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9464"
 format: "pdf"
 ---
@@ -101,7 +101,8 @@ doivent être contenues dans le règlement.
 
 3. Dispositions
 pénales
-a) Peines
+a) Peines et droit
+applicable23)
 
 Art. 6 1 Les communes peuvent, dans leurs règlements et dispositions
 d'exécution, prévoir des amendes pour en assurer l'application, pour autant
@@ -113,20 +114,26 @@ Sous réserve de dispositions contraires d'autres lois, le montant maximum
 de l'amende est de 5 000 francs pour l'infraction aux règlements soumis au
 corps électoral et de 1 000 francs s'il s'agit de règlements établis par une
 autorité communale ou de dispositions d'exécution.18)
-b) Application
+3
 
-Art. 7 1 Les amendes sont prononcées par les organes communaux que
-désignent les règlements.
+Au surplus, les dispositions générales du Code pénal suisse13) sont
+applicables par analogie aux faits déclarés punissables par les règlements
+communaux. Sauf disposition contraire, les infractions sont punissables
+même si elles ont été commises par négligence.24)
 
 2
 
 190.11
 
+b) Application
+
+Art. 7 1 Les amendes sont prononcées par les organes communaux que
+désignent les règlements.
 2
 
-Si l'inculpé forme opposition à la décision dans les dix jours dès la
-notification de celle-ci, l'autorité communale transmet le dossier au procureur
-général.18)
+Si le prévenu forme opposition à l'ordonnance de condamnation dans les 30
+jours dès la notification de celle-ci, l'autorité communale transmet le dossier
+au procureur général.18)23)
 3
 
 E. Organes
@@ -178,7 +185,6 @@ Les fonctions de maire, de conseiller communal, de président et de vicepréside
 
 Les communes peuvent, dans leurs règlements, étendre l'incompatibilité à
 d'autres fonctions communales.6)
-
 3
 
 190.11
@@ -188,10 +194,13 @@ la parenté
 a) Réglementation légale
 
 Art. 12 1 Ne peuvent faire partie ensemble d'une autorité communale :
-1. les parents du sang et alliés en ligne directe;
-2. les frères ou sœurs, germains, utérins ou consanguins;
-3. les époux, les alliés en ligne collatérale au 2e degré, ainsi que les conjoints
-de frères ou sœurs.
+1.
+les parents du sang et alliés en ligne directe;
+2.
+les frères ou sœurs, germains, utérins ou consanguins;
+3.22) les époux, les partenaires enregistrés, les alliés en ligne collatérale au
+2e degré, ainsi que les conjoints ou les partenaires enregistrés de frères
+ou sœurs.
 2
 
 Les personnes ainsi apparentées ne peuvent pas non plus occuper des
@@ -200,7 +209,7 @@ emplois communaux dont l'un est immédiatement subordonné à l'autre.
 3
 
 L'exclusion pour cause d'alliance ne cesse pas du fait de la dissolution du
-mariage.
+mariage ou du partenariat enregistré.22)
 
 b) Exceptions
 
@@ -241,14 +250,14 @@ cette personne ne se retire pas.
 Dans les cas visés aux alinéas 1bis et 2 ci-dessus, la fonction de maire
 l'emporte sur celle de conseiller communal.5)
 
+4
+
+190.11
+
 4. Procédure
 
 Art. 16 1 Il est possible en tout temps de signaler au Service des communes
 une violation des articles 11, 12 ou 14 de la présente loi.
-
-4
-
-190.11
 2
 
 Le Service des communes annule d'office l'élection faite en violation de ces
@@ -299,6 +308,11 @@ Le règlement communal peut prévoir encore d'autres motifs d'excuse.
 Le conseil communal peut, même en l'absence de motifs légaux ou
 réglementaires, faire droit à une demande d'excuse si d'autres raisons
 importantes l'exigent.
+
+5
+
+190.11
+
 3. Procédure
 applicable
 
@@ -307,15 +321,11 @@ Art. 21 1 La demande d'excuse doit être adressée au conseil communal par
 moment où est apparu le motif d'excuse.
 2
 
-Les articles 56 à 64 sont applicables. Le délai de recours est de trente jours.
-
-5
-
-190.11
-
 4. Conséquences de l'inobservation du rejet de
 la demande de
 dispense
+
+Les articles 56 à 64 sont applicables. Le délai de recours est de trente jours.
 
 Art. 22 1 Quiconque, sans dispense, refuse de remplir la fonction de membre
 d'une autorité communale ou la charge à laquelle il a été appelé, est frappé
@@ -365,6 +375,10 @@ communales et les fonctionnaires communaux ont l'obligation de se retirer
 lorsqu'il s'agit de traiter des objets qui touchent directement à leurs droits
 personnels ou à leurs intérêts matériels ou à ceux de personnes qui leur sont
 parentes au degré prévu à l'article 12, alinéa 1.
+
+6
+
+190.11
 2
 
 Ont également l'obligation de se retirer les représentants légaux, statutaires
@@ -375,9 +389,6 @@ s'occuper de l'affaire.
 Les personnes qui ont l'obligation de se retirer peuvent, sur décision de
 l'assemblée communale ou de l'autorité communale, être appelées à fournir
 des renseignements.
-6
-
-190.11
 4
 
 Il n'y a pas d'obligation de se retirer s'il s'agit d'une votation ou élection par
@@ -426,6 +437,11 @@ communaux demeurent réservés.
 La suppression de ces droits par voie de contrat ou d'acte de classification
 nécessite l'approbation du Service des communes, sauf disposition contraire
 de la loi.
+
+7
+
+190.11
+
 4. Comptabilité
 
 Art. 30 1 Les communes tiennent une comptabilité de leurs biens, ainsi que
@@ -436,14 +452,11 @@ Le compte doit être bouclé chaque année et présenté pour approbation à
 l'organe communal compétent. Le règlement communal peut, avec le
 consentement du Service des communes, prescrire que la reddition du
 compte ait lieu tous les deux ans.
+
 3
 
 Pour le surplus, la gestion financière des communes est réglée par un décret
 du Parlement.19)
-
-7
-
-190.11
 
 5. Mesures en
 cas de retard
@@ -488,6 +501,11 @@ Art. 33 1 Les membres des autorités communales et les personnes liées à la
 commune par un rapport de service sont tenus d'accomplir
 consciencieusement et soigneusement les devoirs de leur charge et de se
 montrer dignes de leurs fonctions par leur attitude.
+
+8
+
+190.11
+
 2
 
 Ils sont tenus à la discrétion à l'égard des tiers en ce qui concerne les
@@ -495,18 +513,12 @@ affaires qui parviennent à leur connaissance dans l'exercice de leurs fonctions
 et qui, par leur nature ou en vertu de prescriptions spéciales, doivent être
 tenues secrètes. Cette obligation subsiste même après dissolution du rapport
 de service.
-
 O. Responsabilité disciplinaire
 1. Mesures
 
 Art. 3418) 1 Les membres d'autorités et les fonctionnaires communaux qui
 manquent à leurs devoirs, intentionnellement ou par négligence, sont
 passibles d'une sanction disciplinaire.
-
-8
-
-190.11
-
 2
 
 A défaut de dispositions communales particulières, les sanctions
@@ -547,6 +559,10 @@ répétées aux devoirs de service.
 
 A défaut de dispositions communales particulières, les devoirs de service
 sont identiques à ceux qui incombent aux fonctionnaires cantonaux.
+9
+
+190.11
+
 2. Procédure
 
 Art. 3517) 1 L'autorité disciplinaire décide d'ouvrir une procédure disciplinaire
@@ -554,11 +570,6 @@ lorsqu'elle a connaissance de faits qui font naître le soupçon d'une violation
 de devoirs de service ou de fonction. Elle communique l'ouverture de
 l'enquête à l'intéressé en désignant un ou plusieurs enquêteurs capables de
 conduire l'enquête de manière indépendante et objective.18)
-
-9
-
-190.11
-
 2
 
 Durant l'enquête, l'intéressé a le droit d'être entendu. Le rapport d'enquête
@@ -609,6 +620,10 @@ une négligence grave.
 Le tiers lésé n'a pas droit à dédommagement de la part du fonctionnaire en
 cause.
 
+10
+
+190.11
+
 3. Responsabilité
 à l'égard de la
 commune
@@ -621,11 +636,6 @@ intentionnellement ou par une négligence grave.
 Lorsque le dommage a été causé par plusieurs personnes, celles-ci en
 répondent solidairement si elles ont agi avec intention; en cas de négligence
 grave, elles en répondent en proportion de la gravité de la faute commise.
-
-10
-
-190.11
-
 4. Fixation de
 l'indemnité
 
@@ -674,6 +684,10 @@ toutefois par dix ans dès le jour où le fait dommageable s'est produit.
 
 Les articles 135 à 142 du Code des obligations10) s'appliquent par analogie.
 
+11
+
+190.11
+
 7. Litiges
 
 Art. 42 Les litiges découlant de la responsabilité civile des fonctionnaires
@@ -690,10 +704,6 @@ Art. 43
 L'administration des communes est placée sous la haute
 surveillance de l'Etat, exercée par le Gouvernement, ses départements et ses
 services.
-
-11
-
-190.11
 2
 
 Les communes sont tenues de fournir à ces autorités les renseignements
@@ -738,6 +748,10 @@ unes par rapport aux autres; en ce qui concerne les décisions de caractère
 financier, cette autorité examine en outre si elles sont légales et supportables
 pour la commune.
 
+12
+
+190.11
+
 c) Préavis
 
 Art. 46 1 Le Service des communes sollicite le préavis du Département des
@@ -748,11 +762,6 @@ règlements.
 
 Si les départements ne peuvent s'entendre quant à la compétence, celle-ci
 est fixée par le Gouvernement.
-
-12
-
-190.11
-
 d) Décision du
 Gouvernement
 
@@ -795,6 +804,11 @@ Gouvernement.
 Si le compte est affecté de vices graves, le Service des communes le
 transmet avec son constat au département auquel il est rattaché.
 Art. 5120)
+
+13
+
+190.11
+
 5. Participation
 d'un délégué du
 Service des
@@ -806,10 +820,6 @@ Art. 52 Un délégué du Service des communes assiste aux assemblées
 communales ou aux séances d'autorités communales sur mandat du
 Gouvernement ou de l'un de ses départements, ou si le conseil communal
 sollicite sa présence par une requête motivée.
-
-13
-
-190.11
 
 6. Mesures en
 cas d'irrégularités
@@ -862,21 +872,20 @@ suspendre ces organes dans l'exercice de leurs fonctions et les remplacer par
 une administration extraordinaire jusqu'au moment où la situation redevient
 normale.
 
+14
+
+190.11
+
 3
 
 L'administration extraordinaire a toutes les attributions des organes
 communaux qu'elle remplace; elle encourt les mêmes responsabilités et elle
 est placée pareillement sous la haute surveillance de l'Etat.
-
 4
 
 Les décisions prises par le Gouvernement peuvent faire l'objet d'un recours
 à la Cour constitutionnelle dans un délai de trente jours suivant la notification
 de la décision attaquée.
-14
-
-190.11
-
 c) Frais
 
 Art. 55 1 Lorsque l'enquête ordonnée en vertu de l'article 53 révèle une
@@ -923,11 +932,17 @@ recourir
 
 Art. 58 1 A qualité pour recourir contre des décisions et arrêtés quiconque a
 pour le faire un intérêt propre digne de protection.
+
+15
+
+190.11
+
 2
 
 Toute personne jouissant du droit de vote communal a par ailleurs qualité
 pour recourir contre des décisions et arrêtés qui touchent aux intérêts
 généraux de la commune, ainsi que contre les élections.
+
 d) Représentation de la
 commune
 
@@ -936,10 +951,6 @@ ayants droit au vote ou du conseil général, c'est le conseil communal qui
 représente ces organes dans la procédure à moins que, dans un cas
 déterminé de recours contre une décision prise par lui, le conseil général ne
 fixe un autre mode de représentation.
-
-15
-
-190.11
 
 e) Délai
 
@@ -992,6 +1003,10 @@ Art. 6311) Le recours prévu aux articles 61 et 62 doit être adressé à la Cou
 administrative ou à la Cour constitutionnelle dans les délais fixés à l'article 60,
 alinéas 1 et 2.
 
+16
+
+190.11
+
 i) Prescriptions
 complémentaires
 
@@ -1004,10 +1019,6 @@ Art. 65 Les communes peuvent instituer des tribunaux arbitraux pour
 connaître de litiges qui les opposent les unes aux autres et dans lesquels
 elles interviennent en qualité de corporations administratives exerçant les
 mêmes droits de souveraineté.
-
-16
-
-190.11
 
 S. Exécution par
 substitution et
@@ -1059,22 +1070,23 @@ communes.
 Il est institué un fonds d'aide aux fusions de communes géré par le
 Gouvernement. La législation régissant la péréquation financière directe règle
 l'alimentation du fonds.
+
+17
+
+190.11
+
 4
 
 L'organisation et le financement des comités intercommunaux, l'utilisation du
 fonds d'aide aux fusions et la procédure de fusion sont réglés par un décret
 du Parlement.
+
 c) Transfert de
 biens
 
 Art. 70 1 Lorsqu'une commune municipale vient à être dissoute du fait de sa
 réunion avec une autre, ses biens et ses dettes passent au jour de la réunion
 à la commune à laquelle elle se trouve incorporée.
-
-17
-
-190.11
-
 2
 
 S'il est constitué une nouvelle commune par la réunion de plusieurs
@@ -1125,16 +1137,13 @@ lui sont pas déférées par l'Etat.
 
 Elle collabore dans la mesure prévue par les lois à l'exécution des
 attributions de la Confédération et du Canton.
+18
 
+190.11
 4
 
 Les prescriptions concernant les sections de communes et les syndicats de
 communes demeurent réservées.
-
-18
-
-190.11
-
 CHAPITRE II : Les organes de la commune
 SECTION 1 : Les ayants droit au vote
 A. Principe :
@@ -1166,10 +1175,13 @@ ci-après sont du ressort des ayants droit au vote et ne peuvent être
 transmises à aucun autre organe :
 a)
 
+b)
+
+c)
+
 l'élection du président des assemblées communales, du président et
 des autres membres du conseil communal et, si le règlement a institué
 un conseil général, des membres de cette autorité;
-b)
 l'adoption et la modification :
 aa) du règlement d'organisation;
 bb) du régime de base des constructions (règlement des constructions et
@@ -1180,28 +1192,33 @@ les charges préférentielles (contributions des propriétaires fonciers);
 dd) des autres règlements, à moins que le règlement d'organisation n'en
 attribue expressément l'adoption et la modification au conseil général
 ou au conseil communal;
-c)
 l'avis, prévu à l'article 112, alinéa 1, de la Constitution cantonale, à
 donner concernant la réunion de la commune à une autre et la
 modification de sa circonscription;
+
+19
+
+190.11
 d)18) l'affiliation de la commune à un syndicat de communes et la modification
 des dispositions réglementaires du syndicat de communes concernant
 son but et les compétences financières des communes membres;
 e)
 l'adoption du budget et la fixation des taux des impôts communaux
 ordinaires;
-19
-
-190.11
-f) la conclusion d'emprunts, à l'exception de ceux destinés uniquement à
-l'amortissement ou au renouvellement de dettes d'emprunts existantes et
-de ceux repris par la commune lors de l'acquisition de biens-fonds;
-g) les cautionnements et la fourniture d'autres sûretés à charge de la
+f)
+la conclusion d'emprunts, à l'exception de ceux destinés uniquement à
+l'amortissement ou au renouvellement de dettes d'emprunts existantes
+et de ceux repris par la commune lors de l'acquisition de biens-fonds;
+g)
+les cautionnements et la fourniture d'autres sûretés à charge de la
 commune, à l'exception des garanties fournies par les autorités des
 œuvres sociales;
-h) l'approbation des comptes communaux;
-i) l'admission ou la promesse d'admission au droit de cité communal;
-j) la création de postes permanents à plein emploi.
+h)
+l'approbation des comptes communaux;
+i)
+l'admission ou la promesse d'admission au droit de cité communal;
+j)
+la création de postes permanents à plein emploi.
 2
 
 L'établissement de prescriptions réglementaires concernant les charges
@@ -1238,6 +1255,11 @@ compétences financières de la commune.
 
 Demeurent réservées les prescriptions d'autres lois relatives à la
 compétence.
+
+20
+
+190.11
+
 D. Cas d'urgence
 
 Art. 76 Si un cas de force majeure (guerre, catastrophe naturelle, épidémie
@@ -1245,10 +1267,6 @@ ou autre) empêche la convocation de l'organe supérieur compétent au sens
 des prescriptions ordinaires, le conseil communal est habilité, en lieu et place
 de cet organe, à prendre des décisions concernant des affaires qu'il n'est pas
 possible de remettre à plus tard.
-
-20
-
-190.11
 
 E. Date des
 assemblées et
@@ -1295,18 +1313,17 @@ La décision portant convocation d'urgence doit, avant son exécution, être
 communiquée au Service des communes avec l'état des objets à traiter.
 4
 
-G. Portée de
-l'ordre du jour
-
 La convocation d'urgence n'est pas admise pour les scrutins.
-
-Art. 80 1 Les ayants droit au vote ne peuvent prendre de décision définitive
-que sur les objets mentionnés dans la convocation.
 
 21
 
 190.11
 
+G. Portée de
+l'ordre du jour
+
+Art. 80 1 Les ayants droit au vote ne peuvent prendre de décision définitive
+que sur les objets mentionnés dans la convocation.
 2
 
 Une assemblée convoquée en application de l'article 78 peut délibérer sur
@@ -1355,6 +1372,10 @@ A. Institution
 
 Art. 85 La commune a la faculté d'instituer un conseil général.
 
+22
+
+190.11
+
 B. Prescriptions
 communales
 
@@ -1364,10 +1385,6 @@ l'organisation du conseil général.
 2
 
 Le nombre des membres ne peut être inférieur à vingt et un.15)
-
-22
-
-190.11
 
 III. Le conseil communal
 A. Attributions
@@ -1415,6 +1432,10 @@ sont notamment admises que dans la mesure et pour aussi longtemps que le
 trouble apporté à l'ordre et à la tranquillité publics ou la mise en danger des
 personnes ou des choses ne peuvent être empêchés ou écartés par des
 moyens moins accusés.
+23
+
+190.11
+
 B. Transmission
 d'affaires
 
@@ -1422,10 +1443,6 @@ Art. 91 Le règlement communal peut confier à une commission du conseil, à
 certains des ses membres ou à des fonctionnaires déterminés la liquidation
 de certaines affaires ou de groupes d'affaires que la loi attribue au conseil
 communal ou à son président.
-
-23
-
-190.11
 
 C. Nombre des
 membres
@@ -1471,8 +1488,12 @@ Art. 96 Le règlement communal fixe les attributions, le nombre des membres,
 la durée des fonctions, l'organisation et l'ordre des délibérations des
 commissions, pour autant qu'il n'existe pas de prescriptions cantonales à ce
 sujet.
-SECTION 3 : Les commissions spéciales
 
+24
+
+190.11
+
+SECTION 3 : Les commissions spéciales
 A. Institution
 
 Art. 97 Les ayants droit au vote, le conseil général ou le conseil communal
@@ -1483,10 +1504,6 @@ B. Pouvoirs
 
 Art. 98 1 Les commissions spéciales peuvent être autorisées à disposer de
 crédits ou à conclure des actes juridiques déterminés.
-24
-
-190.11
-
 2
 
 Pour le surplus, elles n’ont pas pouvoir de décision; leurs attributions se
@@ -1526,6 +1543,9 @@ Art. 102 1 Les attributions des communes bourgeoises sont les suivantes :
 a) la promesse ou l'octroi de la qualité de membre de la bourgeoisie;
 b) le rôle des bourgeois et l'établissement des actes d'origine à l'intention de
 leurs membres;
+25
+
+190.11
 c) l'administration de leurs biens;
 d) l'exercice des attributions qui leur sont confiées par des lois spéciales.
 2
@@ -1533,15 +1553,12 @@ d) l'exercice des attributions qui leur sont confiées par des lois spéciales.
 Dans la gestion et l'utilisation de sa fortune, ainsi que du produit de cette
 dernière, la commune bourgeoise prendra en considération les besoins de la
 commune municipale.
+
 3
 
 Elle peut, par la voie de ses règlements, se charger d'autres attributions
 répondant aux nécessités locales et qui ne sont pas assurées par la
 commune municipale ou par ses sections.
-
-25
-
-190.11
 
 C. Utilisation de
 la fortune
@@ -1593,23 +1610,21 @@ A. Formation
 
 Art. 107 1 La commune mixte naît de la fusion de la commune municipale
 avec une ou plusieurs communes bourgeoises existant sur son territoire.
+26
+
+190.11
+
 2
 
 La fusion est possible en tout temps. Elle exige des décisions concordantes
 des ayants droit au vote des communes intéressées; elle déploie ses effets
 dès l'approbation du règlement d'organisation de la commune mixte par le
 Gouvernement.
-
 B. Position
 juridique
 
 Art. 108 1 La commune mixte se substitue à la commune municipale et à la
 commune bourgeoise.
-
-26
-
-190.11
-
 2
 
 Elle est soumise aux mêmes prescriptions que la commune municipale et
@@ -1664,6 +1679,9 @@ b) les actes juridiques portant sur la propriété ou d'autres droits réels de
 biens appartenant à la bourgeoisie;
 c) le consentement à donner à des décisions de l'assemblée communale ou
 du conseil communal au sens de l'article 109, alinéa 2, ci-dessus.
+27
+
+190.11
 
 3. Droits de
 proposition du
@@ -1673,12 +1691,8 @@ communal
 Art. 113 Dans les affaires mentionnées à l'article 112, lettre b, ci-dessus, un
 représentant du conseil communal assiste à l'assemblée bourgeoise avec
 voix consultative et droit de proposition.
-
-27
-
-190.11
-
 TITRE CINQUIEME : Les sections de communes
+
 A. Notion
 
 Art. 114 La section de commune est, dans le cadre de la commune
@@ -1729,6 +1743,10 @@ Les règlements de la section doivent être approuvés par le conseil
 communal de la commune générale avant d'être soumis à l'approbation de
 l'Etat.
 
+28
+
+190.11
+
 F. Formation de
 nouvelles
 sections
@@ -1736,10 +1754,6 @@ sections
 Art. 119 1 Le Gouvernement peut, à titre exceptionnel, autoriser la formation
 de nouvelles sections s'il est impossible, du fait des conditions locales,
 d'exercer autrement une attribution communale d'une manière judicieuse.
-
-28
-
-190.11
 2
 
 La formation d'une nouvelle section exige au préalable l'établissement d'un
@@ -1781,15 +1795,14 @@ Art. 123 Le syndicat de communes est une corporation de droit public formée
 de deux ou plusieurs communes en vue de l'accomplissement d'un service ou
 de services déterminés de caractère communal ou régional.
 
-B. Constitution
-
-Art. 124 1 Sous réserve de dispositions contraires d'autres lois, la constitution
-de syndicats est laissée à l'appréciation des communes.
-
 29
 
 190.11
 
+B. Constitution
+
+Art. 124 1 Sous réserve de dispositions contraires d'autres lois, la constitution
+de syndicats est laissée à l'appréciation des communes.
 2
 
 Elle exige qu'un règlement accepté au préalable par toutes les communes
@@ -1843,15 +1856,14 @@ Art. 128 1 Le syndicat perçoit des contributions des communes affiliées, pour
 autant qu'il ne puisse couvrir ses dépenses au moyen d'autres recettes,
 notamment du rendement de ses biens, d'émoluments, charges
 préférentielles ou subsides de l'Etat.
-2
-
-A moins que le règlement syndical n'en dispose autrement, les contributions
-sont fixées en fonction de la force contributive des communes affiliées.
 
 30
 
 190.11
+2
 
+A moins que le règlement syndical n'en dispose autrement, les contributions
+sont fixées en fonction de la force contributive des communes affiliées.
 G. Sortie
 1. Principe
 
@@ -2036,6 +2048,7 @@ Nouvelle teneur selon le ch. II de la loi du 5 juillet 1984, en vigueur depuis l
 33
 
 190.11
+
 12)
 
 RSJU 175.1
@@ -2060,6 +2073,16 @@ Introduit(e) par le ch. l de la loi du 20 octobre 2004, en vigueur depuis le 1er
 Abrogé par le ch. l de la loi du 20 octobre 2004, en vigueur depuis le 1er janvier 2005
 21)
 Nouvelle teneur selon le ch. l de la loi du 26 avril 2006, en vigueur depuis le 1er août 2006
+22)
+Nouvelle teneur selon le ch. XV de l'annexe à la loi du 22 novembre 2006 portant
+application de la loi fédérale sur le partenariat enregistré entre personnes du même sexe
+(RSJU 211.2), en vigueur depuis le 1er janvier 2007
+23)
+Nouvelle teneur selon le ch. Vll de la loi du 22 novembre 2006 modifiant les actes
+législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
+24)
+Introduit par le ch. Vll de la loi du 22 novembre 2006 modifiant les actes législatifs liés à la
+réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
 13)
 
 34
