@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1951/665_663_685"
 title: "Bundesgesetz vom 29. März 1950 über die Trolleybusunternehmen (Trolleybus-Gesetz, TrG)"
 short: "TrG"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1951/665_663_685/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1951-665_663_685-20010101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1951/665_663_685/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1951-665_663_685-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz
 
 744.21
 
-vom 29. März 1950 (Stand am 3. Oktober 2000)
+vom 29. März 1950 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 23, 26, 36, 37bis, 41bis, 64 und 64bis der Bundesverfassung1,2
@@ -34,7 +34,8 @@ Verkehrs, soweit sie Trolleybusfahrzeuge verwenden.
 2 Trolleybus im Sinne dieses Gesetzes ist das motorisch angetriebene
 
 Fahrzeug, welches die zur Bewegung benötigte elektrische Energie aus
-einer Fahrleitung entnimmt und auf öffentlichen Strassen verkehrt, ohne an Schienen gebunden zu sein. In Zweifelsfällen entscheidet der
+einer Fahrleitung entnimmt und auf öffentlichen Strassen verkehrt,
+ohne an Schienen gebunden zu sein. In Zweifelsfällen entscheidet der
 Bundesrat über die Anwendbarkeit dieses Gesetzes.
 3 Vorbehalten bleiben von diesem Gesetz abweichende Bestimmungen
 
@@ -43,7 +44,8 @@ anwendbar sind.
 Art. 2
 Enteignung
 
-Den diesem Gesetz unterstehenden Unternehmungen steht das Enteignungsrecht nach Massgabe des Enteignungsgesetz4 zu.
+Den diesem Gesetz unterstehenden Unternehmungen steht das Enteignungsrecht nach Massgabe des Enteignungsgesetzes vom 20. Juni
+19304 zu.
 
 Verpfändung
 und Zwangsvollstreckung
@@ -56,9 +58,8 @@ Zwangsliquidation von Eisenbahnunternehmungen Anwendung.
 
 AS 1951 665
 1
-[BS 1 3; AS 1958 362, 1973 429, 1985 1026]. Den genannten Bestimmungen
-entsprechen heute die Art. 81, 82, 87, 92, 122 und 123 der BV vom 18. April 1999 (SR
-101).
+[BS 1 3; AS 1958 362, 1973 429, 1985 1026]. Den genannten Bestimmungen entsprechen
+heute die Art. 81, 82, 87, 92, 122 und 123 der BV vom 18. April 1999 (SR 101).
 2
 Fassung gemäss Anhang Ziff. 20 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
 seit 1. Jan. 2001 (SR 272).
@@ -101,18 +102,17 @@ Konzessionsinhabers
 Der Inhaber der Konzession ist berechtigt und verpflichtet, den Betrieb
 gemäss den Bestimmungen dieses Gesetzes und der Konzession auszuüben.
 
-3. Uebertragung
+3. Übertragung
 
-1 Das Departement6
+1 Das Departement6 kann nach Anhörung der Kantonsregierung die
 
 Art. 6
-kann nach Anhörung der Kantonsregierung die
 Konzession oder einzelne damit verbundene Rechte und Pflichten auf
 eine andere Unternehmung übertragen.
+2 Werden
 
-2 Werden einzelne Rechte und Pflichten übertragen, so haftet der In-
-
-haber der Konzession weiterhin für die Erfüllung dieser Verpflichtungen.
+einzelne Rechte und Pflichten übertragen, so haftet der
+Inhaber der Konzession weiterhin für die Erfüllung dieser Verpflichtungen.
 
 III. Aufsicht
 Art. 7
@@ -128,8 +128,8 @@ Das Departement führt die Aufsicht über die Trolleybusunternehmungen. Es kann 
 für den Motorfahrzeugverkehr zuständigen Behörden sind zur Mitwir-
 
 Fassung des zweiten Satzes gemäss Ziff. I 10 des BG vom 18. Juni 1999 über die
-Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS
-1999 3071 3124; BBl 1998 2591).
+Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000
+(AS 1999 3071 3124; BBl 1998 2591).
 Ausdruck gemäss Ziff. I 10 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
 BBl 1998 2591). Diese Änd. ist im ganzen Erlass berücksichtigt.
@@ -140,19 +140,17 @@ Trolleybusunternehmungen
 
 kung heranzuziehen. Der Bundesrat ordnet die Zusammenarbeit der
 beteiligten Behörden.
-Art. 8
+Art. 87
 2. Beschwerde
 
-1 Die Entscheide des Departementes über die Erteilung oder Verweige-
+1 Das
 
-rung, Übertragung sowie Aufhebung der Konzession können sowohl
-von der Unternehmung als auch von der Regierung des beteiligten
-Kantons mit Beschwerde an den Bundesrat angefochten werden.
-2 Gegen Verfügungen
+Beschwerdeverfahren richtet sich nach den allgemeinen
+Bestimmungen über die Bundesrechtspflege.
 
-nachgeordneter Amtsstellen kann bei der Rekurskommission UVEK Beschwerde geführt werden.7
+2 Zur Beschwerde gegen Entscheide des Departements über die Ertei-
 
-3 ...8
+lung oder Verweigerung, Übertragung sowie Aufhebung der Konzession ist auch die Regierung des beteiligten Kantons berechtigt.
 
 IV. Bestimmungen über Bau und Betrieb
 Art. 9
@@ -167,53 +165,49 @@ Art. 10
 2. Elektrizitätsgesetzgebung
 
 Auf die Erstellung, den Unterhalt und Betrieb der elektrischen Anlagen und Einrichtungen finden die Bestimmungen der Bundesgesetzgebung über elektrische Anlagen Anwendung.
+Art. 118
 
 3. Eisenbahngesetzgebung
 a. Plangenehmigung
 
-1
+1 Bauten
 
-Art. 119
-Bauten und Anlagen, die ganz oder überwiegend dem Bau und Betrieb einer Trolleybuslinie dienen (Trolleybusanlagen), dürfen nur mit
-einer Plangenehmigung der Aufsichtsbehörde erstellt oder geändert
-werden.
+und Anlagen, die ganz oder überwiegend dem Bau und
+Betrieb einer Trolleybuslinie dienen (Trolleybusanlagen), dürfen nur
+mit einer Plangenehmigung der Aufsichtsbehörde erstellt oder geändert werden.
 
-2
+2 Das Plangenehmigungsverfahren richtet sich nach dem Eisenbahn-
 
-Das Plangenehmigungsverfahren richtet sich nach dem Eisenbahngesetz vom 20. Dezember 195710.
+gesetz vom 20. Dezember 19579.
+Art. 11a10
+b. Weitere
+Vorschriften
 
 7
-
 8
-9
 
+9
 10
 
-Fassung gemäss Ziff. I 10 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-Aufgehoben durch Ziff. I 10 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591).
+1 Die Unternehmung untersteht den Vorschriften über die Nebenbah-
+
+nen, insbesondere in Bezug auf:
+
+Fassung gemäss Anhang Ziff. 77 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 Fassung gemäss Ziff. I 10 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
 BBl 1998 2591).
 SR 742.101
+Eingefügt durch Ziff. I 10 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+BBl 1998 2591).
 
 3
 
 744.21
 
 Automobilunternehmen und Trolleybusunternehmen
-
-Art. 11a11
-b. Weitere
-Vorschriften
-
-1
-
-Die Unternehmung untersteht den Vorschriften über die Nebenbahnen, insbesondere in Bezug auf:
-
-2
 
 a.
 
@@ -245,7 +239,7 @@ g.
 die Bahnpolizei betreffend die Beförderung von Personen und
 Gütern.
 
-Die Artikel 12–15 bleiben vorbehalten.
+2 Die Artikel 12–15 bleiben vorbehalten.
 
 Art. 12
 4. Motorfahrzeugverkehrsgesetzgebung
@@ -253,7 +247,8 @@ a. Grundsatz
 
 Für die technische Ausrüstung der Fahrzeuge und den Verkehr auf der
 Strasse gelten die Vorschriften der Bundesgesetzgebung über den
-Motorfahrzeugverkehr. Vorbehalten bleiben die in diesem Gesetz genannten Ausnahmen.
+Motorfahrzeugverkehr. Vorbehalten bleiben die in diesem Gesetz
+genannten Ausnahmen.
 
 b. Zulassung
 der Fahrzeuge
@@ -274,21 +269,14 @@ c. Führerausweis
 1 Der Bundesrat erlässt Vorschriften über die Ausbildung und Prüfung
 
 von Trolleybusführern.
-2 Der
+2 Der Führerausweis wird von der zuständigen kantonalen Behörde
 
-Führerausweis wird von der zuständigen kantonalen Behörde
 erteilt.
-
 3 Die Verweigerung und der Entzug von Führerausweisen sind mit der
 
 Begründung der Aufsichtsbehörde mitzuteilen.
-11
 
 4
-
-Eingefügt durch Ziff. I 10 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
 
 Trolleybusunternehmungen
 
@@ -298,17 +286,19 @@ V. Haftpflicht und Versicherung
 Art. 15
 1. Haftpflicht
 
-1 Wird durch den Betrieb eines Trolleybusfahrzeuges ein Mensch ge-
+1 Wird
 
-tötet oder verletzt oder Sachschaden verursacht, so haftet die Unternehmung nach den Bestimmungen des Bundesgesetzes vom 15. März
-193212 über den Motorfahrzeug- und Fahrradverkehr. Dessen Bestimmungen über die Haftpflicht beim Wechsel des Halters finden jedoch
+durch den Betrieb eines Trolleybusfahrzeuges ein Mensch
+getötet oder verletzt oder Sachschaden verursacht, so haftet die Unternehmung nach den Bestimmungen des Bundesgesetzes vom 15. März
+193211 über den Motorfahrzeug- und Fahrradverkehr. Dessen Bestimmungen über die Haftpflicht beim Wechsel des Halters finden jedoch
 keine Anwendung.
-2 Ist die Tötung oder Verletzung oder der Sachschaden durch den Be-
+2 Ist
 
-trieb einer elektrischen Anlage oder die Einwirkung des elektrischen
-Stromes auf das Fahrzeug verursacht, so haftet die Unternehmung
-nach den Bestimmungen des Bundesgesetzes vom 24. Juni 190213 betreffend die Schwach- und Starkstromanlagen.
-3 ...14
+die Tötung oder Verletzung oder der Sachschaden durch den
+Betrieb einer elektrischen Anlage oder die Einwirkung des elektrischen Stromes auf das Fahrzeug verursacht, so haftet die Unternehmung nach den Bestimmungen des Bundesgesetzes vom 24. Juni
+190212 betreffend die Schwach- und Starkstromanlagen.
+
+3 ...13
 
 Art. 16
 2. Versicherung
@@ -329,17 +319,17 @@ den, als die Versicherung besteht. Der Versicherer ist verpflichtet, das
 Aussetzen oder Aufhören der Versicherung der Aufsichtsbehörde zu
 melden.
 
+11
+
 12
-
 13
-14
 
-[BS 7 595 614; AS 1948 531, 1949 II 1491 Art. 4, AS 1959 679 Art. 107 Abs. 31960
-1157 Art. 28 Abs. 1 Ziff. 1, 1308 Art. 4 Abs. 6, 1962 1364 Art. 99 Abs. 3,]. Heute: nach
-den Bestimmungen des Strassenverkehrsgesetzes (SR 741.01).
+[BS 7 595 614; AS 1948 531, 1949 II 1491 Art. 4, AS 1959 679 Art. 107 Abs. 3,
+1960 1157 Art. 28 Abs. 1 Ziff. 1, 1308 Art. 4 Abs. 6, 1962 1364 Art. 99 Abs. 3]. Heute:
+nach den Bestimmungen des Strassenverkehrsgesetzes (SR 741.01).
 SR 734.0
-Aufgehoben durch Anhang Ziff. 20 des Gerichtsstandsgesetzes vom 24. März 2000 (SR
-272).
+Aufgehoben durch Anhang Ziff. 20 des Gerichtsstandsgesetzes vom 24. März 2000
+(SR 272).
 
 5
 
@@ -353,61 +343,60 @@ Art. 17
 Aufhebung der
 Konzession
 
-1 ...15
-2 Bei schwerer oder wiederholter Zuwiderhandlung gegen dieses Ge-
+1 ...14
+2 Bei
 
-setz, seine Vollziehungsvorschriften und gegen die Bestimmungen der
-Konzession, oder, wenn die Konzession gegenstandslos geworden ist,
-kann das Departement die Konzession ohne Entschädigung an den Inhaber aufheben. Die Kantonsregierung ist vorher anzuhören.
+schwerer oder wiederholter Zuwiderhandlung gegen dieses
+Gesetz, seine Vollziehungsvorschriften und gegen die Bestimmungen
+der Konzession, oder, wenn die Konzession gegenstandslos geworden
+ist, kann das Departement die Konzession ohne Entschädigung an den
+Inhaber aufheben. Die Kantonsregierung ist vorher anzuhören.
 Art. 18
 
 2. Vergehen und
 Übertretungen
 
-Die Strafbestimmungen des Bundesgesetzes vom 15. März 193216
+Die Strafbestimmungen des Bundesgesetzes vom 15. März 193215
 über den Motorfahrzeug- und Fahrradverkehr finden Anwendung, mit
-Ausnahme derjenigen über das Fahren ohne Fahrzeugausweis und
-über das Kontrollschild.
+Ausnahme derjenigen über das Fahren ohne Fahrzeugausweis und über
+das Kontrollschild.
 
 VII. Übergangs- und Schlussbestimmungen
 Art. 19
-Uebergangsbestimmungen
+Übergangsbestimmungen
 
 1 Dieses Gesetz findet auch Anwendung auf vor seinem Inkrafttreten
 
 konzessionierte Trolleybusunternehmungen. Soweit nötig, sind die
-Konzessionen innert drei Jahren den gesetzlichen Bestimmungen anzupassen.
+Konzessionen innert drei Jahren den gesetzlichen Bestimmungen
+anzupassen.
 2 Der Bundesrat ist ermächtigt, bei neuen technischen Erscheinungen
 
 bei Trolleybusfahrzeugen diejenigen Massnahmen zu treffen, die sich
 bis zur gesetzlichen Regelung als notwendig erweisen.
-Art. 19a 17
-Uebergangsbestimmungen
+Art. 19a16
+Übergangsbestimmungen
 zur Änderung
 vom 18. Juni
 1999
 
+14
 15
-16
 
-17
+16
 
 6
 
-1
+1 Gesuche, die bei Inkrafttreten dieser Änderung hängig sind, werden
 
-Gesuche, die bei Inkrafttreten dieser Änderung hängig sind, werden
 nach neuem Verfahrensrecht beurteilt.
+2 Auf hängige Beschwerden ist das alte Verfahrensrecht anwendbar.
 
-2
-
-Auf hängige Beschwerden ist das alte Verfahrensrecht anwendbar.
-
-Aufgehoben durch Art. 96 Abs. 1 Ziff. 9 des Eisenbahngesetzes vom 20. Dez. 1957 (SR
-742.101).
+Aufgehoben durch Art. 96 Abs. 1 Ziff. 9 des Eisenbahngesetzes vom 20. Dez. 1957
+(SR 742.101).
 [BS 7 595 614; AS 1948 531, 1949 II 1491 Art. 4, 1959 679 Art. 107 Abs. 3, 1960 1157
-Art. 28 Abs. 1 Ziff. 1, 1308 Art. 4 Abs. 6, AS 1962 1364 Art. 99 Abs. 3,]. Heute: Die
-Strafbestimmungen des BG vom 19. Dez. 1958 über den Strassenverkehr (SR 741.01).
+Art. 28 Abs. 1 Ziff. 1, 1308 Art. 4 Abs. 6, AS 1962 1364 Art. 99 Abs. 3]. Heute:
+Die Strafbestimmungen des BG vom 19. Dez. 1958 über den Strassenverkehr (SR 741.01).
 Eingefügt durch Ziff. I 10 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
 BBl 1998 2591).
@@ -421,13 +410,14 @@ Inkrafttreten
 und Vollzug
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens und erlässt
-die Vollziehungsvorschriften. Er hört vor dem Erlass die für den Motorfahrzeugverkehr zuständigen Behörden und die konzessionierten
+die Vollziehungsvorschriften. Er hört vor dem Erlass die für den
+Motorfahrzeugverkehr zuständigen Behörden und die konzessionierten
 Unternehmungen an.
-Datum des Inkrafttretens: 20. Juli 195118
+Datum des Inkrafttretens: 20. Juli 195117
 
-18
+17
 
-BRB vom 6. Juli 1951 (AS 1951 670)
+BRB vom 6. Juli 1951 (AS 1951 670).
 
 7
 
