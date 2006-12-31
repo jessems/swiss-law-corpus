@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2588_2588_2588"
 title: "Loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées (LHES)"
 short: "LHES"
 lang: "fr"
-version: "2005-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2588_2588_2588/20051005/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2588_2588_2588-20051005-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2588_2588_2588/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2588_2588_2588-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les hautes écoles spécialisées
 414.71
 
 (LHES)
-du 6 octobre 1995 (Etat le 4 octobre 2005)
+du 6 octobre 1995 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 27, al. 1, 27quater, al. 2, 27sexies et 34ter, al. 1, let. g, de la constitution1,2
@@ -31,9 +31,8 @@ Art. 1
 
 Champ d’application et objet
 
-1 La
+1 La Confédération encourage la création et le développement de hautes écoles
 
-Confédération encourage la création et le développement de hautes écoles
 spécialisées dans les domaines d’études suivants:
 a.
 
@@ -81,7 +80,8 @@ linguistique appliquée.5
 
 RO 1996 2588
 1
-[RS 1 3; RO 1964 93, 1973 1051]. Aux dispositions mentionnées correspondent actuellement les art. 63, 64 et 66 de la cst. du 18 avril 1999 (RS 101).
+[RS 1 3; RO 1964 93, 1973 1051]. Aux dispositions mentionnées correspondent
+actuellement les art. 63, 64 et 66 de la Constitution du 18 avril 1999 (RS 101).
 2
 Nouvelle teneur selon le ch. I de LF du 8 oct. 1999, en vigueur depuis le 1er juin 2002
 (RO 2002 953 954; FF 1999 271).
@@ -91,7 +91,7 @@ FF 1994 III 777
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 5 oct. 2005
 (RO 2005 4635 4643; FF 2004 117).
 5
-Voir aussi les disp. fin. mod. 17.12.2004, avant l'annexe.
+Voir aussi les disp. fin. mod. 17.12.2004, avant l’annexe.
 
 1
 
@@ -125,9 +125,9 @@ Art. 1a
 
 Collaboration
 
-1 De concert avec les cantons, la Confédération œuvre, aux niveaux national et ré-
+1 De concert avec les cantons, la Confédération œuvre, aux niveaux national et
 
-gional, à la répartition des tâches et à la collaboration dans l’ensemble du domaine
+régional, à la répartition des tâches et à la collaboration dans l’ensemble du domaine
 des hautes écoles; elle tient compte pour cela de la coopération internationale. A cet
 effet, elle coopère avec les cantons, les organes responsables des hautes écoles
 spécialisées et leurs organes communs.
@@ -146,9 +146,9 @@ Encouragement de la perméabilité
 1 Les dispositions sur les hautes écoles spécialisées garantissent la plus grande per-
 
 méabilité possible tant entre elles qu’avec les autres domaines du système éducatif.
-2 Les expériences, professionnelles ou non, la formation spécialisée et la culture gé-
+2 Les expériences, professionnelles ou non, la formation spécialisée et la culture
 
-nérale acquises en dehors des voies de formation habituelles sont prises en compte
+générale acquises en dehors des voies de formation habituelles sont prises en compte
 de manière appropriée.
 
 Section 2
@@ -163,7 +163,7 @@ Les hautes écoles spécialisées sont des établissements de formation de nivea
 
 2
 
-Hautes écoles spécialisées - LF
+Hautes écoles spécialisées – LF
 
 Art. 3
 
@@ -176,9 +176,7 @@ Tâches
 sanctionné par un diplôme et préparant à l’exercice d’activités professionnelles qui
 requièrent l’application de connaissances et de méthodes scientifiques, ainsi que,
 selon le domaine, d’aptitudes créatrices et artistiques.6
-2 En complément aux études sanctionnées par le diplôme, elles proposent des mesu-
-
-res de perfectionnement professionnel.
+2 En complément aux études sanctionnées par le diplôme, elles proposent des mesures de perfectionnement professionnel.
 3 Dans leur domaine d’activité, elles se chargent de travaux de recherche-dévelop-
 
 pement et fournissent des prestations à des tiers.
@@ -209,8 +207,9 @@ par le diplôme de bachelor au terme du premier cycle et le diplôme de master a
 terme du deuxième cycle.
 2 En cycle bachelor, les hautes écoles spécialisées transmettent aux étudiants une
 
-formation générale et des connaissances fondamentales et les préparent, en règle générale, à un diplôme attestant leur qualification professionnelle. Cette formation les
-rend notamment aptes à:
+formation générale et des connaissances fondamentales et les préparent, en règle
+générale, à un diplôme attestant leur qualification professionnelle. Cette formation
+les rend notamment aptes à:
 
 6
 7
@@ -302,11 +301,6 @@ le cadre des hautes écoles spécialisées.
 
 3 Le Département fédéral de l’économie (département) fixe:
 
-9
-10
-
-4
-
 a.
 
 les conditions d’admission supplémentaires qui peuvent être prévues;
@@ -320,20 +314,25 @@ c.
 les objectifs pédagogiques de l’expérience du monde du travail d’une année
 dans les divers domaines d’étude.
 
+4 L’admission en cycle master dans une haute école spécialisée requiert l’obtention
+
+préalable du diplôme de bachelor ou d’un diplôme équivalent d’une haute école. Les
+hautes écoles spécialisées peuvent fixer des conditions d’admission supplémentaires.
+9
+10
+
+4
+
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 5 oct. 2005
 (RO 2005 4635 4643; FF 2004 117).
 Non publiées au RO, ces décisions peuvent être obtenues auprès de l’Office fédéral de la
 formation professionnelle et de la technologie (OFFT), Effingerstrasse 27, 3003 Berne
 et consultées sur le site www.bbt.admin.ch.
 
-Hautes écoles spécialisées - LF
+Hautes écoles spécialisées – LF
 
 414.71
 
-4 L’admission en cycle master dans une haute école spécialisée requiert l’obtention
-
-préalable du diplôme de bachelor ou d’un diplôme équivalent d’une haute école. Les
-hautes écoles spécialisées peuvent fixer des conditions d’admission supplémentaires.
 5 Les études déjà effectuées sont prises en compte lors du passage d’une haute école
 
 spécialisée à une autre.
@@ -433,9 +432,7 @@ les établissements de recherche et de développement universitaires.
 
 l’exploitation des résultats des projets de recherche brevetables ou non brevetables
 qui sont cofinancés par les pouvoirs publics.17
-4 Les hautes écoles spécialisées soutiennent l’exploitation des résultats de la recher-
-
-che.18
+4 Les hautes écoles spécialisées soutiennent l’exploitation des résultats de la recherche.18
 5 Si l’école ou le partenaire contractuel n’exploite pas les résultats dans les deux ans
 
 qui suivent la fin du projet, les droits d’exploitation doivent être proposés aux institutions qui ont soutenu le projet de manière déterminante.19
@@ -476,7 +473,7 @@ Introduit par le ch. I de LF du 8 oct. 1999, en vigueur depuis le 1er juin 2002
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 5 oct. 2005
 (RO 2005 4635 4643; FF 2004 117).
 
-Hautes écoles spécialisées - LF
+Hautes écoles spécialisées – LF
 
 Art. 1221
 
@@ -590,9 +587,9 @@ Conseil fédéral fixe les objectifs des hautes écoles spécialisées.
 2 La Confédération et les cantons fixent par convention les principes qui régissent
 
 l’offre d’études sanctionnées par un diplôme.
-3 Le département détermine les filières d’études ainsi que leur désignation, et les at-
+3 Le département détermine les filières d’études ainsi que leur désignation, et les
 
-tribue aux différents domaines d’études.
+attribue aux différents domaines d’études.
 4 Il entend au préalable les cantons, les organes responsables des hautes écoles spé-
 
 cialisées et leurs organes communs.
@@ -615,7 +612,7 @@ Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 5
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 5 oct. 2005
 (RO 2005 4635 4643; FF 2004 117).
 
-Hautes écoles spécialisées - LF
+Hautes écoles spécialisées – LF
 
 Art. 17a26
 
@@ -649,7 +646,7 @@ Indemnités allouées aux hautes écoles spécialisées
 1 Dans les limites des crédits alloués, la Confédération verse des indemnités pour les
 
 investissements et l’exploitation des hautes écoles spécialisées de droit public qui
-sont conformes à la présente loi et aux ordonnances fédérales pertinentes. 27
+sont conformes à la présente loi et aux ordonnances fédérales pertinentes.27
 2 Des subventions fédérales ne sont allouées que si la haute école spécialisée con-
 
 cernée:
@@ -670,7 +667,7 @@ d.
 
 est organisée de manière adéquate.
 
-3 ... 28
+3 ...28
 4 En règle générale, une subvention fédérale n’est allouée que si le canton où l’école
 
 a son siège ou l’organe responsable accorde une contribution appropriée.
@@ -683,8 +680,8 @@ Introduit par le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 5 oct. 20
 (RO 2005 4635 4643; FF 2004 117).
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 5 oct. 2005
 (RO 2005 4635 4643; FF 2004 117).
-Abrogé par le ch. I de la LF du 17 déc. 2004, avec effet au 5 oct. 2005 (RO 2005 4635
-4643; FF 2004 117).
+Abrogé par le ch. I de la LF du 17 déc. 2004, avec effet au 5 oct. 2005
+(RO 2005 4635 4643; FF 2004 117).
 
 9
 
@@ -731,47 +728,44 @@ poursuivre leur formation à l’étranger.
 
 Section 5
 
-Dispositions pénales
+Dispositions pénales31
 
 Art. 22
 1 Quiconque usurpe un titre au sens des art. 7, al. 4, ou 8, al. 3, est puni des arrêts ou
 
-de l’amende.31
-2 Sera puni des arrêts ou de l’amende quiconque, sans autorisation, dirige une école
-
-sous le nom de haute école spécialisée ou lui confère une telle appellation au sens de
-la présente loi (art. 14).
+de l’amende.32
 
 29
 30
 31
 
+32
+
 10
 
 Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2003
 (RO 2002 953 954; FF 1999 271).
-Abrogé par le ch. I de la LF du 17 déc. 2004, avec effet au 5 oct. 2005 (RO 2005 4635
-4643; FF 2004 117).
+Abrogé par le ch. I de la LF du 17 déc. 2004, avec effet au 5 oct. 2005
+(RO 2005 4635 4643; FF 2004 117).
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 5 oct. 2005
 (RO 2005 4635 4643; FF 2004 117).
 
-Hautes écoles spécialisées - LF
+Hautes écoles spécialisées – LF
 
 414.71
 
+2 Sera puni des arrêts ou de l’amende quiconque, sans autorisation, dirige une école
+
+sous le nom de haute école spécialisée ou lui confère une telle appellation au sens de
+la présente loi (art. 14).
 3 L’infraction est également punissable si elle a été commise par négligence.
 4 La poursuite pénale incombe aux cantons.
 
-Section 5a32 Voies de droit
+Section 5a33 ...
 Art. 22a
-1 Les décisions du département et de l’Office fédéral de la formation professionnelle
-et de la technologie (office) ainsi que les décisions sur recours de l’office peuvent
-faire l’objet d’un recours auprès de la Commission de recours DFE. Les décisions
-prises par des tiers auxquels des tâches ont été confiées en vertu de l’art. 7, al. 5,
-peuvent faire l’objet d’un recours auprès de l’office.
-2 Au surplus, la procédure est régie par les dispositions générales de la procédure
-
-administrative fédérale.
 
 Section 6
 
@@ -805,28 +799,17 @@ c.
 de se prononcer régulièrement sur la conformité aux conditions requises des
 hautes écoles spécialisées;
 
-d.33 de se prononcer sur les demandes d’accréditation et sur la délégation à des
+d.34 de se prononcer sur les demandes d’accréditation et sur la délégation à des
 tiers de l’examen des demandes d’accréditation ou de l’accréditation;
+
+33
+
+34
+35
+
 e.
 
-32
-33
-34
-
-... 34
-
-Introduite par le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 5 oct. 2005
-(RO 2005 4635 4643; FF 2004 117).
-Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 5 oct. 2005
-(RO 2005 4635 4643; FF 2004 117).
-Abrogée par le ch. I de la LF du 17 déc. 2004, avec effet au 5 oct. 2005 (RO 2005 4635
-4643; FF 2004 117).
-
-11
-
-414.71
-
-Haute école
+...35
 
 f.
 
@@ -837,7 +820,20 @@ g.
 
 de donner au département compétent son préavis sur les plans de développement des hautes écoles spécialisées;
 
+Introduite par le ch. I de la LF du 17 déc. 2004 (RO 2005 4635; FF 2004 117).
+Abrogée par le ch. 37 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 5 oct. 2005
+(RO 2005 4635 4643; FF 2004 117).
+Abrogée par le ch. I de la LF du 17 déc. 2004, avec effet au 5 oct. 2005
+(RO 2005 4635 4643; FF 2004 117).
+
+11
+
+414.71
 h.
+
+Haute école
 
 de conseiller le département compétent dans la définition des conditions
 d’admission.
@@ -858,7 +854,7 @@ nues changent de statut pour obtenir celui de haute école spécialisée et dét
 modification en conséquence des titres décernés jusqu’à ce jour par ces établissements.
 2 Les art. 59, 60 et 64, al. 1, let. d, de la loi fédérale du 19 avril 1978 sur la formation
 
-professionnelle35 sont abrogés après une période transitoire de cinq ans à compter de
+professionnelle36 sont abrogés après une période transitoire de cinq ans à compter de
 la date d’entrée en vigueur de la présente loi.
 Art. 26
 
@@ -867,24 +863,9 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er octobre 199636
+Date de l’entrée en vigueur: 1er octobre 199637
 
-35
-
-36
-
-12
-
-[RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 al. 3, 1991 857 appendice ch. 4,
-1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 annexe ch. 1, 1998 1822 art. 2,
-1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe ch. I 1]
-ACF du 11 sept. 1996 (RO 1996 2595)
-
-Hautes écoles spécialisées - LF
-
-414.71
-
-Dispositions transitoires de la modification du 17 décembre 200437
+Dispositions transitoires de la modification du 17 décembre 200438
 A
 Etudes sanctionnées par un diplôme selon l’ancien droit
 1 Pendant huit ans au plus après l’entrée en vigueur de la modification du 17 décem-
@@ -893,7 +874,26 @@ bre 2004 de la présente loi, les hautes écoles spécialisées offrent aux étu
 ont commencé leurs études avant l’entrée en vigueur de cette modification la possibilité de poursuivre des études sanctionnées par un diplôme selon l’ancien droit.
 2 Les hautes écoles spécialisées peuvent proposer des cycles d’études sanctionnées
 
-par un diplôme selon l’ancien droit pendant deux ans au plus après l’entrée en vigueur de la modification du 17 décembre 2004 de la présente loi.
+par un diplôme selon l’ancien droit pendant deux ans au plus après l’entrée en
+vigueur de la modification du 17 décembre 2004 de la présente loi.
+
+36
+
+37
+38
+
+12
+
+[RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 al. 3, 1991 857 appendice ch. 4,
+1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 annexe ch. 1, 1998 1822 art. 2,
+1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe ch. I 1]
+ACF du 11 sept. 1996 (RO 1996 2595)
+RO 2005 4635 4643; FF 2004 117
+
+Hautes écoles spécialisées – LF
+
+414.71
+
 B
 Reconnaissance des diplômes et port des titres
 1 Les règles suivantes s’appliquent aux domaines d’études mentionnés à l’art. 1,
@@ -903,7 +903,8 @@ a.
 
 les diplômes délivrés par les hautes écoles spécialisées et les titres reconnus
 par les conférences des directeurs cantonaux compétentes avant l’entrée en
-vigueur de la modification du 17 décembre 2004 de la présente loi, sont réputés reconnus par la Confédération;
+vigueur de la modification du 17 décembre 2004 de la présente loi, sont
+réputés reconnus par la Confédération;
 
 b.
 
@@ -919,17 +920,6 @@ attribués selon l’ancien droit; le département règle les modalités.
 
 d’une haute école spécialisée ou entamé des études dans une haute école spécialisée
 avant l’entrée en vigueur de la modification du 17 décembre 2004 de la présente loi.
-
-37
-
-RO 2005 4635 4643; FF 2004 117
-
-13
-
-414.71
-
-Haute école
-
 C
 Aides financières
 1 Dans les domaines d’études prévus à l’art. 1, al. 1, let. g à k, la Confédération
@@ -960,15 +950,16 @@ la filière d’études est organisée de manière adéquate.
 
 à l’art. 19, al. 2.
 
-14
-
-Hautes écoles spécialisées - LF
+13
 
 414.71
+
+Haute école
+
 Annexe
 
 Modification du droit en vigueur
-1. Loi fédérale du 19 avril 1978 sur la formation professionnelle38
+1. Loi fédérale du 19 avril 1978 sur la formation professionnelle39
 Art. 29, al. 1, première phrase
 ...
 Art. 29a
@@ -986,25 +977,23 @@ Art. 61, al. 1
 Art. 64, al. 2, let. g
 ...
 
-38
+39
+
+14
 
 [RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 al. 3, 1991 857 appendice ch. 4,
 1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2, 1998 1822 art. 2,
 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe ch. I 1]
 
-15
+Hautes écoles spécialisées – LF
 
 414.71
 
-Haute école
-
-2. Loi du 3 octobre 1951 sur l’agriculture39
+2. Loi du 3 octobre 1951 sur l’agriculture40
 Art. 10e
 ...
 
-39
-
-16
+40
 
 [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1971 1461 disp. fin. trans. tit. X,
 art. 6 ch. 7, 1974 763, 1975 1088, 1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676
@@ -1012,3 +1001,11 @@ annexe ch. 6, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 857 appendic
 2611, 1992 1860 art. 75 ch.5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080
 annexe ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1997 1187 1190,
 1998 1822 art. 15. RO 1998 3033 annexe let. c]
+
+15
+
+414.71
+
+16
+
+Haute école
