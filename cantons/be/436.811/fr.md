@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.811"
 title: "Verordnung über die Berner Fachhochschule"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/113701/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/113720/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20975"
 format: "pdf"
 ---
@@ -63,7 +63,10 @@ Confédération est régie par les dispositions de la Confédération.
 2 La reconnaissance des diplômes et des titres délivrés dans les filières d’études qui ne sont pas
 
 réglementées par la Confédération est régie par l’accord intercantonal du 18 février 1993 sur la
-reconnaissance des diplômes de fin d’études [RSB 439.18].
+reconnaissance des diplômes de fin d’études [Abrogé par AGC du 31. 1. 2007 concernant l'adhésion du
+canton de Berne à l'accord intercantonal sur la reconnaissance des diplômes de fin d'études (Accord sur la
+reconnaissance des diplômes); RSB 439.18].
+
 Art. 4
 Recherche et développement et contrats de prestation de service
 1 Le recteur ou la rectrice et les responsables de département peuvent conclure avec des tiers du secteur
@@ -76,6 +79,7 @@ approuvés par le recteur ou la rectrice.
 
 canton, il doit être approuvé par le recteur ou la rectrice, sous réserve des compétences en matière
 d’autorisation de dépenses visées à l’article 10 de l’ordonnance du 15 octobre 2003 sur le compte spécial
+
 de la Haute école spécialisée bernoise [RSB 621.13].
 4 Sauf convention contraire, les biens matériels et immatériels financés dans le cadre des mandats
 
@@ -133,8 +137,8 @@ Le Service de conseil des hautes écoles bernoises fournit conseils et informati
 souhaitent être assistées dans l’organisation des études ou de leur carrière, améliorer leur méthode
 d’apprentissage ou d’enseignement, ou surmonter des difficultés personnelles.
 3.2 Personnel
-3.2.1 Dispositions générales
 
+3.2.1 Dispositions générales
 Art. 11
 Catégories
 1 Le personnel se compose
@@ -214,8 +218,8 @@ enseignantes par la Direction de l’instruction publique.
 collaborateurs et collaboratrices par le supérieur ou la supérieure hiérarchique.
 3.2.2 Enseignants et enseignantes
 Art. 16
-Lieu d’affectation
 
+Lieu d’affectation
 1 Le lieu d’affectation des enseignants et des enseignantes est fixé lors de l’engagement.
 2 Les enseignants et les enseignantes peuvent être tenus de travailler dans d’autres lieux de la Haute
 
@@ -281,6 +285,7 @@ Temps de travail
 1 Le temps de travail annuel des enseignants et des enseignantes correspond en principe à celui du
 
 personnel de l’administration cantonale bernoise.
+
 2 Les enseignants et les enseignantes consacrent en règle générale 80 pour cent de leur temps à
 
 l’enseignement et 20 pour cent à la recherche. [Teneur du 28. 6. 2006]
@@ -302,6 +307,27 @@ taux d’occupation.
 
 temps de travail annuel, c’est le taux d’occupation effectif actuel à l’intérieur de la fourchette qui est
 déterminant.
+Art. 22b [Introduit le 13. 9. 2006]
+Indemnisation financière du solde de vacances
+Le recteur ou la rectrice peut, sur proposition du ou de la responsable de département compétente
+autoriser cas par cas l’indemnisation financière d’un solde de vacances si
+a
+
+celui-ci résulte d’un mandat de tiers,
+
+b
+
+des raisons de service empêchent la personne de prendre ces vacances,
+
+c
+
+un transfert au compte épargne-temps conformément à l’article 160a OPers [RSB 153.011.1]
+n’est pas opportun, et
+
+d
+
+l’indemnité peut être financée par des fonds de tiers.
+
 Art. 23
 Titre
 1 Les enseignants et les enseignantes dont le degré d’occupation dépasse 50 pour cent sont en droit de
@@ -348,7 +374,6 @@ envisagé et sur les accords passés avec le ou la responsable de département.
 3 Une fois le congé terminé, il doit faire l’objet d’un rapport transmis par la voie de service au recteur ou à
 
 la rectrice.
-
 Art. 27
 3. Conditions
 1 Les conditions d’octroi d’un congé de recherche ou de formation sont
@@ -411,6 +436,7 @@ Activités annexes dans le domaine de spécialité
 1 Sont considérées comme activités annexes dans le domaine de spécialité les activités qui s’inscrivent
 
 dans le cadre du mandat prévu dans la décision d’engagement de l’enseignant ou de l’enseignante
+
 concernée mais qui ne sont pas directement liées à l’accomplissement de ce mandat et qui sont exercées
 pour l’essentiel par la personne elle-même.
 2 Constituent des activités annexes dans le domaine de spécialité notamment
@@ -428,7 +454,6 @@ d’administratrice ou des arbitrages.
 Art. 31
 2. Activités annexes généralement autorisées
 Les activités annexes suivantes sont généralement autorisées:
-
 a
 
 mandats d’enseignement dans d’autres hautes écoles suisses, s’ils ne représentent pas plus de
@@ -487,6 +512,7 @@ Art. 35
 6. Assurance
 Il incombe à l’enseignant ou l’enseignante exerçant une activité annexe de s’assurer contre les risques
 inhérents à cette activité.
+
 Art. 36
 7. Indemnité pour l’utilisation de l’infrastructure
 1 Quiconque utilise l’infrastructure de la Haute école spécialisée bernoise pour l’exercice d’activités
@@ -638,7 +664,6 @@ Résiliation de l’engagement
 doivent être respectés, étant entendu que tout engagement financé par les ressources ordinaires de la
 Haute école spécialisée bernoise ayant immédiatement précédé un engagement financé par des
 contributions de tiers est pris en compte dans le calcul de la durée de l’engagement:
-
 a
 
 lorsque l’engagement a duré un an au maximum: un mois;
@@ -697,6 +722,7 @@ d’études proposée figure dans l’annexe 1.
 Art. 50
 2. Maturité gymnasiale
 Est admis sans examen aux études de bachelor [Teneur du 28. 6. 2006] quiconque
+
 a
 
 possède une maturité gymnasiale reconnue par la Confédération et
@@ -775,6 +801,7 @@ peut être acquise dans une entreprise ou une école de métiers.
 2 Une expérience professionnelle est considérée comme réglementée et sanctionnée par une qualification
 
 lorsqu’elle est documentée par le candidat ou la candidate sur la base d’un rapport et attestée par
+
 l’employeur.
 3 Le recteur ou la rectrice édicte des dispositions d’exécution relatives à l’expérience professionnelle
 
@@ -921,7 +948,6 @@ Art. 66
 1 L’année d’études commence le 1er septembre et se termine le 31 août de l’année suivante. Elle se
 
 décompose en deux semestres.
-
 2 Au sein de la Haute école spécialisée bernoise, la structure de l’année d’études est en principe uniforme
 
 et tient compte des efforts de coordination interrégionale. Les besoins particuliers de chaque département
@@ -978,7 +1004,6 @@ Examen d’admission
 
 Art. 71a [Introduit le 28. 6. 2006]
 Taxe pour l’examen d’aptitude
-
 La taxe prélevée pour l’examen d’aptitude des candidats et candidates organisé avant l’admission s’élève
 à
 a
@@ -991,7 +1016,6 @@ b
 
 Art. 72
 Taxe pour les études de bachelor et de master [Teneur du 28. 6. 2006]
-Etudes sanctionnées par un diplôme
 1 La taxe prélevée pour les études de bachelor et de master [Teneur du 28. 6. 2006] se monte à 600 francs
 
 par semestre.
@@ -1033,6 +1057,7 @@ compris les coûts indirects.
 3 Le ou la responsable du cours de formation continue fixe le montant de la taxe avec le ou la
 
 responsable de département.
+
 Art. 77
 Auditeurs et auditrices
 Les auditeurs et les auditrices sont des personnes qui fréquentent certains cours pour lesquels elles
@@ -1040,7 +1065,6 @@ manifestent un intérêt. Elles s’acquittent de 100 francs par heure de cours 
 Art. 78
 Tarifs des prestations de service de droit public
 L’approbation des tarifs fixés pour les prestations de service de droit public est dévolue à la Direction de
-
 l’instruction publique.
 5.3 Pour mille du salaire
 Art. 79 [Teneur du 13. 4. 2005]
@@ -1093,6 +1117,7 @@ l’approbation de la Direction de l’instruction publique. Celui-ci fixe en pa
 commission ainsi que l’indemnisation du président ou de la présidente et des autres membres.
 7. Dispositions transitoires et dispositions finales
 Art. 83
+
 1 Le transfert de l’ancien au nouveau système de rémunération conformément à l’article 18 en corrélation
 
 avec l’article 66, alinéas 1 à 3 LHESB [RSB 435.411] s’applique à tous les rapports de service au 1er
@@ -1102,7 +1127,6 @@ décembre 2004.
 dans le cadre des décisions d’engagement actuelles, sur la base du degré d’occupation déterminant le 30
 novembre 2004, allégement horaire pour raison d’âge non compris.
 Art. 84
-
 Modification d’actes législatifs
 Les actes législatifs suivants sont modifiés:
 1. Ordonnance du 12 mai 1993 sur les statut général de la fonction publique (Ordonnance sur le
@@ -1266,6 +1290,9 @@ Informaticien(ne)
 
 Informaticien(ne) z
 
+professions ayant partiellement
+un lien avec la filière d’études
+
 64205
 
 Constructeur/trice
@@ -1277,9 +1304,6 @@ Médiamaticien(ne)
 49302
 
 Micromécanicien(ne)
-
-professions ayant partiellement
-un lien avec la filière d’études
 
 65017
 
@@ -1808,6 +1832,9 @@ agricoles
 Constructeur/trice d’installations
 de ventilation
 
+professions ayant partiellement
+un lien avec la filière d’études
+
 45710-5
 
 Mécapraticien(ne)
@@ -1819,9 +1846,6 @@ Constructeur/trice métallique
 64402
 
 Dessinateurconstructeur/dessinatriceconstructrice sur métal
-
-professions ayant partiellement
-un lien avec la filière d’études
 
 49302
 
@@ -1950,10 +1974,12 @@ Ferblantier/ferblantière
 Filière Microtechnique
 professions ayant un lien avec la 44725
 filière d’études
-85503
 
 Constructeur/trice d’appareils
 industriels
+
+85503
+
 Opticien(ne)
 
 47408
@@ -2078,6 +2104,9 @@ Hygiéniste dentaire, dipl. CRS
 
 Constructeur/trice métallique
 
+professions ayant partiellement
+un lien avec la filière d’études
+
 64402
 
 Dessinateurconstructeur/dessinatriceconstructrice sur métal
@@ -2085,9 +2114,6 @@ Dessinateurconstructeur/dessinatriceconstructrice sur métal
 49302
 
 Micromécanicien(ne)in
-
-professions ayant partiellement
-un lien avec la filière d’études
 
 65017
 
@@ -2190,11 +2216,14 @@ et fenêtres
 Charpentier/charpentière
 
 Filière Génie civil
+
 professions ayant un lien avec la 64005
 filière d’études
-64103
 
 Dessinateur/trice en génie civil
+
+64103
+
 Géomaticien(ne)
 
 51405
@@ -2295,12 +2324,12 @@ Tous les certificats professionnels sont considérés comme ayant un lien avec l
 candidats et candidates doivent passer avec succès un test d’aptitude.
 Filière Musique et art électronique
 Tous les certificats professionnels sont considérés comme ayant un lien avec la filière d’études. Tous les
+
 candidats et candidates doivent passer avec succès un test d’aptitude.
 Filière Art dramatique
 Tous les certificats professionnels sont considérés comme ayant un lien avec la filière d’études. Tous les
 candidats et candidates doivent passer avec succès un test d’aptitude.
 Filière Conservation et restauration des textiles
-
 professions ayant un lien avec la 27115–8
 filière d’études
 
@@ -2523,6 +2552,9 @@ formation élargie
 Employé(e) de commerce,
 formation de base
 
+profession ayant partiellement
+un lien avec la filière d’études
+
 71200
 
 Gestionnaire du commerce de
@@ -2536,9 +2568,6 @@ d’employé(e) du commerce de
 détail sont considérées comme
 ayant partiellement un lien avec
 la filière d’études
-
-profession ayant partiellement
-un lien avec la filière d’études
 
 71300
 
@@ -2586,6 +2615,7 @@ suisse.
 2.1 Certificats étrangers pour lesquels l’instance responsable de la reconnaissance a attesté
 l’équivalence à un certificat fédéral de capacité professionnelle dans une profession apparentée
 aux études choisies.
+
 2.2 Sont considérés comme équivalents au certificat fédéral de capacité professionnelle les
 certificats étrangers reconnus, si la formation a duré au moins trois ans et s’est terminée par un
 examen reconnu par l’Etat dans lequel elle a été dispensée.
@@ -2596,6 +2626,7 @@ Modifications
 13.4.2005 O
 ROB 05–34 (art. 63); O sur la Haute école pédagogique germanophone (OHEP); en vigueur dès le 1. 9.
 2005
-
 28.6.2006 O
 ROB 06–78; en vigueur dès le 1. 9. 2006
+13.9.2006 O
+ROB 06–100 (II.); O sur le personnel (OPers); en vigueur dès le 1. 1. 2007
