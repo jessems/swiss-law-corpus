@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/388_388_388"
 title: "Ordonnance du DDPS du 12 décembre 1995 sur l'administration de l'armée (OAA-DDPS)"
 short: "OAA-DDPS"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20050101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’administration de l’armée
 510.301.1
 
 (OAA–DDPS)
-du 12 décembre 1995 (Etat le 28 décembre 2004)
+du 12 décembre 1995 (Etat le 7 novembre 2006)
 
 Le Département fédéral de la défense, de la protection de la population et
 des sports,
@@ -87,20 +87,24 @@ Chapitre 2a5 Suppléments de solde
 (art. 40 OAA)
 
 Art. 4a
-1 Le montant du supplément de solde s’élève par jour, pour tous les militaires en
+1 Le montant journalier du supplément de solde pour tous les militaires en service
 
-service d’instruction de base pour cadres, indépendamment du grade, à:
-a.
+d’instruction de base pour cadres s’élève, indépendamment du grade, à:6
+a.7 5 francs dans les écoles d’aspirants, les écoles de sous-officiers pour caporaux et les stages de formation des chefs de cuisine, sous-officiers supérieurs
+et sergents-chefs;
+b.8 10 francs dans les écoles de sous-officiers pour sergents chefs de groupe, les
+stages de formation technique des sergents-majors techniques, les stages de
+formation des chefs de section logistique, les écoles d’aspirants officiers, les
+stages de formation des officiers, les cours de cadres préparant aux stages
+pratiques et les stages pratiques en qualité de sous-officier;
 
-5 francs dans les écoles d’aspirants, les écoles de sous-officiers pour caporaux, les stages de formation de chefs de cuisine et les stages de formation
-de sous-officiers supérieurs;
+5
+6
+7
+8
+9
 
-b.
-
-10 francs dans les écoles de sous-officiers pour sergents chefs de groupe, les
-stages de formation technique de sergents-majors technique, les écoles
-d’aspirants officiers, les stages de formation d’officiers, les cours de cadres
-des stages pratiques ainsi que dans les stages pratiques en qualité de sousofficiers;
+2
 
 c.
 
@@ -115,9 +119,9 @@ e.
 
 40 francs dans les cours de cadres des services pratiques et les services pratiques en qualité de caporal, de sergent, de sergent-major, de fourrier et de sergent-major chef;
 
-f.
+f.9
 
-50 francs dans les cours de cadres des services pratiques et les services pratiques en qualité de lieutenant;
+50 francs dans les cours de cadres préparant aux services pratiques et les services pratiques en qualité d’adjudant sous-officier et de lieutenant;
 
 g.
 
@@ -125,47 +129,50 @@ g.
 officiers subalternes, pour l’accès aux fonctions de commandants d’unités ou
 d’aides de commandement à l’échelon corps de troupe.
 
-2 La fin de semaine entre deux services d’instruction consécutifs selon l’art. 13, al. 1,
-
-de l’ordonnance du 19 novembre 2003 concernant les obligations militaires
-(OOMi)6 donne droit au supplément de solde dû pour le service d’instruction qui
-suit.
-
-5
-6
-
-2
-
 Introduit par le ch. I de l’O du DDPS du 25 juin 2004, en vigueur depuis le 1er janv. 2004
 (RO 2004 3515).
-RS 512.21
+Nouvelle teneur selon le ch. I de l'O du DDPS du 17 oct. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4273).
+Nouvelle teneur selon le ch. I de l'O du DDPS du 17 oct. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4273).
+Nouvelle teneur selon le ch. I de l'O du DDPS du 17 oct. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4273).
+Nouvelle teneur selon le ch. I de l'O du DDPS du 17 oct. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4273).
 
 Administration de l’armée - O du DDPS
 
 510.301.1
 
+2 La fin de semaine entre deux services d’instruction consécutifs selon l’art. 13, al. 1,
+
+de l’ordonnance du 19 novembre 2003 concernant les obligations militaires
+(OOMi)10 donne droit au supplément de solde dû pour le service d’instruction qui
+suit.
 3 Les congés généraux de plus longue durée selon l’art. 40 OOMi ne donnent pas
 
 droit au supplément de solde.
 
 Chapitre 3
-Art. 57
 
 Subsistance en nature
+
+Art. 511
+
 Indemnité de service de table
 (art. 70 OAA)
 
 L’indemnité journalière de table (service, linge de table et condiments habituels)
 payée au cantinier qui sert l’ordinaire de la troupe est de 8 fr., par jour au plus, par
 officier ou sous-officier supérieur.
-Art. 68
+Art. 612
 
 Subsistance des employés de l’administration fédérale
 (art. 71, al. 1, let. b, OOA)
 
 Les employés de l’administration fédérale, y compris les militaires de métier et les
 militaires contractuels compris, conformément à l’art. 47 de la loi fédérale du
-3 février 1995 sur l’armée et l’administration militaire9, qui apportent la preuve
+3 février 1995 sur l’armée et l’administration militaire13, qui apportent la preuve
 qu’ils prennent leur repas avec la troupe à des fins de service, paient 7 francs par
 déjeuner et 10 francs par dîner ou par souper.
 Art. 7
@@ -191,17 +198,19 @@ Fr.
 
 6.–
 
-120.–.10
+120.–.14
 
 2 Dans des cas particuliers, l’Office fédéral des exploitations des Forces terrestres
 
 peut augmenter le taux de ces indemnités dans de justes proportions.
 
-7
-8
-9
 10
+11
+12
+13
+14
 
+RS 512.21
 Nouvelle teneur selon le ch. I de l’O du DDPS du 6 déc. 1999 (RO 2000 67).
 Nouvelle teneur selon le ch. I de l’O du DDPS du 20 déc. 2004 (RO 2004 5295).
 RS 510.10
@@ -223,7 +232,7 @@ Cantonnements
 Art. 8
 
 Droit à la paille
-(art. 42, al. 2, de l’AF du 30 mars 1949 concernant l’administration de l’armée (AFAA)11
+(art. 42, al. 2, de l’AF du 30 mars 1949 concernant l’administration de l’armée (AFAA)15
 
 1 La troupe a droit aux quantités de paille suivantes:
 
@@ -274,7 +283,7 @@ cantonnement.
 
 vend au meilleur prix possible. La recette est comptabilisée dans la caisse de service.
 
-11
+15
 
 4
 
@@ -313,7 +322,7 @@ pour la préparation, la prise en charge et la remise de
 l’installation, si aucune indemnité horaire selon la let. b n’est
 demandée:
 
-b.12
+b.16
 
 indemnité horaire
 pour la surveillance, pendant le tir, d’installations électriques de
@@ -342,14 +351,14 @@ par coup:
 
 2 Le marquage et la sécurité sont du ressort de la troupe.
 
-Section 413
+Section 417
 
 ...
 
 Art. 13
 
-12
-13
+16
+17
 
 Nouvelle teneur selon le ch. I de l’O du DDPS du 21 oct. 1997, en vigueur depuis le
 1er janv. 1998 (RO 1997 2623).
@@ -361,7 +370,7 @@ Abrogée par le ch. I de l’O du DDPS du 8 déc. 1998 (RO 1999 882).
 
 Organisation et administration
 
-Chapitre 514 ...
+Chapitre 518 ...
 Art. 14
 
 Chapitre 6
@@ -376,7 +385,7 @@ Indemnité pour inconvénients
 1 Lorsque du personnel des troupes sanitaires est en service dans des hôpitaux civils,
 
 l’indemnité pour inconvénients, par homme et par jour, est de:
-a.15 2 francs s’il s’agit d’un engagement technique, à l’occasion d’un service
+a.19 2 francs s’il s’agit d’un engagement technique, à l’occasion d’un service
 dans un corps de troupe, ordonné ou autorisé par l’Etat-major de conduite de
 l’armée;
 b.
@@ -388,7 +397,7 @@ b.
 
 le nettoyage des locaux de travail, le prêt, le blanchissage et la remise en état du
 linge d’hôpital, les autres frais accessoires, ainsi que, en général, l’assurance-responsabilité civile.
-Art. 1616
+Art. 1620
 
 Contribution des hôtes
 (art. 128 OAA)
@@ -412,9 +421,9 @@ Litière
 boucherie.
 2 Le jour du licenciement ou de l’abattage ne donne pas droit à la litière.
 
-14
-15
-16
+18
+19
+20
 
 6
 
@@ -471,7 +480,7 @@ Chapitre 8
 
 Véhicules
 
-Art. 2317
+Art. 2321
 
 Indemnité kilométrique
 (art. 145 OAA)
@@ -479,7 +488,7 @@ Indemnité kilométrique
 Les indemnités pour l’usage de véhicules à moteur privés sont, par kilomètre de
 voyage de service et indépendamment de la cylindrée, de:
 
-17
+21
 
 a.
 
@@ -520,8 +529,8 @@ b.
 
 supplément pour:
 – utilisation de l’élévateur
-– utilisation de la pompe à eau à
-haute pression
+– utilisation de la pompe à eau
+à haute pression
 
 Véhicule à
 moteur d’un
@@ -560,7 +569,7 @@ Fr.
 2 La troupe n’indemnise pas l’utilisation des installations de graissage à haute pres-
 
 sion ni des installations de jets de vapeur.
-Art. 2518
+Art. 2522
 
 Chapitre 9
 
@@ -570,7 +579,7 @@ Art. 26
 
 Abrogation du droit en vigueur
 
-L’ordonnance du DDPS19 du 15 août 198620 sur l’administration de l’armée est
+L’ordonnance du DDPS23 du 15 août 198624 sur l’administration de l’armée est
 abrogée.
 Art. 27
 
@@ -578,9 +587,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1996.
 
-18
-19
-20
+22
+23
+24
 
 8
 
