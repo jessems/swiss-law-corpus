@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.12"
 title: "Règlement d'application concernant l'horaire variable avec enregistrement mécanique des temps de travail"
 lang: "fr"
-version: "2001-08-01"
-source: "https://www.lexfind.ch/tolv/173492/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/173495/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31243"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Règlement d'application concernant l'horaire
 variable avec enregistrement mécanique des
 temps de travail
+(RHV)
 
 B 5 05.12
 
@@ -34,8 +35,8 @@ lorsque l'organisation du travail le permet, sur proposition ou avec l'accord pr
 3 L'introduction de l'horaire variable peut être différé pour des raisons d'opportunité telles que personnel en nombre insuffisant, décentralisation de services, impératifs techniques.
 Art. 3 Restrictions
 1 L'horaire variable peut être supprimé dans certains secteurs par les chefs de département ou leur secrétaire général pour des raisons de service ou d'organisation du travail.
-2 Les directeurs et chefs de service peuvent restreindre l'application de l'horaire variable pour assurer les permanences nécessaires à l'égard du public – durant les heures officielles
-d'ouverture des bureaux – et, d'une manière générale, ne pas porter préjudice à la bonne marche des services.
+2 Les directeurs et chefs de service peuvent restreindre l'application de l'horaire variable pour assurer les permanences nécessaires à l'égard du public - durant les heures officielles
+d'ouverture des bureaux - et, d'une manière générale, ne pas porter préjudice à la bonne marche des services.
 Art. 4 Organisation
 1 L'office du personnel veille à l'application uniforme des dispositions du présent règlement.
 2 Il établit à l'attention des services les documents nécessaires aux contrôles des enregistrements des temps de travail.
@@ -197,8 +198,8 @@ absences non payées.
 congé pour décès d'un parent
 congé pour maladie grave d'un proche
 (75% du temps)
-congé de mariage
-congé de déménagement
+congé de mariage ou de conclusion d'un partenariat enregistré
+congé de déménagement(3)
 
 (limité au maximum à 2 heures par absence)
 
@@ -253,6 +254,7 @@ Art. 18 Litiges
 Les litiges éventuels concernant l'application de l'horaire variable sont réglés par voie de service; l'office du personnel statue en dernière instance.
 Art. 19 Abus
 1 En cas d'abus, l'horaire variable peut faire l'objet de restrictions pour les membres du personnel fautifs.
+
 2 Les mesures disciplinaires prévues par le règlement d'application de la loi générale relative au personnel de l'administration cantonale, du 7 décembre 1987, demeurent réservées.
 
 RSG
@@ -261,7 +263,7 @@ Intitulé
 
 B 5 05.12
 
-R d'application concernant l'horaire variable avec enregistrement mécanique des temps de travail
+R d’application concernant l’horaire variable avec enregistrement mécanique des temps de travail
 
 Date d'adoption
 
@@ -273,12 +275,13 @@ Entrée en vigueur
 
 23.12.1991
 25.07.2001
+01.11.2006
 
 01.01.1992
 01.08.2001
+01.01.2007
 
 Modifications :
 1. n.t. : 8/4
 2. n.t. : 6/1-2
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+3. n.t. : 10/2f
