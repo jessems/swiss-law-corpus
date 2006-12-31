@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "400.100"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/83548/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/83549/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16917"
 format: "pdf"
 ---
@@ -31,7 +31,7 @@ Zweck
 Dieses Gesetz bezweckt die haushälterische Nutzung und eine geordnete
 Besiedlung des Bodens.
 2
-Es dient dem Schutz der Lebensgrundlagen, strebt eine ausgewogene Entwicklung des Kantons an und berücksichtigt die Anliegen des Natur-, Landschafts- und Ortsbildschutzes.
+Es dient dem Schutz der Lebensgrundlagen, strebt eine ausgewogene Entwicklung des Kantons an und berücksichtigt die Anliegen des Natur-, Landschaftsund Ortsbildschutzes.
 Il. Raumplanung
 
 A. Allgemeine Bestimmungen
@@ -73,7 +73,7 @@ b) Nutzungspläne
 Nutzungspläne ordnen die zulässige Nutzung des Bodens.
 Nutzungspläne sind für jedermann verbindlich.
 
-SRSZ 31.1.2000
+SRSZ 1.2.2007
 
 1
 
@@ -214,7 +214,7 @@ C. Planung der Gemeinden
 Die Gemeinden können Richtpläne erlassen und hiefür Zuständigkeit und
 Verfahren regeln.
 
-SRSZ 31.1.2000
+SRSZ 1.2.2007
 
 3
 
@@ -350,7 +350,7 @@ die durch Naturgewalten gefährdet sind.
 2
 Für die Erschwernisse der naturschutzgerechten Pflege und Nutzung der
 kommunalen Natur- und Landschaftsschutzgebiete sind Bewirtschaftungsbeiträge und Abgeltungen auszurichten.
-SRSZ 31.1.2000
+SRSZ 1.2.2007
 
 5
 
@@ -429,8 +429,7 @@ und in Vorschriften festgehalten werden. Für die Kernzone können die Gemein2
 den die Mindestfläche auf 1500 m herabsetzen.
 2
 Sofern der Gestaltungsplan mehrere, wesentliche Vorteile gegenüber der Normalbauweise beinhaltet, können darin Ausnahmen von den kantonalen und
-kommunalen Bauvorschriften festgelegt werden. Ferner kann die Durchmischung der Nutzung zugelassen werden, sofern Zweck und Charakter der
-betreffenden Zone grundsätzlich gewahrt bleiben.
+kommunalen Bauvorschriften festgelegt werden. Ferner kann die Durchmischung der Nutzung zugelassen werden, sofern Zweck und Charakter der betreffenden Zone grundsätzlich gewahrt bleiben.
 3
 Vorteile im Sinne von Absatz 2 liegen namentlich vor, wenn eine besonders
 grosszügige und zweckmässige Anlage der Frei-, Spiel- und Abstellflächen
@@ -455,9 +454,8 @@ a) Vorprüfung, Auflage- und Einspracheverfahren
 
 Der Gemeinderat informiert die Öffentlichkeit über die Zielsetzungen seiner
 Planungen und nimmt dazu Einwendungen und Vorschläge entgegen. Nach
-Prüfung dieser Eingaben arbeitet er den Entwurf für Zonen- und Erschliessungspläne sowie für die zugehörigen Vorschriften aus und unterbreitet ihn
-dem zuständigen Departement. Über den Stand der Planung ist periodisch zu
-informieren.
+Prüfung dieser Eingaben arbeitet er den Entwurf für Zonen- und Erschliessungspläne sowie für die zugehörigen Vorschriften aus und unterbreitet ihn dem
+zuständigen Departement. Über den Stand der Planung ist periodisch zu informieren.
 2
 Hernach wird der Entwurf unter Bekanntgabe im Amtsblatt und in den örtlichen Publikationsorganen während 30 Tagen öffentlich aufgelegt.
 3
@@ -478,7 +476,7 @@ Haben die Entscheide im Einsprache- oder Beschwerdeverfahren eine wesentliche Ä
 Auflage- und Einspracheverfahren.
 2
 
-SRSZ 31.1.2000
+SRSZ 1.2.2007
 
 7
 
@@ -607,7 +605,7 @@ Anlagen abgetreten werden muss, kann die Übernahme des gesamten Grundstückes v
 ist.
 2
 Wird durch Eigentumsbeschränkungen im Sinne von § 33 Abs. 1 die Überbauung des unbelasteten Teils verunmöglicht, so kann der Eigentümer vom Gemeinwesen die sofortige Übernahme des ganzen Grundstücks verlangen.
-SRSZ 31.1.2000
+SRSZ 1.2.2007
 
 9
 
@@ -725,7 +723,7 @@ nicht zuwiderlaufen.
 Die Grundeigentümer können Erstellung und Unterhalt von Erschliessungsanlagen, die mehreren Grundstücken dienen, vertraglich regeln oder zu diesem
 Zweck eine öffentlichrechtliche Flurgenossenschaft im Sinne von § 68 des
 Einführungsgesetzes zum schweizerischen Zivilgesetzbuch gründen.
-SRSZ 31.1.2000
+SRSZ 1.2.2007
 
 11
 
@@ -851,7 +849,7 @@ d) Vorzeitige Erstellung von Verkehrsanlagen
 Die Gemeinde hat eine Verkehrsanlage vor dem im Ausbauprogramm festgesetzten Zeitpunkt zu erstellen, wenn die bauwilligen Grundeigentümer die auf
 sie entfallenden Beiträge entrichten und die restlichen Kosten vorschiessen.
 
-SRSZ 31.1.2000
+SRSZ 1.2.2007
 
 13
 
@@ -974,7 +972,7 @@ Die besonderen Vorschriften über den Natur- und Heimatschutz bleiben vorbehalte
 
 Bei der Errichtung und bei wesentlichen Erweiterungen von Bauten und Anlagen mit erheblichem Publikumsverkehr sind die dem Publikum zugänglichen
 
-SRSZ 31.1.2000
+SRSZ 1.2.2007
 
 15
 
@@ -1106,8 +1104,7 @@ Wo bereits Strassen und Plätze mit zusammenhängenden Häuserreihen bestehen, m
 1
 
 Der Abstand gegenüber öffentlichen Strassen richtet sich nach den Vorschriften der Strassengesetzgebung.
-
-SRSZ 31.1.2000
+SRSZ 1.2.2007
 
 17
 
@@ -1249,7 +1246,7 @@ kann.
 Eine Ausnahmebewilligung muss mit den öffentlichen Interessen vereinbar
 sein und darf keine wesentlichen Interessen von Nachbarn verletzen.
 
-SRSZ 31.1.2000
+SRSZ 1.2.2007
 
 19
 
@@ -1376,7 +1373,7 @@ bewilligter Bauvorhaben, wenn keine öffentlichen oder privaten Interessen
 berührt werden, nach schriftlicher Anzeige an die direkten Anstösser und an
 zuständige Bewilligungsinstanzen des Kantons und des Bezirks ohne Auflage
 
-SRSZ 31.1.2000
+SRSZ 1.2.2007
 
 21
 
@@ -1520,7 +1517,7 @@ eingehalten worden sind. Abweichungen sind der zuständigen kantonalen Instanz z
 3
 Das Ergebnis der Abnahme ist in einem Protokoll festzuhalten.
 
-SRSZ 31.1.2000
+SRSZ 1.2.2007
 
 23
 
@@ -1565,9 +1562,8 @@ dieses Gesetzes aus.
 1
 
 Widerhandlungen gegen dieses Gesetz oder gegen die gestützt darauf erlassenen Vorschriften des Kantons und der Gemeinden werden nach den Vorschriften
-der Verordnung über den Strafprozess im Kanton Schwyz mit Haft oder Busse
-bis Fr. 50 000.- bestraft. Ausserdem sind widerrechtliche Gewinne nach den
-Bestimmungen des Schweizerischen Strafgesetzbuches einzuziehen.
+der Verordnung über den Strafprozess im Kanton Schwyz mit Busse bis Fr.
+50 000.- bestraft. Ausserdem sind widerrechtliche Gewinne nach den Bestimmungen des Schweizerischen Strafgesetzbuches einzuziehen.
 2
 Die Strafverfolgung verjährt in drei Jahren seit der Feststellung der Widerhandlung. Die absolute Verjährung tritt nach sechs Jahren ein.
 3
@@ -1652,7 +1648,7 @@ eine Konzession abzuschliessen. Kommt eine Konzession nicht zustande, hat
 die Gemeinde die Anlagen und Einrichtungen des Versorgungswerkes innert
 weiteren fünf Jahren gegen Entschädigung des Zeitwertes zu übernehmen und
 als kommunale Anstalt weiterzuführen.
-SRSZ 31.1.2000
+SRSZ 1.2.2007
 
 25
 
@@ -1692,9 +1688,10 @@ Die beim Inkrafttreten dieser Änderung bei den zuständigen Departementen
 hängigen Genehmigungsverfahren für Ausnahmen von kantonalen Bauvorschriften sind durch die Departemente zu Ende zu führen.
 1
 
-GS 17-685 mit Änderungen vom 26. Oktober 1994 (ABI 1995 590); vom 6. März 1996 (mit
-Verordnung über die amtliche Vermessung, Abl 1996 386); vom 8. Mai 1996 (Abl 1996 1405),
-vom 16. September 1998 (Abl 1998 1332) und vom 15. September 1999 (mit Strassenverordnung, Abl 1999 1408).
+GS 17-685 mit Änderungen vom 26. Oktober 1994 (GS 19-10); vom 6. März 1996 (Verordnung
+über die amtliche Vermessung, GS 19-115); vom 8. Mai 1996 (GS 19-120), vom 16. September
+1998 (Geschäftsordnung KR, GS 19-324), vom 15. September 1999 (Strassenverordnung, GS
+19-434) und vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61k).
 2
 Angenommen in der Volksabstimmung vom 6. Dezember 1987 mit 18 900 Ja gegen 15 113
 Nein (Abl 1987 1193); Änderung vom 8. Mai 1996 in der Volksabstimmung vom 1. Dezember
@@ -1759,14 +1756,6 @@ Abs. 2 am 26. Oktober 1994 aufgehoben.
 38
 39
 40
-41
-42
-43
-44
-45
-46
-47
-48
 
 Abs. 1 und 3 in der Fassung vom 8. Mai 1996.
 Abs. 1 und 2 (neu) in der Fassung vom 8. Mai 1996.
@@ -1791,8 +1780,20 @@ Randtitel, Abs. 1 und 2 (neu) in der Fassung vom 8. Mai 1996.
 Abs. 1 und 2 in der Fassung vom 8. Mai 1996.
 SRSZ 173.111.
 Bisherige Bst. a und b am 8. Mai 1996 aufgehoben; Bst. c, d und e wurden zu a, b und c.
-Abs. 1, 2 (neu) und 3 (neu) in der Fassung vom 8. Mai 1996.
+
+41
+
+Abs. 2 (neu) und 3 (neu) in der Fassung vom 8. Mai 1996 sowie Abs. 1 in der Fassung vom 15.
+Februar 2006.
+42
 Abs. 1 und 2 in der Fassung vom 8. Mai 1996.
+43
+44
+45
+46
+47
+48
+
 GS 16-59.
 SRSZ 390.300.
 SRSZ 312.310.
@@ -1805,8 +1806,9 @@ SRSZ 442.110.
 Am 1. September 1988 in Kraft getreten (GS 17-706); Änderungen vom 26. Oktober 1994 am
 1. November 1995 (Abl 1995 1525), vom 6. März 1996 am 1. Juni 1996 (Abl 1996 730), vom
 8. Mai 1996 am 1. Januar 1997 (Abl 1996 1738), vom 16. September 1998 am 1. Dezember
-1998 (Abl 1998 1332) und vom 15. September 1999 am 1. Januar 2000 (Abl 2000 76).
+1998 (Abl 1998 1332), vom 15. September 1999 am 1. Januar 2000 (Abl 2000 76) und vom
+15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090)..
 
-SRSZ 31.1.2000
+SRSZ 1.2.2007
 
 27
