@@ -1,21 +1,20 @@
 ---
 jurisdiction: "SH"
 number: "412.101"
-title: "Verordnung zum Einführungsgesetz vom 28. März 1983 zum Berufsbildungsgesetz"
+title: "Verordnung zum Einführungsgesetz zum Berufsbildungsgesetz"
 lang: "de"
-version: "2006-02-01"
-source: "https://www.lexfind.ch/tolv/71500/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/71503/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14148"
 format: "pdf"
 ---
 
 Verordnung
-zum Einführungsgesetz
-vom 28. März 1983 zum Berufsbildungsgesetz
-vom 24. Januar 1984
+zum Einführungsgesetz zum Berufsbildungsgesetz
+vom 28. November 2006
 
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 5 des Einführungsgesetzes zum Berufsbildungsgesetz (EG zum BBG) 1),
+gestützt auf Art. 5 des Einführungsgesetzes zum Berufsbildungsgesetz (EGzBBG) vom 8. Mai 2006,
 verordnet:
 
 I.
@@ -23,9 +22,18 @@ I.
 Geltungsbereich
 
 § 1
+Das Einführungsgesetz zum Berufsbildungsgesetz sowie seine Ausführungserlasse finden:
 Ausdehnung des Geltungsbereiches
-1 Das Einführungsgesetz zum Berufsbildungsgesetz findet sinngemäss auch Anwendung in den Berufen der Land- und Forstwirtschaft. 2)
-2 ... 17)
+
+a)
+
+sinngemäss Anwendung auf nicht dem Berufsbildungsgesetz unterstellte Bildungsgänge, die einer kantonalen Berufsbildungsinstitution
+angeschlossen sind;
+
+b)
+
+Anwendung auf private Anbieter, mit welchen eine Leistungsvereinbarung abgeschlossen wurde, soweit die jeweiligen Bestimmungen in
+Zusammenhang mit der Erfüllung der übertragenen Aufgaben stehen.
 
 II.
 
@@ -33,736 +41,909 @@ Zuständige Behörden
 
 § 2
 Regierungsrat
-1 Der Regierungsrat sorgt im Interesse der beruflichen Aus- und Weiterbildung für eine enge Zusammenarbeit zwischen der Wirtschaft
 
-einerseits und den zuständigen öffentlichen Instanzen andererseits.
-2 Neben den im Einführungsgesetz bereits übertragenen Aufgaben ist der Regierungsrat namentlich zuständig für:
+Dem Regierungsrat obliegen die Aufgaben, die ihm das Einführungsgesetz zuweist, sowie namentlich:
+a) Zuordnung von nicht dem Berufsbildungsgesetz unterstellten Bildungsgängen an kantonale Berufsbildungsinstitutionen;
+b)
 
-1. ... 17)
-2. die Wahl der Aufsichtskommission der Technikerschule und die Bezeichnung des Präsidenten;
-3. die Festsetzung der Entschädigung der Mitglieder des Berufsbildungsrates sowie der übrigen Entschädigungen an Kommissionsmitglieder
-und Experten im Geltungsbereich des Einführungsgesetzes zum Berufsbildungsgesetz;
-4. ... 17)
-5. die Festsetzung der Schulgelder an der Technikerschule;
-6. die Festlegung der Schulgelder für die Lehrlinge mit ausserkantonalem Lehrort oder mit Wohnsitz im Ausland;
-7. die Festlegung der Vergütung von Fahrt-, Verpflegungs- und Unterkunftskosten an Lehrlinge mit ausserkantonalem Prüfungsort.
+Festlegung der Höhe der Schul- und Studiengelder;
+
+c)
+
+Festlegung der Beiträge an die jeweiligen Bildungsanbieter;
+
+d)
+
+Förderung der Verständigung und des Austausches zwischen den Sprachgemeinschaften, auch über die Landesgrenzen hinaus.
+
 § 3
 Berufsbildungsrat
 1 Dem Berufsbildungsrat obliegen die Aufgaben, die ihm das Einführungsgesetz zuweist, sowie namentlich:
 
-1. Die Vernehmlassung zu wichtigen Fragen der Berufsbildung und Antragstellung für geeignete Massnahmen an die zuständige Instanz;
-2.
+a) Genehmigung von kantonalen Bildungsgängen in der Grundbildung;
+b)
 
-die Genehmigung von Ausbildungsreglementen und Lehrplänen für die Berufe, die nur im Kanton Schaffhausen erlernt werden können
-(Art. 12 Abs. 2 und 3 BBG);
+Genehmigung der Schulordnung und des Ferienplans der kantonalen und privaten Berufsfachschulen und Höheren Fachschulen zum Zweck
+der Koordination;
 
-3. der Erlass einer Absenzen- und Disziplinarordnung für die Schüler sämtlicher Berufsschulen;
-4.
+c)
 
-die Befreiung der Lehrlinge vom Besuch der obligatorischen Einführungskurse gemäss den Richtlinien des Bundesamtes (Art. 15 Abs. 2
-BBV);
+Durchführung des Anerkennungsverfahrens für Lehrwerkstätten nach den Richtlinien des Bundesamtes;
 
-5. die Übertragung der Durchführung der Lehrabschlussprüfungen an Berufsverbände (Art. 42 Abs. 2 BBG);
-6.
+d)
 
-die Wahl der landwirtschaftlichen Berufsbildungskommission auf Vorschlag des Kantonalen Landwirtschaftlichen Vereins und der
-Berufsschule; 3)
+Anordnung von Zwischenprüfungen für alle Lernenden eines Berufes;
 
-7.
+e) Genehmigung der Verfahren für die Anerkennung von nicht formal erworbener Bildung;
+f)
 
-die Anordnung von Zwischenprüfungen für alle Lehrlinge eines Berufes und Übertragung der Durchführung derselben an einen
-Berufsverband (Art. 24 Abs. 2 BBG);
+Übertragung der Organisation und der Durchführung von Qualifikationsverfahren an Organisationen der Arbeitswelt oder an eine
+Berufsbildungsinstitution;
 
-8. die Durchführung des Anerkennungsverfahrens für Lehrwerkstätten nach den Richtlinien des Bundesamtes (Art. 38 Abs. 2 BBV);
-9.
-die Obligatorischerklärung von Fortbildungskursen für Lehrkräfte (Art. 37 Abs. 2 BBG);
-10. ... 4)
-11. ... 4)
-12. die Antragstellung zu Gesuchen zur Übertragung von obligatorischen Lehrmeisterkursen an kantonale Berufsverbände (Art. 11 Abs. 2 EG
-zum BBG);
+g)
 
-13. die Kenntnisnahme der Berichte:
--
+Kenntnisnahme der Berichte des Berufsbildungsamtes, der kantonalen Berufsfach- und weiterführenden Schulen,
+Prüfungskommissionen sowie der privaten Bildungsinstitutionen, mit welchen eine Leistungsvereinbarung abgeschlossen wurde.
 
-des Amtes für Berufsbildung
-der Berufs- und weiterführenden Schulen sowie über die Prüfungen.
+der
 
-2 Der Berufsbildungsrat wird durch seinen Präsidenten einberufen, so oft es die Geschäfte erfordern. Auf Verlangen von mindestens fünf
+2 Der Berufsbildungsrat wird einberufen durch seine Vorsitzende bzw. seinen Vorsitzenden, so oft es die Geschäfte erfordern, oder auf
 
-Mitgliedern hat der Präsident zu einer Sitzung einzuladen.
+Verlangen von mindestens drei Mitgliedern.
+3 Die Wahl der kantonalen Prüfungskommmissionen und der kantonalen Berufsmaturitätskommission erfolgt auf Amtsdauer.
+4 Der Berufsbildungsrat kann berufsspezifische Berufsbildungskommissionen einsetzen.
+
 § 4
-Erziehungsdepartement 5)
-1 Das Erziehungsdepartement 5) ist zuständig, Verfügungen zu erlassen, soweit das Bundesgesetz einen Entscheid dem Kanton oder der
+Erziehungsdepartement
 
-zuständigen kantonalen Behörde überlässt und das Einführungsgesetz nicht ausdrücklich eine andere Behörde oder Amtsstelle als verantwortlich
-bezeichnet.
-2 Neben den im Einführungsgesetz bereits übertragenen Aufgaben ist das Erziehungsdepartement 5) namentlich zuständig für:
+Dem Erziehungsdepartement obliegen die Aufgaben, die ihm das Einführungsgesetz zuweist, sowie namentlich:
+a) Umsetzung von Massnahmen zur Unterstützung der Berufsentwicklung;
+b)
 
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
+Regelung der Methoden zur Qualitätssicherung und -entwicklung für den gesamten Geltungsbereich des Gesetzes;
 
-Die Organisation des beruflichen Unterrichtes im Kanton sowie die Ermöglichung des Besuches ausserkantonaler Schulen und Kurse für
-einzelne Berufe (Art. 32 Abs. 2 BBG);
-den Erlass von Richtlinien über die Anschaffung von Lehrmitteln;
-den Erlass von Weisungen über die Rechnungsführung von Berufsschulen;
-den Antrag an das Bundesamt zur Anerkennung von Abschlussprüfungen öffentlicher oder privater gemeinnütziger Handelsmittelschulen
-(Art. 47 Abs. 1 BBG);
-die Durchführung ergänzender Kurse für die Fortbildung der Lehrer (Art. 37 Abs. 1 BBG);
-die Genehmigung der von den Aufsichtskommissionen erlassenen Reglemente über Promotionen und Prüfungen sowie der Lehrpläne der
-Technikerschule.
-die Bewilligung von Weiterbildungsurlaub für Lehrkräfte; 6)
-die Erteilung von Bewilligungen für Lehrkräfte zum Besuch von Fortbildungskursen während der Schulzeit (Art. 31 Abs. 2 BBV). 6)
+c)
+
+Abschluss von Vereinbarungen in Bereichen, in denen nicht der Regierungsrat zuständig ist;
+
+d)
+
+Zertifizierung von kantonalen Bildungsgängen in der Grundbildung mit einem kantonalen Ausweis;
+
+e) Genehmigung der von den Aufsichtskommissionen erlassenen Reglemente;
+f)
+
+Zuweisung von Aufgaben im Geltungsbereich dieses Gesetzes an die Schulinspektoren und -inspektorinnen;
+
+g)
+
+Festlegung der Entschädigungen von Expertinnen und Experten in Qualifikationsverfahren.
 
 § 5
-Amt für Berufsbildung
-1 Das Amt für Berufsbildung sorgt für den unmittelbaren Vollzug in der beruflichen Aus- und Weiterbildung.
-2 Dem Amt obliegt namentlich:
+Berufsbildungsamt
+1 Das Berufsbildungsamt sorgt für den unmittelbaren Vollzug in der beruflichen Vor-, Grund- und Weiterbildung und ist zuständig für das
 
-1. Der Entscheid über die Anwendbarkeit des Bundesgesetzes auf einzelne Lehrverhältnisse (Art. 1 Abs. 4 BBG);
-2. die jährliche Berichterstattung über den Vollzug des Bundesgesetzes über die Berufsbildung an das Bundesamt (Art. 78 Abs. 1 BBV);
-3. die Erteilung der Bewilligung zur Ausbildung von Lehrlingen und Anlehrlingen (Art. 15 EG zum BBG);
-4. die Genehmigung von Lehr- und Anlehrverhältnissen (Art. 20 Abs. 1 BBG);
-5. die Bewilligung zum Antritt einer Berufs- oder Anlehre vor der Vollendung des 15. Altersjahres (Art. 9 Abs. 2 BBG);
-6. die Bewilligung zur Ausbildung von Lehrlingen trotz Fehlens der Voraussetzungen von Art. 10 Abs. 1 und 3 BBG (Art. 9 Abs. 5 BBV);
-7.
+Beitragswesen.
+2 Es berät die Vertragsparteien, vermittelt und entscheidet in Konflikten.
+3 Das Berufsbildungsamt führt eine Fachstelle Erwachsenenbildung.
+4 Dem Berufsbildungsamt obliegen weiter insbesondere:
 
-die Bewilligung zur vorübergehenden Erhöhung der Höchstzahl der Lehrlinge im Einzelfall (Art. 15 Abs. 3 BBG), wobei die Anlehrlinge
-mitzuberücksichtigen sind;
+a) Entscheid über Abweichungen von geltenden Verordnungen über die berufliche Grundbildung (Bildungsverordnungen);
+b)
 
-8. die Bewilligung zur Verkürzung oder Verlängerung der Lehrzeit in Einzelfällen (Art. 18 Abs. 2 BBG);
-9. die Zustimmung zur Verlängerung der Probezeit bis auf sechs Monate (Art. 21 Abs. 2 BBG);
-10. der Entscheid über Verlängerung der Lehrzeit, Befreiung vom Unterricht und Erleichterung an Lehrabschlussprüfungen für Behinderte (Art.
-19 Abs. 2 BBG);
-11. die Herbeiführung einer Verständigung über die Wiederaufnahme des Lehr- oder Anlehrverhältnisses bei Auflösung desselben durch eine
-Vertragspartei zu versuchen oder im Falle des Scheiterns der Anstrengungen der Widerruf der Genehmigung des Lehr- oder
-Anlehrverhältnisses (Art. 25 Abs. 1 und 2 BBG);
-12. die Verlängerung der Lehrzeit nach nichtbestandener Prüfung (Art. 21 Abs. 1 BBV);
-13. die Bewilligung zur Führung von gemischten Klassen an den Berufsschulen (Art. 33 Abs. 2 BBG);
-14. die Bewilligung zur Erteilung obligatorischen Unterrichtes nach 18.00 Uhr (Art. 33 Abs. 5 BBG);
-15. das Einsetzen von Fachexperten zur Beurteilung des Ausbildungsstandes bei Anlehrverhältnissen (Art. 29 EG zum BBG);
-16. die Organisation und Durchführung von Zwischen- und Lehrabschlussprüfungen (Art. 26 Abs. 2 EG zum BBG);
-17. die Organisation und Durchführung von Lehrabschlussfeiern für die gewerblichen und industriellen Berufe;
-18. der Entscheid über die Zulassung von Angelernten und Schülern privater Fachschulen zur Lehrabschlussprüfung (Art. 41 BBG);
-19. die Ausstellung von Fähigkeitszeugnissen (Art. 43 Abs. 1 BBG);
-20. die Ausstellung von Anlehrausweisen (Art. 49 Abs. 4 BBG);
-21. die Aushändigung der Fähigkeitszeugnisse ohne Prüfung oder nach teilweiser Prüfung (Art. 43 Abs. 2 und 3 BBG);
-22. die Organisation und Durchführung von Weiterbildungs- und Umschulungskursen für Schweizer und Ausländer.
+Erteilung der Bewilligung zur Ausbildung von Lernenden;
 
-III. Berufsberatung
-§ 6
+c)
+
+Festlegung der Qualitätsstandards für die betriebliche Ausbildung;
+
+d)
+
+Genehmigung der Ausbildungsverträge;
+
+e) Zustimmung zur Verlängerung der Probezeit der Lernenden bis auf sechs Monate;
+f)
+
+Zuteilung von Lernenden an ausserkantonale Berufsfachschulen;
+
+g)
+
+Bewilligung zur Führung von berufsfeldorientierten Klassen und Kursen in Absprache mit den Bildungspartnern;
+
+h)
+
+Einsitznahme in überbetriebliche Kurskommissionen sowie deren Einsetzung im Bedarfsfall;
+
+i)
+
+Durchführung des Anerkennungsverfahrens für Ausbildungsgänge der beruflichen Grundbildung durch eine andere zum Zweck der
+Vermittlung beruflicher Praxis anerkannte Institution gemäss der Berufsbildungsverordnung des Bundes;
+
+j)
+
+Entscheid über die Zulassung zu Qualifikationsverfahren;
+
+k)
+
+Bewilligung zur Befreiung von Prüfungselementen oder von Prüfungserleichterungen;
+
+l)
+
+Bestimmung der Prüfungsleitungen im Kanton;
+
+m) Festlegung der durchführenden Prüfungsbehörde von Qualifikationsverfahren;
+n)
+
+Ausstellung von kantonalen Ausweisen sowie von eidgenössischen Fähigkeitszeugnissen und Attesten;
+
+o)
+
+jährliche Berichterstattung über den Vollzug des Bundesgesetzes über die Berufsbildung gegenüber Bund und Kanton;
+
+p)
+
+Überprüfung der Einhaltung der Leistungsvereinbarungen.
+
+III.
+
 Berufsberatung
 
-Der Zentralstelle für Berufsberatung obliegt namentlich:
+§ 6
+Berufs-, Studien- und Laufbahnberatung
+1 Der Berufs-, Studien- und Laufbahnberatung obliegen namentlich:
+
+a) allgemeine Aufklärung über die Berufswahl;
+b)
+
+Führung eines Berufsinformationszentrums (BIZ);
+
+c)
+
+Beratung von Jugendlichen, Lernenden sowie Erwachsenen bezüglich Aus- beziehungsweise Weiterbildungsmöglichkeiten.
+
+2 Die Angebote der Berufs-, Studien- und Laufbahnberatung werden in einem Leistungskatalog festgelegt. Dieser bedarf der Genehmigung
+
+durch das Erziehungsdepartement.
+3 Das Berufsbildungsamt regelt die Zusammenarbeit der Berufs-, Studien- und Laufbahnberatung mit weiteren Amtsstellen.
+
+IV.
+
+Berufliche Grundausbildung
+
 1.
 
-Die allgemeine Aufklärung über die Berufswahl durch Klassenbesprechungen, Vorträge an Elternabenden, Informationsveranstaltungen
-über Lehrberufe und Studienmöglichkeiten, Berufsbesichtigungen sowie durch Orientierungsveranstaltungen für die Lehrerschaft;
-2. die Beratung von Jugendlichen im Einzelfall, die den Ratsuchenden und seinen Eltern helfen soll, aus eigener Erkenntnis und
-Verantwortung eine seinen Anlagen und Neigungen entsprechenden Ausbildung zu wählen;
-3. die Mithilfe bei der Suche von geeigneten Aus- oder Weiterbildungsmöglichkeiten;
-4. die Beratung von Erwachsenen.
+Allgemeines
 
-IV. Berufliche Grundausbildung
-1.
+§ 7
+Zusammenarbeit
 
-Berufslehre
+Das Berufsbildungsamt fördert die Zusammenarbeit aller Bildungspartner, insbesondere in den Berufsbildungs- und den Kurskommissionen.
+§ 8
+Qualitätssicherung und -entwicklung
+1 Das Berufsbildungsamt legt die Instrumente zur Qualitätssicherung und –entwicklung im Bereich der beruflichen Grundausbildung für die
+
+Schulen, die Lehrbetriebe, die überbetrieblichen Kurse sowie die Kurse und Weiterbildungskurse für Berufsbildende fest.
+2 Es sorgt für die Durchführung und beaufsichtigt diese.
+
+2.
+
+Vorbereitung auf die berufliche Grundbildung
+
+§ 9
+Lehrgänge zur Vorbereitung auf die berufliche Grundbildung
+1 Das Erziehungsdepartement ist zuständig für die Festlegung und Koordination des kantonalen Angebots an Lehrgängen zur Vorbereitung auf
+
+die berufliche Grundbildung und bezeichnet die Bildungsträger.
+2 Der Berufsbildungsrat genehmigt die Ausbildungspläne der Lehrgänge zur Vorbereitung auf die berufliche Grundbildung.
+3 Der Bildungsträger stellt die Ausweise aus.
+
+§ 10
+Zulassung
+1 Bei Vorliegen eines Ausbildungsvertrages weist das Berufsbildungsamt die Lernenden den entsprechenden Lehrgängen zur Vorbereitung auf
+
+die berufliche Grundbildung zu.
+2 In den übrigen Fällen entscheiden die Bildungsanbietenden.
+
+3.
+
+Berufliche Grundbildung
 
 a)
 
 Allgemeine Vorschriften
 
-§ 7
+§ 11
+Ausbildungsplätze
+
+Das Berufsbildungsamt betreibt ein Lehrstellenmarketing und trifft in Zusammenarbeit mit den Organisationen der Arbeitswelt geeignete
+Massnahmen zur Schaffung von Lehrstellen, um ein möglichst ausreichendes und bedarfsgerechtes Angebot an Ausbildungsplätzen im Bereich
+der beruflichen Grundbildung zu erlangen.
+§ 12
 Aufsicht
+1 Das Berufsbildungsamt beaufsichtigt in Zusammenarbeit mit den Organisationen der Arbeitswelt die Ausbildung in den Lehrbetrieben durch
 
-Das Amt für Berufsbildung überwacht die Ausbildung in den Lehrbetrieben durch Betriebsbesuche, Gespräche mit den Lehrvertragsparteien und
-durch Rückfragen bei den Berufsschulen. Es überwacht und betreut insbesondere die Ausbildung in Betrieben, die erstmals oder unter
-veränderten Verhältnissen Lehrlinge ausbilden oder die zu Beanstandungen Anlass gegeben haben.
-§ 8
-Lehrmeisterkurse
+Betriebsbesuche, Gespräche mit den Lehrvertragsparteien sowie durch Rückfragen bei Berufsfachschulen. Es überwacht und betreut
+insbesondere die Ausbildung in Betrieben, die erstmals oder unter veränderten Verhältnissen Lernende ausbilden oder die zu Beanstandungen
+Anlass gegeben haben. Dem Berufsbildungsamt ist jederzeit von den Bildungspartnern über alle Belange des Ausbildungsverhältnisses Auskunft
+zu erteilen und Zutritt zu den betrieblichen Arbeits- und Unterkunftsräumen der Lernenden zu gewähren.
+2 Die Aufsicht über überbetriebliche Kurse erfolgt durch die Einsitznahme von Vertretungen des Berufsbildungsamtes
 
-Das Amt für Berufsbildung ist zuständig für die Organisation und die Durchführung von Lehrmeisterkursen sowie für die allfällige Dispensation
-der Lehrmeister vom Besuch der obligatorischen Lehrmeisterkurse nach den Richtlinien des Bundesamtes.
-§ 9
-Einführungskurse
+in den
 
-Das Amt für Berufsbildung beaufsichtigt die Durchführung der Einführungskurse. Erscheint dies angezeigt, trifft es Absprachen über die
-Durchführung interkantonaler Einführungskurse und nimmt, soweit notwendig Einsitz in die zuständigen Kurskommissionen.
-§ 10 18)
-Anstellung von Kursinstruktoren
+Kurskommissionen.
+3 Die Aufsicht über die Berufsfachschulen erfolgt durch die jeweiligen Aufsichtskommissionen.
+4 In allen übrigen Bereichen obliegt die Aufsicht dem Berufsbildungsamt.
 
-Das Amt für Berufsbildung stellt die Voraussetzungen für eine Anstellung von hauptamtlichen Kursinstruktoren nach Anhören des zuständigen
-Kursträgers fest.
+§ 13
+Ausbildungskurse für Berufsbildende
+1 Das Berufsbildungsamt ist zuständig für die Organisation und Durchführung der obligatorischen Ausbildungskurse für Berufsbildende der
+
+beruflichen Praxis.
+2 Es beaufsichtigt die obligatorischen Ausbildungskurse von privaten Anbietenden.
+3 Berufsbildende können bei entsprechender Vorbildung vom Berufsbildungsamt ganz oder teilweise von Ausbildungskursen dispensiert
+
+werden.
+4 Der Berufsbildungsrat ist zuständig für die Übertragung von obligatorischen Kursen für Berufsbildende der beruflichen Praxis an
+
+Organisationen der Arbeitswelt.
+§ 14
+Weiterbildungskurse für Berufsbildende
+1 Bei Bedarf oder auf Antrag der Organisationen der Arbeitswelt werden obligatorische berufsspezifische Weiterbildungskurse und
+
+Lehrmeistertagungen durchgeführt, insbesondere bei Änderungen von Bildungsverordnungen und Bildungsplänen.
+2 Das Berufsbildungsamt kann fakultative Weiterbildungskurse anbieten.
+
+§ 15
+Überbetriebliche Kurse für Lernende
+1 Der Kursstandort der überbetrieblichen Kurse für Lernende wird von den Organisationen der Arbeitswelt in Absprache mit dem
+
+Berufsbildungsamt festgelegt.
+2 Das Berufsbildungsamt kann Lernende vom Besuch der obligatorischen überbetrieblichen Kurse befreien.
+
+§ 16
+Andere Institutionen
+1 Die Angebote der dualen Grundausbildung können bei Bedarf durch die Führung von Lehrwerkstätten, Handelsmittel- und Fachmittelschulen
+
+oder anderen zu diesem Zweck anerkannten Institutionen für die Bildung in beruflicher Praxis ergänzt werden.
+2 Das
+
+Berufsbildungsamt
+Bildungsinstitution.
+
+beaufsichtigt die Bereiche der Bildung in beruflicher Praxis in Zusammenarbeit mit der jeweiligen
+
+3 Die Aufsicht über die Qualifikationsverfahren obliegt den zuständigen kantonalen Prüfungsgremien.
 
 b)
 
-Lehrverhältnis
+Ausbildungsverhältnis
 
-§ 11
-Ausbildungsbewilligung
-1 Das Amt für Berufsbildung prüft auf Gesuch hin die betrieblichen und personellen Voraussetzungen für die Ausbildung von Lehrlingen und
+§ 17
+Bildungsbewilligung
+1 Das Berufsbildungsamt prüft die betrieblichen und personellen Voraussetzungen für die Ausbildung von Lernenden und teilt den Entscheid
 
-teilt den Entscheid dem Gesuchsteller schriftlich mit. Es kann zur Abklärung nach Bedarf Sachverständige zuziehen.
-2 Die Ausbildungsbewilligung kann zur Sicherstellung einer geordneten Ausbildung mit Bedingungen und Auflagen verbunden werden.
+schriftlich mit. Es kann zur Abklärung Sachverständige beiziehen.
+2 Das Berufsbildungsamt kann die Bildungsbewilligung unter dem Vorbehalt erteilen, dass der Nachweis einer berufspädagogischen
 
-§ 12
-Kontrollbesuche
+Qualifikation im Äquivalent von 100 Lernstunden bzw. 40 Kursstunden gemäss der Berufsbildungsverordnung des Bundes innert einer Frist von
+zwei Jahren nachgereicht wird.
+3 Die Bildungsbewilligung kann befristet erteilt oder zur Sicherstellung einer geordneten Ausbildung mit weiteren Bedingungen und Auflagen
 
-Die Vertreter des Amtes für Berufsbildung haben zu Kontrollzwecken jederzeit Zutritt zu den Arbeits- und Unterkunftsräumen der
-Auszubildenden. Sie sind berechtigt, die in den Betrieben mit der Lehrlingsausbildung Beauftragten und die Lehrlinge zu befragen.
-§ 13
-Register der Lehrbetriebe
+verbunden werden.
+4 Das Berufsbildungsamt befindet über die von den jeweiligen Bildungsverordnungen abweichenden Voraussetzungen für das Erlangen einer
 
-Das Amt für Berufsbildung führt ein Register über die Lehrbetriebe. Daraus sollen insbesondere die Anzahl der abgeschlossenen Verträge,
-Grund und Zeitpunkt allfälliger vorzeitiger Vertragsauflösungen, die Ergebnisse der Abschlussprüfungen sowie die Namen der verantwortlichen
-Ausbilder ersichtlich sein.
-§ 14
-Lehrvertrag
-1 Die Lehrverträge sind dem Amt für Berufsbildung in dreifacher Ausfertigung zur Genehmigung einzureichen. Ein Exemplar ist für das Amt
+Bildungsbewilligung.
+5 Die Bewilligung kann entzogen werden, wenn die gesetzlichen Bestimmungen nicht eingehalten oder die Bedingungen und Auflagen nicht
 
-und je eines für die beiden Vertragsparteien bestimmt.
-2 Stimmen die Texte nicht überein, ist das beim Amt registrierte Vertragsexemplar massgebend.
+erfüllt werden.
+§ 18
+Register
 
-§ 15
-Lehrvertragsformulare
+Das Berufsbildungsamt führt Register, welche über die Anbietenden der beruflichen Praxis, die abgeschlossenen Ausbildungsverträge, Grund
+und Zeitpunkt allfälliger vorzeitiger Vertragsauflösungen, die Ergebnisse der Abschlussprüfungen sowie die Namen der verantwortlichen
+Ausbildenden Auskunft geben.
+§ 19
+Ausbildungsverträge
+1 Ausbildungsverträge wie Lehr-, Vorlehr-, Anlehr- und Praktikumsverträge sind dem Berufsbildungsamt in dreifacher Ausfertigung zur
 
-Es sind die vom Amt herausgegebenen oder von diesem anerkannten Lehrvertragsformulare zu verwenden.
-§ 16
+Genehmigung einzureichen. Ein Exemplar ist für das Amt und je eines für die Vertragsparteien bestimmt.
+2 Das Berufsbildungsamt bezeichnet die zu verwendenden Vertragsformulare für die berufliche Ausbildung und die weiteren notwendigen
+
+Formulare für Zusatzvereinbarungen.
+§ 20
+Ausbildungsverbund
+
+Bei Ausbildungsverhältnissen mit mehreren Ausbildungsorten sind die Zuständigkeiten und Verantwortungen im Ausbildungsvertrag oder in
+einer Zusatzvereinbarung zu regeln.
+§ 21
 Lehrbeginn
 
-Der Beginn der Lehre ist auf den Anfang des Berufsschuljahres festzulegen; über Ausnahmen bedarf es der vorgängigen Zustimmung der Amtes
-für Berufsbildung.
-§ 17
-Austausch oder Versetzung von Lehrlingen
+Der Beginn der Lehre ist in der Regel auf den 1. August festzulegen.
+c)
 
-Ohne Bewilligung des Amtes für Berufsbildung dürfen zwischen den Lehrbetrieben keine Lehrlinge ausgetauscht oder versetzt werden.
+Beruflicher Unterricht
+
+§ 22
+Berufsfachschulen
+1 Das Erziehungsdepartement entscheidet über die Führung von Berufsfachklassen und deren Zuweisung zu den Berufsfachschulen.
+2 Das Berufsbildungszentrum des Kantons Schaffhausen ist die kantonale Berufsfachschule für die gewerblich-industriellen Berufe sowie für die
+
+Gesundheitsberufe. Dem Berufsbildungszentrum zusätzlich angegliedert sind:
+a) die Lehrgänge auf Vorbereitung auf die berufliche Grundbildung;
+b)
+
+eine Berufsmittelschule technischer Richtung;
 
 c)
 
-Beruflicher Unterricht und Berufsmaturität 2)
+je eine höhere Fachschule in den Bereichen Technik und Pflege.
 
-§ 18
-Aufsichtskommissionen
-1 Die Aufsichtskommissionen üben die unmittelbare Aufsicht über die Schulen aus und überwachen die Schulführung und den Schulunterricht
+3 Die Führung einer Berufsfachschule für die kaufmännischen Berufe sowie die Berufe des Detailhandels wird mittels Leistungsvereinbarung
 
-durch Schulbesuche.
-2 Die Aufsichtskommissionen bestehen aus höchstens neunzehn Mitgliedern. Sie können für besondere Aufgaben Arbeitsausschüsse bestellen
-und zur Behandlung einzelner Geschäfte weitere Fachleute und Lehrlinge mit beratender Stimme beiziehen. 18)
-3 Den Aufsichtskommissionen obliegen die Aufgaben, die ihnen das Einführungsgesetz zuweist, sowie namentlich:
+auf den Kaufmännischen Verband Schaffhausen übertragen. Der Handelsschule KVS sind zusätzlich angegliedert:
+a) eine Handelsmittelschule;
+b)
 
-1. Die Vorberatung des Voranschlages und der Rechnung zuhanden der vorgesetzten Instanzen;
-2. der Antrag an den Regierungsrat zur Anstellung des Schulleiters; 18)
-3. die Anstellung des Schulleiters und der übrigen Schulleitungsmitglieder an nicht kantonalen Berufsfachschulen; 18)
-4. der Antrag über die individuellen Unterrichtsentlastungen für Schulleitungsmitglieder und Lehrpersonen an das Erziehungsdepartement; 18)
-5.
+eine Berufsmittelschule kaufmännischer Richtung;
 
-der Entscheid über individuelle Unterrichtsentlastungen für Schulleitungsmitglieder und Lehrpersonen an nicht kantonalen
-Berufsfachschulen; 18)
+c)
 
-6. die Genehmigung der Stundenpläne und des Jahresberichtes.
-7. die Festlegung der Unterrichtsform und der Anzahl Unterrichtswochen pro Schuljahr für die Landwirtschafts- und Haushaltungsschule; 2)
-8. die Behandlung von Rekursen gegen Aufnahmeprüfungs- und Promotionsentscheide. 7)
-§ 19
-Inspektoren
-1 Dem Berufsschulinspektor obliegt die Aufsicht über den beruflichen Unterricht.
-2 Der Turn- und Sportunterricht an den Berufsschulen wird durch den Turninspektor des Kantons beaufsichtigt.
-3 Das Erziehungsdepartement 5) weist den Inspektoren die einzelnen Aufgaben durch Pflichtenhefte zu.
+eine höhere Fachschule im Bereich Wirtschaft.
 
-§ 20
-Schulärztlicher Dienst
-1 Die Schulärzte werden durch die Aufsichtskommissionen gewählt.
-2 Der Schulärztliche Dienst jeder Berufsschule wird durch die Schulleitung im Einvernehmen mit dem zuständigen Schularzt organisiert.
-3 Lehrlinge haben Anspruch auf eine einmalige kostenlose schulärztliche Untersuchung, für welche das Berufsbildungsamt auf Gesuch hin
-Gutscheine abgibt. 16)
-
-§ 21
-Ferien der Lehrlinge
-
-Die Ferien sind während der Schulferien zu beziehen und zu gewähren. Nur in begründeten Fällen können die Ferien während der Schulzeit
-bewilligt werden.
-§ 22
-Absenzen der Lehrlinge
-
-Als Entschuldigungsgründe für Absenzen vom Schulunterricht gelten Krankheit, aussergewöhnliche Familienereignisse, Militärdienst,
-Feuerwehrdienst, amtliche Vorladungen, konfessionelle Feiertage und ausnahmsweise die gesetzlichen Ferien. Geschäftliche Inanspruchnahme
-kann nur in Notfällen als Entschuldigungsgrund berücksichtigt werden.
 § 23
-Ordnungsbussen
+Zulassung
+1 Nach Genehmigung des Lehrvertrages weist das Berufsbildungsamt die Lernenden der jeweiligen Berufsfachschule zu.
+2 Über die Zulassung der übrigen Lernenden zur Berufsfachschule entscheidet das Berufsbildungsamt in Absprache mit der jeweiligen
 
-1 Verstösse gegen die Absenzen- und Disziplinarordnung einer Schule werden mit Ordnungsbussen von 5 Fr. bis 50 Fr. belegt.
-2 Weitere Disziplinarmassnahmen bleiben vorbehalten.
+Schulleitung.
+§ 24
+Aufsichtskommissionen über Berufsfachschulen
+1 Die Aufsichtskommissionen bestehen aus höchstens 15 Mitgliedern. Sie setzen sich zusammen aus:
 
-§ 24 2)
-Berufsmaturität
-1 Das Berufsbildungszentrum des Kantons Schaffhausen (BBZ) führt bei genügender Schülerzahl eine Berufsmittelschule gewerblicher und
+a) höchstens elf Vertretungen der Organisationen der Arbeitswelt, welche die verschiedenen Ausbildungsrichtungen angemessen vertreten;
+b)
 
-technischer Fachrichtung, die zur entsprechenden Berufsmaturität führt.
-2 Die Kaufmännische Berufsschule führt bei genügender Schülerzahl eine Berufsmittelschule, die zur kaufmännischen Berufsmaturität führt.
+je einer Vertretung des Erziehungsdepartementes, des Berufsbildungsamtes, der Schulleitung sowie der Lehrenden.
 
-§ 25
-Besuch ausserkantonaler Berufsmittelschulen
-1 Lehrlinge, die für den Pflichtunterricht einer ausserkantonalen Berufsschule zugewiesen werden, besuchen die entsprechenden
+2 Das Erziehungsdepartement bestimmt den Vorsitzenden bzw. die Vorsitzende. Im Übrigen konstituieren sich die Aufsichtskommissionen
 
-ausserkantonalen Berufsmittelschulen.
-2 Lehrlinge, die die Voraussetzungen für den Besuch einer Berufsmittelschule allgemeiner oder gestalterischer Richtung erfüllen, werden der
+selbst.
+3 Die Aufsichtskommissionen können weitere Fachleute mit beratender Stimme für die Behandlung einzelner Geschäfte beiziehen. Für
 
-entsprechenden nächstgelegenen ausserkantonalen Berufsmittelschule zugewiesen. Sie besuchen in der Regel dort auch den Pflichtunterricht an
-der zugehörigen Berufsschule.
-3 Über Ausnahmen entscheidet das Amt für Berufsbildung.
+besondere Kompetenz- oder Leistungsbereiche können sie Geschäfte einer Fachkommission übertragen.
+4 Den Aufsichtskommissionen obliegen namentlich:
 
-§ 26 19)
-Aufnahmeprüfung
-1 Für den Eintritt in die Berufs- und in die Handelsmittelschule ist das Bestehen einer Aufnahmeprüfung erforderlich. Der Prüfungsstoff hat dem
+a) Aufsicht über die Schulentwicklung;
+b)
 
-Lehrstoff der dritten Sekundarklasse zu entsprechen.
-2 Die Aufnahme in die Berufsmittelschule erfolgt am BBZ aufgrund einer schriftlichen Prüfung in den Fächern Französisch oder Englisch,
+Aufsicht über die Realisierung der von der Schulleitung beschlossenen Schulführungsziele;
 
-Deutsch, Mathematik und Geometrie, an der Handelsschule KVS aufgrund einer schriftlichen Prüfung in den Fächern Französisch, Englisch,
-Deutsch und Mathematik.
-3 Die Aufnahme in die Handelsmittelschule erfolgt aufgrund einer schriftlichen Prüfung in den Fächern Französisch, Englisch, Deutsch und
+c)
 
-Mathematik.
-§ 26a 8)
-Berufsmaturitätskommission
-1 Die Abschlussprüfungen der Berufsmittelschulen stehen unter der Aufsicht der Berufsmaturitätskommission. Diese setzt sich zusammen aus
-
-den Schulleitern der Berufsschulen, den Vorstehern der Berufsmittelschulen, je zwei Mitgliedern der Aufsichtskommission der Berufsschulen
-sowie je einem Vertreter des Erziehungsdepartementes, der HWV Zürich und des Technikums Winterthur.
-2 Der Vorsitz wird im Turnus von zwei Jahren abwechselnd von den Schulleitern der Berufsschulen geführt.
-3 Der Berufsmaturitätskommission obliegt namentlich:
-
-1.
-2.
-3.
-4.
-5.
-6.
-
-Die Aufsicht über die Abschlussprüfungen;
-die Bearbeitung von Grundsatzfragen zur Berufsmaturität;
-der Erlass von Prüfungswegleitungen und -weisungen;
-das Bestimmen der Prüfungsleiter auf Antrag der Berufsschulleiter;
-die Behandlung von Rekursen gegen Prüfungsentscheide;
-die Pflege des Kontaktes zu den Fachhochschulen.
-
-§ 26b 7)
-Berufsmaturitätszeugnis
-
-Wer die Abschlussprüfung bestanden hat, erhält das Berufsmaturitätszeugnis, sofern er auch die Lehrabschlussprüfung in den berufskundlichen
-und praktischen Fächern bestanden hat. Das Berufsmaturitätszeugnis wird vom Vorsteher des Erziehungsdepartementes und dem zuständigen
-Schulleiter unterzeichnet.
+Aufsicht über die Qualitätssicherung und –entwicklung;
 
 d)
 
-Zwischen- und Lehrabschlussprüfungen
+Mitwirkung bei der Qualifikation der Lehrenden;
 
-§ 27
-Zusammensetzung, Aufgaben und Konstituierung der Prüfungskommissionen
-1 Die Lehrabschlussprüfungen in gewerblich-industrieller Richtung werden durch das Amt für Berufsbildung und die Prüfungskommissionen
-
-vorbereitet und durchgeführt. Die Prüfungskommission besteht aus sieben Mitgliedern. Sie setzt sich zusammen aus Arbeitgeber- und
-Arbeitnehmervertretern, einem Vertreter der Berufsschulen und dem Chef des Amtes für Berufsbildung.
-2 Die Prüfungen für die kaufmännischen Berufe und das Verkaufspersonal werden durch die Kreisprüfungskommission des Kaufmännischen
-
-Vereins Schaffhausen vorbereitet und durchgeführt.
-3 Die Prüfungskommissionen konstituieren sich selbst.
-4 Den Prüfungskommissionen obliegt namentlich:
-
-1. Die Einsetzung von Fach- und Schulexperten nach Anhören der Berufsverbände;
-2. die Information und Schulung der Fach- und Schulexperten;
-
-3.
-4.
-5.
-6.
-7.
-
-die Überwachung der Prüfungen;
-die Prüfung der Expertenberichte und die Antragstellung an das Amt für Berufsbildung über die zu treffenden Massnahmen;
-die Überprüfung und die definitive Festsetzung der Prüfungsnoten sowie das Ausstellen der Notenausweise;
-die Berichterstattung über die durchgeführten Prüfungen an den Berufsbildungsrat;
-die Behandlung von Einsprachen, die sich auf die Organisation und Durchführung der Prüfung sowie auf erteilte Prüfungsnoten beziehen.
-
-§ 28
-Experten
-
-Als Experten sind fachkundige Arbeitgeber und Arbeitnehmer sowie Lehrkräfte an Berufsschulen einzusetzen, die in der Regel an
-Expertenkursen teilgenommen haben und sich wenigstens für eine Amtsdauer zur Verfügung stellen.
-§ 29
-Ausstand der Experten
-
-Die Experten haben in den Ausstand zu treten, wenn eigene Lehrlinge geprüft werden oder wenn sie zu diesen oder deren Lehrmeister in einem
-verwandtschaftlichen Verhältnis stehen.
-§ 30
-Prüfungstermine
-1 Die Anmeldetermine für die Lehrabschlussprüfungen und die Fristen zu deren Durchführungen werden durch das Berufsbildungsamt im
-Einvernehmen mit den Prüfungskommissionen festgelegt und im Amtsblatt veröffentlicht. 9)
-2 Die verantwortlichen Ausbilder sind verpflichtet, ihre Lehrlinge rechtzeitig zu den Prüfungen anzumelden.
-
-§ 31
-Zutritt zu den Prüfungen
-1 Zu den Prüfungen haben ausser den Vertretern des Bundes, des Erziehungsdepartementes 5), den Mitgliedern des Berufsbildungsrates und der
-
-Prüfungskommissionen nur diejenigen Personen Zutritt, die im Besitz einer schriftlichen Bewilligung sind. Zuständig für die Ausstellung solcher
-Bewilligungen ist bei den Prüfungen für gewerblich -industrielle Berufe das Amt für Berufsbildung, bei den Prüfungen für die kaufmännischen
-Berufe und das Verkaufspersonal der Prüfungssekretär der Kreiskommission.
-2 Alle nicht mit der Durchführung oder Beaufsichtigung der Prüfung beauftragten Personen haben sich jeder Einmischung zu enthalten.
-
-§ 32
-Prüfungen ausserhalb des Kantons
-
-Das Amt für Berufsbildung kann einzelne Lehrlinge oder solche bestimmter Berufe ausserkantonalen Prüfungsinstanzen zuweisen, soweit dies
-aus organisatorischen oder finanziellen Gründen zweckmässig erscheint.
-
-e)
-
-Spezielle Bestimmungen für die landwirtschaftliche Grundausbildung 7)
-
-§ 33 2)
-Landwirtschaftliche Berufsbildungskommission
-1 Das landwirtschaftliche Berufsbildungswesen ist einer aus fünf Mitgliedern bestehenden Berufsbildungskommissionen unterstellt. Sie setzt
-
-sich zusammen aus zwei Mitgliedern der Berufsschule, zwei Lehrmeistern und einem Vertreter des Kantonalen Landwirtschaftlichen Vereins
-(KLV). Das Sekretariat wird dem KLV übertragen.
-2 Es können weitere Fachleute mit beratender Stimme zu den Verhandlungen beigezogen werden.
-
-§ 34 2)
-Aufgaben der
-landwirtschaftlichen
-Berufsbildungskommission
-
-Der landwirtschaftlichen Berufsbildungskommission obliegt namentlich:
-1. Die Erteilung und die Verweigerung sowie der Entzug von Ausbildungsbewilligungen für die landwirtschaftlichen Lehrberufe;
-2. die Führung der Lehrstellen - und Lehrvertragsregister;
-3. die Genehmigung und Auflösung von Lehrverträgen;
-4. die Aufsicht über die Lehrverhältnisse;
-5. die Verlängerung der Probezeit;
-6. die Behandlung von Beschwerden aus dem Lehrverhältnis;
-7. die Zulassung von mündigen Personen zu den Berufsprüfungen;
-8. die Organisation und Durchführung der Lehrabschlussprüfungen;
-9. die Ernennung, Aus- und Weiterbildung von Prüfungsexperten;
-10. das Ausstellen von Prüfungsausweisen und Notenblättern;
-11. die Durchführung von Lehrabschlussfeiern;
-
-12. die Durchführung von Kursen und Tagungen für Lehrmeister;
-13. die jährliche Berichterstattung an den Schweizerischen Landwirtschaftlichen Verein und den Berufsbildungsrat;
-14. die Behandlung von Einsprachen, die sich auf die Organisation und Durchführung der Prüfung sowie auf deren Nichtbestehen beziehen.
-
+e) Erlass des Leitbildes sowie der Schulordnung in Zusammenarbeit mit der Schulleitung;
 f)
 
-Spezielle Bestimmungen über die Forstwartlehre
+Erlass weiterer Reglemente;
 
+g)
+
+Kenntnisnahme der Stundenpläne;
+
+h)
+
+Genehmigung der Jahresberichte.
+
+5 Weitere Aufgaben können den Aufsichtskommissionen in der jeweiligen Schulordnung übertragen werden.
+
+§ 25
+Schulordnung
+1 Die Schulordnung enthält Bestimmungen über die Organisation der Schule und des Schulbetriebes, umschreibt die Aufgabenbereiche der an
+
+der Schule beteiligten Organe und Funktionsträger und regelt das Mitspracherecht der Lehrenden und der Lernenden. Das
+Erziehungsdepartement stellt die Koordination der Schulordnungen aller Schulen sicher.
+2 Haus- und Disziplinarordnung bilden integrierte Bestandteile der Schulordnung.
+3 Die Hausordnung enthält Bestimmungen über den Schulbetrieb sowie das Absenzenwesen. Sie wird den Lernenden bei Ausbildungsbeginn
+
+abgegeben.
+4 Die Disziplinarordnung regelt die Massnahmen bei Verstössen gegen die Hausordnung, insb. gegen das Absenzenwesen. Bei schweren
+
+Verstössen gegen die Hausordnung kann das Erziehungsdepartement auf Antrag der Schulleitung Bussen bis zu Fr. 500.-- aussprechen oder
+Lernende vorübergehend oder dauerhaft von der Schule ausschliessen. Die Schulleitung informiert das Berufsbildungsamt und die
+Vertragsparteien über schwere Verstösse.
+§ 26
+Schulleitungen
+
+Die Schulleitungen treffen die zur Erfüllung ihrer Aufgaben erforderlichen Anordnungen, soweit nicht eine andere Instanz zuständig ist, und
+erlassen Richtlinien und Weisungen.
+§ 27
+Berufsmaturitätsschulen
+1 Die Berufsfachschulen führen bei genügender Schülerzahl Berufsmaturitätsklassen. Die Berufsmaturitätsschule kann lehrbegleitend oder als
+
+Vollzeitschule absolviert werden.
+2 Der Schulbetrieb untersteht der Aufsicht jener Berufsfachschule, der die jeweilige Berufsmaturitätsabteilung angegliedert ist.
+3 Das Erziehungsdepartement entscheidet über die Zusammenlegung von Fachrichtungen.
+
+§ 28
+Besuch ausserkantonaler Berufsmaturitätsschulen
+1 Lernende, die für den Pflichtunterricht einer ausserkantonalen Berufsfachschule zugewiesen werden, können vom Berufsbildungsamt den
+
+entsprechenden ausserkantonalen Berufsmaturitätsschulen zugewiesen werden.
+2 Lernende, die eine Fachrichtung besuchen, die im Kanton nicht angeboten wird, werden vom Berufsbildungsamt der entsprechenden,
+
+nächstgelegenen ausserkantonalen Berufsmaturitätsschule zugewiesen.
+
+3 Über die Zuweisung von weiteren Lernenden an ausserkantonale Berufsmaturitätsschulen entscheidet das Berufsbildungsamt.
+
+§ 29
+Berufsmaturitätskommission
+1 Die Berufsmaturitätskommission setzt sich zusammen aus:
+
+a) zwei Vertretungen von Fachhochschulen;
+b)
+
+vier Vertretungen der Organisationen der Arbeitswelt, welche gleichzeitig Mitglieder der Aufsichtskommissionen einer Berufsfachschule
+sind;
+
+c)
+
+einer Vertretung des Berufsbildungsamtes;
+
+d)
+
+je einer Vertretung einer Berufsfachschule im Kanton, welcher eine Berufsmaturitätsschule angeschlossen ist.
+
+2 Das Erziehungsdepartement bestimmt die Vorsitzende bzw. den Vorsitzenden. Im Übrigen konstituiert sich die Berufsmaturitätskommission
+
+selbst.
+3 Die Leitungen der Berufsmaturitätsschulen nehmen an den Sitzungen der Berufsmaturitätskommission mit beratender Stimme teil.
+4 Die Berufsmaturitätskommission legt durch Reglement die Zulassungsbedingungen, die Aufnahmeverfahren, die Stundentafeln, die
+
+Promotionsbestimmungen und die Modalitäten der Abschlussprüfungen fest und beaufsichtigt die Einhaltung dieser Bestimmungen.
+5 Der Berufsmaturitätskommission obliegen weiter insbesondere:
+
+a) Bearbeitung von Grundsatzfragen zur Berufsmaturität;
+b)
+
+Pflege des Kontaktes zu den Fachhochschulen;
+
+c)
+
+Überwachung der Umsetzung der Vorschriften des Bundes;
+
+d)
+
+Genehmigung der Studienführer;
+
+e) Bestimmung der Prüfungsleitungen;
+f)
+
+Bestätigung der Prüfungsexpertinnen und Prüfungsexperten.
+
+§ 30
+Berufsmaturitätszeugnis
+1 Lernende, welche die Abschlussprüfung erfolgreich absolviert haben, erhalten das Berufsmaturitätszeugnis, sofern sie auch das
+
+Qualifikationsverfahren für das eidgenössische Fähigkeitszeugnis bestanden haben.
+2 Absolvierende der Handelsmittelschule erhalten das Berufsmaturitätszeugnis nach bestandenem Handelsdiplom sowie mindestens einjährigem
+
+kaufmännischem Praktikum.
+3 Das Berufsmaturitätszeugnis an Schaffhauser Berufsmaturitätsschulen wird vom Vorsteher bzw. der Vorsteherin des Erziehungsdepartementes
+
+und vom Präsidenten bzw. der Präsidentin der Berufsmaturitätskommission unterschrieben.
+§ 31
+Handelsmittelschulen
+1
+Die Reglemente
+
+für die Handelsmittelschulen betreffend Zulassungsbedingungen, Aufnahmeverfahren, Stundentafeln,
+Promotionsbestimmungen und Abschlussprüfungen werden vom Erziehungsdepartement genehmigt. Sie sind der Berufsmaturitätskommission
+zur Überprüfung bezüglich Gleichwertigkeit der Berufsmaturitätsfächer vorzulegen.
+2 Das Aufnahmeverfahren und die Abschlussprüfungen richten sich bezüglich der Berufsmaturitätsfächer nach denjenigen der
+
+Berufsmaturitätsschule.
+3 Im Übrigen finden die Bestimmungen über die Berufsmaturitätsschule sinngemäss Anwendung.
+
+§ 32
+Freifächer
+1 Von der Berufsfachschule werden als Ergänzung zum Pflichtunterricht Freifächer angeboten.
+2 Als Freifächer gelten auch in Absprache mit den Organisationen der Arbeitswelt angebotene branchenbezogene Zusatzunterrichtsstunden.
+3 Der Besuch von Freifächern setzt genügende Leistungen in der Berufsfachschule und im Lehrbetrieb voraus. Im Einvernehmen mit dem
+
+Lehrbetrieb können diese von Lernenden ohne Lohnabzug besucht werden.
+4 Bei der stundenplanmässigen Festlegung der Freifächer ist bestmöglichst auf die Interessen der Lehrbetriebe Rücksicht zu nehmen.
+5 Bei Uneinigkeit zwischen den Bildungspartnern entscheidet das Berufsbildungsamt.
+6 Die zuständige Aufsichtskommission regelt das Nähere in einem Reglement.
+
+§ 33
+Stützkurse
+1 Die Berufsfachschule kann im Einvernehmen mit den Lehrbetrieben und mit den betreffenden Lernenden den Besuch von Stützkursen als
+
+unentgeltlicher befristeter Zusatzunterricht zur Vertiefung des Pflichtstoffes und zum Aufholen von schulischem Rückstand anordnen.
+2 Bei Uneinigkeit zwischen den Bildungspartnern entscheidet das Berufsbildungsamt.
+3 Die zuständige Aufsichtskommission regelt das Nähere in einem Reglement.
+
+§ 34
+Lernbegleitung
+
+Das Berufsbildungsamt entscheidet über die Modalitäten einer fachkundigen, individuellen Lernbegleitung für Absolvierende einer zweijährigen
+Attestausbildung, deren Bildungserfolg gefährdet ist.
 § 35
-Aufsicht über das Lehrverhältnis
+Schullehr-, Semester- und Stundenpläne
+1 Schullehr- und Stundenpläne sind den Bildungspartnern zugänglich zu machen.
+2 Die Lehrenden haben aus den Schullehr- und den Stundenplänen Semesterpläne zu erstellen. Diese sind der Aufsichtskommission auf
 
-Das Amt für Berufsbildung übt die Aufsicht über die schulische und betriebliche Ausbildung sowie über die Prüfungen der Forstwarte aus.
+Verlangen zur Kenntnisnahme vorzulegen.
 § 36
-Mitwirkung des Kantonsforstamtes
+Dauer des Schuljahres, Ferien
+1 Lehrgänge, welche nicht 40 Unterrichtswochen pro Schuljahr umfassen, können von der zuständigen Aufsichtskommission bewilligt werden.
 
-Das Kantonsforstamt wird durch das Amt für Berufsbildung zur Stellungnahme eingeladen für:
-1.
-2.
-3.
-4.
+Die unterrichtsfreie Zeit ist auf den Ferienkalender der Schulen der Primarstufe und der Sekundarstufe I abzustimmen.
+2 Lernende haben ihre Ferien in der unterrichtsfreien Zeit zu beziehen. Ausnahmen bewilligt die Schulleitung auf Antrag beider
 
-Die Erteilung von Bewilligungen zur Ausbildung von Forstwartlehrlingen;
-die Genehmigung von Lehrverträgen mit verkürzter oder verlängerter Lehrzeit;
-die Ernennung von Prüfungsexperten;
-die Erledigung von Beschwerden.
-
+Lehrvertragsparteien.
 § 37
-Obliegenheiten des Kantonsforstamtes
+Schulentwicklungsprojekte
 
-Dem Kantonsforstamt obliegen folgende Aufgaben:
-1.
-2.
-3.
-4.
-5.
-
-Die Unterstützung des Amtes für Berufsbildung in der Aufsicht über die fachliche Berufsausbildung;
-die Antragstellung an das Amt für Berufsbildung bezüglich zu treffender Massnahmen bei einzelnen Lehrbetrieben;
-die Durchführung der praktischen Lehrabschlussprüfungen;
-die Organisation und Durchführung der Einführungskurse;
-die Aus- und Weiterbildung der Lehrmeister.
-
+Das Erziehungsdepartement kann das Berufsbildungsamt oder die Berufsfachschulen mit der Durchführung von Schulentwicklungsprojekten
+beauftragen. Diese unterstehen der Aufsicht der zuständigen Aufsichtskommissionen.
 § 38
-Finanzierung der Kurse
+Schulärztlicher Dienst
+1 Der schulärztliche Dienst jeder Berufsfachschule wird durch die Schulleitung im Einvernehmen mit dem zuständigen Schularzt bzw. der
 
-Die Kosten für die Einführungskurse der Lehrlinge und für die Aus- und Weiterbildung der Lehrmeister werden nach Abzug allfälliger
-Bundessubventionen und Verbandsbeiträgen dem für das Forstwesen zuständigen Departement 5) belastet. Die Abrechnungen werden durch das
-Kantonsforstamt erstellt.
+zuständigen Schulärztin organisiert.
+2 Lernende haben Anspruch auf eine einmalige kostenlose schulärztliche Untersuchung. Das Berufsbildungsamt regelt die Einzelheiten.
+3 Alles Weitere ist durch separate Verordnung über die schulärztliche Tätigkeit geregelt.
 
-2.
+d)
 
-Anlehre
+Qualifikationsverfahren
 
 § 39
-Allgemeines
+Zuständigkeiten
+1 Die Prüfungskommissionen sind zuständig für die ordnungsgemässe Vorbereitung und Durchführung von Qualifikationsverfahren zur
 
-Die §§ 7, 8, 11 bis 23 und 54 dieser Verordnung gelten sinngemäss auch für die Anlehre.
+Erlangung eines eidgenössischen Fähigkeitszeugnisses oder eines eidgenössischen Berufsattests.
+2 Für die Anerkennung und Validierung von kantonalen Qualifikationsverfahren, die zu einem anderen Abschluss führen, sowie von Verfahren
+
+aufgrund von nicht formal erworbener Bildung ist das Berufsbildungsamt zuständig.
+3 Für nicht in Bildungsverordnungen geregelte Zwischenqualifizierungsverfahren in der Grundbildung ist das Berufsbildungsamt zuständig.
+
 § 40
-Ausbildungsprogramme
+Zusammensetzung und Konstituierung der Prüfungskommissionen
+1 Die Prüfungskommissionen bestehen aus höchstens neun Mitgliedern und setzen sich zusammen aus Vertreterinnen und Vertretern der
 
-Die durch die Betriebe dem Amt für Berufsbildung einzureichenden Ausbildungsprogramme haben den Inhalt und die Dauer der Ausbildung
-sowie die Art der Abschlussarbeiten zu umschreiben. Die Ausbildungsprogramme bilden nach ihrer Genehmigung einen Bestandteil der
-Anlehrverträge.
+Organisationen der Arbeitswelt sowie je einer Vertretung der Berufsfachschulen und des Berufsbildungsamtes. Der Prüfungsleitung ist ein Sitz
+mit beratender Stimme zu gewähren.
+2 Der Berufsbildungsrat bestimmt die Vorsitzende bzw. den Vorsitzenden. Im Übrigen konstituieren sich die Prüfungskommissionen selbst.
+
 § 41
-Berufsschulunterricht
+Prüfungsexperten bzw.
+-expertinnen
+1 Als Prüfungsexperten bzw. -expertinnen sind Fachpersonen sowie Lehrende an Berufsfachschulen einzusetzen, welche die Voraussetzungen
 
-Der Berufsschulunterricht für Anlehrlinge wird an der Gewerblich-Industriellen Berufsschule in besonderen Klassen vermittelt.
+an Berufsbildende erfüllen. Sie haben an Expertenkursen teilzunehmen.
+2 Das Berufsbildungsamt koordiniert die Kurse für Prüfungsexperten und -expertinnen und entscheidet über die Teilnahme.
+
 § 42
-Abschlussarbeiten
+Termine der Qualifikationsverfahren
+1 Die Anmeldetermine für die Qualifikationsverfahren und die Fristen für deren Durchführungen werden durch das Prüfungsgremium festgelegt.
 
-Am Ende der Anlehre wird der Ausbildungsstand der Anlehrlinge durch Fachexperten anhand von Abschlussarbeiten beurteilt.
-
-V. Berufliche Weiterbildung
-1.
-
-Technikerschule
+Dieses stellt den Lehrbetrieben Anmeldeformulare mit den nötigen Informationen zu.
+2 Die Ausbildungsbetriebe sind für die fristgerechte Anmeldung der Lernenden zu den Qualifikationsverfahren verantwortlich.
 
 § 43
-Art der Ausbildung
+Zutritt zu den Qualifikationsverfahren
+1 Zu den Qualifikationsverfahren haben nur Personen Zutritt, welche von der zuständigen Prüfungsleitung dazu ermächtigt wurden.
+2 Personen, die nicht mit der Durchführung oder Beaufsichtigung von Qualifikationsverfahren beauftragt sind, dürfen auf deren Ablauf in keiner
 
-Die Technikerschule bildet in einer kombinierten Unterrichtsform von Klassenunterricht, Individualunterricht und Seminaren Berufsleute
-berufsbegleitend zu «Technikern TS» aus.
+Art und Weise Einfluss nehmen.
 § 44
-Ausbildungsdauer
+Qualifikationsverfahren ausserhalb des Kantons
 
-Die Ausbildung dauert sechs Semester.
-§ 45 15)
-Fachrichtungen
+In begründeten Fällen kann das Berufsbildungsamt Lernende ausserkantonalen Prüfungsinstanzen zuweisen.
+§ 45
+Anrechnung bereits erworbener Bildung
 
-Die Technikerschule führt die Fachrichtungen Elektrotechnik, Maschinenbau und Informatik.
+Das Berufsbildungsamt entscheidet über die Anrechnung bereits erworbener Bildung. Dabei wird in der Regel auf interkantonal anerkannte
+Grundsätze abgestellt.
 § 46
-Zusammenarbeit mit Lehrinstituten
+Andere Qualifikationsverfahren
+1 Das Berufsbildungsamt ist zuständig für den Entscheid über die Zulassung zu Qualifikationsverfahren bei nicht formal erworbener Bildung.
+2 Es bezeichnet die nicht in Bildungserlassen geregelten Verfahren, die zur Feststellung der erforderlichen Qualifikationen geeignet sind.
+3 Die Kosten solcher Verfahren werden den Gesuchsstellenden in der Regel weiterverrechnet.
 
-Der Unterricht kann in Zusammenarbeit mit Lehrinstituten erteilt werden. Insbesondere können von diesen die geeigneten Lehrmittel bezogen
-werden.
 § 47
-Aufsichtskommission, Zusammensetzung
-1 Die Aufsichtskommission besteht aus höchstens sieben Mitgliedern. Sie setzt sich zusammen aus Vertretern des Kantons, der Schulleitung
+Kantonales Zeugnis
 
-sowie der Arbeitgeber und der Arbeitnehmer.
-2 Ein Vertreter der Lehrerschaft und je ein Vertreter der am Unterricht beteiligten Lehrinstitute wohnen den Sitzungen mit beratender Stimme
+Das Berufsbildungsamt kann Lernenden, welche keinen eidgenössisch anerkannten Abschluss erlangen konnten, ein kantonales Zeugnis
+ausstellen. Dieses gibt Auskunft über den individuellen Ausbildungsstand.
 
-bei.
+V.
+
+Höhere Berufsbildung
+
 § 48
-Aufgaben der Aufsichtskommission
-1 Die Aufsichtskommission übt die unmittelbare Aufsicht über die Technikerschule aus. Sie erlässt die Schulordnung, das Reglement über
+Vorbereitungskurse auf eidgenössische Berufsprüfungen oder höhere Fachprüfungen
+1 Sofern der Kanton Beiträge an Vorbereitungskurse Dritter leistet, steht ihm ein Aufsichtsrecht zu.
+2 In Absprache mit dem Erziehungsdepartement und den Organisationen der Arbeitswelt bieten die Berufsfachschulen Vorbereitungskurse auf
 
-Promotionen und Prüfungen sowie die Lehrpläne und genehmigt die Lehrmittel.
-2 Sie ernennt die Prüfungsexperten. 2)
-3 Als Bindeglied zwischen Wirtschaft und Schule klärt sie die Bedürfnisse der Praxis ab und fördert die Technikerausbildung durch geeignete
-
-Massnahmen.
-4 Sie behandelt den Voranschlag und die Rechnung zuhanden der vorgesetzten Instanzen.
-
-2.
-
-Weiterbildungskurse
+eidgenössische Berufsprüfungen und höhere Fachprüfungen an, wenn keine gleichwertigen privaten Angebote bestehen.
+3 Die allgemeinen Bestimmungen für die Berufsfachschulen gelten sinngemäss.
 
 § 49
-Aufsicht
+Höhere Fachschulen
+1 Das Berufsbildungszentrum des Kantons Schaffhausen führt folgende Höhere Fachschulen:
 
-Sofern Bund und Kanton Beiträge an Weiterbildungskurse leisten, steht dem Kanton ein Aufsichtsrecht zu. Die Bestimmungen über den
-beruflichen Unterricht sind sinngemäss auf diese Kurse anwendbar.
+a) Höhere Fachschule für Technik;
+b)
+
+Höhere Fachschule für Pflege.
+
+2 Die Handelsschule des Kaufmännischen Verbandes Schaffhausen führt eine Höhere Fachschule für Wirtschaft.
+3 Über die Führung weiterer kantonaler Höherer Fachschulen entscheidet auf Antrag des Berufsbildungsrates der Regierungsrat.
+4 Die Studiengänge richten sich nach den entsprechenden Vorschriften des Bundes.
+
 § 50
-Ziele
+Aufsichtskommissionen über Höhere Fachschulen
+1 Die Aufsichtskommissionen üben die unmittelbare Aufsicht über die Höheren Fachschulen aus. Sie klären als Bindeglied zwischen den
 
-Die von Berufsschulen, Berufsverbänden, Betrieben oder gemeinnützigen Organisationen durchgeführten Weiterbildungskurse haben, um eine
-Beitragsberechtigung zu erlangen, einem der folgenden Ziele zu dienen:
-1.
-2.
-3.
-4.
-5.
-6.
-7.
+Höheren Fachschulen und der Arbeitswelt die Bedürfnisse der Praxis ab.
+2 Die Aufsichtskommissionen über Höhere Fachschulen setzen sich zusammen aus höchstens sechs Vertretungen der Organisationen der
 
-Der Erhöhung der beruflichen Mobilität;
-der Vorbereitung von Berufsleuten auf Berufs- oder höhere Fachprüfungen;
-der Vorbereitung auf die Aufnahmeprüfung in Höhere Technische Lehranstalten und in Höhere Wirtschafts- und Verwaltungsschulen;
-der Vorbereitung auf Kadertätigkeiten;
-der Einführung in berufliche Spezialgebiete;
-der Umschulung;
-der Vorbereitung Angelernter auf die Lehrabschlussprüfung gemäss Art. 41 Abs. 1 BBG.
+Arbeitswelt sowie je einer Vertretung des Berufsbildungsamtes, der Schulleitung und der Dozierenden. Das Erziehungsdepartement bestimmt
+die Vorsitzende bzw. den Vorsitzenden. Im Übrigen konstituieren sie sich selbst.
+3 Den Aufsichtskommissionen über die Höheren Fachschulen obliegen weiter insbesondere:
 
-VI. Finanzierung
-1.
+a) Beratung der Schulleitung bezüglich Grundsatzfragen der Höheren Berufsbildung;
+b)
 
-Umfang der Beitragsleistungen
+Antragstellung an den Berufsbildungsrat betreffend Einführung neuer Fachrichtungen;
+
+c)
+
+Überwachung der Umsetzung der Vorschriften des Bundes;
+
+d)
+
+Erlass der Studienführer und Lehrpläne;
+
+e) Erlass der Schul-, Promotions- und Prüfungsordnungen;
+f)
+
+Ernennung der Prüfungsexpertinnen und –experten;
+
+g)
+
+Überwachung der Diplomprüfungen;
+
+h)
+
+Erlass weiterer Reglemente in ihrem Zuständigkeitsbereich.
+
+VI.
+
+Weiterbildung
 
 § 51
-Einführungskurse
+Fachstelle Erwachsenenbildung
+1 Das Berufsbildungsamt führt zur Koordination insbesondere der berufsorientierten Weiterbildung eine Fachstelle Erwachsenenbildung.
+2 Insbesondere unterstützt die Fachstelle die Bildungsanbieter mit Beratungs- und Koordinationsleistungen, koordiniert den Erwerb von
 
-Der Kanton leistet an die vom Bund anerkannten anrechenbaren Kosten der Einführungskurse für Lehrlinge einen Beitrag von 25%.
-§ 52
-
-Weiterbildungskurse
-
-Bei Weiterbildungskursen, die nicht durch den Kanton geführt werden, richten sich die Kantonsbeiträge nach der Höhe der Bundesbeiträge.
-§ 53
-Lehrmeisterkurse
-
-Bei Aus- und Weiterbildungskursen für Lehrmeister im Sinne von Art. 11 Abs. 2 EG zum BBG richten sich die Kantonsbeiträge nach der Höhe
-der Bundesbeiträge.
-
-2.
-
-Schulgelder für Lehrlinge mit ausserkantonalem Lehrort oder Wohnsitz im Ausland
-
-§ 54
-Schulgelder für Lehrlinge mit ausserkantonalem Lehrort oder Wohnsitz im Ausland
-1 Für Lehrlinge mit Lehrort ausserhalb des Kantons, welche Schaffhauser Berufsschulen besuchen, erhebt der Schulträger beim Lehrortskanton
-
-ein Schulgeld.
-2 Die Berechnung dieses Schulgeldes richtet sich nach den Grundsätzen des Lehrortskantons über die Schulgeldberechnung für Lehrlinge aus
-
-dem Kanton Schaffhausen.
-3 Für die Lehrlinge mit dem Lehrort im Kanton Schaffhausen und Wohnsitz im Ausland wird ein Schulgeld in Rechnung gestellt, welches beim
-
-Besuch von ausserkantonalen Berufsschulen dem effektiven in Rechnung gestellten Betrag und beim Besuch von Schaffhauser Berufsschulen
-dem Schulgeld für Lehrlinge mit ausserkantonalem Lehrort entspricht 10).
-4 Als Grundlage für die Festsetzung der Schulgelder dient der Abschluss der Schulrechnung des Vorjahres.
-5 Der Regierungsrat genehmigt alljährlich die Ansätze.
-
-3.
-
-Beiträge für den Besuch ausserkantonaler Ausbildungsgänge
-
-§ 55
-Beitragsberechtigte Ausbildungsgänge
-1 Als beitragsberechtigte Ausbildungsgänge im Sinne von Art. 39 Abs. 3 EG zum BBG gelten:
-
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-
-Vorberufliche Ausbildungsgänge;
-Berufslehren, die zu einem anerkannten Abschluss führen;
-Vorbereitungskurse auf die Berufs- bzw. die höhere Fachprüfung;
-eidgenössischen anerkannte Technikerschulen;
-Höhere Technische Lehranstalten;
-Höhere Wirtschafts- und Verwaltungsschulen;
-weitere anerkannte Ausbildungsgänge.
-
-2 Das Verzeichnis der beitragsberechtigten Schulen und Kurse wird in einem separaten Beschluss des Regierungsrates 11) festgelegt.
-
-§ 56
-Anspruchsberechtigung
-1 Anspruchsberechtigt sind Gesuchsteller, die gemäss Art. 23 ff. ZGB seit mindestens sechs Monaten im Kanton Schaffhausen Wohnsitz haben.
-2 Der Anspruch besteht erstmals für das dem Ablauf der Karenzfrist folgende Semester.
-
-§ 57
-Höhe der Ausbildungsbeiträge
-1 Der Maximalbetrag an das Schulgeld ergibt sich aus der Differenz zwischen dem Schulgeld für Schüler aus dem Standortkanton und
-
-demjenigen für Schüler aus dem Kanton Schaffhausen.
-2 Die für die einzelnen Schulen massgebenden Ausbildungsbeiträge werden im Verzeichnis der beitragsberechtigten Schulen und Kurse
-
-festgesetzt.
-3 Für die Ausbildung an einer Abendschule, auch wenn diese länger dauert als an einer Tagesschule, dürfen die Beitragsleistungen gesamthaft
-
-nicht höher sein als jene, welche bei Tagesschulen gewährt werden.
-
-4.
-
-Verdienstausfallentschädigung bei Jugendurlaub 12)
-
-§ 57a 12)
-Anspruchsberechtigung, Gesuchstellung, Auszahlung
-1 Lehrlinge und Anlehrlinge mit zivilrechtlichem Wohnsitz im Kanton Schaffhausen können beim Bezug von Jugendurlaub auf Gesuch hin eine
-
-Verdienstausfallentschädigung gemäss Art. 39a EG zum BBG beim Sozialversicherungsamt geltend machen.
-2 Das Gesuch ist durch den Lehrbetrieb, Lehrling oder Anlehrling einzureichen.
-3 Das Sozialversicherungsamt zahlt die Verdienstausfallentschädigung dem Lehrbetrieb, Lehrling oder Anlehrling aus, wenn der Anspruch
-
-offensichtlich gegeben ist. Bestehen Zweifel an der Anspruchsberechtigung, so entscheidet das Berufsbildungsamt nach Anhören der Beteiligten
-
-über die Auszahlung.
-4 Im weiteren gelten für die Verdienstausfallentschädigung die Bestimmungen des Bundesgesetzes über die Erwerbsausfallentschädigung für
-Dienstleistende in Armee und Zivilschutz (EOG) 13) sinngemäss.
+Bildungsabschlüssen, welche auf nicht formalisierten Bildungswegen erworben wurden und fördert die Qualitätssicherung im Bereich der
+berufsorientierten Weiterbildung.
 
 VII.
 
+Interkantonale Zusammenarbeit
+
+§ 52
+Ausserkantonaler Schulbesuch
+1 Das Berufsbildungsamt kann den Besuch eines ausserkantonalen Bildungsangebots bewilligen und die Kosten dafür ganz oder teilweise
+
+übernehmen, wenn kein entsprechendes Bildungsangebot im Kanton Schaffhausen besteht.
+2 In Einzelfällen kann die Bewilligung auch aus anderen gewichtigen Gründen erteilt werden.
+
+§ 53
+Schulbesuch ausserkantonaler Lernender und Studierender
+
+Zuständig für die Erteilung der Bewilligung an ausserkantonale Lernende bzw. Studierende und Grenzgänger für den Besuch eines
+Bildungsangebots im Kanton im Rahmen der verfügbaren Plätze ist:
+a)
+
+das Berufsbildungsamt für solche mit Ausbildungsvertrag im Bereich der beruflichen Grundbildung, einschliesslich der Lehrgänge zur
+Vorbereitung auf die berufliche Grundbildung;
+
+b)
+
+die zuständige Schulleitung in den übrigen Bereichen der Berufsbildung.
+
+§ 54
+Überbetriebliche Kurse
+
+Das Berufsbildungsamt legt den Kursort von überbetrieblichen Kursen in Absprache mit den betroffenen Organisationen der Arbeitswelt und
+Kantonen fest.
+
+VIII. Finanzierung
+1.
+
+Grundsätze
+
+§ 55
+Vollzug der Beitragsleistungen
+
+Das Berufsbildungsamt ist für den Vollzug der Beitragsleistungen gemäss Gesetz und den nachfolgenden Bestimmungen zuständig.
+§ 56
+Pauschalen
+1 Die Finanzierung der Bildungsangebote erfolgt in der Regel in Form von Pauschalen.
+2 Die konkrete Höhe der einzelnen Pauschalen wird vom Berufsbildungsamt im gesetzlich vorgegebenen Rahmen und gemäss der nachfolgend
+
+bei den einzelnen Leistungsangeboten geregelten Kriterien in einem Reglement festgelegt. Es berücksichtigt interkantonale Richtlinien und
+Empfehlungen und bezieht diese in den Entscheid mit ein.
+§ 57
+Private Anbietende
+
+Bei privaten Anbietenden wird die Höhe des Beitrages in der Leistungsvereinbarung festgelegt. Sie richten sich in der Regel nach den im Gesetz
+und in vorliegender Verordnung festgelegten Finanzierungsgrundsätzen.
+§ 58
+Gleichartige Ausbildungsangebote
+
+Werden verschiedenen gleichartigen Bildungsangeboten Beiträge ausgerichtet, so wird für die Bemessung in der Regel auf das kostengünstigste
+Angebot abgestellt.
+
+§ 59
+Beitragsgesuche
+
+Gesuche um Beiträge sind dem Berufsbildungsamt schriftlich einzureichen. Dieses kann von den Gesuchstellenden sämtliche zum Entscheid
+notwendigen Unterlagen einfordern.
+§ 60
+Abrechnungspflicht
+1 Für bezogene Beiträge haben die Leistungsempfänger dem Berufsbildungsamt eine Abrechnung vorzulegen.
+2 Die Beiträge decken höchstens die ausgewiesenen Kosten. Zuviel bezogene Beiträge werden vom Berufsbildungsamt zurückgefordert oder mit
+
+der nächsten Beitragsleistung verrechnet.
+
+2.
+
+Finanzierung einzelner Leistungen
+
+§ 61
+Ausbildung von Berufsbildenden
+1 Es werden allen kantonalen Anbietenden Beiträge in gleicher Höhe für Aus- und Weiterbildungskurse für Berufsbildende der beruflichen
+
+Praxis ausgerichtet.
+2 An die obligatorischen Ausbildungskurse werden Pauschalen entrichtet, welche 50 Prozent der ausgewiesenen Kosten decken.
+3 An freiwillige Weiterbildungskurse werden Pauschalen entrichtet, welche 30 Prozent der ausgewiesenen Kosten decken.
+4 Die vom Berufsbildungsamt für obligatorisch erklärten Lehrmeistertagungen werden kostendeckend finanziert.
+
+§ 62
+Überbetriebliche Kurse
+1 In der Regel werden den Anbietenden von überbetrieblichen Kursen Pauschalen entrichtet, die 50 Prozent der ausgewiesenen
+
+beitragsberechtigten Kosten decken.
+2 Ist der Kursort im Kanton, können Beiträge bis 75 Prozent der ausgewiesenen beitragsberechtigten Kosten ausgerichtet werden, um dem
+
+Grundsatz Rechnung zu tragen, dass die den Lehrbetrieben verbleibenden Kosten pro Kurstag in allen Berufen vergleichbar sein sollen.
+3 Das Berufsbildungsamt legt die beitragsberechtigten Kosten für die Durchführung der Kurse in einem Reglement fest.
+
+§ 63
+Kosten der Qualifikationsverfahren
+1 Der Kanton trägt in der Regel die Kosten der ordentlichen Qualifikationsverfahren im Bereich der beruflichen Grundbildung.
+2 Beiträge an die übrigen Qualifikationsverfahren werden durch separate Verordnung festgelegt.
+
+§ 64
+Höhere Berufsbildung
+
+Der Kanton trägt die Kosten der Angebote der höheren Berufsbildung, soweit diese nicht durch die vom Regierungsrat festgelegten
+Studiengelder und -gebühren sowie weitere Beiträge Dritter gedeckt werden.
+§ 65
+Weiterbildung
+
+Das Berufsbildungsamt entscheidet über die Unterstützungswürdigkeit von besonderen Angeboten und Massnahmen. Es beachtet dabei
+insbesondere die Bedürfnisse der Bildungspartner.
+§ 66
+Weitere Bildungsbestrebungen
+
+Über die finanzielle Unterstützung von weiteren Bildungsbestrebungen entscheidet die in der Sache zuständige Instanz. Bei Zweifeln über die
+Zuständigkeit entscheidet das Erziehungsdepartement.
+§ 67
+Interkantonale Projekte
+
+Der Regierungsrat entscheidet über die Leistung von Beiträgen an Organisationen und Projekte zur Förderung der interkantonalen Koordination.
+§ 68
+Bauten
+
+Über die Leistung von Beiträgen an nichtkantonseigene Bauten entscheidet der Regierungsrat.
+
+IX.
+
+Schulgelder und Gebühren
+
+§ 69
+Kosten der Qualifikationsverfahren
+1 Bei Qualifikationsverfahren ausserhalb eines ordentlichen Bildungsverhältnisses werden den Lernenden die Materialkosten und Raummieten
+
+verrechnet.
+2 Muss ein gesondertes Qualifikationsverfahren durchgeführt werden, werden den Lernenden zusätzlich die Expertenhonorare und
+
+Administrativgebühren in Rechnung gestellt.
+3 In Härtefällen kann das Berufsbildungsamt die Kosten im Sinne von Abs. 1 und 2 ganz oder teilweise erlassen.
+
+§ 70
+Separate Verordnung
+1 Vorbehältlich Abs. 2 legt der Regierungsrat die konkreten Schul- bzw. Studiengelder und Gebühren durch separate Verordnung fest.
+2 Das Erziehungsdepartement legt die Gebühren für folgende Leistungen fest:
+
+a) berufsspezifische Prüfungspauschalen im Bereich der Grundbildung;
+b)
+
+Gebühren für kostenpflichtige Beratungen und Dienstleistungen der Berufs-, Studien- und Laufbahnberatung.
+
+X.
+
 Rechtspflege
 
-§ 58
-Rekurs gegen Semesternoten
-1 Gegen Aufnahmeprüfungs- und Promotionsentscheide sowie gegen die für die Lehrabschlussprüfung, die Abschlussprüfung der Berufs- und
+§ 71
+Semesternoten
+1 Gegen schulische Semesternoten kann von den Lernenden bzw. von deren gesetzlichen Vertretern resp. den Ausbildungsverantwortlichen
 
-Handelsmittelschulen oder der Technikerschule als Erfahrungsnoten massgeblichen Semesternoten kann, vom Schüler bzw. von seinem
-gesetzlichen Vertreter und bei Lehrlingen auch vom Lehrmeister, innert 20 Tagen seit dem Erhalt der Mitteilung bei der Schulleitung zuhanden
-der zuständigen Aufsichtskommission Rekurs erhoben werden. 19)
-2 Die Semesternoten können nicht Gegenstand eines Rekurses im Falle des Nichtbestehens der Lehrabschlussprüfung sein.
+innert 20 Tagen seit dem Erhalt der Mitteilung bei der Schulleitung Einsprache erhoben werden.
+2 Der Einspracheentscheid der Schulleitung ist innert 20 Tagen seit dem Erhalt der Mitteilung mit Rekurs bei der zuständigen
 
-§ 59 2)
-Einsprache gegen Prüfungsresultate
+Aufsichtskommission anfechtbar.
+3 Die für die Lehrabschlussprüfung, die Abschlussprüfung der Berufs- und Handelsmittelschule oder der Technikerschule als Erfahrungsnoten
 
-Bei Nichtbestehen von Prüfungen kann vom Prüfling bzw. seinem gesetzlichen Vertreter oder Lehrmeister innert 20 Tagen nach Erhalt des
-Prüfungsresultats bei der zuständigen Prüfungskommission Einsprache erhoben werden.
+massgeblichen Semesternoten können nicht erst im Falle des Nichtbestehens der entsprechenden Abschlussprüfung Gegenstand einer Einsprache
+oder eines Rekurses sein.
+§ 72
+Aufnahmeprüfungs- und Promotionsentscheide
+1 Gegen Aufnahmeprüfungs- und Promotionsentscheide kann von den Lernenden bzw. von deren gesetzlichen Vertretern resp. den
 
-VIII. Schlussbestimmungen
-§ 60
-1 Diese Verordnung tritt am 1. April 1984 in Kraft. Sie ist im Amtsblatt zu veröffentlichen 14) und in die kantonale Gesetzessammlung
+Ausbildungsverantwortlichen innert 20 Tagen seit dem Erhalt des Entscheids bei der Schulleitung Einsprache erhoben werden.
+2 Der Einspracheentscheid der Schulleitung ist innert 20 Tagen seit dem Erhalt des Entscheids mit Rekurs bei der zuständigen
 
-aufzunehmen.
-2 Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
+Aufsichtskommission bzw. bei der Berufsmaturitätskommission anfechtbar.
+3 Entscheide der zuständigen Aufsichtskommission bzw. der Berufsmaturitätskommission können mit Rekurs an den Berufsbildungsrat
 
-1.
-2.
-3.
-4.
+weitergezogen werden.
+§ 73
+Prüfungsresultate
+1 Bei Nichtbestehen von Qualifikationsverfahren sowie gegen vorgezogene ungenügende Teile von Qualifikationsverfahren kann von den
 
-Die Verordnung zum Einführungsgesetz zum Berufsbildungsgesetz vom 3. Juli 1968;
-die Verordnung über das Haushaltlehrwesen vom 27. Mai 1969;
-die Verordnung über die Forstwartlehre vom 9. April 1969;
-die Verordnung über die Organisation der Technikerschule für Berufstätige vom 1. Oktober 1974.
+Prüflingen bzw. deren gesetzlichen Vertretern oder Ausbildungsverantwortlichen innert 20 Tagen seit dem Erhalt des Prüfungsresultats bei der
+zuständigen Prüfungskommission bzw. im Bereich der Berufsmaturität und der Höheren Fachschulen bei der zuständigen Schulleitung
+Einsprache erhoben werden.
+2 Der Einspracheentscheid der zuständigen Prüfungskommission ist beim Berufsbildungsrat, derjenige der zuständigen Schulleitung bei der
+
+zuständigen Aufsichtskommission bzw. bei der Berufsmaturitätskommission innert 20 Tagen seit dem Erhalt des Entscheids mit Rekurs
+anfechtbar.
+3 Entscheide der zuständigen Aufsichtskommission bzw. der Berufsmaturitätskommmission können innert 20 Tagen seit dem Erhalt des
+
+Entscheids mit Rekurs an den Berufsbildungsrat weitergezogen werden.
+4 Vorgezogene Teile von Qualifikationsverfahren können nicht erst im Falle des Nichtbestehens des Qualifikationsverfahrens Gegenstand einer
+
+Einsprache oder eines Rekurses sein.
+
+XI.
+
+Schlussbestimmungen
+
+§ 74
+Aufhebung bisherigen Rechts
+
+Mit dem Inkrafttreten dieser Verordnung wird die Verordnung zum Einführungsgesetz zum Berufsbildungsgesetz vom 24. Januar 1984
+aufgehoben.
+§ 75
+Inkrafttreten
+
+1 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
+2 Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
 
 Fussnoten:
-Amtsblatt 1984, S. 107, 241; Rechtsbuch 1964, Nr. 202.
-1) SHR 412.100.
-2) Fassung gemäss RRB vom 15. Februar 1994, in Kraft getreten am 1. März
-1994 (Amtsblatt 1994, S. 229).
-3) Eingefügt durch RRB vom 15. Februar 1994, in Kraft getreten am 1. März
-1994, S. 229).
-4) Aufgehoben durch RRB vom 6. Dezember 1988, in Kraft getreten am 1.
-Januar 1989 (Amtsblatt 1988, S. 1297).
-5) Fassung gemäss V vom 9. Dezember 1986, in Kraft getreten am 1. Januar
-1987 (Amtsblatt 1986, S. 1043).
-6) Eingefügt durch RRB vom 6. Dezember 1988, in Kraft getreten am 1. Januar
-1989 (Amtsblatt 1988, S. 1297).
-7) Eingefügt durch RRB vom 15. Februar 1994, in Kraft getreten am 1. März
-1994 (Amtsblatt 1994, S. 229).
-8) Eingefügt durch RRB vom 15. Februar 1994, in Kraft getreten am 1. März
-1994 (Amtsblatt 1994, S. 229).
-9) Fassung gemäss RRB vom 6. Dezember 1986, in Kraft getreten am 1. Januar
-1989 (Amtsblatt 1988, S. 1297).
-10) Fassung gemäss RRB vom 10. Juli 1990, in Kraft getreten am 1. August 1990
-(Amtsblatt 1990, S. 758).
-11) SHR 412.103.
-12) Eingefügt durch RRB vom 10. November 1992, in Kraft getreten am 1. Januar
-1992 (Amtsblatt 1992, S. 1267).
-13) SR 834.1.
-14) Amtsblatt 1984, S. 107, 241.
-15) Fassung gemäss RRB vom 18. April 2000, in Kraft getreten am 1. Mai 2000
-(Amtsblatt 2000, S. 567).
-16) Fassung gemäss RRB vom 15. Juni 2004, in Kraft getreten am 1. August 2004
-(Amtsblatt 2004, S. 841).
-17) Aufgehoben durch RRB vom 29. November 2005, in Kraft getreten am 1.
-Januar 2006 (Amtsblatt 2005, S. 1639).
-
-18) Fassung gemäss RRB vom 29. November 2005, in Kraft getreten am 1. Januar
-2006 (Amtsblatt 2005, S. 1639).
-19) Fassung gemäss RRB vom 24. Januar 2006, in Kraft getreten am 1. Februar
-2006 (Amtsblatt 2006, S. 113).
+Amtsblatt 2006, S.1619
+1) Amtsblatt 2006, S. 1619.
