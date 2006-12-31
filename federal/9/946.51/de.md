@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1725_1725_1725"
 title: "Bundesgesetz vom 6. Oktober 1995 über die technischen Handelshemmnisse (THG)"
 short: "THG"
 lang: "de"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1725_1725_1725/20020601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1725_1725_1725-20020601-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1725_1725_1725/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1725_1725_1725-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 946.51
 
 (THG)
-vom 6. Oktober 1995 (Stand am 7. Mai 2002)
+vom 6. Oktober 1995 (Stand am 1. Januar 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Zuständigkeit des Bundes in auswärtigen Angelegenheiten
@@ -66,8 +66,8 @@ SR 0.632.20 Anhang 1A.6
 5
 BBl 1995 II 521
 6
-Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Juni 2002 (AS 2002
-883 884; BBl 2001 4963).
+Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Juni 2002
+(AS 2002 883 884; BBl 2001 4963).
 
 1
 
@@ -83,10 +83,12 @@ Geltungsbereich
 
 aufstellt.
 2 Es findet Anwendung, soweit nicht andere Bundesgesetze, allgemeinverbindliche
+
 Bundesbeschlüsse oder internationale Abkommen abweichende oder weitergehende
 Bestimmungen enthalten.
-3 Die Artikel 3 und 19 gelten, soweit nicht andere Bundesvorschriften etwas Abweichendes regeln.
+3 Die Artikel 3 und 19 gelten, soweit nicht andere Bundesvorschriften etwas Abwei-
 
+chendes regeln.
 Art. 3
 
 Begriffe
@@ -161,12 +163,12 @@ Konformitätszeichen: das staatlich festgelegte oder anerkannte Zeichen oder
 die staatlich festgelegte oder anerkannte Bezeichnung, womit die Konformität angezeigt wird;
 
 m. Anmeldung: die Hinterlegung der für das Anbieten, das Inverkehrbringen,
-die Inbetriebnahme oder die Verwendung von Produkten erforderlichen
-Unterlagen bei der zuständigen Behörde;
+die Inbetriebnahme oder die Verwendung von Produkten erforderlichen Unterlagen bei der zuständigen Behörde;
 n.
 
 Zulassung: die Bewilligung, Produkte zum angegebenen Zweck oder unter
-den angegebenen Bedingungen anzubieten, in Verkehr zu bringen, in Betrieb zu nehmen oder zu verwenden;
+den angegebenen Bedingungen anzubieten, in Verkehr zu bringen, in Betrieb
+zu nehmen oder zu verwenden;
 
 o.
 
@@ -212,15 +214,14 @@ a.
 
 der öffentlichen Sittlichkeit, Ordnung und Sicherheit;
 
+b.
+
+des Lebens und der Gesundheit von Menschen, Tieren und Pflanzen;
 3
 
 946.51
 
 Aussenhandel
-
-b.
-
-des Lebens und der Gesundheit von Menschen, Tieren und Pflanzen;
 
 c.
 
@@ -244,7 +245,8 @@ des Eigentums.
 
 Art. 5
 
-Ausgestaltung der technischen Vorschriften hinsichtlich der Verfahren
+Ausgestaltung der technischen Vorschriften hinsichtlich
+der Verfahren
 
 1 Soweit Artikel 4 nicht etwas Abweichendes erfordert, werden in der Regel:
 
@@ -291,8 +293,8 @@ Der Bundesrat kann Prüf-, Konformitätsbewertungs-, Anmelde- und Zulassungsverf
 
 4
 
-Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Juni 2002 (AS 2002
-883 884; BBl 2001 4963).
+Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Juni 2002
+(AS 2002 883 884; BBl 2001 4963).
 
 Technische Handelshemmnisse
 
@@ -338,7 +340,8 @@ die Rechtsstellung akkreditierter Stellen und die Rechtswirkungen ihrer Tätigke
 
 3. Abschnitt: Normung
 Art. 11
-Der Bundesrat oder die von ihm bezeichnete Behörde kann im Hinblick auf die Erarbeitung von technischen Normen, auf die in technischen Vorschriften verwiesen
+Der Bundesrat oder die von ihm bezeichnete Behörde kann im Hinblick auf die
+Erarbeitung von technischen Normen, auf die in technischen Vorschriften verwiesen
 wird oder verwiesen werden soll:
 a.
 
@@ -405,24 +408,25 @@ f.
 die Information und Konsultation bezüglich Vorbereitung, Erlass, Änderung
 und Anwendung von technischen Vorschriften oder Normen.
 
-2 Der Bundesrat kann
+2 Der
 
-auch internationale Abkommen über die Information und
+Bundesrat kann auch internationale Abkommen über die Information und
 Konsultation bezüglich Vorbereitung, Erlass, Änderung und Anwendung von Vorschriften oder Normen betreffend Dienstleistungen schliessen.8
 
 8
 
 6
 
-Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Juni 2002 (AS 2002
-883 884; BBl 2001 4963).
+Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Juni 2002
+(AS 2002 883 884; BBl 2001 4963).
 
 Technische Handelshemmnisse
 
 946.51
 
-3 Die Absätze 1 Buchstabe f und 2 sind auch auf Vorschriften der Kantone anwendbar.9
+3 Die Absätze 1 Buchstabe f und 2 sind auch auf Vorschriften der Kantone anwend-
 
+bar.9
 Art. 15
 
 Durchführung
@@ -473,15 +477,14 @@ sie bei serienmässig hergestellten Produkten die Serienidentität nachweisen
 kann und davon ausgehen darf, dass Produkte aus derselben Serie bereits
 rechtmässig in Verkehr gebracht worden sind.
 
-Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Juni 2002 (AS 2002
-883 884; BBl 2001 4963).
-Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Juni 2002 (AS 2002
-883 884; BBl 2001 4963).
+Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Juni 2002
+(AS 2002 883 884; BBl 2001 4963).
+Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Juni 2002
+(AS 2002 883 884; BBl 2001 4963).
 
 7
 
 946.51
-
 Art. 18
 
 Aussenhandel
@@ -503,7 +506,8 @@ ist; oder
 
 c.
 
-nach schweizerischem Recht auf andere Weise ermächtigt oder anerkannt ist.
+nach schweizerischem Recht auf andere Weise ermächtigt oder anerkannt
+ist.
 
 2 Der Prüfbericht oder die Konformitätsbescheinigung einer ausländischen Stelle,
 
@@ -518,10 +522,11 @@ b.
 die ausländische Stelle über eine gleichwertige Qualifikation wie die in der
 Schweiz geforderte verfügt.
 
-3 Das Bundesamt für Aussenwirtschaft11 kann, im Einvernehmen mit dem im betref-
-
-fenden Bereich zuständigen Bundesamt, verordnen, dass Prüfberichte oder Konformitätsbescheinigungen nicht als Nachweise im Sinne von Absatz 2 gelten, wenn geeignete schweizerische Stellen oder von diesen ausgestellte Prüfberichte oder Konformitätsbescheinigungen im Staat der ausländischen Stelle nicht anerkannt werden.
-Dabei sind die gesamtwirtschaftlichen Interessen der Schweiz, insbesondere die aussenwirtschaftlichen, zu berücksichtigen.
+3 Das Bundesamt für Aussenwirtschaft11 kann, im Einvernehmen mit dem im betreffenden Bereich zuständigen Bundesamt, verordnen, dass Prüfberichte oder Konformitätsbescheinigungen nicht als Nachweise im Sinne von Absatz 2 gelten, wenn
+geeignete schweizerische Stellen oder von diesen ausgestellte Prüfberichte oder
+Konformitätsbescheinigungen im Staat der ausländischen Stelle nicht anerkannt
+werden. Dabei sind die gesamtwirtschaftlichen Interessen der Schweiz, insbesondere
+die aussenwirtschaftlichen, zu berücksichtigen.
 
 2. Abschnitt: Nachträgliche Kontrolle (Marktüberwachung)
 Art. 19
@@ -533,7 +538,9 @@ Befugnisse der Kontrollorgane
 aufgrund der jeweiligen gesetzlichen Bestimmungen für die nachträgliche
 Kontrolle zuständigen Organe können die erforderlichen Nachweise und Informationen verlangen, Muster erheben, Prüfungen veranlassen und während der üblichen
 Arbeitszeit die Geschäftsräume auskunftspflichtiger Personen betreten und besichtigen.
+
 2 Die zuständigen Stellen sind berechtigt, die erforderlichen Massnahmen zu treffen,
+
 wenn:
 
 11
@@ -548,9 +555,9 @@ b.
 
 ein Produkt den technischen Vorschriften nicht entspricht; oder
 
-Heute: «Staatssekretariat für Wirtschaft (seco)» (Art. 5 der Organisationsverordnung für
-das Eidgenössische Volkswirtschaftsdepartement vom 14. Juni 1999 - SR 172.216.1; AS
-2000 187 Art. 16).
+Heute: «Staatssekretariat für Wirtschaft (SECO)» (Art. 5 der Organisationsverordnung für
+das Eidgenössische Volkswirtschaftsdepartement vom 14. Juni 1999 – SR 172.216.1;
+AS 2000 187 Art. 16).
 
 Technische Handelshemmnisse
 
@@ -573,7 +580,9 @@ Ausübung der Kontrolle
 
 Ausmass der von den betroffenen Produkten ausgehenden Gefährdung berücksichtigen und dürfen die Verkehrsfähigkeit oder die Verwendung dieser Produkte nicht
 unnötig einschränken.
-2 Massnahmen im Sinne von Artikel 19 Absatz 2 Buchstabe c müssen dem zuständigen Bundesamt gemeldet und durch dieses innerhalb eines Monats bestätigt werden,
+2 Massnahmen im Sinne von Artikel 19 Absatz 2 Buchstabe c müssen dem zuständi-
+
+gen Bundesamt gemeldet und durch dieses innerhalb eines Monats bestätigt werden,
 andernfalls sie dahinfallen. Bestätigt das Bundesamt eine Massnahme, so leitet es
 unverzüglich die Anpassung der technischen Vorschriften ein.
 
@@ -590,7 +599,8 @@ Internationale Amtshilfe
 
 1 Das für den Vollzug oder die Aufsicht über den Vollzug von technischen Vor-
 
-schriften zuständige Bundesamt kann ausländische Behörden, welche für den Vollzug von technischen Vorschriften zuständig sind, um Auskünfte und Unterlagen ersuchen.
+schriften zuständige Bundesamt kann ausländische Behörden, welche für den Vollzug von technischen Vorschriften zuständig sind, um Auskünfte und Unterlagen
+ersuchen.
 2 Es darf ausländischen Behörden, die für den Vollzug von technischen Vorschriften
 
 zuständig sind, Auskünfte und Unterlagen, welche nicht öffentlich zugänglich sind,
@@ -613,7 +623,6 @@ von technischen Vorschriften notwendig sind;
 9
 
 946.51
-
 d.
 
 Aussenhandel
@@ -629,7 +638,7 @@ Art. 23
 
 Fälschungen
 
-Mit Gefängnis oder mit Busse bis zu 200 000 Franken wird bestraft, wer zur Täuschung im Rechtsverkehr:
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer zur Täuschung im Rechtsverkehr:12
 a.
 
 Akkreditierungs-, Prüf-, Konformitäts- oder Zulassungsbescheinigungen
@@ -658,7 +667,10 @@ Art. 24
 
 Falschbeurkundungen
 
-Mit Gefängnis oder mit Busse bis zu 200 000 Franken wird bestraft, wer zur Täuschung im Rechtsverkehr:
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer zur Täuschung im Rechtsverkehr:13
+
+12
+13
 
 10
 
@@ -672,20 +684,26 @@ b.
 als Organ einer Prüf-, Konformitätsbewertungs- oder Zulassungsstelle einen
 unrichtigen Befund über das Vorliegen der Voraussetzungen für das Anbieten, das Inverkehrbringen oder die Inbetriebnahme von Produkten bescheinigt;
 
-c.
-
-als beauftragte Person Tatsachen abklärt, die als Voraussetzungen einer Akkreditierung, Konformitätsbescheinigung oder Zulassung erheblich sind, und
-dabei einen unrichtigen Befund abgibt.
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
 
 Technische Handelshemmnisse
 
-Art. 25
+c.
 
 946.51
 
+als beauftragte Person Tatsachen abklärt, die als Voraussetzungen einer
+Akkreditierung, Konformitätsbescheinigung oder Zulassung erheblich sind,
+und dabei einen unrichtigen Befund abgibt.
+
+Art. 25
+
 Erschleichen falscher Beurkundungen
 
-Mit Gefängnis oder mit Busse bis zu 200 000 Franken wird bestraft, wer durch Täuschung bewirkt:
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer durch Täuschung bewirkt:14
 a.
 
 dass das Organ einer Akkreditierungsstelle eine unrichtige Akkreditierungsbescheinigung ausstellt oder dass eine Person oder Stelle, die mit der Abklärung von Tatsachen beauftragt ist, welche als Voraussetzungen einer Akkreditierung wesentlich sind, einen unrichtigen Befund oder ein unrichtiges
@@ -701,11 +719,12 @@ Art. 26
 
 Gebrauch von unechten oder unwahren Bescheinigungen
 
-Mit Gefängnis oder mit Busse bis zu 200 000 Franken wird bestraft, wer zur Täuschung im Rechtsverkehr:
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer zur Täuschung im Rechtsverkehr:15
 a.
 
 von einem Dritten hergestellte unechte oder unwahre Akkreditierungs-,
-Prüf-, Konformitäts- oder Zulassungsbescheinigungen gebraucht oder gebrauchen lässt;
+Prüf-, Konformitäts- oder Zulassungsbescheinigungen gebraucht oder
+gebrauchen lässt;
 
 b.
 
@@ -722,7 +741,24 @@ Art. 28
 
 Unberechtigtes Ausstellen von Konformitätserklärungen, unberechtigtes Anbringen und Verwenden von Konformitätszeichen
 
-Mit Gefängnis oder mit Busse bis zu 100 000 Franken wird bestraft, wer zur Täuschung im Rechtsverkehr:
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer zur Täuschung im Rechtsverkehr:16
+14
+15
+16
+
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+
+11
+
+946.51
+
+Aussenhandel
+
 a.
 
 Konformitätserklärungen ausstellt oder mit einer Konformitätserklärung versehene Produkte in Verkehr bringt, ohne dass diese Produkte den technischen Vorschriften entsprechen;
@@ -731,17 +767,11 @@ b.
 
 Konformitätszeichen an Produkten anbringt oder Produkte mit einem Konformitätszeichen in Verkehr bringt, ohne dass diese Produkte den technischen Vorschriften entsprechen.
 
-11
-
-946.51
-
 Art. 29
-
-Aussenhandel
 
 Unrechtmässige Vermögensvorteile
 
-Vermögensvorteile, die durch strafbare Handlungen nach den Artikeln 23–28 unrechtmässig erlangt worden sind, können nach den Artikeln 58 ff. des Strafgesetzbuches12 eingezogen werden.
+Vermögensvorteile, die durch strafbare Handlungen nach den Artikeln 23–28 unrechtmässig erlangt worden sind, können nach den Artikeln 69 ff. des Strafgesetzbuches17 eingezogen werden.18
 Art. 30
 
 Strafverfolgung
@@ -761,28 +791,30 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juli 199613
+Datum des Inkrafttretens: 1. Juli 199619
 
-12
-13
+17
+18
+19
 
 12
 
 SR 311.0
+Fassung gemäss Art. 334 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
 BRB vom 17. Juni 1996 (AS 1996 1735)
 
 Technische Handelshemmnisse
 
 946.51
-
 Anhang
 
 Änderungen bisherigen Rechts
-1. Geschäftsverkehrsgesetz14
+1. Geschäftsverkehrsgesetz vom 23. März 196220
 Art. 43 Abs. 3 Bst. f
 ...
 
-2. Bundesgesetz vom 7. Oktober 198315 über den Umweltschutz
+2. Bundesgesetz vom 7. Oktober 198321 über den Umweltschutz
 Art. 40
 ...
 Art. 41 Abs. 1
@@ -790,17 +822,18 @@ Art. 41 Abs. 1
 Art. 47 Abs. 1
 ...
 
-3. Lebensmittelgesetz16
+3. Lebensmittelgesetz vom 9. Oktober 199222
 Art. 3 Abs. 4
 ...
 Art. 20 Abs. 1
 ...
 
-14
-15
-16
+20
+21
+22
 
-SR 171.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+[AS 1962 773, 1984 768, 1989 257, 1985 452, 1987 600 Art. 16 Ziff. 3, 1990 1642,
+1992 2344, 2000 273. AS 2003 3543 Anhang Ziff. I 3]
 SR 814.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 SR 817.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
