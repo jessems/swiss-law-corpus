@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "103.1"
 title: "Publikationsgesetz"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/129967/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/129979/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23114"
 format: "pdf"
 ---
@@ -131,26 +131,30 @@ Formes de la publication
 La publication extraordinaire a lieu
 a
 
-par la voie de la presse, de la radio et de la télévision,
+sur internet, [Teneur du 20. 3. 2006]
 
 b
 
-par voie d'affiches,
+par la voie de la presse, de la radio et de la télévision, [Anciennes lettres a à d]
 
 c
 
-par voie de circulaires envoyées aux personnes visées par l'acte législatif, dans la mesure où
-elles peuvent être désignées nommément, ou
+par voie d'affiches, [Anciennes lettres a à d]
 
 d
 
+par voie de circulaires envoyées aux personnes visées par l'acte législatif, dans la mesure où
+elles peuvent être désignées nommément, ou [Anciennes lettres a à d]
+
+e
+
 par la notification de l'acte législatif conjointement à la décision rendue en application dudit acte.
+[Anciennes lettres a à d]
 
 1.4 Consultation
 Art. 9
-1 Toute personne peut, auprès de la Chancellerie d'Etat, des préfectures et des secrétariats communaux
+1 Toute personne peut, auprès de la Chancellerie d'Etat, [Teneur du 20. 3. 2006]
 
-ou des services désignés par les communes,
 a
 
 consulter le Recueil officiel des lois bernoises;
@@ -160,13 +164,13 @@ b
 consulter et obtenir le texte des actes législatifs qui ont fait l'objet d'une publication extraordinaire
 et n'ont pas encore paru dans le Recueil officiel des lois bernoises.
 
-2 Toute personne peut consulter auprès de la Chancellerie d'Etat le texte intégral des actes législatifs
+2 Toute personne peut consulter ou obtenir le texte intégral des actes législatifs publiés sous la forme d’un
 
-publiés sous la forme d'un renvoi.
+renvoi auprès de l’organisme indiqué à cet effet dans le renvoi. [Teneur du 20. 3. 2006]
 1.5 Effets juridiques de la publication
 Art. 10
-Effets juridiques pour les particuliers
 
+Effets juridiques pour les particuliers
 1 Les actes législatifs ne sont réputés connus et ne lient les particuliers que s'ils sont publiés
 
 conformément aux dispositions de la présente loi.
@@ -190,37 +194,22 @@ Art. 12
 Les actes législatifs publiés dans le Recueil officiel des lois bernoises sont également édités sous forme
 de tirés à part qui peuvent être obtenus auprès de la Chancellerie d'Etat.
 2. Feuilles officielles
-Art. 13
+Art. 13 [Teneur du 20. 3. 2006]
 Publication
 1 Les organes officiels de publication du canton sont, pour la partie francophone, la «Feuille officielle du
 
-Jura bernois» et, pour la partie germanophone, l'«Amtsblatt des Kantons Bern». Les deux feuilles peuvent
-être regroupées par le Conseil-exécutif.
-2 Les feuilles officielles sont éditées et publiées par une entreprise privée, mandatée par la Chancellerie
+Jura bernois» et, pour la partie germanophone, l’«Amtsblatt des Kantons Bern». Les deux feuilles peuvent
+être regroupées en une seule.
+2 La Chancellerie d’Etat publie les feuilles officielles. Elle peut en charger des tiers.
+3 Les feuilles officielles peuvent être publiées sous forme imprimée, sous forme électronique ou sous ces
 
-d'Etat. La Chancellerie d'Etat se charge de la publication s'il n'est pas possible de trouver un éditeur qui
-convienne.
-3 Le contrat d'adjudication n'est valable que s'il a été approuvé par le Conseil-exécutif.
-4 Les feuilles officielles sont soumises à la surveillance de la Chancellerie d'Etat.
-5 Le Conseil-exécutif règle les modalités de détail par voie d'ordonnance. Il édicte des dispositions
+deux formes.
+4 Si elles sont publiées sous ces deux formes, la version imprimée fait foi.
+5 Les feuilles officielles sont soumises à la surveillance de la Chancellerie d’Etat.
+6 Le Conseil-exécutif règle les modalités de détail par voie d’ordonnance. Il édicte des dispositions
 
-concernant notamment
-a
-
-la procédure et les critères d'adjudication,
-
-b
-
-les conditions de prorogation d'une adjudication sans appel d'offres public,
-
-c
-
-le mode de parution et
-
-d
-
-le contenu autorisé de la partie non officielle des feuilles officielles.
-
+concernant notamment le mode de parution et le contenu autorisé de la partie non officielle des feuilles
+officielles.
 Art. 14
 Contenu
 1 La législation spéciale détermine l'objet des publications.
@@ -230,22 +219,12 @@ spéciale ne prévoient pas de disposition contraire.
 Art. 15
 Effet
 Le contenu d'une publication officielle est réputé connu dès la parution de celle-ci.
-Art. 16
+Art. 16 [Teneur du 20. 3. 2006]
 Consultation
-Toute personne peut consulter,
-
-a
-
-auprès de la Chancellerie d'Etat, la collection complète des deux feuilles officielles;
-
-b
-
-auprès des préfectures, des secrétariats communaux ou des services désignés par les
-communes, la Feuille officielle de la partie concernée du canton de l'année en cours et de l'année
-précédente.
-
+Toute personne peut consulter les feuilles officielles auprès de la Chancellerie d’Etat.
 3. Feuilles officielles d'avis
 Art. 17
+
 Publication
 1 Les feuilles officielles d'avis sont les organes de publication officiels des communes et servent d'organes
 
@@ -255,10 +234,10 @@ de publication spéciaux dans les districts.
 de syndicats de communes, de personnes morales de droit privé ou dans le cadre de rapports
 contractuels de droit public ou privé. Elles peuvent mandater une entreprise privée pour éditer, imprimer et
 diffuser leurs feuilles officielles d'avis.
-3 Les feuilles officielles d'avis sont réputées reconnues par l'Etat dès que les dispositions statutaires qui
+3 Les feuilles officielles d'avis sont réputées reconnues par le canton [Teneur du 20. 3. 2006] dès que les
 
-régissent leurs organismes responsables ou les contrats d'édition ont été approuvés par l'Office des
-affaires communales et de l'organisation du territoire [Teneur du 23. 6. 1993] .
+dispositions statutaires qui régissent leurs organismes responsables ou les contrats d'édition ont été
+approuvés par l'Office des affaires communales et de l'organisation du territoire [Teneur du 23. 6. 1993] .
 4 Les feuilles officielles d'avis sont soumises à la surveillance de l'Office des affaires communales et de
 
 l'organisation du territoire [Teneur du 23. 6. 1993] .
@@ -275,7 +254,7 @@ Ordonnances
 concernant notamment
 a
 
-les conditions de la reconnaissance par l'Etat,
+les conditions de la reconnaissance par le canton [Teneur du 20. 3. 2006] ,
 
 b
 
@@ -321,52 +300,50 @@ déterminées. Le Conseil-exécutif peut décider de ne pas insérer des actes l
 validité est brève.
 4 Le Recueil systématique des lois bernoises est édité dans les deux langues officielles.
 
-Art. 21
+Art. 21 [Teneur du 20. 3. 2006]
 Consultation
-Toute personne peut consulter le Recueil systématique des lois bernoises auprès de la Chancellerie d'Etat
-et des préfectures.
+Toute personne peut consulter le Recueil systématique des lois bernoises auprès de la Chancellerie
+d’Etat.
+
 5. Répertoires des textes publiés dans les recueils
 Art. 22
 Les actes législatifs publiés dans le Recueil officiel des lois bernoises et ceux contenus dans le Recueil
 systématique des lois bernoises sont énumérés dans deux répertoires distincts, édités chaque année.
 Chaque répertoire comprend un registre alphabétique des matières.
-6. Traitement électronique des données
-Art. 23
-1 La Chancellerie d'Etat peut, elle-même ou en collaboration avec des tiers, éditer sur support
+6. Publication sous forme imprimée et sous forme électronique [Teneur du 20. 3. 2006]
+Art. 23 [Teneur du 20. 3. 2006]
+Formes de la publication du ROB et du RSB [Teneur du 20. 3. 2006]
+1 Le Recueil officiel des lois bernoises et le Recueil systématique des lois bernoises ainsi que leurs
 
-informatique le Recueil officiel des lois bernoises, le Recueil systématique des lois bernoises et les
-répertoires.
-2 La version imprimée du Recueil officiel des lois bernoises fait foi dans tous les cas.
+répertoires sont publiés sous forme imprimée et sous forme électronique.
+2 La version intégrale des textes publiés sous la forme d’un renvoi peut n’être publiée que sous forme
 
+imprimée.
+3 La version imprimée du Recueil officiel des lois bernoises fait foi.
+
+Art. 23a [Introduit le 20. 3. 2006]
+Consultation gratuite
+La consultation du Recueil officiel des lois bernoises, du Recueil systématique des lois bernoises ainsi
+que des feuilles officielles est gratuite, qu'ils soient publiés sous forme imprimée ou électronique.
 7. Mise à jour et rectifications
 7.1 Mise à jour
 Art. 24
 Sont abrogés les lois et les décrets qui ne figurent pas dans les volumes I à V du Recueil officiel des lois,
 décrets et ordonnances du canton de Berne et qui ont été édictés avant le 1er janvier 1941.
 7.2 Rectifications
-Art. 25
-Lois et décrets:
-1. avant la publication
+Art. 25 [Teneur du 20. 3. 2006]
+Lois et décrets [Teneur du 20. 3. 2006]
 1 Lorsque des erreurs altérant manifestement le sens d'un acte législatif adopté par le Grand Conseil sont
 
-constatées, la Commission de rédaction peut ordonner les corrections nécessaires avant la publication
-dans le Recueil officiel des lois bernoises.
-2 Les corrections seront indiquées dans les recueils des lois bernoises.
+constatées, la Commission de rédaction peut ordonner les corrections nécessaires.
+2 Si la rectification est décidée avant la publication de l'acte législatif concerné dans le Recueil officiel des
 
+lois bernoises, les corrections seront indiquées dans les recueils des lois bernoises.
+3 Si elle est décidée après la publication de l'acte législatif, la rectification est insérée dans le Recueil
+
+officiel des lois bernoises et entre en vigueur le premier jour du mois suivant sa publication.
 Art. 26
-2. après la publication
-1 Les erreurs altérant manifestement le sens d'un acte législatif constatées après la publication dans le
-
-Recueil officiel des lois bernoises sont corrigées selon une procédure législative abrégée.
-2 La Commission de rédaction soumet au Grand Conseil une proposition écrite et motivée, après avoir
-
-entendu le Conseil-exécutif et le président ou la présidente de la commission consultative, si cette
-personne est encore membre du Grand Conseil.
-3 Le Grand Conseil traite l'affaire sans délai et sans examen préalable par une commission spéciale.
-4 La correction adoptée par le Grand Conseil est soumise, pour autant qu'il s'agisse d'une loi, au
-
-référendum facultatif. Elle entre en vigueur cinq jours après sa publication dans le Recueil officiel des lois
-bernoises.
+... [Abrogé le 20. 3. 2006]
 Art. 27
 Actes législatifs selon l'article 2, lettres d et e
 1 Les erreurs altérant manifestement le sens du texte constatées dans les actes législatifs énoncés à
@@ -376,14 +353,10 @@ l'article 2, lettres d et e sont rectifiées par l'autorité qui a édicté l'ac
 
 dans le Recueil officiel des lois bernoises.
 8. Consultation prévue par le droit fédéral
-Art. 28
-1 Toute personne peut consulter le Recueil officiel des lois fédérales et le Recueil systématique du droit
+Art. 28 [Teneur du 20. 3. 2006]
+Toute personne peut consulter gratuitement le Recueil officiel du droit fédéral, le Recueil systématique du
+droit fédéral ainsi que la Feuille fédérale auprès de la Chancellerie d’Etat.
 
-fédéral auprès de la Chancellerie d'Etat et des préfectures.
-2 Le Conseil-exécutif règle dans une ordonnance à quel endroit et dans quelle mesure d'autres recueils
-
-d'actes législatifs ou documents peuvent être consultés conformément aux dispositions du droit fédéral sur
-les publications officielles.
 9. Exécution, dispositions transitoires et finales
 9.1 Exécution
 Art. 29
@@ -429,7 +402,6 @@ Art. 33
 Abrogation d'un acte législatif
 L'arrêté du Conseil-exécutif du 13 juin 1941 concernant l'édition d'un nouveau Bulletin cantonal des lois
 est abrogé.
-
 Art. 34
 Entrée en vigueur
 La présente loi entre en vigueur le 1er janvier 1994.
@@ -440,8 +412,11 @@ le vice-chancelier: Krähenbühl
 Appendice
 18.1.1993 L
 BL 1993/123; en vigueur dès le 1. 1. 1994
+
 Modifications
 23.6.1993 L
 BL 1993/445; en vigueur dès le 1. 1. 1994
 16.9.2004 L
 ROB 05–45 (art. 117); L sur le personnel (LPers); en vigueur dès le 1. 7. 2005
+20.3.2006 L
+ROB 06–105; en vigueur dès le 1. 1. 2007
