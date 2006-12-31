@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2995_2995_2995"
 title: "Legge federale del 21 marzo 1997 sull'aiuto agli investimenti nelle regioni montane (LIM)"
 short: "LIM"
 lang: "it"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2995_2995_2995/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2995_2995_2995-20060701-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2995_2995_2995/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2995_2995_2995-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -156,7 +156,7 @@ d.
 
 servono al mantenimento, al rinnovamento e al potenziamento delle infrastrutture di base e sono realizzati in Comuni o parti di regioni conformemente all’articolo 17 capoverso 2 lettera c.
 
-Aiuto agli investimenti nelle regioni montane - LF
+Aiuto agli investimenti nelle regioni montane – LF
 
 Art. 7
 
@@ -213,15 +213,14 @@ Garanzie e responsabilità dei Cantoni
 1 I Cantoni provvedono affinché vi siano garanzie sufficienti per il rimborso dei
 
 mutui di aiuto agli investimenti.
-2 Le perdite derivanti dai mutui di aiuto agli investimenti sono per metà a carico del
 
-Cantone che ha assegnato il mutuo al beneficiario.
 3
 4
 
-Termine rettificato dalla Commissione di redazione dell’AF (art. 33 LRC)
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-Di detta modificazione è stato tenuto conto in tutto il presente testo.
+Termine rettificato dalla Commissione di redazione dell’AF [art. 33 LRC –
+RU 1974 1051].
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta
+modificazione è stato tenuto conto in tutto il presente testo.
 
 3
 
@@ -229,6 +228,9 @@ Di detta modificazione è stato tenuto conto in tutto il presente testo.
 
 Sviluppo economico
 
+2 Le perdite derivanti dai mutui di aiuto agli investimenti sono per metà a carico del
+
+Cantone che ha assegnato il mutuo al beneficiario.
 3 Per evitare casi di rigore, il Consiglio federale può ridurre la responsabilità del
 
 Cantone o rinunciare a farla valere.
@@ -274,25 +276,25 @@ programma di sviluppo.
 
 mente. Il programma di sviluppo può essere elaborato assieme al piano direttore
 quale parte integrante di una pianificazione globale. I Cantoni disciplinano i particolari.
-4 Gli enti regionali per lo sviluppo prendono provvedimenti che consentano di sor-
-
-vegliare la realizzazione del programma di sviluppo.
 5
 
 6
 
 4
 
-Oggi: «Segretariato di Stato dell’economia (Seco)» (art. 5 dell’O del 14 giu. 1999
+Oggi: «Segretariato di Stato dell’economia (SECO)» (art. 5 dell’O del 14 giu. 1999
 sull’organizzazione del Dipartimento federale dell’economia, RS 172.216.1,
 RU 2000 187 art. 9).
 FF 1991 IV 196
 
-Aiuto agli investimenti nelle regioni montane - LF
-
-Art. 17
+Aiuto agli investimenti nelle regioni montane – LF
 
 901.1
+
+4 Gli enti regionali per lo sviluppo prendono provvedimenti che consentano di sor-
+
+vegliare la realizzazione del programma di sviluppo.
+Art. 17
 
 Programma pluriennale
 
@@ -361,19 +363,20 @@ dai Cantoni.
 2 I contributi di cui all’articolo 18 capoverso 1 lettere d ed e sono determinati e ero-
 
 gati dall’Ufficio federale.
+
+5
+
+901.1
 Art. 20
+
+Sviluppo economico
 
 Partecipazione dei Cantoni
 
 I contributi della Confederazione sono concessi soltanto a condizione che i Cantoni
 partecipino al finanziamento delle prestazioni e delle spese di cui all’articolo 18
 capoverso 1 almeno per il 25 per cento.
-5
-
-901.1
 Art. 21
-
-Sviluppo economico
 
 Finanziamento
 
@@ -413,14 +416,17 @@ della politica regionale.
 federali.
 
 Sezione 5: Rimedi giuridici
-Art. 24
-Le decisioni dell’Ufficio federale, nonché le decisioni cantonali di ultima istanza
-sono impugnabili presso la Commissione di ricorso del Dipartimento federale
-dell’economia.
+Art. 247
+Le decisioni dell’Ufficio federale e le decisioni cantonali di ultima istanza sono
+impugnabili mediante ricorso al Tribunale amministrativo federale.
+7
 
 6
 
-Aiuto agli investimenti nelle regioni montane - LF
+Nuovo testo giusta il n. 122 dell’all. alla L del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+
+Aiuto agli investimenti nelle regioni montane – LF
 
 901.1
 
@@ -429,7 +435,7 @@ Art. 25
 
 Diritto previgente: abrogazione
 
-La legge federale del 28 giugno 19747 sull’aiuto agli investimenti nelle regioni
+La legge federale del 28 giugno 19748 sull’aiuto agli investimenti nelle regioni
 montane è abrogata.
 Art. 26
 
@@ -438,10 +444,10 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 19988
+Data dell’entrata in vigore: 1° gennaio 19989
 
-7
 8
+9
 
 [RU 1975 392, 1980 1798, 1985 397, 1991 857 all. n. 24, 1992 288 all. n. 43]
 DCF del 26 nov. 1997 (RU 1997 3001).
@@ -452,7 +458,7 @@ DCF del 26 nov. 1997 (RU 1997 3001).
 
 Sviluppo economico
 
-Allegato9
+Allegato10
 (art. 2)
 
 Regioni di montagna ai sensi dell’articolo 2
@@ -488,7 +494,7 @@ Comuni: Boltigen, Gsteig, Lauenen, Lenk, Saanen, St. Stephan, Zweisimmen.
 Kiesental
 Comuni: Aeschlen, Arni (BE), Biglen, Bleiken bei Oberdiessbach, Bowil, Brenzikofen, Freimettigen, Grosshöchstetten, Häutligen, Herbligen, Konolfingen, Linden, Mirchel, Niederhünigen, Oberdiessbach, Oberbünigen, Oberthal, Schlosswil, Walkringen, Zäziwil.
 
-9
+10
 
 8
 
@@ -497,7 +503,7 @@ Aggiornato giusta il n. I dell’O del 13 dic. 1999 (RU 2000 179), del 9 gen. 20
 dell’art. 1 dell’O del 30 giu. 2004 (RU 2004 3439) e del 31 mag. 2006, in vigore dal
 1° lug. 2006 (RU 2006 2359).
 
-Aiuto agli investimenti nelle regioni montane - LF
+Aiuto agli investimenti nelle regioni montane – LF
 
 901.1
 
@@ -581,7 +587,7 @@ Luzein, Saas, Schiers, Seewis im Prättigau, St. Antönien, St. Antönien Aschar
 
 10
 
-Aiuto agli investimenti nelle regioni montane - LF
+Aiuto agli investimenti nelle regioni montane – LF
 
 901.1
 
@@ -633,8 +639,8 @@ Mathod, Mauborget, Montagny-près-Yverdon, Montcherand, Mutrux, Novalles, Onnens
 
 Sviluppo economico
 
-Orbe, Orges, Pomy, Premier, Provence, Rances, Romainmôtier-Envy, Romairon, Sergey,
-Ste-Croix, Suscévaz, Treycovagnes, Valeyres-sous-Montagny, Valeyres-sous-Rances, Vallorbe, Vaugondry, Vaulion, Villars-Burquin, Villars-sous-Champvent, Vugelles-La Mothe, Vuiteboeuf, Yverdon-les-Bains, Yvonand.
+Orbe, Orges, Pomy, Premier, Provence, Rances, Romainmôtier-Envy, Romairon, Sergey, SteCroix, Suscévaz, Treycovagnes, Valeyres-sous-Montagny, Valeyres-sous-Rances, Vallorbe,
+Vaugondry, Vaulion, Villars-Burquin, Villars-sous-Champvent, Vugelles-La Mothe, Vuiteboeuf, Yverdon-les-Bains, Yvonand.
 Vallée de Joux
 Comuni: L’Abbaye, Le Chenit, Le Lieu.
 Goms
@@ -676,7 +682,7 @@ Môtiers (NE), Noiraigue, St-Sulpice (NE), Travers.
 
 12
 
-Aiuto agli investimenti nelle regioni montane - LF
+Aiuto agli investimenti nelle regioni montane – LF
 
 901.1
 
