@@ -1,58 +1,72 @@
 ---
 jurisdiction: "FR"
 number: "122.72.31"
-title: "Verordnung über die Festsetzung der Gehaltsskalen des Staatspersonals und die Teuerungsanpassung für das Jahr 2006"
+title: "Verordnung über die Festsetzung der Gehaltsskalen des Staatspersonals und die Teuerungsanpassung für das Jahr 2007"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/24561/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/24562/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5502"
 format: "pdf"
 ---
 
 122.72.31
 Verordnung
-vom 20. Dezember 2005
+vom 12. Dezember 2006
 
 über die Festsetzung der Gehaltsskalen des Staatspersonals
-und die Teuerungsanpassung für das Jahr 2006
+und die Teuerungsanpassung für das Jahr 2007
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 81 und 137 des Gesetzes vom 17. Oktober 2001
 über das Staatspersonal (StPG);
-gestützt auf die Artikel 91 und 155 des Reglements vom 17. Dezember
-2002 über das Staatspersonal (StPR);
+gestützt auf den Artikel 155 des Reglements vom 17. Dezember 2002 über
+das Staatspersonal (StPR);
 in Erwägung:
-Am 1. Januar 2006 muss entsprechend dem Entscheid des Grossen Rates
-über die Abschaffung der Treueprämie der Höchstbetrag jeder
-Gehaltsklasse der Gehaltsskalen um 300 Franken erhöht werden. Dieser
-Mehrbetrag von 300 Franken wird für den Teuerungsausgleich 2006 nicht
-berücksichtigt. Der für diese Erhöhung erforderliche Betrag wurde im
-Voranschlag 2006 eingestellt. Die Gehaltsskalen müssen somit auf den 1.
-Januar 2006 entsprechend angepasst werden.
-Der Landesindex der Konsumentenpreise, der als Bezugsgrösse für die
-Berechnung der Teuerungsausgleichs für die Gehälter des Staatspersonals
-dient, lag Ende November 2005 bei 105,4 Punkten (Basis Mai 2000 = 100
-Punkte). Gegenüber November 2004 (104,4 Punkte) ist er somit um 1
-Punkt, also ungefähr 1 % gestiegen. Der vom Grossen Rat bereits
-genehmigte Voranschlag 2006 berücksichtigt diese Erhöhung des
-Landesindexes. Demzufolge kann der vollständige Teuerungsausgleich für
-das Jahr 2006 ab dem 1. Januar 2006 gewährt werden.
-Diese Massnahmen wurden bei den Personalverbänden in die
-Vernehmlassung geschickt.
+Der vom Grossen Rat genehmigte Voranschlag 2007 berücksichtigt
+Gehaltsanpassungen von 1 %. Der Landesindex der Konsumentenpreise,
+der als Bezugsgrösse für die Berechnung der Teuerungsausgleichs für die
+Gehälter des Staatspersonals dient, lag Ende November 2006 bei
+105,9 Punkten (Basis Mai 2000 = 100 Punkte). Gegenüber November 2005
+(105,4 Punkte) ist er somit um 0,5 Punkte, also ungefähr 0,5 % gestiegen.
+In Anbetracht der gegenwärtigen Finanzlage des Staates, der
+obligatorischen periodischen Anpassung der Gehaltsskalen an die
+Reallohnentwicklung auf dem Arbeitsmarkt und des grundsätzlichen
+schrittweisen Einbezugs der Treueprämie in das Grundgehalt werden die
+Teuerung vollständig ausgeglichen und die erforderlichen realen
+Anpassungen der Gehaltsskalen vorgenommen.
 Auf Antrag der Finanzdirektion,
 
 beschliesst:
-
+Art. 1
+Anpassung der Gehaltsskalen
+1 Die allgemeine Gehaltsskala und die Sondergehaltskala (Gehaltsskalen)
+werden um 0,8 % angepasst.
+2 In dieser Erhöhung enthalten sind der vollständige Teuerungsausgleich
+und die reale Anpassung der Gehaltsskalen. Dieser Anpassung wird bei
 1
 
 122.72.31
 
 Staatspersonal, Gehaltsskalen – V
 
-Art. 1
-Allgemeine Gehaltsskala per 1. Januar 2006
-1 Für die Festsetzung des Grundgehalts des Staatspersonals per 1. Januar
-2006 gilt folgende allgemeine Gehaltsskala:
+den nächsten realen Anpassungen der Gehaltsskala nach Artikel 81 Abs. 2
+Bst. b StPG Rechnung getragen.
+3 Die Gehaltsskalen 2007 entsprechen dem Index von 105,9 Punkten vom
+November 2006 (Mai 2000 = 100).
+Art. 2
+
+Erhöhung des Höchstbetrags der Gehaltsklassen und Kürzung
+der Treueprämie
+1 Nach Anpassung der Gehaltsskalen gemäss Artikel 1 wird der
+Höchstbetrag der einzelnen Gehaltsklassen um 900 Franken erhöht
+(13. Monatsgehalt eingeschlossen).
+2 Gemäss Artikel 155 Abs. 3 StPR wird die Treueprämie um 450 Franken
+gekürzt.
+
+Art. 3
+Allgemeine Gehaltsskala per 1. Januar 2007
+1 Die für die Festsetzung des Grundgehalts des Staatspersonals per
+1. Januar 2007 massgebende allgemeine Gehaltsskala ist folgende:
 Klasse
 
 Minimum
@@ -69,233 +83,143 @@ Monatsgehalt)
 
 01
 
-38 125.20
+38 431.80
 
-41 302.30
+41 634.45
 
-52 468.20
+53 731.80
 
-56 840.55
+58 209.45
 
 02
 
-38 907.00
+39 219.60
 
-42 149.25
+42 487.90
 
-54 261.60
+55 536.60
 
-58 783.40
+60 164.65
 
 03
 
-39 795.00
+40 114.20
 
-43 111.25
+43 457.05
 
-56 161.80
+57 473.40
 
-60 841.95
+62 262.85
 
 04
 
-40 788.00
+41 115.00
 
-44 187.00
+44 541.25
 
-58 141.20
+59 465.40
 
-62 986.30
+64 420.85
 
 05
 
-41 893.20
+42 229.20
 
-45 384.30
+45 748.30
 
-60 258.00
+61 596.60
 
-65 279.50
+66 729.65
 
 06
 
-43 093.20
+43 438.20
 
-46 684.30
+47 058.05
 
-62 444.40
+63 796.80
 
-67 648.10
+69 113.20
 
 07
 
-44 396.40
+44 752.20
 
-48 096.10
+48 481.55
 
-64 759.80
+66 127.20
 
-70 156.45
+71 637.80
 
 08
 
-45 811.20
+46 178.40
 
-49 628.80
+50 026.60
 
-67 161.00
+68 544.60
 
-72 757.75
+74 256.65
 
 09
 
-47 326.80
+47 706.60
 
-51 270.70
+51 682.15
 
-69 637.80
+71 038.20
 
-75 440.95
+76 958.05
 
 10
 
-48 954.60
+49 347.00
 
-53 034.15
+53 459.25
 
-72 201.60
+73 619.40
 
-78 218.40
+79 754.35
 
 11
 
-50 689.20
+51 099.00
 
-54 913.30
+55 357.25
 
-74 948.40
+76 387.80
 
-81 194.10
+82 753.45
 
 12
 
-52 531.80
+52 953.00
 
-56 909.45
+57 365.75
 
-77 776.80
+79 258.80
 
-84 258.20
+85 863.70
 
 13
 
-54 487.20
+54 924.00
 
-59 027.80
+59 501.00
 
-80 668.20
+82 170.00
 
-87 390.55
+89 017.50
 
 14
 
-56 553.00
+57 006.60
 
-61 265.75
+61 757.15
 
-83 721.00
+85 243.80
 
-90 697.75
-
-15
-
-58 729.80
-
-63 623.95
-
-86 833.80
-
-94 069.95
-
-16
-
-61 023.60
-
-66 108.90
-
-90 114.00
-
-97 623.50
-
-17
-
-63 432.60
-
-68 718.65
-
-93 433.80
-
-101 219.95
-
-18
-
-65 952.60
-
-71 448.65
-
-96 914.40
-
-104 990.60
-
-19
-
-68 592.60
-
-74 308.65
-
-100 516.20
-
-108 892.55
-
-20
-
-71 353.80
-
-77 299.95
-
-104 238.60
-
-112 925.15
-
-21
-
-74 229.00
-
-80 414.75
-
-108 024.60
-
-117 026.65
-
-22
-
-77 225.40
-
-83 660.85
-
-112 007.40
-
-121 341.35
-
-23
-
-80 347.20
-
-87 042.80
-
-116 115.60
-
-125 791.90
+92 347.45
 
 2
 
@@ -317,147 +241,241 @@ Maximum
 (einschl. 13.
 Monatsgehalt)
 
+15
+
+59 200.80
+
+64 134.20
+
+88 378.20
+
+95 743.05
+
+16
+
+61 513.20
+
+66 639.30
+
+91 681.80
+
+99 321.95
+
+17
+
+63 941.40
+
+69 269.85
+
+95 025.60
+
+102 944.40
+
+18
+
+66 481.20
+
+72 021.30
+
+98 530.80
+
+106 741.70
+
+19
+
+69 145.20
+
+74 907.30
+
+102 160.80
+
+110 674.20
+
+20
+
+71 926.20
+
+77 920.05
+
+105 932.40
+
+114 760.10
+
+21
+
+74 824.80
+
+81 060.20
+
+109 746.00
+
+118 891.50
+
+22
+
+77 844.60
+
+84 331.65
+
+113 757.60
+
+123 237.40
+
+23
+
+80 991.00
+
+87 740.25
+
+117 895.20
+
+127 719.80
+
 24
 
-83 588.40
+84 258.60
 
-90 554.10
+91 280.15
 
-120 292.80
+122 103.00
 
-130 317.20
+132 278.25
 
 25
 
-86 955.00
+87 652.20
 
-94 201.25
+94 956.55
 
-124 595.40
+126 436.80
 
-134 978.35
+136 973.20
 
 26
 
-90 441.00
+91 165.80
 
-97 977.75
+98 762.95
 
-129 067.80
+130 942.20
 
-139 823.45
+141 854.05
 
 27
 
-94 056.00
+94 813.20
 
-101 894.00
+102 714.30
 
-133 619.40
+135 529.80
 
-144 754.35
+146 823.95
 
 28
 
-97 798.20
+98 582.40
 
-105 948.05
+106 797.60
 
-138 347.40
+140 315.40
 
-149 876.35
+152 008.35
 
 29
 
-101 664.60
+102 480.00
 
-110 136.65
+111 020.00
 
-143 149.80
+145 153.20
 
-155 078.95
+157 249.30
 
 30
 
-105 662.40
+106 510.20
 
-114 467.60
+115 386.05
 
-148 159.80
+150 200.40
 
-160 506.45
+162 717.10
 
 31
 
-109 788.00
+110 668.20
 
-118 937.00
+119 890.55
 
-153 297.00
+155 374.80
 
-166 071.75
+168 322.70
 
 32
 
-114 046.20
+114 961.20
 
-123 550.05
+124 541.30
 
-158 517.00
+160 633.80
 
-171 726.75
+174 019.95
 
 33
 
-118 435.20
+119 385.60
 
-128 304.80
+129 334.40
 
-163 917.60
+166 074.60
 
-177 577.40
+179 914.15
 
 34
 
-122 956.80
+123 943.20
 
-133 203.20
+134 271.80
 
-169 450.80
+171 648.60
 
-183 571.70
+185 952.65
 
 35
 
-127 613.40
+128 639.40
 
-138 247.85
+139 359.35
 
-175 119.00
+177 361.80
 
-189 712.25
+192 141.95
 
 36
 
-132 403.80
+133 465.80
 
-143 437.45
+144 587.95
 
-180 921.60
+183 230.40
 
-195 998.40
+198 499.60
 
 2
 
 Die Gehaltsskala entspricht dem Landesindex der Konsumentenpreise
-von 105,4 Punkten (Mai 2000 = 100 Punkte).
-Art. 2
+von 105,9 Punkten (Mai 2000 = 100 Punkte).
 
-Sondergehaltsskala per 1. Januar 2006
+3
 
+122.72.31
+
+Staatspersonal, Gehaltsskalen – V
+
+Art. 4
+Sondergehaltsskala per 1. Januar 2007
 1 Für die Festsetzung des Grundgehalts gewisser Personalkategorien des
-
-Staates per 1. Januar 2006 gilt folgende Sondergehaltsskala:
+Staates per 1. Januar 2007 gilt folgende Sondergehaltsskala:
 Klasse
 
 Minimum
@@ -474,66 +492,61 @@ Monatsgehalt)
 
 H01
 
-137 319.60
+138 420.60
 
-148 762.90
+149 955.65
 
-186 849.00
+189 201.60
 
-202 419.75
+204 968.40
 
 H02
 
-142 392.00
+143 533.80
 
-154 258.00
+155 494.95
 
-193 009.20
+195 408.00
 
-209 093.30
+211 692.00
 
 H03
 
-147 593.40
+148 777.20
 
-159 892.85
+161 175.30
 
-199 197.00
+201 642.00
 
-215 796.75
+218 445.50
 
 H04
 
-152 934.60
+154 161.00
 
-165 679.15
+167 007.75
 
-205 600.80
+208 093.80
 
-222 734.20
-
-3
-
-Staatspersonal, Gehaltsskalen – V
-
-122.72.31
+225 434.95
 
 2
 
 Die Gehaltsskala entspricht dem Landesindex der Konsumentenpreise
-von 105,4 Punkten (Mai 2000 = 100 Punkte).
-Art. 3
+von 105,9 Punkten (Mai 2000 = 100 Punkte).
+
+Art. 5
 Aufhebung bisherigen Rechts
-Die Verordnung vom 21. Dezember 2004 über die allgemeine Gehaltsskala
-des Staatspersonals und den Teuerungsausgleich für das Jahr 2005 (SGF
+Die Verordnung vom 20. Dezember 2005 über die allgemeine Gehaltsskala
+des Staatspersonals und den Teuerungsausgleich für das Jahr 2006 (SGF
 122.72.31) wird aufgehoben.
-Art. 4
+Art. 6
 Subventionierte Sektoren
 In den Sektoren, deren Personalkosten vom Staat subventioniert werden,
 werden die Subventionen im gleichen Verhältnis angepasst wie die
 Gehälter des Staatspersonals.
-Art. 5
+Art. 7
 Inkrafttreten
-Diese Verordnung tritt am 1. Januar 2006 in Kraft.
+Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
 4
