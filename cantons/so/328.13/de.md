@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "328.13"
 title: "Verordnung über die Begnadigung"
 lang: "de"
-version: "1973-01-04"
-source: "https://www.lexfind.ch/tolv/75537/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/75538/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15050"
 format: "pdf"
 ---
 
 328.13
 Verordnung über die Begnadigung
-RRB vom 22. Dezember 1972
+RRB vom 22. Dezember 1972 (Stand 1. Januar 2007)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 394 b, 395, 396 und 401 des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937 und § 225 Absatz 4 der Strafprozessordnung (StPO) vom 7 Juni 1970
@@ -24,13 +24,13 @@ Das Begnadigungsgesuch kann nach Artikel 395 StGB und § 223 Absatz 1
 StPO gestellt werden:
 a) vom Verurteilten;
 b) von seinem gesetzlichen Vertreter;
-c) mit Einwilligung des Verurteilten von seinem Verteidiger oder seinem
-Ehegatten.
+c) mit Einwilligung des Verurteilten von seinem Verteidiger, seinem Ehe1
+gatten oder eingetragenen Partner. )
 § 2.
 Zuständigkeit
 Zuständig zur Begnadigung sind nach § 222 StPO.
 a) der Kantonsrat inbezug auf Urteile, durch die eine Zuchthaus- oder
-eine 6 Monate übersteigende Gefängnisstrafe ausgesprochen oder eibis 1
+eine 6 Monate übersteigende Gefängnisstrafe ausgesprochen oder eibis 2
 ne Massnahme im Sinne der Artikel 42 und 100 ) StGB angeordnet
 wurde;
 b) der Regierungsrat in allen übrigen Fällen, mit Einschluss der Kostennachlassgesuche im Zusammenhang mit Strafurteilen.
@@ -48,7 +48,11 @@ ________________
 1
 
 )
+)
 
+2
+
+§ 1 Buchstabe c Fassung vom 23. Oktober 2006 Notariatsverordnung.
 Vgl. BG vom 18. März 1971.
 
 1
@@ -57,12 +61,15 @@ Vgl. BG vom 18. März 1971.
 § 4.
 Bearbeitung
 1
-Das Justiz-Departement bearbeitet die Begnadigungsgesuche. Es erhebt
-die Akten und Informationen und stellt dem Regierungsrat Antrag.
+1
+Das Bau- und Justizdepartement ) bearbeitet die Begnadigungsgesuche.
+Es erhebt die Akten und Informationen und stellt dem Regierungsrat Antrag.
 § 5.
 Aufschiebende Wirkung
 Für die Gewährung oder Ablehnung der aufschiebenden Wirkung ist nach
-§ 224 Absatz 2 StPO der Vorsteher des Justiz-Departementes zuständig.
+2
+§ 224 Absatz 2 StPO der Vorsteher des Bau- und Justizdepartementes )
+zuständig.
 § 6.
 Verweigerung der aufschiebenden Wirkung
 1
@@ -87,14 +94,29 @@ Bedingungen und den Widerruf der bedingten Begnadigung gelten sinngemäss die Re
 Über den Widerruf der bedingten Begnadigung befindet der Regierungsrat.
 § 9.
 Anordnung des Strafvollzuges
-Bei Ablehnung des Begnadigungsgesuches oder bei Widerruf einer bedingt ausgesprochenen Begnadigung hat das Polizei-Departement unter
-Vorbehalt von § 220 StPO den Strafvollzug ungesäumt anzuordnen.
+Bei Ablehnung des Begnadigungsgesuches oder bei Widerruf einer be3
+dingt ausgesprochenen Begnadigung hat das Departement des Innern )
+unter Vorbehalt von § 220 StPO den Strafvollzug ungesäumt anzuordnen.
 § 10. Neues Gesuch
 Ist die Begnadigungsbehörde auf ein Gesuch nicht eingetreten oder hat sie
 es abgewiesen, so kann sie, wenn innert Jahresfrist ein Wiedererwägungsgesuch oder ein neues Begnadigungsgesuch gestellt wird, Nichteintreten
 beschliessen.
 
+________________
+1
+
+)
+)
+)
+
 2
+3
+
+2
+
+Bezeichnung gemäss Departementszusammenlegung vom 27. Juni 1995
+Bezeichnung gemäss Departementszusammenlegung vom 27. Juni 1995.
+Bezeichnung gemäss Departementszusammenlegung vom 27. Juni 1995.
 
 328.13
 C. Besondere Verfahrensvorschriften
@@ -112,7 +134,15 @@ Begnadigungen (§ 2 lit. b) nach seinem Geschäftsreglement.
 
 D. Schlussbestimmungen
 § 14. Inkrafttreten
-Diese Verordnung tritt am 1. Januar 1973 in Kraft.
-Inkrafttreten am 4. Januar 1973
+1
+Diese Verordnung tritt am 1. Januar 1973 in Kraft. )
+
+________________
+1
+
+)
+
+Inkrafttreten der Änderungen vom:
+- 23. Oktober 2006 am 1. Januar 2007.
 
 3
