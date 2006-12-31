@@ -1,40 +1,38 @@
 ---
 jurisdiction: "GR"
 number: "872.150"
-title: "Ausführungsbestimmungen zum Gesetz über den Öffentlichen Verkehr im Kanton Graubünden"
+title: "Verordnung über den Öffentlichen Verkehr"
 lang: "it"
-version: "2000-11-14"
-source: "https://www.lexfind.ch/tolv/40727/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/40734/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7844"
 format: "pdf"
 ---
 
-872.150 Disposizioni di attuazione della legge sui trasporti pubblici del Cantone dei Grigioni (Disp. LTP)
+872.150 Ordinanza sui trasporti pubblici (OTPubb) 1
 emanate dal Governo il 23 agosto 1994
-in virtù dell'art. 36 della legge del 7 marzo 1993 sui trasporti pubblici del Cantone dei Grigioni 1
+in virtù dell'art. 36 della legge del 7 marzo 1993 sui trasporti pubblici del Cantone dei Grigioni 2
 I.
 
 Disposizioni generali
-1 2
+1 3
 
 Art.
 
 Domande di sussidio
 
 Le domande di sussidio per provvedimenti di promovimento dei trasporti pubblici di persone e merci vanno inoltrate al
-Dipartimento costruzioni, trasporti e foreste.
-Art.
+Dipartimento competente.
+2 4
 
-2
+Art.
 
 Garanzia di sussidiamento
 
 1 La garanzia di sussidiamento avviene nell'ambito del regime finanziario cantonale da parte del Governo o del
 
-Dipartimento costruzioni, trasporti e foreste.
-2
-
-3 Il Dipartimento è competente per garantire sussidi fino a 100 000 franchi.
+Dipartimento.
+2 Il Dipartimento è competente per garantire sussidi fino a 100 000 franchi.
 
 Art.
 
@@ -45,7 +43,7 @@ Versamento e conteggio
 1 I sussidi sono versati soltanto se sono stati garantiti.
 2
 
-4 I conteggi vanno inoltrati all'ufficio competente per i trasporti pubblici che verifica le pezze giustificative ed eroga i
+5 I conteggi vanno inoltrati all'ufficio competente per i trasporti pubblici che verifica le pezze giustificative ed eroga i
 
 sussidi.
 II.
@@ -87,7 +85,7 @@ III.
 Art.
 
 Sussidi cantonali alla costruzione di impianti park-and-ride e binari di raccordo
-7 5
+7 6
 
 Impianti park-and-ride
 1. Definizione
@@ -95,30 +93,29 @@ Impianti park-and-ride
 Gli impianti park-and-ride sono impianti di parcheggio situati nelle o presso le stazioni, favorevoli al cambiamento dai
 mezzi privati a quelli pubblici.
 Art.
+1
 
-8 6
+8 7
 
 2. Costi computabili
 
-7 Sono computabili i costi per i parcheggi destinati alle e agli utenti dei mezzi di trasporto pubblici. Di regola essi
+8 Sono computabili i costi per i parcheggi destinati alle e agli utenti dei mezzi di trasporto pubblici. Di regola essi
+
 comprendono i costi per l'acquisto di terreno, la progettazione, l'infrastruttura e la costruzione dei parcheggi nonché i
 costi delle attrezzature per il controllo temporale dei parcheggi e la riscossione delle tasse.
-1
-
 2 Il Dipartimento competente stabilisce i costi computabili dipendentemente dal singolo caso.
 
 Art.
 1
 
-8a 8
+8a 9
 
 3. Regolamento d'esercizio e rimborso dei sussidi
 
-9 Le e i titolari degli esercizi emanano regolamenti d'esercizio per l'utilizzazione degli impianti park-and-ride che devono
+10 Le e i titolari degli esercizi emanano regolamenti d'esercizio per l'utilizzazione degli impianti park-and-ride che
 
-essere resi noti al competente Dipartimento. Essi fanno in particolare in modo che i parcheggi destinati all'utilizzazione
-
-da mezzi di trasporto pubblici non vengono occupati da persone non autorizzate.
+devono essere resi noti al competente Dipartimento. Essi fanno in particolare in modo che i parcheggi destinati
+all'utilizzazione da mezzi di trasporto pubblici non vengono occupati da persone non autorizzate.
 2 In caso di uso contrario allo scopo di impianti park-and-ride, il rimborso del sussidio cantonale concesso diventa
 
 immediatamente esigibile.
@@ -153,7 +150,7 @@ Art.
 
 3. Calcolo dei sussidi
 
-10 Ai costi computabili per la costruzione o il rinnovamento di binari di raccordo si erogano i seguenti sussidi:
+11 Ai costi computabili per la costruzione o il rinnovamento di binari di raccordo si erogano i seguenti sussidi:
 
 a)
 
@@ -165,18 +162,18 @@ b)
 
 Binari di collegamento
 
+15-30 %
+
 c)
 
 Binari di carico:
 
 15-30 %
 
-15-30 %
-
 2 Il calcolo delle aliquote di sussidio per i binari di collegamento si basa sulla distanza media di trasporto ferroviario delle
 
 merci sul territorio cantonale nonché sul tonnellaggio annuo o carico trasportato su vagoni lungo i binari di raccordo.
-3 ... 11
+3 ... 12
 
 Art.
 
@@ -199,15 +196,16 @@ Allestimento degli orari
 
 Autorità
 
-12 L'autorità cantonale responsabile dell'allestimento degli orari è il Dipartimento costruzioni, trasporti e foreste. Esso
+13 L'autorità cantonale responsabile dell'allestimento degli orari è il Dipartimento competente. Esso disciplina in
 
-disciplina in particolare i dettagli per l'audizione degli ambienti interessati e stabilisce le relative scadenze.
-2 Le autorità regionali responsabili dell'allestimento degli orari sono le e i presidenti delle regioni per le quali essi vengono
+particolare i dettagli per l'audizione degli ambienti interessati e stabilisce le relative scadenze.
+14 Le autorità regionali responsabili dell'allestimento degli orari sono le e i presidenti delle regioni per le quali essi
+vengono allestiti. Essi sono nominati dal Governo per la durata di quattro anni.
+2
 
-allestiti. Essi sono nominati dal Governo per la durata di quattro anni.
 Art.
 
-14 13
+14 15
 
 Regioni per le quali si allestisce un orario
 
@@ -217,7 +215,8 @@ a)
 
 Regione 1:
 
-Città di Coira, Circoli Fünf Dörfer e Maienfeld:
+Città di Coira, Circoli Fünf Dörfer e
+Maienfeld:
 
 b)
 
@@ -235,14 +234,15 @@ d)
 
 Regione 4:
 
-Città di Coira, Circolo di Rhäzüns, Comuni di Felsberg e
-Tamins;
+Città di Coira, Circolo di Rhäzüns,
+Comuni di Felsberg e Tamins;
 
 e)
 
 Regione 5:
 
-Heinzenberg-Domigliasca, e Hinterrhein;
+Heinzenberg-Domigliasca, e
+Hinterrhein;
 
 f)
 
@@ -280,17 +280,17 @@ Art.
 V.
 Art.
 
-15 14
-Privativa del trasporto di viaggiatori 15
-16 16
+15 16
+Privativa del trasporto di viaggiatori 17
+16 18
 
 Autorità cantonale responsabile delle autorizzazioni e della sorveglianza
 
-Il Dipartimento costruzioni, trasporti e foreste è l'autorità cantonale responsabile delle autorizzazioni e della sorveglianza
-ai sensi dell'articolo 36 dell'ordinanza sulle concessioni per automobili.
+Il Dipartimento competente è l'autorità cantonale responsabile delle autorizzazioni e della sorveglianza ai sensi
+dell'articolo 36 dell'ordinanza sulle concessioni per automobili.
 Art.
 
-17 17
+17 19
 
 Obbligo all'autorizzazione
 
@@ -298,29 +298,19 @@ Per l'obbligo all'autorizzazione nonché per il rilascio, il rinnovo, il trasfer
 durata di autorizzazioni cantonali fanno stato le disposizioni del diritto federale.
 Art.
 
-18 18
+18 20
 
 Tasse
 
-1 Il Dipartimento costruzioni, trasporti e foreste può riscuotere tasse per atti d'ufficio giusta gli articoli 16 e 17 della
-
-presente ordinanza.
-2 L'obbligo al versamento e la determinazione delle tasse si conformano agli articoli 36 e 40 della legge sulla procedura
-
-nelle pratiche amministrative e costituzionali.
+Il Dipartimento può riscuotere tasse per atti d'ufficio giusta gli articoli 16 e 17 della presente ordinanza. L'obbligo al
+versamento e la determinazione delle tasse si conformano alla legge sulla giustizia amministrativa 21 .
 Art.
-
-19 19
-
-Rimedi legali
-
-Decisioni del Dipartimento costruzioni, trasporti e foreste concernenti la privativa del trasporto di viaggiatori possono
-esser impugnate con ricorso al Tribunale amministrativo.
 VI.
 Art.
 
-Disposizioni finali 20
-20 21
+19 22
+Disposizioni finali 23
+20 24
 
 Entrata in vigore
 
@@ -331,8 +321,7 @@ regionale
 Forme di
 allacciamento
 
-Allacciamento di
-base
+Allacciamento di base
 
 Allacciamento
 complementare
@@ -340,13 +329,14 @@ complementare
 Allacciamento
 dettagliato
 
-Zone a bassa densità 4-5 corse doppie
+Zone a bassa densità
 d'insediamento =
-£ 500 abitanti o posti
-di lavoro
+£ 500 abitanti o posti di
+lavoro
 
-sino a 10 corse
-doppie
+4-5 corse doppie
+
+sino a 10 corse doppie
 
 da 11 corse doppie
 
@@ -354,8 +344,9 @@ Zone rurali =
 501-2 000 abitanti o
 posti di lavoro
 
-sino a 18 corse
-doppie
+6-10 corse doppie
+
+sino a 18 corse doppie
 
 da 19 corse doppie
 
@@ -364,12 +355,10 @@ domanda secondo gli
 abitanti e i posti di
 lavoro per zona
 
-6-10 corse doppie
-
 Zone densamente
 popolate =
-> 2 000 abitanti o
-posti di lavoro
+> 2 000 abitanti o posti
+di lavoro
 
 11-18 corse doppie
 
@@ -381,8 +370,7 @@ Diritto d'indennizzo
 
 sì
 
-sino a 36 corse
-doppie
+sino a 36 corse doppie
 
 a)
 
@@ -396,13 +384,12 @@ pernottamenti
 
 c)
 
-Esigenze di
-mobilità
+Esigenze di mobilità
 
 d)
 
-Allacciamento
-con i centri
+Allacciamento con i
+centri
 
 e)
 
@@ -411,13 +398,7 @@ ferroviario
 
 sì
 
-da 37 corse doppie
-
-–
-
-no
-
-Allegato 2
+Allegato 2 25 (art. 6 e art. 14)
 Delimitazione delle regioni in zone
 Zona
 
@@ -464,19 +445,18 @@ Maienfeld
 Fanas
 Grüsch
 Schiers
-Seewis
+Seewis i.P.
 Valzeina
 
-6
+6 26
 
 2
 
 Conters i.P.
 Küblis
 Luzein
-Saas
+Saas i.P.
 St. Antönien
-St. Antönien-Ascharina
 
 7
 
@@ -497,6 +477,12 @@ Klosters-Semeus
 2
 
 Davos
+
+da 37 corse doppie
+
+–
+
+no
 
 10
 
@@ -605,15 +591,14 @@ Urmein
 Mutten
 Sils i. D.
 
-22
+22 27
 
 5
 
 Casti-Wergenstein
-Donath
+Donat
 Lohn
 Mathon
-Patzen-Fardün
 Zillis-Reischen
 
 23
@@ -632,12 +617,11 @@ Ausserferrera
 Avers
 Innerferrera
 
-25
+25 28
 
 5
 
 Hinterrhein
-Medels i. Rh.
 Nufenen
 Splügen
 Sufers
@@ -704,7 +688,7 @@ Tiefencastel
 7
 
 Alvaneu
-Brienz
+Brienz/Brinzauls
 Schmitten
 Wiesen
 
@@ -785,16 +769,13 @@ Schnaus
 Sevgein
 Siat
 
-42
+42 29
 
 8
 
-Camuns
 Duvin
 St. Martin
-Surcasti
-Tersnaus
-Uors-Peiden
+Suraua
 
 43
 
@@ -849,7 +830,7 @@ Trun
 8
 
 Disentis/Mustér
-Medel/Lucmagn
+Medel (Lucmagn)
 
 50
 
@@ -964,25 +945,13 @@ Poschiavo
 Brusio
 
 Note finali
-1
+2
 
 CSC 872.100
 
-2
-
-Testo giusta DG del 5 mag. 1998
-
-3
-
-Testo giusta DG del 30 apr. 1996; entrato in vigore il 15 maggio 1996
-
-4
-
-Testo giusta DG del 5 mag. 1998
-
 5
 
-Testo giusta DG del 5 maggio 1998
+Testo giusta DG del 5 mag. 1998
 
 6
 
@@ -990,15 +959,15 @@ Testo giusta DG del 5 maggio 1998
 
 7
 
-Testo giusta DG del 14 nov. 2000
+Testo giusta DG del 5 maggio 1998
 
 8
 
-Finora articolo 8bis
+Testo giusta DG del 14 nov. 2000
 
 9
 
-Testo giusta DG del 14 nov. 2000
+Finora articolo 8bis
 
 10
 
@@ -1006,44 +975,60 @@ Testo giusta DG del 14 nov. 2000
 
 11
 
-Abrogazione giusta DG del 5 maggio 1998
+Testo giusta DG del 14 nov. 2000
 
 12
 
-Testo giusta DG del 16 feb. 1999
-
-13
-
-Testo giusta DG del 14 nov. 2000
+Abrogazione giusta DG del 5 mag. 1998
 
 14
 
-Abrogazione giusta DG del 16 feb. 1999
+Testo giusta DG del 14 nov. 2000
 
 15
 
-Introduzione giusta DG del 2 lug. 1996; entrato in vigore il 15 lug. 1996
+Testo giusta DG del 14 nov. 2000
 
 16
 
-Testo giusta DG del 16 feb. 1999
+Abrogazione giusta DG del 16 feb. 1999
 
 17
 
-Testo giusta DG del 16 feb. 1999
-
-18
-
-Testo giusta DG del 16 feb. 1999
+Introduzione giusta DG del 2 lug. 1996; entrata in vigore il 15 lug. 1996
 
 19
 
-Testo giusta DG del 16 feb. 1999
+Introduzione giusta DG del 2 lug. 1996; entrata in vigore il 15 lug. 1996
 
-20
+23
 
-Testo giusta DG del 16 feb. 1999
+Introduzione giusta DG del 2 lug. 1996; entrata in vigore il 15 lug. 1996
 
-21
+24
 
 Nuovo numero di articolo giusta DG del 2 lug. 1996; entrato in vigore il 15 lug. 1996; in precedenza art. 16
+
+25
+
+Testo giusta DG del 14 nov. 2000
+
+26
+
+Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge sulla giustizia amministrativa; AGS 2006,
+FUC 2006_5034; entrato in vigore il 1° gen. 2007
+
+27
+
+Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge sulla giustizia amministrativa; AGS 2006,
+FUC 2006_5034; entrato in vigore il 1° gen. 2007
+
+28
+
+Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge sulla giustizia amministrativa; AGS 2006,
+FUC 2006_5034; entrato in vigore il 1° gen. 2007
+
+29
+
+Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge sulla giustizia amministrativa; AGS 2006,
+FUC 2006_5034; entrato in vigore il 1° gen. 2007

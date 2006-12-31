@@ -1,41 +1,37 @@
 ---
 jurisdiction: "GR"
 number: "872.150"
-title: "Ausführungsbestimmungen zum Gesetz über den Öffentlichen Verkehr im Kanton Graubünden"
+title: "Verordnung über den Öffentlichen Verkehr"
 lang: "rm"
-version: "2000-11-14"
-source: "https://www.lexfind.ch/tolv/40727/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/40734/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7844"
 format: "pdf"
 ---
 
-872.150 Disposiziuns executivas tar la lescha davart il traffic public en il chantun Grischun (DERtLTP)
-sa basond sin l'art. 36 da la lescha davart il traffic public en il chantun Grischun dals 7 da mars 1993 1
-relaschadas da la regenza ils 23 d'avust 1994
+872.150 Ordinaziun davart il traffic public (OTrP) 1
+sa basond sin l'art. 36 da la lescha davart il traffic public en il chantun Grischun dals 7 da mars 1993 2
+relaschada da la regenza ils 23 d'avust 1994
 I.
 
 Disposiziuns generalas
 
 Art.
 
-1 2
+1 3
 
 Dumondas da contribuziun
 
 Dumondas da contribuziun per mesiras per promover il traffic public da persunas e da rauba ston vegnir inoltradas al
-departament da construcziun, traffic e selvicultura.
+departament cumpetent.
 Art.
 
-2
+2 4
 
-Garanzia da contribuziun
+Garanzia da contribuziuns
 
-1 La garanzia da contribuziun succeda en il rom da l'urden chantunal da finanzas tras la regenza u tras il departament da
-
-construcziun, traffic e selvicultura.
-2
-
-3 Il departament è cumpetent per garantir contribuziuns fin a 100 000.– francs.
+1 La garanzia da contribuziun succeda en il rom da l'urden chantunal da finanzas tras la regenza u tras il departament.
+2 Il departament è cumpetent per garantir contribuziuns fin a 100 000 francs.
 
 Art.
 
@@ -46,7 +42,7 @@ Pajament e rendaquint
 1 Contribuziuns vegnan pajadas mo, sch'ellas èn vegnidas garantidas.
 2
 
-4 Ils rendaquints ston vegnir inoltrads al post spezialisà per il traffic public. Quel examinescha ils mussaments e paja
+5 Ils rendaquints ston vegnir inoltrads al post spezialisà per il traffic public. Quel examinescha ils mussaments e paja
 
 las contribuziuns.
 II.
@@ -88,36 +84,35 @@ III.
 Art.
 
 Contribuziuns chantunalas per construir implants da park-and-ride e binaris da colliaziun
-7 5
+7 6
 
-Implants park-and-ride
+Implants da park-and-ride
 1. noziun
 
-Implants da park-and-ride èn implants da parcar en staziuns u en lur conturns ch'èn adattads per facilitar la midada dal
-traffic privat al il traffic public.
+Implants da park-and-ride èn implants da parcar en staziuns u en lur conturns. Els han l'intent da facilitar la midada dal
+traffic privat al traffic public.
 Art.
+1
 
-8 6
+8 7
 
 2. custs imputabels
 
-7 Imputabels èn ils custs da las plazzas da parcar previsas per las utilisadras e per ils utilisaders dals meds da
+8 Imputabels èn ils custs da las plazzas da parcar previsas per las utilisadras e per ils utilisaders dals meds da
+
 transport publics. Els cumpiglian per regla ils custs per l'acquist dal terren, per la projectaziun, per l'avertura e per la
 construcziun da las plazzas da parcar sco er ils custs dals indrizs per controllar il temp da parcar e per pajar las taxas.
-1
-
 2 Il departament cumpetent fixescha ils custs imputabels en il cas singul.
 
 Art.
-1
 
-8a 8
+8a 9
 
 3. reglament da manaschi e restituziun da las contribuziuns
 
-9 Las proprietarias ed ils proprietaris dal manaschi relaschan ils reglaments da manaschi per l'utilisaziun dals implants
-
+10 Las proprietarias ed ils proprietaris dal manaschi relaschan ils reglaments da manaschi per l'utilisaziun dals implants
 park-and-ride.Quels reglaments ston vegnir communitgads al departament cumpetent. Els procuran en spezial che las
+1
 
 plazzas da parcar previsas per l'utilisaziun dals meds da transport publics na vegnian betg duvradas da persunas
 nunautorisadas.
@@ -153,9 +148,9 @@ Art.
 
 11
 
-3. calculaziun da las contribuziuns
+3. Calculaziun da las contribuziuns
 
-10 Als custs imputabels per construir e per renovar binaris da colliaziun vegnan pajadas las suandantas contribuziuns:
+11 Als custs imputabels per construir e per renovar binaris da colliaziun vegnan pajadas las suandantas contribuziuns:
 
 a)
 
@@ -167,19 +162,19 @@ b)
 
 binaris da colliaziun
 
-15 - 30 pertschient
+15 – 30 pertschient
 
 c)
 
 binaris per chargiar
 
-15 - 30 pertschient
+15 – 30 pertschient
 
 2 La calculaziun da las tariffas da contribuziun per binaris da colliaziun e da chargiar sa drizza tenor la media da la
 
 distanza da transport da la rauba cun la viafier sin il territori chantunal sco er tenor las tonnaschas che vegnan
 transtgargiadas annualmain sur il binari da colliaziun u tenor las chargias che vegnan transtgargiadas.
-3 ... 11
+3 ... 12
 
 Art.
 
@@ -202,17 +197,16 @@ Procedura d'urari
 
 Autoritads responsablas per l'urari
 
-12 L'autoritad chantunala en il rom da la procedura d'urari è il departament da construcziun, traffic e selvicultura. El
+13 L'autoritad chantunala en il rom da la procedura d'urari è il departament cumpetent. El regla en spezial ils detagls
 
-regla en spezial ils detagls per l'audienza dals circuls interessads e fixescha ils termins correspundents.
+per l'audienza dals circuls interessads e fixescha ils termins correspundents.
+14 Autoritads regiunalas en il rom da la procedura d'urari èn las presidentas ed ils presidents da las regiuns d'urari.
+Quellas e quels vegnan elegids da la regenza per ina perioda d'uffizi da quatter onns.
 2
 
-13 Autoritads regiunalas en il rom da la procedura d'urari èn las presidentas ed ils presidents da las regiuns d'urari.
-
-Quellas e quels vegnan elegids da la regenza per ina perioda d'uffizi da quatter onns.
 Art.
 
-14 14
+14 15
 
 Regiuns d'urari
 
@@ -222,8 +216,8 @@ a)
 
 regiun d'urari 1:
 
-citad da Cuira, circuls dals Tschintg Vitgs e da
-Maiavilla;
+citad da Cuira, circuls dals Tschintg
+Vitgs e da Maiavilla;
 
 b)
 
@@ -241,8 +235,8 @@ d)
 
 regiun d'urari 4:
 
-citad da Cuira, circul da Razén, vischnancas da
-Favugn e da Tumein;
+citad da Cuira, circul da Razén,
+vischnancas da Favugn e da Tumein;
 
 e)
 
@@ -276,9 +270,7 @@ Engiadina, Val Müstair, Bregaglia;
 
 j)
 
-regiun d'urari 10:
-
-Puschlav e Brusio.
+regiun d'urari 10: Puschlav e Brusio.
 
 2 Per la repartiziun da las vischnancas a las regiuns d'urari vala l'agiunta 2 da questa ordinaziun.
 
@@ -286,17 +278,17 @@ Art.
 V.
 Art.
 
-15 15
-Regal per il transport da persunas 16
-16 17
+15 16
+Regal per il transport da persunas 17
+16 18
 
 Autoritad chantunala da surveglianza e da permissiun
 
-Tenor l'artitgel 36 da l'ordinaziun federala davart la concessiun per transports da persunas è il departament da
-construcziun, traffic e selvicultura l'autoritad chantunala da surveglianza e da permissiun.
+Tenor l'artitgel 36 da l'ordinaziun federala davart la concessiun per transports da persunas è il departament cumpetent
+l'autoritad chantunala da surveglianza e da permissiun.
 Art.
 
-17 18
+17 19
 
 Obligaziun da dumandar ina permissiun e permissiuns chantunals
 
@@ -304,26 +296,20 @@ Per l'obligaziun da dumandar ina permissiun sco er per dar, per renovar, per tra
 revocar e per fixar la durada da permissiuns chantunalas valan las disposiziuns dal dretg federal.
 Art.
 
-18 19
+18 20
 
 Taxas
 
-Il departament da construcziun, traffic e selvicultura po – tenor ils artitgels 16 e 17 da questa ordinaziun – pretender
-taxas per las funcziuns uffizialas. L'obligaziun da pajar ils custs e la fixaziun da las taxas sa drizza tenor ils artitgels 36 e
-40 da la lescha davart la procedura en fatgs administrativs e constituziunals.
+Il departament po – tenor ils artitgels 16 e 17 da questa ordinaziun – pretender taxas per las funcziuns uffizialas.
+L'obligaziun da pajar ils custs e la fixaziun da las taxas sa drizzan tenor la lescha davart la giurisdicziun
+administrativa 21 .
 Art.
-
-19 20
-
-Meds legals
-
-Cunter decisiuns dal departament da construcziun, traffic e selvicultura concernent il regal per il transport da persnunas
-po vegnir fatg recurs tar la dretgira administrativa.
 VI.
 Art.
 
-Disposiziuns finalas 21
-20 22
+19 22
+Disposiziuns finalas 23)
+20 24
 
 Entrada en vigur
 
@@ -331,99 +317,107 @@ Questa ordinaziun entra en vigur il 1. da schaner 1995.
 Agiunta 1
 Valurs directivas per calcular la purschida cun dretg d'indemnisaziun dals servetschs publics da transport sin via en il
 traffic surregiunal e regiunal
-furmas d'avertura
+furmas
+d'avertura
 
-avertura da basa
+avertura da
+basa
 
-avertura supplementara
+avertura
+avertura
+supplementara detagliada
 
-avertura detagliada
+4-5 curs
+dubels
 
-territori pauc populà 4-5 curs dubels
-=
-£ 500 abitantas ed
-abitants u plazzas
-da lavur
+fin 10 curs
+dubels
 
-fin 10 curs dubels
+cunfinaziun da
+la dumonda
+davart abitantas
+ed abitants e
+plazzas da
+lavur en las
+zonas
+territori pauc
+populà =
+£ 500 abitantas
+ed abitants u
+plazzas da
+lavur
 
-passa 11 curs dubels
+passa 11
+curs dubels
 
 territori rural =
-6-10 curs dubels
-501-2000 abitantas
-ed abitants u
-plazzas da lavur
-
-fin 18 curs dubels
-
-passa 19 curs dubels
-
-cunfinaziun da la
-dumonda davart
+501-2000
 abitantas ed
-abitants e plazzas
-da lavur en las
-zonas
+abitants u
+plazzas da
+lavur
+territori ferm
+populà =
 
-territori ferm populà 11-18 curs dubels fin 36 curs dubels
-=
-> 2000 abitantas
-ed abitants u
-plazzas da lavur
+6-10 curs
+dubels
 
-passa 37 curs dubels
+fin 18 curs
+dubels
 
-ulteriurs criteris
+passa 19
+curs dubels
 
-–
+11-18 curs
+dubels
 
-dretg
-d'indemnisaziun
+fin 36 curs
+dubels
 
-–
-
-gea
+passa 37
+curs dubels
 
 a)
-
-structura da la
+structura
+da la
 populaziun
 
+–
+
+> 2000
+abitantas ed
+abitants u
+plazzas da
+lavur
+ulteriurs criteris –
+
 b)
-
-dumber da
+dumber
+da
 pernottaziuns
-
-c)
-
-basegns da
-mobilitad
-
-d)
-
-relaziuns da traffic
-tar ils lieus
-centrals
-
-e)
-
-colliaziun cun la
-viafier
+c) basegns
+da mobilitad
+d) relaziuns
+da traffic tar ils
+lieus centrals
+e) colliaziun
+cun la viafier
+dretg
+gea
+d'indemnisaziun
 
 gea
 
-Agiunta 2 23 (art. 6 ed art. 14)
+na
+
+Agiunta 2 25 (art. 6 ed art. 14)
 zona
+1
 
 regiun d'urari
-
-vschnancas
-
 1
 
-1
-
+vischnancas
 Cuira
 Haldenstein
 Says
@@ -462,7 +456,7 @@ Schiers
 Seewis
 Valzeina
 
-6
+6 26
 
 2
 
@@ -471,7 +465,6 @@ Küblis
 Luzein
 Saas
 St. Antönien
-St. Antönien-Ascharina
 
 7
 
@@ -492,8 +485,6 @@ Claustra-Serneus
 2
 
 Tavau
-
-na
 
 10
 
@@ -527,7 +518,8 @@ Arosa
 Tschiertschen
 Praden
 
-vesair zona 1
+vesair zona
+1
 
 4
 
@@ -602,7 +594,7 @@ Urmagn
 Mut
 Seglias
 
-22
+22 27
 
 5
 
@@ -610,7 +602,6 @@ Casti-Vargistagn
 Donat
 Lon
 Maton
-Pazen-Farden
 Ziràn-Reschen
 
 23
@@ -629,12 +620,11 @@ Farera
 Avras
 Calantgil
 
-25
+25 28
 
 5
 
 Valragn vitg
-Medels
 Nufenen
 Spleia
 Sur (Valragn)
@@ -657,7 +647,7 @@ Grono
 Leggia
 Roveredo
 San Vittore
-Sta. Maria C.
+Sta. Maria i.C.
 Verdabbio
 
 28
@@ -782,16 +772,13 @@ Schnaus
 Sevgein
 Siat
 
-42
+42 29
 
 8
 
-Camuns
-Duvin
+Duin
 S. Martin
-Surcasti
-Tersnaus
-Uors-Peiden
+Suraua
 
 43
 
@@ -906,7 +893,7 @@ Valchava
 
 9
 
-La Punt-Chamues-ch
+La Punt Chamues-ch
 Madulain
 S-chanf
 Zuoz
@@ -936,12 +923,12 @@ Puntraschigna
 9
 
 Segl
-Silvaplauna
 
 62
 
 9
 
+Silvaplauna
 Bondo
 Castasegna
 Soglio
@@ -963,19 +950,22 @@ Brusio
 annotaziun finala
 1
 
-DG 872.100
+versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun
+administrativa; CUL 2006, FUC 2006_5033; entrà en vigur il 1. da schaner 2007.
 
 2
 
-versiun tenor CR dals 5 da matg 1998
+DG 872.100
 
 3
 
-versiun tenor CR dals 30 d'avrigl 1996; entrà en vigur ils 15 da matg 1996
+versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun
+administrativa; CUL 2006, FUC 2006_5033; entrà en vigur il 1. da schaner 2007.
 
 4
 
-versiun tenor CR dals 5 da matg 1998
+versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun
+administrativa; CUL 2006, FUC 2006_5033; entrà en vigur il 1. da schaner 2007.
 
 5
 
@@ -987,15 +977,15 @@ versiun tenor CR dals 5 da matg 1998
 
 7
 
-versiun tenor CR dals 14 da november 2000
+versiun tenor CR dals 5 da matg 1998
 
 8
 
-fin uss artitgel 8bis
+versiun tenor CR dals 14 da november 2000
 
 9
 
-versiun tenor CR dals 14 da november 2000
+fin uss artitgel 8bis
 
 10
 
@@ -1003,15 +993,16 @@ versiun tenor CR dals 14 da november 2000
 
 11
 
-abolì tenor CR dals 5 da matg 1998
+versiun tenor CR dals 14 da november 2000
 
 12
 
-versiun tenor CR dals 16 da favrer 1999
+abolì tenor CR dals 5 da matg 1998
 
 13
 
-versiun tenor CR dals 14 da november 2000
+versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun
+administrativa; CUL 2006, FUC 2006_5033; entrà en vigur il 1. da schaner 2007.
 
 14
 
@@ -1019,19 +1010,20 @@ versiun tenor CR dals 14 da november 2000
 
 15
 
-abolì tenor CR dals 16 da favrer 1999
+versiun tenor CR dals 14 da november 2000
 
 16
 
-integraziun tenor CR dals 2 da fanadur 1996; entrà en vigur ils 15 da fanadur 1996
+abolì tenor CR dals 16 da favrer 1999
 
 17
 
-versiun tenor CR dals 16 da favrer 1999
+integraziun tenor CR dals 2 da fanadur 1996; entrà en vigur ils 15 da fanadur 1996
 
 18
 
-integraziun tenor CR dals 2 da fanadur 1996; entrà en vigur ils 15 da fanadur 1996
+versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun
+administrativa; CUL 2006, FUC 2006_5033; entrà en vigur il 1. da schaner 2007.
 
 19
 
@@ -1039,16 +1031,46 @@ integraziun tenor CR dals 2 da fanadur 1996; entrà en vigur ils 15 da fanadur 1
 
 20
 
-integraziun tenor CR dals 2 da fanadur 1996; entrà en vigur ils 15 da fanadur 1996
+versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun
+administrativa; CUL 2006, FUC 2006_5034; entrà en vigur il 1. da schaner 2007.
 
 21
 
-integraziun tenor CR dals 2 da fanadur 1996; entrà en vigur ils 15 da fanadur 1996
+DG 370.100
 
 22
 
-nov numer da l'artitgel tenor CR dals 2 da fanadur 1996; entrà en vigur ils 15 da fanadur 1996; avant art. 16
+abolì tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun
+administrativa; CUL 2006, FUC 2006_5034; entrà en vigur il 1. da schaner 2007
 
 23
 
+integraziun tenor CR dals 2 da fanadur 1996; entrà en vigur ils 15 da fanadur 1996
+
+24
+
+nov numer da l'artitgel tenor CR dals 2 da fanadur 1996; entrà en vigur ils 15 da fanadur 1996; avant art. 16
+
+25
+
 versiun tenor CR dals 14 da november 2000
+
+26
+
+versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun
+administrativa; CUL 2006, FUC 2006_5034; entrà en vigur il 1. da schaner 2007.
+
+27
+
+versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun
+administrativa; CUL 2006, FUC 2006_5034; entrà en vigur il 1. da schaner 2007.
+
+28
+
+versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun
+administrativa; CUL 2006, FUC 2006_5034; entrà en vigur il 1. da schaner 2007.
+
+29
+
+versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun
+administrativa; CUL 2006, FUC 2006_5034; entrà en vigur il 1. da schaner 2007.
