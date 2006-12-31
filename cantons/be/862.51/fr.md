@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "862.51"
 title: "Verordnung über die Betreuung und Pflege von Personen in Heimen und privaten Haushalten"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/101886/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/101897/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19810"
 format: "pdf"
 ---
@@ -527,12 +527,10 @@ Art. 44
 Les décisions des autorités compétentes peuvent faire l'objet d'un recours conformément aux dispositions
 de la loi sur la procédure et la juridiction administratives.
 V. Dispositions pénales
-Art. 45
-1 Quiconque contrevient aux prescriptions de la présente ordonnance ou aux charges contenues dans
-
-une autorisation sera puni d'une amende et, dans les cas graves, des arrêts.
-2 Les articles 29 à 32 de la loi sur le commerce et l'industrie [RSB 930.1] sont réservés.
-
+Art. 45 [Teneur du 26. 4. 2006]
+Quiconque contrevient aux prescriptions de la présente ordonnance ou aux charges contenues dans une
+autorisation sera puni d'une amende. Dans les cas graves, l'amende peut être portée jusqu'à 50 000
+francs.
 VI. Dispositions transitoires et finales
 Art. 46
 Durée de validité et renouvellement des autorisations régies par l'ancien droit
@@ -544,8 +542,8 @@ restent valables pendant toute la durée prévue.
 
 durée indéterminée si les conditions de la présente ordonnance sont remplies.
 Art. 47
-
 Autorisations pour les foyers subventionnés
+
 1 Les foyers subventionnés qui ne disposent pas d'une autorisation au moment de l'entrée en vigueur de
 
 la présente ordonnance sont considérés comme étant titulaires d'une autorisation provisoire après son
@@ -612,3 +610,5 @@ modification. Ils doivent disposer d'une autorisation définitive au terme de di
 ROB 04–79; en vigueur dès le 1. 1. 2005
 26.10.2005 O
 ROB 05–122; en vigueur dès le 1. 1. 2006
+26.4.2006 O
+ROB 06–56; en vigueur dès le 1. 1. 2007
