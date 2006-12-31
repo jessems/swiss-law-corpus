@@ -3,11 +3,14 @@ jurisdiction: "TI"
 number: "831.100"
 title: "Legge cantonale di applicazione della legge federale sulla protezione dell’ambiente"
 lang: "it"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/122842/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/122860/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22129"
 format: "pdf"
 ---
+
+9.2.1.1: L cantonale di applicazione della legge federale sulla protezione dell'ambiente (LALPAmb) - 24
+marzo 2004
 
 9.2.1.1
 Legge
@@ -112,19 +115,27 @@ L’assegnazione di altri compiti ai Comuni avviene per il resto conformemente a
 I Comuni collaborano tra di loro, predisponendo le opportune modalità organizzative.
 Capitolo III
 Pianificazione cantonale in materia di protezione dell’ambiente
-Rapporto cantonale sulla protezione dell’ambiente
+Rapporto cantonale sulla protezione
+dell’ambiente
+[1]
 1
 Art. 7
-Il Consiglio di Stato, sentiti i Comuni, gli altri enti pubblici e le organizzazioni interessate, esegue
-gli studi di base, elabora ed aggiorna il Rapporto cantonale sulla protezione dell’ambiente.
+Il Consiglio di Stato, sentiti i Comuni, gli altri enti pubblici e le organizzazioni interessate,
+esegue gli studi di base, elabora ed aggiorna il Rapporto cantonale sulla protezione dell’ambiente.
 2
 Il Rapporto sulla protezione dell’ambiente è sottoposto al Gran Consiglio unitamente alle Linee direttive ed
 al Piano finanziario.
-3Il Rapporto cantonale è lo strumento d’indirizzo per l’attuazione della legislazione federale e delle relative
+3
+Il Gran Consiglio lo discute e lo approva oppure lo rinvia totalmente o parzialmente al Consiglio di Stato,
+che è tenuto a modiﬁcarlo nel senso indicato dalla discussione parlamentare. La presentazione per il voto di
+emendamenti è esclusa.
+4
+Il Rapporto cantonale è lo strumento di indirizzo per l’attuazione della legislazione federale e delle relative
 disposizioni cantonali e costituisce lo strumento di riferimento per l’elaborazione dei piani dei provvedimenti
-previsti dalla legislazione federale. Nell’ambito del suo allestimento il Consiglio di Stato veglia ad un
-opportuno coordinamento con le altre politiche settoriali dello Stato.
-4Il regolamento definisce nel dettaglio i contenuti del Rapporto cantonale.
+previsti dalla legislazione federale. Nell’ambito del suo allestimento e della sua adozione, il Consiglio di
+Stato e il Gran Consiglio vegliano ad un opportuno coordinamento con le altre politiche settoriali dello Stato.
+5
+Il regolamento definisce nel dettaglio i contenuti del Rapporto cantonale.
 Capitolo IV
 Misure cantonali di promozione
 Misure:
@@ -150,17 +161,16 @@ adeguatamente considerata e promuove l’inserimento di materie legate alla prot
 programmi degli altri istituti di formazione superiore nel Cantone.
 Ricerca scientifica
 1
+
+1
+
 Art. 10
 Il Cantone, in particolare in collaborazione con gli istituti tecnici e scientiﬁci nel Cantone,
 promuove e sostiene, nei limiti delle proprie disponibilità ﬁnanziarie, la ricerca nel settore della protezione
 dell’ambiente e lo sviluppo delle tecnologie atte a ridurre il carico inquinante e a favorire l’uso parsimonioso
 delle risorse.
 2
-
-2
-
 Può pure sostenere la realizzazione nel Cantone di impianti pilota e di dimostrazione.
-
 Strumenti della pianificazione del territorio
 Art. 11
 Il Consiglio di Stato provvede a che gli strumenti della pianiﬁcazione del territorio adempiano alle
@@ -231,20 +241,30 @@ b)
 decide il tipo e l’ubicazione degli impianti per lo smaltimento dei riﬁuti urbani nonché delle relative
 infrastrutture di trasbordo, stabilendo il loro comprensorio d’inﬂuenza e vegliando ad assicurare la loro
 opportuna trasposizione negli strumenti della pianificazione del territorio;
+
 c)
+
+d)
+e)
+
+f)
+
 può decidere, con le medesime modalità di cui alla lett. b), il tipo e l’ubicazione degli impianti per la
 raccolta e lo smaltimento di altri tipi di riﬁuti, in particolare speciali, nella misura in cui il comprensorio
 d’influenza abbia carattere per lo meno regionale;
-d) può obbligare i detentori di impianti a metterli a disposizione di altri enti pubblici o di privati, regolando
-
+può obbligare i detentori di impianti a metterli a disposizione di altri enti pubblici o di privati, regolando
 in tal caso la ripartizione delle spese;
 stabilisce un sussidio a favore di quei Comuni siti in zone discoste, che devono sopportare costi di
 trasporto dei riﬁuti manifestamente superiori alla media cantonale. La determinazione dell’importo del
 sussidio tiene conto della disponibilità finanziaria del Comune;
-f) può stabilire tasse per determinati tipi di riﬁuti, in modo tale che queste consentano di ﬁnanziare pure la
+può stabilire tasse per determinati tipi di riﬁuti, in modo tale che queste consentano di ﬁnanziare pure la
 pianificazione e lo studio dei necessari interventi;
-g) sorveglia l’esecuzione dei compiti affidati agli altri enti pubblici e ai privati.
-h)1) veriﬁca periodicamente e può adeguare d’uﬃcio le tariﬀe applicate nelle discariche per materiali inerti
+sorveglia l’esecuzione dei compiti affidati agli altri enti pubblici e ai privati.
+
+g)
+[2]
+h)
+veriﬁca periodicamente e può adeguare d’uﬃcio le tariﬀe applicate nelle discariche per materiali inerti
 tenendo conto segnatamente dei seguenti criteri:
 - i principi di causalità, dell’equivalenza, della copertura dei costi e della trasparenza;
 - le prestazioni specifiche dell’esercente;
@@ -254,7 +274,6 @@ tenendo conto segnatamente dei seguenti criteri:
 Il Consiglio di Stato eroga, a titolo di indennizzo, importi annui non vincolati inferiori o pari alle tasse di
 smaltimento dovute dai destinatari degli indennizzi, in particolare dai Comuni sede degli impianti di
 smaltimento per i RSU.
-e)
 
 III. Azienda cantonale dei rifiuti (ACR)
 1
@@ -308,13 +327,13 @@ b) Impianti di smaltimento privati
 1
 Art. 20
 Per i medesimi tipi di impianti di cui all’art. 19 cpv. 1 realizzati da privati può essere concesso un
+
 sussidio cantonale nella misura in cui agli stessi possa essere riconosciuta una funzione di interesse
 pubblico.
 2
 Le percentuali del sussidio sono quelle stabilite all’art. 19 cpv. 1 e 2.
 3
 L’autorità concedente determina caso per caso le condizioni e le modalità per il versamento del sussidio,
-
 nonché il destinatario dei sussidi federale e cantonale.
 4
 L’erogazione del sussidio deve in ogni modo essere fatta dipendere dalla dimostrazione del funzionamento
@@ -386,13 +405,13 @@ L’autorità competente può esigere, anche preventivamente, la prestazione di 
 3
 Se la competenza ad ordinare i provvedimenti è attribuita ad altri enti pubblici o ad organismi privati nel
 Cantone, e questi non adottano le decisioni loro incombenti o non sono in grado di provvedere direttamente
+
 all’esecuzione sostitutiva, l’autorità cantonale può sostituirsi a loro.
 4
 Resta riservata l’esecuzione sostitutiva anticipata da parte dell’autorità competente ad ordinare i
 provvedimenti, nel caso in cui si renda necessaria l’esecuzione di misure d’urgenza.
 5
 I ricorsi contro le decisioni che dispongono l’esecuzione sostitutiva anticipata non hanno eﬀetto
-
 sospensivo, salvo decisione contraria del Presidente dell’autorità di ricorso.
 Procedura penale
 1
@@ -408,24 +427,28 @@ Art. 28
 I Comuni provvedono ad adattare i regolamenti comunali alla presente legge ed in particolare
 all’art. 18 entro il termine fissato dal Consiglio di Stato.
 Entrata in vigore
-1
 Art. 29
+
+1
+
 Trascorsi i termini per l’esercizio del diritto di referendum e ottenuta l’approvazione della
-Confederazione,2)la presente legge, unitamente al suo allegato, è pubblicata nel Bollettino uﬃciale delle
+[3]
+Confederazione, la presente legge, unitamente al suo allegato, è pubblicata nel Bollettino uﬃciale delle
 leggi e degli atti esecutivi.
+[4]
 2
-Il Consiglio di Stato ne fissa la data d’entrata in vigore. 3)
+Il Consiglio di Stato ne fissa la data d’entrata in vigore.
 
 Pubblicata nel BU 2005, 333.
 
-Note:
-1)
-Integrazione del DL sul controllo delle tariﬀe di smaltimento nelle discariche d’inerti del 19 aprile
-2004 (BU 2004, 258).
-2)
+[1]
+[2]
 
+Art. modificato dalla L 7.11.2006; in vigore dal 1.1.2007 - BU 2006, 574.
+
+Integrazione del DL sul controllo delle tariﬀe di smaltimento nelle discariche d’inerti del 19 aprile 2004 (BU
+2004, 258).
+[3]
 Approvazione federale: 8 giugno 2004 - BU 2005, 341.
-
-3)
-
+[4]
 Entrata in vigore: 1.1.2006 - BU 2005, 341.
