@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "950.270"
 title: "Ausführungsbestimmungen zum Gesetz über den sozialen Wohnungsbau und die Verbesserung der Wohnverhältnisse im Berggebiet"
 lang: "rm"
-version: "1986-01-01"
-source: "https://www.lexfind.ch/tolv/39263/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/39266/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7706"
 format: "pdf"
 ---
@@ -15,14 +15,16 @@ sa basond sin l'art. 35 da l'ordinaziun executiva dal cussegl grond tar la lesch
 socialas e la meglieraziun da las relaziuns d'abitar en il territori da muntogna dals 5 d'october 1984 1
 relaschadas da la regenza ils 2 da december 1985
 I.
-Art.
 
 En general
-1
+
+Art.
+
+1 2
 
 Uffizi chantunal cumpetent
 
-L'uffizi chantunal cumpetent è l'uffizi da meglieraziun e mesiraziun ed entaifer quel il biro per l'abitar.
+L'uffizi chantunal cumpetent è l'uffizi d'agricultura e da geoinfurmaziun (uffizi) ed entaifer quel il biro per l'abitar.
 Art.
 
 2
@@ -46,9 +48,9 @@ Art.
 
 Midadas
 
-1 Midadas da project sco er lavurs posteriuras da renovaziun e da cumplettaziun basegnan il consentiment precedent da
+1 3 Midadas da project sco er lavurs posteriuras da renovaziun e da cumplettaziun basegnan il consentiment precedent
 
-l'uffizi da meglieraziun e mesiraziun.
+da l'uffizi.
 2 Il consentiment vegn dà, sche las pretensiuns e cundiziuns vegnan observadas.
 
 Art.
@@ -75,14 +77,15 @@ d)
 ils tschains da locaziun disponids vegnan surpassads.
 
 Art.
+1
 
 6
 
 Suspensiun
 
-1 En cas gravants senza culpa po – sin dumonda motivada – vegnir suspendida l'amortisaziun d'emprests da daners tras
+4 En cas gravants senza culpa po – sin dumonda motivada – vegnir suspendida l'amortisaziun d'emprests da daners
 
-il departament da l'intern e da l'economia publica.
+tras il departament d'economia publica e fatgs socials.
 2 En quest connex po vegnir prolungada la perioda d'amortisaziun sin maximalmain 20 onns.
 
 Art.
@@ -115,6 +118,7 @@ Pretensiuns da construcziun, surfatscha d'abitar netta, surfatscha da las stanza
 1 Las pretensiuns da construcziun, las surfatschas d'abitar nettas minimalas sco er las surfatschas minimalas da las
 
 stanzas sa drizzan tenor las prescripziuns dal dretg federal.
+
 2 Il «appendix tecnic» edì mintgamai da l'uffizi federal per l'abitar è impegnativ.
 
 Art.
@@ -135,23 +139,23 @@ custs da construcziun
 
 89 m2
 
-fr. 226000.–
+fr. 226 000.–
 
 5 stanzas
 
 100 m2
 
-fr. 246000.–
+fr. 246 000.–
 
 6 stanzas
 
 107 m2
 
-fr. 266000.–
+fr. 266 000.–
 
-2 Ils custs da construcziun minimals tenor l'alinea 1 s'augmentan per 10 pertschient tar las abitaziuns da proprietad e per
+2 Ils custs da construcziun minimals tenor l'alinea 1 s'augmentan per 10 pertschient tar las abitaziuns da
 
-35 pertschient tar las chasas d'ina famiglia.
+proprietad e per 35 pertschient tar las chasas d'ina famiglia.
 3 Per mesas unitads da stanzas s'augmentan las limitas dals custs tenor l'alinea 1 per 10 000 francs.
 4 En relaziuns spezialas po la regenza en il singul cas augmentar fin a 10 pertschient questas limitas dals custs.
 
@@ -243,12 +247,16 @@ Procedura
 
 Dumondas
 
-1 Las dumondas ston vegnir inoltradas a l'uffizi da meglieraziun e mesiraziun per mauns dal biro per l'abitar.
+1
+
+5 Las dumondas ston vegnir inoltradas a l'uffizi per mauns dal biro per l'abitar.
 
 2 Dal rest sa drizza la procedura tenor las prescripziuns dal dretg federal.
-3 Il biro per l'abitar po relaschar directivas e publitgar fegls d'infurmaziun. Quests basegnan l'approvaziun dal
+3
 
-departement da l'intern e da l'economia publica.
+6 Il biro per l'abitar po relaschar directivas e publitgar fegls d'infurmaziun. Quests basegnan l'approvaziun dal
+
+departament d'economia publica e fatgs socials.
 V.
 
 Entrada en vigur
@@ -264,3 +272,23 @@ annotaziun finala
 1
 
 DG 950.260
+
+2
+
+versiun tenor l'agiunta 2 da la OORA; CUL 2007, FUC 4307; entrà en vigur il 1. da schaner 2007
+
+3
+
+versiun tenor l'agiunta 2 da la OORA; CUL 2007, FUC 4307; entrà en vigur il 1. da schaner 2007
+
+4
+
+versiun tenor l'agiunta 2 da la OORA; CUL 2007, FUC 4307; entrà en vigur il 1. da schaner 2007
+
+5
+
+versiun tenor l'agiunta 2 da la OORA; CUL 2007, FUC 4307; entrà en vigur il 1. da schaner 2007
+
+6
+
+versiun tenor l'agiunta 2 da la OORA; CUL 2007, FUC 4307; entrà en vigur il 1. da schaner 2007
