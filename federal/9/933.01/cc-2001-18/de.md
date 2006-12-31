@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/18"
 title: "Verordnung vom 27. November 2000 über Bauprodukte (Bauprodukteverordnung, BauPV)"
 short: "BauPV"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/18/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-18-20010101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/18/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-18-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,8 +15,8 @@ Verordnung
 
 933.01
 
-(Bauprodukteverordnung BauPV)
-vom 27. November 2000 (Stand am 16. Januar 2001)
+(Bauprodukteverordnung, BauPV)
+vom 27. November 2000 (Stand am 7. November 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 17 des Bauproduktegesetzes vom 8. Oktober 19991 (BauPG)
@@ -34,11 +34,11 @@ Wesentliche Anforderungen an Bauwerke nach Artikel 3 Absatz 3 BauPG und im
 Sinne von Anhang 1 der Bauprodukterichtlinie3 sind namentlich in folgenden Bundeserlassen enthalten:
 a.
 
-Verordnung 3 vom 18. August 19934 zum Arbeitsgesetz (Gesundheitsvorsorge, ArGV 3);
+Verordnung 3 vom 18. August 1993 4 zum Arbeitsgesetz (Gesundheitsvorsorge, ArGV 3);
 
 b.
 
-Verordnung 4 vom 18. August 19935 zum Arbeitsgesetz (Industrielle
+Verordnung 4 vom 18. August 1993 5 zum Arbeitsgesetz (Industrielle
 Betriebe, Plangenehmigung und Betriebsbewilligung, ArGV 4);
 
 c.
@@ -49,14 +49,9 @@ d.
 
 Strahlenschutzverordnung vom 22. Juni 19947;
 
-e.
+e.8
 
-Verordnung vom 1. Juli 19988 über den Schutz der Gewässer vor wassergefährdenden Flüssigkeiten;
-
-f.
-
-Verordnung vom 19. Oktober 19949 über Schutzumfang und Schutzgrad der
-Zivilschutzbauten.
+Gewässerschutzverordnung vom 28. Oktober 19989;
 
 AS 2001 100
 1
@@ -77,17 +72,23 @@ SR 814.41
 7
 SR 814.501
 8
-SR 814.202
+Fassung gemäss Ziff. IV der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4291).
 9
-SR 520.23
+SR 814.201
 
 1
 
 933.01
 
-Art. 2
+Baugewerbe
 
-Industrie und Gewerbe
+Verordnung vom 19. Oktober 199410 über Schutzumfang und Schutzgrad der
+Zivilschutzbauten.
+
+f.
+
+Art. 2
 
 Konformitätsbewertungsverfahren
 (Art. 6 BauPG)
@@ -113,7 +114,8 @@ Konformitätserklärung
 
 a.
 
-er oder eine Konformitätsbewertungsstelle die Konformität des Bauproduktes mit der entsprechenden technischen Spezifikation nach dem für das Bauprodukt massgebenden Verfahren überprüft hat; und
+er oder eine Konformitätsbewertungsstelle die Konformität des Bauproduktes
+mit der entsprechenden technischen Spezifikation nach dem für das Bauprodukt massgebenden Verfahren überprüft hat; und
 
 b.
 
@@ -126,6 +128,10 @@ verlangen, so kann der Hersteller diese in einer einzigen Erklärung zusammenfas
 
 Englisch abgefasst sein:
 4 Sie muss folgende Angaben enthalten:
+
+10
+
+2
 
 a.
 
@@ -152,9 +158,17 @@ f.
 Name und Funktion der Person, welche die Konformitätserklärung für den
 Hersteller oder seinen in der Schweiz niedergelassenen Vertreter unterzeichnet.
 
+[AS 1994 2676. AS 2003 5147 Art. 42 Bst. e]. Siehe heute: Zivilschutzverordnung vom
+5. Dez. 2003 (SR 520.11).
+
+Bauprodukteverordnung
+
+933.01
+
 5 Der Inverkehrbringer muss die Konformitätserklärung vom Zeitpunkt der Herstel-
 
-lung des Bauprodukts an während zehn Jahren aufbewahren. Bei Serienanfertigungen beginnt die Frist mit der Herstellung des letzten Exemplars zu laufen.
+lung des Bauprodukts an während zehn Jahren aufbewahren. Bei Serienanfertigungen
+beginnt die Frist mit der Herstellung des letzten Exemplars zu laufen.
 Art. 4
 
 Konformitätsbescheinigung
@@ -163,15 +177,9 @@ Konformitätsbescheinigung
 
 dass das Konformitätsbewertungsverfahren nach Artikel 2 Buchstabe b durchgeführt
 worden ist.
-2
+2 Die Konformitätsbescheinigung muss in einer schweizerischen Amtssprache oder in
 
-Bauprodukteverordnung
-
-933.01
-
-2 Die Konformitätsbescheinigung muss in einer schweizerischen Amtssprache oder
-
-in Englisch abgefasst sein.
+Englisch abgefasst sein.
 3 Sie muss folgende Angaben enthalten:
 
 a.
@@ -203,9 +211,9 @@ g.
 Name und Funktion der Person, welche die Konformitätsbescheinigung
 unterzeichnet.
 
-4 Der Inverkehrbringer muss auf Verlangen eines Kontrollorganes nach Artikel 12
+4 Der Inverkehrbringer muss auf Verlangen eines Kontrollorganes nach Artikel 12 die
 
-die Konformitätsbescheinigung zusammen mit der Konformitätserklärung vorlegen
+Konformitätsbescheinigung zusammen mit der Konformitätserklärung vorlegen
 können.
 Art. 5
 
@@ -213,9 +221,11 @@ Technische Unterlagen
 
 1 Der Inverkehrbringer muss vom Zeitpunkt der Herstellung des Bauprodukts an
 
-während zehn Jahren technische Unterlagen vorlegen können, welche es den Kontrollorganen nach Artikel 12 erlauben, die Einhaltung der technischen Spezifikationen zu überprüfen. Bei Serienanfertigungen beginnt die Frist mit der Herstellung des
+während zehn Jahren technische Unterlagen vorlegen können, welche es den Kontrollorganen nach Artikel 12 erlauben, die Einhaltung der technischen Spezifikationen
+zu überprüfen. Bei Serienanfertigungen beginnt die Frist mit der Herstellung des
 letzten Exemplars zu laufen.
 2 Die technischen Unterlagen müssen in einer schweizerischen Amtssprache oder in
+
 Englisch abgefasst sein. Sie können in einer anderen Sprache abgefasst sein, sofern
 die zu ihrer Beurteilung erforderlichen Auskünfte in einer schweizerischen Amtssprache oder in Englisch erteilt werden.
 3 Sie müssen folgende Angaben enthalten:
@@ -229,7 +239,12 @@ b.
 eine Darlegung der Massnahmen zur Gewährleistung der Konformität des
 Bauprodukts mit den technischen Spezifikationen;
 
+3
+
+933.01
 c.
+
+Baugewerbe
 
 die für das jeweilige Konformitätsbewertungsverfahren notwendige Dokumentation.
 
@@ -239,21 +254,14 @@ Zulassungsstelle
 (Art. 9 BauPG)
 
 Amtliche Zulassungsstelle ist die Eidgenössische Materialprüfungs- und Forschungsanstalt (EMPA). Der Bundesrat kann private Zulassungsstellen durch Verfügung bezeichnen.
-
-3
-
-933.01
-
-Industrie und Gewerbe
-
 Art. 7
 
 Wahl der Zulassungsstelle
 
 1 Der Hersteller ist in der Wahl der Zulassungsstelle frei.
 2 Ein Antrag auf technische Zulassung eines Bauprodukts darf nicht gleichzeitig bei
-mehreren Zulassungsstellen eingereicht werden.
 
+mehreren Zulassungsstellen eingereicht werden.
 Art. 8
 
 Zulassungsverfahren
@@ -262,6 +270,7 @@ Zulassungsverfahren
 
 erteilt.
 2 Der Antrag muss in einer schweizerischen Amtssprache oder in Englisch verfasst
+
 sein.
 3 Er muss mindestens die Angaben nach Anhang 3 enthalten. Die zur Prüfung des
 
@@ -285,16 +294,23 @@ c.
 vorschreiben, dass Probestücke unter Aufsicht von Sachverständigen hergestellt werden.
 
 6 Der Hersteller gibt der Zulassungsstelle bekannt, welche Fabrikationsbetriebe das
+
 Bauprodukt herstellen. Er stellt sicher, dass Vertreter der Zulassungsstelle während
 der üblichen Geschäftszeiten Zugang zu den Fabrikationsräumen haben.
-
 Art. 9
 
 Entscheidung über den Antrag
 
 Die Zulassungsstelle erteilt eine technische Zulassung für Bauprodukte, wenn deren
 Brauchbarkeit im Sinne von Artikel 3 Absatz 2 BauPG nachgewiesen ist.
+
+4
+
+Bauprodukteverordnung
+
 Art. 10
+
+933.01
 
 Befristung und Verlängerung der Zulassung
 
@@ -306,13 +322,9 @@ Art. 11
 Widerruf der Zulassung
 
 1 Die Zulassungsstelle kann die technische Zulassung widerrufen.
-2 Sie widerruft eine technische Zulassung, wenn sich bei der Verwendung des Bauproduktes zeigt, dass es nicht brauchbar ist.
+2 Sie widerruft eine technische Zulassung, wenn sich bei der Verwendung des Bau-
 
-4
-
-Bauprodukteverordnung
-
-933.01
+produktes zeigt, dass es nicht brauchbar ist.
 
 2. Abschnitt: Nachträgliche Kontrolle (Marktüberwachung)
 Art. 12
@@ -325,6 +337,7 @@ Kontrollorgane
 BauPG und der Ausführungsbestimmungen
 obliegt dem Bundesamt für Bauten und Logistik (Bundesamt). Es kann private und
 öffentliche Stellen beiziehen.
+
 2 Das Bundesamt kann von der Eidgenössischen Zollverwaltung für eine festgesetzte
 
 Dauer Meldungen über die Einfuhr genau bezeichneter Bauprodukte verlangen.
@@ -336,8 +349,8 @@ Art. 13
 
 Durchführung der Kontrolle
 
-Bauprodukte können während der Herstellung, der Lagerung, dem Transport oder
-auf der Baustelle kontrolliert werden.
+Bauprodukte können während der Herstellung, der Lagerung, dem Transport oder auf
+der Baustelle kontrolliert werden.
 
 3. Abschnitt: Gebührenordnung
 (Art. 14 BauPG)
@@ -346,18 +359,20 @@ Art. 14
 
 Gebührenbemessung
 
-1 Das Bundesamt bemisst seine Gebühren nach Aufwand. Es stellt Kosten für Lei-
+1 Das Bundesamt bemisst seine Gebühren nach Aufwand. Es stellt Kosten für Leis-
 
-stungen, welche Dritte erbringen, gesondert in Rechnung.
-2 Das
-
-Eidgenössische Finanzdepartement (Departement) legt die Stundenansätze
-
-fest.
+tungen, welche Dritte erbringen, gesondert in Rechnung.
+2 Das Eidgenössische Finanzdepartement (Departement) legt die Stundenansätze fest.
 3 Die EMPA erhebt Gebühren nach den für sie geltenden Vorschriften. Diese Vor-
 
 schriften gelten auch für private Zulassungsstellen.
+
+5
+
+933.01
 Art. 15
+
+Baugewerbe
 
 Fälligkeit und Verjährung
 
@@ -372,19 +387,14 @@ Art. 16
 Vollzugsbehörde
 
 Der Vollzug dieser Verordnung obliegt dem Bundesamt.
-
-5
-
-933.01
-
 Art. 17
-
-Industrie und Gewerbe
 
 Kommission für Bauprodukte
 (Art. 10 BauPG)
 
-1 Der Bundesrat ernennt die Präsidentin oder den Präsidenten und die Kommissionsmitglieder.
+1 Der Bundesrat ernennt die Präsidentin oder den Präsidenten und die Kommis-
+
+sionsmitglieder.
 2 Die
 
 Kommission setzt sich aus höchstens 19 Mitgliedern zusammen, welche
@@ -415,7 +425,6 @@ Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 Bauprodukteverordnung
 
 933.01
-
 Anhang 1
 (Art. 2 Bst. a)
 
@@ -465,19 +474,19 @@ Erstprüfung des Bauprodukts
 Erläuterung von Begriffen
 Erstprüfung heisst, dass das Bauprodukt auf seine Übereinstimmung mit der technischen Spezifikation überprüft wird, bevor es in die Produktion gegeben wird.
 Werkseigene Produktionskontrolle bedeutet die ständige Eigenüberwachung der
-Prokution durch den Hersteller oder seine Beauftragten in der Eigenverantwortung
+Produktion durch den Hersteller oder seine Beauftragten in der Eigenverantwortung
 des Herstellers.
 Die werkseigene Produktionskontrolle umfasst alle geplanten und systematischen
-Tätigkeiten, die notwendig sind, um ein hinreichendes Vertrauen zu schaffen, dass
-ein Bauprodukt den Anforderungen der massgebenden technischen Spezifikation
-genügt. Sie besteht aus Überwachungen und Prüfungen sowie der Nutzung ihrer
-Ergebnisse im Hinblick auf Ausrüstung, Ausgangsmaterial und Herstellungsverfahren.
+Tätigkeiten, die notwendig sind, um ein hinreichendes Vertrauen zu schaffen, dass ein
+Bauprodukt den Anforderungen der massgebenden technischen Spezifikation genügt.
+Sie besteht aus Überwachungen und Prüfungen sowie der Nutzung ihrer Ergebnisse
+im Hinblick auf Ausrüstung, Ausgangsmaterial und Herstellungsverfahren.
 
 7
 
 933.01
 
-Industrie und Gewerbe
+Baugewerbe
 
 Die Intensität und der Umfang der werkseigenen Produktionskontrolle hängen von
 den Eigenschaften des Bauprodukts, seiner Zusammensetzung und vom Schwierigkeitsgrad seiner Produktion ab.
@@ -489,7 +498,6 @@ das Personal für die Produktionskontrolle vorhält.
 Bauprodukteverordnung
 
 933.01
-
 Anhang 2
 (Art. 2 Bst. b)
 
@@ -502,7 +510,8 @@ werkseigene Produktionskontrolle
 
 2.
 
-zusätzliche Prüfung von im Werk entnommenen Proben durch den Hersteller nach festgelegtem Prüfplan
+zusätzliche Prüfung von im Werk entnommenen Proben durch den Hersteller
+nach festgelegtem Prüfplan
 
 Aufgaben der Konformitätsbewertungsstelle
 3.
@@ -515,24 +524,23 @@ Erstinspektion des Werkes und der werkseigenen Produktionskontrolle
 
 5.
 
-laufende Überwachung, Beurteilung und Anerkennung der werkseigenen
-Produktionskontrolle
+laufende Überwachung, Beurteilung und Anerkennung der werkseigenen Produktionskontrolle
 
 6.
 
-gegebenenfalls Stichprobenprüfung von im Werk, auf dem Markt oder auf
-der Baustelle entnommenen Proben
+gegebenenfalls Stichprobenprüfung von im Werk, auf dem Markt oder auf der
+Baustelle entnommenen Proben
 
 Erläuterung von Begriffen
 Erstprüfung heisst, dass das Bauprodukt auf seine Übereinstimmung mit der technischen Spezifikation überprüft wird, bevor es in die Produktion gegeben wird.
 Werkseigene Produktionskontrolle bedeutet die ständige Eigenüberwachung der
-Prokution durch den Hersteller oder seine Beauftragten in der Eigenverantwortung
+Produktion durch den Hersteller oder seine Beauftragten in der Eigenverantwortung
 des Herstellers.
 Die werkseigene Produktionskontrolle umfasst alle geplanten und systematischen
-Tätigkeiten, die notwendig sind, um ein hinreichendes Vertrauen zu schaffen, dass
-ein Bauprodukt den Anforderungen der massgebenden technischen Spezifikation
-genügt. Sie besteht aus Überwachungen und Prüfungen sowie der Nutzung ihrer
-Ergebnisse im Hinblick auf Ausrüstung, Ausgangsmaterial und Herstellungsverfahren.
+Tätigkeiten, die notwendig sind, um ein hinreichendes Vertrauen zu schaffen, dass ein
+Bauprodukt den Anforderungen der massgebenden technischen Spezifikation genügt.
+Sie besteht aus Überwachungen und Prüfungen sowie der Nutzung ihrer Ergebnisse
+im Hinblick auf Ausrüstung, Ausgangsmaterial und Herstellungsverfahren.
 Die Intensität und der Umfang der werkseigenen Produktionskontrolle hängen von
 den Eigenschaften des Bauprodukts, seiner Zusammensetzung und vom Schwierigkeitsgrad seiner Produktion ab.
 Der Hersteller kann für die werkseigene Produktionskontrolle ein anderes Unternehmen beauftragen, das dann die erforderlichen Einrichtungen, Ausrüstungen und
@@ -542,7 +550,7 @@ das Personal für die Produktionskontrolle vorhält.
 
 933.01
 
-Industrie und Gewerbe
+Baugewerbe
 
 Anhang 3
 (Art. 8 Abs. 2)

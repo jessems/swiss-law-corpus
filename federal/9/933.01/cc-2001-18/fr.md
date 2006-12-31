@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/18"
 title: "Ordonnance du 27 novembre 2000 sur les produits de construction (OPCo)"
 short: "OPCo"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/18/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-18-20010101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/18/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-18-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les produits de construction
 933.01
 
 (OPCo)
-du 27 novembre 2000 (Etat le 16 janvier 2001)
+du 27 novembre 2000 (Etat le 7 novembre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 17 de la loi fédérale du 8 octobre 1999 sur les produits de construction
@@ -53,11 +53,6 @@ d.
 
 l’ordonnance du 22 juin 1994 sur la radioprotection7;
 
-e.
-
-l’ordonnance du 1er juillet 1998 sur la protection des eaux contre les liquides
-pouvant les polluer8;
-
 RO 2001 100
 1
 RS 933.0
@@ -77,18 +72,17 @@ RS 822.114
 RS 814.41
 7
 RS 814.501
-8
-RS 814.202
 
 1
 
 933.01
 
+Industrie de la construction
+
+e.8 l’ordonnance du 28 octobre 1998 sur la protection des eaux9;
 f.
 
-Industrie
-
-l’ordonnance du 19 octobre 1994 sur les normes d’efficacité des constructions de protection civile9.
+l’ordonnance du 19 octobre 1994 sur les normes d’efficacité des constructions de protection civile10.
 
 Art. 2
 
@@ -124,14 +118,20 @@ b.
 
 que le produit de construction est conforme à la spécification technique.
 
-2 Si le produit de construction est assujetti à plusieurs réglementations exigeant cha-
+2 Si le produit de construction est assujetti à plusieurs réglementations exigeant
 
-cune une déclaration de conformité, le fabricant peut réunir les déclarations en un
+chacune une déclaration de conformité, le fabricant peut réunir les déclarations en un
 seul document.
 3 La déclaration de conformité doit être rédigée dans une langue officielle de la
 
 Suisse ou en anglais;
 4 Elle doit contenir les indications suivantes:
+
+8
+9
+10
+
+2
 
 a.
 
@@ -158,23 +158,22 @@ f.
 
 le nom et la fonction de la personne qui signe la déclaration de conformité
 pour le fabricant ou pour son représentant établi en Suisse.
-
-5 La personne qui met un produit sur le marché doit conserver la déclaration de
-
-conformité pendant une durée de dix ans à compter de la date de fabrication du produit de construction. En cas de fabrication en série, le délai court à partir de la date
-de fabrication du dernier exemplaire.
-
-9
-
-2
-
-RS 520.23
+Nouvelle teneur selon le ch. IV de l’O du 18 oct. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4291).
+RS 814.201
+[RO 1994 2676. RO 2003 5147 art. 42 let. e]. Voir actuellement l’O du 5 déc. 2003 sur la
+protection civile (RS 520.11).
 
 Produits de construction
 
-Art. 4
-
 933.01
+
+5 La personne qui met un produit sur le marché doit conserver la déclaration de
+conformité pendant une durée de dix ans à compter de la date de fabrication du
+produit de construction. En cas de fabrication en série, le délai court à partir de la
+date de fabrication du dernier exemplaire.
+
+Art. 4
 
 Attestation de conformité
 
@@ -182,6 +181,7 @@ Attestation de conformité
 
 que la procédure d’évaluation de la conformité visée à l’art. 2, let. b, a été exécutée.
 2 L’attestation de conformité doit être rédigée dans une langue officielle de la Suisse
+
 ou en anglais.
 3 Elle doit contenir les indications suivantes:
 
@@ -216,19 +216,22 @@ le nom et la fonction de la personne qui signe l’attestation de conformité.
 
 4 La personne qui met un produit sur le marché doit pouvoir présenter l’attestation
 
-de conformité avec la déclaration de conformité à la demande d’un organe de contrôle prévu par l’art. 12.
+de conformité avec la déclaration de conformité à la demande d’un organe de
+contrôle prévu par l’art. 12.
 Art. 5
 
 Dossier technique
 
-1 La personne qui met sur le marché un produit de construction doit, dans un délai
+1 La personne qui met sur le marché un produit de construction doit, dans un délai de
 
-de dix ans à compter de sa fabrication, pouvoir présenter aux organes de contrôle
-prévus par l’art. 12 un dossier technique leur permettant de vérifier que les spécifications techniques sont respectées. En cas de fabrication en série, le délai commence
-à courir au moment de la fabrication du dernier exemplaire.
+dix ans à compter de sa fabrication, pouvoir présenter aux organes de contrôle
+prévus par l’art. 12 un dossier technique leur permettant de vérifier que les spécifications techniques sont respectées. En cas de fabrication en série, le délai commence à
+courir au moment de la fabrication du dernier exemplaire.
 2 Le dossier technique doit être rédigé dans une langue officielle de la Suisse ou en
+
 anglais. Le dossier technique peut être rédigé dans une autre langue, pour autant que
-les renseignements indispensables à son examen soient donnés dans une langue officielle de la Suisse ou en anglais.
+les renseignements indispensables à son examen soient donnés dans une langue
+officielle de la Suisse ou en anglais.
 3 Il doit contenir les indications suivantes:
 
 a.
@@ -244,40 +247,38 @@ c.
 
 la documentation nécessaire à l’évaluation de la conformité.
 
+3
+
+933.01
 Art. 6
+
+Industrie de la construction
 
 Organismes d’agrément
 (art. 9 LPCo)
 
-Le Laboratoire fédéral d’essai des matériaux et de recherches (LFEM) est l’organisme d’agrément officiel. Le Conseil fédéral peut désigner par décision des
+Le Laboratoire fédéral d’essai des matériaux et de recherches (LFEM) est
+l’organisme d’agrément officiel. Le Conseil fédéral peut désigner par décision des
 organismes d’agrément privés.
-
-3
-
-933.01
-
 Art. 7
-
-Industrie
 
 Choix de l’organisme d’agrément
 
 1 Le fabricant est libre de choisir l’organisme d’agrément.
 2 La demande d’agrément technique pour un produit de construction ne peut être
-déposée simultanément auprès de plusieurs organismes d’agrément.
 
+déposée simultanément auprès de plusieurs organismes d’agrément.
 Art. 8
 
 Procédure d’agrément
 
-1 L’agrément technique est délivré à la requête d’un fabricant ou de son repré-
-
-sentant.
+1 L’agrément technique est délivré à la requête d’un fabricant ou de son représentant.
 2 La requête doit être rédigée dans une langue officielle de la Suisse ou en anglais.
 3 La requête doit comprendre au minimum les indications prévues par l’annexe 3.
 
 Les pièces nécessaires à son examen doivent y être jointes.
 4 L’organisme d’agrément peut exiger les indications complémentaires si l’examen
+
 de la requête l’exige.
 5 Il peut, si cela est nécessaire à l’évaluation du produit de construction:
 
@@ -295,8 +296,8 @@ c.
 prescrire que des échantillons seront fabriqués sous la surveillance de spécialistes.
 
 6 Le fabricant indiquera à l’organisme d’agrément l’usine qui fabrique le produit de
-construction. Il veillera à ce que les représentants de l’organisme d’agrément puissent avoir accès aux locaux de fabrication pendant les heures d’ouverture habituelles.
 
+construction. Il veillera à ce que les représentants de l’organisme d’agrément puissent avoir accès aux locaux de fabrication pendant les heures d’ouverture habituelles.
 Art. 9
 
 Décision sur la requête
@@ -309,37 +310,39 @@ Durée et prolongation de l’agrément technique
 1 En règle générale, l’agrément technique est délivré pour cinq ans.
 2 Il peut être prolongé plusieurs fois sur demande écrite.
 
+4
+
+Produits de construction
+
 Art. 11
+
+933.01
 
 Révocation de l’agrément
 
 1 L’organisme d’agrément peut révoquer l’agrément technique.
 2 Il révoque l’agrément technique lorsque l’utilisation du produit de construction
-
 montre qu’il n’est pas adapté à l’usage prévu.
-
-4
-
-Produits de construction
 
 Section 2
 Art. 12
-
-933.01
 
 Contrôle ultérieur (surveillance du marché)
 Organes de contrôle
 (art. 11 LPCo)
 
 1 Le contrôle du respect de la LPCo et de ses dispositions d’exécution incombe à
+
 l’Office fédéral des constructions et de la logistique (office). Ce dernier peut
 s’assurer le concours d’organismes privés ou publics.
 2 L’office peut exiger de l’Administration fédérale des douanes pendant une durée
+
 déterminée des informations sur l’importation de produits de construction désignés
 avec précision.
 3 Les services fédéraux qui contrôlent également les produits de construction sur la
 
-base d’autres actes législatifs coordonnent leurs activités avec l’office pour le contrôle ultérieur des produits de construction.
+base d’autres actes législatifs coordonnent leurs activités avec l’office pour le
+contrôle ultérieur des produits de construction.
 Art. 13
 
 Exécution du contrôle
@@ -374,6 +377,12 @@ de trente jours.
 
 leur exigibilité.
 
+5
+
+933.01
+
+Industrie de la construction
+
 Section 4
 
 Exécution
@@ -383,35 +392,33 @@ Art. 16
 Autorité exécutive
 
 L’exécution de la présente ordonnance incombe à l’office.
-
-5
-
-933.01
-
 Art. 17
-
-Industrie
 
 Commission des produits de construction
 (art. 10 LPCo)
 
 1 Le Conseil fédéral nomme le président de la commission, ainsi que les membres.
-2 La commission se compose de 19 membres au maximum qui représentent les intérêts des milieux de la construction, des maîtres d’ouvrage et des consommateurs. Le
-Conseil fédéral veille à ce qu’elle ne soit pas dominée par certains groupes
+2 La commission se compose de 19 membres au maximum qui représentent les
+
+intérêts des milieux de la construction, des maîtres d’ouvrage et des consommateurs.
+Le Conseil fédéral veille à ce qu’elle ne soit pas dominée par certains groupes
 d’intérêts.
-3 La commission édicte un règlement interne qui doit être approuvé par le Département.
+3 La commission édicte un règlement interne qui doit être approuvé par le Départe-
+
+ment.
 4 L’office assure le secrétariat de la commission.
 
 Art. 18
 
 Tâches de la commission des produits de construction
 
-1 La commission des produits de construction conseille le Conseil fédéral et les ser-
+1 La commission des produits de construction conseille le Conseil fédéral et les
 
-vices de l’administration fédérale en matière de législation et d’exécution de la loi
+services de l’administration fédérale en matière de législation et d’exécution de la loi
 dans le domaine des produits de construction.
 2 Elle peut remettre des recommandations.
 3 Elle peut s’assurer le concours de spécialistes indépendants pour l’exécution de ses
+
 tâches.
 
 Section 5
@@ -426,7 +433,6 @@ La présente ordonnance entre en vigueur le 1er janvier 2001.
 Produits de construction
 
 933.01
-
 Annexe 1
 (art. 2, let. a)
 
@@ -480,14 +486,17 @@ L’examen initial est l’examen de la concordance du produit de construction a
 spécification technique avant sa fabrication.
 Par contrôle de la production dans l’entreprise, on entend la surveillance permanente de la production par le fabricant ou ses mandataires, sous la responsabilité du
 fabricant.
-Le contrôle de la production dans l’entreprise comprend toutes les activités planifiées et systématiques, propres à démontrer que le produit de construction est conforme aux exigences de la spécification applicable. Ce contrôle comprend la sur7
+Le contrôle de la production dans l’entreprise comprend toutes les activités planifiées et systématiques, propres à démontrer que le produit de construction est
+conforme aux exigences de la spécification applicable. Ce contrôle comprend la
+surveillance et les examens nécessaires ainsi que l’utilisation de leurs résultats pour
+l’équipement, le matériel de base et les processus de fabrication.
+
+7
 
 933.01
 
-Industrie
+Industrie de la construction
 
-veillance et les examens nécessaires ainsi que l’utilisation de leurs résultats pour
-l’équipement, le matériel de base et les processus de fabrication.
 L’intensité et l’étendue du contrôle de la production dans l’entreprise dépendent des
 propriétés du produit de construction, de sa composition et du degré de complexité
 de sa production.
@@ -537,7 +546,9 @@ marché ou sur le chantier
 Explications
 Par contrôle de la production dans l’entreprise, on entend la surveillance permanente de la production par le fabricant ou ses mandataires, sous la responsabilité du
 fabricant.
-Le contrôle de la production dans l’entreprise comprend toutes les activités planifiées et systématiques, propres à démontrer que le produit de construction est conforme aux exigences de la spécification applicable. Ce contrôle comprend la surveillance et les examens nécessaires ainsi que l’utilisation de leurs résultats pour
+Le contrôle de la production dans l’entreprise comprend toutes les activités planifiées et systématiques, propres à démontrer que le produit de construction est
+conforme aux exigences de la spécification applicable. Ce contrôle comprend la
+surveillance et les examens nécessaires ainsi que l’utilisation de leurs résultats pour
 l’équipement, le matériel de base et les processus de fabrication.
 L’intensité et l’étendue du contrôle de la production dans l’entreprise dépendent des
 propriétés du produit de construction, de sa composition et du degré de complexité
@@ -549,7 +560,7 @@ l’entreprise.
 
 933.01
 
-Industrie
+Industrie de la construction
 
 Annexe 3
 (art. 8, al. 2)
