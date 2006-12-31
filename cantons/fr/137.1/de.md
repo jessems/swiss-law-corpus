@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "137.1"
 title: "Gesetz über den Anwaltsberuf"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/27644/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/27646/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5931"
 format: "pdf"
 ---
@@ -65,8 +65,7 @@ Art. 4
 
 Anwaltskommission
 a) Zusammensetzung
-1
-Der Anwaltskommission gehören sieben Mitglieder und fünf
+1 Der Anwaltskommission gehören sieben Mitglieder und fünf
 Ersatzmitglieder an, darunter zwei vom Freiburger Anwaltsverband
 vorgeschlagene Mitglieder, die im Register der Anwältinnen und Anwälte
 eingetragen sind, zwei vom Kantonsgericht und vom Verwaltungsgericht
@@ -110,10 +109,11 @@ Prüfungskommission
 a) Zusammensetzung
 1 Die Prüfungskommission für die Anwaltskandidatinnen und -kandidaten
 (die Prüfungskommission) setzt sich aus fünfzehn Mitgliedern und sechs
-Ersatzmitgliedern zusammen. Die Mehrheit der Mitglieder muss im Besitze
-des Anwaltspatentes sein.
+Ersatzmitgliedern zusammen. Die Mehrheit der Mitglieder muss im
+Besitze des Anwaltspatentes sein.
 2 Die Prüfungskommission tagt mit fünf Mitgliedern, darunter mindestens
 zwei im Register eingetragenen Anwältinnen und Anwälten.
+
 Art. 7
 b) Befugnisse
 Die Prüfungskommission organisiert die Anwaltsprüfungen sowie die vom
@@ -162,8 +162,8 @@ Art. 11
 Auskunftspflicht
 1
 Die Zivil-, Straf- und Verwaltungsjustizbehörden teilen der
-Anwaltskommission unverzüglich alle Tatsachen mit, die die Löschung aus
-dem Register nach sich ziehen könnten.
+Anwaltskommission unverzüglich alle Tatsachen mit, die die Löschung
+aus dem Register nach sich ziehen könnten.
 2 Die Betreibungsämter teilen der Anwaltskommission unverzüglich
 Kopien der provisorischen und definitiven Verlustscheine mit, die gegen
 eine den Anwaltsberuf ausübende Person ausgestellt wurden.
@@ -198,11 +198,8 @@ verlangen, dass die sie betreffenden Daten korrigiert werden.
 Anwältinnen und Anwälte aus Staaten,
 die nicht der EU oder der EFTA angehören
 Art. 15
-
 Dienstleistungserbringende Anwältinnen und Anwälte
-
 1 Anwältinnen und Anwälte aus Staaten, die nicht der EU oder der EFTA
-
 angehören, können ermächtigt werden, für einen bestimmten Fall eine
 Partei vor den Freiburger Behörden zu verbeiständen und zu vertreten.
 2 Die betreffende Person muss ihre Eigenschaft als Anwältin oder Anwalt
@@ -234,6 +231,7 @@ Anwaltsberuf – G
 Die Einzelheiten der Berufsausübung werden von den sinngemäss
 geltenden Bestimmungen des Anwaltsgesetzes des Bundes und dieses
 Gesetzes geregelt.
+
 5. KAPITEL
 Anwaltspatent
 Art. 17
@@ -278,6 +276,7 @@ Anwaltsberuf – G
 
 ausgeübt, so kann die Anwaltskommission diese Dauer um höchstens 6
 Monate herabsetzen.
+
 Art. 21
 Praktikumsleiter
 1 Das Praktikum ist während mindestens 12 Monaten in der Kanzlei einer
@@ -317,7 +316,7 @@ Fähigkeiten besitzt.
 Anwaltsgesetzgebung. Sie umfasst einen schriftlichen und einen
 mündlichen Teil.
 3 Nach einem dritten Fehlversuch wird die betroffene Person nicht mehr
-zur Prüfung zugelassen
+zur Prüfung zugelassen.
 
 7
 
@@ -384,6 +383,7 @@ müssen, sind nicht zulässig.
 2. Verhältnis zur Gegenpartei
 Art. 31
 1 Das Honorar und die Auslagen, die die Anwältin oder der Anwalt als
+
 Parteikosten einfordern kann, werden gemäss einem vom Staatsrat
 erlassenen Tarif festgesetzt. Dieser Tarif regelt auch das Verfahren im
 Falle einer Bestreitung.
@@ -438,8 +438,11 @@ Verfahren durch ihr leichtfertiges, verwerfliches oder unkorrektes
 Verhalten veranlasst hat, ganz oder teilweise zur Tragung der Kosten
 verurteilt werden.
 Art. 36
+
 Veröffentlichung
+
 1 Das dauernde Berufsausübungsverbot wird im Amtsblatt veröffentlicht.
+
 Die Anwaltskommission kann das vorsorglich angeordnete oder das
 befristete Berufsausübungsverbot veröffentlichen.
 2
@@ -474,8 +477,8 @@ Strafbestimmungen
 Art. 38
 1 Die Person, die ohne entsprechende Ermächtigung ihre Dienste unter
 Verwendung des Anwaltstitels oder eines anderen, durch die
-Anwaltsgesetzgebung geschützten Titels öffentlich anbietet, wird mit Haft
-oder Busse bestraft.
+Anwaltsgesetzgebung geschützten Titels öffentlich anbietet, wird mit
+Busse bestraft.
 2 Das Gericht kann die Veröffentlichung des Urteils anordnen.
 3 Im Übrigen gelten die Bestimmungen des Einführungsgesetzes zum
 Strafgesetzbuch. Die Verfolgung und die Beurteilung werden durch die
@@ -492,7 +495,6 @@ Praktikums, es sei denn, zwischen der Praktikantin oder dem Praktikanten
 und der Praktikumsleiterin oder dem Praktikumsleiter werde etwas anderes
 vereinbart.
 2 Im Übrigen gelten die Bestimmungen des neuen Rechts.
-
 Art. 40
 b) Prüfungskommission
 Die Mitglieder und die Ersatzmitglieder der gegenwärtigen
@@ -538,8 +540,8 @@ und raschen Verfahrens im Bereich des Konsumentenschutzes und des
 unlauteren Wettbewerbs (SGF 944.2).
 Art. 44
 Vollzug und Inkrafttreten
-Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er setzt das
-Datum des Inkrafttretens fest. 1)
+Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er setzt
+das Datum des Inkrafttretens fest. 1)
 1) Datum des Inkrafttretens: 1. Juli 2003 (StRB 18.2.2003).
 
 ANHANG

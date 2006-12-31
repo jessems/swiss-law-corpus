@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "137.1"
 title: "Gesetz über den Anwaltsberuf"
 lang: "fr"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/27644/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/27646/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5931"
 format: "pdf"
 ---
@@ -37,7 +37,9 @@ Champ d’application
 1 La présente loi s’applique aux personnes qui offrent leurs services au
 
 public en leur qualité d’avocat.
+
 2 La législation spéciale détermine si et dans quelle mesure les personnes
+
 exerçant la profession d’avocat ont le monopole de l’assistance ou de la
 représentation des parties devant les autorités fribourgeoises.
 
@@ -192,6 +194,7 @@ Renonciation ; rectification de données
 la radiation de son inscription.
 Elle peut en tout temps requérir la rectification des données qui la
 concernent, conformément à la législation sur la protection des données.
+
 2
 
 CHAPITRE IV
@@ -229,6 +232,7 @@ Profession d'avocat – L
 
 dispositions de la loi fédérale sur les avocats et de la présente loi,
 applicables par analogie.
+
 CHAPITRE V
 Brevet de capacité d’avocat
 Art. 17
@@ -262,7 +266,6 @@ Durée du stage
 2 Toutefois, la Commission du barreau peut réduire cette durée de six mois
 au plus pour la personne qui a exercé une activité juridique utile à la
 formation d’avocat.
-
 6
 
 Profession d'avocat – L
@@ -347,7 +350,6 @@ Force exécutoire
 exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite pour
 dettes et la faillite.
 2 L’article 135 du code de procédure civile est réservé.
-
 8
 
 Profession d'avocat – L
@@ -420,7 +422,7 @@ Dispositions pénales
 Art. 38
 1 La personne qui, sans droit, offre ses services au public en se prévalant
 du titre d’avocat ou d’un autre titre protégé par la législation sur les
-avocats est punie d’arrêts ou d’amende.
+avocats est punie de l’amende.
 2 Le juge peut ordonner la publication du jugement.
 3 Les dispositions de la loi d’application du code pénal s’appliquent pour le
 surplus. La poursuite et le jugement ont lieu conformément au code de
