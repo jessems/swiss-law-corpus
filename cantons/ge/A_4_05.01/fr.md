@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 4 05.01"
 title: "Règlement d'application de la loi sur la nationalité genevoise"
 lang: "fr"
-version: "2001-02-08"
-source: "https://www.lexfind.ch/tolv/172793/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/172794/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31177"
 format: "pdf"
 ---
@@ -23,20 +23,19 @@ vu la loi sur la nationalité genevoise, du 13 mars 1992,
 arrête :
 
 Chapitre I Autorités compétentes
-Art. 1 Département de l'intérieur, de l'agriculture et de l'environnement
-1 Le département de l'intérieur, de l'agriculture et de l'environnement (ci-après : département) est chargé de l'application de la loi sur la nationalité genevoise, du 13 mars 1992 (ciaprès : loi), sous réserve des attributions conférées :
-a) à la chancellerie d'Etat;
-b) au département de justice, police et sécurité.
-2 Le département délègue cette tâche au service cantonal des naturalisations (ci-après : service).
-Art. 2 Chancellerie d'Etat
-1 La chancellerie d'Etat est l'autorité compétente pour :
+Art. 1 (9) Département des institutions
+1 Le département des institutions (ci-après : département) est chargé de l'application de la loi sur la nationalité genevoise, du 13 mars 1992 (ci-après : loi), sous réserve des
+attributions conférées à la Chancellerie d'Etat.
+2 Le département délègue cette tâche au service cantonal des naturalisations (ci-après : service) sous réserve des attributions conférées à la direction cantonale de l'état civil.
+Art. 2 (9) Autres autorités
+1 Le service des passeports et de la nationalité est l'autorité compétente pour :
 a) déterminer la nationalité genevoise d'une personne;
 b) tenir le registre des citoyens genevois;
-c) enregistrer les cas d'acquisition et de perte de la nationalité genevoise intervenant par le seul effet de la loi;
-d) percevoir la taxe d'admission.
-2 Elle règle la procédure de la prestation de serment des nouveaux citoyens.
-Art. 3 Département de justice, police et sécurité
-Le département de justice, police et sécurité, plus particulièrement la direction cantonale de l'état civil, est chargé :
+c) enregistrer les cas d'acquisition et de perte de la nationalité genevoise intervenant par seul effet de la loi;
+d) délivrer les certificats de nationalité portant la preuve de l'acquisition de l'origine genevoise.
+2 La Chancellerie d'Etat règle la procédure de la prestation de serment des nouveaux citoyens majeurs.
+Art. 3 (9) Direction cantonale de l'état civil
+La direction cantonale de l'état civil est chargée :
 a) de traiter la requête en réintégration d'un Genevois dans son droit de cité;
 b) de communiquer aux officiers d'état civil communaux les cas d'acquisition et de perte de la nationalité genevoise et du droit de cité communal.
 Art. 4 Tribunal administratif
@@ -44,34 +43,26 @@ Les décisions prises en application des articles 2 à 4 de la loi peuvent faire
 
 Chapitre II Acquisition par décision de l'autorité cantonale
 Section 1 Naturalisation de Confédérés
-Art. 5 Introduction de la requête
-1 Le candidat confédéré et, le cas échéant, son conjoint et ses enfants mineurs, s'ils sont compris dans la demande, présentent une requête signée accompagnée des actes officiels
-suivants :
+Art. 5 Procédure et autorité compétente (9)
+1 Le candidat confédéré et, le cas échéant, son conjoint ou son partenaire enregistré et ses enfants mineurs, s'ils sont compris dans la demande, présentent une requête signée
+accompagnée des actes officiels suivants :(8)
 a) les documents établissant l'état civil du ou des candidats;
 b) une attestation de séjour établie depuis moins de 3 mois;
 c) une photographie.
 2 La procédure est engagée si :
 a) la durée de séjour répond aux normes cantonales;
 b) tous les documents requis sont présentés.
-3 Dès le dépôt de la requête, le département soumet le dossier aux diverses instances chargées de la naturalisation.
+3 Le Conseil d'Etat statue par arrêté. (9)
 Art. 6 (7) Emoluments
 Le département perçoit, au moment du dépôt de la requête, un émolument pour frais administratifs de 100 F.
-Art. 7 Enquête
-Le département, lorsqu'il dispose des documents requis, examine si la requête répond aux conditions légales et, le cas échéant, la transmet pour préavis, à titre strictement
-confidentiel, au maire ou au conseil administratif de la commune choisie par le candidat.
-Art. 8 Préavis communal
-Le conseil administratif ou le maire qui a délivré un préavis favorable ou défavorable en informe le candidat et transmet le dossier au département pour qu'il le soumette au Conseil
-d'Etat.
-Art. 9 Examen par le Conseil d'Etat
-1 Le Conseil d'Etat examine les requêtes et statue en dernier ressort, par arrêté non motivé.
-2 S'il refuse la naturalisation, il avise le candidat de cette décision et l'informe des voies de réexamen conformément à l'article 7 de la loi sur la nationalité genevoise.
+[Art. 7, 8, 9] (9)
 Art. 10 Lettre d'engagement solennel
 Le candidat majeur signe au département la lettre d'engagement solennel.
 
 Section 2 Naturalisation d'étrangers
 Art. 11 Introduction de la requête
-1 Le candidat étranger et, le cas échéant, son conjoint et ses enfants mineurs, s'ils sont compris dans la demande, présentent la requête signée en naturalisation suisse et genevoise,
-accompagnée des actes officiels suivants :
+1 Le candidat étranger et, le cas échéant, son conjoint ou son partenaire enregistré et ses enfants mineurs, s'ils sont compris dans la demande, présentent la requête signée en
+naturalisation suisse et genevoise, accompagnée des actes officiels suivants :(8)
 a) les documents établissant l'état civil du ou des candidats;
 b) une attestation de séjour établie depuis moins de 3 mois;
 c) un certificat de bonne vie et moeurs;
@@ -85,15 +76,14 @@ d) le séjour en Suisse du candidat n'a pas subi d'interruption de fait de plus 
 4 Dès le dépôt de la requête, le département soumet le dossier aux diverses instances chargées de se prononcer sur la naturalisation.
 Art. 12(6) Taxes
 1 Le département perçoit, au moment du dépôt de la requête, une taxe ordinaire destinée à couvrir les frais de procédure de :
-a) 550 F pour l'étranger de plus de 25 ans;
-b) 300 F pour l'étranger de moins de 25 ans.
+a) 660 F pour l'étranger de plus de 25 ans; (9)
+b) 360 F pour l'étranger de moins de 25 ans. (9)
 2 La taxe ordinaire est doublée pour l'étranger dont l'ensemble des revenus bruts annuels, sous déduction des cotisations AVS, AI, chômage, de la caisse de pension, du troisième
 pilier, des pensions alimentaires envers un ex-conjoint et/ou des enfants, sont compris entre 40 001 F et 80 000 F.
 3 La taxe est triplée, sous les mêmes déductions, pour des revenus bruts annuels compris entre 80 001 F et 120 000 F.
 4 La taxe est quadruplée, sous les mêmes déductions, au-delà de revenus bruts annuels de 120 001 F.
 Art. 13 Procédure
 1 Le département procède à l'enquête prescrite par la loi. Il adresse ensuite le dossier à l'autorité fédérale, avec le préavis cantonal.
-
 2 Si le préavis cantonal est favorable, le département adresse le rapport d'enquête, à titre confidentiel, au conseil administratif ou au maire de la commune choisie :
 a) si le candidat est âgé de moins de 25 ans, le dossier est traité par le conseil administratif ou le maire;
 b) si le candidat est âgé de plus de 25 ans, le conseil administratif ou le maire transmet le dossier au conseil municipal. (3)
@@ -102,6 +92,7 @@ b) si le candidat est âgé de plus de 25 ans, le conseil administratif ou le ma
 soit pas imputable.
 5 La procédure peut être suspendue à l'échéance du titre de séjour ou d'établissement jusqu'à son renouvellement.
 Art. 14 Classement de la procédure
+
 1 Une procédure est classée, soit à la demande du candidat, soit par décision du département, si la requête est déclarée irrecevable ou si elle a été suspendue pendant plus de 3 ans.
 2 Elle ne peut être réengagée que si le candidat dépose une nouvelle requête.
 Art. 15 Enquête
@@ -175,7 +166,6 @@ d'Etat, par l'intermédiaire d'un représentant diplomatique ou consulaire de la
 demandant à être compris dans l'acte de libération.
 Art. 29 Examen par le Conseil d'Etat
 Le Conseil d'Etat examine la requête et statue par arrêté.
-
 Art. 30 Emoluments
 L'émolument de libération des liens de la nationalité genevoise est fixé à 200 F. Le département est chargé de sa perception.
 
@@ -184,6 +174,7 @@ Art. 31 Autorité compétente
 Le Conseil d'Etat est compétent pour annuler et retirer la nationalité genevoise.
 
 Section 4 Annulation et retrait par décision de l'autorité fédérale
+
 Art. 32 Autorité compétente
 Le Département fédéral de justice et police est compétent pour annuler et retirer la nationalité suisse et, d'entente avec le Conseil d'Etat, la nationalité genevoise.
 
@@ -193,7 +184,8 @@ Le département communique les cas d'acquisition et de perte de la nationalité 
 a) à la chancellerie d'Etat;
 b) à la direction cantonale de l'état civil;
 c) au bureau de l'office cantonal de la population; (1)
-d) à l'office fédéral de la police.
+d) à l'office fédéral des migrations; (9)
+e) au service des passeports et de la nationalité. (9)
 
 Chapitre VI Disposition finale
 Art. 34 Clause abrogatoire
@@ -212,7 +204,7 @@ Intitulé
 
 A 4 05.01
 
-R d'application de la loi sur la nationalité genevoise
+R d’application de la loi sur la nationalité genevoise
 
 Date d'adoption
 
@@ -233,12 +225,16 @@ Entrée en vigueur
 10.03.1999
 11.10.2000
 31.01.2001
+01.11.2006
+13.12.2006
 
 17.04.1997
 02.07.1998
 01.01.2000
 28.10.2000
 08.02.2001
+01.01.2007
+01.01.2007
 
 Modifications :
 1. n.t. : 33/c
@@ -249,5 +245,9 @@ Modifications :
 5. n.t. : 6, 12, 17-18
 6. n.t. : 12; a. : 19-20, Annexe (art. 19)
 7. n.t. : 6, 21/2
+8. n.t. : 5/1 phr. 1, 11/1 phr.1
+9. n. : 33/e;
+n.t. : 1, 2, 3, 5 (note), 5/3, 12/1a, 12/1b, 33/d;
+a. : 7, 8, 9
 
 Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
