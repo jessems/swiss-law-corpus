@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "921.1"
 title: "Übertretungsstrafgesetz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/79455/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/79456/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16006"
 format: "pdf"
 ---
@@ -27,33 +27,34 @@ Art. 1.
 1 Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches 4
 gelten für das Strafrecht von Kanton und Gemeinden, soweit die kantonale
 Gesetzgebung nichts anderes bestimmt.
-Leichte Fälle
-Art. 2.
+Leichte Fälle und Gewinnsucht
+Art. 2.5
 1 Der Richter kann bei Übertretungen des Strafrechts von Kanton und
 Gemeinden in leichten Fällen von Strafe absehen.
-Strafbestimmungen des Regierungsrates
-Art. 3.
-1 Der Regierungsrat kann für Widerhandlungen gegen seine Verordnungen
-und Allgemeinverfügungen Übertretungsstrafen androhen.
+2 Handelt der Täter aus Gewinnsucht, ist der Richter an den im Gesetz
+festgesetzten Höchstbetrag der Busse nicht gebunden.
+Strafbestimmungen der Regierung
+Art. 3.6
+1 Die Regierung kann für Widerhandlungen gegen ihre Verordnungen und
+Allgemeinverfügungen Busse androhen.
 
 II. Übertretungen
-Art. 4.5
+Art. 4.7
 1
 
 Falscher Alarm
-Art. 5.
+Art. 5.8
 1 Wer mutwillig Sicherheits-, Hilfs- und Gesundheitsdienste alarmiert,
-2
-wer mutwillig Alarmvorrichtungen in Betrieb setzt, wird mit Haft oder
-Busse bestraft.
+2 wer mutwillig Alarmvorrichtungen in Betrieb setzt, wird mit Busse bestraft.
 3
 Gehilfenschaft ist strafbar.
 Beeinträchtigung von Alarm-, Rettungs- und Schutzvorrichtungen
-Art. 6.
+Art. 6.9
 1 Wer unbefugt die Wirkung von Alarm-, Rettungs- oder Schutzvorrichtungen
-beeinträchtigt, wird mit Haft oder Busse bestraft.
-2 Versuch und Gehilfenschaft sind strafbar.
-Art. 7.6
+beeinträchtigt, wird mit Busse bestraft.
+2
+Versuch und Gehilfenschaft sind strafbar.
+Art. 7.10
 1
 
 Mutwillige Belästigung
@@ -62,52 +63,52 @@ Art. 8.
 wird mit Busse bestraft.
 Mutwillige Gefährdung
 Art. 9.
-1
-Wer andere mutwillig in der persönlichen Sicherheit gefährdet, wird mit
+1 Wer andere mutwillig in der persönlichen Sicherheit gefährdet, wird mit
 Busse bestraft.
 Sammeln ohne Bewilligung
-Art. 9bis. 7
+Art. 9bis.11
 1 Wer ohne Bewilligung öffentlich sammelt oder am Ergebnis einer nicht
-bewilligten Sammlung beteiligt ist, wird mit Haft oder Busse bestraft.
+
+bewilligten Sammlung beteiligt ist, wird mit Busse bestraft.
 
 Missachten eines Verbots zum Schutz eines Grundstücks
 Art. 10.
-1 Wer ein zum Schutz eines Grundstücks erlassenes allgemeinverbindliches
-Verbot8 missachtet, wird auf Antrag mit Busse bestraft.
+1
+Wer ein zum Schutz eines Grundstücks erlassenes allgemeinverbindliches
+Verbot12 missachtet, wird auf Antrag mit Busse bestraft.
 Verbotener Verkehr ausserhalb von Strassen
 Art. 11.
-1 Wer ausserhalb von Strassen Wald, Weiden, Wiesen oder Äcker ohne
+1
+Wer ausserhalb von Strassen Wald, Weiden, Wiesen oder Äcker ohne
 Bewilligung mit einem Raupenfahrzeug oder ohne ausgewiesenes Bedürfnis
 mit einem anderen Motorfahrzeug oder einem Motorfahrrad befährt, wird mit
 Busse bestraft.
-2
-Der Regierungsrat regelt durch Verordnung die
-Bewilligungsvoraussetzungen für den Verkehr mit Raupenfahrzeugen.9
-3
-Die politische Gemeinde kann für umgrenzte Gebiete das Befahren von
+2 Der Regierungsrat regelt durch Verordnung die
+Bewilligungsvoraussetzungen für den Verkehr mit Raupenfahrzeugen.13
+3 Die politische Gemeinde kann für umgrenzte Gebiete das Befahren von
 Wald, Weiden, Wiesen und Äckern mit Motorfahrzeugen und
 Motorfahrrädern gestatten.
 Missachten einer polizeilichen Anordnung
-Art. 12.
+Art. 12.14
 1 Wer einer Anordnung der Polizei nicht nachkommt, die sie im Rahmen ihrer
-Befugnisse erlässt10, wird mit Haft oder Busse bestraft.
+Befugnisse erlässt, wird mit Busse bestraft.
 Verweigerung der Hilfeleistung
-Art. 13.
+Art. 13.15
 1
 Wer bei einem Unglücksfall oder bei Gemeingefahr der polizeilichen
-Aufforderung zu einer zumutbaren Hilfeleistung nicht nachkommt11, wird
-mit Haft oder Busse bestraft.
+Aufforderung zu einer zumutbaren Hilfeleistung nicht nachkommt, wird mit
+Busse bestraft.
 Verbotener Verkehr mit Gefangenen
-Art. 14.
+Art. 14.16
 1 Wer unbefugt mit einem Gefangenen verkehrt, ihm eine Sache verschafft
-oder wegschafft, deren Besitz diesem verboten ist, wird mit Haft oder Busse
-bestraft.
+oder wegschafft, deren Besitz diesem verboten ist, wird mit Busse bestraft.
 2
 Versuch und Gehilfenschaft sind strafbar.
 Betätigung als Privatdetektiv und Erfüllen von Bewachungsaufträgen ohne
 Bewilligung
-Art. 14bis.12
-1 Mit Busse wird bestraft, wer sich vorsätzlich oder fahrlässig ohne
+Art. 14bis.17
+1
+Mit Busse wird bestraft, wer sich vorsätzlich oder fahrlässig ohne
 Bewilligung gewerbsmässig:
 a) als Privatdetektiv betätigt;
 b) Bewachungsaufträge erfüllt oder andere Ordnungs- und
@@ -118,14 +119,14 @@ III. Schlussbestimmungen
 a) Gesetz über die Verhütung und Bekämpfung des Alkoholmissbrauchs
 Art. 15.
 Das Gesetz über die Verhütung und Bekämpfung des Alkoholmissbrauchs
-vom 18. Juni 196813 wird wie folgt geändert:
+vom 18. Juni 196818 wird wie folgt geändert:
 
 Art. 22 Abs. 1.
 1 Verfügungen der Vormundschaftsbehörde können mit Rekurs
 beim Regierungsrat angefochten werden.
 b) Polizeigesetz
 Art. 16.
-Das Polizeigesetz vom 10. April 1980 14 wird wie folgt geändert:
+Das Polizeigesetz vom 10. April 1980 19 wird wie folgt geändert:
 
 Art. 28 Randtitel.
 1
@@ -137,8 +138,8 @@ Art. 28bis (neu).
 1
 Die Polizei kann den Halter eines Motorfahrzeuges und jeden,
 dem ein solches zum Gebrauch überlassen wurde, zur Auskunft
-verpflichten, wer das Fahrzeug geführt oder wem er es
 
+verpflichten, wer das Fahrzeug geführt oder wem er es
 überlassen hat.
 2 Die Auskunft kann verweigern, wer ein
 Zeugnisverweigerungsrecht nach dem Gesetz über die
@@ -147,7 +148,7 @@ Strafrechtspflege hat.
 b) Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 Art. 17.
 Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 3. Juli
-1911/22. Juni 194215 wird wie folgt geändert:
+1911/22. Juni 194220 wird wie folgt geändert:
 
 In Art. 5 wird im Abschnitt «im Sachenrecht» nach der Zitierung
 von ZGB 742 eingefügt: ZGB 926 ff. (administrativer
@@ -162,7 +163,7 @@ wenn dieser ein schützenswertes Interesse dartut. Private Rechte
 Dritter bleiben vorbehalten.
 c) Gesetz über die Strafrechtspflege
 Art. 18.
-Das Gesetz über die Strafrechtspflege vom 9. August 1954 16 wird wie folgt
+Das Gesetz über die Strafrechtspflege vom 9. August 1954 21 wird wie folgt
 geändert:
 
 Art. 244 Abs. 1 Ziff. 3 lit. a.
@@ -173,7 +174,7 @@ a)Art. 4, 7 und 12 bis 14 des Übertretungsstrafgesetzes;
 Aufhebung bisherigen Rechts
 Art. 19.
 1 Das Einführungsgesetz zum Schweizerischen Strafgesetzbuch vom 24. März
-194117 wird aufgehoben.
+194122 wird aufgehoben.
 Vollzugsbeginn
 Art. 20.
 1
@@ -184,23 +185,35 @@ Referendumsfrist rechtsgültig geworden am 13. Dezember 1984; in Vollzug
 ab 1. Januar 1985. Geändert durch Abschnitt II des V. NG zum StP vom 22.
 Juni 1995, nGS 30-87 (sGS 962.1); Art. 53 SHG vom 27. September 1998,
 nGS 33-104 (sGS 381.1); Abschnitt II des III. Nachtrags zum PG vom
-3. August 2004, nGS 39-118 (sGS 451.1).
+3. August 2004, nGS 39-118 (sGS 451.1); Abschnitt II Ziff. 21 des III.
+Nachtrags zum StP vom 21. November 2006, nGS 42-30 (sGS 962.1).
 2 ABl 1983, 45.
 3 Schweizerisches Strafgesetzbuch vom 21. Dezember 1937, SR 311.0.
 4 Schweizerisches Strafgesetzbuch vom 21. Dezember 1937, SR 311.0.
-5 Aufgehoben durch V. NG zum StP.
-6 Aufgehoben durch V. NG zum StP.
-7 Eingefügt durch SHG.
-8 Vgl. Art. 699 und 926 ff. des Schweizerischen Zivilgesetzbuchs vom 10.
+5 Geändert durch III. Nachtrag zum StP.
+6 Geändert durch III. Nachtrag zum StP.
+7 Aufgehoben durch V. NG zum StP.
+8 Geändert durch III. Nachtrag zum StP.
+9 Geändert durch III. Nachtrag zum StP.
+10 Aufgehoben durch V. NG zum StP.
+11 Geändert durch III. Nachtrag zum StP.
+12 Vgl. Art. 699 und 926 ff. des Schweizerischen Zivilgesetzbuchs vom 10.
 Dezember 1907, SR 210; Art. 5 und 173bis EG zum Schweizerischen
 Zivilgesetzbuch, sGS 911.1; Art. 48 EV zum Schweizerischen
 Zivilgesetzbuch, sGS 911.11.
-9 V über den Verkehr mit Raupenfahrzeugen, sGS 711.3.
-10 Vgl. Art. 28 ff. PG, sGS 451.1.
-11 Vgl. Art. 50 PG, sGS 451.1.
-12 Eingefügt durch III. Nachtrag zum PG.
-13 nGS 31-10 (sGS 385.1).
-14 sGS 451.1.
-15 sGS 911.1.
-16 sGS 962.1.
-17 nGS 14-45 (sGS 921.1).
+13 V über den Verkehr mit Raupenfahrzeugen, sGS 711.3.
+14 Geändert durch III. Nachtrag zum StP.
+15 Geändert durch III. Nachtrag zum StP.
+16 Geändert durch III. Nachtrag zum StP.
+17 Eingefügt durch III. Nachtrag zum PG.
+18 nGS 31-10 (sGS 385.1).
+
+19
+20
+21
+22
+
+sGS 451.1.
+sGS 911.1.
+sGS 962.1.
+nGS 14-45 (sGS 921.1).
