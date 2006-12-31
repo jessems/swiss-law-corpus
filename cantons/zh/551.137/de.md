@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.137"
 title: "Verordnung über die Kostentragung bei Krankheit und Unfall von Angehörigen der Kantonspolizei"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/123386/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/123393/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22206"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Behandlung
 übernimmt der Staat
 a. bei Aufenthalt in einem kantonalen Krankenhaus, in einer kantonal subventionierten Krankenanstalt oder in einem anderen ärztlich geleiteten Krankenhaus, Sanatorium oder Kurhaus mit im
 wesentlichen gleicher Tarifstruktur drei Viertel der Tagestaxe
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 1
 
@@ -108,21 +108,21 @@ Deckungsbereich. Vom Rest dieser Prämie trägt der Staat einen Anteil
 gemäss § 72 Abs. 210 der Beamtenverordnung2.
 § 8. Der Staat übernimmt die über dem Deckungsbereich der Zusatzobligatorischen Unfallversicherung liegenden Kosten bis zu den in leistungen
 dieser Verordnung festgelegten Leistungsgrenzen.
-§ 9. 1 Der Selbstbehalt bei Aufenthalt in einer Heilanstalt beträgt Selbstbehalt
-nach Art. 27 der Verordnung über die Unfallversicherung9
+§ 9.16 1 Der Selbstbehalt bei Aufenthalt in einer Heilanstalt be- Selbstbehalt
+trägt nach Art. 27 der Verordnung über die Unfallversicherung9
 a. 20% des Taggeldes, höchstens aber Fr. 20 bei Alleinstehenden
 ohne Unterhalts- oder Unterstützungspflichten,
-b. 10% des Taggeldes, höchstens aber Fr. 10 bei Verheirateten und bei
-unterhalts- oder unterstützungspflichtigen Alleinstehenden.
-2 Bei Verheirateten oder Alleinstehenden, die für minderjährige
-oder in Ausbildung begriffene Kinder zu sorgen haben, wird kein
-Abzug vorgenommen.
+b. 10% des Taggeldes, höchstens aber Fr. 10 bei Verheirateten, bei
+Personen in eingetragener Partnerschaft und bei unterhalts- oder
+unterstützungspflichtigen Alleinstehenden.
+2 Bei Verheirateten, bei Personen in eingetragener Partnerschaft
+oder bei Alleinstehenden, die für minderjährige oder in Ausbildung
+begriffene Kinder zu sorgen haben, wird kein Abzug vorgenommen.
 
 IV. Leistungen im Invaliditäts- oder Todesfall
 § 10. Bei Invalidität oder Tod zufolge Krankheit richten sich die Krankheit
 Leistungen unter Vorbehalt von § 11 nach den Statuten der Versicherungskasse für das Staatspersonal4.
-
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 3
 
@@ -196,13 +196,15 @@ LS 177.11.
 10 SR 833.1.
 11 Heute § 74 Abs. 5 (LS 177.11).
 12 Heute § 75 Abs. 2 (LS 177.11).
-13 Heute Flughafen-Sicherheitspolizei (LS 151.11 § 2 Abs. 1 lit. b).
+13 Heute Flughafen-Sicherheitspolizei (LS 151.11, § 2 Abs. 1 lit. b).
 14 Aufgehoben durch RRB vom 17. September 1987 (OS 50, 94). In Kraft seit
 1. Juli 1987 (OS 50, 151).
 15 Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft
 seit 1. Mai 2006.
+16 Fassung gemäss RRB vom 29. November 2006 (OS 61, 489; ABl 2006, 1696).
+In Kraft seit 1. Januar 2007.
 2
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 5
