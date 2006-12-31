@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "777a"
 title: "Beschluss über die Zuständigkeit zum Erlass von Verkehrsanordnungen"
 lang: "de"
-version: "2006-10-01"
-source: "https://www.lexfind.ch/tolv/59325/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/59326/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11227"
 format: "pdf"
 ---
@@ -34,18 +34,18 @@ Verkehrsanordnungen über Hinweissignale, touristische Signalisation, Markierung
 Aesch, Alberswil, Altbüron, Altishofen, Altwis, Ballwil, Beromünster, Buchrain, Büron, Dagmersellen,
 Dierikon, Doppleschwand, Ebersecken, Ebikon, Eschenbach, Escholzmatt, Ettiswil, Fischbach, Flühli,
 Gettnau, Geuensee, Gisikon, Grosswangen, Gunzwil, Hasle, Hämikon, Hergiswil, Hildisrieden, Hitzkirch,
-Hochdorf, Hohenrain, Honau, Horw, Inwil, Lieli, Littau, Meggen, Meierskappel, Menznau, Mosen,
-Müswangen, Nebikon, Neudorf, Neuenkirch, Nottwil, Oberkirch, Ohmstal, Pfaffnau, Pfeffikon, Rain,
-Reiden, Retschwil, Rickenbach, Roggliswil, Römerswil, Romoos, Rothenburg, Ruswil, Schenkon,
-Schlierbach, Schongau, Schötz, Schüpfheim, Schwarzenberg, Sulz, Sursee, Triengen, Ufhusen, Wauwil,
-Weggis, Werthenstein, Wikon, Winikon, Wolhusen.
-Für den Erlass der übrigen Verkehrsanordnungen ist die Dienststelle Verkehr und Infrastruktur zuständig.
+Hochdorf, Hohenrain, Honau, Horw, Inwil, Littau, Meggen, Meierskappel, Menznau, Mosen, Müswangen,
+Nebikon, Neudorf, Neuenkirch, Nottwil, Oberkirch, Ohmstal, Pfaffnau, Pfeffikon, Rain, Reiden, Retschwil,
+Rickenbach, Roggliswil, Römerswil, Romoos, Rothenburg, Ruswil, Schenkon, Schlierbach, Schongau,
+Schötz, Schüpfheim, Schwarzenberg, Sulz, Sursee, Triengen, Ufhusen, Wauwil, Weggis, Werthenstein,
+Wikon, Winikon, Wolhusen.
+Für den Erlass der übrigen Verkehrsanordnungen ist die Dienststelle Verkehr und Infrastruktur zuständig. 4
 3. In den übrigen Gemeinden ist die Dienststelle Verkehr und Infrastruktur für den Erlass aller
 Verkehrsanordnungen zuständig.
 4. Besondere Regelungen, insbesondere die Anordnungsbefugnis der Polizei, bleiben vorbehalten.
 
 II.
-Der Beschluss über die Zuständigkeit zum Erlass von Verkehrsanordnungen vom 12. Dezember 2000 4 wird
+Der Beschluss über die Zuständigkeit zum Erlass von Verkehrsanordnungen vom 12. Dezember 2000 5 wird
 aufgehoben.
 
 III.
@@ -56,3 +56,48 @@ Luzern, 5. September 2006
 Im Namen des Regierungsrates
 Der Schultheiss: Anton Schwingruber
 Der Staatsschreiber: Viktor Baumeler
+
+* G 2006 240
+1 SR 741.01
+2 SRL Nr. 776
+3 SRL Nr. 777
+4 Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 404).
+5 G 2000 410 (SRL Nr. 777a)
+
+Tabelle der Änderungen des Beschlusses über die Zuständigkeit zum Erlass von
+Verkehrsanordnungen vom 5. September 2006 (G 2006 240)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Änderung
+
+12. 12. 06
+
+—
+
+G 2006 404
+
+Teil I, Ziffer 2
+
+geändert
+
+1
