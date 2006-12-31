@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "212.0.22"
 title: "Beschluss über die Eintreibung von Unterhaltsforderungen und die Ausrichtung von Vorschüssen für den Unterhalt der Kinder, Ehegatten oder Ex-Ehegatten"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/22761/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/22764/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5181"
 format: "pdf"
 ---
@@ -28,8 +28,8 @@ décembre 1990 fixe les modalités d’exécution de cette tâche.
 Le 17 novembre 1992, à la suite d’un postulat déposé le 24 novembre 1988
 par les députées Eveline Krauskopf et Claire Nordmann Tschopp, le Grand
 Conseil a modifié les articles 79 et 81 al. 1 LACC ; il a étendu aux
-conjoints ou ex-conjoints l’aide au recouvrement des créances d’entretien
-et le versement d’avances de contributions d’entretien.
+conjoints ou ex-conjoints l’aide au recouvrement des créances d’entretien et
+le versement d’avances de contributions d’entretien.
 Cette modification nécessite une révision de l’arrêté du 18 décembre 1990
 et l’adaptation de celui-ci aux nouvelles tâches confiées au Service de
 l'action sociale.
@@ -41,6 +41,8 @@ Art. 1
 1 Celui des parents qui a la garde de l’enfant, le tuteur ou le curateur d’un
 enfant, l’institution publique ou privée à laquelle il est confié ou l’enfant
 majeur peut solliciter, du Service de l'action sociale (ci-après : le Service),
+le recouvrement de créances d’entretien et des avances de contributions
+d’entretien.
 
 1
 
@@ -48,15 +50,17 @@ Recouvrement des créances d'entretien et versement d'avances – A
 
 212.0.22
 
-le recouvrement de créances d’entretien et des avances de contributions
-d’entretien.
 2 Le conjoint, l’ex-conjoint ou son représentant légal peut solliciter, du
+
 Service, le recouvrement de créances d’entretien et des avances de
 contributions d’entretien.
+3 Les partenaires enregistrés sont assimilés aux conjoints.
 Art. 2
-1 Le recouvrement des créances d’entretien et l’octroi d’avances de
-contributions d’entretien ne peuvent être accordés qu’à l’enfant, au
-conjoint ou à l’ex-conjoint domicilié dans le canton, lorsque le débiteur de
+1
+
+Le recouvrement des créances d’entretien et l’octroi d’avances de
+contributions d’entretien ne peuvent être accordés qu’à l’enfant, au conjoint
+ou à l’ex-conjoint domicilié dans le canton, lorsque le débiteur de
 l’obligation d’entretien n’y satisfait pas et que la contribution a été fixée
 par le juge ou par convention approuvée par le juge ou par l’autorité
 tutélaire.
@@ -66,6 +70,7 @@ cours duquel la demande est déposée. Il n’est pas procédé au recouvrement
 de créances arriérées.
 Art. 3
 1 La personne qui veut obtenir le recouvrement d’une créance d’entretien
+
 s’adresse au Service en produisant la décision du juge ou la convention qui
 fixe la contribution d’entretien.
 2 La personne qui veut obtenir le versement d’avances de contributions
@@ -81,8 +86,11 @@ celui-ci.
 2 Pour décider de l’octroi d’avances en faveur d’un conjoint ou d’un exconjoint, le Service tient compte du revenu et de la fortune de celui-ci.
 3 Lorsque le parent qui a la garde de l’enfant et une autre personne font
 ménage commun, le Service ajoute au revenu du parent un montant qui
-tient compte de la valeur du travail ménager accompli par celui-ci et, en
-cas de remariage, du revenu et de la fortune du nouveau conjoint.
+tient compte de la valeur du travail ménager accompli par celui-ci et, en cas
+de remariage, du revenu et de la fortune du nouveau conjoint.
+4 Lorsque le conjoint ou l’ex-conjoint fait ménage commun avec une tierce
+personne, le Service ajoute au revenu du bénéficiaire de l’avance un
+montant qui tient compte de la valeur du travail ménager accompli par
 
 2
 
@@ -90,10 +98,6 @@ Recouvrement des créances d'entretien et versement d'avances – A
 
 212.0.22
 
-4 Lorsque le conjoint ou l’ex-conjoint fait ménage commun avec une tierce
-
-personne, le Service ajoute au revenu du bénéficiaire de l’avance un
-montant qui tient compte de la valeur du travail ménager accompli par
 celui-ci et, en cas de remariage, du revenu et de la fortune du nouveau
 conjoint.
 5 La Direction de la santé et des affaires sociales émet des directives à cet
@@ -103,13 +107,17 @@ financière, produire toutes les pièces utiles et donner tous les
 renseignements de nature à faciliter une intervention auprès du débiteur.
 Art. 5
 1 Le montant maximal de l’avance pour l’enfant est fixé à 400 francs par
+
 mois.
 2 Le montant maximal de l’avance pour le conjoint ou l’ex-conjoint est fixé
+
 à 250 francs par mois.
 3 L’avance ne peut être supérieure à la contribution fixée par le juge ou par
+
 convention.
 Art. 6
 1 En principe, les avances sont versées le 5 de chaque mois pour le mois
+
 courant par l’Administration des finances. Lorsque ce jour tombe un jour
 férié, le versement a lieu le premier jour ouvrable qui suit.
 2 Au moment de l’ouverture du dossier, le Service peut exceptionnellement
@@ -117,28 +125,35 @@ délivrer un bon permettant à la personne d’encaisser l’avance
 immédiatement.
 Art. 7
 1 Le Service avise immédiatement le débiteur de la contribution d’entretien
-qu’il a consenti une avance et qu’il est subrogé dans les droits du
-créancier.
+
+qu’il a consenti une avance et qu’il est subrogé dans les droits du créancier.
 2 Le Service prend toutes les mesures pour obtenir du débiteur le paiement
+
 de la contribution d’entretien et le remboursement des avances et des frais.
-3 Les dispositions du code pénal suisse concernant la violation de
+Les dispositions du code pénal suisse concernant la violation de
 l’obligation d’entretien sont réservées.
+
+3
+
 Art. 8
-1 La décision du Service est valable pour une année. Elle peut être
+1
+
+La décision du Service est valable pour une année. Elle peut être
 prolongée.
+2 En tout temps, le Service peut refuser ou supprimer le versement
+d’avances si le bénéficiaire ne lui fournit pas les informations demandées
+dans un délai d’un mois et après rappel.
+
 3
 
 Recouvrement des créances d'entretien et versement d'avances – A
 
 212.0.22
 
-2
-
-En tout temps, le Service peut refuser ou supprimer le versement
-d’avances si le bénéficiaire ne lui fournit pas les informations demandées
-dans un délai d’un mois et après rappel.
 Art. 9
-1 Tout fait nouveau intervenant dans la situation du débiteur ou du
+1
+
+Tout fait nouveau intervenant dans la situation du débiteur ou du
 bénéficiaire autorise le Service à prendre une nouvelle décision.
 2 Tout changement dans la situation (modification de jugement ou de
 convention, des revenus, de domicile, mariage ou remariage, décès,
@@ -147,13 +162,17 @@ changement d’employeur, etc.) tant du bénéficiaire que du débiteur doit
 tirer un avantage quelconque.
 3 Le Service peut exiger le remboursement d’avances touchées indûment.
 Art. 10
-Les décisions du Service sont sujettes à réclamation auprès de celui-ci,
-dans les trente jours dès leur notification.
+Les décisions du Service sont sujettes à réclamation auprès de celui-ci, dans
+les trente jours dès leur notification.
 Art. 11
 1 Le Service établit chaque année, à l’intention des communes, le décompte
+
 des avances non remboursées.
-2 La part des communes est portée au débit de leur compte auprès de
+La part des communes est portée au débit de leur compte auprès de
 l’Administration des finances.
+
+2
+
 Art. 12
 L’arrêté du 18 décembre 1990 fixant les modalités du recouvrement des
 créances d’entretien et du versement d’avances pour l’entretien des enfants
@@ -161,6 +180,7 @@ est abrogé.
 Art. 13
 1 Cet arrêté entre en vigueur le 1er janvier 1994.
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
+
 imprimé en livrets.
 
 4
