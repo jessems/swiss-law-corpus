@@ -5,21 +5,23 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/214_214_214"
 title: "Ordonnance du 8 décembre 1997 réglant l'engagement de moyens militaires dans le cadre d'activités civiles et d'activités hors du service (OEMC)"
 short: "OEMC"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/214_214_214/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-214_214_214-20040101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/214_214_214/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-214_214_214-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-510.212
+513.74
 Ordonnance
 réglant l’engagement de moyens militaires
 dans le cadre d’activités civiles et d’activités hors du service
 (OEMC)
-du 8 décembre 1997 (Etat le 30 décembre 2003)
+du 8 décembre 1997 (Etat le 28
+
+novembre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 150, al. 1, de la loi fédérale du 3 février 1995 sur l’armée et l’administration
-militaire1 (LAAM),
+militaire (LAAM)1,
 arrête:
 
 Section 1
@@ -31,15 +33,11 @@ La présente ordonnance règle, dans le cadre d’activités civiles et d’acti
 service:
 a.
 
-l’intervention de troupes dans le service d’instruction, les formations professionnelles et les exploitations de la logistique;
+l’engagement de troupes dans le service d’instruction, les formations professionnelles et les exploitations de la logistique;
 
 b.
 
-les interventions aériennes, et
-
-c.
-
-le prêt de matériel d’armée.
+les engagements aériens.
 
 Section 2
 
@@ -52,31 +50,34 @@ Conditions
 La troupe ne peut être engagée que si toutes les conditions suivantes sont remplies:3
 a.
 
-Les activités civiles et les activités hors du service sont d’importance nationale ou internationale; les tâches civiles sont d’intérêt public;
+les activités civiles et les activités hors du service sont d’importance nationale ou internationale; les tâches civiles sont d’intérêt public;
 
 b.
 
 il est établi que les requérants ne peuvent accomplir leurs tâches avec leurs
 propres moyens;
 
+c.4 il est établi que les sociétés, les associations, les organisations militaires ou
+la protection civile ne peuvent apporter l’aide requise;
 RO 1998 214
 1
 RS 510.10
 2
-Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5093).
+Nouvelle teneur selon l’art. 9 de l’O du 8 nov. 2006 sur les émoluments du DDPS,
+en vigueur depuis le 1er janv. 2007 (RS 172.045.103).
 3
-Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5093).
+4
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5093).
 
 1
 
-510.212
+513.74
 
 Organisation et administration
 
-c.4 il est établi que les sociétés, les associations, les organisations militaires ou
-la protection civile ne peuvent apporter l’aide requise;
 d.
 
 l’intervention est utile à l’instruction et à l’entraînement;
@@ -120,17 +121,22 @@ Art. 37
 Demandes d’intervention de la troupe dans le cadre d’activités
 civiles et d’activités hors du service
 
-1 Toute intervention de la troupe doit faire l’objet d’une demande adressée à la ré-
+1 Toute intervention de la troupe doit faire l’objet d’une demande adressée à la
 
-gion territoriale compétente; les demandes doivent être déposées deux ans à l’avance
-s’il s’agit de manifestations importantes et six mois à l’avance dans les autres cas.
-Les délais précités ne s’appliquent pas aux demandes d’engagement de moyens militaires à des fins d’aide conformément à l’ordonnance du 29 octobre 2003 sur l’aide
-militaire en cas de catastrophe dans le pays8.
+région territoriale compétente; les demandes doivent être déposées deux ans à
+l’avance s’il s’agit de manifestations importantes et six mois à l’avance dans les
+autres cas. Les délais précités ne s’appliquent pas aux demandes d’engagement de
+moyens militaires à des fins d’aide conformément à l’ordonnance du 29 octobre
+2003 sur l’aide militaire en cas de catastrophe dans le pays8.
 2 La région territoriale soumet les demandes avec proposition à l’Etat-major de
 
 conduite de l’armée.
+3 Toute intervention de la troupe dans le cadre d’activités hors du service doit faire
 
-4
+l’objet d’une demande adressée à l’Etat-major de conduite de l’armée par la société,
+l’association ou l’organisation militaire concernée; les demandes doivent être déposées deux ans à l’avance s’il s’agit de manifestations importantes et six mois à
+l’avance dans les autres cas.
+
 5
 6
 7
@@ -138,31 +144,22 @@ conduite de l’armée.
 
 2
 
-Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5093).
-Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5093).
-Introduit par le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5093).
-Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5093).
 RS 510.213
 
 Engagement de moyens militaires dans le cadre d’activités civiles
 et d’activités hors du service
 
-510.212
+513.74
 
-3 Toute intervention de la troupe dans le cadre d’activités hors du service doit faire
-
-l’objet d’une demande adressée à l’Etat-major de conduite de l’armée par la société,
-l’association ou l’organisation militaire concernée; les demandes doivent être déposées deux ans à l’avance s’il s’agit de manifestations importantes et six mois à
-l’avance dans les autres cas.
 4 L’Etat-major de conduite de l’armée se prononce sur ces demandes. Le Départe-
 
-ment de la défense, de la protection de la population et des sports (ci-après DDPS) se
-prononce, sur requête de l’Etat-major de conduite de l’armée, sur les demandes
-concernant les interventions qui revêtent une importance politique particulière.
+ment de la défense, de la protection de la population et des sports (DDPS) se prononce, sur requête de l’Etat-major de conduite de l’armée, sur les demandes concernant les interventions qui revêtent une importance politique particulière.
 Art. 49
 Art. 5
 
@@ -172,7 +169,7 @@ Intervention dans les bâtiments d’exercice
 
 des formations d’aide en cas de catastrophe et du génie dans les bâtiments d’exercice
 doivent être adressées à la région territoriale compétente. Cette dernière les soumet
-aux Forces terrestres pour décision. 10
+aux Forces terrestres pour décision.10
 2 Les demandes peuvent être admises si:
 
 a.
@@ -195,30 +192,19 @@ Intervention
 
 avec le requérant. Celui-ci assume la responsabilité de l’intervention.
 2 Durant l’intervention, la troupe est conduite par son commandant.
-3 La troupe dispose, durant l’intervention, du matériel qui lui a été attribué pour la
+3 La troupe dispose du matériel nécessaire pour l’engagement qu’elle effectue. Du
 
-disponibilité de base. Elle peut demander qu’on lui prête du matériel d’armée supplémentaire (art. 10 à 12). 11
-
-9
-10
-11
-
-Abrogé par le ch. I de l'O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 5093).
-Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5093).
-Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5093).
-
-3
-
-510.212
+matériel d’armée supplémentaire doit être demandé séparément par le requérant
+(art. 10).11
 Art. 7
-
-Organisation et administration
 
 Prise en charge des frais
 
 1 Le requérant assume en principe les frais supplémentaires entraînés par:
+
+9
+10
+11
 
 a.
 
@@ -232,17 +218,27 @@ c.
 
 le transport.
 
+Abrogé par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 5093).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5093).
+Nouvelle teneur selon l’art. 9 de l’O du 8 nov. 2006 sur les émoluments du DDPS,
+en vigueur depuis le 1er janv. 2007 (RS 172.045.103).
+
+3
+
+513.74
+
+Organisation et administration
+
 2 La troupe ou le DDPS supporte les frais de subsistance dans les cas où des militai-
 
 res participent, en qualité de commissaires ou de membres du personnel de service, à
-des activités hors du service organisées par des associations, des sociétés ou des organisations militaires.
+des activités hors du service organisées par des associations, des sociétés ou des
+organisations militaires.
 3 Lorsque le requérant fournit la subsistance, sa participation aux frais est réduite
 
 dans la même proportion que l’indemnité de subsistance octroyée à la troupe.
-4 Les émoluments et les frais découlant du prêt de matériel d’armée supplémentaire
-
-et les éventuels frais de remise en état et de remplacement dudit matériel sont réglés
-à l’art. 12.
+4 ...12
 5 Le Secrétariat général du DDPS se prononce sur les exceptions relatives à la parti-
 
 cipation aux frais.
@@ -259,8 +255,11 @@ Responsabilité
 
 1 La responsabilité de la troupe et des militaires est déterminée selon l’art. 135
 
-LAAM. Le requérant s’engage par contrat à ce que la Confédération ne subisse aucun dommage lors de la fourniture de prestations à des tiers, et renonce à toute prétention en dommages-intérêts à l’égard de la Confédération; les prétentions à l’égard
-de la Confédération résultant d’un dommage causé intentionnellement ou par négligence grave demeurent réservées.
+LAAM. Le requérant s’engage par contrat à ce que la Confédération ne subisse
+aucun dommage lors de la fourniture de prestations à des tiers, et renonce à toute
+prétention en dommages-intérêts à l’égard de la Confédération; les prétentions à
+l’égard de la Confédération résultant d’un dommage causé intentionnellement ou par
+négligence grave demeurent réservées.
 2 La troupe annonce à temps au commissaire de campagne en chef les interventions
 
 dont il est prévisible qu’elles causeront des dommages aux cultures et aux choses. Le
@@ -268,80 +267,36 @@ commissaire de campagne en chef peut faire intervenir le commissaire de campagne
 compétent en vue de conseiller la troupe.
 3 Le propriétaire assume la responsabilité des ouvrages construits par la troupe. Si la
 
-Confédération en reste propriétaire, le requérant présentera une déclaration garantissant l’absence de dommage au sens de l'al. 1.
+Confédération en reste propriétaire, le requérant présentera une déclaration garantissant l’absence de dommage au sens de l’al. 1.
+
+12
 
 4
+
+Abrogé par l’art. 9 de l’O du 8 nov. 2006 sur les émoluments du DDPS, avec effet au
+1er janv. 2007 (RS 172.045.103).
 
 Engagement de moyens militaires dans le cadre d’activités civiles
 et d’activités hors du service
 
-Section 3
+513.74
 
-Prêt de matériel d’armée
-
+Section 313
+Demandes de remise de matériel d’armée supplémentaire
 Art. 10
 
 Conditions
 
-510.212
+1 Les demandes de remise de matériel d’armée adressées par des personnes physi-
 
-1 L’armée peut, sur demande, prêter du matériel d’armée à des personnes physiques
+ques ou morales à l’occasion d’engagements selon l’art. 1, doivent être transmises à
+la région territoriale compétente, les demandes pour du matériel spécial des Forces
+aériennes à la Base logistique de l’armée.
+2 La remise de matériel supplémentaire et l’accord de l’indemnisation de droit privé
 
-ou morales pour des activités civiles ou des activités hors du service.
-2 Le matériel ne peut pas être prêté s’il est soumis à la sauvegarde du secret ou s’il y
-
-va de la disponibilité opérationnelle de l’armée; les entreprises d’armement de la
-Confédération font exception.12
-3 Le requérant ne peut pas mettre le matériel en location.
-4 Le prêt du matériel ne doit pas concurrencer de façon excessive les entreprises ci-
-
-viles.
-Art. 1113
-
-Compétence et décision
-
-1 Le prêt de matériel d’armée pour des activités civiles et des activités hors du ser-
-
-vice doit faire l’objet d’une demande adressée à la région territoriale compétente; les
-demandes de prêt de matériel spécial des Forces aériennes doivent être directement
-adressées aux exploitations des Forces aériennes.
-2 La Base logistique de l’armée et les exploitations des Forces aériennes décident de
-
-la remise de matériel pour des activités civiles et des activités hors du service.
-3 Le DDPS, sur demande de la Base logistique de l’armée ou des exploitations des
-
-Forces aériennes, décide de la remise de matériel si elle revêt une importance politique particulière.
-Art. 12
-
-Emoluments, frais et charges
-
-1 En cas d’utilisation civile de matériel d’armée en prêt, le requérant s’acquitte d’un
-
-émolument. Ce dernier est prélevé conformément aux prescriptions concernant les
-taxes et émoluments du DDPS. Le prêt de matériel d’armée pour des activités hors
-du service est en principe gratuit.
-2 Le requérant assume les frais de remise en état et de remplacement du matériel
-
-prêté, endommagé ou perdu.
-3 La Base logistique de l’armée et les exploitations des Forces aériennes décident si
-
-le requérant doit conclure un contrat d’assurance prévoyant une couverture spécifique et fixent, le cas échéant, d’autres charges. 14
-
-12
-13
-14
-
-Nouvelle teneur selon le ch. II de l’O du 11 nov. 1998 (RO 1998 2653).
-Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5093).
-Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5093).
-
-5
-
-510.212
-
-Organisation et administration
+sont fonction des directives correspondantes du DDPS.
+Art. 11 et 12
+abrogés
 
 Section 4
 
@@ -351,10 +306,10 @@ Art. 13
 
 Conditions
 
-1 Les conditions fixées à l’art. 2, al. 1, s’appliquent par analogie aux transports
+1 Les conditions fixées à l’art. 2 s’appliquent par analogie aux transports aériens et
 
-aériens et aux autres interventions aériennes dans le cadre d’activités civiles et
-d’activités hors du service.
+autres engagements aériens dans le cadre d’activités civiles et d’activités hors du
+service.14
 2 La sécurité de l’équipage et du moyen de transport aérien engagé doit être garantie
 
 lors de l’intervention.
@@ -369,6 +324,24 @@ d’une autorisation du commandant des Forces aériennes.
 2 Le commandement des Forces aériennes requiert l’approbation du DDPS pour des
 
 interventions qui revêtent une importance politique particulière.
+
+13
+14
+15
+
+Nouvelle teneur selon l’art. 9 de l’O du 8 nov. 2006 sur les émoluments du DDPS,
+en vigueur depuis le 1er janv. 2007 (RS 172.045.103).
+Nouvelle teneur selon l’art. 9 de l’O du 8 nov. 2006 sur les émoluments du DDPS,
+en vigueur depuis le 1er janv. 2007 (RS 172.045.103).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5093).
+
+5
+
+513.74
+
+Organisation et administration
+
 Art. 1516
 
 Procédure
@@ -376,10 +349,10 @@ Procédure
 1 La personne qui dispose d’un crédit de vol adresse sa demande au Service des
 
 transports aériens, lequel planifie les interventions et les mène à bien.
-2 La personne qui ne dispose pas d’un crédit de vol adresse sa demande à l’Etat-ma-
+2 La personne qui ne dispose pas d’un crédit de vol adresse sa demande à l’Etat-
 
-jor de conduite de l’armée. Les crédits de vol sont octroyés par le commandant des
-Forces aériennes sur proposition du chef de l’Etat-major de conduite de l’armée.
+major de conduite de l’armée. Les crédits de vol sont octroyés par le commandant
+des Forces aériennes sur proposition du chef de l’Etat-major de conduite de l’armée.
 Art. 16
 
 Aide aux interventions de la police civile
@@ -392,26 +365,7 @@ pouvoirs de police.
 2 Les organes de police adressent leur demande au Service fédéral de sécurité qui la
 
 transmet, accompagnée de sa proposition, au commandement des Forces aériennes.17
-
-15
-16
-17
-
-6
-
-Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5093).
-Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5093).
-Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5093).
-
-Engagement de moyens militaires dans le cadre d’activités civiles
-et d’activités hors du service
-
 Art. 17
-
-510.212
 
 Compétences, émoluments et charges
 
@@ -427,29 +381,50 @@ dénombre à des fins statistiques les transports de personnes et de matériel e
 les autres interventions aériennes.
 
 2 Le DDPS approuve les crédits de vol inscrits au budget.
-3 Le requérant s’acquitte d’un émolument pour les transports aériens et les autres in-
+3 Le requérant s’acquitte d’un émolument pour les transports aériens et d’autres
 
-terventions aériennes impliquant la présence de pilotes de carrière et de pilotes militaires. Cet émolument est prélevé par les Forces aériennes, conformément aux
-prescriptions concernant les taxes et émoluments du DDPS. L’art. 11 est applicable
-au prêt de matériel d’armée.
+engagements aériens impliquant la présence de pilotes militaires de carrière ou de
+milice. Cet émolument est prélevé par les Forces aériennes, conformément à
+l’ordonnance du 8 novembre 2006 sur les émoluments du DDPS18. L’art. 10 est
+applicable pour la remise de matériel d’armée supplémentaire.19
 4 Le commandement des Forces aériennes décide si le requérant doit conclure un
 
 contrat d’assurance prévoyant une couverture spécifique.
+
+16
+17
+18
+19
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5093).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5093).
+RS 172.045.103
+Nouvelle teneur selon l’art. 9 de l’O du 8 nov. 2006 sur les émoluments du DDPS,
+en vigueur depuis le 1er janv. 2007 (RS 172.045.103).
+
+Engagement de moyens militaires dans le cadre d’activités civiles
+et d’activités hors du service
 
 Section 5
 
 Dispositions finales
 
-Art. 1818
+Art. 1820
 
 Exécution
+
+513.74
 
 Le chef de l’armée est chargé de l’exécution de la présente ordonnance.
 Art. 19
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 29 novembre 199519 réglant l’engagement de moyens militaires
+L’ordonnance du 29 novembre 199521 réglant l’engagement de moyens militaires
 dans le cadre d’activités civiles et d’activités hors du service est abrogée.
 Art. 20
 
@@ -457,16 +432,16 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1998.
 
-18
-19
+20
+21
 
-Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5093).
 [RO 1996 152]
 
 7
 
-510.212
+513.74
 
 8
 

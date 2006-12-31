@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/214_214_214"
 title: "Ordinanza dell' 8 dicembre 1997 concernente l'impiego di mezzi militari a favore di attività civili e attività fuori del servizio (OIMC)"
 short: "OIMC"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/214_214_214/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-214_214_214-20040101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/214_214_214/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-214_214_214-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ Ordinanza
 concernente l’impiego di mezzi militari
 a favore di attività civili e attività fuori del servizio
 
-510.212
+513.74
 
 (OIMC)
-dell’8 dicembre 1997 (Stato 30 dicembre 2003)
+dell’8 dicembre 1997 (Stato 28 novembre 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 150 capoverso 1 della legge militare del 3 febbraio 19951 (LM),
@@ -34,11 +34,7 @@ nonché degli esercizi della logistica;
 
 b.
 
-gli impieghi di aeromobili; e
-
-c.
-
-la consegna in prestito di materiale dell’esercito
+gli impieghi di aeromobili.
 
 Sezione 2: Impiego della truppa
 Art. 2
@@ -57,32 +53,34 @@ b.
 è dimostrato che i richiedenti non sono in grado di compiere i loro compiti
 con i propri mezzi;
 
+c.4 è dimostrato che l’aiuto non può essere prestato da società, associazioni o
+organizzazioni militari, né dalla protezione civile;
 RU 1998 214
 1
 RS 510.10
 2
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5093).
+Nuovo testo giusta l'art. 9 dell' O dell'8 nov. 2006 sugli emolumenti del DDPS, in vigore
+dal 1° gen. 2007 (RS 172.045.103).
 3
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5093).
+4
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5093).
 
 1
 
-510.212
+513.74
 
 Organizzazione e amministrazione
 
-c.4 è dimostrato che l’aiuto non può essere prestato da società, associazioni o
-organizzazioni militari, né dalla protezione civile;
 d.
 
 l’impiego si ripercuote positivamente su l’istruzione e l’allenamento;
 
 e.
 
-in base alla propria istruzione e al proprio equipaggiamento, la truppa è
-idonea a prestare aiuto;
+in base alla propria istruzione e al proprio equipaggiamento, la truppa è idonea a prestare aiuto;
 
 f.
 
@@ -114,7 +112,8 @@ fe, la truppa può essere esonerata, in qualsiasi momento e senza conseguenze fi
 danni consecutivi e a rinunciare a pretese di risarcimento nei confronti della Confederazione.
 Art. 37
 
-Domande per l’impiego della truppa a favore di attività civili e attività fuori del servizio
+Domande per l’impiego della truppa a favore di attività civili e
+attività fuori del servizio
 
 1 Le domande concernenti l’impiego della truppa a favore di attività civili devono
 
@@ -125,7 +124,9 @@ allo scopo di prestare aiuto conformemente all’ordinanza del 29 ottobre 20038
 sull’aiuto militare in caso di catastrofe in Svizzera.
 2 La regione territoriale sottopone le domande, munite della propria proposta, allo
 Stato maggiore di condotta dell’esercito.
-3 Le domande delle società, delle associazioni e delle organizzazioni militari concernenti l’impiego della truppa a favore di attività fuori del servizio devono essere indi4
+3 Le domande delle società, delle associazioni e delle organizzazioni militari concernenti l’impiego della truppa a favore di attività fuori del servizio devono essere indirizzate allo Stato maggiore di condotta dell’esercito, con due anni di anticipo quando
+si tratta di manifestazioni importanti e con sei mesi di anticipo per gli altri impieghi.
+
 5
 6
 7
@@ -133,21 +134,17 @@ Stato maggiore di condotta dell’esercito.
 
 2
 
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5093).
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5093).
-Introdotto dal n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5093).
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5093).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5093).
 RS 510.213
 
 Impiego di mezzi militari a favore di attività civili e fuori del servizio
 
-510.212
+513.74
 
-rizzate allo Stato maggiore di condotta dell’esercito, con due anni di anticipo quando
-si tratta di manifestazioni importanti e con sei mesi di anticipo per gli altri impieghi.
 4 Lo Stato maggiore di condotta dell’esercito decide in merito alle domande. Nel
 
 caso di impieghi che rivestono un’importanza politica particolare, la decisione è
@@ -160,8 +157,7 @@ Impieghi negli edifici per esercitazioni
 
 1 Le domande concernenti impieghi delle formazioni d’aiuto in caso di catastrofe o
 
-delle formazioni del genio in edifici per esercitazioni nell’ambito della loro istruzione tecnica sono indirizzate alla regione territoriale competente. Quest’ultima
-sottopone le domande alle Forze terrestri per decisione.10
+delle formazioni del genio in edifici per esercitazioni nell’ambito della loro istruzione tecnica sono indirizzate alla regione territoriale competente. Quest’ultima sottopone le domande alle Forze terrestri per decisione.10
 2 Le domande possono essere autorizzate, se:
 
 a.
@@ -170,8 +166,7 @@ l’impiego si ripercuote positivamente su l’istruzione e l’allenamento;
 
 b.
 
-in base alla propria istruzione e al proprio equipaggiamento, la truppa è
-idonea a prestare aiuto;
+in base alla propria istruzione e al proprio equipaggiamento, la truppa è idonea a prestare aiuto;
 
 c.
 
@@ -185,18 +180,15 @@ Impiego
 
 il richiedente. Esso è responsabile dell’impiego.
 2 Il comandante di truppa comanda la sua truppa nell’impiego.
-3 Durante l’impiego, la truppa dispone del materiale attribuitole per la prontezza di
+3 La truppa porta con sé il materiale dell’esercito necessario per il proprio impiego.
 
-base. Essa può chiedere ulteriore materiale dell’esercito in prestito (art. 10–12).11
+Il materiale dell’esercito supplementare deve essere domandato separatamente dal
+richiedente (art. 10).11
 Art. 7
 
 Assunzione delle spese
 
 1 Di regola, il richiedente si assume le spese supplementari per:
-
-9
-10
-11
 
 a.
 
@@ -210,28 +202,29 @@ c.
 
 il trasporto.
 
-Abrogato dal n. I dell'O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5093).
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5093).
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5093).
-
-3
-
-510.212
-
-Organizzazione e amministrazione
-
 2 La truppa o il Dipartimento assume le spese per la sussistenza dei militari impiega-
 
 ti come funzionari o come personale di servizio in attività fuori del servizio di società, associazioni e organizzazioni militari.
+9
+10
+11
+
+Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5093).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5093).
+Nuovo testo giusta l’art. 9 dell’O dell’8 nov. 2006 sugli emolumenti del DDPS, in vigore
+dal 1° gen. 2007 (RS 172.045.103).
+
+3
+
+513.74
+
+Organizzazione e amministrazione
+
 3 Se il richiedente fornisce la sussistenza, la sua partecipazione alle spese è ridotta in
 
 misura corrispondente al credito per la sussistenza della truppa.
-4 Gli emolumenti e le spese per il materiale dell’esercito supplementare ricevuto in
-
-prestito nonché per l’eventuale sua riparazione o sostituzione si fondano sull’articolo
-12.
+4 ...12
 5 La Segreteria generale del Dipartimento decide sulle eccezioni relative alla parte-
 
 cipazione alle spese.
@@ -240,8 +233,7 @@ Art. 8
 Opere
 
 La presa in consegna, l’utilizzazione, i rapporti di proprietà nonché gli oneri delle
-opere realizzate dalle truppe durante l’impiego devono essere regolati mediante
-contratto tra il richiedente, il Dipartimento e, se del caso, i terzi interessati.
+opere realizzate dalle truppe durante l’impiego devono essere regolati mediante contratto tra il richiedente, il Dipartimento e, se del caso, i terzi interessati.
 Art. 9
 
 Responsabilità
@@ -254,97 +246,53 @@ della Confederazione risultanti da un danno causato intenzionalmente o per negli
 2 La truppa comunica tempestivamente al commissario di campagna in capo gli
 
 impieghi in occasione dei quali è possibile che si verifichino danni alle colture o alla
-proprietà. Il commissario di campagna in capo può incaricare il commissario di
-campagna competente di consigliare la truppa.
+proprietà. Il commissario di campagna in capo può incaricare il commissario di campagna competente di consigliare la truppa.
 3 Il proprietario risponde delle opere costruite dalla truppa. Se la Confederazione ne
 
 rimane proprietaria, il richiedente deve rilasciare una dichiarazione che garantisca
 l’assenza di danno secondo il capoverso 1.
 
-Sezione 3: Consegna in prestito di materiale dell’esercito
+Sezione 3:13 Consegna di materiale dell’esercito supplementare
 Art. 10
+1 Le
 
-Condizioni
+domande di consegna di materiale dell’esercito supplementare presentate
+all’esercito da persone fisiche o giuridiche in occasione di impieghi di cui all’articolo 1 sono trasmesse alla regione territoriale competente, quelle concernenti il
+materiale speciale delle Forze aeree alla Base logistica dell’esercito.
 
-1 L’esercito può, a richiesta, prestare materiale dell’esercito a persone fisiche o
+2 La consegna di tale materiale supplementare e l’accordo di pagamento di diritto
 
-giuridiche per attività civili e attività fuori del servizio.
-2 Il materiale dell’esercito non può essere consegnato quando sottostà alla tutela del
+privato si fondano sulle pertinenti istruzioni del DDPS.
 
-segreto o quando la prontezza d’impiego dell’esercito ne risulterebbe pregiudicata;
-sono eccettuate le imprese d’armamento della Confederazione.12
 12
+13
 
 4
 
-Nuovo testo giusta il n. II dell’O dell’11 nov. 1998 (RU 1998 2653).
+Abrogato dall’art. 9 dell’O dell’8 nov. 2006 sugli emolumenti del DDPS, con effetto dal
+1° gen. 2007 (RS 172.045.103).
+Nuovo testo giusta l’art. 9 dell’O dell’8 nov. 2006 sugli emolumenti del DDPS, in vigore
+dal 1° gen. 2007 (RS 172.045.103).
 
 Impiego di mezzi militari a favore di attività civili e fuori del servizio
 
-510.212
+513.74
 
-3 Il richiedente non può noleggiare ad altri il materiale dell’esercito ricevuto.
-4 La consegna di materiale dell’esercito non deve rappresentare una concorrenza
-
-eccessiva per le imprese civili.
-Art. 1113
-
-Competenza e decisione
-
-1 Le domande concernenti la consegna in prestito di materiale dell’esercito per atti-
-
-vità civili e attività fuori del servizio sono indirizzate alla regione territoriale competente, quelle concernenti il materiale speciale delle Forze aeree direttamente agli
-esercizi delle Forze aeree.
-2 La Base logistica dell’esercito o gli esercizi delle Forze aeree decidono in merito
-
-alla consegna di materiale per le attività civili e le attività fuori del servizio.
-3 Se la consegna di materiale riveste un’importanza politica particolare, la decisione
-
-è presa dal Dipartimento su proposta della Base logistica dell’esercito o degli esercizi delle Forze aeree.
-Art. 12
-
-Emolumenti, spese e oneri
-
-1 In caso di utilizzazione civile di materiale dell’esercito consegnato in prestito, il
-
-richiedente deve pagare un emolumento, riscosso conformemente alle prescrizioni
-del Dipartimento concernenti le tasse e gli emolumenti per prestazioni. Per le attività
-fuori del servizio, il materiale è, di regola, prestato gratuitamente.
-2 Le spese per la riparazione e la sostituzione del materiale dell’esercito consegnato
-
-in prestito, danneggiato o smarrito, sono a carico del richiedente.
-3 La Base logistica dell’esercito o gli esercizi delle Forze aeree decidono se il richie-
-
-dente deve stipulare una copertura assicurativa speciale e stabiliscono, se del caso,
-ulteriori oneri.14
+Art. 11 e 12
+Abrogati
 
 Sezione 4: Impieghi di aeromobili
 Art. 13
 
 Condizioni
 
-1 Le condizioni di cui all’articolo 2 capoverso 1 sono applicabili, per analogia, ai
+1 Le condizioni di cui all’articolo 2 sono applicabili per analogia ai trasporti aerei e
 
-trasporti e ad altri impieghi di aeromobili a favore di attività civili e attività fuori del
-servizio.
-2 Durante l’impiego dev’essere garantita la sicurezza dell’equipaggio e dei mezzi di
+ad altri impieghi di aeromobili a favore di attività civili e attività fuori del servizio.14
+2 Le condizioni di cui all’articolo 2 sono applicabili per analogia ai trasporti aerei e
+ad altri impieghi di aeromobili a favore di attività civili e attività fuori del servizio.15
 
-trasporto utilizzati.
-
-13
-14
-
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5093).
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5093).
-
-5
-
-510.212
-Art. 1415
-
-Organizzazione e amministrazione
+Art. 1416
 
 Autorizzazione
 
@@ -355,7 +303,7 @@ maggiore di condotta dell’esercito.
 2 Per gli impieghi che rivestono un’importanza politica particolare, la decisione è
 
 presa dal Dipartimento su proposta del comando delle Forze aeree.
-Art. 1516
+Art. 1517
 
 Procedura
 
@@ -376,7 +324,31 @@ nonché piloti militari per gli interventi della polizia civile limitati nel tem
 relativa istruzione. I piloti militari non esercitano alcun potere di polizia.
 2 Gli organi di polizia indirizzano la loro domanda al Servizio federale di sicurezza,
 
-che la trasmette, con la sua proposta, al comando delle Forze aeree.17
+che la trasmette, con la sua proposta, al comando delle Forze aeree.18
+
+14
+15
+16
+17
+18
+
+Nuovo testo giusta l’art. 9 dell’O dell’8 nov. 2006 sugli emolumenti del DDPS, in vigore
+dal 1° gen. 2007 (RS 172.045.103).
+Nuovo testo giusta l’art. 9 dell’O dell’8 nov. 2006 sugli emolumenti del DDPS, in vigore
+dal 1° gen. 2007 (RS 172.045.103).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5093).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5093).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5093).
+
+5
+
+513.74
+
+Organizzazione e amministrazione
+
 Art. 17
 
 Competenze, emolumenti e oneri
@@ -395,32 +367,13 @@ registra i trasporti di persone e di materiale, nonché gli altri impieghi di ae
 3 Il richiedente deve pagare un emolumento per i trasporti aerei e gli altri impieghi di
 
 aeromobili che implicano la presenza di piloti militari di professione o di milizia.
-L’emolumento è riscosso dalle Forze aeree secondo le prescrizioni del Dipartimento
-concernenti gli emolumenti e le tasse per prestazioni. L’articolo 11 è applicabile al
-prestito di materiale dell’esercito.
-4 Il comando delle Forze aeree decide se il richiedente è tenuto a stipulare una
+L’emolumento è riscosso dalle Forze aeree conformemente all’ordinanza dell’8 novembre 200619 sugli emolumenti del DDPS. Per la consegna di materiale dell’esercito supplementare è applicabile l’articolo 10.20
+4 Il comando delle Forze aeree decide se il richiedente è tenuto a stipulare una coper-
 
-copertura assicurativa speciale.
-
-15
-16
-17
-
-6
-
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5093).
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5093).
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5093).
-
-Impiego di mezzi militari a favore di attività civili e fuori del servizio
-
-510.212
+tura assicurativa speciale.
 
 Sezione 5: Disposizioni finali
-Art. 1818
+Art. 1821
 
 Esecuzione
 
@@ -429,24 +382,24 @@ Art. 19
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 29 novembre 199519 concernente l’impiego di mezzi militari a favore di attività civili e attività fuori del servizio è abrogata.
+L’ordinanza del 29 novembre 199522 concernente l’impiego di mezzi militari a
+favore di attività civili e attività fuori del servizio è abrogata.
 Art. 20
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1998.
 
-18
 19
+20
+21
+22
 
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
+6
+
+RS 172.045.103
+Nuovo testo giusta l’art. 9 dell’O dell’8 nov. 2006 sugli emolumenti del DDPS, in vigore
+dal 1° gen. 2007 (RS 172.045.103).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5093).
 [RU 1996 152]
-
-7
-
-510.212
-
-8
-
-Organizzazione e amministrazione
