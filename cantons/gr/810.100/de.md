@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "810.100"
 title: "Wasserrechtsgesetz des Kantons Graubünden"
 lang: "de"
-version: "1999-02-07"
-source: "https://www.lexfind.ch/tolv/41683/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/41689/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7936"
 format: "pdf"
 ---
@@ -123,9 +123,9 @@ mechanische Bruttoleistung des Wassers.
 
 g)
 
-Energieversorgungsunternehmung (EVU): Privat- oder öffentlichrechtliche organisierte Unternehmen mit
+Energieversorgungsunternehmung (EVU): Privat- oder öffentlichrechtliche organisierte Unternehmen mit einem
 
-einem öffentlichen Energieversorgungsauftrag.
+öffentlichen Energieversorgungsauftrag.
 II.
 
 Nutzung der Wasserkraft
@@ -290,9 +290,9 @@ Art.
 
 Konzessionär
 
-1 Die Konzession wird einer natürlichen oder juristischen Person, Personengemeinschaft oder Körperschaft
+1 Die Konzession wird einer natürlichen oder juristischen Person, Personengemeinschaft oder Körperschaft des
 
-des öffentlichen Rechts erteilt.
+öffentlichen Rechts erteilt.
 2 Der Konzessionär muss seinen Wohnsitz oder Gesellschaftssitz in einer der Verleihungsgemeinden haben.
 3 Beteiligen sich eine oder mehrere Verleihungsgemeinden und der Kanton an einer Kraftwerkgesellschaft, haben sie
 
@@ -373,7 +373,7 @@ k)
 
 den Heimfall;
 
-l)
+1)
 
 den Rückkauf, sofern ein solcher von den Parteien vereinbart wird.
 
@@ -902,19 +902,22 @@ Prüfung der gesetzlichen Voraussetzungen sowie einer Abwägung sämtlicher ber�
 Bewilligungen, soweit dies aufgrund des Standes der Projektausarbeitung möglich ist. Dies gilt insbesondere auch für
 die Bau- und Ausnahmebewilligung nach Raumplanungsrecht.
 Art.
+1
 
 56
 
 e) Öffentliche Auflage des Genehmigungsentscheides, Rechtsmittel
 
-1 Der Konzessionsgenehmigungsentscheid, der Umweltverträglichkeitsbericht sowie die Beurteilung der kantonalen
+12 Der Konzessionsgenehmigungsentscheid, der Umweltverträglichkeitsbericht sowie die Beurteilung der kantonalen
 
-Umweltschutzfachstelle werden während 20 Tagen beim zuständigen Departement öffentlich aufgelegt. Vorbehalten
-bleiben die gesetzlichen Geheimhaltungspflichten sowie das Akteneinsichtsrecht der Rekurslegitimierten.
+Umweltschutzfachstelle werden während 30 Tagen beim zuständigen Departement öffentlich aufgelegt. Vorbehalten
+bleiben die gesetzlichen Geheimhaltungspflichten sowie das Akteneinsichtsrecht der Beschwerdelegitimierten.
 2 Die Auflage ist im Kantonsamtsblatt unter Hinweis auf die allfällig erteilten weiteren Bewilligungen zu publizieren.
-3 Der Konzessionsgenehmigungsentscheid kann innert 20 Tagen mit Rekurs an das Verwaltungsgericht weitergezogen
+3
 
-werden. Das Rekursrecht steht auch den Gemeinden zu.
+13 Der Konzessionsgenehmigungsentscheid kann innert 30 Tagen mit Beschwerde an das Verwaltungsgericht
+
+weitergezogen werden. Das Beschwerderecht steht auch den Gemeinden zu.
 Art.
 
 57
@@ -923,8 +926,8 @@ Art.
 a) Gesuch, Einreichung, Rechtsmittel
 
 Für die Einreichung, die öffentliche Auflage und die Publikation des Projektgenehmigungsgesuches sowie bezüglich der
-Einsprachemöglichkeit gelten die Artikel 52 und 53 Absatz 1 bis 3 sinngemäss. Die Einsprachelegitimation richtet sich
 
+Einsprachemöglichkeit gelten die Artikel 52 und 53 Absatz 1 bis 3 sinngemäss. Die Einsprachelegitimation richtet sich
 nach Artikel 54.
 Art.
 
@@ -955,7 +958,7 @@ Art.
 
 1 Für die Errichtung und für den Umbau von Wasserkraftwerken kann das Enteignungsrecht beansprucht werden.
 2 Das Enteignungsrecht wird von der Regierung gemeinsam mit dem Konzessionsgenehmigungsentscheid erteilt.
-3 Das Verfahren und die Entschädigungspflicht richten sich nach dem Bundesgesetz über die Enteignung. 12
+3 Das Verfahren und die Entschädigungspflicht richten sich nach dem Bundesgesetz über die Enteignung. 14
 
 III.
 Art.
@@ -1043,7 +1046,7 @@ Art.
 6. Beitragsgewährung
 
 Über die Ausrichtung finanzieller Beiträge im Sinne von Artikel 66 wird im Rahmen der Finanzkompetenz gemäss
-Kantonsverfassung 13 entschieden. An die Beitragsgewährung können sachbezogene Auflagen und Bedingungen
+Kantonsverfassung 15 entschieden. An die Beitragsgewährung können sachbezogene Auflagen und Bedingungen
 geknüpft werden.
 Art.
 
@@ -1068,7 +1071,7 @@ Erstellung und Benutzung von Transportleitungen durch mehrere Elektrizitätsunte
 
 überregionalen EVU gegen angemessene Entschädigung das Recht zur Mitbenützung ihrer Anlagen einzuräumen. Die
 Entschädigung wird – vorbehältlich einer anderen Regelung – gemäss dem Bundesgesetz betreffend die elektrischen
-Schwach- und Starkstromanlagen 14 festgelegt.
+Schwach- und Starkstromanlagen 16 festgelegt.
 Art.
 
 70
@@ -1090,57 +1093,28 @@ Art.
 Die Bundesgesetzgebung über die elektrischen Schwach- und Starkstromanlagen bleibt bezüglich der Anwendung der
 Artikel 68, 69 und 70 vorbehalten.
 IV.
-Art.
 
-Rechtsschutz und Strafbestimmungen
-72
-
-1. Rechtsschutz
-a) Entscheide der Regierung
-
-1 Gestützt auf dieses Gesetz und seine Vollzugsbestimmungen ergangene Entscheide der Regierung können mit Rekurs
-
-beim Verwaltungsgericht angefochten werden.
-2 Vorbehalten bleiben anderslautende bundesrechtliche Regelungen und gestützt auf Artikel 30 sowie Artikel 66
-
-ergangene Entscheide.
-Art.
-
-73
-
-b) Weitere Streitigkeiten
-
-Die Beurteilung weiterer Streitigkeiten, die sich aus der Anwendung dieses Gesetzes, seiner Vollzugsbestimmungen und
-der sich darauf stützenden Verfügungen und Entscheide ergeben, obliegt unter Vorbehalt anderslautender
-bundesrechtlicher Regelungen:
-a)
-
-bei Streitigkeiten zwischen den Gemeinden und dem Konzessionär: der Regierung;
-
-b)
-
-bei Streitigkeiten mit dem zuständigen Departement: der Regierung;
-
-c)
-
-bei Streitigkeiten zwischen den Gemeinden und der Regierung: dem Verwaltungsgericht.
+Strafbestimmungen 17
 
 Art.
 
-74
+72 18
 
-c) Verfahren
+Art.
 
-Das Verfahren vor der Regierung richtet sich nach den Bestimmungen des Gesetzes über das Verfahren in Verwaltungsund Verfassungssachen 15 , jenes vor Verwaltungsgericht nach den Bestimmungen des
-Verwaltungsgerichtsgesetzes 16 . Artikel 37 und 54 sowie abweichende bundesrechtliche Verfahrensbestimmungen
-bleiben vorbehalten.
+73 19
+
+Art.
+
+74 20
+
 Art.
 
 75
 
-2. Strafbestimmungen
-a) Busse
+21 1. Strafbestimmungen
 
+a) Busse
 1 Widerhandlungen gegen das vorliegende Gesetz, seine Vollzugsbestimmungen und die sich darauf stützenden
 
 Verfügungen und Entscheide werden von der Regierung mit Busse bis zu 100 000 Franken bestraft.
@@ -1161,20 +1135,23 @@ Art.
 
 77
 
-3. Ersatzvornahme
+22 2. Ersatzvornahme
 
 Die Regierung kann Anlagen, die in Missachtung des Gesetzes, seiner Vollzugsbestimmungen und von sich darauf
 stützenden Verfügungen und Entscheiden erstellt worden sind, auf Kosten des Verursachers beseitigen sowie den
 ursprünglichen Zustand wiederherstellen lassen.
+
 V.
-Art.
 
 Schlussbestimmungen
+
+Art.
+
 78
 
 1. Vollzugsbestimmungen
 
-Der Grosse Rat erlässt die zu diesem Gesetz erforderlichen Vollzugsbestimmungen 17 . Diese treten gleichzeitig mit dem
+Der Grosse Rat erlässt die zu diesem Gesetz erforderlichen Vollzugsbestimmungen 23 . Diese treten gleichzeitig mit dem
 Gesetz in Kraft.
 Art.
 
@@ -1183,14 +1160,14 @@ Art.
 2. Aufhebung bisherigen Rechts
 
 Das Gesetz betreffend die Benutzung der öffentlichen Gewässer des Kantons Graubünden zur Errichtung von
-Wasserwerken vom 18. März 1906 18 wird aufgehoben.
+Wasserwerken vom 18. März 1906 24 wird aufgehoben.
 Art.
 
 80
 
 3. Änderung von Erlassen
 
-Das Gemeindegesetz vom April 1974 19 wird wie folgt geändert:
+Das Gemeindegesetz vom April 1974 25 wird wie folgt geändert:
 Art. 9 lit. f:
 f)
 
@@ -1202,11 +1179,11 @@ d)
 
 Art.
 
-die Erteilung und wesentliche Änderung von Wassernutzungskonzessionen, die Einräumung anderer
-Sondernutzungsrechte mit einer Dauer von über 30 Jahren sowie die Ausübung des Heimfallrechts im Sinne der
-Wasserrechtsgesetzgebung.
 81
 
+die Erteilung und wesentliche Änderung von Wassernutzungskonzessionen, die Einräumung anderer
+Sondernutzungsrechte mit einer Dauer von über 30 Jahren sowie die Ausübung des Heimfallrechts im
+Sinne der Wasserrechtsgesetzgebung.
 4. Übergangsbestimmungen
 a) Noch nicht erteilte Konzessionen
 
@@ -1241,7 +1218,6 @@ Art.
 d) Versicherungspflicht
 
 Der Versicherungsnachweis gemäss Artikel 27 Absatz 2 ist für bestehende und im Bau befindliche Werke innerhalb von
-
 zwei Jahren nach Inkrafttreten des Gesetzes zu erbringen.
 Art.
 
@@ -1257,7 +1233,7 @@ Art.
 
 5. Inkrafttreten
 
-Dieses Gesetz wird nach Annahme durch das Volk von der Regierung in Kraft 20 gesetzt.
+Dieses Gesetz wird nach Annahme durch das Volk von der Regierung in Kraft 26 gesetzt.
 Endnoten
 1
 
@@ -1277,7 +1253,9 @@ Aufgehoben gemäss Volksbeschluss vom 7. Februar 1999; siehe FN zu Art. 11 Abs. 
 
 5
 
-Fassung gemäss Art. 46 des Finanzhaushaltsgesetzes, BR 710.100, tritt am 1. Januar 2005 in Kraft
+Fassung gemäss Art. 46 des Finanzhaushaltsgesetzes, AGS 2004, 3345 und 4371. Das Gesetz ist mit der Inkraftsetzung
+des neuen Gesezes über den Finanzhaushalt und die Finanzaufsicht, BR 710.100, per 1.1.2008 aufgehoben worden.
+Bezüglich Kompetenzen vgl. die Ausführungen gemäss Botschaft der Regierung vom 2. März 2004, 144.
 
 6
 
@@ -1305,36 +1283,68 @@ BR 803.100
 
 12
 
-SR 711
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3325, am 1. Januar
+2007 in Kraft getreten.
 
 13
 
-BR 110.100
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3325, am 1. Januar
+2007 in Kraft getreten.
 
 14
 
-SR 734.0
+SR 711
 
 15
 
-BR 370.500
+BR 110.100
 
 16
 
-BR 370.100
+SR 734.0
 
 17
 
-BR 810.110
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3325, am 1. Januar
+2007 in Kraft getreten.
 
 18
 
-aRB 1018 und Änderung in der AGS gemäss Sachwortregister BR
+Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3325, am 1. Januar
+2007 in Kraft getreten.
 
 19
 
-BR 175.050
+Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3325, am 1. Januar
+2007 in Kraft getreten.
 
 20
+
+Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3325, am 1. Januar
+2007 in Kraft getreten.
+
+21
+
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3325, am 1. Januar
+2007 in Kraft getreten.
+
+22
+
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3325, am 1. Januar
+2007 in Kraft getreten.
+
+23
+
+BR 810.110
+
+24
+
+aRB 1018 und Änderung in der AGS gemäss Sachwortregister BR
+
+25
+
+BR 175.050
+
+26
 
 Mit RB vom 20. Juni 1995 auf den 1. Juli 1995 in Kraft gesetzt
