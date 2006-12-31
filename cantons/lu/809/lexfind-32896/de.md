@@ -1,18 +1,20 @@
 ---
 jurisdiction: "LU"
 number: "809"
-title: "Psychotherapeutenverordnung"
+title: "Psychotherapeutenverordnung --> 806a"
 lang: "de"
-version: "1986-01-01"
-source: "https://www.lexfind.ch/tolv/191113/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/191114/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32896"
 format: "pdf"
 ---
 
 Psychotherapeutenverordnung
 vom 17. Dezember 1985 *
+
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 42 Abs. 1i und Abs. 3 des Gesetzes über das Gesundheitswesen (Gesundheitsgesetz) vom 29. Juni 1981 1,
+gestützt auf § 42 Abs. 1i und Abs. 3 des Gesetzes über das Gesundheitswesen (Gesundheitsgesetz) vom 29.
+Juni 1981, 1
 auf Antrag des Sanitätsdepartementes,
 
 beschliesst:
@@ -34,8 +36,8 @@ Als selbständig gilt die in eigener fachlicher Verantwortung ausgeübte psychot
 
 Bewilligungspflicht
 
-Wer als Psychotherapeut selbständig berufstätig sein will, hat beim Sanitätsdepartement eine Bewilligung einzuholen.
-
+Wer als Psychotherapeut selbständig berufstätig sein will, hat beim Gesundheits- und Sozialdepartement 2
+eine Bewilligung einzuholen.
 §3
 
 Bewilligungsinhalt
@@ -57,10 +59,11 @@ a.
 
 jede selbständige psychotherapeutische Berufstätigkeit ohne Bewilligung;
 
-b. jede als Ausbildung deklarierte, in eigener fachlicher Verantwortung ausgeübte psychotherapeutische Tätigkeit;
-c. alle anderen als die in § 3 dieser Verordnung genannten therapeutischen Tätigkeiten; darunter fallen namentlich Tätigkeiten, die dem Arzt
-vorbehalten bleiben, wie die Verschreibung, Anwendung oder Abgabe von Medikamenten sowie die Einweisung von Patienten in eine
-psychiatrische Klinik.
+b. jede als Ausbildung deklarierte, in eigener fachlicher Verantwortung ausgeübte psychotherapeutische
+Tätigkeit;
+c. alle anderen als die in § 3 dieser Verordnung genannten therapeutischen Tätigkeiten; darunter fallen
+namentlich Tätigkeiten, die dem Arzt vorbehalten bleiben, wie die Verschreibung, Anwendung oder Abgabe
+von Medikamenten sowie die Einweisung von Patienten in eine psychiatrische Klinik.
 
 §5
 
@@ -68,14 +71,12 @@ Sonderbewilligung während der Ausbildung
 
 Wer die fachlich kontrollierte psychotherapeutische Tätigkeit im Rahmen der speziellen Ausbildung zum
 Psychotherapeuten gemäss § 6 Unterabs. c bereits während des Studiums aufnehmen will, bedarf der
-Sonderbewilligung des Sanitätsdepartementes.
+Sonderbewilligung des Gesundheits- und Sozialdepartementes.
 1
 
-2
-
 Die Sonderbewilligung wird für längstens 5 Jahre erteilt. Nach Ablauf dieser Frist bedarf es einer
-
 Bewilligung gemäss § 2 dieser Verordnung.
+2
 
 II. Bewilligungsvoraussetzungen
 §6
@@ -83,26 +84,31 @@ II. Bewilligungsvoraussetzungen
 Fachliche Voraussetzungen
 
 Die Bewilligung zur psychotherapeutischen Tätigkeit wird erteilt, wenn sich der Gesuchsteller ausweist über:
-a. ein abgeschlossenes Studium an einer schweizerischen oder einer vergleichbaren ausländischen Hochschule in Psychologie, Heilpädagogik
-oder Sonderpädagogik als Hauptfach, unter Einschluss der Psychopathologie oder in einer entsprechenden Fächerverbindung. Eine
-Grundausbildung, die von diesen Anforderungen abweicht, kann im Einzelfall anerkannt werden; das Sanitätsdepartement befindet darüber
-aufgrund der ihm vorgelegten Unterlagen. Diese müssen den Nachweis einer der Hochschulausbildung vergleichbaren, wissenschaftlichen
-Ausbildung im psychologischen Fachbereich erbringen. Das Sanitätsdepartement entscheidet nach Anhören der Fachkommission;
-b. nach Studienabschluss eine zusätzliche und praktische Weiterbildung von mindestens einem Jahr in direktem und fachlich kontrolliertem
-Kontakt mit seelisch leidenden Personen. Diese praktische Tätigkeit soll den Gesamtbereich psychopathologischer Zustände des Erwachsenenoder des Kindes- und Jugendalters umfassen. Die für diese Ausbildung erforderliche Bewilligung wird dem Praxisinhaber erteilt;
-c. sowie eine spezielle Ausbildung zum Psychotherapeuten. Diese muss auf einer wissenschaftlich anerkannten Psychotherapiemethode
-basieren, deren Wirksamkeit sich über ein breites Anwendungsgebiet erstreckt. Die Ausbildung muss die vertiefte Anwendung der gewählten
-Methode auf die eigene Person sowie auf andere Personen unter fachlicher Kontrolle umfassen. Die Fachkommission beurteilt diese
-Spezialausbildung in qualitativer und quantitativer Hinsicht und berücksichtigt dabei die formulierten Ausbildungsanforderungen der
-entsprechenden Fachrichtungen.
+a. ein abgeschlossenes Studium an einer schweizerischen oder einer vergleichbaren ausländischen
+Hochschule in Psychologie, Heilpädagogik oder Sonderpädagogik als Hauptfach, unter Einschluss der
+Psychopathologie oder in einer entsprechenden Fächerverbindung. Eine Grundausbildung, die von diesen
+Anforderungen abweicht, kann im Einzelfall anerkannt werden; das Gesundheits- und Sozialdepartement
+befindet darüber aufgrund der ihm vorgelegten Unterlagen. Diese müssen den Nachweis einer der
+Hochschulausbildung vergleichbaren, wissenschaftlichen Ausbildung im psychologischen Fachbereich
+erbringen. Das Gesundheits- und Sozialdepartement entscheidet nach Anhören der Fachkommission;
+b. nach Studienabschluss eine zusätzliche und praktische Weiterbildung von mindestens einem Jahr in
+direktem und fachlich kontrolliertem Kontakt mit seelisch leidenden Personen. Diese praktische Tätigkeit
+soll den Gesamtbereich psychopathologischer Zustände des Erwachsenen- oder des Kindes- und Jugendalters
+umfassen. Die für diese Ausbildung erforderliche Bewilligung wird dem Praxisinhaber erteilt;
+c. sowie eine spezielle Ausbildung zum Psychotherapeuten. Diese muss auf einer wissenschaftlich
+anerkannten Psychotherapiemethode basieren, deren Wirksamkeit sich über ein breites Anwendungsgebiet
+erstreckt. Die Ausbildung muss die vertiefte Anwendung der gewählten Methode auf die eigene Person
+sowie auf andere Personen unter fachlicher Kontrolle umfassen. Die Fachkommission beurteilt diese
+Spezialausbildung in qualitativer und quantitativer Hinsicht und berücksichtigt dabei die formulierten
+Ausbildungsanforderungen der entsprechenden Fachrichtungen.
 
 III. Bewilligungsverfahren
 §7
 
 Bewilligungsgesuch
 
-Dem Bewilligungsgesuch an das Sanitätsdepartement sind die Ausweise über die geforderten Ausbildungen
-und ein Auszug aus dem Schweizerischen Zentralstrafregister beizulegen.
+Dem Bewilligungsgesuch an das Gesundheits- und Sozialdepartement sind die Ausweise über die
+geforderten Ausbildungen und ein Auszug aus dem Schweizerischen Zentralstrafregister beizulegen.
 1
 
 Hat der Gesuchsteller an ausländischen Institutionen studiert, sind die Lehrpläne und Beschreibungen der
@@ -118,15 +124,15 @@ Besitzt der Gesuchsteller die Bewilligung eines anderen Kantons, so ist diese be
 
 Entscheid
 
-Das Sanitätsdepartement entscheidet über das Gesuch nach Anhören der Fachkommission.
+Das Gesundheits- und Sozialdepartement entscheidet über das Gesuch nach Anhören der Fachkommission.
 
 IV. Vorschriften über die Berufsausübung
 §9
 
 Meldepflicht
 
-Der Psychotherapeut hat die Eröffnung, Verlegung und Aufgabe der Praxis dem Sanitätsdepartement zu melden.
-
+Der Psychotherapeut hat die Eröffnung, Verlegung und Aufgabe der Praxis dem Gesundheits- und
+Sozialdepartement zu melden.
 § 10
 
 Berufsgeheimnis
@@ -134,8 +140,6 @@ Berufsgeheimnis
 Psychotherapeuten und ihre Hilfspersonen dürfen keine Geheimnisse preisgeben, die ihnen infolge ihres
 Berufes anvertraut worden sind oder die sie bei dessen Ausübung wahrgenommen haben.
 1
-
-2
 
 2
 
@@ -149,11 +153,9 @@ a.
 
 mit Einwilligung des Berechtigten;
 
-b. mit schriftlicher Bewilligung des Sanitätsdepartementes;
-c.
-
-aufgrund eidgenössischer oder kantonaler Bestimmungen über die Zeugnispflicht und über die Auskunftspflicht gegenüber einer Behörde.
-
+b. mit schriftlicher Bewilligung des Gesundheits- und Sozialdepartementes;
+c. aufgrund eidgenössischer oder kantonaler Bestimmungen über die Zeugnispflicht und über die
+Auskunftspflicht gegenüber einer Behörde.
 § 11
 
 Aufzeichnungen
@@ -172,15 +174,15 @@ V. Auskündungen
 
 Befugnis zu Auskündungen
 
-Nichtärzte dürfen eine psychotherapeutische Tätigkeit nur auskünden, wenn sie eine Bewilligung nach dieser Verordnung oder, falls sie in
-einem anderen Kanton tätig sind, eine dieser Verordnung entsprechende Ausbildung haben.
-
+Nichtärzte dürfen eine psychotherapeutische Tätigkeit nur auskünden, wenn sie eine Bewilligung nach dieser
+Verordnung oder, falls sie in einem anderen Kanton tätig sind, eine dieser Verordnung entsprechende
+Ausbildung haben.
 § 13
 
 Inhalt der Auskündungen
 
-Die Auskündungen müssen den Namen des Psychotherapeuten enthalten. Sie dürfen nicht aufdringlich sein und zu keinen Täuschungen Anlass
-geben.
+Die Auskündungen müssen den Namen des Psychotherapeuten enthalten. Sie dürfen nicht aufdringlich sein
+und zu keinen Täuschungen Anlass geben.
 
 VI. Übergangsrecht
 § 14
@@ -189,9 +191,9 @@ Provisorische Bewilligungen
 
 Wer vor Inkrafttreten dieser Verordnung bereits selbständig und hauptberuflich psychotherapeutisch tätig
 war, den Anforderungen von § 6 jedoch nur teilweise genügt, kann innert 6 Monaten nach Inkrafttreten
-dieser Verordnung beim Sanitätsdepartement um eine provisorische Bewilligung nachsuchen. Die
-Bewilligung wird erteilt, wenn die psychotherapeutische Tätigkeit nach einer wissenschaftlich anerkannten
-Methode erfolgte und sich auf ein breites Anwendungsgebiet erstreckte.
+dieser Verordnung beim Gesundheits- und Sozialdepartement um eine provisorische Bewilligung
+nachsuchen. Die Bewilligung wird erteilt, wenn die psychotherapeutische Tätigkeit nach einer
+wissenschaftlich anerkannten Methode erfolgte und sich auf ein breites Anwendungsgebiet erstreckte.
 1
 
 Wer bei Inkrafttreten dieser Verordnung weniger als 5 Jahre selbständig und hauptberuflich
@@ -199,32 +201,31 @@ psychotherapeutisch tätig war, hat sich innert 3 Jahren nach Erhalt der proviso
 auszuweisen über:
 2
 
-a. ausreichende theoretische Kenntnisse im Gesamtbereich der seelischen Störungen. Das Sanitätsdepartement kann den erforderlichen
-Ausbildungsstand auf geeignete Weise überprüfen lassen;
+a. ausreichende theoretische Kenntnisse im Gesamtbereich der seelischen Störungen. Das Gesundheits- und
+Sozialdepartement kann den erforderlichen Ausbildungsstand auf geeignete Weise überprüfen lassen;
 b. eine spezielle Ausbildung zum Psychotherapeuten gemäss § 6 Unterabs. c.
 
+Wer bei Inkrafttreten dieser Verordnung länger als 5 Jahre selbständig und hauptberuflich
+psychotherapeutisch tätig war, hat innert 3 Jahren nach Erhalt der provisorischen Bewilligung die in § 6
+Unterabs. c verlangte Ausbildung zu machen. Das Gesundheits- und Sozialdepartement kann statt dessen auf
+geeignete Weise feststellen lassen, ob der Bewerber einen dieser Ausbildung entsprechenden Wissens- und
+Erfahrungsstand hat.
 3
 
-Wer bei Inkrafttreten dieser Verordnung länger als 5 Jahre selbständig und hauptberuflich
-
-psychotherapeutisch tätig war, hat innert 3 Jahren nach Erhalt der provisorischen Bewilligung die in § 6
-Unterabs. c verlangte Ausbildung zu machen. Das Sanitätsdepartement kann statt dessen auf geeignete Weise
-feststellen lassen, ob der Bewerber einen dieser Ausbildung entsprechenden Wissens- und Erfahrungsstand
-hat.
 § 15
 
 Formelle Voraussetzungen
 
-Provisorische Bewilligungen gemäss § 14 werden nur erteilt, wenn der Bewerber im Zeitpunkt des Erlasses dieser Verordnung im Kanton
-Luzern bereits selbständig und hauptberuflich psychotherapeutisch tätig war und diese Tätigkeit nicht länger als 5 Jahre zurückliegt.
-
+Provisorische Bewilligungen gemäss § 14 werden nur erteilt, wenn der Bewerber im Zeitpunkt des Erlasses
+dieser Verordnung im Kanton Luzern bereits selbständig und hauptberuflich psychotherapeutisch tätig war
+und diese Tätigkeit nicht länger als 5 Jahre zurückliegt.
 § 16
 
 Wegfall der provisorischen Bewilligung
 
 Eignet sich der Bewerber die in § 14 verlangte zusätzliche Ausbildung fristgerecht an oder hat das
-Sanitätsdepartement festgestellt, dass er über das erforderliche Wissen und die nötige Erfahrung verfügt,
-wird die provisorische Bewilligung in eine definitive umgewandelt.
+Gesundheits- und Sozialdepartement festgestellt, dass er über das erforderliche Wissen und die nötige
+Erfahrung verfügt, wird die provisorische Bewilligung in eine definitive umgewandelt.
 1
 
 2
@@ -239,29 +240,29 @@ Im übrigen gelten die Vorschriften dieser Verordnung auch für die Inhaber eine
 
 VII. Vollzugsvorschriften
 § 18
+1
 
 Fachkommission
 
 Der Regierungsrat ernennt eine mehrheitlich aus Ärzten und nichtärztlichen Psychotherapeuten
+
 zusammengesetzte Fachkommission. Ärzte und nichtärztliche Psychotherapeuten sind in gleicher Anzahl zu
 wählen.
-1
 
 Die Ärzte in dieser Kommission müssen Spezialärzte für Psychiatrie und Psychotherapie sein; die
 Psychotherapeuten müssen die Anforderungen von § 6 dieser Verordnung erfüllen.
 2
 
+Die Kommission erfüllt die ihr in dieser Verordnung oder vom Gesundheits- und Sozialdepartement
+übertragenen Aufgaben.
 3
-
-Die Kommission erfüllt die ihr in dieser Verordnung oder vom Sanitätsdepartement übertragenen Aufgaben.
 
 § 19
 
 Strafbestimmungen
 
 Wer vorsätzlich oder fahrlässig die §§ 3, 4, 5, 9, 10, 11, 12 und 13 dieser Verordnung übertritt, wird, soweit
-nicht besondere Strafbestimmungen anwendbar sind, mit Haft oder Busse bestraft. Beide Strafen können
-miteinander verbunden werden.
+nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft. 3
 1
 
 Die Verletzung des § 10 ist nur auf Antrag des Geschädigten strafbar. Für den Strafantrag gelten
@@ -279,3 +280,46 @@ Luzern, 17. Dezember 1985
 Im Namen des Regierungsrates
 Der Schultheiss: Kennel
 Der Staatsschreiber: Schwegler
+
+* G 1985 215
+1 SRL Nr. 800
+2 Departementsbezeichnung in den §§ 2, 5–10, 14, 16 und 18 gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli
+1995 (G 1995 263).
+3 Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
+
+Tabelle der Änderungen der Psychotherapeutenverordnung vom 17. Dezember 1985 (G 1985 215)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Änderung
+
+12. 12. 06
+
+—
+
+G 2006 451
+
+§ 19
+
+geändert
+
+1
