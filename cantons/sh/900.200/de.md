@@ -3,142 +3,147 @@ jurisdiction: "SH"
 number: "900.200"
 title: "Gesetz betreffend die öffentlichen Ruhetage und den Ladenschluss"
 lang: "de"
-version: "1999-07-01"
-source: "https://www.lexfind.ch/tolv/74361/de"
+version: "2007-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/900.200/versions/1886/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14722"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetz
-betreffend die öffentlichen Ruhetage
-und den Ladenschluss
+900.200
+
+Gesetz<br>betreffend die öffentlichen Ruhetage und den Ladenschluss
+
 (Ruhetagsgesetz)
-vom 5. Dezember 1977
 
-Der Grosse Rat des Kantons Schaffhausen
-beschliesst als Gesetz:
+Vom 05.12.1977 (Stand 01.01.2007)
 
-I.
+Der Grosse Rat des Kantons Schaffhausen,
 
-Die öffentlichen Ruhetage
+beschliesst:
 
-Art. 1
-Öffentliche Ruhetage
-1 Öffentliche Ruhetage sind:
+# 1 Die öffentlichen Ruhetage
 
-a) die Sonntage;
-b) die Feiertage Neujahr, Karfreitag, Ostermontag, 1. Mai, Auffahrt, Pfingstmontag, 1. August, Weihnachtstag und Stephanstag.
-2 Der Regierungsrat bezeichnet die im Sinne von Art. 18 Abs. 2 des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel
-(Arbeitsgesetz) vom 13. März 1964 den Sonntagen gleichgestellten Ruhetage. 1)
+###### Art. 1 Öffentliche Ruhetage
 
-Art. 2
-Hohe Feiertage
+<sup>1</sup> Öffentliche Ruhetage sind:
 
-Karfreitag, Ostersonntag, Pfingstsonntag, eidgenössischer Bettag und Weihnachtstag sind hohe Feiertage.
-Art. 3
-Öffentliche Ruhe
-1 An öffentlichen Ruhetagen sind Arbeiten, Betätigungen oder Veranstaltungen, welche durch Lärm oder auf andere Weise die dem jeweiligen
+- a) die Sonntage
+- b) die Feiertage Neujahr, Karfreitag, Ostermontag, 1. Mai, Auffahrt, Pfingstmontag, 1. August, Weihnachtstag und Stephanstag
 
-öffentlichen Ruhetag angemessene Ruhe und Würde ernstlich stören, untersagt.
-2 An hohen Feiertagen sind ausserdem verboten:
+<sup>2</sup> Der Regierungsrat bezeichnet die im Sinne von Art. 18 Abs. 2 des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz) vom 13. März 1964 den Sonntagen gleichgestellten Ruhetage[^1].
 
-a) Schiessübungen sowie Sportveranstaltungen jeder Art;
-b) öffentliche Veranstaltungen und Umzüge nicht religiöser Art;
-c) Variétévorstellungen. 4)
-Art. 4
-Ausnahmen
-1 An öffentlichen Ruhetagen sind erlaubt:
+###### Art. 2 Hohe Feiertage
 
-a)
-b)
-c)
-d)
-e)
+<sup>1</sup> Karfreitag, Ostersonntag, Pfingstsonntag, eidgenössischer Bettag und Weihnachtstag sind hohe Feiertage.
 
-die durch die täglichen Bedürfnisse bedingten Arbeiten und Verrichtungen, deren Unterlassung nicht möglich oder nicht zumutbar ist;
-Hilfeleistungen und Arbeiten bei Naturereignissen, Bränden, Unfällen und ähnlichen Vorkommnissen;
-landwirtschaftliche Arbeiten, die für die Tierhaltung erforderlich oder von der Witterung abhängig sind;
-unaufschiebbare Wartungs- und Reparaturarbeiten;
-der Betrieb der öffentlichen Dienste.
+###### Art. 3 Öffentliche Ruhe
 
-2 Das Volkswirtschaftsdepartement 2) kann im Einverständnis mit der zuständigen Gemeindebehörde in besonderen Fällen weitergehende
+<sup>1</sup> An öffentlichen Ruhetagen sind Arbeiten, Betätigungen oder Veranstaltungen, welche durch Lärm oder auf andere Weise die dem jeweiligen öffentlichen Ruhetag angemessene Ruhe und Würde ernstlich stören, untersagt.
 
-Ausnahmen gestatten.
-Art. 5
-Vorbehalt weiterer Vorschriften
+<sup>2</sup> An hohen Feiertagen sind ausserdem verboten:
 
-Weitere gesetzliche Bestimmungen über die Sonntagsruhe, insbesondere in der Gesetzgebung über das Gastwirtschaftsgewerbe, die Jagd und die
-Fischerei, bleiben vorbehalten.
+- a) Schiessübungen sowie Sportveranstaltungen jeder Art
+- b) öffentliche Veranstaltungen und Umzüge nicht religiöser Art
+- c) \* Variétévorstellungen
 
-II. Öffnungszeiten der Verkaufsgeschäfte des Detailhandels
-Art. 6
-Geltungsbereich
+###### Art. 4 Ausnahmen
 
-Die Bestimmungen dieses Abschnittes gelten für Verkaufsgeschäfte des Detailhandels. Apotheken können zur Aufrechterhaltung des
-Notfalldienstes ausserhalb der ordentlichen Ladenöffnungszeiten offengehalten werden.
+<sup>1</sup> An öffentlichen Ruhetagen sind erlaubt:
 
-Art. 7 4)
-Offenhalten an Werktagen
-1 Die Verkaufsgeschäfte dürfen an Werktagen im Sommer von 5 Uhr bis 22 Uhr und im Winter von 6 Uhr bis 22 Uhr geöffnet sein.
-2 Am Abend vor einem öffentlichen Ruhetag sind die Verkaufsgeschäfte um 18 Uhr zu schliessen.
+- a) die durch die täglichen Bedürfnisse bedingten Arbeiten und Verrichtungen, deren Unterlassung nicht möglich oder nicht zumutbar ist
+- b) Hilfeleistungen und Arbeiten bei Naturereignissen, Bränden, Unfällen und ähnlichen Vorkommnissen
+- c) landwirtschaftliche Arbeiten, die für die Tierhaltung erforderlich oder von der Witterung abhängig sind
+- d) unaufschiebbare Wartungs- und Reparaturarbeiten
+- e) der Betrieb der öffentlichen Dienste
 
-Art. 8 4)
-Offenhalten an öffentlichen Ruhetagen
-1 An öffentlichen Ruhetagen sind die Verkaufsgeschäfte geschlossen zu halten.
-2 Das Verbot des Offenhaltens an öffentlichen Ruhetagen gilt nicht für Betriebsarten, für welche nach dem Bundesrecht Sonntagsarbeit zulässig
-ist 5).
+<sup>2</sup> Das Volkswirtschaftsdepartement kann im Einverständnis mit der zuständigen Gemeindebehörde in besonderen Fällen weitergehende Ausnahmen gestatten. \*
 
-Art. 9 6)
-Art. 10 6)
-Art. 11 4)
-Befugnisse der Gemeinden
+###### Art. 5 Vorbehalt weiterer Vorschriften
 
-Der zuständigen Gemeindebehörde bleibt es freigestellt
-a)
+<sup>1</sup> Weitere gesetzliche Bestimmungen über die Sonntagsruhe, insbesondere in der Gesetzgebung über das Gastwirtschaftsgewerbe, die Jagd und die Fischerei, bleiben vorbehalten.
 
-den Ladenschluss an Abenden vor öffentlichen Ruhetagen, ausgenommen an Abenden vor einem hohen Feiertag, um höchstens zwei
-Stunden hinauszuschieben;
+# 2 Öffnungszeiten der Verkaufsgeschäfte des Detailhandels
 
-b) jährlich voraussetzungslos zwei Sonntagsverkäufe zu bewilligen (ausgenommen an hohen Feiertagen);
-c)
+###### Art. 6 Geltungsbereich
 
-im Rahmen des eidgenössischen Arbeitsgesetzes 7) weitere Ausnahmen, namentlich Sonntagsverkäufe bei nachgewiesenem dringenden
-Bedürfnis, zu bewilligen.
+<sup>1</sup> Die Bestimmungen dieses Abschnittes gelten für Verkaufsgeschäfte des Detailhandels. Apotheken können zur Aufrechterhaltung des Notfalldienstes ausserhalb der ordentlichen Ladenöffnungszeiten offengehalten werden.
 
-III. Vollzugs-, Straf- und Schlussbestimmungen
-Art. 12
-Vollzug
-1 Der Vollzug dieses Gesetzes obliegt dem Volkswirtschaftsdepartement 2). Die unmittelbare Aufsicht über die Einhaltung der Vorschriften ist
+###### Art. 7 \* Offenhalten an Werktagen
 
-den Gemeinden übertragen.
-2 Der Regierungsrat ist zuständig für den Erlass von Vollzugsbestimmungen.
+<sup>1</sup> Die Verkaufsgeschäfte dürfen an Werktagen im Sommer von 5 Uhr bis 22 Uhr und im Winter von 6 Uhr bis 22 Uhr geöffnet sein.
 
-Art. 13
-Strafbestimmungen
-1 Übertretungen der Vorschriften dieses Gesetzes oder der Vollzugsbestimmungen werden mit Haft oder Busse bestraft. In besonders leichten
+<sup>2</sup> Am Abend vor einem öffentlichen Ruhetag sind die Verkaufsgeschäfte um 18 Uhr zu schliessen.
 
-Fällen kann eine Verwarnung ausgesprochen werden.
-2 Der Gemeinderat ahndet Übertretungen der Vorschriften dieses Gesetzes oder der Vollzugsbestimmungen innerhalb seiner Kompetenz;
+###### Art. 8 \* Offenhalten an öffentlichen Ruhetagen
 
-schwere Fälle überweist er der zuständigen kantonalen Behörde 1). Diese entscheidet endgültig, ob ein schwerer Fall vorliegt.
-Art. 14
-Schlussbestimmungen
-1 Dieses Gesetz tritt mit der Annahme durch das Volk in Kraft. 3) Es ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung
+<sup>1</sup> An öffentlichen Ruhetagen sind die Verkaufsgeschäfte geschlossen zu halten.
 
-aufzunehmen.
-2 Das Gesetz betreffend die öffentlichen Ruhetage und den Ladenschluss (Ruhetagsgesetz) vom 28. Januar 1920 wird aufgehoben.
+<sup>2</sup> Das Verbot des Offenhaltens an öffentlichen Ruhetagen gilt nicht für Betriebsarten, für welche nach dem Bundesrecht Sonntagsarbeit zulässig ist[^2].
 
-Fussnoten:
-Amtsblatt 1978, S. 155; Rechtsbuch 1964, Nr. 187
-1) SHR 822.101, § 13.
-2) Fassung gemäss V vom 14. Dezember 1999, in Kraft getreten am 1. Januar
-2000 (Amtsblatt 1999, S. 1833).
-3) In Kraft getreten am 26. Februar 1978 (Amtsblatt 1978, S. 155).
-4) Fassung gemäss G vom 22. März 1999, in Kraft getreten am 1. Juli 1999
-(Amtsblatt 1999, S. 909).
-5) Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel
-(Arbeitsgesetz) vom 13. März 1964 (SR 822.11) und Verordnung II zum
-Arbeitsgesetz vom 14. Januar 1966 (SR 822.112).
-6) Aufgehoben durch G vom 22. März 1999, in Kraft getreten am 1. Juli 1999
-(Amtsblatt 1999, S. 909).
-7) SR 822.11.
+###### Art. 9–10 \* …
+
+###### Art. 11 \* Befugnisse der Gemeinden
+
+<sup>1</sup> Der zuständigen Gemeindebehörde bleibt es freigestellt:
+
+- a) den Ladenschluss an Abenden vor öffentlichen Ruhetagen, ausgenommen an Abenden vor einem hohen Feiertag, um höchstens zwei Stunden hinauszuschieben
+- b) jährlich voraussetzungslos zwei Sonntagsverkäufe zu bewilligen (ausgenommen an hohen Feiertagen)
+- c) im Rahmen des eidgenössischen Arbeitsgesetzes[^3] weitere Ausnahmen, namentlich Sonntagsverkäufe bei nachgewiesenem dringenden Bedürfnis, zu bewilligen
+
+# 3 Vollzugs-, Straf- und Schlussbestimmungen
+
+###### Art. 12 Vollzug
+
+<sup>1</sup> Der Vollzug dieses Gesetzes obliegt dem Volkswirtschaftsdepartement. Die unmittelbare Aufsicht über die Einhaltung der Vorschriften ist den Gemeinden übertragen. \*
+
+<sup>2</sup> Der Regierungsrat ist zuständig für den Erlass von Vollzugsbestimmungen.
+
+###### Art. 13 Strafbestimmungen
+
+<sup>1</sup> Übertretungen der Vorschriften dieses Gesetzes oder der Vollzugsbestimmungen werden mit Busse bestraft. In besonders leichten Fällen kann eine Verwarnung ausgesprochen werden. \*
+
+<sup>2</sup> Der Gemeinderat ahndet Übertretungen der Vorschriften dieses Gesetzes oder der Vollzugsbestimmungen innerhalb seiner Kompetenz; schwere Fälle überweist er der zuständigen kantonalen Behörde[^4]. Diese entscheidet endgültig, ob ein schwerer Fall vorliegt.
+
+###### Art. 14 Schlussbestimmungen
+
+<sup>1</sup> Dieses Gesetz tritt mit der Annahme durch das Volk in Kraft[^5]. Es ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
+
+<sup>2</sup> Das Gesetz betreffend die öffentlichen Ruhetage und den Ladenschluss (Ruhetagsgesetz) vom 28. Januar 1920 wird aufgehoben.
+
+Abl. 1978, S. 155
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 05.12.1977 | 26.02.1978 | Erlass | Erstfassung | Abl. 1978, S. 155 |
+| 22.03.1999 | 01.07.1999 | Art. 3 Abs. 2, c) | geändert | Abl. 1999, S. 909 |
+| 22.03.1999 | 01.07.1999 | Art. 7 | totalrevidiert | Abl. 1999, S. 909 |
+| 22.03.1999 | 01.07.1999 | Art. 8 | totalrevidiert | Abl. 1999, S. 909 |
+| 22.03.1999 | 01.07.1999 | Art. 9 | aufgehoben | Abl. 1999, S. 909 |
+| 22.03.1999 | 01.07.1999 | Art. 10 | aufgehoben | Abl. 1999, S. 909 |
+| 22.03.1999 | 01.07.1999 | Art. 11 | totalrevidiert | Abl. 1999, S. 909 |
+| 14.12.1999 | 01.01.2000 | Art. 4 Abs. 2 | geändert | Abl. 1999, S. 1833 |
+| 14.12.1999 | 01.01.2000 | Art. 12 Abs. 1 | geändert | Abl. 1999, S. 1833 |
+| 03.07.2006 | 01.01.2007 | Art. 13 Abs. 1 | geändert | Abl. 2006, S. 913, S. 1545 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 05.12.1977 | 26.02.1978 | Erstfassung | Abl. 1978, S. 155 |
+| Art. 3 Abs. 2, c) | 22.03.1999 | 01.07.1999 | geändert | Abl. 1999, S. 909 |
+| Art. 4 Abs. 2 | 14.12.1999 | 01.01.2000 | geändert | Abl. 1999, S. 1833 |
+| Art. 7 | 22.03.1999 | 01.07.1999 | totalrevidiert | Abl. 1999, S. 909 |
+| Art. 8 | 22.03.1999 | 01.07.1999 | totalrevidiert | Abl. 1999, S. 909 |
+| Art. 9 | 22.03.1999 | 01.07.1999 | aufgehoben | Abl. 1999, S. 909 |
+| Art. 10 | 22.03.1999 | 01.07.1999 | aufgehoben | Abl. 1999, S. 909 |
+| Art. 11 | 22.03.1999 | 01.07.1999 | totalrevidiert | Abl. 1999, S. 909 |
+| Art. 12 Abs. 1 | 14.12.1999 | 01.01.2000 | geändert | Abl. 1999, S. 1833 |
+| Art. 13 Abs. 1 | 03.07.2006 | 01.01.2007 | geändert | Abl. 2006, S. 913, S. 1545 |
+
+[^1]: SHR 822.101, § 13.
+[^2]: Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz) vom 13. März 1964 (SR 822.11) und Verordnung II zum Arbeitsgesetz vom 14. Januar 1966 (SR 822.112).
+[^3]: SR 822.11.
+[^4]: SHR 822.101, § 1.
+[^5]: In Kraft getreten am 26. Februar 1978 (Amtsblatt 1978, S. 155).
