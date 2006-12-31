@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "213.221"
 title: "Loi sur le recouvrement et l'avance des contributions d'entretien"
 lang: "fr"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/61036/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/61037/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11549"
 format: "pdf"
 ---
@@ -18,8 +18,9 @@ Loi
 sur le recouvrement et l'avance
 des contributions d'entretien (LRACE)
 
-Etat en
-janvier 2000
+Etat au
+er
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 290 et 293 du code civil suisse1);
@@ -65,7 +66,6 @@ a) les contributions d'entretien allouées en cas de divorce (art. 125 et 133 CC
 de séparation de corps (art. 118 CC), de mesures provisoires (art. 137 CC),
 de mesures protectrices de l'union conjugale (art. 173 et 176 CC) ou en
 application de l'article 295 CC;
-
 RLN VII 54
 1)
 RS 210
@@ -76,12 +76,15 @@ Teneur selon L du 30 septembre 1991 (RLN XVI 72), avec effet au 1er avril 1992
 4)
 Teneur selon L du 30 janvier 1991 (RLN XV 465)
 5)
-Teneur selon L du 5 octobre 1987 (RLN XIII 205) et L du 17 novembre 1999 (FO 1999 N° 92)
+Teneur selon L du 5 octobre 1987 (RLN XIII 205), L du 17 novembre 1999 (FO 1999 N° 92)
+et L du 31 octobre 2006 (FO 2006 N° 85)
 
 1
 
 213.221
-b) les contributions d'entretien dues aux enfants en vertu des articles 276 et
+b) les contributions d’entretien allouées en cas de dissolution judiciaire du
+partenariat enregistré fédéral;
+c) les contributions d'entretien dues aux enfants en vertu des articles 276 et
 suivants CC et qui sont fondées sur une décision de l'autorité compétente
 ou sur une promesse juridiquement valable.
 Art. 6 L'Etat est subrogé au créancier jusqu'à concurrence des avances
@@ -120,7 +123,6 @@ exécution
 
 Le Conseil d'Etat est chargé de pourvoir, s'il y a lieu, après les
 formalités du référendum, à la promulgation et à l'exécution de la présente loi.
-
 Loi promulguée par le Conseil d'Etat le 8 août 1978.
 
 6)
