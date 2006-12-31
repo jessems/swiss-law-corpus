@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "494.310"
 title: "Verordnung zum Gesetz über die Förderung der Kultur"
 lang: "it"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/46169/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/46170/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8643"
 format: "pdf"
 ---
@@ -16,16 +16,16 @@ I.
 Art.
 
 Disposizioni generali
-1
+1 2
 
 Competenze
 
-1 In seno al Dipartimento dell'educazione, della cultura e della protezione dell'ambiente (Dipartimento) l'esecuzione della
+1 In seno al Dipartimento dell'educazione, cultura e protezione dell'ambiente (Dipartimento) l'esecuzione della LPCult
 
-LPCult spetta all'incaricato per questioni culturali e dei mass media.
-2 L'incaricato cura il contatto con le istituzioni e le associazioni che operano nel campo della cultura, della conservazione
+spetta all'Ufficio della cultura.
+2 L'Ufficio cura il contatto con le istituzioni e le associazioni che operano nel campo della cultura, della conservazione e
 
-e promozione delle lingue nonché della ricerca culturale e coordina compiti in comune con le diverse istituzioni culturali
+promozione delle lingue nonché della ricerca culturale e coordina compiti in comune con le diverse istituzioni culturali
 cantonali.
 Art.
 
@@ -164,10 +164,10 @@ formazione è prolungata.
 3 L'entità di una borsa di studio ammonta al massimo a 20 000 franchi l'anno.
 4 Valgono inoltre per analogia le disposizioni in merito all'assegnazione di borse di studio dell'ordinanza sulla tutela delle
 
-belle arti da parte della Confederazione del 29 settembre 1924 2 .
+belle arti da parte della Confederazione del 29 settembre 1924 3 .
 5 Per formazioni, che risultano avere diritto a sussidio in virtù dell'articolo 1 della legge sui prestiti e le borse di studio del
 
-Cantone dei Grigioni del 1o marzo 1959 3 , non sono vengono assegnate borse di studio nell'ambito di questo concorso.
+Cantone dei Grigioni del 1o marzo 1959 4 , non sono vengono assegnate borse di studio nell'ambito di questo concorso.
 Art.
 
 9
@@ -283,7 +283,7 @@ Art.
 Entrata in vigore
 
 L'ordinanza entra in vigore il 1o gennaio 1998 unitamente alla legge sulla promozione della cultura del 28 settembre
-1997 4 .
+1997 5 .
 Note finali
 1
 
@@ -291,12 +291,16 @@ CSC 494.300
 
 2
 
-RS 442.11
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4289; entrato in vigore il 1° gen. 2007
 
 3
 
-CSC 450.200
+RS 442.11
 
 4
+
+CSC 450.200
+
+5
 
 Entrata in vigore con effetto retroattivo al 1o gen. 1998 tramite DG del 12 gen. 1998
