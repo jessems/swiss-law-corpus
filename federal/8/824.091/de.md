@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2136_2136_2136"
 title: "Verordnung vom 22. Mai 1996 betreffend die Übertragung von Vollzugsaufgaben des Zivildienstes auf Dritte (ZDUeV)"
 short: "ZDUeV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2136_2136_2136/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2136_2136_2136-20040101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2136_2136_2136/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2136_2136_2136-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Zivildienstes auf Dritte
 824.091
 
 (ZDUeV)
-vom 22. Mai 1996 (Stand am 22. Dezember 2003)
+vom 22. Mai 1996 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 79 des Zivildienstgesetzes vom 6. Oktober 19951 (ZDG),
@@ -155,12 +155,12 @@ Aufgehoben durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 4855).
 
 824.091
 
-2 Sie befolgen die Regeln des Verwaltungsverfahrensgesetzes8.
-3 Die Vollzugsstelle erhält eine Kopie jeder Verfügung.
-4 Gegen Verfügungen der Vollzugsbeauftragten kann bei der Rekurskommission des
+2 Sie befolgen die Regeln des Verwaltungsverfahrensgesetzes vom 20. Dezember
 
-Eidgenössischen Volkswirtschaftsdepartementes (Rekurskommission) Beschwerde
-erhoben werden. Die Vollzugsstelle ist zur Beschwerde berechtigt.
+19688.
+3 Die Vollzugsstelle erhält eine Kopie jeder Verfügung.
+4 ...9
+
 Art. 8
 
 Weisungsrecht
@@ -196,25 +196,30 @@ Haftung
 
 1 Auf Schäden, welche die Vollzugsbeauftragten sowie ihre Organe und Angestell-
 
-ten in Ausübung ihrer amtlichen Tätigkeit verursachen, ist das Verantwortlichkeitsgesetz9 anwendbar.
+ten in Ausübung ihrer amtlichen Tätigkeit verursachen, ist das Verantwortlichkeitsgesetz vom 14. März 195810 anwendbar.
 2 Geschädigte melden ihre Ansprüche der Vollzugsstelle zuhanden des Eidgenössi-
 
 schen Finanzdepartementes.
-Art. 1210
+Art. 12
 
 Schlichtung von Differenzen
 
 Das Eidgenössische Volkswirtschaftsdepartement entscheidet Differenzen zwischen
-den Vertragsparteien auf Antrag einer Partei mittels Verfügung. Diese unterliegt der
-Beschwerde an die Rekurskommission.
-
+den Vertragsparteien auf Antrag einer Partei mittels Verfügung. ...11
 8
 9
+
 10
+11
 
 SR 172.021
+Aufgehoben durch Ziff. II 89 der V vom 8. Nov. 2006 über die Anpassung von
+Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege,
+mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
 SR 170.32
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 4855).
+Zweiter Satz aufgehoben durch Ziff. II 89 der V vom 8. Nov. 2006 über die Anpassung
+von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung
+seit 1. Jan. 2007 (AS 2006 4705).
 
 3
 
