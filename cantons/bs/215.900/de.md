@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "215.900"
 title: "Regierungsratsbeschluss betreffend Allgemeinverbindlicherklärung von Bestimmungen des Gesamtarbeitsvertrages (GAV) für das Gipsergewerbe im Kanton Basel-Stadt"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/14939/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/14942/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3548"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Vom Eidgenössischen Volkswirtschaftsdepartement genehmigt am 9. 12. 2004.
 SR 221.215.311.
 
 1
-1. 1. 2005 69
+1. 5. 2007 76
 
 215.900
 
@@ -119,7 +119,7 @@ Art. 27 Lohnzuschläge
 Der Gesamtarbeitsvertrag, der hier nicht abgedruckt wird, kann beim Wirtschafts- und Sozialdepartement, Amt für Wirtschaft und Arbeit, Abteilung Einigungsamt, eingesehen werden.
 
 3
-1. 1. 2005 69
+1. 5. 2007 76
 
 215.900
 
@@ -151,3 +151,113 @@ Art. 50 Schwarzarbeit
 50.1; 50.2; 50.4
 
 4
+
+Gesamtarbeitsvertrag: Gipsergewerbe
+
+215.900
+
+Nachträge
+Regierungsratsbeschluss betreffend Allgemeinverbindlicherklärung von Bestimmungen des Nachtrages 1
+zum Gesamtarbeitsvertrag (GAV) für das Gipsergewerbe im
+Kanton Basel-Stadt
+Vom 24. Oktober 2006
+Der Regierungsrat des Kantons Basel-Stadt, gestützt auf Art. 7
+Abs. 2 des Bundesgesetzes über die Allgemeinverbindlicherklärung
+von Gesamtarbeitsverträgen vom 28. September 19561), beschliesst:
+Gegenstand
+§ 1. Die im Anhang wiedergegebenen Bestimmungen des Nachtrages 1 vom 8. Juni 2006 zum Gesamtarbeitsvertrag (GAV) für das Gipsergewerbe im Kanton Basel-Stadt vom 17. März 2004 werden allgemeinverbindlich erklärt.
+Bereits gewährte Lohnerhöhungen
+§ 2. Arbeitgeberinnen und Arbeitgeber, die seit dem 1. Januar 2006
+ihren Arbeitnehmenden eine allgemeine Lohnerhöhung gewährt
+haben, können diese an die Lohnerhöhung nach Ziff. 1 des Nachtrages
+1 anrechnen.
+Geltungsdauer
+§ 3. Dieser Beschluss ist zu publizieren; er wird am 1. Januar 2007
+wirksam2) und gilt bis zum 31. März 20073).
+
+1)
+
+SR 221.215.311.
+Das Eidgenössische Volkswirtschaftsdepartement EVD hat am 20. November
+2006 diesem Beschluss die Bundesgenehmigung erteilt.
+3)
+Mit RRB vom 6. 3. 2007 (wirksam seit 1. 4. 2007) wurde die Geltungsdauer bis
+30. 9. 2009 verlängert.
+2)
+
+5
+1. 5. 2007 76
+
+215.900
+
+Obligationenrecht: Spezielle Erlasse
+
+Anhang
+Nachtrag 1
+zum Gesamtarbeitsvertrag (GAV) für das Gipsergewerbe im Kanton
+Basel-Stadt
+zwischen
+dem Gipsermeisterverband Basel-Stadt
+einerseits
+sowie
+der Gewerkschaft Gewerkschaft Unia
+anderseits
+Per 1. Juni 2006, abgeschlossen am 8. Juni 2006
+Allgemeinverbindlich erklärte Bestimmungen
+1. Lohnanpassung
+Die Effektivlöhne der dem GAV unterstellten, voll leistungsfähigen
+Arbeitnehmer werden (...) generell wie folgt angehoben:
+pro Stunde pro Monat
+a) Vorarbeiter smgv . . . . . . . . . . . . . . . . . .
+b) Gelernte Berufsarbeiter ab 2 Jahren
+Berufserfahrung
+c) Lehrabgänger im 2. Jahr . . . . . . . . . . . .
+d) Lehrabgänger im 1. Jahr . . . . . . . . . . . .
+e) Berufsarbeiter . . . . . . . . . . . . . . . . . . . .
+f) Gipser mit Attest im 2. Jahr . . . . . . . . . .
+g) Gipser mit Attest im 1. Jahr . . . . . . . . . .
+h) Hilfsarbeiter . . . . . . . . . . . . . . . . . . . . . .
+i) Lehrling im 1. Lehrjahr . . . . . . . . . . . . .
+j) Lehrling im 2. Lehrjahr . . . . . . . . . . . . .
+k) Lehrling im 3. Lehrjahr . . . . . . . . . . . . .
+l) Attestlehrling im 1. Lehrjahr . . . . . . . .
+m) Attestlehrling im 2. Lehrjahr . . . . . . . .
+
+CHF –.33
+
+CHF 60.00
+
+CHF –.33
+CHF –.30
+CHF –.28
+CHF –.30
+CHF –.28
+CHF –.27
+CHF –.27
+CHF –.––
+CHF –.––
+CHF –.––
+CHF –.––
+CHF –.––
+
+CHF 60.00
+CHF 54.20
+CHF 50.80
+CHF 54.20
+CHF 50.80
+CHF 48.60
+CHF 48.60
+CHF ––.––
+CHF ––.––
+CHF ––.––
+CHF ––.––
+CHF ––.––
+
+5. Samstagsarbeit
+Art. 31.5.1 heisst neu:
+Als Arbeitstage gelten alle Werktage von Montag bis Freitag
+(Fünftagewoche). An Samstagen wird nicht gearbeitet. In dringenden,
+begründeten Fällen ist Samstagsarbeit möglich. In diesem Fall ist die
+Paritätische Kommission bis spätestens Freitag, 12.00 Uhr mit vorgedrucktem Formular schriftlich in Kenntnis zu setzen.
+
+6
