@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Ordonnance du 28 juin 2000 sur l'aménagement du territoire (OAT)"
 short: "OAT"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20040101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’aménagement du territoire
 700.1
 
 (OAT)
-du 28 juin 2000 (Etat le 22 décembre 2003)
+du 28 juin 2000 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 22 juin 1979 sur l’aménagement du territoire (LAT)1;
@@ -44,8 +44,8 @@ conceptions et des plans sectoriels ainsi que les études de base qui les préc�
 
 b.
 
-élaborent ou réalisent des projets de construction ou de transformation de bâtiments, d’ouvrages ou d’installations publics ou d’intérêt public ou utilisent
-de telles constructions ou installations;
+élaborent ou réalisent des projets de construction ou de transformation de
+bâtiments, d’ouvrages ou d’installations publics ou d’intérêt public ou utilisent de telles constructions ou installations;
 
 c.
 
@@ -192,9 +192,9 @@ Art. 6
 
 Forme
 
-1 Le plan directeur se présente sous la forme d’une carte et d’un texte liés par un sys-
+1 Le plan directeur se présente sous la forme d’une carte et d’un texte liés par un
 
-tème de renvois réciproques.
+système de renvois réciproques.
 2 La carte donne une vue d’ensemble de tous les domaines sectoriels et présente les
 
 projets relevant du plan directeur, dans leur contexte spatial. En règle générale, elle
@@ -420,7 +420,8 @@ adaptations et les études de base nécessaires en étroite collaboration avec l
 fédéral. Ce faisant, il tient compte de la planification directrice des cantons.
 2 L’office fédéral prête ses bons offices en cas de divergences de vues entre les ser-
 
-vices fédéraux ou entre la Confédération et les cantons. Il établit à l’intention du département qui présente la proposition si les conditions sont réunies pour que la plani-
+vices fédéraux ou entre la Confédération et les cantons. Il établit à l’intention du
+département qui présente la proposition si les conditions sont réunies pour que la
 
 6
 
@@ -428,8 +429,8 @@ vices fédéraux ou entre la Confédération et les cantons. Il établit à l’
 
 Ordonnance
 
-fication en question puisse être adoptée en tant que conception ou plan sectoriel au
-sens de l’art. 13 LAT.
+planification en question puisse être adoptée en tant que conception ou plan sectoriel
+au sens de l’art. 13 LAT.
 3 Le service fédéral compétent et l’office fédéral mettent conjointement à disposition
 
 les ressources financières et humaines nécessaires à ces travaux selon une clé de répartition à fixer cas par cas.
@@ -546,7 +547,8 @@ Relations entre les plans sectoriels et les plans directeurs cantonaux
 
 1 Les dispositions d’un plan sectoriel qui se rapportent à la réalisation d’un projet
 
-concret sont contraignantes pour les cantons si la Confédération les a arrêtées en vertu des compétences que la constitution et la loi lui confèrent dans le domaine en
+concret sont contraignantes pour les cantons si la Confédération les a arrêtées en
+vertu des compétences que la constitution et la loi lui confèrent dans le domaine en
 question.
 8
 
@@ -810,7 +812,7 @@ pourra subsister à long terme que grâce au revenu complémentaire ainsi obtenu
 
 12
 
-Nouvelle teneur selon le ch. III de l'O du 26 nov. 2003, en vigueur depuis le
+Nouvelle teneur selon le ch. III de l’O du 26 nov. 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 4873).
 
 700.1
@@ -862,6 +864,12 @@ voie législative, les exigences à respecter lors de la délimitation de zones 
 l’art. 16a, al. 3, LAT; à cet égard, les buts et les principes énoncés aux art. 1 et 3
 LAT sont déterminants.
 
+13
+
+700.1
+
+Aménagement national, régional et local du territoire
+
 Section 4
 Exceptions pour les constructions et installations hors de la zone à bâtir
 Art. 39
@@ -872,15 +880,9 @@ caractéristiques du paysage
 
 1 Dans les territoires à habitat traditionnellement dispersé qui sont désignés dans le
 plan directeur cantonal et dans lesquels, compte tenu du développement spatial souhaité, l’habitat permanent doit être renforcé, les cantons peuvent autoriser, au titre de
-
-13
-
-700.1
-
-Aménagement national, régional et local du territoire
-
 constructions dont l’implantation est imposée par leur destination (art. 24, let. a,
 LAT):
+
 a.
 
 les changements d’affectation, à des fins d’habitation sans rapport avec
@@ -917,6 +919,8 @@ si le plan directeur cantonal définit les critères permettant de juger si les 
 
 3 Des autorisations ne peuvent être délivrées sur la base du présent art. que:
 
+14
+
 a.
 
 si la construction n’est plus nécessaire à son usage antérieur;
@@ -935,6 +939,10 @@ si tout au plus une légère extension des équipements existants est nécessair
 et si tous les coûts supplémentaires d’infrastructure occasionnés par le changement complet d’affectation de la construction ou de l’installation sont à la
 charge du propriétaire;
 
+700.1
+
+Ordonnance
+
 e.
 
 si l’exploitation agricole de la surface restante et des parcelles limitrophes
@@ -952,13 +960,7 @@ Activités accessoires non agricoles (art. 24b LAT)
 
 cessaires à l’agriculture, une activité accessoire non agricole proche de l’exploitation
 est réservée exclusivement aux entreprises agricoles telles qu’elles sont définies par
-le droit fédéral à l’art. 7 de la loi fédérale du 4 octobre 1991 sur le droit foncier ru14
-
-700.1
-
-Ordonnance
-
-ral3. La survie de l’entreprise doit dépendre du revenu complémentaire qui sera ainsi
+le droit fédéral à l’art. 7 de la loi fédérale du 4 octobre 1991 sur le droit foncier rural3. La survie de l’entreprise doit dépendre du revenu complémentaire qui sera ainsi
 obtenu. Le requérant doit le prouver par un concept de gestion.
 2 L’activité accessoire non agricole est réputée proche de l’exploitation:
 
@@ -992,14 +994,27 @@ Champ d’application de l’art. 24c LAT
 
 L’art. 24c LAT est applicable aux constructions et installations qui ont été érigées ou
 transformées conformément au droit matériel en vigueur à l’époque, mais qui sont
-devenues contraires à l’affectation de la zone à la suite d’une modification de la législation ou des plans d’aménagement.
+devenues contraires à l’affectation de la zone à la suite d’une modification de la
+législation ou des plans d’aménagement.
 Art. 42
 
 Modifications apportées aux constructions et installations devenues
 contraires à l’affectation de la zone
 
 1 Les constructions et installations pour lesquelles l’art. 24c LAT est applicable peuvent faire l’objet de modifications si l’identité de la construction ou de l’installation
-et de ses abords est respectée pour l’essentiel. Sont admises les améliorations de nature esthétique.
+et de ses abords est respectée pour l’essentiel. Sont admises les améliorations de
+nature esthétique.
+
+3
+
+RS 211.412.11
+
+15
+
+700.1
+
+Aménagement national, régional et local du territoire
+
 2 Le moment déterminant pour l’appréciation du respect de l’identité est l’état de la
 
 construction ou de l’installation au moment de la modification de la législation ou
@@ -1010,18 +1025,9 @@ tée pour l’essentiel est à examiner en fonction de l’ensemble des circonst
 n’est en tout cas plus respectée:
 a.
 
-3
-
 lorsque la surface utilisée pour un usage non conforme à l’affectation de la
 zone est agrandie de plus de 30 %, les agrandissements effectués à l’intérieur
 du volume bâti existant comptant pour moitié; ou
-RS 211.412.11
-
-15
-
-700.1
-
-Aménagement national, régional et local du territoire
 
 b.
 
@@ -1059,6 +1065,11 @@ contraires à l’affectation de la zone (art. 37a LAT)
 
 lations artisanales ou commerciales devenues contraires à l’affectation de la zone
 peuvent être autorisés:
+
+4
+
+16
+
 a.
 
 si la construction ou l’installation a été érigée ou transformée légalement;
@@ -1075,6 +1086,13 @@ d.
 
 si tout au plus une légère extension des équipements existants est nécessaire;
 
+Introduit par le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er juillet 2003
+(RO 2003 1489).
+
+700.1
+
+Ordonnance
+
 e.
 
 si tous les coûts supplémentaires d’infrastructure occasionnés par le changement d’affectation de la construction ou de l’installation sont à la charge
@@ -1089,18 +1107,6 @@ pas.
 
 agrandie de 30 %, les agrandissements effectués à l’intérieur du volume bâti existant
 comptant pour moitié.
-
-4
-
-16
-
-Introduit par le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er juillet 2003
-(RO 2003 1489).
-
-700.1
-
-Ordonnance
-
 3 Si l’agrandissement de la surface utilisée pour un usage non conforme à l’affec-
 
 tation de la zone en dehors du volume bâti existant excède 100 m2, il ne pourra être
@@ -1147,7 +1153,12 @@ Observation du territoire
 de l’application des prescriptions sur les constructions hors zone à bâtir.
 2 Les cantons transmettent à l’office fédéral les informations nécessaires à cet effet.
 
+17
+
+700.1
 Art. 46
+
+Aménagement national, régional et local du territoire
 
 Communication par les cantons des modifications de plans
 d’affectation
@@ -1156,13 +1167,7 @@ Les cantons communiquent en temps utile à l’office fédéral les modification
 plans d’affectation qui réduisent les surfaces d’assolement de plus de trois hectares
 ou qui portent atteinte à des paysages, à des biotopes ou à des sites d’importance
 nationale.
-
-17
-
-700.1
 Art. 47
-
-Aménagement national, régional et local du territoire
 
 Rapport à l’intention de l’autorité cantonale chargée de l’approbation
 des plans
@@ -1195,43 +1200,44 @@ territoire dans les cantons.
 3 Il dirige l’organisme de coordination de la Confédération institué par le Conseil
 
 fédéral.
-4 Il peut former recours de droit administratif conformément à l’art. 34, al. 1, LAT.
+4 Il a qualité pour recourir devant le Tribunal fédéral en matière d’aménagement du
 
+territoire conformément aux dispositions générales de la procédure fédérale.5
 Art. 49
 
 Coordination des procédures
 
 L’obligation de coordonner les procédures découlant de l’art. 4a de l’ordonnance du
-4 octobre 1993 sur le droit foncier rural5 incombe par analogie à l’autorité cantonale
+4 octobre 1993 sur le droit foncier rural6 incombe par analogie à l’autorité cantonale
 compétente en matière de construction hors de la zone à bâtir (art. 25, al. 2, LAT)
-lorsque celle-ci ne peut exclure la nécessité d’une exception à l’interdiction de partage matériel ou de morcellement au sens de l’art. 60 de la loi fédérale du 4 octobre
-1991 sur le droit foncier rural6 ou d’une décision constatant la non-soumission du
-bien-fonds concerné à cette loi.
-Art. 50
-
-Abrogation du droit en vigueur
-
-L’ordonnance du 2 octobre 1989 sur l’aménagement du territoire7 est abrogée.
-
 5
+
 6
-7
 
 18
 
+Nouvelle teneur selon le ch. II 57 de l'O du 8 nov. 2006 portant adaptation d'ordonnances
+du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
+1er janv. 2007 (RO 2006 4705).
 RS 211.412.110
-RS 211.412.11
-[RO 1989 1985, 1996 1534]
 
 700.1
 
 Ordonnance
 
+lorsque celle-ci ne peut exclure la nécessité d’une exception à l’interdiction de partage matériel ou de morcellement au sens de l’art. 60 de la loi fédérale du 4 octobre
+1991 sur le droit foncier rural7 ou d’une décision constatant la non-soumission du
+bien-fonds concerné à cette loi.
+Art. 50
+
+Abrogation du droit en vigueur
+
+L’ordonnance du 2 octobre 1989 sur l’aménagement du territoire8 est abrogée.
 Art. 51
 
 Modification du droit en vigueur
 
-L’ordonnance du 4 octobre 1993 sur le droit foncier rural8 est modifiée comme suit:
+L’ordonnance du 4 octobre 1993 sur le droit foncier rural9 est modifiée comme suit:
 Titre précédant l’art. 4a
 ...
 Art. 4a
@@ -1246,7 +1252,7 @@ Dispositions transitoires
 
 1 Les procédures en cours au moment de l’entrée en vigueur de la présente ordon-
 
-nance et de la modification du 20 mars 19989 de la loi fédérale sur l’aménagement
+nance et de la modification du 20 mars 199810 de la loi fédérale sur l’aménagement
 du territoire sont soumises au nouveau droit.
 2 Les procédures de recours pendantes sont régies par l’ancien droit, sauf si le nou-
 
@@ -1257,10 +1263,15 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er septembre 2000.
 
+7
 8
 9
+10
 
-RS 211.412.110. Les dispositions mentionnées ci-dessous sont insérées dans ladite ordonnance.
+RS 211.412.11
+[RO 1989 1985, 1996 1534]
+RS 211.412.110. Les dispositions mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
 RO 2000 2042
 
 19
