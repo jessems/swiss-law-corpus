@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "842.1.13"
 title: "Verordnung über die Versicherten mit Anspruch auf Verbilligung der Krankenkassenprämien"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/23889/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/23890/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5390"
 format: "pdf"
 ---
 
 842.1.13
 Verordnung
-vom 10. Januar 2006
+vom 9. Januar 2007
 
 über die Versicherten mit Anspruch auf Verbilligung der
 Krankenkassenprämien
@@ -26,9 +26,9 @@ Ergänzungsleistungen
 zur
 Alters-,
 Hinterlassenenund
-Invalidenversicherung (ELG) in seiner Fassung vom 20. Juni 1997 und auf
-die Verordnung vom 15. Januar 1971 zu diesem Bundesgesetz (ELV);
-auf Antrag der Gesundheits- und Sozialfürsorgedirektion,
+Invalidenversicherung (ELG) in seiner Fassung vom 20. Juni 1997, und
+auf die Verordnung vom 15. Januar 1971 zu diesem Bundesgesetz (ELV);
+auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
 Art. 1
@@ -73,14 +73,14 @@ deren anrechenbares Einkommen folgende Grenzen nicht erreicht:
 Kindern;
 – 55 400 Franken für Ehepaare.
 2
-Diese Einkommensgrenzen werden um 10 000 Franken je
+Diese Einkommensgrenzen werden um 10 300 Franken je
 unterhaltsberechtigtes Kind erhöht.
 Art. 3
 Versicherte und Familien, deren Bruttoeinkommen 150 000 Franken oder
 deren Bruttovermögenswerte 1 Million Franken übersteigen (Code 3.91),
 haben keinen Anspruch auf Prämienverbilligung.
 Art. 4
-1 Die Ansätze der Prämienverbilligung für das Jahr 2006 werden wie folgt
+1 Die Ansätze der Prämienverbilligung für das Jahr 2007 werden wie folgt
 festgesetzt:
 – 23 % der regionalen Durchschnittsprämie bei Versicherten und
 Familien, deren anrechenbares Einkommen weniger als 15 % unter der
@@ -110,7 +110,7 @@ beträgt der Ansatz der Verbilligung mindestens 50 % der regionalen
 Durchschnittsprämie.
 3 Der massgebende Betrag der Durchschnittsprämie entspricht demjenigen,
 der vom Eidgenössischen Departement des Innern in der Verordnung vom
-25. Oktober 2005 für die Berechnung der Ergänzungsleistungen zur AHV
+24. Oktober 2006 für die Berechnung der Ergänzungsleistungen zur AHV
 und IV festgelegt wurde.
 4 Die Prämienverbilligung darf nicht höher sein als die volle Nettoprämie
 für die obligatorische Krankenpflegeversicherung des Versicherten.
@@ -128,11 +128,17 @@ dieser Durchschnittsprämie.
 1
 
 Art. 6
-Die Verordnung vom 11. Januar 2005 über die Versicherten mit Anspruch
+Die Verordnung vom 10. Januar 2006 über die Versicherten mit Anspruch
 auf Verbilligung der Krankenkassenprämien (SGF 842.1.13) wird
 aufgehoben.
 Art. 7
-Diese Verordnung wird rückwirkend auf den 1. Januar 2006 in Kraft
+Diese Verordnung wird rückwirkend auf den 1. Januar 2007 in Kraft
 gesetzt.
 
 3
+
+Krankenversicherung, Prämienverbilligung – V
+
+842.1.13
+
+4
