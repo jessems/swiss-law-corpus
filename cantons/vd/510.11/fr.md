@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "510.11"
 title: "LOI sur la protection de la population"
 lang: "fr"
-version: "2005-02-01"
-source: "https://www.lexfind.ch/tolv/125776/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/125780/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22526"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 LOI
 sur la protection de la population
 (LProP)
-du 23 novembre 2004 (état: 01.02.2005)
+du 23 novembre 2004 (état: 01.01.2007)
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
@@ -582,13 +582,14 @@ En cas de carence dans l'exécution d'une mesure de protection de la population,
 le Conseil d'Etat y pourvoit aux frais du responsable.
 Art. 38
 
-Dispositions pénales
+Dispositions pénales 1
 
 1
 
 Sous réserve des dispositions fédérales, celui qui a contrevenu intentionnellement
 à celles de la présente loi ou à des décisions des autorités compétentes est puni
-d'une amende de cinquante mille francs au plus, des arrêts ou d'une amende supérieure dans les cas graves ou s'il a récidivé.
+d'une amende de cinquante mille francs au plus. Dans les cas graves ou en cas de
+récidive, le montant de l'amende peut être supérieur.
 2
 
 L'amende est de deux mille francs au plus s'il a agi par négligence.
