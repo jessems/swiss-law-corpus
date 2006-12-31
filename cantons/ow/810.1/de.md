@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "810.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/69052/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/69056/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13491"
 format: "pdf"
 ---
@@ -867,7 +867,7 @@ Strafbares Verhalten, Mitteilungspflicht
 
 Wer vorsätzlich oder fahrlässig gegen Vorschriften dieses Gesetzes oder
 gegen Vollzugsbestimmungen verstösst, wird gemäss dem Gesetz über das
-kantonale Strafrecht57 mit Haft oder Busse bestraft.
+kantonale Strafrecht57 mit Busse bestraft.58
 2
 
 Die Strafbestimmungen interkantonaler Vereinbarungen sind anwendbar,
@@ -895,11 +895,11 @@ Gesundheitsgesetz
 
 Das zuständige Departement ist befugt, die erforderlichen Kontrollen
 durchzuführen.
-Art. 54a58
+Art. 54a59
 
 Änderung bisherigen Rechts
 
-Das Gesetz über Schule und Bildung (Schulgesetz) vom 28. Mai 197859 wird
+Das Gesetz über Schule und Bildung (Schulgesetz) vom 28. Mai 197860 wird
 wie folgt geändert:
 a. Art. 57
 Aufgehoben.
@@ -911,10 +911,10 @@ Aufhebung bisherigen Rechts
 
 Mit dem Inkraftreten dieses Gesetzes werden die ihm widersprechenden
 Bestimmungen aufgehoben, insbesondere:
-a. das Gesetz betreffend das öffentliche Gesundheitswesen (Medizinalgesetz) vom 15. Mai 195560;
+a. das Gesetz betreffend das öffentliche Gesundheitswesen (Medizinalgesetz) vom 15. Mai 195561;
 b. das Gesetz über das Kantonsspital, die Kranken- und Pflegeheime
-(Spitalgesetz) vom 5. März 197261,
-c. die Verordnung über den Schulgesundheitsdienst und die Schulzahnpflege (Schulgesundheitsverordnung) vom 25. Mai 198862.63
+(Spitalgesetz) vom 5. März 197262,
+c. die Verordnung über den Schulgesundheitsdienst und die Schulzahnpflege (Schulgesundheitsverordnung) vom 25. Mai 198863.64
 Art. 56
 
 Übergangsbestimmungen
@@ -938,10 +938,10 @@ Betreibung einer Einrichtung erteilen, auch wenn die vom Gesetz
 geforderten Voraussetzungen nicht erfüllt sind.
 4
 Baubeiträge an Betagtenheime nach Art. 21 dieses Gesetzes können
-ausgerichtet werden für Bauten, die keine Beiträge aufgrund des Bundesgesetzes über die Alters- und Hinterlassenenversicherung64 erhalten haben
+ausgerichtet werden für Bauten, die keine Beiträge aufgrund des Bundesgesetzes über die Alters- und Hinterlassenenversicherung65 erhalten haben
 und nach dem 1. Januar 1990 begonnen wurden.
 
-Art. 56a65
+Art. 56a66
 
 Vorbehalt der Aufgabenteilung
 
@@ -955,11 +955,14 @@ Art. 57
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.66
-
-Gesundheitsgesetz
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.67
 
 1
+
+LB XXI, 248; geändert durch Staatsverwaltungsgesetz vom 8. Juni 1997, in Kraft seit
+1. Juli 1997 (LB XXIV, 320), Nachtrag vom 27. Mai 1999, in Kraft seit 1. Januar 2000
+
+Gesundheitsgesetz
 
 2
 3
@@ -1009,12 +1012,9 @@ Gesundheitsgesetz
 47
 48
 49
-50
 
 810.1
 
-LB XXI, 248; geändert durch Staatsverwaltungsgesetz vom 8. Juni 1997, in Kraft seit
-1. Juli 1997 (LB XXIV, 320), Nachtrag vom 27. Mai 1999, in Kraft seit 1. Januar 2000
 bzw. Art. 7 Bst. a und b, Art. 8 Bst. a und g sowie Art. 9 Abs. 1 Bst. h und i ab
 1. August 1999 (LB XXV, 251), Nachtrag vom 26. Januar 2001, in Kraft seit 1. März
 2001 bzw. Art. 8 Bst. h und Art. 10 Abs. 1 Bst. i seit 1. Februar 2001 (ABl 2001, 120),
@@ -1029,8 +1029,11 @@ seit 1. Januar 2004 (ABl 2003, 1421), Nachtrag vom 18. Dezember 2003, in Kraft s
 2005 (ABl 2004, 837), das Bevölkerungsschutzgesetz vom 22. Oktober 2004, in Kraft
 seit 1. Januar 2005 (ABl 2004, 1286), das Allgemeine Gebührengesetz vom 21. April
 2005, in Kraft seit 1. Juli 2005 (ABl 2005, 553), Nachtrag vom 22. September 2005, in
-Kraft seit 15. November 2005 (ABl 2005, 1226), und Nachtrag vom 27. Januar 2006, in
-Kraft rückwirkend seit 1. Januar 2006 (ABl 2006, 138)
+Kraft seit 15. November 2005 (ABl 2005, 1226), Nachtrag vom 27. Januar 2006, in
+Kraft rückwirkend seit 1. Januar 2006 (ABl 2006, 138), und das Einführungsgesetz zur
+Änderung des Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum
+AT StGB) vom 14. Oktober 2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249;
+ABl 2006, 1896)
 SR 832.10
 Eingefügt durch Nachtrag vom 26. Januar 2001
 GDB 101
@@ -1043,7 +1046,7 @@ Geändert durch Art. 8 Bst. b des Gesetzes über die Aufgabenteilung zwischen Ka
 und Gemeinden (Finanzpaket) vom 20. September 2001
 Eingefügt durch Nachtrag vom 29. Juni 2001
 Eingefügt durch Art. 14 des Bevölkerungsschutzgesetzes vom 22. Oktober 2004
-(Richtig: Bst. h; neu eingefügt, nicht Ersatz für bisherigen Bst. f)
+(Fassung gemäss Bereinigungsgesetz II, Anhang: Ziff. II., Gesetze, 9.; ABl 2007, 431)
 Geändert durch Art. 8 Bst. b des Gesetzes über die Aufgabenteilung zwischen Kanton
 und Gemeinden (Finanzpaket) vom 20. September 2001
 SR 818.101
@@ -1087,10 +1090,10 @@ Fassung gemäss Nachtrag vom 29. Juni 2001
 Fassung gemäss Nachtrag vom 22. September 2005
 Fassung gemäss Nachtrag vom 26. Januar 2001
 Aufgehoben durch Nachtrag vom 18. Dezember 2003
-Aufgehoben durch Nachtrag vom 25. Juni 2004
 
 Gesundheitsgesetz
 
+50
 51
 52
 53
@@ -1107,9 +1110,11 @@ Gesundheitsgesetz
 64
 65
 66
+67
 
 810.1
 
+Aufgehoben durch Nachtrag vom 25. Juni 2004
 Fassung gemäss Art. 8 Bst. e des Gesetzes über die Aufgabenteilung zwischen
 Kanton und Gemeinden (Finanzpaket) vom 20. September 2001
 SR 832.10 und 832.20
@@ -1118,6 +1123,7 @@ Fassung gemäss Nachtrag vom 27. Januar 2006
 Geändert durch Nachtrag vom 26. Januar 2001
 Aufgehoben durch Allgemeines Gebührengesetz vom 21. April 2005 (Anhang, Ziff. I.3.)
 GDB 310.1
+Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 13.)
 Eingefügt durch Nachtrag vom 29. Juni 2001
 LB XVI, 121, XX, 96, XXII, 126, XXIV, 76 und 320, XXV, 410
 LB IX, 302, XII, 334, und XIV, 32
