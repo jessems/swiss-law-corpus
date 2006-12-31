@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/57"
 title: "Ordinanza del 17 novembre 1999 sull'organizzazione del Dipartimento federale di giustizia e polizia (Org-DFGP)"
 short: "Org-DFGP"
 lang: "it"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20060401-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di giustizia e polizia
 172.213.1
 
 (Org-DFGP)
-del 17 novembre 1999 (Stato 4 aprile 2006)
+del 17 novembre 1999 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 47 capoverso 2 della legge del 21 marzo 19971
@@ -90,7 +90,7 @@ degli altri Stati europei;
 
 d.
 
-... 4
+...4
 
 e.5 ordinamento economico: il Dipartimento elabora, ove necessario d’intesa
 con il Dipartimento federale dell’economia (DFE), le basi di diritto privato
@@ -337,7 +337,7 @@ articoli 394 e 395 del Codice penale13 (CP).
 
 Nuovo testo giusta il n. I dell’O del 28 giu. 2000 (RU 2000 1849).
 Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2001 265).
-RS 311.0
+RS 311.0. Vedi ora gli art. 381 e 382.
 
 5
 
@@ -542,7 +542,8 @@ migranti con la partecipazione di tutti i servizi federali e cantonali interessa
 questo scopo dirige il relativo ufficio centrale.
 3 Fatte salve speciali disposizioni derogatorie, è il servizio federale competente in
 
-materia di documenti di legittimazione e dirige il Servizio di coordinazione nell’ambito dei documenti d’identità e di legittimazione.
+materia di documenti di legittimazione e dirige il Servizio di coordinazione
+nell’ambito dei documenti d’identità e di legittimazione.
 4 Adempie compiti in materia di polizia degli stranieri connessi alla sicurezza inter-
 
 na.
@@ -704,9 +705,22 @@ Compiti speciali
 1 L’UFM istruisce i ricorsi interposti al Consiglio federale per violazione di trattati
 
 internazionali concernenti la libera circolazione delle persone e il domicilio.
-Prepara, d’intesa con il DFAE, trattati internazionali sulla riammissione e il transito e li esegue.
+Prepara, d’intesa con il DFAE, trattati internazionali sulla riammissione e il transito nonché su partenariati in materia di migrazione e li esegue.26
 
 2
+
+26
+
+10
+
+Nuovo testo giusta il n. I 3 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze
+nel contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L
+sull’asilo, della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia
+e per i superstiti, in vigore dal 1° gen. 2007 (RU 2006 4739).
+
+Organizzazione del Dipartimento federale di giustizia e polizia
+
+172.213.1
 
 3 Rilascia documenti di legittimazione per rifugiati, persone sprovviste di documenti
 
@@ -714,14 +728,7 @@ e apolidi.
 4 Gestisce un servizio d’informazione e di consulenza per le persone che intendono
 
 emigrare e per il collocamento di praticanti.
-
-10
-
-Organizzazione del Dipartimento federale di giustizia e polizia
-
 Art. 14
-
-172.213.1
 
 Competenze speciali
 
@@ -730,23 +737,34 @@ Competenze speciali
 è autorizzato a sbrigare autonomamente tutti gli affari concernenti la
 cittadinanza svizzera.
 
-2 È autorizzato a interporre ricorsi di diritto amministrativo contro decisioni cantonali di ultima istanza in materia di diritto degli stranieri e di cittadinanza.
+2 È autorizzato a interporre ricorso presso il Tribunale federale contro decisioni
+
+cantonali di ultima istanza in materia di diritto degli stranieri e di cittadinanza.27
 3 È competente in materia di riconoscimento di apolidi.
 
-Sezione 6:26 ...
+Sezione 6:28 ...
 Art. 15 e 16
 
-Sezione 7:27 ...
+Sezione 7:29 ...
 Art. 17 e 18
 
-Sezione 8: Ufficio federale di metrologia28
+Sezione 8: Ufficio federale di metrologia30
 Art. 19
 
 Obiettivi e funzioni
 
 1 L’Ufficio federale di metrologia (METAS) è l’autorità competente della Confe-
 
-derazione in materia di metrologia.29 Esso persegue in particolare gli obiettivi seguenti:
+derazione in materia di metrologia.31 Esso persegue in particolare gli obiettivi
+seguenti:
+
+27
+
+28
+29
+30
+31
+
 a.
 
 garantire misurazioni corrette e conformi alla legge al fine di tutelare le persone e l’ambiente;
@@ -757,13 +775,21 @@ mettere a disposizione le infrastrutture e le competenze metrologiche e di
 valutazione della conformità necessarie all’economia svizzera o assicurarne
 la mediazione.
 
-2 Per conseguire tali obiettivi, il METAS assolve le funzioni seguenti:30
+Nuovo testo giusta il n. II 10 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+Abrogata dal n. II 2 dell’O del 25 giu. 2003 (RU 2003 2122).
+Abrogata dal n. I dell’O del 28 giu. 2000 (RU 2000 1849).
+Nuovo testo giusta il n. III 2 dell’O del 10 mar. 2006 (RU 2006 1089).
+Nuovo testo giusta il n. III 2 dell’O del 10 mar. 2006 (RU 2006 1089).
 
-26
-27
-28
-29
-30
+11
+
+172.213.1
+
+Cancelleria federale e Dipartimenti federali
+
+2 Per conseguire tali obiettivi, il METAS assolve le funzioni seguenti:32
 
 a.
 
@@ -774,21 +800,8 @@ tal fine e compie le ricerche tecnico scientifiche e i lavori di sviluppo necess
 b.
 
 provvede affinché le misurazioni necessarie nel commercio e per i settori
-della salute, della sicurezza pubblica e dell’ambiente possano essere effet-
+della salute, della sicurezza pubblica e dell’ambiente possano essere effettuate con il grado di precisione necessario al Paese e secondo criteri riconosciuti;
 
-Abrogata dal n. II 2 dell’O del 25 giu. 2003 (RU 2003 2122).
-Abrogata dal n. I dell’O del 28 giu. 2000 (RU 2000 1849).
-Nuovo testo giusta il n. III 2 dell’O del 10 mar. 2006 (RU 2006 1089).
-Nuovo testo giusta il n. III 2 dell’O del 10 mar. 2006 (RU 2006 1089).
-Nuovo testo giusta il n. III 2 dell’O del 10 mar. 2006 (RU 2006 1089).
-
-11
-
-172.213.1
-
-Cancelleria federale e Dipartimenti federali
-
-tuate con il grado di precisione necessario al Paese e secondo criteri riconosciuti;
 c.
 
 mette a disposizione dell’economia e della ricerca svizzere unità di misura
@@ -796,13 +809,13 @@ valide a livello internazionale e sufficientemente precise e offre loro possibil
 
 d.
 
-...31
+...33
 
 Art. 20
 
 Compiti speciali
 
-1 Oltre alle sue funzioni principali, il METAS assolve i compiti seguenti:32
+1 Oltre alle sue funzioni principali, il METAS assolve i compiti seguenti:34
 
 a.
 
@@ -810,17 +823,17 @@ aiuta altri servizi federali e i Cantoni a risolvere problemi metrologici;
 
 b.
 
-...33
+...35
 
-c.34 assicura il segretariato della Commissione federale di metrologia.
-2 Il METAS35 rappresenta la Svizzera in seno alla Conferenza generale dei pesi e
+c.36 assicura il segretariato della Commissione federale di metrologia.
+2 Il METAS37 rappresenta la Svizzera in seno alla Conferenza generale dei pesi e
 
-delle misure conformemente al Trattato del 20 maggio 187536 sullo stabilimento di
+delle misure conformemente al Trattato del 20 maggio 187538 sullo stabilimento di
 un Ufficio internazionale di pesi e misure.
 3 Rappresenta inoltre la Svizzera in seno al Comitato dell’Organizzazione inter-
 
 nazionale di metrologia legale conformemente alla Convenzione del 12 ottobre
-195537 istitutiva di un’Organizzazione internazionale di metrologia legale.
+195539 istitutiva di un’Organizzazione internazionale di metrologia legale.
 Art. 21
 
 Competenze speciali
@@ -829,12 +842,8 @@ Competenze speciali
 
 di valutazione della conformità di strumenti e procedure di misurazione nell’ambito
 di accordi internazionali.
-2 ...38
+2 ...40
 
-Sezione 9:39 ...
-Art. 22 a 24
-
-31
 32
 33
 34
@@ -843,9 +852,11 @@ Art. 22 a 24
 37
 38
 39
+40
 
 12
 
+Nuovo testo giusta il n. III 2 dell’O del 10 mar. 2006 (RU 2006 1089).
 Abrogata dal n. III 2 dell’O del 10 mar. 2006 (RU 2006 1089).
 Nuovo testo giusta il n. III 2 dell’O del 10 mar. 2006 (RU 2006 1089).
 Abrogata dal n. III 2 dell’O del 10 mar. 2006 (RU 2006 1089).
@@ -855,11 +866,13 @@ modifica é stato tenuto conto in tutto il presente testo.
 RS 0.941.291
 RS 0.941.290
 Abrogato dal n. III 2 dell’O del 10 mar. 2006 (RU 2006 1089).
-Abrogata dal n. I dell’O del 3 nov. 2004, con effetto dal 1° gen. 2005 (RU 2004 4813).
 
 Organizzazione del Dipartimento federale di giustizia e polizia
 
 172.213.1
+
+Sezione 9:41 ...
+Art. 22 a 24
 
 Capitolo 3: Unità dell’Amministrazione federale decentralizzata
 Sezione 1: Ministero pubblico della Confederazione
@@ -884,14 +897,13 @@ a.
 
 esecuzione di sentenze della Corte penale federale;
 
-b. e c. ...40
-d.41 decisione circa l’autorizzazione di perseguire penalmente funzionari federali,
+b. e c. ...42
+d.43 decisione circa l’autorizzazione di perseguire penalmente funzionari federali,
 nella misura in cui tale decisione sia delegata al MPC dall’articolo 7
-capoverso 1 dell’ordinanza del 30 dicembre 195842 concernente la legge sulla responsabilità;
+capoverso 1 dell’ordinanza del 30 dicembre 195844 concernente la legge sulla responsabilità;
 e.
 
-componimento di conflitti di competenza tra Cantoni in procedimenti contro
-fanciulli e adolescenti (art. 372 CP43).
+...45.
 
 Art. 27
 
@@ -901,24 +913,20 @@ Il Dipartimento mette a disposizione del MPC le infrastrutture necessarie e gest
 le risorse. Le corrispondenti disposizioni concernenti l’Amministrazione federale
 centrale si applicano per analogia al MPC.
 
-Sezione 2: Istituto svizzero di diritto comparato
-Art. 28
-1 Quale centro di documentazione e di ricerca in materia di diritto comparato, di
-
-diritto estero e di diritto internazionale, l’Istituto svizzero di diritto comparato
-(ISDC) rende accessibili ad autorità e privati informazioni sul diritto estero e redige
-perizie su questioni giuridiche che rientrano nel suo campo d’attività.
-
-40
 41
 42
 43
+44
+45
 
+Abrogata dal n. I dell’O del 3 nov. 2004, con effetto dal 1° gen. 2005 (RU 2004 4813).
 Abrogate dal n. I dell’O del 19 dic. 2003, con effetto dal 1° feb. 2004 (RU 2004 433).
 Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° feb. 2004
 (RU 2004 433).
 RS 170.321
-RS 311.0
+Abrogata dal n. II 10 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
 
 13
 
@@ -926,18 +934,28 @@ RS 311.0
 
 Cancelleria federale e Dipartimenti federali
 
+Sezione 2: Istituto svizzero di diritto comparato
+Art. 28
+1 Quale centro di documentazione e di ricerca in materia di diritto comparato, di
+
+diritto estero e di diritto internazionale, l’Istituto svizzero di diritto comparato
+(ISDC) rende accessibili ad autorità e privati informazioni sul diritto estero e redige
+perizie su questioni giuridiche che rientrano nel suo campo d’attività.
 2 Il suo statuto, i suoi compiti e la sua organizzazione sono retti dalla legge federale
-del 6 ottobre 197844 sull’Istituto svizzero di diritto comparato.
+del 6 ottobre 197846 sull’Istituto svizzero di diritto comparato.
 
 Sezione 3: Istituto federale della proprietà intellettuale
 Art. 29
-1 Conformemente alla legge federale del 24 marzo 199545 sullo statuto e sui compiti
+1 Conformemente alla legge federale del 24 marzo 199547 sullo statuto e sui compiti
 dell’Istituto federale della proprietà intellettuale (LIPI), l’IPI è l’autorità competente
 della Confederazione in materia di diritto dei beni immateriali. Esso assolve i suoi
-compiti conformemente alle leggi e agli accordi internazionali vigenti46.
+compiti conformemente alle leggi e agli accordi internazionali vigenti48.
 2 L’IPI assolve i compiti relativi a questioni economiche generali e gli altri compiti
 
 affidatigli dal Consiglio federale sotto la vigilanza del Dipartimento.
+3 L’IPI è autorizzato, nella sua sfera di competenze, a presentare ricorso davanti al
+
+Tribunale federale.49
 
 Capitolo 4: Disposizioni finali
 Art. 30
@@ -951,15 +969,19 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2000.
 
-44
-45
 46
+47
+48
+49
 
 14
 
 RS 425.1
 RS 172.010.31
 RS 172.010.31, 231-232.23, 0.231-0.232.162
+Introdotto dal n. II 10 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze
+del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale,
+in vigore dal 1° gen. 2007 (RU 2006 4705).
 
 Organizzazione del Dipartimento federale di giustizia e polizia
 
@@ -970,32 +992,34 @@ Allegato
 Diritto vigente: abrogazione e modifica
 I
 L’atto normativo seguente è abrogato:
-Ordinanza del 7 settembre 197747 sulla rappresentanza del Consiglio federale davanti alla Corte e Commissione europee dei diritti dell’uomo
+Ordinanza del 7 settembre 197750 sulla rappresentanza del Consiglio federale davanti alla Corte e Commissione europee dei diritti dell’uomo
 II
 Gli atti normativi seguenti sono modificati come segue:
-1. Ordinanza dell’11 agosto 199948 concernente la Commissione svizzera di
-ricorso in materia d’asilo
+
+1. Ordinanza dell’11 agosto 199951 concernente la Commissione
+svizzera di ricorso in materia d’asilo
 Art. 17 Titolo e cpv. 1
 ...
 
-2. Ordinanza del 9 maggio 197949 sui compiti dei dipartimenti,
+2. Ordinanza del 9 maggio 197952 sui compiti dei dipartimenti,
 dei gruppi e degli uffici
 Art. 6 e 7
 Abrogati
 
-3. Ordinanza del 28 marzo 199050 sulle competenze delegate ai dipartimenti e
-agli uffici loro subordinati (ordinanza sulla delegadi competenze)
+3. Ordinanza del 28 marzo 199053 sulle competenze delegate ai
+dipartimenti e agli uffici loro subordinati (ordinanza sulla delega
+di competenze)
 Art. 9–14
 Abrogati
 
-47
-48
-49
-
 50
+51
+52
+
+53
 
 [RU 1977 1549]
-RS 142.317. La modificazione qui appresso è inserita nell’O menzionata.
+RS 142.317. La modifica qui appresso è inserita nell’O menzionata.
 [RU 1979 684, 1983 1051, 1987 1026, 1990 606 art. 30 n. 1 1535 1611,
 1992 2 art. 2 lett. b 366 art. 31 cpv. 2, 1994 1080, 1998 650, 1999 909 2179 art. 17 cpv. 2,
 2000 243 all. n. 3 291 all. n. II 2 330 art. 18 cpv. 2 1244 art. 12 n. 1 1837 art. 19 n. 1]
@@ -1008,52 +1032,52 @@ RS 142.317. La modificazione qui appresso è inserita nell’O menzionata.
 
 Cancelleria federale e Dipartimenti federali
 
-4. Ordinanza del 30 dicembre 195851 concernente la legge sulla responsabilità
+4. Ordinanza del 30 dicembre 195854 concernente la legge
+sulla responsabilità
 Art. 7 cpv. 1
 ...
 
-5. Ordinanza del 25 novembre 199852 sull’organizzazione del Governo e
+5. Ordinanza del 25 novembre 199855 sull’organizzazione del Governo e
 dell’Amministrazione
 Allegato
 ...
 
-6. Ordinanza del 25 febbraio 199853 sul materiale bellico
+6. Ordinanza del 25 febbraio 199856 sul materiale bellico
 Sostituzione di un’espressione
 Negli articoli 13 capoverso 2, 14 capoverso 1 e 20 e nel titolo dell’articolo 20,
 l’espressione «Ministero pubblico della Confederazione» è sostituita da «Ufficio
 federale di polizia».
 
-7. Ordinanza del 14 novembre 197354 sulla navigazione aerea
+7. Ordinanza del 14 novembre 197357 sulla navigazione aerea
 Art. 122c cpv. 3
 ...
 
-51
-52
-53
+8. Ordinanza del 26 marzo 198058 sugli esplosivi
+Art. 5 cpv. 2
+...
+
 54
+55
+56
+57
+58
 
 16
 
 RS 170.321. La modificazione qui appresso è inserita nell’O menzionata.
-RS 172.010.1. Le modificazioni qui appresso sono inserite nell’O menzionata.
+RS 172.010.1. Le modifiche qui appresso sono inserite nell’O menzionata.
 RS 514.511
-RS 748.01. La modificazione qui appresso è inserita nell’O menzionata.
+RS 748.01. La modifica qui appresso è inserita nell’O menzionata.
+[RU 1980 536, 1990 1982, 1998 993, 2000 187 art. 21 n. 9. RU 2001 334 art. 120]
 
 Organizzazione del Dipartimento federale di giustizia e polizia
 
 172.213.1
 
-8. Ordinanza del 26 marzo 198055 sugli esplosivi
-Art. 5 cpv. 2
-...
 Art. 15 cpv. 2
 ...
 Art. 89 cpv. 2–6
 Abrogati
-
-55
-
-[RU 1980 536, 1990 1982, 1998 993, 2000 187 art. 21 n. 9. RU 2001 334 art. 120]
 
 17
 
