@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/283"
 title: "Loi fédérale du 14 décembre 2001 sur la culture et la production cinématographiques (Loi sur le cinéma, LCin)"
 short: "LCin"
 lang: "fr"
-version: "2002-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20020801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-283-20020801-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-283-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la culture et la production cinématographiques
 443.1
 
 (Loi sur le cinéma, LCin)
-du 14 décembre 2001 (Etat le 23 juillet 2002)
+du 14 décembre 2001 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 71 et 93 de la Constitution1,
@@ -50,8 +50,7 @@ qui a été réalisé pour l’essentiel par un auteur de nationalité suisse ou
 
 b.
 
-qui a été produit par une personne physique domiciliée en Suisse ou une
-entreprise qui y a son siège et dont les fonds propres et étrangers ainsi que la
+qui a été produit par une personne physique domiciliée en Suisse ou une entreprise qui y a son siège et dont les fonds propres et étrangers ainsi que la
 direction sont majoritairement en main de personnes domiciliées en Suisse,
 et
 
@@ -202,7 +201,6 @@ art. 3 à 6, et pour les récompenses visées à l’art. 7. Ils définissent le
 3 La durée de validité des régimes d’encouragement est comprise entre trois et cinq
 
 ans.
-
 3
 
 Département fédéral de l’intérieur
@@ -210,7 +208,6 @@ Département fédéral de l’intérieur
 3
 
 443.1
-
 Art. 12
 
 Langues. Arts. Culture
@@ -245,9 +242,8 @@ prises par l’office compétent4.
 
 mandatés les demandes ayant trait aux domaines dans lesquels il ne dispose pas des
 connaissances nécessaires.
-3 Les décisions portant sur les aides financières peuvent faire l’objet d’un recours
+3 ...5
 
-auprès du département. Le grief d’inopportunité ne peut être invoqué.
 Art. 15
 
 Octroi et répartition des moyens
@@ -259,16 +255,20 @@ pluriannuel pour les domaines visés aux art. 3 et 4.
 
 d’organismes de diffusion télévisuelle ainsi que les éventuelles contributions et dons
 de tiers sont enregistrés dans le compte financier pour être réaffectés à l’encouragement du cinéma.
-3 L’office compétent répartit tous les ans les moyens à disposition entre les domaines
-d’encouragement visés aux art. 3 à 6. Pour ce faire, il tient compte des régimes
+3 L’office compétent répartit tous les ans les moyens à disposition entre les domai-
+
+nes d’encouragement visés aux art. 3 à 6. Pour ce faire, il tient compte des régimes
 d’encouragement et fixe pour chaque domaine les montants maximums pouvant être
 alloués à chaque projet.
 
 4
+5
 
 4
 
 Office fédéral de la culture
+Abrogé par le ch. 41 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 
 Culture et production cinématographiques
 
@@ -350,7 +350,6 @@ divers.
 5
 
 443.1
-
 Art. 19
 
 Langues. Arts. Culture
@@ -373,7 +372,9 @@ compétent évalue périodiquement, sur la base des données visées à
 l’art. 24, l’impact des activités et des mesures visées à l’art. 17. Il publie les résultats
 de l’évaluation et donne à la branche, en particulier aux organisations ayant passé
 des accords au sens de l’art. 17, al. 3, la possibilité de se prononcer.
+
 2 S’il constate lors d’une évaluation que l’offre n’est pas diversifiée dans une région,
+
 il invite les entreprises de distribution et de projection concernées à prendre dans un
 délai raisonnable des mesures correctives.
 3 La mise en œuvre des mandats au sens de l’art. 17, al. 3, confiés aux entreprises de
@@ -399,11 +400,10 @@ après avoir consulté les milieux concernés et la Commission du cinéma (art. 
 rence étant celles enregistrées dans une région par les entreprises de distribution et
 de projection concernées. Celles-ci se partagent le paiement de la taxe par moitié
 sous réserve de l’art. 22.
-3 Après déduction des frais d’exécution, le produit de la taxe est utilisé pour pro-
-
-mouvoir la diversité de l’offre en matière de distribution et de projection publique
+3 Après déduction des frais d’exécution, le produit de la taxe est utilisé pour promouvoir la diversité de l’offre en matière de distribution et de projection publique
 dans la région où la taxe a été prélevée.
 4 La taxe peut être perçue jusqu’à ce que soit rétabli un état conforme aux buts de la
+
 loi.
 
 6
@@ -421,6 +421,7 @@ Exemption du paiement de la taxe
 de la taxe si elles prennent envers la Confédération l’engagement formel d’apporter
 une contribution particulière à la diversité et à la qualité de l’offre cinématographique dans une région.
 2 Si, par leur propre faute, les entreprises ne respectent pas l’engagement prévu à
+
 l’al. 1, la taxe est exigible sans condition.
 
 Section 3
@@ -429,9 +430,9 @@ Art. 23
 
 Enregistrement obligatoire
 
-1 Quiconque, à titre professionnel, projette en public ou distribue des films destinés
+1 Quiconque, à titre professionnel, projette en public ou distribue des films destinés à
 
-à être projetés en public doit être inscrit dans un registre public de la Confédération
+être projetés en public doit être inscrit dans un registre public de la Confédération
 pour pouvoir entreprendre son activité.
 2 Pour pouvoir s’inscrire dans le registre, le requérant doit être domicilié en Suisse
 
@@ -446,12 +447,14 @@ Obligations de communiquer
 
 1 Les entreprises de production soutenues communiquent tous les ans les titres et les
 
-données techniques des films qu’elles ont produits ainsi que les résultats de leur exploitation en Suisse et à l’étranger.
+données techniques des films qu’elles ont produits ainsi que les résultats de leur
+exploitation en Suisse et à l’étranger.
 2 Les entreprises de distribution communiquent tous les mois les titres des films dis-
 
 tribués, les lieux de projection, les salles dans lesquelles ils ont été projetés et, pour
 chaque titre et chaque salle, le nombre d’entrées enregistrées.
 3 Les entreprises de projection des villes clés communiquent toutes les semaines –
+
 les autres, tous les mois – les titres des films projetés, les salles dans lesquelles ils
 ont été projetés et, pour chaque titre et chaque salle, le nombre d’entrées enregistrées.
 4 Les données sont communiquées à la Confédération ou à une organisation recon-
@@ -503,9 +506,11 @@ Art. 26
 
 Commissions d’experts
 
-1 Le département compétent institue des commissions d’experts chargées d’examiner
+1 Le
 
-les demandes de soutien.
+département compétent institue des commissions d’experts chargées
+d’examiner les demandes de soutien.
+
 2 Il en règle l’organisation et la procédure.
 
 Chapitre 5
@@ -522,34 +527,35 @@ visé à l’art. 23 est puni de l’amende.
 2 En cas de récidive, l’auteur de l’infraction est puni d’une amende de 20 000 francs
 
 au plus.
-Art. 28
-
-Infractions aux dispositions concernant les obligations
-de communiquer
-
-1 Est puni de l’amende quiconque, en sa qualité de membre de la direction d’une
-entreprise soumise à ces obligations, soit omet, malgré un avertissement, de communiquer les données visées à l’art. 24, soit donne intentionnellement de fausses indications.
-2 En cas de récidive, l’auteur de l’infraction est puni d’une amende de 20 000 francs
-au plus.
 
 8
 
 Culture et production cinématographiques
 
-Art. 29
+Art. 28
 
 443.1
 
+Infractions aux dispositions concernant les obligations
+de communiquer
+
+1 Est puni de l’amende quiconque, en sa qualité de membre de la direction d’une
+
+entreprise soumise à ces obligations, soit omet, malgré un avertissement, de communiquer les données visées à l’art. 24, soit donne intentionnellement de fausses indications.
+2 En cas de récidive, l’auteur de l’infraction est puni d’une amende de 20 000 francs
+
+au plus.
+Art. 29
+
 Infractions aux dispositions concernant la diversité linguistique
 
-1 Est
+1 Est puni de l’amende quiconque, intentionnellement, distribue en première exploi-
 
-puni de l’amende quiconque, intentionnellement, distribue en première
-exploitation un titre sur lequel une entreprise enregistrée a déjà acquis les droits
-pour le même secteur d’exploitation (art. 19, al. 2).
+tation un titre sur lequel une entreprise enregistrée a déjà acquis les droits pour le
+même secteur d’exploitation (art. 19, al. 2).
 2 En cas de récidive, l’auteur de l’infraction est puni d’une amende de 100 000
-francs au plus.
 
+francs au plus.
 Art. 30
 
 Infractions aux dispositions concernant les taxes
@@ -559,49 +565,28 @@ Infractions aux dispositions concernant les taxes
 lui-même ou à un tiers, un avantage illicite relatif à l’acquittement de cette taxe est
 puni d’une amende pouvant atteindre le triple du montant concerné.
 2 Si l’auteur a agi par négligence, il est puni d’une amende pouvant atteindre le
+
 montant concerné.
-3 Si le montant à acquitter au titre de la taxe ne peut pas être chiffré avec précision,
+3 Si le montant à acquitter au titre de la taxe ne peut pas être chiffré avec précision, il
 
-il est estimé.
+est estimé.
 4 La tentative de procurer à soi-même ou à un tiers un avantage illicite relatif à
-l’acquittement de la taxe est punissable.
 
+l’acquittement de la taxe est punissable.
 Art. 31
 
 Poursuite pénale
 
 1 La poursuite pénale et le jugement des infractions sont régis par la loi fédérale du
 
-22 mars 1974 sur le droit pénal administratif5.
+22 mars 1974 sur le droit pénal administratif6.
 2 L’autorité de poursuite et de jugement de la Confédération au sens de la loi fédé-
 
 rale sur le droit pénal administratif est le département.
 
-Chapitre 6
-
-Procédure et coopération internationale
-
-Art. 32
-
-Procédure et voies de droit
-
-La procédure et les voies de droit sont régies par la loi fédérale du 20 décembre
-1968 sur la procédure administrative6 et la loi fédérale d’organisation judiciaire du
-16 décembre 19437.
-Art. 33
-
-Coopération internationale
-
-Afin de promouvoir les relations internationales dans le domaine cinématographique, le Conseil fédéral peut conclure des accords internationaux ou des contrats de
-droit privé concernant notamment:
-
-5
 6
-7
 
 RS 313.0
-RS 172.021
-RS 173.110
 
 9
 
@@ -609,6 +594,29 @@ RS 173.110
 
 Langues. Arts. Culture
 
+Chapitre 6
+
+Procédure et coopération internationale
+
+Art. 327
+
+Procédure et voies de droit
+
+1 La procédure et les voies de droit sont régies par les dispositions générales de la
+
+procédure fédérale.
+2 Les décisions de l’office compétent qui portent sur des aides financières (art. 14)
+
+peuvent faire l’objet d’un recours devant le département.
+3 Dans les procédures de recours contre des décisions concernant des aides financiè-
+
+res, le grief de l’inopportunité ne peut pas être invoqué.
+Art. 33
+
+Coopération internationale
+
+Afin de promouvoir les relations internationales dans le domaine cinématographique, le Conseil fédéral peut conclure des accords internationaux ou des contrats de
+droit privé concernant notamment:
 a.
 
 les coproductions;
@@ -653,28 +661,27 @@ Art. 36
 Modification du droit en vigueur
 
 Les textes législatifs suivants sont modifiés comme suit:
+
+7
+8
+
+10
+
+Nouvelle teneur selon le ch. 41 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+[RO 1962 1764, 1969 787 ch. II al. 1 ch. 6, 1970 509, 1974 1857 annexe ch. 4,
+1975 1801, 1987 1579, 1991 857 appendice ch. 7, 1992 288 annexe ch. 18]
+
+Culture et production cinématographiques
+
+443.1
+
 1. Loi fédérale du 16 décembre 1943 d’organisation judiciaire9
 Art. 100, al. 1, let. q
 ...
 2. Loi fédérale du 21 juin 1991 sur la radio et la télévision10
 Art. 31, al. 2, let. d et e
 ...
-
-8
-9
-10
-
-10
-
-[RO 1962 1764, 1969 787 ch. II al. 1 ch. 6, 1970 509, 1974 1857 annexe ch. 4,
-1975 1801, 1987 1579, 1991 857 appendice ch. 7, 1992 288 annexe ch. 18]
-RS 173.110. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 784.40. La modification mentionnée ci-dessous est insérée dans ladite loi.
-
-Culture et production cinématographiques
-
-443.1
-
 3. Loi fédérale du 9 octobre 1992 sur le droit d’auteur et les droits voisins11
 Art. 12, al. 1bis
 ...
@@ -685,11 +692,28 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l'entrée en vigueur: 1er août 200212
+Date de l’entrée en vigueur: 1er août 200212
 
+9
+
+10
 11
 12
 
+[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
+1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
+1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
+art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
+ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1
+1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750
+art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice
+ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2,
+2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4
+894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 2767 ch. II 3988 annexe ch. 1,
+2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985
+annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003 ch. III.
+RO 2006 1205 art. 131 al. 1].
+RS 784.40. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 231.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
 ACF du 3 juillet 2002 (RO 2002 1914)
 
