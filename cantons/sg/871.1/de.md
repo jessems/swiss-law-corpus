@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "871.1"
 title: "Gesetz über den Feuerschutz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/71933/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/71935/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14241"
 format: "pdf"
 ---
@@ -775,11 +775,11 @@ Veranlagung und Bezug der Gebäudeversicherungsanstalt übertragen.
 
 IV. Straf- und Disziplinarbestimmungen 101
 Übertretungen
-Art. 52.
+Art. 52.102
 1 Wer Vorschriften dieses Gesetzes und gestützt darauf erlassene Vorschriften
-über den Feuerschutz verletzt, wird mit Busse bestraft. 102
+über den Feuerschutz verletzt, wird mit Busse bestraft.
 2
-In schweren Fällen wird auf Haft erkannt.
+...
 3 In leichten Fällen kann eine Verwarnung ausgesprochen werden.
 Disziplinarfehler 103
 Art. 53. 104
@@ -961,7 +961,8 @@ Abschnitt II Ziff. 28 des III. NG zum VRP vom 9. November 1995, nGS 3127 (sGS 95
 1996, nGS 31-46 (sGS 672.53); Abschnitt II des II. NG zum GVG vom 11.
 Januar 1996, nGS 31-133 (sGS 873.1); II. NG vom 9. Januar 1997, nGS 32109; Abschnitt V des III. Nachtrags zum GerG vom 7. November 2002, nGS
 38-54 (sGS 941.1; Art. 22. des Bevölkerungsschutzgesetzes vom 29. Juni
-2004, nGS 39-117 (sGS 421.1).
+2004, nGS 39-117 (sGS 421.1); Abschnitt II Ziff. 20 des III. Nachtrags zum
+StP vom 21. November 2006, nGS 42-30 (sGS 962.1).
 2 Fassung gemäss II. NG.
 3 ABl 1967, 1417.
 4 Finanzdepartement; Art. 24 lit. f GeschR, sGS 141.3.
@@ -998,8 +999,8 @@ Sprengstoffgesetzgebung, sGS 452.4.
 32 Eingefügt durch NG.
 33 Fassung gemäss NG.
 34 Fassung gemäss NG.
-35 Eingefügt durch NG.
 
+35 Eingefügt durch NG.
 36 Eingefügt durch NG.
 37 Fassung gemäss II. NG.
 38 Fassung gemäss II. NG.
@@ -1069,8 +1070,7 @@ Feuerwehrdienst im regionalen Stützpunkt, sGS 871.15.
 99 Eingefügt durch II. NG zum GVG.
 100 Eingefügt durch II. NG zum GVG.
 101 Fassung gemäss Art. 27 DG.
-102 Das Strafverfahren richtet sich nach Art. 244 ff. StP (Verfahren vor den
-Gemeindebehörden), sGS 962.1.
+102 Geändert durch III. Nachtrag zum StP.
 103 Fassung gemäss Art. 27 DG.
 
 104 Fassung gemäss Art. 27 DG.
