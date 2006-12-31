@@ -4,307 +4,169 @@ sr: "152.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/186"
 title: "Reglement vom 17. Januar 2006 über die Archivierung beim Bundesstrafgericht"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/186/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-186-20060101-de-pdf-a.pdf"
-format: "pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/186/20070101/de/xml/fedlex-data-admin-ch-eli-cc-2006-186-20070101-de-xml-2.xml"
+format: "akn"
 ---
 
-Reglement
-über die Archivierung beim Bundesstrafgericht
-
 152.12
 
-vom 17. Januar 2006 (Stand am 4. April 2006)
+Reglement<br>über die Archivierung beim Bundesstrafgericht
+
+vom 17. Januar 2006 (Stand am 1. Januar 2007)
 
 Das Bundesstrafgericht,
-gestützt auf Artikel 1 Absatz 1 Buchstabe d und 4 Absatz 4 des
-Archivierungsgesetzes vom 26. Juni 19981 (BGA),
+
+gestützt auf Artikel 1 Absatz 1 Buchstabe d und 4 Absatz 4 des <br>Archivierungsgesetzes vom 26. Juni 1998[^1] (BGA),
+
 beschliesst:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Zweck und Geltungsbereich
-(Art. 1 BGA)
+###### Art. 1 Zweck und Geltungsbereich (Art. 1 BGA)
 
-1 Dieses Reglement regelt die Archivierung von Unterlagen des Bundesstrafgerichts
+<sup>1</sup> Dieses Reglement regelt die Archivierung von Unterlagen des Bundesstrafgerichts und die Einsichtnahme in die Unterlagen durch Dritte.
 
-und die Einsichtnahme in die Unterlagen durch Dritte.
-2 Für laufende Verfahren bleibt das Prozessrecht vorbehalten.
-3 Im Übrigen finden das BGA und die Archivierungsverordnung vom 8. September
+<sup>2</sup> Für laufende Verfahren bleibt das Prozessrecht vorbehalten.
 
-19992 Anwendung.
+<sup>3</sup> Im Übrigen finden das BGA und die Archivierungsverordnung vom 8. September 1999[^2] Anwendung.
 
-2. Abschnitt: Archivierung und Sicherung der Unterlagen
-Art. 2
+# 2. Abschnitt: Archivierung und Sicherung der Unterlagen
 
-Grundsatz
-(Art. 2 BGA)
+###### Art. 2 Grundsatz (Art. 2 BGA)
 
-1 Archivwürdige Unterlagen des Bundesstrafgerichts werden dauerhaft archiviert.
-2 Rechtlich,
+<sup>1</sup> Archivwürdige Unterlagen des Bundesstrafgerichts werden dauerhaft archiviert.
 
-politisch, wirtschaftlich, historisch, sozial oder kulturell für die
-Geschichte und die Entwicklung des Bundesstrafgerichts wertvolle Akten werden
-archiviert.
-Art. 3
+<sup>2</sup> Rechtlich, politisch, wirtschaftlich, historisch, sozial oder kulturell für die Geschichte und die Entwicklung des Bundesstrafgerichts wertvolle Akten werden archiviert.
 
-Strafakten
+###### Art. 3 Strafakten
 
-1 Entscheidet das Bundesstrafgericht als Beschwerdeinstanz oder erstinstanzlich, so
+<sup>1</sup> Entscheidet das Bundesstrafgericht als Beschwerdeinstanz oder erstinstanzlich, so werden die Verfahrensakten dauerhaft archiviert.
 
-werden die Verfahrensakten dauerhaft archiviert.
-2 Der Präsident oder die Präsidentin des Spruchkörpers kann in einem konkreten Fall
+<sup>2</sup> Der Präsident oder die Präsidentin des Spruchkörpers kann in einem konkreten Fall weitere Akten beilegen.
 
-weitere Akten beilegen.
+###### Art. 4 Akten über Telefonkontrollen und verdeckte Ermittlungen
 
-AS 2006 1061
-1
-SR 152.1
-2
-SR 152.11
+Akten über Telefonkontrollen und verdeckte Ermittlungen werden separat aufbewahrt. Sie können vorbehältlich einer gesetzlichen Regelung nicht durch Dritte eingesehen werden.
 
-1
+###### Art. 5 Personal- und Buchhaltungsakten
 
-152.12
-Art. 4
+<sup>1</sup> Die Personalakten werden nach den Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^3] über den Datenschutz archiviert.
 
-Grundrechte
+<sup>2</sup> Die Buchhaltungsakten werden unter Berücksichtigung des geltenden Bundesrechts archiviert.
 
-Akten über Telefonkontrollen und verdeckte Ermittlungen
-
-Akten über Telefonkontrollen und verdeckte Ermittlungen werden separat aufbewahrt. Sie können vorbehältlich einer gesetzlichen Regelung nicht durch Dritte
-eingesehen werden.
-Art. 5
-
-Personal- und Buchhaltungsakten
-
-1 Die
-
-Personalakten werden nach den Bestimmungen des Bundesgesetzes vom
-19. Juni 19923 über den Datenschutz archiviert.
-
-2 Die
-
-Buchhaltungsakten werden unter Berücksichtigung des geltenden Bundesrechts archiviert.
-Art. 6
-
-Bibliothek und Informatik
+###### Art. 6 Bibliothek und Informatik
 
 Für die Bibliothek und die Informatik gelten besondere Bestimmungen.
-Art. 7
 
-Weitere Administrativunterlagen
+###### Art. 7 Weitere Administrativunterlagen
 
-Der Gerichtspräsident oder die Gerichtspräsidentin und der Generalsekretär oder die
-Generalsekretärin entscheiden in ihrem jeweiligen Zuständigkeitsbereich über die
-Modalitäten der Archivierung weiterer Administrativunterlagen.
-Art. 8
+Der Gerichtspräsident oder die Gerichtspräsidentin und der Generalsekretär oder die Generalsekretärin entscheiden in ihrem jeweiligen Zuständigkeitsbereich über die Modalitäten der Archivierung weiterer Administrativunterlagen.
 
-Von anderen Behörden zur Verfügung gestellte Akten
+###### Art. 8 Von anderen Behörden zur Verfügung gestellte Akten
 
-Akten (Verfahrensakten, Beweismittel usw.), welche von anderen Behörden zur
-Verfügung gestellt wurden, werden nach Abschluss des Verfahrens der zustellenden
-Behörde zurückgegeben.
-Art. 9
+Akten (Verfahrensakten, Beweismittel usw.), welche von anderen Behörden zur Verfügung gestellt wurden, werden nach Abschluss des Verfahrens der zustellenden Behörde zurückgegeben.
 
-Zuständigkeiten
+###### Art. 9 Zuständigkeiten
 
-1 Der Generalsekretär oder die Generalsekretärin ist für die Organisation und die
+<sup>1</sup> Der Generalsekretär oder die Generalsekretärin ist für die Organisation und die Verwaltung des Archivs zuständig. Er oder sie erlässt die entsprechenden Weisungen.
 
-Verwaltung des Archivs zuständig. Er oder sie erlässt die entsprechenden Weisungen.
-2 Die Kanzlei bereitet die zu archivierenden Akten vor.
-3 Der oder die Verantwortliche für Logistik und Sicherheit ist für die sichere Auf-
+<sup>2</sup> Die Kanzlei bereitet die zu archivierenden Akten vor.
 
-bewahrung der Akten zuständig und betreut die dafür vorgesehenen Räumlichkeiten.
+<sup>3</sup> Der oder die Verantwortliche für Logistik und Sicherheit ist für die sichere Aufbewahrung der Akten zuständig und betreut die dafür vorgesehenen Räumlichkeiten.
 
-3
+# 3. Abschnitt: Zugänglichkeit des Archivguts für Dritte
 
-2
+###### Art. 10 Schutzfrist (Art. 9 und 11 BGA)
 
-SR 235.1
+<sup>1</sup> Grundsätzlich gilt die Schutzfrist von 30 Jahren nach Artikel 9 BGA.
 
-Archivierung beim Bundesstrafgericht
+<sup>2</sup> Verfahrensakten unterstehen der längeren Schutzfrist von 50 Jahren nach Artikel 11 BGA, sofern am Verfahren nicht ausschliesslich öffentlich-rechtliche Institutionen oder Anstalten teilgenommen haben.
 
-152.12
+<sup>3</sup> Für andere Unterlagen beträgt die Schutzfrist 50 Jahre, sofern sie besonders schützenswerte Personendaten enthalten.
 
-3. Abschnitt: Zugänglichkeit des Archivguts für Dritte
-Art. 10
+<sup>4</sup> Für die Protokolle des Gesamtgerichts, der Gerichtsleitung und der Kammern beträgt die Schutzfrist 50 Jahre.
 
-Schutzfrist
-(Art. 9 und 11 BGA)
+###### Art. 11 Berechnung der Schutzfrist (Art. 10 BGA)
 
-1 Grundsätzlich gilt die Schutzfrist von 30 Jahren nach Artikel 9 BGA.
-2 Verfahrensakten unterstehen der längeren Schutzfrist von 50 Jahren nach Arti-
+<sup>1</sup> Grundsätzlich gilt die Schutzfrist für alle Verfahrensakten.
 
-kel 11 BGA, sofern am Verfahren nicht ausschliesslich öffentlich-rechtliche Institutionen oder Anstalten teilgenommen haben.
-3 Für andere Unterlagen beträgt die Schutzfrist 50 Jahre, sofern sie besonders schützenswerte Personendaten enthalten.
-4 Für
+<sup>2</sup> Die Schutzfrist beginnt für die Verfahrensakten mit dem Entscheiddatum zu laufen; für die übrigen Akten ist die Datumsangabe des jüngsten Dokuments massgebend.
 
-die Protokolle des Gesamtgerichts, der Gerichtsleitung und der Kammern
-beträgt die Schutzfrist 50 Jahre.
-Art. 11
+<sup>3</sup> Beigefügte Unterlagen, die keine relevanten Informationen enthalten, sind für die Berechnung der Schutzfrist nicht massgebend.
 
-Berechnung der Schutzfrist
-(Art. 10 BGA)
+###### Art. 12 Verlängerung der Schutzfrist (Art. 12 BGA)
 
-1 Grundsätzlich gilt die Schutzfrist für alle Verfahrensakten.
-2 Die Schutzfrist beginnt für die Verfahrensakten mit dem Entscheiddatum zu lau-
+<sup>1</sup> Besteht im Einzelfall bei Archivgut ein überwiegendes, schutzwürdiges öffentliches oder privates Interesse gegen die Einsichtnahme durch Dritte, so kann die Schutzfrist durch Beschluss der Gerichtsleitung verlängert werden.
 
-fen; für die übrigen Akten ist die Datumsangabe des jüngsten Dokuments massgebend.
-3 Beigefügte Unterlagen, die keine relevanten Informationen enthalten, sind für die
+<sup>2</sup> Der Generalsekretär oder die Generalsekretärin führt eine der Öffentlichkeit zugängliche Liste über die Akten, für welche eine solche Verlängerung beschlossen wurde.
 
-Berechnung der Schutzfrist nicht massgebend.
-Art. 12
+###### Art. 13 Einsichtnahme während der Schutzfrist (Art. 13 BGA)
 
-Verlängerung der Schutzfrist
-(Art. 12 BGA)
+<sup>1</sup>
 
-1 Besteht im Einzelfall bei Archivgut ein überwiegendes, schutzwürdiges öffent-
+Die Einsichtnahme während der Schutzfrist kann, sofern der Gesuchsteller oder die Gesuchstellerin ein schutzwürdiges Interesse nachweist, insbesondere gewährt werden, wenn:
 
-liches oder privates Interesse gegen die Einsichtnahme durch Dritte, so kann die
-Schutzfrist durch Beschluss der Gerichtsleitung verlängert werden.
-2 Der
+- a. ein Einverständnis der betroffenen Personen vorliegt;
+- b. die betroffenen Personen seit mindestens drei Jahren verstorben sind;
+- c. die Unterlagen bereits der Öffentlichkeit zugänglich waren und keine neuen Erkenntnisse einer Einsichtnahme entgegenstehen; oder
+- d. es für eine wissenschaftliche Tätigkeit unter Wahrung des Schutzzwecks gerechtfertigt erscheint.
 
-Generalsekretär oder die Generalsekretärin führt eine der Öffentlichkeit
-zugängliche Liste über die Akten, für welche eine solche Verlängerung beschlossen
-wurde.
-Art. 13
+<sup>2</sup> Aus Gründen des Persönlichkeits- und Geheimnisschutzes kann die Einsichtnahme auf einen Teil der Akten beschränkt werden. Die zur Einsicht herausgegebenen Akten können anonymisiert werden.
 
-Einsichtnahme während der Schutzfrist
-(Art. 13 BGA)
+###### Art. 14 Einsichtnahme nach Ablauf der Schutzfrist
 
-1 Die Einsichtnahme während der Schutzfrist kann, sofern der Gesuchsteller oder die
+<sup>1</sup> Nach Ablauf der Schutzfrist kann jede Person das Archivgut einsehen.
 
-Gesuchstellerin ein schutzwürdiges Interesse nachweist, insbesondere gewährt
-werden, wenn:
-a.
+<sup>2</sup> Grundsätzlich hat die Einsichtnahme in den Räumlichkeiten des Gerichts zu erfolgen.
 
-ein Einverständnis der betroffenen Personen vorliegt;
+###### Art. 15 Gesuch um Einsichtnahme
 
-b.
+<sup>1</sup> Das Gesuch um Einsichtnahme ist beim Generalsekretariat schriftlich einzureichen.
 
-die betroffenen Personen seit mindestens drei Jahren verstorben sind;
+<sup>2</sup>
 
-c.
+Das Gesuch hat folgende Angaben zu enthalten:
 
-die Unterlagen bereits der Öffentlichkeit zugänglich waren und keine neuen
-Erkenntnisse einer Einsichtnahme entgegenstehen; oder
+- a. die Personalien des Gesuchstellers oder der Gesuchstellerin;
+- b. eine möglichst genaue Angabe der Akten, auf welche sich das Gesuch bezieht;
+- c. den Einsichtsgrund, sofern das Gesuch vor Ablauf der Schutzfrist gestellt wird.
 
-3
+###### Art. 16 Entscheid
 
-152.12
-d.
+<sup>1</sup> Der Generalsekretär oder die Generalsekretärin entscheidet über Gesuche um Einsichtnahme.
 
-Grundrechte
+<sup>2</sup> Die Abweisung des Gesuchs oder die Beschränkung der Einsichtnahme muss begründet werden. Auf Verlangen ist ein anfechtbarer Entscheid zu erlassen.
 
-es für eine wissenschaftliche Tätigkeit unter Wahrung des Schutzzwecks
-gerechtfertigt erscheint.
+###### Art. 17 Beschränkungen
 
-2 Aus Gründen des Persönlichkeits- und Geheimnisschutzes kann die Einsichtnahme
+<sup>1</sup> Die Berechtigung, Akten einzusehen, befreit den Gesuchsteller oder die Gesuchstellerin nicht von der Pflicht zur Wahrung des Persönlichkeits- und Geheimnisschutzes.
 
-auf einen Teil der Akten beschränkt werden. Die zur Einsicht herausgegebenen
-Akten können anonymisiert werden.
-Art. 14
+<sup>2</sup> Die Einsichtnahme kann im Einzelfall weiteren Beschränkungen unterstehen.
 
-Einsichtnahme nach Ablauf der Schutzfrist
+<sup>3</sup> Vom Gesuchsteller oder von der Gesuchstellerin kann verlangt werden, die Kenntnisnahme der Beschränkungen schriftlich zu bestätigen.
 
-1 Nach Ablauf der Schutzfrist kann jede Person das Archivgut einsehen.
-2 Grundsätzlich hat die Einsichtnahme in den Räumlichkeiten des Gerichts zu erfol-
+# 4. Abschnitt: Rechtsmittel, Gebühren und Inkrafttreten
 
-gen.
-Art. 15
+###### Art. 18[^4] Beschwerde
 
-Gesuch um Einsichtnahme
+Die Beschwerdemöglichkeit richtet sich nach den Artikeln 82−89 des Bundesgerichtsgesetzes vom 17. Juni 2005[^5].
 
-1 Das Gesuch um Einsichtnahme ist beim Generalsekretariat schriftlich einzurei-
+###### Art. 19 Gebühren
 
-chen.
-2 Das Gesuch hat folgende Angaben zu enthalten:
+<sup>1</sup> Die Dienstleistungen des Gerichts, welche die Einsichtnahme betreffen, sind unentgeltlich, soweit sie keinen aussergewöhnlichen Aufwand erfordern.
 
-a.
+<sup>2</sup> Weitergehende Dienstleistungen und das Kopieren von Unterlagen werden nach Zeit- und Materialaufwand berechnet.
 
-die Personalien des Gesuchstellers oder der Gesuchstellerin;
+<sup>3</sup> Im Übrigen gilt die Verordnung vom 24. August 1994[^6] über die Verwaltungsgebühren des Bundesgerichts sinngemäss.
 
-b.
-
-eine möglichst genaue Angabe der Akten, auf welche sich das Gesuch
-bezieht;
-
-c.
-
-den Einsichtsgrund, sofern das Gesuch vor Ablauf der Schutzfrist gestellt
-wird.
-
-Art. 16
-
-Entscheid
-
-1 Der
-
-Generalsekretär oder die Generalsekretärin entscheidet über Gesuche um
-Einsichtnahme.
-
-2 Die
-
-Abweisung des Gesuchs oder die Beschränkung der Einsichtnahme muss
-begründet werden. Auf Verlangen ist ein anfechtbarer Entscheid zu erlassen.
-Art. 17
-
-Beschränkungen
-
-1 Die Berechtigung, Akten einzusehen, befreit den Gesuchsteller oder die Gesuch-
-
-stellerin nicht von der Pflicht zur Wahrung des Persönlichkeits- und Geheimnisschutzes.
-2 Die Einsichtnahme kann im Einzelfall weiteren Beschränkungen unterstehen.
-3 Vom Gesuchsteller oder von der Gesuchstellerin kann verlangt werden, die Kennt-
-
-nisnahme der Beschränkungen schriftlich zu bestätigen.
-
-4
-
-Archivierung beim Bundesstrafgericht
-
-152.12
-
-4. Abschnitt: Rechtsmittel, Gebühren und Inkrafttreten
-Art. 18
-
-Beschwerde
-
-Die Entscheide des Generalsekretärs oder der Generalsekretärin über die Abweisung
-oder die Beschränkung der Akteneinsicht können innert 30 Tagen seit der Eröffnung
-bei der Gerichtsleitung angefochten werden. Der Entscheid der Gerichtsleitung ist
-endgültig.
-Art. 19
-
-Gebühren
-
-1 Die
-
-Dienstleistungen des Gerichts, welche die Einsichtnahme betreffen, sind
-unentgeltlich, soweit sie keinen aussergewöhnlichen Aufwand erfordern.
-
-2 Weitergehende Dienstleistungen und das Kopieren von Unterlagen werden nach
-
-Zeit- und Materialaufwand berechnet.
-3 Im Übrigen gilt die Verordnung vom 24. August 19944 über die Verwaltungs-
-
-gebühren des Bundesgerichts sinngemäss.
-Art. 20
-
-Inkrafttreten
+###### Art. 20 Inkrafttreten
 
 Dieses Reglement tritt rückwirkend am 1. Januar 2006 in Kraft.
 
-4
-
-SR 173.118.2
-
-5
-
-152.12
-
-6
-
-Grundrechte
+[^1]: SR 152.1
+[^2]: SR 152.11
+[^3]: SR 235.1
+[^4]: Fassung gemäss Ziff. I der V des BstGer vom 29. Aug. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4457).
+[^5]: SR 173.110
+[^6]: SR 173.118.2

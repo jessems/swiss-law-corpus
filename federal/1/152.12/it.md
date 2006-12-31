@@ -4,301 +4,169 @@ sr: "152.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/186"
 title: "Regolamento del Tribunale penale federale del 17 gennaio 2006 concernente l'archiviazione"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/186/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-186-20060101-it-pdf-a.pdf"
-format: "pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/186/20070101/it/xml/fedlex-data-admin-ch-eli-cc-2006-186-20070101-it-xml-2.xml"
+format: "akn"
 ---
 
 152.12
-Regolamento
-del Tribunale penale federale concernente l’archiviazione
-del 17 gennaio 2006 (Stato 4 aprile 2006)
+
+Regolamento<br>del Tribunale penale federale concernente l’archiviazione
+
+del 17 gennaio 2006 (Stato 1° gennaio 2007)
 
 Il Tribunale penale federale,
-visti gli articoli 1 capoverso 1 lettera d e 4 capoverso 4 della legge
-del 26 giugno 19981 sull’archiviazione (LAr),
+
+visti gli articoli 1 capoverso 1 lettera d e 4 capoverso 4 della legge <br>del 26 giugno 1998[^1] sull’archiviazione (LAr),
+
 adotta il seguente regolamento:
 
-Sezione 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali
 
-Scopo e campo d’applicazione
-(art. 1 LAr)
+###### Art. 1 Scopo e campo d’applicazione (art. 1 LAr)
 
-1 Il presente regolamento disciplina l’archiviazione dei documenti del Tribunale
+<sup>1</sup> Il presente regolamento disciplina l’archiviazione dei documenti del Tribunale penale federale e la loro consultazione da parte di terzi.
 
-penale federale e la loro consultazione da parte di terzi.
-2 Per i procedimenti in corso rimangono riservate le disposizioni del diritto proces-
+<sup>2</sup> Per i procedimenti in corso rimangono riservate le disposizioni del diritto processuale.
 
-suale.
-3 Per
+<sup>3</sup> Per il rimanente sono applicabili le disposizioni della LAr e l’ordinanza dell’8 settembre 1999[^2] sull’archiviazione.
 
-il rimanente sono applicabili le disposizioni della LAr e l’ordinanza
-dell’8 settembre 19992 sull’archiviazione.
+# Sezione 2: Archiviazione e tutela dei documenti
 
-Sezione 2: Archiviazione e tutela dei documenti
-Art. 2
+###### Art. 2 Principio (art. 2 LAr)
 
-Principio
-(art. 2 LAr)
+<sup>1</sup> I documenti del Tribunale penale federale che hanno valore archivistico vengono archiviati permanentemente.
 
-1 I documenti del Tribunale penale federale che hanno valore archivistico vengono
+<sup>2</sup> Sono destinati all’archiviazione i documenti di valore giuridico, politico, economico, storico, sociale o culturale per la storia e l’evoluzione del Tribunale.
 
-archiviati permanentemente.
-2 Sono destinati all’archiviazione i documenti di valore giuridico, politico, economi-
+###### Art. 3 Incarti penali
 
-co, storico, sociale o culturale per la storia e l’evoluzione del Tribunale.
-Art. 3
+<sup>1</sup> Nei procedimenti in cui il Tribunale decide quale autorità di reclamo o in prima istanza gli atti procedurali sono archiviati permanentemente.
 
-Incarti penali
+<sup>2</sup> Il presidente del collegio giudicante può, in un caso concreto, aggiungere ulteriori atti al fascicolo.
 
-1 Nei procedimenti in cui il Tribunale decide quale autorità di reclamo o in prima
+###### Art. 4 Incarti concernenti controlli telefonici e inchieste mascherate
 
-istanza gli atti procedurali sono archiviati permanentemente.
-2 Il presidente del collegio giudicante può, in un caso concreto, aggiungere ulteriori
+Gli incarti concernenti controlli telefonici e inchieste mascherate vengono conservati separatamente. Salvo nei casi previsti dalla legge, essi non possono essere consultati da terzi.
 
-atti al fascicolo.
+###### Art. 5 Atti concernenti il personale e documenti contabili
 
-RU 2006 1061
-1
-RS 152.1
-2
-RS 152.11
+<sup>1</sup> Gli atti concernenti il personale sono archiviati secondo le disposizioni della legge federale del 19 giugno 1992[^3] sulla protezione dei dati.
 
-1
+<sup>2</sup> I documenti contabili vengono archiviati conformemente alla legislazione federale vigente.
 
-152.12
-Art. 4
-
-Diritti fondamentali
-
-Incarti concernenti controlli telefonici e inchieste mascherate
-
-Gli incarti concernenti controlli telefonici e inchieste mascherate vengono conservati
-separatamente. Salvo nei casi previsti dalla legge, essi non possono essere consultati
-da terzi.
-Art. 5
-
-Atti concernenti il personale e documenti contabili
-
-1 Gli atti concernenti il personale sono archiviati secondo le disposizioni della legge
-
-federale del 19 giugno 19923 sulla protezione dei dati.
-2 I documenti contabili vengono archiviati conformemente alla legislazione federale
-
-vigente.
-Art. 6
-
-Biblioteca e informatica
+###### Art. 6 Biblioteca e informatica
 
 Per la biblioteca e l’informatica sono applicabili disposizioni specifiche.
-Art. 7
 
-Altri atti amministrativi
+###### Art. 7 Altri atti amministrativi
 
 Il presidente del Tribunale e il segretario generale decidono nel loro ambito di competenza sulle modalità di archiviazione di altri atti amministrativi.
-Art. 8
 
-Atti messi a disposizione da altre autorità
+###### Art. 8 Atti messi a disposizione da altre autorità
 
-Gli atti messi a disposizione da altre autorità (atti procedurali, mezzi di prova ecc.)
-devono essere ritornati, dopo la chiusura del procedimento, all’autorità che li ha
-trasmessi.
-Art. 9
+Gli atti messi a disposizione da altre autorità (atti procedurali, mezzi di prova ecc.) devono essere ritornati, dopo la chiusura del procedimento, all’autorità che li ha trasmessi.
 
-Competenze
+###### Art. 9 Competenze
 
-1 Il segretario generale è responsabile dell’organizzazione e della gestione dell’ar-
+<sup>1</sup> Il segretario generale è responsabile dell’organizzazione e della gestione dell’archivio. Emana istruzioni interne in merito.
 
-chivio. Emana istruzioni interne in merito.
-2 La cancelleria prepara gli atti destinati all’archiviazione.
-3 Il responsabile della logistica e sicurezza si occupa del deposito adeguato degli atti
+<sup>2</sup> La cancelleria prepara gli atti destinati all’archiviazione.
 
-pronti per l’archiviazione e degli spazi adibiti a tale scopo.
+<sup>3</sup> Il responsabile della logistica e sicurezza si occupa del deposito adeguato degli atti pronti per l’archiviazione e degli spazi adibiti a tale scopo.
 
-3
+# Sezione 3: Accessibilità e consultazione dell’archivio da parte di terzi
 
-2
+###### Art. 10 Termini di protezione (art. 9 e 11 LAr)
 
-RS 235.1
+<sup>1</sup> Vige in linea di principio il termine di protezione di 30 anni previsto dall’articolo 9 LAr.
 
-Archiviazione al TPF
+<sup>2</sup> Gli atti procedurali soggiacciono al termine di protezione più lungo di 50 anni, conformemente all’articolo 11 LAr, salvo che al procedimento abbiano partecipato esclusivamente aziende o istituti di diritto pubblico.
 
-152.12
+<sup>3</sup> Per gli altri documenti vige il termine di protezione di 50 anni, nella misura in cui contengano dati personali degni di particolare protezione.
 
-Sezione 3: Accessibilità e consultazione dell’archivio da parte di terzi
-Art. 10
+<sup>4</sup> Per i verbali delle riunioni della Corte plenaria, della Direzione e delle diverse Corti vige il termine di protezione di 50 anni.
 
-Termini di protezione
-(art. 9 e 11 LAr)
+###### Art. 11 Calcolo del termine di protezione (art. 10 LAr)
 
-1 Vige in linea di principio il termine di protezione di 30 anni previsto dall’articolo 9
+<sup>1</sup> Il termine di protezione vale, di regola, per l’insieme degli atti procedurali.
 
-LAr.
-2 Gli atti procedurali soggiacciono al termine di protezione più lungo di 50 anni,
+<sup>2</sup> Per il calcolo di tale termine è determinante per gli atti procedurali la data della sentenza, negli altri casi l’anno del documento più recente.
 
-conformemente all’articolo 11 LAr, salvo che al procedimento abbiano partecipato
-esclusivamente aziende o istituti di diritto pubblico.
-3 Per gli altri documenti vige il termine di protezione di 50 anni, nella misura in cui
+<sup>3</sup> I documenti aggiunti ulteriormente che sono privi d’informazioni rilevanti non contano ai fini del calcolo del termine.
 
-contengano dati personali degni di particolare protezione.
-4 Per i verbali delle riunioni della Corte plenaria, della Direzione e delle diverse
+###### Art. 12 Proroga del termine di protezione (art. 12 LAr)
 
-Corti vige il termine di protezione di 50 anni.
-Art. 11
+<sup>1</sup> In singoli casi il termine di protezione può essere prorogato con decisione della Direzione del Tribunale, ove un interesse pubblico o privato preponderante degno di protezione si opponga alla consultazione da parte di terzi.
 
-Calcolo del termine di protezione
-(art. 10 LAr)
+<sup>2</sup> Il segretario generale tiene un elenco accessibile al pubblico degli atti per i quali è stato stabilito un termine di protezione prorogato ai sensi del capoverso 1.
 
-1 Il termine di protezione vale, di regola, per l’insieme degli atti procedurali.
-2 Per il calcolo di tale termine è determinante per gli atti procedurali la data della
+###### Art. 13 Consultazione durante il termine di protezione (art. 13 LAr)
 
-sentenza, negli altri casi l’anno del documento più recente.
-3 I documenti aggiunti ulteriormente che sono privi d’informazioni rilevanti non
+<sup>1</sup>
 
-contano ai fini del calcolo del termine.
-Art. 12
+Nella misura in cui il richiedente dimostri un interesse degno di protezione, la consultazione durante il termine di protezione può essere in particolare accordata se:
 
-Proroga del termine di protezione
-(art. 12 LAr)
+- a. le persone interessate vi hanno acconsentito;
+- b. le persone interessate sono decedute da almeno 3 anni;
+- c. i documenti già erano accessibili al pubblico e non vi sono nuovi motivi che si oppongano alla consultazione; oppure
+- d. giustificato per un’attività scientifica, salvaguardando lo scopo della protezione.
 
-1 In singoli casi il termine di protezione può essere prorogato con decisione della
-Direzione del Tribunale, ove un interesse pubblico o privato preponderante degno di
-protezione si opponga alla consultazione da parte di terzi.
-2 Il segretario generale tiene un elenco accessibile al pubblico degli atti per i quali è
+<sup>2</sup> Allo scopo di proteggere i diritti della personalità, come pure specifici segreti, la consultazione può essere limitata a determinate parti degli atti. Gli atti di cui è ammessa la consultazione possono essere anonimizzati.
 
-stato stabilito un termine di protezione prorogato ai sensi del capoverso 1.
-Art. 13
+###### Art. 14 Consultazione dopo la scadenza del termine di protezione
 
-Consultazione durante il termine di protezione
-(art. 13 LAr)
+<sup>1</sup> Scaduto il termine di protezione, chiunque ha diritto di consultare l’archivio del Tribunale.
 
-1 Nella misura in cui il richiedente dimostri un interesse degno di protezione, la
+<sup>2</sup> Di regola, la consultazione avviene nei locali del Tribunale.
 
-consultazione durante il termine di protezione può essere in particolare accordata se:
-a.
+###### Art. 15 Domanda di consultazione
 
-le persone interessate vi hanno acconsentito;
+<sup>1</sup> Per consultare documenti dell’archivio occorre presentare una domanda scritta al segretariato generale.
 
-b.
+<sup>2</sup>
 
-le persone interessate sono decedute da almeno 3 anni;
+La domanda deve contenere:
 
-c.
+- a. le generalità del richiedente;
+- b. l’indicazione più esatta possibile dei documenti di cui è chiesta la consultazione;
+- c. se la consultazione è chiesta durante il termine di protezione, il motivo della consultazione.
 
-i documenti già erano accessibili al pubblico e non vi sono nuovi motivi che
-si oppongano alla consultazione; oppure
+###### Art. 16 Decisione
 
-d.
+<sup>1</sup> L’autorizzazione di consultare documenti archiviati è accordata dal segretario generale.
 
-giustificato per un’attività scientifica, salvaguardando lo scopo della protezione.
+<sup>2</sup> Il diniego o la restrizione della consultazione deve essere motivata. A richiesta è emanata una decisione impugnabile.
 
-3
+###### Art. 17 Limitazioni
 
-152.12
+<sup>1</sup> L’autorizzazione di consultare i documenti non esonera il richiedente dall’obbligo di rispettare nell’utilizzazione delle informazioni la protezione della personalità e di specifici segreti.
 
-Diritti fondamentali
+<sup>2</sup> Nel singolo caso, la consultazione può essere sottoposta ad altre limitazioni.
 
-2 Allo scopo di proteggere i diritti della personalità, come pure specifici segreti, la
+<sup>3</sup> Si può esigere che il richiedente dichiari per scritto di aver preso conoscenza delle limitazioni impostegli.
 
-consultazione può essere limitata a determinate parti degli atti. Gli atti di cui è
-ammessa la consultazione possono essere anonimizzati.
-Art. 14
+# Sezione 4: Rimedi giuridici, tasse, entrata in vigore
 
-Consultazione dopo la scadenza del termine di protezione
+###### Art. 18[^4] Ricorso
 
-1 Scaduto il termine di protezione, chiunque ha diritto di consultare l’archivio del
+Le possibilità di ricorso sono disciplinate dagli articoli 82–89 della legge del 17 giugno 2005[^5] sul Tribunale federale.
 
-Tribunale.
-2 Di regola, la consultazione avviene nei locali del Tribunale.
+###### Art. 19 Tasse
 
-Art. 15
+<sup>1</sup> Le prestazioni di base fornite dal Tribunale per permettere la consultazione dei propri atti sono gratuite, sempre che non cagionino oneri straordinari.
 
-Domanda di consultazione
+<sup>2</sup> I costi di prestazioni ulteriori, come pure della riproduzione di documenti, sono fatturati in base al dispendio di tempo e di materiale.
 
-1 Per consultare documenti dell’archivio occorre presentare una domanda scritta al
+<sup>3</sup> Per il rimanente è applicabile per analogia l’ordinanza del 24 agosto 1994[^6] sulle tasse amministrative del Tribunale federale.
 
-segretariato generale.
-2 La domanda deve contenere:
-
-a.
-
-le generalità del richiedente;
-
-b.
-
-l’indicazione più esatta possibile dei documenti di cui è chiesta la consultazione;
-
-c.
-
-se la consultazione è chiesta durante il termine di protezione, il motivo della
-consultazione.
-
-Art. 16
-
-Decisione
-
-1 L’autorizzazione
-
-di consultare documenti archiviati è accordata dal segretario
-
-generale.
-2 Il diniego o la restrizione della consultazione deve essere motivata. A richiesta è
-
-emanata una decisione impugnabile.
-Art. 17
-
-Limitazioni
-
-1 L’autorizzazione di consultare i documenti non esonera il richiedente dall’obbligo
-
-di rispettare nell’utilizzazione delle informazioni la protezione della personalità e di
-specifici segreti.
-2 Nel singolo caso, la consultazione può essere sottoposta ad altre limitazioni.
-3 Si può esigere che il richiedente dichiari per scritto di aver preso conoscenza delle
-
-limitazioni impostegli.
-
-Sezione 4: Rimedi giuridici, tasse, entrata in vigore
-Art. 18
-
-Ricorso
-
-Entro 30 giorni dalla loro intimazione, le decisioni del segretario generale concernenti il diniego o la limitazione della consultazione possono essere impugnate alla
-direzione del Tribunale. La decisione di quest’ultima è definitiva.
-4
-
-Archiviazione al TPF
-
-Art. 19
-
-152.12
-
-Tasse
-
-1 Le prestazioni di base fornite dal Tribunale per permettere la consultazione dei
-
-propri atti sono gratuite, sempre che non cagionino oneri straordinari.
-2 I costi di prestazioni ulteriori, come pure della riproduzione di documenti, sono
-
-fatturati in base al dispendio di tempo e di materiale.
-3 Per il rimanente è applicabile per analogia l’ordinanza del 24 agosto 19944 sulle
-
-tasse amministrative del Tribunale federale.
-Art. 20
-
-Entrata in vigore
+###### Art. 20 Entrata in vigore
 
 Il presente regolamento entra retroattivamente in vigore il 1° gennaio 2006.
 
-4
-
-RS 173.118.2
-
-5
-
-152.12
-
-6
-
-Diritti fondamentali
+[^1]: RS 152.1
+[^2]: RS 152.11
+[^3]: RS 235.1
+[^4]: Nuovo testo giusta il n. I dell’O del TPF del 29 ago. 2006, in vigore dal 1° gen. 2007 (RU 2006 4457).
+[^5]: RS 173.110
+[^6]: RS 173.118.2
