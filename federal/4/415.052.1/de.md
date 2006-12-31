@@ -4,8 +4,8 @@ sr: "415.052.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/495"
 title: "Verordnung des VBS vom 31. Oktober 2001 über Dopingmittel und -methoden (Dopingmittelverordnung)"
 lang: "de"
-version: "2006-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/495/20060201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-495-20060201-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/495/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-495-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des VBS
 415.052.1
 
 (Dopingmittelverordnung)
-vom 31. Oktober 2001 (Stand am 31. Januar 2006)
+vom 31. Oktober 2001 (Stand am 5. Dezember 2006)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,
 gestützt auf Artikel 11c des Bundesgesetzes vom 17. März 19721 über die
@@ -175,8 +175,8 @@ Gestrinon
 Norethandrolon
 6
 
-Fassung gemäss Ziff. I der V des VBS vom 21. Dez. 2005, in Kraft seit 1. Febr. 2006
-(AS 2006 69 199).
+Fassung gemäss Ziff. I der V des VBS vom 6. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4781).
 
 3
 
@@ -186,10 +186,6 @@ Turnen und Sport
 
 4-Hydroxytestosteron
 (4,17β-dihydroxyandrost-4-en-3-on)
-
-Oxabolon
-Oxandrolon
-
 Oxymesteron
 Oxymetholon
 Prostanozol
@@ -197,6 +193,8 @@ Prostanozol
 Quinbolon
 Stanozolol
 
+Oxabolon
+Oxandrolon
 Stenbolon
 1-Testosteron
 (17β-hydroxy-5α-androst-1-en-3-on)
@@ -345,7 +343,8 @@ Triamteren
 Turnen und Sport
 
 6. Stimulanzien
-Die verbotenen Substanzen beinhalten jeweils ihre optischen D- und L-Isomere.
+Die nachfolgenden Stimulanzien (einschliesslich allfälliger optischer Isomere [Dund L-]) sind verboten, mit Ausnahme von Imidazol-Derivaten zur topischen
+Anwendung.
 Adrafinil
 Adrenalin*
 Amfepramon
@@ -353,8 +352,8 @@ Amiphenazol
 Amphetamin
 Amphetaminil
 Benzphetamin
+Benzylpiperazin
 Bromantan
-Carphedon
 Cathin**
 Clobenzorex
 Cropropamid
@@ -366,39 +365,40 @@ Etamivan
 Etilamphetamin
 Etilefrin
 Famprofazon
-
 Fenbutrazat
-Methylphenidat
+
 Fencamfamin
-Modafinil
 Fencamin
-Nicethamid
 Fenetyllin
-Norfenefrin
 Fenfluramin
-Norfenfluramin
 Fenproporex
-Octopamin
 Furfenorex
-Ortetamin
 Heptaminol
-Oxilofrin
 Isomethepten
-Parahydroxyamphetamin
 Kokain
-Pemolin
 Levmetamfetamin
-Pentetrazol
 Meclofenoxat
-Phendimetrazin
 Mefenorex
-Phenmetrazin
 Mephentermin
-Phenpromethamin
 Mesocarb
-Phentermin
 Metamphetamin (D-)
+
+Nicethamid
+Norfenefrin
+Norfenfluramin
+Octopamin
+Ortetamin
+Oxilofrin
+Parahydroxyamphetamin
+Pemolin
+Pentetrazol
+Phendimetrazin
+Phenmetrazin
+Phenpromethamin
+Phentermin
 Prolintan
+4-Phenylpirazetam
+(Carphedon)
 Methylendioxyamphetamin
 Propylhexedrin
 Methylendioxymetamphetamin Selegilin
@@ -406,6 +406,9 @@ p-Methylamphetamin
 Sibutramin
 Methylephedrin***
 Strychnin
+Methylphenidat
+Tuaminoheptan
+Modafinil
 
 *
 
@@ -460,7 +463,8 @@ Veränderung der Urinprobe.
 
 b.
 
-Intravenöse Infusionen, mit Ausnahme von gerechtfertigten akuten medizinischen Behandlungen.
+Intravenöse Infusionen, mit Ausnahme von gerechtfertigten medizinischen
+Behandlungen.
 
 3. Gendoping
 Nicht medizinisch indizierte Verwendung von Zellen, Genen, Bestandteilen von
@@ -472,10 +476,9 @@ spielen, sind Betablocker im Wettkampf verboten: Aerosport (FAI), Automobilsport
 (FIA), Billard (WCBS), Bob (FIBT), Bogenschiessen (FITA, IPC) [auch ausserhalb
 des Wettkampfes verboten], Boules (CMSB, IPC Boules), Bridge (FMB), Curling
 (WCF), Gymnastik (FIG), Kegeln (FIQ), Moderner Fünfkampf (UIPM) [für
-Schiessdisziplinen], Motorradsport (FIM), Ringen (FILA), Schach (FIDE), Segeln
-(ISAF) [für Steuerleute nur im Match Race], Schiessen (ISSF, IPC) [auch ausserhalb
-des Wettkampfes verboten], Ski/Snowboard (FIS) [Skisprung, Free Style Sprung/
-Halfpipe und Snowboard Halfpipe/Big Air].
+Schiessdisziplinen], Motorradsport (FIM), Ringen (FILA), Segeln (ISAF) [für
+Steuerleute nur im Match Race], Schiessen (ISSF, IPC) [auch ausserhalb des Wettkampfes verboten], Ski/Snowboard (FIS) [Skisprung, Free Style Sprung/Halfpipe
+und Snowboard Halfpipe/Big Air].
 Betablocker sind:
 Acebutolol
 Alprenolol

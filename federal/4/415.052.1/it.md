@@ -4,8 +4,8 @@ sr: "415.052.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/495"
 title: "Ordinanza del DDPS del 31 ottobre 2001 sui prodotti e sui metodi dopanti (Ordinanza sui prodotti dopanti)"
 lang: "it"
-version: "2006-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/495/20060201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-495-20060201-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/495/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-495-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sui prodotti e sui metodi dopanti
 415.052.1
 
 (Ordinanza sui prodotti dopanti)
-del 31 ottobre 2001 (Stato 31 gennaio 2006)
+del 31 ottobre 2001 (Stato 5 dicembre 2006)
 
 Il Dipartimento federale della difesa, della protezione della popolazione
 e dello sport,
@@ -139,8 +139,8 @@ metasterone
 (2α,17α-dimetil-5α-androstan-3-on-17βboldenone
 olo)
 boldione
-(androsta-1,4-dien-3,17-dione)
 metenolone
+(androsta-1,4-dien-3,17-dione)
 metildienolone
 calusterone
 (17β-idrossi-17α-metilestra-4,9-dien-3clostebolo
@@ -170,13 +170,14 @@ formebolone
 furazabolo
 norboletone
 (17β-idrossi-17α-metil-5α-androstano
-norclostebolo
 [2,3-c]-furazano)
+norclostebolo
+gestrinone
 noretandrolone
 6
 
-Nuovo testo giusta il n. I dell’O del DDPS del 21 dic. 2005, in vigore dal 1° feb. 2006
-(RU 2006 69 199).
+Nuovo testo giusta il n. I dell’O del DDPS del 6 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4781).
 
 3
 
@@ -184,18 +185,17 @@ Nuovo testo giusta il n. I dell’O del DDPS del 21 dic. 2005, in vigore dal 1°
 
 Ginnastica e sport
 
-gestrinone
 4-idrossitestosterone
 (4,17β-diidrossiandrost-4-en-3-one)
+ossabolone
+ossandrolone
 ossimesterone
 ossimetolone
 prostanozolo
 ([3,2-c]pirazol-5α-etioallocolan-17βtetraidropiranolo)
+
 quinbolone
 stanozololo
-
-ossabolone
-ossandrolone
 stenbolone
 1-testosterone
 (17β-idrossi-5α-androst-1-en-3-one)
@@ -209,13 +209,11 @@ diidrotestosterone
 testosterone
 (androst-5-ene-3β,17β-diolo) (17β-idrossi-5α-androstan-3-one)
 androstenedione
-(androst-4-ene-3,17-dione)
-
 prasterone
-(deidroepiandrosterone, DHEA)
-
+(androst-4-ene-3,17-dione) (deidroepiandrosterone, DHEA)
 ac. I seguenti metaboliti e isomeri
 5α-androstan-3α,17α-diolo
+androst-5-ene-3β,17α-diolo
 5α-androstan-3α,17β-diolo
 5α-androstan-3β,17α-diolo
 5α-androstan-3β,17β-diolo
@@ -225,7 +223,6 @@ androst-4-ene-3β,17α-diolo
 androst-5-ene-3α,17α-diolo
 androst-5-ene-3α,17β-diolo
 
-androst-5-ene-3β,17α-diolo
 4-androstenediolo (androst-4-ene-3β,17β-diolo)
 5-androstenedione (androst-5-ene-3,17-dione)
 epi-diidrotestosterone
@@ -234,10 +231,13 @@ epi-diidrotestosterone
 19-norandrosterone
 19-noretiocolanolone
 
-Sostanza esogena: sostanza che non può essere prodotta naturalmente nel corpo.
+Sostanza esogena: sostanza che normalmente non può essere prodotta naturalmente
+nel corpo.
 Sostanza endogena: sostanza che può essere prodotta naturalmente nel corpo.
 b. Altre sostanze ad azione anabolizzante
 clenbuterolo
+
+4
 
 tibolone
 
@@ -245,23 +245,22 @@ zeranolo
 
 zilpaterolo
 
+415.052.1
+
+Ordinanza sui prodotti dopanti
+
 2. Ormoni e sostanze analoghe
-Sono proibiti le sostanze seguenti, comprese le sostanze con una struttura chimica
+Sono proibite le sostanze seguenti, comprese le sostanze con una struttura chimica
 simile o con un effetto biologico simile nonché i relativi fattori di rilascio:
 eritropoietina (EPO)
 ormone della crescita (HGH)
-fattore di crescita insulino-simile ( per es. IGF-1)
+fattore di crescita insulino-simile (per es. IGF-1)
 fattore di crescita meccanico (MFG)
-4
 
 gonadotropine (LH, HCG),
 proibita solo per gli uomini
 insulina
 corticotropina
-
-415.052.1
-
-Ordinanza sui prodotti dopanti
 
 3. Beta-2-agonisti
 Tutti i beta-2-agonisti, compresi i rispettivi isomeri ottici L e D, sono proibiti. Unicamente il formoterolo, il salbutamolo, il salmeterolo e la terbutalina sono autorizzati, se somministrati per inalazione.
@@ -332,8 +331,15 @@ metolazone
 spironolattone
 triamterene
 
+5
+
+415.052.1
+
+Ginnastica e sport
+
 6. Stimolanti
-Le sostanze proibite comprendono i rispettivi isomeri ottici L e D.
+Gli stimolanti seguenti (compresi eventuali isomeri ottici L e D) sono proibiti,
+eccettuati i derivati dell’imidazolo per applicazione topica.
 adrenafinile
 adrenalina*
 amfepramone
@@ -341,30 +347,8 @@ amfetamina
 amfetaminile
 amifenazolo
 benzfetamina
+benzilpiperazina
 bromantan
-
-etilefrina
-famprofazone
-fenbutrazato
-fencamfamina
-fencamina
-fendimetrazina
-fenetillina
-fenfluramina
-
-metilefedrina ***
-metilendiossamfetamina
-metilendiossimetamfetamina
-metilfenidato
-modafinile
-nicetamide
-norfenefrina
-norfenfluramina
-5
-
-415.052.1
-
-carfedone
 catina**
 ciclazodone
 clobenzorex
@@ -372,38 +356,52 @@ cocaina
 cropropamide
 crotetamide
 dimetilanfetamina
-efedrina ***
+efedrina***
 eptaminolo
 etamivan
 etilamfetamina
+etilefrina
 
-Ginnastica e sport
-
+famprofazone
+metilendiossamfetamina
+fenbutrazato
+metilendiossimetamfetamina
+fencamfamina
+metilfenidato
+fencamina
+modafinile
+fendimetrazina
+nicetamide
+fenetillina
+norfenefrina
+fenfluramina
+norfenfluramina
+4-fenilpiracetam (carfedone) octopamina
 fenmetrazina
-fenprometamina
-fenproporex
-fentermina
-furfenorex
-isometeptene
-levmetamfetamina
-meclofenossato
-mefenorex
-mefentermina
-mesocarbo
-metamfetamina (D-)
-
-octopamina
 ortetamina
+fenprometamina
 ossilofrina
+fenproporex
 paraidrossiamfetamina
+fentermina
 pemolina
+furfenorex
 pentetrazolo
+isometeptene
 p-metilanfetamina
+levmetamfetamina
 prolintano
+meclofenossato
 propilesedrina
+mefenorex
 selegilina
+mefentermina
 sibutramina
+mesocarbo
 stricnina
+metamfetamina (D-)
+tuaminoeptano
+metilefedrina***
 
 *
 
@@ -419,6 +417,8 @@ destromoramide
 diamorfina (eroina)
 fentanil e suoi derivati
 
+6
+
 idromorfone
 metadone
 morfina
@@ -427,6 +427,10 @@ ossicodone
 ossimorfone
 pentazocina
 petidina
+
+415.052.1
+
+Ordinanza sui prodotti dopanti
 
 II. Metodi proibiti in tutte le discipline sportive
 1. Incremento della capacità di trasporto di ossigeno
@@ -438,24 +442,20 @@ provenienza.
 
 b.
 
-L’incremento artificiale della capacità di assorbimento, di trasporto o di liberazione dell’ossigeno, segnatamente per mezzo di perfluorocomposti, dell’efaproxiral (RSR 13) e di prodotti a base di emoglobina modificata (ad esempio surrogati sanguigni emoglobinici e prodotti di emoglobina microincapsulata).
+L’incremento artificiale della capacità di assorbimento, di trasporto o di liberazione dell’ossigeno, segnatamente per mezzo di perfluorocomposti, dell’efaproxiral (RSR 13) e di prodotti a base di emoglobina modificata (ad
+esempio surrogati sanguigni emoglobinici e prodotti di emoglobina
+microincapsulata).
 
 2. Manipolazioni chimiche e fisiche
 a.
-
-6
 
 Le falsificazioni o i tentativi di falsificazione aventi l’obiettivo di alterare
 l’integrità o la validità di un campione prelevato durante un controllo antidoping. Rientrano in questa categoria segnatamente: la cateterizzazione, lo
 scambio o l’alterazione dei campioni di urina.
 
-415.052.1
-
-Ordinanza sui prodotti dopanti
-
 b.
 
-Le perfusioni intravenose, a eccezione dei trattamenti medici acuti giustificati.
+Le perfusioni intravenose, a eccezione dei trattamenti medici giustificati.
 
 3. Doping genetico
 L’utilizzazione, al di fuori di ogni prescrizione medica di carattere strettamente
@@ -466,10 +466,10 @@ III. Prodotti proibiti in determinate discipline sportive
 I betabloccanti sono proibiti nelle competizioni nell’ambito delle discipline sportive
 seguenti, nelle quali sono determinanti la concentrazione e la quiete interiore: automobilismo (FIA), biliardo (WCBS), birilli (FIQ), bob (FIBT), bocce (CMSB),
 bridge (FMB), curling (WCF), ginnastica (FIG), lotta (FILA), motociclismo (FIM),
-pentathlon moderno (UIPM) [per le discipline di tiro], scacchi (FIDE), sci/
-snowboard (FIS) [salto con gli sci, free style salto/halfpipe e snowboard halfpipe/
-big air], sport aeronautici (FAI), tiro (ISSF, IPC) [proibiti anche al di fuori delle
-competizioni], tiro con l’arco (FITA, IPC) [proibiti anche al di fuori delle competizioni], vela (ISAF) (per timonieri solo in match race).
+pentathlon moderno (UIPM) [per le discipline di tiro], sci/snowboard (FIS) [salto
+con gli sci, free style salto/halfpipe e snowboard halfpipe/big air], sport aeronautici
+(FAI), tiro (ISSF, IPC) [proibiti anche al di fuori delle competizioni], tiro con l’arco
+(FITA, IPC) [proibiti anche al di fuori delle competizioni], vela (ISAF) (per timonieri solo in match race).
 Per betabloccanti si intendono:
 acebutololo
 carvedilolo
