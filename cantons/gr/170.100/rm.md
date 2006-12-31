@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "rm"
-version: "2006-06-01"
-source: "https://www.lexfind.ch/tolv/50199/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/50201/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -16,9 +16,11 @@ sa basond sin ils art. 27 al. 5, 28 al. 3, 31, 32 al. 3 e 49 al. 2 da la constit
 suenter avair gì invista dal rapport da la conferenza da las presidentas e dals presidents dals 19 da settember 2005,
 concluda:
 I.
-Art.
 
 Elecziun e constituziun
+
+Art.
+
 1
 
 Basa da la repartiziun
@@ -36,6 +38,9 @@ Ils 120 mandats dal cussegl grond vegnan repartids sin ils circuls tenor la suan
 a)
 
 Repartiziun anticipada:
+
+b)
+
 1.
 
 Il dumber da la populaziun svizra dal chantun vegn dividì tras 120. La proxima cifra entira pli auta sur il
@@ -53,12 +58,10 @@ betg pli tratg en consideraziun per l'ulteriura repartiziun.
 
 Questa procedura vegn repetida fin ch'ils circuls restants cuntanschan l'ultima cifra da repartiziun.
 
-b)
-
 Repartiziun principala:
-Mintga circul restant survegn tants mandats sco quai che l'ultima cifra da repartiziun è cuntegnida en ses dumber
-da la populaziun.
 
+Mintga circul restant survegn tants mandats sco quai che l'ultima cifra da repartiziun è cuntegnida en ses dumber da la
+populaziun.
 c)
 
 Repartiziun restanta:
@@ -97,6 +100,7 @@ a la cumissiun per giustia e segirezza.
 3 Ils deputads contestads dastgan far part da la sesida fin che las fatschentas da recurs èn liquidadas tras il cussegl
 
 grond. Tar il tractament ston ellas ed els prender recusaziun.
+
 Art.
 
 6
@@ -160,7 +164,7 @@ Art.
 
 Indicaziuns davart las activitads da las commembras e dals commembers dal cussegl grond
 
-1 Tar l'entrada en il cussegl grond orientescha mintga commembra u mintga commember dal cussegl grond la
+1 Tar l'entrada en il cussegl grond orientescha mintga commembra e mintga commember dal cussegl grond la
 
 conferenza da las presidentas e dals presidents en scrit davart:
 a)
@@ -205,8 +209,8 @@ Presidi
 1 La presidenta u il president dal cussegl grond prepara las sesidas dal cussegl grond e da la conferenza da las
 
 presidentas e dals presidents, las maina e procura per lur andament ordinà.
-2 Ella u el represchenta il cussegl grond vers anora e maina la correspundenza cun la regenza.
 
+2 Ella u el represchenta il cussegl grond vers anora e maina la correspundenza cun la regenza.
 3 La vicepresidenta u il vicepresident dal cussegl grond surpiglia l'incumbensa da la presidenta respectivamain dal
 
 president dal cussegl grond, sche quella u quel è impedì.
@@ -225,9 +229,9 @@ Cumposiziun
 
 1 Da la conferenza da las presidentas e dals presidents fan part d'uffizi la presidenta u il president dal cussegl grond sco
 
-parsura, la vicepresidenta u il vicepresident dal cussegl grond e las presidentas u ils presidents da las fracziuns
+parsura, la vicepresidenta u il vicepresident dal cussegl grond e las presidentas u ils presidents da las fracziuns ch'èn
 represchentadas en il cussegl grond respectivamain – en cas d'impediment – lur suppleantas u lur suppleants.
-2 La chanceliera u il chancelier e la manadra u il manader dal secretariat dal cussegl grond prendan part a las sesidas
+2 La chanceliera u il chancelier e la manadra u il manader dal secretariat dal cussegl grond prendan part da las sesidas
 
 cun vuschs consultativas.
 Art.
@@ -247,7 +251,7 @@ FRACZIUNS
 Constituziun ed incumbensa
 
 1 Tschintg u dapli commembras u commembers dal cussegl grond pon s'unir ad ina fracziun.
-2 Las fracziuns predelibereschan ils affars da la sessiun.
+2 Las fracziuns predelibereschan las fatschentas da la sessiun.
 
 4.
 Art.
@@ -277,10 +281,10 @@ Cumissiuns permanentas
 cumissiuns permanentas or dal ravugl dal cussegl. Elegibels en cumissiuns da surveglianza èn tut las commembras e
 tut ils commembers dal cussegl grond che n'èn betg parents u quinads cun ina commembra u cun in commember da la
 regenza en il senn da l'urden da recusaziun.
-2 El fixescha independentamain las grondezzas da las cumissiuns, uschenavant che quellas n'èn betg fixadas tras
+2 El fixescha independentamain las grondezzas da las cumissiuns, uschenavant che quellas n'èn betg fixadas tras ina
 
-lescha u ordinaziun.
-3 La durada d'uffizi da las commembras u dals commembers da la cumissiun importa quatter onns.
+lescha u tras in'ordinaziun.
+3 La durada d'uffizi da las commembras e dals commembers da la cumissiun importa quatter onns.
 4 Per las presidentas u per ils presdidents da cumissiun importa la perioda d'uffizi maximalmain dus onns. Las
 
 cumissiuns permanentas sa constitueschan sezzas.
@@ -293,13 +297,14 @@ Cumissiuns temporaras
 Il cussegl grond po nominar cumissiuns temporaras per la predeliberaziun da fatschentas, numnadamain sch'ina
 fatschenta na pertutga betg il champ d'incumbensas d'ina cumissiun permanenta u per cuntanscher in'occupaziun
 equilibrada da las cumissiuns permanentas. Las cumissiuns temporaras sa constitueschan sezzas.
+
 Art.
 
 20
 
 Cumissiun d'inquisiziun parlamentara
 
-1 Sche eveniments da gronda muntada en l'administraziun publica u giudiziala basegnan in scleriment spezial, po il
+1 Sche eveniments da gronda impurtanza en l'administraziun publica u giudiziala basegnan in scleriment spezial, po il
 
 cussegl grond incaricar – suenter avair consultà la regenza respectivamain las autoritads giudizialas supremas – ina
 cumissiun d'inquisiziun parlamentara.
@@ -348,11 +353,11 @@ Art.
 
 25
 
-Schurnadas, indemnisaziuns da las spesas ed a las fracziuns
+Schurnadas, indemnisaziuns da las spesas ed indemnisaziuns a las fracziuns
 
 L'autezza da las schurnadas e da las indemnisaziuns da las spesas per la presidenta u per il president e per las
 commembras u per ils commembers sco er la contribuziun respectiva als custs da las fracziuns per las lavurs da
-secretariat e la preparaziun da las fatschentas dal cussegl grond vegnan fixadas cun in'ordinaziun dal cussegl grond.
+secretariat e per la preparaziun da las fatschentas dal cussegl grond vegnan fixadas cun in'ordinaziun dal cussegl grond.
 III.
 
 Dretgs d'infurmaziun e secret d'uffizi
@@ -391,9 +396,9 @@ En general
 
 cunvegnentas e da prender invista da las actas uffizialas necessarias suenter avair consultà la regenza, las autoritads
 giudizialas supremas u las cumissiuns da surveglianza per las notaras e per ils notars e per las advocatas e per ils
-advocats.
 
-2 Ils dretgs d'infurmaziun e da controlla ch'existan tenor questa part envers las dretgiras e las cumissiuns da
+advocats.
+2 Ils dretgs d'infurmaziun e da controlla ch'existan tenor questa part envers las dretgiras ed envers las cumissiuns da
 
 surveglianza per las notaras e per ils notars e per las advocatas e per ils advocats sa refereschan en mintga cas mo a
 dumondas da la gestiun e da l'administraziun giudiziala.
@@ -415,8 +420,8 @@ far inspecziuns;
 
 c)
 
-consultar expertas u experts per dumandar quellas u quels u per dar l'incumbensa a quellas u a quels da far
-expertisas;
+consultar expertas u experts d'ordaifer per dumandar quellas u quels u per dar l'incumbensa a quellas u a quels da
+far expertisas;
 
 d)
 
@@ -481,7 +486,7 @@ Art.
 
 departament cumpetent – interrogar mintga persuna da l'administraziun ed ulteriuras persunas, uschenavant che quellas
 èn incaricadas directamain cun incumbensas da dretg public dal chantun. Sin dumonda po quai esser il cas er senza la
-preschientscha d'ina scheffa u d'in schef.
+preschientscha d'ina persuna superiura.
 2 Da las decleraziuns vardaivlas na dastgan resultar nagins dischavantatgs per las persunas interrogadas.
 
 Art.
@@ -495,6 +500,7 @@ Cumissiun per giustia e segirezza; dretgs spezials da survegnir infurmaziuns
 advocatas e per ils advocats po la cumissiun per giustia e segirezza – en il rom da sia surveglianza concernent la
 gestiun e l'administraziun giudiziala, sche quai è d'impurtanza per ademplir sias incumbensas, ed ultra dals dretgs
 generals da survegnir infurmaziuns ch'èn previs per las cumissiuns spezialas – cunzunt:
+
 a)
 
 pretender rapports en scrit;
@@ -565,8 +571,8 @@ Liberaziun
 1. en general
 
 Commembras e commembers da la regenza e persunas da l'administraziun pon vegnir liberads tras la regenza dal
-secret d'uffizi per dar scleriments ed autorisads d'extrader actas uffizialas ch'èn suttamessas al secret d'uffizi. Tar
-derschadras e derschaders e tar persunas da l'administraziun giudiziala èn cumpetentas las autoritads giudizialas
+secret d'uffizi per dar scleriments e pon vegnir autorisads d'extrader actas uffizialas ch'èn suttamessas al secret d'uffizi.
+Tar derschadras u tar derschaders e tar persunas da l'administraziun giudiziala èn cumpetentas las autoritads giudizialas
 supremas per quai.
 Art.
 
@@ -603,7 +609,7 @@ Art.
 
 Substituziun
 
-Sch'ina commembra u sch'in commember è impedì da prender part ad ina sessiun dal cussegl grond, po ella u el vegnir
+Sch'ina commembra u sch'in commember è impedì da prender part d'ina sessiun dal cussegl grond, po ella u el vegnir
 remplazzà d'ina suppleanta u d'in suppleant. Davart l'admissiun decida il cussegl grond, sch'i vegn fatg recurs cunter
 quai.
 Art.
@@ -615,10 +621,9 @@ Abilitad da decider
 1 Per pudair prender conclus valaivels sto almain la mesadad da tut las commembras e da tut ils commembers esser
 
 preschenta tar la tractativa e tar la votaziun.
+2 Uschenavant che la mesadad dal dumber da commembras e da commembers na po betg vegnir cuntanschida pervia
 
-2 Uschenavant che la mesadad dal dumber da commembras e da commembers na po betg vegnir cuntanschida pervi da
-
-motivs da recusaziun legals, è il cussegl grond tuttina abel da decider.
+da motivs da recusaziun legals, è il cussegl grond tuttina abel da decider.
 Art.
 
 42
@@ -635,12 +640,13 @@ Recusaziun
 
 1 Tar il tractament da fatschentas ston commembras u commembers dal cussegl grond prender recusaziun en il cussegl
 
-ed en las cumissiuns, sch'ellas sezzas u sch'els sezs, lur conjugal, lur partenaria registrada u lur partenari registrà, ina
+ed en las cumissiuns, sch'ellas sezzas u els sezs, lur conjugal, lur partenaria registrada u lur partenari registrà, ina
 persuna, cun la quala ellas u els mainan facticamain ina communitad da vita, u ina da lur parentas u quinadas
 respectivamain in da lur parents u quinads fin al segund grad han in interess privat direct d'in conclus dal cussegl grond.
-Tar relaschs e conclus generalmain impegnativs n'exista nagina obligaziun da recusaziun.
-2 Commembras e commembers da cumissiuns da surveglianza ston ultra da quai prender recusaziun,sche:
+Tar relaschs e tar conclus generalmain impegnativs n'exista nagina obligaziun da recusaziun.
+2 Commembras e commembers da cumissiuns da surveglianza ston ultra da quai prender recusaziun, sch'ellas u
 
+sch'els:
 a)
 
 stattan – en il senn da l'urden da recusaziun general – en ina relaziun cun ina persuna, da la quala la funcziun
@@ -690,7 +696,7 @@ Conclus da princip
 1 Il cussegl grond po prender conclus da princip en ses agen champ da cumpetenza sco er davart las planisaziuns da la
 
 regenza.
-2 Quests obligheschan l'organ cumpetent da planisar en la direcziun dada u da sviluppar schliaziuns.
+2 Quests conclus obligheschan l'organ cumpetent da planisar en la direcziun dada u da sviluppar schliaziuns.
 3 Conclus da princip pon vegnir proponids mo da cumissiuns, da fracziuns e da la regenza.
 
 Art.
@@ -744,7 +750,7 @@ Art.
 
 Iniziativa parlamentara
 
-Cun l'iniziativa parlamentara po vegnir inoltrà in sboz elavurà per relaschar, midar u abolir ina disposiziun da la
+Cun l'iniziativa parlamentara po vegnir inoltrà in sboz elavurà per relaschar, per midar u per abolir ina disposiziun da la
 constituziun, ina lescha, in'ordinaziun dal cussegl grond u in conclus dal cussegl grond.
 
 2.
@@ -755,11 +761,13 @@ Art.
 
 52
 
+1
+
 Cumpetenza
 
-1 Il cussegl grond giuditgescha ils recurs ch'èn assegnads expressivamain ad el tras la lescha. Per la procedura vegnan
+5 Il cussegl grond giuditgescha ils recurs ch'èn assegnads expressivamain ad el tras la lescha. Per la procedura
 
-applitgadas confurm al senn las disposiziuns da la lescha davart la dretgira administrativa 5 .
+vegnan applitgadas confurm al senn las disposiziuns da la lescha davart la giurisdicziun administrativa.
 2 L'instrucziun è chaussa da la cumissiun per giustia e segirezza.
 
 Art.
@@ -789,13 +797,15 @@ Custs
 
 1 A medem temp sco la fatschenta principala decida il cussegl grond er davart la repartiziun dals custs relaschads en
 
-emprima e segunda instanza sco er davart l'indemnisaziun da las spesas a las partidas.
+emprima ed en segunda instanza sco er davart l'indemnisaziun da las spesas a las partidas.
 2 A talas ed a tals che recurran da levsenn po il cussegl grond ultra da quai imponer ina multa fin 500 francs.
 
 3.
-Art.
 
 RECURS DA SURVEGLIANZA
+
+Art.
+
 56
 
 Instrucziun e proposta
@@ -806,9 +816,11 @@ cunter las dretgiras chantunalas vegnan instruids da la cumissiun per giustia e 
 2 La cumissiun che instruescha fa tut ils scleriments utils e suttametta al cussegl grond in rapport ed ina proposta per la
 
 proxima sessiun.
-3 Per la procedura vegnan applitgadas confurm al senn las disposiziuns da la lescha davart la procedura en fatgs
+3
 
-administrativs e constituziunals 6 .
+6 Per la procedura vegnan applitgadas confurm al senn las disposiziuns da la lescha davart la giurisdicziun
+
+administrativa.
 
 4.
 Art.
@@ -828,10 +840,10 @@ Art.
 Elecziun cun scrutini
 
 1 Elecziuns en il senn da l'artitgel 57 vegnan fatgas en scrit ed en moda secreta.
-2 Exceptadas dal princip da l'elecziun en scrit e secreta èn elecziuns en cumissiuns dal cussegl grond. Per quellas vala
+2 Elecziuns en cumissiuns dal cussegl grond èn exceptadas dal princip da l'elecziun en scrit e da l'elecziun secreta. Per
 
-la votaziun averta, premess ch'i n'èn betg avant maun pli bleras propostas electoralas che mandats che ston vegnir
-occupads.
+quellas vala la votaziun averta, premess ch'i n'èn betg avant maun pli bleras propostas electoralas che mandats che ston
+vegnir occupads.
 
 5.
 Art.
@@ -871,7 +883,7 @@ Art.
 Instruments
 1. finamiras e princips politics
 
-1 Avant mintga perioda da planisaziun per il program da la regenza ed il plan da finanzas relascha il cussegl grond
+1 Avant mintga perioda da planisaziun per il program da la regenza e per il plan da finanzas relascha il cussegl grond
 
 finamiras e princips politics surordinads.
 2 Questas finamiras e maximas sto la regenza metter sco basa per l'elavuraziun dal program da la regenza e dal plan da
@@ -888,7 +900,7 @@ Art.
 incumbensas e da las finanzas.
 2 Avant mintga perioda da planisaziun per il plan da finanzas propona la regenza al cussegl grond la classificaziun da las
 
-gruppas dals products en il preventiv global.
+gruppas da products en il preventiv global.
 3 Questa classificaziun resta impegnativa per la perioda da planisaziun.
 4 Midadas pon vegnir concludidas mo da la maioritad da las commembras e dals commembers dal cussegl grond.
 
@@ -898,7 +910,7 @@ Art.
 
 3. examinaziun
 
-Il cussegl grond fixescha en sia planisaziun il niz e controllescha quest.
+Il cussegl grond fixescha en sia planisaziun il niz e controllescha quel.
 Art.
 
 64
@@ -906,14 +918,16 @@ Art.
 4. conclus ed incumbensas
 
 1 Il cussegl grond prenda enconuschientscha da las planisaziuns politicas da la regenza.
-2 Il cussegl grond po prender conclus per cuntinuar las planisaziuns e per las coordinar areguard il cuntegn e po dar
+2 Il cussegl grond po prender conclus per cuntinuar cun las planisaziuns e per las coordinar areguard il cuntegn e po dar
 
 incumbensas a la regenza.
 
 2.
-Art.
 
 RAPPORTS SPEZIALS
+
+Art.
+
 65
 
 Geners
@@ -941,19 +955,17 @@ Posiziun
 1 En in'atgna decleraziun po il cussegl grond prender posiziun davart rapports da la regenza tenor l'artitgel 65 en ina
 
 valitaziun generala ed areguard singulas parts.
-2 Il cussegl grond prenda enconuschientscha da tals rapports cun consentir, cun refusar, en furma d'ina decleraziun u
+2 Il cussegl grond prenda enconuschientscha da tals rapports, e quai cun consentir, cun refusar, en furma d'ina
 
-senza prender posiziun.
+decleraziun u senza prender posiziun.
 
 3.
-
-RELAZIUNS EXTERNAS
-
 Art.
 
+RELAZIUNS EXTERNAS
 67
 
-Infurmaziun
+infurmaziun
 
 En ses champ da cumpetenza infurmescha la regenza il cussegl grond permanentamain e detagliadamain davart
 projects impurtants en il sectur da la collavuraziun internaziunala ed interchantunala sco er davart il stadi da tractativas.
@@ -1035,19 +1047,21 @@ DG 170.140
 
 4
 
-BR 320.000
+DG 320.000
 
 5
 
-BR 370.100
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3309; entrà en vigur il
+1. da schaner 2007
 
 6
 
-BR 370.500
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3309; entrà en vigur il
+1. da schaner 2007
 
 7
 
-BR 110.100
+DG 110.100
 
 8
 
