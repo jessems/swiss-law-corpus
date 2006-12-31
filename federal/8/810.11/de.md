@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/554"
 title: "Bundesgesetz vom 18. Dezember 1998 über die medizinisch unterstützte Fortpflanzung (Fortpflanzungsmedizingesetz, FMedG)"
 short: "FMedG"
 lang: "de"
-version: "2003-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20031004/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-554-20031004-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-554-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Bundesgesetz
 über die medizinisch unterstützte Fortpflanzung
 
-814.90
+810.11
 
 (Fortpflanzungsmedizingesetz, FMedG)
-vom 18. Dezember 1998 (Stand am 14. Oktober 2003)
+vom 18. Dezember 1998 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 24novies Absätze 1 und 2, 64 und 64bis der
-Bundesverfassung1,
+gestützt auf die Artikel 24novies Absätze 1 und 2, 64 und 64bis
+der Bundesverfassung1,
 nach Einsicht in die Botschaft des Bundesrates vom 26. Juni 19962,
 beschliesst:
 
@@ -66,15 +66,15 @@ Keimzellen (Gameten): Samen- und Eizellen;
 AS 2000 3055
 1
 [BS 1 3; AS 1992 1579]. Den genannten Bestimmungen entsprechen heute die Art. 119,
-120, 122 und 123 der BV vom 18. April 1999 (SR 101).
+122 und 123 der BV vom 18. April 1999 (SR 101).
 2
 BBl 1996 III 205
 
 1
 
-814.90
+810.11
 
-Schutz des ökologischen Gleichgewichts
+Medizin und Menschenwürde
 
 f.
 
@@ -92,8 +92,7 @@ imprägnierte Eizelle: die befruchtete Eizelle vor der Kernverschmelzung;
 
 i.
 
-Embryo: die Frucht von der Kernverschmelzung bis zum Abschluss der
-Organentwicklung;
+Embryo: die Frucht von der Kernverschmelzung bis zum Abschluss der Organentwicklung;
 
 j.
 
@@ -112,9 +111,8 @@ Klonen: die künstliche Erzeugung genetisch identischer Wesen;
 m. Chimärenbildung: die Vereinigung totipotenter Zellen aus zwei oder mehreren genetisch unterschiedlichen Embryonen zu einem Zellverband. Totipotent sind embryonale Zellen, welche die Fähigkeit haben, sich zu jeder spezialisierten Zelle zu entwickeln;
 n.
 
-Hybridbildung: das Bewirken des Eindringens einer nichtmenschlichen
-Samenzelle in eine menschliche Eizelle oder einer menschlichen Samenzelle
-in eine nichtmenschliche Eizelle.
+Hybridbildung: das Bewirken des Eindringens einer nichtmenschlichen Samenzelle in eine menschliche Eizelle oder einer menschlichen Samenzelle in
+eine nichtmenschliche Eizelle.
 
 2. Kapitel: Verfahren der medizinisch unterstützten Fortpflanzung
 1. Abschnitt: Grundsätze
@@ -151,7 +149,7 @@ Fortpflanzungsmedizingesetz
 
 Art. 4
 
-814.90
+810.11
 
 Verbotene Praktiken
 
@@ -171,7 +169,9 @@ b.
 die Gefahr, dass eine schwere, unheilbare Krankheit auf die Nachkommen
 übertragen wird, anders nicht abgewendet werden kann.
 
-2 Durch die Auswahl von Keimzellen dürfen das Geschlecht oder andere Eigenschaften des zu zeugenden Kindes nur beeinflusst werden, wenn die Gefahr, dass
+2 Durch die Auswahl von Keimzellen dürfen das Geschlecht oder andere Eigen-
+
+schaften des zu zeugenden Kindes nur beeinflusst werden, wenn die Gefahr, dass
 eine schwere, unheilbare Krankheit auf die Nachkommen übertragen wird, anders
 nicht abgewendet werden kann. Vorbehalten bleibt Artikel 22 Absatz 4.
 3 Das Ablösen einer oder mehrerer Zellen von einem Embryo in vitro und deren
@@ -208,11 +208,11 @@ die rechtlichen und finanziellen Aspekte.
 
 Lebensgestaltung und der Erfüllung des Kinderwunsches hinzuweisen.
 3 Zwischen dem Beratungsgespräch und der Behandlung muss eine angemessene
+
 Bedenkfrist liegen, die in der Regel vier Wochen dauert. Auf die Möglichkeit einer
 unabhängigen Beratung ist hinzuweisen.
-4 Vor, während und nach der Behandlung ist eine psychologische Begleitung anzu-
+4 Vor, während und nach der Behandlung ist eine psychologische Begleitung anzubieten.
 
-bieten.
 Art. 7
 
 Einwilligung des Paares
@@ -221,13 +221,15 @@ Einwilligung des Paares
 
 Paares angewendet werden. Sind drei Behandlungszyklen ohne Erfolg geblieben, so
 ist die Einwilligung zu erneuern und wiederum eine Bedenkfrist zu beachten.
-2 Die schriftliche Einwilligung des Paares ist auch für das Reaktivieren imprägnierter Eizellen erforderlich.
+2 Die schriftliche Einwilligung des Paares ist auch für das Reaktivieren imprägnier-
+
+ter Eizellen erforderlich.
 
 3
 
-814.90
+810.11
 
-Schutz des ökologischen Gleichgewichts
+Medizin und Menschenwürde
 
 3 Besteht bei einem Fortpflanzungsverfahren das erhöhte Risiko einer Mehrlings-
 
@@ -250,8 +252,9 @@ b.
 Keimzellen oder imprägnierte Eizellen zur Konservierung entgegennimmt
 oder gespendete Samenzellen vermittelt, ohne selber Fortpflanzungsverfahren anzuwenden.
 
-2 Für die Insemination mit Samenzellen des Partners ist keine Bewilligung erforderlich.
+2 Für die Insemination mit Samenzellen des Partners ist keine Bewilligung erforder-
 
+lich.
 Art. 9
 
 Anwendung von Fortpflanzungsverfahren
@@ -284,9 +287,9 @@ e.
 sicherstellen, dass die Keimzellen und imprägnierten Eizellen nach dem
 Stand von Wissenschaft und Praxis konserviert werden.
 
-3
+3 Wenden
 
-Wenden sie Fortpflanzungsverfahren zur Vermeidung der Übertragung einer
+sie Fortpflanzungsverfahren zur Vermeidung der Übertragung einer
 schweren, unheilbaren Krankheit an, so ist eine ganzheitliche genetische Beratung
 des zu behandelnden Paares sicherzustellen.
 Art. 10
@@ -296,13 +299,14 @@ Eizellen
 
 1 Die Bewilligung zur Konservierung von Keimzellen und imprägnierten Eizellen
 
-oder zur Vermittlung gespendeter Samenzellen wird nur Ärztinnen und Ärzten erteilt.
+oder zur Vermittlung gespendeter Samenzellen wird nur Ärztinnen und Ärzten
+erteilt.
 
 4
 
 Fortpflanzungsmedizingesetz
 
-814.90
+810.11
 
 2 Diese müssen:
 
@@ -367,11 +371,7 @@ ligungserteilung erfüllt bleiben und allfällige Auflagen eingehalten werden.
 3 Stellt sie schwere Verstösse gegen dieses Gesetz fest, so entzieht sie die Bewilli-
 
 gung.
-Art. 13
-
-Rechtsweg
-
-Entscheide der Bewilligungsbehörde unterliegen letztinstanzlich der Verwaltungsgerichtsbeschwerde an das Bundesgericht.
+Art. 134
 Art. 14
 
 Ausführungsbestimmungen
@@ -379,29 +379,38 @@ Ausführungsbestimmungen
 Der Bundesrat erlässt die Ausführungsbestimmungen über Erteilung und Entzug der
 Bewilligung sowie über Berichterstattung und Aufsicht.
 
+4
+
+Aufgehoben durch Anhang Ziff. 87 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+
 5
 
-814.90
+810.11
 
-Schutz des ökologischen Gleichgewichts
+Medizin und Menschenwürde
 
 3. Abschnitt: Umgang mit Keimgut
 Art. 15
 
 Konservierung von Keimzellen
 
-1
+1 Keimzellen
 
-Keimzellen dürfen nur mit schriftlicher Einwilligung der Person, von der sie
+dürfen nur mit schriftlicher Einwilligung der Person, von der sie
 stammen, und während höchstens fünf Jahren konserviert werden.
+
 2 Eine längere Konservierungsdauer kann vereinbart werden mit Personen, die im
+
 Hinblick auf die Erzeugung eigener Nachkommen ihre Keimzellen konservieren lassen, weil eine ärztliche Behandlung, der sie sich unterziehen, oder eine Tätigkeit, die
 sie ausüben, zur Unfruchtbarkeit oder zu einer Schädigung des Erbgutes führen
 kann.
-3 Die Person, von der die Keimzellen stammen, kann ihre Einwilligung in die Konservierung und Verwendung jederzeit schriftlich widerrufen.
-4 Bei Widerruf der Einwilligung oder bei Ablauf der Konservierungsdauer sind die
-Keimzellen sofort zu vernichten.
+3 Die Person, von der die Keimzellen stammen, kann ihre Einwilligung in die Kon-
 
+servierung und Verwendung jederzeit schriftlich widerrufen.
+4 Bei Widerruf der Einwilligung oder bei Ablauf der Konservierungsdauer sind die
+
+Keimzellen sofort zu vernichten.
 Art. 16
 
 Konservierung imprägnierter Eizellen
@@ -419,6 +428,7 @@ die Konservierung der späteren Herbeiführung einer Schwangerschaft dient.
 2 Die Konservierungsdauer beträgt höchstens fünf Jahre.
 3 Jeder der beiden Partner kann die Einwilligung jederzeit schriftlich widerrufen.
 4 Bei Widerruf der Einwilligung oder bei Ablauf der Konservierungsdauer sind die
+
 imprägnierten Eizellen sofort zu vernichten.
 5 Der Bundesrat verbietet die Konservierung imprägnierter Eizellen, wenn der Stand
 
@@ -427,10 +437,10 @@ Art. 17
 
 Entwicklung von Embryonen
 
-1 Ausserhalb des Körpers der Frau dürfen nur so viele imprägnierte Eizellen zu Em-
+1 Ausserhalb des Körpers der Frau dürfen nur so viele imprägnierte Eizellen zu
 
-bryonen entwickelt werden, als innerhalb eines Zyklus für die Herbeiführung einer
-Schwangerschaft erforderlich sind; es dürfen jedoch höchstens drei sein.
+Embryonen entwickelt werden, als innerhalb eines Zyklus für die Herbeiführung
+einer Schwangerschaft erforderlich sind; es dürfen jedoch höchstens drei sein.
 2 Der Embryo darf ausserhalb des Körpers der Frau nur so weit entwickelt werden,
 
 als für die Einnistung in der Gebärmutter unerlässlich ist.
@@ -440,7 +450,7 @@ als für die Einnistung in der Gebärmutter unerlässlich ist.
 
 Fortpflanzungsmedizingesetz
 
-814.90
+810.11
 
 4. Abschnitt: Samenspende
 Art. 18
@@ -458,10 +468,10 @@ Art. 19
 
 Auswahl von Spendern
 
-1
+1 Spender müssen nach medizinischen Gesichtspunkten sorgfältig ausgewählt wer-
 
-Spender müssen nach medizinischen Gesichtspunkten sorgfältig ausgewählt
-werden; namentlich müssen gesundheitliche Risiken für die Empfängerin der gespendeten Samenzellen so weit wie möglich ausgeschlossen sein. Andere Auswahlkriterien sind verboten.
+den; namentlich müssen gesundheitliche Risiken für die Empfängerin der gespendeten Samenzellen so weit wie möglich ausgeschlossen sein. Andere Auswahlkriterien
+sind verboten.
 2 Der Spender darf seine Samenzellen nur einer Stelle zur Verfügung stellen; er ist
 
 vor der Spende ausdrücklich darauf hinzuweisen.
@@ -492,20 +502,20 @@ werden.
 Kindern verwendet werden.
 3 Bei der Anwendung eines Fortpflanzungsverfahrens darf zwischen den Personen,
 
-von denen die Keimzellen stammen, kein Ehehindernis nach Artikel 95 des ZGB4
+von denen die Keimzellen stammen, kein Ehehindernis nach Artikel 95 des ZGB5
 bestehen.
 4 Bei der Auswahl gespendeter Samenzellen dürfen nur die Blutgruppe und die
 
 Ähnlichkeit der äusseren Erscheinung des Spenders mit dem Mann, zu dem ein Kindesverhältnis begründet werden soll, berücksichtigt werden.
-4
+5
 
 SR 210
 
 7
 
-814.90
+810.11
 
-Schutz des ökologischen Gleichgewichts
+Medizin und Menschenwürde
 
 Art. 23
 
@@ -513,10 +523,12 @@ Kindesverhältnis
 
 1 Das Kind, das nach den Bestimmungen dieses Gesetzes durch eine Samenspende
 
-gezeugt worden ist, kann das Kindesverhältnis zum Ehemann der Mutter nicht anfechten. Für die Anfechtungsklage des Ehemannes ist das ZGB5 anwendbar.
+gezeugt worden ist, kann das Kindesverhältnis zum Ehemann der Mutter nicht
+anfechten. Für die Anfechtungsklage des Ehemannes ist das ZGB6 anwendbar.
 2 Ist ein Kind durch eine Samenspende gezeugt worden, so ist die Vaterschaftsklage
 gegen den Samenspender (Art. 261 ff. ZGB) ausgeschlossen; die Klage ist jedoch
-zulässig, wenn die Samenspende wissentlich bei einer Person erfolgt, die keine Bewilligung für die Fortpflanzungsverfahren oder für die Konservierung und Vermittlung gespendeter Samenzellen hat.
+zulässig, wenn die Samenspende wissentlich bei einer Person erfolgt, die keine
+Bewilligung für die Fortpflanzungsverfahren oder für die Konservierung und Vermittlung gespendeter Samenzellen hat.
 
 Art. 24
 
@@ -544,9 +556,9 @@ d.
 
 Angaben zur äusseren Erscheinung.
 
-3 Über die Frau, für welche die gespendeten Samenzellen verwendet werden, und ih-
+3 Über die Frau, für welche die gespendeten Samenzellen verwendet werden, und
 
-ren Ehemann sind folgende Daten festzuhalten:
+ihren Ehemann sind folgende Daten festzuhalten:
 a.
 
 Name und Vorname, Geburtstag und Geburtsort, Wohnort, Heimatort oder
@@ -563,8 +575,10 @@ Art. 25
 1 Die behandelnde Ärztin oder der behandelnde Arzt muss die Daten nach Artikel 24
 
 unverzüglich nach der Geburt des Kindes dem Eidgenössischen Amt für das Zivilstandswesen (Amt) übermitteln.
-2 Ist der Ärztin oder dem Arzt eine Geburt nicht bekannt geworden, so sind die Daten unverzüglich nach dem errechneten Geburtstermin zu übermitteln, es sei denn, es
-stehe fest, dass die Behandlung nicht zum Erfolg geführt hat.
+2 Ist der Ärztin oder dem Arzt eine Geburt nicht bekannt geworden, so sind die
+
+Daten unverzüglich nach dem errechneten Geburtstermin zu übermitteln, es sei
+denn, es stehe fest, dass die Behandlung nicht zum Erfolg geführt hat.
 3 Der Bundesrat erlässt die erforderlichen Datenschutzbestimmungen.
 
 Art. 26
@@ -573,7 +587,7 @@ Aufbewahrung der Daten
 
 Das Amt bewahrt die Daten während 80 Jahren auf.
 
-5
+6
 
 8
 
@@ -583,7 +597,7 @@ Fortpflanzungsmedizingesetz
 
 Art. 27
 
-814.90
+810.11
 
 Auskunft
 
@@ -602,9 +616,7 @@ diese erteilt.
 4 Der Bundesrat kann die Behandlung von Auskunftsgesuchen einer eidgenössischen
 
 Fachkommission übertragen.
-5 Entscheide des Amtes oder der Fachkommission unterliegen der Beschwerde an
-
-die Eidgenössische Datenschutzkommission und letztinstanzlich der Verwaltungsgerichtsbeschwerde an das Bundesgericht.
+5 ...7
 
 3. Kapitel: Nationale Ethikkommission
 Art. 28
@@ -625,7 +637,8 @@ Lücken in der Gesetzgebung aufzuzeigen;
 
 c.
 
-die Bundesversammlung, den Bundesrat und die Kantone auf Anfrage zu beraten;
+die Bundesversammlung, den Bundesrat und die Kantone auf Anfrage zu
+beraten;
 
 d.
 
@@ -635,13 +648,18 @@ die Öffentlichkeit über wichtige Erkenntnisse zu informieren und die Diskussio
 
 Humanmedizin. Er erlässt die Ausführungsbestimmungen.
 
+7
+
+Aufgehoben durch Anhang Ziff. 87 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+
 9
 
-814.90
+810.11
 
-Schutz des ökologischen Gleichgewichts
+Medizin und Menschenwürde
 
-4. Kapitel: Strafbestimmungen
+4. Kapitel: Strafbestimmungen8
 Art. 29
 
 Missbräuchliche Gewinnung von Embryonen
@@ -679,20 +697,34 @@ Missbrauch von Keimgut
 
 1 Wer eine Imprägnation oder eine Weiterentwicklung zum Embryo mit Keimgut
 
-bewirkt, das einem Embryo oder einem Fötus entnommen worden ist, wird mit Gefängnis bestraft.
+bewirkt, das einem Embryo oder einem Fötus entnommen worden ist, wird mit
+Gefängnis bestraft.
 2 Wer menschliches Keimgut oder Erzeugnisse aus Embryonen oder Föten entgelt-
 
 lich veräussert oder erwirbt, wird mit Gefängnis oder mit Busse bestraft.
 3 Handelt die Täterin oder der Täter gewerbsmässig, so ist die Strafe Gefängnis und
-Busse bis 100 000 Franken.
 
+Busse bis 100 000 Franken.
 Art. 33
 
 Unzulässige Auswahl von Keimzellen
 
 Wer bei einem Fortpflanzungsverfahren die Keimzellen nach dem Geschlecht oder
 auf Grund einer genetischen Untersuchung auswählt, ohne dass damit die Übertragung einer schweren, unheilbaren Krankheit auf die Nachkommen verhindert werden soll, wird mit Gefängnis oder mit Busse bestraft.
+
+8
+
+10
+
+Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+
+Fortpflanzungsmedizingesetz
+
 Art. 34
+
+810.11
 
 Handeln ohne Einwilligung oder Bewilligung
 
@@ -700,13 +732,6 @@ Handeln ohne Einwilligung oder Bewilligung
 
 zellen stammen, oder des zu behandelnden Paares anwendet, wird mit Gefängnis
 oder mit Busse bestraft.
-
-10
-
-Fortpflanzungsmedizingesetz
-
-814.90
-
 2 Ebenso wird bestraft, wer ohne Bewilligung oder auf Grund einer durch unwahre
 
 Angaben erschlichenen Bewilligung Fortpflanzungsverfahren anwendet oder Keimzellen oder imprägnierte Eizellen konserviert oder vermittelt.
@@ -773,6 +798,12 @@ h.
 
 als Spender Samenzellen mehreren Inhaberinnen oder Inhabern einer Bewilligung nach Artikel 8 Absatz 1 zur Verfügung stellt;
 
+11
+
+810.11
+
+Medizin und Menschenwürde
+
 i.
 
 entgegen Artikel 22 Absätze 1–3 gespendete Samenzellen verwendet;
@@ -782,13 +813,7 @@ j.
 die nach Artikel 24 vorgeschriebenen Daten unrichtig oder unvollständig
 aufzeichnet.
 
-11
-
-814.90
-
 Art. 38
-
-Schutz des ökologischen Gleichgewichts
 
 Zuständige Behörde
 
@@ -798,7 +823,7 @@ Kantonen.
 5. Kapitel: Schlussbestimmungen
 1. Abschnitt: Änderung bisherigen Rechts
 Art. 39
-Das ZGB6 wird wie folgt geändert:
+Das ZGB9 wird wie folgt geändert:
 Art. 256 Abs. 3
 ...
 
@@ -831,6 +856,17 @@ Aufbewahrung von Embryonen
 1 Wer beim Inkrafttreten dieses Gesetzes Embryonen aufbewahrt, muss dies inner-
 
 halb von drei Monaten der Bewilligungsbehörde melden. Artikel 11 ist anwendbar.
+
+9
+
+12
+
+SR 210. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
+
+Fortpflanzungsmedizingesetz
+
+810.11
+
 2 Die
 
 Embryonen dürfen zum Zweck der Fortpflanzung höchstens bis zum
@@ -838,18 +874,8 @@ Embryonen dürfen zum Zweck der Fortpflanzung höchstens bis zum
 Zweck verwendet oder läuft diese Frist ab, so dürfen sie nach Aufklärung und mit
 schriftlicher Einwilligung des betroffenen Paares zu Forschungszwecken bis zum
 31. Dezember 2008 aufbewahrt und, wenn die entsprechende Gesetzgebung in Kraft
+tritt, nach deren Bestimmungen verwendet werden. Das betroffene Paar kann verlangen, dass es vor der Verwendung eines Embryos zu Forschungszwecken nochmals um seine Einwilligung angefragt wird.10
 
-6
-
-12
-
-SR 210. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-
-Fortpflanzungsmedizingesetz
-
-814.90
-
-tritt, nach deren Bestimmungen verwendet werden. Das betroffene Paar kann verlangen, dass es vor der Verwendung eines Embryos zu Forschungszwecken nochmals um seine Einwilligung angefragt wird.7
 Art. 43
 
 Kindesverhältnis
@@ -861,10 +887,10 @@ Art. 44
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 20018
+Datum des Inkrafttretens: 1. Januar 200111
 
-7
-8
+10
+11
 
 Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft bis zum 31. Dez. 2008
 (AS 2003 3681; BBl 2003 1163).
@@ -872,8 +898,8 @@ BRB vom 4. Dez. 2000 (AS 2000 3067)
 
 13
 
-814.90
+810.11
 
 14
 
-Schutz des ökologischen Gleichgewichts
+Medizin und Menschenwürde

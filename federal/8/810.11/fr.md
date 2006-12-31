@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/554"
 title: "Loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée (LPMA)"
 short: "LPMA"
 lang: "fr"
-version: "2003-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20031004/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-554-20031004-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-554-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Loi fédérale
 sur la procréation médicalement assistée
 
-814.90
+810.11
 
 (LPMA)
-du 18 décembre 1998 (Etat le 14 octobre 2003)
+du 18 décembre 1998 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 24novies, al. 1 et 2, 64 et 64bis de la constitution1,
@@ -46,103 +46,82 @@ Définitions
 Dans la présente loi, on entend par:
 a.
 
-procréation
-les méthodes permettant d’induire une grossesse en
-médicalement assistée: dehors de l’union naturelle de l’homme et de la
-femme, en particulier l’insémination, la fécondation in vitro avec transfert d’embryons et le transfert de gamètes;
+procréation médicalement assistée: les méthodes permettant d’induire une
+grossesse en dehors de l’union naturelle de l’homme et de la femme, en particulier l’insémination, la fécondation in vitro avec transfert d’embryons et le
+transfert de gamètes;
 
 b.
 
-insémination:
-
-l’introduction, à l’aide d’instruments, de spermatozoïdes dans les voies génitales de la femme;
+insémination: l’introduction, à l’aide d’instruments, de spermatozoïdes dans
+les voies génitales de la femme;
 
 c.
 
-fécondation in vitro:
-
-la fusion d’un ovule et d’un spermatozoïde en dehors du corps de la femme;
+fécondation in vitro: la fusion d’un ovule et d’un spermatozoïde en dehors
+du corps de la femme;
 
 d.
 
-transfert de gamètes:
-
-l’introduction, à l’aide d’instruments, de spermatozoïdes et d’ovules dans la matrice ou les trompes
-de la femme;
+transfert de gamètes: l’introduction, à l’aide d’instruments, de spermatozoïdes et d’ovules dans la matrice ou les trompes de la femme;
 
 e.
 
-gamètes:
-
-les spermatozoïdes et les ovules;
+gamètes: les spermatozoïdes et les ovules;
 
 RO 2000 3055
 1
 [RS 1 3; RO 1992 1579]. Aux dispositions mentionnées correspondent actuellement les
-art. 119, 120, 122 et 123 de la Constitution du 18 avril 1999 (RS 101).
+art. 119, 122 et 123 de la Constitution du 18 avril 1999 (RS 101).
 2
 FF 1996 III 197
 
 1
 
-814.90
+810.11
 
-Protection de l'équilibre écologique
+Médecine et dignité humaine
 
 f.
 
-cellules germinatives: les gamètes (y compris les cellules germinales primitives), ovules imprégnés et cellules embryonnaires dont l’information génétique est transmise
-aux descendants;
+cellules germinatives: les gamètes (y compris les cellules germinales primitives), ovules imprégnés et cellules embryonnaires dont l’information
+génétique est transmise aux descendants;
 
 g.
 
-imprégnation:
-
-la pénétration d’un spermatozoïde dans le plasma
-d’un ovule, notamment à la suite d’une insémination, d’un transfert de gamètes ou d’une fécondation in vitro;
+imprégnation: la pénétration d’un spermatozoïde dans le plasma d’un ovule,
+notamment à la suite d’une insémination, d’un transfert de gamètes ou d’une
+fécondation in vitro;
 
 h.
 
-ovule imprégné:
-
-l’ovule pénétré par un spermatozoïde avant la fusion des noyaux;
+ovule imprégné: l’ovule pénétré par un spermatozoïde avant la fusion des
+noyaux;
 
 i.
 
-embryon:
-
-le fruit de la fusion des noyaux jusqu’à la fin de
-l’organogenèse;
+embryon: le fruit de la fusion des noyaux jusqu’à la fin de l’organogenèse;
 
 j.
 
-fœtus:
-
-le fruit de la conception après l’organogenèse et
-jusqu’à la naissance;
+fœtus: le fruit de la conception après l’organogenèse et jusqu’à la naissance;
 
 k.
 
-mère de substitution:
-
-une femme qui accepte de porter un enfant conçu
-au moyen d’une méthode de procréation médicalement assistée et de le remettre définitivement à
-des tiers après l’accouchement;
+mère de substitution: une femme qui accepte de porter un enfant conçu au
+moyen d’une méthode de procréation médicalement assistée et de le remettre
+définitivement à des tiers après l’accouchement;
 
 l.
 
-clonage:
+clonage: la création artificielle d’êtres génétiquement identiques;
 
-la création artificielle d’êtres génétiquement identiques;
-
-m. formation de chimères: la réunion de cellules totipotentes provenant de
-deux ou plusieurs embryons génétiquement différents. Sont des cellules totipotentes les cellules
-embryonnaires encore aptes à former les tissus les
-plus divers;
+m. formation de chimères: la réunion de cellules totipotentes provenant de deux
+ou plusieurs embryons génétiquement différents. Sont des cellules totipotentes les cellules embryonnaires encore aptes à former les tissus les plus
+divers;
 n.
 
-formation d’hybrides: l’introduction d’un spermatozoïde non humain
-dans un ovule humain ou d’un spermatozoïde humain dans un ovule non humain.
+formation d’hybrides: l’introduction d’un spermatozoïde non humain dans
+un ovule humain ou d’un spermatozoïde humain dans un ovule non humain.
 
 Chapitre 2
 Section 1
@@ -159,34 +138,34 @@ Bien de l’enfant
 
 a.
 
-3
-
-2
-
 à l’égard desquels un rapport de filiation peut être établi (au sens des art. 252
 à 263 du code civil, CC3), et
 
-RS 210
-
-Procréatiom médicalement assistée - LF
-
 b.
-
-814.90
 
 qui, en considération de leur âge et de leur situation personnelle, paraissent
 être à même d’élever l’enfant jusqu’à sa majorité.
 
 3 Seul un couple marié peut recourir à un don de sperme.
 4 Il est interdit d’utiliser les gamètes ou les ovules imprégnés d’une personne après
-sa mort.
 
+sa mort.
 Art. 4
 
 Pratiques interdites
 
 Le don d’ovules et d’embryons ainsi que la maternité de substitution sont interdits.
+3
+
+2
+
+RS 210
+
+Procréatiom médicalement assistée – LF
+
 Art. 5
+
+810.11
 
 Indications
 
@@ -201,12 +180,13 @@ b.
 si le risque de transmission d’une maladie grave et incurable aux descendants ne peut être écarté d’une autre manière.
 
 2 Lors de la sélection des gamètes, il est interdit d’influer sur le sexe ou sur d’autres
+
 caractéristiques de l’enfant, excepté lorsque le risque de transmission d’une maladie
 grave et incurable aux descendants ne peut être écarté d’une autre manière. L’art. 22,
 al. 3, est réservé.
 3 Le prélèvement d’une ou plusieurs cellules sur un embryon in vitro et leur analyse
-sont interdits.
 
+sont interdits.
 Art. 6
 
 Information et conseil
@@ -237,15 +217,11 @@ les aspects juridiques et financiers.
 2 Il abordera également de manière appropriée les autres possibilités de réaliser le
 
 désir d’enfant ou d’opter pour un projet de vie différent.
-3 Un temps de réflexion de quatre semaines en principe doit s’écouler entre l'entretien avec le couple et le traitement. Le médecin doit signaler la possibilité d’être
+3 Un temps de réflexion de quatre semaines en principe doit s’écouler entre l’entre-
+
+tien avec le couple et le traitement. Le médecin doit signaler la possibilité d’être
 conseillé par une autre personne.
 4 Une assistance psychologique doit être offerte avant, pendant et après le traitement.
-
-3
-
-814.90
-
-Protection de l'équilibre écologique
 
 Art. 7
 
@@ -263,6 +239,12 @@ couple concerné.
 
 de grossesse multiple, le traitement ne doit être entrepris que si le couple accepte la
 naissance de tous les enfants.
+
+3
+
+810.11
+
+Médecine et dignité humaine
 
 Section 2
 
@@ -315,18 +297,11 @@ e.
 
 garantir que les gamètes et les ovules imprégnés seront conservés conformément à l’état des connaissances scientifiques et techniques.
 
-3 Une consultation génétique prenant en compte tous les aspects du cas doit être of-
+3 Une consultation génétique prenant en compte tous les aspects du cas doit être
 
-ferte aux couples qui recourent à la procréation médicalement assistée dans le but
+offerte aux couples qui recourent à la procréation médicalement assistée dans le but
 d’empêcher la transmission d’une maladie grave et incurable.
-
-4
-
-Procréatiom médicalement assistée - LF
-
 Art. 10
-
-814.90
 
 Conservation et cession des gamètes et des ovules imprégnés
 
@@ -334,6 +309,8 @@ Conservation et cession des gamètes et des ovules imprégnés
 
 imprégnés ou à pratiquer la cession de sperme provenant de dons.
 2 Ils doivent à cet effet garantir:
+
+4
 
 a.
 
@@ -349,11 +326,15 @@ c.
 que les gamètes et les ovules imprégnés seront conservés conformément à
 l’état des connaissances scientifiques et techniques.
 
+Procréatiom médicalement assistée – LF
+
 Art. 11
+
+810.11
 
 Rapport d’activité
 
-1 Toute personne titulaire d’une autorisation doit présenter un rapport annuel d'acti-
+1 Toute personne titulaire d’une autorisation doit présenter un rapport annuel d’acti-
 
 vité à l’autorité qui la lui a délivrée.
 2 Le rapport doit mentionner:
@@ -396,24 +377,13 @@ tions d’octroi de cette dernière et, le cas échéant, les charges dont elle 
 2 Elle effectue des contrôles non annoncés.
 3 Si elle constate une violation grave de la présente loi, elle retire l’autorisation.
 
-Art. 13
-
-Voie de droit
-
-Les décisions rendues par l’autorité qui délivre l’autorisation peuvent faire l’objet,
-en dernière instance, d’un recours de droit administratif au Tribunal fédéral.
+Art. 134
 Art. 14
 
 Dispositions d’exécution
 
 Le Conseil fédéral édicte les dispositions d’exécution concernant l’octroi et le retrait
 de l’autorisation, le rapport d’activité et la surveillance.
-
-5
-
-814.90
-
-Protection de l'équilibre écologique
 
 Section 3
 
@@ -427,14 +397,27 @@ Conservation des gamètes
 
 écrit et pendant cinq ans au maximum.
 2 Un délai plus long peut être convenu avec les personnes qui donnent leurs gamètes
+
 à conserver pour assurer leur propre descendance avant un traitement médical ou
 l’exercice d’une activité qui peut les rendre stériles ou endommager leur patrimoine
 héréditaire.
+4
+
+Abrogé par le ch. 87 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+
+5
+
+810.11
+
+Médecine et dignité humaine
+
 3 Toute personne peut révoquer, par écrit et en tout temps, son consentement à la
+
 conservation et à l’utilisation de ses gamètes.
 4 En cas de révocation du consentement ou d’expiration du délai de conservation, les
-gamètes doivent être immédiatement détruits.
 
+gamètes doivent être immédiatement détruits.
 Art. 16
 
 Conservation des ovules imprégnés
@@ -469,12 +452,9 @@ Développement des embryons
 que le nombre d’ovules imprégnés nécessaire pour induire une grossesse durant un
 cycle de la femme; ce nombre ne peut être supérieur à trois.
 2 L’embryon ne peut être développé hors du corps de la femme que jusqu’au stade
+
 indispensable à la réussite de la nidation dans l’utérus.
 3 La conservation d’embryons est interdite.
-
-6
-
-Procréatiom médicalement assistée - LF
 
 Section 4
 
@@ -484,26 +464,31 @@ Art. 18
 
 Consentement du donneur et information
 
-814.90
-
 1 Le sperme provenant d’un don peut être utilisé uniquement pour la procréation
 
 médicalement assistée et aux fins auxquelles le donneur a consenti par écrit.
 2 Le donneur doit, avant le don, être informé par écrit sur la situation juridique, en
+
 particulier sur le droit de l’enfant de prendre connaissance du dossier du donneur
 (art. 27).
-
 Art. 19
+1 Les
 
 Choix des donneurs
-
-1 Les
 
 donneurs doivent être choisis avec soin selon des critères médicaux, à
 l’exclusion de tout autre critère; en particulier, tout risque pour la santé de la femme
 qui reçoit le sperme doit être écarté autant que possible.
-2 Un homme ne peut donner son sperme qu’à un seul centre; il doit en être expressément informé avant le don.
 
+6
+
+Procréatiom médicalement assistée – LF
+
+810.11
+
+2 Un homme ne peut donner son sperme qu’à un seul centre; il doit en être expres-
+
+sément informé avant le don.
 Art. 20
 
 Cession de sperme
@@ -512,9 +497,10 @@ Cession de sperme
 
 autorisation de pratiquer la procréation médicalement assistée; les données citées à
 l’art. 24, al. 2, doivent être transmises simultanément.
-2 La personne à laquelle a été cédé le sperme provenant d’un don veille à
-l’application de l’art. 22, al. 2.
+2 La
 
+personne à laquelle a été cédé le sperme provenant d’un don veille à
+l’application de l’art. 22, al. 2.
 Art. 21
 
 Gratuité
@@ -528,25 +514,15 @@ Utilisation de sperme provenant de dons
 
 donneurs.
 2 Le sperme d’un même donneur ne peut être utilisé que pour la procréation de huit
+
 enfants au plus.
-3 Aucun lien de parenté au sens de l’art. 95 CC4 ne doit exister entre les personnes
+3 Aucun lien de parenté au sens de l’art. 95 CC5 ne doit exister entre les personnes
 
 dont proviennent les gamètes.
 4 Seuls le groupe sanguin et la ressemblance physique du donneur avec l’homme à
 
 l’égard duquel un lien de filiation sera établi sont déterminants lors de la sélection
 des spermatozoïdes.
-
-4
-
-RS 210
-
-7
-
-814.90
-
-Protection de l'équilibre écologique
-
 Art. 23
 
 Lien de filiation
@@ -554,12 +530,13 @@ Lien de filiation
 1 L’enfant conçu au moyen d’un don de sperme, conformément aux dispositions de
 
 la présente loi, ne peut pas contester le lien de filiation à l’égard du mari de sa mère.
-L’action en désaveu du mari est régie par les dispositions du CC5.
+L’action en désaveu du mari est régie par les dispositions du CC6.
 2 Lorsqu’un enfant a été conçu au moyen d’un don de sperme, l’action en paternité
-contre le donneur (art. 261 ss CC) est exclue; elle est toutefois admise si le donneur
-a sciemment fait don de son sperme à une personne qui n’est pas titulaire d’une autorisation de pratiquer la procréation médicalement assistée ou de conserver le
-sperme provenant de dons et d’en pratiquer la cession.
 
+contre le donneur (art. 261 ss CC) est exclue; elle est toutefois admise si le donneur
+a sciemment fait don de son sperme à une personne qui n’est pas titulaire d’une
+autorisation de pratiquer la procréation médicalement assistée ou de conserver le
+sperme provenant de dons et d’en pratiquer la cession.
 Art. 24
 
 Consignation des données
@@ -567,8 +544,22 @@ Consignation des données
 1 La personne qui conserve ou utilise du sperme provenant de dons doit consigner
 
 ceux-ci de manière sûre.
-2 Les données à consigner relativement aux donneurs sont en particulier les suivantes:
 
+5
+6
+
+RS 210
+RS 210
+
+7
+
+810.11
+
+Médecine et dignité humaine
+
+2 Les données à consigner relativement aux donneurs sont en particulier les suivan-
+
+tes:
 a.
 
 nom et prénom, date et lieu de naissance, domicile, lieu d’origine ou nationalité, profession et formation;
@@ -590,8 +581,7 @@ renseignements sur l’aspect physique.
 nées à consigner sont les suivantes:
 a.
 
-nom et prénom, date et lieu de naissance, domicile, lieu d’origine ou
-nationalité;
+nom et prénom, date et lieu de naissance, domicile, lieu d’origine ou nationalité;
 
 b.
 
@@ -604,27 +594,18 @@ Transmission des données
 1 Le médecin traitant doit, immédiatement après la naissance de l’enfant, transmettre
 
 à l’Office fédéral de l’état civil (office) les données prévues à l’art. 24.
-2 S’il n’a pas connaissance de la naissance, il doit transmettre les données immédiatement après la date présumée de celle-ci, à moins qu’il ne soit établi que le traitement a échoué.
-3 Le Conseil fédéral édicte les dispositions nécessaires relatives à la protection des
-données.
+2 S’il n’a pas connaissance de la naissance, il doit transmettre les données immédia-
 
+tement après la date présumée de celle-ci, à moins qu’il ne soit établi que le traitement a échoué.
+3 Le Conseil fédéral édicte les dispositions nécessaires relatives à la protection des
+
+données.
 Art. 26
 
 Conservation des données
 
 L’office conserve les données pendant 80 ans.
-
-5
-
-8
-
-RS 210
-
-Procréatiom médicalement assistée - LF
-
 Art. 27
-
-814.90
 
 Information
 
@@ -632,18 +613,25 @@ Information
 
 l’identité du donneur et son aspect physique (art. 24, al. 2, let. a et d).
 2 Lorsqu’il peut faire valoir un intérêt légitime, l’enfant, quel que soit son âge, a le
+
 droit d’obtenir toutes les données relatives au donneur (art. 24, al. 2).
 3 Avant que l’office ne communique à l’enfant les données relatives à l’identité du
+
 donneur, il en informe ce dernier, dans la mesure du possible. Si le donneur refuse
 de rencontrer l’enfant, celui-ci doit en être avisé et doit être informé des droits de la
 personnalité du donneur et des droits de la famille de celui-ci. Si l’enfant maintient
 la demande déposée en vertu de l’al. 1, les données lui seront communiquées.
+
+8
+
+Procréatiom médicalement assistée – LF
+
+810.11
+
 4 Le Conseil fédéral peut confier le traitement des demandes à une commission fédé-
 
 rale.
-5 Les décisions de l’office ou de la commission fédérale peuvent faire l’objet d’un
-
-recours à la Commission fédérale de la protection des données et, en dernière instance, d’un recours de droit administratif au Tribunal fédéral.
+5 ...7
 
 Chapitre 3
 
@@ -652,6 +640,7 @@ Commission nationale d’éthique
 Art. 28
 1 Le Conseil fédéral institue une Commission nationale d’éthique (commission).
 2 La commission suit l’évolution dans les domaines des techniques de procréation et
+
 du génie génétique en médecine humaine et donne des avis consultatifs d’ordre éthique sur les questions sociales, scientifiques et juridiques qui en résultent.
 3 Elle doit en particulier:
 
@@ -665,8 +654,7 @@ signaler les lacunes de la législation;
 
 c.
 
-conseiller, sur demande, l’Assemblée fédérale, le Conseil fédéral et les
-cantons;
+conseiller, sur demande, l’Assemblée fédérale, le Conseil fédéral et les cantons;
 
 d.
 
@@ -679,7 +667,7 @@ de la médecine humaine. Il édicte les dispositions d’exécution.
 
 Chapitre 4
 
-Dispositions pénales
+Dispositions pénales8
 
 Art. 29
 
@@ -687,17 +675,26 @@ Production abusive d’embryons
 
 1 Quiconque, à la suite d’une imprégnation, produit un embryon dans un autre but
 
-que celui d’induire ou de permettre d’induire une grossesse sera puni de l'emprisonnement.
-9
-
-814.90
-
-Protection de l'équilibre écologique
-
+que celui d’induire ou de permettre d’induire une grossesse sera puni de l’emprisonnement.
 2 Sera puni de la même peine quiconque conserve un ovule imprégné dans un autre
+
 but que celui d’induire ou de permettre d’induire une grossesse.
 
+7
+8
+
+Abrogé par le ch. 87 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
+
+9
+
+810.11
 Art. 30
+
+Médecine et dignité humaine
 
 Développement d’un embryon hors du corps de la femme
 
@@ -725,11 +722,12 @@ Utilisation abusive du patrimoine germinal
 d’embryon en utilisant du matériel germinal provenant d’un embryon ou d’un fœtus
 sera puni de l’emprisonnement.
 2 Quiconque aliène ou acquiert à titre onéreux du matériel germinal humain et des
+
 produits résultant d’embryons ou de fœtus sera puni de l’emprisonnement ou de
 l’amende.
 3 La peine sera l’emprisonnement et l’amende jusqu’à 100 000 francs si l’auteur a
-agi par métier.
 
+agi par métier.
 Art. 33
 
 Sélection de gamètes
@@ -744,40 +742,46 @@ Défaut de consentement ou d’autorisation
 
 obtenu le consentement du couple et, le cas échéant, du donneur sera puni de
 l’emprisonnement ou de l’amende.
-2 Sera puni de la même peine quiconque pratique la procréation médicalement assistée, conserve des gamètes ou des ovules imprégnés ou en pratique la cession alors
-qu’il n’est pas au bénéfice de l’autorisation requise ou qu’il l’a obtenue par de fausses déclarations.
+2 Sera
 
-10
-
-Procréatiom médicalement assistée - LF
-
+puni de la même peine quiconque pratique la procréation médicalement
+assistée, conserve des gamètes ou des ovules imprégnés ou en pratique la cession
+alors qu’il n’est pas au bénéfice de l’autorisation requise ou qu’il l’a obtenue par de
+fausses déclarations.
 Art. 35
-
-814.90
 
 Intervention dans le patrimoine germinal
 
 1 Quiconque modifie le patrimoine héréditaire des cellules germinatives ou des cel-
 
 lules embryonnaires humaines sera puni de l’emprisonnement.
+
+10
+
+Procréatiom médicalement assistée – LF
+
+810.11
+
 2 Sera puni de la même peine quiconque utilise, pour une imprégnation, des gamètes
+
 ayant subi une modification artificielle de leur patrimoine héréditaire ou utilise, pour
 le développer jusqu’au stade d’embryon, un ovule imprégné ayant subi une telle
 modification.
 3 L’al. 1 n’est pas applicable lorsque la modification du patrimoine héréditaire est un
+
 effet inévitable de la chimiothérapie, de la radiothérapie ou de tout autre traitement
 médical auquel la personne concernée s’est soumise.
-
 Art. 36
 
 Clonage, formation de chimères et d’hybrides
 
-1 Quiconque crée un clone, une chimère ou un hybride sera puni de l'emprisonne-
+1 Quiconque crée un clone, une chimère ou un hybride sera puni de l’emprisonne-
 
 ment.
-2 Sera puni de la même peine quiconque transfère un embryon de chimère ou
-d’hybride à une femme ou à un animal.
+2 Sera
 
+puni de la même peine quiconque transfère un embryon de chimère ou
+d’hybride à une femme ou à un animal.
 Art. 37
 
 Contraventions
@@ -828,26 +832,26 @@ j.
 consigne de manière inexacte ou incomplète les données mentionnées à
 l’art. 24.
 
-11
-
-814.90
-
 Art. 38
-
-Protection de l'équilibre écologique
 
 Autorités compétentes
 
 La poursuite et le jugement des infractions à la présente loi sont du ressort des cantons.
 
+11
+
+810.11
+
 Chapitre 5
 Section 1
+
+Médecine et dignité humaine
 
 Dispositions finales
 Modification du droit en vigueur
 
 Art. 39
-Le code civil6 est modifié comme suit:
+Le code civil9 est modifié comme suit:
 Art. 256, al. 3
 ...
 
@@ -874,33 +878,40 @@ Droit à l’information
 avant l’entrée en vigueur de la présente loi, mais n’est utilisé qu’après cette date.
 2 Dans les autres cas, l’art. 27 est applicable par analogie et il appartient au médecin
 
-qui a appliqué une méthode de procréation médicalement assistée utilisant des gamètes provenant d’un don de fournir les renseignements nécessaires.
+qui a appliqué une méthode de procréation médicalement assistée utilisant des
+gamètes provenant d’un don de fournir les renseignements nécessaires.
 Art. 42
 
 Conservation d’embryons
 
-1 Toute personne qui, lors de l’entrée en vigueur de la présente loi, conserve des em-
+1 Toute personne qui, lors de l’entrée en vigueur de la présente loi, conserve des
 
-bryons doit le signaler à l’autorité qui délivre l’autorisation dans un délai de trois
+embryons doit le signaler à l’autorité qui délivre l’autorisation dans un délai de trois
 mois. L’art. 11 est applicable.
-2 Les embryons peuvent être conservés à des fins de procréation au plus tard
-jusqu’au 31 décembre 2005. Si ces embryons ne sont pas utilisés à cette fin ou si
-leur délai de conservation expire, et pour autant que le couple concerné ait été dûment informé et ait donné son consentement éclairé par écrit, ils peuvent être conservés à des fins de recherche jusqu’au 31 décembre 2008 et utilisés selon les dispo-
+2 Les embryons peuvent être conservés à des fins de procréation au plus tard jus-
 
-6
+qu’au 31 décembre 2005. Si ces embryons ne sont pas utilisés à cette fin ou si leur
+délai de conservation expire, et pour autant que le couple concerné ait été dûment
+informé et ait donné son consentement éclairé par écrit, ils peuvent être conservés à
+des fins de recherche jusqu’au 31 décembre 2008 et utilisés selon les dispositions de
+la loi y relative au moment où celle-ci entrera en vigueur. Le couple concerné peut
+exiger que son consentement soit sollicité une nouvelle fois avant qu’un embryon
+soit utilisé à des fins de recherche.10
+
+9
+10
 
 12
 
 RS 210. La modification mentionnée ci-dessous est insérée dans ledit code.
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur jusqu’au 31 déc. 2008
+(RO 2003 3681; FF 2003 1163).
 
-Procréatiom médicalement assistée - LF
+Procréatiom médicalement assistée – LF
 
-814.90
-
-sitions de la loi y relative au moment où celle-ci entrera en vigueur. Le couple
-concerné peut exiger que son consentement soit sollicité une nouvelle fois avant
-qu’un embryon soit utilisé à des fins de recherche.7
 Art. 43
+
+810.11
 
 Lien de filiation
 
@@ -916,19 +927,16 @@ Art. 44
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 20018
+Date de l’entrée en vigueur: 1er janvier 200111
 
-7
-8
+11
 
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur jusqu'au 31 déc. 2008
-(RO 2003 3681; FF 2003 1163).
 ACF du 4 déc. 2000 (RO 2000 3067)
 
 13
 
-814.90
+810.11
 
 14
 
-Protection de l'équilibre écologique
+Médecine et dignité humaine
