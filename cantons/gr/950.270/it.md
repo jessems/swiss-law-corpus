@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "950.270"
 title: "Ausführungsbestimmungen zum Gesetz über den sozialen Wohnungsbau und die Verbesserung der Wohnverhältnisse im Berggebiet"
 lang: "it"
-version: "1986-01-01"
-source: "https://www.lexfind.ch/tolv/39263/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/39266/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7706"
 format: "pdf"
 ---
@@ -15,15 +15,17 @@ emanate dal Governo il 2 dicembre 1985
 in base all'art. 35 dell'ordinanza d'esecuzione del Gran Consiglio del 5 ottobre 1984 1 della legge sulla costruzione di
 abitazioni a scopo sociale e sul miglioramento delle condizioni d'abitazione nella regione di montagna
 I.
-Art.
 
 Generalità
-1
+
+Art.
+
+1 2
 
 Ufficio cantonale competente
 
-Il competente ufficio cantonale è l'Ufficio della bonifica e misurazione fondiaria e all'interno dello stesso l'Ufficio per le
-abitazioni.
+Il competente ufficio cantonale è l'Ufficio per l'agricoltura e la geoinformazione (Ufficio) e all'interno dello stesso l'Ufficio
+per le abitazioni.
 Art.
 
 2
@@ -41,14 +43,14 @@ Polizia edilizia
 2 Restano riservate le presenti disposizioni di attuazione, ove esse contengano richieste più severe.
 
 Art.
+1
 
 4
 
 Modifiche
 
-1 Le modifiche di progetti nonché le trasformazioni e gli ampliamenti successivi presuppongono il consenso dell'Ufficio
+3 Le modifiche di progetti nonché le trasformazioni e gli ampliamenti successivi presuppongono il consenso dell'Ufficio.
 
-della bonifica e misurazione fondiaria.
 2 Il consenso viene dato, se gli oneri e le condizioni vengono rispettati.
 
 Art.
@@ -75,14 +77,15 @@ d)
 gli affitti stabiliti vengono superati.
 
 Art.
+1
 
 6
 
 Sospensione
 
-1 In casi di rigore di cui il debitore non ha colpa, su domanda motivata l'ammortamento di mutui può essere sospeso dal
+4 In casi di rigore di cui il debitore non ha colpa, su domanda motivata l'ammortamento di mutui può essere sospeso
 
-Dipartimento dell'interno e dell'economia pubblica.
+dal Dipartimento dell'economia pubblica e socialità.
 2 Il periodo di ammortamento può essere prorogato al massimo di 20 anni.
 
 Art.
@@ -115,7 +118,7 @@ Requisiti edilizi, superficie abitabile netta, superfici dei locali
 1 I requisiti edilizi, le superfici abitabili nette minime nonché le superfici minime dei locali si conformano alle norme del
 
 diritto federale.
-2 L'"Appendice tecnica" pubblicata periodicamente dall'Ufficio federale per l'abitazione è vincolante.
+2 L'«Appendice tecnica» pubblicata periodicamente dall'Ufficio federale per l'abitazione è vincolante.
 
 Art.
 
@@ -125,11 +128,9 @@ Limite dei costi
 
 1 I limiti dei costi di costruzione consentiti qui di seguito elencati non possono essere superati:
 
-Numero dei
-locali
+Numero dei locali
 
-Superficie abitabile
-netta
+Superficie abitabile netta
 
 Costi di costruzione
 
@@ -137,25 +138,19 @@ Costi di costruzione
 
 89 m2
 
-fr.
-
-226 000.–
+fr. 226 000.–
 
 5 locali
 
 100 m2
 
-fr.
-
-246 000.–
+fr. 246 000.–
 
 6 locali
 
 107 m2
 
-fr.
-
-266 000.–
+fr. 266 000.–
 
 2 I costi di costruzione massimi di cui al capoverso 1 aumentano del 10 percento per le abitazioni in condominio e del 35
 
@@ -245,19 +240,21 @@ I costi di costruzione si compongono dei lavori preliminari (CCC posizione 1), d
 esterni (CCC posizione 4) e dei costi secondari (CCC posizione 5).
 IV.
 Art.
+1
 
 Procedura
 18
 
 Domande
 
-1 Le domande devono essere presentate all'Ufficio della bonifica e misurazione fondiaria per l'inoltro all'Ufficio per le
+5 Le domande devono essere presentate all'Ufficio per l'inoltro all'Ufficio per le abitazioni.
 
-abitazioni.
 2 Per il resto la procedura si conforma alle norme del diritto federale.
-3 L'Ufficio per le abitazioni può emanare delle istruzioni e pubblicare dei fogli d'istruzione. Questi sono subordinati
+3
 
-all'approvazione del Dipartimento dell'interno e dell'economia pubblica.
+6 L'Ufficio per le abitazioni può emanare delle istruzioni e pubblicare dei fogli d'istruzione. Questi sono subordinati
+
+all'approvazione del Dipartimento dell'economia pubblica e socialità.
 V.
 
 Entrata in vigore
@@ -273,3 +270,23 @@ Note finali
 1
 
 CSC 950.260
+
+2
+
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4307; entrato in vigore il 1° gen. 2007
+
+3
+
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4307; entrato in vigore il 1° gen. 2007
+
+4
+
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4307; entrato in vigore il 1° gen. 2007
+
+5
+
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4307; entrato in vigore il 1° gen. 2007
+
+6
+
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4307; entrato in vigore il 1° gen. 2007
