@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/667"
 title: "Legge federale del 13 dicembre 2002 sull'eliminazione di svantaggi nei confronti dei disabili (Legge sui disabili, LDis)"
 short: "LDis"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20050101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’eliminazione di svantaggi nei confronti dei disabili
 151.3
 
 (Legge sui disabili, LDis)
-del 13 dicembre 2002 (Stato 22 dicembre 2003)
+del 13 dicembre 2002 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 8 capoverso 4, 87, 92 capoverso 1 e 112 capoverso 6
@@ -309,8 +309,7 @@ Gratuità della procedura
 modo temerario o con leggerezza.
 3 Le spese di procedura dinanzi al Tribunale federale sono disciplinate dalla legge
 
-federale del 16 dicembre 194318 sull’organizzazione giudiziaria. La tassa di giustizia
-è compresa tra 200 e 1000 franchi e non è fissata in funzione del valore litigioso.
+federale del 17 giugno 200518 sul Tribunale federale.19
 
 Sezione 3: Proporzionalità
 Art. 11
@@ -345,13 +344,15 @@ Casi particolari
 
 l’autorità amministrativa non ordina l’eliminazione dello svantaggio nell’accesso a
 costruzioni, impianti o abitazioni ai sensi dell’articolo 3 lettera a, c e d, se l’onere
-per l’adeguamento supera il 5 per cento del valore assicurativo della costruzione o
-del valore a nuovo dell’impianto oppure il 20 per cento delle spese di rinnovo.
+
 17
 18
+19
 
 RS 784.40
 RS 173.110
+Nuovo testo giusta il n. 5 dell’all. alla legge del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 5
 
@@ -359,6 +360,8 @@ RS 173.110
 
 Diritti fondamentali
 
+per l’adeguamento supera il 5 per cento del valore assicurativo della costruzione o
+del valore a nuovo dell’impianto oppure il 20 per cento delle spese di rinnovo.
 2 Nella ponderazione degli interessi secondo l’articolo 11 capoverso 1, il giudice o
 l’autorità amministrativa considera il termine transitorio per l’adeguamento dei
 trasporti pubblici (art. 22); tiene pure conto delle modalità d’esecuzione definite
@@ -377,7 +380,7 @@ Provvedimenti nel settore del personale
 
 disposizione per garantire ai disabili pari opportunità. Adotta i provvedimenti necessari all’attuazione della legge in tutti i rapporti di lavoro e a tutti i livelli, in particolare in occasione dell’assunzione di personale.
 2 Il capoverso 1 si applica ai datori di lavoro ai sensi dell’articolo 3 della legge del
-24 marzo 200019 sul personale federale.
+24 marzo 200020 sul personale federale.
 
 Art. 14
 
@@ -395,28 +398,27 @@ norme tecniche fissate dalle organizzazioni private.
 3 A complemento delle prestazioni dell’assicurazione per l’invalidità, la Confedera-
 
 zione può:
+a.
 
-19
+20
 
 6
-
-a.
 
 sostenere misure dei Cantoni destinate a promuovere l’uso del linguaggio
 dei segni e del linguaggio parlato nella formazione scolastica e professionale
 delle persone affette da disturbi del linguaggio e audiolese e le conoscenze
 linguistiche delle persone ipovedenti;
 
-b.
-
-sostenere organizzazioni e istituzioni a scopo non lucrativo e d’importanza
-nazionale che si adoperano per le esigenze politiche di linguaggio e di comprensione delle persone affette da disturbi del linguaggio, audiolese e ipovedenti
-
 RS 172.220.1
 
 Eliminazione di svantaggi nei confronti dei disabili - L
 
+b.
+
 151.3
+
+sostenere organizzazioni e istituzioni a scopo non lucrativo e d’importanza
+nazionale che si adoperano per le esigenze politiche di linguaggio e di comprensione delle persone affette da disturbi del linguaggio, audiolese e ipovedenti
 
 4 La Confederazione può sostenere misure volte a rendere le trasmissioni televisive
 
@@ -601,9 +603,9 @@ Referendum ed entrata in vigore
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
 Data dell’entrata in vigore: 1° gennaio 2004
-Le cifre 2 e 3 dell’allegato entrano in vigore il 1° gennaio 200520
+Le cifre 2 e 3 dell’allegato entrano in vigore il 1° gennaio 200521
 
-20
+21
 
 DCF del 25 giu. 2003 (RU 2003 4496).
 
@@ -619,48 +621,48 @@ Allegato
 Modifica del diritto vigente
 Le leggi qui appresso sono modificate come segue:
 
-1. Legge federale del 9 ottobre 199221 sulla statistica federale
+1. Legge federale del 9 ottobre 199222 sulla statistica federale
 Art. 3 cpv. 2 lett. d
 ...
 
-2. Legge federale del 14 dicembre 1990 22 sull’imposta federale diretta
+2. Legge federale del 14 dicembre 1990 23 sull’imposta federale diretta
 Art. 33 cpv. 1 lett. h e hbis
 ...
 
-3. Legge federale del 14 dicembre 1990 23 sull’armonizzazione delle
+3. Legge federale del 14 dicembre 1990 24 sull’armonizzazione delle
 imposte dirette dei Cantoni e dei Comuni
 Art. 9 cpv. 2 lett. h e hbis
 ...
 
-4. Legge federale del 19 dicembre 1958 24 sulla circolazione stradale
+4. Legge federale del 19 dicembre 1958 25 sulla circolazione stradale
 Art. 3 cpv. 4 primo periodo
 ...
 Art. 8 cpv. 2 secondo periodo
 ...
 
-21
 22
 23
 24
+25
 
 10
 
-RS 431.01. La modificazione qui appresso è stata inserita nella LF menzionata.
-RS 642.11. La modificazione qui appresso è stata inserita nella LF menzionata.
-RS 642.14. La modificazione qui appresso è stata inserita nella LF menzionata.
-RS 741.01. Le modificazioni qui appresso sono state inserite nella LF menzionata.
+RS 431.01. La modifica qui appresso è stata inserita nella LF menzionata.
+RS 642.11. La modifica qui appresso è stata inserita nella LF menzionata.
+RS 642.14. La modifica qui appresso è stata inserita nella LF menzionata.
+RS 741.01. Le modifica qui appresso sono state inserite nella LF menzionata.
 
 Eliminazione di svantaggi nei confronti dei disabili - L
 
 151.3
 
-5. Legge del 30 aprile 199725 sulle telecomunicazioni
+5. Legge del 30 aprile 199726 sulle telecomunicazioni
 Art. 16 cpv. 1 lett. e nonché cpv. 1bis
 ...
 
-25
+26
 
-RS 784.10. La modificazione qui appresso è stata inserita nella LF menzionata.
+RS 784.10. La modifica qui appresso è stata inserita nella LF menzionata.
 
 11
 
