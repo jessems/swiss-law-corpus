@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379"
 title: "Ordonnance du 3 octobre 1994 sur l'encouragement à la propriété du logement au moyen de la prévoyance professionnelle (OEPL)"
 short: "OEPL"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2379_2379_2379-20060101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2379_2379_2379-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ au moyen de la prévoyance professionnelle
 831.411
 
 (OEPL)
-du 3 octobre 1994 (Etat le 30 août 2005)
+du 3 octobre 1994 (Etat le 17 octobre 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 30c, al. 7, 30f et 97, al. 1, de la loi fédérale du 25 juin 1982
@@ -74,14 +74,6 @@ b.
 
 la copropriété, notamment la propriété par étages;
 
-c.
-
-la propriété commune de la personne assurée avec son conjoint;
-
-d.
-
-le droit de superficie distinct et permanent.
-
 RO 1994 2379
 1
 RS 831.40
@@ -91,9 +83,15 @@ RS 220
 1
 
 831.411
-Art. 3
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
+
+c.3 la propriété commune de la personne assurée avec son conjoint ou son partenaire enregistré;
+d.
+
+le droit de superficie distinct et permanent.
+
+Art. 3
 
 Participations
 
@@ -137,9 +135,12 @@ Montant minimal et limitation
 construction et d’habitation et de formes similaires de participation, ni pour faire
 valoir des droits envers des institutions de libre passage.
 3 Un versement anticipé ne peut être demandé que tous les cinq ans.
-4 Lorsque la personne assurée est âgée de plus de 50 ans, elle peut obtenir au maxi-
+4 Lorsque la personne assurée est âgée de plus de 50 ans, elle peut obtenir au maximum le plus élevé des deux montants suivants:
 
-mum le plus élevé des deux montants suivants:
+3
+
+2
+
 a.
 
 le montant de la prestation de libre passage dont elle disposait à l’âge de
@@ -153,36 +154,35 @@ la moitié de la différence entre la prestation de libre passage au moment du
 versement anticipé et la prestation de libre passage déjà utilisée à ce
 moment-là pour la propriété du logement.
 
+Nouvelle teneur selon le ch. I 1 de l’O du 29 sept. 2006 sur la mise en oeuvre de la loi du
+18 juin 2004 sur le partenariat dans la prévoyance professionnelle vieillesse, survivants et
+invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
+
+Encouragement à la propriété du logement – O
+
 Art. 6
+
+831.411
 
 Paiement
 
 1 L’institution de prévoyance paie le montant du versement anticipé au plus tard six
 
-mois après que la personne assurée a fait valoir son droit.3
-3
-
-2
-
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 27 oct. 2004, en vigueur depuis le
-1er janv. 2005 (RO 2004 4643).
-
-Encouragement à la propriété du logement - O
-
-831.411
-
+mois après que la personne assurée a fait valoir son droit.4
 2 L’institution de prévoyance paie le montant du versement anticipé, après produc-
 
 tion des pièces justificatives idoines et avec l’accord de la personne assurée, directement au vendeur, à l’entrepreneur, au prêteur ou aux bénéficiaires selon l’art. 1,
 al. 1, let. b.
-3 L’al. 2 s’applique par analogie en cas de paiement à effectuer en raison de la réalisation du gage grevant la prestation de libre passage.
+3 L’al. 2 s’applique par analogie en cas de paiement à effectuer en raison de la
+
+réalisation du gage grevant la prestation de libre passage.
 4 Si le paiement du montant n’est pas possible ou ne peut pas être exigé dans le délai
 
-de six mois en raison de problèmes de liquidité, l’institution de prévoyance établit un
-ordre de priorités, qu’elle communique à l’autorité de surveillance.
-5 et 6 ...4
+de six mois en raison de problèmes de liquidité, l’institution de prévoyance établit
+un ordre de priorités, qu’elle communique à l’autorité de surveillance.
+5 et 6 ...5
 
-Art. 6a5
+Art. 6a6
 
 Limitation du versement en cas de découvert
 
@@ -199,13 +199,28 @@ Art. 7
 Remboursement
 
 1 Le montant minimal d’un remboursement est de 20 000 francs.
-2 Si le solde du versement anticipé à rembourser est inférieur à cette somme, le rem-
-
-boursement doit être effectué en une seule tranche.
+2 Si le solde du versement anticipé à rembourser est inférieur à cette somme, le remboursement doit être effectué en une seule tranche.
 3 L’institution de prévoyance doit attester, à l’intention de la personne assurée, le
 
 remboursement du versement anticipé sur le formulaire établi par l’Administration
 fédérale des contributions.
+
+4
+5
+6
+
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 27 oct. 2004, en vigueur depuis le
+1er janv. 2005 (RO 2004 4643).
+Introduits par le ch. III de l’O du 21 mai 2003 (RO 2003 1725). Abrogés par le ch. 2 de
+l’annexe à l’O du 27 oct. 2004, avec effet au 1er janv. 2005 (RO 2004 4643).
+Introduit par le ch. 2 de l’annexe à l’O du 27 oct. 2004, en vigueur depuis le
+1er janv. 2005 (RO 2004 4643).
+
+3
+
+831.411
+
+Prévoyance professionnelle vieillesse, survivants et invalidité
 
 Section 2
 
@@ -221,20 +236,7 @@ montant maximal à concurrence de la prestation de libre passage est limité à 
 2 L’art. 5, al. 4, s’applique par analogie au droit de la personne assurée âgée de plus
 
 de 50 ans de mettre en gage sa prestation de libre passage.
-4
-5
-
-Introduits par le ch. III de l’O du 21 mai 2003 (RO 2003 1725). Abrogés par le ch. 2 de
-l’annexe à l’O du 27 oct. 2004, avec effet au 1er janv. 2005 (RO 2004 4643).
-Introduit par le ch. 2 de l’annexe à l’O du 27 oct. 2004, en vigueur depuis le
-1er janv. 2005 (RO 2004 4643).
-
-3
-
-831.411
 Art. 9
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
 
 Consentement du créancier gagiste
 
@@ -249,11 +251,9 @@ b.
 
 au paiement de la prestation de prévoyance;
 
-c.
-
-au transfert, à la suite d’un divorce, d’une partie de la prestation de libre passage à l’institution de prévoyance de l’autre conjoint (art. 22 de la loi du
-17 déc. 1993 sur le libre passage6).
-
+c.7 au transfert, à la suite d’un divorce ou de la dissolution judiciaire d’un partenariat enregistré, d’une partie de la prestation de libre passage à l’institution
+de prévoyance de l’autre conjoint ou de l’autre partenaire enregistré (art. 22
+et 22d de la loi du 17 décembre 1993 sur le libre passage8).
 2 Si le créancier gagiste refuse de donner son consentement, l’institution de pré-
 
 voyance doit mettre le montant en sûreté.
@@ -280,9 +280,20 @@ Informations à fournir à la personne assurée
 L’institution de prévoyance donne à la personne assurée, lors du versement anticipé,
 de la mise en gage ou sur sa demande écrite, des informations sur:
 
-6
+7
+
+8
 
 4
+
+Nouvelle teneur selon le ch. I 1 de l’O du 29 sept. 2006 sur la mise en oeuvre de la loi du
+18 juin 2004 sur le partenariat dans la prévoyance professionnelle vieillesse, survivants et
+invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
+RS 831.42
+
+Encouragement à la propriété du logement – O
+
+831.411
 
 a.
 
@@ -306,13 +317,7 @@ e.
 le droit au remboursement des impôts payés lorsque le versement anticipé ou
 le montant correspondant au produit de réalisation du gage ont été remboursés ainsi que sur les délais à observer.
 
-RS 831.42
-
-Encouragement à la propriété du logement - O
-
 Art. 12
-
-831.411
 
 Obligation de renseigner incombant à l’ancienne institution
 de prévoyance
@@ -343,19 +348,27 @@ Art. 14
 
 Traitement fiscal
 
-1 ...7
+1 ...9
 2 En cas de remboursement du versement anticipé, le montant des impôts payés est
-
 restitué sans intérêts. Lorsque plusieurs versements anticipés ont été demandés puis
 remboursés, les montants des impôts payés sont restitués dans l’ordre où les versements anticipés ont été payés. Lorsque plusieurs cantons sont concernés, le même
 principe est applicable.
+
+9
+
+Abrogé par le ch. 1 de l’annexe à l’O du 10 juin 2005, avec effet au 1er janv. 2006
+(RO 2005 4279).
+
+5
+
+831.411
+
+Prévoyance professionnelle vieillesse, survivants et invalidité
+
 3 Pour obtenir le remboursement du montant des impôts payés, il est nécessaire
 
 d’adresser une demande écrite à l’autorité qui a prélevé ce montant. L’intéressé doit
 présenter une attestation concernant:
-
-7
-
 a.
 
 le remboursement;
@@ -368,15 +381,6 @@ c.
 
 le montant des impôts payés à la Confédération, au canton et à la commune
 en raison du versement anticipé ou de la réalisation du gage.
-
-Abrogé par le ch. 1 de l’annexe à l’O du 10 juin 2005, avec effet au 1er janv. 2006
-(RO 2005 4279).
-
-5
-
-831.411
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
 
 Chapitre 4
 
@@ -402,7 +406,6 @@ acquérir des parts sociales seront transférés soit à une autre coopérative,
 autre organisme de logement ou de construction dont elle utilise personnellement un
 logement, soit à une institution de prévoyance professionnelle.
 2 L’al. 1 s’applique par analogie aux formes de participation visées à l’art. 3, let. b et
-
 c.
 3 Les parts sociales et les certificats de participation similaires doivent être déposés
 
@@ -425,29 +428,25 @@ Analyse des effets
 
 L’Office fédéral des assurances sociales procède, avec les milieux spécialisés de la
 prévoyance professionnelle, à une analyse des effets de l’encouragement à la propriété du logement auprès des institutions de prévoyance et des personnes assurées.
-Art. 19
-
-Abrogation du droit en vigueur
-
-L’ordonnance du 7 mai 1986 réglant l’encouragement de la propriété du logement au
-moyen de la prévoyance professionnelle vieillesse8 est abrogée.
-
-8
 
 6
 
-[RO 1986 864]
+Encouragement à la propriété du logement – O
 
-Encouragement à la propriété du logement - O
-
-Art. 20
+Art. 19
 
 831.411
+
+Abrogation du droit en vigueur
+
+L’ordonnance du 7 mai 1986 réglant l’encouragement de la propriété du logement
+au moyen de la prévoyance professionnelle vieillesse10 est abrogée.
+Art. 20
 
 Modification du droit en vigueur
 
 L’ordonnance du 13 novembre 1985 sur les déductions admises fiscalement pour les
-cotisations versées à des formes reconnues de prévoyance (OPP 3)9 est modifiée
+cotisations versées à des formes reconnues de prévoyance (OPP 3)11 est modifiée
 comme il suit:
 Art. 3, al. 3 à 5
 ...
@@ -459,13 +458,15 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1995.
 
-Disposition finale de la modification du 27 octobre 200410
+Disposition finale de la modification du 27 octobre 200412
 Les demandes de versement anticipé déposées avant le 1er janvier 2005 sont soumises aux dispositions de l’ancien droit en ce qui concerne la limitation ou le refus
 du versement en cas de découvert.
 
-9
 10
+11
+12
 
+[RO 1986 864]
 RS 831.461.3. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
 RO 2004 4643 annexe ch. 2
