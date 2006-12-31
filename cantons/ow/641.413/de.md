@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.413"
 title: "Ausführungsbestimmungen über den steuerlichen Abzug der Kosten von Liegenschaften des Privatvermögens"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/68401/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/68402/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13341"
 format: "pdf"
 ---
@@ -33,9 +33,9 @@ ein Steuerpflichtiger zur Instandstellung einer neuerworbenen, vom
 bisherigen Eigentümer vernachlässigten Liegenschaft in den ersten fünf
 Jahren aufwenden muss.
 2
+
 Den Liegenschaften gleichgestellt sind
 Grundstücken (Art. 655 Abs. 2 Ziff. 4 ZGB).
-
 Art. 2
 
 Miteigentumsanteile
@@ -53,11 +53,11 @@ wertvermehrende Aufwendungen darstellen;
 2. Einlagen in den Reparatur- oder Erneuerungsfonds (Art. 712 Bst. l
 ZGB) von Stockwerkeigentumsgemeinschaften, sofern diese Mittel
 nur zur Bestreitung von Unterhaltskosten für die Gemeinschaftsanlagen verwendet werden;
-3. Betriebskosten: wiederkehrende Gebühren für Kehrichtentsorgung,
-Abwasserentsorgung, Strassenbeleuchtung und -reinigung; Strassenunterhaltskosten; Liegenschaftssteuern, die als Objektsteuern gelten;
-Entschädigungen an den Hauswart; Kosten der gemeinschaftlich
-genutzten Räume, des Lifts usw., soweit der Hauseigentümer hiefür
-aufzukommen hat.
+3. Betriebskosten: Gebühren für Strassenbeleuchtung und -reinigung;
+Strassenunterhaltskosten; Unterhaltsperimeter; Liegenschaftssteuern,
+die als Objektsteuern gelten; Entschädigungen an den Hauswart;
+Kosten der gemeinschaftlich genutzten Räume, des Lifts usw., soweit
+der Hauseigentümer hiefür aufzukommen hat.3
 b. Versicherungsprämien:
 Sachversicherungsprämien
 für
@@ -82,7 +82,8 @@ vernachlässigten
 Liegenschaft kurz nach Anschaffung, in der Regel während der ersten
 fünf Jahre, aufwenden muss;
 
-AB über den steuerlichen Abzug der Kosten von Liegenschaften
+Ausführungsbestimmungen über den steuerlichen Abzug der
+Kosten von Liegenschaften des Privatvermögens
 
 641.413
 
@@ -110,7 +111,7 @@ Dieser Pauschalabzug beträgt:
 a. wenn das Gebäude zu Beginn der Steuerperiode bis zehn Jahre alt ist:
 zehn Prozent vom Brutto-Mietertrag bzw. -Mietwert;
 b. wenn das Gebäude in diesem Zeitpunkt älter ist als zehn Jahre:
-20 Prozent vom Brutto-Mietertrag bzw. -Mietwert.3
+20 Prozent vom Brutto-Mietertrag bzw. -Mietwert.4
 Art. 4
 
 Wahlmöglichkeit des Steuerpflichtigen
@@ -153,7 +154,8 @@ erneuerbarer Energien sind insbesondere:
 a. Massnahmen zur Verminderung der Energieverluste der Gebäudehülle,
 wie:
 
-AB über den steuerlichen Abzug der Kosten von Liegenschaften
+Ausführungsbestimmungen über den steuerlichen Abzug der
+Kosten von Liegenschaften des Privatvermögens
 
 641.413
 
@@ -191,10 +193,14 @@ Diese Ausführungsbestimmungen treten rückwirkend auf den 1. Januar
 1995 in Kraft.
 
 1
+
 2
 3
+4
 
 LB XXIII, 320; geändert durch Nachtrag vom 20. März 2001, in Kraft rückwirkend seit
-1. Januar 2001 (ABl 2001, 382)
-LB XXIII, 267
+1. Januar 2001 (ABl 2001, 382), und Nachtrag vom 5. Dezember 2006, in Kraft seit
+1. Januar 2007 (ABl 2006, 1815)
+GDB 641.41
+Geändert durch Nachtrag vom 5. Dezember 2006
 Abs. 2 geändert durch Nachtrag vom 20. März 2001
