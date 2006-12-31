@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.251"
 title: "Loi sur les traitements des membres du corps enseignant"
 lang: "fr"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/46632/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/46634/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8755"
 format: "pdf"
 ---
@@ -13,6 +13,7 @@ format: "pdf"
 
 Loi
 sur les traitements des membres du corps enseignant
+(abrogée le 18 décembre 2013)
 du 9 novembre 1978
 
 L’Assemblée constituante de la République et Canton du Jura,
@@ -21,7 +22,6 @@ cantonale1),
 arrête :
 
 CHAPITRE PREMIER : Traitements
-
 SECTION 1 : Dispositions fondamentales
 Champ
 d’application
@@ -31,15 +31,15 @@ maîtresses :
 
 La présente loi est applicable aux maîtres et
 
-− des écoles enfantines, des école primaires et secondaires publiques,
+des écoles enfantines, des école primaires et secondaires publiques,
 ainsi que des homes et établissements pour enfants en âge de scolarité
 obligatoire;
-− des classes post-scolaires, ainsi que des cours d’économie familiale
+des classes post-scolaires, ainsi que des cours d’économie familiale
 pour adultes;
-− du Lycée cantonal;
-− des écoles supérieures de commerce;
-− de I’Ecole de culture générale;
-− de l’Institut pédagogique.
+du Lycée cantonal;
+des écoles supérieures de commerce;
+de I’Ecole de culture générale;
+de l’Institut pédagogique.
 Dispositions
 complémentaires
 
@@ -56,13 +56,17 @@ supplémentaires,
 programmes
 partiels et
 occupations
-accessoires
 
 Art. 3 1 Les programmes obligatoires des maîtres, la prise en charge de
 leçons supplémentaires ainsi que de programmes partiels sont réglés par
 une ordonnance du Gouvernement.
 
 1
+
+410.251
+accessoires
+
+2
 
 410.251
 
@@ -92,11 +96,11 @@ allocations familiales.5)
 Des allocations sont ajoutées au traitement de base, pour des
 prestations spéciales ou en raison de circonstances particulières,
 notamment :
-− pour la dispensation d’un enseignement spécial;
-− pour la tenue d’une classe d’enseignement post-scolaire;
-− pour la tenue d’une classe avec plusieurs sections à quatre degrés ou
+pour la dispensation d’un enseignement spécial;
+pour la tenue d’une classe d’enseignement post-scolaire;
+pour la tenue d’une classe avec plusieurs sections à quatre degrés ou
 plus, et ayant un effectif supérieur à la moyenne;
-− pour la dispensation, par des titulaires d’un certificat d’aptitudes
+pour la dispensation, par des titulaires d’un certificat d’aptitudes
 pédagogiques à l’enseignement secondaire supérieur, d’un
 enseignement à I’lnstitut pédagogique.
 Ces allocations entrent
@@ -129,7 +133,7 @@ applicable au personnel de I’Etat.
 
 Les allocations communales ne sont admises sous aucune forme.
 
-2
+3
 
 410.251
 
@@ -174,8 +178,7 @@ des maîtres auxiliaires sont réglés par le Gouvernement.
 
 Remplacements
 
-Art. 8
-Les remplacements sont réglés par une ordonnance du
+Art. 8 Les remplacements sont réglés par une ordonnance du
 Gouvernement.
 
 Imputation d’un
@@ -204,7 +207,7 @@ commune. Les loyers sont fixés par le Service financier de
 l’enseignement3). Pour en calculer la valeur, on prend les mêmes bases
 que celles applicables aux logements de service du personnel de I’Etat.
 
-3
+4
 
 410.251
 
@@ -227,7 +230,8 @@ six autres mois, compte tenu des conditions financières.
 3
 
 Sont considérés comme membres de la famille : le conjoint survivant,
-les enfants, les père et mère, les petits-enfants, les frères et soeurs.
+le partenaire enregistré survivant, les enfants, les père et mère, les
+petits-enfants, les frères et sœurs.11)
 Versement du
 traitement
 
@@ -269,7 +273,7 @@ département auquel est rattaché le Service du personnel7).
 Les maîtres qui sont nommés dans les écoles publiques ne dépendant
 pas de I’Etat doivent s’affilier à la Caisse de pensions.
 
-4
+5
 
 410.251
 
@@ -308,7 +312,7 @@ DE LA REPUBLIQUE ET CANTON DU JURA
 Le président : François Lachat
 Le secrétaire général : Joseph Boinay
 
-5
+6
 
 410.251
 
@@ -316,20 +320,17 @@ Le secrétaire général : Joseph Boinay
 
 RSJU 101
 Nouvelle teneur selon l’art. 160 de la loi scolaire du 20 décembre 1990, en vigueur
-er
-depuis le 1 août 1991 (RSJU 410.11)
+depuis le 1er août 1991 (RSJU 410.11)
 3)
 Nouvelle dénomination selon le décret d’organisation du Gouvernement et de
 l’administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991
 (RSJU 172.111)
 4)
 Nouvelle teneur selon l’art. 43, al. 2, de la loi du 20 avril 1989 sur les allocations
-er
-familiales, en vigueur depuis le 1 juillet 1989 (RSJU 836.1)
+familiales, en vigueur depuis le 1er juillet 1989 (RSJU 836.1)
 5)
 Introduit par l’art. 43, al. 2, de la loi du 20 avril 1989 sur les allocations familiales, en
-er
-vigueur depuis le 1 juillet 1989 (RSJU 836.1)
+vigueur depuis le 1er juillet 1989 (RSJU 836.1)
 6)
 Nouvelle teneur selon l’art. 62, ch. 1, de la loi du 26 mai 1982 sur la formation du
 corps enseignant, en vigueur depuis le 15 août 1982 (RSJU 410.210.1)
@@ -340,15 +341,17 @@ l’administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier
 8)
 Nouvelle teneur du titre selon le ch. II de la loi du 14 décembre 1994 portant
 modification des critères de la répartition des dépenses scolaires générales entre les
-er
-communes, en vigueur depuis le 1 janvier 1995
+communes, en vigueur depuis le 1er janvier 1995
 9)
 Abrogé(s) par le ch. II de la loi du 14 décembre 1994 portant modification des
 critères de la répartition des dépenses scolaires générales entre les communes, en
-er
-vigueur depuis le 1 janvier 1995
+vigueur depuis le 1er janvier 1995
 10) er
 1 janvier 1979
+11)
+Nouvelle teneur selon le ch. XXll de l'annexe à la loi du 22 novembre 2006 portant
+application de la loi fédérale sur le partenariat enregistré entre personnes du même
+sexe (RSJU 211.2), en vigueur depuis le 1er janvier 2007
 2)
 
-6
+7
