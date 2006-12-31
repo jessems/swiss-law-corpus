@@ -3,26 +3,30 @@ jurisdiction: "AI"
 number: "640.011"
 title: "Standeskommissionsbeschluss zum Steuergesetz und zur Steuerverordnung"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/187700/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/2037/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/741"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 1
 
-614
+640.011
 
 Standeskommissionsbeschluss
 zum Steuergesetz
 und zur Steuerverordnung
-vom 5. Dezember 2000
+vom 5. Dezember 2000 1
+
 Die Standeskommission des Kantons Appenzell I.Rh. beschliesst
 gestützt auf verschiedene Bestimmungen des Steuergesetzes (StG) vom 25. April
-1999 und der dazugehörenden Steuerverordnung (StVO) vom 20. November 2000,
+1999 und der dazugehörenden Steuerverordnung (StV) vom 20. November 2000,
 beschliesst:
-Art. 1
+Art. 1 2
+Die Stellung eingetragener Partner* im Sinne des Bundesgesetzes über die eingetragene Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni 2004 entspricht in
+diesem Beschluss derjenigen von Ehegatten.
+Art. 1bis 3
 1
 
 Bei der Besteuerung nach dem Aufwand werden das steuerbare Einkommen und
@@ -30,7 +34,8 @@ das steuerbare Vermögen nach Massgabe des Aufwandes festgelegt.
 2
 
 Für die Festlegung des dem Aufwand entsprechenden steuerbaren Einkommens
-wird die Verordnung über die Besteuerung nach dem Aufwand bei der direkten Bundessteuer sinngemäss angewendet.
+wird die Verordnung über die Besteuerung nach dem Aufwand bei der direkten
+Bundessteuer sinngemäss angewendet.
 
 Besteuerung
 nach dem Aufwand (Art. 17
@@ -41,31 +46,35 @@ StG)
 Das dem Aufwand entsprechende steuerbare Vermögen wird unter Berücksichtigung des dem Aufwand entsprechenden steuerbaren Einkommens festgelegt. Es
 entspricht wenigstens dem Gesamtbetrag, der sich aus den in Art. 17 Abs. 3 StG
 erwähnten Vermögenswerten ergibt.
-Art. 2
+Art. 2 4
 1
 
 Der Mietwert selbstgenutzter Einfamilien- und Ferienhäuser, Eigentumswohnungen
 usw. beträgt 6,0 % des Steuerwertes. In der Grundstückschatzung noch nicht berücksichtigte Investitionen sind zu 70 % als zusätzlicher Steuerwert anzurechnen.
 2
 
-Der Mietwert für das Eigenheim, das der Steuerpflichtige an seinem Wohnsitz dauernd selbst bewohnt, beträgt 70 % des Mietwertes gemäss Abs. 1. Die Berücksichtigung der tatsächlichen Nutzung und der wirtschaftlichen Verhältnisse richtet sich
-nach den Bestimmungen der direkten Bundessteuer.
-3
+Der Mietwert für das Eigenheim, das der Steuerpflichtige an seinem Wohnsitz dauernd selbst bewohnt, beträgt 70 % des Mietwertes gemäss Abs. 1. Ein Unternutzungsabzug wird nicht gewährt.
 
-Der Bruttomietwert selbstgenutzter Betriebsleiterwohnungen in Landwirtschaftsbetrieben ist nach den Bestimmungen der landwirtschaftlichen Pachtzinsgesetzgebung
-(LPG), bei Fehlen der entsprechenden Berechnungsgrundlagen nach den Richtlinien
-der Eidg. Steuerverwaltung festzulegen.
+1 Mit Revisionen vom 12. September 2006 und 7. November 2006.
+2 Eingefügt durch StKB vom 12. September 2006 (Inkrafttreten: 1. Januar 2007).
+3 Neue Artikelnummerierung durch StKB vom 12. September 2006 (Inkrafttreten: 1. Januar 2007).
+4 Abgeändert (Abs. 2) durch StKB vom 7. November 2006 (Inkrafttreten: 1. Januar 2007).
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Mietwert
 (Art. 24 Abs. 2
 StG)
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-614
+640.011
 
 2
 
+3
+
+Der Bruttomietwert selbstgenutzter Betriebsleiterwohnungen in Landwirtschaftsbetrieben ist nach den Bestimmungen der landwirtschaftlichen Pachtzinsgesetzgebung
+(LPG), bei Fehlen der entsprechenden Berechnungsgrundlagen nach den Richtlinien der Eidg. Steuerverwaltung festzulegen.
 Art. 3
 Berufskosten bei
 unselbständiger
@@ -111,8 +120,7 @@ Beitrag des Arbeitgebers verbilligt wird.
 3
 
 Die gestaffelte oder unregelmässige Arbeitszeit ist der Schichtarbeit gleichgestellt,
-wenn beide Hauptmahlzeiten nicht zur üblichen Zeit zu Hause eingenommen werden
-können.
+wenn beide Hauptmahlzeiten nicht zur üblichen Zeit zu Hause eingenommen werden können.
 Art. 5
 c) Auswärtiger
 Wochenaufenthalt (Art. 29 Abs.
@@ -131,23 +139,23 @@ den für die direkte Bundessteuer massgebenden Pauschalansätzen bestimmt.
 
 Als notwendige Mehrkosten der Unterkunft gelten die ortsüblichen Mietkosten für
 ein Zimmer.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+3
+
+640.011
+
 4
 
 Für den Abzug der notwendigen Fahrkosten zwischen Arbeitsort und steuerrechtlichem Wohnsitz wird Art. 3 sinngemäss angewendet.
-
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
-3
-
-614
-
 Art. 6
 1
 
 Als übrige Berufskosten können die für die Berufsausübung erforderlichen Auslagen für Berufswerkzeuge (inkl. EDV-Hard- und Software), Fachliteratur, privates
 Arbeitszimmer, Berufskleider, besonderen Schuh- und Kleiderverschleiss, Schwerarbeit usw. pauschal im Betrag von Fr. 1'000.— zuzüglich 5 % der Nettoeinkünfte,
 insgesamt höchstens Fr. 5'000.— abgezogen werden. Die Nettoeinkünfte umfassen
-die Bruttoeinkünfte abzüglich Prämien und Beiträge gemäss Art. 35 Abs. 1 lit. d und f
-StG. Vorbehalten bleibt der Nachweis höherer Kosten.
+die Bruttoeinkünfte abzüglich Prämien und Beiträge gemäss Art. 35 Abs. 1 lit. d und
+f StG. Vorbehalten bleibt der Nachweis höherer Kosten.
 
 d) Übrige Berufskosten (Art.
 29 Abs. 1 lit. c
@@ -156,10 +164,11 @@ StG)
 2
 
 Der Pauschalabzug ist angemessen zu kürzen, wenn die unselbständige Erwerbstätigkeit bloss während eines Teils des Jahres oder als Teilzeitarbeit ausgeübt wird.
-Art. 7
-Lehrlinge können für Fahrkosten, Verpflegung, Unterkunft, übrige Berufskosten und
-berufliche Weiterbildung eine Pauschale von Fr. 12'000.— abziehen. Der Nachweis
-höherer Kosten bleibt vorbehalten.
+Art. 7 1
+Erwerbseinkünfte, Erträge aus beweglichem und unbeweglichem Vermögen sowie
+Einkünfte aus der Hinterlassenen- und Invalidenversicherung des Steuerpflichtigen
+in Ausbildung bis höchstens Fr. 12'000. — im Jahr führen zu keinem steuerbaren
+Einkommen.
 
 e) Berufskosten
 während der
@@ -174,8 +183,8 @@ nach den für die direkte Bundessteuer massgebenden Pauschalansätzen abgezogen.
 2
 
 Nebenamtliche Behördenmitglieder von Kanton, Bezirk und Gemeinden können pro
-Jahr für allgemeine und besondere Aufwendungen pauschal 20 % des entsprechenden Nettoeinkommens (Entschädigungen, Sitzungsgelder etc.) abziehen. Der Abzug
-beträgt höchstens Fr. 10'000.—.
+Jahr für allgemeine und besondere Aufwendungen pauschal 20 % des entsprechenden Nettoeinkommens (Entschädigungen, Sitzungsgelder etc.) abziehen. Der
+Abzug beträgt höchstens Fr. 10'000.—.
 
 f) Unselbständige Nebenerwerbstätigkeit
 (Art. 29 Abs. 1
@@ -188,38 +197,39 @@ Arbeitgeber getragen werden. Der Nachweis höherer Kosten bleibt vorbehalten.
 Art. 9
 1
 
-Die Abschreibungen können vom Buchwert oder vom Anschaffungswert vorgenommen werden. Die einmal gewählte Abschreibungsmethode ist grundsätzlich beizubehalten. Wird vom Anschaffungswert abgeschrieben, reduzieren sich die Abschreibungssätze um die Hälfte (lineare Abschreibung). Es kann höchstens bis zum
+Die Abschreibungen können vom Buchwert oder vom Anschaffungswert vorgenommen werden. Die einmal gewählte Abschreibungsmethode ist grundsätzlich
+beizubehalten. Wird vom Anschaffungswert abgeschrieben, reduzieren sich die Abschreibungssätze um die Hälfte (lineare Abschreibung). Es kann höchstens bis zum
 Endwert (Liquidationswert) abgeschrieben werden (siehe Tabelle im Anhang).
 2
 
 Die zulässigen Normal-Abschreibungssätze auf Anlagevermögen geschäftlicher
 Betriebe entsprechen den für die direkte Bundessteuer massgebenden Ansätzen.
-3
 
-Konnten in früheren Jahren infolge ungünstigem Geschäftsgang keine genügenden
-Abschreibungen vorgenommen werden und ist der Nachholbedarf ausgewiesen,
-können diese im zeitlichen Rahmen der Verlustverrechnungsmöglichkeiten nachgeholt werden.
+1 Abgeändert durch StKB vom 7. November 2006 (Inkrafttreten: 1. Januar 2007).
 
 Abschreibungen
 (Art. 31 Abs. 1
 lit. a und Abs. 3
 StG)
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-614
+640.011
 
 4
 
+3
+
+Konnten in früheren Jahren infolge ungünstigem Geschäftsgang keine genügenden
+Abschreibungen vorgenommen werden und ist der Nachholbedarf ausgewiesen,
+können diese im zeitlichen Rahmen der Verlustverrechnungsmöglichkeiten nachgeholt werden.
 4
 
 Vorbehältlich der nachstehenden Sofortabschreibungen sind die durch Überabschreibungen erzielten Vorteile durch einen einmaligen Zuschlag gemäss den Ansätzen im Anhang auszugleichen (Einmalerledigung).
 5
 
 Sofortabschreibungen ohne Ausgleichszuschlag sind wie folgt zulässig:
-1. Auf Fabrikgebäuden des betriebsnotwendigen Anlagevermögens und vergleichbaren Bauten mit ausgesprochener Sondernutzung kann im Anschaffungs- oder
-Erstellungsjahr zusätzlich zur Normalabschreibung eine Sofortabschreibung
-von 30 % der gesamten Anlagekosten vorgenommen werden.
+1. Auf Fabrikgebäuden des betriebsnotwendigen Anlagevermögens und vergleichbaren Bauten mit ausgesprochener Sondernutzung kann im Anschaffungs- oder Erstellungsjahr zusätzlich zur Normalabschreibung eine Sofortabschreibung von 30 % der gesamten Anlagekosten vorgenommen werden.
 2. Energiesparende Einrichtungen und Umweltschutzanlagen können im ersten
 und zweiten Jahr je 50 % vom Buchwert und in den darauffolgenden Jahren zu
 den für die betreffenden Anlagen üblichen Sätzen abgeschrieben werden.
@@ -243,22 +253,25 @@ wird den künftigen Verlustrisiken (z.B. Mode- und Geschmacksveränderungen)
 Rechnung getragen. Liegenschaften sowie im Auftrag hergestellte Erzeugnisse
 (angefangene und fertige Arbeiten) gelten nicht als Ware.
 2. Auf in- und ausländischen Kundenguthaben kann im allgemeinen für nicht absehbare Verlustrisiken ein Delkredere von 10 % der Debitoren gebildet werden.
-Guthaben, die bereits einzelwertberichtigt wurden und solche von nahestehenden Personen oder öffentlichen Institutionen können nicht pauschal wertberichtigt werden. Das allgemeine Geschäftsrisiko der Banken kann mit 1,25 % der Bilanzsumme (inkl. gedeckte Forderungen) wertberichtigt werden.
+Guthaben, die bereits einzelwertberichtigt wurden und solche von nahestehenden Personen oder öffentlichen Institutionen können nicht pauschal wertberichtigt werden. Das allgemeine Geschäftsrisiko der Banken kann mit 1,25 % der
+Bilanzsumme (inkl. gedeckte Forderungen) wertberichtigt werden.
 3. Bei Betrieben, die für erbrachte Leistungen Garantieverpflichtungen eingehen
 müssen, wird eine Wertberichtigung von 2 % des garantiepflichtigen Umsatzes
 des letzten Geschäftsjahres anerkannt.
 4. Für nicht realisierte Kursverluste auf Wertschriften und Fremdwährungen ist
 eine Wertberichtigung auf den Kurs per Bilanzstichtag zulässig.
-5. Für nachgewiesene Wertverluste auf Beteiligungen, die nicht auf einem definitiven Substanzverzehr beruhen, ist eine Wertberichtigung auf die Bewertung per
-Bilanzstichtag zulässig.
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 5
+
+5.
 
 6.
 
-614
+640.011
 
+Für nachgewiesene Wertverluste auf Beteiligungen, die nicht auf einem definitiven Substanzverzehr beruhen, ist eine Wertberichtigung auf die Bewertung per
+Bilanzstichtag zulässig.
 Für Liegenschaften, die konjunkturellen Preisschwankungen auf dem Immobilienmarkt unterliegen, ist eine Wertberichtigung auf die Bewertung per Bilanzstichtag zulässig, soweit eine entsprechende Entwertung über die zulässigen
 Abschreibungen hinaus nachgewiesen wird.
 
@@ -286,12 +299,10 @@ StG.
 Versicherungsabzug (Art. 35
 Abs. 1 lit. g StG)
 
-Art. 13
-Bei Erhalt der Niederlassungsbewilligung oder bei Heirat mit einer Person, die das
-Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt, unterliegt die bis
-dahin quellensteuerpflichtige Person der ordentlichen Veranlagung. Der Wechsel
-zwischen Quellensteuerabzug und ordentlicher Veranlagung erfolgt nach den für die
-direkte Bundessteuer geltenden Bestimmungen. Die an der Quelle abgezogene Steuer wird zinslos angerechnet.
+Art. 13 1
+Bei Erhalt der Niederlassungsbewilligung, bei Heirat oder Eintragung einer Partnerschaft mit einer Person, die das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt, unterliegt die bis dahin quellensteuerpflichtige Person der ordentlichen Veranlagung. Der Wechsel zwischen Quellensteuerabzug und ordentlicher
+Veranlagung erfolgt nach den für die direkte Bundessteuer geltenden Bestimmungen.
+Die an der Quelle abgezogene Steuer wird zinslos angerechnet.
 
 Wechsel vom
 Quellensteuerabzug zur ordentlichen Veranlagung (Art. 80
@@ -300,10 +311,22 @@ StG)
 Art. 14
 Trinkgelder und Naturalleistungen werden in der Regel nach den für die eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
 
+1 Abgeändert durch StKB vom 12. September 2006 (Inkrafttreten: 1. Januar 2007).
+
 Steuerbare Leistungen (Art. 81
 StG)
 
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+
+640.011
+
+6
+
 Art. 15
+Quellensteuerabzug; Tarifarten
+und Tarifgestaltung (Art. 82
+StG)
+
 1
 
 Der Steuerabzug an der Quelle wird nach Tarifen bemessen für:
@@ -311,20 +334,7 @@ a) ledige, getrennt lebende, geschiedene oder verwitwete Steuerpflichtige;
 b) in rechtlich und tatsächlich ungetrennter Ehe lebende Steuerpflichtige sowie für
 ledige, getrennt lebende, geschiedene oder verwitwete Steuerpflichtige, die zusammen mit eigenen Kindern, die keine Einkommenssteuer entrichten, einen
 Haushalt führen;
-
-Quellensteuerabzug; Tarifarten
-und Tarifgestaltung (Art. 82
-StG)
-
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
-
-614
-
-6
-
-c)
-
-in rechtlich und tatsächlich ungetrennter Ehe lebende Steuerpflichtige, die beide
+c) in rechtlich und tatsächlich ungetrennter Ehe lebende Steuerpflichtige, die beide
 hauptberuflich in der Schweiz erwerbstätig sind;
 d) Steuerpflichtige mit geringfügigen Nebenerwerbseinkünften;
 e) Steuerpflichtige mit Ersatzeinkünften, die die Versicherungseinrichtung nicht
@@ -376,22 +386,22 @@ Anlagekosten
 (Art. 107 StG)
 
 Bei Liegenschaften, die früher aus dem Geschäfts- in das Privatvermögen überführt
-worden sind, ist der Überführungswert gemäss Art. 7 StVO zuzüglich die späteren
+worden sind, ist der Überführungswert gemäss Art. 7 StV zuzüglich die späteren
 wertvermehrenden Aufwendungen als Anlagekosten anrechenbar.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+7
+
+640.011
+
 Art. 20
-
-Steuerbehörde
-(Art. 120 StG)
-
 1
 
 Die kantonale Steuerverwaltung bezeichnet die Zuständigkeiten in den einzelnen
 Aufgabengebieten, wie Steuerveranlagung, Steuerbezug, Verrechnungssteuer, allgemeine Dienste usw.
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
-7
-
-614
+Steuerbehörde
+(Art. 120 StG)
 
 2
 
@@ -415,8 +425,8 @@ f) das Amt für Ausländerfragen: alle Bewilligungen, die ausländischen Staatsa
 g) die zuständigen Amtsstellen: alle Bewilligungen, die sie für die Ausübung einer
 quellensteuerpflichtigen Erwerbstätigkeit erteilen oder bearbeiten;
 h) die Erbschaftsämter: die Verfügungen von Todes wegen;
-i) Gerichte und alle Amtsstellen von Staat und Bezirken: Tatsachen, die Anlass für
-die Einleitung eines Nachsteuerverfahrens sein können.
+i) Gerichte und alle Amtsstellen von Staat und Bezirken: Tatsachen, die Anlass
+für die Einleitung eines Nachsteuerverfahrens sein können.
 
 Meldepflicht (Art.
 123 Abs. 2 und 3
@@ -428,8 +438,8 @@ ihm die kantonale Steuerverwaltung auf Gesuch hin die Kirchensteuer zurückzuers
 
 Rückerstattung
 des Kirchensteueranteils
-(Art. 148 Abs. 3
-StG)
+(Art.
+148 Abs. 3 StG)
 
 Art. 23
 Auf der Nachsteuer werden ab Fälligkeitstermin der nicht erhobenen Steuern Ausgleichszinsen geschuldet.
@@ -442,21 +452,25 @@ Art. 24
 
 Die Inventarbehörde entscheidet nach dem Tod eines Steuerpflichtigen über:
 a) die Aufnahme eines amtlichen Inventars;
-b) die Einreichung eines Erbeninventars;
-c) den Verzicht auf Inventaraufnahme.
-2
-
-Für steuerliche Zwecke können dem Inventar gleichgestellt werden:
 
 Inventarpflicht
 (Art. 156 StG)
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-614
+640.011
+
+b)
+c)
 
 8
 
+die Einreichung eines Erbeninventars;
+den Verzicht auf Inventaraufnahme.
+
+2
+
+Für steuerliche Zwecke können dem Inventar gleichgestellt werden:
 a) die Schlussrechnung, die der Vormund nach dem Tod einer bevormundeten
 Person erstellt;
 b) das Sicherungsinventar oder das öffentliche Inventar, das nach dem Tod eines
@@ -485,7 +499,6 @@ Die Erben und die Personen, die das Nachlassvermögen verwalten oder verwahren, 
 
 Zur Sicherung des Inventars kann die Inventarbehörde die sofortige Siegelung vornehmen.
 Art. 27
-
 b) Mitwirkungspflichten
 
 1
@@ -495,8 +508,7 @@ Willensvollstrecker sind verpflichtet:
 a) über alle Verhältnisse, die für die Feststellung der Steuerfaktoren des Erblassers von Bedeutung sein können, wahrheitsgemäss Auskunft zu erteilen;
 b) alle Bücher, Urkunden, Ausweise und Aufzeichnungen, die über den Nachlass
 Aufschluss verschaffen können, vorzuweisen;
-c) alle Räumlichkeiten und Behältnisse zu öffnen, die dem Erblasser zur Verfügung
-gestanden haben.
+c) alle Räumlichkeiten und Behältnisse zu öffnen, die dem Erblasser zur Verfügung gestanden haben.
 2
 
 Erben und gesetzliche Vertreter von Erben, die mit dem Erblasser in häuslicher
@@ -512,15 +524,16 @@ zehn Tagen der Inventarbehörde bekanntgeben.
 
 Der Inventaraufnahme müssen mindestens ein handlungsfähiger Erbe und der gesetzliche Vertreter unmündiger oder entmündigter Erben beiwohnen.
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 9
 
-614
+640.011
 
 Art. 28
 1
 
-Dritte, die Vermögenswerte des Erblassers verwahrten oder verwalteten oder denen gegenüber der Erblasser geldwerte Rechte oder Ansprüche hatte, sind verpflichtet, den Erben zuhanden der Inventarbehörde auf Verlangen schriftlich alle damit zusammenhängenden Auskünfte zu erteilen.
+Dritte, die Vermögenswerte des Erblassers verwahrten oder verwalteten oder denen gegenüber der Erblasser geldwerte Rechte oder Ansprüche hatte, sind verpflichtet, den Erben zuhanden der Inventarbehörde auf Verlangen schriftlich alle
+damit zusammenhängenden Auskünfte zu erteilen.
 
 c) Auskunftsund Bescheinigungspflicht
 
@@ -564,9 +577,9 @@ Dieser Beschluss tritt nach Annahme durch die Standeskommission am 1. Januar
 
 Inkrafttreten
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-614
+640.011
 
 10
 
@@ -574,34 +587,6 @@ Anhang
 Abschreibungsansätze (Art. 9 StKB zum StG)
 Es gelten folgende Sätze für Normalabschreibungen, Zuschläge für Überabschreibungen und Endwerte:
 Gegenstand
-
-Wohnhäuser:
-- auf Gebäude allein
-– auf Gebäude und Land zusammen
-Geschäftshäuser, Büro- und Ladengebäude
-– auf Gebäude allein
-– auf Gebäude und Land zusammen
-Gebäude des Gastgewerbes und der Hotellerie
-– auf Gebäude allein
-– auf Gebäude und Land zusammen
-Fabrik- und Gewerbegebäude, Lagerhäuser,
-Werkstätten, Garagen, Silogebäude
-– auf Gebäude allein
-– auf Gebäude und Land zusammen
-Hochregallager und ähnliche Einrichtungen
-Fahrnisbauten auf fremdem Grund und Boden;
-Tank- und Containeranlagen, Wasserleitungen,
-Klima-, Belüftungs- und Kühlanlagen
-Geschäftsmobiliar, mobile Werkstatt- und
-Lagereinrichtungen
-Apparate, Maschinen; Transportmittel ohne Motor
-Motor- und Elektrofahrzeuge; Maschinen, die
-erschwerten Bedingungen ausgesetzt sind;
-Büromaschinen; EDV-Anlagen (Hard- und Softare); immatrielle Werte (Patente, Verlags-,
-Konzessions-, Lizenzrechte, Goodwill); Sicherheitseinrichtungen, elektronische Mess- und
-Prüfgeräte
-Werkzeuge, Werkgeschirr, Geräte, Gebinde,
-Gerüstmaterial, Paletten; Geschirr- und Wäsche im Gastgewerbe
 
 Normalabschreibung in
 % des Buchwertes
@@ -613,80 +598,79 @@ Endwerte in
 % des
 Steuerwertes
 
-2
-1,5
-
-45
-45
-
+Wohnhäuser:
 50
-70
-
-4
-3
-
-40
-40
-
-20
-30
-
-6
-4
-
-35
-40
-
-20
-30
-
-8
-7
-15
-20
-
-35
-35
-25
-20
-
-0
-25
--
-
-25
-
-0*
-
--
-
-30
-
-0*
-
--
-
-40
-
-0*
-
--
-
 45
-
+2
+- auf Gebäude allein
+70
+45
+1,5
+– auf Gebäude und Land zusammen
+Geschäftshäuser, Büro- und Ladengebäude
+20
+40
+4
+– auf Gebäude allein
+30
+40
+3
+– auf Gebäude und Land zusammen
+Gebäude des Gastgewerbes und der Hotellerie
+20
+35
+6
+– auf Gebäude allein
+30
+40
+4
+– auf Gebäude und Land zusammen
+Fabrik- und Gewerbegebäude, Lagerhäuser,
+Werkstätten, Garagen, Silogebäude
+– auf Gebäude allein
+0
+35
+8
+– auf Gebäude und Land zusammen
+25
+35
+7
+Hochregallager und ähnliche Einrichtungen
+15
+25
+20
+Fahrnisbauten auf fremdem Grund und Boden; 20
+Tank- und Containeranlagen, Wasserleitungen,
+Klima-, Belüftungs- und Kühlanlagen
+Geschäftsmobiliar, mobile Werkstatt- und
+25
 0*
-
--
-
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
-11
-
-614
-
+Lagereinrichtungen
+Apparate, Maschinen; Transportmittel ohne
+30
+0*
+Motor
+40
+0*
+Motor- und Elektrofahrzeuge; Maschinen, die
+erschwerten Bedingungen ausgesetzt sind;
+Büromaschinen; EDV-Anlagen (Hard- und Softare); immatrielle Werte (Patente, Verlags-,
+Konzessions-, Lizenzrechte, Goodwill); Sicherheitseinrichtungen, elektronische Mess- und
+Prüfgeräte
+45
+0*
+Werkzeuge, Werkgeschirr, Geräte, Gebinde,
+Gerüstmaterial, Paletten; Geschirr- und Wäsche im Gastgewerbe
 * Entsprechende Investitionen können ohne Ausgleichszuschlag sofort abgeschrieben werden.
 Der höhere Abschreibungssatz für Gebäude allein setzt voraus, dass Gebäude und
 Land von Beginn an separat bilanziert werden. Auf dem Land können in diesem Fall
 steuerlich keine Abschreibungen vorgenommen werden.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+11
+
+640.011
+
 Der Satz für Gebäude und Land zusammen ist anzuwenden, wenn Gebäude und
 Land von Beginn an zusammen bilanziert werden. Es darf jedoch nicht unter den
 wirklichen Wert des Landes abgeschrieben werden.
