@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/557"
 title: "Règlement du 29 novembre 2001 pour le transport de matières dangereuses sur le Rhin (ADNR)"
 short: "ADNR"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/557/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-557-20050101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/557/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-557-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sur le Rhin1
 747.224.141
 
 (ADNR)
-du 29 novembre 2001 (Etat le 28 décembre 2004)
+du 29 novembre 2001 (Etat le 8 août 2006)
 
 Entré en vigueur le 1er janvier 2003
 
@@ -25,7 +25,8 @@ Entré en vigueur le 1er janvier 2003
 
 N’étant pas publiés au RO, ce règlement et ses modifications ne figurent pas dans le
 présent recueil. Des tirés à part peuvent être obtenus auprès de l’OFCL,
-Vente des publications fédérales, 3003 Berne (voir RO 2002 3649, 2004 3433 5393).
+vente des publications fédérales, 3003 Berne (voir RO 2002 3649, 2004 3433 5393,
+2006 3047).
 
 1
 
