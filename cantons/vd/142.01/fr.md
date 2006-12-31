@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "142.01"
 title: "LOI sur le contrôle des habitants"
 lang: "fr"
-version: "2005-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/214c525c-5450-4de4-a5f9-5764f7c806a9/html"
+version: "2007-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/55e33325-09fb-45d6-b08e-e14ba25193d6/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21348"
 format: "portal-html"
 ---
@@ -49,17 +49,17 @@ décrète
 
 ###### Art. 4 Contenu[^2]
 
-<sup>1</sup> La déclaration renseignera sur:
+<sup>1</sup> La déclaration renseignera sur :
 
-- l'identité (nom, prénom, date de naissance, filiation, origine, sexe) et l'état civil de l'intéressé;
-- son adresse;
-- sa profession;
-- le nom et l'adresse de son employeur, à défaut, le lieu de travail;
-- sa religion;
-- l'identité du conjoint et des enfants mineurs faisant ménage commun avec lui;
-- la date de l'arrivée dans la commune;
-- le précédent et les éventuels autres lieux de résidence;
-- la durée du séjour, si elle est limitée;
+- l'identité (nom, prénom, date de naissance, filiation, origine, sexe) et l'état civil de l'intéressé ;
+- son adresse ;
+- sa profession ;
+- le nom et l'adresse de son employeur, à défaut, le lieu de travail ;
+- sa religion ;
+- l'identité du conjoint ou du partenaire enregistré et des enfants mineurs faisant ménage commun avec lui ;
+- la date de l'arrivée dans la commune ;
+- le précédent et les éventuels autres lieux de résidence ;
+- la durée du séjour, si elle est limitée ;
 - la durée du séjour annuel, si ce dernier est intermittent.
 
 ###### Art. 5 Changement de situation[^3]
@@ -72,7 +72,7 @@ décrète
 
 ###### Art. 7 Déclaration familiale[^5]
 
-<sup>1</sup> La déclaration du conjoint et du titulaire de l'autorité parentale vaut pour l'autre conjoint et pour les enfants mineurs, aussi longtemps que ces personnes font ménage commun.
+<sup>1</sup> La déclaration du conjoint ou du partenaire enregistré et du titulaire de l'autorité parentale vaut pour l'autre conjoint ou partenaire et pour les enfants mineurs, aussi longtemps que ces personnes font ménage commun.
 
 <sup>2</sup> Les personnes qui atteignent l'âge de la majorité sont astreintes aux mêmes formalités qu'un nouvel arrivant, même si elles demeurent dans le ménage de leurs parents.
 
@@ -82,7 +82,7 @@ décrète
 
 <sup>2</sup> L'étranger doit produire une pièce de légitimation reconnue selon le droit fédéral. S'il est déjà titulaire d'une autorisation saisonnière, de séjour ou d'établissement, il la présentera.
 
-<sup>3</sup> La production du livret de famille ou d'un acte de famille est toujours requise lorsque le conjoint ou les enfants mineurs sont inclus dans la déclaration d'arrivée.
+<sup>3</sup> La production du livret de famille, d'un acte de famille ou d'un certificat de partenariat est toujours requise lorsque le conjoint, le partenaire enregistré ou les enfants mineurs sont inclus dans la déclaration d'arrivée.
 
 ###### Art. 9 Enregistrement[^7]
 
