@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "124.16"
 title: "Beschluss über den Preis der amtlichen Veröffentlichungen der Erlasse"
 lang: "de"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/29377/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/29379/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6184"
 format: "pdf"
 ---
@@ -98,11 +98,8 @@ Art. 4
 Sonderdrucke
 Die Staatskanzlei bestimmt den Preis der Sonderdrucke je nach Seitenzahl.
 Art. 5
-
 Preisberechnung
-
 1 Bei den Preisen handelt es sich um Bruttopreise. Die Verpackungs- und
-
 Versandkosten werden zusätzlich verrechnet.
 2 Wenn ein Abonnement im Lauf des Jahres abgeschlossen wird, wird der
 Preis für die Amtliche Sammlung und das Amtsblatt pro angefangenes
@@ -137,11 +134,8 @@ Inwieweit die Direktionen und die ihnen unterstellten
 Verwaltungseinheiten ein Gratisabonnement bekommen, wird von der
 Staatskanzlei festgelegt.
 Art. 7
-
 Systematische Gesetzessammlung
-
 1 Die gesamte Systematische Gesetzessammlung und die Nachführungen
-
 erhalten von Amtes wegen gratis:
 a) der Grosse Rat;
 b) …
@@ -168,7 +162,8 @@ Amtliche Veröffentlichungen der Erlasse, Preis – B
 3. PREISERMÄSSIGUNG
 Art. 8
 Systematische Gesetzessammlung
-1 Die Systematische Gesetzessammlung wird 50 % verbilligt abgegeben an:
+1 Die Systematische Gesetzessammlung einschliesslich der Nachführungen
+wird 50 % verbilligt abgegeben an:
 a) die Gemeinden des Kantons;
 b) die Mitglieder des Grossen Rats.
 2 Die Personen, die an der Universität Freiburg eingeschrieben sind, und
@@ -177,9 +172,10 @@ haben einen Rabatt von 10 % auf den Preisen der amtlichen
 Veröffentlichungen.
 Art. 9
 Andere amtliche Veröffentlichungen
-Der Verkaufspreis von anderen amtlichen Veröffentlichungen,
-insbesondere des Amtlichen Tagblattes der Sitzungen des Grossen Rates,
-für Dritte wird von der Staatskanzlei festgelegt.
+Der Verkaufspreis von anderen amtlichen Veröffentlichungen für Dritte
+wird von der Staatskanzlei festgelegt. Der Verkaufspreis des Amtlichen
+Tagblattes der Sitzungen des Grossen Rates wird auf Antrag des
+Sekretariats des Grossen Rates festgelegt.
 4. SCHLUSSBESTIMMUNGEN
 Art. 10
 Änderung bisherigen Rechts
@@ -188,11 +184,16 @@ Aufgaben der kantonalen Materialzentrale (SGF 122.21.61) wird wie folgt
 geändert:
 ...
 Art. 11
+
 Inkrafttreten und Veröffentlichung
+
 1 Dieser Beschluss tritt am 1. Januar 2002 in Kraft.
-2 Er
-wird im Amtsblatt veröffentlicht und
+2
+
+Er wird im Amtsblatt veröffentlicht
 Gesetzessammlung aufgenommen.
+
+und
 
 in
 
