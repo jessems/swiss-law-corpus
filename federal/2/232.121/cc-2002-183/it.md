@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/183"
 title: "Ordinanza dell' 8 marzo 2002 sulla protezione del design (Ordinanza sul design, ODes)"
 short: "ODes"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-183-20050101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-183-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione del design
 232.121
 
 (Ordinanza sul design, ODes)
-dell’8 marzo 2002 (Stato 21 dicembre 2004)
+dell’8 marzo 2002 (Stato 21 novembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoverso 2, 23 capoverso 2, 24 capoversi 2 e 4, 27 capoversi 2
@@ -90,7 +90,8 @@ Firma
 2 Mancando la firma legalmente valida su una domanda o un documento, l’originaria
 
 data di presentazione è riconosciuta qualora una domanda o un documento identico
-per contenuto e firmato sia fornito entro un mese dall’ingiunzione da parte dell’Istituto.
+per contenuto e firmato sia fornito entro un mese dall’ingiunzione da parte
+dell’Istituto.
 3 La firma sulla domanda di registrazione non è necessaria. L’Istituto può designare
 
 altri documenti per i quali non sia necessaria la firma.
@@ -107,7 +108,8 @@ Art. 8
 
 Deposito
 
-Per il deposito va utilizzato il modulo ufficiale o un modulo privato ammesso dall’Istituto.
+Per il deposito va utilizzato il modulo ufficiale o un modulo privato ammesso
+dall’Istituto.
 Art. 9
 
 Domanda di registrazione
@@ -134,7 +136,7 @@ Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5023).
 
 232.121
 
-Design - O
+Design – O
 
 d.
 
@@ -238,12 +240,12 @@ b.
 
 l’attestato di priorità non è fornito entro il termine fissato dall’Istituto.
 
-Art. 13
+Art. 135
 
 Attestato di priorità per primi depositi svizzeri
 
-Su domanda e contro pagamento di un emolumento, l’Istituto rilascia l’attestato di
-priorità relativo a un primo deposito svizzero.
+Su domanda, l’Istituto rilascia l’attestato di priorità relativo a un primo deposito
+svizzero.
 Art. 14
 
 Data di deposito e di presentazione
@@ -277,18 +279,24 @@ design, l’Istituto concede al depositante un termine per ovviare alla mancanza
 
 mente o parzialmente la domanda di registrazione.
 Art. 17
-1 Entro
 
 Emolumento di registrazione
+
+1 Entro
 
 il termine fissato dall’Istituto, va pagato l’emolumento di registrazione
 (art. 19 cpv. 2 della legge sul design).
 
+5
+
 4
+
+Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4481).
 
 232.121
 
-Design - O
+Design – O
 
 2 L’emolumento di registrazione si compone:
 
@@ -300,21 +308,11 @@ b.
 
 eventualmente dell’emolumento per la pubblicazione;
 
-c.
-
-eventualmente dell’emolumento per la descrizione del design depositato;
-
-d.
-
-eventualmente dell’emolumento per il differimento della pubblicazione.
-
-3 Se il depositante ha chiesto il differimento della pubblicazione, al posto dell’emo-
-
-lumento per la pubblicazione giusta il capoverso 2 lettera b va pagato l’emolumento
-per il differimento giusta il capoverso 2 lettera d.
+c. e d ...6
+3 ...7
 4 Qualora la registrazione debba essere pubblicata dopo la scadenza del differimento,
 
-prima della pubblicazione va pagato anche l’emolumento per la pubblicazione.
+prima della pubblicazione va pagato l’emolumento per la pubblicazione.8
 Art. 18
 
 Registrazione e pubblicazione
@@ -328,28 +326,35 @@ Art. 19
 
 Pubblicazione dopo il differimento
 
-1 Due mesi prima della scadenza del differimento della pubblicazione, l’Istituto può
+1 Prima della scadenza del differimento della pubblicazione, l’Istituto può ricordare
 
-ricordare al titolare del diritto iscritto nel registro, o al suo rappresentante, di pagare
-l’emolumento per la pubblicazione.
+al titolare del diritto iscritto nel registro, o al suo rappresentante, di pagare
+l’emolumento per la pubblicazione.9
 2 Nel caso in cui per un design bidimensionale (disegno) sia stato chiesto il differi-
 
 mento della pubblicazione giusta l’articolo 26 della legge sul design e presentato un
-esemplare del design in luogo e vece della raffigurazione, l’Istituto può, quattro mesi
-prima della scadenza del differimento, ricordare al titolare del diritto iscritto nel
-registro, o al suo rappresentante, di inviare almeno una raffigurazione del design.
+esemplare del design in luogo e vece della raffigurazione, l’Istituto può, prima della
+scadenza del differimento, ricordare al titolare del diritto iscritto nel registro, o al
+suo rappresentante, di inviare almeno una raffigurazione del design.10
 3 Trattandosi di depositi cumulativi (art. 20 della legge sul design), dopo la scadenza
 
 del differimento della pubblicazione è possibile chiedere che la protezione sia mantenuta soltanto per singoli design.
 4 Se l’emolumento per la pubblicazione non è pagato entro l’ultimo giorno del differimento o se entro i due mesi che precedono la scadenza del differimento non vengono inviate le necessarie raffigurazioni, l’Istituto cancella la registrazione.
 
-Sezione 2: Rinnovo del periodo di protezione
-Art. 20
+6
+7
+8
+9
+10
 
-Comunicazione concernente la scadenza del periodo di protezione
-
-Quattro mesi prima della scadenza del periodo di protezione, l’Istituto può ricordare
-al titolare del diritto iscritto nel registro, o al suo rappresentante, la data della sca-
+Abrogate dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4481).
+Abrogata dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4481).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4481).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4481).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4481).
 
 5
 
@@ -357,8 +362,13 @@ al titolare del diritto iscritto nel registro, o al suo rappresentante, la data 
 
 Proprietà industriale
 
-denza e la possibilità di un rinnovo del periodo di protezione. L’Istituto può inviare
-tali comunicazioni anche all’estero.
+Sezione 2: Rinnovo del periodo di protezione
+Art. 2011
+
+Comunicazione concernente la scadenza del periodo di protezione
+
+Prima della scadenza del periodo di protezione, l’Istituto può ricordare al titolare del
+diritto iscritto nel registro, o al suo rappresentante, la data della scadenza e la possibilità di un rinnovo del periodo di protezione. L’Istituto può inviare tali comunicazioni anche all’estero.
 Art. 21
 
 Procedura
@@ -389,9 +399,25 @@ Contenuto
 registrazione e tutte le iscrizioni nel registro.
 2 I documenti di prova che rendono pubblici segreti di fabbricazione o d’affari
 
-oppure contengono altre indicazioni sulle quali il depositante ha un legittimo interesse alla tutela del segreto sono conservati separatamente d’ufficio o su domanda. Tale
-fatto è menzionato nel fascicolo.
-3 ...5
+oppure contengono altre indicazioni sulle quali il depositante ha un legittimo interesse alla tutela del segreto sono conservati separatamente su domanda. Tale fatto è
+menzionato nel fascicolo.12
+3 ...13
+
+11
+12
+13
+
+6
+
+Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4481).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4481).
+Abrogato dal n. I dell’O del 3 dic. 2004 (RU 2004 5023).
+
+232.121
+
+Design – O
 
 Art. 23
 
@@ -400,11 +426,6 @@ Consultazione degli atti
 1 Prima dell’iscrizione del design nel registro e durante il periodo del differimento
 
 della pubblicazione, il fascicolo può essere consultato:
-
-5
-
-6
-
 a.
 
 dal depositante e dal suo rappresentante;
@@ -418,12 +439,6 @@ c.
 
 da altre persone con il consenso esplicito del depositante o del suo rappresentante.
 
-Abrogato dal n. I dell’O del 3 dic. 2004 (RU 2004 5023).
-
-232.121
-
-Design - O
-
 2 Le persone menzionate nel capoverso 1 possono consultare anche gli atti delle
 
 domande di registrazione che sono state ritirate o respinte oppure sulle quali l’Istituto non è entrato nel merito.
@@ -433,7 +448,7 @@ differita, chiunque può consultare il fascicolo.
 4 Circa la consultazione dei documenti di prova conservati separatamente giusta l’ar-
 
 ticolo 22 capoverso 2 decide l’Istituto dopo aver sentito il titolare del diritto.
-5 L’Istituto può riscuotere un emolumento per la consultazione.
+5 ...14
 
 Art. 24
 
@@ -446,11 +461,11 @@ degli atti di iscrizioni nel registro completamente cancellate.
 
 merito, l’originale o la copia degli atti delle domande di registrazione che sono state
 ritirate o respinte o sulle quali l’Istituto non è entrato nel merito.
-3 ...6
-4 Su domanda e previo pagamento di un emolumento, l’Istituto restituisce al titolare
+3 ...15
+4 Su domanda, l’Istituto restituisce al titolare del diritto, una volta scaduto il termine
 
-del diritto, una volta scaduto il termine di conservazione, le raffigurazioni e gli
-esemplari del design presentati. La domanda va presentata entro due mesi dalla scadenza del termine di conservazione.
+di conservazione, le raffigurazioni e gli esemplari del design presentati. La domanda
+va presentata entro due mesi dalla scadenza del termine di conservazione.16
 
 Sezione 2: Registro
 Art. 25
@@ -459,7 +474,9 @@ Contenuto del registro
 
 1 L’iscrizione del design nel registro contiene:
 
-6
+14
+15
+16
 
 a.
 
@@ -469,9 +486,20 @@ b.
 
 la data di deposito;
 
+Abrogato dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4481).
+Abrogato dal n. I dell’O del 3 dic. 2004 (RU 2004 5023).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4481).
+
+7
+
+232.121
+
+Proprietà industriale
+
 c.
 
-il cognome e il nome o la ragione sociale cosí come l’indirizzo del titolare
+il cognome e il nome o la ragione sociale così come l’indirizzo del titolare
 del diritto;
 
 d.
@@ -501,13 +529,6 @@ la data di registrazione;
 j.
 
 la data di pubblicazione.
-Abrogato dal n. I dell’O del 3 dic. 2004 (RU 2004 5023).
-
-7
-
-232.121
-
-Proprietà industriale
 
 2 La registrazione è eventualmente completata da:
 
@@ -559,7 +580,7 @@ g.
 le modifiche concernenti le indicazioni registrate.
 
 4 L’Istituto vi può iscrivere altre indicazioni d’interesse pubblico.
-5 ...7
+5 ...17
 
 Art. 26
 
@@ -568,12 +589,21 @@ Consultazione del registro ed estratti
 1 Fatte salve le registrazioni la cui pubblicazione è differita, il registro può essere
 
 consultato da chiunque.
+
+17
+
+8
+
+Abrogato dal n. I dell’O del 3 dic. 2004 (RU 2004 5023).
+
+232.121
+
+Design – O
+
 2 Su domanda, l’Istituto fornisce informazioni sul contenuto del registro e ne rilascia
 
 estratti.
-3 Può riscuotere emolumenti per la consultazione del registro, per informazioni e per
-
-estratti.
+3 ...18
 
 Sezione 3: Modifiche nella registrazione del design
 Art. 27
@@ -583,16 +613,6 @@ Trasferimento
 1 La domanda di registrazione del trasferimento va presentata dal precedente titolare
 
 del diritto o dalla persona che ha acquistato il diritto di design (acquirente).
-7
-
-8
-
-Abrogato dal n. I dell’O del 3 dic. 2004 (RU 2004 5023).
-
-232.121
-
-Design - O
-
 2 Essa comprende:
 
 a.
@@ -641,6 +661,17 @@ Altre modifiche nel registro
 
 L’Istituto, in base a una relativa dichiarazione del titolare del diritto o a un altro
 documento sufficiente, registra:
+
+18
+
+Abrogato dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4481).
+
+9
+
+232.121
+
+Proprietà industriale
+
 a.
 
 l’usufrutto e la costituzione in pegno del diritto di design;
@@ -661,13 +692,7 @@ Cancellazione di diritti di terzi
 Su domanda, l’Istituto cancella il diritto registrato in favore di terzi qualora il titolare
 di tale diritto presenti un’esplicita dichiarazione di rinuncia o un altro documento
 sufficiente.
-
-9
-
-232.121
 Art. 31
-
-Proprietà industriale
 
 Rettifiche
 
@@ -675,52 +700,25 @@ Rettifiche
 2 Se l’errore è imputabile a una svista dell’Istituto, la rettifica avviene d’ufficio.
 
 Art. 32
+1 ...19
+2 e 3 ...20
 
-Domanda ed emolumenti
-
-1 ...8
-2 La domanda di modifica o di rettifica di un’iscrizione nel registro è soggetta a
-
-emolumento.9
-3 Se per lo stesso design è chiesta contemporaneamente la registrazione di più modi-
-
-fiche, è dovuto un unico emolumento.
-Art. 33
-
-Modifiche esenti da emolumento
-
-Le seguenti modifiche sono esenti da emolumento:
-a.
-
-la registrazione della designazione, per la prima volta, di un rappresentante,
-cosí come la cancellazione di rapporti di rappresentanza;
-
-b.
-
-la registrazione del cambiamento d’indirizzo;
-
-c.
-
-le modifiche fondate su una sentenza giudiziaria esecutiva o su un provvedimento d’esecuzione, cosí come le restrizioni alla facoltà di disporre decise
-dal giudice o da autorità preposte alle procedure esecutive;
-
-d.
-
-la rettifica di errori imputabili a una svista dell’Istituto.
+Art. 3321
 
 Sezione 4: Cancellazione del design
 Art. 34
-1 ...10
+1 ...22
 2 Se la domanda di cancellazione del design si fonda su una sentenza giudiziaria,
 
 occorre allegare una copia della sentenza con un attestato secondo il quale essa è
-passata in giudicato.11
+passata in giudicato.23
 3 L’Istituto cancella di moto proprio un design quando:
 
-8
-9
-10
-11
+19
+20
+21
+22
+23
 
 10
 
@@ -737,13 +735,14 @@ c.
 in caso di pubblicazione differita non vengono fornite raffigurazioni.
 
 Abrogato dal n. I dell’O del 3 dic. 2004 (RU 2004 5023).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5023).
+Abrogati dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4481).
+Abrogato dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4481).
 Abrogato dal n. I dell’O del 3 dic. 2004 (RU 2004 5023).
 Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5023).
 
 232.121
 
-Design - O
+Design – O
 
 4 Nei casi di cancellazione giusta il capoverso 3, l’Istituto informa il titolare del
 
@@ -765,7 +764,7 @@ b.
 
 le indicazioni giusta l’articolo 25 capoversi 3 e 4, sempre che la loro pubblicazione appaia opportuna.
 
-Art. 3612
+Art. 3624
 
 Organo di pubblicazione
 
@@ -806,7 +805,7 @@ registro e esporre il suo interesse al diritto di protezione.
 
 di validità più breve. Può essere rinnovata.
 
-12
+24
 
 Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5023).
 
@@ -834,14 +833,14 @@ Art. 40
 Tasse
 
 Le tasse per il trattamento della domanda d’intervento e per la custodia delle merci
-trattenute sono rette dall’ordinanza del 22 agosto 198413 sulle tasse dell’Amministrazione delle dogane.
+trattenute sono rette dall’ordinanza del 22 agosto 198425 sulle tasse dell’Amministrazione delle dogane.
 
 Capitolo 6: Disposizioni finali
 Art. 41
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 27 luglio 190014 sui disegni e modelli industriali è abrogata.
+L’ordinanza del 27 luglio 190026 sui disegni e modelli industriali è abrogata.
 Art. 42
 
 Modifica del diritto vigente
@@ -853,22 +852,32 @@ Disposizione transitoria sui termini in corso
 
 I termini fissati dall’Istituto e in corso il giorno dell’entrata in vigore della presente
 ordinanza restano immutati.
+Art. 43a27
+
+Disposizione transitoria relativa alla modifica del 18 ottobre 2006
+
+Nel caso di una richiesta concernente la consultazione degli atti, l’Istituto continua a
+separare d’ufficio fino al 30 giugno 2007 i documenti di prova che rendono pubblici
+segreti di fabbricazione o d’affari oppure contengono altre indicazioni sulle quali il
+depositante ha un legittimo interesse alla tutela del segreto.
 Art. 44
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2002.
 
-13
-14
+25
+26
+27
 
 12
 
 RS 631.152.1
 [CS 2 885; RU 1956 874, 1962 481, 1968 619, 1972 2277, 1977 1994, 1995 1789 5161,
 1996 1340]
+Introdotto n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4481).
 
-Design - O
+Design – O
 
 232.121
 Allegato
@@ -877,14 +886,14 @@ Allegato
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
 
-1. Ordinanza del 26 aprile 199315 sulla protezione delle topografie di
+1. Ordinanza del 26 aprile 199328 sulla protezione delle topografie di
 prodotti a semiconduttori (Ordinanza sulle topografie, OTo)
 Art. 7 lett. g
 ...
 Art. 11
 ...
 
-2. Ordinanza del 19 ottobre 197716 relativa ai brevetti d’invenzione
+2. Ordinanza del 19 ottobre 197729 relativa ai brevetti d’invenzione
 (Ordinanza sui brevetti, OBI)
 Art. 6
 ...
@@ -895,11 +904,11 @@ Art. 109 cpv. 1, secondo periodo
 Art. 121 cpv. 2, secondo periodo
 ...
 
-15
-16
+28
+29
 
-RS 231.21. Le modificazioni qui appresso sono inserite nell’O menzionata.
-RS 232.141. Le modificazioni qui appresso sono inserite nell’O menzionata.
+RS 231.21. Le modifiche qui appresso sono inserite nell’O menzionata.
+RS 232.141. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 13
 
@@ -907,12 +916,12 @@ RS 232.141. Le modificazioni qui appresso sono inserite nell’O menzionata.
 
 Proprietà industriale
 
-3. Ordinanza dell’11 maggio 197717 sulla protezione delle varietà
+3. Ordinanza dell’11 maggio 197730 sulla protezione delle varietà
 Art. 40 cpv. 1, frase introduttiva, nonché cpv. 2 e 3
 ...
 
-17
+30
 
 14
 
-RS 232.161. La modificazione qui appresso è inserita nell’O menzionata.
+RS 232.161. La modifica qui appresso è inserita nell’O menzionata.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/183"
 title: "Ordonnance du 8 mars 2002 sur la protection des designs (Ordonnance sur les designs, ODes)"
 short: "ODes"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-183-20050101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-183-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection des designs
 232.121
 
 (Ordonnance sur les designs, ODes)
-du 8 mars 2002 (Etat le 21 décembre 2004)
+du 8 mars 2002 (Etat le 21 novembre 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 2, 23, al. 2, 24, al. 2 et 4, et 27, al. 2 et 3, de la loi fédérale
@@ -145,7 +145,7 @@ Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
 
 232.121
 
-Designs - O
+Designs – O
 
 d.
 
@@ -248,12 +248,11 @@ b.
 
 si le document de priorité n’est pas présenté dans le délai imparti par l’Institut.
 
-Art. 13
+Art. 137
 
-Document de priorité pour les premiers dépôts suisses
+Document de priorité pour le premier dépôt suisse
 
-Sur requête et contre paiement d’une taxe, l’Institut établit un document de priorité
-pour le premier dépôt suisse.
+Sur requête, l’Institut établit un document de priorité pour le premier dépôt suisse.
 Art. 14
 
 Date du dépôt et date de la remise
@@ -295,8 +294,6 @@ Taxe d’enregistrement
 al. 2, de la loi sur les designs).
 2 Elle comprend les taxes suivantes:
 
-4
-
 a.
 
 la taxe de base;
@@ -305,25 +302,24 @@ b.
 
 la taxe de publication, si le design est publié;
 
-c.
+c. et d ...8.
+7
+8
 
-la taxe de description du design déposé si la demande d’enregistrement contient une description;
+4
 
-d.
-
-la taxe d’ajournement de la publication si l’ajournement a été requis.
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4481).
+Abrogées par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
 
 232.121
 
-Designs - O
+Designs – O
 
-3 Si le déposant a requis l’ajournement de la publication du design, il doit s’acquitter
-
-de la taxe d’ajournement visée à l’al. 2, let. d, à la place de la taxe de publication
-visée à l’al. 2, let. b.
+3 ...9
 4 Si l’enregistrement doit être publié à l’expiration de l’ajournement, le déposant
 
-doit payer en plus la taxe de publication avant que le design ne soit publié.
+doit payer en plus la taxe de publication avant que le design ne soit publié.10
 Art. 18
 
 Enregistrement et publication
@@ -338,37 +334,56 @@ Art. 19
 
 Publication au terme de l’ajournement
 
-1 Deux mois avant l’expiration de l’ajournement de la publication, l’Institut peut
+1 Avant l’expiration de l’ajournement de la publication, l’Institut peut rappeler au
 
-rappeler au titulaire inscrit au registre ou à son mandataire qu’il doit payer la taxe de
-publication.
+titulaire inscrit au registre ou à son mandataire qu’il doit payer la taxe de publication.11
 2 Si l’ajournement de la publication d’un design à deux dimensions (dessin) a été
 
 requis conformément à l’art. 26 de la loi sur les designs et si un exemplaire du
-design a été remis à la place d’une représentation, l’Institut peut, quatre mois avant
-l’expiration de l’ajournement, rappeler au titulaire inscrit au registre ou à son mandataire qu’il doit remettre une représentation du design.
+design a été remis à la place d’une représentation, l’Institut peut, avant l’expiration
+de l’ajournement, rappeler au titulaire inscrit au registre ou à son mandataire qu’il
+doit remettre une représentation du design.12
 3 Dans le cas d’un dépôt multiple (art. 20 de la loi sur les designs), la protection
 
 peut, après l’expiration de l’ajournement, être maintenue sur requête pour certains
 designs.
-4 Si la taxe de publication n’est pas payée au plus tard le dernier jour de l’ajour-
+4 Si l’enregistrement doit être publié à l’expiration de l’ajournement, le déposant
 
-nement ou si les représentations requises ne sont pas remises au moins deux mois
-avant l’expiration de l’ajournement, l’Institut radie l’enregistrement.
+doit payer la taxe de publication avant que le design ne soit publié.
 
 Section 2
 
 Prolongation de la protection
 
-Art. 20
+Art. 2013
 
 Communication de l’échéance de la période de protection
 
-Quatre mois avant l’échéance de la période de protection, l’Institut peut rappeler la
-date de l’échéance au titulaire inscrit au registre ou à son mandataire et lui signaler
-la possibilité de prolonger la protection. L’Institut peut également envoyer des
-communications à l’étranger.
+Avant l’échéance de la période de protection, l’Institut peut rappeler la date de
+l’échéance au titulaire inscrit au registre ou à son mandataire et lui signaler la possibilité de prolonger la protection. L’Institut peut également envoyer des communications à l’étranger.
+
+9
+10
+11
+12
+13
+
+Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4481).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4481).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4481).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4481).
+
+5
+
+232.121
 Art. 21
+
+Propriété industrielle
 
 Procédure
 
@@ -376,13 +391,6 @@ Procédure
 
 douze derniers mois précédant l’expiration de la période de protection, mais au plus
 tard dans les six mois qui la suivent.
-
-5
-
-232.121
-
-Propriété industrielle
-
 2 Dans le cas d’un dépôt multiple (art. 20 de la loi sur les designs), il est possible de
 
 limiter la prolongation de la protection à certains designs. Il convient alors d’indiquer précisément pour quels designs cette prolongation est requise.
@@ -407,9 +415,9 @@ Contenu
 trement et toutes les inscriptions dans le registre.
 2 Les titres probants contenant des secrets de fabrication ou d’affaires ainsi que
 
-d’autres informations, à la non-divulgation desquels le déposant a un intérêt légitime, sont classés à part sur requête ou d’office. Ce classement à part est mentionné
-dans le dossier.
-3 ...7
+d’autres informations, à la non-divulgation desquels le déposant a un intérêt légitime, sont classés à part sur requête. Ce classement à part est mentionné dans le
+dossier.14
+3 ...15
 
 Art. 23
 
@@ -435,23 +443,26 @@ mandataire.
 2 Les personnes mentionnées à l’al. 1 peuvent aussi consulter les pièces des deman-
 
 des d’enregistrement qui ont été retirées ou que l’Institut a rejetées ou jugées irrecevables.
+14
+15
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4481).
+Abrogé par le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
+
+232.121
+
+Designs – O
+
 3 Après l’enregistrement du design dans le registre, toute personne peut consulter le
 
 dossier, à moins que l’ajournement de la publication n’ait été requis.
 4 La consultation des documents justificatifs classés à part (art. 21, al. 2) relève de la
 
 compétence de l’Institut, qui se prononce après avoir consulté le titulaire.
-5 L’Institut peut percevoir une taxe de consultation.
-
-7
-
-6
-
-Abrogé par le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
-
-232.121
-
-Designs - O
+5 ...16
 
 Art. 24
 
@@ -465,9 +476,11 @@ radiation.
 
 ou jugée irrecevable, ce dernier conserve les pièces originales ou une copie de ces
 pièces pendant cinq ans à compter du retrait, du rejet ou de l’irrecevabilité.
-3 ...8
-4 Sur requête et contre paiement d’une taxe, l’Institut rend au titulaire les représentations et les exemplaires des designs déposés après l’expiration du délai de conservation. La requête doit être présentée au plus tard deux mois après l’expiration du
-délai de conservation.
+3 ...17
+4 Sur requête, l’Institut rend au titulaire les représentations et les exemplaires des
+
+designs déposés après l’expiration du délai de conservation. La requête doit être
+présentée au plus tard deux mois après l’expiration du délai de conservation.18
 
 Section 2
 
@@ -478,6 +491,10 @@ Art. 25
 Contenu
 
 1 L’inscription du design dans le registre doit mentionner:
+
+16
+17
+18
 
 a.
 
@@ -519,6 +536,17 @@ j.
 
 la date de la publication.
 
+Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
+Abrogé par le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4481).
+
+7
+
+232.121
+
+Propriété industrielle
+
 2 Le cas échéant, l’inscription est complétée par:
 
 a.
@@ -538,18 +566,10 @@ une description du design.
 
 a.
 
-8
-
 la prolongation de la protection et l’indication de la date à laquelle celle-ci
 prend effet;
-Abrogé par le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
 
-7
-
-232.121
 b.
-
-Propriété industrielle
 
 la radiation complète ou partielle de l’enregistrement et l’indication du motif
 de la radiation;
@@ -579,7 +599,7 @@ g.
 les modifications des inscriptions figurant dans le registre.
 
 4 L’Institut peut inscrire d’autres indications d’intérêt public.
-5 ...9
+5 ...19
 
 Art. 26
 
@@ -591,9 +611,7 @@ publication a été ajournée.
 2 Sur requête, l’Institut fournit les informations figurant dans le registre et établit des
 
 extraits.
-3 L’Institut peut percevoir des taxes pour les consultations, les informations et les
-
-extraits.
+3 ...20
 
 Section 3
 
@@ -606,11 +624,20 @@ Transfert
 1 Il incombe à l’ancien titulaire ou à la personne à laquelle est cédé le droit sur le
 
 design (acquéreur) de présenter la requête d’inscription du transfert.
-2 Celle-ci doit contenir:
 
-9
+19
+20
 
 8
+
+Abrogé par le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
+Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
+
+232.121
+
+Designs – O
+
+2 Celle-ci doit contenir:
 
 a.
 
@@ -621,12 +648,6 @@ b.
 
 le nom et le prénom ou la raison sociale de l’acquéreur et son adresse, ainsi
 que ceux de son mandataire s’il en a constitué un.
-
-Abrogé par le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
-
-232.121
-
-Designs - O
 
 Art. 28
 
@@ -698,50 +719,24 @@ Rectifications
 9
 
 232.121
-Art. 32
 
 Propriété industrielle
 
-Requête et taxes
+Art. 32
+1 ...21
+2 et 3 ...22
 
-1 ...10
-2 La requête de modification ou de rectification est soumise à une taxe.11
-3 Si plusieurs modifications se référant au même design sont requises simultané-
-
-ment, la taxe ne sera perçue qu’une seule fois.
-Art. 33
-
-Modifications inscrites à titre gratuit
-
-L’Institut ne perçoit aucune taxe sur les modifications suivantes:
-a.
-
-l’inscription du mandataire lorsqu’il est constitué pour la première fois et la
-radiation de l’inscription du mandataire;
-
-b.
-
-l’inscription d’un changement d’adresse;
-
-c.
-
-les modifications qui découlent d’un jugement entré en force ou d’une
-mesure d’exécution ainsi que les limitations du droit de disposer ordonnées
-par un tribunal ou par une autorité chargée de l’exécution forcée;
-
-d.
-
-les rectifications des erreurs que l’Institut a commises par inadvertance.
+Art. 3323
 
 Section 4
 
 Radiation du design
 
 Art. 34
-1 ...12
+1 ...24
 2 Si la requête de radiation du design se fonde sur un jugement, il faut y annexer une
 
-copie dudit jugement et un document attestant son entrée en force.13
+copie dudit jugement et un document attestant son entrée en force.25
 3 L’Institut radie le design:
 
 a.
@@ -761,22 +756,6 @@ remise.
 4 En cas de radiation en vertu de l’al. 3, l’Institut informe le titulaire.
 5 La radiation d’un design est gratuite.
 
-10
-11
-12
-13
-
-10
-
-Abrogé par le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
-Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
-Abrogé par le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
-Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
-
-232.121
-
-Designs - O
-
 Chapitre 4
 
 Publications de l’Institut
@@ -786,6 +765,15 @@ Art. 35
 Objet de la publication
 
 A moins que l’ajournement de la publication n’ait été requis, l’Institut publie:
+
+21
+22
+23
+24
+25
+
+10
+
 a.
 
 l’enregistrement du design et les indications énumérées à l’art. 25, al. 1, let a
@@ -796,7 +784,17 @@ b.
 les indications énumérées à l’art. 25, al. 3 et 4, si leur publication paraît
 appropriée.
 
-Art. 3614
+Abrogé par le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
+Abrogés par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
+Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
+Abrogé par le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
+Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
+
+232.121
+
+Designs – O
+
+Art. 3626
 
 Organe de publication
 
@@ -849,16 +847,6 @@ d’une taxe ou il les entrepose chez un tiers aux frais du requérant.
 2 Le requérant est habilité à inspecter les objets retenus. La personne habilitée à en
 
 disposer peut assister à l’inspection.
-14
-
-Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
-
-11
-
-232.121
-
-Propriété industrielle
-
 3 S’il s’avère, avant l’échéance des délais visés à l’art. 48, al. 2 ou 3, de la loi sur les
 
 designs, que le requérant ne pourra pas obtenir des mesures provisionnelles, les
@@ -867,8 +855,20 @@ Art. 40
 
 Taxes
 
-L’ordonnance du 22 août 1984 sur les taxes de l’Administration des douanes15 fixe
+L’ordonnance du 22 août 1984 sur les taxes de l’Administration des douanes27 fixe
 les taxes de traitement de la demande d’intervention et de stockage des objets retenus.
+
+26
+27
+
+Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5023).
+RS 631.152.1
+
+11
+
+232.121
+
+Propriété industrielle
 
 Chapitre 6
 
@@ -878,7 +878,7 @@ Art. 41
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 27 juillet 1900 sur les dessins et modèles industriels16 est abrogée.
+L’ordonnance du 27 juillet 1900 sur les dessins et modèles industriels28 est abrogée.
 Art. 42
 
 Modification du droit en vigueur
@@ -890,22 +890,30 @@ Disposition transitoire pour les délais en cours
 
 Les délais impartis par l’Institut qui courent au moment de l’entrée en vigueur de la
 présente ordonnance restent inchangés.
+Art. 43a29
+
+Disposition transitoire de la modification du 18 octobre 2006
+
+Lorsque la consultation du dossier est demandée, l’Institut continue à procéder à un
+classement à part d’office des documents justificatifs contenant des secrets de fabrication ou d’affaires ainsi que d’autres informations, à la non-divulgation desquels le
+déposant a un intérêt légitime, jusqu’au 30 juin 2007.
 Art. 44
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2002.
 
-15
-16
+28
+29
 
 12
 
-RS 631.152.1
 [RS 2 874; RO 1956 863, 1962 467, 1968 627, 1970 256, 1972 2501, 1977 1994,
 1978 20, 1995 1789 5161]
+Introduit par le le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4481).
 
-Designs - O
+Designs – O
 
 232.121
 Annexe
@@ -915,14 +923,14 @@ Modifications du droit en vigueur
 Les actes mentionnés ci-après sont modifiés comme suit:
 
 1. Ordonnance du 26 avril 1993 sur la protection des topographies de
-produits semi-conducteurs (Ordonnance sur les topographies, OTo)17
+produits semi-conducteurs (Ordonnance sur les topographies, OTo)30
 Art. 7, let. g
 ...
 Art. 11
 ...
 
 2. Ordonnance du 19 octobre 1977 relative aux brevets d’invention
-(Ordonnance sur les brevets, OBI)18
+(Ordonnance sur les brevets, OBI)31
 Art. 6
 ...
 Art. 108, al. 1
@@ -932,8 +940,8 @@ Art. 109, al. 1, 2e phrase
 Art. 121, al. 2, 2e phrase
 ...
 
-17
-18
+30
+31
 
 RS 231.21. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
@@ -946,11 +954,11 @@ ordonnance.
 
 Propriété industrielle
 
-3. Ordonnance du 11 mai 1977 sur la protection des variétés19
+3. Ordonnance du 11 mai 1977 sur la protection des variétés32
 Art. 40, al. 1, phrase introductive, al. 2 et 3
 ...
 
-19
+32
 
 14
 

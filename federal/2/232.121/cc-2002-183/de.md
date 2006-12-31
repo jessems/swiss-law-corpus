@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/183"
 title: "Verordnung vom 8. März 2002 über den Schutz von Design (Designverordnung, DesV)"
 short: "DesV"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-183-20050101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-183-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 232.121
 
 (Designverordnung, DesV)
-vom 8. März 2002 (Stand am 21. Dezember 2004)
+vom 8. März 2002 (Stand am 21. November 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absatz 2, 23 Absatz 2, 24 Absätze 2 und 4, 27 Absätze 2
@@ -179,10 +179,10 @@ d.
 einer Beschreibung des Designs mit bis zu 100 Wörtern gemäss Artikel 19
 Absatz 4 Designgesetz; der Text muss maschinenlesbar sein.
 
-3 Wurde bei einem flächenhaften Design (Muster) der Aufschub der Veröffentli-
+3 Wurde
 
-chung gemäss Artikel 26 Designgesetz beantragt, so kann an Stelle einer Abbildung
-ein Exemplar des Designs eingereicht werden (Art. 19 Abs. 3 Designgesetz).
+bei einem flächenhaften Design (Muster) der Aufschub der Veröffentlichung gemäss Artikel 26 Designgesetz beantragt, so kann an Stelle einer Abbildung ein Exemplar des Designs eingereicht werden (Art. 19 Abs. 3 Designgesetz).
+
 4 Die Abbildungen werden fünf Arbeitstage nach Eingang des Eintragungsgesuches
 
 zur Veröffentlichung freigegeben, sofern bis zu diesem Zeitpunkt beim Institut kein
@@ -248,11 +248,11 @@ b.
 
 der Prioritätsbeleg nicht innerhalb der vom Institut angesetzten Frist eingereicht wird.
 
-Art. 13
+Art. 135
 
 Prioritätsbeleg für schweizerische Ersthinterlegungen
 
-Das Institut erstellt auf Antrag und gegen Zahlung einer Gebühr einen Prioritätsbeleg für eine schweizerische Ersthinterlegung.
+Das Institut erstellt auf Antrag einen Prioritätsbeleg für eine schweizerische Ersthinterlegung.
 Art. 14
 
 Hinterlegungs- und Einreichungsdatum
@@ -281,17 +281,22 @@ Materielle Prüfung
 1 Liegt ein Ausschlussgrund nach Artikel 4 Buchstaben a, d oder e Designgesetz vor,
 
 so setzt das Institut der Hinterlegerin eine Frist zur Behebung des Mangels.
-2 Behebt die Hinterlegerin den Mangel nicht fristgerecht, so weist das Institut das
 
-Eintragungsgesuch ganz oder teilweise ab.
+5
 
 4
 
+Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4481).
+
 Designverordnung
 
-Art. 17
-
 232.121
+
+2 Behebt die Hinterlegerin den Mangel nicht fristgerecht, so weist das Institut das
+
+Eintragungsgesuch ganz oder teilweise ab.
+Art. 17
 
 Eintragungsgebühr
 
@@ -308,21 +313,11 @@ b.
 
 gegebenenfalls der Veröffentlichungsgebühr;
 
-c.
-
-gegebenenfalls der Gebühr für die Beschreibung des hinterlegten Designs;
-
-d.
-
-gegebenenfalls der Gebühr für den Aufschub der Veröffentlichung.
-
-3 Hat die Hinterlegerin den Aufschub der Veröffentlichung beantragt, so tritt an die
-
-Stelle der Veröffentlichungsgebühr nach Absatz 2 Buchstabe b die Aufschubsgebühr
-nach Absatz 2 Buchstabe d.
+c.−d. ...6.
+3 ...7
 4 Soll die Eintragung nach dem Ablauf des Aufschubs veröffentlicht werden, so ist
 
-vor der Veröffentlichung zusätzlich die Veröffentlichungsgebühr zu bezahlen.
+vor der Veröffentlichung die Veröffentlichungsgebühr zu bezahlen.8
 Art. 18
 
 Eintragung und Veröffentlichung
@@ -340,13 +335,36 @@ Veröffentlichung nach deren Aufschub
 
 1 Das Institut kann die im Register eingetragene Rechtsinhaberin oder ihre Vertre-
 
-tung zwei Monate vor Ablauf des Aufschubs der Veröffentlichung daran erinnern,
-die Veröffentlichungsgebühr zu bezahlen.
+tung vor Ablauf des Aufschubs der Veröffentlichung daran erinnern, die Veröffentlichungsgebühr zu bezahlen.9
 2 Wurde
 
 bei einem flächenhaften Design (Muster) die Veröffentlichung gemäss
 Artikel 26 Designgesetz aufgeschoben und an Stelle einer Abbildung ein Exemplar
-des Designs eingereicht, so kann das Institut die im Register eingetragene Rechtsinhaberin oder ihre Vertretung vier Monate vor Ablauf des Aufschubs daran erinnern, mindestens eine Abbildung des Designs einzureichen.
+des Designs eingereicht, so kann das Institut die im Register eingetragene Rechtsinhaberin oder ihre Vertretung vor Ablauf des Aufschubs daran erinnern, mindestens
+eine Abbildung des Designs einzureichen.10
+
+6
+7
+8
+9
+10
+
+Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007
+(AS 2006 4481).
+Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007
+(AS 2006 4481).
+Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4481).
+Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4481).
+Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4481).
+
+5
+
+232.121
+
+Gewerblicher Rechtsschutz
 
 3 Bei Sammelhinterlegungen (Art. 20 Designgesetz) kann der Schutz nach Ablauf
 
@@ -357,19 +375,14 @@ die Veröffentlichungsgebühr nicht bis zum letzten Tag des Aufschubs
 bezahlt oder werden nicht spätestens zwei Monate vor Ablauf des Aufschubs die
 erforderlichen Abbildungen nachgereicht, so löscht das Institut die Eintragung.
 
-5
-
-232.121
-
-Gewerblicher Rechtsschutz
-
 2. Abschnitt: Verlängerung der Schutzdauer
-Art. 20
+Art. 2011
 
 Mitteilung über den Ablauf der Schutzperiode
 
 Das Institut kann die im Register eingetragene Rechtsinhaberin oder ihre Vertretung
-vier Monate vor Ablauf der Schutzperiode an das Datum des Ablaufs und die Möglichkeit einer Verlängerung erinnern. Das Institut kann auch Mitteilungen ins Ausland versenden.
+vor Ablauf der Schutzperiode an das Datum des Ablaufs und die Möglichkeit einer
+Verlängerung erinnern. Das Institut kann auch Mitteilungen ins Ausland versenden.
 Art. 21
 
 Verfahren
@@ -397,13 +410,25 @@ Inhalt
 1 Das Institut führt ein Aktenheft, in dem der Verlauf des Eintragungsverfahrens und
 
 alle Registereintragungen festgehalten werden.
+
+11
+
+6
+
+Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4481).
+
+Designverordnung
+
+232.121
+
 2 Beweisurkunden,
 
 die Fabrikations- oder Geschäftsgeheimnisse offenbaren oder
-andere Angaben enthalten, an deren Geheimhaltung die Hinterlegerin ein schützenswertes Interesse hat, werden auf Antrag oder von Amtes wegen ausgesondert. Die
-Aussonderung wird im Aktenheft vermerkt.
+andere Angaben enthalten, an deren Geheimhaltung die Hinterlegerin ein schützenswertes Interesse hat, werden auf Antrag ausgesondert. Die Aussonderung wird
+im Aktenheft vermerkt.12
 
-3 ...5
+3 ...13
 
 Art. 23
 
@@ -412,17 +437,6 @@ Akteneinsicht
 1 Vor der Eintragung des Designs in das Register und während der Dauer des Auf-
 
 schubs der Veröffentlichung dürfen in das Aktenheft Einsicht nehmen:
-
-5
-
-6
-
-Aufgehoben durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
-
-Designverordnung
-
-232.121
-
 a.
 
 die Hinterlegerin und ihre Vertretung;
@@ -447,7 +461,7 @@ schobenen Veröffentlichung jede Person Einsicht in das Aktenheft nehmen.
 4 Über die Einsicht in ausgesonderte Beweisurkunden nach Artikel 22 Absatz 2 ent-
 
 scheidet das Institut nach Anhörung der Rechtsinhaberin.
-5 Das Institut kann für die Einsichtnahme eine Gebühr erheben.
+5 ...14
 
 Art. 24
 
@@ -461,11 +475,28 @@ Original oder in Kopie während fünf Jahren nach der Löschung auf.
 sen wurden oder auf die das Institut nicht eingetreten ist, im Original oder in Kopie
 während fünf Jahren nach der Zurückziehung, Abweisung oder dem Nichteintreten
 auf.
-3 ...6
-4 Auf Antrag und gegen Bezahlung einer Gebühr gibt das Institut die eingereichten
+3 ...15
+4 Auf Antrag gibt das Institut die eingereichten Abbildungen und Exemplare der
 
-Abbildungen und Exemplare der Designs nach Ablauf der Aufbewahrungsfrist der
-Rechtsinhaberin zurück. Der Antrag ist innert zwei Monaten nach Ablauf der Aufbewahrungsfrist zu stellen.
+Designs nach Ablauf der Aufbewahrungsfrist der Rechtsinhaberin zurück. Der
+Antrag ist innert zwei Monaten nach Ablauf der Aufbewahrungsfrist zu stellen.16
+12
+13
+14
+15
+
+Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4481).
+Aufgehoben durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
+Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007
+(AS 2006 4481).
+Aufgehoben durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
+
+7
+
+232.121
+
+Gewerblicher Rechtsschutz
 
 2. Abschnitt: Das Register
 Art. 25
@@ -473,8 +504,6 @@ Art. 25
 Registerinhalt
 
 1 Die Eintragung des Designs im Register enthält:
-
-6
 
 a.
 
@@ -491,14 +520,6 @@ den Namen und Vornamen oder die Firma sowie die Adresse der Rechtsinhaberin;
 d.
 
 den Namen und die Adresse einer allfälligen Vertretung;
-
-Aufgehoben durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
-
-7
-
-232.121
-
-Gewerblicher Rechtsschutz
 
 e.
 
@@ -541,6 +562,10 @@ einer Beschreibung des Designs.
 
 3 Im Register werden ferner eingetragen:
 
+16
+
+8
+
 a.
 
 die Verlängerung der Schutzdauer, mit der Angabe des Datums, an dem die
@@ -566,6 +591,13 @@ e.
 
 die Nutzniessung am Design und die Verpfändung des Designs;
 
+Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4481).
+
+Designverordnung
+
+232.121
+
 f.
 
 Verfügungsbeschränkungen von Gerichten und Zwangsvollstreckungsbehörden;
@@ -575,7 +607,7 @@ g.
 Änderungen, die eingetragene Angaben betreffen.
 
 4 Das Institut kann weitere Angaben von öffentlichem Interesse eintragen.
-5 ...7
+5 ...17
 
 Art. 26
 
@@ -587,18 +619,7 @@ gen Eintragungen, deren Veröffentlichung aufgeschoben ist.
 2 Das Institut erteilt auf Antrag Auskünfte über den Inhalt des Registers und erstellt
 
 Auszüge aus dem Register.
-3 Es kann für die Registereinsicht, für Auskünfte und für Auszüge Gebühren erhe-
-
-ben.
-7
-
-8
-
-Aufgehoben durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
-
-Designverordnung
-
-232.121
+3 ...18
 
 3. Abschnitt: Änderungen der Designeintragung
 Art. 27
@@ -629,6 +650,9 @@ Lizenz
 Lizenznehmerin zu stellen.
 2 Er umfasst:
 
+17
+18
+
 a.
 
 eine ausdrückliche Erklärung der Rechtsinhaberin oder eine andere genügende Urkunde, wonach die Rechtsinhaberin das Design der Lizenznehmerin zum Gebrauch überlässt;
@@ -636,6 +660,16 @@ eine ausdrückliche Erklärung der Rechtsinhaberin oder eine andere genügende U
 b.
 
 den Namen und Vornamen oder die Firma sowie die Adresse der Lizenznehmerin;
+
+Aufgehoben durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
+Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007
+(AS 2006 4481).
+
+9
+
+232.121
+
+Gewerblicher Rechtsschutz
 
 c.
 
@@ -670,12 +704,7 @@ c.
 
 Änderungen, die eingetragene Angaben betreffen.
 
-9
-
-232.121
 Art. 30
-
-Gewerblicher Rechtsschutz
 
 Löschung von Rechten Dritter
 
@@ -691,63 +720,33 @@ Berichtigungen
 Amtes wegen.
 
 Art. 32
+1 ...19
+2−3 ...20
 
-Antrag und Gebühren
+Art. 3321
 
-1 ...8
-2 Der Antrag auf Änderung oder Berichtigung der Registereintragung ist gebühren-
-
-pflichtig.9
-3 Wird für dasselbe Design gleichzeitig die Eintragung mehrerer Änderungen bean-
-
-tragt, so ist nur eine einfache Gebühr zu entrichten.
-Art. 33
-
-Gebührenfreie Änderungen
-
-Folgende Änderungen sind gebührenfrei:
-a.
-
-die Eintragung der erstmaligen Bestellung einer Vertretung sowie die
-Löschung von Vertretungsverhältnissen;
-
-b.
-
-die Eintragung einer Adressänderung;
-
-c.
-
-Änderungen, die auf einem vollstreckbaren Gerichtsurteil oder auf einer
-Vollstreckungsmassnahme beruhen, sowie Verfügungsbeschränkungen von
-Gerichten und Zwangsvollstreckungsbehörden;
-
-d.
-
-Berichtigungen von Fehlern, die auf einem Versehen des Instituts beruhen.
-
-4. Abschnitt: Löschung des Designs
-Art. 34
-1 ...10
-2 Stützt sich der Antrag auf Löschung des Designs auf ein richterliches Urteil, so ist
-
-eine Kopie des Urteils mit Bescheinigung der Rechtskraft beizufügen.11
-
-8
-9
-10
-11
+19
+20
+21
 
 10
 
 Aufgehoben durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
-Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
-Aufgehoben durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
-Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
+Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007
+(AS 2006 4481).
+Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007
+(AS 2006 4481).
 
 Designverordnung
 
 232.121
 
+4. Abschnitt: Löschung des Designs
+Art. 34
+1 ...22
+2 Stützt sich der Antrag auf Löschung des Designs auf ein richterliches Urteil, so ist
+
+eine Kopie des Urteils mit Bescheinigung der Rechtskraft beizufügen.23
 3 Das Institut löscht von sich aus ein Design, wenn:
 
 a.
@@ -783,7 +782,7 @@ b.
 Angaben nach Artikel 25 Absätze 3 und 4, soweit deren Veröffentlichung
 zweckmässig erscheint.
 
-Art. 3612
+Art. 3624
 
 Publikationsorgan
 
@@ -791,6 +790,20 @@ Publikationsorgan
 2 Auf Antrag und gegen Kostenersatz erstellt es Papierkopien von ausschliesslich
 
 elektronisch veröffentlichten Daten.
+
+22
+23
+24
+
+Aufgehoben durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
+Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
+Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
+
+11
+
+232.121
+
+Gewerblicher Rechtsschutz
 
 5. Kapitel: Hilfeleistung der Zollverwaltung
 Art. 37
@@ -815,16 +828,6 @@ Antrag auf Hilfeleistung
 Hilfeleistung bei der Oberzolldirektion stellen. In dringenden Fällen kann der Antrag
 unmittelbar beim Zollamt gestellt werden, bei dem die widerrechtlich hergestellten
 Gegenstände ein-, aus- oder durchgeführt werden sollen.
-12
-
-Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
-
-11
-
-232.121
-
-Gewerblicher Rechtsschutz
-
 2 Die Antragstellerin muss ihre Berechtigung mittels Registerauszug belegen und ihr
 
 Rechtsschutzinteresse darlegen.
@@ -851,15 +854,25 @@ Art. 40
 Gebühren
 
 Die Gebühren für die Behandlung des Antrages auf Hilfeleistung sowie für die Verwahrung zurückbehaltener Waren richten sich nach der Verordnung vom 22. August
-198413 über die Gebühren der Zollverwaltung.
+198425 über die Gebühren der Zollverwaltung.
 
 6. Kapitel: Schlussbestimmungen
 Art. 41
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 27. Juli 190014 über die gewerblichen Muster und Modelle
+Die Verordnung vom 27. Juli 190026 über die gewerblichen Muster und Modelle
 wird aufgehoben.
+25
+
+12
+
+SR 631.152.1
+
+232.121
+
+Designverordnung
+
 Art. 42
 
 Änderung bisherigen Rechts
@@ -871,38 +884,48 @@ Art. 43
 
 Fristen, die vom Institut angesetzt wurden und die am Tag des Inkrafttretens dieser
 Verordnung laufen, bleiben unverändert.
+Art. 43a27
+
+Übergangsbestimmung zur Änderung vom 18. Oktober 2006
+
+Bei einem Gesuch um Akteneinsicht sondert das Institut Beweisurkunden, die
+Fabrikations- und Geschäftsgeheimnisse offenbaren oder andere Angaben enthalten,
+an deren Geheimhaltung die Hinterlegerin ein schützenswertes Interesse hat, bis zum
+30. Juni 2007 weiterhin von Amtes wegen aus.
 Art. 44
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2002 in Kraft.
 
-13
-14
+26
+27
 
-12
-
-SR 631.152.1
 [BS 2 881; AS 1956 806, 1962 460, 1968 603, 1972 2447, 1977 1994, 1978 20,
 1995 1789 5161]
+Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4481).
 
-Designverordnung
+13
 
 232.121
+
+Gewerblicher Rechtsschutz
+
 Anhang
 (Art. 42)
 
 Änderung bisherigen Rechts
 Die nachfolgenden Erlasse werden wie folgt geändert:
 
-1. Verordnung vom 26. April 199315 über den Schutz von Topographien
+1. Verordnung vom 26. April 199328 über den Schutz von Topographien
 von Halbleitererzeugnissen (Topographienverordnung, ToV)
 Art. 7 Bst. g
 ...
 Art. 11
 ...
 
-2. Verordnung vom 19. Oktober 197716 über die Erfindungspatente
+2. Verordnung vom 19. Oktober 197729 über die Erfindungspatente
 (Patentverordnung, PatV)
 Art. 6
 ...
@@ -913,24 +936,30 @@ Art. 109 Abs. 1 zweiter Satz
 Art. 121 Abs. 2 zweiter Satz
 ...
 
-15
-16
+28
+29
+
+14
 
 SR 231.21. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 SR 232.141. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
-13
+Designverordnung
 
 232.121
 
-Gewerblicher Rechtsschutz
-
-3. Sortenschutzverordnung vom 11. Mai 197717
+3. Sortenschutzverordnung vom 11. Mai 197730
 Art. 40 Abs. 1 Einleitungssatz sowie Abs. 2 und 3
 ...
 
-17
-
-14
+30
 
 SR 232.161. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+
+15
+
+232.121
+
+16
+
+Gewerblicher Rechtsschutz
