@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "341.2.16"
 title: "Beschluss zur Festsetzung des Preises pro Hafttag im Zentralgefängnis und in den Bezirksgefängnissen"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/18406/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/18407/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4305"
 format: "pdf"
 ---
@@ -13,16 +13,16 @@ format: "pdf"
 Beschluss
 vom 11. Dezember 2001
 
-zur Festsetzung des Preises pro Hafttag im
-Zentralgefängnis und in den Bezirksgefängnissen
+zur Festsetzung des Preises pro Hafttag in den
+Gefängnissen
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 130 des Gesetzes vom 22. November 1949 über die
 Gerichtsorganisation:
 in Erwägung:
 Mit Beschluss vom 9. Dezember 1998 wurde der Pauschalpreis pro Hafttag
-im Zentralgefängnis und in den Bezirksgefängnissen für die Inhaftierten im
-ordentlichen Vollzug und in Untersuchungshaft auf 52 Franken und für
+im Zentralgefängnis und in den Bezirksgefängnissen für die Inhaftierten
+im ordentlichen Vollzug und in Untersuchungshaft auf 52 Franken und für
 jene in Halbgefangenschaft oder in Halbfreiheit auf 42 Franken festgesetzt.
 Im Sinne einer schrittweisen Angleichung an den Konkordatspreis soll nun
 für die Untersuchungshaft und den ordentlichen Vollzug (unbedingte
@@ -35,8 +35,7 @@ Auf Antrag der Justiz-, Polizei- und Militärdirektion,
 
 beschliesst:
 Art. 1
-Der Pauschalpreis pro Hafttag im Zentralgefängnis und in den
-Bezirksgefängnissen beträgt 62 Franken.
+1 Der Pauschalpreis pro Hafttag in den Gefängnissen beträgt 62 Franken.
 2 Für die Inhaftierten in Halbgefangenschaft und in Halbfreiheit beträgt
 dieser Preis 42 Franken.
 

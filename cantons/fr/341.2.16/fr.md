@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "341.2.16"
 title: "Beschluss zur Festsetzung des Preises pro Hafttag im Zentralgefängnis und in den Bezirksgefängnissen"
 lang: "fr"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/18406/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/18407/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4305"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 Arrêté
 du 11 décembre 2001
 
-fixant le prix facturé pour une journée de détention à la
-Prison centrale et dans les prisons de district
+fixant le prix facturé pour une journée de détention dans
+les prisons
 
 Le Conseil d’Etat du canton de Fribourg
 Vu l’article 130 de la loi du 22 novembre 1949 d’organisation judiciaire ;
@@ -36,8 +36,8 @@ militaires,
 
 Arrête :
 Art. 1
-1 Le prix forfaitaire facturé pour une journée de détention à la Prison
-centrale et dans les prisons de district est fixé à 62 francs.
+1 Le prix forfaitaire facturé pour une journée de détention dans les prisons
+est fixé à 62 francs.
 2 Pour les détenus placés sous le régime de la semi-détention ou de la semiliberté, ce prix est fixé à 42 francs par jour.
 
 1
