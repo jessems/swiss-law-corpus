@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "640.100"
 title: "Gesetz über die direkten Steuern"
 lang: "de"
-version: "2006-04-30"
-source: "https://www.lexfind.ch/tolv/12380/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/12384/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3099"
 format: "pdf"
 ---
@@ -25,8 +25,6 @@ I. Teil: Die einzelnen Steuern . . . . . . . . . . . . . . . . . . . . . . . . .
 
 9
 
-1. abschnitt: allgemeines
-
 I. Steuerarten des Gesetzes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 9
@@ -34,6 +32,8 @@ I. Steuerarten des Gesetzes . . . . . . . . . . . . . . . . . . . . . . . . . . 
 II. Gemeindesteuern . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 9
+
+1. abschnitt: allgemeines
 
 2. abschnitt: die einkommens- und die vermögenssteuer
 
@@ -66,7 +66,7 @@ II. Beginn und Ende der Steuerpflicht . . . . . . . . . . . . . . . . . . . . . 
 11
 
 III. Besondere Verhältnisse, Haftung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Ehegatten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Ehegatten und eingetragene Partnerinnen und Partner . . . . . . . . . . . . . . .
 2. Kinder unter elterlicher Sorge . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 3. Erbschaften . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 4. Gesellschaften . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -77,7 +77,7 @@ III. Besondere Verhältnisse, Haftung . . . . . . . . . . . . . . . . . . . . . 
 12
 13
 13
-13
+14
 
 IV. Besteuerung nach dem Aufwand . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
@@ -108,17 +108,17 @@ b) Unternehmensumstrukturierungen . . . . . . . . . . . . . . . . . . . . . . . 
 
 15
 15
-15
+16
 16
 16
 16
 17
-17
+18
 18
 18
 
 1
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -126,7 +126,7 @@ Allgemeine Steuern
 
 II. Steuerfreie Einkünfte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-18
+19
 
 III. Ermittlung des Reineinkommens . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 1. Grundsatz . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -367,7 +367,7 @@ III. Zeitliche Grundlagen . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 43
 
 3
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -404,14 +404,15 @@ Referenten und Referentinnen . . . . . . . . . . . . . . . . . . . . . . . . . .
 6. Empfänger und Empfängerinnen von Vorsorgeleistungen . . . . . . . . . . . .
 7. Abgegoltene Steuer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-45
-45
-45
 46
 46
 47
 47
 47
+
+45
+45
+45
 
 .........................
 
@@ -441,6 +442,8 @@ c) Verlustverrechnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 49
 50
 
+5. abschnitt: die grundstückgewinnsteuer
+
 III. Steuerberechnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 50
@@ -448,8 +451,6 @@ III. Steuerberechnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 IV. Zeitliche Grundlagen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 50
-
-5. abschnitt: die grundstückgewinnsteuer
 
 ................................
 
@@ -552,11 +553,13 @@ V. Zeitliche Grundlagen . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 
 58
 
-7. abschnitt: die erbschafts- und schenkungssteuer
-
 .....................................
 
 58
+
+7. abschnitt: die erbschafts- und schenkungssteuer
+
+1. abschnitt: steuerbehörden
 
 I. Steuerverwaltung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
@@ -569,10 +572,6 @@ II. Steuerrekurskommission . . . . . . . . . . . . . . . . . . . . . . . . . . .
 ..............................
 
 59
-
-1. abschnitt: steuerbehörden
-
-2. abschnitt: veranlagung der steuer
 
 A. Allgemeine Verfahrensgrundsätze . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
@@ -592,7 +591,7 @@ d) Amtshilfe an andere Behörden . . . . . . . . . . . . . . . . . . . . . . . .
 59
 59
 59
-59
+60
 60
 60
 
@@ -614,8 +613,10 @@ III. Fristen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 62
 
+2. abschnitt: veranlagung der steuer
+
 5
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -827,8 +828,6 @@ G. Besondere Bestimmungen zum Verfahren bei der Quellensteuer . . . . . . .
 
 81
 
-3. abschnitt: bezug und sicherung der steuer
-
 A. Verletzung von Verfahrenspflichten und Steuerhinterziehung . . . . . . . . .
 
 81
@@ -851,13 +850,16 @@ im Inventarverfahren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 81
 82
 82
+
+3. abschnitt: bezug und sicherung der steuer
+
 82
 82
 82
 83
 
 7
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -957,6 +959,12 @@ b) Kompensationszahlungen des Kantons . . . . . . . . . . . . . . . . . . . . . 
 92
 92
 92
+92
+93
+93
+94
+94
+94
 
 IV. Inkraftsetzung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
@@ -967,13 +975,6 @@ Anhang (Ausgleich der kalten Progression) . . . . . . . . . . . . . . . . . . . 
 96
 
 8
-
-92
-93
-93
-94
-94
-94
 
 Steuergesetz
 
@@ -1011,7 +1012,7 @@ In der Stadt wird keine Gemeindesteuer erhoben.
 § 2 in der Fassung des GRB vom 20. 3. 2002, angenommen in der Volksabstimmung vom 31. 5./2. 6. 2002 (wirksam seit 1. 1. 2003).
 
 9
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -1096,7 +1097,7 @@ Die Steuerpflicht endet mit dem Tode oder dem Wegzug der steuerpflichtigen Perso
 § 8: Abs. 3 in der Fassung des GRB vom 6. 6. 2001 (wirksam seit 1. 1. 2001, publiziert am 9. 6. 2001); Abs. 4 beigefügt durch denselben GRB.
 
 11
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -1121,7 +1122,7 @@ Grundsätze des Bundesrechts über das Verbot der interkantonalen
 Doppelbesteuerung ausgeschieden.
 
 iii. besondere verhältnisse, haftung
-1. Ehegatten
+1. Ehegatten und eingetragene Partnerinnen und Partner1b)
 § 9. Das Einkommen und Vermögen der Ehegatten, die in rechtlich
 und tatsächlich ungetrennter Ehe leben, wird ohne Rücksicht auf den
 Güterstand zusammengerechnet. Ist nur ein Ehegatte im Kanton
@@ -1130,6 +1131,10 @@ gesamten ehelichen Einkommen und Vermögen entspricht.
 2
 Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben,
 haften nur für ihren Anteil an der Gesamtsteuer.
+3
+Diese und alle weiteren Bestimmungen dieses Gesetzes über die
+Ehegatten gelten sinngemäss für die eingetragenen Partnerinnen und
+Partner.1b)
 2. Kinder unter elterlicher Sorge
 § 10. Das Einkommen und Vermögen von Kindern unter elterlicher
 Sorge wird bis zum Ende des der Mündigkeit vorangehenden Jahres
@@ -1139,20 +1144,24 @@ der elterlichen Sorge zusammengerechnet.
 Üben die nicht gemeinsam veranlagten Eltern die elterliche Sorge
 gemeinsam für das Kind aus, wird dessen Einkommen und Vermögen
 mit dem Einkommen und Vermögen desjenigen Elternteils zusammmengerechnet, der für den Unterhalt des Kindes zur Hauptsache aufkommt.
-3
-Für Einkünfte aus einer Erwerbstätigkeit wird das Kind selbständig
-besteuert.
-4
-Unter elterlicher Sorge stehende minderjährige Kinder haften solidarisch mit der steuerpflichtigen Person, die die elterliche Sorge innehat, bis zum Betrag des auf sie entfallenden Anteils an der Gesamtsteuer.
+1b)
 
 12
+
+§ 9: Titel 1. in der Fassung von Abschn. II., 11., des GRB vom 18. 10. 2006
+(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.1156.01); Abs. 3 beigefügt durch denselben GRB.
 
 Steuergesetz
 
 640.100
 
-5
+3
 
+Für Einkünfte aus einer Erwerbstätigkeit wird das Kind selbständig
+besteuert.
+4
+Unter elterlicher Sorge stehende minderjährige Kinder haften solidarisch mit der steuerpflichtigen Person, die die elterliche Sorge innehat, bis zum Betrag des auf sie entfallenden Anteils an der Gesamtsteuer.
+5
 Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben,
 haften solidarisch für denjenigen Teil an der Gesamtsteuer, der auf das
 Kindereinkommen oder -vermögen entfällt.
@@ -1182,29 +1191,24 @@ der im Ausland wohnenden Teilhaber und Teilhaberinnen.
 3
 Ausländische Handelsgesellschaften und andere ausländische Personengesamtheiten ohne juristische Persönlichkeit, die aufgrund wirtschaftlicher Zugehörigkeit steuerpflichtig sind, entrichten ihre Steuern
 nach den Bestimmungen für die juristischen Personen.
-5. Mithaftung für die Steuer1b)
-§ 13. Mit der steuerpflichtigen Person haften solidarisch die Personen, die Geschäftsbetriebe oder Betriebsstätten im Kanton auflösen
-oder im Kanton gelegene Grundstücke oder durch solche gesicherte
-Forderungen veräussern oder verwerten, bis zum Betrag des Reinerlöses, wenn die steuerpflichtige Person keinen steuerrechtlichen
-Wohnsitz in der Schweiz hat.
-
-1b)
-
-Titel 5. in der Fassung des GRB vom 14. 9. 2005 (wirksam seit 30. 10. 2005; Ratschlag Nr. 04.1965.01 [9426], Kommissionsbericht Nr. 04.1965.02).
 
 13
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
 Allgemeine Steuern
 
+5. Mithaftung für die Steuer1c)
+§ 13. Mit der steuerpflichtigen Person haften solidarisch die Personen, die Geschäftsbetriebe oder Betriebsstätten im Kanton auflösen
+oder im Kanton gelegene Grundstücke oder durch solche gesicherte
+Forderungen veräussern oder verwerten, bis zum Betrag des Reinerlöses, wenn die steuerpflichtige Person keinen steuerrechtlichen
+Wohnsitz in der Schweiz hat.
 2
-
 Die Käufer- bzw. die Verkäuferschaft einer im Kanton gelegenen
 Liegenschaft haftet solidarisch bis zu 3 Prozent der Kaufsumme für die
 Steuer aus der Vermittlungstätigkeit der von ihr damit beauftragten
-steuerpflichtigen Person, wenn diese keinen steuerrechtlichen Wohnsitz in der Schweiz hat.1c)
+steuerpflichtigen Person, wenn diese keinen steuerrechtlichen Wohnsitz in der Schweiz hat.1d)
 
 iv. besteuerung nach dem aufwand
 § 14. Natürliche Personen, die erstmals oder nach mindestens zehnjähriger Landesabwesenheit in der Schweiz steuerrechtlichen Wohnsitz oder Aufenthalt nehmen und hier keine Erwerbstätigkeit ausüben,
@@ -1231,21 +1235,25 @@ Quellen fliessen;
 f) der Einkünfte, für welche die steuerpflichtige Person aufgrund
 eines von der Schweiz abgeschlossenen Abkommens zur Vermeidung der Doppelbesteuerung gänzliche oder teilweise Entlastung
 von ausländischen Steuern beansprucht.
-4
-Der Regierungsrat erlässt die erforderlichen Vorschriften. Er kann
-eine von Abs. 3 abweichende Steuerbemessung und Steuerberechnung
-vorsehen, wenn dies erforderlich ist, um den in den Abs. 1 und 2 erwähnten Steuerpflichtigen die Entlastung von den Steuern eines ausländischen Staates zu ermöglichen, mit dem die Schweiz ein Abkommen zur Vermeidung der Doppelbesteuerung abgeschlossen hat.
 
 1c)
 
-14
-
+Titel 5. in der Fassung des GRB vom 14. 9. 2005 (wirksam seit 30. 10. 2005; Ratschlag Nr. 04.1965.01 [9426], Kommissionsbericht Nr. 04.1965.02).
+1d)
 § 13 Abs. 2 eingefügt durch GRB vom 14. 9. 2005 (wirksam seit 30. 10. 2005;
 Ratschlag Nr. 04.1965.01 [9426], Kommissionsbericht Nr. 04.1965.02).
+
+14
 
 Steuergesetz
 
 640.100
+
+4
+
+Der Regierungsrat erlässt die erforderlichen Vorschriften. Er kann
+eine von Abs. 3 abweichende Steuerbemessung und Steuerberechnung
+vorsehen, wenn dies erforderlich ist, um den in den Abs. 1 und 2 erwähnten Steuerpflichtigen die Entlastung von den Steuern eines ausländischen Staates zu ermöglichen, mit dem die Schweiz ein Abkommen zur Vermeidung der Doppelbesteuerung abgeschlossen hat.
 
 v. steuerbefreiung
 § 15. Die Angehörigen der bei der Eidgenossenschaft beglaubigten
@@ -1276,20 +1284,20 @@ einmaligen Einkünfte.
 Als Einkommen gelten auch Naturalbezüge jeder Art, insbesondere
 freie Verpflegung und Unterkunft sowie der Wert selbstverbrauchter
 Erzeugnisse und Waren des eigenen Betriebes; sie werden grundsätzlich nach ihrem Marktwert bemessen.
+
+15
+1. 1. 2007 75
+
+640.100
+
+Allgemeine Steuern
+
 2. Unselbständige Erwerbstätigkeit
 § 18. Steuerbar sind alle Einkünfte aus privatrechtlichem oder öffentlich-rechtlichem Arbeitsverhältnis mit Einschluss der Nebeneinkünfte wie Entschädigungen für Sonderleistungen, Provisionen,
 Zulagen, Dienstalters- und Jubiläumsgeschenke, Gratifikationen,
 Trinkgelder und andere geldwerte Vorteile.
 2
 Kapitalabfindungen aus einer mit dem Arbeitsverhältnis verbundenen Vorsorgeeinrichtung oder gleichartige, der Vorsorge dienende Kapitalabfindungen des Arbeitgebers werden nach § 39 besteuert.
-
-15
-1. 5. 2006 73
-
-640.100
-
-Allgemeine Steuern
-
 3. Selbständige Erwerbstätigkeit
 a) Grundsatz
 § 19. Steuerbar sind alle Einkünfte aus einem Handels-, Industrie-,
@@ -1310,7 +1318,7 @@ als Einkommen steuerbar, in dem der Einstandswert nach § 106 Abs. 3
 den steuerlich massgeblichen Buchwert (Einkommenssteuerwert)
 übersteigt.
 b) Unternehmensumstrukturierungen
-§ 20.1d) Stille Reserven einer Personenunternehmung (Einzelfirma,
+§ 20.1e) Stille Reserven einer Personenunternehmung (Einzelfirma,
 Personengesellschaft) werden bei Umstrukturierungen, insbesondere
 im Fall der Fusion, Spaltung oder Umwandlung, nicht besteuert, soweit
 die Steuerpflicht in der Schweiz fortbesteht und die bisher für die Einkommenssteuer massgeblichen Werte übernommen werden:
@@ -1319,14 +1327,7 @@ b) bei der Übertragung eines Betriebs oder eines Teilbetriebs auf
 eine juristische Person;
 c) beim Austausch von Beteiligungs- oder Mitgliedschaftsrechten anlässlich von Umstrukturierungen im Sinne von § 72 Abs. 1 oder
 von fusionsähnlichen Zusammenschlüssen.
-2
-Bei einer Umstrukturierung nach Abs. 1 lit. b werden die übertragenen stillen Reserven im Verfahren nach den §§ 177–179 nachträglich
-besteuert, soweit während den der Umstrukturierung nachfolgenden
-fünf Jahren Beteiligungs- oder Mitgliedschaftsrechte zu einem über
-dem übertragenen steuerlichen Eigenkapital liegenden Preis veräussert werden; die juristische Person kann in diesem Fall entsprechende,
-als Gewinn versteuerte stille Reserven geltend machen.
-
-1d)
+1e)
 
 16
 
@@ -1336,6 +1337,13 @@ Steuergesetz
 
 640.100
 
+2
+
+Bei einer Umstrukturierung nach Abs. 1 lit. b werden die übertragenen stillen Reserven im Verfahren nach den §§ 177–179 nachträglich
+besteuert, soweit während den der Umstrukturierung nachfolgenden
+fünf Jahren Beteiligungs- oder Mitgliedschaftsrechte zu einem über
+dem übertragenen steuerlichen Eigenkapital liegenden Preis veräussert werden; die juristische Person kann in diesem Fall entsprechende,
+als Gewinn versteuerte stille Reserven geltend machen.
 4. Bewegliches Vermögen
 § 21. Steuerbar sind die Erträge aus beweglichem Vermögen, insbesondere:
 a) Zinsen aus Guthaben, einschliesslich ausbezahlter Erträge aus
@@ -1357,6 +1365,14 @@ Der Erlös aus Bezugsrechten gilt nicht als Vermögensertrag, sofern
 sie zum Privatvermögen der steuerpflichtigen Person gehören.
 3
 Der Regierungsrat erlässt die näheren Ausführungsbestimmungen.
+
+17
+1. 1. 2007 75
+
+640.100
+
+Allgemeine Steuern
+
 5. Unbewegliches Vermögen
 § 22. Steuerbar sind die Erträge aus unbeweglichem Vermögen, insbesondere:
 a) alle Einkünfte aus Vermietung, Verpachtung, Nutzniessung oder
@@ -1368,14 +1384,6 @@ c) Einkünfte aus Baurechtsverträgen;
 d) Einkünfte aus der Ausbeutung von Kies, Sand und anderen Bestandteilen des Bodens.
 2
 Der Regierungsrat erlässt die näheren Ausführungsbestimmungen.
-
-17
-1. 5. 2006 73
-
-640.100
-
-Allgemeine Steuern
-
 6. Vorsorge
 § 23. Steuerbar sind alle Einkünfte aus der Alters-, Hinterlassenenund Invalidenversicherung, aus Einrichtungen der beruflichen Vorsorge und aus anerkannten Formen der gebundenen Selbstvorsorge,
 mit Einschluss der Kapitalabfindungen und Rückzahlungen von Einlagen, Prämien und Beiträgen.
@@ -1395,30 +1403,26 @@ c) Entschädigungen für die Aufgabe oder Nichtausübung einer Tätigkeit;
 d) Entschädigungen für die Nichtausübung eines Rechtes;
 e) Unterhaltsbeiträge, die eine steuerpflichtige Person bei Scheidung, gerichtlicher oder tatsächlicher Trennung für sich erhält,
 sowie Unterhaltsbeiträge, die ein Elternteil für seine minderjährigen Kinder erhält;
-f) Einkünfte aus Lotterien und lotterieähnlichen Veranstaltungen.1e)
+f) Einkünfte aus Lotterien und lotterieähnlichen Veranstaltungen.1f)
+
+1f)
+
+18
+
+§ 24 lit. f beigefügt durch GRB vom 18. 2. 2004 (wirksam seit 4. 4. 2004).
+
+Steuergesetz
+
+640.100
 
 ii. steuerfreie einkünfte
-§ 25.1f) Der Einkommenssteuer unterliegen nicht:
+§ 25.1g) Der Einkommenssteuer unterliegen nicht:
 a) die Kapitalgewinne auf beweglichem Privatvermögen;
 b) die den Bestimmungen über die Grundstückgewinnsteuer unterstellten Grundstückgewinne auf Privat- und Geschäftsvermögen;
 c) der Vermögensanfall infolge Erbschaft, Vermächtnis, Schenkung
 oder güterrechtlicher Auseinandersetzung;
 d) der Vermögensanfall aus rückkaufsfähiger privater Kapitalversicherung, ausgenommen aus Freizügigkeitspolicen; § 21 Abs. 1 lit. a
 bleibt vorbehalten;
-
-1e)
-1f)
-
-18
-
-§ 24 lit. f beigefügt durch GRB vom 18. 2. 2004 (wirksam seit 4. 4. 2004).
-§ 25: Lit. a in der Fassung des GRB vom 18. 2. 2004 (wirksam seit 4. 4. 2004),
-lit. k beigefügt durch denselben GRB.
-
-Steuergesetz
-
-640.100
-
 e) Kapitalzahlungen, die bei Stellenwechsel vom Arbeitgeber oder
 von der Arbeitgeberin oder von Einrichtungen der beruflichen
 Vorsorge ausgerichtet werden, wenn sie der Empfänger oder die
@@ -1444,18 +1448,24 @@ Wohnstätte und bei Schichtarbeit;
 c) die übrigen für die Ausübung des Berufes erforderlichen Kosten;
 d) die mit dem Beruf zusammenhängenden Weiterbildungs- und
 Umschulungskosten.
-2
-Der Regierungsrat erlässt die Ausführungsbestimmungen. Für die
-Berufsunkosten kann er Pauschalbeträge festlegen; anstelle dieser Beträge kann die steuerpflichtige Person im Falle von Abs. 1 lit. a, c und d
-die nachgewiesenen tatsächlichen Kosten in Abzug bringen.
+
+1g)
+
+§ 25: Lit. a in der Fassung des GRB vom 18. 2. 2004 (wirksam seit 4. 4. 2004),
+lit. k beigefügt durch denselben GRB.
 
 19
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
 Allgemeine Steuern
 
+2
+
+Der Regierungsrat erlässt die Ausführungsbestimmungen. Für die
+Berufsunkosten kann er Pauschalbeträge festlegen; anstelle dieser Beträge kann die steuerpflichtige Person im Falle von Abs. 1 lit. a, c und d
+die nachgewiesenen tatsächlichen Kosten in Abzug bringen.
 3. Selbständige Erwerbstätigkeit
 a) Allgemeines
 § 28. Bei selbständiger Erwerbstätigkeit werden die geschäfts- oder
@@ -1537,7 +1547,7 @@ d) die gemäss Gesetz, Statut oder Reglement geleisteten Einlagen,
 Prämien und Beiträge zum Erwerb von Ansprüchen aus der Alters-, Hinterlassenen- und Invalidenversicherung und aus Einrichtungen der beruflichen Vorsorge;
 
 21
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -1628,7 +1638,7 @@ Siehe Fussnote 3.
 Volksabstimmung vom 31. 5./2. 6. 2002 (wirksam seit 1. 1. 2003).
 
 23
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -1750,7 +1760,7 @@ in der Fassung des GRB vom 18. 2. 2004 (wirksam seit 4. 4. 2004).
 10)
 
 25
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -1851,7 +1861,7 @@ Andere Schulden wie Solidar- und Bürgschaftsschulden, für welche
 die steuerpflichtige Person nicht allein haftet, werden nur insoweit abgezogen, als sie von der steuerpflichtigen Person getragen werden müssen.
 
 27
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -1945,7 +1955,7 @@ a) Eintritt der Mündigkeit
 ganze Steuerperiode getrennt vom Vermögen des Inhabers oder der Inhaberin der elterlichen Sorge besteuert.
 
 29
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -2031,7 +2041,7 @@ Kapitals im Kanton steuerpflichtig sind, entrichten die Steuern für die
 im Kanton steuerbaren Werte nach dem Steuersatz, der ihrem gesamten Gewinn und Kapital entspricht.
 
 31
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -2112,7 +2122,7 @@ sozialen Krankenversicherung und der Erbringung oder der Sicherstellung ihrer Le
 Ratschlag Nr. 04.1965.01 [9426], Kommissionsbericht Nr. 04.1965.02).
 
 33
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -2192,7 +2202,7 @@ Gewinn zugerechnet, soweit sie nicht mehr begründet sind.
 Der steuerbare Reingewinn juristischer Personen, die keine Erfolgsrechnung erstellen, bestimmt sich sinngemäss nach Abs. 1.
 
 35
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -2281,7 +2291,7 @@ Ratschlag Nr. 9348); Abs. 2–4 eingefügt durch denselben GRB; dadurch wurde
 der bisherige Abs. 2 zu Abs. 5.
 
 37
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -2376,7 +2386,7 @@ a) Erträge, die bei der leistenden Kapitalgesellschaft oder Genossenschaft gesc
 b) Aufwertungsgewinne auf Beteiligungen.
 
 39
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -2471,7 +2481,7 @@ Ein Geschäftsabschluss ist auch erforderlich bei Verlegung des Sitzes, der Verw
 ins Ausland sowie bei Abschluss der Liquidation.
 
 41
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -2562,7 +2572,7 @@ werden im ordentlichen Verfahren veranlagt, wenn einer der beiden
 Ehegatten das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt.
 
 43
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -2637,7 +2647,7 @@ diese Leistungen sowie für die an deren Stelle tretenden Ersatzeinkünfte einem
 Abs. 1–5.
 
 45
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -2730,7 +2740,7 @@ Eigentümer oder der Eigentümerin zugerechnet.
 2
 
 47
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -2815,7 +2825,7 @@ des Rechtsvorgängers oder der Rechtsvorgängerin massgeblich.
 Ratschlag Nr. 04.1965.01 [9426], Kommissionsbericht Nr. 04.1965.02).
 
 49
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -2903,7 +2913,7 @@ b) von den gemäss § 66 lit. c–g steuerbefreiten juristischen Personen,
 soweit deren Grundstücke nicht nach § 113 von der Grundstücksteuer ausgenommen sind;
 
 51
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -2960,7 +2970,7 @@ die Pflegekinder der verstorbenen oder der schenkenden Person;
 b) die im Sinne von § 66 steuerbefreiten öffentlichen Gemeinwesen
 und juristischen Personen; solche mit Sitz ausserhalb des Kantons
 jedoch nur, soweit Bundesrecht eine Befreiung vorsieht oder eine
-Gegenrechtsvereinbarung besteht.
+Gegenrechtsvereinbarung besteht.22a)
 2
 Der Regierungsrat kann Gegenrechtsvereinbarungen abschliessen.
 
@@ -2975,23 +2985,32 @@ solche aufgrund von Erbeinsetzung, Vermächtnis, Erbvertrag, Erbauskauf, Schenku
 den Todesfall.
 b) Zuwendungen unter Lebenden
 § 122. Der Schenkungssteuer unterliegen Zuwendungen unter Lebenden, mit denen die begünstigte Person aus dem Vermögen einer anderen Person ohne entsprechende Gegenleistung bereichert wird.
-2
-Zu den steuerbaren Zuwendungen gehören insbesondere Vorempfänge in Anrechnung an die künftige Erbschaft, Schenkungen unter
-Lebenden an Erben oder Nichterben und die Errichtung einer Stiftung
-zu Lebzeiten.
 
 22)
 
-§ 120 Abs. 1 lit. a in der Fassung der Volksabstimmung vom 9. 2. 2003 (wirksam
-seit 10. 2. 2003).
+§ 120 Abs. 1 lit. a in der Fassung der Volksabstimmung vom 9. 2. 2003 (wirksam seit 10. 2. 2003).
+22a)
+Gegenrechtsregelungen bestehen mit folgenden Kantonen und Staaten:
+a) betreffend Befreiung von der Erbschafts- und Schenkungssteuer: Aargau,
+Appenzell Ausserrhoden, Appenzell Innerrhoden, Bern, Basel-Landschaft,
+Freiburg, Glarus, Graubünden, Jura, Luzern, Neuenburg, St. Gallen, Schaffhausen, Solothurn, Schwyz, Tessin, Uri, Waadt, Wallis, Zug, Zürich;
+b) betreffend Befreiung von der Erbschaftssteuer: Deutschland, Frankreich
+(auch Schenkungssteuer), Israel, Bundesstaat Kalifornien.
+Die Gegenrechtsregelungen sind publiziert in: www.steuerverwaltung.bs.ch/
+stgg-gesetze.html
 
 53
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
 Allgemeine Steuern
 
+2
+
+Zu den steuerbaren Zuwendungen gehören insbesondere Vorempfänge in Anrechnung an die künftige Erbschaft, Schenkungen unter
+Lebenden an Erben oder Nichterben und die Errichtung einer Stiftung
+zu Lebzeiten.
 c) Versicherungsansprüche
 § 123. Die Erbschafts- und Schenkungssteuer wird erhoben auf Zuwendungen von Versicherungsbeträgen, die mit oder nach dem Tod des
 Erblassers oder der Erblasserin oder zu Lebzeiten des Schenkers oder
@@ -3065,7 +3084,7 @@ iv. steuerberechnung
 2003).
 
 55
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -3159,7 +3178,7 @@ Die Erbschafts- und Schenkungssteuer wird im Anschluss an ihre
 Entstehung veranlagt und erhoben.
 
 57
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -3204,10 +3223,10 @@ A. Allgemeine Verfahrensgrundsätze
 i. amtspflichten
 1. Ausstand
 § 137. Personen, die beim Vollzug dieses Gesetzes in einer Sache zu
-entscheiden oder an einer Verfügung oder Entscheidung in massgeblicher Stellung mitzuwirken haben, sind verpflichtet, in Ausstand zu treten, wenn sie:
+entscheiden oder an einer Verfügung oder Entscheidung in massgeblicher Stellung mitzuwirken haben, sind verpflichtet, in Ausstand zu treten, wenn sie:24b)
 a) an der Sache ein persönliches Interesse haben;
 b) mit einer Partei in gerader Linie oder in der Seitenlinie bis zum
-dritten Grade verwandt oder verschwägert oder durch Ehe, Verlobung oder Kindesannahme verbunden sind;
+dritten Grade verwandt oder verschwägert oder durch Ehe, Verlobung, faktische Lebensgemeinschaft oder Kindesannahme verbunden sind;24b)
 c) Vertreter einer Partei sind oder für eine Partei in der gleichen
 Sache tätig waren;
 d) aus anderen Gründen in der Sache befangen sein könnten.
@@ -3229,24 +3248,26 @@ b) Amtshilfe unter Steuerbehörden
 und der Gemeinden des Kantons auf Ersuchen hin oder von sich aus
 kostenlos die erforderlichen Auskünfte und gewähren ihnen Einsicht
 in die amtlichen Akten.
-c) Amtshilfe von anderen Behörden
-§ 140. Die Verwaltungs- und Gerichtsbehörden des Kantons und seiner Gemeinden haben ungeachtet einer allfälligen Geheimhaltungspflicht den Steuerbehörden des Kantons auf Ersuchen hin alle erforderlichen Auskünfte zu erteilen. Sie können von sich aus Mitteilung
-machen, wenn nach Wahrnehmungen in ihrer amtlichen Tätigkeit die
-Wahrscheinlichkeit einer unvollständigen Versteuerung besteht.
 
+24b)
+
+§ 137 Abs. 1 lit. b in der Fassung von Abschn. II., 11., des GRB vom 18. 10.
+2006 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.1156.01).
 25)
-
 2. Titel in der Fassung des GRB vom 6. 6. 2001 (wirksam seit 1. 1. 2001, publiziert am 9. 6. 2001).
 
 59
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
 Allgemeine Steuern
 
+c) Amtshilfe von anderen Behörden
+§ 140. Die Verwaltungs- und Gerichtsbehörden des Kantons und seiner Gemeinden haben ungeachtet einer allfälligen Geheimhaltungspflicht den Steuerbehörden des Kantons auf Ersuchen hin alle erforderlichen Auskünfte zu erteilen. Sie können von sich aus Mitteilung
+machen, wenn nach Wahrnehmungen in ihrer amtlichen Tätigkeit die
+Wahrscheinlichkeit einer unvollständigen Versteuerung besteht.
 2
-
 Die gleiche Pflicht zur Amtshilfe haben Organe von Körperschaften
 und Anstalten, soweit sie Aufgaben der öffentlichen Verwaltung wahrnehmen.
 3
@@ -3318,7 +3339,7 @@ sind den Steuerbehörden so vorzulegen, dass sie ohne Hilfsmittel lesbar sind. D
 § 144 Abs. 2 beigefügt durch GRB vom 6. 6. 2001 (wirksam seit 1. 1. 2001, publiziert am 9. 6. 2001).
 
 61
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -3407,7 +3428,7 @@ steuerpflichtigen Personen.
 Die zuständigen Behörden des Kantons und der Gemeinden übermitteln der Steuerverwaltung die nötigen Angaben.
 
 63
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -3490,7 +3511,7 @@ vorbehalten.
 § 153 Abs. 3 in der Fassung des GRB vom 6. 6. 2001 (wirksam seit 1. 1. 2001, publiziert am 9. 6. 2001).
 
 65
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -3582,7 +3603,7 @@ Entscheidungsgründe und einer Rechtsmittelbelehrung schriftlich mitgeteilt.
 § 159a: Siehe Fussnote 26.
 
 67
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -3671,7 +3692,7 @@ Das Verfahren richtet sich nach den Bestimmungen des Gesetzes
 Der Rekurs an das Verwaltungsgericht steht auch der Steuerverwaltung offen.
 
 69
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -3760,7 +3781,7 @@ Veranlagungs-, das Einsprache- und das Rekursverfahren sinngemäss
 anwendbar.
 
 71
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -3853,7 +3874,7 @@ Ist die Verfügung über die vom Nachlass geschuldeten Steuern in
 Rechtskraft erwachsen, veranlagt die Steuerverwaltung die Erbschaftssteuer unter Mitwirkung der Inventarbehörde.
 
 73
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -3946,7 +3967,7 @@ e) mit der Anmeldung zur Löschung einer steuerpflichtigen juristischen Person i
 2001, publiziert am 9. 6. 2001); Abs. 2 lit. c in der Fassung desselben GRB.
 
 75
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -4026,7 +4047,7 @@ GRB vom 14. 9. 2005 (wirksam seit 30. 10. 2005; Ratschlag Nr. 04.1965.01
 vom 15. 3. 2006 (wirksam seit 30. 4. 2006; Ratschlag Nr. 04.1965.03); Abs. 6 beigefügt durch den vorerwähnten GRB vom 15. 3. 2006.
 
 77
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -4113,7 +4134,7 @@ das Pfandrecht nicht innert sechs Monaten seit der Eigentumsübertragung auf Ant
 sinngemäss auch für das Verfahren über den Steuerbezug.
 
 79
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -4170,7 +4191,7 @@ sie der Steuerbehörde bekannt ist, kann die Busse auf einen Fünftel der
 hinterzogenen Steuer ermässigt werden.
 
 81
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -4248,7 +4269,7 @@ Erlass einer Strafverfügung erfolgen.
 Die angeschuldigte Person kann Einsicht in die Akten nehmen, sobald dies ohne Gefährdung des Untersuchungszweckes möglich ist.
 
 83
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -4296,10 +4317,10 @@ Steuergesetz
 
 7. Bezug der Bussen und Kosten
 § 222. Bussen und Kosten werden 30 Tage nach Zustellung der Strafverfügung fällig.
+2
 Die Vorschriften über den Bezug und die Sicherung der Steuer gelten
 sinngemäss auch für die im Steuerstrafverfahren auferlegten Bussen
 und Kosten. Die Verjährung richtet sich nach § 199.
-2
 
 B. Steuervergehen
 
@@ -4327,7 +4348,7 @@ Das Verfahren richtet sich nach der kantonalen Strafprozessordnung.
 Entscheide der letzten kantonalen Instanz unterliegen der Nichtigkeitsbeschwerde an das Bundesgericht.
 
 85
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -4388,7 +4409,7 @@ GRB vom 20. 3. 2002, angenommen in der Volksabstimmung vom 31. 5./2. 6.
 2002 (wirksam seit 1. 1. 2003).
 
 87
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -4446,7 +4467,7 @@ am 9. 6. 2001); dadurch wurden die bisherigen Titel 1.–6. zu Titel 2.–7.
 35)
 
 89
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -4553,7 +4574,7 @@ Schenkung erworben hat.
 40)
 
 91
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -4636,7 +4657,7 @@ eine unbesteuerte Reserve im Sinne dieser Bestimmung besteht. Am
 8. Titel: Siehe Fussnoten 36 und 42.
 
 93
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -4693,7 +4714,7 @@ iv. inkraftsetzung
 § 243. Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und wird auf den 1. Januar 2001 wirksam.
 
 95
-1. 5. 2006 73
+1. 1. 2007 75
 
 640.100
 
@@ -4920,4 +4941,4 @@ Fr.
 5 500.–
 
 97
-1. 5. 2006 73
+1. 1. 2007 75
