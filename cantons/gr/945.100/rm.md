@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "945.100"
 title: "Gastwirtschaftsgesetz für den Kanton Graubünden"
 lang: "rm"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/39443/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/39445/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7718"
 format: "pdf"
 ---
@@ -96,7 +96,7 @@ Object, subject e premissas per conceder la permissiun
 
 1 La permissiun sa referescha ad in tschert manaschi u ad ina tscherta occurrenza. Ella vegn dada ad ina persuna abla
 
-d’agir e da buna reputaziun ch’è responsabla per la gestiun dal manaschi u per l’occurrenza.
+d’agir e da buna reputaziun ch è responsabla per la gestiun dal manaschi u per l’occurrenza.
 2 Sco persuna che na giauda betg ina buna reputaziun vala per regla tgi
 
 a)
@@ -211,7 +211,7 @@ Object, subject e premissas per conceder la permissiun
 
 1 La permissiun sa referescha ad in tschert manaschi u ad ina tscherta occurrenza. Ella vegn dada ad ina persuna abla
 
-d’agir e da buna reputaziun ch’è responsabla per la gestiun dal manaschi u per l’occurrenza.
+d’agir e da buna reputaziun ch è responsabla per la gestiun dal manaschi u per l’occurrenza.
 2 Il giudicament da la buna reputaziun succeda applitgond l’artitgel 5 alinea 2.
 
 Art.
@@ -292,7 +292,7 @@ Disposiziuns penalas
 ina multa da fin 10 000 francs, sche la legislaziun federala na vegn betg applitgada.
 2 Tgi che n’ademplescha betg las obligaziuns prescrittas per la controlla u tgi che na fa naginas indicaziuns resp.
 
-indicaziuns incumplettas u nuncorrectas davart fatgs ch’èn essenzials per l’existenza u per la dimensiun da l’obligaziun
+indicaziuns incumplettas u nuncorrectas davart fatgs ch èn essenzials per l’existenza u per la dimensiun da l’obligaziun
 da pajar taxas, sto pajar suenter l’import retegnì.
 3 Confurm al senn vegnan applitgadas per la procedura las disposiziuns da la lescha da taglia 4 per il chantun Grischun.
 
@@ -326,27 +326,19 @@ Disposiziuns penalas
 
 chastiads da l’autoritad communala cumpetenta cun ina multa da fin 10 000 francs, schi na vegnan betg applitgadas
 disposiziuns penalas dal dretg federal.
-2 En cas d’engurdientscha n’è l’autoritad che decida betg liada vi da la summa maximala da 10 000 francs.
+2 En cas d’engurdientscha n è l’autoritad che decida betg liada vi da la summa maximala da 10 000 francs.
 
 Art.
-
-23
-
-Meds legals
-
-Cunter mesiras e disposiziuns penalas da las vischnancas sco er cunter disposiziuns dal departament cumpetent po
-vegnir fatg recurs aifer 20 dis tar la dretgira administrativa.
 VI.
-
-Disposiziuns finalas
-
 Art.
 
+23 5
+Disposiziuns finalas
 24
 
 Disposiziuns executivas
 
-La regenza relascha las disposiziuns executivas 5 necessarias.
+La regenza relascha las disposiziuns executivas 6 necessarias.
 Art.
 
 25
@@ -361,7 +353,7 @@ Art.
 
 Execuziun
 
-1 Uschenavant ch’i n’è betg previs expressivamain insatge auter, èn las vischnancas cumpetentas per l’execuziun da
+1 Uschenavant ch’i n è betg previs expressivamain insatge auter, èn las vischnancas cumpetentas per l’execuziun da
 
 questa lescha.
 2 Ellas designan las autoritads cumpetentas e relaschan las disposiziuns davart las ustarias ed il commerzi en detagl cun
@@ -373,7 +365,7 @@ Art.
 
 Aboliziun dal dretg vertent
 
-Cun l’entrada en vigur da questa lescha vegn abolida la lescha d’ustaria per il chantun Grischun dals 20 da matg 1979 6 .
+Cun l’entrada en vigur da questa lescha vegn abolida la lescha d’ustaria per il chantun Grischun dals 20 da matg 1979 7 .
 Art.
 
 28
@@ -381,7 +373,7 @@ Art.
 Disposiziuns transitorias
 
 Process pendents il mument da l’entrada en vigur da questa lescha ston vegnir tractads tenor il dretg nov, sch’il dretg
-vegl n’è betg pli indulgent.
+vegl n è betg pli indulgent.
 Art.
 
 29
@@ -395,7 +387,7 @@ Art.
 
 Entrada en vigur
 
-Questa lescha vegn messa en vigur 7 da la regenza suenter ch’ella è vegnida acceptada dal pievel.
+Questa lescha vegn messa en vigur 8 da la regenza suenter ch’ella è vegnida acceptada dal pievel.
 annotaziun finala
 1
 
@@ -415,12 +407,17 @@ DG 720.000
 
 5
 
-DG 945.110
+abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3331; entrà en vigur il
+1. da schaner 2007
 
 6
 
-CUL 1979, 477, CUL 1991, 2502 e CUL 1995, 3412 sco er CUL 1979, 489
+DG 945.110
 
 7
+
+CUL 1979, 477, CUL 1991, 2502 e CUL 1995, 3412 sco er CUL 1979, 489
+
+8
 
 messa en vigur cun CR dals 30 da zercladur 1998 per il 1. da schaner 1999

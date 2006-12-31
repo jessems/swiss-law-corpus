@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "945.100"
 title: "Gastwirtschaftsgesetz für den Kanton Graubünden"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/39443/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/39445/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7718"
 format: "pdf"
 ---
@@ -94,7 +94,7 @@ Art.
 
 5
 
-Bewilligungsobjekt, -subjekt, -voraussetzungen
+Bewilligungs-objekt, -subjekt, -voraussetzungen
 
 1 Die Bewilligung bezieht sich auf einen bestimmten Betrieb oder Anlass. Sie wird einer handlungsfähigen und gut
 
@@ -122,7 +122,7 @@ Art.
 
 6
 
-Bewilligungsdauer
+Bewilligungs-dauer
 
 1 Unter Vorbehalt anderslautender Bestimmungen ist die Bewilligung für Betriebe unbefristet.
 2 Die Bewilligung für Anlässe ist befristet.
@@ -192,7 +192,7 @@ Art.
 Kleinhandel mit gebrannten Wassern
 12
 
-Bewilligungspflicht
+Bewilligungs-pflicht
 
 Der Kleinhandel mit gebrannten Wassern ist nach Massgabe des Bundesrechts bewilligungspflichtig.
 Art.
@@ -207,7 +207,7 @@ Art.
 
 14
 
-Bewilligungsobjekt, -subjekt, -voraussetzungen
+Bewilligungs-objekt, -subjekt, -voraussetzungen
 
 1 Die Bewilligung bezieht sich auf einen bestimmten Betrieb oder Anlass. Sie wird einer handlungsfähigen und gut
 
@@ -218,7 +218,7 @@ Art.
 
 15
 
-Bewilligungsdauer
+Bewilligungs-dauer
 
 Unter Vorbehalt anderslautender Bestimmungen oder Auflagen ist die Bewilligung unbefristet.
 Art.
@@ -265,9 +265,8 @@ Franken. Für Anlässe wird eine Pauschalabgabe von 50.– Franken erhoben.
 
 Verwendung des Reinertrages
 
-Der Reinertrag des Kantons aus der Besteuerung des Kleinhandels mit
-gebrannten Wassern wird von der Regierung zu einem Drittel für gemeinnützige Zwecke und zu zwei Dritteln für die
-Förderung des Tourismus verwendet.
+Der Reinertrag des Kantons aus der Besteuerung des Kleinhandels mit gebrannten Wassern wird von der Regierung zu
+einem Drittel für gemeinnützige Zwecke und zu zwei Dritteln für die Förderung des Tourismus verwendet.
 Art.
 
 19
@@ -287,11 +286,11 @@ Art.
 
 20
 
-Strafbestimmungen
+Strafbestim-mungen
 
 1 Übertretungen der Bestimmungen über die gebrannten Wasser werden vom zuständigen Departement mit Busse bis
 
-10 000.-- Franken geahndet, sofern nicht die Bundesgesetzgebung Anwendung findet.
+10 000.– Franken geahndet, sofern nicht die Bundesgesetzgebung Anwendung findet.
 2 Wer die für die Kontrolle vorgeschriebenen Pflichten nicht erfüllt oder über Tatsachen, welche für den Bestand oder
 
 den Umfang der Abgabepflicht wesentlich sind, keine, unvollständige oder unrichtige Angaben macht, hat den dadurch
@@ -302,7 +301,7 @@ Anwendung.
 V.
 Art.
 
-Verwaltungsmassnahmen, Strafbestimmungen, Rechtsmittel
+Verwaltungsmassnahmen, Strafbestimmungen, Rechts-mittel
 21
 
 Massnahmen
@@ -324,34 +323,27 @@ Art.
 
 22
 
-Strafbestimmungen
+Strafbestim-mungen
 
 1 Übertretungen der Vorschriften dieses Gesetzes sowie kantonaler und kommunaler Ausführungserlasse werden von
 
 der zuständigen Gemeindebehörde mit Busse bis 10’000.– Franken geahndet, soweit nicht Strafbestimmungen des
 Bundesrechts Anwendung finden.
-
 2 Bei Gewinnsucht ist die erkennende Behörde an den Höchstbetrag von 10 000.– Franken nicht gebunden.
 
 Art.
-
-23
-
-Rechtsmittel
-
-Gegen Massnahmen und Strafverfügungen der Gemeinden sowie gegen Verfügungen des zuständigen Departementes
-kann innert 20 Tagen an das Verwaltungsgericht rekurriert werden.
 VI.
 
+23 5
 Schlussbestimmungen
 
 Art.
 
 24
 
-Ausführungsbestimmungen
+Ausführungsbe-stimmungen
 
-Die Regierung erlässt die erforderlichen Ausführungsbestimmungen. 5
+Die Regierung erlässt die erforderlichen Ausführungsbestimmungen. 6
 Art.
 
 25
@@ -378,13 +370,13 @@ Art.
 
 Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieses Gesetzes wird das Gastwirtschaftsgesetz für den Kanton Graubünden vom 20. Mai 1979 6
+Mit Inkrafttreten dieses Gesetzes wird das Gastwirtschaftsgesetz für den Kanton Graubünden vom 20. Mai 1979 7
 aufgehoben.
 Art.
 
 28
 
-Übergangsbestimmungen
+Übergangsbe-stimmungen
 
 Bei Inkrafttreten dieses Gesetzes hängige Verfahren sind nach neuem Recht zu behandeln, sofern das alte Recht nicht
 milder ist.
@@ -402,7 +394,7 @@ Art.
 
 Inkrafttreten
 
-Dieses Gesetz wird nach Annahme durch das Volk von der Regierung in Kraft 7 gesetzt.
+Dieses Gesetz wird nach Annahme durch das Volk von der Regierung in Kraft 8 gesetzt.
 Endnoten
 1
 
@@ -422,12 +414,17 @@ BR 720.000
 
 5
 
-BR 945.110
+Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3331, am 1. Januar
+2007 in Kraft getreten.
 
 6
 
-AGS 1979, 477, AGS 1991, 2502 und AGS 1995, 3412 sowie AGS 1979, 489
+BR 945.110
 
 7
+
+AGS 1979, 477, AGS 1991, 2502 und AGS 1995, 3412 sowie AGS 1979, 489
+
+8
 
 Mit RB vom 30. Juni 1998 auf den 1. Januar 1999 in Kraft gesetzt.
