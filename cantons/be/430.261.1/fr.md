@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.261.1"
 title: "Verordnung für die Wahl der Delegierten der Bernischen Lehrerversicherungskasse"
 lang: "fr"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/116227/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/116233/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21230"
 format: "pdf"
 ---
@@ -1218,10 +1218,6 @@ Graben
 
 Haute-Argovie
 
-Gutenburg
-
-Haute-Argovie
-
 Heimenhausen
 
 Haute-Argovie
@@ -1434,7 +1430,7 @@ Fahrni
 
 Oberland–Nord
 
-Forst
+Forst-Langenbühl [Teneur du 1. 11. 2006]
 
 Oberland–Nord
 
@@ -1467,10 +1463,6 @@ Horrenbach-Buchen
 Oberland–Nord
 
 Kienersrüti
-
-Oberland–Nord
-
-Längenbühl
 
 Oberland–Nord
 
@@ -1970,7 +1962,7 @@ Siselen
 
 Seeland
 
-Studen
+Studen (BE) [Teneur du 1. 11. 2006]
 
 Seeland
 
@@ -2017,3 +2009,7 @@ Seeland
 Appendice
 24.8.2005 O
 ROB 05–105; en vigueur dès le 1. 6. 2005
+Modification
+1.11.2006 O
+ROB 06–127 (II.); O concernant la subdivision des régions de poursuite et d’administration des faillites en
+cercles pour la nomination des agents et des agentes de poursuites; en vigueur dès le 1. 1. 2007
