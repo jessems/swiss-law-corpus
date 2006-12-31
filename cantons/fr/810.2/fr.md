@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.2"
 title: "Gesetz über die Abfallbewirtschaftung"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/23761/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/23762/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5375"
 format: "pdf"
 ---
@@ -102,8 +102,11 @@ fixe son organisation.
 4 Il prend les mesures appropriées visant à encourager la prévention de la
 production des déchets.
 Art. 8
+
 Direction
+
 1 La Direction en charge de la protection de l’environnement 1) (ci-après : la
+
 Direction) est l’organe d’exécution de la présente loi.
 2 Elle accomplit toutes les tâches relatives à la gestion des déchets qui ne
 sont pas attribuées expressément à un autre organe par la présente loi ou
@@ -113,9 +116,9 @@ actions conformes au plan cantonal de gestion des déchets.
 4 Elle dispose à cet effet du Service de l’environnement.
 1) Actuellement :
 
-Direction de l’aménagement, de l’environnement et des
-
 constructions.
+
+Direction de l’aménagement, de l’environnement et des
 
 Art. 9
 Commission de coordination pour la gestion des déchets
@@ -125,8 +128,11 @@ déchets (ci-après : la Commission).
 déchets et les milieux intéressés à la gestion des déchets doivent y être
 représentés.
 Art. 10
+
 Communes
+
 1 Afin d’accomplir les tâches qui leur incombent en vertu de la présente loi,
+
 les communes établissent un règlement relatif à la gestion des déchets
 prévoyant au moins :
 
@@ -276,8 +282,11 @@ percevoir une taxe anticipée.
 2 Le montant de la taxe doit servir exclusivement à couvrir les frais
 effectifs d’élimination.
 Art. 26
+
 Emoluments
+
 1 Les autorités cantonales et communales perçoivent des émoluments pour
+
 les autorisations, les mesures de contrôle et les autres prestations découlant
 de la présente loi et de ses dispositions d’exécution.
 2 Le tarif des émoluments cantonaux est fixé par le Conseil d’Etat.
@@ -296,8 +305,11 @@ cadastre sera établi.
 2 L’alimentation et la gestion du fonds font l’objet d’une législation
 spéciale.
 Art. 29
+
 Restitution de subventions
+
 1 Le remboursement total ou partiel d’une subvention est exigé lorsque
+
 l’installation pour laquelle elle a été allouée est affectée à un autre but.
 2 Il en va de même lorsque des charges ou des conditions auxquelles la
 subvention a été subordonnée ne sont pas respectées ou si le bénéficiaire
@@ -357,22 +369,24 @@ Gestion des déchets – L
 Art. 35
 b) Sanctions et compétence
 1 Les sanctions administratives suivantes peuvent être prononcées :
-a) l’amende jusqu’à 10 000 francs, non convertible en arrêts ;
+a) l’amende jusqu’à 10 000 francs ;
 b) la suspension ou la révocation de l’autorisation d’exploiter ou de
 transporter.
 2 La Direction est l’autorité compétente pour infliger les sanctions
 administratives.
 Art. 36
+
 Dispositions pénales
-1 Sera puni des arrêts ou de l’amende celui qui, intentionnellement :
+
+1 Sera puni de l’amende celui qui, intentionnellement ou par négligence :
+
 a) élimine des déchets hors des installations prévues à cet effet (art. 12 al.
 2 et 20 al. 2) ;
 b) n’achemine pas les déchets provenant d’une zone d’apport dans la ou
 les installations correspondantes.
-2 Sera également puni des arrêts et de l’amende l’exploitant d’une
-installation passible d’une sanction administrative en application de
-l’article 34.
-3 Si l’auteur a agi par négligence, la peine sera l’amende.
+2 Sera également puni de l’amende l’exploitant d’une installation passible
+d’une sanction administrative en application de l’article 34.
+3…
 4 La poursuite et le jugement des infractions ont lieu conformément à la loi
 d’organisation judiciaire et au code de procédure pénale.
 5 Les dispositions pénales fédérales sont réservées.
