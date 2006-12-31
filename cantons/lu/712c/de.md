@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "712c"
 title: "Verordnung zum Schutz der Moore"
 lang: "de"
-version: "2005-04-01"
-source: "https://www.lexfind.ch/tolv/60765/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/60766/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11501"
 format: "pdf"
 ---
@@ -57,9 +57,9 @@ eingezeichnet. 4
 Die im Plan M20 mit «Alg» bezeichneten Flächen sind geschützte Amphibienlaichgebiete.
 
 Die Schutzpläne sind Bestandteil dieser Verordnung. Sie liegen in den Kanzleien der Gemeinden Ballwil,
-Entlebuch, Escholzmatt, Flühli, Hasle, Lieli, Marbach, Root und Schüpfheim, auf deren Gebiet sich die
-Moore oder Amphibienlaichgebiete befinden, und bei der Dienststelle Umwelt und Energie 5 zur Einsicht
-auf.
+Entlebuch, Escholzmatt, Flühli, Hasle, Hohenrain 4a , Marbach, Root und Schüpfheim, auf deren Gebiet sich
+die Moore oder Amphibienlaichgebiete befinden, und bei der Dienststelle Umwelt und Energie 5 zur
+Einsicht auf.
 3
 
 §3
@@ -93,6 +93,7 @@ Amphibienlaichgebieten dar.
 Die in den Plänen schwarz umrandeten Flächen sind Schutzzonen für die Rauhfusshühner.
 
 II. Schutzbestimmungen
+
 1. Allgemeine Nutzungsbeschränkungen
 
 §4
@@ -423,9 +424,9 @@ haben.
 Strafbestimmungen
 
 Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss §
-53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz mit Gefängnis bis zu einem Jahr oder mit
-Busse bis 100 000 Franken bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig
-handelt, ist die Strafe Haft oder Busse bis 40 000 Franken.
+53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz mit Freiheitsstrafe bis zu einem Jahr oder
+Geldstrafe bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe
+Busse bis 40 000 Franken. 18a
 1
 
 Wer gegen die Vorschriften der §§ 4, 6, 7, 8, 9 , 10 Absätze 1–3, 11, 12, 13, 14 und 19 verstösst, ohne dabei
@@ -452,3 +453,103 @@ Luzern, 2. November 1999
 Im Namen des Regierungsrates
 Der Schultheiss: Kurt Meyer
 Der Staatsschreiber: Viktor Baumeler
+
+* G 1999 309
+1 SRL Nr. 709a
+2 Vgl. die eidgenössischen Verordnungen SR 451.32 und SR 451.33.
+3 Die Inventare über die Moore von regionaler Bedeutung liegen auf den Kanzleien der betroffenen Gemeinden und bei der Dienststelle
+Umwelt und Energie auf.
+4 Fassung gemäss Änderung vom 4. März 2005, in Kraft seit dem 1. April 2005 (G 2005 42).
+4a Gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 404), wurde der Name «Lieli» durch «Hohenrain»
+ersetzt.
+5 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde in den §§ 2, 5, 10, 11, 14 und 16–18 die
+Bezeichnung «Amt für Natur- und Landschaftsschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
+6 SR 814.013
+7 SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+8 SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+9 SR 912.1
+10 SRL Nr. 710
+11 SR 101
+12 SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+13 SRL Nr. 735
+14 Fassung gemäss Planungs- und Bauverordnung vom 27. November 2001, in Kraft seit dem 1. Januar 2002 (G 2001 385).
+15 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Raumplanungsamt»
+durch «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» ersetzt.
+16 Fassung gemäss Planungs- und Bauverordnung vom 27. November 2001, in Kraft seit dem 1. Januar 2002 (G 2001 385).
+17 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+18 Vgl. die eidgenössischen Verordnungen SR 451.32 und SR 451.33.
+18a Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
+19 G 1989 332 (SRL Nr. 712c)
+
+Tabelle der Änderungen der Verordnung zum Schutz der Moore vom 2. November 1999 (G 1999
+309)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+2.
+3.
+4.
+5.
+6.
+
+Änderung
+Änderung
+Änderung
+Änderung
+Änderung
+Änderung
+
+27. 11. 01
+23. 3. 04
+30. 4. 04
+4. 3. 05
+12. 12. 06
+12. 12. 06
+
+—
+—
+—
+—
+—
+—
+
+G 2001 385
+G 2004 176
+G 2004 315
+G 2005 42
+G 2006 404
+G 2006 451
+
+§§ 16, 17
+§ 18
+§2
+§2
+§2
+§ 20
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+1
