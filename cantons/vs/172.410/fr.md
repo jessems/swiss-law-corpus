@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.410"
 title: "Verordnung über die Besoldung der Beamten und Angestellten des Staates Wallis"
 lang: "fr"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/181995/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/181999/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32190"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Ordonnance
 concernant le traitement des fonctionnaires
 et employés de l'Etat du Valais
 du 10 juillet 1997
-
+______________________________________________________________
 Le Conseil d'Etat du canton du Valais
 vu l'article 57 de la Constitution cantonale;
 vu la loi du 12 novembre 1982 fixant le traitement des fonctionnaires et employés de l'Etat du Valais;
@@ -46,11 +46,16 @@ le fonctionnaire désigné pour le remplacement est tenu d'exécuter des travaux
 de l'emploi vacant, sans avoir droit pour cela à une rétribution spéciale.
 
 172.410
--2Art. 5
+-211
+
+Art. 5
 Requêtes salariales
 Toutes les requêtes salariales seront examinées une fois par an dans le cadre
-du budget. Ces requêtes doivent être déposées jusqu'au 31 mars. Elles seront
+du budget. Ces requêtes doivent être déposées jusqu'au 31 janvier. Elles seront
 traitées par la commission de classification pour remise au Conseil d'Etat.
+Art. 5bis11 Classe provisoire
+Le Conseil d'Etat définit les modalités d’application d’une classe provisoire
+pour le fonctionnaire nouvellement engagé, promu ou reclassé.
 Art. 6
 Annonce de changements personnels
 Le fonctionnaire est tenu d'annoncer immédiatement à l'administration cantonale des finances et au service du personnel et de l'organisation tous les changements concernant sa situation personnelle (changement d'adresse, d'état
@@ -73,47 +78,49 @@ motivation.
 3
 L'appréciation permet d'autre part l'application d'un système individualisé de
 traitement basé sur la performance.
-Art. 8
+Art. 811
 Principe et procédure
 1
-Une fois par année, le chef direct (chef de service, ou chef de département)
-en collaboration, selon les structures, avec le supérieur direct du fonctionnaire,
+Une fois par année, le chef direct (chef de service ou chef de département) en
+collaboration, selon les structures, avec le supérieur direct du fonctionnaire,
 procède à l'appréciation individuelle des prestations et du comportement de ce
 dernier. Le chef de service peut déléguer cette compétence au supérieur direct
-du fonctionnaire.
+du fonctionnaire pour autant que celui-ci ait également suivi les cours de formation y relatifs.
 2
-L'appréciateur a la faculté de procéder en cours de période à une appréciation
-intermédiaire portant sur la réalisation des objectifs.
+L'appréciateur a l’obligation de procéder en cours de période à une appréciation intermédiaire, en cas d’un manquement. Une telle appréciation revêt un
+caractère obligatoire si le fonctionnaire le demande.
 3
 L'appréciation est communiquée au fonctionnaire lors d'un entretien au cours
-duquel le fonctionnaire a la faculté de faire valoir ses observations et où sont
-également discutées :
+duquel le fonctionnaire a la faculté de faire valoir ses observations. Durant cet
+entretien, les éléments suivants doivent, en principe, également être discutés:
 – la réalisation des objectifs fixés et les écarts,
-– les éventuelles mesures à prendre,
-– la détermination des objectifs futurs.
+
+172.410
+- 3– les éventuelles mesures à prendre,
+– la détermination des objectifs futurs,
+– l’évaluation des prestations et du comportement ainsi que des écarts,
+– et la satisfaction du fonctionnaire.
 4
 En cas de transfert ou de promotion, c'est le chef de service du moment de
 l'appréciation qui est responsable de celle-ci.
 5
 Le fonctionnaire travaillant simultanément dans plusieurs services fait l'objet
 d'une appréciation dans chaque service. L'importance respective des appréciations est fonction des taux d'activité respectifs.
-
-172.410
-- 36
-
+6
 Le formulaire d'appréciation est signé par l'appréciateur et le fonctionnaire.
 Par sa signature, celui-ci confirme qu'il a pris connaissance de l'appréciation et
 que l'entretien d'appréciation a eu lieu. Tant que cette formalité n'est pas remplie, il n'est pas statué sur les incidences salariales de l'appréciation.
 7
-Les formulaires d'appréciation sont transmis, chaque année, par le service du
-personnel et de l'organisation aux services pour le 31 août au plus tard et doivent être retournés à celui-ci pour le 31 octobre.
-Art. 9
+Les formulaires d'appréciation remplis et signés doivent être envoyés au plus
+tard pour le 30 novembre au Service du personnel et de l'organisation.
+Art. 911
 Demande de réexamen
 Dans le délai de dix jours à dater de l'entretien d'appréciation, le fonctionnaire
 peut adresser une demande écrite de réexamen, par la voie de service, à son
-chef de département. Celui-ci, sous réserve de la question du respect des
-moyennes, statue en dernière instance après avoir entendu le fonctionnaire. Il
-peut déléguer à un groupe de travail désigné par lui le réexamen du cas.
+chef de département. Celui-ci, sous réserve de la question du respect de
+l'enveloppe budgétaire, statue en dernière instance après avoir entendu le
+fonctionnaire. Il peut déléguer le réexamen du cas à un groupe de travail
+désigné par ses soins.
 Art. 10
 Critères et sous-critères
 1
@@ -129,97 +136,103 @@ Pour les cadres appelés à diriger du personnel, est applicable en sus le crit�
 de la qualité de direction.
 3
 Les divers critères peuvent être subdivisés en sous-critères.
-Art. 11
-Objectifs
+Art. 1111 Objectifs et mandats de prestations
 1
 Les objectifs professionnels et personnels déterminants pour l'appréciation
 sont convenus pour chaque période lors de l'entretien d'appréciation portant
 sur la période précédente.
 2
 Le nombre des objectifs pour chaque période peut varier de 1 à 2.
+3
+Le chef de service et le chef de département assurent la concordance des
+objectifs professionnels avec les objectifs figurant dans les mandats de prestations opérationnels.
+
+172.410
+-411
+
 Art. 12
 Echelle d'appréciation
 1
-L'échelle d'appréciation pour chaque critère va de 1 à 5 points et s'établit
-comme suit:
-– 5: exigences du poste nettement dépassées,
-– 4: exigences du poste entièrement satisfaites,
-– 3: exigences du poste satisfaites, mais perfectibles,
-– 2: exigences du poste partiellement ou pas encore satisfaites,
-– 1: exigences du poste non satisfaites.
+L'échelle d'appréciation pour chaque critère va de A+ à C et s'établit comme
+suit:
+– A+ : exigences du poste nettement dépassées,
+– A: exigences du poste satisfaites ou même partiellement dépassées,
+– B: exigences du poste partiellement satisfaites,
+– C: exigences du poste non satisfaites.
 2
-Chaque critère est apprécié en points entiers; le demi-point ne peut être utilisé.
-Art. 13
-Moyenne particulière et moyenne générale
+Abrogé
+Art. 1311 Appréciation particulière et appréciation générale
 1
-Pour chaque critère il est établi une moyenne particulière tenant compte du
-nombre de sous-critères ou d'objectifs retenus.
-
-172.410
--42
-
-La moyenne générale est établie sur la base des moyennes particulières. Toutes les moyennes particulières ont la même valeur.
-3
-Les moyennes sont calculées au centième et ne peuvent être arrondies.
-Art. 14
-Correctif
-1
-Lorsque la moyenne des appréciations dépasse, par service, la valeur limite
-fixée par le Conseil d'Etat entre trois et quatre points, il est fait application au
-résultat des qualifications, pour le calcul des incidences financières, du correctif suivant:
-valeur limite
-moyenne du service
+Pour tous les critères et pour chaque sous-critère retenus il est établi une
+appréciation particulière et se fait en échelon entier (A+ , A, B ou C).
 2
-Les appréciations concernant les fonctionnaires dont la prime de performance est octroyée sur la base de la situation acquise (ancienne prime au mérite), ne sont pas prises en considération.
+L'appréciation générale correspond à la moyenne des appréciations particulières et se fait en échelon entier (A+ , A, B ou C).
 3
-Lorsque le nombre de personnes, par service, dont l'appréciation est retenue,
-est inférieur à 20, la moyenne du service est pondérée par la prise en compte,
-à valeur égale, de la moyenne du département.
+Abrogé
+Art. 1411
+Abrogé
 
 Chapitre 3: Augmentation progressive liée à la prestation
-Art. 15
-Augmentation initiale
-L'augmentation initiale concernant un fonctionnaire nouvellement nommé est
-fixée comme suit:
+Art. 1511 Augmentation initiale
+1
+L'augmentation initiale concernant un fonctionnaire nouvellement nommé
+est fixée comme suit:
 – activité antérieure identique ou analogue: 2 pour cent par an,
 – activité antérieure partiellement comparable: 1 pour cent par an,
 – activité antérieure sans rapport, notamment les années consacrées à l'éducation des enfants ou à des soins à des personnes dépendantes: 0,5 pour cent
 par an.
-Art. 16
-Evolution
-1
-Au 1er janvier de chaque année, il est attribué au fonctionnaire une augmentation progressive liée à la prestation fixée sur la base du résultat de l'appréciation de l'année précédente, conformément au barème suivant:
-– de 3,75 à 5 points: 3 p our cent
-– de 2,75 à 3,74 points: 2 pour cent
-– de 2,25 à 2,74 points: 1 pour cent
-– de 1 à 2,24 points: 0 pour cent
 2
-S'il n'est pas fait application des paliers d'attente, l'évolution de l'augmentation progressive liée à la prestation débute au 1er janvier de l'année suivant
-l'entrée en fonction, à condition que celle-ci soit intervenue au plus tard le
-1er juillet.
+Les fractions d'années, calculées par mois, sont prises en compte proportionnellement.
 3
-S'il est fait application des paliers d'attente, l'évolution de l'augmentation
-progressive liée à la prestation débute l'année suivant celle où la réduction liée
-aux paliers a pris fin. Exceptionnellement, elle peut débuter l'année même où
-la réduction prend fin, si, et dans la mesure où cette solution est nécessaire
-pour assurer une évolution du traitement correspondant intégralement à l'appréciation des prestations et du comportement.
+Les sous-totaux et totaux sont arrondis au dixième.
+Art. 15bis11 Enveloppe budgétaire par département
+Le chef de département répartit, dans le cadre de son enveloppe budgétaire
+fixée par le Conseil d’Etat, les enveloppes budgétaires à ses services pour
+l’augmentation progressive liée à la prestation et pour la prime de performance. Il communique sa décision une semaine après l’approbation du budget
+global par le Conseil d’Etat au service concerné ainsi qu’à l’Administration
+cantonale des finances et au Service du personnel et de l’organisation.
+Art. 1611 Evolution
+1
+Au 1er janvier de chaque année, il est attribué au fonctionnaire, selon décision du chef de service, et dans le cadre d'une enveloppe budgétaire par département fixée par le Conseil d'Etat, une augmentation progressive liée à la prestation fixée sur la base du résultat de l'appréciation générale de l'année précé-
 
 172.410
-- 54
-
+- 5dente, conformément au barème suivant:
+Appréciation générale
+Augmentation progressive (arrondie au dixième)
+A+
+2.5 – 3.0 pour cent
+A
+1.5 – 2.5 pour cent
+B
+0 – 1.5 pour cent
+C
+0 pour cent
+2
+Pour le chef de service, l'attribution de l'augmentation progressive relève de
+la compétence du chef de département.
+3
+L'évolution de l'augmentation progressive liée à la prestation débute au 1er
+janvier de l'année suivant l'entrée en fonction, à condition que celle-ci soit
+intervenue au plus tard le 30 juin.
+4
 L'évolution cumulative de l'augmentation progressive liée à la prestation peut
 intervenir jusqu'à la limite du traitement maximum de 140 pour cent.
 5
 En fonction de la situation du ménage financier de l'Etat, le Conseil d'Etat
 peut appliquer au barème de l'alinéa 1 un coefficient de 0,6 à 1,4. Sauf décision contraire, le coefficient déterminant est 1.
+6
+L'attribution de l'augmentation progressive peut être contestée dans un délai
+de dix jours dès sa notification (formulaire d’appréciation signé), par écriture
+déposée auprès du chef de département .
 
 Chapitre 4 : Prime de performance
-Art. 17
-Principe
+Art. 1711 Principe
 1
-La prime de performance est une composante salariale versée mensuellement.
+La prime de performance est une composante salariale versée pour une moitié en janvier, et l'autre moitié en juin.
 2
-Elle est fixée pour chaque année sur la base de l'appréciation de l'année précédente, et ne constitue pas un droit acquis.
+Elle est fixée pour chaque année sur la base de l'appréciation de l'année précédente.
+3
+Il n'y a pas de prime de performance acquise.
 Art. 18
 Conditions
 1
@@ -232,63 +245,72 @@ année, satisfait aux conditions cumulatives suivantes:
 Exceptionnellement, le fonctionnaire, dont la dernière augmentation progressive liée à la prestation ne peut être accordée intégralement en raison de la
 limite maximale de 140 pour cent, a droit, l'année où cette limite est atteinte,
 et toutes autres conditions réunies, à une prime de performance dont le pourcentage correspond à celui de la partie non servie de l'augmentation progressive.
-Art. 19
-Base de calcul
+Art. 1911 Base de calcul
 1
-La prime de performance est calculée sur le traitement de base et l'augmentation progressive liée à la prestation, selon le barème suivant:
-Points
-Prime de performance
-4,5
-à
-5
-7 pour cent
-4
-à
-4,49
-6 pour cent
-3,5
-à
-3,99
-5 pour cent
-3
-à
-3,49
-4 pour cent
-2,75
-à
-2,99
-3 pour cent
-2,5
-à
-2,74
-2 pour cent
-2
-En cas de promotion, la prime de performance est limitée à un taux maximum de 4 pour cent jusqu'à la fin de l'année civile en cours, ainsi que durant
-l'année civile suivante si la promotion est intervenue après le 1er juillet. Durant cette période le traitement antérieur est, en tous les cas, garanti.
-3
-En fonction de la situation du ménage financier de l'Etat, le Conseil d'Etat
-peut appliquer au barème de l'alinéa 1 un coefficient de 0,6 à 1,4. Sauf décision contraire, le coefficient est 1.
+La prime de performance est calculée sur le traitement de base et l'augmentation progressive liée à la prestation, selon décision du chef de service, et dans
 
 172.410
--6Art. 20
-Compétence
-Le Conseil d'Etat approuve les appréciations et statue sur l'attribution de la
-prime de performance.
+-6le cadre d'une enveloppe budgétaire par département fixée par le Conseil
+d'Etat selon le barème suivant:
+Appréciation générale
+Augmentation progressive (arrondie au dixième)
+A+
+5.0 – 7.0 pour cent
+A
+2.5 – 5.0 pour cent
+B
+0 / 2.0 – 2.5 pour cent
+C
+0 pour cent
+2
+Pour le chef de service, l'attribution de la prime de performance relève de la
+compétence du chef de département.
+3
+En cas de promotion, la prime de performance est limitée à un taux maximum de quatre pour cent jusqu'à la fin de l'année civile en cours, ainsi que
+durant l'année civile suivante si la promotion est intervenue après le 30 juin.
+Durant cette période, le traitement antérieur est, en tous les cas, garanti.
+4
+En fonction de la situation du ménage financier de l'Etat, le Conseil d'Etat
+peut appliquer au barème de l'alinéa 1 un coefficient de 0,6 à 1,4. Sauf décision contraire, le coefficient est 1.
+5
+En cas de contestation, s'applique la même procédure que celle valant pour
+l'attribution de l'augmentation progressive.
+Art. 2011 Compétence
+Le Conseil d'Etat approuve les appréciations.
 Art. 21
 Effet
 La prime de performance prend effet au 1er janvier.
-Art. 22
-Retrait
+Art. 2211 Retrait
 En cas de manquement, la prime de performance, attribuée pour une année,
-peut être réduite ou supprimée, par décision du Conseil d'Etat, le fonctionnaire
-entendu.
+est réduite ou supprimée par décision du Conseil d'Etat, le fonctionnaire entendu.
 
 Chapitre 5: Autres éléments du traitement
-Section 1: Paliers d'attente
-Art. 235
-Abrogé
-Art. 245
-Abrogé
+Section 1: Reconnaissance extraordinaire11
+Art. 23
+Principe
+A titre de reconnaissance extraordinaire, il peut être accordé au fonctionnaire
+une prime d'un montant maximum de 500 francs, ou des congés supplémentaires jusqu'à un total de trois jours au maximum.
+Art. 24
+Conditions et modalités
+1
+La reconnaissance extraordinaire est attribuée pour des prestations ou un
+comportement extraordinaires.
+2
+Un collaborateur ou, au maximum, 5 pour cent de l'ensemble des fonctionnaires d'un service, peuvent bénéficier d'une reconnaissance extraordinaire par
+année.
+
+172.410
+- 73
+
+Cette reconnaissance est attribuée par le chef de service, dans le cadre de son
+enveloppe budgétaire pour l’augmentation progressive liée à la prestation et
+pour la prime de performance, et après information au chef de département, à
+l'Administration cantonale des finances et au Service du personnel et de l'organisation.
+4
+Pour le chef de service, l'attribution de la reconnaissance extraordinaire relève de la compétence du chef de département.
+5
+La reconnaissance extraordinaire ne constitue pas un droit et son attribution
+ou sa non-attribution ne peut faire l'objet d'une contestation.
 
 Section 2: Maternité, réduction d'activité et indemnité en capital
 Art. 258
@@ -315,18 +337,11 @@ Art. 25bis8 Allocation de maternité
 1
 L'allocation de maternité prévue par le droit fédéral (art. 16bss de la loi fédérale sur les allocations pour perte de gain) revient à l'Etat pendant que celui-ci
 verse le traitement.
-
-172.410
-- 72
-
+2
 Lorsque le traitement n'est plus versé, le solde éventuel de l'allocation de
 maternité est perçu directement par la fonctionnaire.
-Art. 25ter8
-
-Congé d'adoption
-
+Art. 25ter8 Congé d'adoption
 1
-
 Le congé d'adoption prévu par l'article 14 alinéa 4 de la loi fixant le traitement des fonctionnaires et employés de l'Etat du Valais vaut dans la même
 mesure pour le personnel masculin et féminin.
 2
@@ -337,13 +352,12 @@ manière anticipée pour l'accomplissement des démarches en vue de l'adoption.
 4
 Pour le cas où les deux parents adoptifs ont droit à un congé d'adoption au
 sens de la législation valaisanne, la durée maximale des deux congés est fixée
-globalement à 16 semaines, à répartir entre les deux parents selon leur volonté.
+
+172.410
+-8globalement à 16 semaines, à répartir entre les deux parents selon leur volonté.
 Art. 26
-
 Réduction d'activité
-
 1
-
 Le fonctionnaire peut, à sa demande, être autorisé, dans les cinq ans précédant l'âge de la retraite statutaire, à réduire son activité de 20 pour cent au
 maximum par rapport à son taux d'activité moyen des cinq dernières années.
 2
@@ -356,10 +370,8 @@ L'Etat prend à sa charge le versement de la totalité des cotisations de prévo
 d'activité réduite et permettant de maintenir le traitement assuré à son niveau
 antérieur.
 Art. 271,4,7
-1
-
 Indemnité en capital
-
+1
 Au fonctionnaire qui prend une retraite anticipée, il est versé, lors de son
 départ, une indemnité en capital.
 2
@@ -373,24 +385,27 @@ d'activité moyen durant cette période. Une réduction d'activité au sens de l
 4
 L'indemnité en capital ne peut dépasser le montant annuel du traitement assuré.
 
-172.410
--8-
-
 Section 3: Indemnités diverses
-Art. 28
-Heures supplémentaires
+Art. 2812 Heures supplémentaires
 1
-Si les circonstances exigent exceptionnellement des heures de travail supplémentaires, celles-ci sont compensées par des congés équivalents.
+Si les circonstances exigent exceptionnellement des heures de travail supplémentaires, celles-ci doivent être compensées en jours, demi-jours ou sous
+forme d’heures éparses.
 2
 Au cas où ces heures supplémentaires ne peuvent être compensées par des
-congés équivalents, celles-ci sont indemnisées, par heure, à 125 pour cent du
-traitement converti à l'heure.
+congés équivalents, celles-ci sont indemnisées par heure, à 125 pour-cent du
+traitement converti à l’heure. Toutefois, un maximum de 100 heures supplémentaires sera indemnisé. L’indemnisation se fait lors de la cessation des rapports de service ou, sur décision du Conseil d’Etat, exceptionnellement au
+cours de l’activité.
 3
-Pour les fonctionnaires rangés au-dessus de la sixième classe de traitement,
-les heures supplémentaires ne peuvent être compensées que par des congés.
+Pour les fonctionnaires rangés dans les classes de traitement 1 à 6, les heures
+supplémentaires ne peuvent être compensées que par des congés.
 4
-Les indemnités pour services ext raordinaires sont fixées dans chaque cas par
-le Conseil d'Etat.
+Lors du décès d’un fonctionnaire le solde des heures supplémentaires est dû
+
+172.410
+- 9dans son intégralité.
+5
+Les indemnités pour services extraordinaires sont fixées dans chaque cas par
+le Conseil d’Etat.
 Art. 293,6 Indemnité de nuit, du dimanche et des jours fériés
 1
 Les indemnités spéciales servies au personnel infirmier et au personnel de
@@ -426,9 +441,7 @@ Art. 29ter3 Service de piquet - Indemnités et compensation
 1
 L'indemnité pour le service d'attente est de 1,25 franc par heure, avec un
 maximum de 15 francs par jour de travail ordinaire (semaine), et de 30 francs
-
-172.410
-- 9par jour entier (24 heures) durant le week-end et les jours fériés ou chômés.
+par jour entier (24 heures) durant le week-end et les jours fériés ou chômés.
 L'indemnité pour le service de présence est de 4 francs par heure.
 2
 Le temps d'intervention, y compris le temps de déplacement, est compensé
@@ -439,7 +452,10 @@ traitement.
 Les diverses indemnités et compensations concernant le service de piquet ne
 sont pas cumulables entre elles, ni avec les indemnités prévues par l'article 29
 de la présente ordonnance.
-4
+
+172.410
+- 10 4
+
 Les modalités de paiement des indemnités sont arrêtées par le département
 des finances et de l'économie.
 5
@@ -449,7 +465,7 @@ Art. 30
 Facturation des repas
 1
 La facturation des repas pris en dehors des heures de travail par le personnel
-éducatif et soign ant des établissements hospitaliers cantonaux, voire des institutions subventionnées par l'Etat, est calculée selon les normes suivantes :
+éducatif et soignant des établissements hospitaliers cantonaux, voire des institutions subventionnées par l'Etat, est calculée selon les normes suivantes :
 Par jour
 petit déjeuner
 4.50 francs
@@ -484,10 +500,7 @@ Toute indemnité est supprimée aux fonctionnaires appelés à accomplir, pendan
 charges. L'indemnité à verser aux fonctionnaires de l'Etat pour des tâches ne
 figurant pas dans leur cahier des charges et accomplies en dehors de l'horaire
 normal de travail est fixée à 35 francs de l'heure.
-
-172.410
-- 10 3
-
+3
 Le temps de préparation et de correction pour les fonctionnaires chargés de
 cours d'enseignement peut se faire au bureau pendant l'horaire normal de travail. Cependant, dans la mesure où la préparation et les corrections sont incompatibles avec la bonne marche du service, le fonctionnaire chargé de cours
 est rémunéré sur la base du tarif prévu à l'alinéa 2. Les services concernés
@@ -498,7 +511,10 @@ Les fonctionnaires donnant des conférences découlant de leur fonction en
 dehors de l'horaire normal de travail, ne touchent pas d'honoraires. En revanche, ils pourront compenser le temps consacré à ces conférences, dans une
 mesure compatible avec la bonne marche du service.
 5
-Les intéressés sont mis au bénéfice des dispositions concernant les indemnités de déplacement servies habituellement.
+Les intéressés sont mis au bénéfice des dispositions concernant les indemni-
+
+172.410
+- 11tés de déplacement servies habituellement.
 Art. 32
 Fonctionnaire désigné comme expert
 Le fonctionnaire désigné comme expert pendant l'horaire normal de travail, se
@@ -532,10 +548,7 @@ Fonctionnaire chargé de cours
 1
 Le fonctionnaire appelé comme chargé de cours ou de séminaire à l'université ou dans les hautes écoles, sur le plan suisse, fera une demande écrite au
 Conseil d'Etat.
-
-172.410
-- 112
-
+2
 Cette autorisation est soumise aux conditions suivantes:
 a) la matière du cours ou du séminaire doit être favorable à la fonction du
 titulaire, voire répondre à un intérêt de l'Etat;
@@ -545,10 +558,12 @@ voire sur les heures supplémentaires;
 c) les honoraires perçus ne dépassant pas 3000 francs par an demeurent acquis au titulaire;
 d) toute autorisation est valable pour une période administrative et renouvelable d'année en année.
 
+172.410
+- 12 -
+
 Chapitre 7: Vacances, congés spéciaux, reconnaissance de la
 fidélité et départs à la retraite
-Art. 368
-Fractionnement et diminution du droit aux vacances
+Art. 368,12 Droit et gestion des vacances
 1
 Lorsque les vacances sont fractionnées, le fonctionnaire est tenu de prendre
 au moins dix jours de vacances consécutifs. Une exception à cette règle doit
@@ -561,22 +576,30 @@ Le fonctionnaire qui est malade ou qui a un accident pendant ses vacances,
 doit présenter un certificat médical. Dans ce cas, les vacances sont considérées
 comme interrompues.
 4
-Lorsque, en raison de circonstances exceptionnelles, les vacances doivent
-être reportées à l'année suivante, au plus tard jusqu'au 31 mars, une autorisation préalable sera requise avant la fin de l'année auprès du chef du service ou
-du chef du département.
+Les vacances doivent être prises durant l’année calendaire (du 1er janvier au
+31 décembre). Lorsque, en raison de circonstances exceptionnelles, les vacances ne peuvent pas être prises durant cette période, elles sont reportées au plus
+tard jusqu’au 30 avril de l’année suivante. Le solde des vacances de l’année
+non prises au 30 avril de l’année suivante est abandonné sans indemnisation ni
+recomptabilisation.
 5
+Au cas où les vacances ne peuvent pas être compensées avant la cessation
+des rapports de service, celles-ci seront indemnisées par heure à 100 pour-cent
+du traitement converti à l’heure.
+6
+Lors du décès d’un fonctionnaire le solde des vacances n’est pas indemnisé
+mais compensé par les prestations aux survivants selon la loi sur le traitement.
+7
 En cas de service militaire, il n'y a aucune réduction si l'absence en service
 ne dépasse pas un mois; dans les autres cas la réduction sera proportionnelle à
 l'absence.
-6
+8
 En cas de maladie et d'accident, une réduction proportionnelle du droit aux
-vacances sera opérée à partir du 60ième jour, samedis, dimanches et jours fériés
-compris.
-Art. 37
-Congés spéciaux
+vacances sera opérée à partir du 60ième jour, samedis, dimanches et jours
+fériés compris.
+Art. 3712 Congés spéciaux
 1
-Des congés spéciaux sont accordés aux fonctionnaires conformément au
-barème suivant:
+Des congés spéciaux, à prendre en relation avec l’événement, sont accordés
+aux fonctionnaires conformément au barème suivant:
 a) En cas de décès
 époux ou épouse
 cinq jours ouvrables
@@ -585,7 +608,7 @@ trois jours ouvrables
 père ou mère
 trois jours ouvrables
 frère ou sœur
-un jour ouvrable
+deux jours ouvrables
 beau-père ou belle-mère
 deux jours ouvrables
 b) En cas de décès, si l'ensevelissement a lieu un jour ouvrable
@@ -593,18 +616,20 @@ petits-enfants
 un jour
 grand-père ou grand-mère
 un jour
-
-172.410
-- 12 beau-frère ou belle-sœur
+beau-frère ou belle-sœur
 un jour
 oncle ou tante
 un jour
 neveu ou nièce
 un jour
-cousin ou cousine du premier degré
-(y compris cousin germain par alliance)
+
+172.410
+- 13cousin ou cousine du premier degré (y compris
+cousin germain par alliance)
 demi-jour
 grand-oncle ou grand-tante
+demi-jour
+parrain ou marraine; filleul/e
 demi-jour
 c) En cas de mariage:
 congé personnel
@@ -612,16 +637,37 @@ six jours ouvrables
 ascendant ou descendant (enfants et petits-enfants,
 frère ou sœur, beau-frère ou belle-sœur), à condition que la cérémonie ait lieu un jour ouvrable
 un jour
-neveu ou nièce (même condition)
-un jour
-d) Naissance dans sa propre famille
-deux jours ouvrables
+neveu ou nièce
+(abrogé)
+d) congé paternité
+cinq jours ouvrables
+accordés sur présentation de la copie de l’extrait de naissance ou de la reconnaissance en paternité, à prendre dans le mois qui suit la date de
+l’accouchement.
+e) Déménagement de la résidence principale
+un jour ouvrable
 2
-Pour les cas de maladie d'un proche, le chef de département est compétent
-pour accorder un congé spécial ne dépassant pas deux jours ouvrables, pour
-une seule et même maladie, suivant les besoins et la gravité de la maladie.
+Pour les cas de maladie ou d’accident d'un proche, le chef de service est
+compétent pour accorder un congé spécial ne dépassant pas deux jours ouvrables, pour une seule et même maladie ou accident, suivant les besoins et la
+gravité de la maladie ou de l’accident.
 3
 Tous les autres congés sont déduits des congés réglementaires.
+4
+Les concubins sont bénéficiaires des congés spéciaux susmentionnés au
+même titre que les personnes mariées et les partenaires enregistrés. Sont
+considérées comme « concubins », les personnes vivant en couple pour une
+durée indéterminée, sans être mariées.
+Art. 37bis12 Enterrement d’un collègue de service ou d’un membre de la
+famille proche d’un collègue de service
+1
+Pour l’enterrement d’un collègue de service ou d’un membre de la famille
+proche d’un collègue de service, le chef de service est responsable de désigner
+les collaborateurs qui s’y rendront. Dans ce cas, la durée effective de
+l’enterrement plus le temps de déplacement peuvent être comptabilisés quelle
+que soit l’heure de l’ensevelissement, jusqu’à concurrence de la durée ordinaire d’une journée de travail (8h24).
+2
+Si un fonctionnaire décide de son propre gré de se rendre à l’ensevelissement
+d’un collègue de service, le temps s’y référant sera décompté de son solde du
+temps de travail mobile.
 Art. 382
 Charge publique
 1
@@ -637,7 +683,9 @@ du chef de département.
 4
 Lorsque la limite maximale de dix jours est atteinte, les éventuelles absences
 supplémentaires sont prises en compte comme vacances, ou font l'objet de
-congés non payés.
+
+172.410
+- 14 congés non payés.
 5
 Si, dès l'abord, la charge publique apparaît comme nécessitant un volume de
 travail considérable, il sera opéré une réduction adéquate du taux d'activité,
@@ -645,23 +693,23 @@ avec réduction correspondante du traitement.
 6
 Par voie de directives, le Conseil d'Etat règle le détail de l'application des
 dispositions susmentionnées.
-Art. 38bis2
-Présidents d'associations de personnel
-Le Conseil d'Etat peut accorder des congés spéciaux jusqu'à cinq jours par an
-aux présidents d'associations de personnel affiliées à la Fédération des magistrats, enseignants, et fonctionnaires de l'Etat du Valais.
-Art. 39
-Jeunesse et Sport
+Art. 38bis2,12 Présidents d'associations de personnel
+Le Conseil d’Etat peut accorder des congés spéciaux jusqu`à cinq jours par an
+à répartir entre les présidents d’associations de personnel affiliées à la Fédération des magistrats, enseignants et fonctionnaires de l’Etat du Valais, et leurs
+remplaçants.
+Art. 3912 Jeunesse et Sport
 1
-Les fonctionnaires sont autorisés, dans le cadre de l'application de la loi Jeunesse et Sport, à prendre le temps nécessaire, mais douze jours au plus par
-année:
+Le chef de service est compétent pour autoriser les fonctionnaires, dans le
+cadre de l'application de la loi Jeunesse et Sport, à prendre le temps nécessaire, mais douze jours au plus par année:
 – pour prendre part en qualité de chef de cours, d'enseignant ou de participant
 aux cours d'experts, aux cours centraux, aux cours de moniteurs des catégories 1 à 3 et aux cours de répétition pour moniteurs;
-
-172.410
-- 13– pour les tâches de surveillance des experts;
+– pour les tâches de surveillance des experts;
 – pour la direction de cours d'une branche sportive reconnue ou d'examens de
 performance, comme chefs de cours des catégories 1 à 3.
 2
+En cas de désaccord, la demande de congé J&S peut être transmise au Chef
+de Département pour décision finale.
+3
 L'allocation pour perte de gain revient à l'employeur.
 Art. 40
 Cours de sapeurs-pompiers.
@@ -684,7 +732,9 @@ de l'organisation, peut accorder à un fonctionnaire un congé non payé pour
 une durée maximale de trois mois, pour autant que l'activité du service ne soit
 pas perturbée de façon considérable. Au-delà de cette durée la compétence de
 décision appartient au chef de département.
-Art. 4210 Reconnaissance de la fidélité et départs à la retraite
+
+172.410
+- 15Art. 4210 Reconnaissance de la fidélité et départs à la retraite
 1
 L’Etat du Valais reconnaît la fidélité de ses collaboratrices et collaborateurs
 en activité ainsi que des personnes effectuant des fonctions accessoires officielles.
@@ -697,8 +747,7 @@ Le Conseil d’Etat définit, dans une directive, les compétences et les modali
 ainsi que lors des départs.
 
 Chapitre 8: Dispositions transitoires et finales
-Art. 43
-Droit transitoire
+Art. 4311 Droit transitoire
 1
 Le personnel en fonction au moment de l'entrée en vigueur de la présente
 ordonnance conserve l'intégralité des parts d'expérience acquises.
@@ -707,16 +756,11 @@ L'évolution des traitements après l'entrée en vigueur de la présente ordonna
 3
 Les bénéficiaires d'une prime de performance avant l'entrée en vigueur de la
 présente ordonnance demeurent soumis aux anciennes dispositions régissant
-les parts d'expérience et la prime de performance jusqu'au moment où ils at-
-
-172.410
-- 14 teignent le traitement maximum. La procédure d'appréciation et les bases de
+les parts d'expérience et la prime de performance jusqu'au moment où ils atteignent le traitement maximum. La procédure d'appréciation et les bases de
 calcul de la prime de performance sont régies par les nouvelles dispositions.
 Le Conseil d'Etat conserve la possibilité d'appliquer à ces éléments un coefficient de 0,6 à 1,4.
 4
-Les bénéficiaires des anciennes primes au mérite demeurent au bénéfice de
-la situation acquise conformément à l'article 15 du règlement d'exécution du
-26 juin 1991 concernant la prime de performance. Demeure réservée la réduction ou la suppression de la prime en cas de manquement.
+Abrogé
 5
 Aux greffiers demeure applicable par analogie l'ancien système des paliers
 d'attente prévu par l'article 4bis de l'ordonnance du 22 décembre 1982 concernant le traitement des fonctionnaires et employés de l'Etat du Valais.
@@ -724,7 +768,9 @@ d'attente prévu par l'article 4bis de l'ordonnance du 22 décembre 1982 concern
 Sous réserve des dispositions de droit transitoire précédentes, toutes les dispositions contraires à la présente ordonnance sont abrogées, notamment,
 – l'ordonnance du 22 décembre 1982 concernant le traitement des fonctionnaires et employés de l'Etat du Valais,
 – et le règlement d'exécution du 26 juin 1991 concernant la prime de performance.
-Art. 44
+
+172.410
+- 16 Art. 44
 Dispositions particulières
 Le Conseil d'Etat peut prévoir, pour certains services spécifiques, des dispositions particulières concernant la procédure d'appréciation des prestations et du
 comportement.
@@ -740,9 +786,7 @@ est fixée au 1er janvier 1999.
 Ainsi arrêté en du Conseil d'Etat à Sion, le 10 juillet 1997.
 Le président du Conseil d'Etat: Wilhelm Schnyder
 Le chancelier d'Etat: Henri v. Roten
-
-172.410
-- 15Intitulé et modifications
+Intitulé et modifications
 O concernant le traitement des fonctionnaires
 et employés de l'Etat du Valais du 10 juillet
 1997
@@ -770,6 +814,13 @@ modification du 29 juin 2005: n.: art. 25bis,
 modification du 29 juin 2005: n.t.: art. 41
 10
 modification du 24 août 2005: n.t.: art. 42
+11
+modification du 6 septembre 2006: n.: art. 5bis,
+15bis; n.t.: art. 5, 8, 9, 11-16, 17, 19, 20, 22, 23,
+24, 43
+12
+modification du 24 janvier 2007: n.: art. 37bis;
+n.T. : art. 28, 36, 37, 38bis, 39
 a.: abrogé; n .: nouveau; n.t.: nouvelle teneur
 
 Publication
@@ -796,15 +847,23 @@ RO/VS 2004, 179
 1.1.2004
 
 RO/VS 2004, 274
-BO No 3/2005
+RO/VS 2004, 134
 
 1.1.2005
 1.1.2005
 
-BO No 28/2005
-BO No 30/2005
-BO No 44/2005
+RO/VS 2004, 152
+RO/VS 2004, 172
+RO/VS 2004, 182
 
 1.7.2005
 1.8.2005
 1.1.2005
+
+BO No 49/2006
+BO No 6/2007
+
+1.1.2007
+1.1.2008
+1.1.2007
+1.1.2008
