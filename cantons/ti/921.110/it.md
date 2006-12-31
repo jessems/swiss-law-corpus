@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "921.110"
 title: "Regolamento della Legge cantonale sulle foreste"
 lang: "it"
-version: "2006-06-02"
-source: "https://www.lexfind.ch/tolv/115396/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/115398/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21144"
 format: "pdf"
 ---
@@ -165,11 +165,11 @@ carattere forestale dei fondi.
 L’accertamento del bosco cresciuto in giudicato secondo la procedura prevista dall’art. 5 del presente
 regolamento è vincolante per il progetto di nuovo riparto dei fondi.
 B. Dissodamento (art. 5 LCFo)
-I. Domanda di dissodamento
+I. Procedura1)
 1
-Art. 7
+Art. 72)
 La domanda di dissodamento deve essere presentata alla Sezione e deve contenere almeno:
-la motivazione della richiesta ai sensi dell’art. 5 LFo;
+la motivazione della richiesta ai sensi dell’art. 5 LCFo;
 la planimetria ufficiale aggiornata del geometra revisore;
 l’estratto della carta nazionale 1:25’000;
 l’estratto del registro fondiario;
@@ -178,6 +178,17 @@ formulari di dissodamento.
 2
 La domanda di dissodamento e i documenti annessi devono essere ﬁrmati da un ingegnere forestale
 diplomato presso la Scuola politecnica federale.
+3
+La Sezione veriﬁca la documentazione e provvede, previo avviso sul Foglio uﬃciale, alla pubblicazione
+degli atti per la durata di trenta giorni e comunica la pubblicazione degli atti ai confinanti.
+4
+Chi è legittimato a ricorrere contro la decisione di dissodamento può presentare opposizione alla Sezione
+entro il termine di pubblicazione.
+5
+Il Dipartimento decide sulla domanda di dissodamento e notiﬁca la decisione all’istante, agli opponenti e al
+Municipio. La decisione di dissodamento può essere impugnata giusta l’art. 42 LCFo.
+6
+La decisione di dissodamento stabilisce i termini di validità dell’autorizzazione medesima.
 II. Dissodamento per un edificio o impianto
 1
 Art. 8
@@ -201,90 +212,41 @@ autorizzare l’edificio o l’impianto.
 Il Dipartimento decide sulla domanda di dissodamento e notiﬁca la decisione all’istante, agli opponenti e al
 Municipio in modo coordinato con la decisione sulla domanda per la costruzione dell’edificio o dell’impianto.
 6
-La decisione di dissodamento può essere impugnata conformemente all’articolo 42 LCFo.
+La decisione di dissodamento può essere impugnata conformemente all’art. 42 LCFo.
 7
 Nel caso in cui la realizzazione del progetto sottostà all’esame dell’impatto sull’ambiente la procedura di
 coordinamento è retta dall’art. 21 dell’Ordinanza concernente l’esame dell’impatto sull’ambiente del 19
 ottobre 1988 (OEIA).
-III. Inclusione di area boschiva in piani
-di utilizzazione comunale (PR)
-1
+III. …
 Art. 9
-Il Municipio presenta alla Sezione una domanda di dissodamento per l’inclusione di foresta in
-una zona d’utilizzazione nell’ambito di una revisione o variante di PR.
-2
-La Sezione pubblica la domanda sul Foglio uﬃciale ed espone gli atti per la consultazione presso le
-Cancellerie dei Comuni interessati. Chi è legittimato a ricorrere contro la decisione di dissodamento può
-fare opposizione alla Sezione per il tramite del Municipio durante il periodo di consultazione.
-3
-Nell’ambito dell’esame preliminare della revisione o variante del PR ma al più tardi prima dell’allestimento
-del Messaggio municipale per la revisione o la variante di Piano regolatore il Dipartimento formula il
-preavviso vincolante sul dissodamento.
-4
-Il Dipartimento decide sulla domanda di dissodamento dopo l’adozione della revisione o variante di Piano
-regolatore da parte del legislativo comunale e la intima al Municipio e agli opponenti in concomitanza alla
-pubblicazione del PR ai sensi dell’art. 34 LALPT.
-5
-La decisione di dissodamento può essere impugnata conformemente all’articolo 42 LCFo.
-6
-La destinazione pianificatoria della zona per la quale è stato concesso il dissodamento è vincolante.
-IV. Inclusione di area boschiva in piano
-di utilizzazione cantonale (PUC)
-1
+
+…3)
+
 Art. 10
-La Sezione dello sviluppo territoriale del Dipartimento del territorio presenta alla Sezione la
-domanda di dissodamento per l’inclusione di foresta in una zona d’utilizzazione nell’ambito dell’adozione,
-revisione o variante di un PUC.1)
-2
-La Sezione pubblica la domanda sul Foglio uﬃciale ed espone gli atti per la consultazione presso le
-Cancellerie dei Comuni interessati. Chi è legittimato a ricorrere contro la decisione di dissodamento può
-fare opposizione alla Sezione per il tramite del Municipio durante il periodo di consultazione.
-3
 
-3
+…4)
 
-Nell’ambito del messaggio governativo relativo all’adozione del PUC il Consiglio di Stato formula il
-preavviso vincolante sul dissodamento.
-4
-Dopo l’approvazione del PUC da parte del Gran Consiglio, il Consiglio di Stato decide sul dissodamento.
-La decisione viene intimata all’istante, agli opponenti e ai Municipi in concomitanza con la pubblicazione del
-PUC ai sensi dell’art. 48 cpv. 2 LALPT.
-5
-La decisione di dissodamento può essere impugnata conformemente all’articolo 42 LCFo.
-6
-La destinazione pianificatoria della zona per la quale è stato concesso il dissodamento è vincolante.
-V. Dissodamenti a scopo agricolo
-1. Definizione
+IV. …
+
+IV. Dissodamenti a scopo agricolo5)
 1
-Art. 11
+Art. 116)
 I dissodamenti a scopo agricolo possono essere concessi se indispensabili alla gestione
 aziendale e se contribuiscono alla cura e alla salvaguardia del paesaggio rurale.
 2
-Essi possono essere concessi senza la necessità di una procedura direttrice.
-3
-I dissodamenti a scopo agricolo hanno validità limitata (temporanei) e dev’essere iscritta a Registro
+I dissodamenti a scopo agricolo hanno validità limitata (temporanei) e deve essere iscritta a Registro
 fondiario la menzione che alla cessazione dell’attività agricola il fondo ridiventa bosco.
-2. Procedura
-4
-La Sezione pubblica la domanda sul Foglio uﬃciale ed espone gli atti per la consultazione presso le
-Cancellerie dei Comuni interessati. Chi è legittimato a ricorrere contro la decisione di dissodamento può
-fare opposizione alla Sezione per il tramite del Municipio durante il periodo di consultazione.
-5
-Il Dipartimento decide sulla domanda di dissodamento e notiﬁca la decisione all’istante, agli opponenti e al
-Municipio.
-6
-La decisione di dissodamento può essere impugnata conformemente all’articolo 42 LCFo.
-7
-Per gli stabili agricoli e le forme di agricoltura industriale valgono le disposizioni degli art. 8 e segg. del
-presente regolamento.
-VI. Validità
+3
+Per la procedura vale l’art. 7.
 Art. 12
-L’autorizzazione di dissodamento ha lo stesso termine di validità della decisione emanata
-nell’ambito della procedura direttrice.
+
+…7)
+
 C. Distanza dal bosco (art. 6 LCFo)
 1
 Art. 13
 Il Municipio può concedere deroghe sino a 6 m per ediﬁci ed impianti, di superﬁcie e sotterranei,
+
 solo con il consenso della Sezione (preavviso vincolante).
 2
 Per ediﬁci principali ed impianti possono essere concesse deroghe se a causa delle caratteristiche del
@@ -325,9 +287,6 @@ RLCFo.
 Si può prescindere dal prelevamento del contributo per vantaggi derivanti da dissodamenti per opere
 pubbliche.
 4
-
-4
-
 Il contributo di compensazione è deﬁnito nella decisione di dissodamento ed è esigibile con la crescita in
 giudicato della decisione di dissodamento.
 5
@@ -366,6 +325,7 @@ a) alla Sezione della circolazione per le manifestazioni soggette alla Legge can
 Legge federale sulla circolazione stradale del 24 settembre 1985;
 b) all’Uﬃcio permessi e passaporti per le manifestazioni soggette alla Legge sui campeggi del 16 aprile
 1985;
+
 c) al Municipio per altre manifestazioni non contemplate alle lett. a) e b).
 2
 Per manifestazioni cantonali la Sezione può esprimere il suo preavviso vincolante sulla base di un
@@ -404,7 +364,6 @@ b) il deposito non autorizzato di qualsiasi materiale;
 c) la limitazione in crescita delle piante ad eccezione della potatura delle selve;
 d)
 piccole costruzioni o piccoli impianti non forestali, per i quali non è necessaria un’autorizzazione di
-
 dissodamento.
 II. Deroghe
 1
@@ -443,10 +402,11 @@ ad un ente pubblico.
 La Sezione preavvisa all’indirizzo dell’autorità competente il frazionamento di fondi boschivi o di fondi che
 conﬁnano con il bosco tenendo conto degli articoli 75 e 101 della legge cantonale sul raggruppamento e la
 permuta dei terreni del 23 novembre 1970 (LRPT).
+
 CAPITOLO III
 Protezione dai pericoli naturali e dagli incendi
-A. Protezione dai pericoli naturali e dagli incendi
-(art. 16 LCFo)
+A. Protezione dai pericoli naturali
+e dagli incendi (art. 16 LCFo)
 I. In generale
 1
 Art. 24
@@ -477,16 +437,14 @@ d) l’impianto e l’esercizio di sistemi di monitoraggio;
 e) l’allontanamento di alberi e tronchi che possono creare situazioni di pericolo negli alvei dei torrenti.
 III. Sistemi di preallarme
 1
-
-1
-
 Art. 26
 Se la situazione lo esige i Comuni, in collaborazione con la Sezione, istituiscono servizi di
 preallarme e provvedono alla posa e alla gestione di stazioni di misurazione.
 2
 Sulla scorta dei piani delle zone soggette a pericoli naturali i Comuni elaborano i piani di evacuazione. In
 casi di pericolo incombente provvedono all’evacuazione ed allo sbarramento delle zone a rischio.
-IV. Misure di prevenzione dagli incendi di bosco
+IV. Misure di prevenzione dagli incendi
+di bosco
 1
 Art. 27
 La prevenzione dagli incendi è attuata tramite l’esecuzione di opere tecniche, in particolare:
@@ -515,9 +473,11 @@ B. Interventi urgenti (art. 17 LCFo)
 Art. 29
 La Sezione garantisce la consulenza ai Comuni, ai Patriziati e ai Consorzi e autorizza gli
 interventi immediati e urgenti di ripristino che la situazione richiede.
-C. Accertamento dei pericoli naturali (art. 18 LCFo)
+C. Accertamento dei
+pericoli naturali (art. 18 LCFo)
 Art. 30
 L’accertamento dei territori esposti a pericoli naturali avviene mediante i piani delle zone
+
 soggette a pericoli naturali previsti dalla Legge sui territori soggetti a pericoli naturali del 29 gennaio 1990.
 CAPITOLO IV
 Gestione del bosco
@@ -553,7 +513,6 @@ b) cacciatori per il recupero della selvaggina;
 c) altri utenti in casi particolari e giustificati.
 3
 Il proprietario della strada esegue i controlli e segnala gli abusi alla Sezione.
-
 V. Manutenzione
 Art. 35
 Il proprietario della strada forestale stabilisce sulla base delle spese di manutenzione eﬀettive, la
@@ -590,6 +549,9 @@ La Sezione rilascia un’autorizzazione scritta corredata da eventuali clausole 
 da tagliare (martellata). Con l’autorizzazione di taglio, la Sezione oﬀre assistenza e consulenza
 selvicolturale.
 3
+
+3
+
 La Sezione controlla l’esecuzione a regola d’arte del taglio e l’adempimento di eventuali condizioni poste
 con l’autorizzazione. Nel caso d’inadempienza la Sezione può sospendere il taglio.
 D. Taglio raso
@@ -628,7 +590,6 @@ III. Modifiche
 5
 Il piano forestale cantonale è aggiornato periodicamente. Importanti modiﬁche sono sottoposte alla
 procedura di approvazione di cui al cpv. 4. La Sezione decide sulla necessità di un aggiornamento del piano
-
 forestale cantonale.
 F. Piano di gestione (art. 21 LCFo)
 I. In generale
@@ -670,6 +631,7 @@ Il piano di gestione è vincolante per il proprietario e per colui che ha ricevu
 gestione.
 8
 Il periodo di validità di un piano di gestione non può superare i 20 anni.
+
 G. Delega della gestione (art. 22 LCFo)
 1
 Art. 43
@@ -709,7 +671,6 @@ Il proprietario o il gestore di una pianta di castagno situata in una selva gest
 pubblica delle castagne dal 1° luglio al giorno di San Martino (11 novembre).
 4
 La segnalazione del divieto compete al proprietario o al gestore.
-
 M. Rilievi dei danni causati dalla selvaggina
 (art. 25 LCFo)
 1
@@ -748,6 +709,7 @@ può essere disposta la sospensione del lavoro.
 6
 La necessità di un attestato di abilitazione per lavori di taglio ed esbosco deve essere menzionata negli atti
 di appalto.
+
 B. Indagine, ricerca e informazione (art. 27 LCFo)
 1
 Art. 49
@@ -787,9 +749,6 @@ c) la costruzione di sedi logistiche;
 d) la separazione bosco - pascolo;
 e) il miglioramento della struttura della proprietà.
 4
-
-4
-
 Gli interventi sussidiabili ai sensi dell’art. 31 cpv. 2 let. a) LCFo sono:
 a) il recupero delle selve castanili;
 b)
@@ -825,6 +784,9 @@ CAPITOLO VII
 Disposizioni finali
 Entrata in vigore
 1
+
+1
+
 Art. 56
 Il presente regolamento viene pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi
 ed entra in vigore in data 1° gennaio 2003.
@@ -832,15 +794,40 @@ ed entra in vigore in data 1° gennaio 2003.
 L’entrata in vigore degli articoli 21 e 22 (utilizzazioni dannose) come pure degli articoli 41 (piano forestale
 cantonale) e 42 (piano di gestione) del Regolamento della Legge cantonale sulle foreste è sospesa ﬁno
 all’ottenimento dell’approvazione del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
-comunicazioni. 2)
+comunicazioni. 8)
 
 Pubblicato nel BU 2002, 351.
 
 Note:
 1)
 
-Cpv. modificato dal R 30.5.2006; in vigore dal 2.6.2006 - BU 2006, 179.
+Nota marginale modificata dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 73.
 
 2)
+
+Art. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 73.
+
+3)
+
+Art. abrogato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 73.
+
+4)
+2006, 179.
+
+Art. abrogato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 73; precedente modiﬁca: BU
+
+5)
+
+Nota marginale modificata dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 73.
+
+6)
+
+Art. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 73.
+
+7)
+
+Art. abrogato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 73.
+
+8)
 
 Approvazione federale: 23 dicembre 2002; entrata in vigore: 1° gennaio 2003 - BU 2003, 2.
