@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "618.100"
 title: "Vollziehungsverordnung zur Ausländer- und Asylgesetzgebung des Bundes"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/43902/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/43906/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8166"
 format: "pdf"
 ---
@@ -132,27 +132,23 @@ Das Amt für Wirtschaft und Tourismus, Abteilung Industrie, Gewerbe und Arbeit, 
 Sinne des Bundesrechts.
 Art.
 
-6
+6 5
 
-Kantonales Sozialamt
-
-Das kantonale Sozialamt ist zuständig für die Betreuung von Asylsuchenden, vorläufig Aufgenommenen und
-Schutzbedürftigen, sofern diese nicht den Gemeinden zur Aufnahme zugewiesen wurden.
 Art.
 
-7 5
+7 6
 
 Richterliche Behörde
 
 1 Richterliche Behörde im Sinne der Zwangsmassnahmen im Ausländerrecht ist der Präsident oder ein Mitglied des
 
 Bezirksgerichtes Plessur.
-2 6 Sie ist insbesondere für folgende Aufgaben zuständig:
+2 7 Sie ist insbesondere für folgende Aufgaben zuständig:
 
 1.
 
 Überprüfung der Rechtmässigkeit und Angemessenheit der Vorbereitungs- und Ausschaffungshaft (Art. 13c
-ANAG) 7 ;
+ANAG) 8 ;
 
 2.
 
@@ -176,7 +172,7 @@ Einsetzung eines amtlichen Rechtsbeistandes.
 
 3
 
-8 Der Kanton trägt die Kosten der Zwangsmassnahmen im Ausländerrecht, insbesondere für die richterliche
+9 Der Kanton trägt die Kosten der Zwangsmassnahmen im Ausländerrecht, insbesondere für die richterliche
 
 Überprüfung der Entscheide und die unentgeltliche Verbeiständung.
 Art.
@@ -195,7 +191,7 @@ Art.
 
 2. Ortspolizei, weitere Aufgaben
 
-1 Die Gemeinden führen eine Kontrolle über die Ausländer im Sinne von Artikel 2 Absatz 2 ANAG 9 und bezeichnen die
+1 Die Gemeinden führen eine Kontrolle über die Ausländer im Sinne von Artikel 2 Absatz 2 ANAG 10 und bezeichnen die
 
 dafür verantwortlichen Organe (Ortspolizei). Unterbleibt dies, ist der Gemeindevorstand Ortspolizei im Sinne dieses
 Gesetzes.
@@ -205,14 +201,16 @@ gemeinschaftliche Kontrolle führen.
 3 Die Regierung kann einzelne Gemeinden mit zusätzlichen fremdenpolizeilichen Aufgaben betrauen.
 
 II.
-Art.
 
 Meldepflicht und Bewilligungsverfahren
+
+Art.
+
 10
 
 Anmeldepflichtige Ausländer
 
-1 Ausländer haben sich gemäss Artikel 2 Absatz 1 ANAG 10 innert der vorgeschriebenen Frist bei der Ortspolizei des
+1 Ausländer haben sich gemäss Artikel 2 Absatz 1 ANAG 11 innert der vorgeschriebenen Frist bei der Ortspolizei des
 
 Wohnortes anzumelden. Der Ortswechsel sowie der Wohnungswechsel innerhalb der Gemeinde ist unter Vorbehalt
 strengerer Gemeindevorschriften innert acht Tagen zu melden.
@@ -223,9 +221,8 @@ acht Tagen bei der Ortspolizei anzumelden.
 4 Bei der Anmeldung ist der Reisepass vorzulegen. Die Fremdenpolizei kann die Hinterlegung des Reisepasses oder
 
 eines gleichwertigen Dokumentes für die Dauer der Bewilligung und bis zur Abmeldung verlangen.
-5 Das kantonale Sozialamt nimmt die An- und Abmeldungen der von ihm gemäss Artikel 6 dieser Verordnung betreuten
+5 … 12
 
-Ausländer vor.
 Art.
 
 11
@@ -235,17 +232,17 @@ Abmeldung
 1 Ausländer, die ihren Wohnsitz aufgeben, haben sich spätestens am Tage ihres Wegzugs bei der Ortspolizei ihres
 
 Wohnortes abzumelden.
-
 2 Arbeitgeber und Logisgeber sind verpflichtet, den Wegzug der Ausländer innert acht Tagen der Ortspolizei zu melden.
 
 Art.
-1
 
 12
 
 Bewilligungsverfahren
 
-11 Gesuche um Erteilung, Abänderung oder Verlängerung einer Anwesenheitsbewilligung sind bei der von der
+1
+
+13 Gesuche um Erteilung, Abänderung oder Verlängerung einer Anwesenheitsbewilligung sind bei der von der
 
 Fremdenpolizei bezeichneten Stelle einzureichen.
 2 Für einzelne Bewilligungsarten kann das Verfahren mittels Pauschalzustimmung der kantonalen Arbeitsmarktbehörde
@@ -286,7 +283,7 @@ für Einzelpersonen
 Fr. 10 000.– - Fr. 100 000.–.
 
 3 Sie ist in bar oder durch Garantieerklärung eines solventen Dritten zu leisten.
-4 Die Regierung erlässt die erforderlichen Ausführungsbestimmungen 12 .
+4 Die Regierung erlässt die erforderlichen Ausführungsbestimmungen 14 .
 
 Art.
 
@@ -308,7 +305,7 @@ Art.
 
 Meldepflicht der Logisgeber
 
-1 Wer einen Ausländer gegen Entgelt oder unentgeltlich beherbergt, hat diesen gemäss Artikel 2 Absatz 2 ANAG 13 bei
+1 Wer einen Ausländer gegen Entgelt oder unentgeltlich beherbergt, hat diesen gemäss Artikel 2 Absatz 2 ANAG 15 bei
 
 der Ortspolizei zu melden.
 2 Vorbehalten bleibt die Meldepflicht gemäss Verordnung über die polizeiliche Meldung Beherbergter.
@@ -316,8 +313,8 @@ der Ortspolizei zu melden.
 III.
 Art.
 
-Integrationsförderung 14
-16a 15
+Integrationsförderung 16
+16a 17
 
 Integrationskosten
 
@@ -333,7 +330,7 @@ insbesondere Antrag auf Unterstützung sowie Zuteilung der finanziellen Mittel f
 IV.
 Art.
 
-Zwangsmassnahmen im Ausländerrecht 16
+Zwangsmassnahmen im Ausländerrecht 18
 17
 
 Ein- und Ausgrenzung
@@ -345,9 +342,10 @@ Dauer und Rayon auf das notwendige Mindestmass zu beschränken.
 3 Ändern oder entfallen die Voraussetzungen zur Anordnung der Ein- und Ausgrenzung, werden die Massnahmen von
 
 Amtes wegen oder auf Antrag des Ausländers den veränderten Verhältnissen angepasst oder aufgehoben.
+
 Art.
 
-18 17
+18 19
 
 Vorbereitungs- und Ausschaffungshaft
 
@@ -364,7 +362,7 @@ Die Fremdenpolizei benachrichtigt umgehend eine von der inhaftierten Person beze
 die Festnahme und den Aufenthaltsort.
 Art.
 
-20 18
+20 20
 
 Vorbereitung der Haftüberprüfungsverhandlung
 
@@ -381,7 +379,7 @@ Art.
 
 Rechtsbeistand
 
-1 19 Der mittellosen inhaftierten Person muss von der richterlichen Behörde bei der Haftüberprüfung ein amtlicher
+1 21 Der mittellosen inhaftierten Person muss von der richterlichen Behörde bei der Haftüberprüfung ein amtlicher
 
 Rechtsbeistand beigeordnet werden, wenn:
 1.
@@ -392,7 +390,7 @@ die inhaftierte Person voraussichtlich länger als 45 Tage in Vorbereitungs- ode
 
 tatsächliche oder rechtliche Schwierigkeiten es erfordern.
 
-2 20
+2 22
 3 Der freigewählte Rechtsbeistand muss handlungsfähig sein und einen guten Leumund geniessen.
 
 Art.
@@ -402,10 +400,10 @@ Art.
 Haftüberprüfungverhandlung
 
 1 Die Fremdenpolizei und die inhaftierte Person müssen an der Haftüberprüfungsverhandlung teilnehmen.
-2 21 Die richterliche Behörde gibt der inhaftierten Person, deren Rechtsbeistand sowie der Fremdenpolizei Gelegenheit,
+2 23 Die richterliche Behörde gibt der inhaftierten Person, deren Rechtsbeistand sowie der Fremdenpolizei Gelegenheit,
 
 sich in rechtlicher und tatsächlicher Hinsicht zu äussern.
-3 22 Die richterliche Behörde entscheidet aufgrund der Akten und Vorbringen der Parteien. Sie kann ergänzende
+3 24 Die richterliche Behörde entscheidet aufgrund der Akten und Vorbringen der Parteien. Sie kann ergänzende
 
 Beweismassnahmen anordnen.
 Art.
@@ -414,7 +412,7 @@ Art.
 
 Entscheid und Eröffnung
 
-1 23 Die richterliche Behörde entscheidet in der Regel unmittelbar nach der mündlichen Verhandlung.
+1 25 Die richterliche Behörde entscheidet in der Regel unmittelbar nach der mündlichen Verhandlung.
 2 Der Entscheid wird nach Möglichkeit mündlich eröffnet und nachträglich in einer Amtssprache schriftlich und begründet
 
 zugestellt.
@@ -427,7 +425,7 @@ Art.
 
 Verlängerung der Ausschaffungshaft
 
-1 24 Kann die Ausschaffung nicht innerhalb der bewilligten Haftdauer vorgenommen werden, hat die Fremdenpolizei der
+1 26 Kann die Ausschaffung nicht innerhalb der bewilligten Haftdauer vorgenommen werden, hat die Fremdenpolizei der
 
 richterlichen Behörde rechtzeitig, mindestens aber fünf Arbeitstage vor Ablauf der Haft, ein Gesuch um Verlängerung der
 Haft einzureichen.
@@ -437,22 +435,22 @@ Protokoll, welches zusammen mit den Akten einzureichen ist.
 3 Über das Haftverlängerungsgesuch ist an einer mündlichen Verhandlung zu entscheiden. Die Vorschriften über die
 
 Haftüberprüfung gelten sinngemäss.
-
 Art.
 
-25 25
+25 27
 
 Haftentlassungsgesuch
 
 Haftentlassungsgesuche sind bei der Fremdenpolizei einzureichen. Diese überweist das Gesuch mit ihrer
 Stellungnahme unverzüglich der richterlichen Behörde zum Entscheid.
+
 Art.
 
 26
 
 Entscheid
 
-1 26 Die richterliche Behörde entscheidet innert acht Arbeitstagen nach Eingang des Gesuchs um Haftentlassung.
+1 28 Die richterliche Behörde entscheidet innert acht Arbeitstagen nach Eingang des Gesuchs um Haftentlassung.
 2 Für das Verfahren finden die Artikel 18–23 dieser Verordnung sinngemäss Anwendung.
 3 Bei einem negativen Entscheid ist die inhaftierte Person auf das Recht und die Voraussetzungen, ein weiteres
 
@@ -506,20 +504,20 @@ Art.
 
 Durchsuchung
 
-1 27 Beabsichtigt die Fremdenpolizei gestützt auf Artikel 14 Absatz 3 und 4 ANAG die Durchsuchung einer Wohnung
+1 29 Beabsichtigt die Fremdenpolizei gestützt auf Artikel 14 Absatz 3 und 4 ANAG 30 die Durchsuchung einer Wohnung
 
 oder anderer Räume, hat sie der richterlichen Behörde ein begründetes Gesuch samt Akten einzureichen.
-2 28 Die richterliche Behörde entscheidet in der Regel aufgrund der Akten. Sie kann ergänzende Beweismassnahmen
+2 31 Die richterliche Behörde entscheidet in der Regel aufgrund der Akten. Sie kann ergänzende Beweismassnahmen
 
 anordnen.
 Art.
 
-30 29
+30 32
 
 Meldepflicht der richterlichen Behörde
 
 Die richterliche Behörde stellt den Entscheid über die Haftüberprüfung, -verlängerung oder -entlassung der für den Wegoder Ausweisungsentscheid zuständigen Behörde sowie der nach Artikel 103 litera b des Bundesgesetzes über die
-Organisation der Bundesrechtspflege vom 16. Dezember 1943 30 zuständigen Bundesbehörde zu.
+Organisation der Bundesrechtspflege vom 16. Dezember 1943 33 zuständigen Bundesbehörde zu.
 Art.
 
 31
@@ -531,11 +529,11 @@ Vollzugskosten
 der Kanton.
 2 Die Ausschaffungskosten sind vom Ausländer selbst zu tragen und werden diesem von der kantonalen Fremdenpolizei
 
-auferlegt. Vorbehalten leibt der Bundesbeschluss vom 15. Juni 1909 betreffend die Übernahme der Kosten der
+auferlegt. Vorbehalten bleibt der Bundesbeschluss vom 15. Juni 1909 betreffend die Übernahme der Kosten der
 Ausschaffung mittelloser Ausländer durch den Bund.
 V.
 
-Rechtspflege 31
+Rechtspflege 34
 
 1.
 
@@ -543,21 +541,17 @@ VERWALTUNGSRECHTSPFLEGE
 
 Art.
 
-32
+32 35
 
 Rechtsmittel
-
 1. Allgemein
+
 1 Gegen Entscheide der Fremdenpolizei des Kantons Graubünden kann die betroffene Person unter Vorbehalt von
 
-Artikel 3 Absatz 3 Ziffer 6–12 dieser Verordnung innert 20 Tagen beim Justiz-, Polizei- und Sanitätsdepartement
-Beschwerde führen.
-2 Entscheide des Justiz-, Polizei- und Sanitätsdepartementes können mit Rekurs an das Verwaltungsgericht
+Artikel 3 Absatz 3 Ziffer 6–12 dieser Verordnung innert 30 Tagen beim Departement Beschwerde führen.
 
-weitergezogen werden.
-3
-
-32 Gegen die Anordnung der Meldepflicht sowie der Ein- oder Ausgrenzung kann der Betroffene innert 20 Tagen bei
+2 Entscheide des Departementes können mit Beschwerde an das Verwaltungsgericht weitergezogen werden.
+3 Gegen die Anordnung der Meldepflicht sowie der Ein- oder Ausgrenzung kann der Betroffene innert zehn Tagen bei
 
 der richterlichen Behörde Beschwerde führen.
 Art.
@@ -567,15 +561,15 @@ Art.
 
 2. Bei Haftfällen
 
-33 Gegen Verfügungen und Beschwerdeentscheide der Fremdenpolizei, die Disziplinarstrafen oder
+36 Gegen Verfügungen und Beschwerdeentscheide der Fremdenpolizei, die Disziplinarstrafen oder
 
 verfassungsmässige Rechte betreffen, kann die inhaftierte Person innert zehn Tagen bei der richterlichen Behörde
 Beschwerde führen.
 2
 
-34 Die richterliche Behörde ist nicht an die Beschwerdebegehren gebunden.
+37 Die richterliche Behörde ist nicht an die Beschwerdebegehren gebunden.
 
-3 Gegen Entscheide gestützt auf Artikel 47 Absatz 2bis AsylG 35 ist kein kantonales Rechtsmittel gegeben.
+3 Gegen Entscheide gestützt auf Artikel 47 Absatz 2bis AsylG 38 ist kein kantonales Rechtsmittel gegeben.
 
 Art.
 
@@ -585,30 +579,30 @@ Aufschiebende Wirkung
 
 Die Rechtsmittel haben keine aufschiebende Wirkung, sofern ihnen diese durch die jeweiligen Rechtsmittelinstanzen
 nicht ausdrücklich zuerkannt wird.
-Art.
+35 39
 
-35
+Art.
 
 Verfahrensvorschriften
 
 Soweit die vorliegende Verordnung keine besonderen Vorschriften enthält, finden vor allen Instanzen die Bestimmungen
-des Gesetzes über das Verfahren in Verwaltungs- und Verfassungssachen 36 sinngemäss Anwendung.
+des Verwaltungsrechtspflegegesetzes sinngemäss Anwendung.
 
 2.
 
 STRAFRECHTSPFLEGE
 
 Art.
+1
 
 36
 
 Strafverfolgung, Verzeigung
 
-37 Zur Beurteilung der Widerhandlungen gemäss Art. 23 sowie 23a ANAG sind die ordentlichen Gerichte zuständig.
-Die örtliche und sachliche Zuständigkeit richtet sich nach den Bestimmungen der Strafprozessordnung.
-1
+40 Zur Beurteilung der Widerhandlungen gemäss Art. 23 sowie 23a ANAG sind die ordentlichen Gerichte zuständig.
 
-2 .... 38
+Die örtliche und sachliche Zuständigkeit richtet sich nach den Bestimmungen der Strafprozessordnung.
+2 ... 41
 3 Die Mitarbeiterinnen und Mitarbeiter der Fremdenpolizei sind zur Strafanzeige verpflichtet, wenn sie bei ihrer Tätigkeit
 
 von Widerhandlungen gegen fremdenpolizeiliche Vorschriften Kenntnis erhalten.
@@ -621,19 +615,21 @@ Strafbestimmungen
 1 Widerhandlungen gegen diese Verordnung werden vom Amt für Polizeiwesen gemäss Artikel 23 Absatz 6 ANAG 3)
 
 geahndet.
-2 Unterlassungen oder Verfehlungen der fremdenpolizeilichen Organe werden vom Justiz-, Polizei- und
+2
 
-Sanitätsdepartement mit Busse bis 1000 Franken bestraft. Die Bussverfügung kann mit Rekurs an das
-Verwaltungsgericht weitergezogen werden.
+42 Unterlassungen oder Verfehlungen der fremdenpolizeilichen Organe werden vom Departement mit Busse bis 1000
+
+Franken bestraft. Die Bussverfügung kann mit Beschwerde an das Verwaltungsgericht weitergezogen werden.
+Übergangs- und Schlussbestimmungen 43
+
 VI.
 Art.
 
-Übergangs- und Schlussbestimmungen 39
 38
 
 Ausführungsbestimmungen
 
-Die Regierung erlässt die erforderlichen Ausführungsbestimmungen 40 .
+Die Regierung erlässt die erforderlichen Ausführungsbestimmungen 44 .
 Art.
 
 39
@@ -645,36 +641,38 @@ insbesondere:
 1.
 
 die Ausführungsbestimmungen zum Bundesgesetz vom 26. März 1931 über Aufenthalt und Niederlassung der
-Ausländer (ANAG) sowie zum Asylgesetz vom 5. Oktober 1989 41 ;
+Ausländer (ANAG) sowie zum Asylgesetz vom 5. Oktober 1989 45 ;
 
 2.
 
 die Ausführungsbestimmungen zum Bundesgesetz über Zwangsmassnahmen im Ausländerrecht vom 18. März
+1994 46 .
 
-1994 42 .
 Art.
 
-40 43
+40 47
 
 Änderung von Erlassen
 
-Die Verordnung über das Verwaltungsstrafverfahren (VStV) vom 28. Mai 1975 44 wird wie folgt geändert:
+Die Verordnung über das Verwaltungsstrafverfahren (VStV) vom 28. Mai 1975 48 wird wie folgt geändert:
 Art. 3 Abs. 1 Lit. a Ziff. 1
+
 Aufgehoben
 Art.
 
-41 45
+41 49
 
 Art.
 
-41a 46
+41a 50
 
 Hängige Verfahren
 
-1 Das Amt für Polizeiwesen Graubünden und das Justiz-, Polizei- und Sanitätsdepartement überweisen auf den Zeitpunkt
+1 Das Amt für Polizeiwesen Graubünden und das Justiz-, Polizei- und Sanitätsdepartement 51 überweisen auf den
 
-des In-Kraft-Tretens dieser Verordnung alle bei ihnen erstinstanzlich hängigen Fälle an das örtlich zuständige Gericht.
-2 Das Justiz-, Polizei- und Sanitätsdepartement beurteilt die im Zeitpunkt des In-Kraft-Tretens hängigen
+Zeitpunkt des In-Kraft-Tretens dieser Verordnung alle bei ihnen erstinstanzlich hängigen Fälle an das örtlich zuständige
+Gericht.
+2 Das Justiz-, Polizei- und Sanitätsdepartement 52 beurteilt die im Zeitpunkt des In-Kraft-Tretens hängigen
 
 Einsprachenverfahren gegen Strafmandate des Amtes für Polizeiwesen Graubünden nach dem bisherigen Recht.
 3 Die Zulässigkeit eines Rechtsmittels gegen Verfügungen, welche vor In-Kraft-Treten der Teilrevision angefochten
@@ -686,7 +684,7 @@ Art.
 
 Inkrafttreten
 
-Diese Vollziehungsverordnung wird von der Regierung in Kraft 47 gesetzt.
+Diese Vollziehungsverordnung wird von der Regierung in Kraft 53 gesetzt.
 Endnoten
 1
 
@@ -706,7 +704,8 @@ Fassung gemäss GRB vom 27. November 2002
 
 5
 
-Fassung gemäss GRB vom 5. Oktober 1999; siehe FN zu Art. 4
+Aufgehoben gemäss Verordnung über die Aufhebung und Anpassung grossrätlicher Erlasse im Zusammenhang mit
+der Reorganisation der kantonalen Verwaltung; AGS 2006, KA 4266; am 1. Januar 2007 in Kraft getreten
 
 6
 
@@ -714,15 +713,15 @@ Fassung gemäss GRB vom 5. Oktober 1999; siehe FN zu Art. 4
 
 7
 
-SR 142.20
+Fassung gemäss GRB vom 5. Oktober 1999; siehe FN zu Art. 4
 
 8
 
-Einfügung gemäss GRB vom 27. November 2002
+SR 142.20
 
 9
 
-SR 142.20
+Einfügung gemäss GRB vom 27. November 2002
 
 10
 
@@ -730,35 +729,36 @@ SR 142.20
 
 11
 
-Fassung gemäss GRB vom 27. November 2002
+SR 142.20
 
 12
 
-Noch nicht erlassen
+Aufgehoben gemäss Verordnung über die Aufhebung und Anpassung grossrätlicher Erlasse im Zusammenhang mit
+der Reorganisation der kantonalen Verwaltung; AGS 2006, KA 4266; am 1. Januar 2007 in Kraft getreten
 
 13
 
-SR 142.20
+Fassung gemäss GRB vom 27. November 2002
 
 14
 
-Einfügung gemäss GRB vom 27. November 2002
+Noch nicht erlassen
 
 15
 
-Einfügung gemäss GRB vom 27. November 2002
+SR 142.20
 
 16
 
-Fassung gemäss GRB vom 27. November 2002
+Einfügung gemäss GRB vom 27. November 2002
 
 17
 
-Fassung gemäss GRB vom 5. Oktober 1999; siehe FN zu Art. 4
+Einfügung gemäss GRB vom 27. November 2002
 
 18
 
-Fassung gemäss GRB vom 5. Oktober 1999; siehe FN zu Art. 4
+Fassung gemäss GRB vom 27. November 2002
 
 19
 
@@ -766,8 +766,7 @@ Fassung gemäss GRB vom 5. Oktober 1999; siehe FN zu Art. 4
 
 20
 
-Aufgehoben gemäss Art. 2 Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im
-Zusammenhang mit dem Erlass des Anwaltsgesetzes; am 1. Juli 2006 in Kraft getreten
+Fassung gemäss GRB vom 5. Oktober 1999; siehe FN zu Art. 4
 
 21
 
@@ -775,7 +774,8 @@ Fassung gemäss GRB vom 5. Oktober 1999; siehe FN zu Art. 4
 
 22
 
-Fassung gemäss GRB vom 5. Oktober 1999; siehe FN zu Art. 4
+Aufgehoben gemäss Art. 2 Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im
+Zusammenhang mit dem Erlass des Anwaltsgesetzes; am 1. Juli 2006 in Kraft getreten
 
 23
 
@@ -807,19 +807,19 @@ Fassung gemäss GRB vom 5. Oktober 1999; siehe FN zu Art. 4
 
 30
 
-SR 173.110
+SR 142.20
 
 31
 
-Fassung gemäss GRB vom 27. November 2002
+Fassung gemäss GRB vom 5. Oktober 1999; siehe FN zu Art. 4
 
 32
 
-Fassung gemäss GRB vom 27. November 2002
+Fassung gemäss GRB vom 5. Oktober 1999; siehe FN zu Art. 4
 
 33
 
-Fassung gemäss GRB vom 27. November 2002
+SR 173.110
 
 34
 
@@ -827,11 +827,12 @@ Fassung gemäss GRB vom 27. November 2002
 
 35
 
-SR 142.31
+Fassung gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang mit
+dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5019; am 1. Januar 2007 in Kraft getreten.
 
 36
 
-BR 370.500
+Fassung gemäss GRB vom 27. November 2002
 
 37
 
@@ -839,23 +840,25 @@ Fassung gemäss GRB vom 27. November 2002
 
 38
 
-Aufgehoben gemäss GRB vom 27. November 2002
+SR 142.31
 
 39
 
-Fassung gemäss GRB vom 27. November 2002
+Fassung gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang mit
+dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5019; am 1. Januar 2007 in Kraft getreten.
 
 40
 
-Noch nicht erlassen
+Fassung gemäss GRB vom 27. November 2002
 
 41
 
-Richtig: .... sowie zum Asylgesetz vom 5. Oktober 1979; AGS 1987, 1926
+Aufgehoben gemäss GRB vom 27. November 2002
 
 42
 
-AGS 1995, 3265
+Fassung gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang mit
+dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5020; am 1. Januar 2007 in Kraft getreten.
 
 43
 
@@ -863,17 +866,41 @@ Fassung gemäss GRB vom 27. November 2002
 
 44
 
-BR 350.490
+Noch nicht erlassen
 
 45
 
-Aufgehoben gemäss GRB vom 27. November 2002
+Richtig: .... sowie zum Asylgesetz vom 5. Oktober 1979; AGS 1987, 1926
 
 46
 
-Einfügung gemäss GRB vom 27. November 2002
+AGS 1995, 3265
 
 47
+
+Fassung gemäss GRB vom 27. November 2002
+
+48
+
+BR 350.490
+
+49
+
+Aufgehoben gemäss GRB vom 27. November 2002
+
+50
+
+Einfügung gemäss GRB vom 27. November 2002
+
+51
+
+Nunmehr Departement für Justiz, Sicherheit und Gesundheit
+
+52
+
+Nunmehr Departement für Justiz, Sicherheit und Gesundheit
+
+53
 
 Mit RB vom 3. Dezember 1996 auf den 1. Januar 1997 in Kraft getreten; im KA vom 13. Dezember 1996 publiziert; die
 Änderungen gemäss GRB vom 27 November 2002 treten auf den 1. August 2003 in Kraft.
