@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.112"
 title: "Verordnung über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft"
 lang: "de"
-version: "2005-04-01"
-source: "https://www.lexfind.ch/tolv/101088/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/101102/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19718"
 format: "pdf"
 ---
@@ -25,193 +25,45 @@ Art. 1
 Diese Verordnung enthält die Ausführungsvorschriften zum KLwG im Bereich Erhaltung der
 Lebensgrundlagen und der Kulturlandschaft.
 2. Landwirtschaftlicher Bodenschutz
-Art. 2
-1 Die Bodenschutzfachstelle kann die Umstellung der Bewirtschaftung auf Direktsaat- und
+Art. 2 [Fassung vom 18. 10. 2006]
+Grundsatz
+Das Amt für Landwirtschaft und Natur (LANAT) überwacht und beurteilt den Boden im Sinne der
+eidgenössischen Verordnung vom 1. Juli 1998 über Belastungen des Bodens (VBBo [SR 814.12]) und trifft
+die erforderlichen Vorsorgemassnahmen.
+Art. 2a [Eingefügt am 18. 10. 2006]
+Beiträge zur Umstellung der Bewirtschaftung
+1 Die Bodenschutzfachstelle kann die Umstellung der Bewirtschaftung auf standortangepasste und
 
-Streifenfrässaatverfahren sowie auf Direktmulchlegen durch Finanzhilfen fördern.
-2 Sie kann sich mit Vertrag verpflichten, Bewirtschafterinnen und Bewirtschaftern während fünf Jahren
+bodenschonende Anbauverfahren (wie Direktsaat- und Streifenfrässaatverfahren oder Direktmulchlegen)
+durch Finanzhilfen fördern.
+2 Sie kann sich vertraglich verpflichten, Bewirtschafterinnen und Bewirtschaftern während höchstens fünf
 
-Umstellungsbeiträge zu entrichten sowie die Kosten für die Vornahme der Erosions- und Nitratkontrollen
+Jahren Umstellungsbeiträge zu entrichten sowie die Kosten für die Vornahme der erforderlichen Kontrollen
 durch Dritte abzugelten.
 3 Die Umstellungsbeiträge betragen je Hektare und Jahr höchstens 600 Franken; sie sind nach Kultur und
 
-Anbauverfahren abgestuft auszurichten.
+Anbauverfahren abgestuft auszurichten. Der Ansatz wird um die Beiträge gekürzt, die der Bund
+gegebenenfalls für die gleichen Massnahmen auf derselben Fläche gleichzeitig ausgerichtet.
 4 Der Abschluss von Verträgen, mit welchen sich die Bodenschutzfachstelle zur Entrichtung von
 
 Umstellungsbeiträgen verpflichtet, erfolgt nach von ihr festzulegenden Prioritäten, wobei in erster Linie
 Betriebe berücksichtigt werden, die in einem besonders nitratbelasteten, verdichtungs- oder
-erosionsgefährdeten Gebiet oder im Einzugsgebiet einer Gundwasserschutzzone oder belasteter
+erosionsgefährdeten Gebiet oder im Einzugsgebiet einer Grundwasserschutzzone oder belasteter
 Oberflächengewässer liegen.
-5 Nach der fünfjährigen Umstellungsphase kann die Bodenschutzfachstelle zur Sicherstellung der
+Art. 2b [Eingefügt am 18. 10. 2006]
+Auszahlung
+1 Das LANAT richtet die Beiträge im Rahmen des genehmigten Kredits aus.
+2 Reicht der genehmigte Kredit nicht aus, werden zunächst jene Beiträge ausbezahlt, welche Flächen
 
-Nachhaltigkeit der Bodenfunktionen in den Gebieten nach Absatz 4 sowie zur Erfüllung der Anforderungen
-an die Wasserqualität im Rahmen eines fünfjährigen Anschlussvertrages weitere Beiträge ausrichten.
-Diese betragen je Hektare und Jahr höchstens 500 Franken.
-3. Umstellungsbeiträge
-Art. 3
-Beitragsvoraussetzungen
-1. Produktionsgrundsätze
-1 Gefördert wird die Umstellung eines landwirtschaftlichen Gewerbes auf biologischen Landbau nach den
+betreffen, für die bereits vertragliche Verpflichtungen bestehen.
+3 Muss bei der Ausrichtung der Umstellungsbeiträge unter den neu angemeldeten Flächen ausgewählt
 
-vom Bundesamt für Landwirtschaft anerkannten Regeln.
-2 Die Umstellung gilt als erfolgt, wenn die betroffenen Organisationen das Gewerbe als Kontrollbetrieb
+werden, sind die mit Bundesbeiträgen geförderten Flächen zu bevorzugen, soweit die Ausrichtung von
+Kantonsbeiträgen eine Voraussetzung zur Auslösung von Bundesbeiträgen darstellt.
+3. ... [Titel aufgehoben am 18. 10. 2006]
 
-anerkannt und die Ermächtigung erteilt haben, die Erzeugnisse unter der Kollektivmarke für Produkte aus
-biologischem Anbau in Verkehr zu bringen.
-3 Die in den nachfolgenden Bestimmungen genannten Beiträge werden je Bewirtschafterin oder
-
-Bewirtschafter und je Betrieb nur einmal ausgerichtet; mehrere von derselben Person bewirtschaftete
-Betriebe sowie Betriebsgemeinschaften gelten als ein Betrieb.
-Art. 4
-2. Beitragsberechtigung
-
-1 Beitragsberechtigt ist, wer
-
-a
-
-mit Wohnsitz im Kanton Bern auf eigene Rechnung und Gefahr ein eigenes oder gepachtetes,
-überwiegend im Kanton Bern gelegenes landwirtschaftliches Gewerbe zu Erwerbszwecken führt,
-
-b
-
-mindestens drei Hektaren landwirtschaftliche Nutzfläche bewirtschaftet [Fassung vom 27. 1.
-1999]und
-
-c
-
-sich mit seinem Betrieb spätestens im Jahre 1999 im ersten, von der betroffenen Bioorganisation
-anerkannten Umstellungsjahr befand. [Eingefügt am 2. 2. 2000]
-
-2 Der Beitrag wird nach den Artikeln 22 und 23 der eidgenössischen Verordnung vom 7. Dezember 1998
-
-über die Direktzahlungen an die Landwirtschaft [SR 910.13] (Direktzahlungsverordnung, DZV) gekürzt,
-wenn das Einkommen oder Vermögen beziehungsweise der Gewinn oder das Kapital der
-Beitragsempfängerin oder des Beitragsempfängers die dort festgelegten Grenzen übersteigt. [Fassung
-vom 27. 1. 1999]
-3 Für Gewerbe, die unter der Verwaltung eines Gemeinwesens bewirtschaftet werden, wird kein Beitrag
-
-ausgerichtet.
-Art. 5
-3. Beitragsberechtigte Nutzfläche
-1 Die beitragsberechtigte Nutzfläche umfasst die eigene und die vertraglich gesicherte landwirtschaftliche
-
-Nutzfläche.
-2 Als vertraglich gesichert gilt Land, wenn es
-
-a
-
-gemäss schriftlicher Vereinbarung für mindestens sechs Jahre seit Beginn der Umstellung für die
-Bewirtschaftung zur Verfügung steht oder
-
-b
-
-zwischen Beginn und Abschluss der Umstellung gemäss schriftlicher Vereinbarung für
-mindestens sechs Jahre für die Bewirtschaftung verfügbar gemacht wird.
-
-3 Als Spezialkulturen gelten Obst-, Gemüse-, Beeren-, Kräuter- und Rebkulturen.
-
-Art. 6
-Beitrag für die Nutzfläche
-1 Für die im Kanton Bern bewirtschaftete Nutzfläche kann ein Beitrag nach folgenden Ansätzen gewährt
-
-werden:
-a
-
-800 Franken je Hektare offene Ackerfläche (Halm- oder Blattfrüchte, Buntbrache, einjährige
-nachwachsende Rohstoffe usw.);
-
-b
-
-500 Franken je Hektare Futterbaufläche (Naturwiesen, Kunstwiesen, Silomais), Grünbrache und
-mehrjährige nachwachsende Rohstoffe;
-
-c
-
-200 Franken je Hektare für Weideflächen (Dauerweiden), Hecken und Feldgehölze sowie für
-Streuefläche; [Fassung vom 27. 1. 1999]
-
-d
-
-3000 Franken je Hektare Bewirtschaftungsfläche mit Spezialkulturen.
-
-2 Massgebend ist die Kulturfläche am Stichtag des ersten Umstellungsjahres; später verfügbar gemachte
-
-Kulturflächen sind zusätzlich anrechenbar, wenn sie vor Abschluss der Umstellung vertraglich gesichert
-wurden.
-3 Umfasst ein Betrieb Flächen mit verschiedenen Ansätzen, gilt für jeden Flächenanteil der entsprechende
-
-Ansatz; für die Beitragsberechnung werden die Flächen mit den höchsten Ansätzen vorweg berücksichtigt.
-4 Der Beitrag für die Nutzfläche kann für höchstens 20 Hektaren bezogen werden.
-
-Art. 7 [Fassung vom 27. 1. 1999]
-Beitrag für Strukturkosten
-Als Beitrag für Strukturkosten können 3000 Franken je Betrieb mit einer landwirtschaftlichen Nutzfläche
-von drei und mehr Hektaren gewährt werden.
-Art. 8
-Vorschuss
-
-1 Wer die Umstellung eingeleitet hat, kann bei der Abteilung Direktzahlungen und Rebbau (ADR) die
-
-Ausrichtung eines Vorschusses beantragen. [Fassung vom 27. 1. 1999]
-2 Der Vorschuss beträgt die Hälfte des voraussichtlichen Kantonsbeitrages.
-3 Ein Vorschuss kann beansprucht werden, wenn die Betriebsleiterin oder der Betriebsleiter den Ausweis
-
-der betroffenen Organisation für Umstellungsbetriebe erhalten hat.
-Art. 9
-Verfahren
-1 Beitrags- und Vorschussgesuch sind bei der ADR [Fassung vom 27. 1. 1999] einzureichen.
-2 Dem Gesuch sind folgende Unterlagen beizulegen:
-
-a
-
-der Annerkennungsausweis der betroffenen Organisation,
-
-b
-
-ein Auszug aus dem Kontrollbericht der Vereinigung schweizerischer biologischer LandbauOrganisationen, des Forschungsinstituts für biologischen Landbau oder einer andern von der
-ADR [Fassung vom 27. 1. 1999] anerkannten vergleichbaren Kontrollorganisation für das
-betreffende Jahr und
-
-c
-
-Angaben über zugepachtetes Kulturland (Ausdehnung, Bewirtschaftungsart, Restdauer der
-Pachtverträge, Eigentümerin oder Eigentümer des Pachtlandes).
-
-Art. 10
-Kontrolle
-1 Die ADR [Fassung vom 27. 1. 1999] ist ermächtigt, jederzeit zu überprüfen, ob die
-
-Beitragsvoraussetzungen noch erfüllt sind, nachdem ein Kantonsbeitrag oder Vorschuss ausgerichtet
-worden ist.
-2 Sie kann Dritte mit Kontrollaufgaben und Abklärungen beauftragen.
-3 Auf Verlangen ist der ADR [Fassung vom 27. 1. 1999] und ihren Beauftragten Einblick in die betrieblichen
-
-Unterlagen zu gewähren.
-Art. 11
-Rückforderung
-1 Die ADR [Fassung vom 27. 1. 1999] fordert Beiträge und Vorschüsse ganz oder teilweise zurück,
-
-a
-
-soweit sie zu Unrecht bezogen wurden;
-
-b
-
-wenn die Umstellung nicht innert fünf Jahren seit Bezug des Vorschusses abgeschlossen ist;
-
-c
-
-wenn der überwiegende Teil der beitragsberechtigten Nutzfläche vor Ablauf von zehn Jahren seit
-Beginn der Umstellung wieder aufgegeben wird oder
-
-d
-
-wenn der biologische Landbau vor Ablauf von zehn Jahren seit Beginn der Umstellung wieder
-aufgegeben wird.
-
-2 Rückerstattungspflichtig sind die Beitragsempfängerinnen und Beitragsempfänger.
-3 In Härtefällen kann ganz oder teilweise auf eine Rückforderung verzichtet werden.
-
+Art. 3 bis 11
+... [Aufgehoben am 18. 10. 2006]
 4. Ökologische Ausgleichsmassnahmen [Titel Fassung vom 12. 9. 2001]
 4.1 Vernetzungsbeiträge für ökologische Ausgleichsflächen und -objekte [Titel Fassung vom 3. 9.
 2003]
@@ -221,15 +73,17 @@ Grundsatz
 1 Der Kanton kann Bewirtschafterinnen und Bewirtschafter von ökologischen Ausgleichsflächen und -
 
 objekten, die in einem genehmigten Vernetzungsprojekt als beitragsberechtigtes Element dargestellt oder
-beschrieben sind, mit Beiträgen unterstützen.
+beschrieben sind, mit Beiträgen unterstützen, soweit diese eine Voraussetzung zur Auslösung von
+Bundesbeiträgen darstellen. [Fassung vom 18. 10. 2006]
 2 Die Beiträge werden nur an Bewirtschafterinnen und Bewirtschafter ausgerichtet, die Anspruch auf
 
-Direktzahlungen nach der DZV haben.
-
+Direktzahlungen nach der eidgenössischen Verordnung vom 7. Dezember 1998 über Direktzahlungen an
+die Landwirtschaft (Direktzahlungsverordnung, DZV [SR 910.13]) [Fassung vom 18. 10. 2006] haben.
 Art. 13 [Fassung vom 3. 9. 2003]
 Beitragsberechtigte Flächen und Objekte
 Beitragsberechtigt sind ökologische Ausgleichsflächen und -objekte nach dem Anhang Ziffer 3.1 der DZV
 [SR 910.13], sofern sie
+
 a
 
 der landwirtschaftlichen Nutzfläche angehören,
@@ -282,6 +136,7 @@ Art. 15 [Fassung vom 3. 9. 2003]
 1 Im Vernetzungsprojekt sind die besonderen Bewirtschaftungsregeln aufzuführen, die zur Förderung der
 
 im Vernetzungsprojekt bezeichneten Tier- und Pflanzenarten notwendig sind.
+
 2 Soweit dies den Zielsetzungen nach Artikel 14 oder anderen übergeordneten Zielen nicht widerspricht,
 
 sind die Flächen und Objekte vorzugsweise entlang von Gewässern, Waldrändern oder zur Erweiterung
@@ -298,15 +153,16 @@ betroffenen Bewirtschafterinnen und Bewirtschafter und der Öffentlichkeit.
 Konzepte abzustimmen.
 3 Die Fachstelle für ökologischen Ausgleich in der Landwirtschaft (FöA) kann formale Vorgaben machen
 
-zur Art der Datenerfassung, sofern dies für den effizienten Vollzug notwendig ist; die digitale Erhebung von
-Raumdaten ist nicht erforderlich.
+zur Art der Datenerfassung, sofern dies für den effizienten Vollzug notwendig ist. [Fassung vom 18. 10.
+2006]
+
 Art. 16 [Fassung vom 3. 9. 2003]
 4. Genehmigung und Umsetzung
+1 Die Trägerschaft reicht das Vernetzungsprojekt dem Amt für Gemeinden und Raumordnung (AGR)
 
-1 Die Trägerschaft reicht das Vernetzungsprojekt dem Amt für Gemeinden und Raumordnung (AGR) bis
-
-spätestens Ende Juni des Jahres, für welches erstmals Vernetzungsbeiträge beantragt werden sollen, zur
-Genehmigung ein.
+sowohl in Papierform als auch elektronisch gemäss den Vorgaben der FöA bis spätestens Ende
+Dezember vor dem Kalenderjahr, für welches erstmals Vernetzungsbeiträge beantragt werden sollen, zur
+Genehmigung ein. [Fassung vom 18. 10. 2006]
 2 Das AGR genehmigt das Vernetzungsprojekt, sofern alle Voraussetzungen erfüllt sind. Es konsultiert
 
 vorgängig die vom Vollzug direkt betroffenen kantonalen Fachstellen.
@@ -317,8 +173,9 @@ Art. 17 [Fassung vom 3. 9. 2003]
 5. Projektdauer und Überprüfung
 1 Das Vernetzungsprojekt ist auf sechs Kalenderjahre anzulegen; vor Ablauf dieser Frist überprüft die FöA
 
-gestützt auf einen Bericht der Trägerschaft den Stand der Umsetzung und nimmt zusammen mit der
-Trägerschaft und dem AGR eine Standortbestimmung vor.
+oder eine vom LANAT beigezogene und gemäss Artikel 17a anerkannte Fachorganisation [Fassung vom
+18. 10. 2006] gestützt auf einen Bericht der Trägerschaft den Stand der Umsetzung und nimmt zusammen
+mit der Trägerschaft und dem AGR eine Standortbestimmung vor.
 2 Zeigt sich, dass die Umsetzungsziele nicht erreichbar sind, so ändert die Trägerschaft unter Vorbehalt
 
 der Genehmigung durch das AGR das Vernetzungsprojekt auf Ende des sechsten Kalenderjahres ab oder
@@ -330,10 +187,20 @@ seiner ursprünglichen oder abgeänderten Form weiter. Die Absätze 1 und 2 gelt
 4 Geringfügige Änderungen des Vernetzungsprojekts kann das AGR jederzeit genehmigen; Artikel 19
 
 Absatz 4 bleibt vorbehalten.
-5 Die FöA oder das AGR kann der Trägerschaft empfehlen, eine geringfügige Änderung des
+5 Die FöA, die vom LANAT beigezogene Fachorganisation oder das AGR kann der Trägerschaft
 
-Vernetzungsprojekts während der sechsjährigen Projektdauer gemäss den Absätzen 1 und 3
-vorzunehmen, wenn dadurch die Umsetzung besser gewährleistet ist.
+empfehlen, geringfügige Änderungen des Vernetzungsprojekts während der sechsjährigen Projektdauer
+gemäss den Absätzen 1 und 3 vorzunehmen, wenn dadurch die Umsetzung besser gewährleistet ist.
+[Fassung vom 18. 10. 2006]
+
+Art. 17a [Eingefügt am 18. 10. 2006]
+Anerkennung von Fachorganisationen
+1 Das LANAT kann geeignete Fachorganisationen anerkennen, die im Bereich der Öko-Qualität nach EN
+
+45004 bzw. ISO/IEC 17020 akkreditiert sind oder vergleichbare Anforderungen erfüllen.
+2 Es beaufsichtigt die von ihm gemäss Artikel 17 Absätze 1 und 5 beigezogenen Fachorganisationen und
+
+empfiehlt allfällige Weiterbildungsmassnahmen.
 Art. 18 [Fassung vom 3. 9. 2003]
 Beitragshöhe
 1 Der Vernetzungsbeitrag beträgt 5 Franken je Are geförderter Fläche und je geförderten Baum; darin ist
@@ -351,9 +218,10 @@ mindestens sechs Jahren nach den Vorgaben des Vernetzungsprojekts und den Beding
 2 Nach Ablauf von sechs Jahren können die Bewirtschafterinnen und Bewirtschafter jedes Jahr neu
 
 entscheiden, ob die Fläche oder das Objekt noch als Vernetzungselement bewirtschaftet werden soll.
-3 Wollen die Bewirtschafterinnen und Bewirtschafter keine Vernetzungsbeiträge mehr beziehen, teilen sie
+3 Wollen Bewirtschafterinnen und Bewirtschafter Flächen oder Objekte nicht mehr als
 
-dies der FöA mit, welche die Information an die Trägerschaft weiterleitet.
+Vernetzungselemente bewirtschaften, teilen sie dies der Trägerschaft mit, damit die Mutation in der
+Agrardatenbank LANAT erfasst werden kann. [Fassung vom 18. 10. 2006]
 4 Die Bewirtschafterinnen und Bewirtschafter sind auf jeden Fall berechtigt, ihre Flächen und Objekte
 
 während der Projektdauer gemäss Artikel 17 Absätze 1 und 3 nach den zu Beginn dieser Dauer
@@ -362,9 +230,11 @@ Absatz 2 abgeändert, so können die Bewirtschafterinnen und Bewirtschafter die 
 oder auf die Vernetzungsbeiträge verzichten.
 Art. 20 [Fassung vom 3. 9. 2003]
 Gesuch
-1 Die Bewirtschafterinnen und Bewirtschafter haben der Trägerschaft bis zum 31. Juli des Jahres, für
+1 Die Bewirtschafterinnen und Bewirtschafter haben der Trägerschaft bis zum 30. April [Fassung vom 18.
 
-welches der Vernetzungsbeitrag erstmals beantragt wird, ein Beitragsgesuch einzureichen.
+10. 2006] des Jahres, für welches der Vernetzungsbeitrag erstmals beantragt wird, ein Beitragsgesuch
+
+einzureichen.
 2 Die Trägerschaft gibt den Bewirtschafterinnen und Bewirtschaftern rechtzeitig bekannt, unter welchen
 
 Voraussetzungen sie Vernetzungsbeiträge beziehen können, und stellt ihnen die Anmeldeformulare zur
@@ -381,31 +251,31 @@ einen Beschrieb der Flächen und Objekte, für welche der Vernetzungsbeitrag bea
 
 c
 
-einen Beschrieb, wie die Flächen und Objekte bewirtschaftet werden sollen,
+einen Beschrieb, wie die Flächen und Objekte bewirtschaftet werden sollen.
 
 d
 
-die Angabe, ob für die Flächen und Objekte gleichzeitig Qualitätsbeiträge gemäss den Artikeln
-20a ff. bezogen werden.
+... [Aufgehoben am 18. 10. 2006]
 
-4 Die Trägerschaft bestätigt schriftlich, dass die Flächen und Objekte Bestandteil des Vernetzungsprojekts
+4 Die Trägerschaft überprüft die Anmeldungen, erfasst die angemeldeten Flächen und Objekte gemäss
 
-sind und die angegebene Bewirtschaftungsweise den Vorgaben des Vernetzungsprojekts entspricht, und
-leitet die Gesuche zusammen mit einem Übersichtsplan, auf dem die angegebenen Flächen und Objekte
-gekennzeichnet sind, bis Ende August an die FöA weiter.
+Absatz 3 Buchstabe b in der Agrardatenbank LANAT und bestätigt dem LANAT damit, welche Flächen
+und Objekte Bestandteil des Vernetzungsprojekts sind. [Fassung vom 18. 10. 2006]
 5 Die FöA genehmigt die eingereichten Gesuche. Die Genehmigung beinhaltet die Festlegung von
 
-Nutzungsvorschriften im Sinne von Artikel 45 Absatz 3bis DZV [SR 910.13], sofern das Gesuch eine
+Nutzungsvorschriften im Sinne von Artikel 45 Absatz 3 bis DZV [SR 910.13], sofern das Gesuch eine
 entsprechende, genügend bestimmte Bewirtschaftungsregel enthält.
 4.2 Qualitätsbeiträge für ökologische Ausgleichsflächen und -objekte [Titel eingefügt am 12. 9. 2001]
-Art. 20a [Eingefügt am 12. 9. 2001]
+Art. 20a [Fassung vom 18. 10. 2006]
 Grundsatz
-Der Kanton kann Bewirtschafterinnen und Bewirtschafter von ökologischen Ausgleichsflächen und objekten besonderer biologischer Qualität mit Beiträgen unterstützen.
+Der Kanton kann Bewirtschafterinnen und Bewirtschafter von ökologischen Ausgleichsflächen und objekten besonderer biologischer Qualität mit Beiträgen unterstützen, soweit diese eine Voraussetzung zur
+Auslösung von Bundesbeiträgen darstellen.
 Art. 20b [Eingefügt am 12. 9. 2001]
 Beitragsberechtigung
 Die Beiträge werden nur an Bewirtschafterinnen und Bewirtschafter ausgerichtet, die Anspruch auf
 Direktzahlungen nach der DZV haben.
 Art. 20c [Fassung vom 3. 9. 2003]
+
 Beitragsberechtigte Flächen und Objekte
 Beitragsberechtigt sind extensiv genutzte Wiesen, wenig intensiv genutzte Wiesen, Streueflächen,
 Hecken, Feld- und Ufergehölze sowie Hochstamm-Feldobstbäume im Sinne von Artikel 40 DZV [SR
@@ -460,27 +330,30 @@ Qualitätsbescheinigung und Gesuch [Fassung vom 3. 9. 2003 ]
 1 Die Bewirtschafterin oder der Bewirtschafter hat die Qualitätsbeiträge jährlich durch Angabe der Flächen
 
 und Objekte auf der Erhebungskarte zu beantragen.
-2 Erstmalig ist bis zum 31. Juli ein besonderes Beitragsgesuch zu stellen. Das Gesuch ist bei einer
+2 Erstmalig ist bis zum 28. Februar des Kalenderjahres, für welches ein Beitrag beansprucht wird, ein
 
-anerkannten Fachperson oder Fachorganisation zuhanden der ADR einzureichen. Es hat zu enthalten
+Beitragsgesuch bei einer gemäss Artikel 20l Absatz 2 akkreditierten Kontrollorganisation zuhanden des
+LANAT einzureichen. Es hat zu enthalten [Fassung vom 18. 10. 2006]
 a
 
 ein von der Bewirtschafterin oder dem Bewirtschafter unterzeichnetes Anmeldeformular,
 
 b
 
-einen Übersichtsplan im Massstab 1:5'000, auf dem die Flächen und Objekte von besonderer
-Qualität gemäss den Technischen Ausführungsbestimmungen des BLW vom 1. Mai 2001 zum
-Anhang 1 der ÖQV [SR 910.14] gekennzeichnet sind,
+einen Übersichtsplan im Massstab 1:5000 oder das Kartenblatt der Raumdatenerhebung, auf
+dem die Flächen und Objekte von besonderer Qualität gemäss den Technischen
+Ausführungsbestimmungen des BLW vom 1. Mai 2001 zum Anhang 1 der ÖQV gekennzeichnet
+sind, [Fassung vom 18. 10. 2006]
 
 c
 
 eine Qualitätsbescheinigung.
 
-3 Die Qualitätsbescheinigung wird von einer anerkannten Fachperson oder Fachorganisation erteilt. Mit
+3 Die Qualitätsbescheinigung wird von einer akkreditierten Kontrollorganisation [Fassung vom 18. 10. 2006]
 
-dieser Bescheinigung wird bestätigt, dass die Anforderungen an die biologische Qualität nach Artikel 20d
-erfüllt sind.
+erteilt. Mit dieser Bescheinigung wird bestätigt, dass die Anforderungen an die biologische Qualität nach
+
+Artikel 20d erfüllt sind.
 4.3 Fachstelle, Kontrolle und Beitragszahlung [Titel eingefügt am 3. 9. 2003]
 Art. 20i [Fassung vom 3. 9. 2003]
 Fachstelle für ökologischen Ausgleich in der Landwirtschaft (FöA)
@@ -491,31 +364,26 @@ Naturschutzinspektorat (NSI) zuständig.
 2 Die FöA und das NSI stimmen den Vollzug im Bereich ökologischer Ausgleichsmassnahmen
 
 aufeinander ab.
-Art. 20k [Fassung vom 3. 9. 2003]
-Anerkennung von Fachpersonen
-1 Die FöA kann geeignete Fachpersonen und Fachorganisationen anerkennen (Art. 20h Abs. 3 und 20l
+Art. 20k
+... [Aufgehoben am 18. 10. 2006]
+Art. 20l [Fassung vom 18. 10. 2006]
+Kontrollen in den Betrieben
+1 Das LANAT ist verantwortlich für die Durchführung der öffentlich-rechtlichen Kontrollen gemäss Artikel
 
-Abs. 2).
-2 Sie beaufsichtigt die anerkannten Fachpersonen und Fachorganisationen und empfiehlt allfällige
+12 ÖQV.
+2 Es zieht für die Kontrollen gemäss Absatz 1 Kontrollorganisationen bei, die im Bereich der biologischen
 
-Weiterbildungsmassnahmen.
-Art. 20l [Fassung vom 3. 9. 2003]
-Kontrolle
-1 Die FöA überprüft mindestens einmal während der Verpflichtungsdauer von sechs Jahren, ob die
+Qualität nach EN 45004 bzw. ISO/IEC 17020 akkreditiert sind.
+3 Es sorgt für die Koordination der Kontrollen gemäss Absatz 1 mit anderen im Betrieb durchgeführten
 
-Beitragsvoraussetzungen noch erfüllt sind; Unregelmässigkeiten meldet sie der ADR.
-2 Sie kann anerkannte Fachpersonen und Fachorganisationen für die Kontrollaufgaben beiziehen und
+öffentlich-rechtlichen Kontrollen. Es setzt wenn möglich Kontrollorganisationen ein, die für die
+Kontrolltätigkeit in Landwirtschaftsbetrieben bereits einen Leistungsvertrag haben.
+4 Erhält die Trägerschaft Kenntnis von der Nichteinhaltung von Bewirtschaftungsregeln, die für die
 
-achtet auf die Koordination mit anderen auf dem Betrieb durchgeführten Kontrollen.
-3 Erhält die Trägerschaft Kenntnis von der Nichteinhaltung von Bewirtschaftungsregeln, die für die
-
-Vernetzungsflächen und -objekte gelten, so meldet sie dies der FöA.
+Vernetzungsflächen und -objekte gelten, so meldet sie dies der FöA. [Entspricht dem bisherigen Absatz 3]
 Art. 20m [Fassung vom 3. 9. 2003]
 Auszahlung
-
-1 Die ADR richtet die Beiträge im Rahmen des Budgets des Amtes für Landwirtschaft und Natur (LANAT)
-
-[Fassung vom 22. 10. 2003] aus.
+1 Das LANAT richtet die Beiträge im Rahmen des genehmigten Kredits aus. [Fassung vom 18. 10. 2006]
 2 Reicht der genehmigte Kredit nicht aus, so werden zunächst jene Beiträge ausbezahlt, welche bereits im
 
 Vorjahr geförderte Flächen und Objekte betreffen.
@@ -530,9 +398,9 @@ Streueflächen, Hecken sowie Feld- und Ufergehölze entsprechend dem Eingang der
 bevorzugen.
 Art. 20n [Eingefügt am 3. 9. 2003]
 Kürzung, Verweigerung, Rückforderung
-1 Die ADR kann die Beiträge kürzen, verweigern oder zurückfordern, wenn die Voraussetzungen von
+1 Das LANAT [Fassung vom 18. 10. 2006] kann die Beiträge kürzen, verweigern oder zurückfordern, wenn
 
-Artikel 14 ÖQV [SR 910.14] erfüllt sind.
+die Voraussetzungen von Artikel 14 ÖQV [SR 910.14] erfüllt sind.
 2 Können die zeitlichen Bedingungen aufgrund eines Bewirtschafterwechsels nicht eingehalten werden,
 
 werden keine Beiträge zurückgefordert.
@@ -545,75 +413,73 @@ Leistungen werden nicht zurückgefordert.
 Vernetzungsbeiträge, werden Beiträge für bereits erbrachte Leistungen nicht zurückgefordert.
 5 Sofern die Trägerschaft die Einhaltung klarer Vorgaben des Vernetzungsprojekts fälschlicherweise
 
-bestätigt hat (Art. 20 Abs. 4), kann die ADR die zuviel ausgezahlten Beiträge von ihr zurückfordern.
+bestätigt hat (Art. 20 Abs. 4), kann das LANAT [Fassung vom 18. 10. 2006] die zuviel ausgezahlten Beiträge
+von ihr zurückfordern.
+
 5. Landwirtschaftlicher Pflanzenschutz
 Art. 21
-Fachstelle für Pflanzenschutz
-1 Der Fachstelle für Pflanzenschutz obliegt der Vollzug der Bundesgesetzgebung über den
+Grundsatz, Fachstelle für Pflanzenschutz [Fassung vom 18. 10. 2006]
+1 Zum Schutz der landwirtschaftlichen Kulturpflanzen und der landwirtschaftlich genutzten Flächen vor
 
-landwirtschaftlichen Pflanzenschutz, soweit diese und die übrige besondere Gesetzgebung keine
-abweichende Regelung treffen.
-2 Sie erfüllt ihre Aufgaben in enger Zusammenarbeit mit der Fachstelle für Obst und Beeren, der ADR und
-
-den landwirtschaftlichen Bildungs- und Beratungszentren. [Fassung vom 27. 1. 1999]
+Schadorganismen unterhält das LANAT eine Fachstelle für Pflanzenschutz, welche zweckmässige und
+umweltschonende Vorsorge- und Bekämpfungsmassnahmen nach der eidgenössischen Verordnung vom
+28. Februar 2001 über Pflanzenschutz (Pflanzenschutzverordnung, PSV [SR 916.20]) durchführt. [Fassung
+vom 18. 10. 2006]
+2 ... [Aufgehoben am 18. 10. 2006]
 3 Das LANAT [Fassung vom 22. 10. 2003] kann für einzelne Aufgaben weitere Personen und
 
 Organisationen heranziehen und diese abgelten.
-4 Für die Überwachung des Gesundheitszustandes der Kulturen dürfen die Mitarbeiterinnen und
+4 Zur Überwachung des Gesundheitszustandes der Kulturpflanzen bzw. der Gefährdungslage der
 
-Mitarbeiter der Fachstelle für Pflanzenschutz Felder und Äcker jederzeit ohne Anmeldung betreten.
+landwirtschaftlich genutzten Flächen sind die Mitarbeiterinnen und Mitarbeiter des LANAT befugt,
+Grundstücke jederzeit ohne Anmeldung zu betreten. [Fassung vom 18. 10. 2006]
 Art. 22
 Meldepflicht
 Bewirtschafterinnen und Bewirtschafter, welche auf ihren oder angrenzenden Grundstücken besonders
 gefährliche Schadorganismen feststellen, die nach den Vorschriften des Bundes oder des Kantons
 meldepflichtig sind, haben unverzüglich die Fachstelle für Pflanzenschutz, die Fachstelle für Obst und
-Beeren oder das nächstgelegene landwirtschaftliche Bildungs- und Beratungszentrum [Fassung vom 27. 1.
-1999] zu benachrichtigen.
-Art. 22a [Eingefügt am 3. 9. 2003]
-Problempflanzen
+Beeren oder das INFORAMA [Fassung vom 18. 10. 2006] zu benachrichtigen.
+Art. 22a [Fassung vom 18. 10. 2006]
+Schadorganismen
 1. Begriff
-1 Als Problempflanzen gelten Pflanzen, die sich über grosse Distanzen hinweg rasch und stark
+1 Als Schadorganismen im Sinne dieser Verordnung gelten Arten, Stämme oder Biotypen von Pflanzen,
 
-ausbreiten, dabei landwirtschaftliche oder gärtnerische Kulturen bedrohen und schwierig zu bekämpfen
-sind.
-2 Kulturen gelten als bedroht, wenn eine starke Ausbreitung der Problempflanze über grosse Distanzen
+Tieren oder Krankheitserregern, die landwirtschaftliche Kulturpflanzen bedrohen und schwierig zu
+bekämpfen sind.
+2 Landwirtschaftliche Kulturpflanzen gelten als bedroht, wenn eine starke Ausbreitung der
 
-hinweg wahrscheinlich ist und
+Schadorganismen über grosse Distanzen hinweg wahrscheinlich ist und dabei
 a
 
-dabei Kulturpflanzen in erheblichem Umfang verdrängt würden oder
+der Pflanzenbestand in erheblichem Umfang verdrängt würde oder
 
 b
 
-die Kulturen, wären sie von der Pflanze stark befallen, eine Gefahr für Tiere oder Menschen
-darstellten.
+der befallene Pflanzenbestand eine Gefahr für Menschen oder Tiere darstellen würde.
 
 Art. 22b [Eingefügt am 3. 9. 2003]
 2. Obligatorische Bekämpfungsmassnahmen
-1 Die Fachstelle für Pflanzenschutz kann die Bekämpfung von bestimmten Problempflanzen auf Parzellen,
+1 Die Fachstelle für Pflanzenschutz kann die Bekämpfung von bestimmten Schadorganismen [Fassung
 
-von denen eine Bedrohung im Sinne von Artikel 22a ausgeht, obligatorisch erklären.
+vom 18. 10. 2006] auf Parzellen, von denen eine Bedrohung im Sinne von Artikel 22a ausgeht, obligatorisch
+
+erklären.
 2 Die Bewirtschafterinnen und Bewirtschafter von Parzellen, die vom Obligatorium nach Absatz 1 erfasst
 
-sind, müssen die entsprechenden Pflanzen entfernen und vernichten; falls die Parzelle nicht bewirtschaftet
-wird, sind diese Massnahmen von den Eigentümerinnen und Eigentümern zu treffen.
+sind, müssen die entsprechenden Schadorganismen [Fassung vom 18. 10. 2006] entfernen und vernichten;
+falls die Parzelle nicht bewirtschaftet wird, sind diese Massnahmen von den Eigentümerinnen und
+Eigentümern zu treffen.
 3 Die Fachstelle für Pflanzenschutz setzt dafür eine angemessene Frist.
 4 Gelten für die betroffenen Parzellen Bewirtschaftungsregeln nach der Landwirtschaftsgesetzgebung, so
 
 sind diese einzuhalten.
 Art. 23
-Fachbewilligung
-1 Die Kurse und die Prüfung für die Erlangung der Fachbewilligung nach der eidgenössischen Verordnung
-
-vom 16. April 1993 über die Fachbewilligung für die Verwendung von Pflanzenbehandlungsmitteln in der
-Landwirtschaft (VFBL) können zur Durchführung an die landwirtschaftlichen Bildungs- und
-Beratungszentren [Fassung vom 27. 1. 1999] oder an Dritte übertragen werden.
-2 Die Fachstelle für Pflanzenschutz ist mit der Überwachung betraut und erteilt die Fachbewilligung.
-
+... [Aufgehoben am 18. 10. 2006]
 Art. 24
 Kantonsbeiträge
 1. Als Voraussetzung von Bundesbeiträgen
 Werden Bundesbeiträge nur unter der Bedingung von Kantonsbeiträgen erbracht, so kann der Kanton die
+
 von der Bundesgesetzgebung verlangten Mindestleistungen gewähren.
 Art. 25
 3. Beiträge an die Prävention und Bekämpfung von Schadorganismen [Fassung vom 12. 9. 2001]
@@ -643,69 +509,78 @@ Art. 26
 1 Beitragsgesuche sind vor Durchführung der Massnahme bei der Fachstelle für Pflanzenschutz
 
 einzureichen.
-2 Diese oder gegebenenfalls die übergeordnete finanzkompetente Behörde sichert nach Prüfung aller
-
-Voraussetzungen den Kantonsbeitrag zu.
+2 ... [Aufgehoben am 18. 10. 2006]
 3 Das Gesuch um Abfindung nach Artikel 25 Absatz 3 ist sofort nach Feststellung des Schadens,
 
 spätestens aber innert Jahresfrist seit Durchführung der schädigenden Massnahme einzureichen und zu
 begründen.
+Art. 26a [Eingefügt am 18. 10. 2006]
+4. Auszahlung
+1 Das LANAT richtet die Beiträge nach den Artikeln 24 und 25 im Rahmen des genehmigten Kredits aus.
+2 Reicht der genehmigte Kredit nicht aus, sind die mit Bundesbeiträgen geförderten Flächen und
 
+Gegenstände zu bevorzugen, soweit die Ausrichtung von Kantonsbeiträgen eine Voraussetzung zur
+Auslösung von Bundesbeiträgen darstellt.
 6. Bewirtschaftungsbeiträge
-Art. 27
-Sinngemässe Anwendung von Bundesrecht
-1 Soweit das kantonale Recht keine abweichenden Bestimmungen enthält, gilt für die Ausrichtung der
+Art. 27 [Fassung vom 18. 10. 2006]
+Grundsatz
+1 Der Kanton kann für Flächen nach Artikel 4 DZV mit mehr als 35 Prozent Hangneigung (Steillagen) in
 
-kantonalen Beiträge die bundesrechtliche Regelung.
-2 In Ergänzung der Bewirtschaftungsbeiträge des Bundes können kantonale Hangbeiträge ausgerichtet
+Ergänzung der Hangbeiträge des Bundes Bewirtschaftungsbeiträge ausrichten, wenn
+a
 
-werden. [Fassung vom 28. 6. 2000]
-Art. 28
-Berechtigung zum Bezug kantonaler Hangbeiträge [Fassung vom 28. 6. 2000]
-Beitragsberechtigt sind Bewirtschafterinnen und Bewirtschafter mit Wohnsitz im Kanton Bern. [Fassung
-vom 27. 1. 1999]
+die Flächen in Schwerpunktregionen nach Artikel 29 Absatz 2 liegen und
 
-Art. 29 [Fassung vom 27. 1. 1999]
-Höhe der kantonalen Hangbeiträge [Fassung vom 28. 6. 2000]
-1 Als kantonale Hangbeiträge können für Steillagen im Berggebiet und in der voralpinen Hügelzone (35
+b
 
-und mehr Prozent Neigung) bei Mäh- und Ackernutzung (Wiesland, Streueland sowie Acker- und
-Spezialkulturen) 260 Franken je Hektare und Jahr ausgerichtet werden.
-2 ... [Aufgehoben am 28. 6. 2000]
+es sich um Wiesen handelt, deren landwirtschaftliche Nutzung und Pflege gefährdet ist, und
+deswegen die Biodiversität und wertvolle traditionelle Kulturlandschaften verloren zu gehen
+drohen.
+
+2 Soweit das kantonale Recht keine abweichenden Bestimmungen enthält, gilt für die Ausrichtung der
+
+Bewirtschaftungsbeiträge die bundesrechtliche Regelung gemäss DZV.
+Art. 28 [Fassung vom 18. 10. 2006]
+Beitragsberechtigte Personen
+Beitragsberechtigt sind Bewirtschafterinnen und Bewirtschafter mit Wohnsitz im Kanton Bern, die
+Anspruch auf Direktzahlungen gemäss DZV haben.
+Art. 29
+Höhe der Bewirtschaftungsbeiträge [Fassung vom 18. 10. 2006]
+1 Die Bewirtschaftungsbeiträge betragen höchstens 260 Franken je Hektare und Jahr. [Fassung vom 18.
+
+10. 2006]
+2 Das LANAT legt die Schwerpunktregionen (Art. 27 Abs. 1 Bst. a ) sowie die entsprechenden
+
+Beitragssätze pro Hektare und Jahr fest. Die Schwerpunktregionen bestimmen sich nach der
+Sozialverträglichkeit des Strukturwandels aufgrund regionalwirtschaftlicher, demografischer und
+landwirtschaftlicher Kriterien. [Fassung vom 18. 10. 2006]
 3 ... [Aufgehoben am 28. 6. 2000]
-4 Bei übermässiger oder falscher Nutzung, welche zu Erosion oder Artenverarmung führt, kann die ADR
+4 Bei übermässiger oder falscher Nutzung, welche zu Erosion oder Artenverarmung führt, kann das
 
-die Beiträge ganz oder teilweise verweigern. [Fassung vom 28. 6. 2000]
+LANAT [Fassung vom 18. 10. 2006] die Beiträge ganz oder teilweise verweigern. [Fassung vom 28. 6. 2000]
 Art. 30
-Beitragsermittlung
-1 Die ADR [Fassung vom 27. 1. 1999] erstellt unter Mitwirkung des Amtes für Geoinformation [Fassung vom
+Bestimmung der beitragsberechtigten Flächen und Sömmerungsbetriebe [Fassung vom 18. 10. 2006]
+1 Das LANAT [Fassung vom 18. 10. 2006] erstellt unter Mitwirkung des Amtes für Geoinformation [Fassung
 
-26. 1. 2005] Pläne 1: 5000 und nach Gemeinden geordnete Verzeichnisse über die landwirtschaftlich
+vom 26. 1. 2005] Pläne 1: 5000 und nach Gemeinden geordnete Verzeichnisse über die landwirtschaftlich
 
 genutzten Hang- und Steillagen sowie über die beitragsberechtigten Sömmerungsbetriebe,
 Sömmerungsweiden und angrenzenden Gemeinschaftsweiden.
-2 Die ADR [Fassung vom 27. 1. 1999] kann neben den Gemeinden auch Nachführungsgeometerinnen und
+2 Es kann neben den Gemeinden auch Nachführungsgeometerinnen und -geometer und Private zur
 
--geometer und Private zur Mitarbeit beiziehen.
+Mitarbeit beiziehen.
 3 Die öffentlich aufzulegenden Pläne sowie die Verzeichnisse sind nachzuführen.
-4 Nach Weisung der ADR [Fassung vom 27. 1. 1999] melden ihr die Gemeinden jährlich Änderungen in der
+4 Nach Weisung des LANAT [Fassung vom 18. 10. 2006] melden ihm die Gemeinden jährlich Änderungen
 
-Bewirtschaftung (Wechsel der Bewirtschafterin oder des Bewirtschafters bzw. der Eigentümerin oder des
-Eigentümers, Änderung der Nutzungsart von Acker-/Mähnutzung zu Weidenutzung).
-Art. 31
-Beitragsfestsetzung und Auszahlung
-1 Die ADR [Fassung vom 27. 1. 1999] erlässt die Beitragsverfügungen und holt die Beiträge beim Bund ein.
-2 Sie zahlt die Beiträge von Bund und Kanton direkt an die Bewirtschafterin oder den Bewirtschafter aus.
-
-Art. 32
-Überwachung der Bewirtschaftung
-1 Die ADR [Fassung vom 27. 1. 1999] kontrolliert stichprobeweise, ob die Bewirtschaftung standort- und
-
-sachgerecht erfolgt.
-2 Sie kann zu diesem Zweck weitere Stellen und Personen beiziehen (z. B. Viehinspektoren,
-
-landwirtschaftliche Bildungs- und Beratungszentren [Fassung vom 27. 1. 1999] , Kontrollkommission für
-Umweltschonende und tierfreundliche Landwirtschaft im Kanton Bern [KUL]).
+in der Bewirtschaftung (Wechsel der Bewirtschafterin oder des Bewirtschafters bzw. der Eigentümerin oder
+des Eigentümers, Änderung der Nutzungsart von Acker-/Mähnutzung zu Weidenutzung).
+Art. 31 [Fassung vom 18. 10. 2006]
+Auszahlung
+Das LANAT richtet die Beiträge im Rahmen des genehmigten Kredits aus.
+Art. 32 [Fassung vom 18. 10. 2006]
+Kontrolle der Bewirtschaftung
+Das LANAT integriert die Kontrollen der Bewirtschaftung in die öffentlich-rechtlichen Kontrollen nach der
+Landwirtschaftsgesetzgebung des Bundes.
 7. Elementarschäden
 Art. 33
 1 An Schäden, die durch nicht vorhersehbare und nicht versicherbare Naturereignisse an im Kanton Bern
@@ -726,10 +601,10 @@ Feststellung der Schäden eingereichten Schadenanzeigen.
 8. Datenzugriff und Rechtspflege
 Art. 34
 Datenzugriff
-1 Die ADR ist berechtigt, zur Erhebung und Kontrolle der Daten, die für die Ausrichtung der Beiträge nach
+1 Das LANAT [Fassung vom 18. 10. 2006] ist berechtigt, zur Erhebung und Kontrolle der Daten, die für die
 
-dieser Verordnung erforderlich sind, mit einem Abrufverfahren auf folgende Datenbanken der Kantonalen
-Steuerverwaltung zurückzugreifen: [Fassung vom 27. 1. 1999]
+Ausrichtung der Beiträge nach dieser Verordnung erforderlich sind, mit einem Abrufverfahren auf folgende
+Datenbanken der Kantonalen Steuerverwaltung zurückzugreifen: [Fassung vom 27. 1. 1999]
 a
 
 alle Flächendaten der amtlichen Bewertung und
@@ -747,20 +622,21 @@ mit einem Abrufverfahren zugänglich machen, jedoch nur im Umfang der sich aus d
 ergebenden Bearbeitungserfordernisse. Das LANAT [Fassung vom 22. 10. 2003] führt eine Liste mit den
 Namen jener Mitarbeitenden von Kontrollorganisationen ausserhalb der Verwaltungen von Kanton und
 Gemeinden, die Zugangsrechte besitzen. [Fassung vom 27. 1. 1999]
-3 Die Steuerverwaltung und die ADR [Fassung vom 27. 1. 1999] beschränken den Zugriff im
+3 Die Steuerverwaltung und das LANAT [Fassung vom 18. 10. 2006] beschränken den Zugriff im
 
 Abrufverfahren so, dass den abrufenden Stellen sachlich höchstens diejenigen Daten zur Verfügung
 stehen, die sie zu ihrer Aufgabenerfüllung benötigen.
 Art. 35
 Rechtspflege
-1 Gegen Verfügungen der ADR [Fassung vom 27. 1. 1999] kann bei dieser Einsprache erhoben werden.
-2 Gegen die Einspracheverfügungen der ADR [Fassung vom 27. 1. 1999] sowie gegen die Verfügungen
+1 Gegen Beitragsverfügungen nach den Artikeln 20m und 31 kann bei der verfügenden Stelle Einsprache
 
-der Fachstelle für Pflanzenschutz, des kantonalen Naturschutzinspektorates und des LANAT [Fassung
-vom 22. 10. 2003] kann Beschwerde bei der Volkswirtschaftsdirektion geführt werden.
+erhoben werden. [Fassung vom 18. 10. 2006]
+2 Gegen andere Verfügungen und Einspracheverfügungen kann Beschwerde bei der
+
+Volkswirtschaftsdirektion geführt werden. [Fassung vom 18. 10. 2006]
 3 Entscheide der Volkswirtschaftsdirektion, die Bundesbeiträge betreffen, unterliegen der Beschwerde an
 
-die Rekurskommission EVD.
+das Bundesverwaltungsgericht [Fassung vom 18. 10. 2006] .
 4 Für das kantonale Beschwerdeverfahren gelten im übrigen die Bestimmungen des Gesetzes vom 23.
 
 Mai 1989 über die Verwaltungsrechtspflege [BSG 155.21].
@@ -797,6 +673,7 @@ Ackerschonstreifen und Buntbrachen abgeschlossen haben, gilt Artikel 16 Absatz 1
 erste Vertragsdauer nicht.
 Art. 39
 ... [Aufgehoben am 3. 9. 2003]
+
 Art. 40
 Änderung eines Erlasses
 Die Bodenschutzverordnung vom 4. Juli 1990 wird wie folgt geändert: [BSG 825.111]
@@ -826,7 +703,6 @@ BAG 99–18, in Kraft am 1. 1. 1999
 II.
 Übergangsbestimmung
 Gesuche um die Ausrichtung von kantonalen Umstellungsbeiträgen werden nach den bis zum 31.
-
 Dezember 1998 geltenden Bestimmungen beurteilt, sofern sie vor dem 1. April 1999 eingereicht worden
 sind und die Anerkennung des betroffenen Gewerbes als Kontrollbetrieb ebenfalls vor diesem Datum
 erfolgt ist.
@@ -844,6 +720,7 @@ ausgerichtet werden. Die Artikel 20 und 20k LKV bleiben vorbehalten.
 3.9.2003 V
 BAG 03–84, in Kraft am 1. 10. 2003
 Übergangsbestimmungen
+
 1. Trägerschaften, die ökologische Ausgleichsmassnahmen nach der bis zum 30. September 2003
 geltenden Fassung der Artikel 12 ff. LKV mit Beiträgen unterstützten, werden während einer
 Übergangsperiode von drei Jahren vom LANA kostenlos beraten
@@ -870,3 +747,9 @@ Qualitätsbescheinigung gemäss Artikel 20h Absatz 3 LKV vom LANA kostenlos erte
 BAG 03–97, in Kraft am 1. 1. 2004
 26.1.2005 V
 Organisationsverordnung BVE, BAG 05–11 (II.), in Kraft am 1. 4. 2005
+18.10.2006 V
+BAG 06–109, in Kraft am 1. 1. 2007
+Übergangsbestimmung
+Wurde mit einer Vernetzungsplanung vor dem 31. Dezember 2005 begonnen, so wird sie auch dann
+genehmigt, wenn das Vernetzungsprojekt entgegen den Vorschriften von Artikel 16 Absatz 1 nicht in
+elektronischer Form eingereicht worden ist.
