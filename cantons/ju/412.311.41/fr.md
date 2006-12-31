@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "412.311.41"
 title: "Règlement concernant l'organisation de l'enseignement, le plan d'études et les promotions dans les écoles supérieures de commerce"
 lang: "fr"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/45418/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/45421/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8467"
 format: "pdf"
 ---
@@ -43,9 +43,8 @@ formation
 Art. 3 1 Les écoles supérieures de commerce ont pour but de donner aux
 élèves une bonne culture générale et une solide formation professionnelle,
 axée sur les besoins des entreprises et des administrations publiques.
-2
+2 La formation dispensée vise à un développement harmonieux des élèves
 
-La formation dispensée vise à un développement harmonieux des élèves
 dans les domaines d'études suivants : français, langues étrangères, économie
 et droit, technologies de l'information et communications en entreprise,
 sciences sociales et humaines, sciences naturelles et mathématique,
@@ -81,28 +80,25 @@ Art. 4 1 Le certificat cantonal de maturité commerciale (dénommé ci-après :
 concernant les examens de maturité commerciale et de maturité
 professionnelle commerciale dans les écoles supérieures de commerce de la
 République et Canton du Jura1).
-2
+2 La maturité commerciale atteste un niveau de compétence et de formation
 
-La maturité commerciale atteste un niveau de compétence et de formation
 reconnu au moins équivalent au certificat fédéral de capacité d'employé de
 commerce au sens de l'article 38 de la loi fédérale sur la formation
 professionnelle3).
-3
-
 b) Maturité
 professionnelle
 commerciale
 
-Moyennant un complément de formation pratique en entreprise et la réussite
-de l'examen "Travaux pratiques/Connaissances de l'entreprise et de la
-branche", les détenteurs de la maturité commerciale obtiennent le certificat de
-maturité professionnelle commerciale reconnu par la Confédération.
+3 Moyennant un complément de formation pratique en entreprise et la réussite
 
 c) Maturité
 gymnasiale
 
 4
 
+de l'examen "Travaux pratiques/Connaissances de l'entreprise et de la
+branche", les détenteurs de la maturité commerciale obtiennent le certificat de
+maturité professionnelle commerciale reconnu par la Confédération.
 Les élèves des écoles supérieures de commerce qui remplissent les
 conditions fixées par les articles 39 à 41 du règlement concernant
 l'organisation des études au Lycée cantonal2) peuvent bénéficier de la formule
@@ -123,17 +119,13 @@ du programme
 Art. 5 1 L'enseignement dans les écoles supérieures de commerce comprend
 des disciplines obligatoires, des disciplines caractéristiques et des disciplines
 à option.
-2
+2 En première année, le programme des élèves est constitué de disciplines
 
-En première année, le programme des élèves est constitué de disciplines
 obligatoires.
+3 En deuxième et troisième années, les élèves ont l'obligation d'ajouter aux
 
-3
-
-En deuxième et troisième années, les élèves ont l'obligation d'ajouter aux
 disciplines obligatoires une discipline caractéristique ainsi que deux
 disciplines à option.
-
 4
 
 Les choix effectués par les élèves en ce qui concerne les langues
@@ -282,10 +274,6 @@ Total 1
 
 90
 
-DISCIPLINES OBLIGATOIRES
-
-DISCIPLINES CARACTERISTIQUES
-une discipline obligatoire à choix entre :
 Ressources humaines et assurances sociales
 Marketing
 Gestion financière option
@@ -323,6 +311,11 @@ Total 2
 4
 
 6
+
+DISCIPLINES OBLIGATOIRES
+
+DISCIPLINES CARACTERISTIQUES
+une discipline obligatoire à choix entre :
 
 4
 
@@ -409,6 +402,7 @@ Total général
 
 * Le choix de cette discipline caractéristique entraîne celui des deux disciplines à option qui
 lui sont étroitement liées.
+
 Organisation des
 disciplines
 caractéristiques
@@ -417,16 +411,13 @@ et à option
 Art. 7 1 Les disciplines caractéristiques et les disciplines à option ne peuvent
 être effectivement offertes qu'à la condition de réunir au moins neuf élèves en
 début de deuxième année.
-2
+2 Une discipline organisée en deuxième année est nécessairement poursuivie
 
-Une discipline organisée en deuxième année est nécessairement poursuivie
 en troisième quelle que soit l'évolution de l'effectif du groupe d'élèves
 concerné.
-3
+3 Les disciplines caractéristiques et les disciplines à option sont organisées en
 
-Les disciplines caractéristiques et les disciplines à option sont organisées en
 procédant au regroupement des élèves de classes parallèles.
-
 4
 
 Dans toute la mesure du possible, le programme d'enseignement des
@@ -435,7 +426,6 @@ cycles de deux ans qui permettent la réunion en un même groupe des élèves
 de deuxième et de troisième année. Dans cet esprit, une répartition différente
 entre les degrés 2 et 3 de la dotation globale consacrée à la discipline
 caractéristique peut être autorisée.
-
 Enseignement
 par sections de
 classe
@@ -449,7 +439,7 @@ sections de classe est autorisé.
 412.311.41
 2
 
-L'article 106, alinéas 2 et 3, de l'ordonnance scolaire4) s'applique par
+L'article 106, alinéas 2 et 3, de l'ordonnance scolaire 4) s'applique par
 analogie.
 Disciplines
 facultatives
@@ -458,46 +448,38 @@ a) Principe
 Art. 9 1 Les élèves ont la faculté de compléter le programme obligatoire
 stipulé aux articles 5 et 6 en choisissant un ou deux cours facultatifs parmi
 ceux offerts par l'établissement qu'ils fréquentent.
-2
+2 Les disciplines facultatives portent en principe sur des domaines liés aux
 
-Les disciplines facultatives portent en principe sur des domaines liés aux
 arts, à l'expression, à la création, aux langues étrangères et au sport.
-
 3
 
 Parmi les disciplines susceptibles d'être offertes figurent notamment
 l'expression théâtrale, l'initiation au cinéma, le dessin, le chant choral, le
 russe, le sport scolaire.
+4 L'inscription d'un élève à une discipline facultative l'engage pour une année
 
-4
-
-L'inscription d'un élève à une discipline facultative l'engage pour une année
 complète.
 b) Organisation
 
 Art. 10 1 Les écoles supérieures de commerce disposent d'un crédit-cadre
 équivalant à une leçon hebdomadaire par classe pour établir leur offre de
 disciplines facultatives.
-2
+2 Les disciplines facultatives peuvent être dispensées selon l'horaire annuel
 
-Les disciplines facultatives peuvent être dispensées selon l'horaire annuel
 traditionnel mais aussi de manière concentrée ou irrégulière en cours d'année
 scolaire.
-3
+3 Elles sont organisées en procédant au regroupement d'élèves de classes,
 
-Elles sont organisées en procédant au regroupement d'élèves de classes,
 de degrés, voire d'établissements différents.
 SECTION 3 : Plan d'études
 Renvoi
 
 Art. 11 1 L'enseignement dans les écoles supérieures de commerce est
 dispensé selon le plan d'études arrêté par le Département de l'Education.
-2
+2 Le plan d'études se fonde sur le programme d'études cadre pour la maturité
 
-Le plan d'études se fonde sur le programme d'études cadre pour la maturité
 professionnelle, orientation commerciale, arrêté le 4 février 2003 par l'Office
 fédéral de la formation et de la technologie.
-
 Approche globale
 
 Art. 12 Le libellé du plan d'études, les activités parascolaires, la collaboration
@@ -511,28 +493,25 @@ disciplines.
 Langues
 étrangères
 
-1
+1 L'enseignement des langues étrangères dans les écoles
 Art. 13
-L'enseignement des langues étrangères dans les écoles
 supérieures de commerce est dispensé dans les perspectives conduisant à
 l'obtention de diplômes reconnus au niveau européen.
 2
 
 Les plans d'études et l'organisation de l'enseignement sont adaptés de
 manière à assurer une préparation adéquate à l'obtention de ces diplômes.
-3
+3 Une dotation supplémentaire en
 
-Une dotation supplémentaire en leçons peut être accordée de manière à
+leçons peut être accordée de manière à
 assurer une préparation intensive des candidats à la passation de ces
 diplômes.
+4 Dans
 
-4
-
-Dans le courant de la deuxième année, tous les élèves se présentent à
+le courant de la deuxième année, tous les élèves se présentent à
 l'examen d'allemand "Zertifikat Deutsch". Dans le courant de la troisième
 année, tous les élèves anglicistes se présentent soit au "First English Test",
 soit au " Preliminary English Test".
-
 5
 
 Un enseignement par immersion peut être autorisé dans certaines
@@ -543,19 +522,17 @@ pratique
 Art. 14 1 Les études dans les écoles supérieures de commerce accordent
 une place substantielle à la formation pratique des élèves afin de les doter
 d'une authentique expérience professionnelle.
-2
+2 Cette formation pratique est assurée par les moyens suivants :
 
-Cette formation pratique est assurée par les moyens suivants :
-
-− dans le cadre scolaire ordinaire, l'accent est porté dans chaque discipline sur
+ dans le cadre scolaire ordinaire, l'accent est porté dans chaque discipline sur
 des activités en lien direct avec la vie professionnelle;
-− avec l'accord préalable du Service de l'enseignement, il peut être fait appel à
+ avec l'accord préalable du Service de l'enseignement, il peut être fait appel à
 des intervenants extérieurs, notamment dans le cadre des disciplines
 caractéristiques;
-− à l'intérieur des trois années d'études, les élèves complètent leur formation
+ à l'intérieur des trois années d'études, les élèves complètent leur formation
 par un stage pratique d'une durée de quatre semaines dans une entreprise
 ou une administration publique;
-− après l'obtention de la maturité commerciale, les candidats à l'obtention de la
+ après l'obtention de la maturité commerciale, les candidats à l'obtention de la
 maturité professionnelle commerciale doivent accomplir un complément de
 formation d'une durée minimale de trente-neuf semaines qui consiste en
 principe en une activité pratique à temps plein dans une entreprise ou une
@@ -582,19 +559,16 @@ d'actualité.
 
 Le travail interdisciplinaire donne lieu à une soutenance orale pour
 l'obtention de la maturité commerciale.
-
 SECTION 4 : Conditions de promotion
 Evaluation
 
 Art. 16 1 Chaque enseignement des disciplines obligatoires, caractéristiques
 et à option fait l'objet d'une évaluation séparée.
-2
+2 L'évaluation des résultats se fait au moyen de l'échelle de notes de 6 à 1, la
 
-L'évaluation des résultats se fait au moyen de l'échelle de notes de 6 à 1, la
 note 6 étant la meilleure. L'usage des demi-points est autorisé.
-3
+3 En allemand, la note du deuxième semestre de deuxième année prend en
 
-En allemand, la note du deuxième semestre de deuxième année prend en
 compte, à raison de la moitié, le résultat obtenu lors de l'examen d'allemand
 "Zertifikat Deutsch".
 Bulletin
@@ -607,14 +581,12 @@ promotion
 
 Art. 18 1 Toutes les disciplines du programme de l'élève, à l'exception de
 l'éducation physique et sportive, sont disciplines de promotion.
-2
+2 La
 
-La note de promotion est la moyenne des notes inscrites dans les deux
+note de promotion est la moyenne des notes inscrites dans les deux
 bulletins semestriels.
+3 La moyenne générale est la moyenne arithmétique des notes semestrielles
 
-3
-
-La moyenne générale est la moyenne arithmétique des notes semestrielles
 de toutes les disciplines de promotion.
 Promotion
 
@@ -630,32 +602,30 @@ inférieure ou égale à 2,0.
 
 412.311.41
 
-2
+2 La promotion des élèves suivant la formule dite de la voie longue s’effectue
 
-La promotion des élèves suivant la formule dite de la voie longue s’effectue
 conformément à l’article 41 du règlement concernant l’organisation des
 études au Lycée cantonal2).
 Décision
 
-Art. 20 1 Les propositions de la conférence des maîtres relatives aux
-promotions sont soumises à la ratification de la commission de surveillance.
-2
+Art. 205) 1 Les propositions de la conférence des maîtres relatives aux
+promotions sont soumises à la ratification du directeur général du Centre
+jurassien d'enseignement et de formation.
+2 Sur proposition du conseil de classe et si les circonstances le justifient, le
 
-Sur proposition du conseil de classe et si les circonstances le justifient, la
-commission de surveillance peut, dans des cas dûment prouvés, tels que
-maladie de longue durée, accident, changement de lieu scolaire ou langue
-maternelle étrangère, admettre une promotion ne répondant pas aux
-conditions fixées à l'article 19.
+directeur général du Centre jurassien d'enseignement et de formation peut,
+dans des cas dûment prouvés, tels que maladie de longue durée, accident,
+changement de lieu scolaire, langue maternelle étrangère ou circonstances
+personnelles d'une gravité avérée, admettre une promotion ne répondant pas
+aux conditions fixées à l'article 19.
 Redoublement
 de classe
 
 Art. 21 1 L'élève non promu a la possibilité de répéter l'année scolaire.
-2
+2 Sauf circonstances exceptionnelles identiques à celles évoquées à l'article
 
-Sauf circonstances exceptionnelles identiques à celles évoquées à l'article
 20, alinéa 2, il n'est pas possible de répéter une seconde fois une même
 année scolaire.
-
 SECTION 5 : Dispositions finales
 Abrogation du
 droit en vigueur
@@ -673,14 +643,21 @@ Delémont, le 9 mars 2005
 DEPARTEMENT DE L'EDUCATION
 La ministre : Elisabeth Baume-Schneider
 
+9
+
+412.311.41
+
 1)
 2)
 3)
 4)
+5)
 
 RSJU 412.352
 RSJU 412.311.1
 RS 412.10
 RSJU 410.111
+Nouvelle teneur selon le ch. l du règlement du 18 janvier 2007, en vigueur depuis le
+1er janvier 2007
 
-9
+10
