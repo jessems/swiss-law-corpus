@@ -1,22 +1,26 @@
 ---
 jurisdiction: "JU"
 number: "182.51"
-title: "Loi sur le Tribunal des mineurs"
+title: "Ordonnance portant modification provisoire de la loi sur le Tribunal des mineurs"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/47351/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/47356/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8893"
 format: "pdf"
 ---
 
 182.51
 
-Loi
-sur le Tribunal des mineurs
-du 9 novembre 1978
+Ordonnance
+portant modification provisoire de la loi sur le Tribunal des
+mineurs
+du 12 décembre 2006
 
-L'Assemblée constituante de la République et Canton du Jura,
-vu l'article 105 de la Constitution cantonale1),
+Le Gouvernement de la République et Canton du Jura,
+vu la loi fédérale du 20 juin 2003 régissant la condition pénale des mineurs
+(DPMin)1),
+vu l'article 91 de la Constitution cantonale2),
+en dérogation à la loi du 9 novembre 1978 sur le Tribunal des mineurs,
 arrête :
 
 PARTIE GENERALE
@@ -33,59 +37,65 @@ Un Tribunal des mineurs est institué pour l'ensemble du
 2
 
 Il a pour but de veiller à l'éducation des mineurs tant par l'application des
-moyens de droit pénal que par les mesures du droit civil qui sont mises dans
-sa compétence.
+moyens de droit pénal que par les mesures du droit civil qui relèvent de sa
+compétence.
+Terminologie
+
+Art. 2 Les termes utilisés dans la présente ordonnance pour désigner des
+personnes s'appliquent indifféremment aux femmes et aux hommes.
+
 Composition et
 élection
 
-Art. 22) 1 Le Tribunal des mineurs comprend :
-a) un président qui est magistrat au sens de la loi d'organisation judiciaire ou au
-bénéfice d'une autre formation dans le domaine social ou éducatif;
+Art. 3 1 Le Tribunal des mineurs comprend :
+a) un président qui est magistrat au sens de la loi d'organisation judiciaire;
 b) quatre assesseurs qui doivent posséder une formation ou une expérience
 suffisante dans le domaine social ou éducatif.
 2
 
 Le président et les assesseurs du Tribunal des mineurs sont élus pour
 quatre ans par le Parlement.
-3
-
-Pour les débats et le jugement, le Tribunal des mineurs est composé du
-président et de deux assesseurs.
-Représentation
-du Ministère
-public
-
-Art. 2a3) 1 Le Ministère public est représenté auprès du Tribunal des mineurs
-par le substitut du procureur général.
-2
-
-Le procureur général remplace le substitut en cas d'empêchement.
 
 1
 
 182.51
 
+3
+
+Pour les débats et le jugement, le Tribunal des mineurs est composé du
+président et de deux assesseurs.
+
+Représentation
+du Ministère
+public
+
+Art. 4 1 Le Ministère public est représenté auprès du Tribunal des mineurs
+par le substitut du procureur général.
+2
+
+Le procureur général remplace le substitut en cas d'empêchement.
+
 Remplacement
 du président
 
-Art. 32) Si le président du Tribunal des mineurs est empêché, le président du
+Art. 5 Si le président du Tribunal des mineurs est empêché, le président du
 Tribunal cantonal pourvoit à son remplacement par une personne éligible à
 cette fonction.
 
 Organisation et
 personnel
 
-Art. 4 Le président organise le travail du Tribunal des mineurs qu'il exécutera
+Art. 6 Le président organise le travail du Tribunal des mineurs qu'il exécutera
 avec l'aide du personnel mis à sa disposition.
-TITRE DEUXIEME : Juridiction pénale
+TITRE II : Juridiction pénale
 CHAPITRE PREMIER : Généralités
 
 Mesures de droit
 pénal
 
-Art. 5 1 Le régime applicable aux mineurs délinquants a pour but leur
-éducation et leur sauvegarde. L'intérêt de l'enfant ou de l'adolescent est
-déterminant dans le choix des mesures et des peines.
+Art. 7 1 Le régime applicable aux mineurs délinquants a pour but leur
+éducation et leur protection. L'intérêt du mineur est déterminant dans le choix
+des mesures et des peines.
 2
 
 On s'efforcera de faire comprendre au jeune délinquant en quoi son acte est
@@ -93,220 +103,218 @@ répréhensible.
 Droit pénal
 cantonal
 
-Art. 6 Les dispositions générales du Code pénal suisse (CP)4), en particulier
-ses articles 82 à 99, s'appliquent aux actes réprimés par le droit cantonal.
+Art. 8 Les dispositions de la loi fédérale régissant la condition pénale des
+mineurs (DPMin)1) sont applicables par analogie aux actes réprimés par le
+droit cantonal.
 
 Application du
 Code de
-Procédure
+procédure
 pénale
 
-Art. 7 1 A moins de dispositions contraires de la présente loi, le Code de
-procédure pénale (Cpp)5) s'applique par analogie à la procédure concernant
+Art. 9 Sauf dispositions contraires de la présente ordonnance, le Code de
+procédure pénale (Cpp)4) s'applique par analogie à la procédure concernant
 les mineurs délinquants.
-2
-
-Les fonctions du Ministère public sont exercées par le substitut du
-procureur6).
-CHAPITRE II : Champ d'application, juridiction et compétence
-Champ
-d'application
-quant à la
-personne
-
-Art. 8 1 La présente loi est applicable lorsqu'un enfant ou un adolescent au
-sens du Code pénal suisse commet un acte frappé d'une peine d'après les
-dispositions du droit fédéral ou cantonal.
-2
-
-Le mineur qui a atteint l'âge de dix-huit ans est justiciable des tribunaux
-ordinaires pour les infractions commises tant avant qu'après ce terme, à
-moins qu'une procédure selon le régime applicable aux mineurs ne soit déjà
-pendante.
 
 2
 
 182.51
 
-3
+CHAPITRE II : Champ d'application, juridiction et compétence
+Autorité de
+poursuite pénale
 
-Il est loisible à la Chambre d'accusation de déroger à cette règle. Les
-dispositions de l'ordonnance fédérale relative au Code pénal suisse (OCP 1)7)
-sont réservées.
-Juridiction
-des mineurs
-
-Art. 9 1 Si les conditions de l'article 372 du Code pénal suisse sont données,
-sont soumis à la juridiction jurassienne des mineurs :
-a) tous les actes commis par des enfants et adolescents frappés d'une peine
-par le droit jurassien;
-b) les actes frappés d'une peine par le droit fédéral et soumis par la
-législation fédérale à la juridiction jurassienne;
-c) les affaires de droit pénal fédéral déléguées pour jugement par l'autorité
-fédérale aux tribunaux cantonaux (art. 18, 283, 322, al. 2, de la loi fédérale
-du 15 juin 1934 sur la procédure pénale (PPF)8).
+Art. 10 1 La présente ordonnance est applicable lorsqu'un mineur au sens de
+l'article 3, alinéa 1, DPMin1), commet un acte punissable d'après les
+dispositions du droit fédéral ou du droit cantonal.
 2
 
-Si, dans les rapports intercantonaux entre autorités compétentes, il se
-produit des divergences d'opinion quant à la juridiction jurassienne, le
-substitut du procureur engage des pourparlers et statue sur la reconnaissance
-ou la contestation de cette juridiction, conformément aux articles 7 et suivants
-du Code de procédure pénale.
-Changement
-de domicile
+Si la procédure est introduite contre l'auteur adulte d'un acte punissable
+commis alors qu'il n'avait pas atteint l'âge de dix-huit ans, c'est le Tribunal des
+mineurs qui est compétent pour le poursuivre et pour le juger. Il applique à
+cette fin exclusivement le droit pénal des mineurs.
+3
 
-Art. 10 Une fois la procédure engagée, le changement de domicile ou de
-résidence à long terme ne modifie en règle générale pas la compétence de la
-juridiction jurassienne.
+Lorsqu'un mineur commet des actes punissables tant avant qu'après avoir
+atteint l'âge de dix-huit ans, la compétence est régie par l'article 3, alinéa 2,
+DPMin1). Si la question de la compétence entre une autre juridiction et le
+Tribunal des mineurs se révèle litigieuse, la Chambre d'accusation du Tribunal
+cantonal statue.
+Compétence à
+raison du lieu
+
+Art. 11 1 La compétence à raison du lieu est régie par l'article 38 DPMin1).
+2
+
+S'il se produit dans les rapports intercantonaux entre autorités compétentes
+des divergences d'opinion quant à la compétence du Tribunal des mineurs
+jurassien, le substitut du procureur engage les pourparlers et se prononce
+pour la juridiction jurassienne ou celle d'un autre canton selon la procédure
+définie aux articles 17 et suivants du Code de procédure pénale4).
+Changement de
+domicile
+
+Art. 12 Une fois la procédure engagée, le changement de domicile ou de
+résidence habituelle ne modifie en général pas la compétence de la juridiction
+jurassienne.
 
 Commissions
 rogatoires
 
-Art. 11 Le président du Tribunal des mineurs peut charger un membre du
+Art. 13 Le président du Tribunal des mineurs peut charger un membre du
 Tribunal ou un fonctionnaire spécialisé de l'exécution des commissions
 rogatoires.
 
-Compétence
+Compétence à
+raison de la
+matière
 
-Art. 12 1 L'application des dispositions pénales pour les mineurs est de la
-compétence du Tribunal des mineurs ou de son président.
-Le Tribunal est compétent :
-a) pour ordonner le placement d'enfants ou d'adolescents en vertu des
-articles 84 et 91 du Code pénal suisse;
-b) pour ordonner un traitement spécial entraînant une privation de liberté, en
-vertu des articles 85, alinéa 1, et 92, alinéa 1, du Code pénal suisse;
-c) pour prononcer une peine de détention de plus de trois mois (art. 95 CP).
+Art. 14 1 L'application des dispositions pénales pour les mineurs est de la
+compétence du Tribunal des mineurs.
 2
 
-Le président est compétent dans tous les cas qui ne sont pas attribués au
-Tribunal.
-2bis
-
-Il exécute notamment les actes d'entraide judiciaire qui se rapportent aux
-mineurs délinquants.9)
+Le Tribunal des mineurs, qui agit comme autorité d'instruction, de jugement
+et d'exécution, est compétent à raison de la matière. Les dispositions ci-après
+sont applicables.
 
 3
 
 182.51
-2ter
+
+Président
+
+Art. 15 1 Le président du Tribunal des mineurs est l'autorité compétente en
+procédure d'instruction, de jugement et d'exécution dans tous les cas où la
+présente ordonnance n'attribue pas expressément cette compétence au
+Tribunal collégial.
+2
+
+Il exécute les actes d'entraide judiciaire qui se rapportent aux mineurs
+délinquants.
+
+3
 
 Les décisions du président du Tribunal des mineurs en matière d'entraide
 internationale sont susceptibles de recours, dans les dix jours, auprès de la
-Chambre d'accusation.9)
+Chambre d'accusation.
+Tribunal collégial
+
+Art. 16 1
+jugement :
+
+Le Tribunal collégial est compétent en qualité d'autorité de
+
+a) pour ordonner les mesures et les sanctions suivantes :
+1. un placement;
+2. une privation de liberté de plus de six mois;
+3. une mesure au sens du Code pénal suisse6) ou une privation de liberté
+lorsque celles-ci entrent en considération pour des infractions qui ont
+été commises entre l'âge de dix-huit et de vingt ans;
+b) pour se prononcer sur la révocation du sursis si une privation de liberté de
+plus de six mois entre en considération.
+2
+
+Le Tribunal collégial est compétent en qualité d'autorité d'exécution si une
+privation de liberté de plus de six mois entre en considération.
 
 3
 
-C'est l'instance qui a prononcé une mesure qui est compétente pour en
-ordonner la modification. Toutefois, lorsqu'après un jugement du président,
-une mesure, un traitement ou une peine au sens des lettres a, b et c cidessus doivent être envisagés, l'affaire sera transmise au Tribunal des
-mineurs.
-4
+Il peut, en qualité d'autorité d'exécution, rendre des décisions qui relèvent de
+la compétence du juge unique, si celles-ci sont en rapport sur le fond avec
+son jugement.
 
-De même, c'est l'instance qui a prononcé le jugement qui statue sur la
-révocation du sursis, le rachat de l'amende ou sa conversion en arrêts. En ce
-qui concerne la radiation d'un jugement au casier judiciaire, il est renvoyé à
-l'article 99 du Code pénal suisse.
 Incapacité,
 récusation
 
-Art. 13 1 Les dispositions de procédure pénale concernant l'incapacité et la
-récusation des fonctionnaires de l'ordre judiciaire (art. 27 et suivants Cpp)
+Art. 17 1 Les dispositions de procédure pénale concernant l'incapacité et la
+récusation des fonctionnaires de l'ordre judiciaire (art. 34 et suivants Cpp4))
 s'appliquent par analogie au Tribunal des mineurs.
 2
 
-Il n'y a pas de motifs d'incapacité au sens de l'article 27, chiffre 6, du Code
-de procédure pénale lorsque, en cours de procédure, un juge spécialisé est
-appelé à fonctionner comme expert ou lorsqu'un fonctionnaire de l'ordre
-judiciaire a donné des conseils au sujet du milieu dans lequel il est
-souhaitable que vive l'enfant ou l'adolescent.
-CHAPITRE III : Les parties
-Parties
-
-Art. 14 1 Sont parties en procédure :
-a) le prévenu;
-b) le substitut du procureur lors des débats, en procédure de recours et
-d'exécution judiciaire.
-2
-
-Le prévenu agit par son représentant légal, sous réserve des droits qui lui
-sont reconnus par la présente loi.
-3
-
-En cours de procédure, le prévenu et son représentant légal seront
-renseignés sur leurs droits et leurs obligations.
-Défense, choix
-du défenseur
-
-Art. 15 1 La défense est admise à tous les stades de la procédure.
+Il n'y a pas de motifs d'incapacité au sens de l'article 34, alinéa 1, chiffre 6,
+du Code de procédure pénale4) lorsque, en cours de procédure, un juge
+spécialisé est appelé à fonctionner comme expert ou lorsqu'un fonctionnaire
+de l'ordre judiciaire a donné des conseils au sujet du milieu dans lequel il est
+souhaitable que vive le mineur.
 
 4
 
 182.51
 
+CHAPITRE III : Les parties
+Parties
+
+Art. 18 1 Le mineur prévenu est partie à la procédure. Le substitut du
+procureur est partie en procédure des débats, de recours et d'exécution
+judiciaire. La constitution de partie plaignante ou civile est exclue.
 2
 
-Le représentant légal d'un enfant ou d'un adolescent est en droit de choisir
-un défenseur parmi les personnes autorisées à pratiquer le barreau dans le
-canton du Jura.
+Le Tribunal des mineurs ne communique à la victime des informations
+relatives au dossier que dans la mesure où elles lui sont nécessaires pour
+exercer ses droits dans la procédure au sens de l'article 8 de la loi fédérale du
+4 octobre 1991 sur l'aide aux victimes d'infractions (LAVI)5). Les décisions de
+non-entrée en matière, de refus d'ouvrir l'action publique, de non-lieu, de
+classement ou de suspension de la procédure doivent être notifiées aux
+victimes avec la mention de leurs possibilités de recours.
 3
 
-L'adolescent libéré des écoles et capable de discernement peut choisir luimême son défenseur.
-Défense
-obligatoire en
-procédure des
-débats
-
-Art. 16 1 En procédure des débats, la défense est obligatoire devant le
-Tribunal, éventuellement devant la Cour pénale :
-a) lorsque l'application de l'article 91, chiffre 2, du Code pénal suisse entre en
-considération;
-b) lorsque le substitut du procureur prend personnellement part aux débats;
-c) lorsque, s'agissant d'un crime ou d'un délit, des circonstances spéciales le
-justifient, comme l'importance de la cause ou la complexité des questions
-de faits ou de droit.
-2
-
-En procédure judiciaire d'exécution, la défense est obligatoire si les
-conditions prévues sous lettre b ci-dessus sont données.
-En cas de
-défense non
-obligatoire
-
-Art. 17 1 Dans les cas où la défense n'est pas obligatoire, le président peut,
-si la défense des intérêts de l'enfant ou de l'adolescent ne paraît pas
-suffisante, faire appel, comme assistant judiciaire, à une personne
-expérimentée.
-2
-
-Les dispositions relatives à l'assistance judiciaire sont applicables par
-analogie.
-Défense
-obligatoire en
-instruction et en
-procédure de
-renvoi
-
-Art. 18 1 En instruction et en procédure de renvoi, un défenseur ne sera
-désigné au prévenu que si des débats au sens de l'article 16 sont probables.
-2
-
-La défense est également obligatoire pendant la détention préventive
-lorsque celle-ci dure depuis plus d'un mois.
-3
-
-Lorsque, dans l'un des cas qui précèdent, le prévenu ou son représentant
-légal ne fait pas choix d'un défenseur ou que l'avocat consulté décline le
-mandat, le président du Tribunal des mineurs désigne au prévenu, d'office ou
-à la requête de ce dernier, un défenseur choisi parmi les avocats exerçant
-dans le Canton.
+Le mineur agit par ses représentants légaux. Le parent qui ne détient pas
+l'autorité parentale a droit à une information et à des renseignements
+conformément à l'article 275a du Code civil suisse (CC). Les parents
+nourriciers peuvent, en cas de circonstances particulières, exercer les droits
+de partie à la place des détenteurs de l'autorité parentale (art. 300 CC).
 4
 
-Les frais du défenseur d'office peuvent être mis à la charge des parents si
-ceux-ci disposent de moyens suffisants.
+Le mineur capable de discernement peut lui aussi exercer d'une manière
+indépendante tous ses droits de partie.
+5
+
+Le mineur, de même que ses représentants légaux, seront renseignés sur
+leurs droits et leurs obligations de nature procédurale.
+Défense, choix
+du défenseur
+
+Art. 19 1 La défense est admise à tous les stades de la procédure.
+2
+
+Le représentant légal d'un mineur est en droit de choisir un défenseur parmi
+les avocats autorisés à pratiquer le barreau dans le canton du Jura.
+3
+
+Le mineur libéré des écoles et capable de discernement peut choisir luimême son défenseur.
+Défense
+obligatoire
+
+Art. 20 1 La défense est obligatoire dans les cas suivants :
+a) lorsque le substitut du procureur participe aux débats;
+b) lorsque la gravité de l'acte l'exige;
+c) lorsque le mineur et ses représentants légaux ne sont manifestement pas
+en mesure d'assurer eux-mêmes la défense;
+d) lorsque la détention avant jugement a duré plus de vingt-quatre heures;
+e) lorsqu'un placement à titre provisionnel est ordonné;
 
 5
 
 182.51
+f) lorsque le substitut du procureur intervient personnellement en procédure
+de recours ou que la défense a été obligatoire aux débats.
+2
+
+Lors des procédures d'instruction et de renvoi, il n'est désigné de défense
+que si des débats au sens de l'alinéa 1, lettres a à c, sont probables.
+
+Défense d'office
+
+Art. 21 1 Lorsqu'en cas de défense obligatoire, le mineur ou son représentant
+légal ne fait pas le choix d'un défenseur ou que l'avocat consulté décline le
+mandat, le président du Tribunal des mineurs désigne au prévenu, d'office ou
+à la requête de ce dernier, un défenseur choisi parmi les avocats autorisés à
+exercer dans le Canton.
+2
+
+Les frais du défenseur d'office peuvent être mis, en tout ou partie, à la
+charge du mineur ou de ses parents si ceux-ci disposent de moyens
+suffisants.
 
 CHAPITRE IV : Dispositions diverses
 Citation et
@@ -314,44 +322,46 @@ mandat
 d'amener;
 communication
 
-Art. 19 1 La citation à comparaître a lieu, sauf cas d'urgence, par acte
-judiciaire, cinq jours d'avance.
+Art. 22 1 La citation à comparaître peut, avec l'accord de la personne
+intéressée, être informelle. Elle sera mentionnée au dossier.
 2
 
-D'accord avec l'intéressé, elle peut se faire sans forme mais doit être
-mentionnée au dossier.
+Les fonctionnaires chargés d'un mandat d'amener à l'égard d'un mineur
+l'exécuteront en tenue civile. Le détenteur de l'autorité parentale doit être
+informé sans délai, à moins que l'intérêt de l'enquête ne s'y oppose.
+
 3
 
-Les fonctionnaires chargés d'un mandat d'amener à l'égard d'un enfant ou
-d'un adolescent l'exécuteront en tenue civile. Le détenteur de l'autorité
-parentale doit être informé sans délai, à moins que l'intérêt de l'enquête ne s'y
-oppose.
-4
-
-Les communications aux parties se feront dans les formes prévues au Code
-de procédure pénale.
+Lorsque la loi prévoit des communications aux parties, celles-ci seront faites
+dans une forme appropriée. Il en sera fait mention au dossier avec indication
+de leur contenu, de leur forme et de leur date.
 
 Forme des
 débats judiciaires
 
-Art. 20 1 Les dispositions des articles 54 et suivants du Code de procédure
-pénale sont applicables par analogie.
+Art. 23 1 Les dispositions du Code de procédure pénale4) concernant la forme
+des débats judiciaires sont applicables par analogie.
 2
 
-Le procès-verbal des débats est tenu par un fonctionnaire du Tribunal des
+Le procès-verbal des débats est tenu par un agent public du Tribunal des
 mineurs.
+
 3
 
 Les procès-verbaux d'enquête peuvent être tenus par la personne qui
 instruit la cause.
+
 Conservation et
 remise des
 dossiers
 
-Art. 21 1 Les dossiers des affaires traitées sont conservés au tribunal. Ils ne
-peuvent être remis qu'à des autorités judiciaires ou de tutelle, à des autorités
-d'exécution, ainsi qu'à des organismes officiels de la protection de la
-jeunesse.
+Art. 24 1 Les dossiers des affaires traitées sont conservés au Tribunal au
+moins trente ans. Ils ne peuvent être remis qu'à des autorités judiciaires ou de
+tutelle, à des autorités d'exécution, ainsi qu'à des organismes officiels de la
+protection de la jeunesse.
+6
+
+182.51
 2
 
 Si des autorités ou des particuliers justifient d'un intérêt digne de protection,
@@ -359,177 +369,224 @@ des renseignements sur la procédure pourront leur être communiqués de
 manière appropriée.
 3
 
-Frais de l'Etat et
+Frais de
+procédure et
 indemnités
 
 Le substitut du procureur statue en cas de contestation.
 
-Art. 22 1 Les dispositions du Code de procédure pénale s'appliquent par
-analogie aux frais de l'Etat et aux indemnités.
+Art. 25 1 Les dispositions du Code de procédure pénale4) s'appliquent par
+analogie aux frais de procédure et aux indemnités.
 2
 
-Les frais de séjour d'un enfant ou d'un adolescent avant le jugement peuvent
-être mis en tout ou en partie à la charge des parents, lorsqu'ils ont agi en
-violation manifeste de leurs obligations.
-6
-
-182.51
+Les frais de séjour d'un mineur avant le jugement peuvent être mis en tout
+ou en partie à la charge des parents, lorsqu'ils ont agi en violation manifeste
+de leurs obligations.
 3
 
 Si des circonstances spéciales le justifient, il peut être renoncé à mettre tout
-ou partie des frais de l'Etat à la charge du délinquant.
+ou partie des frais de la procédure à la charge du délinquant.
 4
 
-En cas de modification de la mesure, les frais de l'Etat peuvent être mis à la
-charge du délinquant ou de ses parents, lorsqu'ils ont provoqué la procédure
-par une attitude manifestement contraire à leurs devoirs.
-5
-
-Le Gouvernement fixe les émoluments à percevoir pour les affaires de
-mineurs, sous réserve des dispositions de la loi sur les émoluments10).
-CHAPITRE V : Mesures provisoires
-Art. 23 1 A tous les stades de la procédure, le prévenu sur lequel pèsent des
-indices suffisants de culpabilité peut, par décision du président de l'autorité
-saisie, être placé dans une famille digne de confiance, un foyer, une clinique
-ou un établissement, s'il est en danger immédiat, en particulier si le succès
-des mesures à prendre risque d'être compromis.
+En cas de modification de la mesure, les frais de procédure peuvent être mis
+à la charge du délinquant ou de ses parents, lorsqu'ils ont provoqué la
+procédure par une attitude manifestement contraire à leurs devoirs.
+CHAPITRE V : Mesures de protection provisionnelles
+Art. 26 1 A tous les stades de la procédure, le président du Tribunal des
+mineurs peut ordonner des mesures de protection à titre provisionnel au sens
+des articles 12 à 15 DPMin1). Les articles 73 et 74 s'appliquent par analogie.
 2
 
-La décision doit être motivée et notifiée par écrit à l'intéressé, à son
-représentant légal et au substitut du procureur en les informant des voies de
-recours éventuelles.
+Des mesures de protection peuvent être ordonnées à titre provisionnel
+uniquement si un danger immédiat pour le mineur ou pour des tiers ne peut
+être écarté autrement ou si l'exécution de la mesure de protection envisagée
+risque d'être réduite à néant ou fortement compromise.
 3
 
-Si l'autorité compétente n'en dispose pas autrement, la décision de
-placement provisoire reste en vigueur jusqu'à la mise à exécution de la
-mesure ordonnée dans le jugement.
+Une mesure de protection ordonnée à titre provisionnel conformément à
+l'article 15 DPMin1) ne peut être prolongée au-delà de trois mois que par une
+décision du Tribunal collégial. Il en va de même lorsqu'il s'agit de reconsidérer
+la mesure tous les trois mois. La décision est prise par voie de circulation à
+moins qu'un membre du Tribunal collégial n'exige une procédure orale.
 4
 
-L'intéressé capable de discernement et libéré des écoles, le représentant
-légal et le substitut du procureur peuvent recourir contre la décision dans les
-dix jours auprès de la Cour pénale.
-5
-
-Le recours n'a d'effet suspensif que si la Cour l'ordonne.
-
-CHAPITRE VI : La prise à partie
-Art. 24 1 Les parties, leurs représentants légaux et les tiers intéressés
-peuvent déposer une prise à partie devant la Cour pénale si les conditions de
-l'article 59 du Code de procédure pénale sont données.
-2
-
-L'adolescent libéré des écoles et capable de discernement a qualité pour
-déposer une prise à partie.
+La décision ordonnant pour la première fois une mesure de protection
+provisionnelle ainsi que les décisions de prolongation au sens de l'alinéa 3
+doivent être brièvement motivées et notifiées par écrit, avec indication des
+voie et délai de recours, au mineur, à ses représentants légaux et au substitut
+du procureur.
 
 7
 
 182.51
-3
+5
+
+Il est possible de recourir contre ces décisions auprès de la Chambre
+d'accusation. Le recours doit être motivé par écrit et remis au Tribunal des
+mineurs dans un délai de 10 jours à compter de la notification de la décision.
+Le recours n'a d'effet suspensif que si la Cour l'ordonne.
+
+CHAPITRE VI : La prise à partie
+Art. 27 1 Les parties, leurs représentants légaux et les tiers intéressés
+peuvent déposer une prise à partie devant la Chambre d'accusation si les
+conditions de l'article 70 du Code de procédure pénale4) sont données.
+2
 
 La prise à partie est également admissible contre les actes accomplis à titre
 officiel par des personnes appelées à collaborer au Tribunal des mineurs.
-CHAPITRE VII : L'adjoint du Tribunal des mineurs
-Art. 25 1 Un poste d'adjoint au président du Tribunal des mineurs peut être
-créé par décret du Parlement.
-2
 
-L'adjoint est compétent en lieu et place du président du Tribunal des
-mineurs, en particulier dans les cas suivants :
-a) ordonnance de mesures provisoires au sens de l'article 23, en l'absence
-prolongée du président du Tribunal des mineurs;
-b) transmission de la dénonciation au juge compétent à raison du lieu;
-c) ouverture de l'action publique (art. 28);
-d) accomplissement d'actes, d'enquête dans le cadre des instructions au
-sens de l'alinéa 3 ci-dessous;
-e) exécution de mesures spéciales d'enquête (art. 30, al. 3);
-f) disjonction et jonction de procédure (art. 34);
-g) liquidation sans débats (art. 39 à 47);
-h) avertissements selon les articles 94, chiffre 2, 95, chiffre 5, et 96, chiffre 3,
-du Code pénal suisse;
-i) radiation de l'inscription au casier judiciaire selon les articles 94, chiffre 3,
-95, chiffre 5, alinéa 2, 96, chiffre 4, 99, chiffres 2 et 4, du Code pénal
-suisse.
-3
-
-La Cour pénale détermine, après discussion avec le président du Tribunal
-des mineurs et le substitut du procureur, les attributions qui peuvent être
-transférées à l'adjoint.
 PARTIE SPECIALE
 TITRE PREMIER : La procédure préliminaire
-CHAPITRE PREMIER : Introduction de la procédure et ouverture de
-l'action publique
+CHAPITRE PREMIER : Compétence de la police
+Recherches de
+police
+
+Art. 28 1 Les enquêtes policières au sens des articles 79 et suivants du Code
+de procédure pénale4) qui concernent des mineurs sont autorisées ou
+ordonnées par le Tribunal des mineurs.
+2
+
+Si des mesures de police concernant des mineurs ne peuvent être différées,
+le Tribunal des mineurs en est informé sans tarder.
+3
+
+Les enquêtes policières sont menées rapidement, notamment en cas de
+détention provisoire.
+Liquidation de
+l'affaire par la
+police
+
+Art. 29 La police est habilitée à encaisser une amende d'ordre auprès d'un
+mineur âgé de 15 ans révolus conformément à l'article 85 du Code de
+procédure pénale4).
+CHAPITRE II :
+
 Introduction
 
-Art. 26 1 Les dénonciations contre des enfants et des adolescents doivent
-être adressées au président du Tribunal des mineurs compétent à raison du
-lieu (art. 372 CP).
+Introduction de la procédure et ouverture de l'action
+publique
+
+Art. 30 1 Les dénonciations contre des mineurs doivent être adressées au
+président du Tribunal des mineurs.
 
 8
 
 182.51
-
 2
-
-Demeurent réservées les dispositions sur le pouvoir répressif des
-communes.
-3
 
 S'il ne s'estime pas compétent, le président transmet la dénonciation au juge
 compétent.
-4
+3
 
-Le président introduit lui-même la procédure lorsqu'il acquiert officiellement
-connaissance de la commission, par un enfant ou un adolescent, d'un acte
-punissable qui se poursuit d'office.
+Le président du Tribunal des mineurs introduit lui-même la procédure
+lorsqu'il acquiert officiellement connaissance de la commission, par un
+mineur, d'un acte punissable qui se poursuit d'office.
 Refus d'ouvrir
 l'action publique
 
-Art. 27 1 Lorsque le président du Tribunal des mineurs est d'avis que l'acte
-faisant l'objet de la dénonciation ou de la communication de la police n'est pas
-punissable ou que les conditions légales de l'action publique ne sont pas
-remplies, il soumet l'affaire au substitut du procureur en lui proposant de ne
-pas ouvrir l'action publique.
+Art. 31 1 Si le président du Tribunal des mineurs est d'avis que l'acte faisant
+l'objet de la dénonciation ou de la communication de la police n'est pas
+punissable, que les conditions légales de l'action publique ne sont pas
+remplies, que la dénonciation est manifestement infondée ou qu'il s'agit d'un
+cas prévu à l'article 7 DPMin1), il soumet l'affaire au substitut du procureur en
+lui proposant de ne pas ouvrir l'action publique.
 2
 
-Si ces deux magistrats ne peuvent s'entendre, c'est la Chambre
-d'accusation qui statue.
+Si ces deux magistrats ne peuvent s'entendre, la Chambre d'accusation
+statue.
+3
+
+La décision est brièvement motivée et notifiée au mineur contre qui la
+dénonciation ou l'enquête a été dirigée, à ses représentants légaux ainsi qu'à
+la victime au sens de la loi sur l'aide aux victimes d'infractions.
 Ouverture de
 l'action publique
 
-Art. 28 Si le président du Tribunal des mineurs est d'avis que les faits
+Art. 32 Si le président du Tribunal des mineurs est d'avis que les faits
 dénoncés ou communiqués par la police constituent un acte punissable et
 que les conditions de l'action publique sont remplies, il ouvre l'action
 publique :
-a) en ordonnant une instruction dans les cas pouvant ressortir au Tribunal
-des mineurs;
-b) en renvoyant l'affaire au président du Tribunal des mineurs pour procéder
-conformément aux articles 39 et suivants, dans tous les autres cas; le
-président du Tribunal des mineurs peut procéder à une enquête abrégée
-lorsque celle-ci est nécessaire pour élucider l'état de fait ou les conditions
-personnelles du prévenu.
-CHAPITRE II : L'instruction
+a) par le renvoi au président du Tribunal des mineurs en vue de liquider
+l'affaire en procédure écrite si les conditions d'application de l'article 33,
+alinéa 1, sont réalisées. L'accord du substitut du procureur n'est pas
+nécessaire;
+b) par l'ouverture d'une instruction en vue de liquider l'affaire en procédure
+orale dans tous les autres cas (art. 35).
+TITRE II : La procédure écrite
 
-Juge
-d'instruction
+Conditions
 
-Art. 29 1 Le président du Tribunal des mineurs conduit l'instruction (art. 83 et
-90 CP).
-2
-
-Certains actes d'instruction peuvent être confiés à un fonctionnaire
-spécialisé du Tribunal des mineurs. Cependant, avant la clôture de
-l'instruction, le président du Tribunal des mineurs entendra personnellement
-l'enfant ou l'adolescent et si possible son représentant légal. Si cela se justifie,
-un juge spécialisé pourra être appelé à intervenir comme expert ou comme
-conseiller.
+Art. 33 1 Dans tous les cas où il ressort de la dénonciation ou de la
+communication, que le mineur ne nécessite aucune mesure de protection et
+qu'il n'existe aucun motif d'exemption de peine au sens de l'article 21 DPMin1),
+le président du Tribunal des mineurs peut rendre sa décision en procédure
+écrite si une réprimande, l'astreinte à une prestation personnelle de cinq jours
+au plus, une privation de liberté de dix jours au plus ou une amende entrent
+en ligne de compte.
 
 9
 
 182.51
+2
+
+Le jugement peut en outre ordonner la confiscation (art. 69 à 72 CP) et
+l'allocation au lésé (art. 73 CP).
+
+3
+
+La procédure de médiation prévue aux articles 8 DPMin1) et 46 de la
+présente ordonnance est exclue dans le cadre d'une procédure écrite.
+Opposition
+
+Art. 34 1 Il peut être formé opposition par écrit auprès du Tribunal des
+mineurs contre une décision écrite dans les dix jours suivant sa notification.
+Le mineur et ses représentants légaux ont qualité pour former opposition.
+2
+
+En cas d'opposition, il est procédé conformément aux dispositions
+concernant la procédure orale.
+
+3
+
+Il n'est pas perçu de frais de procédure en cas de retrait de l'opposition.
+
+4
+
+Les décisions non frappées d'opposition sont transmises sans délai, avec le
+dossier, au substitut du procureur qui peut former opposition dans un délai de
+dix jours.
+
+TITRE III : La procédure orale
+CHAPITRE PREMIER : L'instruction
+Ouverture
+
+Art. 35 Le président du Tribunal des mineurs ouvre une instruction si la
+procédure écrite est exclue, inopportune, si elle n'a pas permis de résoudre le
+cas ou si des recherches approfondies s'imposent.
+
+Juge
+d'instruction
+
+Art. 36 1 Le président du Tribunal des mineurs conduit l'instruction au sens
+des articles 5 à 9 DPMin1).
+2
+
+Certains actes d'instruction peuvent être confiés à un fonctionnaire
+spécialisé du Tribunal des mineurs. Cependant, avant la clôture de
+l'instruction, le président du Tribunal des mineurs entendra personnellement le
+mineur et, si possible, ses représentants légaux. Si cela se justifie, un juge
+spécialisé pourrait être appelé à intervenir comme expert ou comme
+conseiller.
+
 3
 
 Le président du Tribunal des mineurs surveille l'activité des personnes
 auxquelles il a confié un mandat et en assume avec elles la responsabilité.
+
+10
+
+182.51
+
 4
 
 La Cour pénale déterminera, après discussion avec le président du Tribunal
@@ -539,9 +596,9 @@ Prescriptions
 générales de
 procédure
 
-Art. 30 1 Pour établir les faits, le président du Tribunal des mineurs procède
-conformément aux articles 87 et suivants du Code de procédure pénale à
-moins que la présente loi n'en dispose autrement.
+Art. 37 1 Pour établir les faits, le président du Tribunal des mineurs procède
+conformément aux articles 101 et suivants du Code de procédure pénale4), à
+moins que la présente ordonnance n'en dispose autrement.
 2
 
 Le président du Tribunal des mineurs décidera des recherches à faire sur la
@@ -562,7 +619,7 @@ informé, à moins que l'intérêt de l'instruction ne s'y oppose.
 Exécution des
 mesures
 
-Art. 31 1 Pour l'exécution des mesures concernant les rapports entre un
+Art. 38 1 Pour l'exécution des mesures concernant les rapports entre un
 prévenu et sa famille, il est fait appel, dans la mesure du possible, aux
 organes du régime applicable aux délinquants mineurs et de la protection des
 mineurs.
@@ -573,27 +630,34 @@ nécessité.
 Substitut du
 procureur
 
-Art. 32 1 Le substitut du procureur surveille la marche de la procédure. Il est
+Art. 39 1 Le substitut du procureur surveille la marche de la procédure. Il est
 autorisé en tout temps à prendre connaissance des dossiers et à présenter
 des propositions. Lorsque c'est nécessaire, il peut participer à l'instruction et
-ordonner un complément de preuves.
+requérir un complément de preuves.
 2
+
+Si le président du Tribunal des mineurs refuse de procéder aux actes requis,
+il doit rendre, dans les cinq jours suivant les réquisitions du substitut du
+procureur, une ordonnance motivée. Il peut être recouru contre cette
+ordonnance dans les deux jours auprès de la Chambre d'accusation.
+3
+
+Le substitut du procureur veille à ce que la procédure se déroule
+rapidement.
+11
+
+182.51
 
 Participation des
 parties
 
-Il veille à ce que la procédure se déroule rapidement.
-
-Art. 33 1 Les dispositions du Code de procédure pénale s'appliquent à
+Art. 40 1 Les dispositions du Code de procédure pénale4) s'appliquent à
 l'intervention des parties en procédure d'instruction.
-
-10
-
-182.51
 2
 
 Le prévenu en âge de scolarité ou incapable de discernement agit par son
 représentant légal.
+
 3
 
 Le président du Tribunal des mineurs peut limiter, dans l'intérêt du prévenu,
@@ -603,277 +667,351 @@ consulter le dossier. Il peut le faire sans restriction, mais ne pourra donner
 connaissance des renseignements personnels au prévenu ou à son
 représentant légal que dans la mesure autorisée par le président du Tribunal
 des mineurs.
+
 Disjonction et
 jonction des
 procédures
 
-Art. 34 1 Les poursuites pénales contre les enfants et les adolescents sont
-disjointes de celles concernant les autres prévenus.
+Art. 41 1 Les poursuites pénales engagées contre les mineurs sont menées
+distinctement de celles engagées contre les adultes.
 2
 
-Si un délinquant de plus de dix-huit ans a participé à l'acte commis par un
-enfant ou par un adolescent, le président du Tribunal des mineurs en informe
-immédiatement le juge d'instruction.
+Si un adulte a participé à des actes punissables commis par un mineur, le
+président du Tribunal des mineurs en informe immédiatement le Ministère
+public.
 3
 
-Lorsque plusieurs enfants ou adolescents ont participé à un acte punissable,
-le président du Tribunal des mineurs statue quant à la disjonction de la
-procédure, si la compétence à raison du lieu n'est pas la même pour tous (art.
-372 CP). L'article 9 ci-dessus est réservé.
+Lorsque plusieurs mineurs ont participé à un acte punissable, le président du
+Tribunal des mineurs statue quant à la disjonction de la procédure, si la
+compétence à raison du lieu n'est pas la même pour tous (art. 38 DPMin1)).
+L'article 11 ci-dessus est réservé.
 4
 
-Si des poursuites sont engagées en plusieurs endroits contre un enfant ou
-un adolescent, celles-ci seront autant que possible réunies.
-Détention
-préventive
+Si des poursuites sont engagées en plusieurs endroits contre un mineur,
+celles-ci seront autant que possible réunies.
+Détention avant
+jugement,
+procédure
 
-Art. 35 1 La détention préventive d'enfants et d'adolescents n'est possible,
-hormis le cas où l'intérêt de l'enquête l'exige, que si elle ne peut être
-remplacée par d'autres mesures telles que le placement dans une famille de
-confiance, dans un foyer ou dans un établissement. Elle doit être exécutée
-autant que possible dans des locaux spéciaux.
+Art. 42 1 Le président du Tribunal des mineurs auditionne le mineur dans les
+24 heures après que celui-ci a été appréhendé ou amené devant les organes
+de la police jurassienne. Il décide au plus tard dans les 24 heures suivantes
+de la libération ou de l'arrestation ou fixe les mesures de substitution qui
+s'imposent.
 2
 
-Le maintien en détention préventive pendant plus de huit jours exige le
-consentement du substitut du procureur.
-Placement en
-observation
+La décision d'arrestation est brièvement motivée et notifiée par écrit au
+mineur et à ses représentants légaux. Il est possible de renoncer à notifier la
+décision aux représentants légaux lorsque leur lieu de résidence n'est pas
+connu ou que le but de l'instruction l'interdit.
 
-Art. 36 1 Le placement d'un enfant ou d'un adolescent dans un établissement
-approprié aux fins d'observation n'exige pas l'accord du substitut du
-procureur.
-2
-
-Il sera donné connaissance de cette mesure au représentant légal.
-
-3
-
-Il peut être fait recours selon l'article 23, alinéas 2, 4 et 5.
-
-11
-
-182.51
-
-CHAPITRE III : Non-lieu et renvoi
-Non-lieu
-
-Art. 37 1 Le président du Tribunal des mineurs propose de décider qu'il n'y a
-pas lieu de poursuivre l'affaire, lorsque le fait impliqué ne lui paraît pas
-punissable ou que les charges relevées par l'enquête lui semblent
-insuffisantes.
-2
-
-Si le substitut du procureur adhère à la proposition, l'ordonnance déploie ses
-effets. S'il n'y adhère pas et que les deux magistrats ne peuvent s'entendre,
-c'est la Cour pénale qui tranche.
-3
-
-Le substitut du procureur peut renvoyer le dossier au président du Tribunal
-des mineurs pour complément d'enquête.
-Renvoi
-
-Art. 38 1 Si les charges relevées lui paraissent suffisantes pour rendre le
-prévenu suspect d'une action punissable, le président du Tribunal des
-mineurs propose le renvoi de l'affaire devant l'instance compétente.
-2
-
-L'article 37, alinéas 2 et 3, ci-dessus est applicable lors de divergences entre
-le président du Tribunal des mineurs et le substitut du procureur.
-3
-
-On mentionnera notamment dans l'ordonnance de renvoi les dispositions
-légales relatives aux mesures et peines entrant en considération.
-TITRE DEUXIEME : Les débats
-CHAPITRE PREMIER : Liquidation sans débats
-SECTION 1 : Procédure contre les enfants
-Décision du
-président du
-Tribunal des
-mineurs
-
-Art. 39 1 Si l'enfant est inculpé d'une contravention ou si la dénonciation ou
-des recherches préliminaires éventuelles font apparaître qu'une mesure
-éducative ou un traitement spécial ne se justifie pas, le président du Tribunal
-des mineurs, verbalement ou par écrit, lui adresse une réprimande ou
-prononce une peine d'arrêts scolaires ou l'astreint à fournir un travail.
-2
-
-Si les conditions de l'article 88 du Code pénal suisse et celles de l'alinéa cidessus sont données, le président du Tribunal des mineurs peut renoncer aux
-poursuites pénales.
-Notification et
-
-Art. 40
-
-1
-
-Les décisions prises conformément à l'article 39 ci-dessus sont
 12
 
 182.51
-opposition
 
-notifiées au représentant légal de l'enfant.
-2
-
-Celui-ci peut former opposition dans le délai de dix jours. Dans ce cas, le
-président du Tribunal des mineurs statue selon les dispositions relatives aux
-débats.
 3
 
-Les sanctions disciplinaires et les décisions non frappées d'opposition sont
-communiquées sans délai au substitut du procureur, qui a, lui aussi, la faculté
-de former opposition dans les dix jours.
+Un défenseur au sens de l'article 20, alinéa 1, lettre d, doit être désigné 24
+heures après son arrestation pour autant qu'il n'en ait pas déjà été désigné
+un.
 4
 
-Si, avant l'entrée en force de la décision, il se justifie d'ouvrir une enquête, le
-président du Tribunal des mineurs le fera de son propre chef ou à la demande
-du substitut du procureur.
-Frais
+Le maintien en détention du mineur prévenu pendant plus de huit jours exige
+le consentement du substitut du procureur. Au surplus, l'article 6 DPMin1)
+s'applique.
+5
 
-Art. 41 S'il n'est pas formé opposition ou si celle-ci est retirée, il n'est pas
-perçu de frais de procédure.
-SECTION 2 : Procédure contre les adolescents
+Le mineur arrêté ou ses représentants légaux peuvent en tout temps
+présenter une requête de mise en liberté au président du Tribunal des
+mineurs. Le rejet d'une requête de mise en liberté doit sans délai être porté
+devant la Chambre d'accusation.
+6
 
-Mandat de
-répression et
-procédure orale
+Le président du Tribunal des mineurs reste compétent pour ordonner
+l'arrestation après le renvoi de la cause.
+Placement en
+observation
 
-Art. 42 1 Si l'adolescent est inculpé d'une contravention ou si la dénonciation
-ou des recherches préliminaires éventuelles font apparaître que seule une
-réprimande et une amende entre en considération (art. 95 CP), le président
-du Tribunal des mineurs décerne un mandat de répression.
+Art. 43 1 Une observation ambulatoire ou institutionnelle peut être ordonnée
+pour enquêter sur la situation personnelle du mineur.
 2
 
-Dans les mêmes conditions, il peut prononcer verbalement l'astreinte à un
-travail.
+La décision de placer un mineur en observation dans une institution
+appropriée doit être motivée et notifiée par écrit, avec indications des voies et
+délais de recours, au mineur, à ses représentants légaux et au substitut du
+procureur.
 3
 
-Le mandat de répression et l'astreinte à un travail seront également
-communiqués au représentant légal.
-Renonciation à
-toutes peines ou
-mesures
+Une observation institutionnelle ordonnée conformément à l'article 9 DPMin1)
+ne peut être prolongée au-delà de trois mois que par une décision du Tribunal
+collégial. Il en va de même lorsqu'il s'agit de reconsidérer la mesure tous les
+trois mois. La décision est prise par voie de circulation à moins qu'un membre
+du Tribunal collégial exige une procédure orale.
+4
 
-Art. 43 Si, en application de l'article 98 du Code pénal suisse et de l'article
-42, alinéa 1, ci-dessus, il est fait abstraction d'une mesure ou d'une peine, le
-président du Tribunal des mineurs communique sa décision brièvement
-motivée à l'adolescent et à son représentant légal.
+Il est possible de recourir contre ces décisions auprès de la Chambre
+d'accusation. Le recours doit être motivé par écrit et remis au Tribunal des
+mineurs dans un délai de 10 jours à compter de la notification de la décision.
+Le substitut du procureur peut retenir des conclusions. Le recours n'a d'effet
+suspensif que si le président de la Cour pénale l'ordonne.
+CHAPITRE II : Non-lieu, classement, suspension de la procédure et
+renvoi à l'autorité de jugement
+Non-lieu
 
-Opposition
-
-Art. 44 1 L'adolescent libéré des écoles et capable de discernement, ainsi
-que le représentant légal, peuvent former opposition par écrit dans les dix
-jours contre le mandat de répression, la décision d'astreinte à un travail ou la
-renonciation à toutes peines ou mesures.
-
+Art. 44 1 Le président du Tribunal des mineurs propose le non-lieu au
+substitut du procureur, s'il considère que les conditions légales de la poursuite
+pénale ne sont pas remplies ou que les charges relevées sont insuffisantes.
 13
 
 182.51
 
 2
 
-A défaut d'opposition, le président du Tribunal des mineurs soumet le
-dossier sans tarder au substitut du procureur qui a également la faculté de
-former opposition dans les dix jours.
-3
-
-En cas d'opposition, le président du Tribunal des mineurs statue selon les
-dispositions relatives aux débats.
-4
-
-Si, avant l'entrée en force de la décision, il se justifie d'ouvrir une enquête, le
-président du Tribunal des mineurs le fera de son propre chef ou à la demande
-du substitut du procureur.
-Frais
-
-Art. 45 S'il n'est pas formé opposition ou si celle-ci est retirée, il n'est en règle
-générale pas perçu de frais de procédure.
-CHAPITRE II : Les débats
-
-Préparation
-des débats
-
-Publicité;
-comptes rendus
-de presse
-
-Art. 46 1 Si la cause n'a pas été liquidée conformément aux dispositions des
-articles 39 et 45 ci-dessus, le président du Tribunal des mineurs fixe terme
-pour les débats et prend les mesures nécessaires pour l'audience.
-2
-
-Le dossier est mis en circulation parmi les membres du Tribunal.
+Si le substitut du procureur adhère à la proposition, l'ordonnance déploie ses
+effets. S'il n'y adhère pas et que les deux magistrats ne peuvent s'entendre,
+c'est la Chambre d'accusation qui tranche.
 
 3
 
-Le droit de consulter le dossier est régi par l'article 33 ci-dessus.
-
-Art. 47 1 Les débats devant le Tribunal des mineurs ne sont pas publics.
-2
-
-Le président du Tribunal des mineurs peut, sur requête, autoriser des
-personnes qui justifient d'un intérêt digne de protection, à assister aux débats.
-3
-
-Les correspondants de presse ne sont pas autorisés à assister aux débats.
+Le substitut du procureur peut également requérir du président du Tribunal
+des mineurs des compléments d'enquête.
 
 4
 
-Si l'intérêt public exige qu'il soit rendu compte des débats, le président du
-Tribunal des mineurs fait les communications appropriées.
-Application du
-Code de
-procédure
-pénale
+L'ordonnance de non-lieu statue sur le sort des objets mis en sûreté ou
+saisis, sur l'indemnité due à la personne inculpée et sur les frais de
+procédure.
 
-Art. 48 A moins de dispositions contraires de la présente loi, les articles 238
-et suivants du Code de procédure pénale s'appliquent par analogie aux
-débats devant le Tribunal des mineurs.
+Classement
 
-Comparution des
-parties
+Art. 45 1 Le président du Tribunal des mineurs classe l'affaire
+a) lorsqu'il n'y pas lieu de prendre des mesures de protection, que l'autorité
+civile a déjà ordonné des mesures appropriées ou que l'intérêt public peut
+être mieux défendu par des mesures autres qu'une procédure pénale des
+mineurs et que
+b) les conditions d'exemption de la peine fixée à l'article 21, alinéa 1,
+DPMin1), sont remplies.
+2
 
-Art. 49 1 Le prévenu est tenu de comparaître personnellement. A moins d'une
-ordonnance contraire, son représentant légal a la même obligation.
+Le président du Tribunal des mineurs peut en outre classer l'affaire si le
+mineur qui a commis l'acte a sa résidence habituelle dans un Etat étranger et
+que l'infraction y est déjà poursuivie ou si cet Etat s'est déclaré prêt à la
+poursuivre.
+
+3
+
+Les dispositions au sens de l'article 44 s'appliquent pas analogie à la
+proposition de classement.
+
+Suspension de la
+procédure aux
+fins de médiation
+
+Art. 46 1 Le président du Tribunal des mineurs peut suspendre la procédure et
+charger une organisation ou une personne reconnue et compétente en la
+matière d'engager une procédure de médiation lorsque :
+a) il n'y a pas lieu de prendre des mesures de protection ou que l'autorité
+civile a déjà ordonné les mesures appropriées;
+b) les conditions d'exemption de la peine fixée à l'article 21, alinéa 1,
+DPMin1), ne sont pas remplies;
+c) les faits sont pour l'essentiel établis;
+d) l'on n'est pas en présence d'un crime vraisemblablement passible d'une
+privation de liberté ferme au sens de l'article 25 DPMin1), et
+e) le mineur, ses représentants légaux et les lésés sont d'accord.
 
 14
 
 182.51
+
 2
 
-Le défaut injustifié peut être puni de réprimande, d'amende jusqu'à 100
-francs ou d'arrêts jusqu'à quarante-huit heures; pour les enfants, des arrêts
-scolaires jusqu'à quatre demi-journées.
-Jugement par
-défaut
-
-Art. 50 1 Si le mineur fait défaut à l'audience de jugement et ne peut être
-amené, le Tribunal peut prononcer son jugement par défaut, pour autant qu'il
-ait été entendu par le président du Tribunal des mineurs et que les opérations
-préliminaires aux débats aient été accomplies.
-2
-
-Le président du Tribunal des mineurs notifie dès que possible par lettre
-recommandée les jugements rendus par défaut.
+Le président du Tribunal des mineurs transmet un mandat écrit précisant les
+modalités à l'organisation ou à la personne indépendante chargée de mener
+la médiation. Il fixe un délai qui peut être prolongé dans des cas
+exceptionnels.
 3
 
-Le mineur condamné à une peine ou astreint à une mesure peut demander
-le relevé du défaut conformément aux articles 313 et suivants du Code de
-procédure pénale.
+Le président du Tribunal des mineurs classe la procédure si, grâce à la
+médiation, un arrangement écrit est intervenu entre la personne lésée et le
+mineur. Il prévoit dans la décision de classement qui doit supporter les frais
+de la procédure de médiation.
+4
+
+Si la procédure de médiation n'aboutit à aucun arrangement dans les délais
+fixés, la procédure pénale suit son cours. Le jugement doit indiquer qui doit
+supporter les frais de la procédure de médiation qui a échoué.
+5
+
+Un recours contre la liquidation des frais prévue par la décision de
+classement peut être formé devant la Chambre d'accusation. Dans les autres
+cas, le recours est régi par les règles qui s'appliquent à celui formé contre le
+jugement.
+Renvoi
+
+Art. 47 1 Si les charges relevées lui paraissent suffisantes pour rendre le
+prévenu suspect d'une action punissable, le président du Tribunal des
+mineurs propose au substitut du procureur le renvoi de l'affaire devant
+l'instance compétente.
+2
+
+L'article 44, alinéa 2, est applicable lors de divergences entre le président du
+Tribunal des mineurs et le substitut du procureur.
+3
+
+L'ordonnance de renvoi désigne :
+
+a) le prévenu;
+b) les faits à sa charge, en indiquant aussi exactement que possible la ou les
+personnes lésées, le lieu, la date à laquelle l'acte punissable a été commis
+et, au besoin, son mode d'exécution;
+c) les dispositions légales applicables;
+d) l'autorité devant laquelle l'affaire est renvoyée;
+e) les objets qui ont été mis en sûreté ou saisis;
+f) la durée de la détention avant jugement, du placement à titre provisionnel
+et de l'observation institutionnelle.
+4
+
+Si les conditions d'un jugement sans débats (art. 48) sont réunies, le
+président du Tribunal des mineurs peut renvoyer le prévenu au juge unique,
+sans l'accord du substitut du procureur.
+
+15
+
+182.51
+
+CHAPITRE III : Jugement sans débats
+Conditions
+
+Art. 48 S'il ressort de l'audition ou des recherches effectuées que le mineur
+n'a besoin d'aucune mesure de protection, le président du Tribunal des
+mineurs peut prononcer le jugement sans ouvrir les débats lorsqu'une
+réprimande, l'astreinte à une prestation personnelle, une amende ou une
+privation de liberté jusqu'à trois mois entrent en considération.
+
+Non-lieu et
+classement
+
+Art. 49 Le jugement sans débats peut s'accompagner d'une proposition de
+non-lieu ou d'une ordonnance de classement concernant l'acte punissable
+réglé par une procédure de médiation.
+
+Jugement
+
+Art. 50 Le jugement indique :
+a) la décision rendue sur le comportement fautif;
+b) la peine prononcée;
+c) la décision rendue sur les points secondaires, notamment sur :
+1. les mesures selon les articles 69 à 73 du Code pénal suisse6);
+2. l'imputation de la détention avant jugement et les ordonnances
+d'exécution;
+3. l'indemnité et les frais de la procédure pénale;
+4. la prise en charge des coûts de la procédure de médiation;
+d) les dispositions légales appliquées;
+e) les voies de droit.
+
+Notification du
+jugement et
+opposition
+
+Art. 51 1 Les décisions prises conformément à l'article 50 ci-dessus sont
+notifiées aux représentants légaux et au mineur capable de discernement.
+2
+
+Il peut être formé opposition dans un délai de dix jours contre un jugement
+prononcé sans débats.
+3
+
+Le délai pour former opposition court dès la notification écrite du jugement.
+
+4
+
+L'opposition oblige le président du Tribunal des mineurs à poursuivre la
+procédure conformément aux articles 44 et suivants.
+5
+
+Les jugements non frappés d'opposition sont transmis sans délai avec le
+dossier au substitut du procureur qui peut également faire opposition dans un
+délai de dix jours.
+
+16
+
+182.51
+
+CHAPITRE IV : Débats
+Préparation des
+débats
+
+Art. 52 1 Si la cause a été renvoyée devant l'autorité de jugement, le
+président du Tribunal des mineurs fixe la date des débats et prend les
+mesures nécessaires à la tenue de l'audience.
+2
+
+Composition du
+Tribunal
+
+Le dossier est mis en circulation parmi les membres du Tribunal.
+
+Art. 53 Lors d'infractions contre l'intégrité sexuelle, le Tribunal est composé,
+sur demande de la victime, comme suit :
+1. le juge unique est du même sexe que la victime;
+2. le Tribunal collégial comprend au moins une personne du même sexe que
+la victime.
+
+Publicité des
+débats, comptes
+rendus de presse
+
+Art. 54 1 Les débats devant le Tribunal des mineurs ne sont pas publics.
+L'article 39, alinéa 2, deuxième phrase, DPMin1), est réservé.
+2
+
+Le président du Tribunal des mineurs peut, sur requête, autoriser des
+personnes qui justifient d'un intérêt digne de protection à assister aux débats.
+3
+
+Les correspondants de presse ne sont pas autorisés à assister aux débats.
+Le président du Tribunal des mineurs peut fournir aux médias des
+informations sur une procédure pénale, pour autant que cela paraisse indiqué.
+Comparution des
+parties; jugement
+par défaut
+
+Art. 55 1 Les mineurs sont tenus de comparaître en personne; sauf
+ordonnance contraire, leurs représentants légaux y sont également tenus. Le
+parent qui ne détient pas l'autorité parentale a le droit de participer aux débats
+pour autant que les intérêts du mineur ne s'y opposent pas.
+2
+
+Les débats ne peuvent avoir lieu en l'absence du mineur, sous réserve de
+l'alinéa 3.
+3
+
+Si les démarches en vue d'ouvrir les débats ont été faites conformément à la
+loi, les débats peuvent avoir lieu pour autant qu'il ait été procédé à un
+interrogatoire du mineur lors de l'instruction et que seule une peine entre en
+considération. Les articles 357 et suivants du Code de procédure pénale4)
+s'appliquent par analogie au relevé du défaut.
+
+17
+
+182.51
+
+4
+
+Si la procédure est suspendue, le dossier est remis au président du Tribunal
+des mineurs en vue de l'appréhension du mineur et de l'élucidation des motifs
+du défaut.
 Intervention du
 substitut du
 procureur
 
-Art. 51 1 Le substitut du procureur prend part aux débats si l'application de
-l'article 91, chiffre 2, du Code pénal suisse entre en considération.
-2
+Art. 56 Le substitut du procureur prend part aux débats si cela est indiqué. Il
+peut présenter des propositions écrites s'il ne comparaît pas personnellement.
 
 Extension de la
 procédure
 
-Dans les autres cas, il lui est loisible de présenter des propositions écrites.
-
-Art. 52 1 L'extension de la procédure à des actes punissables nouvellement
+Art. 57 1 L'extension de la procédure à des actes punissables nouvellement
 découverts n'est admissible que si le prévenu fait des aveux complets et
 dignes de foi et s'il n'y a pas nécessité de compléter les renseignements
 obtenus sur sa personne.
@@ -881,481 +1019,386 @@ obtenus sur sa personne.
 
 A défaut d'extension, le dossier est retourné au président du Tribunal des
 mineurs pour complément d'enquête.
-Administration
-des preuves
-
-Art. 53 L'administration des preuves s'effectue conformément aux articles
-246 et suivants du Code de procédure pénale.
 
 Audition
 personnelle
 
-Art. 54 1 Le prévenu sera entendu, ainsi que son représentant légal, s'il est
-présent.
+Art. 58 1 Le prévenu sera entendu, ainsi que ses représentants légaux, s'ils
+sont présents.
 2
 
-Si l'intérêt du prévenu le justifie, le juge peut ordonner que certaines parties
+Si l'intérêt du mineur le justifie, le juge peut ordonner que certaines parties
 des débats ou que les plaidoiries se dérouleront hors sa présence.
+
 3
 
 Si le prévenu n'assiste pas aux plaidoiries, les conclusions des parties lui
 seront communiquées de façon appropriée et la possibilité de se prononcer lui
 sera donnée.
-
-15
-
-182.51
-
 4
 
-Le juge peut également décider d'interroger le prévenu en l'absence du
-représentant légal. Il sera donné connaissance à ce dernier du résultat de
-l'interrogatoire.
-Appréciation des
+Le juge peut également décider d'interroger le prévenu en l'absence de ses
+représentants légaux. Il sera donné connaissance à ces derniers du résultat
+de l'interrogatoire.
+
+Témoins
+
+Art. 59 Si les personnes tenues de déposer en qualité de témoins font valoir
+qu'elles devraient garder secret un fait à elles confié en raison de leur
+profession ou dont elles ont eu connaissance dans l'exercice de celle-ci, le
+Tribunal peut les dispenser de l'obligation de témoigner pour autant que
+l'intérêt de garder le secret l'emporte sur celui d'établir la vérité.
+
+Administration et
+appréciation des
 preuves
 
-Art. 55 Le juge apprécie librement le résultat de l'administration des preuves.
-
-Contenu du
-jugement
-
-Art. 56 1 Le jugement indique l'infraction commise par le prévenu. Il ordonne
-la mesure légale qui s'impose ou condamne le coupable à la peine
-appropriée.
+Art. 60 1 Le principe de l'immédiateté et de l'oralité des débats s'applique à la
+procédure, sous réserve des alinéas 2 à 5 ci-dessous.
 2
 
-Il décide de l'ajournement de la sanction ou la renonciation à toutes peines
-ou mesures, en application des articles 88, 97 et 98 du Code pénal suisse.
-3
-
-Le juge prononce l'acquittement du prévenu lorsque la preuve de la
-commission d'une infraction n'est pas rapportée. Il ordonne l'abandon des
-poursuites pénales lorsque les conditions légales font défaut.
-Notification,
-indication des
-moyens de
-recours
-
-Art. 57 1 Le jugement est notifié verbalement à l'audience et par lettre
-recommandée à l'enfant ou à l'adolescent, ainsi qu'à son représentant légal.
-2
-
-Il est possible de renoncer à la notification écrite par déclaration consignée
-au procès-verbal. La notification comportera avis des moyens de recours.
-3
-
-Une fois écoulé le délai de recours du prévenu et de son représentant légal,
-le dossier est transmis au substitut du procureur, s'il n'a pas assisté au
-prononcé du jugement.
-TITRE TROISIEME : Les voies de recours
-
-CHAPITRE PREMIER : Les voies de recours ordinaires
-En général
-
-Art. 58 Les voies de recours ordinaires sont :
-a) l'appel;
-b) le pourvoi en nullité.
-
-L'appel
-a) conditions
-
-Art. 59 1 L'appel est possible :
-1. contre les jugements rendus par le Tribunal des mineurs;
-2. contre les jugements rendus par le président du Tribunal des mineurs :
-a) lorsque l'enfant ou l'adolescent a été jugé pour un crime ou un délit ou
-que le ministère public prétend qu'une telle infraction a été commise;
-16
-
-182.51
-b) dans les autres cas, lorsque la décision consiste en une aide éducative
-ou en un traitement spécial ou encore lorsque de telles mesures ont été
-proposées par le substitut du procureur.
-2
-
-Il est possible de limiter l'appel à la mesure ordonnée ou à la peine infligée.
-
-3
-
-Si la cause est appelable, il en est de même de la décision ultérieure de
-l'autorité de jugement concernant la modification de la mesure (art. 85, al. 2,
-86, al. 1, 92, al. 2, et 93 CP), la révocation du sursis (art. 96, chiffre 3, CP) et
-la décision de mesure ou de peine après suspension de la sentence (art. 97,
-al. 2 et 3, CP).
-b) appel
-concernant les
-frais
-
-Art. 60 1 Si des frais sont mis à la charge des parents de l'enfant ou de
-l'adolescent (art. 17, al. 4, et 21, al. 2 et 4 ci-dessus), les intéressés sont en
-droit d'interjeter appel d'une manière indépendante sur ce point.
-2
-
-Si l'appel est recevable au pénal, il peut s'étendre au principe de l'indemnité
-à allouer par l'Etat au prévenu et au montant de cette indemnité.
-c) appel joint
-
-Art. 61 L'appel joint est exclu.
-
-d) audition
-
-Art. 62
-d'appel.
-
-Le pourvoi en
-nullité
-a) motifs
-
-Art. 63 1 Dans les cas non appelables, le pourvoi en nullité à la Cour pénale
-est possible, lorsque sont invoqués les motifs mentionnés à l'article 303,
-chiffres 1 à 3, du Code de procédure pénale.
-
-L'article 54 ci-dessus est applicable par analogie en procédure
-
-2
-
-Dans le délai de recours, les motifs en nullité seront présentés par écrit ou
-verbalement; dans ce dernier cas, il sera dressé un procès-verbal qui devra
-être signé par le recourant.
-b) contenu du
-jugement
-
-Art. 64 1 Dans le cas de nullité au sens de l'article 303, chiffre 5, du Code de
-procédure pénale, la Cour pénale vide elle-même la cause après avoir annulé
-le jugement. L'article 66 ci-après est réservé.
-2
-
-Dans les autres cas de nullité, la Cour pénale annule le jugement et les
-débats qui l'ont précédé et renvoie la cause pour nouveaux débats au juge
-des mineurs. Si cela se justifie, elle peut renvoyer la cause à un Tribunal des
-mineurs ad hoc qu'elle désigne.
-
-17
-
-182.51
-
-Dispositions
-communes
-a) légitimation
-pour recourir
-
-Art. 65 Ont qualité pour recourir :
-
-b) renvoi pour
-nouveaux débats
-
-Art. 66 Le renvoi pour nouveaux débats est réglé conformément à l'article
-299 du Code de procédure pénale.
-
-c) liquidation des
-recours
-
-Art. 67 Les cas de juridiction des mineurs seront traités hors rôle par la Cour
-pénale.
-
-1. le représentant légal;
-2. l'adolescent libéré des écoles et capable de discernement;
-3. l'avocat dûment mandaté et le défenseur d'office;
-4. le substitut du procureur.
-
-CHAPITRE II : La demande en revision
-Conditions
-
-Art. 68 1 Les dispositions de l'article 397 du Code pénal suisse et des articles
-322 et suivants du Code de procédure pénale sont applicables dans la
-procédure dirigée contre des enfants et des adolescents.
-2
-
-Les faits et moyens de preuve nouveaux qui n'ont d'importance que pour le
-choix des mesures ne peuvent faire l'objet d'une demande en revision.
-TITRE QUATRIEME : L'exécution
-I. Compétence;
-1. En général
-
-Art. 69 L'exécution des décisions et jugements prononcés contre des
-mineurs incombe au Tribunal des mineurs et est régie par les dispositions
-suivantes.
-
-2. Juge de
-l'exécution
-a) Tribunal
-
-Art. 70 Le Tribunal est compétent :
-1. dans la procédure d'exécution contre des enfants, pour ordonner des
-mesures au sens des articles 91 à 94 du Code pénal suisse, lorsque
-l'intéressé aura atteint l'âge de quinze ans révolus (art. 86 bis, al. 2, CP);
-2. dans la procédure d'exécution contre les adolescents :
-a) pour ordonner le placement dans une maison d'éducation au travail, un
-foyer de thérapie ou un établissement de rééducation (art. 93 bis, al. 2, et
-art. 93 ter CP);
-b) pour ordonner la réintégration dans un foyer ou un établissement (art. 94,
-ch. 2, et art. 94 bis CP).
+Le dossier est connu des membres du Tribunal.
 
 18
 
 182.51
 
-b) président du
-Tribunal
-
-Art. 71 1 Le président du Tribunal est compétent dans tous les cas où la loi
-n'attribue pas ses compétences au Tribunal et notamment pour :
-a) astreindre après coup l'intéressé à des règles de conduite (art. 91, ch. 1,
-al. 3, art. 94, ch. 2, al. 1, et art. 95, ch. 5, al. 1, CP);
-b) prolonger le temps d'épreuve (art. 94, ch. 2, al. 2, et art. 95, ch. 5, al. 1,
-CP);
-c) ordonner la réintégration en détention (art. 95, ch. 5, al. 1, CP);
-d) accorder la remise conditionnelle des peines et mesures et des décisions
-y afférentes (art. 94, ch. 1 et ch. 4, al. 2, art. 94 bis et 95, ch. 4, CP);
-e) prononcer la levée d'une mesure, d'une règle de conduite et du patronage
-(art. 86 bis, al. 3, art. 94, ch. 4 et 5, art. 94 bis, CP);
-f) ordonner la radiation de l'inscription au casier judiciaire (art. 94, ch. 3, art.
-95, ch. 5, al. 2, CP);
-g) prononcer l'exequatur d'un jugement émanant d'un Etat étranger;9)
-h) exécuter les décisions prises par une autorité d'un Etat étranger.9)
-2
-
-Le président transmet l'affaire avec sa proposition au Tribunal si la
-modification d'une mesure tombant dans la compétence de ce dernier paraît
-justifiée.
-3. Autorité
-disciplinaire
-
-Art. 72 1 Le président du Tribunal des mineurs est compétent pour ordonner,
-pour des raisons disciplinaires, le placement temporaire d'un adolescent dans
-un établissement de rééducation; il fixe la durée de ce placement (art. 93 ter,
-al. 2, CP).
-2
-
-L'adolescent peut, par déclaration immédiate, recourir contre cette décision
-auprès de la Cour pénale qui statue définitivement. Le recours n'a pas d'effet
-suspensif.
-4. Direction de
-l'exécution
-
-Art. 73 1 Le président du Tribunal des mineurs dirige et surveille l'exécution
-des jugements et des décisions. Il peut faire appel aux juges spécialisés et
-aux fonctionnaires du Tribunal des mineurs.
-2
-
-Le Gouvernement édicte les dispositions d'exécution nécessaires.
-
 3
 
-Le président du Tribunal des mineurs transmet en particulier à la Section
-"Caisse et Comptabilité" les jugements comportant des amendes et des frais
-(art. 48 CP); il décide s'il y a lieu de transmettre l'exécution de la peine ou du
-patronage au canton du nouveau domicile (art. 379, ch. 2, al. 1, CP).
-II. Dispositions
-générales
-d'exécution
-1. Placement
-dans un
-établissement
+D'entente avec les parties, le juge peut restreindre l'administration des
+preuves en cas de faits non contestés.
+4
 
-Art. 74 Le placement d'enfants et d'adolescents doit se faire dans des foyers
-et établissements publics ou privés, dont le but et le règlement répondent aux
-exigences des prescriptions légales d'exécution (art. 382 et 384 CP).
+Le juge apprécie librement le résultat de l'administration des preuves en se
+fondant sur les débats et le dossier.
+Contenu du
+jugement
+
+Art. 61 1 Tout jugement comporte l'acquittement ou constate l'acte punissable
+avec ou sans conséquences de droit.
+2
+
+Lorsque les conditions de la poursuite pénale font défaut au moment du
+jugement, le dispositif énonce qu'il n'est pas donné d'autre suite à l'affaire.
+3
+
+Si une procédure de médiation a été menée avec succès, le jugement
+ordonne le classement de l'affaire sur ce point.
+4
+
+Si les actes punissables à juger ont été commis par la personne inculpée
+avant et après l'âge de 18 ans révolus, il est prononcé un verdict de culpabilité
+pour les actes punissables commis après 18 ans.
+Contenu du
+jugement
+
+Art. 62 L'article 50 s'applique par analogie au contenu du jugement.
+
+Notification
+
+Art. 63 1 Le jugement est notifié verbalement à l'audience et par lettre
+recommandée au mineur, ainsi qu'à ses représentants légaux.
+2
+
+Il est possible de renoncer à la notification écrite par déclaration consignée
+au procès-verbal. La notification comportera avis des délais et moyens de
+recours.
+3
+
+Une fois écoulé le délai de recours du prévenu et de ses représentants
+légaux, le dossier est transmis au substitut du procureur, s'il n'a pas assisté
+au prononcé du jugement.
+TITRE IV : Voies de droit
+CHAPITRE PREMIER : Appel
+Voie de droit
+ordinaire
+
+Art. 64 L'appel est la voie de recours ordinaire en procédure devant l'autorité
+de jugement de même que contre les décisions de l'autorité d'exécution. Le
+jugement du Tribunal des mineurs ou de son président est déféré pour
+réforme à la Cour pénale du Tribunal cantonal.
 
 19
 
 182.51
-2. Surveillance
 
-Art. 75 1 Pour la surveillance de l'exécution ainsi que l'exercice du patronage
-pendant le temps d'épreuve après ajournement de la décision, comme aussi
-en cas de sursis à l'exécution de la peine et de libération conditionnelle, le
-Tribunal des mineurs peut faire appel à des organisations de protection de la
-jeunesse et offices d'aide sociale publics ou privés, ainsi qu'à des personnes
-de confiance.
+Forme et délai
+de l'appel
+
+Art. 65 L'appel doit être formé dans les dix jours suivant la communication du
+jugement auprès du Tribunal des mineurs. Il peut l'être par une déclaration
+orale, dont il est dressé acte, ou par une déclaration écrite.
+
+Qualité pour
+recourir
+
+Art. 66 Ont qualité pour recourir :
+1. les représentants légaux;
+2. le mineur capable de discernement;
+3. l'avocat désigné en application de l'article 20, alinéa 1, lettre c;
+4. le substitut du procureur.
+
+Procédure
+accélérée
+
+Art. 67 La Cour pénale traite hors rôle les affaires concernant les mineurs.
+
+Renvoi
+
+Art. 68 Les dispositions sur la procédure des débats s'appliquent par
+analogie, pour autant que la présente ordonnance n'en dispose pas
+autrement.
+
+Appel limité;
+exclusion de
+l'appel joint
+
+Art. 69 1 Est recevable l'appel limité :
+1. à la décision sur le comportement fautif, en cas de pluralité d'actes
+punissables, à certaines décisions en question;
+2. à la sanction;
+3. à d'autres mesures;
+4. à l'indemnité;
+5. à l'attribution des frais.
 2
 
-Le Canton encourage l'institution de secrétariats régionaux, qui pourront
-ainsi être appelés à collaborer à l'administration de la justice pénale des
-mineurs.
-3. Frais de
+Les parents du mineur à la charge desquels ont été mis les frais de la
+défense d'office peuvent interjeter appel séparément contre la décision
+relative aux frais.
+
+3
+
+Participation des
+parties,
+conséquences
+du défaut
+
+L'appel joint est exclu.
+
+Art. 70 1 La Cour pénale peut dispenser le mineur et ses représentants
+légaux de comparaître personnellement si elle estime que leur présence n'est
+pas nécessaire. Si le mineur ou ses représentants légaux ont interjeté appel
+et qu'ils renoncent, en cas de dispense, à comparaître personnellement, ils
+doivent produire un mémoire écrit ou se faire représenter par un mandataire.
+2
+
+Le substitut du procureur prend part à la procédure dans tous les cas
+d'appel. Il peut comparaître personnellement ou produire un mémoire écrit.
+
+20
+
+182.51
+
+3
+
+L'appel est déclaré irrecevable si l'appelant ne fait usage d'aucune des
+possibilités prévues (al. 1, 2ème phrase, al. 2, 2ème phrase).
+Teneur du
+jugement
+
+Art. 71 1 La Cour pénale renvoie le dossier à l'instance précédente si elle
+constate que le mineur acquitté par le Tribunal des mineurs pourrait avoir
+commis un acte punissable. Elle procède de même si, dans le cas de l'article
+21 DPMin1), elle estime qu'il a été renoncé à tort à une mesure ou à une
+sanction. Le Tribunal des mineurs est lié aux considérants de la Cour pénale.
+2
+
+Si la Cour pénale constate que les renseignements obtenus au sujet de la
+situation personnelle et sociale du mineur sont insuffisants, elle renvoie
+l'affaire au Tribunal des mineurs pour complément d'instruction et nouvelle
+décision quant à la mesure ou à la sanction. Le Tribunal des mineurs est lié
+aux considérants de la Cour pénale.
+3
+
+S'il existe des vices de procédure majeurs auxquels il ne peut être remédié
+en instance supérieure, la Cour pénale procède conformément à l'article 342
+du Code de procédure pénale4).
+4
+
+Dans tous les autres cas, la Cour pénale se prononce elle-même.
+
+CHAPITRE II : Révision
+Conditions
+
+Art. 72 1 Les dispositions des articles 385 du Code pénal suisse6) et des
+articles 366 et suivants du Code de procédure pénale4) sont applicables dans
+la procédure dirigée contre des mineurs.
+2
+
+Les faits et moyens de preuve nouveaux qui n'ont d'importance que pour le
+choix des mesures ne peuvent faire l'objet d'une demande en révision.
+3
+
+La demande en révision n'est pas admise contre un jugement
+d'acquittement.
+TITRE V : Exécution
+Compétence
+
+Art. 73 L'exécution des décisions et jugements prononcés contre la personne
+mineure incombe au Tribunal des mineurs.
+
+21
+
+182.51
+
+Transfert,
+recours
+
+Art. 74 1 Avant d'être transféré, un mineur placé dans un établissement
+d'éducation ou de traitement conformément à l'article 15 DPMin1) doit être
+entendu, de même que ses représentants légaux. Un déplacement transitoire
+n'est pas considéré comme un transfert.
+2
+
+La décision de transfert est motivée et notifiée par écrit, avec indication des
+voie et délai de recours, au mineur et à ses représentants légaux.
+3
+
+Elle peut faire l'objet d'un recours auprès de la Cour pénale qui statue
+définitivement. Le recours n'a pas d'effet suspensif, sauf décision contraire de
+la Cour pénale.
+Transfert pour
+des raisons
+disciplinaires
+
+Art. 75 1 Le transfert d'un mineur dans un établissement fermé ordonné pour
+des raisons disciplinaires par le président du Tribunal des mineurs peut durer
+trois mois au maximum. Dans un tel cas, le mineur ne peut être isolé qu'à titre
+exceptionnel des autres mineurs pendant sept jours consécutifs au plus. Les
+articles 20 et 21 ne sont pas applicables.
+2
+
+L'intéressé est entendu préalablement au transfert. La décision de transfert
+indique les voie et délai de recours et est notifiée oralement au mineur.
+3
+
+L'intéressé peut, par déclaration immédiate ou, au plus tard, dans un délai
+de cinq jours, recourir contre cette décision auprès de la Cour pénale, qui
+statue définitivement. Le recours n'a pas d'effet suspensif, sauf décision
+contraire de la Cour pénale.
+Mandat
+d'amener,
+détention, arrêts
+
+Art. 76 1 Le président du Tribunal des mineurs peut ordonner que le mineur
+qui se soustrait à l'exécution de la mesure en prenant la fuite ou qui persiste à
+s'y opposer lui soit amené, qu'il soit arrêté ou placé en détention.
+2
+
+Dans le cas où le président du Tribunal des mineurs ordonne le placement
+en détention afin de garantir l'exécution des mesures prononcées, le mineur
+doit être entendu dès que possible, et il convient de préparer le début ou la
+poursuite de l'exécution des mesures.
+3
+
+Lorsque les conditions prévues à l'alinéa 1 sont remplies, le président du
+Tribunal des mineurs peut mettre le mineur aux arrêts pour dix jours au
+maximum si aucune mesure moins rigoureuse ne suffit à garantir l'exécution
+de la mesure. La personne concernée est préalablement entendue par le
+président ou par un collaborateur du Tribunal des mineurs.
+
+22
+
+182.51
+
+4
+
+La décision est susceptible d'un recours, qui doit être formé séance tenante
+ou, au plus tard, dans un délai de cinq jours auprès de la Cour pénale. Celleci statue définitivement. Le recours n'a pas d'effet suspensif, sauf décision
+contraire de la Cour pénale.
+5
+
+Le mineur mis aux arrêts sera incarcéré dans des locaux spéciaux et ne
+devra pas être mis en contact avec des adultes détenus.
+Direction de
 l'exécution
 
-Art. 76
-liberté.
+Art. 77 1 Le président du Tribunal des mineurs dirige et surveille l'exécution
+des jugements et des décisions. Il peut faire appel aux juges spécialisés et
+aux fonctionnaires du Tribunal des mineurs.
+2
 
-1
+Le président du Tribunal des mineurs transmet en particulier à la Trésorerie
+générale les jugements comportant des amendes et des frais.
+Placement
 
-L'Etat supporte les frais de l'exécution des peines privatives de
+Art. 78 Le placement de mineurs chez des particuliers ou dans un
+établissement d'éducation ou de traitement est soumis au respect par ces
+derniers des prescriptions légales d'exécution.
 
+Surveillance
+
+Art. 79 Le Tribunal des mineurs peut faire appel à des organisations
+publiques ou privées de protection de la jeunesse, à des Services sociaux ou
+à des personnes de confiance pour surveiller l'exécution des mesures de
+protection et assurer l'accompagnement lors d'une privation de liberté assortie
+d'un sursis ou en cas de libération conditionnelle.
+
+Frais de
+l'exécution
+
+Art. 80 1 L'Etat supporte les frais de l'exécution des peines.
 2
 
 L'Etat supporte les frais de l'exécution des mesures, pour autant que ceux-ci
 ne sont pas mis à la charge du délinquant ou de ses parents, conformément à
 l'alinéa 3 ci-dessous. Ces frais sont soumis à la répartition des charges,
-conformément à la loi sur les œuvres sociales11).
+conformément à la loi sur l'action sociale.
 3
 
-En ordonnant les mesures, le Tribunal des mineurs fixe la part de frais que
-le délinquant ou ses parents devront verser pendant la durée de l'exécution et
-il détermine le mode de paiement.
+En ordonnant les mesures, le Tribunal des mineurs ou son président fixe la
+part de frais que le délinquant ou ses parents devront verser pendant la durée
+de l'exécution et il détermine le mode de paiement, conformément à l'article
+43, alinéas 4 et 5, DPMin1).
 4
 
 Les frais seront fixés en fonction de la situation financière des débiteurs. Si
 ces derniers se révèlent incapables de les supporter, ils en seront dispensés
 en tout ou partie.
+
+23
+
+182.51
 5
 
 La décision quant à la participation aux frais peut être modifiée et adaptée
 aux conditions financières nouvelles des débiteurs.
+
 6
 
 La décision quant à la participation aux frais d'exécution d'une mesure peut
 être portée devant la Cour pénale dans le délai de dix jours.
-7
 
-Le Gouvernement édicte les instructions spéciales nécessaires concernant
-les frais d'exécution.
-III. Procédure
-Art. 77 1 Les articles 46 et suivants s'appliquent par analogie à la procédure
-devant le juge de
-devant le juge de l'exécution.
-l'exécution
-1. Droit
-applicable;
-2
-Il est cependant loisible au juge de faire abstraction d'un débat oral. Dans ce
-frais de l'Etat
+TITRE VI : Dispositions finales
+Durée de
+l'ordonnance
+urgente
 
-cas, il doit renseigner le prévenu libéré des écoles et capable de
-discernement ainsi que son représentant légal et leur donner l'occasion de se
-prononcer dans un délai de dix jours.
-
-20
-
-182.51
-3
-
-Si le prévenu ou son représentant légal s'oppose à la liquidation sans
-débats, la procédure des débats doit avoir lieu.
-4
-
-Les frais de la décision du juge de l'exécution peuvent être mis à la charge
-de celui qui a fait l'objet du jugement ou de ses parents, lorsqu'ils les ont
-provoqués par une attitude fautive.
-2. Voies de
-recours
-
-Art. 78 1 Il est possible de se pourvoir en nullité contre les décisions du juge
-de l'exécution conformément aux articles 63 et suivants.
-2
-
-Les décisions prises en application de l'article 71, alinéa 1, lettres g et h,
-sont susceptibles d'appel, dans les dix jours, auprès de la Cour pénale.9)
-TITRE CINQUIEME : Attributions civiles
-Attributions de
-caractère
-tutélaire et
-administratif
-a) en général
-
-Art. 79 Le président du Tribunal des mineurs a encore les autres attributions
-suivantes :
-
-b) mesures
-d'information;
-transmission du
-dossier
-
-Art. 80 1 Dans les cas de recherches selon l'article 79, chiffre 2, le président
-a qualité pour accomplir, avec l'accord de l'autorité tutélaire, les actes
-d'instruction nécessaires. Pour ses recherches, il a les mêmes attributions
-que l'autorité tutélaire. Les frais de l'enquête sont à la charge de la commune
-compétente.
-
-1. Il renseigne l'autorité tutélaire compétente et lui soumet des propositions
-lorsqu'il n'est pas donné d'autres suites à la procédure, que celle-ci aboutit
-à un non-lieu ou que le prévenu est acquitté, dans les cas où l'application
-des articles 311 et suivants du Code civil suisse (CC)12) entre en ligne de
-compte.
-2. Il peut, avec l'accord de l'autorité tutélaire, prendre des informations sur la
-personne et l'entourage de l'enfant ou de l'adolescent lorsqu'il apprend
-officiellement l'existence d'un cas de mise en danger, d'abandon moral ou
-de nécessité d'un traitement spécial et qu'aucune procédure n'est
-pendante contre l'enfant ou l'adolescent.
-
-2
-
-Une fois les informations prises, le président du Tribunal des mineurs
-transmet le dossier, si pareille mesure s'impose, à l'autorité de tutelle
-compétente avec un rapport et des propositions en vue de la suite à donner à
-l'affaire et d'une décision.
-c) décision de
-l'autorité de
-tutelle
-
-Art. 81 1 L'autorité de tutelle compétente notifie sa décision au président du
-Tribunal des mineurs.
-
-21
-
-182.51
-2
-
-Celui-ci a un droit de recours contre cette décision (art. 420 CC).
-
-DISPOSITIONS FINALES ET TRANSITOIRES
-Dispositions
-transitoires
-
-Art. 82 Dès l'entrée en vigueur de la présente loi, les causes qui, à la même
-date, se trouveront encore en instruction, seront terminées selon l'ancienne loi
-jusqu'au renvoi devant le tribunal ou jusqu'au non-lieu. La loi nouvelle
-s'appliquera, en revanche, au renvoi lui-même et à la procédure ultérieure.
-
-Abrogation du
-droit ancien
-
-Art. 83 La présente loi abroge toutes dispositions contraires.
+Art. 81 La présente ordonnance déploie ses effets jusqu'à l'entrée en vigueur
+d'une loi portant sur la même matière, mais au plus durant un an dès son
+entrée en vigueur.
 
 Entrée en
 vigueur
 
-Art. 84 Le Gouvernement fixe la date de l'entrée en vigueur13) de la présente
-loi.
-Delémont, le 9 novembre 1978
+Art. 82 La présente ordonnance entre en vigueur le 1er janvier 2007.
+Delémont, le 12 décembre 2006
 
-AU NOM DE L'ASSEMBLEE CONSTITUANTE
-DE LA REPUBLIQUE ET CANTON DU JURA
-Le président : François Lachat
-Le secrétaire général : Joseph Boinay
+AU NOM DU GOUVERNEMENT DE LA
+REPUBLIQUE ET CANTON DU JURA
+La présidente : Elisabeth Baume-Schneider
+Le chancelier : Sigismond Jacquod
 
 1)
-
-RSJU 101
-Nouvelle teneur selon le ch. VI de la loi du 13 septembre 2000 modifiant les actes
-er
-législatifs liés à la réforme de la justice, en vigueur depuis le 1 janvier 2001
-3)
-Introduit par le ch. VI de la loi du 13 septembre 2000 modifiant les actes législatifs liés à la
-er
-réforme de la justice, en vigueur depuis le 1 janvier 2001
-4)
-RS 311.0
-5)
-RSJU 321.1
-6)
-Nouvelle appellation selon l'art. 75 LOJ. Il a été tenu compte de cette modification dans
-toute la présente loi.
-7)
-RS 311.01
-8)
-RS 312.0
-9)
-er
-Introduit par le ch. I de la loi du 23 décembre 1982, en vigueur depuis le 1 avril 1983
-10)
-RSJU 176.11
-11)
-RSJU 850.1
-12)
-RS 210
-13) er
-1 janvier 1979
 2)
+4)
+5)
+6)
 
-22
+RS 311.1
+RSJU 101
+RSJU 321.1
+RS 312.5
+RS 311.0
+
+24
