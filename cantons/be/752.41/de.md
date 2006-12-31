@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "752.41"
 title: "Wassernutzungsgesetz"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/106785/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/106796/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20276"
 format: "pdf"
 ---
@@ -555,7 +555,7 @@ IX. Strafbestimmungen und Rechtspflege
 1. Strafbestimmungen
 Art. 42
 Tatbestände
-1 Wer vorsätzlich
+1 Mit Busse bis zu 40 000 Franken wird bestraft, wer vorsätzlich [Absatz 1 Fassung vom 14. 12. 2004]
 
 a
 
@@ -569,9 +569,8 @@ eine Konzession oder Bewilligung zu verfügen,
 
 c
 
-in anderer Weise gestützt auf dieses Gesetz erlassenen Verfügungen zuwiderhandelt,
+in anderer Weise gestützt auf dieses Gesetz erlassenen Verfügungen zuwiderhandelt.
 
-wird mit Haft oder mit Busse bis zu 40 000 Franken bestraft.
 2 Handelt die Täterschaft fahrlässig, beträgt die Strafe Busse bis zu 20 000 Franken.
 
 Art. 43
@@ -647,8 +646,10 @@ Inkraftsetzung auf den 1. Januar 1998
 Anhang
 11.11.1996 G
 BAG 97–139, in Kraft am 1. 1. 1998
-Änderung
+Änderungen
 22.9.2002 G
 BAG 03–37, in Kraft am 1. 1. 2003
 II.
 Artikel 36a Absatz 2 tritt rückwirkend auf den 1. 1. 2001 in Kraft
+14.12.2004 G
+über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
