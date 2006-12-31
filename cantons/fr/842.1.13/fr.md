@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "842.1.13"
 title: "Verordnung über die Versicherten mit Anspruch auf Verbilligung der Krankenkassenprämien"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/23889/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/23890/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5390"
 format: "pdf"
 ---
 
 842.1.13
 Ordonnance
-du 10 janvier 2006
+du 9 janvier 2007
 
 fixant le cercle des ayants droit à la réduction des primes
 d’assurance-maladie
@@ -21,8 +21,8 @@ Vu la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal) ;
 Vu la loi du 24 novembre 1995 d’application de la loi fédérale sur
 l’assurance-maladie (LALAMal) ;
 Vu la loi fédérale du 19 mars 1965 sur les prestations complémentaires à
-l’assurance-vieillesse, survivants et invalidité (LPC), dans sa teneur du 20
-juin 1997, et son ordonnance du 15 janvier 1971 (OPC) ;
+l’assurance-vieillesse, survivants et invalidité (LPC), dans sa teneur du
+20 juin 1997, et son ordonnance du 15 janvier 1971 (OPC) ;
 Sur la proposition de la Direction de la santé et des affaires sociales,
 
 Arrête :
@@ -34,8 +34,8 @@ a) pour le contribuable salarié ou retraité :
 – les primes et cotisations d’assurance (codes 4.11 à 4.14)
 – les intérêts passifs privés pour la part qui excède 30 000 francs
 (code 4.21)
-– les frais d’entretien d’immeubles pour la part qui excède 15 000
-francs (code 4.31)
+– les frais d’entretien d’immeubles pour la part qui excède
+15 000 francs (code 4.31)
 – le vingtième (5 %) de la fortune imposable (code 7.91) ;
 b) pour le contribuable indépendant :
 – les primes de caisse-maladie et accidents (code 4.11)
@@ -65,13 +65,13 @@ revenu déterminant inférieur à :
 – 37 400 francs pour les personnes seules sans enfant ;
 – 45 900 francs pour les personnes seules avec enfant(s) à charge ;
 – 55 400 francs pour les couples mariés.
-2 A ces montants s’ajoutent 10 000 francs par enfant à charge.
+2 A ces montants s’ajoutent 10 300 francs par enfant à charge.
 Art. 3
 Les assurés ou les familles dont le revenu brut ou les actifs bruts (code
 3.91) excèdent 150 000 francs de revenu ou 1 million de francs de fortune
 n’ont pas droit à la réduction des primes.
 Art. 4
-1 Les taux de la réduction des primes pour l’année 2006 sont fixés comme
+1 Les taux de la réduction des primes pour l’année 2007 sont fixés comme
 il suit :
 – 23 % de la prime moyenne régionale pour les assurés ou les familles
 qui ont un revenu déterminant de moins de 15 % inférieur à la limite
@@ -97,10 +97,11 @@ légale applicable ;
 – 100 % de la prime moyenne régionale pour les bénéficiaires de l’aide
 sociale matérielle.
 2 Pour les enfants et les jeunes adultes en formation jusqu’à 25 ans, le taux
-de la réduction s’élève au minimum à 50 % de la prime moyenne régionale.
+de la réduction s’élève au minimum à 50 % de la prime moyenne
+régionale.
 3 Le montant de la prime moyenne pris en compte est celui qui a été fixé
-par le Département fédéral de l’intérieur, dans son ordonnance du 25
-octobre 2005, pour le calcul des prestations complémentaires à l’AVS et à
+par le Département fédéral de l’intérieur, dans son ordonnance du 24
+octobre 2006, pour le calcul des prestations complémentaires à l’AVS et à
 l’AI.
 4 La réduction ne peut pas dépasser 100 % de la prime nette due par
 l’assuré pour l’assurance obligatoire des soins.
@@ -115,10 +116,10 @@ Département fédéral de l’intérieur.
 2 La prestation complémentaire versée s’élève au moins au montant de
 cette prime moyenne.
 Art. 6
-L’ordonnance du 11 janvier 2005 fixant le cercle des ayants droit à la
+L’ordonnance du 10 janvier 2006 fixant le cercle des ayants droit à la
 réduction des primes d’assurance-maladie (RSF 842.1.13) est abrogée.
 Art. 7
 La présente ordonnance entre en vigueur avec effet rétroactif au 1er janvier
-2006.
+2007.
 
 3
