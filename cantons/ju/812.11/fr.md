@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "812.11"
 title: "Arrêté portant adhésion de la République et Canton du Jura à la convention intercantonale du 3 juin 1971 sur le contrôle des médicaments"
 lang: "fr"
-version: "1979-01-01"
-source: "https://www.lexfind.ch/tolv/49577/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/49579/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9363"
 format: "pdf"
 ---
@@ -105,7 +105,6 @@ e) la réclame faite à l'intention du public en faveur d'agents thérapeutiques
 f) l'interdiction de certaines formes de mise en circulation d'agents
 thérapeutiques;
 g) les taxes.
-
 2
 
 812.11
@@ -124,7 +123,7 @@ ans au plus à compter de son entrée en vigueur.
 confiscation
 
 Art. 6 1 Les infractions commises à la présente loi ou à ses dispositions
-d'exécution sont punies des arrêts ou de l'amende.
+d'exécution sont punies de l'amende.7)
 2
 
 Indépendamment de toute procédure pénale, le Département a la faculté
@@ -152,6 +151,10 @@ Canton du Jura, son accord à des modifications qui pourraient être apportées
 les agents thérapeutiques. Il a la compétence de dénoncer la convention et de
 s'en départir.
 
+3
+
+812.11
+
 Entrée en
 vigueur
 
@@ -162,7 +165,8 @@ AU NOM DE L'ASSEMBLEE CONSTITUANTE
 DE LA REPUBLIQUE ET CANTON DU JURA
 Le président : François Lachat
 Le secrétaire général : Joseph Boinay
-3
+
+4
 
 812.11
 
@@ -216,7 +220,7 @@ pour la vente
 Art. 3 1 Les cantons soumettent la fabrication des médicaments et leur
 commerce de gros à une autorisation.
 
-4
+5
 
 812.11
 
@@ -275,14 +279,16 @@ en règle générale deux fois par an.
 L'assemblée des délégués est convoquée et dirigée par le président du
 comité directeur. Le président est tenu de convoquer une assemblée
 extraordinaire lorsque six cantons le demandent.
+
+6
+
+812.11
+
 3
 
 L'assemblée peut prendre des décisions lorsque la moitié au moins de ses
 membres sont présents. Elle prend ses décisions à la majorité des voix.
 Chaque canton a une voix; le président, au besoin, départage.
-5
-
-812.11
 2. Compétence
 
 Art. 8 L'assemblée des délégués :
@@ -339,16 +345,15 @@ Art. 12 L'Office intercantonal de contrôle des médicaments a son siège à
 Berne. Il se compose de l'administration, du laboratoire et des collèges
 d'experts.
 
+7
+
+812.11
+
 2. Tâches
 
 Art. 13 1 L'Office intercantonal de contrôle analyse, expertise et enregistre les
 agents thérapeutiques dont la vente est subordonnée à une autorisation
 cantonale. L'analyse et l'expertise peuvent être périodiquement renouvelées.
-
-6
-
-812.11
-
 2
 
 L'Office intercantonal de contrôle communique aux cantons le résultat de
@@ -393,17 +398,17 @@ Art. 14 1 Pour couvrir ses frais, l'Office intercantonal de contrôle perçoit d
 taxes de contrôle comprenant des taxes de base et des taxes de vignette, le
 montant de des dernières étant échelonné d'après l'importance économique
 des agents thérapeutiques (chiffre d'affaires).
+
+8
+
+812.11
+
 2
 
 L'entreprise doit supporter les frais des inspections exécutées conformément
 à l'article 13, alinéa 5. L'assemblée des délégués édicte le tarif applicable au
 calcul des frais des inspections et examens effectués selon l'article 13,
 alinéa 4.
-
-7
-
-812.11
-
 3
 
 Les cantons allouent en outre à l'Office intercantonal de contrôle des
@@ -454,8 +459,7 @@ Art. 17 1 Les cantons prendront les mesures nécessaires pour empêcher la
 mise dans le commerce d'agents thérapeutiques ne répondant pas aux
 prescriptions de la présente convention. Ils adapteront leurs législations
 cantonales à la présente convention et à ses dispositions d'exécution.
-
-8
+9
 
 812.11
 
@@ -485,16 +489,17 @@ Liechtenstein le 3 juin 1971 à Coire.
 4)
 5)
 6)
+7)
 
 Loi du 6 novembre 1972 portant adhésion du canton de Berne à la Convention
 intercantonale du 3 juin 1971 sur le contrôle des médicaments (RSB 813.11)
 RS 812.101
-er
-Nouvelle désignation selon la loi du 11 septembre 1980, en vigueur depuis le 1 janvier
+Nouvelle désignation selon la loi du 11 septembre 1980, en vigueur depuis le 1er janvier
 1981
 RS 311.0
 RSJU 175.1
-er
-1 janvier 1979
+1er janvier 1979
+Nouvelle teneur selon le ch. XX de la loi du 22 novembre 2006 modifiant les actes
+législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
 
-9
+10
