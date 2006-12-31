@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Ordinanza del 28 ottobre 1998 sulla protezione delle acque (OPAc)"
 short: "OPAc"
 lang: "it"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20061001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20061001-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione delle acque
 814.201
 
 (OPAc)
-del 28 ottobre 1998 (Stato 23 agosto 2005)
+del 28 ottobre 1998 (Stato 7 novembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 9, 14 capoverso 7, 16, 19 capoverso 1, 27 capoverso 2, 46
@@ -713,9 +713,7 @@ Analisi e obblighi di annuncio
 1 I detentori di stazioni centrali di depurazione delle acque di scarico devono prov-
 
 vedere affinché la qualità dei fanghi di depurazione venga analizzata periodicamente.
-2 I detentori devono annunciare i risultati all’autorità. Quest’ultima invia ogni anno
-
-un riepilogo dei risultati all’Ufficio federale dell’ambiente (Ufficio federale)11.
+2 ...11
 3 Se i fanghi di depurazione destinati, secondo il piano di smaltimento, ad essere
 
 utilizzati come fertilizzante non soddisfano i requisiti sulla fornitura di cui
@@ -733,7 +731,6 @@ almeno 10 anni e metterli a disposizione dell’autorità se questa lo richiede.
 9
 10
 11
-
 12
 13
 
@@ -743,9 +740,7 @@ Nuovo testo giusta il n. 1 dell’all. n. III all’O del 9 giu. 1986, in vigore
 (RU 2003 940).
 Abrogato dal n. 1 dell’all. n. III all’O del 9 giu. 1986, con effetto dal 1° mag. 2003
 (RU 2003 940).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell'art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica
-è stato tenuto conto in tutto il presente testo.
+Abrogato dal n. I dell'O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4291).
 RS 814.81
 Abrogato dal n. 1 dell’all. n. III all’O del 9 giu. 1986 (RU 2003 940). Nuovo testo giusta
 il n. II 9 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze in relazione
@@ -950,6 +945,9 @@ quantità di prelievo sono già stabilite.
 3 Delimitano le aree di protezione delle acque sotterranee descritte nell’allegato 4
 cifra 13 (art. 21 LPAc) allo scopo di proteggere le acque sotterranee destinate a
 essere utilizzate.
+4 Per la designazione dei settori di protezione delle acque e per la delimitazione delle
+
+zone e delle aree di protezione delle acque sotterranee si basano sulle conoscenze
 
 17
 
@@ -963,9 +961,6 @@ dal 1° ago. 2005 (RU 2005 2695).
 
 Protezione dell'equilibrio ecologico
 
-4 Per la designazione dei settori di protezione delle acque e per la delimitazione delle
-
-zone e delle aree di protezione delle acque sotterranee si basano sulle conoscenze
 idrogeologiche disponibili; se queste ultime non sono sufficienti, provvedono
 all’esecuzione delle necessarie indagini idrogeologiche.
 Art. 30
@@ -994,7 +989,7 @@ freatica importanti per l’approvvigionamento idrico.
 
 2 Le carte di protezione delle acque sono accessibili al pubblico. I Cantoni inviano
 
-all’Ufficio federale e ai Cantoni limitrofi interessati un esemplare di ciascuna carta
+all’Ufficio federale18 e ai Cantoni limitrofi interessati un esemplare di ciascuna carta
 di protezione delle acque (modifiche comprese).
 Art. 31
 
@@ -1014,6 +1009,10 @@ predisporre i necessari dispositivi di sorveglianza, di allarme e d’intervento
 
 2 L’autorità provvede affinché:
 
+18
+
+14
+
 a.
 
 per gli impianti esistenti nelle zone di cui al capoverso 1 e che presentano un
@@ -1029,26 +1028,23 @@ falda freatica vengano eliminati entro un termine di tempo adeguato e, fino
 alla loro eliminazione, vengano adottate misure per la protezione dell’acqua
 potabile, in particolare la sterilizzazione o il filtraggio.
 
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica
+è stato tenuto conto in tutto il presente testo.
+
+Protezione delle acque – O
+
 Art. 32
+
+814.201
 
 Autorizzazioni per impianti e attività nei settori particolarmente
 minacciati
 
-1 Nei
+1 ...19
+2 Nei settori particolarmente minacciati (art. 29) è necessaria un’autorizzazione ai
 
-settori particolarmente minacciati è necessaria un’autorizzazione ai sensi
-dell’articolo 19 capoverso 2 LPAc per la costruzione o la modificazione di impianti
-(comprese le installazioni di deposito per derrate alimentari, mangimi o concimi
-aziendali liquidi) che rappresentano un pericolo per le acque.
-
-14
-
-Protezione delle acque – O
-
-814.201
-
-2 Nei settori particolarmente minacciati Au e Zu è necessaria in particolare un’autorizzazione per:
-
+sensi dell’articolo 19 capoverso 2 LPAc in particolare per:20
 a.
 
 costruzioni sotterranee;
@@ -1071,8 +1067,15 @@ scoprimenti della falda freatica;
 
 f.
 
-perforazioni.
+perforazioni;
 
+g.21 impianti di deposito per concimi aziendali liquidi;
+h.22 impianti di deposito per liquidi nocivi alle acque che in piccole quantità sono
+suscettibili di inquinare le acque, aventi un volume utile di oltre 2000 l per
+contenitore per il deposito;
+i.23 impianti di deposito per liquidi nocivi alle acque, aventi un volume utile di
+oltre 450 l, situati in zone ed aree di protezione delle acque sotterranee;
+j.24 piazzole di travaso per liquidi nocivi alle acque.
 3 Se è necessaria un’autorizzazione, i richiedenti devono dimostrare che le esigenze
 
 relative alla protezione delle acque sono soddisfatte e presentare la necessaria documentazione (all’occorrenza, munita di indagini idrogeologiche).
@@ -1080,6 +1083,55 @@ relative alla protezione delle acque sono soddisfatte e presentare la necessaria
 
 possibile garantire una sufficiente protezione delle acque; essa stabilisce anche le
 esigenze relative alla chiusura dell’impianto.
+
+19
+20
+21
+22
+23
+24
+
+Abrogato dal n. I dell'O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4291).
+Nuovo testo giusta il n. I dell'O del 18 ott. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4291).
+Introdotta dal n. I dell'O del 18 ott. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4291).
+Introdotta dal n. I dell'O del 18 ott. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4291).
+Introdotta dal n. I dell'O del 18 ott. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4291).
+Introdotta dal n. I dell'O del 18 ott. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4291).
+
+15
+
+814.201
+Art. 32a25
+
+Protezione dell'equilibrio ecologico
+
+Controllo degli impianti di deposito per liquidi nocivi alle acque
+
+1 Nel caso di impianti di deposito per i quali è necessaria un’autorizzazione (art. 32
+
+cpv. 2 lett. h ed i), i detentori devono far eseguire ogni 10 anni un controllo visivo
+dei danni effettuato dall’esterno.
+2 Un controllo visivo dei danni deve essere eseguito dall’interno ogni 10 anni per:
+
+a.
+
+i contenitori per il deposito, aventi un volume utile di oltre 250 000 l, senza
+opere di protezione o senza doppio fondo;
+
+b.
+
+i contenitori per il deposito interrati a parete semplice.
+
+3 I detentori devono provvedere affinché il funzionamento dei sistemi indicatori di
+
+perdite degli impianti di deposito per liquidi nocivi alle acque venga controllato ogni
+due anni per i contenitori e le condotte a parete doppia e una volta l’anno per i
+contenitori e le condotte a parete semplice.
 
 Capitolo 6: Mantenimento di adeguati deflussi residuali
 Art. 33
@@ -1095,8 +1147,8 @@ con deflusso permanente.
 2 Se il corso d’acqua non presenta un deflusso permanente nel luogo del prelievo,
 
 l’autorità provvede affinché vengano adottate le misure necessarie in base alla legge
-federale del 1° luglio 196618 sulla protezione della natura e del paesaggio e alla
-legge federale del 21 luglio 199119 sulla pesca.
+federale del 1° luglio 196626 sulla protezione della natura e del paesaggio e alla
+legge federale del 21 giugno 199127 sulla pesca.
 Art. 34
 
 Piani di protezione e di utilizzazione delle acque
@@ -1106,8 +1158,11 @@ Piani di protezione e di utilizzazione delle acque
 lizzazione delle acque (art. 32 lett. c LPAc) all’Ufficio federale.
 2 La domanda contiene:
 
-18
-19
+25
+26
+27
+
+16
 
 a.
 
@@ -1117,18 +1172,19 @@ b.
 
 i motivi per cui le misure previste costituiscono una compensazione sufficiente alla riduzione dei deflussi residuali minimi;
 
-RS 451
-RS 923.0
-
-15
-
-814.201
 c.
-
-Protezione dell'equilibrio ecologico
 
 le indicazioni sulle modalità che permetteranno di fissare in modo vincolante
 per tutti, per la durata della concessione, le misure previste.
+
+Introdotto dal n. I dell'O del 18 ott. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4291).
+RS 451
+RS 923.0
+
+Protezione delle acque – O
+
+814.201
 
 3 Nell’ambito dei piani di protezione e utilizzazione delle acque sono considerate
 
@@ -1154,9 +1210,6 @@ Inventario dei prelievi d’acqua esistenti
 1 Per i prelievi d’acqua destinati allo sfruttamento della forza idrica, l’inventario
 
 (art. 82 cpv. 1 LPAc) prevede almeno le indicazioni seguenti:
-
-16
-
 a.
 
 la denominazione del prelievo e della restituzione di acqua (nomi, coordinate, altezza s.l.m., eventualmente nome della centrale e dell’impianto di
@@ -1201,16 +1254,18 @@ i.
 l’indicazione se il corso d’acqua dal quale avviene il prelievo attraversa o
 meno paesaggi o biotopi inclusi in inventari nazionali o cantonali.
 
-Protezione delle acque – O
-
-814.201
-
 2 Per
 
 i prelievi con installazioni fisse che possono essere autorizzati ai sensi
 dell’articolo 30 lettera a LPAc e che non servono allo sfruttamento della forza idrica,
 nell’inventario devono figurare almeno lo scopo del prelievo e le indicazioni di cui
 al capoverso 1 lettere a, b, d, h e i.
+
+17
+
+814.201
+
+Protezione dell'equilibrio ecologico
 
 3 Per
 
@@ -1277,12 +1332,7 @@ d.
 
 i termini previsti per l’esecuzione del risanamento.
 
-17
-
-814.201
 Art. 39
-
-Protezione dell'equilibrio ecologico
 
 Obbligo di informare
 
@@ -1291,7 +1341,13 @@ Obbligo di informare
 dell’inventario e del rapporto sul risanamento.
 2 L’autorità può esigere che il beneficiario effettui misurazioni del deflusso.
 
+18
+
+Protezione delle acque – O
+
 Art. 40
+
+814.201
 
 Presentazione, aggiornamento e accessibilità degli inventari, degli
 elenchi e dei rapporti sul risanamento
@@ -1339,14 +1395,7 @@ spurgo o lo svuotamento.
 3 I capoversi 1 e 2 non si applicano agli abbassamenti immediati del livello delle
 
 acque dovuti a eventi straordinari (art. 40 cpv. 3 LPAc).
-
-18
-
-Protezione delle acque – O
-
 Art. 43
-
-814.201
 
 Estrazione di ghiaia, sabbia e altri materiali dai corsi d’acqua
 
@@ -1362,6 +1411,11 @@ b.
 
 a lungo termine l’attività estrattiva non provochi un abbassamento del letto
 al di fuori del perimetro di estrazione;
+19
+
+814.201
+
+Protezione dell'equilibrio ecologico
 
 c.
 
@@ -1413,14 +1467,8 @@ b.
 
 se necessario, altre esigenze per l’immissione nei corsi d’acqua.
 
-19
-
-814.201
-
-Protezione dell'equilibrio ecologico
-
 Capitolo 8: Esecuzione
-Art. 4520
+Art. 4528
 
 Esecuzione da parte dei Cantoni e della Confederazione
 
@@ -1433,6 +1481,18 @@ concernenti punti disciplinati dalla presente ordinanza, le autorità federali e
 in tal ambito anche la presente ordinanza. La collaborazione dell’Ufficio federale e
 dei Cantoni è retta dall’articolo 48 capoverso 1 LPAc; sono salve le disposizioni
 legali sull’obbligo di tutela del segreto.
+
+28
+
+20
+
+Nuovo testo giusta il n. II 12 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e
+la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+
+Protezione delle acque – O
+
+814.201
+
 3 Le
 
 autorità federali prendono in considerazione, su richiesta dei Cantoni, le
@@ -1457,10 +1517,10 @@ acque sotterranee utilizzate e quelle destinate ad esserlo e provvedono affinch�
 un’utilizzazione parsimoniosa delle acque sotterranee esistenti.
 3 Nel concedere autorizzazioni d’immissione o d’infiltrazione ai sensi degli articoli 6
 
-a 8, l’autorità tiene conto anche delle esigenze della legge del 7 ottobre 198321 sulla
+a 8, l’autorità tiene conto anche delle esigenze della legge del 7 ottobre 198329 sulla
 protezione dell’ambiente riguardo alla protezione della popolazione dalle immissioni
-di odori, nonché delle esigenze della legge del 13 marzo 196422 sul lavoro e della
-legge del 20 marzo 198123 sull’assicurazione contro gli infortuni in merito alla
+di odori, nonché delle esigenze della legge del 13 marzo 196430 sul lavoro e della
+legge del 20 marzo 198131 sull’assicurazione contro gli infortuni in merito alla
 protezione della salute del personale addetto agli impianti di smaltimento delle
 acque di scarico.
 Art. 47
@@ -1470,22 +1530,6 @@ Procedura in caso di acque inquinate
 1 Se constata che le acque non corrispondono alle esigenze fissate nell’allegato 2 o
 
 che non è garantita l’utilizzazione specifica di dette acque, l’autorità:
-
-20
-21
-22
-23
-
-20
-
-Nuovo testo giusta il n. II 12 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e
-la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-RS 814.01
-RS 822.11
-RS 832.20
-
-Protezione delle acque – O
-
 a.
 
 accerta e valuta la natura e l’entità dell’inquinamento;
@@ -1493,8 +1537,6 @@ accerta e valuta la natura e l’entità dell’inquinamento;
 b.
 
 accerta le cause dell’inquinamento;
-
-814.201
 
 c.
 
@@ -1513,7 +1555,23 @@ Analisi e accertamenti
 
 1 Le analisi e gli accertamenti devono essere eseguiti secondo le regole riconosciute
 
-della tecnica; sono in particolare considerate tali le relative norme della CEN (Comitato europeo di normazione)24 o altre norme che permettano di ottenere risultati
+della tecnica; sono in particolare considerate tali le relative norme della CEN (Comi-
+
+29
+30
+31
+
+RS 814.01
+RS 822.11
+RS 832.20
+
+21
+
+814.201
+
+Protezione dell'equilibrio ecologico
+
+tato europeo di normazione)32 o altre norme che permettano di ottenere risultati
 equivalenti.
 2 Nella misura in cui la presente ordinanza non contiene prescrizioni sul genere e la
 
@@ -1547,18 +1605,6 @@ decisione è passata in giudicato.
 
 menti e controlli, l’autorità sente dapprima gli interessati. Se questi non sono d’accordo su tale comunicazione, l’autorità emana una decisione formale. Respinge la
 domanda se:
-
-24
-
-Ottenibili presso l’Associazione svizzera di normazione (ASN), Bürglistrasse 29,
-8400 Winterthur
-
-21
-
-814.201
-
-Protezione dell'equilibrio ecologico
-
 a.
 
 i dati sono stati rilevati in una procedura giudiziaria o amministrativa ancora
@@ -1585,6 +1631,17 @@ alle acque.
 
 3 L’autorità può inoltre respingere la domanda se:
 
+32
+
+22
+
+Ottenibili presso l’Associazione svizzera di normazione (ASN), Bürglistrasse 29,
+8400 Winterthur
+
+Protezione delle acque – O
+
+814.201
+
 a.
 
 è formulata con manifesto abuso di diritto o in modo troppo generico; o
@@ -1596,7 +1653,7 @@ errate.
 
 Art. 51
 
-Risoluzioni, raccomandazioni e commissioni internazionali25
+Risoluzioni, raccomandazioni e commissioni internazionali33
 
 1 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comuni-
 
@@ -1605,44 +1662,23 @@ federale dell’economia, le risoluzioni e raccomandazioni derivanti dai seguent
 accordi internazionali:
 a.
 
-Convenzione del 22 settembre 199226 per la protezione dell’ambiente marino dell’Atlantico del Nord-Est (Convenzione OSPAR);
+Convenzione del 22 settembre 199234 per la protezione dell’ambiente marino dell’Atlantico del Nord-Est (Convenzione OSPAR);
 
 b.
 
-Accordo del 29 aprile 196327 concernente la Commissione internazionale
+Accordo del 29 aprile 196335 concernente la Commissione internazionale
 per la protezione del Reno dall’inquinamento;
 
 c.
 
-Convenzione del 3 dicembre 197628 sulla protezione del Reno contro l’inquinamento chimico.
+Convenzione del 3 dicembre 197636 sulla protezione del Reno contro l’inquinamento chimico.
 
 2 Su richiesta, l’Ufficio federale mette a disposizione di terzi le risoluzioni e racco-
 
 mandazioni approvate.
 3 Il Dipartimento nomina i membri delle delegazioni svizzere presso le commissioni
 
-internazionali per la protezione delle acque.29
-
-25
-26
-27
-28
-29
-
-22
-
-Nuovo testo giusta il n. II 12 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e
-la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-FF 1993 III 722
-[RU 1965 395, 1979 93 art. 2. RU 2003 1934 art. 19 n. 1 lett. a]. Vedi ora la conv. del
-12 apr. 1999 per la protezione del Reno (RS 0.814.284).
-[RU 1979 96, 1983 323, 1989 161. RU 2003 1934 art. 19 n. 1 lett. c]
-Introdotto dal n. II 12 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e
-la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-
-Protezione delle acque – O
-
-814.201
+internazionali per la protezione delle acque.37
 
 Capitolo 9: Concessione di sussidi federali
 Sezione 1: Diritto ai sussidi
@@ -1659,7 +1695,28 @@ n. 2).
 
 costi computabili per la costruzione e l’acquisto di impianti e installazioni
 ammontano a 120 000 franchi al massimo per tonnellata di azoto eliminata annualmente.
+
+33
+34
+35
+36
+37
+
+Nuovo testo giusta il n. II 12 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e
+la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+FF 1993 III 722
+[RU 1965 395, 1979 93 art. 2. RU 2003 1934 art. 19 n. 1 lett. a]. Vedi ora la conv. del
+12 apr. 1999 per la protezione del Reno (RS 0.814.284).
+[RU 1979 96, 1983 323, 1989 161. RU 2003 1934 art. 19 n. 1 lett. c]
+Introdotto dal n. II 12 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e
+la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+
+23
+
+814.201
 Art. 53
+
+Protezione dell'equilibrio ecologico
 
 Impianti per i rifiuti
 
@@ -1705,13 +1762,6 @@ Informazione della popolazione
 
 Possono essere assegnati aiuti finanziari per l’informazione della popolazione
 (art. 64 cpv. 2 LPAc) se:
-
-23
-
-814.201
-
-Protezione dell'equilibrio ecologico
-
 a.
 
 i progetti sono d’interesse nazionale, e
@@ -1730,6 +1780,8 @@ Costi computabili
 sidiabile. Tra questi vi sono anche i costi per gli impianti pilota.
 2 Non sono computabili in particolare:
 
+24
+
 a.
 
 i costi per l’acquisto del terreno;
@@ -1738,6 +1790,8 @@ b.
 
 le tasse e le imposte.
 
+Protezione delle acque – O
+
 Sezione 2:
 
 Ammontare dei sussidi e procedura
@@ -1745,6 +1799,8 @@ Ammontare dei sussidi e procedura
 Art. 58
 
 Ammontare delle indennità
+
+814.201
 
 1 Le indennità per misure attuate nell’agricoltura (art. 62a LPAc) ammontano:
 
@@ -1792,14 +1848,7 @@ fino al 20 per cento dei costi per l’esecuzione di campagne d’informazione.
 
 aiuti finanziari per la formazione del personale specializzato e per l’informazione
 della popolazione.
-
-24
-
-Protezione delle acque – O
-
 Art. 60
-
-814.201
 
 Garanzia contro i rischi
 
@@ -1814,7 +1863,13 @@ cinque anni dalla loro messa in esercizio, a condizione che detti costi non sian
 3 La garanzia contro i rischi corrisponde almeno al 20 per cento, ma al massimo al
 
 60 per cento dei costi di cui al capoverso 2.
+
+25
+
+814.201
 Art. 61
+
+Protezione dell'equilibrio ecologico
 
 Procedura
 
@@ -1842,12 +1897,23 @@ Capitolo 10: Entrata in vigore
 Art. 62
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-25
+Disposizione transitoria concernente la modifica del 18 ottobre 200638
+Gli impianti e gli elementi d’impianto costruiti conformemente alle prescrizioni
+prima dell’entrata in vigore della presente modifica possono essere mantenuti in
+esercizio se sono funzionanti e non rappresentano alcun pericolo concreto per le
+acque; i contenitori interrati a parete semplice adibiti al deposito di liquidi nocivi
+alle acque possono essere mantenuti in esercizio al più tardi fino al 31 dicembre
+2014.
+
+38
+
+26
+
+RU 2006 4291
+
+Protezione delle acque – O
 
 814.201
-
-Protezione dell'equilibrio ecologico
-
 Allegato 1
 (art. 1)
 
@@ -1872,8 +1938,6 @@ tipo di ambiente acquatico caratteristico di acque pulite o soltanto debolmente 
 devono garantire senza restrizione alcuna i processi di autodepurazione, gli scambi
 naturali di composti tra l’acqua e il letto del fiume nonché le interazioni con l’ambiente circostante.
 3 La qualità delle acque deve essere tale che:
-
-26
 
 a.
 
@@ -1900,11 +1964,13 @@ naturale locale, e
 – siano presenti nelle acque soltanto in concentrazioni prossime allo zero
 qualora tali sostanze non facciano parte del patrimonio naturale locale.
 
-Protezione delle acque – O
+27
+
+814.201
 
 2
 
-814.201
+Protezione dell'equilibrio ecologico
 
 Acque sotterranee
 
@@ -1924,6 +1990,8 @@ impermeabile e gli strati di copertura come pure l’idrodinamica delle acque de
 falda freatica (livelli e condizioni di deflusso) devono presentare condizioni prossime allo stato naturale. In particolare devono garantire senza restrizione alcuna i
 processi di autodepurazione e le interazioni tra acqua e ambiente.
 3 La qualità delle acque sotterranee deve essere tale che:
+
+28
 
 a.
 
@@ -1946,13 +2014,11 @@ patrimonio naturale locale,
 parte del patrimonio naturale locale, e
 – non abbiano effetti pregiudizievoli sull’utilizzazione delle acque sotterranee.
 
-27
-
 814.201
 
-Protezione dell'equilibrio ecologico
+Protezione delle acque – O
 
-Allegato 230
+Allegato 239
 (art. 6, 8, 13 e 47)
 
 Esigenze relative alla qualità delle acque
@@ -2015,9 +2081,7 @@ Esigenze particolari relative ai corsi d’acqua
 
 1 La qualità delle acque deve essere tale che:
 
-30
-
-28
+39
 
 a.
 
@@ -2028,14 +2092,16 @@ b.
 
 le concentrazioni di nitriti e di ammoniaca non devono pregiudicare la riproduzione e lo sviluppo di organismi sensibili, come i salmonidi.
 
-Aggiornato giusta il n. 4 dell’all. 2 all’O del 23 giu. 1999 sui prodotti fitosanitari
+Aggiornato dal n. 4 dell’all. 2 all’O del 23 giu. 1999 sui prodotti fitosanitari
 [RU 1999 2045] e dal n. II 9 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
 ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
 dal 1° ago. 2005 (RU 2005 2695).
 
+29
+
 814.201
 
-Protezione delle acque – O
+Protezione dell'equilibrio ecologico
 
 2 Il tenore di ossigeno sul fondo dei corsi d’acqua non deve essere ridotto:
 
@@ -2136,11 +2202,11 @@ nitrato)
 0.03 μg/l Hg (totale)a
 0.01 μg/l Hg (disciolto)
 
-29
+30
 
 814.201
 
-Protezione dell'equilibrio ecologico
+Protezione delle acque – O
 
 N.
 
@@ -2212,11 +2278,11 @@ nelle acque sotterranee.
 
 mento, le acque superficiali non ne siano contaminate.
 
-30
+31
 
 814.201
 
-Protezione delle acque – O
+Protezione dell'equilibrio ecologico
 
 3 L’apporto o il prelievo termico non deve provocare una variazione della tempera-
 
@@ -2307,13 +2373,13 @@ nitrato)
 
 9
 
-0.001 mg/l per ogni singola sostanza
+32
 
-31
+0.001 mg/l per ogni singola sostanza
 
 814.201
 
-Protezione dell'equilibrio ecologico
+Protezione delle acque – O
 
 N.
 
@@ -2332,22 +2398,22 @@ Pesticidi organici
 
 11
 
-32
-
 0,1 µg/l per ogni singola sostanza.
 Sono fatti salvi altri valori in base alla
 valutazione di singole sostanze
 nell’ambito della procedura
 d’autorizzazione.
 
+33
+
 814.201
 
-Protezione delle acque – O
+Protezione dell'equilibrio ecologico
 
 Allegato 3
 
 Esigenze relative all’evacuazione delle acque di scarico inquinate
-Allegato 3.131
+Allegato 3.140
 (art. 6 cpv. 1)
 
 Immissione delle acque di scarico comunali in un ricettore
@@ -2368,8 +2434,8 @@ l’acqua piovana che scorre da superfici edificate o rinforzate che viene evacu
 
 2 Le seguenti esigenze valgono per le acque di scarico comunali provenienti da
 
-impianti di depurazione a partire da 200 abitanti-equivalenti (AE32). Queste esigenze
-valgono nel punto di immissione e in condizioni d’esercizio normali; restanon riservate situazioni eccezionali come precipitazioni estremamente intense.
+impianti di depurazione a partire da 200 abitanti-equivalenti (AE41). Queste esigenze
+valgono nel punto di immissione e in condizioni d’esercizio normali; restano riservate situazioni eccezionali come precipitazioni estremamente intense.
 3 Per le acque di scarico comunali provenienti da impianti di depurazione di 200 AE
 
 o più piccoli nonché per le acque di scolmatura provenienti da sistemi misti, l’autorità fissa le esigenze di caso in caso tenendo conto delle condizioni locali.
@@ -2381,21 +2447,21 @@ di scarico non vengano immesse più sostanze suscettibili di inquinare le acque 
 quanto non sarebbe il caso se i diversi tipi di acque venissero trattati separatamente e
 nel rispetto delle esigenze definite nei rispettivi allegati.
 
-31
-32
+40
+41
+
+34
 
 Aggiornato giusta il n. I dell’O del 31 ott. 2001, in vigore dal 1° gen. 2002
 (RU 2001 3168).
 Un AE corrisponde a un carico organico inquinante biologicamente degradabile, la cui
 richiesta biochimica di ossigeno misurata durante 5 giorni è di 60 g O2 al giorno.
 
-33
-
 814.201
 
-2
+Protezione delle acque – O
 
-Protezione dell'equilibrio ecologico
+2
 
 Esigenze generali
 
@@ -2416,9 +2482,6 @@ disciolte
 5
 
 6
-7
-
-34
 
 Esigenze
 
@@ -2470,8 +2533,6 @@ depurate
 100 • (1 –
 
 Nitrito (NO2– - N)
-Composti organici alogenati
-adsorbibili (AOX)
 
 mg Kjeldahl – N nelle acque di scarico non
 trattate
@@ -2482,21 +2543,29 @@ Kjeldahl corrisponde alla somma dell’azoto contenuto
 nei sali di ammonio, nell’ammoniaca e nei composti
 organici azotati.
 0.3 mg/l N (valore indicativo)
-0.08 mg/l X
-Se il valore non è rispettato, l’autorità valuta la sostanza, ne determina l’origine e stabilisce se del caso le
-misure necessarie secondo gli allegati 3.2 e 3.3.
+
+35
 
 814.201
 
-Protezione delle acque – O
+Protezione dell'equilibrio ecologico
 
 N.
 
 Parametro
 
-3
-
 Esigenze
+
+7
+
+Composti organici alogenati
+adsorbibili (AOX)
+
+0.08 mg/l X
+Se il valore non è rispettato, l’autorità valuta la sostanza, ne determina l’origine e stabilisce se del caso le
+misure necessarie secondo gli allegati 3.2 e 3.3.
+
+3
 
 Esigenze supplementari relative all’immissione di acque
 di scarico in acque sensibili
@@ -2549,6 +2618,12 @@ sono previsti per l’eliminazione dell’azoto
 dovranno entrare in funzione al più tardi nel
 2005.
 
+36
+
+814.201
+
+Protezione delle acque – O
+
 4
 41
 
@@ -2558,13 +2633,6 @@ Frequenza dei prelievi
 1 Le esigenze di cui alle cifre 2 e 3 si riferiscono a un periodo di analisi di un anno e
 
 interessano campioni prelevati su 24 ore, a intervalli regolari, ma in giorni della settimana diversi.
-
-35
-
-814.201
-
-Protezione dell'equilibrio ecologico
-
 2 Il numero di campioni da analizzare all’anno dipende dalla grandezza dell’im-
 
 pianto:
@@ -2652,6 +2720,28 @@ ammessi
 17– 28
 29– 40
 41– 53
+
+1
+2
+3
+4
+5
+
+172–187
+188–203
+204–219
+220–235
+236–251
+
+14
+15
+16
+17
+18
+
+37
+
+814.201
 54– 67
 68– 81
 82– 95
@@ -2661,11 +2751,10 @@ ammessi
 141–155
 156–171
 
-1
-2
-3
-4
-5
+38
+
+Protezione dell'equilibrio ecologico
+
 6
 7
 8
@@ -2675,11 +2764,6 @@ ammessi
 12
 13
 
-172–187
-188–203
-204–219
-220–235
-236–251
 252–268
 269–284
 285–300
@@ -2688,13 +2772,6 @@ ammessi
 335–350
 351–365
 
-36
-
-14
-15
-16
-17
-18
 19
 20
 21
@@ -2707,7 +2784,7 @@ ammessi
 
 Protezione delle acque – O
 
-Allegato 3.233
+Allegato 3.242
 (art. 6 cpv. 1 e art. 7 cpv. 1)
 
 Immissione delle acque di scarico industriali in un ricettore
@@ -2765,12 +2842,12 @@ sarie e conformi allo stato della tecnica di cui al capoverso 2 e che il rispett
 esigenze generali secondo la cifra 2 sarebbe sproporzionato, l’autorità fissa valori
 meno restrittivi.
 
-33
+42
 
 Aggiornato giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4043).
 
-37
+39
 
 814.201
 
@@ -2848,7 +2925,7 @@ Cianuri (CN )
 
 4
 
-38
+40
 
 Colonna 2 : esigenze relative
 all’immissione nella canalizzazione
@@ -2937,7 +3014,7 @@ provenienti da determinati settori industriali
 
 Oltre alle seguenti esigenze, in Svizzera vigono le risoluzioni e le raccomandazioni
 stabilite sulla base di accordi internazionali ed approvate dal Consiglio federale o dal
-Dipartimento in virtù dell’articolo 5134.
+Dipartimento in virtù dell’articolo 5143.
 
 31
 N.
@@ -2951,7 +3028,7 @@ naturale
 
 Colonna 2 esigenze
 relative all’immissione
-nellacanalizzazione
+nella canalizzazione
 pubblica
 
 – Lavorazione del latte
@@ -2986,12 +3063,12 @@ partire da prodotti animali
 – Fabbriche di malto
 – Lavorazione del pesce
 
-34
+43
 
 Tali documenti possono essere richiesti all’Ufficio federale dell’ambiente, delle foreste e
 del paesaggio, 3003 Berna.
 
-39
+41
 
 814.201
 
@@ -3061,7 +3138,7 @@ d’acido nitrico per azienda, o altre misure equivalenti.
 
 Per gli impianti messi in funzione prima dell’1.1.1993, l’autorità stabilisce le esigenze di caso in caso.
 
-40
+42
 
 814.201
 
@@ -3136,7 +3213,7 @@ Per le aziende di trattamento di superficie che immettono piccole quantità di m
 (meno di 200 g al giorno sommando il cromo totale, il piombo, il rame, il nichel e lo
 zinco), l’autorità può ammettere al massimo 2 mg/l in media mensilmente.
 
-41
+43
 
 814.201
 
@@ -3230,7 +3307,7 @@ Richiesta chimica di ossigeno(COD):
 – 35 kg COD/t di cellulosa seccata all’aria prodotta in
 media mensilmente
 
-42
+44
 
 814.201
 
@@ -3328,7 +3405,7 @@ Zinco (Zn):
 Mercurio (Hg):
 – 0.001 mg/l Hgaa
 
-43
+45
 
 814.201
 
@@ -3413,7 +3490,7 @@ a
 Valore indicativo che consente all’autorità di determinare di caso in caso tenendo conto
 delle condizioni locali le esigenze poste all’immissione.
 
-44
+46
 
 814.201
 
@@ -3501,7 +3578,7 @@ almeno il 95 %.
 Microrganismi patogeni:
 Inattivazione
 
-45
+47
 
 814.201
 
@@ -3550,7 +3627,7 @@ le acque, p. es. biocidi, per tali sostanze occorre fissare le esigenze nel punt
 
 ferma dei fiumi, valgono le seguenti esigenze:
 
-46
+48
 
 a.
 
@@ -3640,7 +3717,7 @@ Pulizia di facciate e gallerie
 immesse in un ricettore naturale solo se non contengono detergenti e se vengono
 sufficientemente depurate in un impianto.
 
-47
+49
 
 814.201
 
@@ -3713,7 +3790,7 @@ indicativo) di sostanze totali non disciolte.
 
 l’autorità fissa le esigenze di caso in caso.
 
-48
+50
 
 Protezione delle acque – O
 
@@ -3726,13 +3803,13 @@ Piscine
 L’acqua delle piscine può essere immessa in un ricettore naturale soltanto se contiene al massimo 0.05 mg/l (valore indicativo) di sostanze disinfettanti (p. es. cloro
 attivo).
 
-49
+51
 
 814.201
 
 Protezione dell'equilibrio ecologico
 
-Allegato 435
+Allegato 444
 (art. 29 e 31)
 
 Pianificazione della protezione delle acque
@@ -3781,14 +3858,14 @@ dell’acqua, proviene all’incirca il 90% dell’acqua sotterranea che può es
 risulta sproporzionato, il settore d’alimentazione Zu comprende l’intero bacino
 imbrifero.
 
-35
+44
 
-50
+52
 
-Aggiornato giusta il n. 4 dell’all. 2 all’O del 23 giu. 1999 sui prodotti fitosanitari
-[RU 1999 2045] e dal n. II 9 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
-ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
-dal 1° ago. 2005 (RU 2005 2695).
+Aggiornato dal n. 4 dell’all. 2 all’O del 23 giu. 1999 sui prodotti fitosanitari
+[RU 1999 2045], dal n. II 9 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
+ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici (RU 2005
+2695) e dal n. II dell'O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4291).
 
 Protezione delle acque – O
 
@@ -3862,7 +3939,7 @@ b.
 è dimostrato o si deve supporre una comunicazione diretta fra tali settori e la
 captazione o l’impianto di ravvenamento.
 
-51
+53
 
 814.201
 
@@ -3931,7 +4008,7 @@ permettere la determinazione ottimale dei luoghi per la captazione e gli impiant
 ravvenamento nonché la delimitazione delle corrispondenti zone di protezione delle
 acque sotterranee.
 
-52
+54
 
 Protezione delle acque – O
 
@@ -3948,9 +4025,10 @@ Settori di protezione delle acque Au e Ao
 211
 
 1 Nei settori di protezione delle acque Au e Ao non è permessa la costruzione di
-impianti che costituiscono un pericolo particolare per le acque; per quanto concerne
-la costruzione di grandi serbatoi per il deposito di liquidi nocivi alle acque, vale l’articolo 9 capoverso 1 dell’ordinanza del 1° luglio 199836 contro l’inquinamento delle
-acque con liquidi nocivi (Oliq).
+impianti che costituiscono un pericolo particolare per le acque; in particolare, non è
+ammessa la costruzione di contenitori per il deposito aventi un volume utile di oltre
+250 000 l e contenenti liquidi che anche in piccole quantità possono inquinare
+l’acqua. L’autorità può concedere deroghe in presenza di motivi importanti.
 2 Nel settore di protezione delle acque Au non è permessa la costruzione di impianti
 situati al di sotto del livello medio della falda freatica. L’autorità può concedere
 deroghe nella misura in cui la capacità di deflusso delle acque sotterranee è ridotta
@@ -3984,13 +4062,12 @@ acque a causa del ruscellamento o del dilavamento di sostanze come i prodotti
 fitosanitari o i concimi, i Cantoni stabiliscono le misure necessarie alla protezione
 delle acque. Sono per esempio considerate tali:
 
-36
-37
+45
 
 a.
 
 l’introduzione di limitazioni d’impiego per prodotti fitosanitari e concimi
-secondo gli allegati 2.5 numero 1.1 capoverso 4 e 2.6 numero 3.3.1 capoverso 3 dell’ORRPChim37;
+secondo gli allegati 2.5 numero 1.1 capoverso 4 e 2.6 numero 3.3.1 capoverso 3 dell’ORRPChim45;
 
 b.
 
@@ -4008,11 +4085,9 @@ la rinuncia a rivoltare i prati in autunno;
 e.
 
 la rinuncia alla trasformazione dei prati permanenti in campi coltivati;
-
-RS 814.202
 RS 814.81
 
-53
+55
 
 814.201
 
@@ -4033,7 +4108,7 @@ metodi di gestione particolarmente idonei.
 Zone di protezione delle acque sotterranee
 Zona di protezione distante (zona S3)
 
-1 Fermo restando il capoverso 3, nella zona S3 non sono ammesse:
+1 Nella zona S3 non sono ammessi:
 
 a.
 
@@ -4057,28 +4132,54 @@ una riduzione significativa della funzione protettiva dello strato di copertura;
 
 e.
 
-le condotte che sottostanno alla legge del 4 ottobre 196338 sugli impianti di
-trasporto in condotta; fanno eccezione le condotte per il gas.
+le condotte che sottostanno alla legge del 4 ottobre 196346 sugli impianti di
+trasporto in condotta; fanno eccezione le condotte per il gas;
+
+f.
+
+circuiti che sottraggono o restituiscono calore al sottosuolo;
+
+g.
+
+contenitori e condotte interrati contenenti liquidi nocivi alle acque;
+
+h.
+
+contenitori per il deposito per liquidi nocivi alle acque, aventi un volume utile di oltre 450 l per opera di protezione; sono esclusi i contenitori accessibili
+da ogni parte adibiti al deposito di olio da riscaldamento o diesel per
+l’approvvigionamento energetico di edifici o di aziende per una durata massima di due anni; il volume utile complessivo può corrispondere a un massimo di 30 m3 per opera di protezione;
+
+i.
+
+impianti d’esercizio contenenti liquidi nocivi alle acque, aventi un volume
+utile di oltre 2000 l.
 
 2 Per l’impiego di prodotti per la protezione del legno, prodotti fitosanitari e concimi
 si applicano gli allegati 2.4 numero 1, 2.5 e 2.6 ORRPChim.
-3 Per gli impianti che utilizzano liquidi nocivi alle acque vale l’articolo 9 capoverso
-
-3 Oliq.
 
 222
 
 Zona di protezione adiacente (zona S2)
 
-1 Nella zona S2 valgono le esigenze di cui alla cifra 221; inoltre, fermi restando i
+1 Nella zona S2 valgono le esigenze di cui alla cifra 221; inoltre, fermo restando il
 
-capoversi 2 e 3, non sono ammessi:
+capoverso 2, non sono ammessi:
 a.
+
+46
+
+56
 
 la costruzione di edifici e impianti; per motivi importanti l’autorità può concedere deroghe se può essere esclusa una minaccia allo sfruttamento
 dell’acqua potabile;
 
+RS 746.1
+
+Protezione delle acque – O
+
 b.
+
+814.201
 
 scavi che modificano in modo pregiudizievole lo strato protettivo di copertura;
 
@@ -4092,20 +4193,6 @@ altre attività suscettibili di danneggiare sotto il profilo quantitativo e qual
 
 2 Per l’impiego di prodotti per la protezione del legno, prodotti fitosanitari e concimi
 si applicano gli allegati 2.4 numero 1, 2.5 e 2.6 ORRPChim.
-
-38
-
-54
-
-RS 746.1
-
-Protezione delle acque – O
-
-814.201
-
-3 Per gli impianti che utilizzano liquidi nocivi alle acque vale l’articolo 9 capoverso
-
-2 Oliq.
 
 223
 
@@ -4121,13 +4208,13 @@ Aree di protezione delle acque sotterranee
 
 1 Per interventi di costruzione e altre attività nelle aree di protezione delle acque
 
-sotterranee valgono le esigenze di cui alla cifra 222 capoversi 1 e 3.
+sotterranee valgono le esigenze di cui alla cifra 222 capoverso 1.
 2 Se l’ubicazione e l’estensione della futura zona di protezione distante (zona S3)
 
 sono note, per le superfici corrispondenti valgono le esigenze di cui alla cifra 221
-capoversi 1 e 3.
+capoverso 1.
 
-55
+57
 
 814.201
 
@@ -4140,27 +4227,27 @@ Abrogazione e modifica del diritto vigente
 1. Sono abrogati:
 a.
 
-l’ordinanza generale del 19 giugno 197239 sulla protezione delle acque;
+l’ordinanza generale del 19 giugno 197247 sulla protezione delle acque;
 
 b.
 
-l’ordinanza dell’8 dicembre 197540 sull’immissione delle acque di rifiuto;
+l’ordinanza dell’8 dicembre 197548 sull’immissione delle acque di rifiuto;
 
 c.
 
-l’ordinanza del 22 ottobre 198141 concernente le carte d’azzonamento per la
+l’ordinanza del 22 ottobre 198149 concernente le carte d’azzonamento per la
 protezione delle acque;
 
 d.
 
-il regolamento del 9 agosto 197242 per la Commissione federale della protezione delle acque.
+il regolamento del 9 agosto 197250 per la Commissione federale della protezione delle acque.
 
-2. L’ordinanza del 2 novembre 199443 sulla regolazione dei corsi
+2. L’ordinanza del 2 novembre 199451 sulla regolazione dei corsi
 d’acqua è modificata come segue:
 Art. 21
 ...
 
-3. L’ordinanza del 9 giugno 198644 sulle sostanze pericolose per
+3. L’ordinanza del 9 giugno 198652 sulle sostanze pericolose per
 l’ambiente è modificata come segue:
 Ingresso, seconda parte
 ...
@@ -4168,22 +4255,24 @@ Art. 2 cpv. 3 ultima parte della frase
 ...
 Art. 21 cpv. 1 lett. c
 ...
+47
+48
+49
+50
+51
+52
 
-39
-40
-41
-42
-43
-44
-
-56
+58
 
 [RU 1972 967, 1980 48, 1986 1254 n. II 2, 1991 370 all. n. 6, 1993 3022 n. I, II]
 [RU 1975 2403, 1989 2048, 1993 3022 n. IV 5]
 [RU 1981 1738]
 [RU 1972 1708]
-RS 721.100.1. La modificazione qui appresso è inserita nell’O menzionata.
-RS 814.013. Le modificazioni qui appresso sono inserite nell’O menzionata.
+RS 721.100.1. La modifica qui appresso è inserita nell’O menzionata.
+[RU 1986 1254, 1988 911, 1989 270 2420, 1991 1981 2653, 1992 364 1749, 1994 678,
+1995 1491 art. 440 n. 2 4425 all. 1 n. II 14 5505, 1997 697, 1998 2009 2863 all. 5 n. 3,
+1999 39 1362 2045 all. 2 n. 3, 2000 703 II9 1949 art. 22 cpv. 2, 2001 522 all. n. 2 1758
+3294 II6, 2003 940 1345 5421 II2, 2004 3209 4037 I7. RU 2005 2695 I1]
 
 Protezione delle acque – O
 
@@ -4213,28 +4302,28 @@ Allegato 4.5 cifra 31 cpv. 1 lett. a
 Allegato 4.5 cifra 33 cpv. 1 lett. c e d, 2–4
 ...
 
-57
+59
 
 814.201
 
 Protezione dell'equilibrio ecologico
 
-4. L’ordinanza del 1° luglio 199845 contro l’inquinamento delle acque
+4. L’ordinanza del 1° luglio 199853 contro l’inquinamento delle acque
 con liquidi nocivi è modificata come segue:
 Art. 9 cpv. 1 primo periodo cpv. 2
 ...
 
-5. L’ordinanza del 26 agosto 199846 sui siti contaminati è modificata
+5. L’ordinanza del 26 agosto 199854 sui siti contaminati è modificata
 come segue:
 Art. 9 cpv. 2 lett. b e c
 ...
 Art. 15 cpv. 2 lett. c
 ...
 
-45
-46
+53
+54
 
-58
+60
 
-RS 814.202. La modificazione qui appresso è inserita nell’O menzionata.
-RS 814.680. Le modificazioni qui appresso sono inserite nell’O menzionata.
+[RU 1998 2019. RU 2006 4291 n. III].
+RS 814.680. Le modifiche qui appresso sono inserite nell’O menzionata.
