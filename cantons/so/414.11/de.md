@@ -1,0 +1,356 @@
+---
+jurisdiction: "SO"
+number: "414.11"
+title: "Mittelschulgesetz"
+lang: "de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/80855/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/16370"
+format: "pdf"
+---
+
+414.11
+Mittelschulgesetz
+KRB Nr. RG 073/2005 vom 29. Juni 2005
+
+Der Kantonsrat von Solothurn
+gestützt auf Artikel 71 Absatz 1 sowie auf Artikel 105 und Artikel 108
+1
+Absätze 1 und 2 der Kantonsverfassung vom 8. Juni 1986 )
+nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom
+2. Mai 2005 (RRB Nr. 2005/1025)
+beschliesst:
+
+I. Allgemeine Bestimmungen
+§ 1.
+Kantonale Mittelschulen
+Der Kanton sorgt für die Ausbildung von Mittelschülerinnen und Mittelschülern und führt die notwendigen Schulen.
+§ 2.
+Auftrag
+1
+Die kantonalen Mittelschulen bieten gymnasiale Maturitätslehrgänge an,
+welche die Anerkennungsbestimmungen des Bundes und der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren sowie der schweizerischen Rahmenlehrpläne erfüllen.
+2
+Die kantonalen Mittelschulen führen progymnasiale Lehrgänge (Untergymnasien).
+3
+Der Regierungsrat kann den kantonalen Mittelschulen die Führung weiterer Bildungsgänge übertragen.
+4
+Der Regierungsrat erlässt die weiteren Bestimmungen.
+§ 3.
+Zweck
+1
+Die kantonalen Mittelschulen sind allgemeinbildende Schulen auf der
+Sekundarstufe I und II.
+2
+Die gymnasialen Maturitätslehrgänge bereiten auf den Zugang zu Bildungsgängen der Tertiärstufe, insbesondere zu den universitären Hochschulen, vor.
+3
+Die progymnasialen Lehrgänge bereiten auf die gymnasialen Maturitätslehrgänge vor.
+4
+Zweck und Ausgestaltung weiterer Bildungsgänge gemäss § 2 Absatz 3
+richten sich nach der einschlägigen Gesetzgebung.
+
+________________
+1
+
+)
+
+BGS 111.1.
+
+1
+
+414.11
+§ 4.
+Rechtsform und Schulorte
+1
+Die kantonalen Mittelschulen sind öffentlich-rechtliche Anstalten ohne
+Rechtspersönlichkeit.
+2
+Sie werden in Solothurn und Olten geführt (Kantonsschule Solothurn und
+Kantonsschule Olten).
+3
+Das Departement kann Bestimmungen über die Zuweisung der Schüler
+und Schülerinnen an die Schulorte erlassen.
+§ 5.
+Dauer der Ausbildungsgänge
+1
+Die gymnasialen Maturitätslehrgänge dauern vier Jahre.
+2
+Der Regierungsrat legt die Dauer der übrigen Ausbildungsgänge fest.
+§ 6.
+Bildungspläne
+Die Bildungspläne richten sich nach den schweizerischen Vorgaben, insbesondere dem Rahmenlehrplan für die Maturitätsschulen der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren, sowie den Vorgaben des Departementes für Bildung und Kultur.
+§ 7.
+Schuljahr
+1
+Der Beginn des Schuljahres richtet sich nach den Vorschriften für die
+Volksschule.
+2
+Das Schuljahr umfasst 38 Unterrichtswochen. Das Departement legt den
+Zeitpunkt der Unterrichtswochen und der unterrichtsfreien Zeit fest.
+§ 8.
+Qualitätsentwicklung und Beurteilung der Schulen
+1
+Die Schulen entwickeln und sichern die Qualität ihrer Leistungen.
+2
+Das Departement erlässt dazu Vorgaben und veranlasst periodisch eine
+externe Beurteilung der Schulen.
+
+II. Schüler und Schülerinnen
+§ 9.
+Aufnahme
+1
+Schüler und Schülerinnen können eintreten, wenn sie die Aufnahmebedingungen erfüllen und ihren Wohnsitz oder ihren ständigen Aufenthalt
+im Kanton Solothurn haben.
+2
+Ausserkantonale Schüler und Schülerinnen können aufgenommen werden, wenn sie die Aufnahmebedingungen erfüllen. Sie haben ein Schulgeld zu bezahlen. Die Höhe des Schulgeldes richtet sich nach der Vereinbarung mit dem Herkunftskanton.
+3
+Das Departement legt die Bedingungen für die Aufnahme in die kantonalen Mittelschulen fest.
+§ 10. Promotion und Prüfungen
+Das Departement regelt Voraussetzungen, Kriterien, Verfahren und Entscheide für die Promotion, die Wiederholungsmöglichkeiten sowie die
+Maturitätsprüfung.
+
+2
+
+414.11
+§ 11. Schulbesuch und Schulordnung
+1
+Die Schüler und Schülerinnen haben den Unterricht zu besuchen und die
+Schulordnung sowie die Weisungen der Schulleitung, der Lehrerschaft und
+des Schulpersonals zu befolgen.
+2
+Die Schulen regeln die Absenzen, Dispensationen und Disziplinarmassnahmen. Die Reglemente bedürfen der Genehmigung durch das Departement.
+§ 12.
+
+Information, Mitwirkung sowie Mitverantwortung der Schüler und
+Schülerinnen
+1
+Die Schüler und Schülerinnen haben Anspruch auf Information über die
+wesentlichen Belange der Schule sowie auf angemessene Mitwirkung.
+2
+Sie tragen ihrem Alter entsprechend Mitverantwortung am Schulleben.
+
+§ 13. Beratungsdienste
+1
+Schüler und Schülerinnen haben Anspruch auf Studien- und Berufsberatung sowie auf schulpsychologische Betreuung.
+2
+Der Regierungsrat erlässt die weiteren Bestimmungen. Er kann für bestimmte Dienstleistungen Gebühren festlegen.
+
+III. Eltern
+§ 14. Eltern
+1
+Eltern und andere Erziehungsberechtigte sind im Rahmen der gesetzlichen Bestimmungen angemessen über Fragen, die ihre Kinder betreffen,
+zu informieren und in das Schulgeschehen einzubeziehen.
+2
+Schule und Eltern arbeiten im Rahmen ihrer Verantwortlichkeit zusammen.
+
+IV. Lehrpersonen
+§ 15. Anstellung
+1
+Anstellungsverhältnis und Besoldung der Lehrpersonen richten sich, soweit dieses Gesetz nichts anderes bestimmt, nach der Gesetzgebung über
+das Staatspersonal.
+2
+Das Departement legt die Voraussetzungen für die Lehrberechtigung der
+Lehrpersonen fest.
+§ 16. Information, Mitwirkung und Mitverantwortung der Lehrpersonen
+1
+Die Lehrpersonen haben Anspruch auf Information über die Belange der
+Schule und auf angemessene Mitwirkung.
+2
+Die Lehrpersonen sind für die Abwicklung eines geordneten Unterrichts
+mitverantwortlich und wirken in der Schulentwicklung mit.
+3
+Der Regierungsrat bestimmt den Dienstauftrag.
+
+3
+
+414.11
+§ 17. Kündigung
+1
+Die Kündigung hat auf das Ende eines Schulhalbjahres zu erfolgen. Die
+Kündigung ist spätestens vier Monate vor Ende des Schulhalbjahres einzureichen.
+2
+Die Schulleitung kann bei Vorliegen wichtiger Gründe eine ausserterminliche Kündigung bewilligen.
+
+V. Organisation
+§ 18. Leitung und Aufsicht
+Das Departement leitet und beaufsichtigt den gesamten, den Mittelschulen übertragenen Ausbildungsbereich. Ihm obliegt der Erlass von Verfügungen und Entscheiden aufgrund dieses Gesetzes oder seiner Vollzugsbestimmungen, sofern nicht kraft besonderer Vorschrift oder nach dem
+Sachzusammenhang eine andere Instanz zuständig ist.
+§ 19. Organisation
+1
+Die kantonalen Mittelschulen in Solothurn und Olten bilden je eine
+selbstständige Schule.
+2
+Für die Koordination wird eine Mittelschulkonferenz eingesetzt.
+3
+Das Departement bestimmt die Organisation der Mittelschulen.
+
+VI. Finanzen
+§ 20. Betriebsmittel
+1
+Die Betriebsmittel werden beschafft durch:
+a) Beiträge von Bund, Kanton und Gemeinden;
+b) Beiträge der Herkunftskantone ausserkantonaler Schüler und Schülerinnen;
+c) Gebühren und Kostenbeiträge;
+d) Entgelte aus Dienstleistungen und Vermietungen;
+e) Fonds, Schenkungen, Spenden und weitere Drittmittel.
+2
+Der Kantonsrat bewilligt die für die Anwendung dieses Gesetzes notwendigen Beiträge des Kantons.
+3
+Er kann ausserordentliche Beiträge an Bauten, Veranstaltungen und
+Projekte gewähren.
+4
+Für Voranschlag, Finanzplanung, Rechnung und Revision der Mittelschulen gilt die Gesetzgebung über die wirkungsorientierte Verwaltungsführung.
+§ 21. Schulgeldvereinbarungen
+Der Regierungsrat kann mit anderen Kantonen Vereinbarungen über den
+ausserkantonalen Schulbesuch abschliessen.
+
+4
+
+414.11
+§ 22. Gebühren und Kostenbeiträge
+1
+Die Schüler und Schülerinnen beziehungsweise deren Eltern haben einen
+jährlichen Kostenbeitrag insbesondere für Kopien und für ausserschulische
+Aktivitäten zu entrichten.
+2
+Für den Besuch des Instrumentalunterrichts werden Gebühren erhoben.
+3
+Die Schüler und Schülerinnen beziehungsweise deren Eltern haben die
+Kosten für die Lehrmittel zu tragen. Während der obligatorischen Schulzeit werden die Lehrmittel kostenlos zur Verfügung gestellt oder abgegeben.
+4
+An den Kosten für besondere Veranstaltungen wie Schullager, Spezialwochen, Exkursionen haben sich die Schüler und Schülerinnen beziehungsweise deren Eltern angemessen zu beteiligen.
+5
+Der Regierungsrat bestimmt die Höhe der Gebühren und regelt die Einzelheiten.
+§ 23. Gemeindebeiträge
+1
+Die Wohnsitzgemeinden leisten pro Schüler und Schülerin, der bzw. die
+einen in die obligatorische Schulzeit fallenden Bildungsgang der kantonalen Mittelschulen oder einen entsprechenden, anerkannten ausserkantonalen Bildungsgang besucht, ein Schulgeld (Besoldungs- und Betriebskostenanteil).
+2
+Der Regierungsrat bestimmt die Höhe der Gemeindebeiträge und regelt
+die Einzelheiten.
+
+VII. Rechtspflege
+§ 24. Verfahren und Weiterzug von Verfügungen
+Der Erlass von Verfügungen und deren Weiterzug richten sich nach dem
+1
+Gesetz über den Rechtsschutz in Verwaltungssachen ).
+§ 25. Beschwerderecht
+Bei Beschwerden, die Leistungen der Schüler und Schülerinnen zum Gegenstand haben wie Entscheide über Aufnahme, Promotion, Erwerb von
+Maturitätszeugnissen oder anderen Abschlusszeugnissen und Entlassungen
+sowie Verfügungen, die Disziplinarmassnahmen gegen Schüler und Schülerinnen betreffen, ist der Entscheid des Departementes für Bildung und
+Kultur endgültig.
+§ 26. Anstände aus dem Anstellungsvertrag
+Rechtsschutz und Rechtspflege aus dem Anstellungsvertrag richten sich
+2
+nach § 53 Abs. 1 und 3 des Staatspersonalgesetzes ) .
+
+________________
+1
+
+)
+)
+
+2
+
+BGS 124.11.
+BGS 126.1.
+
+5
+
+414.11
+VIII. Weitere Bestimmungen
+§ 27. Private Mittelschulen
+1
+Wer eine private Mittelschule betreibt, bedarf der Bewilligung des Regierungsrates.
+2
+Die Bewilligung ist zu erteilen, wenn
+a) die Schule die für den Zweck der Ausbildung erforderlichen fachlichen,
+personellen und finanziellen Anforderungen erfüllt;
+b) die schweizerischen Vorgaben, insbesondere die Anerkennungsbestimmungen und die Rahmenlehrpläne der Schweizerischen Konferenz
+der kantonalen Erziehungsdirektoren sowie die Vorgaben des Departementes für Bildung und Kultur eingehalten werden;
+c) die Lehrpersonen über eine Ausbildung für den Unterricht auf der
+entsprechenden Stufe verfügen.
+§ 28. Schulversuche und ausserordentliche Fälle
+1
+Der Regierungsrat kann zur Regelung von Schulversuchen und in ausserordentlichen Fällen von den Bestimmungen dieses Gesetzes abweichen.
+2
+Die Schulversuche sind zeitlich zu befristen.
+3
+Der Übertritt der Schüler und Schülerinnen an weiterführende Ausbildungsgänge darf durch die Versuche nicht erschwert werden.
+
+IX. Übergangs- und Schlussbestimmungen
+§ 29. Aufhebung von Erlassen
+1
+Alle diesem Gesetz widersprechenden Bestimmungen werden aufgehoben.
+2
+Insbesondere fallen dahin:
+1
+1. Gesetz über die Kantonsschule Solothurn vom 29. August 1909 ).
+2
+2. Gesetz über die Kantonsschule Olten vom 26. Mai 1963 ).
+3. Gesetz über die Neuregelung des Bereichs Handelsschulen an den
+3
+Kantonsschulen vom 25. Juni 1995 ).
+4. Vollzugsverordnung zum Gesetz über die Kantonsschule Solothurn
+4
+vom 5. Oktober 1909 ).
+5
+5. Ausbau der solothurnischen Mittelschulen, VB vom 2. Juli 1967 ).
+6. Gesetz über die Trägerschaft des gymnasialen Unterrichts auf der
+6
+Unterstufe vom 1. April 1990 ).
+7. Verordnung zum Gesetz über die Trägerschaft des gymnasialen
+7
+Unterrichts auf der Unterstufe vom 30. Januar 1991 )
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+7
+)
+2
+3
+
+6
+
+GS 64, 484 (BGS 414.11).
+GS 82, 405 (BGS 414.115).
+GS 93, 588 (BGS 414.115.1).
+GS 64, 575 (BGS 414.112).
+GS 84, 67 (BGS 414.116.1).
+GS 91, 635 (BGS 414.117.1).
+GS 92, 19 (BGS 414.117.2).
+
+414.11
+§ 30. Änderung von Erlassen
+1
+Das Volksschulgesetz vom 14. September 1969 ) wird wie folgt geändert:
+§ 34 Abs. 4 wird angefügt:
+4
+Der Regierungsrat kann Bezirksschulen die Führung progymnasialer
+Lehrgänge übertragen. Die Ausgestaltung des progymnasialen Unterrichts
+richtet sich nach der einschlägigen Gesetzgebung.
+§ 31. Inkraftsetzung
+Dieses Gesetz tritt auf einen vom Regierungsrat festzusetzenden Zeitpunkt
+in Kraft.
+Dieser Beschluss unterliegt dem fakultativen Referendum.
+Die Referendumsfrist ist am 21. Oktober 2005 unbenutzt abgelaufen.
+Inkrafttreten am 1. Januar 2007.
+Publiziert im Amtsblatt vom 9. Dezember 2005.
+
+________________
+1
+
+)
+
+GS 84, 361 (BGS 413.111).
+
+7
