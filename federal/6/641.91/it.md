@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/443"
 title: "Legge federale del 17 dicembre 2004 relativa all'Accordo con la Comunità europea sulla fiscalità del risparmio (Legge sulla fiscalità del risparmio, LFR)"
 short: "LFR"
 lang: "it"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/443/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-443-20050701-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/443/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-443-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sulla fiscalità del risparmio
 641.91
 
 (Legge sulla fiscalità del risparmio, LFR)
-del 17 dicembre 2004 (Stato 28 giugno 2005)
+del 17 dicembre 2004 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 173 capoverso 2 della Costituzione federale1;
@@ -73,7 +73,7 @@ RS 0.641.926.81
 3
 FF 2004 5273
 4
-adottata dall'art. 2 del DF del 17 dic. 2004 (RU 2005 2557).
+Adottata dall’art. 2 del DF del 17 dic. 2004 (RU 2005 2557).
 
 1
 
@@ -251,33 +251,14 @@ ni verifica la decisione senza essere vincolata alle conclusioni.
 4 L’Amministrazione federale delle contribuzioni motiva la propria decisione su
 
 opposizione e indica i rimedi giuridici.
-5 Conformemente agli articoli 44 e seguenti della legge federale del 20 dicembre
+5 Le
 
-19687 sulla procedura amministrativa, le decisioni su opposizione dell’Amministrazione federale delle contribuzioni possono essere impugnate entro 30 giorni dalla
-loro notificazione con ricorso alla Commissione federale di ricorso in materia di
-imposte.
-6 Conformemente agli articoli 97 e seguenti della legge federale del 16 dicembre
+decisioni su opposizione dell’Amministrazione federale delle contribuzioni
+possono essere impugnate con ricorso secondo le disposizioni generali della procedura federale.7
 
-19438 sull’organizzazione giudiziaria (OG), le decisioni su ricorso della Commissione federale di ricorso in materia di imposte possono essere impugnate entro
-30 giorni dalla loro notificazione con ricorso di diritto amministrativo al Tribunale
-federale.
-7 Anche l’Amministrazione federale delle contribuzioni è legittimata al ricorso di
-
-diritto amministrativo (art. 103 lett. b OG).
-
-7
-8
-
-4
-
-RS 172.021
-RS 173.110
-
-Fiscalità del risparmio
+6 e 7 ...8
 
 Art. 10
-
-641.91
 
 Obbligo del segreto
 
@@ -287,6 +268,21 @@ imposta e di divulgazione volontaria previste dall’Accordo e dalla presente le
 vi partecipa, deve serbare nei confronti di altri servizi ufficiali e di privati il segreto
 sulle constatazioni fatte nell’esercizio di questa attività e negare la consultazione
 degli atti ufficiali.
+
+7
+8
+
+4
+
+Nuovo testo giusta il n. 61 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Abrogati dal n. 61 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
+
+Fiscalità del risparmio
+
+641.91
+
 2 Non è dato obbligo del segreto:
 
 a.
@@ -335,33 +331,31 @@ diritto penale amministrativo (DPA), chiunque, intenzionalmente e per procurare 
 profitto a sé stesso o a terzi:
 a.
 
-9
-10
-
 commette una sottrazione
 1. contravvenendo all’obbligo di effettuare la ritenuta di imposta ai sensi
 dell’articolo 4;
-RS 311.0
-RS 313.0
-
-5
-
-641.91
-
-Imposte
-
-2.
-b.
-
-omettendo di trasferire una ritenuta di imposta all’Amministrazione
+2. omettendo di trasferire una ritenuta di imposta all’Amministrazione
 federale delle contribuzioni conformemente all’articolo 5 capoverso 1;
+
+b.
 
 viola l’obbligo di comunicazione dei pagamenti di interessi ai sensi dell’articolo 6 capoverso 1.
 
 2 Se ha agito per negligenza, il colpevole è punito con la multa sino a 100 000 fran-
 
 chi.
+9
+10
+
+RS 311.0
+RS 313.0
+
+5
+
+641.91
 Art. 13
+
+Imposte
 
 Messa in pericolo della ritenuta di imposta e della divulgazione
 volontaria
@@ -416,23 +410,26 @@ Procedura
 1 L’Amministrazione federale delle contribuzioni comunica per scritto all’interessato
 
 l’apertura di una procedura penale. All’interessato è offerta la possibilità di esprimersi sulle accuse che gli sono mosse.
+2 Al termine dell’istruzione l’Amministrazione federale delle contribuzioni pronun-
+
+cia una condanna o l’archiviazione e notifica per scritto la decisione all’interessato.
+3 La decisione di condanna o di archiviazione può essere impugnata con ricorso
+
+secondo le disposizioni generali della procedura federale.12
 
 11
+12
 
 6
 
 RS 311.0
+Nuovo testo giusta il n. 61 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 Fiscalità del risparmio
 
 641.91
 
-2 Al termine dell’istruzione l’Amministrazione federale delle contribuzioni pronun-
-
-cia una condanna o l’archiviazione e notifica per scritto la decisione all’interessato.
-3 L’articolo 9 capoversi 5–7 si applica per analogia ai rimedi giuridici e alla proce-
-
-dura.
 4 Se l’individuazione delle persone fisiche punibili dovesse necessitare misure istrut-
 
 torie sproporzionate rispetto alla pena, è possibile rinunciare al perseguimento di
@@ -497,7 +494,7 @@ avviati dall’Amministrazione federale delle contribuzioni conformemente al cap
 decisione con la quale esige la consegna delle informazioni indicate nella domanda
 estera.
 
-4 Sono fatti salvi i segreti professionali tutelati dall’articolo 321 CP12.
+4 Sono fatti salvi i segreti professionali tutelati dall’articolo 321 CP13.
 
 Art. 18
 
@@ -521,7 +518,7 @@ designare una persona autorizzata a ricevere le notificazioni.
 consultazione degli atti e la partecipazione alla procedura possono essere rifiutate
 soltanto per documenti e atti procedurali nei confronti dei quali esistono motivi di
 segretezza secondo l’articolo 80b capoverso 2 della legge federale del 20 marzo
-198113 sull’assistenza giudiziaria in materia penale.
+198114 sull’assistenza giudiziaria in materia penale.
 5 Gli oggetti, i documenti e gli atti che sono stati consegnati all’Amministrazione
 
 federale delle contribuzioni o che quest’ultima si è procurata non possono essere utilizzati ai fini dell’applicazione del diritto fiscale svizzero. È fatto salvo l’articolo 23
@@ -547,8 +544,8 @@ sequestro di oggetti, documenti e atti cartacei e su altri supporti di dati.
 federale delle contribuzioni. Vanno previamente autorizzate dal giudice competente
 a decidere sulle rogatorie estere nel Cantone in cui devono essere eseguite.
 
-12
 13
+14
 
 8
 
@@ -590,7 +587,7 @@ zione degli oggetti, dei documenti e degli atti.
 4 Gli oggetti, i documenti e gli atti vanno perquisiti nel massimo rispetto della sfera
 
 privata.
-5 L’esecuzione della perquisizione è disciplinata dall’articolo 49 DPA14.
+5 L’esecuzione della perquisizione è disciplinata dall’articolo 49 DPA15.
 
 Art. 21
 
@@ -614,7 +611,7 @@ chiude la procedura mediante trasmissione delle informazioni alla competente aut
 documenti e atti vengono raccolti e trasmessi con decisione finale conformemente
 agli articoli 17–21.
 
-14
+15
 
 RS 313.0
 
@@ -639,7 +636,7 @@ se questi rende verosimile che la domanda di assistenza tocca suoi propri intere
 3 Se la persona interessata non ha designato alcuna persona autorizzata a ricevere le
 
 notificazioni, la notificazione della decisione finale è effettuata conformemente
-all’articolo 36b della legge federale del 20 dicembre 196815 sulla procedura amministrativa.
+all’articolo 36b della legge federale del 20 dicembre 196816 sulla procedura amministrativa.
 4 Dopo il passaggio in giudicato della decisione finale nonché alla conclusione della
 procedura semplificata di cui all’articolo 22, le informazioni contenute nella domanda estera di assistenza amministrativa e le informazioni ottenute conformemente agli
 articoli 17–21 possono essere utilizzate in Svizzera soltanto dalle autorità fiscali e
@@ -651,13 +648,33 @@ Rimedi giuridici
 
 1 La decisione finale dell’Amministrazione federale delle contribuzioni relativa alla
 
-trasmissione delle informazioni può essere impugnata con ricorso di diritto amministrativo al Tribunale federale.
+trasmissione delle informazioni può essere impugnata con ricorso secondo le disposizioni della procedura federale.17
 2 Anche il detentore delle informazioni è legittimato al ricorso, per quanto faccia
 
 valere suoi propri interessi.
-3 Il ricorso di diritto amministrativo ha effetto sospensivo.
-4 Ogni decisione anteriore alla decisione finale, compresa quella relativa a misure
-coercitive, è immediatamente esecutiva e può essere impugnata soltanto congiuntamente alla decisione finale.
+3 Ogni decisione anteriore alla decisione finale, compresa quella relativa a provve-
+
+dimenti coattivi, è immediatamente esecutiva e può essere impugnata soltanto congiuntamente alla decisione finale.18
+4 ...19
+
+16
+17
+18
+19
+
+10
+
+RS 172.021
+Nuovo testo giusta il n. 61 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 61 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Abrogato dal n. 61 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
+
+Fiscalità del risparmio
+
+641.91
 
 Capitolo 4: Disposizioni finali
 Art. 25
@@ -666,18 +683,7 @@ Disposizioni di esecuzione
 
 Il Consiglio federale può emanare disposizioni di esecuzione dell’Accordo e della
 presente legge.
-
-15
-
-10
-
-RS 172.021
-
-Fiscalità del risparmio
-
 Art. 26
-
-641.91
 
 Sospensione o cessazione dell’applicazione dell’Accordo
 
@@ -688,11 +694,11 @@ presente legge.
 2 Se l’Accordo cessa di essere in vigore conformemente al suo articolo 17 para-
 
 grafo 4, il Consiglio federale abroga simultaneamente la presente legge.
-Data dell'entrata in vigore: 1° luglio 200516
+Data dell’entrata in vigore: 1° luglio 200520
 
-16
+20
 
-DCF dell'11 mag. 2005 (RU 2005 2569)
+DCF dell’11 mag. 2005 (RU 2005 2569)
 
 11
 

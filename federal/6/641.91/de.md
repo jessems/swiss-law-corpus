@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/443"
 title: "Bundesgesetz vom 17. Dezember 2004 zum Zinsbesteuerungsabkommen mit der Europäischen Gemeinschaft (Zinsbesteuerungsgesetz, ZBstG)"
 short: "ZBstG"
 lang: "de"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/443/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-443-20050701-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/443/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-443-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,14 +17,14 @@ mit der Europäischen Gemeinschaft
 641.91
 
 (Zinsbesteuerungsgesetz, ZBstG)
-vom 17. Dezember 2004 (Stand am 28. Juni 2005)
+vom 17. Dezember 2004 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 173 Absatz 2 der Bundesverfassung1,
 in Ausführung des Abkommens vom 26. Oktober 20042 zwischen der
 Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über
-Regelungen, die den in der Richtlinie 2003/48/EG des Rates vom 3. Juni 2003 im
-Bereich der Besteuerung von Zinserträgen festgelegten Regelungen gleichwertig
+Regelungen, die den in der Richtlinie 2003/48/EG des Rates vom 3. Juni 2003
+im Bereich der Besteuerung von Zinserträgen festgelegten Regelungen gleichwertig
 sind (Abkommen),
 nach Einsicht in die Botschaft des Bundesrates vom 1. Oktober 20043,
 beschliesst:4
@@ -75,7 +75,7 @@ SR 0.641.926.81
 3
 BBl 2004 5965
 4
-Art. 2 des BB vom 17. Dez. 2004 (AS 2005 2557)
+Art. 2 des BB vom 17. Dez. 2004 (AS 2005 2557).
 
 1
 
@@ -137,9 +137,7 @@ ten der Europäischen Union zuzuordnen sind.
 
 lung in Fremdwährung ein, so nimmt die Zahlstelle die Umrechnung zum Kurs am
 Tag der Kundenabrechnung vor.
-4 Auf Rückbehaltsbeträgen, die nach dem 31. März des auf die Zinszahlung fol-
 
-genden Jahres vergütet werden, ist ohne Mahnung ein Verzugszins ab dem 1. April
 5
 6
 
@@ -152,6 +150,9 @@ Zinsbesteuerungsgesetz
 
 641.91
 
+4 Auf Rückbehaltsbeträgen, die nach dem 31. März des auf die Zinszahlung fol-
+
+genden Jahres vergütet werden, ist ohne Mahnung ein Verzugszins ab dem 1. April
 bis zum Datum des Eingangs geschuldet. Das Eidgenössische Finanzdepartement
 bestimmt den Zinssatz.
 Art. 6
@@ -203,16 +204,17 @@ schriften des Abkommens und dieses Gesetzes über den Steuerrückbehalt und übe
 die freiwillige Offenlegung.
 2 Sie fällt alle Verfügungen und Entscheide, die für die Anwendung der Vorschriften
 notwendig sind.
-3 Sie kann die Verwendung bestimmter Formulare auf Papier oder in elektronischer
-
-Form vorschreiben und Weisungen erlassen.
-4 Sie kann zur Abklärung des Sachverhalts:
 
 3
 
 641.91
 
 Steuern
+
+3 Sie kann die Verwendung bestimmter Formulare auf Papier oder in elektronischer
+
+Form vorschreiben und Weisungen erlassen.
+4 Sie kann zur Abklärung des Sachverhalts:
 
 a.
 
@@ -255,18 +257,12 @@ waltung die Verfügung ohne Bindung an die gestellten Anträge.
 4 Sie begründet den Einspracheentscheid und fügt ihm eine Rechtsmittelbelehrung
 
 an.
-5 Einspracheentscheide
+5 Der
 
-der Eidgenössischen Steuerverwaltung können nach den
-Artikeln 44 ff. des Bundesgesetzes vom 20. Dezember 19687 über das Verwaltungsverfahren innert 30 Tagen nach Eröffnung mit Beschwerde bei der Eidgenössischen
-Steuerrekurskommission angefochten werden.
+Einspracheentscheid der Eidgenössischen Steuerverwaltung unterliegt der
+Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.7
 
-6 Beschwerdeentscheide der Eidgenössischen Steuerrekurskommission können nach
-
-den Artikeln 97 ff. des Bundesrechtspflegegesetzes vom 16. Dezember 19438 (OG)
-innert 30 Tagen nach Eröffnung mit Verwaltungsgerichtsbeschwerde beim Bundesgericht angefochten werden.
-7 Zur Verwaltungsgerichtsbeschwerde ist auch die Eidgenössische Steuerverwaltung
-berechtigt (Art. 103 Bst. b OG).
+6 und 7 ...8
 
 Art. 10
 
@@ -276,19 +272,21 @@ Schweigepflicht
 
 über den Steuerrückbehalt und die freiwillige Offenlegung betraut ist oder zu deren
 Vollzug beigezogen wird, hat gegenüber andern Amtsstellen und Privaten über die
+in Ausübung dieser Tätigkeit gemachten Wahrnehmungen Stillschweigen zu bewahren und den Einblick in amtliche Akten zu verweigern.
 7
 8
 
 4
 
-SR 172.021
-SR 173.110
+Fassung gemäss Anhang Ziff. 61 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Aufgehoben durch Anhang Ziff. 61 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 
 Zinsbesteuerungsgesetz
 
 641.91
 
-in Ausübung dieser Tätigkeit gemachten Wahrnehmungen Stillschweigen zu bewahren und den Einblick in amtliche Akten zu verweigern.
 2 Keine Geheimhaltungspflicht besteht:
 
 a.
@@ -334,10 +332,6 @@ Hinterziehung, Verletzung der Meldepflicht
 
 gen der Artikel 14–16 des Bundesgesetzes vom 22. März 197410 über das Verwaltungsstrafrecht (VStrR) anwendbar sind, wer vorsätzlich zum eigenen Vorteil oder
 zum Vorteil einer anderen Person:
-
-9
-10
-
 a.
 
 eine Hinterziehung begeht, indem er oder sie:
@@ -349,6 +343,11 @@ b.
 
 die Pflicht zur Zinsmeldung nach Artikel 6 Absatz 1 verletzt.
 
+2 Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 100 000 Franken.
+
+9
+10
+
 SR 311.0
 SR 313.0
 
@@ -357,8 +356,6 @@ SR 313.0
 641.91
 
 Steuern
-
-2 Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 100 000 Franken.
 
 Art. 13
 
@@ -419,22 +416,26 @@ erhobenen Anschuldigungen zu äussern.
 
 eine Straf- oder Einstellungsverfügung und eröffnet diese der betroffenen Person
 schriftlich.
-3 Auf den Rechtsmittelweg und das Verfahren ist Artikel 9 Absätze 5–7 sinngemäss
+3 Die Straf- oder Einstellungsverfügung unterliegt der Beschwerde nach den allge-
 
-anwendbar.
-4 Würde die Ermittlung der strafbaren natürlichen Personen Untersuchungsmass-
+meinen Bestimmungen über die Bundesrechtspflege.12
 
-nahmen bedingen, welche im Hinblick auf die Strafe unverhältnismässig wären, so
 11
+12
 
 6
 
 SR 311.0
+Fassung gemäss Anhang Ziff. 61 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 
 Zinsbesteuerungsgesetz
 
 641.91
 
+4 Würde die Ermittlung der strafbaren natürlichen Personen Untersuchungsmass-
+
+nahmen bedingen, welche im Hinblick auf die Strafe unverhältnismässig wären, so
 kann von einer Verfolgung dieser Personen Abstand genommen und an ihrer Stelle
 die Zahlstelle zur Bezahlung der Busse verurteilt werden.
 
@@ -479,21 +480,18 @@ Sie ersucht die Informationsinhaberin, die betroffene Person mit ausländischem 
 2 Übergibt die Informationsinhaberin die verlangten Informationen der Eidgenössi-
 
 schen Steuerverwaltung, so prüft diese die Informationen und erlässt eine Schlussverfügung.
-3 Stimmt die Informationsinhaberin der Übermittlung der verlangten Informationen
-
-innerhalb von 30 Tagen nach Kenntnisnahme der von der Eidgenössischen Steuerverwaltung gemäss Absatz 1 unternommenen Schritte nicht zu, so erlässt die Eidgenössische Steuerverwaltung gegenüber der Informationsinhaberin eine Verfügung,
-mit der sie die Herausgabe der im ausländischen Ersuchen bezeichneten Informationen verlangt.
-4 Die nach Artikel 321 StGB12 geschützten Berufsgeheimnisse bleiben vorbehalten.
-
-12
-
-SR 311.0
 
 7
 
 641.91
 
 Steuern
+
+3 Stimmt die Informationsinhaberin der Übermittlung der verlangten Informationen
+
+innerhalb von 30 Tagen nach Kenntnisnahme der von der Eidgenössischen Steuerverwaltung gemäss Absatz 1 unternommenen Schritte nicht zu, so erlässt die Eidgenössische Steuerverwaltung gegenüber der Informationsinhaberin eine Verfügung,
+mit der sie die Herausgabe der im ausländischen Ersuchen bezeichneten Informationen verlangt.
+4 Die nach Artikel 321 StGB13 geschützten Berufsgeheimnisse bleiben vorbehalten.
 
 Art. 18
 
@@ -516,7 +514,7 @@ zustellungsbevollmächtigten Person.
 
 nehmen. Die Akteneinsicht und die Teilnahme am Verfahren dürfen nur verweigert
 werden für Aktenstücke und Verfahrenshandlungen, für die Geheimhaltungsgründe
-nach Artikel 80b Absatz 2 des Rechtshilfegesetzes vom 20. März 198113 bestehen.
+nach Artikel 80b Absatz 2 des Rechtshilfegesetzes vom 20. März 198114 bestehen.
 5 Gegenstände, Dokumente und Unterlagen, die der Eidgenössischen Steuerverwal-
 
 tung ausgehändigt oder von ihr beschafft wurden, dürfen nicht zur Durchsetzung des
@@ -542,6 +540,18 @@ oder auf andern Datenträgern.
 
 Steuerverwaltung anzuordnen. Sie bedürfen der vorgängigen Bewilligung der Richterin oder des Richters, die oder der für Entscheide über ausländische Rechtshilfeersuchen in dem Kanton zuständig ist, in dem die Zwangsmassnahmen durchgeführt
 werden sollen.
+13
+14
+
+8
+
+SR 311.0
+SR 351.1
+
+Zinsbesteuerungsgesetz
+
+641.91
+
 3 Sie sind von besonders ausgebildeten Personen durchzuführen.
 4 Ist Gefahr im Verzug und kann eine Massnahme nicht rechtzeitig angeordnet wer-
 
@@ -551,17 +561,6 @@ oder des Richters nach Absatz 2.
 5 Die Polizeikorps der Kantone und der Gemeinden unterstützen die Eidgenössische
 
 Steuerverwaltung bei der Durchführung der Zwangsmassnahmen.
-
-13
-
-8
-
-SR 351.1
-
-Zinsbesteuerungsgesetz
-
-641.91
-
 6 Kosten, die dem Inhaber oder der Inhaberin der Räumlichkeiten, Gegenstände,
 
 Dokumente oder Unterlagen oder der Informationsinhaberin aus den Zwangsmassnahmen entstehen, sind von diesem oder dieser selber zu tragen.
@@ -584,7 +583,7 @@ Gegenstände, Dokumente und Unterlagen mitwirken.
 4 Gegenstände, Dokumente oder Unterlagen sind mit grösster Schonung der Privat-
 
 sphäre zu durchsuchen.
-5 Die Durchführung richtet sich nach Artikel 49 VStrR14.
+5 Die Durchführung richtet sich nach Artikel 49 VStrR15.
 
 Art. 21
 
@@ -607,7 +606,16 @@ ausländische Behörde ab.
 Gegenstände, Dokumente oder Unterlagen nach den Artikeln 17–21 beschafft und
 mittels Schlussverfügung übermittelt.
 
+15
+
+SR 313.0
+
+9
+
+641.91
 Art. 23
+
+Steuern
 
 Abschluss des Verfahrens
 
@@ -615,17 +623,6 @@ Abschluss des Verfahrens
 
 einsicht ermöglicht worden ist, erlässt die Eidgenössische Steuerverwaltung eine
 begründete Schlussverfügung; darin äussert sie sich zur Frage, ob die Voraussetzungen für die Leistung von Amtshilfe erfüllt sind, und entscheidet über die Übermittlung von Gegenständen, Dokumenten oder Unterlagen an die zuständige ausländische Behörde.
-
-14
-
-SR 313.0
-
-9
-
-641.91
-
-Steuern
-
 2 Die Verfügung wird der betroffenen oder der zustellungsbevollmächtigten Person
 
 eröffnet. Macht die Informationsinhaberin glaubhaft, dass durch die Gewährung der
@@ -633,7 +630,7 @@ Amtshilfe eigene Interessen betroffen sind, so wird die Verfügung auch ihr erö
 3 Hat die betroffene Person keine zustellungsbevollmächtigte Person bezeichnet, so
 
 erfolgt die Zustellung der Schlussverfügung gemäss Artikel 36b des Bundesgesetzes
-vom 20. Dezember 196815 über das Verwaltungsverfahren.
+vom 20. Dezember 196816 über das Verwaltungsverfahren.
 4 Nach Eintritt der Rechtskraft der Schlussverfügung sowie nach Abschluss des
 
 vereinfachten Verfahrens gemäss Artikel 22 können die im ausländischen Amtshilfeersuchen enthaltenen und die nach Artikel 17–21 beschafften Informationen in der
@@ -644,17 +641,17 @@ Rechtsmittel
 
 1 Die Schlussverfügung der Eidgenössischen Steuerverwaltung über die Übermitt-
 
-lung von Informationen unterliegt der Verwaltungsgerichtsbeschwerde an das Bundesgericht.
+lung von Informationen unterliegt der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.17
 2 Zur
 
 Beschwerde ist auch die Informationsinhaberin befugt, soweit sie eigene
 Interessen geltend macht.
 
-3 Die Verwaltungsgerichtsbeschwerde hat aufschiebende Wirkung.
-4 Jede
+3 Jede der Schlussverfügung vorangehende Verfügung, einschliesslich der Verfü-
 
-der Schlussverfügung vorangehende Verfügung, einschliesslich der Verfügung über Zwangsmassnahmen, ist sofort vollstreckbar und kann nur zusammen
-mit der Schlussverfügung angefochten werden.
+gung über Zwangsmassnahmen, ist sofort vollstreckbar und kann nur zusammen mit
+der Schlussverfügung angefochten werden.18
+4 ...19
 
 4. Kapitel: Schlussbestimmungen
 Art. 25
@@ -663,7 +660,27 @@ Ausführungsbestimmungen
 
 Der Bundesrat kann Ausführungsbestimmungen zum Abkommen und zu diesem
 Gesetz erlassen.
+
+16
+17
+18
+19
+
+10
+
+SR 172.021
+Fassung gemäss Anhang Ziff. 61 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Fassung gemäss Anhang Ziff. 61 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Aufgehoben durch Anhang Ziff. 61 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+
+Zinsbesteuerungsgesetz
+
 Art. 26
+
+641.91
 
 Aussetzung der Anwendung und Ausserkrafttreten gemäss
 Abkommen
@@ -675,12 +692,16 @@ zeitgleich aus.
 2 Tritt das Abkommen gemäss Artikel 17 Absatz 4 des Abkommens ausser Kraft, so
 
 setzt der Bundesrat dieses Gesetz zeitgleich ausser Kraft.
-Datum des Inkrafttretens: 1. Juli 200516
+Datum des Inkrafttretens: 1. Juli 200520
 
-15
-16
+20
 
-10
-
-SR 172.021
 BRB vom 11. Mai 2005 (AS 2005 2569)
+
+11
+
+641.91
+
+12
+
+Steuern
