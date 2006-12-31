@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "750.1"
 title: "Gesetz über die öffentlichen Sachen"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/23435/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/23437/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5327"
 format: "pdf"
 ---
@@ -45,7 +45,6 @@ Art. 3
 2. Propriété
 Etat – Commune
 1 L’Etat est propriétaire au titre du domaine public cantonal :
-
 1
 
 Domaine public – L
@@ -110,8 +109,11 @@ peut être acquise par prescription.
 destination et son usage commun, le grever de droits réels limités, tels que
 droits de superficie et servitudes.
 Art. 8
+
 VI. Réserve des droits acquis (« droits anciens »)
+
 1 Les droits acquis sur les choses du domaine public, notamment les droits
+
 d’eau généralement appelés « droits anciens » (Ehehafte Rechte), existant à
 l’entrée en vigueur de la présente loi, sont maintenus.
 2 La preuve de leur existence incombe à celui qui y prétend.
@@ -145,11 +147,17 @@ Domaine public – L
 2 La limite du domaine public correspond à la ligne moyenne des hautes
 
 eaux.
+
 Art. 13
+
 IV. Inventaire et carte des eaux souterraines
+
 1 Le Conseil d’Etat établit un inventaire et une carte des eaux souterraines
+
 du domaine public.
+
 2 Il édicte les dispositions d’exécution.
+
 CHAPITRE III
 Affectation et désaffectation
 Art. 14
@@ -212,9 +220,9 @@ Direction) délivre les autorisations.
 3 Le conseil communal accorde les concessions et les autorisations.
 1) Actuellement :
 
-Direction de l’aménagement, de l’environnement et des
-
 constructions.
+
+Direction de l’aménagement, de l’environnement et des
 
 Art. 22
 
@@ -341,6 +349,7 @@ V. Durée et renouvellement
 1 La concession ne peut être octroyée pour une durée excédant quatrevingts ans.
 2 La durée de l’autorisation est indéterminée ; elle peut être fixée au
 moment de sa délivrance.
+
 Art. 36
 2. Renouvellement
 1 Le renouvellement d’une concession est assimilé à l’octroi d’une
@@ -389,6 +398,7 @@ s’en servir au passage pour l’irrigation mais à charge d’en restituer la 
 non utilisée à son cours naturel, à la sortie du fonds.
 2 Il ne le peut, si elle est utilisable comme force hydraulique, que
 moyennant concession.
+
 Art. 43
 
 b) Etendue du droit
@@ -473,6 +483,7 @@ a) En général
 peuvent être entrepris sans l’autorisation préalable de la Direction.
 2 Tous les résultats de ces travaux doivent être communiqués à la
 Direction.
+
 Art. 53
 b) Accès sur fonds d’autrui
 1 L’accord des intéressés (propriétaire, usufruitier, fermier, locataire) doit
@@ -527,24 +538,18 @@ Art. 60
 II. Dispositions pénales
 1. Contraventions
 1 Celui qui contrevient aux prescriptions de la présente loi ou à ses
-dispositions d’exécution sera puni d’une amende de 10 francs à 10 000
-francs.
+dispositions d’exécution sera puni d’une amende de 50 à 10 000 francs.
 2 L’instigateur et le complice sont également punissables.
-3 Si l’infraction a été commise par une personne morale, une société en
-nom collectif ou en commandite, la sanction s’applique aux personnes qui
-ont agi pour elles.
+3…
 4 Toutes autres dispositions tant fédérales que cantonales demeurent
 réservées.
+
 Art. 61
-
 2. Procédure
-
 1 La poursuite et le jugement des infractions ont lieu conformément au
-
 code de procédure pénale.
-L’obligation de réparer le dommage causé par l’infraction subsiste,
+2 L’obligation de réparer le dommage causé par l’infraction subsiste,
 nonobstant la condamnation.
-2
 
 12
 
