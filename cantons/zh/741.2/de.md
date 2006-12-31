@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "741.2"
 title: "Kantonale Signalisationsverordnung"
 lang: "de"
-version: "2006-05-01"
-source: "https://zh.odat.ch/cc/741.2-053.html"
+version: "2007-01-01"
+source: "https://zh.odat.ch/cc/741.2-055.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22536"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -40,7 +40,7 @@ Als Verkehrsanordnungen im Sinne dieser Verordnung gelten Signale, Lichtsignale,
 
 ###### § 5 b. Vorübergehende Verkehrsanordnungen
 
-<sup>1</sup> Vorübergehende Verkehrsanordnungen für Autobahnen und Autostrassen verfügt die Sicherheitsdirektion[^2].
+<sup>1</sup> Vorübergehende Verkehrsanordnungen für Autobahnen und Autostrassen verfügt die Sicherheitsdirektion. Vorbehalten bleibt die Zuständigkeit der Baudirektion gemäss SMOG-Verordnung[^3].[^4]
 
 <sup>2</sup> Auf den übrigen Staatsstrassen sind für vorübergehende Anordnungen zuständig:
 
@@ -51,7 +51,7 @@ Als Verkehrsanordnungen im Sinne dieser Verordnung gelten Signale, Lichtsignale,
 
 <sup>4</sup> Vorübergehende Verkehrsanordnungen mit Auswirkungen auf übergeordnete Strassen verfügt diejenige Behörde, die für diese zuständig ist.
 
-<sup>5</sup> Für die Anordnung von Versuchen mit Verkehrsmassnahmen im Sinne von Art. 107 Abs. 2<sup>bis</sup> SSV[^3] ist für alle Strassen die Sicherheitsdirektion[^2] zuständig.
+<sup>5</sup> Für die Anordnung von Versuchen mit Verkehrsmassnahmen im Sinne von Art. 107 Abs. 2<sup>bis</sup> SSV[^5] ist für alle Strassen die Sicherheitsdirektion[^2] zuständig.
 
 ###### § 6 c. Dringliche Massnahmen
 
@@ -105,7 +105,7 @@ Die anordnende Behörde kann die Signalisation, die im Zusammenhang mit Bauarbei
 
 ###### § 16 Vorkehren von Organisationen und Privaten
 
-<sup>1</sup> Behördliche Weisungen an Organisationen und Private in den Fällen von Art. 104 Abs. 5 lit. a und b sowie Art. 115 Abs. 3 SSV[^3] erteilt die Sicherheitsdirektion[^2].
+<sup>1</sup> Behördliche Weisungen an Organisationen und Private in den Fällen von Art. 104 Abs. 5 lit. a und b sowie Art. 115 Abs. 3 SSV[^5] erteilt die Sicherheitsdirektion[^2].
 
 <sup>2</sup> Die Anschaffung, das Aufstellen oder Anbringen und der Unterhalt der entsprechenden Signale und Markierungen obliegen in diesen Fällen den dazu ermächtigten Organisationen und Privaten.
 
@@ -133,7 +133,7 @@ Haltestellen für Fahrzeuge im öffentlichen Linienverkehr werden für Bahnen un
 
 ###### § 21 Verkehrsflächen in privatem Eigentum
 
-Anordnungen und Weisungen hinsichtlich öffentlicher Verkehrsflächen in privatem Eigentum im Sinne von Art. 113 SSV[^3] erlässt die Sicherheitsdirektion[^2].
+Anordnungen und Weisungen hinsichtlich öffentlicher Verkehrsflächen in privatem Eigentum im Sinne von Art. 113 SSV[^5] erlässt die Sicherheitsdirektion[^2].
 
 ###### § 22 Strassennetz im Kopf des Flughafens Zürich
 
@@ -151,7 +151,7 @@ Anordnungen und Weisungen hinsichtlich öffentlicher Verkehrsflächen in private
 
 ###### § 24 Verkehrsinformation
 
-Für die Verkehrsinformation im Sinne von Art. 110 Abs. 5 SSV[^3] ist die Sicherheitsdirektion[^2] zuständig.
+Für die Verkehrsinformation im Sinne von Art. 110 Abs. 5 SSV[^5] ist die Sicherheitsdirektion[^2] zuständig.
 
 ###### § 25 Verkehrsdienste
 
@@ -190,14 +190,14 @@ Verkehrsanordnungen der städtischen Behörden werden nur im amtlichen Publikati
 
 ###### § 31 Rechtsmittel
 
-<sup>1</sup> Über Einsprachen im Sinne von Art. 106 Abs. 1 SSV[^3] entscheiden die anordnenden Behörden.
+<sup>1</sup> Über Einsprachen im Sinne von Art. 106 Abs. 1 SSV[^5] entscheiden die anordnenden Behörden.
 
-<sup>2</sup> Über Rekurse im Sinne von Art. 106 Abs. 2 SSV[^3] entscheidet als einzige und letzte kantonale Instanz:
+<sup>2</sup> Über Rekurse im Sinne von Art. 106 Abs. 2 SSV[^5] entscheidet als einzige und letzte kantonale Instanz:
 
 - a. bei Einspracheentscheiden der Sicherheitsdirektion[^2] sowie der Baudirektion: der Regierungsrat;
 - b. bei Einspracheentscheiden der Gemeindebehörden sowie der städtischen Behörden von Zürich und Winterthur: die Statthalterämter.
 
-<sup>3</sup> Rekurse gegen Entscheide betreffend Strassenreklamen der Sicherheitsdirektion[^2] beurteilt der Regierungsrat, Rekurse gegen Entscheide der Gemeinden beurteilen die Statthalterämter, soweit das Planungs- und Baugesetz[^4] oder die Bauverfahrensverordnung[^5] nichts anderes bestimmen.
+<sup>3</sup> Rekurse gegen Entscheide betreffend Strassenreklamen der Sicherheitsdirektion[^2] beurteilt der Regierungsrat, Rekurse gegen Entscheide der Gemeinden beurteilen die Statthalterämter, soweit das Planungs- und Baugesetz[^6] oder die Bauverfahrensverordnung[^7] nichts anderes bestimmen.
 
 ###### § 32 Aufsicht
 
@@ -217,6 +217,8 @@ Die Sicherheitsdirektion[^2] sowie die Baudirektion können ihre Befugnisse und 
 
 [^1]: OS 57, 69.
 [^2]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
-[^3]: SR 741.21.
-[^4]: LS 700.1.
-[^5]: LS 700.6.
+[^3]: LS 713.12.
+[^4]: Fassung gemäss RRB vom 22. November 2006 (OS 61, 464; ABl 2006, 1669). In Kraft seit 1. Januar 2007.
+[^5]: SR 741.21.
+[^6]: LS 700.1.
+[^7]: LS 700.6.
