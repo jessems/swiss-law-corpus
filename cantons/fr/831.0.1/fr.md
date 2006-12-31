@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "831.0.1"
 title: "Sozialhilfegesetz"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/180629/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/180633/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32081"
 format: "pdf"
 ---
@@ -96,10 +96,11 @@ Aide sociale – L
 
 Art. 5
 Subsidiarité
-L’aide sociale est accordée dans la mesure où la personne dans le besoin ne
-peut pas être entretenue par sa famille conformément aux dispositions du
-code civil suisse ou ne peut pas faire valoir d’autres prestations légales
-auxquelles elle a droit.
+L’aide sociale est accordée dans la mesure où la personne dans le besoin
+ne peut pas être entretenue par sa famille ou ses proches conformément
+aux dispositions du code civil suisse ou de la loi fédérale sur le partenariat
+enregistré entre personnes du même sexe ou ne peut pas faire valoir
+d’autres prestations légales auxquelles elle a droit.
 Art. 6
 ...
 
@@ -149,8 +150,9 @@ décidée par la nouvelle commission sociale, après déduction de la
 participation de l’Etat, sous réserve de la législation fédérale et des
 conventions internationales.
 Art. 10
-b) Conjoints
-Chaque conjoint a un domicile d’aide sociale indépendant.
+b) Conjoints et partenaires enregistrés
+Chaque conjoint ou partenaire enregistré a un domicile d’aide sociale
+indépendant.
 Art. 11
 c) Séjour en institution
 Le séjour, volontaire ou non, dans un home, un hôpital ou tout autre
@@ -158,8 +160,11 @@ Le séjour, volontaire ou non, dans un home, un hôpital ou tout autre
 placement dans une famille, décidé par une autorité ou par un organe de
 tutelle, ne constituent pas un domicile d’aide sociale.
 Art. 12
+
 d) Mineurs
+
 1 Quel que soit son lieu de séjour, l’enfant mineur partage le domicile
+
 d’aide sociale de ses parents ou de celui d’entre eux qui détient l’autorité
 parentale.
 2 Si les parents n’ont pas de domicile civil commun, il partage le domicile
@@ -195,9 +200,9 @@ Organisation
 1. Communes
 Art. 15
 Tâches des communes
-Les communes veillent à ce que les personnes dans le besoin bénéficient de
-l’aide sociale octroyée en vertu de la présente loi, notamment les mesures
-d’insertion sociale.
+Les communes veillent à ce que les personnes dans le besoin bénéficient
+de l’aide sociale octroyée en vertu de la présente loi, notamment les
+mesures d’insertion sociale.
 Art. 16
 
 Collaboration intercommunale
@@ -219,7 +224,8 @@ dérogations.
 2 Le service social accomplit les tâches suivantes :
 a) il contribue à la prévention sociale et collabore avec les institutions
 privées et publiques ;
-abis) il instruit les dossiers d’aide sociale et demande le préavis de la
+bis
+a ) il instruit les dossiers d’aide sociale et demande le préavis de la
 commune de domicile d’aide sociale ;
 5
 
@@ -296,8 +302,11 @@ sociaux.
 6 Il veille à ce que les communes, les services sociaux et les commissions
 sociales assument leurs tâches en matière d’aide sociale.
 Art. 22
+
 Direction
+
 1 La Direction en charge de l’aide sociale 1) émet les concepts des mesures
+
 d’insertion sociale qui sont examinées sous l’angle de leur pertinence, de
 leur adéquation et de leur non-concurrence avec le marché de l’emploi.
 Pour ce faire, elle consulte les organes d’exécution et les milieux
@@ -328,8 +337,11 @@ al. 4. Il en fixe la composition, l’organisation et le fonctionnement.
 CHAPITRE III
 Procédure
 Art. 23
+
 Requête
+
 1 Toute personne qui sollicite une aide sociale s’adresse au service social
+
 auquel sa commune de domicile ou de séjour est rattachée.
 2 Les établissements hospitaliers informent sans délai le Service de l’action
 sociale de l’admission de personnes de passage dans le canton qui sont
@@ -396,9 +408,13 @@ matérielle, est tenu de rembourser le montant perçu à tort.
 et si le remboursement du montant perçu à tort le mettait dans une situation
 difficile.
 Art. 31
+
 c) Prescription
+
 1 Le droit d’exiger le remboursement se prescrit par dix ans à compter du
+
 dernier versement de l’aide accordée.
+
 9
 
 Aide sociale – L
@@ -414,6 +430,7 @@ ans à compter du dernier versement de l’aide accordée. Toutefois, si le
 droit d’exiger le remboursement résulte d’un acte punissable pour lequel la
 loi pénale prévoit un délai de prescription plus long, ce délai est alors
 déterminant.
+
 CHAPITRE IV
 Financement
 Art. 32
@@ -494,8 +511,8 @@ contre les décisions rendues par les commissions sociales ;
 c) les commissions sociales, contre les décisions rendues au sens de
 l’article 9a.
 Art. 37a Dispositions pénales
-1 Est passible d’amende ou d’arrêt celui qui contrevient aux articles 24 et
-29 de la présente loi.
+1 Est passible d’amende celui qui contrevient aux articles 24 et 29 de la
+présente loi.
 2 La procédure du code de procédure pénale est applicable.
 CHAPITRE VI
 Dispositions finales et transitoires
