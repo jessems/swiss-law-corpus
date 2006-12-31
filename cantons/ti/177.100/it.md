@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "177.100"
 title: "Legge sull’organizzazione giudiziaria"
 lang: "it"
-version: "2006-07-14"
-source: "https://www.lexfind.ch/tolv/182009/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/182010/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32191"
 format: "pdf"
 ---
@@ -33,8 +33,8 @@ Art. 1
 La presente legge disciplina l’organizzazione e il funzionamento delle autorità giudiziarie.
 2
 Essa si applica alle Giudicature di pace, alle Preture, alla Pretura penale, al Tribunale di appello, al
-Ministero pubblico, all’Uﬃcio del giudice dell’istruzione e dell’arresto, al Consiglio della magistratura, al
-Consiglio di vigilanza e agli assessori-giurati.
+Ministero pubblico, all’Uﬃcio del giudice dell’istruzione e dell’arresto, all’Uﬃcio del giudice dell’applicazione
+della pena, al Consiglio della magistratura e agli assessori-giurati.1)
 3
 Sono riservate le disposizioni sulla Magistratura dei minorenni, sul Tribunale di espropriazione e sui
 Tribunali speciali.
@@ -168,8 +168,8 @@ eligendi.
 2
 In caso di proposta superiore al numero degli eligendi, sono eletti i candidati che hanno ottenuto il numero
 maggiore di voti rispettando la ripartizione di cui all’art. 11.
-Comunicazione dell’elezione, rifiuto di
-assumere la carica
+Comunicazione dell’elezione,
+rifiuto di assumere la carica
 1
 Art. 15
 Il risultato dell’elezione degli assessori-giurati è pubblicato nel Foglio uﬃciale, e la lista deﬁnitiva
@@ -242,7 +242,8 @@ I giudici del Tribunale di appello, i pretori, il presidente della Pretura penal
 
 assumono il loro ufficio il 1° di giugno.
 2
-I giudici dell’istruzione e dell’arresto, i procuratori pubblici, i sostituti procuratori pubblici e gli assessorigiurati assumono il loro ufficio il 1° di gennaio.
+I giudici dell’istruzione e dell’arresto, il giudice dell’applicazione della pena e il suo supplente, i procuratori
+pubblici, i sostituti procuratori pubblici e gli assessori-giurati assumono il loro ufficio il 1° di gennaio.2)
 Scadenza del mandato e limiti d’età
 Art. 21
 Il mandato conferito a tutti i magistrati e agli assessori-giurati cessa al 31 dicembre dell’anno in
@@ -252,9 +253,10 @@ Dichiarazione di fedeltà
 1
 Art. 22
 I giudici del Tribunale di appello, i pretori e il presidente della Pretura penale, i giudici
-dell’istruzione e dell’arresto, i procuratori pubblici e i sostituti procuratori pubblici assumono la carica con il
-rilascio della dichiarazione di fedeltà alla Costituzione e alle leggi, ﬁrmando il relativo attestato che viene
-loro consegnato dal presidente del Gran Consiglio.
+dell’istruzione e dell’arresto, il giudice dell’applicazione della pena e il suo supplente, i procuratori pubblici e
+i sostituti procuratori pubblici assumono la carica con il rilascio della dichiarazione di fedeltà alla
+Costituzione e alle leggi, ﬁrmando il relativo attestato che viene loro consegnato dal presidente del Gran
+Consiglio.3)
 2
 I supplenti ordinari e straordinari assumono la carica con il rilascio della dichiarazione di fedeltà alla
 Costituzione e alle leggi, firmando il relativo attestato che viene loro consegnato dal rispettivo ufficio.
@@ -311,20 +313,16 @@ segretario.
 3
 Il Consiglio di Stato organizza e finanzia corsi di formazione e di aggiornamento destinati ai giudici di pace.
 Sede
-Art. 29
-2
+1
 
 1
 
+Art. 29
 Il giudice di pace ha sede nel capoluogo del circolo.
-
 2
-
 Per ragioni particolari, il Consiglio di Stato può fissare la sede in un altro comune del circolo.
-Il comune sede mette a disposizione il locale delle udienze e ne sopporta le spese.
-
 3
-
+Il comune sede mette a disposizione il locale delle udienze e ne sopporta le spese.
 Supplenze
 1
 Art. 30
@@ -396,21 +394,14 @@ con un notaio o un’altra persona di notoria idoneità.
 b) straordinaria
 Art. 35
 In caso di impedimento legale del pretore e del segretario assessore, la causa è devoluta al
+
 pretore viciniore, e cioè di regola:
 a) i pretori di Mendrisio-Nord e di Mendrisio-Sud si suppliscono a vicenda;
-
-b)
-c)
-d)
-e)
-f)
-
-i pretori di Lugano si suppliscono tra di loro secondo le modalità fissate dal regolamento;
-i pretori di Locarno-Città e di Locarno-Campagna si suppliscono a vicenda;
-il pretore di Bellinzona e quello di Riviera si suppliscono a vicenda;
-il pretore di Blenio e quello di Leventina si suppliscono a vicenda;
-il pretore di Vallemaggia è supplito da quello di Locarno-Campagna.
-
+b) i pretori di Lugano si suppliscono tra di loro secondo le modalità fissate dal regolamento;
+c) i pretori di Locarno-Città e di Locarno-Campagna si suppliscono a vicenda;
+d) il pretore di Bellinzona e quello di Riviera si suppliscono a vicenda;
+e) il pretore di Blenio e quello di Leventina si suppliscono a vicenda;
+f) il pretore di Vallemaggia è supplito da quello di Locarno-Campagna.
 Competenze
 1
 Art. 36
@@ -460,9 +451,8 @@ Competenze
 Art. 41
 La Pretura penale giudica:
 a) le contravvenzioni;
-b)
-i delitti e i crimini per i quali il procuratore pubblico abbia proposto la detenzione ﬁno a tre mesi,
-l’arresto o la multa.
+b) i delitti e i crimini per i quali il procuratore pubblico abbia proposto la pena detentiva ﬁno a tre mesi, la
+pena pecuniaria fino a novanta aliquote giornaliere o il lavoro di pubblica utilità fino a 360 ore.4)
 2
 Entro questi limiti, la competenza della Pretura penale si estende ai reati previsti:
 a) dal Codice penale svizzero;
@@ -478,9 +468,9 @@ contravvenzioni a leggi federali e cantonali attribuite per il giudizio di primo
 amministrativa cantonale. La sentenza della Pretura penale è definitiva.
 Capitolo IV
 Tribunale di appello
+
 Sezione 1
 Organizzazione
-
 Composizione
 1
 Art. 42
@@ -557,11 +547,16 @@ Composizione e competenze
 Art. 48
 La Sezione di diritto civile del Tribunale di appello è composta di 8 giudici e comprende:
 a) la Prima Camera civile, di 3 membri, che giudica:
+
+b)
+
+c)
+d)
+
 in seconda istanza:
 1. gli appelli contro le sentenze dei pretori non dichiarate inappellabili, concernenti il diritto delle
-
 persone, il diritto di famiglia, il diritto successorio, i diritti reali;
-gli appelli contro le decisioni di autorità amministrative in materia di stato delle persone, di
+2. gli appelli contro le decisioni di autorità amministrative in materia di stato delle persone, di
 fondazioni e di diritto di famiglia;
 3. i ricorsi contro le decisioni del Consiglio di Stato in materia di annullamento dell’acquisto della
 cittadinanza, di svincolo dalla cittadinanza svizzera e di accertamento in caso di dubbio sulla
@@ -612,15 +607,9 @@ la Camera di esecuzione e fallimenti composta di 3 membri, che esercita le funzi
 vigilanza in sede unica cantonale e decide in grado di appello le cause di procedura sommaria
 proposte a norma della Legge federale sulla esecuzione e sul fallimento, in quanto siano appellabili per
 ragione di valore.
-2.
-
-b)
-
-c)
-d)
-
 Sezione 3
 Sezione di diritto pubblico
+
 Composizione e competenze
 1
 Art. 49
@@ -631,34 +620,37 @@ contestazioni in materia di assicurazioni sociali, come pure le altre contestazi
 dalla legge;
 b)
 il Tribunale cantonale amministrativo, composto di 4 membri, che giudica quale istanza unica o di
-ricorso le contestazioni che gli sono attribuite dalla legge;
-c) la Camera di diritto tributario, composta di 3 membri, che giudica le contestazioni che le sono attribuite
 
+ricorso le contestazioni che gli sono attribuite dalla legge;
+la Camera di diritto tributario, composta di 3 membri, che giudica le contestazioni che le sono attribuite
 dalla legge;
+2
 Il Tribunale cantonale delle assicurazioni, il Tribunale cantonale amministrativo e la Camera di diritto
 tributario possono decidere nella composizione di un giudice unico le cause che non pongono questioni di
 principio o che non sono di rilevante importanza.
 3
 Riservato il capoverso precedente, il Tribunale cantonale amministrativo decide nella composizione di 3
 membri.
-2
+c)
 
 Sezione 4
 Tribunale penale cantonale
 Composizione e competenze
 1
-Art. 50
+Art. 505)
 Il Tribunale penale cantonale, che comprende le Assise criminali e le Assise correzionali, è
 composto di 4 giudici che non fanno parte di nessun’altra Sezione o Camera del Tribunale di appello.
 2
 Le Assise criminali sono costituite di 3 giudici del Tribunale penale cantonale con 5 assessori-giurati e
-giudicano i crimini per i quali la pena proposta dal procuratore pubblico è la reclusione.
+giudicano i crimini per i quali il procuratore pubblico propone la pena detentiva superiore a tre anni.
 3
-Le Assise correzionali sono composte di un membro del Tribunale penale cantonale e di 3 assessorigiurati e giudicano i delitti e i crimini per i quali il procuratore pubblico propone come pena la detenzione
-superiore a tre mesi.
+Le Assise correzionali sono composte di un membro del Tribunale penale cantonale e di 3 assessorigiurati e giudicano i delitti e i crimini per i quali il procuratore pubblico propone la pena detentiva superiore a
+tre mesi e che non eccede tre anni, la pena pecuniaria superiore a novanta aliquote giornaliere o il lavoro di
+pubblica utilità superiore a 360 ore.
 4
 Le Assise correzionali giudicano inoltre i delitti previsti da leggi ﬁscali della Confederazione o da altre leggi
-federali, quando l’amministrazione federale in causa propone come pena la detenzione superiore a tre mesi
+federali, quando l’amministrazione federale in causa propone la pena detentiva superiore a tre mesi, la
+pena pecuniaria superiore a novanta aliquote giornaliere o il lavoro di pubblica utilità superiore a 360 ore
 (art. 73 e seguenti della legge federale sul diritto penale amministrativo).
 Presidenza
 1
@@ -707,12 +699,12 @@ c) Bellinzona con Riviera e viceversa;
 d) Blenio con Leventina e viceversa.
 2
 Per le Assise criminali gli assessori-giurati sono scelti sulla lista di tutto il Cantone.
+
 b) Sorteggio e ricusa
 1) Nelle Assise correzionali
 1
 Art. 56
 Per le Assise correzionali il presidente procede in seduta pubblica, almeno 15 giorni prima di
-
 ogni sessione, al sorteggio di 10 assessori-giurati.
 2
 Al procuratore pubblico, agli accusati e ai loro rappresentanti è data, almeno tre giorni prima,
@@ -788,10 +780,10 @@ e) Esclusione degli assessori-giurati
 Art. 61
 L’intervento degli assessori-giurati non è richiesto nei processi contumaciali o quando, nei
 processi davanti alle Assise correzionali, l’accusato, con l’accordo del difensore e del procuratore pubblico,
+
 dichiara di rinunciarvi.
 Sezione 5
 Camera dei ricorsi penali
-
 Composizione e competenze
 1
 Art. 62
@@ -801,12 +793,10 @@ Tribunale di appello.
 Essa decide i ricorsi contro le operazioni delle autorità di istruzione e di accusa ed in genere assolve i
 compiti che le sono devoluti dalla legge di procedura penale.
 3
-Essa statuisce inoltre sui ricorsi contro le decisioni del Dipartimento delle istituzioni di cui all’art. 1 cpv. 2
-lett. a, b, c, d della legge sull’esecuzione delle pene e delle misure di sicurezza per gli adulti del 2 luglio
-1974, come pure sui ricorsi contro le altre decisioni del Dipartimento in materia di esecuzione delle pene e
-delle misure, suscettibili di essere impugnate con ricorso di diritto amministrativo al Tribunale federale.
+Essa statuisce inoltre sui ricorsi contro le decisioni in materia di esecuzione delle pene e delle misure nei
+casi previsti dalla legge.6)
 4
-La fase istruttoria è diretta dal presidente della Camera o da un giudice delegato. 1)2)
+La fase istruttoria è diretta dal presidente della Camera o da un giudice delegato. 7)8)
 Sezione 6
 Corte di cassazione e di revisione penale
 Composizione e competenze
@@ -845,13 +835,14 @@ competenze, anche ai sostituti procuratori pubblici.
 4
 I sostituti procuratori pubblici coadiuvano i procuratori pubblici ed esercitano l’azione penale:
 a) nelle contravvenzioni e nei delitti;
-b) nei crimini, quando risulta adeguata la pena della detenzione non superiore a tre mesi, dell’arresto o
-della multa.
+b) nei crimini, quando risulta adeguata la pena detentiva non superiore a tre mesi, la pena pecuniaria ﬁno
+a novanta aliquote giornaliere o il lavoro di pubblica utilità fino a 360 ore.9)
 5
 Se emerge nel corso delle indagini che un crimine aﬃdato per competenza a un sostituto procuratore
-pubblico riveste una gravità tale da far apparire adeguata una pena privativa della libertà superiore a tre
-mesi, il procedimento è continuato da un procuratore pubblico; gli atti compiuti dal sostituto conservano
-nondimeno la loro validità.
+pubblico riveste una gravità tale da far apparire adeguata una pena detentiva superiore a tre mesi, una
+pena pecuniaria superiore a novanta aliquote giornaliere o un lavoro di pubblica utilità superiore a 360 ore,
+il procedimento è continuato da un procuratore pubblico; gli atti compiuti dal sostituto conservano
+nondimeno la loro validità.10)
 6
 Il procuratore pubblico generale e i tre aggiunti possono modiﬁcare, anche in corso di procedura,
 l’attribuzione degli incarti ai sostituti.
@@ -862,24 +853,19 @@ I componenti del Ministero pubblico si sostituiscono a vicenda in caso di esclus
 riservate le competenze della Camera dei ricorsi penali.
 2
 In caso di impedimento, il procuratore generale è supplito da uno dei suoi aggiunti.
+
 Competenze
 a) in generale
-Art. 67
-2
-
 1
-
+Art. 67
 Il Ministero pubblico riceve tutte le denunce e querele.
-
 2
-
 I componenti del Ministero pubblico esercitano le competenze loro attribuite dalla legge.
+3
 Il procuratore generale, sentito il collegio dei procuratori pubblici, decide i criteri di ripartizione dei
 procedimenti.
 4
 Ogni procuratore pubblico agisce autonomamente nell’ambito dei procedimenti di sua competenza.
-3
-
 b) del procuratore generale
 1
 Art. 68
@@ -943,17 +929,21 @@ d) dirime i conflitti di competenza;
 e) decide le sostituzioni ai sensi dell’art. 70 cpv. 3;
 f) rappresenta l’Ufficio del giudice dell’istruzione e dell’arresto.
 Capitolo VII
-Consiglio di vigilanza
-Composizione e competenze
-1
-Art. 73
-Il Consiglio di vigilanza è composto del direttore del Dipartimento delle istituzioni, che ne è il
 
-presidente, del presidente del Tribunale penale cantonale e del procuratore generale.
+Giudice dell’applicazione della pena 11)12)
+Organizzazione e competenze
+1
+Art. 7313)
+Vi sono un giudice dell’applicazione della pena e un supplente, con giurisdizione sull’intero
+territorio del Cantone, i quali costituiscono un Ufficio che ha sede nel distretto di Lugano.
 2
-Il Consiglio di Stato designa ogni sei anni due supplenti scelti tra i magistrati.
+Il giudice dell’applicazione della pena esercita le competenze attribuitegli dalla legge.
 3
-Al Consiglio di vigilanza spettano i compiti che gli sono assegnati dal Codice di procedura penale.
+Il supplente sostituisce il giudice nei casi di ricusa, malattia, assenza o altro impedimento e, su richiesta
+del giudice titolare, quando lo esiga il funzionamento dell’Ufficio.
+4
+In caso di esclusione o di ricusa di tutti i membri dell’Uﬃcio, la Camera dei ricorsi penali designa un
+supplente, che deve avere i requisiti per essere giudice dell’applicazione della pena.
 Capitolo VIII
 Consiglio della magistratura
 Competenze e sede
@@ -1017,6 +1007,9 @@ In caso di esonero per malattia ﬁsica o psichica o per altre cause, si applica
 relative alla disdetta del rapporto d’impiego previste dall’art. 60 cpv. 1, 2, 3 lett. b, c e cpv. 5 e dall’art. 61
 della legge sull’ordinamento degli impiegati dello Stato e dei docenti.
 4
+
+4
+
 Il direttore del Dipartimento delle istituzioni è invitato alle sedute del Consiglio della magistratura nelle quali
 vengono discusse le trattande di cui alle lett. a e b del cpv. 2.
 Sanzioni disciplinari
@@ -1025,7 +1018,6 @@ Art. 80
 Nei confronti del magistrato inadempiente nell’esercizio delle sue funzioni o che, con il suo
 comportamento, oﬀende la dignità della magistratura, il Consiglio può inﬂiggere le seguenti sanzioni
 disciplinari:
-
 a) l’ammonimento;
 b) la multa sino a fr. 10'000.--;
 c) la sospensione sino a tre mesi con decadenza del diritto di percepire l’onorario;
@@ -1095,6 +1087,7 @@ Prescrizione
 Art. 86
 Il diritto di punire disciplinarmente si prescrive dopo cinque anni dalla trasgressione, riservata la
 maggior prescrizione per atti penalmente perseguibili.
+
 Esclusione e ricusa
 1
 Art. 87
@@ -1106,7 +1099,6 @@ Per la procedura di esclusione e di ricusazione fa stato l’art. 30 cpv. 2 del 
 Il Consiglio della magistratura decide sulle domande di ricusazione, completandosi con i relativi supplenti.
 Se la ricusazione riguarda l’intero Consiglio, decide il Tribunale di appello. In caso di accoglimento della
 domanda di ricusa, il Tribunale di appello provvede alla designazione dei nuovi membri nel rispetto delle
-
 norme sulla costituzione del Consiglio e sui requisiti dei suoi membri.
 Norme suppletorie
 Art. 88
@@ -1114,7 +1106,8 @@ Le norme della legge di procedura per le cause amministrative sono applicabili p
 casi non espressamente previsti dalla presente legge.
 TITOLO III
 Disposizioni transitorie e finali
-Competenza territoriale delle Giudicature di pace
+Competenza territoriale delle
+Giudicature di pace
 Art. 89
 Fino al 31 maggio 2009 la competenza delle Giudicature di pace è determinata dalla
 giurisdizione territoriale in vigore il 1° giugno 2003.
@@ -1131,23 +1124,72 @@ modificazioni.
 Entrata in vigore
 Art. 92
 Decorsi i termini per l’esercizio del diritto di referendum, la presente legge con il relativo allegato
-è pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.3)4)
+è pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.14)15)
 
 Pubblicata nel BU 2006, 216 e 279.
 
 Note:
 1)
 
-Cpv. introdotto dalla L 20.6.2006; in vigore dal 18.8.2006 - BU 2006, 297.
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 5.
 
 2)
+
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 5.
+
+3)
+
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 5.
+
+4)
+
+Lett. modificata dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 5.
+
+5)
+
+Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 5.
+
+6)
+
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 5.
+
+7)
+
+Cpv. introdotto dalla L 20.6.2006; in vigore dal 18.8.2006 - BU 2006, 297.
+
+8)
 Norma transitoria (20 giugno 2006 - BU 2006, 297).
 La presente modificazione è applicabile a tutte le domande di indennità presentate dopo l’entrata in vigore.
-3)
+9)
+
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 5.
+
+10)
+
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 5.
+
+11)
+
+Titolo modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 5.
+
+12)
+
+Norma transitoria: BU 2007, 21. (27 novembre 2006)
+
+- Il Consiglio di Stato designa il giudice dell’applicazione della pena straordinario e il suo supplente. Essi
+stanno in carica ﬁno all’entrata in funzione del giudice dell’applicazione della pena ordinario e del suo
+supplente.
+- Il primo periodo di nomina del giudice dell’applicazione della pena e del suo supplente scade il 31
+dicembre 2008.
+13)
+
+Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 5.
+
+14)
 
 Entrata in vigore: 14 luglio 2006 - BU 2006, 232.
 
-4)
+15)
 Norma transitoria - BU 2006, 234.
 Con l’entrata in vigore della legge sull’organizzazione giudiziaria, i ricorsi pendenti davanti al Tribunale della
 pianiﬁcazione del territorio sono demandati al Tribunale cantonale amministrativo, indipendentemente dallo
