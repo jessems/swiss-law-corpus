@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.130"
 title: "Verordnung über die Erhebung von Gebühren und Kosten von den Motorfahrzeug- und Fahrradhaltern im Kanton Graubünden"
 lang: "rm"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/40845/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/40849/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7853"
 format: "pdf"
 ---
@@ -23,7 +23,7 @@ Per permiss u midadas da quels vegnan incassadas per manischunz u vehichel las s
 fixà insatge auter qua sutvart:
 1.
 
-En general1.
+En general
 a)
 
 permiss nov u duplicat
@@ -32,41 +32,46 @@ b)
 
 3 remplazzament da permiss illegibels,
 
-midaments d’insaquala maniera e.u.v.
 c)
 
-20.–
-
-4 emprima concessiun d’in permiss da
-
-manischar en il format da cartas da credit
-(FCC)
 d)
 
 60.–
 
+midaments d’insaquala maniera e.u.v.
+
+20.–
+
+4 emprima concessiun d’in permiss da
+manischar en il format da cartas da credit
+(FCC)
+
 70.–
 
-5 remplazzament d’in FCC pervi d’ina perdita u
+5 remplazzament d’in FCC pervia d’ina
 
-pervi da tutta sort midadas
+perdita u pervi da tutta sort midadas
+2.
 
 50.–
 
 6 Permiss d’emprender a manischar
 
-2.
-
-Tut las taxas d’examen e da permiss ston vegnir pajadas ordavant. Sch’ils permiss da manischar na vegnan betg
-acquistads entaifer il termin, po – suenter ch’il termin è scadì – vegnir fatga in dumonda da restituziun
+Tut las taxas d’examen e da permiss
+ston vegnir pajadas ordavant. Sch’ils
+permiss da manischar na vegnan
+betg acquistads entaifer il termin, po
+– suenter ch’il termin è scadì – vegnir
+fatga in dumonda da restituziun
 correspundenta.
 3.
+
+Permiss da manischar
 
 4.
 
 Art.
 
-Permiss da manischar
 a)
 
 7 barat d’in permiss da manischar ester
@@ -98,8 +103,6 @@ Taxas d’examinaziun
 Per examinar il manischunz vegnan incassadas las suandantas taxas:
 1.
 
-2.
-
 Examinaziuns da teoria 9
 a)
 
@@ -115,11 +118,12 @@ teoria tecnica/teoria OLR
 
 absenza da l’examinaziun da teoria
 nunmotivada u stgisada memia tard
+2.
 
-taxa d’examinaziun
-cumplaina
+taxa d’examinaziun cumplaina
 
-Examinaziun pratica da manischar 10
+Examinaziun pratica da
+manischar 10
 a)
 
 categoria A
@@ -200,15 +204,14 @@ categoria M
 
 o)
 
-examinaziuns parzialas e supplementaras, per
-30 min.
+examinaziuns parzialas e supplementaras,
+per 30 min.
+
 70.–
 
 p)
 
 11 absenza da l’examinaziun pratica dal
-
-q)
 
 manischunz nunmotivada u stgisada memia
 tard
@@ -216,12 +219,14 @@ tard
 taxa d’examinaziun
 cumplaina
 
-12 interrupziun u refusa d’ina examinaziun dal
+q)
+
+12 interrupziun u refusa d’ina examinaziun
+dal manischunz
 
 taxa d’examinaziun
 cumplaina
 
-manischunz
 r)
 
 13 per examinaziuns da funcziun tar invalids
@@ -246,13 +251,13 @@ supplementaras
 
 examinà dal tip
 
-per part
-examinà dal tip
+per part examinà
+dal tip
 
 betg examinà dal
 tip
 
-fin 1000
+fin 1 000
 
 50.–
 
@@ -262,7 +267,7 @@ fin 1000
 
 140.–
 
-fin 3500
+fin 3 500
 
 70.–
 
@@ -272,7 +277,7 @@ fin 3500
 
 210.–
 
-fin 6000
+fin 6 000
 
 100.–
 
@@ -282,7 +287,7 @@ fin 6000
 
 280.–
 
-fin 12000
+fin 12 000
 
 140.–
 
@@ -292,7 +297,7 @@ fin 12000
 
 350.–
 
-fin 18000
+fin 18 000
 
 210.–
 
@@ -302,7 +307,7 @@ fin 18000
 
 420.–
 
-fin 32000
+fin 32 000
 
 280.–
 
@@ -312,7 +317,7 @@ fin 32000
 
 560.–
 
-sur 32000
+sur 32 000
 
 380.–
 
@@ -345,7 +350,7 @@ cumplaina
 
 c)
 
-18 examinaziuns supplementaras pervi da
+18 examinaziuns supplementaras pervia da
 
 mancanzas
 
@@ -361,23 +366,23 @@ extraordinariamain e da
 lavur impundida
 extraordinariamain ina
 surtaxa d’examinaziun
-da 70 francs per mintga
-½ ura cumenzada.
+da 70 francs per
+mintga ½ ura
+cumenzada.
 
 e)
 
 20 acceptaziun parziala, midadas tecnics e
 
-mancanzas annunziadas da la polizia
-
 35 francs per ¼ d’ura
 cumenzà.
 
-21 elavuraziun da las confermas da reparatura
-
-20.–
-
+mancanzas annunziadas da la polizia
 f)
+
+21 elavuraziun da las confermas da
+
+reparatura
 Art.
 
 tut tenor temp impundì
@@ -387,16 +392,16 @@ correspundenta
 
 3 22
 
+20.–
+
 Taxas e permissiuns spezialas
 
 23 Per funcziuns uffizialas e permissiuns spezialas vegnan incassadas las suandantas taxas:
 
 a)
 
-24 retratga poliziala da numers
-
-d’immatriculaziun e/u da documents
-da vehichels
+24 retratga poliziala da numers d’immatriculaziun e/u
+da documents da vehichels
 
 200.–
 
@@ -408,140 +413,127 @@ da tutta sort certificats
 
 c)
 
-taxa per midar il bigliet per
-rembursaments betg retratgs
+taxa per midar il bigliet per rembursaments betg
+retratgs
 
 5.–
 
 d)
 
-25 taxa per metter puspè en il traffic
+25 taxa per metter puspè en il traffic incl. taxa da
 
-incl. taxa da deposit sco er taxa da
-remessa tar permissiuns spezialas
-deponidas
+deposit sco er taxa da remessa tar permissiuns
+spezialas deponidas
 e)
+
+26 disposiziuns en la procedura da mesiras
+
+d'administraziun e da chastis
+
+f)
+g)
+
+29 prolungaziun da la durada da consegna da numers
+d’immatriculaziun mintgamai
+
+tenor la lescha davart la
+giurisdicziun
+administrativa 27
+respectivamain tenor la
+procedura penala 28
+50.–
+
+30 elavuraziun dal rapport d’examinaziun 13.20 A
+
+d’acceptaziun da sasez
+h)
 
 40.–
 
-26 disposiziuns en la procedura da
-
-mesiras d’administraziun e da
-chastis tenor la lescha davart la
-procedura en fatgs administrativs e
-constituziunals resp. tenor la
-procedura penala
-f)
-
-g)
-
-27 prolungaziun da la durada da
-consegna da numers
-d’immatriculaziun mintgamai
-
-50.–
-
-28 elavuraziun dal rapport
-
-d’examinaziun 13.20 A d’acceptaziun
-da sasez
 20.–
-h)
 
-29 examinaziun da la dumonda per
+31 examinaziun da la dumonda per l’emprima
 
-l’emprima concessiun d’in document
-dal vehichel collectiv (numer dal
-vendader da vehichels) e visita
-oculara.
-–
+concessiun d’in document dal vehichel collectiv (numer
+dal vendader da vehichels) e visita oculara.
 
-per vehichels a motor
+i)
+j)
 
-320.–
-
-–
-
-per autras chaussas
+– per vehichels a motor
 
 320.–
 
-–
+– per autras chaussas
 
-examinaziun da controlla periodica
+320.–
+
+– examinaziun da controlla periodica
 
 200.–
 
-i)
-
-30 taxa d’elavuraziun tar la
-
-concessiun d’in ulteriur document dal
-vehichel collectiv
+32 taxa d’elavuraziun tar la concessiun d’in ulteriur
+document dal vehichel collectiv
 
 100.–
 
-j)
-
-31 elavuraziun code 178
-
-k)
-
-32 examinaziun d’abilitad per petents
-per in document dal vehichel collectiv 240.–
-
-l)
-
-33 examinaziun da la dumonda per
+33 elavuraziun code 178
 
 50.–
 
-l’emprima concessiun da la
-permissiun per las acceptaziuns da
-sasez tras in manschi (inspecziun da
-l’indriz)
+k)
+
+34 examinaziun d’abilitad per petents per in document
+
+dal vehichel collectiv
+240.–
+l)
+
+35 examinaziun da la dumonda per l’emprima
+concessiun da la permissiun per las acceptaziuns da
+sasez tras in manschi (inspecziun da l’indriz)
+
 320.–
+
 m)
 
-34 instrucziun dals referendaris
+36 instrucziun dals referendaris
+
+240.–
 
 n)
 
-35 inspecziun da la scola da
-
-manischar
-o)
+37 inspecziun da la scola da manischar
 
 330.–
 
-36 permissiun per far l’examen da
+o)
 
-manischar en in auter chantun
+38 permissiun per far l’examen da manischar en in
+
+auter chantun
 p)
 
+39 permissiun per l’admissiun tar la scolaziun sco
+
+magister da manischar incl. l'examinaziun dals
+documents
+q)
+
 240.–
+
+40 admissiun per la permissiun per instructurs
+
+d’emprendists da manischunzs da camiuns
+r)
 
 30.–
 
-37 permissiun per l’admissiun tar la
-
-scolaziun sco magister da manischar
-incl. l'examinaziun dals documents
-240.–
-q)
-
-38 admissiun per la permissiun per
-
-instructurs d’emprendists da
-manischunzs da camiuns
-r)
-
 120.–
 
-39 permissiun per far inscripziuns da
+41 permissiun per far inscripziuns da reclama sin
 
-reclama sin vehichels da lingia (art.
-26/4 UFT)
+vehichels da lingia (art. 26/4 UFT)
 
 200.–
 
@@ -553,46 +545,42 @@ valitaziun d’EED, per andament
 
 t)
 
-valitaziun d’EED, retratga collectiva,
-mintgamai en il minimum
+valitaziun d’EED, retratga collectiva, mintgamai en il
+minimum
 
 20.–
 
 u)
 
-contrallas medicinalas, psicologicas,
-psicotecnicas ed er autras van a
-disfavur dal candidat resp. dal
+contrallas medicinalas, psicologicas, psicotecnicas ed
+er autras van a disfavur dal candidat resp. dal
 possessur dal permiss.
 
 v)
 
-40 per funcziuns uffizialas spezialas
+42 per funcziuns uffizialas spezialas che n èn anc betg
+vegnidas descrittas, p.ex. visitas ocularas, temp
+impundì per expertisas e.u.v. vegn mess a quint in
+import da 70 francs per mes’ura cumenzada.
 
-che n’èn anc betg vegnidas
-descrittas, p.ex. visitas ocularas,
-temp impundì per expertisas e.u.v.
-vegn mess a quint in import da 70
-francs per mes’ura cumenzada.
 w)
 
-41 supplements d’urgenza per
+43 supplements d’urgenza per funcziuns uffizialas
 
-funcziuns uffizialas ordaifer ils
-termins d’elavuraziun usitads u
-cunvegnas da termins
+ordaifer ils termins d’elavuraziun usitads
+u cunvegnas da termins
 
-20.–
-fin tar la taxa da basa cumplaina
+20.– fin tar la taxa da
+basa cumplaina
 
-42 Tar engaschaments da lavur extraordinaris ordaifer ils lieus d’examinaziun usitads vegnan mess a quint ils custs
+44 Tar engaschaments da lavur extraordinaris ordaifer ils lieus d’examinaziun usitads vegnan mess a quint ils custs
 
 supplementars tenor ils princips da la regenza per la cumpensaziun dals custs da producziun.
 Art.
 
-4 43
+4 45
 
-Numers d’immatriculaziun e tavlas da signal
+Numers d’im-matriculaziun e tavlas da signal
 
 1 Per numers d’immatriculaziun e tavlas da signal vegnan incassadas las suandantas taxas:
 
@@ -627,12 +615,12 @@ conjugals èn dispensads da questa taxa.
 disfavur da la possessura u dal possessur.
 3
 
-44 Sche l’uffizi per il traffic sin via reparta ad ina possessura u ad in possessur tenor lur giavisch in numer
+46 Sche l’uffizi per il traffic sin via reparta ad ina possessura u ad in possessur tenor lur giavisch in numer
 
 d’immatriculaziun determinà u determinabel, alura è el autorisà d'incassar ina taxa supplementara.
 Art.
 
-5 45
+5 47
 
 Taxas per permissiuns spezialas
 
@@ -640,199 +628,191 @@ Per permissiuns spezialas vegnan incassadas:
 1.
 
 Permissiuns singulas;
+
 1.1
 
-46 taxa per conceder ina permissiun
+48 taxa per conceder ina permissiun
 
 1.2
 
-47 taxa supplementara per il surpassament dals
-pais legals respectivamain signalisads sin vias
-lateralas e principalas:
-
-a)
-b)
-
-1.3
-
-per t/km cumenzada sur il pais
-permess
+49 taxa supplementara per il
 
 50.–
 
+surpassament dals pais legals
+respectivamain signalisads sin vias
+lateralas e principalas:
+
+1.3
+
+a)
+
+per t/km cumenzada sur il pais permess
+
+b)
+
+tar il surpassament dal pais per axa permess
+s'augmenta la taxa supplementara tenor
+bustab a) per 25% per mintga tonna
+cumenzada.
+
 –.15
 
-tar il surpassament dal pais per axa
-permess s'augmenta la taxa
-supplementara tenor bustab a) per
-25% per mintga tonna cumenzada.
+50 taxa supplementara per il
 
-48 taxa supplementara per il surpassament dals
-
-pais legals respectivamain signalisads sin vias
+surpassament dals pais legals
+respectivamain signalisads sin vias
 naziunalas:
 a)
 b)
-
+c)
+d)
+e)
 2.
 
-fin 30 km traject per 10 t cumenzadas
-sur il pais permess
+fin 30 km traject per 10 t cumenzadas sur il
+pais permess
 
 30.–
 
-fin 60 km traject per 10 t cumenzadas
-sur il pais permess
+fin 60 km traject per 10 t cumenzadas sur il
+pais permess
 
 60.–
 
-c)
+fin 120 km traject per 10 t cumenzadas sur il
+pais permess
 
-fin 120 km traject per 10 t cumenzadas
-sur il pais permess
 120.–
 
-d)
+fin 240 km traject per 10 t cumenzadas sur il
+pais permess
 
-fin 240 km traject per 10 t cumenzadas
-sur il pais permess
 240.–
 
-e)
-
-Passa 240 km traject per 10 t
-cumenzadas sur il pais permess
+Passa 240 km traject per 10 t cumenzadas
+sur il pais permess
 
 480.–
 
-49 Permissiuns annualas per trassés da vias determinads:
+51 Permissiuns annualas per trassés
 
+da vias determinads:
 2.1
-
-50 taxa per conceder ina permissiun u in
-
-duplicat
 2.2
+
+52 taxa per conceder ina permissiun
+u in duplicat
 
 50.–
 
 taxa supplementara per:
 a)
 
-transports da martganzia
-speziala a la furtga per chargiar
-sco er il transport da containers
-pitschens vi da vehichels
-adattads per trair.
-
-96.–
+transports da martganzia speziala a la furtga
+per chargiar sco er il transport da containers
+pitschens vi da vehichels adattads per trair. 96.–
 
 b)
-c)
-d)
-e)
+
+diever commerzial da vehichels agriculs
 
 96.–
 
-indrizs annexs vi da vehichels a
-motor agriculs
+c)
+
+indrizs annexs vi da vehichels a motor
+agriculs
 
 24.–
 
-51 chars annexs agriculs
-excepziunals
+d)
+
+53 chars annexs agriculs excepziunals
 
 120.–
 
-52 vehichels a motor da lavur e
+e)
 
+54 vehichels a motor da lavur e da transport
+
+cun ina sveltezza maximala fin 30 km/h
 f)
+
+120.–
+
+vehichels a motor da lavur e da transport cun
+ina sveltezza maximala sur 30 km/h
+120.–
 
 g)
 
+55 chars annexs per urdains da lavur,
+
+d'abitar e da sport fin tar il pais permess
+legalmain
+
+120.–
+
 h)
+
+chars annexs per urdains da lavurt, d'abitar e
+da sport sur il pais permess legalmain,
+maximalmain fin 40 t pais total da trair
+120.–
 
 i)
 
-da transport cun ina sveltezza
-maximala fin 30 km/h
+56 chars annexs da transports grevs fin tar in
 
-120.–
-
-vehichels a motor da lavur e da
-transport cun ina sveltezza
-maximala sur 30 km/h
-
-120.–
-
-53 chars annexs per urdains da
-lavur, d'abitar e da sport fin tar il
-pais permess legalmain
-
-120.–
-
-chars annexs per urdains da
-lavurt, d'abitar e da sport sur il
-pais permess legalmain,
-maximalmain fin 40 t pais total
-da trair
-
-120.–
-
-54 chars annexs da transports
-
+pais da servetsch dal transport da 40 t e fin il
+pais per axa permess legalmain
+400.–
 k)
-
 2.3
 
-diever commerzial da vehichels
-agriculs
+surpassements da la massa permessa
+legalmain tras il bain da transport
 
-grevs fin tar in pais da servetsch
-dal transport da 40 t e fin il pais
-per axa permess legalmain
+57 traffic a l'intern d'ina interpresa:
+taxa d'elavuraziun per l'emprima
+concessiun
 
-400.–
-
-surpassements da la massa
-permessa legalmain tras il bain
-da transport
-
-120.–
-
-55 traffic a l'intern d'ina interpresa: taxa d'elavuraziun
-
-per l'emprima concessiun
 3.
 
-250.–
+Custs per examinaziuns
+supplementaras staticas:
 
-Custs per examinaziuns supplementaras staticas:
 3.1
+
+Tar permissiuns spezialas che
+cundiziuneschan ina examinaziun
+supplementara statica d'edifizis d'art,
+vegnan mess a quint al petent ils
+custs che resultan da quai tras l'uffizi
+da construcziun bassa.
 
 Art.
 
-6 56
+6 58
 
 Art.
 
 7
 
-Tar permissiuns spezialas che cundiziuneschan
-ina examinaziun supplementara statica
-d'edifizis d'art, vegnan mess a quint al petent ils
-custs che resultan da quai tras l'uffizi da
-construcziun bassa.
+120.–
+
+250.–
 
 Taxas per permissiuns spezialas
 
 Per permissiuns spezialas tenor l’artitgel 2 da l’ordinaziun executiva da la regenza tar l’ordinaziun executiva dal cussegl
-grond tar la lescha federala davart il traffic sin via 57 , importa la taxa 10 fin 1 000 francs.
+grond tar la lescha federala davart il traffic sin via 59 , importa la taxa 10 fin 1 000 francs.
 2
 
-58 En cas spezials po questa taxa vegnir augmentada fin sin 5 000 francs.
+60 En cas spezials po questa taxa vegnir augmentada fin sin 5 000 francs.
 
-3 ... 59
+3 ... 61
 
 Art.
 
@@ -840,12 +820,12 @@ Art.
 
 Liberaziun da taxas
 
-Per ils vehichels dal chantun e da las persunas ch’èn menziunadas en l’artitgel 15 alinea 1 da l’ordinaziun executiva da
-la regenza tar l’ordinaziun executiva tar la lescha federala davart il traffic sin via 60 na vegnan incassadas naginas
-taxas. 61 Davart ulteriuras dumondas da relascha decida l’uffizi per il traffic sin via.
+Per ils vehichels dal chantun e da las persunas ch èn menziunadas en l’artitgel 15 alinea 1 da l’ordinaziun executiva da
+la regenza tar l’ordinaziun executiva tar la lescha federala davart il traffic sin via 62 na vegnan incassadas naginas taxas.
+63 Davart ulteriuras dumondas da relascha decida l’uffizi per il traffic sin via.
 Art.
 
-9 62
+9 64
 
 Renovaziun dals numers d’immatriculaziun, da las vignettas e dals permiss per veols e velos a
 motor
@@ -856,30 +836,29 @@ incassadas dals posts da distribuziun las suandantas taxas e premias annualas:
 a)
 
 velos
+65 taxas da vignettas, incl. indemnisaziun da las
 
-63 taxas da vignettas, incl. indemnisaziun da las expensas ed
-
-assicuranza da responsabladad collectiva
-
-fr. 7.–
-
-possessurs da velo cun assicuranza privata retiran la vignetta tar lur
-assicuranza. Las taxas per l’indemnisaziun da las expensas e las premias chantunalas d’assicuranza scrodan uschia.
-64 velos a motor
-
+expensas ed assicuranza da responsabladad collectiva 7.–
+possessurs da velo cun assicuranza privata retiran la
+vignetta tar lur
+assicuranza. Las taxas per l’indemnisaziun da las
+expensas e las premias chantunalas d’assicuranza
+scrodan uschia.
 b)
+
+66 velos a motor
 
 taxa (numer d’immatriculaziun e/u vignetta) incl. part
 dals custs administrativs
 
 fr. 25.00
 
-assicuranza da responsabladad collectiva tenor contract
-da l'assicuranza
-assicuranza d'in di per velos a motor tenor l'artitgel 93 OAC 65
-
+assicuranza da responsabladad collectiva tenor
+contract da l'assicuranza
 c)
 
+assicuranza d'in di per velos a motor tenor l'artitgel 93
+OAC 67
 per 24 uras
 
 fr. 7.–
@@ -898,11 +877,11 @@ collectiva.
 
 expensas.
 5 Per mutaziuns tenor l’artitgel 95 OAC han ils posts da distribuziun il dretg d'incassar tschintg francs.
-6 ... 66
+6 ... 68
 
 Art.
 
-10 67
+10 69
 
 Remplazzaments da numers d’immatriculaziun e vignettas per velos a motor pers
 
@@ -913,7 +892,7 @@ Art.
 11
 
 Quest'ordinaziun entra en vigur il 1. da schaner 1978. La revisiun parziala dals 20 d’avust 1984 entra en vigur il 1. da
-schaner 1985 68 .
+schaner 1985 70 .
 annotaziun finala
 1
 
@@ -1017,15 +996,16 @@ formulaziun tenor CR dals 25 da favrer 2003
 
 26
 
-formulaziun tenor CR dals 25 da favrer 2003
+versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun
+administrativa; CUL 2006, FUC 2006_5033; entrà en vigur il 1. da schaner 2007.
 
 27
 
-formulaziun tenor CR dals 25 da favrer 2003
+BR 370.100
 
 28
 
-formulaziun tenor CR dals 25 da favrer 2003
+BR 350.000
 
 29
 
@@ -1037,7 +1017,7 @@ formulaziun tenor CR dals 25 da favrer 2003
 
 31
 
-integraziun tenor CR dals 16 da november 2004; entra en vigur il 1. da schaner 2005
+formulaziun tenor CR dals 25 da favrer 2003
 
 32
 
@@ -1045,7 +1025,7 @@ formulaziun tenor CR dals 25 da favrer 2003
 
 33
 
-formulaziun tenor CR dals 25 da favrer 2003
+integraziun tenor CR dals 16 da november 2004; entra en vigur il 1. da schaner 2005
 
 34
 
@@ -1065,7 +1045,7 @@ formulaziun tenor CR dals 25 da favrer 2003
 
 38
 
-formulaziun tenor CR dals 23 da november 1993
+formulaziun tenor CR dals 25 da favrer 2003
 
 39
 
@@ -1073,11 +1053,11 @@ formulaziun tenor CR dals 25 da favrer 2003
 
 40
 
-formulaziun tenor CR dals 25 da favrer 2003
+formulaziun tenor CR dals 23 da november 1993
 
 41
 
-integraziun tenor CR dals 25 da favrer 2003
+formulaziun tenor CR dals 25 da favrer 2003
 
 42
 
@@ -1085,35 +1065,35 @@ formulaziun tenor CR dals 25 da favrer 2003
 
 43
 
+integraziun tenor CR dals 25 da favrer 2003
+
+44
+
 formulaziun tenor CR dals 25 da favrer 2003
 
 45
 
-versiun tenor CR dals 23 da november 1993
-
-46
-
-versiun tenor CR dals 25 da favrer 2003
+formulaziun tenor CR dals 25 da favrer 2003
 
 47
 
-versiun tenor CR dals 28 da zercladur2005; entra en vigur il 1. da schaner 2006
+versiun tenor CR dals 23 da november 1993
 
 48
 
-versiun tenor CR dals 28 da zercladur 2005; entra en vigur il 1. da schaner 2006
+versiun tenor CR dals 25 da favrer 2003
 
 49
 
-art. 5 cifra 2 entra en vigur il 1. da fanadur 1994
+versiun tenor CR dals 28 da zercladur2005; entra en vigur il 1. da schaner 2006
 
 50
 
-versiun tenor CR dals 25 da favrer 2003
+versiun tenor CR dals 28 da zercladur 2005; entra en vigur il 1. da schaner 2006
 
 51
 
-versiun tenor CR dals 25 da favrer 2003
+art. 5 cifra 2 entra en vigur il 1. da fanadur 1994
 
 52
 
@@ -1129,49 +1109,57 @@ versiun tenor CR dals 25 da favrer 2003
 
 55
 
-versiun tenor CR dals 28 da zercladur 2005; entra en vigur il 1. da schaner 2006
+versiun tenor CR dals 25 da favrer 2003
 
 56
 
-abolì tenor CR dals 25 da favrer 2003
+versiun tenor CR dals 25 da favrer 2003
 
 57
 
-DG 870.110
+versiun tenor CR dals 28 da zercladur 2005; entra en vigur il 1. da schaner 2006
 
 58
 
-formulaziun tenor CR dals 25 da favrer 2003
+abolì tenor CR dals 25 da favrer 2003
 
-60
+59
 
 DG 870.110
 
-61
+60
 
 formulaziun tenor CR dals 25 da favrer 2003
 
 62
 
-formulaziun tenor CR dals 6 da zercladur 1995
+DG 870.110
 
 63
 
-versiun tenor CR dals 15 da zercladur 2004; entra en vigur il 1. da schaner 2005
+formulaziun tenor CR dals 25 da favrer 2003
 
 64
 
-formulaziun tenor CR dals 16 da november2004; entra en vigur il 1. da schaner 2005
+formulaziun tenor CR dals 6 da zercladur 1995
 
 65
 
-CS 741.51
+versiun tenor CR dals 15 da zercladur 2004; entra en vigur il 1. da schaner 2005
+
+66
+
+formulaziun tenor CR dals 16 da november2004; entra en vigur il 1. da schaner 2005
 
 67
 
+CS 741.51
+
+69
+
 formulaziun tenor CR dals 25 da favrer 2003
 
-68
+70
 
 quella dals 2 d’october 1989 il 1. da schaner 1990; quella dals 23 da november 1993 il 1. da schaner 1994, cun
 excepziun da l’art. 5 cifra 2 e quella dals 25 da favrer 2003 il 1. d’avrigl 2003
