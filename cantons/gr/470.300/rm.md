@@ -3,82 +3,80 @@ jurisdiction: "GR"
 number: "470.300"
 title: "Verordnung über Beiträge an kantonale Sportorganisationen für «Jugend + Sport»"
 lang: "rm"
-version: "1998-10-27"
-source: "https://www.lexfind.ch/tolv/46325/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/46333/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8669"
 format: "pdf"
 ---
 
-470.300 Ordinaziun per las contribuziuns a las organisaziuns chantunalas da sport per "giuventetgna + sport"
-sa basond sin l'artitgel 17 da l'ordinaziun executiva davart la promoziun da gimnastica e sport dals 16 da december
-1974 1
-relaschà da la regenza ils 21 da november 1995
-I. Surdada d'incumbensas da "giuventetgna + sport" a federaziuns ed ad organisaziuns chantunalas da
+470.300
+
+Ordinaziun per las contribuziuns a las
+organisaziuns chantunalas da sport per
+"giuventetgna + sport"
+sa basond sin l'artitgel 17 da l'ordinaziun executiva davart la promoziun
+da gimnastica e sport dals 16 da december 1974 1)
+relaschada da la regenza ils 21 da november 1995
+
+I.
+
+Surdada d'incumbensas da "giuventetgna + sport" a
+federaziuns ed ad organisaziuns chantunalas da
 gimnastica e da sport
-Cumpetenza
-Per la scolaziun dals giuvenils en il rom da "giuventetgna + sport" è cum–petent l'uffizi da sport dal Grischun en
-collavuraziun cun las organisaziuns chantunalas da sport.
-Art.
 
-2 2
+Art. 1 2)
+Per la scolaziun dals giuvenils en il rom da "giuventetgna + sport" è Cumpetenza
+cumpetent l'uffizi en collavuraziun cun las organisaziuns chantunalas da
+sport.
+Art. 2 3)
+La realisaziun da curs professiunals da sport en il rom da "giuventetgna + Realisaziun da
+curs professiunals
+sport" vegn delegada a las organisaziuns chantunalas da sport.
+da sport
+Art. 3 4)
+Organisaziuns da sport che vulan realisar occurrenzas en il rom da Premissas
+"giuventetgna + sport" s'obligan da respectar las prescripziuns e las
+directivas da la scola federala da sport a Magglingen (SFSM) e da l'uffizi.
 
-Realisaziun da curs professiunals da sport
+1) DG 470.150
+2) versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4289; entrà en vigur il
 
-La realisaziun da curs professiunals da sport en il rom da "giuventetgna + sport" vegn delegada a las organisaziuns
-chantunalas da sport.
-Art.
+1. da schaner 2007
+3) versiun tenor CR dals 27 d'october 1998
+4) versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4289; entrà en vigur il
 
-3 3
+1. da schaner 2007
+1-1-2007
 
-Premissas
+1
 
-Organisaziuns da sport che vulan realisar occurrenzas en il rom da "giu–ventetgna + sport" s'obligan da respectar las
-prescripziuns e las directivas da la scola federala da sport a Magglingen (SFSM) e da l'uffizi chantunal da sport.
+470.300
+
+Ordinaziun per las contribuziuns da sport per giuventetgna + sport
+
 II.
+Tariffas
+
+Art. 4 1)
+Per ils curs da G+S realisads paja il chantun a las organisaziuns
+chantunalas da sport – tenor la statistica da la SFSM – ina contribuziun
+dad 8 fin 10 raps per unitad d'instrucziun manada tras.
+
+III.
+Entrada en vigur
 
 Contribuziuns
 
-Art.
-
-4 4
-
-Tariffas
-
-Per ils curs da G+S realisads paja il chantun a las organisaziuns chantunalas da sport – tenor la statistica da la SFSM –
-ina contribuziun da 8 fin 10 raps per unitad d'instrucziun manada tras.
-III.
-
 Disposiziuns finalas
 
-Art.
+Art. 5
+Quest reglament entra en vigur per il 1. da december 1995 2). El
+remplazza il reglament per giuventetgna e sport dals 16 d'avrigl 1984 3).
 
-5
-
-Entrada en vigur
-
-Quest reglament entra en vigur per il 1. da december 1995. 5 El remplazza il reglament per giuventetgna e sport dals 16
-d'avrigl 1984. 6
-annotaziun finala
-1
-
-DG 470.150
+1) versiun tenor CR dals 27 d'october 1998
+2) publitgà en il fegl uffizial dal chantun dals 8 da december 1995
+3) CUL 1984, 1267
 
 2
 
-versiun tenor CR dals 27 d'october 1998
-
-3
-
-versiun tenor CR dals 27 d'october 1998
-
-4
-
-versiun tenor CR dals 27 d'october 1998
-
-5
-
-publitgà en il fegl uffizial dal chantun dals 8 da december 1995
-
-6
-
-CUL 1984, 1267
+1-1-2007
