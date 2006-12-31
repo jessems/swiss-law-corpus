@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "854.11"
 title: "Fischereiverordnung"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/79590/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/79593/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16057"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 854.11
 
 Fischereiverordnung
-vom 11.November 1980 1
+vom 11. November 1980 1
 Landammann und Regierungsrat des Kantons St.Gallen
 erlassen
 gestützt auf Art. 3 des Gesetzes über das Fischereiregal vom 13. Juni 1927 2,
@@ -255,9 +255,9 @@ Art. 24bis.45
 1
 
 Pflichten des Pächters
-Art. 25. 46
-1 Der Pachtzins ist jährlich zum voraus, spätestens bis zum 31. Mai, dem
-zuständigen Bezirksamt zu entrichten.
+Art. 25.46
+1 Der Pachtzins ist jährlich zum Voraus, spätestens bis zum 31. Mai, dem
+Amt für Jagd und Fischerei zu entrichten.
 2
 Der Pächter hat sich bis zum 15. Dezember beim Amt für Jagd und
 Fischerei durch Bescheinigung der in Art. 53 Abs. 1 dieser Verordnung
@@ -757,11 +757,11 @@ gefangenen Fische vorzuweisen. Taschen, Behälter, Boote, Motorfahrzeuge
 und andere Behältnisse sind auf Verlangen zu öffnen.
 
 Anzeigepflicht
-Art. 55. 101
+Art. 55.101
 1
 Die Aufsichtsorgane sind verpflichtet, Übertretungen eidgenössischer und
-kantonaler Fischereivorschriften dem Amt für Jagd und Fischerei und dem
-zuständigen Bezirksamt anzuzeigen.
+kantonaler Fischereivorschriften dem Amt für Jagd und Fischerei und der
+Staatsanwaltschaft anzuzeigen.
 
 VII. Strafen und Massnahmen
 Widerhandlungen
@@ -1141,7 +1141,8 @@ Abschnitt II Ziff. 3 des V. Nachtrag zur V über die Jägerprüfung vom
 14. Dezember 1999, nGS 35-12 (sGS 853.15); Art. 9 der V über die
 Amtsnotariate, nGS 35-43 (sGS 911.21); Abschnitt II Ziff. 17 des III.
 Nachtrags zur Haushaltverordnung vom 5. Dezember 2000, nGS 36-30 (sGS
-151.53).
+151.53); Abschnitt II Ziff. 3 des III. Nachtrags zur StPV vom 12. Dezember
+2006, nGS 32-42 (sGS 962.11).
 2 sGS 854.1.
 3 SR 923.
 4 Art. 2 GNG, sGS 751.1.
@@ -1155,8 +1156,8 @@ Vereinbarung zwischen den Kantonen Thurgau und St.Gallen über die
 Fischerei in den Grenzgewässern, sGS 854.311; V über die Fischerei im
 Bodensee-Obersee, sGS 854.312; Fischereiverordnung für den st.gallischen
 Rhein, sGS 854.331; Übereinkommen zwischen den Kantonen Graubünden
-und St.Gallen betreffend Ausübung der Fischerei auf der Grenzstrecke im
 
+und St.Gallen betreffend Ausübung der Fischerei auf der Grenzstrecke im
 Rhein, sGS 854.332; Übereinkunft zwischen den Kantonen Zürich, Schwyz,
 Glarus und St.Gallen über die Fischerei im Zürichsee, Linthkanal und
 Walensee, sGS 854.351; Ausführungsbestimmungen über die Ausübung der
@@ -1217,7 +1218,7 @@ Fischerei.
 43 Geändert durch VII. Nachtrag zur EDBO-MS.
 44 Eingefügt durch IV. Nachtrag.
 45 Eingefügt durch III. Nachtrag; aufgehoben durch IV. Nachtrag.
-46 Geändert durch V. Nachtrag zur V über die Jägerprüfung.
+46 Geändert durch III. Nachtrag zur StPV.
 47 Fassung gemäss IV. Nachtrag.
 48 Fassung gemäss IV. Nachtrag.
 49 Abs. 3 aufgehoben durch IV. Nachtrag.
@@ -1228,8 +1229,8 @@ zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
 53 Fassung gemäss IV. Nachtrag.
 54 Fassung gemäss IV. Nachtrag.
 55 Fassung gemäss III. Nachtrag.
-56 Fassung gemäss III. Nachtrag.
 
+56 Fassung gemäss III. Nachtrag.
 57 Geändert durch V. Nachtrag zur V über die Jägerprüfung.
 58 Abs. 4 aufgehoben durch IV. Nachtrag.
 59 Eingefügt durch II. Nachtrag.
@@ -1282,7 +1283,7 @@ nunmehr BG über die Fischerei vom 21. Juni 1991, SR 923.0.
 BG über die Fischerei vom 21. Juni 1991, SR 923.0.
 99 Geändert durch V. Nachtrag zur V über die Jägerprüfung.
 100 Eingefügt durch IV. Nachtrag.
-101 Geändert durch V. Nachtrag zur V über die Jägerprüfung.
+101 Geändert durch III. Nachtrag zur StPV.
 102 Fassung gemäss IV. Nachtrag.
 103 Vgl. Art. 16 ff. des BG über die Fischerei, SR 923.0 (aufgehoben),
 nunmehr BG über die Fischerei vom 21. Juni 1991, SR 923.0.
@@ -1301,6 +1302,6 @@ nunmehr BG über die Fischerei vom 21. Juni 1991, SR 923.0.
 Dezember 1978, SR 923.31.
 116 Art. 13 der eidgV über die Fischerei im Bodensee-Obersee vom 4.
 Dezember 1978, SR 923.31.
-117 sGS 854.331.
 
+117 sGS 854.331.
 118 sGS 854.2.
