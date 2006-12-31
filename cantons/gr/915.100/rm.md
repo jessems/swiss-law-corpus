@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "915.100"
 title: "Meliorationsgesetz des Kantons Graubünden"
 lang: "rm"
-version: "1995-06-25"
-source: "https://www.lexfind.ch/tolv/40260/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/40268/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7800"
 format: "pdf"
 ---
@@ -95,7 +95,9 @@ communalas. Sch'i na dat nagina reconciliaziun, decida il departament da l'inter
 2 Analogamain èsi d'agir tar midadas dal territori cumpiglià. Tar las meglieraziuns che vegnan realisadas d'ina
 
 associaziun entra en quest cas la suprastanza da l'associaziun empè da la suprastanza communala.
-3 Cunter la decisiun dal departament pon ins recurrer tar la dretgira administrativa.
+3
+
+3 Cunter la decisiun dal departament pon ins far recurs tar la dretgira administrativa.
 
 Art.
 
@@ -116,9 +118,15 @@ Art.
 Colliaziun cun interpresas existentas
 
 1 La colliaziun cun ulteriuras interpresas sto vegnir permessa, sche las premissas natiralas e tecnicas permettan quai.
-2 Sch'i na dat nagina enclegientscha davart la colliaziun, decida la regenza definitivamain. Ella fixescha ina
+2
+
+4 Sch'i na dat nagina enclegientscha davart la colliaziun, decida la regenza definitivamain. Ella fixescha ina
 
 indemnisaziun adequata per las prestaziuns furnidas.
+3
+
+5 Decisiuns dal departament èn suttamessas al recurs tar la regenza. Quella decida definitivamain.
+
 Art.
 
 9
@@ -140,16 +148,19 @@ Ils organs d'ina associaziun èn la radunanza da l'associaziun, la suprastanza d
 ed ils revisurs da quint.
 Art.
 
-11
+11 6
 
 Surveglianza
 
-1 L'autoritad chantunala cumpetenta en il senn da las disposiziuns da la lescha federala d'agricultura 3 è la regenza,
+1 L'autoritad chantunala cumpetenta en il senn da las disposiziuns da la lescha federala d'agricultura è la regenza,
 
-uschenavant che questa lescha na dispona betg autramain.
+uschenavant che questa lescha na dispona betg autramain. Las decisiuns da la regenza èn definitivas, sche las
+disposiziuns davart ils fatgs da meglieraziun u sch'il dretg surordinà na prevesan nagins auters meds legals.
 2 Las meglieraziuns sustegnidas da la confederaziun e dal chantun èn suttamessas – durant ch'ellas vegnan realisadas
 
-e suenter ch'ellas èn terminadas – a la surveglianza da l'uffizi chantunal cumpetent.
+e suenter ch'ellas èn terminadas – a la surveglianza da l'uffizi chantunal cumpetent. Cunter decisiuns da l'uffizi po vegnir
+fatg recurs tar il departament e tar la regenza. La decisiun da la regenza è definitiva. Resalvads restan auters meds
+legals tenor il dretg surordinà e tenor las disposiziuns davart ils fatgs da meglieraziun.
 II.
 
 Arrundaziun dal terren
@@ -173,7 +184,7 @@ a l'utilisaziun raziunala dal terren en l'agricultura ed en la selvicultura;
 b)
 
 al detretschament d'utilisaziuns en il rom dal regruppament total tenor la lescha davart la planisaziun dal territori per
-il chantun Grischun; 4
+il chantun Grischun; 7
 
 c)
 
@@ -212,6 +223,7 @@ interessads, d'organisaziuns agriculas u d'uffizis chantunals cumpetents.
 2 La dumonda sto vegnir inoltrada dals petents en scrit e sutsegnada, e quai inditgond exactamain l'intent e la
 
 dimensiun.
+
 3 La proposta da realisar in'arrundaziun dal terren sto vegnir fatga a la suprastanza communala da quella vischnanca, en
 
 il territori da la quala sa chatta la gronda part dal terren che sto vegnir integrà.
@@ -256,13 +268,13 @@ vischnanca da realisar l'arrundaziun dal terren, sche quai è d'interess public 
 la radunanza da l'associaziun ed a la suprastanza da l'associaziun.
 Art.
 
-18
+18 8
 
 Contestaziun dal conclus e da l'ordinaziun
 
-Il conclus da realisaziun e l'ordinaziun d'uffizi pon vegnir contestads cun in recurs directamain a la dretgira
-administrativa 5 . Il recurs sto sa drizzar cunter la vischnanca responsabla per la realisaziun u en cas da l'ordinaziun tras
-la regenza cunter il chantun.
+Il conclus da realisaziun e l'ordinaziun d'uffizi pon vegnir contestads cun in recurs directamain tar la dretgira
+administrativa. Il recurs sto sa drizzar cunter la vischnanca ch'è responsabla per la realisaziun u – en cas da l'ordinaziun
+tras la regenza – cunter il chantun.
 Art.
 
 19
@@ -411,7 +423,7 @@ Art.
 Tractament dal terren da construcziun
 
 Sch'ina arrundaziun dal terren cumpiglia er terren da construcziun, sto quel vegnir tractà tenor ils princips d'in
-regruppament dal terren da construcziun en il senn da la lescha chantunala davart la planisaziun dal territori 6 . Ils
+regruppament dal terren da construcziun en il senn da la lescha chantunala davart la planisaziun dal territori 9 . Ils
 interess agriculs ston vegnir resguardads tenor pussaivladad.
 Art.
 
@@ -474,14 +486,15 @@ Repartiziun per la cultivaziun
 L'entrada en possess po vegnir disponida dals purtaders per l'entir territori cumpiglià u per parts da quel avant l'acquist
 da proprietad.
 Art.
+1
 
 36
 
 Acquist da proprietad
 
-1 L'acquist da proprietad succeda suenter l'entrada en vigur da la nova repartiziun sin proposta dals purtaders tras in
+10 L'acquist da proprietad succeda suenter l'entrada en vigur da la nova repartiziun sin proposta dals purtaders tras in
 
-conclus da la regenza. Quest conclus vegn publitgà en il fegl uffizial dal chantun.
+conclus da la regenza. Quest conclus è definitiv e vegn publitgà en il fegl uffizial dal chantun.
 2 Dals bains immobigliars repartids da nov po vegnir disponì pir suenter l'acquist da proprietad e suenter l'inscripziun en il
 
 register funsil.
@@ -501,12 +514,13 @@ Art.
 
 Exposiziun publica
 
-1 Las disposiziuns sco er ils plans ed ils registers latiers ston vegnir exponids publicamain durant in termin da 20 dis,
-
+11 Las disposiziuns sco er ils plans ed ils registers latiers ston vegnir exponids publicamain durant in termin da 30 dis,
 spezialmain:
+1
+
 a)
 
-7 il territori cumpiglià ed il register dals proprietaris da bains immobigliars participads;
+12 il territori cumpiglià ed il register dals proprietaris da bains immobigliars participads;
 
 b)
 
@@ -528,17 +542,18 @@ la repartiziun dals custs.
 
 munidas cun ina indicaziun dals meds legals, als proprietaris da bains immobigliars pertutgads.
 Art.
+1
 
 39
 
-Proceduras da protesta
+Procedura da protesta
 
-1 Cunter tut las disposiziuns pon las persunas pertutgadas inoltrar a la cumissiun da stimaziun ina protesta munida cun
+13 Cunter tut las disposiziuns pon las persunas pertutgadas inoltrar a la cumissiun da stimaziun ina protesta munida
 
-ina proposta ed ina motivaziun en scrit, e quai durant il termin d'exposiziun respectivamain aifer 20 dis dapi la consegna
-da la disposiziun. La protesta sto vegnir tramessa immediatamain a l'autoritad che ha relaschà la disposiziun per la
-consultaziun. Sin quai fa la cumissiun da stimaziun, eventualmain ensemen cun ina inspecziun oculara, ina tractativa a
-bucca, a la quala las partidas pon preschentar anc ina giada lur puntgs da vista.
+cun ina proposta ed ina motivaziun en scrit, e quai durant il termin d'exposiziun respectivamain aifer 30 dis dapi la
+consegna da la disposiziun. La protesta sto vegnir tramessa immediatamain a l'autoritad che ha relaschà la disposiziun
+per la consultaziun. Sin quai fa la cumissiun da stimaziun, eventualmain ensemen cun ina inspecziun al lieu, ina
+tractativa a bucca, a la quala las partidas pon preschentar anc ina giada lur puntgs da vista.
 2 La cumissiun da stimaziun emprova da reconciliar las partidas a la buna e fa propostas d'enclegientscha. Ils resultats
 
 da questas stentas d'enclegientscha ston vegnir constatads en scrit e renconuschids da las partidas cun la
@@ -587,38 +602,42 @@ Custs da la procedura da protesta
 
 Art.
 
-43
+43 14
 
-Recurs a la dretgira administrativa
+Recurs
 
 Cunter las decisiuns da la cumissiun da stimaziun pon tant ils proprietaris da bains immobigliars pertutgads sco er ils
-purtaders da l'interpresa recurrer tar la dretgira administrativa aifer 20 dis dapi la consegna. La procedura da recurs sa
-drizza tenor las disposiziuns da la lescha davart la dretgira administrativa 8 .
+purtaders da l'interpresa far recurs tar la dretgira administrativa aifer 30 dis dapi la consegna.
 Art.
+1
 
-44 9
+44 15
 
-Exclusiun da la procedura da protesta e da recurs
+16 Exclusiun da la procedura da protesta e da recurs
 
-1 La procedura da protesta e quella da recurs tenor l'artitgel 39 ss. na vegnan betg applitgadas per protestas cunter il
+17 La procedura da protesta e da recurs tenor ils artitgels 39 ss. na vegn betg applitgada per protestas cunter il register
 
-register dals proprietaris da bains immobigliars e cunter il project d'exposiziun.
+dals proprietaris da bains immobigliars e cunter il project d'exposiziun.
 2 Las protestas cunter il register dals proprietaris da bains immobigliars vegnan giuditgadas dal departament cumpetent.
-3 Cunter la decisiun da protesta po vegnir recurrì tar la dretgira administrativa.
+3
+
+18 Cunter la decisiun da protesta po vegnir fatg recurs tar la dretgira administrativa.
+
 4 Las protestas cunter il project d'exposiziun sa drizzan tenor ils artitgels 44bis e ss.
 
 5.
-Art.
 
 APPROVAZIUN DAL PROJECT
-44bis 10
+44bis 19
+
+Art.
 
 Protesta
 
 Cunter il project d'exposiziun poi vegnir fatg protesta en scrit tar il departament cumpetent aifer il termin d'exposiziun.
-Art.
+44ter 20
 
-44ter 1)
+Art.
 
 Legitimaziun da far protesta
 
@@ -635,10 +654,9 @@ c)
 
 las organisaziuns naziunalas da protecziun da l'ambient, sche ed uschenavant ch'ellas han er il dretg da far recurs
 da dretg administrativ al tribunal federal.
+44quater 21
 
 Art.
-
-44quater 1)
 
 Tractament da las protestas ed approvaziun dal project
 
@@ -647,11 +665,11 @@ Tractament da las protestas ed approvaziun dal project
 resguarda en quest connex ultra da l'intent da meglieraziun tut las dumondas impurtantas, spezialmain ils interess da la
 planisaziun dal territori, da la protecziun da la natira e da la patria e da la protecziun da l'ambient.
 2 L'approvaziun dal project vegn publitgada en il fegl uffizial dal chantun ed en la moda usitada al lieu.
-3 Cunter la decisiun dal departament cumpetent po vegnir recurrì tar la dretgira administrativa.
+3 … 22
 
 Art.
 
-44quinquies 11
+44quinquies 23
 
 Effect da l'approvaziun dal project
 
@@ -726,15 +744,14 @@ Noziun e dretg applitgabel
 1 Interpresas singulas èn per regla las interpresas che vegnan realisadas da persunas privatas. Da quai fan part
 
 spezialmain sanaziuns da bains e da stallas, raziunalisaziuns d'edifizis e d'abitadis, stabiliments d'avertura per bains
+
 singuls sco er per edifizis d'economia communabels privats.
 2 Per las interpresas singulas valan las prescripziuns respectivas da la confederaziun.
 
 V.
-
-Contribuziuns chantunalas
-
 Art.
 
+Contribuziuns chantunalas
 48
 
 Dretg da contribuziun
@@ -768,11 +785,11 @@ Fond da meglieraziun
 ultra da quai vegnir pajadas contribuziuns per ovras cun pitschens custs, er sch'i na vegnan betg pajadas contribuziuns
 ordinarias.
 2 Il fond da meglieraziun po vegnir augmentà cun apports or dal quint administrativ ordinari.
-3 12 Il chantun tschainsescha il saldo dal fond confurm al martgà.
+3 24 Il chantun tschainsescha il saldo dal fond confurm al martgà.
 
 Art.
 
-50bis 13
+50bis 25
 
 Indemnisaziun per reducziuns da terren agricul
 
@@ -786,7 +803,9 @@ evidents.
 4 L'uffizi da meglieraziun e mesiraziun prenda las decisiuns davart ina cumpensaziun en daners per la reducziun da
 
 terren agricul.
-5 Cunter questas decisiuns po vegnir recurrì tar la dretgira administrativa entaifer 20 dis.
+5
+
+26 Cunter questas decisiuns po vegnir fatg recurs tar la dretgira administrativa entaifer 30 dis.
 
 Art.
 
@@ -794,9 +813,9 @@ Art.
 
 Restituziun da contribuziuns
 
-1 Tut las contribuziuns ston vegnir restituidas, sche las premissas legalas per la restituziun da las contribuziuns federalas
+1 Tut las contribuziuns ston vegnir restituidas, sche las premissas legalas per la restituziun da las contribuziuns
 
-èn ademplidas. Quai constat particularmain, sche:
+federalas èn ademplidas. Quai constat particularmain, sche:
 a)
 
 bains immobigliars u edifizis e stabiliments vegnan utilisads per in auter intent;
@@ -830,28 +849,27 @@ Disposiziuns finalas
 
 Entrada en vigur
 
-La regenza metta en vigur questa lescha 15 .
+La regenza metta en vigur questa lescha 28 .
 Art.
 
 54
 
 Ordinaziun dal cussegl grond
 
-Il cussegl grond relascha in'ordinaziun executiva. 16
-
-El po autorisar la regenza da relaschar las disposiziuns executivas 17 necessarias.
+Il cussegl grond relascha in'ordinaziun executiva. 29
+El po autorisar la regenza da relaschar las disposiziuns executivas 30 necessarias.
 Art.
 
 55
 
 Aboliziun dal dretg vertent
 
-La lescha da meglieraziun dals 7 d'avrigl 1957 18 vegn abolida.
+La lescha da meglieraziun dals 7 d'avrigl 1957 31 vegn abolida.
 Art.
 
 56
 
-Dretg transitori
+Dretg transitoric
 
 1 Per meglieraziuns ch'èn gia terminadas il mument da l'entrada en vigur da questa lescha vala il nov dretg.
 2 Il departament cumpetent po:
@@ -875,58 +893,124 @@ M dals 30 da zercladur 1980, 169; PCG 1980/81, 205 (emprima lectura); PCG 1980/8
 
 3
 
-CS 910.1
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3328; entrà en vigur il
+1. da schaner 2007
 
 4
 
-DG 801.100
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3328; entrà en vigur il
+1. da schaner 2007
 
 5
 
-vesair DG 370.100 (lescha davart la dretgira administrativa)
+integraziun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3329; entrà en vigur
+il 1. da schaner 2007
 
 6
 
-DG 801.100
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3329; entrà en vigur il
+1. da schaner 2007
 
 7
+
+DG 801.100
+
+8
+
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3329; entrà en vigur il
+1. da schaner 2007
+
+9
+
+DG 801.100
+
+10
+
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3329; entrà en vigur il
+1. da schaner 2007
+
+11
+
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3329; entrà en vigur il
+1. da schaner 2007
+
+12
 
 versiun tenor il conclus dal pievel dals 6 da zercladur 1993; M dals 15 da december 1992, 761; PCG 1992/93, 900; mess
 en vigur cun CR dals 15 da zercladur 1993 per il 1. da fanadur 1993
 
-8
+13
 
-DG 370.100
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3329; entrà en vigur il
+1. da schaner 2007
 
-9
+14
+
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3330; entrà en vigur il
+1. da schaner 2007
+
+15
 
 versiun tenor il conclus dal pievel dals 6 da zercladur 1993; vesair A tar l'art. 38 lit. a e b
 
-10
+16
+
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3330; entrà en vigur il
+1. da schaner 2007
+
+17
+
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3330; entrà en vigur il
+1. da schaner 2007
+
+18
+
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3330; entrà en vigur il
+1. da schaner 2007
+
+19
 
 integraziun tenor il conclus dal pievel dals 6 da zercladur 1993; vesair A tar l'art. 38 lit. a e b
 
-11
+20
+
+integraziun tenor il conclus dal pievel dals 6 da zercladur 1993; vesair A tar l'art. 38 lit. a e b
+
+21
+
+integraziun tenor il conclus dal pievel dals 6 da zercladur 1993; vesair A tar l'art. 38 lit. a e b
+
+22
+
+abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3330; entrà en vigur il
+1. da schaner 2007
+
+23
 
 versiun tenor il conclus dal pievel dals 6 da zercladur 1993; vesair A tar l'art. 38 lit. a e b
 
-12
+24
 
 integraziun tenor l'art. 104 cifra 3 da la lescha davart las vias, DG 807.100
 
-13
+25
 
 integraziun tenor il conclus dal pievel dals 6 da zercladur 1993; mess en vigur cun CR dals 15 da zercladur 1993 per il
 1. da schaner 1994
 
-16
+26
+
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3330; entrà en vigur il
+1. da schaner 2007
+
+29
 
 DG 915.110
 
-17
+30
 
 vesair art. 43 da l'ordinaziun executiva
 
-18
+31
 
 vDG 1577 e midadas tenor register
