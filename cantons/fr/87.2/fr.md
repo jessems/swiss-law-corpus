@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "87.2"
 title: "Gesetz über die Sozialwohnbauförderung"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/19927/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/19930/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4599"
 format: "pdf"
 ---
@@ -35,8 +35,8 @@ But
 La présente loi a pour but :
 a) de compléter l’aide fédérale octroyée en vertu de la législation
 fédérale ;
-b) de faciliter la construction et l’acquisition de logements sociaux par des
-personnes à l’étranger (art. 22 et ss de la présente loi).
+b) de faciliter la construction et l’acquisition de logements sociaux par
+des personnes à l’étranger (art. 22 et ss de la présente loi).
 Art. 2
 Destinataires de l’aide
 L’aide mentionnée à l’article premier lettre a est destinée aux familles,
@@ -212,7 +212,6 @@ Suppression de l’aide de l’Etat
 a) Motifs
 1 Le Service supprime l’aide lorsque les logements subventionnés changent
 de destination.
-
 5
 
 Construction de logements à caractère social – L
@@ -265,6 +264,7 @@ Construction de logements à caractère social – L
 2 Ceux-ci doivent satisfaire aux exigences de l’Office fédéral du logement
 
 en matière de construction et de coût de revient.
+
 Art. 25
 Fixation des loyers et des frais accessoires
 1 Les loyers initiaux sont fixés à un pourcentage du coût de revient des
@@ -280,12 +280,14 @@ Le Service contrôle périodiquement les loyers des immeubles construits ou
 acquis par des étrangers.
 Art. 27
 Décompte
-1 Dans un délai de trois mois à compter de la fin des travaux de
+Dans un délai de trois mois à compter de la fin des travaux de
 construction, le maître de l’ouvrage a l’obligation de présenter au Service
 un décompte définitif de la construction comprenant tous les justificatifs.
 2 S’il se révèle que le coût définitif de la construction est inférieur à celui
 qui est retenu dans le plan des loyers, ledit plan est modifié en
 conséquence.
+1
+
 Art. 28
 Communication
 Le plan des loyers fixé par le Service doit être communiqué par le
@@ -313,13 +315,10 @@ complémentaire est adapté aux besoins du marché du logement et aux
 possibilités financières.
 3 Les crédits de paiement sont inscrits au budget de l’Etat.
 Art. 31
+…
+
 Non-respect des loyers fixés
-1 Lorsque les loyers fixés sont dépassés, le Service impartit un délai de
-trois mois au bénéficiaire de l’aide pour qu’il rembourse avec intérêts les
-montants perçus indûment.
-2 Dans ce cas, les responsables qui ont agi par négligence peuvent être
-punis, sur plainte, d’une amende de 50 à 5000 francs.
-3 L’article 292 du code pénal suisse est réservé.
+
 Art. 32
 Recours
 Les décisions prises en application de la présente loi sont sujettes à recours

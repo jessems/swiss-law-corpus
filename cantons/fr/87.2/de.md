@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "87.2"
 title: "Gesetz über die Sozialwohnbauförderung"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/19927/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/19930/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4599"
 format: "pdf"
 ---
@@ -186,8 +186,11 @@ dem Amt die detaillierte, definitive Abrechnung vorlegen.
 Hilfe und der Mietzinse fest.
 VII. Kontrolle und Aufhebung der Staatshilfe
 Art. 18
+
 Kontrolle der Voraussetzungen der Hilfe
+
 1 Das Amt kontrolliert in Zusammenarbeit mit der Gemeinde periodisch
+
 die Einkommens- und Vermögensverhältnisse sowie die persönlichen
 Verhältnisse der Mieter, die im Genuss der zusätzlichen Mietzinssenkung
 sind.
@@ -314,14 +317,10 @@ werden, wird in Anbetracht des Wohnungsmarktes und unter Beachtung
 der finanziellen Möglichkeiten festgesetzt.
 3 Die Zahlungskredite sind im Staatsvoranschlag enthalten.
 Art. 31
+…
+
 Nichteinhalten der festgesetzten Mietzinse
-1 Werden die festgesetzten Mietzinse überschritten, setzt das Amt dem
-Empfänger der Hilfe eine Frist von drei Monaten, um die zuviel bezogenen
-Beträge samt Zinsen zurückzubezahlen.
-2 In diesem Falle können die Verantwortlichen, welche nachlässig
-gehandelt haben, auf Beschwerde mit einer Busse von 50 bis 5000 Franken
-bestraft werden.
-3 Artikel 292 des Schweizerischen Strafgesetzbuches bleibt vorbehalten.
+
 Art. 32
 Beschwerde
 Die in Anwendung dieses Gesetzes getroffenen Entscheide sind mit
@@ -336,9 +335,3 @@ Der Staatsrat setzt das Datum des Inkrafttretens dieses Gesetzes fest. 1)
 1) Datum des Inkrafttretens: 1. Februar 1986 (StRB 14.1.1986).
 
 8
-
-Sozialwohnbauförderung – G
-
-87.2
-
-9
