@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.55"
 title: "Verordnung über die Gebühren für die Nachführungsarbeiten in der amtlichen Vermessung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/10859/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/10861/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2892"
 format: "pdf"
 ---
@@ -24,11 +24,9 @@ d.
 Vom 25. November 1997
 e.
 GS 32.947
-
+f. 1
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 154 des Gesetzes vom 30. Mai 1911 1 über die Einführung des Zivilgesetzbuches (EG ZGB),
 beschliesst:
-
-f. 1
 
 – pro Stockwerkeigentumsnummer (STWE); PS 6 je Vermessungsstandard;
 Tarifpreise HG, TN und VN je 50 Fr.;
@@ -77,7 +75,7 @@ Tarifpreise HG, TN und VN je 140 Fr.;
 
 GS 16.104, SGS 211
 
-77 - 1.9.2006
+79 - 1.9.2007
 
 Die Position 3331, Material, des Kapitels 5.2 der Honorarordnung gilt modifiziert wie folgt:
 a. .2 Gussschacht
@@ -106,12 +104,10 @@ a. bei der Honorarkategorie A
 195 Fr. pro Stunde
 b. bei der Honorarkategorie B
 165 Fr. pro Stunde
-c. bei der Honorarkategorie C
-135 Fr. pro Stunde
-d. bei der Honorarkategorie D
-115 Fr. pro Stunde
-e. bei der Honorarkategorie E
-100 Fr. pro Stunde
+c.5 bei der Honorarkategorie C
+140 Fr. pro Stunde
+d.6 bei der Honorarkategorie D
+120 Fr. pro Stunde
 
 1
 
@@ -119,25 +115,32 @@ e. bei der Honorarkategorie E
 2
 3
 4
+5
+6
 
 Ergänzung vom 14. Dezember 2004 (GS 35.415), in Kraft seit 1. Januar 2005.
 Fassung vom 8. März 2005 (GS 35.476), rückwirkendin Kraft seit 1. Januar 2005.
 GS 31.610, SGS 211.57
 Fassung vom 21. März 2006 (GS 35.909), rückwirkend in Kraft seit 1. Januar 2006.
+Fassung vom 6. März 2007 (GS 36.31), rückwirkend in Kraft seit 1. Januar 2007.
+Fassung vom 6. März 2007 (GS 36.31), rückwirkend in Kraft seit 1. Januar 2007.
 
 211.55
 
 3
+e.
 f.
 g.
 h.
 i.
 
+bei der Honorarkategorie E
 bei der Honorarkategorie F
 bei der Honorarkategorie G
 bei Lehrlingen im letzten Lehrjahr (3/4G)
 bei Lehrlingen in den übrigen Lehrjahren (1/2G)
 
+100 Fr. pro Stunde
 90 Fr. pro Stunde
 80 Fr. pro Stunde
 60 Fr. pro Stunde
@@ -164,10 +167,11 @@ Die Mehrwertsteuer ist in den Gebühren nicht eingerechnet.
 
 §5
 Schlussbestimmungen
-1
-Die Verordnung vom 5. Dezember 1978 2 über die Gebühren für Nachführungsarbeiten in der Parzellarvermessung wird aufgehoben.
+Die Verordnung vom 5. Dezember 19782 über die Gebühren für Nachführungsarbeiten in der Parzellarvermessung wird aufgehoben.
 2
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
+
+1
 
 1
 2
@@ -175,4 +179,4 @@ Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 Fassung vom 21. März 2006 (GS 35.909), rückwirkend in Kraft seit 1. Januar 2006.
 GS 26.870, SGS 211.55
 
-77 - 1.9.2006
+79 - 1.9.2007
