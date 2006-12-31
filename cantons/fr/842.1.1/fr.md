@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/19418/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/19419/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4504"
 format: "pdf"
 ---
@@ -149,8 +149,8 @@ CHAPITRE 2
 Réduction des primes
 Art. 10
 Aide des collectivités publiques
-1 L’Etat accorde des réductions de primes aux assurés et aux familles de
-condition économique modeste.
+1 L’Etat accorde des réductions de primes aux assurés, aux couples et aux
+familles de condition économique modeste.
 2 Le montant annuel des réductions est inscrit au budget de l’Etat. Il se
 compose du subside de la Confédération (art. 66 LAMal) et du
 complément cantonal.
@@ -347,7 +347,7 @@ Procédure
 administrative, sous réserve des dispositions qui suivent.
 Art. 29
 a) Demande
-demande accompagnée des pièces nécessaires est remise en deux
+1 La demande accompagnée des pièces nécessaires est remise en deux
 exemplaires au greffe du Tribunal administratif.
 2 La demande et la réponse doivent contenir :
 a) l’énoncé des conclusions ;
@@ -355,7 +355,6 @@ b) un bref exposé des faits ;
 c) l’indication des moyens de preuve.
 3 Le demandeur indique en outre si une conciliation préalable a été tentée
 par un organisme de conciliation prévu par une convention.
-1 La
 
 8
 
@@ -375,7 +374,6 @@ b) Désignation des arbitres
 
 à désigner leurs arbitres dans un délai péremptoire.
 2 Si l’une des parties ne s’exécute pas, le président désigne l’arbitre.
-
 Art. 31
 c) Organisme de conciliation conventionnel
 1 Si l’organisme de conciliation prévu à l’article 29 al. 3 ne s’est pas
@@ -399,7 +397,6 @@ e) Débat
 
 immédiatement.
 2 La procédure doit être simple et rapide.
-
 Art. 34
 f) Jugement
 1 Le jugement qui n’est pas rendu séance tenante doit l’être dans les trente

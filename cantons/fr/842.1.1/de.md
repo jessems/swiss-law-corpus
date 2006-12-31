@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/19418/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/19419/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4504"
 format: "pdf"
 ---
@@ -167,7 +167,7 @@ offenkundiger
 Prämienverbilligung
 Art. 10
 Hilfe der öffentlichen Hand
-1 Der Staat gewährt Versicherten und Familien in wirtschaftlich
+1 Der Staat gewährt Versicherten, Paaren und Familien in wirtschaftlich
 bescheidenen Verhältnissen Prämienverbilligungen.
 2 Der jährliche Betrag der Prämienverbilligungen wird in den Voranschlag
 des Staates eingetragen. Er besteht aus dem Beitrag des Bundes (Art. 66
@@ -331,8 +331,10 @@ b) der Gemeinden und der Sozialdienste
 
 können mit Beschwerde bei der Direktion angefochten werden.
 2 Die Entscheide der Gemeinden gemäss Artikel 7 Abs. 2 dieses Gesetzes
+
 können mit Beschwerde beim Oberamtmann angefochten werden.
 3 Die Entscheide der Sozialdienste gemäss Artikel 7 Abs. 2 dieses Gesetzes
+
 können nach dem Sozialhilfegesetz mit Einsprache angefochten werden.
 Art. 25a c) der Direktion
 Die Entscheide der Direktion gemäss den Artikeln 4 Abs. 4, 5a und 25
