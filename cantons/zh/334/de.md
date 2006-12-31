@@ -1,274 +1,248 @@
 ---
 jurisdiction: "ZH"
 number: "334"
-title: "Vereinbarung der Kantone Zürich, Glarus, Schaffhausen, Appenzell-Ausserrhoden, Appenzell-Innerrhoden, St. Gallen, Graubünden und Thurgau über den Vollzug freiheitsentziehender Strafen und Massnahmen gemäss Schweizerischem Strafgesetzbuch und Versorgungen gemäss eidgenössischem und kantonalem Recht"
+title: "Beschluss des Regierungsrates betreffend Zustimmung zum Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen vom 29. Oktober 2004"
 lang: "de"
-version: "1976-07-01"
-source: "https://www.lexfind.ch/tolv/128956/de"
+version: "2007-01-01"
+source: "https://zh.odat.ch/cc/334-055.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22974"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Ostschweizerische Vereinbarung über den Strafvollzug
+Beschluss des Regierungsrates betreffend Zustimmung zum Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen vom 29. Oktober 2004
 
-334
+(vom 13. Dezember 2006)[^1]
 
-Vereinbarung
-der Kantone Zürich, Glarus, Schaffhausen,
-Appenzell-Ausserrhoden, Appenzell-Innerrhoden,
-St. Gallen, Graubünden und Thurgau über den
-Vollzug freiheitsentziehender Strafen und Massnahmen gemäss Schweizerischem Strafgesetzbuch
-und Versorgungen gemäss eidgenössischem
-und kantonalem Recht
-(vom 31. März 1976)1
-Im Bestreben, im Bereiche der Ostschweiz den Vollzug der Strafen
-und Massnahmen gemäss den Grundsätzen des Schweizerischen
-Strafgesetzbuches3 durchzuführen, wird von den Kantonen Zürich6,
-Glarus, Schaffhausen, Appenzell-Ausserrhoden, Appenzell-Innerrhoden,
-St. Gallen, Graubünden und Thurgau in Anwendung von Art. 7 BV2
-und Art. 383 Abs. 2 StGB3
-folgendes vereinbart:
-I. Organisation
-Art. 1. Oberstes Organ der Vereinbarung ist die ostschweizerische StrafvollzugsStrafvollzugskommission, bestehend aus je einem Vertreter der Regie- kommission
-rungen der beteiligten Kantone.
-Der Strafvollzugskommission obliegt die Aufsicht über die Handhabung der Vereinbarung. Sie erlässt die Ausführungsbestimmungen,
-bestellt die notwendigen Organe, fasst die aus der Anwendung der
-Vereinbarung sich ergebenden Beschlüsse und entscheidet in Streitfällen. Sie ist überdies befugt, die notwendigen Richtlinien zu erlassen.
-Diese können mit Zustimmung aller Beteiligten als verbindlich erklärt
-werden. Die Kommission tritt mindestens einmal im Kalenderjahr
-zusammen. Sie wählt den Vorsitzenden und dessen Stellvertreter. Im
-übrigen ordnet die Kommission ihr Verfahren selbst.
-Art. 2. Die Strafvollzugskommission wählt als vollziehendes Organ Sekretariat und
-die Zentralstelle, bestehend aus dem Leiter, der auch die Sekretariats- Zentralstelle
-geschäfte der Kommission besorgt, einem Vollzugsbeamten und einem
-Leiter einer Vollzugsanstalt.
-Die Aufgaben der Zentralstelle werden von der Strafvollzugskommission in den Ausführungsbestimmungen festgelegt.
+Der Regierungsrat beschliesst:
 
-X. X. 03 - xx
+- I. Dem Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen vom 29. Oktober 2004 wird zugestimmt.
+- II. Das Konkordat vom 29. Oktober 2004 ersetzt die Vereinbarung vom 31. März 1976 sowie deren zugehörige Ausführungsbestimmungen vom 18. Juni 1976.
+- III. Veröffentlichung dieses Beschlusses und des Konkordats in der Gesetzessammlung.
 
-1
+# Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen
 
-334
+(vom 29. Oktober 2004)
 
-Ostschweizerische Vereinbarung über den Strafvollzug
+Die Kantone Zürich, Glarus, Schaffhausen, Appenzell A. Rh., Appenzell I. Rh., St. Gallen, Graubünden und Thurgau schliessen sich zum ostschweizerischen Strafvollzugskonkordat zusammen mit dem Ziel, die Aufgaben bei der Planung, beim Bau und beim Betrieb der Vollzugseinrichtungen zu verteilen und zu koordinieren, einen grundrechtskonformen, effizienten und kostengünstigen Vollzug zu ermöglichen sowie den Vollzug zu vereinheitlichen, damit die Vollzugsziele bestmöglich erreicht werden können.
 
-Die Kosten des Sekretariates und der Zentralstelle tragen die beteiligten Kantone im Verhältnis der Einwohnerzahl gemäss der jeweils
-letzten eidgenössischen Volkszählung. Es kann auch ein Grundbeitrag
-festgelegt werden.
+## I. Einleitung
 
-II. Aufteilung der Vollzugsaufgaben
+###### Art. 1
+
+Geltungsbereich
+
+<sup>1</sup> Das Konkordat findet Anwendung auf den Vollzug:
+
+- a. der in den Konkordatskantonen ausgesprochenen unbedingten Strafen sowie der stationären therapeutischen Massnahmen und der Verwahrungen gegenüber erwachsenen Personen,
+- b. von Sanktionen gegenüber Erwachsenen und Jugendlichen, soweit der Vollzug in Vollzugseinrichtungen durchgeführt wird, die dem gemeinsamen Vollzug dienen (Konkordatsanstalten).
+
+<sup>2</sup> Die beteiligten Kantone informieren sich gegenseitig über ihre Planungen und Bauten im gesamten Bereich des Freiheitsentzugs und stimmen die Angebote soweit möglich und zweckmässig aufeinander ab.
+
+## II. Organisation
+
+###### Art. 2
+
+Strafvollzugskommission
+
+<sup>1</sup> Oberstes Organ des Konkordats ist die Strafvollzugskommission. Sie besteht aus je einem Regierungsmitglied der beteiligten Kantone.
+
+<sup>2</sup> Die Strafvollzugskommission:
+
+- a. übt die Aufsicht über die Anwendung und Auslegung des Konkordats aus und entscheidet in Streitfällen,
+- b. bestellt die notwendigen Organe,
+- c. erlässt Richtlinien zur Zusammenarbeit im Vollzugsbereich und zur Ausgestaltung des Vollzugs, die mit Zustimmung aller Beteiligten als verbindlich erklärt werden können,
+- d. entscheidet mit Zustimmung der Standortkantone, welche Vollzugseinrichtungen als Konkordatsanstalten gemeinsame Vollzugsaufgaben erfüllen, und plant das notwendige Angebot an Vollzugsplätzen,
+- e. legt die Kostgelder für die Konkordatsanstalten fest,
+- f. kann privat geführten Einrichtungen die Bewilligung erteilen, Strafen in Form der Halbgefangenschaft und des Arbeitsexternats, stationäre Behandlungen von psychisch gestörten und von Suchtstoffen oder in anderer Weise abhängigen Tätern, Massnahmen für junge Erwachsene sowie Sanktionen des Jugendstrafgesetzes zu vollziehen,
+- g. nimmt Stellung zu Gesetzesvorlagen oder Berichten des Bundes oder zu internationalen Verträgen oder Berichten internationaler Organisationen.
+
+<sup>3</sup> Die Strafvollzugskommission tritt mindestens zweimal im Kalenderjahr zusammen. Sie wählt aus ihrer Mitte die Präsidentin oder den Präsidenten und deren Stellvertretung. Entscheide werden mit einfachem Stimmenmehr getroffen. Jeder Kanton hat eine Stimme. Bei Stimmengleichheit steht der Präsidentin oder dem Präsidenten der Stichentscheid zu. Im Übrigen ordnet die Strafvollzugskommission ihr Verfahren selbst.
+
+###### Art. 3
+
+Zentralstelle
+
+<sup>1</sup> Die Strafvollzugskommission bestellt als vollziehendes Organ die Zentralstelle. Diese besteht aus dem Konkordatssekretariat als Leitung sowie je einer Vertretung der Fachkonferenzen der Anstaltsleiter, der Einweisungs- und Vollzugsbehörden sowie der Bewährungshilfe.
+
+<sup>2</sup> Die Zentralstelle:
+
+- a. erkennt und analysiert kantonsübergreifende Entwicklungen im Bereich des Straf- und Massnahmenvollzugs, stellt der Strafvollzugskommission Antrag und vollzieht deren Beschlüsse,
+- b. stellt die Vernetzung unter den Konkordatsgremien sicher,
+- c. nimmt Anträge der Fachkonferenzen auf und bearbeitet sie,
+- d. fördert die Zusammenarbeit zwischen den Konkordaten,
+- e. stellt den Kantonen Angaben zu, die diese zur Erfüllung ihrer Aufgaben benötigen, und gibt Empfehlungen über die Anwendung und Auslegung des Konkordats und der Richtlinien ab.
+
+<sup>3</sup> Im Übrigen regelt die Strafvollzugskommission Aufgaben und Organisation der Zentralstelle mit Reglement.
+
+###### Art. 4
+
+Sekretariat
+
+<sup>1</sup> Die Strafvollzugskommission bestimmt das Konkordatssekretariat.
+
+<sup>2</sup> Das Konkordatssekretariat:
+
+- a. leitet die Zentralstelle und nimmt nach Möglichkeit an den Sitzungen der Fachkonferenzen teil,
+- b. bereitet die Sitzungen der Strafvollzugskommission vor,
+- c. orientiert die Kantone über wichtige Neuerungen im Vollzugsbereich, berät sie in einzelnen Vollzugsfällen und gibt im Interesse einer gleichmässigen Belegung der Konkordatsanstalten Empfehlungen ab,
+- d. führt alle Aufgaben aus, die nicht einem anderen Organ zugewiesen sind.
+
+<sup>3</sup> Die Kosten des Konkordatssekretariates tragen die beteiligten Kantone im Verhältnis der Einwohnerzahl gemäss der jeweils letzten eidgenössischen Volkszählung. Die Strafvollzugskommission kann einen Grundbeitrag festlegen.
+
+###### Art. 5
+
+Fachkonferenzen
+
+<sup>1</sup> Es bestehen Fachkonferenzen der:
+
+- a. Anstaltsleiter,
+- b. Einweisungs- und Vollzugsbehörden,
+- c. Bewährungshilfe.
+
+<sup>2</sup> Die Fachkonferenzen dienen dem interkantonalen fachspezifischen Erfahrungs- und Informationsaustausch. Sie erkennen Entwicklungen und Tendenzen im Bereich des Straf- und Massnahmenvollzuges sowie des Anstalts- und Gefängniswesens und stellen der Zentralstelle Antrag zuhanden der Strafvollzugskommission.
+
+<sup>3</sup> Sie ordnen ihr Verfahren selbst.
+
+###### Art. 6
+
+Fachkommission zur Überprüfung der Gemeingefährlichkeit
+
+<sup>1</sup> Die Strafvollzugskommission bestellt eine Fachkommission aus Vertretungen der Strafverfolgungsbehörden, der Vollzugsbehörden und der Psychiatrie zur Überprüfung der Gemeingefährlichkeit von Straftätern und Straftäterinnen und bezeichnet den Vorsitz.
+
+<sup>2</sup> Die Fachkommission beurteilt auf Antrag des für den Vollzug zuständigen Kantons die Gefährlichkeit von Straftätern und Straftäterinnen und gibt Empfehlungen ab:
+
+- a. in den vom Bundesrecht vorgeschriebenen Fällen,
+- b. falls die Gemeingefährlichkeit eines Straftäters oder einer Straftäterin von der Vollzugsbehörde nicht eindeutig beantwortet werden kann, Zweifel hinsichtlich der zu treffenden Massnahme bestehen oder trotz Bejahung der Gemeingefährlichkeit eine Vollzugslockerung in Erwägung gezogen wird.
+
+<sup>3</sup> Im Übrigen regelt die Strafvollzugskommission Aufgaben und Organisation der Fachkommission mit Reglement. Die Kosten der Beurteilung trägt der für den Vollzug zuständige Kanton.
+
+## III. Konkordatsanstalten
+
+###### Art. 7
+
+Aufteilung der Vollzugsaufgaben
+
+<sup>1</sup> Die beteiligten Kantone verpflichten sich unter dem Vorbehalt der Bewilligung der erforderlichen Kredite durch die nach kantonalem Recht zuständigen Instanzen folgende Vollzugseinrichtungen für den gemeinsamen Vollzug der Freiheitsstrafen, der freiheitsentziehenden Massnahmen sowie der Unterbringung von Jugendlichen und des jugendstrafrechtlichen Freiheitsentzugs bereitzustellen, auszubauen und zu führen:
+
+| Kanton Zürich | Strafanstalt Pöschwies (geschlossener Vollzug) Zweigstellen der Strafanstalt Pöschwies (offener Vollzug) Massnahmenzentrum Uitikon (Massnahmen für junge Erwachsene sowie Schutzmassnahmen und Freiheitsentzug für Jugendliche) |
+|---|---|
+| Kanton Appenzell A. Rh. | Strafanstalt Gmünden (offener Vollzug) |
+| Kanton St. Gallen | Strafanstalt Saxerriet (offener Vollzug) Massnahmenzentrum Bitzi (Massnahmenvollzug, insbesondere Behandlung von psychischen Störungen und Suchtbehandlung) |
+| Kanton Graubünden | Strafanstalt Sennhof (geschlossener Vollzug) Anstalt Realta (offener Vollzug) |
+
+Kanton Thurgau
+
+Massnahmenzentrum für junge Erwachsene Kalchrain (Massnahmen für junge Erwachsene sowie Schutzmassnahmen und Freiheitsentzug für Jugendliche)
+
+<sup>2</sup> Die Strafvollzugskommission kann auf Antrag des Standortkantons weiteren Vollzugseinrichtungen gemeinsame Vollzugsaufgaben übertragen, sofern die Vollzugseinrichtung die in diesem Konkordat und den Richtlinien aufgestellten Anforderungen und Regeln einhält.
+
+<sup>3</sup> Über die Änderung der Zweckbestimmung einer Konkordatsanstalt oder deren Entbindung von gemeinsamen Vollzugsaufgaben entscheidet die Strafvollzugskommission auf Antrag des Standortkantons.
+
+###### Art. 8
+
+Personal
+
+Damit der gesetzliche Vollzugsauftrag erfüllt und die Vollzugsgrundsätze eingehalten werden können, sorgen die beteiligten Kantone für:
+
+- a. die Anstellung einer ausreichenden Zahl geeigneter Mitarbeiterinnen und Mitarbeiter in den Vollzugseinrichtungen,
+- b. die gemeinsame Aus-, Fort- und Weiterbildung des Personals.
+
+## IV. Durchführung der Vollzüge
+
+###### Art. 9
+
 Grundsatz
 
-Art. 3. Die beteiligten Kantone verpflichten sich, die von ihnen
-zu vollziehenden Freiheitsstrafen und freiheitsentziehenden Massnahmen nach StGB3 gemäss Art. 4 und 5 zu vollziehen. Massnahmen nach
-Vormundschafts- und kantonalem Recht sollen, soweit die kantonalen
-Vorschriften es zulassen, nach Möglichkeit gemäss Art. 4 und 5 vollzogen werden.
-Vorbehalten bleibt die Abtretung des Vollzuges gemäss Art. 3 der
-VO I zum StGB vom 13. November 19734 und Art. 4 Abs. 2 des Konkordates über die Kosten des Strafvollzuges vom 23. Juni 19447 an einen
-der Vereinbarung nicht angehörenden Kanton.
+<sup>1</sup> Die beteiligten Kantone verpflichten sich, die von ihnen zu vollziehenden Freiheitsstrafen und freiheitsentziehenden Massnahmen in den Konkordatsanstalten zu vollziehen.
 
-Strafen und
-Massnahmen
-a) Gegenüber
-Männern
+<sup>2</sup> Der Vollzug richtet sich nach den Vorschriften für die einzelnen Vollzugseinrichtungen. Sie werden von dem Kanton erlassen, der die Vollzugseinrichtung führt. Sie sind von der Strafvollzugskommission zu genehmigen.
 
-Art. 4. Der Vollzug gegenüber Männern erfolgt:
-1. bei Haftstrafen und Gefängnisstrafen bis zu drei Monaten (Art. 37bis
-und 39 StGB)3:
-a) in den Gefängnissen der Kantone;
-b) in Sonderfällen aus therapeutischen Gründen in der Anstalt
-Realta;
-2. bei Gefängnisstrafen von mehr als drei Monaten und Zuchthausstrafen:
-a) in der Strafanstalt Saxerriet und der Strafanstalt Gmünden,
-wenn es sich um Erstmalige im Sinne von Art. 37 Ziffer 2 Abs. 2
-StGB3 oder um Rückfällige im Sinne von Art. 37 Ziffer 2 Abs. 3
-StGB3 handelt;
-b) in der Strafanstalt Regensdorf, wenn es sich um Rückfällige handelt oder um Erstmalige, die wegen besonderen Umständen
-(Art. 37 Ziffer 2 Abs. 2 StGB zweiter Satz)3 in einer geschlossenen Anstalt unterzubringen sind;
-c) in den kantonalen Gefängnissen, wenn es sich um den Vollzug
-von Gefängnisstrafen handelt und die Gefängnisse über die Einrichtungen und Arbeitsmöglichkeiten für einen drei Monate
-übersteigenden Aufenthalt verfügen;
-d) in Sonderfällen aus therapeutischen Gründen in der Anstalt
-Realta;
+<sup>3</sup> Vorbehalten bleiben:
 
-2
+- a. der Vollzug von Freiheitsstrafen in einem Gefängnis des für den Vollzug zuständigen Kantons, wenn die betroffene Person aus zeitlichen oder persönlichen Gründen nicht in eine Konkordatsanstalt eingewiesen werden kann,
+- b. der Vollzug in Form der Halbgefangenschaft oder im Rahmen des Wohn- und Arbeitsexternats,
+- c. die Abtretung des Vollzugs an einen Kanton, der dem Konkordat nicht angehört,
+- d. die Einweisung in eine Vollzugseinrichtung ausserhalb des Konkordats im Einzelfall aus Sicherheitsgründen, zur Optimierung der Insassenzusammensetzung oder wenn die Wiedereingliederung auf Grund der Beschäftigungs- oder Ausbildungssituation oder mit Rücksicht auf das familiäre Umfeld dadurch erleichtert wird. Soweit der einweisende Kanton für Entscheide zuständig ist, wendet er dieses Konkordat und die Richtlinien der Strafvollzugskommission an.
 
-Ostschweizerische Vereinbarung über den Strafvollzug
+###### Art. 10
 
-334
+Zuständigkeit
 
-3. bei Verwahrungen gemäss Art. 42 StGB3:
-a) in der Strafanstalt Regensdorf, wenn die Verwahrung in der geschlossenen Anstalt notwendig ist;
-b) in der Anstalt Realta, wenn die Verwahrung in der offenen Anstalt zu verantworten ist;
-4. bei Massnahmen gemäss Art. 43 Ziffer 1 Abs. 1 StGB3 (Einweisung
-in eine Heil- und Pflegeanstalt):
-a) in einer psychiatrischen Klinik, wenn dauernde ärztliche Behandlung notwendig ist;
-b) in der Anstalt Realta, wenn keine dauernde ärztliche Behandlung notwendig und die Unterbringung in der offenen Anstalt
-zu verantworten ist;
-5. bei Massnahmen gemäss Art. 43 Ziffer 1 Abs. 2 StGB3 (Verwahrung):
-bis eine geschlossene psychotherapeutische Anstalt oder Anstaltsabteilung zur Verfügung steht, in einer geeigneten Anstalt;
-6. bei Massnahmen gemäss Art. 44 StGB3:
-a) in einer Trinkerheil- oder andern geeigneten Anstalt, wenn es
-sich um einen Trunksüchtigen handelt;
-b) in einer psychiatrischen Klinik, wenn der Trunksüchtige der
-ärztlichen Behandlung bedarf;
-c) in einer psychiatrischen Klinik oder einer andern geeigneten
-Anstalt, wenn es sich um einen Rauschgiftsüchtigen handelt;
-7. bei Arbeitserziehung gemäss Art. 100bis StGB3:
-a) in der Arbeitserziehungsanstalt Uitikon-Waldegg, in erster Linie
-bei Einzuweisenden, die zur Absolvierung einer Berufslehre
-oder einer Anlehre fähig sind, ferner solche, die nur in einer geschlossenen Anstalt betreut werden können;
-b) in der Arbeitserziehungsanstalt Kalchrain, in der Regel Einzuweisende, die keine ordentliche Berufslehre absolvieren und in
-einer offenen Anstalt betreut werden können;
-8. bei Versorgungen auf Grund des eidgenössischen oder kantonalen
-Rechtes:
-a) in der Arbeitsanstalt Bitzi-Mosnang;
-b) in Sonderfällen aus therapeutischen Gründen in der Anstalt
-Realta;
-c) in der Arbeitserziehungsanstalt Uitikon oder Kalchrain, wenn
-es sich um erziehungsfähige junge Erwachsene handelt;
-d) in besonderen Fällen in einer anderen geeigneten Anstalt.
+<sup>1</sup> Der einweisende Kanton:
 
-X. X. 03 - xx
+- a. bestimmt im Einzelfall die geeignete Vollzugseinrichtung,
+- b. koordiniert die Planung des gesamten Vollzugs einschliesslich der Probezeit nach der Entlassung aus der Vollzugseinrichtung, er stellt der Vollzugseinrichtung, der Bewährungshilfe und den anderen am Vollzug beteiligten Stellen die zur Aufgabenerfüllung erforderlichen Informationen und Unterlagen zu,
+- c. entscheidet über Vollzugsöffnungen wie die Bewilligung von Urlaub, die Verlegung in den offenen Vollzug, den Vollzug in Form des Arbeits- sowie des Wohn- und Arbeitsexternats, die bedingte Entlassung sowie die Unterbrechung des Vollzugs. Er kann die Kompetenz für die Bewilligung von Urlaub sowie des Wohn- und Arbeitsexternats der Leitung der Vollzugseinrichtung delegieren.
 
-3
+<sup>2</sup> Die Vollzugseinrichtung:
 
-334
+- 1. übernimmt die zugewiesenen Personen im Rahmen ihrer Aufnahmefähigkeit und entlässt sie nach den Anordnungen des einweisenden Kantons,
+- 2. erstellt innerhalb der Vorgaben des einweisenden Kantons zusammen mit der eingewiesenen Person den Vollzugsplan,
+- 3. bezieht die Bewährungshilfe oder Fachstellen bei Bedarf mit ein, insbesondere bei der Vorbereitung der Entlassung,
+- 4. erstattet dem einweisenden Kanton Bericht, wenn er es verlangt, bei besonderen Vorkommnissen wie schweren Disziplinarverstössen, Unfall oder Tod der eingewiesenen Person und mit der Überweisung von Gesuchen.
 
-Ostschweizerische Vereinbarung über den Strafvollzug
+###### Art. 11
 
-b) Gegenüber
-Frauen
+Vollzugsplan
 
-Art. 5. Der Vollzug gegenüber Frauen erfolgt, unter Vorbehalt
-abweichender Anordnungen im Einzelfall,
-a) für Strafen bis zu drei Monaten in den Gefängnissen der Kantone;
-b) für längere Strafen und Massnahmen in einer von der Strafvollzugskommission zu bestimmenden Anstalt.
+<sup>1</sup> Der Vollzugsplan ist ein Planungsinstrument zur Konkretisierung der Vollzugsziele im Einzelfall. Er nennt die Massnahmen sowie pädagogischen und therapeutischen Mittel, mit denen diese Ziele erreicht werden sollen.
 
-Vollzugsanstalten
+<sup>2</sup> Je nach Dauer des Aufenthalts in der Vollzugseinrichtung und den zu erwartenden Lebensverhältnissen nach der Entlassung enthält er Angaben über die notwendige Betreuung und den Therapiebedarf, die Arbeit, die schulische und berufliche Aus- und Weiterbildung, die Wiedergutmachung, die Beziehungen zur Aussenwelt sowie die Vorbereitung der Entlassung. Der Vollzugsplan wird periodisch überprüft und bei Bedarf angepasst.
 
-Art. 6. Unter dem Vorbehalt der Bewilligung der erforderlichen
-Kredite durch die nach kantonalem Recht zuständigen Instanzen und
-der Gewährung der gesetzlich möglichen Bundesbeiträge verpflichten
-sich die nachstehend genannten Kantone, folgende Anstalten für den
-Straf- und Massnahmenvollzug im Rahmen der Vereinbarung bereitzustellen, auszubauen und zu führen:
-1. alle beteiligten Kantone im Rahmen ihres kantonalen Rechtes ihre
-Gefängnisse zum Vollzug von Haft- und kurzen Gefängnisstrafen
-gemäss Art. 4 Ziffer 1 und 2 lit. c;
-2. der Kanton Zürich
-a) die Strafanstalt Regensdorf zum Vollzug von Freiheitsstrafen
-gemäss Art. 4 Ziffer 2 lit. b und Verwahrungen gemäss Art. 4
-Ziffer 3 lit. a;
-b) die Arbeitserziehungsanstalt Uitikon-Waldegg zum Vollzug der
-Arbeitserziehung gemäss Art. 4 Ziffer 7 lit. a und Ziffer 8 lit. c;
-3. der Kanton Appenzell-Ausserrhoden
-die Strafanstalt Gmünden zum Vollzug von Freiheitsstrafen gegenüber Erstmaligen gemäss Art. 4 Ziffer 2 lit. a;
-4. der Kanton St. Gallen
-a) die Strafanstalt Saxerriet zum Vollzug von Freiheitsstrafen gegenüber Erstmaligen gemäss Art. 4 Ziffer 2 lit. a;
-b) die Arbeitsanstalt Bitzi zum Vollzug von Versorgungen gemäss
-Art. 4 Ziffer 8 lit. a;
-5. der Kanton Graubünden
-die Anstalt Realta zum Vollzug von
-a) Verwahrungen im Sinne von Art. 42 StGB3 gemäss Art. 4 Ziffer 3
-lit.b;
-b) Einweisungen geistig Abnormer gemäss Art. 4 Ziffer 4 lit. b;
-c) Versorgungen gemäss Art. 4 Ziffer 8 lit. b;
-6. der Kanton Thurgau
-die Arbeitserziehungsanstalt Kalchrain zum Vollzug der Arbeitserziehung gemäss Art. 4 Ziffer 7 lit. b und Ziffer 8 lit. c.
+###### Art. 12Versetzung
 
-4
+<sup>1</sup> Erweist sich die eingewiesene Person für den Vollzug in der bezeichneten Vollzugseinrichtung als ungeeignet, verursacht ihr Verhalten derartige Schwierigkeiten, dass sie nicht mehr tragbar ist, oder kann die Sanktion aus gesundheitlichen Gründen nicht weiter vollzogen werden, beantragt die Leitung der Vollzugseinrichtung dem einweisenden Kanton die Versetzung. Bei Uneinigkeit vermittelt das Konkordatssekretariat.
 
-Ostschweizerische Vereinbarung über den Strafvollzug
+<sup>2</sup> Bei Versetzung werden die Vollzugsakten einschliesslich Vollzugsplan und Bericht über den Stand der Umsetzung der neuen Vollzugseinrichtung weitergeleitet.
 
-334
+###### Art. 13
 
-Art. 7. Die Bestimmungen von Art. 4 bis 6 gelten auch für Frei- Urteile der
-heitsstrafen und Massnahmen gemäss Urteilen der Strafbehörden des BundesBundes, deren Vollstreckung einem der beteiligten Kantone über- strafbehörden
-tragen wird.
+Vollzugskosten
 
-III. Durchführung der Vereinbarung
-Art. 8. Der einweisende Kanton bestimmt im Einzelfall die nach Bestimmung der
-Art. 4 und 5 der Vereinbarung für den Vollzug in Frage kommende Vollzugsanstalt
-Anstalt.
-Art. 9. Die Entscheide gemäss den Artikeln 38, 40, 42 bis 45, Entscheidungs100bis und ter und 394 StGB3 sowie des kantonalen Versorgungsrechtes befugnisse
-stehen dem einweisenden Kanton zu, soweit nicht eine Behörde des
-Bundes zuständig ist.
-Vorbehalten bleibt die Übertragung von Entscheidungskompetenzen im Einzelfall.
-Art. 10. Der mit dem Vollzug beauftragte Kanton ist verpflichtet, Vollzugspflicht
-die ihm Zugewiesenen im Rahmen der Aufnahmefähigkeit seiner Anstalten zu übernehmen und sie nach den Anordnungen des einweisenden Kantons zu entlassen.
-Ergeben sich aus der Übernahme des Vollzuges oder während desselben besondere Schwierigkeiten, so ist mit dem einweisenden Kanton auf dem Verhandlungswege eine Lösung zu suchen.
-Art. 11. Der Vollzug richtet sich nach den Vorschriften für die Vollzugseinzelnen Anstalten. Sie werden von dem Kanton erlassen, der die An- vorschriften
-stalt führt.
-Die Vorschriften haben den Bestrebungen des Strafgesetzbuches3
-Rechnung zu tragen.
-Die Anstaltsvorschriften sind der Strafvollzugskommission zur Genehmigung vorzulegen.
-Art. 12. Der einweisende Kanton hat dem vollziehenden Kanton Vollzugskosten
-die Vollzugskosten sowie die Auslagen für Einlieferung und Entlassung zu vergüten. Der Rückgriff auf andere Zahlungspflichtige bleibt
-dem einweisenden Kanton vorbehalten.
-Die Höhe des Kostgeldes, die Nebenkosten und der Zahlungsmodus
-werden durch die Strafvollzugskommission geregelt.
+<sup>1</sup> Der einweisende Kanton vergütet dem vollziehenden Kanton die Vollzugskosten sowie die Auslagen für Einlieferung und Entlassung. Der Rückgriff auf andere Zahlungspflichtige bleibt dem einweisenden Kanton vorbehalten.
 
-X. X. 03 - xx
+<sup>2</sup> Die Strafvollzugskommission legt die Höhe des Kostgeldes unter Berücksichtigung der Aufgaben der einzelnen Vollzugseinrichtungen fest und bestimmt, welche Leistungen mit dem Kostgeld abgegolten werden. Sie legt Minimalstandards fest, die erfüllt sein müssen, damit das entsprechende Kostgeld verlangt werden kann.
 
-5
+###### Art. 14
 
-334
+Kostenbeteiligung
 
-Ostschweizerische Vereinbarung über den Strafvollzug
+Die eingewiesene Person:
 
-IV. Schlussbestimmungen
-Abmachungen
-mit andern
-Konkordaten
-und Kantonen
+- a. bezahlt persönliche Anschaffungen, insbesondere Raucherwaren, Genussmittel, Toilettenartikel und Zeitungsabonnemente, die Urlaubskosten sowie die Gebühren für die Benützung von Radio-, Fernseh- und Telefonanlagen, zulasten ihres Arbeitsentgeltes,
+- b. wird an den Kosten der Halbgefangenschaft, des Arbeitsexternats sowie des Wohn- und Arbeitsexternats angemessen beteiligt,
+- c. trägt die Kosten für Sozialversicherungsbeiträge, besondere Weiterbildungsmassnahmen und die Heimschaffung, soweit es ihr möglich und zumutbar ist.
 
-Art. 13. Die Strafvollzugskommission trifft die auf Grund dieser
-Vereinbarung notwendigen Abmachungen mit andern Konkordaten,
-insbesondere auch in bezug auf die Unterbringung Eingewiesener, die
-während des Vollzuges der Spitalpflege bedürfen.
-Generelle Vereinbarungen einzelner Konkordatsmitglieder mit anderen Kantonen oder Konkordaten bedürfen der Genehmigung der
-Strafvollzugskommission.
+## V. Schlussbestimmungen
 
-Änderung der
-Vereinbarung
+###### Art. 15
 
-Art. 14. Über die Änderung der Zweckbestimmung einer Anstalt
-oder deren Aufhebung entscheidet die Strafvollzugskommission auf
-Antrag des die Anstalt führenden Kantons.
+Vereinbarungen mit anderen Konkordaten und Kantonen
+
+<sup>1</sup> Die Strafvollzugskommission trifft die notwendigen Vereinbarungen mit andern Konkordaten, insbesondere in Bezug auf die Unterbringung von Frauen und von kranken Gefangenen.
+
+<sup>2</sup> Generelle Vereinbarungen einzelner Kantone mit anderen Kantonen oder Konkordaten bedürfen der Genehmigung der Strafvollzugskommission.
+
+###### Art. 16
 
 Kündigung
 
-Art. 15. Jeder Kanton kann unter Beachtung einer fünfjährigen
-Frist auf Ende eines Kalenderjahres durch schriftliche Erklärung beim
-Vorsitzenden der Strafvollzugskommission, erstmals auf 31. Dezember
-1990, von der Vereinbarung zurücktreten.
-Mit dem Austritt der Kantone Zürich, Graubünden, St. Gallen und
-Thurgau fällt die Vereinbarung als Ganzes dahin.
+<sup>1</sup> Jeder Kanton kann unter Beachtung einer fünfjährigen Frist auf Ende eines Kalenderjahres durch schriftliche Erklärung vom Konkordat zurücktreten.
+
+<sup>2</sup> Die verbleibenden Kantone teilen die Vollzugsaufgaben soweit nötig neu auf.
+
+###### Art. 17
+
+Aufhebung der bisherigen Vereinbarung
+
+Die Vereinbarung vom 31. März 1976 wird aufgehoben.
+
+###### Art. 18
 
 Inkrafttreten
 
-Art. 16. Die Vereinbarung tritt mit der Genehmigung durch den
-Bundesrat8 in Kraft.
-Über den Zeitpunkt der Invollzugsetzung5 entscheidet die Strafvollzugskommission.
+Die Strafvollzugskommission bestimmt das Inkrafttreten[^2] dieses Konkordats.
 
-Aufhebung
-der bisherigen
-Vereinbarung
-
-Art. 17. Mit der Invollzugsetzung dieser Vereinbarung wird jene
-vom 27. Januar 1956 aufgehoben.
-
-1
-
-OS 46, 103 und GS II, 752.
-SR 101.
-3 SR 311.0.
-4 SR 311.01.
-5 Auf den 1. Juli 1976 in Vollzug gesetzt.
-6 Der Regierungsrat des Kantons Zürich hat der Vereinbarung am 26. November
-1975 zugestimmt.
-7 335. Kanton Zürich ausgetreten auf 1. Januar 1991.
-8 Vom Bundesrat genehmigt am 31. März 1976.
-2
-
-6
+[^1]: OS 61, 607.
+[^2]: Gemäss Beschluss der Ostschweizer Strafvollzugskommission vom 22. Dezember 2006 wird das Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen vom 29. Oktober 2004 auf den 1. Januar 2007 in Kraft gesetzt.
