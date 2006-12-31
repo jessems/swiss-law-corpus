@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "730.11"
 title: "Ordonnance visant une utilisation économe et rationnelle de l’énergie"
 lang: "fr"
-version: "1993-11-01"
-source: "https://www.lexfind.ch/tolv/47756/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/47762/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8992"
 format: "pdf"
 ---
@@ -28,7 +28,7 @@ vu les articles 3, alinéa 2, lettres b et c, et 35 de l’ordonnance fédérale
 vu l’article 12 de l’ordonnance fédérale du 21 mai 1986 sur les appareils
 mesureurs de l’énergie thermique4),
 vu l’article 26 de la loi du 24 novembre 1988 sur l’énergie (LEN)5),
-vu les articles 4 et 5, lettre a, de l’ordonnance du 30 janvier 19906)
+vu les articles 4 et 5, lettre a, de l’ordonnance du 30 janvier 1990 6)
 portant application de la loi fédérale du 7 octobre 1983 sur la protection
 de I’environnement,
 arrête :
@@ -40,9 +40,8 @@ Article premier 1 La présente ordonnance vise une utilisation économe
 et rationnelle de l’énergie compatible avec les exigences de la protection
 de l’environnement, ainsi que le recours aux agents énergétiques
 renouvelables.
-2
+2 Utiliser l’énergie de manière économe et rationnelle signifie avant tout
 
-Utiliser l’énergie de manière économe et rationnelle signifie avant tout
 investir le moins possible d’énergie pour obtenir un résultat donné (haut
 rendement énergétique), récupérer la chaleur et réduire la quantité
 d’énergie utilisée.
@@ -51,24 +50,24 @@ d’énergie utilisée.
 
 730.11
 
-3
-
 Des mesures ne sont ordonnées que pour autant qu’elles soient
 réalisables techniquement et du point de vue de l’exploitation et qu’elles
 soient supportables économiquement.
+3
+
 Etat de la
 technique
 
 Art. 2 1 Les mesures nécessaires en vertu de la présente ordonnance
 doivent être exécutées conformément à l’état de la technique.
-2
-
 Si la présente ordonnance n’en dispose pas autrement, l’état de la
 technique est le niveau atteint dans les milieux professionnels et
 correspond aux performances requises et aux méthodes de calcul fixées
 dans les normes et recommandations des associations professionnelles
 suisses reconnues, notamment de la Société suisse des ingénieurs et
 des architectes (SIA).
+2
+
 Autorité
 compétente
 
@@ -97,14 +96,13 @@ réalisation et
 exploitation des
 bâtiments
 
-2
+2 Les bâtiments sont conçus, réalisés et exploités de telle sorte que les
 
 c) Performances
 des isolants
 
 3
 
-Les bâtiments sont conçus, réalisés et exploités de telle sorte que les
 pertes thermiques qu’ils subissent atteignent un minimum et que les
 gains de chaleur puissent être pris le plus possible en compte.
 Les isolants utilisés pour l’isolation thermique des bâtiments doivent
@@ -121,34 +119,28 @@ exigences
 des
 normes,
 isolations
-recommandations
-et
-directives
-reconnues,
-notamment
-à
-celles
-des
+recommandations et directives reconnues, notamment à celles des
 thermiques
 
 normes SIA 180, 238 et 243.
+
+2
+
+730.11
+
 Champ
 d’application
 
 Art. 5 1 Les performances requises s’appliquent aux bâtiments suivants
 qui, de par leur utilisation, doivent être chauffés ou refroidis :
 a) bâtiments à construire;
-
-2
-
-730.11
 b) bâtiments existants, en cas de transformation ou de réaffectation,
 totale ou partielle, lorsqu’ils sont soumis au régime du permis de
 construire.
-2
-
 Les performances requises ne s’appliquent pas aux bâtiments
 suivants :
+2
+
 a) bâtiments non chauffés, non refroidis;
 b) bâtiments rarement occupés (abris, cabanes forestières, etc.);
 c) bâtiments provisoires (dont la durée d’implantation et d’exploitation ne
@@ -158,15 +150,13 @@ Définitions
 Art. 6 1 Les bâtiments à construire sont ceux pour lesquels un permis de
 construire n’a pas encore été délivré à l’entrée en vigueur de la présente
 ordonnance.
-2
+2 L’édification de bâtiments annexes et les transformations s’apparentant
 
-L’édification de bâtiments annexes et les transformations s’apparentant
 à la construction (démolition et réfection complète du bâtiment à
 l’exception des murs) et autres travaux analogues sont assimilés à des
 constructions neuves et doivent présenter les mêmes performances.
-3
+3 Les bâtiments ou parties de bâtiments transformés sont ceux qui font
 
-Les bâtiments ou parties de bâtiments transformés sont ceux qui font
 l’objet de travaux allant au-delà du simple rafraîchissement ou
 ravalement superficiels.
 4
@@ -190,17 +180,16 @@ b) référence aux performances ponctuelles relatives à l’isolation
 thermique de chaque élément de construction du bâtiment, requises
 sous forme de coefficients de transmission de chaleur (valeurs k),
 selon les articles 10 ou 13.
-3
-
-Dans le cas de bâtiments à construire ou existants, la référence aux
-performances ponctuelles n’est admise que si le rapport de l’ensemble
-des surfaces translucides à la surface de référence énergétique (Af/SRE)
-ne dépasse pas 20 %.
 
 3
 
 730.11
 
+3 Dans le cas de bâtiments à construire ou existants, la référence aux
+
+performances ponctuelles n’est admise que si le rapport de l’ensemble
+des surfaces translucides à la surface de référence énergétique (Af/SRE)
+ne dépasse pas 20 %.
 Dérogations
 
 Art. 8 1 Le Service des transports et de l’énergie peut admettre des
@@ -217,9 +206,8 @@ d) en présence d’obstacles insurmontables relevant de la physique du
 bâtiment;
 e) lorsque le respect des performances requises implique un
 investissement disproportionné.
-2
+2 Les demandes de dérogations s’appuyant sur le premier alinéa doivent
 
-Les demandes de dérogations s’appuyant sur le premier alinéa doivent
 être accompagnées d’un justificatif de la situation et proposer des
 mesures d’isolation thermique appropriées à l’ouvrage et à son usage.
 SECTION 2 : Bâtiments à construire
@@ -231,20 +219,25 @@ Art. 9 Dans les bâtiments à construire, la demande d’énergie de
 chauffage (Qch), calculée conformément à la recommandation SIA 380/1
 et compte tenu des compléments et modifications figurant dans
 l’annexe 1, ne doit pas dépasser les valeurs limites (Chli) suivantes :
-Chli = Chlio + ∆ Chli · (A/SRE)
+Chli = Chlio + Δ Chli ∙ (A/SRE)
 Tableau 1 : Bases de calcul des valeurs limites de la demande d’énergie
 de chauffage (Chli) des bâtiments à construire
 Catégorie de
 bâtiments selon
 annexe 2
 
-[MJ/m · a]
+I, II, III
+IV
+V
+
+Valeur de base
+(Chlio)
+[MJ/m2 ∙ a]
 
 Facteur
 d’accroissement
-∆ Chli
-2
-[MJ/m · a]
+Δ Chli
+[MJ/m2 ∙ a]
 
 120
 90
@@ -254,13 +247,10 @@ d’accroissement
 100
 100
 
-Valeur de base
-(Chlio)
-2
+4
 
-I, II, III
-IV
-V
+730.11
+
 Performances
 ponctuelles
 requises
@@ -271,15 +261,12 @@ coefficients de transmission de chaleur (valeurs k) des éléments de
 construction du bâtiment, calculés selon une méthode reconnue,
 notamment selon la norme SIA 180, ne dépassent pas les valeurs limites
 suivantes :
-
-4
-
-730.11
-
 Tableau 2 : Valeurs limites des coefficients de transmission de chaleur
 (valeurs k) des éléments de construction des bâtiments à construire
 Elément de
 construction
+
+*)
 
 donnant vers
 l’extérieur
@@ -296,15 +283,11 @@ des locaux non
 chauffés ou le
 terrain
 
-[W/m · K]
+[W/m2 ∙ K]
 
-2
+[W/m2 ∙ K]
 
-[W/m · K]
-
-2
-
-[W/m · K]
+[W/m2 ∙ K]
 
 Toit, plafond
 
@@ -330,7 +313,7 @@ Sol
 
 0,3
 
-Fenêtres, **
+Fenêtres, **)
 porte-fenêtre,
 porte, portail
 
@@ -350,19 +333,13 @@ châssis
 
 0,6
 
-2
-
-)
-
-*)
-
 Sont considérés comme chauffages incorporés les sols et les
 plafonds chauffants ainsi que les corps de chauffe situés juste
 devant les surfaces vitrées.
 
 **) Pour les vitrines dont il est établi qu’elles doivent satisfaire à des
 exigences optiques accrues (par ex. bijouteries), une valeur k de
-3,0 W/m2 · K suffit.
+3,0 W/m2 ∙ K suffit.
 Eléments de
 construction
 particuliers
@@ -372,22 +349,21 @@ Art. 11 1 Les coefficients de transmission de chaleur (valeurs k) des
 toitures, plafonds, façades métalliques, fenêtres et autres éléments
 translucides, doivent être calculés selon des normes, recommandations
 et directives reconnues, notamment selon la norme SIA 180.
-2
-
-Les valeurs k des éléments de construction séparant des locaux
-chauffés qui présentent une différence de température constante de 5 K
-et plus ne doivent pas dépasser 0,7 W/m2 · K.
-3
-
-Dans les bâtiments où le décompte individuel des frais de chauffage est
-prescrit, les valeurs k des éléments de construction avec chauffage
-incorporé, qui séparent les locaux de différents preneurs de chaleur, ne
-doivent pas dépasser 0,7 W/m2 · K.
 
 5
 
 730.11
 
+2
+
+Les valeurs k des éléments de construction séparant des locaux
+chauffés qui présentent une différence de température constante de 5 K
+et plus ne doivent pas dépasser 0,7 W/m2 ∙ K.
+3 Dans les bâtiments où le décompte individuel des frais de chauffage est
+
+prescrit, les valeurs k des éléments de construction avec chauffage
+incorporé, qui séparent les locaux de différents preneurs de chaleur, ne
+doivent pas dépasser 0,7 W/m2 ∙ K.
 SECTION 3 : Bâtiments existants transformés ou réaffectés
 Performances
 globales
@@ -398,22 +374,25 @@ demande d’énergie de chauffage (Qch), calculée conformément à la
 recommandation SIA 380/1 et compte tenu des compléments et
 modifications figurant dans l’annexe 1, ne doit pas dépasser les valeurs
 limites (Chli) suivantes :
-Chli = Chlio + ∆ Chli · (A/SRE)
+Chli = Chlio + Δ Chli ∙ (A/SRE)
 Tableau 3 : Bases de calcul des valeurs limites de la demande d’énergie
 de chauffage (Chli) des bâtiments existants transformés ou réaffectés
 Catégorie de
 bâtiments selon
 annexe 2
 
+I, II, III
+IV
+V
+
 Valeur de base
 (Chlio)
-[MJ/m · a]
+[MJ/m2 ∙ a]
 
 Facteur
 d’accroissement
-∆ Chli
-2
-[MJ/m · a]
+Δ Chli
+[MJ/m2 ∙ a]
 
 200
 170
@@ -423,14 +402,8 @@ d’accroissement
 100
 100
 
-2
+2 La justification des performances requises doit englober tous les locaux
 
-I, II, III
-IV
-V
-2
-
-La justification des performances requises doit englober tous les locaux
 touchés par une modification soumise au régime du permis de
 construire. Elle peut également s’étendre aux locaux non touchés par la
 transformation ou la réaffectation.
@@ -462,22 +435,18 @@ donnant vers des
 locaux non chauffés
 ou le terrain
 
-[W/m · K]
+[W/m2 ∙ K]
 
-2
-
-[W/m · K]
+[W/m2 ∙ K]
 
 avec chauffage
-)
-incorporé *
+incorporé *)
 donnant vers
 l’extérieur, vers
 des locaux non
 chauffés ou le
 terrain
-2
-[W/m · K]
+[W/m2 ∙ K]
 
 Toit, plafond
 
@@ -503,7 +472,7 @@ Sol
 
 0,4
 
-Fenêtres, **
+Fenêtres, **)
 porte-fenêtre,
 porte, portail
 
@@ -523,19 +492,15 @@ châssis
 
 0,6
 
-2
-
-)
-
 *) Sont considérés comme chauffages incorporés les sols et les plafonds
 chauffants ainsi que les corps de chauffe situés juste devant les surfaces
 vitrées.
 **) Pour les vitrines dont il est établi qu’elles doivent satisfaire à des
 exigences optiques accrues (par ex. bijouteries), une valeur k de
-3,0 W/m2 · K suffit.
-2
+3,0 W/m2 ∙ K suffit.
+2 Les
 
-Les éléments de construction qui sont remplacés ou reconstruits au
+éléments de construction qui sont remplacés ou reconstruits au
 moment de la modification doivent satisfaire aux coefficients de
 transmission de chaleur (valeurs k) des bâtiments neufs, selon le
 tableau 2 (art. 10), et à l’article 11.
@@ -557,15 +522,14 @@ c) terrain, locaux non chauffés : 10°C.
 
 730.11
 
-2
+2 Les performances indiquées au premier alinéa ne sont pas requises
 
-Les performances indiquées au premier alinéa ne sont pas requises
 pour des locaux frigorifiques et de congélation d’un volume utile inférieur
 à 30 m3 dont les éléments de construction adjacents ont un coefficient de
-transmission de chaleur moyen (valeur k) de < 0,15 W/m2 · K.
-3
+transmission de chaleur moyen (valeur k) de < 0,15 W/m2 ∙ K.
+3 Les
 
-Les parois intérieures de séparation et les faux-plafonds des locaux
+parois intérieures de séparation et les faux-plafonds des locaux
 refroidis toute l’année ne doivent pas répondre aux performances
 requises en matière d’isolation thermique.
 SECTION 5 : Serres artisanales et agricoles
@@ -578,12 +542,15 @@ des conditions de croissance bien définies.
 a) Serres
 chaudes
 
-2
+2 Une serre est dite chaude lorsque le chauffage y porte la température
 
 b) Serres froides
 
-3
+3 Une serre est dite froide lorsque le chauffage y est conçu uniquement
 
+ambiante à plus de 10°C pendant la période de chauffage.
+
+pour éviter le gel, sans que la température ne puisse atteindre 10°C.
 Exigences
 touchant
 a) les serres
@@ -592,25 +559,17 @@ chaudes
 Art. 16 1 Les serres chaudes doivent être construites conformément à
 l’état de la technique en matière d’isolation thermique et d’étanchéité de
 la construction.
+2 La valeur k moyenne de l’enveloppe, répondant a la définition de la
 
-Une serre est dite chaude lorsque le chauffage y porte la température
-ambiante à plus de 10°C pendant la période de chauffage.
-Une serre est dite froide lorsque le chauffage y est conçu uniquement
-pour éviter le gel, sans que la température ne puisse atteindre 10°C.
-
-2
-
-La valeur k moyenne de l’enveloppe, répondant a la définition de la
 recommandation SIA 180/1 et calculée selon l’annexe 3, ne doit pas
-dépasser 2,4 W/m2 · K.
+dépasser 2,4 W/m2 ∙ K.
+Si le toit est fait de vitrage simple, l’écran thermique doit offrir une
+résistance minimale à la transmission de chaleur (valeur R) de 0,23 m 2 ∙
+K/W.
 3
 
-Si le toit est fait de vitrage simple, l’écran thermique doit offrir une
-résistance minimale à la transmission de chaleur (valeur R) de 0,23 m2 ·
-K/W.
-4
+4 En cas d’assainissement, d’extension ou de réaffectation, les exigences
 
-En cas d’assainissement, d’extension ou de réaffectation, les exigences
 ci-dessus doivent être appliquées, pour autant que ce soit possible
 techniquement et que les coûts ne soient pas disproportionnés.
 b) les serres
@@ -627,11 +586,11 @@ demeure à une température inférieure à 10°C.
 
 730.11
 
-3
-
 La consommation d’énergie de chauffage doit être enregistrée au
 moyen d’un dispositif approprié et relevée chaque mois. Sur demande,
 elle est communiquée au Service des transports et de l’énergie.
+3
+
 CHAPITRE III : Performances requises des installations techniques
 du bâtiment
 SECTION 1 : Dispositions générales
@@ -673,13 +632,13 @@ entretien
 Art. 20 1 Les installations techniques du bâtiment doivent être mises en
 service et réglées selon les règles de l’art, notamment selon la norme
 SIA 380/7, et dotées d’un dossier d’exploitation.
-2
-
 Les installations techniques doivent faire l’objet d’une réception. Le
 protocole établi à ce moment-là, selon une méthode reconnue,
 notamment selon les directives 88-1 de la SICC, confirme le respect des
 dispositions de la législation en matière d’énergie. Sur demande, il est
 présenté au Service des transports et de l’énergie.
+2
+
 3
 
 Les installations techniques du bâtiment doivent être équipées des
@@ -700,11 +659,11 @@ c) production et distribution d’eau chaude;
 d) ventilation et climatisation;
 e) installations électriques raccordées à un réseau de distribution
 relevant du droit public.
-2
-
 Elles s’appliquent à la mise en place d’installations nouvelles ainsi
 qu’au renouvellement ou à la transformation de tout ou partie
 d’installations existantes.
+2
+
 Dérogations
 
 Art. 22 Le Service des transports et de l’énergie peut admettre des
@@ -723,12 +682,12 @@ bâtiments existants notablement transformés ou réaffectés sont
 dimensionnés sur la base de la puissance thermique à installer,
 déterminée selon des normes, recommandations et directives
 reconnues, notamment selon la recommandation SIA 384/2.
-2
-
 Lors du renouvellement d’installations de production de chaleur, la
 puissance du nouveau générateur de chaleur sera déterminée selon une
 méthode reconnue prenant en compte les données de consommation et
 d’exploitation relevées jusqu’ici.
+2
+
 3
 
 La planification et la réalisation des installations de production de
@@ -772,18 +731,14 @@ demande de chaleur à une température la plus basse possible.
 
 b) Performances
 
-2
+2 Les pompes à chaleur seront conçues de telle sorte qu’elles puissent
 
-Les pompes à chaleur seront conçues de telle sorte qu’elles puissent
 atteindre un coefficient de performance annuel correspondant à l’état de
 la technique.
-
-3
+3 Les pompes à chaleur dont l’entraînement se fait avec un moteur à
 c) Pompes à
-Les pompes à chaleur dont l’entraînement se fait avec un moteur à
 chaleur à moteur
-combustion
-(mazout ou gaz) doivent satisfaire aux exigences fixées par
+combustion (mazout ou gaz) doivent satisfaire aux exigences fixées par
 à combustion
 
 le droit fédéral.
@@ -792,18 +747,18 @@ d) Prélèvement
 de la chaleur à
 l’eau
 
-4
+4 Lorsque l’on veut prélever de la chaleur à de l’eau souterraine ou de
 
 e) Prélèvement
 de la chaleur au
 sol
 
-5
+5 Une autorisation en matière de protection des eaux, délivrée par l’Office
 
 f) Planification et
 réalisation
 
-6
+6 La planification et la réalisation des installations de pompes à chaleur
 
 Couplage
 chaleur-force
@@ -812,27 +767,24 @@ Art. 28 1 Les installations de couplage chaleur-force utilisant des
 énergies fossiles (mazout ou gaz) ne sont admises que si les rejets de
 chaleur sont entièrement utilisés.
 
-Lorsque l’on veut prélever de la chaleur à de l’eau souterraine ou de
 surface au moyen d’une pompe à chaleur, la législation particulière en
 matière de protection et d’utilisation des eaux s’applique.
-Une autorisation en matière de protection des eaux, délivrée par l’Office
+
 des eaux et de la protection de la nature, est nécessaire pour installer et
 exploiter une pompe à chaleur dont le soutirage de la chaleur au sol se
 fait au moyen de capteurs enterrés ou de collecteurs forés.
-La planification et la réalisation des installations de pompes à chaleur
+
 seront conformes aux normes, recommandations et directives
 reconnues, notamment à celles du Groupement pompes à chaleur
 (AWP) et de la SICC.
-
-2
-
-Les couplages chaleur-force utilisant des énergies fossiles (mazout ou
-gaz) doivent satisfaire aux exigences fixées par le droit fédéral.
 
 11
 
 730.11
 
+2 Les couplages chaleur-force utilisant des énergies fossiles (mazout ou
+
+gaz) doivent satisfaire aux exigences fixées par le droit fédéral.
 Instruments de
 surveillance
 
@@ -864,29 +816,31 @@ b) des
 accumulateurs
 de chaleur
 
-2
+2 L’isolation globale des accumulateurs de chaleur, pour lesquels aucune
 
 Exceptions
 
-1
+1 Les performances requises ne s’appliquent pas aux
 Art. 31
-Les performances requises ne s’appliquent pas aux
 générateurs de chaleur libérant leur chaleur dans leurs alentours
 immédiats (fourneaux, poêles, cheminées d’agrément, bancs chauffants,
 etc.), pour autant qu’ils ne soient pas soumis à une expertise-type.
 
-L’isolation globale des accumulateurs de chaleur, pour lesquels aucune
 exigence n’existe en droit fédéral, ne doit pas dépasser les coefficients
 de transmission de chaleur (valeurs k) de l’annexe 5. Le trou d’homme et
 les brides des registres de chauffe seront munis de la même épaisseur
 d’isolation que le réservoir.
 
-2
+2 Les cheminées à foyer ouvert sont équipées de clapets aussi étanches
 
-Les cheminées à foyer ouvert sont équipées de clapets aussi étanches
 que possible, non seulement à la base du conduit de fumée, mais
 également sur la conduite d’amenée d’air frais et qui sont fermés
 lorsqu’elles sont hors service.
+
+12
+
+730.11
+
 SECTION 3 : Pertes de chaleur par les effluents gazeux des
 générateurs de chaleur à mazout et à gaz
 Générateurs de
@@ -899,10 +853,6 @@ Art. 32 Les pertes de chaleur par les effluents gazeux des générateurs
 de chaleur alimentés au mazout ou au gaz, dont la température
 maximale du fluide caloporteur n’excède pas 110°C, doivent respecter
 les valeurs limites fixées par le droit fédéral.
-
-12
-
-730.11
 
 Générateurs de
 chaleur dont la
@@ -1001,9 +951,13 @@ Art. 35 1 L’Office des eaux et de la protection de la nature et plus
 particulièrement le Laboratoire cantonal des eaux (dénommé ci-après :
 "Laboratoire des eaux") est l’autorité cantonale d’application de
 l’ordonnance fédérale sur la protection de l’air.
-2
 
-Le Laboratoire des eaux s’assure que les valeurs limites des émissions
+13
+
+730.11
+
+2 Le Laboratoire des eaux s’assure que les valeurs limites des émissions
+
 et des pertes de chaleur par les effluents gazeux sont respectées,
 conformément aux dispositions de la présente ordonnance et de
 l’ordonnance fédérale sur la protection de l’air.
@@ -1012,11 +966,6 @@ l’ordonnance fédérale sur la protection de l’air.
 Les résultats des mesures des pertes de chaleur par les effluents
 gazeux sont transmis au Service des transports et de l’énergie pour
 vérification.
-
-13
-
-730.11
-
 Exécution des
 mesures
 a) Laboratoire
@@ -1034,13 +983,11 @@ officiels
 Le contrôle officiel des installations de combustion incombe aux
 ramoneurs et est régi par une convention passée entre l’Association
 jurassienne des maîtres-ramoneurs et le Gouvernement.
-3
+3 Les tâches confiées aux contrôleurs officiels se limitent aux installations
 
-Les tâches confiées aux contrôleurs officiels se limitent aux installations
 de combustion dont la puissance calorifique n’excède pas 1 MW.
-4
+4 Les contrôleurs officiels effectuent le test de combustion officiel. Le test
 
-Les contrôleurs officiels effectuent le test de combustion officiel. Le test
 porte sur l’ensemble des valeurs à mesurer et à relever lors du contrôle
 des paramètres de la combustion et est consigné dans un rapport
 adressé au Laboratoire des eaux et au Service des transports et de
@@ -1048,20 +995,18 @@ l’énergie.
 c) Entreprises
 spécialisées
 
-5
+5 On entend par entreprise spécialisée une entreprise dont l’activité se
 
-On entend par entreprise spécialisée une entreprise dont l’activité se
 situe dans le domaine du chauffage ou de la combustion et qui est
 qualifiée pour effectuer le réglage des installations de combustion et la
 mesure des paramètres de la combustion.
-6
-
 L’entreprise spécialisée procède au réglage des installations de
 combustion et au test de combustion devant confirmer la bonne
 exécution de son intervention.
-7
+6
 
-L’entreprise spécialisée est reconnue lorsqu’elle remplit les conditions
+7 L’entreprise spécialisée est reconnue lorsqu’elle remplit les conditions
+
 de reconnaissance fixées par le Laboratoire des eaux et après avoir
 signé une convention avec le Département de l'Environnement et de
 I’Equipement.
@@ -1070,6 +1015,11 @@ d’assainissement
 
 Art. 37 Le délai d’assainissement est fixé par le Laboratoire des eaux,
 d’entente avec le Service des transports et de l’énergie.
+
+14
+
+730.11
+
 SECTION 5 : Distribution et émission de la chaleur
 
 Dimensionnement
@@ -1078,11 +1028,6 @@ Art. 38 1 La puissance thermique à installer dans les bâtiments, aussi
 bien pour un local que pour l’ensemble du bâtiment, doit être calculée
 selon des normes, recommandations et directives reconnues,
 notamment selon la recommandation SIA 384/2.
-
-14
-
-730.11
-
 2
 
 La planification et la réalisation des installations de distribution et
@@ -1096,15 +1041,13 @@ Art. 39 1 La température de l’eau au départ des installations de
 distribution de chaleur alimentant des émetteurs de chaleur ne doit pas
 dépasser 60°C compte tenu de la température extérieure minimale
 admise.
-2
+2 Cette limite ne s’applique pas aux halles chauffées par des plafonds
 
-Cette limite ne s’applique pas aux halles chauffées par des plafonds
 rayonnants ni aux systèmes de chauffage utilisés dans les serres et
 autres chauffages de ce type, qui nécessitent impérativement des
 températures de départ plus importantes.
-3
+3 La température de l’eau, au départ des installations de distribution de
 
-La température de l’eau, au départ des installations de distribution de
 chaleur alimentant des consommateurs de chaleur (batteries de chauffe
 de ventilation, par ex.), ne doit pas dépasser 60°C, si des températures
 de départ plus importantes ne sont pas impérativement nécessaires.
@@ -1124,13 +1067,16 @@ Art. 41 1 Les installations de distribution de chaleur alimentant des
 automatique adapté à la consommation et agissant d’après des critères
 servant de règle (température extérieure, température ambiante, type de
 consommateurs, etc.).
-2
-
 Les groupes séparés doivent être équipés chacun d’un réglage
 indépendant.
-3
+2
 
-Les locaux chauffés doivent être équipés de dispositifs permettant de
+15
+
+730.11
+
+3 Les locaux chauffés doivent être équipés de dispositifs permettant de
+
 fixer la température de l’air, indépendamment de celle des autres locaux,
 et de la régler de même automatiquement.
 Isolation
@@ -1141,14 +1087,8 @@ Art. 42 1 Les conduites distributrices alimentant des émetteurs de
 chaleur et installées dans des locaux techniques, des espaces réservés
 (gaines techniques, faux-plafonds), des locaux non chauffés ou en terre,
 doivent être intégralement isolées conformément à l’annexe 4.
+2 Les conduites distributrices, alimentant des consommateurs de chaleur
 
-15
-
-730.11
-
-2
-
-Les conduites distributrices, alimentant des consommateurs de chaleur
 tels que chauffe-eau, batteries de chauffe de ventilation, etc., ainsi que
 des émetteurs de chaleur tels que des aérothermes, et qui sont installées
 à l’intérieur du bâtiment ou en terre, doivent être intégralement isolées
@@ -1166,11 +1106,11 @@ Art. 44 1 La planification et la réalisation des installations d’alimentation
 du bâtiment en eau chaude seront conformes aux normes,
 recommandations et directives reconnues, notamment aux normes SIA
 384/1 et 385/3.
-2
-
 Les performances des chauffe-eau et des réservoirs d’eau chaude
 doivent satisfaire aux exigences (par ex. de l’expertise-type) fixées par le
 droit fédéral.
+2
+
 Température de
 l’eau chaude
 
@@ -1184,10 +1124,14 @@ réglage
 
 Art. 46 1 Les systèmes de réchauffage et les pompes de circulation
 seront commandés en fonction de l’heure.
-2
+2 Les rubans chauffants seront munis d’une régulation automatique de la
 
-Les rubans chauffants seront munis d’une régulation automatique de la
 température à maintenir dans les conduites (fonction autorégulante).
+
+16
+
+730.11
+
 Isolation
 thermique
 a) des conduites
@@ -1200,20 +1144,15 @@ conformément à l’annexe 4.
 b) des chauffeeau et
 accumulateurs
 
-2
+2 Pour les chauffe-eau et les accumulateurs d’eau chaude, pour lesquels
 
-Pour les chauffe-eau et les accumulateurs d’eau chaude, pour lesquels
 aucune exigence n’existe en droit fédéral, l’isolation globale ne doit pas
 dépasser les coefficients de transmission de chaleur (valeurs k) de
 l’annexe 5. Le trou d’homme et les brides des registres de chauffe seront
 munis de la même épaisseur d’isolation que le réservoir.
-
-16
-
-730.11
-
 SECTION 7 : Installations d’extraction d’air, de ventilation et de
 climatisation
+
 Généralités
 
 Art. 48
@@ -1237,9 +1176,8 @@ besoin
 Art. 50 1 L’autorisation est accordée chaque fois que la preuve du
 besoin d’une réfrigération ou d’une humidification de l’air ambiant peut
 être apportée.
-2
+2 La preuve du besoin se fondera sur des normes et recommandations
 
-La preuve du besoin se fondera sur des normes et recommandations
 reconnues, notamment sur la recommandation SIA V 382/3.
 Exceptions
 
@@ -1252,29 +1190,29 @@ n’excède pas 10 kW.
 Est considérée comme puissance totale de réfrigération, ou de
 chauffage pour l’humidification, l’addition des puissances de toutes les
 installations d’un bâtiment ou d’un ensemble de bâtiments.
+
+17
+
+730.11
+
 Récupération de
 chaleur
 
 Art. 52 1 Les installations de ventilation et de climatisation doivent être
 équipées d’un dispositif permettant de récupérer la chaleur de l’air
 évacué.
-2
-
 Les installations d’extraction d’air de locaux chauffés doivent être
 équipées d’un dispositif permettant de récupérer la chaleur de l’air
 évacué, lorsque le débit d’air évacué est supérieur à 2 500 m3/h et que la
 durée de fonctionnement excède 500 heures par an. L’apport d’air neuf
 doit en outre être contrôlé.
+2
+
 3
 
 Les dispositifs de récupération de chaleur doivent atteindre un
 rendement correspondant à l’état de la technique, notamment selon les
 directives 89-1 de la SICC.
-
-17
-
-730.11
-
 Exigences
 a) d’exploitation
 
@@ -1283,16 +1221,19 @@ différentes ou des heures d’utilisation qui ne se recouvrent pas, les
 installations de ventilation et de climatisation dont ils sont équipés
 doivent être dotées d’équipements permettant leur desserte individuelle
 en fonction des besoins.
-2
+2 Les installations d’extraction d’air doivent être conçues de manière à
 
-Les installations d’extraction d’air doivent être conçues de manière à
 autoriser la commande de l’air extrait de chaque local desservi,
 indépendamment des autres.
-3
+3 Là où l’air frais est humidifié, on prévoira des échangeurs de chaleur
 
-Là où l’air frais est humidifié, on prévoira des échangeurs de chaleur
 sensibles-latents, pour autant que les impératifs de l’hygiène le
 permettent.
+La planification et la réalisation d’installations de ventilation et de
+climatisation seront conformes aux normes, recommandations et
+directives reconnues, notamment aux recommandations SIA V 382/1 et
+V 382/2.
+
 b) de
 planification et
 de réalisation
@@ -1305,17 +1246,15 @@ surveillance
 Art. 54 1 La consommation d’électricité des installations de ventilation et
 de climatisation dont la puissance installée totale dépasse 5 kW sera
 mesurée séparément.
+2 Cette disposition ne s’applique pas aux immeubles d’habitation équipés
 
-La planification et la réalisation d’installations de ventilation et de
-climatisation seront conformes aux normes, recommandations et
-directives reconnues, notamment aux recommandations SIA V 382/1 et
-V 382/2.
-
-2
-
-Cette disposition ne s’applique pas aux immeubles d’habitation équipés
 de nombreuses installations d’évacuation d’air des WC, bains et
 cuisines.
+
+18
+
+730.11
+
 SECTION 8 : Récupération de chaleur
 Principes et buts
 
@@ -1323,15 +1262,10 @@ Art. 55 1 Les rejets de chaleur engendrés par exemple par la production
 de froid ou par des procédés artisanaux ou industriels seront mis à profit
 chaque fois que cela est réalisable techniquement et supportable
 économiquement.
-2
-
 La planification et la réalisation d’installations de récupération de
 chaleur seront conformes aux normes, recommandations et directives
 reconnues, notamment aux directives 89-1 de la SICC.
-
-18
-
-730.11
+2
 
 SECTION 9 : Electricité
 Principes et buts
@@ -1341,18 +1275,17 @@ modifiés ou réaffectés ainsi que lors de renforcements de branchements
 électriques, toutes les mesures réalisables touchant à la technique et à
 l’exploitation doivent être prises afin d’assurer une utilisation économe et
 rationnelle de l’énergie électrique.
-2
+2 Lors de la planification et de la réalisation d’installations électriques, on
 
-Lors de la planification et de la réalisation d’installations électriques, on
 tiendra compte des mesures relatives à l’utilisation rationnelle de
 l’énergie des normes, recommandations et directives reconnues.
-3
-
 Le Service des transports et de l’énergie peut demander, pour des
 installations électriques d’une certaine importance, un descriptif des
 caractéristiques énergétiques qui comportera, en particulier, un plan
 d’utilisation de l’électricité et des mesures visant à en minimiser la
 consommation.
+3
+
 SECTION 10 : Chauffage électrique fixe à résistances
 Champ
 d’application
@@ -1368,14 +1301,18 @@ Art. 58 1 Une autorisation du Département de l’Environnement et de
 I’Equipement est nécessaire pour l’installation, le renouvellement ou la
 transformation d’un chauffage électrique fixe à résistances d’une
 puissance totale de raccordement supérieure à 3 kW.
-2
+
+19
+
+730.11
 
 La puissance totale de raccordement s’obtient par addition des
 puissances des différents chauffages de ce type appartenant à un seul et
 même preneur de chaleur.
-3
+2
 
-L’autorisation est accordée conformément aux dispositions de l’arrêté
+3 L’autorisation est accordée conformément aux dispositions de l’arrêté
+
 fédéral sur l’énergie et de l’ordonnance fédérale sur l’énergie.
 SECTION 11 : Chauffage de plein air
 Champ
@@ -1386,20 +1323,16 @@ appareils destinés à réchauffer l’air extérieur, par exemple sur des
 terrasses ou des passages, et aux équipements de plein air qui sont
 chauffés, tels que rampes et gouttières.
 
-19
-
-730.11
-
 Régime de
 l’autorisation
 
 Art. 60 1 Une autorisation du Service des transports et de l’énergie est
 nécessaire pour l’installation, le renouvellement ou la transformation d’un
 chauffage de plein air.
-2
-
 L’autorisation est accordée conformément aux dispositions de
 I’ordonnance fédérale sur l’énergie.
+2
+
 SECTION 12 : Rideaux à air chaud
 Champ
 d’application
@@ -1407,26 +1340,28 @@ d’application
 Art. 61 1 Les dispositions de la présente section s’appliquent aux
 rideaux à air chaud et aux équipements analogues installés à l’entrée
 des bâtiments.
-2
+2 Elles ne s’appliquent pas aux rideaux à air froid.
 
 Régime de
 l’autorisation
-
-Elles ne s’appliquent pas aux rideaux à air froid.
 
 Art. 62 1 Une autorisation du Service des transports et de I’énergie est
 nécessaire pour l’installation, le renouvellement ou la transformation de
 rideaux à air chaud ou d’équipements analogues à I’entrée d’un
 bâtiment.
-2
-
 L’autorisation est accordée conformément aux dispositions de
 I’ordonnance fédérale sur I’énergie.
-3
+2
 
 Les rideaux à air chaud équipés d’un chauffage électrique fixe à
 résistances de plus de 3 kW requièrent une autorisation supplémentaire,
 selon les articles 57 et 58 de la présente ordonnance.
+3
+
+20
+
+730.11
+
 CHAPITRE IV : Décompte individuel des frais de chauffage et d’eau
 chaude
 Principes et buts
@@ -1444,17 +1379,7 @@ b) Réglage de la
 température des
 locaux
 
-2
-
-L’équipement en appareils d’enregistrement de la consommation de la
-chaleur (chauffage) s’accompagne obligatoirement de la pose de
-dispositifs permettant de fixer la température de l’air des locaux,
-indépendamment de celle des autres, et de la régler de même
-automatiquement.
-
-20
-
-730.11
+2 L’équipement en appareils d’enregistrement de la consommation de la
 
 Domaine
 d’application
@@ -1464,6 +1389,12 @@ construire
 Art. 64 1 Les bâtiments ou groupes de bâtiments à construire seront
 équipés des appareils nécessaires pour enregistrer (chauffage et eau
 chaude) et régler (chauffage) la consommation de la chaleur.
+
+chaleur (chauffage) s’accompagne obligatoirement de la pose de
+dispositifs permettant de fixer la température de l’air des locaux,
+indépendamment de celle des autres, et de la régler de même
+automatiquement.
+
 2
 
 Les bâtiments à construire sont ceux pour lesquels un permis de
@@ -1502,16 +1433,19 @@ séparément la consommation de chaleur (eau chaude) de chaque
 preneur de chaleur, doivent être équipés, au moment de l’exécution des
 travaux, des appareils d’enregistrement nécessaires.
 
+21
+
+730.11
+
 e) Bâtiments
 d’une surface
 brute de
 plancher de plus
-2
-de 500 m
+de 500 m2
 
 Art. 68 Les bâtiments, à construire ou existants, qui sont principalement
 à usage commercial ou administratif et qui présentent une surface brute
-totale de plancher des locaux chauffés de plus de 500 m2, dans lesquels
+totale de plancher des locaux chauffés de plus de 500 m 2, dans lesquels
 au moins deux preneurs de chaleur sont desservis par les installations
 collectives, doivent être équipés des appareils nécessaires pour
 enregistrer et régler la consommation de la chaleur, conformément aux
@@ -1532,10 +1466,6 @@ chaleur (chauffage et eau chaude) doit être prévue au minimum par
 le bâtiment comprendra au moins deux (commerce, administration, etc.)
 ou cinq (habitation) preneurs de chaleur.
 
-21
-
-730.11
-
 Appareils
 d’enregistrement
 
@@ -1543,14 +1473,12 @@ Art. 70 1 Seuls peuvent être installés des appareils d’enregistrement de
 la consommation de chaleur (compteurs d’énergie thermique, répartiteur
 des frais de chauffage, compteurs d’eau chaude, etc.) approuvés par le
 Service des transports et de l’énergie.
-2
+2 Tous les appareils d’enregistrement homologués par l’Office fédéral de
 
-Tous les appareils d’enregistrement homologués par l’Office fédéral de
 métrologie sont considérés comme approuvés par le Service des
 transports et de I’énergie.
-3
+3 Les appareils de mesure seront installés et exploités selon des règles
 
-Les appareils de mesure seront installés et exploités selon des règles
 techniques reconnues et leur maintenance sera assurée conformément
 aux prescriptions du fabricant.
 4
@@ -1563,24 +1491,25 @@ Décompte
 Art. 71 1 Dans les bâtiments équipés d’appareils d’enregistrement, la
 répartition des frais de chauffage et d’eau chaude doit reposer au moins
 pour moitié sur la consommation de chaleur effective.
-2
+2 Dans les immeubles locatifs et administratifs, la situation des locaux et
 
-Dans les immeubles locatifs et administratifs, la situation des locaux et
 la consommation forcée de chaleur sont prises en compte.
-3
+3 Le décompte des frais de chauffage et d’eau chaude respectera les
 
-Le décompte des frais de chauffage et d’eau chaude respectera les
 principes formulés dans le modèle de décompte de l’Office fédéral de
 l’énergie.
+
+22
+
+730.11
+
 Dérogations
 
 Art. 72 1 Le Département de l’Environnement et de I’Equipement décide
 du bien-fondé d’une demande de dérogation à l’obligation d’installer des
 dispositifs nécessaires pour enregistrer et régler la consommation de la
 chaleur.
-2
-
-II peut y donner suite notamment :
+2 II peut y donner suite notamment :
 
 a) dans les bâtiments existants, pour le chauffage, si ce n’est
 techniquement pas possible ou qu’il en résulte des coûts
@@ -1591,14 +1520,8 @@ c) dans les bâtiments existants, pour les systèmes de chauffage par
 rayonnement, par le sol, le plafond ou les parois;
 d) si les besoins de chaleur sont entièrement couverts par l’énergie
 solaire, la géothermie ou des rejets de chaleur.
+3 Les dérogations à l’obligation d’installer des appareils d’enregistrement
 
-22
-
-730.11
-
-3
-
-Les dérogations à l’obligation d’installer des appareils d’enregistrement
 de la consommation de la chaleur ne dispensent pas de l’obligation
 d’installer des dispositifs permettant de fixer et de régler, de manière
 différenciée, la température des locaux chauffés, pour autant que ce soit
@@ -1615,9 +1538,8 @@ soit économe et rationnelle.
 Les pertes thermiques de ces équipements doivent atteindre un
 minimum et les gains et rejets de chaleur doivent pouvoir être pris le plus
 possible en compte.
-3
+3 Les rejets de chaleur seront utilisés dans la mesure où une possibilité
 
-Les rejets de chaleur seront utilisés dans la mesure où une possibilité
 d’utilisation (chauffage, préparation d’eau chaude) existe et qu’il n’en
 résulte pas des coûts disproportionnés.
 Régime de
@@ -1627,6 +1549,10 @@ Art. 74 Une autorisation du Service des transports et de l’énergie est
 nécessaire pour la construction, le renouvellement ou la transformation
 importante des installations techniques des équipements sportifs et de
 loisirs dont le fonctionnement nécessite un apport d’énergie.
+
+23
+
+730.11
 
 Piscines
 chauffables
@@ -1644,9 +1570,8 @@ ouvert
 
 Art. 76 1 Pour les piscines à ciel ouvert, l’autorisation est accordée
 conformément aux dispositions de l’ordonnance fédérale sur l’énergie.
-2
+2 Pour les piscines à ciel ouvert dont la surface du plan d’eau ne dépasse
 
-Pour les piscines à ciel ouvert dont la surface du plan d’eau ne dépasse
 pas 200 m2, les pompes à chaleur et les échangeurs de chaleur
 raccordés aux chaudières ne sont pas autorisés.
 c) Piscines
@@ -1657,14 +1582,8 @@ uniquement lorsqu’une utilisation optimale des rejets de chaleur est
 prévue et que le bâtiment respecte les prescriptions de la présente
 ordonnance relatives à l’isolation thermique et aux installations
 techniques du bâtiment.
+2 Dans la mesure du possible et pour autant qu’il n’en résulte pas des
 
-23
-
-730.11
-
-2
-
-Dans la mesure du possible et pour autant qu’il n’en résulte pas des
 coûts disproportionnés, les besoins en énergie de chauffage de l’eau et
 de l’air seront assurés par des énergies renouvelables.
 CHAPITRE VI : Producteurs pour leurs propres besoins
@@ -1692,8 +1611,12 @@ Art. 80 Les conditions de raccordement (coûts de raccordement,
 indemnités, etc.) font l’objet d’un contrat entre les parties. En cas de
 litige, le Service des transports et de l’énergie fixe les conditions de
 raccordement offertes aux producteurs pour leurs propres besoins.
-CHAPITRE VII : Eclairage public
 
+24
+
+730.11
+
+CHAPITRE VII : Eclairage public
 Principes et buts
 
 Art. 81 L’éclairage public des routes, places, tunnels, équipements de
@@ -1710,18 +1633,13 @@ d’énergie
 Art. 82 1 Dans tous les bâtiments chauffés ou refroidis, on relèvera la
 consommation annuelle d’énergie, par agent énergétique, pour le milieu
 de l’année suivante.
-2
+2 Sur demande,
 
-Sur demande, le propriétaire ou la collectivité de copropriétaires est
+le propriétaire ou la collectivité de copropriétaires est
 tenu de renseigner le Service des transports et de l’énergie sur la
 consommation d’énergie et sur la surface de référence énergétique du
 bâtiment ou du groupe de bâtiments (calcul de l’indice de dépense
 d’énergie) et de lui fournir les documents nécessaires.
-
-24
-
-730.11
-
 CHAPITRE IX : Voies de droit et dispositions pénales
 Voies de droit
 
@@ -1746,8 +1664,8 @@ et locataire, la procédure de contestation est régie par le droit du bail.
 Dispositions
 pénales
 
-Art. 85 1 Sera puni des arrêts ou de l’amende jusqu’à 40 000 francs,
-celui qui aura intentionnellement :
+Art. 85 1 Sous réserve du droit fédéral, sera puni de l’amende celui qui
+aura, intentionnellement ou par négligence10) :
 
 Lorsque ces décisions sont rendues dans le cadre d’une procédure
 d’octroi du permis de construire, l’opposition et le recours sont régis par
@@ -1758,6 +1676,10 @@ a) accompli, sans y être autorisé, des opérations soumises à
 autorisation;
 b) enfreint les prescriptions sur le décompte individuel des frais de
 chauffage et d’eau chaude;
+
+25
+
+730.11
 c) refusé de donner les informations demandées par le Service des
 transports et de l’énergie ou aura fourni des données inexactes;
 d) enfreint des limitations d’émissions ou ne se sera pas conformé aux
@@ -1765,17 +1687,10 @@ dispositions relatives aux assainissements;
 e) enfreint toute autre disposition de la présente ordonnance ou ne se
 sera pas conformé à une décision à lui signifiée sous la menace de la
 peine prévue au présent article.
-2
+2 La tentative et la complicité sont punissables.
+3 …11)
+4 Si l’infraction a été commise dans la gestion d’une entreprise ou dans
 
-La tentative et la complicité sont punissables.
-
-3
-
-La peine sera l’amende jusqu’à 10 000 francs au plus si l’auteur a agi
-par négligence.
-4
-
-Si l’infraction a été commise dans la gestion d’une entreprise ou dans
 l’exercice d’une activité pour un tiers, les articles 6 et 7 de la loi fédérale
 sur le droit pénal administratif9) sont applicables.
 CHAPITRE X : Dispositions finales
@@ -1784,10 +1699,6 @@ d’exécution
 
 Art. 86 Le Département de l’Environnement et de I’Equipement édicte
 les directives nécessaires à l’exécution de la présente ordonnance.
-
-25
-
-730.11
 
 Entrée en
 vigueur
@@ -1799,26 +1710,23 @@ AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 Le président : François Lachat
 Le chancelier : Sigismond Jacquod
-
 1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
 
 RS 730.0
 RS 730.01
-RS 814.318.142.1
-RS 941.231
-RSJU 730.1
-RSJU 814.01
-RSJU 175.1
-RSJU 701.1
-RS 313.0
+3) RS 814.318.142.1
+4) RS 941.231
+5) RSJU 730.1
+6) RSJU 814.01
+7) RSJU 175.1
+8) RSJU 701.1
+9) RS 313.0
+10) Nouvelle teneur selon le ch. IX de l'ordonnance du 6 mars 2007 modifiant les actes
+législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1 er janvier
+2007
+11) Abrogé par le ch. IX de l'ordonnance du 6 mars 2007 modifiant les actes législatifs
+liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
+2)
 
 26
 
@@ -1832,7 +1740,7 @@ et précisions ci-après :
 Enveloppe du bâtiment (A)
 L'enveloppe chauffée (A), permettant de déterminer le coefficient d'enveloppe (A/SRE),
 se définit ainsi :
-A = Σ(bi · Ai)
+A = Σ(bi ∙ Ai)
 A
 
 :
@@ -1904,10 +1812,8 @@ Genre d’utilisation normale
 Bâtiment administratif
 
 Genre de bâtiment
-Grands magasins, laboratoires, instituts
+Grands magasins, laboratoires, instituts de
 recherche, studios de radio et de TV, etc
-
-de
 
 Ecole
 
@@ -2029,15 +1935,15 @@ At +Ac +Ap +…
 : surface de l’élément
 : coefficient de transmission de chaleur (valeur k) de l’élément
 : désignation des éléments :
-− vitrage du toit (t)
-− châssis (c)
-− parois (p)
-− etc
+ vitrage du toit (t)
+ châssis (c)
+ parois (p)
+ etc
 
 La valeur k du toit (kt) peut se composer des strates suivantes :
-− vitrage du toit;
-− volume d’air;
-− écran thermique simple ou double
+ vitrage du toit;
+ volume d’air;
+ écran thermique simple ou double
 
 31
 
@@ -2054,8 +1960,8 @@ armatures et des pompes, pour autant que leur fonctionnement et leur durée de v
 n’en soient pas affectés.
 Règles à observer :
 
-− en fixant les conduites, on doit éviter les ponts thermiques;
-− la conductibilité thermique (valeur λ) d’un produit spécifique
+ en fixant les conduites, on doit éviter les ponts thermiques;
+ la conductibilité thermique (valeur λ) d’un produit spécifique
 doit être déterminée par un institut de contrôle reconnu en se
 référant à une température de 50°C. Le vieillissement sera pris
 en compte.
@@ -2198,9 +2104,7 @@ Epaisseurs d'isolation en [mm]
 
 100
 
-100
-
-100
+100 100
 
 0,035 ≤ λ < 0,040
 
@@ -2226,9 +2130,7 @@ Epaisseurs d'isolation en [mm]
 
 120
 
-120
-
-120
+120 120
 
 0,040 ≤ λ < 0,045
 
@@ -2254,9 +2156,7 @@ Epaisseurs d'isolation en [mm]
 
 140
 
-140
-
-160
+140 160
 
 0,045 ≤ λ < 0,050
 
@@ -2282,16 +2182,14 @@ Epaisseurs d'isolation en [mm]
 
 180
 
-180
-
-180
+180 180
 
 32
 
 730.11
 
-Tableau 4 : Coefficients de transmission de chaleur (valeur kc) maximums admissibles des
-conduites enterrées en fonction du diamètre nominal (DN)
+Tableau 4 : Coefficients de transmission de chaleur (valeur kc) maximums admissibles
+des conduites enterrées en fonction du diamètre nominal (DN)
 Diamètres nominaux DN
 20
 
@@ -2353,9 +2251,7 @@ Diamètres nominaux DN
 
 0,40
 
-.
-
-Coefficients kc pour conduites rigides [W/m K]
+Coefficients kc pour conduites rigides [W/m.K]
 0,14
 
 0,17
@@ -2373,9 +2269,8 @@ Coefficients kc pour conduites rigides [W/m K]
 0,28
 
 0,31
-.
 
-Coefficients kc pour conduites flexibles [W/m K]
+Coefficients kc pour conduites flexibles [W/m .K]
 0,16
 
 0,18
@@ -2410,27 +2305,26 @@ couverture de terre :
 
 Annexe 5
 Isolation des chauffe-eau, des accumulateurs d’eau chaude et de chaleur
-Les épaisseurs minimales des isolations des chauffe-eau, accumulateurs d’eau chaude et
-de chauffage, pour lesquels aucune exigence n’existe dans le droit fédéral, sont déterminées
-par les valeurs limites des coefficients de transmission de chaleur (valeurs k) mentionnées
-dans le tableau 1.
-Le tableau mentionne également les épaisseurs minimales des isolations dont le matériau
-isolant présente une conductibilité thermique (valeur λ) de 0,04 W/m.K et ceci pour une
-température de service maximale de 90°C.
-Tableau 5 : Coefficients de transmission de chaleur (valeurs k) maximums et épaisseurs
-minimales des isolations pour une conductibilité thermique (valeur λ) de l’isolant de
-0,04 W/m.K des chauffe-eau et des accumulateurs d’eau chaude et de chaleur
+Les épaisseurs minimales des isolations des chauffe-eau, accumulateurs d’eau chaude
+et de chauffage, pour lesquels aucune exigence n’existe dans le droit fédéral, sont
+déterminées par les valeurs limites des coefficients de transmission de chaleur (valeurs
+k) mentionnées dans le tableau 1.
+Le tableau mentionne également les épaisseurs minimales des isolations dont le
+matériau isolant présente une conductibilité thermique (valeur λ) de 0,04 W/m.K et ceci
+pour une température de service maximale de 90°C.
+Tableau 5 : Coefficients de transmission de chaleur (valeurs k) maximums et
+épaisseurs minimales des isolations pour une conductibilité thermique (valeur λ) de
+l’isolant de 0,04 W/m.K des chauffe-eau et des accumulateurs d’eau chaude et de
+chaleur
+
 Contenu du réservoir
-3
-[dm ]
+[dm3]
 
 Valeurs k
-2.
-[W/m K]
+[W/m2.K]
 
 Epaisseur de l'isolant
-.
-si λ = 0,04 [W/m K]
+si λ = 0,04 [W/m.K]
 [mm]
 
 Jusqu'à 400
@@ -2459,10 +2353,9 @@ La période de chauffage est composée des mois d’une saison de chauffage pend
 lesquels le chauffage est en service durant au moins 20 jours pour les valeurs limites
 de 12°C, selon la recommandation SIA 381/2 :
 : du 1er octobre au 30 avril
-− jusqu’à 800 m d’altitude
-er
-− au-dessus de 800 m d’altitude : du 1 octobre au 31 mai
-Une saison de chauffage représente la période de douze mois allant du 1er juillet au 30
+ jusqu’à 800 m d’altitude
+ au-dessus de 800 m d’altitude : du 1er octobre au 31 mai
+Une saison de chauffage représente la période de douze mois allant du 1 er juillet au 30
 juin de l’année suivante. C’est cette période qui prévaut pour établir les relevés annuels
 de consommation d’énergie, ainsi que le décompte individuel des frais de chauffage et
 d’eau chaude.
@@ -2516,7 +2409,7 @@ Energie utile
 Energie parvenant à l’utilisateur sous forme de chaleur, de lumière, de travail
 mécanique et d’énergie de production.
 Pouvoir calorifique inférieur
-Energie obtenue par la combustion d’un kg ou d’un m3 de combustible, sans tenir
+Energie obtenue par la combustion d’un kg ou d’un m 3 de combustible, sans tenir
 compte de la chaleur contenue dans la vapeur produite par la combustion, et qui
 s’exprime en MJ/kg ou M J/m3.
 Générateur de chaleur
@@ -2586,179 +2479,335 @@ on entend l’abaissement artificiel de la température de l’air.
 TABLE DES MATIERES
 Article
 CHAPITRE PREMIER : Dispositions générales
-Principes et buts......................................................................................................1
-Etat de la technique.................................................................................................2
-Autorité compétente ................................................................................................3
-CHAPITRE II :
+Principes et buts
+Etat de la technique
+Autorité compétente
+
+1
+2
+3
+
+CHAPITRE II : Performances requises en matière d’isolation thermique des
 bâtiments
-
-Performances requises en matière d’isolation thermique des
-
 SECTION 1 : Dispositions générales
 Principes et buts
-a) Généralités..........................................................................................................4
-b) Conception, réalisation et exploitation des bâtiments .........................................4
-c) Performances des isolants ..................................................................................4
-d) Planification et réalisation des isolations thermiques ..........................................4
-Champ d’application ................................................................................................5
-Définitions................................................................................................................6
-Justification de l’isolation thermique ........................................................................7
-Dérogations .............................................................................................................8
+a) Généralités
+b) Conception, réalisation et exploitation des bâtiments
+c) Performances des isolants
+d) Planification et réalisation des isolations thermiques
+Champ d’application
+Définitions
+Justification de l’isolation thermique
+Dérogations
+
+4
+4
+4
+4
+5
+6
+7
+8
+
 SECTION 2 : Bâtiments à construire
-Performances globales requises .............................................................................9
-Performances ponctuelles requises ......................................................................10
-Eléments de construction particuliers ....................................................................11
+Performances globales requises
+Performances ponctuelles requises
+Eléments de construction particuliers
+
+9
+10
+11
+
 SECTION 3 : Bâtiments existants transformés ou réaffectés
-Performances globales requises ...........................................................................12
-Performances ponctuelles requises ......................................................................13
+Performances globales requises
+Performances ponctuelles requises
+
+12
+13
+
 SECTION 4 : Locaux frigorifiques et de congélation
-Locaux frigorifiques et de congélation ...................................................................14
+Locaux frigorifiques et de congélation
+
+14
+
 SECTION 5 : Serres artisanales et agricoles
 Définitions
-a) Serres chaudes .................................................................................................15
-b) Serres froides....................................................................................................15
+a) Serres chaudes
+b) Serres froides
+
+15
+15
 
 39
 
 730.11
 Article
 Exigences touchant
-a) les serres chaudes ............................................................................................16
-b) les serres froides ...............................................................................................17
-CHAPITRE III :
+a) les serres chaudes
+b) les serres froides
+CHAPITRE III : Performances
+bâtiment
 
-Performances requises des installations techniques du bâtiment
+16
+17
+requises
+
+des
+
+installations
+
+techniques
+
+du
 
 SECTION 1 : Dispositions générales
-Principes et buts....................................................................................................18
-Conception, réalisation et exploitation des installations techniques du bâtiment...19
-Exploitation et entretien .........................................................................................20
-Champ d’application ..............................................................................................21
-Dérogations ...........................................................................................................22
+Principes et buts
+Conception, réalisation et exploitation des installations techniques du bâtiment
+Exploitation et entretien
+Champ d’application
+Dérogations
+
+18
+19
+20
+21
+22
+
 SECTION 2 : Production de chaleur
-Dimensionnement .................................................................................................23
-Performances ....................................................................................................2410
-Générateurs de chaleur à gaz ...........................................................................2511
-Générateurs de chaleur à bois ..............................................................................26
+Dimensionnement
+Performances
+Générateurs de chaleur à gaz
+Générateurs de chaleur à bois
 Pompes à chaleur
-a) Généralités........................................................................................................27
-b) Performances....................................................................................................27
-c) Pompes à chaleur à moteur à combustion ........................................................27
-d) Prélèvement de la chaleur à l’eau .....................................................................27
-e) Prélèvement de la chaleur au sol ......................................................................27
-f) Planification et réalisation...................................................................................27
-Couplage chaleur-force .........................................................................................28
-Instruments de surveillance...................................................................................29
+a) Généralités
+b) Performances
+c) Pompes à chaleur à moteur à combustion
+d) Prélèvement de la chaleur à l’eau
+e) Prélèvement de la chaleur au sol
+f) Planification et réalisation
+Couplage chaleur-force
+Instruments de surveillance
 Isolation thermique
-a) des conduites ....................................................................................................30
-b) des accumulateurs de chaleur ..........................................................................30
-Exceptions.............................................................................................................31
-SECTION 3 :Pertes de chaleur par les effluents gazeux des générateurs de chaleur
-à mazout et à gaz
+a) des conduites
+b) des accumulateurs de chaleur
+Exceptions
+
+23
+2410
+2511
+26
+27
+27
+27
+27
+27
+27
+28
+29
+30
+30
+31
+
+SECTION 3 : Pertes de chaleur par les effluents gazeux des générateurs de
+chaleur à mazout et à gaz
 Générateurs de chaleur dont la température du fluide caloporteur excède 110°C 32
 Générateurs de chaleur dont la température du fluide caloporteur n’excède pas
-110°C ....................................................................................................................33
+110°C
+33
 SECTION 4 : Contrôle des installations de combustion
-Généralités ............................................................................................................34
-Autorité d’application .............................................................................................35
+Généralités
+Autorité d’application
 Exécution des mesures
+
+34
+35
 
 40
 
 730.11
 Article
-a) Laboratoire des eaux.........................................................................................36
-b) Contrôleurs officiels...........................................................................................36
-c) Entreprises spécialisées....................................................................................36
-Délai d’assainissement..........................................................................................37
+a) Laboratoire des eaux
+b) Contrôleurs officiels
+c) Entreprises spécialisées
+Délai d’assainissement
+
+36
+36
+36
+37
+
 SECTION 5 : Distribution et émission de la chaleur
-Dimensionnement .................................................................................................38
-Température de départ..........................................................................................39
-Groupes séparés...................................................................................................40
-Commandes et réglages .......................................................................................41
-Isolation thermique de conduites...........................................................................42
-Instruments de surveillance...................................................................................43
+Dimensionnement
+Température de départ
+Groupes séparés
+Commandes et réglages
+Isolation thermique de conduites
+Instruments de surveillance
+
+38
+39
+40
+41
+42
+43
+
 SECTION 6 : Production et distribution d’eau chaude
-Dimensionnement .................................................................................................44
-Température de l’eau chaude................................................................................45
-Commande et réglage ...........................................................................................46
+Dimensionnement
+Température de l’eau chaude
+Commande et réglage
 Isolation thermique
-a) des conduites ....................................................................................................47
-b) des chauffe-eau et accumulateurs ....................................................................47
-SECTION 7 :Installations d’extraction d’air, de ventilation et de climatisation
-Généralités ............................................................................................................48
-Régime de l’autorisation ........................................................................................49
-Preuve du besoin ..................................................................................................50
-Exceptions.............................................................................................................51
-Récupération de chaleur .......................................................................................52
+a) des conduites
+b) des chauffe-eau et accumulateurs
+SECTION 7 :
+
+44
+45
+46
+47
+47
+
+Installations d’extraction d’air, de ventilation et de climatisation
+
+Généralités
+Régime de l’autorisation
+Preuve du besoin
+Exceptions
+Récupération de chaleur
 Exigences
-a) d’exploitation .....................................................................................................53
-b) de planification et de réalisation ........................................................................53
-Instruments de surveillance...................................................................................54
+a) d’exploitation
+b) de planification et de réalisation
+Instruments de surveillance
+
+48
+49
+50
+51
+52
+53
+53
+54
+
 SECTION 8 : Récupération de chaleur
-Principes et buts....................................................................................................55
+Principes et buts
+
+55
+
 SECTION 9 : Electricité
-Principes et buts....................................................................................................56
+Principes et buts
+
+56
+
 SECTION 10 : Chauffage électrique fixe à résistances
-Champ d’application ..............................................................................................57
-Régime de l’autorisation ........................................................................................58
+Champ d’application
+Régime de l’autorisation
+
+57
+58
 
 41
 
 730.11
 Article
 SECTION 11 : Chauffage de plein air
-Champ d’application ..............................................................................................59
-Régime de l’autorisation ........................................................................................60
+Champ d’application
+Régime de l’autorisation
+
+59
+60
+
 SECTION 12 : Rideaux à air chaud
-Champ d’application ..............................................................................................61
-Régime de l’autorisation ........................................................................................62
+Champ d’application
+Régime de l’autorisation
 CHAPITRE IV :
+
+61
+62
 
 Décompte individuel des frais de chauffage et d’eau chaude
 
 Principes et buts
-a) Mesure de la chaleur.........................................................................................63
-b) Réglage de la température des locaux..............................................................63
+a) Mesure de la chaleur
+b) Réglage de la température des locaux
 Domaine d’application
-a) Bâtiments à construire.......................................................................................64
-b) Bâtiments existants ...........................................................................................65
-c) Bâtiments existants à distribution de chauffage modifiée ..................................66
-d) Bâtiments existants à distribution d’eau chaude modifiée .................................67
-e) Bâtiments d’une surface brute de plancher de plus de 500 m2 .........................68
-f) Bâtiments aux zones d’utilisation non définies lors de l’octroi du permis de
-construire...............................................................................................................69
-Appareils d’enregistrement....................................................................................70
-Décompte ..............................................................................................................71
-Dérogations ...........................................................................................................72
+a) Bâtiments à construire
+b) Bâtiments existants
+c) Bâtiments existants à distribution de chauffage modifiée
+d) Bâtiments existants à distribution d’eau chaude modifiée
+e) Bâtiments d’une surface brute de plancher de plus de 500 m 2
+f) Bâtiments aux zones d’utilisation non définies lors de l’octroi du permis
+de construire
+Appareils d’enregistrement
+Décompte
+Dérogations
+
+63
+63
+64
+65
+66
+67
+68
+69
+70
+71
+72
+
 CHAPITRE V : Equipements sportifs et de loisirs
-Principes et buts....................................................................................................73
-Régime de l’autorisation ........................................................................................74
+Principes et buts
+Régime de l’autorisation
 Piscines chauffables
-a) Planification et réalisation..................................................................................75
-b) Piscines à ciel ouvert.........................................................................................76
-c) Piscines couvertes ............................................................................................77
+a) Planification et réalisation
+b) Piscines à ciel ouvert
+c) Piscines couvertes
+
+73
+74
+75
+76
+77
+
 CHAPITRE VI : Producteurs pour leurs propres besoins
-Principes et buts....................................................................................................78
-Communication des données de production .........................................................79
-Conditions de raccordement..................................................................................80
+Principes et buts
+Communication des données de production
+Conditions de raccordement
+
+78
+79
+80
+
 CHAPITRE VII : Eclairage public
-Principes et buts....................................................................................................81
+Principes et buts
+
+81
 
 42
 
 730.11
 Article
 CHAPITRE VIII : Communication des données énergétiques
-Relevé de la consommation d’énergie ..................................................................82
+Relevé de la consommation d’énergie
+
+82
+
 CHAPITRE IX : Voies de droit et dispositions pénales
-Voies de droit ........................................................................................................83
-Coordination ..........................................................................................................83
-Contestation des décomptes de frais de chauffage et d’eau chaude ....................84
-Dispositions pénales .............................................................................................85
+Voies de droit
+
+83
+
+Coordination
+Contestation des décomptes de frais de chauffage et d’eau chaude
+Dispositions pénales
+
+83
+84
+85
+
 CHAPITRE X : Dispositions finales
-Dispositions d’exécution ........................................................................................86
-Entrée en vigueur ..................................................................................................87
+Dispositions d’exécution
+Entrée en vigueur
+
+86
+87
 
 ANNEXE 1 : Calcul de la demande d'énergie de chauffage
 ANNEXE 2 : Catégories de bâtiments
