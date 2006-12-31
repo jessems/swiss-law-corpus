@@ -4,8 +4,8 @@ sr: "172.222.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/107"
 title: "Loi fédérale du 23 juin 2000 régissant la Caisse fédérale de pensions (Loi sur la CFP)"
 lang: "fr"
-version: "2004-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/107/20041218/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-107-20041218-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/107/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-107-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ régissant la Caisse fédérale de pensions
 172.222.0
 
 (Loi sur la CFP)
-du 23 juin 2000 (Etat le 28 décembre 2004)
+du 23 juin 2000 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 111, 113 et 173, al. 2, de la Constitution1,
@@ -55,9 +55,8 @@ d.
 des unités administratives décentralisées visées à l’art. 2, al. 3, LOGA, si les
 lois spéciales n’en disposent pas autrement;
 
-e.6 du Tribunal pénal fédéral ainsi que des commissions fédérales de recours et
-d’arbitrage visées aux art. 71a à 71c de la loi fédérale du 20 décembre 1968
-sur la procédure administrative7, y compris les juges;
+e.6 du Tribunal administratif fédéral et du Tribunal pénal fédéral, y compris des
+juges;
 
 RO 2001 707
 1
@@ -67,29 +66,24 @@ FF 1999 4809
 3
 RS 172.010
 4
-RS 171.11
+RS 171.11. Seul l’art. 8septies de cette loi est encore en vigueur. Voir actuellement la loi
+du 13 déc. 2002 sur le Parlement (RS 171.10).
 5
 RS 783.1
 6
-Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er août 2003 (RS 173.71).
-7
-RS 172.021
+Nouvelle teneur selon le ch. 13 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 1
 
 172.222.0
+f.7
 
 Personnel fédéral
 
-f.
+du Tribunal fédéral;
 
-des tribunaux fédéraux régis par la loi fédérale du 16 décembre 1943 d’organisation judiciaire8;
-
-g.
-
-des organisations affiliées au sens de l’art. 2.
-
+g.8 des organisations affiliées au sens de l’art. 2.
 2 La présente loi ne s’applique pas aux personnes élues par l’Assemblée fédérale en
 
 vertu de l’art. 168, al. 1, de la Constitution.
@@ -145,13 +139,16 @@ fixée à l’art. 8, al. 1, de la loi fédérale du 25 juin 1982 sur la prévoy
 
 la caisse, quelles parts de salaire peuvent être assurées au-delà du montant visé à
 l’al. 1 et quel plan d’assurance, séparé financièrement du plan de base conformément à l’al. 1, s’applique à ces parts de salaire.
-
+7
 8
 9
 
 2
 
-RS 173.110
+Nouvelle teneur selon le ch. 13 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. 13 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 RS 831.40
 
 Caisse fédérale de pensions
@@ -198,7 +195,8 @@ pensions lorsqu’est survenue l’incapacité de travail dont la cause est à l
 l’invalidité ont droit à une rente d’invalidité.
 4 Pour autant que l’employeur prenne en charge la totalité de leur financement, des
 
-rentes d’invalidité peuvent être accordées, dans des cas particuliers, lorsqu’une invalidité professionnelle est attestée par des examens médicaux. Le Conseil fédéral
+rentes d’invalidité peuvent être accordées, dans des cas particuliers, lorsqu’une
+invalidité professionnelle est attestée par des examens médicaux. Le Conseil fédéral
 en règle les modalités.
 5 Sur proposition de la Commission de la caisse, le Conseil fédéral fixe le montant
 
@@ -217,7 +215,7 @@ le financement intégral. L’assuré n’est pas tenu de rembourser le supplém
 
 10
 
-Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur jusqu'au 30 juin 2007
+Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur jusqu’au 30 juin 2007
 (RO 2004 5265; FF 2004 5073).
 
 3
@@ -236,7 +234,8 @@ d’adapter, ou d’adapter suffisamment, les rentes au renchérissement, le Con
 du personnel des unités administratives décentralisées sans personnalité juridique.
 Sa décision est sans effet pour les anciens employés de la Confédération qui, au
 moment de l’adaptation extraordinaire des rentes, perçoivent une rente d’une caisse
-de pensions autre que la Caisse fédérale de pensions ou sont subordonnés à un employeur autre que le Conseil fédéral.
+de pensions autre que la Caisse fédérale de pensions ou sont subordonnés à un
+employeur autre que le Conseil fédéral.
 2 Les employeurs visés à l’art. 3, let. c et d, peuvent accorder à leurs rentiers une
 
 adaptation extraordinaire au renchérissement.
@@ -250,9 +249,8 @@ Cotisations
 1 Les cotisations seront fixées de telle sorte que les prestations prévues aux art. 4 et 5
 
 puissent être financées selon les règles techniques régissant les assurances.
-2 Les cotisations périodiques destinées à financer les prestations prévues à l’art. 4, al.
-
-1, sont financées à parts égales par l’assuré et par l’employeur. Elles sont échelonnées en fonction de l’âge.
+2 Les cotisations périodiques destinées à financer les prestations prévues à l’art. 4,
+al. 1, sont financées à parts égales par l’assuré et par l’employeur. Elles sont échelonnées en fonction de l’âge.
 3 Si le gain assuré augmente alors que le taux d’occupation ne change pas, l’assuré
 
 acquitte une cotisation unique dont le montant est fixé en fonction de l’âge.
@@ -269,7 +267,7 @@ L’employeur peut verser des cotisations à des fins particulières.
 
 4
 
-Introduit par le ch. I de la LF du 17 déc. 2004, en vigueur jusqu'au 30 juin 2007
+Introduit par le ch. I de la LF du 17 déc. 2004, en vigueur jusqu’au 30 juin 2007
 (RO 2004 5265; FF 2004 5073).
 
 Caisse fédérale de pensions
@@ -386,7 +384,8 @@ les séances de la Commission de la caisse et de ses comités.
 2 Elle nomme le personnel.
 3 La direction et le personnel sont soumis à la législation sur le personnel de la
 
-Confédération. Dans le cadre de la prévoyance professionnelle, ils sont assurés auprès de la Caisse fédérale de pensions.
+Confédération. Dans le cadre de la prévoyance professionnelle, ils sont assurés
+auprès de la Caisse fédérale de pensions.
 Art. 13
 
 Responsabilité
@@ -572,7 +571,8 @@ supplément fixe;
 
 k.
 
-les cas dans lesquels des formules d’assurance particulières peuvent être arrêtées en accord avec les intéressés.
+les cas dans lesquels des formules d’assurance particulières peuvent être
+arrêtées en accord avec les intéressés.
 
 3 Le Conseil fédéral peut déléguer à la Commission de la caisse le pouvoir de régle-
 
@@ -680,7 +680,8 @@ Personnel fédéral
 
 Assurés soumis au régime transitoire des statuts antérieurs
 
-Les assurés soumis au régime transitoire des statuts en vigueur avant l’entrée en vigueur de la présente loi conservent leur statut. Le Conseil fédéral édicte les dispositions transitoires.
+Les assurés soumis au régime transitoire des statuts en vigueur avant l’entrée en
+vigueur de la présente loi conservent leur statut. Le Conseil fédéral édicte les dispositions transitoires.
 
 Section 2
 
@@ -714,10 +715,10 @@ Réserves fluctuantes
 1 La Confédération garantit les réserves pour fluctuations qui manquent à la Caisse
 
 fédérale de pensions jusqu’à ce qu’elles atteignent 10 % de la réserve mathématique
-portée au bilan d’ouverture ou de la réserve mathématique au sens de l’art. 29, al.
-3.15 Pour couvrir des coûts, elle met à contribution les employeurs proportionnellement à la réserve mathématique nécessaire compte tenu du nombre de leurs assurés
-actifs et de leurs rentiers. Si leur participation devait avoir des conséquences financières sérieuses pour certains employeurs, la Confédération pourrait renoncer à tout
-ou partie de ces contributions.
+portée au bilan d’ouverture ou de la réserve mathématique au sens de l’art. 29,
+al. 3.15 Pour couvrir des coûts, elle met à contribution les employeurs proportionnellement à la réserve mathématique nécessaire compte tenu du nombre de leurs assurés actifs et de leurs rentiers. Si leur participation devait avoir des conséquences
+financières sérieuses pour certains employeurs, la Confédération pourrait renoncer à
+tout ou partie de ces contributions.
 2 Malgré l’obligation de garantie imposée à la Confédération en vertu de l’al. 1, la
 
 Caisse fédérale de pensions peut accumuler une réserve pour fluctuations avant que
@@ -728,9 +729,9 @@ les autres réserves et provisions nécessaires ne soient constituées complète
 
 10
 
-Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur jusqu'au 30 juin 2007
+Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur jusqu’au 30 juin 2007
 (RO 2004 5265; FF 2004 5073).
-Introduit par le ch. I de la LF du 17 déc. 2004, en vigueur jusqu'au 30 juin 2007
+Introduit par le ch. I de la LF du 17 déc. 2004, en vigueur jusqu’au 30 juin 2007
 (RO 2004 5265; FF 2004 5073).
 
 Caisse fédérale de pensions
@@ -760,7 +761,8 @@ les modalités de paiement de ce découvert technique à la Caisse fédérale de
 
 4 La Confédération peut prendre en charge tout ou partie du découvert technique de
 
-certaines organisations affiliées, si le paiement a des conséquences financières sérieuses pour l’organisation concernée. Le Conseil fédéral fixe les conditions préalables et les limites de cette prise en charge.
+certaines organisations affiliées, si le paiement a des conséquences financières
+sérieuses pour l’organisation concernée. Le Conseil fédéral fixe les conditions préalables et les limites de cette prise en charge.
 5 La charge que représente pour la Confédération le paiement du découvert techni-
 
 que est portée à l’actif du bilan; elle est amortie les années suivantes par inscription
@@ -770,7 +772,8 @@ au débit du compte de pertes et profits.
 un découvert technique à charge de la Confédération. Pour couvrir des coûts, elle
 met à contribution les employeurs proportionnellement à la réserve mathématique
 nécessaire compte tenu du nombre de leurs assurés actifs et de leurs rentiers. Si leur
-participation devait avoir des conséquences financières sérieuses pour certains employeurs, la Confédération pourrait renoncer à tout ou partie de ces contributions.
+participation devait avoir des conséquences financières sérieuses pour certains
+employeurs, la Confédération pourrait renoncer à tout ou partie de ces contributions.
 
 Section 3
 
@@ -845,7 +848,9 @@ soumis aux statuts de l’ancienne caisse.
 caisse et de ceux qui n’ont plus d’employeurs.
 3 Le moment venu, il retire de l’ancienne caisse la réserve mathématique correspon-
 
-dante et la transfère à la Caisse fédérale de pensions. Lors du transfert, la valeur actuelle de chaque prestation acquise est inscrite au compte individuel de chaque assuré.
+dante et la transfère à la Caisse fédérale de pensions. Lors du transfert, la valeur
+actuelle de chaque prestation acquise est inscrite au compte individuel de chaque
+assuré.
 4 Le Conseil fédéral dissout l’ancienne caisse après la sortie de dernier employeur et
 
 du dernier assuré sans employeur au sens de l’al. 2. Avec la dissolution de cette
@@ -878,29 +883,12 @@ Abrogés
 Préambule
 ...
 Art. 36, al. 4
-...
 3. Loi du 30 avril 1997 sur l’organisation de la Poste21
 Préambule
 ...
 Art. 15, al. 1, dernière phrase
 ...
-
-18
-19
-20
-21
-
-[RO 1995 533 3705, 1999 2450 2451. RO 2004 301 art. 1]
-RS 172.221.10
-RS 611.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi
-RS 783.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi
-
-13
-
-172.222.0
 Art. 32
-
-Personnel fédéral
 
 Référendum et entrée en vigueur
 
@@ -909,8 +897,27 @@ Référendum et entrée en vigueur
 
 Date de l’entrée en vigueur: 1er mars 200122
 
+18
+19
+20
+
+21
 22
+
+[RO 1995 533 3705, 1999 2450 2451. RO 2004 301 art. 1]
+RS 172.221.10
+[RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice
+ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7,
+2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191, 2004 1633 ch. I 6 1985 annexe
+ch. II 3 2143. RO 2006 1275 art. 64]. Voir actuellement la loi du 7 octobre 2005
+(RS 611.0).
+RS 783.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+ACF du 21 fév. 2001 (RO 2001 719)
+
+13
+
+172.222.0
 
 14
 
-ACF du 21 fév. 2001 (RO 2001 719)
+Personnel fédéral
