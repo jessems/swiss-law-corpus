@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Legge del 9 ottobre 1986 sulla tariffa delle dogane (LTD)"
 short: "LTD"
 lang: "it"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20060401-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge sulla tariffa delle dogane
 632.10
 
 (LTD)
-del 9 ottobre 1986 (Stato 21 marzo 2006)
+del 9 ottobre 1986 (Stato 10 ottobre 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 28 e 29 della Costituzione federale1;
@@ -220,7 +220,8 @@ fissare le aliquote di dazio.
 può delegare questa competenza al Dipartimento federale dell’economia.17
 4 Fatto salvo l’articolo 13 capoverso 1 lettere c e d della presente legge, negli artico-
 
-li 20–22 della legge sull’agricoltura18 sono disciplinati i seguenti principi e competenze:
+li 20–22 della legge del 20 aprile 199818 sull’agricoltura sono disciplinati i seguenti
+principi e competenze:
 a.
 
 la determinazione di prezzi soglia;
@@ -255,8 +256,8 @@ della tariffa generale concernenti i prodotti agricoli.
 
 Introdotto dal n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997
 (RU 1997 2236 2237; FF 1997 II 1).
-La lista di concessioni OMC non è stata pubblicata nella Raccolta ufficiale. Un estratto in
-lingua francese (1° gen. 1996) può essere richiesto o consultato presso l’Amministrazione
+La lista di concessioni OMC non è stata pubblicata nella RU. Un estratto in lingua
+francese (1° gen. 1996) può essere richiesto o consultato presso l’Amministrazione
 federale delle dogane (Direzione generale delle dogane, Divisione principale Tariffa
 doganale, 3003 Berna, Telefax: 031/322 78 72).
 Introdotta dal n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
@@ -294,13 +295,13 @@ Art. 1324 25
 
 Applicazione temporanea di accordi e altri provvedimenti
 
-1 Il Consiglio federale riferisce due volte all’anno all’Assemblea federale, se:
+1 Il Consiglio federale riferisce annualmente all’Assemblea federale, se:26
 
 a.
 
 applica accordi a titolo provvisorio (art. 4 cpv. 1);
 
-b.26
+b.27
 
 sono adottati provvedimenti in base agli articoli 4–7 e 9a o in base alla sezione 6;
 
@@ -326,6 +327,8 @@ stati abrogati.
 25
 26
 
+27
+
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 Di detta modificazione è stato tenuto conto in tutto il presente testo.
 Originaria sez. 4.
@@ -335,6 +338,9 @@ Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 199
 Originario art. 9.
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
 (RU 1995 1826 1828; FF 1994 IV 923).
+Nuovo testo giusta il n. I 1 della LF del 24 mar. 2006 sul nuovo dispositivo normativo
+concernente il rapporto sulla politica economica esterna, in vigore dal 1° gen. 2007
+(RU 2006 4097; FF 2006 1709).
 Nuovo testo giusta il n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997
 (RU 1997 2236 2237; FF 1997 II 1).
 
@@ -344,7 +350,7 @@ Nuovo testo giusta il n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 199
 
 Tariffe doganali
 
-Sezione 827: Disposizioni finali
+Sezione 828: Disposizioni finali
 Art. 14
 
 Modificazione della tariffa generale
@@ -367,7 +373,7 @@ Modificazione e abrogazione del diritto federale vigente
 1 Il Consiglio federale adatta alla tariffa generale della presente legge le disposizioni
 
 della legislazione federale che recano voci tariffali e le mette in vigore simultaneamente alla presente legge.
-2 La legge federale del 19 giugno 195928 su la tariffa delle dogane svizzere è abro-
+2 La legge federale del 19 giugno 195929 su la tariffa delle dogane svizzere è abro-
 
 gata.
 Art. 17
@@ -377,16 +383,16 @@ Referendum e entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 198829
+Data dell’entrata in vigore: 1° gennaio 198830
 
-Disposizione finale30
+Disposizione finale31
 Il Consiglio federale è autorizzato ad adeguare la tariffa generale in seguito alla soppressione della denaturazione dei cereali panificabili nell’ambito dell’abrogazione
 della legge sui cereali.
 
-27
 28
 29
 30
+31
 
 6
 
@@ -401,23 +407,24 @@ Tariffa delle dogane – LF
 632.10
 Allegati 1 e 2
 
-Tariffa Doganale31
+Tariffa Doganale32
 
-31
+32
 
-Giusta l’art. 5 cpv. 1 della L sulle pubblicazioni ufficiali del 18 giu. 2004 (RS 170.512),
-la tariffa generale e le sue modifiche non sono pubblicate nella RU (vedi RU 1987 1876
-2311, 1988 1067, 1989 139 art. 1 1124 art. 1 2389 art. 1, 1991 1599 art. 1, 1992 1232
-art. 1, 1993 955 all. 2004 art. 1, 1994 1430 art. 1 1634 n. I 9 2785 art. 1, 1995 1829
-art. 1 4932 art. 1 e 2 5366 art. 1, 1996 3310 art. 1, 1997 2236 2632 art. 1 2633 art. 1 2831
-art. 1, 1998 1592 art. 1, 1999 314 art. 1 1514 art. 1 1709 art. 1 1727 art. 1, 2001 2091
-art. 1 2409 art. 1 cpv. 2, 2002 3643, 2003 529 art. 1, 2005 503 art. 1 e 2 5447 art. 1,
-2006 867; RS 641.51 all. n. 1, 641.61 all. 2 n. 3).
-Il testo di queste modifiche può essere consultato presso la Direzione generale delle
-dogane, 3003 Berna. Inoltre, tali modifiche, saranno rilevate nella tariffa generale
-pubblicata su internet all’indirizzo www.ezv.admin.ch.
-Le modifiche saranno pure riprese nella tariffa doganale giusta l’art. 15 cpv. 2 del
-presente testo, consultabile su Internet all’indirizzo www.tares.ch.
+Giusta l’art. 5, cpv. 1 della L sulle pubblicazioni ufficiali del 18 giu. 2004 (RS 170.512),
+la tariffa generale non è pubblicata nella RU. L’O con il testo di queste modifiche può
+essere consultata presso la Direzione generale delle dogane, 3003 Berna. Inoltre le
+modifiche sono riprese nella tariffa generale pubblicata su Internet all’indirizzo
+www.dogana.admin.ch (vedi RU 1987 1876 2311, 1988 1067, 1989 139 art. 1 1124 art. 1
+2389 art. 1, 1991 1599 art. 1, 1992 1232 art. 1, 1993 955 all. 2004 art. 1, 1994 1430 art. 1
+1634 n. I 9 2785 art. 1, 1995 1829 art. 1 4932 art. 1 e 2 5366 art. 1, 1996 3310 art. 1,
+1997 2236 2632 art. 1 2633 art. 1 2831 art. 1, 1998 1592 art. 1, 1999 314 art. 1 1514
+art. 1 1709 art. 1 1727 art. 1, 2001 2091 art. 1 2409 art. 1 cpv. 2, 2002 3643, 2003 529
+art. 1, 2005 503 art. 1 e 2 5447 art. 1, 2006 867 art. 1 - 3; RS 641.51 all. n. 1,
+641.61 all. 2 n. 3; RU 2006 2995).
+Quest’ultime saranno parimenti riprese nella tariffa doganale pubblicata in virtù
+dell’art. 15 cpv. 2 della L sulla tariffa delle dogane del 9 ott. 1986 consultabile su internet
+all’indirizzo www.tares.ch.
 
 7
 
