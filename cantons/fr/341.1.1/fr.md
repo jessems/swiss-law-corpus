@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "341.1.1"
 title: "Gesetz über die Anstalten von Bellechasse"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/27713/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/27719/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5941"
 format: "pdf"
 ---
@@ -35,10 +35,11 @@ Art. 2
 
 But
 a) Pénitencier
-1 Le pénitencier est destiné à l’exécution des peines et mesures pénales de
-sûreté, conformément aux dispositions de la législation fédérale et du
-Concordat romand sur l’exécution des peines et mesures concernant les
-adultes et les jeunes adultes dans les cantons romands et du Tessin.
+1 Le pénitencier est destiné à l’exécution des peines et mesures privatives
+de liberté, conformément aux dispositions de la législation fédérale et du
+concordat du 10 avril 2006 sur l’exécution des peines privatives de liberté
+et des mesures concernant les adultes et les jeunes adultes dans les cantons
+latins (concordat latin sur la détention pénale des adultes).
 2 Il comprend les sections d’exécution des peines et les secteurs d’activité
 nécessaires pour assurer un régime de détention de type progressif.
 3 Dans l’accomplissement des tâches qui lui sont dévolues, il veille à
@@ -48,13 +49,16 @@ assurer la réinsertion sociale et professionnelle des détenus et des internés
 
 Etablissements de Bellechasse – L
 
+Art. 3
+
 341.1.1
 
-Art. 3
 b) Foyer La Sapinière
+
 1 Le foyer La Sapinière est destiné à accueillir les personnes privées de
+
 liberté à des fins d’assistance et les personnes internées en application des
-articles 43 et 44 du code pénal suisse.
+articles 59, 60 et 64 du code pénal suisse.
 2 Le Conseil d’Etat peut affecter le foyer La Sapinière également à d’autres
 buts.
 CHAPITRE II
@@ -72,8 +76,8 @@ a) Composition et organisation
 neuf membres, soit du conseiller d’Etat-Directeur et de huit membres
 nommés par le Conseil d’Etat. Le personnel est représenté au sein de la
 commission.
-2 Le conseiller d’Etat-Directeur préside la commission. Celle-ci désigne
-son vice-président et son secrétaire.
+2 Le conseiller d’Etat-Directeur préside la commission. Celle-ci désigne son
+vice-président et son secrétaire.
 3 La commission fixe son mode de procéder. Elle peut former des souscommissions.
 4 Le directeur des Etablissements (ci-après : le directeur) assiste aux
 séances avec voix consultative.
@@ -90,6 +94,7 @@ immobilières ainsi que toute autre décision à prendre par le Conseil
 d’Etat au sujet des Etablissements ;
 b) elle approuve le règlement d’organisation et les autres règlements
 internes des Etablissements ;
+
 2
 
 Etablissements de Bellechasse – L
@@ -98,15 +103,14 @@ Etablissements de Bellechasse – L
 
 c) elle détermine périodiquement les objectifs à poursuivre dans
 l’accomplissement des tâches et la gestion des Etablissements ;
-d) elle établit le projet de budget et les comptes et adopte le rapport
-annuel d’activité et de gestion ;
-e) elle veille à une exécution des peines et des mesures de sûreté
-conforme aux dispositions légales et concordataires.
+d) elle établit le projet de budget et les comptes et adopte le rapport annuel
+d’activité et de gestion ;
+e) elle veille à une exécution des peines et des mesures de sûreté conforme
+aux dispositions légales et concordataires.
 Art. 7
 c) Séances
 La commission se réunit au moins trois fois par année. En outre, elle est
-convoquée sur décision de son président ou à la demande de trois
-membres.
+convoquée sur décision de son président ou à la demande de trois membres.
 Art. 8
 
 Direction
@@ -116,9 +120,12 @@ chefs de division.
 2 Le directeur consulte le directeur adjoint et les chefs de division pour
 toutes les affaires importantes.
 Art. 9
+
 b) Attributions du directeur
+
 1 Le directeur dirige et administre les Etablissements.
 2 Il a en particulier les attributions suivantes :
+
 a) il règle l’organisation interne et le fonctionnement des Etablissements
 et édicte les règlements et les instructions nécessaires à cet effet ;
 b) il représente les Etablissements ;
@@ -128,22 +135,27 @@ et prépare les comptes ;
 e) il élabore le rapport annuel d’activité et de gestion ;
 f) il assure le maintien de l’ordre et de la sécurité ainsi que le traitement
 correct des détenus et des internés.
+CHAPITRE III
+Personnel
+Art. 10
+
+Statut
+
+Le statut du personnel des Etablissements est régi par la législation sur le
+personnel de l’Etat, sous réserve des dispositions qui suivent.
 
 3
 
 Etablissements de Bellechasse – L
 
+Art. 11
+
 341.1.1
 
-CHAPITRE III
-Personnel
-Art. 10
-Statut
-Le statut du personnel des Etablissements est régi par la législation sur le
-personnel de l’Etat, sous réserve des dispositions qui suivent.
-Art. 11
 Catégories de personnel
+
 1 Le personnel des Etablissements comprend :
+
 a) les membres de la direction ;
 b) le personnel surveillant (ci-après : les surveillants) ;
 c) le personnel chargé de tâches sociales, médicales ou de formation ;
@@ -159,8 +171,8 @@ Tâches spécifiques des surveillants
 
 de la sécurité et de la discipline sur le territoire des Etablissements. Ils
 revêtent à cet effet la qualité d’agents de la force publique.
-2 Ils sont chargés de l’encadrement des détenus et des internés et assurent
-le fonctionnement des divers secteurs d’activité des Etablissements.
+2 Ils sont chargés de l’encadrement des détenus et des internés et assurent le
+fonctionnement des divers secteurs d’activité des Etablissements.
 Art. 13
 
 Condition d’engagement et formation
@@ -177,43 +189,51 @@ Prestation de serment
 1 Le personnel des Etablissements est assermenté.
 2 Le directeur prête serment devant le Conseil d’Etat.
 
+Art. 15
+
+Devoirs de service
+
+Le personnel des Etablissements remplit sa mission avec courage,
+impartialité et discipline. Tout en étant ferme, il fait preuve de politesse et
+d’humanité.
+Art. 16
+
+Disponibilité hors service
+
+En cas de nécessité, le personnel des Etablissements peut être engagé
+pendant un congé ou, exceptionnellement, pendant les vacances.
+Art. 17
+
+Habillement, équipement et armement
+
+1 Les surveillants portent un uniforme ou un habit de service. Ils peuvent
+
+être armés pour les besoins du service.
 4
 
 Etablissements de Bellechasse – L
 
 341.1.1
 
-Art. 15
-Devoirs de service
-Le personnel des Etablissements remplit sa mission avec courage,
-impartialité et discipline. Tout en étant ferme, il fait preuve de politesse et
-d’humanité.
-Art. 16
-Disponibilité hors service
-En cas de nécessité, le personnel des Etablissements peut être engagé
-pendant un congé ou, exceptionnellement, pendant les vacances.
-Art. 17
-Habillement, équipement et armement
-1 Les surveillants portent un uniforme ou un habit de service. Ils peuvent
-être armés pour les besoins du service.
 2 Le Conseil d’Etat édicte les dispositions nécessaires sur l’habillement,
+
 l’équipement et l’armement.
 Art. 18
+
 Légitimation
+
 Les membres du personnel des Etablissements sont munis d’une carte de
 légitimation qu’ils présentent à la demande de tiers.
 Art. 19
+
 Retraite
+
 Le Conseil d’Etat fixe l’âge de la retraite du personnel des Etablissements.
 Art. 20
-
 Pouvoir disciplinaire du directeur
-
 1 Le directeur est compétent pour prononcer, à l’encontre du personnel des
-
 Etablissements, les sanctions du blâme et de l’amende.
 2 La procédure devant le directeur est orale ; le prononcé disciplinaire est
-
 confirmé par écrit, avec indication des motifs et des voies de droit. Il n’y a
 ni mémoire justificatif ni complément d’enquête.
 3 La décision du directeur peut, dans les trente jours, faire l’objet d’un
@@ -227,29 +247,33 @@ commission administrative.
 administrative, après consultation du personnel des Etablissements.
 1
 
+Art. 22
+
+Information du personnel
+
+Le directeur veille à ce que le personnel des Etablissements soit
+régulièrement informé sur la marche des Etablissements, en particulier sur
+les questions ayant trait à l’organisation du travail et aux rapports de
+service des collaborateurs.
+Art. 23
+
+Assistance juridique
+
+...
+
 5
 
 Etablissements de Bellechasse – L
 
 341.1.1
 
-Art. 22
-Information du personnel
-Le directeur veille à ce que le personnel des Etablissements soit
-régulièrement informé sur la marche des Etablissements, en particulier sur
-les questions ayant trait à l’organisation du travail et aux rapports de
-service des collaborateurs.
-Art. 23
-...
-
-Assistance juridique
-
 CHAPITRE IV
 Mesures de contrainte
 Art. 24
 Principes
 1 Le personnel des Etablissements peut prendre, à l’encontre des détenus,
-des internés ou de tiers, des mesures de contrainte, pour autant que cellesci soient exigées par les circonstances.
+des internés ou de tiers, des mesures de contrainte, pour autant que celles-ci
+soient exigées par les circonstances.
 2 Le directeur doit être avisé au plus vite de toute mesure prise à l’encontre
 de tiers. Il en va de même en cas de recours à la contrainte physique ou à
 l’usage des armes à l’égard des détenus et des internés.
@@ -261,7 +285,6 @@ Limitations
 
 et être appliquées sans rigueur inutile.
 2 Elles ne peuvent être prises que sur le territoire des Etablissements, sauf
-
 en cas d’évasion ou d’accompagnement de détenus ou d’internés.
 Art. 26
 Droit complémentaire
@@ -273,13 +296,6 @@ régies par les dispositions de la loi sur la Police cantonale, applicables par
 analogie.
 3 Toutefois, la compétence en matière de plainte et la procédure y relative
 sont régies par les articles 33 et 34.
-
-6
-
-Etablissements de Bellechasse – L
-
-341.1.1
-
 CHAPITRE V
 Détenus et internés
 Art. 27
@@ -293,11 +309,20 @@ aux dispositions légales, aux règlements et aux instructions ainsi qu’aux
 ordres du personnel des Etablissements.
 3 Ils doivent participer aux activités organisées dans le cadre de l’exécution
 des peines et des mesures et contribuer ainsi à atteindre les buts recherchés
+6
+
+Etablissements de Bellechasse – L
+
+341.1.1
+
 par la privation de liberté. Un soutien adéquat est offert aux intéressés dans
 le but de favoriser leur retour à la vie libre.
 Art. 28
+
 b) Exercice
+
 1 Les détenus et les internés doivent exercer leurs droits et exécuter leurs
+
 obligations selon les règles de la bonne foi.
 2 L’exercice de leurs droits ne peut être limité que si et dans la mesure où
 les buts de la privation de liberté, la vie en commun, l’ordre ou la sécurité
@@ -315,32 +340,35 @@ passible d’une sanction disciplinaire.
 Art. 30
 b) Sanctions
 1 Les sanctions suivantes peuvent être prononcées :
-a) le blâme ;
+a) l’avertissement ;
 b) l’imposition de restrictions définies dans le règlement des détenus et
 des internés ;
-c) l’isolement en cellule avec ou sans travail ;
-d) la rétrogradation à un régime antérieur ;
-
-7
-
-Etablissements de Bellechasse – L
-
-341.1.1
-
+c) l’amende ;
+d) l’isolement en cellule avec ou sans travail ;
 e) les arrêts en cellule forte jusqu’à trente jours.
 2 Les actes graves, notamment l’introduction et la détention d’armes et de
 drogues dans les Etablissements, ainsi que la tentative de tels actes sont
 punis d’arrêts en cellule forte.
 3 Les sanctions disciplinaires peuvent être cumulées.
 Art. 31
+
 c) Compétence et procédure
-1 Le directeur ou, en son absence, son remplaçant est compétent pour
+
+1 Le
+
+directeur ou, en son absence, son remplaçant est compétent pour
 prononcer les sanctions.
 2 La Direction dont relèvent les Etablissements 1) est seule compétente pour
 infliger les arrêts en cellule forte d’une durée supérieure à dix jours.
 3 Les sanctions d’arrêts en cellule forte sont notifiées par écrit. Les autres
 sanctions disciplinaires sont notifiées verbalement ; elles sont confirmées
 par écrit si l’intéressé en fait la demande dans les cinq jours.
+7
+
+Etablissements de Bellechasse – L
+
+341.1.1
+
 1) Actuellement : Direction de la sécurité et de la justice.
 
 Art. 32
@@ -350,8 +378,11 @@ a) Entretiens
 Tout détenu ou interné a le droit de s’entretenir avec le directeur, son
 remplaçant ou une délégation de la commission.
 Art. 33
+
 b) Plaintes
+
 1 Chacun a le droit de formuler des plaintes soit contre une personne au
+
 service des Etablissements, soit contre des détenus et des internés.
 2 Les plaintes doivent être adressées au directeur, dans les dix jours dès la
 connaissance du comportement incriminé.
@@ -366,38 +397,45 @@ c) Recours
 
 dont relèvent les Etablissements.
 2 Le code de procédure et de juridiction administrative s’applique pour le
-
 surplus. Toutefois, le recours n’a pas d’effet suspensif, et le motif
 d’inopportunité ne peut être soulevé.
 3 La commission est informée du recours et de la décision rendue par la
 Direction dont relèvent les Etablissements.
-8
-
-Etablissements de Bellechasse – L
-
-341.1.1
-
 Art. 35
+
 Droit complémentaire
-1 Le Conseil d’Etat fixe les dispositions complémentaires concernant le
+
+1 Le
+
+Conseil d’Etat fixe les dispositions complémentaires concernant le
 statut des détenus et des internés.
 2 En particulier :
 a) il détermine les droits et les devoirs particuliers des détenus et des
 internés ;
 b) il précise le droit disciplinaire ;
 c) il règle la procédure applicable aux entretiens et aux plaintes.
+
+8
+
+Etablissements de Bellechasse – L
+
+341.1.1
+
 CHAPITRE VI
 Gestion financière
 Art. 36
 En général
-1 Le statut financier des Etablissements est régi par les dispositions de la
-loi sur les finances de l’Etat.
+1 Le statut financier des Etablissements est régi par les dispositions de la loi
+sur les finances de l’Etat.
 2 Toutefois, le Conseil d’Etat peut, dans le cadre d’un mandat de
 prestations, attribuer aux Etablissements une autonomie de gestion
 comportant des dérogations à ces dispositions.
 Art. 37
+
 Ressources financières propres
+
 1 Les ressources financières propres des Etablissements sont :
+
 a) les pensions encaissées conformément aux dispositions légales et
 réglementaires ;
 b) le produit des exploitations et des ateliers ;
@@ -407,23 +445,20 @@ e) les subventions fédérales ;
 f) le produit des émoluments et des amendes disciplinaires ;
 g) les dons et les legs.
 2 Le Conseil d’Etat arrête le prix de pension des détenus et des internés.
-
-9
-
-Etablissements de Bellechasse – L
-
-341.1.1
-
 CHAPITRE VII
 Dispositions finales
 Art. 38
+
 Abrogation
+
 La loi organique du 10 février 1933 concernant les Etablissements de
 Bellechasse (RSF 341.1.1) est abrogée.
 Art. 39
+
 Entrée en vigueur
+
 1 Le Conseil d’Etat est chargé de l’exécution de la présente loi.
 2 Il fixe la date de son entrée en vigueur. 1)
 1) Date d’entrée en vigueur : 1er mars 1997 (ACE 28.1.1997).
 
-10
+9
