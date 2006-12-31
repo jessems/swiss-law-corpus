@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "430.000"
 title: "Gesetz über die Berufsbildung im Kanton Graubünden"
 lang: "rm"
-version: "2004-08-15"
-source: "https://www.lexfind.ch/tolv/46745/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/46747/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8788"
 format: "pdf"
 ---
@@ -155,9 +155,9 @@ Art.
 Cussegliaziun professiunala
 7
 
-Purtaders
+Instituziun responsabla
 
-Il purtader da la cussegliaziun professiunala publica è il chantun.
+L'instituziun ch'è responsabla per da la cussegliaziun professiunala publica è il chantun.
 Art.
 
 8 13
@@ -188,7 +188,7 @@ Art.
 Instituziuns per midar da la scola populara a la furmaziun professiunala
 13 18
 
-Instituziuns per la scolaziun preprofessiunala, purtaders
+Instituziuns per la scolaziun preprofessiunala, instituziuns responsablas
 
 1 Il chantun po promover cun contribuziuns instituziuns per la scolaziun preprofessiunala sco classas da tscherna da
 
@@ -235,7 +235,7 @@ dals inspecturs da scola;
 
 6.
 
-da l'organ da surveglianza dals purtaders da scola.
+da l'organ da surveglianza da las instituziuns ch'èn responsablas per la scola.
 
 4 Il servetsch medicinal da scola vegn fatg tenor las directivas da la confederaziun e dal chantun.
 5 Il chantun po renconuscher instituziuns per la scolaziun preprofessiunala tenor l'alinea 1, sche las cundiziuns da basa
@@ -248,11 +248,11 @@ relaschadas da la regenza èn ademplidas.
 l'autezza dad 85 pertschient dals custs imputabels e da las tariffas maximalmain imputablas. La regenza po reducir la
 tariffa da contribuziun annualmain per maximalmain 2 puncts procentuals, totalmain per maximalmain 4 puncts
 procentuals. Ils artitgels 51bis, 51ter e 51quater vegnan applitgads confurm al senn. Ils custs che na vegnan betg cuvrids
-da contribuziuns federalas e chantunalas, da daners da scola sco er d'ulteriuras entradas, exceptuà pajaments
-facultativs da terzas persunas, vegnan repartids sin las vischnancas tenor il dumber d'abitants e resguardond lur forza
-finanziala. En quest connex dastga importar la tariffa per abitant da las vischnancas da la forza finanziala 1 maximalmain
-il traidubel da la tariffa da la gruppa da forza finanziala 5. Ils detagls regla la regenza. Ils daners da scola maximals
-fixescha la regenza suenter avair consultà ils purtaders da scola.
+da contribuziuns federalas e chantunalas, da daners da scola sco er d'ulteriuras entradas, exceptà pajaments facultativs
+da terzas persunas, vegnan repartids sin las vischnancas tenor il dumber d'abitants e resguardond lur forza finanziala.
+En quest connex dastga importar la tariffa per abitant da las vischnancas da la forza finanziala 1 maximalmain il traidubel
+da la tariffa da la gruppa da forza finanziala 5. Ils detagls regla la regenza. Ils daners da scola maximals fixescha la
+regenza suenter avair consultà las instituziuns ch'èn responsablas per la scola.
 15 21
 
 Art.
@@ -301,9 +301,9 @@ irreproschabla dals curs.
 3 Il chantun porta ils custs dals curs per patruns d'emprendissadi suenter avair deducì la contribuziun federala ed ina
 
 contribuziun dals participants, che vegn fixada da la regenza. 23
-4 Per ils curs mettan ils purtaders da scolas professiunalas sche pussaivel a disposiziun gratuitamain las localitads
+4 Per ils curs mettan las instituziuns ch'èn responsablas per las scolas professiunalas sche pussaivel a disposiziun
 
-d'instrucziun.
+gratuitamain las localitads d'instrucziun.
 Art.
 
 18
@@ -331,7 +331,8 @@ Curs introductivs
 
 26 Ils curs introductivs ston sche pussaivel vegnir manads tras en las localitads da scolas professiunalas existentas. In
 
-tschains da locaziun dastga vegnir pretendì mo en il rom da las atgnas prestaziuns furnidas dals purtaders da las scolas.
+tschains da locaziun dastga vegnir pretendì mo en il rom da las atgnas prestaziuns furnidas da las instituziuns ch'èn
+responsablas per las scolas.
 3 Sch'i n'exista nagina federaziun per ina professiun, procura l'uffizi en collavuraziun cun ils patruns d'emprendissadi per
 
 la frequentaziun da curs introductivs.
@@ -454,7 +455,7 @@ Organisaziun
 
 1 Il departament procura ch'ils emprendists ed ils absolvents d'in emprendissadi scursanì da manaschis sin il territori dal
 
-chantun Grischun hajan l'occasiun da frequentar l'instrucziun obligatoria. En cas ch'il basegn è cumprovà e sche
+chantun Grischun hajan l'occasiun da frequentar l'instrucziun obligatorica. En cas ch'il basegn è cumprovà e sche
 pussaivel èsi da dar l'occasiun ad emprendists talentads e lavurus da pudair frequentar la scola media professiunala, ad
 emprendists lavurus da pudair frequentar roms facultativs ed ad emprendists main talentads da pudair frequentar curs
 da sustegn. Il dretg da frequentar l'instrucziun han er repetents che n'han betg reussì l'examen final d'emprendissadi e
@@ -463,11 +464,11 @@ d'emprendissadi.
 2 Las vischnancas politicas pon – sche necessari – vegnir obligadas d'endrizzar, da manar e da mantegnair scolas
 
 professiunalas.
-3 La regenza renconuscha scolas professiunalas da mastergn. Ils purtaders èn vischnancas, corporaziuns da
+3 La regenza renconuscha scolas professiunalas da mastergn. Las instituziuns responsablas èn vischnancas,
 
-vischnancas u organisaziuns professiunalas.
-34 La regenza renconuscha scolas professiunalas commerzialas. Sco purtaders valan las secziuns da la societad
-svizra d'emploiads da commerzi, las vischnancas u las corporaziuns da vischnancas.
+corporaziuns da vischnancas u organisaziuns professiunalas.
+34 La regenza renconuscha scolas professiunalas commerzialas. Sco instituziuns responsablas valan las secziuns da
+la societad svizra d'emploiads da commerzi, las vischnancas u las corporaziuns da vischnancas.
 4
 
 Art.
@@ -508,13 +509,13 @@ Art.
 
 Daners da scola, meds d'instrucziun
 
-1 L'instrucziun obligatoria a las scolas professiunalas, la frequentaziun da la scola media professiunala, dals roms
+1 L'instrucziun obligatorica a las scolas professiunalas, la frequentaziun da la scola media professiunala, dals roms
 
 facultativs e dals curs da sustegn è gratuita per tut ils emprendists cun lieu d'emprendissadi en il chantun sco er per
 repetents.
 2 Ils custs per meds d'instrucziun e per il material da scola persunal van a donn e cust da l'emprendist, uschenavant
 
-ch'els na vegnan betg surpigliads dal patrun d'emprendissadi u dals purtaders da scola.
+ch'els na vegnan betg surpigliads dal patrun d'emprendissadi u da las instituziuns ch'èn responsablas per la scola.
 3 Dals scolars po vegnir incassada ina cauziun ed ina contribuziun per material.
 
 Art.
@@ -523,20 +524,36 @@ Art.
 
 Reglament da scola, urden disciplinar e da scola, cussegl da scola
 
-1 Ils purtaders da las scolas professiunalas relaschan in reglament che regla l'elecziun dal cussegl da scola e
+1 Las instituziuns ch'èn responsablas per las scolas professiunalas relaschan in reglament che regla l'elecziun dal
 
-l'organisaziun dal manaschi da scola. Els relaschan in urden disciplinar ed in urden da scola. Il reglament sco er l'urden
-disciplinar e l'urden da scola èn suttamess a l'approvaziun dal departament.
+cussegl da scola e l'organisaziun dal manaschi da scola. Els relaschan in urden disciplinar ed in urden da scola. Il
+reglament sco er l'urden disciplinar e l'urden da scola èn suttamess a l'approvaziun dal departament.
 2
 
 40 Il cussegl da scola elegia las persunas d'instrucziun e la direcziun da la scola e fixescha lur salarisaziuns. En il rom
 
 da sia incumbensa legala d'instrucziun è el responsabel che la scola vegnia manada confurm a l'urden. Las vischnancas
 da scola, ils patruns ed ils lavurants sco er l'uffizi han il dretg d'ina represchentanza adequata en il cussegl da scola.
-3 Prescripziuns dals purtaders da scola che obligheschan las persunas d'instrucziun e la direcziun da la scola da sa
+3 Prescripziuns da las instituziuns ch'èn responsablas per la scola che obligheschan las persunas d'instrucziun e la
 
-domiciliar en ina tscherta vischnanca u che prevesan en quest connex differentas tariffas da salarisaziun e supplements,
-èn inadmissiblas.
+direcziun da la scola da sa domiciliar en ina tscherta vischnanca u che prevesan en quest connex differentas tariffas da
+salarisaziun e supplements, èn inadmissiblas.
+34bis 41
+
+Art.
+
+Retratga da la permissiun d'instruir
+
+1 Il departament po retrair la permissiun d'instruir e remartgar la retratga en il diplom d'instrucziun, sche la qualificaziun
+
+per instruir manca. Sche las relaziuns sa midan essenzialmain, po il departament revocar la retratga ed emetter per la
+persuna pertutgada in diplom d'instrucziun senza remartga.
+2 Il departament po communitgar la retratga e la reconcessiun da la permissiun d'instruir a las autoritads ch'engaschan
+
+persunas d'instrucziun entaifer il chantun ed annunziar quai al post ch'è incumbensà da manar ina glista naziunala
+davart persunas d'instrucziun senza permissiun d'instruir.
+3 … 42
+
 Art.
 
 35
@@ -547,7 +564,7 @@ Perfecziunament da las persunas d'instrucziun
 
 persunas d'instrucziun da las scolas professiunalas, dals curs introductivs e dals lavuratoris d'emprendissadi u promover
 la frequentaziun da curs che vegnan manads tras d'auters uffizis u d'autras organisaziuns.
-2 Il departament po declerar la participaziun a curs da perfecziunament sco obligatoria.
+2 Il departament po declerar la participaziun a curs da perfecziunament sco obligatorica.
 
 Art.
 
@@ -571,7 +588,7 @@ Realisaziun, repartiziun dals custs
 da las cumissiuns d'examen cumpetentas per ils singuls circuls d'examen, e quai sut la surveglianza dal departament.
 2
 
-41 Davart l'organisaziun e la realisaziun dals examens finals d'emprendissadi relascha la regenza ils reglaments
+43 Davart l'organisaziun e la realisaziun dals examens finals d'emprendissadi relascha la regenza ils reglaments
 
 necessaris.
 3 Suenter la deducziun da la contribuziun federala van ils custs restants dals examens finals d'emprendissadi a donn e
@@ -593,7 +610,7 @@ talas localitads mancan, vegnan quests examens fatgs per regla – en enclegient
 – en lur lavuratoris ed en lur manaschis.
 Art.
 
-39 42
+39 44
 
 Admissiun a l'examen, dispensaziun
 
@@ -618,7 +635,6 @@ Art.
 Gratuitadad
 
 1 Per ils emprendists cun lieu d'emprendissadi en il chantun Grischun èn ils examens gratuits.
-
 2 Als candidats senza emprendissadi metta l'uffizi a quint ils custs da l'examen.
 3 Ils custs da l'examen per candidats da scolas privatas renconuschidas van a donn e cust da la scola correspundenta.
 
@@ -657,7 +673,7 @@ Art.
 
 Emprendissadi scursanì
 
-43 Il contract per in emprendissadi scursanì sto vegnir inoltrà a l'uffizi per l'approvaziun ensemen cun il program da
+45 Il contract per in emprendissadi scursanì sto vegnir inoltrà a l'uffizi per l'approvaziun ensemen cun il program da
 
 scolaziun.
 2 L'uffizi sa persvada davart la concepziun ed il decurs da l'emprendissadi scursanì. El examinescha la pussaivladad,
@@ -674,44 +690,42 @@ d'emprendissadi scursanì vegnia resguardà en cas ch'in emprendissadi ordinari 
 5 Las prescripziuns davart la relaziun d'emprendissadi e davart la scolaziun professiunala valan confurm al senn per la
 
 relaziun d'emprendissadi scursanì.
+46 Absolvents d'in emprendissadi scursanì che han lavurà en lur professiun oriunda suenter la finiziun da
+l'emprendissadi scursanì pon absolver l'examen final pratic. Els survegnan in attestat chantunal.
 6
 
-44 Absolvents d'in emprendissadi scursanì che han lavurà en lur professiun oriunda suenter la finiziun da
-
-l'emprendissadi scursanì pon absolver l'examen final pratic. Els survegnan in attestat chantunal.
-
-3. 45
+3. 47
 
 scola professiunala d'hotellaria dal Grischun
 
 Art.
 
-44bis 46
+44bis 48
 
 Scola professiunala d'hotellaria dal Grischun
 
 1 Il chantun po renconuscher la scola professiunala d'hotellaria dal Grischun sco scolaziun professiunala da basa e
 
-sustegnair ella cun contribuziuns, sch'in dretg da cundecisiun adequat al vegn concedì. Ils purtaders na dastgan betg
-persequitar in intent da gudogn.
-47 A las scolas renconuschidas paja il chantun 55 pertschient dals custs renconuschids e da las tariffas maximalmain
+sustegnair ella cun contribuziuns, sch'in dretg da cundecisiun adequat al vegn concedì. Las instituziuns responsablas na
+dastgan betg persequitar in intent da gudogn.
+2
+
+49 A las scolas renconuschidas paja il chantun 55 pertschient dals custs renconuschids e da las tariffas maximalmain
+
 imputablas. La regenza po reducir questa tariffa da contribuziun annualmain per maximalmain 2 puncts procentuals,
 totalmain per maximalmain 4 puncts procentuals. Ils artitgels 51bis, 51ter, 51quater e 51quinquies alinea 4 vegnan
 applitgads confurm al senn. Il chantun po surpigliar supplementarmain ina part dals daners da scola.
-2
-
-3 Ils purtaders da scola pajan ina contribuziun da 10 pertschient dals custs da gestiun.
+3 Las instituziuns ch'èn responsablas per la scola pajan ina contribuziun da 10 pertschient dals custs da gestiun.
 4 La regenza relascha las prescripziuns da scolaziun e d'examinaziun. Ella fixescha il dumber minimal da scolars per
 
-classa e determinescha ils daners da scola suenter avair consultà ils purtaders da scola. Ella po relaschar ulteriuras
-disposiziuns executivas.
+classa e determinescha ils daners da scola suenter avair consultà las instituziuns ch'èn responsablas per la scola. Ella
+po relaschar ulteriuras disposiziuns executivas.
 5 Las disposiziuns tenor l'artitgel 31 alinea 2, l'artitgel 32, l'artitgel 36, l'artitgel 48, l'artitgel 49, l'artitgel 52bis e l'artitgel 53
 
 che valan per las scolas professiunalas vegnan applitgadas confurm al senn.
-
 Art.
 
-44ter 48
+44ter 50
 
 Diploms e titels
 
@@ -719,19 +733,19 @@ Diploms e titels
 
 renconuscha quest diplom, sche la scolaziun correspunda a las prescripziuns da scolaziun e d'examinaziun relaschadas
 dal chantun.
-2 Il diplom renconuschì dat il dretg da purtar in titel. La regenza fixescha il titel suenter avair consultà ils purtaders da
+2 Il diplom renconuschì dat il dretg da purtar in titel. La regenza fixescha il titel suenter avair consultà las instituziuns
 
-scola.
+ch'èn responsablas per la scola.
 VI.
 Art.
 1
 
 Furmaziun supplementara professiunala
-45 49
+45 51
 
 Promoziun
 
-50 Cun dar contribuziuns po il chantun promover ils curs e las occurrenzas manads tras da scolas professiunalas, da
+52 Cun dar contribuziuns po il chantun promover ils curs e las occurrenzas manads tras da scolas professiunalas, da
 
 scolas d'economia da chasa e da puras, da lavuratoris d'emprendissadi, da scolas spezialisadas, da federaziuns
 professiunalas e d'autras organisaziuns per la furmaziun supplementara dals emprendists, dals absolvents d'in
@@ -739,7 +753,7 @@ emprendissadi scursanì, da lavurants cun in emprendissadi absolvì e da lavuran
 absolvì.
 2
 
-51 El sustegna plinavant la rescolaziun sco er curs da preparaziun per examens professiunals, examens professiunals
+53 El sustegna plinavant la rescolaziun sco er curs da preparaziun per examens professiunals, examens professiunals
 
 superiurs sco er curs da preparaziun per ils examens d'admissiun a scolas tecnicas e ad autras scolas professiunalas
 superiuras.
@@ -747,23 +761,23 @@ superiuras.
 4 Las disposiziuns davart l'instrucziun professiunala valan confurm al senn.
 
 Art.
+1
 
-46 52
+46 54
 
 Scolas professiunalas superiuras, participaziun
 
-53 Cun contribuziuns po il chantun renconuscher e sustegnair l'installaziun e la direcziun da scolas tecnicas e d'autras
+55 Cun contribuziuns po il chantun renconuscher e sustegnair l'installaziun e la direcziun da scolas tecnicas e d'autras
+
 scolas professiunalas superiuras sin territori chantunal, sch'el survegn in dretg da cundecisiun adequat e l'invista dal
 quint annual.
-1
-
 2 Il chantun po pajar contribuziuns a la direcziun da scolas extrachantunalas tenor l'alinea 1.
-3 Il chantun po sa participar a scolas tenor l'alinea 1. En cas ch'il chantun sa participescha sco conpurtader restan las
+3 Il chantun po sa participar a scolas tenor l'alinea 1. En cas ch'il chantun sa participescha sco instituziun
 
-cumpetenzas finanzialas resalvadas tenor la constituziun chantunala.
+conresponsabla restan las cumpetenzas finanzialas resalvadas tenor la constituziun chantunala.
 Art.
 
-46bis 54
+46bis 56
 
 Scolas autas professiunalas, participaziun
 
@@ -779,7 +793,7 @@ il rom dals meds mess a disposiziun annualmain en il preventiv.
 superiuras vegnan applitgadas confurm al senn.
 Art.
 
-46ter 55
+46ter 57
 
 Maturitad professiunala/ renconuschientscha publica dals diploms
 
@@ -810,11 +824,11 @@ instituziuns da scolaziun preprofessiunala.
 Art.
 1
 
-49 56
+49 58
 
 Contribuziuns da construcziun, locaziun
 
-57 Las contribuziuns dal chantun a la construcziun nova, a la midada, a l'engrondiment sco er a las installaziuns ch'èn
+59 Las contribuziuns dal chantun a la construcziun nova, a la midada, a l'engrondiment sco er a las installaziuns ch'èn
 
 colliadas cun quai d'instituziuns per la scolaziun preprofessiunala, da scolas professiunalas, da scolas tecnicas, d'autras
 scolas professiunalas superiuras, da lavuratoris d'emprendissadi sco er da localitads per la realisaziun da curs importan
@@ -831,7 +845,7 @@ edifizis.
 
 Art.
 
-50 58
+50 60
 
 Autras contribuziuns
 
@@ -846,7 +860,7 @@ a la realisaziun da curs professiunals en il chantun;
 
 3.
 
-a l'organisaziun da classas professiunalas obligatorias extrachantunalas ed a curs professiunals obligatoris
+a l'organisaziun da classas professiunalas obligatoricas extrachantunalas ed a curs professiunals obligatoris
 extrachantunals;
 
 4.
@@ -855,11 +869,11 @@ a la realisaziun da curs introductivs renconuschids;
 
 5.
 
-... 59
+... 61
 
 6.
 
-... 60
+... 62
 
 7.
 
@@ -869,24 +883,24 @@ a la realisaziun d'examens intermediars;
 
 al manaschi da lavuratoris d'emprendissadi;
 
-9. 61
+9. 63
 
 a la realisaziun da curs da rescolaziun e da preparaziun per examens professiunals, examens professiunals
 superiurs ed examens d'admissiun per scolas tecnicas ed autras scolas professiunalas superiuras;
 
 10.
 
-... 62
+... 64
 
-11. 63 al manaschi da scolas tecnicas e d'autras scolas professiunalas superiuras;
+11. 65 al manaschi da scolas tecnicas e d'autras scolas professiunalas superiuras;
 12.
 
-64 al manaschi da classas da tscherna da professiun, da classas da l'onn da lavur pratica, da classas d'economia
+66 al manaschi da classas da tscherna da professiun, da classas da l'onn da lavur pratica, da classas d'economia
 
 da chasa, da curs da tegnairchasa e d'instituziuns sumegliantas tenor l'artitgel 14 alinea 6;
 13.
 
-65 al manaschi da chasas d'emprendists e da dimoras d'instituziuns per la scolaziun preprofessiunala e da scolas
+67 al manaschi da chasas d'emprendists e da dimoras d'instituziuns per la scolaziun preprofessiunala e da scolas
 
 d'economia da chasa e da puras, che vegnan manadas sin ina basa d'utilitad publica;
 14.
@@ -901,7 +915,7 @@ Art.
 
 Tariffas da contribuziun
 
-66 I valan las suandantas tariffas da contribuziun:
+68 I valan las suandantas tariffas da contribuziun:
 
 65
 
@@ -921,34 +935,34 @@ pertschient al manaschi da lavuratoris d'emprendissadi ed a la realisaziun da cu
 40
 
 pertschient al manaschi da classas professiunalas interchantunalas, per l'organisaziun da classas professiunalas
-obligatorias extrachantunalas e da curs professiunals obligatoris extrachantunals, per la realisaziun da curs
-
+obligatoricas extrachantunalas e da curs professiunals obligatoris extrachantunals, per la realisaziun da curs
 professiunals en il chantun, da curs da rescolaziun, d'examens intermediars sco er da curs da furmaziun
-supplementara e da preperaziun, per il manaschi da chasas d'emprendists e da dimoras d'instituziuns per la
+supplementara e da preparaziun, per il manaschi da chasas d'emprendists e da dimoras d'instituziuns per la
 scolaziun preprofessiunala e da scolas d'economia da chasa e da puras. La tariffa da contribuziun per il manaschi
 da chasas d'emprendists e da dimoras d'instituziuns per la scolaziun preprofessiunala e da scolas d'economia da
 chasa e da puras po la regenza reducir annualmain per maximalmain 2 puncts procentuals, totalmain per
 maximalmain 4 puncts procentuals.
-67 Sche las tariffas per dunsena ed alloschi da chasas d'emprendists e da dimoras d'instituziuns per la scolaziun
+
+69 Sche las tariffas per dunsena ed alloschi da chasas d'emprendists e da dimoras d'instituziuns per la scolaziun
 preprofessiunala e da scolas d'economia da chasa e da puras divergeschan substanzialmain da las tariffas d'usit local
 da medemas u da sumegliantas instituziuns, po la regenza reducir commensuradamain la tariffa da contribuziun.
 2
 
 3
 
-68 Per ulteriuras mesiras ed instituziuns che servan a la furmaziun professiunala po la regenza conceder contribuziuns
+70 Per ulteriuras mesiras ed instituziuns che servan a la furmaziun professiunala po la regenza conceder contribuziuns
 
 fin 40 pertschient. Contribuziuns fin 10'000 francs po ella deliberar pauschalmain.
 Art.
 
-51bis 69 Tariffas e custs imputabels
+51bis 71 Tariffas e custs imputabels
 a) princip
 
 Imputabels èn unicamain ils custs che resultan effectivamain tar in'organisaziun dal manaschi adequata ed economica e
 che stattan en ina relaziun directa cun la scolaziun e furmaziun supplementara professiunala.
 Art.
 
-51ter 70
+51ter 72
 
 b) gruppa da custs e tariffas maximalmain imputablas
 
@@ -967,20 +981,20 @@ tariffas resguarda ella per regla il svilup dals salaris dal persunal chantunal.
 las grondezzas directivas da las classas.
 Art.
 
-51quater 71
+51quater 73
 
 Fixaziun da las contribuziuns e pajaments anticipads
 
 1 Il departament fixescha las contribuziuns e regla la procedura da rendaquint.
 
-72 I vegnan concedids mintga semester pajaments anticipads fin ad 80 pertschient da la contribuziun chantunala
+74 I vegnan concedids mintga semester pajaments anticipads fin ad 80 pertschient da la contribuziun chantunala
 presumptiva e da la contribuziun als custs restants da las vischnancas per las scolas professiunalas e per las
 instituziuns per la scolaziun preprofessiunala.
 2
 
 Art.
 
-51quinquies 73
+51quinquies 75
 
 Reducziuns u refusas da contribuziuns
 
@@ -989,7 +1003,7 @@ Reducziuns u refusas da contribuziuns
 scolaziun preprofessiunala vegnan per regla reducidas las contribuziuns da gestiun. Ils detagls regla la regenza.
 2
 
-74 Students da scolas professiunalas superiuras dal principadi da Liechtenstein han ils medems dretgs sco students
+76 Students da scolas professiunalas superiuras dal principadi da Liechtenstein han ils medems dretgs sco students
 
 d'auters chantuns. Tar las scolas professiunalas superiuras determinescha la regenza il dumber maximalmain
 admissibel ed ils daners da studi imputabels dals students cun domicil a l'exteriur.
@@ -999,23 +1013,22 @@ scolars.
 4 Contribuziuns chantunalas pon vegnir reducidas u refusadas, sch'il retschavider violescha repetidamain e grevamain
 
 prescripziuns da questa lescha.
-Art.
+52 77
 
-52 75
+Art.
 
 Custs restants, contribuziuns spezialas
 
-1 Il chantun surpiglia ils custs restants d'instituziuns sin il territori chantunal, ch'èn purtadras da scolas professiunalas
+1 Il chantun surpiglia ils custs restants d'instituziuns sin il territori chantunal, ch'èn responsablas per scolas
 
-superiuras u che porschan la furmaziun supplementara professiunala sco in element essenzial da lur activitad. En
-connex cun l'eruida dals custs restants na vegnan betg resguardadas las assegnaziuns voluntaras da terzas persunas. Il
-purtader da scola paja ina contribuziun da 5 pertschient dals custs restants.
+professiunalas superiuras u che porschan la furmaziun supplementara professiunala sco in element essenzial da lur
+activitad. En connex cun l'eruida dals custs restants na vegnan betg resguardadas las assegnaziuns voluntaras da
+terzas persunas. L'instituziun ch'è responsabla per la scola paja ina contribuziun da 5 pertschient dals custs restants.
 2 En cas d'ina difficila situaziun finanziala cumprovada po il cussegl grond conceder en il rom dal preventiv contribuziuns
 
 supplementaras ad instituziuns da la furmaziun professiunala sin il territori chantunal, da las qualas ils custs da gestiun
-
 na vegnan betg cuvrids da prestaziuns publicas.
-52bis 76
+52bis 78
 
 Art.
 
@@ -1038,43 +1051,39 @@ Giurisdicziun
 
 Art.
 
-53 77
+53 79
+
+1
 
 Via giudiziala
 
-1 Cunter notas da semester da scolas professiunalas che vegnan surpigliadas per ils examens finals d'emprendissadi po
+80 Cunter notas da semester da scolas professiunalas che vegnan surpigliadas per ils examens finals d'emprendissadi
 
-la persuna pertutgada directamain u il represchentant legal recurrer entaifer 14 dis tar il cussegl da scola cumpetent. La
-decisiun dal cussegl da scola è definitiva.
-2 Cunter decisiuns concernent l'inadmissiun a scolas professiunalas, a scolas professiunalas superiuras ed a scolas
+po la persuna pertutgada directamain u il represchentant legal recurrer entaifer 10 dis tar il cussegl da scola cumpetent.
+La decisiun dal cussegl da scola è definitiva.
+2
 
-autas professiunalas sco er cunter decisiuns concernent la nunreussida da l'examen final d'emprendissadi e da l'examen
-da maturitad professiunala sco er da l'examen final a scolas professiunalas superiuras ed a scolas autas professiunalas
-po vegnir fatg recurs entaifer 14 dis tar il departament. Quel decida definitivamain.
-3 ... 78
-4 Dal rest sa drizza la procedura tenor la lescha davart la procedura en fatgs administrativs e constituziunals 79 .
+81 Cunter decisiuns concernent l'inadmissiun a scolas professiunalas, a scolas professiunalas superiuras ed a scolas
+
+autas professiunalas sco er cunter decisiuns concernent la nunreussida da l'examen final d'emprendissadi e da
+l'examen da maturitad professiunala sco er da l'examen final a scolas professiunalas superiuras ed a scolas
+autas professiunalas po vegnir fatg recurs entaifer 10 dis tar il departament. Quel decida definitivamain.
+3 … 82
+4 … 83
 
 Art.
 
-53a 80
+53a 84
 
-Meds legals
-
-1 Cun in recurs administrativ tenor la lescha davart la procedura en fatgs administrativs e constituziunals 81 po vegnir
-
-fatg recurs – cun resalva da l'artitgel 53 – cunter las disposiziuns da las autoritads chantunalas.
-2 Cunter decisiuns dal departament po vegnir fatg recurs tar la dretgira administrativa, sch'in giudicament en ultima
-
-instanza tras ina dretgira chantunala è necessari tenor l'artitgel 98a OG 82 .
 Art.
 
-54 83
+54 85
 
 Instanza penala
 
-Surpassaments da las prescripziuns da la lescha federala davart la furmaziun professiunala 84 vegnan chastiads dal
+Surpassaments da las prescripziuns da la lescha federala davart la furmaziun professiunala 86 vegnan chastiads dal
 departament d'educaziun, cultura e protecziun da l'ambient. La procedura sa drizza tenor las disposiziuns da la
-procedura penala 85 davart la procedura penala davant autoritads administrativas.
+procedura penala 87 davart la procedura penala davant autoritads administrativas.
 IX.
 Art.
 1
@@ -1084,38 +1093,37 @@ Disposiziuns finalas
 
 Far cunvegnas
 
-86 La regenza vegn autorisada – en il rom da questa lescha – da far cunvegnas da dretg administrativ cun auters
+88 La regenza vegn autorisada – en il rom da questa lescha – da far cunvegnas da dretg administrativ cun auters
 
-chantuns e cun l'exteriur 87 .
+chantuns e cun l'exteriur 89 .
 2 Per conceder contribuziuns da construcziun restan resalvadas las cumpetenzas finanzialas tenor la constituziun
 
-chantunala 88 .
+chantunala 90 .
 Art.
 
 56
 
 Execuziun
 
-Il cussegl grond relascha in'ordinaziun executiva. 89
+Il cussegl grond relascha in'ordinaziun executiva. 91
 Art.
 
 57
 
 Entrada en vigur
 
-1 Suenter ch'il pievel ha acceptà questa lescha fixescha la regenza la data da l'entrada en vigur. 90
+1 Suenter ch'il pievel ha acceptà questa lescha fixescha la regenza la data da l'entrada en vigur. 92
 2 Per quest termin vegnan abolidas tut las disposiziuns chantunalas che stattan en cuntradicziun cun questa lescha,
 
 spezialmain la lescha executiva dal chantun Grischun dals 4 d'avrigl 1965 tar la lescha federala davart la furmaziun
-professiunala 91 e la lescha davart la cussegliaziun professiunala ed il provediment dals emprendists 92 dal chantun
-
+professiunala 93 e la lescha davart la cussegliaziun professiunala ed il provediment dals emprendists 94 dal chantun
 Grischun dals 22 d'october 1961.
-... 93
+... 95
 
 X.
 Art.
 
-58 94
+58 96
 
 annotaziun finala
 1
@@ -1280,31 +1288,34 @@ versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art
 
 41
 
-versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2
+versiun tenor l'art. 1 da la lescha davart l'adattaziun da relaschs a la cunvegna interchantunala davart la
+renconuschientscha da certificats da scolaziun dals 25 d'avrigl 2006; CUL 2006, FUC 2006_1799; entrà en vigur il 1. da
+schaner 2007
 
 42
 
-versiun tenor il conclus dal pievel dals 12 da mars 1995; vesair A tar l'art. 1bis
+abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3316; entrà en vigur il
+1. da schaner 2007
 
 43
 
-versiun tenor il conclus dal pievel dals 3 da mars 1991; 26 da november 2000; cf. A tar l'art. 2
+versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2
 
 44
 
-versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2
+versiun tenor il conclus dal pievel dals 12 da mars 1995; vesair A tar l'art. 1bis
 
 45
 
-integraziun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2
+versiun tenor il conclus dal pievel dals 3 da mars 1991; 26 da november 2000; cf. A tar l'art. 2
 
 46
 
-integraziun tenor il conclus dal pievel dals 12 da mars 1995; vesair A tar l'art. 1bis
+versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2
 
 47
 
-versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2
+integraziun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2
 
 48
 
@@ -1312,21 +1323,21 @@ integraziun tenor il conclus dal pievel dals 12 da mars 1995; vesair A tar l'art
 
 49
 
-versiun tenor il conclus dal pievel dals 12 da mars 1995; vesair A tar l'art. 1bis
+versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2
 
 50
+
+integraziun tenor il conclus dal pievel dals 12 da mars 1995; vesair A tar l'art. 1bis
+
+51
+
+versiun tenor il conclus dal pievel dals 12 da mars 1995; vesair A tar l'art. 1bis
+
+52
 
 versiun tenor il conclus dal pievel dals 30 da november 2003; M dals 11 da mars 2003 pertutgant l'examinaziun da las
 structuras e da las prestaziuns per sanar las finanzas dal chantun, 3; PCG 2003/2004, 252; entra en vigur il 1. d'avust
 2004
-
-51
-
-versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2
-
-52
-
-versiun tenor il conclus dal pievel dals 3 da mars 1991; vesair A tar l'art. 2
 
 53
 
@@ -1334,37 +1345,35 @@ versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art
 
 54
 
-integraziun tenor il conclus dal pievel dals 12 da mars 1995; vesair A tar l'art. 1bis
+versiun tenor il conclus dal pievel dals 3 da mars 1991; vesair A tar l'art. 2
 
 55
 
-integraziun tenor il conclus dal pievel dals 12 da mars 1995; vesair A tar l'art. 1bis
+versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2
 
 56
 
-versiun tenor il conclus dal pievel dals 12 da mars 1995; vesair A tar l'art. 1bis
+integraziun tenor il conclus dal pievel dals 12 da mars 1995; vesair A tar l'art. 1bis
 
 57
 
-versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2
+integraziun tenor il conclus dal pievel dals 12 da mars 1995; vesair A tar l'art. 1bis
 
 58
 
-versiun tenor il conclus dal pievel dals 3 da mars 1991; vesair A tar l'art. 2
+versiun tenor il conclus dal pievel dals 12 da mars 1995; vesair A tar l'art. 1bis
 
 59
 
-abolì tenor il conclus dal pievel dals 12 da mars 1995; vesair A tar l'art. 1bis
+versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2
 
 60
 
-abolì tenor il conclus dal pievel dals 12 da mars 1995; vesair A tar l'art. 1bis
+versiun tenor il conclus dal pievel dals 3 da mars 1991; vesair A tar l'art. 2
 
 61
 
-versiun tenor il conclus dal pievel dals 30 da november 2003; M dals 11 da mars 2003 pertutgant l'examinaziun da las
-structuras e da las prestaziuns per sanar las finanzas dal chantun, 3; PCG 2003/2004, 252; entra en vigur il 1. d'avust
-2004
+abolì tenor il conclus dal pievel dals 12 da mars 1995; vesair A tar l'art. 1bis
 
 62
 
@@ -1372,19 +1381,21 @@ abolì tenor il conclus dal pievel dals 12 da mars 1995; vesair A tar l'art. 1bi
 
 63
 
-versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2
+versiun tenor il conclus dal pievel dals 30 da november 2003; M dals 11 da mars 2003 pertutgant l'examinaziun da las
+structuras e da las prestaziuns per sanar las finanzas dal chantun, 3; PCG 2003/2004, 252; entra en vigur il 1. d'avust
+2004
 
 64
 
-versiun tenor il conclus dal pievel dals 12 da mars 1995; vesair A tar l'art. 1bis
+abolì tenor il conclus dal pievel dals 12 da mars 1995; vesair A tar l'art. 1bis
 
 65
 
-versiun tenor il conclus dal pievel dals 12 da mars 1995; vesair A tar l'art. 1bis
+versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2
 
 66
 
-versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2
+versiun tenor il conclus dal pievel dals 12 da mars 1995; vesair A tar l'art. 1bis
 
 67
 
@@ -1392,7 +1403,7 @@ versiun tenor il conclus dal pievel dals 12 da mars 1995; vesair A tar l'art. 1b
 
 68
 
-integraziun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2
+versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2
 
 69
 
@@ -1400,15 +1411,15 @@ versiun tenor il conclus dal pievel dals 12 da mars 1995; vesair A tar l'art. 1b
 
 70
 
-integraziun tenor il conclus dal pievel dals 12 da mars 1995; vesair A tar l'art. 1bis
+integraziun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2
 
 71
 
-integraziun tenor il conclus dal pievel dals 12 da mars 1995; vesair A tar l'art. 1bis
+versiun tenor il conclus dal pievel dals 12 da mars 1995; vesair A tar l'art. 1bis
 
 72
 
-versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2
+integraziun tenor il conclus dal pievel dals 12 da mars 1995; vesair A tar l'art. 1bis
 
 73
 
@@ -1420,88 +1431,99 @@ versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art
 
 75
 
-versiun tenor il conclus dal pievel dals 12 da mars 1995; vesair A tar l'art. 1bis
+integraziun tenor il conclus dal pievel dals 12 da mars 1995; vesair A tar l'art. 1bis
 
 76
 
-integraziun tenor il conclus dal pievel dals 12 da mars 1995; vesair A tar l'art. 1bis
+versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2
 
 77
+
+versiun tenor il conclus dal pievel dals 12 da mars 1995; vesair A tar l'art. 1bis
+
+78
+
+integraziun tenor il conclus dal pievel dals 12 da mars 1995; vesair A tar l'art. 1bis
+
+79
 
 versiun tenor CCG dals 20 d'avrigl 2004, 741; M pertutgant l'examinaziun da las structuras e da las prestaziuns per
 sanar las finanzas dal chantun dals 13 da schaner 2004, 560; PCG 2003/2004, 760; mess en vigur cun CR dals 10
 d'avust 2004 per ils 15 d'avust 2004
 
-78
-
-abolì tenor CCG dals 20 d'avrigl 2004, 741; M pertutgant l'examinaziun da las structuras e da las prestaziuns per sanar
-
-las finanzas dal chantun dals 13 da schaner 2004, 560; PCG 2003/2004, 760; mess en vigur cun CR dals 10 d'avust
-2004 per ils 15 d'avust 2004
-79
-
-DG 370.500
-
 80
 
-integraziun tenor la revisiun tras l'art. 1 cifra 7 da la lescha davart l'adattaziun da leschas a l'art. 6 cifra 1 CEDU ed a
-l'art. 98a OG; CUL 1995, 3408
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3316; entrà en vigur il
+1. da schaner 2007
 
 81
 
-DG 370.500
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3316; entrà en vigur il
+1. da schaner 2007
 
 82
 
-CS 173.110
+abolì tenor CCG dals 20 d'avrigl 2004, 741; M pertutgant l'examinaziun da las structuras e da las prestaziuns per sanar
+las finanzas dal chantun dals 13 da schaner 2004, 560; PCG 2003/2004, 760; mess en vigur cun CR dals 10 d'avust
+2004 per ils 15 d'avust 2004
 
 83
+
+abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3316; entrà en vigur il
+1. da schaner 2007
+
+84
+
+abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3316; entrà en vigur il
+1. da schaner 2007
+
+85
 
 versiun tenor la revisiun tras l'art. 1 cifra 7 da la lescha davart l'adattaziun da leschas a l'art. 6 cifra 1 CEDU ed a l'art.
 98a OG; CUL 1995, 3408
 
-84
+86
 
 CS 412.10
 
-85
+87
 
 DG 350.000
 
-86
+88
 
 versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2
 
-87
+89
 
 cunvegna interchantunala davart las scolas autas professiunalas, CUL 2000, 4901; cunvegna interchantunala davart
 las scolas spezialisadas, CUL 2000, 4907
 
-88
+90
 
 DG 110.100
 
-89
+91
 
 DG 430.010
 
-90
+92
 
 messa en vigur cun CR dals 21 da zercladur 1982 per il 1. da schaner 1983 resp. per il cumenzament da l'onn da scola
 1982/83; publitgada en il FUC nr. 25/82
 
-91
+93
 
 CUL 1965, 37 e midadas tenor il register
 
-92
+94
 
 CUL 1961, 292
 
-93
+95
 
 abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2
 
-94
+96
 
 abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2
