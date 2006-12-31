@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/118"
 title: "Legge federale del 18 dicembre 1998 sul gioco d'azzardo e sulle case da gioco (Legge sulle case da gioco, LCG)"
 short: "LCG"
 lang: "it"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/118/20000401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-118-20000401-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/118/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-118-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul gioco d’azzardo e sulle case da gioco
 935.52
 
 (Legge sulle case da gioco, LCG)
-del 18 dicembre 1998 (Stato 21 marzo 2000)
+del 18 dicembre 1998 (Stato 27 dicembre 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 35 della Costituzione federale1;
@@ -31,10 +31,8 @@ Oggetto
 1 La presente legge disciplina il gioco d’azzardo con possibilità di vincita in denaro
 
 o di altri vantaggi pecuniari, nonché il rilascio di concessioni, la gestione e l’imposizione fiscale delle case da gioco.
-2 Sono
+2 Sono fatte salve le disposizioni della legge federale dell’8 giugno 19233 concernente le lotterie e le scommesse professionalmente organizzate.
 
-fatte salve le disposizioni della legge federale dell’8 giugno 19233
-concernente le lotterie e le scommesse professionalmente organizzate.
 Art. 2
 
 Scopo
@@ -54,9 +52,9 @@ c.
 
 prevenire le conseguenze socialmente nocive del gioco.
 
-2 Nell’ambito dello scopo di cui al capoverso 1, la presente legge promuove il
+2 Nell’ambito dello scopo di cui al capoverso 1, la presente legge promuove il turi-
 
-turismo e procura entrate alla Confederazione e ai Cantoni.
+smo e procura entrate alla Confederazione e ai Cantoni.
 
 RU 2000 677
 1
@@ -83,22 +81,23 @@ Nozioni e delimitazione
 vincita in denaro o di un altro vantaggio pecuniario, dovuti esclusivamente o in
 modo preponderante al caso.
 2 Gli apparecchi automatici per i giochi d’azzardo sono apparecchi che offrono un
+
 gioco d’azzardo automatizzato nelle sue parti essenziali.
 3 Gli apparecchi automatici per i giochi di destrezza sono apparecchi che offrono un
 
 gioco di destrezza automatizzato nelle sue parti essenziali e in cui la vincita dipende
 dalla destrezza del giocatore.
-4 Consultati i Cantoni, il Consiglio federale emana disposizioni riguardo alla
-delimitazione tra gioco d’azzardo e gioco di destrezza.
+4 Consultati i Cantoni, il Consiglio federale emana disposizioni riguardo alla delimi-
 
+tazione tra gioco d’azzardo e gioco di destrezza.
 Art. 4
 
 Giochi d’azzardo autorizzati
 
 1 I giochi d’azzardo sono autorizzati soltanto nelle case da gioco concessionarie.
 2 Il Consiglio federale stabilisce mediante ordinanza i giochi che le case da gioco
-sono autorizzate ad offrire. Esso tiene conto dei giochi più in uso negli altri Paesi.
 
+sono autorizzate ad offrire. Esso tiene conto dei giochi più in uso negli altri Paesi.
 Art. 5
 
 Reti elettroniche di telecomunicazione
@@ -113,8 +112,9 @@ Disposizioni tecniche relative al gioco
 
 nonché agli apparecchi automatici per i giochi d’azzardo. Prevede in particolare un
 esame, una valutazione della conformità o un’omologazione e disciplina la procedura.
-2 Suddivide in particolare gli apparecchi automatici per i giochi d’azzardo in
-categorie, in base alla posta massima, nonché alla possibilità di vincita e di perdita.
+2 Suddivide in particolare gli apparecchi automatici per i giochi d’azzardo in catego-
+
+rie, in base alla posta massima, nonché alla possibilità di vincita e di perdita.
 3 Emanando
 
 le disposizioni tecniche, il Consiglio federale rispetta la sovranità
@@ -160,10 +160,9 @@ Art. 10
 
 Concessione di sito e di gestione
 
-1 Per
+1 Per l’istituzione della casa da gioco in un determinato luogo occorre una conces-
 
-l’istituzione della casa da gioco in un determinato luogo occorre una
-concessione di sito.
+sione di sito.
 2 Per la gestione, occorre una concessione di gestione.
 
 Art. 11
@@ -177,9 +176,8 @@ persone giuridiche di diritto pubblico;
 
 b.
 
-società anonime secondo il diritto svizzero, il cui capitale azionario è
-suddiviso in azioni nominative e i cui membri del consiglio
-d’amministrazione sono domiciliati in Svizzera;
+società anonime secondo il diritto svizzero, il cui capitale azionario è suddiviso in azioni nominative e i cui membri del consiglio d’amministrazione
+sono domiciliati in Svizzera;
 
 c.
 
@@ -189,7 +187,6 @@ d’amministrazione sono domiciliati in Svizzera.
 3
 
 935.52
-
 Art. 12
 
 Industria
@@ -207,9 +204,8 @@ offrono tutte le garanzie per un’attività irreprensibile;
 
 b.
 
-il richiedente e i possessori di quote e, su richiesta della Commissione
-federale delle case da gioco (Commissione), i soci in affari più importanti
-hanno dimostrato la provenienza lecita dei mezzi finanziari a disposizione.
+il richiedente e i possessori di quote e, su richiesta della Commissione federale delle case da gioco (Commissione), i soci in affari più importanti hanno
+dimostrato la provenienza lecita dei mezzi finanziari a disposizione.
 
 2 La concessione determina le condizioni e gli oneri.
 
@@ -225,17 +221,13 @@ il Cantone e il Comune d’ubicazione si esprimono a favore;
 
 b.
 
-il richiedente prova in un rapporto l’interesse economico che la casa da
-gioco riveste per la regione.
+il richiedente prova in un rapporto l’interesse economico che la casa da gioco riveste per la regione.
 
 2 La concessione di gestione può essere rilasciata soltanto se il richiedente:
 
 a.
 
-mediante gli statuti, l’organizzazione, le relazioni contrattuali con il
-concessionario di sito, nonché mediante le altre relazioni contrattuali e i
-regolamenti dei giochi garantisce l’indipendenza della gestione verso
-l’esterno e la sorveglianza dell’esercizio dei giochi;
+mediante gli statuti, l’organizzazione, le relazioni contrattuali con il concessionario di sito, nonché mediante le altre relazioni contrattuali e i regolamenti dei giochi garantisce l’indipendenza della gestione verso l’esterno e la sorveglianza dell’esercizio dei giochi;
 
 b.
 
@@ -252,30 +244,31 @@ espone le misure atte a creare le condizioni per la tassazione corretta della
 casa da gioco.
 
 3 Ove il concessionario di sito e il concessionario di gestione non siano identici, per
+
 il rilascio della concessione di gestione è necessario il consenso del concessionario
 di sito.
-
 Art. 14
 
 Concezione di sicurezza e concezione sociale
 
-1 La concezione di
+1 La concezione di sicurezza deve contemplare le misure che la casa da gioco inten-
 
-sicurezza deve contemplare le misure che la casa da gioco
-intende adottare per garantire lo svolgimento sicuro dei giochi, nonché per prevenire
-la criminalità e il riciclaggio di denaro.
+de adottare per garantire lo svolgimento sicuro dei giochi, nonché per prevenire la
+criminalità e il riciclaggio di denaro.
 2 La concezione sociale deve contemplare le misure che la casa da gioco intende
+
 adottare per prevenire o sopprimere le conseguenze socialmente nocive del gioco.
 3 Il Consiglio federale stabilisce i requisiti della concezione di sicurezza e della
+
 concezione sociale.
 
 4
 
-935.52
-
 Case da gioco - LF
 
 Art. 15
+
+935.52
 
 Procedura
 
@@ -285,21 +278,17 @@ Consiglio federale.
 2 La Commissione dispone la pubblicazione delle richieste nel Foglio federale e nel
 
 Foglio ufficiale del Cantone di sito.
-3 Attua
+3 Attua la procedura in modo sollecito e invita segnatamente gli interessati a pronun-
 
-la procedura in modo sollecito e invita segnatamente gli interessati a
-pronunciarsi.
-4 Presenta
+ciarsi.
+4 Presenta pertinente richiesta al dipartimento competente, a destinazione del Consi-
 
-pertinente richiesta al dipartimento competente, a destinazione del
-Consiglio federale.
+glio federale.
 Art. 16
 
 Decisione
 
-1 Il Consiglio federale decide sul rilascio della concessione;
-
-la decisione non è
+1 Il Consiglio federale decide sul rilascio della concessione; la decisione non è
 
 impugnabile.
 2 La concessione è pubblicata nel Foglio federale e nel Foglio ufficiale del Cantone
@@ -315,8 +304,8 @@ lo giustifichino, il Consiglio federale può prevedere una durata di validità m
 o minore.
 2 La concessione può essere prorogata o rinnovata.
 3 La concessione non è cedibile. Sono nulli tutti i negozi giuridici che infrangono o
-aggirano tale divieto.
 
+aggirano tale divieto.
 Art. 18
 
 Obbligo di comunicazione
@@ -324,8 +313,7 @@ Obbligo di comunicazione
 Il concessionario comunica alla Commissione:
 a.
 
-tutte le modifiche importanti delle condizioni per il rilascio della
-concessione;
+tutte le modifiche importanti delle condizioni per il rilascio della concessione;
 
 b.
 
@@ -349,8 +337,7 @@ non ha avviato la gestione entro il termine fissato nella concessione;
 
 c.
 
-cessa la gestione durante un periodo relativamente lungo, a meno che
-l’interruzione non sia dovuta a circostanze indipendenti dalla sua volontà.
+cessa la gestione durante un periodo relativamente lungo, a meno che l’interruzione non sia dovuta a circostanze indipendenti dalla sua volontà.
 
 5
 
@@ -363,8 +350,7 @@ Industria
 persone cui questi ha affidato la direzione:
 a.
 
-contravvengono in maniera grave o ripetuta alla presente legge, alle
-prescrizioni d’esecuzione o alla concessione;
+contravvengono in maniera grave o ripetuta alla presente legge, alle prescrizioni d’esecuzione o alla concessione;
 
 b.
 
@@ -431,16 +417,15 @@ f.
 
 i membri degli organi di una casa da gioco.
 
-2 Sottostanno a un divieto di gioco in una casa da gioco con la quale sono in
+2 Sottostanno a un divieto di gioco in una casa da gioco con la quale sono in relazio-
 
-relazione:
+ne:
 
 6
 
 a.
 
-gli impiegati della casa da gioco e delle aziende accessorie, che non
-partecipano all’esercizio del gioco;
+gli impiegati della casa da gioco e delle aziende accessorie, che non partecipano all’esercizio del gioco;
 
 b.
 
@@ -473,8 +458,10 @@ c.
 pregiudicano lo svolgimento ordinato dei giochi.
 
 2 L’esclusione dal gioco dev’essere comunicata e motivata per scritto alla persona
+
 interessata.
 3 L’esclusione dal gioco dev’essere revocata appena viene a cadere il motivo che
+
 l’ha determinata.
 4 I giocatori possono chiedere personalmente di essere esclusi dai giochi.
 5 La casa da gioco iscrive le misure di esclusione in un registro e comunica alle altre
@@ -525,7 +512,6 @@ La casa da gioco non è autorizzata a concedere prestiti né anticipi.
 7
 
 935.52
-
 Art. 28
 
 Industria
@@ -534,6 +520,7 @@ Mezzi di pagamento e depositi
 
 1 La casa da gioco non è autorizzata ad accettare od emettere assegni al portatore.
 2 Può accettare assegni emessi dal traente a nome della casa da gioco. Al momento
+
 dell’accettazione deve sincerarsi dell’identità della persona che emette l’assegno.
 L’operazione va registrata.
 3 La Commissione fissa l’importo a partire dal quale le vincite o i rimborsi devono
@@ -550,10 +537,10 @@ Mance
 
 mance a favore dell’insieme degli impiegati vanno versate nei contenitori
 speciali previsti a tale scopo («tronc»).
-2 Mance individuali e liberalità di altra natura possono essere accettate
-esclusivamente dal personale di servizio, segnatamente dal personale dei ristoranti,
-dai fattorini e dai portieri.
 
+2 Mance individuali e liberalità di altra natura possono essere accettate esclusiva-
+
+mente dal personale di servizio, segnatamente dal personale dei ristoranti, dai fattorini e dai portieri.
 Art. 30
 
 Rapporto di gestione
@@ -567,11 +554,11 @@ Diritto d’accesso e di consultazione
 
 1 La casa da gioco deve concedere in qualsiasi momento alla Commissione l’accesso
 
-alle proprie installazioni e garantire i collegamenti online giusta l’articolo 48
-capoverso 3 lettera d.
-2 Deve concedere in qualsiasi momento all’autorità di perseguimento penale la
-consultazione del registro relativo alle esclusioni dal gioco.
+alle proprie installazioni e garantire i collegamenti online giusta l’articolo 48 capoverso 3 lettera d.
+2 Deve
 
+concedere in qualsiasi momento all’autorità di perseguimento penale la
+consultazione del registro relativo alle esclusioni dal gioco.
 Art. 32
 
 Obbligo di segretezza
@@ -605,8 +592,7 @@ Attestazione delle vincite
 La casa da gioco attesta le vincite dei giochi alle autorità soltanto se:
 a.
 
-le autorità necessitano di tali informazioni per l’adempimento dei loro
-compiti legali;
+le autorità necessitano di tali informazioni per l’adempimento dei loro compiti legali;
 
 b.
 
@@ -644,8 +630,7 @@ Art. 38
 
 Obbligo d’informare
 
-La casa da gioco deve permettere all’ufficio di revisione di esaminare i libri
-contabili e i giustificativi, nonché fornirgli tutte le informazioni necessarie.
+La casa da gioco deve permettere all’ufficio di revisione di esaminare i libri contabili e i giustificativi, nonché fornirgli tutte le informazioni necessarie.
 Art. 39
 
 Obbligo di denuncia
@@ -674,8 +659,8 @@ Principio
 
 sulle case da gioco).
 2 Il prodotto lordo dei giochi corrisponde alla differenza tra le poste giocate e le
-vincite versate.
 
+vincite versate.
 Art. 41
 
 Aliquote della tassa
@@ -684,16 +669,18 @@ Aliquote della tassa
 
 secondo i principi dell’economia aziendale possano ricavare un rendimento adeguato
 dal capitale investito.
-2 Può fissare aliquote diverse per le due categorie di case da gioco; le aliquote
-possono essere progressive.
+2 Può fissare aliquote diverse per le due categorie di case da gioco; le aliquote pos-
+
+sono essere progressive.
 3 L’aliquota della tassa ammonta al minimo al 40 per cento e al massimo all’80 per
+
 cento.
 4 Per i primi quattro anni di esercizio, il Consiglio federale può ridurre l’aliquota
+
 della tassa fino al 20 per cento. Nel fissare l’aliquota tiene conto delle condizioni
 quadro economiche delle singole case da gioco. La riduzione deve essere fissata
 ogni anno, considerate tutte le circostanze, per le singole case da gioco o per più
 case da gioco insieme.
-
 Art. 42
 
 Agevolazioni fiscali
@@ -701,14 +688,14 @@ Agevolazioni fiscali
 1 Il Consiglio federale può ridurre di un quarto al massimo l’aliquota della tassa dei
 
 kursaal, fissata secondo l’articolo 41, sempreché i proventi siano utilizzati in misura
-preponderante per interessi pubblici della regione, segnatamente per il
-promovimento di attività culturali, o per scopi di pubblica utilità.
+preponderante per interessi pubblici della regione, segnatamente per il promovimento di attività culturali, o per scopi di pubblica utilità.
 2 Il Consiglio federale può ridurre di un terzo al massimo l’aliquota della tassa se la
+
 regione di sito del kursaal dipende economicamente da un turismo marcatamente
 stagionale.
 3 Nel caso in cui siano dati entrambi i motivi di riduzione, l’aliquota della tassa può
-essere ridotta al massimo della metà.
 
+essere ridotta al massimo della metà.
 Art. 43
 
 Riduzione della tassa in caso di prelievo di una tassa cantonale
@@ -716,11 +703,9 @@ analoga
 
 1 Il Consiglio federale riduce la tassa sui kursaal qualora il Cantone di sito prelevi
 dagli stessi una tassa di tipo analogo.
-2 La
+2 La riduzione corrisponde all’importo della tassa cantonale; non può tuttavia supe-
 
-riduzione corrisponde all’importo della tassa cantonale; non può tuttavia
-superare il 40 per cento del totale della tassa sulle case da gioco spettante alla
-Confederazione sul prodotto lordo dei giochi.
+rare il 40 per cento del totale della tassa sulle case da gioco spettante alla Confederazione sul prodotto lordo dei giochi.
 
 10
 
@@ -732,10 +717,9 @@ Art. 44
 
 Tassazione e prelievo
 
-1 Tassazione
+1 Tassazione e prelievo sono di competenza della Commissione. Il Consiglio federa-
 
-e prelievo sono di competenza della Commissione. Il Consiglio
-federale disciplina la procedura.
+le disciplina la procedura.
 2 Su richiesta del Cantone, la Commissione può occuparsi della tassazione e del
 
 prelievo della tassa cantonale sul prodotto lordo dei giochi.
@@ -743,15 +727,11 @@ Art. 45
 
 Ricupero d’imposta e imposte sanzionatorie
 
-1 Si
+1 Si procede al ricupero dell’imposta per le tasse non incassate, compresi gli interes-
 
-procede al ricupero dell’imposta per le tasse non incassate, compresi gli
-interessi, quando fatti o mezzi di prova che erano sconosciuti alla Commissione
-permettono di stabilire che la tassazione è stata indebitamente omessa o che la
-tassazione cresciuta in giudicato è incompleta. Se il motivo della tassazione omessa
-o incompleta è un delitto o un crimine, va versata un’imposta sanzionatoria
-supplementare; quest’ultima ammonta al massimo a cinque volte l’importo del
-ricupero d’imposta.
+si, quando fatti o mezzi di prova che erano sconosciuti alla Commissione permettono
+di stabilire che la tassazione è stata indebitamente omessa o che la tassazione cresciuta in giudicato è incompleta. Se il motivo della tassazione omessa o incompleta è
+un delitto o un crimine, va versata un’imposta sanzionatoria supplementare; quest’ultima ammonta al massimo a cinque volte l’importo del ricupero d’imposta.
 2 Se la casa da gioco ha indicato in modo completo e preciso nella sua dichiarazione
 
 d’imposta le somme imponibili e se alla Commissione erano note le basi necessarie
@@ -761,45 +741,40 @@ d’imposta.
 
 dalla fine del periodo fiscale per il quale la tassazione è stata indebitamente omessa
 o per il quale la tassazione cresciuta in giudicato era incompleta.
-4 L’apertura del perseguimento penale secondo gli articoli 55 e 56 segna nel
-contempo l’avvio della procedura di ricupero d’imposta. Il diritto di fissare il
-ricupero d’imposta decade dopo quindici anni dalla fine del periodo fiscale cui si
-riferisce.
+4 L’apertura del perseguimento penale secondo gli articoli 55 e 56 segna nel con-
+
+tempo l’avvio della procedura di ricupero d’imposta. Il diritto di fissare il ricupero
+d’imposta decade dopo quindici anni dalla fine del periodo fiscale cui si riferisce.
 
 Capitolo 4: Commissione federale delle case da gioco
 Art. 46
 
 Composizione
 
-1 Il
+1 Il Consiglio federale nomina la Commissione e ne designa il presidente. La Com-
 
-Consiglio federale nomina la Commissione e ne designa il presidente. La
-Commissione è composta di cinque a sette membri. Un membro almeno della
-Commissione è nominato dal Consiglio federale su proposta dei Cantoni.
-2 I membri devono essere periti indipendenti. Non possono essere membri del
-consiglio di amministrazione o impiegati di case da gioco, di un’azienda di lotteria, di
+missione è composta di cinque a sette membri. Un membro almeno della Commissione è nominato dal Consiglio federale su proposta dei Cantoni.
+2 I membri devono essere periti indipendenti. Non possono essere membri del consi-
+
+glio di amministrazione o impiegati di case da gioco, di un’azienda di lotteria, di
 un’azienda di fabbricazione o commercio del ramo dei giochi o di società ad esse
 legate.
-
 Art. 47
 
 Organizzazione
 
-1 La
+1 La Commissione emana un regolamento interno. Vi regola segnatamente le parti-
 
-Commissione emana un regolamento interno. Vi regola segnatamente le
-particolarità della sua organizzazione e le competenze della presidenza.
+colarità della sua organizzazione e le competenze della presidenza.
+2 Il regolamento sottostà all’approvazione del Consiglio federale.
+3 La Commissione dispone di un segretariato permanente.
 
 11
 
 935.52
+Art. 48
 
 Industria
-
-2 Il regolamento sottostà all’approvazione del Consiglio federale.
-3 La Commissione dispone di un segretariato permanente.
-
-Art. 48
 
 Compiti
 
@@ -807,16 +782,15 @@ Compiti
 
 legali; emana le decisioni necessarie all’esecuzione della legge.
 2 Oltre all’adempimento di altri compiti assegnatile dalla legge, la Commissione
-vigila in particolare:
 
+vigila in particolare:
 a.
 
 sulla gestione e sull’esercizio dei giochi nelle case da gioco;
 
 b.
 
-sul rispetto degli obblighi imposti dalla legge del 10 ottobre 19977 sul
-riciclaggio di denaro;
+sul rispetto degli obblighi imposti dalla legge del 10 ottobre 19977 sul riciclaggio di denaro;
 
 c.
 
@@ -841,15 +815,16 @@ assegnare mandati speciali all’ufficio di revisione;
 d.
 
 stabilire collegamenti online per il monitoraggio degli impianti EED delle
-case da gioco.
+case da gioco;
 
+e.8 impugnare dinanzi al Tribunale federale le decisioni del Tribunale amministrativo federale in applicazione della presente legge e della sua legislazione
+d’esecuzione.
 Art. 49
 
 Collaborazione con le autorità
 
-La Commissione e le autorità amministrative cantonali e federali nonché le
-competenti autorità cantonale e federale di perseguimento penale si aiutano
-reciprocamente e si scambiano le informazioni di cui hanno bisogno.
+La Commissione e le autorità amministrative cantonali e federali nonché le competenti autorità cantonale e federale di perseguimento penale si aiutano reciprocamente
+e si scambiano le informazioni di cui hanno bisogno.
 Art. 50
 
 Misure
@@ -859,6 +834,7 @@ Misure
 prende le misure necessarie al ripristino dello stato legale e alla soppressione delle
 irregolarità.
 2 Per la durata dell’inchiesta essa può ordinare misure provvisionali e, segnatamente,
+
 sospendere la concessione.
 3 Il segretariato può intervenire nella gestione di una casa da gioco se la situazione lo
 
@@ -866,12 +842,15 @@ richiede; esso ne informa immediatamente la Commissione.
 4 Se, nonostante diffida, una decisione esecutiva della Commissione non è rispettata,
 
 la Commissione può:
-
 7
+8
 
 12
 
 RS 955.0
+Introdotto dal n. I 15 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle
+disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo
+federale (RU 2006 5599; FF 2006 7109).
 
 Case da gioco - LF
 
@@ -890,14 +869,11 @@ Art. 51
 
 Sanzione amministrativa
 
-1 Al
+1 Al concessionario che commette a proprio vantaggio un’infrazione alla concessio-
 
-concessionario che commette a proprio vantaggio un’infrazione alla
-concessione o a una decisione passata in giudicato è addebitato un importo fino a tre
-volte il guadagno ottenuto con l’infrazione. Qualora non vi sia alcun guadagno
-oppure quest’ultimo non possa essere stabilito né stimato, l’importo addebitato
-ammonta fino al 20 per cento del prodotto lordo dei giochi realizzato nell’ultimo
-anno d’esercizio.
+ne o a una decisione passata in giudicato è addebitato un importo fino a tre volte il
+guadagno ottenuto con l’infrazione. Qualora non vi sia alcun guadagno oppure quest’ultimo non possa essere stabilito né stimato, l’importo addebitato ammonta fino al
+20 per cento del prodotto lordo dei giochi realizzato nell’ultimo anno d’esercizio.
 2 Le infrazioni sono esaminate dal segretariato e giudicate dalla Commissione.
 
 Art. 52
@@ -908,8 +884,8 @@ Rapporto annuale e statistica
 
 attività. Il rapporto è pubblicato.
 2 La Commissione pubblica altresì, interamente o parzialmente, i conti annuali, i
-bilanci e le informazioni delle case da gioco in una statistica generale.
 
+bilanci e le informazioni delle case da gioco in una statistica generale.
 Art. 53
 
 Emolumenti
@@ -924,19 +900,13 @@ emolumenti sulla base dei costi di vigilanza dell’anno precedente.
 
 Essa può esigere anticipi.
 
-Capitolo 5: Protezione giuridica
+Capitolo 5:9 ...
 Art. 54
-Le decisioni della Commissione possono essere impugnate presso la commissione di
-ricorso competente in materia di case da gioco.
 
-Capitolo 6: Disposizioni penali
-Art. 55
+9
 
-Delitti
-
-1 È punito con la detenzione fino ad un anno o con la multa fino a un milione di
-
-franchi chiunque intenzionalmente:
+Abrogato dal n. 133 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, con effetto dal 1° gen. 2007 (RS 173.32).
 
 13
 
@@ -944,6 +914,14 @@ franchi chiunque intenzionalmente:
 
 Industria
 
+Capitolo 6: Disposizioni penali10
+Art. 55
+
+Delitti
+
+1 È punito con la detenzione fino ad un anno o con la multa fino a un milione di
+
+franchi chiunque intenzionalmente:
 a.
 
 apre o gestisce una casa da gioco senza le concessioni e le autorizzazioni
@@ -951,8 +929,7 @@ necessarie, o a tale scopo fornisce locali o installazioni;
 
 b.
 
-fornendo indicazioni inveritiere o in altra maniera ottiene in modo
-fraudolento una concessione o un’autorizzazione;
+fornendo indicazioni inveritiere o in altra maniera ottiene in modo fraudolento una concessione o un’autorizzazione;
 
 c.
 
@@ -965,8 +942,7 @@ si sottrae alla tassa sulle case da gioco.
 
 2 Nei casi gravi la pena è della reclusione fino a cinque anni o della detenzione non
 
-inferiore a un anno. A tale pena può aggiungersi una multa fino a 2 milioni di
-franchi.
+inferiore a un anno. A tale pena può aggiungersi una multa fino a 2 milioni di franchi.
 3 Chi agisce per negligenza è punito con la multa fino a 500 000 franchi.
 
 Art. 56
@@ -974,6 +950,10 @@ Art. 56
 Contravvenzioni
 
 1 È punito con l’arresto o con la multa fino a 500 000 franchi chiunque:
+
+10
+
+14
 
 a.
 
@@ -1014,26 +994,27 @@ h.
 informa le persone interessate o terzi su una comunicazione inoltrata alle
 autorità di sorveglianza o alle autorità di perseguimento penale o sull’apertura di un’inchiesta;
 
-i.
-
-fornendo indicazioni inveritiere o in altra maniera causa la tassazione
-inesatta di una casa da gioco.
-
-2 Chi agisce per negligenza è punito con una multa fino a 250 000 franchi.
-
-14
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
 
 Case da gioco - LF
 
-Art. 57
+i.
 
 935.52
 
+fornendo indicazioni inveritiere o in altra maniera causa la tassazione inesatta di una casa da gioco.
+
+2 Chi agisce per negligenza è punito con una multa fino a 250 000 franchi.
+
+Art. 57
+
 Relazione con il diritto penale amministrativo
 
-1 È applicabile la legge federale sul diritto penale amministrativo8. L’autorità di
+1 È applicabile la legge federale del 22 marzo 197411 sul diritto penale amministrati-
 
-perseguimento è il segretariato; quella giudicante, la Commissione.
+vo. L’autorità di perseguimento è il segretariato; quella giudicante, la Commissione.
 2 L’azione penale per le contravvenzioni si prescrive in cinque anni.
 
 Capitolo 7: Disposizioni finali
@@ -1077,14 +1058,8 @@ desumibile alcun diritto acquisito.
 2 I kursaal di cui al capoverso 1 che intendono proseguire il loro esercizio devono
 
 presentare la domanda di concessione ordinaria di tipo B entro un anno dall’entrata
-in vigore della presente legge. La loro concessione provvisoria è valida fino alla
-decisione dell’autorità in merito alla loro domanda.
-3 I kursaal di cui al capoverso 1 che non presentano alcuna domanda di concessione
 
-di tipo B possono conservare la loro concessione provvisoria di tipo B al più tardi
-per un anno dall’entrata in vigore della presente legge.
-
-8
+11
 
 RS 313.0
 
@@ -1092,20 +1067,26 @@ RS 313.0
 
 935.52
 
-Art. 62
-
 Industria
+
+in vigore della presente legge. La loro concessione provvisoria è valida fino alla
+decisione dell’autorità in merito alla loro domanda.
+3 I kursaal di cui al capoverso 1 che non presentano alcuna domanda di concessione
+
+di tipo B possono conservare la loro concessione provvisoria di tipo B al più tardi
+per un anno dall’entrata in vigore della presente legge.
+Art. 62
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore: 1° aprile 20009
-art. 46 e 47: 1° maggio 199910
+Data dell’entrata in vigore: 1° aprile 200012
+art. 46 e 47: 1° maggio 199913
 
-9
-10
+12
+13
 
 16
 
@@ -1115,58 +1096,60 @@ DCF non pubblicato del 28 ago. 1999.
 Case da gioco - LF
 
 935.52
-
 Allegato
 
 Abrogazione e modifica del diritto vigente
-
 Diritto previgente: abrogazione
-Sono abrogate la legge federale del 5 ottobre 192911 sulle case da giuoco, nonché
-l’ordinanza del 1° marzo 192912 concernente l’esercizio dei giochi nei Kursaal.
+Sono abrogate la legge federale del 5 ottobre 192914 sulle case da giuoco, nonché
+l’ordinanza del 1° marzo 192915 concernente l’esercizio dei giochi nei Kursaal.
+
 Modifica del diritto vigente
-1. La legge federale del 20 dicembre 194613 sull’assicurazione per la vecchiaia e per
-i superstiti è modificata come segue:
+1. La legge federale del 20 dicembre 194616 sull’assicurazione per la
+vecchiaia e per i superstiti è modificata come segue:
 Art. 103 cpv. 1
 ...
 
-2. La legge federale del 14 dicembre 199014 sull’imposta federale diretta è
-modificata come segue:
+2. La legge federale del 14 dicembre 199017 sull’imposta federale diretta
+è modificata come segue:
 Art. 24 lett. i
 ...
-3. La legge federale del 14 dicembre 199015 sull’armonizzazione delle imposte
-dirette dei Cantoni e dei Comuni è modificata come segue:
+
+3. La legge federale del 14 dicembre 199018 sull’armonizzazione delle
+imposte dirette dei Cantoni e dei Comuni è modificata come segue:
 Art. 7 cpv. 4 lett. l
 ...
-4. La legge del 10 ottobre 199716 sul riciclaggio di denaro è modificata come segue:
-Art. 2 cpv. 2 lett. e
-...
 
-11
-12
-13
 14
 15
 16
+17
+18
 
 [CS 10 274]
 [CS 10 277; RU 1959 236, 1972 1787, 1977 1463]
-RS 831.10. La modificazione qui appresso è stata inserita nel testo menzionato.
-RS 642.11. La modificazione qui appresso è stata inserita nel testo menzionato.
-RS 642.14. La modificazione qui appresso è stata inserita nel testo menzionato.
-RS 955.0. La modificazione qui appresso è stata inserita nel testo menzionato.
+RS 831.10. La modifica qui appresso è stata inserita nella L menzionata.
+RS 642.11. La modific qui appresso è stata inserita nella L menzionata.
+RS 642.14. La modifica qui appresso è stata inserita nella L menzionata.
 
 17
 
 935.52
 
-5. Il Codice delle obbligazioni17 è modificato come segue:
+4. La legge del 10 ottobre 199719 sul riciclaggio di denaro
+è modificata come segue:
+Art. 2 cpv. 2 lett. e
+...
+
+5. Il Codice delle obbligazioni20 è modificato come segue:
 Art. 515a
 ...
 
-17
+19
+20
 
 18
 
-RS 220 . La modificazione qui appresso è stata inserita nel testo menzionato.
+RS 955.0. La modifica qui appresso è stata inserita nella L menzionata.
+RS 220. La modifica qui appresso è stata inserita nel Codice menzionato.
 
 Industria
