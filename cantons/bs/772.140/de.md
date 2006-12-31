@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.140"
 title: "Verordnung zur Lenkungsabgabe und zum Strompreis-Bonus"
 lang: "de"
-version: "2004-02-22"
-source: "https://www.lexfind.ch/tolv/14269/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/14274/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3432"
 format: "pdf"
 ---
@@ -27,14 +27,12 @@ SFB berichtet.
 Abgabenhöhe
 § 2. Die Höhe der kantonalen Lenkungsabgabe ist im Anhang 1 festgelegt.
 2
-Die Bezeichnung Gewerbetarife umfasst alle Tarifkategorien ausser
-den Haushalttarifen gemäss Verordnung betreffend Elektrizitätstarife
-(E-4.99).
+Die Bezeichnung Gewerbetarife umfasst alle Tarifkategorien ausser den Haushalttarifen gemäss Verordnung betreffend Elektrizitätstarife2) (E-4.99).
 3
 Für Bezüge mit Einfachtarif ergibt sich die Lenkungsabgabe aus dem
 gewichteten Mittel aus Hochtarif- und Niedertarifbezügen der jeweiligen Tarifgruppe.
 4
-Für die Erhebung der Lenkungsabgaben sind die Hoch- und Niedertarifzeiten gemäss Verordnung betreffend Elektrizitätstarife (E-4.99)
+Für die Erhebung der Lenkungsabgaben sind die Hoch- und Niedertarifzeiten gemäss Verordnung betreffend Elektrizitätstarife2) (E-4.99)
 für alle Anbieter massgebend.
 Fonds für den Strompreis-Bonus
 § 3. Die Erträge aus Lenkungsabgaben werden einem in die Bereiche
@@ -44,11 +42,13 @@ Basel-Stadt verwaltet und verzinst.
 Der Zinssatz wird von der Finanzverwaltung festgelegt. Der Aufwand für die Fondsverwaltung ist zu Lasten der Zinserträge kostengerecht zu entschädigen.
 
 1)
+2)
 
 SG 772.100.
+§ 2: Diese V ist aufgehoben. Massgebend ist jetzt die V betr. Tarife der elektrischen Energie vom 5. 12. 2006 (SG 772.430).
 
 1
-1. 5. 2004 67
+1. 1. 2007 75
 
 772.140
 
@@ -121,6 +121,14 @@ unterstützt.
 § 7. Wird bereits mit kantonalen Lenkungsabgaben belasteter Strom
 innerhalb des Kantons weiterverkauft, wird die Lenkungsabgabe nicht
 ein zweites Mal geschuldet.
+
+3
+1. 1. 2007 75
+
+772.140
+
+Energie- und Wasserversorgung
+
 Rückerstattung der Lenkungsabgabe an besonders energieintensive
 Betriebe
 § 8. Besonders energieintensive Betriebe gemäss § 20 EnG können
@@ -136,16 +144,7 @@ ist der Nachweis, dass:
 ist, der mindestens dem Branchendurchschnitt entspricht.
 3
 Die Definition der Begriffe und die Erläuterung der Berechnungsgänge werden im Anhang 2 dargestellt.
-
-3
-1. 5. 2004 67
-
-772.140
-
-Energie- und Wasserversorgung
-
 4
-
 Die Höhe der Rückerstattung wird aufgrund des Berechnungsganges
 in Anhang 3 festgelegt. Dabei wird der Standortnachteil maximal bis
 zur Höhe der Nettomehrbelastung ausgeglichen.
@@ -175,6 +174,13 @@ Abgabepflicht folgenden Jahres beim SFB einzureichen.
 Der Entscheid erfolgt in Form einer rekursfähigen Verfügung.
 Gegen diese kann beim Baudepartement rekurriert werden. Es gelten
 die Bestimmungen des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz) vom 22. April 1976.
+
+4
+
+Lenkungsabgabe und Strompreis-Bonus: V
+
+772.140
+
 Strompreis-Bonus für Haushalte
 § 10. Die Höhe des jährlichen Strompreis-Bonus für Haushalte ergibt sich aus der Summe der von der Bezugskategorie Haushalte einbezahlten Lenkungsabgaben, dem entsprechenden Nettozinsertrag und
 dem Vorjahres-Saldo, dividiert durch die Anzahl auszubezahlender
@@ -184,20 +190,8 @@ Voraussetzung für den Anspruch auf einen Strompreis-Bonus ist der
 Wohnsitz im Kanton Basel-Stadt, jeweils an einem Stichtag in der Mitte
 des Monats Dezember. Massgebend ist die ordentliche Registrierung
 bei den Einwohnerdiensten des Kantons Basel-Stadt. Jede am Stichtag
-im Kanton Basel-Stadt angemeldete Person erhält eine Bonus-Einheit.1a)
-
-1a)
-
-4
-
-§ 10 Abs. 2 in der Fassung des RRB vom 28. 8. 2001 (wirksam seit 6. 9. 2001).
-
-Lenkungsabgabe und Strompreis-Bonus: V
-
-772.140
-
+im Kanton Basel-Stadt angemeldete Person erhält eine Bonus-Einheit.3)
 3
-
 Die Auszahlung des Strompreis-Bonus erfolgt im Laufe des 2. Quartals des Folgejahres auf das von den Bonus-Berechtigten bezeichnete
 Post- oder Bankkonto. Die Auszahlungen zugunsten von Familienmitgliedern an derselben Meldeadresse werden zu einer Zahlung zusammengefasst. Auf besonderen Wunsch kann der Strompreis-Bonus auch
 per Zahlungsanweisung ausbezahlt werden. Die Spesen für die Zahlungsanweisung werden den Empfängerinnen und Empfängern belastet.
@@ -219,12 +213,26 @@ Kalenderjahr.
 Zudem gelten als betriebliche Einheit natürliche Personen mit einem
 von der Steuerverwaltung gemäss Art. 9 Abs. 3 des Bundesgesetzes
 über die Alters- und Hinterlassenenversicherung ermittelten Einkommen aus selbständiger Erwerbstätigkeit von Fr. 10 000.– oder mehr pro
-Jahr (inkl. Einkommen aus selbständigem Nebenerwerb).1b)
+Jahr (inkl. Einkommen aus selbständigem Nebenerwerb).4)
 5
 Die für die jährliche Auszahlung des Strompreis-Bonus an Betriebe
 massgebliche Gesamtsumme ergibt sich aus den auf Gewerbetarifen im
 Vorjahr verrechneten Lenkungsabgaben, zuzüglich dem entsprechenden Nettozinsertrag und dem Vorjahres-Saldo. Diese Gesamtsumme
 wird nach Massgabe der anrechenbaren Lohnsummen auf die bonusberechtigten Betriebe verteilt.
+
+3)
+4)
+
+§ 10 Abs. 2 in der Fassung des RRB vom 28. 8. 2001 (wirksam seit 6. 9. 2001).
+§ 11 Abs. 4 in der Fassung des RRB vom 28. 8. 2001 (wirksam seit 6. 9. 2001).
+
+5
+1. 1. 2007 75
+
+772.140
+
+Energie- und Wasserversorgung
+
 § 12. Die anrechenbare Lohnsumme entspricht bei Betrieben, die
 keine ausserkantonalen Betriebsstätten führen, der für das Vorjahr deklarierten, zum vollen Satz beitragspflichtigen ALV-Lohnsumme. Bei
 Selbständigerwerbenden ist bis zur entsprechenden Beitragsgrenze gemäss dem Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung auf die Beitragspflicht gemäss
@@ -235,20 +243,7 @@ Als Steuerquote wird der Prozentsatz des im Kanton steuerpflichtigen
 Ertrages, gemäss Gesetz über die direkten Steuern vom 22. Dezember
 1949, bezeichnet. Die Anrechnung der massgebenden ALV-Lohnsumme erfolgt aufgrund der Steuerquote des Jahres vor demjenigen, in
 dem die massgebenden Löhne ausbezahlt wurden.
-
-1b)
-
-§ 11 Abs. 4 in der Fassung des RRB vom 28. 8. 2001 (wirksam seit 6. 9. 2001).
-
-5
-1. 5. 2004 67
-
-772.140
-
-Energie- und Wasserversorgung
-
 3
-
 Bei Betrieben, für die seitens der Steuerverwaltung keine Steuerquote festgesetzt wird oder die nicht steuerpflichtig sind, bestimmt der
 SFB die anrechenbare Lohnsumme aufgrund einer Eigendeklaration
 der relevanten Lohndaten durch die Betriebe. Ein analoges Verfahren
@@ -273,6 +268,13 @@ werden. Die Auszahlung des Strompreis-Bonus erfolgt bei Vorliegen
 aller notwendigen Angaben. Es obliegt dem Betrieb, die fehlenden Angaben nachzureichen.
 4
 Wird der Antrag zur Auszahlung des Strompreis-Bonus vom Bonusberechtigten im Verlaufe des Auszahlungsjahrs nicht beigebracht, verwirkt der Anspruch auf Ende des Auszahlungsjahres.
+
+6
+
+Lenkungsabgabe und Strompreis-Bonus: V
+
+772.140
+
 Übergangsbestimmungen
 § 14. Betriebe, die Elektrizität aus dem 11kV-Netz beziehen und mit
 diesen günstigeren Tarifen einen unterdurchschnittlichen Beitrag an
@@ -286,31 +288,40 @@ Der Strompreisbonus für Betriebe gemäss § 24 EnG beträgt im ersten Jahr 0,5%
 § 16. Die gemäss § 33 EnG festgelegte Höhe der Lenkungsabgabe
 wird aufkommensneutral den bei Inkraftsetzen der Verordnung gültigen Tarifen gemäss Verordnung betreffend Elektrizitätstarife (E-4.99)
 angepasst.
-
-6
-
-Lenkungsabgabe und Strompreis-Bonus: V
-
-772.140
-
 § 17. Die gemäss § 18 EnG zum Zeitpunkt der Inkraftsetzung der
 Verordnung von der Lenkungsabgabe befreiten Grossbezüger werden
 durch das Amt für Umwelt und Energie bestimmt.
 2
 Von der Lenkungsabgabe befreit sind ebenfalls die Schweizerischen
 Bundesbahnen.
-Diese Verordnung ist zu publizieren; sie wird am 1. April 1999 wirksam.2)
+Diese Verordnung ist zu publizieren; sie wird am 1. April 1999 wirksam.5)
 
-Anhang 1: Abgabenhöhe
+5)
+
+Publiziert am 22. 5. 1999.
+
+7
+1. 1. 2007 75
+
+772.140
+
+Energie- und Wasserversorgung
+
+Anhang 1:6) Abgabenhöhe
 Die kantonale Lenkungsabgabe beträgt:
-a) auf Haushalttarifen
-5,6 Rappen/kWh bei Hochtarif
-2,6 Rappen/kWh bei Niedertarif
-3,7 Rappen/kWh bei Einfachtarif
-b) auf Gewerbetarifen
-6,0 Rappen/kWh bei Hochtarif
-4,3 Rappen/kWh bei Niedertarif
-5,9 Rappen/kWh bei Einfachtarif
+Für die Netzebene 7 ohne Leistungsmessung
+Einfachtarif bis und mit 7'500 kWh . . . . . . . . . . . . . . . . . 4,9 Rp./kWh
+Einfachtarif ab 7'500 kWh . . . . . . . . . . . . . . . . . . . . . . . . 5,9 Rp./kWh
+Normaltarif bis und mit 4'500 kWh . . . . . . . . . . . . . . . . . 4,9 Rp./kWh
+Normaltarif ab 4'500 kWh . . . . . . . . . . . . . . . . . . . . . . . . 6,0 Rp./kWh
+Spartarif bis und mit 4'500 kWh . . . . . . . . . . . . . . . . . . . 3,9 Rp./kWh
+Spartarif ab 4'500 kWh . . . . . . . . . . . . . . . . . . . . . . . . . . . 4,3 Rp./kWh
+Für alle anderen Netzebenen inklusive Netzebene 7 mit Leistungsmessung
+Normaltarif . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4,4 Rp./kWh
+Spartarif . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3,1 Rp./kWh
+Die Bezeichnung der Netzebenen erfolgt analog den Bezeichnungen in
+der Verordnung betreffend Netznutzungsentgelte vom 5. Dezember
+2006.
 Anhang 2: Definition der Begriffe und Erläuterung
 der Berechnungsgänge
 Wann ist ein Betrieb Energiekostenintensiv?
@@ -325,16 +336,15 @@ Wie wird der Einsatz energetisch effizienter Produktionsmethoden beurteilt?
 Der Einsatz energetisch effizienter Produktionsmethoden ist mittels
 einer Energieanalyse zu belegen. Diese ist zu Lasten des Gesuchstellers durch ein anerkanntes Fachinstitut zu erstellen.
 
-2)
+6)
 
-Publiziert am 22. 5. 1999.
+8
 
-7
-1. 5. 2004 67
+Anhang 1 in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 1. 1. 2007).
+
+Lenkungsabgabe und Strompreis-Bonus: V
 
 772.140
-
-Energie- und Wasserversorgung
 
 Es gelten folgende Definitionen und Berechnungsgänge:
 Gesamtumsatz
@@ -349,7 +359,7 @@ MWSt-Abrechnung, zuzüglich der direkten Energiekosten.
 Direkte Energiekosten
 Die direkten Energiekosten berechnen sich aus der Summe der
 Energiebezugskosten aller Energieträger, zuzüglich Lenkungsabgabe
-und Förderabgabe.3)
+und Förderabgabe.7)
 Nettomehrbelastung
 Die Nettomehrbelastung entspricht den bezahlten Lenkungsabgaben, abzüglich des erhaltenen Strompreis-Bonus.
 Standortnachteil
@@ -364,9 +374,10 @@ Anhang 3: Berechnungsgang zur Festlegung der Rückerstattung
 Höhe der Rückerstattung
 Die Höhe der Rückerstattung berechnet sich aus der Höhe des anrechenbaren Standortnachteils abzüglich 0,5% der energiekostenbereinigten Bruttowertschöpfung.
 Der Standortnachteil ist bis zur Höhe der Nettomehrbelastung anrechenbar.
-3)
-
-8
+7)
 
 Anhang 2, Abschn. mit Untertitel «Direkte Energiekosten» geändert durch
 RRB vom 21. 10. 2003 (wirksam seit 22. 2. 2004, publiziert am 25. 2. 2004).
+
+9
+1. 1. 2007 75
