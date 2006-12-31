@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.13"
 title: "Gesetz über die berufliche Vorsorge der Magistraten der Exekutive, der Justiz und der Staatsanwaltschaft"
 lang: "fr"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/95495/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/95496/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18884"
 format: "pdf"
 ---
@@ -14,10 +14,9 @@ format: "pdf"
 
 Loi
 sur la prévoyance professionnelle des magistrats
-de l'ordre exécutif, judiciaire,
-et du ministère public
+de l'ordre exécutif, judiciaire, et du ministère public
 du 23 juin 1999
-
+______________________________________________________________
 Le Grand Conseil du canton du Valais
 vu les articles 31, alinéa 1, chiffre 1, et 42, alinéa 2 de la Constitution cantonale,
 sur la proposition du Conseil d'Etat,
@@ -30,13 +29,13 @@ de l'ordre exécutif, judiciaire et du ministère public.
 Sont considérés comme magistrats au sens de l'alinéa 1 les membres du
 Conseil d'Etat, du Tribunal cantonal, le chancelier d'Etat, les procureurs, les
 juges des mineurs, les juges de district et les juges d'instruction pénale.
-Art. 2
+Art. 21
 
-Magistrats de l'ordre judiciaire et du ministère public
-et chancelier d'Etat
+Magistrats de l'ordre judiciaire et du ministère public et chancelier
+d'Etat
 1
-Les magistrats de l'ordre judiciaire et du ministère public, ainsi que le chancelier d'Etat, sont affiliés à la Caisse de prévoyance du personnel de l'Etat du
-Valais (CPPEV) et soumis aux dispositions statutaires de celle-ci.
+Les magistrats de l'ordre judiciaire et du ministère public, ainsi que le chancelier d'Etat, sont affiliés à la caisse de prévoyance du personnel de l'Etat du
+Valais (CPPEV) et soumis aux dispositions régissant celle-ci.
 2
 La catégorie d'assurés à laquelle les magistrats appartiennent est fixée par
 voie d'ordonnance. Il pourra être opéré une distinction selon les catégories de
@@ -51,12 +50,11 @@ Conseillers d'Etat
 Les membres du Conseil d'Etat demeurent soumis au régime de pensions
 établi par le règlement du 30 mars 1979 concernant le régime de pensions des
 magistrats de l'ordre exécutif, judiciaire et du ministère public (ci-après: règlement du 30 mars 1979), sous réserve des modifications dictées impérativement par la législation fédérale dans le domaine de la prévoyance professionnelle et des modifications ci-après.
+2
+Il est fait application d'un montant de coordination correspondant à la rente
 
 172.13
--22
-
-Il est fait application d'un montant de coordination correspondant à la rente
-vieillesse maximale simple de l'AVS.
+-2vieillesse maximale simple de l'AVS.
 3
 Le taux de cotisation est identique à celui valant pour les autres magistrats
 dont l'âge de la retraite statutaire est fixé à 60 ans.
@@ -138,3 +136,20 @@ La présente loi entre en vigueur le 1er janvier 2000.
 Ainsi adopté en deuxième lecture au Grand Conseil, à Sion, le 23 juin 1999.
 La présidente du Grand Conseil: Marie-Paule Zufferey-Ravaz
 Les secrétaires: Madeleine Mayor, Hans-Peter Constantin
+Intitulé et modifications
+
+Publication
+
+Entrée
+en vigueur
+
+L régissant les institutions étatiques de prévoyance du 12 octobre 2006
+1
+Modification du 9 mai 2001: n.t.: art. 2
+a.: abrogé; n.: nouveau; n.t .: nouvelle teneur
+
+RO/VS 1999, 40
+BO No 43/2006
+
+1.1.2000
+1.1.2007
