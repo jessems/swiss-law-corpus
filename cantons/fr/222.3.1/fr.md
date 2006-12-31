@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "222.3.1"
 title: "Ausführungsgesetz über den Mietvertrag und den nichtlandwirtschaftlichen Pachtvertrag"
 lang: "fr"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/24834/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/24835/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5535"
 format: "pdf"
 ---
@@ -141,15 +141,13 @@ Art. 11
 Convocation
 1 Les parties sont convoquées au moins dix jours à l’avance, par lettre
 recommandée énonçant l’objet de l’audience.
-2 Lorsque la chose louée sert de logement à la famille et que le litige porte
-sur la validité du congé ou la prolongation du bail, le conjoint du locataire
-est également convoqué, par pli recommandé séparé.
+2 Lorsque la chose louée sert de logement à la famille ou au couple et que
+le litige porte sur la validité du congé ou la prolongation du bail, le
+conjoint ou le partenaire enregistré du locataire est également convoqué,
+par pli recommandé séparé.
 Art. 12
-
 Assistance et représentation
-
 1 Les parties comparaissent personnellement. L’article 106 al. 2 du code du
-
 28 avril 1953 de procédure civile est réservé.
 2 Les parties peuvent se faire assister ou représenter devant la commission
 par une personne autorisée à exercer la profession d’avocat.
@@ -203,16 +201,14 @@ sur les conclusions prises par les parties.
 mentionnés à l’article 15, un résumé des déclarations des parties et des
 témoins.
 Art. 17
-
 Notification
-
 1 Le procès-verbal est notifié aux parties soit séance tenante, soit à bref
-
 délai par pli recommandé.
 2 Lorsqu’une décision est rendue, seule cette dernière est notifiée, par pli
 recommandé.
-3 Le procès-verbal ou la décision est aussi notifié au conjoint du locataire si
-les conditions énoncées à l’article 11 al. 2 sont réunies.
+3 Le procès-verbal ou la décision est aussi notifié au conjoint ou au
+partenaire enregistré du locataire si les conditions énoncées à l’article 11
+al. 2 sont réunies.
 4 Une copie du procès-verbal ou de la décision est transmise au Service.
 5 Le procès-verbal ou la décision mentionne également la faculté pour les
 parties de porter le litige devant le tribunal des baux, dans un délai de
@@ -359,6 +355,6 @@ Art. 30
 Entrée en vigueur
 Le Conseil d’Etat est chargé de l’exécution de la présente loi dont il fixe la
 date d’entrée en vigueur. 1)
-1) Date d’entrée en vigueur: 1er janvier 1997 (ACE 27.8.1996).
+1) Date d’entrée en vigueur : 1er janvier 1997 (ACE 27.8.1996).
 
 9
