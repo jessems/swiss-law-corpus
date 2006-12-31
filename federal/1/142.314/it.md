@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Ordinanza 3 dell' 11 agosto 1999 sull'asilo relativa al trattamento di dati personali (Ordinanza 3 sull'asilo, OAsi 3)"
 short: "OAsi 3"
 lang: "it"
-version: "2006-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20060529/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20060529-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa al trattamento di dati personali
 142.314
 
 (Ordinanza 3 sull’asilo, OAsi 3)
-dell’11 agosto 1999 (Stato 23 maggio 2006)
+dell’11 agosto 1999 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 119 della legge del 26 giugno 19981 sull’asilo (legge),
@@ -48,7 +48,7 @@ amministrazione delle spese di assistenza;
 
 g.
 
-... 5
+...5
 
 h.
 
@@ -68,17 +68,18 @@ d’origine dei richiedenti l’asilo. Non vi figurano né dati personali partic
 degni di protezione né profili della personalità. Se un documento proveniente da una
 fonte non pubblica contiene nomi di persone, il documento è anonimizzato prima di
 essere registrato nel sistema. Hanno accesso ai dati i collaboratori dell’Ufficio
-federale e della Commissione svizzera di ricorso in materia d’asilo (CRA). L’Ufficio
-federale può rendere accessibile le informazioni registrate in Artis alle seguenti
-autorità mediante procedura di richiamo:
+federale e del Tribunale amministrativo federale. 8 L’Ufficio federale può rendere
 
 RU 1999 2351
+1
 RS 142.31
+2
 I rinvii che figurano dopo i titoli degli articoli si riferiscono ai relativi articoli della legge.
+3
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 4
-Abrogate dal n. 5 dell'all. 3 all'O del 12 apr. 2006 concernente il sistema d’informazione
+Abrogate dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
 centrale sulla migrazione, con effetto dal 29 mag. 2006 (RS 142.513).
 5
 Abrogata dal n. I dell’O del 3 lug. 2001 (RU 2001 1752).
@@ -86,14 +87,16 @@ Abrogata dal n. I dell’O del 3 lug. 2001 (RU 2001 1752).
 Introdotta dal n. I dell’O del 3 lug. 2001 (RU 2001 1752).
 7
 Introdotta dal n. I dell’O del 3 lug. 2001 (RU 2001 1752).
-1
-2
-3
+8
+Nuovo testo del per. giusta il n. II 6 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 
 142.314
 
 Cittadinanza. Domicilio. Dimora
 
+accessibile le informazioni registrate in Artis alle seguenti autorità mediante procedura di richiamo:
 a.
 
 alle autorità cantonali di polizia degli stranieri;
@@ -106,7 +109,7 @@ richiedenti l’asilo;
 c.
 
 alle autorità analoghe di Stati esteri nonché alle organizzazioni internazionali,
-con le quali la Svizzera intrattiene uno scambio istituzionalizzato di informazione sui Paesi.8
+con le quali la Svizzera intrattiene uno scambio istituzionalizzato di informazione sui Paesi.9
 
 3 L’amministrazione dei prestiti gestisce i prestiti concessi ai rifugiati riconosciuti.
 
@@ -125,7 +128,7 @@ nell’analisi di documenti giuridici.
 assistenza fornite dai Cantoni o su loro mandato. Hanno accesso ai dati i collaboratori
 dell’Ufficio federale che si occupano dell’indennizzo delle prestazioni di assistenza ai
 Cantoni.
-7 ...9
+7 ...10
 8 La banca dati sui casi medici contiene fatti e decisioni relativi ai casi medici. Essa è
 
 intesa ad agevolare una prassi unitaria riguardo ai casi medici. Hanno accesso ai dati i
@@ -134,15 +137,15 @@ collaboratori dell’Ufficio federale che si occupano dei casi medici.
 
 individuali al ritorno versati ai richiedenti l’asilo. Hanno accesso alla banca dati i
 collaboratori dell’Ufficio federale che si occupano del controllo e della valutazione
-dell’aiuto individuale al ritorno.10
+dell’aiuto individuale al ritorno.11
 10 Nella banca dati LINGUA sono registrati i nomi degli esperti nonché dei richiedenti l’asilo di cui è stata allestita una perizia LINGUA; il contenuto della perizia non
 figura nella banca dati. Hanno accesso ai dati i collaboratori del servizio LINGUA
-dell’Ufficio federale.11
+dell’Ufficio federale.12
 
-8
 9
 10
 11
+12
 
 2
 
@@ -218,7 +221,7 @@ legge, circa l’ammissibilità della trasmissione del risultato alle autorità 
 
 Cittadinanza. Domicilio. Dimora
 
-Art. 6 a 812
+Art. 6 a 813
 Art. 9
 
 Comunicazione in singoli casi
@@ -243,7 +246,7 @@ l’adempimento dei loro compiti legali e se il trattamento da parte dell’auto
 richiedente è compatibile con lo scopo definito in materia dalla legge.
 2 La consegna di liste con dati personali a privati è vietata.
 
-Art. 1113
+Art. 1114
 Art. 12
 
 Sicurezza dei dati
@@ -253,11 +256,11 @@ Sicurezza dei dati
 federale prende i provvedimenti tecnici e organizzativi appropriati
 secondo le disposizioni di protezione dei dati per prevenire la perdita, la falsificazione, la distruzione e il trattamento non autorizzato dei dati.
 
-2 ...14
+2 ...15
 3 In caso di trasporto o di trasmissione di dati personali occorre garantire che non
 
 possano essere letti, copiati, modificati o cancellati senza autorizzazione.
-4 e 5 ...15
+4 e 5 ...16
 
 Art. 13
 
@@ -266,20 +269,20 @@ Archiviazione
 I dati che non sono più necessari vanno archiviati o distrutti. L’archiviazione o la
 distruzione dei dati avviene in collaborazione con l’Archivio federale.
 
-12
 13
 14
 15
+16
 
 4
 
-Abrogati dal n. 5 dell'all. 3 all'O del 12 apr. 2006 concernente il sistema d’informazione
+Abrogati dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
 centrale sulla migrazione, con effetto dal 29 mag. 2006 (RS 142.513).
-Abrogato dal n. 5 dell'all. 3 all'O del 12 apr. 2006 concernente il sistema d’informazione
+Abrogato dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
 centrale sulla migrazione, con effetto dal 29 mag. 2006 (RS 142.513).
-Abrogato dal n. 5 dell'all. 3 all'O del 12 apr. 2006 concernente il sistema d’informazione
+Abrogato dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
 centrale sulla migrazione, con effetto dal 29 mag. 2006 (RS 142.513).
-Abrogati dal n. 5 dell'all. 3 all'O del 12 apr. 2006 concernente il sistema d’informazione
+Abrogati dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
 centrale sulla migrazione, con effetto dal 29 mag. 2006 (RS 142.513).
 
 Ordinanza 3 sull'asilo
@@ -290,7 +293,7 @@ Art. 14
 
 Statistica, pianificazione e ricerca
 
-1 ...16
+1 ...17
 2 A scopo di ricerca o di pianificazione, l’Ufficio federale può comunicare dati per-
 
 sonali ad autorità, a università e a loro istituti nonché a organizzazioni private. I dati
@@ -304,9 +307,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1999.
 
-16
+17
 
-Abrogato dal n. 5 dell'all. 3 all'O del 12 apr. 2006 concernente il sistema d’informazione
+Abrogato dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
 centrale sulla migrazione, con effetto dal 29 mag. 2006 (RS 142.513).
 
 5
@@ -315,13 +318,13 @@ centrale sulla migrazione, con effetto dal 29 mag. 2006 (RS 142.513).
 
 Cittadinanza. Domicilio. Dimora
 
-Allegati 1 e 217
+Allegati 1 e 218
 
-17
+18
 
 6
 
-Abrogati dal n. 5 dell'all. 3 all'O del 12 apr. 2006 concernente il sistema d’informazione
+Abrogati dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
 centrale sulla migrazione, con effetto dal 29 mag. 2006 (RS 142.513).
 
 Ordinanza 3 sull'asilo
@@ -330,7 +333,7 @@ Ordinanza 3 sull'asilo
 Allegato 3
 
 Modifica del diritto vigente
-L’ordinanza del 18 novembre 199218 concernente il sistema AUPER
+L’ordinanza del 18 novembre 199219 concernente il sistema AUPER
 automatizzato di registrazione delle persone (ordinanza AUPER)
 è modificata come segue:
 Ingresso
@@ -354,9 +357,9 @@ Abrogati
 Art. 18
 ...
 
-18
+19
 
-RS 142.315. Le modificazioni qui appresso sono inserite nell’O menzionata.
+RS 142.315. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 7
 
