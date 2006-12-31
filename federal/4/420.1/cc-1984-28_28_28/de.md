@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/28_28_28"
 title: "Bundesgesetz vom 7. Oktober 1983 über die Förderung der Forschung und der Innovation (Forschungs- und Innovationsförderungsgesetz, FIFG)"
 short: "FIFG"
 lang: "de"
-version: "2004-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/28_28_28/20040301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-28_28_28-20040301-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/28_28_28/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-28_28_28-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ Bundesgesetz
 420.1
 
 (Forschungsgesetz [FG])
-vom 7. Oktober 1983 (Stand am 5. Oktober 2004)
+vom 7. Oktober 1983 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 27 und 27sexies der Bundesverfassung1, 2
+gestützt auf die Artikel 27 und 27sexies der Bundesverfassung1,2
 nach Einsicht in eine Botschaft des Bundesrates vom 18. November 19813,
 beschliesst:
 
@@ -151,7 +151,6 @@ Art. 5a
 1 Der Schweizerische Wissenschafts- und Technologierat ist das beratende Organ des
 
 Bundesrates für alle Fragen der Wissenschafts-, Forschungs- und Technologiepolitik.
-
 2 Er beschafft und überprüft die Grundlagen für eine gesamtschweizerische Wissen-
 
 schafts-, Forschungs- und Technologiepolitik, erarbeitet zuhanden des Bundesrates
@@ -159,8 +158,9 @@ Gesamtkonzepte und schlägt ihm Massnahmen zu ihrer Verwirklichung vor.
 3 Aus
 
 eigener Initiative oder im Auftrag des Bundesrates, des Eidgenössischen
-Departementes des Innern oder des Eidgenössischen Volkswirtschaftsdepartementes
+Departements des Innern oder des Eidgenössischen Volkswirtschaftsdepartements
 nimmt er zu einzelnen wissenschafts-, forschungs- und technologiepolitischen Vorhaben oder Problemen Stellung.
+
 4 Er führt zudem Studien zur Technologiefolgeabschätzung durch.
 5 Der Bundesrat wählt die Mitglieder des Wissenschafts- und Technologierates und
 
@@ -196,8 +196,6 @@ direkte Beiträge und andere Massnahmen der Bundesverwaltung.
 2 Der Bundesrat kann den Schweizerischen Nationalfonds beauftragen, Forschungs-
 
 programme von gesamtschweizerischer Bedeutung (Nationale Forschungsprogramme) durchzuführen und Nationale Forschungsschwerpunkte zu unterstützen.7
-3 Der Bundesrat kann die kritische Auseinandersetzung über Sinn und Ziele von
-Wissenschaft und Technologie in der Gesellschaft durch Beiträge an geeignete
 
 5
 
@@ -205,8 +203,8 @@ Wissenschaft und Technologie in der Gesellschaft durch Beiträge an geeignete
 7
 
 Eingefügt durch Art. 19 des BG vom 22. März 1991 über die Hochschulförderung
-[AS 1992 1027]. Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Aug.
-2000 (AS 2000 1858 1860; BBl 1999 297).
+[AS 1992 1027]. Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit
+1. Aug. 2000 (AS 2000 1858 1860; BBl 1999 297).
 Heute: nach dem BG vom 8. Okt. 1999 (SR 414.20).
 Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Aug. 2000
 (AS 2000 1858 1860; BBl 1999 297).
@@ -218,11 +216,15 @@ Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Aug. 2000
 Förderung im allgemeinen und Forschung im Rahmen der Europäischen
 Zusammenarbeit (COST)
 
+3 Der Bundesrat kann die kritische Auseinandersetzung über Sinn und Ziele von
+
+Wissenschaft und Technologie in der Gesellschaft durch Beiträge an geeignete
 Institutionen fördern. Der Bundesrat regelt die Bemessung der Beiträge und das
 Verfahren.8
-4 Der Bundesrat kann die Valorisierung des Wissens sowie den Wissens- und Technologietransfer über Leistungsvereinbarungen, die er mit Dritten abschliesst, fördern.
-Er regelt die Bemessung der Beiträge und das Verfahren.9
+4 Der Bundesrat kann die Valorisierung des Wissens sowie den Wissens- und Tech-
 
+nologietransfer über Leistungsvereinbarungen, die er mit Dritten abschliesst, fördern.
+Er regelt die Bemessung der Beiträge und das Verfahren.9
 Art. 7
 
 Aufgaben der Institutionen der Forschungsförderung
@@ -246,7 +248,8 @@ Der Schweizerische Nationalfonds erhält von den bewilligten Krediten Beiträge,
 namentlich:
 a.
 
-Forschungsprojekte an Hochschulen und Forschungsinstituten sowie von unabhängigen Forschern zu fördern;
+Forschungsprojekte an Hochschulen und Forschungsinstituten sowie von
+unabhängigen Forschern zu fördern;
 
 b.
 
@@ -274,7 +277,6 @@ g.
 Grundlagen für seine Forschungspolitik zu erarbeiten;
 
 h.10 Nationale Forschungsschwerpunkte zu unterstützen.
-
 8
 9
 10
@@ -308,7 +310,8 @@ fördern, insbesondere durch Veranstaltung und Unterstützung wissenschaftlicher
 
 c.
 
-die wissenschaftliche Zusammenarbeit mit ähnlichen ausländischen oder internationalen Institutionen zu pflegen;
+die wissenschaftliche Zusammenarbeit mit ähnlichen ausländischen oder
+internationalen Institutionen zu pflegen;
 
 d.
 
@@ -335,7 +338,6 @@ Finanzierung und Freigabe der Mittel
 1 Die Bundesversammlung bewilligt den Höchstbetrag der finanziellen Mittel jeweils
 
 für mehrere Jahre mit einfachem Bundesbeschluss.
-
 2 Die im Voranschlag des Bundes eingestellten Zahlungskredite werden aufgrund der
 
 von den Institutionen vorgelegten Verteilungspläne freigegeben.
@@ -347,12 +349,10 @@ Rückerstattung
 
 Unrecht ausbezahlt worden sind oder wenn der Empfänger die auferlegten Pflichten
 trotz Mahnung nicht erfüllt hat.
-
 2 Der Rückerstattungsanspruch verjährt mit Ablauf eines Jahres, nachdem der Geld-
 
 geber davon Kenntnis erhalten hat, in jedem Fall jedoch fünf Jahre nach Entstehung
 des Anspruchs.
-
 3 ...11
 
 Art. 12
@@ -379,7 +379,6 @@ Zusammenarbeit (COST)
 2 Die Institutionen verwenden die Rückzahlungen für die ihnen vom Bund übertra-
 
 genen Aufgaben. Sie informieren darüber in ihren Jahresberichten.
-
 3 ...12
 
 Art. 13
@@ -388,66 +387,18 @@ Rechtsschutz
 
 1 Die Institutionen der Forschungsförderung regeln ihr Verfahren für Verfügungen
 
-über Beiträge13. Dieses muss den Anforderungen der Artikel 10 und 26-38 des Verwaltungsverfahrensgesetzes vom 20. Dezember 196814 entsprechen.
-2 Gegen Verfügungen, welche die Institutionen nach diesem Gesetz erlassen, können
+über Beiträge13. Dieses muss den Anforderungen der Artikel 10 und 26–38 des
+Bundesgesetzes vom 20. Dezember 196814 über das Verwaltungsverfahren entsprechen.
+2 Das Beschwerdeverfahren richtet sich nach den allgemeinen Bestimmungen über
 
-die Gesuchsteller Beschwerde bei der Rekurskommission für Forschungsförderung
-erheben. Die Rekurskommission entscheidet über die Gewährung von Beiträgen
-letztinstanzlich.
-
-3 Der Beschwerdeführer kann rügen:
-
-a.
-
-die Verletzung von Bundesrecht einschliesslich Überschreitung oder Missbrauch des Ermessens;
-
-b.
-
-die unrichtige oder unvollständige Feststellung des rechtserheblichen Sachverhaltes.
-
-4 Die Namen der Referenten und wissenschaftlichen Gutachter dürfen nur mit deren
-Einverständnis dem Beschwerdeführer bekannt gegeben werden.
-5 Im übrigen richtet sich das Beschwerdeverfahren nach dem Verwaltungsverfah-
-
-rensgesetz und dem Bundesrechtspflegegesetz vom 16. Dezember 194315.
-Art. 14
-
-Rekurskommission für Forschungsförderung
-
-1 Der
-
-Bundesrat bestellt eine Rekurskommission für Forschungsförderung. Diese
-setzt sich zusammen aus einem Präsidenten und einem Vizepräsidenten, die über
-richterliche Erfahrung verfügen müssen, sowie aus 13 Sachverständigen.
-
-2 Der Bundesrat regelt die Organisation der Rekurskommission und wählt nach An-
-
-hören der Institutionen der Forschungsförderung den Präsidenten und den Vizepräsidenten sowie die übrigen Mitglieder für eine Amtsdauer von vier Jahren.
-
+die Bundesrechtspflege.15
 3 ...16
+4 Die Namen der Referenten und wissenschaftlichen Gutachter dürfen nur mit deren
 
-12
-13
+Einverständnis dem Beschwerdeführer bekannt gegeben werden.
+5 ...17
 
-14
-15
-16
-
-6
-
-Aufgehoben durch Anhang Ziff. 4 der V vom 3. Febr. 1993 über Vorinstanzen des
-Bundesgerichts und des Eidgenössischen Versicherungsgerichts (SR 173.51).
-Fassung gemäss Anhang Ziff. 4 der V vom 3. Febr. 1993 über Vorinstanzen des
-Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994
-(SR 173.51).
-SR 172.021
-SR 173.110
-Aufgehoben durch Anhang 3 Ziff. 9 der V vom 3. Febr. 1993 über Organisation und
-Verfahren eidgenössischer Rekurs- und Schiedskommissionen (SR 173.31).
-
-Forschungsgesetz
-
-420.1
+Art. 1418
 
 3. Abschnitt:
 Direkte Beiträge und andere Massnahmen der Bundesverwaltung
@@ -461,14 +412,44 @@ Gesetz und die Spezialgesetze, für deren Durchführung sie verantwortlich ist (
 Abs. 1 Bst. d).
 2 Sie berücksichtigt dabei die Hochschulen und ihre Forschungseinrichtungen.
 
+12
+13
+
+14
+15
+16
+17
+18
+
+6
+
+Aufgehoben durch Anhang Ziff. 4 der V vom 3. Febr. 1993 über Vorinstanzen des
+Bundesgerichts und des Eidgenössischen Versicherungsgerichts (SR 173.51).
+Fassung gemäss Anhang Ziff. 4 der V vom 3. Febr. 1993 über Vorinstanzen des
+Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994
+(SR 173.51).
+SR 172.021
+Fassung gemäss Anhang Ziff. 39 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Aufgehoben durch Anhang Ziff. 39 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+Aufgehoben durch Anhang Ziff. 39 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+Aufgehoben durch Anhang Ziff. 39 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+
+Forschungsgesetz
+
 Art. 16
+
+420.1
 
 Zuständigkeiten
 
 1 Durch Verordnung der Bundesversammlung können Forschungsanstalten errichtet
 
 und bestehende ganz oder teilweise übernommen werden. Diese sind aufzuheben,
-wenn für sie kein Bedürfnis mehr besteht.17
+wenn für sie kein Bedürfnis mehr besteht.19
 2 Der Bundesrat sorgt dafür, dass diese Forschungsstätten administrativ zusammen-
 
 gefasst und zweckmässig organisiert sind und dass ihr Aufgabenbereich veränderten
@@ -489,7 +470,9 @@ Forschungsstätten und anderen Einrichtungen, die der Forschung dienen,
 Beiträge gewähren, und an seine Leistungen die Bedingung knüpfen, dass sie
 zusammengefasst und reorganisiert werden.
 
-4 Wenn die Massnahmen nach den Absätzen 1, 2 und 3 Aufgaben der Forschungsorgane oder der Schweizerischen Hochschulkonferenz berühren, sind diese vorher
+4 Wenn die Massnahmen nach den Absätzen 1, 2 und 3 Aufgaben der Forschungs-
+
+organe oder der Schweizerischen Hochschulkonferenz berühren, sind diese vorher
 anzuhören.
 5 Die Departemente können für Aufgaben im öffentlichen Interesse Forschungsauf-
 
@@ -498,24 +481,7 @@ träge erteilen oder sich an den Kosten von Forschungsvorhaben beteiligen.
 
 7 Der Bundesrat kann die Kompetenzen nach den Absätzen 2, 3b und 3c an ein
 
-Departement delegieren.18
-
-17
-
-18
-
-Fassung gemäss Art. 40 Abs. 2 Ziff. 2 des ETH-Gesetzes vom 4. Okt. 1991 (SR 414.110),
-in der Fassung des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4265
-4277; BBl 2002 3465).
-Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Aug. 2000
-(AS 2000 1858 1860; BBl 1999 297).
-
-7
-
-420.1
-
-Förderung im allgemeinen und Forschung im Rahmen der Europäischen
-Zusammenarbeit (COST)
+Departement delegieren.20
 
 3. Kapitel: Zusammenarbeit der Forschungsorgane
 1. Abschnitt: Selbstkoordination
@@ -531,10 +497,27 @@ Koordination zwischen den Forschungsorganen
 1 Die Forschungsorgane koordinieren ihre Tätigkeiten durch rechtzeitige Information
 
 und Zusammenarbeit.
+19
+
+20
+
+Fassung gemäss Art. 40 Abs. 2 Ziff. 2 des ETH-Gesetzes vom 4. Okt. 1991 (SR 414.110),
+in der Fassung des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4265 4277; BBl 2002 3465).
+Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Aug. 2000
+(AS 2000 1858 1860; BBl 1999 297).
+
+7
+
+420.1
+
+Förderung im allgemeinen und Forschung im Rahmen der Europäischen
+Zusammenarbeit (COST)
+
 2 Sie berücksichtigen dabei die Bedürfnisse der Lehre, die ohne Bundeshilfe durch-
 
 geführte Forschung, die Forschung im Ausland sowie die Koordination nach dem
-Hochschulförderungsgesetz19.
+Hochschulförderungsgesetz21.
 
 2. Abschnitt: Koordination durch den Bundesrat
 Art. 19
@@ -543,11 +526,12 @@ Art. 19
 und wirksam verwendet werden.
 2 Lässt sich die Zusammenarbeit nicht durch Selbstkoordination verwirklichen, trifft
 
-der Bundesrat die erforderlichen Massnahmen. Er kann zu diesem Zweck insbesondere bestehenden Kommissionen bestimmte Koordinationsaufträge erteilen oder besondere Kommissionen einsetzen.
+der Bundesrat die erforderlichen Massnahmen. Er kann zu diesem Zweck insbesondere bestehenden Kommissionen bestimmte Koordinationsaufträge erteilen oder
+besondere Kommissionen einsetzen.
 3 Der Bund stellt die Information über die Forschungs- und Entwicklungsprojekte
 
 der Bundesverwaltung und des ETH-Bereichs nach Artikel 1 ETH-Gesetz vom
-4. Oktober 199120 sicher. Er führt dazu eine Datenbank.21
+4. Oktober 199122 sicher. Er führt dazu eine Datenbank.23
 
 3. Abschnitt: Forschungspolitische Planung
 Art. 20
@@ -555,13 +539,6 @@ Art. 20
 Mittel der Planung
 
 Mittel der Planung sind:
-
-19
-20
-21
-
-8
-
 a.
 
 die Ziele für eine schweizerische Forschungspolitik;
@@ -569,15 +546,6 @@ die Ziele für eine schweizerische Forschungspolitik;
 b.
 
 die Mehrjahresprogramme;
-
-Heute: nach dem BG vom 8. Okt. 1999 (SR 414.20).
-SR 414.110
-Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Aug. 2000
-(AS 2000 1858 1860; BBl 1999 297).
-
-Forschungsgesetz
-
-420.1
 
 c.
 
@@ -594,32 +562,51 @@ Ziele
 1 Die
 
 Ziele legen Dringlichkeiten und Schwerpunkte der schweizerischen Forschungspolitik fest.
-2 Sie berücksichtigen die wichtigsten Forschungsbedürfnisse des Landes, die Aufgaben der Forschungsorgane und die im Zusammenhang mit der Anwendung von Spezialgesetzen des Bundes erforderlichen Forschungsmassnahmen.
+
+2 Sie berücksichtigen die wichtigsten Forschungsbedürfnisse des Landes, die Auf-
+
+gaben der Forschungsorgane und die im Zusammenhang mit der Anwendung von
+Spezialgesetzen des Bundes erforderlichen Forschungsmassnahmen.
 3 Sie dienen als Grundlage für die Mehrjahresprogramme, die Richtlinien der Regie-
 
 rungspolitik und die Finanzplanung des Bundes.
+21
+22
+23
+
+8
+
+Heute: nach dem BG vom 8. Okt. 1999 (SR 414.20).
+SR 414.110
+Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Aug. 2000
+(AS 2000 1858 1860; BBl 1999 297).
+
+Forschungsgesetz
+
 Art. 22
+
+420.1
 
 Ausarbeitung der Ziele
 
-1 Der Schweizerische Wissenschafts- und Technologierat22 arbeitet unter Beizug der
+1 Der Schweizerische Wissenschafts- und Technologierat24 arbeitet unter Beizug der
 
 interessierten Kreise zuhanden des Bundesrates Vorschläge für die Ziele aus.
-
 2 Der Bundesrat legt die Ziele nach Anhören der Schweizerischen Hochschulkonfe-
 
 renz, der Forschungsorgane und anderer Betroffener fest.
-
 3 Er passt die Ziele veränderten Verhältnissen an.
 
 Art. 23
 
 Mehrjahresprogramme
 
-1 Die Mehrjahresprogramme geben Aufschluss über die forschungspolitischen Ab-
+1 Die
 
-sichten der Forschungsorgane und über die mittelfristigen Dringlichkeiten und
+Mehrjahresprogramme geben Aufschluss über die forschungspolitischen
+Absichten der Forschungsorgane und über die mittelfristigen Dringlichkeiten und
 Schwerpunkte ihrer Tätigkeiten.
+
 2 Sie dienen der Koordination und der Zusammenarbeit unter den Forschungsinstan-
 
 zen und enthalten die für eine Botschaft nach Artikel 10 Absatz 1, für die Richtlinien
@@ -644,43 +631,41 @@ die vom Bundesrat bezeichneten Stellen der Bundesverwaltung.
 
 2 Die Empfänger von Hochschulsubventionen liefern die erforderlichen Informatio-
 
-nen über ihre Forschung im Rahmen der nach dem Hochschulförderungsgesetz23 zu
+nen über ihre Forschung im Rahmen der nach dem Hochschulförderungsgesetz25 zu
 erstellenden Planung.
-22
-
-23
-
-Fassung des Ausdrucks gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit
-1. Aug. 2000 (AS 2000 1858 1860; BBl 1999 297). Diese Änd. ist im ganzen Erlass berücksichtigt.
-Heute: nach dem BG vom 8. Okt. 1999 (SR 414.20).
-
-9
-
-420.1
-
 Art. 25
-
-Förderung im allgemeinen und Forschung im Rahmen der Europäischen
-Zusammenarbeit (COST)
 
 Verfahren
 
 1 Die Mehrjahresprogramme sind dem Bundesrat und, soweit sie die Hochschulfor-
 
 schung betreffen, der Schweizerischen Hochschulkonferenz zu unterbreiten.
-
 2 Stimmen sie nicht mit den Zielen überein, sind sie nicht aufeinander abgestimmt
 
 oder übersteigen die Kreditbegehren die voraussichtlich verfügbaren Bundesmittel,
 so kann der Bundesrat eine Überarbeitung der Mehrjahresprogramme verlangen.
+3 Der Bundesrat unterbreitet der Bundesversammlung zusammen mit dem Bundes-
 
-3 Der Bundesrat unterbreitet der Bundesversammlung zusammen mit dem Bundesbe-
-
-schluss nach Artikel 10 einen Bericht über die Mehrjahresprogramme gemäss Artikel
-24.
-
+beschluss nach Artikel 10 einen Bericht über die Mehrjahresprogramme gemäss
+Artikel 24.
 4 Er bestimmt die formalen Anforderungen an die Mehrjahresprogramme.
 5 Die Mehrjahresprogramme sind veränderten Verhältnissen anzupassen.
+
+24
+
+25
+
+Fassung des Ausdrucks gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit
+1. Aug. 2000 (AS 2000 1858 1860; BBl 1999 297). Diese Änd. ist im ganzen Erlass
+berücksichtigt.
+Heute: nach dem BG vom 8. Okt. 1999 (SR 414.20).
+
+9
+
+420.1
+
+Förderung im allgemeinen und Forschung im Rahmen der Europäischen
+Zusammenarbeit (COST)
 
 Art. 26
 
@@ -731,18 +716,7 @@ wollen.
 2 Die Institutionen der Forschungsförderung erstellen einen jährlichen Verteilungs-
 
 plan und unterbreiten ihn dem Eidgenössischen Departement des Innern zur Genehmigung. Das Departement kann die Genehmigungskompetenz einem Bundesamt
-übertragen.24
-
-24
-
-10
-
-Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996 (AS 1996 99;
-BBl 1995 I 845).
-
-Forschungsgesetz
-
-420.1
+übertragen.26
 
 4. Abschnitt: Gemeinsame Bestimmungen für die Forschungsorgane
 Art. 28
@@ -753,19 +727,33 @@ Veröffentlichung und Auswertung der Forschungsergebnisse
 
 keit zugänglich sind, soweit keine Interessen der Geheimhaltung oder vertragliche
 Verpflichtungen der Veröffentlichung entgegenstehen.
-
 2 Sie fördern überdies die Auswertung von Forschungsarbeiten.
 
-Art. 28a25
+Art. 28a27
 
 Umsetzung der Forschungsergebnisse
 
 1 Der Bund kann die Gewährung von Bundesmitteln an die Bedingung knüpfen,
 
 dass:
+26
+27
+
+10
+
+Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
+(AS 1996 99; BBl 1995 I 845).
+Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Aug. 2000
+(AS 2000 1858 1860; BBl 1999 297).
+
+Forschungsgesetz
+
+420.1
+
 a.
 
-das geistige Eigentum oder die Nutzungsrechte an den mit diesen Mitteln erzielten Forschungsergebnissen der arbeitgebenden Institution übertragen
+das geistige Eigentum oder die Nutzungsrechte an den mit diesen Mitteln
+erzielten Forschungsergebnissen der arbeitgebenden Institution übertragen
 werden;
 
 b.
@@ -793,47 +781,45 @@ Statistik
 1 Der Bundesrat ordnet die zur Anwendung dieses Gesetzes notwendigen statisti-
 
 schen Erhebungen an.
-
 2 Er hört vorher die betroffenen Forschungsorgane und, soweit diese Erhebungen
 
 Empfänger von Hochschulsubventionen betreffen, die Schweizerische Hochschulkonferenz an.
-
-3 ...26
-
-25
-26
-
-Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Aug. 2000
-(AS 2000 1858 1860; BBl 1999 297).
-Aufgehoben durch Anhang Ziff. 9 des Bundesstatistikgesetzes vom 9. Oktober 1992
-(SR 431.01).
-
-11
-
-420.1
+3 ...28
 
 Art. 31
-
-Förderung im allgemeinen und Forschung im Rahmen der Europäischen
-Zusammenarbeit (COST)
 
 Berichterstattung
 
 1 Die Forschungsorgane berichten dem Bundesrat periodisch über ihre Tätigkeit und
 
 über die Durchführung der Mehrjahresprogramme; die Empfänger von Hochschulsubventionen berichten über ihre mit Bundesmitteln finanzierte Forschung nach
-Artikel 20 des Hochschulförderungsgesetzes 27.
-
+Artikel 20 des Hochschulförderungsgesetzes29.
 2 Der Bundesrat regelt Art, Umfang und Zeitpunkt der Berichterstattung und orien-
 
 tiert seinerseits die Bundesversammlung.
-Art. 31a28
+Art. 31a30
 
 Leistungsvereinbarungen
 
 Die Departemente können mit den Empfängern von Bundesmitteln Vereinbarungen
 über die mit diesen Mitteln zu erbringenden Leistungen abschliessen. Sie können
 diese Kompetenz an ein Bundesamt übertragen.
+28
+29
+30
+
+Aufgehoben durch Anhang Ziff. 9 des Bundesstatistikgesetzes vom 9. Oktober 1992
+(SR 431.01).
+Heute: nach dem BG vom 8. Okt. 1999 (SR 414.20).
+Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Aug. 2000
+(AS 2000 1858 1860; BBl 1999 297).
+
+11
+
+420.1
+
+Förderung im allgemeinen und Forschung im Rahmen der Europäischen
+Zusammenarbeit (COST)
 
 4. Kapitel: Schlussbestimmungen
 Art. 32
@@ -845,7 +831,7 @@ Vollzug
 Forschungsorgane an.
 2 Der Schweizerische Wissenschafts- und Technologierat berät den Bundesrat beim
 
-Vollzug dieses Gesetzes.29
+Vollzug dieses Gesetzes.31
 Art. 33
 
 Referendum und Inkrafttreten
@@ -853,14 +839,9 @@ Referendum und Inkrafttreten
 1 Das Gesetz untersteht dem fakultativen Referendum.
 2 Es tritt am 1. Januar 1984 in Kraft.
 
-27
-28
-29
+31
 
 12
 
-Heute: nach dem BG vom 8. Okt. 1999 (SR 414.20).
-Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Aug. 2000
-(AS 2000 1858 1860; BBl 1999 297).
-Fassung gemäss Art. 19 des BG vom 22. März 1991 über die Hochschulförderung, in
-Kraft seit 1. Jan. 1992 [AS 1992 1027].
+Fassung gemäss Art. 19 des BG vom 22. März 1991 über die Hochschulförderung,
+in Kraft seit 1. Jan. 1992 [AS 1992 1027].
