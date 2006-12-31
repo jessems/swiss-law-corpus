@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "461.30"
 title: "Loi sur la protection des biens culturels"
 lang: "fr"
-version: "2004-01-06"
-source: "https://www.lexfind.ch/tolv/62520/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/62521/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11819"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Loi
 sur la protection des biens culturels
 
 Etat au
-6 janvier 2004
+er
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 30 janvier 1995,
@@ -523,10 +524,10 @@ CHAPITRE 9
 Dispositions pénales
 Contravention
 
-Art. 37 1A moins qu'elles ne soient visées par les dispositions pénales de la
+Art. 3712) 1A moins qu'elles ne soient visées par les dispositions pénales de la
 loi fédérale sur la protection de la nature et du paysage, les infractions à la
-présente loi et à ses dispositions d'exécution sont passibles des arrêts ou de
-l'amende jusqu'à 20.000 francs.
+présente loi et à ses dispositions d'exécution sont passibles de l'amende
+jusqu'à 40.000 francs.
 2
 
 La tentative et la complicité sont punissables.
@@ -560,6 +561,13 @@ ou de ses dispositions d'exécution est communiquée au département.
 
 Si celui-ci en fait la demande, le dossier doit lui être soumis.
 
+12)
+
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+
+7
+
+461.30
 CHAPITRE 10
 Dispositions finales
 Dissolution du
@@ -567,13 +575,10 @@ fonds
 
 Art. 40 Le fonds cantonal des monuments et des sites est dissous.
 
-7
-
-461.30
 Abrogation
 
 Art. 41 Est abrogée dès l'entrée en vigueur de la présente loi, la loi sur la
-protection des monuments et des sites, du 26 octobre 196412).
+protection des monuments et des sites, du 26 octobre 196413).
 
 Promulgation
 
@@ -594,7 +599,7 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 22 mai 1995.
 L'entrée en vigueur est fixée avec effet au 1er septembre 1995.
 
-12)
+13)
 
 8
 
