@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.1"
 title: "Gesetz über die Ausübung der politischen Rechte"
 lang: "fr"
-version: "2006-10-01"
-source: "https://www.lexfind.ch/tolv/24751/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/24753/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5528"
 format: "pdf"
 ---
@@ -32,6 +32,7 @@ a) les votations et élections populaires en matière cantonale et
 communale ;
 b) l’exercice des droits d’initiative et de referendum en matière cantonale
 et communale ;
+bbis)l’exercice de la motion populaire ;
 c) l’organisation des votations et élections fédérales, dans la mesure où
 celle-là n’est pas régie par le droit fédéral.
 2 La présente loi est applicable par analogie aux associations de communes
@@ -196,8 +197,9 @@ Art. 9
 Incompatibilité
 1 Lors des élections cantonales ou communales, une personne candidate ne
 peut être ni membre du bureau électoral ni scrutateur ou scrutatrice.
-2 De même, les parents en ligne directe et le conjoint d’une personne
-candidate ne peuvent être membres du bureau électoral.
+2 De même, les parents en ligne directe d’une personne candidate ainsi que
+son conjoint ou la personne avec laquelle elle est liée par un partenariat
+enregistré ne peuvent être membres du bureau électoral.
 CHAPITRE 3
 Scrutin
 Art. 10
@@ -685,9 +687,14 @@ Art. 48
 Eligibilité
 1 Toute personne jouissant de l’exercice des droits politiques en matière
 cantonale est éligible au Conseil des Etats, au Conseil d’Etat et à la
-fonction de préfet, si elle est domiciliée dans le canton.
+fonction de préfet, si elle est domiciliée dans le canton. Toutefois, une
+personne ayant siégé au Conseil d’Etat durant trois législatures complètes
+n’y est plus éligible.
 2 Toute personne jouissant de l’exercice des droits politiques n’est éligible
-au Grand Conseil que dans le cercle où elle a son domicile.
+au Grand Conseil que dans le cercle où elle a son domicile. Toutefois, les
+personnes élues et les viennent-ensuite qui changent de cercle électoral en
+cours de législature peuvent conserver leur siège ou être proclamées élues
+au Grand Conseil jusqu’à la fin de la législature.
 3 Toute personne jouissant de l’exercice des droits politiques en matière
 communale est éligible au conseil communal ou au conseil général de la
 commune où elle a son domicile politique.
@@ -711,18 +718,16 @@ prendre des décisions.
 a) le chancelier ou la chancelière d’Etat, le vice-chancelier ou la vicechancelière d’Etat, les secrétaires généraux et les chef-fe-s de service ;
 b) les collaborateurs et collaboratrices de la Chancellerie d’Etat ;
 c) les membres du commandement de la police ;
-d) les personnes qui exercent une fonction dirigeante au sein
-d’établissements cantonaux et d’entreprises au capital social desquels
-le canton participe à hauteur de 50 % au moins.
-
 16
 
 Droits politiques – L
 
 115.1
 
+d) les personnes qui exercent une fonction dirigeante au sein
+d’établissements cantonaux et d’entreprises au capital social desquels
+le canton participe à hauteur de 50 % au moins.
 3 Le Grand Conseil, sur la proposition de son autorité de validation, statue
-
 sur l’incompatibilité à siéger en son sein ou non des personnes élues.
 4 La personne qui, exerçant une fonction déclarée incompatible, accepte
 son élection est réputée démissionnaire de sa fonction.
@@ -758,12 +763,6 @@ mandataire et la suivante, comme son suppléant ou sa suppléante.
 suppléante a le droit et le devoir de donner, au nom des signataires de la
 liste et de manière à les lier juridiquement, toutes les déclarations
 nécessaires pour écarter les difficultés qui viendraient à surgir.
-Art. 53
-Candidature
-personnes candidates font acte de candidature en apposant leur
-signature sur la liste.
-
-1 Les
 
 17
 
@@ -771,8 +770,11 @@ Droits politiques – L
 
 115.1
 
+Art. 53
+Candidature
+1 Les personnes candidates font acte de candidature en apposant leur
+signature sur la liste.
 2 Si la signature de la personne candidate fait défaut, son nom est éliminé
-
 de la liste par l’organe compétent pour enregistrer le dépôt des listes
 électorales.
 3 La personne candidate ne peut retirer sa candidature après le dépôt de la
@@ -808,17 +810,16 @@ a) la Chancellerie d’Etat, dans le cas des élections au Conseil d’Etat et a
 Conseil des Etats ;
 b) la préfecture, dans le cas des élections au Grand Conseil et à la
 fonction de préfet ;
-c) le secrétariat communal, dans le cas des élections communales.
-2 Les personnes concernées par une élimination des listes électorales et les
-mandataires des signataires sont immédiatement informés.
 18
 
 Droits politiques – L
 
 115.1
 
+c) le secrétariat communal, dans le cas des élections communales.
+2 Les personnes concernées par une élimination des listes électorales et les
+mandataires des signataires sont immédiatement informés.
 3 Toute contestation est soumise sans délai au Conseil d’Etat, dans le cas
-
 des élections cantonales, ou au préfet, dans le cas des élections
 communales. L’autorité statue définitivement et notifie sa décision aux
 personnes concernées et aux mandataires des signataires.
@@ -855,15 +856,15 @@ Listes électorales définitives et numéro d’ordre
 1 Lorsque les opérations d’élimination, de remplacement et de rectification
 sont terminées, l’organe compétent établit les listes électorales définitives
 et leur attribue un numéro.
-2 La publication de listes autres que celles qui ont été établies par l’organe
-compétent est interdite.
-
 19
 
 Droits politiques – L
 
 115.1
 
+2 La publication de listes autres que celles qui ont été établies par l’organe
+
+compétent est interdite.
 Art. 59
 Bureau électoral du cercle
 1 Lors des élections des membres du Grand Conseil et des préfets, chaque
@@ -904,8 +905,6 @@ b) Conseil communal
 1 L’élection des membres du conseil communal a également lieu selon le
 
 mode de scrutin proportionnel si la demande en est faite par écrit au plus
-tard le vendredi de la septième semaine précédant le jour de l’élection,
-jusqu’à 12 heures.
 
 20
 
@@ -913,8 +912,9 @@ Droits politiques – L
 
 115.1
 
+tard le vendredi de la septième semaine précédant le jour de l’élection,
+jusqu’à 12 heures.
 2 La demande doit être déposée au secrétariat communal et signée par des
-
 personnes habiles à voter en matière communale dans la commune en
 cause, au moins au nombre de :
 a) cinq dans les communes ayant une population légale inférieure à
@@ -1555,9 +1555,8 @@ constitutionnelle) ;
 c) l’élaboration, l’abrogation ou la modification d’une loi, demandée par
 au moins 6000 personnes habiles à voter en matière cantonale
 (initiative législative) ;
-d) la soumission à la votation populaire d’une loi ou d’un décret de portée
-générale voté par le Grand Conseil et n’ayant pas le caractère
-d’urgence, demandée par au moins 6000 personnes habiles à voter en
+d) la soumission à la votation populaire d’une loi votée par le Grand
+Conseil, demandée par au moins 6000 personnes habiles à voter en
 matière cantonale (referendum législatif) ;
 e) la soumission à la votation populaire d’une loi ou d’un décret
 entraînant une dépense nette nouvelle supérieure à 1 % du total des
@@ -1568,7 +1567,9 @@ entraînant une dépense nette nouvelle supérieure à ¼ % du total des
 dépenses des derniers comptes arrêtés par le Grand Conseil, demandée
 par au moins 6000 personnes habiles à voter en matière cantonale ou
 par un quart des membres du Grand Conseil (referendum financier
-facultatif).
+facultatif) ;
+g) la motion populaire, signée par au moins 300 personnes habiles à voter
+en matière cantonale.
 
 35
 
@@ -1596,7 +1597,7 @@ ou du décret.
 2 Pour le surplus, la procédure de referendum a lieu conformément aux
 règles relatives au referendum législatif.
 CHAPITRE 2
-Listes de signatures en matière cantonale
+Listes de signatures en matière cantonale (initiative et referendum)
 Art. 105
 
 Signature personnelle
@@ -1630,15 +1631,16 @@ Droits politiques – L
 d) sa signature.
 3 Les indications ayant trait à l’objet de la récolte de signatures
 comprennent :
-a) le nom de la commune dans laquelle sont domiciliés les signataires ;
+a) le nom de la commune dans laquelle les signataires sont inscrits au
+registre électoral ;
 b) le texte de l’initiative ou de la demande de referendum ;
 c) la date à compter de laquelle commence à courir le délai pour la récolte
 des signatures et celle de son expiration ;
 d) le texte de l’article 105 al. 1 et 3 ;
 e) en cas d’initiative, la clause de retrait.
 4 Ne peuvent être recueillies sur une même liste que les signatures de
-citoyens et citoyennes ayant leur domicile politique dans la commune
-indiquée sur la liste.
+citoyens et citoyennes inscrits au registre électoral de la commune indiquée
+sur la liste.
 5 L’inobservation de ces formalités entraîne la nullité des signatures.
 Art. 107 Dépôt des listes
 1 Les listes de signatures doivent parvenir à la Chancellerie d’Etat au plus
@@ -1665,9 +1667,8 @@ b) Attestation
 
 1 La personne responsable du registre électoral atteste, au bas de chaque
 
-liste de signatures, que les signataires sont habiles à voter et qu’ils ont leur
-domicile politique dans la commune.
-
+liste de signatures, que les signataires sont inscrits au registre électoral et
+qu’ils sont habiles à voter en matière cantonale.
 37
 
 Droits politiques – L
@@ -1703,8 +1704,8 @@ d’identifier la personne signataire ;
 g) les signatures de noms différents qui visiblement ont été apposées par
 une même personne ;
 h) les signatures de personnes qui ne sont pas habiles à voter en matière
-cantonale ou qui n’ont pas leur domicile dans la commune dont le nom
-figure en tête de la liste ;
+cantonale ou qui ne sont pas inscrites au registre électoral de la
+commune dont le nom figure en tête de la liste ;
 i) les signatures en surnombre de la même personne.
 Art. 111 Publication du résultat du dénombrement
 1 Dans les nonante jours dès le dépôt des listes, la Chancellerie d’Etat
@@ -1964,27 +1965,34 @@ donné par la réponse à la troisième question qui emporte la décision.
 SECTION 2
 Referendum
 1. Referendum populaire facultatif
-Art. 128 Publication des lois et des décrets
-Les lois et les décrets adoptés par le Grand Conseil sont publiés
-conformément à la loi sur la publication des actes législatifs.
-Art. 129
+Art. 128 Publication des actes du Grand Conseil
+Les lois, les ordonnances parlementaires et les décrets adoptés par le Grand
+Conseil sont publiés conformément à la loi sur la publication des actes
+législatifs.
+Art. 129 Actes urgents
+Les actes déclarés urgents par le Grand Conseil sont soumis au
+referendum si leur durée de validité dépasse une année. Le droit de
+referendum n’empêche cependant pas l’entrée en vigueur de ces actes.
+2 Si une loi déclarée urgente est acceptée par le peuple, le Conseil d’Etat
+constate qu’elle continue à déployer ses effets jusqu’au terme fixé par elle.
+3 Si une loi déclarée urgente est refusée par le peuple, elle reste en vigueur
+jusqu’à la date fixée par le Conseil d’Etat, mais au plus tard un an après
+son adoption par le Grand Conseil.
+1
 
-Acte n’ayant pas de portée générale ou revêtant un caractère
-d’urgence
-1 Lorsque le Grand Conseil décide qu’un décret n’a pas de portée générale
-ou qu’une loi ou un décret revêt un caractère d’urgence, il en est fait
-mention dans l’acte lui-même.
-2 Dans ce cas, le Conseil d’Etat procède sans délai à la promulgation, à
-moins que la loi ou le décret ne soit soumis au referendum financier.
-Art. 130 Annonce et dépôt de la demande de referendum
-1 La demande de referendum doit être annoncée dans les trente jours dès la
-publication de la loi ou du décret. L’annonce est faite par une déclaration
 44
 
 Droits politiques – L
 
 115.1
 
+4 La durée de validité d’une loi urgente doit être limitée à cinq ans au
+
+maximum. Une telle loi ne peut être prorogée que par un acte soumis au
+referendum ordinaire.
+Art. 130 Annonce et dépôt de la demande de referendum
+1 La demande de referendum doit être annoncée dans les trente jours dès la
+publication de la loi ou du décret. L’annonce est faite par une déclaration
 écrite déposée à la Chancellerie d’Etat et accompagnée de la signature de
 cinquante personnes ayant l’exercice des droits politiques en matière
 cantonale.
@@ -1994,21 +2002,22 @@ contesté. Les signatures accompagnant l’annonce de la demande sont
 prises en compte.
 3 Des signatures dirigées contre le même objet, mais déposées séparément,
 sont attribuées à la même demande ou à la même annonce.
-Art. 131 Promulgation de la loi ou du décret
-Si aucune demande de referendum n’a été annoncée dans le délai imparti
-de trente jours ou si la demande de referendum n’a pas abouti, le Conseil
-d’Etat procède à la promulgation de la loi ou du décret.
+Art. 131
+…
+
+Promulgation de la loi ou du décret
+
 Art. 132 Votation populaire
 1 Lorsque la demande de referendum a abouti, le Conseil d’Etat soumet la
 loi ou le décret à consultation populaire.
 2 La votation doit avoir lieu au plus tard dans le délai de cent huitante jours
 dès la publication dans la Feuille officielle de la constatation de
 l’aboutissement de la demande de referendum.
-Art. 133 Conséquences du vote
-1 En cas d’acceptation de la loi ou du décret, le Conseil d’Etat procède à sa
-promulgation.
-2 En cas de refus de la loi ou du décret, l’acte est considéré comme nul et
-ne peut déployer ses effets.
+Art. 133
+…
+
+Conséquences du vote
+
 Art. 134 Rapport au Grand Conseil
 1 Le Conseil d’Etat présente au Grand Conseil, en session ordinaire et dans
 les trois mois, un rapport sur le résultat de la votation populaire organisée à
@@ -2023,7 +2032,7 @@ Droits politiques – L
 115.1
 
 2. Referendum parlementaire facultatif
-Art. 135 Demande de referendum et promulgation de la loi ou du décret
+Art. 135 Demande de referendum
 1 La demande de referendum émanant d’un quart des membres du Grand
 Conseil doit parvenir à la Chancellerie d’Etat dans le délai de trente jours
 dès la publication de la loi ou du décret.
@@ -2040,7 +2049,79 @@ Votation populaire et conséquences du vote
 d’Etat soumet la loi ou le décret à consultation populaire.
 2 La votation doit avoir lieu au plus tard dans le délai de cent huitante jours
 dès la publication dans la Feuille officielle de la demande de referendum.
-3 Pour le surplus, les articles 133 et 134 sont applicables.
+3 Pour le surplus, les articles 134 et 136h sont applicables.
+SECTION 3
+Motion populaire
+Art. 136a Définition et objet
+1 La motion populaire est un écrit portant ce titre, par lequel au moins 300
+personnes habiles à voter en matière cantonale adressent une motion au
+Grand Conseil.
+2 Elle a le même objet qu’une motion parlementaire.
+Art. 136b Texte
+1 Le texte de la motion populaire comprend une proposition accompagnée
+d’une brève motivation.
+2 La formulation du texte doit permettre de déterminer avec une clarté
+suffisante les règles dont l’adoption, la modification ou l’abrogation est
+proposée.
+Art. 136c Liste de signatures
+1 La motion populaire est présentée sur un document comprenant les
+éléments suivants :
+46
+
+Droits politiques – L
+
+115.1
+
+a) le titre et le texte de la motion populaire ;
+b) les nom, prénom et adresse de la personne chargée des rapports avec
+les autorités ;
+c) les nom, prénom et adresse de trois à cinq personnes signataires
+habilitées à retirer la motion populaire (comité) ;
+d) les indications mentionnées à l’article 106 al. 2 ainsi que le nom de la
+commune dans laquelle la personne signataire est inscrite au registre
+électoral ;
+e) le rappel de l’obligation de signer personnellement à la main ;
+f) le rappel des sanctions pénales en cas de signature fausse ou abusive.
+2 L’inobservation de ces formalités entraîne la nullité des signatures.
+3 Le Secrétariat du Grand Conseil fournit un modèle.
+Art. 136d Signatures
+1 L’apposition des signatures est soumise aux règles de l’article 105.
+2 La signature d’une même liste par des personnes exerçant leur droit de
+vote dans des communes différentes est autorisée.
+Art. 136e Dépôt et aboutissement
+1 Les listes signées sont déposées en une fois auprès du Secrétariat du
+
+Grand Conseil.
+2 Le Secrétariat du Grand Conseil organise la vérification des signatures et
+
+procède à leur dénombrement ; les articles 108 à 110 sont applicables par
+analogie.
+3 Le Secrétariat du Grand Conseil constate si la motion populaire est
+appuyée par un nombre suffisant de signatures valables et le communique
+au comité. Si la motion n’a pas abouti en raison de la nullité d’une ou de
+plusieurs signatures, le Secrétariat du Grand Conseil en informe en outre
+chaque personne concernée et lui indique les voies de droit (art. 156).
+Art. 136f Retrait
+Si le comité décide de retirer une motion déposée, il en avertit
+immédiatement le Secrétariat du Grand Conseil. Un retrait n’est plus
+possible après l’ouverture de la session au cours de laquelle il est prévu de
+discuter la prise en considération de la motion.
+
+47
+
+Droits politiques – L
+
+115.1
+
+Art. 136g Traitement
+Au surplus, le traitement d’une motion populaire qui a abouti est régi par la
+législation sur le Grand Conseil.
+CHAPITRE 3a
+Promulgation
+Art. 136h
+Lorsque, sous l’angle de l’exercice des droits populaires, rien ou plus rien
+ne s’oppose à l’entrée en vigueur d’un acte, le Conseil d’Etat procède sans
+délai à sa promulgation.
 CHAPITRE 4
 Initiative et referendum en matière communale
 Art. 137 Principe
@@ -2048,9 +2129,9 @@ Art. 137 Principe
 d’une initiative et les décisions sujettes à referendum.
 2 Les décisions sujettes à referendum sont publiées par le conseil
 communal dans la Feuille officielle, dans le délai de trente jours dès leur
-adoption, avec l’indication du nombre de signatures requises, fixé sur la
-base de celui des personnes inscrites au registre électoral lors du dernier
-scrutin.
+adoption, avec l’indication du nombre de signatures requis. Ce nombre est
+fixé sur la base de celui des personnes qui avaient l’exercice des droits
+politiques en matière communale le jour où ces décisions ont été prises.
 3 Les articles 105, 106 et 110 al. 2, relatifs aux listes de signatures en
 matière cantonale, sont applicables par analogie.
 Art. 138
@@ -2060,23 +2141,24 @@ a) Dépôt de la demande
 1 Dans les communes disposant d’un conseil général, la demande
 d’initiative est déposée au secrétariat communal, munie de la signature de
 vingt personnes habiles à voter en matière communale.
-
-46
-
-Droits politiques – L
-
-115.1
-
-2 La
-
-demande d’initiative indique le nom des personnes chargées des
+2 La demande d’initiative indique le nom des personnes chargées des
 rapports avec l’autorité et habilitées à retirer l’initiative (comité
 d’initiative).
 3 Dès réception de la demande d’initiative, le conseil communal procède au
 contrôle préliminaire du titre et du texte de l’initiative ainsi que des listes
 de signatures.
-4 Au besoin, l’initiative est corrigée, en collaboration avec le comité
+
+48
+
+Droits politiques – L
+
+115.1
+
+4
+
+Au besoin, l’initiative est corrigée, en collaboration avec le comité
 d’initiative. En cas de désaccord, le préfet statue.
+
 Art. 139 b) Publication et délai de récolte des signatures
 1 Le conseil communal publie dans la Feuille officielle, au plus tard trente
 jours après le dépôt de la demande :
@@ -2103,19 +2185,18 @@ Art. 141 d) Examen de l’initiative par le conseil général
 général le résultat du dénombrement des signatures et le texte de
 l’initiative.
 2 Le conseil général statue sur la validité de l’initiative.
+3 Lorsque l’initiative porte sur un règlement de portée générale, les articles
+126 et 127, relatifs à l’initiative législative en matière cantonale, sont
+applicables par analogie.
+4 L’article 118, relatif au retrait des initiatives en matière cantonale, est
+applicable par analogie.
 
-47
+49
 
 Droits politiques – L
 
 115.1
 
-3 Lorsque l’initiative porte sur un règlement de portée générale, les articles
-
-126 et 127, relatifs à l’initiative législative en matière cantonale, sont
-applicables par analogie.
-4 L’article 118, relatif au retrait des initiatives en matière cantonale, est
-applicable par analogie.
 Art. 142 e) Votation
 La votation populaire doit avoir lieu au plus tard dans le délai de cent
 huitante jours dès la décision du conseil général soumettant l’initiative à la
@@ -2146,7 +2227,7 @@ de referendum.
 3 Le conseil communal publie le résultat de la votation dans la Feuille
 officielle.
 
-48
+50
 
 Droits politiques – L
 
@@ -2184,7 +2265,7 @@ aux mesures d’instruction nécessaires.
 scrutin visé que si elle lui parvient cinq jours auparavant.
 3 Dans les cas où il n’est pas tenu de statuer avant le scrutin, le conseil
 communal décide du sort de la contestation dans un délai de trente jours.
-49
+51
 
 Droits politiques – L
 
@@ -2230,7 +2311,7 @@ par :
 a) le Conseil d’Etat, dans le cas des votations et élections cantonales, sauf
 s’il est lui-même mis en cause ; dans ce cas, le recours est traité par le
 Tribunal administratif ;
-50
+52
 
 Droits politiques – L
 
@@ -2277,7 +2358,7 @@ prononcé du dispositif.
 4 L’autorité compétente ordonne, au besoin, les mesures commandées par
 le sort réservé au recours.
 
-51
+53
 
 Droits politiques – L
 
@@ -2285,21 +2366,18 @@ Droits politiques – L
 
 SECTION 4
 Contestations en matière de droits populaires
-Art. 155
-
-Contestations relatives à l’aboutissement d’une initiative ou
-d’une demande de referendum
-a) Dépôt tardif
+Art. 155 Dépôt tardif
 Les décisions constatant le non-aboutissement, en raison d’un dépôt tardif,
 d’une initiative ou d’une demande de referendum, en matière cantonale ou
 communale, sont sujettes à recours au Tribunal administratif, dans le délai
 de dix jours dès la publication de ce fait dans la Feuille officielle.
-Art. 156 b) Validation de signatures déclarées nulles
+Art. 156 Validation de signatures déclarées nulles
 Lorsqu’une initiative ou une demande de referendum, en matière cantonale
-ou communale, n’a pas abouti en raison de la nullité d’une ou plusieurs
-signatures, les personnes concernées peuvent recourir au Tribunal
-administratif, dans le délai de dix jours dès la communication de la nullité
-de leur signature (art. 111 al. 3 et 140 al. 2).
+ou communale, ou une motion populaire n’a pas abouti en raison de la
+nullité d’une ou de plusieurs signatures, les personnes concernées peuvent
+recourir au Tribunal administratif, dans le délai de dix jours dès la
+communication de la nullité de leur signature (art. 111 al. 3, 136e al. 3, 140
+al. 2 et 143 al. 3).
 CHAPITRE 2
 Dispositions pénales
 Art. 157 Infractions réprimées par le droit pénal fédéral
@@ -2318,7 +2396,7 @@ b) la personne qui trouble les opérations du scrutin ;
 c) la personne qui, dans le local de vote ou à ses accès immédiats, cherche
 à influencer le vote d’autrui.
 
-52
+54
 
 Droits politiques – L
 
@@ -2358,7 +2436,7 @@ a) Loi sur les communes
 La loi du 25 septembre 1980 sur les communes (RSF 140.1) est modifiée
 comme il suit :
 
-53
+55
 
 Droits politiques – L
 
@@ -2391,4 +2469,10 @@ l’autorité fédérale compétente (ACE 2.8.2001).
 Approbation
 Cette loi a été approuvée par la Chancellerie fédérale le 28.8.2001.
 
-54
+56
+
+Droits politiques – L
+
+115.1
+
+57
