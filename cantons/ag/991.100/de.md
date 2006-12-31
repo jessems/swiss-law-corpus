@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "991.100"
 title: "Gesetz über den Vollzug des Strassenverkehrsrechtes"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/3322/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/3323/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1013"
 format: "pdf"
 ---
@@ -196,11 +196,10 @@ Der Regierungsrat entscheidet über die strassenverkehrsrechtlichen
 Massnahmen besonderer Art, soweit das Bundesrecht diese den Kantonen
 überlässt. Er kann den Verkehrsunterricht für fehlbare Fahrzeuglenker
 einführen.
-§ 11
+§ 11 1)
 Wer vorsätzlich oder fahrlässig gegen die Vorschriften der §§ 3 und 6
-verstösst oder gestützt auf dieses Gesetz ergangenen Erlassen, Verfügungen und Entscheidungen zuwiderhandelt, wird mit Haft oder mit Busse
-bestraft, sofern nicht Bestimmungen des eidgenössischen Rechts
-anwendbar sind. Das ordentliche Strafverfahren wird angewandt.
+verstösst oder gestützt auf dieses Gesetz ergangenen Erlassen, Verfügungen und Entscheiden zuwiderhandelt, wird mit Busse bestraft, sofern nicht
+Bestimmungen des eidgenössischen Rechts anwendbar sind. Das ordentliche Strafverfahren wird angewandt.
 § 12
 
 Änderung und
@@ -208,26 +207,21 @@ Aufhebung
 bisherigen Rechts
 a) Baugesetz
 
-Das Baugesetz des Kantons Aargau vom 2. Februar 1971 1) wird wie folgt
+Das Baugesetz des Kantons Aargau vom 2. Februar 1971 2) wird wie folgt
 geändert:
 Text im betreffenden Erlass eingefügt.
 § 13
 
 b) Strassenbaugesetz
 
-c) Dekret über die
-Steuern und
-Gebühren im
-Strassenverkehr
+§ 10 des Strassenbaugesetzes vom 17. März 1969 3) ist aufgehoben.
 
-§ 10 des Strassenbaugesetzes vom 17. März 1969 2) ist aufgehoben.
+1) Fassung gemäss Ziffer I./22. der Übergangsverordnung über die Umsetzung der
 
-§ 14
-§ 21 und § 22 des Dekretes über die Steuern und Gebühren im Strassenverkehr vom 18. Oktober 1977 3) sind aufgehoben.
-
-1) AGS Bd. 8 S. 125; aufgehoben (AGS Bd. 14 S. 365)
-2) SAR 751.100
-3) SAR 755.110
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
+November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 333).
+2) AGS Bd. 8 S. 125; aufgehoben (AGS Bd. 14 S. 365)
+3) SAR 751.100
 
 4
 
@@ -235,12 +229,20 @@ G Vollzug des Strassenverkehrsrechtes
 
 991.100
 
+§ 14
+§ 21 und § 22 des Dekretes über die Steuern und Gebühren im Strassen- c) Dekret über die
+Steuern und
+verkehr vom 18. Oktober 1977 1) sind aufgehoben.
+Gebühren im
+Strassenverkehr
+
 § 15
 Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungsrat Inkrafttreten
 in Kraft gesetzt und ist in der Gesetzessammlung zu publizieren.
 Angenommen in der Volksabstimmung vom 23. September 1984.
-Inkrafttreten: 1. Januar 1985 1)
+Inkrafttreten: 1. Januar 1985 2)
 
-1) RRB vom 5. November 1984 (AGS Bd. 11 S. 404).
+1) SAR 755.110
+2) RRB vom 5. November 1984 (AGS Bd. 11 S. 404).
 
 5
