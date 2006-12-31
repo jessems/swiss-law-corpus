@@ -3,15 +3,16 @@ jurisdiction: "GR"
 number: "217.650"
 title: "Verordnung über den Fähigkeitsausweis der Grundbuchverwalter"
 lang: "rm"
-version: "1996-04-01"
-source: "https://www.lexfind.ch/tolv/48827/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48828/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9209"
 format: "pdf"
 ---
 
-217.650 Ordinaziun davart il certificat da qualificaziun dals administraturs dal register funsil
-sa basond sin la cifra 18 da las disposiziuns executivas chantunalas tar l'art. 111 da l'ordinaziun federala dal register
-funsil 1
+217.650 Ordinaziun davart l'attest da qualificaziun da las administraturas e dals administraturs dal register
+funsil
+sa basond sin la cifra 18 da las disposiziuns executivas chantunalas tar l'art. 111 da l'ordinaziun federala concernent il
+register funsil 1
 relaschada da la regenza ils 3 da settember 1990
 Art.
 
@@ -19,68 +20,70 @@ Art.
 
 Premissas per l'admissiun
 
-Admessas a l'examen per ils administraturs dal register funsil vegnan mo persunas ch'èn ablas d'agir, che possedan il
-dretg da burgais svizzer e che han buna reputaziun e che cumprovan in emprendissadi terminà dal regi–ster funsil sco er
-in'activitad da trais onns u in'activitad sco funcziunari dal register funsil d'almain tschintg onns.
+Admessas a l'examen per las administraturas e per ils administraturs dal register funsil vegnan mo persunas ch'èn ablas
+d'agir, che possedan il dretg da burgais svizzer, che han ina buna reputaziun e che cumprovan in emprendissadi terminà
+tar il register funsil ed in'activitad da trais onns u in'activitad sco funcziunaria u sco funcziunari dal register funsil d'almain
+tschintg onns.
 Art.
-1
 
 2
 
 Cumissiun d'examen
 
-2 Il departament da l'intern e da l'economia publica elegia il president, dus commembers e trais substituts da la
+2 Il departament d'economia publica e fatgs socials elegia la presidenta u il president, duas commembras
+respectivamain dus commembers e trais substitutas u substituts da la cumissiun d'examen. Almain ina commembra u in
+commember sto esser administratura u administratur dal register funsil en uffizi.
+1
 
-cumissiun d'examen. Almain in commember sto esser in administratur dal register funsil en uffizi.
 2
 
-3 Il departament po eleger supplementarmain in secretari da la cumissiun d'examen.
+3 Il departament po eleger supplementarmain ina secretaria u in secretari da la cumissiun d'examen.
 
-3 Ils commembers da la cumissiun d'examen vegnan indemnisads sco ils commembers en uffizi accessori da la dretgira
+3 Las commembras ed ils commembers da la cumissiun d'examen vegnan indemnisads sco las commembras ed ils
 
-chantunala.
+commembers da la dretgira chantunala en uffizi accessoric.
 Art.
 
 3
 
 Annunzia
 
-1 Dumondas per l'admissiun a l'examen per ils administraturs dal register funsil ston vegnir inoltradas al president da la
+1 Dumondas per l'admissiun a l'examen per las administraturas e per ils administraturs dal register funsil ston vegnir
 
-cumissiun d'examen cun las legitimaziuns necessarias tenor l'artitgel 1. La cumissiun generala decida alura davart
-l'admissiun a l'examen.
-2 Cun la dumonda per l'admissiun a l'examen po vegnir fatga la dumonda per realisar curs preparatoris. Tals curs ston
+inoltradas a la presidenta u al president da la cumissiun d'examen cun las legitimaziuns necessarias tenor l'artitgel 1. La
+cumissiun generala decida alura davart l'admissiun a l'examen.
+2 Cun la dumonda per l'admissiun a l'examen po vegnir fatga la dumonda per realisar curs preparatorics. Tals curs ston
 
-vegnir organisads da l'inspecturat dal register funsil, sche almain trais candidats dumondan quai.
+vegnir organisads da l'inspecturat dal register funsil, sche almain trais candidatas u candidats dumondan quai.
 Art.
 
 4
 
 Examen
 
-Quest examen duai cumprovar ch'il candidat posseda las enconuschientschas e las abilitads necessarias per pratitgar la
-professiun da l'administratur dal register funsil. El cumpiglia in examen en scrit ed a bucca davart il dretg respectiv
-vertent federal, chantunal e communal.
+L'examen duai cumprovar che la candidata u ch'il candidat possedia las enconuschientschas e las abilitads necessarias
+per pratitgar la professiun d'administratura u d'administratur dal register funsil. El cumpiglia in examen en scrit ed a
+bucca davart il dretg respectiv federal, chantunal e communal vertent.
 Art.
 
 5
 
 Materia d'examen
 
-L'examen s'extenda sin las suandantas materias:
+L'examen cumpiglia las suandantas materias:
 a)
 
-pretaisas da dretg generalas;
+noziuns giuridicas generalas;
 
 b)
 
-il dretg da persunas, da famiglia, d'ierta ed il dretg real inclusiv il dretg formal dal register funsil;
+il dretg da persunas, da famiglia e d'ierta sco er ils dretgs reals inclusiv il dretg formal dal register funsil;
 
 c)
 
-disposiziuns generalas dal dretg d'obligaziuns, singulas relaziuns da contract, il dretg da societads, dal register da
-commerzi, da taglia sco er il dretg da scussiun e da concurs, uschenavant che quel è impurtant per il commerzi
-immobigliar;
+disposiziuns generalas dal dretg d'obligaziuns, singulas relaziuns contractualas, il dretg da societads, dal register
+da commerzi, da taglia sco er il dretg da scussiun e da concurs, uschenavant che quel è impurtant per il
+commerzi immobigliar;
 
 d)
 
@@ -92,48 +95,49 @@ Art.
 
 Examinaziun
 
-1 L'examen en scrit dura otg uras e cumpiglia l'elavuraziun da plirs cas pratics. Igl è permess als candidats d'utilisar las
+1 L'examen en scrit dura otg uras e cumpiglia l'elavuraziun da plirs cas pratics. Igl è permess a las candidatas ed als
 
-collecziuns da leschas respectivas. Davart ulteriurs meds d'agid (commentaris, computer persunal e.a.) decida la
-cumissiun d'examen.
-2 Sche l'examen en scrit è nunsuffizient, po la cumissiun d'examen refusar l'admissiun a l'examen a bucca.
-3 L'examen a bucca dura maximalmain duas uras. Ils commembers da la cumissiun d'examen giuditgeschan l'examen
+candidats d'utilisar las collecziuns da leschas respectivas. Davart ulteriurs meds auxiliars (commentaris, computer
+persunal e.u.v.) decida la cumissiun d'examen.
+2 Sche l'examen en scrit n'è betg suffizient, po la cumissiun d'examen refusar l'admissiun a l'examen a bucca.
+3 L'examen a bucca dura maximalmain duas uras. Las commembras ed ils commembers da la cumissiun d'examen
 
-tenor ina repartiziun dals roms fixada dad els. Tar l'examen è necessaria la preschientscha da tut ils commembers.
+giuditgeschan l'examen tenor ina repartiziun dals roms ch'ellas e ch'els fixeschan sezs. Tar l'examen ston tut las
+commembras e tut ils commembers esser preschents.
 Art.
 
 7
 
-Rapport d'examinaziun
+Rapport d'examen
 
-1 La cumissiun d'examen rapporta a la regenza davart il resultat da l'examen e fa proposta davart la concessiun u la
+1 La cumissiun d'examen rapporta a la regenza davart il resultat da l'examen e fa ina proposta davart la concessiun u
 
-refusaziun dal certificat da qualificaziun.
-2 Sch'in candidat na reussescha la terza giada betg l'examen, na po el betg vegnir admess ad in ulteriur examen.
+davart la refusaziun da l'attest da qualificaziun.
+2 Sch'ina candidata u sch'in candidat na reussescha per la terza giada betg l'examen, na po ella u el betg vegnir admess
 
+ad in ulteriur examen.
 Art.
 
 8
 
-Concessiun dal certificat da qualificaziun
+Concessiun da l'attest da qualificaziun
 
-Sch'il candidat reussescha l'examen, emetta la regenza il certificat da qualificaziun per il candidat.
+Sche la candidata u sch'il candidat reussescha l'examen, emetta la regenza l'attest da qualificaziun per ella u per el.
 Art.
 
 9
 
-Privaziun da l'attest da qualificaziun
+Retratga da l'attest da qualificaziun
 
-Il possessur vegn privà dal certificat da qualificaziun tras la regenza, sche las premissas tenor l'artitgel 1 n'èn betg pli
-avant maun.
+La regenza retira l'attest da qualificaziun, sche las premissas tenor l'artitgel 1 n'èn betg pli avant maun.
 Art.
 
 10
 
 Taxa d'examen
 
-La taxa d'examen importa 200 francs. Sch'il candidat retira sia annunzia avant l'examen a bucca u sch'el na vegn betg
-pli admess a quella, al vegn restituida la mesadad da la taxa.
+La taxa d'examen importa 200.– francs. Sche la candidata u sch'il candidat retira sia annunzia avant l'examen a bucca
+ubain sch'ella u sch'el na vegn betg pli admess a l'examen, vegn restituida la mesadad da la taxa.
 Art.
 
 11
@@ -148,10 +152,9 @@ DG 217.100
 
 2
 
-versiun tenor la revisiun tras l'art. 1 cifra 3 da l'ordinaziun per distgargiar la regenza dals 12 da mars 1996; CUL 1996,
-3567; entrada en vigur il 1. d'avrigl 1996
+versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4282; entrà en vigur il 1. da schaner 2007
 
 3
 
-versiun tenor la revisiun tras l'art. 1 cifra 3 da l'ordinaziun per distgargiar la regenza dals 12 da mars 1996; CUL 1996,
-3567; entrada en vigur il 1. d'avrigl 1996
+Fassung gemäss Revision durch Art. 1 Ziff. 3 der Verordnung über die Entlastung der Regierung vom 12. März 1996;
+AGS 1996, 3567; auf den 1. April 1996 in Kraft getreten
