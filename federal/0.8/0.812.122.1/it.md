@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convenzione del 16 novembre 1989 contro il doping (con all.)"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20060101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 22 settembre 19922
 Ratificata con strumento depositato dalla Svizzera il 5 novembre 1992
 Entrata in vigore per la Svizzera il 1° gennaio 1993
 
-(Stato 11 aprile 2006)
+(Stato 24 aprile 2007)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, gli altri Stati Parte della Convenzione
@@ -553,41 +553,57 @@ aderirvi.
 
 10
 
-0.812.122.1
-
 Convenzione contro il doping
 
+0.812.122.1
 Allegato5
 
-Elenco dei divieti 2006: agenti dopanti e metodi di doping vietati
+Elenco dei divieti 2007: agenti dopanti e metodi di doping vietati
 in permanenza (in e fuori competizione)
 
-Campo di applicazione il 14 gennaio 2005
+5
+
+Non pubblicato nella RU, questo allegato non figura nella presente Raccolta.
+L’elenco dei divieti 2007 é ottenibile presso l’Ufficio federale dello sport, 2532 Macolin
+(vedi RU 2007 4465).
+
+11
+
+0.812.122.1
+
+Sostanze terapeutiche. Materiale medico e di laboratorio
+
+Campo d'applicazione il 24 aprile 20076
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
 Albania
+Andorra
 Armenia
 Australia
 Austria
 Azerbaigian
+Belarus
 Belgio
 Bosnia e Erzegovina
 Bulgaria
 Canada
+Ceca, Repubblica
 Cipro
 Croazia
-Danimarca*
+Danimarcaa
 Estonia
 Finlandia
 Francia*
 Dipartimenti europei e
-d’oltremare e territori
-d’oltremare*
+d'oltremare e territori
+d'oltremare
 Georgia
 Germania
 Grecia
@@ -600,16 +616,23 @@ Lituania
 Lussemburgo
 Macedonia
 Monaco
+Montenegro
+Norvegia
+Paesi Bassib
+Polonia
 
 15 novembre
+19 settembre
 23 marzo
 5 ottobre
 10 luglio
 4 novembre
+15 marzo
 30 novembre
 29 dicembre
 1° giugno
 6 marzo
+28 aprile
 2 febbraio
 27 gennaio
 16 novembre
@@ -618,14 +641,17 @@ Monaco
 21 gennaio
 
 2004
+2006
 2004
 1994 A
 1991
 2003
+2006
 2001
 1994 A
 1992
 1996 F
+1995 F
 1994
 1993 A
 1989 F
@@ -633,36 +659,33 @@ Monaco
 1990
 1991
 
-1° gennaio
+1° gennaio 2005
+1° novembre 2006
 1° maggio
-1° dicembre
-1° settembre
-1° gennaio
-1° gennaio
-1° febbraio
+2004
+1° dicembre 1994
+1° settembre 1991
+1° gennaio 2004
+1° maggio
+2006
+1° gennaio 2002
+1° febbraio 1995
 1° agosto
-1° maggio
-1° aprile
-1° marzo
-1° marzo
-1° gennaio
-1° giugno
-1° marzo
-
-2005
-2004
-1994
-1991
-2004
-2002
-1995
 1992
+1° maggio
 1996
+1° giugno
+1995
+1° aprile
 1994
+1° marzo
 1993
+1° marzo
 1990
-1998
+1° gennaio 1998
+1° giugno
 1990
+1° marzo
 1991
 
 21 gennaio
@@ -678,6 +701,10 @@ Monaco
 21 giugno
 30 marzo
 28 novembre
+6 giugno
+16 novembre
+11 aprile
+7 settembre
 
 1991
 2003
@@ -692,67 +719,73 @@ Monaco
 1996
 1994 A
 2003
+2006 S
+1989 F
+1995
+1990
 
 1° marzo
-1° luglio
-1° giugno
-1° maggio
-1° marzo
-1° maggio
-1° aprile
-1° marzo
-1° luglio
-1° luglio
-1° agosto
-1° maggio
-1° gennaio
-
 1991
-0200
-1994
-1996
+1° luglio
 2003
-1991
-1996
-1997
-2000
-1996
-1996
+1° giugno
 1994
-2004
+1° maggio
+1996
+1° marzo
+2003
+1° maggio
+1991
+1° aprile
+1996
+1° marzo
+1997
+1° luglio
+2000
+1° luglio
+1996
+1° agosto
+1996
+1° maggio
+1994
+1° gennaio 2004
+6 giugno
+2006
+1° marzo
+1990
+1° giugno
+1995
+1° novembre 1990
 
-5
+6
+
+12
 
 Entrata in vigore
 
-Non pubblicato nella RU, questo allegato non figura nella presente Raccolta.
-L’elenco dei divieti 2006 è ottenibile presso l’Ufficio federale dello sport, 2532 Macolin
-(vedi RU 2006 1195).
-
-11
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 0.812.122.1
 
-Sostanze terapeutiche. Materiale medico e di laboratorio
+Convenzione contro il doping
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
-Norvegia
-Paesi Bassi*
-Polonia
 Portogallo
 Regno Unito
 Isola di Man
-Repubblica Ceca
 Romania
 Russia
 San Marino
-Serbia e Montenegro
+Serbia
 Slovacchia
 Slovenia
 Spagna
@@ -763,13 +796,9 @@ Turchia
 Ucraina
 Ungheria
 
-16 novembre
-11 aprile
-7 settembre
 17 marzo
 16 novembre
 1° ottobre
-28 aprile
 7 dicembre
 12 febbraio
 31 gennaio
@@ -784,17 +813,11 @@ Ungheria
 29 novembre
 29 gennaio
 
-*
-
 Entrata in vigore
 
-1989 F
-1995
-1990
 1994
 1989 F
 1993
-1995 F
 1998
 1991 A
 1990
@@ -809,13 +832,9 @@ Entrata in vigore
 2001
 1990 F
 
-1° marzo
-1° giugno
-1° novembre
 1° maggio
 1° marzo
 1° dicembre
-1° giugno
 1° febbraio
 1° aprile
 1° marzo
@@ -830,23 +849,9 @@ Entrata in vigore
 1° gennaio
 1° marzo
 
-Riserve e dichiarazioni vedi qui appresso
-
-Dichiarazioni
-Danimarca
-La convenzione non si applica alla Groenlandia e alle Isole Feroe.
-Paesi Bassi
-La convenzione è applicabile al Regno in Europa.
-
-12
-
-1990
-1995
-1990
 1994
 1990
 1993
-1995
 1999
 1991
 1990
@@ -860,3 +865,18 @@ La convenzione è applicabile al Regno in Europa.
 1994
 2002
 1990
+
+* Riserve e dichiarazioni.
+Le riserve e dichiarazioni, non sono pubblicate nella RU. I testi francesi e inglesi possono
+essere consultati sul sito Internet delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuti
+presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a La convenzione non si applica alla Groenlandia e alle Isole Färöer.
+b La convenzione è applicabile al Regno in Europa.
+
+13
+
+0.812.122.1
+
+14
+
+Sostanze terapeutiche. Materiale medico e di laboratorio
