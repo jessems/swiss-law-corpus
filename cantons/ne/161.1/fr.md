@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "161.1"
 title: "Loi d'organisation judiciaire neuchâteloise"
 lang: "fr"
-version: "2004-08-11"
-source: "https://www.lexfind.ch/tolv/59965/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/59966/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11353"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Loi
 d'organisation judiciaire neuchâteloise (OJN)
 
 Etat au
-11 août 2004
+er
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et de la commission législative,
@@ -150,7 +151,6 @@ Le président est remplacé par un suppléant en cas d'empêchement,
 d'absence, de récusation ou lorsque les nécessités du travail l'exigent.
 
 4)
-
 5)
 6)
 
@@ -209,6 +209,53 @@ rendu par le Tribunal matrimonial.
 
 Les compétences de l'autorité tutélaire, selon l'article 134, alinéa 3, du code
 civil suisse, sont réservées.
+2a.Causes liées
+Art. 10a9) 1Le président instruit et juge les actions en annulation et en
+au partenariat
+dissolution, sur requête commune ou sur demande unilatérale, du partenariat
+enregistré selon
+enregistré fédéral, et en modification de ces jugements, ainsi qu'en fixation
+LPart
+
+d’une contribution d’entretien équitable au sens de l’article 34 LPart.
+2
+
+En cas de contestation sur le principe de l’annulation du partenariat enregistré
+fédéral, le jugement est rendu par le tribunal matrimonial.
+2b.Attributions
+conférées par
+LPart
+
+Art. 10b10) Le président a, en outre, les attributions suivantes qui lui sont
+conférées par la loi fédérale sur le partenariat enregistré entre personnes du
+même sexe (LPart), du 18 juin 200411):
+a) décisions relatives au devoir d’entretien (art. 13, al. 2 et 3);
+b) autorisation du partenaire enregistré lors d’actes juridiques concernant le
+logement commun (art. 14, al. 2);
+
+7)
+
+Teneur selon L du 24 mars 1992 (RLN XVI 387), L du 30 septembre 1991 (RLN XVI 559) et
+L du 25 mai 2004 (FO 2004 N° 42)
+8)
+Teneur selon L du 17 novembre 1999 (FO 1999 N° 92)
+9)
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+10)
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+11)
+RS 211.231
+
+3
+
+161.1
+c) autorisation et retrait de représenter la communauté au-delà des besoins
+courants de celle-ci (art. 15, al. 2 et 4);
+d) obligation de fournir des renseignements et de produire des pièces (art. 16,
+al. 2 );
+e) mesures lors de la suspension de la vie commune (art. 17, al. 2 et 4);
+f) mesures en vue de protéger les biens d’un partenaire enregistré (art. 20, 22
+à 24).
 3. Prorogation
 
 Art. 11 1A l'exception des causes qui ne dépendent pas de la seule volonté
@@ -235,17 +282,7 @@ Art. 13 Le tribunal a, en outre, les attributions qui lui sont conférées par l
 d'introduction du code civil suisse, par la loi pour l'exécution de la loi fédérale
 sur la poursuite pour dettes et la faillite, par le code de procédure pénale et par
 d'autres lois.
-7)
 
-8)
-
-Teneur selon L du 24 mars 1992 (RLN XVI 387), L du 30 septembre 1991 (RLN XVI 559) et
-L du 25 mai 2004 (FO 2004 N° 42)
-Teneur selon L du 17 novembre 1999 (FO 1999 N° 92)
-
-3
-
-161.1
 6. Autorité
 tutélaire
 
@@ -263,7 +300,7 @@ Le Tribunal cantonal
 I. Organisation
 1. Composition
 
-Art. 159)
+Art. 1512)
 greffier.
 
 1
@@ -289,9 +326,16 @@ Son siège est à Neuchâtel.
 
 Il peut tenir audience dans tout autre lieu.
 
+12)
+
+4
+
+Teneur selon A du 22 août 1984 (RLN X 333) et L du 24 mars 1992 (RLN XVI 387)
+
+161.1
 3. Sections
 
-Art. 1710)
+Art. 1713)
 
 1
 
@@ -322,21 +366,9 @@ Aucun juge ne peut appartenir simultanément à la Chambre d'accusation et à
 la Cour de cassation pénale. Le président de la Cour d'assises et le président
 du Tribunal pénal économique ne peuvent appartenir à aucune de ces deux
 sections. L'article 18, alinéa 1, est réservé.
-
-9)
-10)
-
-4
-
-Teneur selon A du 22 août 1984 (RLN X 333) et L du 24 mars 1992 (RLN XVI 387)
-Nouvelle teneur selon L du 26 mars 1986 (RLN XI 414) et L du 24 mars 1992 (RLN XVI 387),
-L du 3 octobre 1994 (FO 1994 N° 78), L du 12 novembre 1996 (FO 1996 N° 87), L du 3
-février 1999 (FO 1999 N° 12) et L du 19 juin 2002 (FO 2002 N° 47)
-
-161.1
 4. Suppléants
 
-Art. 1811) 1Les sections du Tribunal cantonal ont pour suppléants les
+Art. 1814) 1Les sections du Tribunal cantonal ont pour suppléants les
 membres des autres sections ainsi que les présidents des tribunaux de district.
 En outre, le Tribunal cantonal dispose de trois suppléants élus par le Grand
 Conseil, dont un pour le Tribunal administratif.
@@ -351,7 +383,7 @@ Art. 19 Le Tribunal cantonal élabore un règlement d'ordre interne.
 II. Attributions
 1. Principe
 
-Art. 2012) 1Sous réserve des dispositions qui suivent, les attributions des
+Art. 2015) 1Sous réserve des dispositions qui suivent, les attributions des
 sections du Tribunal cantonal résultent de la législation.
 2
 
@@ -362,24 +394,39 @@ en instance
 cantonale
 unique
 
-Art. 2113) Les Cours civiles connaissent en instance unique des causes
+Art. 2116) Les Cours civiles connaissent en instance unique des causes
 civiles:
 a) qui excèdent la compétence des tribunaux de district;
 b) qui, par leur nature, ne peuvent être estimées;
+
+13)
+
+Nouvelle teneur selon L du 26 mars 1986 (RLN XI 414) et L du 24 mars 1992 (RLN XVI 387),
+L du 3 octobre 1994 (FO 1994 N° 78), L du 12 novembre 1996 (FO 1996 N° 87), L du 3
+février 1999 (FO 1999 N° 12) et L du 19 juin 2002 (FO 2002 N° 47)
+14)
+Teneur selon L du 20 juin 1994 avec effet au 1er janvier 1995 (FO 1994 No 50)
+15)
+Teneur selon L du 24 mars 1992 (RLN XVI 387)
+16)
+Teneur selon L du 2 octobre 2000 (FO 2000 N° 77) avec effet au 1er février 2001
+
+5
+
+161.1
 c) pour lesquelles le droit fédéral prévoit une juridiction cantonale unique,
 notamment:
-1. la loi fédérale du 28 août 199214) sur la protection des marques et des
+1. la loi fédérale du 28 août 199217) sur la protection des marques et des
 indications de provenance (loi sur la protection des marques, LPM);
-2. la loi fédérale du 30 mars 190015) sur les dessins et modèles industriels;
-3. la loi fédérale du 9 octobre 199216) sur le droit d'auteur et les droits
+2. la loi fédérale du 30 mars 190018) sur les dessins et modèles industriels;
+3. la loi fédérale du 9 octobre 199219) sur le droit d'auteur et les droits
 voisins (loi sur le droit d'auteur, LDA);
-4. la loi fédérale du 25 juin 195417) sur les brevets d'invention;
-5. la loi fédérale du 6 octobre 199518) sur les cartels et autres restrictions à
+4. la loi fédérale du 25 juin 195420) sur les brevets d'invention;
+5. la loi fédérale du 6 octobre 199521) sur les cartels et autres restrictions à
 la concurrence (loi sur les cartels, LCart).
-
 3. Appel
 
-Art. 2219) Les jugements finals des causes prévues à l'article 10 peuvent être
+Art. 2222) Les jugements finals des causes prévues à l'article 10 peuvent être
 déférés à l'une des Cours civiles par voie d'appel.
 
 4. Autres
@@ -387,46 +434,19 @@ attributions
 
 Art. 23 1L'une des Cours civiles est l'autorité compétente pour accorder le
 sursis, prononcer la faillite et homologuer le concordat d'un établissement
-désigné à l'article premier de la loi fédérale du 8 novembre 193420) sur les
+désigné à l'article premier de la loi fédérale du 8 novembre 193423) sur les
 banques et les caisses d'épargne.
 2
 
 Elle prend les décisions visées par les articles 9, alinéa 3, 28, alinéa 1, lettre
-a, et 54, alinéa 4, de la loi fédérale du 1er juillet 196621) sur les fonds de
+a, et 54, alinéa 4, de la loi fédérale du 1er juillet 196624) sur les fonds de
 placement.
-11)
-
-Teneur selon L du 20 juin 1994 avec effet au 1er janvier 1995 (FO 1994 No 50)
-Teneur selon L du 24 mars 1992 (RLN XVI 387)
-13)
-Teneur selon L du 2 octobre 2000 (FO 2000 N° 77) avec effet au 1er février 2001
-14)
-RS 232.11
-15)
-RS 232.12
-16)
-RS 231.1
-17)
-RS 232.14
-18)
-RS 251
-19)
-Teneur selon L du 20 juin 1994 avec effet au 1er janvier 1995 (FO 1994 N° 50)
-20)
-RS 952.0
-21)
-RS 951.31
-12)
-
-5
-
-161.1
 3
 
 Les Cours civiles possèdent en outre les attributions qui sont conférées au
 Tribunal cantonal par la loi concernant l'introduction du code civil suisse, du 22
-mars 191022), par la loi pour l'exécution de la loi fédérale sur la poursuite pour
-dettes et la faillite, du 22 mars 191023), et par d'autres lois.
+mars 191025), par la loi pour l'exécution de la loi fédérale sur la poursuite pour
+dettes et la faillite, du 22 mars 191026), et par d'autres lois.
 
 CHAPITRE 4
 Le ministère public et les juges d'instruction
@@ -436,18 +456,46 @@ attributions qui leur sont conférées par d'autres lois.
 
 CHAPITRE 5
 Les autorités régionales de conciliation
-Art. 24a24) L'organisation et les attributions des autorités régionales de
+Art. 24a27) L'organisation et les attributions des autorités régionales de
 conciliation sont réglées par la loi d'introduction des titres huitième et huitième
-bis du code des obligations (bail à loyer et bail à ferme), du 28 juin 199325).
+bis du code des obligations (bail à loyer et bail à ferme), du 28 juin 199328).
+17)
 
+RS 232.11
+RS 232.12
+19)
+RS 231.1
+20)
+RS 232.14
+21)
+RS 251
+22)
+Teneur selon L du 20 juin 1994 avec effet au 1er janvier 1995 (FO 1994 N° 50)
+23)
+RS 952.0
+24)
+RS 951.31
+25)
+RSN 211.1
+26)
+RLN I 196; actuellement L du 12 novembre 1996 (RSN 261.1)
+27)
+Introduit par L du 28 juin 1993 (FO 1993 No 51) avec effet au 1er novembre 1993
+28)
+RSN 224.1
+18)
+
+6
+
+161.1
 CHAPITRE 6
 Le Tribunal fiscal
 I. Organisation
 1. Composition
 
-Art. 24b26) Le Tribunal fiscal se compose d'un président, assisté d'un greffier.
+Art. 24b29) Le Tribunal fiscal se compose d'un président, assisté d'un greffier.
 
-2. Siège et ressort Art. 24c27)
+2. Siège et ressort Art. 24c30)
 
 1
 
@@ -463,7 +511,7 @@ Il peut tenir audience dans tout autre lieu.
 
 3. Suppléant
 
-Art. 24d28)
+Art. 24d31)
 
 1
 
@@ -479,33 +527,11 @@ Le Tribunal cantonal donne des instructions, générales ou particulières, fixa
 les modalités de la suppléance.
 II. Attributions
 
-Art. 24e29) Sous réserve des exceptions prévues par la loi, le Tribunal fiscal
+Art. 24e32) Sous réserve des exceptions prévues par la loi, le Tribunal fiscal
 connaît exclusivement de tous les recours dirigés contre les décisions rendues
 par l'autorité fiscale et qui lui sont dévolues par la loi sur les contributions
-
-22)
-
-RSN 211.1
-RLN I 196; actuellement L du 12 novembre 1996 (RSN 261.1)
-24)
-Introduit par L du 28 juin 1993 (FO 1993 No 51) avec effet au 1er novembre 1993
-25)
-RSN 224.1
-26)
-Introduit par L du 3 octobre 2000 (FO 2000 N° 77)
-27)
-Introduit par L du 3 octobre 2000 (FO 2000 N° 77)
-28)
-Introduit par L du 3 octobre 2000 (FO 2000 N° 77)
-29)
-Introduit par L du 3 octobre 2000 (FO 2000 N° 77)
-23)
-
-6
-
-161.1
-directes (LCdir), du 21 mars 200030), la loi d'introduction de la loi fédérale sur
-l'impôt fédéral direct (LILIFD), du 22 mars 200031), et par d'autres lois.
+directes (LCdir), du 21 mars 200033), la loi d'introduction de la loi fédérale sur
+l'impôt fédéral direct (LILIFD), du 22 mars 200034), et par d'autres lois.
 
 TITRE II
 Magistrats, juré-e-s cantonaux et fonctionnaires judiciaires
@@ -516,7 +542,7 @@ durée et
 cessation des
 fonctions
 
-Art. 2532) 1Les membres du Tribunal cantonal et leurs suppléants, le président
+Art. 2535) 1Les membres du Tribunal cantonal et leurs suppléants, le président
 du Tribunal cantonal, les juges au Tribunal administratif et leur suppléant, le
 procureur général, son substitut et leur suppléant, les juges d'instruction, les
 présidents des tribunaux de district et leurs suppléants, le président des
@@ -524,17 +550,39 @@ autorités régionales de conciliation et son suppléant, le président du Tribu
 fiscal et son suppléant, les jurés cantonaux, ainsi que les assesseurs de
 l'autorité tutélaire et leurs suppléants sont élus par le Grand Conseil
 conformément à la loi d'organisation du Grand Conseil (OGC), du 22 mars
-199333).
+199336).
 2
 
 La période de fonction des autorités judiciaires est de six ans. Elle commence
 le 1er septembre. Le président du Tribunal cantonal est élu pour une durée de
 deux ans.
+29)
+
+Introduit par L du 3 octobre 2000 (FO 2000 N° 77)
+Introduit par L du 3 octobre 2000 (FO 2000 N° 77)
+31)
+Introduit par L du 3 octobre 2000 (FO 2000 N° 77)
+32)
+Introduit par L du 3 octobre 2000 (FO 2000 N° 77)
+33)
+RSN 631.0
+34)
+RSN 637.01
+35)
+Teneur selon L du 3 octobre 2000 (FO 2000 N° 77), L du 19 juin 2001 (FO 2001 N° 47) avec
+effet au 1er janvier 2002 et L du 27 janvier 2004 (FO 2004 N° 10)
+36)
+RSN 151.10
+30)
+
+7
+
+161.1
 3
 
 La nomination et la mise à la retraite des fonctionnaires judiciaires sont régies
 par la loi concernant le statut général du personnel relevant du budget de
-l'Etat, du 4 février 198134).
+l'Etat, du 4 février 198137).
 4
 
 Les fonctions des membres du Tribunal cantonal, du procureur général et de
@@ -542,12 +590,12 @@ son substitut, des juges d'instruction, des présidents des tribunaux de distric
 du président des autorités régionales de conciliation et du président du
 Tribunal fiscal, ainsi que celles de leurs suppléants, cessent à la fin de l'année
 de fonction au cours de laquelle ils ont atteint l'âge fixé par la loi fédérale sur
-l'assurance-vieillesse et survivants (LAVS), du 20 décembre 194635), pour
+l'assurance-vieillesse et survivants (LAVS), du 20 décembre 194638), pour
 l'ouverture du droit à une rente de vieillesse simple, celles des jurés cantonaux
 et des assesseurs de l'autorité tutélaire lorsqu'ils ont atteint l'âge de 70 ans.
 Eligibilité
 
-Art. 25a36) 1Les Suisses et les Suissesses qui ont l'exercice des droits civils
+Art. 25a39) 1Les Suisses et les Suissesses qui ont l'exercice des droits civils
 et ne sont pas frappés d'inéligibilité par jugement sont éligibles aux charges
 judiciaires.
 2
@@ -561,34 +609,13 @@ charges d'assesseurs et d'assesseurs suppléants de l'autorité tutélaire.
 Sont en outre réservées les dispositions spéciales des articles:
 
 a) 44c de la présente loi;
-30)
-
-RSN 631.0
-RSN 637.01
-32)
-Teneur selon L du 3 octobre 2000 (FO 2000 N° 77), L du 19 juin 2001 (FO 2001 N° 47) avec
-effet au 1er janvier 2002 et L du 27 janvier 2004 (FO 2004 N° 10)
-33)
-RSN 151.10
-34)
-RLN VI 984; actuellement L du 28 juin 1995 (RSN 152.510)
-35)
-RS 831.10
-36)
-Teneur selon L du 27 mars 1996 (FO 1996 No 26) et L du 19 juin 2001 (FO 2001 N° 47) avec
-effet au 1er janvier 2002
-31)
-
-7
-
-161.1
 b) 2c de la loi sur la nomination et la juridiction des prud'hommes, du 23 mai
-195137);
+195140);
 c) 3a de la loi d'introduction des titres huitième et huitième bis du code des
-obligations (bail à loyer et bail à ferme), du 28 juin 199338).
+obligations (bail à loyer et bail à ferme), du 28 juin 199341).
 Domicile des élus
 
-Art. 25b39) 1Les personnes élues aux charges judiciaires doivent être
+Art. 25b42) 1Les personnes élues aux charges judiciaires doivent être
 domiciliées dans le canton.
 2
 
@@ -597,7 +624,7 @@ A défaut, elles perdent le bénéfice de leur élection.
 II. Traitements et
 indemnités
 
-Art. 2640)
+Art. 2643)
 
 1
 
@@ -613,12 +640,33 @@ extraordinaires.
 
 Le Conseil d'Etat arrête les indemnités pour frais et débours.
 
+37)
+
+RLN VI 984; actuellement L du 28 juin 1995 (RSN 152.510)
+RS 831.10
+39)
+Teneur selon L du 27 mars 1996 (FO 1996 No 26) et L du 19 juin 2001 (FO 2001 N° 47) avec
+effet au 1er janvier 2002
+40)
+RSN 162.221
+41)
+RSN 224.1
+42)
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+43)
+Teneur selon L du 20 juin 1994 avec effet au 1er janvier 1995 (FO 1994 N° 50) et L du 3
+février 1999 (FO 1999 N° 12)
+38)
+
+8
+
+161.1
 CHAPITRE 2
 Incompatibilités
 I. Incompatibilité
 de fonction
 
-Art. 2741) Les juges cantonaux, les présidents des tribunaux de district, le
+Art. 2744) Les juges cantonaux, les présidents des tribunaux de district, le
 procureur général et son substitut, les juges d'instruction, le président des
 autorités régionales de conciliation, le président du Tribunal fiscal et les
 fonctionnaires judiciaires ne peuvent exercer l'activité d'avocat, de notaire,
@@ -630,7 +678,7 @@ personnel de
 l'administration
 cantonale
 
-Art. 27a42) 1Les membres du personnel de l'administration cantonale sont
+Art. 27a45) 1Les membres du personnel de l'administration cantonale sont
 éligibles en qualité de membres non permanents des autorités judiciaires, à
 l'exception:
 a) des fonctionnaires judiciaires;
@@ -649,27 +697,10 @@ premier alinéa.
 II. Parenté et
 alliance
 
-Art. 28 1Les époux, parents et alliés jusqu'au troisième degré inclusivement
-ne peuvent siéger ensemble dans un tribunal.
-37)
-
-RSN 162.221
-RSN 224.1
-39)
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-40)
-Teneur selon L du 20 juin 1994 avec effet au 1er janvier 1995 (FO 1994 N° 50) et L du 3
-février 1999 (FO 1999 N° 12)
-41)
-Teneur selon L du 15 novembre 1993 (FO 1994 N° 50) avec effet au 1er septembre 1994 et L
-du 3 octobre 2000 (FO 2000 N°77)
-42)
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-38)
-
-8
-
-161.1
+Art. 2846) 1Les époux, partenaires enregistrés au sens de la loi fédérale ou
+cantonale sur le partenariat, parents et alliés jusqu'au troisième degré
+inclusivement et personnes menant de fait une vie de couple ne peuvent
+siéger ensemble dans un tribunal.
 2
 
 La règle n'est pas applicable aux fonctionnaires judiciaires.
@@ -695,13 +726,27 @@ Organisation interne et discipline
 I. Devoirs des
 magistrats
 
-Art. 3143)
+Art. 3147)
 charge.
 
 1
 
 Les magistrats veillent à la bonne marche du service dont ils ont la
 
+44)
+
+Teneur selon L du 15 novembre 1993 (FO 1994 N° 50) avec effet au 1er septembre 1994 et L
+du 3 octobre 2000 (FO 2000 N°77)
+45)
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+46)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+47)
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+
+9
+
+161.1
 2
 
 Ils prennent à temps les mesures nécessaires à leur remplacement en cas
@@ -714,7 +759,7 @@ Ils ne doivent pas quitter leur fonction avant d'être remplacés.
 Ia Secret de
 fonction
 
-Art. 31a44) 1Les magistrats sont tenus de garder secrets les faits qui doivent
+Art. 31a48) 1Les magistrats sont tenus de garder secrets les faits qui doivent
 le rester en raison de leur nature et dont ils ont eu connaissance dans
 l'exercice de leurs fonctions.
 2
@@ -724,7 +769,7 @@ d'un tiers.
 3
 
 Il ne peut s'y refuser que si l'un des cas visés à l'article 23 de la loi sur la
-procédure et la juridiction administratives, du 27 juin 197945), est réalisé.
+procédure et la juridiction administratives, du 27 juin 197949), est réalisé.
 II. Vacances et
 congés
 
@@ -740,25 +785,10 @@ de la justice n'ait pas à en souffrir.
 III. Suppléants
 extraordinaires
 
-Art. 3346) 1Afin que le cours de la justice ne soit pas entravé, le Tribunal
+Art. 3350) 1Afin que le cours de la justice ne soit pas entravé, le Tribunal
 cantonal désigne dans les cas d'urgence pour une durée limitée des
 suppléants extraordinaires lorsque les titulaires et suppléants sont empêchés
 ou ne sont pas à même de faire face pleinement à leurs tâches.
-
-43)
-
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-Introduit par L du 4 février 1981, avec effet au 1er août 1982 (RLN VII 984)
-45)
-RSN 152.130
-46)
-Teneur selon L du 20 juin 1994 avec effet au 1er janvier 1995 (FO 1994 No 50) et L du 27
-janvier 2004 (FO 2004 No 10)
-44)
-
-9
-
-161.1
 2
 
 Au moment de leur désignation, le Tribunal cantonal organise leur
@@ -767,7 +797,7 @@ IV. Assurance
 
 Art. 34 Le Conseil d'Etat est compétent pour régler l'assurance des
 magistrats.
-Art. 3547)
+Art. 3551)
 
 VI. Surveillance
 
@@ -790,6 +820,20 @@ en raison d'un crime ou d'un délit, contre un magistrat ou un fonctionnaire
 judiciaire; la décision qui statue sur le sort de la cause lui est immédiatement
 communiquée. Il prend les mesures ou inflige les sanctions nécessaires.
 
+48)
+
+Introduit par L du 4 février 1981, avec effet au 1er août 1982 (RLN VII 984)
+RSN 152.130
+50)
+Teneur selon L du 20 juin 1994 avec effet au 1er janvier 1995 (FO 1994 No 50) et L du 27
+janvier 2004 (FO 2004 No 10)
+51)
+Abrogé par L du 26 juin 1989 (RSN 150.10)
+49)
+
+10
+
+161.1
 VIII. Sanctions et
 mesures
 concernant
@@ -816,7 +860,7 @@ X. Faillite ou acte
 de défaut de
 biens
 
-Art. 4048) 1Le magistrat ou le fonctionnaire de l'ordre judiciaire qui tombe en
+Art. 4052) 1Le magistrat ou le fonctionnaire de l'ordre judiciaire qui tombe en
 faillite ou contre lequel un acte de défaut de biens est délivré est suspendu de
 plein droit.
 2
@@ -831,24 +875,13 @@ continue à être versé entre la date de la suspension et celle de la déchéan
 XI. Tenue
 vestimentaire
 
-Art. 4149) 1Lors des audiences de débats du Tribunal cantonal ou de ses
+Art. 4153) 1Lors des audiences de débats du Tribunal cantonal ou de ses
 sections, de la Cour d'assises, du Tribunal pénal économique, des tribunaux
 matrimoniaux et des tribunaux correctionnels, les magistrats portent la robe.
 2
 
 Le Tribunal cantonal règle la tenue vestimentaire aux audiences.
 
-47)
-
-Abrogé par L du 26 juin 1989 (RSN 150.10)
-Teneur selon L du 4 février 1981, avec effet au 1er août 1982 (RLN VII 984)
-49)
-Teneur selon L du 3 février 1999 (FO 1999 N° 12)
-48)
-
-10
-
-161.1
 CHAPITRE 4
 Les fonctionnaires judiciaires
 I. Hiérarchie
@@ -877,25 +910,34 @@ en cette qualité ont un caractère authentique.
 Sont réservées les dispositions légales exigeant également la signature d'un
 magistrat.
 
+52)
+53)
+
+Teneur selon L du 4 février 1981, avec effet au 1er août 1982 (RLN VII 984)
+Teneur selon L du 3 février 1999 (FO 1999 N° 12)
+
+11
+
+161.1
 CHAPITRE 5
 Les jurés cantonaux
 Nombre des jurés
 
-Art. 44a50) La chancellerie d'Etat détermine le nombre des jurés de chaque
+Art. 44a54) La chancellerie d'Etat détermine le nombre des jurés de chaque
 district, dans la proportion d'un juré pour deux mille habitants. Toute fraction
 supérieure à mille compte pour deux mille. Toutefois, le nombre de jurés ne
 peut être inférieur à huit.
 
 Incompatibilité
 
-Art. 44b51) Ne peuvent être exercées simultanément avec la fonction de juré
+Art. 44b55) Ne peuvent être exercées simultanément avec la fonction de juré
 les fonctions suivantes: membre du Conseil d'Etat, chancelier d'Etat, magistrat
 et fonctionnaire de l'ordre judiciaire, avocat pratiquant le barreau, officier et
 fonctionnaire de police.
 
 Eligibilité
 
-Art. 44c52) 1Tout électeur du district qui n'a pas été condamné à une peine
+Art. 44c56) 1Tout électeur du district qui n'a pas été condamné à une peine
 privative de liberté et qui a une connaissance suffisante de la langue française
 est éligible.
 2
@@ -905,7 +947,7 @@ L'article 51 CPS est réservé.
 Proposition de
 candidats
 
-Art. 44d53) 1Dans chaque district une commission composée du président du
+Art. 44d57) 1Dans chaque district une commission composée du président du
 tribunal, des députés au Grand Conseil et d'un membre de chacun des
 Conseils communaux, est chargée d'établir une liste des jurés cantonaux
 comprenant autant de noms que de jurés à élire.
@@ -918,19 +960,6 @@ Les candidats sont portés sur la liste à la majorité des voix de la commissio
 Quinze électeurs du district peuvent également proposer une liste de
 candidats comprenant au plus un nombre de candidats égal à celui des jurés à
 élire.
-50)
-
-Introduit par L du 17 octobre 1984 (RLN XI 90)
-Nouvelle teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1er janvier 1991
-52)
-Teneur selon L du 20 mars 1990 (RSN 162.612)
-53)
-Introduit par L du 17 octobre 1984 (RLN XI 90)
-51)
-
-11
-
-161.1
 4
 
 Les listes doivent être adressées à la chancellerie d'Etat quatre semaines
@@ -938,7 +967,7 @@ avant la date fixée pour l'élection.
 Election
 complémentaire
 
-Art. 44e54) 1Si le nombre des jurés se trouve réduit d'au moins un quart ou s'il
+Art. 44e58) 1Si le nombre des jurés se trouve réduit d'au moins un quart ou s'il
 devient inférieur à huit dans un district, le Grand Conseil procède à une
 élection complémentaire dans un délai de six mois.
 2
@@ -947,11 +976,28 @@ Le remplaçant est élu pour la fin de la période judiciaire.
 
 CHAPITRE 6
 Les jurés fédéraux
-Art. 44f55)
+Art. 44f59)
 
+54)
+
+Introduit par L du 17 octobre 1984 (RLN XI 90)
+Nouvelle teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1er janvier 1991
+56)
+Teneur selon L du 20 mars 1990 (RSN 162.612)
+57)
+Introduit par L du 17 octobre 1984 (RLN XI 90)
+58)
+Introduit par L du 17 octobre 1984 (RLN XI 90)
+59)
+Abrogé par L du 27 janvier 2004 (FO 2004 N° 10)
+55)
+
+12
+
+161.1
 TITRE III
 Locaux
-I. Tâches de l'Etat Art. 4556)
+I. Tâches de l'Etat Art. 4560)
 
 1
 
@@ -965,7 +1011,7 @@ l'hygiène.
 II. Tâches des
 communes
 
-Art. 4657) 1Les communes chefs-lieux de district sont tenues d'aménager,
+Art. 4661) 1Les communes chefs-lieux de district sont tenues d'aménager,
 d'entretenir et de meubler, à leurs frais, les salles d'audiences et locaux
 annexes nécessaires au Tribunal de district.
 2
@@ -986,7 +1032,7 @@ gardiennage.
 III. Pouvoirs du
 Conseil d'Etat
 
-Art. 4758) 1Toute commune est tenue de fournir, au besoin, une salle
+Art. 4762) 1Toute commune est tenue de fournir, au besoin, une salle
 d'audience et un local pour les ventes aux enchères; elle pourvoit à
 l'ameublement et à l'entretien de ces locaux.
 2
@@ -994,81 +1040,76 @@ l'ameublement et à l'entretien de ces locaux.
 A défaut par les communes de remplir les charges qui résultent de la présente
 loi, l'Etat y pourvoit à leurs frais.
 
-54)
-
-Introduit par L du 17 octobre 1984 (RLN XI 90)
-Abrogé par L du 27 janvier 2004 (FO 2004 N° 10)
-56)
-Teneur selon L du 22 mars 1982 (RLN VIII 252), avec effet au 1er juillet 1982
-57)
-Teneur selon L du 22 mars 1982 (RLN VIII 252), avec effet au 1er juillet 1982
-58)
-Teneur selon L du 22 mars 1982 (RLN VIII 252), avec effet au 1er juillet 1982
-55)
-
-12
-
-161.1
 TITRE IV
 Dispositions finales
 Section 1: Modification du droit antérieur
 1. Code de
 procédure civile
 
-Art. 48 Le code de procédure civile59) est modifié comme il suit:
-Art. 37560)
-Art. 393, alinéa 361)
-Art. 41862)
-Art. 49 Le code de procédure pénale neuchâtelois63) est modifié comme il
-suit:
-Art. 33, alinéa 1, chiffre 464)
-Art. 4765)
-Art. 103, alinéa 266)
-Art. 10467)
-Art. 50 La loi sur l'exercice des droits politiques, du 21 novembre 194468), est
-modifiée comme il suit:
-Art. 9469)
-Art. 95, alinéa 170)
-Art. 95a71)
-Art. 100, alinéa 172)
-Art. 51 La loi pour l'exécution de la loi fédérale sur la poursuite pour dettes et
-la faillite, du 22 mars 191073), est modifiée comme il suit:
-Art. 674)
-Art. 11, alinéa 275)
-Art. 15, alinéa 176)
-Art. 52 La loi concernant l'introduction du code civil suisse, du 22 mars
-191077), est modifiée comme il suit:
-Art. 378)
-59)
+Art. 48 Le code de procédure civile63) est modifié comme il suit:
+Art. 37564)
+Art. 393, alinéa 365)
+Art. 41866)
 
-Actuellement L du 30 septembre 1991 (RSN 251.1)
-Texte inséré dans ledit code
-61)
-Texte inséré dans ledit code
+60)
+
+Teneur selon L du 22 mars 1982 (RLN VIII 252), avec effet au 1er juillet 1982
+Teneur selon L du 22 mars 1982 (RLN VIII 252), avec effet au 1er juillet 1982
 62)
-Texte inséré dans ledit code
+Teneur selon L du 22 mars 1982 (RLN VIII 252), avec effet au 1er juillet 1982
 63)
-RSN 322.0
+Actuellement L du 30 septembre 1991 (RSN 251.1)
 64)
 Texte inséré dans ledit code
 65)
 Texte inséré dans ledit code
 66)
 Texte inséré dans ledit code
+61)
+
+13
+
+161.1
+Art. 49 Le code de procédure pénale neuchâtelois67) est modifié comme il
+suit:
+Art. 33, alinéa 1, chiffre 468)
+Art. 4769)
+Art. 103, alinéa 270)
+Art. 10471)
+Art. 50 La loi sur l'exercice des droits politiques, du 21 novembre 194472), est
+modifiée comme il suit:
+Art. 9473)
+Art. 95, alinéa 174)
+Art. 95a75)
+Art. 100, alinéa 176)
+Art. 51 La loi pour l'exécution de la loi fédérale sur la poursuite pour dettes et
+la faillite, du 22 mars 191077), est modifiée comme il suit:
+Art. 678)
+Art. 11, alinéa 279)
+Art. 15, alinéa 180)
+Art. 52 La loi concernant l'introduction du code civil suisse, du 22 mars
+191081), est modifiée comme il suit:
+Art. 382)
+Art. 33, alinéa 183)
+Art. 53 La loi sur le barreau, du 20 mai 191484), est modifiée comme il suit:
+Art. 31, alinéa 185)
+Art. 54 La loi sur le notariat, du 27 février 197386), est modifiée comme il suit:
+Art. 64, alinéa 187)
+
 67)
+
+RSN 322.0
 Texte inséré dans ledit code
-68)
-RSN 141; actuellement L du 17 octobre 1984
 69)
-Texte inséré dans ladite loi
+Texte inséré dans ledit code
 70)
-Texte inséré dans ladite loi
+Texte inséré dans ledit code
 71)
-Texte inséré dans ladite loi
+Texte inséré dans ledit code
 72)
-Texte inséré dans ladite loi
+RSN 141; actuellement L du 17 octobre 1984
 73)
-RSN 261.1
+Texte inséré dans ladite loi
 74)
 Texte inséré dans ladite loi
 75)
@@ -1076,35 +1117,48 @@ Texte inséré dans ladite loi
 76)
 Texte inséré dans ladite loi
 77)
-RSN 211.1
+RSN 261.1
 78)
 Texte inséré dans ladite loi
-60)
+79)
+Texte inséré dans ladite loi
+80)
+Texte inséré dans ladite loi
+81)
+RSN 211.1
+82)
+Texte inséré dans ladite loi
+83)
+Texte inséré dans ladite loi
+84)
+RLN I 324; actuellement L du 19 juin 2002 (RSN 165.10)
+85)
+Texte inséré dans ladite loi
+86)
+RLN V 303; actuellement L du 26 août 1996 (RSN 166.10)
+87)
+Texte inséré dans ladite loi
+68)
 
-13
+14
 
 161.1
-Art. 33, alinéa 179)
-Art. 53 La loi sur le barreau, du 20 mai 191480), est modifiée comme il suit:
-Art. 31, alinéa 181)
-Art. 54 La loi sur le notariat, du 27 février 197382), est modifiée comme il suit:
-Art. 64, alinéa 183)
 VIII. Loi
 Art. 55 La loi concernant le statut des magistrats et des fonctionnaires de
 concernant le
-l'Etat84) est modifiée comme il suit:
+l'Etat88) est modifiée comme il suit:
 statut des
 magistrats et
-TITRE de la loi85)
-des fonctionArticle premier86)
+TITRE de la loi89)
+des fonctionArticle premier90)
 naires de
-Titre II87)
+Titre II91)
 l'Etat
 
 Section 2: Abrogation du droit antérieur
 Art. 56 Sont abrogées:
-a) la loi sur l'organisation judiciaire, du 22 mars 191088);
-b) la loi concernant la nomination des autorités judiciaires, du 5 mars 197589).
+a) la loi sur l'organisation judiciaire, du 22 mars 191092);
+b) la loi concernant la nomination des autorités judiciaires, du 5 mars 197593).
 
 Section 3: Référendum, exécution et entrée en vigueur
 Art. 57
@@ -1125,43 +1179,30 @@ juillet 1980.
 Les articles 51 et 52 de cette loi ont été approuvés par le Conseil fédéral le 6
 juin 1980.
 
-Dispositions finales à la modification du 19 juin 200190)
+Dispositions finales à la modification du 19 juin 200194)
 1
 
 La période de fonction en cours des autorités judiciaires prend fin le 31 août
 2002.
-79)
-
-Texte inséré dans ladite loi
-RLN I 324; actuellement L du 19 juin 2002 (RSN 165.10)
-81)
-Texte inséré dans ladite loi
-82)
-RLN V 303; actuellement L du 26 août 1996 (RSN 166.10)
-83)
-Texte inséré dans ladite loi
-84)
-RLN II 260; actuellement L du 4 février 1981 (RSN 152.510)
-85)
-Texte inséré dans ladite loi
-86)
-Texte inséré dans ladite loi
-87)
-Titre abrogé
-88)
-RLN I 153
-89)
-RLN VI 52
-90)
-FO 2001 N° 47
-80)
-
-14
-
-161.1
 2
 
 A compter du 1er septembre 2002, les magistrats de l'ordre judiciaire seront
 élus pour six ans.
+
+88)
+
+RLN II 260; actuellement L du 4 février 1981 (RSN 152.510)
+Texte inséré dans ladite loi
+90)
+Texte inséré dans ladite loi
+91)
+Titre abrogé
+92)
+RLN I 153
+93)
+RLN VI 52
+94)
+FO 2001 N° 47
+89)
 
 15
