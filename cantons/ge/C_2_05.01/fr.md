@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05.01"
 title: "Règlement d'application de la loi sur l'orientation, la formation professionnelle et le travail des jeunes gens"
 lang: "fr"
-version: "2005-04-02"
-source: "https://www.lexfind.ch/tolv/173003/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/173006/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31196"
 format: "pdf"
 ---
@@ -46,9 +46,9 @@ ou à celui-ci par l'intermédiaire de l'école professionnelle.(7)
 3 Le service contrôle si les conditions légales d'octroi sont réalisées. En cas de refus ou d'octroi partiel, il notifie sa décision, par écrit, au requérant, avec mention des voies de
 recours.(7)
 4 Le service peut solliciter tout renseignement utile des services sociaux, officiels ou privés. (7)
-Art. 3 Revenus bruts
+Art. 3 (17) Revenus bruts
 Au sens de l'article 98, alinéa 5, lettre a, de la loi, les revenus bruts comprennent, à l'exclusion des allocations de formation professionnelle et des allocations familiales, les revenus
-annuels de toute nature du répondant et de son conjoint, tels qu'ils sont déclarés à l'administration des contributions publiques (total indiqué à la rubrique 5 de la déclaration fiscale).
+annuels de toute nature du répondant et de son conjoint ou partenaire enregistré, tels que retenus par l'administration fiscale cantonale sur la base de la loi.
 Art. 4 Absence de droit à l'allocation pour raisons fiscales
 Ne peuvent prétendre à une allocation :
 a) l'apprenti confédéré ou étranger qui ne figure pas ou dont le répondant ne figure pas au registre des contribuables;
@@ -91,8 +91,8 @@ versée, notamment, à la personne ou à l'institution à laquelle le bénéfici
 7 L'allocation est versée directement aux personnes visées à l'article 99, alinéas 3 et 4, de la loi.
 
 Chapitre II Prêt, exonération et remboursement de taxes, subside pour l'achat d'outillage et d'ouvrages
-professionnels
 
+professionnels
 Art. 9 Prêt
 1 Le prêt au sens de l'article 106 de la loi, consiste dans la mise à disposition, sans intérêt, d'une somme d'argent.
 2 Un prêt ne peut être accordé que si le revenu du groupe familial du requérant ou de son répondant ne dépasse pas le triple du revenu déterminant défini à l'article 99 de la loi.
@@ -148,14 +148,14 @@ Chapitre III(8) Financement de l'allocation d'encouragement à la formation
 Art. 16A(8) Détermination des dépenses globales
 1 Les services compétents du département de l'instruction publique déterminent à la fin de chaque année les dépenses globales entraînées par le paiement des allocations
 d'encouragement à la formation prévues à l'article 120A de la loi et déterminent la part incombant au budget de l'Etat, conformément à l'article 120A, alinéa 3, lettre b, de ladite loi.
-2 Ils communiquent ces renseignements aux services financiers du département de la solidarité et de l'emploi, avant le 30 juin.
+2 Ils communiquent ces renseignements aux services financiers du département de la solidarité et de l'emploi, (16) avant le 30 juin.
 Art. 16B(8) Détermination des dépenses à charge des caisses d'allocations familiales
-1 Les services financiers du département de l'action sociale et de la santé fixent la part des dépenses supportée par les caisses d'allocations familiales mentionnées à l'article 120A,
+1 Les services financiers du département de la solidarité et de l'emploi (16) fixent la part des dépenses supportée par les caisses d'allocations familiales mentionnées à l'article 120A,
 alinéa 3, lettre b, de la loi et, le cas échéant, celle qui est à la charge des caisses visées à l'article 120A, alinéa 3, lettre c, de ladite loi. Ils reçoivent du Conseil d'Etat toute information
 nécessaire pour déterminer ces parts, ainsi que les caisses concernées.
 2 Les caisses d'allocations familiales concernées sont informées, par écrit, du montant à leur charge et de son calcul avant le 30 septembre.
-3 Les montants dus doivent être versés, en trois fois au plus, jusqu'au 31 décembre aux services financiers du département de la solidarité et de l'emploi qui les transfèrent sans délai
-au département de l'instruction publique.
+3 Les montants dus doivent être versés, en trois fois au plus, jusqu'au 31 décembre aux services financiers du département de la solidarité et de l'emploi (16) qui les transfèrent sans
+délai au département de l'instruction publique.
 Art. 16C(8) Information des caisses d'allocations familiales
 Régulièrement, mais au moins une fois par an, le service d'allocations d'études et d'apprentissage fournit aux caisses d'allocations familiales les renseignements concernant les
 conditions d'octroi de l'allocation d'encouragement à la formation.
@@ -172,8 +172,8 @@ c) la reconversion, soit l'acquisition d'une formation nouvelle en vue d'un chan
 d) le recyclage, soit la mise à jour des connaissances professionnelles acquises.
 Art. 18 Mesures en faveur du perfectionnement professionnel et conditions générales
 1 Les mesures en faveur du perfectionnement professionnel sont les suivantes :
-a) allocation de perfectionnement;
 
+a) allocation de perfectionnement;
 b) prêt;
 c) exonération de taxes;
 d) remboursement de frais de matériel et de déplacement hors du canton;
@@ -257,8 +257,8 @@ Recours
 professionnel, le perfectionnement professionnel, les cours pratiques de formation et assurant diverses
 mesures d'éducation professionnelle
 Titre I Subventionnement des écoles privées dispensant l'enseignement professionnel
-Art. 28 Principe
 
+Art. 28 Principe
 Dans la mesure où des écoles publiques ne dispensent pas déjà l'enseignement professionnel, en application des articles 27 et suivants de la loi fédérale, le Conseil d'Etat encourage,
 par des subventions ou d'autres mesures, les associations professionnelles ou les entreprises appelées à s'en charger.
 Art. 29 Reconnaissance par l'Etat
@@ -503,10 +503,10 @@ profession ainsi que les travaux de transformation à prévoir.
 3 L'école et le service associent étroitement les associations professionnelles, en particulier au travers de la sous-commission des cours, aux études des dossiers relatifs à la
 construction, l'aménagement, l'équipement, les modifications et l'entretien de ces locaux.
 4 Les travaux mentionnés à l'alinéa 2 sont soumis au service technique du département de l'instruction publique et transmis avec préavis au département des constructions et des
-technologies de l'information pour réalisation.
-5 Le département des constructions et des technologies de l'information n'entreprend les travaux qu'après avoir obtenu, du service, confirmation de la participation financière des
+technologies de l'information(16) pour réalisation.
+5 Le département des constructions et des technologies de l'information (16) n'entreprend les travaux qu'après avoir obtenu, du service, confirmation de la participation financière des
 associations professionnelles aux travaux envisagés.
-6 Le département des constructions et des technologies de l'information transmet au service la facture des travaux réalisés, en vue de leur remboursement par les associations
+6 Le département des constructions et des technologies de l'information (16) transmet au service la facture des travaux réalisés, en vue de leur remboursement par les associations
 professionnelles, selon le taux de participation convenu.
 Art. 65 Financement
 1 Outre les frais prévus à l'article 64, alinéa 2, du présent règlement, font l'objet d'une subvention cantonale dans laquelle est incluse la subvention fédérale :
@@ -943,7 +943,7 @@ Intitulé
 
 C 2 05.01
 
-R d'application de la loi sur l'orientation, la formation professionnelle et le travail des jeunes
+R d’application de la loi sur l’orientation, la formation professionnelle et le travail des jeunes
 gens
 
 Date d'adoption
@@ -986,6 +986,7 @@ Entrée en vigueur
 19.03.2003
 23.03.2005
 28.02.200628.02.2006
+01.11.2006
 
 11.11.1999
 01.01.2001
@@ -1019,8 +1020,9 @@ a. : 74/3
 13. n.t. : 103A/2, 103B, 103D, 103E/b 5°, 103F/2, 103G/1
 14. a. : titre II de la troisième partie B, 103P-103S
 15. n.t. : 1A/1c
-16. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (16A, 16B, 64)
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+16. n.t. : rectification selon 7C/1, B 2 05 (16A, 16B, 64)
+17. n.t. : 3
 
 1A) 1;
+
+01.01.2007
