@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "832.71"
 title: "Gesetz über Kinderzulagen für Arbeitnehmerinnen und Arbeitnehmer"
 lang: "fr"
-version: "2006-04-01"
-source: "https://www.lexfind.ch/tolv/104096/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/104108/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20006"
 format: "pdf"
 ---
@@ -455,7 +455,7 @@ Celui qui, intentionnellement, aura obtenu pour lui-même ou pour autrui une pre
 d'allocations familiales qui ne lui revient pas;
 celui qui, en qualité d'employeur, aura contrevenu sciemment aux devoirs que lui impose la présente loi;
 celui qui aura enfreint l'obligation de garder le secret;
-sera puni de l'emprisonnement ou de l'amende.
+sera puni de l'amende [Teneur du 14. 12. 2004] .
 Art. 34 [Teneur du 23. 6. 1993]
 Commission consultative
 1 Pour l'application de la présente loi, le Conseil-exécutif institue une commission consultative de neuf
@@ -526,5 +526,7 @@ ROB 00–124 (art. 290); L sur les impôts; en vigueur dès le 1. 1. 2001
 ROB 00–135 (art. 50); L portant introduction des lois fédérales sur l'assurance-maladie, sur l'assuranceaccidents et sur l'assurance militaire; en vigueur dès le 1. 1. 2001
 16.9.2004 L
 ROB 05–45 (art. 117); L sur le personnel (LPers); en vigueur dès le 1. 7. 2005
+14.12.2004 L
+ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
 17.11.2005 L
 ROB 06–42; en vigueur dès le 1. 4. 2006
