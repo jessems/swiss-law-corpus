@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/518_518_518"
 title: "Verordnung vom 11. Dezember 1995 über das öffentliche Beschaffungswesen (VöB)"
 short: "VöB"
 lang: "de"
-version: "2006-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/518_518_518/20060515/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-518_518_518-20060515-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/518_518_518/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-518_518_518-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 172.056.11
 
 (VoeB)
-vom 11. Dezember 1995 (Stand am 9. Mai 2006)
+vom 11. Dezember 1995 (Stand am 27. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absätze 2 und 3, 7 Absatz 2, 10 Absatz 3, 13 Absätze 2
@@ -197,7 +197,7 @@ e.
 
 9,575 Millionen Franken für Bauwerke nach Absatz 2 Buchstabe c.
 
-4 Das Staatssekretariat für Wirtschaft (seco) passt die Schwellenwerte im Einver-
+4 Das Staatssekretariat für Wirtschaft (SECO) passt die Schwellenwerte im Einver-
 
 nehmen mit dem Eidgenössischen Finanzdepartement und nach Konsultation der
 Kommission «Beschaffungswesen Bund – Kantone» periodisch den Vorgaben des
@@ -879,9 +879,11 @@ Art. 31
 
 (Art. 25)
 
-1 Die Auftraggeberinnen, die dem Gesetz unterstehen, erstellen zuhanden des seco21
+1 Die
 
-eine Statistik über ihre Beschaffungen.
+Auftraggeberinnen, die dem Gesetz unterstehen, erstellen zuhanden des
+SECO21 eine Statistik über ihre Beschaffungen.
+
 21
 
 12
@@ -918,7 +920,7 @@ vergeben wurden.
 
 Artikel 2 Absatz 1 Buchstabe d des Gesetzes zur Ermittlung des Gesamtwertes nach
 Absatz 2 Buchstabe a nur die Aufträge über den Schwellenwerten berücksichtigen.23
-4 Das seco errechnet die Gesamtzahlen, erstellt die Statistiken nach Artikel XIX
+4 Das SECO errechnet die Gesamtzahlen, erstellt die Statistiken nach Artikel XIX
 
 Ziffer 5 des GATT-Übereinkommens und schlüsselt diese nach den Annexen 2 und
 3 des GATT-Übereinkommens auf.
@@ -967,9 +969,8 @@ und Anbieterinnen im betreffenden Staat Gegenrecht gewährt wird.
 2 Vom Gegenrechtsprinzip ausgenommen sind die Beschaffungen im Rahmen des
 
 Alpentransit-Beschlusses vom 4. Oktober 199126.
-3 Das
+3 Das SECO informiert die Beschaffungsstellen periodisch darüber, inwieweit die
 
-seco informiert die Beschaffungsstellen periodisch darüber, inwieweit die
 Staaten Gegenrecht gewähren. Es beantwortet zudem entsprechende Anfragen von
 Seiten der Anbieter und Anbieterinnen.
 
@@ -1336,7 +1337,29 @@ diese Möglichkeit im Wettbewerbsprogramm ausdrücklich festgelegt wurde.
 3 Es darf Preise nur für programmkonforme Wettbewerbsarbeiten vergeben.
 4 Preise dürfen nicht durch Aufträge oder Entschädigungen nach Artikel 55 abgegolten werden.
 
+36
+
+[BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
+767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
+1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
+Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665 Ziff.
+II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5, 1992
+288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093 Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2,
+1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang
+Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2
+505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029
+Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1,
+2003 2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1,
+2004 1985 Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7.
+AS 2006 1205 Art. 131 Abs. 1]. Siehe heute das Bundesgerichtsgesetz vom 17. Juni 2005
+(SR 173.110).
+
+19
+
+172.056.11
 Art. 53
+
+Weisungen an die Verwaltung
 
 Empfehlung des Preisgerichts
 
@@ -1348,17 +1371,7 @@ Urheberrecht
 
 In allen Wettbewerbsverfahren verbleibt das Urheberrecht an den Wettbewerbsarbeiten bei den Teilnehmern und Teilnehmerinnen. Die eingereichten Unterlagen der
 mit Preisen und Ankäufen ausgezeichneten Wettbewerbsarbeiten gehen ins Eigentum der Auftraggeberin über.
-
-36
-
-SR 173.110
-
-19
-
-172.056.11
 Art. 55
-
-Weisungen an die Verwaltung
 
 Ansprüche aus den Wettbewerben
 
@@ -1405,311 +1418,24 @@ Veröffentlichung
 Die Auftraggeberin teilt sämtlichen Teilnehmern und Teilnehmerinnen den Entscheid des Preisgerichts schriftlich mit und sorgt für eine angemessene Veröffentlichung des Wettbewerbsergebnisses in der Presse. Sie stellt die Wettbewerbsbeiträge
 mit der Veröffentlichung des Entscheides öffentlich aus.
 
-5. Kapitel: Organisation, Zuständigkeit und Überwachungsbehörde37
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 58
-
-Rahmentarife und Musterverträge
-
-1 Die Auftraggeberin orientiert sich für Dienstleistungsaufträge nach Anhang 1 an
-
-bestehenden Musterverträgen und Rahmentarifen des Bundes.
-
-37
-
 20
 
-Fassung gemäss Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Juni 2002
-(AS 2002 886).
-
 Öffentliches Beschaffungswesen - V
 
 172.056.11
 
-2 Übersteigen vereinbarte Preise für Dienstleistungen nach Anhang 1 die im Rah-
+5. Kapitel: Organisation, Zuständigkeit und Überwachungsbehörde37
+1. Abschnitt: ...
+Art. 58 und 5938
+59a39
 
-mentarif enthaltenen Höchstansätze, so bedarf der Vertrag der Zustimmung des Eidgenössischen Finanzdepartementes oder der von ihm bezeichneten Stelle.
-3 Die Post- und Automobildienste der Schweizerischen Post und die SBB erstellen
+2. Abschnitt:40 ...
+Art. 60−63
 
-Musterverträge und Rahmentarife für ihren Zuständigkeitsbereich. Dabei berücksichtigen sie die Musterverträge und Rahmentarife des Bundes.38
-Art. 59
+3. Abschnitt: 41 ...
+Art. 64−68
 
-Einsatz der Mittel
-
-Die Auftraggeberin darf erst Verpflichtungen eingehen, wenn die erforderlichen
-Kredite gesprochen sind.
-Art. 59a39
-
-Aufbewahrung der Unterlagen
-
-Die Auftraggeberin hat alle Unterlagen im Zusammenhang mit den Vergabeverfahren von der Eröffnung des Zuschlags an für die Dauer von mindestens drei Jahren,
-aufzubewahren.
-
-2. Abschnitt: Organisation der Beschaffungen im Güterbereich
-Art. 60
-
-Zentrale Beschaffung von Gütern
-
-1 Bei der Beschaffung von Gütern wird unterschieden zwischen den Benutzern und
-
-Benutzerinnen (Bedarfsstellen) einerseits und der den Einkauf besorgenden Auftraggeberin (Beschaffungsstelle) andererseits.
-2 Gleichartige
-
-Güter werden grundsätzlich von einer Beschaffungsstelle zentral
-beschafft. Das Beschaffungsstellenverzeichnis regelt die Ausnahmen.
-
-3 Das
-
-Eidgenössische Finanzdepartement bezeichnet die Beschaffungsstellen im
-Beschaffungsstellenverzeichnis der Bundesverwaltung und legt deren Zuständigkeiten fest. Es kann in diesem Verzeichnis auch Aufgaben weiterer Stellen, insbesondere der Koordinations-, Lager- und Lieferstellen, regeln, wenn dies für die Beschaffung von Gütern erforderlich ist.
-
-4 Ist ein Departement oder die Bundeskanzlei mit der Bezeichnung der Beschaf-
-
-fungsstellen nach Absatz 3 nicht einverstanden, so kann es die Frage dem Bundesrat
-zum Entscheid unterbreiten.
-5
-
-Die Post- und Automobildienste der Schweizerischen Post und die SBB sind für
-die Bezeichnung ihrer Beschaffungsstellen allein zuständig.40
-
-38
-39
-40
-
-Fassung gemäss Ziff. II 5 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2779).
-Eingefügt durch Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Juni 2002
-(AS 2002 886).
-Fassung gemäss Ziff. II 5 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2779).
-
-21
-
-172.056.11
-Art. 61
-
-Weisungen an die Verwaltung
-
-Aufgaben der Beschaffungsstelle
-
-1 Die Beschaffungsstelle erfüllt insbesondere folgende Aufgaben:
-
-a.
-
-Sie beobachtet für die zentrale Güterbeschaffung ständig die Marktlage und
-die Innovationen in ihrem Aufgabenbereich.
-
-b.
-
-Sie ordnet die Nachweise der Bezugsquellen zweckmässig.
-
-c.
-
-Sie beschafft nach Möglichkeit marktgängige, genormte Güter.
-
-d.
-
-Sie führt eine ihren Verhältnissen angemessene Auftrags- und Terminkontrolle.
-
-2 Sie erfüllt ihre Aufgaben nach den Grundsätzen der Sorgfalt, der Wirtschaftlich-
-
-keit, der Ökologie und der Sparsamkeit. Sie muss die Geschäftsabwicklung zusammenhängend und klar darstellen können.
-3 Hält sie den freien Wettbewerb für wesentlich behindert, so meldet sie dies dem
-
-Sekretariat der Delegation der Bau- und Liegenschaftsorgane der Bundesverwaltung
-(DBLO) sowie der Koordination der Bau- und Liegenschaftsorgane des Bundes
-(KBOB) oder dem Sekretariat der Beschaffungskommission des Bundes (BKB).
-Diese unterrichten die Wettbewerbskommission.41
-Art. 62
-
-Aufgaben der Bedarfsstelle
-
-1 Die Bedarfsstelle klärt insbesondere die Bedürfnisse ab und beantragt nach Mög-
-
-lichkeit die Beschaffung von marktgängigen Gütern.
-2 Sie meldet der Beschaffungsstelle möglichst frühzeitig ihre Bedürfnisse mit allen
-
-Angaben, die für die Einholung von Angeboten notwendig sind. Sie muss Beschaffungen rechtzeitig beantragen, damit sie wirtschaftlich vorgenommen werden können.
-3 Sie fasst nach Möglichkeit den Bedarf an gleichartigen oder ähnlichen Gütern zu
-
-Sammelmeldungen zusammen.
-Art. 63
-
-Verfahren bei Differenzen zwischen der Beschaffungsstelle
-und der Bedarfsstelle
-
-1 Ist die Beschaffungsstelle mit der Bedarfsmeldung nicht einverstanden, so orien-
-
-tiert sie die Bedarfsstelle unverzüglich.
-2 Können sich Beschaffungs- und Bedarfsstelle nicht einigen, so entscheidet der
-
-Departementsvorsteher oder die Departementsvorsteherin oder der Bundeskanzler
-oder die Bundeskanzlerin.
-3 Gehören die beiden Stellen nicht dem gleichen Departement oder der Bundeskanz-
-
-lei an, so entscheidet das Eidgenössische Finanzdepartement.
-4 Bei
-
-Beschaffungsreduktionen, die auf Kreditkürzungen zurückgehen, sind die
-Absätze 1–3 ebenfalls anwendbar.
-
-41
-
-22
-
-Fassung gemäss Anhang Ziff. 2 der V vom 14. Dez. 1998 über das Immobilienmanagement und die Logistik des Bundes (SR 172.010.21).
-
-Öffentliches Beschaffungswesen - V
-
-172.056.11
-
-5
-
-Die Post- und Automobildienste der Schweizerischen Post und die SBB regeln das
-Verfahren bei Meinungsverschiedenheiten zwischen Beschaffungs- und Bedarfsstelle selbst.42
-
-3. Abschnitt: Zuständigkeiten
-Art. 64
-
-Entscheid über Schadenersatzbegehren
-
-1 Für den Erlass von Verfügungen nach Artikel 35 Absatz 1 des Gesetzes ist für die
-
-ordentliche Bundesverwaltung das Eidgenössische Finanzdepartement zuständig; in
-allen übrigen Fällen sind die jeweiligen Auftraggeberinnen zuständig, sofern sie
-gestützt auf das Gesetz Aufträge vergeben. Das Eidgenössische Finanzdepartement
-konsultiert vorgängig die Dienststelle, die für den vom Schadenersatzbegehren
-betroffenen Bereich zuständig ist.43
-2 Die Eidgenössische Zollverwaltung ist in ihrem Geschäftsbereich zuständig für
-
-Verfügungen über Ansprüche unter 10 000 Franken.
-Art. 6544
-
-Koordination im Baubereich
-
-1 Zuständig für die Koordination von Bauaufträgen sowie von Dienstleistungsauf-
-
-trägen nach Anhang 1 Ziffern 11–13 ist die DBLO oder die KBOB für ihre jeweiligen Mitglieder.
-2 Im Rahmen der Ziele, Aufgaben und Zuständigkeiten der DBLO und der KBOB
-
-nach den Artikeln 11 und 13 der Verordnung vom 14. Dezember 199845 über das
-Immobilienmanagement und die Logistik des Bundes haben sie insbesondere folgende Aufgaben:
-a.
-
-Sie beraten die Auftraggeberinnen bei der Durchführung von Verfahren.
-
-b.
-
-Sie geben Empfehlungen zur Vergabepolitik ab.
-
-c.
-
-Sie fördern die Aus- und Weiterbildung der Personen, die mit der Auftragsvergabe betraut sind.
-
-Art. 66
-
-Beschaffungskommission des Bundes
-
-1 Die BKB besteht aus einem oder einer Vorsitzenden und höchstens 15 Mitgliedern.
-
-Diese rekrutieren sich aus der allgemeinen Bundesverwaltung, der Schweizerischen
-
-42
-43
-44
-45
-
-Fassung gemäss Ziff. II 5 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2779).
-Fassung gemäss Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Juni 2002
-(AS 2002 886).
-Fassung gemäss Anhang Ziff. 2 der V vom 14. Dez. 1998 über das Immobilienmanagement und die Logistik des Bundes (SR 172.010.21).
-SR 172.010.21
-
-23
-
-172.056.11
-
-Weisungen an die Verwaltung
-
-Post, den SBB und dem ETH-Rat.46 Der oder die Delegierte für die Informatikstrategie des Bundes ist ständiges Mitglied der BKB.47
-2 Die Mitglieder der BKB werden auf Antrag des Eidgenössischen Finanzdeparte-
-
-ments vom Bundesrat gewählt.
-3 Das Sekretariat der BKB wird vom Bundesamt für Bauten und Logistik geführt.48
-
-Art. 67
-
-Koordination im Güter- und Dienstleistungsbereich
-
-1 Die BKB ist für die Koordination von Lieferaufträgen sowie von Dienstleistungs-
-
-aufträgen nach Anhang 1 zuständig, ohne die Ziffern 11–13, soweit diese den Baubereich betreffen.
-2 Sie hat insbesondere folgende Aufgaben:
-
-a.
-
-Sie erlässt Empfehlungen zur Beschaffungspolitik.
-
-b.
-
-Sie berät die Auftraggeberinnen insbesondere in Fragen des kommerziellen
-Rechts und des Wettbewerbs.
-
-c.
-
-Sie erlässt die Musterverträge, die allgemeinen Geschäftsbedingungen und
-die Rahmentarife.
-
-d.
-
-Sie sorgt für die Weiterbildung der Personen, die für die Beschaffungen zuständig sind.
-
-e.
-
-Sie sorgt für die Koordination unter den Auftraggeberinnen.
-
-3 Die Post- und die Automobildienste der Schweizerischen Post und die SBB sind in
-
-ihrem Zuständigkeitsbereich für die Aufgabenerfüllung nach Absatz 2 Buchstaben b,
-c und e allein zuständig.49
-Art. 68
-
-Fachausschüsse
-
-1 Die BKB kann Fachausschüsse einsetzen und ihnen Aufgaben aus ihrem Bereich
-
-zur Vorberatung oder zur selbständigen Erledigung übertragen.
-2 Der Informatikrat stellt einen ständigen Fachausschuss der BKB dar. Ihm obliegt
-
-die selbstständige Betreuung des Informatik-Dienstleistungsbereichs. Sein Aufgabenbereich und seine Zusammensetzung richten sich nach der Bundesinformatikverordnung vom 23. Februar 200050.51
-
-46
-47
-48
-49
-50
-51
-
-24
-
-Fassung des zweiten Satzes gemäss Ziff. II 5 der V vom 1. Dez. 1997, in Kraft seit
-1. Jan. 1998 (AS 1997 2779).
-Fassung des Satzes gemäss Anhang Ziff. II 4 der Bundesinformatikverordnung vom
-23. Febr. 2000, in Kraft seit 1. April 2000 [AS 2000 1227].
-Fassung gemäss Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Juni 2002
-(AS 2002 886).
-Fassung gemäss Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Juni 2002
-(AS 2002 886).
-[AS 2000 1227. AS 2003 3687 Anhang Ziff. I]. Siehe heute die Bundesinformatikverordnung vom 26. Sept. 2003 (SR 172.010.58).
-Fassung gemäss Anhang Ziff. II 4 der Bundesinformatikverordnung vom 23. Febr. 2000,
-in Kraft seit 1. April 2000 [AS 2000 1227].
-
-Öffentliches Beschaffungswesen - V
-
-172.056.11
-
-4. Abschnitt:52 Überwachungsbehörde
+4. Abschnitt:42 Überwachungsbehörde
 Art. 68a
 
 Kommission
@@ -1722,6 +1448,40 @@ Art. 68b
 Aufgaben
 
 1 Die Kommission nimmt folgende Aufgaben wahr:
+
+37
+38
+
+39
+
+40
+
+41
+
+42
+
+Fassung gemäss Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Juni 2002
+(AS 2002 886).
+Aufgehoben durch Art. 30 Abs. 2 Ziff. 1 der V vom 22. Nov. 2006 über die Organisation
+des öffentlichen Beschaffungswesens des Bundes, mit Wirkung seit 1. Jan 2007
+(SR 172.056.15).
+Eingefügt durch Ziff. I der V vom 30. Nov. 2001 (AS 2002 886). Aufgehoben durch
+Art. 30 Abs. 2 Ziff. 1 der V vom 22. Nov. 2006 über die Organisation des öffentlichen
+Beschaffungswesens des Bundes, mit Wirkung seit 1. Jan 2007 (SR 172.056.15).
+Aufgehoben durch Art. 30 Abs. 2 Ziff. 1 der V vom 22. Nov. 2006 über die Organisation
+des öffentlichen Beschaffungswesens des Bundes, mit Wirkung seit 1. Jan 2007
+(SR 172.056.15).
+Aufgehoben durch Art. 30 Abs. 2 Ziff. 1 der V vom 22. Nov. 2006 über die Organisation
+des öffentlichen Beschaffungswesens des Bundes, mit Wirkung seit 1. Jan 2007
+(SR 172.056.15).
+Eingefügt durch Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Juni 2002
+(AS 2002 886).
+
+21
+
+172.056.11
+
+Weisungen an die Verwaltung
 
 a.
 
@@ -1762,29 +1522,24 @@ Geschäftsreglement
 
 Die Kommission gibt sich ein Geschäftsreglement, das vom Bundesrat und der
 zuständigen Stelle der Kantone genehmigt werden muss.
-
-52
-
-Eingefügt durch Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Juni 2002
-(AS 2002 886).
-
-25
-
-172.056.11
 Art. 68d
-
-Weisungen an die Verwaltung
 
 Finanzierung und Vergütungen
 
-1 Das seco trägt sämtliche Sekretariatskosten; es trägt auch die Kosten für die exter-
+1 Das SECO trägt sämtliche Sekretariatskosten; es trägt auch die Kosten für die
 
-nen Sachverständigen, vorbehältlich einer gleichwertigen Kostenbeteiligung durch
-die Kantone.
+externen Sachverständigen, vorbehältlich einer gleichwertigen Kostenbeteiligung
+durch die Kantone.
 2 Die Departemente übernehmen die Untersuchungskosten, die von der auftrags-
 
 erteilenden Behörde verursacht wurden, die ihrer Überwachung unterstellt sind.
 3 Die Vertreter des Bundes in der Kommission haben keinen Vergütungsanspruch.
+
+22
+
+Öffentliches Beschaffungswesen - V
+
+172.056.11
 
 6. Kapitel: Schlussbestimmungen
 Art. 69
@@ -1805,48 +1560,54 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Submissionsverordnung vom 31. März 197153;
+die Submissionsverordnung vom 31. März 197143;
 
 b.
 
-die Einkaufsverordnung vom 8. Dezember 197554.
+die Einkaufsverordnung vom 8. Dezember 197544.
 
 Art. 72
 
 Änderung bisherigen Rechts
 
-1. Verordnung vom 3. Februar 199355 über Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen:
+1. Verordnung vom 3. Februar 199345 über Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen:
 Anhang 1
 Finanzdepartement
 hinzufügen:
-...56
-
-53
-54
-55
-56
-
-26
-
-[AS 1971 677, 1983 1518, 1993 2524]
-[AS 1975 2373, 1988 1206, 1993 2525]
-SR 173.31
-Text eingefügt in der genannten V.
-
-Öffentliches Beschaffungswesen - V
-
-172.056.11
-
-2. Verordnung vom 1. Oktober 197357 über die Entschädigung für Kommissionsmitglieder, Experten und Beauftragte:
+...
+2. Verordnung vom 1. Oktober 197346 über die Entschädigung für Kommissionsmitglieder, Experten und Beauftragte:
 Artikel 2
 Aufgehoben
-Art. 72a58
+Art. 72a47
 
 Übergangsbestimmungen zur Änderung vom 30. November 2001
 
 1 Nach dem neuen Recht richten sich die Vergabeverfahren, die nach dem Inkrafttre-
 
 ten dieser Änderung durchgeführt werden, und die Vergabeverfahren, die nach dem
+43
+44
+45
+
+46
+47
+
+[AS 1971 677, 1983 1518, 1993 2524]
+[AS 1975 2373, 1988 1206, 1993 2525]
+[AS 1993 879 2079, 1996 518 Art. 72 Ziff. 1 1799, 1997 2823, 1998 665, 1999 1070
+Art. 28 Ziff. 2 3497, 2000 2847, 2001 2197 Anhang Ziff. II 4 2747 3294 Ziff. II 1 3597,
+2002 3635 4160 Art. 25, 2003 Ziff. II 3, 2004 2155 5267, 2005 Ziff. II 1. AS 2006 4705
+Ziff. I 5]
+[AS 1973 1559, 1989 50. AS 1996 1651 Art. 21 Bst. b]
+Eingefügt durch Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Juni 2002
+(AS 2002 886).
+
+23
+
+172.056.11
+
+Weisungen an die Verwaltung
+
 Inkrafttreten dieser Änderung ohne Ausschreibung durchgeführt werden und über
 die zuvor noch kein Vertrag abgeschlossen wurde.
 2 Die übrigen Vergabeverfahren richten sich nach dem alten Recht und sind für die
@@ -1858,18 +1619,11 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 
-57
-58
-
-[AS 1973 1559, 1989 50. AS 1996 1651 Art. 21 Bst. b]
-Eingefügt durch Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Juni 2002
-(AS 2002 886).
-
-27
+24
 
 172.056.11
 
-Weisungen an die Verwaltung
+Öffentliches Beschaffungswesen - V
 
 Anhang 1
 (Art. 3 Abs. 1)
@@ -1943,7 +1697,7 @@ Markt- und Meinungsforschung
 
 10. Unternehmungsberatung und verbundene Tätigkeiten
 
-865, 86659
+865, 86648
 
 11. Architektur, Stadt- und Landschaftsplanung
 
@@ -1969,15 +1723,15 @@ Analysen, soweit nicht Bauvorhaben betreffend
 
 867
 
-59
-
-28
+48
 
 Ohne Schiedsgerichts- und Schlichtungsleistungen.
 
+25
+
 172.056.11
 
-Öffentliches Beschaffungswesen - V
+Weisungen an die Verwaltung
 
 Zentrale
 Produkteklassifikation
@@ -2000,11 +1754,11 @@ Dienstleistungen
 
 94
 
-29
+26
 
 172.056.11
 
-Weisungen an die Verwaltung
+Öffentliches Beschaffungswesen - V
 
 Anhang 2
 (Art. 3 Abs. 2)
@@ -2046,11 +1800,12 @@ Produkteklassifikation
 
 518
 
-30
-
-Öffentliches Beschaffungswesen - V
+27
 
 172.056.11
+
+Weisungen an die Verwaltung
+
 Anhang 3
 (Art. 9)
 
@@ -2131,11 +1886,11 @@ Personen
 
 Nachweis der Bezahlung von Sozialabgaben und Steuern
 
-31
+28
 
 172.056.11
 
-Weisungen an die Verwaltung
+Öffentliches Beschaffungswesen - V
 
 Anhang 4
 (Art. 16 Abs. 1 und 5)
@@ -2213,7 +1968,7 @@ Miete oder Miet-Kauf respektive für mehr als eine dieser Formen einholt
 
 13.
 
-Hinweis darauf, ob es sich um eine Ausschreibung nach GATT-Übereinkommen60 handelt oder nicht
+Hinweis darauf, ob es sich um eine Ausschreibung nach GATT-Übereinkommen49 handelt oder nicht
 
 14.
 
@@ -2223,15 +1978,16 @@ Die Zuschlagskriterien, falls keine Ausschreibungsunterlagen abgegeben werden
 
 Gegebenenfalls die Absicht, Verhandlungen zu führen
 
-60
-
-32
+49
 
 SR 0.632.231.422
 
-Öffentliches Beschaffungswesen - V
+29
 
 172.056.11
+
+Weisungen an die Verwaltung
+
 Anhang 5
 (Art. 18 Abs. 1 Bst. a)
 
@@ -2275,19 +2031,18 @@ Die Währung, in der die Zahlung geleistet wird, sowie die Zahlungsbedingungen
 9.
 
 Allfällige Voraussetzungen, unter denen Angebote aus Ländern eingereicht
-werden können, die nicht Vertragspartei des GATT-Übereinkommens61 sind,
+werden können, die nicht Vertragspartei des GATT-Übereinkommens50 sind,
 sich aber an die Bestimmungen von Artikel XII des Übereinkommens halten
 
-61
+50
 
 SR 0.632.231.422
 
-33
+30
+
+Öffentliches Beschaffungswesen - V
 
 172.056.11
-
-Weisungen an die Verwaltung
-
 Anhang 6
 (Art. 43 Abs. 1)
 
@@ -2347,4 +2102,10 @@ Angabe, ob die Entscheidung des Preisgerichts die Auftraggeberin bindet
 Entschädigung haben
 12. Art und Umfang der gemäss Wettbewerbsprogramm zu vergebenden weiteren planerischen Aufträge oder Zuschläge
 13. Bezugsquelle für das Wettbewerbsprogramm
-34
+31
+
+172.056.11
+
+32
+
+Weisungen an die Verwaltung
