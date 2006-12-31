@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "322.2"
 title: "Gesetz über den Schutz der Kulturdenkmäler"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/65922/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/65924/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12776"
 format: "pdf"
 ---
@@ -592,7 +592,7 @@ Art. 49
 Strafbestimmung
 
 Widerhandlungen gegen Bestimmungen dieses Gesetzes und der sich darauf stützenden Erlasse, Massnahmen und
-Verfügungen werden mit Haft oder Busse bestraft.
+Verfügungen werden mit Busse 8 bestraft.
 IX.
 
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
@@ -609,8 +609,8 @@ Art. 51
 1 Schutzmassnahmen nach bisherigem Recht bleiben rechtsgültig.
 2 Beim Inkrafttreten dieses Gesetzes hängige Verfahren sind nach neuem Recht zu entscheiden.
 3 Die Regelung des Denkmalpflegefonds gemäss Art. 41 und des Kulturförderungsfonds gemäss dem
-
 Kulturförderungsgesetz 7 findet erstmals auf das Rechnungsjahr 2004 Anwendung.
+
 Art. 52
 
 Änderung des Baugesetzes
@@ -653,3 +653,7 @@ NG 265.1
 7
 
 NG 321.1
+
+8
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
