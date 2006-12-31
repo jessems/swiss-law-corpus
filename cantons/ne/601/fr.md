@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601"
 title: "Loi sur les finances"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/61538/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/61541/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11630"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur les finances
 
 Etat au
 er
-1 juillet 2005
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat,
@@ -96,8 +96,8 @@ Teneur selon L du 22 février 2005 (FO 2005 No 19) avec effet au 1er juillet 200
 601
 a) une dépense nouvelle unique de plus de 5 millions de francs;
 b) une dépense nouvelle renouvelable de plus de 500.000 francs par année;
-c) e diminution ou une augmentation des recettes fiscales de plus de 5
-millions de francs par année.
+c) une diminution ou une augmentation des recettes fiscales de plus de
+5 millions de francs par année.
 Référendum
 financier
 
@@ -674,223 +674,131 @@ Organe administratif de contrôle
 Inspection des
 finances
 
-Art. 4820) 1L'inspection des finances est l'organe administratif supérieur de
-l'Etat en matière de surveillance financière.
-2
-
-Son chef et les fonctionnaires qui lui sont rattachés sont nommés par le
-Conseil d'Etat.
-3
-
-L'inspection des finances dépend administrativement de la chancellerie d'Etat
-et porte à la connaissance du ou de la chef-fe du Département de la justice, de
-la sécurité et des finances toutes les affaires qu'elle traite.
-4
-
-Elle n'exerce aucune tâche d'exécution étrangère à son activité de contrôle.
+Art. 4820)
 
 Critères de
 contrôle
 
-Art. 49 1L'inspection des finances exerce son activité en s'assurant de la
-base légale des mouvements financiers, de l'emploi efficace et économe des
-fonds, de l'exactitude et du bien-fondé des écritures comptables.
-2
-
-Elle vérifie si les crédits sont utilisés conformément à leur destination.
+Art. 4921)
 
 Appel à des
 experts
 
-Art. 5021) L'inspection des finances peut, avec l'accord du chef du
-Département de la justice, de la sécurité et des finances, faire appel à des
-experts si l'exécution d'une tâche requiert des connaissances spéciales.
+Art. 5022)
 
 Champ d'activité
 
-Art. 51 L'inspection des finances exerce sa surveillance sur:
-a) l'administration cantonale, y compris l'administration judiciaire;
-b) les établissements et les autres institutions dans la mesure où ils sont
-soumis à la présente loi.
+Art. 5123)
 
 Attributions
 
-Art. 52
+Art. 5224)
 
-1
-
-L'inspection des finances examine notamment:
-
-19)
-
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-21)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-20)
-
-9
-
-601
-a) toutes les phases de l'exécution budgétaire, y compris l'établissement des
-comptes;
-b) les attributions de travaux et les achats importants de matériel;
-c) la comptabilité et les situations de caisse;
-d) les livres que les départements de l'administration cantonale doivent tenir;
-e) les valeurs patrimoniales et les inventaires d'un point de vue quantitatif et
-estimatif;
-f) les encaissements et les facturations;
-g) les contrôles que les départements de l'administration cantonale doivent
-tenir pour les crédits qui leur sont ouverts.
-2
-
-Elle coordonne son activité avec celle des organes de contrôle des
-établissements et autres institutions soumis à la présente loi.
-3
-
-Elle peut proposer des mesures de rationalisation ou attirer l'attention d'un
-chef de département de l'administration cantonale sur les dépenses qui lui
-paraissent évitables.
-4
-
-Elle participe à l'élaboration de prescriptions sur le service des paiements,
-l'établissement des inventaires, ainsi que sur les contrôles et les révisions. Les
-départements de l'administration cantonale ou les organes qui en dépendent
-doivent lui soumettre leurs projets.
 Pouvoir
 d'investigation et
 obligation de
 renseigner
 
-Art. 53
+Art. 5325)
 
-1
-
-L'inspection des finances dispose de tout pouvoir d'investigation.
-
-2
-
-Elle est en rapport direct avec les organes soumis à sa surveillance et peut
-intervenir en tout temps, sans devoir avertir au préalable le Conseil d'Etat, un
-chef de département de l'administration cantonale ou une autre autorité.
-3
-
-Les organes soumis à sa surveillance doivent lui fournir tous renseignements
-et toutes pièces nécessaires à l'accomplissement de sa tâche sans tenir
-compte d'une éventuelle obligation de garder le secret.
 Rapports de
 contrôle
 
-Art. 5422) 1L'inspection des finances consigne le résultat de ses investigations
-dans un rapport qu'elle adresse au chef du département intéressé, au chef du
-Département de la justice, de la sécurité et des finances, et à l'organe contrôlé.
-2
+Art. 5426)
 
-Lorsque l'inspection des finances constate une lacune ou une erreur, elle fixe
-à l'organe contrôlé un délai pour y remédier; elle peut formuler des
-propositions.
-3
+19)
 
-L'organe contrôlé doit prendre position par écrit, dans le délai d'un mois sur
-les observations et les propositions de l'inspection des finances; en cas de
-divergence, le chef du département intéressé ou le chef du Département de la
-justice, de la sécurité et des finances saisit le Conseil d'Etat qui statue
-définitivement.
-4
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
+21)
+Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
+22)
+Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
+23)
+Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
+24)
+Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
+25)
+Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
+26)
+Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
+20)
 
-Tant qu'une affaire faisant l'objet d'une contestation de l'inspection des
-finances n'est pas définitivement liquidée, aucun nouvel engagement ni
-paiement y relatif ne peut être effectué sans son autorisation.
+9
+
+601
 Découverte
 d'irrégularités
 
-Art. 5523) 1Si l'inspection des finances découvre des irrégularités susceptibles
-de donner lieu à une poursuite pénale, elle prend immédiatement les mesures
-22)
-
-10
-
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-
-601
-conservatoires nécessaires et avise sans tarder le chef du département
-intéressé et le chef du Département de la justice, de la sécurité et des
-finances.
-2
-
-Le Conseil d'Etat est informé dans le plus bref délai possible.
+Art. 5527)
 
 Commission
 financière du
 Grand Conseil
-
-Art. 5624) La commission financière du Grand Conseil peut exiger de
-l'inspection des finances, par l'intermédiaire du Conseil d'Etat, tous les
-renseignements et toute la documentation nécessaires à l'exercice des
-compétences du Grand Conseil.
-
 Rapport annuel
 
-Art. 5725) 1L'inspection des finances présente au Conseil d'Etat, par
-l'intermédiaire du Département de la justice, de la sécurité et des finances, un
-rapport annuel sur son activité.
-2
-
-Ce rapport est communiqué au Grand Conseil.
+Art. 5628)
+Art. 5729)
 
 TITRE VIII
 Dispositions transitoires et finales
 Dispositions modifiées
 Art. 58
 a) Loi sur l'organisation du Conseil d'Etat:
-L'article 44 de la loi sur l'organisation du Conseil d'Etat, du 23 juin 192426), est
+L'article 44 de la loi sur l'organisation du Conseil d'Etat, du 23 juin 192430), est
 abrogé et remplacé par la disposition suivante:
-Art. 4427)
+Art. 4431)
 Art. 59
 b) Loi portant création d'un fonds de réserve destiné à parer aux fluctuations
 de diverses recettes fiscales:
 L'article 3 de la loi portant création d'un fonds de réserve destiné à parer aux
-fluctuations de diverses recettes fiscales, du 11 décembre 196228), révisé
+fluctuations de diverses recettes fiscales, du 11 décembre 196232), révisé
 notamment le 19 novembre 1975, est abrogé et remplacé par la disposition
 suivante:
-Art. 329)
+Art. 333)
 Art. 60
 c) Décret concernant l'amortissement des différents postes de l'actif des bilans
 de l'Etat et des communes:
+Les articles 1, 2, 3, 5 et 6 du décret concernant l'amortissement des différents
+postes de l'actif des bilans de l'Etat et des communes, du 23 mars 197134),
+sont abrogés et remplacés par les dispositions suivantes:
+Article premier35)
+Art. 236)
 
-23)
-
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-Teneur selon L du 24 mars 1998 (FO 1998 N° 26)
-25)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-26)
-RSN 152.100; actuellement L du 22 mars 1983
 27)
-Texte inséré dans ladite L
-28)
-RSN 603
-29)
-Texte inséré dans ladite L
-24)
 
-11
+Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
+Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
+29)
+Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
+30)
+RSN 152.100; actuellement L du 22 mars 1983
+31)
+Texte inséré dans ladite L
+32)
+RSN 603
+33)
+Texte inséré dans ladite L
+34)
+RSN 601.10
+35)
+Texte inséré dans ledit D
+36)
+Texte inséré dans ledit D
+28)
+
+10
 
 601
-Les articles 1, 2, 3, 5 et 6 du décret concernant l'amortissement des différents
-postes de l'actif des bilans de l'Etat et des communes, du 23 mars 197130),
-sont abrogés et remplacés par les dispositions suivantes:
-Article premier31)
-Art. 232)
-Art. 3a33)
-Art. 534)
-Art. 635)
+Art. 3a37)
+Art. 538)
+Art. 639)
 Dispositions
 abrogées
 
 Art. 61 Sont abrogés:
 a) les articles 61 à 73 et 77 de la loi sur l'organisation du Conseil d'Etat, du 23
-juin 192436);
+juin 192440);
 b) toutes autres dispositions contraires.
 
 Promulgation et
@@ -903,7 +811,7 @@ la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 22 décembre 1980, avec effet
 immédiat.
 
-Disposition transitoire à la modification du 22 février 200537)
+Disposition transitoire à la modification du 22 février 200541)
 1
 
 Les valeurs-limites pour le frein à l'endettement sont fixées, pour les budgets
@@ -916,25 +824,19 @@ L'article 24a, alinéa 2, est applicable pour la première fois lors de l'élabo
 du budget qui prend comme référence les comptes des deux exercices
 budgétaires qui suivent la période transitoire selon l'alinéa 1.
 
-30)
-
-RSN 601.10
-Texte inséré dans ledit D
-32)
-Texte inséré dans ledit D
-33)
-Texte inséré dans ledit D
-34)
-Texte inséré dans ledit D
-35)
-Texte inséré dans ledit D
-36)
-RLN I 453
 37)
-Teneur selon L du 22 février 2005 (FO 2005 N° 19) avec effet au 1er juillet 2005
-31)
 
-12
+Texte inséré dans ledit D
+Texte inséré dans ledit D
+39)
+Texte inséré dans ledit D
+40)
+RLN I 453
+41)
+Teneur selon L du 22 février 2005 (FO 2005 N° 19) avec effet au 1er juillet 2005
+38)
+
+11
 
 601
 TABLE DES MATIERES
@@ -945,21 +847,21 @@ TITRE PREMIER
 Article
 
 Dispositions générales
-Champ d'application ...............................................................................
-Collaboration ..........................................................................................
-Principes de la gestion financière ...........................................................
-Légalité de la dépense ...........................................................................
-Référendum financier .............................................................................
-Patrimoine administratif et patrimoine financier ......................................
-Amortissement du patrimoine .................................................................
-Valeur de transfert ..................................................................................
-Fonds spéciaux ......................................................................................
-Subventions ............................................................................................
-Comptabilité ............................................................................................
-Passation des écritures ..........................................................................
-Échéance ...............................................................................................
-Prestations entre services de l'administration cantonale ........................
-Marchés publics .....................................................................................
+Champ d'application ..............................................................................
+Collaboration .........................................................................................
+Principes de la gestion financière ..........................................................
+Légalité de la dépense ..........................................................................
+Référendum financier ............................................................................
+Patrimoine administratif et patrimoine financier .....................................
+Amortissement du patrimoine ................................................................
+Valeur de transfert .................................................................................
+Fonds spéciaux .....................................................................................
+Subventions ...........................................................................................
+Comptabilité ...........................................................................................
+Passation des écritures .........................................................................
+Échéance ..............................................................................................
+Prestations entre services de l'administration cantonale .......................
+Marchés publics ....................................................................................
 
 1
 2
@@ -979,24 +881,24 @@ Marchés publics ...............................................................
 
 TITRE II
 Planification financière
-Plan financier ..........................................................................................
+Plan financier .........................................................................................
 
 16
 
 TITRE III
 Budget
-Objet .......................................................................................................
-Présentation ...........................................................................................
-Adoption .................................................................................................
-Principes .................................................................................................
-Etablissement et structure ......................................................................
-Budget de fonctionnement ......................................................................
-Budget des investissements ...................................................................
-Evaluation des crédits budgétaires ........................................................
-Limite de l'endettement ..........................................................................
-Crédit supplémentaire ............................................................................
-Crédit urgent ...........................................................................................
-Péremption .............................................................................................
+Objet ......................................................................................................
+Présentation ..........................................................................................
+Adoption ................................................................................................
+Principes ................................................................................................
+Etablissement et structure .....................................................................
+Budget de fonctionnement .....................................................................
+Budget des investissements ..................................................................
+Evaluation des crédits budgétaires .......................................................
+Limite de l'endettement .........................................................................
+Crédit supplémentaire ...........................................................................
+Crédit urgent ..........................................................................................
+Péremption ............................................................................................
 
 17
 18
@@ -1013,14 +915,16 @@ Péremption ....................................................................
 
 TITRE IV
 Compte administratif et bilan
-Présentation et approbation ...................................................................
-Excédent de dépenses ...........................................................................
-Complément au compte administratif et au bilan ...................................
-Structure et principes du compte administratif .......................................
-Bilan .......................................................................................................
-Actif ........................................................................................................
-Passif ......................................................................................................
-Principes d'évaluation .............................................................................
+Présentation et approbation ..................................................................
+Excédent de dépenses ..........................................................................
+Complément au compte administratif et au bilan ..................................
+Structure et principes du compte administratif ......................................
+Bilan ......................................................................................................
+Actif .......................................................................................................
+Passif .....................................................................................................
+Principes d'évaluation ............................................................................
+
+12
 
 28
 29
@@ -1031,20 +935,18 @@ Principes d'évaluation ........................................................
 34
 35
 
-13
-
 601
 TITRE V
 Crédits d'engagement
-Définition ................................................................................................
-Demandes ..............................................................................................
-Evaluation ...............................................................................................
-Crédit d'étude .........................................................................................
-Crédit complémentaire ...........................................................................
-Crédit urgent ...........................................................................................
-Tranche annuelle de crédit .....................................................................
-Contrôle des engagements ....................................................................
-Péremption et annulation ........................................................................
+Définition ...............................................................................................
+Demandes .............................................................................................
+Evaluation ..............................................................................................
+Crédit d'étude ........................................................................................
+Crédit complémentaire ..........................................................................
+Crédit urgent ..........................................................................................
+Tranche annuelle de crédit ....................................................................
+Contrôle des engagements ...................................................................
+Péremption et annulation .......................................................................
 
 36
 37
@@ -1058,9 +960,9 @@ Péremption et annulation ......................................................
 
 TITRE VI
 Organes administratifs de gestion
-Conseil d'Etat .........................................................................................
-Département de la justice, de la sécurité et des finances ......................
-Départements .........................................................................................
+Conseil d'Etat ........................................................................................
+Département de la justice, de la sécurité et des finances .....................
+Départements ........................................................................................
 
 45
 46
@@ -1068,27 +970,7 @@ Départements ..................................................................
 
 TITRE VII
 Organe administratif de contrôle
-Inspection des finances ..........................................................................
-Critères de contrôle ................................................................................
-Appel à des experts ................................................................................
-Champ d'activité .....................................................................................
-Attributions .............................................................................................
-Pouvoir d'investigation et obligation de renseigner ................................
-Rapports de contrôle ..............................................................................
-Découverte d'irrégularités .......................................................................
-Commission financière du Grand Conseil ..............................................
-Rapport annuel .......................................................................................
-
-48
-49
-50
-51
-52
-53
-54
-55
-56
-57
+Abrogés ................................................................................................. 48 à 57
 
 TITRE VIII
 Dispositions transitoires et finales
@@ -1098,4 +980,4 @@ Dispositions abrogées .........................................................
 Promulgation et exécution ......................................................................
 62
 
-14
+13
