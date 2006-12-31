@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "261.16"
 title: "Gebührentarif der Notare"
 lang: "de"
-version: "1996-07-01"
-source: "https://www.lexfind.ch/tolv/19979/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/19982/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4608"
 format: "pdf"
 ---
@@ -32,27 +32,29 @@ ein ausreichendes Einkommen zu sichern. Dieses Einkommen hängt direkt
 von der Anzahl der zugelassenen Notare und von dem für jeden
 Notariatsakt geforderten Betrag ab. Nach Aussage des Experten hat die
 Erhöhung der zugelassenen Notare von 36 auf 42 und die Verminderung
-der Gebühren für Grundpfandbestellungen um 10 % eine Verminderung
-des Durchschnittseinkommens der Notare um 13 % zur Folge und erlaubt,
-das Prinzip der Kostendeckung zu beachten.
+der Gebühren für Grundpfandbestellungen um 10 % eine Verminderung des
+Durchschnittseinkommens der Notare um 13 % zur Folge und erlaubt, das
+Prinzip der Kostendeckung zu beachten.
 Im Vergleich zum früheren Tarif sieht der vorliegende Tarif insbesondere
 die Senkung der Gebühren für Grundpfandrechte um durchschnittlich rund
 13 % vor, sowie die Aufhebung des proportionalen Anteils für die
 Eröffnung von Verfügungen von Todes wegen.
 Er passt die Gebühren, welche nicht anteilmässig berechnet werden,
-teilweise der Erhöhung der Lebenshaltungskosten (mehr als 100 %) und
-der Auslagen seit 1968 an.
+teilweise der Erhöhung der Lebenshaltungskosten (mehr als 100 %) und der
+Auslagen seit 1968 an.
 Auf Antrag der Justiz-, Polizei- und Militärdirektion,
 
+beschliesst:
 1
 
 Notare, Gebühren – T
 
 261.16
 
-beschliesst:
 Art. 1
-1 Dieser Tarif setzt die Gebühren fest, welche dem Notar in seiner
+1
+
+Dieser Tarif setzt die Gebühren fest, welche dem Notar in seiner
 Eigenschaft als öffentliche Urkundsperson geschuldet werden.
 2 Die Honorare für andere Tätigkeiten des Notars, wie Rechtsberatung,
 Abfassung von Entwürfen oder Rechtsgutachten werden gegebenenfalls
@@ -60,17 +62,21 @@ unabhängig von den in diesem Tarif festgelegten Gebühren geschuldet.
 3 Die Auslagen werden dem Notar zusätzlich zu den Gebühren erstattet.
 Art. 2
 1 Wird eine abgefasste Urkunde nicht beurkundet, so hat der Notar Anrecht
+
 auf einen Drittel des ordentlicherweise vorgeschriebenen Betrags.
 2 Werden in derselben Urkunde mehrere Rechtsgeschäfte beurkundet, so
+
 sind die Gebühren für jedes derselben gesondert zu berechnen.
 3 Für die Erstellung einer einzigen Urkunde für Grundpfandrechte gleicher
+
 Natur und mit Wiederholungscharakter, den gleichen Eigentümer
 betreffend, wird die Gebühr jedoch aufgrund der Gesamtsumme der
 erstellten Titel berechnet.
 Art. 3
-1 Für die anteilsmässigen Gebühren ist der festgesetzte Preis, der Betrag
-der Forderung oder der Wert massgebend, den die Parteien dem
-Vertragsobjekt beimessen.
+1 Für die anteilsmässigen Gebühren ist der festgesetzte Preis, der Betrag der
+
+Forderung oder der Wert massgebend, den die Parteien dem Vertragsobjekt
+beimessen.
 2 Ist der Wert von Grundstücken nicht anders bestimmt, so ist der
 Steuerwert massgebend.
 3 Massgebend sind:
@@ -81,39 +87,52 @@ zuzüglich der Baukosten des erstellten oder noch zu erstellenden
 Gebäudes.
 Art. 4
 Für folgende Rechtsgeschäfte werden anteilmässige Gebühren geschuldet:
-1. Ehevertrag, Regelung der güterrechtlichen Verhältnisse ohne
-Zusammenhang mit einer Erbteilung, Gemeinderschaftsbegründung,
+1. Ehevertrag, Vermögensvertrag zwischen eingetragenen Partnern,
+Regelung
+der
+güterrechtlichen
+Verhältnisse
+oder
+der
+vermögensvertraglichen Verhältnisse zwischen eingetragenen Partnern
+ohne
+Zusammenhang
+mit
+einer
+Erbteilung,
+Gemeinderschaftsbegründung,
+entgeltlicher
+Erbverzichtsvertrag,
+
 2
 
 Notare, Gebühren – T
 
-entgeltlicher Erbverzichtsvertrag, Erbvorschüsse,
-Erbteilung, lebenslängliche Rente, Verpfründung:
+261.16
+
+Erbvorschüsse, Güterabtretung, Erbteilung, lebenslängliche Rente,
+Verpfründung:
 bis 5000 Franken
+150 Franken
 zuzüglich für die Abschnitte
 zwischen 5 000 und 20 000 Franken
+7‰
 zuzüglich für die Abschnitte
 zwischen 20 000 und 100 000 Franken
+5‰
 zuzüglich für die Abschnitte
 zwischen 100 000 und 1 000 000 Franken
+3‰
 zuzüglich für die Abschnitte
 zwischen 1 000 000 und 2 000 000 Franken
+2‰
 zuzüglich für die Abschnitte
 zwischen 2 000 000 und 5 000 000 Franken
+1‰
 zuzüglich für die Abschnitte
 über 5 000 000 Franken
-aber höchstens 10 000 Franken.
-
-261.16
-Güterabtretung,
-150 Franken
-7‰
-5‰
-3‰
-2‰
-1‰
 0,5 ‰
-
+aber höchstens 10 000 Franken.
 1bis Für Rechtsgeschäfte, die in Zusammenhang mit Grundstückgeschäften
 stehen wie Verkauf, Tausch, Schenkung, Kaufrecht mit
 Eigentumsübertragung,
@@ -238,7 +257,8 @@ Aufbewahrung von Verfügungen von
 Todes
 wegen,
 inbegriffen
-Nachforschungen nach dem Verfügenden 100 bis 1000 Franken
+Nachforschungen nach dem Verfügenden
+100 bis 1000 Franken
 5.
 Erbgangsurkunde
 25 bis 500 Franken
@@ -251,9 +271,9 @@ Vollmacht
 8.
 Beglaubigung
 25 Franken
+5 Franken
 9.
 Beglaubigte Abschrift, pro Seite
-5 Franken
 aber höchstens
 100 Franken
 10. Begehren an ein öffentliches Registeramt
@@ -264,31 +284,35 @@ aber höchstens
 nicht erwähnt sind oder für die kein
 Betrag genannt wurde
 50 bis 1500 Franken.
-
 Art. 6
-1 Für schriftliche Übersetzung hat der Notar Anspruch auf eine
+Für schriftliche Übersetzung hat der Notar Anspruch auf eine
 Entschädigung von 2 bis 3 Franken je Zeile oder auf die Vergütung der
 Auslagen.
+
+1
+
 5
 
 261.16
 
 Notare, Gebühren – T
-2
 
-Der Dolmetscher, Zeuge oder Experte hat Anrecht auf eine
-Entschädigung zwischen 20 und 50 Franken oder, im Falle besonderer
-Schwierigkeiten, auf die Vergütung seiner Auslagen.
+2 Der Dolmetscher, Zeuge oder Experte hat Anrecht auf eine Entschädigung
+
+zwischen 20 und 50 Franken oder, im Falle besonderer Schwierigkeiten,
+auf die Vergütung seiner Auslagen.
 3 Für Reisen ausserhalb des Ortes, in welchem der Notar sein Haupt- oder
 Zweitbüro hat, hat er auf die gleichen Entschädigungen Anspruch, wie sie
 für die freiburgischen Rechtsanwälte festgesetzt sind.
 Art. 7
 1 Der Honorartarif der Notare vom 5. März 1968 wird aufgehoben.
 2 Er bleibt anwendbar auf die Rechtsgeschäfte, die vor dem Inkrafttreten
+
 dieses Tarifs abgewickelt wurden.
 Art. 8
 1 Dieser Beschluss tritt am 1. November in Kraft.
 2
+
 Er ist im Amtsblatt zu veröffentlichen, in die Amtliche
 Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
 
@@ -310,6 +334,7 @@ Gebühr
 12 000
 13 000
 14 000
+15 000
 
 150
 157
@@ -321,6 +346,7 @@ Gebühr
 199
 206
 213
+220
 
 6
 
@@ -331,7 +357,6 @@ Wert
 
 Gebühr
 
-15 000
 16 000
 17 000
 18 000
@@ -361,8 +386,8 @@ Gebühr
 400 000
 450 000
 500 000
+550 000
 
-220
 227
 234
 241
@@ -392,6 +417,7 @@ Gebühr
 1555
 1705
 1855
+2005
 
 7
 
@@ -402,7 +428,6 @@ Wert
 
 Gebühr
 
-550 000
 600 000
 650 000
 700 000
@@ -427,7 +452,6 @@ Gebühr
 8 290 000
 darüber
 
-2005
 2155
 2305
 2455
@@ -459,10 +483,13 @@ Gebühr
 
 5000
 6000
+7000
+8000
 
 150
 157
-
+164
+171
 8
 
 261.16
@@ -472,8 +499,6 @@ Wert
 
 Gebühr
 
-7000
-8000
 9000
 10 000
 11 000
@@ -502,9 +527,9 @@ Gebühr
 90 000
 95 000
 100 000
+150 000
+200 000
 
-164
-171
 178
 185
 192
@@ -533,18 +558,15 @@ Gebühr
 525
 540
 555
+705
+855
 
 9
 
 261.16
 
 Notare, Gebühren – T
-Wert
 
-Gebühr
-
-150 000
-200 000
 250 000
 300 000
 350 000
@@ -573,9 +595,10 @@ Gebühr
 5 000 000
 6 000 000
 7 000 000
+8 000 000
+9 000 000
+10 000 000
 
-705
-855
 955
 1055
 1155
@@ -604,6 +627,9 @@ Gebühr
 7455
 7955
 8455
+8955
+9455
+9955
 
 10
 
@@ -614,15 +640,9 @@ Wert
 
 Gebühr
 
-8 000 000
-9 000 000
-10 000 000
 10 090 000
 darüber
 
-8955
-9455
-9955
 10 000
 10 000
 
@@ -650,6 +670,9 @@ Wert
 850 000
 900 000
 950 000
+1 000 000
+1 500 000
+2 000 000
 
 Gebühr
 
@@ -680,6 +703,9 @@ Ziffer 5
 2200
 2300
 2400
+2500
+3500
+4500
 
 500
 700
@@ -700,6 +726,10 @@ Ziffer 5
 2250
 2300
 2350
+2400
+2650
+2900
+
 11
 
 261.16
@@ -707,9 +737,6 @@ Ziffer 5
 Notare, Gebühren – T
 Wert
 
-1 000 000
-1 500 000
-2 000 000
 2 500 000
 3 000 000
 3 500 000
@@ -731,9 +758,6 @@ Ziffer 3
 
 Ziffer 5
 
-2500
-3500
-4500
 4875
 5250
 5625
@@ -747,9 +771,6 @@ Ziffer 5
 10 000
 10 000
 
-2400
-2650
-2900
 3150
 3400
 3650
