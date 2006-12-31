@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "145.110"
 title: "Personal- und Besoldungsverordnung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/84508/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/84510/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17115"
 format: "pdf-layout"
 ---
@@ -359,40 +359,16 @@ Dem Mitarbeiter ist es untersagt, für sich oder Dritte im Zusammenhang mit sein
 
 <sup>1</sup> Der Jahreslohn der Mitarbeiter beträgt für die gesamte Normalarbeitszeit nach Lohnklassen und Lohnstufen:
 
-|  | Lohnklasse Grundlohn 1. Maximum 100 % Lohnstufe E0 | 124.0 % Lohnstufe E8 | 2. Maximum 144.0 % Lohnstufe A8 | 3. Maximum 159.0 % Lohnstufe Q6 |
-|---|---|---|---|---|
-|  |  | Jahreslohn in Franken |  |  |
-| 1 | 41 170 | 51 051 | 59 285 | 65 461 |
-| 2 | 42 855 | 53 141 | 61 711 | 68 139 |
-| 3 | 44 649 | 55 366 | 64 296 | 70 993 |
-| 4 | 46 553 | 57 725 | 67 036 | 74 019 |
-| 5 | 48 564 | 60 220 | 69 932 | 77 217 |
-| 6 | 50 685 | 62 849 | 72 985 | 80 588 |
-| 7 | 52 913 | 65 613 | 76 195 | 84 133 |
-| 8 | 55 252 | 68 511 | 79 563 | 87 850 |
-| 9 | 57 699 | 71 546 | 83 086 | 91 740 |
-| 10 | 60 254 | 74 714 | 86 765 | 95 803 |
-| 11 | 62 918 | 78 018 | 90 602 | 100 040 |
-| 12 | 65 691 | 81 457 | 94 594 | 104 447 |
-| 13 | 68 572 | 85 029 | 98 744 | 109 030 |
-| 14 | 71 562 | 88 737 | 103 050 | 113 785 |
-| 15 | 74 661 | 92 581 | 107 512 | 118 712 |
-| 16 | 77 869 | 96 558 | 112 131 | 123 813 |
-| 17 | 81 186 | 100 671 | 116 907 | 129 085 |
-| 18 | 84 612 | 104 918 | 121 841 | 134 532 |
-| 19 | 88 145 | 109 300 | 126 929 | 140 150 |
-| 20 | 91 788 | 113 816 | 132 174 | 145 943 |
-| 21 | 95 540 | 118 469 | 137 577 | 151 907 |
-| 22 | 99 400 | 123 255 | 143 135 | 158 046 |
-| 23 | 103 369 | 128 177 | 148 851 | 164 356 |
-| 24 | 107 446 | 133 234 | 154 723 | 170 840 |
-| 25 | 111 633 | 138 424 | 160 750 | 177 496 |
-| 26 | 115 928 | 143 750 | 166 936 | 184 326 |
-| 27 | 120 332 | 149 212 | 173 277 | 191 328 |
-| 28 | 124 845 | 154 807 | 179 777 | 198 502 |
-| 29 | 129 465 | 160 538 | 186 431 | 205 851 |
+| Lohnklasse Grundlohn 1. Maximum | 2. Maximum | 3. Maximum |
+|---|---|---|
+| 100 % 124.0 % | 144.0 % | 159.0 % |
+| Lohnstufe E0 Lohnstufe E8 | Lohnstufe A8 | Lohnstufe Q6 |
 
-<sup>2</sup> Die Lohnansätze entsprechen dem Landesindex der Konsumentenpreise von 154.8 Punkten (Basisindex Dezember 1982 = 100).
+Jahreslohn in Franken
+
+1 41356 51282 59553 65757 2 43049 53381 61990 68448 3 44851 55616 64586 71314 4 46763 57986 67339 74353 5 48784 60492 70248 77567 6 50914 63133 73315 80952 7 53153 65910 76540 84513 8 55502 68821 79923 88248 9 57960 71869 83461 92154 10 60526 75052 87157 96236 11 63202 78370 91012 100492 12 65988 81825 95022 104920 13 68882 85413 99191 109523 14 71886 89138 103516 114299 15 74998 92999 107998 119248 16 78221 96995 112638 124372 17 81553 101126 117436 129669 18 84994 105393 122391 135140 19 88544 109794 127503 140784 20 92203 114331 132772 146603 21 95972 119004 138199 152594 22 99849 123813 143782 158760 23 103836 128756 149524 165099 24 107932 133836 155423 171612 25 112138 139050 161477 178298 26 116453 144400 167690 185159 27 120876 149887 174061 192193 28 125409 155507 180590 199400 29 130051 161264 187274 206782
+
+<sup>2</sup> Die Lohnansätze entsprechen dem Landesindex der Konsumentenpreise von 155.5 Punkten (Basisindex Dezember 1982 = 100).
 
 ###### § 42 b) Anlaufstufen
 
@@ -572,7 +548,7 @@ Mit Inkrafttreten dieser Verordnung wird die Verordnung über die Besoldung der 
 
 <sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten von § 50.
 
-[^1]: GS 18-129 mit Änderungen vom 12. Mai 1993 (GS 18-343), vom 15. Dezember 1994 (GS 18-533), vom 9. Dezember 1997 (GS 19-267), vom 13. Mai 1998 (GS 19-306), vom 14. Dezember 1999 (GS 19-476), vom 22. März 2000 (GS 19-559), vom 12. Dezember 2000 (GS 19-649), vom 11. Dezember 2001 (GS 20-165), vom 10. Dezember 2002 (GS 20-352), vom 10. Dezember 2003 (GS 20-470), vom 19. Mai 2004 (Pensionskassenverordnung, GS 20-567) vom 14. Dezember 2004 (GS 20-623) und vom 6. Dezember 2005 (GS 21-47).
+[^1]: GS 18-129 mit Änderungen vom 12. Mai 1993 (GS 18-343), vom 15. Dezember 1994 (GS 18-533), vom 9. Dezember 1997 (GS 19-267), vom 13. Mai 1998 (GS 19-306), vom 14. Dezember 1999 (GS 19-476), vom 22. März 2000 (GS 19-559), vom 12. Dezember 2000 (GS 19-649), vom 11. Dezember 2001 (GS 20-165), vom 10. Dezember 2002 (GS 20-352), vom 10. Dezember 2003 (GS 20-470), vom 19. Mai 2004 (Pensionskassenverordnung, GS 20-567), vom 14. Dezember 2004 (GS 20-623), vom 6. Dezember 2005 (GS 21-47) und vom 12. Dezember 2006 (GS 21-102).
 [^2]: SRSZ 100.000.
 [^3]: Abs. 1 in der Fassung vom 22. März 2000.
 [^4]: Fassung vom 22. März 2000.
@@ -616,7 +592,7 @@ Mit Inkrafttreten dieser Verordnung wird die Verordnung über die Besoldung der 
 [^42]: Aufgehoben am 22. März 2000.
 [^43]: Abs. 1 in der Fassung vom 22. März 2000 (Begriff „Wahlbehörde“ durch „Anstellungsbehörde“ ersetzt).
 [^44]: Abs. 1 in der Fassung vom 22. März 2000 (Begriff „Wahlbehörde“ durch „Anstellungsbehörde“ ersetzt).
-[^45]: Fassung vom 7. Dezember 2005.
+[^45]: Fassung vom 12. Dezember 2006.
 [^46]: Abs. 1 und 2 in der Fassung vom 22. März 2000.
 [^47]: Fassung vom 22. März 2000 (Abs. 2 aufgehoben).
 [^48]: Fassung vom 22. März 2000 (Abs. 2 aufgehoben).
@@ -634,4 +610,4 @@ Mit Inkrafttreten dieser Verordnung wird die Verordnung über die Besoldung der 
 [^60]: Fassung vom 22. März 2000.
 [^61]: Überschrift und Abs. 3 in der Fassung vom 22. März 2000.
 [^62]: GS 15-549; SRSZ 140.510.
-[^63]: In Kraft getreten am 1. Januar 1992 (Abl 1991 747); Änderung vom 22. März 2000 am 1. Juli 2000 (Abl 2000 819), vom 10. Dezember 2002 am 1. Januar 2003 (Abl 2002 2135), vom 10. Dezember 2003 am 1. Januar 2004 (Abl 2003 2044), vom 19. Mai 2004, vom 14. Dezember 2004 am 1. Januar 2005 (Abl 2004 1418 bzw. Abl 2004 2102) und vom 6. Dezember 2005 am 1. Januar 2006 (Abl 2005 2022).
+[^63]: In Kraft getreten am 1. Januar 1992 (Abl 1991 747); Änderung vom 22. März 2000 am 1. Juli 2000 (Abl 2000 819), vom 10. Dezember 2002 am 1. Januar 2003 (Abl 2002 2135), vom 10. Dezember 2003 am 1. Januar 2004 (Abl 2003 2044), vom 19. Mai 2004, vom 14. Dezember 2004 am 1. Januar 2005 (Abl 2004 1418 bzw. Abl 2004 2102), vom 6. Dezember 2005 am 1. Januar 2006 (Abl 2005 2022) und vom 12. Dezember 2006 am 1. Januar 2007 (Abl 2006 2174).
