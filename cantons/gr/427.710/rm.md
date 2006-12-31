@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "427.710"
 title: "Vollziehungsverordnung über die staatliche Anerkennung der Ausweise der Theologischen Hochschule Chur"
 lang: "rm"
-version: "1976-03-01"
-source: "https://www.lexfind.ch/tolv/46804/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/46807/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8798"
 format: "pdf"
 ---
@@ -19,14 +19,15 @@ I.
 Procedura da renconuschientscha
 
 Art.
+1
 
 1
 
 Dumonda
 
-1 La dumonda da renconuscher publicamain ils certificats finals sto vegnir inoltrada dal titular al departament d'educaziun
+2 La dumonda da renconuscher publicamain ils certificats finals sto vegnir inoltrada dal titular al departament
 
-(departament) per mauns da la regenza.
+d'educaziun, cultura e protecziun da l'ambient (departament) per mauns da la regenza.
 2 A la dumonda motivada ston vegnir agiuntads en dus exemplars:
 
 a)
@@ -63,21 +64,20 @@ Art.
 
 Examen
 
-Il departament examinescha, sche las premissas pretendidas tenor l'artitgel 4 da l'ordinaziun 2 èn ademplidas. El po
-dumondar experts da far in giudicat.
+Il departament examinescha, sche las premissas pretendidas tenor l'artitgel 4 da l'ordinaziun 3 èn ademplidas. El po
+dumandar experts da far in giudicat.
 II.
-
-Obligaziuns e dretgs
-
 Art.
 
+Obligaziuns e dretgs
 3
 
-Communicaziuns
+Annunzias
 
-Il purtader da la scola auta sto communitgar al departament midadas essenzialas da relaschs che han ina influenza per
-la scolaziun. Al departament ston numnadamain vegnir preschentadas las revisiuns da las cundiziuns d'immatriculaziun,
-dals plans da studi e dals reglaments d'examen, plinavant ston vegnir communitgadas las midadas da la magistraglia.
+L'instituziun ch'è responsabla per la scola auta sto communitgar al departament midadas essenzialas da relaschs che
+han ina influenza per la scolaziun. Al departament ston numnadamain vegnir preschentadas las revisiuns da las
+cundiziuns d'immatriculaziun, dals plans da studi e dals reglaments d'examen, plinavant ston vegnir communitgadas las
+midadas da la magistraglia.
 Art.
 
 4
@@ -89,13 +89,13 @@ Examens finals
 
 Art.
 
-5
+5 4
 
 Certificats
 
 Suenter che la renconuschientscha tras la regenza è succedida dastgan ils certificats finals (diplom e licenziat) vegnir
 munids cun l'inscripziun «Certificat renconuschì publicamain dal chantun Grischun». Els ston er vegnir suttascrits dal
-schef dal departament d'educaziun.
+schef dal departament.
 Art.
 
 6
@@ -105,26 +105,33 @@ Custs
 Tut ils custs che resultan da la procedura da renconuschientscha sco er ils custs per ils experts chantunals tar ils
 examens finals van a donn e cust dal titular.
 III.
-
-Disposiziun finala
-
 Art.
 
+Disposiziun finala
 7
 
 Entrada en vigur
 
 Questa ordinaziun executiva entra en vigur il medem mument sco l'ordinaziun davart la renconuschientscha publica dals
-certificats da la scola auta teologica Cuira. 3
+certificats da la scola auta teologica Cuira. 5
 annotaziun finala
+
 1
 
 DG 427.700
 
 2
 
-DG 427.700
+versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4286; entrà en vigur il 1. da schaner 2007
 
 3
+
+DG 427.700
+
+4
+
+versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4286; entrà en vigur il 1. da schaner 2007
+
+5
 
 entrada en vigur per il 1. da mars 1976
