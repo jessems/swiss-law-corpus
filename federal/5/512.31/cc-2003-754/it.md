@@ -4,8 +4,8 @@ sr: "512.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/754"
 title: "Ordinanza del 5 dicembre 2003 sul tiro fuori del servizio (Ordinanza sul tiro)"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/754/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-754-20040101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/754/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-754-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul tiro fuori del servizio
 512.31
 
 (Ordinanza sul tiro)
-del 5 dicembre 2003 (Stato 30 dicembre 2003)
+del 5 dicembre 2003 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 63 capoversi 3 e 4, 125 capoverso 3 e 150 capoverso 1 della
@@ -81,16 +81,16 @@ Istruzione
 
 3 Il Dipartimento federale della difesa, della protezione della popolazione e dello
 
-sport (DDPS) emana le prescrizioni concernenti l’organizzazione dei tiri delle società, lo svolgimento degli esercizi di tiro obbligatori e facoltativi fuori del servizio,
-i risultati minimi richiesti agli obbligati al tiro nonché le armi e i generi di munizione
+sport (DDPS) emana le prescrizioni concernenti l’organizzazione dei tiri delle società, lo svolgimento degli esercizi di tiro obbligatori e facoltativi fuori del servizio, i
+risultati minimi richiesti agli obbligati al tiro nonché le armi e i generi di munizione
 autorizzati.
 Art. 4
 
 Definizioni
 
-1 Sono considerati esercizi di tiro e corsi d’istruzione nell’interesse della difesa na-
+1 Sono considerati esercizi di tiro e corsi d’istruzione nell’interesse della difesa
 
-zionale:
+nazionale:
 a.
 
 gli esercizi federali:
@@ -100,8 +100,9 @@ gli esercizi federali:
 b.
 
 gli esercizi di tiro facoltativi:
-1. allenamenti delle società, gare di tiro ed esercizi preliminari agli esercizi federali secondo la grandezza dell’impianto di tiro, il numero dei tiratori che lo utilizzano, il numero di membri delle società che vi si allenano nonché il livello di emissioni foniche; qualora le emissioni foniche
-raggiungano un valore critico, per un impianto di tiro di media grandezza occorre considerare annualmente
+1. allenamenti delle società, gare di tiro ed esercizi preliminari agli esercizi federali secondo la grandezza dell’impianto di tiro, il numero dei
+tiratori che lo utilizzano, il numero di membri delle società che vi si allenano nonché il livello di emissioni foniche; qualora le emissioni foniche raggiungano un valore critico, per un impianto di tiro di media
+grandezza occorre considerare annualmente
 – sette mezze giornate di tiro per gli allenamenti delle società e le
 gare di tiro,
 – quattro mezze giornate di tiro per gli esercizi preliminari agli esercizi federali,
@@ -141,7 +142,7 @@ b.
 
 le cartucce per pistola 03 e 41.
 
-Tiro fuori del servizio - O
+Tiro fuori del servizio – O
 
 Art. 5
 
@@ -224,8 +225,7 @@ dell’anno in cui compiono 34 anni.
 
 a.
 
-agli esercizi federali, per i militari e i partecipanti ai corsi per giovani
-tiratori;
+agli esercizi federali, per i militari e i partecipanti ai corsi per giovani tiratori;
 
 b.
 
@@ -283,7 +283,7 @@ b.
 
 gli stranieri con un permesso di domicilio, sempre che la società di tiro interessata abbia ricevuto un’autorizzazione da parte dell’autorità militare cantonale per la loro partecipazione;
 
-Tiro fuori del servizio - O
+Tiro fuori del servizio – O
 
 c.
 
@@ -424,6 +424,10 @@ sono rappresentate in numerose regioni del Paese.
 
 2 Le associazioni nazionali di tiratori riconosciute sorvegliano l’esecuzione:
 
+6
+
+6
+
 a.
 
 del tiro in campagna;
@@ -436,24 +440,19 @@ c.
 
 delle manifestazioni di tiro facoltative.
 
+RS 210
+
+Tiro fuori del servizio – O
+
 Art. 19
+
+512.31
 
 Riconoscimento delle società di tiro
 
 1 Le società di tiro possono organizzare esercizi secondo la presente ordinanza sol-
 
 tanto se sono state riconosciute dalle autorità militari cantonali; quest’ultime sentono
-
-6
-
-6
-
-RS 210
-
-Tiro fuori del servizio - O
-
-512.31
-
 il parere della commissione cantonale di tiro e dell’ufficiale federale di tiro competente.
 2 Possono essere riconosciute soltanto le società che:
 
@@ -520,11 +519,7 @@ partecipazione gratuita agli esercizi federali.
 2 In casi giustificati, segnatamente quando la capacità dell’impianto di tiro è limitata
 
 per motivi di protezione dall’inquinamento fonico, esse possono rifiutare la partecipazione agli obbligati al tiro domiciliati in altri Comuni.
-3 Per motivi gravi, segnatamente quando non si sottopongono alle disposizioni degli
 
-organi competenti della società o degli organi di sorveglianza, gli obbligati al tiro
-possono essere esclusi definitivamente o temporaneamente dalla partecipazione agli
-esercizi di tiro in seno alla società.
 7
 
 RS 210
@@ -532,9 +527,15 @@ RS 210
 7
 
 512.31
-Art. 22
 
 Istruzione
+
+3 Per motivi gravi, segnatamente quando non si sottopongono alle disposizioni degli
+
+organi competenti della società o degli organi di sorveglianza, gli obbligati al tiro
+possono essere esclusi definitivamente o temporaneamente dalla partecipazione agli
+esercizi di tiro in seno alla società.
+Art. 22
 
 Collaborazione degli obbligati al tiro
 
@@ -577,7 +578,13 @@ di tiro e dei monitori dei giovani tiratori. Essi devono partecipare a un corso 
 di tiro.
 3 La direzione dei tiri può essere affidata unicamente a monitori di tiro.
 
+8
+
+Tiro fuori del servizio – O
+
 Art. 27
+
+512.31
 
 Ordine cronologico delle mezze giornate di tiro per il programma
 obbligatorio
@@ -588,13 +595,6 @@ obbligatorio
 impianti di tiro, in caso di epidemie o per altre ragioni impellenti, il DDPS può autorizzare una proroga.
 2 Le società di tiro stabiliscono almeno una mezza giornata di tiro prima e una dopo
 il mese di luglio per l’esecuzione del programma obbligatorio. Provvedono alle pubblicazioni conformemente all’uso locale.
-
-8
-
-Tiro fuori del servizio - O
-
-512.31
-
 3 Le prescrizioni locali concernenti i giorni di riposo ufficiali devono essere rispet-
 
 tate.
@@ -643,7 +643,12 @@ Aggruppamento Difesa
 1 Il tiro fuori del servizio è subordinato all’Aggruppamento Difesa del DDPS.
 2 L’Aggruppamento Difesa sorveglia il tiro fuori del servizio.
 
+9
+
+512.31
 Art. 32
+
+Istruzione
 
 Ufficiali federali di tiro
 
@@ -655,12 +660,6 @@ dell’esercito.
 
 d’esercizio di tale funzione è limitata complessivamente a 12 anni. In casi giustificati, l’autorità di nomina può prorogare la durata d’esercizio della funzione a 16 anni
 al massimo.
-9
-
-512.31
-
-Istruzione
-
 3 Gli
 
 ufficiali federali di tiro possono esercitare la loro attività fino alla fine
@@ -675,10 +674,9 @@ Art. 33
 
 Perito federale degli impianti di tiro
 
-1 Il DDPS nomina un perito federale degli impianti di tiro come consulente del Di-
+1 Il DDPS nomina un perito federale degli impianti di tiro come consulente del
 
-partimento e degli ufficiali federali di tiro per tutte le questioni tecniche concernenti
-gli impianti per il tiro fuori del servizio.
+Dipartimento e degli ufficiali federali di tiro per tutte le questioni tecniche concernenti gli impianti per il tiro fuori del servizio.
 2 Esso emana prescrizioni concernenti la subordinazione e le competenze del perito
 
 federale degli impianti di tiro.
@@ -720,7 +718,14 @@ ordinano le misure necessarie conformemente all’articolo 29.
 punto di vista tecnico, organizzativo o della comunicazione, esse possono rimuovere
 i presidenti e i membri di una commissione cantonale di tiro. Prima della decisione,
 alla persona interessata è garantito il diritto di essere sentita.
+
+10
+
+Tiro fuori del servizio – O
+
 Art. 35
+
+512.31
 
 Circondari di tiro cantonali
 
@@ -732,13 +737,6 @@ Commissioni cantonali di tiro
 1 Le commissioni cantonali di tiro sorvegliano l’andamento dei tiri delle società loro
 
 subordinate.
-
-10
-
-Tiro fuori del servizio - O
-
-512.31
-
 2 Il presidente e la maggioranza dei membri di una commissione cantonale di tiro
 
 devono per quanto possibile essere quadri dell’esercito e vantare un’attività pluriennale nella direzione dei tiri fuori del servizio.
@@ -792,7 +790,12 @@ b.
 le aliquote delle indennità e delle retribuzioni per gli ufficiali federali di tiro
 e per i membri delle commissioni cantonali di tiro;
 
+11
+
+512.31
 c.
+
+Istruzione
 
 le aliquote delle indennità e delle retribuzioni per i partecipanti e i funzionari
 dei corsi d’istruzione e di ripetizione destinati ai monitori di tiro e ai monitori dei giovani tiratori.
@@ -805,15 +808,7 @@ dei seguenti partecipanti al programma obbligatorio a 25/50/300 m:
 1. militari,
 2. membri delle commissioni di tiro,
 3. partecipanti ai corsi per giovani tiratori a 300 m,
-11
-
-512.31
-
-Istruzione
-
-4.
-
-partecipanti ai corsi di tiro con la pistola per giovani;
+4. partecipanti ai corsi di tiro con la pistola per giovani;
 
 b.
 
@@ -857,26 +852,25 @@ Franchigia di tassa
 
 Per le decisioni che concernono il tiro fuori del servizio non è consentito riscuotere
 alcuna tassa.
-
-Sezione 9: Tributi e vendita di munizione
-Art. 44
-
-Contributo per lo sport
-
-1 Per l’attività delle associazioni nazionali di tiratori, segnatamente allo scopo di so-
-
-stenere l’istruzione al tiro, sulla munizione a pagamento può essere riscosso un contributo per lo sport di cinque centesimi al massimo per cartuccia.
-
 8
 
 12
 
 RS 833.1
 
-Tiro fuori del servizio - O
+Tiro fuori del servizio – O
 
 512.31
 
+Sezione 9: Tributi e vendita di munizione
+Art. 44
+
+Contributo per lo sport
+
+1 Per l’attività delle associazioni nazionali di tiratori, segnatamente allo scopo di
+
+sostenere l’istruzione al tiro, sulla munizione a pagamento può essere riscosso un
+contributo per lo sport di cinque centesimi al massimo per cartuccia.
 2 Alla fine dell’anno, l’Aggruppamento Difesa provvede a versare alle associazioni
 
 nazionali di tiratori gli importi loro destinati, dedotta una tassa d’incasso.
@@ -893,53 +887,10 @@ prezzo della munizione e sull’ammontare della tassa.
 DDPS del 12 dicembre 19959 concernente l’amministrazione dell’esercito.
 
 Sezione 10: Procedure amministrative
-Art. 46
-
-Controversie in materia di assegnazione di impianti di tiro
-
-Contro le decisioni di natura patrimoniale e non patrimoniale in materia di assegnazione di impianti di tiro (art. 29) gli interessati possono interporre ricorso al DDPS
-entro 30 giorni dalla notifica.
-Art. 47
-
-Controversie di natura non patrimoniale
-
-1 Contro le decisioni delle autorità militari cantonali concernenti affari di natura non
-
-patrimoniale relativi al tiro fuori del servizio gli interessati possono interporre ricorso all’Aggruppamento Difesa entro 30 giorni dalla notifica.
-2 La decisione su ricorso dell’Aggruppamento Difesa può essere impugnata dinanzi
-
-al DDPS entro 30 giorni dalla notifica.
-3 Contro le decisioni dell’Aggruppamento Difesa concernenti affari di natura non
-
-patrimoniale relativi al tiro fuori del servizio gli interessati possono interporre ricorso al DDPS entro 30 giorni dalla notifica.
-4 Sono applicabili le disposizioni della legge federale del 20 dicembre 196810 sulla
-
-procedura amministrativa.
-Art. 48
-
-Controversie di natura patrimoniale
-
-1 L’Aggruppamento Difesa decide sulle pretese litigiose di natura patrimoniale della
-
+Art. 46 e 4710
+Art. 4811
+L’Aggruppamento Difesa decide sulle pretese litigiose di natura patrimoniale della
 Confederazione o contro la Confederazione concernenti il tiro fuori del servizio.
-2 Contro le decisioni di primo grado può essere interposto ricorso alla Commissione
-
-di ricorso del DDPS entro 30 giorni dalla notifica.
-3 La decisione della Commissione di ricorso sottostà al ricorso di diritto amministra-
-
-tivo al Tribunale federale.
-
-9
-10
-
-RS 510.301.1
-RS 172.021
-
-13
-
-512.31
-
-Istruzione
 
 Sezione 11: Provvedimenti amministrativi e sanzioni penali
 Art. 49
@@ -947,6 +898,11 @@ Art. 49
 Provvedimenti contro tiratori e membri del comitato
 
 1 L’autorità militare cantonale decide su:
+
+9
+10
+
+11
 
 a.
 
@@ -957,9 +913,25 @@ b.
 
 la chiamata al corso di tiro per «rimasti» (art. 17);
 
+RS 510.301.1
+Abrogati dal n. II 37 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
+Nuovo testo giusta il n. II 37 dell’O dell’8 nov. 2006 concernente la modifica di
+ordinanze nel contesto della messa in vigore parziale delle modifiche del 16 dic. 2005
+della L sull’asilo, della L sull’assicurazione malattie e della L sull’assicurazione per la
+vecchiaia e per i superstiti, in vigore dal 1° gen. 2007 (RU 2006 4739).
+
+13
+
+512.31
+
+Istruzione
+
 c.
 
-l’esclusione dagli esercizi federali facoltativi, per i non obbligati al tiro anche l’esclusione dal programma obbligatorio, fino a cinque anni;
+l’esclusione dagli esercizi federali facoltativi, per i non obbligati al tiro
+anche l’esclusione dal programma obbligatorio, fino a cinque anni;
 
 d.
 
@@ -971,7 +943,8 @@ obblighi.
 zione.
 Art. 50
 
-Provvedimenti contro i monitori di tiro e i monitori dei giovani tiratori
+Provvedimenti contro i monitori di tiro e i monitori dei giovani
+tiratori
 
 L’Aggruppamento Difesa revoca il riconoscimento ai monitori di tiro e ai monitori
 dei giovani tiratori che omettono di frequentare un corso di ripetizione oppure sono
@@ -1016,14 +989,7 @@ dell’Aggruppamento Difesa.
 2 L’Aggruppamento Difesa può ordinare la sospensione o la revoca di prestazioni
 
 della Confederazione.
-
-14
-
-Tiro fuori del servizio - O
-
 Art. 53
-
-512.31
 
 Provvedimenti contro ufficiali federali di tiro nonché presidenti e
 membri di commissioni cantonali di tiro
@@ -1032,14 +998,20 @@ In caso di disbrigo lacunoso dei lavori amministrativi oppure di mancato rispett
 termini, l’Aggruppamento Difesa può ridurre o cancellare l’indennità forfettaria per
 gli oneri amministrativi degli ufficiali federali di tiro nonché dei presidenti e dei
 membri di commissioni cantonali di tiro.
+
+14
+
+Tiro fuori del servizio – O
+
 Art. 54
+
+512.31
 
 Sanzioni penali
 
 1 La punibilità delle infrazioni alle prescrizioni concernenti il tiro fuori del servizio
 
-si fonda sulle disposizioni applicabili del Codice penale militare o del Codice
-penale.
+si fonda sulle disposizioni applicabili del Codice penale militare o del Codice penale.
 2 In casi gravi, occorre proporre al DDPS l’apertura di un’inchiesta da parte di un
 
 tribunale militare.
@@ -1054,12 +1026,12 @@ Art. 56
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 27 febbraio 199111 sul tiro fuori del servizio è abrogata.
+L’ordinanza del 27 febbraio 199112 sul tiro fuori del servizio è abrogata.
 Art. 57
 
 Modifica del diritto vigente
 
-L’ordinanza del 10 novembre 199312 sull’assicurazione militare è modificata come
+L’ordinanza del 10 novembre 199313 sull’assicurazione militare è modificata come
 segue:
 Art. 4
 ...
@@ -1069,11 +1041,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-11
 12
+13
 
 [RU 1991 662, 1996 759, 1997 2624]
-RS 833.11. La modificazione qui appresso è stata inserita nell'O menzionata.
+RS 833.11. La modifica qui appresso è inserita nell’O menzionata.
 
 15
 

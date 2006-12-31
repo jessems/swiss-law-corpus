@@ -4,8 +4,8 @@ sr: "512.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/754"
 title: "Verordnung vom 5. Dezember 2003 über das Schiesswesen ausser Dienst (Schiessverordnung)"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/754/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-754-20040101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/754/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-754-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 512.31
 
 (Schiessverordnung)
-vom 5. Dezember 2003 (Stand am 30. Dezember 2003)
+vom 5. Dezember 2003 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 63 Absätze 3 und 4, 125 Absatz 3 und 150 Absatz 1
@@ -65,9 +65,7 @@ Durchführung
 1 Die anerkannten Schiessvereine führen die obligatorischen und freiwilligen aus-
 
 serdienstlichen Schiessübungen durch.
-2 Ausserdienstliche Schiessübungen dürfen nur auf den dafür vorgesehenen und von
 
-den zuständigen Militärbehörden anerkannten Schiessanlagen oder auf den von den
 AS 2003 5119
 1
 SR 510.10
@@ -78,6 +76,9 @@ SR 510.10
 
 Ausbildung
 
+2 Ausserdienstliche Schiessübungen dürfen nur auf den dafür vorgesehenen und von
+
+den zuständigen Militärbehörden anerkannten Schiessanlagen oder auf den von den
 zuständigen eidgenössischen Schiessoffizieren bewilligten Schiessgeländen durchgeführt werden.
 3 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 
@@ -129,9 +130,14 @@ Pistolen (Faustfeuerwaffen).
 3 Das VBS bestimmt, welche Waffen als ordonnanzähnliche Waffen den Ordon-
 
 nanzwaffen gleichgestellt sind.
-4 Als Ordonnanzmunition gelten:
 
 2
+
+Schiessverordnung
+
+512.31
+
+4 Als Ordonnanzmunition gelten:
 
 a.
 
@@ -141,11 +147,7 @@ b.
 
 Pistolenpatronen 03 und 41.
 
-Schiessverordnung
-
 Art. 5
-
-512.31
 
 Abgabe von Ordonnanzwaffen
 
@@ -905,57 +907,28 @@ werden.
 vom 12. Dezember 19959 über die Verwaltung der Armee.
 
 10. Abschnitt: Verwaltungsverfahren
-Art. 46
+Art. 46 und 4710
+Art. 4811
+Die Gruppe Verteidigung entscheidet über streitige Ansprüche vermögensrechtlicher
+Art des Bundes oder gegen den Bund betreffend das Schiesswesen ausser Dienst.
 
-Streitigkeiten über die Zuweisung von Schiessanlagen
-
-Gegen Verfügungen vermögensrechtlicher oder nicht vermögensrechtlicher Art über
-die Zuweisung von Schiessanlagen (Art. 29) können die Betroffenen innert
-30 Tagen nach Eröffnung beim VBS Beschwerde erheben.
-Art. 47
-
-Streitigkeiten nicht vermögensrechtlicher Art
-
-1 Gegen
-
-Verfügungen der kantonalen Militärbehörden in Angelegenheiten nicht
-vermögensrechtlicher Art betreffend das Schiesswesen ausser Dienst können die
-Betroffenen innert 30 Tagen nach Eröffnung bei der Gruppe Verteidigung
-Beschwerde erheben.
-
-2 Der Beschwerdeentscheid der Gruppe Verteidigung kann innert 30 Tagen nach
-
-Eröffnung an das VBS weitergezogen werden.
-3 Gegen Verfügungen der Gruppe Verteidigung in Angelegenheiten nicht vermö-
-
-gensrechtlicher Art betreffend das Schiesswesen ausser Dienst können die Betroffenen innert 30 Tagen nach Eröffnung beim VBS Beschwerde erheben.
 9
+10
+
+11
 
 SR 510.301.1
+Aufgehoben durch Ziff. II 37 der V vom 8. Nov. 2006 über die Anpassung von
+Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
+1. Jan. 2007 (AS 2006 4705).
+Fassung gemäss Ziff. II 37 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
 
 13
 
 512.31
 
 Ausbildung
-
-4 Es gelten die Bestimmungen des Bundesgesetzes vom 20. Dezember 196810 über
-
-das Verwaltungsverfahren.
-Art. 48
-
-Streitigkeiten vermögensrechtlicher Art
-
-1 Die Gruppe Verteidigung entscheidet über streitige Ansprüche vermögensrechtli-
-
-cher Art des Bundes oder gegen den Bund betreffend das Schiesswesen ausser
-Dienst.
-2 Gegen erstinstanzliche Verfügungen kann innert 30 Tagen nach Eröffnung bei der
-
-Rekurskommission des VBS Beschwerde erhoben werden.
-3 Der
-
-Beschwerdeentscheid der Rekurskommission unterliegt der Verwaltungsgerichtsbeschwerde an das Bundesgericht.
 
 11. Abschnitt:
 Administrative Massnahmen und strafrechtliche Sanktionen
@@ -993,23 +966,14 @@ sowie Jungschützenleiterinnen und Jungschützenleiter
 Schützenmeisterinnen und Schützenmeistern sowie Jungschützenleiterinnen und
 Jungschützenleitern wird durch die Gruppe Verteidigung die Anerkennung entzogen, wenn sie einen Wiederholungskurs nicht besuchen oder einer Bezugseinschränkung für Leihwaffen unterliegen.
 Art. 51
-1 Die
 
 Massnahmen gegen Schiessvereine
+
+1 Die
 
 kantonale Militärbehörde kann Schiessvereinen, die sich den Vorschriften
 dieser Verordnung oder den Anordnungen der Aufsichtsbehörden nicht unterziehen,
 die Anerkennung entziehen.
-
-10
-
-14
-
-SR 172.021
-
-Schiessverordnung
-
-512.31
 
 2 Die Gruppe Verteidigung kann Massnahmen gegen Schiessvereine verfügen, die
 
@@ -1039,6 +1003,13 @@ Massnahmen gegen Landesschützenverbände
 1 Das VBS kann Landesschützenverbänden, welche die Vorschriften dieser Verord-
 
 nung oder die Anordnungen der Gruppe Verteidigung nicht befolgen, die Anerkennung entziehen.
+
+14
+
+Schiessverordnung
+
+512.31
+
 2 Die Gruppe Verteidigung kann das Zurückbehalten oder den Entzug von Bundes-
 
 leistungen anordnen.
@@ -1070,23 +1041,17 @@ Art. 55
 Vollzug
 
 Das VBS vollzieht diese Verordnung und erlässt die notwendigen Ausführungsbestimmungen.
-
-15
-
-512.31
 Art. 56
-
-Ausbildung
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 27. Februar 199111 über das Schiesswesen ausser Dienst wird
+Die Verordnung vom 27. Februar 199112 über das Schiesswesen ausser Dienst wird
 aufgehoben.
 Art. 57
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 10. November 199312 über die Militärversicherung wird wie
+Die Verordnung vom 10. November 199313 über die Militärversicherung wird wie
 folgt geändert:
 Art. 4
 ...
@@ -1095,11 +1060,16 @@ Art. 58
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
-
-11
 12
-
-16
+13
 
 [AS 1991 662, 1996 759, 1997 2624]
 SR 833.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+
+15
+
+512.31
+
+16
+
+Ausbildung
