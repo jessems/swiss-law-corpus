@@ -3,329 +3,450 @@ jurisdiction: "BE"
 number: "841.311"
 title: "Verordnung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/103466/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/103487/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19943"
 format: "pdf"
 ---
 
 841.311
-20. Dezember 1989
+20. Juni 2007
 
-Verordnung
-über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
-Invalidenversicherung
-(ELVK)
+Einführungsverordnung
+zum Bundesgesetz über Ergänzungsleistungen zur Alters-,
+Hinterlassenen- und Invalidenversicherung (EV ELG)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 2 und 7 des Gesetzes vom 16. November 1989 über die Ergänzungsleistungen zur
-Alters-, Hinterlassenen- und Invalidenversicherung [BSG 841.31] (ELGK),
-auf Antrag der Volkswirtschaftsdirektion,
+gestützt auf Artikel 2 Absatz 2, 10 Absatz 2, 14 und 21 des Bundesgesetzes vom 6. Oktober 2006 über
+Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG [SR 831.30) und
+Artikel 88 Absatz 3 der Kantonsverfassung [BSG 101.1],
+auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
 beschliesst:
-I. Kantonale Berechnungsgrundlagen
-Art. 1 [Fassung vom 27. 10. 2004]
-Lebensbedarf [Fassung vom 29. 10. 1997]
-Der allgemeine jährliche Lebensbedarf beträgt für:
-CHF
-a
-
-Alleinstehende
-
-17 640.–
-
-b
-
-Ehepaare
-
-26 460.–
-
-c
-
-Waisen und Kinder, die einen Anspruch 9 225.–
-auf Kinderrente der AHV oder IV
-begründen
-
+1. Gegenstand
+Art. 1
+Diese Verordnung regelt den kantonalen Vollzug der eidgenössischen Bestimmungen über die
+Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung.
+2. Jährliche Ergänzungsleistung
 Art. 2
-... [Aufgehoben am 29. 10. 1997]
-Art. 3 [Fassung vom 25. 10. 2000]
-Wohnkosten [Fassung vom 29. 10. 1997]
-Als Mietzins einer Wohnung und damit zusammenhängende Nebenkosten wird jährlich höchstens
-anerkannt, für
-CHF
-a
+Aufenthalt in einem Heim im Kanton Bern
+1. Grundsatz
+1 Für Personen, die dauernd oder längere Zeit in einem Heim im Kanton Bern leben, wird der Pflege- und
 
-Alleinstehende
-
-13 200.–
-
-b
-
-Ehepaare und Personen mit
-rentenberechtigten oder an der Rente
-beteiligten Kinder
-
-15 000.–
-
-Art. 4 [Fassung vom 25. 10. 2000]
-Vermögensverzehr
-Bei Altersrentnerinnen und Altersrentnern in Heimen und Heilanstalten erhöht sich der Vermögensverzehr
-auf einen Fünftel.
-Art. 5 [Fassung vom 23. 10. 2002]
-Massgebende Pflegestufen und Kosten
-1 Der Pflege- und Betreuungsaufwand bei Personen, die sich dauerhaft in einem Heim oder einer
-
-Heilanstalt aufhalten, wird auf Grund eines im Kanton Bern anerkannten Bewohnerbeurteilungssystems
+Betreuungsaufwand auf Grund eines im Kanton Bern anerkannten Bewohnerbeurteilungssystems
 erhoben.
-2 Das Ergebnis des erhobenen Pflege- und Betreuungsaufwandes wird anhand der im Anhang I
+2 Als Bewohnerbeurteilungssysteme sind im Kanton Bern BESA (Bewohnerinnen-Einstufungs- und
 
-festgehaltenen Tabelle der für die EL-Berechnung massgebenden Pflegestufe zugeordnet (zentrales
+Abrechnungssystem), RAI/RUG (Resident Assessment Instrument/Resource Utilization Group) und ROES
+(Ressourcenorientiertes Einschätzungssystem für die Betreuungs- und Pflegebedürftigkeit von
+erwachsenen Behinderten im Wohnbereich) anerkannt.
+3 Bei den Beurteilungssystemen BESA und RAI/RUG ist jeweils Release 2.0 zugelassen.
+4 Das Ergebnis des erhobenen Pflege- und Betreuungsaufwands wird anhand der Tabelle im Anhang der
 
-System).
-3 Die für die Berechnung der Ergänzungsleistungen erforderlichen Angaben sind auf einen von der
+entsprechenden Pflegestufe des zentralen Systems zugeordnet. Sie ist für die Berechnung der
+Ergänzungsleistungen massgebend.
+5 Die für die Berechnung der Ergänzungsleistungen erforderlichen Angaben sind auf einen Tarifausweis
 
-Ausgleichskasse des Kantons Bern (AKB) anerkannten Tarifausweis zu übertragen und durch eine Ärztin
-oder einen Arzt sowie durch die Heimleitung zu bestätigen.
-Art. 5a [Fassung vom 23. 10. 2002]
-Höchstmögliche Pflegekosten
-In den einzelnen Pflegestufen des zentralen Systems werden folgende täglichen Höchstbeträge
-berücksichtigt:
-bis CHF
+zu übertragen, der von der Ausgleichskasse des Kantons Bern (AKB) anerkannt ist. Diese Angaben sind
+durch eine Ärztin oder einen Arzt sowie durch die Heimleitung auf dem Tarifausweis zu bestätigen.
+Art. 3
+2. Höchstmögliche Heimkosten für Heime der Spital- und Pflegeheimliste
+Für Personen, die dauernd oder längere Zeit in einem Heim leben, das auf der Spital- und Pflegeheimliste
+aufgeführt ist (Art. 39 des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung [KVG [SR
+832.10]]) und Art. 8 des Gesetzes betreffend die Einführung der Bundesgesetze über die Kranken-, die
+Unfall- und die Militärversicherung [EG KUMV [BSG 842.11]]), werden als Ausgaben folgende tägliche
+Höchstbeträge anerkannt:
+
 a
 
-Pflegestufe 0
+Pflegestufe
 
-103.-
+0
+
+In Heimen, die mit den
+Krankenversicherern
+einen TeilpauschalenVertrag abgeschlossen
+haben
+CHF
+
+In Heimen, die mit den
+Krankenversicherern
+einen VollpauschalenVertrag abgeschlossen
+haben
+CHF
+
+115.–
+
+115.–
 
 b
 
-Pflegestufe 1
+Pflegestufe
 
-131.-
+1
+
+145.50
+
+145.50
 
 c
 
-Pflegestufe 2
+Pflegestufe
 
-159.-
+2
+
+176.–
+
+184.–
 
 d
 
-Pflegestufe 3
+Pflegestufe
 
-187.-
+3
+
+206.50
+
+218.50
 
 e
 
-Pflegestufe 4
+Pflegestufe
 
-215.-
+4
+
+237.–
+
+253.–
 
 f
 
-Pflegestufe 5
+Pflegestufe
 
-243.-
+5
+
+267.50
+
+287.50
 
 g
 
-Pflegestufe 6
+Pflegestufe
 
-271.-
+6
+
+298.–
+
+322.–
 
 h
 
-Pflegestufe 7
+Pflegestufe
 
-299.-
+7
+
+328.50
+
+356.50
 
 i
 
-Pflegestufe 8
+Pflegestufe
 
-327.-
+8
+
+359.–
+
+391.–
 
 k
 
-Pflegestufe 9
+Pflegestufe
 
-355.-
+9
+
+389.50
+
+425.50
 
 l
 
-Pflegestufe 10
+Pflegestufe
 
-383.-
+10
 
-Art. 5b [Fassung vom 27. 10. 2004]
-Persönliche Auslagen
-Bei Personen, die sich dauerhaft in einem Heim oder in einer Heilanstalt aufhalten, werden monatlich
-folgende Beträge für die persönlichen Auslagen berücksichtigt:
+420.–
+
+460.–
+
+Art. 4
+3. Höchst mögliche Heimkosten für übrige Heime
+Für Personen, die dauernd oder längere Zeit in einem der übrigen Heime leben, werden als Ausgaben
+folgende täglichen Höchstbeträge anerkannt:
 CHF
-
 a
 
-Pflegestufe 0
+Pflegestufe
 
-408.-
+0
+
+115.–
 
 b
 
-Pflegestufe 1-4
+Pflegestufe
 
-346.-
+1
+
+120.–
 
 c
 
-Pflegestufe 5-7
+Pflegestufe
 
-275.-
+2
+
+125.–
 
 d
 
-Pflegestufe 8–10
+Pflegestufe
 
-214.-
+3
 
-II. Organisation und Verfahren
-Art. 6 [Fassung vom 25. 10. 2000]
-Anmeldung
-1 Der Anspruch auf Ergänzungsleistungen ist mündlich oder schriftlich bei der AHV-Zweigstelle am
+130.–
 
-Wohnsitz der Ansprecherin oder des Ansprechers geltend zu machen.
-2 Stellvertretung ist zulässig, falls die Ansprecherin oder der Ansprecher ihre oder seine Interessen nicht
+e
+
+Pflegestufe
+
+4
+
+135.–
+
+f
+
+Pflegestufe
+
+5
+
+140.–
+
+g
+
+Pflegestufe
+
+6
+
+145.–
+
+h
+
+Pflegestufe
+
+7
+
+150.–
+
+i
+
+Pflegestufe
+
+8
+
+155.–
+
+k
+
+Pflegestufe
+
+9
+
+160.–
+
+l
+
+Pflegestufe
+
+10
+
+165.–
+
+Art. 5
+Aufenthalt in einem Heim ausserhalb des Kantons Bern
+Für Personen, die dauernd oder längere Zeit in einem Heim ausserhalb des Kantons Bern leben, wird als
+täglicher Höchstbetrag 115 Franken anerkannt. Die Krankenkassenleistungen und eine allfällige
+Hilflosenentschädigung stehen vollumfänglich zur Deckung der Pflegekosten zur Verfügung.
+Art. 6
+Für Personen, die dauernd oder längere Zeit in einem Heim gemäss Artikel 3, 4 oder 5 leben, werden
+monatlich folgende Beträge für persönliche Auslagen anerkannt:
+CHF
+a
+
+Pflegestufe
+
+0–4
+
+356.–
+
+b
+
+Pflegestufe
+
+5–10
+
+287.–
+
+Art. 7
+Vermögensverzehr
+Altersrentnerinnen und Altersrentnern, die in einem Heim leben, wird ein Fünftel des Reinvermögens als
+Einnahme angerechnet.
+
+3. Organisation und Verfahren
+Art. 8
+Zuständigkeit und Anmeldung
+1 Zuständig für die Festsetzung und Auszahlung der Ergänzungsleistungen ist die Ausgleichskasse des
+
+Kantons Bern (AKB).
+2 Der Anspruch auf Ergänzungsleistungen ist schriftlich bei der AHV-Zweigstelle am Wohnsitz der
+
+Ansprecherin oder des Ansprechers geltend zu machen.
+3 Stellvertretung ist zulässig, falls die Ansprecherin oder der Ansprecher ihre oder seine Interessen nicht
 
 selber vertreten kann.
-3 Die AHV-Zweigstelle macht die Ansprecherin oder den Ansprecher auf die Folgen der Verletzung der
-
-Auskunfts- und Meldepflicht aufmerksam.
-Art. 7 [Fassung vom 25. 10. 2000]
-Auskunftspflicht, Prüfung der Angaben
-1 Die Ansprecherin oder der Ansprecher hat über ihre oder seine persönlichen und wirtschaftlichen
-
-Verhältnisse Auskunft zu geben sowie alle zur Feststellung der Anspruchsberechtigung erforderlichen
-Unterlagen vorzulegen.
-
-2 Die AHV-Zweigstelle prüft die Angaben auf ihre Vollständigkeit und Richtigkeit, nimmt in der Regel eine
-
+Art. 9
+Prüfung der Angaben
+Die AHV-Zweigstelle prüft die Angaben auf ihre Vollständigkeit und Richtigkeit, nimmt in der Regel eine
 Vorberechnung des möglichen Anspruchs vor und leitet die Akten zusammen mit ihrem Antrag an die AKB
 weiter.
-Art. 8 [Fassung vom 25. 10. 2000]
+Art. 10
 Entscheid und Auszahlung
 1 Die AKB prüft den Antrag der AHV-Zweigstelle und eröffnet der Ansprecherin oder dem Ansprecher den
 
 Entscheid mit Verfügung.
-2 Sie überweist die Ergänzungsleistungen grundsätzlich auf ein Bank- oder Postcheckkonto. In einzelnen
+2 Sie überweist die Ergänzungsleistungen grundsätzlich auf ein Bank- oder Postkonto. In einzelnen Fällen
 
-Fällen kann sie die Ergänzungsleistungen bar über die Post oder die AHV-Zweigstelle auszahlen und die
+kann sie die Ergänzungsleistungen bar über die Post oder die AHV-Zweigstelle auszahlen und die
 Auszahlung mit Auflagen verbinden.
-3 In begründeten Fällen können auch auf Antrag der Bezügerin oder des Bezügers die
+3 In begründeten Fällen können die Ergänzungsleistungen auf Antrag der Bezügerin oder des Bezügers
 
-Ergänzungsleistungen bar ausbezahlt werden.
-Art. 8a [Eingefügt am 25. 10. 2000]
+auch bar ausbezahlt werden.
+Art. 11
 Verrechnung
-Rückforderungen von geleisteten Prämienverbilligungen auf Grund der kantonalen
-Krankenversicherungsverordnung vom 26. Oktober 2000 [BSG 842.114] (KKVV) können mit fälligen
+Rückforderungen von geleisteten Prämienverbilligungen aufgrund der Kantonalen
+Krankenversicherungsverordnung vom 25. Oktober 2000 (KKVV [BSG 842.111.1]) können mit fälligen
 Ergänzungsleistungen verrechnet werden.
-III. Schlussbestimmungen
-Art. 9
-Aufhebung bisherigen Rechts
-Die Vollziehungsverordnung vom 3. Mai 1966 zum Gesetz über Ergänzungsleistungen zur Alters-,
-Hinterlassenen- und Invalidenversicherung wird aufgehoben.
-Art. 10
+4. Übergangs- und Schlussbestimmungen
+Art. 12
+Übergangsbestimmungen
+Für die Vergütung von Krankheits- und Behinderungskosten nach Artikel 14 Absatz 1 ELG gelten die
+Artikel 3 bis 18 der Bundesverordnung vom 29. Dezember 1997 über die Vergütung von Krankheits- und
+Behinderungskosten bei den Ergänzungsleistungen (ELKV [SR 831.301.1]) längstens bis zum 31.
+Dezember 2010.
+Art. 13
+Nicht mehr anwendbares Recht
+Die Artikel 1 Absatz 1, 3 Absatz 1 und Artikel 4 des Gesetzes vom 16. November 1989 über
+Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELGK [BSG 841.31]) sind
+nicht mehr anwendbar.
+Art. 14
+Aufhebung eines Erlasses
+Die Verordnung vom 20. Dezember 1989 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
+Invalidenversicherung (ELVK [BSG 841.311]) wird aufgehoben.
+Art. 15
 Inkrafttreten
-Diese Verordnung tritt auf den 1. Juli 1990 in Kraft.
-Bern, 20. Dezember 1989
+Diese Verordnung tritt am 1. Januar 2008 in Kraft und gilt längstens bis zum 31. Dezember 2012.
+
+Bern, 20. Juni 2007
 Im Namen des Regierungsrates
-Der Präsident: Augsburger
+Der Präsident: Gasche
 Der Staatsschreiber: Nuspliger
-Vom Eidgenössischen Departement des Innern genehmigt am 13. Februar 1990
-Anhang I [Fassung vom 29. 10. 2003]
-zu Artikel 5
-Pflegestufen BESA-Punkte
-des
-(Teil- und
-zentralen
-Vollpauschalen)
+Vom Eidgenössischen Departement des Innern genehmigt am ...
+Anhang 1
+zu Artikel 2
+Pflegestufen
+des zentralen
 Systems
-(Art. 5)
+(Art. 2)
 
-ROES-Punkte
+BESA-Punkte
 (Teil- und
 Vollpauschalen)
 
-RAI/RUG-Gruppen
+RAI/RUG-Gruppen RAI/RUG-Gruppen ROES-Punkte
 (Teilpauschalen)
-
-RAI/RUG-Gruppen
 (Vollpauschalen)
+(Teil- und
+Vollpauschalen)
 
 0
 
 0–05
 
+PA0
+
+PA0
+
 1–3
-
-PA0
-
-PA0
 
 1
 
 6–15
 
+PA1
+
+PA1
+
 4–6
-
-PA1
-
-PA1
 
 2
 
 16–26
 
-7–9
-
 PA2, BA1
 
 PA2
+
+7–9
 
 3
 
 27–36
 
-10–12
+IA1, BA2, PB1,
+RUA, PB2
 
-IA1, BA2, PB1, RUA, BA1, IA1, BA2, PB1
-PB2
+BA1, IA1, BA2, PB1 10–12
 
 4
 
 37–47
 
-13–16
+BB1, IB1, BB2,
+CA1, PC1, RMA,
+RVA, RUB, RLA,
+RHA
 
-BB1, IB1, BB2, CA1, PB2, BB1, IB1, BB2,
-PC1, RMA, RVA,
-CA1, PC1
-RUB, RLA, RHA
+PB2, BB1, IB1,
+BB2, CA1, PC1
+
+13–16
 
 5
 
 48–58
 
-17–20
-
 PC2, RMB, CA2,
+CB1, PD1, PD2,
+IA2, RVB, IB2,
+RHB, CB2, PE1
+
 RMA, RLA, PC2,
-CB1, PD1, PD2, IA2, CA2, CB1, PD1,
-RVB, IB2, RHB,
+CA2, CB1, PD1,
 PD2, IA2, IB2
-CB2, PE1
+
+17–20
 
 6
 
 59–68
-
-21–24
 
 CC1, SSA, PE2,
 RLB, CC2, SSB,
@@ -333,13 +454,14 @@ SE1, RVC
 
 RUA, RVA, RHA,
 RMB, CB2, PE1,
-CC1, SSA, PE2, SSB
+CC1, SSA, PE2,
+SSB
+
+21–24
 
 7
 
 69–79
-
-25–28
 
 RUC, SSC, RMC,
 RHC
@@ -348,110 +470,38 @@ RUB, RVB, RHB,
 RLB, CC2, SE1,
 SSC
 
+25–28
+
 8
 
 80–90
-
-29–32
 
 SE2
 
 RVC, RMC, RHC
 
+29–32
+
 9
 
 91–101
-
-33–36
 
 SE3
 
 SE2
 
+33–36
+
 10
 
 über 101
-
-37–40
 
 –
 
 RUC, SE3
 
-Bei BESA und RAI/RUG ist jeweils Release 2.0 zugelassen. Eine Änderung des Releases ist durch die
-GEF zu genehmigen.
-Anhang II
-20.12.1989 V
-GS 1989/470, in Kraft am 1. 7. 1990
-Änderungen
-14.11.1990 V
-GS 1990/472, in Kraft am 1. 1. 1991
-30.10.1991 V
-GS 1991/241, in Kraft am 1. 1. 1992
-11.11.1992 V
-GS 1992/424, in Kraft am 1. 1. 1993
-26.10.1994 V
-BAG 94–130, in Kraft am 1. 1. 1995
-23.10.1996 V
-über die Durchführung des Versicherungsobligatoriums und über die Verbilligung von Prämien in der
-obligatorischen Krankenversicherung, BAG 96–108 (II.), in Kraft am 1. 1. 1997
-23.10.1996 V
-BAG 96–109, in Kraft am 1. 1. 1997
-29.10.1997 V
-BAG 97–91, in Kraft am 1. 1. 1998
-Übergangsbestimmungen
-1. Als Ausgabe für die Wohnkosten werden bis am 31. Dezember 1998 anerkannt
-a
+37–40
 
-der Nettomietzins;
-
-b
-
-die Nebenkosten mit einem jährlichen Pauschalbetrag von 600 Franken bei
-Alleinstehenden und 800 Franken bei anderen Bezügerkategorien.
-
-2. Nettomietzins und Pauschalbetrag für die Nebenkosten werden jedoch höchstens soweit als
-Wohnkosten anerkannt, als sie zusammen den Betrag gemäss Artikel 3 nicht übersteigen.
-21.10.1998 V
-über die Durchführung des Versicherungsobligatoriums und über die Verbilligung von Prämien in der
-obligatorischen Krankenpflegeversicherung, BAG 98–76 (II.), in Kraft am 1. 1. 1999
-28.10.1998 V
-BAG 98–78, in Kraft am 1. 1. 1999
-25.10.2000 V
-
-BAG 00–109, in Kraft am 1. 1. 2001
-23.10.2002 V
-BAG 02–81, in Kraft am 1. 1. 2003
-Übergangsbestimmungen
-II.
-1. Die bisherigen EL-Pflegestufen werden auf den 1. Januar 2003 ohne weitere Erhebung der
-Pflegebedürftigkeit wie folgt in das zentrale System überführt:
-Bisherige EL-Pflegestufe
-
-Neue EL-Pflegestufe (Art. 5 und 5a)
-
-schwere Pflegebedürftigkeit
-
-6
-
-mittlere Pflegebedürftigkeit
-
-3
-
-leichte Pflegebedürftigkeit
-
-1
-
-geringe Pflegebedürftigkeit
-
-0
-
-2. Sobald die individuelle Einstufung nach den neuen Bewohnerbeurteilungssystemen vorliegt,
-werden die Ergänzungsleistungen dementsprechend angepasst.
-29.10.2003 V
-BAG 03–104, in Kraft am 1. 1. 2004
-Übergangsbestimmung
-Bei bereits laufenden Ergänzungsleistungen wird die vorliegende Änderung erst angewendet, wenn der zu
-Grunde liegende Sachverhalt wegen erheblicher Veränderung zu einer Neufestsetzung führt.
-27.10.2004 V
-BAG 04–94, in Kraft am 1. 1. 2005
+Anhang 2
+20.6.2007 EV
+BAG 07–76, in Kraft am 1. 1. 2008

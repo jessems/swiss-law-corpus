@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "841.311"
 title: "Verordnung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/103466/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/103487/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19943"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ vu les articles 2 et 7 de la loi du 16 novembre 1989 sur les prestations complé
 sur proposition de la Direction de l'économie publique,
 arrête:
 I. Bases de calcul cantonales
-Art. 1 [Teneur du 27. 10. 2004]
+Art. 1 [Teneur du 25. 10. 2006]
 Besoins vitaux [Teneur du 29. 10. 1997]
 Le montant annuel usuellement destiné à la couverture des besoins vitaux est le suivant:
 CHF
@@ -28,19 +28,21 @@ a
 
 pour les personnes seules
 
-17 640.–
+18 140.–
 
 b
 
 pour les couples
 
-26 460.–
+27 210.–
 
 c
 
-pour les orphelins et les enfants donnant 9 225.–
-droit à une rente pour enfant de l'AVS
-ou de l'AI
+pour les orphelins et les enfants
+donnant droit à une rente pour
+enfant de l'AVS ou de l'AI
+
+9 480.–
 
 Art. 2
 ... [Abrogé le 29. 10. 1997]
@@ -74,105 +76,105 @@ I, de fixer le degré de soins déterminant pour le calcul des prestations compl
 l'attestation de tarif reconnue par la Caisse de compensation du canton de Berne (CCB) et confirmées par
 un ou une membre du corps médical ainsi que par la direction du home.
 
-Art. 5a [Teneur du 23. 10. 2002]
+Art. 5a [Teneur du 25. 10. 2006]
 Frais de soins maximaux
 Les différents degrés de soins du système central prennent en compte les montants journaliers maximaux
 suivants:
 jusqu'à CHF
 a
 
-degré de soins 0
+Degré de soins 0
 
-103.–
+109.–
 
 b
 
-degré de soins 1
+Degré de soins 1
 
-131.–
+138.–
 
 c
 
-degré de soins 2
+Degré de soins 2
 
-159.–
+167.–
 
 d
 
-degré de soins 3
+Degré de soins 3
 
-187.–
+196.–
 
 e
 
-degré de soins 4
+Degré de soins 4
 
-215.–
+225.–
 
 f
 
-degré de soins 5
+Degré de soins 5
 
-243.–
+254.–
 
 g
 
-degré de soins 6
+Degré de soins 6
 
-271.–
+283.–
 
 h
 
-degré de soins 7
+Degré de soins 7
 
-299.–
+312.–
 
 i
 
-degré de soins 8
+Degré de soins 8
 
-327.–
+341.–
 
 k
 
-degré de soins 9
+Degré de soins 9
 
-355.–
+370.–
 
 l
 
-degré de soins 10
+Degré de soins 10
 
-383.–
+399.–
 
-Art. 5b [Teneur du 27. 10. 2004]
+Art. 5b [Teneur du 25. 10. 2006]
 Dépenses personnelles
 Pour les personnes qui séjournent durablement dans un home ou un établissement hospitalier, les
 montants suivants sont pris en compte chaque mois pour les dépenses personnelles:
 CHF
 a
 
-degré de soins 0
+Degré de soins 0
 
-408.–
+419.–
 
 b
 
-degrés de soins 1 à 4
+Degré de soins 1 à 4
 
-346.–
+356.–
 
 c
 
-degrés de soins 5 à 7
+Degré de soins 5 à 7
 
-275.–
+283.–
 
 d
 
-degrés de soins 8 à 10
+Degré de soins 8 à 10
 
-214.–
+220.–
 
 II. Organisation et procédure
 Art. 6 [Teneur du 25. 10. 2000]
@@ -216,7 +218,8 @@ complémentaires échues.
 III. Dispositions finales
 Art. 9
 Abrogation d'un texte législatif
-L'ordonnance du 3 mai 1966 portant exécution de la loi sur les prestations complémentaires à l'assurancevieillesse, survivants et invalidité est abrogée.
+L'ordonnance du 3 mai 1966 portant exécution de la loi sur les prestations complémentaires à
+l'assurance-vieillesse, survivants et invalidité est abrogée.
 Art. 10
 Entrée en vigueur
 La présente ordonnance entrera en vigueur le 1er juillet 1990.
@@ -227,22 +230,20 @@ le chancelier: Nuspliger
 Approuvée par le Département fédéral de l'intérieur le 13 février 1990
 Annexe I [Teneur du 29. 10. 2003]
 à l'article 5
-Degrés de Points BESA
-soins du
+Degrés de soins
+du système
+central (art. 5)
+
+Points BESA
 (forfaits partiels et
-système
 complets)
-central (art.
-5)
 
 Points ROES
 (forfaits partiels et
 complets)
 
-Groupes RAI/RUG
+Groupes RAI/RUG Groupes RAI/RUG
 (forfaits partiels)
-
-Groupes RAI/RUG
 (forfaits complets)
 
 0
@@ -281,8 +282,11 @@ PA2
 
 10–12
 
-IA1, BA2, PB1, RUA, BA1, IA1, BA2, PB1
-PB2
+IA1, BA2, PB1,
+RUA, PB2
+
+BA1, IA1, BA2,
+PB1
 
 4
 
@@ -290,10 +294,13 @@ PB2
 
 13–16
 
-BB1, IB1, BB2, CA1, PB2, BB1, IB1, BB2,
-PC1, RMA, RVA,
-CA1, PC1
-RUB, RLA, RHA
+BB1, IB1, BB2,
+CA1, PC1, RMA,
+RVA, RUB, RLA,
+RHA
+
+PB2, BB1, IB1,
+BB2, CA1, PC1
 
 5
 
@@ -302,11 +309,13 @@ RUB, RLA, RHA
 17–20
 
 PC2, RMB, CA2,
+CB1, PD1, PD2,
+IA2, RVB, IB2,
+RHB, CB2, PE1
+
 RMA, RLA, PC2,
-CB1, PD1, PD2, IA2, CA2, CB1, PD1,
-RVB, IB2, RHB,
+CA2, CB1, PD1,
 PD2, IA2, IB2
-CB2, PE1
 
 6
 
@@ -320,7 +329,8 @@ SE1, RVC
 
 RUA, RVA, RHA,
 RMB, CB2, PE1,
-CC1, SSA, PE2, SSB
+CC1, SSA, PE2,
+SSB
 
 7
 
@@ -416,14 +426,16 @@ Dispositions transitoires
 
 1. Lors du passage au système central au 1er janvier 2003, les degrés de soins PC sont convertis
 comme suit, sans nouvel examen des soins requis:
-Degrés de soins PC actuels Nouveaux degrés de soins PC
+Degrés de soins PC actuels
+
+Nouveaux degrés de soins PC
 (art. 5 et 5a)
+
 Grande nécessité de soins
 
 6
 
-Nécessité de soins
-moyenne
+Nécessité de soins moyenne
 
 3
 
@@ -445,3 +457,5 @@ nécessaire de procéder à une nouvelle fixation en raison d'un changement cond
 les régissent.
 27.10.2004 O
 ROB 04–94; en vigueur dès le 1. 1. 2005
+25.10.2006 O
+ROB 06–123; en vigueur dès le 1. 1. 2007
