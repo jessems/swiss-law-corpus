@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "915.110"
 title: "Vollziehungsverordnung zum Meliorationsgesetz des Kantons Graubünden"
 lang: "it"
-version: "1995-02-28"
-source: "https://www.lexfind.ch/tolv/40304/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/40305/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7804"
 format: "pdf"
 ---
@@ -20,11 +20,11 @@ Disposizioni generali
 
 Uffici cantonali competenti
 
-1 Il dipartimento cantonale competente è il Dipartimento dell'interno e dell'economia pubblica.
-2 L'ufficio cantonale competente è l'Ufficio della bonifica e misurazione fondiaria.
-3 L'ufficio cantonale della bonifica e misurazione fondiaria emana, dopo essersi consultato con gli altri uffici interessati, le
+1 Il dipartimento cantonale competente è il Dipartimento dell'interno e dell'economia pubblica 3 .
+2 L'ufficio cantonale competente è l'Ufficio della bonifica e misurazione fondiaria 4 .
+3 L'ufficio cantonale della bonifica e misurazione fondiaria 5 emana, dopo essersi consultato con gli altri uffici interessati,
 
-necessarie istruzioni amministrative e tecniche.
+le necessarie istruzioni amministrative e tecniche.
 Art.
 
 2
@@ -32,7 +32,7 @@ Art.
 Orientamento dell'Ufficio della bonifica e misurazione fondiaria
 
 Il presidente del consorzio o il sindaco informano entro tempo utile l'Ufficio cantonale della bonifica e misurazione
-fondiaria sulle assemblee consortili e sulle sedute della sovrastanza, inviando la lista delle trattande.
+fondiaria 6 sulle assemblee consortili e sulle sedute della sovrastanza, inviando la lista delle trattande.
 Art.
 
 3
@@ -51,7 +51,7 @@ Art.
 
 Svolgimento
 
-I raggruppamenti ai sensi dell'articolo 2 lettera a & b della legge sulle bonifiche fondiarie 3 si svolgono di regola nel modo
+I raggruppamenti ai sensi dell'articolo 2 lettera a & b della legge sulle bonifiche fondiarie 7 si svolgono di regola nel modo
 seguente:
 a)
 
@@ -122,7 +122,6 @@ Presupposti per lo scioglimento
 1 Lo scioglimento di un consorzio dev'essere deciso se lo scopo è raggiunto, la manutenzione garantita, la sua sostanza
 
 liquidata conformemente allo scopo e se il conteggio finale è stato effettuato.
-
 2 La sovrastanza del consorzio stabilisce nel Foglio Ufficiale Cantonale un ultimo termine di 20 giorni per la notifica di
 
 eventuali pretese.
@@ -134,7 +133,7 @@ Contabilità
 
 1 L'ente responsabile dell'operazione è obbligato a una regolare tenuta dei conti e dei libri. L'Ufficio cantonale della
 
-bonifica e misurazione fondiaria può dare agli organi incaricati della contabilità le necessarie istruzioni per un sistema
+bonifica e misurazione fondiaria 8 può dare agli organi incaricati della contabilità le necessarie istruzioni per un sistema
 chiaro e pratico di contabilità e per il deposito degli atti.
 2 Il consorzio deve inviare spontaneamente all'Ufficio della bonifica e misurazione fondiaria, entro tre mesi dalla fine di
 
@@ -204,7 +203,7 @@ Art.
 
 Deliberazione dell'assemblea consortile
 
-1 Se nella legge 4 o nello statuto non è previsto altrimenti, l'assemblea consortile prende le sue decisioni con la
+1 Se nella legge 9 o nello statuto non è previsto altrimenti, l'assemblea consortile prende le sue decisioni con la
 
 maggioranza dei voti validi emessi. Su proposta di un quinto dei presenti può essere decisa una votazione segreta.
 2 Prima della votazione bisogna chiarire il diritto di voto dei presenti sulla scorta dell'elenco allestito per la convocazione.
@@ -243,7 +242,7 @@ decide sui permessi in relazione al bando di ricomposizione particellare,
 
 g)
 
-propone all'Ufficio cantonale della bonifica e misurazione fondiaria i mutamenti del comprensorio,
+propone all'Ufficio cantonale della bonifica e misurazione fondiaria 10 i mutamenti del comprensorio,
 
 h)
 
@@ -322,7 +321,7 @@ Revisori
 
 I revisori esaminano la contabilità della sovrastanza del consorzio e fanno un rapporto scritto all'assemblea consortile.
 Essi non possono essere imparentati con i membri della sovrastanza giusta le disposizioni di incompatibilità della legge
-sui comuni. 5
+sui comuni. 11
 II.
 
 Raggruppamento terreni
@@ -333,34 +332,33 @@ PREPARAZIONE
 
 Art.
 
-18
+18 12
 
 Convocazione dell'assemblea deliberante
 
-La convocazione dei proprietari fondiari partecipanti giusta l'elenco deve avvenire al più tardi 20 giorni prima
+La convocazione dei proprietari fondiari partecipanti giusta l'elenco deve avvenire al più tardi 30 giorni prima
 dell'assemblea deliberante mediante lettera raccomandata o tramite un incaricato contro conferma. Nella convocazione
 devono essere comunicate la lista delle trattande nonché le disposizioni sulla deliberazione e sul diritto di voto. Occorre
-soprattutto far notare ai proprietari fondiari, rinviando all'articolo 703 capoverso 1 del codice civile svizzero 6 , che chi non
-partecipa alla deliberazione viene considerato consenziente.
+soprattutto far notare ai proprietari fondiari, rinviando all'articolo 703 capoverso 1 del codice civile svizzero 13 , che chi
+non partecipa alla deliberazione viene considerato consenziente.
 Art.
 
-19
+19 14
 
 Esposizione del catalogo degli aventi diritto di voto, giorno determinante
 
 Per la decisione d'esecuzione sono determinanti i rapporti di proprietà esistenti il giorno della prima pubblicazione
 dell'esposizione del catalogo degli aventi diritto di voto. L'elenco dei proprietari fondiari partecipanti (catalogo degli aventi
-diritto di voto) dev'essere esposto pubblicamente nel comune secondo l'uso locale durante 20 giorni. Le rettifiche
+diritto di voto) dev'essere esposto pubblicamente nel comune secondo l'uso locale durante 30 giorni. Le rettifiche
 dell'elenco devono essere effettuate dall'ufficiale del registro fondiario prima dell'assemblea deliberante.
 Art.
 
-20
+20 15
 
 Esposizione dello studio di pianificazione
 
-Per informazione lo studio di pianificazione dev'essere esposto per 20 giorni in quel comune sul cui territorio è situata la
+Per informazione lo studio di pianificazione dev'essere esposto per 30 giorni in quel comune sul cui territorio è situata la
 maggior parte dell'operazione.
-
 Art.
 
 21
@@ -408,9 +406,9 @@ Art.
 
 Comunicazione della decisione d'esecuzione
 
-1 Il sindaco ha da informare per iscritto della decisione presa l'Ufficio cantonale della bonifica e misurazione fondiaria e la
+1 Il sindaco ha da informare per iscritto della decisione presa l'Ufficio cantonale della bonifica e misurazione fondiaria 16
 
-sovrastanza del consorzio inviando il protocollo dell'assemblea e lo statuto.
+e la sovrastanza del consorzio inviando il protocollo dell'assemblea e lo statuto.
 2 Dopo la fondazione del consorzio la gestione passa alla sovrastanza del consorzio.
 
 2.
@@ -449,7 +447,7 @@ Art.
 Rilievo del vecchio possesso
 
 Se il registro fondiario federale non è stato introdotto, viene fissato mediante avviso pubblico un termine di 30 giorni per
-la notifica di tutti i rapporti legali non ancora iscritti, ai sensi dell'articolo 22 della legge sulle bonifiche fondiarie. 7 Con
+la notifica di tutti i rapporti legali non ancora iscritti, ai sensi dell'articolo 22 della legge sulle bonifiche fondiarie. 17 Con
 l'avviso dev'essere collegata l'avvertenza che notifiche posteriori non vengono più iscritte.
 Art.
 
@@ -458,7 +456,7 @@ Art.
 Controversie circa il vecchio possesso
 
 Le controversie circa il vecchio possesso rinviate al foro civile vengono sbrigate nel senso delle prescrizioni cantonali
-esecutive del regolamento federale per il registro fondiario. 8
+esecutive del regolamento federale per il registro fondiario. 18
 Art.
 
 28
@@ -474,6 +472,7 @@ Estratti degli atti esposti
 
 Ai proprietari fondiari partecipanti vanno inviati assieme ad ogni avviso d'esposizione anche gli estratti principali degli atti
 esposti.
+
 Art.
 
 30
@@ -585,24 +584,17 @@ Art.
 
 Sottrazione alla destinazione
 
-1 Il Dipartimento dell'interno e dell'economia pubblica autorizza nell'ambito del diritto federale le sottrazioni alla
+1 Il Dipartimento dell'interno e dell'economia pubblica 19 autorizza nell'ambito del diritto federale le sottrazioni alla
 
 destinazione ammissibili e fissa l'ammontare dei sussidi da rimborsare.
-
 2 I danni cagionati a costruzioni e impianti collettivi con la sottrazione alla loro destinazione sono da indennizzare.
-3 Gli uffici del registro fondiario notificano all'Ufficio cantonale della bonifica e misurazione fondiaria tutti i mutamenti di
+3 Gli uffici del registro fondiario notificano all'Ufficio cantonale della bonifica e misurazione fondiaria 20 tutti i mutamenti di
 
 proprietà di fondi per i quali è menzionato l'obbligo di restituzione in caso di alienazione lucrativa.
 Art.
-
-41a 9
-
-Rimedi legali
-
-Le decisioni del Dipartimento dell'interno e dell'economia pubblica giusta l'articolo 41 possono essere impugnate con
-ricorso al Tribunale amministrativo.
 IV.
 
+41a 21
 Disposizioni finali
 
 Art.
@@ -611,7 +603,7 @@ Art.
 
 Entrata in vigore, abrogazioni
 
-La presente ordinanza entra in vigore insieme con la legge sulle bonifiche fondiarie del Cantone dei Grigioni. 10 A tal
+La presente ordinanza entra in vigore insieme con la legge sulle bonifiche fondiarie del Cantone dei Grigioni. 22 A tal
 data è abrogata l'ordinanza d'esecuzione della legge sulle bonifiche fondiarie del 28 novembre 1956.
 Art.
 
@@ -619,7 +611,7 @@ Art.
 
 Disposizioni d'attuazione
 
-Il Governo emana le necessarie disposizioni d'attuazione. 11
+Il Governo emana le necessarie disposizioni d'attuazione. 23
 Note finali
 1
 
@@ -631,19 +623,19 @@ CSC 915.100
 
 3
 
-CSC 915.100
+Ora Dipartimento dell'economia pubblica e socialità
 
 4
 
-CSC 915.100
+Ora Ufficio per l'agricoltura e la geoinformazione
 
 5
 
-CSC 175.050
+Ora Ufficio per l'agricoltura e la geoinformazione
 
 6
 
-RS 210
+Ora Ufficio per l'agricoltura e la geoinformazione
 
 7
 
@@ -651,17 +643,68 @@ CSC 915.100
 
 8
 
-CSC 217.100
+Ora Ufficio per l'agricoltura e la geoinformazione
 
 9
 
-Introduzione giusta revisione tramite art. 1 cif. 27 dell'ordinanza del Gran Consiglio sull'adeguamento di atti legislativi
-del Gran Consiglio all'art. 6 cif. 1 CEDU e art. 98a OG
+CSC 915.100
 
 10
 
-Con DG 15 giu. 1981, dichiarata in vigore il 1o lug. 1981
+Ora Ufficio per l'agricoltura e la geoinformazione
 
 11
+
+CSC 175.050
+
+12
+
+Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5023; entrato in vigore il 1° gen. 2007
+
+13
+
+RS 210
+
+14
+
+Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5023; entrato in vigore il 1° gen. 2007
+
+15
+
+Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5023; entrato in vigore il 1° gen. 2007
+
+16
+
+Ora Ufficio per l'agricoltura e la geoinformazione
+
+17
+
+CSC 915.100
+
+18
+
+CSC 217.100
+
+19
+
+Ora Dipartimento dell'economia pubblica e socialità
+
+20
+
+Ora Ufficio per l'agricoltura e la geoinformazione
+
+21
+
+Abrogazione giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5023; entrata in vigore il 1° gen. 2007
+
+22
+
+Con DG 15 giu. 1981, dichiarata in vigore il 1o lug. 1981
+
+23
 
 Non ancora emanate
