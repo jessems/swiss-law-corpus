@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.131.11"
 title: "Verordnung über den Schutz des Grossen Moossees (Naturschutzgebiet)"
 lang: "de"
-version: "1993-01-01"
-source: "https://www.lexfind.ch/tolv/117280/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/117293/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21346"
 format: "pdf"
 ---
@@ -22,9 +22,9 @@ auf Antrag der Forstdirektion,
 beschliesst:
 I. Geltungsbereich
 Art. 1
-1 Der dem Staate Bern gehörende Grosse Moossee und seine Ufer im Sinne von Ziffer 3 werden als
+1 Der dem Kanton Bern [Fassung vom 26. 4. 2006] gehörende Grosse Moossee und seine Ufer im Sinne
 
-geschütztes Gebiet erklärt.
+von Ziffer 3 werden als geschütztes Gebiet erklärt.
 2 Dieses zerfällt in zwei Zonen.
 
 Art. 2
@@ -34,50 +34,69 @@ Art. 3
 Das Schutzgebiet umfasst:
 Zone A
 a
-b
 
 Den Grossen Moossee sowie seine Ufer und Böschungen in einer Breite von 3 m;
+
+b
+
 den Ein- und Ausfluss der Urtenen nebst ihren Ufern und Böschungen bis an den äussern Rand
 von Zone B.
 
 Zone B
 Abgrenzung: Von der Urtenenbrücke westlich des Sees der Gemeindestrasse entlang bis zur
-Staatsstrasse Moosseedorf-Wiggiswil und dieser Strasse entlang in nördlicher Richtung bis zur
-Urtenenbrücke, ohne Zone A.
+Kantonsstrasse [Fassung vom 26. 4. 2006] Moosseedorf–Wiggiswil und dieser Strasse entlang in nördlicher
+Richtung bis zur Urtenenbrücke, ohne Zone A.
 II. Schutzbestimmungen
 Art. 4
 In Zone A sind untersagt:
 a
-b
-c
-d
-e
-f
-g
-h
 
 Veränderungen jeder Art am gegenwärtigen Zustand;
+
+b
+
 das Befahren des Sees mit Booten aller Art;
+
+c
+
 das Baden ausserhalb der Badeanstalt Moosseedorf;
+
+d
+
 das Einleiten von Abwässern, das Ablagern von Schutt, Kehricht, Feldrückständen und
 dergleichen sowie das Anzünden von Feuern;
+
+e
+
 der Verkehr mit Motorfahrzeugen, Fahrrädern, das Reiten, das Eindringen in Schilf und Gebüsch;
+
+f
+
 das Campieren und Zelten sowie das Aufstellen von Wohnwagen und andern Fahrzeugen;
+
+g
+
 jedes Pflücken und andere Gewinnen von Pflanzen sowie jeder andere Eingriff in die
 Pflanzenwelt;
+
+h
+
 jede Beunruhigung der Tierwelt, das Beschädigen und Wegnehmen von Nestern und Gelegen,
 das Laufenlassen von Hunden.
 
 Art. 5
+
 Vorbehalten bleiben:
 a
 
 die Ausübung von Jagd und Fischerei im Rahmen der gesetzlichen Bestimmungen;
 
 b
-c
 
 die Benützung des Fussweges;
+
+c
+
 die übliche landwirtschaftliche Nutzung.
 
 Art. 6
@@ -85,15 +104,17 @@ In Zone B ist die Erstellung von Bauten aller Art untersagt.
 Art. 7
 Vorbehalten bleiben:
 a
-b
 
 dem Landschaftsbild angepasste Neu- und Umbauten zu landwirtschaftlichen Zwecken;
+
+b
+
 die Erstellung von andern Bauten und Werken, die aber ausser den sonst erforderlichen
 Bewilligungen der Zustimmung des Naturschutzinspektorates [Fassung vom 30. 6. 1993] bedürfen.
 
 Art. 8
-Das Naturschutzinspektorat [Fassung vom 30. 6. 1993] ist befugt, in begründeten Fällen weitere Ausnahmen
-von den Schutzbestimmungen unter Ziffern 4 und 6 zu bewilligen.
+Das Naturschutzinspektorat [Fassung vom 30. 6. 1993] ist befugt, in begründeten Fällen weitere
+Ausnahmen von den Schutzbestimmungen unter Ziffern 4 und 6 zu bewilligen.
 III. Verschiedene Bestimmungen
 Art. 9
 Die Aufsicht über das Schutzgebiet wird dem Uferschutzverband Grosser und Kleiner Moossee
@@ -107,8 +128,8 @@ Bei Missachtung der Vorschriften dieser Verordnung kann das Naturschutzinspektor
 1993] die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche
 Anordnung nicht befolgt, so ist das Naturschutzinspektorat [Fassung vom 30. 6. 1993] befugt, die
 notwendigen Massnahmen auf Kosten des Fehlbaren durchführen zu lassen.
-Art. 12
-Widerhandlungen gegen diese Verordnung werden mit Busse oder Haft bestraft.
+Art. 12 [Fassung vom 26. 4. 2006]
+Widerhandlungen gegen diese Verordnung werden mit Busse Haft bestraft.
 Art. 13
 Diese Verordnung ist im Amtsblatt des Kantons Bern sowie in den Anzeigern für die Ämter Aarberg, Bern
 und Fraubrunnen zu veröffentlichen. Sie tritt mit der Bekanntmachung im Amtsblatt in Kraft [21. 9. 1963]
@@ -119,4 +140,8 @@ Der Präsident: Moine
 Der Staatsschreiber: Hof
 Anhang
 Änderungen
-30. 6. 1993 V GS 1993/483, in Kraft am 1. 1. 1993
+30.6.1993 V
+GS 1993/483, in Kraft am 1. 1. 1993
+26.4.2006 V
+
+BAG 06–53, in Kraft am 1. 1. 2007
