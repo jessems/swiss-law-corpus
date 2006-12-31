@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.211"
 title: "Verordnung über die Organisation und die Aufgaben der Staatskanzlei"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/127628/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/127641/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22778"
 format: "pdf"
 ---
@@ -76,8 +76,9 @@ sie ist verantwortlich für die kantonalen Drucksachen. [Buchstaben f bis l ents
 
 II. Gliederung
 Art. 2
-Ämter
-1 Die Staatskanzlei umfasst gemäss Anhang die folgenden Ämter:
+Stabsabteilung und Ämter [Fassung vom 15. 11. 2006]
+
+1 Die Staatskanzlei gliedert sich gemäss Anhang in die Stabsabteilung und folgende Ämter: [Einleitungssatz Fassung vom 15. 11. 2
 
 a
 
@@ -108,7 +109,8 @@ Ratssekretariat (RS).
 Art. 3
 
 Unterstellung
-1 Die Ämter sind der Staatsschreiberin oder dem Staatsschreiber direkt unterstellt.
+
+1 Die Stabsabteilung und die Ämter sind der Staatsschreiberin oder dem Staatsschreiber direkt unterstellt. [Fassung vom 15. 11. 2
 
 2 Das Ratssekretariat ist der Staatskanzlei administrativ angegliedert; für die Ausübung seiner Funktionen ist es einzig dem Gros
 
@@ -161,12 +163,13 @@ Staatsschreiberin oder Staatsschreiber
 1. Führungsfunktion
 1 Die Staatsschreiberin oder der Staatsschreiber führt die Staatskanzlei und trifft alle Entscheide im Geschäftsbereich der
 
-Staatskanzlei, soweit die Entscheidungsbefugnis nicht durch Gesetzgebung oder Geschäftsordnung einem Amt übertragen ist.
-2 Sie oder er erlässt eine Geschäftsordnung und regelt die Organisation der Staatskanzlei im einzelnen, insbesondere
+Staatskanzlei, soweit die Entscheidungsbefugnis nicht durch Gesetzgebung oder Geschäftsordnung der Stabsabteilung oder eine
+Amt übertragen ist. [Fassung vom 15. 11. 2006]
+2 Sie oder er erlässt eine Geschäftsordnung und regelt die Organisation der Staatskanzlei im Einzelnen, insbesondere
 
 a
 
-die Gliederung der Ämter,
+die Gliederung der Stabsabteilung und der Ämter, [Fassung vom 15. 11. 2006]
 
 b
 
@@ -186,19 +189,19 @@ die Kompetenzdelegation,
 
 f
 
-die Zusammenarbeit der Ämter,
+die Zusammenarbeit der Stabsabteilung und der Ämter, [Fassung vom 15. 11. 2006]
 
 g
 
 die gegenseitige Information.
 
-3 Die Staatsschreiberin oder der Staatsschreiber führt die ihr oder ihm direkt unterstellten Ämter grundsätzlich mit
+3 Die Staatsschreiberin oder der Staatsschreiber führt die Stabsabteilung und die ihr oder ihm direkt unterstellten Ämter grundsät
 
-Leistungsvereinbarungen gemäss Artikel 22 OrG [BSG 152.01]. [Fassung vom 3. 11. 2004]
+mit Leistungsvereinbarungen gemäss Artikel 22 OrG [BSG 152.01]. [Fassung vom 15. 11. 2006]
 
 4 Sie oder er erlässt die Stellenbeschreibungen aller ihr oder ihm direkt unterstellten Mitarbeiterinnen und Mitarbeiter und genehm
 
-die Reglemente der ihr oder ihm direkt unterstellten Ämter. [Eingefügt am 3. 11. 2004]
+die Reglemente der Stabsabteilung und der ihr oder ihm direkt unterstellten Ämter. [Fassung vom 15. 11. 2006]
 Art. 8
 2. Aufgaben
 Die Staatsschreiberin oder der Staatsschreiber
@@ -252,15 +255,17 @@ m leitet die Redaktionskommission.
 Art. 9
 Vizestaatsschreiberin und Vizestaatsschreiber
 1 Die beiden Vizestaatsschreiberinnen oder Vizestaatsschreiber vertreten die Staatsschreiberin oder den Staatsschreiber.
-2 Sie stehen je einem Amt vor.
+2 Sie beraten und unterstützen die Staatsschreiberin oder den Staatsschreiber bei der Erfüllung ihrer bzw. seiner Aufgaben.
+
+vom 15. 11. 2006]
+3 Sie stehen je einem Amt vor. [Entspricht dem bisherigen Absatz 2]
 
 Art. 10
 Vorsteherinnen und Vorsteher
+1 Die Leiterin oder der Leiter der Stabsabteilung und die Vorsteherinnen und Vorsteher der Ämter sorgen für die Erfüllung der
 
-1 Die Vorsteherinnen und Vorsteher der Ämter sorgen für die Erfüllung der Aufgaben ihrer Organisationseinheit. Sie arbeiten dab
-
-soweit erforderlich, mit den übrigen Organisationseinheiten der Staatskanzlei und der Verwaltung sowie mit verwaltungsexternen
-Stellen zusammen.
+Aufgaben ihrer Organisationseinheit. Sie arbeiten dabei, soweit erforderlich, mit den übrigen Organisationseinheiten der Staatska
+und der Verwaltung sowie mit verwaltungsexternen Stellen zusammen. [Fassung vom 15. 11. 2006]
 
 2 Sie legen Aufgaben, Kompetenzen und Verantwortung der Mitarbeiterinnen und Mitarbeiter schriftlich fest und umschreiben die
 
@@ -268,155 +273,167 @@ Organisation und die Abläufe ihrer Organisationseinheit in einem Reglement, sow
 3 Diese Bestimmungen gelten sinngemäss für die Vorsteherinnen und Vorsteher von Stäben, Abteilungen und dezentralisierten
 
 Zweigstellen.
-IV. Aufgaben der Ämter
-Art. 11 [Fassung vom 30. 1. 2002]
-Amt für Zentrale Dienste (AZD STA [Fassung vom 27. 11 .2002] )
-Das Amt für Zentrale Dienste
+Art. 10a [Eingefügt am 15. 11. 2006]
+Stabsabteilung
+Die Stabsabteilung
 a
 
-unterstützt die Staatsschreiberin oder den Staatsschreiber im Bereich der politischen Gesamtplanung;
+berät und unterstützt die Staatsschreiberin oder den Staatsschreiber bei der Erfüllung ihrer bzw. seiner Aufgaben;
 
 b
 
-besorgt die Durchführung von Wahlen und Abstimmungen;
+unterstützt die Staatsschreiberin oder den Staatsschreiber im Bereich der politischen Gesamtplanung;
 
 c
 
-behandelt alle Geschäfte, für die kein Amt innerhalb der Staatskanzlei zuständig ist, oder weist sie einem Amt zu;
+koordiniert den Geschäftsverkehr zwischen Kantonsverwaltung, Regierungsrat, Grossem Rat sowie den Ratsorganen;
 
 d
 
-koordiniert die Tätigkeit der Ämter und legt für alle Geschäfte, die mehrere Ämter betreffen, die Federführung fest;
+prüft alle Anträge, Geschäfte und Vorlagen, welche die Ämter der Staatsschreiberin oder dem Staatsschreiber unterbreiten,
+sofern in der Geschäftsordnung nichts anderes bestimmt wird;
 
 e
+
+koordiniert die Tätigkeit der Ämter und legt für alle Geschäfte, die mehrere Ämter betreffen, die Federführung fest;
+
+f
+
+behandelt alle Geschäfte, für die kein Amt innerhalb der Staatskanzlei zuständig ist, oder weist sie einem Amt zu;
+
+g
 
 sorgt zusammen mit den zuständigen Ämtern für die Bearbeitung aller Fragen, die für die Staatskanzlei von grundsätzlicher
 Bedeutung sind;
 
-f
-
-koordiniert den Geschäftsverkehr zwischen Kantonsverwaltung, Regierungsrat, Grossem Rat sowie den Ratsorganen;
-
-g
-
-betreut die Vorbereitung der parlamentarischen Geschäfte;
-
 h
 
-führt das Controlling durch;
+sorgt unter Beizug der Ämter dafür, dass die Antworten auf parlamentarische Vorstösse fristgerecht vorbereitet werden,
+und überwacht den Vollzug überwiesener Motionen und Postulate;
 
 i
 
-betreut zentral das Finanz- und Rechnungswesen der Staatskanzlei;
+betreut unter Beizug der Ämter das Mitberichts- und Vernehmlassungsverfahren;
 
 k
 
+führt die Kanzlei und beglaubigt amtliche und notarielle Unterschriften.
+
+IV. Aufgaben der Stabsabteilung und der Ämter [Fassung vom 15. 11. 2006]
+Art. 11 [Fassung vom 15. 11. 2006]
+Amt für Zentrale Dienste (AZD STA)
+Das Amt für Zentrale Dienste
+a
+
+besorgt die Durchführung von Wahlen und Abstimmungen;
+
+b
+
+betreut die Vorbereitung der parlamentarischen Geschäfte;
+
+c
+
+führt das Controlling durch;
+
+d
+
+betreut zentral das Finanz- und Rechnungswesen der Staatskanzlei;
+
+e
+
 betreut zentral das Personalwesen der Staatskanzlei;
 
-l
+f
 
-betreut die Informatik der Staatskanzlei, einschliesslich Fragen des Datenschutzes in diesem Bereich; [Fassung vom 3. 11.
-2004]
+betreut die Informatik der Staatskanzlei, einschliesslich Fragen des Datenschutzes in diesem Bereich;
 
-m sorgt für die integrierte Aufgaben- und Ressourcenplanung innerhalb der Staatskanzlei;
-n
+g
+
+sorgt für die integrierte Aufgaben- und Ressourcenplanung innerhalb der Staatskanzlei;
+
+h
 
 unterstützt mit seinen Diensten die Ämter;
 
-o
+i
 
 betreut den An- und Verkauf aller kantonalen Drucksachen, besorgt ihre Produktion und den Versand und überwacht die
 Qualität der in der gesamten Kantonsverwaltung hergestellten Drucksachen;
 
-p
+k
 
 sorgt für ein einheitliches Erscheinungsbild;
 
-q
+l
 
-besorgt die Rathausverwaltung und stellt die Weibeldienste sicher;
+besorgt die Rathausverwaltung und stellt die Weibeldienste sicher.
 
-r
-
-führt die Kanzlei und beglaubigt amtliche und notarielle Unterschriften.
-
-Art. 12
+Art. 12 [Fassung vom 15. 11. 2006]
 Amt für Sprachen- und Rechtsdienste (ASR)
 1 Das Amt für Sprachen- und Rechtsdienste
 
 a
 
-sorgt unter Beizug der Ämter dafür, dass die Antworten auf parlamentarische Vorstösse fristgerecht vorbereitet werden, und
-überwacht den Vollzug überwiesener Motionen und Postulate; [Fassung vom 3. 11. 2004]
+ist zuständig für Fragen der Zweisprachigkeit des Kantons;
 
 b
 
-betreut unter Beizug der Ämter das Mitberichts- und Vernehmlassungsverfahren;
+betreut die Zusammenarbeit der Kantonsverwaltung mit den durch das Gesetz vom 13. September 2004 über das
+Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel
+(Sonderstatutsgesetz, SStG [BSG 102.1]) eingesetzten Organen und führt die Generalsekretariate des Bernjurassischen
+Rats und des Rats für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel;
 
 c
 
-... [Aufgehoben am 30. 1. 2002]
+betreut den Dienst der Juradelegation des Regierungsrates;
 
 d
 
-betreut die Zusammenarbeit der Kantonsverwaltung mit den durch das Gesetz vom 13. September 2004 über das
-Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel
-(Sonderstatutsgesetz, SStG) [BSG 102.1] eingesetzten Organen und führt die Generalsekretariate des Bernjurassischen
-Rats und des Rats für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel; [Fassung vom 2. 11.
-2005]
+führt das französischsprachige Sekretariat der Staatskanzlei und des Grossen Rates;
 
 e
 
-betreut den Dienst der Juradelegation des Regierungsrates;
+koordiniert die Simultanübersetzungen;
 
 f
 
-führt das französischsprachige Sekretariat der Staatskanzlei und des Grossen Rates;
-
-g
-
-koordiniert die Simultanübersetzungen;
-
-h
-
 unterstützt das Sekretariat der Deputation;
 
-i
-
-ist zuständig für Fragen der Zweisprachigkeit des Kantons;
-
-k
+g
 
 überprüft Texte, die vom Grossen Rat und vom Regierungsrat erlassen werden sowie stichprobenweise oder auf Wunsch
 alle anderen Texte, die innerhalb der Direktionen übersetzt werden, auf die Übereinstimmung der Fassungen in den beiden
 Amtssprachen und auf ihre sprachliche Richtigkeit;
 
-l
+h
 
 übersetzt für die Bedürfnisse der Staatskanzlei;
 
-m unterstützt und berät die Übersetzungsdienste der Direktionen;
-n
+i
+
+unterstützt und berät die Übersetzungsdienste der Direktionen;
+
+k
 
 leitet die Terminologiearbeiten und verwaltet die Terminologiedatenbank und die Terminologiebibliothek der
 Kantonsverwaltung;
 
-o
+l
 
-betreut den Rechtsdienst, einschliesslich Beschwerdewesen, Aufsicht über die Amtsblätter, Gesetzespublikationen,
-Gesetzgebung und datenschutzrechtlicher Fragen; [Fassung vom 3. 11. 2004]
+betreut den Dienst für Gesetzgebung und jurassische Angelegenheiten, einschliesslich Gesetzespublikationen;
 
-p
+m betreut den Rechtsdienst, einschliesslich Beschwerdewesen, Aufsicht über die Amtsblätter und datenschutzrechtlicher
+Fragen;
+n
 
-führt das Sekretariat der Redaktionskommission. [Eingefügt am 3. 11. 2004]
+führt das Sekretariat der Redaktionskommission.
 
-2 Der oder die Beauftragte für Aussenbeziehungen und europäische Integration ist administrativ dem Amt für Sprachen- und
+2 Die Leiterin oder der Leiter des Dienstes für Aussenbeziehungen (DAB) ist administrativ dem Amt für Sprachen- und Rechtsdie
 
-Rechtsdienste unterstellt. [Eingefügt am 22. 12. 1999]
+unterstellt.
 Art. 13
 Amt für Information (AI)
 Das Amt für Information
-
 a
 
 gewährleistet die Information der Öffentlichkeit über Beschlüsse und Absichten des Regierungsrates und über die Tätigkeit
@@ -605,7 +622,7 @@ Ratssekretariat (RS)
 (Grossratsgesetz; GRG [BSG 151.21]). [Fassung vom 3. 11. 2004]
 V. Personal
 Art. 18
-1 Die Staatskanzlei verfügt über folgende Kaderstellen:
+1 Die Staatskanzlei verfügt über folgende Kaderstellen: [Absatz 1 Fassung vom 15. 11. 2006]
 
 a
 
@@ -613,15 +630,19 @@ zwei Vizestaatsschreiberinnen oder Vizestaatsschreiber,
 
 b
 
-drei Amtsvorsteherinnen oder Amtsvorsteher,
+eine Leiterin oder einen Leiter der Stabsabteilung,
 
 c
 
-eine Ratssekretärin oder einen Ratssekretär,
+drei Amtsvorsteherinnen oder Amtsvorsteher,
 
 d
 
-eine Beauftragte oder einen Beauftragten für Aussenbeziehungen und europäische Integration. [Eingefügt am 22. 12. 1999]
+eine Ratssekretärin oder einen Ratssekretär,
+
+e
+
+eine Leiterin oder einen Leiter des Dienstes für Aussenbeziehungen.
 
 2 Für die Wahl der Staatsschreiberin oder des Staatsschreibers und die Ernennung der Vizestaatsschreiberinnen und der
 
@@ -637,7 +658,6 @@ eine der genannten Personen muss französischer Muttersprache sein.
 3 Die Geschäftsordnung bezeichnet die übrigen Kaderstellen.
 
 VI. Schlussbestimmungen
-
 Art. 19
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
@@ -655,12 +675,10 @@ Bern, 18. Oktober 1995
 Im Namen des Regierungsrate
 Die Regierungspräsidentin: Schaer
 Der Staatsschreiber: Nuspliger
-Anhang I:
-Organigramm
+Anhang I (Artikel 2) [Fassung vom 15. 11. 2006]
 
 Anhang II
 18.10.1995 V
-
 BAG 95–83, in Kraft am 1. 1. 1996
 Änderungen
 11.8.1999 V
@@ -675,3 +693,5 @@ BAG 02–10, in Kraft am 1. 4. 2002
 BAG 04–96, in Kraft am 1. 1. 2005
 2.11.2005 V
 Sonderstatutsverordnung, BAG 05–130 (Art. 23), in Kraft am 1. 1. 2006
+15.11.2006 V
+BAG 07–10, in Kraft am 1. 1. 2007
