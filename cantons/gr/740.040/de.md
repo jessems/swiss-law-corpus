@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.040"
 title: "Verordnung über die Wildschadenverhütung und Wildschadenvergütung in der Landwirtschaft"
 lang: "de"
-version: "1999-04-01"
-source: "https://www.lexfind.ch/tolv/42701/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/42704/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8031"
 format: "pdf"
 ---
@@ -13,16 +13,19 @@ format: "pdf"
 Gestützt auf Art. 32 der kantonalen Jagdverordnung 1
 von der Regierung erlassen am 8. Dezember 1998
 I.
-Art.
 
 Wildschadenverhütung
+
+Art.
+1
+
 1
 
 Beitragsgesuche
 
-1 Grundeigentümer und Pächter haben Beitragsgesuche für das Zäunen von erheblich gefährdeten Intensivkulturen bis
+2 Grundeigentümer und Pächter haben Beitragsgesuche für das Zäunen von erheblich gefährdeten Intensivkulturen bis
 
-Ende November beim Jagdinspektorat einzureichen.
+Ende November beim Amt für Jagd und Fischerei einzureichen.
 2 Sie haben die Notwendigkeit der Zäunung zu begründen. Das Gesuch muss zudem einen Kurzbeschrieb des
 
 Projektes, einen Situationsplan und den Kostenvoranschlag beinhalten.
@@ -43,15 +46,20 @@ Wildzäune sind nach Massgabe der vom Departement genehmigten technischen Richtl
 sind die Arbeits-, Material- und Transportkosten. Die entsprechenden Ansätze werden periodisch vom Departement
 festgesetzt.
 Art.
+1
 
 4
 
 Auszahlung des Kantonsbeitrages
 
-1 Die Abrechnungen sind im Jahre der Beitragszusicherung und bis spätestens Ende November dem Jagdinspektorat
+3 Die Abrechnungen sind im Jahre der Beitragszusicherung und bis spätestens Ende November dem Amt für Jagd und
 
-zuzustellen. Dieses prüft die Abrechnungen und entrichtet die Beiträge.
-2 In begründeten Fällen kann das Jagdinspektorat die Frist für die Einreichung der Abrechnungen erstrecken.
+Fischerei zuzustellen. Dieses prüft die Abrechnungen und entrichtet die Beiträge.
+2
+
+4 In begründeten Fällen kann das Amt für Jagd und Fischerei die Frist für die Einreichung der Abrechnungen
+
+erstrecken.
 3 Werden die Arbeiten nicht im Jahre der Beitragszusicherung ausgeführt, verfällt der Kantonsbeitrag.
 
 II.
@@ -81,11 +89,13 @@ Vornahme der Schätzung
 
 1 Der Wildschadenschätzer hat die Schätzung innert fünf Tagen nach Anmeldung des Schadens vorzunehmen.
 
-Vorbehalten bleibt Artikel 22 Satz 2 der kantonalen Jagdverordnung 2 .
+Vorbehalten bleibt Artikel 22 Satz 2 der kantonalen Jagdverordnung 5 .
 2 Die Schätzung ist vorgängig dem Veranlasser derselben und dem zuständigen Wildhüter anzuzeigen.
-3 Das Ergebnis der Schätzung ist im Schadenprotokoll festzuhalten. Dieses wird dem Veranlasser der Schätzung, dem
 
-Jagdinspektorat und dem zuständigen Wildhüter innert 10 Tagen seit der Schätzung zugestellt.
+6 Das Ergebnis der Schätzung ist im Schadenprotokoll festzuhalten. Dieses wird dem Veranlasser der Schätzung, dem
+Amt für Jagd und Fischerei und dem zuständigen Wildhüter innert 10 Tagen seit der Schätzung zugestellt.
+3
+
 Art.
 
 8
@@ -96,30 +106,32 @@ Entscheid
 1 Anerkennen der Geschädigte und der zuständige Wildhüter das Ergebnis der Schätzung, haben sie dies im
 
 Schadenprotokoll schriftlich zu bestätigen.
-2 Ergibt die Schätzung, dass ein Anspruch auf Wildschadenvergütung besteht, hat das Jagdinspektorat den Schaden
+7 Ergibt die Schätzung, dass ein Anspruch auf Wildschadenvergütung besteht, hat das Amt für Jagd und Fischerei den
+Schaden dem Geschädigten zu vergüten.
+2
 
-dem Geschädigten zu vergüten.
 Art.
 
 9
 
 2. Ordentliches Verfahren
 
-1 Wird das Ergebnis der Schätzung nicht anerkannt, befindet das Jagdinspektorat über die Höhe eines allfälligen
+1
 
-Schadens und über die Anspruchsberechtigung. Der Entscheid des Jagdinspektorates wird dem Geschädigten schriftlich
+8 Wird das Ergebnis der Schätzung nicht anerkannt, befindet das Amt für Jagd und Fischerei über die Höhe eines
 
-eröffnet.
+allfälligen Schadens und über die Anspruchsberechtigung. Der Entscheid des Amtes für Jagd und Fischerei wird dem
+Geschädigten schriftlich eröffnet.
 2 Ein allfälliger Schaden wird dem Geschädigten erst nach Vorliegen eines rechtskräftigen Entscheides vergütet.
+
+10 9
 
 Art.
 
-10
-
 Ermittlung des Ertragsausfalles
 
-Die Ermittlung des Ertragsausfalles erfolgt nach Massgabe der entsprechenden Richtlinien der landwirtschaftlichen
-Schule Plantahof.
+Die Ermittlung des Ertragsausfalles erfolgt nach Massgabe der entsprechenden Richtlinien des Landwirtschaftlichen
+Bildungs- und Beratungszentrums Plantahof.
 Art.
 
 11
@@ -140,7 +152,7 @@ Art.
 
 Aufhebung bisherigen Rechts
 
-Die Ausführungsbestimmungen über die Wildschadenverhütung vom 29. Oktober 1990 3 werden aufgehoben.
+Die Ausführungsbestimmungen über die Wildschadenverhütung vom 29. Oktober 1990 10 werden aufgehoben.
 Art.
 
 13
@@ -155,8 +167,36 @@ BR 740.010
 
 2
 
-BR 740.010
+Fassung gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten.
 
 3
+
+Fassung gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten.
+
+4
+
+Fassung gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten.
+
+5
+
+BR 740.010
+
+6
+
+Fassung gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten.
+
+7
+
+Fassung gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten.
+
+8
+
+Fassung gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten.
+
+9
+
+Fassung gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten .
+
+10
 
 AGS 1990, 2398, AGS 1996, 3564
