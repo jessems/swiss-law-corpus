@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG)"
 short: "BBG"
 lang: "de"
-version: "2005-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20051005/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20051005-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 412.10
 
 (Berufsbildungsgesetz, BBG)
-vom 13. Dezember 2002 (Stand am 4. Oktober 2005)
+vom 13. Dezember 2002 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 63 der Bundesverfassung1,
@@ -1039,7 +1039,11 @@ Bundesrat erlässt Mindestvorschriften für die Anerkennung der Bildungsgänge.
 
 11
 
-SR 611.0
+[AS 1990 985, 1995 836 Ziff. II, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang
+Ziff. 11, 1998 1202 Art. 7 Ziff. 3, 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang
+Ziff. 7, 2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535, 3543 Anhang Ziff. II 7 4265 5191,
+2004 1633 Ziff. I 6 1985 Anhang Ziff. II 3 2143. AS 2006 1275 Art. 64]. Siehe heute das
+Finanzhaushaltgesetz vom 7. Oktober 2005 (SR 611.0).
 
 15
 
@@ -1284,8 +1288,7 @@ Insbesondere sollen sie die Betriebe in ihrer Branche in der berufsspezifischen
 Weiterbildung unterstützen.
 3 Der Bundesrat kann auf Antrag der zuständigen Organisation deren Berufsbil-
 
-dungsfonds für alle Betriebe der Branche verbindlich erklären und diese zur
-Entrichtung von Bildungsbeiträgen verpflichten. Dabei gelten sinngemäss die Bestimmungen des Bundesgesetzes vom 28. September 195613 über die Allgemeinverbind-licherklärung von Gesamtarbeitsverträgen.
+dungsfonds für alle Betriebe der Branche verbindlich erklären und diese zur Entrichtung von Bildungsbeiträgen verpflichten. Dabei gelten sinngemäss die Bestimmungen des Bundesgesetzes vom 28. September 195613 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen.
 4 Voraussetzung für die Verbindlicherklärung ist, dass:
 
 a.
@@ -1339,24 +1342,9 @@ a.
 
 eine vom Kanton bezeichnete kantonale Behörde für Verfügungen kantonaler Behörden und von Anbietern mit kantonalem Auftrag;
 
-b.
-
-das Bundesamt für andere Verfügungen nach diesem Gesetz;
-
-c.
-
-die Rekurskommission des Departements für:
-1. erstinstanzliche Verfügungen und Beschwerdeentscheide des Bundesamtes,
-2. erstinstanzliche Verfügungen des Departements,
-3. Beschwerdeentscheide kantonaler Verwaltungsinstanzen, die nicht an
-ein kantonales Gericht weitergezogen werden können;
-
-d.
-
-das Bundesgericht für Entscheide der Rekurskommission des Departements
-und für letztinstanzliche kantonale Beschwerdeentscheide, soweit sie der
-Verwaltungsgerichtsbeschwerde an das Bundesgericht unterliegen.
-
+b.14 das Bundesamt für andere Verfügungen von Organisationen ausserhalb der
+Bundesverwaltung.
+c. und d. ...15
 2 Im Übrigen richtet sich das Verfahren nach den allgemeinen Bestimmungen über
 
 die Bundesverwaltungsrechtspflege.
@@ -1385,8 +1373,6 @@ Titelanmassung
 
 1 Mit Busse wird bestraft, wer:
 
-20
-
 a.
 
 einen geschützten Titel führt, ohne die erforderlichen Prüfungen bestanden
@@ -1397,14 +1383,26 @@ b.
 
 einen Titel verwendet, der den Eindruck erweckt, er oder sie habe die entsprechende Prüfung bestanden oder ein gleichwertiges Qualifikationsverfahren erfolgreich durchlaufen.
 
-Berufsbildungsgesetz
-
-412.10
-
-2 Die Strafbestimmungen des Bundesgesetzes vom 19. Dezember 198614 gegen den
+2 Die Strafbestimmungen des Bundesgesetzes vom 19. Dezember 198616 gegen den
 unlauteren Wettbewerb bleiben vorbehalten.
 
+14
+15
+16
+
+20
+
+Fassung gemäss Anhang Ziff. 35 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Aufgehoben durch Anhang Ziff. 35 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+SR 241
+
+Berufsbildungsgesetz
+
 Art. 64
+
+412.10
 
 Strafverfolgung
 
@@ -1443,7 +1441,7 @@ Art. 67
 
 Übertragung von Aufgaben an Dritte
 
-Bund und Kantone können Organisationen der Arbeitswelt Vollzugsaufgaben übertragen. Diese können für Verfügungen und Dienstleistungen Gebühren erheben.15
+Bund und Kantone können Organisationen der Arbeitswelt Vollzugsaufgaben übertragen. Diese können für Verfügungen und Dienstleistungen Gebühren erheben.17
 Art. 68
 
 Anerkennung ausländischer Diplome und Ausweise; internationale
@@ -1455,20 +1453,7 @@ Berufsbildung im Geltungsbereich dieses Gesetzes.
 
 dung kann der Bundesrat in eigener Zuständigkeit internationale Vereinbarungen
 abschliessen.
-
-14
-15
-
-SR 241
-Satz eingefügt durch Ziff. II des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005
-(AS 2005 4635 4643; BBl 2004 145).
-
-21
-
-412.10
 Art. 69
-
-Spezialausbildung
 
 Eidgenössische Berufsbildungskommission
 
@@ -1477,6 +1462,17 @@ Eidgenössische Berufsbildungskommission
 
 Organisationen der Arbeitswelt sowie der Wissenschaft zusammen. Die Kantone
 haben für drei Mitglieder das Vorschlagsrecht.
+17
+
+Satz eingefügt durch Ziff. II des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005
+(AS 2005 4635 4643; BBl 2004 145).
+
+21
+
+412.10
+
+Spezialausbildung
+
 3 Sie wird vom Direktor des Bundesamtes geleitet.
 4 Das Bundesamt führt das Sekretariat.
 
@@ -1530,25 +1526,26 @@ ersetzen.
 3 Die Umstellung auf Pauschalbeiträge nach Artikel 53 Absatz 2 findet stufenweise
 
 innert vier Jahren statt.
+4 Die Kostenbeteiligung des Bundes wird innert vier Jahren stufenweise auf den in
+
+Artikel 59 Absatz 2 festgelegten Anteil erhöht.
+
 22
 
 Berufsbildungsgesetz
 
-412.10
-
-4 Die Kostenbeteiligung des Bundes wird innert vier Jahren stufenweise auf den in
-
-Artikel 59 Absatz 2 festgelegten Anteil erhöht.
 Art. 74
+
+412.10
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200416
+Datum des Inkrafttretens: 1. Januar 200418
 
-16
+18
 
 BRB vom 19. Nov. 2003 (AS 2003 4579)
 
@@ -1566,34 +1563,29 @@ I
 Folgende Erlasse werden aufgehoben:
 1.
 
-Bundesgesetz vom 19. April 197817 über die Berufsbildung
+Bundesgesetz vom 19. April 197819 über die Berufsbildung
 
 2.
 
-Bundesgesetz vom 19. Juni 199218 über Finanzhilfen an die Höheren Fachschulen im Sozialbereich
+Bundesgesetz vom 19. Juni 199220 über Finanzhilfen an die Höheren Fachschulen im Sozialbereich
 
 II
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-1. Bundesrechtspflegegesetz vom 16. Dezember 194319
+1. Bundesrechtspflegegesetz vom 16. Dezember 194321
 Art. 99 Abs. 1 Bst. f
 ...
 
-2. Bundesgesetz vom 26. März 193120 über Aufenthalt
+2. Bundesgesetz vom 26. März 193122 über Aufenthalt
 und Niederlassung der Ausländer
 Art. 17 Abs. 2bis
 ...
-
-3. Obligationenrecht21
-Art. 344
-...
-
-17
-
-18
 19
+
 20
 21
+
+22
 
 24
 
@@ -1601,14 +1593,28 @@ Art. 344
 1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und Anhang
 Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2]
 [AS 1992 1973]
-SR 173.110. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
+[BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
+767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
+1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
+Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665
+Ziff. II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5,
+1992 288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093
+Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2,
+1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang
+Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2
+505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029
+Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1,
+2003 2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a, 2004 1985 Anhang Ziff. II 1
+4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]
 SR 142.20. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
-SR 220. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 Berufsbildungsgesetz
 
 412.10
 
+3. Obligationenrecht23
+Art. 344
+...
 Art. 344a
 ...
 Art. 345
@@ -1620,24 +1626,22 @@ Art. 346
 Art. 346a
 ...
 
-4. Bundesbeschluss vom 13. Juni 195122 betreffend das
+4. Bundesbeschluss vom 13. Juni 195124 betreffend das
 Schweizerische Rote Kreuz
 Art. 2 Abs. 1
 ...
 Art. 3 Abs. 2 und 3
 ...
 
-5. Landwirtschaftsgesetz vom 29. April 199823
+5. Landwirtschaftsgesetz vom 29. April 199825
 Ingress
 …
-Gliederungstitel vor Art. 113
 
-...
-2. Kapitel (Art. 118–135)
-Aufgehoben
-22
 23
+24
+25
 
+SR 220. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 SR 513.51. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 SR 910.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
@@ -1647,6 +1651,11 @@ SR 910.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 Spezialausbildung
 
+Gliederungstitel vor Art. 113
+
+...
+2. Kapitel (Art. 118–135)
+Aufgehoben
 Gliederungstitel vor Art. 136
 
 ...
@@ -1663,16 +1672,29 @@ Art. 138
 Art. 139
 ...
 
-6. Waldgesetz vom 4. Oktober 199124
+6. Waldgesetz vom 4. Oktober 199126
 Ingress
 ...
 Art. 29 Abs. 4
 ...
-Art. 39 Abs. 1 und 2
-...
 
-24
+26
 
 26
 
 SR 921.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+
+Berufsbildungsgesetz
+
+412.10
+
+Art. 39 Abs. 1 und 2
+...
+
+27
+
+412.10
+
+28
+
+Spezialausbildung

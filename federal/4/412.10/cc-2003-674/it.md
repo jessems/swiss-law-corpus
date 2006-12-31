@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Legge federale del 13 dicembre 2002 sulla formazione professionale (Legge sulla formazione professionale, LFPr)"
 short: "LFPr"
 lang: "it"
-version: "2005-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20051005/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20051005-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla formazione professionale
 412.10
 
 (Legge sulla formazione professionale, LFPr)
-del 13 dicembre 2002 (Stato 4 ottobre 2005)
+del 13 dicembre 2002 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 63 della Costituzione federale1;
@@ -410,9 +410,10 @@ un esame di fine tirocinio e porta al conseguimento dell’attestato federale di
 4 L’attestato federale di capacità, unitamente a una formazione generale approfon-
 
 dita, porta alla maturità professionale.
-5 La formazione professionale di base può essere acquisita anche mediante una for-
+5 La formazione professionale di base può essere acquisita anche mediante una
 
-mazione professionale non formalizzata; questa termina con una procedura di qualificazione.
+formazione professionale non formalizzata; questa termina con una procedura di
+qualificazione.
 Art. 18
 
 Considerazione di bisogni individuali
@@ -758,8 +759,8 @@ I Cantoni provvedono affinché l’offerta di corsi di formazione professionale 
 10
 
 RS 170.512
-Per. introdotto dall’art. 21 n. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali, in
-vigore dal 1° gen. 2005 (RS 170.512).
+Per. introdotto dall’art. 21 n. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali,
+in vigore dal 1° gen. 2005 (RS 170.512).
 Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl –
 RS 171.10).
 
@@ -1010,13 +1011,14 @@ Principio
 
 giovani e gli adulti nella scelta di un indirizzo professionale o di studio oppure nella
 pianificazione della carriera professionale.
-2 Esso consiste in un servizio di informazione e in un servizio di orientamento per-
-
-sonalizzato.
 
 13
 
-RS 611.0
+[RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202
+art. 7 n. 3, 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471,
+2003 535, 3543 all. n. II 7 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143.
+RU 2006 1275 art. 64]. Vedi ora la LF del 7 ot. 2005 sulle finanze della Confederazione
+(RS 611.0).
 
 15
 
@@ -1024,6 +1026,9 @@ RS 611.0
 
 Istruzione speciale
 
+2 Esso consiste in un servizio di informazione e in un servizio di orientamento per-
+
+sonalizzato.
 Art. 50
 
 Qualifiche dei consulenti
@@ -1066,6 +1071,10 @@ capoversi 1 a 3. I Cantoni trasferiscono questi importi a terzi in proporzione a
 compiti affidati loro.
 3 La Confederazione versa il resto della sua partecipazione a:
 
+14
+
+16
+
 a.
 
 Cantoni e terzi per finanziare progetti di sviluppo della formazione professionale e di sviluppo della qualità (art. 54);
@@ -1080,23 +1089,19 @@ terzi per l’organizzazione degli esami federali di professione e degli esami
 professionali federali superiori nonché per cicli di formazione nelle scuole
 specializzate superiori (art. 56).
 
+RS 837.0
+
+Formazione professionale
+
 Art. 53
+
+412.10
 
 Contributi forfettari ai Cantoni
 
 1 I contributi forfettari versati ai Cantoni sono calcolati principalmente in base al
 
 numero di persone che seguono una formazione professionale di base. Tengono
-14
-
-16
-
-RS 837.0
-
-Formazione professionale
-
-412.10
-
 inoltre adeguatamente conto dell’ampiezza e del genere della formazione di base
 nonché dell’offerta di formazione professionale superiore. Sono graduati in funzione
 della capacità finanziaria dei Cantoni. Il Consiglio federale può considerare altri
@@ -1148,6 +1153,12 @@ b.
 
 l’informazione e la documentazione (art. 5 lett. a);
 
+17
+
+412.10
+
+Istruzione speciale
+
 c.
 
 l’allestimento di materiale didattico per minoranze linguistiche (art. 5
@@ -1157,11 +1168,6 @@ d.
 
 provvedimenti per migliorare la comprensione e gli scambi fra le comunità
 linguistiche (art. 6);
-17
-
-412.10
-
-Istruzione speciale
 
 e.
 
@@ -1229,21 +1235,21 @@ include sufficienti provvedimenti che assicurino lo sviluppo della qualità.
 2 Il Consiglio federale può prevedere altri oneri e altre condizioni. Disciplina il
 
 calcolo dei contributi.
+
+18
+
+Formazione professionale
+
 Art. 58
+
+412.10
 
 Riduzione e rifiuto dei contributi
 
 La Confederazione riduce i contributi già assegnati o rifiuta nuovi contributi qualora
 il beneficiario trascuri o leda in modo grave i propri compiti e obblighi previsti nella
 presente legge.
-
-18
-
-Formazione professionale
-
 Art. 59
-
-412.10
 
 Finanziamento e partecipazione della Confederazione
 
@@ -1284,9 +1290,18 @@ obbligatoria la partecipazione a un fondo a favore della formazione professional
 le tutte le aziende del ramo e obbligare queste ultime a versare contributi di formazione. Le disposizioni della legge federale del 28 settembre 195615 concernente il
 conferimento del carattere obbligatorio generale al contratto collettivo di lavoro si
 applicano per analogia.
-4 Il Consiglio federale può procedere in questo senso a condizione che:
 
 15
+
+RS 221.215.311
+
+19
+
+412.10
+
+Istruzione speciale
+
+4 Il Consiglio federale può procedere in questo senso a condizione che:
 
 a.
 
@@ -1305,14 +1320,6 @@ d.
 
 i contributi siano utilizzati per provvedimenti di formazione professionale
 proficui a tutte le aziende.
-
-RS 221.215.311
-
-19
-
-412.10
-
-Istruzione speciale
 
 5 Il genere e l’importo dei contributi di formazione sono determinati in funzione
 
@@ -1339,28 +1346,21 @@ a.
 
 l’autorità cantonale designata dal Cantone, per le decisioni di autorità cantonali e di operatori con mandato cantonale;
 
-b.
-
-l’Ufficio federale, per le altre decisioni conformemente alla presente legge;
-
-c.
-
-la commissione di ricorso del Dipartimento, per:
-1. le decisioni di prima istanza e le decisioni su ricorso dell’Ufficio federale,
-2. le decisioni di prima istanza del Dipartimento,
-3. le decisioni su ricorso di autorità amministrative cantonali che non possono essere impugnate davanti a un tribunale cantonale;
-
-d.
-
-il Tribunale federale, per le decisioni della commissione di ricorso del
-Dipartimento e le decisioni su ricorso cantonali di ultima istanza, sempreché
-siano impugnabili con ricorso di diritto amministrativo al Tribunale federale.
-
+b.16 l’Ufficio federale, per altre decisioni di organizzazioni estranee all’amministrazione federale;
+c. e d. ...17
 2 Per il rimanente, la procedura è retta dalle disposizioni generali sulla procedura
 
 amministrativa federale.
 
+16
+17
+
 20
+
+Nuovo testo giusta il n. 35 dell’all. alla L del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Abrogate dal n. 35 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
 
 Formazione professionale
 
@@ -1399,7 +1399,7 @@ b.
 utilizza un titolo atto a suscitare l’impressione che egli abbia superato
 l’esame corrispondente o seguito con successo una procedura di qualificazione equivalente.
 
-2 Sono fatte salve le disposizioni penali della legge federale del 19 dicembre 198616
+2 Sono fatte salve le disposizioni penali della legge federale del 19 dicembre 198618
 
 contro la concorrenza sleale.
 Art. 64
@@ -1437,7 +1437,7 @@ Art. 66
 Cantoni
 
 Per quanto non sia assegnata alla Confederazione, l’esecuzione spetta ai Cantoni.
-16
+18
 
 RS 241
 
@@ -1452,7 +1452,7 @@ Delega di compiti a terzi
 
 La Confederazione e i Cantoni possono affidare a organizzazioni del mondo del
 lavoro compiti d’esecuzione. Queste organizzazioni possono riscuotere emolumenti
-per le loro decisioni e per i servizi da loro prestati.17
+per le loro decisioni e per i servizi da loro prestati.19
 Art. 68
 
 Riconoscimento di diplomi e certificati esteri; cooperazione
@@ -1503,7 +1503,7 @@ capoverso 2 lettera b.
 
 autorità che concedono i sussidi raccomandazioni relative ai progetti da valutare.
 
-17
+19
 
 22
 
@@ -1550,9 +1550,9 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200418
+Data dell’entrata in vigore: 1° gennaio 200420
 
-18
+20
 
 DCF del 19 nov. 2003 (RU 2003 4579).
 
@@ -1570,34 +1570,30 @@ I
 Le seguenti leggi sono abrogate:
 1.
 
-legge federale del 19 aprile 197819 sulla formazione professionale;
+legge federale del 19 aprile 197821 sulla formazione professionale;
 
 2.
 
-legge federale del 19 giugno 199220 sugli aiuti finanziari alle scuole superiori di lavoro sociale.
+legge federale del 19 giugno 199222 sugli aiuti finanziari alle scuole superiori di lavoro sociale.
 
 II
 Gli atti legislativi seguenti sono modificati come segue:
 
-1. Legge federale del 16 dicembre 194321 sull’organizzazione giudiziaria
+1. Legge federale del 16 dicembre 194323 sull’organizzazione giudiziaria
 Art. 99 cpv. 1 lett. f
 ...
 
-2. Legge federale del 26 marzo 193122 concernente la dimora e il
+2. Legge federale del 26 marzo 193124 concernente la dimora e il
 domicilio degli stranieri
 Art. 17 cpv. 2bis
 ...
 
-3. Codice delle obbligazioni23
-Art. 344
-...
-
-19
-
-20
 21
+
 22
 23
+
+24
 
 24
 
@@ -1605,14 +1601,26 @@ Art. 344
 1992 288 all. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 cpv. 2 all. n. 1, 1998 1822 art. 2,
 1999 2374 I 2, 2003 187 n. II 2]
 [RU 1992 1973]
-RS 173.110. La modificazione qui appresso è stata inserita nella LF menzionata.
-RS 142.20. La modificazione qui appresso è stata inserita nella LF menzionata.
-RS 220. Le modificazioni qui appresso sono state inserite nel Codice menzionato.
+[CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b
+784, 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42,
+1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886
+art. 36 n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1,
+1989 504 art. 33 let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945
+all. n. 1, 1995 1227 all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498
+all. n. 2, 1997 1155 all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118
+all. n. 1 3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114
+n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767
+n. II 3988 all. n. 1, 2003 2133 all. n. 7 3543 all. n. II 4 lett. a, 2004 1985 all. n. II 1 4719
+all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1].
+RS 142.20. La modifica qui appresso è stata inserita nella LF menzionata.
 
 Formazione professionale
 
 412.10
 
+3. Codice delle obbligazioni25
+Art. 344
+...
 Art. 344a
 ...
 Art. 345
@@ -1624,25 +1632,24 @@ Art. 346
 Art. 346a
 ...
 
-4. Decreto federale del 13 giugno 1951 24 concernente la Croce Rossa
+4. Decreto federale del 13 giugno 1951 26 concernente la Croce Rossa
 svizzera
 Art. 2 cpv. 1
 ...
 Art. 3 cpv. 2 e 3
 ...
 
-5. Legge federale del 29 aprile 1998 25 sull’agricoltura
+5. Legge federale del 29 aprile 1998 27 sull’agricoltura
 Ingresso
 ...
-Titolo prima dell’art. 113
-...
-Capitolo 2 (art. 118–135)
-Abrogato
-24
-25
 
-RS 513.51. Le modificazioni qui appresso sono state inserite nel DF menzionato.
-RS 910.1. Le modificazioni qui appresso sono state inserite nella LF menzionata.
+25
+26
+27
+
+RS 220. Le modifiche qui appresso sono state inserite nel Codice menzionato.
+RS 513.51. Le modifiche qui appresso sono state inserite nel DF menzionato.
+RS 910.1. Le modifiche appresso sono state inserite nella LF menzionata.
 
 25
 
@@ -1650,7 +1657,13 @@ RS 910.1. Le modificazioni qui appresso sono state inserite nella LF menzionata.
 
 Istruzione speciale
 
+Titolo prima dell’art. 113
+
+...
+Capitolo 2 (art. 118–135)
+Abrogato
 Titolo prima dell’art. 136
+
 ...
 Art. 136
 ...
@@ -1665,16 +1678,29 @@ Art. 138
 Art. 139
 ...
 
-6. Legge federale del 4 ottobre 199126 sulle foreste
+6. Legge federale del 4 ottobre 199128 sulle foreste
 Ingresso
 ...
 Art. 29 cpv. 4
 ...
+
+28
+
+26
+
+RS 921.0. Le modifiche qui appresso sono state inserite nella LF menzionata.
+
+Formazione professionale
+
+412.10
+
 Art. 39 cpv. 1 e 2
 ...
 
-26
+27
 
-26
+412.10
 
-RS 921.0. Le modificazioni qui appresso sono state inserite nella LF menzionata.
+28
+
+Istruzione speciale
