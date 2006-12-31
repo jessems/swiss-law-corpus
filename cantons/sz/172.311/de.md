@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "172.311"
 title: "Quellensteuerverordnung"
 lang: "de"
-version: "2002-06-01"
-source: "https://www.lexfind.ch/tolv/81882/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/81884/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16614"
 format: "pdf-layout"
 ---
@@ -67,7 +67,9 @@ Personenbezeichnungen beziehen sich in gleicher Weise auf Angehörige beider Ges
 
 <sup>2</sup> Steuerpflichtige Personen, die nachträglich ordentlich veranlagt wurden, unterliegen auch in den Folgejahren dieser Besteuerung, selbst wenn die Limite nach § 93 Abs. 2 StG vorübergehend oder dauernd unterschritten wird.
 
-###### § 8 b) Wechsel zwischen Quellensteuerpflicht und ordentlicher Veranlagung
+###### § 8 b) Wechsel zwischen Quellensteuerpflicht und ordentlicher
+
+Veranlagung
 
 <sup>1</sup> Bei Erhalt der Niederlassungsbewilligung oder bei Heirat mit einer Person, die das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt, unterliegen bisher der Quellensteuer unterworfene Personen ab Beginn des folgenden Monats der ordentlichen Veranlagung.
 
@@ -95,9 +97,9 @@ Der Steuerabzug bestimmt sich, vorbehältlich § 94 Abs. 2 StG, nach den §§ 4 
 
 <sup>2</sup> Ist bei Gruppen der Anteil des einzelnen Mitgliedes nicht bekannt oder schwer zu ermitteln, wird für die Satzbestimmung das durchschnittliche Tageseinkommen pro Kopf berechnet.
 
-###### § 13 4. Bezugsgrenze
+###### § 13[^4] 4. Bezugsgrenze
 
-Ein Steuerabzug an der Quelle entfällt, wenn die steuerbaren Bruttoeinkünfte die für die direkte Bundessteuer festgelegte Limite nicht erreichen.
+Ein Steuerabzug an der Quelle entfällt, wenn die steuerbaren Bruttoeinkünfte die für die direkte Bundessteuer festgelegte Limite nicht erreichen. Für Kapitalleistungen aus Vorsorge beträgt die Limite zweitausend Franken.
 
 # IV. Organisation und Verfahren
 
@@ -113,9 +115,9 @@ Soweit keine besonderen Verfahrensbestimmungen bestehen, richtet sich das Verfah
 
 Beruht der streitige Quellensteuerabzug sowohl auf Bundesrecht wie auf kantonalem Recht, richtet sich das Verfahren auch hinsichtlich der direkten Bundessteuer nach den für die Anfechtung und Überprüfung einer Verfügung über kantonalrechtliche Quellensteuern massgebenden kantonalen Verfahrensvorschriften.
 
-###### § 17 3. Mitwirkung anderer Behörden
+###### § 17[^5] 3. Mitwirkung anderer Behörden
 
-Die Gemeinden und die kantonale Fremdenpolizei sind verpflichtet, der kantonalen Steuerverwaltung nach deren Weisung kostenlos quellensteuerrelevante Sachverhalte zu melden.
+Die Gemeinden, die kantonale Fremdenpolizei und das kantonale Amt für Industrie, Gewerbe und Arbeit sind verpflichtet, der kantonalen Steuerverwaltung nach deren Weisung kostenlos quellensteuerrelevante Sachverhalte zu melden.
 
 ###### § 18 4. Pflichten der Schuldner der steuerbaren Leistungen – a) Im Allgemeinen
 
@@ -145,7 +147,7 @@ Die Schuldner der steuerbaren Leistungen sind verpflichtet, sämtliche zur richt
 
 <sup>3</sup> Im Übrigen sind die Schuldner der steuerbaren Leistungen nach den §§ 95 bis 97 StG zur ungekürzten Auszahlung oder Gutschrift ermächtigt, wenn ein Doppelbesteuerungsabkommen die steuerpflichtige Person von einer Besteuerung im Kanton befreit.
 
-###### § 20a[^4] d) Meldepflicht der Arbeitgeber
+###### § 20a[^6] d) Meldepflicht der Arbeitgeber
 
 Arbeitgeber haben die Beschäftigung von Staatsangehörigen der Mitgliedstaaten der Europäischen Gemeinschaft (EG) und der Europäischen Freihandelsassoziation (EFTA) der kantonalen Steuerverwaltung innert acht Tagen ab Stellenantritt auf dem hierfür vorgesehenen Formular zu melden.
 
@@ -153,15 +155,17 @@ Arbeitgeber haben die Beschäftigung von Staatsangehörigen der Mitgliedstaaten 
 
 Die an der Quelle zu erhebende Steuer ist im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung fällig.
 
-###### § 22 b) Abrechnungs- und Zahlungsfristen
+###### § 22[^7] b) Abrechnungs- und Zahlungsfristen
 
-<sup>1</sup> Die Schuldner der steuerbaren Leistungen haben innert 30 Tagen nach Ablauf der Abrechnungsperiode im Sinne von § 19 der kantonalen Steuerverwaltung eine Abrechnung einzureichen und den Steuerbetrag zu überweisen.
+<sup>1</sup> Die Schuldner der steuerbaren Leistungen haben innert 30 Tagen nach Ablauf der Abrechnungsperiode im Sinne von § 19 der kantonalen Steuerverwaltung eine Abrechnung einzureichen.
+
+<sup>1a</sup> Nach Rechnungsstellung durch die Steuerverwaltung ist der Steuerbetrag innert 30 Tagen zu bezahlen.
 
 <sup>2</sup> Die Steuerverwaltung ist ermächtigt, abweichende Vereinbarungen zu treffen.
 
-###### § 23 c) Zinsen
+###### § 23[^8] c) Zinsen
 
-<sup>1</sup> Auf Quellensteuern, die nicht fristgerecht überwiesen werden, wird ein Verzugszins berechnet.
+<sup>1</sup> Auf Quellensteuern, deren Abrechnungen verspätet eingereicht werden, sowie auf in Rechnung gestellten Quellensteuern, die nicht fristgerecht überwiesen werden, wird ein Verzugszins berechnet.
 
 <sup>2</sup> Auf zu viel bezahlten Quellensteuern wird ein Vergütungszins entrichtet, der frühestens am Tag nach Ablauf der Zahlungsfrist zu laufen beginnt.
 
@@ -203,17 +207,21 @@ Die Bestimmungen der Steuerbezugsverordnung vom 19. Dezember 2000 über Vollstre
 
 Der Besteuerung nach den Vorschriften dieser Verordnung sind alle nach dem 31. Dezember 2000 ausbezahlten, überwiesenen, gutgeschriebenen oder verrechneten Leistungen unterworfen. Zuvor angefallene Leistungen werden nach bisherigem Recht besteuert.
 
-###### § 30 2. Inkrafttreten und Aufhebung bisherigen Rechts
+###### § 30 2. In-Kraft-Treten und Aufhebung bisherigen Rechts
 
-Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft[^5] und ersetzt die Verordnung über die Quellensteuer vom 20. Dezember 1994.[^6]
+Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft[^9] und ersetzt die Verordnung über die Quellensteuer vom 20. Dezember 1994.[^10]
 
 ###### § 31 3. Veröffentlichung
 
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: Abl 2001 343 mit Änderung vom 4. Juni 2002 (Abl 2002 957).
+[^1]: GS 20-56 mit Änderungen vom 4. Juni 2002 (GS 20-213) und vom 19. Dezember 2006 (GS 21-108).
 [^2]: SRSZ 172.200.
 [^3]: SR 642.11.
-[^4]: Neu eingefügt am 4. Juni 2002.
-[^5]: Abl 2001 348; Änderung vom 4. Juni 2002 am 1. Juni 2002 in Kraft gesetzt (Abl 2002 957).
-[^6]: GS 18-523.
+[^4]: Fassung vom 19. Dezember 2006.
+[^5]: Fassung vom 19. Dezember 2006.
+[^6]: Neu eingefügt am 4. Juni 2002.
+[^7]: Abs. 1 und 1a (neu) in der Fassung vom 19. Dezember 2006.
+[^8]: Abs. 1 in der Fassung vom 19. Dezember 2006.
+[^9]: Abl 2001 348. In-Kraft-Treten der Änderungen vom 4. Juni 2002 am 1. Juni 2002 (Abl 2002 957) und vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2006 2297).
+[^10]: GS 18-523.
