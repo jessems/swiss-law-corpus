@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "142.110"
 title: "Geschäftsordnung des Kantonsrates"
 lang: "de"
-version: "2006-04-01"
-source: "https://www.lexfind.ch/tolv/84457/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/84459/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17102"
 format: "pdf"
 ---
@@ -75,7 +75,7 @@ Einberufung
 Nach der verfassungsmässigen Gesamterneuerung lädt der Alterspräsident den
 Kantonsrat auf einen Zeitpunkt zwischen dem 20. und dem 30. Juni des Wahljahres zur konstituierenden Sitzung ein.
 
-SRSZ 1.2.2007
+SRSZ 1.2.2008
 
 1
 
@@ -221,7 +221,7 @@ Aufgaben
 
 Die Ratsleitung hat namentlich folgende Aufgaben:
 a) Sie gibt dem Rat bekannt, welche Geschäfte ständigen Kommissionen zugewiesen werden.
-SRSZ 1.2.2007
+SRSZ 1.2.2008
 
 3
 
@@ -345,7 +345,7 @@ Mitwirkung und Aufsicht bei Konkordaten
 Der Regierungsrat informiert die Konkordatskommission rechtzeitig über die
 Aufnahme, den Gegenstand und den Verlauf von Konkordatsverhandlungen.
 
-SRSZ 1.2.2007
+SRSZ 1.2.2008
 
 5
 
@@ -483,7 +483,7 @@ Eine Abschrift des Protokolls ist den Kommissionsmitgliedern, dem zuständigen D
 dieses nur bestimmten Berechtigten abgeben.
 2
 
-SRSZ 1.2.2007
+SRSZ 1.2.2008
 
 7
 
@@ -632,7 +632,7 @@ Aufgaben
 Die Fraktionen umfassen die Mitglieder des Kantonsrates gleicher Parteizugehörigkeit. Die Angehörigen mehrerer Parteien können zusammen eine Fraktion
 bilden. Ein Ratsmitglied kann nicht mehr als einer Fraktion angehören.
 
-SRSZ 1.2.2007
+SRSZ 1.2.2008
 
 9
 
@@ -677,6 +677,7 @@ der Protokollführer von einem durch den Regierungsrat zu bezeichnenden Mitarbei
 
 IIIa. Entschädigung des Kantonsrates
 § 29a
+1
 
 37
 
@@ -684,24 +685,25 @@ IIIa. Entschädigung des Kantonsrates
 
 Sitzungsgeld
 
-1
-
 Die Mitglieder des Kantonsrates erhalten für die Teilnahme an Sitzungen des
-Kantonsrates, der Ratsleitung und der Kommissionen ein Sitzungsgeld von Fr.
-200.- für den ganzen und Fr. 100.- für den halben Tag.
+Kantonsrates, der Ratsleitung, der Kommissionen und der Ausschüsse ständiger
+Kommissionen ein Sitzungsgeld von Fr. 300.- für den ganzen und Fr. 200.- für
+den halben Tag.
 2
-Der Kantonsratspräsident und die Kommissionspräsidenten werden für Sitzungen, die sie leiten, mit dem doppelten Sitzungsgeld entschädigt.
+Der Kantonsratspräsident, die Kommissionspräsidenten und die Leiter von
+Ausschüssen ständiger Kommissionen werden für Sitzungen, die sie leiten, mit
+dem doppelten Sitzungsgeld entschädigt.
+10
+
+142.110
 § 29b
 
 38
 
 Zulage des Kantonsratspräsidenten
 
-Der Kantonsratspräsident bezieht eine Repräsentationszulage von Fr. 6000.zuzüglich Teuerungszulage.
-
-10
-
-142.110
+Der Kantonsratspräsident bezieht eine Zulage von Fr. 17 000.- zuzüglich Teuerungszulage. Dieser Ansatz entspricht dem Landesindex der Konsumentenpreise
+von 155.5 Punkten (Basisindex Dezember 1982 = 100).
 § 29c
 
 39
@@ -710,12 +712,14 @@ Spesenentschädigung
 
 1
 
-Für Reisen zu den Sitzungen des Kantonsrates, der Ratsleitung und der Kommissionen werden die Fahrtkosten für das öffentliche Verkehrsmittel 1. Klasse
-ersetzt.
+Für Reisen zu den Sitzungen des Kantonsrates, der Ratsleitung, der Kommissionen und der Ausschüsse ständiger Kommissionen werden grundsätzlich die
+Kosten der öffentlichen Verkehrsmittel 1. Klasse ersetzt. Ist die Benützung der
+öffentlichen Verkehrsmittel nicht möglich oder unwirtschaftlich, werden die
+Mitglieder des Kantonsrates für die Benützung ihres Privatfahrzeuges gleich
+entschädigt wie die Mitarbeitenden der kantonalen Verwaltung.
 2
-Für die Verpflegung wird pauschal eine Entschädigung von Fr. 40.- für den
-ganzen und Fr. 20.- für den halben Sitzungstag des Kantonsrates und der
-Kommissionen ausgerichtet.
+Für die auswärtige Verpflegung wird pauschal eine Entschädigung von Fr. 50.für den ganzen und Fr. 35.- für den halben Sitzungstag des Kantonsrates, der
+Kommissionen und der Ausschüsse ständiger Kommissionen ausgerichtet.
 
 IV. Sitzungen des Kantonsrates
 § 30
@@ -762,7 +766,14 @@ Einberufung
 Der Präsident lädt die Mitglieder und den Regierungsrat unter Angabe der
 Geschäfte mindestens zwanzig Tage vorher zu den Sitzungen ein und gibt die
 Einladung im Amtsblatt bekannt.
+
+SRSZ 1.2.2008
+
+11
+
+142.110
 2
+
 Geschäfte, die in der Einladung nicht aufgeführt sind, können nur behandelt
 werden, wenn sie zu Sitzungsbeginn durch Ratsbeschluss als dringlich bezeichnet werden. Mit der Dringlicherkärung kann auch die Behandlung am nächstfolgenden Sitzungstag beschlossen werden.
 § 33
@@ -774,14 +785,7 @@ Geschäftsverzeichnis
 1
 
 Das Geschäftsverzeichnis enthält die dem Kantonsrat von seinen Kommissionen oder vom Regierungsrat vorgelegten Sachgeschäfte, die zu treffenden Wahlen, die zu behandelnden Motionen und die Ankündigung einer allfälligen Fragestunde.
-
-SRSZ 1.2.2007
-
-11
-
-142.110
 2
-
 In einem Anhang werden die Postulate und Interpellationen aufgeführt, die an
 der Sitzung behandelt werden können.
 § 34
@@ -817,10 +821,9 @@ Alternativlösungen sind kurz aufzuführen.
 Den Kommissionsmitgliedern und den Fraktionspräsidenten ist ausserdem ein
 Verzeichnis jener Unterlagen vorzulegen, die zur Vorbereitung der Vorlage beigezogen wurden und in die Einsicht genommen werden kann.
 § 36
+1
 
 Teilnahme
-
-1
 
 Die Mitglieder sind verpflichtet, den Sitzungen in einer der Würde des Rates
 entsprechenden Kleidung beizuwohnen.
@@ -830,6 +833,9 @@ Stimme und dem Recht der Antragstellung teil.
 3
 Wer an der Teilnahme verhindert ist, hat sich beim Präsidenten rechtzeitig zu
 entschuldigen.
+12
+
+142.110
 § 37
 
 Beschlussfähigkeit
@@ -850,9 +856,6 @@ Ist der Rat nicht mehr beschlussfähig, so ist die Sitzung aufzuheben.
 Die Verhandlungen des Kantonsrates sind in der Regel öffentlich.
 Ausnahmen können nur in öffentlicher Sitzung beschlossen werden.
 
-12
-
-142.110
 § 39
 
 Immunität
@@ -896,6 +899,11 @@ Regierungsrates sind ins Protokoll aufzunehmen oder ihm in übersichtlicher
 Sammlung beizulegen.
 2
 Alle Beschlüsse sind im endgültigen Wortlaut ins Protokoll aufzunehmen.
+SRSZ 1.2.2008
+
+13
+
+142.110
 § 43
 
 46
@@ -911,11 +919,6 @@ dieser Sitzung anzubringen.
 3
 Ist die Ratsleitung nicht bereit, einem Berichtigungsbegehren zu entsprechen,
 so entscheidet der Rat.
-SRSZ 1.2.2007
-
-13
-
-142.110
 § 44
 
 47
@@ -951,12 +954,11 @@ Veröffentlichung
 Die Beschlüsse des Kantonsrates werden im Amtsblatt veröffentlicht und, soweit es sich um Verfassungs-, Gesetzes- und Verordnungserlasse oder um
 Staatsverträge handelt, nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 § 47
+1
 
 49
 
 Berichte an die Stimmberechtigten
-
-1
 
 Beschlüsse des Kantonsrates, welche dem Volksentscheid unterliegen, werden
 gedruckt den Stimmberechtigten zugestellt. Es wird ihnen ein erläuternder
@@ -968,12 +970,16 @@ tragen und muss auf sachliche Argumente von Initiativ- und Referendumskomitees e
 Der Bericht wird in der Regel vom Regierungsrat erlassen. Ausnahmsweise
 kann der Kantonsrat die Ratsleitung oder eine Kommission beauftragen, einen
 Bericht zu verfassen.
+14
+
+142.110
 § 48
-1
 
 50
 
 Presse, Radio und Fernsehen
+
+1
 
 Den Vertretern der Presse wird im Ratssaal ein geeigneter Platz eingeräumt.
 Die Staatskanzlei stellt jenen Pressevertretern, die sich darum bewerben,
@@ -982,9 +988,6 @@ sämtliche für den Kantonsrat bestimmten Vorlagen zu, soweit sie nicht in gehei
 Radio- und Fernsehaufnahmen der Ratsverhandlungen können nur mit Bewilligung der Ratsleitung durchgeführt werden.
 2
 
-14
-
-142.110
 V. Beratungsgegenstände
 § 49
 
@@ -1034,7 +1037,14 @@ eine allgemeine Anregung mit einer kurzen Begründung dem Sekretariat zuhanden d
 2
 Die Einzelinitiative wird einer Kommission überwiesen. Diese holt die Stellungnahme des Regierungsrates ein und unterbreitet dem Kantonsrat Bericht
 und Antrag.
+
+SRSZ 1.2.2008
+
+15
+
+142.110
 3
+
 Der Kantonsrat entscheidet über die Erheblichkeit. Beschliesst er sie, so
 beauftragt er die Kommission oder den Regierungsrat, ihm einen bereinigten
 Text vorzulegen, sofern er nicht einen bereits formulierten Text unverändert
@@ -1051,13 +1061,7 @@ Mit der Motion wird vom Regierungsrat eine Vorlage zu einem in die Zuständigkei
 2
 Der Regierungsrat unterbreitet dem Kantonsrat schriftlich Bericht und Antrag
 zur Motion. Eine Diskussion findet statt, wenn ein Ratsmitglied sie verlangt.
-SRSZ 1.2.2007
-
-15
-
-142.110
 3
-
 Die Motion ist für den Regierungsrat verbindlich, wenn sie der Kantonsrat
 erheblich erklärt hat.
 § 53
@@ -1095,34 +1099,33 @@ Nach der Antwort des Regierungsrates kann der Interpellant erklären, ob er
 von der Antwort befriedigt ist oder nicht. Eine Diskussion findet statt, wenn ein
 Ratsmitglied sie verlangt.
 § 55
+1
 
 57
 
 Eingabe und Begründung
-
-1
 
 Parlamentarische Vorstösse sind von Ratsmitgliedern oder Fraktionen schriftlich dem Sekretariat zuhanden des Ratspräsidenten einzureichen und kurz zu
 begründen.
 2
 Stehen Motionen und Postulate mit einem beim Kantonsrat anhängigen Beratungsgegenstand im Zusammenhang, so sind sie in der Regel mit diesem zu
 erledigen und gleich gewöhnlichen Anträgen zu behandeln.
+16
+
+142.110
 § 56
-1
 
 58
 
 Beantwortung
+
+1
 
 Einzelinitiativen müssen spätestens ein Jahr, Motionen, Postulate und Interpellationen spätestens sechs Monate nach ihrer Einreichung schriftlich beantwortet werden, soweit nicht der Vorstoss eine längere Frist vorgibt oder die
 Dringlichkeit gemäss § 32 Abs. 2 beschlossen wird.
 2
 Der Regierungsrat orientiert im Rechenschaftsbericht über den Stand der
 Erledigung erheblich erklärter und über die geplante Behandlung nicht fristgerecht beantworteter parlamentarischer Vorstösse.
-
-16
-
-142.110
 § 56a
 
 59
@@ -1183,7 +1186,13 @@ keine weiteren Petitionen mehr einzutreten.
 2
 Petitionen gegen Entscheide richterlicher Instanzen sind an die zuständigen
 Gerichte zur beförderlichen Stellungnahme weiterzuleiten.
+SRSZ 1.2.2008
+
+17
+
+142.110
 3
+
 Die Rechts- und Justizkommission kann betroffene Behörden zur Stellungnahme einladen und die Petitionäre anhören.
 4
 Die Rechts- und Justizkommission erstattet dem Kantonsrat Bericht und Antrag:
@@ -1191,11 +1200,6 @@ a) auf Kenntnisnahme;
 b) auf Kenntnisnahme mit unverbindlicher Empfehlung an eine Behörde;
 c) auf Kenntnisnahme und Eingabe der Petition an den Regierungsrat als
 Motion oder Postulat.
-SRSZ 1.2.2007
-
-17
-
-142.110
 VI. Verfahren
 
 1. Beratung
@@ -1238,12 +1242,11 @@ Zu Beginn der Beratung über die Staatsrechnung und den Voranschlag hält der
 Vorsteher des Finanzdepartements ein Eintretensreferat. Im Übrigen referieren
 die Berichterstatter der Staatswirtschaftskommission.
 § 63
+1
 
 64
 
 Beratung der Vorlagen
-
-1
 
 In der Regel entscheidet der Rat zu Beginn der Beratung über eine Vorlage, ob
 er darauf eintritt. Eintreten ist obligatorisch bei Geschäften, deren Behandlung
@@ -1252,10 +1255,14 @@ nicht unterbleiben darf, namentlich bei Volksbegehren, Voranschlägen, Nachkredi
 Wird Eintreten beschlossen, so kann die Detailberatung abschnitts- oder paragraphenweise stattfinden.
 3
 Über jede bereinigte Vorlage wird eine Schlussabstimmung durchgeführt.
+18
+
+142.110
 § 64
-1
 
 Nichteintreten, Rückweisung
+
+1
 
 Tritt der Rat auf eine Vorlage nicht ein, so wird das Geschäft abgeschrieben.
 Mit der Rückweisung beauftragt der Rat die Kommission oder den Regierungsrat, eine Vorlage zu ergänzen oder abzuändern oder einen zusätzlichen Bericht
@@ -1265,9 +1272,6 @@ Rückweisungsanträge können auch in der Detailberatung zu einzelnen Bestimmung
 die Schlussabstimmung erst statt, wenn die ganze Vorlage bereinigt ist.
 2
 
-18
-
-142.110
 § 65
 
 Zweite Lesung
@@ -1327,7 +1331,13 @@ Der Kantonsratspräsident kann die Beschränkung der Redezeit beantragen.
 3
 Kein Mitglied darf während seines Vortrages unterbrochen werden, ausser vom
 Präsidenten, wenn dieser es zur Handhabung der Geschäftsordnung als angezeigt erachtet.
+SRSZ 1.2.2008
+
+19
+
+142.110
 4
+
 Entfernt sich ein Redner zu sehr von dem in Beratung stehenden Gegenstand,
 so ermahnt ihn der Präsident, bei der Sache zu bleiben.
 5
@@ -1335,11 +1345,6 @@ Verletzt ein Redner den parlamentarischen Anstand, namentlich durch beleidigende
 6
 Missachtet ein Redner die Mahnungen des Präsidenten, so entzieht ihm der
 Präsident das Wort.
-SRSZ 1.2.2007
-
-19
-
-142.110
 § 69
 
 Teilnahme des Präsidenten an der Beratung
@@ -1381,22 +1386,25 @@ Wird nach Paragraphen oder Abschnitten abgestimmt, so ist am Schluss noch
 ein Hauptmehr aufzunehmen über Annahme oder Verwerfung des Ganzen in der
 durch die vorhergehenden Abstimmungen gewonnenen Fassung.
 § 73
+1
 
 Einfaches und qualifiziertes Mehr
-
-1
 
 Zu einem gültigen Beschluss bedarf es der Mehrheit der Stimmenden. Bei
 Stimmengleichheit gibt der Präsident, der im Übrigen an der Abstimmung nicht
 teilnimmt, den Stichentscheid; er kann ihn begründen.
 2
 Ein Wiedererwägungsbeschluss bedarf einer Zweidrittelsmehrheit der Stimmenden.
+20
+
+142.110
 § 74
-1
 
 67
 
 Form der Abstimmungen
+
+1
 
 Die Mitglieder des Kantonsrates stimmen nach Anordnung des Präsidenten
 durch Aufheben der Hand oder durch Erheben von den Sitzen.
@@ -1404,11 +1412,7 @@ durch Aufheben der Hand oder durch Erheben von den Sitzen.
 20 Mitglieder können eine geheime Abstimmung oder eine Abstimmung durch
 Namensaufruf verlangen. Werden sowohl geheime Abstimmung als auch Abstimmung durch Namensaufruf von je 20 Mitgliedern verlangt, so wird die
 Abstimmung in der Form durchgeführt, die mehr Stimmen auf sich vereinigt.
-20
-
-142.110
 3
-
 Über Ordnungsanträge kann nur durch Handmehr oder Erheben von den Sitzen
 abgestimmt werden.
 4
@@ -1462,6 +1466,11 @@ Geheime Wahlen
 Durch geheime Wahlen werden gewählt:
 a) der Landammann und der Landesstatthalter;
 b) die Präsidenten und die Mitglieder des Kantonsgerichtes, des Verwaltungsgerichtes und des kantonalen Strafgerichtes;
+SRSZ 1.2.2008
+
+21
+
+142.110
 c) der Bankrat, die Bankkommission nebst zwei Ersatzmännern sowie der
 Präsident des Bankrates und der Bankkommission;
 d) die Mitglieder des Erziehungsrates;
@@ -1471,11 +1480,6 @@ e) der Staatsschreiber und der Staatsanwalt.
 Offene Wahlen
 
 Durch offenes Handmehr oder Erheben von den Sitzen werden alle Kommissionen bestellt und alle übrigen Wahlen vorgenommen.
-SRSZ 1.2.2007
-
-21
-
-142.110
 § 79
 
 69
@@ -1508,7 +1512,6 @@ Vernichtung der Stimmzettel
 
 Am Schluss der Wahlen oder Sitzungen sind die eingesammelten Stimmzettel
 durch den Standesweibel zu vernichten.
-
 VII. Schlussbestimmungen
 § 82
 
@@ -1523,6 +1526,9 @@ a) Gesetz über die Wahlen und Abstimmungen vom 15. Oktober 1970:
 
 § 53 Abs.2
 Der Regierungsrat übermittelt sie an die zuständige Kommission, die dem Kantonsrat Bericht und Antrag erstattet.
+22
+
+142.110
 b) Verordnung über die Organisation des Regierungsrates und der kantonalen
 72
 Verwaltung vom 27. November 1986:
@@ -1531,9 +1537,6 @@ Verwaltung vom 27. November 1986:
 Der Regierungsrat informiert den Kantonsrat periodisch, mindestens einmal pro
 Legislaturperiode, über seine Beurteilung der Entwicklung und die wesentlichen
 Ziele und Mittel des staatlichen Handelns.
-22
-
-142.110
 c) Verordnungen über die Besoldung der Behörden und das Dienstverhältnis des
 73
 Staatspersonals vom 20. November 1968:
@@ -1579,6 +1582,12 @@ Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlu
 76
 Das Büro des Kantonsrates bezeichnet den Zeitpunkt des lnkrafttretens.
 
+SRSZ 1.2.2008
+
+23
+
+142.110
+
 Übergangsbestimmung zur Änderung vom 26. Juni 2003
 1
 
@@ -1587,15 +1596,10 @@ Für Vorstösse, die nach Inkrafttreten der Änderung vom 26. Juni 2003 eingerei
 Für Einzelinitiativen, Motionen und Postulate, die vor Inkrafttreten der Änderung vom 26. Juni 2003 erheblich erklärt worden sind, gilt für den Vollzug im
 Sinne von § 56a eine Frist von fünf Jahren. § 56a Abs. 2 bleibt vorbehalten.
 
-SRSZ 1.2.2007
-
-23
-
-142.110
-
 Übergangsbestimmung zur Änderung vom 15. Februar 2006
 Die im Zeitpunkt des Inkrafttretens dieser Änderung gewählten Mitglieder von
 Interkantonalen Geschäftsprüfungskommissionen bleiben bis zu einem allfälligen Rücktritt, längstens bis zum Ablauf der Amtsdauer 2004 – 2008 im Amt.
+
 Anhang:
 
 77
@@ -1626,9 +1630,13 @@ Vorberatung von Petitionen
 Kommission für Bauten, Strassen und Anlagen
 -
 
+24
+
 Vorberatung von Krediten für Hoch- und Tiefbauten des Kantons
 Vorberatung von Kantonsbeiträgen an Hoch- und Tiefbauten Dritter
 Vorberatung von Erlassen und Erlassrevisionen aus den Bereichen des Strassenrechts sowie der öffentlichen Bauten und Anlagen
+
+142.110
 
 Kommission für Raumplanung, Umwelt und Verkehr
 -
@@ -1644,15 +1652,14 @@ Vorberatung von Erlassen und Erlassrevisionen aus den Bereichen Raumplanung, Umw
 Kommission für Gesundheit und Soziale Sicherheit
 -
 
-24
+-
 
 Vorberatung von Vorlagen, welche die Bereiche Gesundheit, Heime und
 Spitäler, Sozialhilfe und Sozialversicherung sowie Lebensmittel- und Seuchenpolizei betreffen
 Vorberatung von Bürgerrechtsvorlagen
 
-142.110
-
 Konkordatskommission
+-
 
 78
 
@@ -1663,19 +1670,17 @@ Unterbreitung von Wahlvorschlägen für die Mitglieder Interkantonaler
 Geschäftsprüfungskommissionen
 Regelung der Berichterstattung über die Tätigkeit Interkantonaler Geschäftsprüfungskommissionen in Absprache mit der Staatswirtschaftskommission.
 
--
-
 Aufsichtskommission für die Kantonalbank
-vgl. § 16 des Gesetzes über die Schwyzer Kantonalbank
-
 -
+
+vgl. § 16 des Gesetzes über die Schwyzer Kantonalbank
 
 79
 
 1
 
 GS 16-841 mit Änderungen vom 27. Januar 1988 (GS 17-738), vom 27. Januar 1993 (GS 18325), vom 16. September 1998 (GS 19-317), vom 26. Juni 2003 (GS 20-416), vom 25. Mai
-2005 (GS 21-26) und vom 15. Februar 2006 (GS 21-60).
+2005 (GS 21-26), vom 15. Februar 2006 (GS 21-60) und vom 28. März 2007 (GS 21-117c).
 2
 Neu eingefügt am 16. September 1998.
 3
@@ -1696,6 +1701,11 @@ Die früheren Abs. 2-4 wurden in der Fassung vom 27. Januar 1988 zu Abs. 3-5; Ab
 und 6 sowie Randtitel in der Fassung vom 16. September 1998.
 9
 Neu eingefügt am 16. September 1998.
+SRSZ 1.2.2008
+
+25
+
+142.110
 10
 
 Abs. 1 und 2 sowie Randtitel in der Fassung vom 16. September 1998 (Abs. 3 und 4 aufgehoben).
@@ -1728,16 +1738,6 @@ Fassung vom 16. September 1998.
 20
 21
 22
-
-Neu eingefügt am 16. September 1998.
-Bisheriger § 16a wird zu § 16b sowie Abs. 1 in der Fassung vom 16. September 1998.
-Fassung vom 16. September 1998.
-
-SRSZ 1.2.2007
-
-25
-
-142.110
 23
 24
 25
@@ -1768,11 +1768,10 @@ SRSZ 1.2.2007
 50
 51
 52
-53
-54
-55
-56
 
+Neu eingefügt am 16. September 1998.
+Bisheriger § 16a wird zu § 16b sowie Abs. 1 in der Fassung vom 16. September 1998.
+Fassung vom 16. September 1998.
 Abs. 3 in der Fassung vom 16. September 1998 und Abs. 4 in der Fassung vom 26. Juni 2003.
 Neu eingefügt am 16. September 1998.
 Abs. 1-3 sowie Randtitel in der Fassung vom 16. September 1998; Abs. 4 aufgehoben.
@@ -1787,9 +1786,9 @@ Aufgehoben am 16. September 1998.
 Abs. 3 neu eingefügt am 27. Januar 1988.
 Abs. 2, 3 und 4 in der Fassung vom 16. September 1998.
 Neu eingefügt am 16. September 1998.
-Neu eingefügt am 16. September 1998.
-Neu eingefügt am 16. September 1998.
-Neu eingefügt am 16. September 1998.
+Fassung vom 28. März 2007.
+Fassung vom 28. März 2007.
+Fassung vom 28. März 2007.
 Abs. 1-3 sowie Randtitel in der Fassung vom 16. September 1998.
 Fassung vom 16. September 1998.
 Fassung vom 16. September 1998.
@@ -1803,6 +1802,15 @@ Abs. 2 und 3 in der Fassung vom 16. September 1998.
 Abs. 3 in der Fassung vom 16. September 1998.
 Abs. 2 Bst. c in der Fassung vom 16. September 1998.
 Abs. 1-3 sowie Randtitel in der Fassung vom 16. September 1998.
+
+26
+
+142.110
+53
+54
+55
+56
+
 Abs. 1 in der Fassung vom 16. September 1998.
 Abs. 2 und 3 (neu) in der Fassung vom 27. Januar 1988.
 Abs. 2 in der Fassung vom 16. September 1998.
@@ -1836,10 +1844,6 @@ Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 26. Juni 2003. Die bisher
 bis 5 werden zu Abs. 3 bis 6.
 67
 Abs. 2 und 4 in der Fassung vom 27. Januar 1988.
-
-26
-
-142.110
 68
 
 Abs. 1 und 3 in der Fassung vom 27. Januar 1988, wo die früheren Abs. 2 und 3 zu Abs. 4 und
@@ -1865,8 +1869,8 @@ SRSZ 400.100.
 Auf den 1. August 1977 in Kraft getreten (GS 16-856); Änderungen vom 27. Januar 1988 sind
 am 1. Juni 1988 (GS 17-742), vom 27. Januar 1993 am 1. Juni 1993 (GS 18-326), vom 16.
 September 1998 am 1. Dezember 1998 (§§ 29a bis 29c am 1. Januar 1999, Abl 1998 1332),
-vom 26. Juni 2003 am 1. September 2003 (Abl 2003 1284), vom 25. Mai 2005 am 18. November 2005 (Abl 2005 1850) und vom 15. Februar 2006 am 1. April 2006 (Abl 2006 548) in Kraft
-getreten.
+vom 26. Juni 2003 am 1. September 2003 (Abl 2003 1284), vom 25. Mai 2005 am 18. November 2005 (Abl 2005 1850), vom 15. Februar 2006 am 1. April 2006 (Abl 2006 548) und vom
+28. März 2007 am 1. Januar 2007 (Abl 2007 925) in Kraft getreten.
 77
 Neu angefügt am 16. September 1998.
 78
@@ -1875,6 +1879,6 @@ Neu angefügt am 16. September 1998.
 Neu eingefügt am 15. Februar 2006.
 SRSZ 321.100.
 
-SRSZ 1.2.2007
+SRSZ 1.2.2008
 
 27
