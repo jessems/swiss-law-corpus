@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "166.1"
 title: "Dekret betreffend die Taggelder und Reiseentschädigungen in der Gerichts- und Justizverwaltung"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/123365/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/123373/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22201"
 format: "pdf"
 ---
@@ -140,13 +140,13 @@ der Mitglieder und Ersatzmitglieder der Anwaltskammer,
 
 der Mitglieder der Schlichtungskommission gegen Diskriminierung im Erwerbsleben
 
-beträgt 240 Franken [Fassung vom 4. 2. 2003] pro Sitzungstag. Personen, die vom Kanton besoldet
+beträgt 245 Franken [Fassung vom 29. 1. 2007] pro Sitzungstag. Personen, die vom Kanton besoldet
 werden, haben keinen Anspruch auf Entschädigung, wenn ihre Tätigkeit als vom Kanton bezahlte
 
 Arbeitszeit angerechnet wird.
 2 Als Berichterstatter (Referent oder Koreferent) erhält das Mitglied der im Absatz 1 aufgeführten
 
-Gerichts- und Justizorgane eine Entschädigung von 240 bis 480 Franken [Fassung vom 4. 2. 2003] für
+Gerichts- und Justizorgane eine Entschädigung von 245 bis 492 Franken [Fassung vom 29. 1. 2007] für
 jedes behandelte Geschäft. Die Entschädigung wird vom jeweiligen Präsidenten des Gerichtes oder der
 Kammer nach der Bedeutung und dem Umfang des Geschäftes festgelegt.
 3 In äusserst umfangreichen und schwierigen Fällen kann der Präsident des Gerichtes dem Referenten
@@ -154,7 +154,7 @@ Kammer nach der Bedeutung und dem Umfang des Geschäftes festgelegt.
 mit Zustimmung der Justiz-, Gemeinde- und Kirchendirektion eine höhere Entschädigung bewilligen.
 4 Für die Behandlung von Geschäften, bei denen das Mitglied nicht als Berichterstatter mitwirkt, beträgt
 
-die Entschädigung 66 Franken [Fassung vom 4. 2. 2003] pro Geschäft.
+die Entschädigung 68 Franken [Fassung vom 29. 1. 2007] pro Geschäft.
 5 Hat ein Mitglied aufgrund einer Verfügung des Präsidenten amtliche Untersuchungen eines Streitfalls
 
 durchzuführen oder an Instruktionsverhandlungen teilzunehmen, so hat es Anspruch auf das ordentliche
@@ -163,13 +163,13 @@ Taggeld.
 
 Art. 10a [Eingefügt am 4. 4. 2001]
 Entschädigung für die Steuerrekurskommission
-1 Das Taggeld der Mitglieder und Ersatzmitglieder der Steuerrekurskommission beträgt 240 Franken
+1 Das Taggeld der Mitglieder und Ersatzmitglieder der Steuerrekurskommission beträgt 245 Franken
 
-[Fassung vom 4. 2. 2003] pro Sitzungstag.
+[Fassung vom 29. 1. 2007] pro Sitzungstag.
 2 Für die Führung des Vorsitzes einer Sitzung der Kommission durch die Vizepräsidentin oder den
 
-Vizepräsidenten, ein Mitglied oder ein Ersatzmitglied wird eine Zulage von 79 Franken [Fassung vom 4. 2.
-2003] entrichtet.
+Vizepräsidenten, ein Mitglied oder ein Ersatzmitglied wird eine Zulage von 81 Franken [Fassung vom 29. 1.
+2007] entrichtet.
 3 Die Mitglieder und Ersatzmitglieder erhalten für das Aktenstudium ein halbes Taggeld für jede Sitzung,
 
 in der sie als Berichterstatterin oder Berichterstatter mitwirken. In äusserst umfangreichen und schwierigen
@@ -229,9 +229,9 @@ Art. 12 [Fassung vom 16. 3. 1995]
 Entschädigung
 1 Das Taggeld der Kreisrichter und der ordentlichen Ersatzmitglieder beträgt:
 
-bis 6 Sitzungstage pro Monat 201 Franken [Fassung vom 4. 2. 2003] ;
-von 7 bis 9 Sitzungstagen pro Monat 268 Franken [Fassung vom 4. 2. 2003] ;
-ab 10 Sitzungstagen pro Monat 335 Franken [Fassung vom 4. 2. 2003] .
+bis 6 Sitzungstage pro Monat 206 Franken [Fassung vom 29. 1. 2007] ;
+von 7 bis 9 Sitzungstagen pro Monat 275 Franken [Fassung vom 29. 1. 2007] ;
+ab 10 Sitzungstagen pro Monat 343 Franken [Fassung vom 29. 1. 2007] .
 Das Taggeld der betreffenden Stufe gilt jeweilen für sämtliche Sitzungstage.
 2 ... [Aufgehoben am 7. 11. 1996]
 
@@ -255,9 +255,9 @@ Entschädigung
 1 Das Taggeld der Fachrichter und des Mitglieds des Kreisgerichtes als Jugendrichter für die Teilnahme
 
 an den Sitzungen des Kollegialgerichts beträgt: [Absatz 1 und 2 Fassung vom 16. 3. 1995]
-bis 6 Sitzungstage pro Monat 201 Franken [Fassung vom 4. 2. 2003] ;
-von 7 bis 9 Sitzungstagen pro Monat 268 Franken [Fassung vom 4. 2. 2003] ;
-ab 10 Sitzungstagen pro Monat 335 Franken [Fassung vom 4. 2. 2003] .
+bis 6 Sitzungstage pro Monat 206 Franken [Fassung vom 29. 1. 2007] ;
+von 7 bis 9 Sitzungstagen pro Monat 275 Franken [Fassung vom 29. 1. 2007] ;
+ab 10 Sitzungstagen pro Monat 343 Franken [Fassung vom 29. 1. 2007] .
 Das Taggeld der betreffenden Stufe gilt jeweilen für sämtliche Sitzungstage.
 2 Für das Aktenstudium wird den Fachrichtern und dem Mitglied des Kreisgerichts eine Entschädigung
 
@@ -281,10 +281,10 @@ Art. 14
 Entschädigung
 1 Die gesetzlichen Stellvertreter der Bezirksbeamten, die nicht besoldete Beamte oder Angestellte des
 
-Staates sind, beziehen für ihre Verrichtungen ein Taggeld von 82 Franken [Fassung vom 4. 2. 2003] bei
-einer Inanspruchnahme bis zu drei Stunden und von 144 Franken [Fassung vom 4. 2. 2003] bei einer
+Staates sind, beziehen für ihre Verrichtungen ein Taggeld von 84 Franken [Fassung vom 29. 1. 2007] bei
+einer Inanspruchnahme bis zu drei Stunden und von 147 Franken [Fassung vom 29. 1. 2007] bei einer
 Inanspruchnahme bis zu fünf Stunden. Dauert die Inanspruchnahme länger als fünf Stunden, so wird ein
-Zuschlag von 34 Franken [Fassung vom 4. 2. 2003] ausgerichtet. Werden sie an einzelnen
+Zuschlag von 35 Franken [Fassung vom 29. 1. 2007] ausgerichtet. Werden sie an einzelnen
 Stellvertretungstagen nicht beansprucht, so wird keine Entschädigung ausgerichtet.
 2 In besonderen Fällen, namentlich bei länger dauernden Vertretungen, kann die Justiz-, Gemeinde- und
 
@@ -338,3 +338,5 @@ BAG 02–71, in Kraft am 1. 7. 2001
 BAG 03–34, in Kraft am 1. 1. 2003
 15.6.2005 D
 BAG 05–69, in Kraft am 1. 9. 2005
+29.1.2007 D
+BAG 07–30, in Kraft am 1. 1. 2007
