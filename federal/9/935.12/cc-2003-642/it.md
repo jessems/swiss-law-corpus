@@ -4,8 +4,8 @@ sr: "935.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/642"
 title: "Legge federale del 20 giugno 2003 sulla promozione del settore alberghiero"
 lang: "it"
-version: "2003-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/642/20031215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-642-20031215-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/642/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-642-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sulla promozione del settore alberghiero
 
 935.12
 
-del 20 giugno 2003 (Stato 9 dicembre 2003)
+del 20 giugno 2003 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 75 e 103 della Costituzione federale1;
@@ -201,16 +201,7 @@ quest’ultimo.
 statuto non dispongano altrimenti, sono applicabili le disposizioni del Codice delle
 obbligazioni4 sulla società cooperativa di diritto privato.
 
-Art. 13
-
-Protezione giuridica
-
-1 Le decisioni prese dalla Società secondo la presente legge sono impugnabili dinan-
-
-zi alla Commissione di ricorso DFE; le decisioni di questa sono definitive, in quanto
-non sia ammissibile il ricorso di diritto amministrativo al Tribunale federale.
-2 La procedura è retta dalle disposizioni generali sull’organizzazione giudiziaria.
-
+Art. 135
 Art. 14
 
 Finanziamento della Società
@@ -221,23 +212,25 @@ dei crediti stanziati.
 2 La Società può inoltre procurarsi capitale di terzi da cerchie interessate o sul mer-
 
 cato finanziario.
-
-4
-
-RS 220
-
-3
-
-935.12
-
-Servizi
-
 3 La Confederazione sopperisce alle perdite della Società sui mutui che le ha conces-
 
 so, per quanto siano adempiute le condizioni della presente legge e la Società abbia
 osservato i suoi obblighi di diligenza. La Confederazione non risponde per eventuali
 impegni giusta il capoverso 2.
+
+4
+5
+
+RS 220
+Abrogato dal n. 130 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, con effetto dal 1° gen. 2007 (RS 173.32).
+
+3
+
+935.12
 Art. 15
+
+Servizi
 
 Esenzione fiscale
 
@@ -262,16 +255,14 @@ Art. 17
 
 Scioglimento della Società
 
-1 La
+1 La deliberazione dell’assemblea generale di sciogliere la Società sottostà all’ap-
 
-deliberazione dell’assemblea generale di sciogliere la Società sottostà
-all’approvazione del Consiglio federale.
-
+provazione del Consiglio federale.
 2 In caso di scioglimento della Società, sono dapprima estinti i debiti, regolati gli
+
 impegni derivanti dalle fideiussioni e restituite le quote sociali fino, al massimo,
 all’ammontare del valore nominale. L’eventuale saldo attivo è impiegato, sotto la
 vigilanza della Confederazione, per altre misure di promozione dell’industria alberghiera stagionale e delle stazioni climatiche.
-
 Art. 18
 
 Valutazione
@@ -286,10 +277,16 @@ Art. 19
 
 Diritto previgente: abrogazione
 
-La legge federale del 1° luglio 19665 per il promovimento del credito all’industria
+La legge federale del 1° luglio 19666 per il promovimento del credito all’industria
 alberghiera e alle stazioni climatiche è abrogata.
+Art. 20
 
-5
+Disposizioni transitorie
+
+Mutui e fideiussioni concessi prima dell’entrata in vigore della presente legge sono
+mantenuti fino alla loro scadenza alle condizioni stabilite per contratto conformemente al diritto previgente. Per le fideiussioni la Società può riscuotere un premio.
+Essa lo stabilisce nel proprio regolamento.
+6
 
 4
 
@@ -298,25 +295,18 @@ alberghiera e alle stazioni climatiche è abrogata.
 
 Promozione del settore alberghiero – LF
 
-Art. 20
+Art. 21
 
 935.12
-
-Disposizioni transitorie
-
-Mutui e fideiussioni concessi prima dell’entrata in vigore della presente legge sono
-mantenuti fino alla loro scadenza alle condizioni stabilite per contratto conformemente al diritto previgente. Per le fideiussioni la Società può riscuotere un premio.
-Essa lo stabilisce nel proprio regolamento.
-Art. 21
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore: 15 dicembre 20036
+Data dell’entrata in vigore: 15 dicembre 20037
 
-6
+7
 
 DCF del 26 nov. 2003 (RU 2003 4315)
 
