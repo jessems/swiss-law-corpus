@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "330.100"
 title: "Gesetz über das Handelsgewerbe"
 lang: "de"
-version: "1981-01-01"
-source: "https://www.lexfind.ch/tolv/82012/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/82014/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16640"
 format: "pdf"
 ---
@@ -48,8 +48,8 @@ den entsprechenden Unterlagen der zuständigen Amtsstelle einzureichen.
 Zuständige Amtsstelle
 
 Das Hausier-, das Verkaufswagen-, das Wanderlager- und das Veranstalterpatent
-werden vom zuständigen Departement, das Markt- und das Automatenpatent von
-der vom Gemeinderat bezeichneten Stelle erteilt, verweigert oder entzogen.
+werden vom zuständigen Departement, das Markt- und das Automatenpatent
+von der vom Gemeinderat bezeichneten Stelle erteilt, verweigert oder entzogen.
 §4
 
 Persönliche Anforderungen
@@ -64,7 +64,7 @@ d) in der Schweiz Wohnsitz hat.
 2
 Die Abgabe des Patentes ist zu verweigern, wenn der Gesuchsteller in den
 letzten fünf Jahren vor der Einreichung des Gesuches wiederholt gewerbepolizeiliche Vorschriften missachtet hat.
-SRSZ 31.1.2000
+SRSZ 1.2.2007
 
 1
 
@@ -116,8 +116,8 @@ Marktaufsicht
 
 1
 
-Der Gemeinderat erlässt ein Reglement über die Marktplätze und deren Benützung, über die Handhabung der Marktpolizei sowie über die Marktabgaben. Es
-bedarf der Genehmigung des Regierungsrates.
+Der Gemeinderat erlässt ein Reglement über die Marktplätze und deren Benützung, über die Handhabung der Marktpolizei sowie über die Marktabgaben.
+Es bedarf der Genehmigung des Regierungsrates.
 2
 Wer sich den Anordnungen der Marktpolizei nicht fügt, kann vom Markt gewiesen werden. Bei Missachtung der Vorschriften über die Marktpolizei kann der
 Gemeinderat den Ausschluss vom Markt für ein bis fünf Jahre verfügen.
@@ -168,7 +168,8 @@ c) den gewerbsmässigen Ankauf von Waren im Umherziehen;
 d) die Ausübung eines andern Hausiergewerbes im Umherziehen.
 2
 Ein Patent ist nicht erforderlich für den hausiermässigen Verkauf von selbst
-erzeugten Produkten der Landwirtschaft und des Gartenbaus sowie für das Anbieten von Kalendern und Zeitungen auf öffentlichen Strassen und Plätzen.
+erzeugten Produkten der Landwirtschaft und des Gartenbaus sowie für das
+Anbieten von Kalendern und Zeitungen auf öffentlichen Strassen und Plätzen.
 3
 Ortsansässige Lebensmittelhändler, die regelmässig ihre Kundschaft aufsuchen, fallen nicht unter das Hausiergewerbe.
 § 14
@@ -195,7 +196,8 @@ a) vor 09.00 Uhr und nach 18.00 Uhr;
 b) an öffentlichen Ruhetagen;
 c) in den Gebäuden öffentlicher Verwaltungen;
 d) in Häusern, deren Bewohner durch Anschlag den Hausierbesuch untersagen.
-SRSZ 31.1.2000
+
+SRSZ 1.2.2007
 
 3
 
@@ -220,8 +222,8 @@ a) Uhren und Schmuckgegenstände;
 b) Edelmetalle, Gold-, Silber- und Platinwaren, Edelsteine und Perlen sowie
 Ersatzwaren für solche;
 c) Wertpapiere;
-d) Waren, für deren Verkauf eine besondere Bewilligung erforderlich ist oder die
-aufgrund besonderer Vorschriften nicht hausiermässig angeboten werden
+d) Waren, für deren Verkauf eine besondere Bewilligung erforderlich ist oder
+die aufgrund besonderer Vorschriften nicht hausiermässig angeboten werden
 dürfen.
 2
 Der Regierungsrat kann aus polizeilichen Gründen weitere Waren vom Hausierhandel ausschliessen.
@@ -232,8 +234,8 @@ Patent
 
 1
 
-Für Verkaufswagen, die nach einem Fahrplan an zum voraus festgelegten Haltestellen zum Zwecke des Warenverkaufs anhalten, ist ein Verkaufswagenpatent
-erforderlich, das auf die Unternehmung ausgestellt ist.
+Für Verkaufswagen, die nach einem Fahrplan an zum voraus festgelegten
+Haltestellen zum Zwecke des Warenverkaufs anhalten, ist ein Verkaufswagenpatent erforderlich, das auf die Unternehmung ausgestellt ist.
 2
 Bezüglich des Warenangebotes sind die Verkaufswagen dem Marktgewerbe
 gleichgestellt.
@@ -246,8 +248,7 @@ Verkaufswagen, die ohne Fahrplan verkehren, unterstehen den Vorschriften
 Patenterteilung
 
 Das Verkaufswagenpatent wird erteilt, wenn
-a) der Gesuchsteller Eigentümer des Grundstückes ist, auf dem sich die Haltestelle befindet, oder wenn ihm der Eigentümer die Benützung der Haltestelle
-gestattet hat;
+a) der Gesuchsteller Eigentümer des Grundstückes ist, auf dem sich die Haltestelle befindet, oder wenn ihm der Eigentümer die Benützung der Haltestelle gestattet hat;
 b) durch die Benützung der Haltestelle der öffentliche Verkehr nicht beeinträchtigt wird;
 c) die Lage der Haltestelle für den Verkauf der in Aussicht genommenen Waren
 nicht gesundheitsgefährdend ist.
@@ -284,8 +285,8 @@ Begriff
 1
 
 Wer vorübergehend und ausserhalb der üblichen Geschäftsräume oder mangels
-solcher ausserhalb seines Wohnortes ein Warenlager errichten will, um es dort zu
-verkaufen, benötigt ein Wanderlagerpatent.
+solcher ausserhalb seines Wohnortes ein Warenlager errichten will, um es dort
+zu verkaufen, benötigt ein Wanderlagerpatent.
 2
 Die beim hausiermässigen Verkauf ausgeschlossenen Waren dürfen in einem
 Wanderlager nicht angeboten werden.
@@ -295,8 +296,8 @@ a) den Verkauf auf dem Markt oder an Ausstellungen, die schweizerische oder
 kantonale oder kommunale Wirtschaftsverbände oder Behörden veranstalten
 und anerkennen;
 b) Muster- und Modellausstellungen, die nur für Wiederverkäufer und Gewerbetreibende veranstaltet werden;
-c) Gelegenheitsverkäufe anlässlich von Ausstellungen, an welchen Künstler ihre
-eigenen Werke vorführen;
+c) Gelegenheitsverkäufe anlässlich von Ausstellungen, an welchen Künstler
+ihre eigenen Werke vorführen;
 d) im Kanton Schwyz ansässige Betriebe, die ein Wanderlager errichten.
 § 22
 
@@ -314,9 +315,8 @@ Wer zum Zwecke des Erwerbes Spiele oder im Umherziehen gewerbsmässig
 musikalische, theatralische, artistische oder andere Vorführungen sowie Schaustellungen irgendeiner Art veranstaltet, benötigt ein Veranstalterpatent.
 2
 Für Aufführungen und Schaustellungen von Familien und Gruppen wird das
-Patent nur dem Familienoberhaupt oder Gruppenleiter erteilt; dieser kann angehalten werden, vor der Erteilung des Patentes für jeden Mitwirkenden geeignete
-Ausweisvorschriften vorzulegen.
-SRSZ 31.1.2000
+Patent nur dem Familienoberhaupt oder Gruppenleiter erteilt; dieser kann angehalten werden, vor der Erteilung des Patentes für jeden Mitwirkenden geeignete Ausweisvorschriften vorzulegen.
+SRSZ 1.2.2007
 
 5
 
@@ -329,8 +329,9 @@ Patentpflicht
 
 1
 
-Der Betrieb von Waren- und Dienstleistungsautomaten an öffentlichen Strassen
-und Plätzen oder auf allgemein zugänglichen privaten Liegenschaften, ausserhalb öffentlicher Gebäude und privater Geschäftsräume, bedarf eines Patentes.
+Der Betrieb von Waren- und Dienstleistungsautomaten an öffentlichen Strassen und Plätzen oder auf allgemein zugänglichen privaten Liegenschaften,
+ausserhalb öffentlicher Gebäude und privater Geschäftsräume, bedarf eines
+Patentes.
 2
 Nicht patentpflichtig sind Automaten für Fahrkarten, Postwertzeichen und
 dergleichen.
@@ -419,14 +420,14 @@ a) bei der Ausübung des Gewerbes die öffentliche Sitte und Ordnung verletzt
 hat;
 b) Waren angeboten hat, die vom entsprechenden Gewerbe ausgeschlossen
 sind;
-c) zu begründeten Klagen wegen Belästigung oder unlautern Geschäftsgebarens
-Anlass gibt;
+c) zu begründeten Klagen wegen Belästigung oder unlautern Geschäftsgebarens Anlass gibt;
 d) das Patent einem Unbefugten zur missbräuchlichen Verwendung überlassen
 hat.
 2
 Das Patent ist zu entziehen, wenn der Inhaber in schwerer Weise oder trotz
 Mahnungen gewerbepolizeiliche Vorschriften verletzt hat. Überdies ist das Betriebspatent für einzelne Verkaufswagen zu entziehen, wenn es sich erweist,
-dass die Benützung einer bestimmten Haltestelle den öffentlichen Verkehr gefährdet. Der Patentinhaber ist auch für seine Untergebenen verantwortlich.
+dass die Benützung einer bestimmten Haltestelle den öffentlichen Verkehr
+gefährdet. Der Patentinhaber ist auch für seine Untergebenen verantwortlich.
 § 32
 
 Dauer des Entzuges
@@ -437,7 +438,7 @@ Die Dauer des Entzuges ist nach den Umständen festzusetzen und beträgt
 mindestens ein Jahr.
 2
 Unverbesserlichen ist das Patent dauernd zu entziehen.
-SRSZ 31.1.2000
+SRSZ 1.2.2007
 
 7
 
@@ -449,6 +450,7 @@ Beschwerde
 
 Verfügungen und Entscheide, die aufgrund dieses Gesetzes ergehen, können
 nach Massgabe der Gesetzgebung über die Verwaltungsrechtspflege durch Beschwerde angefochten werden.
+
 VII. Strafbestimmungen
 § 34
 
@@ -466,11 +468,8 @@ Wer andere Vorschriften dieses Gesetzes und rechtskräftige Verfügungen und
 Beschlüsse übertritt, wird mit Busse bis Fr. 2000.- bestraft.
 § 35
 
-Strafrechtliche Verantwortung
+3
 
-Wird die strafbare Handlung im Betrieb einer juristischen Person oder einer
-Kollektiv- oder Kommanditgesellschaft begangen, so sind die Strafbestimmungen auf die Mitglieder der Organe oder der Gesellschaft anwendbar, die für sie
-gehandelt haben oder hätten handeln sollen, jedoch unter solidarischer Mithaftung der juristischen Person oder der Gesellschaft für Bussen und Kosten.
 VIII. Schlussbestimmungen
 § 36
 
@@ -489,13 +488,14 @@ für Ausnahmebewilligungen Fr. 20.- bis Fr. 300.-.
 Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden kantonalen Erlasse aufgehoben, insbesondere das Gesetz vom 21. April 1902 über
-3
-die Ausübung der Handelsgewerbe im Kanton Schwyz und die Vollziehungsver8
+4
+die Ausübung der Handelsgewerbe im Kanton Schwyz und die Vollziehungsver
+ordnung vom 23. Januar 1929 zum kantonalen Gesetz über die Ausübung der
+5
+Handelsgewerbe.
+8
 
 330.100
-ordnung vom 23. Januar 1929 zum kantonalen Gesetz über die Ausübung der
-4
-Handelsgewerbe.
 § 38
 
 Referendum, Inkrafttreten
@@ -505,23 +505,31 @@ Referendum, Inkrafttreten
 Dieses Gesetz wird der Volksabstimmung unterbreitet.
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-5
+6
 Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.
 2
 
 1
 
-GS 17-203.
+GS 17-203 mit Änderung vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61n).
+
+2
+
 Angenommen in der Volksabstimmung vom 2. März 1980 mit 11 703 Ja gegen 7414 Nein (Abl
 1980 187).
 3
-GS 4-262, 13-333, 16-120.
+Aufgehoben am 15. Februar 2006.
 4
-GS 10-534, 12-80, 13-333.
 5
-Am 1. Januar 1981 in Kraft getreten (Abl 1980 525).
-2
 
-SRSZ 31.1.2000
+GS 4-262, 13-333, 16-120.
+GS 10-534, 12-80, 13-333.
+
+6
+
+Am 1. Januar 1981 (Abl 1980 525) und Änderung vom 15. Februar 2006 am 1. Januar 2007
+(Abl 2006 2090) in Kraft getreten.
+
+SRSZ 1.2.2007
 
 9
