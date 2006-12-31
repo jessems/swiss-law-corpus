@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "723.13"
 title: "Dekret über das Normalbaureglement"
 lang: "fr"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/107779/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/107788/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20376"
 format: "pdf"
 ---
@@ -331,11 +331,10 @@ Responsabilité, peines
 1 Le maître de l'ouvrage, l'architecte, l'ingénieur, le conducteur des travaux et l'entrepreneur répondent,
 
 chacun dans leur domaine, du respect des prescriptions en matière de constructions.
-2 Les infractions sont punies, conformément aux dispositions de la loi sur les constructions, d'une amende
+2 Les infractions sont punies, conformément aux dispositions de la loi sur les constructions, d’une amende
 
-allant de 1000 à 40 000 francs. Dans les cas graves, l'amende peut être portée à 100 000 francs au plus;
-une peine d'arrêts peut être prononcée. Dans les cas de peu de gravité, l'amende est comprise entre 50 et
-1000 francs.
+allant de 1000 à 40 000 francs. Dans les cas graves, l’amende peut être portée à 100 000 francs au plus.
+Dans les cas de peu de gravité, l’amende est comprise entre 50 et 1000 francs. [Teneur du 14. 12. 2004]
 XI. Disposition finale
 Art. 27
 Entrée en vigueur
@@ -354,3 +353,12 @@ BL 1984/135; en vigueur dès le 1. 1. 1986
 BL 1993/714; en vigueur dès le 1. 1. 1994
 23.3.1994 D
 ROB 94–79; en vigueur dès le 1. 1. 1995
+14.12.2004 D
+ROB 06–81 (II.); D fixant les émoluments en matière pénale (DEmoPén); en vigueur dès le 1. 1. 2007
+ACE no 1671 du 6 septembre 2006 (ROB 06–89):
+3. Les autres modifications du décret du 7 novembre 1996 fixant les émoluments en matière pénale
+adoptées par le Grand Conseil le 14 décembre 2004 qui comportent des modifications indirectes
+du décret du 25 novembre 1876 concernant les inhumations, du décret du 10 février 1970
+concernant le règlement-norme sur les constructions ainsi que du décret du 22 mars 1994
+concernant la procédure d’octroi du permis de construire (DPC) entrent en vigueur le 1er janvier
+2007
