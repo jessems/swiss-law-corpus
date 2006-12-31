@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/319"
 title: "Ordinanza del 3 luglio 2001 sul personale federale (OPers)"
 short: "OPers"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/319/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-319-20060101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/319/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-319-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -30,13 +30,12 @@ Oggetto e campo d’applicazione
 
 1 La presente ordinanza disciplina i rapporti di lavoro del personale delle unità
 
-amministrative dell’Amministrazione federale menzionate nell’allegato dell’ordinanza del 25 novembre 19982 sull’organizzazione del Governo e dell’Amministrazione (OLOGA) e del personale delle Commissioni federali di ricorso e
-d’arbitrato.
+amministrative dell’Amministrazione federale menzionate nell’allegato dell’ordinanza del 25 novembre 19982 sull’organizzazione del Governo e dell’Amministrazione (OLOGA).3
 2 Non sottostanno alla presente ordinanza:
 
 a.
 
-il personale assoggettato al Codice delle obbligazioni (CO)3 (art. 6 cpv. 5 e 6
+il personale assoggettato al Codice delle obbligazioni (CO)4 (art. 6 cpv. 5 e 6
 LPers);
 
 b.
@@ -50,12 +49,12 @@ federale dell’interno (DFI) menzionato nell’allegato dell’OLOGA e il perso
 
 d.
 
-gli apprendisti che sottostanno alla legge federale del 19 aprile 19784 sulla
+gli apprendisti che sottostanno alla legge federale del 19 aprile 19785 sulla
 formazione professionale;
 
 e.
 
-il personale che sottostà alla legge federale del 20 marzo 19815 sul lavoro a
+il personale che sottostà alla legge federale del 20 marzo 19816 sul lavoro a
 domicilio;
 
 RU 2001 2206
@@ -64,23 +63,26 @@ RS 172.220.1
 2
 RS 172.010.1
 3
-RS 220
+Nuovo testo giusta il n. 1 dell’all. all’O del 7 set. 2005, in vigore dal 1° gen. 2007
+(RU 2005 4595).
 4
-[RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4,
-1992 288 all. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 cpv. 2 e all. n. 1, 1998 1822 art. 2,
-1999 2374 n. I 2, 2003 187 all. n. II 2. RU 2003 4557 all. n. I 1]. Vedi ora la LF
-del 13 dic. 2002 (RS 412.10).
+RS 220
 5
+[RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4, 1992 288
+all. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 cpv. 2 e all. n. 1, 1998 1822 art. 2,
+1999 2374 n. I 2, 2003 187 all. n. II 2. RU 2003 4557 all. n. I 1]. Vedi ora la LF del
+13 dic. 2002 (RS 412.10).
+6
 RS 822.31
 
 1
 
 172.220.111.3
-f.6
+f.7
 
 Personale federale
 
-il personale secondo l’ordinanza del 2 dicembre 20057 sul personale impiegato per la promozione della pace, il rafforzamento dei diritti dell’uomo e
+il personale secondo l’ordinanza del 2 dicembre 20058 sul personale impiegato per la promozione della pace, il rafforzamento dei diritti dell’uomo e
 l’aiuto umanitario (OPers-PRA).
 
 3 Nella presente ordinanza il termine «Dipartimento» designa i Dipartimenti e la
@@ -125,7 +127,7 @@ del procuratore generale della Confederazione, dei procuratori generali supplent
 
 h.
 
-dei membri delle Commissioni federali di ricorso e d’arbitrato.
+...9
 
 2 Il Consiglio federale decide in merito al trasferimento dei capimissione.
 3 I Dipartimenti prendono tutte le altre decisioni del datore di lavoro per il personale
@@ -144,19 +146,21 @@ Titoli diplomatici e consolari
 
 a.
 
-6
-
 7
+
+8
+9
 
 2
 
 il titolo di ambasciatore, d’intesa con il Dipartimento federale delle finanze
 (DFF), nel quadro di missioni speciali approvate dal Consiglio federale;
-
 Nuovo testo giusta l’art. 42 n. 1 dell’O del 2 dic. 2005 sul personale impiegato per la
 promozione della pace, il rafforzamento dei diritti dell’uomo e l’aiuto umanitario
 (RS 172.220.111.9).
 RS 172.220.111.9
+Abrogata dal n. 1 dell’all. all’O del 7 set. 2005, con effetto dal 1° gen. 2007
+(RU 2005 4595).
 
 Ordinanza sul personale federale
 
@@ -683,8 +687,7 @@ dai Dipartimenti, per il proprio personale che rappresenta la Svizzera nell’am
 
 f.
 
-dai Dipartimenti, per i membri delle loro Commissioni di ricorso e
-d’arbitrato in quanto queste non siano soggette a un disciplinamento particolare.
+...10
 
 2 I Dipartimenti comunicano al DFF le limitazioni secondo il capoverso 1. Il DFF
 
@@ -693,6 +696,11 @@ informa il Consiglio federale.
 
 competente ai sensi dell’articolo 2 segnala eventuali limitazioni di
 accesso nella messa a concorso dei posti (art. 22).
+
+10
+
+Abrogata dal n. 1 dell’all. all’O del 7 set. 2005, con effetto dal 1° gen. 2007
+(RU 2005 4595).
 
 9
 
@@ -846,7 +854,7 @@ Personale federale
 
 2 Se il nuovo contratto di lavoro succede ininterrottamente al contratto precedente, le
 
-disposizioni di protezione dalla disdetta ai sensi dell’articolo 336c CO8 si applicano
+disposizioni di protezione dalla disdetta ai sensi dell’articolo 336c CO11 si applicano
 anche durante il periodo di prova convenuto.
 3 Se il passaggio interno a un’altra unità amministrativa secondo l’articolo 1 è tem-
 
@@ -914,7 +922,7 @@ procuratori pubblici della Confederazione e loro supplenti.
 2 La durata della funzione è determinata in base alla legislatura del Consiglio nazio-
 
 nale. Essa inizia il 1° gennaio e termina il 31 dicembre.
-8
+11
 
 12
 
@@ -949,7 +957,7 @@ Pensionamento anticipato
 1 Al compimento del 58° anno d’età termina il rapporto d’impiego delle seguenti
 
 categorie di personale:
-a.9 ufficiali di professione e sottufficiali di professione, ad eccezione degli alti
+a.12 ufficiali di professione e sottufficiali di professione, ad eccezione degli alti
 ufficiali superiori, degli ufficiali di professione specialisti e dei sottufficiali
 di professione specialisti;
 b.
@@ -961,25 +969,25 @@ guardia di confine;
 
 c.
 
-...10
+...13
 
 2 Il rapporto d’impiego degli alti ufficiali superiori con il grado di brigadiere che
 
 esercitano la funzione a titolo principale, ad eccezione dell’uditore in capo
-dell’esercito, termina al compimento del 60° anno di età.11
+dell’esercito, termina al compimento del 60° anno di età.14
 3 Al compimento del 62° anno d’età termina il rapporto d’impiego delle seguenti
 
 categorie di personale:
-a.12 alti ufficiali superiori con il grado di divisionario o di comandante di corpo
+a.15 alti ufficiali superiori con il grado di divisionario o di comandante di corpo
 che esercitano la funzione a titolo principale;
 
-9
-
-10
-
-11
-
 12
+
+13
+
+14
+
+15
 
 Nuovo testo giusta il n. II 1 dell’O del 5 dic. 2003 concernente l’abrogazione e la
 modifica di ordinanze in relazione con la nuova regolamentazione del personale militare
@@ -1000,7 +1008,7 @@ modifica di ordinanze in relazione con la nuova regolamentazione del personale m
 
 Personale federale
 
-b.13 piloti collaudatori di armasuisse le cui missioni nel servizio di volo costituiscono una parte essenziale dei compiti, piloti d’officina e personale addetto
+b.16 piloti collaudatori di armasuisse le cui missioni nel servizio di volo costituiscono una parte essenziale dei compiti, piloti d’officina e personale addetto
 alla sicurezza di volo delle Forze aeree (FA), piloti da trasporto civili dello
 STAC, nonché personale addetto al servizio di volo dell’Ufficio federale
 dell’aviazione civile (UFAC).
@@ -1008,37 +1016,37 @@ dell’aviazione civile (UFAC).
 nasce dopo dieci anni nella funzione di ufficiale di professione, di alto ufficiale
 superiore che esercita la funzione a titolo principale o di sottufficiale di professione.
 Non è tenuto in considerazione l’esercizio di una professione nella funzione di
-ufficiale di professione specialista o sottufficiale di professione specialista.14
+ufficiale di professione specialista o sottufficiale di professione specialista.17
 3ter In singoli casi, l’organo competente giusta l’articolo 2 può, d’intesa con la per-
 
 sona interessata, prolungare il rapporto d’impiego per tre anni al massimo oltre l’età
-del pensionamento di cui ai capoversi 1 lettera a, 2 e 3 lettera a.15
+del pensionamento di cui ai capoversi 1 lettera a, 2 e 3 lettera a.18
 4 In casi eccezionali possono essere pensionate anticipatamente le seguenti categorie
 
 di personale, sempre che non possano più essere assoggettate a un rapporto d’impiego particolare, senza colpa e per motivi diversi dall’invalidità:
-a. 16 ufficiali di professione, compresi gli alti ufficiali superiori che esercitano la
+a. 19 ufficiali di professione, compresi gli alti ufficiali superiori che esercitano la
 funzione a titolo principale, ad eccezione degli ufficiali di professione specialisti e dei sottufficiali di professione specialisti: a 55 anni d’età;
-b.17 piloti collaudatori di armasuisse, piloti d’officina e personale addetto alla
+b.20 piloti collaudatori di armasuisse, piloti d’officina e personale addetto alla
 sicurezza di volo delle FA, piloti da trasporto civili dello STAC, nonché personale addetto al servizio di volo dell’UFAC: a 58 anni d’età.
 5 Le categorie di persone menzionate nei capoversi 1–3 hanno diritto alla rendita e
 
 alla pensione transitoria non rimborsabile della Cassa pensioni della Confederazione
 PUBLICA (PUBLICA) se recedono dall’impiego presso la Confederazione una
-volta raggiunta l’età pensionabile secondo i capoversi 1–4.18 Le prestazioni sono
+volta raggiunta l’età pensionabile secondo i capoversi 1–4.21 Le prestazioni sono
 determinate in funzione della durata dell’assicurazione che l’impiegato avrebbe
 raggiunto al compimento del 65° anno d’età.
 6 Gli aventi diritto secondo il capoverso 5 ricevono, inoltre, una prestazione supplementare della Confederazione fino al compimento del 62° anno d’età. Se la rendita
-della PUBLICA19 è inferiore al 60 per cento del guadagno assicurato, l’importo
-13
-14
-
-15
-
+della PUBLICA22 è inferiore al 60 per cento del guadagno assicurato, l’importo
 16
-
 17
+
 18
+
 19
+
+20
+21
+22
 
 14
 
@@ -1067,11 +1075,11 @@ equivalente alla differenza tra questa rendita e il 60 per cento è dedotto dall
 7 La prestazione supplementare secondo il capoverso 6 corrisponde alla differenza
 
 tra, da un lato, la somma delle prestazioni della PUBLICA, compensazione del
-rincaro compresa, le rendite secondo la legge federale del 20 dicembre 194620
+rincaro compresa, le rendite secondo la legge federale del 20 dicembre 194623
 sull’assicurazione per la vecchiaia e per i superstiti e la legge federale del 19 giugno
-195921 sull’assicurazione per l’invalidità, le rendite dell’assicurazione militare
+195924 sull’assicurazione per l’invalidità, le rendite dell’assicurazione militare
 nonché eventuali prestazioni assistenziali della Confederazione in caso di infortuni
-professionali e le rendite secondo la legge federale del 20 marzo 198122
+professionali e le rendite secondo la legge federale del 20 marzo 198125
 sull’assicurazione contro gli infortuni e, dall’altro lato, l’80 per cento del guadagno
 determinante.
 8 Non sussiste alcun diritto alle prestazioni secondo i capoversi 5 e 6:
@@ -1115,9 +1123,9 @@ anticipato secondo il capoverso 1 riceve una rendita di vecchiaia e una pensione
 transitoria non rimborsabile della PUBLICA fino al raggiungimento dell’età ordinaria dell’AVS. La pensione transitoria e la rendita di vecchiaia corrispondono alle
 prestazioni che l’impiegato avrebbe ricevuto 3 anni dopo aver dato le dimissioni, ma
 al massimo a quelle che gli sarebbero spettate al compimento del 65° anno d’età.
-20
-21
-22
+23
+24
+25
 
 RS 831.10
 RS 831.20
@@ -1155,7 +1163,7 @@ difficili prima dell’entrata in vigore della presente ordinanza.
 
 5 Sono fatti salvi i diritti nei confronti del datore di lavoro e di PUBLICA in caso di
 
-pensionamento anticipato per motivi aziendali o medici.23
+pensionamento anticipato per motivi aziendali o medici.26
 6 Il DFAE rimborsa alla PUBLICA la parte non finanziata delle prestazioni secondo
 
 i capoversi 1–3 al momento in cui l’impiegato va in pensionamento anticipato.
@@ -1186,7 +1194,7 @@ Classi di stipendio
 
 Lo stipendio è fissato nell’ambito delle seguenti classi:
 
-23
+26
 
 16
 
@@ -1614,7 +1622,7 @@ Assegni di custodia
 
 1 L’autorità competente ai sensi dell’articolo 2 versa all’impiegato un assegno di
 
-custodia per ogni figlio di cui ha la custodia e con il quale esiste un rapporto di filiazione secondo l’articolo 252 del Codice civile24. Figliastri e affiliati che dipendono
+custodia per ogni figlio di cui ha la custodia e con il quale esiste un rapporto di filiazione secondo l’articolo 252 del Codice civile27. Figliastri e affiliati che dipendono
 finanziariamente dall’impiegato sono equiparati ai figli di quest’ultimo.
 2 L’assegno è versato fino a che il figlio compie i 18 anni d’età. Per i figli che
 
@@ -1661,7 +1669,7 @@ essere fatti valere presso un altro datore di lavoro, l’impiegato riceve l’a
 se l’importo dello stesso sommato all’assegno esigibile presso l’altro datore di
 lavoro non supera l’importo di cui al capoverso 4.
 
-24
+27
 
 22
 
@@ -1699,12 +1707,12 @@ valutazione ordinaria. Questa misura può essere decisa solo in caso di ampliame
 della funzione legato specificamente all’impiegato interessato. Alle stesse condizioni, ogni Dipartimento può assegnare a una classe superiore rispetto alla valutazione
 ordinaria fino al 5 per cento dei posti delle classi 31 e oltre, a eccezione dei posti di
 cui all’articolo 2 capoverso 1.
-7 ...25
+7 ...28
 8 Per il personale che segue una formazione o è assunto a condizioni particolari, il
 
 DFF può stabilire uno stipendio massimo inferiore all’importo massimo del livello
 di valutazione A della classe 1.
-Art. 52a26
+Art. 52a29
 
 Inquadramento della funzione in una classe inferiore di stipendio
 
@@ -1720,8 +1728,8 @@ dopo due anni al più tardi. È fatto salvo l’articolo 40.
 
 classe inferiore di stipendio, la classe di stipendio è adeguata immediatamente nel
 contratto di lavoro. Lo stipendio rimane invariato ma non è versata alcuna indennità
-di rincaro e non è applicata l’evoluzione degli stipendi secondo l’articolo 39 fintan25
-26
+di rincaro e non è applicata l’evoluzione degli stipendi secondo l’articolo 39 fintan28
+29
 
 Abrogato dal n. I dell’O del 22 dic. 2004 (RU 2005 3).
 Introdotto dal n. I dell’O del 22 dic. 2004 (RU 2005 3).
@@ -1775,12 +1783,12 @@ rappresentati dal segretario generale, la Cancelleria federale da un vicecancell
 membri possono farsi rappresentare dal segretario generale supplente. Su domanda
 di un altro dipartimento o su raccomandazione della Commissione di coordinamento, il DFF può designare un altro membro o un altro supplente. In via eccezionale i
 membri possono incaricare una persona di loro scelta di assicurare la loro supplenza;
-detta persona partecipa alle sedute con voto consultivo.27
+detta persona partecipa alle sedute con voto consultivo.30
 3 La Commissione di coordinamento impartisce al DFF raccomandazioni per la
 
 valutazione delle funzioni delle classi di stipendio 28–38 nonché per il conferimento
-del titolo di direttore, direttore supplente, vicedirettore o simili.28
-4 ...29
+del titolo di direttore, direttore supplente, vicedirettore o simili.31
+4 ...32
 
 Art. 55
 
@@ -1793,9 +1801,9 @@ nare le divergenze relative a valutazioni secondo l’articolo 53 lettera b.
 2 I risultati sono trasmessi al DFF sotto forma di raccomandazione. La decisione del
 
 DFF è definitiva.
-27
-28
-29
+30
+31
+32
 
 24
 
@@ -1823,8 +1831,8 @@ prestazioni dell’assicurazione obbligatoria contro gli infortuni oppure alle p
 3 La continuazione del pagamento dello stipendio secondo il capoverso 2 può avve-
 
 nire, in casi eccezionali debitamente motivati, fino al termine degli accertamenti
-medici o fino al versamento di una rendita, al più tardi tuttavia durante ulteriori 12
-mesi.
+medici o fino al versamento di una rendita, al più tardi tuttavia durante ulteriori
+12 mesi.
 4 Le prestazioni secondo i capoversi 1–3 sono concesse su presentazione di un certi-
 
 ficato medico e a condizione che le prescrizioni mediche siano seguite. L’autorità
@@ -1894,7 +1902,7 @@ durata del rapporto di lavoro sia inferiore a quattro anni.
 10 giorni lavorativi all’anno.
 5 Gli assegni sociali sono versati integralmente.
 
-Art. 6030
+Art. 6033
 
 Continuazione del pagamento dello stipendio in caso di maternità
 (art. 29 cpv. 1 LPers)
@@ -1908,7 +1916,7 @@ della data prevista per il parto.
 3 Se il diritto allo stipendio di cui al capoverso 1 prende fine prima che abbia preso
 
 fine il diritto all’indennità di maternità conformemente alla legge federale del
-25 settembre 195231 sulle indennità di perdita di guadagno poiché il versamento di
+25 settembre 195234 sulle indennità di perdita di guadagno poiché il versamento di
 tale indennità è stato differito, durante il periodo compreso tra la fine del diritto allo
 stipendio e la fine del diritto all’indennità è versata all’impiegata soltanto l’indennità
 di maternità.
@@ -1916,8 +1924,8 @@ di maternità.
 
 Sono fatti salvi i disciplinamenti cantonali.
 
-30
-31
+33
+34
 
 26
 
@@ -1944,7 +1952,7 @@ entrambi i genitori adottivi lavorano presso l’Amministrazione federale, il
 diritto si applica solo a uno di loro. Essi possono ripartirsi liberamente i 2 mesi di
 interruzione del lavoro.
 
-3 Sono fatti salvi i disciplinamenti cantonali.32
+3 Sono fatti salvi i disciplinamenti cantonali.35
 
 Art. 62
 
@@ -1993,7 +2001,7 @@ Tempo di lavoro
 tempo parziale essa si riduce in funzione del tasso di occupazione. Sono fatte salve
 le deroghe al disciplinamento applicabili ai quadri.
 
-32
+35
 
 Introdotto dal n. I 2 dell’O del 10 giu. 2005 concernente l’introduzione dell’indennità di
 maternità nella legislazione sul personale federale (RU 2005 2479).
@@ -2439,7 +2447,7 @@ a.
 
 che vengono occupate presso un datore di lavoro giusta l’articolo 3 LPers;
 
-b.33 che ricevono una rendita intera di invalidità o una rendita intera di vecchiaia
+b.36 che ricevono una rendita intera di invalidità o una rendita intera di vecchiaia
 di PUBLICA;
 c.
 
@@ -2456,10 +2464,10 @@ per intero l’indennità di cui ai capoversi 1 e 2.
 e non l’hanno riscattata completamente, l’indennità di partenza è utilizzata per il
 riscatto delle prestazioni complete. L’indennità di partenza non può eccedere l’equivalente del riscatto. Se un impiegato ha effettuato totalmente il riscatto ma al
 momento dell’uscita non può ancora riscuotere una rendita di vecchiaia intera, l’indennità di partenza viene utilizzata per compensare il riscatto integrale o parziale
-della riduzione della rendita.34
+della riduzione della rendita.37
 
-33
-34
+36
+37
 
 Nuovo testo giusta il n. I dell’O del 22 dic. 2004 (RU 2005 3).
 Introdotto dal n. I dell’O del 22 dic. 2004 (RU 2005 3).
@@ -2467,7 +2475,7 @@ Introdotto dal n. I dell’O del 22 dic. 2004 (RU 2005 3).
 33
 
 172.220.111.3
-Art. 7935
+Art. 7938
 
 Personale federale
 
@@ -2500,7 +2508,7 @@ di lavoro. La rendita transitoria non è finanziata dal datore di lavoro.
 
 a.
 
-allo stipendio dovuto durante la protezione dalla disdetta secondo l’articolo 336c CO36, in caso di disdetta in tempo inopportuno secondo l’articolo 14
+allo stipendio dovuto durante la protezione dalla disdetta secondo l’articolo 336c CO39, in caso di disdetta in tempo inopportuno secondo l’articolo 14
 capoverso 1 lettera c LPers;
 
 b.
@@ -2524,8 +2532,8 @@ PUBLICA, supera il guadagno determinante secondo l’articolo 33 capoverso 9.
 
 lucrativa.
 
-35
-36
+38
+39
 
 34
 
@@ -2780,19 +2788,11 @@ anche dopo la cessazione del rapporto di lavoro.
 impiegati non possono deporre in giudizio come parti, testimoni o periti giudiziari
 intorno a constatazioni attinenti ai loro compiti fatte in virtù di questi ultimi o
 nell’esercizio delle loro funzioni.
-4 È fatto salvo l’articolo 47bis delle legge del 23 marzo 196237 sui rapporti fra i Con-
+4 È fatto salvo l’articolo 47bis delle legge del 23 marzo 196240 sui rapporti fra i Con-
 
 sigli.
-Art. 95
 
-Obblighi particolari del personale impiegato all’estero
-(art. 24 cpv. 2 lett. b LPers)
-
-1 Il datore di lavoro può esigere dagli impiegati occupati all’estero di essere infor-
-
-mato se:
-
-37
+40
 
 38
 
@@ -2806,6 +2806,16 @@ sul Parlamento (RS 171.10).
 
 Ordinanza sul personale federale
 
+Art. 95
+
+172.220.111.3
+
+Obblighi particolari del personale impiegato all’estero
+(art. 24 cpv. 2 lett. b LPers)
+
+1 Il datore di lavoro può esigere dagli impiegati occupati all’estero di essere infor-
+
+mato se:
 a.
 
 fanno parte di associazioni;
@@ -2817,8 +2827,6 @@ si allontanano dallo Stato di residenza;
 c.
 
 pubblicano testi o rilasciano dichiarazioni pubbliche.
-
-172.220.111.3
 
 2 Gli impiegati non devono esercitare cariche pubbliche nel loro luogo di lavoro
 
@@ -2847,12 +2855,13 @@ d.
 
 al Corpo delle guardie di confine e al personale civile delle dogane;
 
-e.38 ai membri della squadra di vigilanza, del personale militare della sicurezza
+e.41
+
+ai membri della squadra di vigilanza, del personale militare della sicurezza
 aerea e della formazione di professionisti della sicurezza militare.
 
 Capitolo 6: Violazione degli obblighi professionali
-Art. 9739
-
+Art. 9742
 Art. 98
 
 Inchiesta disciplinare
@@ -2864,15 +2873,12 @@ la persona incaricata di svolgerla. L’inchiesta può essere affidata anche a p
 esterne all’Amministrazione federale.
 2 La procedura disciplinare di prima istanza è disciplinata dalla legge federale del
 
-20 dicembre 196840 sulla procedura amministrativa.
-3 L’inchiesta disciplinare termina automaticamente con la cessazione del rapporto di
+20 dicembre 196843 sulla procedura amministrativa.
 
-lavoro.
+41
 
-38
-
-39
-40
+42
+43
 
 Nuovo testo giusta il n. II 1 dell’O del 5 dic. 2003 concernente l’abrogazione e la
 modifica di ordinanze in relazione con la nuova regolamentazione del personale militare
@@ -2886,6 +2892,9 @@ RS 172.021
 
 Personale federale
 
+3 L’inchiesta disciplinare termina automaticamente con la cessazione del rapporto di
+
+lavoro.
 4 Se lo stesso fatto conduce a un’inchiesta disciplinare e a un procedimento penale,
 
 la decisione in merito a misure disciplinari è rinviata fino al termine del procedimento penale. In via eccezionale e per ragioni importanti la decisione in merito a
@@ -2954,9 +2963,8 @@ Responsabilità degli impiegati
 
 La responsabilità degli impiegati che hanno causato un danno alla Confederazione o
 a terzi e la procedura intesa a far valere questo danno sono determinate secondo la
-legge federale del 14 marzo 195841 sulla responsabilità.
-
-41
+legge federale del 14 marzo 195844 sulla responsabilità.
+44
 
 40
 
@@ -2977,7 +2985,7 @@ di un reato secondo il diritto penale federale o cantonale, i Dipartimenti trasm
 gli atti, con i verbali degli interrogatori, al Ministero pubblico della Confederazione.
 2 L’apertura di un procedimento penale contro gli impiegati è disciplinata dall’arti-
 
-colo 7 dell’ordinanza del 30 dicembre 195842 concernente la legge sulla responsabilità.
+colo 7 dell’ordinanza del 30 dicembre 195845 concernente la legge sulla responsabilità.
 Art. 103
 
 Sospensione dal servizio
@@ -3034,7 +3042,7 @@ pensionamento anticipato.
 nale e le sue organizzazioni in merito alla ristrutturazione e alle misure di cui al
 capoverso 2.
 
-42
+45
 
 RS 170.321
 
@@ -3190,25 +3198,16 @@ b.
 la Direzione generale delle dogane oppure i gruppi per le decisioni di prima
 istanza di organi inferiori.
 
-Art. 111
-
-Eccezioni al ricorso interno
-(art. 35 cpv. 2 LPers)
-
-Contro decisioni di prima istanza delle commissioni di ricorso e d’arbitrato può
-essere interposto ricorso presso la Commissione federale di ricorso in materia di personale. È fatto salvo l’articolo 36 capoverso 2 LPers.
+Art. 11146
 Art. 112
 
 Procedura
 (art. 36 LPers)
 
-1 La procedura dinanzi all’istanza di ricorso interna e alla Commissione federale di
+1 La procedura dinanzi all’istanza di ricorso interna è retta dalla legge federale del
 
-ricorso in materia di personale è retta dalla legge federale del 20 dicembre 196843
-sulla procedura amministrativa.
-2 La procedura di ricorso di diritto amministrativo dinanzi al Tribunale federale è
-
-retta dalla legge federale del 16 dicembre 194344 sull’organizzazione giudiziaria.
+20 dicembre 196847 sulla procedura amministrativa.48
+2 ...49
 3 Contro le decisioni di trasferimento o altre istruzioni di servizio destinate al perso-
 
 nale soggetto all’obbligo di trasferimento non è ammesso il ricorso.
@@ -3218,7 +3217,7 @@ Prescrizione
 (art. 34 LPers)
 
 I termini di prescrizione per pretese derivanti dal rapporto di lavoro sono disciplinati
-dagli articoli 127 e 128 CO45.
+dagli articoli 127 e 128 CO50.
 
 Capitolo 10: Disposizioni d’esecuzione
 Art. 114
@@ -3229,25 +3228,31 @@ Dipartimento federale degli affari esteri (DFAE)
 1 Il DFAE emana, d’intesa con il DFF, le disposizioni necessarie per l’applicazione
 
 degli articoli 81–88.
+2 Il DFAE può, d’intesa con il DFF, emanare disposizioni derogatorie per il perso-
 
-43
+nale soggetto all’obbligo di trasferimento e per il personale impiegato all’estero nei
+seguenti settori:
+46
+47
+48
+49
+50
+
 44
-45
 
-44
-
+Abrogato dal n. 1 dell’all. all’O del 7 set. 2005, con effetto dal 1° gen. 2007
+(RU 2005 4595).
 RS 172.021
-RS 173.110
+Nuovo testo giusta il n. 1 dell’all. all’O del 7 set. 2005, in vigore dal 1° gen. 2007
+(RU 2005 4595).
+Abrogato dal n. 1 dell’all. all’O del 7 set. 2005, con effetto dal 1° gen. 2007
+(RU 2005 4595).
 RS 220
 
 Ordinanza sul personale federale
 
 172.220.111.3
 
-2 Il DFAE può, d’intesa con il DFF, emanare disposizioni derogatorie per il perso-
-
-nale soggetto all’obbligo di trasferimento e per il personale impiegato all’estero nei
-seguenti settori:
 a.
 
 articoli 15–17: colloquio con il collaboratore e valutazione del personale;
@@ -3315,7 +3320,7 @@ q.
 articolo 79 capoverso 2: indennità al personale della DSC per cessazione del
 rapporto di lavoro intervenuta di comune accordo;
 
-r.46 articolo 52a: inquadramento di una funzione in una classe inferiore di stipendio.
+r.51 articolo 52a: inquadramento di una funzione in una classe inferiore di stipendio.
 3 Nel determinare le retribuzioni e altre misure a favore del personale secondo gli
 articoli 63 e 81–88 si tiene conto della situazione peculiare del personale distaccato.
 Il DFAE, d’intesa con il DFF, stabilisce nelle disposizioni d’esecuzione in quale
@@ -3331,15 +3336,7 @@ della popolazione e dello sport (DDPS)
 Il DDPS può, d’intesa con il DFF, emanare disposizioni derogatorie applicabili al
 personale militare nei settori seguenti:
 
-46
-
-Introdotta dal n. I dell’O del 22 dic. 2004 (RU 2005 3).
-
-45
-
-172.220.111.3
-
-Personale federale
+51
 
 a.
 
@@ -3356,6 +3353,14 @@ articolo 24: luogo di lavoro, mobilità e impiego all’estero;
 d.
 
 articolo 37: stipendio iniziale;
+
+Introdotta dal n. I dell’O del 22 dic. 2004 (RU 2005 3).
+
+45
+
+172.220.111.3
+
+Personale federale
 
 e.
 
@@ -3391,8 +3396,6 @@ Dipartimento federale delle finanze (DFF)
 disposizioni necessarie all’applicazione unitaria della presente ordinanza.
 2 Esso può, d’intesa con il DFI, emanare disposizioni derogatorie:
 
-46
-
 a.
 
 per il personale degli uffici doganali e del Corpo delle guardie di confine nei
@@ -3414,12 +3417,8 @@ settori seguenti:
 3. articolo 65: lavoro aggiuntivo e lavoro straordinario;
 4. articolo 72: spese.
 
-Ordinanza sul personale federale
-
-172.220.111.3
-
-Capitolo 11: Disposizioni finali47
-Art. 116a48
+Capitolo 11: Disposizioni finali52
+Art. 116a53
 
 Disposizione transitoria per gli impiegati nati prima del
 1° giugno 1948 in caso di inquadramento in una classe superiore
@@ -3429,6 +3428,19 @@ di stipendio
 1 A un impiegato nato prima del 1° giugno 1948 è versata un’indennità speciale al
 
 posto dell’inquadramento in una classe superiore di stipendio se egli:
+
+52
+53
+
+46
+
+Originario avanti art 117. Nuovo testo giusta il n. I dell’O del 22 dic. 2004 (RU 2005 3).
+Introdotto dal n. I dell’O del 22 dic. 2004 (RU 2005 3).
+
+Ordinanza sul personale federale
+
+172.220.111.3
+
 a.
 
 esercita una funzione inquadrata almeno nella classe di stipendio 31 e questa
@@ -3443,7 +3455,7 @@ assume una funzione inquadrata nelle classi di stipendio 31–38.
 livello di valutazione A della funzione precedente e l’ammontare massimo del
 livello di valutazione A della nuova funzione. All’evoluzione dell’indennità si
 applica per analogia l’articolo 39.
-Art. 116b49
+Art. 116b54
 
 Disposizioni transitorie relative alle prestazioni versate nel caso
 di disdette di rapporti di lavoro di impiegati secondo l’articolo 26
@@ -3469,24 +3481,20 @@ del rapporto di lavoro. La rendita transitoria non è finanziata dal datore di l
 
 delle finanze delle Camere federali. Essa è informata in merito ai costi secondo il
 capoverso 2.
-
-47
-48
-49
-
-Originario avanti art 117. Nuovo testo giusta il n. I dell’O del 22 dic. 2004 (RU 2005 3).
-Introdotto dal n. I dell’O del 22 dic. 2004 (RU 2005 3).
-Introdotto dal n. I dell’O del 22 dic. 2004 (RU 2005 3).
-
-47
-
-172.220.111.3
 Art. 117
-
-Personale federale
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
+54
+
+Introdotto dal n. I dell’O del 22 dic. 2004 (RU 2005 3).
+
+47
+
+172.220.111.3
+
 48
+
+Personale federale
