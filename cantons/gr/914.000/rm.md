@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "914.000"
 title: "Veterinärgesetz"
 lang: "rm"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/40393/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/40401/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7814"
 format: "pdf"
 ---
@@ -156,7 +156,7 @@ a) en general
 er als custs da gestiun dals centers chantunals da rimnada e d’auters indrizs da dismessa cun in terz.
 3 Ils custs restants van a donn e cust da las vischnancas e da las mazlarias. La regenza fa la repartiziun dals custs sin
 
-fundament dal dumber d’abitants e da metzga sco er da las quantitads da paisa.
+fundament dal dumber d’abitants e da meztga sco er da las quantitads da paisa.
 Art.
 
 10
@@ -228,9 +228,9 @@ Art.
 l’artitgel 12 cifras 1–4 vegnir reducidas adequatamain resguardond il princip dal chaschunader e da la responsabladad.
 2 Sch’il saldo dal fond chala sut dus milliuns francs, ston vegnir augmentadas las contribuziuns tenor l’artitgel 12 cifras 1–
 
-4. Sche las entradas ed ils meds avant maun n’èn betg suffizients per purtar las prestaziuns previsas en questa lescha,
+4. Sche las entradas ed ils meds avant maun n èn betg suffizients per purtar las prestaziuns previsas en questa lescha,
 sto il deficit vegnir avanzà or da meds publics generals en favur dal fond cunter epidemias d’animals. Pajaments
-anticipads al fond vegnan admess mo transitoriamain.
+anticipads al fond vegnan admess mo transitoricamain.
 Art.
 
 14
@@ -305,7 +305,7 @@ Art.
 1 Il cussegl grond è autorisà en atgna cumpetenza da fixar definitivamain mintg’onn en il preventiv ils credits per las
 
 contribuziuns dal chantun sin fundament da questa lescha sco er da las ordinaziuns executivas dal cussegl grond, sche
-questas contribuziuns n’èn anc betg fixadas en la lescha u en las ordinaziuns.
+questas contribuziuns n èn anc betg fixadas en la lescha u en las ordinaziuns.
 2 En tut ils cas, en ils quals las contribuziuns chantunalas èn premessas per las contribuziuns federalas, vala la
 
 regulaziun ch’il chantun concedia las contribuziuns ch’ins po pretender dad el tenor la legislaziun federala.
@@ -337,19 +337,18 @@ ulteriuras mesiras.
 3 Il dretg da restituziun surannescha tenor las prescripziuns dal dretg federal.
 
 Art.
+1
 
 21
 
 3. Taxas ed indemnisaziuns
 
-1 Sch’in uffizi sutordinà, ina persuna giuridica dal dretg public u in’organisaziun privata cun cumpetenzas suveranas, è
+5 L'incassament da custs sa drizza tenor las disposiziuns da la lescha davart la giurisdicziun administrativa 6 e tenor
 
-responsabel, è permess il recurs administrativ al departament cumpetent tenor la lescha chantunala davart la procedura
-en fatgs administrativs e constituziunals 5 , premess ch’i na sajan betg fixadas instanzas e proceduras spezialas da meds
-legals en questa lescha u en l’ordinaziun executiva dal cussegl grond 6 .
+l'ordinaziun che vegn relaschada sin basa da quella lescha.
 2 Il cussegl grond è autorisà da fixar disposiziuns spezialas davart taxas per las activitads da tut las autoritads e da tut ils
 
-funcziunaris ch’èn incumbensads cun l’execuziun da questa lescha sco er da las disposiziuns executivas
+funcziunaris ch èn incumbensads cun l’execuziun da questa lescha sco er da las disposiziuns executivas
 correspundentas e regla l’indemnisaziun da quellas, sch’i na ston betg vegnir applitgadas las disposiziuns generalas
 d’indemnisaziun. El po surdar a la regenza il relasch da tariffas da taxas inditgadas spezialmain e la regulaziun da
 singulas indemnisaziuns.
@@ -361,19 +360,24 @@ Art.
 Protecziun giuridica e disposiziuns penalas
 
 PROTECZIUN GIURIDICA
-22
+22 7
 
 Meds legals
 
-1 Sch’in uffizi sutordinà, ina persuna giuridica dal dretg public u in’organisaziun privata cun cumpetenzas suveranas è
+1 Sche la cumpetenza è tar in uffizi subordinà, tar ina persuna giuridica dal dretg public u tar in'organisaziun privata cun
 
-responsabel, è permess il recurs administrativ al departament cumpetent tenor la lescha chantunala davart la procedura
-en fatgs administrativs e constituziunals 7 , premess ch’i na sajan betg fixadas instanzas e proceduras spezialas da meds
-legals en questa lescha u en l’ordinaziun executiva dal cussegl grond 8 .
-2 Cunter las decisiuns e disposiziuns dals departaments pon ins far recurs en mintga cas a la dretgira administrativa
+cumpetenzas suveranas, po vegnir fatg recurs administrativ tar il departament cumpetent.
+2 Cunter decisiuns e cunter disposiziuns dal departament po vegnir fatg recurs tar la dretgira administrativa.
+3 Resalvadas restan disposiziuns dal dretg federal e chantunal davart meds legals spezials e davart proceduras.
 
-tenor la lescha chantunala davart la dretgira administrativa 9 .
-3 Reservads restan meds legals spezials ed instanzas e proceduras correspundentas tenor dretg federal.
+Art.
+
+22a 8
+
+Fatgs da contribuziun
+
+Cunter decisiuns dal departament davart contribuziuns, per las qualas i n'exista nagin dretg legal, po vegnir fatg recurs
+tar la regenza. Quella decida definitivamain.
 
 2.
 Art.
@@ -382,12 +386,12 @@ DISPOSIZIUNS PENALAS
 23
 
 1. Punibilitad
-a) violaziun da l’obligaziun da dumandar ina permissiun
+a) violaziun da l'obligaziun da dumandar ina permissiun
 
-1 Tgi ch’exercitescha u sa recumonda senza permissiun per ina da las professiuns da questa lescha u dals relaschs che
+1 Tgi che exercitescha u sa recumonda senza permissiun per ina da las professiuns da questa lescha u dals relaschs
 
-sa basan sin quella, per las qualas ins è obligà da dumandar ina permissiun, vegn chastià cun arrest u cun multa.
-2 Ils indrizs, ils apparats e las substanzas che servan a l’exercizi scumandà d’ina professiun vegnan confiscads senza
+che sa basan sin quella, per las qualas ins è obligà da dumandar ina permissiun, vegn chastià cun arrest u cun multa 9 .
+2 Indrizs, apparats e substanzas che servan a pratitgar ina professiun scumandada vegnan confiscads senza
 
 indemnisaziun.
 Art.
@@ -396,8 +400,8 @@ Art.
 
 b) ulteriuras cuntravenziuns
 
-Tgi che violescha sapientivamain u per negligenza questa lescha u relaschs che sa basan sin quella e disposiziuns dal
-chantun u da las vischnancas, vegn chastià cun arrest u cun multa.
+Tgi che violescha sapientivamain u per negligientscha questa lescha u relaschs che sa basan sin quella e disposiziuns
+dal chantun u da las vischnancas, vegn chastià cun arrest u cun multa 10 .
 Art.
 
 25
@@ -411,7 +415,7 @@ Art.
 
 c) persunas giuridicas e societads
 
-Sch’i vegn comess ina cuntravenziun cun exequir ina fatschenta d’ina persuna giuridica, d’ina societad collectiva u
+Sch’i vegn commess ina cuntravenziun cun exequir ina fatschenta d’ina persuna giuridica, d’ina societad collectiva u
 commanditara, d’ina firma singula u d’ina collectivitad senza persunalitad giuridica u cun executar fatschentas u
 servetschs per in’autra persuna, ston vegnir applitgadas las disposiziuns penalas per quella persuna, en il num da la
 quala igl è vegnì agì u avess stuì vegnir agì. Per multas e custs è responsabla solidarmain la persuna giuridica, la
@@ -436,7 +440,7 @@ Art.
 cuntravenziuns cunter tals da la vischnanca vegnan giuditgadas da quella.
 2 La cumpetenza e la procedura en il singul cas sa drizzan tenor las disposiziuns da la lescha davart la procedura
 
-penala 10 concernent la procedura penala davant autoritads administrativas.
+penala 11 concernent la procedura penala davant autoritads administrativas.
 IX.
 Art.
 
@@ -454,9 +458,9 @@ Art.
 2. Regenza
 
 1 La regenza relascha las disposiziuns executivas.
-2 Dal rest ha la regenza l’incumbensa d’executar questa lescha, sch’i n’èn betg fixadas ulteriuras cumpetenzas
+2 Dal rest ha la regenza l’incumbensa d’executar questa lescha, sch’i n èn betg fixadas ulteriuras cumpetenzas
 
-executivas en questa lescha u en l’ordinaziun executiva 11 . Il cussegl grond e la regenza pon surdar las cumpetenzas
+executivas en questa lescha u en l’ordinaziun executiva 12 . Il cussegl grond e la regenza pon surdar las cumpetenzas
 executivas per singuls champs specifics als departaments u als uffizis sutordinads a quels.
 Art.
 
@@ -475,7 +479,7 @@ Art.
 1 Il cussegl grond e la regenza pon surdar tschertas incumbensas e cumpetenzas ad organisaziuns privatas.
 2 Uschenavant ch’i vegn surdà incumbensas uffizialas ad organisaziuns privatas, han quellas la cumpetenza. En quest
 
-connex po vegnir applitgada confurm al senn la lescha da responsabladad 12 per questas organisaziuns e per las
+connex po vegnir applitgada confurm al senn la lescha da responsabladad 13 per questas organisaziuns e per las
 persunas che ageschan en lur num.
 Art.
 
@@ -486,14 +490,14 @@ Art.
 1 En il sectur da questa lescha po il chantun sa participar ad instituziuns interchantunalas sco er ad ulteriuras cunvegnas
 
 interchantunalas respectivas.
-2 El paja las contribuziuns ch’èn cumbinadas cun la commembranza.
-3 Davart la participaziun decidan las autoritads tenor l’artitgel 33 da la constituziun chantunala 13 . Sche la participaziun è
+2 El paja las contribuziuns ch èn cumbinadas cun la commembranza.
+3 Davart la participaziun decidan las autoritads tenor l’artitgel 33 da la constituziun chantunala 14 . Sche la participaziun è
 
 vegnida decidida dal pievel, decida il cussegl grond davart midadas posteriuras.
 X.
 Art.
 
-Disposiziuns finalas e transitorias
+Disposiziuns finalas e transitoricas
 34
 
 Aboliziun dal dretg vertent
@@ -502,16 +506,16 @@ Cun l’entrada en vigur da questa lescha vegnan abolids tut ils relaschs e tut 
 cuntradicziun cun questa lescha, spezialmain:
 a)
 
-lescha davart il fond chantunal cunter epidemias d’animals dals 20 d’october 1968 14 ;
+lescha davart il fond chantunal cunter epidemias d’animals dals 20 d’october 1968 15 ;
 
-lescha davart la dismessa da cadavers d’animals dals 28 da schaner 1973 15 ;
+lescha davart la dismessa da cadavers d’animals dals 28 da schaner 1973 16 ;
 
 b)
 Art.
 
 35
 
-Disposiziun transitoria
+Disposiziun transitorica
 
 Las prescripziuns abolidas restan applitgablas per tut ils fatgs succedids durant il temp da lur validitad.
 Art.
@@ -520,7 +524,7 @@ Art.
 
 Entrada en vigur
 
-Questa lescha vegn messa en vigur 16 da la regenza suenter ch’ella è vegnida acceptada dal pievel.
+Questa lescha vegn messa en vigur 17 da la regenza suenter ch’ella è vegnida acceptada dal pievel.
 annotaziun finala
 1
 
@@ -540,49 +544,56 @@ DG 914.050
 
 5
 
-DG 370.500
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3328; entrà en vigur il
+1. da schaner 2007
 
 6
 
-DG 914.050
+DG 370.100
 
 7
 
-DG 370.500
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3328; entrà en vigur il
+1. da schaner 2007
 
 8
 
-DG 914.050
+integraziun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3328; entrà en vigur
+il 1. da schaner 2007
 
 9
 
-DG 370.100
+il chasti admissibel sa drizza tenor l'art. 4 al. 1 PP, DG 350.000, (mo pli multa)
 
 10
 
-DG 350.000
+il chasti admissibel sa drizza tenor l'art. 4 al. 1 PP, DG 350.000, (mo pli multa)
 
 11
 
-DG 914.050
+DG 350.000
 
 12
 
-DG 170.050
+DG 914.050
 
 13
 
-DG 110.100
+DG 170.050
 
 14
 
-CUL 1969, 67 e CUL 1981, 803
+DG 110.100
 
 15
 
-CUL 1973, 302
+CUL 1969, 67 e CUL 1981, 803
 
 16
+
+CUL 1973, 302
+
+17
 
 messa en vigur cun il CR dals 6 da december 1994 per il 1. da schaner 1995; publitgada en il FUC dals 16 da december
 1994
