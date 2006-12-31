@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "504.100"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2001-12-18"
-source: "https://www.lexfind.ch/tolv/45540/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/45543/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8493"
 format: "pdf"
 ---
@@ -381,7 +381,7 @@ Art.
 
 18
 
-2. Zurückbe-haltung und Rückgabe
+2. Zurückbehaltung und Rückgabe
 
 1 Rezepte für Arzneimittel, die verschärft rezeptpflichtig sind oder die aufgrund eines Vermerks des Rezeptausstellers
 
@@ -396,7 +396,7 @@ Art.
 
 19
 
-3. Magistral-zubereitungen
+3. Magistralzubereitungen
 
 1 Bei Magistralzubereitungen sind über den Aussteller des Rezeptes, die darin enthaltenen Anordnungen sowie den
 
@@ -588,7 +588,7 @@ Art.
 Klinische Versuche am Menschen
 32
 
-Ethikkommission und Unterkom-missionen
+Ethikkommission und Unterkommissionen
 
 1 Klinische Versuche mit Heilmitteln am Menschen dürfen nur durchgeführt werden, wenn sie von der kantonalen
 
@@ -610,12 +610,12 @@ Vollzug
 
 Art.
 
-33
+33 6
 
 Zuständige Departemente
 
-1 Zuständiges Departement für den Veterinärbereich ist das Departement des Innern und der Volkswirtschaft.
-2 Im übrigen obliegt der Vollzug dieser Verordnung dem Justiz-, Polizei- und Sanitätsdepartement.
+1 Zuständiges Departement für den Veterinärbereich ist das Departement für Volkswirtschaft und Soziales.
+2 Für die übrigen Bereiche ist das Departement für Justiz, Sicherheit und Gesundheit zuständig.
 
 Art.
 
@@ -628,10 +628,12 @@ Befugnisse der Kontrollorgane
 jederzeit und überall unangemeldet oder nach Vereinbarung Kontrollen durchzuführen sowie Beweismittel zu erheben.
 Sie können zu diesem Zwecke Einsicht in die Geschäfts-, Betriebs-, Lager- und Praxisräume und die einschlägigen
 Unterlagen nehmen.
-2 Heilmittel, Packungen, Behälter, Bestandteile, Einrichtungen oder Anpreisungsmittel können bei Gefahr für
+2
 
-die öffentliche Gesundheit vorsorglich beschlagnahmt werden. Über die Einziehung hat das Departement ohne Verzug
-durch rekursfähige Verfügung zu entscheiden.
+7 Heilmittel, Packungen, Behälter, Bestandteile, Einrichtungen oder Anpreisungsmittel können bei Gefahr für die
+
+öffentliche Gesundheit vorsorglich beschlagnahmt werden. Über die Einziehung hat das Amt ohne Verzug durch
+beschwerdefähige Verfügung zu entscheiden.
 3 Das Departement kann den Abbruch eines Versuches mit Heilmitteln am Menschen anordnen, wenn der Versuch
 
 gegen die von der Interkantonalen Kontrollstelle anerkannten Regeln verstösst oder der Schutz der Versuchspersonen
@@ -646,16 +648,14 @@ Warenproben
 2 Erweisen sich die untersuchten Proben als nicht vorschriftsgemäss, werden die Untersuchungskosten dem Inhaber,
 
 dem Lieferanten oder dem Hersteller der Proben auferlegt.
+36 8
 
 Art.
-
-36
 
 Gebühren
 
 Für die Erteilung und Erneuerung von Bewilligungen sowie für Prüfungen, Inspektionen und andere Verrichtungen
-werden Gebühren nach der Verordnung über die Gebühren des Justiz-, Polizei- und Sanitätsdepartementes für den
-Sanitätsbereich erhoben.
+werden Gebühren nach der Verordnung über die Gebühren im Gesundheitsbereich erhoben.
 V.
 
 Schlussbestimmung
@@ -667,9 +667,9 @@ Art.
 Inkrafttreten
 
 1 Diese Verordnung tritt am 1. August 1998 in Kraft.
-2 Auf diesen Zeitpunkt werden die Verordnung über den Verkehr mit Heilmitteln vom 12. Februar 1979 6 und die
+2 Auf diesen Zeitpunkt werden die Verordnung über den Verkehr mit Heilmitteln vom 12. Februar 1979 9 und die
 
-Verordnung betreffend Einrichtung und Betrieb der tierärztlichen Privatapotheken vom 27. Juni 1952 7 aufgehoben.
+Verordnung betreffend Einrichtung und Betrieb der tierärztlichen Privatapotheken vom 27. Juni 1952 10 aufgehoben.
 Endnoten
 1
 
@@ -693,8 +693,21 @@ Fassung gemäss RB vom 18. Dezember 2001
 
 6
 
-AGS 1979, 433 und AGS 1996, 3563
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4293; am 1. Januar 2007 in Kraft getreten.
 
 7
+
+Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen an das
+Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5028; am 1. Januar 2007 in Kraft getreten.
+
+8
+
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4293; am 1. Januar 2007 in Kraft getreten.
+
+9
+
+AGS 1979, 433 und AGS 1996, 3563
+
+10
 
 aRB 1575
