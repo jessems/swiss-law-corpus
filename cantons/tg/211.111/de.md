@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "211.111"
 title: "Verordnung des Regierungsrates über das Zivilstandswesen"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/92273/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/92274/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18461"
 format: "pdf"
 ---
@@ -22,25 +22,21 @@ Zivilstandswesen 2) und ist in diesem Bereich Ausführungsvorschrift zum
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch 3).
 § 2
 Die Zivilstandsämter der Bezirke haben ihren jeweiligen Amtssitz in
-Amriswil, Arbon, Diessenhofen, Frauenfeld, Kreuzlingen, Sirnach,
-Steckborn und Weinfelden.
+Amriswil, Arbon, Diessenhofen, Frauenfeld, Kreuzlingen, Sirnach, Steckborn und Weinfelden.
+§ 3 4)
+Unter Vorbehalt von Artikel 57 der Zivilstandsverordnung (ZStV 5)) können die Gemeinden Geburten, Todesfälle, Trauungen und eingetragene
+Partnerschaften periodisch veröffentlichen.
+§ 4
+Urteile der kantonalen Gerichte, die eine Änderung des Personenstandes
+zur Folge haben, sind dem Zivilstandsamt mitzuteilen, welches seinen
+Amtssitz im Bezirk des erstinstanzlichen Gerichts hat.
 
 Zweck
 
 Amtssitz
 
-§ 3
-Unter Vorbehalt von Artikel 57 der Zivilstandsverordnung (ZStV) 4)
-können die Gemeinden Geburten, Todesfälle und Trauungen periodisch
-veröffentlichen.
-
 Veröffentlichung
 von Zivilstandsfällen
-
-§ 4
-Urteile der kantonalen Gerichte, die eine Änderung des Personenstandes
-zur Folge haben, sind dem Zivilstandsamt mitzuteilen, welches seinen
-Amtssitz im Bezirk des erstinstanzlichen Gerichts hat.
 
 Mitteilung von
 Gerichtsurteilen
@@ -48,19 +44,23 @@ Gerichtsurteilen
 1) Vom Bund genehmigt im August 2005.
 2) SR 211.112
 3) 210
-4) SR 211.112.2
+4) Fassung gemäss RRV vom 28. November 2006, vom Bund genehmigt am 3. Ja-
 
-2/2005
+nuar 2007, in Kraft gesetzt auf den 1. Januar 2007.
+
+5) SR 211.112.2
+
+1/2007
 
 1
 
 211.111
 
+Strafbestimmung
+
 Zivilstandswesen - RRV
 
 § 5
-Strafbestimmung
-
 Für die Verfolgung und Beurteilung der in der Zivilstandsverordnung 1)
 erwähnten Widerhandlungen gegen die Meldepflichten sind die ordentlichen Strafbehörden zuständig.
 
@@ -88,7 +88,8 @@ zur Prüfung einzureichen:
 1. Beurkundung einer Geburt;
 2. Beurkundung einer Kindesanerkennung;
 3. Entgegennahme einer Namenserklärung;
-4. Entgegennahme eines Gesuches um Durchführung des Ehevorbereitungsverfahrens.
+4. Entgegennahme eines Gesuches um Durchführung des Ehevorbereitungsverfahrens;
+5. 3) Entgegennahme eines Gesuches um Eintragung einer Partnerschaft.
 2
 Das Amt für Handelsregister und Zivilstandswesen kann ausländische
 Dokumente von einzelnen Staaten von der Prüfungspflicht ausnehmen.
@@ -98,10 +99,13 @@ Bei der Beurkundung eines Todesfalles können die ausländischen zivilstandsamtl
 
 1) SR 211.112.2
 2) SR 210
+3) Fassung gemäss RRV vom 28. November 2006, vom Bund genehmigt am 3. Ja-
+
+nuar 2007, in Kraft gesetzt auf den 1. Januar 2007.
 
 2
 
-2/2005
+1/2007
 
 Zivilstandswesen - RRV
 
@@ -128,9 +132,18 @@ Bezirksamt des Auffindungsortes zu benachrichtigen.
 2
 Es veranlasst umgehend die polizeilichen Ermittlungen und erstattet dem
 zuständigen Zivilstandsamt Meldung.
-§ 11
+§ 11 2)
+1
 Für die Durchführung der Trauung wird keine Gebühr erhoben, wenn der
 Bräutigam oder die Braut im betroffenen Zivilstandskreis Wohnsitz hat.
+2
+Für die Beurkundung der eingetragenen Partnerschaft wird keine Gebühr
+erhoben, wenn eine der beiden Partnerinnen oder einer der beiden Partner
+im betroffenen Zivilstandskreis Wohnsitz hat.
+§ 12
+Die vor 1876 von den Pfarrämtern geführten Zivilstandsregister bis zum
+Jahre 1800 zurück und die Zivilstandsregister, die älter als 120 Jahre sind,
+sind dem Staatsarchiv zur dauernden Aufbewahrung abzuliefern.
 
 211.111
 
@@ -144,19 +157,19 @@ Bestattungsbewilligung
 
 Findelkind
 
-Trauungsgebühr
-
-III. Archivierung
-§ 12
-Die vor 1876 von den Pfarrämtern geführten Zivilstandsregister bis zum
-Jahre 1800 zurück und die Zivilstandsregister, die älter als 120 Jahre sind,
-sind dem Staatsarchiv zur dauernden Aufbewahrung abzuliefern.
+Gebühr für
+Trauung und
+Eintragung
+Partnerschaft
 
 Register
 
 1) SR 211.112.2
+2) Fassung gemäss RRV vom 28. November 2006, vom Bund genehmigt am 3. Ja-
 
-2/2005
+nuar 2007, in Kraft gesetzt auf den 1. Januar 2007.
+
+1/2007
 
 3
 
@@ -199,4 +212,4 @@ Die Verordnung des Regierungsrates über das Zivilstandswesen vom
 Diese Verordnung tritt nach Genehmigung des Bundes auf den 1. Juli
 2005 in Kraft.
 
-2/2005
+1/2007
