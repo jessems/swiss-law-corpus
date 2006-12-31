@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "171.01"
 title: "LOI sur le Grand Conseil"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/101159/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/101162/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19728"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 LOI
 sur le Grand Conseil
 (LGC)
-du 3 février 1998 (état: 01.01.2006)
+du 3 février 1998 (état: 01.01.2007)
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
@@ -2921,7 +2921,6 @@ h.
 i.
 j.
 k.
-Art. 172
 
 L. Grand Conseil
 
@@ -2931,6 +2930,9 @@ la liste des candidats à la naturalisation et des naturalisés;
 la correspondance lue en séance;
 tout texte ou document que le Grand Conseil décide d'y faire figurer;
 les réactions de l'assemblée.
+
+Art. 172
+
 Procès-verbal
 
 1
@@ -2970,42 +2972,54 @@ et au classement des dossiers et archives.
 Il prend les dispositions utiles s'agissant des documents confidentiels.
 
 Chapitre XII
+
+Elections 9
+
+SECTION I
+
+ELECTIONS JUDICIAIRES 9
+
 Art. 175
 
-Elections judiciaires
-
-Juges cantonaux
+Juges cantonaux 9
 
 1
 
-Au début de la première année de la législature, le Grand Conseil élit pour quatre
-ans les juges cantonaux et administratifs, ainsi que leurs suppléants.
+Au début de la législature, le Grand Conseil élit pour cinq ans les juges et les juges
+suppléants du Tribunal cantonal, sur préavis de la Commission de présentation.
+1bis
+
+Le préavis de la Commission de présentation est également requis en cas de réélection d'un juge ou d'un juge suppléant du Tribunal cantonal.
+
 2
 
-L'élection se déroule au scrutin de liste et séparément pour chacun des tribunaux,
-de même que pour les juges suppléants. Elle a lieu par scrutin de réélection des juges et des juges suppléants qui se représentent, et par élection complémentaire
-pour les sièges vacants.
-3
-Il n'y a qu'un seul tour de scrutin. Le candidat qui a recueilli plus de la moitié des
-suffrages valables est élu. Celui qui n'a pas recueilli cette majorité peut être candidat à l'élection complémentaire subséquente.
+L'élection se déroule au scrutin de liste et séparément pour les juges et les juges
+suppléants. Elle a lieu par scrutin de réélection des juges et des juges suppléants
+qui se représentent, et par élection complémentaire pour les sièges vacants.
 
 171.01
 
 Parlement
+3
 
+Il n'y a qu'un seul tour de scrutin. Le candidat qui a recueilli plus de la moitié des
+suffrages valables est élu. Celui qui n'a pas recueilli cette majorité peut être candidat à l'élection complémentaire subséquente.
 Art. 176
 
-Election complémentaire 1
+Election complémentaire 1, 9
 
 1
 
-Une élection complémentaire a lieu lorsque le siège d'un juge ou d'un juge suppléant devient vacant.
+Lorsque le siège d'un juge ou d'un juge suppléant devient vacant en cours de législature, le Grand Conseil procède à une élection complémentaire sur préavis de
+la Commission de présentation.
 2
+
 Lorsque l'élection complémentaire ne porte que sur un seul siège, l'élection a lieu
 au scrutin individuel, dans les autres cas au scrutin de liste, mais toujours à la majorité absolue au premier tour, relative au second.
 3
-Dans tous les cas, l'élection a lieu séparément pour les juges cantonaux, les juges
-administratifs, et les juges suppléants.
+
+Dans tous les cas, l'élection a lieu séparément pour les juges et les juges suppléants.
+
 4
 
 Si les candidats qui obtiennent la majorité des voix sont plus nombreux qu'il n'y
@@ -3017,9 +3031,7 @@ En cas d'égalité des voix, un scrutin de ballottage a lieu; s'il ne donne pas 
 
 Exceptionnellement, lorsqu'il n'y a pas de compétition et en cas d'assentiment
 unanime de l'assemblée, l'élection peut avoir lieu à mains levées.
-Art. 177
-
-Publicité de l'élection et inscription 1
+Art. 177 1, 9
 
 1
 
@@ -3027,8 +3039,8 @@ L'élection complémentaire est annoncée par au moins une publication dans la
 Feuille des avis officiels.
 2
 
-L'inscription des candidatures est ouverte au secrétariat trente jours avant la séance au cours de laquelle a lieu l'élection et close l'avant-veille du premier jour de la
-session au cours de laquelle le scrutin a lieu (1er ou 2ème tour).
+L'inscription des candidatures est ouverte au secrétariat soixante jours avant la
+séance au cours de laquelle a lieu l'élection et close trente jours avant cette dernière.
 
 3
 
@@ -3037,9 +3049,168 @@ de plusieurs députés; ils déposent leur curriculum vitae, un extrait du casie
 
 4
 
-Les dossiers sont tenus à la disposition des députés.
+Les dossiers sont remis à la Commission de présentation, puis tenus à disposition
+des députés.
 
+SECTION II
+Art. 177a
+1
+
+ELECTION DES MEMBRES DE LA COUR DES COMPTES 9
+Membres de la Cour des comptes 9
+
+Le Grand Conseil élit pour six ans les membres de la Cour des comptes, sur préavis de la Commission de présentation.
+
+171.01
+
+L. Grand Conseil
+
+2
+
+Le préavis de la Commission de présentation est également requis en cas de réélection d'un membre de la Cour des comptes.
+
+3
+
+L'élection se déroule au scrutin séparément pour chacun des membres.
+
+4
+
+Elle a lieu par scrutin de réélection pour chaque membre qui se représente, et par
+élection complémentaire pour les sièges vacants.
+5
+
+Il n'y a qu'un seul tour de scrutin. Le candidat qui a recueilli plus de la moitié des
+suffrages valables est élu. Celui qui n'a pas recueilli cette majorité peut être candidat à l'élection complémentaire subséquente.
+Art. 177b
+1
+
+Election complémentaire 9
+
+Une élection complémentaire a lieu lorsque le siège d'un membre devient vacant.
+
+2
+
+L'élection complémentaire s'effectue sur le préavis de la Commission de présentation et conformément aux conditions posées par l'article 177a, alinéa 2.
+
+3
+
+Si les candidats qui obtiennent la majorité des voix sont plus nombreux qu'il n'y
+a de sièges vacants, les candidats en surnombre qui ont recueilli le moins de voix
+sont éliminés.
+
+4
+
+En cas d'égalité des voix, le candidat est tiré au sort.
+
+5
+
+Exceptionnellement, lorsqu'il n'y a pas de compétition et en cas d'assentiment
+unanime de l'assemblée, l'élection peut avoir lieu à mains levées.
+Art. 177c 9
+
+1
+
+L'élection est annoncée par au moins une publication dans la Feuille des avis officiels.
+
+2
+
+L'inscription des candidatures est ouverte au secrétariat soixante jours avant la
+séance au cours de laquelle a lieu l'élection et close trente jours avant cette dernière.
+3
+
+Les candidats sont tenus de s'inscrire eux-mêmes ou par l'intermédiaire d'un ou
+de plusieurs députés; ils déposent leur curriculum vitae, un extrait du casier judiciaire ainsi qu'un extrait des poursuites et actes de défauts de biens.
+
+4
+
+Les dossiers sont remis à la Commission de présentation, puis tenus à la disposition des députés.
+
+SECTION III
+Art. 177d
+1
+
+COMMISSION DE PRÉSENTATION 9
+Nomination 9
+
+La Commission de présentation est composée de neuf députés et de quatre experts
+indépendants. Les experts ne sont pas les mêmes selon qu'il s'agisse de l'élection
+des juges cantonaux ou des membres de la Cour des comptes.
+
+171.01
+
+Parlement
+2
+
+Chaque groupe politique doit y être représenté.
+
+3
+
+Elle est désignée par le Grand Conseil au début de la législature. La désignation
+des membres de la Commission de présentation se fait au scrutin de liste, à la majorité absolue au premier tour et relative au second.
+
+4
+Le Grand Conseil désigne deux catégories d'experts indépendants, avec voix consultative :
+
+a.
+
+quatre experts chargés de préaviser l'élection des juges et les juges suppléants du Tribunal cantonal;
+
+b.
+
+quatre experts chargés de préaviser l'élection des membres de la Cour des
+comptes.
+
+5
+
+Le choix des experts indépendants repose sur leurs qualifications, qui doivent être
+propres à assurer que les juges et juges suppléants du Tribunal cantonal, d'une part,
+et les membres de la Cour des comptes, d'autre part, remplissent les conditions posées par la loi.
+Art. 177e
+
+Audition des candidats 9
+a) A une élection
+
+1
+
+La Commission de présentation peut convoquer les candidats ou requérir des
+compléments d'informations, aux fins de vérifier si les conditions posées par la
+présente loi ou la loi sur la Cour des comptes A sont remplies.
+
+Art. 177f
+
+b) A une réélection 9
+
+1
+
+Au cas où la Commission de présentation envisage de donner un préavis négatif
+à une réélection, elle entend le candidat concerné.
+
+Art. 177g
+
+Préavis 9
+
+1
+
+La Commission de présentation remet son préavis motivé au Bureau du Grand
+Conseil, par l'intermédiaire de son Bureau, une semaine au plus tard avant la date
+de l'élection.
+Art. 177h
+
+1
+
+Confidentialité 9
+
+Les documents remis aux membres de la Commission de présentation, de même
+que tous documents ou renseignements dont ils ont connaissance dans le cadre de
+leur mandat, sont confidentiels et ne peuvent être communiqués, ni leur contenu
+révélé à des personnes non-membres de la commission. Demeurent réservés les
+documents ou informations nécessaires à l'élection des candidats par le Grand
+Conseil.
+
+171.01
 Art. 178 2
+
+L. Grand Conseil
 
 ...
 
@@ -3052,17 +3223,14 @@ SECTION I
 DISPOSITIONS TRANSITOIRES
 
 Art. 179
-1
 
 Fixation des indemnités
 
+1
+
 En dérogation à l'article 14, le Grand Conseil fixera les indemnités dues pour la
 première législature suivant l'entrée en vigueur de la présente loi lors de sa première session.
-
-171.01
 Art. 180
-
-L. Grand Conseil
 
 Secrétaire
 
@@ -3100,6 +3268,7 @@ Art. 184
 1
 
 Clause abrogatoire
+
 Entrée en vigueur
 
 La présente loi entre en vigueur le 21 avril 1998.
