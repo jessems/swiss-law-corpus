@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "520.110"
 title: "Verordnung über die Kantonspolizei"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/82878/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/82880/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16792"
 format: "pdf"
 ---
@@ -63,7 +63,8 @@ Die Kantonspolizei bearbeitet die zur recht- und zweckmässigen Erfüllung ihrer
 Aufgaben erforderlichen Daten. Sie ist berechtigt, Personendaten bei Dritten zu
 erheben; sie braucht keine Angaben über den Zweck und die Empfänger der
 Daten zu machen.
-SRSZ 31.1.2003
+
+SRSZ 1.2.2007
 
 1
 
@@ -186,7 +187,7 @@ Die Ausschreibung wird widerrufen, sobald der Grund entfällt.
 Eine öffentliche Fahndung mit oder ohne Bild ist zulässig, wenn der Verdacht
 besteht, dass die gesuchte Person verunfallt oder Opfer eines Verbrechens geworden ist, wenn sie sich selbst oder Dritte gefährden könnte oder wenn sie
 eines schweren Verbrechens oder Vergehens verdächtigt wird.
-SRSZ 31.1.2003
+SRSZ 1.2.2007
 
 3
 
@@ -200,6 +201,8 @@ elterlichen Sorge oder der behördlichen Aufsicht entzogen haben oder von einem
 ihnen zugewiesenen Pflegeplatz entwichen sind, dem Elternteil, welcher die
 elterliche Sorge inne hat, oder der zuständigen Behörde zuzuführen.
 § 14
+
+4
 
 Erkennungsdienstliche Massnahmen
 
@@ -215,8 +218,9 @@ e) Messungen und Handschriftenproben.
 Die Kantonspolizei kann solche Massnahmen vornehmen:
 a) wenn die Feststellung der Identität auf andere Weise nicht oder nur unter
 erheblichen Schwierigkeiten möglich ist;
-b) an Personen, die zu einer Zuchthaus- oder unbedingten Gefängnisstrafe
-verurteilt sind oder gegen die eine freiheitsentziehende, sichernde Massnahme gemäss Strafgesetzbuch verhängt worden ist;
+b) an Personen, die zu einer unbedingten Freiheitsstrafe verurteilt sind oder
+gegen die eine freiheitsentziehende Massnahme gemäss Strafgesetzbuch
+verhängt worden ist;
 c) an Personen, die wegen des Verdachts eines Verbrechens oder Vergehens
 festgenommen oder verhaftet werden;
 d) an Personen, die sich in Auslieferungshaft befinden, gerichtlich oder administrativ des Landes verwiesen sind oder gegen die eine Einreisesperre besteht;
@@ -249,9 +253,7 @@ die eigene Person ausschliesst und die Durchsuchung zu ihrem Schutz erforderlich
 4
 
 520.110
-f)
-
-dies durch eine richterliche Behörde oder durch die Fremdenpolizei angeordnet worden ist.
+f) dies durch eine richterliche Behörde oder durch die Fremdenpolizei angeordnet worden ist.
 2
 Die Entkleidung der betroffenen Person ist nur soweit zulässig, als dies für die
 Durchsuchung erforderlich ist.
@@ -278,7 +280,7 @@ ein Vertreter beigezogen werden. Ist Gefahr im Verzug, kann die Kantonspolizei
 die Durchsuchung unverzüglich, auch ohne Anwesenheit Dritter, vornehmen.
 § 17
 
-4
+5
 
 Polizeigewahrsam
 
@@ -291,7 +293,8 @@ b) sie wegen ihres Zustandes oder Verhaltens öffentliches Ärgernis erregen ode
 die Sicherheit und Ordnung gefährden;
 c) dies zur Verhinderung der unmittelbar bevorstehenden Begehung einer Straftat oder zur Verhinderung der Fortsetzung einer Straftat erforderlich ist;
 d) dies zur Sicherstellung des Vollzugs einer durch die zuständige Instanz
-angeordneten Wegweisung, Ausweisung, Landesverweisung oder Auslieferung erforderlich ist.
+angeordneten Wegweisung, Ausweisung, Landesverweisung oder Auslieferung
+erforderlich ist.
 2
 Die in Gewahrsam genommene Person ist über den Grund dieser Massnahme in
 Kenntnis zu setzen, sobald sie ansprechbar ist.
@@ -309,8 +312,7 @@ Fesselung
 
 Die Fesselung von Personen ist zulässig, wenn die Gefahr besteht, dass sie:
 a) Menschen angreifen, Widerstand leisten oder Sachen beschädigen könnten;
-
-SRSZ 31.1.2003
+SRSZ 1.2.2007
 
 5
 
@@ -413,7 +415,6 @@ Verwaltungsgebühren
 
 Für Einsätze der Polizei werden Verwaltungsgebühren erhoben, wenn dieser
 oder ein anderer Erlass es ausdrücklich vorsieht.
-2
 Sie werden verlangt:
 a) von Veranstaltern kommerzieller Anlässe wie Ausstellungen, Sportveranstaltungen oder kulturellen Veranstaltungen, die einen aufwendigen Ordnungsoder Verkehrsdienst erforderlich machen;
 b) von Verursachern ausserordentlicher Aufwendungen, die bei einem anderen
@@ -423,6 +424,8 @@ ist;
 c) wenn gegen den Verursacher wegen einer strafbaren Handlung ermittelt wird.
 3
 Der Regierungsrat legt die Gebühren in einem Gebührentarif fest.
+2
+
 § 26
 
 Schadenersatz bei Hilfeleistung Dritter
@@ -432,7 +435,7 @@ Schadenersatz bei Hilfeleistung Dritter
 Personen, die den Polizeiorganen bei der Erfüllung ihrer Aufgaben Hilfe geleistet haben, wird der Schaden, den sie in Ausübung dieser Tätigkeiten erlitten
 haben, ersetzt.
 
-SRSZ 31.1.2003
+SRSZ 1.2.2007
 
 7
 
@@ -482,7 +485,7 @@ Der Regierungsrat wird mit dem Vollzug beauftragt.
 Aufhebung eines Erlasses
 
 Mit dem Inkrafttreten dieser Verordnung wird die Verordnung betreffend das
-5
+6
 Polizeikorps vom 1. März 1963 aufgehoben.
 § 32
 1
@@ -494,7 +497,7 @@ Kantonsverfassung unterstellt.
 2
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-6
+7
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
 8
@@ -502,19 +505,23 @@ Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 520.110
 1
 
-GS19-572 mit Änderung vom 16. Oktober 2002 (Strafrechtspflegeerlasse, Abl 2002 1756)
+GS 19-572 mit Änderungen vom 16. Oktober 2002 (Strafrechtspflegeerlasse, GS 20-296) und
+vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61h).
+2
 SRSZ 100.000.
 3
 SRSZ 140.410.
 4
-Abs. 3 in der Fassung vom 16. Oktober 2002.
+Abs. 2 Bst. b in der Fassung vom 15. Februar 2006.
 5
-GS 14-720.
+Abs. 3 in der Fassung vom 16. Oktober 2002.
 6
-In Kraft getreten am 1. Januar 2001 (Abl 2001 14); Änderung vom 16. Oktober 2002 am
-1. Januar 2003 (Abl 2002 2059).
-2
+GS 14-720.
+7
+In Kraft getreten am 1. Januar 2001 (Abl 2001 14); Änderungen vom 16. Oktober 2002 am
+1. Januar 2003 (Abl 2002 2059) und vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006
+2090).
 
-SRSZ 31.1.2003
+SRSZ 1.2.2007
 
 9
