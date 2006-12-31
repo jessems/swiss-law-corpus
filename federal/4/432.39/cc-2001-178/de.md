@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/178"
 title: "Verordnung vom 11. April 2001 über die Gebühren des Schweizerischen Landesmuseums (Gebührenverordnung SLM, GebV-SLM)"
 short: "GebV-SLM"
 lang: "de"
-version: "2001-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/178/20010501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-178-20010501-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/178/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-178-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Gebühren des Schweizerischen Landesmuseums
 (Gebührenverordnung SLM, GebV-SLM)
-vom 11. April 2001 (Stand am 15. Mai 2001)
+vom 11. April 2001 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 4 des Bundesgesetzes vom 4. Oktober 19741
@@ -43,8 +43,12 @@ Gebührenfreiheit
 1 Behörden des Bundes und - im Falle des Gegenrechts - der Kantone und Gemein-
 
 den sowie andere Träger von öffentlichen Aufgaben müssen keine Gebühren bezahlen, wenn sie die Dienstleistung für sich selbst in Anspruch nehmen.
-2 Ebenfalls keine Gebühr bezahlen müssen ausländische öffentliche und private Institutionen mit einer Zielsetzung, die mit derjenigen des Landesmuseums vergleichbar ist. Vorbehalten bleiben abweichende Bestimmungen von Vereinbarungen über
-die internationale Zusammenarbeit.
+2 Ebenfalls
+
+keine Gebühr bezahlen müssen ausländische öffentliche und private
+Institutionen mit einer Zielsetzung, die mit derjenigen des Landesmuseums vergleichbar ist. Vorbehalten bleiben abweichende Bestimmungen von Vereinbarungen
+über die internationale Zusammenarbeit.
+
 3 Wer von der Gebührenpflicht befreit ist, kann zum Ersatz der Auslagen verpflich-
 
 tet werden.
@@ -77,9 +81,10 @@ Art. 5
 
 Gebühren nach Aufwand
 
-1 Für folgende Dienstleistungen werden die Gebühren nach Aufwand gemäss An-
+1 Für
 
-hang 2 bemessen:
+folgende Dienstleistungen werden die Gebühren nach Aufwand gemäss
+Anhang 2 bemessen:
 a.
 
 Auskünfte, Beratungen und Expertisen;
@@ -102,7 +107,8 @@ Beratung über Restaurierung, Konservierung und Aufbewahrung von Objekten sowie 
 
 f.
 
-Labor- und Werkstättenarbeiten, soweit diese nicht von anderen Tarifen erfasst worden sind;
+Labor- und Werkstättenarbeiten, soweit diese nicht von anderen Tarifen
+erfasst worden sind;
 
 g.
 
@@ -151,7 +157,8 @@ a.
 
 2
 
-Honorare nach der Verordnung vom 12. Dezember 19962 über die Taggelder und Vergütungen der Mitglieder ausserparlamentarischer Kommissionen;
+Honorare nach der Verordnung vom 12. Dezember 19962 über die Taggelder
+und Vergütungen der Mitglieder ausserparlamentarischer Kommissionen;
 
 SR 172.311
 
@@ -161,7 +168,9 @@ Gebührenverordnung SLM
 
 b.
 
-Kosten, die durch Beweiserhebung, wissenschaftliche Untersuchungen, besondere Prüfungen oder für die Beschaffung von Unterlagen verursacht werden;
+Kosten, die durch Beweiserhebung, wissenschaftliche Untersuchungen,
+besondere Prüfungen oder für die Beschaffung von Unterlagen verursacht
+werden;
 
 c.
 
@@ -212,7 +221,8 @@ Aktivitäten die Ziele und Aufgaben des Landesmuseums oder anderer Institutionen
 des Bundes unterstützen, können freier oder reduzierter Eintritt und andere Vergünstigungen gewährt werden.
 3 Neben den Vergünstigungen für Kinder, Jugendliche und Familien, für in Ausbil-
 
-dung stehende Personen, für Militär sowie für IV- und EL-Bezügerinnen und Bezüger wird bestimmten Besuchenden oder Gruppen von Besuchenden einen Gebührenerlass gewährt, wenn für den Besuch Motive wie fachliche Aus- und Weiterbildung oder andere triftige Gründe massgebend sind.
+dung stehende Personen, für Militär sowie für IV- und EL-Bezügerinnen und Bezüger wird bestimmten Besuchenden oder Gruppen von Besuchenden einen Gebührenerlass gewährt, wenn für den Besuch Motive wie fachliche Aus- und Weiterbildung
+oder andere triftige Gründe massgebend sind.
 4 Falls
 
 mit einer Institution ein Sponsoringvertrag abgeschossen wird, kann das
@@ -243,9 +253,9 @@ oder internationalen Institutionen realisiert werden (Anhang 1).
 
 Archive, Bibliotheken, Museen
 
-2 Werden Arbeiten bei Dritten in Auftrag gegeben, so kann das Landesmuseum zusätzlich zu den Auslagen nach Artikel 6 einen Verwaltungszuschlag von 20 Prozent
-in Rechnung stellen.
+2 Werden Arbeiten bei Dritten in Auftrag gegeben, so kann das Landesmuseum
 
+zusätzlich zu den Auslagen nach Artikel 6 einen Verwaltungszuschlag von 20 Prozent in Rechnung stellen.
 Art. 9
 
 Voranschlag
@@ -256,23 +266,20 @@ Art. 10
 
 Vorschuss
 
-1 Das Landesmuseum kann von der gebührenpflichtigen Person in begründeten Fäl-
+1 Das
 
-len einen angemessenen Vorschuss verlangen, insbesondere wenn diese mit Zahlungen im Rückstand ist oder Wohnsitz im Ausland hat.
+Landesmuseum kann von der gebührenpflichtigen Person in begründeten
+Fällen einen angemessenen Vorschuss verlangen, insbesondere wenn diese mit
+Zahlungen im Rückstand ist oder Wohnsitz im Ausland hat.
+
 2 Beansprucht das Erbringen der Dienstleistungen längere Zeit, können vor Verfü-
 
 gung der Gebühr Vorschüsse verlangt werden.
-Art. 11
+Art. 113
 
-Verfügung; Rechtsmittel
+Verfügung
 
-1 Das
-
-Landesmuseum verfügt die Gebühren unmittelbar nach Erbringung der
-Dienstleistung.
-2 Gegen die Verfügung kann innert 30 Tagen Beschwerde beim Eidgenössischen
-
-Departement des Innern erhoben werden. Die Bestimmungen der Bundesverwaltungsrechtspflege sind anwendbar.
+Das Landesmuseum verfügt die Gebühren unmittelbar nach Erbringung der Dienstleistung.
 Art. 12
 
 Fälligkeit
@@ -287,9 +294,10 @@ b.
 
 im Fall der Anfechtung mit der Rechtskraft des Beschwerdeentscheids.
 
-2 Nach Ablauf von 30 Tagen wird unter Ansetzung einer 10tägigen Nachfrist ge-
+2 Nach
 
-mahnt. Eine allfällig zweite Mahnung beträgt 20 Franken.
+Ablauf von 30 Tagen wird unter Ansetzung einer 10tägigen Nachfrist
+gemahnt. Eine allfällig zweite Mahnung beträgt 20 Franken.
 Art. 13
 
 Inkasso
@@ -305,7 +313,12 @@ Verjährung
 
 Gebührenforderung bei den Pflichtigen geltend gemacht wird.
 
+3
+
 4
+
+Fassung gemäss Ziff. II 31 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
 
 Gebührenverordnung SLM
 
@@ -316,14 +329,15 @@ Art. 15
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 17. März 19863 über die Gebühren des Schweizerischen Landesmuseums wird aufgehoben.
+Die Verordnung vom 17. März 19864 über die Gebühren des Schweizerischen
+Landesmuseums wird aufgehoben.
 Art. 16
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2001 in Kraft.
 
-3
+4
 
 [AS 1986 570, 1995 153 Anhang 1 Ziff. 4]
 
@@ -373,10 +387,10 @@ Verband der Museen der Schweiz (VMS)
 
 Conseil International des Musées (ICOM)
 
+Franken
+
 Dauerausstellung
 Erwachsene
-
-Franken
 
 5.–
 
@@ -425,10 +439,11 @@ Gebührenverordnung SLM
 
 2. Führungen
 ca. 25 Personen
-Die Gebühr für Führungen beträgt:
-Je eingesetzte FührerIn und Stunde
 
 Franken
+
+Die Gebühr für Führungen beträgt:
+Je eingesetzte FührerIn und Stunde
 
 Private
 
@@ -484,10 +499,9 @@ Verband der Museen der Schweiz (VMS)
 
 Conseil International des Musées (ICOM)
 
-Dauerausstellung
-
 Franken
 
+Dauerausstellung
 Erwachsene
 
 5.–
@@ -566,10 +580,9 @@ Verband der Museen der Schweiz (VMS)
 Conseil International des Musées (ICOM)
 
 Dauerausstellung
+Erwachsene
 
 Franken
-
-Erwachsene
 
 8.–
 
@@ -597,12 +610,17 @@ Gruppen über 15 Personen
 Im Einzelfall kann das Landesmuseum für Sonderausstellungen, die in Zusammenarbeit mit anderen Institutionen erfolgen, die Eintrittspreise für Sonderausstellungen
 und für einen kombinierten Besuch um bis zu 50 % erhöhen.
 Der jeweils gültige Tarif wird angeschlagen.
+
+8
+
+432.39
+
+Gebührenverordnung SLM
+
 2. Führungen
 ca. 25 Personen
 Die Gebühr für Führungen beträgt:
 Je eingesetzte FührerIn und Stunde
-
-8
 
 Private
 
@@ -611,10 +629,6 @@ Private
 Schulen
 
 60.–
-
-432.39
-
-Gebührenverordnung SLM
 
 Nur die Eintrittsgebühr nach Ziff. 1 bezahlen:
 a.
@@ -662,10 +676,9 @@ Verband der Museen der Schweiz (VMS)
 Conseil International des Musées (ICOM)
 
 Dauerausstellung
+Erwachsene
 
 Franken
-
-Erwachsene
 
 5.–
 
@@ -702,20 +715,20 @@ AHV-, IV-, Militär-, Schüler- und Studentenausweise
 Gruppen über 10 Personen
 
 6.–
-
-Im Einzelfall kann das Landesmuseum bei Sonderausstellungen, die in Zusammenarbeit mit anderen Institutionen durchgeführt werden, die Eintrittspreise für Sonderaustellungen und für einen kombinierten Besuch um bis zu 50 % erhöhen.
-Der jeweils gültige Tarif wird angeschlagen.
-
 9
 
 432.39
 
 Archive, Bibliotheken, Museen
 
+Im Einzelfall kann das Landesmuseum bei Sonderausstellungen, die in Zusammenarbeit mit anderen Institutionen durchgeführt werden, die Eintrittspreise für Sonderaustellungen und für einen kombinierten Besuch um bis zu 50 % erhöhen.
+Der jeweils gültige Tarif wird angeschlagen.
 2. Führungen
 ca. 25 Personen
 Die Gebühr für Führungen beträgt:
 Je eingesetzte FührerIn und Stunde
+
+Franken
 
 Private
 
@@ -767,10 +780,9 @@ Verband der Museen der Schweiz (VMS)
 Conseil International des Musées (ICOM)
 
 Dauerausstellung
+Erwachsene
 
 Franken
-
-Erwachsene
 
 7.–
 
@@ -786,6 +798,8 @@ Gruppen über 15 Personen (ohne Führung)
 Die Gebühr für Führungen beträgt:
 Je eingesetzte FührerIn und Stunde:
 
+10
+
 Private
 
 130.–
@@ -794,10 +808,11 @@ Schulen
 
 75.–
 
+432.39
+
+Gebührenverordnung SLM
+
 Nur die Eintrittsgebühr nach Ziff. 1 bezahlen:
-
-10
-
 a.
 
 militärische Schulen und Kurse
@@ -805,10 +820,6 @@ militärische Schulen und Kurse
 b.
 
 Private, wenn die Führung vom Stammpersonal durchgeführt wird
-
-432.39
-
-Gebührenverordnung SLM
 
 VI. Forum der Schweizer Geschichte, Schwyz
 1. Eintritte in Dauer- und Sonderausstellungen
@@ -842,10 +853,9 @@ Verband der Museen der Schweiz (VMS)
 
 Conseil International des Musées (ICOM)
 
-Dauer- und Sonderausstellung kombiniert
-
 Franken
 
+Dauer- und Sonderausstellung kombiniert
 Erwachsene
 
 5.–
@@ -865,6 +875,9 @@ Der jeweils gültige Tarif wird angeschlagen.
 ca. 25 Personen
 Die Gebühr für Führungen beträgt:
 Je eingesetzte FührerIn und Stunde
+
+Franken
+
 Private oder Lehrpersonen
 
 130.–
@@ -882,7 +895,6 @@ Zuschlag
 
 50.–
 30.–
-
 11
 
 432.39
@@ -921,10 +933,9 @@ Verband der Museen der Schweiz (VMS)
 
 Conseil International des Musées (ICOM)
 
-Dauerausstellung
-
 Franken
 
+Dauerausstellung
 Kinder
 
 5.–
@@ -946,6 +957,8 @@ Gruppen über 15 Personen (ohne Führung)
 ca. 25 Personen
 Die Gebühr für Führungen beträgt:
 Je eingesetzte FührerIn und Stunde:
+
+Franken
 
 Private
 
@@ -975,10 +988,9 @@ Gebührenverordnung SLM
 Anhang 2
 
 B. Gebühren nach Aufwand
-I. Inanspruchnahme von Personal
-
 Franken
 
+I. Inanspruchnahme von Personal
 1.
 
 Hausdienst/Sicherheit/Reinigung
@@ -1047,10 +1059,10 @@ jede weitere Seite pro Kopie
 Für alle Fotoaufträge an das Bildarchiv des Landesmuseums wird eine Grundgebühr
 von 20 Franken erhoben, welche zu den Gebühren für die konkrete Dienstleistung in
 Rechnung gestellt wird.
+Franken
+
 2.1. Fachvergrösserungen
 Abzüge s/w (Blattkopien)
-
-Franken
 
 9 x 13 cm
 
@@ -1067,11 +1079,6 @@ Franken
 20 x 25 cm
 
 25.–
-
-30 x 40 cm
-
-40.–
-
 13
 
 432.39
@@ -1080,7 +1087,10 @@ Archive, Bibliotheken, Museen
 
 Franken
 
+30 x 40 cm
 Abzüge color (Blattkopien)
+
+40.–
 
 9 x 13 cm
 
@@ -1120,10 +1130,9 @@ nach besonderer Vereinbarung
 
 Für Verwendung im Umfeld von Wissenschaft und Lehre gelten Reduktionen von
 bis zu 50 %.
-3. Ausleihe von Diapositiven
-
 Franken
 
+3. Ausleihe von Diapositiven
 Diapositive (24 x 36 mm) für Vorträge
 
 5.–
@@ -1149,10 +1158,16 @@ Aufnahmen, bei Neuaufnahmen (Scan bzw. Mastering) die Laborkosten. Die Kosten
 für die entsprechenden Datenträger werden zusätzlich verrechnet. Für spezielle
 Bildträger – wie Kodak Foto-CD – werden z. B. die offiziellen Masteringgebühren
 weiterverrechnet.
-Pictoprint ab digitalen Daten:
+
+14
+
+432.39
+
+Gebührenverordnung SLM
 
 Franken
 
+Pictoprint ab digitalen Daten:
 – A4
 
 30.–
@@ -1161,16 +1176,7 @@ Franken
 
 40.–
 
-14
-
-432.39
-
-Gebührenverordnung SLM
-
-Photo - CD
-
-Franken
-
+Photo – CD
 – Photo – CD Amateur
 
 30.–
