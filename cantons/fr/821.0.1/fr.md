@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.1"
 title: "Gesundheitsgesetz"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/21860/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/21863/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4991"
 format: "pdf"
 ---
@@ -40,7 +40,6 @@ e) l’exploitation des institutions de santé ;
 f) le contrôle et la mise dans le commerce des agents thérapeutiques ;
 g) les mesures de police sanitaire ;
 h) la surveillance des activités dans le domaine de la santé.
-
 1
 
 Santé – L
@@ -127,9 +126,9 @@ prestations, des tâches d’exécution de la présente loi à des organismes
 publics ou privés, son pouvoir de décision étant réservé.
 3
 
-Santé – L
-
 821.0.1
+
+Santé – L
 
 2 Le mandat de prestations précise les tâches d’exécution déléguées, leur
 
@@ -159,14 +158,18 @@ législations fédérale et cantonale.
 2 Il ou elle conseille la Direction en matière de soins ainsi que de
 promotion, de prévention et de protection de la santé.
 Art. 11
+
 Pharmacien-ne cantonal-e
+
 1 Le pharmacien ou la pharmacienne cantonal-e est responsable du contrôle
+
 des agents thérapeutiques et de leur mise dans le commerce ainsi que de la
 surveillance des pharmacies et des drogueries. Il ou elle exerce également,
 sous réserve des compétences du ou de la médecin cantonal-e, le contrôle
 des stupéfiants et exécute toutes les tâches qui lui sont attribuées par les
 législations fédérale et cantonale.
 2 Il ou elle conseille la Direction en la matière.
+
 Art. 12
 Chimiste cantonal-e
 1 Le ou la chimiste cantonal-e dirige le Laboratoire cantonal. Il ou elle est
@@ -264,9 +267,9 @@ attribuées aux communes.
 
 6
 
-Santé – L
-
 821.0.1
+
+Santé – L
 
 Art. 19
 Commune
@@ -290,8 +293,11 @@ promotion de la santé et de prévention.
 3 La réalisation et l’exécution de la planification sanitaire cantonale sont
 fixées dans des dispositions légales spécifiques.
 Art. 21
+
 Statistiques et autres moyens de mesures
+
 1 La Direction règle, conformément aux normes reconnues en la matière,
+
 l’établissement, l’analyse et la publication des statistiques et des autres
 moyens de mesures nécessaires à la réalisation et à l’évaluation de la
 planification sanitaire cantonale.
@@ -339,7 +345,7 @@ maladies et des accidents. Elle comprend également les mesures destinées
 à en atténuer les conséquences.
 Art. 26
 Mesures et projets de promotion de la santé et de prévention
-1 Les mesures de promotion de la santé et de prévention concernent
+Les mesures de promotion de la santé et de prévention concernent
 notamment :
 a) l’information et l’éducation de la population sur la santé et ses facteurs
 d’influence, ainsi que sur les problèmes de santé, notamment dans le
@@ -349,12 +355,13 @@ hygiène de vie ;
 b) l’aide et le conseil des personnes ou des groupes de personnes
 directement concernés par un problème de santé ;
 c) le dépistage précoce des problèmes de santé ;
+1
 
 8
 
-Santé – L
-
 821.0.1
+
+Santé – L
 
 d) le traitement préventif ou précoce des problèmes de santé ;
 e) la recherche épidémiologique ;
@@ -375,7 +382,7 @@ de la santé et de prévention et s’assure du contrôle de leur qualité ; ell
 encourage la recherche en la matière.
 Art. 28
 Financement
-1 Le Conseil d’Etat prévoit au budget les ressources nécessaires pour
+Conseil d’Etat prévoit au budget les ressources nécessaires pour
 élaborer, subventionner, évaluer et contrôler le plan cantonal et les projets
 de promotion de la santé et de prévention.
 2 Il peut élaborer ou subventionner des projets qui correspondent aux
@@ -384,11 +391,16 @@ prévention. De la même manière, il peut subventionner des institutions de
 santé dans ce domaine.
 3 Le Conseil d’Etat fixe les critères et les modalités de subventionnement
 de ces projets et de ces institutions.
+1 Le
+
 SECTION 2
 Principaux domaines et tâches de l’Etat
 Art. 29
+
 Encadrement parental et infantile
+
 1 L’Etat encourage les mesures d’encadrement parental et infantile visant à
+
 permettre à chaque enfant de naître et de se développer dans les meilleures
 conditions de santé possible.
 2 Il soutient en particulier les mesures d’aide et de conseils aux futurs
@@ -457,11 +469,13 @@ santé qui réalisent ces projets dans le cadre de la politique cantonale de
 promotion de la santé et de prévention.
 Art. 35
 b) Publicité
-1 La publicité pour les boissons alcooliques, les produits du tabac, les
+publicité pour les boissons alcooliques, les produits du tabac, les
 médicaments et les autres substances nuisibles à la santé est interdite dans
 les institutions d’enseignement et de santé et dans leurs proximités
 immédiates.
 2 Les règlements communaux peuvent prévoir la même mesure.
+1 La
+
 Art. 36
 
 Hygiène, médecine et sécurité au travail et prévention des
@@ -756,9 +770,9 @@ durée de conservation de son dossier à des fins de recherche.
 
 17
 
-Santé – L
-
 821.0.1
+
+Santé – L
 
 2 Le ou la professionnel-le de la santé qui cesse ou interrompt son activité
 
@@ -769,8 +783,11 @@ désigné-e.
 placés sous la responsabilité de la Commission de surveillance des
 professions de la santé et des droits des patients et patientes.
 Art. 60
+
 Consultation du dossier
+
 1 Le patient ou la patiente a le droit de consulter son dossier et de s’en faire
+
 expliquer la signification. Il ou elle peut s’en faire remettre gratuitement
 les pièces, en original ou en copie, ou les faire transmettre au ou à la
 professionnel-le de la santé de son choix.
@@ -779,9 +796,9 @@ la santé exclusivement pour son usage personnel, ni aux données
 concernant des tiers couvertes par le secret professionnel.
 3 Si le ou la professionnel-le de la santé a des raisons de craindre que la
 consultation du dossier ne puisse avoir de graves conséquences pour le
-patient ou la patiente, il ou elle peut demander que la consultation n’ait lieu
-qu’en sa présence ou celle d’un ou d’une autre professionnel-le désigné-e
-par le patient ou la patiente.
+patient ou la patiente, il ou elle peut demander que la consultation n’ait
+lieu qu’en sa présence ou celle d’un ou d’une autre professionnel-le
+désigné-e par le patient ou la patiente.
 SECTION 4
 Mesures médicales spéciales
 1. Prélèvement et transplantation d’organes et de tissus
@@ -938,9 +955,9 @@ ayant obtenu l’avis favorable de la commission d’éthique de la
 recherche pour que, chaque fois que cela est possible, le consentement
 21
 
-Santé – L
-
 821.0.1
+
+Santé – L
 
 des représentants légaux des sujets mineurs ou interdits soit recueilli et
 que la volonté des sujets de recherche soit établie, notamment en
@@ -969,8 +986,11 @@ particulier le détail de leur compétence, leur composition, la procédure de
 désignation de leurs membres, leur mode de fonctionnement, leur
 financement et la procédure de surveillance dont elles font l’objet.
 Art. 70
+
 Formation des professionnels de la santé
+
 1 La participation des patients et patientes à la formation des professionnels
+
 de la santé requiert leur consentement ou l’accord de leur représentant
 légal, la volonté des patients et patientes devant toujours être respectée.
 2 Un patient ou une patiente a le droit de refuser de participer à une activité
@@ -983,9 +1003,9 @@ respect de la dignité et de la sphère privée des patients et patientes.
 
 22
 
-Santé – L
-
 821.0.1
+
+Santé – L
 
 3. Autres mesures
 Art. 71
@@ -1000,8 +1020,11 @@ d’informer la patiente sur ses droits et ses devoirs ainsi que sur l’assista
 offerte par les institutions sociales pendant la grossesse et après la
 naissance.
 Art. 72
+
 Stérilisation
+
 1 La stérilisation ne peut être pratiquée qu’à la demande de la personne
+
 majeure intéressée, moyennant son consentement libre et éclairé donné par
 écrit et, le cas échéant, celui de son représentant légal.
 2 A titre exceptionnel, la stérilisation d’une personne majeure durablement
@@ -1011,8 +1034,8 @@ b) la survenance d’une grossesse est vraisemblable ;
 c) une grossesse présente un danger grave pour la santé de la personne
 concernée ou celle-ci n’est absolument pas en mesure d’assumer ses
 obligations parentales ;
-d) d’autres méthodes contraceptives n’entrent pas en ligne de compte pour
-des raisons médicales ;
+d) d’autres méthodes contraceptives n’entrent pas en ligne de compte
+pour des raisons médicales ;
 e) son représentant légal a donné son accord écrit ;
 f) la Commission de surveillance des professions de la santé et des droits
 des patients et patientes a donné son accord pris à la majorité des deux
@@ -1025,9 +1048,9 @@ d’urgence étant réservés.
 
 23
 
-Santé – L
-
 821.0.1
+
+Santé – L
 
 Art. 73
 Constatation de la mort et sépulture
@@ -1047,8 +1070,11 @@ législation sur l’aide sociale sont pris en charge par sa commune de
 domicile ou, à défaut de pouvoir déterminer la commune de domicile, par
 la commune du lieu de décès.
 Art. 74
+
 Autopsie
+
 1 Une autopsie ne peut être pratiquée que si la personne décédée ou ses
+
 proches y ont expressément consenti, la volonté de la personne décédée
 devant toujours être respectée.
 2 Les proches peuvent obtenir les résultats de l’autopsie, sauf si la personne
@@ -1109,9 +1135,9 @@ Direction de régler le détail de cette matière.
 
 25
 
-Santé – L
-
 821.0.1
+
+Santé – L
 
 Art. 78
 Titre de spécialiste
@@ -1130,8 +1156,11 @@ autre que médicale n’est pas soumise à une telle autorisation. Elle n’a
 toutefois le droit de pratiquer sa profession que si elle remplit toutes les
 autres exigences de la présente loi.
 Art. 80
+
 Autorisation de pratique
+
 1 L’autorisation de pratique est délivrée au ou à la professionnel-le de la
+
 santé qui :
 a) possède le diplôme ou le titre requis en fonction de la profession ou un
 titre équivalent reconnu par la Direction ;
@@ -1192,7 +1221,6 @@ Compétences et responsabilité
 1 Une personne qui pratique une profession de la santé ne peut fournir que
 les soins pour lesquels elle a la formation et l’expérience nécessaires. Elle
 doit s’abstenir de tout acte superflu ou inapproprié, même sur requête d’un
-
 27
 
 Santé – L
@@ -1265,8 +1293,8 @@ fonction de la profession et de la catégorie d’institutions de santé,
 notamment les heures d’ouverture, les spécialisations reconnues,
 l’autorisation de pratique ou la cessation d’activité, le changement de lieu
 de travail ou une assez longue absence ou une fermeture. Elle peut
-déléguer cette compétence à la Commission de surveillance des professions
-de la santé et des droits des patients et patientes.
+déléguer cette compétence à la Commission de surveillance des
+professions de la santé et des droits des patients et patientes.
 Art. 92
 
 Lieux de pratique
@@ -1279,10 +1307,12 @@ cabinet, dans une officine, dans une institution de santé ou au chevet du
 patient ou de la patiente, les cas d’urgence étant réservés.
 Art. 93
 b) Cabinets de groupe
-1 Par cabinet de groupe, on entend la pratique indépendante, mais en
+cabinet de groupe, on entend la pratique indépendante, mais en
 commun, d’une ou de plusieurs professions de la santé.
 2 Tous les professionnels de la santé qui pratiquent dans un cabinet de
 groupe doivent être au bénéfice d’une autorisation de pratique.
+1 Par
+
 Art. 94
 Remplacements
 1 Une personne qui pratique à titre indépendant une profession de la santé
@@ -1301,13 +1331,15 @@ peut exceptionnellement autoriser un remplacement par une personne
 autorisée à pratiquer une autre profession.
 Art. 95
 Service de garde et de permanence
-1 Les professionnels de la santé assurent des services de garde et de
+professionnels de la santé assurent des services de garde et de
 permanence de manière à garantir les besoins en soins de la population.
 Chaque professionnel-le de la santé est tenu-e d’y participer.
 2 Le Conseil d’Etat peut intervenir lorsque les modalités des services de
 garde et de permanence mis en place par les associations professionnelles
 concernées ne répondent pas aux exigences de l’alinéa 1. Il peut désigner
 les professions de la santé qui ne sont pas tenues d’assurer de tels services.
+1 Les
+
 Art. 96
 Cas de catastrophe
 Toute personne qui pratique une profession de la santé peut être appelée à
@@ -1331,9 +1363,9 @@ de ces écoles et de ces programmes de formation et de perfectionnement.
 
 30
 
-Santé – L
-
 821.0.1
+
+Santé – L
 
 CHAPITRE 6
 Institutions de santé
@@ -1356,8 +1388,12 @@ g) les institutions de lutte contre les toxicomanies, de promotion de la
 santé et de prévention et autres institutions spécialisées.
 3 Les cabinets individuels ou de groupe ainsi que les pharmacies publiques
 et les drogueries ne sont pas soumis au présent chapitre.
-Art. 100 Autorisation d’exploitation
+Art. 100
+
+Autorisation d’exploitation
+
 1 Afin de protéger la santé des patients et patientes et de la population et de
+
 garantir des soins appropriés de qualité, la création, l’extension, la
 transformation et l’exploitation de toute institution de santé sont soumises
 à autorisation.
@@ -1370,9 +1406,9 @@ patientes ;
 c) elle dispose du personnel qualifié en nombre suffisant ;
 31
 
-Santé – L
-
 821.0.1
+
+Santé – L
 
 d) elle dispose des locaux et de l’équipement nécessaires répondant aux
 exigences d’hygiène et de sécurité des patients et patientes et
@@ -1392,8 +1428,12 @@ durée déterminée. Son renouvellement fait l’objet d’une procédure
 simplifiée.
 2 Le Conseil d’Etat fixe la durée de validité de l’autorisation pour chaque
 catégorie d’institutions.
-Art. 102 Devoir d’information
+Art. 102
+
+Devoir d’information
+
 1 Une institution de santé doit informer la Direction avant de procéder à
+
 une extension ou une transformation.
 2
 Toute modification des conditions d’octroi de l’autorisation
@@ -1411,9 +1451,9 @@ Art. 105 Obligations
 personnalisée, les soins qui entrent dans leur mission à toute personne
 32
 
-Santé – L
-
 821.0.1
+
+Santé – L
 
 qu’elles prennent en charge. Elles ne peuvent, de leur propre initiative,
 arrêter la prise en charge d’une personne que si la continuité des soins est
@@ -1426,6 +1466,8 @@ participer à la formation et au perfectionnement des professionnels de la
 santé.
 4 Elles peuvent être appelées, compte tenu de leur mission et de leurs
 dimensions, à participer à l’organisation cantonale en cas de catastrophe.
+5 Elles communiquent régulièrement à la Direction les statistiques établies
+conformément à ses directives.
 Art. 106 Publicité
 Les dispositions de l’article 91 concernant la publicité s’appliquent aux
 institutions de santé.
@@ -1441,20 +1483,24 @@ d’urgence sanitaire.
 d’ambulance, au besoin en faisant appel à des organismes privés. A cette
 fin, elles peuvent se constituer en association conformément à la loi sur les
 communes.
-Art. 108 Responsabilité civile
+Art. 108
+
+Responsabilité civile
+
 1 La responsabilité civile des institutions publiques ainsi que des membres
+
 de leurs organes et de leur personnel est régie par la loi sur la
 responsabilité civile des collectivités publiques et de leurs agents.
 2 La responsabilité des médecins d’hôpitaux publics qui ont le droit de
 soigner des patients et patientes privés est régie, pour le préjudice qu’ils
-causent à ceux-ci, par le droit fédéral. Leur responsabilité à cet égard doit
-être couverte par une assurance.
 33
 
 Santé – L
 
 821.0.1
 
+causent à ceux-ci, par le droit fédéral. Leur responsabilité à cet égard doit
+être couverte par une assurance.
 CHAPITRE 7
 Agents thérapeutiques
 Art. 109 Objet et définitions
@@ -1466,8 +1512,10 @@ sur le contrôle des médicaments et par la législation fédérale en la matiè
 3 Par
 mise dans le commerce, on entend la fabrication, la
 commercialisation et la remise.
-Art. 110 Autorisation des agents thérapeutiques
-1 Aucun agent thérapeutique ne peut être mis dans le commerce sans
+Art. 110
+
+Autorisation des agents thérapeutiques
+agent thérapeutique ne peut être mis dans le commerce sans
 l’autorisation de la Direction.
 2 Ne sont pas soumis à ladite autorisation les agents thérapeutiques
 enregistrés ou autorisés par l’Office intercantonal de contrôle des
@@ -1480,6 +1528,8 @@ par l’OICM ou par l’autorité fédérale compétente, est autorisée dans le
 canton où réside son fabricant, sa mise dans le commerce est autorisée
 dans le canton de Fribourg, sous réserve d’un intérêt public prépondérant.
 4 Le Conseil d’Etat fixe la procédure d’autorisation.
+1 Aucun
+
 Art. 111
 
 Autorisation de mise dans le commerce
@@ -1489,17 +1539,22 @@ thérapeutiques sont soumises à l’autorisation de la Direction.
 2 Cette autorisation n’est accordée qu’aux personnes qui possèdent les
 titres, les qualifications et les connaissances nécessaires et qui disposent
 des locaux et des équipements appropriés.
-3 Le Conseil d’Etat fixe les exigences requises pour chaque activité, étant
-réservées les compétences de l’OICM et de l’autorité fédérale compétente.
 
 34
 
-Santé – L
-
 821.0.1
 
-Art. 112 b) Remise des médicaments
+Santé – L
+
+3 Le Conseil d’Etat fixe les exigences requises pour chaque activité, étant
+
+réservées les compétences de l’OICM et de l’autorité fédérale compétente.
+Art. 112
+
+b) Remise des médicaments
+
 1 La remise des médicaments doit avoir lieu en pharmacie ou en droguerie,
+
 les modes de vente fixés par la Convention intercantonale de contrôle des
 médicaments ou par la législation fédérale étant respectés. Les médecins,
 les médecins dentistes et les chiropraticiens ou chiropraticiennes peuvent
@@ -1520,7 +1575,7 @@ responsabilité d’un ou d’une professionnel-le de la santé habilité-e à
 remettre des médicaments et dans la mesure nécessaire pour remplir sa
 mission.
 Art. 113 c) Prescriptions des médicaments
-1 Seuls les médecins, les médecins dentistes, les chiropraticiens ou
+Seuls les médecins, les médecins dentistes, les chiropraticiens ou
 chiropraticiennes et les vétérinaires autorisés à pratiquer peuvent prescrire
 des médicaments, dans les limites de leurs compétences et compte tenu de
 la Convention intercantonale sur le contrôle des médicaments et de la
@@ -1531,10 +1586,7 @@ profession de sage-femme et à quelles conditions.
 exécutées par les pharmaciens ou pharmaciennes dans une officine.
 3 Les professionnels de la santé sont tenus de contribuer à la lutte contre
 l’usage inadéquat et dangereux des agents thérapeutiques.
-Art. 114 Inspection
-Le pharmacien ou la pharmacienne cantonal-e est habilité-e à contrôler
-toutes les étapes de la fabrication, de la commercialisation et de la remise
-des agents thérapeutiques ainsi que les locaux et les équipements
+1
 
 35
 
@@ -1542,6 +1594,10 @@ Santé – L
 
 821.0.1
 
+Art. 114 Inspection
+Le pharmacien ou la pharmacienne cantonal-e est habilité-e à contrôler
+toutes les étapes de la fabrication, de la commercialisation et de la remise
+des agents thérapeutiques ainsi que les locaux et les équipements
 concernés, étant réservées les compétences de l’OICM et de l’autorité
 fédérale compétente.
 Art. 115
@@ -1575,15 +1631,14 @@ b) ils ordonnent en particulier :
 2. le traitement, l’isolement ou le transfert des malades dans une
 institution de santé ;
 3. la mise en quarantaine des personnes concernées ;
-4. la désinfection des locaux publics ou privés ;
-5. toutes les autres mesures justifiées par les circonstances ;
-
 36
-
-Santé – L
 
 821.0.1
 
+Santé – L
+
+4. la désinfection des locaux publics ou privés ;
+5. toutes les autres mesures justifiées par les circonstances ;
 c) ils veillent à l’application des dispositions sur la déclaration
 respectivement des maladies transmissibles et des zoonoses.
 2 Le Conseil d’Etat fixe les modalités d’application de la législation
@@ -1596,36 +1651,46 @@ Les professionnels de la santé soumis à l’obligation de déclarer les
 maladies transmissibles et les zoonoses doivent, dans les délais, annoncer
 respectivement au ou à la médecin cantonal-e et au ou à la vétérinaire
 cantonal-e les cas de maladies prévues dans la législation fédérale.
-Art. 120 Contrôle des stupéfiants et lutte contre leur abus
+Art. 120
+
+Contrôle des stupéfiants et lutte contre leur abus
+
 1 L’Etat adopte les mesures nécessaires afin de contrôler les stupéfiants et
+
 de lutter contre leur abus.
 2 Le Conseil d’Etat fixe les modalités d’application de la législation
 fédérale sur le contrôle des stupéfiants et la lutte contre leur abus,
 notamment les compétences du pharmacien ou de la pharmacienne
 cantonal-e, du ou de la médecin cantonal-e, de la Direction, des
 professionnels et des institutions de la santé.
-Art. 121 Activités de bien-être ou de détente
+Art. 121
+
+Activités de bien-être ou de détente
+
 1 Le Conseil d’Etat peut soumettre à conditions et contrôler les activités qui
+
 ne relèvent pas des professions de la santé mais qui peuvent avoir un
 impact direct sur la santé, comme les soins corporels ou esthétiques, ou les
 interdire lorsqu’un intérêt prépondérant de santé publique l’exige. Il peut
-notamment fixer des prescriptions en matière d’hygiène, de moyens utilisés
-et de protection des mineurs.
+notamment fixer des prescriptions en matière d’hygiène, de moyens
+utilisés et de protection des mineurs.
 2 Il peut charger la Direction de régler le détail de cette matière.
+
 Art. 122 Hygiène générale
 1 La commune veille au maintien de l’hygiène sur les places, dans les rues,
 les piscines, les plages et les cimetières sis sur son territoire. Elle effectue
 des contrôles réguliers et prend les mesures qui s’imposent, les frais étant à
-la charge des propriétaires. Les dispositions concernant la salubrité des
-constructions demeurent réservées.
-2 Le Conseil d’Etat fixe les prescriptions nécessaires pour assurer l’hygiène
-des piscines et des plages.
+
 37
 
 Santé – L
 
 821.0.1
 
+la charge des propriétaires. Les dispositions concernant la salubrité des
+constructions demeurent réservées.
+2 Le Conseil d’Etat fixe les prescriptions nécessaires pour assurer l’hygiène
+des piscines et des plages.
 Art. 123 Cimetières
 1 Les cimetières publics relèvent de la compétence des communes qui
 veillent à ce que la place disponible dans leurs cimetières soit suffisante
@@ -1657,25 +1722,29 @@ Sanctions administratives
 a) Disposition générale
 1 En cas de violation des dispositions de la présente loi, la Direction peut,
 sur le préavis de la Commission de surveillance des professions de la santé
+38
+
+821.0.1
+
+Santé – L
+
 et des droits des patients et patientes, prononcer à l’encontre des
 professionnels de la santé et des responsables des institutions de santé les
 sanctions administratives suivantes :
 a) l’avertissement ;
 b) la limitation du droit de pratique ou de l’autorisation d’exploitation ;
-38
-
-Santé – L
-
-821.0.1
-
 c) le retrait ou la révocation du droit de pratique ou le retrait de
 l’autorisation d’exploitation.
 2 Les sanctions administratives peuvent être accompagnées de l’injonction
 de suivre une formation complémentaire ou de procéder aux
 aménagements nécessaires pour se mettre en conformité avec les
 conditions de pratique ou d’exploitation.
-Art. 126 b) Limitation, retrait ou révocation du droit de pratique
+Art. 126
+
+b) Limitation, retrait ou révocation du droit de pratique
+
 1 Le droit de pratique d’un ou d’une professionnel-le de la santé est retiré :
+
 a) si une condition de son octroi n’est plus remplie ;
 b) en cas de violation grave des obligations professionnelles ou malgré
 des avertissements répétés ;
@@ -1687,8 +1756,12 @@ avertissements répétés.
 durée déterminée ou indéterminée.
 3 La Direction peut révoquer le droit de pratique lorsqu’elle a connaissance
 après coup de faits qui auraient justifié un refus de son octroi.
-Art. 127 c) Limitation ou retrait de l’autorisation d’exploitation
+Art. 127
+
+c) Limitation ou retrait de l’autorisation d’exploitation
+
 1 L’autorisation d’exploitation d’une institution de santé peut être limitée :
+
 a) si l’une des conditions d’octroi n’est plus remplie ;
 b) si la ou les personnes responsables ne s’acquittent pas, de manière
 grave ou répétée, de leurs devoirs découlant de la présente loi ;
@@ -1697,10 +1770,6 @@ l’institution, qui en compromettent la mission ;
 d) en cas de manquements graves ou répétés dans la qualité des soins.
 2 Si la ou les personnes responsables ne remédient pas à la situation aux
 conditions et dans les délais fixés par la Direction, l’autorisation est retirée.
-3 Lorsque le retrait de l’autorisation entraîne le transfert de patients ou
-patientes dans d’autres institutions, la Direction peut en assurer
-l’organisation, les frais étant à la charge de la ou des personnes
-responsables.
 
 39
 
@@ -1708,9 +1777,14 @@ Santé – L
 
 821.0.1
 
+3 Lorsque le retrait de l’autorisation entraîne le transfert de patients ou
+
+patientes dans d’autres institutions, la Direction peut en assurer
+l’organisation, les frais étant à la charge de la ou des personnes
+responsables.
+
 Art. 128 Sanctions pénales
-1 Est passible de l’amende jusqu’à 100 000 francs ou des arrêts jusqu’à
-trois mois, les deux peines pouvant être cumulées, la personne qui :
+1 Est passible de l’amende jusqu’à 100 000 francs la personne qui :
 a) n’aura pas transmis des informations utiles aux autorités en violation
 des dispositions de la présente loi ;
 b) aura imposé des mesures de contrainte à un patient ou une patiente en
@@ -1741,7 +1815,6 @@ l’article 121.
 2 La tentative est punissable.
 3 La poursuite et le jugement des infractions ont lieu conformément au
 code de procédure pénale.
-
 40
 
 Santé – L

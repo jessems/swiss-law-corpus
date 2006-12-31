@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/21860/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/21863/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4991"
 format: "pdf"
 ---
@@ -177,8 +177,11 @@ eidgenössischen und kantonalen Gesetzgebung zufallen.
 2 Sie oder er berät die Direktion in Fragen der Pflege, der
 Gesundheitsförderung, der Prävention und des Gesundheitsschutzes.
 Art. 11
+
 Kantonsapotheker / Kantonsapothekerin
+
 1 Die Kantonsapothekerin oder der Kantonsapotheker ist für die Kontrolle
+
 und das Inverkehrbringen der Heilmittel sowie für die Überwachung der
 Apotheken und Drogerien verantwortlich. Unter Vorbehalt der
 Zuständigkeit der Kantonsärztin oder des Kantonsarztes übt sie oder er
@@ -338,6 +341,7 @@ Gesundheitsgesetz
 sind gehalten, zur Erhebung der statistischen Daten und der weiteren
 Indikatoren, die zur Erstellung und Evaluation der kantonalen
 Gesundheitsplanung benötigt werden, beizutragen.
+
 Art. 22
 Bericht über die Gesundheit der Bevölkerung
 Aufgrund der Statistik und der weiteren Indikatoren, die für die Erstellung
@@ -347,7 +351,7 @@ der mindestens alle fünf Jahre veröffentlicht wird. Sie kann ein
 öffentliches oder privates Organ mit der Erstellung des Berichts betrauen.
 Art. 23
 Finanzierung
-1 Der Staat kann grundsätzlich nur Tätigkeiten finanzieren, die den
+Der Staat kann grundsätzlich nur Tätigkeiten finanzieren, die den
 vorrangigen Zielen der kantonalen Gesundheitsplanung entsprechen. Dabei
 berücksichtigt er die besonderen Bestimmungen über die Finanzierung der
 Pflege und über die Lastenaufteilung zwischen dem Staat und den
@@ -355,6 +359,8 @@ Gemeinden.
 2 Die Voraussetzungen für die Finanzierung der Tätigkeiten auf dem
 Gebiet der Gesundheit werden in besonderen Gesetzesbestimmungen
 geregelt; die Artikel 28 und 98 bleiben vorbehalten.
+1
+
 3. KAPITEL
 Gesundheitsförderung und Prävention
 1. ABSCHNITT
@@ -423,8 +429,11 @@ sind.
 spezifischen Projekten. Diese können von öffentlichen oder privaten
 Organen ausgeführt werden.
 Art. 27
+
 Kantonaler Plan für Gesundheitsförderung und Prävention
+
 1 Der kantonale Plan für Gesundheitsförderung und Prävention bestimmt
+
 die Bedürfnisse je nach betroffenem Gebiet und die geeigneten
 Massnahmen zu ihrer Befriedigung.
 2 Die Direktion sorgt für die Umsetzung des kantonalen Plans für
@@ -432,11 +441,14 @@ Gesundheitsförderung und Prävention. In diesem Zusammenhang
 koordiniert sie die Projekte für Gesundheitsförderung und Prävention und
 stellt die Qualitätskontrolle bei diesen Projekten sicher; sie fördert
 entsprechende Untersuchungen.
+
 Art. 28
 Finanzierung
-1 Der Staatsrat sieht im Jahresvoranschlag die nötigen Mittel für die
+Der Staatsrat sieht im Jahresvoranschlag die nötigen Mittel für die
 Ausarbeitung, Subventionierung, Evaluation und Kontrolle des kantonalen
 Plans und der Projekte für Gesundheitsförderung und Prävention vor.
+
+1
 
 9
 
@@ -454,8 +466,11 @@ dieser Projekte und Institutionen fest.
 2. ABSCHNITT
 Hauptgebiete und Aufgaben des Staates
 Art. 29
+
 Begleitung von Eltern und Kind
+
 1 Der Staat fördert die Massnahmen zur Begleitung von Eltern und Kind,
+
 damit jedes Kind unter den bestmöglichen gesundheitlichen
 Voraussetzungen geboren wird und sich entwickeln kann.
 2 Er unterstützt insbesondere die an werdende Eltern und an Familien
@@ -478,8 +493,11 @@ Schulgesundheitspflege verantwortlichen Gesundheitsfachpersonen und
 Institutionen des Gesundheitswesens fest sowie die Aufgaben und
 Kompetenzen der Gemeinden auf diesem Gebiet.
 Art. 31
+
 Übertragbare Krankheiten
+
 1 Der Staat trifft die nötigen Massnahmen, um übertragbaren Krankheiten,
+
 einschliesslich Tierseuchen, vorzubeugen und ihre Ausbreitung zu
 verhindern. Er vollzieht die entsprechenden bundesrechtlichen
 Bestimmungen.
@@ -493,6 +511,7 @@ Gesundheitsgesetz
 
 fördert ihre Verhütung unter anderem durch Impfkampagnen. Er kann
 solche Impfungen für obligatorisch erklären.
+
 Art. 32
 Weit verbreitete schwere Krankheiten
 1 Der Staat fördert die nötigen Vorbeugungsmassnahmen gegen die
@@ -516,16 +535,18 @@ Art. 34
 Prävention der Suchtmittelabhängigkeit
 a) Grundsatz
 1 Der Staat unterstützt die Projekte zur Vorbeugung gegen Tabak- und
-Alkoholmissbrauch und weitere Formen der Suchtmittelabhängigkeit sowie
-die Projekte zur Betreuung suchtmittelabhängiger Personen.
+Alkoholmissbrauch und weitere Formen der Suchtmittelabhängigkeit
+sowie die Projekte zur Betreuung suchtmittelabhängiger Personen.
 2 Der Staatsrat bestimmt die Aufgaben und Kompetenzen der Institutionen
 des Gesundheitswesens, die diese Projekte im Rahmen der kantonalen
 Gesundheitsförderungs- und Präventionspolitik durchführen.
 Art. 35
 b) Werbung
-1 Die Werbung für alkoholische Getränke, Tabakerzeugnisse, Medikamente
-und andere gesundheitsschädliche Substanzen ist in Bildungs- und
-Gesundheitseinrichtungen und in deren unmittelbarer Umgebung untersagt.
+1
+Die Werbung für alkoholische Getränke, Tabakerzeugnisse,
+Medikamente und andere gesundheitsschädliche Substanzen ist in
+Bildungs- und Gesundheitseinrichtungen und in deren unmittelbarer
+Umgebung untersagt.
 2 Die Gemeindereglemente können die gleiche Massnahme vorsehen.
 
 11
@@ -625,8 +646,8 @@ die Direktion weiter, damit diese einen Entscheid fällt. Die Klägerin oder
 der Kläger ist parteifähig.
 3 Der Staatsrat setzt das für die Vermittlung (Mediation) und die Klage
 geltende Verfahren im Einzelnen fest. Das Verfahren muss einfach, rasch
-und unentgeltlich sein, ausser im Fall einer offensichtlich missbräuchlichen
-Klage.
+und unentgeltlich sein, ausser im Fall einer offensichtlich
+missbräuchlichen Klage.
 
 13
 
@@ -674,7 +695,6 @@ dieser Information verlangen.
 Institution des Gesundheitswesens eine schriftliche Information über ihre
 Rechte und Pflichten sowie über die Bedingungen ihres Aufenthalts
 bekommen.
-
 14
 
 Gesundheitsgesetz
@@ -708,6 +728,7 @@ Wahrung der Persönlichkeitsrechte verwendet werden. Nach ihrem
 Gebrauch müssen sie grundsätzlich vernichtet werden; ein gegenteiliger
 Entscheid der betroffenen Person und die Spezialgesetzgebung auf diesem
 Gebiet bleiben vorbehalten.
+
 Art. 49
 
 b) Patientenverfügungen
@@ -757,7 +778,6 @@ objektiven Interessen der Patientin oder des Patienten handeln und dabei
 ihren oder seinen mutmasslichen Willen berücksichtigen.
 Art. 52
 Pflege bei fürsorgerischer Freiheitsentziehung
-1
 Im
 Fall
 fürsorgerischer
@@ -767,6 +787,8 @@ die
 Gesundheitsfachpersonen den Willen der urteilsfähigen Patientinnen und
 Patienten.
 2 Für urteilsunfähige Personen gelten die Bestimmungen nach Artikel 51.
+1
+
 Art. 53
 
 Zwangsmassnahmen
@@ -777,7 +799,6 @@ Patienten untersagt.
 Ausnahmsweise kann die Leitung einer Institution des
 Gesundheitswesens auf Vorschlag der in der Institution tätigen
 Gesundheitsfachpersonen befristete Zwangsmassnahmen anordnen, die für
-
 16
 
 Gesundheitsgesetz
@@ -874,7 +895,6 @@ Forschungszwecken zustimmen.
 2 Gesundheitsfachpersonen, die ihre Tätigkeit vorübergehend oder
 endgültig einstellen, teilen dies ihren Patientinnen und Patienten mit. Auf
 Verlangen werden die Dossiers den Patientinnen und Patienten
-
 18
 
 Gesundheitsgesetz
@@ -888,7 +908,7 @@ Dossiers unter die Verantwortung der Kommission für die Aufsicht über
 die Berufe des Gesundheitswesens und die Wahrung der Patientenrechte.
 Art. 60
 Einsichtnahme in das Dossier
-1 Die Patientinnen und Patienten haben das Recht, das sie betreffende
+Patientinnen und Patienten haben das Recht, das sie betreffende
 Dossier einzusehen und Erklärungen dazu zu verlangen. Sie können sich
 die Unterlagen im Original oder in Kopie unentgeltlich aushändigen oder
 sie an eine Gesundheitsfachperson ihrer Wahl weiterleiten lassen.
@@ -901,6 +921,8 @@ schwerwiegende Folgen für die Patientin oder den Patienten haben könnte,
 so kann sie verlangen, dass die Einsichtnahme nur in ihrer Gegenwart oder
 in Gegenwart einer anderen, von der Patientin oder dem Patienten
 bezeichneten Gesundheitsfachperson erfolgt.
+1 Die
+
 4. ABSCHNITT
 Besondere medizinische Massnahmen
 1. Entnahme und Transplantation von Organen und Gewebe
@@ -934,6 +956,7 @@ betreuen.
 4 Diese Bestimmung gilt für jeden Todesfall, wo die verstorbene Person
 zum Zeitpunkt ihres Todes Wohnsitz im Kanton hatte. In anderen Fällen
 gilt die Gesetzgebung des Wohnortes der verstorbenen Person.
+
 Art. 62
 b) an lebenden Personen
 1 Die Entnahme von Organen oder Gewebe an lebenden Personen ist nur
@@ -983,7 +1006,7 @@ und Gewebe erforderlichen Voraussetzungen.
 2. Biomedizinische Forschung am Menschen
 Art. 66
 Grundsätze
-1 Jede biomedizinische Forschung am Menschen muss gemäss den
+Jede biomedizinische Forschung am Menschen muss gemäss den
 gesamtschweizerisch anerkannten Regeln der Guten Praxis der klinischen
 Versuche durchgeführt werden, die den Schutz der Versuchspersonen
 gewährleisten und die Qualität der Ergebnisse sichern sollen.
@@ -1012,6 +1035,8 @@ jederzeit widerrufen zu können, ohne dass sich dies nachteilig auf ihre
 weitere Pflege auswirkt.
 3 Jedes biomedizinische Forschungsvorhaben, das nicht zwingend einer
 gesamtschweizerischen Behörde gemeldet werden muss, muss der
+1
+
 21
 
 Gesundheitsgesetz
@@ -1127,7 +1152,7 @@ Würde und Intimsphäre der Patientinnen und Patienten erfolgen.
 3. Andere Massnahmen
 Art. 71
 Schwangerschaftsabbruch
-1 Die Direktion ist die zuständige Behörde für die Bezeichnung der
+Die Direktion ist die zuständige Behörde für die Bezeichnung der
 Ärztinnen und Ärzte, die zur Erteilung des Gutachtens nach Artikel 120
 des Schweizerischen Strafgesetzbuches ermächtigt sind. Sie erlässt die
 entsprechenden Weisungen.
@@ -1138,6 +1163,8 @@ betraute Ärztin oder der damit betraute Arzt verpflichtet, die Patientin über
 ihre Rechte und Pflichten sowie über das Hilfsangebot der
 Sozialeinrichtungen während der Schwangerschaft und nach der
 Entbindung zu informieren.
+1
+
 Art. 72
 Sterilisation
 1 Eine Sterilisation darf nur auf Gesuch der betroffenen volljährigen Person
@@ -1159,7 +1186,6 @@ eingewilligt hat;
 f) die Kommission für die Aufsicht über die Berufe des
 Gesundheitswesens und die Wahrung der Patientenrechte mit einer
 Zweidrittelmehrheit ihrer Mitglieder zugestimmt hat.
-
 24
 
 Gesundheitsgesetz
@@ -1173,8 +1199,11 @@ betreffenden Arzt bei der Kommission für die Aufsicht über die Berufe des
 Gesundheitswesens und die Wahrung der Patientenrechte angemeldet
 werden. Notfälle bleiben vorbehalten.
 Art. 73
+
 Feststellung des Todes und Bestattung
+
 1 Die Erlaubnis zur Leichenbestattung kann nur aufgrund eines von einer
+
 Ärztin oder einem Arzt ausgefertigten Totenscheins erteilt werden.
 2 Bei Todesfällen mit unbekannter Ursache, infolge von Gewalt oder auf
 öffentlichem Gelände oder bei Todesfällen infolge einer übertragbaren
@@ -1192,8 +1221,11 @@ Sozialhilfegesetzgebung sind von der Wohngemeinde oder, wenn diese
 nicht ermittelt werden kann, von der Gemeinde zu übernehmen, in der die
 Person gestorben ist.
 Art. 74
+
 Obduktion
+
 1 Eine Obduktion ist nur zulässig, wenn ihr die verstorbene Person oder
+
 ihre Angehörigen ausdrücklich zugestimmt haben. Der Wille der
 verstorbenen Person ist stets zu befolgen.
 2 Die Angehörigen können in die Obduktionsergebnisse Einsicht nehmen,
@@ -1311,12 +1343,15 @@ Weiterbildungskurse und -praktika erfolgreich absolviert haben.
 anderen Kanton brauchen der Direktion lediglich eine getreue und aktuelle
 Kopie dieser Bewilligung zuzustellen.
 Art. 81
+
 Unterbrechung oder Aufgabe einer selbständigen Tätigkeit
-1 Gesundheitsfachpersonen, die ihre Tätigkeit vorübergehend einstellen
+die ihre Tätigkeit vorübergehend einstellen
 oder ganz aufgeben, teilen dies der Direktion mit. Dasselbe gilt für die
 Wiederaufnahme der Tätigkeit.
 2 Bei Aufgabe der Tätigkeit erlischt die Berufsausübungsbewilligung von
 Amtes wegen, bei vorübergehender Einstellung erst nach fünf Jahren.
+1 Gesundheitsfachpersonen,
+
 Art. 82
 Dauer des Rechts auf Berufsausübung
 Das Recht auf Berufsausübung erlischt, wenn die berechtigte Person
@@ -1482,7 +1517,6 @@ Stellvertretung durch eine Person mit Bewilligung zur Ausübung eines
 anderen Berufes wahrgenommen wird.
 Art. 95
 Präsenz- und Bereitschaftsdienst
-1
 Die
 Gesundheitsfachpersonen
 stellen
@@ -1496,6 +1530,7 @@ Bereitschaftsdienste, die von einem Berufsverband geschaffen wurden,
 nicht den Erfordernissen von Absatz 1 entsprechen. Er kann die Berufe des
 Gesundheitswesens bezeichnen, die zu keinem Präsenz- und
 Bereitschaftsdienst verpflichtet sind.
+1
 
 31
 
@@ -1629,6 +1664,8 @@ werden.
 Ausbildung und Fortbildung der Gesundheitsfachpersonen beitragen.
 4 Sie können in Berücksichtigung ihres Auftrags und ihrer Grösse in die
 kantonale Organisation für den Katastrophenfall einbezogen werden.
+5 Sie teilen der Direktion regelmässig die nach deren Weisungen erstellten
+Statistiken mit.
 
 34
 
@@ -1652,8 +1689,12 @@ Sanitätsnotrufzentrale sicher.
 Ambulanzdienste sicher, indem sie bei Bedarf private Organisationen
 beiziehen. Zu diesem Zweck können sie sich in einem Verband gemäss
 dem Gesetz über die Gemeinden organisieren.
-Art. 108 Haftpflicht
+Art. 108
+
+Haftpflicht
+
 1 Die Haftpflicht der öffentlichen Institutionen sowie der Mitglieder ihrer
+
 Organe und ihres Personals wird durch das Gesetz über die Haftung der
 Gemeinwesen und ihrer Amtsträger geregelt.
 2 Die Haftpflicht der zur Behandlung von Privatpatientinnen und -patienten
@@ -1680,8 +1721,13 @@ Gesundheitsgesetz
 
 Inverkehrbringen umfasst die Herstellung, den Vertrieb und die
 Abgabe.
-Art. 110 Zulassung von Heilmitteln
+
+Art. 110
+
+Zulassung von Heilmitteln
+
 1 Kein Heilmittel darf ohne Bewilligung der Direktion in Verkehr gebracht
+
 werden.
 2 Dieser Bewilligung nicht unterstellt sind Heilmittel, die von der
 Interkantonalen Kontrollstelle für Heilmittel (IKS) oder der zuständigen
@@ -1843,7 +1889,7 @@ der
 Gesundheitsfachpersonen und der Institutionen des Gesundheitswesens
 fest.
 Art. 121 Tätigkeiten im Dienst des Wohlbefindens und der Entspannung
-1 Der Staatsrat kann Tätigkeiten, die nicht unter die Berufe des
+Der Staatsrat kann Tätigkeiten, die nicht unter die Berufe des
 Gesundheitswesens fallen, sich jedoch unmittelbar auf die Gesundheit
 auswirken können, wie zum Beispiel die Körper- und Schönheitspflege,
 Bedingungen unterwerfen, kontrollieren oder untersagen, wenn ein
@@ -1852,14 +1898,19 @@ kann namentlich Vorschriften hinsichtlich der Hygiene, der verwendeten
 Mittel und des Schutzes der Jugendlichen erlassen.
 2 Er kann die Direktion damit beauftragen, dieses Gebiet im Einzelnen zu
 regeln.
-Art. 122 Allgemeine Hygiene
+1
+
+Art. 122
+
+Allgemeine Hygiene
+
 1 Die Gemeinde wacht über die Erhaltung der Hygiene auf den Plätzen, in
+
 den Strassen, Schwimmbädern, Strandbädern und auf den Friedhöfen auf
 ihrem Gemeindegebiet. Sie führt regelmässige Kontrollen durch und
 ergreift die nötigen Massnahmen. Die Kosten gehen zu Lasten der
 Eigentümerinnen und Eigentümer. Vorbehalten bleiben die Bestimmungen
 über die Hygiene der Gebäude.
-
 39
 
 Gesundheitsgesetz
@@ -1870,6 +1921,7 @@ Gesundheitsgesetz
 
 Staatsrat erlässt die nötigen Vorschriften, damit die Hygiene in
 Schwimm- und Strandbädern sichergestellt wird.
+
 Art. 123 Friedhöfe
 1 Für die öffentlichen Friedhöfe sind die Gemeinden zuständig. Sie sorgen
 dafür, dass genügend Friedhofplätze für ihre Einwohnerschaft zur
@@ -1882,8 +1934,12 @@ für die Errichtung, die Vergrösserung oder die Umgestaltung von
 Friedhöfen fest.
 9. KAPITEL
 Administrative Massnahmen, Sanktionen und Rechtsmittel
-Art. 124 Administrative Massnahmen
+Art. 124
+
+Administrative Massnahmen
+
 1 Die Direktion kann alle zur Beseitigung eines rechtswidrigen Zustands
+
 geeigneten Massnahmen ergreifen. Insbesondere kann sie:
 a) gesundheitsschädliche Tätigkeiten Bedingungen unterwerfen, ihre
 vorläufige Einstellung anordnen oder sie verbieten;
@@ -1937,10 +1993,14 @@ gegen die Gesundheitsgesetzgebung.
 2 Das Recht auf Berufsausübung kann ganz oder teilweise und auf
 bestimmte oder unbestimmte Zeit entzogen werden.
 3 Die Direktion kann das Recht auf Berufsausübung widerrufen, wenn ihr
-nachträglich Tatsachen zur Kenntnis kommen, die die Verweigerung dieses
-Rechts gerechtfertigt hätten.
-Art. 127 c) Einschränkung oder Entzug der Betriebsbewilligung
+nachträglich Tatsachen zur Kenntnis kommen, die die Verweigerung
+dieses Rechts gerechtfertigt hätten.
+Art. 127
+
+c) Einschränkung oder Entzug der Betriebsbewilligung
+
 1 Die Betriebsbewilligung für eine Institution des Gesundheitswesens kann
+
 eingeschränkt werden, wenn:
 a) eine der Voraussetzungen für ihre Erteilung nicht mehr erfüllt ist;
 b) die verantwortliche Person oder die verantwortlichen Personen in
@@ -1962,9 +2022,12 @@ Bewilligung entzogen.
 Patienten in andere Institutionen, so kann die Direktion die Organisation
 der Verlegung sicherstellen. Die Kosten gehen zu Lasten der
 verantwortlichen Personen.
-Art. 128 Strafrechtliche Sanktionen
-1 Mit einer Geldbusse bis zu 100 000 Franken oder mit Haft bis zu drei
-Monaten oder mit beiden Strafen zusammen wird bestraft:
+Art. 128
+
+Strafrechtliche Sanktionen
+
+1 Mit einer Busse bis zu 100 000 Franken wird bestraft:
+
 a) wer es entgegen den Bestimmungen dieses Gesetzes unterlässt, den
 Behörden die nötigen Informationen zu erteilen;
 b) wer in schwerwiegender Verletzung der Anforderungen nach
@@ -1991,6 +2054,7 @@ betreibt;
 k) wer in schwerwiegendem Verstoss gegen die Anforderungen nach
 Artikel 105 Abs. 1 einer Patientin oder einem Patienten die Pflege
 vorenthält;
+
 42
 
 Gesundheitsgesetz
