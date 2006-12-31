@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "712"
 title: "Verordnung zum Schutz des Steinibachriedes in der Gemeinde Horw"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/60823/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/60825/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11511"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Verordnung
 zum Schutz des Steinibachriedes in der Gemeinde Horw
 vom 23. April 1996 *
+
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 1 ,
 auf Antrag des Justizdepartementes,
@@ -42,8 +43,8 @@ Die Zonen sind in einem Plan 1:2000 vom 23. April 1996 eingezeichnet. Der Plan i
 Verordnung.
 2
 
-Der Plan liegt auf der Gemeindekanzlei Horw und auf dem Amt für Natur- und Landschaftsschutz zur
-Einsicht auf.
+Der Plan liegt auf der Gemeindekanzlei Horw und auf der Dienststelle Umwelt und Energie 1a zur Einsicht
+auf.
 3
 
 §3
@@ -55,21 +56,21 @@ a.
 
 Hoch- und Tiefbauten aller Art,
 
-b. Kleinbauten, provisorische Bauten und Einrichtungen, insbesondere Einrichtungen für den Gartenbau, Materialkisten, Bodenplatten,
-Ufersicherungen, Masten, Freileitungen, Reklame-, Sport- und Freizeiteinrichtungen, Feuer- und Cheminéeanlagen, Mauern, feste
-Einfriedungen, Flosse, Bojen, Bade-, Boots- und Fischereianlagen, Zelte und Wohnwagen,
-c. Terrainveränderungen, Aufschüttungen, Abgrabungen, Ablagerungen aller Art, Drainagen, Entwässerungen und Eindolungen von
-Bachläufen und ähnliches.
+b. Kleinbauten, provisorische Bauten und Einrichtungen, insbesondere Einrichtungen für den Gartenbau,
+Materialkisten, Bodenplatten, Ufersicherungen, Masten, Freileitungen, Reklame-, Sport- und
+Freizeiteinrichtungen, Feuer- und Cheminéeanlagen, Mauern, feste Einfriedungen, Flosse, Bojen, Bade-,
+Boots- und Fischereianlagen, Zelte und Wohnwagen,
+c. Terrainveränderungen, Aufschüttungen, Abgrabungen, Ablagerungen aller Art, Drainagen,
+Entwässerungen und Eindolungen von Bachläufen und ähnliches.
 
 II. Schutzbestimmungen
 §4
-1
 
 Naturschutzzone
 
 In der Naturschutzzone sind alle Vorkehrungen untersagt, die eine Veränderung des Wasser- oder des
-
 Stoffhaushaltes oder die Beeinträchtigung der moortypischen Fauna und Flora bewirken.
+1
 
 2
 
@@ -153,16 +154,15 @@ Die Wasserzone wird in geeigneter Weise markiert.
 
 Verbot von Bauten und Anlagen
 
-Im geschützten Gebiet ist es verboten, Bauten und Anlagen zu errichten oder ihren Zweck wesentlich zu ändern.
-
+Im geschützten Gebiet ist es verboten, Bauten und Anlagen zu errichten oder ihren Zweck wesentlich zu
+ändern.
 §8
-1
 
 Pflanzen- und Tierschutz
 
 Im geschützten Gebiet dürfen Pflanzen weder gepflückt, ausgegraben, ausgerissen noch auf andere Weise
-
 zum Absterben gebracht werden. Vorbehalten bleibt § 10 Absatz 3.
+1
 
 Es ist untersagt, Tiere zu töten, zu verletzen, zu fangen und zu stören oder ihre Eier, Larven, Puppen, Nester
 und Brutstätten zu beschädigen, zu zerstören oder wegzunehmen.
@@ -176,9 +176,9 @@ Die Ausübung der Jagd und die Sportfischerei sind verboten.
 
 Gehölze
 
-Pflegemassnahmen für Gehölze sind nach Massgabe des Amtes für Natur- und Landschaftsschutz durchzuführen. Im übrigen gilt die
-Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen vom 19. Dezember 1989 2 .
-
+Pflegemassnahmen für Gehölze sind nach Massgabe des Amtes für Natur- und Landschaftsschutz
+durchzuführen. Im übrigen gilt die Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen
+vom 19. Dezember 1989 2 .
 § 10
 
 Pflege und Bewirtschaftung
@@ -187,8 +187,8 @@ Die Pflege und Bewirtschaftung der geschützten Gebiete bleibt grundsätzlich de
 Bewirtschaftern überlassen.
 1
 
-Das Amt für Natur- und Landschaftsschutz legt die sachgemässe Pflege in einem Pflegeplan fest. Es kann
-mit Grundeigentümern und Bewirtschaftern Pflegevereinbarungen treffen.
+Die Dienststelle Umwelt und Energie legt die sachgemässe Pflege in einem Pflegeplan fest. Sie kann mit
+Grundeigentümern und Bewirtschaftern Pflegevereinbarungen treffen.
 2
 
 Die Streue ist, soweit notwendig, einmal im Zeitraum von Mitte September bis Mitte Februar zu schneiden
@@ -211,8 +211,8 @@ a.
 
 im Interesse der Schutzziele oder
 
-b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist. Die Schutzziele dürfen nicht
-beeinträchtigt werden.
+b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht
+zumutbar ist. Die Schutzziele dürfen nicht beeinträchtigt werden.
 
 Vorbehalten bleiben der Artikel 78 Absatz 5 der Bundesverfassung vom 18. April 1999 4 , die Artikel 24 ff.
 des Bundesgesetzes über die Raumplanung (RPG) vom 22. Juni 1979 5 und die Bestimmungen des
@@ -226,15 +226,16 @@ Zuständigkeit
 
 Zuständig ist
 
-a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG das Raumplanungsamt gemäss § 58 der Planungs- und Bauverordnung vom
-27. November 2001 8 , 9
+a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raumentwicklung,
+Wirtschaftsförderung und Geoinformation 7a gemäss § 58 der Planungs- und Bauverordnung vom 27.
+November 2001 8 , 9
 b. für Baubewilligungen der Gemeinderat,
 c.
 
-für andere Ausnahmebewilligungen das Amt für Natur- und Landschaftsschutz.
+für andere Ausnahmebewilligungen die Dienststelle Umwelt und Energie.
 
-Das Amt für Natur- und Landschaftsschutz ist bei sämtlichen Bewilligungsverfahren für Bauten und
-Anlagen anzuhören.
+Die Dienststelle Umwelt und Energie ist bei sämtlichen Bewilligungsverfahren für Bauten und Anlagen
+anzuhören.
 2
 
 III. Widerhandlungen
@@ -243,9 +244,9 @@ III. Widerhandlungen
 Strafbestimmungen
 
 Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss §
-53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz mit Gefängnis bis zu einem Jahr oder mit
-Busse bis zu 100000 Franken bestraft. In leichten Fällen oder wenn der Täter fahrlässig handelt, ist die Strafe
-Haft oder Busse bis zu 40000 Franken.
+53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz mit Freiheitsstrafe bis zu einem Jahr oder
+Geldstrafe bestraft. In leichten Fällen oder wenn der Täter fahrlässig handelt, ist die Strafe Busse bis 40000
+Franken. 9a
 1
 
 Wer gegen die Vorschriften der §§ 4, 5, 6 Absatz 1, 7, 8, 9 und 10 Absatz 3 verstösst, ohne dabei
@@ -259,8 +260,9 @@ IV. Schlussbestimmungen
 
 Aufhebung eines Erlasses
 
-Die Verordnung zum Schutze des Steinibachriedes (Horwerbucht) in der Gemeinde Horw vom 5. Mai 1972 10 wird aufgehoben.
-
+Die Verordnung zum Schutze des Steinibachriedes (Horwerbucht) in der Gemeinde Horw vom 5. Mai 1972
+10
+wird aufgehoben.
 § 15
 
 Inkrafttreten
@@ -272,3 +274,72 @@ Luzern, 23. April 1996
 Im Namen des Regierungsrates
 Der Schultheiss: Fellmann
 Der Staatsschreiber: Baumeler
+
+* G 1996 71
+1 SRL Nr. 709a
+1a Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde in den §§ 2, 10 und 12 die Bezeichnung
+«Amt für Natur- und Landschaftsschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
+2 SRL Nr. 717
+3 SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+4 SR 101
+5 SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+6 SRL Nr. 735
+7 Fassung gemäss Planungs- und Bauverordnung vom 27. November 2001, in Kraft seit dem 1. Januar 2002 (G 2001 385).
+7a Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Raumplanungsamt»
+durch «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» ersetzt.
+8 SRL Nr. 736
+9 Fassung gemäss Planungs- und Bauverordnung vom 27. November 2001, in Kraft seit dem 1. Januar 2002 (G 2001 385).
+9a Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
+10 V XVIII 318 (SRL Nr. 712)
+
+Tabelle der Änderungen der Verordnung zum Schutz des Steinibachriedes in der Gemeinde Horw
+vom 23. April 1996 (G 1996 71)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Planungs- und
+Bauverordnung
+Änderung
+
+27. 11. 01
+
+—
+
+G 2001 385
+
+§§ 11, 12
+
+geändert
+
+12. 12. 06
+
+—
+
+G 2006 451
+
+§ 13
+
+geändert
+
+2.
+
+1
