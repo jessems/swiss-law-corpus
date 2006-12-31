@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.4"
 title: "Dekret über die Anwendung neuer Techniken zur Resultatermittlung bei Volksabstimmungen"
 lang: "de"
-version: "2004-11-01"
-source: "https://www.lexfind.ch/tolv/20360/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/20362/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4678"
 format: "pdf"
 ---
@@ -115,8 +115,8 @@ oder der Präsident des Wahlbüros von Fall zu Fall unter Einhaltung der
 muss im Protokoll erwähnt werden.
 Art. 7
 Inkrafttreten und Geltungsdauer
-Dieses Dekret tritt am 1. November 2004 in Kraft und gilt bis zum 31.
-Dezember 2006.
+Dieses Dekret tritt am 1. November 2004 in Kraft und gilt bis zum
+31. Dezember 2009.
 
 Genehmigung
 Dieses Gesetz ist von der Bundeskanzlei am 21.9.2004 genehmigt worden.
