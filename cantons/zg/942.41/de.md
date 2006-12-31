@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "942.41"
 title: "Gesetz über Lotterien und gewerbsmässige Wetten"
 lang: "de"
-version: "2006-07-15"
-source: "https://www.lexfind.ch/tolv/108449/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/108451/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20436"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 2)
 
 1
-1. 8. 2006 - 32
+2. A. – 1. 1. 2007 – 0
 
 942.41
 3. Gesuche um Durchführungsbewilligungen für interkantonal oder gesamtschweizerisch durchgeführte Lotterien und Wetten (Art. 15 der Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und
@@ -128,7 +128,7 @@ der Beanspruchung der Behörden bestimmt und beträgt Fr. 50.– bis 1000.–.
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 
 3
-1. 8. 2006 - 32
+2. A. – 1. 1. 2007 – 0
 
 942.41
 3. Prämienanleihen
@@ -227,7 +227,7 @@ Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 2)
 
 5
-1. 8. 2006 - 32
+2. A. – 1. 1. 2007 – 0
 
 942.41
 § 18
@@ -238,10 +238,9 @@ Die Bewilligungsgebühr beträgt 2 Prozent der bewilligten Spielsumme.
 Bleibt der Wert der verkauften Lose oder der geleisteten Einsätze unter
 der bewilligten Spielsumme, entsteht daraus kein Anspruch auf Gebührenreduktion.
 3
-Wird eine bewilligte Veranstaltung aus stichhaltigen Gründen nicht durchgeführt, kann die Bewilligungsbehörde die Durchführung der Veranstaltung
-innert der folgenden sechs Monate ohne zusätzliche Gebühr gestatten. Ist die
-Durchführung innert sechs Monaten nicht möglich, erlischt die ursprüngliche
-Bewilligung, und die Gebühr reduziert sich auf Fr. 20.–.
+Wird eine bewilligte Veranstaltung aus stichhaltigen Gründen nicht
+durchgeführt, kann die Bewilligungsbehörde die Durchführung der Veranstaltung innert der folgenden sechs Monate ohne zusätzliche Gebühr gestatten. Ist die Durchführung innert sechs Monaten nicht möglich, erlischt die
+ursprüngliche Bewilligung, und die Gebühr reduziert sich auf Fr. 20.–.
 4
 Die Gebühr ist innert zehn Tagen nach der Veranstaltung zu bezahlen.
 5
@@ -279,11 +278,12 @@ genau bezeichnete Waren oder Dienstleistungen.
 Fassung gemäss Änderung vom 6. April 1989 (GS 23, 307).
 
 942.41
-Bei Beginn einer Veranstaltung muss eine Liste der zu gewinnenden Naturalgaben mit ihrem Wert vorhanden sein. Diese Liste ist der Bewilligungsbehörde oder den Kontrollorganen vorzuweisen und der Abrechnung beizulegen.
+4
+Bei Beginn einer Veranstaltung muss eine Liste der zu gewinnenden
+Naturalgaben mit ihrem Wert vorhanden sein. Diese Liste ist der Bewilligungsbehörde oder den Kontrollorganen vorzuweisen und der Abrechnung
+beizulegen.
 5
 Fällt eine Naturalgabe mehreren Gewinnern gemeinsam zu, ist die Verteilung der Gewinne dem Veranstalter zu überlassen.
-
-4
 
 § 21
 10. Abrechnung
@@ -321,7 +321,7 @@ Die Bewilligung wird nur an Bewerber erteilt, die Gewähr für eine einwandfreie
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 
 7
-1. 8. 2006 - 32
+2. A. – 1. 1. 2007 – 0
 
 942.41
 § 24
@@ -386,7 +386,7 @@ Strafen und Massnahmen
 § 28
 1. Strafen
 1
-Übertretungen dieses Gesetzes sowie der gestützt darauf erlassenen Verfügungen werden, soweit nicht Strafbestimmungen des Bundes zur Anwendung gelangen, mit Haft oder Busse gemäss § 8 des Polizeistrafgesetzes2) bestraft.
+Übertretungen dieses Gesetzes sowie der gestützt darauf erlassenen Verfügungen werden, soweit nicht Strafbestimmungen des Bundes zur Anwendung gelangen, mit Busse gemäss § 8 des Polizeistrafgesetzes2) bestraft.
 2
 In leichten Fällen kann die Bewilligungsbehörde einen Verweis erteilen.
 § 29
@@ -406,10 +406,10 @@ Der Regierungsrat hat das Gesetz zu vollziehen.
 2)
 
 BGS 417.1
-BGS 311.1
+BGS 311.1; Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
 
 9
-1. 8. 2006 - 32
+2. A. – 1. 1. 2007 – 0
 
 942.41
 § 31
