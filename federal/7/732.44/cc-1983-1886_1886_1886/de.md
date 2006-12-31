@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1886_1886_1886"
 title: "Kernenergiehaftpflichtgesetz vom 18. März 1983 (KHG)"
 short: "KHG"
 lang: "de"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1886_1886_1886/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1886_1886_1886-20050201-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1886_1886_1886/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1886_1886_1886-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Kernenergiehaftpflichtgesetz
 732.44
 
 (KHG)
-vom 18. März 1983 (Stand am 28. Dezember 2004)
+vom 18. März 1983 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 24quinquies der Bundesverfassung1,2
@@ -53,8 +53,8 @@ c.5 der Schaden, der als Folge behördlich angeordneter oder empfohlener Massnah
 
 AS 1983 1886
 1
-Diesen Bestimmungen entsprechen die Artikel 90 und 118 Absatz 2 Buchstabe c der
-Bundesverfassung vom 18. April 1999 (SR 101).
+[AS 1957 1027]. Diesen Bestimmungen entsprechen die Artikel 90 und 118 Absatz 2
+Buchstabe c der Bundesverfassung vom 18. April 1999 (SR 101).
 2
 Fassung gemäss Anhang Ziff. 3 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
 Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
@@ -74,8 +74,7 @@ Energie
 
 3 Kernbrennstoffe sind spaltbare Materialien in Form von Uran oder Plutonium als
 
-Metall, Legierung oder chemische Verbindung sowie andere vom Bundesrat
-bezeichnete spaltbare Materialien.
+Metall, Legierung oder chemische Verbindung sowie andere vom Bundesrat bezeichnete spaltbare Materialien.
 4 Radioaktive Erzeugnisse und Abfälle sind hergestellte radioaktive Materialien oder
 
 Materialien, die durch Bestrahlung bei der Herstellung, Verwendung, Lagerung,
@@ -215,8 +214,7 @@ Verjährung und Verwirkung
 
 1 Die Ansprüche aus diesem Gesetz verjähren drei Jahre nach dem Tag, an dem der
 
-Geschädigte Kenntnis vom Schaden und der Person des Haftpflichtigen oder
-Deckungspflichtigen erlangt hat. Sie erlöschen, ausgenommen Ansprüche aus Spätschäden (Art. 13), wenn die Klage nicht binnen 30 Jahren nach dem Schadenereignis
+Geschädigte Kenntnis vom Schaden und der Person des Haftpflichtigen oder Deckungspflichtigen erlangt hat. Sie erlöschen, ausgenommen Ansprüche aus Spätschäden (Art. 13), wenn die Klage nicht binnen 30 Jahren nach dem Schadenereignis
 erhoben wird; ist der Schaden auf eine andauernde Einwirkung zurückzuführen, so
 beginnt diese Frist mit dem Aufhören dieser Einwirkung zu laufen.
 2 Für das Rückgriffsrecht beginnt die dreijährige Frist am Tag, an dem der Rück-
@@ -271,15 +269,14 @@ Art. 12
 Versicherung
 
 Der Bund versichert den Haftpflichtigen gegen Nuklearschäden bis zu einer Milliarde Franken je Kernanlage oder je Transport, zuzüglich 100 Millionen Franken für
-die anteilsmässigen Zinsen und Verfahrenskosten, soweit diese Schäden die
-Deckung durch den privaten Versicherer übersteigen oder von ihr ausgeschlossen
-sind (Art. 11 Abs. 3).
+die anteilsmässigen Zinsen und Verfahrenskosten, soweit diese Schäden die Deckung durch den privaten Versicherer übersteigen oder von ihr ausgeschlossen sind
+(Art. 11 Abs. 3).
 Art. 13
 
 Spätschäden
 
 Der Bund deckt bis zu dem in Artikel 12 genannten Betrag Nuklearschäden, die
-wegen Ablaufs der 30jährigen Frist (Art. 10 Abs. 1) gegen den Haftpflichtigen nicht
+wegen Ablaufs der 30-jährigen Frist (Art. 10 Abs. 1) gegen den Haftpflichtigen nicht
 mehr geltend gemacht werden können.
 Art. 14
 
@@ -290,9 +287,8 @@ Beiträge der Haftpflichtigen
 den Inhabern von Kernanlagen und Transportbewilligungen Beiträge. Diese sind
 bestmöglich nach dem Kostendeckungsprinzip zu bemessen.
 2 Der Bundesrat setzt die Höhe der Beiträge fest.
-3 Die vom Bundesrat bezeichnete Behörde veranlagt und erhebt die Beiträge. Gegen
+3 Die vom Bundesrat bezeichnete Behörde veranlagt und erhebt die Beiträge. ...10
 
-ihre Verfügung ist die Verwaltungsgerichtsbeschwerde an das Bundesgericht zulässig.
 Art. 15
 
 Nuklearschadenfonds
@@ -306,6 +302,11 @@ Besondere Fälle
 
 hat, aus allgemeinen Mitteln bis zu dem in Artikel 12 genannten Betrag ausserdem
 Nuklearschäden:
+
+10
+
+Satz aufgehoben durch Anhang Ziff. 71 des Verwaltungsgerichtsgesetzes vom
+17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 
 5
 
@@ -322,13 +323,12 @@ b.
 wenn der Schaden durch eine nicht versicherte Kernanlage oder einen nicht
 versicherten Transport verursacht worden ist;
 
-c.10 wenn der Schaden durch ein geologisches Tiefenlager verursacht worden ist,
+c.11 wenn der Schaden durch ein geologisches Tiefenlager verursacht worden ist,
 das nicht mehr der Kernenergiegesetzgebung untersteht;
-d.11 wenn der Versicherer den Schaden wegen Zahlungsunfähigkeit nicht decken
+d.12 wenn der Versicherer den Schaden wegen Zahlungsunfähigkeit nicht decken
 kann und auch der Haftpflichtige hierzu nicht in der Lage ist;
-e.12 soweit eine Person, die durch ein im Ausland eingetretenes Ereignis in der
-Schweiz einen Nuklearschaden erlitten hat, in jenem Staat keine diesem
-Gesetz entsprechende Entschädigung erlangen kann.
+e.13 soweit eine Person, die durch ein im Ausland eingetretenes Ereignis in der
+Schweiz einen Nuklearschaden erlitten hat, in jenem Staat keine diesem Gesetz entsprechende Entschädigung erlangen kann.
 2 Der Bund kann seine Leistungen herabsetzen oder verweigern, wenn der Geschä-
 
 digte den Schaden grobfahrlässig verursacht hat.
@@ -352,20 +352,18 @@ Wiederherstellung der vollen Deckung
 
 1 Hat der private Versicherer oder der Bund Leistungen erbracht oder Rückstellun-
 
-gen für ein eingetretenes Schadenereignis gemacht, so vermindert sich die
-Deckungssumme entsprechend. Erreichen die Leistungen oder Rückstellungen einen
+gen für ein eingetretenes Schadenereignis gemacht, so vermindert sich die Deckungssumme entsprechend. Erreichen die Leistungen oder Rückstellungen einen
 Zehntel der Deckungssumme, so hat der Versicherer den Versicherungsnehmer und
 die zuständige Bundesbehörde zu benachrichtigen.
-2 Der
+2 Der Versicherungsnehmer hat sich in diesen Fällen zusätzlich bis zur vollen ur-
 
-Versicherungsnehmer hat sich in diesen Fällen zusätzlich bis zur vollen
-ursprünglichen Deckungssumme zu versichern. Die zusätzliche Versicherung deckt
+sprünglichen Deckungssumme zu versichern. Die zusätzliche Versicherung deckt
 jedoch nur Schäden, die nach ihrem Inkrafttreten verursacht werden. In Zweifelsfällen entscheidet die zuständige Behörde über die Pflicht des Versicherungsnehmers
 zur Erhöhung der Deckungssumme unter Würdigung der Höhe der Rückstellungen.
 
-10
 11
 12
+13
 
 6
 
@@ -389,10 +387,9 @@ Unmittelbarer Anspruch. Einreden
 1 Der Geschädigte hat im Rahmen der Versicherungsdeckung ein Forderungsrecht
 
 unmittelbar gegen den Versicherer und den Bund.
-2 Einreden
+2 Einreden aus dem Versicherungsvertrag oder aus dem Versicherungsvertragsgesetz
 
-aus dem Versicherungsvertrag oder aus dem Versicherungsvertragsgesetz13 können dem Geschädigten nicht entgegengehalten werden.
-
+vom 2. April 190814 können dem Geschädigten nicht entgegengehalten werden.
 Art. 20
 
 Rückgriff der Versicherer
@@ -400,9 +397,9 @@ Rückgriff der Versicherer
 1 Der private Versicherer und der Bund haben ein Rückgriffsrecht gegen den Versi-
 
 cherungsnehmer und den Versicherten, soweit sie nach dem Versicherungsvertrag
-oder nach dem Bundesgesetz über den Versicherungsvertrag14 zur Ablehnung oder
-Kürzung ihrer Leistung befugt wären. Sie können ihre Rückgriffsrechte nur soweit
-geltend machen, als dadurch die Geschädigten nicht benachteiligt werden.
+oder nach dem Versicherungsvertragsgesetz vom 2. April 190815 zur Ablehnung
+oder Kürzung ihrer Leistung befugt wären. Sie können ihre Rückgriffsrechte nur
+soweit geltend machen, als dadurch die Geschädigten nicht benachteiligt werden.
 2 Der private Versicherer und der Bund treten soweit in die Rückgriffsrechte des
 
 Haftpflichtigen ein, als dadurch die Geschädigten nicht benachteiligt werden.
@@ -428,8 +425,8 @@ Schädigung bei einer bestimmten Stelle zu melden.
 
 Ersatzansprüche nicht ausschliesst, jedoch den späteren Nachweis eines Zusammenhanges zwischen einem Schaden und dem nuklearen Ereignis erschweren kann.
 
-13
 14
+15
 
 SR 221.229.1
 SR 221.229.1
@@ -445,12 +442,13 @@ Einzige kantonale Instanz
 
 Die Kantone bezeichnen ein Gericht, welches für das ganze Kantonsgebiet als einzige kantonale Instanz über Klagen entscheidet, die wegen eines Nuklearschadens
 erhoben werden.
-Art. 2415
+Art. 2416
 Art. 25
 
 Weiterzug des Entscheides
 
-Der Entscheid des kantonalen Gerichts kann nach den Bestimmungen des Bundesrechtspflegegesetzes16 an das Bundesgericht weitergezogen werden.
+Der Entscheid des kantonalen Gerichts kann nach den Bestimmungen des Bundesrechtspflegegesetzes vom 16. Dezember 194317 an das Bundesgericht weitergezogen
+werden.
 Art. 26
 
 Verfahrensgrundsätze
@@ -470,7 +468,34 @@ Art. 27
 Festsetzung der Gerichts- und Parteikosten
 
 Bei der Festsetzung der Gerichts- und Parteikosten kann der Richter auf die finanziellen Verhältnisse des Pflichtigen Rücksicht nehmen.
+
+16
+17
+
+8
+
+Aufgehoben durch Anhang Ziff. 16 des Gerichtsstandsgesetzes vom 24. März 2000
+(SR 272).
+[BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
+767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
+1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
+Ziff. 13, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665 Ziff. II, 1988 1776 Anhang
+Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5, 1992 288, 1993 274 Art. 75
+Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093 Anhang Ziff. 4, 1996 508
+Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2, 1997 1155 Anhang Ziff. 6
+2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang Ziff. 2, 1999 1118 Anhang
+Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2 505 Ziff. I 1 2355 Anhang
+Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029 Art. 11 Abs. 2, 2002 863 Art. 35
+1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 2003 2133 Anhang Ziff. 7 3543
+Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985 Anhang Ziff. II 1 4719
+Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]. Siehe heute
+das Bundesgerichtsgesetz vom 17. Juni 2005 (SR 173.110).
+
+Kernenergiehaftpflichtgesetz
+
 Art. 28
+
+732.44
 
 Vorläufige Zahlung
 
@@ -486,20 +511,7 @@ Grundsätze
 1 Ist damit zu rechnen, dass die für die Deckung der Schäden zur Verfügung ste-
 
 henden Mittel des Haftpflichtigen, des privaten Versicherers und des Bundes zur
-Befriedigung aller Ansprüche nicht ausreichen (Grossschaden), so stellt die Bundesversammlung in einem allgemeinverbindlichen, dem Referendum nicht unter15
-16
-
-8
-
-Aufgehoben durch Anhang Ziff. 16 des Gerichtsstandsgesetzes vom 24. März 2000
-(SR 272).
-SR 173.110
-
-Kernenergiehaftpflichtgesetz
-
-732.44
-
-stehenden Bundesbeschluss eine Entschädigungsordnung auf. Diese kann das Rückgriffsrecht aller öffentlichen und privaten Versicherungseinrichtungen sowie der
+Befriedigung aller Ansprüche nicht ausreichen (Grossschaden), so stellt die Bundesversammlung in einem allgemeinverbindlichen, dem Referendum nicht unterstehenden Bundesbeschluss eine Entschädigungsordnung auf. Diese kann das Rückgriffsrecht aller öffentlichen und privaten Versicherungseinrichtungen sowie der
 Krankenkassen auf den Haftpflichtigen, unter Vorbehalt von Artikel 20, aufheben.
 Nötigenfalls kann der Bund an den nichtgedeckten Schaden zusätzliche Beiträge
 leisten.
@@ -539,7 +551,13 @@ abzuschliessenden Haftpflichtversicherungen. Der Bundesrat kann entsprechende
 Anordnungen auch auf dem Gebiet der Sozialversicherung und der öffentlichen
 Versicherung treffen.
 
-6. Kapitel: Strafbestimmungen
+9
+
+732.44
+
+Energie
+
+6. Kapitel: Strafbestimmungen18
 Art. 31
 
 Nichterfüllen der Versicherungs- oder Sicherstellungspflicht
@@ -558,18 +576,11 @@ Wer vorsätzlich oder fahrlässig einer Vorschrift dieses Gesetzes oder einer da
 erlassenen Verordnung oder einer aufgrund einer solchen Vorschrift getroffenen
 amtlichen Verfügung nicht nachkommt, wird mit Haft oder mit Busse bis zu 20 000
 Franken bestraft.
-
-9
-
-732.44
 Art. 33
-
-Energie
 
 Zuständigkeit
 
-Das Verwaltungsstrafrechtsgesetz17 findet Anwendung. Verfolgende und urteilende
-Verwaltungsbehörde ist das Bundesamt für Energiewirtschaft.
+Das Verwaltungsstrafrechtsgesetz vom 22. März 197419 findet Anwendung. Verfolgende und urteilende Verwaltungsbehörde ist das Bundesamt für Energie20.
 
 7. Kapitel: Gegenrecht
 Art. 34
@@ -587,35 +598,38 @@ Art. 35
 Vollzug
 
 Der Bundesrat vollzieht dieses Gesetz.
+18
+
+19
+20
+
+10
+
+Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+SR 313.0
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+
+Kernenergiehaftpflichtgesetz
+
 Art. 36
+
+732.44
 
 Änderung und Aufhebung bisherigen Rechts
 
-1. Das Bundesrechtspflegegesetz vom 16. Dezember 194318 wird wie folgt
+1. Das Bundesrechtspflegegesetz vom 16. Dezember 194321 wird wie folgt
 geändert:
-Art. 41 Bst. b19
+Art. 41 Bst. b
 ...
 Art. 45 Bst. c
 ...
 Art. 117 Bst. abis
 ...
-
-17
-18
-19
-
-10
-
-SR 313.0
-SR 173.110. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-Heute: Art. 41 Abs. 1 Bst. b.
-
-Kernenergiehaftpflichtgesetz
-
-732.44
-
-2. Das Bundesgesetz vom 23. Dezember 195920 über die friedliche Verwendung
-der Atomenergie und den Strahlenschutz wird wie folgt geändert:
+2. Das Bundesgesetz vom 23. Dezember 195922 über die friedliche Verwendung der
+Atomenergie und den Strahlenschutz wird wie folgt geändert:
 Art. 12–28
 Aufgehoben
 Art. 35 Abs. 1
@@ -630,32 +644,48 @@ dem Inkrafttreten erkannt werden, tritt der Bund dem Geschädigten gegenüber in
 Recht nicht haftbar war.
 2 Das Vermögen des Fonds für Atomspätschäden (Art. 19 des BG vom 23. Dez.
 
-195921 über die friedliche Verwendung der Atomenergie und den Strahlenschutz)
+195923 über die friedliche Verwendung der Atomenergie und den Strahlenschutz)
 wird auf den nach Artikel 15 dieses Gesetzes errichteten Nuklearschadenfonds
 übertragen.
+21
+
+22
+23
+
+[BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
+767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
+1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
+Ziff. 13, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665 Ziff. II, 1988 1776 Anhang
+Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5, 1992 288, 1993 274 Art. 75
+Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093 Anhang Ziff. 4, 1996 508
+Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2, 1997 1155 Anhang Ziff. 6
+2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang Ziff. 2, 1999 1118 Anhang
+Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2 505 Ziff. I 1 2355 Anhang
+Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029 Art. 11 Abs. 2, 2002 863 Art. 35
+1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 2003 2133 Anhang Ziff. 7 3543
+Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985 Anhang Ziff. II 1 4719
+Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]
+[AS 1960 541, 1987 544, 1993 901 Anhang Ziff. 9, 1994 1933 Art. 48 Ziff. 1, 1995 4954,
+2002 3673 Art. 17 Ziff. 3, 2004 3503 Anhang Ziff. 4. AS 2004 4719 Anhang Ziff. I 1].
+[AS 1960 541, 1987 544, 1993 901 Anhang Ziff. 9, 1994 1933 Art. 48 Ziff. 1, 1995 4954,
+2002 3673 Art. 17 Ziff. 3, 2004 3503 Anhang Ziff. 4. AS 2004 4719 Anhang Ziff. I 1].
+
+11
+
+732.44
 Art. 38
+
+Energie
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 198422
+Datum des Inkrafttretens: 1. Januar 198424
 
-20
-21
-22
-
-[AS 1960 541, 1987 544, 1993 901 Anhang Ziff. 9, 1994 1933 Art. 48 Ziff. 1, 1995 4954,
-2002 3673 Art. 17 Ziff. 3, 2004 3503 Anhang Ziff. 4. AS 2004 4719 Anhang Ziff. I 1].
-[AS 1960 541, 1987 544, 1993 901 Anhang Ziff. 9, 1994 1933 Art. 48 Ziff. 1, 1995 4954,
-2002 3673 Art. 17 Ziff. 3, 2004 3503 Anhang Ziff. 4. AS 2004 4719 Anhang Ziff. I 1].
-BRB vom 5. Dez. 1983 (AS 1983 1897)
-
-11
-
-732.44
+24
 
 12
 
-Energie
+BRB vom 5. Dez. 1983 (AS 1983 1897)

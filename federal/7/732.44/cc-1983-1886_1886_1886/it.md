@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1886_1886_1886"
 title: "Legge federale del 18 marzo 1983 sulla responsabilità civile in materia nucleare (LRCN)"
 short: "LRCN"
 lang: "it"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1886_1886_1886/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1886_1886_1886-20050201-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1886_1886_1886/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1886_1886_1886-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla responsabilità civile in materia nucleare
 732.44
 
 (LRCN)
-del 18 marzo 1983 (Stato 28 dicembre 2004)
+del 18 marzo 1983 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 24quinquies della Costituzione federale1;2
@@ -56,8 +56,8 @@ per evitare o ridurre un pericolo nucleare imminente, escluso il mancato utile.
 
 RU 1983 1886
 1
-[CS 1 3; RU 1957 1065]. Questa disposizione corrisponde agli articoli 90 e 118
-capoverso 2 lettera c della Costituzione federale del 18 aprile 1999 (RS 101).
+[CS 1 3; RU 1957 1065]. Questa disposizione corrisponde agli art. 90 e 118
+cpv. 2 lett. c della Costit. federale del 18 apr. 1999 (RS 101).
 2
 Nuovo testo giusta il n. 3 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
 assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
@@ -299,9 +299,8 @@ Contributi delle persone civilmente responsabili
 presso gli esercenti di impianti nucleari e i titolari di licenze di trasporto, contributi
 calcolati in modo da soddisfare il più possibile al principio della copertura dei costi.
 2 Il Consiglio federale stabilisce l’ammontare dei contributi.
-3 L’autorità designata dal Consiglio federale determina e riscuote i contributi. Contro
+3 L’autorità designata dal Consiglio federale determina e riscuote i contributi. ...10
 
-le sue decisioni, è ammesso il ricorso di diritto amministrativo al Tribunale federale.
 Art. 15
 
 Fondo per danni nucleari
@@ -316,6 +315,9 @@ Casi speciali
 
 nucleari, nei limiti di cui all’articolo 12 e per quanto il danneggiato non abbia causato
 il danno intenzionalmente, quando:
+
+10
+
 a.
 
 non può essere individuato il responsabile;
@@ -324,17 +326,20 @@ b.
 
 il danno è stato causato da un impianto nucleare o da un trasporto non assicurati;
 
+Per. abrogato dal n. 71 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, con effetto dal 1° gen. 2007 (RS 173.32).
+
 5
 
 732.44
 
 Energia
 
-c.10 il danno è stato causato da un deposito in strati geologici profondi che non
+c.11 il danno è stato causato da un deposito in strati geologici profondi che non
 soggiace più alla legislazione in materia di energia nucleare;
-d.11 non vi è copertura per insolvenza dell’assicuratore e nemmeno il responsabile
+d.12 non vi è copertura per insolvenza dell’assicuratore e nemmeno il responsabile
 è in grado di provvedervi;
-e.12 per un sinistro avvenuto all’estero, il danneggiato in Svizzera non può ottenere
+e.13 per un sinistro avvenuto all’estero, il danneggiato in Svizzera non può ottenere
 dallo Stato estero un risarcimento conforme alla presente legge.
 2 La Confederazione può ridurre le proprie prestazioni o negarle quando il danneg-
 
@@ -378,9 +383,9 @@ Azione diretta del danneggiato, eccezioni
 1 Il danneggiato può, nei limiti dell’ammontare previsto nel contratto d’assicurazione,
 
 proporre l’azione direttamente contro l’assicuratore privato e la Confederazione.
-10
 11
 12
+13
 
 6
 
@@ -395,7 +400,7 @@ Responsabilità civile in materia nucleare – L
 
 2 Al danneggiato non sono opponibili eccezioni fondate sul contratto d’assicurazione
 
-o sulla legge federale sul contratto d’assicurazione13.
+o sulla legge federale del 2 aprile 190814 sul contratto d’assicurazione.
 Art. 20
 
 Regresso dell’assicuratore
@@ -403,9 +408,9 @@ Regresso dell’assicuratore
 1 All’assicuratore privato e alla Confederazione è dato il regresso contro lo stipulante e
 
 contro l’assicurato nella misura in cui, secondo il contratto d’assicurazione o la legge
-federale sul contratto d’assicurazione 14 , sarebbero stati autorizzati a negare o a
-decurtare le proprie prestazioni. Essi possono avvalersi del regresso unicamente nella
-misura in cui non siano svantaggiati i danneggiati.
+federale del 2 aprile 190815 sul contratto d’assicurazione, sarebbero stati autorizzati a
+negare o a decurtare le proprie prestazioni. Essi possono avvalersi del regresso
+unicamente nella misura in cui non siano svantaggiati i danneggiati.
 2 Nei diritti di regresso, l’assicuratore privato e la Confederazione sono surrogati al
 
 responsabile soltanto in quanto non siano svantaggiati i danneggiati.
@@ -435,13 +440,8 @@ Giurisdizione cantonale unica
 
 Ogni Cantone designa, per il proprio territorio, un tribunale che giudica, in istanza
 cantonale unica, le azioni promosse per danni nucleari.
-Art. 2415
-Art. 25
+Art. 2416
 
-Impugnazione
-
-La decisione del tribunale cantonale può essere impugnata davanti al Tribunale federale giusta le disposizioni della legge federale sull’organizzazione giudiziaria16.
-13
 14
 15
 16
@@ -449,14 +449,18 @@ La decisione del tribunale cantonale può essere impugnata davanti al Tribunale 
 RS 221.229.1
 RS 221.229.1
 Abrogato dal n. 16 dell’all. alla L del 24 mar. 2000 sul foro (RS 272).
-RS 173.110
 
 7
 
 732.44
-Art. 26
+Art. 25
 
 Energia
+
+Impugnazione
+
+La decisione del tribunale cantonale può essere impugnata davanti al Tribunale federale giusta le disposizioni della legge federale del 16 dicembre 1943 17 sull’organizzazione giudiziaria.
+Art. 26
 
 Principi applicabili alla procedura
 
@@ -493,7 +497,28 @@ dell’assicuratore privato e della Confederazione non bastino a soddisfare tutt
 pretese (grandi sinistri), l’Assemblea federale, mediante decreto di obbligatorietà
 generale non sottostante a referendum, stabilisce un ordinamento sulle indennità.
 Quest’ultimo può sopprimere, con riserva dell’articolo 20, il diritto di regresso degli
-istituti d’assicurazione pubblici e privati e quello delle casse ammalati contro la persona civilmente responsabile. All’occorrenza, la Confederazione può concedere prestazioni suppletive per i danni non coperti.
+istituti d’assicurazione pubblici e privati e quello delle casse ammalati contro la per17
+
+8
+
+[CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
+1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31
+n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1,
+1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33 let. a,
+1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n. 3
+4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6
+2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273
+all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art. 11
+cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7 3543
+all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685 all. n. 7.
+RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul Tribunale federale
+(RS 173.110).
+
+Responsabilità civile in materia nucleare – L
+
+732.44
+
+sona civilmente responsabile. All’occorrenza, la Confederazione può concedere prestazioni suppletive per i danni non coperti.
 2 Affinché tutti i fondi disponibili siano equamente ripartiti, detto ordinamento sta-
 
 bilisce i principi generali sul risarcimento dei danneggiati. Esso può, ove occorra,
@@ -504,13 +529,7 @@ autorità speciale e indipendente. Contro le decisioni di tale autorità deve es
 ricorso al Tribunale federale.
 4 Il Consiglio federale prende i necessari provvedimenti cautelari.
 
-8
-
-Responsabilità civile in materia nucleare – L
-
 Art. 30
-
-732.44
 
 Mutamento dell’obbligo di prestazione, premi di ripartizione
 
@@ -534,7 +553,7 @@ la deduzione dei premi di ripartizione dalle prestazioni dell’assicurazione.
 giusta gli articoli 11, 12 e 18. Il Consiglio federale può prendere misure analoghe
 nell’ambito delle assicurazioni sociali e di quelle di diritto pubblico.
 
-Capitolo 6: Disposizioni penali
+Capitolo 6:18 Disposizioni penali
 Art. 31
 
 Inadempimento dell’obbligo d’assicurazione o di costituzione
@@ -553,12 +572,24 @@ Contravvenzioni
 Chiunque, intenzionalmente o per negligenza, viola una prescrizione della presente
 legge o di una sua ordinanza o una decisione presa in virtù delle medesime, è punito
 con l’arresto o con la multa sino a 20 000 franchi.
+
+18
+
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la
+chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo della
+LF del 13. dic. 2002 (RU 2006 3459).
+
+9
+
+732.44
 Art. 33
+
+Energia
 
 Competenza
 
-È applicabile la legge federale sul diritto penale amministrativo17. L’Ufficio federale
-dell’energia è l’autorità amministrativa competente per il perseguimento e il giudizio.
+È applicabile la legge federale del 22 marzo 197419 sul diritto penale amministrativo.
+L’Ufficio federale dell’energia è l’autorità amministrativa competente per il perseguimento e il giudizio.
 
 Capitolo 7: Reciprocità
 Art. 34
@@ -567,17 +598,6 @@ responsabile l’esercente di un impianto nucleare sito in Svizzera o il titolar
 licenza di trasporto accordata dalla Svizzera, il risarcimento sul fondamento della
 presente legge è dovuto nella misura in cui lo Stato interessato preveda, nei confronti
 della Svizzera, un trattamento almeno equivalente. La copertura massima non deve
-
-17
-
-RS 313.0
-
-9
-
-732.44
-
-Energia
-
 però essere inferiore ai 50 milioni di franchi, nemmeno se lo Stato interessato prevede
 un limite meno elevato della responsabilità civile.
 
@@ -591,18 +611,40 @@ Art. 36
 
 Modificazioni di leggi federali
 
-1. La legge federale del 16 dicembre 194318 sull’organizzazione giudiziaria
+1. La legge federale del 16 dicembre 194320 sull’organizzazione giudiziaria
 è modificata come segue:
-Art 41 lett. b19
+Art 41 lett. b
 ...
 Art. 45 lett. c
 ...
+
+19
+20
+
+10
+
+RS 313.0
+[CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
+1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31
+n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1986 926 art. 59 n. 1,
+1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33 let. a, 1990 938 n. III cpv. 5,
+1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n. 3 4093 all. n. 4, 1996 508
+art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6 2465 all. n. 5, 1998 2847
+all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1
+2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904
+art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7 3543 all. n. II 4 lett. a 4557
+all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131
+cpv. 1].
+
+Responsabilità civile in materia nucleare – L
+
+732.44
+
 Art. 117 lett. abis
 ...
-2. La legge federale del 23 dicembre 195920 su l’uso pacifico dell’energia nucleare
-e la protezione contro le radiazioni è modificata come segue:
+2. La legge federale del 23 dicembre 195921 su l’uso pacifico dell’energia nucleare e
+la protezione contro le radiazioni è modificata come segue:
 Art. 12 a 28
-
 Abrogati
 Art. 35 cpv. 1
 ...
@@ -615,25 +657,9 @@ Disposizioni transitorie
 perti successivamente, la Confederazione risponde secondo il nuovo diritto, in vece
 del responsabile, in quanto questi non sia tenuto al risarcimento in virtù del diritto
 anteriore.
-
-18
-19
-20
-
-10
-
-RS 173.110. Le modificazioni qui appresso sono inserite nella L menzionata.
-Ora: art. 41 cpv. 1 lett. b.
-[RU 1960 571, 1987 544, 1993 901 all. n. 9, 1994 1933 art. 48 n. 1, 1995 4954,
-2002 3673 art. 17 n. 3, 2004 3503 all. n. 4. [RU 2004 4719 all. n. I 1].
-
-Responsabilità civile in materia nucleare – L
-
-732.44
-
 2 Il patrimonio del Fondo per danni nucleari tardivi (art. 19 della legge del 23 dic.
 
-195921) è trasferito al Fondo per danni nucleari, istituito giusta l’articolo 15 della
+195922) è trasferito al Fondo per danni nucleari, istituito giusta l’articolo 15 della
 presente legge.
 Art. 38
 
@@ -642,11 +668,14 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 198422
+Data dell’entrata in vigore: 1° gennaio 198423
 
 21
 22
+23
 
+[RU 1960 571, 1987 544, 1993 901 all. n. 9, 1994 1933 art. 48 n. 1, 1995 4954,
+2002 3673 art. 17 n. 3, 2004 3503 all. n. 4. [RU 2004 4719 all. n. I 1].
 [RU 1960 571, 1983 1886 art. 36 n. 2, 1987 544, 1993 901 all. n. 9, 1994 1933 art. 48 n. 1,
 1995 4954, 2002 3673 art. 17 n. 3, 2004 3503 all. n. 4. [RU 2004 4719 all. n. I 1].
 DCF del 5 dic. 1983 (RU 1983 1897).
