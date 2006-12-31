@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.550"
 title: "Vollziehungsverordnung zum Bundesgesetz über die direkte Bundessteuer"
 lang: "rm"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/42892/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/42893/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8049"
 format: "pdf"
 ---
@@ -166,9 +166,9 @@ Art.
 2. Recurs (art. 140 al. 1, art. 144 al. 5 LTFD)
 
 1 Recurs cunter decisiuns da protesta ston vegnir inoltrads a la dretgira administrativa dal chantun Grischun.
-2 L'autezza dals custs da la procedura da recurs sa drizza tenor las disposiziuns da la lescha davart la giurisdicziun
+2 11 La summa dals custs da la procedura da recurs sa drizza tenor las disposiziuns da la lescha davart la giurisdicziun
 
-administrativa 11 en il chantun Grischun.
+administrativa.
 Art.
 
 9
@@ -234,8 +234,7 @@ Art.
 
 15
 
-2. Provisiun d'incassament per la taglia a la funtauna
-(art. 13 OTF)
+2. Provisiun d'incassament per la taglia a la funtauna (art. 13 OTF)
 
 Per sia cooperaziun survegn il debitur da la prestaziun suttamessa a la taglia ina provisiun d'incassament da 2
 pertschient da la taglia a la funtauna facturada.
@@ -341,10 +340,6 @@ DG 350.000
 versiun tenor il CCG dals 30 da mars 1999; M dals 17 da november 1998, 209; PCG 1998/99, 518; entrà en vigur il 1. da
 schaner 2001
 
-11
-
-DG 370.100
-
 12
 
 CS 642.11
@@ -358,9 +353,9 @@ DG 350.000
 sa basond sin l'art. 161 al. 1 LTFD en cumbinaziun cun l'art. 1 da l'ordinaziun davart la scadenza ed ils tschains da la
 taglia federala directa dispona l'administraziun chantunala da taglia dal Grischun: 1. Las taglias federalas directas da
 las persunas giuridicas che na termineschan l'onn da gestiun betg cun l'onn chalendar, scadan dus mais suenter la
+
 conclusiun da l'onn da gestiun. 2. Resalvads restan ils termins da scadenza spezials tenor l'art. 161 al. 3 e 4 LTFD. Cf.
 publicaziun en il fegl uffizial dal chantun dals 30 da december 1994
-
 15
 
 abolì tenor CCG dals 30 da mars 1999; vesair A tar l'art. 6
