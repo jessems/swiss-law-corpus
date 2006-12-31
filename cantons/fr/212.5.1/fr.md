@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "212.5.1"
 title: "Gesetz über die Organisation des Vormundschaftswesens"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/26642/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/26643/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5805"
 format: "pdf"
 ---
@@ -74,12 +74,12 @@ renseignements sur l’administration tutélaire.
 4 Elle procède, au moins une fois par an, à des inspections et à des
 contrôles des justices de paix. Elle peut déléguer à cet effet son président
 qui doit, dans ce cas, lui faire rapport sur son activité.
+
 Art. 5
 b) Recours
 La chambre des tutelles du tribunal d’arrondissement connaît des recours
 interjetés contre les décisions rendues par la justice de paix en sa qualité
 d’autorité tutélaire.
-
 Art. 6
 c) Autres attributions
 1 La chambre des tutelles du tribunal d’arrondissement prononce, en
@@ -94,14 +94,13 @@ Organisation tutélaire – L
 
 212.5.1
 
+Art. 6a
+
 Abis. Commission de surveillance en matière de privation de
 liberté à des fins d’assistance
 Les tâches et les compétences de la Commission de surveillance en matière
 de privation de liberté à des fins d’assistance sont régies par la législation
 spéciale.
-
-Art. 6a
-
 Art. 7
 
 B. Chambre des tutelles du Tribunal cantonal
@@ -120,6 +119,7 @@ Commission de surveillance en matière de privation de liberté à des fins
 d’assistance.
 6 Elle peut procéder, chaque fois qu’elle le juge nécessaire, à des
 inspections et à des contrôles des justices de paix.
+
 Art. 8
 b) Recours
 1 La Chambre des tutelles du Tribunal cantonal connaît des recours
@@ -353,25 +353,8 @@ peut ordonner qu’elle soit exécutée nonobstant recours.
 et fait, s’il y a lieu, compléter la procédure.
 CHAPITRE III
 Service de l’enfance et de la jeunesse
-Art. 28
-I. En général
-Il y a, pour le canton, un Service de l’enfance et de la jeunesse chargé
-d’assurer la protection des mineurs et la coopération entre les autorités de
-tutelle, les autorités judiciaires et administratives et les institutions
-publiques et privées dans les domaines concernant les mineurs et
-l’administration des tutelles et curatelles.
-Art. 29
-II. Organisation
-1 L’organisation et les attributions du Service de l’enfance et de la jeunesse
-sont arrêtées par le Conseil d’Etat.
-2 ...
-
-8
-
-Organisation tutélaire – L
-
-212.5.1
-
+Art. 28 et 29
+...
 CHAPITRE IV
 Dispositions finales et transitoires
 Art. 30
@@ -380,6 +363,13 @@ La loi d’application du code civil suisse pour le canton de Fribourg du 22
 novembre 1911, revisée en son article 317 par la loi du 17 mai 1920, est
 modifiée comme il suit dès l’entrée en vigueur de la présente loi :
 ...
+
+8
+
+Organisation tutélaire – L
+
+212.5.1
+
 Art. 31
 II. Pouvoir réglementaire du Conseil d’Etat
 Le Conseil d’Etat édicte les dispositions nécessaires à l’exécution de la
