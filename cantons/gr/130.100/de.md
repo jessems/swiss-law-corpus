@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "130.100"
 title: "Bürgerrechtsgesetz des Kantons Graubünden"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/50532/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/50533/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9553"
 format: "pdf"
 ---
@@ -373,10 +373,15 @@ Art.
 Rechtsschutz
 
 1 Ablehnende Entscheide sind zu begründen.
-2 Entscheide der Bürgergemeinde können mit Rekurs an das Verwaltungsgericht weitergezogen werden.
-3 Entscheide des zuständigen kantonalen Amtes oder Departements können mit Verwaltungsbeschwerde weitergezogen
+2
 
-werden. Regierungsentscheide können mit Rekurs beim Verwaltungsgericht angefochten werden.
+5 Entscheide der Bürgergemeinde können mit Beschwerde an das Verwaltungsgericht weitergezogen werden.
+
+3
+
+6 Entscheide des zuständigen kantonalen Amtes oder Departements können mit Verwaltungsbeschwerde
+
+weitergezogen werden. Regierungsentscheide können mit Beschwerde beim Verwaltungsgericht angefochten werden.
 V.
 Art.
 
@@ -386,7 +391,7 @@ Schlussbestimmungen
 Aufhebung bisherigen Rechts
 
 Mit In-Kraft-Treten dieses Gesetzes wird das Gesetz über Erwerb und Verlust des Kantons- und Gemeindebürgerrechts
-vom 6. Juni 1993 5 aufgehoben.
+vom 6. Juni 1993 7 aufgehoben.
 Art.
 
 27
@@ -411,7 +416,7 @@ Art.
 Referendum und In-Kraft-Treten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 6 dieses Gesetzes.
+2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 8 dieses Gesetzes.
 
 Endnoten
 1
@@ -432,9 +437,19 @@ BR 175.050
 
 5
 
-AGS 1993, 2744 und AGS 2003, KA 3955
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3308, am 1. Januar 2007
+in Kraft getreten.
 
 6
+
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3308, am 1. Januar 2007
+in Kraft getreten.
+
+7
+
+AGS 1993, 2744 und AGS 2003, KA 3955
+
+8
 
 Die Referendumsfrist ist am 7. Dezember 2005 unbenutzt abgelaufen. Mit RB vom 13. Dezember 2005 auf den 1. Januar
 2006 in Kraft gesetzt
