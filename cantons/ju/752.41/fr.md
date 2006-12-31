@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "752.41"
 title: "Loi sur l’utilisation des eaux"
 lang: "fr"
-version: "1979-01-01"
-source: "https://www.lexfind.ch/tolv/45443/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/45448/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8470"
 format: "pdf"
 ---
@@ -13,8 +13,9 @@ format: "pdf"
 
 Loi
 sur l’utilisation des eaux1)
-du 26 octobre 1978
 
+(Abrogée le 28 octobre 2015, avec effet au 1er février 2016)
+du 26 octobre 1978
 L'Assemblée constituante de la République et Canton du Jura,
 vu l'article 75 de la loi fédérale du 22 décembre 1916 sur l'utilisation des
 forces hydrauliques (dénommée ci-après "loi fédérale")2),
@@ -68,7 +69,7 @@ particulier celles d'un produit moyen de plus de 300 litres à la minute;
 c) les sources qui sortent de terre avec une puissance telle qu'elles
 constituent une rivière ou un ruisseau au sens de la lettre a ci-dessus,
 en particulier celles dont le débit moyen est de plus de 300 litres à la
-minute
+minute.
 3
 
 Des droits privés au sens de la disposition ci-dessus ne peuvent être
@@ -366,12 +367,12 @@ en chevaux, le mode d'utilisation et l'usage de l'énergie;
 c) une description des ouvrages et installations;
 d) des prescriptions obligatoires à titre général, telles que touchant la
 responsabilité et le domicile juridique;
-e) des prescriptions sur la durée, le transfert, le renouvellement, le
-retour à l'Etat, la déchéance et le rachat de la concession;
 
 6
 
 752.41
+e) des prescriptions sur la durée, le transfert, le renouvellement, le
+retour à l'Etat, la déchéance et le rachat de la concession;
 f) des dispositions sur l'exploitation et l'entretien de l'usine et du cours
 d'eau;
 g) des dispositions touchant à la pêche;
@@ -422,15 +423,15 @@ force hydraulique est entravée durablement par des travaux publics
 modifiant de manière défavorable le cours d'eau ou son débit, et que le
 dommage ne peut pas du tout être réparé en adaptant l'usine aux
 nouvelles conditions ou qu'il ne peut l'être qu'avec des frais excessifs.
-3
-
-L'indemnité doit être payée par l'auteur des travaux modifiant le cours
-d'eau.
 
 7
 
 752.41
 
+3
+
+L'indemnité doit être payée par l'auteur des travaux modifiant le cours
+d'eau.
 Responsabilité
 des
 concessionnaires
@@ -486,6 +487,10 @@ communes ou associations de communes ont droit au
 renouvellement, à l'expiration de la durée de concession, à moins que
 des raisons d'intérêt public ne s'y opposent. Une concession ainsi
 renouvelée ne peut pas être transférée à des particuliers;
+
+8
+
+752.41
 b) à une société coopérative ou une société anonyme, dont les parts
 sociales ou actions sont au moins pour les quatre cinquièmes en
 possession de l'Etat ou de communes jurassiennes ou des deux
@@ -497,11 +502,6 @@ droit de retour à la communauté.
 Le Département renouvelle la concession à des concessionnaires qui
 emploient l'énergie produite essentiellement pour les besoins de leur
 exploitation industrielle ou artisanale.
-
-8
-
-752.41
-
 Conditions et
 refus du
 renouvellement
@@ -549,6 +549,11 @@ installations, si elles peuvent être employées avantageusement, pour
 continuer d'utiliser l'eau. Si l'Etat renonce aux droits que lui confère le
 retour de la concession à la collectivité, sans qu'il y ait renouvellement de
 la concession, l'article 30, alinéa 1, de la présente loi est applicable.
+
+9
+
+752.41
+
 b) par suite de
 renonciation
 
@@ -565,10 +570,6 @@ l'usine, ou prolongés après coup par l'autorité concédante, n'ont pas
 été observés;
 b) lorsque d'autres délais fixés lors de l'octroi de la concession n'ont pas
 été respectés;
-
-9
-
-752.41
 c) lorsque la section de cours d'eau concédée n'a pas été utilisée cinq
 années consécutivement après l'achèvement de l'ouvrage et que
 l'usine n'est pas mise en service, malgré avertissement, dans le délai
@@ -608,6 +609,11 @@ rachat
 Art. 31 1 L'acte de concession peut réserver le rachat, moyennant
 indemnité, des installations hydrauliques et électriques d'une usine avant
 l'expiration de la durée de concession.
+
+10
+
+752.41
+
 2
 
 Le terme de cette reprise ne peut cependant pas être fixé avant
@@ -624,11 +630,6 @@ Art. 32 1 Pour des raisons d'intérêt public, l'autorité concédante peut en
 tout temps retirer ou restreindre la concession, moyennant pleine
 indemnité. Le retrait sera signifié au concessionnaire au moins trois ans
 d'avance.
-
-10
-
-752.41
-
 2
 
 En cas de litige, le Tribunal fédéral statue sur la légitimité du retrait et
@@ -671,6 +672,11 @@ Si le concessionnaire meurt, ses héritiers peuvent demander à l'autorité
 concédante que la concession soit transférée à leur nom. La demande
 est admise si les conditions légales et celles figurant dans la concession
 sont remplies.
+
+11
+
+752.41
+
 3
 
 Si les travaux de construction sont entrepris ou si l'usine est en service,
@@ -683,11 +689,6 @@ Quand la concession est demandée pour une société à fonder, le
 requérant fournira à l'autorité concédante tous renseignements requis.
 Dans ce cas, la concession est accordée dès que la nouvelle société est
 fondée.
-
-11
-
-752.41
-
 B. Utilisation des droits de force hydraulique
 1. Exécution des travaux et surveillance
 Exécution des
@@ -733,6 +734,11 @@ nature.
 
 Celui-ci peut, dans des cas particuliers, autoriser avant reconnaissance
 l'exploitation provisoire d'une usine achevée.
+
+12
+
+752.41
+
 Surveillance de
 l'usine
 
@@ -751,11 +757,6 @@ Relevés
 
 Art. 42 1 L'Office des eaux et de la protection de la nature est autorisé à
 prendre connaissance de la gestion des concessionnaires.
-
-12
-
-752.41
-
 2
 
 Dans l'année qui suit la réception de l'ouvrage, les concessionnaires
@@ -801,8 +802,12 @@ Comptabilité
 
 Art. 45 Des prescriptions sur la comptabilité des entreprises électriques
 peuvent être édictées par ordonnance du Gouvernement (art. 119).
-2. Protection des sites, pêche, navigation et flottage, hydrométrie
 
+13
+
+752.41
+
+2. Protection des sites, pêche, navigation et flottage, hydrométrie
 Sauvegarde des
 beautés
 naturelles
@@ -822,10 +827,6 @@ Art. 47 Les concessionnaires sont tenus d'établir les installations
 nécessaires pour la protection de la pêche et, au besoin, de les
 améliorer, ainsi que de prendre toutes mesures appropriées. Les
 dispositions fédérales et cantonales sur la pêche demeurent réservées.
-
-13
-
-752.41
 
 b) maintien d'une
 certaine quantité
@@ -872,6 +873,10 @@ aménagés et dans les nouveaux lits de rivière d'eaux publiques
 appartient à l'Etat, sans égard aux conditions de propriété des
 installations.
 
+14
+
+752.41
+
 Protection de la
 navigation
 
@@ -891,11 +896,6 @@ desserviront les installations nécessaires conformément aux instructions
 de l'Office des eaux et de la protection de la nature. Les frais en résultant
 devront être convenablement proportionnés à l'importance de la
 navigation.
-
-14
-
-752.41
-
 Flottage
 
 Art. 53 1 Les concessionnaires qui construisent de nouvelles usines
@@ -930,6 +930,10 @@ l'acquisition des biens-fonds et droits réels nécessaires à la construction,
 à la transformation ou à l'agrandissement de l'usine, ainsi que des droits
 d'usage, publics ou privés, qui s'y opposeraient.
 
+15
+
+752.41
+
 Fourniture d'eau
 aux communes
 
@@ -948,11 +952,6 @@ en cas d'incendie et pour les exercices de sapeurs-pompiers.
 
 En cas de litige, l'Office des eaux et de la protection de la nature statue,
 sous réserve de recours au Gouvernement.
-
-15
-
-752.41
-
 Utilisation de
 l'eau
 
@@ -1000,6 +999,10 @@ sur l'introduction du Code civil suisse, pour l'établissement d'installations
 servant à la production, à l'amélioration et à l'accroissement de la force
 hydraulique.
 
+16
+
+752.41
+
 Droit d'adhérer
 
 Art. 61 1 Tout usager qui peut prouver son intérêt en l'affaire a le droit
@@ -1022,11 +1025,6 @@ Les autres litiges entre associés seront vidés par les tribunaux civils.
 Art. 62 1 Si la formation d'une société coopérative présente un avantage
 notable pour la majeure partie des usagers d'un cours d'eau ou d'une
 section de cours d'eau, le Département peut ordonner qu'elle soit fondée.
-
-16
-
-752.41
-
 2
 
 Si les droits d'utilisation concernent plusieurs cantons, la décision du
@@ -1061,6 +1059,10 @@ des statuts et à la dissolution de la société.
 
 Toute modification doit être soumise à l'approbation du Département.
 
+17
+
+752.41
+
 5
 
 Le Département peut modifier ultérieurement les statuts pour les
@@ -1084,10 +1086,6 @@ l'étranger
 Art. 65 L'eau pour la génération de force hydraulique et l'énergie
 électrique produite ne peuvent être dérivées ou exportées à l'étranger
 sans l'autorisation du Conseil fédéral.
-
-17
-
-752.41
 
 Dérivation hors
 du canton
@@ -1118,6 +1116,11 @@ privés, ou des cours d'eau publics en vertu de droits privés, est soumise
 
 Toute usine hydraulique sur ces cours d'eau doit être autorisée par le
 Département.
+
+18
+
+752.41
+
 3
 
 Le Département veille à ce que les prescriptions légales soient
@@ -1139,13 +1142,9 @@ Art. 68 Les forces hydrauliques de cours d'eau privés nécessaires pour
 des buts publics peuvent être expropriées. L'expropriation, compétant au
 Parlement, peut porter sur les constructions, ouvrages et installations qui
 servent à l'utilisation de la force hydraulique, ainsi que sur les biensfonds et les droits qui s'y rattachent.
-
-18
-
-752.41
-
 D. Frais, sûretés, émoluments et redevances pour les droits de
 forces hydrauliques
+
 Principe
 
 Art. 69 1 Le requérant ou concessionnaire bonifiera à l'Etat :
@@ -1179,6 +1178,11 @@ l'extension, le renouvellement ou le transfert de la concession. Le
 Parlement détermine, par voie de décret, les taux, les bases d'évaluation
 et de calcul, ainsi que les principes qui régissent la perception des
 redevances.
+
+19
+
+752.41
+
 2
 
 Si la redevance n'est pas payée malgré avertissement, la concession
@@ -1203,10 +1207,6 @@ Art. 73 1 L'Office des eaux et de la protection de la nature peut exiger du
 requérant ou concessionnaire qu'il fournisse des sûretés :
 a) pour les frais résultant de l'examen et de la liquidation de la
 demande, y compris d'éventuelles expertises de tiers;
-
-19
-
-752.41
 b) pour tout dommage causé à l'Etat et aux propriétaires fonciers
 intéressés par les travaux effectués pour l'établissement du projet;
 c) pour les dommages qui pourraient résulter de la construction ou de
@@ -1231,6 +1231,11 @@ Art. 74 1 L'enlèvement de chaleur d'eaux publiques quelconques au
 moyen d'installations de pompes hydrothermiques, etc., constitue un
 droit de souveraineté de l'Etat et nécessite une concession délivrée par
 le Gouvernement.
+
+20
+
+752.41
+
 2
 
 Les conditions, la procédure, ainsi que les prestations financières
@@ -1251,11 +1256,6 @@ industriels, artisanaux, agricoles ou domestiques) est soumise à
 concession. Cette dernière est accordée par le Gouvernement, lequel,
 pour des concessions portant sur un débit inférieur à 100 litres/seconde,
 peut déléguer ses attributions au Département.
-
-20
-
-752.41
-
 2
 
 Le prélèvement d'eau potable opéré sur des cours d'eau publics pour
@@ -1287,6 +1287,11 @@ annoncés à l'Office des eaux et de la protection de la nature.
 Le droit de dériver des sources et des eaux souterraines provenant de
 fonds privés peut être interdit ou soumis à certaines conditions, lorsque
 les motifs mentionnés à l'article 82 sont donnés.
+
+21
+
+752.41
+
 2. Conditions et octroi de la concession
 Demande
 
@@ -1317,10 +1322,6 @@ Art. 79 Les articles 12, 13, 14 et 17 de la présente loi, qui règlent le
 dépôt public, la procédure d’opposition, l'examen de la demande, la
 décision, l'acte de concession, sont applicables par analogie.
 
-21
-
-752.41
-
 Compétition
 
 Art. 80 1 Quand il y a plusieurs requérants, aura préférence celui dont
@@ -1334,6 +1335,8 @@ règle générale à l'usage domestique.
 
 Garanties
 
+Les communes ont la priorité sur les particuliers.
+
 Art. 81 1 En cas de besoin, l'autorité concédante insère dans l'acte de
 concession des clauses de garantie, portant en particulier sur un emploi
 économique, les modifications du niveau de l'eau souterraine, la qualité
@@ -1341,11 +1344,13 @@ de l'eau et les conditions pour la dérivation et le déversement dans un
 autre cours d'eau.
 2
 
-Refus
-
-Les communes ont la priorité sur les particuliers.
-
 Les droits privés des tiers sont réservés.
+
+22
+
+752.41
+
+Refus
 
 Art. 82 Une concession peut notamment être refusée ou soumise à des
 conditions spéciales, lorsque :
@@ -1376,11 +1381,6 @@ public. Cette durée est de quatre-vingts ans au maximum.
 
 Les dispositions des articles 23 et 24 de la présente loi sont applicables
 par analogie.
-
-22
-
-752.41
-
 Renouvellement
 
 Art. 85 1 A son expiration, la concession sera renouvelée en règle
@@ -1399,6 +1399,10 @@ Caducité
 
 Art. 86 Les dispositions concernant la caducité d'une concession (art.
 28, 29 et 30) sont applicables par analogie.
+
+23
+
+752.41
 
 Transfert
 
@@ -1438,11 +1442,6 @@ Les installations aménagées avant le 16 mars 1948 en vertu de droits
 privés ou conformément à l'article 24 de l'ancienne loi bernoise du
 26 mai 1907 concernant l'utilisation des forces hydrauliques sont
 exemptes de la taxe.
-
-23
-
-752.41
-
 CHAPITRE V : Alimentation en eau, canalisation et épuration des
 eaux
 A. Autorisation et exécution
@@ -1457,6 +1456,11 @@ d'ordures est, pour autant qu'il s'agisse d'agglomérations ou de zones
 d'habitations d'une certaine étendue, en principe de la compétence des
 communes, de leurs sections ou de syndicats de communes. Demeurent
 réservées les dispositions concernant la zone agricole.
+
+24
+
+752.41
+
 2
 
 La haute surveillance de l'Etat selon l'article 43 de la loi sur les
@@ -1500,10 +1504,6 @@ installations et aménagements qui servent à la protection des eaux ou
 qui peuvent porter atteinte aux eaux, tels que :
 a) les installations d'épuration et les canalisations pour l'évacuation des
 eaux usées dans un cours d'eau;
-
-24
-
-752.41
 b) les installations d'élimination des ordures, des cadavres d'animaux et
 d'autres résidus;
 c) les installations et les dispositifs pour le dépôt et le transport de
@@ -1518,6 +1518,11 @@ conformément aux articles 12, 13, 14 et 17 de la présente loi.
 
 Le Gouvernement peut décider que les installations de moindre
 importance ne sont pas soumises à autorisation.
+
+25
+
+752.41
+
 4
 
 Le Département prescrit les mesures destinées à la protection des
@@ -1564,11 +1569,6 @@ qu'ils soient ne peuvent être déversés dans une eau qu'avec
 l'autorisation de l'Office des eaux et de la protection de la nature; ils
 doivent au préalable avoir été épurés ou rendus inoffensifs d'une autre
 manière.
-
-25
-
-752.41
-
 4
 
 Les dépôts de déchets, de cadavres d'animaux et de matières solides
@@ -1577,6 +1577,11 @@ dans l'eau ou à proximité sont interdits s'il peut en résulter une pollution
 de l'eau ou une atteinte importante aux sites. L'Office des eaux et de la
 protection de la nature peut autoriser des exceptions dans des cas
 spéciaux.
+
+26
+
+752.41
+
 5
 
 Si les dépôts et les gravières existent déjà, les mesures nécessaires
@@ -1625,11 +1630,6 @@ disponible.
 
 Il est loisible aux communes de restreindre la consommation de l'eau
 dans certaines limites.
-
-26
-
-752.41
-
 3
 
 Prise
@@ -1639,6 +1639,11 @@ En cas de litige, le juge administratif statue.
 Art. 98 1 Lorsqu'il existe une installation publique d'alimentation en eau
 potable, les habitants de la région qu'elle dessert ont l'obligation d'y
 prendre l'eau dont ils ont besoin.
+
+27
+
+752.41
+
 2
 
 Ils sont cependant affranchis de cette obligation lorsqu'ils disposent
@@ -1692,7 +1697,7 @@ Lorsqu'il s'agit de maisons isolées ou de groupes de maisons, les
 propriétaires pourvoient eux-mêmes, dans la règle, aux installations
 nécessaires.
 
-27
+28
 
 752.41
 
@@ -1747,6 +1752,11 @@ que lorsque les travaux s'accomplissent dans des conditions difficiles.
 
 Les prestations de l'Etat au sens du chiffre 3 sont subordonnées à une
 contribution équitable de la commune lorsque celle-ci n'est pas ellemême maître de l'ouvrage.
+
+29
+
+752.41
+
 Calcul des
 subventions
 a) montant
@@ -1755,13 +1765,8 @@ Art. 103 1 Les subventions cantonales sont calculées selon les
 dispositions relatives à la compensation financière.
 2
 
-Un décret du Parlement fixe les cotisations et les principes d'une
+Un décret du Parlement fixe les conditions et les principes d'une
 évaluation uniforme des prestations de l'Etat.
-
-28
-
-752.41
-
 b) dépenses
 prises en
 considération
@@ -1805,6 +1810,11 @@ usées ou l'élimination de boues résiduaires, d'ordures ou d'autres résidus
 exigeront des usagers le paiement d'émoluments équitables. Demeurent
 réservées les contributions prélevées sur les propriétaires fonciers en
 vertu d'autres prescriptions légales.
+
+30
+
+752.41
+
 2
 
 Ces émoluments doivent en principe être calculés de façon à couvrir
@@ -1812,11 +1822,6 @@ les frais d'exploitation et d'entretien des installations ou parties
 d'installations et à permettre le service des intérêts et de l'amortissement
 du capital engagé, de même que la création d'un fonds de
 renouvellement.
-
-29
-
-752.41
-
 CHAPITRE VI : Registre des
 hydraulique
 Registre des
@@ -1870,6 +1875,11 @@ Les intérêts justifiés seront sauvegardés, en particulier ceux que le
 détenteur peut avoir à l'observation du secret. Dans des cas spéciaux,
 une indemnité équitable peut être versée au détenteur. Dans ce cas, les
 documents sont à la libre disposition de l'Etat.
+
+31
+
+752.41
+
 4
 
 La carte hydrogéologique est à la disposition gratuite des offices
@@ -1879,10 +1889,6 @@ entend consulter la carte ou en obtenir des extraits.
 5
 
 Le Gouvernement édictera les dispositions d'exécution nécessaires.
-
-30
-
-752.41
 
 CHAPITRE VII : Litiges, peines et mesures administratives
 Litiges
@@ -1898,22 +1904,19 @@ concession, ressortissent à la Cour administrative.
 Dispositions
 pénales
 
-Art. 111 1 Est puni d'amende quiconque :
+Art. 111 1 Est puni de l'amende jusqu'à 40 000 francs quiconque :
 a) établit un projet sur le terrain sans l'autorisation requise par la
 présente loi;
 b) entreprend la construction d'une installation pour utiliser l'eau sans
-être en possession d'une concession ou autorisation;
+être en possession d'une concession ou d'une autorisation;
 c) met en service une installation sans être en possession d'une
-concession ou autorisation, ou avant la réception officielle;
+concession ou d'une autorisation, ou avant la réception officielle;
 d) enfreint gravement les clauses de la concession ou de l'autorisation,
-ou ne se conforme pas aux instructions de l'autorité compétente.
+ou ne se conforme pas aux instructions de l'autorité compétente.13)
 2
 
-Dans les cas très graves, ainsi qu'en cas de récidive, une peine d'arrêts
-ou d'amende de 10 000 francs au maximum peut être prononcée. Il y a
-récidive lorsque celui qui a été condamné en application de la présente
-loi se rend coupable d'une nouvelle infraction dans un délai de trois ans
-à partir du jour où le jugement a acquis force exécutoire.
+Dans les cas très graves, une peine d'amende de 70 000 francs au plus
+peut être prononcée.13)
 3
 
 Lorsque l'infraction implique la soustraction d'émoluments ou de la taxe
@@ -1923,6 +1926,11 @@ ou à la concession, soit à l'autorisation. Le juge requerra d'abord un
 rapport de l'Office des eaux et de la protection de la nature concernant le
 montant de la redevance soustraite et le rétablissement de l'ordre
 régulier.
+
+32
+
+752.41
+
 4
 
 Quand l'infraction est commise dans l'activité d'une personne morale ou
@@ -1936,11 +1944,6 @@ les droits d'une partie.
 
 Les dispositions de la loi fédérale sur la protection des eaux contre la
 pollution10) sont réservées.
-
-31
-
-752.41
-
 Attributions des
 autorités
 compétentes
@@ -1979,6 +1982,11 @@ exécuter aux frais des intéressés (exécution par substitution).
 Les conduites publiques peuvent être fixées dans la même procédure
 que les alignements. L'approbation du tracé relève de la compétence du
 Département.
+
+33
+
+752.41
+
 3
 
 Il est interdit aux propriétaires des biens-fonds traversés par les
@@ -1998,11 +2006,6 @@ Les dispositions de la loi sur les constructions s'appliquent par analogie
 Le Département peut établir, en application par analogie des
 prescriptions sur la procédure du plan de route, le tracé des conduites
 d'importance régionale.
-
-32
-
-752.41
-
 6
 
 Le propriétaire foncier dédommagé de tout inconvénient ne peut exiger
@@ -2039,6 +2042,11 @@ Art. 115 1 La police de protection des eaux incombe :
 1. au personnel de l'Etat et des communes chargé de la surveillance
 des eaux;
 2. aux organes de la police cantonale et communale.
+
+34
+
+752.41
+
 2
 
 La haute surveillance est exercée par le Département, la surveillance
@@ -2061,11 +2069,6 @@ d'exécuter cette tâche. Les communes mettent à disposition, en règle
 générale, les constructions destinées à abriter ce matériel. Elles veillent
 à ce que les centres d'intervention soient desservis par le personnel
 spécialisé nécessaire.
-
-33
-
-752.41
-
 5
 
 L'Etat peut verser des contributions appropriées pour le traitement
@@ -2095,6 +2098,11 @@ leur durée. Demeure réservé l'article 112, lettre c.
 
 Elles seront pour le surplus mises en harmonie avec la présente loi
 dans la mesure où l'intérêt public l'exige.
+
+35
+
+752.41
+
 Déclaration de
 droits aux eaux
 d'usage
@@ -2125,11 +2133,6 @@ pour l'octroi de concession de pompes hydrothermiques (art. 74);
 3. les prestations de l'Etat en faveur d'installations pour l'alimentation en
 eau, et l'épuration des eaux usées, l'élimination des ordures, des
 cadavres d'animaux et autres résidus (art. 102 et 103).
-
-34
-
-752.41
-
 2
 
 Le Gouvernement édicte par voie d'ordonnance d'autres prescriptions
@@ -2151,6 +2154,11 @@ d'intervention pour la protection des eaux, la répartition des frais
 occasionnés par ceux-ci, ainsi que la délimitation des compétences;
 8. les produits de lessive et matières premières difficiles à biodégrader
 ou nuisibles à la santé.
+
+36
+
+752.41
+
 Entrée en
 vigueur
 
@@ -2187,6 +2195,10 @@ RS 814.20
 RSJU 722.11
 12) er
 1 janvier 1979
+13)
+Nouvelle teneur selon le ch. XVlll de la loi du 22 novembre 2006 modifiant les actes
+législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier
+2007
 2)
 
-35
+37
