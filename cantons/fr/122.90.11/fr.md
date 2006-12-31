@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.90.11"
 title: "Beschluss über die Haushaltsführung der Verwaltungseinheiten, die versuchsweise die Führung mit Leistungsauftrag anwenden"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/23327/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/23329/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5314"
 format: "pdf"
 ---
@@ -49,9 +49,9 @@ Gestion par mandats de prestations, règles de gestion financière – A
 
 122.90.11
 
-La gestion par mandats de prestations nécessite des dérogations, à certaines
-conditions, à la spécialité qualitative (transfert d’un produit à un autre
-produit), à la spécialité quantitative (compensation d’un crédit
+La gestion par mandats de prestations nécessite des dérogations, à
+certaines conditions, à la spécialité qualitative (transfert d’un produit à un
+autre produit), à la spécialité quantitative (compensation d’un crédit
 supplémentaire d’un produit par un autre) et à la spécialité temporelle
 (possibilité de procéder à un report sur l’exercice suivant d’un solde de
 crédit disponible sur un produit et/ou un groupe de produits).
@@ -98,6 +98,7 @@ Gestion par mandats de prestations, règles de gestion financière – A
 
 Il introduit notamment des dérogations au principe comptable des
 spécialités qualitative, quantitative et temporelle.
+
 Art. 3
 
 Crédits pluriannuels
@@ -113,6 +114,7 @@ Comptabilité financière
 La comptabilité financière, fondée sur le modèle comptable harmonisé
 actuel, sert de référence pour tous les contrôles financiers à opérer,
 notamment par rapport aux dérogations autorisées aux articles 9 et 10.
+
 Art. 5
 Subsidiarité
 Pour autant que le présent arrêté n’en dispose pas autrement, les
@@ -149,9 +151,9 @@ Crédit supplémentaire
 1 Le dépassement de crédit prévisible entraînant une aggravation
 (péjoration) du solde des charges et des revenus d’un groupe de produits
 doit faire l’objet d’une demande de crédit supplémentaire.
-2 Le crédit supplémentaire est destiné à compléter un crédit budgétaire d’un
-groupe de produits. Il est octroyé par le Conseil d’Etat, préalablement à
-l’engagement de la dépense.
+2 Le crédit supplémentaire est destiné à compléter un crédit budgétaire
+d’un groupe de produits. Il est octroyé par le Conseil d’Etat, préalablement
+à l’engagement de la dépense.
 3 Le crédit supplémentaire doit être compensé, en principe, par une
 réduction équivalente du crédit budgétaire alloué à un autre groupe de
 produits.
@@ -162,11 +164,8 @@ une autre Direction.
 5 Les crédits supplémentaires sont soumis périodiquement au Grand
 Conseil avec les autres demandes de crédits supplémentaires.
 Art. 10
-
 Report de crédit sous forme de provision
-
 1 Pour un même groupe de produits, si les crédits prévus ne sont pas ou que
-
 partiellement utilisés à la fin d’un exercice comptable, un report de crédit,
 à comptabiliser sous la forme d’une provision, peut être effectué aux
 conditions suivantes :
@@ -194,7 +193,7 @@ Gestion par mandats de prestations, règles de gestion financière – A
 
 Art. 11
 1 Cet arrêté entre en vigueur le 1er janvier 2001 et expire le 31 décembre
-2006.
+2007.
 2 Il est publié dans la Feuille officielle et inséré dans le Bulletin des lois.
 
 5
