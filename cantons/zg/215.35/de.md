@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "215.35"
 title: "Gesetz über den Gebührentarif im Grundbuchwesen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/106078/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/106081/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20204"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ beschliesst:
 Handänderungsgebühren
 §1
 Grundsatz
-Der Kanton erhebt für die Verrichtungen des Grundbuchamtes die in diesem Gesetz festgelegten Gebühren.
+Der Kanton erhebt für die Verrichtungen des Grundbuch- und Vermessungsamtes4) die in diesem Gesetz festgelegten Gebühren.
 §2
 Berechnungsgrundlage
 1
@@ -37,10 +37,12 @@ der V vom 22. Febr. 1910 betr. das Grundbuch – SR 211.432.1) – GS 21, 421; n
 SR 210
 3)
 BGS 111.1
+4)
+Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 779); in Kraft am 1. Jan. 2007.
 1)
 
 1
-1. 4. 2003 - 22
+2. A. – 1. 1. 2007 – 0
 
 215.35
 3
@@ -55,11 +57,12 @@ mit Einschluss der Zugehör berechnet.
 Fehlt eine Handänderungssumme oder liegt sie offensichtlich unter dem
 Wert des Grundstückes, wird der Berechnung die amtliche Schätzung zugrunde gelegt.
 3
-Fehlt eine amtliche Schätzung oder entspricht sie nicht mehr den wirklichen Verhältnissen zur Zeit der Handänderung, kann das Grundbuchamt das
-Grundstück von der amtlichen Schätzungskommission auf Kosten der gebührenpflichtigen Partei schätzen lassen.
+Fehlt eine amtliche Schätzung oder entspricht sie nicht mehr den wirklichen Verhältnissen zur Zeit der Handänderung, kann das Grundbuch- und
+Vermessungsamt1) das Grundstück von der amtlichen Schätzungskommission
+auf Kosten der gebührenpflichtigen Partei schätzen lassen.
 4
-Bei überbauten Grundstücken kann das Grundbuchamt auch auf den Assekuranzwert zum jeweiligen Indexstand abstellen; bei nicht überbauten
-Grundstücken kann es Vergleichswerte berücksichtigen.
+Bei überbauten Grundstücken kann das Grundbuch- und Vermessungsamt1) auch auf den Assekuranzwert zum jeweiligen Indexstand abstellen; bei
+nicht überbauten Grundstücken kann es Vergleichswerte berücksichtigen.
 5
 Wird die Handänderung durch einen Tauschvertrag oder durch Baulandumlegungen bewirkt, ist die Handänderungsgebühr für jedes beteiligte
 Grundstück gesondert zu beziehen.
@@ -76,12 +79,14 @@ Die Gebühr beträgt 4 Promille bei:
 2. Überführung von Gesamteigentum in Alleineigentum und umgekehrt.
 2
 Die Gebühr beträgt 2 Promille bei:
-1. Übertragung von Eigentum zwischen Eltern und Kindern, zwischen Geschwistern und zwischen Grosseltern und Enkeln;1)
+1. Übertragung von Eigentum zwischen Eltern und Kindern, zwischen Geschwistern und zwischen Grosseltern und Enkeln;2)
 2. Handänderung infolge Zwangsverwertung mit Einschluss von Freihandverkäufen im Konkurs- und Nachlassverfahren;
 1)
+2)
 
 2
 
+Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 779); in Kraft am 1. Jan. 2007.
 Fassung gemäss Änderung vom 1. Juli 1993 (GS 24, 271)
 
 215.35
@@ -120,7 +125,7 @@ Bei Kollektiv- und Kommanditgesellschaften bleibt der Gesellschafterwechsel geb�
 Fassung gemäss Änderung vom 1. Juli 1993 (GS 24, 271)
 
 3
-1. 4. 2003 - 22
+2. A. – 1. 1. 2007 – 0
 
 215.35
 2. Abschnitt
@@ -150,7 +155,7 @@ Konzessionen
 Für die Eintragung einer Wasserrechtskonzession (Art. 8 GBV1)) oder eines Bergwerkes (Art. 10 GBV) beträgt die Gebühr die Hälfte der jährlichen
 Konzessionsgebühr, mindestens aber Fr. 50.–.
 2
-Für die Übertragung eines in Absatz 1 genannten Rechtes werden die
+Für die Übertragung eines in Abs.1 genannten Rechtes werden die
 Handänderungsgebühren erhoben.
 3
 Für die Löschung eines solchen Rechtes beträgt die Gebühr Fr. 100.–.
@@ -174,10 +179,10 @@ V vom 22. Febr. 1910 betr. das Grundbuch (SR 211.432.1).
 
 215.35
 § 12
-Selbständige und dauernde Rechte
+Selbstständige und dauernde Rechte
 1
-Für die Eintragung von selbständigen und dauernden Rechten wie Baurechte und Quellenrechte wird eine Gebühr von 2 Promille der vereinbarten
-Gegenleistung, mindestens jedoch Fr. 30.–, erhoben.
+Für die Eintragung von selbstständigen und dauernden Rechten wie
+Baurechte und Quellenrechte wird eine Gebühr von 2 Promille der vereinbarten Gegenleistung, mindestens jedoch Fr. 30.–, erhoben.
 2
 Bei zeitlich wiederkehrenden Leistungen wird die Gebühr von der
 Summe der vereinbarten Gegenleistungen, jedoch höchstens vom zwanzigfachen Betrag der durchschnittlichen jährlichen Gegenleistung, berechnet.
@@ -211,7 +216,7 @@ Die Gebühr beträgt 0,5 Promille der Pfandsumme für:
 1. die Aufteilung eines Grundpfandrechtes;
 2. die Zusammenlegung von Grundpfandrechten.
 5
-1. 4. 2003 - 22
+2. A. – 1. 1. 2007 – 0
 
 215.35
 § 16
@@ -313,7 +318,7 @@ Fr. 20.–
 V vom 22. Febr. 1910 betr. das Grundbuch (SR 211.432.1).
 
 7
-1. 4. 2003 - 22
+2. A. – 1. 1. 2007 – 0
 
 215.35
 8. Muss eine Vormerkung auf mehr als drei Grundbuchblättern gemacht werden, ist bei Grundstücken im Sinne von
@@ -329,7 +334,6 @@ der Vormerkungsgebühr erhoben.
 12. Für die Löschung einer Vormerkung beträgt die Gebühr
 Fr. 5.–. Löschungen, die der Grundbuchverwalter von
 Amtes wegen vornimmt, sind gebührenfrei.
-
 § 19
 Anmerkungen
 Für Anmerkungen werden folgende Gebühren erhoben:
@@ -347,6 +351,10 @@ nach Art. 646 und 712 ZGB) für jedes weitere Blatt ein Zuschlag von Fr. 5.– u
 die Gebühr
 Löschungen, die der Grundbuchverwalter von Amtes wegen
 vornimmt, sind gebührenfrei.
+§ 20
+Verschiedene Eintragungen und Verrichtungen
+Für verschiedene Eintragungen und Verrichtungen werden
+folgende Grundgebühren erhoben:
 8
 
 Fr. 20.–
@@ -355,10 +363,6 @@ Fr. 50.–
 Fr. 5.–
 
 215.35
-§ 20
-Verschiedene Eintragungen und Verrichtungen
-Für verschiedene Eintragungen und Verrichtungen werden
-folgende Grundgebühren erhoben:
 1. Anlegen eines Grundbuchblattes (für alle Grundstücke im
 Sinne von Art. 943 ZGB)
 Fr. 50.–
@@ -371,7 +375,7 @@ Fr. 5.–
 Änderungen aufgrund einer amtlichen Mitteilung sind gebührenfrei.
 4. Namensänderung natürlicher Personen
 Fr. 50.–
-sowie Anderung in der Firmenbezeichnung von Gesellschaften und juristischen Personen
+sowie Änderung in der Firmenbezeichnung von Gesellschaften und juristischen Personen
 5. Bereinigung von Dienstbarkeiten und Grundlasten bei Teilung oder Vereinigung von Grundstücken für jede Dienstbarkeit und Grundlast
 je Fr. 5.–
 6. Bereinigung von Vormerkungen und Anmerkungen
@@ -392,23 +396,27 @@ Grundpfandrechten, Grundpfandrechtsänderungen und Nachrückungsrechten wird ein
 Für die Beurkundung von Kaufverträgen durch den Grundbuchverwalter beträgt die Gebühr Fr. 100.– bis Fr. 200.–.
 3
 Für Beglaubigungen im Sinne des Beurkundungsgesetzes bezieht das
-Grundbuchamt eine Gebühr von Fr. 5.–.
+Grundbuch- und Vermessungsamt1) eine Gebühr von Fr. 5.–.
 § 22
 Auskunftserteilung
 1
-Einfache Auskünfte über Grundbucheintragungen sind im allgemeinen
+Einfache Auskünfte über Grundbucheintragungen sind im Allgemeinen
 für die aus dem Grundbuch Berechtigten unentgeltlich. Für weitergehende
-9
-1. 4. 2003 - 22
-
-215.35
 Auskünfte und solche, welche mit Abklärungen verbunden sind, kann eine
 Gebühr von höchstens Fr. 50.– erhoben werden.
-2
+4)
+
+Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 779); in Kraft am 1. Jan. 2007.
+
+9
+2. A. – 1. 1. 2007 – 0
+
+215.35
 Die Gebühr beträgt für:
 1. Grundbuchauszüge Fr. 3.– pro Seite;
 2. Schriftliche Auskünfte, Bescheinigungen, Abschriften und Fotokopien,
 je nach Arbeitsaufwand, Fr. 3.– bis Fr. 50.–.
+2
 
 3. Abschnitt
 Allgemeine Bestimmungen
@@ -437,7 +445,7 @@ zum Zwecke der Abrundung landwirtschaftlicher Betriebe zusammenhängen (Art. 954
 3. vom Bund, dem Kanton Zug, den Einwohner-, Bürger- und Kirchgemeinden.
 1)
 
-Fassung gemäss Änderung vom 22. Dezember 1998 (GS 26, 191)
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191)
 
 10
 
@@ -450,21 +458,19 @@ Körperschaften, Anstalten und Stiftungen ganz oder teilweise erlassen.
 § 26
 Inkasso und Rechnungsstellung
 1
-Das Grundbuchamt zieht die dem Kanton zustehenden Gebühren ein.
+Das Grundbuch- und Vermessungsamt4) zieht die dem Kanton zustehenden Gebühren ein.
 2
-Bei Handänderungen, die dem Grundbuchamt von einer Gemeindekanzlei angemeldet werden, stellt das Grundbuchamt die Gebührenrechnung der
-Gemeindekanzlei zu.
+Bei Handänderungen, die dem Grundbuch- und Vermessungsamt von
+einer Gemeindekanzlei angemeldet werden, stellt das Grundbuch- und Vermessungsamt die Gebührenrechnung der Gemeindekanzlei zu.4)
 3
 Die Gemeindekanzlei zieht in diesen Fällen die Gebühren des Kantons
 und der Gemeinden gemäss dem vertraglich vereinbarten Verteiler ein.
 4
-Das Grundbuchamt ist berechtigt, vor der Eintragung Bezahlung oder
-Sicherstellung der Gebühren zu verlangen.
+Das Grundbuch- und Vermessungsamt4) ist berechtigt, vor der Eintragung Bezahlung oder Sicherstellung der Gebühren zu verlangen.
 5
 Die Parteien haften für die Gebühren solidarisch.
 6
-Das Grundbuchamt hat die eingegangenen Gebühren periodisch der
-Staatskasse abzuliefern.
+Das Grundbuch- und Vermessungsamt4) hat die eingegangenen Gebühren periodisch der Staatskasse abzuliefern.
 7
 Die Finanzdirektion erlässt über Rechnungsstellung, Führung der Rechnungsbücher usw. nähere Weisungen.
 § 27
@@ -477,18 +483,23 @@ den vierfachen Betrag zu entrichten.
 Der Nachbezug verjährt nach Ablauf von zehn Jahren.
 § 28
 Anteilsmässiger Bezug
-Befinden sich die Grundstücke in mehreren Gemeinden, stellt das Grundbuchamt der anmeldenden Gemeindekanzlei eine Gesamtrechnung unter Angabe der einzelnen Gemeindeanteile zu. Die Gemeindekanzlei zieht die gesamte Gebühr ein und richtet nach Eingang der Zahlung die Gemeindeanteile aus.
+Befinden sich die Grundstücke in mehreren Gemeinden, stellt das
+Grundbuch- und Vermessungsamt4) der anmeldenden Gemeindekanzlei eine
 BGS 851.211
 Fassung gemäss § 24 WFG vom 30. Jan. 2003 (GS 27, 699); in Kraft am 1. Jan. 2003.
 3)
-Fassung gemäss § 4 Bst. k) Änderung DelV vom 3. Okt. 2000 (GS 26, 731); in Kraft am 14. Okt. 2000.
+Fassung gemäss § 4 Bst. k Änderung DelV vom 3. Okt. 2000 (GS 26, 731); in Kraft am 14. Okt. 2000.
+4)
+Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 779); in Kraft am 1. Jan. 2007.
 1)
 2)
 
 11
-1. 4. 2003 - 22
+2. A. – 1. 1. 2007 – 0
 
 215.35
+Gesamtrechnung unter Angabe der einzelnen Gemeindeanteile zu. Die Gemeindekanzlei zieht die gesamte Gebühr ein und richtet nach Eingang der
+Zahlung die Gemeindeanteile aus.
 § 29
 Beschwerde
 1
@@ -542,11 +553,11 @@ GS 14, 441
 3)
 GS 17, 422
 4)
-Gemeint ist der ursprüngliche Wortlaut von § 19 des G vom 20. Februar 1975 über das Spitalwesen
+Gemeint ist der ursprüngliche Wortlaut von § 19 des G vom 20. Febr. 1975 über das Spitalwesen
 (GS 20, 545).
 5)
 Vom Bundesrat genehmigt am 13. Mai 1980 mit Ausnahme von § 29 (Verstoss gegen Art. 104 der V vom
-22. Febr. l910 betr. das Grundbuch – SR 211.432.1) –GS 21, 421; nachträglich hat der Bundesrat aber auch
+22. Febr. l910 betr. das Grundbuch – SR 211.432.1) – GS 21, 421; nachträglich hat der Bundesrat aber auch
 § 29 genehmigt (Mitteilung der Bundeskanzlei vom 22. Okt. 1980 an die Staatskanzlei).
 6)
 SR 211.432.1
@@ -554,4 +565,4 @@ SR 211.432.1
 2)
 
 13
-1. 4. 2003 - 22
+2. A. – 1. 1. 2007 – 0
