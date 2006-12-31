@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/834_834_834"
 title: "Legge federale del 22 marzo 1985 concernente l'utilizzazione dell'imposta sugli oli minerali a destinazione vincolata e di altri mezzi a destinazione vincolata per il traffico stradale e aereo (LUMin)"
 short: "LUMin"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/834_834_834/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-834_834_834-20050101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/834_834_834/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-834_834_834-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -56,7 +56,8 @@ minerali, in vigore dal 1° gen. 1997 (RS 641.61).
 Abbreviazione introdotta dal n. I della LF del 9 mar. 1999, in vigore dal 1° gen. 2000
 (RU 1999 2202; FF 1998 4241).
 3
-[CS 13; RU 1958 806, 1983 445, 1994 268, 1996 1491]. A queste disposizioni corrispondono ora gli art. 82, 83, 86, 131 cpv. 1 lettera e e cpv. 2 della Cost. federale del
+[CS 13; RU 1958 806, 1983 445, 1994 268, 1996 1491]. A queste disposizioni
+corrispondono ora gli art. 82, 83, 86, 131 cpv. 1 lettera e e cpv. 2 della Cost. federale del
 18 apr. 1999 (RS 101).
 4
 Nuovo testo giusta l’art. 6 n. 3 della LF dell’8 ott. 2000 sul trasferimento del traffico,
@@ -77,26 +78,17 @@ tenuto conto in tutto il presente testo.
 
 Lavori pubblici
 
-1.
-
-contributi per la soppressione o la sicurezza dei passaggi a livello, per
-binari di raccordo privati e per altri provvedimenti intesi a separare il
-traffico pubblico da quello privato;
-contributi per il promovimento del traffico combinato e del trasporto di
+1.8 contributi per provvedimenti intesi a separare il traffico pubblico da
+quello privato e contributi a binari di raccordo privati,
+2. contributi per il promovimento del traffico combinato e del trasporto di
 veicoli stradali accompagnati;
-...8
-contributi per provvedimenti protettivi dell’ambiente, resi necessari dal
+3. ...9
+4. contributi per provvedimenti protettivi dell’ambiente, resi necessari dal
 traffico stradale;
-contributi per provvedimenti protettivi del paesaggio, resi necessari dal
+5. contributi per provvedimenti protettivi del paesaggio, resi necessari dal
 traffico stradale;
-contributi per opere di protezione contro le forze della natura lungo le
+6. contributi per opere di protezione contro le forze della natura lungo le
 strade;
-
-2.
-3.
-4.
-5.
-6.
 d.
 
 per contributi non direttamente vincolati ad opere:
@@ -144,9 +136,12 @@ per quattro anni; ammonta almeno al 12 per cento del prodotto dell’imposta sug
 minerali assegnati al traffico stradale.
 
 8
+9
 
 2
 
+Nuovo testo giusta il n. I 8 della LF del 19 dic. 2003 sul programma di sgravio 2003,
+in vigore dal 1° gen. 2007 (RU 2004 1633 1647 4625 n. II; FF 2003 4857).
 Abrogato dal n. I 7 della LF del 24 mar. 1995 concernente le misure di risanamento 1994
 (RU 1995 3517 5365, 1998 2308 art. 1; FF 1995 I 65).
 
@@ -207,14 +202,14 @@ finanziaria.
 nazionale assume un interesse predominante per tutto il Paese, il Consiglio federale
 può eccezionalmente aumentare la partecipazione oltre l’aliquota massima. Tale aliquota non può però essere superata di più del 7 per cento delle spese computabili.
 4 I costi di costruzione di impianti ai sensi dell’articolo 6 della legge federale dell’8
-marzo 19609 sulle strade nazionali che servono prevalentemente interessi cantonali,
+marzo 196010 sulle strade nazionali che servono prevalentemente interessi cantonali,
 regionali o locali e che sono costruiti per desiderio dei Cantoni, sono interamente
 assunti dal Cantone che li ha domandati. A titolo eccezionale la Confederazione può
 garantire un aiuto finanziario del 15-30 per cento delle spese computabili, a seconda
-della capacità finanziaria del Cantone.10
+della capacità finanziaria del Cantone.11
 
-9
 10
+11
 
 RS 725.11
 Introdotto dal n. I 7 della LF del 24 mar. 1995 concernente le misure di risanamento 1994,
@@ -251,7 +246,7 @@ d.
 le spese per i provvedimenti protettivi dell’ambiente e del paesaggio, come
 anche per opere di protezione contro le forze della natura.
 
-e.11 le spese delle installazioni per la sicurezza e per il decongestionamento delle
+e.12 le spese delle installazioni per la sicurezza e per il decongestionamento delle
 strade, come i centri d’intervento per la lotta contro gli incidenti chimici, i
 dispositivi per il controllo del peso, le corsie e le aree di posteggio.
 2 Non sono computabili le spese per gli impianti accessori lungo le strade nazionali,
@@ -267,24 +262,24 @@ somme dovute dal Cantone, oppure accordare mutui in casi di rigore. Il Consiglio
 federale stabilisce le modalità di pagamento.
 
 Sezione 2: Partecipazione alle spese di manutenzione e d’esercizio
-Art. 1012
+Art. 1013
 
 Aliquote di partecipazione
 
 1 La manutenzione e l’esercizio delle strade nazionali comprendono la grande manu-
 
 tenzione e il rinnovo nonché la manutenzione corrente.
-2 La Confederazione assume l’80-90 per cento delle spese computabili per la manu-
+2 La Confederazione assume l’80–90 per cento delle spese computabili per la manu-
 
 tenzione delle strade nazionali. Se un Cantone deve sopportare, per la manutenzione
 delle sue strade nazionali, oneri eccessivi rispetto al suo interesse per la strada e alla
 sua capacità finanziaria, il Consiglio federale può aumentare l’aliquota al massimo
 del 7 per cento delle spese computabili oltre la quota massima.
-3 La Confederazione assume il 40-80 per cento delle spese computabili per l’eser-
+3 La Confederazione assume il 40–80 per cento delle spese computabili per l’eser-
 
 cizio delle strade nazionali. Se un Cantone deve sopportare, per l’esercizio delle sue
-strade nazionali, oneri eccessivi rispetto al suo interesse per la strada e alla sua capa11
-12
+strade nazionali, oneri eccessivi rispetto al suo interesse per la strada e alla sua capa12
+13
 
 4
 
@@ -305,7 +300,7 @@ secondo i loro oneri per le strade nazionali, il loro interesse per le medesime 
 capacità finanziaria.
 5 Per le spese di grande manutenzione e di rinnovo di impianti ai sensi dell’articolo 6
 
-della legge federale dell’8 marzo 196013 sulle strade nazionali che servono prevalentemente interessi cantonali, regionali o locali e che sono stati costruiti per desiderio dei Cantoni, la Confederazione può concedere aiuti finanziari della medesima
+della legge federale dell’8 marzo 196014 sulle strade nazionali che servono prevalentemente interessi cantonali, regionali o locali e che sono stati costruiti per desiderio dei Cantoni, la Confederazione può concedere aiuti finanziari della medesima
 entità che per la loro costruzione.
 Art. 11
 
@@ -321,8 +316,8 @@ gestione.
 l’agibilità e la sicurezza delle strade, come i servizi di protezione, lo sgombero della
 neve, la pulizia delle carreggiate e delle corsie di sosta, la manutenzione delle strisce
 mediane e delle scarpate, i lavori necessari per una prontezza permanente d’esercizio
-degli impianti di regolazione del traffico, come anche le piccole riparazioni.14 Computabili sono le spese per la progettazione, i lavori propriamente detti, la sorveglianza e la gestione.
-3 ...15
+degli impianti di regolazione del traffico, come anche le piccole riparazioni.15 Computabili sono le spese per la progettazione, i lavori propriamente detti, la sorveglianza e la gestione.
+3 ...16
 4 Il Consiglio federale stabilisce dettagliatamente le spese computabili e determina le
 
 modalità di pagamento.
@@ -337,9 +332,9 @@ Rete delle strade principali
 
 costruzione contribuisce la Confederazione.
 
-13
 14
 15
+16
 
 RS 725.11
 Nuovo testo giusta l’art. 6 n. 3 della LF dell’8 ott. 2000 sul trasferimento del traffico,
@@ -394,7 +389,7 @@ Aliquote dei contributi
 1 I contributi della Confederazione alle spese di sistemazione o di costruzione delle
 
 strade principali nella regione delle Alpi e nel Giura ammontano al 40–70 per cento
-e, fuori di queste regioni, al 15–55 per cento delle spese computabili.16
+e, fuori di queste regioni, al 15–55 per cento delle spese computabili.17
 2 Il Consiglio federale determina le aliquote dei contributi secondo l’interesse del
 
 Cantone alla strada, la sua capacità finanziaria, i suoi oneri stradali e il costo
@@ -405,13 +400,13 @@ oneri eccessivi rispetto alla sua capacità finanziaria, il Consiglio federale p
 del 5 per cento delle spese computabili.
 3bis Non sono versati contributi ai progetti le cui spese computabili sono inferiori a
 
-2,5 milioni di franchi.17
+2,5 milioni di franchi.18
 4 Il Consiglio federale stabilisce i presupposti del contributo e, uditi i Cantoni, asse-
 
 gna i fondi ai programmi pluriennali.
 
-16
 17
+18
 
 6
 
@@ -463,7 +458,7 @@ Art. 16
 Diritto d’espropriazione
 
 I Cantoni possono prescrivere nelle loro disposizioni esecutive che le espropriazioni
-devono essere eseguite secondo la legge federale del 20 giugno 193018 sull’espropriazione. In questo caso, è loro conferito il diritto d’espropriazione secondo
+devono essere eseguite secondo la legge federale del 20 giugno 193019 sull’espropriazione. In questo caso, è loro conferito il diritto d’espropriazione secondo
 l’articolo 3 capoverso 2 della legge suddetta.
 Art. 17
 
@@ -471,7 +466,7 @@ Costruzione, manutenzione ed esercizio
 
 I Cantoni costruiscono, provvedono alla manutenzione ed esercitano le strade principali.
 
-18
+19
 
 RS 711
 
@@ -481,23 +476,18 @@ RS 711
 
 Lavori pubblici
 
-Capitolo 5: Altri contributi direttamente vincolati alle opere
+Capitolo 5: Altri contributi al finanziamento di misure tecniche
 Sezione 1:
-Contributi per la soppressione o la sicurezza dei passaggi a livello, per
-binari di raccordo privati e per altri provvedimenti intesi a separare i
-modi traffico
+Contributi per provvedimenti intesi a separare il traffico pubblico
+da quello privato e contributi a binari di raccordo privati20
 Art. 18
 
 Principio
 
-1 La Confederazione promuove la soppressione o la sicurezza dei passaggi a livello e
+1 La Confederazione promuove i provvedimenti intesi a separare il traffico pubblico
 
-sostiene i provvedimenti per separare il traffico pubblico da quello privato. Hanno
-priorità i provvedimenti atti ad aumentare rapidamente ed efficacemente la sicurezza
-del traffico o a proteggere l'ambiente. La Confederazione può inoltre sussidiare la
-costruzione di binari di raccordo privati.
-2 Nella determinazione dei contributi per la costruzione, il completamento e la trasformazione di impianti di sicurezza nei passaggi a livello, è tenuto parimente conto
-delle spese di manutenzione e di rinnovo.
+da quello privato.21
+2 ...22
 3 La Confederazione versa i suoi contributi per i costi complessivi.
 
 Art. 19
@@ -508,24 +498,40 @@ Aliquote dei contributi
 2 Il Consiglio federale determina le aliquote dei contributi secondo il costo dei prov-
 
 vedimenti e la capacità finanziaria degli interessati.
-3 Se gli interessati devono sopportare, per la soppressione o la sicurezza dei passaggi
+3 Se per provvedimenti intesi a separare i modi di traffico gli interessati devono
 
-a livello oppure per provvedimenti intesi a separare i modi di traffico, oneri eccessivi
-rispetto alla loro capacità finanziaria, il Consiglio federale può aumentare l'aliquota
-oltre la quota massima. Tale quota non può però essere superata di più del 10 per
-cento delle spese computabili.
+sopportare oneri eccessivi rispetto alla loro capacità finanziaria, il Consiglio federale
+può aumentare l’aliquota oltre la quota massima.23 Tale quota non può però essere
+superata di più del 10 per cento delle spese computabili.
 4 Il Consiglio federale assegna i fondi dopo aver udito i Cantoni.
 
-Art. 20
+Art. 2024
 
 Rapporto con altre quote ed altri contributi (strade nazionali e strade
 principali)
 
-Gli articoli 18 e 19 sono applicabili par analogia se, per la soppressione o la sicurezza dei passaggi a livello oppure per provvedimenti tecnici intesi a separare i modi di
-traffico, le quote o i contributi sono già stati pagati in base al diritto concernente le
-strade nazionali o le strade principali.
+Gli articoli 18 e 19 sono applicabili par analogia se, per provvedimenti tecnici intesi
+a separare i modi di traffico, le quote o i contributi sono già versati in base al diritto
+concernente le strade nazionali o le strade principali.
+
+20
+21
+22
+23
+24
 
 8
+
+Nuovo testo giusta il n. I 8 della LF del 19 dic. 2003 sul programma di sgravio 2003,
+in vigore dal 1° gen. 2007 (RU 2004 1633 1647 4625 n. II; FF 2003 4857).
+Nuovo testo giusta il n. I 8 della LF del 19 dic. 2003 sul programma di sgravio 2003,
+in vigore dal 1° gen. 2007 (RU 2004 1633 1647 4625 n. II; FF 2003 4857).
+Abrogato dal n. I 8 della LF del 19 dic. 2003 sul programma di sgravio 2003, con effetto
+dal 1° gen. 2007 (RU 2004 1633 1647 4625 n. II; FF 2003 4857).
+Nuovo testo giusta il n. I 8 della LF del 19 dic. 2003 sul programma di sgravio 2003,
+in vigore dal 1° gen. 2007 (RU 2004 1633 1647 4625 n. II; FF 2003 4857).
+Nuovo testo giusta il n. I 8 della LF del 19 dic. 2003 sul programma di sgravio 2003,
+in vigore dal 1° gen. 2007 (RU 2004 1633 1647 4625 n. II; FF 2003 4857).
 
 Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
 
@@ -553,7 +559,7 @@ tire riduzioni tariffali rispondenti alle esigenze della politica dei trasporti 
 
 secondo la necessità tecnica e il grado d’urgenza.
 
-Sezione 3:... 19
+Sezione 3:... 25
 Art. 23 e 24
 
 Sezione 4:
@@ -577,7 +583,7 @@ Entità dei contributi
 
 protezione dell’ambiente.
 
-19
+25
 
 Abrogata dal n. I 7 della LF del 24 mar. 1995 concernente le misure di risanamento 1994
 (RU 1995 3517 5365, 1998 2308 art. 1; FF 1995 I 65).
@@ -607,7 +613,7 @@ sistemazione di tali strade, i necessari provvedimenti di protezione ecologica c
 Sezione 5:
 Contributi per i provvedimenti protettivi del paesaggio, resi necessari
 dal traffico stradale
-Art. 2820
+Art. 2826
 
 Principio
 
@@ -633,7 +639,7 @@ Nel caso di costruzione o di sistemazione di strade nazionali e di strade princi
 necessari provvedimenti di protezione del paesaggio costituiscono parte integrante
 del progetto.
 
-20
+26
 
 10
 
@@ -659,10 +665,10 @@ natura le strade aperte al traffico motorizzato nonché impianti ferroviari che,
 una parte dell’anno, assorbono il traffico motorizzato in vece della strada.
 2 La Confederazione accorda contributi per trafori o gallerie soltanto se servono a
 
-proteggere strade nazionali o strade principali.21
+proteggere strade nazionali o strade principali.27
 3 Non sono accordati contributi ai provvedimenti intesi a proteggere le altre strade
 
-(gallerie, trafori, spostamento del tracciato, drenaggio ecc.).22
+(gallerie, trafori, spostamento del tracciato, drenaggio ecc.).28
 Art. 32
 
 Entità dei contributi
@@ -692,8 +698,8 @@ Contributi generali e perequazione finanziaria
 
 perequazione finanziaria nel settore stradale sono commisurati a:
 
-21
-22
+27
+28
 
 Introdotto dal n. I 8 della LF del 19 dic. 2003 sul programma di sgravio 2003, in vigore
 dal 1° gen. 2005 (RU 2004 1633 1647 4625 n. II; FF 2003 4857).
@@ -726,7 +732,7 @@ l’imposizione fiscale degli autoveicoli.
 
 larmente gravati dalla costruzione, dal rinnovo, dalla grande manutenzione, dalla
 manutenzione corrente nonché dalla sorveglianza e dal disciplinamento del traffico
-da parte degli organi di polizia, possono essere accordati sussidi aggiuntivi.23
+da parte degli organi di polizia, possono essere accordati sussidi aggiuntivi.29
 3 Il Consiglio federale disciplina i particolari dopo aver udito i Cantoni.
 
 Art. 35
@@ -763,7 +769,7 @@ La Confederazione promuove i lavori di ricerca e gli studi inerenti alla costruz
 alla manutenzione stradali, agli effetti della circolazione stradale e ad altri compiti
 connessi con il traffico stradale.
 
-23
+29
 
 12
 
@@ -789,25 +795,25 @@ Diritto previgente: abrogazione
 Sono abrogati:
 1.
 
-Il decreto federale del 23 dicembre 195924 concernente l’uso della quota del
+Il decreto federale del 23 dicembre 195930 concernente l’uso della quota del
 prodotto dei dazi d’entrata sui carburanti per motori destinata alle costruzioni
 stradali;
 
 2.
 
-il decreto federale del 17 marzo 197225 concernente il finanziamento delle
+il decreto federale del 17 marzo 197231 concernente il finanziamento delle
 strade nazionali;
 
 3.
 
-il decreto federale del 21 febbraio 196426 concernente il sussidiamento della
+il decreto federale del 21 febbraio 196432 concernente il sussidiamento della
 soppressione dei passaggi a livello o dell’adozione di misure di sicurezza.
 
 Art. 40
 
 Modificazioni
 
-La legge federale dell’8 marzo 196027 sulle strade nazionali è modificata come
+La legge federale dell’8 marzo 196033 sulle strade nazionali è modificata come
 segue:
 Art. 57
 ...
@@ -821,13 +827,16 @@ Disposizioni transitorie
 
 1 Per i seguenti contributi ai Cantoni, la presente legge si applica retroattivamente al
 
-momento dell’entrata in vigore degli articoli 36bis capoverso 4 e 36ter della Costituzione federale28:
-24
-25
-26
-27
-28
+momento dell’entrata in vigore degli articoli 36bis capoverso 4 e 36ter della Costituzione federale34:
+a.
+30
+31
+32
+33
+34
 
+contributi per l’esercizio e la manutenzione delle strade nazionali (art. 36bis
+cpv. 4 Cost.);
 [RU 1960 382, 1962 7 art. 4, 1972 528 1977 2249, 1984 1122 art. 66 n. 2]
 [RU 1972 584, 1975 1709 1977 2249]
 [RU 1964 1312 1977 2249]
@@ -840,11 +849,6 @@ art. 83, 86, 131 cpv. 1 lettera e e cpv. 2 della Cost. federale del 18 apr. 1999
 725.116.2
 
 Lavori pubblici
-
-a.
-
-contributi per l’esercizio e la manutenzione delle strade nazionali (art. 36bis
-cpv. 4 Cost.);
 
 b.
 
@@ -861,7 +865,7 @@ e ai Cantoni privi di strade nazionali (art. 36ter cpv. 1 lett. f Cost.).
 in vigore degli articoli 36bis e 36ter della Costituzione federale, sono stati anticipati ai
 Cantoni per salvaguardare i loro diritti acquisiti; le anticipazioni sono imputate sulla
 riserva.
-Art. 41a29
+Art. 41a35
 
 Disposizione transitoria concernente la modifica del 19 marzo 1999
 
@@ -874,7 +878,7 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Essa entra retroattivamente in vigore il 1° gennaio 1985.
 
-29
+35
 
 14
 
