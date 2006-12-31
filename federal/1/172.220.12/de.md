@@ -4,8 +4,8 @@ sr: "172.220.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/30"
 title: "Verordnung vom 19. Dezember 2003 über die Entlöhnung und weitere Vertragsbedingungen der obersten Kader und Leitungsorgane von Unternehmen und Anstalten des Bundes (Kaderlohnverordnung)"
 lang: "de"
-version: "2004-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20040201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-30-20040201-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-30-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 der obersten Kader und Leitungsorgane von Unternehmen
 und Anstalten des Bundes
 (Kaderlohnverordnung)
-vom 19. Dezember 2003 (Stand am 27. Januar 2004)
+vom 19. Dezember 2003 (Stand am 14. November 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 6a und 15 Absatz 6 des Bundespersonalgesetzes vom
@@ -24,8 +24,10 @@ die Artikel 4 Absatz 5 und 8 Absatz 3 des Bundesgesetzes vom 24. März 19952 üb
 Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum (IGEG),
 die Artikel 71 Absatz 2 und 75 Absatz 2 des Heilmittelgesetzes vom
 15. Dezember 20003 (HMG),
-und Artikel 63 Absätze 2 und 3 des Bundesgesetzes vom 20. März 19814 über die
+Artikel 63 Absätze 2 und 3 des Bundesgesetzes vom 20. März 19814 über die
 Unfallversicherung (UVG),
+und die Artikel 24 Absatz 5 und 27 Absatz 3 des Exportrisikoversicherungsgesetzes
+vom 16. Dezember 20055,6
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -49,17 +51,9 @@ die Swissmedic;
 
 d.
 
-die Schweizerische Unfallversicherungsanstalt SUVA.
+die Schweizerische Unfallversicherungsanstalt SUVA;
 
-Art. 2
-
-Persönlicher Geltungsbereich
-
-1 Diese Verordnung gilt für die Mitglieder der Geschäftsleitung sowie für das in
-
-vergleichbarer Höhe entlöhnte Personal. Der Begriff des obersten Kaders umfasst im
-Folgenden beide Personalkategorien.
-
+e. 7 die Schweizerische Exportrisikoversicherung.
 AS 2004 439
 1
 SR 172.220.1
@@ -69,13 +63,27 @@ SR 172.010.31
 SR 812.21
 4
 SR 832.20
+5
+SR 946.10
+6
+Letzter Abschn. eingefügt durch Art. 30 Ziff. 2 der V vom 25. Okt. 2006 über die
+Schweizerische Exportrisikoversicherung, in Kraft seit 1. Jan. 2007 (SR 946.101).
+7
+Eingefügt durch Art. 30 Ziff. 2 der V vom 25. Okt. 2006 über die Schweizerische Exportrisikoversicherung, in Kraft seit 1. Jan. 2007 (SR 946.101).
 
 1
 
 172.220.12
+Art. 2
 
 Bundespersonal
 
+Persönlicher Geltungsbereich
+
+1 Diese Verordnung gilt für die Mitglieder der Geschäftsleitung sowie für das in
+
+vergleichbarer Höhe entlöhnte Personal. Der Begriff des obersten Kaders umfasst im
+Folgenden beide Personalkategorien.
 2 Sie gilt auch für die Mitglieder des für die strategische Führung und die unternehmerische Aufsicht verantwortlichen obersten Leitungsorgans.
 
 2. Abschnitt: Leistungen des Arbeitgebers
@@ -182,14 +190,14 @@ Leistungen an die berufliche Vorsorge
 
 1 Bei der beruflichen Vorsorge wird höchstens das Zweieinhalbfache des oberen
 
-Grenzbetrags nach Artikel 8 Absatz 1 des Bundesgesetzes vom 25. Juni 19825 über
+Grenzbetrags nach Artikel 8 Absatz 1 des Bundesgesetzes vom 25. Juni 19828 über
 die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge im Leistungsprimat
 versichert.
 2 Der Arbeitgeber übernimmt in der Regel keine Eintritts- oder zusätzlichen Ein-
 
 kaufsleistungen an die berufliche Vorsorge. Ist im Einzelfall die Übernahme von
 Leistungen notwendig, so beteiligt er sich höchstens zur Hälfte daran.
-3 Artikel 7 des Freizügigkeitsgesetzes vom 17. Dezember 19936 ist in jedem Fall
+3 Artikel 7 des Freizügigkeitsgesetzes vom 17. Dezember 19939 ist in jedem Fall
 
 anwendbar.
 Art. 10
@@ -199,8 +207,8 @@ Kündigungsfrist und Leistungen bei Austritt
 1 Die Kündigungsfrist ist längstens auf ein Jahr festzulegen.
 2 Grundsätzlich sind keine Abgangsentschädigungen vorzusehen.
 
-5
-6
+8
+9
 
 SR 831.40
 SR 831.42
@@ -306,7 +314,7 @@ richteten:
 a.
 
 Ortszuschläge nach Artikel 43 der Bundespersonalverordnung vom 3. Juli
-20017 (BPV);
+200110 (BPV);
 
 b.
 
@@ -327,7 +335,7 @@ Vollzug
 
 Die in der Sache zuständigen Departemente sorgen für die Einhaltung dieser Verordnung.
 
-7
+10
 
 SR 172.220.111.3
 

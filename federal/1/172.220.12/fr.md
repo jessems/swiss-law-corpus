@@ -4,8 +4,8 @@ sr: "172.220.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/30"
 title: "Ordonnance du 19 décembre 2003 sur la rémunération et sur d'autres conditions contractuelles convenues avec les cadres du plus haut niveau hiérarchique et les membres des organes dirigeants des entreprises et des établissements de la Confédération (Ordonnance sur les salaires des cadres)"
 lang: "fr"
-version: "2004-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20040201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-30-20040201-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-30-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ convenues avec les cadres du plus haut niveau hiérarchique et
 les membres des organes dirigeants des entreprises et
 des établissements de la Confédération
 (Ordonnance sur les salaires des cadres)
-du 19 décembre 2003 (Etat le 27 janvier 2004)
+du 19 décembre 2003 (Etat le 14 novembre 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 6a et 15, al. 6, de la loi du 24 mars 2000 sur le personnel de
@@ -28,6 +28,8 @@ les tâches de l’Institut fédéral de la propriété intellectuelle2,
 vu les art. 71, al. 2, et 75, al. 2, de la loi fédérale du 15 décembre 2000 sur les
 médicaments et les dispositifs médicaux3,
 vu l’art. 63, al. 2 et 3, de la loi fédérale du 20 mars 1981 sur l’assurance-accidents4,
+vu les art. 24, al. 5, et 27, al. 3, de la loi fédérale du 16 décembre 2005 sur
+l’Assurance suisse contre les risques à l’exportation5,6
 arrête:
 
 Section 1
@@ -54,8 +56,9 @@ c.
 
 d.
 
-à la Caisse nationale suisse d’assurance en cas d’accidents (CNA).
+à la Caisse nationale suisse d’assurance en cas d’accidents (CNA);
 
+e.7 à l’Assurance suisse contre les risques à l’exportation.
 RO 2004 439
 1
 RS 172.220.1
@@ -65,6 +68,14 @@ RS 172.010.31
 RS 812.21
 4
 RS 832.20
+5
+RS 946.10
+6
+Phrase introduite par l’art. 30 ch. 2 de l’O du 25 oct. 2006 sur l’Assurance suisse contre
+les risques à l’exportation, en vigueur depuis le 1er janv. 2007 (RS 946.101).
+7
+Introduite par l’art. 30 ch. 2 de l’O du 25 oct. 2006 sur l’Assurance suisse contre les
+risques à l’exportation, en vigueur depuis le 1er janv. 2007 (RS 946.101).
 
 1
 
@@ -124,25 +135,23 @@ Art. 5
 
 Prestations annexes
 
-Sont réputées prestations annexes d’une part toutes les prestations en espèces versées en sus du salaire ou des honoraires, telles que les allocations spéciales, les indemnités forfaitaires pour frais et pour représentation ou les primes forfaitaires et
+Sont réputées prestations annexes d’une part toutes les prestations en espèces versées en sus du salaire ou des honoraires, telles que les allocations spéciales, les
+indemnités forfaitaires pour frais et pour représentation ou les primes forfaitaires et
 bonifications liées aux prestations, et d’autre part les prestations en nature et les
 avantages matériels tels que le droit d’utiliser un véhicule de l’entreprise à des fins
 privées ou la prise en charge ou la compensation indirecte de certains frais.
-
-2
-
-Salaires des cadres
-
 Art. 6
-
-172.220.12
 
 Autres conditions contractuelles
 
 Les autres conditions contractuelles comprennent notamment des clauses concernant:
 a.
 
+2
+
 la nature et la taille des plans de prévoyance et les parts respectives des cotisations prises en charge par l’employeur et par l’employé;
+
+Salaires des cadres
 
 b.
 
@@ -151,6 +160,8 @@ d’éventuelles indemnités de départ;
 c.
 
 les délais de résiliation du contrat de travail.
+
+172.220.12
 
 Section 3
 Principes régissant l’évaluation des prestations et la rétrocession
@@ -191,29 +202,31 @@ Prestations affectées à la prévoyance professionnelle
 
 1 Le montant assuré selon la primauté des prestations dans le cadre de la prévoyance
 
-professionnelle ne doit pas dépasser deux fois et demie le montant de la limite supérieure fixée à l’art. 8, al. 1, de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité5.
-
-5
-
-RS 831.40
-
-3
-
-172.220.12
-
-Personnel fédéral
-
+professionnelle ne doit pas dépasser deux fois et demie le montant de la limite supérieure fixée à l’art. 8, al. 1, de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité8.
 2 En règle générale, l’employeur ne prend pas en charge de prestations d’entrée ni de
 
 prestations de rachat d’années supplémentaires pour la prévoyance professionnelle.
 Dans les cas particuliers où une telle prise en charge s’avère nécessaire, il y participe
 au maximum à raison de la moitié.
-3 L’art. 7 de la loi fédérale du 17 décembre 1993 sur le libre passage6 s’applique
+3 L’art. 7 de la loi fédérale du 17 décembre 1993 sur le libre passage9 s’applique
 
 dans tous les cas.
+
+8
+9
+
+RS 831.40
+RS 831.42
+
+3
+
+172.220.12
 Art. 10
 
-Délai de résiliation du contrat de travail et prestations en cas de sortie
+Personnel fédéral
+
+Délai de résiliation du contrat de travail et prestations
+en cas de sortie
 
 1 Le délai de résiliation du contrat de travail ne doit pas dépasser une année.
 2 En principe, aucune indemnité de départ n’est prévue.
@@ -260,17 +273,6 @@ L’organe de direction peut édicter des dispositions restrictives.
 che apparentée ou si elles peuvent donner lieu à une relation d’affaires directe ou à
 une participation directe, un examen approfondi doit être entrepris pour déterminer
 si elles peuvent être admises.
-
-6
-
-4
-
-RS 831.42
-
-Salaires des cadres
-
-172.220.12
-
 5 La part du revenu provenant d’activités accessoires qui dépasse 30 % de la rému-
 
 nération doit être remise à l’employeur. Si l’exercice d’une activité accessoire est
@@ -282,6 +284,10 @@ Consultation du Conseil fédéral
 Dans des cas dûment motivés, le DFF peut charger les départements concernés de
 soumettre certaines conditions du contrat au Conseil fédéral pour consultation.
 
+4
+
+Salaires des cadres
+
 Section 4
 
 Rapports et publication
@@ -289,6 +295,8 @@ Rapports et publication
 Art. 13
 
 Rapports
+
+172.220.12
 
 1 Les entreprises et les établissements rendent compte chaque année, sous une forme
 
@@ -308,18 +316,16 @@ Publication
 
 1 Les entreprises et les établissements publient les informations prévues par l’art. 13,
 
-al. 2 dans leur rapport annuel ou dans un organe d’information comparable. Ils commentent les écarts par rapport aux chiffres de l’exercice précédent.
+al. 2 dans leur rapport annuel ou dans un organe d’information comparable. Ils
+commentent les écarts par rapport aux chiffres de l’exercice précédent.
 2 Sont réputées fonctions des cadres du plus haut niveau hiérarchique de l’administration fédérale visées à l’art. 15, al. 6, LPers, les fonctions des classes de salaires
 34 à 38.
 3 Les entreprises et les établissements communiquent sur demande les indemnités
 
 versées aux cadres du plus haut niveau hiérarchique au titre:
-
-7
-
 a.
 
-d’indemnités de résidence selon l’art. 43 de l'O du 3 juillet 2001 sur le personnel de la Confédération (OPers)7;
+d’indemnités de résidence selon l’art. 43 de l’O du 3 juillet 2001 sur le personnel de la Confédération (OPers)10;
 
 b.
 
@@ -332,14 +338,6 @@ d’allocations spéciales selon l’art. 48 OPers;
 d.
 
 d’allocations liées au marché de l’emploi selon l’art. 50 OPers.
-
-RS 172.220.111.3
-
-5
-
-172.220.12
-
-Personnel fédéral
 
 Section 5
 
@@ -354,8 +352,18 @@ Art. 16
 
 Disposition transitoire
 
-Les conditions contractuelles qui ne correspondent pas à la présente ordonnance devront être adaptées d’ici au 31 décembre 2004.
+Les conditions contractuelles qui ne correspondent pas à la présente ordonnance
+devront être adaptées d’ici au 31 décembre 2004.
+10
+
+RS 172.220.111.3
+
+5
+
+172.220.12
 Art. 17
+
+Personnel fédéral
 
 Entrée en vigueur
 

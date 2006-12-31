@@ -4,8 +4,8 @@ sr: "172.220.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/30"
 title: "Ordinanza del 19 dicembre 2003 sulla retribuzione e su altre condizioni contrattuali stipulate con i quadri superiori e gli organi direttivi di imprese e istituti della Confederazione (Ordinanza sulla retribuzione dei quadri)"
 lang: "it"
-version: "2004-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20040201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-30-20040201-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-30-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,17 +15,20 @@ sulla retribuzione e su altre condizioni contrattuali
 stipulate con i quadri superiori e gli organi direttivi
 di imprese e istituti della Confederazione
 (Ordinanza sulla retribuzione dei quadri)
-del 19 dicembre 2003 (Stato 27 gennaio 2004)
+del 19 dicembre 2003 (Stato 14 novembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 6a e 15 capoverso 6 della legge del 24 marzo 20001 sul personale
 federale (LPers);
 visti gli articoli 4 capoverso 5 e 8 capoverso 3 della legge federale del
-24 marzo 19952 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale;
+24 marzo 19952 sullo statuto e sui compiti dell’Istituto federale della proprietà
+intellettuale;
 visti gli articoli 71 capoverso 2 e 75 capoverso 2 della legge federale del
 15 dicembre 20003 sugli agenti terapeutici;
 visti gli articoli 63 capoversi 2 e 3 della legge federale del 20 marzo 19814
-sull’assicurazione contro gli infortuni,
+sull’assicurazione contro gli infortuni;
+visti gli articoli 24 capoverso 5 e 27 capoverso 3 della legge del 16 dicembre 20055
+sull’Assicurazione svizzera contro i rischi delle esportazioni,6
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -43,14 +46,6 @@ b.
 
 all’Istituto federale della proprietà intellettuale;
 
-c.
-
-a Swissmedic;
-
-d.
-
-all’Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI).
-
 RU 2004 439
 1
 RS 172.220.1
@@ -60,20 +55,34 @@ RS 172.010.31
 RS 812.21
 4
 RS 832.20
+5
+RS 946.10
+6
+Frase introdotta dall’art. 30 n. 2 dell’O del 25 ott. 2006 concernente l’Assicurazione
+svizzera contro i rischi delle esportazioni, in vigore dal 1° gen. 2007 (RS 946.101).
 
 1
 
 172.220.12
-Art. 2
 
 Personale federale
+
+c.
+
+a Swissmedic;
+
+d.
+
+all’Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI);
+
+e.7 all’Assicurazione svizzera contro i rischi delle esportazioni.
+Art. 2
 
 Campo d’applicazione personale
 
 1 La presente ordinanza si applica ai membri di direzione e al personale retribuito
 
-con importi paragonabili. Di seguito, per quadri superiori s’intendono ambedue
-queste categorie di personale.
+con importi paragonabili. Di seguito, per quadri superiori s’intendono ambedue queste categorie di personale.
 2 La presente ordinanza si applica anche agli organi direttivi superiori responsabili
 
 della condotta strategica e della vigilanza aziendale.
@@ -90,8 +99,7 @@ capoverso 2 e le prestazioni accessorie lorde ai sensi dell’articolo 5.
 
 a.
 
-componenti fisse per la funzione e di componenti legate alle prestazioni
-fornite nel corso dell’anno;
+componenti fisse per la funzione e di componenti legate alle prestazioni fornite nel corso dell’anno;
 
 b.
 
@@ -120,14 +128,23 @@ aggiunta allo stipendio o all’onorario, come le indennità speciali, i contrib
 nonché le prestazioni in natura importanti e i vantaggi materiali come il diritto di
 utilizzare veicoli di servizio a scopo privato e l’assunzione o l’indennizzo indiretto
 di determinate spese.
+
+7
+
+2
+
+Introdotta dall’art. 30 n. 2 dell’O del 25 ott. 2006 concernente l’Assicurazione svizzera
+contro i rischi delle esportazioni, in vigore dal 1° gen. 2007 (RS 946.101).
+
+Retribuzione dei quadri
+
 Art. 6
+
+172.220.12
 
 Altre condizioni contrattuali
 
 Fra le altre condizioni contrattuali figurano in particolare pattuizioni su:
-
-2
-
 a.
 
 genere e portata dei piani di previdenza e sulla partecipazione del datore di
@@ -140,10 +157,6 @@ eventuali indennità di partenza;
 c.
 
 termini di disdetta.
-
-Retribuzione dei quadri
-
-172.220.12
 
 Sezione 3:
 Principi per la determinazione delle prestazioni e per la cessione
@@ -180,29 +193,20 @@ Art. 9
 
 Prestazioni alla previdenza professionale
 
-1 Per
+1 Per quanto concerne la previdenza professionale, viene assicurato secondo il pri-
 
-quanto concerne la previdenza professionale, viene assicurato secondo il
-primato delle prestazioni l’importo limite superiore di cui all’articolo 8 capoverso 1
-della legge federale del 25 giugno 19825 sulla previdenza professionale per la
-vecchiaia, i superstiti e l’invalidità, moltiplicato per 2,5.
+mato delle prestazioni l’importo limite superiore di cui all’articolo 8 capoverso 1
+della legge federale del 25 giugno 19828 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, moltiplicato per 2,5.
+2 Il datore di lavoro non si assume di regola prestazioni d’entrata o prestazioni sup-
 
-2 Il datore di lavoro non si assume di regola prestazioni d’entrata o prestazioni
-
-supplementari di riscatto per la previdenza professionale. Se in singoli casi
-l’assunzione di prestazioni è necessaria, esso vi partecipa al massimo per la metà.
-3 L’articolo 7 della legge federale del 17 dicembre 19936 sul libero passaggio è in
+plementari di riscatto per la previdenza professionale. Se in singoli casi l’assunzione
+di prestazioni è necessaria, esso vi partecipa al massimo per la metà.
+3 L’articolo 7 della legge federale del 17 dicembre 19939 sul libero passaggio è in
 
 ogni caso applicabile.
-Art. 10
 
-Termine di disdetta e prestazioni d’uscita
-
-1 Il termine di disdetta è di un anno al massimo.
-2 Di regola non sono previste indennità di partenza.
-
-5
-6
+8
+9
 
 RS 831.40
 RS 831.42
@@ -210,13 +214,17 @@ RS 831.42
 3
 
 172.220.12
+Art. 10
 
 Personale federale
 
+Termine di disdetta e prestazioni d’uscita
+
+1 Il termine di disdetta è di un anno al massimo.
+2 Di regola non sono previste indennità di partenza.
 3 Se in casi eccezionali si giustifica un’indennità di partenza, per calcolarla occorre
-considerare le ragioni dell’uscita, l’età, la situazione professionale e personale
-nonché la durata dell’impiego. Se durante il termine di disdetta la persona interessata
-è stata dispensata da altre prestazioni lavorative, la durata della dispensa dal lavoro è
+considerare le ragioni dell’uscita, l’età, la situazione professionale e personale nonché la durata dell’impiego. Se durante il termine di disdetta la persona interessata è
+stata dispensata da altre prestazioni lavorative, la durata della dispensa dal lavoro è
 tenuta in considerazione nel calcolo dell’indennità di partenza.
 4 Le provvigioni possono essere versate soltanto se la partenza avviene senza colpa.
 
@@ -302,7 +310,7 @@ colo 15 capoverso 6 sono equiparate alle funzioni inserite nelle classi di stipe
 superiori dei quadri:
 a.
 
-indennità di residenza ai sensi dell’articolo 43 dell'O del 3 luglio 20017 sul
+indennità di residenza ai sensi dell’articolo 43 dell’O del 3 luglio 200110 sul
 personale federale (OPers);
 
 b.
@@ -324,7 +332,7 @@ Esecuzione
 
 I Dipartimenti competenti in materia provvedono all’osservanza della presente ordinanza.
 
-7
+10
 
 RS 172.220.111.3
 
