@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "814.200"
 title: "Einführungsgesetz zum Gewässerschutzgesetz"
 lang: "de"
-version: "2002-07-01"
-source: "https://www.lexfind.ch/tolv/72892/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/72893/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14423"
 format: "pdf"
 ---
@@ -38,6 +38,8 @@ Regierungsrat
 
 Der Regierungsrat erlässt die zum Vollzug der Gewässerschutzgesetzgebung, namentlich zur Abwasserbeseitigung, erforderlichen
 Bestimmungen und Richtlinien.
+1/2003
+
 Art. 3
 Departement
 1 Das zuständige Departement übt die Aufsicht über den Vollzug des Gesetzes aus.
@@ -113,6 +115,7 @@ Abwasseranlagen
 Gemeinden. Sie können diese Aufgaben an Dritte übertragen.
 2 Die Grundeigentümer erstellen und unterhalten die übrigen Abwasseranlagen.
 3 Die Gemeinden sind zuständig, den Anschluss von Liegenschaften an die Abwasseranlagen zu verfügen.
+1/2003
 
 Art. 12
 Nutztierhaltung und Bodenbewirtschaftung
@@ -180,6 +183,8 @@ Schutzvorschriften öffentlich bekannt zu machen und während 30 Tagen aufzulege
 2 Allfällige Einwendungen sind innert der Auflagefrist schriftlich der zuständigen Behörde einzureichen. Einwendungen und Stellungnahmen
 
 sind in einem kurzen Planungsbericht zusammenzufassen.
+1/2003
+
 3 Die zuständige Behörde erlässt die Pläne und Schutzvorschriften. Der Beschluss ist im Amtsblatt auszuschreiben und während 20 Tagen mit
 
 den Unterlagen und dem Planungsbericht öffentlich aufzulegen. Gegen den Beschluss des Gemeinderates kann Rekurs beim Regierungsrat
@@ -214,8 +219,8 @@ Beiträge des Kantons
 
 Der Kanton kann im Rahmen der bewilligten Kredite finanzielle Beiträge an Massnahmen der Landwirtschaft zur Verhinderung der
 Abschwemmung und Auswaschung von Stoffen (Art. 62a GSchG) leisten. Die Beiträge des Kantons sind abhängig von einer gleichzeitigen
-Beitragsleistung durch den Bund.
 
+Beitragsleistung durch den Bund.
 Art. 21
 Gutachten, Expertisen, Messungen
 
@@ -244,6 +249,8 @@ Sicherungsmassnahmen
 Die zuständige Behörde kann in dringenden Fällen der Gefährdung von Gewässern die erforderlichen Schutzmassnahmen selbst treffen, wenn
 den für die Gefährdung Verantwortlichen die rechtlichen und technischen Mittel fehlen. Die Kosten sind von den für die Gefährdung
 Verantwortlichen zu tragen.
+1/2007
+
 Art. 24
 Unmittelbarer Zwang
 1 Zur Behebung einer bestehenden oder unmittelbar drohenden Gewässerverunreinigung sind neben oder anstelle der Ersatzvornahme die
@@ -263,8 +270,7 @@ VIII. Strafbestimmung
 Art. 26
 Strafen
 1 Wer vorsätzlich diesem Gesetz oder den darauf gestützten Verordnungen oder Verfügungen zuwiderhandelt, wird, soweit keine anderen
-
-Strafbestimmungen zur Anwendung kommen, mit Haft oder mit Busse bis Fr. 20'000.-- bestraft.
+Strafbestimmungen zur Anwendung kommen, mit Busse 3) bis Fr. 20'000.-- bestraft.
 2 Wer fahrlässig handelt, wird mit Busse bestraft. Gehilfenschaft ist strafbar.
 
 Art. 27
@@ -282,9 +288,9 @@ Aufhebung bisherigen Rechts
 Die nachstehenden Erlasse werden aufgehoben:
 a) das Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer gegen Verunreinigung vom 12. September 1960
 b) das Gesetz über die Beseitigung von ausgedienten Fahrzeugen und von Schrott vom 5. Mai 1975.
+
 Art. 29
 Fristen
-
 1 Die Gemeinden haben die Gesuche zur Gewährung von Bundessubventionen für die Erstellung der Generellen Entwässerungspläne bis
 
 spätestens 1. Juli 2002 bei der zuständigen kantonalen Fachstelle zur Weiterleitung an den Bund einzureichen.
@@ -306,6 +312,7 @@ Art. 31
 Inkrafttreten
 1 Dieses Gesetz tritt nach der Annahme durch das Volk auf einen vom Regierungsrat festzulegenden Zeitpunkt in Kraft. 1)
 2 Es ist im Amtsblatt zu veröffentlichen 2) und in die kantonale Gesetzessammlung aufzunehmen.
+1/2007
 
 Vom Eidgenössischem Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt am 27. August 2002
 
@@ -313,3 +320,5 @@ Fussnoten:
 Amtsblatt 2005, S. 1027
 1) In Kraft getreten am 1. Juli 2002 (Amtsblatt 2002, S. 1026).
 2) Amtsblatt 2002, S. 1027.
+3) Fassung gemäss G vom 3. Juli 2006, in Kraft getreten am 1. Januar 2007
+(Amtsblatt 2006, S. 913, S. 1545).
