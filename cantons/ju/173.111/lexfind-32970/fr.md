@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.111"
 title: "Décret portant application de la loi sur le statut des magistrats, fonctionnaires et employés de la République et Canton du Jura"
 lang: "fr"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/191304/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/191305/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32970"
 format: "pdf"
 ---
@@ -21,6 +21,7 @@ L’Assemblée constituante de la République et Canton du Jura,
 vu la loi du 26 octobre 1978 sur le statut des magistrats, fonctionnaires et
 employés de la République et Canton du Jura2),
 arrête :
+
 Champ
 d’application
 
@@ -35,8 +36,7 @@ Les articles 3, 4, 5, 8, 15, 19, 20 et 21 du présent décret ne sont pas
 applicables aux magistrats.
 Création et
 suppression
-3)
-d’emplois
+d’emplois3)
 
 Art. 2 1 Toute proposition tendant à créer de nouveaux postes doit être
 soumise pour préavis au Département des Finances4) et au Service du
@@ -233,11 +233,18 @@ obligations non professionnelles.
 Les chefs de service sont compétents pour accorder un congé
 n’excédant pas trois jours. Un tel congé sera notamment accordé dans
 les circonstances suivantes :
-a) mariage;
-b) naissance;
-c) deuil;
-d) déménagement;
-e) maladie grave d’un membre de la famille.
+a)10)
+b)
+c)
+d)
+e)
+
+mariage ou enregistrement d'un partenariat;
+naissance;
+deuil;
+déménagement;
+maladie grave d’un membre de la famille.
+
 3
 
 Le Gouvernement, ou le Tribunal cantonal pour les fonctionnaires de
@@ -337,60 +344,46 @@ Le secrétaire général : Joseph Boinay
 
 1)
 
-2)
-3)
-
-4)
-
-5)
-
-6)
-
-7)
-
-8)
-
-9)
-
 Nouvelle teneur du titre selon le ch. l du décret du 6 décembre 1984, en vigueur
-er
-depuis le 1 mars 1985
+depuis le 1er mars 1985
+2)
 RSJU 173.11
-Nouvelle teneur selon le ch. l du décret du 6 décembre 1984, en vigueur depuis le
-er
-1 mars 1985
+3)
+Nouvelle teneur selon le ch. l du décret du 6 décembre 1984, en vigueur depuis le 1er
+mars 1985
+4)
 Nouvelle dénomination selon le décret d’organisation du Gouvernement et de
 l’administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991
 (RSJU 172.111)
+5)
 Nouvelle teneur selon la section 1 du décret du 21 octobre 1992 instaurant des
-er
-mesures d’économie en matière de frais de personnel, en vigueur du 1 janvier 1993
+mesures d’économie en matière de frais de personnel, en vigueur du 1er janvier 1993
 au 31 décembre 1993, selon l'arrêté du Parlement du 22 septembre 1993 prorogeant
-er
-les mesures d'économies appliquées en 1993, en vigueur du 1 janvier 1994 au 31
+les mesures d'économies appliquées en 1993, en vigueur du 1er janvier 1994 au 31
 décembre 1994, selon l’arrêté du Parlement du 8 juin 1994 prorogeant les mesures
-er
-d'économies en matière de frais du personnel, en vigueur du 1 janvier 1995 au 31
+d'économies en matière de frais du personnel, en vigueur du 1er janvier 1995 au 31
 décembre 1995 et selon la section 1 du décret du 22 décembre 1995 instaurant des
 mesures d‘économies définitives en matière de frais de personnel, en vigueur depuis
-er
-le 1 janvier 1996.
-er
-Nouvelle teneur selon le ch. l du décret du 20 juin 1985, en vigueur depuis le 1
-octobre 1985
+le 1er janvier 1996.
+6)
+Nouvelle teneur selon le ch. l du décret du 20 juin 1985, en vigueur depuis le
+1er octobre 1985
+7)
 Nouvelle teneur selon le ch. l du décret du 15 décembre 1989, en vigueur depuis le
-er
-1 janvier 1990
+1er janvier 1990
+8)
 Introduit par la section 1 du décret du 21 octobre 1992 instaurant des mesures
-er
-d’économie en matière de frais de personnel, en vigueur du 1 janvier 1993 au 31
+d’économie en matière de frais de personnel, en vigueur du 1er janvier 1993 au 31
 décembre 1993, prorogé jusqu’au 31 décembre 1994 par l’arrêté du Parlement du 22
 septembre 1993, puis jusqu’au 31 décembre 1995 par l’arrêté du Parlement du 8 juin
 1994; introduit définitivement par la section 1 du décret du 22 décembre 1995
 instaurant des mesures d‘économies définitives en matière de frais de personnel, en
-er
-vigueur depuis le 1 janvier 1996.
-er
-1 janvier 1979
+vigueur depuis le 1er janvier 1996.
+9)
+1er janvier 1979
+10)
+Nouvelle teneur selon le ch. lV de l'annexe à la loi du 22 novembre 2006 portant
+application de la loi fédérale sur le partenariat enregistré entre personnes du même
+sexe (RSJU 211.2), en vigueur depuis le 1er janvier 2007
 
 6
