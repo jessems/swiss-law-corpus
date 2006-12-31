@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "633.0"
 title: "Loi instituant un impôt sur les successions et sur les donations entre vifs"
 lang: "fr"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/58797/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/58798/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11114"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ instituant un impôt sur les successions
 et sur les donations entre vifs (LSucc)
 
 Etat au
-1er juillet 2004
+1er janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et de la commission fiscalité, du 15 janvier
@@ -149,13 +149,12 @@ Art. 92)
 
 Seuls sont exonérés des impôts, pour les biens qui leur sont dévolus:
 
-a) le conjoint et le partenaire enregistré, dès que le partenariat a duré au
-moins deux ans;
-b) le bénéficiaire de dispositions entre vifs, jusqu'à concurrence de 10.000
+a) le conjoint et le partenaire enregistré au sens de la loi fédérale sur le
+partenariat;
+b) le partenaire enregistré au sens de la loi cantonale sur le partenariat, dès
+que le partenariat a duré au moins deux ans;
+c) le bénéficiaire de dispositions entre vifs, jusqu'à concurrence de 10.000
 francs par année civile, sous réserve de l'article 16 de la présente loi;
-c) la personne bénéficiaire de dispositions pour cause de mort, autres que les
-enfants et leurs descendants ou les parents, jusqu'à concurrence de 10.000
-francs.
 
 1)
 2)
@@ -163,12 +162,16 @@ francs.
 2
 
 RS 210
-Teneur selon L du 27 janvier 2004 (FO 2004 N° 10) avec effet au 1er juillet 2004
+Teneur selon L du 27 janvier 2004 (FO 2004 N° 10) avec effet au 1er juillet 2004 et L du 31
+octobre 2006 (FO 2006 N° 85)
 
 633.0
+d) la personne bénéficiaire de dispositions pour cause de mort, autres que les
+enfants et leurs descendants ou les parents, jusqu'à concurrence de 10.000
+francs.
 2
 
-L'exonération prévue aux lettres b et c n'est pas effectuée lorsque la
+L'exonération prévue aux lettres c et d n'est pas effectuée lorsque la
 disposition en faveur du bénéficiaire excède le montant de 10.000 francs.
 2. Personnes
 morales
@@ -224,12 +227,13 @@ d) au moment du versement en cas de renonciation contractuelle à titre
 onéreux;
 e) lorsque les héritiers présumés de l'absent ont obtenu l'envoi en possession
 des biens de ce dernier (art. 546 CCS);
-f) au moment où la condition se réalise, lorsque la dévolution est soumise à
-une condition suspensive.
 
 3
 
 633.0
+f) au moment où la condition se réalise, lorsque la dévolution est soumise à
+une condition suspensive.
+
 CHAPITRE 6
 Assiette de l'impôt
 Actif
@@ -262,20 +266,20 @@ valeur de rachat ou à la somme d'assurance versée.
 Le mobilier de ménage et les objets personnels d'usage courant ne sont pas
 soumis à l'impôt, à l'exception des objets d'art, des bijoux, des collections et
 des véhicules de tous genres.
-3
-
 Toutes sommes capitales ou rentes exigibles en vertu d'un contrat
 d'assurance de personnes conclu par le défunt ou constitué sur la tête du
 défunt, et dont ce dernier devait faire le service des primes, sont considérées
 comme faisant partie de l'actif de la succession, alors même que le bénéficiaire
 indiqué dans la police est un tiers.
 
-4
+3
 
 Si le bénéficiaire de la police reçoit à titre gratuit le montant de l'assurance, il
 est considéré comme légataire dès ce moment. Si, au contraire, la somme
 assurée est versée au bénéficiaire en extinction d'une dette du défunt, cette
 somme est comprise dans le passif de la succession.
+
+4
 
 Passif
 
@@ -289,15 +293,15 @@ a) les dettes du défunt et les dettes mises à la charge du bénéficiaire d'un
 libéralité entre vifs;
 b) une somme de 7500 francs à titre de frais funéraires et d'autres frais
 consécutifs au décès.
+
+4
+
+633.0
 2
 
 L'héritier ou le légataire qui prétend à une déduction de dettes doit en fournir
 un état détaillé et se mettre en mesure de le justifier. Lorsque la dette porte
 intérêt, cet intérêt est calculé jusqu'au jour du décès et ajouté au capital.
-
-4
-
-633.0
 Caution
 
 Art. 15 Les engagements pris par le défunt, pour le compte de tiers, à titre de
@@ -362,19 +366,18 @@ Déductions
 
 Art. 22 1Pour le calcul de l'impôt, une somme de 50.000 francs est déduite
 sur chaque part héritée, pour les enfants et les parents.
-2
-
 En cas de prédécès d'un enfant, la déduction de 50.000 francs est accordée,
 par souche, à ses descendants.
 
-Taux
-
-Art. 23 1L'impôt dû à l'Etat est calculé sur la part dévolue, selon les degrés de
-parenté, d'après le barème suivant:
+2
 
 5
 
 633.0
+Taux
+
+Art. 233) 1L'impôt dû à l'Etat est calculé sur la part dévolue, selon les degrés
+de parenté, d'après le barème suivant:
 a) pour les héritiers de la 1re parentèle, les pères et mères et les
 grands-parents ...........................................................................
 
@@ -415,9 +418,10 @@ e) pour les alliés de la 2e parentèle ........................................
 
 2
 
-Lorsque le bénéficiaire est le partenaire d'un couple non marié qui vivait ou vit
-en ménage commun depuis au moins cinq ans avec le défunt ou le donateur,
-l'impôt dû à l'Etat est de 20%.
+Lorsque le bénéficiaire est le partenaire d’un couple non marié ou non lié par
+un partenariat enregistré fédéral ou cantonal, qui vivait ou vit en ménage
+commun depuis au moins cinq ans avec le défunt ou le donateur, l’impôt dû à
+l’Etat est de 20%.
 3
 
 Pour les autres bénéficiaires sans degré de parenté avec le défunt ou le
@@ -447,14 +451,21 @@ Répudiation
 Art. 26 1Lorsque, lors de l'ouverture d'une succession, un héritier ou un
 légataire répudie la succession ou le legs, cette répudiation ne peut avoir en
 aucun cas pour effet de réduire le taux de l'impôt applicable.
-2
-
 En conséquence, dans les cas prévus aux articles 572, 574, 575, 577 et 578
 CCS, l'impôt doit être calculé au taux applicable à l'héritier en degré inférieur
 bénéficiant de la renonciation. Cet impôt est fixé au contraire au taux
 applicable au renonçant, lorsque celui qui arrive en son lieu et place est plus
 rapproché en degré.
 
+2
+
+3)
+
+6
+
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+
+633.0
 CHAPITRE 8
 Organisation et procédure
 Successions
@@ -462,13 +473,9 @@ a) Communication des
 officiers d'état
 civil
 
-6
-
 Art. 27 1Les officiers d'état civil ont l'obligation d'aviser le président du tribunal
 du district et le département désigné par le Conseil d'Etat de tous les décès
 survenus dans leur arrondissement, ainsi que des décès survenus hors du
-
-633.0
 canton de personnes domiciliées dans leur arrondissement. Ces avis sont
 envoyés immédiatement après l'inscription du décès.
 2
@@ -537,6 +544,9 @@ juridique
 Art. 32 1Lors d'un décès, l'autorité fiscale établit un inventaire juridique de la
 fortune nette du défunt, au jour du décès, ou, s'il s'agit d'un absent, au jour du
 jugement de déclaration d'absence.
+7
+
+633.0
 2
 
 L'inventaire doit comprendre toute la fortune successorale et mentionner tous
@@ -545,10 +555,6 @@ les faits revêtant de l'importance pour la taxation.
 
 L'inventaire est établi soit simplement sur la base d'une déclaration, soit
 directement au domicile du défunt.
-
-7
-
-633.0
 4
 
 L'inventaire sert de base au calcul de l'impôt de succession.
@@ -615,6 +621,9 @@ doit relater l'acte de donation, dans les dix jours, à l'autorité fiscale.
 
 L'article 34 est applicable par analogie.
 
+8
+
+633.0
 Notification
 
 Art. 37 L'autorité fiscale établit, conformément aux dispositions de la présente
@@ -626,9 +635,6 @@ Prescription
 Art. 38 Le droit de procéder à la taxation se prescrit par dix ans à compter de
 la date d'ouverture de la succession ou de la date de la donation.
 
-8
-
-633.0
 Autorité
 d'exécution
 
@@ -638,7 +644,7 @@ l'application de la présente loi.
 Renvoi
 
 Art. 40 Pour le surplus, les dispositions de la loi sur les contributions directes,
-du 21 mars 20003), concernant les autorités, les principes généraux de
+du 21 mars 20004), concernant les autorités, les principes généraux de
 procédure, la procédure de taxation, la procédure de recours et la modification
 des décisions entrées en force sont applicables par analogie.
 
@@ -692,6 +698,13 @@ d'exécuteur testamentaire ou de tiers, dissimule ou distrait des biens
 successoraux dont il est tenu d'annoncer l'existence dans la procédure
 d'inventaire, dans le dessein de les soustraire à l'inventaire, celui qui incite à
 un tel acte ou y prête son assistance, sera puni d'une amende.
+4)
+
+RSN 631.0
+
+9
+
+633.0
 2
 
 L'amende est de 10.000 francs au plus; elle est de 50.000 francs au plus dans
@@ -700,14 +713,6 @@ les cas graves ou en cas de récidive.
 
 En cas d'instigation ou de complicité, l'amende est fixée indépendamment de
 la peine encourue par le contribuable.
-
-3)
-
-RSN 631.0
-
-9
-
-633.0
 4
 
 La tentative de dissimulation ou de distraction de biens successoraux est
@@ -726,9 +731,9 @@ transitoires
 1. Droit applicable
 
 Art. 49 1La loi concernant la perception d'un droit sur les successions et sur
-les donations entre vifs, du 21 mai 19124), et la loi concernant l'application de
+les donations entre vifs, du 21 mai 19125), et la loi concernant l'application de
 l'article 551 du code civil suisse et la perception d'un émolument en cas de
-dévolution d'hérédité, du 10 novembre 19205), sont applicables aux faits
+dévolution d'hérédité, du 10 novembre 19206), sont applicables aux faits
 générateurs de l'impôt qui se sont déroulés avant l'entrée en vigueur de la
 présente loi.
 2
@@ -757,20 +762,33 @@ droit en vigueur
 
 Art. 52 Sont abrogées:
 a) la loi concernant la perception d'un droit sur les successions et sur les
-donations entre vifs, du 21 mai 19126);
+donations entre vifs, du 21 mai 19127);
 b) la loi concernant l'application de l'article 551 du code civil suisse et la
 perception d'un émolument en cas de dévolution d'hérédité, du 10
-novembre 19207).
+novembre 19208).
 
 Entrée en vigueur
 et exécution
 
 Art. 53
 
+5)
+6)
+7)
+8)
+
+10
+
 1
 
 La présente loi est soumise au référendum facultatif.
 
+RLN I 288
+RLN I 398
+RLN I 288
+RLN I 398
+
+633.0
 2
 
 La loi entre en vigueur le 1er janvier 2003.
@@ -780,17 +798,8 @@ La loi entre en vigueur le 1er janvier 2003.
 Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
 Loi promulguée par le Conseil d'Etat le 2 décembre 2002.
-4)
-5)
-6)
-7)
 
-10
-
-RLN I 288
-RLN I 398
-RLN I 288
-RLN I 398
+11
 
 633.0
 
@@ -819,12 +828,7 @@ Impôt sur les donations .....................................
 
 CHAPITRE 3
 
-1
-2
-3
-
 4
-
 5
 6
 7
@@ -850,17 +854,6 @@ Naissance de la créance d'impôt .......................
 
 CHAPITRE 6
 
-Assiette de l'impôt
-Actif ....................................................................
-Passif .................................................................
-Caution ..............................................................
-Donations ..........................................................
-Usufruit ..............................................................
-Nue-propriété .....................................................
-Répartition
-a) immeubles situés dans le canton ..................
-b) immeubles situés hors du canton .................
-
 CHAPITRE 7
 
 13
@@ -884,6 +877,17 @@ CHAPITRE 8
 
 12
 
+Assiette de l'impôt
+Actif ....................................................................
+Passif .................................................................
+Caution ..............................................................
+Donations ..........................................................
+Usufruit ..............................................................
+Nue-propriété .....................................................
+Répartition
+a) immeubles situés dans le canton ..................
+b) immeubles situés hors du canton .................
+
 21
 22
 23
@@ -897,11 +901,15 @@ a) Communication des officiers d'état civil ........
 b) Publication ....................................................
 c) Obligation de collaborer ................................
 
+12
+
+1
+2
+3
+
 27
 28
 29
-
-11
 
 633.0
 d) Obligation de renseigner et de délivrer des
@@ -962,10 +970,10 @@ Dispositions transitoires
 Abrogation du droit en vigueur ..........................
 Entrée en vigueur et exécution ..........................
 
-12
-
 49
 50
 51
 52
 53
+
+13
