@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.500"
 title: "Verordnung über den Sport-Fonds"
 lang: "rm"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/43516/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/43517/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8121"
 format: "pdf"
 ---
@@ -160,9 +160,11 @@ Art.
 Cumpetenza d'expensas
 
 1 Davart il pajament da contribuziuns fin 5 000 francs decida il departament.
-2 Davart il pajament da las contribuziuns pauschalas annualas e da contribuziuns da passa 5 000 francs decida la
+2
 
-regenza definitivamain.
+3 Davart il pajament da las contribuziuns pauschalas annualas e da contribuziuns da passa 5 000 francs decida la
+
+regenza.
 Art.
 
 11
@@ -202,10 +204,7 @@ Art.
 
 13
 
-Recurs
-
-Cunter decisiuns dal departament pon persunas directamain pertutgadas far recurs aifer 20 dis tar la cumissiun per
-promover il sport. Quella decida definitivamain.
+…4
 III.
 Art.
 
@@ -222,7 +221,7 @@ Art.
 Aboliziun dal dretg vertent
 
 Cun l'entrada en vigur da questa ordinaziun vegn abolì il reglament per l'administraziun e la repartiziun da las quotas da
-gudogn dal sport-toto dals 25 da matg 1987 3 .
+gudogn dal sport-toto dals 25 da matg 1987 5 .
 Art.
 
 16
@@ -237,6 +236,7 @@ Art.
 Entrada en vigur
 
 Questa ordinaziun entra en vigur il 1. da schaner 2004.
+
 annotaziun finala
 1
 
@@ -247,5 +247,15 @@ DG 710.100
 DG 710.420
 
 3
+
+versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun
+administrativa; CUL 2006, FUC 2006_5028; entrà en vigur il 1. da schaner 2007
+
+4
+
+abolì tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun administrativa;
+CUL 2006, FUC 2006_5028; entrà en vigur il 1. da schaner 2007
+
+5
 
 CUL 1987, 1809, CUL 1992, 2679 e CUL 1995, 3328
