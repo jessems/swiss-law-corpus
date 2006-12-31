@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "330.100"
 title: "Gesetz über das Handelsgewerbe"
 lang: "de"
-version: "1981-01-01"
-source: "https://www.lexfind.ch/tolv/82012/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/82014/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16640"
 format: "pdf-layout"
 ---
@@ -303,9 +303,7 @@ Verfügungen und Entscheide, die aufgrund dieses Gesetzes ergehen, können nach 
 
 <sup>2</sup> Wer andere Vorschriften dieses Gesetzes und rechtskräftige Verfügungen und Beschlüsse übertritt, wird mit Busse bis Fr. 2000.- bestraft.
 
-###### § 35 Strafrechtliche Verantwortung
-
-Wird die strafbare Handlung im Betrieb einer juristischen Person oder einer Kollektiv- oder Kommanditgesellschaft begangen, so sind die Strafbestimmungen auf die Mitglieder der Organe oder der Gesellschaft anwendbar, die für sie gehandelt haben oder hätten handeln sollen, jedoch unter solidarischer Mithaftung der juristischen Person oder der Gesellschaft für Bussen und Kosten.
+###### § 35[^3]
 
 # VIII. Schlussbestimmungen
 
@@ -317,7 +315,7 @@ Wird die strafbare Handlung im Betrieb einer juristischen Person oder einer Koll
 
 ###### § 37 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden kantonalen Erlasse aufgehoben, insbesondere das Gesetz vom 21. April 1902 über die Ausübung der Handelsgewerbe im Kanton Schwyz[^3] und die Vollziehungsverordnung vom 23. Januar 1929 zum kantonalen Gesetz über die Ausübung der Handelsgewerbe.[^4]
+Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden kantonalen Erlasse aufgehoben, insbesondere das Gesetz vom 21. April 1902 über die Ausübung der Handelsgewerbe im Kanton Schwyz[^4] und die Vollziehungsver ordnung vom 23. Januar 1929 zum kantonalen Gesetz über die Ausübung der Handelsgewerbe.[^5]
 
 ###### § 38 Referendum, Inkrafttreten
 
@@ -325,10 +323,11 @@ Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden kantonale
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.[^5]
+<sup>3</sup> Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.[^6]
 
-[^1]: GS 17-203.
+[^1]: GS 17-203 mit Änderung vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61n).
 [^2]: Angenommen in der Volksabstimmung vom 2. März 1980 mit 11 703 Ja gegen 7414 Nein (Abl 1980 187).
-[^3]: GS 4-262, 13-333, 16-120.
-[^4]: GS 10-534, 12-80, 13-333.
-[^5]: Am 1. Januar 1981 in Kraft getreten (Abl 1980 525).
+[^3]: Aufgehoben am 15. Februar 2006.
+[^4]: GS 4-262, 13-333, 16-120.
+[^5]: GS 10-534, 12-80, 13-333.
+[^6]: Am 1. Januar 1981 (Abl 1980 525) und Änderung vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090) in Kraft getreten.
