@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "915.100"
 title: "Meliorationsgesetz des Kantons Graubünden"
 lang: "de"
-version: "1995-06-25"
-source: "https://www.lexfind.ch/tolv/40260/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/40268/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7800"
 format: "pdf"
 ---
@@ -12,9 +12,11 @@ format: "pdf"
 915.100 Meliorationsgesetz des Kantons Graubünden
 Vom Volke angenommen am 5. April 1981 1
 I.
-Art.
 
 Allgemeine Vorschriften
+
+Art.
+
 1
 
 Begriff und Zweck
@@ -82,9 +84,9 @@ Beizugsgebiet
 2 Dieses hat sich in der Regel über ein natürlich oder wirtschaftlich abgegrenztes Gebiet zu erstrecken, das sich für die
 
 landwirtschaftliche Nutzung eignet oder dieser dient.
-Art.
+2 Art.
 
-6 2
+6
 
 Zuständigkeit zur Festlegung des Beizugsgebietes
 
@@ -94,7 +96,9 @@ festgelegt. Kommt keine Einigung zustande, so entscheidet das Departement des In
 2 Analog ist bei Änderungen des Beizugsgebietes zu verfahren. Bei den durch eine Genossenschaft durchgeführten
 
 Meliorationen tritt in diesem Falle anstelle des Gemeindevorstandes der Genossenschaftsvorstand.
-3 Der Entscheid des Departementes kann mit Rekurs an das Verwaltungsgericht weitergezogen werden.
+3
+
+3 Der Entscheid des Departementes kann mit Beschwerde an das Verwaltungsgericht weitergezogen werden.
 
 Art.
 
@@ -117,7 +121,9 @@ Anschluss an bestehende Unternehmen
 
 zulassen.
 
-2 Kommt über den Anschluss keine Einigung zustande, entscheidet die Regierung abschliessend. Diese setzt für die
+2
+
+4 Kommt über den Anschluss keine Einigung zustande, entscheidet die Regierung endgültig. Diese setzt für die
 
 erbrachten Leistungen eine angemessene Vergütung fest.
 Art.
@@ -130,6 +136,9 @@ Entstehung und Auflösung der Genossenschaft
 
 Genehmigung der Statuten durch das zuständige Departement.
 2 Die Auflösung der Genossenschaft bedarf der Genehmigung des zuständigen Departementes.
+3
+
+5 Entscheide des Departementes unterliegen der Beschwerde an die Regierung. Diese entscheidet endgültig.
 
 Art.
 
@@ -141,16 +150,19 @@ Organe einer Genossenschaft sind die Genossenschaftsversammlung, der Genossensch
 Schätzungskommission und die Rechnungsrevisoren.
 Art.
 
-11
+11 6
 
 Aufsicht
 
-1 Zuständige kantonale Behörde im Sinne der Bestimmungen des eidgenössischen Landwirtschaftsgesetzes 3 ist die
+1 Zuständige kantonale Behörde im Sinne der Bestimmungen des eidgenössischen Landwirtschaftsgesetzes ist die
 
-Regierung, soweit dieses Gesetz nichts anderes bestimmt.
+Regierung, soweit dieses Gesetz nichts anderes bestimmt. Entscheide der Regierung sind endgültig, sofern die
+Bestimmungen über das Meliorationswesen oder das übergeordnete Recht keine anderen Rechtsmittel vorsehen.
 2 Die vom Bund und Kanton unterstützten Meliorationen unterstehen während der Ausführung und nach der Vollendung
 
-der Aufsicht des zuständigen kantonalen Amtes.
+der Aufsicht des zuständigen kantonalen Amtes. Entscheide des Amtes können an das Departement und an die
+Regierung weitergezogen werden. Der Entscheid der Regierung ist endgültig. Vorbehalten bleiben andere Rechtsmittel
+nach dem übergeordneten Recht und den Bestimmungen über das Meliorationswesen.
 II.
 
 Güterzusammenlegung
@@ -173,7 +185,7 @@ der rationellen Verwendung des Bodens in der Land- und Forstwirtschaft;
 
 b)
 
-der Entflechtung von Nutzungen im Rahmen der Gesamtumlegung gemäss kantonalem Raumplanungsgesetz; 4
+der Entflechtung von Nutzungen im Rahmen der Gesamtumlegung gemäss kantonalem Raumplanungsgesetz; 7
 
 c)
 
@@ -213,6 +225,7 @@ landwirtschaftlicher Organisationen oder der zuständigen kantonalen Amtsstellen
 2 Das Gesuch ist unter genauer Bezeichnung von Zweck und Umfang durch die Antragsteller schriftlich und
 
 unterzeichnet einzureichen.
+
 3 Der Antrag auf Durchführung einer Güterzusammenlegung ist an den Gemeindevorstand derjenigen Gemeinde zu
 
 richten, in deren Gebiet der grösste Teil des einzubeziehenden Bodens liegt.
@@ -258,12 +271,12 @@ die Gemeinde der Übernahme zustimmt.
 Genossenschaftsvorstand zuerkannten Rechte und Pflichten.
 Art.
 
-18
+18 8
 
 Anfechtung des Beschlusses und der Anordnung
 
-Der Durchführungsbeschluss und die amtliche Anordnung können mittels Rekurses direkt beim Verwaltungsgericht 5
-angefochten werden. Dieser hat sich gegen die für die Durchführung verantwortliche Gemeinde oder im Falle der
+Der Durchführungsbeschluss und die amtliche Anordnung können mittels Beschwerde direkt beim Verwaltungsgericht
+angefochten werden. Diese hat sich gegen die für die Durchführung verantwortliche Gemeinde oder im Falle der
 Anordnung durch die Regierung gegen den Kanton zu richten.
 Art.
 
@@ -311,6 +324,7 @@ zu erbringen.
 2 Das Ersitzungsverfahren kann, sofern geeignete Unterlagen vorhanden sind, für alle nicht im Grundbuch
 
 aufgenommenen Grundstücke gemeinsam durchgeführt werden.
+
 3 Streitigkeiten, welche den Bestand und Umfang des Eigentums an den einbezogenen Grundstücken betreffen, sind auf
 
 den Zivilweg zu verweisen.
@@ -410,7 +424,8 @@ Art.
 Behandlung von Bauland
 
 Wird von einer Güterzusammenlegung auch Bauland erfasst, muss dieses nach den Grundsätzen einer
-Baulandumlegung im Sinne des kantonalen Raumplanungsgesetzes 6 umgelegt werden. Landwirtschaftliche Interessen
+
+Baulandumlegung im Sinne des kantonalen Raumplanungsgesetzes 9 umgelegt werden. Landwirtschaftliche Interessen
 sind dabei nach Möglichkeit zu berücksichtigen.
 Art.
 
@@ -478,34 +493,38 @@ Art.
 
 Eigentumserwerb
 
-1 Der Eigentumserwerb erfolgt nach rechtskräftiger Neuzuteilung auf Antrag der Trägerschaft durch
+10 Der Eigentumserwerb erfolgt nach rechtskräftiger Neuzuteilung auf Antrag der Trägerschaft durch
+Regierungsbeschluss. Dieser ist endgültig und wird im kantonalen Amtsblatt publiziert.
+1
 
-Regierungsbeschluss. Dieser wird im kantonalen Amtsblatt publiziert.
 2 Über die neu zugeteilten Grundstücke kann erst nach dem Eigentumserwerb und nach dem Eintrag ins Grundbuch
 
 verfügt werden.
 
 4.
-Art.
 
 RECHTSSCHUTZ
+
+Art.
+
 37
 
 Rechtsmittelinstanzen
 
 Rechtsmittelinstanzen sind die Schätzungskommissionen und das kantonale Verwaltungsgericht.
 Art.
+1
 
 38
 
 Öffentliche Auflage
 
-1 Verfügungen sowie dazugehörige Planunterlagen und Verzeichnisse sind während einer Frist von 20 Tagen öffentlich
+11 Verfügungen sowie dazugehörige Planunterlagen und Verzeichnisse sind während einer Frist von 30 Tagen
 
-aufzulegen, insbesondere:
+öffentlich aufzulegen, insbesondere:
 a)
 
-7 das Beizugsgebiet und das Verzeichnis der beteiligten Grundeigentümer;
+12 das Beizugsgebiet und das Verzeichnis der beteiligten Grundeigentümer;
 
 b)
 
@@ -532,12 +551,13 @@ Art.
 
 Einspracheverfahren
 
-1 Gegen sämtliche Verfügungen können die Betroffenen während der Auflagefrist bzw. innert 20 Tagen seit Zustellung
-
-der Verfügung bei der Schätzungskommission eine mit einem Antrag und einer schriftlichen Begründung versehene
-Einsprache erheben. Die Einsprache ist unverzüglich der erlassenen Behörde zur Vernehmlassung zuzustellen.
-Daraufhin führt die Schätzungskommission, allenfalls in Verbindung mit einem Augenschein, eine mündliche
+13 Gegen sämtliche Verfügungen können die Betroffenen während der Auflagefrist bzw. innert 30 Tagen seit
+Zustellung der Verfügung bei der Schätzungskommission eine mit einem Antrag und einer schriftlichen Begründung
+versehene Einsprache erheben. Die Einsprache ist unverzüglich der erlassenen Behörde zur Vernehmlassung
+zuzustellen. Daraufhin führt die Schätzungskommission, allenfalls in Verbindung mit einem Augenschein, eine mündliche
 Verhandlung durch, an welcher die Parteien ihre Standpunkte nochmals darlegen können.
+1
+
 2 Die Schätzungskommission sucht die Parteien gütlich zu einigen und macht entsprechende Vergleichsvorschläge. Die
 
 Ergebnisse dieser Vergleichsbemühungen sind schriftlich festzuhalten und von den Parteien unterschriftlich
@@ -587,39 +607,44 @@ zugesprochen.
 
 Art.
 
-43
+43 14
 
-Rekurs an das Verwaltungsgericht
+Beschwerde
 
 Sowohl die betroffenen Grundeigentümer wie auch die Träger des Unternehmens können gegen die Entscheide der
-Schätzungskommission innert 20 Tagen seit Zustellung an das Verwaltungsgericht rekurrieren. Das Rekursverfahren
-richtet sich nach den Bestimmungen des Verwaltungsgerichtsgesetzes. 8
+Schätzungskommission innert 30 Tagen seit Zustellung beim Verwaltungsgericht Beschwerde erheben.
 Art.
+1
 
-44 9
+44 15
 
-Ausschluss des Einsprache- und Rekursverfahrens
+16 Ausschluss des Einsprache- und Beschwerdeverfahrens
 
-1 Das Einsprache- und Rekursverfahren nach Artikel 39 ff. findet keine Anwendung bei Einsprachen gegen das
+17 Das Einsprache- und Beschwerdeverfahren nach Artikel 39 ff. findet keine Anwendung bei Einsprachen gegen das
 
 Grundeigentümerverzeichnis und das Auflageprojekt.
 2 Einsprachen gegen das Grundeigetümerverzeichnis werden durch das zuständige Departement beurteilt.
-3 Gegen den Einspracheentscheid ist der Rekurs an das Verwaltungsgericht möglich.
+3
+
+18 Gegen den Einspracheentscheid ist die Beschwerde an das Verwaltungsgericht möglich.
+
 4 Einsprachen gegen das Auflageprojekt richten sich nach Artikel 44bis ff.
 
 5.
-Art.
 
 PROJEKTGENEHMIGUNG
-44bis 10
+
+44bis 19
+
+Art.
 
 Einsprache
 
 Gegen das Auflageprojekt kann innert der Auflagefrist schriftlich beim zuständigen Departement Einsprache erhoben
 werden.
-Art.
+44ter 20
 
-44ter 1)
+Art.
 
 Einsprachelegitimation
 
@@ -637,10 +662,9 @@ c)
 
 gesamtschweizerische Umweltschutzorganisationen, sofern und soweit ihnen auch die
 Verwaltungsgerichtsbeschwerde an das Bundesgericht offensteht.
+44quater 21
 
 Art.
-
-44quater 1)
 
 Einsprachebehandlung und Projektgenehmigung
 
@@ -649,11 +673,11 @@ Einsprachebehandlung und Projektgenehmigung
 berücksichtigt dabei nebst dem Meliorationszweck alle massgebenden Anliegen, insbesondere die Interessen der
 Raumplanung, des Natur- und Heimatschutzes und des Umweltschutzes.
 2 Die Projektgenehmigung wird im Kantonsamtsblatt und auf ortsübliche Weise publiziert.
-3 Gegen den Entscheid des zuständigen Departements ist der Rekurs an das Verwaltungsgericht möglich.
+3 … 22
 
 Art.
 
-44quinquies 11
+44quinquies 23
 
 Wirkung der Projektgenehmigung
 
@@ -728,6 +752,7 @@ Begriff und anwendbares Recht
 
 und Stallsanierungen, Gebäuderationalisierungen und Siedlungen, Erschliessungsanlagen für Einzelhöfe sowie private
 gemeinschaftliche Wirtschaftsgebäude.
+
 2 Für die Einzelunternehmen gelten die einschlägigen Vorschriften des Bundes.
 
 V.
@@ -768,11 +793,11 @@ keine ordentlichen Beiträge geleistet werden.
 2 Der Meliorationsfonds kann durch Zuweisung von Einlagen aus der ordentlichen Verwaltungsrechnung geäufnet
 
 werden.
-3 12 Der Kanton verzinst den Fonds-Saldo marktkonform.
+3 24 Der Kanton verzinst den Fonds-Saldo marktkonform.
 
 Art.
 
-50bis 13
+50bis 25
 
 Ersatz für Kulturlandverminderung
 
@@ -782,7 +807,9 @@ Ersatz für Kulturlandverminderung
 Prozent des Verkehrswertes.
 3 Die Regierung kann den Ausgleichsbetrag in Bagatell- und offensichtlichen Härtefällen ganz oder teilweise erlassen.
 4 Entscheide betreffend Geldersatz für Kulturlandverminderung trifft das Meliorations- und Vermessungsamt.
-5 Diese Entscheide können innert 20 Tagen beim Verwaltungsgericht mit Rekurs angefochten werden.
+5
+
+26 Diese Entscheide können innert 30 Tagen beim Verwaltungsgericht mit Beschwerde angefochten werden.
 
 Art.
 
@@ -826,24 +853,23 @@ Schlussbestimmungen
 
 Inkraftsetzung
 
-Dieses Gesetz wird nach seiner Annahme durch das Volk und der Genehmigung durch den Bundesrat 14 von der
-Regierung in Kraft gesetzt. 15
+Dieses Gesetz wird nach seiner Annahme durch das Volk und der Genehmigung durch den Bundesrat 27 von der
+Regierung in Kraft gesetzt. 28
 Art.
 
 54
 
 Grossrätliche Verordnung
 
-Der Grosse Rat erlässt eine Vollziehungsverordnung. 16 Er kann die Regierung zum Erlass der notwendigen
-
-Ausführungsbestimmungen ermächtigen. 17
+Der Grosse Rat erlässt eine Vollziehungsverordnung. 29 Er kann die Regierung zum Erlass der notwendigen
+Ausführungsbestimmungen ermächtigen. 30
 Art.
 
 55
 
 Aufhebung des bisherigen Rechts
 
-Das Meliorationsgesetz vom 7. April 1957 18 wird aufgehoben.
+Das Meliorationsgesetz vom 7. April 1957 31 wird aufgehoben.
 Art.
 
 56
@@ -877,65 +903,131 @@ Fassung gemäss Revision durch Art. 1 Ziff. 20 Gesetz über die Anpassung von Ge
 
 3
 
-SR 910.1
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3328, am 1. Januar 2007
+in Kraft getreten.
 
 4
 
-BR 801.100
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3328, am 1. Januar 2007
+in Kraft getreten.
 
 5
 
-Siehe BR 370.100 (Verwaltungsgerichtsgesetz)
+Einfügung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3329, am 1. Januar
+2007 in Kraft getreten.
 
 6
 
-BR 801.100
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3329, am 1. Januar 2007
+in Kraft getreten.
 
 7
+
+BR 801.100
+
+8
+
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3329, am 1. Januar 2007
+in Kraft getreten.
+
+9
+
+BR 801.100
+
+10
+
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3329, am 1. Januar 2007
+in Kraft getreten.
+
+11
+
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3329, am 1. Januar 2007
+in Kraft getreten.
+
+12
 
 Fassung gemäss Volksbeschluss vom 6. Juni 1993; B vom 15. Dezember 1992, 761; GRP 1992/93, 900; mit RB vom 15.
 Juni 1993 auf 1. Juli 1993 in Kraft gesetzt
 
-8
-
-BR 370.100
-
-9
-
-Fassung gemäss Volksbeschluss vom 6. Juni 1993; siehe FN zu Art. 38 lit. a und b
-
-10
-
-Einfügung gemäss Volksbeschluss vom 6. Juni 1993; siehe FN zu Art. 38 lit. a und b
-
-11
-
-Fassung gemäss Volksbeschluss vom 6. Juni 1993; siehe FN zu Art. 38 lit. a und b
-
-12
-
-Einfügung gemäß Art. 104 Ziff. 3 Strassengesetz, BR 807.100
-
 13
 
-Eingefügt gemäss Volksbeschluss vom 6. Juni 1993; mit RB vom 15. Juni 1993 auf 1. Januar 1994 in Kraft gesetzt
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3329, am 1. Januar 2007
+in Kraft getreten.
 
 14
 
-Vom Bundesrat genehmigt am 3. Juni 1981
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3330, am 1. Januar 2007
+in Kraft getreten.
 
 15
 
-mit RB vom 15. Juni 1981 auf den 1. Juli 1981 in Kraft gesetzt
+Fassung gemäss Volksbeschluss vom 6. Juni 1993; siehe FN zu Art. 38 lit. a und b
 
 16
 
-BR 915.110
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3330, am 1. Januar 2007
+in Kraft getreten.
 
 17
 
-Siehe Art. 43 der Vollziehungsverordnung
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3330, am 1. Januar 2007
+in Kraft getreten.
 
 18
+
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3330, am 1. Januar 2007
+in Kraft getreten.
+
+19
+
+Einfügung gemäss Volksbeschluss vom 6. Juni 1993; siehe FN zu Art. 38 lit. a und b
+
+20
+
+Einfügung gemäss Volksbeschluss vom 6. Juni 1993; siehe FN zu Art. 38 lit. a und b
+
+21
+
+Einfügung gemäss Volksbeschluss vom 6. Juni 1993; siehe FN zu Art. 38 lit. a und b
+
+22
+
+Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3330, am 1. Januar
+2007 in Kraft getreten.
+
+23
+
+Fassung gemäss Volksbeschluss vom 6. Juni 1993; siehe FN zu Art. 38 lit. a und b
+
+24
+
+Einfügung gemäß Art. 104 Ziff. 3 Strassengesetz, BR 807.100
+
+25
+
+Eingefügt gemäss Volksbeschluss vom 6. Juni 1993; mit RB vom 15. Juni 1993 auf 1. Januar 1994 in Kraft gesetzt
+
+26
+
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3330, am 1. Januar 2007
+in Kraft getreten.
+
+27
+
+Vom Bundesrat genehmigt am 3. Juni 1981
+
+28
+
+mit RB vom 15. Juni 1981 auf den 1. Juli 1981 in Kraft gesetzt
+
+29
+
+BR 915.110
+
+30
+
+Siehe Art. 43 der Vollziehungsverordnung
+
+31
 
 aRB 1577 und Änderungen gemäss Register
