@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.230"
 title: "Verordnung über Gebühren und Entschädigung der im Strafverfahren mitwirkenden Personen sowie das Rechnungswesen"
 lang: "it"
-version: "2002-08-13"
-source: "https://www.lexfind.ch/tolv/48169/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48173/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9071"
 format: "pdf"
 ---
@@ -22,36 +22,29 @@ Aliquote di tasse
 1
 
 Mandati penali
+3 Decisione di competenza della Procura pubblica per
 
-3 Decisione di competenza della Procura
+contravvenzione
 
-pubblica per contravvenzione
-
-da fr. 50.– a
-
-100.–
+da fr. 50.– a 100.–
 
 b)
 
 4 Istruttoria e decisione per contravvenzione
 
-da fr. 50.– a
+da fr. 50.– a 750.–
 
 c)
 
 5 Istruttoria per crimini e delitti
 
-da fr. 50.– a
-
-1 500.–
+da fr. 50.– a 1 500.–
 
 d)
 
 6 Decisione per crimini e delitti
 
-da fr. 50.– a
-
-500.–
+da fr. 50.– a 500.–
 
 Art.
 
@@ -63,93 +56,93 @@ a)
 
 Istruttoria ad opera della Procura pubblica
 
+da fr. 80.– a 15 000.–
+
 b)
 
 Ricorso dinanzi al procuratore pubblico
+
+da fr. 120.– a 1 000.–
 
 Art.
 
 3 8
 
-da fr. 80.– a
-da fr. 120.– a
+Procedure giudiziarie, di ricorso e di appello
+
+a)
 
 Procedura dinanzi al Tribunale cantonale
 
+da fr. 150.– a 10 000.–
+
 b)
 
-Procedura dinanzi alla Commissione del
-Tribunale cantonale da fr. 80.– a 4 000.–
+Procedura dinanzi alla Commissione del Tribunale
+cantonale
+
+da fr. 80.– a 4 000.–
 
 c)
 
 Procedimento dinanzi alla Camera di ricorso
 
+da fr. 80.– a 5 000.–
+
 d)
 
 Procedura dinanzi al tribunale distrettuale
 
+da fr. 80.– a 8 000.–
+
 e)
 
-Procedura dinanzi alla commissione del
-tribunale distrettuale da fr. 80.– a 5 000.–
+Procedura dinanzi alla commissione del tribunale
+distrettuale
+
+da fr. 80.– a 5 000.–
 
 f)
 
-9 Procedura dinanzi al giudice competente
+9 Procedura dinanzi al giudice competente per la
 
-per la carcerazione
-
+carcerazione
+Art.
 a)
-
-1 000.–
 
 4 10
 
-da fr. 80.– a
-
-da fr. 150.– a
-
-da fr. 80.– a
-da fr. 80.– a
-
-500.–
+da fr. 80.– a 500.–
 
 Procedure penali concernenti i minorenni
 
-Procedura dinanzi alle autorità scolastiche
-giusta l'articolo 209 LGP 11 da fr. 20.– a
+Procedura dinanzi alle autorità scolastiche giusta
+l'articolo 209 LGP 11
 
-b)
+da fr. 20.– a 200.–
 
-Decisioni del magistrato dei minorenni
-quale giudice unico da fr. 30.– a 300.–
+Decisioni del magistrato dei minorenni quale giudice
+unico
+
+da fr. 30.– a 300.–
 
 c)
 
-Procedura dinanzi al tribunale dei
-minorenni da fr. 80.– a 1 300.–
+Procedura dinanzi al tribunale dei minorenni
+
+da fr. 80.– a 1 300.–
 
 d)
 
-Procedura dinanzi alla Camera dei
-minorenni da fr. 80.– a 2 000.–
+Procedura dinanzi alla Camera dei minorenni
+
+da fr. 80.– a 2 000.–
+
+b)
 
 Art.
-
-15 000.–
-
-Procedure giudiziarie, di ricorso e di appello
-
-a)
-
-Art.
-
-750.–
 
 5 12
-
-200.–
 
 Delitti contro l'onore e concorrenza sleale
 
@@ -157,47 +150,35 @@ a)
 
 Tentativo di conciliazione
 
-da fr. 50.– a
+da fr. 50.– a 1 000.–
 
 b)
 
 Istruttoria
 
-2 000.–
+da fr. 50.– a 2 000.–
 
 c)
 
-Ammissione a presentare la prova della
-verità da fr. 50.– a 2 000.–
+Ammissione a presentare la prova della verità
+
+da fr. 50.– a 2 000.–
 
 d)
 
 Procedura giudiziaria
 
-da fr. 50.– a
-
-da fr. 80.– a
-
-1 000.–
-
-5 000.–
-
-10 000.–
-
-5 000.–
-8 000.–
+da fr. 80.– a 5 000.–
 
 e)
 
 Procedura d'appello
 
+da fr. 80.– a 6 000.–
+
 Art.
 
 6
-
-da fr. 80.– a
-
-6 000.–
 
 Casi speciali
 
@@ -211,25 +192,23 @@ Tasse speciali non comprese nel procedimento penale
 
 Edizione di atti
 
-da fr. 10.– a
+da fr. 10.– a 150.–
 
 Copie, per pagina
 
 fr. 5.–
 
 Copie fotostatiche, per foglio
-Estratti e certificati
-Art.
-
-8
-
-150.–
 
 fr. 1.50
 
-da fr. 5.– a
+Estratti e certificati
 
-20.–
+da fr. 5.– a 20.–
+
+Art.
+
+8
 
 Procedimenti penali dinanzi ad autorità amministrative
 
@@ -308,7 +287,6 @@ Periti
 
 prima d'impartire l'incarico. Se ciò non è possibile data l'ampiezza delle indagini e delle perizie, si chiederà di regola un
 preventivo dell'onorario presumibile.
-
 2
 
 21 Prima di impartire l'incarico per una perizia che probabilmente costerà più di 5000 franchi il giudice istruttore deve
@@ -392,11 +370,13 @@ delle spese di istruttoria e difesa con le spese giudiziarie.
 
 allegando i documenti di incasso o un'ordinanza di radiazione motivata. La radiazione è ammessa solo dopo che il
 debitore sia stato escusso inutilmente o se è evidente che con l'esecuzione non si raggiungerebbe lo scopo.
-4 L'indennità del difensore d'ufficio deve essere versata dalla cassa di circolo rispettivamente di distretto. Se le spese di
+32 L'indennità del difensore d'ufficio deve essere versata dalla cassa di circolo rispettivamente di distretto. Se le spese
+di procedura vanno assunte dallo Stato o non sono incassabili entro 30 giorni, l'ufficio distrettuale rispettivamente di
+circolo potrà mettere in conto al Dipartimento l'indennità del difensore d'ufficio. Se in seguito le spese di procedura
+possono essere riscosse in tutto o in parte, si rimborserà al Cantone la quota spettantegli per l'indennità del difensore
+d'ufficio.
+4
 
-procedura vanno assunte dallo Stato o non sono incassabili entro 30 giorni, la cassa di circolo potrà mettere in conto al
-Dipartimento di giustizia, polizia e sanità l'indennità del difensore d'ufficio. Se in seguito le spese di procedura possono
-essere riscosse in tutto o in parte, si rimborserà al Cantone la quota spettantegli per l'indennità del difensore d'ufficio.
 5 Se il Cantone fa prestazioni le cui spese in base all'obbligo di anticipo sono a carico della cassa di circolo o della cassa
 
 di distretto, si addebitano al circolo rispettivamente al distretto queste spese. Le relative fatture sono poi da pagare
@@ -404,11 +384,11 @@ anche se le spese non possono essere addossate a una persona partecipante al pro
 riscotibili.
 Art.
 
-22 32
+22 33
 
 Art.
 
-23 33
+23 34
 
 Tribunale cantonale
 
@@ -416,11 +396,11 @@ La cancelleria del Tribunale cantonale versa le indennità, mentre l’Amministr
 multe, le spese e altre somme spettanti alla Cassa cantonale.
 Art.
 
-24 34
+24 35
 
 Conteggi relativi alle garanzie e alle cauzioni
 
-1 Nel caso di crimini e delitti le garanzie (art. 73 LGP 35 e le cauzioni prestate (art. 83b LGP), una volta che sia prescritta
+1 Nel caso di crimini e delitti le garanzie (art. 73 LGP 36 e le cauzioni prestate (art. 83b LGP), una volta che sia prescritta
 
 l'azione penale spettano allo Stato, in caso di contravvenzioni all'ufficio di circolo competente per l'evasione della pratica.
 2 In tutti i casi il conteggio relativo alle cauzioni si conforma all'articolo 83b capoverso 3 LGP. Le garanzie versate in virtù
@@ -428,7 +408,7 @@ l'azione penale spettano allo Stato, in caso di contravvenzioni all'ufficio di c
 dell'articolo 73 LGP devono essere usate per saldare un'eventuale multa e indi le spese di procedura.
 Art.
 
-25 36
+25 37
 
 Invio delle decisioni
 
@@ -454,7 +434,7 @@ Art.
 Gravame
 
 Per il gravame fanno stato le disposizioni dell'articolo 7 dell'ordinanza del Gran Consiglio sulle spese della procedura
-penale. 37
+penale. 38
 Art.
 
 28
@@ -462,8 +442,8 @@ Art.
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1o gennaio 1975. Essa sostituisce l'ordinanza sulle indennità delle persone
-cooperanti al procedimento penale e la contabilità della procedura penale emanata il 13 dicembre 1958 38 e riveduta il
-14 settembre 1964 39 e il 6 dicembre 1971. 40
+cooperanti al procedimento penale e la contabilità della procedura penale emanata il 13 dicembre 1958 39 e riveduta il
+14 settembre 1964 40 e il 6 dicembre 1971. 41
 Note finali
 1
 
@@ -591,11 +571,11 @@ Testo giusta DG del 13 ago. 2002
 
 32
 
-Abrogazione giusta DG del 27 mar. 2000
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4283; entrato in vigore il 1° gen. 2007
 
 33
 
-Testo giusta DG del 13 ago. 2002
+Abrogazione giusta DG del 27 mar. 2000
 
 34
 
@@ -603,24 +583,28 @@ Testo giusta DG del 13 ago. 2002
 
 35
 
-CSC 350.000
+Testo giusta DG del 13 ago. 2002
 
 36
 
-Testo giusta DG del 13 ago. 2002
+CSC 350.000
 
 37
 
-RC 1958, 205
+Testo giusta DG del 13 ago. 2002
 
 38
 
-RC 1964, 523 (art. 1 e 5)
+RC 1958, 205
 
 39
 
-CSC 320.000
+RC 1964, 523 (art. 1 e 5)
 
 40
+
+CSC 320.000
+
+41
 
 RC 1971, 141 (art. 1, 4, 5, 7 e 8)
