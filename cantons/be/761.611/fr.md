@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "761.611"
 title: "Gesetz über die Besteuerung der Strassenfahrzeuge"
 lang: "fr"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/106462/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/106478/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20248"
 format: "pdf"
 ---
@@ -15,8 +15,8 @@ format: "pdf"
 Loi
 sur l'imposition des véhicules routiers (LIV)
 Le Grand Conseil du canton de Berne,
-vu l'article 103, 2 e alinéa de la Constitution du canton de Berne [RSB 101.1] et l'article 105 de la loi
-fédérale du 19 décembre 1958 sur la circulation routière (LCR) [RS 741.01] ,
+vu l'article 103, 2e alinéa de la Constitution du canton de Berne [RSB 101.1] et l'article 105 de la loi
+fédérale du 19 décembre 1958 sur la circulation routière (LCR) [RS 741.01],
 sur proposition du Conseil-exécutif,
 arrête:
 I. Généralités
@@ -28,16 +28,24 @@ Art. 2
 Objectif
 Le produit net des taxes sur la circulation routière sert
 a
-b
-c
-d
-e
 
 à construire, à aménager et à transformer des installations routières;
+
+b
+
 à entretenir et à exploiter des installations routières;
+
+c
+
 à assurer la sécurité de la circulation;
+
+d
+
 à prendre, en rapport avec les installations routières, les mesures nécessaires à la protection de
 l'environnement, du paysage et des sites;
+
+e
+
 à promouvoir un trafic respectueux de l'environnement.
 
 Art. 3
@@ -48,14 +56,20 @@ collectif ou d'un permis de circulation à court terme sont assujettis aux taxes
 2 Sont exonérés des taxes sur la circulation routière
 
 a
-b
-c
-d
 
 la Confédération, l'imposition des véhicules routiers utilisés hors service étant réservée;
+
+b
+
 les personnes jouissant de l'exterritorialité selon les conventions internationales;
+
+c
+
 les entreprises de transport automobile concessionnaires dans la mesure où les véhicules sont
 affectés au trafic de ligne;
+
+d
+
 les détenteurs et détentrices de véhicules à moteur, pour un seul véhicule à moteur par ménage
 si eux-mêmes ou une tierce personne faisant ménage commun ont besoin d'un véhicule à
 moteur pour cause d'invalidité.
@@ -69,20 +83,29 @@ sur les voies publiques.
 2 Les cycles et les véhicules qui leur sont assimilés sont exonérés de ces taxes.
 
 Art. 5
+
 Calcul des taxes sur la circulation routière
 1 La taxe normale est calculée selon le poids total
 
 a
-b
-c
-d
-e
 
 pour les voitures automobiles légères,
+
+b
+
 pour les voitures automobiles lourdes, les véhicules articulés, les tracteurs, les chariots à moteur,
 les monoaxes, les machines de travail et les véhicules automobiles agricoles,
+
+c
+
 pour les motocycles légers et les motocycles,
+
+d
+
 pour les remorques,
+
+e
+
 pour les véhicules automobiles à propulsion électrique munis d'une batterie.
 
 2 La taxe normale est calculée selon une taxe forfaitaire pour l'utilisation d'un permis de circulation
@@ -102,9 +125,9 @@ Taxe normale sur les voitures automobiles légères
 
 pour cent du taux appliqué à la tranche précédente.
 Art. 8
-Taxe normale sur les voitures automobiles lourdes et les autres véhicules selon l'article 5, 1 er alinéa, lettre
+Taxe normale sur les voitures automobiles lourdes et les autres véhicules selon l'article 5, 1er alinéa, lettre
 b
-1 La taxe de base sur les voitures automobiles lourdes et sur les autres véhicules énoncés à l'article 5, 1 e
+1 La taxe de base sur les voitures automobiles lourdes et sur les autres véhicules énoncés à l'article 5, 1e
 
 alinéa, lettre b s'élève à 36 centimes par kilogramme sur les 1000 premiers kilogrammes.
 2 Un supplément est perçu pour chaque tranche suivante de 1000 kilogrammes. Celui-ci est égal à 86
@@ -113,19 +136,25 @@ pour cent du taux appliqué à la tranche précédente.
 3 Un quart de la taxe normale est perçu sur
 
 a
-b
 
 les chariots à moteur industriels,
+
+b
+
 les monoaxes industriels.
 
 4 Un huitième de la taxe normale est perçu sur
 
 a
-b
-c
 
 les véhicules automobiles agricoles,
+
+b
+
 les chariots de travail,
+
+c
+
 les machines de travail.
 
 5 Les monoaxes agricoles sont exonérés de la taxe.
@@ -140,12 +169,15 @@ les 1000 premiers kilogrammes.
 électrique munis d'une batterie.
 Art. 10
 Taxe normale sur les remorques
+
 1 La taxe de base sur les remorques s'élève à 18 centimes par kilogramme pour les 1000 premiers
 
 kilogrammes.
-2 Un supplément est perçu pour chaque tranche suivante de 1000 kilogrammes. Celui-ci est égal à 86
+2 Un supplément est perçu pour chaque tranche suivante de 1000 kilogrammes, et jusqu’à un poids total
 
-pour cent du taux appliqué à la tranche précédente.
+de 3500 kilogrammes. Ce supplément est égal à 86 pour cent du taux appliqué à la tranche précédente.
+Pour les remorques d’un poids total supérieur à 3500 kilogrammes, il est perçu l’impôt dû pour une
+remorque d’un poids total de 3500 kilogrammes. [Teneur du 27. 3. 2006]
 3 Un quart de la taxe normale est perçu sur
 
 a
@@ -153,9 +185,11 @@ a
 les remorques attelées à des machines de travail,
 
 b
-c
 
 les remorques de travail,
+
+c
+
 les roulottes de forains.
 
 4 Les remorques agricoles sont exonérées de la taxe.
@@ -173,9 +207,11 @@ Taxe normale pour l'utilisation d'un permis de circulation collectif
 La taxe normale pour l'utilisation d'un permis de circulation collectif et de plaques professionnelles s'élève
 à
 a
-b
 
 1000 francs pour les voitures automobiles,
+
+b
+
 250 francs pour toutes les autres catégories de véhicules.
 
 Art. 13
@@ -200,6 +236,13 @@ début de la période fiscale aux détenteurs et détentrices de véhicules qui 
 période fiscale précédente de taxes sur la circulation routière atteignant entre 50 000 et 100 000 francs. Si
 ces taxes payées pour une année excèdent 100 000 francs, le Conseil-exécutif peut arrêter un rabais de
 10 à 20 pour cent sur le montant excédentaire.
+
+Art. 17a [Introduit le 27. 3. 2006]
+Forfait
+Le Conseil-exécutif ou l’autorité désignée par lui peut convenir avec les détenteurs ou détentrices
+concernés d’un impôt forfaitaire pour les flottes de véhicules dont le lieu de stationnement ne peut être
+déterminé qu’au prix d’un travail administratif très important en raison de l’engagement intercantonal ou
+international de ces véhicules.
 III. Déclaration obligatoire
 Art. 18
 1 Le détenteur ou la détentrice d'un véhicule est tenue de déclarer à l'Office de la circulation routière et de
@@ -209,7 +252,6 @@ la taxation cantonale ou fédérale ou pour une modification de la taxation.
 2 Si la personne assujettie omet intentionnellement ou par négligence cette déclaration, il est perçu un
 
 émolument s'élevant à 200 francs par cas d'omission.
-
 3 Il n'est pas procédé à une taxation supplémentaire si le véhicule a été mis en circulation durant moins de
 
 14 jours.
@@ -235,29 +277,38 @@ Dispositions d'exécution et droit complémentaire
 2 Il peut arrêter par voie d'ordonnance des prescriptions complémentaires relatives aux
 
 a
-b
-c
 
 facilités de paiement,
+
+b
+
 amortissements de créances,
+
+c
+
 remises de taxes.
 
 V. Dispositions finales
 Art. 22
 Modification d'un acte législatif
-La loi du 4 mars 1973 sur la circulation routière et l'imposition des véhicules routiers [RSB 761.11] est
-modifiée comme suit:
+La loi du 4 mars 1973 sur la circulation routière et l'imposition des véhicules routiers [Abrogée par L
+cantonale du 27. 3. 2006 sur la circulation routière (LCCR); RSB 761.11] est modifiée comme suit:
 Art. 23
 Abrogation d'un acte législatif
 Le décret du 10 mai 1972 sur l'imposition des véhicules routiers est abrogé.
 Art. 24
+
 Entrée en vigueur
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 Berne, 12 mars 1998
 Au nom du Grand Conseil,
 le président: Seiler
 le chancelier: Nuspliger
-ACE N o 2049 du 9 septembre 1998:
-entrée en vigueur le 1 er janvier 1999
+ACE No 2049 du 9 septembre 1998:
+entrée en vigueur le 1er janvier 1999
 Appendice
-12. 3. 1998 L ROB 98-60; en vigueur dès le 1. 1. 1999
+12.3.1998 L
+ROB 98–60; en vigueur dès le 1. 1. 1999
+Modification
+27.3.2006 L
+ROB 06–96 (art. 20) L cantonale sur la circulation routière (LCCR); en vigueur dès le 1. 1. 2007
