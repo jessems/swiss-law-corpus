@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "130.100"
 title: "Bürgerrechtsgesetz des Kantons Graubünden"
 lang: "rm"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/50532/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/50533/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9553"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ sias relaziuns persunalas èn vegnidas examinadas.
 
 a)
 
-è integrà en la communitad chantunala e communala;
+è integrada en la communitad chantunala e communala;
 
 b)
 
@@ -370,10 +370,15 @@ Art.
 Protecziun giuridica
 
 1 Decisiuns negativas ston vegnir motivadas.
-2 Cunter decisiuns da la vischnanca burgaisa po vegnir recurrì tar la dretgira administrativa.
-3 Cunter decisiuns da l'uffizi u dal departament chantunal cumpetent po vegnir fatg recurs administrativ. Cunter decisiuns
+2
 
-da la regenza po vegnir recurrì tar la dretgira administrativa.
+5 Cunter decisiuns da la vischnanca burgaisa po vegnir fatg recurs tar la dretgira administrativa.
+
+3
+
+6 Cunter decisiuns da l'uffizi u dal departament chantunal cumpetent po vegnir fatg recurs administrativ. Cunter
+
+decisiuns da la regenza po vegnir fatg recurs tar la dretgira administrativa.
 V.
 Art.
 
@@ -383,12 +388,12 @@ Disposiziuns finalas
 Aboliziun dal dretg vertent
 
 Cun l'entrada en vigur da questa lescha vegn abolida la lescha davart l'acquist e la perdita dal dretg da burgais
-chantunal e communal dals 6 da zercladur 1993 5 .
+chantunal e communal dals 6 da zercladur 1993 7 .
 Art.
 
 27
 
-Disposiziuns transitorias
+Disposiziuns transitoricas
 1. natiralisaziuns
 
 Per decisiuns da natiralisaziun che l'organ cumpetent da la vischnanca burgaisa ha prendì avant l'entrada en vigur da
@@ -408,7 +413,7 @@ Art.
 Referendum ed entrada en vigur
 
 1 Questa lescha è suttamessa al referendum facultativ.
-2 La regenza fixescha il termin da l'entrada en vigur 6 da questa lescha.
+2 La regenza fixescha il termin da l'entrada en vigur 8 da questa lescha.
 
 annotaziun finala
 
@@ -430,9 +435,19 @@ DG 175.050
 
 5
 
-CUL 1993, 2744 e CUL 2003, FUC 3955
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3308; entrà en vigur il
+1. da schaner 2007
 
 6
+
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3308; entrà en vigur il
+1. da schaner 2007
+
+7
+
+CUL 1993, 2744 e CUL 2003, FUC 3955
+
+8
 
 il termin da referendum è scadì ils 7 da december 2005 senza esser vegnì duvrà; messa en vigur cun CR dals 13 da
 december 2005 per il 1. da schaner 2006
