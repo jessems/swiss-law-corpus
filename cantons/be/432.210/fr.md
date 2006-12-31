@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.210"
 title: "Volksschulgesetz"
 lang: "fr"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/115685/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/115694/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21173"
 format: "pdf"
 ---
@@ -553,13 +553,11 @@ s'expose à des sanctions pénales. En pareil cas, la commission scolaire dénon
 juge après avoir entendu les intéressés.
 Art. 33
 Peine encourue en cas d'absence de l'élève, mesures
-1 La peine encourue si l'élève manque l'école est l'amende, cette amende pouvant aller jusqu'à 3000
+1 La peine encourue si l’élèvemanque l’école est l’amende. Le juge en fixe le montant conformément aux
 
-francs. Le juge en fixe le montant conformément aux principes généraux de la mesure de la peine en
-tenant compte, notamment, des heures d'enseignement manquées. En cas de faute grave ou de nouvelle
-contravention dans l'année qui suit la condamnation, le juge peut cumuler l'amende avec une peine
+principes généraux de la mesure de la peine en tenant compte, notamment, des heures d’enseignement
+manquées. [Teneur du 14. 12. 2004]
 
-d'arrêts pouvant aller jusqu'à 20 jours.
 2 Le jugement passé en force de chose jugée est communiqué sans délai à l'inspection et à la
 
 commission scolaires. Les amendes perçues sont versées à la commune.
@@ -622,8 +620,8 @@ des enseignants. [Teneur du 20. 1. 1993]
 2 Les tâches et attributions de la direction sont définies dans une ordonnance du Conseil-exécutif et dans
 
 un acte législatif [Teneur du 23. 6. 2004] communal qui la complète. Sa rémunération est régie par les
-
 dispositions applicables en la matière.
+
 3 ... [Abrogé le 5. 9. 2001]
 
 Art. 44
@@ -695,8 +693,8 @@ en vertu du premier alinéa ne sont pas conformes aux directives.
 5 Le service compétent de la Direction de l'instruction publique statue, sur proposition de la commune, sur
 
 la mise en place ou la suppression de cours d'approfondissement ou de cours à niveaux dans
-
 l'enseignement secondaire du premier degré.
+
 6 Aucune école ne peut être ouverte ou supprimée sans l'approbation du Conseil-exécutif.
 
 Art. 48
@@ -758,8 +756,8 @@ commission scolaire centrale. [Teneur du 23. 6. 2004]
 
 conseil communal et de la direction de l'école aux séances de la commission scolaire centrale; la
 participation du corps enseignant est régie par l'article 35.
-
 2. Autorités cantonales
+
 Art. 52
 Inspections scolaires
 1 Les inspections scolaires régionales exercent la surveillance du canton sur l'école obligatoire et
@@ -840,6 +838,7 @@ publique.
 4 La Direction de l'instruction publique suit les expériences pédagogiques et en évalue les résultats.
 
 XI. Divers
+
 1. Collaboration avec des tiers
 Art. 57
 1 Le canton peut adhérer à des conventions intercantonales contribuant à l'harmonisation des conditions
@@ -967,11 +966,11 @@ L'instruction obligatoire peut être donnée dans une école privée ou sous for
 2. Ecoles privées
 Art. 65
 Autorisation
-
 1 Les écoles privées dans lesquelles les élèves accomplissent leur scolarité obligatoire ne peuvent être
 
 gérées qu'avec l'autorisation du service compétent de la Direction de l'instruction publique. Elles sont
 placées sous la surveillance du canton au même titre que les écoles publiques.
+
 2 L'autorisation de gérer une école privée est accordée pour autant que le requérant ou la requérante
 
 jouisse d'une réputation irréprochable, que le personnel enseignant justifie des qualifications requises, que
@@ -1022,13 +1021,12 @@ Art. 70
 Exploitation et fréquentation d'une école non autorisée
 1 Toute personne qui gère une école privée sans autorisation est passible d'une amende pouvant aller
 
-jusqu'à 20 000 francs ou des arrêts.
+jusqu'à 20 000 francs [Teneur du 14. 12. 2004] .
 2 Les parents qui envoient fautivement leur enfant dans une classe ou une école dont la gestion n'a pas
 
 été autorisée, sont passibles des peines fixées aux articles 32 et 33.
 3. Instruction privée
 Art. 71
-
 1 Les parents qui instruisent eux-mêmes l'enfant ou qui lui font donner une instruction privée en informent
 
 tous les ans la commission scolaire qui avise ensuite l'inspection scolaire. Ils indiquent en même temps qui
@@ -1147,7 +1145,6 @@ Au nom du Grand Conseil,
 le président: Suter
 le chancelier: Nuspliger
 ACE no 1940 du 19 mai 1993:
-
 1. La loi du 19 mars 1992 sur l'école obligatoire (LEO) entrera en vigueur comme suit:
 a
 
@@ -1221,7 +1218,6 @@ vigueur puisqu’ils sont abrogés par la présente loi. ROB 05–65 (art. 81)]
 16.3.1998 L
 ROB 98–57 (art. 140); L sur les communes; en vigueur dès le 1. 1. 1999
 7.6.2000 L
-
 ROB 00–137 (III.); L sur la formation et l'orientation professionnelles (LFOP); en vigueur dès le 1. 8. 2001
 5.9.2001 L
 ROB 02–22; en vigueur dès le 1. 1. 2002 et le 1. 8. 2002
@@ -1230,6 +1226,7 @@ Pour les demandes de subventions qui ont été déposées avant l'abrogation du 
 scolaires, le montant de la subvention est calculé selon les dispositions légales qui ont été abrogées.
 ACE no 1051 du 27 mars 2002:
 Les modifications du 5 septembre 2001 de la loi du 19 mars 1992 sur l'école obligatoire entrent en vigueur
+
 comme suit:
 1. rétroactivement au 1er janvier 2002:
 articles 48, 49, 60, 61, 74, section II (abrogation de l'article 15 de la loi sur les jardins d'enfants),
@@ -1249,3 +1246,5 @@ ROB 05–14 (II.); L sur les communes (LCo); en vigueur dès le 1. 5. 2005
 8.9.2004 L
 ROB 05–65 (art. 81); L sur la Haute école pédagogique germanophone (LHEP); en vigueur dès le 1. 9.
 2005
+14.12.2004 L
+ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007

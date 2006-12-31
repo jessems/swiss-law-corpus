@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.210"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/115685/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/115694/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21173"
 format: "pdf"
 ---
@@ -531,11 +531,10 @@ Verantwortlichkeit für den Schulbesuch
 strafbar. Die Schulkommission hat in diesem Fall nach Anhören der Betroffenen Anzeige zu erstatten.
 Art. 33
 Strafe bei Schulversäumnis, Massnahmen
-1 Die Strafe bei Schulversäumnis ist Busse bis 3000 Franken. Bei deren Bemessung berücksichtigt das
+1 Die Strafe bei Schulversäumnis ist Busse. Bei deren Bemessung berücksichtigt das Gericht im Rahmen
 
-Gericht im Rahmen der allgemeinen Strafzumessungsgrundsätze insbesondere die versäumte
-Unterrichtszeit. In Fällen schweren Verschuldens und bei Rückfall innert Jahresfrist seit der letzten
-Verurteilung kann das Gericht mit der Busse Haft bis zu 20 Tagen verbinden.
+der allgemeinen Strafzumessungsgrundsätze insbesondere die versäumte Unterrichtszeit. [Fassung vom
+14. 12. 2004]
 2 Die Urteile sind nach Eintritt der Rechtskraft unverzüglich dem Schulinspektorat und der
 
 Schulkommission zuzustellen. Die eingegangenen Bussen sind den Gemeinden zu überweisen.
@@ -556,8 +555,8 @@ teilzunehmen. Im übrigen ist sie in der Ausübung ihrer Lehrtätigkeit selbstä
 3 Die Lehrkräfte arbeiten mit Kolleginnen und Kollegen, Eltern, Behörden und weiteren Personen im
 
 Umfeld der Schule zusammen.
-
 4 Die Lehrerschaft hat das Recht und die Pflicht, sich für ihren Beruf regelmässig fortzubilden.
+
 5 Sie steht unter der unmittelbaren Aufsicht der Schulkommission. Innerhalb der gesetzlichen Erlasse hat
 
 sie die Weisungen der Schulbehörden zu befolgen.
@@ -618,6 +617,7 @@ unterbreiten.
 3 Die zuständige Stelle der Erziehungsdirektion erhebt für die Vorprüfung eine Gebühr nach Zeitaufwand.
 
 Art. 46
+
 Primar-, Real- und Sekundarklassen
 1 Die Schülerinnen und Schüler werden in Primarklassen sowie in Real- und Sekundarklassen
 
@@ -688,8 +688,8 @@ abschliessend. [Fassung vom 5. 9. 2001]
 4 ... [Aufgehoben am 5. 9. 2001]
 
 X. Behörden
-
 1. Gemeindebehörden
+
 Art. 50
 Schulkommission
 1 Unmittelbare Aufsichts- und Verwaltungsbehörden der Schulen sind die Schulkommissionen. Jede
@@ -771,7 +771,6 @@ ausgewogenes Verhältnis der Geschlechter anzustreben. [Fassung vom 5. 9. 2001]
 Art. 53
 Oberaufsicht
 1 Die Erziehungsdirektion führt die Oberaufsicht über die Volksschule und die Weiterbildungsklassen.
-
 2 Sie wacht über die Erfüllung der Gemeindeaufgaben.
 
 Art. 54
@@ -830,7 +829,6 @@ Schulzahnärztlicher Dienst
 
 Behandlung.
 2 Die Gemeinden führen für die öffentlichen und privaten Schulen den schulzahnärztlichen Dienst durch.
-
 3 Die Aufgaben des schulzahnärztlichen Dienstes umfassen
 
 a
@@ -909,6 +907,7 @@ Klassenlektüre, Klassenaustausch unterstützen.
 3 Er fördert insbesondere den Unterrichtsbesuch von Schülerinnen und Schülern des deutschsprachigen
 
 Sprachgebiets im französischsprachigen und umgekehrt. [Fassung vom 5. 9. 2001]
+
 5. Schweizerschulen im Ausland
 Art. 63
 Der Kanton kann Schweizerschulen im Ausland, für die er das Patronat übernommen hat, unterstützen,
@@ -961,15 +960,17 @@ Ein- und Austritt
 der Schulkommission der Gemeinde, in der ein Kind schulpflichtig ist, ein Verzeichnis der ihre Schule
 besuchenden Kinder, mit Angabe des Geburtsjahres der Kinder sowie der Namen und Adressen der
 Eltern, einzusenden.
-
 2 Wenn sie im Laufe des Schuljahres schulpflichtige Kinder aufnehmen oder entlassen, haben sie dies
 
 innert einer Woche der betreffenden Schulkommission schriftlich mitzuteilen.
+
 3 Die Inhaber der Privatschulen sind für die Folgen der Nichtbeachtung dieser Vorschriften verantwortlich.
 
 Art. 70
 Führung und Besuch einer nicht bewilligten Schule
-1 Wer ohne Bewilligung eine Privatschule führt, wird mit Busse bis 20 000 Franken oder mit Haft bestraft.
+1 Wer ohne Bewilligung eine Privatschule führt, wird mit Busse bis zu 20 000 Franken bestraft. [Fassung
+
+vom 14. 12. 2004]
 2 Eltern, welche ihre Kinder schuldhaft in eine nicht bewilligte Schule oder Klasse schicken, werden
 
 gemäss den Artikeln 32 und 33 bestraft.
@@ -1080,10 +1081,10 @@ Inkrafttreten
 
 aufgehobenen Artikel des Primarschulgesetzes und des Mittelschulgesetzes.
 Bern, 19. März 1992
-
 Im Namen des Grossen Rates
 Der Präsident: Suter
 Der Staatsschreiber: Nuspliger
+
 RRB Nr. 1940 vom 19. Mai 1993:
 1. Das Volksschulgesetz vom 19. März 1992 (VSG) wird wie folgt in Kraft gesetzt:
 a
@@ -1156,10 +1157,10 @@ Inkraftsetzung:
 Artikel 8, 12 Absatz 1, 16, 25 Absatz 2, 26 Absätze 3 und 4, 27 Absätze 2 und 4, 30, 46 Absatz
 3, 47 Absatz 2. 2. Satz und Absatz 3, 48, 49 Absätze 2 bis 4, 52, 57, 58, 61a, 62 und 74 VSG;
 Artikel 2 des Gesetzes über die Förderung von Turnen und Sport; Artikel 201 StrV;
-
 2. Auf den 1. Mai 1998:
 Artikel 14, 14a, 14b, 14c und 14d VSG sowie die Aufhebung des Dekretes vom 14. November
 1995 über den Bernischen Lehrmittel- und Medienverlag (BLMV).
+
 3. Auf den 1. August 1998:
 Artikel 49 Absatz 1 VSG; Artikel 3 des Gesetzes über die Förderung von Turnen und Sport.
 4. Spätere Inkraftsetzung:
@@ -1200,3 +1201,5 @@ besonderen Klassen und den Spezialunterricht der Volksschule).
 Gemeindegesetz, BAG 05–14 (II.), in Kraft am 1. 5. 2005
 8.9.2004 G
 über die deutschsprachige Pädagogische Hochschule, BAG 05–65 (Art. 81), in Kraft am 1. 9. 2005
+14.12.2004 G
+über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
