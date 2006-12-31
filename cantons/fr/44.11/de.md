@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "44.11"
 title: "Ausführungsreglement zum Gesetz über die Stipendien und Ausbildungsdarlehen"
 lang: "de"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/19572/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/19575/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4534"
 format: "pdf"
 ---
@@ -104,8 +104,11 @@ Stipendien und Ausbildungsdarlehen – R
 2 Bei Ausländern muss der Inhaber der elterlichen Gewalt ausserdem die
 
 Niederlassungs- oder Aufenthaltsbewilligung im Kanton haben.
+
 3 Bevormundete Bewerber haben ihren stipendienrechtlichen Wohnsitz im
+
 Kanton, wenn die Vormundschaftsbehörde ihren Sitz im Kanton hat.
+
 Art. 9
 
 Volljährige Bewerber
@@ -164,10 +167,11 @@ einreichen.
 a) eine Zulassungs- oder Einschreibungsbestätigung der betreffenden
 Schule oder eine Kopie des Lehrvertrags;
 b) die ordentliche Veranlagungsanzeige der Eltern des Bewerbers, des
-Bewerbers selber oder gegebenenfalls seines Ehegatten für die dem
-Ausbildungsjahr vorangehende Steuerperiode;
+Bewerbers selber und gegebenenfalls seines Ehegatten oder
+eingetragenen Partners für die dem Ausbildungsjahr vorangehende
+Steuerperiode;
 c) die letzten Lohnausweise und Bestätigungen für alle übrigen Einkünfte
-des Bewerbers und seines Ehegatten;
+des Bewerbers und seines Ehegatten oder eingetragenen Partners;
 d) für Ausländer die Niederlassungs- oder Aufenthaltsbewilligung.
 3 Das Amt kann bei Bedarf weitere Unterlagen verlangen.
 4 Das Beitragsgesuch muss für jedes Ausbildungsjahr erneuert werden.
@@ -183,21 +187,21 @@ Fristen
 a) Stipendium
 1 Um ein volles Jahresstipendium zu erhalten, muss der Bewerber sein
 Gesuch spätestens zwei Monate nach Beginn der Ausbildung einreichen.
-2 Wird das Gesuch später eingereicht, so wird das Stipendium für das
-laufende Ausbildungsjahr im Verhältnis zum Einreichungsdatum des
-Gesuchs gekürzt.
+
 4
 
 Stipendien und Ausbildungsdarlehen – R
 
 44.11
 
-3 Es
+2 Wird
 
-wird jedoch kein Beitrag gewährt, wenn das Gesuch während der
+das Gesuch später eingereicht, so wird das Stipendium für das
+laufende Ausbildungsjahr im Verhältnis zum Einreichungsdatum des
+Gesuchs gekürzt.
+3 Es wird jedoch kein Beitrag gewährt, wenn das Gesuch während der
 letzten zwei Monate vor Schuljahres- oder Ausbildungsende eingereicht
 wird.
-
 Art. 15
 b) Darlehen
 Das Gesuch um ein Darlehen kann jederzeit eingereicht werden.
@@ -243,9 +247,6 @@ Personen
 mit
 unselbstständiger
 Erwerbstätigkeit:
-– andere Prämien und Beiträge (Säule 3b)
-– anerkannte Formen der gebundenen Selbstvorsorge (Säule 3a)
-– Einkauf von Beitragsjahren (2. Säule, Pensionskasse)
 5
 
 44.11
@@ -254,7 +255,13 @@ Stipendien und Ausbildungsdarlehen – R
 
 –
 –
+–
+–
+–
 
+andere Prämien und Beiträge (Säule 3b)
+anerkannte Formen der gebundenen Selbstvorsorge (Säule 3a)
+Einkauf von Beitragsjahren (2. Säule, Pensionskasse)
 private Schuldzinsen, soweit sie 30 000 Franken übersteigen
 Liegenschaftsunterhaltskosten, soweit sie 15 000 Franken
 übersteigen
@@ -269,7 +276,8 @@ sowie 15 % des ausschlaggebenden Vermögens. Berücksichtigt wird
 ausserdem die Anzahl Kinder, für die eine Unterhaltspflicht besteht.
 2 Das ausschlaggebende Vermögen entspricht dem steuerbaren Vermögen
 gemäss Veranlagungsanzeige abzüglich 50 000 Franken für den Vater oder
-die Mutter, gegebenenfalls für den Gatten, und für jedes Kind.
+die Mutter und gegebenenfalls für den Ehegatten oder den eingetragenen
+Partner sowie für jedes Kind.
 3 Der Betrag der berücksichtigten finanziellen Möglichkeiten der Eltern ist
 in der Tabelle 2 im Anhang zu diesem Reglement festgelegt.
 4 Wird das elterliche Einkommen teilweise berücksichtigt, so wird der
@@ -306,27 +314,28 @@ Satz
 45 %
 50 %
 
-Art. 19
-
-Finanzielle Möglichkeiten des Bewerbers
-a) Grundsatz
-Die finanziellen Möglichkeiten des Bewerbers und gegebenenfalls seines
-Ehegatten werden auf der Grundlage ihres ausschlaggebenden
-
 6
 
 Stipendien und Ausbildungsdarlehen – R
 
 44.11
 
-Einkommens zuzüglich 10 % ihres ausschlaggebenden Vermögens
-berechnet.
+Art. 19
+
+Finanzielle Möglichkeiten des Bewerbers
+a) Grundsatz
+Die finanziellen Möglichkeiten des Bewerbers und gegebenenfalls seines
+Ehegatten oder eingetragenen Partners werden auf der Grundlage ihres
+ausschlaggebenden Einkommens zuzüglich 10 % ihres ausschlaggebenden
+Vermögens berechnet.
 Art. 20
 b) Das ausschlaggebende Einkommen
 1 Das ausschlaggebende Einkommen entspricht dem Bruttoeinkommen, das
 wie folgt vermindert wird:
-a) 20 % für ledige oder geschiedene Bewerber;
-b) 35 % für verheiratete Bewerber.
+a) 20 % für Bewerber, die ledig oder geschieden sind oder deren
+eingetragene Partnerschaft aufgelöst worden ist;
+b) 35 % für Bewerber, die verheiratet sind oder in eingetragener
+Partnerschaft leben.
 Für jedes seiner Kinder wird eine Herabsetzung um 5 % gewährt.
 2 Die Beteiligung des Bewerbers beträgt jedoch mindestens:
 a) 1000 Franken, wenn er unter 20 Jahre alt ist;
@@ -334,8 +343,8 @@ b) 2000 Franken, wenn er über 20 Jahre alt ist.
 Art. 21
 c) Das ausschlaggebende Vermögen
 Das Vermögen entspricht dem steuerbaren Vermögen, abzüglich 50 000
-Franken für den Bewerber, gegebenenfalls für seinen Gatten, und für jedes
-seiner Kinder.
+Franken für den Bewerber und gegebenenfalls für seinen Ehegatten oder
+eingetragenen Partner sowie für jedes seiner Kinder.
 Art. 22
 Fehlen der Steuerveranlagung
 1 Liegt keine Steuerveranlagung vor, so berechnet die Kommission die
@@ -348,22 +357,21 @@ Art. 23
 Stipendien
 a) Mindestbetrag
 Das jährliche Stipendien beträgt mindestens 750 Franken.
-Art. 24
 
-b) Höchstbetrag
-
-1 Das jährliche Stipendium beträgt höchstens:
-
-a) 10 000 Franken für Personen unter 20 Jahren;
-b) 13 000 Franken für Personen über 20 Jahren;
-c) 18 000 Franken für verheiratete Personen.
-2 Diese Höchstbeträge können gemäss Tabelle 1 erhöht werden:
 7
 
 Stipendien und Ausbildungsdarlehen – R
 
 44.11
 
+Art. 24
+b) Höchstbetrag
+1 Das jährliche Stipendium beträgt höchstens:
+a) 10 000 Franken für Personen unter 20 Jahren;
+b) 13 000 Franken für Personen über 20 Jahren;
+c) 18 000 Franken für Personen, die verheiratet sind oder in eingetragener
+Partnerschaft leben.
+2 Diese Höchstbeträge können gemäss Tabelle 1 erhöht werden:
 a) wenn der Bewerber eine besonders teure Ausbildung besucht;
 b) wenn der Bewerber für eines oder mehrere Kinder unterhaltspflichtig
 ist.
@@ -393,6 +401,12 @@ Entscheid
 Ausbildungsdarlehen.
 2 Für die Gewährung eines Darlehens wird ein Vertrag zwischen der
 Kommission und dem Bewerber abgeschlossen. In diesem Vertrag werden
+8
+
+Stipendien und Ausbildungsdarlehen – R
+
+44.11
+
 die Höhe des Darlehens, die Auszahlungsmodalitäten, die Bedingungen
 und der Rückzahlungstermin, der allfällige Zins- und Verzugszinssatz
 sowie die erhobene Gebühr aufgeführt.
@@ -401,16 +415,7 @@ Mitteilung
 1 Das Amt teilt den Entscheid der Kommission dem Bewerber oder, wenn
 er minderjährig oder bevormundet ist, seinem gesetzlichen Vertreter
 schriftlich mit.
-
-8
-
-Stipendien und Ausbildungsdarlehen – R
-
-44.11
-
-2
-
-Es teilt der Wohnsitzgemeinde und auf Gesuch auch anderen
+2 Es teilt der Wohnsitzgemeinde und auf Gesuch auch anderen
 Institutionen, die Ausbildungsbeiträge gewähren, die Höhe des gewährten
 Stipendiums mit und lädt sie ein, sich an der Finanzierung von eventuell
 nicht gedeckten Ausbildungskosten zu beteiligen.
@@ -441,6 +446,12 @@ wurde;
 f) für eine Ausbildung auf dem Korrespondenzweg;
 g) für eine Ausbildung nach einem zweiten Ausbildungswechsel;
 h) für eine Ausbildung, die nach dem 40. Lebensjahr begonnen wird;
+9
+
+Stipendien und Ausbildungsdarlehen – R
+
+44.11
+
 i) in anderen Sonderfällen nach Ermessen der Kommission.
 2 Die Kommission kann ein Darlehen auch in Ergänzung zu einem
 Stipendium gewähren, namentlich um eine besonders teure oder lange
@@ -449,19 +460,16 @@ Art. 32
 b) Auszahlung
 Das Darlehen wird vom Amt grundsätzlich in Raten ausbezahlt. Die erste
 Rate wird nach Unterzeichnung des Darlehensvertrags ausbezahlt, die
-9
-
-Stipendien und Ausbildungsdarlehen – R
-
-44.11
-
 weiteren Raten auf Vorweisen einer offiziellen Bescheinigung über den
 regelmässigen Besuch der Ausbildung und, je nach Bedarf, weiterer von
 der Kommission verlangter Unterlagen.
 Art. 33
+
 c) Zinsen
+
 1 Das Darlehen ist grundsätzlich zinsfrei.
 2 Die Kommission kann jedoch einen Zins nach einem Zinssatz festlegen,
+
 der nicht über dem üblichen Zinssatz liegt, insbesondere wenn der
 Bewerber ein Vermögen hat, über das er noch nicht verfügen kann.
 3 Werden die festgelegten Rückzahlungsfristen nicht eingehalten, so kann
@@ -485,14 +493,6 @@ c) ...
 2 Als Mindestdauer gilt die von der einschlägigen Regelung für einen
 Ausbildungsweg festgesetzte Dauer. Falls keine solche Regelung besteht,
 muss die Mindestdauer von der betreffenden Anstalt bescheinigt werden.
-3 Die übliche Beitragsdauer für die zweite Ausbildung und die weiteren
-Ausbildungen entspricht der Mindestdauer der Ausbildung.
-4 In Fällen höherer Gewalt oder wenn andere triftige Gründe nachgewiesen
-werden, kann die Beitragsdauer verlängert werden.
-Art. 36
-b) Im Falle eines Ausbildungswechsels
-Im Falle eines Ausbildungswechsels nach zwei Semestern und mehr
-entspricht die übliche Beitragsdauer für die neue Ausbildung der
 
 10
 
@@ -500,6 +500,16 @@ Stipendien und Ausbildungsdarlehen – R
 
 44.11
 
+3 Die übliche Beitragsdauer für die zweite Ausbildung und die weiteren
+
+Ausbildungen entspricht der Mindestdauer der Ausbildung.
+4 In Fällen höherer Gewalt oder wenn andere triftige Gründe nachgewiesen
+werden, kann die Beitragsdauer verlängert werden.
+
+Art. 36
+b) Im Falle eines Ausbildungswechsels
+Im Falle eines Ausbildungswechsels nach zwei Semestern und mehr
+entspricht die übliche Beitragsdauer für die neue Ausbildung der
 Mindestdauer der neuen Ausbildung. Der Artikel 35 Abs. 4 bleibt
 vorbehalten.
 6. KAPITEL
@@ -526,15 +536,6 @@ Verlangen eines Mitglieds wird geheim abgestimmt.
 4 Über die Verhandlungen der Kommission wird Protokoll geführt.
 5 Die Unterkommissionen treten nach Bedarf auf Einberufung ihres
 Präsidenten zusammen.
-7. KAPITEL
-Der kantonale Ausbildungsfonds (Art. 23 SADG)
-Art. 40
-Leitung
-Der kantonale Ausbildungsfonds (der Fonds) wird von der
-Finanzverwaltung geführt.
-2 Der Fonds ist im Rahmen der Steuergesetzgebung von Steuern, Gebühren
-und anderen Beiträgen befreit.
-1
 
 11
 
@@ -542,6 +543,15 @@ Stipendien und Ausbildungsdarlehen – R
 
 44.11
 
+7. KAPITEL
+Der kantonale Ausbildungsfonds (Art. 23 SADG)
+Art. 40
+Leitung
+1 Der
+kantonale Ausbildungsfonds (der Fonds) wird von der
+Finanzverwaltung geführt.
+2 Der Fonds ist im Rahmen der Steuergesetzgebung von Steuern, Gebühren
+und anderen Beiträgen befreit.
 Art. 41
 Verwaltung
 1 Die Kommission verwaltet den Fonds und entscheidet über dessen
@@ -570,31 +580,17 @@ Inkrafttreten und Veröffentlichung
 Es ist im Amtsblatt zu veröffentlichen, in die Amtliche
 Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
 ⎯⎯⎯⎯⎯⎯⎯
+12
+
+Stipendien und Ausbildungsdarlehen – R
+
+44.11
 
 ANHANG
 Die jährlichen Ausbildungskosten
 Art der Kosten
 
 1. Grundbedarf
-
-Tabelle 1
-Höchstbetrag
-pro Bewerber
-Fr.
-
-12
-
-Stipendien und Ausbildungsdarlehen – R
-
-2.
-
-3.
-
-4.
-
-5.
-6.
-
 a) Wenn das Einkommen der Eltern ausschlaggebend
 ist und sie unterhaltspflichtig sind für:
 – 1 Kind
@@ -607,26 +603,26 @@ ist und sie unterhaltspflichtig sind für:
 – 8 Kinder
 b) Wenn das Einkommen der Eltern teilweise
 ausschlaggebend ist
-Verpflegung und Unterkunft auswärts
+2. Verpflegung und Unterkunft auswärts
 a) Mittagessen:
 – Studierende
 – Lehrlinge
 b) gesamte Verpflegung
 c) Unterkunft
-Unterrichtskosten
+3. Unterrichtskosten
 a) Berufslehre und Mittelschule
 b) Höhere Ausbildung
 c) Hochschulausbildung
 d) besonders teure Ausbildung
-Fahrkosten
+4. Fahrkosten
 Preis des Abonnements der öffentlichen Verkehrsmittel
 vom Wohnort zum Ausbildungsort, für die Dauer der
 Ausbildung
-Personen zu Lasten des Bewerbers
-Pro Person
-Besondere Kosten
 
-44.11
+Tabelle 1
+Höchstbetrag
+pro Bewerber
+Fr.
 
 8800.–
 7900.–
@@ -648,10 +644,20 @@ Besondere Kosten
 5000.–
 
 2600.–
+13
+
+Stipendien und Ausbildungsdarlehen – R
+
+44.11
+
+5. Personen zu Lasten des Bewerbers
+Pro Person
+6. Besondere Kosten
+
 5000.–
 5000.–
 
-13
+14
 
 44.11
 
@@ -696,29 +702,29 @@ in Ausbildung
 
 4
 
+400
+
+400
+
+270
+
+270
+
+270
+
+200
+
+200
+
+200
+
+200
+
 Ausschlaggebendes
 Einkommen
 26 000
 
 800
-
-400
-
-400
-
-270
-
-270
-
-270
-
-200
-
-200
-
-200
-
-200
 
 27 000
 
@@ -940,7 +946,7 @@ Einkommen
 
 2 150
 
-14
+15
 
 44.11
 
@@ -1354,7 +1360,7 @@ Einkommen
 
 5 350
 
-15
+16
 
 44.11
 
@@ -1770,7 +1776,7 @@ in Ausbildung
 Ausschlaggebendes
 Einkommen
 
-16
+17
 
 44.11
 
@@ -2186,7 +2192,7 @@ in Ausbildung
 Ausschlaggebendes
 Einkommen
 
-17
+18
 
 44.11
 
@@ -2467,9 +2473,6 @@ in Ausbildung
 
 13 430
 
-Ausschlaggebendes
-Einkommen
-
 99 000
 
 54 190
@@ -2602,7 +2605,10 @@ Einkommen
 
 14 450
 
-18
+Ausschlaggebendes
+Einkommen
+
+19
 
 44.11
 
@@ -3018,7 +3024,7 @@ in Ausbildung
 Ausschlaggebendes
 Einkommen
 
-19
+20
 
 44.11
 
@@ -3434,7 +3440,7 @@ in Ausbildung
 Ausschlaggebendes
 Einkommen
 
-20
+21
 
 44.11
 
@@ -3740,8 +3746,8 @@ in Ausbildung
 Ausschlaggebendes
 Einkommen
 
-21
+22
 
 44.11
 
-22
+23
