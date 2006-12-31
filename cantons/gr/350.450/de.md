@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.450"
 title: "Verordnung über die Unterbringung und Betreuung der Untersuchungsgefangenen"
 lang: "de"
-version: "1995-05-01"
-source: "https://www.lexfind.ch/tolv/48011/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48013/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9041"
 format: "pdf"
 ---
@@ -49,8 +49,8 @@ Gefängnisordnung
 5 4
 
 Die Untersuchungshäftlinge unterstehen, unter Vorbehalt der nachstehend festgehaltenen Abweichungen, der
-Hausordnung der Anstalt Sennhof. 5 Die Hausordnung bedarf der Genehmigung des Justiz-, Polizei- und
-Sanitätsdepartementes.
+Hausordnung der Anstalt Sennhof. 5 Die Hausordnung bedarf der Genehmigung des Departementes für Justiz,
+Sicherheit und Gesundheit.
 Art.
 
 6
@@ -209,9 +209,9 @@ Art.
 21 16
 
 Die Kosten der Untersuchungshaft werden durch die Staatsanwaltschaft in Rechnung gestellt. Für den Aufenthaltstag gilt
-der vom Justiz-, Polizei- und Sanitätsdepartement festgelegte Betrag, wobei ein angebrochener Tag ganz gezählt wird.
-Das Justiz-, Polizei- und Sanitätsdepartement passt den Haftkostenbetrag nach Rücksprache mit dem Finanz- und
-Militärdepartement durch entsprechende Verfügung dem jeweiligen Lebenskostenindex an.
+der vom Departement für Justiz, Sicherheit und Gesundheit festgelegte Betrag, wobei ein angebrochener Tag ganz
+gezählt wird. Das Departement für Justiz, Sicherheit und Gesundheit passt den Haftkostenbetrag nach Rücksprache mit
+dem Departement für Finanzen und Gemeinden durch entsprechende Verfügung dem jeweiligen Lebenskostenindex an.
 Art.
 
 22
@@ -233,7 +233,7 @@ Fassung gemäss RB vom 27. Februar 2001
 
 4
 
-Fassung gemäss RB vom 7. März 1995; am 1. Mai 1995 in Kraft getreten
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4284; am 1. Januar 2007 in Kraft getreten
 
 5
 
@@ -281,7 +281,7 @@ Fassung gemäss RB vom 27. Februar 2001
 
 16
 
-Fassung gemäss RB vom 7. März 1995
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4285; am 1. Januar 2007 in Kraft getreten
 
 17
 

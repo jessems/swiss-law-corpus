@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.450"
 title: "Verordnung über die Unterbringung und Betreuung der Untersuchungsgefangenen"
 lang: "rm"
-version: "1995-05-01"
-source: "https://www.lexfind.ch/tolv/48011/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48013/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9041"
 format: "pdf"
 ---
@@ -48,9 +48,9 @@ Art.
 Urden da praschun
 5 4
 
-Cun resalva da las divergenzas numnadas qua sutvart èn suttamess las praschunieras ed ils praschuniers d'inquisiziun
+Cun resalva da las divergenzas numnadas qua sutvart èn las praschunieras ed ils praschuniers d'inquisiziun suttamess
 a l'urden da praschun dal stabiliment dal Sennhof 5 . L'urden da praschun sto vegnir approvà dal departament da giustia,
-polizia e sanitad.
+segirezza e sanadad.
 Art.
 
 6
@@ -218,9 +218,9 @@ Art.
 21 16
 
 Ils custs da l'arrest d'inquisiziun vegnan mess a quint da la procura publica. Per il di da dimora vala l'import che vegn fixà
-dal departament da giustia, polizia e sanitad; in di cumenzà vegn quintà dal tuttafatg. Il departament da giustia, polizia e
-sanitad adattescha mintgamai l'import dals custs da l'arrest a l'index dals custs da viver tras ina disposiziun
-correspundenta, e quai suenter avair consultà il departament da finanzas e militar.
+dal departament da giustia, segirezza e sanadad; in di cumenzà vegn quintà dal tuttafatg. Il departament da giustia,
+segirezza e sanadad adatta mintgamai l'import dals custs da l'arrest a l'index dals custs da viver tras ina disposiziun
+correspundenta, e quai suenter avair consultà il departament da finanzas e vischnancas.
 Art.
 
 22
@@ -234,7 +234,7 @@ DG 350.000
 
 2
 
-versiun tenor CR dals 7 da mars 1995; entrada en vigur il 1. da matg 1995
+versiun tenor CR dals 7 da mars 1995; entrà en vigur il 1. da matg 1995
 
 3
 
@@ -242,7 +242,7 @@ versiun tenor CR dals 27 da favrer 2001
 
 4
 
-versiun tenor CR dals 7 da mars 1995; entrada en vigur il 1. da matg 1995
+versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4284; entrà en vigur il 1. da schaner 2007
 
 5
 
@@ -290,7 +290,7 @@ versiun tenor CR dals 27 da favrer 2001
 
 16
 
-versiun tenor CR dals 7 da mars 1995
+versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4285; entrà en vigur il 1. da schaner 2007
 
 17
 
