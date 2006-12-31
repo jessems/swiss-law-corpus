@@ -4,8 +4,8 @@ sr: "784.106.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/514_514_514"
 title: "Ordinanza dell'Ufficio federale delle comunicazioni del 22 dicembre 1997 sulle tasse nel settore delle telecomunicazioni"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/514_514_514/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-514_514_514-20060101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/514_514_514/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-514_514_514-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulle tasse nel settore delle telecomunicazioni
 
 784.106.11
 
-del 22 dicembre 1997 (Stato 29 novembre 2005)
+del 22 dicembre 1997 (Stato 28 novembre 2006)
 
 L’Ufficio federale delle comunicazioni,
 visto l’articolo 29 dell’ordinanza del 6 ottobre 19971 sulle tasse nel settore delle
@@ -106,9 +106,9 @@ c.
 
 materia teorica «Regolamenti e disposizioni»: 40 franchi;
 
-d.11 materia teorica «Procedure GMDSS, stabilimento della comunicazione e
-svolgimento del traffico in radiotelefonia »: 35 franchi;
-e.12 materia teorica «Trasmissione e ricezione di messaggi GMDSS»: 35 franchi.
+d.11 materia teorica «Procedura GMDSS, stabilimento della comunicazione e
+svolgimento del traffico in radiotelefonia»: 40 franchi;
+e.12 materia teorica «Trasmissione e ricezione di messaggi GMDSS»: 40 franchi.
 
 6
 7
@@ -125,8 +125,10 @@ Abrogato dal n. I dell’O dell’UFCOM del 10 dic. 2003 (RU 2003 4779).
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 4 dic. 2000 (RU 2000 3034).
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 14 giu. 2002 (RU 2002 2128).
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 7 nov. 2001 (RU 2001 3396).
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 7 nov. 2001 (RU 2001 3396).
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 7 nov. 2001 (RU 2001 3396).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 15 nov. 2006, in vigore dal
+1° gen. 2007 (RU 2006 4671).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 15 nov. 2006, in vigore dal
+1° gen. 2007 (RU 2006 4671).
 
 Tasse - O dell’UFCOM
 
@@ -153,10 +155,10 @@ materia teorica «Regolamenti e disposizioni»: 40 franchi;
 
 d.14
 
-materia teorica «Procedure GMDSS, stabilimento della comunicazione e
-svolgimento del traffico in radiotelefonia»: 35 franchi;
+materia teorica «Procedura GMDSS, stabilimento della comunicazione e
+svolgimento del traffico in radiotelefonia»: 40 franchi;
 
-e.15 materia teorica «Trasmissione e ricezione di messaggi GMDSS»: 35 franchi.16
+e.15 materia teorica «Trasmissione e ricezione di messaggi GMDSS»: 40 franchi.16
 2 Le tasse per l’esame complementare ammontano a:
 
 a.17 tassa di base: 90 franchi;
@@ -165,7 +167,7 @@ b.
 esame pratico: 100 franchi;
 
 c.18 materia teorica «Procedura GMDSS, stabilimento della comunicazione e
-svolgimento del traffico in radiotelefonia»: 35 franchi.
+svolgimento del traffico in radiotelefonia»: 40 franchi.
 Art. 819
 
 Esame per l’ottenimento del certificato di radiotelefonista OUC per
@@ -179,7 +181,6 @@ del certificato di radiotelefonista e del certificato di radiotelegrafista
 per radioamatori21
 
 La tassa base ammonta a 75 franchi e la tassa per materia a 20 franchi.
-Art. 9a22
 
 13
 14
@@ -187,55 +188,71 @@ Art. 9a22
 16
 17
 18
+
 19
 20
 21
-22
 
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3034).
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 7 nov. 2001 (RU 2001 3396).
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 7 nov. 2001 (RU 2001 3396).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 15 nov. 2006, in vigore dal
+1° gen. 2007 (RU 2006 4671).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 15 nov. 2006, in vigore dal
+1° gen. 2007 (RU 2006 4671).
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3034).
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 21 nov. 2005, in vigore dal
 1° gen. 2006 (RU 2005 5147).
-Introdotta dal n. I dell’O dell’UFCOM del 14 giu. 2002 (RU 2002 2128).
+Introdotta dal n. I dell’O dell’UFCOM del 14 giu. 2002 (RU 2002 2128). Nuovo testo
+giusta il n. I dell’O dell’UFCOM del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4671).
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 14 giu. 2002 (RU 2002 2128).
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 15 dic. 1998, in vigore dal 1° feb. 1999
 (RU 1999 385).
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3034).
-Introdotto dal n. I dell’O dell’UFCOM del 14 giu. 2002 (RU 2002 2128).
-Abrogato dal n. I dell’O dell’UFCOM del 10 dic. 2003 (RU 2003 4779).
 
 3
 
 784.106.11
-Art. 10
 
 Telecomunicazioni
 
-Copia del certificato
+Art. 9a22
+Art. 1023
 
-Una tassa di 40 franchi è percepita per allestire la copia di un certificato di capacità
-ai sensi dell’articolo 12 capoverso 1 lettere a–f dell’ordinanza dell’Ufficio federale
-delle comunicazioni del 9 dicembre 199723 sulla gestione delle frequenze e sulle
-concessioni di radiocomunicazione.
+Duplicato
+
+1 Una tassa di 50 franchi è percepita per allestire il duplicato di un certificato di
+
+capacità ai sensi dell’articolo 12 lettere a–e dell’ordinanza dell’Ufficio federale delle
+comunicazioni del 9 dicembre 199724 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione.
+2 Una tassa di 50 franchi è percepita per allestire il duplicato di un certificato di
+
+concessioni ai sensi dell’articolo 23 capoversi 1 e 2 dell’ordinanza del 6 ottobre
+199725 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione.
 Art. 11
 
 Rilascio di documenti stampati
 
 La tassa amministrativa percepita copre i costi di produzione e di distribuzione dei
 documenti stampati che non possono essere ordinati presso l’Ufficio federale delle
-costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna24.
+costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna26.
 Art. 12
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1998.
 
+22
 23
 24
+25
+26
 
 4
 
+Introdotto dal n. I dell’O dell’UFCOM del 14 giu. 2002 (RU 2002 2128).
+Abrogato dal n. I dell’O dell’UFCOM del 10 dic. 2003 (RU 2003 4779).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 15 nov. 2006, in vigore dal
+1° gen. 2007 (RU 2006 4671).
 RS 784.102.11
+RS 784.102.1
 Nuova denominazione secondo il DCF non pubblicato del 19 dic. 1997.
