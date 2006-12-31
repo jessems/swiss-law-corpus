@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.420"
 title: "Verordnung für die nebenamtlichen Mitarbeiter des Kantons Graubünden"
 lang: "it"
-version: "1992-01-01"
-source: "https://www.lexfind.ch/tolv/49810/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/49812/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9410"
 format: "pdf"
 ---
@@ -75,7 +75,7 @@ Art.
 
 8
 
-d) Raggiungimento dei limiti d'età
+d) Raggiun-gimento dei limiti d'età
 
 Il limite d'età viene raggiunto alla fine del mese in cui si compiono i 70 anni. In casi motivati l'autorità di nomina può
 derogare da questa regolamentazione.
@@ -105,16 +105,18 @@ Art.
 Autorità competente per la rescissione di rapporti di servizio
 
 1 L'autorità di nomina è competente per la rescissione di rapporti di servizio.
-2 Le decisioni concernenti la rescissione di rapporti di servizio possono essere impugnate con gravame di diritto
+2
 
-amministrativo entro 20 giorni dalla comunicazione scritta e possono essere fatte proseguire fino al Governo.
+2 Le decisioni concernenti la rescissione di rapporti di servizio possono essere impugnate con ricorso amministrativo. Il
+
+Governo decide in via definitiva.
 Art.
 
 12
 
 Autorità di nomina
 
-Se nella legge o nell'allegato 2 alla presente ordinanza non è stabilito diversamente, il Dipartimento preposto designa
+Se nella legge o nell'allegato 3 alla presente ordinanza non è stabilito diversamente, il Dipartimento preposto designa
 l'autorità di nomina.
 
 Art.
@@ -125,7 +127,7 @@ Obbligo di segretezza, edizione di atti, testimonianza dinanzi a tribunali, info
 massmedia
 
 Per l'obbligo di segretezza, l'edizione di atti, la testimonianza dinanzi a tribunali e l'informazione dei massmedia fanno
-stato per analogia le disposizioni dell'ordinanza sul personale e le rispettive disposizioni esecutive. 3
+stato per analogia le disposizioni dell'ordinanza sul personale e le rispettive disposizioni esecutive. 4
 Art.
 
 14
@@ -196,7 +198,7 @@ Art.
 d) Rimborso spese
 1. Vitto, alloggio e spese accessorie
 
-Le spese per vitto e alloggio nonché le spese accessorie si conformano all'articolo 28 segg. disp. OP. 4
+Le spese per vitto e alloggio nonché le spese accessorie si conformano all'articolo 28 segg. disp. OP. 5
 Art.
 
 18
@@ -204,7 +206,7 @@ Art.
 2. Spese di viaggio
 
 1 Vengono rimborsate le spese ferroviarie di 1a classe e le spese effettive di altri mezzi pubblici di trasporto.
-2 Per l'uso di veicoli a motore privati e di servizio fanno stato le normative dell'articolo 32 segg. disp. OP. 5
+2 Per l'uso di veicoli a motore privati e di servizio fanno stato le normative dell'articolo 32 segg. disp. OP. 6
 
 Art.
 
@@ -230,8 +232,8 @@ dell'organizzazione.
 2 Per le ulteriori indennità lavorative gli uffici preposti devono provvedere di volta in volta alla relativa fatturazione.
 
 Devono essere indicati il motivo, il luogo, il tipo di attività (seduta, studio degli atti ecc.), la data e la durata del tempo
-impiegato. Per quanto riguarda la durata del tempo impiegato occorre comunicare l'inizio, la fine e il numero esatta delle
 
+impiegato. Per quanto riguarda la durata del tempo impiegato occorre comunicare l'inizio, la fine e il numero esatta delle
 ore.
 Art.
 
@@ -255,8 +257,7 @@ Art.
 
 23
 
-Disposizioni transitorie e finali
-a) Abrogazioni
+Disposizioni transitorie e finali a) Abrogazioni
 
 Con l'entrata in vigore della presente ordinanza vengono abrogate le disposizioni del Governo in contraddizione con la
 stessa, segnatamente la regolamentazione transitoria per l'indennizzo dei dipendenti in servizio parziale del 10 luglio
@@ -280,7 +281,7 @@ c) Entrata in vigore
 1 Su riserva dei capoversi 2 e 3 la presente ordinanza entra in vigore il 1o marzo 1992.
 2
 
-6 L'allegato alla presente ordinanza entra in vigore con effetto retroattivo il 1o gennaio 1992.
+7 L'allegato alla presente ordinanza entra in vigore con effetto retroattivo il 1o gennaio 1992.
 
 3 Se le nuove indennità lavorative sono inferiori, per i mesi di gennaio e febbraio 1992 fanno stato le aliquote finora
 
@@ -292,11 +293,12 @@ CSC 170.400
 
 2
 
-Non contenuto nella CSC
+Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge sulla giustizia amministrativa; AGS 2006,
+FUC 2006_5025; entrato in vigore il 1° gen. 2007
 
 3
 
-CSC 170.410
+Non contenuto nella CSC
 
 4
 
@@ -307,5 +309,9 @@ CSC 170.410
 CSC 170.410
 
 6
+
+CSC 170.410
+
+7
 
 Non contenuto nella CSC

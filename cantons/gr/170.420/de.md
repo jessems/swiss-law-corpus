@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.420"
 title: "Verordnung für die nebenamtlichen Mitarbeiter des Kantons Graubünden"
 lang: "de"
-version: "1992-01-01"
-source: "https://www.lexfind.ch/tolv/49810/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/49812/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9410"
 format: "pdf"
 ---
@@ -103,16 +103,18 @@ Art.
 Zuständige Instanz für die Auflösung von Amtverhältnissen
 
 1 Für die Auflösung von Arbeitsverhältnissen ist die Wahlinstanz zuständig.
-2 Entscheide über die Auflösung von Amtsverhältnissen können innert 20 Tagen seit der schriftlichen Mitteilung mit
+2
 
-Verwaltungsbeschwerde angefochten werden und sind bis an die Regierung weiterziehbar.
+2 Entscheide über die Auflösung von Amtsverhältnissen können mit Verwaltungsbeschwerde angefochten werden. Die
+
+Regierung entscheidet endgültig.
 Art.
 
 12
 
 Wahlinstanz
 
-Ist im Gesetz oder im Anhang 2 zu dieser Verordnung nichts anderes festgelegt, bestimmt das vorgesetzte Departement
+Ist im Gesetz oder im Anhang 3 zu dieser Verordnung nichts anderes festgelegt, bestimmt das vorgesetzte Departement
 die Wahlinstanz.
 Art.
 
@@ -192,7 +194,7 @@ Art.
 d) Spesenentschädigungen
 1. Unterkunft, Verpflegung und Nebenauslagen
 
-Die Unterkunfts- und Verpflegungsspesen sowie die Nebenauslagen richten sich nach Artikel 28 ff. ABzPV. 3
+Die Unterkunfts- und Verpflegungsspesen sowie die Nebenauslagen richten sich nach Artikel 28 ff. ABzPV. 4
 Art.
 
 18
@@ -200,7 +202,7 @@ Art.
 2. Fahrspesen
 
 1 Es werden Bahnfahrten der 1. Klasse und die tatsächlichen Kosten anderer öffentlicher Verkehrsmittel vergütet.
-2 Für die Benützung von privaten und Dienstfahrzeugen gelten die Bestimmungen von Artikel 32. ff. ABzPV. 4
+2 Für die Benützung von privaten und Dienstfahrzeugen gelten die Bestimmungen von Artikel 32. ff. ABzPV. 5
 
 Art.
 
@@ -228,7 +230,6 @@ Organisationsamtes ausbezahlt.
 
 Grund, der Ort, die Art der Tätigkeit (Sitzung, Aktenstudium usw.), das Datum und die Dauer der Inanspruchnahme sind
 anzugeben. Bei der Dauer der Inanspruchnahme sind Beginn und Ende sowie die genaue Stundenzahl mitzuteilen.
-
 Art.
 
 21
@@ -276,7 +277,7 @@ c) Inkrafttreten
 1 Unter Vorbehalt von Absatz 2 und 3 tritt diese Verordnung am 1. März 1992 in Kraft.
 2
 
-5 Der Anhang zu dieser Verordnung tritt rückwirkend ab 1. Januar 1992 in Kraft.
+6 Der Anhang zu dieser Verordnung tritt rückwirkend ab 1. Januar 1992 in Kraft.
 
 3 Sind die neuen Arbeitsentschädigungen tiefer, gelten für die Monate Januar und Februar 1992 die bisherigen Ansätze.
 
@@ -287,16 +288,21 @@ BR 170.400
 
 2
 
-Im BR nicht enthalten
+Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen an das
+Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5025; am 1. Januar 2007 in Kraft getreten.
 
 3
 
-BR 170.410
+Im BR nicht enthalten
 
 4
 
 BR 170.410
 
 5
+
+BR 170.410
+
+6
 
 Im BR nicht enthalten
