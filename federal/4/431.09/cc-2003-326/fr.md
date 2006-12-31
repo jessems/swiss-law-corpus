@@ -4,8 +4,8 @@ sr: "431.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/326"
 title: "Ordonnance du 25 juin 2003 sur les émoluments et indemnités perçus pour les prestations de services statistiques des unités administratives de la Confédération"
 lang: "fr"
-version: "2003-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/326/20030801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-326-20030801-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/326/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-326-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ administratives de la Confédération
 
 431.09
 
-du 25 juin 2003 (Etat le 25 mai 2004)
+du 25 juin 2003 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 2, et 21 de la loi fédérale du 9 octobre 1992 sur la statistique
@@ -97,17 +97,11 @@ Paiement anticipé
 
 Les unités administratives peuvent, pour de justes motifs (domicile à l’étranger,
 arriérés, etc.), exiger de l’assujetti un paiement anticipé.
-Art. 5
+Art. 52
 
-Décision et voies de droit
+Décision
 
-1 L’émolument est notifié par voie de décision.
-2 La décision peut faire l’objet, dans les 30 jours, d’un recours au département com-
-
-pétent.
-3 La procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure
-
-administrative2.
+L’émolument est notifié par voie de décision.
 Art. 6
 
 Date à laquelle l’émolument est dû
@@ -134,15 +128,6 @@ Prescription
 
 vrer les émoluments dus.
 
-2
-
-2
-
-RS 172.021
-
-Prestations de services statistiques des unités administratives de la Confédération.
-Emoluments et indemnités
-
 Section 2
 
 Taux des émoluments
@@ -150,8 +135,6 @@ Taux des émoluments
 Art. 8
 
 Emoluments pour prestations de service hors ligne
-
-431.09
 
 1 Des émoluments pour prestations de service hors ligne sont perçus:
 
@@ -170,7 +153,20 @@ pour les débours au sens de l’art. 9.
 2 Les émoluments par unité d’information et les émoluments par unité de temps
 
 peuvent être calculés séparément ou globalement.
+2
+
+2
+
+Nouvelle teneur selon le ch. II 29 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
+du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
+1er janv. 2007 (RO 2006 4705).
+
+Prestations de services statistiques des unités administratives de la Confédération.
+Emoluments et indemnités
+
 Art. 9
+
+431.09
 
 Débours
 
@@ -223,13 +219,6 @@ Adresses
 
 Les émoluments perçus pour des listes d’adresses et pour des adresses sur étiquettes
 sont calculés par adresse (voir annexe).
-
-3
-
-431.09
-
-Statistique
-
 Art. 12
 
 Rappels
@@ -251,6 +240,12 @@ Utilisation à des fins commerciales
 tion et est soumise au paiement d’une indemnité. L’autorisation peut être assortie de
 conditions et de charges. L’unité administrative qui fournit les prestations arrête la
 décision correspondante.
+3
+
+431.09
+
+Statistique
+
 2 La décision indique le montant de l’indemnité et fixe au moins les charges suivan-
 
 tes:
@@ -295,15 +290,6 @@ Utilisation à des fins non commerciales
 d’autorisation et est exempte d’indemnité.
 2 La source doit être indiquée de manière visible.
 
-3
-
-4
-
-RS 172.021
-
-Prestations de services statistiques des unités administratives de la Confédération.
-Emoluments et indemnités
-
 Section 4
 
 Exemption et réduction des émoluments
@@ -312,9 +298,12 @@ Art. 15
 
 Exemption des émoluments
 
-431.09
-
 Sont exempts d’émoluments:
+
+3
+
+4
+
 a.
 
 l’offre de base de publications distribuées en un exemplaire pour l’information du public (service public);
@@ -328,6 +317,12 @@ d’heure;
 c.
 
 une sélection de données diffusées sur Internet à titre de prestation de service rapide et aisément accessible;
+RS 172.021
+
+Prestations de services statistiques des unités administratives de la Confédération.
+Emoluments et indemnités
+
+431.09
 
 d.
 
@@ -365,17 +360,14 @@ Exemption du paiement des débours
 
 L’exemption ou la réduction des émoluments peuvent entraîner l’exemption du
 paiement des débours.
-
-5
-
-431.09
 Art. 18
-
-Statistique
 
 Exemption des émoluments pour certains acquéreurs
 
 L’unité administrative compétente remet gratuitement un exemplaire des publications:
+
+4
+
 a.
 
 aux unités administratives de la Confédération au sens de l’art. 6 de
@@ -410,7 +402,14 @@ h.
 
 aux journalistes.
 
+RS 172.010.1
+
+5
+
+431.09
 Art. 19
+
+Statistique
 
 Réduction des émoluments pour certains acquéreurs
 
@@ -436,12 +435,6 @@ aux organisations d’utilité publique, aux partis politiques et aux organisati
 
 heures de travail et accorde une réduction des émoluments de 20 % sur le temps de
 travail supplémentaire:
-
-4
-5
-
-6
-
 a.
 
 aux unités administratives de la Confédération au sens de l’art. 6 de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de
@@ -463,15 +456,7 @@ e.
 
 aux offices et services statistiques des cantons et des communes.
 
-RS 172.010.1
-RS 172.010.1
-
-Prestations de services statistiques des unités administratives de la Confédération.
-Emoluments et indemnités
-
 Art. 20
-
-431.09
 
 Réduction des émoluments pour certains acquéreurs en cas
 d’acquisition multiple ou d’utilisation multiple
@@ -491,7 +476,19 @@ Offices statistiques étrangers et organisations intergouvernementales
 L’unité administrative compétente remet un exemplaire des publications aux offices
 statistiques étrangers et aux organisations intergouvernementales conformément aux
 conventions d’échanges en vigueur.
+
+5
+
+6
+
+RS 172.010.1
+
+Prestations de services statistiques des unités administratives de la Confédération.
+Emoluments et indemnités
+
 Art. 22
+
+431.09
 
 Exemption et réduction des émoluments en cas de collaboration
 
@@ -551,30 +548,23 @@ Position
 
 1
 
+2
+3
+4
+
 Emoluments par unité d’information
 Sont réputés unités
 d’information:
 – les cellules d’un tableau
-– les modalités d’un caractère d’une banque de
+– les modalités d’un
+caractère d’une banque de
 données
 – les pages des prestations
 de services présentées
 sous forme de pages
 
-Emolument par cellule ou
-par modalité de caractère:
-Fr. 0,005 au maximum.
-Emolument par page:
-Fr. –.50 au maximum.
-
-Emoluments par unité de temps
-Personnel administratif
-Personnel scientifique
-
 Fr. 90.– l’heure
 Fr. 130.– l’heure
-
-4
 
 Tarif à la minute pour téléphonie taxée
 (numéros business)
@@ -582,27 +572,11 @@ Tarif à la minute pour téléphonie taxée
 Selon tarif de l’opérateur
 Fr. 1.50 au maximum
 
-5
-6
-
-Fr. –.30 par adresse
-Fr. –.50 par adresse
-
 7
-
-Emoluments pour adresses (extraits de registres)
-Listes d’adresses imprimées
-Adresses sur étiquettes
-autocollantes
-Adresses électroniques
-
 8
 
 Emolument de protection
 A partir de 10 exemplaires
-
-2
-3
 
 9
 10
@@ -611,6 +585,28 @@ A partir de 10 exemplaires
 
 8
 
+Emolument par page:
+Fr. –.50 au maximum.
+
+Emoluments par unité de temps
+Personnel administratif
+Personnel scientifique
+
+Emoluments pour adresses (extraits de registres)
+Listes d’adresses imprimées
+Adresses sur étiquettes
+autocollantes
+Adresses électroniques
+
+5
+6
+
+Emolument par cellule ou
+par modalité de caractère:
+Fr. 0,005 au maximum.
+
+Fr. –.30 par adresse
+Fr. –.50 par adresse
 Fr. 1.– par adresse
 Fr. 2.– au minimum
 mais Fr. 5.– au maximum

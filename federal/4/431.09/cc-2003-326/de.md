@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/326"
 title: "Verordnung vom 25. Juni 2003 über die Gebühren und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des Bundes"
 short: "GebVO St"
 lang: "de"
-version: "2003-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/326/20030801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-326-20030801-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/326/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-326-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Gebühren und Entschädigungen für statistische
 Dienstleistungen von Verwaltungseinheiten des Bundes
-vom 25. Juni 2003 (Stand am 29. Juli 2003)
+vom 25. Juni 2003 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absatz 2 und 21 des Bundesstatistikgesetzes vom
@@ -76,10 +76,9 @@ SR 431.01
 1
 
 431.09
+Art. 3
 
 Statistik
-
-Art. 3
 
 Rechnungsstellung und Voranschlag
 
@@ -95,17 +94,11 @@ Vorauszahlung
 
 Die Verwaltungseinheiten können von den Gebührenpflichtigen in begründeten
 Fällen (z. B. Wohnsitz im Ausland, Zahlungsrückstände) die Vorauszahlung verlangen.
-Art. 5
+Art. 52
 
-Gebührenverfügung, Rechtsmittel
+Gebührenverfügung
 
-1 Die Gebühr wird als Verfügung eröffnet.
-2 Gegen die Gebührenverfügung kann innert 30 Tagen Beschwerde beim zuständi-
-
-gen Departement erhoben werden.
-3 Das Verfahren richtet sich nach dem Bundesgesetz vom 20. Dezember 19682 über
-
-das Verwaltungsverfahren.
+Die Gebühr wird als Verfügung eröffnet.
 Art. 6
 
 Fälligkeit
@@ -136,7 +129,8 @@ Gebührenforderung bei den Pflichtigen geltend gemacht wird.
 
 2
 
-SR 172.021
+Fassung gemäss Ziff. II 29 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
 
 Statistische Dienstleistungen von Verwaltungseinheiten des Bundes.
 Gebühren und Entschädigungen
@@ -278,7 +272,6 @@ werden.
 die nicht gewinnorientiert sind, kann die verfügende Verwaltungseinheit auf die
 Entschädigung verzichten.
 6 Das Verfahren richtet sich nach dem Bundesgesetz vom 20. Dezember 19683 über
-
 das Verwaltungsverfahren.
 
 3
@@ -361,7 +354,6 @@ Mit der Gebührenbefreiung oder -ermässigung können die Auslagen erlassen werd
 5
 
 431.09
-
 Art. 18
 
 Statistik
@@ -426,15 +418,16 @@ c.
 gemeinnützige Organisationen, politische Parteien und politische Organisationen.
 
 3 Sie erbringt Dienstleistungen nach Artikel 1 Buchstaben b–e unentgeltlich bis zu
+
 einem Zeitaufwand von zehn Stunden und mit einer Gebührenermässigung von
 20 Prozent für darüber hinausgehenden Zeitaufwand für:
-
-a.
 
 4
 5
 
 6
+
+a.
 
 die Verwaltungseinheiten des Bundes nach Artikel 6 der Regierungs- und
 Verwaltungsorganisationsverordnung vom 25. November 19985;
@@ -472,9 +465,9 @@ und Mehrfachnutzung
 
 Bezügerkreisen mit unentgeltlichem oder ermässigtem Einzelbezug ab dem zweiten
 Exemplar ein Mengenrabatt von 20 Prozent berechnet.
-2 Bei Mehrfachnutzung digitaler Angebote wird für Bezügerkreise mit unentgeltli-
+2 Bei Mehrfachnutzung digitaler Angebote wird für Bezügerkreise mit unentgelt-
 
-chem oder ermässigtem Einzelbezug die Gebühr für Mehrfachnutzung digitaler
+lichem oder ermässigtem Einzelbezug die Gebühr für Mehrfachnutzung digitaler
 Angebote berechnet (Anhang).
 Art. 21
 
@@ -583,9 +576,11 @@ Gebühr für Mehrfachverwendung digitaler Angebote
 
 8
 
-Die Gebühr pro Zelle
-oder pro Merkmalsausprägung beträgt höchstens Fr. 0,005.
-Die Gebühr pro Seite beträgt höchstens Fr. 0,5.
+Die Gebühr pro Zelle oder
+pro Merkmalsausprägung beträgt
+höchstens Fr. 0,005.
+Die Gebühr pro Seite
+beträgt höchstens Fr. 0,5.
 
 Fr. 90.– pro Stunde
 Fr. 130.– pro Stunde
