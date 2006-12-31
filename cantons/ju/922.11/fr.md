@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "922.11"
 title: "Loi sur la chasse et la protection de la faune sauvage"
 lang: "fr"
-version: "2003-03-01"
-source: "https://www.lexfind.ch/tolv/48926/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48928/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9237"
 format: "pdf"
 ---
@@ -92,35 +92,34 @@ nature
 Art. 6 1 L'Office des eaux et de la protection de la nature exerce les
 compétences suivantes réglées par :
 a) la loi fédérale sur la chasse1) :
-− établissement des statistiques (art. 3, al. 3);
-− lâcher de gibier (art. 6, al. 1);
-− tir d'animaux protégés (art. 7, al. 2);
-− tir d'animaux blessés et malades (art. 8);
-− détention d'animaux protégés (art. 10, al. 1);
-− prévention des dommages causés par la faune sauvage (art. 12, al.
+établissement des statistiques (art. 3, al. 3);
+lâcher de gibier (art. 6, al. 1);
+tir d'animaux protégés (art. 7, al. 2);
+tir d'animaux blessés et malades (art. 8);
+détention d'animaux protégés (art. 10, al. 1);
+prévention des dommages causés par la faune sauvage (art. 12, al.
 2, 3 et 4);
-− estimation et indemnisation des dégâts causés par la faune
+estimation et indemnisation des dégâts causés par la faune
 sauvage (art. 13, al. 1 et 2);
-− formation et perfectionnement des gardes, des gardes auxiliaires et
+formation et perfectionnement des gardes, des gardes auxiliaires et
 des chasseurs (art. 14, al. 2);
-− communication des prescriptions cantonales à l'Office fédéral (art.
+communication des prescriptions cantonales à l'Office fédéral (art.
 25, al. 3);
 b) l'ordonnance fédérale sur la chasse2) :
-− utilisation de moyens et d'engins de chasse prohibés (art. 3);
-− naturalisation d'animaux protégés (art. 5);
-− régulation d'animaux retournés à l'état sauvage (art. 8, al. 2);
-− mesures individuelles de protection (art. 9, al. 2);
+utilisation de moyens et d'engins de chasse prohibés (art. 3);
+naturalisation d'animaux protégés (art. 5);
+régulation d'animaux retournés à l'état sauvage (art. 8, al. 2);
+mesures individuelles de protection (art. 9, al. 2);
 2
 
 922.11
-− marquage d'animaux (art. 13, al. 1);
-− communication de statistiques de la chasse et de la naturalisation
+marquage d'animaux (art. 13, al. 1);
+communication de statistiques de la chasse et de la naturalisation
 d'animaux protégés (art. 16, al. 1).
 2
 
 En outre, pour les tirs complémentaires, les articles 48 et 64, alinéa 1, de
 la présente loi demeurent réservés.
-
 Délégation de
 tâches
 
@@ -147,11 +146,11 @@ par le chef du Département.
 Elle est désignée pour quatre ans et composée de huit représentants de
 la chasse, de l'économie forestière, de l'agriculture et de la protection de la
 nature, chasseurs et non-chasseurs y figurant à parité.
-
 3
 
 Le Gouvernement fixe par voie d'ordonnance l'organisation et le cahier
 des charges de la commission.
+
 4
 
 La commission est consultée sur les mesures à prendre pour assurer
@@ -166,6 +165,7 @@ possible qu'aux conditions et dans les formes prévues par la présente loi.
 2
 
 Il ne peut être affermé.
+
 3
 
 922.11
@@ -197,7 +197,6 @@ Celui qui, en dehors d'un acte de chasse autorisé, blesse ou tue un
 animal sauvage ou découvre tout ou partie de celui-ci a l'obligation de
 l'annoncer à un garde, à un garde auxiliaire ou au poste de police le plus
 proche.
-
 4
 
 Tout animal sauvage abattu illégalement, blessé, visiblement malade ou
@@ -235,19 +234,24 @@ ont passé avec succès les examens jurassiens.
 2
 
 Les examens portent sur la connaissance :
-
-− de la nature et de la faune sauvage;
-− des principes de gestion du gibier et de ses habitats;
-− de la législation en matière de chasse, de faune et de protection de la
+de la nature et de la faune sauvage;
+des principes de gestion du gibier et de ses habitats;
+de la législation en matière de chasse, de faune et de protection de la
 nature;
-− des chiens de chasse;
-− de la pratique de la chasse;
-− du maniement des armes et de la sécurité;
-− de l'estimation de distances et des aptitudes au tir.
+des chiens de chasse;
+de la pratique de la chasse;
+du maniement des armes et de la sécurité;
+de l'estimation de distances et des aptitudes au tir.
+
 2. Admission
 aux examens
 
 Art. 14 Sont admises aux examens les personnes :
+qui ont dix-huit ans révolus lors de la première session d'examens;
+qui remplissent les conditions posées dans l'ordonnance relative à la
+formation et aux examens des candidats chasseurs;
+qui ne se trouvent pas dans une situation de refus ou de retrait du
+permis de chasse au sens des articles 19 et 20 de la présente loi.
 
 3. Modalités des
 examens
@@ -260,13 +264,6 @@ l'organisation des examens.
 Art. 16 1 Le titulaire d'un certificat d'aptitude à la chasse d'un autre canton
 peut, sous réserve de réciprocité et de formation équivalente, être
 dispensé de suivre la formation et de passer les épreuves d'examens.
-
-− qui ont dix-huit ans révolus lors de la première session d'examens;
-− qui remplissent les conditions posées dans l'ordonnance relative à la
-formation et aux examens des candidats chasseurs;
-− qui ne se trouvent pas dans une situation de refus ou de retrait du
-permis de chasse au sens des articles 19 et 20 de la présente loi.
-
 2
 
 Au besoin, un examen complémentaire peut être exigé selon les
@@ -326,7 +323,6 @@ menace pour des tiers.
 En cas de doute, l'Office des eaux et de la protection de la nature est
 habilité à prendre les renseignements nécessaires et peut exiger un
 certificat médical.
-
 Retrait du
 permis
 
@@ -447,7 +443,6 @@ Art. 30 1 Le Gouvernement fixe le prix du permis de chasse.
 
 Le prix du permis se compose d'un émolument de base et d'émoluments
 complémentaires.
-
 3
 
 L'émolument de base est fixé en tenant compte :
@@ -518,17 +513,15 @@ Temps de
 chasse
 
 Art. 36 La chasse est interdite :
+a) en dehors des jours de chasse et des périodes fixées par le
+Gouvernement;
+b) le dimanche et les jours fériés officiels.
 
 Exceptions
 
 Art. 37 1 Indépendamment des restrictions de temps et de lieu, la
 recherche d'un animal blessé est obligatoire et le tir autorisé, à condition
 qu'un garde ou un garde auxiliaire en soit informé préalablement.
-
-a) en dehors des jours de chasse et des périodes fixées par le
-Gouvernement;
-b) le dimanche et les jours fériés officiels.
-
 2
 
 Le chasseur peut prendre possession en tout lieu du gibier qu'il a abattu
@@ -541,7 +534,6 @@ d'un garde auxiliaire.
 
 Le Gouvernement détermine les documents que le chasseur est tenu de
 présenter.
-
 Chasse en
 groupe
 
@@ -663,7 +655,6 @@ b) les gardes auxiliaires.
 La formation, l'assermentation, le perfectionnement des gardes et des
 gardes auxiliaires, de même que l'engagement de ces derniers et
 l'organisation de la surveillance, sont réglés par le Département.
-
 3
 
 Les gardes auxiliaires travaillent à titre bénévole. Une indemnité leur est
@@ -778,18 +769,21 @@ Sauvegarde et
 équilibre des
 espèces
 
+Art. 59 La sauvegarde et l'équilibre des espèces sont assurés :
+
 Diversité des
 espèces
 
-Art. 59 La sauvegarde et l'équilibre des espèces sont assurés :
+Art. 60 1 L'Etat prend les mesures nécessaires au développement
+harmonieux des diverses espèces, en tenant compte des conditions
+locales; il peut en particulier :
+
 a) par la protection des espèces rares et des biotopes qui leur sont
 favorables;
 b) par le maintien de prédateurs en proportion convenable;
 c) par un plan de tir établi en fonction de la capacité des espaces vitaux et
 exécuté au moyen d'une chasse appropriée.
-Art. 60 1 L'Etat prend les mesures nécessaires au développement
-harmonieux des diverses espèces, en tenant compte des conditions
-locales; il peut en particulier :
+
 a) lutter contre les maladies de la faune sauvage;
 b) aménager des biotopes favorables;
 c) délimiter des refuges.
@@ -804,7 +798,6 @@ Lorsque les conditions naturelles n'assurent pas la conservation d'une
 espèce, le Département encourage, en collaboration avec les
 organisations concernées, les mesures destinées à la reconstitution de
 biotopes et, si nécessaire, à la reconstitution d'une population animale.
-
 Détention et
 élevage
 d'animaux
@@ -825,13 +818,11 @@ b) ils sont destinés à promouvoir des recherches à but cynégétique;
 c) ils sont détenus à des fins touristiques;
 d) il s'agit d'animaux nés en captivité;
 e) ils sont destinés à la commercialisation alimentaire.
-
 3
 
 L'Office des eaux et de la protection de la nature est compétent pour
 délivrer l'autorisation de soigner des animaux protégés prévue par le droit
 fédéral.
-
 Mesures de
 protection
 contre les
@@ -845,7 +836,6 @@ responsables des perturbations et d'autres tiers concernés.
 Les gardes, les gardes auxiliaires et les agents de la gendarmerie
 cantonale ou des polices municipales peuvent abattre un chien errant à la
 recherche ou à la poursuite du gibier s'il n'est pas possible de le capturer.
-
 SECTION 2 : Biotopes
 Biotopes
 
@@ -929,7 +919,6 @@ causés aux prairies et aux pâturages.
 
 Le Gouvernement peut prévoir l'indemnisation des dommages provoqués
 par certains animaux protégés.
-
 3
 
 Les dommages causés aux prairies, pâturages et forêts des collectivités
@@ -1010,13 +999,7 @@ e) les revenus du fonds.
 CHAPITRE VIII : Dispositions pénales
 Contraventions
 
-Art. 71
-qui :
-
-1
-
-Est puni des arrêts ou de l'amende jusqu'à 20 000 francs celui
-
+Art. 71 1 Est puni de l'amende jusqu'à 20 000 francs celui qui9) :
 a) a obtenu le permis sur la base de déclarations contraires à la réalité;
 b) a abandonné un animal sauvage après l'avoir abattu;
 c) a mutilé du gibier dans le but de le soustraire au contrôle;
@@ -1097,6 +1080,7 @@ fédéral de l'environnement, des transports, de l'énergie et de la communicati
 6
 7)
 8)
+9)
 
 RS 922.0
 RS 922.01
@@ -1106,5 +1090,7 @@ RSJU 321.1
 RSJU 173.11
 RS 311.0
 1er mars 2003
+Nouvelle teneur selon le ch. XXVlll de la loi du 22 novembre 2006 modifiant les actes
+législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
 
 19
