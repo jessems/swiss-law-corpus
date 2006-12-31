@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976"
 title: "Bundesgesetz vom 21. März 1973 über Sozialhilfe und Darlehen an Schweizer Staatsangehörige im Ausland (BSDA)"
 short: "BSDA"
 lang: "de"
-version: "2000-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976/20000901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1976_1976_1976-20000901-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1976_1976_1976-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz
 
 852.1
 
-vom 21. März 1973 (Stand am 2. August 2000)
+vom 21. März 1973 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 45bis der Bundesverfassung1,2
@@ -25,7 +25,7 @@ beschliesst:
 1. Abschnitt: Geltungsbereich
 Art. 1
 
-Im allgemeinen
+Im Allgemeinen
 
 Der Bund gewährt im Rahmen dieses Gesetzes Auslandschweizern, die sich in einer
 Notlage befinden, Fürsorgeleistungen.
@@ -45,10 +45,9 @@ haben, nach ihrer Rückkehr in die Schweiz unterstützt werden, so übernimmt de
 Bund die Kosten längstens für drei Monate, vom Tage der Rückkehr an gerechnet.
 Die Fürsorgeleistungen richten sich in diesem Falle nach den Bestimmungen des
 Aufenthaltskantons.
-2 Diese
+2 Diese Bestimmung findet keine Anwendung auf Personen, die zur Zeit ihrer Rück-
 
-Bestimmung findet keine Anwendung auf Personen, die zur Zeit ihrer
-Rückkehr in die Schweiz zulasten eines Kantons unterstützt worden sind.
+kehr in die Schweiz zulasten eines Kantons unterstützt worden sind.
 Art. 4
 
 Vorbeugende Massnahmen
@@ -59,7 +58,6 @@ geeignet sind, Auslandschweizer vor drohender Not zu schützen.
 2 Er kann Organisationen, die Auslandschweizern Hilfe gewähren, fördern und ihnen
 
 insbesondere Beiträge leisten.
-
 AS 1973 1976
 1
 [BS 1 3; AS 1966 1672]. Der genannten Bestimmung entspricht heute Art. 40 der BV
@@ -96,7 +94,7 @@ Ausschlusssgründe
 Die Fürsorge kann abgelehnt oder entzogen werden, wenn der Gesuchsteller
 a.
 
-schweizerische öffentliche Interessen schwer geschädigt halt;
+schweizerische öffentliche Interessen schwer geschädigt hat;
 
 b.
 
@@ -128,7 +126,8 @@ Art und Mass
 
 1 Art und Mass der Fürsorge richten sich nach den besondern Verhältnissen des
 
-Aufenthaltsstaates, unter Berücksichtigung der notwendigen Lebensbedürfnisse eines sich dort aufhaltenden Schweizers.
+Aufenthaltsstaates, unter Berücksichtigung der notwendigen Lebensbedürfnisse
+eines sich dort aufhaltenden Schweizers.
 2 Unter Wahrung dieses Grundsatzes können Auslandschweizern, die vom Aufent-
 
 haltsstaat Fürsorgeleistungen beziehen, zusätzliche Beihilfen gewährt werden.
@@ -141,8 +140,8 @@ Art. 10
 
 Abtretung und Verpfändung
 
-Zugesicherte Unterstützungen dürfen weder abgetreten noch verpfändet werden. Jede Abtretung oder Verpfändung ist nichtig.
-
+Zugesicherte Unterstützungen dürfen weder abgetreten noch verpfändet werden.
+Jede Abtretung oder Verpfändung ist nichtig.
 2
 
 Fürsorgeleistungen – BG
@@ -153,9 +152,9 @@ Art. 11
 
 Heimkehr
 
-1 Dem Hilfsbedürftigen kann die Heimkehr in die Schweiz nahegelegt werden, wenn
+1 Dem Hilfsbedürftigen kann die Heimkehr in die Schweiz nahe gelegt werden,
 
-dies in seinem wohlverstandenen Interesse oder in dem seiner Familie liegt. In
+wenn dies in seinem wohlverstandenen Interesse oder in dem seiner Familie liegt. In
 diesem Fall übernimmt der Bund anstelle der weitern Unterstützung im Ausland die
 Heimreisekosten.
 2 Der Bund kann die Heimreisekosten auch übernehmen, wenn sich ein Hilfsbedürf-
@@ -175,24 +174,26 @@ Anmeldung
 
 1 Wer eine Fürsorgeleistung des Bundes im Ausland beansprucht, hat sich an die für
 
-ihn zuständige schweizerische diplomatische oder konsularische Vertretung zu
-wenden.
+ihn zuständige schweizerische diplomatische oder konsularische Vertretung zu wenden.
 2 Die schweizerische Vertretung prüft und ergänzt das Gesuch und überweist es mit
 
-Bericht und Antrag der Polizeiabteilung des Eidgenössischen Justiz- und Polizeidepartementes (im folgenden Polizeiabteilung genannt).
+Bericht und Antrag dem Bundesamt für Justiz4 des Eidgenössischen Justiz- und
+Polizeidepartements (Bundesamt).
 Art. 14
 
 Entscheid
 
-1 Die Polizeiabteilung entscheidet über die ihr unterbreiteten Gesuche und leistet für
+1 Das Bundesamt entscheidet über die ihm unterbreiteten Gesuche und leistet für die
 
-die von ihr bewilligte Hilfe Gutsprache.
+von ihm bewilligte Hilfe Gutsprache.
 2 In dringlichen Fällen gewährt die schweizerische Vertretung die unumgängliche
 
-Überbrückungshilfe; sie verständigt die Polizeiabteilung.
-3 Die Polizeiabteilung kann überdies die schweizerischen Vertretungen ermächtigen,
+Überbrückungshilfe; sie verständigt das Bundesamt.
+3 Das
 
+Bundesamt kann überdies die schweizerischen Vertretungen ermächtigen,
 andere Unterstützungen von sich aus zu gewähren.
+
 4 Ablehnende Verfügungen und Entscheide sind schriftlich zu begründen und mit
 
 einer Rechtsmittelbelehrung zu versehen.
@@ -203,24 +204,31 @@ Mitwirkung der Hilfsvereine
 Die schweizerischen Hilfsvereine im Ausland können von den schweizerischen
 Vertretungen zur Mitarbeit herangezogen werden.
 
+4
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Erlass vorgenommen.
+
 3
 
 852.1
-
 Art. 16
 
 Auslandschweizer
 
 Betreuung nach Heimkehr
 
-Die Unterbringung und Betreuung hilfsbedürftiger heimgekehrter Landsleute ist Sache der nach kantonalem Recht zuständigen Behörde, auch wenn der Bund die Kosten trägt.
+Die Unterbringung und Betreuung hilfsbedürftiger heimgekehrter Landsleute ist
+Sache der nach kantonalem Recht zuständigen Behörde, auch wenn der Bund die
+Kosten trägt.
 Art. 17
 
 Amtshilfe
 
-Die Amtsstellen des Bundes, des Kantone und Gemeinden sind verpflichtet, bei der
+Die Amtsstellen des Bundes, der Kantone und Gemeinden sind verpflichtet, bei der
 Abklärung der Verhältnisse unentgeltlich mitzuwirken.
-Art. 17a4
+Art. 17a5
 
 Datenbearbeitung
 
@@ -229,7 +237,7 @@ eine Datensammlung über Personen, die ein Gesuch gestellt haben. Die Datensamml
 besonders schützenswerte Daten über Fürsorgeleistungen und über die Gesundheit
 enthalten.
 
-5. Abschnitt: Unterhalts- und Verwandtenbeiträge ; Rückerstattung
+5. Abschnitt: Unterhalts- und Verwandtenbeiträge; Rückerstattung
 Art. 18
 
 Unterhalts- und Unterstützungspflicht
@@ -245,24 +253,24 @@ Rückerstattung
 bedarf und ein angemessener Lebensunterhalt für ihn und seine Familie gesichert ist.
 2 Unterstützungen, die jemand vor seiner Mündigkeit oder für seine Ausbildung über
 
-diesen Zeitpunkt hinaus bezogen hat, werden nicht zurückgefordert.5
+diesen Zeitpunkt hinaus bezogen hat, werden nicht zurückgefordert.6
 3 Wer eine Unterstützung für sich oder einen andern wissentlich durch unwahre oder
 
 unvollständige Angaben erwirkt hat, ist in allen Fällen zur Rückerstattung verpflichtet.
 4 Erben sind zur Rückerstattung der vom Erblasser bezogenen Unterstützungen ver-
 
 pflichtet, soweit sie aus dem Nachlass bereichert werden.
-5 Über die Rückerstattung entscheidet die Polizeiabteilung. Sie kann ganz oder teil-
+5 Über die Rückerstattung entscheidet das Bundesamt. Es kann ganz oder teilweise
 
-weise auf die Rückerstattung verzichten, sofern es die Umstände rechtfertigen.
+auf die Rückerstattung verzichten, sofern es die Umstände rechtfertigen.
 
-4
 5
+6
 
 4
 
 Eingefügt durch Anhang Ziff. 2 des BG vom 24. März 2000 über die Bearbeitung von
-Personendaten im EDA, in Kraft seit. 1. Sept. 2000 (SR 235).
+Personendaten im EDA, in Kraft seit 1. Sept. 2000 (SR 235.2).
 Fassung gemäss Ziff. II 7 des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996
 (AS 1995 1126 1131; BBl 1993 I 1169).
 
@@ -274,7 +282,8 @@ Art. 20
 
 Befristung und Unverzinslichkeit
 
-Eine Fürsorgeleistung kann zehn Jahre nach der Ausrichtung nicht mehr zurückgefordert werden, wenn die Forderung nicht vertraglich oder durch Entscheid der Polizeiabteilung festgesetzt worden ist. Rückerstattungsforderungen sind unverzinslich.
+Eine Fürsorgeleistung kann zehn Jahre nach der Ausrichtung nicht mehr zurückgefordert werden, wenn die Forderung nicht vertraglich oder durch das Bundesamt
+festgesetzt worden ist. Rückerstattungsforderungen sind unverzinslich.
 
 6. Abschnitt: Kostenverteilung
 Art. 21
@@ -286,16 +295,9 @@ stützungen.
 Schweiz zurückfordern kann, sind durch das zuständige Gemeinwesen des Heimatkantons zu tragen.
 
 7. Abschnitt: Beschwerde
-Art. 22
-1 Verfügungen
-
-schweizerischer Vertretungen unterliegen der Beschwerde an die
-Polizeiabteilung, erstinstanzliche Verfügungen der Polizeiabteilung der Beschwerde
-an das Eidgenössische Justiz- und Polizeidepartement.
-
-2 Beschwerdeentscheide der Polizeiabteilung und des Eidgenössischen Justiz- und
-
-Polizeidepartements unterliegen der Verwaltungsgerichtsbeschwerde an das Bundesgericht.
+Art. 227
+Verfügungen schweizerischer Vertretungen unterliegen der Beschwerde an das
+Bundesamt.
 
 8. Abschnitt: Übergangs- und Schlussbestimmungen
 Art. 23
@@ -308,38 +310,39 @@ Vorbehalt von Artikel 21 Absatz 2 die hängigen Fürsorgefälle.
 2 Früher erteilte, noch wirksame Anordnungen und Kostengutsprachen bleiben in
 
 Kraft; sie sind jedoch möglichst bald diesem Gesetz anzupassen.
-3 Beim
+3 Beim Inkrafttreten dieses Gesetzes bereits gewährte Fürsorgeleistungen werden
 
-Inkrafttreten dieses Gesetzes bereits gewährte Fürsorgeleistungen werden
 dem bisher pflichtigen Gemeinwesen belastet.
-
 4 Fürsorgeleistungen, die vor der Herabsetzung des zivilrechtlichen Mündigkeitsal-
 
-ters auf 18 Jahre 18–20jährigen Personen ausgerichtet worden sind, müssen nicht
-zurückerstattet werden.6
-6
+ters auf 18 Jahre 18–20 jährigen Personen ausgerichtet worden sind, müssen nicht
+zurückerstattet werden.8
 
+7
+8
+
+Fassung gemäss Anhang Ziff. 120 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 Eingefügt durch Ziff. II 7 des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996
 (AS 1995 1126 1131; BBl 1993 I 1169).
 
 5
 
 852.1
-
 Art. 24
 
 Auslandschweizer
 
 Ausserordentliche Hilfeleistungen
 
-1 Der Bundesbeschluss vom 13. Juni 19577 über eine ausserordentliche Hilfe an
+1 Der Bundesbeschluss vom 13. Juni 19579 über eine ausserordentliche Hilfe an
 
 Auslandschweizer und Rückwanderer, die infolge des Krieges von 1939 bis 1945
 Schäden erlitten haben, wird durch dieses Gesetz nicht berührt.
-2 Geraten grössere Gruppen von Auslandschweizern durch ausserordentliche Um-
+2 Geraten
 
-stände in Not, so ist der Bundesrat befugt, von den in Artikel 3 Absatz 1 genannten
-Fristen abzuweichen.
+grössere Gruppen von Auslandschweizern durch ausserordentliche
+Umstände in Not, so ist der Bundesrat befugt, von den in Artikel 3 Absatz 1 genannten Fristen abzuweichen.
 Art. 25
 
 Vollzug
@@ -352,10 +355,10 @@ Schlussbestimmung
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 19748
+Datum des Inkrafttretens: 1. Januar 197410
 
-7
-8
+9
+10
 
 6
 
