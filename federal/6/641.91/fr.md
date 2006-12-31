@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/443"
 title: "Loi fédérale du 17 décembre 2004 concernant l'accord avec la Communauté européenne relatif à la fiscalité de l'épargne (Loi sur la fiscalité de l'épargne, LFisE)"
 short: "LFisE"
 lang: "fr"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/443/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-443-20050701-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/443/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-443-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi fédérale
 concernant l’accord avec la Communauté européenne
 relatif à la fiscalité de l’épargne
 (Loi sur la fiscalité de l’épargne, LFisE)
-du 17 décembre 2004 (Etat le 28 juin 2005)
+du 17 décembre 2004 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 173, al. 2, de la Constitution1,
@@ -74,7 +74,7 @@ RS 0.641.926.81
 3
 FF 2004 5593
 4
-Adoptée par l'art. 2 de l'AF du 17 déc. 2004 (RO 2005 2557)
+Adoptée par l’art. 2 de l’AF du 17 déc. 2004 (RO 2005 2557)
 
 1
 
@@ -174,9 +174,10 @@ l’art. 2 de l’accord. Dans ce cas, la déclaration remplace la retenue d’i
 expresse du bénéficiaire effectif ou de son successeur en droit. La révocation n’est
 valable que si le bénéficiaire effectif ou son successeur en droit garantit à l’agent
 payeur le paiement de la retenue d’impôt due en lieu et place de la déclaration.
-3 Les agents payeurs remettent à l’Administration fédérale des contributions, les dé-
+3 Les agents payeurs remettent à l’Administration fédérale des contributions, les
 
-clarations d’intérêts au plus tard le 31 mars de l’année suivant le paiement des intérêts.
+déclarations d’intérêts au plus tard le 31 mars de l’année suivant le paiement des
+intérêts.
 4 L’agent payeur peut révoquer une déclaration d’intérêts au plus tard le 31 mai de
 
 l’année dans laquelle la déclaration a été faite. Si, dans un tel cas, une retenue
@@ -186,9 +187,9 @@ Art. 7
 
 Prescription
 
-1 La créance en virement d’une retenue d’impôt et l’obligation de remettre une dé-
+1 La créance en virement d’une retenue d’impôt et l’obligation de remettre une
 
-claration d’intérêts se prescrivent par cinq ans à compter de la fin de l’année civile
+déclaration d’intérêts se prescrivent par cinq ans à compter de la fin de l’année civile
 au cours de laquelle la retenue devait être virée ou la déclaration remise.
 2 La prescription est interrompue chaque fois qu’un acte officiel tendant à recouvrer
 
@@ -260,18 +261,11 @@ d’une réclamation, par écrit, dans les 30 jours suivant leur notification.
 
 butions revoit sa décision sans être liée par les conclusions présentées.
 4 La décision sur réclamation doit être motivée et indiquer les voies de recours.
-5 Les décisions sur réclamation de l’Administration fédérale des contributions peu-
+5 Le recours contre les décisions sur réclamation de l’Administration fédérale des
 
-vent faire l’objet d’un recours devant la Commission fédérale de recours en matière
-de contributions, dans les 30 jours suivant leur notification, conformément aux
-art. 44 ss de la loi fédérale du 20 décembre 1968 sur la procédure administrative7.
-6 Les décisions de la Commission fédérale de recours en matière de contributions
+contributions est régi par les dispositions générales de la procédure fédérale.7
+6 et 7 ...8
 
-peuvent faire l’objet d’un recours de droit administratif devant le Tribunal fédéral,
-dans les 30 jours suivant leur notification, conformément aux art. 97 ss de l’organisation judiciaire du 16 décembre 1943 (OJ)8.
-7 L’Administration fédérale des contributions peut également former un recours de
-
-droit administratif (art. 103, let. b, OJ).
 Art. 10
 
 Obligation de garder le secret
@@ -282,24 +276,26 @@ sente loi sur la retenue d’impôt et la divulgation volontaire ou appelée à 
 concours est tenue, à l’égard d’autres services officiels et des particuliers, de garder
 le secret sur ce qu’elle apprend dans l’exercice de cette activité et de refuser la
 consultation des pièces officielles.
+2 L’obligation du secret n’existe pas:
+
+a.
+
 7
 8
 
 4
 
-RS 172.021
-RS 173.110
+pour l’Administration fédérale des contributions en ce qui concerne les communications aux Etats membres de l’Union européenne sur les paiements
+d’intérêts conformément à l’art. 2 de l’accord;
+
+Nouvelle teneur selon le ch. 61 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Abrogés par le ch. 61 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 
 Fiscalité de l’épargne
 
 641.91
-
-2 L’obligation du secret n’existe pas:
-
-a.
-
-pour l’Administration fédérale des contributions en ce qui concerne les communications aux Etats membres de l’Union européenne sur les paiements
-d’intérêts conformément à l’art. 2 de l’accord;
 
 b.
 
@@ -316,9 +312,9 @@ constatations concernant des tiers faites à l’occasion d’un contrôle selon
 l’art. 8, al. 4, auprès d’un agent payeur ne peuvent être utilisées que pour l’exécution
 de la retenue d’impôt et de la divulgation volontaire.
 
-4 Le secret bancaire et les autres secrets professionnels protégés par la loi sont ga-
+4 Le secret bancaire et les autres secrets professionnels protégés par la loi sont garan-
 
-rantis.
+tis.
 Art. 11
 
 Produit de la retenue d’impôt
@@ -326,9 +322,9 @@ Produit de la retenue d’impôt
 1 Les cantons participent à hauteur de 10 % à la part de la retenue d’impôt-UE reve-
 
 nant à la Suisse.
-2 La répartition entre les cantons a lieu au 30 juin de chaque année selon une clé dé-
+2 La répartition entre les cantons a lieu au 30 juin de chaque année selon une clé
 
-terminée par le Département fédéral des finances en collaboration avec les cantons.
+déterminée par le Département fédéral des finances en collaboration avec les cantons.
 
 Section 3
 
@@ -368,10 +364,9 @@ RS 313.0
 5
 
 641.91
+Art. 13
 
 Impôts
-
-Art. 13
 
 Mise en péril de la retenue d’impôt et de la divulgation volontaire
 
@@ -430,17 +425,21 @@ dure pénale par écrit à l’intéressé. Celui-ci est invité à s’exprimer
 2 L’instruction terminée, l’Administration fédérale des contributions rend une déci-
 
 sion de condamnation ou de non-lieu, qui est notifiée par écrit à l’intéressé.
-3 L’art. 9, al. 5 à 7, s’applique par analogie aux voies de recours et à la procédure.
+3 Le recours contre la décision de condamnation ou de non-lieu est régi par les
+
+dispositions générales de la procédure fédérale.12
 4 Lorsque la détermination des personnes physiques punissables nécessite des mesu-
 
 res d’instruction hors de proportion avec la peine encourue, l’Administration fédérale des contributions peut renoncer à poursuivre ces personnes et condamner à leur
 place l’agent payeur au paiement de l’amende.
-
 11
+12
 
 6
 
 RS 311.0
+Nouvelle teneur selon le ch. 61 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 Fiscalité de l’épargne
 
@@ -492,7 +491,17 @@ demandés dans un délai de 30 jours après avoir pris connaissance des démarch
 entreprises par l’Administration fédérale des contributions conformément à l’al. 1,
 celle-ci rend à l’encontre du détenteur des renseignements une décision par laquelle
 elle exige la remise des renseignements désignés dans la demande étrangère.
-4 Le secret professionnel visé à l’art. 321 CP12 est réservé.
+4 Le secret professionnel visé à l’art. 321 CP13 est réservé.
+
+13
+
+RS 311.0
+
+7
+
+641.91
+
+Impôts
 
 Art. 18
 
@@ -503,19 +512,9 @@ Droits de la personne concernée
 fédérale des contributions notifie également à la personne
 concernée ou à la personne habilitée à recevoir des notifications la décision adressée
 au détenteur de renseignements ainsi qu’une copie de la demande de l’autorité
-
-12
-
-RS 311.0
-
-7
-
-641.91
-
-Impôts
-
 étrangère compétente, pour autant que la demande n’exige pas expressément le
 maintien du secret.
+
 2 Si la personne concernée n’a pas désigné de personne habilitée à recevoir des noti-
 
 fications, l’autorité étrangère compétente procédera à la notification de la décision et
@@ -523,13 +522,14 @@ de la demande selon le droit de l’Etat requérant.
 3 Simultanément,
 
 l’Administration fédérale des contributions fixe à la personne
-concernée un délai pour consentir à la transmission des renseignements ou pour désigner une personne habilitée à recevoir des notifications.
+concernée un délai pour consentir à la transmission des renseignements ou pour
+désigner une personne habilitée à recevoir des notifications.
 
 4 La personne concernée peut prendre part à la procédure et consulter le dossier. La
 
 consultation du dossier et la participation à la procédure ne peuvent être refusées que
 pour les pièces et les actes de la procédure qu’il y a lieu de garder secrets en vertu de
-l’art. 80b, al. 2, de la loi du 20 mars 1981 sur l’entraide pénale internationale13.
+l’art. 80b, al. 2, de la loi du 20 mars 1981 sur l’entraide pénale internationale14.
 5 Les objets, les documents et les pièces qui ont été remis à l’Administration fédérale
 
 des contributions ou que cette dernière a obtenus ne peuvent être utilisés à des fins
@@ -559,17 +559,13 @@ compétent pour les décisions portant sur les demandes d’entraide judiciaire 
 4 S’il y a péril en la demeure et qu’une mesure ne peut être ordonnée à temps, la per-
 
 sonne formée spécialement à cet effet peut prendre une mesure de contrainte de sa
-propre initiative. Cette mesure doit être approuvée par le juge compétent visé à l’al.
-2.
+propre initiative. Cette mesure doit être approuvée par le juge compétent visé à
+l’al. 2.
 5 Les polices cantonales et communales soutiennent l’Administration fédérale des
 
 contributions dans l’exécution des mesures de contrainte.
-6 Le détenteur des locaux, des objets, des documents ou des pièces ou le détenteur
 
-des renseignements doit supporter lui-même les frais résultant pour lui des mesures
-de contrainte.
-
-13
+14
 
 8
 
@@ -577,15 +573,19 @@ RS 351.1
 
 Fiscalité de l’épargne
 
-Art. 20
-
 641.91
+
+6 Le détenteur des locaux, des objets, des documents ou des pièces ou le détenteur
+
+des renseignements doit supporter lui-même les frais résultant pour lui des mesures
+de contrainte.
+Art. 20
 
 Perquisitions
 
-1 Des locaux ne peuvent être perquisitionnés que s’il est vraisemblable que les ob-
+1 Des locaux ne peuvent être perquisitionnés que s’il est vraisemblable que les
 
-jets, documents ou pièces en relation avec la demande d’assistance administrative
+objets, documents ou pièces en relation avec la demande d’assistance administrative
 s’y trouvent.
 2 Avant la perquisition, le détenteur des objets, des documents et des pièces ou le
 détenteur des renseignements doit avoir la possibilité d’en indiquer le contenu.
@@ -595,7 +595,7 @@ détenteur des renseignements doit avoir la possibilité d’en indiquer le cont
 4 La perquisition portant sur des objets, des documents ou des pièces doit être opérée
 
 avec les plus grands égards pour la sphère privée.
-5 La perquisition est régie par l’art. 49 DPA14.
+5 La perquisition est régie par l’art. 49 DPA15.
 
 Art. 21
 
@@ -613,10 +613,10 @@ l’autorité étrangère compétente, elle en avise l’Administration fédéra
 2 L’Administration fédérale des contributions constate le consentement par écrit et
 
 clôt la procédure en transmettant les renseignements à l’autorité étrangère compétente.
-3 Si le consentement ne porte que sur une partie des renseignements, les autres ob-
+3 Si le consentement ne porte que sur une partie des renseignements, les autres
 
-jets, documents ou pièces sont obtenus conformément aux art. 17 à 21 et transmis au
-moyen d’une décision finale.
+objets, documents ou pièces sont obtenus conformément aux art. 17 à 21 et transmis
+au moyen d’une décision finale.
 Art. 23
 
 Clôture de la procédure
@@ -627,13 +627,8 @@ Clôture de la procédure
 question de savoir si les conditions de l’octroi de l’assistance administrative sont
 remplies et décide de la transmission d’objets, de documents et de pièces à l’autorité
 compétente étrangère.
-2 La décision est notifiée à la personne concernée ou à celle habilitée à recevoir les
 
-notifications. La décision est également notifiée au détenteur de renseignements s’il
-rend vraisemblable que ses propres intérêts sont touchés par l’octroi de l’assistance
-administrative.
-
-14
+15
 
 RS 313.0
 
@@ -643,10 +638,15 @@ RS 313.0
 
 Impôts
 
+2 La décision est notifiée à la personne concernée ou à celle habilitée à recevoir les
+
+notifications. La décision est également notifiée au détenteur de renseignements s’il
+rend vraisemblable que ses propres intérêts sont touchés par l’octroi de l’assistance
+administrative.
 3 Si la personne concernée n’a pas désigné de personne habilitée à recevoir les noti-
 
 fications, la notification de la décision finale est régie par l’art. 36, let. b, de la loi du
-20 décembre 1968 sur la procédure administrative15.
+20 décembre 1968 sur la procédure administrative16.
 4 Après l’entrée en force de la décision finale ainsi qu’après la clôture de la procé-
 
 dure simplifiée selon l’art. 22, les renseignements contenus dans la demande
@@ -657,18 +657,18 @@ Art. 24
 
 Recours
 
-1 La
+1 Le recours contre la décision finale de l’Administration fédérale des contributions
 
-décision finale de l’Administration fédérale des contributions relative à la
-transmission de renseignements peut faire l’objet d’un recours de droit administratif
-devant le Tribunal fédéral.
+relative à la transmission de renseignements est régi par les dispositions générales de
+la procédure fédérale.17
 2 Le détenteur des renseignements a également qualité pour recourir dans la mesure
 
 où il fait valoir des intérêts qui lui sont propres.
-3 Le recours de droit administratif a un effet suspensif.
-4 Toute décision précédant la décision finale, y compris celle relative à des mesures
+3 Toute décision précédant la décision finale, y compris une décision relative à des
 
-de contrainte, est immédiatement exécutoire et ne peut être attaquée qu’avec la décision finale.
+mesures de contrainte, est immédiatement exécutoire et ne peut être attaquée que
+conjointement avec la décision finale.18
+4 ...19
 
 Chapitre 4
 
@@ -679,7 +679,27 @@ Art. 25
 Dispositions d’exécution
 
 Le Conseil fédéral peut édicter des dispositions d’exécution de l’accord et de la présente loi.
+
+16
+17
+18
+19
+
+10
+
+RS 172.021
+Nouvelle teneur selon le ch. 61 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. 61 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Abrogé par le ch. 61 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+
+Fiscalité de l’épargne
+
 Art. 26
+
+641.91
 
 Suspension et cessation de l’application de l’accord
 
@@ -689,12 +709,16 @@ le Conseil fédéral suspend en même temps l’application de la présente loi.
 2 Si l’accord cesse d’être applicable conformément à son art. 17, par. 4, le Conseil
 
 fédéral décide en même temps de la cessation de l’application de la présente loi.
-Date de l’entrée en vigueur: 1er juillet 200516
+Date de l’entrée en vigueur: 1er juillet 200520
 
-15
-16
+20
 
-10
-
-RS 172.021
 ACF du 11 mai 2005 (RO 2005 2569)
+
+11
+
+641.91
+
+12
+
+Impôts
