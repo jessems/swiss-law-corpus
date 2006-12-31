@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "212.120.10"
 title: "Loi sur le partenariat enregistré"
 lang: "fr"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/56677/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/56678/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10722"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ janvier
 
 Loi
 sur le partenariat enregistré
+
+Etat au
+er
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 8 de la Constitution fédérale de la Confédération suisse, du 18 avril
@@ -89,20 +93,9 @@ partenaires doivent faire une déclaration sous serment faisant partie de la
 déclaration de partenariat reçue par le notaire.
 Empêchements
 
-Art. 5
-
-1
-
-Le partenariat est prohibé:
-
-a) entre parents en ligne directe ainsi qu'entre frères et sœurs germains,
-consanguins ou utérins, que la parenté repose sur la descendance ou sur
-l'adoption;
-b) entre alliés, dans le cas particulier du lien unissant une personne et l'enfant
-de son conjoint; l'empêchement subsiste lorsque le mariage dont résulte
-l'alliance a été annulé ou dissous;
-c) entre une personne et l'enfant de son partenaire; l'empêchement subsiste
-lorsque le partenariat a été résilié.
+Art. 54) 1Le partenariat est prohibé entre parents en ligne directe ainsi
+qu’entre frères et sœurs germains, consanguins ou utérins, que la parenté
+repose sur la descendance ou sur l’adoption.
 2
 
 L'adoption ne supprime pas l'empêchement résultant de la parenté qui existe
@@ -146,20 +139,10 @@ déclaration
 Art. 9 La déclaration de partenariat est reçue en la forme authentique par un
 notaire habilité à instrumenter dans le canton.
 
-3)
-
-2
-
-RS 211.112.1
-
-212.120.10
 Registre cantonal
 des partenariats
 1. Déclaration de
 partenariat
-
-2. Partenariats
-reconnus
 
 Art. 10 1La chancellerie d'Etat tient un registre cantonal des déclarations de
 partenariat ou de leur reconnaissance.
@@ -168,6 +151,19 @@ partenariat ou de leur reconnaissance.
 Le notaire requiert d'office l'inscription de la déclaration de partenariat à la
 chancellerie d'Etat en produisant une expédition de l'acte authentique délivrée
 à celle-ci.
+
+3)
+4)
+
+2
+
+RS 211.112.1
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+
+212.120.10
+2. Partenariats
+reconnus
+
 Art. 11 1Les partenaires demandent communément l'inscription de leur
 partenariat reconnu à la chancellerie d'Etat en justifiant que l'un d'eux a son
 domicile dans le canton.
@@ -235,9 +231,6 @@ Art. 17 Lorsque les partenaires demandent la radiation de leur partenariat par
 requête commune, le partenariat prend fin au jour de la réception de la requête
 par la chancellerie d'Etat.
 
-3
-
-212.120.10
 2. Requête
 unilatérale
 
@@ -248,6 +241,10 @@ partenariat, la chancellerie d'Etat notifie sa requête à l'autre partenaire.
 Le partenariat prend fin à l'expiration d'un délai de trente jours à compter de la
 notification, à moins que la requête de radiation ne soit retirée dans le même
 délai par les deux partenaires.
+
+3
+
+212.120.10
 3
 
 Si une requête unilatérale de radiation du partenariat a été déposée et
@@ -288,7 +285,7 @@ recours au Tribunal administratif.
 2
 
 La procédure de recours est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19794).
+administratives (LPJA), du 27 juin 19795).
 
 CHAPITRE 6
 Dispositions transitoires et finales
@@ -315,39 +312,44 @@ Le Conseil d'Etat règle les modalités d'application de la présente loi.
 
 Il arrête les divers émoluments et débours de chancellerie y relatifs.
 
-4)
+Modification du
+Art. 25 La loi instituant un impôt sur les successions et sur les donations
+droit antérieur
+entre vifs, du 1er octobre 20026), est modifiée comme suit:
+1. Loi instituant un
+impôt sur les
+successions et
+Art. 9, al. 1, let. a7)
+sur les
+donations entre
+vifs
+5)
+6)
+7)
 
 4
 
 RSN 152.130
+RSN 633.0
+Texte inséré dans ladite L
 
 212.120.10
-Modification du
-Art. 25 La loi instituant un impôt sur les successions et sur les donations
-droit antérieur
-entre vifs, du 1er octobre 20025), est modifiée comme suit:
-1. Loi instituant un
-impôt sur les
-successions et
-Art. 9, al. 1, let. a6)
-sur les
-donations entre
-vifs
-2. Code de
-Art. 26 Le code de procédure civile, du 30 septembre 19917), est modifié
-procédure civile
-
+Le code de procédure civile, du 30 septembre 19918), est modifié
 comme suit:
 
-Art. 236, al. 1, let. d (nouvelle)8)
+2. Code de
+Art. 26
+procédure civile
+
+Art. 236, al. 1, let. d (nouvelle)9)
 3. Code de
 procédure
 pénale
 neuchâtelois
 
-Art. 27 Le code de procédure pénale neuchâtelois, du 19 avril 19459), est
+Art. 27 Le code de procédure pénale neuchâtelois, du 19 avril 194510), est
 modifié comme suit:
-Art. 147, al. 1, ch. 110)
+Art. 147, al. 1, ch. 111)
 
 4. Loi sur la
 procédure et la
@@ -356,16 +358,16 @@ administratives
 (LPJA)
 
 Art. 28 La loi sur la procédure et la juridiction administratives (LPJA), du 27
-juin 197911), est modifiée comme suit:
-Art. 16, let. a12)
+juin 197912), est modifiée comme suit:
+Art. 16, let. a13)
 
 5. Loi concernant Art. 29 La loi concernant la perception de droits de mutation sur les transferts
 la perception de
-immobiliers, du 20 novembre 199113), est modifiée comme suit:
+immobiliers, du 20 novembre 199114), est modifiée comme suit:
 droits de
 mutation sur les
 transferts
-Art. 8, let. f14)
+Art. 8, let. f15)
 immobiliers
 6. Loi concernant
 la Caisse de
@@ -375,7 +377,7 @@ Neuchâtel
 (LCP)
 
 Art. 30 La loi concernant la Caisse de pensions de l'Etat de Neuchâtel (LCP),
-du 19 mars 199015), est modifiée comme suit:
+du 19 mars 199016), est modifiée comme suit:
 
 Référendum
 facultatif
@@ -387,7 +389,7 @@ entrée en vigueur
 
 Art. 32
 
-Art. 58a (nouveau)16)
+Art. 58a (nouveau)17)
 
 1
 
@@ -399,31 +401,28 @@ Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
 Loi promulguée par le Conseil d'Etat le 23 juin 2004. L'entrée en vigueur est
 fixée avec effet au 1er juillet 2004.
-5)
 
-RSN 633.0
-Texte inséré dans ladite L
-7)
-RSN 251.1
 8)
+
+RSN 251.1
 Texte inséré dans ledit code
-9)
-RSN 322.0
 10)
-Texte inséré dans ledit code
+RSN 322.0
 11)
-RSN 152.130
+Texte inséré dans ledit code
 12)
-Texte inséré dans ladite L
+RSN 152.130
 13)
-RSN 635.0
+Texte inséré dans ladite L
 14)
-Texte inséré dans ladite L
+RSN 635.0
 15)
-RSN 152.551
-16)
 Texte inséré dans ladite L
-6)
+16)
+RSN 152.551
+17)
+Texte inséré dans ladite L
+9)
 
 5
 
@@ -459,7 +458,6 @@ Section 2
 19
 20
 21
-
 22
 
 Dispositions transitoires et finales
