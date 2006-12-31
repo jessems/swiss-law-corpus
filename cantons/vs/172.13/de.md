@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.13"
 title: "Gesetz über die berufliche Vorsorge der Magistraten der Exekutive, der Justiz und der Staatsanwaltschaft"
 lang: "de"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/95495/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/95496/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18884"
 format: "pdf"
 ---
@@ -16,6 +16,7 @@ Gesetz
 über die berufliche Vorsorge der Magistraten der
 Exekutive, der Justiz und der Staatsanwal tschaft
 vom 23. Juni 1999
+______________________________________________________________
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 31, Absatz 1, Ziffer 1 und 42, Absatz 2 der Kantonsverfassung,
@@ -30,12 +31,11 @@ Magistraten der Exekutive, der Justiz und der Staatsanwaltschaft.
 2
 Als Magistraten im Sinne von Absatz 1 gelten die Mitglieder des Staatsrates
 und des Kantonsgerichtes, der Staatskanzler, die Staatsanwälte, die Jugendrichter, die Bezirksrichter und die Strafuntersuchungsrichter.
-Art. 2
+Art. 21
 
-Magistraten der Justiz und der Staatsanwaltschaft
-sowie Staatskanzler
+Magistraten der Justiz und der Staatsanwaltschaft sowie Staatskanzler
 1
-Die Magistraten der Justiz und der Staatsanwaltschaft sowie der Staatskanzler sind der Vorsorgekasse für das Personal des Staates Wallis (VPSW) angeschlossen und deren statutarischen Bestimmungen unterworfen.
+Die Magistraten der Justiz und der Staatsanwaltschaft sowie der Staatskanzler sind der Vorsorgekasse für das Personal des Staates Wallis (VPSW) angeschlossen und ihren Bestimmungen unterworfen.
 2
 Die Kategorie der Versicherten, welcher die Magistraten angehören, wird auf
 dem Verordnungsweg festgelegt. Es kann je nach Kategorie der Magistraten
@@ -139,3 +139,16 @@ So angenommen in zweiter Lesung im Grossen Rat zu Sitten, den 23. Juni
 1999.
 Die Präsidentin des Grossen Rates: Marie-Paule Zufferey-Ravaz
 Die Schriftführer: Hans-Peter Constantin, Madeleine Mayor
+Titel und Änderungen
+Publikation
+G über die berufliche Vorsorge der Magistraten
+der Exekutive, der Justiz und der Staatsanwaltschaft vom 23. Juni 1999
+GS/VS 1999, 41,
+1
+Änderung vom 12. Oktober 2006: n.W.: Art . 2
+Abl. Nr. 43/2006
+a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+
+In Kraft
+1.1.2000
+1.1.2007
