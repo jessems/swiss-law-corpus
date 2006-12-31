@@ -4,8 +4,8 @@ sr: "642.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/157"
 title: "Bundesgesetz vom 8. Oktober 1999 über die Risikokapitalgesellschaften"
 lang: "de"
-version: "2000-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/157/20000501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-157-20000501-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/157/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-157-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Bundesgesetz
 
 642.15
 
-vom 8. Oktober 1999 (Stand am 25. April 2000)
+vom 8. Oktober 1999 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 100, 103 und 128 der Bundesverfassung1,
@@ -22,7 +22,6 @@ nach Einsicht in den Bericht der Kommission für Wirtschaft und Abgaben des
 Nationalrates vom 7. Januar 19972
 und in die Stellungnahme des Bundesrates vom 17. März 19973,
 beschliesst:
-
 Art. 1
 
 Grundsatz
@@ -66,20 +65,18 @@ Die Verantwortlichen des Unternehmens beteiligen sich nicht gleichzeitig an
 der Finanzierung der RKG.
 
 AS 2000 1019
-SR 101
-BBl 1997 II 1008
-BBl 1997 II 1031
-SR 220
-
 1
+SR 101
 2
+BBl 1997 II 1008
 3
+BBl 1997 II 1031
 4
+SR 220
 
 1
 
 642.15
-
 e.
 
 Steuern
@@ -101,18 +98,18 @@ Steuererleichterungen für RKG
 
 1 Anerkannte RKG sind von den eidgenössischen Emissionsabgaben befreit.
 2 Artikel 69 und 70 des Bundesgesetzes vom 14. Dezember 19906 über die direkte
-
 Bundessteuer sind sinngemäss anwendbar, wenn die RKG zu mindestens 5 Prozent
 am Grund- oder Stammkapital von Gesellschaften beteiligt ist, welche die Voraussetzungen nach Artikel 3 Absatz 1 erfüllen, oder ihre Beteiligung an solchem Kapital einen Verkehrswert von mindestens 250 000 Franken ausmacht.
+
 Art. 5
 
 Steuererleichterungen für nachrangige Darlehen
 aus dem Privatvermögen
 
-1
+1 Natürlichen Personen, die
 
-Natürlichen Personen, die zur Vorbereitung der Gründung von Unternehmen
-nach Artikel 3 Absatz 1 nachrangige Darlehen aus ihrem Privatvermögen gewähren,
+zur Vorbereitung der Gründung von Unternehmen nach
+Artikel 3 Absatz 1 nachrangige Darlehen aus ihrem Privatvermögen gewähren,
 haben Anspruch auf Erleichterungen bei der direkten Bundessteuer, sofern:
 a.
 
@@ -131,13 +128,11 @@ tionsabzug geltend machen; dieser beträgt höchstens 50 Prozent des Darlehensbe
 4 Effektiv realisierte Verluste infolge Veräusserungen des Darlehens beziehungs-
 
 weise infolge Konkurs oder Liquidation des Unternehmens, dem das Darlehen
-gewährt worden ist, werden bei der Nachbesteuerung berücksichtigt. Übersteigen
-die Verluste die Investitionsabzüge, so kann der überschiessende Teil zur Hälfte,
-höchstens jedoch im Umfang von 250 000 Franken abgezogen werden.
+gewährt worden ist, werden bei der Nachbesteuerung berücksichtigt. Übersteigen die
+Verluste die Investitionsabzüge, so kann der überschiessende Teil zur Hälfte, höchstens jedoch im Umfang von 250 000 Franken abgezogen werden.
 5 Bei Wegzug ins Ausland ist über den inneren Wert der nachrangigen Darlehen im
 
 Sinne von Absatz 1 abzurechnen.
-
 5
 6
 
@@ -172,9 +167,8 @@ auf Verlangen die notwendigen Informationen zur Verfügung.
 
 die Anforderungen nach den Artikeln 2 und 3 nicht mehr erfüllt. In Fällen groben
 Missbrauchs kann der Entzug rückwirkend erfolgen.
-5 Verfügungen des Departements unterliegen der Beschwerde an die Rekurskommis-
+5 ...7
 
-sion EVD.
 Art. 7
 
 Ausführung
@@ -193,10 +187,13 @@ Referendum, Inkrafttreten und Geltungsdauer
 2 Der Bundesrat bestimmt das Inkrafttreten.
 3 Das Gesetz gilt während 10 Jahren.
 
-Datum des Inkrafttretens: 1. Mai 2000 7
+Datum des Inkrafttretens: 1. Mai 20008
 
 7
+8
 
+Aufgehoben durch Anhang Ziff. 59 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 BRB vom 5. April 2000 (AS 2000 1022).
 
 3

@@ -4,8 +4,8 @@ sr: "642.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/157"
 title: "Loi fédérale du 8 octobre 1999 sur les sociétés de capital-risque"
 lang: "fr"
-version: "2000-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/157/20000501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-157-20000501-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/157/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-157-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,14 +14,14 @@ sur les sociétés de capital-risque
 
 642.15
 
-du 8 octobre 1999 (Etat le 25 avril 2000)
+du 8 octobre 1999 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 100, 103 et 128 de la constitution fédérale1;
-vu le rapport de la Commission de l’économie et des redevances du Conseil national, du 7 janvier 19972;
+vu les art. 100, 103 et 128 de la Constitution1,
+vu le rapport de la Commission de l’économie et des redevances du Conseil
+national, du 7 janvier 19972,
 vu l’avis du Conseil fédéral du 17 mars 19973,
 arrête:
-
 Art. 1
 
 Principe
@@ -67,8 +67,8 @@ les fonds des SCR sont investis durant les cinq années qui suivent le début
 de l’activité commerciale des nouvelles entreprises.
 
 2 Les SCR peuvent investir leurs fonds sous forme de participations au capital, de
-prêts de rang subordonné ou d’autres créances assimilables à un capital-risque.
 
+prêts de rang subordonné ou d’autres créances assimilables à un capital-risque.
 RO 2000 1019
 1
 RS 101
@@ -89,7 +89,7 @@ Impôts
 
 tive, en publiant un bulletin d’émission détaillé ainsi que leurs comptes, contrôlés
 par une société de révision reconnue. Les dispositions pertinentes de la loi du
-24 mars 1995 sur les bourses 5 sont réservées.
+24 mars 1995 sur les bourses5 sont réservées.
 Art. 4
 
 Allégements fiscaux accordés aux SCR
@@ -119,18 +119,21 @@ que le Département fédéral de l’économie juge le projet conforme aux objec
 
 prêts, mais au plus 500 000 francs pendant la durée de validité de la présente loi.
 3 Le recouvrement des déductions au sens de l’al. 2 est soumis à imposition.
-4 Les pertes consécutives à une aliénation du prêt, à une mise en faillite ou à une liquidation de l’entreprise à laquelle le prêt a été accordé sont prises en considération
+4 Les pertes consécutives à une aliénation du prêt, à une mise en faillite ou à une
+
+liquidation de l’entreprise à laquelle le prêt a été accordé sont prises en considération
 lors du rappel d’impôt. Si les pertes excèdent les déductions pour investissements, la
 part excédentaire est déductible à raison de 50 %, mais au plus de 250 000 francs.
-5 En cas de départ à l’étranger, il est procédé à un décompte fiscal sur la valeur intrinsèque des prêts de rang subordonné au sens de l’al. 1.
+5 En cas de départ à l’étranger, il est procédé à un décompte fiscal sur la valeur
+intrinsèque des prêts de rang subordonné au sens de l’al. 1.
 
 Art. 6
 
 Agrément et surveillance
 
-1 Le Département fédéral de l’économie (département) agrée à leur demande les so-
+1 Le Département fédéral de l’économie (département) agrée à leur demande les
 
-ciétés qui remplissent les conditions prévues aux art. 2 et 3. Il tient un registre des
+sociétés qui remplissent les conditions prévues aux art. 2 et 3. Il tient un registre des
 SCR.
 2 Il contrôle le respect des exigences prévues aux art. 2 et 3. La surveillance ne porte
 
@@ -152,9 +155,10 @@ Loi fédérale sur les sociétés de capital-risque
 642.15
 
 4 Le département peut retirer son agrément à une société si elle ne remplit plus les
+
 conditions prévues aux art. 2 et 3. En cas d’abus graves, l’agrément peut être retiré
 avec effet rétroactif.
-5 Les décisions du département peuvent faire l’objet d’un recours devant la Commission de recours DFE.
+5 ...7
 
 Art. 7
 
@@ -176,10 +180,13 @@ Référendum, entrée en vigueur et durée de validité
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 3 La présente loi a effet pendant dix ans.
 
-Date de l'entrée en vigueur: 1er mai 20007
+Date de l’entrée en vigueur: 1er mai 20008
 
 7
+8
 
+Abrogé par le ch. 59 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 ACF du 5 avril 2000 (RO 2000 1021).
 
 3
