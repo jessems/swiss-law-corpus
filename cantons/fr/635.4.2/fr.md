@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.4.2"
 title: "Gesetz betreffend die Besteuerung der Schiffe"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/19215/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/19217/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4459"
 format: "pdf"
 ---
@@ -107,7 +107,7 @@ administratif.
 Art. 10
 Dispositions pénales
 1 Celui qui contrevient aux dispositions de la présente loi est passible
-d’une amende de 20 francs à 100 francs.
+d’une amende de 50 à 200 francs.
 2 L’amende est prononcée par le préfet conformément au code de
 procédure pénale.
 Art. 11
@@ -169,7 +169,6 @@ Bateaux de sauvetage appartenant à des sociétés de
 sauvetage reconnues
 
 635.4.2
-
 60.50
 
 109.–
