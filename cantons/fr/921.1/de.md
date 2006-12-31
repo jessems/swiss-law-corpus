@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.1"
 title: "Gesetz über den Wald und den Schutz vor Naturereignissen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/26730/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/26732/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5816"
 format: "pdf"
 ---
@@ -77,8 +77,11 @@ des Privatrechts gehören.
 Vollzugsbehörden und Forstorganisation
 A. Behörden
 Art. 5
+
 Staatsrat
+
 1 Der Staatsrat übt die Oberaufsicht über die in diesem Gesetz geregelten
+
 Bereiche aus.
 
 2
@@ -93,6 +96,7 @@ Wald und Schutz vor Naturereignissen – G
 Er trifft alle zweckdienlichen Massnahmen zur Gewährleistung der
 interkantonalen Zusammenarbeit, insbesondere durch den Abschluss von
 Vereinbarungen.
+
 Art. 6
 Direktion und Amt
 1 Die Direktion, die für den Wald und die Schutzmassnahmen gegen
@@ -303,8 +307,11 @@ die Raumplanung kann nur mit der Zustimmung des Amtes erteilt werden.
 2 Die Bestimmungen des kantonalen Raumplanungs- und Baugesetzes und
 Artikel 31 dieses Gesetzes bleiben vorbehalten.
 Art. 26
+
 Waldabstand
+
 1 Die Errichtung von nichtforstlichen Bauten und Anlagen sowie ständige
+
 oder vorübergehende Ablagerungen im Abstand von weniger als 20 m vom
 Waldrand sind verboten.
 2 Die für die Baubewilligung zuständige Behörde kann Ausnahmen
@@ -413,8 +420,11 @@ Bachverbau.
 2 Bei Naturereignissen streckt der Staat die für erste Sofortmassnahmen
 erforderlichen finanziellen Mittel vor.
 Art. 37
+
 Vorbeugende Massnahmen
+
 1 Der Staat legt die Politik zur Bekämpfung der Naturgefahren fest. Er
+
 gewährleistet die Koordination der einschlägigen Massnahmen. Er verfügt
 zu diesem Zweck über die Naturgefahrenkommission.
 2 Das Amt beteiligt sich am Vollzug dieser Massnahmen. Es erstellt und
@@ -459,13 +469,15 @@ Art. 40
 Das Amt überwacht die öffentlichen Wälder in technischer Hinsicht.
 Art. 41
 Besondere Vorschriften
-1 Wo die Schutzfunktion es erfordert, kann der Staatsrat besondere
+Wo die Schutzfunktion es erfordert, kann der Staatsrat besondere
 Bewirtschaftungsvorschriften erlassen, namentlich um eine minimale
 Pflege sicherzustellen.
 2 Er kann Zeiten und Zonen festlegen, in denen die Holznutzung verboten
 ist.
 3 Er kann zudem Ausnahmen vom Kahlschlagverbot vorsehen, um
 besondere waldbauliche Arbeiten zu ermöglichen.
+1
+
 Art. 42
 Waldreservate
 1 Der Staat kann Waldreservate ausscheiden. Zu diesem Zweck arbeitet er
@@ -499,12 +511,14 @@ Bewirtschaftungseinheit über das notwendige qualifizierte Personal, so
 überträgt ihr das Amt diese Aufgabe. Der Staatsrat regelt die Einzelheiten.
 Art. 44
 Forstliches Vermehrungsgut
-1 Das Amt gewährleistet die Versorgung mit geeignetem forstlichem
+Das Amt gewährleistet die Versorgung mit geeignetem forstlichem
 Vermehrungsgut. Es kann zu diesem Zweck mit den öffentlichen und
 privaten Klenganstalten und Baumschulen zusammenarbeiten.
 2 Für die Gewinnung von forstlichem Vermehrungsgut, wie Samen,
 Wildlingen und Stecklingen, ist die Zustimmung der Waldeigentümerin
 oder des Waldeigentümers und eine Bewilligung des Amtes erforderlich.
+1
+
 Art. 45
 Veräusserung und Teilung von Wald
 1 Das Amt kann die Veräusserung von öffentlichem Wald und die Teilung
@@ -585,10 +599,14 @@ regionalen Waldentwicklungsplans und unterbreitet ihn, sofern wesentliche
 Änderungen vorgenommen wurden, den Gemeinderäten, die zuhanden des
 Staatsrates Stellung nehmen.
 Art. 51
+
 d) Genehmigung und Wirkung
+
 1 Der Staatsrat genehmigt den regionalen Waldentwicklungsplan.
 2 Der Waldentwicklungsplan ist für die Kantons- und Gemeindebehörden
+
 verbindlich.
+
 Art. 52
 e) Änderung
 Der regionale Waldentwicklungsplan wird angepasst, sobald es die
@@ -600,9 +618,8 @@ a) Zweck und Inhalt
 1 Der Betriebsplan hat zum Zweck, die Handlungsmöglichkeiten und den
 Handlungsspielraum des Forstbetriebs zu definieren und dessen Führung
 zu gewährleisten.
-2 Er legt die Bewirtschaftungsziele, die Massnahmen und die erforderlichen
-Kontrollkriterien fest.
-
+2 Er legt die Bewirtschaftungsziele, die Massnahmen und die
+erforderlichen Kontrollkriterien fest.
 Art. 54
 b) Erstellung
 1 Für alle öffentlichen Wälder wird ein Betriebsplan erstellt. Der Staatsrat
@@ -676,13 +693,12 @@ Forstwartinnen und Forstwarte sowie für die Fort- und Weiterbildung des
 Forstpersonals.
 2 Der Staat organisiert Grundkurse für die ungelernten Waldarbeiterinnen
 und Waldarbeiter, die Landwirtinnen und Landwirte und die übrigen
-interessierten Waldeigentümerinnen und -eigentümer. Die Kurse behandeln
-insbesondere Fragen der Arbeitssicherheit.
+interessierten Waldeigentümerinnen und -eigentümer. Die Kurse
+behandeln insbesondere Fragen der Arbeitssicherheit.
 3 Er kann zu diesem Zweck Vereinbarungen mit anderen Kantonen oder
 mit öffentlichen und privaten Institutionen abschliessen.
 4 Der Staatsrat kann die Kurse für obligatorisch erklären.
-5 Eine Kursgebühr
-wird gemäss den im Ausführungsreglement
+5 Eine Kursgebühr wird gemäss den im Ausführungsreglement
 festgesetzten Modalitäten erhoben.
 Art. 62
 Beratung und Information
@@ -737,6 +753,7 @@ forstlicher
 Infrastrukturanlagen;
 e) für die Umlegung von Waldparzellen;
 f) für die Signalisation von Waldstrassen.
+
 Art. 65
 b) Bedingungen
 1 Der Staat kann seine finanziellen Leistungen davon abhängig machen,
@@ -766,8 +783,11 @@ an Empfängerinnen und Empfänger ausgerichtet werden, die sich an
 Selbsthilfemassnahmen der Wald- und Holzwirtschaft beteiligen oder eine
 analytische Buchhaltung führen.
 Art. 66
+
 c) Arten und Kriterien
+
 1 Der Beitrag wird grundsätzlich in der Form einer Pauschale oder global
+
 ausgerichtet.
 2 Der Staatsrat setzt die Kriterien für die Berechnung des Beitrags fest und
 berücksichtigt dabei die folgenden Kriterien:
@@ -776,8 +796,11 @@ b) die besonderen Schwierigkeiten bei der Ausführung der Massnahmen;
 c) die Finanzkraft der Beitragsempfängerinnen und -empfänger;
 d) das öffentliche Interesse einer Massnahme.
 Art. 67
+
 d) Kontrolle der Ausführung
+
 1 Die zuständige Behörde sorgt dafür, dass die Massnahmen, an die sie
+
 Beiträge leistet, wirtschaftlich, fachkundig, umweltschonend und
 entsprechend den Beitragsbedingungen ausgeführt werden.
 2 Wird die Massnahme nicht oder mangelhaft ausgeführt, so kann sie den
@@ -819,13 +842,15 @@ Geltungsdauer geändert werden, wenn ausserordentliche Umstände dies
 erfordern.
 Art. 72
 b) Berichte und Kontrolle
-1 Die Direktion unterbreitet dem Staatsrat zuhanden des Grossen Rates
+Direktion unterbreitet dem Staatsrat zuhanden des Grossen Rates
 einen Bericht über die Ausführung des Leistungsauftrags, und zwar:
 a) jährlich im Rechenschaftsbericht des Staatsrates;
 b) am Ende des Auftrags in einem Bericht über die entsprechende
 Zeitspanne.
 2 Die Direktion kontrolliert die Erfüllung des Auftrags und informiert den
 Staatsrat regelmässig.
+1 Die
+
 Art. 73
 Budgetrahmen
 1 Für die im Auftrag festgesetzten Leistungen kann dem Amt ein Beitrag in
@@ -884,8 +909,8 @@ Wald und Schutz vor Naturereignissen – G
 Strafbestimmungen
 Art. 77
 Übertretungen des kantonalen Rechts
-1 Mit einer Busse von bis zu 20 000 Franken und, in schweren Fällen, mit
-Haft wird bestraft, wer vorsätzlich gegen:
+1 Mit einer Busse bis zu 20 000 Franken und in schweren Fällen bis zu
+50 000 Franken wird bestraft, wer vorsätzlich oder fahrlässig gegen:
 a) die Bestimmungen der Artikel 26, 27 Abs. 2, 28 Abs. 1, 30, 32 Abs. 1,
 33 Abs. 1, 44 Abs. 2 und 58 Abs. 3 dieses Gesetzes verstösst;
 b) die Vollzugsbestimmungen verstösst.
@@ -895,10 +920,8 @@ Bundesgesetzes, so sind nur diese anwendbar.
 eines Waldes mit einer wichtigen Schutzfunktion oder eines wertvollen
 Lebensraums.
 4 Versuch und Gehilfenschaft sind strafbar.
-5 Hat die Täterin oder der Täter fahrlässig gehandelt, so ist die Strafe
-Busse.
-Art. 78
-Verfahren
+5…
+Art. 78 Verfahren
 1 Die im Recht des Bundes und des Kantons vorgesehenen Straftaten
 werden gemäss der Strafprozessordnung verfolgt.
 2 Auf Verlangen der Richterin oder des Richters nimmt das Amt Stellung.
@@ -917,15 +940,17 @@ Art. 80
 1 Wird die Übertretung des kantonalen Rechts im Geschäftsbetrieb einer
 juristischen Person, einer Personengesellschaft oder einer Einzelfirma oder
 im Betrieb einer Körperschaft oder Anstalt des öffentlichen Rechts
+begangen, so sind die Strafbestimmungen auf diejenige natürliche Person
+anwendbar, die in ihrem Namen gehandelt hat oder hätte handeln müssen.
 21
 
 Wald und Schutz vor Naturereignissen – G
 
 921.1
 
-begangen, so sind die Strafbestimmungen auf diejenige natürliche Person
-anwendbar, die in ihrem Namen gehandelt hat oder hätte handeln müssen.
-2 Die juristische Person, die Gesellschaft, die Körperschaft oder die
+2
+
+Die juristische Person, die Gesellschaft, die Körperschaft oder die
 öffentlich-rechtliche Anstalt und die Eigentümerin oder der Eigentümer
 des Unternehmens haften solidarisch für die Busse und die Kosten, sofern
 sie nicht nachweisen, dass sie alle zweckdienlichen Massnahmen ergriffen
@@ -966,6 +991,7 @@ Art. 84
 Aufhebung bisherigen Rechts
 Das Forstgesetzbuch des Kantons Freiburg vom 5. Mai 1954 (SGF 921.1)
 wird aufgehoben.
+
 22
 
 Wald und Schutz vor Naturereignissen – G
@@ -994,8 +1020,8 @@ wie folgt geändert:
 ...
 Art. 88
 d) Gesetz über die Gemeindesteuern
-Das Gesetz vom 10. Mai 1963 über die Gemeindesteuern (SGF 632.1) wird
-wie folgt geändert:
+Das Gesetz vom 10. Mai 1963 über die Gemeindesteuern (SGF 632.1)
+wird wie folgt geändert:
 ...
 Art. 89
 e) Raumplanungs- und Baugesetz

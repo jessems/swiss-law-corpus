@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.1"
 title: "Gesetz über den Wald und den Schutz vor Naturereignissen"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/26730/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/26732/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5816"
 format: "pdf"
 ---
@@ -58,7 +58,7 @@ catastrophe naturelle au sens de la législation fédérale sur les forêts.
 Art. 3
 Définition de la forêt
 Un boisement est reconnu comme forêt s’il s’étend sur une surface de
-800 m2, sur une largueur d’au moins 12 mètres et, pour les surfaces
+800 m2, sur une largeur d’au moins 12 mètres et, pour les surfaces
 conquises par la forêt, si le peuplement a au moins vingt ans d’âge ; une
 lisière d’une largeur de 2 mètres est prise en compte.
 Art. 4
@@ -395,11 +395,8 @@ dans les bassins versants et à l’endiguement forestier des torrents.
 2 En cas de catastrophe naturelle, l’Etat avance les moyens financiers
 nécessaires aux secours de première urgence.
 Art. 37
-
 Mesures de prévention
-
 1 L’Etat définit la politique de lutte contre les dangers naturels. Il assure la
-
 coordination des mesures destinées à cette fin. Il dispose à cet effet de la
 Commission des dangers naturels.
 
@@ -417,8 +414,11 @@ des dangers par unité géographique, notamment par bassin versant.
 les principes et les mesures passives de prévention et de protection contre
 les dangers naturels à mettre en œuvre au niveau de l’aménagement local.
 Art. 38
+
 Tâches des communes
+
 1 Dans l’aménagement de leur territoire et lors de l’exécution des activités
+
 liées au terrain, les communes tiennent compte des bases existant en
 matière de dangers naturels, en particulier des cartes des dangers. Elles
 associent à leurs travaux les organes et services cantonaux compétents. Le
@@ -432,16 +432,11 @@ Entretien et exploitation des forêts
 SECTION 1
 Gestion des forêts
 Art. 39
-
 Forêts privées
-
 1 La gestion des forêts privées incombe aux propriétaires.
-2 L’Etat
-
-surveille la gestion des forêts privées. Il veille notamment au
+2 L’Etat surveille la gestion des forêts privées. Il veille notamment au
 respect des fonctions de la forêt et dispense son aide aux propriétaires
 conformément à la présente loi.
-
 Art. 40
 Forêts publiques
 Le Service est chargé de la gestion technique des forêts publiques.
@@ -593,8 +588,8 @@ a) Buts et contenu
 1 Le plan de gestion forestière a pour buts de définir les possibilités
 d’action de l’unité de gestion forestière et ses marges de manœuvre ainsi
 que d’en assurer la conduite.
-2 Il détermine les objectifs de gestion, les mesures et les critères de contrôle
-nécessaires.
+2 Il détermine les objectifs de gestion, les mesures et les critères de
+contrôle nécessaires.
 13
 
 Forêts et protection contre les catastrophes naturelles – L
@@ -855,7 +850,8 @@ Dispositions pénales
 Art. 77
 Contraventions cantonales
 1 Est passible d’une amende de 20 000 francs au plus et, dans les cas
-graves, des arrêts la personne qui intentionnellement aura enfreint :
+graves, de 50 000 francs au plus la personne qui aura enfreint
+intentionnellement ou par négligence :
 a) les dispositions des articles 26, 27 al. 2, 28 al. 1, 30, 32 al. 1, 33 al. 1,
 44 al. 2 et 58 al. 3 de la présente loi ;
 b) les dispositions énumérées par la réglementation d’exécution.
@@ -865,8 +861,7 @@ pénales de la loi fédérale, celles-ci sont seules applicables.
 protection importante ou à un biotope précieux est considérée, notamment,
 comme une circonstance aggravante.
 4 La tentative et la complicité sont punissables.
-5 Si le contrevenant ou la contrevenante a agi par négligence, il ou elle est
-passible de l’amende.
+5…
 Art. 78
 Procédure
 1 La poursuite et le jugement des infractions prévues par les droits fédéral
@@ -930,7 +925,6 @@ Art. 84
 Abrogation
 Le code forestier du 5 mai 1954 du canton de Fribourg (RSF 921.1) est
 abrogé.
-
 21
 
 Forêts et protection contre les catastrophes naturelles – L
@@ -958,8 +952,8 @@ comme il suit :
 ...
 Art. 88
 d) Loi sur les impôts communaux
-La loi du 10 mai 1963 sur les impôts communaux (RSF 632.1) est modifiée
-comme il suit :
+La loi du 10 mai 1963 sur les impôts communaux (RSF 632.1) est
+modifiée comme il suit :
 ...
 Art. 89
 e) Loi sur l’aménagement du territoire et les constructions
