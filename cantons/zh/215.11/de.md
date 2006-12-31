@@ -1,155 +1,211 @@
 ---
 jurisdiction: "ZH"
 number: "215.11"
-title: "Verordnung über die Fähigkeitsprüfung für den Rechtsanwaltsberuf"
+title: "Verordnung des Obergerichts über die Fähigkeitsprüfung für den Anwaltsberuf"
 lang: "de"
-version: "1996-04-01"
-source: "https://zh.odat.ch/cc/215.11-014.html"
+version: "2007-01-01"
+source: "https://zh.odat.ch/cc/215.11-055.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22357"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über die Fähigkeitsprüfung für den Rechtsanwaltsberuf
+Verordnung des Obergerichts über die Fähigkeitsprüfung für den Anwaltsberuf
 
-(vom 26. Juni 1974)[^1]
+(vom 21. Juni 2006)[^1]
 
-Das Obergericht verordnet:
+Das Obergericht des Kantons Zürich,
 
-###### § 1
+gestützt auf § 48 lit. a und b des Anwaltsgesetzes[^2],
 
-Zur Abnahme der im Gesetz über den Rechtsanwaltsberuf[^2] vorgesehenen Rechtsanwaltsprüfung wählt das Obergericht eine Prüfungskommission.
+verordnet:
 
-###### § 2
+# A. Allgemeines
 
-Die Kommission besteht aus neun Mitgliedern und der erforderlichen Zahl von Ersatzleuten. Sie wird für die Abnahme der einzelnen Prüfungen in der Regel mit fünf Mitgliedern besetzt, ist indessen bereits mit drei Mitgliedern beschlussfähig.
+###### § 1 Gegenstand
 
-###### § 3
+Diese Verordnung regelt Inhalt und Durchführung der Anwaltsprüfung, die Abnahme der Eignungsprüfung gemäss Art. 31 des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte vom 23. Juni 2000 (BGFA)[^3] und die Führung des Gesprächs zur Prüfung der beruflichen Fähigkeiten gemäss Art. 32 BGFA[^3].
 
-Als Mitglieder oder Ersatzleute der Prüfungskommission sind wählbar:
+###### § 2 Zusammensetzung der Prüfungskommission
 
-- Mitglieder des Obergerichtes und des Verwaltungsgerichtes;
-- Rechtslehrer an schweizerischen Hochschulen;
-- praktizierende Rechtsanwälte. In der Kommission sollen alle drei Berufsgruppen vertreten sein. Die Amtsdauer beträgt sechs Jahre. Die Mitglieder und Ersatzleute können der Prüfungskommission bis zur Erreichung der für Ersatzleute des Obergerichtes massgebenden Altersgrenze angehören.
+Das Obergericht wählt die Prüfungskommission für seine Amtsdauer von sechs Jahren, und es bezeichnet eines seiner Mitglieder als Präsidentin oder als Präsidenten. Wählbar sind die Mitglieder der zürcherischen Gerichte oder des Bundesgerichts, Rechtslehrerinnen und Rechtslehrer an schweizerischen Universitäten sowie Anwältinnen und Anwälte mit Geschäftsadresse im Kanton, die in einem kantonalen Anwaltsregister oder im Anwaltsverzeichnis eingetragen sind.
 
-###### § 4
+###### § 3 Entscheide der Prüfungskommission
 
-Das Obergericht wählt eines seiner Mitglieder zum Präsidenten der Prüfungskommission. Dieser nimmt die Anmeldungen entgegen, setzt die Prüfungstermine fest und bezeichnet die Examinatoren für die einzelnen schriftlichen und mündlichen Prüfungen.
+<sup>1</sup> Die Entscheide der Kommission ergehen in kollegialer Kompetenz, soweit nicht die präsidiale Zuständigkeit gegeben ist.
 
-###### § 5
+<sup>2</sup> Für die Abnahme der schriftlichen Prüfungen wird die Kommission in der Regel mit fünf und für die Abnahme der mündlichen Prüfungen mit vier oder fünf Mitgliedern besetzt. Sie ist indes bei mündlichen Prüfungen mit drei Mitgliedern beschlussfähig.
 
-Die Zulassung zur Prüfung setzt voraus:
+<sup>3</sup> In den mündlichen Prüfungen führt in der Regel der Präsident oder die Präsidentin der Kommission oder ein der Kommission angehörendes Mitglied des Obergerichts den Vorsitz.
 
-- a) [^3]
-- b) Handlungsfähigkeit;
-- c) guten Leumund;
-- d) Wohnsitz oder anrechenbare Berufstätigkeit im Kanton Zürich im Zeitpunkt der Anmeldung und mindestens während eines Jahres vorher;
-- e) eidgenössische oder kantonale Maturität eines zum Rechtsstudium an der Universität Zürich berechtigenden Typus;
-- f) abgeschlossenes juristisches Studium, zur Hauptsache an schweizerischen Hochschulen;
-- g) praktische Tätigkeit während mindestens eines Jahres nach Studienabschluss bei einem zürcherischen Gericht als Richter, Gerichtsschreiber, Sekretär, Substitut oder Auditor oder als Substitut bei einem zürcherischen Rechtsanwalt. Bei der Berechnung der Jahresfrist sind Abwesenheiten, insbesondere solche wegen Krankheit, Unfalls, Militärdienstes oder Ferien, abzuziehen.
+<sup>4</sup> Die Prüfungsentscheide ergehen nach mündlicher, nicht öffentlicher Beratung in offener Abstimmung. Die Mitglieder sind zur Stimmabgabe verpflichtet. Bei Stimmengleichheit gilt das für den Bewerber oder die Bewerberin günstigere Ergebnis.
 
-###### § 6
+<sup>5</sup> Bei Einstimmigkeit können Beschlüsse auf dem Zirkularweg gefasst werden.
 
-Die Erfüllung der Zulassungsbedingungen ist durch Zeugnisse der Wohngemeinde, durch Prüfungs- und Arbeitsbescheinigungen nachzuweisen. Ferner sind mit der Anmeldung eine Lebensbeschreibung sowie eine Erklärung im Sinne von § 4 des Gesetzes über den Rechtsanwaltsberuf[^2] einzureichen.
+###### § 4 Präsidiale Kompetenzen
 
-###### § 7
+<sup>1</sup> Die Präsidentin oder der Präsident leitet die Geschäfte.
 
-Die Verwaltungskommission des Obergerichtes kann ferner nach Anhörung der Aufsichtskommission über die Rechtsanwälte zur Prüfung zulassen:
+<sup>2</sup> Sie oder er
 
-- a) Bewerber, welche die Anforderungen von § 5 lit. d nicht erfüllen, sofern auf andere Weise eine enge Verbundenheit mit dem Kanton Zürich und durch praktische Tätigkeit erworbene Vertrautheit mit dem kantonalen Recht dargetan werden;
-- b) Bewerber ohne schweizerische Maturität, die sich über eine sonstwie erworbene gute Allgemeinbildung ausweisen;
-- c) Bewerber mit nicht abgeschlossenem, jedoch gleichwohl ausreichendem juristischem Studium. Ferner kann die Verwaltungskommission juristische Tätigkeit in einer in § 5 lit. g nicht erwähnten Stellung ganz oder teilweise an das Praxisjahr anrechnen, jedoch höchstens bis zur Dauer von sechs Monaten.
+- a. entscheidet über die Zulassung zur ordentlichen Anwaltsprüfung sowie zur Eignungsprüfung nach Art. 31 BGFA[^3] und zum Gespräch zur Prüfung der beruflichen Fähigkeiten nach Art. 32 BGFA[^3],
+- b. unterbreitet Anträge auf Nichtzulassung der Kommission zum Entscheid,
+- c. vertritt die Prüfungskommission nach aussen,
+- d. entscheidet über die Anrechnung juristischer Tätigkeit ausserhalb der Rechtspflege an das Praktikum,
+- e. erstellt die Abrechnungen über die ordentlichen Entschädigungen der Kommissionsmitglieder für die Abnahme und Mitbeurteilung der Prüfungen.
 
-###### § 8
+<sup>3</sup> Gegen Entscheide der Präsidentin oder des Präsidenten kann Einsprache an die Kommission erhoben werden.
 
-Gesuchen im Sinne von § 5 des Gesetzes über den Rechtsanwaltsberuf[^2] sind hinsichtlich der Person, für welche um das Recht zur Prozessführung nachgesucht wird, die Ausweise gemäss § 5 lit. a•f sowie die Bescheinigung über ein Gerichts- oder Anwaltspraktikum von mindestens sechs Monaten beizulegen.
+# B. Anwaltsprüfung
 
-Die Erlaubnis wird von der Verwaltungskommission auf die Dauer eines Jahres erteilt. Sie kann erstreckt werden, jedoch in der Regel nicht länger als auf ein weiteres Jahr.
+###### § 5 Zulassung
 
-###### § 9
+Zur Prüfung wird zugelassen, wer
 
-Der Präsident der Prüfungskommission verfügt die Zulassung zur Prüfung, sofern alle Voraussetzungen gemäss § 5 dieser Verordnung erfüllt sind. Ist eine Bewilligung im Sinne von § 7 erforderlich oder hält er die Voraussetzungen zur Zulassung nicht für erfüllt, so überweist er die Akten mit seinem Antrag der Verwaltungskommission zum Entscheid.
+- a. über ein juristisches Studium verfügt, das mit einem Doktorat, Lizenziat oder Master einer schweizerischen Hochschule abgeschlossen wurde (Art. 7 Abs. 1 lit. a BGFA[^3] und § 3 lit. a Anwaltsgesetz[^2]), oder
+- b. über ein gleichwertiges Hochschuldiplom eines Staates verfügt, mit dem die Schweiz die gegenseitige Anerkennung vereinbart hat (Art. 7 Abs. 1 lit. a BGFA[^3] und § 3 lit. a Anwaltsgesetz[^2]), oder
+- c. über eine Ausnahmebewilligung im Sinne von § 3 Abs. 2 lit. a des Anwaltsgesetzes[^2] verfügt und
+- d. handlungsfähig ist (Art. 8 Abs. 1 lit. a BGFA[^3] und § 3 Abs. 1 lit. a Anwaltsgesetz[^2]),
+- e. keine strafrechtliche Verurteilung aufweist wegen Handlungen, die mit dem Anwaltsberuf nicht vereinbar sind und deren Eintrag nicht gelöscht ist (Art. 8 Abs. 1 lit. b BGFA[^3] und § 3 Abs. 1 lit. a Anwaltsgesetz[^2]),
+- f. keine Verlustscheine aufweist (Art. 8 Abs. 1 lit. c BGFA[^3] und § 3 Abs. 1 lit. a Anwaltsgesetz[^2]),
+- g. sich im Zeitpunkt der Anmeldung über ein juristisches Praktikum in der zürcherischen Rechtspflege von mindestens zwölf Nettomonaten ausweist (Art. 7 Abs. 1 lit. b BGFA[^3] und § 3 Abs. 1 lit. b Anwaltsgesetz[^2]),
+- h. Wohnsitz im Kanton Zürich oder anrechenbare Berufstätigkeit im Kanton Zürich im Zeitpunkt der Anmeldung und mindestens während eines Jahres vorher hat.
 
-###### § 10
+###### § 6 Teilweiser Erlass der Anwaltsprüfung
 
-Werden nach der Zulassung Tatsachen bekannt, welche die Ehrenhaftigkeit oder die Zutrauenswürdigkeit des Bewerbers in Frage stellen, so entscheidet die Verwaltungskommission nach Anhörung der Aufsichtskommission über die Rechtsanwälte darüber, ob die Prüfung fortgesetzt werden dürfe oder die Zulassung zu widerrufen sei.
+Die Verwaltungskommission des Obergerichts kann Bewerberinnen und Bewerbern, die sich über eine langjährige erfolgreiche Berufstätigkeit bei zürcherischen Gerichten oder in der Verwaltung ausweisen, einen Teil der Anwaltsprüfung erlassen.
 
-###### § 11
+###### § 7 Anforderungen an das Praktikum
 
-Die Prüfung soll ergeben, ob der Bewerber die zur Berufsausübung erforderlichen Kenntnisse und Fähigkeiten besitze. Sie erstreckt sich auf folgende Gebiete des Bundesrechts und des zürcherischen Rechts:
+<sup>1</sup> Als anrechenbares Praktikum gilt namentlich die Tätigkeit bei einem zürcherischen Gericht, bei einer Anwältin oder einem Anwalt, die oder der im Bereich des Anwaltsmonopols tätig sein darf und mit Geschäftsadresse im Kanton Zürich im Anwaltsregister oder im Anwaltsverzeichnis eingetragen ist, bei der Oberstaatsanwaltschaft oder Staatsanwaltschaft.
 
-- Staats- und Verwaltungsrecht;
-- Obligationenrecht;
-- übriges Zivilrecht (einschliesslich internationales Privatrecht);
-- Zivilprozessrecht (einschliesslich Anwaltsrecht);
-- Schuldbetreibungs- und Konkursrecht;
-- Straf- und Strafprozessrecht. Sie besteht aus einem schriftlichen und einem mündlichen Teil.
+<sup>2</sup> Bei Nachweis einer der Rechtspflege entsprechenden Tätigkeit in der zürcherischen Verwaltung kann eine teilweise Anrechnung an das Praktikum erfolgen, jedoch höchstens im Umfang von sechs Monaten.
 
-###### § 12
+###### § 8 Nachweis der Zulassungsvoraussetzungen
 
-Die einzelnen Teilprüfungen werden von der Kommission als bestanden oder als nicht bestanden erklärt. Noten oder Qualifikationen werden nicht erteilt. Vorbehalten bleiben die §§ 16 und 17.
+Die Erfüllung der Zulassungsvoraussetzungen ist durch Prüfungs- und Arbeitsbescheinigungen und durch amtliche Zeugnisse zu erbringen. Ferner ist der Anmeldung eine Lebensbeschreibung beizulegen sowie die Erklärung abzugeben, dass Behörden und Privatpersonen gegenüber der Prüfungskommission von der Pflicht zur Wahrung des Amts- oder Berufsgeheimnisses entbunden werden und dass die Zulassungsbehörde zum Beizug von Akten zur Person berechtigt ist, soweit dies zur Prüfung der Zulassungsvoraussetzungen erforderlich ist.
 
-###### § 13
+###### § 9 Widerruf der Zulassung
 
-In der schriftlichen Prüfung sind ein oder mehrere Rechtsfälle aus den in § 11 genannten Gebieten zu bearbeiten. Den Bewerbern werden die erforderlichen Gesetzestexte zur Verfügung gestellt.
+Entfallen nach der Zulassung zur Prüfung die Voraussetzungen nach § 5 lit. d, e oder f dieser Verordnung oder werden anderweitige Tatsachen bekannt, welche die Zutrauenswürdigkeit des Bewerbers oder der Bewerberin widerlegen, so wird die Zulassung zur Prüfung widerrufen.
 
-Die Prüfung wird in Klausur abgelegt. Ihre Dauer darf zehn Stunden nicht übersteigen.
+###### § 10 Ziel, Ausgestaltung und Fächer der Prüfung
 
-###### § 14
+<sup>1</sup> Die Prüfung besteht aus einem schriftlichen und einem mündlichen Teil.
 
-Besteht ein Bewerber die schriftliche Prüfung nicht, so kann er sich innert sechs Monaten, von der schriftlichen Mitteilung des Ergebnisses an gerechnet, einer zweiten Klausurprüfung unterziehen. Fällt auch diese ungenügend aus, so kann er nach einer Wartefrist von mindestens sechs und höchstens zwölf Monaten eine dritte Prüfung ablegen. Befriedigt auch die dritte Arbeit nicht, so weist die Prüfungskommission den Bewerber ab.
+<sup>2</sup> Sie soll ergeben, ob die Bewerberin oder der Bewerber die zur Berufsausübung erforderlichen Kenntnisse und Fähigkeiten besitzt.
 
-###### § 15
+<sup>3</sup> Prüfungsfächer sind:
 
-Die mündliche Prüfung ist in der Regel innert sechs Monaten, von der Mitteilung des Resultates der schriftlichen Prüfung an gerechnet, abzulegen. Es dürfen nicht mehr als zwei Bewerber gemeinsam geprüft werden.
+- a. Staats- und Verwaltungsrecht,
+- b. Obligationenrecht,
+- c. übriges Zivilrecht (einschliesslich internationales Privatrecht),
+- d. Zivilprozessrecht,
+- e. Schuldbetreibungs- und Konkursrecht,
+- f. Anwaltsrecht,
+- g. Strafrecht,
+- h. Strafprozessrecht.
 
-###### § 16
+<sup>4</sup> Die Kommission kann über den Prüfungsstoff innerhalb der einzelnen Fächer Merkblätter erlassen.
 
-Bewerber, die innert fünf Jahren vor der Anmeldung zur Anwaltsprüfung an einer schweizerischen Hochschule das juristische Doktor- oder Lizentiatsexamen mit der Note «sehr gut» bestanden haben, sind von der mündlichen Prüfung in den Fächern Obligationenrecht, übriges Zivilrecht und materielles Strafrecht befreit, sofern auch die Klausurarbeit sehr gut ausfällt.
+###### § 11 Schriftliche Prüfung
 
-###### § 17
+<sup>1</sup> In der schriftlichen Prüfung sind ein oder mehrere Rechtsfälle aus den in § 10 genannten Fächern, ausgenommen Staats- und Verwaltungsrecht sowie Straf- und Strafprozessrecht, zu bearbeiten. Sie wird in Klausur abgelegt. Ihre Dauer darf zehn Stunden nicht übersteigen. Sie wird mit den Qualifikationen «sehr gut», «gut bis sehr gut», «gut», «genügend bis gut», «genügend» oder «ungenügend» bewertet.
 
-Fällt die mündliche Prüfung ungenügend aus, so bestimmt die Prüfungskommission auf Grund des Gesamtergebnisses der schriftlichen und mündlichen Prüfung, ob die mündliche im ganzen Umfange oder in einzelnen Fächern zu wiederholen sei. Wird Teilwiederholung angeordnet, so sind die Leistungen des Bewerbers in den einzelnen Fächern zu bewerten, und es sind die Qualifikationen (sehr gut, gut, genügend oder ungenügend) zu protokollieren.
+<sup>2</sup> Der Entscheid über das Ergebnis der schriftlichen Prüfung soll in der Regel innerhalb von zwei Monaten eröffnet werden.
 
-Die Wiederholung findet in der Regel frühestens drei und höchstens neun Monate nach der ersten Prüfung statt. Fällt das Gesamtergebnis unter Mitberücksichtigung der früher bestandenen Teilprüfungen wiederum ungenügend aus, so weist die Prüfungskommission den Bewerber ab.
+###### § 12 Wiederholung der schriftlichen Prüfung
 
-###### § 18
+Wird die schriftliche Prüfung nicht bestanden, so kann sie innerhalb von sechs Monaten ab schriftlicher Mitteilung des Ergebnisses wiederholt werden. Genügt auch diese Arbeit nicht, so kann nach einer Wartefrist von mindestens sechs und höchstens zwölf Monaten eine dritte Prüfung abgelegt werden. Fällt auch diese ungenügend aus, so weist die Kommission die Bewerberin oder den Bewerber ab.
 
-Abgewiesene Bewerber können sich frühestens zwei Jahre nach der letzten Teilprüfung zu einer neuen Prüfung anmelden. Sie haben die ganze Prüfung zu bestehen.
+###### § 13 Mündliche Prüfung
 
-Die Wartefrist gilt auch für Bewerber, die ihre Anmeldung nach Beginn der Prüfungen zurückziehen.
+<sup>1</sup> Die mündliche Prüfung ist in der Regel innerhalb von sechs Monaten ab schriftlicher Mitteilung des Resultates der schriftlichen Prüfung abzulegen. Sie dauert in der Regel drei Stunden. Es dürfen nicht mehr als zwei Bewerberinnen oder Bewerber gemeinsam geprüft werden.
 
-###### § 19
+<sup>2</sup> Die Anmeldung zur mündlichen Prüfung kann erst nach der schriftlichen Mitteilung eines positiven Ergebnisses der schriftlichen Prüfung erfolgen.
 
-Die Prüfungskommission erstattet der Verwaltungskommission Bericht über jede bestandene Prüfung und stellt Antrag auf Erteilung des Fähigkeitszeugnisses.
+###### § 14 Wiederholung der mündlichen Prüfung
 
-###### § 20
+<sup>1</sup> Fällt die mündliche Prüfung ungenügend aus, so bestimmt die Kommission auf Grund des Gesamtergebnisses der schriftlichen und mündlichen Prüfung, ob die mündliche Prüfung ganz oder in einzelnen Fächern zu wiederholen sei.
 
-Das Obergericht stellt das Fähigkeitszeugnis aus, das dem Rechtsanwalt vom Obergerichtspräsidenten übergeben wird. Der Obergerichtspräsident ermahnt dabei den Rechtsanwalt zu gewissenhafter Erfüllung seiner Berufspflichten.
+<sup>2</sup> Wird Teilwiederholung angeordnet, so sind die Leistungen in den einzelnen Fächern nach der Beurteilungsskala der schriftlichen Prüfungen zu bewerten, und es sind die Qualifikationen zu protokollieren.
 
-###### § 21
+<sup>3</sup> Die Wiederholung findet in der Regel frühestens drei und höchstens neun Monate nach der ersten Prüfung statt. Fällt das Gesamtergebnis unter Berücksichtigung der früher bestandenen Teilprüfungen wiederum ungenügend aus, so weist die Kommission die Bewerberin oder den Bewerber ab.
 
-Für ihre Tätigkeit erhalten der Präsident, die Mitglieder und die Ersatzleute der Prüfungskommission folgende Entschädigungen:
+###### § 15 Teilerlass im Fach Zivilrecht
 
-- a) für die Leitung einer schriftlichen Prüfung mit einem oder zwei Bewerbern: 1<sup>1</sup>⁄<sub>2</sub> Taggelder entsprechend den Taggeldern der Ersatzleute des Obergerichtes. Bei gleichzeitiger Prüfung von drei oder vier Bewerbern werden dem Prüfenden zwei Taggelder ausgerichtet;
-- b) für die Mitwirkung bei der Beurteilung schriftlicher Prüfungen: ein Viertel des Taggeldes bei einem oder zwei Bewerbern, ein halbes Taggeld bei drei oder vier Bewerbern;
-- c) für die Mitwirkung an einer mündlichen Prüfung: ein Taggeld, bei Prüfung in zwei Fächern 1 <sup>1</sup>⁄<sub>4</sub> Taggelder. Mitglieder, die an einer Prüfungssitzung teilnehmen, jedoch nicht selbst zu prüfen haben, erhalten die Hälfte des Taggeldes;
-- d) der Präsident der Prüfungskommission für die Geschäftsleitung, Antragstellung usw.: die Hälfte der einem Vizepräsidenten des Obergerichtes zustehenden Besoldungszulage und die Taggelder gemäss lit. a•c.
+Wer das juristische Doktor-, Lizenziats- oder Masterexamen an einer schweizerischen Hochschule mindestens mit der Note «sehr gut» bestanden hat, ist von der mündlichen Prüfung in den Fächern Obligationenrecht und übriges Zivilrecht befreit, sofern auch die erste Klausurarbeit sehr gut ausfällt.
 
-###### § 22
+###### § 16 Erteilung des Fähigkeitsausweises
 
-Für die gleichzeitige schriftliche Prüfung von mehr als vier Bewerbern und für andere grössere Bemühungen, die nicht unter § 21 lit. a•d fallen, kann die Verwaltungskommission von Fall zu Fall besondere Entschädigungen zusprechen.
+Die Verwaltungskommission des Obergerichts stellt das Fähigkeitszeugnis auf Antrag der Prüfungskommission aus. Es wird der Anwältin oder dem Anwalt von der Obergerichtspräsidentin oder vom Obergerichtspräsidenten übergeben. Sie oder er ermahnt dabei zu gewissenhafter Erfüllung der Berufspflichten.
 
-###### § 23
+###### § 17 Neuanmeldung zur Prüfung
 
-Die Staatsgebühr gemäss § 42 des Gesetzes über den Rechtsanwaltsberuf[^2] und die Kanzleikosten sind von den Bewerbern vorzuschiessen und zu bezahlen.
+<sup>1</sup> Wer nach § 12 oder § 14 abgewiesen worden ist, kann sich frühestens zwei Jahre nach der letzten Teilprüfung zu einer neuen vollständig abzulegenden Prüfung anmelden.
 
-Die Verwaltungskommission kann unbemittelten Bewerbern die Kosten ganz oder teilweise erlassen.
+<sup>2</sup> Die gleiche Wartefrist gilt auch, wenn die Anmeldung nach dem Beginn der Prüfung zurückgezogen wird.
 
-###### § 24
+# C. Eignungsprüfung
 
-Nach Genehmigung der Verordnung durch den Kantonsrat setzt die Verwaltungskommission des Obergerichtes den Zeitpunkt ihres Inkrafttretens fest. Die Verordnung über die Fähigkeitsprüfung für den Rechtsanwaltsberuf vom 8. Juli 1938 wird gleichzeitig aufgehoben.
+###### § 18 Zulassung
 
-[^1]: OS 46, 284 und GS II, 195.
-[^2]: 215.1.
-[^3]: Aufgehoben durch B vom 6. Dezember 1995 (OS 53, 337). In Kraft seit 1. April 1996.
+Zur Eignungsprüfung zugelassen werden Anwälte und Anwältinnen aus Mitgliedstaaten der EU oder der EFTA, wenn sie
+
+- a. ein mindestens dreijähriges Studium an einer Hochschule absolviert und gegebenenfalls die über das Studium hinaus erforderliche berufliche Ausbildung abgeschlossen haben (Art. 31 Abs. 1 lit. a BGFA[^3]),
+- b. zumindest sämtliche im Herkunftsstaat zum Erwerb eines zur Ausübung des Anwaltsberufes in einem Mitgliedstaat der EU bzw. der EFTA berechtigenden Diploms notwendigen Prüfungen und allfälligen weiteren Ausbildungsschritte bestanden haben.
+
+###### § 19 Nachweis der Zulassungsvoraussetzungen
+
+Das Zulassungsgesuch hat eine Lebensbeschreibung mit genauer Angabe der bisherigen juristischen Betätigungen zu enthalten. Die Diplome bzw. Prüfungs- und Ausbildungsbescheinigungen sowie Zeugnisse über die bisherige berufliche oder wissenschaftliche juristische Tätigkeit sind dem Zulassungsgesuch beizulegen.
+
+###### § 20 Prüfungsgebiete
+
+<sup>1</sup> Die Sachgebiete der Eignungsprüfung werden im Rahmen der Prüfungsfächer nach § 10 durch die Prüfungskommission mit Schwergewicht auf die Gebiete festgelegt, die sich wesentlich von den im Herkunftsland geprüften Fächern unterscheiden. In der Regel werden Staats- und Verwaltungsrecht, Zivil- und Strafprozessrecht, Schuldbetreibungs- und Konkursrecht sowie Anwaltsrecht geprüft.
+
+<sup>2</sup> Die Prüfungsfächer werden spätestens drei Monate vor der Abnahme der Prüfung bekannt gegeben.
+
+###### § 21 Prüfungsart
+
+<sup>1</sup> In der Regel wird mündlich geprüft. § 13 gilt sinngemäss. Es sind zwei Wiederholungen möglich.
+
+<sup>2</sup> Bei fremdsprachigen Bewerberinnen oder Bewerbern kann die Kommission eine schriftliche und eine mündliche Teilprüfung anordnen. Jede Teilprüfung kann zweimal wiederholt werden. Die §§ 11, 12, 13 und 14 gelten sinngemäss.
+
+###### § 22 Neuanmeldung zur Eignungsprüfung
+
+Für die Neuanmeldung nach Abweisung oder Rückzug der Anmeldung gilt § 17 sinngemäss.
+
+# D. Gespräch zur Prüfung der beruflichen Fähigkeiten
+
+###### § 23 Zulassungsvoraussetzungen
+
+Zum Gespräch zur Prüfung der beruflichen Fähigkeiten werden Angehörige von Mitgliedstaaten der EU oder der EFTA zugelassen, wenn sie
+
+- a. berechtigt sind, den Anwaltsberuf in ihrem Herkunftsstaat auszuüben und sie unter ihrer ursprünglichen Berufsbezeichnung seit mindestens drei Jahren in der öffentlichen Liste der Aufsichtskommission über die Rechtsanwälte des Kantons Zürich nach Art. 28 BGFA[^3] eingetragen sind (Art. 30 Abs. 1 lit. b BGFA[^3]),
+- b. seit der Eintragung mindestens während eines Jahres im schweizerischen Recht tätig gewesen sind und in der Schweiz praktiziert haben (Art. 30 Abs. 1 lit. b Ziff. 2 BGFA[^3]).
+
+###### § 24 Nachweis der Zulassungsvoraussetzungen
+
+Das Zulassungsgesuch hat nebst der Bescheinigung über die Eintragung in der öffentlichen Liste nach Art. 28 BGFA[^3], der Lebensbeschreibung nach § 19 eine detaillierte Übersicht über die in der Schweiz ausgeübte praktische juristische Tätigkeit im schweizerischen Recht zu enthalten.
+
+###### § 25 Themen
+
+Die Themen des Gesprächs werden im Rahmen des Prüfungsstoffes nach § 10 dieser Verordnung durch die Prüfungskommission in der Regel mit Schwergewicht in den Gebieten Staats- und Verwaltungsrecht, Zivil- und Strafprozessrecht sowie Schuldbetreibungs- und Konkursrecht festgelegt. Sie werden spätestens zwei Monate vor dem Gesprächstermin bekannt gegeben.
+
+###### § 26 Wiederholung
+
+Zeigt das Gespräch zur Prüfung der beruflichen Fähigkeiten ein unbefriedigendes Ergebnis, ordnet die Kommission die einmalige vollständige oder teilweise Wiederholung an.
+
+# E. Schluss- und Übergangsbestimmungen
+
+###### § 27 Inkrafttreten
+
+Die Verordnung tritt am 1. Januar 2007 in Kraft. Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Fähigkeitsprüfung für den Rechtsanwaltsberuf vom 26. Juni 1974 aufgehoben.
+
+###### § 28 Zulassungen nach bisherigem Recht
+
+Unter bisherigem Recht verfügte Zulassungen behalten ihre Gültigkeit.
+
+[^1]: OS 61, 340.
+[^2]: LS 215.1.
+[^3]: SR 935.61.
