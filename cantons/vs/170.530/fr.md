@@ -3,46 +3,56 @@ jurisdiction: "VS"
 number: "170.530"
 title: "Beschluss über die kantonalen Einsichtnahmestellen der eidgenössischen Gesetzessammlungen"
 lang: "fr"
-version: "1988-01-01"
-source: "https://www.lexfind.ch/tolv/93669/fr"
+version: "2007-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/170.530/versions/1595/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18619"
-format: "pdf"
+format: "lexwork"
 ---
 
 170.530
--1-
 
-Arrêté
-concernant les offices cantonaux de consultation
-des recueils officiels fédéraux
-du 16 septembre 1987
+Arrêté<br>concernant les offices cantonaux de consultation des recueils officiels fédéraux
+
+du 06.12.2006 (état 01.01.2007)
 
 Le Conseil d'Etat du canton du Valais
-vu l'article 12, alinéa, 1 de la loi fédérale sur le Recueil des lois et la Feuille
-fédérale du 21 mars 1986 (loi sur les publications officielles);
-vu l'article 12, alinéas 3 et 4, de l'ordonnance fédérale sur le Recueil des lois et
-la Feuille fédérale;
-vu la lettre de la Chancellerie fédérale du 24 août 1987 invitant les cantons à
-désigner les offices où pourront être consultés les recueils officiels fédéraux, à
-partir du 1er janvier 1988;
-vu l'article 53, chiffre 2, de la Constitution cantonale,
-sur la proposition de la présidence,
+
+vu les articles 16 et 18 de la loi fédérale sur les recueils du droit fédéral et la Feuille fédérale du 18 juin 2004 (Loi sur les publications officielles, LPubl);
+
+vu les articles 14, 29 et 38 de l'ordonnance fédérale sur les recueils du droit fédéral et la Feuille fédérale du 17 novembre 2004 (Ordonnance sur les publications officielles, OPubl);
+
+vu l'article 53 chiffre 2 de la Constitution cantonale,
+
+sur la proposition du Département de l'éducation, de la culture et du sport,
+
 arrête:
 
-Article premier
-Les offices cantonaux de consultation des recueils officiels fédéraux et de la
-Feuille fédérale sont:
-– la bibliothèque cantonale à Sion;
-– l'office de la bibliothèque cantonale à Saint-Maurice,
-– l'office de la bibliothèque cantonale à Brigue.
-Art. 2
-Le Recueil officiel des lois fédérales (RO), le Recueil systématique du droit
-fédéral (RS) et la Feuille fédérale (FF) peuvent être consultés en français et en
-allemand à la bibliothèque cantonale à Sion; en français à l'office de la bibliothèque cantonale à Saint-Maurice et en allemand à l'office de la bibliothèque
-cantonale à Brigue pendant les heures d'ouverture ordinaires.
-Art. 3
-Le présent arrêté sera publié dans le Bulletin officiel pour entrer en vigueur le
-1er janvier 1988.
-Ainsi arrêté en séance du Conseil d'Etat à Sion, le 16 septembre 1987.
-Le président du Conseil d'Etat: Hans Wyer
-Le chancelier d'Etat: Gaston Moulin
+###### Art. 1
+
+<sup>1</sup> L'Office cantonal de consultation des recueils du droit fédéral et de la Feuille fédérale est la Médiathèque Valais (Bibliothèque cantonale).
+
+###### Art. 2
+
+<sup>1</sup> Les versions imprimées du Recueil du droit fédéral (RO), du Recueil systématique du droit fédéral (RS) et de la Feuille fédérale (FF) peuvent être consultées gratuitement en français et en allemand au siège de la Médiathèque Valais (Bibliothèque cantonale) à Sion pendant les heures d'ouverture ordinaires.
+
+<sup>2</sup> Les versions électroniques en ligne du Recueil officiel du droit fédéral (RO), du Recueil systématique du droit fédéral (RS) et de la Feuille fédérale (FF) peuvent être consultées gratuitement dans les langues officielles de la Confédération au siège de la Médiathèque Valais (Bibliothèque cantonale) à Sion ainsi que dans ses sites de Brigue, Martigny et Saint-Maurice pendant les heures d'ouverture ordinaires.
+
+###### Art. 3
+
+<sup>1</sup> Le présent arrêté sera publié dans le Bulletin officiel pour entrer en vigueur le 1<sup>er</sup> janvier 2007.
+
+<sup>2</sup> Il abroge l'arrêté du 16 septembre 1987 sur le même objet.
+
+RCV BO/Abl. 51/2006
+
+# Tableau des modifications par date de décision
+
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 06.12.2006 | 01.01.2007 | Acte législatif | première version | BO/Abl. 51/2006 |
+
+# Tableau des modifications par disposition
+
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 06.12.2006 | 01.01.2007 | première version | BO/Abl. 51/2006 |
