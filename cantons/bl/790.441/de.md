@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.441"
 title: "Verordnung über das Naturschutzgebiet «Meistelberg-Bohlberg», Liesberg"
 lang: "de"
-version: "2000-10-01"
-source: "https://www.lexfind.ch/tolv/17207/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/222333/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3961"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ Verordnung
 über das Naturschutzgebiet «Meistelberg-Bohlberg»,
 Liesberg
 Vom 8. August 2000 (Stand 1. Januar 2007)
-
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991 1) betreffend den Natur- und Landschaftsschutz,
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 12 des Gesetzes vom 20. November 1991 1) betreffend den Natur- und Landschaftsschutz,
 beschliesst:
 § 1
 Schutzgebiet
@@ -53,10 +53,6 @@ Förderung von Magerwiesen an geeigneten Standorten als Lebensräume
 seltener Tier- und Pflanzenarten;
 f.
 Förderung von naturnahen, stufig aufgebauten Waldrändern;
-g.
-Erhaltung und Förderung naturnaher Fliessgewässer, Weiher, Tümpel
-und Quellfluren samt deren charakteristischen Lebensgemeinschaften;
-
 1) GS 31.59, SGS 790
 
 * Änderungstabellen am Schluss des Erlasses
@@ -67,11 +63,15 @@ GS 33.1313
 
 790.441
 
-h.
+g.
 
+Erhaltung und Förderung naturnaher Fliessgewässer, Weiher, Tümpel
+und Quellfluren samt deren charakteristischen Lebensgemeinschaften;
 Erhaltung und Förderung der Tier- und Pflanzenarten der Roten Listen,
 insbesondere der Pionierarten, des Schneeballblättrigen Ahorns sowie
 der Schlangen-Populationen.
+
+h.
 
 § 3
 Schutzmassnahmen
@@ -113,32 +113,33 @@ m. Veränderung der Wald-Offenland-Verteilung durch Aufforstungen, Neuanpflanzun
 soweit dies im Nutzungs- und Pflegeplan nicht vorgesehen ist.
 3
 Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Pflegeund Nutzungsplan und rechtskräftiger Abbaubewilligungen. Rodungsersatz ist
-innerhalb des Naturschutzgebietes in begrenztem Umfange möglich, sofern dadurch die Schutzziele nicht gefährdet werden und der Ersatz in Form von
+innerhalb des Naturschutzgebietes in begrenztem Umfange möglich, sofern
+dadurch die Schutzziele nicht gefährdet werden und der Ersatz in Form von
 Massnahmen zu Gunsten des Natur- und Landschaftsschutzes erfolgt.
-4
-Der Unterhalt bestehender Wald- und Maschinenwege bleibt gewährleistet.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1313
 
-3
-
 790.441
+
+3
+4
+
+Der Unterhalt bestehender Wald- und Maschinenwege bleibt gewährleistet.
 
 § 4
 Aufsicht, Pflege und Unterhalt
 1
 Die kantonale Naturschutzfachstelle sorgt in enger Zusammenarbeit mit dem
 Forstamt beider Basel und den Grundeigentümern für die Betreuung des Naturschutzgebietes gemäss §§ 17, 27 und 28 des Gesetzes vom 20.November
-19911) über den Natur- und Landschaftsschutz.
+19912) über den Natur- und Landschaftsschutz.
 2
 In gegenseitigem Einverständnis können Pflege und Aufsicht auch geeigneten Dritten übertragen werden. Im Waldareal erfolgt die Aufsicht durch den
 Forstdienst.
 3
 Der von der kantonalen Naturschutzfachstelle, dem Forstamt und den Eigentümern gemeinsam erarbeitete Pflege- und Nutzungsplan, das Schutzkonzept
-von 1995 sowie die rechtskräftigen Bewilligungen für den Steinabbau bilden die
-Grundlagen für Nutzung, Pflege und Unterhalt des geschützten Gebietes.
+von 1995 sowie die rechtskräftigen Bewilligungen für den Steinabbau bilden
+die Grundlagen für Nutzung, Pflege und Unterhalt des geschützten Gebietes.
 4
 Der Pflege- und Nutzungsplan ist nach 25 Jahren von den beiden kantonalen
 Fachstellen gemeinsam mit den betroffenen Grundeigentümern zu überprüfen
@@ -151,7 +152,7 @@ Haftung
 Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
 sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
 2
-Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn ver ursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
+Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
 § 6
 Waldareal
 1
@@ -162,7 +163,7 @@ Die Naturschutzziele sowie die sich daraus ergebenden Massnahmen sind jeweils be
 3
 Für sämtliche Massnahmen, insbesondere für die Holznutzung, gelten die Bestimmungen der Waldgesetzgebung.
 
-1) GS 31.59, SGS 790
+2) GS 31.59, SGS 790
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -182,13 +183,15 @@ verjüngt werden können.
 § 8
 Veränderungen im Schutzgebiet
 1
-Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
+Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
+Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
 § 9
 Übertretungen
 1
-Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft.
+Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft. *
 2
-Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen
+Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das
+Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen
 Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
 § 10
 Inkrafttreten
@@ -203,8 +206,8 @@ GS 33.1313
 
 5
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -223,6 +226,16 @@ Erlass
 Erstfassung
 
 GS 33.1313
+
+19.12.2006
+
+01.01.2007
+
+§ 9 Abs. 1
+
+geändert
+
+GS 35.1119
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -235,7 +248,7 @@ GS 33.1313
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -252,6 +265,16 @@ Erlass
 Erstfassung
 
 GS 33.1313
+
+§ 9 Abs. 1
+
+19.12.2006
+
+01.01.2007
+
+geändert
+
+GS 35.1119
 
 * Änderungstabellen am Schluss des Erlasses
 
