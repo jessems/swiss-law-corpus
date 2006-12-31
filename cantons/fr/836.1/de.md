@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "836.1"
 title: "Gesetz über die Familienzulagen"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/22657/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/22658/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5166"
 format: "pdf"
 ---
@@ -49,7 +49,6 @@ a) der Bund und seine Einrichtungen;
 b) die Arbeitgeber der in Artikel 1 Abs. 2 Bst. a und b des
 Bundesgesetzes vom 20. Juni 1952 über die Familienzulagen in der
 Landwirtschaft genannten Personen;
-
 1
 
 Familienzulagen – G
@@ -88,16 +87,22 @@ d) Bezugsberechtigte Kinder
 Der Anspruch auf Familienzulagen besteht für:
 a) Kinder verheirateter oder nicht verheirateter Eltern;
 b) anerkannte oder gerichtlich zugesprochene Kinder;
-c) Kinder des Ehegatten des Anspruchsberechtigten;
+c) Kinder des Ehegatten oder des eingetragenen
+Anspruchsberechtigten;
 d) Adoptiv- und Pflegekinder;
-e) Geschwister des Anspruchsberechtigten, sofern er für deren Unterhalt
-dauernd und in überwiegendem Mass aufkommt.
+
+Partners
+
+des
+
 2
 
 Familienzulagen – G
 
 836.1
 
+e) Geschwister des Anspruchsberechtigten, sofern er für deren Unterhalt
+dauernd und in überwiegendem Mass aufkommt.
 Art. 8
 
 e) Kumulative oder mehrseitige Anspruchsmöglichkeit
@@ -126,17 +131,19 @@ Vorschriften anderer Kantone je eine Zulage derselben Art beanspruchen,
 so werden die Bestimmungen der bilateralen Verträge zwischen der
 Schweiz und der Europäischen Union sinngemäss angewandt.
 Art. 9
+
 f) Geltendmachung des Anspruchs
+
 1 Um den Anspruch auf Familienzulagen geltend zu machen, muss der
+
 Bezugsberechtigte der zuständigen Ausgleichskasse ein vollständig
 ausgefülltes Gesuchsformular zustellen.
 2 Der Anspruch kann durch den Bezugsberechtigten oder seinen
-gesetzlichen Vertreter, seinen Ehegatten, seine Eltern oder Grosseltern
-sowie durch Drittpersonen oder Behörden geltend gemacht werden, die
-gemäss Artikel 12 verlangen können, dass die Familienzulagen ihnen
-ausgerichtet werden.
+gesetzlichen Vertreter, seinen Ehegatten, seinen eingetragenen Partner,
+seine Eltern oder Grosseltern sowie durch Drittpersonen oder Behörden
+geltend gemacht werden, die gemäss Artikel 12 verlangen können, dass die
+Familienzulagen ihnen ausgerichtet werden.
 3 Es sind alle notwendigen Beweismittel beizubringen.
-
 3
 
 Familienzulagen – G
@@ -226,10 +233,10 @@ Zivilgesetzbuches (ZGB) aufgenommene Kind.
 geboren und in einem Schweizer Geburtenregister eingetragen sind.
 Art. 19 1) d) Höhe der Zulagen
 1 Die monatliche Kinderzulage beträgt mindestens:
-– 220 Franken für jedes der beiden ersten Kinder;
-– 240 Franken für das dritte und jedes weitere Kind.
+– 230 Franken für jedes der beiden ersten Kinder;
+– 250 Franken für das dritte und jedes weitere Kind.
 2 Die monatliche Ausbildungszulage beträgt mindestens:
-– 280 Franken für jedes der beiden ersten Kinder;
+– 290 Franken für jedes der beiden ersten Kinder;
 
 5
 
@@ -239,7 +246,7 @@ Familienzulagen – G
 
 –
 
-300 Franken für das dritte und jedes weitere Kind.
+310 Franken für das dritte und jedes weitere Kind.
 Die Geburts- und Aufnahmezulage ist auf mindestens 1500 Franken
 festgesetzt.
 4 Der Staatsrat kann die in diesem Gesetz festgelegten Beträge im
@@ -277,10 +284,10 @@ gleichartige Leistungen nach anderen Gesetzen ausgerichtet werden.
 Art. 22
 b) Nichterwerbstätige Personen in bescheidenen Verhältnissen
 1 Anspruch auf Familienzulagen haben alle nichterwerbstätigen Personen,
-die seit mindestens 6 Monaten im Kanton wohnen und deren massgebendes
-Einkommen und Vermögen die vom Staatsrat festgesetzten Grenzen nicht
-erreichen und sofern sie keine Kinderrenten der AHV/IV oder gleichartige
-Leistungen nach anderen Gesetzen beziehen.
+die seit mindestens 6 Monaten im Kanton wohnen und deren
+massgebendes Einkommen und Vermögen die vom Staatsrat festgesetzten
+Grenzen nicht erreichen und sofern sie keine Kinderrenten der AHV/IV
+oder gleichartige Leistungen nach anderen Gesetzen beziehen.
 2 Der Anspruch auf Familienzulagen entsteht am ersten Tag des Monats, in
 welchem die Bedingungen für nichterwerbstätige Personen in
 
@@ -331,9 +338,13 @@ der
 kantonalen
 Ausgleichskasse für Familienzulagen.
 Art. 27
+
 b) Zuständigkeiten
+
 1 Die Hauptaufgabe der Durchführungsorgane besteht in der Erhebung der
+
 Arbeitgeberbeiträge und Auszahlung der Familienzulagen.
+
 7
 
 Familienzulagen – G
@@ -343,6 +354,7 @@ Familienzulagen – G
 2 Sie können Arbeitgeber mit dieser Auszahlung beauftragen, solange diese
 
 die Bestimmungen des vorliegenden Gesetzes beachten.
+
 Art. 28
 c) Ausgleich zwischen den Kassen
 1 Um die Lasten, die sich aus der Ausrichtung von Familienzulagen
@@ -394,6 +406,7 @@ für Familienzulagen verwalteten Fonds zugunsten des Kostenausgleichs
 zwischen den Kassen zugewiesen. Vorbehalten bleibt die Zuweisung
 dieses Saldos an eine Kasse wegen Fusion mit der anderen Kasse oder
 wegen Übernahme der anderen Kasse.
+
 Art. 32
 Kontrolle und Revision
 Die anerkannten Kassen stellen der für Sozialhilfe zuständigen
@@ -426,8 +439,11 @@ nicht einer anderen Kasse angeschlossen bleiben;
 c) die Arbeitgeber, die nicht einer anerkannten beruflichen oder
 zwischenberuflichen Kasse angeschlossen sind.
 Art. 35
+
 f) Zentralregister
+
 1 Die Kantonale Sozialversicherungsanstalt ist für die Erfassungskontrolle
+
 aller Arbeitgeber verantwortlich, die diesem Gesetz unterstellt sind.
 
 9
@@ -503,12 +519,13 @@ Art. 41
 VI. Strafbestimmungen
 Art. 42
 1. Übertretungen
-Wer in Verletzung seiner Auskunftspflicht wissentlich oder grobfahrlässig
-unwahre Auskunft erteilt oder die Auskunft verweigert, wer sich einer von
-der zuständigen Amtsstelle angeordneten Kontrolle widersetzt oder diese
-auf andere Weise verunmöglicht, wer die vorgeschriebenen Formulare
-nicht oder nicht wahrheitsgetreu ausfüllt, wird mit Haft oder Busse
-bestraft.
+Mit Busse wird bestraft, wer:
+a) in Verletzung seiner Auskunftspflicht wissentlich oder grobfahrlässig
+unwahre Auskunft erteilt oder die Auskunft verweigert;
+b) sich einer von der zuständigen Behörde angeordneten Kontrolle
+widersetzt oder diese auf andere Weise verunmöglicht;
+c) die vorgeschriebenen Formulare nicht oder nicht wahrheitsgetreu
+ausfüllt.
 Art. 43
 2. Verfolgung und Beurteilung
 Die Verfolgung und Beurteilung der Übertretungen dieses Gesetzes richten
@@ -516,11 +533,8 @@ sich nach den Bestimmungen des Gesetzes über die Gerichtsorganisation
 und der Strafprozessordnung.
 VII. Übergangs- und Schlussbestimmungen
 Art. 44
-
 1. Ersatzrecht
-
 1 Für alles, was im vorliegenden Gesetz nicht ausdrücklich geregelt ist,
-
 wird auf die Bestimmungen des Bundesgesetzes über die AHV verwiesen,
 die sinngemäss anwendbar sind.
 2 Vorbehalten bleiben Sonderregelungen oder Vereinbarungen über
