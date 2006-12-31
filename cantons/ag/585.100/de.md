@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "585.100"
 title: "Brandschutzgesetz"
 lang: "de"
-version: "1992-01-01"
-source: "https://www.lexfind.ch/tolv/4251/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/4252/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1219"
 format: "pdf"
 ---
@@ -380,12 +380,13 @@ Verfahren
 1
 Wer vorsätzlich oder fahrlässig diesem Gesetz oder den gestützt darauf
 ergangenen Ausführungsbestimmungen, Verfügungen und Entscheiden
-zuwiderhandelt, wird mit Busse oder Haft bestraft, soweit nicht eidgenössische Strafbestimmungen zur Anwendung gelangen.
+zuwiderhandelt, wird mit Busse bestraft, soweit nicht eidgenössische
+Strafbestimmungen zur Anwendung gelangen. 2)
 2
 Die Abwandlung erfolgt durch die für Übertretungen zuständigen
 ordentlichen Strafbehörden in dem hierfür geltenden Verfahren.
 3
-Im Übrigen gelten die Vorschriften des Schweizerischen Strafgesetzbuches 2) betreffend Übertretungen.
+Im Übrigen gelten die Vorschriften des Schweizerischen Strafgesetzbuches 3) betreffend Übertretungen.
 
 H. Übergangs- und Schlussbestimmungen
 
@@ -394,9 +395,6 @@ H. Übergangs- und Schlussbestimmungen
 Aufhebung
 bisherigen
 Rechts
-
-Inkraftsetzung,
-Publikation
 
 § 27
 1
@@ -408,13 +406,15 @@ Sachen keine unmittelbare Gefahr bilden.
 Werden bestehende Bauten, Anlagen oder Einrichtungen wesentlich
 geändert oder einem anderen Zweck zugeführt, sind sie den neuen Vorschriften anzupassen.
 § 28
-Durch dieses Gesetz sind die §§ 61–64 des Gesetzes über die Gebäudeund Fahrnisversicherung vom 15. Januar 1934 3) aufgehoben.
-§ 29
-Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungsrat
-in Kraft gesetzt. Es ist in der Gesetzessammlung zu publizieren.
+Durch dieses Gesetz sind die §§ 61–64 des Gesetzes über die Gebäudeund Fahrnisversicherung vom 15. Januar 1934 4) aufgehoben.
+
 1) SAR 271.100
-2) SR 311.0
-3) SAR 673.100
+2) Fassung gemäss Ziffer I./10. der Übergangsverordnung über die Umsetzung der
+
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
+November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 329).
+3) SR 311.0
+4) SAR 673.100
 
 8
 
@@ -422,6 +422,10 @@ Brandschutzgesetz
 
 585.100
 
+§ 29
+Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungsrat Inkraftsetzung,
+Publikation
+in Kraft gesetzt. Es ist in der Gesetzessammlung zu publizieren.
 Angenommen in der Volksabstimmung vom 4. Juni 1989.
 Inkrafttreten: 1. Januar 1992 1)
 
