@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.1.3"
 title: "Gesetz über die Gehälter und die berufliche Vorsorge der Staatsräte, der Oberamtmänner und der Kantonsrichter"
 lang: "fr"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/20530/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/20531/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4704"
 format: "pdf"
 ---
@@ -22,14 +22,26 @@ Sur la proposition de cette autorité,
 
 Décrète :
 CHAPITRE PREMIER
-Définition
+Dispositions générales
 Art. 1
+Définition
 Au sens de la présente loi, le terme de magistrat de l’Etat (ci-après :
 magistrat) désigne les conseillers et conseillères d’Etat (ci-après : les
 conseillers), les juges au Tribunal cantonal ou au Tribunal administratif
 (ci-après : les juges) ainsi que les préfets. *
 * Les dénominations de fonctions utilisées dans cette loi sont applicables sans
 distinction aux personnes de sexe féminin et à celles de sexe masculin.
+
+Art. 1a
+Partenariat enregistré
+En cas de partenariat enregistré, le partenaire survivant a les mêmes droits
+que le conjoint survivant.
+
+1
+
+Conseillers d'Etat, traitement et prévoyance professionnelle – L
+
+122.1.3
 
 CHAPITRE II
 Traitement
@@ -40,15 +52,7 @@ correspond à 118 % du traitement maximal de l’échelle générale des
 traitements, majoré du treizième salaire.
 2 Le président du Conseil d’Etat reçoit un supplément annuel de 5000
 francs.
-
-1
-
-Conseillers d'Etat, traitement et prévoyance professionnelle – L
-
-122.1.3
-
 3 Le Conseil d’Etat fixe périodiquement les indemnités de représentation et
-
 de déplacement dues forfaitairement aux conseillers.
 Art. 3
 Préfets
@@ -77,13 +81,6 @@ automatiquement colloqués dans les classes et paliers correspondant à leur
 ancien traitement.
 3 Les magistrats bénéficient des allocations d’employeur pour enfant
 prévues par la législation sur le personnel de l’Etat.
-Art. 6
-b) Indemnités fixes et jetons de présence
-Les magistrats représentant l’Etat au sein d’un conseil d’administration ou
-de fondation ou d’autres organes exécutifs de personnes morales de droit
-privé ou public sont tenus de restituer à l’Etat le montant des indemnités
-fixes touchées à ce titre. Les jetons de présence leur sont en revanche
-acquis.
 
 2
 
@@ -91,6 +88,13 @@ Conseillers d'Etat, traitement et prévoyance professionnelle – L
 
 122.1.3
 
+Art. 6
+b) Indemnités fixes et jetons de présence
+Les magistrats représentant l’Etat au sein d’un conseil d’administration ou
+de fondation ou d’autres organes exécutifs de personnes morales de droit
+privé ou public sont tenus de restituer à l’Etat le montant des indemnités
+fixes touchées à ce titre. Les jetons de présence leur sont en revanche
+acquis.
 CHAPITRE III
 Droit au traitement en cas de maladie ou d’accident
 Art. 7
@@ -119,12 +123,6 @@ b) dès la sixième et jusqu’à la dixième année de fonction, un montant ég
 fonction de 20 % jusqu’au maximum de deux traitements annuels au
 titre de prestation analogue à une prestation de sortie et une année de
 traitement au titre d’indemnité.
-2 Pour le calcul des montants prévus à l’alinéa 1 let. a et b, toute année de
-fonction commencée compte comme année entière.
-3 La prestation due au titre de prestation de sortie doit être transférée dans
-une institution de prévoyance ou affectée à une autre forme reconnue de
-prévoyance, aux conditions prévues par la législation fédérale relative à la
-prévoyance professionnelle.
 
 3
 
@@ -132,8 +130,15 @@ Conseillers d'Etat, traitement et prévoyance professionnelle – L
 
 122.1.3
 
-4 La prestation due au titre d’indemnité est versée sous forme de rente
+2 Pour le calcul des montants prévus à l’alinéa 1 let. a et b, toute année de
 
+fonction commencée compte comme année entière.
+3 La prestation due au titre de prestation de sortie doit être transférée dans
+
+une institution de prévoyance ou affectée à une autre forme reconnue de
+prévoyance, aux conditions prévues par la législation fédérale relative à la
+prévoyance professionnelle.
+4 La prestation due au titre d’indemnité est versée sous forme de rente
 mensuelle répartie sur douze mois. Elle est coordonnée avec le revenu
 d’une activité lucrative. La coordination consiste en une réduction de la
 prestation lorsque, ajoutée au revenu de la nouvelle activité lucrative, elle
@@ -155,6 +160,7 @@ traitement.
 commencée compte comme année entière.
 3 En lieu et place de la pension viagère, les conseillers visés par cette
 disposition peuvent opter pour les prestations prévues à l’article 8.
+
 Art. 10
 b) Coordination
 1 La pension est coordonnée avec le revenu d’une activité lucrative, d’une
@@ -167,21 +173,21 @@ lorsque, ajoutée au revenu provenant d’une des sources énumérées à
 l’alinéa 1, elle dépasse 100 % du dernier traitement indexé du conseiller.
 Dès l’âge donnant droit à l’AVS, la pension est réduite jusqu’à 50 % au
 maximum.
-3 Lorsque la pension viagère a été remplacée par les prestations visées à
-l’article 8, celles-ci sont coordonnées conformément aux alinéas 1 et 2 cidessus.
-Art. 11
-Invalidité
-1 En cas d’invalidité entraînant une cessation d’activité, les conseillers ont
-droit à une pension égale à 60 % du dernier traitement.
+
 4
 
 Conseillers d'Etat, traitement et prévoyance professionnelle – L
 
 122.1.3
 
-2
+3 Lorsque la pension viagère a été remplacée par les prestations visées à
 
-L’invalidité est déterminée par une autorité désignée par le Conseil
+l’article 8, celles-ci sont coordonnées conformément aux alinéas 1 et 2 cidessus.
+Art. 11
+Invalidité
+1 En cas d’invalidité entraînant une cessation d’activité, les conseillers ont
+droit à une pension égale à 60 % du dernier traitement.
+2 L’invalidité est déterminée par une autorité désignée par le Conseil
 d’Etat, sur la base d’un rapport médical, du dossier soumis à l’AI fédérale
 et, le cas échéant, de la décision de celle-ci. L’invalidité qui n’est pas
 déclarée comme définitive est soumise périodiquement à révision auprès de
@@ -216,12 +222,6 @@ divorce ou de séparation.
 3 L’orphelin ou l’enfant recueilli âgé de moins de 18 ans révolus ou de
 moins de 25 ans révolus s’il fait un apprentissage ou des études ou si, en
 raison d’une invalidité de deux tiers au moins, il est incapable de travailler,
-a droit à 20 % de la pension du défunt si celui-ci était déjà pensionné et de
-la pension calculée selon l’article 11 s’il était encore en charge.
-4 La pension de conjoint survivant et celle d’orphelin ne peuvent ensemble
-dépasser le montant de 100 % du dernier traitement du conseiller.
-5 Le Conseil d’Etat décide du montant de la pension à verser à d’autres
-ayants droit à charge du conseiller.
 
 5
 
@@ -229,6 +229,12 @@ Conseillers d'Etat, traitement et prévoyance professionnelle – L
 
 122.1.3
 
+a droit à 20 % de la pension du défunt si celui-ci était déjà pensionné et de
+la pension calculée selon l’article 11 s’il était encore en charge.
+4 La pension de conjoint survivant et celle d’orphelin ne peuvent ensemble
+dépasser le montant de 100 % du dernier traitement du conseiller.
+5 Le Conseil d’Etat décide du montant de la pension à verser à d’autres
+ayants droit à charge du conseiller.
 Art. 13
 Participation
 Il est prélevé 4 % du traitement des conseillers au titre de participation au
@@ -262,6 +268,12 @@ d’une activité lucrative. La coordination consiste en une réduction de la
 prestation lorsque, ajoutée au revenu de la nouvelle activité lucrative, elle
 dépasse le montant d’un traitement annuel de préfet. Le Conseil d’Etat fixe
 les règles de calcul.
+6
+
+Conseillers d'Etat, traitement et prévoyance professionnelle – L
+
+122.1.3
+
 Art. 15
 
 Démission ou non-réélection après l’âge de 50 ans ou après
@@ -270,12 +282,6 @@ a) Principe
 1 Les préfets démissionnaires ou non réélus après l’âge de 50 ans ou qui
 ont accompli dix années de fonction ont droit à une pension viagère de 6 %
 du dernier traitement par année durant les cinq premières années de
-6
-
-Conseillers d'Etat, traitement et prévoyance professionnelle – L
-
-122.1.3
-
 fonction. Cette pension augmente de 4 % par année jusqu’à la dixième
 année de fonction, puis de 2 % par année de fonction révolue dès la
 onzième année de fonction, jusqu’au maximum de 60 % du dernier
@@ -307,7 +313,15 @@ d’Etat, sur la base d’un rapport médical, du dossier soumis à l’AI féd�
 et, le cas échéant, de la décision de celle-ci. L’invalidité qui n’est pas
 déclarée comme définitive est soumise périodiquement à révision auprès de
 l’autorité désignée par le Conseil d’Etat.
+
+7
+
+Conseillers d'Etat, traitement et prévoyance professionnelle – L
+
+122.1.3
+
 3 La pension d’invalidité est coordonnée avec la rente AI ou AVS, une
+
 rente de retraite, d’invalidité ou de conjoint survivant d’une institution de
 prévoyance ou encore avec le revenu d’une activité lucrative.
 4 La coordination consiste en une réduction correspondante de la pension
@@ -315,15 +329,12 @@ lorsque, ajoutée au revenu provenant d’une des sources énumérées à
 l’alinéa 3, elle dépasse 100 % du dernier traitement indexé du préfet. Dès
 l’âge donnant droit à l’AVS, la pension est réduite jusqu’à 50 % au
 maximum.
-7
-
-Conseillers d'Etat, traitement et prévoyance professionnelle – L
-
-122.1.3
-
 Art. 18
+
 Décès
+
 1 En cas de décès d’un préfet, le conjoint survivant a droit à 60 % de la
+
 pension du défunt si celui-ci était déjà pensionné et de la pension calculée
 selon l’article 17 s’il était encore en charge. En cas de remariage, le
 conjoint survivant a droit, pour solde de tout compte, à une indemnité
@@ -351,11 +362,6 @@ Participation
 Il est prélevé 4 % du traitement des préfets au titre de participation au
 financement de leur prévoyance professionnelle. Ce prélèvement reste
 acquis à l’Etat.
-3. Dispositions communes aux conseillers et aux préfets
-Art. 20
-Cumul des pensions
-La pension cumulée d’ancien conseiller et d’ancien préfet ne peut dépasser
-60 % du dernier traitement.
 
 8
 
@@ -363,6 +369,11 @@ Conseillers d'Etat, traitement et prévoyance professionnelle – L
 
 122.1.3
 
+3. Dispositions communes aux conseillers et aux préfets
+Art. 20
+Cumul des pensions
+La pension cumulée d’ancien conseiller et d’ancien préfet ne peut dépasser
+60 % du dernier traitement.
 Art. 21
 Indexation
 Les pensions sont indexées au coût de la vie conformément aux
@@ -390,13 +401,6 @@ a) la loi du 26 novembre 1965 sur le traitement et les pensions des
 conseillers d’Etat et des juges cantonaux (RSF 122.1.3) ;
 b) la loi du 25 septembre 1981 sur les traitements et les pensions des
 préfets (RSF 122.3.2).
-Art. 26
-
-Dispositions transitoires
-a) Pensionnés lors de l’entrée en vigueur de la loi
-Les magistrats qui étaient déjà pensionnés au moment de l’entrée en
-vigueur de la présente loi sont soumis aux dispositions applicables avant
-cette entrée en vigueur.
 
 9
 
@@ -404,6 +408,13 @@ Conseillers d'Etat, traitement et prévoyance professionnelle – L
 
 122.1.3
 
+Art. 26
+
+Dispositions transitoires
+a) Pensionnés lors de l’entrée en vigueur de la loi
+Les magistrats qui étaient déjà pensionnés au moment de l’entrée en
+vigueur de la présente loi sont soumis aux dispositions applicables avant
+cette entrée en vigueur.
 Art. 27
 b) Conseillers et préfets
 1 Les conseillers et les préfets déjà en fonction lors de l’entrée en vigueur
@@ -411,7 +422,7 @@ de la présente loi sont soumis, jusqu’au terme de la législature en cours,
 aux dispositions applicables avant la date de cette entrée en vigueur.
 Toutefois, les articles 7, 12 et 18 de la présente loi leur sont applicables
 dès l’entrée en vigueur de celle-ci.
-2 Dès le début de la prochaine législature, soit dès le 1er janvier 2007, les
+2 Dès le début de la prochaine législature, soit dès le 1 er janvier 2007, les
 conseillers et les préfets visés à l’alinéa 1 seront soumis à la présente loi.
 Toutefois, les taux de pension acquis selon l’ancienne loi à cette date leur
 sont garantis.
@@ -438,15 +449,16 @@ prévoyance, conformément à la LPP.
 4 Les articles 7 et 12 de la présente loi leur sont applicables dès l’entrée en
 vigueur de celle-ci. Dès le 1er janvier 2007, les articles 10 al. 1 et 2, 11 al.
 3, 13 et 20 leur seront également applicables.
-Art. 29
-Entrée en vigueur
-Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi. 1)
-1) Date d’entrée en vigueur : 1er septembre 2004 (ACE 17.8.2004).
 
 10
 
 Conseillers d'Etat, traitement et prévoyance professionnelle – L
 
 122.1.3
+
+Art. 29
+Entrée en vigueur
+Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi. 1)
+1) Date d’entrée en vigueur : 1er septembre 2004 (ACE 17.8.2004).
 
 11
