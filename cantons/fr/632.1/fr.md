@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "632.1"
 title: "Gesetz über die Gemeindesteuern"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/18499/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/18502/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4329"
 format: "pdf"
 ---
@@ -40,16 +40,18 @@ communal, sous réserve des dispositions suivantes.
 ecclésiastiques et les autres collectivités territoriales du canton sont
 assujettis à la contribution immobilière pour leurs immeubles non affectés
 à leur administration.
-3 La Banque cantonale de Fribourg paie les contributions immobilières
-jusqu’au taux de 1 ‰ pour ses immeubles affectés à l’exploitation de
+
 1
 
 Impôts communaux – L
 
 632.1
 
-l’entreprise et de ses annexes ; pour les autres immeubles, elle est imposée
-conformément à l’article 13.
+3
+
+La Banque cantonale de Fribourg est assujettie à la contribution
+immobilière conformément à l’article 13, aussi pour ses immeubles
+affectés à son administration.
 4 Les institutions de prévoyance professionnelle sont assujetties à la
 contribution immobilière conformément à l’article 13.
 5 Les personnes morales qui poursuivent des buts de service public ou de
@@ -65,8 +67,11 @@ scolaires.
 CHAPITRE II
 Impôts communaux ordinaires
 Art. 3
+
 Impôts ordinaires
+
 1 Les impôts communaux ordinaires sont :
+
 1. pour les personnes physiques :
 a) l’impôt sur le revenu ;
 b) l’impôt sur la fortune.
@@ -84,7 +89,6 @@ Coefficients
 a) de l’impôt sur le revenu et sur la fortune
 1 Le coefficient de l’impôt sur le revenu et sur la fortune ne peut dépasser
 100 % de l’impôt cantonal de base.
-
 2
 
 Impôts communaux – L
@@ -117,11 +121,13 @@ sur la fortune sont répartis entre les communes intéressées, à raison de la
 durée du domicile ou du siège de l’établissement.
 3 Lorsqu’un contribuable venant d’un autre canton fait l’objet d’un
 assujettissement fondé sur un rattachement personnel, le droit de percevoir
-les impôts dus pour la partie de la période fiscale qui précède la venue dans
-le canton appartient à la commune d’arrivée.
-3bis En cas de mariage, le droit de percevoir les impôts dus pour la partie de
-la période fiscale qui précède le mariage appartient à la commune de
-domicile des époux après le mariage.
+les impôts dus pour la partie de la période fiscale qui précède la venue
+dans le canton appartient à la commune d’arrivée.
+3bis En cas de mariage ou d’enregistrement d’un partenariat entre personnes
+du même sexe, le droit de percevoir les impôts dus pour la partie de la
+période fiscale qui précède le mariage ou l’enregistrement du partenariat
+appartient à la commune de domicile des époux après le mariage ou à celle
+des partenaires après l’enregistrement du partenariat.
 4 Si un contribuable exerce, en dehors de sa commune de domicile, une
 activité lucrative indépendante ou une fonction dirigeante dans une
 entreprise, le revenu de cette activité est attribué, pour la répartition de
@@ -129,14 +135,14 @@ l’impôt annuel, par moitié à la commune de domicile et à celle(s) où
 s’exerce cette activité.
 5 Si une entreprise commerciale ou industrielle exerce son activité dans
 plusieurs communes au moyen d’établissements stables, les impôts annuels
-résultant du revenu et de la fortune ou les impôts de la période fiscale de
-l’impôt sur le bénéfice et sur le capital de l’entreprise sont répartis entre les
 3
 
 Impôts communaux – L
 
 632.1
 
+résultant du revenu et de la fortune ou les impôts de la période fiscale de
+l’impôt sur le bénéfice et sur le capital de l’entreprise sont répartis entre les
 communes intéressées, selon les principes applicables en matière de double
 imposition intercantonale.
 6 Les immeubles, leurs revenus et le revenu agricole sont imposés dans la
@@ -174,14 +180,13 @@ Impôt personnel
 1 Les communes peuvent prélever un impôt personnel atteignant tous les
 contribuables (personnes physiques et morales) domiciliés ou en séjour
 depuis plus de trois mois dans la commune.
-2 Cet impôt peut être fixé de 5 à 50 francs.
-
 4
 
 Impôts communaux – L
 
 632.1
 
+2 Cet impôt peut être fixé de 5 à 50 francs.
 3 Sont exemptés de l’impôt personnel :
 
 a) les personnes qui n’ont pas atteint l’âge de 20 ans révolus ;
@@ -212,21 +217,23 @@ immeubles situés sur leur territoire, jusqu’à concurrence du taux fixé par 
 loi sur les droits de mutation et les droits sur les gages immobiliers.
 Art. 17
 Impôt spécial des immeubles
-1 Les communes peuvent prélever des centimes additionnels à l’impôt
-spécial cantonal sur les immeubles appartenant aux sociétés, associations et
-fondations.
+Les communes peuvent prélever des centimes additionnels à l’impôt
+spécial cantonal sur les immeubles appartenant aux sociétés, associations
+et fondations.
 2 Le taux de cet impôt est au maximum de 50 centimes par franc payé à
 l’Etat.
-Art. 18
-Impôts sur les gains immobiliers
-Les communes perçoivent des centimes additionnels à l’impôt sur les gains
-immobiliers à raison de 60 centimes par franc de l’impôt perçu par l’Etat.
+1
+
 5
 
 Impôts communaux – L
 
 632.1
 
+Art. 18
+Impôts sur les gains immobiliers
+Les communes perçoivent des centimes additionnels à l’impôt sur les gains
+immobiliers à raison de 60 centimes par franc de l’impôt perçu par l’Etat.
 Art. 19 et 20
 ...
 Art. 21
@@ -241,13 +248,16 @@ Art. 22
 Impôt sur les véhicules
 
 Art. 23
+
 Impôts sur divertissements, commerce, chiens
+
 1 Les communes sont autorisées à prélever :
+
 a) un impôt sur les spectacles et divertissements ;
 b) un impôt sur les appareils de jeu, dont le montant ne peut dépasser 400
 francs par an et par appareil ;
-c) un impôt sur les appareils automatiques de distribution, dont le montant
-ne peut dépasser 200 francs par an et par appareil ;
+c) un impôt sur les appareils automatiques de distribution, dont le
+montant ne peut dépasser 200 francs par an et par appareil ;
 d) un impôt sur le commerce ambulant ou temporaire ;
 e) un impôt sur les chiens.
 2 Le Conseil d’Etat peut les autoriser à prélever d’autres taxes.
@@ -263,14 +273,15 @@ Contribution temporaire
 1 Les communes peuvent percevoir une contribution temporaire pour
 couvrir les frais d’exécution de travaux, tels que voies de communication,
 endiguements, assainissements, adduction d’eau.
-2 Cette contribution atteint les propriétaires, en proportion des avantages
-que chacun retire des travaux exécutés.
-
 6
 
 Impôts communaux – L
 
 632.1
+
+2 Cette contribution atteint les propriétaires, en proportion des avantages
+
+que chacun retire des travaux exécutés.
 
 Art. 26
 Corvées
@@ -296,13 +307,6 @@ fondations spéciales sont prélevées sur la caisse communale et ne peuvent,
 en aucun cas, faire l’objet d’un impôt spécial.
 Art. 35 à 37
 ...
-CHAPITRE VI
-Dispositions communes
-Art. 38
-Compétence et règles diverses
-1 Il appartient à l’assemblée communale ou au conseil général et à
-l’assemblée du cercle scolaire de décider le prélèvement d’un impôt et d’en
-fixer le coefficient ou le taux.
 
 7
 
@@ -310,8 +314,14 @@ Impôts communaux – L
 
 632.1
 
+CHAPITRE VI
+Dispositions communes
+Art. 38
+Compétence et règles diverses
+1 Il appartient à l’assemblée communale ou au conseil général et à
+l’assemblée du cercle scolaire de décider le prélèvement d’un impôt et d’en
+fixer le coefficient ou le taux.
 2 La convocation de l’assemblée ou du conseil général contient le projet
-
 d’imposition.
 3 La décision de l’assemblée ou du conseil général est prise pour une durée
 indéterminée.
@@ -339,6 +349,13 @@ intéressées.
 4 La taxation et la perception des centimes additionnels aux droits de
 mutation pour les transferts immobiliers et aux droits de succession et de
 donation sont régies par la législation spéciale.
+
+8
+
+Impôts communaux – L
+
+632.1
+
 Art. 42
 Voies de droit
 1 Sous réserve de l’alinéa 1bis, le contribuable peut, dans les trente jours
@@ -349,15 +366,7 @@ des contributions, les voies de droit sont celles qui s’appliquent aux impôts
 cantonaux correspondants.
 2 La décision sur réclamation est sujette à recours au Tribunal
 administratif.
-
-8
-
-Impôts communaux – L
-
-632.1
-
 3 La procédure est régie par l’application analogique des dispositions de la
-
 loi sur les impôts cantonaux relatives aux voies de droit et, pour le surplus,
 par le code de procédure et de juridiction administrative.
 4 Les décisions concernant les droits d’enregistrement sont attaquables
@@ -379,11 +388,19 @@ perception est régie exclusivement par les prescriptions relatives à l’impô
 cantonal correspondant.
 3 Pour le surplus, les règles relatives à l’impôt cantonal de même nature
 sont applicables par analogie.
+
 Art. 45
 b) Exception
 Pour la perception des impôts exclusivement communaux, le conseil
 communal fixe les échéances, les intérêts étant fixés conformément aux
 règles relatives aux impôts ordinaires.
+
+9
+
+Impôts communaux – L
+
+632.1
+
 Art. 46
 Force exécutoire
 Les décisions définitives des autorités de perception, de réclamation et de
@@ -396,13 +413,6 @@ correspondant à celle des impôts cantonaux de même nature.
 2 Le paiement de la contribution immobilière est garanti pour les deux
 dernières années et pour l’année courante par une hypothèque légale au
 sens de l’article 324 LACC.
-
-9
-
-Impôts communaux – L
-
-632.1
-
 Art. 47a
 
 Dispositions transitoires
@@ -428,14 +438,21 @@ par celle du 7 mai 1926 ;
 – la loi du 9 mai 1946 complétant celle du 7 mai 1926 sur les impôts
 communaux et paroissiaux ;
 – l’article 93 de la loi du 11 mai 1950 sur les impôts cantonaux ;
-– l’article 9, al. 3 et 4, du tarif des droits d’enregistrement du 4 mai 1934.
+– l’article 9, al. 3 et 4, du tarif des droits d’enregistrement du 4 mai
+1934.
+10
+
+Impôts communaux – L
+
+632.1
+
 Art. 49
 1 Le Conseil d’Etat est chargé de la publication et de l’exécution de la
 présente loi ; il fixera la date de son entrée en vigueur. 1)
 2 L’entrée en vigueur peut être munie d’effet rétroactif.
-1) Date d’entrée en vigueur : 1er janvier 1964, à l’exception des articles 1 à 11 et
-34 à 37 qui sont entrés en vigueur le 1er janvier 1963 (ACE 26.7.1963); pour
+1) Date d’entrée en vigueur : 1er janvier 1964, à l’exception des articles 1 à 11
+et 34 à 37 qui sont entrés en vigueur le 1er janvier 1963 (ACE 26.7.1963);
 
-l’article 4 al. 3, date reportée au 1.1.1964 (ACE 18.10.1963).
+pour l’article 4 al. 3, date reportée au 1.1.1964 (ACE 18.10.1963).
 
-10
+11

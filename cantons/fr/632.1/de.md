@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "632.1"
 title: "Gesetz über die Gemeindesteuern"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/18499/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/18502/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4329"
 format: "pdf"
 ---
@@ -48,11 +48,10 @@ Gemeindesteuern – G
 
 632.1
 
-3 Die Freiburger Kantonalbank entrichtet die Liegenschaftssteuer bis zum
+3
 
-Satz von 1 ‰ für die Liegenschaften, die dem Betrieb des
-Hauptunternehmens und dessen Nebenbetrieben dienen; für die übrigen
-Liegenschaften wird sie gemäss Artikel 13 besteuert.
+Die Freiburger Kantonalbank entrichtet die Liegenschaftssteuer nach
+Artikel 13; dies gilt auch für die Bankliegenschaften.
 4
 Einrichtungen
 der
@@ -97,6 +96,12 @@ besteuert werden; desgleichen das Einkommen und das Vermögen, der
 Gewinn und das Kapital.
 3 Der Steuerfuss der ordentlichen Gemeindesteuern wird in Prozenten der
 entsprechenden einfachen Kantonssteuer festgesetzt.
+Art. 4
+
+Steuerfüsse
+a) der Einkommens- und Vermögenssteuer
+1 Der Steuerfuss der Einkommens- und Vermögenssteuer darf 100 % der
+einfachen Kantonssteuer nicht übersteigen.
 
 2
 
@@ -104,16 +109,14 @@ Gemeindesteuern – G
 
 632.1
 
-Art. 4
-
-Steuerfüsse
-a) der Einkommens- und Vermögenssteuer
-1 Der Steuerfuss der Einkommens- und Vermögenssteuer darf 100 % der
-einfachen Kantonssteuer nicht übersteigen.
 2 Ausnahmsweise kann der Staatsrat eine Gemeinde ermächtigen, diesen
+
 Steuerfuss bis auf 125 % zu erhöhen.
-3 Die Steuerfüsse der Einkommens- und Vermögenssteuer dürfen nicht
+Die Steuerfüsse der Einkommens- und Vermögenssteuer dürfen nicht
 verschieden sein.
+
+3
+
 Art. 5
 b) der Gewinn- und Kapitalsteuer
 1 Der Steuerfuss der Gewinn- und Kapitalsteuer wird in den Grenzen des
@@ -136,13 +139,17 @@ Wohnsitzes oder des Sitzes des Unternehmens auf die Gemeinden verteilt.
 aufgrund persönlicher Zugehörigkeit steuerpflichtig, so fallen der
 Ankunftsgemeinde die Steuern zu, die für den Teil der Steuerperiode, der
 dem Zuzug in den Kanton vorangeht, geschuldet werden.
-3bis Bei Heirat fallen die Steuern, die für den Teil der Steuerperiode vor der
-Heirat geschuldet werden, der Wohngemeinde der Ehegatten nach der
-Heirat zu.
+3bis Bei Heirat oder Eintragung einer Partnerschaft gleichgeschlechtlicher
+Paare fallen die Steuern, die für den Teil der Steuerperiode vor der Heirat
+oder der Eintragung der Partnerschaft geschuldet werden, der
+Wohngemeinde der Ehegatten nach der Heirat beziehungsweise der
+Wohngemeinde der Partner nach der Eintragung der Partnerschaft zu.
 4 Übt eine steuerpflichtige Person ausserhalb der Wohngemeinde eine
 selbstständige Erwerbstätigkeit aus oder bekleidet sie eine leitende
 Stellung in einem Unternehmen, so wird die Steuer auf dem
 Erwerbseinkommen aus dieser Tätigkeit für die Verteilung der jährlichen
+Steuer je zur Hälfte auf die Wohngemeinde und die Gemeinde verteilt, in
+der die Tätigkeit ausgeübt wird.
 
 3
 
@@ -150,9 +157,8 @@ Gemeindesteuern – G
 
 632.1
 
-Steuer je zur Hälfte auf die Wohngemeinde und die Gemeinde verteilt, in
-der die Tätigkeit ausgeübt wird.
 5 Übt ein Handels- oder Industrieunternehmen seine Tätigkeit in mehreren
+
 Gemeinden durch Betriebsstätten aus, so werden die jährlichen
 Einkommens- und Vermögenssteuern oder die Steuern der Steuerperiode
 auf dem Gewinn und Kapital dieser Unternehmung auf die Gemeinden
@@ -188,6 +194,8 @@ der Liegenschaft und ohne Schuldenabzug.
 eingetragenen Eigentümer oder Nutzniesser zu entrichten. Sie wird
 berechnet auf dem Steuerwert, der am 31. Dezember des der Steuerperiode
 vorangehenden Kalenderjahres gilt.
+4 Für Waldgrundstücke, die ihm auf dem Gemeindegebiet gehören, ist der
+Staat von der Liegenschaftssteuer befreit.
 
 4
 
@@ -195,9 +203,6 @@ Gemeindesteuern – G
 
 632.1
 
-4 Für Waldgrundstücke, die ihm auf dem Gemeindegebiet gehören, ist der
-
-Staat von der Liegenschaftssteuer befreit.
 Art. 14
 Personalsteuer
 1 Die Gemeinden können eine auf sämtliche Steuerpflichtigen (natürliche
@@ -233,6 +238,12 @@ Die Gemeinden können Zusatzabgaben auf den Handänderungssteuern für
 Übertragungen von in ihrem Gebiet gelegenen Grundstücken erheben, und
 zwar bis zur Höhe des Satzes, der im Gesetz über die Handänderungs- und
 Grundpfandrechtssteuern festgesetzt ist.
+Art. 17
+Sondersteuer auf Liegenschaften
+Die Gemeinden können Zuschläge zur kantonalen Sondersteuer auf
+Liegenschaften von Gesellschaften, Vereinen und Stiftungen erheben.
+
+1
 
 5
 
@@ -240,12 +251,11 @@ Gemeindesteuern – G
 
 632.1
 
-Art. 17
-Sondersteuer auf Liegenschaften
-1 Die Gemeinden können Zuschläge zur kantonalen Sondersteuer auf
-Liegenschaften von Gesellschaften, Vereinen und Stiftungen erheben.
-2 Der Steuerfuss dieser Steuer darf höchstens 50 Rappen pro Franken
+2
+
+Der Steuerfuss dieser Steuer darf höchstens 50 Rappen pro Franken
 Staatssteuer betragen.
+
 Art. 18
 Grundstückgewinnsteuer
 Die
@@ -282,19 +292,18 @@ d) eine Steuer auf dem Wander- oder zeitweiligen Gewerbe;
 e) eine Hundesteuer.
 2 Der Staatsrat kann ihnen die Befugnis zur Erhebung weiterer Abgaben
 erteilen.
-
-6
-
-Gemeindesteuern – G
-
-632.1
-
 Art. 24
 Gemeindereglemente
 Die in den Artikeln 14 und 23 vorgesehenen Steuern und Taxen bilden
 Gegenstand eines Gemeindereglementes, das der für die Gemeinden
 zuständigen Direktion 1) zur Genehmigung zu unterbreiten ist.
 1) Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
+
+6
+
+Gemeindesteuern – G
+
+632.1
 
 Art. 25
 Zeitweilige Abgaben
@@ -322,9 +331,13 @@ in den Artikeln 27, 28 und 29 vorgesehenen Form zur Erfüllung folgender
 Aufgaben erheben:
 a) zum Bau, zum Umbau und zum Unterhalt der Schulhäuser,
 b) für die Besoldung der Lehrer und Lehrerinnen.
-2 …
+2…
 3 Alle übrigen Schulauslagen, die nicht durch Erträge besonderer
 Stiftungen gedeckt werden, sind aus der Gemeindekasse zu bestreiten und
+dürfen unter keinen Umständen Gegenstand einer besonderen Steuer
+bilden.
+Art. 35–37
+...
 
 7
 
@@ -332,10 +345,6 @@ Gemeindesteuern – G
 
 632.1
 
-dürfen unter keinen Umständen Gegenstand einer besonderen Steuer
-bilden.
-Art. 35–37
-...
 VI. KAPITEL
 Gemeinsame Bestimmungen
 Art. 38
@@ -373,21 +382,19 @@ besonderen Steuern selbst vornehmen . Die Gemeinden bestimmen den
 Steuerwert von Liegenschaften, die in Anwendung des Gesetzes über die
 Kantonssteuern von den Steuern befreit, jedoch aufgrund des vorliegenden
 Gesetzes der Steuerpflicht unterstellt sind.
-
-8
-
-Gemeindesteuern – G
-
-632.1
-
 2 Sie erstellen alljährlich das Bezugsrodel und stellen den Steuerpflichtigen
-
 die Steuerrechnung zu.
 3 Die Gemeindesteuern können auf Grund einer Vereinbarung mit den
 interessierten Gemeinden von der Kantonalen Steuerverwaltung bezogen
 werden.
 4 Die Veranlagung und die Erhebung der Zusatzabgaben auf den
 Handänderungssteuern für Grundstückübertragungen und auf den
+8
+
+Gemeindesteuern – G
+
+632.1
+
 Erbschafts- und Schenkungssteuern werden durch die Spezialgesetzgebung
 geregelt.
 Art. 42
@@ -421,6 +428,11 @@ fest, ausser der Bezug erfolgt durch die Kantonale Steuerverwaltung.
 Bezug ausschliesslich die Bestimmungen für die entsprechenden
 Kantonssteuern anwendbar.
 3 Im Übrigen gelten die Vorschriften für die Kantonssteuer sinngemäss.
+Art. 45
+b) Ausnahme
+Für den Bezug der ausschliesslich der Gemeinde zustehenden Steuern setzt
+der Gemeinderat die Fälligkeiten fest; die Zinsen werden gemäss den
+Bestimmungen über die ordentlichen Steuern festgelegt.
 
 9
 
@@ -428,11 +440,6 @@ Gemeindesteuern – G
 
 632.1
 
-Art. 45
-b) Ausnahme
-Für den Bezug der ausschliesslich der Gemeinde zustehenden Steuern setzt
-der Gemeinderat die Fälligkeiten fest; die Zinsen werden gemäss den
-Bestimmungen über die ordentlichen Steuern festgelegt.
 Art. 46
 Vollstreckbarkeit
 Rechtskräftige
@@ -472,21 +479,20 @@ abgeändert durch Gesetz vom 7. Mai 1926;
 – das Gesetz vom 8. Mai 1930 zur Revision des Artikels 14 des
 revidierten Gesetzes vom 2. Mai 1922 über die Gemeinde- und
 Pfarreisteuern;
+– das Gesetz vom 8. Mai 1945 zur Abänderung der Artikel 5 und 20 des
+Gesetzes vom 7. Mai 1926 über die Gemeinde- und Pfarreisteuern;
+– das Gesetz vom 9. Mai 1946 betreffend Ergänzung des Gesetzes vom
+7. Mai 1926 über die Gemeinde- und Pfarreisteuern;
+
 10
 
 Gemeindesteuern – G
 
 –
 –
-–
-–
 
 632.1
 
-das Gesetz vom 8. Mai 1945 zur Abänderung der Artikel 5 und 20 des
-Gesetzes vom 7. Mai 1926 über die Gemeinde- und Pfarreisteuern;
-das Gesetz vom 9. Mai 1946 betreffend Ergänzung des Gesetzes vom
-7. Mai 1926 über die Gemeinde- und Pfarreisteuern;
 der Artikel 93 des Gesetzes vom 11. Mai 1950 über die Staatssteuern;
 der Artikel 9 Abs. 3 und 4 des Tarifs über die
 Einregistrierungsgebühren vom 4. Mai 1934.
