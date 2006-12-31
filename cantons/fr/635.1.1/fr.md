@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.1.1"
 title: "Gesetz über die Handänderungs- und Grundpfandrechtssteuern"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/25886/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/25889/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5697"
 format: "pdf"
 ---
@@ -128,7 +128,7 @@ Art. 9
 
 VII. Exonérations
 1. Transferts immobiliers
-Sont exonérés des droits de mutation:
+1 Sont exonérés des droits de mutation:
 a) les transferts immobiliers à des établissements ou corporations de droit
 public cantonal, ou à des groupements de telles corporations, dans la
 mesure où les immeubles sont affectés à un but d’éducation,
@@ -194,6 +194,7 @@ foncières ou le Service des forêts et de la faune ainsi que les transferts
 de propriétés réalisés en vue d’une régularisation peu importante de
 limites dictées par des raisons cadastrales;
 m) les cas expressément prévus par d’autres dispositions légales.
+2 Les partenaires enregistrés ont le même statut que les époux.
 Art. 10
 2. Gages immobiliers
 Sont exonérés des droits sur les gages immobiliers:
@@ -220,8 +221,6 @@ d) par le cédant du droit d’acquérir un immeuble ou une part d’immeuble,
 respectivement par le renonçant à un tel droit, et par le cédant d’un
 droit de préemption ou le renonçant à un tel droit;
 e) par le propriétaire de l’objet du gage en matière de gage immobilier.
-2 S’il y a plusieurs débiteurs, ils sont solidairement responsables du
-paiement; l’article 14 al. 2 est toutefois réservé.
 
 5
 
@@ -229,8 +228,11 @@ Droits de mutation et droits sur les gages immobiliers – L
 
 635.1.1
 
-3 Les héritiers répondent solidairement, jusqu’à concurrence de leur part
+2
 
+S’il y a plusieurs débiteurs, ils sont solidairement responsables du
+paiement; l’article 14 al. 2 est toutefois réservé.
+3 Les héritiers répondent solidairement, jusqu’à concurrence de leur part
 héréditaire, du paiement des droits et des centimes additionnels dus par le
 défunt.
 CHAPITRE II
@@ -268,15 +270,14 @@ parts acquises et sur la base de la valeur du bien-fonds et des travaux
 effectués sur l’ensemble de l’immeuble au jour de la conclusion de l’acte
 donnant lieu au transfert; par ailleurs, la plus-value afférente aux parties de
 l’immeuble soumises au droit de jouissance exclusif, et résultant
-d’aménagements particuliers effectués, ne fait l’objet d’un prélèvement
-qu’auprès du copropriétaire concerné.
-
 6
 
 Droits de mutation et droits sur les gages immobiliers – L
 
 635.1.1
 
+d’aménagements particuliers effectués, ne fait l’objet d’un prélèvement
+qu’auprès du copropriétaire concerné.
 Art. 15
 c) Participation aux frais
 En cas de participation de l’acquéreur aux frais d’infrastructure ou
@@ -313,10 +314,6 @@ g) Acquisition ou accroissement d’une participation
 Pour l’acquisition ou l’accroissement d’une participation dans une société
 immobilière, la base de calcul est donnée par la valeur vénale attribuée à
 l’immeuble en proportion des actions ou des parts sociales acquises.
-Art. 20
-II. Gages immobiliers
-Les droits sur les gages immobiliers sont prélevés sur le montant inscrit au
-registre foncier, respectivement sur son augmentation.
 
 7
 
@@ -324,6 +321,10 @@ Droits de mutation et droits sur les gages immobiliers – L
 
 635.1.1
 
+Art. 20
+II. Gages immobiliers
+Les droits sur les gages immobiliers sont prélevés sur le montant inscrit au
+registre foncier, respectivement sur son augmentation.
 CHAPITRE III
 Taux
 Art. 21
@@ -341,9 +342,12 @@ transfert.
 taux de ses centimes additionnels ainsi que de chaque modification de ce
 taux.
 Art. 23
+
 II. Gages immobiliers
+
 1 Les droits sur les gages immobiliers sont prélevés au taux de 0,75 %.
 2 Ils sont prélevés au taux de 0,40 % pour les gages immobiliers servant à
+
 garantir des prêts consentis par la Confédération en application de la
 législation sur l’encouragement de la construction et de l’accession à la
 propriété.
@@ -358,9 +362,6 @@ I. Autorités
 1 Les autorités d’application sont :
 
 a) le Conseil d’Etat ;
-b) la Direction dont relève l’impôt sur les mutations immobilières 1) (ciaprès : la Direction) ;
-c) les Registres fonciers ;
-d) les Services financiers.
 
 8
 
@@ -368,9 +369,10 @@ Droits de mutation et droits sur les gages immobiliers – L
 
 635.1.1
 
-2
-
-Le Service cantonal des contributions communique sur demande les
+b) la Direction dont relève l’impôt sur les mutations immobilières 1) (ciaprès : la Direction) ;
+c) les Registres fonciers ;
+d) les Services financiers.
+2 Le Service cantonal des contributions communique sur demande les
 éléments nécessaires à l’application de la présente loi. Ces données
 peuvent être rendues accessibles au moyen d’une procédure d’appel
 électronique.
@@ -405,14 +407,17 @@ territoire de leur district.
 districts et qu’il ne puisse pas être procédé à des taxations distinctes, il
 appartient au Registre foncier auquel est rattaché l’immeuble ayant la plus
 grande surface de procéder à la taxation dans son ensemble.
-3 Les Registres fonciers statuent d’office sur les cas d’exonération non
-dévolus à la Direction et statuent sur les demandes en restitution de l’indu.
 
 9
 
 Droits de mutation et droits sur les gages immobiliers – L
 
 635.1.1
+
+3 Les
+
+Registres fonciers statuent d’office sur les cas d’exonération non
+dévolus à la Direction et statuent sur les demandes en restitution de l’indu.
 
 Art. 28
 4. Services financiers
@@ -454,17 +459,16 @@ débiteur des droits ou son représentant à l’acte est tenu d’annoncer au
 Registre foncier compétent l’opération soumise aux droits ou la réalisation
 de la condition fondant le prélèvement des droits dans les trente jours dès
 la passation de l’acte ou dès la réalisation de la condition. Si une
-autorisation est nécessaire, le délai est suspendu tant que dure la procédure,
-et l’annonce doit avoir lieu dans les trente jours suivant la réception de
-l’autorisation.
 10
 
 Droits de mutation et droits sur les gages immobiliers – L
 
 635.1.1
 
+autorisation est nécessaire, le délai est suspendu tant que dure la procédure,
+et l’annonce doit avoir lieu dans les trente jours suivant la réception de
+l’autorisation.
 2 Les transferts d’actions ou de parts sociales au sens de l’article 4 let. e
-
 doivent être annoncés au Registre foncier dans les trente jours dès la
 première opération imposable, puis, le cas échéant, dans les trente jours à
 compter de chaque opération ultérieure.
@@ -502,11 +506,6 @@ Art. 33
 La Direction connaît des réclamations élevées à l’encontre des bordereaux,
 des décisions relatives au rappel, à une restitution de l’indu, à une
 exonération visée à l’article 9 let. a à e et à une contravention.
-Art. 34
-3. Forme et contenu
-La réclamation doit être écrite, brièvement motivée et contenir les
-conclusions du réclamant.
-1
 
 11
 
@@ -514,9 +513,11 @@ Droits de mutation et droits sur les gages immobiliers – L
 
 635.1.1
 
-2 L’autorité
-
-de réclamation peut accorder un délai supplémentaire pour
+Art. 34
+3. Forme et contenu
+1 La réclamation doit être écrite, brièvement motivée et contenir les
+conclusions du réclamant.
+2 L’autorité de réclamation peut accorder un délai supplémentaire pour
 compléter l’exposé des motifs.
 3 Les réclamations qui ne contiennent ni conclusions ni motifs sont
 irrecevables.
@@ -552,7 +553,6 @@ Art. 39
 3. Effet suspensif
 Le recours suspend l’exigibilité de la créance mais non le cours de l’intérêt
 moratoire.
-
 12
 
 Droits de mutation et droits sur les gages immobiliers – L
@@ -618,8 +618,11 @@ par ailleurs pas applicable à l’égard du tiers économiquement identique au
 débiteur lors du transfert fondant la créance ni à l’égard des bénéficiaires
 d’une libéralité du débiteur.
 Art. 45
+
 IV. Sursis et acomptes
+
 1 Si le paiement, dans le délai prévu, des droits, des centimes additionnels
+
 ou de l’amende prononcée par la Direction devait avoir pour le débiteur
 des conséquences particulièrement dures, il pourrait être accordé, sur
 demande motivée, un sursis ou la possibilité d’effectuer un versement par
@@ -643,7 +646,6 @@ VI. Rappel
 compétente ne pouvait pas connaître, une taxation définitive est restée
 incomplète, même en l’absence de faute du débiteur, l’autorité de taxation
 procède au rappel des droits et des centimes additionnels.
-
 14
 
 Droits de mutation et droits sur les gages immobiliers – L
@@ -755,8 +757,8 @@ personne morale qui aura incité, prêté son assistance ou participé, dans
 l’exercice de son activité, à la soustraction commise par un tiers.
 Art. 56
 4. Contravention au profit d’une personne morale
-1 Lorsqu’une contravention a été commise au profit d’une personne morale,
-celle-ci est punissable de l’amende.
+1 Lorsqu’une contravention a été commise au profit d’une personne
+morale, celle-ci est punissable de l’amende.
 2 L’article 55 est par ailleurs réservé à l’égard des organes ou des
 représentants de la personne morale.
 Art. 57
@@ -773,8 +775,8 @@ II. Délit
 1. Fraude
 1 Celui qui, dans le but de commettre une soustraction de droits ou de
 centimes additionnels, fait usage de titres faux, falsifiés ou inexacts quant à
-leur contenu est punissable de l’emprisonnement ou de l’amende jusqu’à
-30 000 francs.
+leur contenu est punissable d’une peine privative de liberté de trois ans au
+plus ou d’une peine pécuniaire.
 2 La répression de la soustraction des droits et des centimes additionnels est
 réservée.
 17
@@ -871,7 +873,6 @@ Art. 70
 Code de procédure civile
 Le code du 28 avril 1953 de procédure civile (RSF 270.1) est modifié
 comme il suit:
-
 19
 
 Droits de mutation et droits sur les gages immobiliers – L
