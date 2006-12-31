@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "631.11"
 title: "Vollziehungsverordnung zum Gesetz über die Rechte am Wasser"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/65062/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/65065/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12584"
 format: "pdf"
 ---
@@ -319,9 +319,9 @@ wird.
 3. verleihungsweise Benützung
 
 1 Seegebiet oder Strandboden, die zur verleihungsweisen Benützung durch provisorische Bauten oder Einrichtungen,
-wie auf Pfählen erstellte Bootshütten, Stege, Brücken, Flosse, Bojen und dergleichen beansprucht werden,
-bleiben öffentlicher Grund und werden dem Beliehenen auf jeweils höchstens zehn Jahre ohne Grundbucheintragung
-zur Benützung überlassen.
+wie auf Pfählen erstellte Bootshütten, Stege, Brücken, Flosse, Bojen und dergleichen beansprucht werden, bleiben
+öffentlicher Grund und werden dem Beliehenen auf jeweils höchstens zehn Jahre ohne Grundbucheintragung zur
+Benützung überlassen.
 2 Die Verleihung darf nur dann erfolgen, wenn sich der Gesuchsteller über die erforderliche privatrechtliche
 Berechtigung (Zugangsrecht auf der Seeanstossparzelle usw.) ausgewiesen hat.
 3 Die Verleihung kann nur mit Zustimmung des Regierungsrates übertragen werden.
@@ -350,8 +350,8 @@ Anlage
 3 Das Wasserrechtsverzeichnis wird nach See-, Fluss- und Bachgebieten, das Grundwasserverzeichnis nach
 Grundwassergebieten geführt. 12
 4 Über die öffentlichen Grundwasservorkommen wird überdies eine das ganze Kantonsgebiet umfassende Karte
-erstellt; die Tatsache, dass ein Grundwasservorkommen nicht in dieser Karte verzeichnet ist, schliesst
-dessen öffentlichen Charakter nicht aus.
+erstellt; die Tatsache, dass ein Grundwasservorkommen nicht in dieser Karte verzeichnet ist, schliesst dessen
+öffentlichen Charakter nicht aus.
 
 § 31
 
@@ -477,36 +477,35 @@ FINANZIELLE BESTIMMUNGEN
 Kaufpreis bei Abtretung von Seegrund oder Strandboden zu Eigentum (Art. 3 Abs. 2)
 
 1 Der Kaufpreis bei Abtretung von Seegrund oder Strandboden zu Eigentum beträgt je Quadratmeter für:
+
 Grundpreis
 
 Zuschlag gemäss
-Gewässerschutzgesetzgebung
-
 Total
+Gewässerschutzgesetzgebung
 
 1.
 
 im Kanton wohnende
 Schweizerbürger
 
-Fr. 20.-
+Fr. 20.–
 
-Fr. 5.-
+Fr. 5.–
 
-Fr. 25.-
+Fr. 25.–
 
 2.
 
-ausserhalb des Kantons
-wohnende Schweizerbürger
-und in der Schweiz ansässige
+ausserhalb des Kantons Fr. 30.–
+wohnende
+Schweizerbürger und in
+der Schweiz ansässige
 Ausländer
 
-Fr. 30.-
+Fr. 10.–
 
-Fr. 10.-
-
-Fr. 40.-
+Fr. 40.–
 
 3.
 
@@ -535,7 +534,7 @@ Bestimmungen vom Regierungsrat festgesetzt wird. Er beträgt:
 
 1.
 
-für den Wasserbezug zur Wärmenutzung Fr. 4.- je kW installierte Verdampferleistung;
+für den Wasserbezug zur Wärmenutzung Fr. 4.– je kW installierte Verdampferleistung;
 
 2.
 
@@ -577,44 +576,42 @@ ist, folgende jährlich zu entrichtende Nutzungsentschädigungen festzusetzen:
 
 1.
 
-2.
-14
-
-3.
-
-für die Fortleitung von Wasser
-aus öffentlichen Gewässern über die
+für die Fortleitung von Wasser aus
+öffentlichen Gewässern über die
 Kantonsgrenze,
 je Kubikmeter
 
-Fr.
+Fr. –.05
 
-für den Bezug von Steinen, Kies, Sand
-und dergleichen aus öffentlichen
-Gewässern,
+bis
+
+Fr. –.20
+
+2. 14
+
+für den Bezug von Steinen, Kies, Sand und
+dergleichen aus öffentlichen Gewässern,
 je Kubikmeter
 
-3.-
+3.–
 
 bis
 
--.05
+6.–
 
-Fr.
--.20
-
-bis
-
-6.-
-
-bis
-
-5.-
+3.
 
 für die verleihungsweise Benützung von Seegebiet:
+bis
+
+5.–
+
 a)
 
-für auf Pfählen erstellte Bootshütten, 2.Stege, Brücken sowie Flosse usw.,
+für auf Pfählen erstellte
+2.–
+Bootshütten, Stege, Brücken sowie
+Flosse usw.,
 je Quadratmeter
 mindestens jedoch
 
@@ -622,15 +619,15 @@ b)
 
 für die Boje
 
-30.30.-
+30.–
+30.–
 
 bis
 
-100.-
+100.–
 
-Für Hafenanlagen und gewerbsmässig betriebene
-Bootsanlegeplätze setzt der Regierungsrat die
-Nutzungsentschädigungen, in denen jene für Stege, Flosse,
+Für Hafenanlagen und gewerbsmässig betriebene Bootsanlegeplätze setzt der
+Regierungsrat die Nutzungsentschädigungen, in denen jene für Stege, Flosse,
 Bojen usw. inbegriffen sind, von Fall zu Fall fest.
 2 Für die übrigen verleihungsbedürftigen Wassernutzungen setzt der Regierungsrat die jährlich zu entrichtenden
 Nutzungsentschädigungen von Fall zu Fall fest.
@@ -643,11 +640,15 @@ Nutzungsentschädigungen von Fall zu Fall fest.
 
 1.
 
-Verleihung zur Fortleitung von Wasser
-aus öffentlichen Gewässern über die
+Verleihung zur Fortleitung von Wasser aus
+öffentlichen Gewässern über die
 Kantonsgrenze, je Minutenliter
 
-5.-
+Fr. 5.–
+
+bis
+
+Fr. 10.–
 
 2.
 
@@ -655,9 +656,11 @@ Verleihung zum Bezug von Steinen, Kies,
 Sand und dergleichen aus öffentlichen
 Gewässern
 
-100.- bis
+100.–
 
-1000.-
+bis
+
+1000.–
 
 3.
 
@@ -665,11 +668,11 @@ Verleihung zur Benützung von Seegebiet
 für Hafenanlagen, Bootshütten,
 Bootsstege, Bojen und dergleichen
 
-30.-
+30.–
 
 bis
 
-300.-
+300.–
 
 4.
 
@@ -677,47 +680,39 @@ Verleihung zur Nutzung der Wasserkraft
 eines öffentlichen Gewässers,
 je Bruttopferdekraft
 
-10.-
+10.–
 
 bis
 
-50.-
+50.–
 
-5.
+5. 10
 
-Verleihung zum Wasserbezug
-aus öffentlichen Gewässern zur
-Wärmenutzung
-- Grundgebühr
-- zuzüglich je kW installierte
+Verleihung zum Wasserbezug aus
+öffentlichen Gewässern zur Wärmenutzung
+– Grundgebühr
+– zuzüglich je kW installierte
 Verdampferleistung
 
-10
+6. 10
 
-6.
-10
-
-Verleihung zum Wasserbezug
-aus öffentlichen Gewässern zu anderen
+Verleihung zum Wasserbezug aus
+öffentlichen Gewässern zu anderen
 Zwecken,
 je Minutenliter
 
-bis
+200.–
+2.–
 
-Fr.
-10.-
-
-200.2.-
-
-3.-
+3.–
 
 bis
 
-6.-
+6.–
 
 2 Für andere Verleihungen wird die Verleihungsgebühr durch den Regierungsrat nach den besonderen Verhältnissen
-
 festgesetzt.
+
 3 Bei der Erneuerung einer Verleihung richtet sich die Verleihungsgebühr nach dem vorstehenden Tarif.
 
 § 55
@@ -730,11 +725,11 @@ fällig.
 
 Bewilligungen
 
-1 Für die Bewilligung zur Nutzung von Privatgewässern zur Krafterzeugung wird eine einmalige Gebühr von Fr. 5.- bis
-Fr. 20.- je Bruttopferdekraft erhoben; im übrigen unterliegen diese Anlagen der Wasserwerksteuer gemäss Art. 84 des
+1 Für die Bewilligung zur Nutzung von Privatgewässern zur Krafterzeugung wird eine einmalige Gebühr von Fr. 5.– bis
+Fr. 20.– je Bruttopferdekraft erhoben; im übrigen unterliegen diese Anlagen der Wasserwerksteuer gemäss Art. 84 des
 Wasserrechtsgesetzes 2 .
 2 Für die anderen Bewilligungen wird eine einmalige, nach den besonderen Verhältnissen festzulegende Gebühr von
-Fr. 30.- bis Fr. 1000.- erhoben.
+Fr. 30.– bis Fr. 1000.– erhoben.
 3 Bei der Erneuerung einer Bewilligung richtet sich die Bewilligungsgebühr nach den vorstehenden Bestimmungen.
 
 § 57
@@ -752,7 +747,7 @@ Verwaltungsmassnahmen
 Für Entscheide über die Beseitigung widerrechtlicher Nutzungsanlagen, die Herstellung des früheren oder des
 vorgeschriebenen Zustandes, den Widerruf von Verleihungen oder Bewilligungen sowie die Nachzahlung hinterzogener
 Wasserzinse, Wasserwerksteuern, Nutzungsentschädigungen oder Gebühren hat der Regierungsrat eine Gebühr von
-Fr. 30.- bis Fr. 500.- festzusetzen.
+Fr. 30.– bis Fr. 500.– festzusetzen.
 § 59
 
 Ausnahmen
@@ -799,15 +794,14 @@ Stichtag für Kantonsbeiträge im Jahre 1987 9
 
 Für die Beitragsfestsetzung im Jahre 1987, die auf vom Landrat bereits gutgeheissene Verbauungsetappen Bezug
 nehmen, gilt für die Berechnung der Pro-Kopf-Ausgaben der Stichtag 30. Juni 1987.
+§ 67
 
 Strafbestimmungen 7
-
-§ 67
 
 1 Unter Vorbehalt der Strafbestimmungen der Interkantonalen Verordnung betreffend die Schiffahrt auf dem
 
 Vierwaldstättersee 5 sowie des Bundesrechts werden Widerhandlungen gegen Bestimmungen dieser Verordnung und
-der sich darauf stützenden Verfügungen und Entscheide mit Haft oder Busse bestraft.
+der sich darauf stützenden Verfügungen und Entscheide mit Busse 16 bestraft.
 2 ... 8
 3 ... 8
 
@@ -927,3 +921,7 @@ Fassung gemäss Landratsbeschluss vom 22. Oktober 1997, A 1997, 1739; 1998, 39; 
 15
 
 Fassung gemäss Landratsbeschluss vom 17. April 2002, A 2002, 569, 1178; in Kraft seit 1. Januar 2003
+
+16
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
