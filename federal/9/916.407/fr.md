@@ -4,8 +4,8 @@ sr: "916.407"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/743"
 title: "Ordonnance du 10 novembre 2004 concernant l'allocation de contributions pour payer les frais d'élimination des sous-produits animaux"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/743/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-743-20050101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/743/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-743-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ les frais d’élimination des sous-produits animaux
 
 916.407
 
-du 10 novembre 2004 (Etat le 7 décembre 2004)
+du 10 novembre 2004 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 53, al. 1, et 62, al. 3, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -111,12 +111,11 @@ Voies de droit
 1 Quiconque conteste le décompte peut, dans un délai de 30 jours, demander à
 
 l’Office fédéral de l’agriculture de rendre une décision.
-2 La décision peut être attaquée dans les 30 jours devant la Commission de recours
+2 La décision est sujette à recours conformément aux dispositions générales de la
 
-du Département fédéral de l’économie.
-3 Au demeurant, les dispositions relatives à la procédure administrative fédérale sont
+procédure fédérale.6
+3 ...7
 
-applicables.
 Art. 5
 
 Dispositions transitoires
@@ -135,8 +134,16 @@ La présente ordonnance entre en vigueur le 1er janvier 2005.
 
 4
 5
+6
+
+7
 
 2
 
 RS 916.441.22
 RS 916.404.2
+Nouvelle teneur selon le ch. II 103 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
+1er janv. 2007 (RO 2006 4705).
+Abrogé par le ch. II 103 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
+Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
+(RO 2006 4705).

@@ -4,8 +4,8 @@ sr: "916.407"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/743"
 title: "Ordinanza del 10 novembre 2004 concernente l'assegnazione di contributi ai costi per l'eliminazione dei sottoprodotti di origine animale"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/743/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-743-20050101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/743/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-743-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 concernente l’assegnazione di contributi ai costi
 per l’eliminazione dei sottoprodotti di origine animale
-del 10 novembre 2004 (Stato 7 dicembre 2004)
+del 10 novembre 2004 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 53 capoverso 1 e 62 capoverso 3 della legge del 1° luglio 19661
@@ -109,10 +109,12 @@ Rimedi giuridici
 1 Chi non è d’accordo con il conteggio può chiedere entro 30 giorni all’Ufficio
 
 federale dell’agricoltura di emanare una decisione.
-2 Contro tale decisone può essere interposto ricorso entro 30 giorni presso la Com-
+2 Il
 
-missione di ricorso del Dipartimento federale dell’economia.
-3 Per il resto si applicano le disposizioni della procedura amministrativa federale.
+ricorso contro tale decisione è retto dalle disposizioni generali concernenti
+l’organizzazione giudiziaria.6
+
+3 ...7
 
 Art. 5
 
@@ -133,8 +135,17 @@ La presente ordinanza entra in vigore il 1° gennaio 2005.
 
 4
 5
+6
+
+7
 
 2
 
 RS 916.441.22
 RS 916.404.2
+Nuovo testo giusta il n. II 103 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+Abrogato dal n. II 103 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).

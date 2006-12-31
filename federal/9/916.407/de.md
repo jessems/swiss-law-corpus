@@ -4,8 +4,8 @@ sr: "916.407"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/743"
 title: "Verordnung vom 10. November 2004 über die Ausrichtung von Beiträgen an die Kosten der Entsorgung von tierischen Nebenprodukten"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/743/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-743-20050101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/743/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-743-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ der Entsorgung von tierischen Nebenprodukten
 
 916.407
 
-vom 10. November 2004 (Stand am 7. Dezember 2004)
+vom 10. November 2004 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 53 Absatz 1 und 62 Absatz 3 des Tierseuchengesetzes
@@ -109,10 +109,10 @@ Rechtsmittel
 1 Wer mit der Abrechnung nicht einverstanden ist, kann innert 30 Tagen beim Bun-
 
 desamt für Landwirtschaft eine Verfügung verlangen.
-2 Gegen die Verfügung kann innert 30 Tagen Beschwerde bei der Rekurskommis-
+2 Die Verfügung unterliegt der Beschwerde nach den allgemeinen Bestimmungen
 
-sion des Eidgenössischen Volkswirtschaftsdepartements erhoben werden.
-3 Im Übrigen gelten die Bestimmungen der Bundesverwaltungsrechtspflege.
+über die Bundesrechtspflege.6
+3 ...7
 
 Art. 5
 
@@ -132,8 +132,16 @@ Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 
 4
 5
+6
+
+7
 
 2
 
 SR 916.441.22
 SR 916.404.2
+Fassung gemäss Ziff. II 103 der V vom 8. Nov. 2006 über die Anpassung von
+Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit
+1. Jan. 2007 (AS 2006 4705).
+Aufgehoben durch Ziff. II 103 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
+1. Jan. 2007 (AS 2006 4705).
