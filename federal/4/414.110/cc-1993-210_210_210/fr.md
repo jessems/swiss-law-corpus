@@ -4,8 +4,8 @@ sr: "414.110"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/210_210_210"
 title: "Loi fédérale du 4 octobre 1991 sur les écoles polytechniques fédérales (Loi sur les EPF)"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20060101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les écoles polytechniques fédérales
 414.110
 
 (Loi sur les EPF)
-du 4 octobre 1991 (Etat le 13 décembre 2005)
+du 4 octobre 1991 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 27 et 27sexies de la constitution1,2
@@ -1034,31 +1034,32 @@ Art. 3747
 
 Voies de recours
 
-1 Les décisions des organes des EPF et des établissements de recherche peuvent faire
+1 La procédure de recours est régie par les dispositions générales de la procédure
 
-l’objet d’un recours devant la Commission de recours interne des EPF (art. 37a).
-2 Les décisions du Conseil des EPF et de la Commission de recours interne des EPF
+fédérale, à moins que la présente loi n’en dispose autrement.
+2 Le Conseil des EPF, les EPF et les établissements de recherche ont qualité pour
 
-peuvent faire l’objet d’un recours:
+recourir contre les décisions rendues sur recours s’ils ont statué dans la même cause
+à titre de première instance. Les assemblées des écoles ont qualité pour recourir si la
+décision attaquée a trait à leur participation.
+3 La commission de recours des EPF statue sur les recours contre les décisions
+
+rendues par les EPF et les établissements de recherche concernant:
 a.
 
-dans le cas de rapports de travail: devant la Commission de recours en
-matière de personnel;
+les rapports de travail de droit public;
 
 b.
 
-dans les autres cas: devant la Commission de recours des EPF.
+l’admission à la formation;
 
-3 Les EPF, les établissements de recherche et les assemblées des écoles ont qualité
+c.
 
-pour recourir contre les décisions de la Commission de recours interne des EPF; les
-assemblées des écoles ne peuvent recourir que dans les cas ayant trait à leur participation.
-4 Le grief de l’inopportunité ne peut pas être invoqué en cas de recours contre des
+les résultats d’examens et de promotions.
 
-décisions portant sur les résultats d’examens et de promotions.
-5 Pour le surplus, la procédure est régie par les dispositions sur la procédure admi-
+4 Le grief de l’inopportunité ne peut être invoqué en cas de recours contre des déci-
 
-nistrative fédérale.
+sions portant sur les résultats d’examens et de promotions.
 Art. 37a48
 
 Commission de recours interne des EPF
@@ -1084,8 +1085,8 @@ ainsi que la création de chambres munies d’un pouvoir de décision indépenda
 
 Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4265 4277; FF 2002 3251).
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
+Nouvelle teneur selon le ch. 36 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4265 4277; FF 2002 3251).
 
@@ -1113,15 +1114,15 @@ c.
 
 se sert d’un titre laissant accroire qu’il lui a été conféré par une EPF,
 
-sera punie des arrêts ou de l’amende.
+sera punie des arrêts ou de l’amende.49
 2 La poursuite pénale est du ressort des cantons.
 
-Chapitre 849 Dispositions finales
+Chapitre 850 Dispositions finales
 Section 1
-Haute surveillance; dispositions d’exécution50
+Haute surveillance; dispositions d’exécution51
 Art. 39
 
-...51
+...52
 
 1 Le Conseil fédéral exerce la haute surveillance sur les EPF et sur les établissements
 
@@ -1137,80 +1138,68 @@ clure des conventions internationales.
 conclure des conventions internationales. Il consulte les associations de personnel
 avant d’arrêter des dispositions concernant les rapports de service.
 
-Section 2
-
-Modification du droit en vigueur52
-
-Art. 40
-
-Abrogation et modification du droit en vigueur53
-
-1 Sont abrogés:
-
-1.
-
 49
+
 50
 51
 52
-53
-54
 
 16
 
-la loi fédérale du 7 février 1854 sur la création d’une école polytechnique
-suisse54;
-
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
 Anciennement chap. 6. Nouvelle teneur selon le ch. I de la LF du 21 mars 2003,
 en vigueur depuis le 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
 Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4265 4277; FF 2002 3251).
 Abrogé par le ch. I de la LF du 21 mars 2003, avec effet au 1er janv. 2004
 (RO 2003 4265 4277; FF 2002 3251).
-Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4265 4277; FF 2002 3251).
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
-[RS 4 109; RO 1959 557, 1970 1085 art. 17 al. 1 et 3, 1979 114 art. 70]
 
 414.110
 
 Loi sur les EPF
 
+Section 2
+
+Modification du droit en vigueur53
+
+Art. 40
+
+Abrogation et modification du droit en vigueur54
+
+1 Sont abrogés:
+
+1.
+
+la loi fédérale du 7 février 1854 sur la création d’une école polytechnique
+suisse55;
+
 2.
 
 la loi fédérale du 11 décembre 1964 concernant la compétence de fixer les
-prestations de la Confédération aux anciens professeurs de l’Ecole polytechnique fédérale et à leurs survivants55;
+prestations de la Confédération aux anciens professeurs de l’Ecole polytechnique fédérale et à leurs survivants56;
 
 3.
 
-les arrêtés fédéraux des 24 juin 197056, 20 juin 197557, 21 mars 198058 et
-26 juin 198559 sur les Ecoles polytechniques fédérales (Réglementation transitoire).
+les arrêtés fédéraux des 24 juin 197057, 20 juin 197558, 21 mars 198059 et
+26 juin 198560 sur les Ecoles polytechniques fédérales (Réglementation transitoire).
 
-2 Les lois mentionnées ci-après sont modifiées comme suit:60
+2 Les lois mentionnées ci-après sont modifiées comme suit:61
 
-1. Loi fédérale du 6 octobre 1989 sur les finances de la Confédération61
+1. Loi fédérale du 6 octobre 1989 sur les finances de la Confédération62
 Art. 1, al. 3
 Abrogé
 Art. 35, al. 2, 1re phrase
 ...
-2. Loi fédérale du 7 octobre 1983 sur la recherche62
+2. Loi fédérale du 7 octobre 1983 sur la recherche63
 Art. 16, al. 1
 ...
-3. Loi fédérale du 20 décembre 1968 sur la procédure administrative63
+3. Loi fédérale du 20 décembre 1968 sur la procédure administrative64
 Art. 71d, let. i
 ...
-
-Section 364
-Dispositions transitoires de la modification du 21 mars 2003
-Art. 40a
-
-Passage aux nouveaux rapports de travail
-
-Le Conseil des EPF est autorisé à mettre un terme au mandat des professeurs ordinaires et des professeurs associés à un moment de son choix et à réglementer le passage
-aux nouveaux rapports de travail. Cette réglementation est soumise à l’approbation
-du Conseil fédéral.
-
+53
+54
 55
 56
 57
@@ -1219,9 +1208,15 @@ du Conseil fédéral.
 60
 61
 62
+
 63
 64
 
+Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4265 4277; FF 2002 3251).
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis
+le 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
+[RS 4 109; RO 1959 557, 1970 1085 art. 17 al. 1 et 3, 1979 114 art. 70]
 [RO 1965 421]
 [RO 1970 1085, 1975 1759, 1980 886]
 [RO 1975 1759]
@@ -1229,18 +1224,29 @@ du Conseil fédéral.
 [RO 1985 1452]
 Cet al. a été introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
-RS 611.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
+[RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice
+ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7,
+2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191,
+2004 1633 ch. I 6 1985 annexe ch. II 3 2143. RO 2006 1275 art. 64]
 RS 420.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 172.021. La modification mentionnée ci-dessous est insérée dans ladite loi.
-Introduite le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4265 4277; FF 2002 3251).
 
 17
 
 414.110
-Art. 40b
 
 Haute école
+
+Section 365
+Dispositions transitoires de la modification du 21 mars 2003
+Art. 40a
+
+Passage aux nouveaux rapports de travail
+
+Le Conseil des EPF est autorisé à mettre un terme au mandat des professeurs ordinaires et des professeurs associés à un moment de son choix et à réglementer le passage
+aux nouveaux rapports de travail. Cette réglementation est soumise à l’approbation
+du Conseil fédéral.
+Art. 40b
 
 Transfert à la Caisse fédérale de pensions
 
@@ -1279,27 +1285,44 @@ statuer sur les recours visés à l’art. 37, al. 1.
 
 est compétente pour statuer sur les recours pendants devant le Conseil des EPF.
 
+65
+
+18
+
+Introduite le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4265 4277; FF 2002 3251).
+
+414.110
+
+Loi sur les EPF
+
 Section 4
 
-Référendum et entrée en vigueur65
+Référendum et entrée en vigueur66
 
 Art. 41
 
-...66
+...67
 
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er février 199367
+Date de l’entrée en vigueur: 1er février 199368
 
-65
 66
 67
-
-18
+68
 
 Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4265 4277; FF 2002 3251).
 Abrogé par le ch. I de la LF du 21 mars 2003, avec effet au 1er janv. 2004
 (RO 2003 4265 4277; FF 2002 3251).
 ACF du 13 janv. 1993 (RO 1993 221).
+
+19
+
+414.110
+
+20
+
+Haute école
