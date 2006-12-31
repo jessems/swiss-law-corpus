@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1949/228_232_233"
 title: "Règlement d'exécution du 1<sup>er</sup> mars 1949 de la loi fédérale sur le séjour et l'établissement des étrangers (RSEE)"
 short: "RSEE"
 lang: "fr"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1949/228_232_233/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1949-228_232_233-20060401-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1949/228_232_233/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1949-228_232_233-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des étrangers
 142.201
 
 (RSEE1)
-du 1er mars 1949 (Etat le 28 mars 2006)
+du 1er mars 1949 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 25 de la loi fédérale du 26 mars 19312 sur le séjour et l’établissement
@@ -78,7 +78,8 @@ ner à son logeur, pour lui permettre de l’annoncer à l’autorité, des
 indications complètes et véridiques.
 2 L’étranger est tenu de déclarer son arrivée, et son logeur d’annoncer,
 
-même si avant d’entrer en Suisse l’étranger a demandé une autorisation de séjour ou d’établissement ... et reçu l’assurance que sa demande serait agréée.
+même si avant d’entrer en Suisse l’étranger a demandé une autorisation de séjour ou d’établissement ... et reçu l’assurance que sa
+demande serait agréée.
 3 Une
 
 absence relativement courte à l’étranger n’interrompt pas le
@@ -102,13 +103,14 @@ tenus de déclarer leur arrivée dès le moment où leur activité a duré
 plus de huit jours dans l’année civile. Les étrangers employés dans les
 secteurs de la construction, du génie civil et du second œuvre, de la
 restauration et de l’hôtellerie, du nettoyage industriel ou domestique,
-de la surveillance et de la sécurité ainsi que dans le secteur du commerce itinérant selon l’art. 2, al. 1, let. a et b, de la loi fédérale du 23
-mars 2001 sur le commerce itinérant4 sont dans tous les cas tenus de
-déclarer leur arrivée avant d’exercer une activité lucrative. L’annonce
-doit dans tous les cas intervenir au plus tard huit jours avant le début
-des travaux. A la demande de l’étranger, l’autorité confirme la réception de l’annonce. L’art. 6 de l’ordonnance du 21 mai 2003 sur les
-travailleurs détachés en Suisse5 est applicable par analogie en ce qui
-concerne le contenu de l’annonce.6
+de la surveillance et de la sécurité ainsi que dans le secteur du commerce itinérant selon l’art. 2, al. 1, let. a et b, de la loi fédérale du
+23 mars 2001 sur le commerce itinérant4 sont dans tous les cas tenus
+de déclarer leur arrivée avant d’exercer une activité lucrative.
+L’annonce doit dans tous les cas intervenir au plus tard huit jours avant
+le début des travaux. A la demande de l’étranger, l’autorité confirme la
+réception de l’annonce. L’art. 6 de l’ordonnance du 21 mai 2003 sur
+les travailleurs détachés en Suisse5 est applicable par analogie en ce
+qui concerne le contenu de l’annonce.6
 7 Lorsque les étrangers tenus de déclarer leur arrivée dans les trois
 
 mois se rendent en Suisse à plusieurs reprises pour des séjours inférieurs à trois mois, ils doivent en tout cas déclarer leur arrivée dès que
@@ -123,10 +125,10 @@ mois.
 
 RS 943.1
 RS 823.201
-Nouvelle teneur selon le ch. 2 de l'annexe à l'O du 9 déc. 2005, en vigueur depuis le
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 9 déc. 2005, en vigueur depuis le
 1er avril 2006 (RO 2006 965).
 
-Séjour et établissement des étrangers – R d'ex.
+Séjour et établissement des étrangers – R d’ex.
 
 142.201
 
@@ -179,7 +181,7 @@ durée, par exemple l’engagement d’un artiste en tournée, sera assimilée �
 11
 
 RS 943.11
-Nouvelle teneur selon le ch. 2 de l'annexe à l'O du 9 déc. 2005, en vigueur depuis le
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 9 déc. 2005, en vigueur depuis le
 1er avril 2006 (RO 2006 965).
 Abrogés par l’art. 57 al. 2 de l’O du 6 oct. 1986 limitant le nombre des étrangers, dans la
 teneur du 6 oct. 1986 (RO 1986 1791).
@@ -253,7 +255,7 @@ exercer une profession, ne doivent lui être délivrées que s’il a déjà
 Abrogé par l’art. 57 al. 2 de l’O du 6 oct. 1986 limitant le nombre des étrangers, dans la
 teneur du 6 oct. 1986 (RO 1986 1791).
 
-Séjour et établissement des étrangers – R d'ex.
+Séjour et établissement des étrangers – R d’ex.
 
 142.201
 
@@ -346,7 +348,8 @@ arrivée et à faire régler leurs conditions de résidence;
 
 b.
 
-afin que tous les faits importants pour la procédure subséquente soient établis dès le début et que les déclarations et indications du requérant soient mises par écrit;
+afin que tous les faits importants pour la procédure subséquente soient établis dès le début et que les déclarations et
+indications du requérant soient mises par écrit;
 
 c.
 
@@ -405,7 +408,7 @@ travail, fondation d’un commerce, participation à une entreprise, etc.
 Abrogés par l’art. 57 al. 2 de l’O du 6 oct. 1986 limitant le nombre des étrangers, dans la
 teneur du 6 oct. 1986 (RO 1986 1791).
 
-Séjour et établissement des étrangers – R d'ex.
+Séjour et établissement des étrangers – R d’ex.
 
 142.201
 
@@ -526,7 +529,7 @@ dans la teneur du 6 oct. 1986 (RO 1986 1791).
 Nouvelle teneur selon le ch. I de l’O du 20 avril 1983, en vigueur depuis le
 1er juillet 1983 (RO 1983 534).
 
-Séjour et établissement des étrangers – R d'ex.
+Séjour et établissement des étrangers – R d’ex.
 
 142.201
 
@@ -591,7 +594,8 @@ teneur du 6 oct. 1986 (RO 1986 1791). Nouvelle teneur selon l’art. 57 al. 2 de
 Droit de cité. Etablissement. Séjour
 
 Art. 14
-Etendue territoriale des
+Etendue
+territoriale des
 autorisations.
 Changement de
 canton
@@ -641,15 +645,16 @@ réglé les conditions de résidence, il ne sera pas réputé avoir changé de
 canton, même si son séjour dure un certain temps. Les dispositions des
 al. 5 et 6 du présent article sont applicables dans ce cas. Sont réservés
 les arrangements d’une autre nature passés entre les cantons intéressés.
-8 Si l’étranger est en détention préventive, ou placé dans un établisse-
 
-ment pénitentiaire, une maison d’internement, une maison d’éducation
 10
 
-Séjour et établissement des étrangers – R d'ex.
+Séjour et établissement des étrangers – R d’ex.
 
 142.201
 
+8 Si l’étranger est en détention préventive, ou placé dans un établisse-
+
+ment pénitentiaire, une maison d’internement, une maison d’éducation
 au travail, un asile pour buveurs ou encore s’il doit être interné dans
 une maison de santé, sis dans le canton qui a réglé ses conditions de
 résidence ou dans un autre canton, l’autorisation qu’il a possédée
@@ -693,8 +698,7 @@ l’étranger, de la durée de son séjour en Suisse et du préjudice qu’il
 aurait à subir avec sa famille du fait de l’expulsion. Si une expulsion
 paraît, à la vérité, fondée en droit selon l’art. 10, al. 1, let. a ou b, de la
 loi, mais qu’en raison des circonstances elle ne soit pas opportune,
-l’étranger sera menacé d’expulsion. La menace d’expulsion sera notifiée sous forme de décision écrite et motivée qui précisera ce que l’on
-attend de l’étranger.
+l’étranger sera menacé d’expulsion. La menace d’expulsion sera noti-
 
 11
 
@@ -702,6 +706,8 @@ attend de l’étranger.
 
 Droit de cité. Etablissement. Séjour
 
+fiée sous forme de décision écrite et motivée qui précisera ce que l’on
+attend de l’étranger.
 4 Les étrangers autorisés, en qualité d’anciens émigrants ou d’anciens
 
 réfugiés, à séjourner durablement en Suisse conformément à l’art. 1 de
@@ -754,7 +760,7 @@ Internement
 qui n’est au bénéfice d’aucune autorisation peut être
 obligé en tout temps et sans procédure spéciale de quitter la Suisse ou,
 le cas échéant, être refoulé; il en est de même dans le cas prévu à
-l’art. 1, al. 1, du présent règlement. Les autorités de police et les organes du contrôle à la frontière refouleront, si possible à leur arrivée, les
+l’art. 1, al. 1, du présent règlement. Les autorités de police et les orga-
 
 [RO 63 141. RO 1949 I 225 art. 3]
 Cette disposition est abrogée.
@@ -762,10 +768,11 @@ Nouvelle dénomination selon l’art. 1 de l’ACF du 23 avril 1980 concernant l
 des dispositions du droit fédéral aux nouvelles dénominations des départements et des
 offices (non publié).
 
-Séjour et établissement des étrangers – R d'ex.
+Séjour et établissement des étrangers – R d’ex.
 
 142.201
 
+nes du contrôle à la frontière refouleront, si possible à leur arrivée, les
 étrangers qui, pour des raisons personnelles, n’ont manifestement
 aucune chance d’obtenir une autorisation ...23.
 2 Les
@@ -800,11 +807,15 @@ d’espèce (décisions à l’endroit d’un étranger déterminé).
 5 ...24
 
 Art. 18
-Compétence des 1 L’autorité cantonale doit, déjà lors de la première requête d’un étranautorités cantonales et fédérales ger, examiner si en raison des circonstances et des intentions du requé-
+Compétence des
+autorités
+cantonales et
+fédérales
 
-rant, elle n’est pas tenue de demander l’approbation de l’Office fédéral
+1 L’autorité cantonale doit, déjà lors de la première requête d’un étran-
+
+ger, examiner si en raison des circonstances et des intentions du requérant, elle n’est pas tenue de demander l’approbation de l’Office fédéral
 des migrations.
-
 2 Sont seuls considérés comme écoliers ou étudiants les étrangers qui
 
 fréquentent un établissement d’instruction. Les cantons n’ont le droit
@@ -857,6 +868,12 @@ Art. 19
 Procédure
 d’approbation
 
+25
+26
+27
+
+14
+
 1 La requête de l’étranger sera transmise à l’Office fédéral des migra-
 
 tions, avec la décision cantonale, les papiers de légitimation, le cas
@@ -864,15 +881,6 @@ tions, avec la décision cantonale, les papiers de légitimation, le cas
 du dossier et si possible aussi l’extrait du casier judiciaire de
 l’étranger; l’Office fédéral des migrations peut exiger que le dossier
 soit complété.
-2 L’Office
-
-fédéral des migrations peut refuser d’approuver l’autorisation cantonale, en restreindre la portée, ou approuver d’avance une
-
-25
-26
-27
-
-14
 
 Abrogés par l’artr. 57 al. 2 de l’O du 6 oct. 1986 limitant le nombre des étrangers, dans la
 teneur du 6 oct. 1986 (RO 1986 1791).
@@ -882,15 +890,19 @@ Nouvelle teneur selon le ch. I 31 de l’O du 26 juin 1996 sur l’attribution d
 compétences de décision dans l’administration fédérale, en vigueur depuis le
 1er août 1996 (RO 1996 2243).
 
-Séjour et établissement des étrangers – R d'ex.
+Séjour et établissement des étrangers – R d’ex.
 
 142.201
 
+2 L’Office
+
+fédéral des migrations peut refuser d’approuver l’autorisation cantonale, en restreindre la portée, ou approuver d’avance une
 autorisation d’une autre nature ou plus étendue. A moins qu’il n’en
 décide autrement d’une manière expresse, tout canton peut accorder
 des autorisations dans les limites de l’approbation donnée; un canton
 ne peut octroyer une autorisation en dehors de ces limites sans requérir
 à nouveau l’approbation de l’Office fédéral des migrations. L’approbation ne donne à l’étranger aucun droit à une autorisation.
+
 3 Lorsque
 
 l’Office fédéral des migrations consent que l’étranger
@@ -916,13 +928,11 @@ forme
 
 al. 2, de la loi) et les révocations (art. 9, al. 2, let. a et b, et al. 4, de la
 loi) doivent être motivés de manière détaillée.
-2 Les recours doivent être adressés au Département fédéral de justice et
-
-police en deux exemplaires.
+2 ...28
 3 Les autorités fédérales rédigeront leurs décisions dans la langue dont
 
 aura usé l’autorité cantonale.
-Art. 2128
+Art. 2129
 Art. 22
 Calcul des délais
 
@@ -931,17 +941,15 @@ Calcul des délais
 nance, le jour où le délai commence à courir n’est pas compté. Dans le
 calcul des délais de l’art. 2 du présent règlement, le jour de chaque
 entrée est cependant compté chaque fois.
-2 Lorsque le dernier jour d’un délai tombe un dimanche ou un jour
 
-officiellement férié, le délai expire le premier jour utile qui suit.29
-Cette disposition n’est pas applicable aux délais fixés par une autorité.
 28
+
 29
 
+Abrogé par le ch. II 2 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil
+fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
+(RO 2006 4705).
 Abrogé par l’art. 16 de l’O du 12 nov. 1980 sur l’asile [RO 1980 1730].
-Voir toutefois, pour la procédure fédérale, l’art. 20 al. 3 PA (RS 172.021) et, pour la
-procédure cantonale, la LF du 21 juin 1963 sur la supputation des délais comprenant un
-samedi (RS 173.110.3).
 
 15
 
@@ -949,6 +957,10 @@ samedi (RS 173.110.3).
 
 Droit de cité. Etablissement. Séjour
 
+2 Lorsque le dernier jour d’un délai tombe un dimanche ou un jour
+
+officiellement férié, le délai expire le premier jour utile qui suit.30
+Cette disposition n’est pas applicable aux délais fixés par une autorité.
 Lorsque l’autorité fixe un délai, elle doit indiquer, si possible, le jour
 où il prend fin.
 3 Les requêtes doivent être remises à l’autorité ou déposées à la poste
@@ -959,12 +971,11 @@ Surveillance
 
 1 Le Département fédéral de justice et police surveille l’exécution de la
 
-loi et du présent règlement.30
+loi et du présent règlement.31
 1bis L’Office fédéral des migrations donne les instructions nécessaires
-
 et prescrit en outre les indications statistiques que les cantons doivent
-fournir.31
-2 Le Département fédéral de justice et police détermine32 le statut à
+fournir.32
+2 Le Département fédéral de justice et police détermine33 le statut à
 accorder en matière de police des étrangers aux représentants des Etats
 étrangers, aux autres fonctionnaires étrangers qui ont leur centre
 d’activité en Suisse, ainsi qu’aux membres d’organisations internationales.
@@ -973,20 +984,17 @@ Art. 24
 Dispositions
 transitoires
 
-1 et 2 ...33
+1 et 2 ...34
 3 Les demandes fondées sur l’art. 1 de l’arrêté du Conseil fédéral du
 
-7 mars 194734 modifiant les prescriptions sur la police des étrangers
+7 mars 194735 modifiant les prescriptions sur la police des étrangers
 (arrêté abrogé) doivent être adressées à une autorité cantonale ou
 fédérale le 30 juin 1949 au plus tard.
 4 Restent valables et sont considérées comme expulsions prononcées
 
 en vertu de l’art. 10 de la loi revisée, celles qui l’ont été sous l’empire
-de l’art. 10 de l’ancienne loi35 tel qu’il avait été complété par l’art. 5
-de l’arrêté du Conseil fédéral du 17 octobre 193936 modifiant les
-prescriptions sur la police des étrangers et par l’art. 7 de l’arrêté du
-Conseil fédéral du 7 mars 194737 modifiant les prescriptions sur la
-police des étrangers.
+de l’art. 10 de l’ancienne loi36 tel qu’il avait été complété par l’art. 5
+
 30
 
 31
@@ -994,13 +1002,16 @@ police des étrangers.
 32
 
 33
+
 34
 35
 36
-37
 
 16
 
+Voir toutefois, pour la procédure fédérale, l’art. 20 al. 3 PA (RS 172.021) et, pour la
+procédure cantonale, la LF du 21 juin 1963 sur la supputation des délais comprenant un
+samedi (RS 173.110.3).
 Nouvelle teneur selon le ch. I 31 de l’O du 26 juin 1996 sur l’attribution de nouvelles
 compétences de décision dans l’administration fédérale, en vigueur depuis le
 1er août 1996 (RO 1996 2243).
@@ -1014,21 +1025,23 @@ Abrogés par l’art. 57 al. 2 de l’O du 6 oct. 1986 limitant le nombre des é
 teneur du 18 oct. 1989 (RS 823.21).
 [RO 63 141. RO 1949 I 225 art. 3]
 [RS 1 113]
-[RO 55 1167. RO 63 141 art. 11 al. 2 let. a]
-[RO 63 141. RO 1949 I 225 art. 3]
 
-Séjour et établissement des étrangers – R d'ex.
+Séjour et établissement des étrangers – R d’ex.
 
 142.201
 
+de l’arrêté du Conseil fédéral du 17 octobre 193937 modifiant les
+prescriptions sur la police des étrangers et par l’art. 7 de l’arrêté du
+Conseil fédéral du 7 mars 194738 modifiant les prescriptions sur la
+police des étrangers.
 5 Le
 
 présent règlement abroge l’ordonnance d’exécution de la loi
-fédérale sur le séjour et l’établissement des étrangers, du 5 mai 193338,
-l’arrêté du Conseil fédéral du 17 octobre 194739 complétant cette
-ordonnance, l’arrêté du Conseil fédéral du 7 avril 193340 concernant le
+fédérale sur le séjour et l’établissement des étrangers, du 5 mai 193339,
+l’arrêté du Conseil fédéral du 17 octobre 194740 complétant cette
+ordonnance, l’arrêté du Conseil fédéral du 7 avril 193341 concernant le
 traitement des réfugiés politiques et l’arrêté du Conseil fédéral du
-20 janvier 194841 concernant la collaboration des autorités de police
+20 janvier 194842 concernant la collaboration des autorités de police
 des étrangers et des offices du travail.
 6 Le présent règlement entre en vigueur le 21 mars 1949 en même
 
@@ -1036,11 +1049,15 @@ temps que la loi revisée sur le séjour et l’établissement des étrangers
 (LF du 8 oct. 1948 modifiant et complétant la loi sur le séjour et
 l’établissement des étrangers).
 
+37
 38
 39
 40
 41
+42
 
+[RO 55 1167. RO 63 141 art. 11 al. 2 let. a]
+[RO 63 141. RO 1949 I 225 art. 3]
 [RO 49 289; RS 1 129 art. 14 al. 2 let. a; RO 63 1123]
 [RO 63 1123]
 [RO 49 207]
