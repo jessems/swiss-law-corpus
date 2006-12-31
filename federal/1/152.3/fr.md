@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/355"
 title: "Loi fédérale du 17 décembre 2004 sur le principe de la transparence dans l'administration (Loi sur la transparence, LTrans)"
 short: "LTrans"
 lang: "fr"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/355/20060701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-355-20060701-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/355/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-355-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -191,9 +191,10 @@ Art. 7
 
 Exceptions
 
-1 Le droit d’accès est limité, différé ou refusé, lorsque l’accès à un document offi-
+1 Le
 
-ciel:
+droit d’accès est limité, différé ou refusé, lorsque l’accès à un document
+officiel:
 a.
 
 est susceptible de porter notablement atteinte au processus de la libre formation de l’opinion et de la volonté d’une autorité qui est soumise à la présente
@@ -411,20 +412,16 @@ données personnelles.
 3 Une décision est rendue dans un délai de 20 jours à compter de la date de réception
 
 de la recommandation ou de la requête en décision au sens de l’al. 1.
-Art. 16
+Art. 167
 
 Recours
 
-1 La décision peut faire l’objet d’un recours devant la Commission fédérale de la
+1 La procédure de recours est régie par les dispositions générales de la procédure
 
-protection des données et de la transparence (commission) selon l’art. 33 LPD7.
-2 Le refus de statuer ou le dépassement du délai sont assimilés à une décision.
-3 Dans le cadre de la procédure de recours, la commission a accès aux documents
-officiels même s’ils sont protégés par le secret.
-4 Elle statue dans un délai de 2 mois.
-5 Au surplus la procédure de recours est régie par les dispositions générales de la
+fédérale.
+2 Les autorités de recours ont aussi accès aux documents officiels protégés par le
 
-procédure fédérale.
+secret.
 Art. 17
 
 Emoluments
@@ -461,19 +458,22 @@ Tâches et compétences
 
 En vertu de la présente loi, le Préposé fédéral à la protection des données et à la
 transparence (préposé) selon l’art. 26 LPD8 a en particulier les tâches et compétences suivantes:
+a.
+
 7
+8
 
 6
 
+conduire la procédure de médiation (art. 13) et formuler une recommandation (art. 14) lorsque la médiation n’aboutit pas;
+
+Nouvelle teneur selon le ch. 7 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 RS 235.1
 
 Loi sur la transparence
 
 152.3
-
-a.
-
-conduire la procédure de médiation (art. 13) et formuler une recommandation (art. 14) lorsque la médiation n’aboutit pas;
 
 b.
 
@@ -542,9 +542,6 @@ Disposition transitoire
 
 La présente loi s’applique aux documents officiels qui ont été produits ou reçus par
 l’autorité après son entrée en vigueur.
-8
-
-RS 235.1
 
 7
 
