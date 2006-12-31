@@ -4,8 +4,8 @@ sr: "831.309"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/664"
 title: "Verordnung 05 vom 24. September 2004 über Anpassungen bei den Ergänzungsleistungen zur AHV/IV"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/664/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-664-20050101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/664/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-664-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,36 +15,19 @@ zur AHV/IV
 
 831.309
 
-vom 24. September 2004 (Stand am 19. Oktober 2004)
+vom 24. September 2004 (Stand am 17. Oktober 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 4 und 10 Absatz 1bis des Bundesgesetzes
 vom 19. März 19651 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
 Invalidenversicherung (ELG),
 verordnet:
-Art. 1
-
-Anpassung der Beträge für den allgemeinen Lebensbedarf
-
-Die Beträge für den allgemeinen Lebensbedarf nach Artikel 3b Absatz 1 Buchstabe a ELG werden erhöht:
-a.
-
-für Alleinstehende: auf mindestens 16 040 und höchstens 17 640 Franken;
-
-b.
-
-für Ehepaare: auf mindestens 24 060 und höchstens 26 460 Franken;
-
-c.
-
-für Waisen und Kinder, die einen Anspruch auf Kinderrente der AHV oder
-IV begründen: auf mindestens 8425 und höchstens 9225 Franken.
-
+Art. 12
 Art. 2
 
 Änderung bisherigen Rechts
 
-Die Verordnung 03 vom 20. September 20022 über Anpassungen bei den Ergänzungsleistungen zur AHV/IV wird wie folgt geändert:
+Die Verordnung 03 vom 20. September 20023 über Anpassungen bei den Ergänzungsleistungen zur AHV/IV wird wie folgt geändert:
 Art. 1
 Aufgehoben
 Art. 3
@@ -57,6 +40,9 @@ AS 2004 4371
 1
 SR 831.30
 2
+Aufgehoben durch Art. 2 der V 07 vom 22. Sept. 2006 über Anpassungen bei den
+Ergänzungsleistungen zur AHV/IV, mit Wirkung seit 1. Jan. 2007 (SR 831.310).
+3
 SR 831.308
 
 1
