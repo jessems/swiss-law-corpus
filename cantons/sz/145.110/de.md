@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "145.110"
 title: "Personal- und Besoldungsverordnung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/84508/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/84510/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17115"
 format: "pdf"
 ---
@@ -77,7 +77,7 @@ Ausschreibung
 Freie Stellen, die im Stellenplan enthalten sind, werden zur Bewerbung öffentlich ausgeschrieben.
 2
 Der Regierungsrat kann begründete Ausnahmen gestatten.
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 1
 
@@ -236,7 +236,7 @@ a) Ablauf einer befristeten Anstellung;
 b) Anspruch auf eine ganze Rente der Eidg. Invalidenversicherung;
 c) Erreichen der Altersgrenze am Letzten des Monats, in welchem der Mitarbeiter das 65. Altersjahr vollendet;
 d) Tod.
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 3
 
@@ -375,7 +375,7 @@ Eidg. Invalidenversicherung, entspricht die Höhe der Überbrückungsrente drei
 Vierteln, der Hälfte bzw. einem Viertel davon. Besteht ein Anspruch auf eine
 ganze Rente der Eidg. Invalidenversicherung, entfällt der Anspruch auf eine
 Überbrückungsrente.
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 5
 
@@ -520,7 +520,7 @@ Er kann verlangen, dass falsche persönliche Daten berichtigt und unvollständig
 
 2
 
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 7
 
@@ -678,7 +678,7 @@ In den Vollzugserlassen wird die Beanspruchung von Arbeitszeit und die Übernahm
 
 2
 
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 9
 
@@ -745,130 +745,130 @@ Jahreslohn in Franken
 28
 29
 
-41 170
-42 855
-44 649
-46 553
-48 564
-50 685
-52 913
-55 252
-57 699
-60 254
-62 918
-65 691
-68 572
-71 562
-74 661
-77 869
-81 186
-84 612
-88 145
-91 788
-95 540
-99 400
-103 369
-107 446
-111 633
-115 928
-120 332
-124 845
-129 465
+41356
+43049
+44851
+46763
+48784
+50914
+53153
+55502
+57960
+60526
+63202
+65988
+68882
+71886
+74998
+78221
+81553
+84994
+88544
+92203
+95972
+99849
+103836
+107932
+112138
+116453
+120876
+125409
+130051
 
-51 051
-53 141
-55 366
-57 725
-60 220
-62 849
-65 613
-68 511
-71 546
-74 714
-78 018
-81 457
-85 029
-88 737
-92 581
-96 558
-100 671
-104 918
-109 300
-113 816
-118 469
-123 255
-128 177
-133 234
-138 424
-143 750
-149 212
-154 807
-160 538
+51282
+53381
+55616
+57986
+60492
+63133
+65910
+68821
+71869
+75052
+78370
+81825
+85413
+89138
+92999
+96995
+101126
+105393
+109794
+114331
+119004
+123813
+128756
+133836
+139050
+144400
+149887
+155507
+161264
 
-59 285
-61 711
-64 296
-67 036
-69 932
-72 985
-76 195
-79 563
-83 086
-86 765
-90 602
-94 594
-98 744
-103 050
-107 512
-112 131
-116 907
-121 841
-126 929
-132 174
-137 577
-143 135
-148 851
-154 723
-160 750
-166 936
-173 277
-179 777
-186 431
+59553
+61990
+64586
+67339
+70248
+73315
+76540
+79923
+83461
+87157
+91012
+95022
+99191
+103516
+107998
+112638
+117436
+122391
+127503
+132772
+138199
+143782
+149524
+155423
+161477
+167690
+174061
+180590
+187274
 
-65 461
-68 139
-70 993
-74 019
-77 217
-80 588
-84 133
-87 850
-91 740
-95 803
-100 040
-104 447
-109 030
-113 785
-118 712
-123 813
-129 085
-134 532
-140 150
-145 943
-151 907
-158 046
-164 356
-170 840
-177 496
-184 326
-191 328
-198 502
-205 851
+65757
+68448
+71314
+74353
+77567
+80952
+84513
+88248
+92154
+96236
+100492
+104920
+109523
+114299
+119248
+124372
+129669
+135140
+140784
+146603
+152594
+158760
+165099
+171612
+178298
+185159
+192193
+199400
+206782
 
 2
 
 Die Lohnansätze entsprechen dem Landesindex der Konsumentenpreise von
-154.8 Punkten (Basisindex Dezember 1982 = 100).
+155.5 Punkten (Basisindex Dezember 1982 = 100).
 § 42
 
 b) Anlaufstufen
@@ -946,7 +946,7 @@ nicht gegenteilig entschieden wird.
 Die Beförderung in den Aufstiegsstufen setzt eine sehr gute, die Beförderung
 in den Qualifikationsstufen eine ausgezeichnete Beurteilung des Mitarbeiters
 durch die Vorgesetzten voraus. Die Beförderung wird in der Regel um eine, in
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 11
 
@@ -1074,7 +1074,7 @@ V. Vergütungen
 Nebenamtliche Mitarbeiter
 
 Der Regierungsrat regelt die Vergütungen von nebenamtlichen Mitarbeitern.
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 13
 
@@ -1208,7 +1208,7 @@ Inkrafttreten
 Diese Verordnung tritt mit Ausnahme von § 50 am 1. Januar 1992 in Kraft.
 Der Regierungsrat bestimmt das Inkrafttreten von § 50.
 
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 15
 
@@ -1217,8 +1217,9 @@ SRSZ 1.2.2006
 
 GS 18-129 mit Änderungen vom 12. Mai 1993 (GS 18-343), vom 15. Dezember 1994 (GS 18533), vom 9. Dezember 1997 (GS 19-267), vom 13. Mai 1998 (GS 19-306), vom 14. Dezember
 1999 (GS 19-476), vom 22. März 2000 (GS 19-559), vom 12. Dezember 2000 (GS 19-649),
-vom 11. Dezember 2001 (GS 20-165), vom 10. Dezember 2002 (GS 20-352), vom 10. Dezember 2003 (GS 20-470), vom 19. Mai 2004 (Pensionskassenverordnung, GS 20-567) vom 14.
-Dezember 2004 (GS 20-623) und vom 6. Dezember 2005 (GS 21-47).
+vom 11. Dezember 2001 (GS 20-165), vom 10. Dezember 2002 (GS 20-352), vom 10. Dezember 2003 (GS 20-470), vom 19. Mai 2004 (Pensionskassenverordnung, GS 20-567), vom 14.
+Dezember 2004 (GS 20-623), vom 6. Dezember 2005 (GS 21-47) und vom 12. Dezember 2006
+(GS 21-102).
 2
 SRSZ 100.000.
 3
@@ -1303,14 +1304,15 @@ Fassung vom 22. März 2000.
 Aufgehoben am 22. März 2000.
 43
 Abs. 1 in der Fassung vom 22. März 2000 (Begriff „Wahlbehörde“ durch „Anstellungsbehörde“ ersetzt).
-44
-Abs. 1 in der Fassung vom 22. März 2000 (Begriff „Wahlbehörde“ durch „Anstellungsbehörde“ ersetzt).
+
 16
 
 145.110
-45
+44
 
-Fassung vom 7. Dezember 2005.
+Abs. 1 in der Fassung vom 22. März 2000 (Begriff „Wahlbehörde“ durch „Anstellungsbehörde“ ersetzt).
+Fassung vom 12. Dezember 2006.
+46
 Abs. 1 und 2 in der Fassung vom 22. März 2000.
 47
 Fassung vom 22. März 2000 (Abs. 2 aufgehoben).
@@ -1348,9 +1350,11 @@ GS 15-549; SRSZ 140.510.
 In Kraft getreten am 1. Januar 1992 (Abl 1991 747); Änderung vom 22. März 2000 am
 1. Juli 2000 (Abl 2000 819), vom 10. Dezember 2002 am 1. Januar 2003 (Abl 2002 2135),
 vom 10. Dezember 2003 am 1. Januar 2004 (Abl 2003 2044), vom 19. Mai 2004, vom 14.
-Dezember 2004 am 1. Januar 2005 (Abl 2004 1418 bzw. Abl 2004 2102) und vom 6. Dezember 2005 am 1. Januar 2006 (Abl 2005 2022).
-46
+Dezember 2004 am 1. Januar 2005 (Abl 2004 1418 bzw. Abl 2004 2102), vom 6. Dezember
+2005 am 1. Januar 2006 (Abl 2005 2022) und vom 12. Dezember 2006 am 1. Januar 2007
+(Abl 2006 2174).
+45
 
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 17
