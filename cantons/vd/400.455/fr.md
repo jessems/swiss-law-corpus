@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "400.455"
 title: "LOI sur l'enseignement privé"
 lang: "fr"
-version: "2006-09-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d8664c82-64fe-41ba-933b-4e7e3c097242/html"
+version: "2007-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/400.455?id=be10ae17-b51d-4edf-86a0-e3c1e4cc80e8"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19159"
 format: "portal-html"
 ---
@@ -33,11 +33,11 @@ décrète
 
 ###### Art. 2 Principes généraux
 
-<sup>1</sup> Les dispositions légales valables pour les écoles publiques concernant l'hygiène ainsi que l'ordre public et les bonnes moeurs[^2] sont applicables par analogie aux écoles privées.
+<sup>1</sup> Les dispositions légales valables pour les écoles publiques concernant l'hygiène ainsi que l'ordre public et les bonnes moeurs sont applicables par analogie aux écoles privées.
 
-###### Art. 3 Autorisations - En général[^3]
+###### Art. 3 Autorisations - En général[^2]
 
-<sup>1</sup> Chaque école privée communique au Département de la formation et de la jeunesse (ci-après : le département) l'état nominatif de sa direction et de son corps enseignant au début de chaque année civile.
+<sup>1</sup> Chaque école privée communique au Département de la formation et de la jeunesse (ci-après : le département)[^3] l'état nominatif de sa direction et de son corps enseignant au début de chaque année civile.
 
 <sup>2</sup> Lors de chaque engagement, elle prend toutes dispositions pour que l'intéressé soit au bénéfice d'une autorisation de diriger ou d'enseigner ou qu'il obtienne ladite autorisation dans les meilleurs délais.
 
@@ -52,7 +52,7 @@ décrète
 - c. ne pas avoir été condamné à raison d'infractions intentionnelles contraires à la probité et à l'honneur dans les 5 ans précédant la demande d'autorisation;
 - d. n'être débiteur d'aucun acte de défaut de biens, provisoire ou définitif.
 
-<sup>3</sup> Lorsque l'école comporte un internat, sont réservées les dispositions de la législation sur la protection de la jeunesse et l'autorisation spéciale du Département de la prévoyance sociale et des assurances .
+<sup>3</sup> Lorsque l'école comporte un internat, sont réservées les dispositions de la législation sur la protection de la jeunesse[^5] et l'autorisation spéciale du Département de la prévoyance sociale et des assurances .
 
 ###### Art. 5 Autorisation d'enseigner
 
@@ -68,7 +68,7 @@ décrète
 
 <sup>2</sup> L'autorisation de diriger n'est valable que pour l'établissement qui y est mentionné.
 
-###### Art. 7 Surveillance[^5]
+###### Art. 7 Surveillance[^6]
 
 <sup>1</sup> Le département exerce une surveillance générale sur les écoles privées recevant des élèves en âge de scolarité obligatoire.
 
@@ -98,21 +98,21 @@ décrète
 
 <sup>1</sup> Une commission consultative de l'enseignement privé est chargée de préaviser sur les demandes d'autorisation de diriger et d'enseigner, ainsi que sur tous les objets qui lui sont soumis par le département.
 
-<sup>2</sup> Cette commission est régie par les dispositions de la loi sur l'organisation du Conseil d'Etat[^6] .
+<sup>2</sup> Cette commission est régie par les dispositions de la loi sur l'organisation du Conseil d'Etat[^7] .
 
 ###### Art. 11 Mesures administratives
 
-<sup>1</sup> En cas de violation des dispositions de la présente loi ou du règlement d'application[^7] , le département prend les mesures nécessaires au rétablissement de la légalité.
+<sup>1</sup> En cas de violation des dispositions de la présente loi ou du règlement d'application[^8] , le département prend les mesures nécessaires au rétablissement de la légalité.
 
 <sup>2</sup> Ces mesures peuvent aller jusqu'à la fermeture de l'école.
 
-###### Art. 12 Sanctions pénales[^8]
+###### Art. 12 Sanctions pénales[^9]
 
-<sup>1</sup> Les infractions aux dispositions de la présente loi et du règlement d'application[^7] sont passibles des arrêts ou de l'amende.
+<sup>1</sup> Les infractions aux dispositions de la présente loi et du règlement d'application[^8] sont passibles de l'amende.
 
-<sup>2</sup> La poursuite a lieu conformément à la loi sur les contraventions[^9] .
+<sup>2</sup> La poursuite a lieu conformément à la loi sur les contraventions[^10] .
 
-###### Art. 13 …[^10]
+###### Art. 13 …[^11]
 
 ###### Art. 14 Dispositions finales – a) clause abrogatoire
 
@@ -123,14 +123,14 @@ décrète
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2, de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
 [^1]: Loi du 25.05.1977 sur l'enseignement spécialisé (BLV 417.31)
-[^2]: Voir notamment art. 189 du règlement du 25.06.1997 d'application de la loi scolaire du 12.06.1984 (BLV 400.01.1)
-[^3]: Historique: Modif. 2 du 12.11.2001 (Modification Al. 1; entrée en vigueur au 01.06.2002)
+[^2]: Historique: Modif. 2 du 12.11.2001 (Modification Al. 1; entrée en vigueur au 01.06.2002)
+[^3]: Voir l'organigramme de l'Etat de Vaud
 [^4]: Historique: Modif. 2 du 12.11.2001 (Modification Al. 2 a; entrée en vigueur au 01.06.2002)
-[^5]: Historique: Modif. 3 du 20.06.2006 (Modification Al. 1; entrée en vigueur au 01.09.2006; Introduction Al. 1bis,ter; entrée en vigueur au 01.09.2006)
-[^6]: Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
-[^7]: Règlement du 11.06.1986 d'application de la loi du 12.06.1984 sur l'enseignement privé (BLV 400.455.1)
-[^8]: Historique: Modif. 4 du 04.07.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007)
-[^9]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^10]: Historique: Modif. 1 du 18.12.1989 (Abrogation Art. 13; entrée en vigueur au 01.07.1991)
-[^11]: Loi du 04.05.2004 sur la protection des mineurs (BLV 850.41)
-[^12]: Voir l'organigramme de l'Etat de Vaud
+[^5]: Loi du 04.05.2004 sur la protection des mineurs (BLV 850.41)
+[^6]: Historique: Modif. 3 du 20.06.2006 (Modification Al. 1; entrée en vigueur au 01.09.2006; Introduction Al. 1bis,ter; entrée en vigueur au 01.09.2006)
+[^7]: Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
+[^8]: Règlement du 11.06.1986 d'application de la loi du 12.06.1984 sur l'enseignement privé (BLV 400.455.1)
+[^9]: Historique: Modif. 4 du 04.07.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007)
+[^10]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^11]: Historique: Modif. 1 du 18.12.1989 (Abrogation Art. 13; entrée en vigueur au 01.07.1991)
+[^12]: Voir notamment art. 189 du règlement du 25.06.1997 d'application de la loi scolaire du 12.06.1984 (BLV 400.01.1)
