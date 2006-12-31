@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "162.1"
 title: "Gesetz über den Rechtsschutz in Verwaltungssachen"
 lang: "de"
-version: "2005-04-16"
-source: "https://www.lexfind.ch/tolv/114410/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/114413/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21054"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ GS 20, 693. Angenommen in der Volksabstimmung vom 13. Juni 1976 (GS 20, 726).
 BGS 111.1
 
 1
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 162.1
 §3
@@ -126,7 +126,7 @@ Vgl. die §§ 41 ff. GOG (BGS 161.1).
 2)
 
 3
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 162.1
 3
@@ -162,7 +162,7 @@ der für das Leitverfahren zuständigen Behörde, namentlich der Baubewilligungs
 4
 
 BGS 222.1
-Fassung gemäss § 40 Bst. a) EG USG vom 29. Jan. 1998 (GS 26, 45); in Kraft am 1. Juli 1998.
+Fassung gemäss § 40 Bst. a EG USG vom 29. Jan. 1998 (GS 26, 45); in Kraft am 1. Juli 1998.
 
 162.1
 § 15
@@ -207,7 +207,7 @@ In Briefform ausgefertigte Entscheide sind als solche zu bezeichnen.
 1
 Der Entscheid ist in der Regel schriftlich zu begründen.
 5
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 162.1
 Auf eine schriftliche Begründung kann verzichtet werden:
@@ -256,7 +256,7 @@ die unterliegende Partei.
 
 6
 
-Fassung gemäss § 40 Bst. a) EG USG vom 29. Jan. 1998 (GS 26, 45); in Kraft am 1. Juli 1998.
+Fassung gemäss § 40 Bst. a EG USG vom 29. Jan. 1998 (GS 26, 45); in Kraft am 1. Juli 1998.
 Fassung gemäss Änderung vom 28. Juni 1990 (GS 23, 621).
 
 162.1
@@ -266,7 +266,7 @@ keine Partei ganz obsiegt, sind die Kosten in dem Verhältnis zu teilen, in welc
 3
 Von einer Partei unnötigerweise verursachte Kosten sind ihr ohne Rücksicht auf den Ausgang des Verfahrens allein aufzuerlegen.
 4
-Vorbehalten bleibt die Kostenbefreiung gemäss Paragraphen 24 und 25.
+Vorbehalten bleibt die Kostenbefreiung gemäss § 24 und 25.
 
 § 24
 c) Kostenpflicht der Gemeinwesen und Behörden
@@ -297,7 +297,7 @@ Wird der verlangte Vorschuss trotz Androhung der Folgen innert der angesetzten F
 Eingefügt durch § 75 Bst. a PBG vom 26. Nov. 1998 (GS 26, 423); in Kraft am 1. Jan. 2000.
 
 7
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 162.1
 § 27
@@ -371,7 +371,7 @@ Allgemeine Ordnungsvorschriften
 Unleserliche Eingaben und solche von ungehörigem Inhalt oder übermässiger Weitschweifigkeit können unter Ansetzung einer Frist zur Umarbeitung
 zurückgewiesen werden mit der Androhung, dass sie sonst unbeachtet bleiben.
 9
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 162.1
 § 33
@@ -407,8 +407,6 @@ Die Einsprache hat aufschiebende Wirkung.
 1
 Die Einsprache ist schriftlich einzureichen und soll einen Antrag und
 eine Begründung enthalten.
-2
-Die Beweismittel, auf die sich der Einsprecher beruft, sind zu bezeichnen und soweit möglich beizufügen.
 1)
 
 Fassung gemäss § 75 Bst. a PBG vom 26. Nov. 1998 (GS 26, 423); in Kraft am 1. Jan. 2000.
@@ -416,6 +414,9 @@ Fassung gemäss § 75 Bst. a PBG vom 26. Nov. 1998 (GS 26, 423); in Kraft am 1. 
 10
 
 162.1
+2
+Die Beweismittel, auf die sich der Einsprecher beruft, sind zu bezeichnen und soweit möglich beizufügen.
+
 § 38
 5. Neue Tatsachen und Anträge
 1
@@ -442,19 +443,23 @@ Mit der Verwaltungsbeschwerde können alle Entscheide unterer Verwaltungsbehörd
 durch besondere Vorschrift ausdrücklich ausgeschlossen ist.
 2
 Beschwerden gegen Entscheide von Behörden, die dem Gemeinderat
-unterstellt sind, sind an den Gemeinderat zu richten; Beschwerden gegen Entscheide des Gemeinderates und kantonaler Behörden, die dem Regierungsrat
-unterstellt sind, sind an den Regierungsrat zu richten.
+unterstellt sind, sind an den Gemeinderat zu richten; Beschwerden gegen Entscheide des Gemeinderates, des Grossen Gemeinderates und der Gemeindeversammlung sowie von kantonalen Behörden, die dem Regierungsrat unterstellt sind, sind an den Regierungsrat zu richten.1)
+
+1)
+
+Fassung gemäss § 70 Ziff. 2 WAG vom 28. Sept. 2006 (GS 28, 883); in Kraft am 16. Dez. 2006.
+
+11
+2. A. – 1. 1. 2007 – 0
+
+162.1
 § 41
 3. Beschwerdeberechtigung
 1
 Zur Erhebung der Verwaltungsbeschwerde ist berechtigt, wer durch
 einen Entscheid in seiner Rechtsstellung betroffen ist.
 2
-Zur Wahrung öffentlicher Interessen steht das Beschwerderecht den zuständigen Gemeinderäten und den Vertretern selbständiger öffentlich-rechtlicher Anstalten und Stiftungen zu.
-11
-1. 8. 2005 - 29
-
-162.1
+Zur Wahrung öffentlicher Interessen steht das Beschwerderecht den zuständigen Gemeinderäten und den Vertretern selbstständiger öffentlich-rechtlicher Anstalten und Stiftungen zu.
 § 42
 4. Beschwerdegründe
 1
@@ -487,6 +492,9 @@ anfechtbaren Entscheides angeordnet hat.
 2
 Der Präsident der Beschwerdeinstanz kann die aufschiebende Wirkung
 von Amtes wegen oder auf Gesuch hin wiederherstellen.
+12
+
+162.1
 § 46
 8. Beschwerdeverfahren
 1
@@ -495,12 +503,8 @@ nicht als offensichtlich unbegründet, werden die Akten der Vorinstanz beigezoge
 2
 Die Vorinstanz und weitere am Verfahren Beteiligte erhalten Gelegenheit
 zur schriftlichen Vernehmlassung.
-12
-
-162.1
 3
 Die Beschwerdeinstanz kann einen weiteren Schriftenwechsel anordnen. Sie kann ferner die Beteiligten zu einer mündlichen Verhandlung vorladen.
-
 § 47
 9. Überprüfungsbefugnis
 1
@@ -514,46 +518,28 @@ tatsächlichen und rechtlichen Verhältnisse im Zeitpunkt des Beschwerdeentschei
 10. Entscheid
 Der Beschwerdeentscheid ist zu begründen und den Parteien schriftlich
 mitzuteilen.
+
 3. Abschnitt
 Besondere Beschwerden
-§ 49
-1. Beschwerde gegen Gemeindebeschlüsse
-1
-Gemeindeversammlungsbeschlüsse oder Beschlüsse des Grossen Gemeinderates können durch Beschwerde beim Regierungsrat angefochten werden.
-2
-Die Vorschriften über die Verwaltungsbeschwerde kommen sinngemäss
-zur Anwendung mit folgenden Änderungen:
-1. Die Beschwerdefrist beträgt acht Tage; der Fristenlauf beginnt bei Gemeindeversammlungsbeschlüssen mit dem auf den Beschluss folgenden
-Tag, bei Beschlüssen des Grossen Gemeinderates mit dem auf die Publikation folgenden Tag.
-2. Ausser den in ihrer Rechtsstellung unmittelbar Betroffenen ist jeder
-Aktivbürger zur Beschwerde befugt.
-3. Es kann nur wegen Rechtsverletzung Beschwerde geführt werden.
-§ 50
-2. Beschwerde gegen Urnenwahlen und -abstimmungen
-1
-Gegen Urnenwahlen und -abstimmungen kann beim Regierungsrat Beschwerde geführt werden.
+§ 49 …1)
+§ 50 …1)
+
+1)
+
+Aufgehoben durch § 70 Ziff. 2 WAG vom 28. Sept. 2006 (GS 28, 883); in Kraft am 16. Dez. 2006.
+
 13
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 162.1
-2
-Die Vorschriften über die Verwaltungsbeschwerde kommen sinngemäss
-zur Anwendung mit folgenden Änderungen:
-1. Die Beschwerdefrist beträgt acht Tage; der Fristenlauf beginnt mit dem
-der Wahl oder Abstimmung folgenden Tag.
-2. Ausser den in ihrer Rechtsstellung unmittelbar Betroffenen ist jeder Aktivbürger zur Beschwerde befugt.
-3. Es kann nur wegen Rechtsverletzung Beschwerde geführt werden.
-3
-Der Regierungsrat kann die Beschwerde an das Verwaltungsgericht zur
-direkten Beurteilung überweisen. In diesem Falle hat er einen Untersuchungsbericht beizufügen.
 § 51
-3. Rechtsverweigerungsbeschwerde
+Rechtsverweigerungsbeschwerde
 1
 Jeder Betroffene kann bei der vorgesetzten Behörde wegen Rechtsverweigerung oder Rechtsverzögerung Beschwerde führen.
 2
 Die Vorschriften über die Verwaltungsbeschwerde sind sinngemäss anzuwenden.
 § 52
-4. Aufsichtsbeschwerde
+Aufsichtsbeschwerde
 1
 Mit der Aufsichtbeschwerde kann jedermann die Aufsichtsbehörde über
 Tatsachen in Kenntnis setzen, die ein Einschreiten der Aufsichtsbehörde gegen eine untere Verwaltungsbehörde von Amtes wegen erfordern.
@@ -577,13 +563,12 @@ und sechs Ersatzleuten.
 2. Wahl
 1
 Das Verwaltungsgericht wird vom Volk auf eine Amtsdauer von vier Jahren gewählt.
-14
-
-162.1
 2
 Der Kantonsrat bezeichnet den Präsidenten, der im Hauptamt tätig ist. Er
 kann weitere hauptamtliche Richter bezeichnen.
+14
 
+162.1
 § 54a1)
 2a. Ausserordentliche Ersatzmitglieder
 1
@@ -622,6 +607,7 @@ Kammern bilden, die aus drei oder fünf Mitgliedern bestehen.
 3
 Die Geschäftsordnung legt fest, welche Entscheide oder Verfügungen
 der Vorsitzende oder ein anderes Mitglied des Verwaltungsgerichtes in Einzelkompetenz treffen kann.3)
+
 Fassung gemäss Änderung vom 30. Jan. 1997 (GS 25, 551); in Kraft am 1. Juli 1997.
 Fassung gemäss Änderung vom 27. Jan. 2005 (GS 28, 331); in Kraft am 16. April 2005.
 3)
@@ -630,7 +616,7 @@ Fassung gemäss § 22 EG ANAG vom 28. Nov. 1996 (GS 25, 501); in Kraft am 1. Feb
 2)
 
 15
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 162.1
 § 57
@@ -655,7 +641,7 @@ Das Verwaltungsgericht steht unter der Oberaufsicht des Kantonsrates.
 2
 Über seine Amtsführung erstattet das Verwaltungsgericht dem Kantonsrat alle zwei Jahre Bericht.
 2. Abschnitt
-Die Verwaltungsgerichtsbeschwerde im allgemeinen
+Die Verwaltungsgerichtsbeschwerde im Allgemeinen
 § 61
 1. Generalklausel
 1
@@ -691,8 +677,7 @@ Mit der Verwaltungsgerichtsbeschwerde kann jede Rechtsverletzung gerügt werden.
 2
 Mit der Verwaltungsgerichtsbeschwerde kann überdies jede für den Entscheid erhebliche unrichtige oder ungenügende Feststellung des Sachverhaltes angefochten werden.
 3
-In den Fällen von § 61 Absatz 1 Ziffer 1 und Absatz 2 sowie in den besonderen Verfahren (§§ 74 bis 79) kann auch die unrichtige Handhabung des
-Ermessens gerügt werden.
+In den Fällen von § 61 Abs. 1 Ziff. 1 und Abs. 2 sowie in den besonderen Verfahren (§§ 74 bis 79) kann auch die unrichtige Handhabung des Ermessens gerügt werden.
 4
 Die Anbringung neuer Tatsachen und die Bezeichnung neuer Beweismittel ist zulässig.
 § 64
@@ -709,7 +694,7 @@ Die Beweismittel, auf die sich der Beschwerdeführer beruft, sind zu bezeichnen 
 Genügt die Beschwerdeschrift diesen Erfordernissen nicht, so wird dem
 Beschwerdeführer eine kurze Frist zur Behebung des Mangels angesetzt unter der Androhung, dass sonst auf die Beschwerde nicht eingetreten werde.
 17
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 162.1
 § 66
@@ -792,7 +777,7 @@ Für den Steuerrekurs gelten die besondern Bestimmungen des Steuergesetzes1).
 Vgl. die §§ 87 ff. des G vom 7. Dez. 1946 über die Kantons- und Gemeindesteuern (BGS 632.1).
 
 19
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 162.1
 § 75
@@ -832,7 +817,7 @@ Fassung gemäss § 75 Bst. a PBG vom 26. Nov. 1998 (GS 26, 423); in Kraft am 1. 
 4)
 Aufgehoben durch § 75 Bst. a PBG vom 26. Nov. 1998 (vgl. BGS 721.11).
 5)
-§§ 78 und 79 aufgehoben durch § 74 Abs. 2 lit. b) Personalgesetz vom 1. Sept. 1994 (GS 24, 535).
+§§ 78 und 79 aufgehoben durch § 74 Abs. 2 lit. b Personalgesetz vom 1. Sept. 1994 (GS 24, 535).
 1)
 2)
 
@@ -869,7 +854,7 @@ Das Gericht ist an die Parteianträge nicht gebunden.
 Eingefügt durch § 15 des EG zum BG über die Änderung des Schweizerischen Zivilgesetzbuches (Fürsorgerische Freiheitsentziehung) vom 28. Juni 1982 (GS 22, 211).
 
 21
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 162.1
 § 79 g1)
@@ -901,7 +886,7 @@ eine andere Behörde als erste Instanz bezeichnet hat;
 2. … 2)
 Eingefügt durch § 15 des EG zum BG über die Änderung des Schweizerischen Zivilgesetzbuches (Fürsorgerische Freiheitsentziehung) vom 28. Juni 1982 (GS 22, 211).
 2)
-Aufgehoben durch § 74 Abs. 2 lit. b) Personalgesetz vom 1. Sept. 1994 (GS 24, 535).
+Aufgehoben durch § 74 Abs. 2 lit. b Personalgesetz vom 1. Sept. 1994 (GS 24, 535).
 1)
 
 22
@@ -943,7 +928,7 @@ die Öffentlichkeit ausschliesst.
 BG vom 22. Dez. 1916 über die Nutzbarmachung der Wasserkräfte (SR 721.80).
 
 23
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 162.1
 2
@@ -998,7 +983,7 @@ befugt, die Vollstreckung einer ihr unterstellten Behörde zu übertragen.
 § 94
 3. Geld- und Sicherheitsleistungen
 Auf Geldzahlung oder Sicherheitsleistung lautende Entscheide von Verwaltungsbehörden stehen vollstreckbaren gerichtlichen Urteilen im Sinne
-von Artikel 80 des Schuldbetreibungs- und Konkursgesetzes1) gleich.
+von Art. 80 des Schuldbetreibungs- und Konkursgesetzes1) gleich.
 § 95
 4. Sonstige Leistungen
 1
@@ -1010,7 +995,7 @@ durch unmittelbaren Zwang. Hiefür kann die Polizei beansprucht werden.
 BG vom 11. April 1889 über Schuldbetreibung und Konkurs (SR 281.1).
 
 25
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 162.1
 2
@@ -1026,8 +1011,7 @@ sind die Kostenentscheide einem vollstreckbaren Urteil gleichgestellt.
 Die Behörde kann die für den Fall des Ungehorsams gesetzlich vorgesehene Strafe androhen.
 2
 Enthält der angewendete Erlass keine Strafbestimmungen, so kann die in
-Artikel 292 des Schweizerischen Strafgesetzbuches1) vorgesehene Strafe von
-Haft oder Busse angedroht werden.
+Art. 292 des Schweizerischen Strafgesetzbuches1) vorgesehene Strafe angedroht werden.2)
 
 6. TITEL
 
@@ -1035,19 +1019,20 @@ Schluss- und Übergangsbestimmungen
 1. Abschnitt
 Änderung bisherigen Rechts
 § 97
-Folgende Erlasse werden geändert:2)
+Folgende Erlasse werden geändert:3)
 § 98
 20. Generalklausel
 1
-Hinweise in der geltenden Gesetzgebung auf das Gesetz über das Beschwerdeverfahren vor dem Regierungsrat3) gelten als Hinweise auf das vorliegende Gesetz.
+Hinweise in der geltenden Gesetzgebung auf das Gesetz über das Beschwerdeverfahren vor dem Regierungsrat4) gelten als Hinweise auf das vorliegende Gesetz.
 2
 Wo in der geltenden Gesetzgebung die kantonale Rekurskommission
 oder die Steuerrekurskommission genannt werden, sind diese Ausdrücke
 durch «Verwaltungsgericht» zu ersetzen.
-Schweizerisches Strafgesetzbuch vom 21. Dez. 1937 (SR 311.0).
-Die Änderungen wurden in die einzelnen Erlasse aufgenommen und werden deshalb hier nicht publiziert
-(vgl. GS 20, 693).
+SR 311.0
+Fassung gemäss Änderung vom 22. Dez. 2006 (GS 28, 635); in Kraft am 1. Jan. 2007.
 3)
+Die Änderungen wurden in die einzelnen Erlasse publiziert.
+4)
 G vom 25. April 1949 über das Beschwerdeverfahren vor dem Regierungsrat (GS 16, 301).
 1)
 2)
@@ -1095,7 +1080,7 @@ Gegenstandslose UeB.
 2)
 
 27
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 162.1
 § 102
