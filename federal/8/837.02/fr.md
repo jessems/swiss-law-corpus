@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordonnance du 31 août 1983 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Ordonnance sur l'assurance-chômage, OACI)"
 short: "OACI"
 lang: "fr"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20061001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20061001-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et l’indemnité en cas d’insolvabilité
 837.02
 
 (Ordonnance sur l’assurance-chômage, OACI)
-du 31 août 1983 (Etat le 3 octobre 2006)
+du 31 août 1983 (Etat le 19 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -1126,7 +1126,8 @@ précédant ou suivant le jour du scrutin;
 b.
 
 dispenser l’assuré gravement handicapé de l’obligation de se présenter aux
-entretiens de conseil et de contrôle à l’office compétent, lorsque les circonstances l’exigent et que le conseil et le contrôle sont assurés d’une autre manière;
+entretiens de conseil et de contrôle à l’office compétent, lorsque les circonstances l’exigent et que le conseil et le contrôle sont assurés d’une autre
+manière;
 
 c.
 
@@ -1339,7 +1340,8 @@ d.93 l’extrait du fichier «Données de contrôle» ou la formule «Indication
 personne assurée»;
 e.
 
-tous les autres documents que la caisse exige pour juger de son droit aux indemnités.94
+tous les autres documents que la caisse exige pour juger de son droit aux
+indemnités.94
 
 2 Afin de faire valoir son droit à l’indemnité pour les périodes de contrôle suivantes,
 
@@ -1653,7 +1655,8 @@ cadre d’indemnisation:
 a.
 
 l’assuré a exercé pendant au moins six mois consécutifs, avant de retomber
-au chômage, une activité soumise à cotisation pour laquelle il a reçu un salaire supérieur au gain assuré;
+au chômage, une activité soumise à cotisation pour laquelle il a reçu un
+salaire supérieur au gain assuré;
 
 b.
 
@@ -1777,7 +1780,8 @@ c.
 
 a.148 est libéré des conditions relatives à la période de cotisation pour l’un des
 motifs exposés à l’art. 14, al. 1, let. a, LACI, associé, le cas échéant, à l’un
-des motifs définis à l’art. 14, al. 1, let. b ou c, LACI ou est au terme d’un apprentissage,
+des motifs définis à l’art. 14, al. 1, let. b ou c, LACI ou est au terme d’un
+apprentissage,
 b.
 
 a moins de 25 ans et
@@ -2055,7 +2059,8 @@ emploi;
 d.
 
 a refusé un emploi convenable de durée indéterminée au profit d’un contrat
-de travail dont il savait ou aurait dû savoir qu’il ne serait que de courte durée.
+de travail dont il savait ou aurait dû savoir qu’il ne serait que de courte
+durée.
 
 2 ...173
 
@@ -2458,9 +2463,10 @@ Période de décompte
 
 treprise verse les salaires à une, deux ou quatre semaines d’intervalle. Dans tous les
 autres cas, la période de décompte est d’un mois.
-2 Lorsqu’une entreprise connaît différentes périodes de salaire, la période de dé-
+2 Lorsqu’une
 
-compte correspondante, d’un mois ou de quatre semaines, est applicable à l’indemnité en cas de réduction de l’horaire de travail.
+entreprise connaît différentes périodes de salaire, la période de
+décompte correspondante, d’un mois ou de quatre semaines, est applicable à l’indemnité en cas de réduction de l’horaire de travail.
 Art. 54
 
 Perte de travail à prendre en considération en cas de réduction de
@@ -2746,7 +2752,8 @@ pêche professionnelle;
 
 h.193 transports dans la mesure où les véhicules sont occupés exclusivement au
 transport de matériaux d’excavation et de construction vers ou à partir des
-chantiers ou au transport de matériaux provenant de lieux d’extraction de sable et de gravier;
+chantiers ou au transport de matériaux provenant de lieux d’extraction de
+sable et de gravier;
 i.194 scierie.
 2 ...195
 3 De surcroît, l’indemnité en cas d’intempéries peut être versée aux seules exploita-
@@ -2817,9 +2824,11 @@ de travail ou l’indemnité en cas d’intempéries est versée.
 ploitation au moment où intervient une perte de travail imputable aux conditions
 météorologiques donnant droit à l’indemnité, les heures en plus accomplies par les
 travailleurs au cours des six mois précédents sont déduites de leur perte de travail.
-5 Pendant le délai-cadre d’indemnisation, les heures de travail en plus en plus accomplies par les travailleurs avant une nouvelle perte de travail, mais pendant les
-douze derniers mois au plus, sont déduites de leur perte de travail.
+5 Pendant
 
+le délai-cadre d’indemnisation, les heures de travail en plus en plus
+accomplies par les travailleurs avant une nouvelle perte de travail, mais pendant les
+douze derniers mois au plus, sont déduites de leur perte de travail.
 Art. 67
 
 Jour entier de travail
@@ -3200,7 +3209,8 @@ OACI
 
 demande d’approbation au plus tard dix jours avant le début de la mesure. Si cette
 personne présente sa demande après le début de la mesure, sans excuse valable, les
-prestations ne lui sont versées qu’à partir du moment où elle a présenté cette demande.
+prestations ne lui sont versées qu’à partir du moment où elle a présenté cette
+demande.
 2 L’autorité cantonale regroupe dans un projet-cadre annuel les mesures relatives au
 
 marché du travail. Après avoir consulté la commission tripartite compétente, elle
@@ -3358,7 +3368,8 @@ de formation
 tion:
 a.
 
-la rémunération des responsables de la mesure de formation et du corps enseignant;
+la rémunération des responsables de la mesure de formation et du corps
+enseignant;
 
 b.
 
@@ -3465,7 +3476,9 @@ Allocations de formation
 
 1 Sont réputées hautes écoles spécialisées les ETS, les ESCEA, les écoles supérieu-
 
-res d’arts appliqués, les écoles supérieures d’enseignement ménager, les autres établissements de formation, suisses ou étrangers, reconnus comme hautes écoles spécialisées, ainsi que les écoles ayant une durée de formation comparable et qui relèvent de la compétence des cantons.
+res d’arts appliqués, les écoles supérieures d’enseignement ménager, les autres établissements de formation, suisses ou étrangers, reconnus comme hautes écoles
+spécialisées, ainsi que les écoles ayant une durée de formation comparable et qui
+relèvent de la compétence des cantons.
 2 Lorsque la formation envisagée est sanctionnée par un certificat fédéral de capacité
 
 (CFC), le contrat de formation est conclu sous la forme d’un contrat d’apprentissage
@@ -3833,7 +3846,8 @@ la rémunération des organisateurs et des cadres;
 
 b.
 
-les frais d’acquisition des équipements et du matériel didactique et autre nécessaires;
+les frais d’acquisition des équipements et du matériel didactique et autre
+nécessaires;
 
 c.
 
@@ -5165,18 +5179,10 @@ Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1
 75
 
 837.02
-Art. 129
 
 Assurance-chômage
 
-Recours au Conseil fédéral
-(art. 101 LACI)
-
-Dans la mesure où la voie du recours de droit administratif au sens de l’art. 129 de la
-loi fédérale d’organisation judiciaire du 16 décembre 1943352 ne peut être ouverte,
-les décisions sur recours prises par les autorités cantonales de dernière instance ou
-par le DFE ainsi que les décisions de la commission de surveillance peuvent être
-attaquées par la voie du recours au Conseil fédéral.
+Art. 129352
 Art. 129a353
 
 Relation avec le droit européen
@@ -5215,6 +5221,7 @@ vertu du régime transitoire et qui n’auront pas encore été subis au moment 
 imputés sur le nombre maximum des indemnités journalières selon l’art. 27 LACI.
 
 352
+
 353
 354
 355
@@ -5223,7 +5230,9 @@ imputés sur le nombre maximum des indemnités journalières selon l’art. 27 L
 
 76
 
-RS 173.110
+Abrogé par le ch. II 100 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
+Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
+(RO 2006 4705).
 Introduit par le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er mai 2004
 (RO 2004 1715).
 RS 0.142.112.681
@@ -5305,8 +5314,8 @@ Canton de Genève
 
 120
 
-1er juillet 2006 au
-31 décembre 2006
+1er janvier 2007 au
+31 mars 2007
 
 Canton de Neuchâtel
 région MS 103
@@ -5332,7 +5341,5 @@ région MS 084
 
 78
 
-Anciennement appendice. Introduit par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071).
-Abrogé par le ch. I de l’O du 15 nov. 2000 (RO 2000 3097). Nouvelle teneur selon le
-ch. II de l’O du 16 juin 2006 (RO 2006 2489). Mise à jour selon le ch. I de l'O du
-13 sept. 2006 (RO 2006 3945).
+Nouvelle teneur selon le ch. II de l’O du 16 juin 2006 (RO 2006 2489). Mise à jour selon
+le ch. I des O du 13 sept. 2006 (RO 2006 3945) et du 8 déc. 2006 (RO 2006 5373).
