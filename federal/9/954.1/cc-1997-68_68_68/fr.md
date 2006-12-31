@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/68_68_68"
 title: "Loi fédérale du 24 mars 1995 sur les bourses et le commerce des valeurs mobilières (Loi sur les bourses, LBVM)"
 short: "LBVM"
 lang: "fr"
-version: "2006-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/68_68_68/20060201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-68_68_68-20060201-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/68_68_68/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-68_68_68-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les bourses et le commerce des valeurs mobilières
 954.1
 
 (Loi sur les bourses, LBVM)
-du 24 mars 1995 (Etat le 31 janvier 2006)
+du 24 mars 1995 (Etat le 27 décembre 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 31bis, 31quater, 64 et 64bis de la constitution1,
@@ -51,11 +51,13 @@ l’échange simultané d’offres entre plusieurs négociants ainsi que la conc
 
 c.
 
-cotation: admission au négoce sur le marché principal ou sur le marché annexe;
+cotation: admission au négoce sur le marché principal ou sur le marché
+annexe;
 
 d.
 
-négociant en valeurs mobilières (négociant): toute personne physique ou morale ou société de personnes qui, pour son compte, en vue d’une revente à
+négociant en valeurs mobilières (négociant): toute personne physique ou
+morale ou société de personnes qui, pour son compte, en vue d’une revente à
 court terme, ou pour le compte de tiers, achète et vend à titre professionnel
 des valeurs mobilières sur le marché secondaire, qui les offre au public sur le
 marché primaire ou qui crée elle-même et offre au public des dérivés;
@@ -74,7 +76,8 @@ Crédit
 
 e.
 
-offre publique d’acquisition: toute offre d’achat ou d’échange présentée publiquement aux détenteurs d’actions, de bons de participation, de bons de
+offre publique d’acquisition: toute offre d’achat ou d’échange présentée
+publiquement aux détenteurs d’actions, de bons de participation, de bons de
 jouissance ou d’autres titres de participation (titres) de sociétés suisses dont
 une partie au moins des titres sont cotés auprès d’une bourse en Suisse.
 
@@ -260,7 +263,7 @@ des assurances, en vigueur depuis le 1er janv. 2006 (RS 961.01).
 
 Loi sur les bourses
 
-Art. 10bis5
+Art. 10bis 5
 
 954.1
 
@@ -742,8 +745,8 @@ acquis par donation, succession, partage successoral, en vertu du régime matrim
 ou dans une procédure d’exécution forcée.
 4 Le prix offert doit être au moins égal au cours de bourse et ne doit pas être infé-
 
-rieur de plus de 25 pour cent au prix le plus élevé payé par l’offrant pour des titres
-de la société visée dans les douze derniers mois.
+rieur de plus de 25 % au prix le plus élevé payé par l’offrant pour des titres de la
+société visée dans les douze derniers mois.
 5 Si la société a émis plusieurs catégories de titres, le rapport entre les prix offerts
 
 pour ces différentes catégories doit être raisonnable.
@@ -859,8 +862,9 @@ ses créanciers;
 b.
 
 interdire, provisoirement ou pour une durée indéterminée, de pratiquer le
-commerce des valeurs mobilières aux collaborateurs responsables d’un négociant qui ont violé gravement la présente loi, les dispositions d’exécution
-ou les prescriptions internes de l’entreprise.
+commerce des valeurs mobilières aux collaborateurs responsables d’un
+négociant qui ont violé gravement la présente loi, les dispositions
+d’exécution ou les prescriptions internes de l’entreprise.
 
 4 Si, en dépit d’une mise en demeure, une personne ou une société au sens de l’al. 2
 
@@ -967,18 +971,21 @@ RS 172.021
 
 Loi sur les bourses
 
-5 La décision de l’autorité de surveillance de transmettre des informations à l’auto-
+5 La
 
-rité étrangère de surveillance des marchés financiers peut, dans un délai de dix jours,
-faire l’objet d’un recours de droit administratif. Les dispositions légales en matière
-de suspension des délais ne sont pas applicables à ce délai.
+décision de l’autorité de surveillance de transmettre des informations à
+l’autorité étrangère de surveillance des marchés financiers peut, dans un délai de dix
+jours, faire l’objet d’un recours devant le Tribunal administratif fédéral. L’art. 22a
+de la loi du 20 décembre 1968 sur la procédure administrative fédérale n’est pas
+applicable.19
+
 6 L’autorité de surveillance peut autoriser, en accord avec l’Office fédéral de la
 
 justice, la retransmission des informations à des autorités pénales à d’autres fins que
 celles mentionnées à l’al. 2, let. a, à condition que l’entraide judiciaire en matière
 pénale ne soit pas exclue. La loi fédérale du 20 décembre 1968 sur la procédure
 administrative est applicable.
-Art. 38a19
+Art. 38a20
 
 Contrôles transfrontaliers
 
@@ -1019,6 +1026,8 @@ en particulier d’informations permettant d’établir à l’échelle du group
 
 19
 
+20
+
 a.
 
 est organisé de manière appropriée;
@@ -1028,11 +1037,9 @@ b.
 recense, limite et surveille de manière appropriée les risques encourus dans
 le cadre de ses activités;
 
-c.
-
-est dirigé par des personnes et emploie des collaborateurs responsables qui
-présentent toutes garanties d’une activité irréprochable;
-
+Nouvelle teneur selon le ch. I 17 de l’O de l’Ass. féd. du 20 déc. 2006 concernant
+l’adaptation d’actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi
+sur le Tribunal administratif fédéral (RO 2006 5599; FF 2006 7351).
 Introduit par l’annexe à la LF du 22 avril 1999, en vigueur depuis le 1er oct. 1999
 (RO 1999 2405 2408; FF 1998 3349).
 
@@ -1041,6 +1048,11 @@ Introduit par l’annexe à la LF du 22 avril 1999, en vigueur depuis le 1er oct
 954.1
 
 Crédit
+
+c.
+
+est dirigé par des personnes et emploie des collaborateurs responsables qui
+présentent toutes garanties d’une activité irréprochable;
 
 d.
 
@@ -1055,7 +1067,7 @@ remplit correctement son obligation de rendre compte aux autorités de surveilla
 
 contrôles directs en Suisse, souhaite avoir accès à des informations qui concernent
 des clients de négociants, la Commission des banques recueille elle-même les informations et les transmet à l’autorité requérante. La procédure est régie par la loi
-fédérale du 20 décembre 1968 sur la procédure administrative20. La transmission
+fédérale du 20 décembre 1968 sur la procédure administrative21. La transmission
 d’informations sur des personnes qui, de manière évidente, ne sont pas impliquées
 dans l’affaire qui fait l’objet de l’enquête est interdite.
 5 L’autorité suisse de surveillance peut accompagner les autorités étrangères de sur-
@@ -1083,23 +1095,24 @@ consulter leurs livres.
 
 Section 8
 
-Voies de droit
+...
 
-Art. 39
-Les décisions de l’autorité de surveillance peuvent faire directement l’objet d’un
-recours de droit administratif devant le Tribunal fédéral.
+Art. 3922
 
-20
+21
+22
 
 16
 
 RS 172.021
+Abrogé par le ch. 145 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 
 Loi sur les bourses
 
 Section 9
 
-Dispositions pénales
+Dispositions pénales23
 
 Art. 40
 
@@ -1160,17 +1173,22 @@ Violation du secret professionnel
 
 1 Sera puni de l’emprisonnement ou de l’amende, quiconque:
 
-21
+23
+
+24
 
 a.
 
 en sa qualité de membre d’un organe, d’employé, de mandataire ou de liquidateur d’une bourse ou d’un négociant, d’organe ou d’employé d’une institution de révision agréée, aura révélé un secret à lui confié ou dont il avait
-connaissance dans le cadre de ses fonctions;21
+connaissance dans le cadre de ses fonctions;24
 
 b.
 
 aura incité autrui à violer le secret de fonction.
 
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
 Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
 
 17
@@ -1191,7 +1209,7 @@ Poursuite pénale
 
 1 Les dispositions du titre deuxième de la loi fédérale du 22 mars 1974 sur le droit
 
-pénal administratif22 sont applicables aux infractions prévues aux art. 40, 41 et 42.
+pénal administratif25 sont applicables aux infractions prévues aux art. 40, 41 et 42.
 2 Le Département fédéral des finances est chargé de la poursuite et du jugement en
 
 application des dispositions de la loi fédérale sur le droit pénal administratif.
@@ -1212,14 +1230,14 @@ Art. 46
 
 Modification du code pénal
 
-Le code pénal23 est modifié comme suit:
+Le code pénal26 est modifié comme suit:
 Art. 161bis
 ...
 Art. 47
 
 Modification de la loi sur les banques
 
-La loi sur les banques24 est modifiée comme suit:
+La loi sur les banques27 est modifiée comme suit:
 Art. 23, al. 1, 2, 4 et 5
 ...
 Art. 48
@@ -1234,9 +1252,9 @@ abrogées dès l’entrée en vigueur de la présente loi.
 sont plus applicables aux bourses et aux négociants qui ont obtenu l’autorisation
 prévue par la présente loi.
 
-22
-23
-24
+25
+26
+27
 
 18
 
@@ -1331,13 +1349,13 @@ Art. 2, let. e, 20, al. 1 à 4 et 6, 21, 22, 23, al. 3 à 5, 24 à 27, 29,
 al. 1 et 2, 30, al. 1, 31, al. 1 à 4, 32, al. 1 à 5 et 7, 33, 35, al. 2,
 let. d et e, 41, al. 1, let. a et b et 2, 42 et 51 à 54:
 
-25
-26
+28
+29
 
 20
 
 ACF du 2 déc. 1996 (RO 1997 84)
 Art. 1 de l’O du 13 août 1997 (RO 1997 2044)
 
-1er février 199725
-1er janvier 199826
+1er février 199728
+1er janvier 199829

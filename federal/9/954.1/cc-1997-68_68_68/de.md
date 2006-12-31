@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/68_68_68"
 title: "Bundesgesetz vom 24. März 1995 über die Börsen und den Effektenhandel (Börsengesetz, BEHG)"
 short: "BEHG"
 lang: "de"
-version: "2006-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/68_68_68/20060201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-68_68_68-20060201-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/68_68_68/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-68_68_68-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 954.1
 
 (Börsengesetz, BEHG)
-vom 24. März 1995 (Stand am 31. Januar 2006)
+vom 24. März 1995 (Stand am 27. Dezember 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 31bis, 31quater, 64 und 64bis der Bundesverfassung1,
@@ -141,10 +141,8 @@ gehandelten Effekten.
 
 3 Sie stellt sicher, dass alle Angaben, die für die Transparenz des Effektenhandels
 
-erforderlich sind, öffentlich bekanntgemacht werden. Dies gilt namentlich für Kursinformationen über die gehandelten Effekten, Angaben über den Umsatz der
-Effekten im börslichen und ausserbörslichen Handel, sowie die Bezeichnung der
-Gesellschaften, für welche die Angebotspflicht nach den Artikeln 32 und 52 nicht
-gilt oder der Grenzwert auf über 331/3 Prozent angehoben wurde.
+erforderlich sind, öffentlich bekannt gemacht werden. Dies gilt namentlich für Kursinformationen über die gehandelten Effekten, Angaben über den Umsatz der Effekten im börslichen und ausserbörslichen Handel, sowie die Bezeichnung der Gesellschaften, für welche die Angebotspflicht nach den Artikeln 32 und 52 nicht gilt oder
+der Grenzwert auf über 331/3 Prozent angehoben wurde.
 Art. 6
 
 Überwachung des Handels
@@ -258,7 +256,7 @@ Fassung gemäss Anhang Ziff. II 7 des Versicherungsaufsichtsgesetzes vom
 
 Börsengesetz
 
-Art. 10bis6
+Art. 10bis 6
 
 Zahlungs- und Effektenabwicklungssysteme
 
@@ -782,7 +780,7 @@ Organisation
 Aufsichtsbehörde ist die Eidgenössische Bankenkommission (Aufsichtsbehörde).
 Ihre Organisation richtet sich nach Artikel 23 des Bankengesetzes vom 8. November
 193413.
-Art 34bis14
+Art 34bis 14
 
 Zusammenarbeit mit anderen Aufsichtsbehörden
 und der Schweizerischen Nationalbank
@@ -940,9 +938,6 @@ Orientierung der Öffentlichkeit über solche Verfahren vorbehalten bleiben.
 Kundinnen oder Kunden von Effektenhändlern, so ist das Bundesgesetz vom
 20. Dezember 196819 über das Verwaltungsverfahren unter Vorbehalt der Absätze 4
 und 5 anwendbar.
-4 Das Amtshilfeverfahren wird zügig durchgeführt. Die Aufsichtsbehörde berück-
-
-sichtigt den Grundsatz der Verhältnismässigkeit. Die Übermittlung von Informatio-
 
 16
 17
@@ -962,13 +957,15 @@ SR 172.021
 
 Börsengesetz
 
-nen über Personen, die offensichtlich nicht in die zu untersuchende Angelegenheit
+4 Das Amtshilfeverfahren wird zügig durchgeführt. Die Aufsichtsbehörde berück-
+
+sichtigt den Grundsatz der Verhältnismässigkeit. Die Übermittlung von Informationen über Personen, die offensichtlich nicht in die zu untersuchende Angelegenheit
 verwickelt sind, ist unzulässig.
 5 Der Entscheid der Aufsichtsbehörde über die Übermittlung der Informationen an
 
-die ausländische Finanzmarktaufsichtsbehörde kann von der Kundin oder dem Kunden innert zehn Tagen mit Verwaltungsgerichtsbeschwerde angefochten werden.
-Gesetzliche Bestimmungen über den Stillstand der Fristen sind auf diese Frist nicht
-anwendbar.
+die ausländische Finanzmarktaufsichtsbehörde kann von der Kundin oder dem
+Kunden innert zehn Tagen beim Bundesverwaltungsgericht angefochten werden.
+Artikel 22a des Bundesgesetzes vom 20. Dezember 1968 über das Verwaltungsverfahren findet keine Anwendung.20
 6 Die
 
 Aufsichtsbehörde kann im Einvernehmen mit dem Bundesamt für Justiz
@@ -976,7 +973,7 @@ zustimmen, dass übermittelte Informationen zu einem anderen als dem in Absatz 2
 Buchstabe a genannten Zweck an Strafbehörden weitergeleitet werden, sofern die
 Rechtshilfe in Strafsachen nicht ausgeschlossen ist. Das Bundesgesetz vom
 20. Dezember 1968 über das Verwaltungsverfahren ist anwendbar.
-Art. 38a20
+Art. 38a21
 
 Grenzüberschreitende Prüfungen
 
@@ -1014,8 +1011,20 @@ Rechtshilfe in Strafsachen ausgeschlossen wäre. Die Aufsichtsbehörde entscheid
 
 den, welche für eine konsolidierte Aufsicht über Börsen oder Effektenhändler notwendig sind. Dazu gehören in Bezug auf Effektenhändler insbesondere Angaben
 darüber, ob ein Effektenhändler konzernweit:
-
 20
+
+21
+
+Fassung gemäss Ziff. I 17 der V der BVers vom 20. Dez. 2006 über die Anpassung von
+Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes (AS 2006 5599; BBl 2006 7759).
+Eingefügt durch Anhang des BG vom 22. April 1999, in Kraft seit 1. Okt. 1999
+(AS 1999 2405 2408; BBl 1998 3847).
+
+15
+
+954.1
+
+Kredit
 
 a.
 
@@ -1025,15 +1034,6 @@ b.
 
 die in seiner Geschäftstätigkeit enthaltenen Risiken angemessen erfasst,
 begrenzt und überwacht;
-
-Eingefügt durch Anhang des BG vom 22. April 1999, in Kraft seit 1. Okt. 1999
-(AS 1999 2405 2408; BBl 1998 3847).
-
-15
-
-954.1
-
-Kredit
 
 c.
 
@@ -1053,7 +1053,7 @@ nachkommt.
 4 Soweit die ausländischen Aufsichtsbehörden über Börsen und Effektenhändler bei
 
 direkten Prüfungen in der Schweiz Informationen einsehen wollen, welche einzelne
-Kunden von Effektenhändlern betreffen, erhebt die Bankenkommission die Informationen selbst und übermittelt sie den ersuchenden Behörden. Das Verfahren richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 196821. Die
+Kunden von Effektenhändlern betreffen, erhebt die Bankenkommission die Informationen selbst und übermittelt sie den ersuchenden Behörden. Das Verfahren richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 196822. Die
 Übermittlung von Informationen über Personen, welche offensichtlich nicht in die
 zu untersuchende Angelegenheit verwickelt sind, ist unzulässig.
 5 Die Aufsichtsbehörde kann die ausländischen Aufsichtsbehörden über Börsen und
@@ -1080,21 +1080,23 @@ dischen Aufsichtsbehörden über Börsen und Effektenhändler und der Bankenkomm
 Bankenkommission notwendigen Auskünfte zu erteilen und Einsicht in ihre Bücher
 zu gewähren.
 
-8. Abschnitt: Beschwerdeverfahren
+8. Abschnitt:23 ...
 Art. 39
-Verfügungen der Aufsichtsbehörde unterliegen unmittelbar der Verwaltungsgerichtsbeschwerde an das Bundesgericht.
 
-21
+22
+23
 
 16
 
 SR 172.021
+Aufgehoben durch Anhang Ziff. 146 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 
 954.1
 
 Börsengesetz
 
-9. Abschnitt: Strafbestimmungen
+9. Abschnitt: Strafbestimmungen24
 Art. 40
 
 Geschäftsführung ohne Bewilligung
@@ -1153,6 +1155,8 @@ Verletzung des Berufsgeheimnisses
 
 1 Mit Gefängnis oder Busse wird bestraft, wer:
 
+24
+
 a.
 
 ein Geheimnis offenbart, das ihm in seiner Eigenschaft als Organ, Angestellter, Beauftragter oder Liquidator einer Börse oder eines Effektenhändlers, als Organ oder Mitarbeiter einer anerkannten Revisionsstelle anvertraut
@@ -1162,25 +1166,29 @@ b.
 
 zu einer solchen Verletzung des Berufsgeheimnisses zu verleiten sucht.
 
+Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+
+17
+
+954.1
+
+Kredit
+
 2 Strafbar ist auch, wer das Berufsgeheimnis nach Beendigung des dienstlichen Ver-
 
 hältnisses verletzt.
 3 Vorbehalten bleiben die eidgenössischen und kantonalen Bestimmungen über die
 
 Zeugnispflicht und die Auskunftspflicht gegenüber einer Behörde.
-
-17
-
-954.1
 Art. 44
-
-Kredit
 
 Strafverfolgung
 
 1 Für Widerhandlungen im Sinne der Artikel 40, 41 und 42 sind die Bestimmungen
 
-des zweiten Titels des Verwaltungsstrafrechtsgesetzes vom 22. März 197422
+des zweiten Titels des Verwaltungsstrafrechtsgesetzes vom 22. März 197425
 anwendbar.
 2 Verfolgung
 
@@ -1201,7 +1209,7 @@ Art. 46
 
 Änderung des Strafgesetzbuches
 
-Das Strafgesetzbuch23 wird wie folgt geändert:
+Das Strafgesetzbuch26 wird wie folgt geändert:
 Art. 161bis
 
 ...
@@ -1209,7 +1217,7 @@ Art. 47
 
 Änderung des Bankengesetzes
 
-Das Bankengesetz vom 8. November 193424 wird wie folgt geändert:
+Das Bankengesetz vom 8. November 193427 wird wie folgt geändert:
 Art. 23 Abs. 1, 2, 4, und 5
 ...
 Art. 48
@@ -1223,13 +1231,9 @@ werden mit dem Inkrafttreten dieses Gesetzes aufgehoben.
 
 bar auf die Börsen und Effektenhändler, welche die Bewilligung nach diesem Gesetz
 erhalten haben.
-3 Die kantonalen Bestimmungen über die Börsen werden ein Jahr, diejenigen über
-
-die Effektenhändler drei Jahre nach Inkrafttreten dieses Gesetzes aufgehoben.
-
-22
-23
-24
+25
+26
+27
 
 18
 
@@ -1241,6 +1245,9 @@ SR 952.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Gesetz.
 
 Börsengesetz
 
+3 Die kantonalen Bestimmungen über die Börsen werden ein Jahr, diejenigen über
+
+die Effektenhändler drei Jahre nach Inkrafttreten dieses Gesetzes aufgehoben.
 Art. 49
 
 Übergangsbestimmungen für Börsen
@@ -1288,25 +1295,24 @@ Angebotspflicht bei bereits kotierten Gesellschaften
 Bereits kotierte Gesellschaften können innert zweier Jahre nach Inkrafttreten dieses
 Gesetzes eine Bestimmung gemäss Artikel 22 Absatz 2 in ihre Statuten aufnehmen.
 Artikel 22 Absatz 3 kommt dabei nicht zur Anwendung.
+
+19
+
+954.1
 Art. 54
+
+Kredit
 
 Kraftloserklärung der restlichen Beteiligungspapiere
 
 1 Wer bei Inkrafttreten des Gesetzes aufgrund eines früheren öffentlichen Kaufange-
 
 botes über mehr als 98 Prozent der Stimmrechte einer Gesellschaft verfügt, kann
-19
-
-954.1
-
-Kredit
-
 binnen einer Frist von sechs Monaten ab Inkrafttreten eine Kraftloserklärung der
 restlichen Beteiligungspapiere nach Artikel 33 verlangen.
 2 Der Eigentümer der kraftlos erklärten Beteiligungspapiere hat Anspruch auf einen
 
 angemessenen Preis, der sich aufgrund eines Berichts der Revisionsstelle errechnet.
-
 Art. 55
 
 Referendum und Inkrafttreten
@@ -1315,19 +1321,19 @@ Referendum und Inkrafttreten
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
 Datum des Inkrafttretens:
-Datum des Inkrafttretens der Art. 2 Bst. e, 20 Abs. 1–4 und 6, 21, 22, 23
-Abs. 3–5, 24–27, 29 Abs. 1 und 2, 30 Abs. 1, 31 Abs. 1–4, 32 Abs. 1–5
-und 7, 33, 35 Abs. 2 Bst. d und e, 41 Abs. 1 Bst. a und b sowie Abs. 2, 42
-und 51–54:
+Datum des Inkrafttretens der Art. 2 Bst. e, 20 Abs. 1–4 und 6, 21,
+22, 23 Abs. 3–5, 24–27, 29 Abs. 1 und 2, 30 Abs. 1, 31 Abs. 1–4,
+32 Abs. 1–5 und 7, 33, 35 Abs. 2 Bst. d und e, 41 Abs. 1 Bst. a
+und b sowie Abs. 2, 42 und 51–54:
 
-25
-26
+28
+29
 
 20
 
-BRB vom 2. Dez. 1996 (AS 1997 84)
-Art. 1 der V vom 13. Aug. 1997 (AS 1997 2044)
+BRB vom 2. Dez. 1996 (AS 1997 84).
+Art. 1 der V vom 13. Aug. 1997 (AS 1997 2044).
 
-1. Februar 199725
+1. Februar 199728
 
-1. Januar 199826
+1. Januar 199829
