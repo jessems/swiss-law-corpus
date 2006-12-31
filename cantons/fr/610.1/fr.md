@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "610.1"
 title: "Gesetz über den Finanzhaushalt des Staates"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/25526/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/25531/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5643"
 format: "pdf"
 ---
@@ -191,8 +191,11 @@ Compte de fonctionnement
 Le compte de fonctionnement comprend, pour un exercice, les charges et
 les revenus qui modifient la fortune nette ou le découvert.
 Art. 21
+
 Compte des investissements
+
 1 Le compte des investissements comprend, pour un exercice, les dépenses
+
 et les recettes pour la constitution de biens durables appartenant au
 patrimoine administratif.
 2 Le compte des investissements fait apparaître l’investissement brut,
@@ -240,14 +243,10 @@ Cst. peuvent être uniques ou périodiques.
 des dépenses estimées pour les cinq premières années d’application de la
 loi ou du décret.
 Art. 26
-
 Imputations internes
-
 1 Les imputations internes sont des facturations de prestations effectuées
-
 entre unités administratives.
 2 Le Conseil d’Etat peut désigner les activités et les unités administratives
-
 soumises à ces imputations.
 Art. 27
 Amortissements
@@ -269,6 +268,7 @@ Finances de l'Etat – L
 4 Les prêts et les participations du patrimoine administratif sont amortis
 
 selon les principes commerciaux.
+
 Art. 28
 Provisions
 1 La provision est un montant grevant les comptes en prévision du
@@ -281,7 +281,7 @@ Types de crédit
 1. Crédit d’engagement
 Art. 29
 Principes
-Un crédit d’engagement est une autorisation de procéder à des
+1 Un crédit d’engagement est une autorisation de procéder à des
 engagements financiers d’un montant déterminé en vue de permettre la
 réalisation d’un investissement ou l’octroi de subventions s’étendant sur
 une ou plusieurs années, conformément à l’article 30.
@@ -292,11 +292,8 @@ que l’autorité compétente ne prévoie des dispositions contraires lors de so
 octroi ou ne décide de sa prolongation, le crédit d’engagement devient
 caduc sept ans après la promulgation du décret si aucune dépense n’a été
 engagée.
-4 Le crédit d’engagement est ouvert par la voie d’un décret sans portée
-générale. Il peut consister en un crédit d’objet, un crédit cadre ou un crédit
-additionnel.
-1
-
+4 Le crédit d’engagement est ouvert par la voie d’un décret. Il peut
+consister en un crédit d’objet, un crédit cadre ou un crédit additionnel.
 Art. 30
 Objet
 1 Doivent faire l’objet d’un crédit d’engagement notamment :
@@ -305,6 +302,7 @@ total des dépenses des derniers comptes arrêtés par le Grand Conseil ;
 b) les dépenses brutes de transformation et de rénovation d’immeubles
 dont la valeur excède, pour un seul objet, 1/8 % du total des dépenses
 des derniers comptes arrêtés par le Grand Conseil ;
+
 7
 
 Finances de l'Etat – L
@@ -605,7 +603,6 @@ légales spéciales sont réservées.
 des dépenses prévues au budget et de signer des ordres de paiements
 relatifs à celles-ci. Un règlement du Conseil d’Etat fixe les modalités
 d’exécution de cette délégation de compétences.
-
 14
 
 Finances de l'Etat – L
