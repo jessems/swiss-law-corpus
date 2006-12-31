@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "507.400"
 title: "Kantonale Fleischhygieneverordnung"
 lang: "rm"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/45207/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/45208/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8426"
 format: "pdf"
 ---
@@ -13,9 +13,11 @@ format: "pdf"
 sa basond sin l'artitgel 39 da la lescha federala davart victualias ed objects da diever dals 9 d'october 1992 2
 relaschada dal cussegl grond ils 5 d'october 1999 3
 I.
-Art.
 
 Disposiziuns generalas
+
+Art.
+
 1
 
 Champ d'applicaziun
@@ -38,14 +40,14 @@ Organisaziun e cumpetenza
 
 Surveglianza
 
-La surveglianza da l'execuziun da questa ordinaziun è chaussa dal departament da l'intern e da l'economia publica.
+La surveglianza da l'execuziun da questa ordinaziun è chaussa dal departament da l'intern e da l'economia publica 4 .
 Art.
 
 4
 
 Execuziun, laboratori
 
-1 Sut la direcziun dal veterinari chantunal exequescha l'uffizi da veterinari las prescripziuns davart l'igiena da charn tras
+1 Sut la direcziun dal veterinari chantunal exequescha l'uffizi da veterinari 5 las prescripziuns davart l'igiena da charn tras
 
 l'inspectur da charn e tras ils controlladers da charn.
 2 El maina in laboratori per analisas da labor. El po incaricar ulteriurs labors cun analisas.
@@ -59,14 +61,14 @@ Inspectur da charn
 1 L'inspectur da charn vegn elegì da la regenza. El è suttamess al veterinari chantunal.
 2 El organisescha e surveglia la controlla dals animals da maz e da la charn sco er – en cunvegnientscha cun il laboratori
 
-chantunal – la controlla da manaschis che staglian animals ed elavuran charn.
+chantunal 6 – la controlla da manaschis che staglian animals ed elavuran charn.
 Art.
 
 6
 
 Controlladers da charn
 
-Per ils stabiliments da maz permess elegia l'uffizi da veterinari il dumber necessari da controlladers da charn sco er lur
+Per ils stabiliments da maz permess elegia l'uffizi da veterinari 7 il dumber necessari da controlladers da charn sco er lur
 substituts, e quai per ina perioda da quatter onns. Els èn suttamess a l'inspectur da charn.
 Art.
 
@@ -109,34 +111,22 @@ Art.
 
 Indemnisaziun dals controlladers da charn
 
-La regenza regla l'indemnisaziun dals controlladers da charn. 4
-IV.
-
-Protecziun giuridica
+La regenza regla l'indemnisaziun dals controlladers da charn. 8
+IV 9 .
 
 Art.
 
-12
+12 10
 
-Protesta
-
-Cunter decisiuns dals controlladers da charn po vegnir fatg protesta tar quels entaifer tschintg dis, e quai en scrit e cun
-motivaziun.
 Art.
 
-13
+13 11
 
-Recurs
-
-Cunter la decisiun da protesta po vegnir fatg recurs en scrit tar il departament entaifer tschintg dis.
 Art.
 
-14
+14 12
 
-Recurs
-
-Cunter decisiuns dal departament po vegnir fatg recurs tar la dretgira administrativa entaifer ventg dis.
-V.
+IV 13 .
 
 Procedura penala
 
@@ -156,16 +146,16 @@ Cumpetenza en cas da multas
 1 Las multas vegnan pronunziadas dal departament.
 2 Per la procedura valan las disposiziuns da la procedura penala davart la procedura penala davant autoritads
 
-administrativas. 5
+administrativas. 14
 Art.
 
 17
 
 Sentenzias penalas
 
-Las dretgiras han da tramettar las sentenzias concernent cuntravenziuns cunter la legislaziun da victualias en il sectur
-da l'igiena da charn a l'uffizi chantunal da veterinari.
-VI.
+Las dretgiras han da trametter las sentenzias concernent cuntravenziuns cunter la legislaziun da victualias en il sectur
+da l'igiena da charn a l'uffizi chantunal da veterinari 15 .
+V 16 .
 
 Disposiziuns finalas
 
@@ -175,14 +165,14 @@ Art.
 
 Aboliziun dal dretg vertent
 
-L'ordinaziun chantunala davart la controlla da charn dals 23 da matg 1958 6 vegn abolida.
+L'ordinaziun chantunala davart la controlla da charn dals 23 da matg 1958 17 vegn abolida.
 Art.
 
 19
 
 Entrada en vigur
 
-La regenza fixescha il termin da l'entrada en vigur da questa ordinaziun. 7
+La regenza fixescha il termin da l'entrada en vigur da questa ordinaziun. 18
 annotaziun finala
 3
 
@@ -190,16 +180,66 @@ M dals 16 da november 1999, 1; PCG 1999/2000, 458
 
 4
 
-DG 507.410
+ussa departament d'economia publica e fatgs socials
 
 5
 
-DG 350.000, art. 177 ss.
+ussa uffizi per la segirezza da victualias e per la sanadad d'animals
 
 6
 
-CUL 1958, 200, CUL 1969, 144, CUL 1976, 70, CUL 1982, 1175, CUL 1991, 2433, CUL 1995, 3419
+ussa uffizi per la segirezza da victualias e per la sanadad d'animals
 
 7
+
+ussa uffizi per la segirezza da victualias e per la sanadad d'animals
+
+8
+
+DG 507.410
+
+9
+
+abolì tenor l'ordinaziun davart l'aboliziun e la midada d'ordinaziuns dal cussegl grond en connex cun il relasch da la
+lescha davart la giurisdicziun administrativa; CUL 2006, FUC 2006_5018; entrà en vigur il 1. da schaner 2007
+
+10
+
+abolì tenor l'ordinaziun davart l'aboliziun e la midada d'ordinaziuns dal cussegl grond en connex cun il relasch da la
+lescha davart la giurisdicziun administrativa; CUL 2006, FUC 2006_5018; entrà en vigur il 1. da schaner 2007
+
+11
+
+abolì tenor l'ordinaziun davart l'aboliziun e la midada d'ordinaziuns dal cussegl grond en connex cun il relasch da la
+lescha davart la giurisdicziun administrativa; CUL 2006, FUC 2006_5018; entrà en vigur il 1. da schaner 2007
+
+12
+
+abolì tenor l'ordinaziun davart l'aboliziun e la midada d'ordinaziuns dal cussegl grond en connex cun il relasch da la
+lescha davart la giurisdicziun administrativa; CUL 2006, FUC 2006_5018; entrà en vigur il 1. da schaner 2007
+
+13
+
+numeraziun tenor l'ordinaziun davart l'aboliziun e la midada d'ordinaziuns dal cussegl grond en connex cun il relasch
+da la lescha davart la giurisdicziun administrativa; CUL 2006, FUC 2006_5019; entrà en vigur il 1. da schaner 2007
+
+14
+
+DG 350.000, art. 177 ss.
+
+15
+
+ussa uffizi per la segirezza da victualias e per la sanadad d'animals
+
+16
+
+numeraziun tenor l'ordinaziun davart l'aboliziun e la midada d'ordinaziuns dal cussegl grond en connex cun il relasch
+da la lescha davart la giurisdicziun administrativa; CUL 2006, FUC 2006_5019; entrà en vigur il 1. da schaner 2007
+
+17
+
+CUL 1958, 200, CUL 1969, 144, CUL 1976, 70, CUL 1982, 1175, CUL 1991, 2433, CUL 1995, 3419
+
+18
 
 messa en vigur cun CR dals 21 da december 1999 per il 1. da schaner 2000

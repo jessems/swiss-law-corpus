@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "507.400"
 title: "Kantonale Fleischhygieneverordnung"
 lang: "it"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/45207/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/45208/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8426"
 format: "pdf"
 ---
@@ -39,16 +39,16 @@ Organizzazione e competenza
 
 Vigilanza
 
-La vigilanza sull'esecuzione della presente ordinanza spetta al Dipartimento dell'interno e dell'economia pubblica.
+La vigilanza sull'esecuzione della presente ordinanza spetta al Dipartimento dell'interno e dell'economia pubblica 4 .
 Art.
 
 4
 
 Esecuzione/ laboratorio
 
-1 L'Ufficio veterinario esegue le prescrizioni sull'igiene delle carni sotto la direzione del veterinario cantonale per il tramite
+1 L'Ufficio veterinario 5 esegue le prescrizioni sull'igiene delle carni sotto la direzione del veterinario cantonale per il
 
-dell'ispettore delle carni e dei controllori delle carni.
+tramite dell'ispettore delle carni e dei controllori delle carni.
 2 L'Ufficio veterinario gestisce un laboratorio per esami di laboratorio. Esso può incaricare degli esami altri laboratori.
 
 Art.
@@ -60,14 +60,14 @@ Ispettore delle carni
 1 L'ispettore delle carni viene nominato dal Governo ed è subordinato al veterinario cantonale.
 2 Egli organizza e sorveglia il controllo degli animali destinati alla macellazione e delle carni nonché, d'intesa con il
 
-Laboratorio cantonale, il controllo delle aziende che smembrano e lavorano le carni.
+Laboratorio cantonale 6 , il controllo delle aziende che smembrano e lavorano le carni.
 Art.
 
 6
 
 Controllori delle carni
 
-L'Ufficio veterinario nomina, per la durata di quattro anni, il necessario numero di controllori delle carni nonché i loro
+L'Ufficio veterinario 7 nomina, per la durata di quattro anni, il necessario numero di controllori delle carni nonché i loro
 supplenti per i macelli autorizzati. Questi collaboratori sono subordinati all'ispettore delle carni.
 Art.
 
@@ -110,35 +110,22 @@ Art.
 
 Indennità dei controllori delle carni
 
-Il Governo disciplina l'indennità dei controllori delle carni 4 .
+Il Governo disciplina l'indennità dei controllori delle carni 8 .
 
-IV.
+IV 9 .
+Art.
 
-Tutela giuridica
+12 10
 
 Art.
 
-12
+13 11
 
-Opposizione
-
-Contro le decisioni dei controllori delle carni è possibile presentare a questi ultimi opposizione scritta e motivata entro
-cinque giorni.
 Art.
 
-13
+14 12
 
-Gravame
-
-Contro la decisione di opposizione può essere interposto gravame entro cinque giorni presso il Dipartimento.
-Art.
-
-14
-
-Ricorso
-
-Contro le decisioni del Dipartimento è possibile interporre ricorso entro venti giorni presso il Tribunale amministrativo.
-V.
+IV. 13
 
 Procedura penale
 
@@ -157,16 +144,16 @@ Competenza per le multe
 
 Le multe vengono inflitte dal Dipartimento.
 Per la procedura fanno stato le disposizioni della legge sulla giustizia penale concernenti la procedura penale dinanzi ad
-autorità amministrative 5 .
+autorità amministrative 14 .
 Art.
 
 17
 
 Sentenze penali
 
-I tribunali devono trasmettere all'Ufficio veterinario cantonale le sentenze concernenti le contravvenzioni alla legislazione
-in materia di derrate alimentari nel campo dell'igiene delle carni.
-VI.
+I tribunali devono trasmettere all'Ufficio veterinario cantonale 15 le sentenze concernenti le contravvenzioni alla
+legislazione in materia di derrate alimentari nel campo dell'igiene delle carni.
+V. 16
 
 Disposizioni finali
 
@@ -176,14 +163,14 @@ Art.
 
 Abrogazione del diritto finora vigente
 
-L'ordinanza cantonale sull'ispezione delle carni del 23 maggio 1958 6 è abrogata.
+L'ordinanza cantonale sull'ispezione delle carni del 23 maggio 1958 17 è abrogata.
 Art.
 
 19
 
 Entrata in vigore
 
-Il Governo stabilisce la data dell'entrata in vigore 7 della presente ordinanza.
+Il Governo stabilisce la data dell'entrata in vigore 18 della presente ordinanza.
 Note finali
 1
 
@@ -199,16 +186,66 @@ RS 817.190
 
 4
 
-CSC 507.410
+Ora Dipartimento dell'economia pubblica e socialità
 
 5
 
-CSC 350.000, art. 177 sgg.
+Ora Ufficio per la sicurezza delle derrate alimentari e la salute degli animali
 
 6
 
-AGS 1958, 200, AGS 1969, 144, AGS 1976, 70, AGS 1982, 1175, AGS 1991, 2433, AGS 1995, 3419
+Ora Ufficio per la sicurezza delle derrate alimentari e la salute degli animali
 
 7
+
+Ora Ufficio per la sicurezza delle derrate alimentari e la salute degli animali
+
+8
+
+CSC 507.410
+
+9
+
+Abrogazione giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5018; entrata in vigore il 1° gen. 2007
+
+10
+
+Abrogazione giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5018; entrata in vigore il 1° gen. 2007
+
+11
+
+Abrogazione giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5018; entrata in vigore il 1° gen. 2007
+
+12
+
+Abrogazione giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5018; entrata in vigore il 1° gen. 2007
+
+13
+
+Numerazione giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5019; entrata in vigore il 1° gen. 2007
+
+14
+
+CSC 350.000, art. 177 sgg.
+
+15
+
+Ora Ufficio per la sicurezza delle derrate alimentari e la salute degli animali
+
+16
+
+Numerazione giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5019; entrata in vigore il 1° gen. 2007
+
+17
+
+AGS 1958, 200, AGS 1969, 144, AGS 1976, 70, AGS 1982, 1175, AGS 1991, 2433, AGS 1995, 3419
+
+18
 
 Entrata in vigore il 1o gen. 2000 tramite DG del 21 dic. 1999
