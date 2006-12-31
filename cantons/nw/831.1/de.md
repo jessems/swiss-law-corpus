@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "831.1"
 title: "Einführungsgesetz zum Bundesgesetz über den Wald"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/63689/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/63690/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12155"
 format: "pdf"
 ---
@@ -746,8 +746,8 @@ Art. 52
 
 Strafbestimmung
 
-1 Unter Vorbehalt der Strafbestimmungen des Bundesrechts (Art. 42-45 WaG 2 ) wird mit Haft oder Busse bestraft,
-wer vorsätzlich oder fahrlässig und ohne Berechtigung:
+1 Unter Vorbehalt der Strafbestimmungen des Bundesrechts (Art. 42-45 WaG 2 ) wird mit Busse 21 bestraft, wer
+vorsätzlich oder fahrlässig und ohne Berechtigung:
 
 1.
 
@@ -905,3 +905,7 @@ Fassung gemäss Landratsbeschluss vom 27. Juni 2001, A 2001, 935, 1252; in Kraft
 20
 
 NG 265.5
+
+21
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
