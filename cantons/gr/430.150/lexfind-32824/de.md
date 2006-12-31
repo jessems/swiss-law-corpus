@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "430.150"
 title: "Reglement über die Lehrabschlussprüfungen in den gewerblich-industriellen Berufen"
 lang: "de"
-version: "2004-08-15"
-source: "https://www.lexfind.ch/tolv/190001/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/190002/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32824"
 format: "pdf"
 ---
@@ -309,30 +309,33 @@ Prüfung ganz oder teilweise zu wiederholen ist, bestimmt den Zeitpunkt der neue
 Kostenauflage.
 3 Im übrigen gelten die Strafbestimmungen des BBG. 16
 
-17 Art.
+Art.
+1 … 17
 
 24
 
 Weiterzug
 
-1 … 18
-2 Beschwerden gegen Disziplinarentscheide gemäss Artikel 23 des Reglementes kann der unmittelbar Betroffene oder
+2
 
-der gesetzliche Vertreter innert 20 Tagen nach Mitteilung des Disziplinarentscheides schriftlich unter Angabe der
-Beweismittel an das Amt richten. Der Entscheid des Amtes ist endgültig.
+18 Beschwerden gegen Disziplinarentscheide gemäss Artikel 23 des Reglementes kann der unmittelbar Betroffene
+
+oder der gesetzliche Vertreter innert 30 Tagen nach Mitteilung des Disziplinarentscheides schriftlich unter Angabe der
+Beweismittel an das Amt richten.
 3 Beanstandungen gegen die Durchführung der Prüfungen sind sofort schriftlich an den Präsidenten der
 
 Prüfungskommission zu richten. Der Ausschuss entscheidet endgültig über die Beanstandungen.
-4 Im übrigen gilt das Gesetz über das Verfahren in Verwaltungs- und Verfassungssachen. 19
+4
+
+19 Im übrigen gilt das Gesetz über das Verwaltungsrechtspflegegesetz 20 .
 
 Art.
 
-25
+25 21
 
 Berichterstattung
 
-Das Amt erstattet dem Bundesamt für Industrie, Gewerbe und Arbeit sowie dem Erziehungsdepartement einen Bericht
-über den Prüfungsverlauf.
+Das Amt erstattet dem Bundesamt sowie dem Departement einen Bericht über den Prüfungsverlauf.
 Art.
 
 26
@@ -340,7 +343,7 @@ Art.
 Inkrafttreten, Aufhebung alten Rechtes
 
 Dieses Reglement tritt am 1. Januar 1983 in Kraft und ersetzt das Reglement über die gewerblichen
-Lehrabschlussprüfungen vom 4. Februar 1966. 20
+Lehrabschlussprüfungen vom 4. Februar 1966. 22
 Endnoten
 1
 
@@ -408,16 +411,26 @@ SR 412.10
 
 17
 
-Fassung Art. 24 Abs. 1 gemäss RB vom 19. Dezember 1995
+Aufgehoben gemäss RB vom 10. August 2004; tritt am 15. August 2004 in Kraft
 
 18
 
-Aufgehoben gemäss RB vom 10. August 2004; tritt am 15. August 2004 in Kraft
+Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen an das
+Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5027; am 1. Januar 2007 in Kraft getreten.
 
 19
 
-BR 370.500
+Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen an das
+Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5027; am 1. Januar 2007 in Kraft getreten.
 
 20
+
+BR 370.100
+
+21
+
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4287; am 1. Januar 2007 in Kraft getreten
+
+22
 
 AGS 66, 123

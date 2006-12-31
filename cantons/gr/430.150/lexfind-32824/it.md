@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "430.150"
 title: "Reglement über die Lehrabschlussprüfungen in den gewerblich-industriellen Berufen"
 lang: "it"
-version: "2004-08-15"
-source: "https://www.lexfind.ch/tolv/190001/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/190002/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32824"
 format: "pdf"
 ---
@@ -253,8 +253,13 @@ Art.
 
 Custodia dei lavori d'esame
 
-Se l'esame non viene superato i lavori d'esame devono essere custoditi fino allo scadere del termine di gravame e in
-caso di gravame fino al disbrigo dello stesso.
+17 Se l'esame non viene superato i lavori d'esame devono essere custoditi fino allo scadere del termine di ricorso e in
+caso di ricorso fino al disbrigo dello stesso.
+1
+
+2 Se si tratta di lavori d'esame che non possono essere conservati, gli esperti devono stendere subito un verbale
+
+d'esame preciso e dettagliato.
 Art.
 
 21
@@ -263,7 +268,7 @@ Ripetizioni dell'esame
 
 1 I candidati che vogliono ripetere un esame, devono iscriversi presso l'Ufficio entro il termine stabilito.
 2 Il ripetente che non si presenta all'esame di riparazione, deve assumersi le risultanti spese d'esame.
-3 ... 17
+3 ... 18
 
 Art.
 
@@ -287,32 +292,36 @@ direzione dell'esame. Il comitato della commissione esaminatrice decide circa ev
 dell'esame, farsi aiutare da terzi e lavorare fuori dalla sede d'esame) l'esame viene interrotto e dichiarato non superato.
 La commissione esaminatrice decide se l'esame dev'essere ripetuto del tutto o in parte, fissa la data del nuovo esame e
 dispone l'assunzione delle spese.
-3 Per il resto valgono le disposizioni penali della LFP. 18
+3 Per il resto valgono le disposizioni penali della LFP. 19
 
 Art.
 
-24 19
+24
 
 Prosecuzione
 
 1 ... 20
-2 I gravami contro sanzioni disciplinari ai sensi dell'articolo 23 del presente regolamento possono essere presentati
+2
 
-all'Ufficio per iscritto, indicando i mezzi di prova, dal direttamente colpito o dal rappresentante legale entro 20 giorni dalla
-comunicazione della decisione disciplinare. La decisione dell'Ufficio è definitiva.
+21 I ricorsi contro sanzioni disciplinari ai sensi dell'articolo 23 del presente regolamento possono essere presentati
+
+all'Ufficio per iscritto, indicando i mezzi di prova, dal direttamente colpito o dal rappresentante legale entro 30 giorni dalla
+
+comunicazione della decisione disciplinare.
 3 Le contestazioni contro lo svolgimento degli esami devono essere immediatamente presentate per iscritto al presidente
 
 della commissione esaminatrice. Il comitato decide definitivamente le contestazioni.
-4 Per il resto vale la legge sulla procedura nelle pratiche amministrative e costituzionali. 21
+4
+
+22 Per il resto vale la legge sulla giustizia amministrativa. 23
 
 Art.
 
-25
+25 24
 
 Rapporto
 
-L'Ufficio presenta all'Ufficio federale dell'industria, delle arti e mestieri e del lavoro e al Dipartimento dell'educazione un
-rapporto sullo svolgimento degli esami.
+L'Ufficio presenta all'Ufficio federale e al Dipartimento un rapporto sullo svolgimento degli esami.
 Art.
 
 26
@@ -320,7 +329,7 @@ Art.
 Entrata in vigore, abrogazioni
 
 Il presente regolamento entra in vigore il 1o gennaio 1983 e sostituisce il regolamento sugli esami finali di tirocinio
-artigiani del 4 febbraio 1966. 22
+artigiani del 4 febbraio 1966. 25
 Note finali
 1
 
@@ -388,15 +397,16 @@ Abrogazione giusta DG del 27 ott. 1998
 
 17
 
-Abrogazione giusta DG del 19 dic. 2000
+Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge sulla giustizia amministrativa; AGS 2006,
+FUC 2006_5027; entrato in vigore il 1° gen. 2007.
 
 18
 
-RS 412.10
+Abrogazione giusta DG del 19 dic. 2000
 
 19
 
-Testo giusta DG del 19 dic. 1995
+RS 412.10
 
 20
 
@@ -404,8 +414,22 @@ Abrogazione giusta DG del 10 ago. 2004; entra in vigore il 15 ago. 2004
 
 21
 
-CSC 370.500
+Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge sulla giustizia amministrativa; AGS 2006,
+FUC 2006_5027; entrato in vigore il 1° gen. 2007.
 
 22
+
+Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge sulla giustizia amministrativa; AGS 2006,
+FUC 2006_5027; entrato in vigore il 1° gen. 2007.
+
+23
+
+CSC 370.100
+
+24
+
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4287; entrato in vigore il 1° gen. 2007
+
+25
 
 AGS 66, 123
