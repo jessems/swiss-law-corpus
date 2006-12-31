@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469"
 title: "Bundesgesetz vom 9. Oktober 1992 über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG)"
 short: "LMG"
 lang: "de"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1469_1469_1469-20060701-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1469_1469_1469-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -50,8 +50,7 @@ Geltungsbereich
 
 a.
 
-das Herstellen, Behandeln, Lagern, Transportieren und Abgeben von
-Lebensmitteln und Gebrauchsgegenständen;
+das Herstellen, Behandeln, Lagern, Transportieren und Abgeben von Lebensmitteln und Gebrauchsgegenständen;
 
 b.
 
@@ -85,8 +84,7 @@ Lebensmittel und Gebrauchsgegenstände
 Verpflichtungen aus internationalen Abkommen entgegenstehen.
 4 Das Gesetz gilt nicht:
 
-a.4 für Lebensmittel und Gebrauchsgegenstände, die für den Eigengebrauch
-bestimmt sind;
+a.4 für Lebensmittel und Gebrauchsgegenstände, die für den Eigengebrauch bestimmt sind;
 b.
 
 für Stoffe und Erzeugnisse, die von der Heilmittelgesetzgebung erfasst werden; vorbehalten bleiben die lebensmittelpolizeilichen Bestimmungen über
@@ -155,14 +153,12 @@ oder Verpackungsmaterial);
 
 b.
 
-Körperpflegemittel und Kosmetika sowie Gegenstände, die nach ihrer
-Bestimmung mit den Schleimhäuten des Mundes in Berührung kommen;
+Körperpflegemittel und Kosmetika sowie Gegenstände, die nach ihrer Bestimmung mit den Schleimhäuten des Mundes in Berührung kommen;
 
 c.
 
 Kleidungsstücke, Textilien und andere Gegenstände (z. B. Uhrenarmbänder,
-Perücken und Schmuck), die nach ihrer Bestimmung mit dem Körper in
-Berührung kommen;
+Perücken und Schmuck), die nach ihrer Bestimmung mit dem Körper in Berührung kommen;
 
 d.
 
@@ -265,8 +261,7 @@ für Menschen bestimmt sind, welche aus gesundheitlichen Gründen besondere Ern�
 
 b.
 
-mit einem Hinweis auf besondere ernährungsphysiologische Wirkungen
-angepriesen werden.7
+mit einem Hinweis auf besondere ernährungsphysiologische Wirkungen angepriesen werden.7
 
 Art. 9
 
@@ -333,8 +328,7 @@ dies technisch möglich ist (Toleranzwerte);
 
 b.
 
-die Verwendung von Zusatz- und Fremdstoffen sowie Organismen für
-Lebensmittel nach Absatz 1 ganz verbieten, wenn deren Verwendung für die
+die Verwendung von Zusatz- und Fremdstoffen sowie Organismen für Lebensmittel nach Absatz 1 ganz verbieten, wenn deren Verwendung für die
 Herstellung, Behandlung oder Lagerung technisch nicht notwendig ist oder
 eine geeignete Nachweismethode für sie fehlt.
 
@@ -375,8 +369,7 @@ Lebensmittel und Gebrauchsgegenstände
 
 3 Besonders beliebte und nur in kleinen Mengen genossene Nahrungsmittel können
 
-vom Bundesrat ausnahmsweise den Vorschriften über die Genussmittel nach
-Absatz 2 unterstellt werden.
+vom Bundesrat ausnahmsweise den Vorschriften über die Genussmittel nach Absatz 2 unterstellt werden.
 Art. 14
 
 Gebrauchsgegenstände
@@ -568,7 +561,8 @@ integrierter, biologischer Anbau) angepriesen werden; es kann sich um die Anerke
 
 8
 
-Fassung gemäss Anhang Ziff. 3 des BG vom 6. Okt. 1995 über die technischen Handelshemmnisse, in Kraft seit 1. Juli 1996 (SR 946.51).
+Fassung gemäss Anhang Ziff. 3 des BG vom 6. Okt. 1995 über die technischen
+Handelshemmnisse, in Kraft seit 1. Juli 1996 (SR 946.51).
 
 Lebensmittelgesetz
 
@@ -781,8 +775,7 @@ durch die Betroffenen beseitigt werden müssen;
 
 c.
 
-auf Kosten der Betroffenen eingezogen sowie unschädlich gemacht,
-unschädlich verwertet oder beseitigt werden.
+auf Kosten der Betroffenen eingezogen sowie unschädlich gemacht, unschädlich verwertet oder beseitigt werden.
 
 2 Die Kontrollorgane können die Betroffenen verpflichten, die Ursachen der Mängel
 
@@ -921,8 +914,7 @@ den Kantonen Massnahmen für einen einheitlichen Vollzug vorschreiben;
 
 c.
 
-bei ausserordentlichen Verhältnissen bestimmte Vollzugsmassnahmen
-gegenüber den Kantonen anordnen.
+bei ausserordentlichen Verhältnissen bestimmte Vollzugsmassnahmen gegenüber den Kantonen anordnen.
 
 4 Die
 
@@ -944,8 +936,8 @@ Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Juni 2002
 SR 812.21
 SR 910.1
 SR 916.40
-Eingefügt durch Anhang Ziff. II 5 des Heilmittelgesetzes vom 15. Dez. 2000,
-in Kraft seit 1. Jan. 2002 (SR 812.21).
+Eingefügt durch Anhang Ziff. II 5 des Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit
+1. Jan. 2002 (SR 812.21).
 
 13
 
@@ -1110,7 +1102,7 @@ Art. 46
 Der Bundesrat regelt die Ermittlung des Schlachtgewichts.
 
 7. Kapitel: Strafbestimmungen und Rechtsschutz
-1. Abschnitt: Strafbestimmungen
+1. Abschnitt: Strafbestimmungen25
 Art. 47
 
 Vergehen
@@ -1119,6 +1111,8 @@ Vergehen
 
 24
 25
+
+26
 
 16
 
@@ -1135,21 +1129,21 @@ unerwarteter Weise gefährden;
 
 c.
 
-Gebrauchsgegenstände so herstellt, behandelt, lagert, transportiert oder
-abgibt, dass sie bei ihrem bestimmungsgemässen oder üblicherweise zu
-erwartenden Gebrauch die Gesundheit gefährden;
+Gebrauchsgegenstände so herstellt, behandelt, lagert, transportiert oder abgibt, dass sie bei ihrem bestimmungsgemässen oder üblicherweise zu erwartenden Gebrauch die Gesundheit gefährden;
 
 d.
 
-...25
+...26
 
 e.
 
 gesundheitsgefährdende Lebensmittel und Gebrauchsgegenstände ein- oder
 ausführt.
-
 Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Juni 2002
 (AS 2002 775 776; BBl 1999 6128).
+Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
 Aufgehoben durch Ziff. I des BG vom 18. Juni 2004, mit Wirkung seit 1. März 2005
 (AS 2005 971 972; BBl 2004 1455 1465).
 
@@ -1176,8 +1170,7 @@ den Vorschriften über den hygienischen Umgang mit Lebensmitteln zuwiderhandelt;
 
 b.
 
-bei der landwirtschaftlichen Produktion oder bei der Herstellung von
-Lebensmitteln verbotene Stoffe oder Verfahren anwendet;
+bei der landwirtschaftlichen Produktion oder bei der Herstellung von Lebensmitteln verbotene Stoffe oder Verfahren anwendet;
 
 c.
 
@@ -1197,13 +1190,11 @@ f.
 
 Lebensmittel, Zusatzstoffe, Gebrauchsgegenstände, Räume, Einrichtungen,
 Fahrzeuge und Herstellungsverfahren sowie Tiere, Pflanzen, Mineralstoffe
-oder Böden, die der Herstellung von Lebensmitteln dienen, der Untersuchung durch die Kontrollorgane entzieht, die Kontrolle verhindert oder
-erschwert;
+oder Böden, die der Herstellung von Lebensmitteln dienen, der Untersuchung durch die Kontrollorgane entzieht, die Kontrolle verhindert oder erschwert;
 
 g.
 
-Lebensmittel, Zusatzstoffe oder Gebrauchsgegenstände so herstellt, behandelt, lagert, transportiert oder abgibt, dass sie den Anforderungen dieses
-Gesetzes nicht entsprechen;
+Lebensmittel, Zusatzstoffe oder Gebrauchsgegenstände so herstellt, behandelt, lagert, transportiert oder abgibt, dass sie den Anforderungen dieses Gesetzes nicht entsprechen;
 
 h.
 
@@ -1219,8 +1210,7 @@ vorgeschriebene Angaben über Lebensmittel weglässt oder unrichtig wiedergibt;
 
 l.
 
-den auf dieses Gesetz gestützten Werbebeschränkungen für alkoholische
-Getränke oder Tabak und andere Raucherwaren zuwiderhandelt;
+den auf dieses Gesetz gestützten Werbebeschränkungen für alkoholische Getränke oder Tabak und andere Raucherwaren zuwiderhandelt;
 
 m. den Vorschriften über die Ermittlung des Schlachtgewichts zuwiderhandelt.
 2 Versuch und Gehilfenschaft sind strafbar.
@@ -1237,7 +1227,7 @@ Lebensmittel und Gebrauchsgegenstände
 
 Widerhandlungen in Geschäftsbetrieben, Urkundenfälschung
 
-Die Artikel 6, 7 und 15 des Verwaltungsstrafrechtsgesetzes vom 22. März 197426
+Die Artikel 6, 7 und 15 des Verwaltungsstrafrechtsgesetzes vom 22. März 197427
 gelten im Bereich des Lebensmittelrechts auch für die kantonalen Behörden.
 Art. 50
 
@@ -1252,9 +1242,9 @@ Gesetz gestützten Vorschriften über die Einfuhr, Durchfuhr und Ausfuhr.
 3 Stellt eine Widerhandlung gleichzeitig eine nach Absatz 2 sowie eine durch die
 
 Zollverwaltung zu verfolgende Widerhandlung gegen das Tierschutzgesetz vom
-9. März 197827, das Zollgesetz vom 1. Oktober 192528, das Tierseuchengesetz vom
-1. Juli 196629, das Jagdgesetz vom 20. Juni 198630 oder das Bundesgesetz vom
-14. Dezember 197331 über die Fischerei dar, so wird die für die schwerste Widerhandlung verwirkte Strafe angewendet; diese kann angemessen erhöht werden.
+9. März 197828, das Zollgesetz vom 1. Oktober 192529, das Tierseuchengesetz vom
+1. Juli 196630, das Jagdgesetz vom 20. Juni 198631 oder das Bundesgesetz vom
+14. Dezember 197332 über die Fischerei dar, so wird die für die schwerste Widerhandlung verwirkte Strafe angewendet; diese kann angemessen erhöht werden.
 4 Die Kantone verleihen den Vollzugsorganen der Lebensmittelkontrolle die Eigen-
 
 schaft von Beamten der gerichtlichen Polizei.
@@ -1277,17 +1267,15 @@ Kantonales Beschwerdeverfahren
 1 Die Kantone regeln das Einsprache- und Beschwerdeverfahren nach kantonalem
 
 Recht im Rahmen dieses Gesetzes.
-2 Sie
+2 Sie setzen eine Beschwerdeinstanz ein, die Verfügungen, einschliesslich des Er-
 
-setzen eine Beschwerdeinstanz ein, die Verfügungen, einschliesslich des
-Ermessens ihrer Vollzugsorgane, nach diesem Gesetz überprüfen kann.
-
-26
+messens ihrer Vollzugsorgane, nach diesem Gesetz überprüfen kann.
 27
 28
 29
 30
 31
+32
 
 18
 
@@ -1301,14 +1289,15 @@ AS 1991 2259 Art. 27 Ziff. 1]. Siehe heute das BG vom 21. Juni 1991 (SR 923.0).
 
 Lebensmittelgesetz
 
-Art. 54
+Art. 5433
 
 817.0
 
 Bundesrechtspflege
 
-Sofern dieses Gesetz keine abweichenden Bestimmungen enthält, richtet sich das
-Einsprache- und Beschwerdeverfahren nach den Bundesgesetzen über das Verwaltungsverfahren vom 20. Dezember 196832 und über die Organisation der Bundesrechtspflege vom 16. Dezember 194333.
+Sofern dieses Gesetz keine abweichenden Bestimmungen enthält, richten sich das
+Einsprache- und das Beschwerdeverfahren nach den allgemeinen Bestimmungen
+über die Bundesrechtspflege.
 Art. 55
 
 Fristen
@@ -1337,10 +1326,6 @@ Haftung
 
 Die Körperschaft haftet für den Schaden, wenn ihre Behörde beim Vollzug dieses
 Gesetzes widerrechtlich:
-
-32
-33
-
 a.
 
 einen Entscheid über die vorsorglichen Massnahmen getroffen hat (Art. 30
@@ -1360,15 +1345,6 @@ d.
 einem Begehren um Wiederherstellung der aufschiebenden Wirkung nicht
 oder verspätet entsprochen hat.
 
-SR 172.021
-SR 173.110
-
-19
-
-817.0
-
-Lebensmittel und Gebrauchsgegenstände
-
 8. Kapitel: Schlussbestimmungen
 Art. 58
 
@@ -1377,8 +1353,19 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-das Bundesgesetz vom 8. Dezember 190534 betreffend den Verkehr mit
-Lebensmitteln und Gebrauchsgegenständen;
+33
+34
+
+das Bundesgesetz vom 8. Dezember 190534 betreffend den Verkehr mit Lebensmitteln und Gebrauchsgegenständen;
+Fassung gemäss Anhang Ziff. 94 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+[BS 4 459; AS 1979 1758, 1985 1992 Ziff. I 1, 1991 362 Ziff. II 404]
+
+19
+
+817.0
+
+Lebensmittel und Gebrauchsgegenstände
 
 b.
 
@@ -1408,8 +1395,11 @@ Art. 47 Abs. 3
 ...
 Art. 70 Abs. 1
 ...
+Art. 71 Abs. 1
+...
+Art. 73
+...
 
-34
 35
 36
 37
@@ -1418,11 +1408,10 @@ Art. 70 Abs. 1
 
 20
 
-[BS 4 459; AS 1979 1758, 1985 1992 Ziff. I 1, 1991 362 Ziff. II 404]
 [BS 4 658]
 [BS 4 682]
-SR 455. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 916.40. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 455. Text eingefügt im genannten Gesetz.
+SR 916.40. Text eingefügt im genannten Gesetz.
 [AS 1953 1073, 1962 1144 Art. 14, 1967 722, 1968 92, 1971 1465 Schl- und Ueb X. Tit.
 Art. 6 Ziff. 7, 1974 763, 1977 2249 Ziff. I 921 942 931, 1979 2058, 1982 1676 Anhang
 Ziff. 6, 1988 640, 1989 504 Art. 33 Bst. c, 1991 362 Ziff. II 51 857 Anhang Ziff. 25 2611,
@@ -1432,13 +1421,9 @@ Ziff. 6, 1988 640, 1989 504 Art. 33 Bst. c, 1991 362 Ziff. II 51 857 Anhang Ziff
 
 Lebensmittelgesetz
 
-817.0
-
-Art. 71 Abs. 1
-...
-Art. 73
-...
 Art. 60
+
+817.0
 
 Übergangsbestimmung
 
