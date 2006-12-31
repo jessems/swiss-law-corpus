@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "465.0"
 title: "Loi d'introduction sur la législation fédérale sur la protection des animaux"
 lang: "fr"
-version: "1985-04-01"
-source: "https://www.lexfind.ch/tolv/57387/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/57388/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10860"
 format: "pdf"
 ---
@@ -15,8 +15,12 @@ mars
 1984
 
 Loi
-d'introduction sur la législation fédérale
+d'introduction de la législation fédérale
 sur la protection des animaux
+
+Etat au
+er
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 15 février 1984,
@@ -53,8 +57,8 @@ juin 19792).
 
 La même règle s'applique par analogie lorsque l'autorité cantonale de
 surveillance statue en première instance.
-Art. 4 Toute infraction à la présente loi ou à ses dispositions générales ou
-particulières d'exécution est passible des arrêts ou de l'amende.
+Art. 43) Toute infraction à la présente loi ou à ses dispositions générales ou
+particulières d'exécution est passible de l'amende.
 Art. 5 Sont abrogées:
 
 RLN X 532
@@ -62,11 +66,13 @@ RLN X 532
 RS 455
 2)
 RSN 152.130
+3)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 
 1
 
 465.0
-a) la loi sur la protection des animaux, du 17 juin 19743);
+a) la loi sur la protection des animaux, du 17 juin 19744);
 b) toutes autres dispositions contraires.
 Art. 6
 
@@ -84,7 +90,7 @@ Loi promulguée par arrêté du 11 mars 1985.
 L'entrée en vigueur est fixée avec effet au 1er avril 1985.
 Loi approuvée par le Conseil fédéral le 25 juin 1984.
 
-3)
+4)
 
 2
 
