@@ -4,8 +4,8 @@ sr: "811.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/3/379_361_379"
 title: "Bundesgesetz vom 19. Dezember 1877 betreffend die Freizügigkeit des Medizinalpersonals in der Schweizerischen Eidgenossenschaft"
 lang: "de"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/3/379_361_379/20020601/de/pdf-a/fedlex-data-admin-ch-eli-cc-3-379_361_379-20020601-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/3/379_361_379/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-3-379_361_379-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ in der Schweizerischen Eidgenossenschaft
 
 811.11
 
-vom 19. Dezember 1877 (Stand am 7. Mai 2002)
+vom 19. Dezember 1877 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 33 Absatz 2 der Bundesverfassung1,2
@@ -60,10 +60,11 @@ die eidgenössischen Prüfungen bestanden haben.
 
 AS 3 379 und BS 4 291
 1
-Dieser Bestimmung entspricht Artikel 95 Absatz 1 der Bundesverfassung vom
+[BS 1 3]. Dieser Bestimmung entspricht Artikel 95 Absatz 1 der Bundesverfassung vom
 18. April 1999 (SR 101)
 2
-Fassung gemäss Ziff. III 1des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
+Fassung gemäss Ziff. III 1 des BG vom 24. März 2000 über die Schaffung und die
+Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
 3
 BBl 1877 II 869
@@ -81,7 +82,6 @@ BBl 1999 6128).
 1
 
 811.11
-
 Art. 2a
 
 Medizinalpersonen
@@ -108,6 +108,7 @@ Anerkennung ausländischer Diplome
 eines Vertrages über die gegenseitige Anerkennung mit dem betreffenden Staat als
 gleichwertig gelten.
 2 Ein anerkanntes ausländisches Diplom hat in der Schweiz die gleichen Wirkungen
+
 wie ein eidgenössisches Diplom.
 3 Wird das ausländische Diplom nicht anerkannt, so entscheidet der Leitende Aus-
 
@@ -141,13 +142,13 @@ zwischen der Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren
 Mitgliedstaaten andererseits über die Freizügigkeit, in Kraft seit 1. Juni 2002
 (AS 2002 701 722; BBl 1999 6128).
 
-811.11
-
 Freizügigkeit – BG
 
-Ernennung der Prüfungskommission8
-
 Art. 4
+
+811.11
+
+Ernennung der Prüfungskommission8
 
 Der Bundesrat ernennt auf Antrag des Leitenden Ausschusses die Prüfungskommissionen.
 Art. 5
@@ -167,13 +168,11 @@ werden.
 4 Die Prüfungen werden, nach der Wahl der Bewerber, in deutscher, französischer
 
 oder italienischer Sprache abgelegt.
-Prüfungsregulativ10
-
 Art. 6
+1 Eine
 
-1 Eine vom Bundesrat
-
-zu erlassende Ausführungsverordnung (Prüfungsregulativ)
+Prüfungsregulativ10
+vom Bundesrat zu erlassende Ausführungsverordnung (Prüfungsregulativ)
 
 regelt:
 a.
@@ -198,7 +197,6 @@ Registerführung und Datenbekanntgabe
 1 Das zuständige Bundesamt führt Register über die zu den eidgenössischen Medizi-
 
 nalprüfungen angemeldeten Kandidatinnen und Kandidaten sowie über deren Prüfungsergebnisse.
-
 8
 
 9
@@ -219,7 +217,8 @@ Eingefügt durch Ziff. I 3 des BG vom 8. Okt. 1999 zum Abk. zwischen der
 Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten
 andererseits über die Freizügigkeit, in Kraft seit 1. Juni 2002 (AS 2002 701 722;
 BBl 1999 6128).
-Eingefügt durch Ziff. III 1des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
+Eingefügt durch Ziff. III 1 des BG vom 24. März 2000 über die Schaffung und die
+Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
 
 3
@@ -228,11 +227,15 @@ Eingefügt durch Ziff. III 1des BG vom 24. März 2000 über die Schaffung und di
 
 Medizinalpersonen
 
-2 Es gibt bei schriftlicher Anfrage den Kandidatinnen und Kandidaten schriftlich
-und kostenlos Auskunft über ihre Personendaten in diesen Registern.
-3 Es meldet Name, Vorname, Geburtsdatum, Heimatort und Adresse der erfolgreichen Kandidatinnen und Kandidaten dem Koordinierten Sanitätsdienst und dem
+2 Es gibt bei schriftlicher Anfrage den Kandidatinnen und Kandidaten schriftlich und
+
+kostenlos Auskunft über ihre Personendaten in diesen Registern.
+3 Es meldet Name, Vorname, Geburtsdatum, Heimatort und Adresse der erfolg-
+
+reichen Kandidatinnen und Kandidaten dem Koordinierten Sanitätsdienst und dem
 Koordinierten Veterinärdienst sowie dem Militärveterinärdienst.
 4 Wer die Daten entgegennimmt und weiterleitet, untersteht der Schweigepflicht
+
 nach Artikel 35 des Bundesgesetzes vom 19. Juni 199212 über den Datenschutz.
 5 Das Bundesamt trifft die technischen und organisatorischen Massnahmen, welche
 für den Schutz und die Sicherheit der Daten bei deren Meldung, einschliesslich der
@@ -289,11 +292,12 @@ Freizügigkeit – BG
 
 811.11
 
-2 Für hochspezialisierte Fachgebiete, die sehr hohe Kenntnisse,
+2 Für
 
-Fähigkeiten und
+hochspezialisierte Fachgebiete, die sehr hohe Kenntnisse, Fähigkeiten und
 Fertigkeiten erfordern, kann die Weiterbildungsdauer bis auf zehn Jahre verlängert
 werden.
+
 3 Bei Teilzeitweiterbildung wird die Dauer entsprechend verlängert.
 4 Der Bundesrat bestimmt:
 
@@ -316,6 +320,7 @@ Grund eines Vertrages über die gegenseitige Anerkennung mit dem betreffenden
 Staat als gleichwertig gelten und deren Inhaberin oder Inhaber eine Landessprache
 beherrscht.
 2 Ein anerkannter ausländischer Weiterbildungstitel hat in der Schweiz die gleichen
+
 Wirkungen wie der entsprechende eidgenössische Weiterbildungstitel.
 3 Wird
 
@@ -325,12 +330,11 @@ Art. 11
 
 Wirkung und Verwendung des Weiterbildungstitels
 
-1 Wer
+1 Wer einen eidgenössischen ärztlichen Weiterbildungstitel erworben hat, ist berech-
 
-einen eidgenössischen ärztlichen Weiterbildungstitel erworben hat, ist
-berechtigt, in der ganzen Schweiz den Arztberuf selbstständig auszuüben.
-
+tigt, in der ganzen Schweiz den Arztberuf selbstständig auszuüben.
 2 Kantonale Bewilligungen zur selbstständigen Ausübung des Arztberufs sind nur an
+
 Inhaberinnen und Inhaber eines entsprechenden eidgenössischen Weiterbildungstitels zu erteilen.
 3 Wem die kantonale Bewilligung zur selbstständigen Berufsausübung als Verwal-
 
@@ -348,7 +352,6 @@ Rahmen eines vom Bund akkreditierten Programms durchgeführt worden ist.
 5
 
 811.11
-
 Art. 13
 
 Medizinalpersonen
@@ -423,12 +426,16 @@ Akkreditierungsverfahren
 
 Trägerorganisation des Weiterbildungsprogramms stellt dem Departement
 Antrag auf Akkreditierung.
+
 2 Sie legt dem Antrag einen Bericht bei, in dem sie sich über die Erfüllung der
 
 Akkreditierungskriterien ausweist.
 3 Das Departement entscheidet nach Anhörung des Weiterbildungsausschusses. Es
 
 kann:
+
+6
+
 a.
 
 die Akkreditierung für alle oder einzelne der im Weiterbildungsprogramm
@@ -438,14 +445,11 @@ b.
 
 die Akkreditierung mit Auflagen verknüpfen.
 
-4 Die Akkreditierung wird für sieben Jahre erteilt.
-
-6
-
 Freizügigkeit – BG
 
 811.11
 
+4 Die Akkreditierung wird für sieben Jahre erteilt.
 5 Verweigert das Departement einem Weiterbildungsprogramm die Wiederakkredi-
 
 tierung, so regelt es die Rechtsstellung der betroffenen weiterzubildenden Personen.
@@ -456,7 +460,9 @@ Kontrolle
 1 Jede Änderung eines akkreditierten Weiterbildungsprogramms ist dem Departe-
 
 ment zur Kenntnis zu bringen.
-2 Läuft die Änderung den Akkreditierungskriterien zuwider, so kann das Departement neue Auflagen machen.
+2 Läuft die Änderung den Akkreditierungskriterien zuwider, so kann das Departe-
+
+ment neue Auflagen machen.
 3 Zwei Jahre nach der Auferlegung von Auflagen hat sich die Trägerorganisation des
 
 Weiterbildungsprogramms gegenüber dem Departement über die Erfüllung der
@@ -471,7 +477,9 @@ Zusammensetzung und Organisation
 1 Der Bundesrat setzt auf Antrag des Departements einen Weiterbildungsausschuss
 
 ein und ernennt dessen Mitglieder.
-2 Er sorgt für eine angemessene Vertretung des Bundes, der Kantone, der universitären Hochschulen sowie der betroffenen Berufskreise.
+2 Er sorgt für eine angemessene Vertretung des Bundes, der Kantone, der universitä-
+
+ren Hochschulen sowie der betroffenen Berufskreise.
 3 Der
 
 Weiterbildungsausschuss gibt sich ein Geschäftsreglement; er regelt darin
@@ -549,33 +557,18 @@ e.
 
 die Anerkennung von Weiterbildungsstätten.
 
-Art. 20
+Art. 2017
 
-Rekurskommission für medizinische Aus- und Weiterbildung
-
-1 Die Rekurskommission für medizinische Aus- und Weiterbildung entscheidet über
-
-Beschwerden gegen Verfügungen:
-a.
-
-der Bundesbehörden;
-
-b.
-
-der Trägerorganisation eines akkreditierten Weiterbildungsprogramms.
-
-2 Sie setzt sich aus einer Präsidentin oder einem Präsidenten und zwei Vizepräsi-
-
-dentinnen oder Vizepräsidenten, die über eine juristische Ausbildung und richterliche Erfahrung verfügen, sowie aus sechs Sachverständigen zusammen.
-3 Sie entscheidet endgültig über Beschwerden, welche Prüfungen und die Anerken-
-
-nung von Weiterbildungsstätten betreffen.
+2. Abschnitt: Aufsicht
+Art. 21
+Der Bundesrat beaufsichtigt den Vollzug dieses Gesetzes.
 
 14
 
 15
 
 16
+17
 
 8
 
@@ -588,26 +581,18 @@ Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaa
 andererseits über die Freizügigkeit, in Kraft seit 1. Juni 2002 (AS 2002 701 722;
 BBl 1999 6128).
 SR 172.021
+Aufgehoben durch Anhang Ziff. 88 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 
 Freizügigkeit – BG
 
 811.11
 
-4 Beschwerden gegen Verfügungen nach den Artikeln 14 und 15 werden von der
-
-Präsidentin oder vom Präsidenten und den zwei Vizepräsidentinnen oder Vizepräsidenten der Rekurskommission entschieden.
-5 Im Übrigen gilt das Verwaltungsverfahrensgesetz vom 20. Dezember 196817.
-
-2. Abschnitt: Aufsicht
-Art. 21
-Der Bundesrat beaufsichtigt den Vollzug dieses Gesetzes.
-
 3. Abschnitt: Koordination
 Art. 22
-1 Der
+1 Der Leitende Ausschuss und der Weiterbildungsausschuss koordinieren ihre Tätig-
 
-Leitende Ausschuss und der Weiterbildungsausschuss koordinieren ihre
-Tätigkeiten.
+keiten.
 2 Zu diesem Zweck sind sie je durch mindestens eine Delegierte oder einen Dele-
 
 gierten im anderen Ausschuss vertreten.
@@ -632,29 +617,25 @@ eidgenössische Weiterbildungstitel; der Bundesrat erstellt eine Liste.
 gilt während dreier Jahre.
 3 Wer das eidgenössische Diplom als Ärztin oder Arzt erworben hat und bei Inkraft-
 
-treten dieser Änderung über eine kantonale Bewilligung zur selbstständigen Ausübung des Arztberufs verfügt, ist weiterhin berechtigt, ohne eidgenössischen Wei17
+treten dieser Änderung über eine kantonale Bewilligung zur selbstständigen Ausübung des Arztberufs verfügt, ist weiterhin berechtigt, ohne eidgenössischen Weiterbildungstitel in der ganzen Schweiz diesen Beruf selbstständig auszuüben. Wem
+bis zum Inkrafttreten kein Titel erteilt wurde, erhält einen eidgenössischen Weiterbildungstitel, der seiner praktischen und theoretischen Weiterbildung entspricht. Der
+Bundesrat regelt die Einzelheiten.
+Datum des Inkrafttretens: 15. April 187819
+
 18
 
-SR 172.021
+19
+
 Fassung gemäss Ziff. I 3 des BG vom 8. Okt. 1999 zum Abk. zwischen der
 Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten
 andererseits über die Freizügigkeit, in Kraft seit 1. Juni 2002 (AS 2002 701 722;
 BBl 1999 6128).
+Ziff. 1 des BRB vom 5. April 1878 (AS 3 382).
 
 9
 
 811.11
 
-Medizinalpersonen
-
-terbildungstitel in der ganzen Schweiz diesen Beruf selbstständig auszuüben. Wem
-bis zum Inkrafttreten kein Titel erteilt wurde, erhält einen eidgenössischen Weiterbildungstitel, der seiner praktischen und theoretischen Weiterbildung entspricht. Der
-Bundesrat regelt die Einzelheiten.
-
-Datum des Inkrafttretens: 15. April 187819
-
-19
-
 10
 
-Ziff. 1 des BRB vom 5. April 1878 (AS 3 382)
+Medizinalpersonen

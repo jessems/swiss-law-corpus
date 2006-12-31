@@ -4,8 +4,8 @@ sr: "811.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/3/379_361_379"
 title: "Loi fédérale du 19 décembre 1877 concernant l'exercice des professions de médecin, de pharmacien et de vétérinaire dans la Confédération suisse"
 lang: "fr"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/3/379_361_379/20020601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-3-379_361_379-20020601-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/3/379_361_379/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-3-379_361_379-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ dans la Confédération suisse1
 
 811.11
 
-du 19 décembre 1877 (Etat le 7 mai 2002)
+du 19 décembre 1877 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 33, al. 2, de la constitution fédérale2;3
+vu l’art. 33, al. 2, de la constitution2,3
 vu le message du Conseil fédéral du 18 mai 18774,
 arrête:
 
@@ -48,11 +48,11 @@ vétérinaire.
 
 RS 4 303
 1
-Actuellement cette LF concerne aussi la profession de dentiste par suite de la
-modification de l’art. 1er.
+Actuellement cette loi concerne aussi la profession de dentiste par suite de la modification
+de l’art. 1.
 2
-[RS 1 3]. A la disposition mentionnée correspond actuellement l’art. 95, al. 1 de la cst. du
-18 avril 1999 (RS 101).
+[RS 1 3]. A la disposition mentionnée correspond actuellement l’art. 95, al. 1 de la
+Constitution du 18 avril 1999 (RS 101).
 3
 Nouvelle teneur selon le ch. III 1 de la LF du 24 mars 2000 sur la création et l’adaptation
 de bases légales concernant le traitement de données personnelles, en vigueur depuis le
@@ -65,8 +65,8 @@ du 8 oct. 1999 sur l’Ac. entre d’une part, la Confédération suisse et, d�
 la CE et ses Etats membres sur la libre circulation des personnes, en vigueur depuis
 le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
 6
-Nouvelle teneur selon le ch. I 3 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part, la
-Confédération suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation
+Nouvelle teneur selon le ch. I 3 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part,
+la Confédération suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation
 des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
 
 1
@@ -111,7 +111,6 @@ Reconnaissance des diplômes étrangers
 prévue dans un traité avec l’Etat concerné réglant la reconnaissance mutuelle des
 diplômes.
 2 Un diplôme étranger reconnu déploie en Suisse les mêmes effets qu’un diplôme
-
 fédéral.
 3 Si un diplôme étranger n’est pas reconnu, le Comité directeur fixe les conditions
 
@@ -150,11 +149,11 @@ FF 1999 5440).
 Exercice des professions de médecin, de pharmacien et de vétérinaire
 dans la Confédération suisse
 
+Art. 4
+
 811.11
 
 Nomination des commissions d’examen9
-
-Art. 4
 
 Le Conseil fédéral nomme les commissions d’examen sur la proposition du Comité
 directeur.
@@ -163,23 +162,28 @@ Art. 5
 Composition des commissions d’examen, lieu de l’examen et
 langue10
 
-1 Les commissions d’examen sont composées de professeurs des établissements suisses d’instruction supérieure et de praticiens experts.
+1 Les
+
+commissions d’examen sont composées de professeurs des établissements
+suisses d’instruction supérieure et de praticiens experts.
+
 2 Elles sont toujours présidées par un membre du Comité directeur, et siègent dans
+
 chacune des quatre universités suisses.
 3 Elles peuvent, en outre, siéger à Lausanne pour des examens de pharmaciens.
 4 Les examens sont subis en allemand, en français ou en italien, au choix des aspi-
 
 rants.
-Règlement d’examens11
-
 Art. 6
+
+Règlement d’examens11
 
 1 Par une ordonnance d’exécution (règlement d’examens), le Conseil fédéral réglera:
 
 a.
 
-L’organisation des commissions d’examen, leurs indemnités et la marche des
-examens;
+L’organisation des commissions d’examen, leurs indemnités et la marche
+des examens;
 
 b.
 
@@ -230,12 +234,15 @@ légales concernant le traitement de données personnelles, en vigueur depuis le
 Professions sanitaires
 
 3 Il communique au Service sanitaire coordonné, au Service vétérinaire coordonné et
+
 au Service vétérinaire de l’armée le nom, le prénom, la date de naissance, le lieu
 d’origine et l’adresse des candidats ayant réussi les examens.
 4 Quiconque reçoit ou transmet des données est soumis au devoir de discrétion selon
 
 l’art. 35 de la loi fédérale du 19 juin 1992 sur la protection des données13.
-5 L’office prend les mesures techniques et organisationnelles nécessaires pour assurer la protection et la sécurité des données lors de leur communication et leur transmission électronique.
+5 L’office prend les mesures techniques et organisationnelles nécessaires pour assu-
+
+rer la protection et la sécurité des données lors de leur communication et leur transmission électronique.
 
 Chapitre 214 Formation postgrade
 Section 1
@@ -273,9 +280,11 @@ Durée de la formation postgrade
 
 de deux ans au moins et de six ans au plus.
 2 La durée de la formation postgrade peut atteindre dix ans pour des domaines très
-spécialisés qui requièrent des connaissances, des aptitudes et des capacités très étendues.
-3 Pour les formations postgrades à temps partiel, la durée est prolongée en conséquence.
 
+spécialisés qui requièrent des connaissances, des aptitudes et des capacités très étendues.
+3 Pour les formations postgrades à temps partiel, la durée est prolongée en consé-
+
+quence.
 13
 14
 
@@ -327,6 +336,7 @@ indépendant, sur tout le territoire suisse, la profession de médecin.
 
 peut être délivrée qu’aux personnes titulaires d’un titre postgrade fédéral correspondant.
 3 Lorsque l’autorisation cantonale de pratiquer de manière indépendante est retirée à
+
 titre de sanction administrative, le titre postgrade ne peut plus être utilisé pendant la
 durée du retrait. Le Conseil fédéral règle par ailleurs l’utilisation des titres postgrades fédéraux comme dénominations de la profession.
 
@@ -414,11 +424,14 @@ Procédure d’accréditation
 1 L’organisation responsable du programme de formation postgrade présente une
 
 demande d’accréditation au département.
-2 Elle joint à sa demande un rapport dans lequel elle prouve que les critères
-d’accréditation sont remplis.
-3 Le département statue après avoir entendu le Comité de la formation postgrade. Il
-peut:
+2 Elle
 
+joint à sa demande un rapport dans lequel elle prouve que les critères
+d’accréditation sont remplis.
+
+3 Le département statue après avoir entendu le Comité de la formation postgrade. Il
+
+peut:
 a.
 
 octroyer l’accréditation pour tous les titres postgrades réglés dans le programme de formation postgrade ou pour certains d’entre eux;
@@ -428,7 +441,9 @@ b.
 assortir l’accréditation de charges.
 
 4 L’accréditation est valable sept ans.
-5 Si le département refuse de renouveler l’accréditation d’un programme de formation postgrade, il règle la situation juridique des personnes en formation concernées.
+5 Si le département refuse de renouveler l’accréditation d’un programme de forma-
+
+tion postgrade, il règle la situation juridique des personnes en formation concernées.
 
 6
 
@@ -448,6 +463,7 @@ de formation postgrade accrédité.
 
 fixer de nouvelles charges.
 3 L’organisation responsable du programme de formation postgrade doit prouver au
+
 département, deux ans après l’accréditation, que les charges sont remplies. Si elles
 ne le sont pas, le département peut en imposer de nouvelles ou, dans les cas graves,
 retirer l’accréditation. L’art. 14, al. 5, est applicable par analogie.
@@ -466,11 +482,10 @@ mation postgrade et en nomme les membres.
 2 Il veille à une représentation appropriée de la Confédération, des cantons, des
 
 hautes écoles universitaires et des milieux professionnels concernés.
-3 Le Comité de la formation
+3 Le Comité de la formation postgrade se donne un règlement interne; celui-ci dé-
 
-postgrade se donne un règlement interne; celui-ci
-détermine notamment la procédure régissant la prise de décisions. Le règlement
-interne est soumis à l’approbation du département.
+termine notamment la procédure régissant la prise de décisions. Le règlement interne
+est soumis à l’approbation du département.
 Art. 17
 
 Tâches
@@ -500,7 +515,9 @@ accomplies par les titulaires de diplômes étrangers reconnus en vertu de
 l’art. 2b peuvent être validées dans le cadre d’une formation postgrade pour
 laquelle un diplôme fédéral est délivré.
 
-2 Il peut proposer à l’organisation responsable d’un programme de formation postgrade accrédité des mesures propres à améliorer la qualité de cette formation.
+2 Il peut proposer à l’organisation responsable d’un programme de formation post-
+
+grade accrédité des mesures propres à améliorer la qualité de cette formation.
 
 7
 
@@ -544,55 +561,7 @@ e.
 
 la reconnaissance d’établissements de formation postgrade.
 
-Art. 20
-
-Commission de recours pour la formation de base et la formation
-postgrade des professions médicales
-
-1 La commission de recours pour la formation de base et la formation postgrade des
-professions médicales statue sur les recours contre les décisions:
-
-a.
-
-des autorités fédérales;
-
-b.
-
-de l’organisation responsable d’un programme de formation postgrade
-accrédité.
-
-2 Elle se compose d’un président et de deux vice-présidents, qui doivent justifier
-
-d’une formation en droit et d’une expérience judiciaire, ainsi que de six experts.
-3 Elle décide en dernier ressort des recours portant sur les examens et sur la reconnaissance d’établissements de formation.
-
-15
-
-16
-
-17
-
-8
-
-Nouvelle teneur selon le ch. I 3 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part, la
-Confédération suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation
-des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
-Nouvelle teneur selon le ch. I 3 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part, la
-Confédération suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation
-des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
-RS 172.021
-
-Exercice des professions de médecin, de pharmacien et de vétérinaire
-dans la Confédération suisse
-
-811.11
-
-4 Le président et les vice-présidents de la Commission de recours statuent sur les
-
-recours contre des décisions fondées sur les art. 14 et 15.
-5 Pour le surplus, la loi fédérale du 20 décembre 1968 sur la procédure administra-
-
-tive18 est applicable.
+Art. 2018
 
 Section 2
 
@@ -601,12 +570,38 @@ Surveillance
 Art. 21
 Le Conseil fédéral surveille l’exécution de la présente loi.
 
+15
+
+16
+
+17
+18
+
+8
+
+Nouvelle teneur selon le ch. I 3 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part,
+la Confédération suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation
+des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
+Nouvelle teneur selon le ch. I 3 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part,
+la Confédération suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation
+des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
+RS 172.021
+Abrogé par le ch. 88 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+
+Exercice des professions de médecin, de pharmacien et de vétérinaire
+dans la Confédération suisse
+
 Section 3
+
+811.11
 
 Coordination
 
 Art. 22
-1 Le Comité directeur et le Comité de la formation postgrade coordonnent leurs activités.
+1 Le Comité directeur et le Comité de la formation postgrade coordonnent leurs acti-
+
+vités.
 2 A cet effet, ils délèguent chacun au moins un représentant dans l’autre comité.
 
 Chapitre 519 Dispositions finales
@@ -617,7 +612,7 @@ Exécution
 Le Conseil fédéral édicte les dispositions d’exécution.
 Art. 24
 
-Dispositions transitoires de la motification du 8 octobre 1999
+Dispositions transitoires de la modification du 8 octobre 1999
 
 1 Les titres octroyés avant l’entrée en vigueur de la présente loi qui sont équivalents
 
@@ -629,29 +624,26 @@ avant l’entrée en vigueur de la présente modification, ont abouti à l’oct
 correspondant à un titre postgrade fédéral. Cette accréditation spéciale est valable
 trois ans.
 3 Les titulaires d’un diplôme fédéral de médecin qui, à la date de l’entrée en vigueur
-
 de la présente modification, sont au bénéfice d’une autorisation cantonale d’exercer
 à titre indépendant la profession de médecin, restent autorisés à le faire sur tout le
-territoire suisse sans titre postgrade fédéral. Ceux qui n’ont pas obtenu de titre post18
+territoire suisse sans titre postgrade fédéral. Ceux qui n’ont pas obtenu de titre postgrade avant l’entrée en vigueur de la présente modification obtiennent un titre correspondant à leur formation postgrade pratique et théorique. Le Conseil fédéral règle
+les modalités.
+
+Date de l’entrée en vigueur: 15 avril 187820
+
 19
 
-RS 172.021
+20
+
 Nouvelle teneur selon le ch. I 3 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part,
 la Confédération suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation
 des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
+Ch. 1 de l’ACF du 5 avril 1878 (RO 3 364)
 
 9
 
 811.11
 
-Professions sanitaires
-
-grade avant l’entrée en vigueur de la présente modification obtiennent un titre correspondant à leur formation postgrade pratique et théorique. Le Conseil fédéral règle
-les modalités.
-Date de l’entrée en vigueur: 15 avril 187820
-
-20
-
 10
 
-Ch. 1 de l’ACF du 5 avril 1878 (RO 3 364)
+Professions sanitaires
