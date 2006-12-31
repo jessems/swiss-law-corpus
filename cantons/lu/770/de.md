@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "770"
 title: "Wassernutzungs- und Wasserversorgungsgesetz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/59515/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/59517/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11266"
 format: "pdf"
 ---
@@ -113,6 +113,7 @@ Trägerschaft bilden.
 Sie können ihre Aufgaben und die daraus fliessenden Befugnisse ganz oder teilweise Dritten übertragen.
 
 II. Nutzung des Wassers
+
 1. Gemeingebrauch
 
 §6
@@ -322,8 +323,8 @@ Der Konzessionär oder die Konzessionärin hat insbesondere entschädigungslos h
 
 a. die vorübergehende Behinderung oder Unterbrechung der Wassernutzung infolge von wasserbaulichen
 Massnahmen,
-b. die Einschränkung der Wassernutzung in Notsituationen (§§ 43–44),
 
+b. die Einschränkung der Wassernutzung in Notsituationen (§§ 43–44),
 c.
 
 den Wasserbezug für Hilfeleistungen und Übungen der Feuerwehr und des Zivilschutzes.
@@ -452,11 +453,10 @@ Die Nutzungsgebühr für Wasserentnahmen beträgt 30 Rappen bis 4 Franken pro Mi
 der Entnahmevorrichtung.
 1
 
+Wasserentnahmen bis 50 Minutenliter oder maximal 15000 Kubikmeter im Jahr sind von der
+Nutzungsgebühr befreit.
 2
 
-Wasserentnahmen bis 50 Minutenliter oder maximal 15000 Kubikmeter im Jahr sind von der
-
-Nutzungsgebühr befreit.
 § 28
 
 Wasserzins für die Ausnützung der Wasserkraft
@@ -511,15 +511,18 @@ die Gebühr beträgt in diesem Fall 1 bis 10 Rappen pro Kubikmeter.
 6. Private Gewässer
 
 § 30
-Die Nutzung des Wassers privater Gewässer bedarf der Bewilligung der zuständigen Behörde, wenn die
-Nutzung das Ausmass des Gemeingebrauchs (§ 6) übersteigt.
 1
+
+Die Nutzung des Wassers privater Gewässer bedarf der Bewilligung der zuständigen Behörde, wenn die
+
+Nutzung das Ausmass des Gemeingebrauchs (§ 6) übersteigt.
 
 Die Bewilligung wird erteilt, wenn die Wassernutzung den öffentlich-rechtlichen Vorschriften entspricht
 und die Interessen an den zu- und ableitenden öffentlichen Gewässern gewahrt bleiben.
 2
 
 III. Versorgung mit Wasser
+
 1. Allgemeines
 
 § 31
@@ -645,9 +648,10 @@ das Wasser sparsam verwendet wird,
 
 b. die Bezüger und Bezügerinnen regelmässig über die Qualität des Trinkwassers informiert werden.
 § 39
-1
 
 Wasserversorgung durch Gemeinde
+
+1
 
 Betreibt die Gemeinde die Wasserversorgung, hat sie ein Reglement zu erlassen.
 
@@ -710,9 +714,11 @@ Der Regierungsrat kann das Enteignungsrecht erteilen.
 
 Vorbehalten bleiben besondere Bestimmungen über die Zusammenarbeit der Gemeinden nach dem
 Gemeindegesetz vom 4. Mai 2004 7a und dem Gesetz über die Korporationsgemeinden vom 9. Oktober 1962
-7b 8
-.
 6
+
+7b
+
+.8
 
 3. Aufgaben des Kantons
 
@@ -848,8 +854,9 @@ Verwaltungsrechtspflege vom 3. Juli 1972 10 für die Wiederherstellung des geset
 Anmerkung öffentlich-rechtlicher Eigentumsbeschränkungen
 
 Zum Vollzug dieses Gesetzes und der gestützt darauf erlassenen Bestimmungen kann die zuständige
-Behörde ihre Massnahmen, Auflagen und Bedingungen auf Kosten des oder der Berechtigten als öffentlichrechtliche Eigentumsbeschränkung im Grundbuch anmerken lassen.
-1
+Behörde ihre Massnahmen, Auflagen und Bedingungen auf Kosten des oder der Berechtigten als öffentlich1
+
+rechtliche Eigentumsbeschränkung im Grundbuch anmerken lassen.
 
 Die zuständige Behörde hat die öffentlich-rechtlichen Eigentumsbeschränkungen aufzuheben und im
 Grundbuch löschen zu lassen, wenn die Voraussetzungen weggefallen sind.
@@ -868,7 +875,7 @@ welches den übrigen Pfandrechten im Rang vorgeht.
 
 Strafen
 
-Mit Haft oder Busse bis zu 50000 Franken wird bestraft, wer vorsätzlich
+Mit Busse bis zu 50000 Franken wird bestraft, wer vorsätzlich 10a
 
 a.
 
@@ -982,6 +989,7 @@ a.
 der oder die Berechtigte Nutzungsrechte während zehn Jahren ganz oder teilweise nicht ausgeübt hat,
 
 b. die Nutzungsanlage in wesentlichen Teilen nicht mehr besteht,
+
 c.
 
 die Anlage verlegt wird,
@@ -1048,6 +1056,7 @@ VII. Schlussbestimmungen
 Aufhebung von Gesetzen
 
 Folgende Gesetze werden aufgehoben:
+
 a.
 
 Gesetz über die Nutzung des Grundwassers vom 14. September 1965 13 ,
@@ -1084,3 +1093,76 @@ Luzern, 20. Januar 2003
 Im Namen des Grossen Rates
 Der Präsident: Räto Camenisch
 Der Staatsschreiber: Viktor Baumeler
+
+* K 2003 177 und G 2003 163; Abkürzung WNVG
+1 GR 2002 1732
+2 SR 210
+3 SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+4 SR 814.20
+5 SR 721.80
+6 SR 700
+7 SRL Nr. 740
+7a G 2004 381 (SRL Nr. 150)
+7b G XVI 273 (SRL Nr. 150 bzw. 177)
+8 Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).
+9 SRL Nr. 730
+10 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+10a Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G
+2006 277).
+11 SRL Nr. 680
+12 SRL Nr. 680
+13 G XVI 672 (SRL Nr. 769)
+14 G XVIII 112 (SRL Nr. 770)
+15 Die Erlassänderungen, die der Grosse Rat am 20. Januar 2003 zusammen mit dem Wassernutzungs- und Wasserversorgungsgesetz
+beschlossen hat, bilden gemäss § 61 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 21. Juni 2003
+in der Gesetzessammlung veröffentlicht wurde (G 2003 181). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit
+den Erlassänderungen verzichtet.
+16 SRL Nr. 40
+17 SRL Nr. 702
+18 SRL Nr. 760
+19 Der Regierungsrat setzte das Gesetz am 10. Juni 2003 auf den 1. Juli 2003 in Kraft (K 2003 1572).
+20 Die Referendumsfrist lief am 26. März 2003 unbenützt ab (K 2003 805).
+
+Tabelle der Änderungen des Wassernutzungs- und Wasserversorgungsgesetzes vom 20. Januar
+2003 (G 2003 163)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+1.
+2.
+
+Gemeindegesetz
+4. 5. 04
+Strafprozess11. 9. 06
+ordnung, Änderung
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+K 2004 1205
+K 2006 2147
+
+G 2004 381
+G 2006 277
+
+§ 40
+§ 51
+
+geändert
+geändert
+
+1
