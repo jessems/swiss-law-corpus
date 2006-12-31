@@ -4,8 +4,8 @@ sr: "191.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/342"
 title: "Ordinanza del 3 luglio 2002 sull'aiuto finanziario agli Svizzeri in soggiorno temporaneo all'estero"
 lang: "it"
-version: "2002-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/342/20020901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-342-20020901-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/342/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-342-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,11 @@ temporaneo all’estero
 
 191.2
 
-del 3 luglio 2002 (Stato 13 agosto 2002)
+del 3 luglio 2002 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1,
 ordina:
-
 Art. 1
 
 Oggetto
@@ -57,7 +56,8 @@ informatizzato di polizia RIPOL è limitato al viatico necessario sino al prossi
 rimpatrio possibile.
 3 Non è concesso alcun anticipo a chi può superare tempestivamente una situazione
 
-di bisogno con mezzi e risorse propri, contributi privati o pubblici, prestazioni assicurative o aiuti dello Stato di soggiorno.
+di bisogno con mezzi e risorse propri, contributi privati o pubblici, prestazioni
+assicurative o aiuti dello Stato di soggiorno.
 Art. 4
 
 Presentazione della richiesta
@@ -99,6 +99,7 @@ il richiedente abbia rimborsato gli anticipi concessigli in precedenza.
 
 altri casi la decisione compete alla Sezione aiuto sociale agli Svizzeri
 all’estero dell’Ufficio federale di giustizia (Sezione).
+
 3 Nei casi di cui al capoverso 2 il richiedente è tenuto a indicare garanti per le spese,
 
 se ve ne sono.
@@ -126,13 +127,13 @@ b.
 
 ha leso gravemente interessi pubblici svizzeri.
 
-Art. 9
+Art. 92
 
-Ricorso
+Rimedi di diritto
 
 Contro le decisioni delle rappresentanze svizzere è ammesso il ricorso all’Ufficio
-federale di giustizia, contro le decisioni dell’Ufficio federale di giustizia il ricorso al
-Dipartimento federale di giustizia e polizia.
+federale di giustizia. Per il resto sono applicabili le disposizioni generali concernenti
+l’organizzazione giudiziaria.
 Art. 10
 
 Riscossione
@@ -143,23 +144,31 @@ essere convenuti anche versamenti rateali mensili.
 2 Se non riesce a ottenere il rimborso, la Sezione incarica dell’esazione il Servizio
 
 centrale d’incasso della Confederazione.
-Art. 11
 
-Esecuzione
-
-Il Dipartimento federale di giustizia e polizia è incaricato dell’esecuzione della presente ordinanza.
 2
+
+2
+
+Nuovo testo giusta il n. II 16 dell'O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 
 Aiuto finanziario ai cittadini svizzeri in soggiorno
 temporaneo all’estero
 
-Art. 12
+Art. 11
 
 191.2
 
+Esecuzione
+
+Il Dipartimento federale di giustizia e polizia è incaricato dell’esecuzione della
+presente ordinanza.
+Art. 12
+
 Diritto previgente: abrogazione
 
-L’ordinanza del 26 novembre 19732 sull’aiuto ai cittadini svizzeri residenti temporaneamente all’estero è abrogata.
+L’ordinanza del 26 novembre 19733 sull’aiuto ai cittadini svizzeri residenti temporaneamente all’estero è abrogata.
 Art. 13
 
 Entrata in vigore e validità
@@ -167,7 +176,7 @@ Entrata in vigore e validità
 La presente ordinanza entra in vigore il 1° settembre 2002 con effetto sino al
 31 agosto 2007.
 
-2
+3
 
 Non pubblicata nella RU.
 
