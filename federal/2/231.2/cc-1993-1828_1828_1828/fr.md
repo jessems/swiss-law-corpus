@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828"
 title: "Loi fédérale du 9 octobre 1992 sur la protection des topographies de produits semi-conducteurs (Loi sur les topographies, LTo)"
 short: "LTo"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1828_1828_1828-20050101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1828_1828_1828-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,10 @@ de produits semi-conducteurs
 231.2
 
 (Loi sur les topographies, LTo)
-du 9 octobre 1992 (Etat le 21 décembre 2004)
+du 9 octobre 1992 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 64 et 64bis de la constitution fédérale1;
+vu les art. 64 et 64bis de la constitution1,
 vu le message du Conseil fédéral du 19 juin 19892,
 arrête:
 
@@ -77,7 +77,7 @@ FF 1989 III 465
 
 231.2
 
-Droit d'auteur
+Droit d’auteur
 
 Section 2
 
@@ -160,7 +160,6 @@ Art. 9
 trement a été reconnue valable (art. 14) ou que les topographies ont été mises en circulation pour la première fois, si cette dernière date est antérieure à la première.
 L’al. 2 est réservé.
 2 La protection des topographies dont l’enregistrement n’a pas été demandé prend
-
 fin deux ans après que les topographies ont été mises en circulation pour la première
 fois.
 3 Dans tous les cas, la protection prend fin quinze ans après le développement de la
@@ -186,7 +185,7 @@ art. 61 à 66 de la loi du 9 octobre 1992 sur le droit d’auteur3.
 coup de la confiscation d’exemplaires au sens de l’art. 63 de la loi susmentionnée.
 Art. 11
 
-Dispositions pénales
+Dispositions pénales4
 
 1 Sur plainte du lésé, sera puni de l’emprisonnement pour un an au plus ou de
 
@@ -211,21 +210,25 @@ possession.
 l’emprisonnement et l’amende jusqu’à 100 000 francs.
 
 3
+4
 
 RS 231.1
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
 
 3
 
 231.2
 
-Droit d'auteur
+Droit d’auteur
 
 Art. 12
 
 Intervention de l’Administration des douanes
 
 L’intervention de l’Administration des douanes est régie par les art. 75 à 77 de la loi
-du 9 octobre 1992 sur le droit d’auteur4.
+du 9 octobre 1992 sur le droit d’auteur5.
 
 Chapitre 2
 
@@ -235,7 +238,7 @@ Art. 13
 
 Compétence
 
-L’Institut fédéral de la propriété intellectuelle (Institut)5 tient le registre des topographies.
+L’Institut fédéral de la propriété intellectuelle (Institut)6 tient le registre des topographies.
 Art. 14
 
 Dépôt de la demande d’inscription
@@ -287,18 +290,19 @@ Publicité du registre
 Contre émolument, chacun peut consulter le registre et les dossiers de demande et
 obtenir des renseignements sur le contenu de ces documents.
 
-4
 5
+6
 
 4
 
 RS 231.1
-Nouvelle expression selon le ch. 3 de l'annexe à la loi du 19 déc. 2003 sur la signature
-électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03). Il a été tenu compte de cette modification dans tout le présent texte.
+Nouvelle expression selon le ch. 3 de l’annexe à la loi du 19 déc. 2003 sur la signature
+électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03). Il a été tenu compte de
+cette modification dans tout le présent texte.
 
 Topographie – LF
 
-Art. 16a6
+Art. 16a7
 
 231.2
 
@@ -310,16 +314,12 @@ voie électronique dans le cadre des dispositions générales de la procédure f
 2 Les dossiers peuvent être tenus et conservés sous forme électronique.
 3 Le registre des topographies peut être tenu sous forme électronique.
 4 L’institut peut rendre ses données accessibles aux tiers, notamment en ligne; il peut
+
 exiger une rémunération pour ce service.
 5 Les publications de l’institut peuvent être présentées sous forme électronique; la
 
 version électronique ne fait cependant foi que si les données sont publiées exclusivement sous forme électronique.
-Art. 17
-
-Voies de recours
-
-Les décisions de l’Institut concernant l’enregistrement des topographies peuvent
-faire l’objet d’un recours devant la Commission de recours pour la propriété intellectuelle.
+Art. 178
 
 Chapitre 3
 Section 1
@@ -345,18 +345,7 @@ avant son entrée en vigueur.
 
 vigueur de la présente loi prend fin deux ans après l’entrée en vigueur de celle-ci, à
 moins que les topographies en question n’aient fait l’objet d’une demande d’inscription au registre dans ce délai.
-
-6
-
-Introduit par le ch. 3 de l’annexe à la loi du 19 déc. 2003 sur la signature électronique,
-en vigueur depuis le 1er janv. 2005 (RS 943.03).
-
-5
-
-231.2
 Art. 20
-
-Droit d'auteur
 
 Contrats existants
 
@@ -368,8 +357,21 @@ vigueur de la présente loi continuent de produire effet selon les règles du dr
 2 Sauf stipulation contraire, ces contrats ne s’appliquent pas aux droits instaurés par
 
 la présente loi.
+7
+8
+
+Introduit par le ch. 3 de l’annexe à la loi du 19 déc. 2003 sur la signature électronique,
+en vigueur depuis le 1er janv. 2005 (RS 943.03).
+Abrogé par le ch. 20 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+
+5
+
+231.2
 
 Section 3
+
+Droit d’auteur
 
 Référendum et entrée en vigueur
 
@@ -377,12 +379,12 @@ Art. 21
 1 La présente loi est sujette au référendum facultatif.
 2 Elle entre en vigueur à la même date que la loi du 9 octobre 1992 sur le droit
 
-d’auteur7.
-Date de l’entrée en vigueur:8 1er juillet 1993
+d’auteur9.
+Date de l’entrée en vigueur:10 1er juillet 1993
 Art. 17: 1er janvier 1994
 
-7
-8
+9
+10
 
 6
 
