@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "741.22"
 title: "Verordnung über das Strassenunterhaltspersonal"
 lang: "fr"
-version: "2004-06-01"
-source: "https://www.lexfind.ch/tolv/18098/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/18099/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4235"
 format: "pdf"
 ---
@@ -92,9 +92,12 @@ Personnel d'entretien des routes – O
 
 741.22
 
-2 Afin que les heures de repos soient respectées, les heures supplémentaires
+2
 
-des chauffeurs doivent être compensées dès leur accomplissement.
+Afin que les heures de repos soient respectées, les heures
+supplémentaires des chauffeurs doivent être compensées dès leur
+accomplissement.
+
 Art. 6
 
 Services spéciaux
@@ -106,6 +109,7 @@ consécutives de ce service.
 3 Lorsqu’un membre du personnel est appelé à intervenir, la durée
 d’intervention, y compris le déplacement, compte comme heure
 supplémentaire de travail.
+
 Art. 7
 b) Service de permanence de jour
 Le personnel ERN peut être tenu d’accomplir une partie de son horaire
@@ -242,22 +246,38 @@ La présente ordonnance entre en vigueur avec effet rétroactif au 1er juin
 ANNEXE 1
 Indemnités du personnel d’entretien des routes cantonales et du centre
 d’entretien des routes cantonales
-1. Subsistance :
-– repas de midi (art. 19 de l’ordonnance)
-– repas pris au restaurant selon indication
-des supérieurs hiérarchiques
-– la nuit (pour plus de 4 heures)
+1. Indemnités de repas et de collation :
+– repas de midi ne comptant pas comme temps de
+travail (art. 19 de l’ordonnance)
+– repas ne comptant pas comme temps de travail pris
+au restaurant selon indication des supérieurs
+hiérarchiques
+– collation la nuit comptant comme temps de travail
+(en cas d’activité durant au moins trois heures
+consécutives et moins de sept heures)
+– repas la nuit comptant comme temps de travail (en
+cas d’activité durant au moins sept heures)
 
 Fr.
 
-20.85
+20.–
+
 23.–
-7.90
+
+4.–
+11.50
 
 2. Déplacements :
 – déplacement sur ordre (art. 18 de l’ordonnance
 et 126 RPers)
 0.65/km (dégressif)
+
+6
+
+Personnel d'entretien des routes – O
+
+741.22
+
 3. Service de piquet à domicile :
 – par jour ou par nuit
 
@@ -266,23 +286,15 @@ et 126 RPers)
 4. Service de surveillance :
 – par nuit
 – par nuit de samedi à dimanche
+– par jour
 
 34.90
 47.90
-6
-
-Personnel d'entretien des routes – O
-
-–
-
-par jour
+13.–
 
 5. Indemnités d’inconvénient pour heures supplémentaires
 la nuit, le dimanche ou un jour chômé, sauf durant
 les services de surveillance
-
-741.22
-13.–
 
 6.60
 
@@ -290,66 +302,62 @@ ANNEXE 2
 Indemnités du personnel de l’entretien des routes nationales
 1. Service de permanence à la centrale la nuit :
 – indemnité
-– repas
+– repas (comptant comme temps de travail)
 Total
-
-51.80
-15.80
-67.60
-
 2. Service de permanence à la centrale le jour :
 – indemnité
-– repas
+– repas (ne comptant pas comme temps de travail)
 Total
 
+Fr.
+
+51.80
+11.50
+63.30
 19.50
 15.80
 35.30
 
-3. Service de permanence à la centrale la nuit précédant
-un dimanche ou un jour chômé :
-– indemnité
-– repas
-Total
-
-71.30
-15.80
-87.10
-
-4. Indemnité pour piquet à domicile (jour ou nuit)
-
-13.–
-
-5. Indemnité d'inconvénient pour heures supplémentaires
-la nuit de 20 à 6 heures (y c. le samedi dès 20 heures
-jusqu'au lundi à 6 heures ainsi que les jours chômés),
-sauf durant les services de permanence
-
-6.60
-
-6. Repas au centre :
-– uniquement le repas de midi
-– déjeuner au centre pour le personnel de piquet
-à domicile qui commence son travail
-
-Fr.
-
-15.80
-
 7
-
-Personnel d'entretien des routes – O
-
-au minimum trois heures avant 6 h 30
-et qui prend le petit déjeuner au centre
-7. Repas hors centre d’entretien sur ordre
-(repas pris au restaurant)
-8. Déplacements sur ordre
 
 741.22
 
+Personnel d'entretien des routes – O
+
+3. Service de permanence à la centrale la nuit précédant
+un dimanche ou un jour chômé :
+– indemnité
+– repas (comptant comme temps de travail)
+Total
+4. Indemnité pour piquet à domicile (jour ou nuit)
+5. Indemnité d’inconvénient pour heures supplémentaires
+la nuit de 20 à 6 heures (y c. le samedi dès 20 heures
+jusqu’au lundi à 6 heures ainsi que les jours chômés),
+sauf durant les services de permanence
+6. Repas obligatoire au centre :
+– uniquement le repas de midi ne comptant pas
+comme temps de travail
+– petit déjeuner ne comptant pas comme temps de
+travail au centre pour le personnel de piquet à
+domicile qui commence son travail au minimum
+trois heures avant 6 h 30 et qui prend le petit
+déjeuner au centre
+7. Repas ne comptant pas comme temps de travail hors
+centre d’entretien sur ordre (repas pris au restaurant)
+8. Déplacements sur ordre
+
+71.30
+11.50
+82.80
+13.–
+
+6.60
+
+15.80
+
 7.90
 23.–
+
 0.65/km (dégressif)
 
 8
