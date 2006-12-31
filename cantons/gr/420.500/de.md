@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "420.500"
 title: "Gesetz über die Kindergärten im Kanton Graubünden"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/47914/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/47918/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9027"
 format: "pdf"
 ---
@@ -150,25 +150,36 @@ Ausbildungsabschlusses oder einer vom Amt erteilten Lehrbewilligung ist.
 2 ... 9
 
 Art.
+1
 
-12 10
+12
 
-Ausbildung der Kindergartenlehrpersonen
+Entzug der Unterrichtsberechtigung
 
-Die Regierung regelt die Ausbildung der Kindergartenlehrpersonen und den Erwerb sowie den Entzug des Bündner
-Kindergartenlehrpersonendiploms in einer besonderen Verordnung.
+10 Das Departement kann die Unterrichtsberechtigung entziehen und den Entzug im Lehrdiplom vermerken, wenn die
+
+Eignung für die Lehrtätigkeit fehlt. Bei wesentlicher Änderung der Verhältnisse kann das Departement den Entzug
+widerrufen und der betroffenen Person ein Lehrdiplom ohne Vermerk ausstellen.
+2
+
+11 Das Departement kann den Entzug und die Wiedereinräumung der Unterrichtsberechtigung den innerkantonalen
+
+schulischen Anstellungsbehörden bekannt geben und meldet diese der mit der Führung einer gesamtschweizerischen
+Liste über Lehrpersonen ohne Unterrichtsberechtigung betrauten Stelle.
+3 … 12
+
 Art.
 
-13 11
+13 13
 
 Übungskindergärten
 
-Die Regierung kann zur Gewährleistung des für die Kindergartenlehrpersonenausbildung vorgeschriebenen Faches
-«Kindergarten-Praxis» Vereinbarungen mit Trägern von Kindergärten abschliessen und diesen im Rahmen des
+Die Regierung kann zur Gewährleistung des für die Kindergartenlehrpersonenausbildung vorgeschriebenen
+Faches «Kindergarten-Praxis» Vereinbarungen mit Trägern von Kindergärten abschliessen und diesen im Rahmen des
 Voranschlages Beiträge ausrichten.
 Art.
 
-14 12
+14 14
 
 Wahl, Verfahren
 
@@ -176,7 +187,7 @@ Die Kindergartenlehrperson ist Angestellte der Trägerschaft des Kindergartens. 
 personalrechtlichen Bestimmungen der Trägerschaft.
 Art.
 
-15 13
+15 15
 
 Pflichten
 
@@ -184,7 +195,7 @@ Die Kindergartenlehrperson führt den Kindergarten entsprechend den in Artikel 1
 Absprache mit der zuständigen Kindergarteninspektorin sowie mit der Trägerschaft.
 Art.
 
-16 14
+16 16
 
 Doppelbesetzung von Kindergartenlehrpersonen-Stellen
 
@@ -193,15 +204,16 @@ Kanton dürfen aus einer solchen Anstellung keine höheren Lasten erwachsen als 
 Stelle.
 Art.
 
-17 15
+17 17
 
 Besoldung
 
 1 Die Kindergartenlehrperson wird von der Trägerschaft aufgrund der erteilten Jahresstunden besoldet.
 2 Der Grosse Rat setzt die Mindestbesoldung in der Verordnung über die Besoldung der Volksschullehrpersonen und
 
-Kindergartenlehrpersonen im Kanton Graubünden (LBV) 16 fest. Die jährliche Mindestbesoldung ohne 13. Monatslohn
+Kindergartenlehrpersonen im Kanton Graubünden (LBV) 18 fest. Die jährliche Mindestbesoldung ohne 13. Monatslohn
 ist im Rahmen von 47'000 Franken bis 73'000 Franken festzulegen. Diese Ansätze entsprechen dem Stand des
+
 Landesindexes der Konsumentenpreise von 109,1 Punkten (Basisindex Mai 1993).
 Art.
 1
@@ -210,14 +222,13 @@ Art.
 
 Stellvertretung
 
-17 Für Kindergartenlehrpersonen, die ihre Tätigkeit länger als eine Woche aussetzen, sind wenn möglich
+19 Für Kindergartenlehrpersonen, die ihre Tätigkeit länger als eine Woche aussetzen, sind wenn möglich
 
 Stellvertreterinnen einzusetzen.
-
 2 Die Entschädigung der Stelleninhaberin und der Stellvertreterin ist Sache der Trägerschaft.
 3
 
-18 Der Kanton kann für Stellvertretungen im Zusammenhang mit der beruflichen Fortbildung der Stelleninhaberin
+20 Der Kanton kann für Stellvertretungen im Zusammenhang mit der beruflichen Fortbildung der Stelleninhaberin
 
 während einer von ihm festgesetzten Höchstdauer Beiträge an die vertretene Kindergartenlehrperson und deren
 Stellvertreterin in der Höhe von 10 bis 50 Prozent der anrechenbaren Kosten leisten.
@@ -228,7 +239,7 @@ Art.
 
 Fortbildung
 
-19 Der Kanton kann die Fortbildung der Kindergartenlehrpersonen namentlich durch Veranstaltung von Kursen und
+21 Der Kanton kann die Fortbildung der Kindergartenlehrpersonen namentlich durch Veranstaltung von Kursen und
 
 Ausrichtung von Beiträgen fördern. Er kann die Teilnahme an Fortbildungsveranstaltungen obligatorisch erklären.
 2 Der Grosse Rat bestimmt den Kredit im Voranschlag.
@@ -278,16 +289,17 @@ Art.
 
 Kindergarteninspektorin
 
-20 Die Regierung wählt für die Beratung der Kindergartenlehrpersonen und Trägerschaften sowie für die
+22 Die Regierung wählt für die Beratung der Kindergartenlehrpersonen und Trägerschaften sowie für die
 Beaufsichtigung der Kindergärten Kindergarteninspektorinnen.
 1
 
-21 Zur Beratung der Kindergartenlehrpersonen bei speziellen Führungs- und Beziehungsproblemen, die eine
+2
+
+23 Zur Beratung der Kindergartenlehrpersonen bei speziellen Führungs- und Beziehungsproblemen, die eine
+
 heilpädagogische oder psychologische Hilfeleistung erfordern, kann der Schulpsychologische Dienst oder im
 Einvernehmen mit der zuständigen Kindergarteninspektorin in begründeten Fällen eine andere Fachinstanz beigezogen
 werden.
-2
-
 3 Näheres bestimmt die Regierung in einer besonderen Verordnung.
 
 Art.
@@ -310,24 +322,19 @@ Regierung, Erziehungsdepartement
 Verfügungen und Entscheide.
 Art.
 
-25
+25 24
 
 Rechtsweg
 
-1 Entscheide der Kindergartenkommission in Kindergartenangelegenheiten kann der unmittelbar Betroffene innert 14
+1 Entscheide der Kindergartenkommission in Kindergartenangelegenheiten kann der unmittelbar Betroffene innert 30
 
 Tagen seit der Mitteilung an die von der Gemeinde zu bezeichnende Behörde weiterziehen.
-2
+2 Entscheide in Kindergartenangelegenheiten können innert 30 Tagen an das Departement weitergezogen werden.
 
-22 Entscheide in Kindergartenangelegenheiten können innert 14 Tagen an das Departement weitergezogen werden.
-
-Dieses entscheidet endgültig.
 IV.
-
-Pflichten der Kindergartenträger, Finanzierung der Kindergärten
-
 Art.
 
+Pflichten der Kindergartenträger, Finanzierung der Kindergärten
 26
 
 Pflichten und Leistungen der Gemeinden
@@ -355,7 +362,7 @@ Veranstaltungen des Kindergartens;
 
 2.
 
-23 Haftpflichtversicherung für Kindergartenlehrpersonen und Kinder im Kindergartenbetrieb.
+25 Haftpflichtversicherung für Kindergartenlehrpersonen und Kinder im Kindergartenbetrieb.
 
 7 Die Regierung setzt die minimalen Versicherungsleistungen fest.
 
@@ -387,11 +394,11 @@ Art.
 
 28
 
-b) Beiträge an die Besoldung der Kindergartenlehrpersonen 24
+b) Beiträge an die Besoldung der Kindergartenlehrpersonen 26
 
-25 Der Kanton leistet an die Besoldung der Kindergartenlehrpersonen je nach Finanzkraft der Gemeinde Beiträge von
+27 Der Kanton leistet an die Besoldung der Kindergartenlehrpersonen je nach Finanzkraft der Gemeinde Beiträge von
 10 bis 50 Prozent des vom Grossen Rat in der LBV festgelegten Pauschalbetrages. Der Pauschalbetrag ist im Rahmen
-von 56'000 Franken bis 70'000 Franken festzusetzen. Diese Ansätze entsprechen dem Stand des Landesindexes der
+von 56 000 Franken bis 70 000 Franken festzusetzen. Diese Ansätze entsprechen dem Stand des Landesindexes der
 Konsumentenpreise von 109,1 Punkten (Basisindex Mai 1993).
 1
 
@@ -422,7 +429,6 @@ d) Beiträge bei zweijährigem Kindergartenbesuch
 
 Die Beitragsleistungen des Kantons werden an die Kosten des Kindergartens ausgerichtet, die bei einem
 Kindergartenbesuch von in der Regel maximal zwei Jahren entstehen.
-
 V.
 
 Schlussbestimmungen
@@ -440,10 +446,10 @@ Art.
 
 Inkrafttreten
 
-1 Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 26 dieser Revision.
+1 Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 28 dieser Revision.
 2 Auf diesen Zeitpunkt wird das Gesetz über die Kindergärten im Kanton Graubünden (Kindergartengesetz) vom 19. Juni
 
-1983 27 ausser Kraft gesetzt.
+1983 29 ausser Kraft gesetzt.
 Endnoten
 1
 
@@ -486,18 +492,20 @@ Aufgehoben gemäss Art. 26 Gesetz über die pädagogische Hochschule; BR 427.200
 
 10
 
-Fassung gemäss GRB vom 21. Oktober 2004; B vom 22. Juni 2004, 935; GRP 2004/2005, 643; mit RB vom 1. März 2005
-auf Beginn des Kindergartenjahres 2005/2006 in Kraft gesetzt
+Fassung gemäss Art. 1 des Gesetzes über die Anpassung von Erlassen an die Interkantonale Vereinbarung über die
+Anerkennung von Ausbildungsabschlüssen vom 25. April 2006; AGS 2006, KA 2006_1796; am 1. Januar 2007 in Kraft
+getreten.
 
 11
 
-Fassung gemäss GRB vom 21. Oktober 2004; B vom 22. Juni 2004, 935; GRP 2004/2005, 643; mit RB vom 1. März 2005
-auf Beginn des Kindergartenjahres 2005/2006 in Kraft gesetzt
+Fassung gemäss Art. 1 des Gesetzes über die Anpassung von Erlassen an die Interkantonale Vereinbarung über die
+Anerkennung von Ausbildungsabschlüssen vom 25. April 2006; AGS 2006, KA 2006_1796; am 1. Januar 2007 in Kraft
+getreten.
 
 12
 
-Fassung gemäss GRB vom 21. Oktober 2004; B vom 22. Juni 2004, 935; GRP 2004/2005, 643; mit RB vom 1. März 2005
-auf Beginn des Kindergartenjahres 2005/2006 in Kraft gesetzt
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3314, am 1. Januar 2007
+in Kraft getreten.
 
 13
 
@@ -516,7 +524,8 @@ auf Beginn des Kindergartenjahres 2005/2006 in Kraft gesetzt
 
 16
 
-BR 421.080
+Fassung gemäss GRB vom 21. Oktober 2004; B vom 22. Juni 2004, 935; GRP 2004/2005, 643; mit RB vom 1. März 2005
+auf Beginn des Kindergartenjahres 2005/2006 in Kraft gesetzt
 
 17
 
@@ -525,8 +534,7 @@ auf Beginn des Kindergartenjahres 2005/2006 in Kraft gesetzt
 
 18
 
-Fassung gemäss GRB vom 21. Oktober 2004; B vom 22. Juni 2004, 935; GRP 2004/2005, 643; mit RB vom 1. März 2005
-auf Beginn des Kindergartenjahres 2005/2006 in Kraft gesetzt
+BR 421.080
 
 19
 
@@ -545,9 +553,8 @@ auf Beginn des Kindergartenjahres 2005/2006 in Kraft gesetzt
 
 22
 
-Fassung gemäss GRB vom 20. April 2004, 738; B zur Struktur- und Leistungsüberprüfung zur Sanierung des
-Kantonshaushalts vom 13. Januar 2004, 558; GRP 2003/2004, 757; Mit RB vom 10. August 2004 auf den 15. August
-2004 in Kraft gesetzt
+Fassung gemäss GRB vom 21. Oktober 2004; B vom 22. Juni 2004, 935; GRP 2004/2005, 643; mit RB vom 1. März 2005
+auf Beginn des Kindergartenjahres 2005/2006 in Kraft gesetzt
 
 23
 
@@ -556,8 +563,8 @@ auf Beginn des Kindergartenjahres 2005/2006 in Kraft gesetzt
 
 24
 
-Fassung gemäss GRB vom 21. Oktober 2004; B vom 22. Juni 2004, 935; GRP 2004/2005, 643; mit RB vom 1. März 2005
-auf Beginn des Kindergartenjahres 2005/2006 in Kraft gesetzt
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3314, am 1. Januar 2007
+in Kraft getreten.
 
 25
 
@@ -565,6 +572,16 @@ Fassung gemäss GRB vom 21. Oktober 2004; B vom 22. Juni 2004, 935; GRP 2004/200
 auf Beginn des Kindergartenjahres 2005/2006 in Kraft gesetzt
 
 26
+
+Fassung gemäss GRB vom 21. Oktober 2004; B vom 22. Juni 2004, 935; GRP 2004/2005, 643; mit RB vom 1. März 2005
+auf Beginn des Kindergartenjahres 2005/2006 in Kraft gesetzt
+
+27
+
+Fassung gemäss GRB vom 21. Oktober 2004; B vom 22. Juni 2004, 935; GRP 2004/2005, 643; mit RB vom 1. März 2005
+auf Beginn des Kindergartenjahres 2005/2006 in Kraft gesetzt
+
+28
 
 Die Regierung hat am 16. Juni 1992 beschlossen:
 Die Totalrevision des Kindergartengesetzes, vom Volke angenommen am 17. Mai 1992, wird auf Beginn des
@@ -575,6 +592,6 @@ Art. 22 Abs. 2, soweit die Mitwirkung des Kindergarteninspektorates vorgesehen i
 Art. 29 lit. b
 Diese Bestimmungen werden auf Beginn des Kindergartenjahres 1993/94 in Kraft gesetzt.
 
-27
+29
 
 AGS 1983, 1162
