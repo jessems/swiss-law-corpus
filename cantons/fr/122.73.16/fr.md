@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.73.16"
 title: "Beschluss über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge für die Versicherten der Pensionskasse des Staatspersonals"
 lang: "fr"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/27110/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/27114/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5871"
 format: "pdf"
 ---
@@ -40,20 +40,24 @@ logement.
 3 L’assuré ne peut utiliser les fonds de la prévoyance professionnelle que
 pour un seul objet à la fois. Le comité peut autoriser un assuré à faire
 transférer les fonds de la prévoyance qu’il avait investis pour un logement
+dans un autre logement ou à investir ces fonds dans un logement non utilisé
+qu’il a l’intention d’occuper dans un proche avenir.
 1
 
 Caisse de prévoyance, encouragement à la propriété du logement – A
 
 122.73.16
 
-dans un autre logement ou à investir ces fonds dans un logement non
-utilisé qu’il a l’intention d’occuper dans un proche avenir.
-4 Les fonds ne peuvent être affectés ni pour financer l’entretien normal
-d’un logement, ni pour acquérir une résidence secondaire ou une maison
-de vacances.
+4 Les fonds ne peuvent être affectés ni pour financer l’entretien normal d’un
+
+logement, ni pour acquérir une résidence secondaire ou une maison de
+vacances.
 Art. 2
+
 Propriété du logement
+
 1 Les objets sur lesquels peut porter la propriété sont:
+
 a) l’appartement;
 b) la maison familiale.
 2 Les formes utilisées de la propriété sont:
@@ -62,7 +66,9 @@ b) la copropriété, notamment la propriété par étages;
 c) la propriété commune de l’assuré avec son conjoint;
 d) le droit de superficie distinct et permanent.
 Art. 3
+
 Participation
+
 Les participations autorisées sont:
 a) l’acquisition de parts sociales d’une coopérative de construction et
 d’habitation;
@@ -70,68 +76,75 @@ b) l’acquisition d’actions d’une société anonyme de locataires;
 c) l’octroi d’un prêt partiaire à un organisme de construction d’utilité
 publique.
 Art. 4
+
 Propres besoins
-1 Par propres besoins, on entend l’utilisation par l’assuré d’un logement
-soit à son lieu de domicile, soit à son lieu de séjour habituel.
+
+1 Par propres besoins, on entend l’utilisation par l’assuré d’un logement soit
+
+à son lieu de domicile, soit à son lieu de séjour habituel.
 2 Lorsque l’assuré prouve qu’il ne peut plus utiliser le logement pendant un
 certain temps, il est autorisé à le louer durant ce laps de temps.
-
-2
-
-Caisse de prévoyance, encouragement à la propriété du logement – A
-
-122.73.16
-
+Art. 4a
+Partenaires enregistrés
+Les partenaires enregistrés sont assimilés aux conjoints.
 CHAPITRE II
 Versement anticipé
 Art. 5
 Montant jusqu’à l’âge de 50 ans
 L’assuré peut obtenir le versement d’un montant jusqu’à concurrence de sa
-prestation de libre passage pour la propriété d’un logement pour ses
-propres besoins.
+prestation de libre passage pour la propriété d’un logement pour ses propres
+besoins.
+2
+
+Caisse de prévoyance, encouragement à la propriété du logement – A
+
 Art. 6
+
+122.73.16
+
 Montant depuis l’âge de 50 ans
+
 1 L’assuré peut, jusqu’à l’âge de 57 ans révolus au plus tard, obtenir au
+
 maximum le plus élevé des deux montants suivants:
 a) le montant de la prestation de libre passage dont il disposait à l’âge de
-50 ans, augmenté des remboursements effectués après l’âge de 50 ans
-et diminué du montant des versements anticipés reçus ou du produit
-des gages réalisés après l’âge de 50 ans;
-b) la moitié de la différence entre la prestation de libre passage au
-moment du versement anticipé et la prestation de libre passage déjà
-utilisée à ce moment-là pour la propriété du logement.
+50 ans, augmenté des remboursements effectués après l’âge de 50 ans et
+diminué du montant des versements anticipés reçus ou du produit des
+gages réalisés après l’âge de 50 ans;
+b) la moitié de la différence entre la prestation de libre passage au moment
+du versement anticipé et la prestation de libre passage déjà utilisée à ce
+moment-là pour la propriété du logement.
 2 Le montant versé doit être affecté à la propriété d’un logement pour ses
 propres besoins.
 Art. 7
+
 Autre forme de versement
-L’assuré peut également faire valoir le droit au versement du montant
-selon l’article 5 ou l’article 6 s’il acquiert des parts d’une société
-coopérative de construction et d’habitation ou s’il s’engage dans des
-formes similaires de participation afin d’utiliser personnellement le
-logement cofinancé de la sorte.
+
+L’assuré peut également faire valoir le droit au versement du montant selon
+l’article 5 ou l’article 6 s’il acquiert des parts d’une société coopérative de
+construction et d’habitation ou s’il s’engage dans des formes similaires de
+participation afin d’utiliser personnellement le logement cofinancé de la
+sorte.
 Art. 8
 
 Montant minimal et modalités
 
 1 Le montant minimal du versement anticipé est de 20 000 francs. Cette
 
-limite ne s’applique ni pour acquérir des parts sociales d’une coopérative
-de construction et d’habitation et de formes similaires de participation, ni
-pour faire valoir ses droits envers une institution de libre passage.
+limite ne s’applique ni pour acquérir des parts sociales d’une coopérative de
+construction et d’habitation et de formes similaires de participation, ni pour
+faire valoir ses droits envers une institution de libre passage.
 2 Un versement anticipé ne peut être demandé que tous les cinq ans.
 3 Lorsque l’assuré est marié, le versement anticipé n’est autorisé que si le
 conjoint donne son consentement par écrit.
 4 En cas de divorce, le versement anticipé est considéré comme une
 prestation de libre passage.
-3
-
-Caisse de prévoyance, encouragement à la propriété du logement – A
-
-122.73.16
-
 Art. 9
+
 Paiement
+
 1 Le montant du versement anticipé est payé au plus tard six mois après que
+
 l’assuré a fait valoir son droit. Si le paiement du montant n’est pas possible
 ni ne peut être exigé dans le délai de six mois en raison de problèmes de
 liquidité, la Caisse établit un ordre de priorités qu’elle communique à
@@ -139,22 +152,31 @@ l’autorité de surveillance.
 2 Le versement anticipé est effectué après production des pièces
 justificatives appropriées directement au vendeur, au prêteur ou aux
 bénéficiaires selon l’article premier al. 1 let. b. Les crédits de construction
+3
+
+Caisse de prévoyance, encouragement à la propriété du logement – A
+
+122.73.16
+
 en sont exclus. Un contrat sera conclu entre toutes les personnes
 concernées.
 3 Les parts sociales et les certificats de participation similaires doivent être
-déposés auprès de la Caisse jusqu’au remboursement, jusqu’à la
-survenance du cas de prévoyance ou jusqu’au paiement en espèces. Le
-règlement de la coopérative de construction et d’habitation doit prévoir
-que, si l’assuré quitte la coopérative, les fonds de prévoyance qu’il a versés
-pour acquérir les parts seront transférés soit à une autre coopérative, soit à
-un autre organisme de logement ou de construction dont il utilise
-personnellement un logement, soit à une institution de prévoyance
-professionnelle. Toute modification du règlement sera communiquée à la
-Caisse. Ces obligations s’appliquent par analogie aux formes de
-participation selon l’article 3 let. b et c.
+déposés auprès de la Caisse jusqu’au remboursement, jusqu’à la survenance
+du cas de prévoyance ou jusqu’au paiement en espèces. Le règlement de la
+coopérative de construction et d’habitation doit prévoir que, si l’assuré
+quitte la coopérative, les fonds de prévoyance qu’il a versés pour acquérir
+les parts seront transférés soit à une autre coopérative, soit à un autre
+organisme de logement ou de construction dont il utilise personnellement
+un logement, soit à une institution de prévoyance professionnelle. Toute
+modification du règlement sera communiquée à la Caisse. Ces obligations
+s’appliquent par analogie aux formes de participation selon l’article 3 let. b
+et c.
 Art. 10
+
 Remboursement
+
 1 L’assuré ou ses héritiers doivent rembourser le montant perçu à la Caisse
+
 si:
 a) le logement en propriété est vendu;
 b) des droits équivalant économiquement à une aliénation sont concédés
@@ -164,18 +186,10 @@ l’assuré.
 L’article 11 fixe les conditions relatives à la vente du logement en
 propriété.
 2 L’assuré peut rembourser en tout temps le montant perçu. Le montant
-minimal d’un remboursement est de 20 000 francs. Si le solde du
-versement anticipé à rembourser est inférieur à cette somme, le
-remboursement doit être effectué en une seule tranche.
-
-4
-
-Caisse de prévoyance, encouragement à la propriété du logement – A
-
-122.73.16
-
+minimal d’un remboursement est de 20 000 francs. Si le solde du versement
+anticipé à rembourser est inférieur à cette somme, le remboursement doit
+être effectué en une seule tranche.
 3 La Caisse doit attester, à l’intention de l’assuré, le remboursement du
-
 versement anticipé sur la formule établie par l’Administration fédérale des
 contributions.
 4 L’obligation et le droit de rembourser subsistent jusqu’à l’âge de 57 ans
@@ -190,10 +204,17 @@ Vente
 
 produit réalisé. Par produit, on entend le prix de vente, déduction faite des
 dettes hypothécaires et des charges légales supportées par le vendeur.
+4
+
+Caisse de prévoyance, encouragement à la propriété du logement – A
+
+122.73.16
+
 2 Est également considérée comme vente la cession de droits qui équivalent
+
 économiquement à une aliénation. N’est en revanche pas une aliénation le
-transfert de la propriété du logement à un bénéficiaire au sens du droit de
-la prévoyance. Celui-ci est cependant soumis à la même restriction du droit
+transfert de la propriété du logement à un bénéficiaire au sens du droit de la
+prévoyance. Celui-ci est cependant soumis à la même restriction du droit
 d’aliéner que l’assuré.
 3 Les obligations découlant de prêts contractés dans les deux ans qui
 précèdent la vente du logement ne sont pas prises en considération pour
@@ -212,44 +233,51 @@ passage.
 CHAPITRE III
 Mise en gage
 Art. 12
-
 Montant
-
-1 L’assuré peut, jusqu’à l’âge de 57 ans révolus au plus tard, mettre en
-
-gage le droit aux prestations de vieillesse ou un montant jusqu’à
-5
-
-Caisse de prévoyance, encouragement à la propriété du logement – A
-
-122.73.16
-
-concurrence de sa prestation de libre passage pour la propriété d’un
-logement pour ses propres besoins. La mise en gage peut servir à garantir
-des intérêts hypothécaires capitalisés.
+1 L’assuré peut, jusqu’à l’âge de 57 ans révolus au plus tard, mettre en gage
+le droit aux prestations de vieillesse ou un montant jusqu’à concurrence de
+sa prestation de libre passage pour la propriété d’un logement pour ses
+propres besoins. La mise en gage peut servir à garantir des intérêts
+hypothécaires capitalisés.
 2 La prestation de libre passage est limitée à la prestation calculée au
 moment de la réalisation du gage, mais au maximum à celle qui a été
 acquise à l’âge de 50 ans révolus. La prestation de libre passage
 déterminante pour les assurés de plus de 50 ans est le montant le plus élevé
 calculé selon l’article 6.
 Art. 13
+
 Autre forme de mise en gage
+
+1
+
 La mise en gage est aussi autorisée pour acquérir des parts d’une
 coopérative de construction et d’habitation ou s’engager dans des formes
+
+5
+
+Caisse de prévoyance, encouragement à la propriété du logement – A
+
+122.73.16
+
 similaires de participation si l’assuré utilise personnellement le logement
 cofinancé de la sorte.
 2 L’article 12 s’applique par analogie à la fixation du montant maximal de
 la mise en gage.
-1
-
 Art. 14
+
 Modalités
+
 1 Pour que la mise en gage soit valable, il faut en aviser par écrit la Caisse.
-2 Lorsque l’assuré est marié, la mise en gage n’est autorisée que si le
+2 Lorsque
+
+l’assuré est marié, la mise en gage n’est autorisée que si le
 conjoint donne son consentement par écrit.
 Art. 15
+
 Consentement du créancier gagiste
+
 1 Le consentement écrit du créancier gagiste est nécessaire pour affecter le
+
 montant mis en gage:
 a) au paiement en espèces de la prestation de libre passage;
 b) au paiement de la prestation de prévoyance;
@@ -263,13 +291,6 @@ de l’assuré ou par la mise du montant en dépôt conformément à l’article
 créancier gagiste à qui la prestation de libre passage (institution de
 prévoyance, institution de libre passage ou institution supplétive) a été
 transférée et à concurrence de quel montant.
-
-6
-
-Caisse de prévoyance, encouragement à la propriété du logement – A
-
-122.73.16
-
 Art. 16
 Réalisation du gage
 Si le gage est réalisé avant la survenance d’un cas de prévoyance ou avant
@@ -278,15 +299,27 @@ analogie.
 CHAPITRE IV
 Réduction des prestations
 Art. 17
+
 Montant de la réduction
+
 Le versement anticipé d’un montant jusqu’à concurrence de la prestation
 déterminante de libre passage de l’assuré ou de la réalisation du gage pour
 la propriété du logement pour ses propres besoins entraîne simultanément
+
+6
+
+Caisse de prévoyance, encouragement à la propriété du logement – A
+
+122.73.16
+
 une réduction des pensions futures d’après la loi sur la Caisse et les bases
 techniques en vigueur.
 Art. 18
+
 Assurance de la réduction
+
 1 Afin d’éviter que la prévoyance ne soit restreinte en particulier par la
+
 diminution des pensions futures d’invalidité et de décès, l’assuré peut faire
 couvrir la réduction de celles-ci, en totalité ou en partie, par la Caisse qui
 fait office d’assureur.
@@ -308,15 +341,7 @@ Imposition et remboursement
 
 grevant l’avoir de prévoyance sont assujettis à l’impôt en tant que
 prestation en capital provenant de la prévoyance.
-
-7
-
-Caisse de prévoyance, encouragement à la propriété du logement – A
-
-122.73.16
-
 2 En cas de remboursement du versement anticipé ou du produit obtenu lors
-
 de la réalisation du gage, le contribuable peut exiger que, pour le montant
 correspondant, les impôts payés lors du versement anticipé ou lors de la
 réalisation du gage lui soient remboursés.
@@ -330,6 +355,13 @@ la réalisation du gage grevant la prestation de libre passage ainsi que le
 remboursement dudit versement ou du montant du gage réalise.
 2 Sur demande écrite de l’assuré, l’Administration fédérale des
 contributions lui atteste l’état des versements anticipés investis dans le
+
+7
+
+Caisse de prévoyance, encouragement à la propriété du logement – A
+
+122.73.16
+
 logement en propriété et lui indique les autorités chargées de restituer le
 montant des impôts payés.
 3 En cas de remboursement, le montant des impôts payés est restitué sans
@@ -349,13 +381,6 @@ de la réalisation du gage.
 imposable. Les rachats peuvent être déduits du revenu imposable dans la
 mesure où, ajoutés aux versements anticipés, ils ne dépassent pas les
 prestations de prévoyance maximales.
-
-8
-
-Caisse de prévoyance, encouragement à la propriété du logement – A
-
-122.73.16
-
 CHAPITRE VI
 Preuve, information et émolument
 Art. 21
@@ -365,7 +390,9 @@ gage, il doit présenter une demande écrite et fournir la preuve, sur la base
 de documents (descriptif, plans, acte notarié, coût de construction, etc.),
 que les conditions de leur réalisation sont remplies.
 Art. 22
+
 Informations à l’assuré
+
 La Caisse donne à l’assuré, lors du versement anticipé, de la mise en gage
 ou sur demande écrite de celui-là, des informations sur:
 a) le capital de prévoyance dont il dispose pour la propriété du logement;
@@ -374,6 +401,12 @@ réalisation du gage;
 c) les possibilités de combler la lacune de prévoyance que crée le
 versement anticipé ou la réalisation du gage dans la couverture des
 prestations-invalidité et décès;
+8
+
+Caisse de prévoyance, encouragement à la propriété du logement – A
+
+122.73.16
+
 d) l’imposition fiscale en cas de versement anticipé ou de réalisation du
 gage;
 e) le droit au remboursement des impôts payés lorsque le versement
@@ -386,19 +419,19 @@ gage de la prestation de libre passage ou de la prestation de prévoyance et
 du montant sur lequel porte cette mise en gage ainsi que de l’octroi d’un
 versement anticipé et de son montant.
 Art. 24
+
 Emolument
+
 Si une demande aboutit à un versement anticipé ou à une mise en gage,
 l’émolument s’élève à 300 francs.
 Art. 25
+
 Entrée en vigueur et publication
+
 1 Cet arrêté entre en vigueur avec effet rétroactif au 1er janvier 1997.
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
+
 imprimé en livrets.
-9
-
-Caisse de prévoyance, encouragement à la propriété du logement – A
-
-122.73.16
 
 Annexe
 Tarif de primes-risques pour l’encouragement à la
@@ -412,11 +445,20 @@ Pension en cas d’invalidité
 réduite à la suite du versement anticipé ou de la réalisation du gage.
 Pension du conjoint survivant
 – Les primes sont exigées de tous les assurés, mariés ou non.
-– Elles sont calculées en fonction de l’âge atteint par l’assuré en années
-et en mois selon le tarif ci-après. Elles doivent être recalculées chaque
+– Elles sont calculées en fonction de l’âge atteint par l’assuré en années et
+en mois selon le tarif ci-après. Elles doivent être recalculées chaque
 année selon l’âge correspondant.
-– La pension de conjoint survivant équivaut à 60 % de la pension
+9
+
+Caisse de prévoyance, encouragement à la propriété du logement – A
+
+–
+
+122.73.16
+
+La pension de conjoint survivant équivaut à 60 % de la pension
 d’invalidité. Elle doit être assurée conjointement à cette pension.
+
 Prime en pour-cent de la pension de conjoint survivant
 Age
 ans
@@ -467,6 +509,8 @@ Prime
 27
 28
 29
+30
+31
 
 0,10
 0,15
@@ -477,6 +521,8 @@ Prime
 0,52
 0,62
 0,71
+0.79
+0,89
 
 33
 34
@@ -487,6 +533,8 @@ Prime
 39
 40
 41
+42
+43
 
 1,07
 1,19
@@ -497,6 +545,8 @@ Prime
 1,90
 2,13
 2,35
+2,59
+2,84
 
 45
 46
@@ -507,6 +557,8 @@ Prime
 51
 52
 53
+54
+55
 
 3,46
 3,79
@@ -517,6 +569,8 @@ Prime
 5,98
 6,62
 7,43
+8,26
+9,16
 
 57
 58
@@ -537,55 +591,9 @@ Prime
 17,92
 19,10
 20,36
-10
-
-Caisse de prévoyance, encouragement à la propriété du logement – A
-
-Age
-ans
-
-Prime
-%
-
-Age
-ans
-
-Prime
-%
-
-Age
-ans
-
-Prime
-%
-
-30
-31
-
-0.79
-0,89
-
-42
-43
-
-2,59
-2,84
-
-54
-55
-
-8,26
-9,16
-
-Age
-ans
-
-122.73.16
-Prime
-%
 
 Remarque
-Aucune prime n’est due pour les pensions d’orphelins et pour
-l’exonération de la cotisation de la Caisse en cas d’invalidité.
+Aucune prime n’est due pour les pensions d’orphelins et pour l’exonération
+de la cotisation de la Caisse en cas d’invalidité.
 
-11
+10

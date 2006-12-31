@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.73.16"
 title: "Beschluss über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge für die Versicherten der Pensionskasse des Staatspersonals"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/27110/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/27114/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5871"
 format: "pdf"
 ---
@@ -41,13 +41,14 @@ Wohneigentum verwendet.
 3 Die versicherte Person darf die Mittel der beruflichen Vorsorge
 gleichzeitig nur für ein Objekt verwenden. Der Vorstand kann ihr erlauben,
 die Mittel der beruflichen Vorsorge, die sie in ein Wohneigentum investiert
+hat, auf ein anderes Wohneigentum zu überweisen oder diese Mittel in ein
+
 1
 
 Pensionskasse, Wohneigentumsförderung – B
 
 122.73.16
 
-hat, auf ein anderes Wohneigentum zu überweisen oder diese Mittel in ein
 noch nicht benutztes Wohneigentum zu investieren, in der Absicht, dies in
 naher Zukunft zu bewohnen.
 4 Die Mittel können weder zur Finanzierung des üblichen Unterhalts eines
@@ -76,8 +77,13 @@ Eigenbedarf
 1 Als Eigenbedarf gilt die Nutzung durch die versicherte Person entweder
 an ihrem Wohnsitz oder an ihrem gewöhnlichen Aufenthaltsort.
 2 Wenn die versicherte Person nachweist, dass diese Nutzung
-vorübergehend nicht möglich ist, so ist die Vermietung während dieser
-Zeit zulässig.
+vorübergehend nicht möglich ist, so ist die Vermietung während dieser Zeit
+zulässig.
+Art. 4a
+
+Eingetragene Partnerinnen und Partner
+
+Eingetragene Partnerinnen und Partner sind Ehegatten gleichgestellt.
 
 2
 
@@ -98,24 +104,30 @@ Betrag ab dem 50. Altersjahr
 höchstens den höheren der beiden nachfolgenden Beträge in Anspruch
 nehmen:
 a) den im 50. Altersjahr ausgewiesenen Betrag der Freizügigkeitsleistung,
-erhöht um die nach dem 50. Altersjahr vorgenommenen
-Rückzahlungen und vermindert um den Betrag, der aufgrund von
-Vorbezügen oder Pfandverwertungen nach dem 50. Altersjahr für das
-Wohneigentum eingesetzt worden ist;
+erhöht um die nach dem 50. Altersjahr vorgenommenen Rückzahlungen
+und vermindert um den Betrag, der aufgrund von Vorbezügen oder
+Pfandverwertungen nach dem 50. Altersjahr für das Wohneigentum
+eingesetzt worden ist;
 b) die Hälfte der Differenz zwischen der Freizügigkeitsleistung im
 Zeitpunkt des Vorbezugs und der für das Wohneigentum in diesem
 Zeitpunkt bereits eingesetzten Freizügigkeitsleistung.
 2 Der überwiesene Betrag muss für das Wohneigentum zum eigenen Bedarf
 verwendet werden.
 Art. 7
+
 Andere Vorbezugsformen
+
 Die versicherte Person kann den Betrag nach Artikel 5 oder 6 auch für den
 Erwerb von Anteilscheinen einer Wohnbaugenossenschaft oder ähnlicher
 Beteiligungen geltend machen, wenn sie eine dadurch mitfinanzierte
 Wohnung selbst benützt.
 Art. 8
+
 Mindestbetrag und Modalitäten
-1 Der Mindestbetrag für den Vorbezug beträgt 20 000 Franken. Dieser
+
+1 Der
+
+Mindestbetrag für den Vorbezug beträgt 20 000 Franken. Dieser
 Mindestbetrag gilt weder für den Erwerb von Anteilscheinen an
 Wohnbaugenossenschaften und von ähnlichen Beteiligungen noch für
 Ansprüche gegenüber Freizügigkeitseinrichtungen.
@@ -123,19 +135,23 @@ Ansprüche gegenüber Freizügigkeitseinrichtungen.
 3 Ist die versicherte Person verheiratet, so ist der Bezug nur zulässig, wenn
 ihr Ehegatte schriftlich zustimmt.
 4 Der Vorbezug gilt im Scheidungsfall als Freizügigkeitsleistung.
+
 3
 
 Pensionskasse, Wohneigentumsförderung – B
 
+Art. 9
+
 122.73.16
 
-Art. 9
 Überweisung
+
 1 Der Vorbezug wird spätestens sechs Monate, nachdem die versicherte
+
 Person ihren Anspruch geltend gemacht hat, überwiesen. Ist eine
-Auszahlung aus Liquiditätsgründen nicht möglich oder innerhalb von
-sechs Monaten nicht zumutbar, so erstellt die Kasse eine
-Prioritätenordnung, die sie der Aufsichtsbehörde zur Kenntnis bringt.
+Auszahlung aus Liquiditätsgründen nicht möglich oder innerhalb von sechs
+Monaten nicht zumutbar, so erstellt die Kasse eine Prioritätenordnung, die
+sie der Aufsichtsbehörde zur Kenntnis bringt.
 2 Der Vorbezug erfolgt gegen Vorlage der entsprechenden Belege direkt an
 den Verkäufer, Darlehensgeber oder an die Berechtigten nach Artikel 1
 Abs. 1 Bst. b. Baukredite sind ausgeschlossen. Zwischen allen betroffenen
@@ -152,8 +168,11 @@ Wohnung selbst benützt, oder einer Einrichtung der beruflichen Vorsorge
 werden. Diese Verpflichtungen gelten sinngemäss für Beteiligungen nach
 Artikel 3 Bst. b und c.
 Art. 10
+
 Rückzahlung
+
 1 Der bezogene Betrag muss von der versicherten Person oder von ihren
+
 Erben an die Kasse zurückbezahlt werden, wenn:
 a) das Wohneigentum veräussert wird;
 b) am Wohneigentum Rechte eingeräumt werden, die wirtschaftlich einer
@@ -161,13 +180,13 @@ Veräusserung gleichkommen;
 c) beim Tode der versicherten Person keine Vorsorgeleistung fällig wird.
 Der Artikel 11 legt die Bedingungen für eine Veräusserung des
 Wohneigentums fest.
-2 Die versicherte Person kann den bezogenen Betrag jederzeit
-zurückzahlen. Der Mindestbetrag für eine Rückzahlung beträgt 20 000
-Franken. Ist der ausstehende Vorbezug kleiner als der Mindestbetrag, so ist
-die Rückzahlung in einem einzigen Betrag zu leisten.
-3 Die Kasse hat der versicherten Person die Rückzahlung des Vorbezugs
-auf dem von der Eidgenössischen Steuerverwaltung herausgegebenen
-Formular zu bescheinigen.
+2 Die versicherte Person kann den bezogenen Betrag jederzeit zurückzahlen.
+Der Mindestbetrag für eine Rückzahlung beträgt 20 000 Franken. Ist der
+ausstehende Vorbezug kleiner als der Mindestbetrag, so ist die
+Rückzahlung in einem einzigen Betrag zu leisten.
+3 Die Kasse hat der versicherten Person die Rückzahlung des Vorbezugs auf
+dem von der Eidgenössischen Steuerverwaltung herausgegebenen Formular
+zu bescheinigen.
 
 4
 
@@ -182,11 +201,13 @@ erfüllten 57. Altersjahr, bis zum Eintritt eines Vorsorgefalls oder bis zur
 Barauszahlung der Freizügigkeitsleistung. Wird der Vorbezug
 zurückbezahlt, so hat die versicherte Person Anspruch auf höhere
 Leistungen.
-
 Art. 11
+
 Verkauf
-1 Wird
-das Wohneigentum veräussert, so beschränkt sich die
+
+1
+
+Wird das Wohneigentum veräussert, so beschränkt sich die
 Rückzahlungspflicht auf den Erlös. Als Erlös gilt der Verkaufspreis,
 abzüglich der hypothekarisch gesicherten Schulden sowie der dem
 Verkäufer vom Gesetz auferlegten Abgaben.
@@ -228,8 +249,8 @@ dienen.
 2 Die Freizügigkeitsleistung ist bis zur Höhe im Zeitpunkt der
 Pfandverwertung, jedoch maximal bis zu der im 50. Altersjahr erworbenen
 Freizügigkeitsleistung begrenzt. Die massgebende Freizügigkeitsleistung
-für die versicherten Personen, die das 50. Altersjahr überschritten haben,
-ist der nach Artikel 6 berechnete höhere Betrag.
+für die versicherten Personen, die das 50. Altersjahr überschritten haben, ist
+der nach Artikel 6 berechnete höhere Betrag.
 Art. 13
 
 Andere Verpfändungsformen
@@ -250,8 +271,12 @@ die Kasse.
 2 Ist die versicherte Person verheiratet, so ist die Verpfändung nur zulässig,
 wenn ihr Ehegatte schriftlich zustimmt.
 Art. 15
+
 Zustimmung des Pfandgläubigers
-1 Die schriftliche Zustimmung des Pfandgläubigers ist, soweit die
+
+1
+
+Die schriftliche Zustimmung des Pfandgläubigers ist, soweit die
 Pfandsumme betroffen ist, erforderlich für:
 a) die Barauszahlung der Freizügigkeitsleistung;
 b) die Auszahlung der Vorsorgeleistung;
@@ -270,10 +295,12 @@ Umfang die Freizügigkeitsleistung übertragen worden ist.
 
 Pensionskasse, Wohneigentumsförderung – B
 
+Art. 16
+
 122.73.16
 
-Art. 16
 Pfandverwertung
+
 Wird das Pfand vor dem Vorsorgefall oder vor der Barauszahlung
 verwertet, so finden die Artikel 9, 10, 11, 17 und 18 sinngemäss
 Anwendung.
@@ -290,8 +317,9 @@ Art. 18
 
 Versicherung der Kürzung
 
-1 Um eine Einbusse des Vorsorgeschutzes durch eine Leistungskürzung
+1 Um
 
+eine Einbusse des Vorsorgeschutzes durch eine Leistungskürzung
 insbesondere bei Tod oder Invalidität zu vermeiden, kann die versicherte
 Person diese bei der Kasse vollständig oder teilweise versichern lassen.
 2 Die versicherte Person muss mit einem ärztlichen Zeugnis einen guten
@@ -306,27 +334,29 @@ von ihrer Besoldung abgezogen.
 5. KAPITEL
 Steuerliche Bestimmungen
 Art. 19
-
 Besteuerung und Rückzahlung
-
 1 Der Vorbezug und der aus einer Pfandverwertung des Vorsorgeguthabens
-
 erzielte Erlös sind als Kapitalleistung aus Vorsorge steuerbar.
 2 Wird der Vorbezug oder der Pfandverwertungserlös wieder einbezahlt, so
 kann der Steuerpflichtige verlangen, dass ihm die beim Vorbezug oder bei
+der Pfandverwertung für den entsprechenden Betrag bezahlten Steuern
+zurückerstattet werden.
 7
 
 Pensionskasse, Wohneigentumsförderung – B
 
 122.73.16
 
-der Pfandverwertung für den entsprechenden Betrag bezahlten Steuern
-zurückerstattet werden.
 3 Diese Bestimmung gilt für die Steuern von Bund, Kantonen, Gemeinden
+
 und Pfarreien.
 Art. 20
+
 Modalitäten
-1 Die Kasse meldet den Vorbezug oder die Pfandverwertung der
+
+1
+
+Die Kasse meldet den Vorbezug oder die Pfandverwertung der
 Freizügigkeitsleistung sowie die Rückzahlung an die Kasse innerhalb von
 dreissig Tagen der Eidgenössischen Steuerverwaltung auf dem dafür
 vorgesehenen Formular.
@@ -352,13 +382,6 @@ Einkommens ausgeschlossen. Einkäufe können vom steuerbaren
 Einkommen abgezogen werden, soweit sie zusammen mit den Vorbezügen
 die reglementarisch maximal zulässigen Vorsorgeansprüche nicht
 überschreiten.
-
-8
-
-Pensionskasse, Wohneigentumsförderung – B
-
-122.73.16
-
 6. KAPITEL
 Nachweis, Information und Gebühren
 Art. 21
@@ -367,12 +390,19 @@ Macht die versicherte Person ihren Anspruch auf Vorbezug oder
 Verpfändung geltend, so hat sie ein schriftliches Gesuch einzureichen und
 mit Belegen (Beschreibung, Pläne, notarielle Urkunde, Baukosten) den
 Nachweis zu erbringen, dass die Voraussetzungen dafür erfüllt sind.
+8
+
+Pensionskasse, Wohneigentumsförderung – B
+
 Art. 22
+
+122.73.16
+
 Information der versicherten Person
+
 Die Kasse informiert die versicherte Person bei einem Vorbezug, bei einer
 Verpfändung oder auf ihr schriftliches Gesuch hin über:
-a) das ihr für das Wohneigentum zur Verfügung stehende
-Vorsorgekapital;
+a) das ihr für das Wohneigentum zur Verfügung stehende Vorsorgekapital;
 b) die mit einem Vorbezug oder mit einer Pfandverwertung verbundene
 Leistungskürzung;
 c) die Möglichkeit zur Schliessung einer durch den Vorbezug oder durch
@@ -384,25 +414,25 @@ einer vorgängig erfolgten Pfandverwertung bestehenden Anspruch auf
 Rückerstattung der bezahlten Steuern sowie über die zu beachtende
 Frist.
 Art. 23
+
 Mitteilung an die neue Vorsorgeeinrichtung
+
 Die Kasse hat der neuen Vorsorgeeinrichtung unaufgefordert mitzuteilen,
 ob und in welchem Umfang die Freizügigkeits- oder die Vorsorgeleistung
 verpfändet ist oder Mittel vorbezogen wurden.
 Art. 24
+
 Gebühren
+
 Führt ein Gesuch zu einem Vorbezug oder zu einer Verpfändung, so wird
 eine Gebühr von 300 Franken erhoben.
 Art. 25
+1 Dieser
+
 Inkrafttreten und Veröffentlichung
-1 Dieser Beschluss wird rückwirkend auf den 1. Januar 1997 in Kraft
+Beschluss wird rückwirkend auf den 1. Januar 1997 in Kraft
+
 gesetzt.
-
-9
-
-122.73.16
-
-Pensionskasse, Wohneigentumsförderung – B
-
 2 Er wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
 
 aufgenommen und im Sonderdruck herausgegeben.
@@ -413,6 +443,12 @@ Tarif der Risikoprämien für die Wohneigentumsförderung
 Die Prämienansätze sind für die Invaliden- und Ehegattenpensionen
 anwendbar. Sie enthalten ebenfalls die Prämienbefreiung im
 Invaliditätsfall.
+9
+
+122.73.16
+
+Pensionskasse, Wohneigentumsförderung – B
+
 Pension im Invaliditätsfall
 – Prämienansatz 2,472 % der Pension.
 – Die Invalidenpension kann nicht höher sein als die infolge des
@@ -457,6 +493,11 @@ Prämie
 24
 25
 26
+27
+28
+29
+30
+31
 
 0,04
 0,10
@@ -465,6 +506,11 @@ Prämie
 0,29
 0,36
 0,45
+0,52
+0,62
+0,71
+0.79
+0,89
 
 32
 33
@@ -473,6 +519,11 @@ Prämie
 36
 37
 38
+39
+40
+41
+42
+43
 
 0,96
 1,07
@@ -481,6 +532,11 @@ Prämie
 1,44
 1,58
 1,75
+1,90
+2,13
+2,35
+2,59
+2,84
 
 44
 45
@@ -489,6 +545,11 @@ Prämie
 48
 49
 50
+51
+52
+53
+54
+55
 
 3,12
 3,46
@@ -497,6 +558,11 @@ Prämie
 4,54
 4,95
 5,43
+5,98
+6,62
+7,43
+8,26
+9,16
 
 56
 57
@@ -505,6 +571,9 @@ Prämie
 60
 61
 62
+63
+64
+65
 
 10,11
 11,12
@@ -513,76 +582,6 @@ Prämie
 14,47
 15,64
 16,77
-10
-
-122.73.16
-
-Pensionskasse, Wohneigentumsförderung – B
-
-Alter
-Jahre
-
-Prämie
-%
-
-Alter
-Jahre
-
-Prämie
-%
-
-Alter
-Jahre
-
-Prämie
-%
-
-Alter
-Jahre
-
-Prämie
-%
-
-27
-28
-29
-30
-31
-
-0,52
-0,62
-0,71
-0.79
-0,89
-
-39
-40
-41
-42
-43
-
-1,90
-2,13
-2,35
-2,59
-2,84
-
-51
-52
-53
-54
-55
-
-5,98
-6,62
-7,43
-8,26
-9,16
-
-63
-64
-65
-
 17,92
 19,10
 20,36
@@ -590,5 +589,11 @@ Prämie
 Bemerkung
 Für die Waisenpensionen und für die Beitragsbefreiung im Invaliditätsfall
 wird keine Prämie geschuldet.
+
+10
+
+Pensionskasse, Wohneigentumsförderung – B
+
+122.73.16
 
 11
