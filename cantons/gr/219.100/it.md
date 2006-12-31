@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "219.100"
 title: "Verordnung betreffend die Aufsicht über die Stiftungen"
 lang: "it"
-version: "2005-11-01"
-source: "https://www.lexfind.ch/tolv/48793/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48798/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9202"
 format: "pdf"
 ---
@@ -37,29 +37,33 @@ può assegnare la fondazione con sicurezza, fanno stato i destinatari.
 2 In merito alla questione della competenza dell'autorità di vigilanza, l'Ufficio del registro di commercio 3 richiede il
 
 parere dell'Ufficio di diritto civile.
-3 4)
+3 4
 
 Art.
+1
 
 b) Autorità cantonale di vigilanza
 
-1 Il Dipartimento delle finanze e militare è autorità cantonale di vigilanza. Esso si assume le proprie incombenze tramite
+5 Il Dipartimento delle finanze e dei comuni è autorità cantonale di vigilanza. Esso si assume le proprie incombenze
 
-l'Amministrazione delle finanze.
-2 Le persone e gli organi interessati possono presentare gravame al Dipartimento preposto, entro 20 giorni dalla
+tramite l'Amministrazione delle finanze.
+2
 
-comunicazione, contro istruzioni, disposizioni o decisioni dell'Amministrazione delle finanze, conformemente all'articolo
-15 e segg. della legge sulla procedura nelle pratiche amministrative e costituzionali 5 .
-3 Il Dipartimento delle finanze e militare è autorità di modificazione (art. 25 LICC).
+6 Contro istruzioni, disposizioni o decisioni dell'Amministrazione delle finanze può essere presentato ricorso
 
-4 6
+conformemente alla legge sulla giustizia amministrativa 7 .
+1
+
+8 Il Dipartimento delle finanze e dei comuni è autorità di modificazione (art. 25 LICC).
+
+4 9
 
 Art.
 
 2. Istituzioni di previdenza
 
 La competenza relativa alla vigilanza sulle istituzioni di previdenza si conforma alla legge sulla previdenza
-professionale 7 e alla legge federale sulla previdenza professionale per la vecchiaia, i superstiti e l'invalidità 8 .
+professionale 10 e alla legge federale sulla previdenza professionale per la vecchiaia, i superstiti e l'invalidità 11 .
 Art.
 
 5
@@ -76,7 +80,7 @@ Art.
 
 4. Fondazioni di diritto pubblico
 
-1 … 9
+1 … 12
 2 Sono considerate istituzioni di diritto pubblico le fondazioni e gli istituti costituiti dal Cantone o da una corporazione di
 
 diritto pubblico per assolvere un compito pubblico.
@@ -125,8 +129,8 @@ il rapporto sulla verifica periodica dell’esperto in materia di previdenza pro
 
 b)
 
-il rapporto sul rispetto delle disposizioni sulla sicurezza e la ripartizione dei rischi 10 , se si fa uso dell’ampliamento
-delle possibilità di investimento 11 ;
+il rapporto sul rispetto delle disposizioni sulla sicurezza e la ripartizione dei rischi 13 , se si fa uso dell’ampliamento
+delle possibilità di investimento 14 ;
 
 c)
 
@@ -166,7 +170,7 @@ libero passaggio.
 prendere visione del conto annuale e del rapporto dell’ufficio di revisione.
 Art.
 
-12 12
+12 15
 
 Art.
 
@@ -183,7 +187,7 @@ impartendo direttive agli organi di fondazione o all’ufficio di revisione;
 b)
 
 approvando la modifica o la nuova stesura dell’atto di fondazione o di altre basi giuridiche della fondazione risp.
-richiedendola all’autorità di modifica 13 ;
+richiedendola all’autorità di modifica 16 ;
 
 c)
 
@@ -203,7 +207,7 @@ esaminando la gestione e la contabilità nella sede della fondazione;
 
 g)
 
-disponendo esecuzioni sostitutive o chiedendo l’intervento di un commissario governativo 14 ;
+disponendo esecuzioni sostitutive o chiedendo l’intervento di un commissario governativo 17 ;
 
 h)
 
@@ -239,7 +243,7 @@ commercio;
 
 f)
 
-... 15
+... 18
 
 Art.
 
@@ -262,7 +266,7 @@ Soppressione della fondazione
 
 La cancellazione della fondazione dal registro di commercio necessita del consenso dell’autorità di vigilanza, nella
 misura in cui non venga ordinata dal giudice (art. 88 CC, art. 104 ordinanza del Consiglio federale sul registro di
-commercio). 16
+commercio). 19
 Art.
 
 17
@@ -270,7 +274,7 @@ Art.
 Disposizioni finali
 
 1 La presente ordinanza entra in vigore il 1° luglio 2003.
-2 Essa sostituisce l’ordinanza del Governo concernente la vigilanza sulle fondazioni del 27 giugno 1994. 17
+2 Essa sostituisce l’ordinanza del Governo concernente la vigilanza sulle fondazioni del 27 giugno 1994. 20
 
 Note finali
 1
@@ -293,49 +297,64 @@ nuova subordinazione dell'Ufficio di diritto civile del 1° feb. 2005; entra in 
 
 5
 
-CSC 370.500
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4282; entrato in vigore il 1° gen. 2007
 
 6
 
-Testo giusta DG del 7 ott. 2005; entra in vigore il 1° nov. 2005.
+Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge sulla giustizia amministrativa; AGS 2006,
+FUC 2006_5026; entrato in vigore il 1° gen. 2007
 
 7
 
-CSC 543.100
+CSC 370.100
 
 8
 
-RS 831.40
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4282; entrato in vigore il 1° gen. 2007
 
 9
 
-Abrogazione giusta ordinanza sull'adeguamento di atti normativi emanati dal Governo in relazione alla riorganizzazione
-e alla nuova subordinazione dell'Ufficio di diritto civile del 1° feb. 2005; entra in vigore retroattivamente al 1° gen. 2005.
+Testo giusta DG del 17 ott. 2005; entra in vigore il 1° nov. 2005
 
 10
 
-Art. 50 OPP2; RS 831.441.1
+Ora all'art. 21a LICC, CSC 210.100
 
 11
 
-Art. da 53 fino a 56, art. 56a cpv. 1 e 5, nonché art. 57 cpv. 2 e 3 OPP2
+Ora alla Convenzione intercantonale sulla vigilanza sulle fondazioni e LPP della Svizzera orientale del 26 set. 2005,
+CSC 219.160.
 
 12
 
-Abrogazione giusta DG del 17 ott. 2005; entra in vigore il 1° nov. 2005
+Abrogazione giusta ordinanza sull'adeguamento di atti normativi emanati dal Governo in relazione alla
+riorganizzazione e alla nuova subordinazione dell'Ufficio di diritto civile del 1° feb. 2005; entra in vigore
+retroattivamente al 1° gen. 2005.
 
 13
 
-Art. 25 LICC (CSC 210.100)
+Art. 50 OPP2; RS 831.441.1
 
 14
 
-Art. 24 cpv. 3 LICC (CSC 210.100)
+Art. da 53 fino a 56, art. 56a cpv. 1 e 5, nonché art. 57 cpv. 2 e 3 OPP2
+
+15
+
+Abrogazione giusta DG del 17 ott. 2005; entra in vigore il 1° nov. 2005
 
 16
 
-RS 221.411
+Art. 25 LICC (CSC 210.100)
 
 17
+
+Art. 24 cpv. 3 LICC (CSC 210.100)
+
+19
+
+RS 221.411
+
+20
 
 AGS 1994, 3037; AGS 1998, 4165
