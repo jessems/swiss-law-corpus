@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2003-09-01"
-source: "https://www.lexfind.ch/tolv/96195/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/96196/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18982"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Einführungsgesetz
 zum Schweizerischen Zivilgesetzbuch
 vom 24. März 1998
-
+_______________________________________________________________
 Der Grosse Rat des Kantons Wallis
 eingesehen den Artikel 52 des Schlusstitels des Zivilgesetzbuches;
 eingesehen die Artikel 31 und 42, Absätze 1 und 2 der Verfassung des Kantons Wallis;
@@ -63,7 +63,7 @@ Kantonsverfassung vom Grossen Rat aufgehoben oder abgeändert.
 2. Kapitel: Zivile Verwaltungssachen
 1. Zuständigkeit und Verfahren im Allgemeinen
 a) Allgemeine Bestimmungen
-Art. 5
+Art. 55
 Anwendbares Recht
 1
 Unter Vorbehalt der Bestimmungen des Bundesrechts ist das Gesetz über das
@@ -72,14 +72,8 @@ Entscheide der Verwaltungsbehörden anwendbar.
 2
 Unter Vorbehalt des Bundesrechts und der folgenden Bestimmungen kann
 jeder durch eine Verwaltungsbehörde in erster Instanz oder auf Beschwerde
-hin gefällte Entscheid in bezug auf eine Streitigkeit über zivilrechtliche Ansprüche und Verpflichtungen, sofern weder die Verwaltungsgerichtsbeschwerde an die öffentlich-rechtliche Abteilung des Kantonsgerichts noch
-die Beschwerde ans kantonale Versicherungsgericht zulässig ist, weitergezogen werden an:
-a) die zivilrechtliche Abteilung des Kantonsgerichts, wenn für den Streitfall
-die Berufung ans Bundesgericht zulässig ist;
-b) den Bezirksrichter für die übrigen Streitfälle.
-Der Gerichtsstand wird durch Artikel 88 des vorliegenden Gesetzes bestimmt.
-Für die Beschwerde an die zivilrechtliche Abteilung des Kantonsgerichtes und
-an den Bezirksrichter sind die Berufungs bestimmungen der Zivilprozessordnung anwendbar.
+hin gefällte Entscheid in Bezug auf eine Streitigkeit über zivilrechtliche Ansprüche und Verpflichtungen, sofern weder die Verwaltungsgerichtsbeschwerde an die öffenlichrechtliche Abteilung des Kantonsgerichts noch die
+Beschwerde an das kantonale Versicherungsgericht zulässig ist, an die zivilrechtliche Abteilung des Kantonsgerichts weitergezogen werden. Die Beschwerde folgt den Regeln der Berufung. Der Gerichtsstand wird durch Artikel 88 des vorliegenden Gesetzes bestimmt.
 
 b) Besondere Zuständigkeiten
 Art. 6
@@ -977,8 +971,7 @@ Grundsatz
 Die Zuständigkeit und das gerichtliche Verfahren in zivilen Streitigkeiten sind
 unter Vorbehalt des Bundesrechts, im Gesetz über die Gerichtsbehörden und
 in der Zivilprozessordnung geregelt.
-Art. 781
-Ausnahmen: 1. Bezirksrichter
+Art. 781,5 Ausnahmen: 1. Bezirksrichter
 1
 Unabhängig vom Streitwert entscheidet der Bezirksrichter über folgende
 Zivilstreitigkeiten:
@@ -1003,8 +996,7 @@ ZGB);
 11. der Anspruch auf Unterstützung (Art. 328 ff. ZGB);
 
 211.1
-- 21 12.die Absetzung des Willensvollstreckers sowie die Streitigkeiten betreffend
-dessen Rechte und Pflichten (Art. 518 ZGB);
+- 21 12. die Absetzung des Willensvollstreckers sowie die Streitigkeiten betreffend dessen Rechte und Pflichten (Art. 518 ZGB);
 13. die Streitigkeiten betreffend das Bestehen, den Umfang und die Erfüllung
 der Verpflichtung eines Erben, seinen Miterben Auskunft zu erteilen
 (Art. 607 Abs. 3, 610 Abs. 2 ZGB), sofern nur dies bestritten ist;
@@ -1039,7 +1031,7 @@ Natur ist;
 oder Gesellschafter einer Aktiengesellschaft, einer Kommanditaktiengesellschaft, einer Gesellschaft mit beschränkter Haftung oder einer Genossenschaft (Art. 697 Abs. 4, 764 Abs. 2, 819 Abs. 2, 857 Abs. 3 OR);
 
 211.1
-- 22 31.die Ausübung des Einsichtsrechts der Gesellschaftsgläubiger (Art. 697h
+- 22 31. die Ausübung des Einsichtsrechts der Gesellschaftsgläubiger (Art. 697h
 Abs. 2 OR);
 32. die gerichtlichen Entscheide im Bereich der Sonderprüfung der Aktiengesellschaft (Art. 697a Abs. 2, 697b, 697c, 697d Abs. 2, 697e, 697g Abs. 1
 OR);
@@ -1056,8 +1048,8 @@ aufgeführten Fälle handelt;
 c) nach den ordentlichen Regeln, welche das anwendbare Verfahren bestimmen, soweit es sich um die in den Ziffern 1, 2, 14, 16, 17, 19, 27 und 34
 vorgesehenen Fälle handelt.
 3
-Der Bezirksrichter entscheidet in erster Instanz, sofern die Berufung ans
-Bundesgericht offen steht. In den anderen Fällen entscheidet er endgültig.
+Die Urteile können mit Berufung oder Nichtigkeitsklage entsprechend den
+Artikeln 22 und 23 der Zivilprozessordnung angefochten werden.
 Art. 79
 2. Kantonsgericht
 Das Kantonsgericht entscheidet im summarischen Verfahren gemäss Zivilprozessordnung Streitigkeiten betreffend das Gegendarstellungsrecht (Art. 28l
@@ -1237,7 +1229,7 @@ einer Gült (Art. 861 Abs. 2 ZGB);
 972, 977, 981 ff., 1072 ff., 1098, 1143 Ziff. 19, 1152 Abs. 2 OR);
 26. der Annahme der Sicherstellung, wenn bei einem zweiseitigen Vertrag
 der Anspruch der einen Partei gefährdet ist (Art. 83 Abs. 2 OR);
-27. der Hinterlegung, wenn sich der Gläubiger im Verzug befindet, inbegriffen die Bewilligung, die Sache verkaufen zu lassen (Art. 92 Abs. 2, 93
+27. der Hinterlegung, wenn sich der Gläubiger im Verzug befindet, inbegr iffen die Bewilligung, die Sache verkaufen zu lassen (Art. 92 Abs. 2, 93
 Abs. 1 OR);
 28. der Festsetzung einer angemessenen Frist zur nachträglichen Erfüllung
 (Art. 107 Abs. 1 OR);
@@ -1251,7 +1243,7 @@ wenn die durch das Arbeitsgesetz geschaffenen Gerichte nicht bereits
 damit befasst sind;
 32. der Hinterlegung der Kaution des Arbeitnehmers (Art. 330 Abs. 3 OR);
 33. der Festsetzung einer angemessenen Frist für den Unternehmer zur Abhilfe (Art. 366 Abs. 2 OR);
-34. der Bezeichnung von Experten, welche ihre Feststellung betreffend
+34. der Bezeichnung von Exp erten, welche ihre Feststellung betreffend
 Werkmängel schriftlich festzulegen haben (Art. 367 Abs. 2 OR);
 35. der Festsetzung einer Frist zur Herstellung einer neuen Auflage (Art. 383
 Abs. 3 OR);
@@ -1791,7 +1783,7 @@ Die kantonale Hinterlegungsstelle für Mieten ist die Walliser Kantonalbank.
 
 2. Titel : Ergänzendes und organisatorisches kantonales Recht
 1. Kapitel : Bestimmungen des ergänzenden kantonalen Rechts
-a) Allgemeine Besti mmungen
+a) Allgemeine Bestimmungen
 Art. 124 Allgemeiner Teil
 1
 Soweit das vorliegende Gesetz es nicht anders bestimmt, sind die Allgemeinen Grundsätze des Schweizerischen Zivilgesetzbuches und des Obligationenrechts als ergänzendes Walliser Zivilrecht anwendbar.
@@ -2258,7 +2250,7 @@ durch einen Berechtigten angebracht ist. Das Bundesrecht betreffend den Zutritt 
 211.1
 - 49 2
 
-Jeder kann zur vegetationslosen Zeit zu Fuss und entsprechend dem Ortsgebrauch die nicht bearbeiteten Äcker und brachliegenden Felder betreten unter
+Jeder kann zur vegetationslosen Zeit zu Fuss und entsp rechend dem Ortsgebrauch die nicht bearbeiteten Äcker und brachliegenden Felder betreten unter
 der Bedingung, dass für die Kulturen kein Schaden entsteht.
 3
 Das gleiche Recht gilt für Fahrten mit Skiern und Schlitten, sofern genügend
@@ -2506,8 +2498,7 @@ Grundbuchverwalter einen Verteilungs plan aufstellen und bringt denselben
 den Interessenten zur Kenntnis unter gleichzeitiger Mitteilung an dieselben,
 dass, sofern keine Einsprache erfolge, nach Ablauf von 10 Tagen die Verteilung in Gemässheit des Verteilungsplanes stattfinden werde. Die fristgerecht
 eingegangene Einsprache wird unverzüglich dem Bezirksrichter des gleichen
-Gerichtsstandes übermittelt, um m
-i beschleunigten Verfahren beurteilt zu
+Gerichtsstandes übermittelt, um im beschleunigten Verfahren beurteilt zu
 werden.
 7
 Bei Erhalt des angebotenen Preises und nach Erledigung der Einsprachen,
@@ -2991,9 +2982,14 @@ d) das Gesetz vom 17. Januar 1933 betreffend das Eigentum an öffentlichen
 und herrenlosen Gütern;
 e) das Gesetz vom 25. Wintermonat 1889 betreffend Bezeichnung des Appells- und Kassationsgerichtshofes als Gerichtsstelle für die Erkenntnis
 über zivilrechtliche Streitigkeiten wegen Nachahmung patentierter Gegenstände;
-f) das Gesetz vom 19. 11. 1902 betreffend die zuständige Gerichtsstelle in
-zivilrechtlichen Streitigkeiten, welche nach den Bestimmungen von Bundesgesetzen einer einzigen kantonalen Instanz zugewiesen werden;
-g) das Gesetz vom 13. November 1923 betreffend die Zuständigkeit des Kantonsgerichtes in Sachen zivilrechtlicher Streitigkeiten über das Urheberrecht an Werken der Literatur und Kunst;
+f) das Gesetz vom 19. November 1902 betreffend die zuständige
+Gerichtsstelle in zivilrechtlichen Streitigkeiten, welche nach den
+Bestimmungen von Bundesgesetzen einer einzigen kantonalen Instanz
+g) das
+zugewiesen
+Gesetz vom
+werden;
+13. November 1923 betreffend die Zuständigkeit des Kantonsgerichtes in Sachen zivilrechtlicher Streitigkeiten über das Urheberrecht an Werken der Literatur und Kunst;
 h) das Dekret vom 22. Mai 1985 über die Vollziehung des Bundesgesetzes
 vom 16. Dezember 1983 über die Änderung des Schweizerischen Zivilgesetzbuches (Persönlichkeitsschutz);
 i) das Dekret vom 12. November 1993 zu Artikel 6 § 3 der Europäischen
@@ -3049,9 +3045,12 @@ G über den Natur- und Heimatschutz vom 13. November 1998: a.: Art. 167 bis 169;
 GS/VS 2000, 3 1.10.2000
 3
 Änderung vom 12. September 2002: Art. 181
-Abl. Nr. 39/2002 1.3.2003
+GS/VS 2003, 1 1.3.2003
 4
 Änderung vom 6. März 2003: n.: Art. 17a; n.W.:
 Art. 12, 17, 57, 115 bis 118
-Abl. Nr. 15/2003 1.9.2003
+GS/VS 2003, 13 1.9.2003
+5
+Änderung vom 11. Oktober 2006: n.W.: Art. 5, 78
+Abl. Nr. 43/2006 1.1.2007
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
