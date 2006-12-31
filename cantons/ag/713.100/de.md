@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.100"
 title: "Gesetz über Raumplanung, Umweltschutz und Bauwesen"
 lang: "de"
-version: "2002-12-01"
-source: "https://www.lexfind.ch/tolv/1307/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/1308/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/471"
 format: "pdf"
 ---
@@ -2435,7 +2435,7 @@ Verfahrenseinleitung
 
 § 150
 1
-Die nötigen vorbereitenden Handlungen, wie Begehungen, Planaufnahmen, Bodenpoben, Aussteckungen und Vermessungen haben die
+Die nötigen vorbereitenden Handlungen, wie Begehungen, Planaufnahmen, Bodenproben, Aussteckungen und Vermessungen haben die
 Grundeigentümer zu dulden. Sie sind rechtzeitig zu benachrichtigen.
 2
 Auf Begehren der betroffenen Grundeigentümer entscheidet die Schätzungskommission oder ihr Präsident endgültig über die Zulässigkeit der
@@ -2582,8 +2582,8 @@ Die Vollstreckung von Verfügungen richtet sich nach der Gesetzgebung
 1
 Wer Bauten ohne Bewilligung oder unter Verletzung einer solchen Verwaltungserstellt, wer geschützte Naturobjekte und Heimatschutzobjekte ohne strafen
 Bewilligung oder unter Verletzung von Vorschriften beseitigt, wer sonst
-wie diesem Gesetz, den gestützt darauf erlassenen Vorschriften, Verfügungen und Entscheiden zuwiderhandelt, wird mit Busse bis Fr. 50'000.–
-oder Haft bestraft.
+wie diesem Gesetz, den gestützt darauf erlassenen Vorschriften, Verfügungen und Entscheiden zuwiderhandelt, wird mit Busse bis zu
+Fr. 50'000.– bestraft. 2)
 2
 Strafbar ist die vorsätzliche oder fahrlässige Widerhandlung, begangen
 durch Bauherren, Eigentümer, sonstige Berechtigte, Projektverfasser,
@@ -2597,8 +2597,11 @@ haben oder hätten handeln sollen. Können diese nicht ohne unverhältnismässig
 juristische Person oder die Gesellschaft zur Bezahlung der Busse verurteilt.
 5
 Die Verfolgungsverjährung beträgt 5 Jahre.
-
 1) SAR 271.100
+2) Fassung gemäss Ziffer I./13. der Übergangsverordnung über die Umsetzung der
+
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
+November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 331).
 
 51
 
