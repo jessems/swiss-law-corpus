@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "595"
 title: "Gesetz über den Schutz der Kulturdenkmäler"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/52170/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/52172/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9832"
 format: "pdf"
 ---
@@ -56,15 +56,15 @@ Skelette, Überreste von Pflanzen und Tieren, soweit sie mit der menschlichen Ku
 §2
 
 B. Schutzbestimmungen
-
 I. Im allgemeinen
 1. Denkmalverzeichnis
+
 Kulturdenkmäler von erheblichem wissenschaftlichem, künstlerischem, historischem oder
 heimatkundlichem Wert, die besonders schutzwürdig sind, werden in das kantonale Denkmalverzeichnis
 eingetragen. Über die Eintragung entscheidet das Bildungs- und Kulturdepartement 5 auf den Antrag der
+Denkmalkommission und nach Anhörung der Gemeinden, auf deren Gebiet sich das Denkmal befindet. Den
 1
 
-Denkmalkommission und nach Anhörung der Gemeinden, auf deren Gebiet sich das Denkmal befindet. Den
 Gemeinderäten steht das Recht zu, von sich aus beim Bildungs- und Kulturdepartement die Aufnahme von
 Kulturdenkmälern ins Denkmalverzeichnis zu beantragen.
 
@@ -105,9 +105,8 @@ provisorischen Massnahmen wieder aufzuheben seien.
 §4
 
 II. Immobilien
+1. Anmerkung im Grundbuch; Anzeige von Handänderungen; Kennzeichnung
 
-1. Anmerkung im Grundbuch; Anzeige von Handänderungen;
-Kennzeichnung
 Werden Grundstücke oder Bestandteile oder Zubehör von solchen ins Denkmalverzeichnis aufgenommen,
 so ist im Grundbuch eine öffentlich-rechtliche Eigentumsbeschränkung im Sinne von § 5 anzumerken.
 1
@@ -126,8 +125,9 @@ durch eine Tafel oder Inschrift gekennzeichnet werden.
 
 Im Denkmalverzeichnis eingetragene Immobilien dürfen ohne Bewilligung des Bildungs- und
 Kulturdepartementes weder renoviert, verändert, beseitigt, zerstört noch sonstwie in ihrer Wirkung
-beeinträchtigt werden. Sie sind so zu erhalten, dass ihr Bestand dauernd gesichert ist.
 1
+
+beeinträchtigt werden. Sie sind so zu erhalten, dass ihr Bestand dauernd gesichert ist.
 
 Die Organe des Denkmalschutzes sind berechtigt, die vom Bildungs- und Kulturdepartement bewilligten
 Arbeiten zu kontrollieren.
@@ -168,30 +168,29 @@ Beiträge nach Absatz 2 im Schätzungsverfahren nach dem Enteignungsgesetz 7 fes
 
 §7
 
-4. Verteilung der Entschädigungen und Beiträge zwischen Staat
+4. Verteilung der Entschädigungen und Beiträge zwischen Staat und Gemeinden
 
-und Gemeinden
 Entschädigungen und Beiträge nach § 6 werden vom Staat und von der beteiligten Einwohnergemeinde
 nach Massgabe des Interesses am Schutze des Objektes getragen. Zu berücksichtigen ist ferner die
 Finanzkraft der beteiligten Gemeinde. 8
 1
 
+Über die Verteilung der Entschädigungen und Beiträge zwischen Staat und Gemeinden entscheidet der
+Regierungsrat nach Anhören der beteiligten Gemeinden und der Denkmalkommission. 8
 2
 
-Über die Verteilung der Entschädigungen und Beiträge zwischen Staat und Gemeinden entscheidet der
-
-Regierungsrat nach Anhören der beteiligten Gemeinden und der Denkmalkommission. 8
 §8
 
 5. Berücksichtigung bei der Katasterschatzung
 
 Hat eine öffentlich-rechtliche Eigentumsbeschränkung gemäss § 5 eine Wertverminderung des Grundstückes
 zur Folge, so ist diese bei der Festsetzung der Katasterschatzung zu berücksichtigen.
+
 §9
 
 III. Mobilien
-
 1. Besondere Voraussetzungen für den Schutz
+
 Bewegliche Kulturdenkmäler werden, sofern im übrigen die Voraussetzungen von § 2 erfüllt sind, nur dann
 ins kantonale Denkmalverzeichnis eingetragen, wenn ihre Herkunft aus dem Kanton Luzern feststeht oder
 mit grosser Wahrscheinlichkeit anzunehmen ist, oder wenn sie ein einheimischer Künstler geschaffen hat.
@@ -232,24 +231,23 @@ gefährdeten Gegenstände gemäss § 11.
 
 Wird ein durch Eintrag im kantonalen Denkmalverzeichnis geschützter beweglicher Gegenstand veräussert
 (Verkauf, freiwillige Versteigerung, Tausch, Schenkung), so ist der Staat befugt, ihn zum Verkehrswert zu
-erwerben. Ausgenommen ist die Veräusserung an den Ehegatten oder an einen Verwandten oder
-Verschwägerten des Veräusserers, sofern diese im Kanton Luzern Wohnsitz haben. Der Veräusserer hat das
-Bildungs- und Kulturdepartement zu benachrichtigen. Kommt mit dem Veräusserer keine Einigung zustande,
-so wird die vom Staat zu leistende Entschädigung im Schätzungsverfahren nach dem Enteignungsgesetz
-festgesetzt. 9
+erwerben. Ausgenommen ist die Veräusserung an den Ehegatten oder an den eingetragenen Partner, an einen
+Verwandten, an Verschwägerte oder an Geschwister des eingetragenen Partners des Veräusserers, sofern
+diese im Kanton Luzern Wohnsitz haben. Der Veräusserer hat das Bildungs- und Kulturdepartement zu
+benachrichtigen. Kommt mit dem Veräusserer keine Einigung zustande, so wird die vom Staat zu leistende
+Entschädigung im Schätzungsverfahren nach dem Enteignungsgesetz festgesetzt. 9
 1
 
-2
-
-Der Staat kann das in Absatz 1 umschriebene Erwerbsrecht einer Einwohner-, Ortsbürger- 10 , Korporations-
-
-oder Kirchgemeinde abtreten. Er soll einer Gemeinde das Vorrecht dann einräumen, wenn diese am
+Der Staat kann das in Absatz 1 umschriebene Erwerbsrecht einer Einwohner-, Ortsbürger- 10 , Korporationsoder Kirchgemeinde abtreten. Er soll einer Gemeinde das Vorrecht dann einräumen, wenn diese am
 Gegenstand ein besonderes Interesse hat und Gewähr für zweckentsprechende Aufbewahrung und Erhaltung
 bietet. Das Bildungs- und Kulturdepartement beschliesst hierüber auf den Antrag der Denkmalkommission.
+2
+
+3
 
 Machen die berechtigten Gemeinwesen, nachdem sie von der beabsichtigten Veräusserung Kenntnis
+
 erhielten, das Erwerbsrecht innerhalb eines Monates nicht geltend, so fällt es dahin.
-3
 
 4
 
@@ -264,8 +262,8 @@ Bildungs- und Kulturdepartement anzuzeigen.
 § 13
 
 IV. Bodenaltertümer
-
 1. Eigentum der Bodenfunde, Meldepflicht
+
 Für Bodenfunde (Schätze und wissenschaftliche Gegenstände) gelten die Vorschriften der Artikel 723 und
 724 ZGB 11 .
 1
@@ -354,8 +352,8 @@ und aufbewahrt werden.
 § 18
 
 C. Organisation
-
 I. Zuständigkeit
+
 Für den Vollzug dieses Gesetzes sind zuständig:
 a.
 
@@ -381,6 +379,7 @@ der kantonale Denkmalpfleger.
 
 Die Gemeinderäte haben neben den Aufgaben und Befugnissen gemäss den §§ 2, 3, 5 und 13 die Pflicht,
 beim Vollzuge dieses Gesetzes mitzuwirken, indem sie Verhältnisse und Vorgänge, die Massnahmen zum
+
 Schutze von Kulturdenkmälern als notwendig erscheinen lassen, sowie Widerhandlungen gegen dieses
 Gesetz unverzüglich dem Bildungs- und Kulturdepartement zur Kenntnis bringen.
 § 20
@@ -424,8 +423,8 @@ Sachgebiete festgelegt.
 § 22
 
 II. Finanzierung
-
 1. Sachausgaben
+
 Nach Massgabe der vom Grossen Rat bewilligten Mittel unterstützt der Staat die Erhaltung und Pflege von
 Kulturdenkmälern und die Durchführung wissenschaftlicher Ausgrabungen.
 1
@@ -471,3 +470,86 @@ Luzern, 8. März 1960
 Im Namen des Grossen Rates
 Der Präsident: Dr. Hans Studer
 Die Sekretäre: P. Brünisholz, F. Birrer
+
+* G XVI 1
+1 SR 210
+2 Fassung des Ingresses gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1.
+Januar 2002 (G 2001 1).
+3 GR 1958 376
+4 Die Randtitel (Marginalien) wurden aus drucktechnischen Gründen als Sachüberschriften gesetzt.
+5 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 2–5, 10–
+13 und 16–21 die Bezeichnung «Justiz-, Gemeinde- und Kulturdepartement» durch «Bildungs- und Kulturdepartement» ersetzt.
+6 Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
+7 SRL Nr. 730
+8 Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40), wurde beim Absatz 1 ein zweiter Satz eingefügt, und
+Absatz 2 wurde neu gefasst.
+9 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+10 Gemäss Gemeindegesetz vom 9. Oktober 1962 (SRL Nr. 150) ist der Ausdruck «Ortsbürgergemeinde» überholt; neue Bezeichnung:
+«Bürgergemeinde».
+11 SR 210
+12 SR 210
+13 SRL Nr. 200
+14 Dieser Hinweis bezieht sich auf § 100 des EGZGB vom 21. März 1911, der am 20. November 2000 mit der Totalrevision des EGZGB
+auf den 1. Januar 2002 ersatzlos aufgehoben worden ist (vgl. GR 2000 1179).
+15 Aufgehoben durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
+16 Dieses Gesetz wurde am 12. März 1960 im Kantonsblatt veröffentlicht (K 1960 236). Die Referendumsfrist lief am 21. April 1960
+unbenützt ab (K 1960 430).
+
+Tabelle der Änderungen des Gesetzes über den Schutz der Kulturdenkmäler vom 8. März 1960 (G
+XVI 1)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Band/Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+VRG
+
+3. 7. 72
+
+K 1972 1115
+
+2.
+3.
+
+EGZGB
+Änderung
+
+20. 11. 00
+11. 9. 06
+
+K 2000 2916
+K 2006 2196
+
+G XVIII 193,
+Anhang
+G 2001 1
+G 2006 316
+
+§ 24
+§§ 6, 7, 11
+Ingress
+§ 11
+
+aufgehoben
+geändert
+geändert
+geändert
+
+1
