@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/466_466_466"
 title: "Verordnung vom 29. Januar 1997 über die Präferenz-Zollansätze zugunsten der Entwicklungsländer (Zollpräferenzenverordnung)"
 lang: "de"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20060401-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zugunsten der Entwicklungsländer
 632.911
 
 (Zollpräferenzenverordnung)
-vom 29. Januar 1997 (Stand am 21. März 2006)
+vom 29. Januar 1997 (Stand am 27. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 142 Absatz 2 des Zollgesetzes vom 1. Oktober 19251
@@ -115,7 +115,7 @@ zu Speisezwecken in Einzelverkaufspackungen bis 5 Liter.8
 
 2 Wenn die Marktverhältnisse es erfordern, kann das Eidgenössische Volkswirt-
 
-schaftsdepartement nach Anhören des Eidgenössischen Finanzdepartementes die
+schaftsdepartement nach Anhören des Eidgenössischen Finanzdepartements die
 Kontingente für Waren der Zolltarifnummern 1201, 1202, 1203 und 1206 bzw.
 ex 1507, ex 1508, ex 1512 und ex 1513 ändern; die Kontingente dürfen insgesamt
 5000 Tonnen nicht überschreiten.
@@ -265,23 +265,30 @@ Anhang 121
 (Art. 1)
 
 Liste der Präferenzen für Waren aus Entwicklungsländern
-Tarif-Nr.22
+Tarif-Nr.
 
-0101. 1011
+0101.
+
+0102.
+0103.
+0104.
+
+Präferenz-Zollansatz
+
+1011
 1021
 9011/9021
 9091
 9095
-0102. 1010
+1010
 9011
 9091
-0103. 1010
+1010
 9110/9120
 9210/9220
-0104. 1010/1020
+1010/1020
 2010/2020
 
-Präferenz-Zollansatz
 anwendbar
 
 Normalansatz minus
@@ -291,7 +298,7 @@ Fr./Stück
 Fr./Stück
 
 frei
-LDC23: frei
+LDC22: frei
 LDC: frei
 frei
 LDC: frei
@@ -300,16 +307,26 @@ LDC: frei
 
 Fr./100 kg brutto
 
-0105. 9200/9300
+0105.
+0106.
+0201.
+0202.
+0203.
+
+21
+
+22
+
+9400
 9900
-0106. 3910
-0201. 1011, 1091
+3910
+1011, 1091
 2011, 2091
 3011, 3091
-0202. 1011, 1091
+1011, 1091
 2011, 2091
 3011, 3091
-0203. 1110
+1110
 1191
 1210
 1291
@@ -321,11 +338,6 @@ Fr./100 kg brutto
 2291
 2910
 2981
-
-21
-
-22
-23
 
 10.00
 10.00
@@ -361,8 +373,8 @@ frei
 Fassung gemäss Ziff. II Abs. 1 der V vom 22. Dez. 2004 (AS 2005 581). Bereinigt
 gemäss Anhang Ziff. 4 der V vom 1. März 2006 über die Änderung der Anhänge zum
 Zolltarifgesetz und weiterer Erlasse im Zusammenhang mit dem Wegfall der
-Denaturierung von Brotgetreide, in Kraft seit 1. April 2006 (AS 2006 867).
-SR 632.10 Anhang
+Denaturierung von Brotgetreide (AS 2006 867) sowie Anhang 4 Ziff. II 9 der V vom
+28. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2995).
 LDC = Least Developed Countries (in der Entwicklung am wenigsten fortgeschrittene
 Länder)
 
@@ -377,13 +389,27 @@ Zollbehandlung zugunsten der Entwicklungsländer
 Präferenz-Zollansatz
 anwendbar
 
-0204. 1010, 2110
+0204.
+
+0205.
+0206.
+
+0207.
+
+0208.
+
+0209.
+0210.
+
+6
+
+1010, 2110
 2210, 2310
 3010, 4110
 4210, 4310
 5010
-0205. 0010
-0206. 1011, 1021
+0010
+1011, 1021
 1091
 2110, 2210
 2910
@@ -395,7 +421,7 @@ anwendbar
 4991
 8010
 9010
-0207. 1110
+1110
 1210
 1311, 1321
 1481, 1491
@@ -409,12 +435,12 @@ anwendbar
 3511, 3591
 3610
 3691
-0208. 1000/2000
+1000
 3000/5000
 9010
-9080
-0209. 0011, 0020
-0210. 1110
+9090
+0011, 0020
+1110
 1191
 1210
 1291
@@ -427,10 +453,6 @@ anwendbar
 9951, 9961
 9971, 9981
 9990
-0301. 1000
-9200/9910
-
-6
 
 frei
 frei
@@ -450,8 +472,6 @@ LDC: frei
 LDC: frei
 
 LDC: frei
-frei
-frei
 
 Normalansatz minus
 
@@ -470,16 +490,16 @@ Normalansatz minus
 30.00
 9.00
 10.00
-LDC: 30.00 / andere: 6.00
-LDC: 30.00 / andere: 15.00
+LDC: 30.00/andere: 6.00
+LDC: 30.00/andere: 15.00
 LDC: 30.00
-LDC: 30.00 / andere: 15.00
-LDC: 30.00 / andere: 6.00
+LDC: 30.00/andere: 15.00
+LDC: 30.00/andere: 6.00
 LDC: 30.00
-LDC: 30.00 / andere: 15.00
+LDC: 30.00/andere: 15.00
 30.00
-LDC: 30.00 / andere: 6.00
-LDC: 30.00 / andere: 15.00
+LDC: 30.00/andere: 6.00
+LDC: 30.00/andere: 15.00
 andere: 22.50
 LDC: 30.00
 30.00
@@ -502,51 +522,73 @@ Tarif-Nr.
 Präferenz-Zollansatz
 anwendbar
 
-0302. 1900, 6600
+0301.
+0302.
+0303.
+0304.
+0305.
+0402.
+0403.
+
+0405.
+0406.
+
+0407.
+0408.
+0409.
+0504.
+0507.
+0508.
+0511.
+0601.
+0602.
+
+23
+24
+25
+26
+27
+
+1000
+9200/9910
+1900, 6600
 6910, 7000
-0303. 2900, 7600
+2900, 7600
 7910, 8000
-0304. 1020
-2010/2020
-0305. 2000
+1920
+2910/2920
+2000
 3010, 4910
 5910, 6910
-0402. 2111
+2111
 9110
-0403. 1010/1020
+1010/1020
 9031, 9041
 9049, 9061
 9072/9079
-0405. 2011, 2091
-0406. 1010
+2011, 2091
+1010
 1020
 1090
 2010/2090
 3090
-0407. 0010
-0408. 1110, 1910
+0010
+1110, 1910
 9110
 9910
-0409. 0000
-0503. 0020/0090
-0504. 0039
-0507. 1000
-0508. 0091
-0511. 1010
-0601. 1010
+0000
+0039
+1000
+0091
+1010
+1010
 1090/2099
-0602. 1000
+1000
 2011/4010
 4091/4099
 9011/9019
 9091
 9099
-
-24
-25
-26
-27
-28
 
 Normalansatz minus
 
@@ -556,12 +598,14 @@ frei
 frei
 frei
 frei
+frei
+frei
+23
 24
-25
 
 25.00
 5.00
-frei + bT26
+frei + bT25
 frei + bT
 frei + bT
 frei + bT
@@ -581,9 +625,8 @@ andere: 3.00
 andere: 16.00
 andere: 8.00
 
-27
+26
 
-frei
 frei
 frei
 10.00
@@ -594,7 +637,7 @@ frei
 LDC: frei
 LDC: frei
 LDC: frei
-LDC: frei / andere:28
+LDC: frei/andere:27
 LDC: frei
 
 andere: 17.00
@@ -619,16 +662,34 @@ Zollbehandlung zugunsten der Entwicklungsländer
 Präferenz-Zollansatz
 anwendbar
 
-0603. 1031, 1041
-1051/1059
-1071
-1091/1099
+0603.
+
+0604.
+0701.
+0702.
+
+0703.
+
+0704.
+
+0705.
+
+8
+
+1110, 1210
+1310
+1330
+1410
+1430
+1911/1919
+1930
+1931/1939
 9090
-0604. 1090, 9119
+1090, 9119
 9990
-0701. 1010
+1010
 9010
-0702. 0010
+0010
 0011
 0020
 0021
@@ -636,7 +697,7 @@ anwendbar
 0031
 0090
 0091
-0703. 1011/1013
+1011/1013
 1020/1021
 1030/1031
 1040/1041
@@ -647,7 +708,7 @@ anwendbar
 9010/9011
 9020/9021
 9090
-0704. 1010/1011
+1010/1011
 1020/1021
 1090/1091
 2010/2011
@@ -661,22 +722,20 @@ anwendbar
 9070/9071
 9080/9081
 9090
-0705. 1111/1118
+1111/1118
 1120/1121
 1191/1198
 1910/1911
 1920/1921
 1930/1931
 1940/1941
-1950/1951
-1990/1991
-2110/2111
-2910/2911
-
-8
 
 frei
-LDC: frei / andere: 20.00
+LDC: frei/ andere: 20.00
+LDC: frei
+LDC: frei/ andere: 20.00
+LDC: frei
+LDC: frei/andere: 20.00
 LDC: frei
 LDC: frei
 frei
@@ -700,34 +759,30 @@ frei
 frei
 frei
 frei
-LDC: frei / andere: 5.00
-LDC: frei / andere: 5.00
+LDC: frei/andere: 5.00
+LDC: frei/andere: 5.00
 LDC: frei
 frei
 frei
 frei
-LDC: frei / andere: 5.00
+LDC: frei/andere: 5.00
 frei
 frei
 frei
 frei
 frei
-LDC: frei / andere: 5.00
-LDC: frei / andere: 5.00
-LDC: frei / andere: 5.00
-LDC: frei / andere: 5.00
-LDC: frei / andere: 5.00
-LDC: frei / andere: 3.50
-LDC: frei / andere: 3.50
-LDC: frei / andere: 5.00
-LDC: frei / andere: 5.00
-LDC: frei / andere: 5.00
-LDC: frei / andere: 5.00
-LDC: frei / andere: 5.00
-LDC: frei / andere: 5.00
-LDC: frei / andere: 5.00
-LDC: frei / andere: 3.50
-LDC: frei
+LDC: frei/andere: 5.00
+LDC: frei/andere: 5.00
+LDC: frei/andere: 5.00
+LDC: frei/andere: 5.00
+LDC: frei/andere: 5.00
+LDC: frei/andere: 3.50
+LDC: frei/andere: 3.50
+LDC: frei/andere: 5.00
+LDC: frei/andere: 5.00
+LDC: frei/andere: 5.00
+LDC: frei/andere: 5.00
+LDC: frei/andere: 5.00
 
 Normalansatz minus
 
@@ -744,6 +799,17 @@ Tarif-Nr.
 Präferenz-Zollansatz
 anwendbar
 
+0706.
+
+0707.
+0708.
+
+0709.
+
+1950/1951
+1990/1991
+2110/2111
+2910/2911
 2920/2921
 2930/2931
 2940/2941
@@ -751,7 +817,7 @@ anwendbar
 2960/2961
 2970/2971
 2990
-0706. 1010/1011
+1010/1011
 1020/1021
 1030/1031
 9011/9018
@@ -761,9 +827,9 @@ anwendbar
 9050/9051
 9060/9061
 9090
-0707. 0010/0011
+0010/0011
 0020/0021
-0708. 1010
+1010
 1011
 1020
 1021
@@ -775,8 +841,6 @@ anwendbar
 9080
 9081
 9090
-0709. 1010
-1011
 2090
 3010
 3011
@@ -795,8 +859,11 @@ anwendbar
 9050/9051
 9060/9061
 9070/9071
-9080, 9099
+9080
 
+LDC: frei/andere: 5.00
+LDC: frei/andere: 5.00
+LDC: frei/andere: 3.50
 LDC: frei
 LDC: frei
 LDC: frei
@@ -804,47 +871,46 @@ LDC: frei
 LDC: frei
 LDC: frei
 LDC: frei
-LDC: frei / andere: 2.00
-LDC: frei / andere: 2.00
-LDC: frei / andere: 2.00
-LDC: frei / andere: 2.00
-LDC: frei / andere: 3.50
-LDC: frei / andere: 5.00
-LDC: frei / andere: 5.00
-LDC: frei / andere: 5.00
-LDC: frei / andere: 5.00
-LDC: frei / andere: 5.00
-LDC: frei / andere: 5.00
-LDC: frei / andere: 5.00
+LDC: frei
+LDC: frei/andere: 2.00
+LDC: frei/andere: 2.00
+LDC: frei/andere: 2.00
+LDC: frei/andere: 2.00
+LDC: frei/andere: 3.50
+LDC: frei/andere: 5.00
+LDC: frei/andere: 5.00
+LDC: frei/andere: 5.00
+LDC: frei/andere: 5.00
+LDC: frei/andere: 5.00
+LDC: frei/andere: 5.00
+LDC: frei/andere: 5.00
 frei
-LDC: frei / andere: 5.00
+LDC: frei/andere: 5.00
 frei
-LDC: frei / andere: 5.00
-frei
-frei
-frei
-frei
-frei
-LDC: frei / andere: 5.00
+LDC: frei/andere: 5.00
 frei
 frei
-LDC: frei / andere: 5.00
-LDC: frei
 frei
-LDC: frei / andere: 5.00
-LDC: frei / andere: 5.00
-LDC: frei / andere: 5.00
-LDC: frei / andere: 5.00
-LDC: frei
+frei
+frei
+LDC: frei/andere: 5.00
 frei
 LDC: frei
-LDC: frei / andere: 5.00
+frei
+LDC: frei/andere: 5.00
+LDC: frei/andere: 5.00
+LDC: frei/andere: 5.00
+LDC: frei/andere: 5.00
+LDC: frei
+frei
+LDC: frei
+LDC: frei/andere: 5.00
 LDC: frei
 LDC: frei
 LDC: frei
 LDC: frei
-LDC: frei / andere: 5.00
-LDC: frei / andere: 5.00
+LDC: frei/andere: 5.00
+LDC: frei/andere: 5.00
 LDC: frei
 LDC: frei
 LDC: frei
@@ -870,7 +936,25 @@ Zollbehandlung zugunsten der Entwicklungsländer
 Präferenz-Zollansatz
 anwendbar
 
-0710. 1010, 2110
+0710.
+
+0711.
+0712.
+0713.
+
+0714.
+0801.
+0802.
+
+28
+29
+
+10
+
+9083
+9084
+9099
+1010, 2110
 2210/2291
 2900/3011
 3090
@@ -878,12 +962,12 @@ anwendbar
 8011, 8090
 9011, 9021
 9090
-0711. 2000
+2000
 4000/9090
-0712. 2000
+2000
 9021
 9081/9089
-0713. 1011/1013
+1011/1013
 1019
 1091/1092
 1099
@@ -906,24 +990,18 @@ anwendbar
 5099
 9091/9092
 9099
-0714. 1010/9090
-0801. 1100/1900
-0802. 2110/2120
+1010/9090
+1100/1900
+2110/2120
 2190
 2210/2220
 2290
 3190, 3290
-9010/9090
-0803. 0000
-0804. 1000
-2020/5000
-29
-30
+6000/9090
 
-10
-
-Normalansatz minus
-
+frei
+LDC: frei/andere: 5.00
+LDC: frei
 LDC: frei
 LDC: frei
 LDC: frei
@@ -934,10 +1012,15 @@ LDC: frei
 LDC: frei
 LDC: frei
 LDC: frei
-29
+
+Normalansatz minus
+
+andere: 5.00
+
+28
 
 LDC: frei
-LDC: frei / andere:30
+LDC: frei/andere:29
 frei
 frei
 frei
@@ -971,14 +1054,11 @@ LDC: frei
 LDC: frei
 frei
 frei
-LDC: frei
-frei
-frei
 
 LDC: 12.00
 LDC: 12.00
 
-0712.2000: aus China = Normalansatz minus 50%; aus den übrigen Entwicklungsländern = frei
+0712.2000: aus China = Normalansatz minus 50 %; aus den übrigen Entwicklungsländern = frei
 ex 0712.9081/9089: Knoblauch und Tomaten, unvermischt: aus China = Normalansatz
 minus 50 %; aus den übrigen Entwicklungsländern = frei
 
@@ -988,39 +1068,67 @@ Zollpräferenzenverordnung
 
 Tarif-Nr.
 
-0805. 1000/2000
+Präferenz-Zollansatz
+anwendbar
+
+0803.
+0804.
+0805.
+0806.
+0807.
+0808.
+
+0809.
+
+0810.
+
+0811.
+
+0812.
+0813.
+
+30
+31
+32
+33
+34
+
+0000
+1000
+2020/5000
+1000/2000
 4000, 9000
-0806. 1011/1012
+1011/1012
 1021
-0807. 1100/1900
-0808. 1011
+1100/1900
+1011
 1021/1022
 1031/1032
 2011
 2021/2022
 2031/2032
-0809. 1011/1018
+1011/1018
 1091/1098
 2010/2011
 3010/3020
 4012/4013
 4015/4093
 4095
-0810. 1010/1011
+1010/1011
 2010/2011
 2020/2021
 2030/3011
 3020
-5000/9099
-0811. 1000
+5000/9092, 9096/9099
+1000
 2010
 2090
 9010
 9029/9090
-0812. 1000
+1000
 9010
 9080
-0813. 1000
+1000
 3000/4011
 4020
 4081
@@ -1029,76 +1137,64 @@ Tarif-Nr.
 5012
 5019
 5021
-5029
-5089, 5099
 
-31
-32
-33
-34
-35
-
-Präferenz-Zollansatz
-anwendbar
+LDC: frei
+frei
+frei
+LDC: frei
+frei
+LDC: frei
+LDC: frei
+frei
+frei
+frei
+LDC: frei/andere: 2.50
+frei
+frei
+LDC: frei/andere: 2.50
+frei
+frei
+frei
+LDC: frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+LDC: frei
+LDC: frei
+LDC: frei
+frei
+frei
+LDC: frei
+frei
+LDC: frei
+LDC: frei
+LDC: frei
+LDC: frei
+LDC: frei
+LDC: frei
 
 Normalansatz minus
 
-LDC: frei
-frei
-LDC: frei
-LDC: frei
-frei
-frei
-frei
-LDC: frei / andere: 2.50
-frei
-frei
-LDC: frei / andere: 2.50
-frei
-frei
-frei
-LDC: frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-LDC: frei
-LDC: frei
-LDC: frei
-frei
-frei
-LDC: frei
-frei
-LDC: frei
-LDC: frei
-LDC: frei
-LDC: frei
-
 andere: 5.00
-
-LDC: frei
-LDC: frei
-LDC: frei
-LDC: frei
 
 andere: 22.50
 andere: 8.00
 andere: 22.50
 
-andere: 31
+andere:30
 andere: 50 %
-LDC: 12.00 / andere:32
-LDC: 40.00 / andere:33
+LDC: 12.00/andere:31
+LDC: 40.00/andere:32
 andere:
-LDC: 6.00 / andere:34
+LDC: 6.00/andere:33
 andere:
-LDC: 12.00 / andere:35
-andere:
+LDC: 12.00/andere:34
 
 0812.9080 Erdbeeren = Normal-Ansatz minus Fr. 2.00; andere = Normal-Ansatz minus
 Fr. 5.00
@@ -1113,38 +1209,64 @@ ex 0813.5021/5029: tropische Früchte = Normalansatz minus Fr. 2.00
 
 Tarif-Nr.
 
+0901.
+0904.
+0906.
+0908.
+0909.
+1001.
+1006.
+
+1007.
+1102.
+1103.
+1104.
+1105.
+1106.
+1107.
+1108.
+
+1201.
+1202.
+1203.
+1204.
+35
+
+12
+
 Zollbehandlung zugunsten der Entwicklungsländer
 
 Präferenz-Zollansatz
-anwendbar
 
-0901. 1200/2200
+5029
+5089, 5099
+1200/2200
 9020
-0904. 1200, 2090
-0906. 2000
-0908. 1090, 2090
+1200, 2090
+2000
+1090, 2090
 3090
-0909. 1000/
+1000/
 0910.9900
-1001. 1080
-1006. 1010/1020
+1080
+1010/1020
 2010/2020
 3010/3020
 3090
 4010
 4020
 4090
-1007. 0090
-1102. 3090
-1103. 1931/1932
-1104. 3099
-1105. 1011
+0090
+9059
+1931/1932
+3099
+1011
 2011
-1106. 1090
+1090
 2010
 3010
-1107. 1019, 2019
-1108. 1110/1120
+1019, 2019
+1110/1120
 1190
 1210/1220
 1290
@@ -1158,23 +1280,26 @@ anwendbar
 1999
 2010/2020
 2090
-1201. 0099
-1202. 1099, 2099
-1203. 0090
-1204. 0099
-1205. 1031/1039
-36
+0099
+1099, 2099
+0090
+0099
 
-12
+anwendbar
 
 Normalansatz minus
 
+LDC: frei
+LDC: frei
 46.75
 15.40
 frei
 frei
 frei
 frei
+
+andere:
+
 frei
 frei
 
@@ -1197,7 +1322,7 @@ frei
 
 1.00
 
-36
+35
 
 frei
 frei
@@ -1211,15 +1336,14 @@ frei
 frei
 frei
 frei
-frei
 
-LDC: 10.00 / andere: 5.00
-LDC: 10.00 / andere: 5.00
-LDC: 6.00 / andere: 3.00
-LDC: 10.00 / andere: 6.00
-LDC: 6.00 / andere: 3.00
-LDC: 10.00 / andere: 5.00
-LDC: 10.00 / andere: 5.00
+LDC: 10.00/andere: 5.00
+LDC: 10.00/andere: 5.00
+LDC: 6.00/andere: 3.00
+LDC: 10.00/andere: 6.00
+LDC: 6.00/andere: 3.00
+LDC: 10.00/andere: 5.00
+LDC: 10.00/andere: 5.00
 
 ex 1106.3010: Bananenmehl = Normalansatz minus Fr. 4.50
 
@@ -1232,49 +1356,68 @@ Tarif-Nr.
 Präferenz-Zollansatz
 anwendbar
 
+1205.
+
+1206.
+1207.
+
+1208.
+1209.
+1212.
+1404.
+1501.
+1502.
+1504.
+1505.
+1506.
+1508.
+1509.
+1510.
+36
+
+37
+
+1031/1039
 1061/1069
 9031/9039
 9061/9069
-1206. 0031/0039
+0031/0039
 0061/0069
-1207. 1091/1099
 2091/2099
-3091/3099
 4091/4099
 5091/5099
-6091/6099
 9118/9119
 9927/9929
+9937/9939
+9947/9949
+9957/9959
 9998/9999
-1208. 1090
+1090
 9010
 9090
-1209. 1010
+1010
 2970
 9911/9919
-1212. 2010
-1404. 2090
-1501. 0018/0019
+2010
+2090
+0018/0019
 0028/0029
-1502. 0091/0099
-1504. 1098/1099
+0091/0099
+1098/1099
 2091/2099
 3091/3099
-1505. 0011
+0011
 0091
 0099
-1506. 0091/0099
-1508. 1090
+0091/0099
+1090
 9018/9019
 9098/9099
-1509. 1091/1099
+1091/1099
 9091/9099
-1510. 0091/0099
-1511. 1090
-37
+0091/0099
 
-38
-
+frei
 frei
 frei
 frei
@@ -1301,21 +1444,21 @@ LDC: 0.50
 0.50
 
 frei
-37
+36
 
 frei
 
 1.00
 10.00
 
-38
+37
 
 ex 1501.0018/0019, 0028/0029; ex 1502.0091/0099; ex 1504.1098/1099; 2091/2099,
 3091/3099; ex 1508.1090, 9018/9019, 9098/9099; ex 1509.1091/1099, 9091/9099;
 ex 1510.0091/0099; ex 1511.1090, 9018/9019, 9098/9099; ex 1512.1190, 1918/1919,
 1998/1999, 2190, 2991/2999; ex 1513.1190, 1918/1919, 1998/1999, 2190, 2918/2919,
 2998/2999; ex 1514.1190, 1991, 1999, 9190, 9991, 9999; ex 1515.2190, 2991/2999,
-3091/3099, 4091/4099, 5019, 5091/5099, 9013/9019, 9028/9029, 9098/9099;
+3091/3099, , 5019, 5091/5099, 9013/9019, 9028/9029, 9038/9039, 9098/9099;
 ex 1516.1091/1099, 2092/2098; ex 1518.0019: zu technischen Zwecken = frei
 ex 1506.0091/0099: Klauenöl, Knochenfett und Knochenöl, zu technischen Zwecken =
 frei
@@ -1331,61 +1474,81 @@ Zollbehandlung zugunsten der Entwicklungsländer
 Präferenz-Zollansatz
 anwendbar
 
+1511.
+1512.
+
+1513.
+
+1514.
+1515.
+
+1516.
+1517.
+
+1518.
+
+1520.
+1521.
+1601.
+1602.
+
+14
+
+1090
 9018/9019
 9098/9099
-1512. 1190
+1190
 1918/1919
 1998/1999
 2190
 2991/2999
-1513. 1190
+1190
 1918/1919
 1998/1999
 2190
 2918/2919
 2998/2999
-1514. 1190, 1991
+1190, 1991
 1999, 9190
 9991, 9999
-1515. 2190
+2190
 2991/2999
 3091/3099
-4091/4099
 5019
 5091/5099
 9013/9019
 9028/9029
+9038/9039
 9098/9099
-1516. 1091/1099
+1091/1099
 2092/2098
-1517. 1062, 1067
+1062, 1067
 1072, 1077
 1082, 1087
 1092, 1097
 9062, 9067
-1518. 0011
+0011
 0019
 0081
 0089/0092
 0093
 0097
-1520. 0000
-1521. 9020
-1601. 0011
+0000
+9020
+0011
 0021, 0031
 0049
-1602. 1010
+1010
 2010
 2071
 2089
 3110, 3210
 3910
 4111
-4191, 4210
-
-14
 
 Normalansatz minus
+
+37
 
 frei + bT
 frei + bT
@@ -1405,14 +1568,13 @@ LDC: frei
 40.00
 
 LDC: 60.00
-LDC: 75.00 / andere: 15.00
+LDC: 75.00/andere: 15.00
 andere: 15.00
-LDC: 85.00 / andere:42.50
+LDC: 85.00/andere:42.50
 LDC: 120.00
-LDC: 50.00 / andere: 25.00
-LDC: 50.00 / andere: 25.00
-LDC: 65.00 / andere: 52.00
-LDC: 50.00
+LDC: 50.00/andere: 25.00
+LDC: 50.00/andere: 25.00
+LDC: 65.00/andere: 52.00
 
 632.911
 
@@ -1423,17 +1585,39 @@ Tarif-Nr.
 Präferenz-Zollansatz
 anwendbar
 
+1604.
+
+1701.
+1702.
+
+1703.
+1704.
+1704.
+1802.
+1802.
+1806.
+1901.
+1902.
+1903.
+1904.
+1905.
+
+2001.
+
+38
+
+4191, 4210
 4910
 5011
 5091, 9011
 9089
-1604. 1290, 1390
+1290, 1390
 1490, 1590
 1690, 1999
 2090
-1701. 1100/1200
+1100/1200
 9999
-1702. 1100/2010
+1100/2010
 3029/3032
 3038/3048
 4019/4029
@@ -1443,34 +1627,30 @@ anwendbar
 9019
 9022/9028
 9031/9038
-1703. 1010/9010
+1010/9010
 9099
-1704. 1010/9031
+1010/9031
 9032
-1704. 9041/9093
-1802. 0010
-1802. 0090/
+9041/9093
+0010
+0090/
 1805.0000
-1806. 1010/9069
-1901. 1011/9096
+1010/9069
+1011/9096
 9099
-1902. 1110/4090
-1903. 0000
-1904. 1010/9010
+1110/4090
+0000
+1010/9010
 9020
 9090
-1905. 1010/4029
+1010/4029
 9025/9039
 9040
 9071/9089
-2001. 9011
+9011
 9019
 9020
 9031, 9091
-9092
-9098
-39
-40
 
 LDC: frei
 frei
@@ -1481,12 +1661,13 @@ frei
 Normalansatz minus
 
 LDC: 50.00
+LDC: 50.00
 LDC: 40.00
 LDC: 50.00
 
 22.00
 
-39
+38
 
 LDC: frei
 LDC: frei
@@ -1521,11 +1702,8 @@ frei
 LDC: frei
 frei + bT
 LDC: frei
-LDC: frei
-LDC: frei / andere:40
 
 ex 1701.9999: Kristallzucker, unbearbeitet = Normalansatz minus Fr. 22.00
-ex 2001.9098: Kapern, in Behältnissen von nicht mehr als 5 kg = frei
 
 15
 
@@ -1538,11 +1716,32 @@ Zollbehandlung zugunsten der Entwicklungsländer
 Präferenz-Zollansatz
 anwendbar
 
-2002. 1010/1020
+2002.
+2003.
+2004.
+
+2005.
+
+2006.
+2007.
+
+2008.
+
+39
+40
+
+41
+42
+
+16
+
+9092
+9098
+1010/1020
 9010
 9029
-2003. 1000, 9000
-2004. 1012
+1000, 9000
+1012
 1013
 1014, 1092
 1093
@@ -1555,41 +1754,34 @@ anwendbar
 9043
 9049/9051
 9069
-2005. 1000
+1000
 2021/2022
 2092/2093
 5110/5190
 6010
 6090
-9010/9021
-9040/9051
-2006. 0010
+9110/9921
+9941/9951
+0010
 0020
 0080
-2007. 1000
+1000
 9110/9120
 9911
 9919
 9921
 9929
-2008. 1190/1910
+1190/1910
 1990
 2000
 3010
 3090/8000
 9100/9211
 9299
-9911
-9919
-41
-
-42
-43
-44
-
-16
 
 LDC: frei
+LDC: frei/andere:39
+LDC: frei
 LDC: frei
 LDC: frei
 frei + bT
@@ -1614,13 +1806,13 @@ LDC: frei
 LDC: frei
 frei
 LDC: frei
-LDC: frei / andere:42
-LDC: frei / andere:43
+LDC: frei/andere:41
+LDC: frei/andere:42
 LDC: frei
 frei
 LDC: frei
 frei
-LDC: frei / andere:
+LDC: frei/andere:
 frei
 LDC: frei
 frei
@@ -1628,26 +1820,24 @@ LDC: frei
 LDC: frei
 frei
 LDC: frei
-frei
-LDC: frei / andere:44
 
 Normalansatz minus
 
-41
+40
 
 30 %
 
-andere: 30%
+andere: 30 %
 
 andere: 7.50
 andere: 12.50
 
+ex 2001.9098: Kapern, in Behältnissen von nicht mehr als 5 kg = frei
 ex 2002.9010: Tomatenpulpe, Tomatenpüree und Tomatenkonzentrat, in luftdicht
 verschlossenen Behältnissen, mit einem Gehalt an Trockensubstanz von 25 Gewichtsprozent oder mehr, aus Tomaten und Wasser bestehend, auch mit Salz oder anderen
 Konservierungs- oder Würzzusätzen; Tomatenpulpe, Tomatenpüree und Tomatenkonzentrat, in nicht luftdicht verschlossenen Behältnissen = Normalansatz minus 30 %
 ex 2006.0080; ex 2007.9929: Ananas = frei
 ex 2007.1000: Ananas und tropische Früchte = frei
-ex 2008.9919: Bananen = frei
 
 632.911
 
@@ -1658,12 +1848,25 @@ Tarif-Nr.
 Präferenz-Zollansatz
 anwendbar
 
+2009.
+
+2101.
+
+2102.
+
+43
+44
+45
+46
+
+9911
+9919
 9991
 9996
 9997
 9998
 9999
-2009. 1110/1940
+1110/1940
 2110
 2120, 2920
 3119
@@ -1690,7 +1893,7 @@ anwendbar
 9071, 9081
 9098
 9099
-2101. 1100
+1100
 1211
 1219
 1291
@@ -1699,17 +1902,13 @@ anwendbar
 2019
 2091
 2099/3000
-2102. 1091
+1091
 1099
 2011
 2019
-2021
-2029/3000
 
-45
-46
-47
-
+frei
+LDC: frei/andere:43
 LDC: frei
 frei
 LDC: frei
@@ -1718,39 +1917,38 @@ LDC: frei
 LDC: frei
 LDC: frei
 LDC: frei
-LDC: frei / andere:45
+LDC: frei/andere:44
 LDC: frei
-LDC: frei / andere:
-LDC: frei
-frei
-LDC: frei
-LDC: frei
-LDC: frei / andere: 50.00
-LDC: frei
-LDC: frei
-LDC: frei
+LDC: frei/andere:
 LDC: frei
 frei
-LDC: frei / andere:46
-frei
-LDC: frei / andere:
+LDC: frei
+LDC: frei
+LDC: frei/andere: 50.00
+LDC: frei
 LDC: frei
 LDC: frei
 LDC: frei
 frei
-LDC: frei / andere:47
+LDC: frei/andere:45
+frei
+LDC: frei/andere:
+LDC: frei
+LDC: frei
 LDC: frei
 frei
-LDC: frei / andere:
-LDC: frei / andere: 127.50
+LDC: frei/andere:46
+LDC: frei
+frei
+LDC: frei/andere:
+LDC: frei/andere: 127.50
 frei + bT
-LDC: frei / andere 127.50
-frei + bT
-frei
+LDC: frei/andere 127.50
 frei + bT
 frei
 frei + bT
 frei
+frei + bT
 frei
 frei
 frei
@@ -1765,8 +1963,8 @@ andere:
 
 10.00
 10.00
-10.00
 
+ex 2008.9919: Bananen = frei
 ex 2009.3119, 3919: Zitronensaft, gereinigt, zu technischen Zwecken = frei
 ex 2009.8089, 8099: Dattelsaft = frei
 ex 2009.9069, 9099: auf der Grundlage von Ananas = Normalansatz minus 40 %,
@@ -1783,37 +1981,65 @@ Zollbehandlung zugunsten der Entwicklungsländer
 Präferenz-Zollansatz
 anwendbar
 
-2103. 1000/2000
+2103.
+2104.
+2105.
+2106.
+2106.
+
+2201.
+2202.
+
+2203.
+2204.
+
+2205.
+2206.
+2207.
+2208.
+
+2309.
+2401.
+2402.
+
+47
+48
+
+18
+
+2021
+2029/3000
+1000/2000
 3011
 3018/9000
-2104. 1000
+1000
 2000
-2105. 0010/0053
-2106. 1011
+0010/0053
+1011
 1019/9010
-2106. 9021/9023
+9021/9023
 9024
 9029/9030
 9040
 9050/9096
 9099
-2201. 1000
-2202. 1000
+1000
+1000
 9018, 9021
 9031, 9051
 9069, 9071
 9089
 9090
-2203. 0010/0039
-2204. 2150
+0010/0039
+2150
 2941/2942
 2950
 3000
-2205. 1020, 9020
-2206. 0011, 0020
+1020, 9020
+0011, 0020
 0090
-2207. 1000/2000
-2208. 2011
+1000/2000
+2011
 2021
 4010/4020
 5019
@@ -1821,19 +2047,12 @@ anwendbar
 9021
 9022
 9099
-2309. 1021/1029
-2401. 1090, 2090
+1021/1029
+1090, 2090
 3090
-2402. 1000
-2010/2020
-9000
-2403. 1000
-48
-49
-50
+1000
 
-18
-
+frei
 frei
 frei
 frei
@@ -1844,10 +2063,11 @@ frei
 
 Normalansatz minus
 
+10.00
 5.00
 
+47
 48
-49
 
 frei
 frei + bT
@@ -1884,13 +2104,9 @@ frei
 LDC: frei
 LDC: frei
 LDC: frei
-LDC: frei / andere:50
-LDC: frei
-LDC: frei
 
 ex 2106.9021/9023: andere als solche auf der Grundlage von Kernobst = frei + bT
 ex 2106.9024: andere als solche auf der Grundlage von Kernobst = frei
-ex 2402.2010/2020: «Beedies» = frei
 
 632.911
 
@@ -1901,52 +2117,86 @@ Tarif-Nr.
 Präferenz-Zollansatz
 anwendbar
 
+2403.
+2501.
+2706.
+2708.
+2712.
+2851.
+2903.
+2904.
+2905.
+
+2906.
+2908.
+2909.
+
+2910.
+3403.
+3403.
+3404.
+3407.
+3503.
+3504.
+3505.
+3506.
+3507.
+3603.
+3604.
+3605.
+3808.
+49
+50
+
+2010/2020
+9000
+1000
 9100/9930
-2501. 0010/
-2706. 0000
-2708. 1000/2000
-2712. 1000/
-2851. 0000
-2903. 1100/
-2904. 9090
-2905. 1190, 1290
+0010/
+0000
+1000/2000
+1000/
+0000
+1100/
+9090
+1190, 1290
 1300, 1490
-1590, 1690
-1700, 1990
+1690
+1700, 1980
 2299
 2999/4200
 4300
 4400/5990
-2906. 1110/
-2908. 9099
-2909. 1100, 1999
+1110/
+9990
+1100, 1999
 2099, 3099
-4100, 4290
-4390, 4490
+4100
+4390, 4480
 4999, 5099
 6090
-2910. 1000/
-3403. 1100
-3403. 9100
-3404. 1000/
-3407. 0000
-3503. 0000/
-3504. 0000
-3505. 1010, 2010
-3506. 1000/9190
+1000/
+1100
+9100
+1000/
+0000
+0000/
+0000
+1010, 2010
+1000/9190
 9910
 9990
-3507. 1010/
-3603. 0000
-3604. 1000/9000
-3605. 0000/
-3808. 9000
-3809. 1010
-3809. 1090/
-51
+1010/
+0000
+1000/9000
+0000/
+9900
 
 Normalansatz minus
 
+LDC: frei/andere:49
+LDC: frei
+LDC: frei
 frei
 frei
 frei
@@ -1971,18 +2221,18 @@ frei
 frei
 frei
 frei
-LDC: 6.00 / andere: 1.80
+LDC: 6.00/andere: 1.80
 frei
 frei
 
 6.00
 
 frei
-51
+50
 
 frei
-4.50
 
+ex 2402.2010/2020: «Beedies» = frei
 3604.1000/9000: aus China = Normalansatz minus 30%; aus den übrigen
 Entwicklungsländern = frei
 
@@ -1997,57 +2247,96 @@ Zollbehandlung zugunsten der Entwicklungsländer
 Präferenz-Zollansatz
 anwendbar
 
-3811. 2900
-3811. 9090/
-3813. 0000
-3814. 0090/
-3816. 0000
-3817. 0090/
-3822. 0000
-3823. 1110/1190
+3809.
+3809.
+3811.
+3811.
+3813.
+3814.
+3816.
+3817.
+3822.
+3823.
+
+3824.
+
+3825.
+3901.
+4911.
+5004.
+5007.
+5104.
+5109.
+5110.
+5111.
+5112.
+5113.
+5204.
+5212.
+5306.
+5311.
+5401.
+5606.
+5607.
+5607.
+5608.
+5608
+5609.
+5702.
+5702.
+51
+
+20
+
+1010
+1090/
+2900
+9090/
+0000
+0090/
+0000
+0090/
+0000
+1110/1190
 1210
 1290/1300
 1910
 1990/7000
-3824. 1010
+1010
 1090/9019
 9091
 9098
-3825. 1000/6900
+1000/6900
 9090
-3901. 1000/
-4911. 9900
-5004. 0010/
-5007. 9030
-5104. 0000/
-5109. 9000
-5110. 0010/0090
-5111. 1100/
-5112. 9090
-5113. 0000
-5204. 1100/
-5212. 2500
-5305. 9090/
-5311. 0000
-5401. 1000/
-5606. 0090
-5607. 1010/2900
-5607. 4100/5000
-9010
-5607. 9090/
-5608. 1900
-5608 .9000
-5609. 0000/
-5702. 1000
-5702. 2000
-5702 .3100/
-
-52
-
-20
+1000/
+9900
+0010/
+9030
+0000/
+9000
+0010/0090
+1100/
+9090
+0000
+1100/
+2500
+1010/
+0000
+1000/
+0090
+2100/2900
+4100/5000
+9010/9020
+9080/
+1900
+.9000
+0000/
+1000
+2000
 
 Normalansatz minus
 
+4.50
 frei
 frei
 frei
@@ -2096,7 +2385,7 @@ LDC: frei
 LDC: frei
 
 andere: 50 %
-andere:52
+andere:51
 
 LDC: frei
 frei
@@ -2113,23 +2402,39 @@ Zollpräferenzenverordnung
 
 Tarif-Nr.
 
-5704. 9000
-5705. 0000
-5801. 1000/
-6304. 9990
-6305. 1000
-6305. 2000/
-6309. 0000
-6401. 1000/
-6507. 0000
-6601. 1000/9900
-6602. 0000/
-9706. 0000
+5702.
+5704.
+5705.
+5801.
+6304.
+6305.
+6305.
+6309.
+6401.
+6507.
+6601.
+6602.
+9706.
 
+52
 53
-54
 
 Präferenz-Zollansatz
+
+3100/
+9000
+0000
+1000/
+9990
+1000
+2000/
+0000
+1000/
+0000
+1000/9900
+0000/
+0000
+
 anwendbar
 
 Normalansatz minus
@@ -2138,7 +2443,7 @@ LDC: frei
 LDC: frei
 
 andere: 50 %
-andere:53
+andere:52
 
 LDC: frei
 frei
@@ -2150,7 +2455,7 @@ LDC: frei
 andere: 50 %
 
 frei
-54
+53
 
 frei
 
@@ -2165,7 +2470,7 @@ Entwicklungsländern = frei
 
 Zollbehandlung zugunsten der Entwicklungsländer
 
-Anhang 255
+Anhang 254
 
 Teil 1: Liste der Entwicklungsländer und -gebiete, denen
 Zollpräferenzen gewährt werden
@@ -2190,7 +2495,7 @@ Usbekistan
 
 Afrika
 Ägypten
-Äquatorial-Guinea
+Äquatorialguinea
 Äthiopien
 Algerien
 Angola
@@ -2211,11 +2516,11 @@ Ghana
 Guinea
 Guinea-Bissau
 Kamerun
-55
+Kap Verde
+54
 
 22
 
-Kap Verde
 Kenia
 Komoren
 Kongo
@@ -2231,36 +2536,36 @@ Mosambik
 Namibia
 Niger
 Nigeria
-Rwanda
+Ruanda
 Sambia
 St. Helena
 Senegal
 Seychellen
 Sierra Leone
+Somalia
+Südafrika
 
 Bereinigt gemäss Ziff. I der V vom 28. Sept. 1998 (AS 1998 2679), der V vom
 14. Juni 1999 (AS 1999 1694), der V vom 5. Okt. 1999 (AS 1999 3584), Ziff. II
 der V vom 31. Jan. 2001 (AS 2001 720), Ziff. I der V vom 21. Nov. 2001(AS 2001 3380)
 Ziff. III 2 der V vom 15. Juni 2002 (AS 2002 740), Ziff. II Abs. 1 der V vom
 5. März 2004 (AS 2004 1427), Ziff. I der V vom 28. April 2004 (AS 2004 4707),
-Ziff. II Abs. 2 vom 22. Dez. 2004 (AS 2005 581) und Ziff. I der V vom 11. Mai 2005
-(AS 2005 2291).
+Ziff. II Abs. 2 vom 22. Dez. 2004 (AS 2005 581), Ziff. I der V vom 11. Mai 2005
+(AS 2005 2291) und der V vom 28. Juni 2006, in Kraft seit 1. Jan 2007 (AS 2006 5751).
 
 632.911
 
 Zollpräferenzenverordnung
 
-Somalia
-Südafrika
 Sudan
 Sao Tomé und Principe
 Swasiland
 Tansania
 Togo
 Tschad
+
 Uganda
 Westsahara
-
 Zaïre
 Zentralafrikanische Republik
 Zimbabwe
@@ -2270,7 +2575,7 @@ Afghanistan
 Bahrain
 Bangladesch
 Bhutan
-Chinaa)56
+Chinaa)55
 Indien
 Indonesien
 Irak
@@ -2279,7 +2584,6 @@ Jemen
 Kambodscha
 Korea (Nord)b)
 Laos
-Libanon
 Macaoc)
 
 Malaysia
@@ -2295,7 +2599,6 @@ Saudi-Arabien
 Sri Lanka
 Syrien
 Thailand
-Vietnam
 
 Amerika
 Anguilla
@@ -2314,7 +2617,12 @@ Ecuador
 El Salvador
 Grenada
 Guatemala
-56
+Guyana
+Haiti
+Honduras
+Jamaika
+
+55
 
 Jungfern-Inseln, Amerikanische
 Jungfern-Inseln, Britische
@@ -2332,22 +2640,17 @@ St. Vincent und Grenadinen
 Südgeorgien und Süd-Sandwich-Inseln
 Surinam
 Trinidad und Tobago
+Turks- und Caicos-Inseln
+Uruguay
+Venezuela
 
 Fussnoten siehe am Schluss dieses Anhangs.
 
 23
 
 632.911
-Guyana
-Haiti
-Honduras
-Jamaika
 
 Zollbehandlung zugunsten der Entwicklungsländer
-
-Turks- und Caicos-Inseln
-Uruguay
-Venezuela
 
 Australien und Ozeanien
 Cook-Inseln
@@ -2375,7 +2678,7 @@ Wallis und Futuna-Inseln
 Teil 2: Liste der in der Entwicklung am wenigsten fortgeschrittenen
 Länder (LDC)
 Afrika
-Äquatorial-Guinea
+Äquatorialguinea
 Äthiopien
 Angola
 Benin
@@ -2397,7 +2700,7 @@ Mali
 Mauretanien
 Mosambik
 Niger
-Rwanda
+Ruanda
 Sambia
 Sao Tomé und Principe
 Senegal
@@ -2417,6 +2720,8 @@ Bangladesch
 Bhutan
 Jemen
 Kambodscha
+Amerika
+Haiti
 
 24
 
@@ -2429,8 +2734,6 @@ Nepal
 
 Zollpräferenzenverordnung
 
-Amerika
-Haiti
 Australien und Ozeanien
 Kiribati
 Salomonen
@@ -2441,7 +2744,7 @@ Vanuatu
 
 Fussnoten
 a)
-Die Präferenzansätze der Kapitel 50–64 des schweizerischen Zolltarifs57
+Die Präferenzansätze der Kapitel 50–64 des schweizerischen Zolltarifs56
 (Spinnstoffe, Waren daraus und Schuhe) sowie der Nr. 9405.9912 (Lampenschirme) sind
 auf Waren mit Ursprung in diesem Land nicht anwendbar, ausgenommen: Waren der
 Nrn. 5001.0000, 5002.0000, ex 5007.2010 (Pongée-, Habutai-, Honan-, Shantung- oder
@@ -2467,7 +2770,7 @@ Kaffee und Zubereitungen auf der Grundlage dieser Auszüge, Essenzen oder
 Konzentrate) des schweizerischen Zolltarifs beträgt für Waren mit Ursprung in diesem
 Land FR. 144.50 je 100 kg brutto.
 
-57
+56
 
 SR 632.10 Anhang
 
@@ -2477,7 +2780,7 @@ SR 632.10 Anhang
 
 Zollbehandlung zugunsten der Entwicklungsländer
 
-Anhang 358
+Anhang 357
 (Art. 1 Abs. 2)
 
 Präferenzen für LDC im Agrarbereich ab 1. April 2004
@@ -2485,7 +2788,7 @@ Produkt
 
 Konzession für LDC ab 1.4.2004
 Kapitel oder
-Nummer des Tarifs59 (im Verhältnis zum Normaltarif)**
+Nummer des Tarifs58 (im Verhältnis zum Normaltarif)**
 
 Fleisch und geniessbare Schlachtnebenprodukte
 (Fische, Krebstiere, Weichtiere und
@@ -2537,8 +2840,8 @@ Pflanzensäfte und -auszüge)
 
 11
 
+57
 58
-59
 
 26
 
@@ -2566,8 +2869,7 @@ Normaltarif
 Normaltarif*; ausser für Futtermittel gemäss Agrareinfuhrverordnung (AEV; SR 916.01),
 Anhang I, Ziff. 13: 55 % Reduktion
 75 % Zollreduktion gegenüber
-Normaltarif*; ausser für Futtermittel gemäss Agrareinfuhrverordnung
-(AEV; SR 916.01),
+Normaltarif*; ausser für Futtermittel gemäss Agrareinfuhrverordnung (AEV; SR 916.01),
 Anhang I, Ziff. 13: 55 % Reduktion
 Zollfrei
 55 % Zollreduktion gegenüber
