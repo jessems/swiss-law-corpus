@@ -3,131 +3,109 @@ jurisdiction: "AI"
 number: "501.001"
 title: "Standeskommissionsbeschluss über die Organisation in ausserordentlichen Lagen"
 lang: "de"
-version: "2006-08-14"
-source: "https://www.lexfind.ch/tolv/187685/de"
+version: "2007-01-09"
+source: "https://ai.clex.ch/api/de/texts_of_law/501.001/versions/1782/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/897"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-1
+501.001
 
-562
+Standeskommissionsbeschluss über die Organisation in ausserordentlichen Lagen \*
 
-Standeskommissionsbeschluss
-über die Organisation in ausserordentlichen Lagen
-vom 15. Mai 20011
+vom 15.05.2001 (Stand 09.01.2007)
 
-Die Standeskommission des Kantons Appenzell I.Rh.
-gestützt auf Art. 30 Abs. 5 der Kantonsverfassung vom 24. Wintermonat 1872,2
+Die Standeskommission des Kantons Appenzell I.Rh.,
+
+gestützt auf Art. 30 Abs. 5 der Kantonsverfassung vom 24. Wintermonat 1872,
+
 beschliesst:
-Art. 1
-1
 
-Dieser Beschluss regelt die Alarmierung und den Aufbau der Führungs- und
-Einsatzorganisation in ausserordentlichen Lagen (Grossereignisse, umweltbedingte
-Katastrophen, Epidemien, Seuchen und dgl.).
+###### Art. 1 Zweck
 
-Zweck
+<sup>1</sup> Dieser Beschluss regelt die Alarmierung, den Aufbau und die Organisation der Führungsorganisation in ausserordentlichen Lagen (Grossereignisse, umweltbedingte Katastrophen, Epidemien, Seuchen und dgl.). \*
 
-2
+<sup>2</sup> Er bildet die Grundlage für die Sicherstellung der notwendigen Funktionen der Verwaltung und der öffentlichen Dienste.
 
-Er bildet die Grundlage für die Sicherstellung der notwendigen Funktionen der Verwaltung und der öffentlichen Dienste.
-Art. 2
-Die Organisation der Hilfeleistung bei ausserordentlichen Lagen ist, sofern nicht
-anderweitig bestimmt, Sache des Kantons.
+###### Art. 2 Zuständigkeit
 
-Zuständigkeit
+<sup>1</sup> Die Organisation der Hilfeleistung bei ausserordentlichen Lagen ist, sofern nicht anderweitig bestimmt, Sache des Kantons.
 
-Art. 3
-Die Standeskommission:
-a) ernennt die Mitglieder der Führungsorganisation für ausserordentliche Lagen
-und genehmigt die entsprechenden Konzepte und Organigramme;
-b) delegiert die Alarmierung des ersten Einsatzmoduls (Einsatzorganisation
-"EINS") an die Einsatzzentrale der Kantonspolizei Appenzell I.Rh. und stellt die
-Alarmierung der weiteren Einsatzmodule sicher;
-c) verpflichtet zusätzliche Kräfte zur Hilfeleistung (Samaritervereine, Schweizer
-Alpen-Club / SAC, Betriebe, Organisationen, Einzelpersonen);
-d) ist für die Information der Bevölkerung, Behörden und Institutionen zuständig;
-e) fordert die notwendige, interkantonale Hilfe oder Bundeshilfe an, falls die eigenen und die verpflichteten Einsatzkräfte nicht ausreichen.
+###### Art. 3 Aufgaben Standeskommission
 
-Aufgaben
-Standeskommission
+<sup>1</sup> Die Standeskommission:
 
-Art. 4
-1
+- a) ernennt die Mitglieder der Führungsorganisation für ausserordentliche Lagen und genehmigt die entsprechenden Konzepte und Organigramme;
+- b) \* bietet in der Regel den Kernstab im Falle von ausserordentlichen Lagen auf;
+- c) \* delegiert die Alarmierung des Kernstabes in Notfällen (Naturereignisse etc.) auf Antrag der Bezirke, Blaulichtorganisationen etc. an den regierenden Landammann, den Landesfähnrich oder deren Stellvertreter. Sie hat dieses Aufgebot baldmöglichst zu bestätigen;
+- d) verpflichtet zusätzliche Kräfte zur Hilfeleistung (Samaritervereine, Schweizer Alpen-Club / SAC, Betriebe, Organisationen, Einzelpersonen);
+- e) ist für die Information der Bevölkerung, Behörden und Institutionen zuständig;
+- f) fordert die notwendige, interkantonale Hilfe oder Bundeshilfe an, falls die eigenen und die verpflichteten Einsatzkräfte nicht ausreichen.
 
-Die Einsatzorganisation des kantonalen Führungsstabes (KFS AI) gliedert sich in
-eine Grundorganisation ("NULL") und die Einsatzorganisation "EINS", "ZWEI" und
-"DREI", die modulartig aufgebaut werden.
-1 Mit Revision vom 14. August 2006.
-2 Titel abgeändert durch StKB vom 14. August 2006.
+###### Art. 4 \* Organisation
 
-Organisation
+<sup>1</sup> Die Einsatzorganisation des kantonalen Führungsstabes (KFS AI) gliedert sich in den Kernstab und die weitere Einsatzorganisation, die modulartig und fallbezogen aufgebaut wird.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+<sup>2</sup> Die Fachbereiche werden durch den Stabschef aufgeboten.
 
-562
+<sup>3</sup> Nach dem Aufgebot der Fachbereiche werden die Einsatzleiter und die Schadenplatzkommandanten vom Stabschef bestimmt.
 
-2
+<sup>4</sup> Die generellen Aufgaben für die Vorbereitung und den Einsatz der Mitglieder des Kernstabes werden in speziellen Pflichtenheften geregelt.
 
-2
+###### Art. 5 Führung / Ausbildung
 
-Die Einsatzorganisation "ZWEI" wird durch den Stabschef aufgeboten.
+<sup>1</sup> Der Stabschef[^1] führt die Einsatzorganisation und ist gegenüber der Standeskommission verantwortlich. Er erarbeitet mit den Mitgliedern der Einsatzorganisation Entscheidungsgrundlagen für die Standeskommission und führt diese nach Genehmigung durch. \*
 
-3
+<sup>2</sup> Er koordiniert die Ausbildung und die Vorbereitungen zur Bewältigung von ausserordentlichen Lagen und erlässt dazu die notwendigen Weisungen an die zuständigen Stellen der Verwaltung. \*
 
-Das Aufgebot der Einsatzorganisation "DREI" wird durch die Standeskommission
-bestimmt und umfasst die gesamte Verwaltung.
-4
+<sup>3</sup> Die Departemente sind in Zusammenarbeit mit dem Stabschef verpflichtet, die fragliche Ausbildung der Einsatzkräfte im Rahmen der Notfallorganisation sicherzustellen.
 
-Ab Organisationsmodul "ZWEI" werden die Einsatzleiter und die Schadenplatzkommandanten vom Stabschef bestimmt.
-5
+<sup>4</sup> Die Ausbildungskosten werden jährlich im Budget erfasst.
 
-Die generellen Aufgaben für die Vorbereitung und den Einsatz der Mitglieder des
-Organisationsmoduls "EINS" werden in speziellen Pflichtenheften geregelt.
-Art. 5
-Führung / Ausbildung
+###### Art. 6 Versicherung
 
-1
+<sup>1</sup> Das Finanzdepartement stellt die Versicherung der Mitglieder des kantonalen Führungsstabes innerhalb und ausserhalb der kantonalen Verwaltung und im Rahmen der allgemein geltenden Versicherungsverträge sicher.
 
-Der Stabschef* führt die Einsatzorganisation und ist gegenüber der Standeskommission verantwortlich. Er koordiniert die Ausbildung und die Vorbereitungen zur
-Bewältigung einer ausserordentlichen Lage und erlässt dazu die notwendigen Weisungen an die zuständigen Stellen der Verwaltung.
-2
+###### Art. 7 Finanzierung
 
-Die Departemente sind in Zusammenarbeit mit dem Stabschef verpflichtet, die fragliche Ausbildung der Einsatzkräfte im Rahmen der Notfallorganisation sicherzustellen.
-3
+<sup>1</sup> Die Entschädigung der Behörden und Mitglieder des kantonalen Führungsstabes erfolgt nach den geltenden kantonalen Bestimmungen. Das Finanzdepartement regelt in Zusammenarbeit mit dem Stabschef die Einzelheiten.
 
-Die Ausbildungskosten werden jährlich im Budget erfasst.
-Art. 6
+<sup>2</sup> Die Entschädigung der Einsatzkräfte richtet sich nach den geltenden Ansätzen der jeweiligen Institution (Bevölkerungsschutz, Feuerwehr, Sanität, Rettungskolonne usw.).
 
-Versicherung
+<sup>3</sup> Die endgültige Kostentragung von Aufwendungen für Hilfeleistungen ist nach den allgemeinen Grundsätzen über den Aufgabenbereich und die Zuständigkeit von Kanton, Bezirken und Gemeinden durch das Finanzdepartement festzulegen.
 
-Das Finanzdepartement stellt die Versicherung der Mitglieder des kantonalen Führungsstabes innerhalb und ausserhalb der kantonalen Verwaltung und im Rahmen
-der allgemein geltenden Versicherungsverträge sicher.
+###### Art. 8 \* Inkrafttreten
 
-Finanzierung
+<sup>1</sup> Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
 
-1
+cGS -
 
-Art. 7
-Die Entschädigung der Behörden und Mitglieder des kantonalen Führungsstabes
-erfolgt nach den geltenden kantonalen Bestimmungen. Das Finanzdepartement
-regelt in Zusammenarbeit mit dem Stabschef die Einzelheiten.
-2
+# Änderungstabelle – Nach Beschluss
 
-Die Entschädigung der Einsatzkräfte richtet sich nach den geltenden Ansätzen der
-jeweiligen Institution (Bevölkerungsschutz, Feuerwehr, Sanität, Rettungskolonne
-usw.).
-3
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 15.05.2001 | 15.05.2001 | Erlass | Erstfassung | - |
+| 14.08.2006 | 14.08.2006 | Erlasstitel | geändert | - |
+| 14.08.2006 | 14.08.2006 | Art. 1 Abs. 1 | geändert | - |
+| 14.08.2006 | 14.08.2006 | Art. 8 | geändert | - |
+| 09.01.2007 | 09.01.2007 | Art. 3 Abs. 1, b) | eingefügt | - |
+| 09.01.2007 | 09.01.2007 | Art. 3 Abs. 1, c) | geändert | - |
+| 09.01.2007 | 09.01.2007 | Art. 4 | geändert | - |
+| 09.01.2007 | 09.01.2007 | Art. 5 Abs. 1 | geändert | - |
+| 09.01.2007 | 09.01.2007 | Art. 5 Abs. 2 | geändert | - |
 
-Die endgültige Kostentragung von Aufwendungen für Hilfeleistungen ist nach den
-allgemeinen Grundsätzen über den Aufgabenbereich und die Zuständigkeit von
-Kanton, Bezirken und Gemeinden durch das Finanzdepartement festzulegen.
-Art. 81
-Inkrafttreten
+# Änderungstabelle – Nach Artikel
 
-Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 15.05.2001 | 15.05.2001 | Erstfassung | - |
+| Erlasstitel | 14.08.2006 | 14.08.2006 | geändert | - |
+| Art. 1 Abs. 1 | 14.08.2006 | 14.08.2006 | geändert | - |
+| Art. 3 Abs. 1, b) | 09.01.2007 | 09.01.2007 | eingefügt | - |
+| Art. 3 Abs. 1, c) | 09.01.2007 | 09.01.2007 | geändert | - |
+| Art. 4 | 09.01.2007 | 09.01.2007 | geändert | - |
+| Art. 5 Abs. 1 | 09.01.2007 | 09.01.2007 | geändert | - |
+| Art. 5 Abs. 2 | 09.01.2007 | 09.01.2007 | geändert | - |
+| Art. 8 | 14.08.2006 | 14.08.2006 | geändert | - |
 
-1 Bisherige Absatzzahl 1 sowie Abs. 2 und 3 aufgehoben durch StKB vom 14. August 2006.
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
