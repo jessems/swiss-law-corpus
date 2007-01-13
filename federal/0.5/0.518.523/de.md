@@ -1,0 +1,412 @@
+---
+jurisdiction: "CH"
+sr: "0.518.523"
+eli: "https://fedlex.data.admin.ch/eli/cc/2007/38"
+title: "Zusatzprotokoll vom 8. Dezember 2005 zu den Genfer Abkommen vom 12. August 1949 über die Annahme eines zusätzlichen Schutzzeichens (Protokoll III)"
+lang: "de"
+version: "2007-01-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20070114/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20070114-de-pdf-a.pdf"
+format: "pdf"
+---
+
+Übersetzung1
+
+0.518.523
+
+Zusatzprotokoll
+zu den Genfer Abkommen vom 12. August 1949
+über die Annahme eines zusätzlichen Schutzzeichens
+(Protokoll III)
+Abgeschlossen in Genf am 8. Dezember 2005
+Von der Bundesversammlung genehmigt am 24. März 20062
+Ratifikationsurkunde von der Schweiz hinterlegt am 14. Juli 2006
+In Kraft getreten für die Schweiz am 14. Januar 2007
+
+(Stand am 23. Januar 2007)
+
+Präambel
+Die Hohen Vertragsparteien,
+(PP1) in Bekräftigung der Bestimmungen der Genfer Abkommen vom 12. August
+19493 (insbesondere der Artikel 26, 38, 42 und 44 des I. Genfer Abkommens4) und,
+soweit anwendbar, ihrer Zusatzprotokolle vom 8. Juni 1977 5 (insbesondere der
+Artikel 18 und 38 des Zusatzprotokolls I6 und des Artikels 12 des Zusatzprotokolls
+II7), welche die Verwendung der Schutzzeichen betreffen,
+(PP2) in dem Wunsch, die genannten Bestimmungen zu ergänzen, um ihren schützenden Wert und ihren universellen Charakter zu stärken,
+(PP3) in Anbetracht dessen, dass dieses Protokoll das anerkannte Recht der Hohen
+Vertragsparteien nicht berührt, die Zeichen weiter zu verwenden, die sie in Übereinstimmung mit ihren Verpflichtungen aus den Genfer Abkommen und, soweit anwendbar, aus deren Zusatzprotokollen bereits verwenden,
+(PP4) eingedenk dessen, dass sich die Verpflichtung zur Achtung der durch die
+Genfer Abkommen und ihre Zusatzprotokolle geschützten Personen und Objekte aus
+dem Schutz ergibt, den ihnen das Völkerrecht gewährt, und nicht von der Verwendung der Schutzzeichen, Kennzeichen oder Erkennungssignale abhängig ist,
+(PP5) unter Betonung der Tatsache, dass den Schutzzeichen keine religiöse, ethnische, rassische, regionale oder politische Bedeutung zukommen soll,
+(PP6) unter Hervorhebung der Notwendigkeit, die uneingeschränkte Einhaltung der
+Verpflichtungen zu gewährleisten, die mit den durch die Genfer Abkommen und,
+soweit anwendbar, ihre Zusatzprotokolle anerkannten Schutzzeichen verbunden sind,
+
+AS 2007 189; BBl 2006 1929
+1
+Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden
+Ausgabe dieser Sammlung.
+2
+Art. 1 Abs. 1 des BB vom 24. März 2006 (AS 2007 185)
+3
+SR 0.518.12, 0.518.23, 0.518.42, 0.518.51
+4
+SR 0.518.12
+5
+SR 0.518.521, 0.518.522
+6
+SR 0.518.521
+7
+SR 0.518.522
+
+1
+
+0.518.523
+
+Schutz der Kriegsopfer
+
+(PP7) eingedenk dessen, dass Artikel 44 des I. Genfer Abkommens zwischen der
+Verwendung der Schutzzeichen zum Schutz und ihrer Verwendung zur Bezeichnung
+unterscheidet,
+(PP8) ferner eingedenk dessen, dass die nationalen Gesellschaften, die im Hoheitsgebiet eines anderen Staates tätig werden, sicherstellen müssen, dass die Zeichen, die
+sie im Rahmen dieser Tätigkeit zu verwenden beabsichtigen, in dem Land, in dem die
+Tätigkeit stattfindet, und in dem Transitstaat oder den Transitstaaten verwendet
+werden dürfen,
+(PP9) im Bewusstsein der Schwierigkeiten, welche die Verwendung der bestehenden
+Schutzzeichen bestimmten Staaten und bestimmten nationalen Gesellschaften bereiten kann,
+(PP10) in Anbetracht der Entschlossenheit des Internationalen Komitees vom Roten
+Kreuz, der Internationalen Föderation der Rotkreuz- und Rothalbmondgesellschaften
+sowie der Internationalen Rotkreuz- und Rothalbmondbewegung, ihre gegenwärtigen
+Namen und Zeichen beizubehalten,
+sind wie folgt übereingekommen:
+Art. 1
+
+Einhaltung und Anwendungsbereich dieses Protokolls
+
+1. Die Hohen Vertragsparteien verpflichten sich, dieses Protokoll unter allen Umständen einzuhalten und seine Einhaltung durchzusetzen.
+2. Durch dieses Protokoll werden die Bestimmungen der vier Genfer Abkommen
+vom 12. August 1949 («Genfer Abkommen») und, soweit anwendbar, ihrer beiden
+Zusatzprotokolle vom 8. Juni 1977 («Zusatzprotokolle von 1977») über die Schutzzeichen, nämlich das rote Kreuz, den roten Halbmond und den roten Löwen mit roter
+Sonne, bekräftigt und ergänzt; es findet auf die in diesen Bestimmungen bezeichneten
+Situationen gleichermassen Anwendung.
+Art. 2
+
+Schutzzeichen
+
+1. Durch dieses Protokoll wird zusätzlich zu den Schutzzeichen der Genfer Abkommen und zu denselben Zwecken ein zusätzliches Schutzzeichen anerkannt. Die
+Schutzzeichen geniessen alle denselben Status.
+2. Dieses zusätzliche Schutzzeichen, das aus einem roten Rahmen in Form eines auf
+der Spitze stehenden Quadrats auf weissem Grund besteht, entspricht der Abbildung
+im Anhang zu diesem Protokoll. In diesem Protokoll wird dieses Schutzzeichen als
+«Zeichen des III. Protokolls» bezeichnet.
+3. Die Bedingungen für die Verwendung und Achtung des Zeichens des III. Protokolls sind die gleichen wie die durch die Genfer Abkommen und, soweit anwendbar,
+die Zusatzprotokolle von 1977 für die Schutzzeichen festgelegten Bedingungen.
+4. Die Sanitätsdienste und das Seelsorgepersonal der Streitkräfte der Hohen Vertragsparteien können alle in Absatz 1 bezeichneten Schutzzeichen unbeschadet ihrer
+gegenwärtigen Zeichen vorübergehend verwenden, sofern dadurch ihr Schutz erhöht
+werden kann.
+2
+
+Annahme eines zusätzlichen Schutzzeichens - Prot. III
+
+Art. 3
+
+0.518.523
+
+Verwendung des Zeichens des III. Protokolls
+zum Zweck der Bezeichnung
+
+1. Die nationalen Gesellschaften der Hohen Vertragsparteien, die sich für die Verwendung des Zeichens des III. Protokolls entscheiden, können bei der Verwendung
+dieses Zeichens in Übereinstimmung mit den einschlägigen innerstaatlichen Rechtsvorschriften zum Zweck der Bezeichnung Folgendes in das Zeichen einfügen:
+a)
+
+ein durch die Genfer Abkommen anerkanntes Schutzzeichen oder eine
+Kombination dieser Zeichen; oder
+
+b)
+
+ein anderes Zeichen, das eine Hohe Vertragspartei tatsächlich verwendet hat
+und das vor der Annahme dieses Protokolls Gegenstand einer über den Depositar an die anderen Hohen Vertragsparteien und das Internationale Komitee vom Roten Kreuz gerichteten Mitteilung war.
+
+Die Einfügung muss der Abbildung im Anhang zu diesem Protokoll entsprechen.
+2. Eine nationale Gesellschaft, die sich entscheidet, nach Absatz 1 in das Zeichen des
+III. Protokolls ein anderes Zeichen einzufügen, kann in Übereinstimmung mit den
+innerstaatlichen Rechtsvorschriften in ihrem Hoheitsgebiet die Bezeichnung dieses
+Zeichens verwenden und dieses Zeichen führen.
+3. Nationale Gesellschaften dürfen in Übereinstimmung mit den innerstaatlichen
+Rechtsvorschriften unter aussergewöhnlichen Umständen und zur Erleichterung ihrer
+Arbeit das in Artikel 2 dieses Protokolls genannte Schutzzeichen vorübergehend
+verwenden.
+4. Dieser Artikel berührt weder die Rechtsstellung der in den Genfer Abkommen und
+in diesem Protokoll anerkannten Schutzzeichen noch diejenige der Zeichen, die zum
+Zweck der Bezeichnung in Übereinstimmung mit Absatz 1 eingefügt werden.
+Art. 4
+
+Internationales Komitee vom Roten Kreuz
+und Internationale Föderation der Rotkreuz- und
+Rothalbmondgesellschaften
+
+Das Internationale Komitee vom Roten Kreuz und die Internationale Föderation der
+Rotkreuz- und Rothalbmondgesellschaften sowie ihr gehörig ausgewiesenes Personal
+können unter aussergewöhnlichen Umständen und zur Erleichterung ihrer Arbeit das
+in Artikel 2 dieses Protokolls genannte Schutzzeichen verwenden.
+Art. 5
+
+Missionen unter dem Dach der Vereinten Nationen
+
+Die Sanitätsdienste und das Seelsorgepersonal, die an Einsätzen unter dem Dach der
+Vereinten Nationen beteiligt sind, können mit dem Einverständnis der teilnehmenden
+Staaten eines der in den Artikeln 1 und 2 genannten Schutzzeichen verwenden.
+Art. 6
+
+Verhinderung und Ahndung von Missbrauch
+
+1. Die Bestimmungen der Genfer Abkommen und, soweit anwendbar, der Zusatzprotokolle von 1977, welche die Verhinderung und Ahndung des Missbrauchs der
+Schutzzeichen regeln, finden gleichermassen auf das Zeichen des III. Protokolls
+3
+
+0.518.523
+
+Schutz der Kriegsopfer
+
+Anwendung. Insbesondere treffen die Hohen Vertragsparteien die erforderlichen
+Massnahmen, um jeden Missbrauch der in den Artikeln 1 und 2 genannten Schutzzeichen und ihrer Bezeichnungen, einschliesslich ihrer heimtückischen Verwendung
+und der Verwendung aller Zeichen und Bezeichnungen, die eine Nachahmung der
+Schutzzeichen darstellen, jederzeit zu verhindern und zu ahnden.
+2. Ungeachtet des Absatzes 1 können die Hohen Vertragsparteien es den bisherigen
+Benutzern des Zeichens des III. Protokolls oder eines Zeichens, das eine Nachahmung
+davon darstellt, gestatten, dieses weiter zu verwenden, wobei diese Verwendung in
+Zeiten eines bewaffneten Konflikts nicht den Anschein erwecken darf, als ob dadurch
+der Schutz der Genfer Abkommen und, soweit anwendbar, der Zusatzprotokolle von
+1977 gewährleistet werde, und sofern die Rechte zur Verwendung dieser Zeichen vor
+der Annahme dieses Protokolls erworben wurden.
+Art. 7
+
+Verbreitung
+
+Die Hohen Vertragsparteien verpflichten sich, in Friedenszeiten wie in Zeiten eines
+bewaffneten Konflikts dieses Protokoll in ihren Ländern so weit wie möglich zu
+verbreiten, insbesondere sein Studium in ihre militärischen Ausbildungsprogramme
+aufzunehmen und die Zivilbevölkerung zu seinem Studium anzuregen, so dass diese
+Übereinkunft den Streitkräften und der Zivilbevölkerung bekannt werden.
+Art. 8
+
+Unterzeichnung
+
+Dieses Protokoll wird für die Vertragsparteien der Genfer Abkommen am Tag seiner
+Annahme zur Unterzeichnung aufgelegt; es liegt für einen Zeitabschnitt von zwölf
+Monaten zur Unterzeichnung auf.
+Art. 9
+
+Ratifikation
+
+Dieses Protokoll wird so bald wie möglich ratifiziert. Die Ratifikationsurkunden
+werden beim Schweizerischen Bundesrat, dem Depositar der Genfer Abkommen und
+der Zusatzprotokolle von 1977, hinterlegt.
+Art. 10
+
+Beitritt
+
+Dieses Protokoll steht für jede Vertragspartei der Genfer Abkommen, die es nicht
+unterzeichnet hat, zum Beitritt offen. Die Beitrittsurkunden werden beim Depositar
+hinterlegt.
+Art. 11
+
+Inkrafttreten
+
+1. Dieses Protokoll tritt sechs Monate nach Hinterlegung von zwei Ratifikationsoder Beitrittsurkunden in Kraft.
+2. Für jede Vertragspartei der Genfer Abkommen, die dieses Protokoll zu einem
+späteren Zeitpunkt ratifiziert oder ihm beitritt, tritt es sechs Monate nach Hinterlegung ihrer eigenen Ratifikations- oder Beitrittsurkunde in Kraft.
+
+4
+
+Annahme eines zusätzlichen Schutzzeichens - Prot. III
+
+Art. 12
+
+0.518.523
+
+Vertragsbeziehungen beim Inkrafttreten dieses Protokolls
+
+1. Sind die Vertragsparteien der Genfer Abkommen auch Vertragsparteien dieses
+Protokolls, so finden die Abkommen so Anwendung, wie sie durch das Protokoll
+ergänzt sind.
+2. Ist eine der am Konflikt beteiligten Parteien nicht durch dieses Protokoll gebunden, so bleiben dessen Vertragsparteien in ihren gegenseitigen Beziehungen durch das
+Protokoll gebunden. Sie sind durch das Protokoll auch gegenüber jeder nicht durch
+das Protokoll gebundenen Partei gebunden, wenn diese dessen Bestimmungen
+annimmt und anwendet.
+Art. 13
+
+Änderung
+
+1. Jede Hohe Vertragspartei kann Änderungen dieses Protokolls vorschlagen. Der
+Wortlaut jedes Änderungsvorschlags wird dem Depositar mitgeteilt; dieser beschliesst nach Konsultierung aller Hohen Vertragsparteien, des Internationalen
+Komitees vom Roten Kreuz und der Internationalen Föderation der Rotkreuz- und
+Rothalbmondgesellschaften, ob eine Konferenz zur Prüfung des Änderungsvorschlags einberufen werden soll.
+2. Der Depositar lädt zu dieser Konferenz alle Hohen Vertragsparteien sowie die
+Vertragsparteien der Genfer Abkommen ein, gleichviel ob sie dieses Protokoll
+unterzeichnet haben oder nicht.
+Art. 14
+
+Kündigung
+
+1. Kündigt eine Hohe Vertragspartei dieses Protokoll, so wird die Kündigung erst ein
+Jahr nach Eingang der Kündigungsurkunde wirksam. Ist jedoch bei Ablauf dieses
+Jahres für die kündigende Vertragspartei die Situation eines bewaffneten Konflikts
+oder einer Besetzung eingetreten, so bleibt die Kündigung bis zum Ende des bewaffneten Konflikts oder der Besetzung unwirksam.
+2. Die Kündigung wird dem Depositar schriftlich notifiziert; dieser übermittelt sie
+allen Hohen Vertragsparteien.
+3. Die Kündigung wird nur in Bezug auf die kündigende Vertragspartei wirksam.
+4. Eine Kündigung nach Absatz 1 berührt nicht die wegen des bewaffneten Konflikts
+oder der Besetzung von der kündigenden Vertragspartei nach diesem Protokoll bereits
+eingegangenen Verpflichtungen in Bezug auf eine vor dem Wirksamwerden der
+Kündigung begangene Handlung.
+Art. 15
+
+Notifikationen
+
+Der Depositar unterrichtet die Hohen Vertragsparteien sowie die Vertragsparteien der
+Genfer Abkommen, gleichviel ob sie dieses Protokoll unterzeichnet haben oder nicht:
+a)
+
+von den Unterzeichnungen dieses Protokolls und der Hinterlegung von Ratifikations- und Beitrittsurkunden nach den Artikeln 8, 9 und 10;
+
+b)
+
+vom Zeitpunkt des Inkrafttretens dieses Protokolls nach Artikel 11, und zwar
+innerhalb von zehn Tagen nach diesem Inkrafttreten;
+5
+
+0.518.523
+
+Schutz der Kriegsopfer
+
+c)
+
+von den nach Artikel 13 eingegangenen Mitteilungen;
+
+d)
+
+von den Kündigungen nach Artikel 14.
+
+Art. 16
+
+Registrierung
+
+1. Nach seinem Inkrafttreten wird dieses Protokoll vom Depositar dem Sekretariat
+der Vereinten Nationen zur Registrierung und Veröffentlichung nach Artikel 102 der
+Charta der Vereinten Nationen8 übermittelt.
+2. Der Depositar setzt das Sekretariat der Vereinten Nationen auch von allen Ratifikationen, Beitritten und Kündigungen in Kenntnis, die er in Bezug auf dieses
+Protokoll erhält.
+Art. 17
+
+Verbindlicher Wortlaut
+
+Die Urschrift dieses Protokolls, dessen arabischer, chinesischer, englischer, französischer, russischer und spanischer Wortlaut gleichermassen verbindlich ist, wird beim
+Depositar hinterlegt; dieser übermittelt allen Vertragsparteien der Genfer Abkommen
+beglaubigte Abschriften.
+(Es folgen die Unterschriften)
+
+8
+
+6
+
+SR 0.120
+
+Annahme eines zusätzlichen Schutzzeichens - Prot. III
+
+0.518.523
+Anhang
+
+Zeichen des III. Protokolls
+(Art. 2 Abs. 2 und Art. 3 Abs. 1 des Protokolls)
+Art. 1
+
+Schutzzeichen
+
+Art. 2
+
+Verwendung des Zeichens des III. Protokolls
+zum Zweck der Bezeichnung
+
+Einfügung in Übereinstimmung mit Art. 3
+
+7
+
+0.518.523
+
+Schutz der Kriegsopfer
+
+Geltungsbereich am 13. Dezember 20069
+Vertragsstaaten
+
+Ratifikation
+
+Inkrafttreten
+
+Bulgarien
+Honduras
+Island
+Liechtenstein
+Niederlande1
+Niederländische Antillen
+Aruba2
+Norwegen
+Philippinen
+Schweiz
+Ungarn
+
+13. September 2006
+8. Dezember 2006
+4. August
+2006
+24. August
+2006
+13. Dezember 2006
+13. Dezember 2006
+13. Dezember 2006
+13. Juni
+2006
+22. August
+2006
+14. Juli
+2006
+15. November 2006
+
+13. März
+8. Juni
+4. Februar
+24. Februar
+13. Juni
+13. Juni
+13. Juni
+14. Januar
+22. Februar
+14. Januar
+15. Mai
+
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+
+1
+2
+
+Für das Königreich in Europa.
+Am 1. Jan. 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war, die
+innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung betrifft nur
+die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der Niederlande.
+
+9
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+
+8
