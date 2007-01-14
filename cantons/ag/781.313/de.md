@@ -1,0 +1,164 @@
+---
+jurisdiction: "AG"
+number: "781.313"
+title: "Verordnung über Massnahmen bei ausserordentlich hohen Luftbelastungen durch Feinstaub"
+lang: "de"
+version: "2007-01-15"
+source: "https://www.lexfind.ch/tolv/4531/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/1272"
+format: "pdf"
+---
+
+781.313
+
+Verordnung
+über Massnahmen bei ausserordentlich hohen
+Luftbelastungen durch Feinstaub
+(Feinstaubverordnung)
+Vom 20. Dezember 2006
+
+Der Regierungsrat des Kantons Aargau,
+gestützt auf § 10 Abs. 2 des Dekrets über die Umsetzung des Umweltschutzrechts (Umweltschutzdekret, USD) vom 27. Oktober 1998 1),
+beschliesst:
+§ 1
+1
+Diese Verordnung hält Massnahmen bei ausserordentlich hohen Luftbe- Zweck und
+Zuständigkeit
+lastungen durch Feinstaub fest.
+2
+Das zuständige Departement ist das Departement Bau, Verkehr und
+Umwelt (nachfolgend Departement).
+§ 2
+Für die Beurteilung der Belastungssituation betreibt das Departement an Grundlagen
+geeigneten Standorten im Mittelland und nördlich des Juras Anlagen zur
+permanenten Messung der Feinstaub-Konzentration. Es berücksichtigt für
+die Beurteilung der grossräumigen Belastungssituation zusätzlich die
+Messresultate in den Nachbarkantonen Basel-Landschaft, Bern, Luzern,
+Solothurn, Zürich und Zug.
+§ 3
+1
+Bei Situationen von grossräumigen, ausserordentlich hohen Luftbelas- Koordination
+tungen durch Feinstaub infolge austauscharmer Wetterlagen stellt das
+Departement die Koordination der Massnahmen mit den Nachbarkantonen
+und den kantonalen Stellen sicher.
+
+1) SAR 781.110
+
+1
+
+781.313
+
+Feinstaubverordnung
+
+Das Departement bezeichnet das von der ausserordentlich hohen Luftbelastung durch Feinstaub betroffene Gebiet.
+2
+
+Informationsstufe
+und
+Interventionsstufen
+
+§ 4
+Wird einer der Schwellenwerte gemäss nachfolgender Tabelle grossräumig überschritten und stellt das Departement fest, dass für die folgenden
+drei Tage eine stabile Wetterlage (Inversionslage) prognostiziert wird, gilt
+die Informationsstufe, die Interventionsstufe 1 beziehungsweise die
+Interventionsstufe 2 als erreicht.
+
+Feinstaub
+(PM10)
+Tagesmittelwert 1
+
+Informationsstufe
+
+Interventionsstufe 1
+
+Interventionsstufe 2
+
+Das Anderthalbfache des
+IGW
+
+Das Doppelte
+des IGW
+
+Das Dreifache
+des IGW
+
+)
+
+Massnahmen der
+Informationsstufe
+
+Massnahmen der
+Interventionsstufen
+
+§ 5
+1
+Ist die Informationsstufe erreicht, informiert das Departement die
+Bevölkerung über die aktuelle Situation.
+2
+Es veröffentlicht Verhaltensempfehlungen.
+3
+Es ruft die Bevölkerung und die Gemeinden auf, die Schadstoffemissionen freiwillig zu vermindern beziehungsweise entsprechende Vorkehrungen zu veranlassen.
+§ 6
+Ist die Interventionsstufe 1 erreicht, ist es im belasteten Gebiet verboten,
+a) Feststoff-Feuerungen, wie Cheminées und ähnliche Anlagen, zu
+betreiben, die für die Raumheizung nicht zwingend nötig sind
+(Zweitfeuerungen); ausgenommen sind Anlagen mit Filtern zur Feinstaubabscheidung und solche, die mit dem Qualitätssiegel von Holzenergie Schweiz ausgezeichnet sind,
+b) Feuer jeder Art im Freien zu entfachen.
+2
+Ist die Interventionsstufe 2 erreicht, kann das Departement weitere Einschränkungen erlassen, wie namentlich das Verbot des Einsatzes von
+dieselbetriebenen Geräten, Maschinen und Fahrzeugen mit hohen
+Partikelemissionen.
+1
+
+1) Immissionsgrenzwert (IGW) gemäss Anhang 7 der Luftreinhalte-Verordnung
+
+vom 16. Dezember 1985 (LRV; SR 814.318.142.1) = 50 µg/m3
+
+2
+
+Feinstaubverordnung
+
+781.313
+
+3
+Das Departement bezeichnet das belastete Gebiet und informiert die
+betroffenen Gemeinden direkt und die Bevölkerung über die Medien über
+die geltenden Massnahmen.
+
+§ 7
+Ist eine der Interventionsstufen erreicht, kann das Departement Mass- Verkehrsmassder
+nahmen nach Art. 3 des Strassenverkehrsgesetzes (SVG) vom nahmen
+Interventions19. Dezember
+1958 1)
+anordnen,
+insbesondere
+generelle stufen
+Geschwindigkeitsbeschränkungen oder Überholverbote für den Schwerverkehr auf verkehrlich stark belasteten Abschnitten.
+§ 8
+Die Gemeinden überprüfen die Einhaltung der Massnahmen nach § 6 Kontrolle
+mit Stichproben.
+2
+Sie ahnden Verstösse gegen § 6 nach den Strafbestimmungen des Baugesetzes 2).
+1
+
+§ 9
+1
+Wird der Schwellenwert gemäss der Tabelle in § 4 wieder grossräumig Aufhebung der
+eingehalten und stellt das Departement fest, dass eine entsprechende Massnahmen
+Veränderung der Wetterlage prognostiziert wird, hebt es die angeordneten
+Massnahmen auf.
+2
+Das Departement informiert die Gemeinden und die Bevölkerung über
+die Aufhebung der Massnahmen.
+§ 10
+1
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt Inkrafttreten;
+Geltungsdauer
+am 15. Januar 2007 in Kraft.
+2
+Sie gilt bis zum 31. März 2010.
+
+1) SR 741.01
+2) SAR 713.100
+
+3
