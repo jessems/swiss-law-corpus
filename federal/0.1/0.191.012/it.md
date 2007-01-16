@@ -4,8 +4,8 @@ sr: "0.191.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2058_2058_2058"
 title: "Protocollo di firma facoltativa del 18 aprile 1961 alla Convenzione di Vienna sulle relazioni diplomatiche concernenti l'acquisto della cittadinanza"
 lang: "it"
-version: "2003-03-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2058_2058_2058/20030318/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2058_2058_2058-20030318-it-pdf-a.pdf"
+version: "2007-01-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2058_2058_2058/20070117/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2058_2058_2058-20070117-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 23 marzo 19902
 Strumento d’adesione depositato dalla Svizzera il 12 giugno 1992
 Entrato in vigore per la Svizzera il 12 luglio 1992
 
-(Stato 12 agosto 2003)
+(Stato 17 gennaio 2007)
 
 Gli Stati parte al presente Protocollo e alla Convenzione di Vienna sulle relazioni
 diplomatiche3,
@@ -31,18 +31,17 @@ animati dal desiderio di stabilire, per quanto li concerne, regole inerenti all�
 della cittadinanza da parte dei membri delle loro missioni diplomatiche nonché dei
 familiari che con questi convivono,
 hanno convenuto quanto segue:
-
 Art. I
 Ai fini del presente Protocollo, la locuzione «membri della missione» designa, come
 definito dall’articolo 1 lettera b) della Convenzione, «il capomissione e i membri del
 personale della missione».
 Art. II
-I membri della missione e i familiari che con loro convivono non acquistano la cittadinanza dello Stato accreditatario semplicemente per effetto della sua legislazione.
+I membri della missione e i familiari che con loro convivono non acquistano la
+cittadinanza dello Stato accreditatario semplicemente per effetto della sua legislazione.
 Art. III
 Il presente Protocollo è aperto alla firma di tutti gli Stati che diverranno Parti alla
 Convenzione, come segue: fino al 31 ottobre 1961, al Ministero federale degli Affari
 esteri dell’Austria, e successivamente, fino al 31 marzo 1962, alla sede dell’Organizzazione delle Nazioni Unite a Nuova York.
-
 RU 1992 2058; FF 1987 III 307
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -65,8 +64,8 @@ Art. V
 Il presente Protocollo rimane aperto all’adesione di tutti gli Stati che diverranno
 Parti alla Convenzione. Gli strumenti d’adesione saranno depositati presso il Segretario generale dell’Organizzazione delle Nazioni Unite.
 Art. VI
-1. Il presente Protocollo entra in vigore lo stesso giorno della Convenzione oppure
-il trentesimo giorno che segue quello del deposito del secondo strumento di ratificazione del Protocollo o di adesione allo stesso presso il Segretario generale
+1. Il presente Protocollo entra in vigore lo stesso giorno della Convenzione oppure il
+trentesimo giorno che segue quello del deposito del secondo strumento di ratificazione del Protocollo o di adesione allo stesso presso il Segretario generale
 dell’Organizzazione delle Nazioni Unite, se questo giorno cade più tardi.
 2. Per ogni Stato che l’avrà ratificato o vi avrà aderito dopo che sia entrato in vigore
 conformemente al paragrafo 1 del presente articolo, il Protocollo entra in vigore il
@@ -99,12 +98,13 @@ Fatto a Vienna il diciotto aprile millenovecentosessantuno.
 
 Acquisto della cittadinanza
 
-Campo di applicazione del protocollo il 18 marzo 2003
+Campo d'applicazione il 17 gennaio 20074
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-Dichiarazione di successione (S)
+Dichiarazione di
+successione (S)
 
 Argentina
 Belgio
@@ -114,12 +114,13 @@ Cambogia
 Congo (Kinshasa)
 Corea (Sud)
 Danimarca
+Dominicana, Repubblica
 Egitto
 Estonia
 Filippine
 Finlandia
 Gabon
-Germania*
+Germania
 Guinea
 India
 Indonesia
@@ -129,24 +130,20 @@ Islanda
 Italia
 Kenya
 Laos
+Liberia
 Libia
 Macedonia
 Madagascar
 Malawi
 Malaysia
 Marocco
+Montenegro
 Myanmar
 Nepal
 Nicaragua
 Niger
 Norvegia
-Oman
-Paesi Bassi*
-Antille olandesi
-Panama
-Paraguay
-Rep. Centrafricana
-Repubblica Dominicana
+Nuova Zelandaa
 
 10 ottobre
 2 maggio
@@ -156,6 +153,7 @@ Repubblica Dominicana
 15 luglio
 7 marzo
 2 ottobre
+14 gennaio
 9 giugno
 21 ottobre
 15 novembre
@@ -171,24 +169,22 @@ Repubblica Dominicana
 25 giugno
 1° luglio
 3 dicembre
+16 settembre
 7 giugno
 18 agosto
 31 luglio
 29 aprile
 9 novembre
 23 febbraio
+23 ottobre
 7 marzo
 28 settembre
 9 gennaio
 28 marzo
 24 ottobre
-31 maggio
-7 settembre
-7 settembre
-4 dicembre
-23 dicembre
-19 marzo
-14 gennaio
+5 settembre
+
+4
 
 Entrata in vigore
 
@@ -200,6 +196,7 @@ Entrata in vigore
 1976 A
 1977
 1968
+1964
 1964 A
 1991 A
 1965
@@ -215,108 +212,91 @@ Entrata in vigore
 1969
 1965 A
 1962 A
+2005 A
 1977 A
 1993 S
 1963 A
 1980 A
 1965 A
 1977 A
+2006 S
 1980 A
 1965 A
 1990 A
 1966 A
 1967
-1974 A
-1984 A
-1984 A
-1963 A
-1969 A
-1973
-1964
+2003 A
 
 24 aprile
+1964
 1° giugno
+1968
 6 marzo
-11 maggio
-30 settembre
-14 agosto
-6 aprile
-1° novembre
-9 luglio
-20 novembre
-15 dicembre
-8 gennaio
-24 aprile
-11 dicembre
-9 febbraio
-14 novembre
-4 luglio
-5 marzo
-24 aprile
-17 giugno
-25 luglio
-31 luglio
-24 aprile
-7 luglio
-8 settembre
-24 aprile
-29 maggio
-9 dicembre
-25 marzo
-6 aprile
-28 ottobre
-8 febbraio
-27 aprile
-23 novembre
-30 giugno
-7 ottobre
-7 ottobre
-24 aprile
-22 gennaio
-18 aprile
-24 aprile
-
-1964
-1968
 1992
+11 maggio
 1969
-1965
+30 settembre 1965
+14 agosto
 1976
+6 aprile
 1977
-1968
+1° novembre 1968
+24 aprile
 1964
-1991
-1965
+9 luglio
+1964
+20 novembre 1991
+15 dicembre 1965
+8 gennaio
 1970
+24 aprile
 1964
-1964
+11 dicembre 1964
+9 febbraio
 1968
-1965
+14 novembre 1965
+4 luglio
 1982
+5 marzo
 1965
+24 aprile
 1964
+17 giugno
 1971
+25 luglio
 1969
+31 luglio
 1965
+24 aprile
 1964
+16 ottobre
+2005
+7 luglio
 1977
-1991
+8 settembre 1991
+24 aprile
 1964
+29 maggio
 1980
-1965
+9 dicembre 1965
+25 marzo
 1977
+3 giugno
+2006
+6 aprile
 1980
+28 ottobre
 1965
+8 febbraio
 1990
+27 aprile
 1966
-1967
-1974
-1984
-1984
-1964
-1970
-1973
-1964
+23 novembre 1967
+5 ottobre
+2003
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 3
 
@@ -328,9 +308,17 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
-Dichiarazione di successione (S)
+Dichiarazione di
+successione (S)
 
-Serbia e Montenegro
+Oman
+Paesi Bassi*
+Antille olandesi
+Aruba
+Panama
+Paraguay
+Rep. Centrafricana
+Serbia
 Sri Lanka
 Suriname
 Svezia
@@ -339,6 +327,13 @@ Tanzania
 Thailandia
 Tunisia
 
+31 maggio
+7 settembre
+7 settembre
+30 dicembre
+4 dicembre
+23 dicembre
+19 marzo
 12 marzo
 31 luglio
 28 ottobre
@@ -349,9 +344,17 @@ Tunisia
 24 gennaio
 
 *
+a
 
 Entrata in vigore
 
+1974 A
+1984 A
+1984 A
+1985
+1963 A
+1969 A
+1973
 2001 S
 1978 A
 1992 A
@@ -361,6 +364,13 @@ Entrata in vigore
 1985
 1968 A
 
+30 giugno
+7 ottobre
+7 ottobre
+1° gennaio
+24 aprile
+22 gennaio
+18 aprile
 27 aprile
 30 agosto
 27 novembre
@@ -370,6 +380,13 @@ Entrata in vigore
 22 febbraio
 23 febbraio
 
+1974
+1984
+1984
+1986
+1964
+1970
+1973
 1992
 1978
 1992
@@ -379,7 +396,8 @@ Entrata in vigore
 1985
 1968
 
-Dichiarazione vedi qui appresso
+Riserve e dichiarazioni, vedi qui appresso.
+La Conv. non s'applica alle Isole Tokelau.
 
 Dichiarazione
 Paesi Bassi
