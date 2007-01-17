@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 10.03"
 title: "Règlement sur les émoluments de l'administration cantonale"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/176344/fr"
+version: "2007-01-18"
+source: "https://www.lexfind.ch/tolv/176345/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31503"
 format: "pdf"
 ---
@@ -41,28 +41,26 @@ Lors de l'élaboration du budget annuel, les départements sont tenus d'examiner
 
 Chapitre II Chancellerie d'Etat
 Art. 7 (5) Arrêtés du Conseil d'Etat
-Professions diverses
-
-a) autorisation de pratiquer en qualité de :
+a) Autorisation de pratiquer en qualité de :
 1° agent d'affaires
 
-350 F
+500 F (19)
 
 2° agent en fonds de commerce
 
-350 F
+500 F (19)
 
 3° agent de renseignements commerciaux
 
-350 F
+500 F (19)
 
 4° détective privé
 
-350 F
+500 F (19)
 
 b) Brevet de notaire
 
-1 200 F
+2 000 F(19)
 
 c) Brevet d'avocat
 
@@ -70,7 +68,7 @@ c) Brevet d'avocat
 
 d) Inscription au tableau des avocats-stagiaires
 
-100 F
+150 F (18)
 
 e) Brevet d'huissier judiciaire
 
@@ -80,65 +78,46 @@ f) Autorisation de plaider (art. 133 loi sur l'organisation judiciaire)
 
 150 F
 
+g) Naturalisation
+
+350 F (19)
+
+h) Arrêtés divers
+
+20 à 1 000 F (19)
+
 [Art. 7A, 7B] (17)
 Art. 8 (4) Divers
-a)(2)
-b)
+a) Extrait de registre
 
-Arrêtés divers (5)
+5 F (19)
 
-20 à 1 000 F
-
-c)
-
-Extrait de registre
-
-5F
-
-d)
-
-Carte de légitimation des agents de renseignements et de leurs employés (art. 16 du règlement d'exécution de la loi sur les agents intermédiaires) :
+b) Carte de légitimation des agents de renseignements et de leurs employés (art. 16 du règlement d'exécution de la loi sur les agents intermédiaires) :
 1° délivrance
 
 100 F
 
-2° duplicata(11)
+2° duplicata
 
-60 F
+60 F(19)
 
 Art. 9 (4) Nationalité et identité
-a)(10)
-b)(13)
-c)(10)
-d)
+a) Certificat de nationalité
 
-Certificat de nationalité(10)
+30 F(19)
 
-20 F
+b) Certificat de vie
 
-e)
+1 F (19)
 
-Certificat de vie
+c) Carte de renseignements
 
-1F
+8 F (19)
 
-f)
+d) Contrôle d'identité pour demande de casier judiciaire 10 F(19)
+e) Acte de signalement
 
-Carte de renseignements
-
-5F
-
-g)
-
-Contrôle d'identité pour demande de casier judiciaire
-
-5F
-
-h)
-
-Acte de signalement
-
-5F
+10 F(19)
 
 Chapitre III Administration cantonale
 
@@ -147,7 +126,7 @@ Pour les recherches diverses, la chancellerie et les départements perçoivent u
 Art. 10A(6) Reproduction de documents
 Par photocopie de page ou fraction de page, la chancellerie et les départements perçoivent un émolument de 2 F, et de 1 F à partir de la 11 e page.
 
-Chapitre IV Dispositions finales
+Chapitre IV Dispositions finales et transitoires
 Art. 11(4) Clause abrogatoire
 Le règlement sur les émoluments de chancellerie, du 23 août 1967, est abrogé.
 Art. 12(4) Entrée en vigueur
@@ -164,7 +143,7 @@ Intitulé
 
 B 4 10.03
 
-R sur les émoluments de l'administration cantonale
+R sur les émoluments de l’administration cantonale
 
 Date d'adoption
 
@@ -210,9 +189,13 @@ Entrée en vigueur
 
 30.05.2005
 22.08.2006
+13.12.2006
+10.01.2007
 
 07.06.2005
 01.09.2006
+01.01.2007
+18.01.2007
 
 Modifications :
 1. n. : 2/f
@@ -235,3 +218,13 @@ n.t. : 7A (sous-note), 7A/a 15°, 7B/a 1°-2°, 7B/b 1°-2°;
 a. : 7A/a 19°, 7A/b 15°, 7B/a 5°, 7B/b 3°, 7B/b 6°
 16. a. : 7B/a 3°, 7B/b 4°
 17. a. : 7A, 7B
+18. n.t. : 7/d, 9/d, 9/f, 9/g, 9/h
+19. n. : 7/g, 7/h;
+n.t. : 7/a, 7/b;
+a. : 7 (sous-note), 8/b ( d. : 8/c-d
+
+8/a-b), 9/a-c (d. : 9/d-h
+
+9/a-e)
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
