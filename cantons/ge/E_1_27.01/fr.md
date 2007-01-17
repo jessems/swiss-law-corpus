@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "E 1 27.01"
 title: "Règlement d'application de la loi sur le partenariat"
 lang: "fr"
-version: "2001-05-05"
-source: "https://www.lexfind.ch/tolv/176936/fr"
+version: "2007-01-18"
+source: "https://www.lexfind.ch/tolv/176941/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31554"
 format: "pdf"
 ---
 
 Règlement d'application de la loi sur le
 partenariat
+(RPart-GE)
 
 E 1 27.01
 
@@ -61,29 +62,21 @@ b) un notaire exerçant dans le canton de Genève.
 4 Le mariage, le décès et la déclaration d'absence d'un des partenaires mettent fin au partenariat. Ils sont inscrits comme tels au registre cantonal du partenariat.
 Art. 7 Emoluments
 1 Les émoluments suivants sont dus en matière de partenariat :
-a)
-
-déclaration de partenariat
-
-100 F
-
-b)
-
-certificat de partenariat et enregistrement du partenariat
-
-100 F
-
-c)
-
-déclaration unilatérale de résiliation de partenariat
+a) déclaration de partenariat
 
 150 F
 
-d)
+b) certificat de partenariat et enregistrement du partenariat
 
-déclaration commune de résiliation de partenariat
+150 F
 
-100 F
+c) déclaration unilatérale de résiliation de partenariat
+
+200 F
+
+d) déclaration commune de résiliation de partenariat
+
+150 F (1)
 
 2 Les notaires perçoivent les émoluments prévus à l'alinéa 1, lettres a, c et d, pour les déclarations qu'ils reçoivent eux-mêmes.
 Art. 8 Entrée en vigueur
@@ -97,12 +90,17 @@ E 1 27.01
 
 R d'application de la loi sur le partenariat
 
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 Date d'adoption
-02.05.2001
 
 Entrée en vigueur
+
+02.05.2001
+
 05.05.2001
+
+10.01.2007
+
+18.01.2007
+
+Modification :
+1. n.t. : 7/1
