@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Convenzione di Stoccolma del 22 maggio 2001 sugli inquinanti organici persistenti (Convenzione POP) (con allegati)"
 lang: "it"
-version: "2005-11-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20051110/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20051110-it-pdf-a.pdf"
+version: "2007-01-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20070118/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20070118-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 2 giugno 20032
 Ratificata con strumenti depositati dalla Svizzera il 30 luglio 2003
 Entrata in vigore per la Svizzera il 17 maggio 2004
 
-(Stato 14 marzo 2006)
+(Stato 18 gennaio 2007)
 
 Le Parti alla presente Convenzione,
 riconoscendo che gli inquinanti organici persistenti possiedono proprietà tossiche,
@@ -2260,13 +2260,15 @@ gestione dei rischi.
 
 Inquinanti organici persistenti
 
-Campo di applicazione il 10 novembre 2005
+Campo d'applicazione il 5 marzo 20076
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Albania
+Algeria
+Angola
 Antigua e Barbuda
 Argentina*
 Armenia
@@ -2274,8 +2276,10 @@ Australia*
 Austria*
 Azerbaigian
 Bahamas
+Bahrein*
 Barbados
 Belarus
+Belgio*
 Benin
 Bolivia
 Botswana*
@@ -2283,7 +2287,10 @@ Brasile
 Bulgaria
 Burkina Faso
 Burundi
+Cambogia
 Canada*
+Capo Verde
+Ceca, Repubblica
 Ciad
 Cile
 Cina*
@@ -2299,18 +2306,10 @@ Dominica
 Ecuador
 Egitto
 Emirati Arabi Uniti
-Eritrea
-Etiopia
-Figi
-Filippine
-Finlandia
-Francia
-Germania
-Ghana
-Giappone
-Gibuti
 
 4 ottobre
+22 settembre
+23 ottobre
 10 settembre
 25 gennaio
 26 novembre
@@ -2318,8 +2317,10 @@ Gibuti
 27 agosto
 13 gennaio
 3 ottobre
+31 gennaio
 7 giugno
 3 febbraio
+25 maggio
 5 gennaio
 3 giugno
 28 ottobre
@@ -2327,7 +2328,10 @@ Gibuti
 20 dicembre
 31 dicembre
 2 agosto
+25 agosto
 23 maggio
+1° marzo
+6 agosto
 10 marzo
 20 gennaio
 13 agosto
@@ -2343,20 +2347,14 @@ Gibuti
 7 giugno
 2 maggio
 11 luglio
-10 marzo
-9 gennaio
-20 giugno
-27 febbraio
-3 settembre
-17 febbraio
-25 aprile
-30 maggio
-30 agosto
-11 marzo
+
+6
 
 Entrata in vigore
 
 2004
+2006
+2006 A
 2003
 2005
 2003
@@ -2364,8 +2362,10 @@ Entrata in vigore
 2002
 2004 A
 2005
+2006
 2004 A
 2004 A
+2006
 2004
 2003
 2002 A
@@ -2373,7 +2373,10 @@ Entrata in vigore
 2004
 2004
 2005
+2006
 2001
+2006 A
+2002
 2004
 2005
 2004
@@ -2389,18 +2392,10 @@ Entrata in vigore
 2004
 2003
 2002
-2005 A
-2003
-2001
-2004
-2002
-2004
-2002
-2003
-2002 A
-2004
 
 2 gennaio
+21 dicembre
+21 gennaio
 17 maggio
 25 aprile
 17 maggio
@@ -2408,8 +2403,10 @@ Entrata in vigore
 17 maggio
 17 maggio
 1° gennaio
+1° maggio
 5 settembre
 17 maggio
+23 agosto
 17 maggio
 17 maggio
 17 maggio
@@ -2417,6 +2414,9 @@ Entrata in vigore
 20 marzo
 31 marzo
 31 ottobre
+23 novembre
+17 maggio
+30 maggio
 17 maggio
 8 giugno
 20 aprile
@@ -2433,18 +2433,10 @@ Entrata in vigore
 5 settembre
 17 maggio
 17 maggio
-8 giugno
-17 maggio
-17 maggio
-27 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-9 giugno
 
 2005
+2006
+2007
 2004
 2005
 2004
@@ -2452,9 +2444,23 @@ Entrata in vigore
 2004
 2004
 2006
+2006
+2004
+2004
+2006
 2004
 2004
 2004
+2004
+2005
+2005
+2005
+2006
+2004
+2006
+2004
+2004
+2005
 2004
 2004
 2004
@@ -2463,30 +2469,15 @@ Entrata in vigore
 2005
 2004
 2004
-2005
-2004
-2004
-2004
-2005
-2005
-2005
 2004
 2004
 2004
 2004
 2004
-2004
-2004
-2005
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
 41
 
 0.814.03
@@ -2498,21 +2489,41 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Eritrea
+Etiopia
+Figi
+Filippine
+Finlandia
+Francia
+Gambia
+Georgia
+Germania
+Ghana
+Giappone
+Gibuti
 Giordania
+Grecia
 Honduras
+India*
+Iran
 Islanda
 Isole Cook
 Isole Marshall
 Kenya
 Kiribati
+Kuwait
+Laos
 Lesotho
 Lettonia
 Libano
 Liberia
 Libia
 Liechtenstein*
+Lituania
 Lussemburgo
 Macedonia
+Madagascar
+Maldive
 Mali
 Marocco
 Mauritania
@@ -2523,9 +2534,209 @@ Moldova*
 Monaco
 Mongolia
 Mozambico
+
+10 marzo
+9 gennaio
+20 giugno
+27 febbraio
+3 settembre
+17 febbraio
+28 aprile
+4 ottobre
+25 aprile
+30 maggio
+30 agosto
+11 marzo
+8 novembre
+3 maggio
+23 maggio
+13 gennaio
+6 febbraio
+29 maggio
+29 giugno
+27 gennaio
+24 settembre
+7 settembre
+12 giugno
+28 giugno
+23 gennaio
+28 ottobre
+3 gennaio
+23 maggio
+14 giugno
+3 dicembre
+5 dicembre
+7 febbraio
+27 maggio
+18 novembre
+17 ottobre
+5 settembre
+15 giugno
+22 luglio
+13 luglio
+10 febbraio
+15 luglio
+7 aprile
+20 ottobre
+30 aprile
+31 ottobre
+
+42
+
+Entrata in vigore
+
+2005 A
+2003
+2001
+2004
+2002
+2004
+2006
+2006
+2002
+2003
+2002 A
+2004
+2004
+2006
+2005
+2006
+2006
+2002
+2004 A
+2003 A
+2004
+2004
+2006
+2006
+2002
+2004
+2003
+2002 A
+2005 A
+2004
+2006
+2003
+2004
+2005
+2006 A
+2003
+2004
+2005
+2004
+2003
+2005
+2004
+2004
+2004
+2005
+
+8 giugno
+17 maggio
+17 maggio
+27 maggio
+17 maggio
+17 maggio
+27 luglio
+2 gennaio
+17 maggio
+17 maggio
+17 maggio
+9 giugno
+6 febbraio
+1° agosto
+21 agosto
+13 aprile
+7 maggio
+17 maggio
+27 settembre
+17 maggio
+23 dicembre
+6 dicembre
+10 settembre
+26 settembre
+17 maggio
+26 gennaio
+17 maggio
+17 maggio
+12 settembre
+3 marzo
+5 marzo
+17 maggio
+25 agosto
+16 febbraio
+15 gennaio
+17 maggio
+13 settembre
+20 ottobre
+11 ottobre
+17 maggio
+13 ottobre
+6 luglio
+18 gennaio
+29 luglio
+29 gennaio
+
+2005
+2004
+2004
+2004
+2004
+2004
+2006
+2007
+2004
+2004
+2004
+2004
+2005
+2006
+2005
+2006
+2006
+2004
+2004
+2004
+2004
+2004
+2006
+2006
+2004
+2005
+2004
+2004
+2005
+2005
+2007
+2004
+2004
+2006
+2007
+2004
+2004
+2005
+2004
+2004
+2005
+2004
+2005
+2004
+2006
+
+0.814.03
+
+Inquinanti organici persistenti
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
 Myanmar
 Namibia
 Nauru
+Nicaragua
+Niger
 Nigeria
 Niue
 Norvegia
@@ -2539,39 +2750,39 @@ Perù
 Portogallo
 Qatar
 Regno Unito
-Repubblica Ceca
 Romania
 Ruanda
 Saint Kitts e Nevis
+Saint Lucia
+Saint Vincent e Grenadine
+Salomone, Isole
+Samoa
+São Tomé e Príncipe
+Senegal
+Sierra Leone
+Singapore
+Siria
+Slovacchia*
+Slovenia*
+Spagna
+Sri Lanka
+Sudafrica
+Sudan
+Svezia
+Svizzera
+Swaziland
+Tanzania
+Thailandia
+Togo
+Trinidad e Tobago
+Tunisia
+Tuvalu
 
-8 novembre
-23 maggio
-29 maggio
-29 giugno
-27 gennaio
-24 settembre
-7 settembre
-23 gennaio
-28 ottobre
-3 gennaio
-23 maggio
-14 giugno
-3 dicembre
-7 febbraio
-27 maggio
-5 settembre
-15 giugno
-22 luglio
-13 luglio
-10 febbraio
-15 luglio
-7 aprile
-20 ottobre
-30 aprile
-31 ottobre
 19 aprile
 24 giugno
 9 maggio
+1° dicembre
+12 aprile
 24 maggio
 2 settembre
 11 luglio
@@ -2585,89 +2796,87 @@ Saint Kitts e Nevis
 15 luglio
 10 dicembre
 17 gennaio
-6 agosto
 28 ottobre
 5 giugno
 21 maggio
-
-42
+4 ottobre
+15 settembre
+28 luglio
+4 febbraio
+12 aprile
+8 ottobre
+26 settembre
+24 maggio
+5 agosto
+5 agosto
+4 maggio
+28 maggio
+22 dicembre
+4 settembre
+29 agosto
+8 maggio
+30 luglio
+13 gennaio
+30 aprile
+31 gennaio
+22 luglio
+13 dicembre
+17 giugno
+19 gennaio
 
 Entrata in vigore
 
+2004 A
+2005 A
+2002
+2005
+2006
 2004
 2005
 2002
+2004
+2005
+2002
+2003
+2003
+2004
+2005
+2004
 2004 A
+2005
+2004
+2002 A
+2004 A
+2002 A
+2005 A
+2004 A
+2002
+2006
+2003
 2003 A
-2004
-2004
-2002
-2004
-2003
-2002 A
-2005 A
-2004
-2003
-2004
-2003
-2004
 2005
-2004
-2003
-2005
-2004
-2004
-2004
-2005
-2004 A
-2005 A
-2002
-2004
 2005
 2002
 2004
-2005
-2002
-2003
-2003
 2004
 2005
-2004
-2004 A
-2005
 2002
+2006
+2002
+2003
+2006 A
+2004
+2005
 2004
 2002 A
+2004
 2004 A
 
-6 febbraio
-21 agosto
-17 maggio
-27 settembre
-17 maggio
-23 dicembre
-6 dicembre
-17 maggio
-26 gennaio
-17 maggio
-17 maggio
-12 settembre
-3 marzo
-17 maggio
-25 agosto
-17 maggio
-13 settembre
-20 ottobre
-11 ottobre
-17 maggio
-13 ottobre
-6 luglio
-18 gennaio
-29 luglio
-29 gennaio
 18 luglio
 22 settembre
 17 maggio
+1° marzo
+11 luglio
 22 agosto
 1° dicembre
 17 maggio
@@ -2681,35 +2890,38 @@ Entrata in vigore
 13 ottobre
 10 marzo
 17 aprile
-17 maggio
 26 gennaio
 17 maggio
 19 agosto
+17 maggio
+14 dicembre
+26 ottobre
+17 maggio
+11 luglio
+17 maggio
+17 maggio
+22 agosto
+3 novembre
+17 maggio
+2 agosto
+26 agosto
+22 marzo
+17 maggio
+27 novembre
+17 maggio
+17 maggio
+13 aprile
+29 luglio
+1° maggio
+20 ottobre
+17 maggio
+15 settembre
+17 maggio
 
-2005
-2005
-2004
-2004
-2004
-2004
-2004
 2004
 2005
 2004
-2004
-2005
-2005
-2004
-2004
-2004
-2004
-2005
-2004
-2004
-2005
-2004
-2005
-2004
+2006
 2006
 2004
 2005
@@ -2718,183 +2930,97 @@ Entrata in vigore
 2005
 2004
 2004
-2005
-2004
-2004
 2004
 2004
 2005
 2004
 2005
 2005
+2005
+2004
+2004
 2004
 2005
 2004
 2004
+2006
+2004
+2004
+2005
+2005
+2004
+2004
+2004
+2006
+2004
+2006
+2004
+2004
+2006
+2004
+2005
+2004
+2004
+2004
+2004
+43
 
 0.814.03
 
-Inquinanti organici persistenti
+Protezione dell'equilibrio ecologico
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Saint Lucia
-Salomone, Isole
-Saint Vincent e Grenadine
-Samoa
-Senegal
-Sierra Leone
-Singapore
-Siria
-Slovacchia*
-Slovenia*
-Spagna
-Sudafrica
-Svezia
-Svizzera
-Tanzania
-Thailandia
-Togo
-Trinidad e Tobago
-Tunisia
-Tuvalu
 Uganda
 Uruguay
 Vanuatu*
 Venezuela*
 Vietnam
 Yemen
+Zambia
 
-4 ottobre
-28 luglio
-15 settembre
-4 febbraio
-8 ottobre
-26 settembre
-24 maggio
-5 agosto
-5 agosto
-4 maggio
-28 maggio
-4 settembre
-8 maggio
-30 luglio
-30 aprile
-31 gennaio
-22 luglio
-13 dicembre
-17 giugno
-19 gennaio
 20 luglio
 9 febbraio
 16 settembre
 19 aprile
 22 luglio
 9 gennaio
-
-*
-
-a
-b
+7 luglio
 
 Entrata in vigore
 
-2002 A
-2004 A
-2005 A
-2002
-2003
-2003 A
-2005
-2005
-2002
-2004
-2004
-2002
-2002
-2003
-2004
-2005
-2004
-2002 A
-2004
-2004 A
 2004 A
 2004
 2005
 2005
 2002
 2004
+2006
 
-17 maggio
-26 ottobre
-14 dicembre
-17 maggio
-17 maggio
-17 maggio
-22 agosto
-3 novembre
-17 maggio
-2 agosto
-26 agosto
-17 maggio
-17 maggio
-17 maggio
-29 luglio
-1° maggio
-20 ottobre
-17 maggio
-15 settembre
-17 maggio
 18 ottobre
 17 maggio
 15 dicembre
 18 luglio
 17 maggio
 17 maggio
+5 ottobre
 
 2004
 2004
 2005
-2004
-2004
-2004
-2005
 2005
 2004
 2004
-2004
-2004
-2004
-2004
-2004
-2005
-2004
-2004
-2004
-2004
-2004
-2004
-2005
-2005
-2004
-2004
+2006
 
-Riserve e dichiarazioni.
-Le dichiarazioni non sono pubblicate nella RU. I testi francese e inglese si possono
-consultare sul sito internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione trattati internazionali, 3003 Berna.
-La Conv. non vale per le Isole Färoer e la Groenlandia.
-La Conv. non vale per Tokelau.
-
-43
-
-0.814.03
+* Dichiarazioni.
+Le dichiarazioni non sono pubblicate nella RU. I testi francese e inglese si possono consultare sul sito Internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ od
+ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
+internazionali, 3003 Berna.
+a La Conv. non vale per le Isole Färoer e la Groenlandia.
+b La Conv. non vale per Tokelau.
 
 44
-
-Protezione dell'equilibrio ecologico
