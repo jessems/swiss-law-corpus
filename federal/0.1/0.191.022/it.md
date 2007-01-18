@@ -4,26 +4,25 @@ sr: "0.191.022"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2062_2062_2062"
 title: "Protocollo di firma facoltativa del 24 aprile 1963 alla Convenzione di Vienna sulle relazioni consolari concernente l'acquisto della cittadinanza"
 lang: "it"
-version: "2001-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2062_2062_2062/20010215/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2062_2062_2062-20010215-it-pdf-a.pdf"
+version: "2007-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2062_2062_2062/20070119/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2062_2062_2062-20070119-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Traduzione1
 
+0.191.022
+
 Protocollo di firma facoltativa
 alla Convenzione di Vienna
 sulle relazioni consolari
 concernente l’acquisto della cittadinanza
-
-0.191.022
-
 Concluso a Vienna il 24 aprile 1963
 Approvato dall’Assemblea federale il 23 marzo 19902
 Strumento d’adesione depositato dalla Svizzera il 12 giugno 1992
 Entrato in vigore per la Svizzera il 12 luglio 1992
 
-(Stato 27 febbraio 2001)
+(Stato 19 gennaio 2007)
 
 Gli Stati parte al presente Protocollo e alla Convenzione di Vienna sulle relazioni
 consolari3,
@@ -33,7 +32,6 @@ animati dal desiderio di stabilire, per quanto li concerne, regole inerenti all�
 della cittadinanza da parte dei membri del loro posto consolare nonché dei familiari
 che con questi convivono,
 hanno convenuto quanto segue:
-
 Art. I
 Ai fini del presente Protocollo, la locuzione «membri del posto consolare» designa,
 come definito dall’articolo 1 paragrafo 1 lettera g) della Convenzione, «i funzionari,
@@ -49,7 +47,8 @@ dell’Organizzazione delle Nazioni Unite a Nuova York.
 
 RU 1992 2062; FF 1987 III 307
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
 2
 RU 1992 2056
 3
@@ -68,8 +67,8 @@ Art. V
 Il presente Protocollo rimane aperto all’adesione di tutti gli Stati che diverranno
 Parti alla Convenzione. Gli strumenti d’adesione saranno depositati presso il Segretario generale dell’Organizzazione delle Nazioni Unite.
 Art. VI
-1. Il presente Protocollo entra in vigore lo stesso giorno della Convenzione oppure
-il trentesimo giorno che segue quello del deposito del secondo strumento di ratificazione del Protocollo o di adesione allo stesso presso il Segretario generale
+1. Il presente Protocollo entra in vigore lo stesso giorno della Convenzione oppure il
+trentesimo giorno che segue quello del deposito del secondo strumento di ratificazione del Protocollo o di adesione allo stesso presso il Segretario generale
 dell’Organizzazione delle Nazioni Unite, se questo giorno cade più tardi.
 2. Per ogni Stato che l’avrà ratificato o vi avrà aderito dopo che sia entrato in vigore
 conformemente al paragrafo 1 del presente articolo, il Protocollo entra in vigore il
@@ -87,7 +86,8 @@ il giorno in cui il presente Protocollo entra in vigore, conformemente
 all’articolo VI.
 
 Art. VIII
-L’originale del presente Protocollo, i cui testi cinese, francese, inglese, russo e spagnolo fanno parimente fede, sarà depositato presso il Segretario generale
+L’originale del presente Protocollo, i cui testi cinese, francese, inglese, russo e
+spagnolo fanno parimente fede, sarà depositato presso il Segretario generale
 dell’Organizzazione delle Nazioni Unite, che ne invierà copia certificata conforme a
 tutti gli Stati menzionati nell’articolo III.
 In fede di che, i plenipotenziari sottoscritti, debitamente autorizzati dai loro governi,
@@ -101,16 +101,17 @@ Fatto a Vienna il ventiquattro aprile millenovecentosessantatre.
 
 Acquisto della cittadinanza
 
-Campo d’applicazione del protocollo il 15 febbraio 2001
+Campo d'applicazione il 19 gennaio 20074
 Stati partecipanti
 
-Ratificazione
+Ratifica
 Adesione (A)
 
 Belgio
 Bulgaria
 Corea (Sud)
 Danimarca
+Dominicana, Repubblica
 Egitto
 Estonia
 Filippine
@@ -133,25 +134,23 @@ Nepal
 Nicaragua
 Niger
 Norvegia
+Nuova Zelandaa
 Oman
 Paesi Bassi*
 Antille olandesi
 Aruba
 Panama
 Paraguay
-Repubblica dominicana
 Senegal
 Siria
+Suriname
 Svezia
-Svizzera
-Surinam
-Thailandia
-Tunisia
 
 9 settembre
 11 luglio
 7 marzo
 15 novembre
+4 marzo
 21 giugno
 21 ottobre
 15 novembre
@@ -174,20 +173,19 @@ Tunisia
 9 gennaio
 21 giugno
 13 febbraio
+5 settembre
 31 maggio
 17 dicembre
 17 dicembre
 17 dicembre
 28 agosto
 23 dicembre
-4 marzo
 29 aprile
 21 giugno
-19 marzo
-12 giugno
 11 settembre
-15 aprile
-24 gennaio
+19 marzo
+
+4
 
 Entrata in vigore
 
@@ -195,6 +193,7 @@ Entrata in vigore
 1989 A
 1977 A
 1972
+1964
 1965 A
 1991 A
 1965 A
@@ -217,25 +216,23 @@ Entrata in vigore
 1990 A
 1978 A
 1980
+2003 A
 1974 A
 1985 A
-1985 A
-1985 A
+1985
+1985
 1967
 1969 A
-1964
 1966 A
 1965 A
-1974
-1992 A
 1980 A
-1999 A
-1968 A
+1974
 
 9 ottobre
 10 agosto
 6 aprile
 15 dicembre
+17 marzo
 17 marzo
 20 novembre
 17 marzo
@@ -258,6 +255,7 @@ Entrata in vigore
 8 febbraio
 21 luglio
 14 marzo
+5 ottobre
 30 giugno
 16 gennaio
 16 gennaio
@@ -266,17 +264,14 @@ Entrata in vigore
 22 gennaio
 17 marzo
 17 marzo
-17 marzo
-18 aprile
-12 luglio
 11 ottobre
-15 maggio
-23 febbraio
+18 aprile
 
 1970
 1989
 1977
 1972
+1967
 1967
 1991
 1967
@@ -294,11 +289,12 @@ Entrata in vigore
 1973
 1967
 1981
-1967
+1977
 1967
 1990
 1978
 1980
+2003
 1974
 1986
 1986
@@ -307,20 +303,50 @@ Entrata in vigore
 1970
 1967
 1967
-1967
-1974
-1992
 1980
-1999
-1968
+1974
 
-* Con la dichiarazione qui appresso.
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 3
 
 0.191.022
 
 Relazioni consolari
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Svizzera
+Thailandia
+Tunisia
+
+12 giugno
+15 aprile
+24 gennaio
+
+*
+a
+
+Entrata in vigore
+
+1992 A
+1999 A
+1968 A
+
+12 luglio
+15 maggio
+23 febbraio
+
+1992
+1999
+1968
+
+Riserve e dichiarazioni, vedi qui appresso.
+Il Prot. non s'applica alle Isole Tokelau.
 
 Dichiarazione
 Paesi Bassi
