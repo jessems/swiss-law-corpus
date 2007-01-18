@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni legate a Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban"
 lang: "it"
-version: "2006-11-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20061121/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20061121-it-pdf-a.pdf"
+version: "2007-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20070119/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20070119-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti nei confronti
 delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban1
-del 2 ottobre 2000 (Stato 21 novembre 2006)
+del 2 ottobre 2000 (Stato 23 gennaio 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20022 sull’applicazione di
@@ -86,12 +86,12 @@ sono bloccati.
 
 zazioni menzionati nell’allegato 2 o mettere, direttamente o indirettamente, fondi o
 risorse economiche a loro disposizione.
-3 Il Segretariato di Stato dell’economia (SECO) può esentare i pagamenti per proget-
+3 La Segreteria di stato dell’economia (SECO)14 può esentare i pagamenti per pro-
 
-ti di democratizzazione o attività umanitarie dai divieti di cui ai capoversi 1 e 2.
+getti di democratizzazione o attività umanitarie dai divieti di cui ai capoversi 1 e 2.
 4 D’intesa con gli uffici competenti del Dipartimento federale degli affari esteri e del
 
-Dipartimento delle finanze, il SECO può eccezionalmente autorizzare prelievi da
+Dipartimento delle finanze, la SECO può eccezionalmente autorizzare prelievi da
 conti bloccati, trasferimenti di valori patrimoniali bloccati nonché la liberazione
 delle risorse economiche bloccate se servono a tutelare interessi svizzeri o a prevenire casi di rigore.
 Art. 4
@@ -101,28 +101,29 @@ Dichiarazione obbligatoria
 1 Le persone e le istituzioni che detengono o gestiscono averi che si deve presumere
 
 siano soggetti al blocco di cui all’articolo 3 capoverso 1 devono dichiararli senza
-indugio al SECO.
+indugio alla SECO.
 2 Le persone e le istituzioni che sono a conoscenza di risorse economiche presumi-
 
-bilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 3 capoverso 1 devono dichiararli senza indugio al SECO.14
+bilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 3 capoverso 1 devono dichiararli senza indugio alla SECO.15
 3 La dichiarazione deve indicare il nome del beneficiario, l’oggetto e l’importo degli
 
-averi e delle risorse economiche bloccati.15
-Art. 4a16
+averi e delle risorse economiche bloccati.16
+Art. 4a17
 
 Entrata in Svizzera e transito
 
 1 L’entrata in Svizzera e il transito attraverso la Svizzera sono vietati alle persone
 
-fisiche menzionate nell’allegato 2.17
-
+fisiche menzionate nell’allegato 2.18
 11
 12
 13
 14
+
 15
 16
 17
+18
 
 2
 
@@ -130,6 +131,9 @@ Abrogato dal n. I dell’O del 1° mag. 2002 (RU 2002 1646).
 Introdotti dal n. I dell’O dell’11 apr. 2001 (RU 2001 1353). Abrogati dal n. I dell’O del
 1° mag. 2002 (RU 2002 1646).
 Nuovo testo giusta il n. I dell’O del 18 mag. 2004 (RU 2004 2579).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
+modifica è stato tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 18 mag. 2004 (RU 2004 2579).
 Introdotto dal n. I dell’O del 18 mag. 2004 (RU 2004 2579).
 Introdotto dal n. I dell’O dell’11 apr. 2001 (RU 2001 1353).
@@ -142,17 +146,15 @@ Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 2 L’Ufficio
 
-federale della migrazione18 può, in conformità con le decisioni del
+federale della migrazione19 può, in conformità con le decisioni del
 Consiglio di sicurezza delle Nazioni Unite o per tutelare interessi svizzeri, accordare
 deroghe.
-Art. 4b19
+Art. 4b20
 
 Esecuzione del blocco delle risorse economiche
 
-Su indicazione del SECO, le autorità competenti adottano i provvedimenti necessari
-al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di
-un divieto di disporre dei beni oppure il pignoramento o il suggellamento di beni di
-lusso.
+Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni oppure il pignoramento o il suggellamento di
+beni di lusso.
 Art. 5
 
 Definizioni
@@ -164,7 +166,7 @@ Taliban: i «Taliban», «Talibani» o «Islamic Movement of Taliban»,
 compresi società, imprese, stabilimenti, enti e sottogruppi di loro proprietà o
 sotto il loro controllo;
 
-b.20 averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi,
+b.21 averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi,
 dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti,
 diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari;
 accrediti, polizze di carico, contratti di assicurazione, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento delle esportazioni;
@@ -174,16 +176,16 @@ blocco degli averi: l’impedimento di ogni atto che permetta la gestione o
 l’utilizzazione degli averi, fatte salve le normali operazioni effettuate dagli
 istituti finanziari;
 
-d.21 risorse economiche: i valori patrimoniali di ogni genere, indipendentemente
+d.22 risorse economiche: i valori patrimoniali di ogni genere, indipendentemente
 dal fatto che siano materiali o immateriali, mobili o immobili, in particolare
 gli immobili e i beni di lusso, fatti salvi gli averi di cui alla lettera b;
-e.22 blocco delle risorse economiche: l’impedimento del loro impiego per acquisire averi, merci o servizi, ivi comprese la vendita, la locazione o la costituzione in pegno di tali risorse.
+e.23 blocco delle risorse economiche: l’impedimento del loro impiego per acquisire averi, merci o servizi, ivi comprese la vendita, la locazione o la costituzione in pegno di tali risorse.
 
-18
 19
 20
 21
 22
+23
 
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
@@ -195,16 +197,16 @@ Introdotta dal n. I dell’O del 18 mag. 2004 (RU 2004 2579).
 3
 
 946.203
-Art. 5a23
+Art. 5a24
 
 Commercio con l’estero
 
 Controllo
 
-1 Il SECO effettua i controlli.
+1 La SECO effettua i controlli.
 2 Il controllo al confine compete all’Amministrazione federale delle dogane.
 
-Art. 624
+Art. 625
 
 Disposizioni penali
 
@@ -216,20 +218,20 @@ mente all’articolo 9 della legge sugli embarghi.
 viola l’articolo 4 della presente ordinanza è punito conformemente
 all’articolo 10 della legge sugli embarghi.
 
-3 Le infrazioni punibili conformemente agli articoli 9 e 10 della legge sugli embarghi sono perseguite e giudicate dal SECO; esso può ordinare sequestri o confische.
+3 Le infrazioni punibili conformemente agli articoli 9 e 10 della legge sugli embarghi sono perseguite e giudicate dalla SECO; esso può ordinare sequestri o confische.
 4 Sono fatti salvi gli articoli 11 e 14 capoverso 2 della legge sugli embarghi.
 
-Art. 7 a 1025
-Art. 1126
+Art. 7 a 1026
+Art. 1127
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 3 ottobre 2000.
 
-23
 24
 25
 26
+27
 
 4
 
@@ -245,9 +247,9 @@ Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
 
-Allegato 127
+Allegato 128
 
-27
+28
 
 Abrogato dal n. III cpv. 1 dell’O del 1° mag. 2002 (RU 2002 1646).
 
@@ -257,7 +259,7 @@ Abrogato dal n. III cpv. 1 dell’O del 1° mag. 2002 (RU 2002 1646).
 
 Commercio con l’estero
 
-Allegato 228
+Allegato 229
 (art. 1, 3 cpv. 1 e 2, art. 4 e 4a)
 
 Persone fisiche e giuridiche, gruppi e organizzazioni
@@ -283,17 +285,19 @@ mentre la seconda cifra rappresenta l’anno in cui il nome della persona o dell
 fisiche è menzionato anche nella scrittura originale (in genere, caratteri arabi o
 cirillici).
 
-28
+29
 
 6
 
 Nuovo testo giusta il n. I dell’O del DFE del 13 nov. 2006 (RU 2006 4559).
+Vedi anche la modifica del 15 gen. 2007 (RU 2007 171).
 L’aggiornamento dell’all. 2 è pubblicato ogni sei mesi nella RU. Il testo completo dell’all.
 2 nella sua ultima versione aggiornata e le modifiche successive possono essere ottenuti
-presso il Segretariato di Stato dell’economia (SECO), Settore Politica dei controlli
+presso la Segreteria di Stato dell’economia (SECO), Settore Politica dei controlli
 all’esportazione e sanzioni, Effingerstrasse 27, 3003 Berna. L’all. 2 e le sue modifiche
-possono essere consultati anche all’indirizzo internet: http://www.seco.admin.ch, cliccare
-su : Politica economica esterna, Sanzioni/Embarghi, Sanzioni della Svizzera. Fa stato unicamente la versione stampata.
+possono essere consultati anche all’indirizzo Internet: http://www.seco.admin.ch, cliccare
+su : Politica economica esterna, Sanzioni/Embarghi, Sanzioni della Svizzera. Fa stato
+unicamente la versione stampata.
 
 Provvedimenti nei confronti delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
@@ -3888,9 +3892,9 @@ Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
 
-Allegato 329
+Allegato 330
 
-29
+30
 
 Introdotto dal n. II cpv. 2 dell’O dell’11 apr. 2001 (RU 2001 1353). Abrogato dal
 n. III al. 1 dell’O del 1° mag. 2002 (RU 2002 1646).
