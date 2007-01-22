@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "E 2 05.04"
 title: "Règlement sur l'assistance juridique"
 lang: "fr"
-version: "2003-03-01"
-source: "https://www.lexfind.ch/tolv/174335/fr"
+version: "2007-01-23"
+source: "https://www.lexfind.ch/tolv/174338/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31322"
 format: "pdf"
 ---
 
 Règlement sur l'assistance juridique
+(RAJ)
 
 E 2 05.04
 
@@ -29,35 +30,39 @@ Requérant
 
 1 Toute personne physique dont les ressources sont insuffisantes pour assurer la défense de ses intérêts a droit à une assistance juridique aux conditions du présent règlement.
 2 Seul un justiciable domicilié dans le canton a droit, sauf circonstances particulières, à une assistance en matière extrajudiciaire.
-Art. 3 Objet
-1 L'assistance juridique est réservée aux procédures relevant des juridictions étatiques du canton.
+Art. 3 (2) Objet
+1 L'assistance juridique est réservée aux procédures relevant des juridictions étatiques du canton. Elle peut inclure le recours à un médiateur civil au sens des articles 71A à 71J de la
+loi de procédure civile, du 10 avril 1987, et à un médiateur pénal au sens des articles 115B et 197A du code de procédure pénale, du 29 septembre 1977.
 2 Elle est refusée :
 a) si les prétentions ou les moyens du requérant sont manifestement mal fondés ou procéduralement inadmissibles;
-b) pour une procédure ou des démarches qu'un justiciable n'entreprendrait ni ne soutiendrait à ses propres frais.
+b) pour une procédure ou des démarches qu'un justiciable raisonnable n'entreprendrait ni ne soutiendrait à ses propres frais.
 Art. 4 Etendue
 1 Une assistance juridique peut être limitée à une seule instance ou à certains actes de procédure. A défaut, elle inclut la dernière instance cantonale. Toute procédure ou démarche
 connexe doit faire l'objet d'une nouvelle requête.
-2 Une assistance partielle est octroyée au requérant qui peut prendre en charge une partie de ses frais de justice ou honoraires d'avocat. Elle peut être subordonnée au versement, par
-le bénéficiaire, d'une contribution mensuelle aux prestations de l'Etat.
-3 Elle ne couvre que les démarches ou les actes de procédures utiles à la défense des intérêts du bénéficiaire. Le juge saisi de la cause le lui rappelle en cas d'abus et en informe le
-service.
+2 La gratuité de l'assistance peut n'être que partielle ou être remplacée par l'octroi d'avances ou de facilités de paiement, dans la mesure où le requérant peut, immédiatement ou sur la
+durée, et sans porter atteinte à ses besoins fondamentaux et à ceux de sa famille, prendre en charge une partie de ses frais de justice ou honoraires d'avocat.(2)
+3 L'assistance juridique ne couvre que les démarches ou les actes de procédures utiles à la défense des intérêts du bénéficiaire. Le juge saisi de la cause le lui rappelle en cas d'abus
+et en informe le service.(2)
 4 Elle ne s'étend pas aux activités relevant de l'assistance sociale, ou dont d'autres organismes peuvent se charger à moindres frais.
+5 En règle générale et le cas échéant, l'octroi ou le maintien de l'assistance est subordonné au remboursement ou au paiement par le bénéficiaire, sous forme de mensualités, des
+montants avancés ou des facilités de paiement accordées par l'Etat. La dette envers l'Etat est réputée éteinte après le versement de 60 mensualités. (2)
+6 En matière de défense pénale, l'assistance juridique est garantie en tous les cas. (2)
 Art. 5 Prise d'effet et caducité
 1 L'assistance juridique est en règle générale octroyée avec effet au jour du dépôt de la requête.
 2 Elle devient caduque si le bénéficiaire n'agit pas dans l'année suivant la décision d'octroi.
-Art. 6 Prestations
-En matière civile et administrative
-
+Art. 6 (2) Prestations en matière civile et administrative
 En matière civile et administrative, l'assistance juridique comporte :
-a) la dispense d'avancer et de payer les frais indispensables à la conduite de la procédure et les émoluments dus à l'Etat, notamment les droits du fisc, les indemnités de témoins
-et d'interprètes, les expertises et les frais d'exécution forcée d'un jugement, à l'exclusion des dépens dus à la partie adverse et des amendes de procédure;
+a) la dispense d'avancer ou de payer les frais indispensables à la conduite de la procédure et les émoluments dus à l'Etat, notamment les droits du fisc, les indemnités de
+témoins et d'interprètes, les expertises et les frais d'exécution forcée d'un jugement, à l'exclusion des dépens dus à la partie adverse et des amendes de procédure;
 b) la dispense de fournir des sûretés;
-c) la nomination d'un avocat, si elle s'avère nécessaire, et la dispense de le rémunérer.
-Art. 7 En matière pénale
+c) la nomination d'un avocat, si elle s'avère nécessaire, et l'avance de sa rémunération par l'Etat ou la dispense de cette rémunération ;
+d) la dispense d'avancer ou de payer les frais relatifs au recours à un médiateur civil.
+Art. 7 (2) Prestations en matière pénale
 En matière pénale, l'assistance juridique comporte :
-a) la dispense d'avancer les frais dus à l'Etat et les frais d'expertise;
-b) la dispense de payer les frais d'interprète et les copies des pièces versées au dossier;
-c) la nomination d'un avocat et la dispense de le rémunérer.
+a) la dispense d'avancer ou de payer les frais dus à l'Etat et les frais d'expertise;
+b) la dispense d'avancer ou de payer les frais d'interprète et les copies des pièces versées au dossier;
+c) la nomination d'un avocat et l'avance de sa rémunération par l'Etat ou la dispense de cette rémunération.
+d) la dispense d'avancer ou de payer les frais relatifs au recours à un médiateur pénal.
 Art. 8 Requête
 Forme
 
@@ -85,7 +90,7 @@ prendre connaissance.
 Art. 11 Décision
 Motivation
 
-1 Une décision de refus est succinctement motivée.
+1 Toute décision est succinctement motivée. (2)
 Octroi provisoire
 
 2 En cas d'urgence ou pour des motifs d'opportunité, une assistance juridique peut être octroyée à titre provisoire, avant instruction de la requête.
@@ -102,7 +107,6 @@ c) auquel l'assistance juridique a été octroyée sur la base de renseignements
 d) qui ne s'acquitte pas, sans motif légitime, de la contribution fixée en vertu de l'article 4, alinéa 2;
 e) qui ne se conforme pas aux exigences de l'enquête prévue à l'article 14, alinéa 4.
 Art. 14 Procédure
-
 1 Chaque autorité est tenue de communiquer au service tout élément susceptible de fonder une révocation.
 2 Le bénéficiaire est entendu, sauf si l'urgence ou les circonstances s'y opposent. L'avocat nommé peut également être entendu.
 3 La décision de révocation est succinctement motivée. Elle est notifiée à l'intéressé et à l'avocat nommé.
@@ -168,10 +172,15 @@ Subrogation
 
 5 L'Etat, à concurrence de ses prestations, est subrogé à l'avocat ou au bénéficiaire dans leurs droits aux dépens auxquels la partie adverse a été condamnée ou qu'elle s'est engagée
 à supporter.
-Art. 22 Remboursement
-1 En cas de révocation avec effet rétroactif, ou lorsque l'Etat a indemnisé l'avocat suite à une révocation, en vertu de l'article 18, alinéa 4, du présent règlement ou de l'article 47 de la
-loi sur la profession d'avocat, du 15 mars 1985, le bénéficiaire est condamné au paiement des montants qu'il a été dispensé de verser et au remboursement de ceux versés par l'Etat.
-2 Cette décision est susceptible du recours prévu à l'article 143A, alinéa 3, de la loi sur l'organisation judiciaire, du 22 novembre 1941.
+Art. 22(2) Remboursement
+1 En cas de révocation avec effet rétroactif, ou lorsque l'Etat a indemnisé l'avocat en vertu d'une révocation, en vertu de l'article 18, alinéa 4, du présent règlement ou de l'article 41,
+alinéa 2, de la loi sur la profession d'avocat, du 26 avril 2002, le bénéficiaire est condamné au paiement des montants qu'il a été dispensé de verser et au remboursement de ceux
+versés par l'Etat.
+2 Lorsque l'assistance juridique prend la forme d'avances ou de facilités de paiement, l'Etat fixe les modalités du remboursement de celles-ci et du paiement et tient compte, par la
+suite, des changements importants intervenus dans la situation patrimoniale du bénéficiaire. A l'issue de la procédure ou des démarches pour lesquelles l'assistance juridique a été
+octroyée, le bénéficiaire est condamné, le cas échéant, au paiement des montants dus, sous déduction des remboursements et paiements effectués. Les éventuels montants versés en
+trop par le bénéficiaire lui sont restitués.
+3 Ces décisions peuvent faire l'objet du recours prévu à l'article 143A, alinéa 3, de la loi sur l'organisation judiciaire, du 22 novembre 1941.
 Art. 23 Recours
 1 Le recours formé en application de l'article 143A, alinéa 3, de la loi sur l'organisation judiciaire n'a pas d'effet suspensif, sauf décision contraire de l'autorité de recours.
 2 La décision rendue sur le recours est notifiée à l'intéressé et à l'avocat nommé.
@@ -190,7 +199,7 @@ Intitulé
 
 E 2 05.04
 
-R sur l'assistance juridique
+R sur l’assistance juridique
 
 Date d'adoption
 
@@ -201,10 +210,12 @@ Entrée en vigueur
 28.03.1996
 
 05.02.2003
+10.01.2007
 
 01.03.2003
+23.01.2007
 
-Modification :
+Modifications :
 1. n.t. : 19/1c
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+2. n. : 4/5-6;
+n.t. : 3, 4/2-3, 6, 7, 11/1, 22
