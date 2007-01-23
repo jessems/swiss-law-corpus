@@ -4,8 +4,8 @@ sr: "0.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055"
 title: "Übereinkommen vom 20. November 1989 über die Rechte des Kindes"
 lang: "de"
-version: "2004-04-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20040408/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20040408-de-pdf-a.pdf"
+version: "2007-01-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20070124/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20070124-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 19962
 Ratifikationsurkunde durch die Schweiz hinterlegt am 24. Februar 1997
 In Kraft getreten für die Schweiz am 26. März 1997
 
-(Stand am 24. August 2004)
+(Stand am 20. Februar 2007)
 
 Präambel
 Die Vertragsstaaten dieses Übereinkommens –
@@ -972,14 +972,14 @@ Abgeschlossen in New York am 20. November 1989
 
 Rechte des Kindes
 
-Geltungsbereich des Übereinkommens am 4. September 2003
+Geltungsbereich des Übereinkommens am 24. Januar 20076
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Afghanistan
+Afghanistan*
 Ägypten*
 Albanien
 Algerien*
@@ -1018,9 +1018,6 @@ Costa Rica
 Côte d’Ivoire
 Dänemark* **
 Deutschland* **
-Dominica
-Dominikanische Republik
-Dschibuti*
 
 28. März
 6. Juli
@@ -1061,9 +1058,8 @@ Dschibuti*
 4. Februar
 19. Juli
 6. März
-13. März
-11. Juni
-6. Dezember
+
+6
 
 In-Kraft-Treten
 
@@ -1106,9 +1102,6 @@ In-Kraft-Treten
 1991
 1991
 1992
-1991
-1991
-1990
 
 27. April
 2. September
@@ -1149,9 +1142,6 @@ In-Kraft-Treten
 6. März
 18. August
 5. April
-12. April
-11. Juli
-5. Januar
 
 1994
 1990
@@ -1192,9 +1182,10 @@ In-Kraft-Treten
 1991
 1991
 1992
-1991
-1991
-1991
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
 23
 
 0.107
@@ -1207,6 +1198,9 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Dominica
+Dominikanische Republik
+Dschibuti*
 Ecuador
 El Salvador
 Eritrea
@@ -1228,7 +1222,7 @@ Haiti
 Heiliger Stuhl*
 Honduras
 Indien*
-Indonesien*
+Indonesien
 Irak*
 Iran*
 Irland**
@@ -1248,10 +1242,10 @@ Katar*
 Kenia
 Kirgisistan
 Kiribati*
-Kolumbien*
-Komoren
-Kongo (Brazzaville)
 
+13. März
+11. Juni
+6. Dezember
 23. März
 10. Juli
 3. August
@@ -1293,14 +1287,14 @@ Kongo (Brazzaville)
 30. Juli
 7. Oktober
 11. Dezember
-28. Januar
-22. Juni
-14. Oktober
 
 24
 
 In-Kraft-Treten
 
+1991
+1991
+1990
 1990
 1990
 1994
@@ -1342,10 +1336,10 @@ In-Kraft-Treten
 1990
 1994 B
 1995 B
-1991
-1993
-1993 B
 
+12. April
+11. Juli
+5. Januar
 2. September
 2. September
 2. September
@@ -1387,10 +1381,10 @@ In-Kraft-Treten
 2. September
 6. November
 10. Januar
-27. Februar
-22. Juli
-13. November
 
+1991
+1991
+1991
 1990
 1990
 1994
@@ -1432,9 +1426,6 @@ In-Kraft-Treten
 1990
 1994
 1996
-1991
-1993
-1993
 
 0.107
 
@@ -1446,6 +1437,9 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Kolumbien*
+Komoren
+Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
 Korea (Süd-)*
@@ -1466,7 +1460,7 @@ Malawi
 Malaysia*
 Malediven*
 Mali*
-Malta*
+Malta
 Marokko*
 Marshallinseln
 Mauretanien
@@ -1477,6 +1471,7 @@ Mikronesien
 Moldau
 Monaco*
 Mongolei
+Montenegro
 Mosambik
 Myanmar
 Namibia
@@ -1484,13 +1479,10 @@ Nauru
 Nepal
 Neuseeland*
 Nicaragua
-Niederlande* **
-Aruba*
-Niederländische Antillen*
-Niger
-Nigeria
-Niue
 
+28. Januar
+22. Juni
+14. Oktober
 27. September
 21. September
 20. November
@@ -1522,6 +1514,7 @@ Niue
 26. Januar
 21. Juni
 5. Juli
+23. Oktober
 26. April
 15. Juli
 30. September
@@ -1529,15 +1522,12 @@ Niue
 14. September
 6. April
 5. Oktober
-6. Februar
-18. Dezember
-17. Dezember
-30. September
-19. April
-20. Dezember
 
 In-Kraft-Treten
 
+1991
+1993
+1993 B
 1990
 1990
 1991
@@ -1569,6 +1559,7 @@ In-Kraft-Treten
 1993 B
 1993 B
 1990
+2006 N
 1994
 1991 B
 1990
@@ -1576,13 +1567,10 @@ In-Kraft-Treten
 1990
 1993
 1990
-1995
-2000
-1997
-1990
-1991
-1995 B
 
+27. Februar
+22. Juli
+13. November
 27. Oktober
 21. Oktober
 20. Dezember
@@ -1614,6 +1602,7 @@ In-Kraft-Treten
 25. Februar
 21. Juli
 2. September
+3. Juni
 26. Mai
 14. August
 30. Oktober
@@ -1621,13 +1610,10 @@ In-Kraft-Treten
 14. Oktober
 6. Mai
 4. November
-8. März
-18. Dezember
-17. Dezember
-30. Oktober
-19. Mai
-19. Januar
 
+1991
+1993
+1993
 1990
 1990
 1991
@@ -1659,6 +1645,7 @@ In-Kraft-Treten
 1993
 1993
 1990
+2006
 1994
 1991
 1990
@@ -1666,12 +1653,7 @@ In-Kraft-Treten
 1990
 1993
 1990
-1995
-2000
-1997
-1990
-1991
-1996
+
 25
 
 0.107
@@ -1684,7 +1666,18 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Norwegen**
+Niederlande* **
+6. Februar
+Aruba*
+18. Dezember
+Niederländische Antillen* 17. Dezember
+Niger
+30. September
+Nigeria
+19. April
+Niue
+20. Dezember
+Norwegen* **
 8. Januar
 Oman*
 9. Dezember
@@ -1706,7 +1699,7 @@ Philippinen
 21. August
 Polen*
 7. Juni
-Portugal**
+Portugal* **
 21. September
 Ruanda
 24. Januar
@@ -1732,7 +1725,7 @@ Schweiz*
 24. Februar
 Senegal
 31. Juli
-Serbien und Montenegro
+Serbien
 12. März
 Seychellen
 7. September
@@ -1759,22 +1752,16 @@ Südafrika
 16. Juni
 Sudan
 3. August
-Suriname
-1. März
-Swasiland*
-7. September
-Syrien*
-15. Juli
-Tadschikistan
-26. Oktober
-Tansania
-10. Juni
-Thailand*
-27. März
 26
 
 In-Kraft-Treten
 
+1995
+2000
+1997
+1990
+1991
+1995 B
 1991
 1996 B
 1992
@@ -1813,13 +1800,13 @@ In-Kraft-Treten
 1993
 1995
 1990
-1993
-1995
-1993
-1993 B
-1991
-1992 B
 
+8. März
+18. Dezember
+17. Dezember
+30. Oktober
+19. Mai
+19. Januar
 7. Februar
 8. Januar
 5. September
@@ -1858,13 +1845,13 @@ In-Kraft-Treten
 25. November
 16. Juli
 2. September
-31. März
-7. Oktober
-14. August
-25. November
-10. Juli
-26. April
 
+1995
+2000
+1997
+1990
+1991
+1996
 1991
 1997
 1992
@@ -1903,12 +1890,6 @@ In-Kraft-Treten
 1993
 1995
 1990
-1993
-1995
-1993
-1993
-1991
-1992
 
 0.107
 
@@ -1920,6 +1901,18 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Suriname
+1. März
+Swasiland*
+7. September
+Syrien*
+15. Juli
+Tadschikistan
+26. Oktober
+Tansania
+10. Juni
+Thailand*
+27. März
 Timor-Leste
 16. April
 Togo
@@ -1983,14 +1976,15 @@ Turks- und Caicosinseln*
 7. September
 Vietnam
 28. Februar
-Zentralafrikanische Republik 23. April
-Zypern
-7. Februar
-*
-**
 
 In-Kraft-Treten
 
+1993
+1995
+1993
+1993 B
+1991
+1992 B
 2003 B
 1990
 1995 B
@@ -2018,6 +2012,12 @@ In-Kraft-Treten
 1994
 1994
 
+31. März
+7. Oktober
+14. August
+25. November
+10. Juli
+26. April
 16. Mai
 2. September
 6. Dezember
@@ -2045,6 +2045,12 @@ In-Kraft-Treten
 7. September
 7. September
 
+1993
+1995
+1993
+1993
+1991
+1992
 2003
 1990
 1995
@@ -2081,18 +2087,46 @@ In-Kraft-Treten
 1994
 1994
 1990
-1992
-1991
 
 7. September
 7. September
 2. September
-23. Mai
-9. März
 
 1994
 1994
 1990
+
+27
+
+0.107
+
+Menschenrechte und Grundfreiheiten
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Zentralafrikanische Republik
+Zypern
+
+23. April
+7. Februar
+
+*
+**
+
+28
+
+In-Kraft-Treten
+
+1992
+1991
+
+23. Mai
+9. März
+
 1992
 1991
 
@@ -2103,20 +2137,18 @@ in der AS nicht veröffentlicht. Die französischen und englischen Texte können
 Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
 Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
-27
+Rechte des Kindes
 
 0.107
 
-Menschenrechte und Grundfreiheiten
-
 Vorbehalte und Erklärungen
-Schweiz6
+Schweiz7
 Die Schweiz weist ausdrücklich auf die Pflicht eines jeden Staates hin, die Normen
 des humanitären Völkerrechts und des innerstaatlichen Rechts anzuwenden, soweit
 diese für das Kind einen besseren Schutz und Beistand in bewaffneten Konflikten
 gewährleisten.
 Artikel 5
-...7
+...8
 Artikel 7
 Die schweizerische Bürgerrechtsgesetzgebung, die keinen Anspruch auf Erwerb der
 schweizerischen Staatsangehörigkeit einräumt, bleibt vorbehalten.
@@ -2134,14 +2166,20 @@ Die Bundesgesetzgebung über die Organisation der Strafrechtspflege, die im Fall
 erstinstanzlichen Beurteilung durch das oberste Gericht eine Ausnahme vom Recht
 vorsieht, einen Schuldspruch oder eine Verurteilung von einer höheren Instanz
 überprüfen zu lassen, bleibt vorbehalten.
-...8
+...9
 
-6
 7
 8
-
-28
+9
 
 Art. 1 Abs. 1 des BB vom 13. Dez. 1996 (AS 1998 2053)
 AS 2004 3877
 AS 2004 339 813
+
+29
+
+0.107
+
+30
+
+Menschenrechte und Grundfreiheiten
