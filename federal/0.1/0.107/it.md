@@ -4,8 +4,8 @@ sr: "0.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055"
 title: "Convenzione del 20 novembre 1989 sui diritti del fanciullo"
 lang: "it"
-version: "2004-04-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20040408/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20040408-it-pdf-a.pdf"
+version: "2007-01-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20070124/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20070124-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 13 dicembre 19962
 Ratificata dalla Svizzera con strumento depositato il 24 febbraio 1997
 Entrata in vigore per la Svizzera il 26 marzo 1997
 
-(Stato 24 agosto 2004)
+(Stato 20 febbraio 2007)
 
 Preambolo
 Gli Stati parti alla presente Convenzione
@@ -767,19 +767,20 @@ reato.
 Art. 41
 Nessuna delle disposizioni della presente Convenzione pregiudica disposizioni più
 propizie all’attuazione dei diritti del fanciullo che possono figurare:
-a)
 
 16
 
-nella legislazione di uno Stato parte; oppure
-
 Diritti del fanciullo – Conv.
+
+a)
+
+nella legislazione di uno Stato parte; oppure
 
 b)
 
-0.107
-
 nel diritto internazionale in vigore per questo Stato.
+
+0.107
 
 Seconda parte
 Art. 42
@@ -813,13 +814,13 @@ elezione scade alla fine di un periodo di due anni; i nomi di tali cinque membri
 saranno estratti a sorte dal presidente della riunione immediatamente dopo la prima
 elezione.
 7. In caso di decesso o di dimissioni di un membro del Comitato oppure se, per
-qualsiasi altro motivo, un membro dichiara di non poter più esercitare le sue funzioni in seno al Comitato, lo Stato parte che aveva presentato la sua candidatura
-17
+qualsiasi altro motivo, un membro dichiara di non poter più esercitare le sue fun17
 
 0.107
 
 Diritto dell’uomo e libertà fondamentali
 
+zioni in seno al Comitato, lo Stato parte che aveva presentato la sua candidatura
 nomina un altro esperto tra i suoi cittadini per coprire il seggio resosi vacante, fino
 alla scadenza del mandato corrispondente, sotto riserva dell’approvazione del
 Comitato.
@@ -858,7 +859,6 @@ conformità con il capoverso b) del paragrafo 1 del presente articolo – le inf
 economico e sociale, un rapporto sulle attività del Comitato.
 6. Gli Stati parti fanno in modo che i loro rapporti abbiano una vasta diffusione nei
 loro Paesi.
-
 18
 
 Diritti del fanciullo – Conv.
@@ -975,7 +975,7 @@ Fatto a New York, il 20 novembre 1989.
 
 Diritto dell’uomo e libertà fondamentali
 
-Campo di applicazione della convenzione il 4 settembre 2003
+Campo d'applicazione il 24 gennaio 20076
 Stati partecipanti
 
 Ratifica
@@ -983,7 +983,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Afghanistan
+Afghanistan*
 Albania
 Algeria*
 Andorra*
@@ -1016,13 +1016,9 @@ Cambogia
 Camerun
 Canada*
 Capo Verde
+Ceca, Repubblica*
 Ciad
 Cile
-Cina*
-Hong Kong
-Macao
-Cipro
-Colombia*
 
 28 marzo
 27 febbraio
@@ -1034,7 +1030,7 @@ Colombia*
 4 dicembre
 23 giugno
 17 dicembre
-16 agosto
+6 agosto
 13 agosto
 20 febbraio
 13 febbraio
@@ -1057,13 +1053,11 @@ Colombia*
 11 gennaio
 13 dicembre
 4 giugno
+22 febbraio
 2 ottobre
 13 agosto
-2 marzo
-7 settembre
-19 ottobre
-7 febbraio
-28 gennaio
+
+6
 
 22
 
@@ -1102,95 +1096,69 @@ Entrata in vigore
 1993
 1991
 1992 A
+1993 S
 1990
 1990
-1992
-1994
-1999
-1991
-1991
 
 27 aprile
+1994
 28 marzo
+1992
 16 maggio
-1° febbraio
+1993
+1° febbraio 1996
 4 gennaio
-4 novembre
+1991
+4 novembre 1993
 25 febbraio
+1996
 3 gennaio
+1991
 23 luglio
+1993
 16 gennaio
-5 settembre
-12 settembre
+1991
+5 settembre 1992
+12 settembre 1992
 22 marzo
+1991
 14 marzo
-2 settembre
-8 novembre
+1992
+2 settembre 1990
+8 novembre 1990
 31 ottobre
+1990
 15 gennaio
-2 settembre
-2 settembre
-2 settembre
-2 settembre
+1992
+2 settembre 1990
+2 settembre 1990
+2 settembre 1990
+2 settembre 1990
 6 marzo
+1992
 13 aprile
-24 ottobre
-26 gennaio
-3 luglio
-30 settembre
-18 novembre
-14 novembre
-10 febbraio
-12 gennaio
-4 luglio
-1° novembre
-12 settembre
-1° aprile
-7 settembre
-20 dicembre
-9 marzo
-27 febbraio
-
-1994
-1992
-1993
-1996
-1991
-1993
-1996
-1991
-1993
-1991
-1992
-1992
-1991
-1992
-1990
-1990
-1990
-1992
-1990
-1990
-1990
-1990
-1992
 1995
+24 ottobre
 1990
+26 gennaio
 1996
+3 luglio
 1991
-1990
-1990
-1992
+30 settembre 1990
+18 novembre 1990
+14 novembre 1992
+10 febbraio
 1993
+12 gennaio
 1992
+4 luglio
 1992
-1990
-1990
-1992
-1994
-1999
-1991
-1991
+1° gennaio 1993
+1° novembre 1990
+12 settembre 1990
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 0.107
 
@@ -1203,17 +1171,23 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Cina*
+Hong Konga
+Macao
+Cipro
+Colombia*
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)*
 Costa Rica
+Côte d'Ivoire
 Croazia
 Cuba*
-Côte d’Ivoire
 Danimarca* **
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto*
 El Salvador
@@ -1223,7 +1197,7 @@ Estonia
 Etiopia
 Figi
 Filippine
-Finlandia*
+Finlandia**
 Francia*
 Gabon
 Gambia
@@ -1239,23 +1213,24 @@ Grenada
 Guatemala
 Guinea
 Guinea equatoriale
-Guinea-Bissau
-Guyana
-Haiti
-Honduras
-India*
 
+2 marzo
+7 settembre
+19 ottobre
+7 febbraio
+28 gennaio
 22 giugno
 14 ottobre
 27 settembre
 21 settembre
 20 novembre
 21 agosto
+4 febbraio
 12 ottobre
 21 agosto
-4 febbraio
 19 luglio
 13 marzo
+11 giugno
 23 marzo
 6 luglio
 10 luglio
@@ -1281,20 +1256,21 @@ India*
 6 giugno
 13 luglio
 15 giugno
-20 agosto
-14 gennaio
-8 giugno
-10 agosto
-11 dicembre
 
 Entrata in vigore
 
+1992
+1994
+1999
+1991
+1991
 1993
 1993 A
 1990
 1990
 1991
 1990
+1991
 1992 S
 1991
 1991
@@ -1325,23 +1301,24 @@ Entrata in vigore
 1990
 1990 A
 1992 A
-1990
-1991
-1995
-1990
-1992 A
 
+1° aprile
+7 settembre
+20 dicembre
+9 marzo
+27 febbraio
 22 luglio
 13 novembre
 27 ottobre
 21 ottobre
 20 dicembre
 20 settembre
+6 marzo
 8 ottobre
 20 settembre
-6 marzo
 18 agosto
 12 aprile
+11 luglio
 2 settembre
 2 settembre
 2 settembre
@@ -1367,18 +1344,19 @@ Entrata in vigore
 2 settembre
 2 settembre
 15 luglio
-19 settembre
-13 febbraio
-8 luglio
-9 settembre
-10 gennaio
 
+1992
+1994
+1999
+1991
+1991
 1993
 1993
 1990
 1990
 1991
 1990
+1991
 1991
 1991
 1991
@@ -1409,11 +1387,6 @@ Entrata in vigore
 1990
 1990
 1992
-1990
-1991
-1995
-1990
-1993
 
 23
 
@@ -1428,14 +1401,20 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Indonesia*
+Guinea-Bissau
+Guyana
+Haiti
+Honduras
+India*
+Indonesia
 Iran*
 Iraq*
 Irlanda**
 Islanda*
 Isole Cook*
+Isole Marshall
 Israele
-Italia*
+Italia**
 Kazakstan
 Kenya
 Kirghizistan
@@ -1452,30 +1431,30 @@ Lituania
 Lussemburgo*
 Macedonia
 Madagascar
-Malaysia*
 Malawi
+Malaysia*
 Maldive*
 Mali*
-Malta*
+Malta
 Marocco*
-Marshall, Isole
 Mauritania
 Maurizio*
 Messico
 Micronesia
 Moldova
-Monaco*
-Mongolia
-Mozambico
-Myanmar
-Namibia
 
+20 agosto
+14 gennaio
+8 giugno
+10 agosto
+11 dicembre
 5 settembre
 13 luglio
 15 giugno
 28 settembre
 28 ottobre
 6 giugno
+4 ottobre
 3 ottobre
 5 settembre
 12 agosto
@@ -1494,34 +1473,34 @@ Namibia
 7 marzo
 2 dicembre
 19 marzo
-17 febbraio
 2 gennaio
+17 febbraio
 11 febbraio
 20 settembre
 30 settembre
 21 giugno
-4 ottobre
 16 maggio
 26 luglio
 21 settembre
 5 maggio
 26 gennaio
-21 giugno
-5 luglio
-26 aprile
-15 luglio
-30 settembre
 
 24
 
 Entrata in vigore
 
 1990
+1991
+1995
+1990
+1992 A
+1990
 1994
 1994 A
 1992
 1992
 1997 A
+1993
 1991
 1991
 1994
@@ -1540,30 +1519,30 @@ Entrata in vigore
 1994
 1993 S
 1991
-1995 A
 1991 A
+1995 A
 1991
 1990
 1990
-1993
 1993
 1991
 1990 A
 1990
 1993 A
 1993 A
-1993 A
-1990
-1994
-1991 A
-1990
 
+19 settembre
+13 febbraio
+8 luglio
+9 settembre
+10 gennaio
 5 ottobre
 12 agosto
 15 luglio
 28 ottobre
 27 novembre
 6 luglio
+3 novembre
 2 novembre
 5 ottobre
 11 settembre
@@ -1582,30 +1561,30 @@ Entrata in vigore
 6 aprile
 17 settembre
 18 aprile
-19 marzo
 1° febbraio
+19 marzo
 13 marzo
 20 ottobre
 30 ottobre
 21 luglio
-3 novembre
 15 giugno
 2 settembre
 21 ottobre
 4 giugno
 25 febbraio
-21 luglio
-2 settembre
-26 maggio
-14 agosto
-30 ottobre
 
+1990
+1991
+1995
+1990
+1993
 1990
 1994
 1994
 1992
 1992
 1997
+1993
 1991
 1991
 1994
@@ -1622,25 +1601,19 @@ Entrata in vigore
 1996
 1992
 1994
+1991
 1991
 1991
 1995
 1991
+1990
+1990
+1993
 1991
 1990
 1990
 1993
 1993
-1991
-1990
-1990
-1993
-1993
-1993
-1990
-1994
-1991
-1990
 
 0.107
 
@@ -1653,81 +1626,94 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
-Nauru
-Nepal
-Nicaragua
-Niger
-Nigeria
-Niue
-Norvegia* **
-Nuova Zelanda*
-Oman*
-Paesi Bassi
-Antille olandesi*
-Aruba*
-Pakistan
-Palau
-Panama
-Papua Nuova Guinea
-Paraguay
-Perù
-Polonia*
-Portogallo**
-Qatar*
-Regno Unito
-Anguilla*
-Bermuda*
-Isola di Man*
-Isole Caimane*
-Isole Falkland*
-Isole Turche e Caicos*
-Isole Vergini britanniche*
-Montserrat*
-Sant’Elena e dipendenze
-(Ascension e Tristan da
-Cunha)*
-gruppo Pitcairn (Ducie,
-Oeno, Henderson e
-Pitcairn)*
-Rep. Centrafricana
-Repubblica Ceca*
-Repubblica Dominicana
-Romania
-Ruanda
-
-27 luglio
-14 settembre
-5 ottobre
+Monaco*
+21 giugno
+Mongolia
+5 luglio
+Montenegro
+23 ottobre
+Mozambico
+26 aprile
+Myanmar
+15 luglio
+Namibia
 30 settembre
+Nauru
+27 luglio
+Nepal
+14 settembre
+Nicaragua
+5 ottobre
+Niger
+30 settembre
+Nigeria
 19 aprile
+Niue
 20 dicembre
+Norvegia* **
 8 gennaio
+Nuova Zelanda*
 6 aprile
+Oman*
 9 dicembre
 6 febbraio
+Paesi Bassi* **
+Antille olandesi*
 17 dicembre
+Aruba*
 18 dicembre
+Pakistan
 12 novembre
+Palau
 4 agosto
+Panama
 12 dicembre
+Papua Nuova Guinea
 2 marzo
+Paraguay
 25 settembre
+Perù
 4 settembre
+Polonia*
 7 giugno
+Portogallo* **
 21 settembre
+Qatar*
 3 aprile
+Regno Unito*
 16 dicembre
+Anguilla*
 7 settembre
+Bermuda*
 7 settembre
+Isola di Man*
 7 settembre
+Isole Caimane*
 7 settembre
+Isole Falkland*
 7 settembre
+Isole Turche e Caicos*
 7 settembre
+Isole Vergini britanniche*
 7 settembre
+Montserrat*
 7 settembre
+Sant'Elena e dipendenze (Ascen7 settembre
+sion e Tristan da Cunha)*
+gruppo Pitcairn (Ducie, Oeno,
+Henderson e Pitcairn)*
+7 settembre
+Rep. Centrafricana
+23 aprile
 
+Entrata in vigore
+
+1993 A
+1990
+2006 S
+1994
+1991 A
+1990
 1994 A
 1990
 1990
@@ -1759,6 +1745,12 @@ Ruanda
 1994
 1994
 
+21 luglio
+2 settembre
+3 giugno
+26 maggio
+14 agosto
+30 ottobre
 26 agosto
 14 ottobre
 4 novembre
@@ -1790,6 +1782,12 @@ Ruanda
 7 settembre
 7 settembre
 
+1993
+1990
+2006
+1994
+1991
+1990
 1994
 1990
 1990
@@ -1821,41 +1819,20 @@ Ruanda
 1994
 1994
 
-7 settembre
-
 1994
 
 7 settembre
 
 1994
-
-7 settembre
-23 aprile
-22 febbraio
-11 giugno
-28 settembre
-24 gennaio
 
 1994
 1992
-1993 S
-1991
-1990
-1991
 
 7 settembre
 23 maggio
-1° gennaio
-11 luglio
-28 ottobre
-23 febbraio
 
 1994
 1992
-1993
-1991
-1990
-1991
 
 25
 
@@ -1870,6 +1847,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Romania
+Ruanda
 Russia
 Saint Kitts e Nevis
 Saint Lucia
@@ -1878,21 +1857,21 @@ Salomone, Isole
 Samoa*
 San Marino
 Santa Sede*
-São Tomé e Principe
+São Tomé e Príncipe
 Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Sierra Leone
 Singapore*
 Siria*
 Slovacchia* **
-Slovenia*
+Slovenia
 Spagna*
 Sri Lanka
 Sudafrica
 Sudan
 Suriname
-Svezia
+Svezia**
 Svizzera*
 Swaziland*
 Tagikistan
@@ -1909,9 +1888,9 @@ Tuvalu
 Ucraina
 Uganda
 Ungheria
-Uruguay*
-Uzbekistan
 
+28 settembre
+24 gennaio
 16 agosto
 24 luglio
 16 giugno
@@ -1923,7 +1902,7 @@ Uzbekistan
 14 maggio
 7 settembre
 31 luglio
-2 marzo
+12 marzo
 18 giugno
 5 ottobre
 15 luglio
@@ -1951,13 +1930,13 @@ Uzbekistan
 28 agosto
 17 agosto
 7 ottobre
-20 novembre
-29 giugno
 
 26
 
 Entrata in vigore
 
+1990
+1991
 1990
 1990
 1993
@@ -1969,7 +1948,7 @@ Entrata in vigore
 1991 A
 1990 A
 1990
-1991 S
+2001
 1990
 1995 A
 1993
@@ -1997,9 +1976,9 @@ Entrata in vigore
 1991
 1990
 1991
-1990
-1994 A
 
+28 ottobre
+23 febbraio
 15 settembre
 2 settembre
 16 luglio
@@ -2039,9 +2018,9 @@ Entrata in vigore
 27 settembre
 16 settembre
 6 novembre
-20 dicembre
-29 luglio
 
+1990
+1991
 1990
 1990
 1993
@@ -2081,8 +2060,6 @@ Entrata in vigore
 1991
 1990
 1991
-1990
-1994
 
 0.107
 
@@ -2095,6 +2072,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Uruguay*
+Uzbekistan
 Vanuatu
 Venezuela*
 Vietnam
@@ -2102,6 +2081,8 @@ Yemen
 Zambia
 Zimbabwe
 
+20 novembre
+29 giugno
 7 luglio
 13 settembre
 28 febbraio
@@ -2112,8 +2093,12 @@ Zimbabwe
 *
 **
 
+a
+
 Entrata in vigore
 
+1990
+1994 A
 1993
 1990
 1990
@@ -2121,6 +2106,8 @@ Entrata in vigore
 1991
 1990
 
+20 dicembre
+29 luglio
 6 agosto
 13 ottobre
 2 settembre
@@ -2128,6 +2115,8 @@ Entrata in vigore
 5 gennaio
 11 ottobre
 
+1990
+1994
 1993
 1990
 1990
@@ -2135,19 +2124,21 @@ Entrata in vigore
 1992
 1990
 
-Riserve e dichiarazioni, vedi qui appresso.
-Obiezioni, vedi qui appresso.
-Le riserve, dichiarazioni ed obiezioni (ad eccezione di quelle della Svizzera) non sono
-pubblicate nella RU. I testi francesi e inglesi si possono consultare sul sito internet della
-Organizzazione della Nazioni Unite: http://untreaty.un.org/ od ottenere presso
-la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
-3003 Berna
+Riserve e dichiarazioni, vedi qui appresso..
+Obiezioni.
+Le riserve e dichiarazioni, ad ecc. di quelle della Svizzera, non sono pubblicate nella RU.
+I testi originali si possono consultare sotto: www.untreaty.un.org/ od ottenere presso il
+DDIP/DFAE, Sezione trattati internazionali, 3003 Berna.
+Sino al 30 giu. 1997 la Conv. era applicabile a Hong Kong sulla base di una dichiarazione
+d'estensione territoriale del Regno Unito. A partire dal 1° lug. 1997 Hong Kong è divenuta una Regione amministrativa speciale (RAS) della Repubblica popolare di Cina. In virtù
+della dichiarazione sino-britannica del 19 dic. 1984 gli accordi applicabili a Hong Kong
+prima dell'annessione alla Repubblica popolare di Cina rimangono applicabili alla RAS.
 
 Riserve e dichiarazioni
-Svizzera6
+Svizzera7
 La Svizzera rinvia espressamente al dovere di ogni Stato di applicare le norme del
 diritto internazionale umanitario e del diritto nazionale, nella misura in cui garantiscano maggiore protezione ed assistenza al fanciullo nei conflitti armati.
-Articolo 5:7
+Articolo 5:8
 Articolo 7:
 È fatta salva la legislazione svizzera sulla cittadinanza, al quale non accorda un
 diritto all’acquisto della cittadinanza svizzera.
@@ -2156,11 +2147,9 @@ Articolo 10 paragrafo 1:
 familiare a certe categorie di stranieri.
 Articolo 37 lettera c:
 La separazione dei giovani dagli adulti privati di libertà non è garantita senza eccezione.
-Articolo 40:
-È fatta salva la procedura penale minorile svizzera, la quale non garantisce né il
-diritto incondizionato a un’assistenza né la separazione, a livello personale e organizzativo, fra l’autorità istruttoria e l’autorità giudicante.
-6
+
 7
+8
 
 Art. 1 cpv. 1 del DF del 13 dic. 1996 (RU 1998 2053).
 RU 2004 3877
@@ -2171,12 +2160,15 @@ RU 2004 3877
 
 Diritto dell’uomo e libertà fondamentali
 
+Articolo 40:
+È fatta salva la procedura penale minorile svizzera, la quale non garantisce né il
+diritto incondizionato a un’assistenza né la separazione, a livello personale e organizzativo, fra l’autorità istruttoria e l’autorità giudicante.
 È fatta salva la legislazione federale in materia di organizzazione giudiziaria nel
 settore penale, la quale prevede un’eccezione al diritto di sottoporre all’esame di
 un’istanza giudiziaria superiore la dichiarazione di colpevolezza o di condanna qualora l’interessato sia stato giudicato in prima istanza dalla massima istanza giudiziaria.
-...8
+...9
 
-8
+9
 
 28
 
