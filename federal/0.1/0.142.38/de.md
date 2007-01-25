@@ -4,8 +4,8 @@ sr: "0.142.38"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/851_893_886"
 title: "Europäisches Übereinkommen vom 20. April 1959 über die Abschaffung des Visumszwanges für Flüchtlinge"
 lang: "de"
-version: "2004-06-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/851_893_886/20040622/de/pdf-a/fedlex-data-admin-ch-eli-cc-1967-851_893_886-20040622-de-pdf-a.pdf"
+version: "2007-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/851_893_886/20070126/de/pdf-a/fedlex-data-admin-ch-eli-cc-1967-851_893_886-20070126-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 27. September 19662
 Schweizerische Ratifikationsurkunde hinterlegt am 20. Dezember 1966
 In Kraft getreten für die Schweiz am 21. Juni 1967
 
-(Stand am 7. September 2004)
+(Stand am 27. Februar 2007)
 
 Die unterzeichneten Regierungen, Mitglieder des Europarates, in dem Wunsch, die
 Reisen der Flüchtlinge, die in ihrem Hoheitsgebiet wohnhaft sind, zu erleichtern,
@@ -164,7 +164,7 @@ den unterzeichnenden Regierungen beglaubigte Abschriften.
 
 Abschaffung des Visumzwanges
 
-Geltungsbereich des Übereinkommens am 22. Juni 2004
+Geltungsbereich des Übereinkommens am 26. Januar 20077
 Vertragsstaaten
 
 Ratifikation
@@ -186,10 +186,12 @@ Luxemburg
 Malta*
 Niederlande
 Norwegen*
+Polen*
 Portugal*
 Rumänien
 Schweden*
 Schweiz*
+Slowakei*
 Spanien
 Tschechische Republik
 Vereinigtes Königreich*
@@ -207,10 +209,12 @@ Vereinigtes Königreich*
 17. Januar
 3. August
 25. November
+20. April
 12. Oktober
 24. April
 30. November
 20. Dezember
+27. Januar
 30. Juni
 9. März
 26. August
@@ -230,10 +234,12 @@ In-Kraft-Treten
 1989 U
 1960
 1960 U
+2005
 1981
 2001
 1960 U
 1966
+2005
 1982
 1999 U
 1968 U
@@ -251,10 +257,12 @@ In-Kraft-Treten
 18. Februar
 3. September
 1. Januar
+21. Mai
 13. November
 25. Mai
 1. Januar
 21. Januar
+28. Februar
 1. August
 10. April
 27. September
@@ -272,10 +280,12 @@ In-Kraft-Treten
 1989
 1960
 1961
+2005
 1981
 2001
 1961
 1967
+2005
 1982
 1999
 1968
@@ -286,6 +296,17 @@ der Schweiz.
 Die französischen und englischen Texte können auf der Internet-Seite der Haager Konferenz: www.hcch.net./f/status eingesehen oder bei der Direktion für Völkerrecht, Sektion
 Staatsverträge, 3003 Bern, bezogen werden.
 
+7
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html)
+
+5
+
+0.142.38
+
+Flüchtlinge
+
 Erklärungen
 Schweiz
 Dauernder Aufenthalt im Sinne von Artikel 5 des Europäischen Übereinkommens
@@ -293,10 +314,4 @@ Dauernder Aufenthalt im Sinne von Artikel 5 des Europäischen Übereinkommens
 der Mittelpunkt der persönlichen Interessen des Flüchtlings liegt. So gilt die Anwesenheit auf dem Gebiete eines anderen Vertragsstaates zum Besuche von Lehranstalten, zum Aufenthalt in Heilstätten, Erholungsheimen oder in andern ähnlichen
 Anstalten nicht als dauernder Aufenthalt im Sinne von Artikel 5.
 
-5
-
-0.142.38
-
 6
-
-Flüchtlinge

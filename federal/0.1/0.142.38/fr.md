@@ -4,8 +4,8 @@ sr: "0.142.38"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/851_893_886"
 title: "Accord européen du 20 avril 1959 relatif à la suppression des visas pour les réfugiés"
 lang: "fr"
-version: "2004-06-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/851_893_886/20040622/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-851_893_886-20040622-fr-pdf-a.pdf"
+version: "2007-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/851_893_886/20070126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-851_893_886-20070126-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 27 septembre 19661
 Instrument de ratification déposé par la Suisse le 20 décembre 1966
 Entré en vigueur pour la Suisse le 21 janvier 1967
 
-(Etat le 7 septembre 2004)
+(Etat le 27 février 2007)
 
 Les Gouvernements signataires, Membres du Conseil de l’Europe, désireux de faciliter les voyages des réfugiés résidant sur leurs territoires,
 Sont convenus de ce qui suit:
@@ -156,13 +156,16 @@ l’Europe. Le Secrétaire Général du Conseil en enverra copie certifiée conf
 Gouvernements signataires.
 (Suivent les signatures)
 
-Champ d’application de l’accord le 22 juin 2004
+Champ d’application le 26 janvier 20076
 Etats parties
 
 Ratification
 Adhésion (A)
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de ratification
+(Si)
+
+Entrée en vigueur
 
 Allemagne
 Belgique
@@ -178,10 +181,12 @@ Luxembourg
 Malte*
 Norvège*
 Pays-Bas
+Pologne*
 Portugal*
 République tchèque
 Roumanie
 Royaume-Uni*
+Slovaquie*
 Suède*
 Suisse*
 
@@ -199,39 +204,14 @@ Suisse*
 17 janvier
 25 novembre
 3 août
+20 avril
 12 octobre
 9 mars
 24 avril
 26 août
+27 janvier
 30 novembre
 20 décembre
-
-*
-
-4
-
-Entrée en vigueur
-
-1961
-1959 Si
-1960 Si
-1982
-1990
-1959 Si
-1969 Si
-1966
-1965
-1969 A
-1961
-1989 Si
-1960 Si
-1960
-1981
-1999 Si
-2001
-1968 Si
-1960 Si
-1966
 
 7 décembre
 3 septembre
@@ -247,12 +227,43 @@ Entrée en vigueur
 18 février
 1er janvier
 3 septembre
+21 mai
 13 novembre
 10 avril
 25 mai
 27 septembre
+28 février
 1er janvier
 21 janvier
+
+*
+
+6
+
+4
+
+1961
+1959 Si
+1960 Si
+1982
+1990
+1959 Si
+1969 Si
+1966
+1965
+1969 A
+1961
+1989 Si
+1960 Si
+1960
+2005
+1981
+1999 Si
+2001
+1968 Si
+2005
+1960 Si
+1966
 
 1961
 1960
@@ -268,17 +279,22 @@ Entrée en vigueur
 1989
 1961
 1960
+2005
 1981
 1999
 2001
 1968
+2005
 1961
 1967
 
-Réserves et déclarations, voir ci-après.
-Les réserves et déclarations, à l'exception de la déclaration de la Suisse, ne sont pas publiées
-au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-de la Conférence de la Haye: www.hcch.net/f/status ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+Réserves et déclarations.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO.
+Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du
+Conseil de l’Europe : http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 Suppression des visas
 
