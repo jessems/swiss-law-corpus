@@ -4,8 +4,8 @@ sr: "0.142.38"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/851_893_886"
 title: "Accordo del 20 aprile 1959 sulla soppressione dei visti per i rifugiati"
 lang: "it"
-version: "2004-06-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/851_893_886/20040622/it/pdf-a/fedlex-data-admin-ch-eli-cc-1967-851_893_886-20040622-it-pdf-a.pdf"
+version: "2007-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/851_893_886/20070126/it/pdf-a/fedlex-data-admin-ch-eli-cc-1967-851_893_886-20070126-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 27 settembre 19662
 Istrumento di ratificazione depositato dalla Svizzera il 20 dicembre 1966
 Entrato in vigore per la Svizzera il 21 gennaio 1967
 
-(Stato 7 settembre 2004)
+(Stato 27 febbraio 2007)
 
 I Governi firmatari, Membri del Consiglio d’Europa,
 animati dal desiderio di agevolare i viaggi dei rifugiati sul loro territorio,
@@ -41,7 +41,8 @@ b.
 il loro soggiorno sia inferiore o uguale a tre mesi.
 
 2. Il visto può essere richiesto per qualsiasi soggiorno di durata superiore a tre mesi
-o per qualsiasi entrata nel territorio di un’altra Parte per esercitarvi una attività lucrativa.
+o per qualsiasi entrata nel territorio di un’altra Parte per esercitarvi una attività
+lucrativa.
 Art. 2
 Il termine «territorio» di una Parte Contraente avrà, per quanto concerne il presente
 Accordo, il significato che questa Parte gli attribuirà in una dichiarazione trasmessa
@@ -71,17 +72,22 @@ Art. 4
 2. Ciascuna delle Parti Contraenti si riserva il diritto di rifiutare l’entrata o il soggiorno sul suo territorio alle persone che essa considera indesiderabili.
 Art. 5
 I rifugiati, che si sono recati sul territorio di una Parte Contraente beneficiano delle
-disposizioni del presente Accordo, saranno riammessi in qualsiasi momento sul territorio della Parte Contraente, le cui autorità hanno rilasciato loro un titolo di viaggio, su semplice domanda della prima Parte Contraente, salvo che questa abbia autorizzato gli interessati a domiciliarsi sul suo territorio.
+disposizioni del presente Accordo, saranno riammessi in qualsiasi momento sul
+territorio della Parte Contraente, le cui autorità hanno rilasciato loro un titolo di
+viaggio, su semplice domanda della prima Parte Contraente, salvo che questa abbia
+autorizzato gli interessati a domiciliarsi sul suo territorio.
 Art. 6
 Le disposizioni del presente Accordo non toccano le disposizioni delle legislazioni
-nazionali, dei trattati, convenzioni o accordi bilaterali o multilaterali, che sono o entreranno in vigore, secondo le quali misure più favorevoli sarebbero applicate ai rifugiati residenti regolarmente sul territorio di una delle Parti Contraenti per quanto
+nazionali, dei trattati, convenzioni o accordi bilaterali o multilaterali, che sono o
+entreranno in vigore, secondo le quali misure più favorevoli sarebbero applicate ai
+rifugiati residenti regolarmente sul territorio di una delle Parti Contraenti per quanto
 concerne il passaggio della frontiera.
 Art. 7
 1. Ciascuna Parte Contraente si riserva la facoltà, per motivi attinenti all’ordine
 pubblico, alla sicurezza o alla salute pubblica, di non applicare immediatamente il
-presente Accordo o di sospenderne temporaneamente l’applicazione rispetto alle altre Parti o a talune di esse, salvo per quanto concerne le disposizioni dell’articolo 5.
-Questa misura sarà immediatamente notificata al Segretario Generale dei Consiglio
-d’Europa. Lo stesso vale per l’abrogazione della misura.
+presente Accordo o di sospenderne temporaneamente l’applicazione rispetto alle
+altre Parti o a talune di esse, salvo per quanto concerne le disposizioni dell’articolo
+5. Questa misura sarà immediatamente notificata al Segretario Generale dei Consiglio d’Europa. Lo stesso vale per l’abrogazione della misura.
 2. Ciascuna Parte Contraente, che si prevarrà di una delle facoltà previste nel capoverso precedente, potrà pretendere l’applicazione del presente Accordo da un’altra
 Parte soltanto nella misura in cui essa stessa lo applicherà verso questa Parte.
 Art. 8
@@ -155,15 +161,22 @@ ugualmente fede, in un solo esemplare che sarà depositato all’archivio del Co
 d’Europa. Il Segretario Generale del Consiglio trasmetterà copia certificata conforme ai Governi firmatari.
 (Seguono le firme)
 
-Campo di applicazione dell’accordo il 22 giugno 2004
+4
+
+0.142.38
+
+Abolizione del visto
+
+Campo d'applicazione il 26 gennaio 20077
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
 Belgio
+Ceca, Repubblica
 Danimarca*
 Finlandia*
 Francia*
@@ -176,15 +189,17 @@ Lussemburgo
 Malta*
 Norvegia*
 Paesi Bassi
+Polonia*
 Portogallo*
 Regno Unito*
-Repubblica Ceca
 Romania
+Slovacchia*
 Spagna
 Svezia*
 Svizzera*
 
 20 aprile
+9 marzo
 30 novembre
 4 luglio
 20 aprile
@@ -197,21 +212,21 @@ Svizzera*
 17 gennaio
 25 novembre
 3 agosto
+20 aprile
 12 ottobre
 26 agosto
-9 marzo
 24 aprile
+27 gennaio
 30 giugno
 30 novembre
 20 dicembre
 
 *
 
-4
-
 Entrata in vigore
 
 1959 F
+1999 F
 1960 F
 1990
 1959 F
@@ -224,15 +239,17 @@ Entrata in vigore
 1989 F
 1960 F
 1960
+2005
 1981
 1968 F
-1999 F
 2001
+2005
 1982
 1960 F
 1966
 
 3 settembre
+10 aprile
 1° gennaio
 5 agosto
 3 settembre
@@ -245,15 +262,17 @@ Entrata in vigore
 18 febbraio
 1° gennaio
 3 settembre
+21 maggio
 13 novembre
 27 settembre
-10 aprile
 25 maggio
+28 febbraio
 1° agosto
 1° gennaio
 21 gennaio
 
 1960
+1999
 1961
 1990
 1960
@@ -266,29 +285,30 @@ Entrata in vigore
 1989
 1961
 1960
+2005
 1981
 1968
-1999
 2001
+2005
 1982
 1961
 1967
 
-Riserve e dichiarazioni vedi qui appresso
-Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella
-RU. I testi francesi e inglesi si possono consultare sul Sito Internet della Conferenza
-dell’Aja: www.hccch.net/f/status od ottenere presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-
-Abolizione del visto
-
-0.142.38
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate
+nella RU. I testi francesi e inglesi si possono consultare sul sito Internet del Consiglio
+d’Europa: http://conventions.coe.int od ottenere presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 
 Riserve e dichiarazioni
 Svizzera
 Il domicilio, giusta l’articolo 5 dell’Accordo europeo sulla soppressione dei visti per
 i rifugiati, è valutato tenendo conto del luogo ove è il centro degli interessi personali
 del rifugiato. Conseguentemente, la presenza nel territorio d’un’altra Parte Contraente, per soggiorno in istituti d’educazione, di cura, di riposo o analoghi, non è domicilio secondo la predetta accezione.
+7
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 5
 
