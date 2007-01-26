@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "F 2 05"
 title: "Loi sur le séjour et l'établissement des Confédérés"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/170056/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/170058/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30906"
 format: "pdf"
 ---
 
 Loi sur le séjour et l'établissement des
 Confédérés
+(LSEC)
 
 F 2 05
 
@@ -24,7 +25,7 @@ Art. 1 Obligation de s'annoncer
 Principe
 
 1 Tout citoyen suisse peut s'établir en un lieu quelconque du pays.
-2 Tout Confédéré non domicilié dans le canton, qui entend s'y établir, y séjourner ou y exercer une activité lucrative doit s'annoncer au département des institutions (ci-après : le
+2 Tout Confédéré non domicilié dans le canton, qui entend s'y établir, y séjourner ou y exercer une activité lucrative doit s'annoncer au département des institutions (5) (ci-après : le
 département) dans les 15 jours qui suivent son arrivée.
 3 De même, celui qui entend s'établir hors du canton, mettre fin à son séjour ou cesser son activité lucrative doit l'annoncer au département avant son départ. (1)
 Art. 2 Exceptions
@@ -77,6 +78,8 @@ d) celui qui ne régularise pas sa situation d'état civil après avoir été d�
 a) celui qui omet de demander le renouvellement de son attestation, alors qu'il avait l'obligation de le faire;
 b) celui qui ne communique pas au département un changement dans son état personnel ou d'adresse;
 c) celui qui n'annonce pas son départ du canton ou la fin de son activité lucrative.
+3 Le département des institutions prononce l'amende; il peut déléguer cette compétence à l'un de ses services. (6)
+4 Les articles 212 à 216 du code de procédure pénale s'appliquent. (6)
 Art. 13(3)
 Art. 14 Dispositions d'exécution et émoluments
 Le Conseil d'Etat édicte les dispositions d'exécution nécessaires et fixe les émoluments.
@@ -93,7 +96,7 @@ Intitulé
 
 F 2 05
 
-L sur le séjour et l'établissement des Confédérés
+L sur le séjour et l’établissement des Confédérés
 
 Date d'adoption
 
@@ -107,14 +110,20 @@ Entrée en vigueur
 28.04.1994
 11.06.1999
 29.11.2002
+28.02.2006
+17.11.2006
 
 10.12.1983
 25.06.1994
 01.01.2000
 01.01.2003
+28.02.2006
+27.01.2007
 
 Modifications :
 1. n.t. : 1/3
 2. n.t. : dénomination du département (1/2)
 3. a. : 13
 4. n.t. : 8/2
+5. n.t. : rectification selon 7C/1, B 2 05 (1)
+6. n. : 12/3-4
