@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05"
 title: "Loi sur la police"
 lang: "fr"
-version: "2005-02-05"
-source: "https://www.lexfind.ch/tolv/171168/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/171169/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31017"
 format: "pdf"
 ---
@@ -23,13 +23,13 @@ décrète ce qui suit :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité supérieure
-Tous les services de police sont placés sous l'autorité du conseiller d'Etat chef du département des institutions (ci-après : département).
+Tous les services de police sont placés sous l'autorité du conseiller d'Etat chef du département des institutions (42) (ci-après : département).
 Art. 2 Attributions du secrétaire général du département
 Le secrétaire général du département, placé sous les ordres directs du conseiller d'Etat, est chargé :
 a) de toutes les affaires relatives à l'administration, l'organisation, l'économat et la comptabilité du département, ainsi que des services qui relèvent de ce dernier;
 b) de veiller à l'exécution des décisions du conseiller d'Etat chargé du département et, en général, d'assurer la bonne marche du service, selon les instructions de ce magistrat;
 c) de transmettre, s'il y a lieu, au chef de la police les ordres du département.
-Art. 3 Unité du corps de police - Attributions
+Art. 3 Unité du corps de police – Attributions
 1 La police est exercée dans tout le canton par un seul corps de police, qui est chargé :
 a) de la police judiciaire, conformément aux dispositions du code de procédure pénale;
 b) de veiller à l'observation des lois et règlements de police (police administrative);
@@ -64,9 +64,10 @@ b) les conditions de sélection et de formation de ces agents;
 c) les dispositions relatives à l'habillement et à l'équipement de ces agents;
 d) les conditions et modalités de recouvrement, d'attribution et de répartition du produit des amendes relatives aux contraventions sanctionnées par ces agents; (40)
 e) les dispositions transitoires du règlement d'exécution justifiées par l'abandon du régime conventionnel d'attributions de police conférées aux agents municipaux des communes.
-5bis La conversion des amendes d'ordre en contraventions est de la compétence de la police, qui procède alors au recouvrement, à moins que le Conseil d'Etat, avec leur accord, ne
-délègue, en tout ou partie, ces tâches aux communes pour les amendes d'ordre infligées sur leur territoire par leurs agents de sécurité municipaux et leurs agents municipaux. Cette
-délégation de compétences peut être temporaire.(40)
+Procédure ordinaire en matière d'amendes d'ordre (43)
+5bis Si le contrevenant ne paie pas l'amende d'ordre, l'engagement de la procédure ordinaire est de la compétence du Service des contraventions, qui procède alors au recouvrement,
+à moins que le Conseil d'Etat ne délègue en tout ou partie ces tâches aux communes, avec l'accord de ces dernières, pour les amendes d'ordre infligées sur leur territoire par leurs
+agents de sécurité municipaux et leurs agents municipaux. Cette délégation de compétence peut être temporaire. Les articles 212 à 216 du code de procédure pénale s'appliquent(43).
 Compétence matérielle
 
 6 Le Conseil d'Etat fixe, en accord avec chaque commune concernée :
@@ -92,7 +93,8 @@ Dans ce cas, la compétence territoriale de ces agents s'étend à l'ensemble du
 Contrôle d'identité
 
 9 Les agents de sécurité municipaux sont habilités à exiger de toute personne qu'ils interpellent qu'elle justifie de son identité si ce contrôle se révèle nécessaire à l'exercice des
-compétences qui leur sont attribuées. Si la personne n'est pas en mesure de justifier de son identité, elle peut être conduite dans un poste ou un bureau de police.
+compétences qui leur sont attribuées. Si la personne n'est pas en mesure de justifier de son identité, elle peut être conduite dans un poste ou un bureau de police. Les articles 114A et
+114B du code de procédure pénale s'appliquent (43).
 Art. 5 Compétence des maires
 Les attributions de police conférées aux maires sont fixées par les dispositions légales en vigueur, notamment par celles contenues dans le code de procédure pénale.
 Art. 5A (37) Compétence de la Fondation des parkings
@@ -107,10 +109,10 @@ a) le chef de la police;
 b) le chef de la police adjoint, officier de police, remplaçant du chef de la police, nommé avec l'accord de ce dernier;
 c) le chef d'état-major, officier de police;
 d) 10 officiers de police au maximum, dont 8 choisis dans les rangs de la gendarmerie et de la police judiciaire. A titre exceptionnel, notamment en cas d'absence prolongée du
+
 titulaire, le Conseil d'Etat peut désigner pour une durée déterminée des officiers de police intérimaires, sans pouvoir dépasser toutefois le nombre de 2;
 e) au maximum 10 officiers spécialisés;
 f) la police judiciaire, dont l'effectif est au maximum de 350 personnes, toutes en civil, à savoir :
-
 1° 1 chef de la police judiciaire,
 2° 1 chef de la police judiciaire remplaçant,
 3° 12 à maximum 16 chefs de section,
@@ -189,8 +191,8 @@ c) sont soupçonnées de porter des armes;
 d) sont inconscientes, en état de détresse ou décédées, si la fouille est nécessaire pour établir leur identité.
 2 Ils peuvent fouiller, si des raisons de sécurité le justifient, les personnes retenues aux fins de vérification d'identité, dans le cadre de l'article 17.
 3 Lorsqu'elle s'avère nécessaire, la fouille doit être adaptée aux circonstances et être aussi prévenante et décente que possible. (30)
-4 Sauf si la sécurité immédiate l'exige, les personnes fouillées ne doivent l'être que par des fonctionnaires de police du même sexe.
 
+4 Sauf si la sécurité immédiate l'exige, les personnes fouillées ne doivent l'être que par des fonctionnaires de police du même sexe.
 Art. 21(28) Personne dangereuse pour elle-même ou pour autrui ou perturbant l'ordre public
 Lorsqu'une personne ivre ou droguée cause du scandale sur la voie publique, elle peut être placée dans les locaux de la police sur ordre d'un officier, pour la durée la plus brève
 possible. Lorsqu'elle présente un danger, pour elle-même ou pour autrui, elle est examinée sans délai par un médecin.
@@ -241,14 +243,14 @@ d'une autre manière avant l'expiration de ce délai, il est tenu de rembourser,
 particulièrement à ce que les formations intègrent une sensibilisation aux droits humains lors de l'exercice de la fonction et à la diversité culturelle de la population.
 Art. 27(39) Promotions
 1 Les gendarmes qui possèdent les aptitudes et obtiennent les qualifications requises sont promus :
-- dès la 6 e année : appointé;
-- dès la 12 e année : sous-brigadier.
+– dès la 6 e année : appointé;
+– dès la 12e année : sous-brigadier.
 2 Les inspecteurs qui possèdent les aptitudes et les qualifications requises sont promus :
-- dès la 6 e année : inspecteur principal adjoint;
-- dès la 12 e année : inspecteur principal.
+– dès la 6 e année : inspecteur principal adjoint;
+– dès la 12e année : inspecteur principal.
 3 Les agents de la police de la sécurité internationale qui possèdent les aptitudes et les qualifications requises sont promus :
-- dès la 6 e année : appointé;
-- dès la 12 e année : caporal.
+– dès la 6 e année : appointé;
+– dès la 12e année : caporal.
 4 Jusqu'à sous-brigadier dans la gendarmerie, inspecteur principal dans la police judiciaire et caporal dans la police de la sécurité internationale, un refus de promotion peut faire l'objet
 d'un recours auprès de la commission spéciale, conformément à l'article 40, alinéa 2, de la présente loi. La procédure est gratuite.
 5 Pour tous les grades supérieurs, le Conseil d'Etat statue en dernier ressort dans les limites de l'alinéa 6, compte tenu des compétences, qualités, états de service, ancienneté des
@@ -271,9 +273,9 @@ a) 57 ans révolus pour les policiers n'ayant pas atteint :
 b) 63 ans pour tous les grades supérieurs. (39)
 2 Ces dispositions ne modifient en rien les droits du Conseil d'Etat de mettre à la retraite, conformément à la présente loi et aux statuts de la caisse de prévoyance des fonctionnaires
 de police et de la prison (CP), les fonctionnaires qui ne sont plus capables de remplir leurs fonctions.
+
 3 Les membres de la caisse de prévoyance qui, ayant atteint la limite d'âge, n'ont pas effectué 30 versements (art. 35, al. 1, lettre a, des statuts de la CP) sont autorisés, sur leur
 demande, à rester en activité s'ils sont toujours aptes à remplir leurs fonctions. Toutefois, cette autorisation ne peut en aucun cas être prolongée au-delà du jour où l'intéressé a opéré 30
-
 versements.
 Art. 29(28) Serment
 Les fonctionnaires de police prêtent serment avant d'entrer en fonctions.
@@ -308,7 +310,7 @@ l'information du public et l'accès aux documents, du 5 octobre 2001, ou les ins
 département.
 5 Tout fonctionnaire de police doit s'abstenir, pendant une durée de 3 ans à dater de la fin des rapports de service, d'exercer sur le territoire du canton de Genève, pour son compte ou
 pour celui de tiers, les professions respectivement d'agent de sécurité au sens du concordat sur les entreprises de sécurité, du 18 octobre 1996, et d'agent de renseignements au sens
-de la loi sur les agents intermédiaires, du 20 mai 1950. Celui qui contrevient à cette disposition est puni des arrêts ou de l'amende.
+de la loi sur les agents intermédiaires, du 20 mai 1950. Celui qui contrevient à cette disposition sera puni de l'amende.(43)
 Art. 34(28) Congés annuels et jours de repos
 1 Chaque fonctionnaire de police a droit à 60 jours de repos par année. La durée des congés annuels est fixée par le Conseil d'Etat.
 2 En cas de nécessité, le département peut momentanément suspendre tous les congés et jours de repos.
@@ -340,11 +342,21 @@ sanction proposée sont communiqués à l'intéressé afin qu'il puisse faire va
 avocat.
 5 Le prononcé d'une peine disciplinaire, autre que l'avertissement, le blâme et les services hors tour, fait l'objet d'un arrêté motivé notifié à l'intéressé, lequel indique les voies et délais
 de recours.
-Art. 38(28) Procédure en cas d'allégations de mauvais traitements
-Une personne choisie par le Conseil d'Etat hors de l'administration est chargée d'examiner les dénonciations, rapports et constats en matière d'allégations de mauvais traitements. Elle
-procède, le cas échéant, à des enquêtes administratives préalables et donne son avis au chef du département.
+Art. 38(41) Commissariat à la déontologie
+Composition
+
+1 Le commissariat à la déontologie se compose du commissaire à la déontologie et de deux adjoints, choisis par le Conseil d'Etat hors de l'administration. Ses membres sont
+indemnisés et disposent d'un secrétariat.
+2 Le Conseil d'Etat veille à ce que les membres du commissariat à la déontologie ne soient pas tous de même sexe, ni de même formation professionnelle.
+Mission
+
+3 Le commissariat à la déontologie est chargé d'examiner les dénonciations, rapports et constats en matière d'usage de la force par la police et le personnel pénitentiaire; il donne, s'il le
+juge utile, son avis au chef du département. Il en va de même en cas d'allégations de mauvais traitements.
+4 Il peut procéder à des investigations. Le secret de fonction ne lui est pas opposable.
+5 Le rapport de gestion du Conseil d'Etat comprend un compte rendu du commissariat à la déontologie portant sur son activité et les recommandations qu'il a pu formuler.
 Art. 39(28) Suspension provisoire
 1 Dans l'attente du résultat de l'enquête administrative ou d'une information pénale, le Conseil d'Etat peut, de son propre chef ou à la demande de l'intéressé, suspendre provisoirement
+
 le fonctionnaire de police auquel il est reproché un manquement incompatible avec les devoirs d'un agent assermenté, ou susceptible de nuire à son autorité.
 2 Cette décision est notifiée par lettre motivée.
 3 La suspension provisoire entraîne, en règle générale, la suppression de tout ou partie des prestations à la charge de l'Etat.
@@ -353,7 +365,6 @@ le fonctionnaire de police auquel il est reproché un manquement incompatible av
 fonctionnaires de l'administration du canton de Genève (CIA) sont réservés. (39)
 Art. 40(28) Recours
 1 Le fonctionnaire de police a, pendant 30 jours après notification de la décision, le droit de recourir, en cas d'avertissement, auprès du chef de la police et, en cas de blâme ou de
-
 services hors tour auprès du chef du département.(39)
 2 En cas de suspension pour une durée déterminée, de dégradation, de révocation, ou de refus de promotion (art. 27, al. 4), le fonctionnaire de police a, pendant 30 jours après
 notification de la décision, le droit de recourir devant une commission spéciale composée de 3 membres désignés :
@@ -424,6 +435,7 @@ les trimestres. Cette indemnité n'est plus versée lorsqu'un fonctionnaire est 
 Art. 49(28) Autres prestations
 1 Les fonctionnaires de police reçoivent une indemnité pour service de nuit dont le montant est fixé par le Conseil d'Etat.
 2 Les fonctionnaires de police chargés de tâches nécessitant des connaissances spéciales ou assurant des responsabilités spéciales selon une liste arrêtée par le Conseil d'Etat sur
+
 proposition du département, avec l'approbation de l'office du personnel de l'Etat, reçoivent en plus du traitement auquel ils ont droit, selon leur grade, une indemnité pour connaissances
 et responsabilités spéciales. Cette indemnité est fixée annuellement par le Conseil d'Etat, compte tenu des connaissances des intéressés et de leurs responsabilités.
 3 Les fonctionnaires de police reçoivent, en tant que la nature de leur travail le justifie, une indemnité journalière pour leurs débours. Cette indemnité, dont le montant est fixé par le
@@ -432,7 +444,6 @@ Art. 50(28) Interdiction des casuels
 Les casuels ne sont pas admis.
 Art. 51(28) Visite médicale
 1 Les candidats à une fonction dans la police sont astreints à une visite médicale auprès du médecin-conseil de l'Etat.
-
 2 Les règles à suivre pour la visite médicale sont fixées par un règlement du Conseil d'Etat.
 Art. 52(28) Assurance-maladie
 1 Les fonctionnaires de police sont obligatoirement assurés pour les soins médicaux et pharmaceutiques auprès d'une caisse-maladie agréée.
@@ -492,12 +503,12 @@ la rente de vieillesse simple AVS acquise en raison des années de service. La r
 27% de son montant si la rente est servie dès l'âge de 50 ans révolus
 29% de son montant si la rente est servie dès l'âge de 51 ans révolus
 31% de son montant si la rente est servie dès l'âge de 52 ans révolus
+
 33% de son montant si la rente est servie dès l'âge de 53 ans révolus
 36% de son montant si la rente est servie dès l'âge de 54 ans révolus
 39% de son montant si la rente est servie dès l'âge de 55 ans révolus
 42% de son montant si la rente est servie dès l'âge de 56 ans révolus
 46% de son montant si la rente est servie dès l'âge de 57 ans révolus
-
 50% de son montant si la rente est servie dès l'âge de 58 ans révolus
 55% de son montant si la rente est servie dès l'âge de 59 ans révolus
 60% de son montant si la rente est servie dès l'âge de 60 ans révolus
@@ -538,7 +549,7 @@ le Conseil d'Etat, ne serait plus en état de continuer son service, peut être 
 l'article 58, alinéas 1 et 2, majoré de 700 F, à raison de 2% par année de service sans toutefois que le taux de pension puisse dépasser 70%.
 3 Dès le moment où est versée une rente AVS, la fraction de la rente de vieillesse simple acquise durant les années de service du bénéficiaire est déduite de la pension servie par
 l'Etat.
-Art. 64(28) Incessibilité - Insaisissabilité - Incompatibilité
+Art. 64(28) Incessibilité – Insaisissabilité – Incompatibilité
 1 Les pensions susmentionnées sont incessibles et insaisissables, sauf en ce qui concerne les obligations de famille. Elles sont incompatibles avec un nouvel emploi public salarié,
 fédéral, cantonal ou municipal.
 2 Toutefois, il est loisible à celui qui bénéfice d'une pension viagère annuelle d'accepter un nouvel emploi public, à charge pour lui de renoncer, pendant la durée de cet emploi, au
@@ -617,7 +628,7 @@ Entrée en vigueur
 01.07.1975
 
 Modifications et commentaires :
-a. ad 31/b-e : (autre date d'entrée en vigueur)
+a. ad 31/b-e : (autre date d’entrée en vigueur)
 1. n.t. : 31-32
 2. n.t. : 21
 Création du RSG
@@ -712,6 +723,11 @@ n.t. : 36/1, 45/a, 45/e
 n.t. : 6, 7, 8, 13/1, 14/1, 25A/2, 25A/5, 27, 28/1, 30/1, 30/3, 30A/3, 31/2, 36, 37/2, 39/5, 40/1-2, 44, 45,
 a. : 26/4, 46
 40. n. : 4/5bis; n.t. : 4/5d
+41. n.t. : 38
+42. n.t. : rectification selon 7C/1, B 2 05 (1)
+43. n. : 4/9 phr. 3; n.t. : 4/5bis, 33/5 phr. 2
+
+LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrogation), d.t. (disposition transitoire).
 
 09.08.1975
 23.06.1977
@@ -779,5 +795,11 @@ a. : 26/4, 46
 01.01.2005
 
 02.12.2004
+16.09.2005
+28.02.2006
+17.11.2006
 
 05.02.2005
+02.04.2007
+28.02.2006
+27.01.2007
