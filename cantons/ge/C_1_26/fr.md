@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 26"
 title: "Loi cantonale sur les Hautes écoles spécialisées"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/171381/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/171382/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31032"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ du 19 mars 1998
 (Entrée en vigueur : 16 mai 1998)
 
 Le GRAND CONSEIL de la République et canton de Genève,
-vu les articles 68, 99 et 161 de la constitution genevoise, du 24 mai 1847; (2)
+vu les articles 68, 99 et 161 de la constitution de la République et canton de Genève, du 24 mai 1847; (2)
 vu la loi fédérale sur les Hautes écoles spécialisées (LHES), du 6 octobre 1995, et ses ordonnances d'exécution; (2)
 vu la loi autorisant le Conseil d'Etat à adhérer à la convention relative à la négociation, à la ratification, à l'exécution et à la modification des conventions intercantonales et des traités
 des cantons avec l'étranger, du 14 juin 2001;(2)
@@ -245,13 +245,13 @@ Art. 17 But de la fondation
 1 La fondation a pour but d'exploiter la Haute école de gestion et d'information documentaire.
 2 Ses statuts définissent les filières de formation au sens de la LHES qu'elle offre dans le domaine de l'économie et des services.
 3 La fondation reprend l'ensemble des activités :
-a) de l'Association pour une Haute école de gestion - Genève qui poursuivait le même but jusqu'à la constitution par le Grand Conseil d'une fondation de droit public entraînant sa
-dissolution;
+a) de l'Association pour une Haute école de gestion – Genève qui poursuivait le même but jusqu'à la constitution par le Grand Conseil d'une fondation de droit public entraînant
+sa dissolution;
 b) de l'école supérieure d'information documentaire précédemment rattachée à la Fondation de l'institut d'études sociales;
 c) de l'école supérieure d'informatique de gestion précédemment rattachée à l'école supérieure de commerce.
 Art. 18 Reprise d'actifs et de passifs
 La fondation s'engage à reprendre à sa charge l'ensemble des biens actifs et passifs, l'ensemble des droits et avoirs matériels, ainsi que la totalité des engagements contractés par
-l'Association pour une Haute école de gestion - Genève.
+l'Association pour une Haute école de gestion – Genève.
 Art. 19 Financement
 1 La Haute école de gestion et d'information documentaire est financée conformément à l'article 41 du concordat.
 2 L'Etat porte chaque année à son budget une subvention destinée à l'école supérieure d'informatique de gestion.
@@ -412,7 +412,10 @@ stratégique de la HES-SO et de celui de la HES-S2, complété par le Conseil d'
 conventionpour le canton. (2)
 3 Le rapport du comité stratégique est renvoyé à l'examen de la commission interparlementaire avant d'être porté à l'ordre du jour du Grand Conseil.
 
-Chapitre XII Dispositions finales et transitoires
+Chapitre XII Dispositions pénales, finales et transitoires(4)
+Art. 39A(4) Dispositions pénales
+1 Le département de l'instruction publique prononce l'amende prévue par l'article 22 de la loi fédérale; il peut déléguer cette compétence à l'un de ses services.
+2 Les articles 212 à 216 du code de procédure pénale s'appliquent.
 Art. 40(2) Règlements d'application
 Le Conseil d'Etat est chargé d'édicter les règlements d'application de la présente loi.
 Art. 41 Entrée en vigueur
@@ -446,8 +449,10 @@ L cantonale sur les Hautes écoles spécialisées
 24.08.2004
 
 23.01.2004
+17.11.2006
 
 01.01.2005
+27.01.2007
 
 Modifications :
 1. n.t. : 32; a. : 33
@@ -456,3 +461,6 @@ n.t. : intitulé de la loi, 1°-10° cons., 1, 2-5, 5A, 6, 8-9, chap. III, 10-12
 VIII, 31/1, 34-35, 37-38, 39/1-2, 40;
 a. : 25, chap. IX, 32, 36
 3. n. : 7/2
+4. n. : 39A; n.t. : chap. XII
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
