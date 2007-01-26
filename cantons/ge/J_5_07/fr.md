@@ -1,16 +1,16 @@
 ---
 jurisdiction: "GE"
 number: "J 5 07"
-title: "Loi instituant une assurance en cas de maternité et d'adoption"
+title: "Loi instituant une assurance en cas de maternité et d’adoption"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/173947/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/173949/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31290"
 format: "pdf"
 ---
 
 Loi instituant une assurance en cas de maternité
-et d'adoption
+et d’adoption
 (LAMat)
 
 J 5 07
@@ -20,7 +20,7 @@ du 21 avril 2005
 (Entrée en vigueur : 1 er juillet 2005)
 
 Le GRAND CONSEIL de la République et canton de Genève,
-vu l'article 16h de la loi fédérale sur les allocations pour perte de gain en cas de service et de maternité (loi sur les allocations pour perte de gain, LAPG), du 25 septembre 1952 (ciaprès loi fédérale),
+vu l’article 16h de la loi fédérale sur les allocations pour perte de gain en cas de service et de maternité (loi sur les allocations pour perte de gain, LAPG), du 25 septembre 1952 (ciaprès loi fédérale),
 décrète ce qui suit :
 
 Chapitre I Dispositions générales
@@ -32,23 +32,23 @@ Art. 2 Droit applicable
 Dans la mesure où la présente loi ne contient pas de dispositions expresses, les dispositions pertinentes de la loi fédérale, notamment ses articles 16b et suivants, sont applicables par
 analogie.
 Art. 3 Personnes assujetties et tenues de cotiser
-1 Sont assujetties à la présente loi et tenues de verser des cotisations pour assurer le financement de l'assurance en cas de maternité et d'adoption :
-a) les personnes salariées obligatoirement assurées selon la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946 (ci-après loi sur l'assurance-vieillesse et
+1 Sont assujetties à la présente loi et tenues de verser des cotisations pour assurer le financement de l’assurance en cas de maternité et d'adoption :
+a) les personnes salariées obligatoirement assurées selon la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946 (ci-après loi sur l’assurance-vieillesse et
 survivants), qui travaillent dans le canton de Genève au service d'un employeur assujetti à la loi selon la lettre d du présent alinéa;
-b) les personnes indépendantes obligatoirement assurées selon la loi sur l'assurance-vieillesse et survivants, qui déploient une activité lucrative stable dans le canton de Genève;
-c) les personnes domiciliées dans le canton qui payent des cotisations à l'assurance-vieillesse et survivants (ci-après : AVS) en tant que salariées d'un employeur non tenu de
+b) les personnes indépendantes obligatoirement assurées selon la loi sur l’assurance-vieillesse et survivants, qui déploient une activité lucrative stable dans le canton de Genève;
+c) les personnes domiciliées dans le canton qui payent des cotisations à l’assurance-vieillesse et survivants (ci-après : AVS) en tant que salariées d’un employeur non tenu de
 cotiser;
-d) les employeurs tenus de verser des cotisations selon la loi sur l'assurance-vieillesse et survivants qui ont un établissement stable dans le canton de Genève.
-2 Les cotisations sont perçues sur le revenu d'une activité lucrative déterminant pour l'AVS. Leur taux est fixé périodiquement par le Conseil d'Etat de manière à couvrir les frais
-découlant de l'application de la présente loi. Il s'élève au maximum à 0,1 %, sous réserve de l'article 27, alinéa 4, de la présente loi.
+d) les employeurs tenus de verser des cotisations selon la loi sur l’assurance-vieillesse et survivants qui ont un établissement stable dans le canton de Genève.
+2 Les cotisations sont perçues sur le revenu d’une activité lucrative déterminant pour l’AVS. Leur taux est fixé périodiquement par le Conseil d’Etat de manière à couvrir les frais
+découlant de l’application de la présente loi. Il s'élève au maximum à 0,1 %, sous réserve de l’article 27, alinéa 4, de la présente loi.
 3 Les salariés et les employeurs cotisent à parts égales.
-4 Sous réserve de l'article 27, alinéa 5, de la présente loi, les cotisations des salariés dont l'employeur n'est pas tenu de payer des cotisations et les cotisations des indépendants sont
+4 Sous réserve de l'article 27, alinéa 5, de la présente loi, les cotisations des salariés dont l’employeur n’est pas tenu de payer des cotisations et les cotisations des indépendants sont
 égales à la part du salarié.
-5 Les cotisations sont perçues sous la forme d'un supplément aux cotisations de l'AVS.
+5 Les cotisations sont perçues sous la forme d’un supplément aux cotisations de l’AVS.
 Art. 4 Bénéficiaires
 1 Bénéficient des prestations de l'assurance cantonale en cas de maternité et d'adoption les personnes qui :
-a) ont été assurées obligatoirement au sens de la loi sur l'assurance-vieillesse et survivants durant les neuf mois précédant l'accouchement ou le placement de l'enfant en vue de
-son adoption,
+a) ont été assurées obligatoirement au sens de la loi sur l’assurance-vieillesse et survivants durant les neuf mois précédant l'accouchement ou le placement de l'enfant en vue
+de son adoption,
 ont, au cours de cette période, exercé une activité lucrative durant cinq mois dans le canton de Genève et,
 c) à la date de l'accouchement ou du placement de l'enfant en vue de son adoption :
 1. sont salariées au sens de l'article 10 de la loi fédérale sur la partie générale du droit des assurances sociales (LPGA), du 6 octobre 2000, dans le canton de Genève;
@@ -68,35 +68,35 @@ de la présente loi.
 Art. 6 Primauté des indemnités fédérales et d'autres indemnités sur les allocations de maternité cantonales
 1 Entre le 99 e et le 112 e jour suivant l'octroi du droit aux allocations fédérales, l'allocation cantonale n'est versée que dans la mesure où, ajoutée aux prestations énumérées cidessous, elle ne dépasse pas le montant défini à l'article 10, alinéa 1, de la présente loi.
 2 Sont visées les :
-a) indemnités journalières versées en cas de maternité par l'assurance-maladie sociale (prestations ordinaires ou prestations spécifiques de maternité);
-b) indemnités journalières de l'assurance-chômage fédérale;
-c) indemnités journalières de l'assurance-invalidité;
-d) indemnités journalières de l'assurance-accidents;
-e) indemnités journalières de l'assurance-militaire;
+a) indemnités journalières versées en cas de maternité par l’assurance-maladie sociale (prestations ordinaires ou prestations spécifiques de maternité);
+b) indemnités journalières de l’assurance-chômage fédérale;
+c) indemnités journalières de l’assurance-invalidité;
+d) indemnités journalières de l’assurance-accidents;
+e) indemnités journalières de l’assurance-militaire;
 f) allocations de maternité versées par le canton ou le pays de domicile.
 
 Chapitre III Allocation d'adoption
 Art. 7 Conditions de l'allocation d'adoption
-1 En cas de placement d'un enfant en vue de son adoption, les prestations sont accordées aux futurs parents adoptifs si, à la date du placement :
-a) l'enfant a moins de huit ans révolus;
-b) l'enfant n'est pas celui du conjoint selon l'article 264a, alinéa 3, du Code civil;
-c) la personne assurée est en possession de l'autorisation, le cas échéant provisoire, d'accueillir un enfant;
-d) le parent qui demande l'allocation cesse effectivement le travail pendant le congé d'adoption.
-2 En cas d'adoption conjointe ou d'adoption simultanée de plusieurs enfants, les futurs parents adoptifs ne peuvent prétendre qu'une seule fois aux prestations. Celles-ci doivent être
-versées à la même personne. Les époux choisissent lequel d'entre eux en sera le bénéficiaire.
+1 En cas de placement d’un enfant en vue de son adoption, les prestations sont accordées aux futurs parents adoptifs si, à la date du placement :
+a) l’enfant a moins de huit ans révolus;
+b) l’enfant n’est pas celui du conjoint selon l’article 264a, alinéa 3, du Code civil;
+c) la personne assurée est en possession de l’autorisation, le cas échéant provisoire, d’accueillir un enfant;
+d) le parent qui demande l’allocation cesse effectivement le travail pendant le congé d’adoption.
+2 En cas d’adoption conjointe ou d’adoption simultanée de plusieurs enfants, les futurs parents adoptifs ne peuvent prétendre qu’une seule fois aux prestations. Celles-ci doivent être
+versées à la même personne. Les époux choisissent lequel d’entre eux en sera le bénéficiaire.
 Art. 8 Durée du droit et montant maximal
-1 Lorsqu'un enfant est placé en vue de son adoption, la future mère ou le futur père adoptif a droit à une allocation pendant 112 jours, à concurrence du gain maximal assuré défini à
+1 Lorsqu’un enfant est placé en vue de son adoption, la future mère ou le futur père adoptif a droit à une allocation pendant 112 jours, à concurrence du gain maximal assuré défini à
 l'article 10, alinéa 3, de la présente loi.
 2 Sont réservées les prestations plus étendues prévues par le droit cantonal, par les conventions collectives de travail ou le contrat individuel de travail.
 Art. 9 Primauté des indemnités fédérales et d'autres indemnités sur les allocations d'adoption
-1 L'allocation d'adoption n'est versée, pendant la durée prévue par la présente loi, que dans la mesure où, ajoutée aux prestations énumérées ci-dessous, elle ne dépasse pas le
+1 L’allocation d’adoption n’est versée, pendant la durée prévue par la présente loi, que dans la mesure où, ajoutée aux prestations énumérées ci-dessous, elle ne dépasse pas le
 montant défini à l'article 10, alinéa 1, de la présente loi.
 2 Sont visées les :
-a) indemnités journalières versées par l'assurance-maladie sociale ou par un assureur privé;
-b) indemnités journalières de l'assurance-chômage fédérale;
-c) indemnités journalières de l'assurance-invalidité;
-d) indemnités journalières de l'assurance-accidents;
-e) indemnités journalières de l'assurance-militaire;
+a) indemnités journalières versées par l’assurance-maladie sociale ou par un assureur privé;
+b) indemnités journalières de l’assurance-chômage fédérale;
+c) indemnités journalières de l’assurance-invalidité;
+d) indemnités journalières de l’assurance-accidents;
+e) indemnités journalières de l’assurance-militaire;
 
 f) allocations d'adoption versées par le canton ou le pays de domicile.
 
@@ -112,21 +112,21 @@ Chapitre V Financement
 Art. 11 Allocations et cotisations aux assurances sociales
 1 Les allocations prévues par la présente loi et les cotisations aux assurances sociales prises en charge par le fonds cantonal de compensation de l'assurance-maternité sont financées
 par :
-a) les suppléments aux cotisations dues au titre de la loi sur l'assurance-vieillesse et survivants;
-b) les intérêts du fonds de compensation de l'assurance-maternité.
+a) les suppléments aux cotisations dues au titre de la loi sur l’assurance-vieillesse et survivants;
+b) les intérêts du fonds de compensation de l’assurance-maternité.
 2 Sont soumis à l'obligation de payer des cotisations les assurés et les employeurs assujettis au sens de l'article 3 de la présente loi et visés par les articles 3 et 12 de la loi sur
-l'assurance-vieillesse et survivants.
-Art. 12 Couverture des frais d'administration
-Les frais d'administration des caisses de compensation liés à l'encaissement des cotisations et au versement des allocations leur sont remboursés par des contributions versées par le
-fonds dont le taux est fixé par le Conseil d'Etat.
-Art. 13 Fonds cantonal de compensation de l'assurance-maternité
-1 Le fonds cantonal de compensation de l'assurance-maternité, créé par la loi sur l'assurance-maternité du 14 décembre 2000, est dorénavant régi par la présente loi.
+l’assurance-vieillesse et survivants.
+Art. 12 Couverture des frais d’administration
+Les frais d’administration des caisses de compensation liés à l’encaissement des cotisations et au versement des allocations leur sont remboursés par des contributions versées par le
+fonds dont le taux est fixé par le Conseil d’Etat.
+Art. 13 Fonds cantonal de compensation de l’assurance-maternité
+1 Le fonds cantonal de compensation de l’assurance-maternité, créé par la loi sur l'assurance-maternité du 14 décembre 2000, est dorénavant régi par la présente loi.
 2 Ce fonds est indépendant et doté de la personnalité juridique. Il est crédité ou débité de toutes les ressources et prestations prévues par la présente loi.
-3 Le fonds est géré par un conseil d'administration selon des principes semblables à ceux prévus par la législation fédérale en matière de fonds de compensation de l'AVS. La
-composition du conseil d'administration est la suivante :
-a) un président désigné par le Conseil d'Etat;
+3 Le fonds est géré par un conseil d’administration selon des principes semblables à ceux prévus par la législation fédérale en matière de fonds de compensation de l’AVS. La
+composition du conseil d’administration est la suivante :
+a) un président désigné par le Conseil d’Etat;
 b) 1 membre par parti politique représenté au Grand Conseil et élu par celui-ci;
-c) 4 membres représentant paritairement les employés et les employeurs, désignés par le Conseil d'Etat sur proposition des partenaires sociaux.
+c) 4 membres représentant paritairement les employés et les employeurs, désignés par le Conseil d’Etat sur proposition des partenaires sociaux.
 4 Les avoirs du fonds ne doivent pas, en règle générale, être inférieurs au tiers des dépenses annuelles de celui-ci.
 5 Le fonds est exonéré des impôts cantonaux et communaux.
 6 Le contrôle périodique du fonds est assuré par l'inspection cantonale des finances.
@@ -139,12 +139,13 @@ Les ayants droit font valoir leur droit auprès de la caisse de compensation qui
 Art. 16 Compensation
 Peuvent être compensées avec les allocations échues :
 a) les créances découlant de la présente loi;
-b) les créances en restitution de prestations cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité;
+b) les créances en restitution de prestations cantonales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité;
 c) les créances découlant de la législation sur les allocations familiales.
-Art. 17 Sanctions
-1 Le département de la solidarité et de l'emploi est habilité à infliger des amendes administratives allant de 100 F à 60 000 F pour toute contravention à la présente loi et ses règlements
-ou arrêtés d'exécution.
-2 Le droit pénal fédéral est réservé.
+Art. 17(2) Sanctions
+1 A moins d'encourir une peine plus sévère en vertu du droit fédéral, tout contrevenant à la présente loi ou ses règlements ou arrêtés d’exécution sera puni d'une amende de 100 à
+60 000 F.
+2 Le département de la solidarité et de l’emploi (ci-après : le département) prononce l'amende ; il peut déléguer cette compétence à l'un de ses services.
+3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
 
 Chapitre VII Voies de droit
 Art. 18 Décisions
@@ -179,36 +180,43 @@ Art. 23 Assistance juridique gratuite
 judiciaire, du 22 novembre 1941.
 
 Chapitre VIII Dispositions finales et transitoires
-Art. 24 Dispositions d'application
 
-Le Conseil d'Etat est chargé de l'application de la loi. Il édicte le règlement d'exécution.
+Art. 24 Dispositions d’application
+Le Conseil d’Etat est chargé de l’application de la loi. Il édicte le règlement d’exécution.
 Art. 25 Clause abrogatoire
 La loi sur l'assurance-maternité, du 14 décembre 2000, est abrogée.
 Art. 26 Entrée en vigueur
 La présente loi entre en vigueur le 1 er juillet 2005.
 Art. 27 Dispositions transitoires
 Fonds cantonal de compensation de l'assurance-maternité
+
 1 Le fonds cantonal de compensation de l'assurance-maternité est crédité ou débité de toutes les ressources et prestations prévues par la loi sur l'assurance-maternité, du 14
 décembre 2000, qui ne sont pas prescrites au moment de l'abrogation de ladite loi.
 Allocations non prescrites
+
 2 Le fonds cantonal de compensation de l'assurance-maternité garantit les allocations encore dues en vertu de la loi sur l'assurance-maternité, du 14 décembre 2000, dans la mesure
 où elles ne sont pas prescrites.
 Cotisations non prescrites
+
 3 Les cotisations encore dues en vertu de la loi sur l'assurance-maternité, du 14 décembre 2000, peuvent être réclamées dans la mesure où elles ne sont pas prescrites.
 Taux de cotisation
-4 En dérogation à l'article 3, alinéa 2 de la présente loi et jusqu'au 31 décembre 2005, le taux de cotisation est maintenu à 0,26%.
+
+4 En dérogation à l’article 3, alinéa 2 de la présente loi et jusqu’au 31 décembre 2005, le taux de cotisation est maintenu à 0,26%.
 Cotisations des salariés dont l'employeur n'est pas tenu de payer des cotisations et cotisations des indépendants
-5 En dérogation à l'article 3, alinéa 4, de la présente loi et jusqu'au 31 décembre 2005, les cotisations des salariés dont l'employeur n'est pas tenu de payer des cotisations et les
+
+5 En dérogation à l'article 3, alinéa 4, de la présente loi et jusqu'au 31 décembre 2005, les cotisations des salariés dont l’employeur n’est pas tenu de payer des cotisations et les
 cotisations des indépendants sont :
-a) égales à la part du salarié lorsque le revenu de l'activité lucrative est inférieur à 60 000 F par année;
-b) égales à la part du salarié augmentée du 66 % de la part de l'employeur lorsque le revenu de l'activité lucrative se situe entre 60 000 F et 100 000 F par année;
-c) égales à la part du salarié augmentée du 75 % de la part de l'employeur lorsque le revenu de l'activité lucrative est supérieur à 100 000 F par année.
+a) égales à la part du salarié lorsque le revenu de l’activité lucrative est inférieur à 60 000 F par année;
+b) égales à la part du salarié augmentée du 66 % de la part de l’employeur lorsque le revenu de l’activité lucrative se situe entre 60 000 F et 100 000 F par année;
+c) égales à la part du salarié augmentée du 75 % de la part de l’employeur lorsque le revenu de l’activité lucrative est supérieur à 100 000 F par année.
 Allocations de maternité
+
 6 La présente loi s'applique lorsque l'accouchement est intervenu après son entrée en vigueur.
 7 Si l'accouchement est intervenu dès le 98 e jour avant l'entrée en vigueur de la présente loi, l'allocation de maternité cantonale est versée, dès l'entrée en vigueur de la présente loi,
 conformément à son article 5, sous déduction des allocations versées en application de la LAPG et de la loi sur l'assurance-maternité, du 14 décembre 2000.
 8 Si l'accouchement est intervenu entre le 112 e et le 99 e jour avant l'entrée en vigueur de la présente loi, les allocations continuent à être versées sur la base de la loi sur l'assurancematernité, du 14 décembre 2000, jusqu'à épuisement de 112 indemnités journalières.
 Allocations d'adoption
+
 9 La présente loi s'applique lorsque le placement de l'enfant en vue de son adoption est intervenu après son entrée en vigueur.
 10 Lorsque le placement de l'enfant en vue de son adoption est intervenu avant l'entrée en vigueur de la présente loi, l'allocation d'adoption continue à être versée sur la base de la loi
 sur l'assurance-maternité, du 14 décembre 2000, jusqu'à épuisement de 112 indemnités journalières.
@@ -219,12 +227,22 @@ Intitulé
 
 J 5 07
 
-L instituant une assurance en cas de maternité et d'adoption (LAMat)
-
-Modification : néant
+L instituant une assurance en cas de maternité et d’adoption
 
 Date d'adoption
-21.04.2005
 
 Entrée en vigueur
+
+21.04.2005
+
 01.07.2005
+
+28.02.2006
+17.11.2006
+
+28.02.2006
+27.01.2007
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (17)
+2. n.t. : 17
