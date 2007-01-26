@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "J 2 05"
 title: "Loi sur le service de l'emploi et la location de services"
 lang: "fr"
-version: "2004-05-15"
-source: "https://www.lexfind.ch/tolv/172280/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/172283/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31129"
 format: "pdf"
 ---
 
 Loi sur le service de l'emploi et la location de
 services
+(LSELS)
 
 J 2 05
 
@@ -73,7 +74,7 @@ soient prises.
 a) commission tripartite au sens de l'article 85c de la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (ci-après : loi fédérale sur l'assurancechômage), du 25 juin 1982;
 b) commission tripartite au sens des articles 360a et suivants du code des obligations.
 3 Font partie du conseil :
-a) 5 représentants de l'Etat, dont le président du département compétent, qui le préside, ou leurs suppléants;
+a) 5 représentants de l'Etat, dont le conseiller d'Etat en charge du département compétent, qui le préside, ou leurs suppléants;
 b) 5 représentants des employeurs et 5 représentants des travailleurs, ou leurs suppléants, nommés par le Conseil d'Etat, sur proposition de l'Union des associations patronales
 genevoises et de la Communauté genevoise d'action syndicale.
 4 La durée du mandat des membres du conseil est de 4 ans.
@@ -89,8 +90,8 @@ b) les sous-commissions de la construction, de l'hôtellerie, de l'agriculture c
 pour les étrangers;(5)
 c) (2)
 d) la commission de réinsertion professionnelle chargée de promouvoir les mesures propres à faciliter la réinsertion des chômeurs dans la vie professionnelle.
-3 Le règlement d'exécution précise la composition et les compétences des commissions et des sous-commissions.
 
+3 Le règlement d'exécution précise la composition et les compétences des commissions et des sous-commissions.
 Art. 17(2) Experts
 Les commissions et sous-commissions, au sens de l'article 16, avec l'agrément du conseil, peuvent faire appel à des experts. Elles peuvent entendre des représentants des
 groupements intéressés.
@@ -157,22 +158,25 @@ chômées.
 
 Chapitre IV(4) Sanctions pénales
 Art. 26(4)
-Art. 27 Sanctions pénales
-1 Le Tribunal de police est compétent pour connaître des infractions prévues à l'article 39 de la loi fédérale.
-2 La procédure pénale est régie par le code de procédure pénale genevois, du 29 septembre 1977.
+Art. 27(7) Infractions au droit fédéral
+1 L'autorité compétente prononce l'amende prévue à l'article 39 de la loi fédérale.
+2 Les articles 212 à 216 du code de procédure pénale s'appliquent.
 Art. 28 Infractions au droit cantonal
 1 Tout contrevenant à la présente loi ou à ses dispositions d'exécution est passible d'une amende de 5 000 F au maximum.
-2 Les articles 212 à 216 du code de procédure pénale genevois sont applicables aux infractions visées à l'alinéa 1.
+2 Les articles 6 et 7 de la loi fédérale sur le droit pénal administratif, du 22 mars 1974, s'appliquent par analogie aux infractions commises dans la gestion d'une entreprise ou d'un
+établissement analogue.(7)
+3 L'autorité compétente prononce l'amende. (7)
+4 Les articles 212 à 216 du code de procédure pénale s'appliquent. (7)
 
-Chapitre V Dispositions finales
+Chapitre V Dispositions finales et transitoires
 Art. 29 Règlement d'exécution
 Le Conseil d'Etat édicte le règlement nécessaire à l'exécution de la présente loi.
 Art. 30 Clause abrogatoire
+
 La loi sur le service de l'emploi, du 30 avril 1955, est abrogée.
 Art. 31 Entrée en vigueur
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 Art. 32 Dispositions transitoires
-
 1 Les autorisations délivrées aux entreprises de travail temporaire (entreprises de location de services) sous l'empire de l'ancien droit sont valables jusqu'au 1 er juillet 1992.
 2 Pour le surplus, l'article 43 de la loi fédérale est applicable.
 
@@ -182,7 +186,7 @@ Intitulé
 
 J 2 05
 
-L sur le service de l'emploi et la location de services
+L sur le service de l’emploi et la location de services
 
 Date d'adoption
 
@@ -205,10 +209,12 @@ Entrée en vigueur
 11.06.1999
 29.11.2002
 12.03.2004
+17.11.2006
 
 01.01.2000
 01.06.2002
 15.05.2004
+27.01.2007
 
 Modifications :
 1. a. : 8 (ATF 120 Ia 89)
@@ -223,5 +229,4 @@ n.t. : 1, 23-24
 4. n.t. : chap. IV; a. : 26
 5. n.t. : 10, 16/2b
 6. n.t. : 12
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+7. n. : 28/3-4; n.t. : 27, 28/2
