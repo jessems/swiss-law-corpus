@@ -3,15 +3,16 @@ jurisdiction: "GE"
 number: "H 1 30"
 title: "Loi sur les taxis et limousines (transport professionnel de personnes au moyen de voitures automobiles)"
 lang: "fr"
-version: "2006-01-26"
-source: "https://www.lexfind.ch/tolv/174626/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/174629/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31348"
 format: "pdf"
 ---
 
 Loi sur les taxis et limousines (transport
 professionnel de personnes au moyen de
-voitures automobiles) (LTaxis)
+voitures automobiles)
+(LTaxis)
 
 H 1 30
 
@@ -33,7 +34,7 @@ de la population et des personnes de passage.
 Art. 2 Champ d'application
 1 Est soumis à la loi le transport professionnel de personnes au moyen de voitures automobiles sur le territoire du canton de Genève.
 2 Le service de transport est exercé par des voitures désignées comme taxis et à défaut comme limousines dont l'activité est soumise à l'autorisation préalable du département de
-l'économie et de la santé(2) (ci-après le département).
+l'économie et de la santé(2) (ci-après : le département).
 3 Le transport est réputé professionnel et soumis à la loi, notamment lorsque :
 a) le transporteur ou son auxiliaire reçoit ou sollicite une rémunération pour l'activité de conduite du véhicule;
 b) le détenteur du véhicule servant au transport loue le véhicule à d'autres fins que d'être conduit par le locataire ou son employé, pour l'usage personnel de ces derniers ou de
@@ -48,7 +49,7 @@ c) le transporteur prend régulièrement en charge des clients sur le territoire
 5 Est également soumis à la loi l'exercice d'une activité professionnelle consistant à favoriser, organiser ou exploiter le transport professionnel de personnes dans les cas prévus aux
 alinéas 3 et 4.
 Art. 3 Définitions
-1 Sont considérés comme des « voitures automobiles » au sens de l'article 11 de l'Ordonnance fédérale concernant les exigences techniques requises pour les véhicules routiers
+1 Sont considérés comme des « voitures automobiles » au sens de l'article 11 de l'ordonnance fédérale concernant les exigences techniques requises pour les véhicules routiers
 (OETV) :
 a) les « voitures de tourisme », affectées au transport de personnes comptant neuf places assises, conducteur compris, au maximum (catégorie M1);
 b) les « minibus » dont le poids total n'excède pas 3500 kg, affectées au transport de personnes comptant plus de neuf places assises, conducteur compris (catégorie M2 jusqu'à
@@ -98,8 +99,8 @@ exploitant indépendant ou d'une entreprise de limousines.
 a) a l'exercice des droits civils;
 b) est Suisse ou est au bénéfice d'une autorisation lui permettant de travailler en Suisse comme indépendant ou comme employé;
 c) offre des garanties de moralité et de comportement suffisantes;
-d) a réussi les examens prévus à l'article 27;
 
+d) a réussi les examens prévus à l'article 27;
 e) est détenteur du permis de conduire et de transporter professionnellement des personnes et, pour la conduite des minibus, des autorisations et certificat fédéral de capacité
 prévus par le droit fédéral.
 3 La carte mentionne si le chauffeur qui ne possède pas la nationalité suisse a qualité pour travailler en tant qu'indépendant également, selon l'autorisation de séjour ou de travail qui lui
@@ -195,8 +196,8 @@ k) la centrale dispose des places de stationnement nécessaires à permettre aux
 2 L'autorisation confère la faculté d'exploiter une centrale d'ordres de courses de taxis de service privé ou de service public.
 3 La même centrale ne peut avoir pour affiliés des exploitants de taxis de service privé et des exploitants de taxis de service public.
 4 Le Conseil d'Etat peut imposer aux centrales ayant pour affiliés des taxis de service public d'autres obligations liées à la gestion du trafic dans les voies réservées aux transports en
-commun.
 
+commun.
 Art. 14 Autorisation d'exploiter une limousine en qualité d'indépendant
 1 L'autorisation d'exploiter une limousine en qualité d'indépendant est strictement personnelle et intransmissible; elle est délivrée par le département à une personne physique
 lorsqu'elle :
@@ -288,8 +289,8 @@ véhicules de l'entreprise, d'un permis de service public.
 4 Le permis de service public est délivré au titulaire de l'autorisation d'exploiter et lui est lié, notamment en cas de suspension ou de retrait. Il est strictement personnel et
 intransmissible sous réserve des dérogations de la loi.
 5 Le Conseil d'Etat détermine dans quelle mesure les titulaires des autorisations d'exploiter un taxi de service privé au sens de l'article 10 ou une limousine ou une entreprise de
-limousines au sens des articles 14 et 15 peuvent disposer de l'accès à des zones ou des rues dans lesquelles la circulation est restreinte ou d'emplacements pour déposer leurs clients
 
+limousines au sens des articles 14 et 15 peuvent disposer de l'accès à des zones ou des rues dans lesquelles la circulation est restreinte ou d'emplacements pour déposer leurs clients
 et prendre en charge des clients préalablement commandés, en des lieux d'accès fréquents.
 Art. 20 Limitation des permis de service public
 1 Le nombre de permis de service public est limité en vue d'assurer une utilisation optimale du domaine public, notamment des stations de taxis et des voies réservées aux transports
@@ -376,8 +377,8 @@ Art. 30 Obligation d'informer
 1 Les titulaires d'une autorisation prévue par la loi sont tenus d'informer sans délai le département de tous les faits qui peuvent affecter les conditions de l'autorisation.
 2 Les titulaires d'une autorisation d'exploiter au sens des articles 12 et 15 tiennent à jour un registre :
 a) des véhicules dont l'entreprise fait usage;
-b) des locaux et places de stationnement servant à garer les véhicules;
 
+b) des locaux et places de stationnement servant à garer les véhicules;
 c) de ses employés s'il en est;
 d) de ses chauffeurs indépendants s'il en est.
 3 Le registre est transmis pour contrôle au département une fois par année et peut être consulté par celui-ci en tout temps.
@@ -671,7 +672,9 @@ en vigueur de celle-ci, la couleur unique est obligatoire après un délai de 5 
 Art. 60 Usage du domaine public
 La disposition de l'article 19, alinéa 1, ne s'applique aux exploitants d'un taxi de service privé qu'un an après l'entrée en vigueur de la loi.
 Art. 61 Mesures et sanctions administratives
-Les dispositions des articles 28 à 31 de la loi du 26 mars 1999 restent applicables aux infractions commises avant l'entrée en vigueur de la présente loi.
+1 Les dispositions des articles 28 à 31 de la loi du 26 mars 1999 restent applicables aux infractions commises avant l'entrée en vigueur de la présente loi.
+2 Sous réserve de l'article 31, alinéa 2, les dispositions des articles 28 à 31 de la loi du 26 mars 1999 restent applicables aux infractions commises avant l'entrée en vigueur de la
+présente loi.(3)
 Art. 62 Rapport au Grand Conseil
 Le Conseil d'Etat adresse au Grand Conseil un rapport sur l'application de la loi au cours de la deuxième année qui suit son entrée en vigueur.
 
@@ -679,28 +682,31 @@ RSG
 
 Intitulé
 
-Date d'adoption
-
 H 1 30
 
 L sur les taxis et limousines (transport professionnel de personnes au moyen de voitures
-automobiles) (LTaxis)
+automobiles)
+
+Date d'adoption
+
+Entrée en vigueur
 
 21.01.2005
 
 15.05.2005
 
-Entrée en vigueur
-
 26.01.2006
 
 26.01.2006
 
 30.05.2006
+17.11.2006
 
 30.05.2006
+27.01.2007
 
 Modifications :
 1. n.t. : 23/6, 46/2 phr. 2, 47/5;
 a. : 22/8 (ATF du 26.01.2006)
-2. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (2)
+2. n.t. : rectification selon 7C/1, B 2 05 (2)
+3. n.t. : 61/2
