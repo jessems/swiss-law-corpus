@@ -1,15 +1,16 @@
 ---
 jurisdiction: "GE"
 number: "K 1 36"
-title: "Loi sur l'intégration des personnes handicapées"
+title: "Loi sur l’intégration des personnes handicapées"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/174965/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/174968/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31374"
 format: "pdf"
 ---
 
-Loi sur l'intégration des personnes handicapées
+Loi sur l’intégration des personnes handicapées
+(LIPH)
 
 K 1 36
 
@@ -24,7 +25,7 @@ Chapitre I Principes généraux et définitions
 Art. 1 Principe
 1 La présente loi a pour but de favoriser l'intégration des personnes handicapées.
 2 Elle règle l'action de l'Etat, en complément des législations fédérales et cantonales existantes.
-3 L'Etat, en collaboration avec les communes et les tiers intéressés, encourage l'intégration sociale, scolaire, professionnelle et culturelle (ci-après : l'intégration) des personnes
+3 L’Etat, en collaboration avec les communes et les tiers intéressés, encourage l'intégration sociale, scolaire, professionnelle et culturelle (ci-après : l'intégration) des personnes
 handicapées et soutient les initiatives visant à prévenir leur exclusion et à assurer leur autonomie.
 Art. 2 Définition
 Au sens de la présente loi, on entend par personne handicapée toute personne dans l'incapacité d'assumer par elle-même tout ou partie des nécessités d'une vie individuelle ou sociale
@@ -47,14 +48,13 @@ Art. 5 Mesures
 que dans l'économie privée.
 3 Les services de l'Etat, les communes et les institutions de droit public, ainsi que les concessionnaires de services publics, sont tenus d'apporter leur appui pour le placement dans
 leurs services des personnes handicapées.
-4 L'Etat soutient le financement de travaux de transformations architecturales
-visant à rendre les lieux ouverts au public accessibles aux personnes handicapées, en sus de ceux qui doivent être effectués en vertu de l'article 109 de la loi sur les constructions et
-installations diverses, du 14 avril 1988.
+4 L'Etat soutient le financement de travaux de transformations architecturales visant à rendre les lieux ouverts au public accessibles aux personnes handicapées, en sus de ceux qui
+doivent être effectués en vertu de l'article 109 de la loi sur les constructions et installations diverses, du 14 avril 1988.
 5 L'Etat encourage l'expression des personnes handicapées et soutient les initiatives visant à intégrer ces dernières dans les activités socio-culturelles.
 Art. 6 Ressources
 Chaque année, sur proposition du Conseil d'Etat, le Grand Conseil fixe, lors du vote du budget, une ligne de crédit permettant le financement des mesures visées par l'article 5.
 Art. 7 Affectation et utilisation
-1 Le département de la solidarité et de l'emploi (ci-après : le département) est chargé de la coordination de la mise en œuvre de ces mesures.
+1 Le département de la solidarité et de l’emploi (2) (ci-après : le département) est chargé de la coordination de la mise en œuvre de ces mesures.
 2 Le Conseil d'Etat fixe la procédure d'attribution.
 
 Chapitre III Education et formation
@@ -189,7 +189,7 @@ b) la pluralité des offres d'accueil et d'occupation afin de répondre aux beso
 et des mesures d'intégration;
 c) complémentarité et de la coordination des établissements entre eux ainsi qu'avec les autres modes de prise en charge ou d'accompagnement des personnes handicapées,
 qu'ils soient hospitaliers ou domiciliaires, publics ou privés.
-2 De même, le Conseil d'Etat contribue par des subventions cantonales au bon fonctionnement des établissements; organise la surveillance et le contrôle des établissements et prend
+2 De même, le Conseil d’Etat contribue par des subventions cantonales au bon fonctionnement des établissements; organise la surveillance et le contrôle des établissements et prend
 toute mesure utile à l'amélioration de la qualité des prestations fournies par les établissements.
 Art. 30 Commission consultative
 1 Dans l'accomplissement de ses tâches, le Conseil d'Etat est assisté par la commission cantonale pour l'intégration des personnes handicapées (ci-après : la commission).
@@ -205,10 +205,10 @@ d) 2 membres du personnel employé par les établissements, élus en appliquant 
 d'administration des Hôpitaux universitaires de Genève;
 e) 1 représentant de la commission consultative de l'intégration scolaire des handicapés;
 f) 1 représentant de la commission spécialisée pour la déficience mentale.
-3 La commission est présidée par le conseiller d'Etat chargé du département de la solidarité et de l'emploi (ci-après : le département) ou son représentant.
+3 La commission est présidée par le conseiller d'Etat chargé du département de la solidarité et de l’emploi (2) (ci-après : le département) ou son représentant.
 4 Les membres de la commission sont nommés par le Conseil d'Etat pour la durée de la législature.
 5 La commission élit un bureau, chargé des affaires courantes, composé :
-a) d'un président;
+a) d’un président;
 b) d'un vice-président;
 c) d'un secrétaire;
 d) d'un membre.
@@ -240,10 +240,7 @@ Art. 34 Réclamation et recours
 notification.
 2 Les décisions du département sur réclamation sont écrites et motivées. Elles sont rendues dans le délai d'un mois au maximum à partir de la réception de la réclamation. Elles
 mentionnent expressément dans quel délai, sous quelle forme et auprès de quelle autorité il peut être formé recours.
-Art. 35 Peines de police
-Celui qui contrevient à la présente loi et à son règlement d'application est passible des peines de police, au sens de la loi pénale genevoise du 20 septembre 1941.
-Art. 36 Tribunal
-Le Tribunal de police connaît des infractions à la présente loi.
+[Art. 35, 36] (3)
 
 Chapitre VIII Dispositions finales et transitoires
 Art. 37 Dispositions finales et transitoires
@@ -278,8 +275,14 @@ Entrée en vigueur
 01.01.2004
 
 17.12.2004
+28.02.2006
+17.11.2006
 
 01.01.2005
+28.02.2006
+27.01.2007
 
-Modification :
+Modifications :
 1. n.t. : 39/1
+2. n.t. : rectification selon 7C/1, B 2 05 (7, 30)
+3. a. : 35, 36
