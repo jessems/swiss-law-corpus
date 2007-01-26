@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 05"
 title: "Loi sur l'office de la jeunesse"
 lang: "fr"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/173237/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/173238/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31222"
 format: "pdf"
 ---
@@ -38,14 +38,14 @@ d) service de protection de la jeunesse;
 e) service du tuteur général et d'entraide de la jeunesse;
 f) service des loisirs de la jeunesse;
 g) service d'études, de documentation et d'information.(2)
-2 En outre, l'office d'orientation et de formation professionnelle, régi par la loi sur l'orientation, la formation professionnelle et le travail des jeunes gens, du 21 juin 1985, collabore avec
-les services de l'office de la jeunesse. (6)
+2 En outre, l'office pour l'orientation, la formation professionnelle et continue, régi par la loi sur l'orientation, la formation professionnelle et le travail des jeunes gens, du 21 juin 1985,
+collabore avec les services de l'office de la jeunesse.(6)
 Art. 3 Appartenance
 1 L'office dépend du département chargé de l'instruction publique (ci-après : département).
 2 Dans son activité découlant de l'application du code civil, le service du tuteur général et d'entraide de la jeunesse dépend, en outre, des autorités de tutelle.
 Art. 4 Conférence des chefs de service
 1 Les chefs de service de l'office se réunissent régulièrement en conférence sous la présidence du chef du département.
-2 Le directeur général de l'office d'orientation et de formation professionnelle assiste avec voix délibérative à la conférence des chefs de service. (6)
+2 Le directeur général de l'office pour l'orientation, la formation professionnelle et continue assiste avec voix délibérative à la conférence des chefs de service. (6)
 3 La conférence délibère sur les objets présentant un intérêt commun à tous les services ou à certains d'entre eux. Elle facilite entre les services une collaboration favorable au
 développement harmonieux de leur activité.
 Art. 5 Nominations
@@ -135,8 +135,10 @@ Les enfants et leurs représentants légaux sont tenus de se rendre aux convocat
 demander, au chef du département, des sanctions et le recours à la force publique.
 Art. 16 Concours d'organisations privées
 Pour compléter leur action, les services sociaux peuvent faire appel à des organisations privées.
-Art. 17 Pénalités
-Quiconque, par faute, négligence ou mauvaise volonté entrave l'action des fonctionnaires de l'office dans l'exercice de leur mandat est passible des peines de police.
+Art. 17(11) Amende
+1 Celui qui, intentionnellement ou par négligence, entrave l'action des fonctionnaires de l'office dans l'exercice de leur mandat sera puni de l'amende.
+2 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
+3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
 Art. 18 Règlement d'application
 Le Conseil d'Etat est chargé d'édicter le règlement d'application de la présente loi.
 Art. 19 Clause abrogatoire
@@ -148,7 +150,7 @@ Intitulé
 
 J 6 05
 
-L sur l'office de la jeunesse
+L sur l’office de la jeunesse
 
 Date d'adoption
 
@@ -168,6 +170,7 @@ Entrée en vigueur
 15.05.1998
 26.06.1998
 16.12.1999
+17.11.2006
 
 14.08.1959
 22.01.1965
@@ -179,6 +182,7 @@ Entrée en vigueur
 11.07.1998
 22.08.1998
 01.01.2000
+27.01.2007
 
 Modifications :
 1. n.t. : 2, 4/2; a. : 10
@@ -191,5 +195,6 @@ Modifications :
 8. n.t. : 13A
 9. n. : 9/5
 10. n. : 13/7; n.t. : 12/3
+11. n.t. : 17
 
 Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
