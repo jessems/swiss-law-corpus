@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "K 1 21"
 title: "Loi relative à la qualité, la rapidité et l'efficacité des transports sanitaires urgents"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/177683/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/177686/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31627"
 format: "pdf"
 ---
 
 Loi relative à la qualité, la rapidité et l'efficacité
 des transports sanitaires urgents
+(LTSU)
 
 K 1 21
 
@@ -94,9 +95,9 @@ c) un forfait par course fixé conformément aux principes posés par la législ
 médecin est facturée en sus.
 4 Chaque intervenant facture directement son intervention accompagnée du bon délivré par la centrale justifiant du caractère d'urgence de la course sanitaire effectuée.
 Art. 12 Aéroport international de Genève
+
 1 La présente loi ne définit pas l'organisation des transports ambulanciers sur le territoire de l'aéroport international de Genève.
 2 Ceux-ci restent placés, dans le cadre des dispositions internationales et fédérales en la matière, sous la responsabilité de l'aéroport.
-
 Art. 13 Sanctions pour les agents publics
 En cas d'infraction aux dispositions de la présente loi et de ses dispositions d'application, les agents publics sont soumis aux sanctions disciplinaires découlant des statuts et
 règlements de la fonction publique qui leur sont applicables.
@@ -112,9 +113,7 @@ d'exploitation.
 Art. 15 Procédure et recours
 1 La loi sur la procédure administrative, du 12 septembre 1985, est applicable.
 2 Le Tribunal administratif est compétent pour connaître des recours dirigés contre les décisions prises en application de la présente loi et ses dispositions d'exécution.
-Art. 16 Sanctions pénales
-Les contrevenants à la présente loi sont passibles des amendes ou des arrêts au sens de la loi pénale genevoise, du 20 décembre 1941, sous réserve des dispositions du code pénal
-suisse, du 21 décembre 1937.
+Art. 16(4)
 Art. 17 Entrée en vigueur
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 Art. 18 Dispositions transitoires
@@ -148,12 +147,15 @@ Entrée en vigueur
 11.05.2001
 28.02.2006
 07.04.2006
+17.11.2006
 
 01.09.2001
 28.02.2006
 01.09.2006
+27.01.2007
 
 Modifications :
 1. n.t. : 4/a
 2. n.t. : rectification selon 7C/1, B 2 05 (14)
 3. n.t. : 4/a
+4. a. : 16
