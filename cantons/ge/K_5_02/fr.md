@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "K 5 02"
 title: "Loi d'application de la législation fédérale sur les denrées alimentaires et les objets usuels"
 lang: "fr"
-version: "2000-02-10"
-source: "https://www.lexfind.ch/tolv/176653/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/176656/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31532"
 format: "pdf"
 ---
 
 Loi d'application de la législation fédérale sur les
 denrées alimentaires et les objets usuels
+(LaLDAl)
 
 K 5 02
 
@@ -35,8 +36,8 @@ Art. 4 Poursuite et sanctions pénales
 police judiciaire pour la poursuite des infractions en application de la présente législation. Les articles 106, 106A, 107, 108, 109, 112 et 113 du Code de procédure pénale, du 29
 septembre 1977, sont applicables par analogie.
 2 En cas d'infraction aux prescriptions du droit sur les denrées alimentaires, le chimiste cantonal peut infliger une amende au responsable jusqu'au montant maximal fixé à l'article 48 de
-la loi fédérale. Les articles 212 à 216 du Code de procédure pénale, du 29 septembre 1977, sont applicables par analogie.
-3 Lorsqu'une autre peine que l'amende lui paraît devoir être prononcée, le chimiste cantonal dénonce les infractions au procureur général.
+la loi fédérale.(1)
+3 Les articles 212 à 216 du code de procédure pénale s'appliquent. (1)
 Art. 5 Exécution
 Le Conseil d'Etat édicte les règlements d'exécution nécessaires à l'application de la législation fédérale et de la présente loi.
 Art. 6 Clause abrogatoire
@@ -50,14 +51,19 @@ Intitulé
 
 K 5 02
 
-L d'application de la législation fédérale sur les denrées alimentaires et les objets usuels
-
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+L d’application de la législation fédérale sur les denrées alimentaires et les objets usuels
 
 Date d'adoption
-16.12.1999
 
 Entrée en vigueur
+
+16.12.1999
+
 10.02.2000
+
+17.11.2006
+
+27.01.2007
+
+Modifications :
+1. n.t. : 4/3; a. : 4/2 phr. 2
