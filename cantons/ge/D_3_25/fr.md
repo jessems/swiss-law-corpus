@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "D 3 25"
 title: "Loi sur les droits de succession"
 lang: "fr"
-version: "2004-06-01"
-source: "https://www.lexfind.ch/tolv/173760/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/173765/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31275"
 format: "pdf"
 ---
 
 Loi sur les droits de succession
+(LDS)
 
 D 3 25
 
@@ -28,8 +29,15 @@ du timbre.
 a) toute transmission de biens résultant d'un décès ou d'une déclaration d'absence, à quelque titre que cette transmission ait lieu;
 b) toute attribution de biens résultant de dispositions matrimoniales contractuelles déployant leur effet au moment du décès ou de la déclaration d'absence, et ayant pour
 conséquence d'accorder au conjoint survivant une quotité de biens supérieure à celle à laquelle il aurait eu droit si le partage s'était effectué en application des normes légales de
-liquidation du régime matrimonial adopté.
+liquidation du régime matrimonial adopté;
+c) toute attribution de biens résultant d'une convention sur les biens, au sens de l'article 25, alinéa 1, de la loi fédérale sur le partenariat, du 18 juin 2004, déployant son effet au
+moment du décès ou de la déclaration d'absence et ayant pour conséquence d'accorder au partenaire enregistré survivant une quotité de biens supérieure à celle à laquelle il
+aurait eu droit en l'absence de toute convention.(29)
 3 Ces dispositions s'appliquent quels que soient le lieu et la date de la conclusion du contrat.
+Art. 1A (29) Partenaires enregistrés
+1 Dans la présente loi, les partenaires enregistrés au sens de la loi fédérale sur le partenariat, du 18 juin 2004, ont le même statut que des conjoints.
+2 Les dispositions de la présente loi relatives aux régimes matrimoniaux, à leurs aménagements contractuels et à leur liquidation sont applicables par analogie au régime des biens des
+partenaires enregistrés.
 
 Titre II Assujettissement
 Art. 2 Principe
@@ -90,6 +98,7 @@ h) à l'hôpital de Loëx; (18)
 i) aux cliniques genevoises de Joli-Mont et de Montana; (18)
 j) à la maison de retraite du Petit-Saconnex créée par la loi du 17 septembre 1993; (20)
 k) à la fondation officielle de la jeunesse;
+
 l) à l'office des allocations aux personnes âgées, veuves, orphelins et invalides créé par la loi du 25 octobre 1968; (3)
 m) aux caisses de secours des sapeurs-pompiers visées par la loi du 22 mars 1899;
 n) à la fondation de secours mutuels aux orphelins;
@@ -99,7 +108,6 @@ q) au Comité international de la Croix-Rouge.
 2 En outre, le Conseil d'Etat peut exempter partiellement ou totalement des droits d'autres sociétés et institutions ayant la personnalité civile, à la double condition qu'elles exercent une
 activité d'utilité publique, philanthropique ou de charité et que le testateur n'ait pas mis les droits à la charge des héritiers légaux ou institués.
 3 Le Conseil d'Etat statue sur chaque cas particulier qui lui est soumis. Sa décision est définitive. (24)
-
 Art. 6A (27) Exonération de certains bénéficiaires
 1 Sont exemptes de tous droits les transmissions et attributions de biens au sens de l'article 1, alinéa 2, en faveur :
 a) du conjoint survivant;
@@ -187,6 +195,7 @@ a) les rentes qui deviennent exigibles ensuite d'un décès;
 b) les rentes sur la tête du survivant des époux mariés sous le régime de la participation aux acquêts, de l'union de biens, de la communauté de biens ou sous tout autre régime
 analogue;(16)
 c) les rentes sur la tête du survivant des époux mariés sous le régime de la séparation de biens ou sous tout autre régime analogue, lorsque le capital constitutif de la rente a été
+
 payé des deniers du défunt;
 d) les rentes réversibles en tout ou partie sur la tête de tout bénéficiaire.
 7 Les dispositions ci-dessus s'appliquent également aux rentes non réductibles ou partiellement réductibles, constituées sur deux ou plusieurs têtes.
@@ -341,6 +350,7 @@ seul expert.
 5 Le président du tribunal, après avoir convoqué les parties dans les dix jours, sans frais, par lettre recommandée, et les avoir entendues si elles se présentent, décide souverainement
 du choix des experts.
 6 Le président du tribunal établit la mission d'expertise et la communique aux experts avec l'indication du délai fixé pour le dépôt du rapport; les experts ne procèdent que parties
+
 entendues ou dûment appelées.
 Rapport d'expertise
 
@@ -355,7 +365,6 @@ Frais et honoraires d'expertise
 
 10 Quand l'expertise a été demandée par l'administration de l'enregistrement et du timbre, les frais et honoraires résultant soit de la procédure amiable, soit de la procédure judiciaire,
 sont à la charge des ayants droit, si l'expertise donne un résultat supérieur au prix indiqué dans la déclaration de succession; dans les autres cas, l'Etat prend à sa charge les frais et
-
 honoraires d'expertise.
 11 Quand l'expertise a été demandée par le liquidateur, les frais sont, dans tous les cas, à la charge des ayants droit.
 
@@ -366,7 +375,7 @@ a) sur les parts héréditaires nettes;
 b) sur les legs;
 c) sur les assurances et rentes dévolues aux bénéficiaires et attributaires;
 d) sur les avances d'hoirie et donations;
-e) sur la part attribuée au conjoint, conformément à l'article 1, alinéa 2, lettre b.
+e) sur la part attribuée au conjoint ou au partenaire enregistré, conformément à l'article 1, alinéa 2, lettres b et c. (29)
 Art. 17 1re catégorie : ligne directe, conjoint survivant et alliés (27)
 1 La présente disposition est applicable pour les personnes appartenant à la première catégorie qui ne bénéficient pas de l'exemption des droits prévue à l'article 6A, alinéa 1. (27)
 2 Le tarif des droits de succession pour les enfants, pour les père et mère, et entre époux est fixé à : (27)
@@ -516,6 +525,7 @@ au-dessus de
 
 Art. 22(27) Exemption des centimes additionnels
 Il n'est perçu aucun centime additionnel sur les droits de succession de la première catégorie, visée à l'article 17.
+
 Art. 23 Calcul des droits
 1 Les legs, assurances, rentes et autres libéralités en faveur de l'héritier s'ajoutent à sa part héréditaire pour le calcul des droits; il en est de même en ce qui concerne les légataires ou
 autres bénéficiaires.
@@ -525,7 +535,6 @@ l'exonération de base.(27)
 à 2 F.
 4 Pour les successions ouvertes hors du canton de Genève, les dispositions de l'article 7, alinéa 2, demeurent applicables.
 Art. 24 Donations antérieures au décès
-
 Lorsqu'un donataire devient plus tard héritier ou légataire du donateur, il est tenu compte des donations antérieures pour le calcul des droits sur la part héréditaire ou le legs. Toutefois,
 pour le calcul des droits sur la part héréditaire ou le legs, il n'est pas tenu compte des donations dont l'enregistrement remonte à plus de dix ans avant le décès.
 Art. 25 Rentes conclues dans les 90 jours avant le décès
@@ -571,7 +580,7 @@ date de son décès, ainsi que l'état civil complet du conjoint survivant ou pr
 b) le détail des biens composant l'avoir brut du défunt; l'avoir des deux époux doit être déclaré intégralement, sauf en cas de séparation de biens;
 c) les avances d'hoirie et donations résultant ou non d'actes enregistrés;
 d) le régime matrimonial applicable et sa justification;
-e) les reprises des époux et les attributions de biens résultant de dispositions matrimoniales contractuelles définies à l'article 1, alinéa 2, lettre b;
+e) les reprises des époux ou des partenaires enregistrés et les attributions de biens résultant de dispositions contractuelles définies à l'article 1, alinéa 2, lettres b et c; (29)
 f) les dettes du défunt dont il est justifié conformément à l'article 14;
 g) l'actif net délaissé par le défunt;
 h) la dévolution, c'est-à-dire l'état des parts héréditaires, des legs, des assurances et autres libéralités;
@@ -620,7 +629,6 @@ Exceptions
 a) aux administrations fiscales fédérales,
 b) aux divers départements de l'administration cantonale genevoise,
 tout renseignement utile à leurs services, à condition qu'une disposition légale oblige les fonctionnaires de l'administration de l'enregistrement et du timbre à cette communication.
-
 4 Les requérants doivent produire le texte légal applicable et justifier de leurs qualités et pouvoirs.
 5 Le directeur de l'administration de l'enregistrement et du timbre communique tout renseignement ou extrait concernant les successions :
 a) sur leur demande, aux ayants droit qui justifient de leurs qualités;
@@ -691,6 +699,7 @@ héritiers sont domiciliés soit dans le canton de Genève, soit hors du canton,
 publiques, les fonds, valeurs et tous autres biens meubles appartenant ou ayant appartenu au défunt ou à son conjoint :
 a) lorsqu'il y a lieu de craindre le non-paiement des droits;
 b) en cas de silence de l'ayant droit ou de son mandataire;
+
 c) en cas de refus de l'ayant droit ou de son mandataire de fournir les justifications requises.
 2 Les dispositions du présent article sont également applicables aux assurances et rentes passibles de droits en vertu de la présente loi.
 3 Tout paiement fait au mépris de cette défense n'est pas opposable à l'administration de l'enregistrement et du timbre et rend ceux qui l'ont fait solidairement responsables des droits,
@@ -700,7 +709,6 @@ Les droits de succession sont au bénéfice d'une hypothèque légale sans inscr
 du code des obligations.
 
 Titre VIII Pénalités
-
 Art. 49(19) Inobservation des délais de déclaration
 Celui qui, tenu par la présente loi de déposer une déclaration de succession, n'accomplit pas cette formalité dans les délais prescrits, alors même qu'il résulte de l'état de cette
 succession qu'elle n'est passible d'aucun droit, est passible d'une amende égale à un vingtième du montant total des droits, mais de 100 F au minimum.
@@ -725,13 +733,13 @@ Art. 51 Dispositions diverses
 2 Le directeur de l'administration de l'enregistrement et du timbre fixe la quotité de ces amendes.
 3 Le recouvrement des amendes a lieu de la même manière que celui des droits de succession.
 Art. 52 Poursuite pénale
-1 Celui qui, au sens des dispositions de l'article 50, frustre l'Etat des droits de succession peut être en outre puni des arrêts et de l'amende.
-2 Les arrêts sont d'un jour au moins et de trente jours au plus.
-3 L'amende est au maximum de 2 000 F.
-4 Les deux peines peuvent être cumulées.
-5 Est passible des mêmes peines que l'auteur de la contravention, celui qui y incite ou qui, intentionnellement ou par négligence, y participe ou la favorise.
+1 Celui qui, au sens des dispositions de l'article 50, frustre l'Etat des droits de succession peut en outre être puni de l'amende. (28)
+2 (28)
+3 (28)
+4 (28)
+5 La complicité est punissable.(28)
 6 Ces dispositions s'appliquent également aux représentants mentionnés à l'article 53, alinéa 2.
-7 Le Tribunal de police connaît des infractions prévues au présent article.
+7 (28)
 8 Le département des finances (21) adresse la plainte au procureur général qui décide de la poursuite pénale.
 9 Lorsque la décision relative aux faits reprochés à l'ayant droit peut être l'objet d'un recours à la commission cantonale de recours ou à la Cour de justice, la poursuite pénale ne peut
 avoir lieu que lorsque les instances de recours ont été épuisées ou lorsque les délais légaux de recours sont expirés.
@@ -776,6 +784,7 @@ b) de sept mois, dès la date du décès, pour les successions ouvertes hors du 
 c) de quatre mois, à partir du jour où le jugement qui a déclaré l'absence est passé en force de chose jugée.
 2 Toutefois, ces délais sont prolongés du temps nécessaire pour que le paiement des droits ne soit pas exigible moins de trente jours après la notification du bordereau.
 3 Si, au cours d'une liquidation officielle, des biens sont délivrés aux ayants droit, les droits afférents à ces biens sont immédiatement exigibles.
+
 4 Les délais ci-dessus sont maintenus, quelles que soient les modifications apportées au contenu du bordereau.
 5 Dans des cas exceptionnels, le directeur de l'administration de l'enregistrement et du timbre est autorisé à prolonger les délais fixés pour le paiement des droits.
 Art. 61 Paiement
@@ -787,7 +796,6 @@ Maintien du droit de recours de l'Etat
 
 3 Le fait, par l'administration de l'enregistrement et du timbre, de recevoir en paiement tout ou partie des droits contestés n'emporte pas renonciation par l'Etat au droit de recourir aux
 instances compétentes.
-
 Art. 61A(19) Intérêts
 1 Le montant des droits (y compris les centimes additionnels) porte intérêt au taux légal dès l'expiration des délais prescrits à l'article 60, alinéa 1.
 2 L'intérêt se calcule sur tous les montants impayés à l'expiration de ces délais, pour quelque raison que ce soit, dans la mesure où ils sont finalement dus.
@@ -868,6 +876,7 @@ Titre XI Computation des délais et prescription
 Art. 71 Computation des délais
 1 Le délai fixé par jours ne comprend pas le jour à partir duquel il court; il expire à la fin du dernier jour.
 2 Le délai fixé par mois ou années expire à la fin du jour qui correspond par son quantième à celui à partir duquel il court.
+
 3 S'il n'y a pas de jour correspondant dans le dernier mois, le délai expire le dernier jour dudit mois.
 4 Lorsque le dernier jour du délai tombe un samedi, un dimanche ou un jour légalement férié, le délai expire à la fin du premier jour ouvrable suivant. (4)
 5 Les délais fixés par la présente loi ne peuvent être prolongés, sous réserve des dispositions des articles 32, 60 et 72 de la présente loi et 33 de la loi de procédure civile, du 10 avril
@@ -877,7 +886,6 @@ Art. 72 Prolongation de délais
 empêché de présenter sa réclamation ou son recours en temps utile et qu'il l'a présenté dans les dix jours après la disparition de l'empêchement.
 2 Cette disposition ne s'applique pas aux cas prévus aux articles 69 et 70.
 3 Le conseiller d'Etat chargé du département des finances (21) statue sur la prolongation du délai en matière de réclamation tardive.
-
 4 La commission cantonale de recours en matière d'impôts statue sur la prolongation du délai en matière de recours tardif.
 5 Les décisions visées aux alinéas 3 et 4 sont susceptibles des recours prévus aux articles 67 et 68.
 Art. 73 Prescription en matière fiscale
@@ -888,13 +896,10 @@ b) deux ans à compter du jour de la cessation d'exploitation en cas de reprise 
 c) cinq ans à compter du jour du dépôt de la déclaration de succession à l'administration de l'enregistrement et du timbre, en cas d'omission ou de fausse déclaration des
 biens; (13)
 d) dix ans à compter de la première présentation à l'administration de l'enregistrement et du timbre d'un acte constatant le décès, pour les successions non déclarées. (13)
-Prescription en matière pénale
-
 2 Sans préjudice des dispositions ci-dessus, les droits de succession, intérêts, amendes, frais, débours et émoluments se prescrivent par 5 ans à compter de l'envoi du bordereau. (4)
 3 Les articles 129 à 142 du code des obligations sont applicables par analogie. (4)
-4 L'action pénale pour fraude envers l'Etat se prescrit par un an à compter du jour du dépôt de la déclaration de succession. (4)
 
-Titre XII Dispositions finales
+Titre XII Dispositions finales et transitoires
 Art. 74(4) Clause abrogatoire
 Ne s'appliquent pas aux droits de succession :
 a) les articles 92 à 265, 285 et 371 de la loi générale sur les contributions publiques, du 9 novembre 1887; (26)
@@ -995,6 +1000,14 @@ Entrée en vigueur
 
 01.06.2004
 
+17.11.2006
+
+27.01.2007
+
+20.05.2007
+
+01.01.2007
+
 Modifications et commentaire :
 1. n.t. : 33/1
 2. n.t. : 5
@@ -1012,7 +1025,7 @@ a. : 67/2-3 ( d. : 67/4-5
 68/2-5)
 6. n.t. : 68/1;
 a. : 67/4-5
-a. ad 6/1e : nouvelle teneur selon statuts approuvés par le Conseil d'Etat
+a. ad 6/1e : nouvelle teneur selon statuts approuvés par le Conseil d’Etat
 7. n.t. : 6/1p
 8. a. : 6/1o
 9. n.t. : 10/1
@@ -1047,5 +1060,6 @@ a. : 46, 50/6 (sous-note), 50/6
 17/2-9) 17/1;
 n.t. : 5/1, 7/1a, 17 (note), 17/2, 17/4, 17/5, 22, 23/2;
 a. : 18
-
-LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrogation), d.t. (disposition transitoire).
+28. n.t. : 52/1, 52/5;
+a. : 52/2, 52/3, 52/4, 52/7, 73/4
+29. n. : 1/2c, 1A; n.t. : 16/e, 29/3e
