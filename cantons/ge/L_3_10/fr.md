@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "L 3 10"
 title: "Loi sur les gravières et exploitations assimilées"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/178419/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/178423/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31704"
 format: "pdf"
 ---
 
 Loi sur les gravières et exploitations assimilées
+(LGEA)
 
 L 3 10
 
@@ -23,8 +24,8 @@ décrète ce qui suit :
 Chapitre I Dispositions générales
 Art. 1 Champ d'application
 1 La présente loi s'applique aux exploitations à ciel ouvert de gravier, sable et argile (ci-après : les gravières).
-2 Elle régit également le remblayage des gravières après exploitation (ci-après : les décharges contrôlées), ainsi que les travaux inhérents à l'affectation et au réaménagement futurs
-des terrains.
+2 Elle régit également le remblayage des gravières après exploitation (ci‑après : les décharges contrôlées), ainsi que les travaux inhérents à l'affectation et au réaménagement futurs des
+terrains.
 Exception
 
 3 L'extraction de matériaux du lit des cours d'eau est régie par l'article 44 de la loi fédérale sur la protection des eaux, du 24 janvier 1991.
@@ -59,7 +60,7 @@ alinéa 2 de la présente loi.
 n'en résulte pas d'inconvénient grave pour le voisinage et que les propriétaires touchés, les occupants des maisons d'habitation concernées et la commune du lieu de situation aient
 manifesté leur accord écrit et de façon unanime.
 Art. 5 Procédure d'adoption
-1 Le plan directeur des gravières est élaboré par le département du territoire (ci-après : le département).
+1 Le plan directeur des gravières est élaboré par le département du territoire (2) (ci-après : le département).
 2 Il est soumis à une enquête publique de 60 jours annoncée par voie de publication dans la Feuille d'avis officielle et d'affichage dans les communes concernées.
 3 Pendant la durée de l'enquête publique, toute personne intéressée peut prendre connaissance du projet de plan à la mairie ou au département et adresser à ce dernier ses
 observations.
@@ -99,9 +100,9 @@ k) les précautions particulières à observer, s'agissant notamment de la prote
 au maximum les nuisances dues à l'exploitation;
 l) les mesures à prendre, si nécessaire, en vue du remplacement de chemins pédestres, conformément à la législation sur les chemins pour piétons et les chemins de
 randonnées pédestres;
+
 m) le programme d'exploitation et sa durée probable;
 n) les conditions d'exploitation des décharges contrôlées;
-
 o) l'affectation future du site;
 p) un document mentionnant l'état final des terrains et les travaux de remise en état.
 2 Les plans d'extraction font l'objet d'une étude de l'impact sur l'environnement lorsque les seuils d'assujettissement sont atteints, selon l'article 9 de la loi fédérale sur la protection de
@@ -186,8 +187,8 @@ Art. 18 Matériaux
 a) en zone A de protection des eaux : les matériaux de terrassement en pleine masse et les argiles ou limons de décantation des installations de lavage et criblage de sable et
 gravier;
 b) en zone B de protection des eaux : tous les matériaux acceptés en zone A et les déchets inertes provenant du tri des matériaux de démolition et déchets de chantiers,
-conformément à l'annexe 1, chiffres 11 et 12 de l'ordonnance fédérale sur le traitement des déchets, du 10 décembre 1990.
 
+conformément à l'annexe 1, chiffres 11 et 12 de l'ordonnance fédérale sur le traitement des déchets, du 10 décembre 1990.
 2 Sont prohibés tous les déchets et matériaux non cités sous lettres a et b.
 Art. 19 Protection des biotopes
 Cas échéant, le département peut prescrire certaines mesures conservatoires en faveur de la faune et de la flore, si des espèces qui méritent protection sont apparues en cours
@@ -243,15 +244,13 @@ Art. 30 Amendes
 1 Est passible d'une amende administrative de 100 F à 60 000 F tout contrevenant :
 a) à la présente loi ou à son règlement d'application;
 b) aux ordres donnés par le département dans les limites de la présente loi et des règlements et arrêtés édictés en vertu de celle-ci.
-2 Il est tenu compte, dans la fixation du montant de l'amende, du degré de gravité de l'infraction, la violation des prescriptions susmentionnées par cupidité et les cas de récidive
-constituant notamment des circonstances aggravantes.
-3 En outre, les gains et avantages procurés par l'infraction sont confisqués conformément à l'article 58 du code pénal suisse.
+2 (3)
+3 (3)
 4 Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en commandite, d'une société en nom collectif ou d'une entreprise à raison individuelle, les
 sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom, la personne morale, la société ou le propriétaire de l'entreprise individuelle répondant
 solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu'il n'apparaît pas, de prime abord, quelles sont les personnes
 responsables.
-5 La poursuite des contraventions mentionnées à l'alinéa 1 se prescrit par 5 ans. Les articles 71 et 72 du code pénal suisse sont applicables par analogie, la prescription absolue étant
-de 7 ans et demi.
+5 L'action pénale se prescrit par 7 ans. (3)
 Art. 31 Procès-verbaux
 1 Les amendes sont infligées par le département sans préjudice de plus fortes peines en cas de crimes ou délits.
 2 Les contraventions sont constatées par les agents de la force publique et tous autres agents ayant mandat de veiller à l'observation de la loi.
@@ -274,8 +273,8 @@ Garantie
 
 4 Afin de garantir les créances de l'Etat, le requérant peut être tenu de fournir des sûretés suffisantes lors de la délivrance des autorisations accordées en vertu de la présente loi et des
 règlements qu'elle prévoit.
-
 Art. 34 Hypothèque légale
+
 1 Le remboursement à l'autorité compétente des frais entraînés par l'exécution des travaux d'office, ainsi que le paiement des émoluments administratifs prévus par la présente loi, sont
 garantis par une hypothèque légale (art. 836 du code civil suisse); il en est de même des amendes administratives infligées au propriétaire ou à l'exploitant.
 2 L'hypothèque prend naissance, sans inscription, en même temps que la créance qu'elle garantit. Elle est en premier rang, en concours avec les autres hypothèques légales de droit
@@ -303,7 +302,7 @@ administrative, du 12 septembre 1985.
 2 Le Tribunal administratif connaît également des recours interjetés à l'encontre des plans d'extraction, conformément à l'article 35 de la loi d'application de la loi fédérale sur
 l'aménagement du territoire, du 4 juin 1987.
 
-Chapitre VIII Dispositions finales
+Chapitre VIII Dispositions finales et transitoires
 Art. 38 Emoluments
 1 Le département perçoit, lors de la constitution des dossiers et pour toute autorisation qu'il délivre en application de la présente loi, des émoluments calculés proportionnellement au
 volume global d'exploitation, conformément à l'autorisation d'exploiter.
@@ -344,8 +343,14 @@ Entrée en vigueur
 01.01.2000
 
 21.10.2004
+28.02.2006
+17.11.2006
 
 01.01.2005
+28.02.2006
+27.01.2007
 
 Modifications :
 1. n.t. : 20, 42/3
+2. n.t. : rectification selon 7C/1, B 2 05 (5)
+3. n.t. : 30/5; a. : 30/2-3
