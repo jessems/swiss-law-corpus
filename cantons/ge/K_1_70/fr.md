@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70"
 title: "Loi d'application de la loi fédérale sur la protection de l'environnement"
 lang: "fr"
-version: "2002-03-01"
-source: "https://www.lexfind.ch/tolv/173026/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/173029/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31197"
 format: "pdf"
 ---
@@ -40,10 +40,10 @@ e) l'enseignement et la recherche sur la protection de l'environnement et le dé
 Art. 3 Concertation
 1 Le canton collabore en matière de protection de l'environnement avec les communes, les cantons voisins et les régions frontalières pour concevoir et mettre en œuvre son action.
 2 Le canton consulte les groupements et milieux intéressés.
-3 A cette fin, il est institué un conseil de l'environnement représentatif des divers milieux concernés, dont la composition, le mode de fonctionnement et les compétences détaillées sont
-fixés par voie réglementaire. Ce conseil est chargé :
+3 A cette fin, il est institué un conseil du développement durable, composé de 12 à 15 membres, représentatif des divers milieux concernés, dont la composition, le mode de
+fonctionnement et les compétences détaillées sont fixés par voie réglementaire. Ce conseil est chargé :
 a) d'assister le Conseil d'Etat dans l'élaboration, la définition et la mise en œuvre du concept cantonal de la protection de l'environnement;
-b) de donner des avis et formuler des propositions sur toutes les questions générales relatives à la politique cantonale environnementale.
+b) de donner des avis et formuler des propositions sur toutes les questions générales relatives à la politique cantonale environnementale. (4)
 
 Chapitre II Autorités
 Art. 4 Compétences
@@ -131,9 +131,11 @@ Art. 17(2) Qualité pour recourir
 Les associations d'importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l'étude de questions relatives à l'aménagement du
 territoire, à la protection de l'environnement ou à la protection des monuments, de la nature ou des sites ont qualité pour recourir contre les décisions prises en application de la
 présente loi.
-Art. 18 Poursuite pénale
-1 Le Tribunal de police connaît des infractions à la loi fédérale.
-2 Demeurent réservées les mesures et sanctions administratives prévues par d'autres lois.
+Art. 18(5) Poursuite pénale
+1 Sous réserve des compétences dévolues par la loi à une autre autorité, le département prononce l'amende prévue par l'article 61 de la loi fédérale; il peut déléguer cette compétence
+à l'un de ses services.
+2 Les articles 212 à 216 du code de procédure pénale s'appliquent.
+3 Demeurent réservées les mesures et sanctions prévues par d'autres lois.
 Art. 19 Exécution
 1 Le Conseil d'Etat est chargé de l'exécution de la présente loi.
 2 Il organise les services de l'administration en vue d'une application adéquate de la législation en matière d'environnement.
@@ -147,7 +149,7 @@ Intitulé
 
 K 1 70
 
-L d'application de la loi fédérale sur la protection de l'environnement
+L d’application de la loi fédérale sur la protection de l’environnement
 
 Date d'adoption
 
@@ -160,14 +162,18 @@ Entrée en vigueur
 03.12.1998
 11.06.1999
 05.10.2001
+17.11.2006
+17.11.2006
 
 06.02.1999
 01.01.2000
 01.03.2002
+16.01.2007
+27.01.2007
 
 Modifications :
 1. n.t. : 17/3
 2. n.t. : chap. VII, 17
 3. n.t. : 7/3
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+4. n.t. : 3/3
+5. n.t. : 18
