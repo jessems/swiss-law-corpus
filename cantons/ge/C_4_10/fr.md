@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "C 4 10"
 title: "Loi sur le culte extérieur"
 lang: "fr"
-version: "1875-09-03"
-source: "https://www.lexfind.ch/tolv/177386/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/177389/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31597"
 format: "pdf"
 ---
 
 Loi sur le culte extérieur
+(LCExt)
 
 C 4 10
 
@@ -25,8 +26,8 @@ Art. 2
 Est excepté de cette interdiction le service divin prescrit, pour les troupes, par les autorités militaires.
 Art. 3
 Le port de tout costume ecclésiastique ou appartenant à un ordre religieux est interdit sur la voie publique à toute personne ayant un domicile ou une résidence dans le canton.
-Art. 4
-Les contrevenants sont passibles des peines d'un à dix jours d'arrêts de police et de 10 à 50 F d'amende.
+Art. 4 (1)
+Les contrevenants seront punis de l'amende.
 Art. 5
 Sont passibles des mêmes peines, les auteurs et complices de désordres, d'excitations au mépris des lois ou des autorités, ainsi qu'à la haine entre citoyens, résultant de la célébration
 d'un culte public dans une propriété privée.
@@ -41,12 +42,17 @@ C 4 10
 
 L sur le culte extérieur
 
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 Date d'adoption
-28.08.1875
 
 Entrée en vigueur
+
+28.08.1875
+
 03.09.1875
+
+17.11.2006
+
+27.01.2007
+
+Modification :
+1. n.t. : 4
