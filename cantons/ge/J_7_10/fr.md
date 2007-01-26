@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 10"
 title: "Loi sur les prestations fédérales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité"
 lang: "fr"
-version: "2005-04-01"
-source: "https://www.lexfind.ch/tolv/177076/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/177077/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31567"
 format: "pdf"
 ---
@@ -104,8 +104,7 @@ judiciaire, du 22 novembre 1941.
 Chapitre IV Dispositions pénales
 Art. 13(17) Infractions
 Les infractions à la présente loi sont passibles des peines prévues à l'article 16 de la loi fédérale.
-Art. 14(17) Tribunal compétent
-Le Tribunal de police est compétent pour connaître des infractions prévues à l'article 16 de la loi fédérale.
+Art. 14(18)
 
 Chapitre V Dispositions finales
 Art. 15(17) Règlement d'application
@@ -167,6 +166,10 @@ l’assurance-invalidité
 01.08.2003
 01.04.2005
 
+17.11.2006
+
+27.01.2007
+
 Modifications :
 
 1. n. : (d. : 9/2
@@ -196,5 +199,6 @@ a. : 14-15, 22A/3
 (d. : 11-13
 13-15) 11, 12;
 n.t. : 1/a, 3/1, 4/1, 5, 6, chap. III
+18. a. : 14
 
 Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
