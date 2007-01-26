@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "I 2 09"
 title: "Loi sur le commerce d'objets usagés ou de seconde main"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/172537/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/172540/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31152"
 format: "pdf"
 ---
 
 Loi sur le commerce d'objets usagés ou de
 seconde main
+(LCOU)
 
 I 2 09
 
@@ -83,7 +84,7 @@ b) la suspension de l'autorisation pour 1 à 6 mois;
 c) le retrait de l'autorisation.
 2 Indépendamment du prononcé de telles sanctions, le département peut infliger une amende administrative de 100 F à 20 000 F à toute personne qui enfreint la loi ou ses dispositions
 d'application.
-3 L'amende peut être infligée par un officier de police, lorsqu'elle n'excède pas 200 F.
+3 (5)
 4 Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en commandite, d'une société en nom collectif ou d'une entreprise à raison individuelle, les
 sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom. La personne morale, la société ou le propriétaire de l'entreprise individuelle répondant
 solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu'il n'apparaît pas de prime abord quelles sont les personnes
@@ -93,9 +94,9 @@ Art. 15 Dispositions d'application
 Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la loi.
 Art. 16 Entrée en vigueur
 Le Conseil d'Etat fixe la date de l'entrée en vigueur de la loi.
-Art. 17 Dispositions transitoires
-1 Les personnes soumises à la loi ont un délai de 6 mois, à compter de son entrée en vigueur, pour requérir l'autorisation prévue à l'article 4.
+Art. 17 Dispositions finales et transitoires
 
+1 Les personnes soumises à la loi ont un délai de 6 mois, à compter de son entrée en vigueur, pour requérir l'autorisation prévue à l'article 4.
 2 Elles peuvent continuer à exercer leur commerce jusqu'à ce que le département ait statué sur leur requête. Elles sont tenues de respecter les obligations imposées par la loi dès son
 entrée en vigueur.
 
@@ -119,14 +120,17 @@ Entrée en vigueur
 28.04.1994
 11.06.1999
 30.05.2006
+17.11.2006
 
 01.09.1993
 25.06.1994
 01.01.2000
 30.05.2006
+27.01.2007
 
 Modifications :
 1. n.t. : 13/4
 2. n.t. : dénomination du département (4/1)
 3. a. : 14
-4. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (4)
+4. n.t. : rectification selon 7C/1, B 2 05 (4)
+5. a. : 13/3
