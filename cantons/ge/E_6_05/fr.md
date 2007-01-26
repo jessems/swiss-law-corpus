@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 05"
 title: "Loi sur le notariat"
 lang: "fr"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/178100/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/178102/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31674"
 format: "pdf"
 ---
@@ -209,7 +209,8 @@ Le notaire doit, avant d'entrer en fonction, faire devant le Conseil d'Etat la p
 » de conserver soigneusement et en bon ordre tous les actes et titres qui se feront en mes mains et, en général, de me conformer avec honneur et fidélité à tout ce qui est
 prescrit par les lois, relativement à mon office. »
 Art. 47 Port du titre
-Le titre de notaire ne peut être porté que par les notaires en fonction, nommés en cette qualité par le Conseil d'Etat.
+1 Le titre de notaire ne peut être porté que par les notaires en fonction, nommés en cette qualité par le Conseil d'Etat.
+2 Celui qui aura contrevenu aux prescriptions protégeant le port du titre de notaire sera puni de l'amende. (7)
 Art. 48 Privation de fonctions
 Le Conseil d'Etat peut priver un notaire de ses fonctions lorsqu'il constate, sur préavis de la commission de surveillance, que l'intéressé :
 a) ne remplit plus les conditions requises par l'article 40;
@@ -220,7 +221,7 @@ d) n'est plus en mesure de remplir ses fonctions en raison de son état de sant�
 Chapitre VII Surveillance et discipline
 Art. 49 Contrôle
 1 Le notaire a l'obligation de faire contrôler, au 30 juin et au 31 décembre de chaque année, la comptabilité de son étude par une fiduciaire ou un expert-comptable agréés par le
-département des institutions (ci-après : département).(3)
+département des institutions(6) (ci-après : département). (3)
 2 Les conclusions du rapport de la fiduciaire ou de l'expert-comptable sont communiquées au département dans les 3 mois suivant les échéances mentionnées à l'alinéa 1. Tout
 changement de contrôleur pour le même exercice annuel doit être dûment motivé.(3)
 3 Le règlement d'application peut autoriser le département à édicter des prescriptions obligatoires sur la tenue de la comptabilité et sur les mesures à prendre pour assurer la sécurité
@@ -233,8 +234,7 @@ répertoires et archives de l'étude.(3)
 Art. 50 Sanctions disciplinaires
 1 En cas de manquement à leurs obligations, les notaires peuvent être frappés d'une sanction disciplinaire pouvant consister, selon la gravité de l'infraction, dans l'avertissement, le
 blâme, la suspension pour un an au plus ou la destitution. L'amende jusqu'à 20 000 F peut aussi être prononcée; elle peut être cumulée avec une autre sanction.
-2 C'est sans préjudice des sanctions qui peuvent être encourues en cas d'infractions sanctionnées par la loi pénale genevoise, du 20 septembre 1941, ou ensuite de contraventions
-fiscales.
+2 C'est sans préjudice des sanctions encourues en cas d'infractions pénales ou fiscales. (7)
 3 Les sanctions disciplinaires peuvent être encourues en raison d'un comportement extérieur à l'exercice de la profession, dans la mesure où il affecte l'honorabilité ou la dignité de
 l'intéressé.
 Art. 51 Autorités de surveillance
@@ -253,13 +253,13 @@ autorités administratives.
 Art. 54 Suppléance
 En cas d'empêchement, de demande de récusation ou de récusation admise, les membres de la commission sont remplacés par un suppléant, pris dans la catégorie à laquelle ils
 appartiennent.
-Art. 55 Prescription
-La poursuite disciplinaire se prescrit par 5 ans. Les articles 71 et 72 du code pénal sont applicables par analogie, la prescription absolue étant de 7 ans et demi.
+Art. 55(7) Prescription
+La poursuite disciplinaire se prescrit par 7 ans.
 Art. 56 Procédure
 La commission peut ordonner des mesures probatoires et charger de l'instruction un ou plusieurs de ses membres.
 Art. 57 Mesures provisionnelles
-1 En cas d'urgence, le Conseil d'Etat peut suspendre provisoirement un notaire de ses fonctions. (3)
 
+1 En cas d'urgence, le Conseil d'Etat peut suspendre provisoirement un notaire de ses fonctions. (3)
 2 La commission est informée de la mesure prise et convoquée à bref délai. Après avoir donné à l'intéressé l'occasion d'être entendu, elle peut, le cas échéant, proposer au Conseil
 d'Etat de rapporter la suspension provisoire.
 Art. 58 Préavis
@@ -302,12 +302,16 @@ Entrée en vigueur
 26.04.1996
 28.06.1996
 11.06.1999
+28.02.2006
+17.11.2006
 
 25.06.1994
 23.03.1996
 22.06.1996
 01.01.1997
 01.01.2000
+28.02.2006
+27.01.2007
 
 Modifications :
 1. n.t. : dénomination du département (49/1)
@@ -315,3 +319,5 @@ Modifications :
 3. n. : 2/3-4, 49/5; n.t. : 49/1-2, 49/4, 52, 57/1
 4. n.t. : 12
 5. a. : 48/2, 60
+6. n.t. : rectification selon 7C/1, B 2 05 (49)
+7. n. : 47/2; n.t. : 50/2, 55
