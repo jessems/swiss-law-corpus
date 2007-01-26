@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05"
 title: "Loi sur la protection des monuments, de la nature et des sites"
 lang: "fr"
-version: "2005-08-04"
-source: "https://www.lexfind.ch/tolv/170593/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/170594/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30961"
 format: "pdf"
 ---
@@ -168,7 +168,7 @@ Section 5 Acquisition par les communes et l'Etat
 Art. 24(11) Droit de préemption
 1 La commune du lieu de situation, subsidiairement l'Etat, bénéficie d'un droit de préemption légal sur les immeubles classés lorsque leur propriétaire entend les aliéner à titre onéreux.
 Mention de ce droit est faite au registre foncier.
-Procédure - Avis
+Procédure – Avis
 
 2 Le propriétaire qui aliène à titre onéreux ou promet d'aliéner avec octroi d'un droit d'emption un immeuble classé, doit en aviser immédiatement la commune du lieu de situation et le
 Conseil d'Etat, au plus tard dès le dépôt de l'acte au registre foncier. Il leur communique simultanément une copie certifiée conforme de cet acte.
@@ -399,10 +399,10 @@ Loi sur la gestion administrative et financière de l'Etat
 7 Le présent article est soumis aux dispositions de la loi sur la gestion administrative et financière de l'Etat, du 7 octobre 1993 .
 Art. 42C Bâtiments dignes d'intérêt(22)
 Par bâtiment présentant un intérêt sur le plan du patrimoine, il faut en principe entendre :
-- tout bâtiment classé, inscrit à l'inventaire, situé dans une zone protégée ou formant un ensemble protégé de la fin du XIX e siècle ou du début du XX e siècle, qui de ce fait doit
+– tout bâtiment classé, inscrit à l'inventaire, situé dans une zone protégée ou formant un ensemble protégé de la fin du XIX e siècle ou du début du XX e siècle, qui de ce fait doit
 être maintenu;
-- tout bâtiment dont le maintien est imposé par un plan d'affectation du sol, notamment un plan de site ou une autre mesure de protection du patrimoine;
-- à titre exceptionnel, d'autres bâtiments dont le maintien est recommandé par la commission des monuments, de la nature et des sites en raison de leur intérêt architectural ou
+– tout bâtiment dont le maintien est imposé par un plan d'affectation du sol, notamment un plan de site ou une autre mesure de protection du patrimoine;
+– à titre exceptionnel, d'autres bâtiments dont le maintien est recommandé par la commission des monuments, de la nature et des sites en raison de leur intérêt architectural ou
 historique.
 Art. 42D(26) Utilisation du crédit
 Le crédit est utilisé sous forme de subventions aux propriétaires d'immeubles.
@@ -488,8 +488,7 @@ b) aux règlements et arrêtés édictés en vertu de la présente loi;
 c) aux ordres donnés par l'autorité compétente dans les limites de la présente loi et des règlements et arrêtés édictés en vertu de celle-ci.
 2 Il est tenu compte, dans la fixation de l'amende, du degré de gravité de l'infraction.
 3 Les amendes sont infligées par l'autorité compétente sans préjudice de plus fortes peines en cas de crimes ou délits ou de tous dommages-intérêts.
-4 En dérogation à l'article 17 de la loi pénale genevoise, du 20 septembre 1941, la poursuite des contraventions mentionnées à l'alinéa 1 se prescrit par 5 ans. Les articles 71 et 72 du
-code pénal suisse, du 21 décembre 1937, sont applicables par analogie, la prescription absolue étant de 7 ans et demi.(14)
+4 L'action pénale se prescrit par 7 ans. (28)
 Art. 57 Procès-verbaux
 Les contraventions sont constatées par les agents de la force publique et tous autres agents ayant mandat de veiller à l'observation de la présente loi.
 
@@ -545,8 +544,8 @@ Art. 66 Dispositions réservées
 Les dispositions des lois et règlements fédéraux et cantonaux, ainsi que les droits des tiers sont réservés; aucune autorisation délivrée en vertu de la présente loi ne leur est opposable.
 Art. 67 Clause abrogatoire
 La loi pour la conservation des monuments et la protection des sites, du 19 juin 1920, est abrogée.
-
 Art. 68(21)
+
 Art. 69 Entrée en vigueur
 Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
 
@@ -661,6 +660,10 @@ Entrée en vigueur
 28.06.2005
 04.08.2005
 
+17.11.2006
+
+27.01.2007
+
 Modifications et commentaires :
 a. ad 62/4b : FAO du 16.07.1976
 b. ad 46/2-3 : (entrée en vigueur différée)
@@ -709,6 +712,7 @@ n.t. : 10/3, 13/1
 27. n. : (d. : 7/4-9
 n.t. : 7/2, 10/3, 62/3, 63;
 a. : 39A
+28. n.t. : 56/4
 
 7/5-10) 7/4, 39;
 
