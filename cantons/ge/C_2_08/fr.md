@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 08"
 title: "Loi sur la formation continue des adultes"
 lang: "fr"
-version: "2002-07-27"
-source: "https://www.lexfind.ch/tolv/172079/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/172080/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31105"
 format: "pdf"
 ---
@@ -102,8 +102,8 @@ Art. 12 Analyse et évaluation
 1 L'application des dispositions du présent chapitre doit faire l'objet d'une évaluation portant sur les rapports coût/fiabilité des prestations individuelles d'une part, dépenses
 consenties/effets généraux escomptés d'autre part au terme de quatre années d'application. L'évaluation porte notamment sur l'évolution du nombre de personnes en formation, sur la
 nature de la demande, sur l'effet de la loi sur l'employabilité, sur l'insertion professionnelle, en particulier des personnes peu qualifiées.
-2 L'analyse de l'utilisation de chèques de formation fait l'objet d'un rapport annuel des institutions de formation au Grand Conseil par l'intermédiaire de l'office d'orientation et de
-formation professionnelle.
+2 L'analyse de l'utilisation de chèques de formation fait l'objet d'un rapport annuel des institutions de formation au Grand Conseil par l'intermédiaire de l'office pour l'orientation, la
+formation professionnelle et continue.
 3 Le Conseil d'Etat mandate la commission externe d'évaluation des politiques publiques pour établir un rapport d'évaluation tous les quatre ans. Il le transmet au Grand Conseil.
 Art. 13 Indexation
 1 Les montants en francs mentionnés aux articles 9, alinéa 3, et 11, alinéas 1 et 2, de la présente loi sont indexés sur l'indice genevois des prix à la consommation calculé au 1 er mai,
@@ -119,11 +119,11 @@ Art. 15 Prestation indûment reçue
 2 La décision appartient au département de l'instruction publique (ci-après : département) qui détermine l'étendue et les modalités de la restitution en tenant compte des circonstances
 de chaque cas, notamment de la bonne ou de la mauvaise foi de celui qui a reçu la prestation.
 3 Le droit pour l'Etat d'exiger cette restitution se prescrit par une année dès la connaissance par le département des faits justifiant la restitution.
-Art. 16 Sanctions
-1 La personne qui, par des indications inexactes ou incomplètes, obtient ou tente d'obtenir de manière illicite, pour lui-même ou pour autrui, une prestation indue peut être passible
-d'une amende de 2 000 F au plus.
-2 Il appartient au département de prononcer l'amende, sous réserve du recours au Tribunal de police.
-3 Les dispositions générales de la loi pénale genevoise, du 20 septembre 1941, sont applicables.
+Art. 16(2) Sanctions pénales
+1 Celui qui, par des indications inexactes ou incomplètes, obtient ou tente d'obtenir, pour lui-même ou pour autrui, une prestation indue sera puni de l'amende, à moins d'encourir une
+peine plus sévère en vertu du code pénal suisse.
+2 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
+3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
 Art. 17 Recours contre les décisions du service
 1 Les décisions prises par le service, en application du présent chapitre, peuvent faire l'objet d'une réclamation qui doit être formée dans les 30 jours dès la notification de la décision.
 2 Le Tribunal administratif connaît des recours contre les décisions prises sur réclamation par le service.
@@ -148,10 +148,13 @@ Entrée en vigueur
 01.01.2001
 
 30.05.2002
+17.11.2006
 
 27.07.2002
+27.01.2007
 
 Modifications :
 1. n.t. : 4/2, 10/1
+2. n.t. : 16
 
 Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
