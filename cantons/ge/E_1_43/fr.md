@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 43"
 title: "Loi d'application de la loi fédérale sur l'acquisition d'immeubles par des personnes à l'étranger"
 lang: "fr"
-version: "1997-12-06"
-source: "https://www.lexfind.ch/tolv/176953/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/176956/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31556"
 format: "pdf"
 ---
@@ -154,8 +154,7 @@ Le bénéficiaire d'une autorisation est tenu de requérir la mention des charge
 Art. 25 Dénonciation
 L'autorité cantonale compétente est tenue de porter à la connaissance du Ministère public les faits susceptibles de tomber sous le coup des articles 28, 29, 30, 31 et 34 de la loi
 fédérale.
-Art. 26 Tribunal de police
-Le Tribunal de police est la juridiction pénale compétente pour connaître des infractions à la loi fédérale.
+Art. 26(4)
 Art. 27(1) Statistiques
 Indépendamment de l'obligation du canton en matière de statistique au sens de l'article 20 de l'ordonnance, l'autorité cantonale compétente au sens de la loi cantonale sur la statistique
 publique cantonale, du 11 mars 1993, publie chaque année une statistique sur l'acquisition dans le canton de Genève d'immeubles par des personnes à l'étranger, portant notamment
@@ -176,7 +175,7 @@ Intitulé
 
 E 1 43
 
-L d'application de la loi fédérale sur l'acquisition d'immeubles par des personnes à l'étranger
+L d’application de la loi fédérale sur l’acquisition d’immeubles par des personnes à l’étranger
 
 Date d'adoption
 
@@ -196,6 +195,10 @@ Entrée en vigueur
 
 06.12.1997
 
+17.11.2006
+
+27.01.2007
+
 Modifications :
 1. n.t. : 27
 2. n. : 3/b 3°;
@@ -203,5 +206,4 @@ n.t. : 3/b 2°, 4/1c, 4/2, 5/a, 7/b;
 a. : 4/1d
 3. n.t. : 11/2;
 a. : 2/b, section 2 du chap. II, 5-7
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+4. a. : 26
