@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05"
 title: "Loi d'application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2003-10-25"
-source: "https://www.lexfind.ch/tolv/173900/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/173901/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31285"
 format: "pdf"
 ---
@@ -32,8 +32,8 @@ juin 1970, ainsi que de leurs dispositions d'exécution.
 Chapitre II Réglementation et restriction de la circulation
 Section 1 Généralités
 Art. 2 Autorité compétente
-1 Le département du territoire (ci-après : département) est compétent en matière de gestion de la circulation, notamment pour interdire, restreindre ou régler la circulation sur certaines
-routes.
+1 Le département du territoire (13) (ci-après : département) est compétent en matière de gestion de la circulation, notamment pour interdire, restreindre ou régler la circulation sur
+certaines routes.
 2 La compétence de la police ou du Département fédéral de justice et police stipulée par la législation fédérale est réservée.
 
 Section 2 Réglementation locale du trafic
@@ -51,7 +51,7 @@ Observations
 Art. 5 Préavis
 1 Les projets de réglementation locale du trafic sont soumis, à titre consultatif, au préavis des communes, des divers départements cantonaux et des organismes intéressés.
 2 En particulier, les interdictions ou restrictions importantes de circuler et de parquer dans des zones d'intense activité commerciale font l'objet d'un préavis du département de
-l'économie et de la santé.
+l'économie et de la santé.(13)
 Art. 6 Décision
 Toute réglementation locale du trafic adoptée par le département fait l'objet d'une décision publiée dans la Feuille d'avis officielle.
 Art. 6A (11) Recours
@@ -77,7 +77,8 @@ charge du bénéficiaire.
 
 Chapitre III Conducteurs et véhicules
 Art. 9 Compétence
-Le département des institutions prend toutes les décisions relatives aux conducteurs et aux véhicules que la législation fédérale ou la présente loi n'attribuent pas à une autre autorité.
+Le département des institutions (13) prend toutes les décisions relatives aux conducteurs et aux véhicules que la législation fédérale ou la présente loi n'attribuent pas à une autre
+autorité.
 Art. 9A (8) Obligation de renseigner
 1 En cas d'infraction à la loi sur la circulation routière commise avec un véhicule immatriculé au nom d'une personne morale ou immatriculé sous l'adresse d'une entreprise à raison
 individuelle, le détenteur de ce véhicule est tenu d'indiquer à la police l'identité du conducteur ou de désigner la personne à laquelle le véhicule a été confié.
@@ -89,11 +90,11 @@ Lorsqu'il apparaît vraisemblable qu'un conducteur est sous l'effet de l'alcool 
 par :
 a) le procureur général, les procureurs et les substituts; (1)
 b) les juges d'instruction;
-c) le conseiller d'Etat chargé du département des institutions;
+c) le conseiller d'Etat chargé du département des institutions; (13)
 d) le chef de la police;
 e) les officiers et commissaires de police.
-Art. 11 Enlèvement, saisie et mise en fourrière
 
+Art. 11 Enlèvement, saisie et mise en fourrière
 1 Tout véhicule parqué en lieu interdit ou gênant la circulation peut être enlevé.
 2 Les véhicules enlevés, saisis ou mis en fourrière sont restitués à leur détenteur après paiement des émoluments et frais de transport, de fourrière et de garage.
 3 Les véhicules non récupérés par leur détenteur sont en principe détruits, sinon vendus.
@@ -116,14 +117,14 @@ Fondation des parkings
 infliger des amendes d'ordre, en matière de stationnement.(10)
 Coordination
 
-5 Une commission présidée par un représentant du département des institutions et composée d'un responsable de chacun des corps d'agents habilités à infliger des amendes d'ordre
-en matière de stationnement, est chargée de coordonner les interventions des agents concernés.(10)
+5 Une commission présidée par un représentant du département des institutions (13) et composée d'un responsable de chacun des corps d'agents habilités à infliger des amendes
+d'ordre en matière de stationnement, est chargée de coordonner les interventions des agents concernés.(10)
 
 Chapitre V Organismes consultatifs
 Section 1 Groupe de travail interdépartemental
 Art. 13 Composition
-Le groupe de travail interdépartemental est composé de représentants désignés par les départements du territoire, des constructions et des technologies de l'information et des
-institutions, la Ville de Genève et les Transports publics genevois. Il peut s'adjoindre d'autres personnes, en particulier des représentants d'autres communes.
+Le groupe de travail interdépartemental est composé de représentants désignés par les départements du territoire, (13) des constructions et des technologies de l'information (13) et des
+institutions,(13) la Ville de Genève et les Transports publics genevois. Il peut s'adjoindre d'autres personnes, en particulier des représentants d'autres communes.
 Art. 14 Rôle
 Le groupe de travail interdépartemental émet un préavis sur les projets de réglementation locale du trafic et des travaux d'aménagements routiers.
 
@@ -140,7 +141,7 @@ Chapitre VI(6)
 
 Chapitre VII Disposition pénale
 Art. 20 Disposition pénale
-1 Les contrevenants aux dispositions de la présente loi sont passibles de peines de police.
+1 Les contrevenants aux dispositions de la présente loi sont passibles de l'amende. (14)
 2 La complicité est punissable.
 
 Chapitre VIII Dispositions finales et transitoires
@@ -161,7 +162,7 @@ Intitulé
 
 H 1 05
 
-L d'application de la législation fédérale sur la circulation routière
+L d’application de la législation fédérale sur la circulation routière
 
 Date d'adoption
 
@@ -184,6 +185,8 @@ Entrée en vigueur
 17.05.2001
 25.10.2002
 29.08.2003
+28.02.2006
+17.11.2006
 
 16.05.1988
 25.01.1992
@@ -198,9 +201,11 @@ Entrée en vigueur
 14.07.2001
 01.01.2003
 25.10.2003
+28.02.2006
+27.01.2007
 
 Modifications et commentaire :
-a. ad 10 : (autre date d'entrée en vigueur)
+a. ad 10 : (autre date d’entrée en vigueur)
 1. n.t. : 10/a
 2. n. : 7/2 phr. 3; n.t. : 3-4
 3. n.t. : dénomination du département (2/1, 13)
@@ -213,3 +218,7 @@ a. ad 10 : (autre date d'entrée en vigueur)
 10. n. : 12/4-5
 11. n. : 24; n.t. : 6A, chap. VIII
 12. n.t. : section 2 du chapitre V, 15-16
+13. n.t. : rectification selon 7C/1, B 2 05 (2, 5, 9, 10, 12, 13)
+14. n.t. : 20/1
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
