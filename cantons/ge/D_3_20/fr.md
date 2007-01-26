@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "D 3 20"
 title: "Loi sur l'imposition à la source des personnes physiques et morales"
 lang: "fr"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/174206/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/174209/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31309"
 format: "pdf"
 ---
 
 Loi sur l'imposition à la source des personnes
 physiques et morales
+(LISP)
 
 D 3 20
 
@@ -75,15 +76,18 @@ y sont liées. Il en va de même pour les revenus et indemnités qui ne sont pas
 
 501 F à 1 000 F
 
+500 F
+
 15%
 
 pour des recettes journalières de
 
-500 F
-
 1 001 F à 3 000 F
 
-18% pour des recettes journalières supérieures à 3 000 F
+18%
+
+pour des recettes journalières supérieures à 3 000 F
+
 3 Les recettes journalières comprennent les recettes brutes, y compris tous les revenus accessoires et les indemnités, déduction faite des frais d'acquisition.
 4 L'organisateur du spectacle dans le canton est solidairement responsable du paiement de l'impôt.
 Art. 9 Administrateurs
@@ -104,8 +108,8 @@ Art. 11 Bénéficiaires de prestations provenant d'institutions de prévoyance d
 1 S'ils sont domiciliés à l'étranger, les bénéficiaires de prestations provenant d'institutions de droit privé de prévoyance professionnelle ayant leur siège ou un établissement stable dans
 le canton ou fournies selon des formes reconnues de prévoyance individuelle liée doivent l'impôt sur le montant brut de ces prestations.
 2 Le taux de l'impôt cantonal et communal sur les rentes est fixé à 9%.
-3 Le taux de l'impôt sur les prestations en capital correspond au 1 /5 du taux du barème de l'article 5 (barème A) de la loi sur l'imposition des personnes physiques (Détermination du
 
+3 Le taux de l'impôt sur les prestations en capital correspond au 1 /5 du taux du barème de l'article 5 (barème A) de la loi sur l'imposition des personnes physiques (Détermination du
 revenu net - Calcul de l'impôt - Compensation des effets de la progression à froid), y compris les centimes additionnels cantonaux et communaux calculés forfaitairement, sous réserve
 des dispositions transitoires prévues à l'article 12, alinéa 1, de la loi sur l'imposition des personnes physiques (Impôt sur le revenu).(2)
 Art. 12 Travailleurs dans une entreprise de transports internationaux
@@ -171,21 +175,20 @@ remise.
 Art. 24(3) Recours
 La procédure de recours est régie par les dispositions des articles 49 et 53 de la loi de procédure fiscale, du 4 octobre 2001.
 Art. 25 Violation des obligations de procédure
-Celui qui, malgré sommation, manque intentionnellement ou par négligence à une obligation qui lui incombe est puni d'une amende de 1000 F au plus; dans les cas graves ou de
+Celui qui, malgré sommation, manque intentionnellement ou par négligence à une obligation qui lui incombe est puni d'une amende de 1 000 F au plus; dans les cas graves ou de
 récidive, l'amende est de 10 000 F au plus.
 Art. 26(3) Soustraction d'impôt
 1 Celui qui, tenu de percevoir l'impôt à la source, ne le retient pas ou ne retient qu'un montant insuffisant, que ce soit intentionnellement ou par négligence, est puni d'une amende.
 2 En règle générale, l'amende est fixée au montant de l'impôt soustrait. Si la faute est légère, l'amende peut être réduite jusqu'au tiers de ce montant; si la faute est grave, elle peut au
 plus être triplée.
-Art. 27 Détournement de l'impôt à la source
-Celui qui, tenu de percevoir l'impôt à la source, détourne à son profit ou à celui d'un tiers les montants perçus, est puni de l'emprisonnement ou d'une amende jusqu'à 30 000 F.
-2 Le Tribunal de police est compétent. (1)
+Art. 27(4) Détournement de l'impôt à la source
+Celui qui, tenu de percevoir l'impôt à la source, détourne à son profit ou à celui d'un tiers les montants perçus sera puni d'une peine privative de liberté de trois ans au plus ou d'une
+peine pécuniaire.
 Art. 27A(3) Droit subsidiaire
 Dans la mesure où la présente loi ne contient pas de dispositions spéciales, les dispositions pertinentes de la loi de procédure fiscale, du 4 octobre 2001, sont applicables directement
 ou par analogie.
 
-Chapitre V Dispositions finales
-
+Chapitre V Dispositions finales et transitoires
 Art. 28 Règlement d'exécution
 Le barème prévu à l'article 3 ainsi que les dispositions d'exécution de la présente loi font l'objet d'un règlement d'exécution, promulgué par le Conseil d'Etat.
 Art. 29 Entrée en vigueur
@@ -197,7 +200,7 @@ Intitulé
 
 D 3 20
 
-L sur l'imposition à la source des personnes physiques et morales
+L sur l’imposition à la source des personnes physiques et morales
 
 Date d'adoption
 
@@ -210,14 +213,15 @@ Entrée en vigueur
 23.10.1998
 22.09.2000
 04.10.2001
+17.11.2006
 
 19.12.1998
 01.01.2001
 01.01.2002
+27.01.2007
 
 Modifications :
 1. n. : 27/2
 2. n.t. : 10/3, 11/3
 3. n. : 27A; n.t. : 22, 24, 26
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+4. n.t. : 27
