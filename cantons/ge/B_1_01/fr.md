@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/174649/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/174650/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31350"
 format: "pdf"
 ---
@@ -156,7 +156,7 @@ a) de conseiller d'Etat et de chancelier d'Etat;
 b) de collaborateur de l'entourage immédiat des conseillers d'Etat et du chancelier d'Etat;
 c) de collaborateur du service du Grand Conseil;
 d) de cadre supérieur de la fonction publique;
-e) de magistrat du pouvoir judiciaire, à l'exception des juges suppléants et des juges prud'hommes;
+e) de magistrat du pouvoir judiciaire; (63)
 f) de magistrat de la Cour des comptes. (58)
 2 Les personnes concernées par l'alinéa 1 sont néanmoins éligibles mais doivent, après les élections, opter entre les deux mandats.
 Art. 22 Titre, décoration ou pension de l'étranger
@@ -180,8 +180,8 @@ Art. 26 Documents remis aux députés
 1 Dès son entrée en fonctions, chaque député reçoit :
 a) un exemplaire de la constitution de la République et canton de Genève;
 b) un exemplaire de la loi portant règlement du Grand Conseil; (39)
-c) une pièce prouvant sa qualité.
 
+c) une pièce prouvant sa qualité.
 2 Lui sont adressés régulièrement :
 a) le Mémorial des séances ;
 b) la Feuille d'avis officielle.
@@ -358,8 +358,8 @@ Chapitre XIA(26) Information des députés et du public
 Art. 45A(26) Documentation des députés
 1 Un centre de documentation et tout équipement utile facilitant l'accès aux documents nécessaires au travail parlementaire sont mis à la disposition des députés, des assistants
 politiques et des secrétaires généraux des formations politiques représentées au Grand Conseil.
-2 A cet effet, le bureau du Grand Conseil peut conclure des conventions, y compris des conventions d'échange et de fourniture de prestations, avec des sources de documentation
 
+2 A cet effet, le bureau du Grand Conseil peut conclure des conventions, y compris des conventions d'échange et de fourniture de prestations, avec des sources de documentation
 pour assurer aux organes du Grand Conseil et aux députés l'accès à la documentation qui leur serait utile.
 Art. 45B(26) Politique d'information du Grand Conseil
 1 Le Grand Conseil mène une politique active d'information relative à ses travaux et à ses décisions à l'égard de la population et de la presse.
@@ -435,8 +435,8 @@ Titre II Conseil d'Etat
 Art. 63 Présence
 Les conseillers d'Etat assistent aux séances du Grand Conseil.
 Art. 64 Conseillers d'Etat élus députés
-1 Les conseillers d'Etat élus députés ne peuvent siéger en cette dernière qualité qu'après avoir renoncé à leur fonction de conseiller d'Etat.
 
+1 Les conseillers d'Etat élus députés ne peuvent siéger en cette dernière qualité qu'après avoir renoncé à leur fonction de conseiller d'Etat.
 2 S'ils ont été élus députés lors d'une élection ordinaire, ils peuvent opter jusqu'au surlendemain de la validation du résultat de l'élection du Conseil d'Etat.
 3 S'ils ont été élus députés autrement qu'à l'occasion d'une élection ordinaire, ils doivent opter dans un délai de 5 jours à compter de la date de leur désignation.
 4 Si l'intéressé n'opte pas dans les délais prescrits, il est censé renoncer aux fonctions de député.
@@ -461,8 +461,7 @@ a) le projet de budget;
 b) les comptes d'Etat;
 c) le budget et les comptes des Services industriels;
 d) le budget et les comptes des Transports publics genevois.
-Art. 68 Débat
-Un débat est ouvert sur tout rapport et toute déclaration du Conseil d'Etat.
+Art. 68(65)
 
 Titre III Procédure
 Chapitre I Règles générales de délibération
@@ -475,40 +474,64 @@ demande de levée d'immunité.
 Art. 70 Mode d'expression
 1 Chacun parle debout, sauf permission spéciale accordée par le président.
 2 L'orateur ne doit adresser la parole qu'au président, à l'assemblée ou au Conseil d'Etat.
-Art. 71 Ordre de parole
-Les députés et les conseillers d'Etat parlent dans l'ordre où ils ont demandé la parole.
-Art. 72(19) Préconsultation
-En préconsultation, un seul député par groupe peut prendre la parole. Son intervention ne peut excéder 5 minutes au maximum. Un seul conseiller d'Etat intervient. Son temps de
-parole ne peut excéder 10 minutes.
-Art. 73(47) Débats
-1 Dans chaque débat, nul ne peut prendre plus de trois fois la parole sur le même sujet.
-2 L'auteur de la proposition a le premier la parole.
+Art. 71(65) Règles générales
+1 Pour chaque débat, nul ne peut prendre plus de trois fois la parole.
+2 La durée d'une intervention ne doit pas dépasser sept minutes.
 Exceptions
 
-3 Les auteurs des projets, les rapporteurs et les conseillers d'Etat ne sont pas soumis à l'alinéa 1.
-4 Si un orateur estime que l'on s'est mépris sur ses propos, ou s'il a été mis en cause, le président peut lui accorder une nouvelle fois la parole.
-Art. 74 Durée des interventions
-1 La durée d'une intervention ne doit pas dépasser 7 minutes. (47)
-2 Elle peut être prolongée exceptionnellement en vertu d'une décision du Grand Conseil prise sans débat.
+3 L'auteur du projet ou de la proposition, les rapporteurs et les conseillers d'Etat ne sont pas soumis à l'alinéa 1.
+4 La durée d'une intervention peut être prolongée exceptionnellement en vertu d'une décision du président.
+5 Si un orateur estime que l'on s'est mépris sur ses propos, ou s'il a été mis en cause personnellement, le président peut lui accorder une nouvelle fois brièvement la parole.
+Art. 72(65) Ordre de parole
+1 Les députés et les conseillers d'Etat parlent dans l'ordre où ils ont demandé la parole.
+2 L'auteur de la proposition a le premier la parole. Si la proposition est signée par plusieurs députés, seul le premier signataire présent à la séance est considéré comme auteur au
+sens des articles 71 et 72 de la présente loi.
+3 Les rapporteurs de commission prennent place à la table ad hoc pendant la discussion des rapports. Ils prennent les premiers la parole, en commençant par celui de la majorité.
+Art. 72A(65) Mode de traitement des objets
+1 Les objets donnantlieu à débatsont classés dans l'une des catégories suivantes:
+I: débat libre
+II: débat organisé
+III: débat accéléré
+IV: procédure sans débat
+2 Lorsqu'il arrête le programme de la session, le bureau décide, après consultation des chefs de groupes, des catégories dans lesquelles classer les objets qui seront soumis à
+délibération.
+3 Pour les objets issus de commissions, le bureau prend en compte le préavis de la commission pour déterminer le mode de traitement de ces objets.
+4 Par défaut, les objets sont traités en débat libre. Le classement d'un objet en débat organisé, en débat accéléré ou en procédure sans débat nécessite l'accord d'une majorité des
+deux tiers des membres du bureau.
+5 Sur proposition d'un député, du bureau ou du Conseil d'Etat, le Grand Conseil peut changer de catégorie par un vote sans débat à la majorité des deux tiers. Ce changement ne peut
+intervenir qu'au début de la première séance de la journée.
+Art. 72B(65) Débat libre
+En débat libre, les règles générales prévues aux articles 71 et 72 s'appliquent.
+Art. 72C(65) Débat organisé
+1 En débat organisé, le temps de parole total est limité.
+2 Le président répartit équitablement le temps de parole entre les rapporteurs des commissions, les groupes, l'auteur de la proposition et le représentant du Conseil d'Etat.Dans la
+règle, les groupes disposent d'au moins la moitié du temps total.
+3 Le président s'assure que les députés n'appartenant à aucun groupe disposent d'un temps de parole équitable.
+Art. 72D(65) Débat accéléré
+En débat accéléré, seuls ont droit à la parole les rapporteurs, un représentant par groupe et le représentant du Conseil d'Etat. Ils ne peuvent s'exprimer qu'une fois.
+Art. 72E (65) Procédure sans débat
+1 En procédure sans débat, il n'y a pas de droit à la parole
+2 Cette procédure ne peut être appliquée aux initiatives populaires, ni aux projets de loi.
+[Art. 73, 74] (65)
 Art. 75(19)
 Art. 76(47)
-Art. 77 Rapporteurs
-Les rapporteurs de commission prennent place à la table ad hoc pendant la discussion des rapports. Ils prennent les premiers la parole, en commençant par celui de la majorité.
-Art. 78(47) Renvoi et ajournement
-1 Au cours de la délibération, les propositions suivantes peuvent être formulées :
-a) le renvoi en commission;
-b) l'ajournement à terme.
-2 La discussion porte alors sur ces propositions.
-3 Dès qu'une telle proposition est formulée, un seul député par groupe peut encore s'exprimer, ainsi que les rapporteurs et le Conseil d'Etat. Puis la proposition est mise aux voix dans
-l'ordre figurant à l'alinéa 1.
-Art. 78A(47) Clôture de la liste des intervenants
-Lors d'un débat particulièrement long, le bureau propose de clore la liste des intervenants, en précisant le nom des députés restant à intervenir.
-Art. 79(19) Clôture des débats
-1 Le bureau ou un député peut proposer :
+
+Art. 77(65)
+Art. 78(65) Clôture de la liste des intervenants
+1 En débat libre, si le débat est particulièrement long, le président peut, après consultation du bureau, décider de clore la liste des intervenants, en précisant le nom des députés restant
+à intervenir.
+2 Cette décision peut être contestée par un vote sans débat à la majorité des deux tiers.
+Art. 78A(65) Renvoi en commission ou ajournement
+1 Au cours de la délibération, la proposition de renvoi en commission ou d'ajournement d'un objet peut être formulée.
+2 Dès qu'une telle proposition est formulée, la discussion porte alors uniquement sur celle-là. Un seul député par groupe peut s'exprimer – excepté le groupe du député ayant formulé la
+proposition –, ainsi que les rapporteurs et le représentant du Conseil d'Etat. La durée de chacune des interventions ne doit pas dépasser trois minutes.
+3 Le renvoi en commission ou l'ajournement est ensuite mis aux voix par un vote à la majorité simple.
+4 En cas de refus du renvoi en commission ou de l'ajournement, le débat se poursuit selon l'ordre des orateurs inscrits auparavant.
+Art. 79(65) Motions d'ordre
+1 Le bureau ou un député peut en tout temps proposer par une motion d'ordre :
 a) d'interrompre immédiatement le débat et, le cas échéant, de passer au vote;
-b) de ne plus donner la parole qu'aux députés qui l'avaient demandée avant cette proposition; ont toutefois le droit de prendre une ultime fois la parole l'auteur du projet, les
-rapporteurs et le représentant du Conseil d'Etat.
-2 La motion d'ordre doit être immédiatement mise aux voix sans débat et ne peut être acceptée qu'à la majorité des deux tiers des députés présents.
+b) de suspendre ou de lever la séance.
+2 La motion d'ordre est mise aux voix sans débat et ne peut être acceptée qu'à la majorité des deux tiers des députés présents.
 Art. 79A(19) Rappel du règlement
 Un député peut en tout temps interrompre le débat pour inviter le bureau à faire appliquer le règlement.
 
@@ -516,7 +539,6 @@ Section 1 Amendements
 Art. 80 Définition
 1 L'amendement est une proposition de modification d'un texte en délibération.
 2 Le sous-amendement est une proposition de modification d'un amendement.
-
 Art. 81 Forme de la proposition
 1 L'amendement ou le sous-amendement doit être présenté par écrit et signé par son auteur, ou figurer dans un rapport. (47)
 2 Il doit être présenté et remis au président avant le vote.
@@ -569,6 +591,7 @@ séance.
 4 A cet effet, le président peut requérir la force publique.
 Art. 92 Exclusion durable
 L'exclusion peut en outre être prononcée par le bureau pour une ou plusieurs séances ultérieures.
+
 Art. 93 Levée ou suspension de la séance
 1 Le président peut, de son propre chef, lever ou suspendre la séance, notamment en cas de troubles graves apportés aux délibérations du Grand Conseil. Dans ce cas, il indique à
 l'assemblée la date et l'heure auxquelles il se propose de convoquer la prochaine séance.
@@ -599,7 +622,6 @@ a) Points initiaux
 8. Correspondance
 9. Annonces et dépôts
 a) initiatives;
-
 b) projets de lois;
 c) propositions de motions;
 d) propositions de résolutions;
@@ -642,19 +664,18 @@ b) objets non traités lors de la précédente séance et objets nouveaux, ordon
 8. Demande de réexamen en matière de naturalisation :
 – rapport à huis clos de la commission chargée d'examiner les demandes de réexamen en matière de naturalisation. (14)
 2 Le bureau du Grand Conseil fixe l'ordre dans lequel les départements doivent être examinés lors de chaque session. (47)
-Séance de procédure accélérée
+Séance des extraits
 
-3 Le bureau peut convoquer une séance de procédure accélérée, en principe le deuxième jour de la session à 14 heures. L'ordre du jour ne peut faire l'objet d'aucune adjonction, en
-dérogation de l'article 97, alinéas 1 et 2.(57)
+3 Lors de chaque session, le bureau peut convoquer pour le deuxième jour une séance exclusivement consacrée à des objets traités en débat accéléré et en procédure
+sans débat. L'ordre du jour ne peut faire l'objet d'aucune adjonction, en dérogation de l'article 97, alinéas 1 et 2.(65)
 Art. 96 Publication dans la Feuille d'avis officielle
 Un extrait de l'ordre du jour est publié dans la Feuille d'avis officielle le lundi qui précède la séance du Grand Conseil.
 Art. 97(47) Maîtrise du Grand Conseil
 1 Le Grand Conseil est maître de son ordre du jour et ne peut le modifier qu'au début de la première séance de la journée.
 2 Exceptionnellement, le Grand Conseil peut, sur proposition d'un député, décider, à la majorité des deux tiers des députés présents, de modifier en tout temps l'ordre du jour ou de
 traiter en urgence un objet qui n'y figure pas.
-3 Le bureau, après consultation des chefs de groupe, fixe les points qui seront traités en procédure accélérée; c'est-à-dire les objets ayant été votés à l'unanimité ou avec une très large
-majorité en commission, ainsi que les objets non controversés.(57)
-4 Le bureau peut fixer l'heure du débat. (57)
+3 Le bureau, après consultation des chefs de groupe, décide des points qui seront traités lors de la séance des extraits, en veillant à ne retenir que des objets non
+controversés.(65)4 Le bureau peut fixer l'heure du débat. (57)
 Art. 98 Regroupement
 1 Le bureau peut proposer la discussion conjointe d'objets présentant des analogies.
 2 Le bureau peut fixer l'heure d'un débat important. (19)
@@ -666,6 +687,7 @@ Art. 99 Rédaction et contenu
 a) l'énoncé des décisions;
 b) le nombre des voix pour et contre la proposition si elles ont été dénombrées;
 c) les résultats des scrutins auxquels le Grand Conseil a procédé;
+
 d) la composition des commissions;
 e) tous les faits qui méritent d'être notés.
 Art. 100 Approbation
@@ -690,7 +712,6 @@ correspondance est remise à chaque chef de groupe.
 4 Si cette correspondance concerne un point précis de l'ordre du jour, elle figurera à ce point du Mémorial.
 5 Un député, appuyé par 20 collègues, peut demander la lecture d'une lettre. Si celle-ci concerne un point précis de l'ordre du jour, elle sera lue à ce point. Aucun débat ne peut être
 ouvert à la suite de cette lecture.
-
 6 Après 10 ans, la correspondance est déposée aux archives d'Etat
 
 Chapitre V Elections
@@ -743,6 +764,7 @@ l'exercice des droits politiques, du 12 décembre 1994. (39)
 4 Si plusieurs suffrages sont donnés à la même personne, le premier est seul valable.
 Art. 115 Elus
 1 Est élu celui qui, au premier tour, obtient la majorité absolue des suffrages valables. Le deuxième tour a lieu à la majorité relative.
+
 2 Les bulletins blancs et les bulletins nuls ne comptent pas dans le calcul de cette majorité.
 3 Si le nombre de candidats ayant obtenu la majorité absolue dépasse celui des sièges à pourvoir, sont élus ceux qui ont obtenu le plus de voix.
 4 Si le scrutin doit pourvoir à des offices différents, la majorité absolue est calculée séparément.
@@ -769,7 +791,6 @@ Dès que le Conseil d'Etat a constaté l'aboutissement d'une initiative, celle-c
 Art. 119A(47) Préconsultation
 Dès que le bureau a reçu un rapport du Conseil d'Etat sur la validité et la prise en considération de l'initiative, mais au plus tard avant l'échéance d'un délai de 3 mois suivant la
 constatation de l'aboutissement de l'initiative, celle-ci est portée à l'ordre du jour de la prochaine session utile du Grand Conseil.
-
 Art. 119B(17) Renvoi en commission
 L'initiative est renvoyée à une commission d'au moins 15 membres pour l'examen de sa prise en considération.
 Art. 120 (17) Décision sur la validité
@@ -823,6 +844,7 @@ Art. 126 (47) Dépôt du projet de loi (54)
 2 Le projet de loi est renvoyé en commission sans débat. (54)
 3 Le bureau, après consultation des chefs de groupes, décide de la commission à laquelle le projet de loi est envoyé. (54)
 4 Toutefois, un député peut proposer la discussion immédiate du projet de loi. Sa proposition est mise aux voix sans débat. (54)
+
 Art. 127 Retrait
 1 Les auteurs d'un projet de loi peuvent en tout temps le retirer.
 2 Le projet de loi peut toutefois être repris immédiatement, dans l'état où il se trouve, par la commission ou par un député.
@@ -845,16 +867,12 @@ Art. 132 Premier débat
 Art. 133 Deuxième débat
 1 Le deuxième débat consiste à examiner le projet article par article.
 2 Chaque article est mis aux voix. Le président peut le déclarer adopté si aucune opposition n'a été formulée.
-
 3 Si un article modifie le texte de divers articles, l'assemblée vote séparément sur chacun de ces derniers, puis sur l'ensemble de l'article.
 Art. 134 Troisième débat
 1 Le troisième débat porte sur le texte résultant du deuxième débat.
 2 Il est porté à l'ordre du jour d'une session ultérieure. (47)
-3 Toutefois, l'assemblée peut, sur proposition :
-a) d'une commission unanime;
-b) du Conseil d'Etat;
-c) du bureau unanime,
-décider par vote d'ouvrir immédiatement le troisième débat.
+3 Toutefois, à la demande du Conseil d'Etat, du bureau unanime ou d'une commission unanime, il est passé immédiatement au troisième débat, sauf décision contraire de
+l'assemblée.(65)
 4 Chaque article ou chaque chapitre est mis séparément en discussion et soumis au vote, puis il est procédé au vote sur l'ensemble.
 Art. 135 Renvoi du vote sur l'ensemble
 1 Le vote sur l'ensemble peut être renvoyé à une session ultérieure si l'assemblée décide de faire vérifier la rédaction définitive par la commission législative du Grand Conseil. (59)
@@ -909,6 +927,7 @@ a) soit d'inviter le Conseil d'Etat à étudier une question déterminée en vue
 1° présenter un projet de loi,
 2° adopter ou modifier un règlement, ou prendre un arrêté,
 3° présenter un rapport sur un objet déterminé;
+
 b) soit de charger une commission d'élaborer, sur un objet déterminé :
 1° un projet de loi,
 2° une motion,
@@ -921,17 +940,15 @@ La proposition de motion est inscrite à l'ordre du jour de la première session
 Art. 146 Retrait
 1 Les auteurs d'une proposition de motion peuvent en tout temps la retirer.
 2 La proposition de motion peut toutefois être reprise immédiatement, dans l'état où elle se trouve, par un député. (19)
-Art. 147 Procédure applicable à une motion (52)
-1 Au moment fixé par le Grand Conseil, l'un des auteurs développe sa proposition de motion.
-2 Il est ouvert un débat durant lequel nul ne peut prendre plus de 3 fois la parole. Aucune intervention ne peut excéder 7 minutes au maximum. (47)
-3 A la fin du débat, le Grand Conseil vote sur la proposition de motion, à moins qu'il ne décide de la renvoyer à une commission.
+Art. 147 (65) Procédure applicable à une motion (52)
+A la fin du débat ou à l'issue de la procédure sans débat, le Grand Conseil vote l'acceptation ou le rejet de la proposition de motion, à moins qu'il ne décide de la renvoyer
+encommission.
 Art. 148 Conseil d'Etat
 
 1 Si, après avoir été adoptée, la motion est renvoyée au Conseil d'Etat, ce dernier doit présenter au Grand Conseil un rapport écrit, dans un délai de 6 mois à compter de la date de la
 décision de celui-ci, en motivant son refus s'il n'adhère pas à la proposition.
 2 Le Grand Conseil prend acte de ce rapport.
 3 Toutefois, si le rapport est incomplet, le Grand Conseil peut demander au Conseil d'Etat de lui fournir un rapport complémentaire.
-
 Art. 149 (19)
 
 Chapitre IX Résolution
@@ -944,10 +961,9 @@ La proposition de résolution est inscrite à l'ordre du jour de la première se
 Art. 153 Retrait
 1 Les auteurs d'une proposition de résolution peuvent en tout temps la retirer.
 2 La proposition de résolution peut toutefois être reprise immédiatement, dans l'état où elle se trouve, par un député. (19)
-Art. 154 Procédure
-1 Au moment fixé par le Grand Conseil, l'un des auteurs développe sa proposition de résolution.
-2 Il est ouvert un débat.
-3 A la fin du débat, le Grand Conseil vote sur la proposition de la résolution, à moins qu'il ne décide de la renvoyer à une commission.
+Art. 154 (65) Procédure applicable à une résolution
+A la fin du débat ou à l'issue de la procédure sans débat, le Grand Conseil vote l'acceptation ou le rejet de la proposition de résolution, à moins qu'il ne décide de la renvoyer
+encommission.
 Art. 155 Envoi
 Le bureau achemine la résolution adoptée par le Grand Conseil à son destinataire.
 Art. 156 Initiative en matière fédérale
@@ -989,6 +1005,7 @@ Art. 162B(55) Forme
 qu'elle soit enregistrée, numérotée et transmise au Conseil d'Etat.
 2 Lors de la première séance du deuxième jour de session, les interpellations urgentes sont distribuées aux députés. Elles ne sont pas lues.
 Art. 162C(55)
+
 Art. 162D(55) Réponse
 Le Conseil d'Etat, respectivement le conseiller d'Etat interpellé, répond par écrit, au plus tard lors de la session suivante.
 Art. 162E(55) Clôture
@@ -1059,8 +1076,9 @@ j) l'application de la loi sur les prestations en faveur des personnes âgées, 
 k) l'activité des commissions cantonales de la faune.
 Art. 173A(26) Programme de législature
 Au début de chaque législature, le Conseil d'Etat présente au Grand Conseil un programme de législature. En fin de législature, il présente un rapport sur sa réalisation.
-Art. 174 Procédure
-Un débat est ouvert sur chaque rapport, puis le Grand Conseil en prend acte, à moins qu'il ne décide de le renvoyer en commission ou au Conseil d'Etat.
+Art. 174 (65) Procédure applicable à un rapport divers
+1 A la fin du débat ou à l'issue de la procédure sans débat, le Grand Conseil prend acte du rapport, à moins qu'il ne décide de le renvoyer en commission ou au Conseil d'Etat
+2 Les décisions spécifiques concernant certains rapports sont réservées.
 
 Chapitre XIV(14) Demande de réexamen en matière de naturalisation
 Art. 175 Procédure
@@ -1068,6 +1086,7 @@ Art. 175 Procédure
 2 Celle-ci présente son rapport et son préavis lors d'une séance ultérieure.
 3 La délibération et le vote ont lieu à huis clos et ne sont valables que si la majorité des députés en exercice est constatée par le nombre des bulletins de vote.
 4 Les dispositions générales relatives aux élections faites par le Grand Conseil sont applicables au vote sur les demandes de réexamen en matière de naturalisation. (14)
+
 5 Le président annonce le résultat du vote à huis clos. (47)
 
 Chapitre XV Forme et communication des actes
@@ -1088,7 +1107,6 @@ Art. 177B(33) Réponse directe du bureau
 violation des procédures parlementaires.
 Art. 177C(33) Réponse sur préavis d'une commission
 1 Si l'acte faisant l'objet du recours a été précédé par une étude en commission, cette dernière est immédiatement convoquée pour préparer la réponse.
-
 2 Dans la règle, elle charge le département concerné de rédiger un projet de réponse, à moins qu'elle ne préfère désigner un mandataire de son choix. Le département concerné peut
 également désigner un mandataire.
 3 Le projet de réponse est soumis à la commission pour préavis.
@@ -1146,6 +1164,7 @@ vacances d'été.
 2 Le tiers des membres de chaque commission peut en tout temps en demander au bureau la convocation.
 Art. 185 Ouverture de la séance
 La première séance de la commission est ouverte par un membre du bureau du Grand Conseil ou, si aucun n'en fait partie, par le doyen d'âge de la commission.
+
 Art. 186 Bureau de la commission et police de la séance
 1 La commission nomme un président et, s'il y a lieu un vice-président qui forment le bureau. Le bureau du Grand Conseil veille à une représentation équitable des groupes dans les
 bureaux des commissions.(28)
@@ -1168,7 +1187,6 @@ b) le président.
 commission.
 4 La commission détermine l'ordre des rapports de minorité.
 5 Les votes d'abstention ne peuvent donner lieu à un rapport
-
 Art. 189 (46) Procès-verbaux
 1 Les séances des commissions font l'objet de procès-verbaux tenus par des personnes mises à disposition par le service du Grand Conseil.
 2 Le procès-verbal de chaque séance est communiqué à l'état de projet présenté comme tel, pour vérification, en principe avant la séance suivante :
@@ -1229,6 +1247,7 @@ Art. 194 Délais pour rapporter
 ultime délai.(19)
 3 Les rapports doivent être remis au bureau au moins 16 jours avant la session du Grand Conseil, sauf en cas d'urgence motivée. (47)
 Art. 195 (19) Information
+
 1 Sauf disposition légale contraire, les séances des commissions et des sous-commissions ne sont pas publiques. Elles ont lieu à huis clos pour l'examen des objets à traiter à huis clos
 devant le Grand Conseil.(48)
 2 Selon l'importance de l'objet traité, le président ou les rapporteurs d'une commission peuvent, avec l'accord de celle-ci, renseigner la presse.
@@ -1250,7 +1269,6 @@ d) les objets que le Grand Conseil décide de lui envoyer, touchant notamment l'
 
 Section 2 Commission de l'économie
 Art. 199 Composition et attributions
-
 1 Dès le début de la législature, le Grand Conseil nomme une commission de l'économie composée de 15 membres.
 2 Cette commission examine les objets que le Grand Conseil décide de lui renvoyer, qui relèvent des activités économiques et touchant notamment les problèmes de l'industrie, du
 commerce, du travail et de l'emploi.
@@ -1312,6 +1330,7 @@ législation fédérale, à moins que le bénéficiaire du secret ne consente à
 modifier directement les prescriptions ou décisions des autorités, des services et des entités soumises à son contrôle.(45)
 9 Il est procédé aux auditions ou à des investigations sur place à huis clos. Les débats de la commission ont lieu hors la présence de tierces personnes, sauf le secrétaire de la
 commission et son procès-verbaliste, qui sont soumis au secret de fonction. Les procès-verbaux des séances de la commission et des délégations constituées par elles sont
+
 confidentiels. Les déclarations faites par les personnes entendues par la commission et ses délégations sont protocolées et un extrait du procès-verbal leur est soumis pour
 approbation.(45)
 10 La commission de contrôle de gestion communique à la commission des finances ses constatations qui concernent une gestion financière prêtant à la critique. (45)
@@ -1333,7 +1352,6 @@ Fondation). Elle est composée de neuf membres désignés au sein du Grand Conse
 2 Cette commission a pour but :
 a) de veiller au respect des dispositions légales et réglementaires applicables à la Fondation;
 b) de contrôler la gestion de la Fondation et notamment examiner le rapport de gestion et les comptes annuels de la Fondation soumis à l'approbation du Grand Conseil par le
-
 Conseil d'Etat;
 c) d'examiner, dès que le Grand Conseil en est saisi par le Conseil d'Etat en vertu de l'article 80A de la constitution, les projets de lois portant sur l'aliénation de biens immobiliers
 propriété de la Fondation. (44)
@@ -1389,12 +1407,13 @@ condamné; si celle-ci est rejetée, la commission vote sur la plus favorable de
 la prochaine séance du Grand Conseil. (1)
 Art. 206 Compétence de la commission
 1 La commission de grâce statue souverainement, par délégation du Grand Conseil, sauf s'il s'agit d'une nouvelle demande concernant la même condamnation, sur :
-a) l'emprisonnement n'excédant pas 6 mois;
-b) les arrêts, quelle qu'en soit la durée;
-c) l'amende ne dépassant pas 5 000 F; (50)
-d) les peines accessoires dont l'effet ne dépasse pas 2 ans.
+a) la peine pécuniaire n'excédant pas 180 jours-amende;
+b) le travail d'intérêt général;
+c) la peine privative de liberté n'excédant pas 6 mois;
+d) l'amende n'excédant pas 10 000 F. (66)
 2 Si l'une des peines au sujet desquelles il est recouru ou l'une des peines prononcées simultanément à celle qui fait l'objet du recours n'est pas comprise dans l'alinéa précédent, le
 cas est de la compétence du Grand Conseil.
+
 Art. 207 Compétence du Grand Conseil
 1 Dans tous les cas où la commission ne statue pas souverainement, elle présente à la première séance utile du Grand Conseil un bref rapport comprenant son préavis. (16)
 2 Le Grand Conseil délibère sur chaque préavis. S'il est fait d'autres propositions que celle de la commission, l'assemblée vote d'abord sur la proposition la plus favorable au
@@ -1418,10 +1437,11 @@ Art. 211 Tableau
 Un tableau indiquant le nombre, la nature des recours en grâce et les décisions prises est publié chaque année dans le rapport de gestion du Conseil d'Etat, sous la rubrique Grand
 Conseil.
 
-Section 7 Commission judiciaire
-Art. 212 Composition et attributions
-1 Dès le début de la législature, le Grand Conseil nomme une commission judiciaire, comprenant 15 membres.
-2 Cette commission est chargée d'examiner les objets que le Grand Conseil décide de lui renvoyer à propos de tout ce qui concerne l'administration de la justice.
+Section 7 Commission judiciaire et de la police (64)
+Art. 212 (64) Composition et attributions
+1 Dès le début de la législature, le Grand Conseil nomme une commission judiciaire et de la police, comprenant 15 membres.
+2 Cette commission est chargée d'examiner les objets que le Grand Conseil décide de lui renvoyer à propos de tout ce qui concerne l'administration de la justice. Elle est également
+compétente dans les domaines touchant la police et la sécurité des personnes et des biens.
 
 Section 8(19)
 [Art. 213, 214, 215] (19)
@@ -1498,7 +1518,6 @@ octobre 1993, ou portant sur des travaux financés ou subventionnés par l'Etat.
 3 Elle exerce en outre les compétences que lui confèrent les articles 3 et 4 de la loi précitée.
 
 Section 16(15) Commission des droits politiques et du règlement du Grand Conseil
-
 Art. 224 (15) Composition et attributions
 1 Dès le début de la législature, le Grand Conseil nomme une commission des droits politiques et du règlement du Grand Conseil composée de 15 membres.
 2 Cette commission est chargée d'étudier les objets que le Grand Conseil décide de lui renvoyer concernant les droits politiques et les modifications à la présente loi.
@@ -1560,6 +1579,7 @@ Rétention à l'aéroport
 
 6 Pendant les heures d'ouverture de l'aéroport, la délégation peut se rendre dans la zone de transit pour y visiter les lieux où séjournent les personnes retenues dans le cadre d'une
 procédure d'asile.
+
 Violons des postes de police
 
 7 La délégation peut se rendre en tout temps dans les postes de police et y visiter les violons. Elle informe le chef de la police ou, à défaut, l'officier de police de service de sa présence
@@ -1641,6 +1661,7 @@ Art. 230G(37) Etablissement des faits
 parlementaire établit les faits et procède en appliquant par analogie la loi sur la procédure administrative, du 12 septembre 1985.
 2 Elle commence ses travaux par l'audition du Conseil d'Etat.
 3 Sur requête, les autorités et leurs agents sont tenus de transmettre à la commission d'enquête parlementaire les pièces en leur possession et de lui fournir tous renseignements en
+
 rapport avec sa mission, sans pouvoir lui opposer le secret de fonction. Le droit fédéral reste réservé.
 4 Les tiers sont soumis aux mêmes obligations et peuvent en particulier être entendus à titre de renseignements ou comme témoins, dans la mesure où ils ne sont pas en droit de
 refuser de témoigner.
@@ -1679,7 +1700,7 @@ Intitulé
 
 Date
 Entrée en
-d'adoption vigueur
+d’adoption vigueur
 
 B 1 01
 
@@ -1834,12 +1855,15 @@ a. : 76, 131
 58. n. : 2/s, 21/1f, 201/2d, 201A/5d;
 n.t. : 2/m, 201A/7
 59. n. : 216A; n.t. : 135/1
+
+97/4) 97/3
+
 60. n. : 171/4, (d. : 172/2-4
 n.t. : 171/3, 172/1
 61. n.t. : 203/4, 203/6-7
 62. n.t. : 200A/2
-
-97/4) 97/3
+63. n.t. : 21/1e
+64. n.t. : section 7 du chap. II du titre IV, 212
 
 23.10.2003 15.01.2004
 24.10.2003 30.12.2003
@@ -1853,3 +1877,16 @@ n.t. : 171/3, 172/1
 02.09.2005 01.12.2005
 16.09.2005 22.11.2005
 07.04.2006 01.09.2006
+19.05.2006 23.11.2006
+22.09.2006 28.11.2006
+
+65. n. : 72A, 72B, 72C, 72D, 72E;
+n.t. : 71, 72, 78, 78A, 79, 95/3, 97/3, 134/3, 147, 154, 174;
+a. : 68, 73, 74, 77
+66. n.t. : 206/1
+
+LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrogation), d.t. (disposition transitoire).
+
+12.10.2006 12.12.2006
+
+17.11.2006 27.01.2007
