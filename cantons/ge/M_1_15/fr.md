@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "M 1 15"
 title: "Loi d'application de la loi fédérale sur le bail à ferme agricole"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/175488/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/175490/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31430"
 format: "pdf"
 ---
 
 Loi d'application de la loi fédérale sur le bail à
 ferme agricole
+(LaLBFA)
 
 M 1 15
 
@@ -72,9 +73,9 @@ reconnaître son droit.
 
 Chapitre III Compétence et procédure
 Art. 11 Autorités compétentes
-Département du territoire
+Département du territoire (5)
 
-Le département du territoire (ci-après : département) est l'autorité compétente pour : (3)
+Le département du territoire (5) (ci-après : département) est l'autorité compétente pour : (3)
 a) autoriser la conclusion ou la reconduction de baux à ferme d'une durée inférieure aux durées minimales légales (art. 7 à 9 de la loi fédérale; art. 2 de la présente loi);
 b) autoriser l'affermage par parcelles, après avoir requis le préavis de la commission d'affermage agricole (art. 30 de la loi fédérale);
 c) former opposition contre l'affermage complémentaire (art. 33 de la loi fédérale);
@@ -98,9 +99,9 @@ c) 1 représentant d'AgriGenève. (4)
 4 Elle est nommée par le Conseil d'Etat au début de chaque législature pour la durée de celle-ci.
 5 Le Conseil d'Etat édicte les prescriptions nécessaires concernant l'organisation de la commission.
 Art. 14(2) Autorité de recours
+
 Les décisions du département et de la commission d'affermage agricole, prises en vertu des articles 11 et 12 de la présente loi, peuvent faire l'objet d'un recours, dans les 30 jours,
 auprès du Tribunal administratif.
-
 Art. 15 Emoluments et frais
 1 Le département ainsi que la commission perçoivent un émolument de 20 F à 500 F, pouvant se monter exceptionnellement jusqu'à 1 000 F.
 2 L'autorité de recours visée à l'article 14, perçoit un émolument de 100 F à 1 000 F.
@@ -111,10 +112,9 @@ Art. 16 Procédure accélérée
 expressément mentionnés dans les articles précédents.
 2 Les faits sont établis d'office.
 3 Pour le surplus, les articles 337 à 346 de la loi de procédure civile, du 10 avril 1987, relatifs à la procédure accélérée sont applicables.
-Art. 17 Disposition pénale
-Le Tribunal de police est la juridiction pénale compétente pour connaître des infractions à la loi fédérale.
+Art. 17(6)
 
-Chapitre IV Dispositions finales
+Chapitre IV Dispositions finales et transitoires
 Art. 18 Disposition d'exécution
 Le Conseil d'Etat édicte le règlement d'exécution nécessaire à l'application de la présente loi.
 Art. 19 Approbation du Conseil fédéral
@@ -128,7 +128,7 @@ Intitulé
 
 M 1 15
 
-L d'application de la loi fédérale sur le bail à ferme agricole
+L d’application de la loi fédérale sur le bail à ferme agricole
 
 Date d'adoption
 
@@ -149,8 +149,12 @@ Entrée en vigueur
 25.06.1994
 
 21.10.2004
+28.02.2006
+17.11.2006
 
 01.01.2005
+28.02.2006
+27.01.2007
 
 a. approuvée par le Conseil fédéral
 le 03.11.1988
@@ -161,3 +165,5 @@ Modifications :
 3. n.t. : dénomination du département
 (11 sous-note, 11 phr. 1)
 4. n.t. : 13/2c
+5. n.t. : rectification selon 7C/1, B 2 05 (11)
+6. a. : 17
