@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "E 6 20"
 title: "Loi réglementant la profession d'agent d'affaires"
 lang: "fr"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/172950/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/172953/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31193"
 format: "pdf"
 ---
 
 Loi réglementant la profession d'agent d'affaires
+(LPAA)
 
 E 6 20
 
@@ -29,7 +30,7 @@ Art. 2
 La profession d'avocat et les fonctions de notaire et d'huissier judiciaire demeurent régies par les dispositions légales actuellement en vigueur.
 Art. 3
 Est agent d'affaires soumis aux dispositions de la présente loi celui qui, par profession, agit en qualité de mandataire des parties auprès des offices des poursuites ou des faillites.
-Art. 3bis(1)
+Art. 3A (1)
 Sont dispensés de l'obligation de solliciter l'autorisation prévue à l'article 1, lettre c :
 a) ceux qui, sans en faire profession, agissent exceptionnellement en qualité de mandataires des parties auprès des offices;
 b) ceux qui, étant domiciliés dans un autre canton, y exercent la profession d'agent d'affaires;
@@ -46,10 +47,8 @@ f) avoir des antécédents et une moralité offrant des garanties suffisantes;
 g) n'être sous le coup d'aucun acte de défaut de biens délivré ensuite de faillite ou de poursuites demeurées infructueuses.
 Art. 5
 Les autorisations du Conseil d'Etat sont strictement personnelles et non transmissibles.
-Art. 6
-1 Quiconque prend sans droit le titre d'agent d'affaires ou exerce cette profession est passible des arrêts de police jusqu'à trente jours et d'une amende pouvant s'élever jusqu'à 2 000 F
-ou de l'une de ces peines seulement.
-2 La poursuite a lieu devant le Tribunal de police, conformément aux dispositions légales applicables en matière de contravention.
+Art. 6 (6)
+Celui qui, sans droit, prend le titre d'agent d'affaires ou exerce cette profession sera puni de l'amende.
 Art. 7
 Les agents d'affaires sont soumis à la surveillance du Conseil d'Etat. Ce dernier peut notamment retirer l'autorisation de pratiquer à ceux qui ne remplissent plus les conditions prévues
 par la présente loi ou les règlements d'application.
@@ -63,7 +62,7 @@ Intitulé
 
 E 6 20
 
-L réglementant la profession d'agent d'affaires
+L réglementant la profession d’agent d’affaires
 
 Date d'adoption
 
@@ -78,12 +77,14 @@ Entrée en vigueur
 15.03.1985
 12.09.1996
 11.06.1999
+17.11.2006
 
 10.04.1929
 21.06.1971
 01.09.1985
 01.01.1997
 01.01.2000
+27.01.2007
 
 Modifications :
 1. n. : 3bis
@@ -91,5 +92,4 @@ Modifications :
 3. n.t. : 1/a
 4. n. : 1/d; n.t. : 4/a
 5. a. : 7/2
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+6. n.t. : 6
