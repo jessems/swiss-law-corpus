@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 29"
 title: "Loi sur les structures d'accueil de la petite enfance et sur l'accueil familial à la journée"
 lang: "fr"
-version: "2004-01-10"
-source: "https://www.lexfind.ch/tolv/178133/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/178134/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31676"
 format: "pdf"
 ---
@@ -104,8 +104,10 @@ Art. 14 Suspension ou révocation des autorisations
 1 Le non-respect des lois et règlements ou des conditions des autorisations peut entraîner la suspension de ces dernières.
 2 Si ces défauts ne sont pas corrigés au terme d'un délai donné par le département, les autorisations sont révoquées.
 3 S'il y a péril en la demeure, le département prend immédiatement les mesures adéquates. L'exploitation est suspendue si nécessaire.
-Art. 15 Sanctions pénales
-Celui qui, intentionnellement ou par négligence, aura enfreint la présente loi ou ses dispositions d'application sera puni d'une amende de 500 F à 10 000 F.
+Art. 15(1) Amende
+1 Celui qui, intentionnellement ou par négligence, aura enfreint la présente loi ou ses dispositions d'application sera puni de l'amende.
+2 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
+3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
 Art. 16 Commission cantonale
 1 Une Commission cantonale de la petite enfance est instituée.
 2 Organe consultatif, elle a pour but d'assister le département et les communes dans la mise en œuvre de la présente loi et dans leurs réflexions sur tous les aspects de la politique de
@@ -113,7 +115,7 @@ la petite enfance.
 3 Elle est composée entres autre autres de représentants de l'Etat, des communes, des professionnels concernés, des milieux de la petite enfance, des syndicats et des parents.
 Art. 17 Voies de recours
 Les décisions prises en application de la présente loi ou de son règlement d'application peuvent faire l'objet d'un recours auprès de la Cour de justice.
-Art. 18
+Art. 18 Rapport d'évaluation
 Le Conseil d'Etat présente un rapport d'évaluation en termes qualitatif et quantitatif tous les 4 ans. Le premier rapport intervient fin 2005.
 Art. 19 Dispositions d'application
 Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la présente loi.
@@ -128,12 +130,19 @@ J 6 29
 
 L sur les structures d'accueil de la petite enfance et sur l'accueil familial à la journée
 
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 Date d'adoption
-14.11.2003
 
 Entrée en vigueur
+
+14.11.2003
+
 10.01.2004
+
+17.11.2006
+
+27.01.2007
+
+Modification :
+1. n.t. : 15
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
