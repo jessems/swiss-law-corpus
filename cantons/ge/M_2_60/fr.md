@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 60"
 title: "Loi concernant la répression des fraudes dans le commerce des engrais et autres produits employés en agriculture"
 lang: "fr"
-version: "1973-04-28"
-source: "https://www.lexfind.ch/tolv/169539/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/169542/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30863"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Loi concernant la répression
 des fraudes dans le commerce des engrais et
 autres produits employés en agriculture
+(LRFCE)
 
 M 2 60
 
@@ -35,8 +36,8 @@ a) la nature, soit de la graine, soit des substances ou déchets dont proviennen
 b) le pourcentage de chacun des principes nutritifs essentiels;
 c) le degré de pureté de la matière.
 Art. 4 (2)
-Art. 5 Sanctions pénales
-Les contrevenants aux dispositions de la présente loi sont passibles des peines de police.
+Art. 5 (3) Amende
+Les contrevenants aux dispositions de la présente loi sont passibles de l'amende.
 Art. 6 Dispositions d'application
 Le Conseil d'Etat est chargé d'édicter les dispositions d'application de la présente loi.
 
@@ -62,12 +63,13 @@ Entrée en vigueur
 01.04.1959
 
 16.03.1973
+17.11.2006
 
 28.04.1973
+27.01.2007
 
 Modifications :
 1. Refonte de la loi
 Création du RSG
 2. a. : 4
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+3. n.t. : 5
