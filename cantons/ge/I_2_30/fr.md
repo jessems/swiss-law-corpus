@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "I 2 30"
 title: "Loi sur les ventes volontaires aux enchères publiques"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/170084/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/170087/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30909"
 format: "pdf"
 ---
 
 Loi sur les ventes volontaires aux enchères
 publiques
+(LVVE)
 
 I 2 30
 
@@ -120,12 +121,12 @@ participe.
 3 L'huissier et le crieur ne peuvent participer à une vente d'objets appartenant à leurs proches, à leurs familiers, à leurs associés, à leurs auxiliaires ou à eux-mêmes.
 Art. 19 Responsabilité
 L'huissier répond à titre personnel de toute faute commise dans l'exercice de ses fonctions.
-Art. 20 Peines de police et sanctions disciplinaires
-1 Les contrevenants à la présente loi sont passibles des peines de police.
-2 Ceux qui ont intentionnellement entravé ou faussé le libre jeu des enchères sont de même passibles des peines de police.
+Art. 20 Sanctions pénales et disciplinaires (3)
+1 Les contrevenants à la présente loi sont passibles de l'amende. (3)
+2 Ceux qui ont entravé ou faussé le libre jeu des enchères sont également passibles de l'amende. (3)
 3 Les sanctions disciplinaires prévues par la loi sur l'organisation judiciaire, du 22 novembre 1941, sont réservées.
 
-Chapitre V Dispositions finales
+Chapitre V Dispositions finales et transitoires
 Art. 21 Dispositions d'application
 Le Conseil d'Etat édicte les dispositions d'application nécessaires.
 Art. 22 Clause abrogatoire
@@ -151,10 +152,13 @@ Entrée en vigueur
 
 28.04.1994
 30.05.2006
+17.11.2006
 
 25.06.1994
 30.05.2006
+27.01.2007
 
 Modifications :
 1. n.t. : dénomination du département (1/2)
-2. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (1)
+2. n.t. : rectification selon 7C/1, B 2 05 (1)
+3. n.t. : 20 (note), 20/1-2
