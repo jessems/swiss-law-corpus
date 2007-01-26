@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 15"
 title: "Loi d'application de la loi fédérale sur la lutte contre les maladies transmissibles de l'homme (loi sur les épidémies)"
 lang: "fr"
-version: "1979-02-01"
-source: "https://www.lexfind.ch/tolv/169749/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/169752/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30882"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Loi d'application de la loi fédérale sur la lutte
 contre les maladies transmissibles de l'homme
 (loi sur les épidémies)
+(LaLEpid)
 
 K 1 15
 
@@ -34,9 +35,8 @@ Art. 2 Force publique
 1 Dans les cas où toutes les conditions définies aux articles 15, 16 et 17 de la loi fédérale sont réunies, le département peut, sur préavis du médecin cantonal, requérir la force publique
 pour l'exécution des mesures relatives à l'isolement et à l'hospitalisation des personnes pouvant propager une maladie transmissible.
 2 Il est procédé de façon similaire en ce qui concerne l'application des articles 19 et 21 de la loi fédérale.
-Art. 3 Sanctions pénales
-Sous réserve des dispositions des articles 35 et 36 de la loi fédérale, les contrevenants sont passibles des peines prévues à l'article 37 de la loi pénale genevoise, du 20 septembre
-1941.
+Art. 3 (1) Amende
+Sous réserve des dispositions des articles 35 et 36 de la loi fédérale, celui qui aura contrevenu à la présente loi sera puni de l'amende.
 Art. 4 Clause abrogatoire
 La loi sur la prophylaxie des maladies transmissibles, du 8 février 1913, est abrogée.
 Art. 5 Entrée en vigueur
@@ -50,14 +50,18 @@ Date d'adoption
 
 K 1 15
 
-L d'application de la loi fédérale sur la lutte contre les maladies transmissibles de l'homme (loi sur
+L d’application de la loi fédérale sur la lutte contre les maladies transmissibles de l’homme (loi sur
 les épidémies)
 
 14.12.1978
 
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+01.02.1979
 
 Entrée en vigueur
-01.02.1979
+
+17.11.2006
+
+27.01.2007
+
+Modification :
+1. n.t. : 3
