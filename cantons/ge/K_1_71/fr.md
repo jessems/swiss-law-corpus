@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "K 1 71"
 title: "Loi d'application de la législation fédérale sur les sites contaminés"
 lang: "fr"
-version: "2003-03-27"
-source: "https://www.lexfind.ch/tolv/172308/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/172312/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31134"
 format: "pdf"
 ---
 
 Loi d'application de la législation fédérale sur les
 sites contaminés
+(LaLSC)
 
 K 1 71
 
@@ -26,9 +27,9 @@ décrète ce qui suit :
 
 Chapitre I Généralités
 Art. 1 But
-L'application dans le canton de la législation fédérale en matière de sites pollués, en particulier de l'ordonnance fédérale sur l'assainissement des sites pollués, du 26 août 1998 (ciaprès l'ordonnance), est régie par les dispositions de la présente loi et de son règlement d'application.
+L'application dans le canton de la législation fédérale en matière de sites pollués, en particulier de l'ordonnance fédérale sur l'assainissement des sites pollués, du 26 août 1998 (ciaprès : l'ordonnance), est régie par les dispositions de la présente loi et de son règlement d'application.
 Art. 2 Autorité
-1 Le département responsable de la protection de l'environnement (ci-après le département) est l'autorité compétente chargée de l'application de la législation fédérale en matière de
+1 Le département responsable de la protection de l'environnement (ci-après : le département) est l'autorité compétente chargée de l'application de la législation fédérale en matière de
 sites pollués, de la présente loi et de son règlement d'application.
 2 Il rend, notamment, les décisions en matière de répartition des coûts d'assainissement au sens de la loi fédérale sur la protection de l'environnement.
 Art. 3 Définitions
@@ -54,7 +55,7 @@ b) les buts et l'urgence de l'assainissement;
 c) les mesures qu'il a prises ou prescrites en vue de protéger l'environnement.
 2 Le département rend une décision constatant la nécessité d'assainir ou de surveiller un site.
 3 Il supprime l'inscription d'un site pollué au cadastre :
-si les investigations démontrent qu'il n'est pas pollué par des substances dangereuses pour l'environnement, ousi les substances dangereuses pour l'environnement ont été
+si les investigations démontrent qu'il n'est pas pollué par des substances dangereuses pour l'environnement; ousi les substances dangereuses pour l'environnement ont été
 éliminées.4 Les coûts liés aux investigations demandées par le département sont pris en charge par l'Etat si celles-ci démontrent que le site n'est pas pollué par des substances
 dangereuses pour l'environnement.
 Art. 6 Mention « site contaminé »
@@ -94,8 +95,8 @@ Art. 10 Procédure
 Le département notifie aux intéressés les mesures qu'il ordonne. Il fixe un délai pour leur exécution, à moins qu'il n'invoque le danger imminent.
 Art. 11 Travaux d'office
 1 En cas d'urgence, les mesures qui n'ont pas été exécutées dans les 10 jours qui suivent la notification sont entreprises d'office.
-2 Toutefois, en cas de danger imminent, le département peut prendre immédiatement les mesures nécessaires. Il en informe les intéressés dans les délais les plus courts.
 
+2 Toutefois, en cas de danger imminent, le département peut prendre immédiatement les mesures nécessaires. Il en informe les intéressés dans les délais les plus courts.
 3 Dans les autres cas, si le délai d'exécution est expiré sans résultat, il n'est procédé d'office aux mesures ordonnées qu'à l'échéance d'un nouveau délai de 5 jours au moins.
 Art. 12 Réfection des travaux
 Les travaux qui ne sont pas exécutés conformément aux mesures prescrites et dans les règles de l'art doivent être refaits sur demande du département et sont, au besoin, exécutés
@@ -110,10 +111,7 @@ Art. 14 Amendes
 a) à la présente loi;
 b) au règlement d'application édicté en vertu de la présente loi;
 c) aux décisions édictées par le département dans les limites de la présente loi et de son règlement d'application.
-2 Il est tenu compte, dans la fixation de l'amende, du degré de gravité de l'infraction ou du cas de récidive.
-3 En outre, les gains et avantages procurés par l'infraction sont confisqués conformément à l'article 58 du code pénal suisse.
-4 La poursuite des contraventions mentionnées à l'alinéa 1 se prescrit par 5 ans. Les articles 71 et 72 du code pénal suisse sont applicables par analogie, la prescription absolue étant
-de 7 ans et demi.
+2 L'action pénale se prescrit par 7 ans. (1)
 Art. 15 Procès-verbaux
 1 Les contraventions sont constatées par les agents de la force publique et tous autres agents ayant mandat de veiller à l'observation de la loi.
 2 Les amendes sont infligées par le département sans préjudice de plus fortes peines en cas de crimes, délits ou contraventions prévus par la loi fédérale sur la protection de
@@ -164,7 +162,7 @@ Art. 24 Dispositions d'application
 Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la présente loi.
 Art. 25 Entrée en vigueur
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
-Art. 26 Disposition transitoire
+Art. 26 Dispositions transitoires
 Une année après l'entrée en vigueur de la présente loi, le Conseil d'Etat rédige un rapport relatif à son application.
 Ce rapport rend compte de l'avancement des travaux d'élaboration du cadastre, de l'évolution de la législation fédérale relative aux sites pollués et propose, le cas échéant, les
 modifications législatives cantonales qui en découlent, notamment en ce qui concerne la prise en charge des investigations mentionnées à l'article 5.
@@ -177,12 +175,18 @@ K 1 71
 
 L d'application de la législation fédérale sur les sites contaminés
 
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 Date d'adoption
-31.01.200340
 
 Entrée en vigueur
+
+31.01.200340
+
 27.03.2003
+
+17.11.2006
+
+27.01.2007
+
+Modifications :
+
+1. n.t. : 14/2; a. : 14/3-4
