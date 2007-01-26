@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "J 1 15"
 title: "Loi concernant la Chambre des relations collectives de travail"
 lang: "fr"
-version: "2004-05-15"
-source: "https://www.lexfind.ch/tolv/173215/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/173218/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31218"
 format: "pdf"
 ---
 
 Loi concernant la Chambre des relations
 collectives de travail
+(LCRCT)
 
 J 1 15
 
@@ -26,7 +27,7 @@ décrète ce qui suit :
 
 Chapitre I Organisation et compétences de la Chambre des relations collectives de travail
 Art. 1 Constitution et tâches
-1 La présente loi institue une Chambre des relations collectives de travail (ci-après : la chambre) qui a les compétences suivantes :
+1 La présente loi institue une Chambre des relations collectives de travail (ci‑après : la chambre) qui a les compétences suivantes :
 a) prévenir et concilier, dans la mesure du possible, les différends d'ordre collectif concernant les conditions de travail, y compris l'application de la loi fédérale sur l'égalité, du 24
 mars 1995; la chambre remplit la fonction d'office cantonal de conciliation au sens de l'article 30 de la loi fédérale sur les fabriques, du 18 juin 1914;
 b) susciter la conclusion de conventions collectives de travail (art. 356 CO);
@@ -95,6 +96,7 @@ Art. 10 Instance d'arbitrage
 1 La chambre peut statuer comme Tribunal arbitral public sur tout litige qui lui est soumis d'entente entre les parties.
 2 La procédure est déterminée par accord entre les parties ou, à défaut d'accord, par le président. La chambre peut prendre des mesures provisionnelles.
 3 Le concordat intercantonal sur l'arbitrage du 27 mars 1969 n'est pas applicable.
+
 4 La sentence de la chambre est exécutoire comme un jugement. Elle n'est pas susceptible de recours sur le plan cantonal.
 
 Chapitre III Dispositions particulières
@@ -103,8 +105,9 @@ Les débats devant la chambre, en tant qu'instance de conciliation, ont lieu à 
 Art. 12 Interdiction de médiatisation et de mesures de combat
 1 Jusqu'à la fin de la procédure de conciliation, les parties doivent s'abstenir de toute médiatisation et de toutes mesures de combat telles que suspension générale ou partielle du
 travail, grève, lock-out, boycottage.
-2 Celui qui enfreint l'interdiction statuée à l'alinéa premier est passible d'une amende de 1 000 F au maximum et de 5 000 F au maximum en cas de récidive, sans préjudice des autres
-peines prévues par les lois pour des infractions déterminées. Cette amende est prononcée par la chambre.
+2 Celui qui enfreint l'interdiction statuée à l'alinéa premier sera puni d'une amende de 5 000 F au plus. (2)
+3 La chambre prononce l'amende. (2)
+4 Les articles 212 à 216 du code de procédure pénale s'appliquent. (2)
 Art. 13 Information du public
 Si elle le juge opportun, la chambre peut, après consultation des parties, renseigner le public par voie de communiqué de presse sur l'état de la procédure de conciliation.
 Art. 14 Gratuité de la procédure
@@ -118,11 +121,13 @@ connaissance dans les fonctions que la présente loi leur confère.
 Art. 17 Indemnités
 Les membres de la chambre reçoivent des jetons de présence suivant, par analogie, le tarif fixé par le Conseil d'Etat pour les juges prud'hommes, respectivement les présidents de la
 Cour d'appel.
-Art. 18 Personnes citées et pénalités
-1 Les personnes citées par la chambre sont tenues, sous peine d'amende, de comparaître, de prendre part aux débats et de fournir tous renseignements.
-2 En cas d'infraction, elles sont passibles d'une amende pouvant s'élever à 1 000 F et 5 000 F en cas de récidive. Cette amende est prononcée par la chambre.
+Art. 18(2) Citation à comparaître
+1 Les personnes citées par la chambre sont tenues de prendre part aux débats et de fournir tous renseignements.
+2 En cas d'infraction à l'alinéa premier, elles sont passibles d'une amende de 5 000 F au plus.
+3 La chambre prononce l'amende.
+4 Les articles 212 à 216 du code de procédure pénale s'appliquent.
 
-Chapitre IV Dispositions finales
+Chapitre IV Dispositions finales et transitoires
 Art. 19 Règlement d'exécution
 Le Conseil d'Etat édicte les dispositions d'exécution de la présente loi , après consultation des partenaires sociaux.
 Art. 20 Clause abrogatoire
@@ -131,7 +136,7 @@ a) la loi sur les salaires et les conflits collectifs, du 26 mars 1904;
 b) la loi instituant à titre temporaire une commission de conciliation en matière de salaires, du 23 janvier 1915;
 c) la loi concernant l'institution d'un office permanent de conciliation et suspendant provisoirement l'application de la loi du 26 mars 1904 sur les salaires et les conflits collectifs,
 du 21 septembre 1918.
-Art. 21 Disposition transitoire
+Art. 21 Dispositions transitoires
 La loi s'applique aux requêtes dont l'office cantonal de conciliation était saisi au moment de son entrée en vigueur.
 
 RSG
@@ -151,10 +156,11 @@ Entrée en vigueur
 26.06.1999
 
 12.03.2004
+17.11.2006
 
 15.05.2004
+27.01.2007
 
 Modifications :
 1. n. : 1/1f; n.t. : 1/1c, 7
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+2. n. : 12/3-4; n.t. : 12/2, 18
