@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "I 2 43"
 title: "Loi sur les prêteurs professionnels, les prêts d'argent et l'octroi de crédits"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/177071/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/177074/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31566"
 format: "pdf"
 ---
 
 Loi sur les prêteurs professionnels, les prêts
 d'argent et l'octroi de crédits
+(LPrêt)
 
 I 2 43
 
@@ -21,7 +22,7 @@ du 24 octobre 2003
 Le GRAND CONSEIL de la République et canton de Genève,
 vu la loi fédérale sur le crédit à la consommation, du 23 mars 2001, notamment son article 39;
 vu l'ordonnance relative à la loi fédérale sur le crédit à la consommation, du 6 novembre 2002;
-vu l'article 99 de la Constitution de la République et canton de Genève, du 24 mai 1847;
+vu l'article 99 de la constitution de la République et canton de Genève, du 24 mai 1847;
 vu l'article 2, lettre f, de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985,
 décrète ce qui suit :
 
@@ -42,9 +43,8 @@ subordonnent l'octroi de cette autorisation ne sont plus remplies.
 2 Le retrait de l'autorisation peut également être prononcé en cas d'infraction aux dispositions de la présente loi ou de son règlement d'exécution.
 
 Chapitre II Sanctions pénales
-Art. 4 Peines de police
-Tout contrevenant aux dispositions de la présente loi ou de son règlement d'exécution est passible des peines de police au sens de l'article 37, chiffre 49, de la loi pénale genevoise, du
-20 septembre 1941.
+Art. 4 (1) Amende
+Tout contrevenant aux dispositions de la présente loi ou de son règlement d'exécution est passible de l'amende.
 Art. 5 Personnes morales - Sociétés commerciales
 1 Si l'infraction est commise dans la gestion d'une personne morale, la poursuite pénale est exercée contre les directeurs, fondés de pouvoir, membres de l'administration ou d'un
 organe de contrôle, liquidateurs ou gérants, qui ont commis l'infraction.
@@ -52,7 +52,7 @@ organe de contrôle, liquidateurs ou gérants, qui ont commis l'infraction.
 pouvoir ou liquidateurs qui ont commis l'infraction. La société en nom collectif, la société en commandite ou la personne morale répond solidairement du paiement de l'amende et des
 frais.
 
-Chapitre III Dispositions finales
+Chapitre III Dispositions finales et transitoires
 Art. 6 Dispositions d'application
 1 Le Conseil d'Etat peut déléguer tout ou partie des attributions qui lui sont conférées par la présente loi à un ou plusieurs de ses départements.
 2 Le Conseil d'Etat édicte le règlement d'exécution de la présente loi.
@@ -69,14 +69,19 @@ Intitulé
 
 I 2 43
 
-L sur les prêteurs professionnels, les prêts d'argent et l'octroi de crédits
-
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+L sur les prêteurs professionnels, les prêts d’argent et l’octroi de crédits
 
 Date d'adoption
-24.10.2003
 
 Entrée en vigueur
+
+24.10.2003
+
 01.01.2004
+
+17.11.2006
+
+27.01.2007
+
+Modification :
+1. n.t. : 4
