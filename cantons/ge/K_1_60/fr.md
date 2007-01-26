@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 60"
 title: "Loi sur les prélèvements et les transplantations d'organes et de tissus"
 lang: "fr"
-version: "1996-05-18"
-source: "https://www.lexfind.ch/tolv/172293/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/172294/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31130"
 format: "pdf"
 ---
@@ -34,8 +34,8 @@ corps médical d'un établissement agréé peut y avoir accès. L'absence d'insc
 sciences médicales en la matière.
 3 La présente disposition s'applique en cas de décès de toute personne ayant son domicile légal dans le canton au moment de sa mort. A défaut, la législation du lieu de domicile du
 défunt s'applique.
-Art. 4 Contraventions
-Les contrevenants aux dispositions de la présente loi sont passibles des peines de police.
+Art. 4 (1) Amende
+Les contrevenants aux dispositions de la présente loi sont passibles de l'amende.
 Art. 5
 Le Conseil d'Etat édicte le règlement d'application de la présente loi.
 
@@ -45,14 +45,21 @@ Intitulé
 
 K 1 60
 
-L sur les prélèvements et les transplantations d'organes et de tissus
-
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+L sur les prélèvements et les transplantations d’organes et de tissus
 
 Date d'adoption
-28.03.1996
 
 Entrée en vigueur
+
+28.03.1996
+
 18.05.1996
+
+17.11.2006
+
+27.01.2007
+
+Modification :
+1. n.t. : 4
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
