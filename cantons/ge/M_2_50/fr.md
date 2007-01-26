@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 50"
 title: "Loi sur la viticulture"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/178315/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/178318/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31692"
 format: "pdf"
 ---
@@ -30,7 +30,7 @@ a) d'assurer l'application des dispositions fédérales relatives à la viticult
 b) de protéger le vignoble;
 c) d'encourager une production viti-vinicole de qualité.
 Art. 2 Autorités compétentes
-1 Le département en charge de l'agriculture (ci-après le département) applique la présente loi sous réserve des compétences du département chargé de la santé. (1)
+1 Le département en charge de l'agriculture (ci-après : le département) applique la présente loi sous réserve des compétences du département chargé de la santé. (1)
 2 Le département est assisté dans sa tâche par diverses commissions nommées par le Conseil d'Etat, ainsi que par la communauté interprofessionnelle des vins de Genève (ci-après :
 l'Interprofession).
 Art. 3 Compétences du département
@@ -172,12 +172,11 @@ législation, sont passibles d'une amende administrative de 100 à 60 000 F.
 sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom, la personne morale, la société ou le propriétaire de l'entreprise individuelle répondant
 solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu'il n'apparaît pas, de prime abord, quelles sont les personnes
 responsables.
-3 La poursuite des contraventions mentionnées à l'alinéa 1 se prescrit par 5 ans. Les articles 71 et 72 du code pénal suisse sont applicables par analogie; la prescription absolue est de
-7 ans et demi.
-
+3 L'action pénale se prescrit par 7 ans. (2)
 Art. 33 Dispositions pénales
+
 1 Les autorités compétentes, au sens des articles 3 à 5 de la présente loi, peuvent dénoncer au procureur général les infractions aux dispositions pénales fédérales.
-2 Ces infractions relèvent de la compétence du Tribunal de police.
+2 (2)
 3 La confiscation des gains et avantages procurés par l'infraction est réservée.
 
 Chapitre VI Dispositions finales
@@ -209,9 +208,12 @@ Entrée en vigueur
 
 01.01.2005
 
+17.11.2006
+
+27.01.2007
+
 Modifications :
 1. n. : 3/e;
 n.t. : 2/1, 23/1, 24/1, 25, 27;
 a. : 5
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+2. n.t. : 32/3; a. : 33/2
