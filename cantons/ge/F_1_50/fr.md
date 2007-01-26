@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50"
 title: "Loi sur l'organisation et le personnel de la prison"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/171058/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/171059/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31004"
 format: "pdf"
 ---
@@ -25,8 +25,7 @@ Art. 1 Champ d'application
 1 La présente loi détermine l'organisation de la prison, ainsi que les droits et obligations du personnel.
 2 Les articles 6 à 32 ne sont pas applicables aux personnes soumises notamment à la loi générale relative au personnel de l'administration cantonale et des établissements publics
 médicaux, du 4 décembre 1997, et à son règlement d'application. (8)
-3 Le Conseil d'Etat fixe, par règlement, le régime intérieur de la prison et le statut des personnes incarcérées. Il détermine le droit de recours de ces dernières conformément aux
-articles 12A et 12B de la loi sur l'exécution des peines, la libération conditionnelle et le patronage des détenus libérés, du 22 novembre 1941.(9)
+3 Le Conseil d'Etat fixe, par règlement, le régime intérieur de la prison et le statut des personnes incarcérées. (13)
 4 Sont réservées en particulier les dispositions du droit fédéral, des concordats conclus entre l'Etat de Genève et d'autres cantons, ainsi que du code de procédure pénale, du 29
 septembre 1977.
 
@@ -188,14 +187,16 @@ gardien sous-chef et surveillante-chef
 
 gardien principal et surveillante principale
 
+3°
+
+gardien principal adjoint et
+
 classe 17
+
 (pos. 8 à 11)
 classe 16
 (pos. 8 à 12)
 
-3°
-
-gardien principal adjoint et
 surveillante principale adjointe
 
 classe 15
@@ -267,7 +268,7 @@ Intitulé
 
 F 1 50
 
-L sur l'organisation et le personnel de la prison
+L sur l’organisation et le personnel de la prison
 
 Date d'adoption
 
@@ -304,8 +305,10 @@ Entrée en vigueur
 22.12.2001
 
 28.02.2006
+17.11.2006
 
 28.02.2006
+27.01.2007
 
 Modifications :
 1. n.t. : 1/2
@@ -324,5 +327,6 @@ Modifications :
 11. n. : (d. : 8A
 8B) 8A; n.t. : 2, 4/1, 8/1
 12. n.t. : rectification selon 7C/1, B 2 05 (4)
+13. a. : 1/3 phr. 2
 
 Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
