@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 10"
 title: "Loi sur la profession d'avocat"
 lang: "fr"
-version: "2002-06-01"
-source: "https://www.lexfind.ch/tolv/174812/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/174815/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31362"
 format: "pdf"
 ---
@@ -254,7 +254,7 @@ Art. 42 Compétence
 1 Les avocats inscrits au registre cantonal sont soumis, sans préjudice des règles de droit commun, à la surveillance de la commission du barreau.
 2 La compétence de la commission du barreau s'étend également aux avocats d'un autre barreau autorisés à assister ou représenter une partie devant les tribunaux genevois, pour
 l'activité qu'ils exercent sur le territoire du canton, ainsi qu'aux avocats stagiaires inscrits au registre.
-3 La commission dénonce d'office les contraventions prévues à l'article 37, alinéa 1, chiffres 39 et 39bis, de la loi pénale genevoise, du 20 septembre 1941.
+3 La commission dénonce d'office les contraventions prévues à l'article 51. (1)
 Art. 43 Manquements aux devoirs professionnels
 1 La commission du barreau statue sur tout manquement aux devoirs professionnels. Si un tel manquement est constaté, elle peut, suivant la gravité du cas, prononcer les sanctions
 énoncées à l'article 17 de la loi fédérale sur la libre circulation des avocats, du 23 juin 2000. La prescription est régie par l'article 19 de cette même loi.
@@ -285,8 +285,10 @@ Le recours contre les décisions prises en application de la présente loi ou de
 22 novembre 1941, et par la loi sur la procédure administrative, du 12 septembre 1985.
 
 Chapitre VIII Sanctions pénales
-Art. 51 Peines de police
-Les contraventions à l'article 5 de la présente loi sont passibles des peines prévues à l'article 37, chiffres 39 et 39 bis, de la loi pénale genevoise, du 20 septembre 1941.
+Art. 51(1) Contraventions
+Sera puni de l'amende :
+a) celui qui aura contrevenu aux prescriptions protégeant le port du titre d'avocat;
+b) celui qui aura exercé la profession d'avocat en contrevenant à l'obligation d'être inscrit au tableau.
 
 Chapitre IX Dispositions d'exécution, droit transitoire et entrée en vigueur
 Art. 52 Règlement d'exécution
@@ -310,14 +312,19 @@ Intitulé
 
 E 6 10
 
-L sur la profession d'avocat
-
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+L sur la profession d’avocat
 
 Date d'adoption
-26.04.2002
 
 Entrée en vigueur
+
+26.04.2002
+
 01.06.2002
+
+17.11.2006
+
+27.01.2007
+
+Modifications :
+1. n.t. : 42/3, 51
