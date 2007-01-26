@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 25"
 title: "Loi sur le régime des personnes atteintes d'affections mentales et sur la surveillance des établissements psychiatriques"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/173230/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/173233/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31220"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Loi sur le régime des personnes atteintes
 d'affections mentales et sur la surveillance des
 établissements psychiatriques
+(LPAAM)
 
 K 1 25
 
@@ -77,22 +78,25 @@ Art. 36A(4) Internement selon les articles 43 ou 44 du code pénal suisse
 2 L'autorisation du conseil est nécessaire pour accorder un congé ou une libération à l'essai ou pour effectuer la sortie.
 Art. 37(9)
 
-Chapitre IV(9)
-[Art. 38, 39] (9)
+Chapitre IV(10) Amende
+Art. 38(10) Amende
+1 Tout contrevenant à la présente loi sera puni de l'amende.
+2 Dans les cas graves, l'amende peut être portée jusqu'à 20 000 F au plus.
+Art. 39(9)
 
 Chapitre V(9)
+
 Art. 40(9)
 
-Chapitre VI Dispositions transitoires et finales
+Chapitre VI Dispositions finales et transitoires
 Art. 41 Dispositions d'exécution
 Le Conseil d'Etat édicte les règlements nécessaires à l'exécution de la présente loi.
-
 Art. 42 Clause abrogatoire
 La loi sur le régime des personnes atteintes d'affections mentales, du 14 mars 1936, est abrogée.
 Art. 43 Entrée en vigueur
 1 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 2 L'article 37 ne déploie ses effets qu'à l'entrée en vigueur du chapitre VI « de la privation de liberté à des fins d'assistance » du titre dixième du code civil.
-Art. 44 Disposition transitoire
+Art. 44 Dispositions transitoires
 Les délais prévus à l'article 15, alinéa 2, courent dès l'entrée en vigueur de la présente loi.
 
 RSG
@@ -105,7 +109,7 @@ Entrée en vigueur
 
 K 1 25
 
-L sur le régime des personnes atteintes d'affections mentales et sur la surveillance des
+L sur le régime des personnes atteintes d’affections mentales et sur la surveillance des
 établissements psychiatriques
 
 07.12.1979
@@ -138,6 +142,7 @@ a. : 23/3-4
 7. n.t. : 11/3, 15/4, 16/6, 22, 37 (note), 37/1-4
 8. n. : 15A; a. : 15/7
 9. a. : 1-8, 9/1, 9/3, 10-14, 16/2, 16/5-6, 17, 18, 20-36, 37-40
+10. n. : chap. IV, 38
 
 04.06.1992
 
@@ -150,9 +155,11 @@ a. : 23/3-4
 26.01.1996
 05.10.2001
 07.04.2006
+17.11.2006
 
 23.03.1996
 01.03.2002
 01.09.2006
+27.01.2007
 
 Modifications :
