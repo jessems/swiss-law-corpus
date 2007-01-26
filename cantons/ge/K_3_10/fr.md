@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 10"
 title: "Loi sur le contrôle des entreprises consacrant leurs activités à l'esthétique corporelle"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/173429/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/173430/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31238"
 format: "pdf"
 ---
@@ -78,9 +78,6 @@ Art. 9 Sanctions et mesures administratives
 a) une sanction administrative sous forme d'une amende n'excédant pas 10 000 F;
 b) une mesure de fermeture temporaire ou définitive de l'entreprise responsable de l'infraction.
 2 Le Conseil d'Etat est compétent pour infliger les sanctions prévues à l'alinéa 1. Toutefois, le département peut ordonner la fermeture temporaire en cas d'urgence.
-Sanctions pénales
-
-3 Les dispositions de la loi pénale genevoise, du 20 septembre 1941, et du code pénal suisse, du 21 décembre 1937, sont réservées.
 Art. 10(3)
 Art. 11 Entrée en vigueur
 La présente loi entre en vigueur le 1 er avril 1985.
@@ -94,7 +91,7 @@ Intitulé
 
 K 3 10
 
-L sur le contrôle des entreprises consacrant leurs activités à l'esthétique corporelle
+L sur le contrôle des entreprises consacrant leurs activités à l’esthétique corporelle
 
 Date d'adoption
 
@@ -109,12 +106,14 @@ Entrée en vigueur
 11.06.1999
 28.02.2006
 07.04.2006
+17.11.2006
 
 11.04.1987
 25.06.1994
 01.01.2000
 28.02.2006
 01.09.2006
+27.01.2007
 
 Modifications :
 1. a. : 7/1b
@@ -122,3 +121,6 @@ Modifications :
 3. n. : 3/4; a. : 10
 4. n.t. : rectification selon 7C/1, B 2 05 (2)
 5. n.t. : 7
+6. a. : 9 (sous-note), 9/3
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
