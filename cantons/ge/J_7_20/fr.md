@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 20"
 title: "Loi relative aux établissements médico-sociaux accueillant des personnes âgées"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/170778/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/170781/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30983"
 format: "pdf"
 ---
@@ -251,10 +251,7 @@ département.
 2 La décision sur réclamation du département est écrite et motivée. Elle est rendue dans le délai d'un mois au maximum à partir de la réception de la réclamation. Elle mentionne
 expressément dans quel délai, sous quelle forme et auprès de quelle autorité il peut être formé recours.
 Art. 31(2)
-Art. 32 Peines de police
-Celui qui aura contrevenu à la présente loi et à ses règlements est passible des peines de police, au sens de la loi pénale genevoise du 20 septembre 1941.
-Art. 33 Tribunal
-Le Tribunal de police connaît des infractions à la présente loi.
+[Art. 32, 33] (10)
 
 Chapitre VII Dispositions finales et transitoires
 Art. 34 Règlement d'application
@@ -270,11 +267,11 @@ construction et la transformation de maisons d'accueil et d'immeubles avec encad
 subventions par année d'activité, lorsque :
 a) la subvention n'a pas été utilisée conformément à la destination pour laquelle elle a été accordée;
 b) la maison d'accueil ou l'immeuble locatif avec encadrement médico-social change de destination ou cesse son activité;
-
 c) la subvention a été obtenue sur la base d'allégations inexactes.
 Modification du 27 juin 2003
 
 2 Les salaires dont le niveau excède de plus de 10% ceux accordés pour des fonctions similaires dans la fonction publique cantonale, sont réduits pour ne pas dépasser ce 10% et
+
 bloqués jusqu'à ce que les salaires de la fonction publique aient atteint ce niveau. Ensuite, ils suivent l'évolution des salaires accordés dans la fonction publique pour des fonctions
 similaires.
 3 Les salaires dont le niveau excède de 10% ou moins ceux accordés pour des fonctions similaires dans la fonction publique cantonale, sont bloqués jusqu'à ce que les salaires de la
@@ -328,11 +325,13 @@ Entrée en vigueur
 17.12.2004
 28.02.2006
 07.04.2006
+17.11.2006
 
 23.08.2003
 01.01.2005
 28.02.2006
 01.09.2006
+27.01.2007
 
 Modifications :
 1. n.t. : 17
@@ -346,3 +345,4 @@ a. : 41
 7. n.t. : 39
 8. n.t. : rectification selon 7C/1, B 2 05 (6)
 9. n.t. : 8, 9 phr. 1
+10. a. : 32, 33
