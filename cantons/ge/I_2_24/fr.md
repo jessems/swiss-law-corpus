@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "I 2 24"
 title: "Loi sur la vente à l'emporter des boissons alcooliques"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/177057/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/177060/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31564"
 format: "pdf"
 ---
 
 Loi sur la vente à l'emporter des boissons
 alcooliques
+(LVEBA)
 
 I 2 24
 
@@ -45,7 +46,7 @@ b) dans les commerces de vente et de location de cassettes vidéo.
 2 La vente de boissons distillées à des mineurs est strictement interdite (art. 41, al. 1, lettre i, de la loi fédérale sur l'alcool).
 3 La vente de boissons fermentées à des mineurs de moins de 16 ans est strictement interdite (art. 37a de l'ordonnance fédérale sur les denrées alimentaires).
 Art. 5 Autorisation
-1 La vente à l'emporter de boissons alcooliques est soumise à l'obtention préalable d'une autorisation délivrée par le département de l'économie et de la santé (1) (ci-après le
+1 La vente à l'emporter de boissons alcooliques est soumise à l'obtention préalable d'une autorisation délivrée par le département de l'économie et de la santé (1) (ci-après : le
 département).
 2 Cette autorisation doit être requise lors de chaque création ou reprise d'un commerce existant.
 Art. 6 Conditions personnelles
@@ -61,7 +62,7 @@ Art. 7 Conditions relatives aux locaux
 L'autorisation d'exploiter est délivrée à condition que les locaux :
 a) ne soient pas susceptibles de troubler concrètement l'ordre public, en particulier la tranquillité publique, du fait de leur construction, de leur aménagement et de leur
 implantation manifestement inappropriées;
-b) fassent l'objet d'un préavis favorable du service de protection de la consommation.
+b) fassent l'objet d'un préavis favorable du service de la consommation et des affaires vétérinaires.
 Art. 8 Caractéristiques de l'autorisation
 1 L'autorisation, strictement personnelle et intransmissible, ne peut être accordée qu'à une personne physique, soit pour son propre compte, soit pour le compte d'une société
 commerciale ou d'une personne morale qu'elle a, en fait et en droit, le pouvoir de diriger, d'engager et de représenter. Elle est délivrée pour un établissement et des locaux déterminés.
@@ -92,14 +93,14 @@ Art. 13 Sanction administrative : fermeture pour défaut d'autorisation
 Art. 14 Sanction administrative : fermeture pour cause de perturbation de l'ordre public
 1 Si les circonstances le justifient, un officier de police peut procéder à la fermeture immédiate, avec apposition de scellés, pour une durée maximale de 4 jours, de tout commerce
 vendant des boissons distillées et fermentées à l'emporter, dans lequel survient une perturbation grave et flagrante de l'ordre public. Il fait rapport sans délai au département.
+
 2 Le département peut en outre procéder à la fermeture, avec apposition de scellés, pour une durée maximum de 4 mois, de tout commerce vendant de boissons distillées et
 fermentées à l'emporter dont l'exploitation perturbe ou menace gravement l'ordre public, notamment la sécurité et la tranquillité publiques, ou, en dépit d'un avertissement, en cas de
-
 violation répétée des prescriptions.
 3 La réouverture du commerce peut toutefois être autorisée par le département avant l'expiration de la durée pour laquelle la fermeture a été prononcée, si toutes les mesures ont été
 prises pour assainir l'établissement et en garantir une exploitation régulière.
-Art. 15 Dispositions pénales
-Les contrevenants à la présente loi sont passibles des peines de police.
+Art. 15(2) Disposition pénale
+Les contrevenants à la présente loi sont passibles de l'amende.
 Art. 16 Emoluments
 1 L'examen des demandes d'autorisation prévues par la présente loi donne lieu à la perception d'un émolument.
 2 Le montant de l'émolument, compris entre 20 F et 500 F, est fixé par le règlement d'exécution.
@@ -120,7 +121,7 @@ Intitulé
 
 I 2 24
 
-L sur la vente à l'emporter des boissons alcooliques
+L sur la vente à l’emporter des boissons alcooliques
 
 Date d'adoption
 
@@ -131,8 +132,11 @@ Entrée en vigueur
 01.02.2005
 
 30.05.2006
+17.11.2006
 
 30.05.2006
+27.01.2007
 
-Modification :
-1. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (5)
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (5)
+2. n.t. : 15
