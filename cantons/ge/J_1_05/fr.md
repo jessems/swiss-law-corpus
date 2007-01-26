@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05"
 title: "Loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/175290/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/175292/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31408"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ décrète ce qui suit :
 
 Chapitre I Dispositions générales
 Art. 1 But et champ d'application
-1 La présente loi définit le rôle du département de la solidarité et de l'emploi (1) (ci-après : le département) dans les domaines suivants :
+1 La présente loi définit le rôle du département de la solidarité et de l’emploi (1) (ci-après : le département) dans les domaines suivants :
 a) la prévention des risques professionnels et la promotion de la santé et de la sécurité au travail;
 b) la protection de l'environnement en relation avec l'activité des entreprises en matière de contrôle des émissions gazeuses et sonores de leurs installations, la gestion des
 risques industriels, ainsi que l'utilisation des organismes en milieu confiné;
@@ -329,25 +329,24 @@ Art. 45 Non-respect des usages
 va de même lorsque l'entreprise conteste les usages que l'office entend lui appliquer.
 2 De plus, selon la fréquence et la gravité de la violation des usages, l'office peut refuser la délivrance de toute nouvelle attestation pour une durée de trois mois à cinq ans.
 3 L'office peut également porter ces mesures à la connaissance du maître de l'ouvrage, des collectivités publiques intéressées et du conseil de surveillance.
-Art. 46 Amendes administratives
-Les contraventions aux dispositions d'ordre de la présente loi qui ne font pas l'objet d'une qualification pénale sont sanctionnées par une amende administrative allant de 100 à 5 000
-francs, à prononcer par l'office.
+Art. 46(2) Contraventions à la présente loi
+1 A moins de tomber sous le coup des dispositions visées à l'article 48, les contrevenants à la présente loi sont passibles d'une amende de 100 à 5 000 F.
+2 L'office prononce l'amende.
+3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
 Art. 47 Recours
 1 Les décisions de l'office ou du département peuvent faire l'objet d'un recours au Tribunal administratif dans les 30 jours dès leur notification.
 2 La procédure est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 
 Section 3 Sanctions pénales
-Art. 48 Contraventions
-1 Les amendes prévues par les dispositions suivantes peuvent être prononcées par le département, conformément aux articles 212 à 216 et 217A du code de procédure pénale, du 29
-septembre 1977 :
-a) article 61, alinéa 2, de la loi sur le travail;
-b) article 61 de la loi fédérale sur la protection de l'environnement, sous réserve des compétences dévolues à une autre autorité cantonale par d'autres dispositions légales;
-c) article 13 de la loi sur la sécurité d'installations et d'appareils techniques;
-d) article 12, alinéa 1, de la loi sur les travailleurs détachés;
-e) article 292 du code pénal, pour les décisions que le département a assorties de la menace des peines prévues par cet article.
-2 Le département peut déléguer cette compétence à l'office.
-3 Si une autre peine que l'amende lui paraît devoir être prononcée, l'autorité compétente transmet les pièces au procureur général.
-4 La procédure est régie par le code de procédure pénale.
+Art. 48(2) Contraventions au droit fédéral
+1 Le département prononce les amendes prévues par :
+a) l'article 61, alinéa 2, de la loi fédérale sur le travail;
+b) l'article 61 de la loi fédérale sur la protection de l'environnement, sous réserve des compétences dévolues par la loi à une autre autorité cantonale;
+c) l'article 13 de la loi fédérale sur la sécurité d’installations et d’appareils techniques;
+d) l'article 12, alinéa 1, de la loi fédérale sur les travailleurs détachés;
+e) l'article 292 du code pénal suisse, pour les décisions que le département a assorties de la menace des peines prévues par cet article.
+2 Le département peut déléguer ces compétences à l’office.
+3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
 
 Chapitre VII Dispositions finales et transitoires
 Art. 49 Dispositions d'application
@@ -374,7 +373,7 @@ Intitulé
 
 J 1 05
 
-L sur l'inspection et les relations du travail (LIRT)
+L sur l’inspection et les relations du travail
 
 Date
 d'adoption
@@ -388,11 +387,14 @@ vigueur
 01.06.2004
 
 30.05.2006
+17.11.2006
 
 30.05.2006
+27.01.2007
 
-(a) Modification à la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999 (b) Modification à la loi sur le service de l'emploi et la location de
+(a) Modification à la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999 (b) Modification à la loi sur le service de l’emploi et la location de
 services,
 du 18 septembre 1992
-Modification :
-1. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (1)
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (1)
+2. n.t. : 46, 48
