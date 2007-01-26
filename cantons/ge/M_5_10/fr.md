@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 10"
 title: "Loi sur les forêts"
 lang: "fr"
-version: "2005-06-28"
-source: "https://www.lexfind.ch/tolv/173615/fr"
+version: "2007-01-27"
+source: "https://www.lexfind.ch/tolv/173617/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31258"
 format: "pdf"
 ---
@@ -106,18 +106,18 @@ fixée à 80% de la plus-value.
 Section 3 Constructions
 Art. 11 Constructions à proximité de la forêt
 1 L'implantation de constructions à moins de 30 mètres de la lisière de la forêt, telle que constatée au sens de l'article 4 de la présente loi, est interdite.
-2 Le département des constructions et des technologies de l'information peut, après consultation du département, de la commune, de la commission des monuments, de la nature et
+2 Le département des constructions et des technologies de l’information (4) peut, après consultation du département, de la commune, de la commission des monuments, de la nature et
 des sites et de la commission consultative de la diversité biologique, accorder des dérogations pour :(1)
 a) des constructions ou installations d'intérêt général dont l'emplacement est imposé par leur destination;
 b) des constructions de peu d'importance contiguës au bâtiment principal ou des rénovations, reconstructions, transformations, ainsi que pour un léger agrandissement de
 constructions existantes;
-c) des constructions respectant l'alignement fixé par un plan d'affectation du sol, un plan d'alignement, ou s'inscrivant dans un alignement de constructions existantes, pour autant
-que la construction nouvelle soit réalisée sur un terrain en zone à bâtir et située à 10 mètres au moins de la lisière de la forêt et qu'elle ne porte pas atteinte à la valeur biologique
+c) des constructions respectant l’alignement fixé par un plan d’affectation du sol, un plan d’alignement, ou s’inscrivant dans un alignement de constructions existantes, pour autant
+que la construction nouvelle soit réalisée sur un terrain en zone à bâtir et située à 10 mètres au moins de la lisière de la forêt et qu’elle ne porte pas atteinte à la valeur biologique
 de la lisière.(3)
 3 L'octroi de dérogations est subordonné aux intérêts de la conservation de la forêt et de sa gestion, au bien-être des habitants, ainsi qu'à la sécurité de ces derniers et des installations;
 ces dérogations peuvent être assorties de conditions relatives à l'entretien de la lisière et de compensations, au sens des articles 8 et 9 de la présente loi.
-4 Les surfaces sur lesquelles il n'est pas possible d'implanter des constructions, en vertu de l'alinéa 1, entrent dans le calcul de l'indice de l'utilisation du sol pour autant qu'elles soient
-situées dans une zone à bâtir adoptée conformément aux buts, principes et procédures prévues par la loi fédérale sur l'aménagement du territoire, du 22 juin 1979, ou à des secteurs
+4 Les surfaces sur lesquelles il n’est pas possible d’implanter des constructions, en vertu de l’alinéa 1, entrent dans le calcul de l’indice de l’utilisation du sol pour autant qu’elles soient
+situées dans une zone à bâtir adoptée conformément aux buts, principes et procédures prévues par la loi fédérale sur l’aménagement du territoire, du 22 juin 1979, ou à des secteurs
 déjà largement bâtis. (3)
 Art. 12 Responsabilité
 Pour les dommages émanant de la forêt et de sa gestion, la responsabilité des propriétaires est supprimée dans la mesure admise par le droit fédéral :
@@ -259,8 +259,8 @@ Art. 42 Lutte contre les parasites
 Art. 43 Gibier
 
 1 Les effectifs et la répartition des populations de gibier ne doivent pas compromettre la conservation des forêts, ni la réalisation des objectifs d'aménagement.
-2 Pour le surplus, le département prend les mesures découlant de l'article 178A de la constitution genevoise, qui interdit la chasse aux mammifères et aux oiseaux sur l'ensemble du
-territoire cantonal.
+2 Pour le surplus, le département prend les mesures découlant de l'article 178A de la constitution de la République et canton de Genève, du 24 mai 1847, qui interdit la chasse aux
+mammifères et aux oiseaux sur l'ensemble du territoire cantonal.
 
 Section 5 Matériel forestier de reproduction
 Art. 44 Semences
@@ -345,20 +345,18 @@ Art. 62 Infractions
 1 Celui qui contrevient aux dispositions de la présente loi et de son règlement d'application sera puni de l'amende jusqu'à 60 000 F.
 2 La tentative et la complicité sont punissables.
 3 Un avertissement peut être donné dans les cas mineurs.
-4 La poursuite des contraventions mentionnées à l'alinéa 1 se prescrit par 5 ans. Les articles 71 et 72 du Code pénal suisse, du 21 décembre 1937, sont applicables par analogie, la
-prescription absolue étant de 7 ans et demi.
+4 L'action pénale se prescrit par 7 ans. (5)
 Art. 63 Recours à la commission cantonale de recours en matière de constructions (2)
-1 Les décisions prises par le département en application de la présente loi et de son règlement d'exécution peuvent faire l'objet d'un recours auprès de la commission cantonale de
+1 Les décisions prises par le département en application de la présente loi et de son règlement d’exécution peuvent faire l’objet d’un recours auprès de la commission cantonale de
 recours en matière de constructions.(2)
 2 Les communes et les associations d'importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l'étude de questions relatives
 à l'aménagement du territoire, à la protection de l'environnement ou à la protection des monuments, de la nature ou des sites ont qualité pour recourir. (2)
 3 Les requêtes, les décisions et les autorisations délivrées en vertu des articles 4, alinéa 2, lettre a, alinéa 3 et alinéa 4, articles 7, 11, 13, 14, alinéa 2 et 15, alinéas 2 et 3 de la présente
 loi sont publiées dans la Feuille d'avis officielle, avec indication des voies de recours.
 Art. 64(2) Recours au Tribunal administratif
-Au surplus, le recours au Tribunal administratif est régi par les articles 56A et suivants de la loi sur l'organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure
+Au surplus, le recours au Tribunal administratif est régi par les articles 56A et suivants de la loi sur l’organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure
 administrative, du 12 septembre 1985.
-Art. 65 Poursuite pénale
-Le Tribunal de police est compétent pour constater des infractions à la loi fédérale.
+Art. 65(5)
 
 Chapitre VII Dispositions finales
 Art. 66 Exécution
@@ -390,12 +388,18 @@ Entrée en vigueur
 20.05.1999
 11.06.1999
 28.04.2005
+28.02.2006
+17.11.2006
 
 01.01.2000
 01.01.2000
 28.06.2005
+28.02.2006
+27.01.2007
 
 Modifications :
 1. n.t. : 11/2 phr. 1, 47
 2. n.t. : 63-64
 3. n. : 11/4; n.t. : 11/2c
+4. n.t. : rectification selon 7C/1, B 2 05 (11)
+5. n.t. : 62/4; a. : 65
