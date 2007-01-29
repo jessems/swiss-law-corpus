@@ -4,8 +4,8 @@ sr: "946.231.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/77"
 title: "Ordinanza del 19 gennaio 2005 che istituisce provvedimenti nei confronti della Costa d'Avorio"
 lang: "it"
-version: "2006-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20060620/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20060620-it-pdf-a.pdf"
+version: "2007-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20070130/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20070130-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Costa d’Avorio
 
 946.231.13
 
-del 19 gennaio 2005 (Stato 20 giugno 2006)
+del 19 gennaio 2005 (Stato 30 gennaio 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -34,7 +34,7 @@ genere, in particolare di aeromobili militari e di equipaggiamento militare, a d
 2 È vietata la fornitura alla Costa d’Avorio di assistenza, consulenza o istruzione
 
 connesse con attività militari.
-3 Il Segretariato di Stato dell’economia (Seco) può, d’intesa con i competenti uffici
+3 La Segreteria di stato dell’economia (SECO)3 può, d’intesa con i competenti uffici
 
 del Dipartimento federale degli affari esteri (DFAE), accordare deroghe ai divieti di
 cui ai capoversi 1 e 2 per:
@@ -58,25 +58,26 @@ d.
 la fornitura temporanea alle forze armate di uno Stato che assistono
 l’evacuazione dei loro concittadini conformemente al diritto internazionale.
 
-4 Sono fatte salve le disposizioni della legge del 13 dicembre 19963 sul controllo dei
-beni a duplice impiego e della legge del 13 dicembre 19964 sul materiale bellico.
-
 RU 2005 699
 1
 RS 946.231
 2
 www.un.org (Documentation, Maps/Security Council/Resolutions)
 3
-RS 946.202
-4
-RS 514.51
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
+modifica è stato tenuto conto in tutto il presente testo.
 
 1
 
 946.231.13
-Art. 2
 
 Commercio con l'estero
+
+4 Sono fatte salve le disposizioni della legge del 13 dicembre 19964 sul controllo dei
+beni a duplice impiego e della legge del 13 dicembre 19965 sul materiale bellico.
+
+Art. 2
 
 Blocco degli averi e delle risorse economiche
 
@@ -88,8 +89,7 @@ fisiche, delle imprese e delle organizzazioni menzionate nell’allegato sono bl
 sottostanno al blocco, oppure mettere a loro disposizione, direttamente o indirettamente, averi e risorse economiche.
 3 D’intesa con gli uffici competenti del DFAE e del Dipartimento federale delle
 
-finanze, il Seco può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati nonché la liberazione delle risorse economiche
-bloccate per tutelare interessi svizzeri o per prevenire casi di rigore.
+finanze, la SECO può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati nonché la liberazione delle risorse economiche bloccate per tutelare interessi svizzeri o per prevenire casi di rigore.
 Art. 3
 
 Definizioni
@@ -127,23 +127,30 @@ Divieto di entrata e di transito
 1 L’entrata in Svizzera o il transito attraverso la Svizzera sono vietati alle persone
 
 fisiche elencate nell’allegato.
-2 L’Ufficio federale della migrazione può concedere deroghe in conformità alle
 
-decisioni del competente comitato del Consiglio di sicurezza delle Nazioni Unite
-oppure per tutelare interessi svizzeri.
+4
+5
 
 2
+
+RS 946.202
+RS 514.51
 
 Provvedimenti nei confronti della Costa d’Avorio
 
 946.231.13
+
+2 L’Ufficio federale della migrazione può concedere deroghe in conformità alle
+
+decisioni del competente comitato del Consiglio di sicurezza delle Nazioni Unite
+oppure per tutelare interessi svizzeri.
 
 Sezione 2: Esecuzione e disposizioni penali
 Art. 5
 
 Controllo ed esecuzione
 
-1 Il Seco sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1 e 2.
+1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1 e 2.
 2 L’Ufficio federale della migrazione sorveglia l’esecuzione del divieto di entrata e
 
 di transito di cui all’articolo 4.
@@ -152,19 +159,17 @@ di transito di cui all’articolo 4.
 controllo al confine è di competenza dell’Amministrazione federale delle
 dogane.
 
-4 Su indicazione del Seco, le autorità competenti adottano i provvedimenti necessari
+4 Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di
+beni di lusso.
 
-al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di
-un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di beni di
-lusso.
 Art. 6
 
 Dichiarazioni obbligatorie
 
 1 Le persone e le istituzioni che detengono o amministrano averi, oppure sono a
 
-conoscenza di risorse economiche, presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 2 capoverso 1, li dichiarano senza indugio al
-Seco.
+conoscenza di risorse economiche, presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 2 capoverso 1, li dichiarano senza indugio alla
+SECO.
 2 Le dichiarazioni indicano i nomi dei beneficiari, l’oggetto e il valore degli averi e
 
 delle risorse economiche bloccati.
@@ -180,9 +185,9 @@ te all’articolo 9 LEmb.
 viola l’articolo 6 della presente ordinanza è punito conformemente
 all’articolo 10 LEmb.
 
-3 Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dal Seco;
+3 Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla
 
-esso può ordinare sequestri e confische.
+SECO; esso può ordinare sequestri e confische.
 
 Sezione 3: Entrata in vigore
 Art. 8
@@ -190,47 +195,21 @@ La presente ordinanza entra in vigore il 20 gennaio 2005.
 
 3
 
-Djué
-N’goran
-Eugène
-
-KOUADIO
-
 4
-
-Place of Birth:
-Guibéroua (Gagnoa)
 
 Gbapé Zadi
 
-DESIGNATION/JUSTIFICATION
+Génie de Kpo
 
-Leader of COJEP
-(«Young Patriots»)
+Général
 
-PASSPORT/IDENTIFYING
-INFORMATION
+ALIAS
 
-PD. AE/088 DH 12
-
-Allegato5
-(art. 2 cpv. 1 e 4 cpv. 1)
-
-946.231.13
-
-Leader of the UPLTCI (Union
-Passport:
-Date of Birth:
-01.01.1966 or 20.12.1969 04 LE 017521 issued on des patriotes pour la libération
-totale de la Côte d’Ivoire)
-10 February 2005 and
-Nationality:
-valid
-until
-10
-February
-Ivorian
-2008
+Address declared in travel
+document n. C2310421
+issued by Switzerland on
+15.11.2005 and valid until
+31.12.2005: Abidjan, Cocody
 
 Address known in 2001:
 Yopougon Selmer, Bloc P
@@ -239,37 +218,72 @@ Yopougon Selmer, Bloc P
 Nationality:
 Ivorian
 
+Place of Birth:
+Guibéroua (Gagnoa) or
+Niagbrahio/Guiberoua or
+Guiberoua
+
 Date of Birth:
 01.01.1972
 
 DATE OF BIRTH/PLACE
 OF BIRTH/NATIONALITY
 
-Génie de Kpo
+Nuovo testo giusta il n. I dell’O del DFE del 22 gen. 2007 (RU 2007 233).
 
-Général
-
-ALIAS
-
-Nuovo testo giusta il n. I dell’O del DFE del 12 giu. 2006 (RU 2006 2367).
-
-Charles
 Goudé
+Charles
 
 BLÉ
 
-5
+6
 
 FIRST NAME
 
 LAST NAME
 
+Leader of COJEP
+(«Young Patriots»)
+
+P.: 04LE66241
+République
+de Côte d’Ivoire
+Issued on: 10.11.2005
+Valid until: 09.11.2008
+
+P.: 98LC39292 République
+de Côte d’Ivoire
+Issued on: 24.11.2000
+Valid until: 23.11.2003
+
+PD.: AE/088 DH 12
+République
+de Côte d’Ivoire
+Issued on: 20.12.2002
+Valid until: 11.12.2005
+
+DESIGNATION/JUSTIFICATION
+
+Allegato6
+(art. 2 cpv. 1 e 4 cpv. 1)
+
+946.231.13
+
+PASSPORT/IDENTIFYING
+INFORMATION
+
 Persone fisiche, imprese e organizzazioni interessate dai provvedimenti di cui agli art. 2 e 4
 
 Commercio con l'estero
 
+Djué
+N’goran
+Eugène
+
 Martin
 Kouakou
+
+KOUADIO
 
 FOFIE
 
@@ -289,24 +303,42 @@ Ivorian
 Date of Birth:
 01.01.1968
 
+Nationality:
+Ivorian
+
+Date of Birth:
+01.01.1966 or 20.12.1969
+
 DATE OF BIRTH/PLACE
 OF BIRTH/NATIONALITY
+
+Leader of the UPLTCI
+(Union des patriotes pour la
+libération totale de la Côte
+d’Ivoire)
+
+Chief Corporal New Force
+Commandant, Korhogo
+Sector
 
 No passport or I.D.
 in possession
 
+DESIGNATION/JUSTIFICATION
+
+Passport:
+04 LE 017521 issued on
+10 February 2005 and
+valid until 10 February
+2008
+
 PASSPORT/IDENTIFYING
 INFORMATION
 
-Chief Corporal New Force
-Commandant, Korhogo Sector
-
-DESIGNATION/JUSTIFICATION
+946.231.13
 
 946.231.13
 
 6
 
 Commercio con l'estero
-
-946.231.13
