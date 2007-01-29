@@ -4,8 +4,8 @@ sr: "0.192.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/2058_2058_2058"
 title: "Europäisches Übereinkommen vom 24. April 1986 über die Anerkennung der Rechtspersönlichkeit internationaler nichtstaatlicher Organisationen"
 lang: "de"
-version: "2003-08-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/2058_2058_2058/20030827/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-2058_2058_2058-20030827-de-pdf-a.pdf"
+version: "2007-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/2058_2058_2058/20070130/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-2058_2058_2058-20070130-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,20 +21,20 @@ Von der Bundesversammlung genehmigt am 20. Juni 19902
 Schweizerische Ratifikationsurkunde hinterlegt am 24. September 1990
 In Kraft getreten für die Schweiz am 1. Januar 1991
 
-(Stand am 9. September 2003)
+(Stand am 30. Januar 2007)
 
 Präambel
 Die Mitgliedstaaten des Europarates, die dieses Übereinkommen unterzeichnen –
 in der Erwägung, dass es das Ziel des Europarats ist, eine engere Verbindung zwischen seinen Mitgliedern herbeizuführen, um insbesondere die Ideale und Grundsätze, die ihr gemeinsames Erbe sind, zu wahren und zu fördern;
-in der Erkenntnis, dass internationale nichtstaatliche Organisationen für die Völkergemeinschaft wertvolle Arbeit leisten, insbesondere auf dem Gebiet der Wissenschaft, Kultur, Wohltätigkeit, Philantropie, Gesundheit und Bildung, und dass sie
-zur Verwirklichung der Ziele und Grundsätze der Charta der Vereinten Nationen
-und der Satzung des Europarats beitragen;
-in dem Wunsch, in ihren gegenseitigen Beziehungen Regeln aufzustellen, welche
-die Voraussetzungen für die Anerkennung der Rechtspersönlichkeit dieser Organisationen festlegen, um ihre Tätigkeit auf europäischer Ebene zu erleichtern –
+in der Erkenntnis, dass internationale nichtstaatliche Organisationen für die Völkergemeinschaft wertvolle Arbeit leisten, insbesondere auf dem Gebiet der Wissenschaft, Kultur, Wohltätigkeit, Philantropie, Gesundheit und Bildung, und dass sie zur
+Verwirklichung der Ziele und Grundsätze der Charta der Vereinten Nationen3 und
+der Satzung des Europarats beitragen;
+in dem Wunsch, in ihren gegenseitigen Beziehungen Regeln aufzustellen, welche die
+Voraussetzungen für die Anerkennung der Rechtspersönlichkeit dieser Organisationen festlegen, um ihre Tätigkeit auf europäischer Ebene zu erleichtern –
 sind wie folgt übereingekommen:
-
 Art. 1
-Dieses Übereinkommen ist auf Vereine, Stiftungen und andere private Einrichtungen (im folgenden als «NGO» bezeichnet) anzuwenden, welche die Voraussetzung
+Dieses Übereinkommen ist auf Vereine, Stiftungen und andere private Einrichtungen
+(im folgenden als «NGO» bezeichnet) anzuwenden, welche die Voraussetzung
 erfüllen,
 a.
 
@@ -42,8 +42,7 @@ dass sie einen nicht auf Gewinn gerichteten Zweck von internationalem Nutzen hab
 
 b.
 
-dass sie durch eine Rechtshandlung errichtet worden sind, die auf dem
-innerstaatlichen Recht einer Vertragspartei beruht;
+dass sie durch eine Rechtshandlung errichtet worden sind, die auf dem innerstaatlichen Recht einer Vertragspartei beruht;
 
 c.
 
@@ -51,15 +50,15 @@ dass sie eine Tätigkeit ausüben, die sich in mindestens zwei Staaten auswirkt,
 
 AS 1990 2058; BB1 1989 III 1557
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
 AS 1990 2057
+3
+SR 0.120
 
 1
 
 0.192.111
-
 d.
 
 Internationale Organisationen
@@ -77,8 +76,7 @@ diese auch auf die in einer anderen Vertragspartei errichteten NGO anwendbar.
 Art. 3
 (1) Der Beweis für den Erwerb der Rechtspersönlichkeit und der Rechtsfähigkeit
 wird durch die Vorlage der Satzung oder anderer Gründungsurkunden der NGO
-erbracht. Diesen Urkunden werden Schriftstücke beigefügt, mit denen die behördliche Genehmigung, die Eintragung in ein Register oder jede andere Form der
-Bekanntmachung in der Vertragspartei nachgewiesen wird, welche die Rechtspersönlichkeit und die Rechtsfähigkeit zuerkannt hat. In einer Vertragspartei, die kein
+erbracht. Diesen Urkunden werden Schriftstücke beigefügt, mit denen die behördliche Genehmigung, die Eintragung in ein Register oder jede andere Form der Bekanntmachung in der Vertragspartei nachgewiesen wird, welche die Rechtspersönlichkeit und die Rechtsfähigkeit zuerkannt hat. In einer Vertragspartei, die kein
 Bekanntmachungsverfahren kennt, wird die Gründungsurkunde der NGO von einer
 zuständigen Behörde ordnungsgemäss beglaubigt. Bei der Unterzeichnung oder der
 Hinterlegung der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde
@@ -130,9 +128,10 @@ Europarats nach Artikel 5 ihre Zustimmung ausgedrückt haben, durch das Überein
 Übereinkommen gebunden zu sein, tritt es am ersten Tag des Monats in Kraft, der
 auf einen Zeitabschnitt von drei Monaten nach der Unterzeichnung oder der Hinterlegung der Ratifikations-, Annahme- oder Genehmigungsurkunde folgt.
 Art. 7
-(1) Nach Inkrafttreten dieses Übereinkommens kann das Ministerkomitee des Europarats durch einen mit der in Artikel 20 Buchstabe b der Satzung des Europarats3
-vorgesehenen Mehrheit und mit einhelliger Zustimmung der Vertreter der Vertragsstaaten, die Anspruch auf einen Sitz im Komitee haben, gefassten Beschluss jeden
-Nichtmitgliedstaat des Rates einladen, dem Übereinkommen beizutreten.
+(1) Nach Inkrafttreten dieses Übereinkommens kann das Ministerkomitee des
+Europarats durch einen mit der in Artikel 20 Buchstabe b der Satzung des Europarats4 vorgesehenen Mehrheit und mit einhelliger Zustimmung der Vertreter der
+Vertragsstaaten, die Anspruch auf einen Sitz im Komitee haben, gefassten Beschluss
+jeden Nichtmitgliedstaat des Rates einladen, dem Übereinkommen beizutreten.
 (2) Für jeden beitretenden Staat tritt das Übereinkommen am ersten Tag des Monats
 in Kraft, der auf einen Zeitabschnitt von drei Monaten nach Hinterlegung der Beitrittsurkunde beim Generalsekretär des Europarats folgt.
 Art. 8
@@ -142,8 +141,7 @@ Hoheitsgebiete bezeichnen, auf die dieses Übereinkommen Anwendung findet.
 in der Erklärung bezeichnete Hoheitsgebiet erstrecken. Das Übereinkommen tritt für
 dieses Hoheitsgebiet am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt
 von drei Monaten nach Eingang der Erklärung beim Generalsekretär folgt.
-
-3
+4
 
 SR 0. 192.030
 
@@ -194,7 +192,7 @@ Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats über
 Anerkennung der Rechtspersönlichkeit internationaler
 nichtstaatlicher Organisationen – Europäisches Übereinkommen
 
-Geltungsbereich des Übereinkommens am 27. August 2003
+Geltungsbereich des Übereinkommens am 30. Januar 20075
 Vertragsstaaten
 
 Ratifikation
@@ -214,6 +212,7 @@ Vereinigtes Königreich
 Guernsey
 Insel Man
 Jersey
+Zypern
 
 4. September
 26. November
@@ -227,6 +226,7 @@ Jersey
 8. Dezember
 3. Februar
 7. Oktober
+17. März
 
 *
 
@@ -244,6 +244,7 @@ In-Kraft-Treten
 1989
 1989
 1993
+2004
 
 1. Januar
 1. März
@@ -257,6 +258,7 @@ In-Kraft-Treten
 1. Januar
 1. Januar
 1. Februar
+1. Juli
 
 1991
 2000
@@ -270,44 +272,55 @@ In-Kraft-Treten
 1991
 1991
 1994
+2004
 
 Vorbehalte und Erklärungen siehe hiernach.
 
 Vorbehalte und Erklärungen
 Frankreich
-Die Französische Republik stellt fest, dass die Anwendungsmodalitäten des Übereinkommens des Europarates vom 24. April 1986 über die Anerkennung der
-Rechtspersönlichkeit internationaler nichtstaatlicher Organisationen in jenen Ländern, die das Übereinkommen bereits ratifiziert haben, in mehreren Punkten voneinander abweichen.
+Die Französische Republik stellt fest, dass die Anwendungsmodalitäten des Übereinkommens des Europarates vom 24. April 1986 über die Anerkennung der Rechtspersönlichkeit internationaler nichtstaatlicher Organisationen in jenen Ländern, die
+das Übereinkommen bereits ratifiziert haben, in mehreren Punkten voneinander
+abweichen.
 Sie empfiehlt im Hinblick auf eine Harmonisierung, das Übereinkommen durch eine
 Zusatzvereinbarung zu ergänzen, welche den Interpretationsspielraum der Vertragsparteien in diesen Punkten präzisiert.
 Zunächst hält die Französische Republik in Erwartung der geforderten Harmonisierung fest:
 1. Folgende Organisationen erfüllen die Voraussetzungen des Übereinkommens,
-wonach sie «einen nicht auf Gewinn ausgerichteten Zweck von internationalem Nutzen haben» und «eine Tätigkeit ausüben, die sich in mindestens zwei Staaten auswirkt» (Art. 1a):
-–
+wonach sie «einen nicht auf Gewinn ausgerichteten Zweck von internationalem
+Nutzen haben» und «eine Tätigkeit ausüben, die sich in mindestens zwei Staaten
+auswirkt» (Art. 1a):
 
-NGO mit beratender Funktion beim Europarat oder bei den internationalen
-Einrichtungen der Vereinten Nationen, oder aber mit einem Beobachterstatus bei den Lenkungsausschüssen für die zwischenstaatliche Zusammenarbeit des Europarates.
+5
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 5
 
 0.192.111
 
+Internationale Organisationen
+
 –
 
-Internationale Organisationen
+NGO mit beratender Funktion beim Europarat oder bei den internationalen
+Einrichtungen der Vereinten Nationen, oder aber mit einem Beobachterstatus
+bei den Lenkungsausschüssen für die zwischenstaatliche Zusammenarbeit
+des Europarates.
+
+–
 
 Private Organisationen, die einen nicht auf Gewinn ausgerichteten Zweck
 haben, die eine Tätigkeit ausüben, die sich in mindestens zwei Staaten auswirkt und deren öffentlicher Nutzen nach innerstaatlichem Recht eines des
 Vertragsstaates, in dem sie tätig sind, aufgrund eines entsprechenden Verfahrens anerkannt wurde.
 
-Bei Organisationen, die sich nicht über diese Anerkennung ausweisen können, unterzieht Frankreich den privaten, nicht auf Gewinn ausgerichteten Charakter, den
+Bei Organisationen, die sich nicht über diese Anerkennung ausweisen können,
+unterzieht Frankreich den privaten, nicht auf Gewinn ausgerichteten Charakter, den
 internationalen Nutzen, die Auswirkung ihrer Tätigkeit in mindestens zwei Staaten
 sowie ihre Situation in Bezug auf die Kriterien nach Artikel 4 von Fall zu Fall einer
 Neubeurteilung.
 2. Artikel 2 wird dahin gehend interpretiert, dass sich die Auswirkungen insbesondere auf steuerlicher Ebene auf den Bereich der Anerkennung der Rechtspersönlichkeit und der Rechtsfähigkeit beschränken, die sich daraus nach innerstaatlichem
 französischem Recht ergibt.
-3. Das Übereinkommen gilt für das gesamte Hoheitsgebiet der Französischen
-Republik.
-4. Folgende Organisationen des französischen Rechts können im Sinne des
-Übereinkommens von einer anderen Vertragspartei anerkannt werden: Vereine, anerkannte Vereine von öffentlichem Nutzen, Vereine des lokalen Rechtes von AlsaceMoselle, anerkannte Stiftungen von öffentlichem Nutzen, Stiftungen von Unternehmen, Gewerkschaften, Religionsgemeinschaften, ergänzende Krankenversicherungen und Genossenschaften.
+3. Das Übereinkommen gilt für das gesamte Hoheitsgebiet der Französischen Republik.
+4. Folgende Organisationen des französischen Rechts können im Sinne des Übereinkommens von einer anderen Vertragspartei anerkannt werden: Vereine, anerkannte Vereine von öffentlichem Nutzen, Vereine des lokalen Rechtes von AlsaceMoselle, anerkannte Stiftungen von öffentlichem Nutzen, Stiftungen von Unternehmen, Gewerkschaften, Religionsgemeinschaften, ergänzende Krankenversicherungen und Genossenschaften.
 
 6
