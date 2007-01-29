@@ -4,15 +4,15 @@ sr: "946.231.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/43"
 title: "Ordinanza del 19 gennaio 2005 che istituisce provvedimenti nei confronti della Liberia"
 lang: "it"
-version: "2006-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20061201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20061201-it-pdf-a.pdf"
+version: "2007-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20070130/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20070130-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.16
 Ordinanza
 che istituisce provvedimenti nei confronti della Liberia
-del 19 gennaio 2005 (Stato 28 novembre 2006)
+del 19 gennaio 2005 (Stato 30 gennaio 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -1446,7 +1446,7 @@ DATE OF
 BIRTH/PLACE OF
 BIRTH
 
-Nuovo testo giusta il n. I dell’O del DFE dell’11 apr. 2006 (RU 2006 1331).
+Nuovo testo giusta il n. I dell’O del DFE del 22 gen. 2007 (RU 2007 237).
 
 Ammar M.
 Chichakli
@@ -1512,7 +1512,7 @@ decade. The UN identified
 Richard Chichakli as Viktor
 Bout’s Chief Financial Manager.
 Senior positions with several
-Bout-controlled companies.
+Bout-controlled companies. A
 
 Businessman.
 
@@ -1553,25 +1553,6 @@ DATE OF
 BIRTH/PLACE OF
 BIRTH
 
-A certified public accountant and
-certified fraud examiner with
-more than 12 years of
-experience. Richard Chichakli is
-an officer of San Air General
-Trading.
-Former Chief of Presidential
-Protocol. Chairman of
-Mohammad Group of
-Companies.
-
-811 South Central
-Expressway
-Suite 210 Richardson,
-Texas 75080, USA
-
-Liberian Diplomatic
-Passport: D/000953-98
-
 Liberian Diplomatic
 Passport: 001546
 valid 01/08/99-30/08/01
@@ -1588,14 +1569,30 @@ DOB: 26 JUL 1946
 POB: Gbarnga, Bound
 County
 
+811 South Central
+Expressway
+Suite 210 Richardson,
+Texas 75080, USA
 Liberian Diplomatic
 Passport:
 D001548-99
 
-DESIGNATION/JUSTIFICATION
-
 PASSPORT/
 IDENTIFYING INFORMATION
+
+Former Chief of Presidential
+Protocol. Chairman of
+Mohammad Group of
+Companies.
+
+certified public accountant and
+certified fraud examiner with
+more than 12 years of
+experience. Richard Chichakli is
+an officer of San Air General
+Trading.
+
+DESIGNATION/JUSTIFICATION
 
 Commercio con l’estero
 
@@ -1622,15 +1619,14 @@ DENNIS
 
 Wesseh
 
-Gerard
-
 Gabriel
+Adolphus Saye
+(General)
 
 DENNIS
 
-DESNOES
-
 DOE
+DOLO
 
 23
 
@@ -1646,6 +1642,9 @@ LAST NAME
 
 Provvedimenti nei confronti della Liberia
 
+General Peanut
+Butter
+
 General Mark-1
 
 Dennis COUCOO
@@ -1655,10 +1654,6 @@ GALLEY
 ’Coco’ DENNIS
 
 ALIAS
-
-16 JUL 1941
-in Saint George
-Fléchard, France
 
 21 DEC 1953
 
@@ -1675,10 +1670,6 @@ DATE OF
 BIRTH/PLACE OF
 BIRTH
 
-Diplomatic Passport of
-Burkina Faso: D1004883
-issued on 03/10/2002
-
 POB: Gbondoi, Bong
 County
 Nationality:
@@ -1689,8 +1680,13 @@ Liberian Official Passport:
 valid 09/10/97-08/10/99
 DOB: 15 MAR 1941
 
+Liberian Diplomatic
+Passport: D/000953-98
+
 PASSPORT/
 IDENTIFYING INFORMATION
+
+Senator, Liberian Senate.
 
 Former Consultant to Commissioner of the Bureau of Maritime
 Affairs.
@@ -1710,8 +1706,6 @@ DESIGNATION/JUSTIFICATION
 
 946.231.16
 
-Adolphus Saye
-(General)
 Montgomery
 Orhan
 
@@ -1729,7 +1723,7 @@ Kai
 
 Martin
 
-DOLO
+Myrtle
 
 DOLO
 DRAGAS
@@ -1748,6 +1742,8 @@ FARLEY
 
 GEORGE
 
+GIBSON
+
 24
 
 FIRST NAME
@@ -1759,10 +1755,9 @@ LAST NAME
 White Flower
 B-50
 
-General Peanut
-Butter
-
 ALIAS
+
+03 NOV 1952
 
 14 APR 1955
 
@@ -1804,6 +1799,9 @@ General in the Ministry of
 Commerce and Industry.
 Ambassador of Liberia to the
 Federal Republic of Nigeria.
+Ex-Senator. Advisor to former
+Liberian President Charles
+Taylor.
 
 Former Minister of Lands,
 Mines, and Energy.
@@ -1811,18 +1809,12 @@ Mines, and Energy.
 Business partner of Slobodan
 TESIC.
 
-Senator, Liberian Senate.
-
 DESIGNATION/JUSTIFICATION
 
 Commercio con l’estero
 
-Myrtle
-
 Reginald B.
 (Senior)
-
-GIBSON
 
 GOODRIDGE
 (GOODRICH)
@@ -1837,6 +1829,7 @@ Ali
 
 Zarr (Zack)
 (General)
+Gus
 
 JOVAN
 
@@ -1847,6 +1840,10 @@ KLEILAT
 
 KOFFI
 (KOFI)
+KOUWENHOVEN
+(KOUVENHOVEN)
+(KOUENHOVEN)
+(KOUENHAVEN)
 
 25
 
@@ -1871,6 +1868,8 @@ Momoh GIBBA
 
 ALIAS
 
+15 SEPT 1942
+
 10 JULY 1970
 in Beirut
 
@@ -1881,8 +1880,6 @@ in Beirut
 4 MAY 1972
 
 11 NOV 1952
-
-03 NOV 1952
 
 DATE OF
 BIRTH/PLACE OF
@@ -1899,6 +1896,10 @@ Liberia
 
 PASSPORT/
 IDENTIFYING INFORMATION
+
+Owner of Hotel Africa and
+President of the Oriental Timber
+Company.
 
 Executive of the Oriental Timber
 Company.
@@ -1917,9 +1918,6 @@ ex-President Taylor.
 
 Former LURD «General».
 
-Ex-Senator. Advisor to former
-Liberian President Charles
-Taylor.
 Former Minister for Culture,
 Information and Tourism.
 
@@ -1927,7 +1925,18 @@ DESIGNATION/JUSTIFICATION
 
 946.231.16
 
+Leonid
+Yukhimovich
+
+MININ
+
 26
+
+FIRST NAME
+
+LAST NAME
+
+946.231.16
 
 KERLER, Vladamir
 (Vladimir)
@@ -1942,6 +1951,19 @@ Vladimir
 Abramovich
 (DOB:18 OCT
 1946)
+
+BLAVSTEIN,
+BLYUVSHTEIN,
+BLYAFSHTEIN,
+BLUVSHTEIN,
+BLYUFSHTEIN
+
+ALIAS
+
+Bolivian Passport:
+65118
+
+(18 OCT 1946)
 
 (14 DEC 1947)
 
@@ -1961,58 +1983,24 @@ Forged German Passports:
 18106739D (MININ)
 Greek Passport: no details
 
-Bolivian Passport:
-65118
-
-(18 OCT 1946)
-(10 JUL NK)
+Owner of Exotic Tropical Timber
+Enterprises.
 
 Nationality: Israel
 
 14 DEC 1947 in
 Odessa, USSR
 
-Leonid Yukhimovich
+(10 JUL NK)
 
-BLAVSTEIN,
-BLYUVSHTEIN,
-BLYAFSHTEIN,
-BLUVSHTEIN,
-BLYUFSHTEIN
-
-15 SEPT 1942
+DESIGNATION/JUSTIFICATION
 
 PASSPORT/
 IDENTIFYING INFORMATION
 
-Gus
-
 DATE OF
 BIRTH/PLACE OF
 BIRTH
-
-KOUWENHOVEN
-(KOUVENHOVEN)
-(KOUENHOVEN)
-(KOUENHAVEN)
-MININ
-
-ALIAS
-
-FIRST NAME
-
-LAST NAME
-
-946.231.16
-
-Owner of Exotic Tropical Timber
-Enterprises.
-
-Owner of Hotel Africa and
-President of the Oriental Timber
-Company.
-
-DESIGNATION/JUSTIFICATION
 
 Commercio con l’estero
 
@@ -2024,7 +2012,8 @@ Samih
 Victoria
 
 10 August 1957
-Citizenship: Ukrainian
+Citizenship:
+Ukrainian
 c/o CET Aviation,
 P.O. Box 932-20C,
 Ajman, UAE
