@@ -4,8 +4,8 @@ sr: "946.231.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/77"
 title: "Verordnung vom 19. Januar 2005 über Massnahmen gegenüber Côte d'Ivoire"
 lang: "de"
-version: "2006-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20060620/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20060620-de-pdf-a.pdf"
+version: "2007-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20070130/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20070130-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.13
 
-vom 19. Januar 2005 (Stand am 20. Juni 2006)
+vom 19. Januar 2005 (Stand am 30. Januar 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -184,43 +184,21 @@ Diese Verordnung tritt am 20. Januar 2005 in Kraft.
 
 3
 
-Djué
-N’goran
-Eugène
-
-KOUADIO
-
 4
-
-Place of Birth:
-Guibéroua (Gagnoa)
 
 Gbapé Zadi
 
-PD. AE/088 DH 12
+Génie de Kpo
 
-PASSPORT/IDENTIFYING
-INFORMATION
+Général
 
-Leader of COJEP
-(«Young Patriots»)
+ALIAS
 
-DESIGNATION/JUSTIFICATION
-
-Anhang5
-
-946.231.13
-
-Date of Birth:
-Passport:
-Leader of the UPLTCI (Union
-01.01.1966 or 20.12.1969 04 LE 017521 issued on des patriotes pour la libération
-10 February 2005 and
-totale de la Côte d’Ivoire)
-Nationality:
-valid until 10 February
-Ivorian
-2008
+Address declared in travel
+document n. C2310421
+issued by Switzerland on
+15.11.2005 and valid until
+31.12.2005: Abidjan, Cocody
 
 Address known in 2001:
 Yopougon Selmer, Bloc P
@@ -229,22 +207,21 @@ Yopougon Selmer, Bloc P
 Nationality:
 Ivorian
 
+Place of Birth:
+Guibéroua (Gagnoa) or
+Niagbrahio/Guiberoua or
+Guiberoua
+
 Date of Birth:
 01.01.1972
 
 DATE OF BIRTH/PLACE
 OF BIRTH/NATIONALITY
 
-Génie de Kpo
+Fassung gemäss Ziff. I der V des EVD vom 22. Jan. 2007 (AS 2007 233).
 
-Général
-
-ALIAS
-
-Fassung gemäss Ziff. I der V des EVD vom 12. Juni 2006 (AS 2006 2367).
-
-Charles
 Goudé
+Charles
 
 BLÉ
 
@@ -254,13 +231,46 @@ FIRST NAME
 
 LAST NAME
 
-(Art. 2 Abs. 1 und 4 Abs. 1) Natürliche Personen, Unternehmen und Organisationen,
+Natürliche Personen, Unternehmen und Organisationen,
 gegen die sich die Massnahmen nach den Artikeln 2 und 4 richten
 
 Aussenhandel
 
+DESIGNATION/JUSTIFICATION
+
+P.: 98LC39292 République
+de Côte d’Ivoire
+Issued on: 24.11.2000
+Valid until: 23.11.2003
+
+PD.: AE/088 DH 12
+République
+de Côte d’Ivoire
+Issued on: 20.12.2002
+Valid until: 11.12.2005
+
+P.: 04LE66241 République Leader of COJEP
+de Côte d’Ivoire
+(«Young Patriots»)
+Issued on: 10.11.2005
+Valid until: 09.11.2008
+
+PASSPORT/IDENTIFYING
+INFORMATION
+
+Anhang5
+(Art. 2 Abs. 1 und 4 Abs. 1)
+
+946.231.13
+
+Djué
+N’goran
+Eugène
+
 Martin
 Kouakou
+
+KOUADIO
 
 FOFIE
 
@@ -280,19 +290,37 @@ Ivorian
 Date of Birth:
 01.01.1968
 
+Nationality:
+Ivorian
+
+Date of Birth:
+01.01.1966 or 20.12.1969
+
 DATE OF BIRTH/PLACE
 OF BIRTH/NATIONALITY
+
+Leader of the UPLTCI
+(Union des patriotes pour la
+libération totale de la Côte
+d’Ivoire)
+
+Chief Corporal New Force
+Commandant, Korhogo
+Sector
 
 No passport or I.D.
 in possession
 
+DESIGNATION/JUSTIFICATION
+
+Passport:
+04 LE 017521 issued on
+10 February 2005 and
+valid until 10 February
+2008
+
 PASSPORT/IDENTIFYING
 INFORMATION
-
-Chief Corporal New Force
-Commandant, Korhogo Sector
-
-DESIGNATION/JUSTIFICATION
 
 946.231.13
 
