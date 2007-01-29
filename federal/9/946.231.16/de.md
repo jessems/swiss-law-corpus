@@ -4,8 +4,8 @@ sr: "946.231.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/43"
 title: "Verordnung vom 19. Januar 2005 über Massnahmen gegenüber Liberia"
 lang: "de"
-version: "2006-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20061201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20061201-de-pdf-a.pdf"
+version: "2007-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20070130/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20070130-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.16
 
-vom 19. Januar 2005 (Stand am 28. November 2006)
+vom 19. Januar 2005 (Stand am 30. Januar 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -1453,7 +1453,7 @@ DATE OF
 BIRTH/PLACE OF
 BIRTH
 
-Fassung gemäss Ziff. I der V des EVD vom 11. April 2006 (AS 2006 1331).
+Fassung gemäss Ziff. I der V des EVD vom 22. Jan. 2007 (AS 2007 237).
 
 Ammar M.
 Chichakli
@@ -1519,7 +1519,7 @@ decade. The UN identified
 Richard Chichakli as Viktor
 Bout’s Chief Financial Manager.
 Senior positions with several
-Bout-controlled companies.
+Bout-controlled companies. A
 
 Businessman.
 
@@ -1565,7 +1565,6 @@ Passport: 001546
 valid 01/08/99-30/08/01
 DOB: 24 DEC 1944
 POB: Ganta, Nimba
-County
 
 Liberian Ordinary Passport:
 0058070
@@ -1576,31 +1575,30 @@ DOB: 26 JUL 1946
 POB: Gbarnga, Bound
 County
 
-Liberian Diplomatic
-Passport:
-D001548-99
-
-A certified public accountant and
-certified fraud examiner with
-
 811 South Central
 Expressway
 Suite 210 Richardson,
 Texas 75080, USA
+Liberian Diplomatic
+Passport:
+D001548-99
 
-more than 12 years of
-experience. Richard Chichakli is
-an officer of San Air General
-Trading.
+PASSPORT/
+IDENTIFYING INFORMATION
+
 Former Chief of Presidential
 Protocol. Chairman of
 Mohammad Group of
 Companies.
 
-DESIGNATION/JUSTIFICATION
+certified public accountant and
+certified fraud examiner with
+more than 12 years of
+experience. Richard Chichakli is
+an officer of San Air General
+Trading.
 
-PASSPORT/
-IDENTIFYING INFORMATION
+DESIGNATION/JUSTIFICATION
 
 946.231.16
 
@@ -1627,15 +1625,13 @@ DENNIS
 
 Wesseh
 
-Gerard
-
 Gabriel
+Adolphus Saye
 
 DENNIS
 
-DESNOES
-
 DOE
+DOLO
 
 23
 
@@ -1651,6 +1647,8 @@ LAST NAME
 
 Massnahmen gegenüber Liberia
 
+General Peanut
+
 General Mark-1
 
 Dennis COUCOO
@@ -1660,10 +1658,6 @@ GALLEY
 ’Coco’ DENNIS
 
 ALIAS
-
-16 JUL 1941
-in Saint George
-Fléchard, France
 
 21 DEC 1953
 
@@ -1680,10 +1674,6 @@ DATE OF
 BIRTH/PLACE OF
 BIRTH
 
-Diplomatic Passport of
-Burkina Faso: D1004883
-issued on 03/10/2002
-
 POB: Gbondoi, Bong
 County
 Nationality:
@@ -1697,8 +1687,12 @@ DOB: 15 MAR 1941
 Liberian Diplomatic
 Passport: D/000953-98
 
+County
+
 PASSPORT/
 IDENTIFYING INFORMATION
+
+Senator, Liberian Senate.
 
 Former Consultant to Commissioner of the Bureau of Maritime
 Affairs.
@@ -1718,11 +1712,6 @@ DESIGNATION/JUSTIFICATION
 
 946.231.16
 
-Adolphus Saye
-(General)
-Montgomery
-Orhan
-
 Belle
 Jenkins
 
@@ -1737,7 +1726,7 @@ Kai
 
 Martin
 
-DOLO
+Myrtle
 
 DOLO
 DRAGAS
@@ -1756,7 +1745,20 @@ FARLEY
 
 GEORGE
 
+GIBSON
+
 24
+
+Butter
+
+(General)
+Montgomery
+Orhan
+
+White Flower
+B-50
+
+ALIAS
 
 FIRST NAME
 
@@ -1764,13 +1766,7 @@ LAST NAME
 
 Aussenhandel
 
-White Flower
-B-50
-
-General Peanut
-Butter
-
-ALIAS
+03 NOV 1952
 
 14 APR 1955
 
@@ -1812,6 +1808,9 @@ General in the Ministry of
 Commerce and Industry.
 Ambassador of Liberia to the
 Federal Republic of Nigeria.
+Ex-Senator. Advisor to former
+Liberian President Charles
+Taylor.
 
 Former Minister of Lands,
 Mines, and Energy.
@@ -1819,18 +1818,12 @@ Mines, and Energy.
 Business partner of Slobodan
 TESIC.
 
-Senator, Liberian Senate.
-
 DESIGNATION/JUSTIFICATION
 
 946.231.16
 
-Myrtle
-
 Reginald B.
 (Senior)
-
-GIBSON
 
 GOODRIDGE
 (GOODRICH)
@@ -1845,6 +1838,7 @@ Ali
 
 Zarr (Zack)
 (General)
+Gus
 
 JOVAN
 
@@ -1855,6 +1849,10 @@ KLEILAT
 
 KOFFI
 (KOFI)
+KOUWENHOVEN
+(KOUVENHOVEN)
+(KOUENHOVEN)
+(KOUENHAVEN)
 
 25
 
@@ -1879,6 +1877,8 @@ Momoh GIBBA
 
 ALIAS
 
+15 SEPT 1942
+
 10 JULY 1970
 in Beirut
 
@@ -1889,8 +1889,6 @@ in Beirut
 4 MAY 1972
 
 11 NOV 1952
-
-03 NOV 1952
 
 DATE OF
 BIRTH/PLACE OF
@@ -1907,6 +1905,10 @@ Liberia
 
 PASSPORT/
 IDENTIFYING INFORMATION
+
+Owner of Hotel Africa and
+President of the Oriental Timber
+Company.
 
 Executive of the Oriental Timber
 Company.
@@ -1925,9 +1927,6 @@ ex-President Taylor.
 
 Former LURD «General».
 
-Ex-Senator. Advisor to former
-Liberian President Charles
-Taylor.
 Former Minister for Culture,
 Information and Tourism.
 
@@ -1935,7 +1934,18 @@ DESIGNATION/JUSTIFICATION
 
 946.231.16
 
+Leonid
+Yukhimovich
+
+MININ
+
 26
+
+FIRST NAME
+
+LAST NAME
+
+Aussenhandel
 
 KERLER, Vladamir (Vladimir)
 Abramovich
@@ -1949,6 +1959,19 @@ Vladimir
 Abramovich
 (DOB:18 OCT
 1946)
+
+BLAVSTEIN,
+BLYUVSHTEIN,
+BLYAFSHTEIN,
+BLUVSHTEIN,
+BLYUFSHTEIN
+
+ALIAS
+
+Bolivian Passport:
+65118
+
+(18 OCT 1946)
 
 (14 DEC 1947)
 
@@ -1968,58 +1991,24 @@ Forged German Passports:
 18106739D (MININ)
 Greek Passport: no details
 
-Bolivian Passport:
-65118
-
-(18 OCT 1946)
-(10 JUL NK)
+Owner of Exotic Tropical
+Timber Enterprises.
 
 Nationality: Israel
 
 14 DEC 1947 in
 Odessa, USSR
 
-Leonid Yukhimovich
+(10 JUL NK)
 
-BLAVSTEIN,
-BLYUVSHTEIN,
-BLYAFSHTEIN,
-BLUVSHTEIN,
-BLYUFSHTEIN
-
-15 SEPT 1942
+DESIGNATION/JUSTIFICATION
 
 PASSPORT/
 IDENTIFYING INFORMATION
 
-Gus
-
 DATE OF
 BIRTH/PLACE OF
 BIRTH
-
-KOUWENHOVEN
-(KOUVENHOVEN)
-(KOUENHOVEN)
-(KOUENHAVEN)
-MININ
-
-ALIAS
-
-FIRST NAME
-
-LAST NAME
-
-Aussenhandel
-
-Owner of Exotic Tropical
-Timber Enterprises.
-
-Owner of Hotel Africa and
-President of the Oriental Timber
-Company.
-
-DESIGNATION/JUSTIFICATION
 
 946.231.16
 
@@ -2031,7 +2020,8 @@ Samih
 Victoria
 
 10 August 1957
-Citizenship: Ukrainian
+Citizenship:
+Ukrainian
 c/o CET Aviation,
 P.O. Box 932-20C,
 Ajman, UAE
@@ -2162,11 +2152,6 @@ DATE OF
 BIRTH/PLACE OF
 BIRTH
 
-2nd Liberian Diplomatic
-Passport: 002414
-valid 20/06/01-19/06/03
-Name: Ameri AL JAWAD
-
 Liberian Diplomatic
 Passport: 000275
 valid 11/01/98-10/01/00
@@ -2213,13 +2198,9 @@ Emmanuel (II)
 
 Edwin M., Jr.
 
-Agnes Reeves
-
 SHAW
 
 SNOWE
-
-TAYLOR
 
 29
 
@@ -2229,11 +2210,7 @@ LAST NAME
 
 Massnahmen gegenüber Liberia
 
-REEVESTAYLOR
-
 ALIAS
-
-27 SEP 1965
 
 26 JUL 1946
 (26 JUL 1956)
@@ -2241,8 +2218,6 @@ ALIAS
 DATE OF
 BIRTH/PLACE OF
 BIRTH
-
-Nationality: Liberia
 
 Nationality: Liberia
 OR/0056672-01
@@ -2253,8 +2228,13 @@ Passport: D/001217
 Ivorian Passport: no details
 available
 
+2nd Liberian Diplomatic
+Passport: 002414
+valid 20/06/01-19/06/03
+Name: Ameri AL JAWAD
 DOB: 18 OCT 1963
-POB: Ganta, Nimba County
+POB: Ganta, Nimba
+County
 
 PASSPORT/
 IDENTIFYING INFORMATION
@@ -2262,17 +2242,12 @@ IDENTIFYING INFORMATION
 Director of Lonestar airways.
 Associated with Lone Star
 Communications Cooperation
-Former economic adviser to exPresident Taylor.
+Former economic adviser to
+ex-President Taylor.
 Representative, Liberian House
 of Representatives. Managing
 Director of the Liberian Petroleum and Refining Corporation
 (LPRC).
-Former Liberian Permanent
-Representative to the International Maritime Organization.
-Former Senior Member of the
-Liberian Government. Ex-wife
-of former Liberian President
-Charles Taylor.
 
 DESIGNATION/JUSTIFICATION
 
@@ -2299,17 +2274,61 @@ TAYLOR
 
 30
 
-(Joachim)
+TESIC
+(TEZIC)
 
-(TOUAH)
+TAYLOR
+
+Slobodan
+
+Agnes Reeves
+
+TAYLOR
+
+TAYLOR
+
+FIRST NAME
+
+LAST NAME
+
+Aussenhandel
+
+Chuckie
+
+REEVESTAYLOR
+
+ALIAS
+
+17 DEC 1960
+(17 DEC 1962)
+
+17 JAN 1963
+
+01 SEP 1947
+(28 JAN 1948)
+
+27 SEP 1965
+
+DATE OF
+BIRTH/PLACE OF
+BIRTH
 
 Liberian Diplomatic
-Passport: #D00353
+Passport: D/002216
 
-Former deputy of Benjamin
-Yeaten.
-Former Assistent Director of
-Special Security Service.
+D/003835-04
+valid 04/6/04-03/6/06
+
+Nationality:
+Liberia
+
+Nationality: Liberia
+
+PASSPORT/
+IDENTIFYING INFORMATION
+
+Serbian national, director of the
+society «TEMEX», Belgrade.
 
 Ex-wife of former Liberian
 President Charles Taylor.
@@ -2324,67 +2343,30 @@ Charles Taylor.
 
 Former President of Liberia.
 
+Former Liberian Permanent
+Representative to the International Maritime Organization.
+Former Senior Member of the
+Liberian Government. Ex-wife
+of former Liberian President
+Charles Taylor.
 Adviser and son of former
 Liberian President Charles
 Taylor.
 
 DESIGNATION/JUSTIFICATION
 
-Joseph
-
-Liberian Diplomatic
-Passport: D/002216
-
-D/003835-04
-valid 04/6/04-03/6/06
-
-Nationality:
-Liberia
-
-PASSPORT/
-IDENTIFYING INFORMATION
-
-Serbian national, director of the
-society «TEMEX», Belgrade.
-
-17 DEC 1960
-(17 DEC 1962)
-
-17 JAN 1963
-
-01 SEP 1947
-(28 JAN 1948)
-
-DATE OF
-BIRTH/PLACE OF
-BIRTH
-
-Slobodan
-
-Chuckie
-
-ALIAS
-
 946.231.16
 
-TESIC
-(TEZIC)
-TUAH
+Joseph
 
-TAYLOR
-
-TAYLOR
-
-FIRST NAME
-
-LAST NAME
-
-Aussenhandel
-
+(Joachim)
 Benoni
 
 Benjamin D.
 
+TUAH
+
+(TOUAH)
 UREY
 
 YEATEN
@@ -2424,6 +2406,9 @@ DOB: 29 FEB 1969
 POB: Tiaplay, Nimba
 County
 
+Liberian Diplomatic
+Passport: #D00353
+
 PASSPORT/
 IDENTIFYING INFORMATION
 
@@ -2434,6 +2419,11 @@ Services.
 Ex-Commissioner of Maritime
 Affairs of Liberia. He was the
 direct superior of Mr. Ruprah.
+
+Former deputy of Benjamin
+Yeaten.
+Former Assistent Director of
+Special Security Service.
 
 DESIGNATION/JUSTIFICATION
 

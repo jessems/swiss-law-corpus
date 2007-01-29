@@ -4,8 +4,8 @@ sr: "946.231.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/43"
 title: "Ordonnance du 19 janvier 2005 instituant des mesures à l'encontre du Libéria"
 lang: "fr"
-version: "2006-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20061201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20061201-fr-pdf-a.pdf"
+version: "2007-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20070130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20070130-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Libéria
 
 946.231.16
 
-du 19 janvier 2005 (Etat le 28 novembre 2006)
+du 19 janvier 2005 (Etat le 30 janvier 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -1474,7 +1474,7 @@ DATE OF
 BIRTH/PLACE OF
 BIRTH
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 11 avril 2006 (RO 2006 1331).
+Nouvelle teneur selon le ch. I de l’O du DFE du 22 janv. 2007 (RO 2007 237).
 
 Ammar M.
 Chichakli
@@ -1598,9 +1598,6 @@ Suite 210 Richardson,
 Texas 75080, USA
 
 Liberian Diplomatic
-Passport: D/000953-98
-
-Liberian Diplomatic
 Passport: 001546
 valid 01/08/99-30/08/01
 DOB: 24 DEC 1944
@@ -1650,15 +1647,14 @@ DENNIS
 
 Wesseh
 
-Gerard
-
 Gabriel
+Adolphus Saye
+(General)
 
 DENNIS
 
-DESNOES
-
 DOE
+DOLO
 
 23
 
@@ -1674,6 +1670,9 @@ LAST NAME
 
 Mesures à l'encontre du Libéria
 
+General Peanut
+Butter
+
 General Mark-1
 
 Dennis COUCOO
@@ -1683,10 +1682,6 @@ GALLEY
 ’Coco’ DENNIS
 
 ALIAS
-
-16 JUL 1941
-in Saint George
-Fléchard, France
 
 21 DEC 1953
 
@@ -1703,10 +1698,6 @@ DATE OF
 BIRTH/PLACE OF
 BIRTH
 
-Diplomatic Passport of
-Burkina Faso: D1004883
-issued on 03/10/2002
-
 POB: Gbondoi, Bong
 County
 Nationality:
@@ -1717,8 +1708,13 @@ Liberian Official Passport:
 valid 09/10/97-08/10/99
 DOB: 15 MAR 1941
 
+Liberian Diplomatic
+Passport: D/000953-98
+
 PASSPORT/
 IDENTIFYING INFORMATION
+
+Senator, Liberian Senate.
 
 Former Consultant to Commissioner of the Bureau of Maritime
 Affairs.
@@ -1738,8 +1734,6 @@ DESIGNATION/JUSTIFICATION
 
 946.231.16
 
-Adolphus Saye
-(General)
 Montgomery
 Orhan
 
@@ -1757,7 +1751,7 @@ Kai
 
 Martin
 
-DOLO
+Myrtle
 
 DOLO
 DRAGAS
@@ -1776,6 +1770,8 @@ FARLEY
 
 GEORGE
 
+GIBSON
+
 24
 
 FIRST NAME
@@ -1787,10 +1783,9 @@ Commerce extérieur
 White Flower
 B-50
 
-General Peanut
-Butter
-
 ALIAS
+
+03 NOV 1952
 
 14 APR 1955
 
@@ -1832,6 +1827,9 @@ General in the Ministry of
 Commerce and Industry.
 Ambassador of Liberia to the
 Federal Republic of Nigeria.
+Ex-Senator. Advisor to former
+Liberian President Charles
+Taylor.
 
 Former Minister of Lands,
 Mines, and Energy.
@@ -1839,18 +1837,12 @@ Mines, and Energy.
 Business partner of Slobodan
 TESIC.
 
-Senator, Liberian Senate.
-
 DESIGNATION/JUSTIFICATION
 
 946.231.16
 
-Myrtle
-
 Reginald B.
 (Senior)
-
-GIBSON
 
 GOODRIDGE
 (GOODRICH)
@@ -1865,6 +1857,7 @@ Ali
 
 Zarr (Zack)
 (General)
+Gus
 
 JOVAN
 
@@ -1875,6 +1868,10 @@ KLEILAT
 
 KOFFI
 (KOFI)
+KOUWENHOVEN
+(KOUVENHOVEN)
+(KOUENHOVEN)
+(KOUENHAVEN)
 
 25
 
@@ -1899,6 +1896,8 @@ Momoh GIBBA
 
 ALIAS
 
+15 SEPT 1942
+
 10 JULY 1970
 in Beirut
 
@@ -1909,8 +1908,6 @@ in Beirut
 4 MAY 1972
 
 11 NOV 1952
-
-03 NOV 1952
 
 DATE OF
 BIRTH/PLACE OF
@@ -1927,6 +1924,10 @@ Liberia
 
 PASSPORT/
 IDENTIFYING INFORMATION
+
+Owner of Hotel Africa and
+President of the Oriental Timber
+Company.
 
 Executive of the Oriental Timber
 Company.
@@ -1945,9 +1946,6 @@ ex-President Taylor.
 
 Former LURD «General».
 
-Ex-Senator. Advisor to former
-Liberian President Charles
-Taylor.
 Former Minister for Culture,
 Information and Tourism.
 
@@ -1955,7 +1953,18 @@ DESIGNATION/JUSTIFICATION
 
 946.231.16
 
+Leonid
+Yukhimovich
+
+MININ
+
 26
+
+FIRST NAME
+
+LAST NAME
+
+Commerce extérieur
 
 KERLER, Vladamir (Vladimir)
 Abramovich
@@ -1969,6 +1978,19 @@ Vladimir
 Abramovich
 (DOB:18 OCT
 1946)
+
+BLAVSTEIN,
+BLYUVSHTEIN,
+BLYAFSHTEIN,
+BLUVSHTEIN,
+BLYUFSHTEIN
+
+ALIAS
+
+Bolivian Passport:
+65118
+
+(18 OCT 1946)
 
 (14 DEC 1947)
 
@@ -1988,58 +2010,24 @@ Forged German Passports:
 18106739D (MININ)
 Greek Passport: no details
 
-Bolivian Passport:
-65118
-
-(18 OCT 1946)
-(10 JUL NK)
+Owner of Exotic Tropical
+Timber Enterprises.
 
 Nationality: Israel
 
 14 DEC 1947 in
 Odessa, USSR
 
-Leonid Yukhimovich
+(10 JUL NK)
 
-BLAVSTEIN,
-BLYUVSHTEIN,
-BLYAFSHTEIN,
-BLUVSHTEIN,
-BLYUFSHTEIN
-
-15 SEPT 1942
+DESIGNATION/JUSTIFICATION
 
 PASSPORT/
 IDENTIFYING INFORMATION
 
-Gus
-
 DATE OF
 BIRTH/PLACE OF
 BIRTH
-
-KOUWENHOVEN
-(KOUVENHOVEN)
-(KOUENHOVEN)
-(KOUENHAVEN)
-MININ
-
-ALIAS
-
-FIRST NAME
-
-LAST NAME
-
-Commerce extérieur
-
-Owner of Exotic Tropical
-Timber Enterprises.
-
-Owner of Hotel Africa and
-President of the Oriental Timber
-Company.
-
-DESIGNATION/JUSTIFICATION
 
 946.231.16
 
@@ -2051,8 +2039,7 @@ Samih
 Victoria
 
 10 August 1957
-Citizenship:
-Ukrainian
+Citizenship: Ukrainian
 c/o CET Aviation,
 P.O. Box 932-20C,
 Ajman, UAE
@@ -2229,13 +2216,9 @@ Emmanuel (II)
 
 Edwin M., Jr.
 
-Agnes Reeves
-
 SHAW
 
 SNOWE
-
-TAYLOR
 
 29
 
@@ -2245,11 +2228,7 @@ LAST NAME
 
 Mesures à l'encontre du Libéria
 
-REEVESTAYLOR
-
 ALIAS
-
-27 SEP 1965
 
 26 JUL 1946
 (26 JUL 1956)
@@ -2257,8 +2236,6 @@ ALIAS
 DATE OF
 BIRTH/PLACE OF
 BIRTH
-
-Nationality: Liberia
 
 Nationality: Liberia
 OR/0056672-01
@@ -2274,8 +2251,7 @@ Passport: 002414
 valid 20/06/01-19/06/03
 Name: Ameri AL JAWAD
 DOB: 18 OCT 1963
-POB: Ganta, Nimba
-County
+POB: Ganta, Nimba County
 
 PASSPORT/
 IDENTIFYING INFORMATION
@@ -2283,16 +2259,12 @@ IDENTIFYING INFORMATION
 Director of Lonestar airways.
 Associated with Lone Star
 Communications Cooperation
-Former economic adviser to exPresident Taylor.
+Former economic adviser to
+ex-President Taylor.
 Representative, Liberian House
 of Representatives. Managing
 Director of the Liberian Petroleum and Refining Corporation
 (LPRC).
-Former Liberian Permanent
-Representative to the International Maritime Organization.
-Former Senior Member of the
-Liberian Government. Ex-wife
-of former Liberian President
 
 DESIGNATION/JUSTIFICATION
 
@@ -2319,17 +2291,61 @@ TAYLOR
 
 30
 
-(Joachim)
+TESIC
+(TEZIC)
 
-(TOUAH)
+TAYLOR
+
+Slobodan
+
+Agnes Reeves
+
+TAYLOR
+
+TAYLOR
+
+FIRST NAME
+
+LAST NAME
+
+Commerce extérieur
+
+Chuckie
+
+REEVESTAYLOR
+
+ALIAS
+
+17 DEC 1960
+(17 DEC 1962)
+
+17 JAN 1963
+
+01 SEP 1947
+(28 JAN 1948)
+
+27 SEP 1965
+
+DATE OF
+BIRTH/PLACE OF
+BIRTH
 
 Liberian Diplomatic
-Passport: #D00353
+Passport: D/002216
 
-Former deputy of Benjamin
-Yeaten.
-Former Assistent Director of
-Special Security Service.
+D/003835-04
+valid 04/6/04-03/6/06
+
+Nationality:
+Liberia
+
+Nationality: Liberia
+
+PASSPORT/
+IDENTIFYING INFORMATION
+
+Serbian national, director of the
+society «TEMEX», Belgrade.
 
 Ex-wife of former Liberian
 President Charles Taylor.
@@ -2344,6 +2360,11 @@ Charles Taylor.
 
 Former President of Liberia.
 
+Former Liberian Permanent
+Representative to the International Maritime Organization.
+Former Senior Member of the
+Liberian Government. Ex-wife
+of former Liberian President
 Charles Taylor.
 Adviser and son of former
 Liberian President Charles
@@ -2351,61 +2372,18 @@ Taylor.
 
 DESIGNATION/JUSTIFICATION
 
-Joseph
-
-Liberian Diplomatic
-Passport: D/002216
-
-D/003835-04
-valid 04/6/04-03/6/06
-
-Nationality:
-Liberia
-
-PASSPORT/
-IDENTIFYING INFORMATION
-
-Serbian national, director of the
-society «TEMEX», Belgrade.
-
-17 DEC 1960
-(17 DEC 1962)
-
-17 JAN 1963
-
-01 SEP 1947
-(28 JAN 1948)
-
-DATE OF
-BIRTH/PLACE OF
-BIRTH
-
-Slobodan
-
-Chuckie
-
-ALIAS
-
 946.231.16
 
-TESIC
-(TEZIC)
-TUAH
+Joseph
 
-TAYLOR
-
-TAYLOR
-
-FIRST NAME
-
-LAST NAME
-
-Commerce extérieur
-
+(Joachim)
 Benoni
 
 Benjamin D.
 
+TUAH
+
+(TOUAH)
 UREY
 
 YEATEN
@@ -2445,6 +2423,9 @@ DOB: 29 FEB 1969
 POB: Tiaplay, Nimba
 County
 
+Liberian Diplomatic
+Passport: #D00353
+
 PASSPORT/
 IDENTIFYING INFORMATION
 
@@ -2456,12 +2437,17 @@ Ex-Commissioner of Maritime
 Affairs of Liberia. He was the
 direct superior of Mr. Ruprah.
 
+Former deputy of Benjamin
+Yeaten.
+Former Assistent Director of
+Special Security Service.
+
 DESIGNATION/JUSTIFICATION
+
+946.231.16
 
 946.231.16
 
 32
 
 Commerce extérieur
-
-946.231.16
