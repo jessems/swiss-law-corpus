@@ -4,8 +4,8 @@ sr: "0.192.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/2058_2058_2058"
 title: "Convenzione europea del 24 aprile 1986 sul riconoscimento della personalità giuridica delle organizzazioni internazionali non governative"
 lang: "it"
-version: "2003-08-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/2058_2058_2058/20030827/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-2058_2058_2058-20030827-it-pdf-a.pdf"
+version: "2007-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/2058_2058_2058/20070130/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-2058_2058_2058-20070130-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 20 giugno 19902
 Istrumento di ratificazione depositato dalla Svizzera il 24 settembre 1990
 Entrata in vigore per la Svizzera il 1° gennaio 1991
 
-(Stato 9 settembre 2003)
+(Stato 30 gennaio 2007)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa firmatari della presente Convenzione,
@@ -29,13 +29,12 @@ fra i suoi membri, in particolare per salvaguardare e promuovere gli ideali e i 
 riconoscendo che le organizzazioni internazionali non governative svolgono
 un’attività utile alla comunità internazionale, in particolare nel settore scientifico,
 culturale, caritativo, filantropico, della salute e dell’educazione e contribuiscono
-all’attuazione degli scopi e dei principi dello Statuto delle Nazioni Unite e dello
+all’attuazione degli scopi e dei principi dello Statuto delle Nazioni Unite3 e dello
 Statuto dei Consiglio d’Europa,
 desiderosi dì stabilire nelle loro reciproche relazioni norme che stabiliscano le
 condizioni del riconoscimento della personalità giuridica di queste organizzazioni
 per agevolare il loro funzionamento a livello europeo,
 hanno convenuto quanto segue:
-
 Art. 1
 La presente Convenzione si applica alle associazioni, fondazioni e altre istituzioni
 private (qui di seguito ONG) che adempiono le seguenti condizioni:
@@ -62,6 +61,8 @@ Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. fr
 presente Raccolta.
 2
 RU 1990 2057
+3
+RS 0.120
 
 1
 
@@ -117,8 +118,7 @@ oppure
 
 b.
 
-la firma con riserva di ratificazione, di accettazione o di approvazione,
-seguita dalla ratificazione, dall’accettazione o dall’approvazione.
+la firma con riserva di ratificazione, di accettazione o di approvazione, seguita dalla ratificazione, dall’accettazione o dall’approvazione.
 
 Personalità giuridica delle organizzazioni internazionali
 non governative – Conv. europea
@@ -133,20 +133,17 @@ spirare di un periodo di tre mesi dalla data alla quale tre Stati membri del Con
 d’Europa avranno espresso il consenso ad esservi vincolati conformemente alle
 disposizioni dell’articolo 5.
 (2) Per ogni Stato membro che esprima successivamente il suo consenso ad esservi
-vincolato, la Convenzione entra in vigore il primo giorno del mese che segue lo spirare di un periodo di tre mesi dalla data della firma o del deposito dello strumento di
-ratificazione, di accettazione o di approvazione.
+vincolato, la Convenzione entra in vigore il primo giorno del mese che segue lo
+spirare di un periodo di tre mesi dalla data della firma o del deposito dello strumento
+di ratificazione, di accettazione o di approvazione.
 Art. 7
 (1) Dopo l’entrata in vigore della presente Convenzione il Comitato dei ministri del
-Consiglio d’Europa può invitare qualsiasi Stato non membro del Consiglio ad
-aderirvi mediante decisione presa alla maggioranza stabilita dall’articolo 20d dello
-Statuto del Consiglio d’Europa3 e all’unanimità dei rappresentanti degli Stati
-contraenti che hanno il diritto di far parte del Comitato.
-(2) Per ogni Stato aderente la Convenzione entra in vigore il primo giorno che
-segue lo spirare di un periodo di tre mesi dalla data del deposito dello strumento di
-adesione presso il Segretario generale del Consiglio d’Europa.
+Consiglio d’Europa può invitare qualsiasi Stato non membro del Consiglio ad aderirvi mediante decisione presa alla maggioranza stabilita dall’articolo 20 d dello
+Statuto del Consiglio d’Europa4 e all’unanimità dei rappresentanti degli Stati contraenti che hanno il diritto di far parte del Comitato.
+(2) Per ogni Stato aderente la Convenzione entra in vigore il primo giorno che segue
+lo spirare di un periodo di tre mesi dalla data del deposito dello strumento di adesione presso il Segretario generale del Consiglio d’Europa.
 Art. 8
-(1) Al momento della firma o del deposito dello strumento di ratificazione, dì
-accettazione, di approvazione o di adesione ogni Stato può designare il territorio o i
+(1) Al momento della firma o del deposito dello strumento di ratificazione, dì accettazione, di approvazione o di adesione ogni Stato può designare il territorio o i
 territori ai quali si applicherà la presente Convenzione.
 (2) Per il tramite di una dichiarazione indirizzata al Segretario generale del Consiglio d’Europa, ogni Stato può, in qualsiasi momento successivo, estendere l’applicazione della presente Convenzione a qualunque altro territorio designato in detta
 dichiarazione. La Convenzione entra in vigore per questo territorio il primo giorno
@@ -157,7 +154,7 @@ notificazione al Segretario generale. Il ritiro è effettivo il primo giorno del
 segue lo spirare di un periodo di tre mesi dalla data di ricezione della notificazione
 da parte dei Segretario generale.
 
-3
+4
 
 RS 0.192.030
 
@@ -211,20 +208,21 @@ ogni Stato invitato ad aderire alla presente Convenzione.
 Personalità giuridica delle organizzazioni internazionali
 non governative – Conv. europea
 
-Campo di applicazione dell’accordo il 27 agosto 2003
+Campo d'applicazione il 30 gennaio 20075
 Stati partecipanti
 
 Ratifica
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
 Austria
 Belgio
+Cipro
 Francia*
 Grecia
 Macedonia
 Portogallo
-Regno Unito*
+Regno Unito
 Guernesey
 Isola di Man
 Jersey
@@ -233,6 +231,7 @@ Svizzera
 
 27 aprile
 4 settembre
+17 marzo
 26 novembre
 30 giugno
 13 luglio
@@ -250,6 +249,7 @@ Entrata in vigore
 
 1992
 1990
+2004
 1999
 1989
 2000
@@ -262,32 +262,23 @@ Entrata in vigore
 1990
 
 1° agosto
-1° gennaio
+1992
+1° gennaio 1991
+1° luglio
+2004
 1° marzo
-1° gennaio
-1° novembre
-1° febbraio
-1° gennaio
-1° gennaio
-1° gennaio
-1° febbraio
-1° gennaio
-1° gennaio
-
-1992
-1991
 2000
-1991
-2000
-1992
-1991
-1991
-1991
-1994
-1994
-1991
+1° gennaio 1991
+1° novembre 2000
+1° febbraio 1992
+1° gennaio 1991
+1° gennaio 1991
+1° gennaio 1991
+1° febbraio 1994
+1° gennaio 1994
+1° gennaio 1991
 
-Riserve e dichiarazioni vedi qui appresso
+Riserve e dichiarazioni, vedi qui appresso.
 
 Riserva e dichiarazione
 Francia
@@ -302,25 +293,29 @@ francese sottolinea:
 un’«attività effettiva in almeno due Stati» (art. 1a):
 –
 
+5
+
 le ONG con statuto consultivo presso il Consiglio d’Europa o presso le istituzioni internazionali appartenenti al sistema delle Nazioni Unite o le ONG
 con statuto d’osservatore presso i Comitati Direttori della cooperazione
 intergovernativa del Consiglio d’Europa.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
+5
+
+0.192.111
 –
+
+Organizzazioni internazionali
 
 le organizzazioni private a scopo non lucrativo che esercitano un’attività in
 almeno due Stati e la cui pubblica utilità è stata riconosciuta in base al diritto
 interno di uno degli Stati aderenti all’accordo in cui esercitano la loro attività.
 
-5
-
-0.192.111
-
-Organizzazioni internazionali
-
 Per quanto riguarda le istituzioni che non possono avvalersi di tale riconoscimento,
 la Francia valuterà, caso per caso, il carattere privato non lucrativo delle stesse, la
-loro utilità internazionale, la loro attività effettiva in almeno due Stati e la loro situazione alla luce dei criteri contemplati nell’articolo 4.
+loro utilità internazionale, la loro attività effettiva in almeno due Stati e la loro
+situazione alla luce dei criteri contemplati nell’articolo 4.
 2. L’articolo 2 della Convenzione non avrà alcuna conseguenza, segnatamente a
 livello fiscale, fatte salve quelle relative al riconoscimento della personalità e della
 capacità giuridiche previste dalla legislazione francese
