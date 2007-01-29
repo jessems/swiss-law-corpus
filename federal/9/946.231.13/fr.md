@@ -4,15 +4,15 @@ sr: "946.231.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/77"
 title: "Ordonnance du 19 janvier 2005 instituant des mesures à l'encontre de la Côte d'Ivoire"
 lang: "fr"
-version: "2006-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20060620/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20060620-fr-pdf-a.pdf"
+version: "2007-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20070130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20070130-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.13
 Ordonnance
 instituant des mesures à l’encontre de la Côte d’Ivoire
-du 19 janvier 2005 (Etat le 20 juin 2006)
+du 19 janvier 2005 (Etat le 30 janvier 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -191,42 +191,21 @@ La présente ordonnance entre en vigueur le 20 janvier 2005.
 
 3
 
-Djué
-N’goran
-Eugène
-
-KOUADIO
-
 4
-
-Place of Birth:
-Guibéroua (Gagnoa)
 
 Gbapé Zadi
 
-DESIGNATION/JUSTIFICATION
+Génie de Kpo
 
-Leader of COJEP
-(«Young Patriots»)
+Général
 
-PASSPORT/IDENTIFYING
-INFORMATION
+ALIAS
 
-PD. AE/088 DH 12
-
-Leader of the UPLTCI (Union
-Passport:
-Date of Birth:
-01.01.1966 or 20.12.1969 04 LE 017521 issued on des patriotes pour la libération
-totale de la Côte d’Ivoire)
-10 February 2005 and
-Nationality:
-valid
-until
-10
-February
-Ivorian
-2008
+Address declared in travel
+document n. C2310421
+issued by Switzerland on
+15.11.2005 and valid until
+31.12.2005: Abidjan, Cocody
 
 Address known in 2001:
 Yopougon Selmer, Bloc P
@@ -235,22 +214,21 @@ Yopougon Selmer, Bloc P
 Nationality:
 Ivorian
 
+Place of Birth:
+Guibéroua (Gagnoa) or
+Niagbrahio/Guiberoua or
+Guiberoua
+
 Date of Birth:
 01.01.1972
 
 DATE OF BIRTH/PLACE
 OF BIRTH/NATIONALITY
 
-Génie de Kpo
+Nouvelle teneur selon le ch. I de l’O du DFE du 22 janv. 2007 (RO 2007 233).
 
-Général
-
-ALIAS
-
-Nouvelle teneur selon le ch. I de l’O du DFE du 12 juin 2006 (RO 2006 2367).
-
-Charles
 Goudé
+Charles
 
 BLÉ
 
@@ -264,12 +242,43 @@ LAST NAME
 Annexe5
 (art. 2, al. 1, et 4, al. 1)
 
+Leader of COJEP
+(«Young Patriots»)
+
+P.: 04LE66241
+République
+de Côte d’Ivoire
+Issued on: 10.11.2005
+Valid until: 09.11.2008
+
+P.: 98LC39292 République
+de Côte d’Ivoire
+Issued on: 24.11.2000
+Valid until: 23.11.2003
+
+PD.: AE/088 DH 12
+République
+de Côte d’Ivoire
+Issued on: 20.12.2002
+Valid until: 11.12.2005
+
+DESIGNATION/JUSTIFICATION
+
+PASSPORT/IDENTIFYING
+INFORMATION
+
 Personnes physiques, entreprises et entités soumises aux mesures de coercition prévues aux art. 2 et 4
 
 Commerce extérieur
 
+Djué
+N’goran
+Eugène
+
 Martin
 Kouakou
+
+KOUADIO
 
 FOFIE
 
@@ -289,19 +298,37 @@ Ivorian
 Date of Birth:
 01.01.1968
 
+Nationality:
+Ivorian
+
+Date of Birth:
+01.01.1966 or 20.12.1969
+
 DATE OF BIRTH/PLACE
 OF BIRTH/NATIONALITY
+
+Leader of the UPLTCI
+(Union des patriotes pour la
+libération totale de la Côte
+d’Ivoire)
+
+Chief Corporal New Force
+Commandant, Korhogo
+Sector
 
 No passport or I.D.
 in possession
 
+DESIGNATION/JUSTIFICATION
+
+Passport:
+04 LE 017521 issued on
+10 February 2005 and
+valid until 10 February
+2008
+
 PASSPORT/IDENTIFYING
 INFORMATION
-
-Chief Corporal New Force
-Commandant, Korhogo Sector
-
-DESIGNATION/JUSTIFICATION
 
 946.231.13
 
