@@ -4,8 +4,8 @@ sr: "916.443.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/192"
 title: "Verordnung des BVET (1/06) vom 16. März 2006 über vorübergehende Massnahmen an der Grenze zur Bekämpfung der Klassischen Geflügelpest"
 lang: "de"
-version: "2006-09-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/192/20060926/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-192-20060926-de-pdf-a.pdf"
+version: "2007-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/192/20070130/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-192-20070130-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des BVET (1/06)
 über vorübergehende Massnahmen an der Grenze
 zur Bekämpfung der Klassischen Geflügelpest
-vom 16. März 2006 (Stand am 19. September 2006)
+vom 16. März 2006 (Stand am 6. Februar 2007)
 
 Das Bundesamt für Veterinärwesen,
 gestützt auf Artikel 24 Absatz 2 des Tierseuchengesetzes vom 1. Juli 19661
@@ -79,11 +79,10 @@ c.
 
 Guano.
 
-3 Aus Bulgarien sowie aus den Gebieten Kroatiens, in denen die zuständigen Behör-
+3 Aus den Gebieten Kroatiens, in denen die zuständigen Behörden eine zur Ent-
 
-den eine zur Entscheidung 2006/115/EG5 der Europäischen Kommission äquivalente
-Schutzmassnahme verfügt haben, ist zusätzlich die Ein- und Durchfuhr folgender
-Tiere und Tierprodukte verboten:6
+scheidung 2006/115/EG5 der Europäischen Kommission äquivalente Schutzmassnahme verfügt haben, ist zusätzlich die Ein- und Durchfuhr folgender Tiere und
+Tierprodukte verboten:6
 a.
 
 Nutzgeflügel;
@@ -132,8 +131,7 @@ Diese Verordnung tritt am 4. April 2006 in Kraft.
 2
 
 ABl. L 48 vom 18.2.2006, S. 28
-Fassung gemäss Ziff. I der V des BVET vom 22. Aug. 2006, in Kraft seit 26. Sept. 2006
-(AS 2006 3725).
+Fassung gemäss Ziff. I der V des BVET vom 18. Jan. 2007 (AS 2007 299).
 [AS 2005 4931, 2006 745]
 
 Vorübergehende Massnahmen an der Grenze zur Bekämpfung
@@ -214,8 +212,8 @@ Malaysia
 
 4
 
-Bereinigt gemäss Ziff. II der V des BVET vom 22. Aug. 2006, in Kraft seit 26. Sept. 2006
-(AS 2006 3725).
+Bereinigt gemäss Ziff. II der V des BVET vom 22. Aug. 2006 (AS 2006 3725) und vom
+18. Jan. 2007 (AS 2007 299).
 
 Vorübergehende Massnahmen an der Grenze zur Bekämpfung
 der Klassischen Geflügelpest
@@ -231,7 +229,6 @@ Nigeria
 Der nördliche Inselteil von Zypern, in welchem die Regierung der Republik Zypern
 keine effektive Kontrolle ausübt
 Pakistan
-Rumänien
 Russland
 Senegal
 Sierra Leone
