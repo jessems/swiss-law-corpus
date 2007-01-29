@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10"
 title: "Loi sur l'instruction publique"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/174431/fr"
+version: "2007-01-30"
+source: "https://www.lexfind.ch/tolv/174432/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31331"
 format: "pdf"
 ---
@@ -189,8 +189,11 @@ Art. 12 Instruction conforme (43)
 Les parents, les tuteurs et les tiers chez qui demeurent les enfants ainsi que les patrons d'apprentis sont tenus, sur demande de l'autorité compétente, de justifier que lesdits enfants
 reçoivent l'instruction fixée par la loi.
 Art. 13 Contraventions
-1 Ces personnes, si elles contreviennent à la présente loi ou à ses règlements, sont passibles des peines de police.
-2 Les contrevenants aux prescriptions sur l'enseignement professionnel sont passibles des peines prévues par la loi fédérale sur la formation professionnelle. (42)
+1 Ces personnes, si elles contreviennent à la présente loi ou à ses règlements, seront punies de l'amende. (106)
+2 Les contrevenants aux prescriptions sur l'enseignement professionnel, y compris l'abus d'un titre, sont passibles des peines prévues par la loi fédérale sur la formation
+professionnelle.(106)
+3 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services. (106)
+4 Les articles 212 à 216 du code de procédure pénale s'appliquent. (106)
 
 Chapitre IV Enseignement privé
 Art. 14(49) Liberté d'enseignement
@@ -210,8 +213,10 @@ Art. 15(49) Instruction obligatoire
 2 L'enseignement obligatoire, lorsqu'il a lieu à domicile, est également contrôlé.
 3 Si le département constate que l'instruction donnée dans une école privée ou à domicile est insuffisante, il prend les mesures qui s'imposent; il met notamment en demeure les parents
 ou les tuteurs des enfants de les envoyer dans une autre école ou de les confier à d'autres professeurs.
-Art. 15A(49) Sanctions pénales
-Les contrevenants aux dispositions du présent chapitre ou de son règlement d'application sont passibles des arrêts et de l'amende, ou de l'une de ces peines seulement.
+Art. 15A(106) Sanctions pénales
+1 Les contrevenants aux dispositions du présent chapitre ou de son règlement d'application seront punis de l'amende.
+2 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
+3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
 
 Chapitre V Enseignements divers
 Art. 16(78) Enseignement dans les domaines de la musique, de la danse et de l'art dramatique
@@ -254,11 +259,11 @@ ordinaire.
 Art. 19(21) Cours agricoles (47)
 Le département du territoire (104) peut organiser des cours agricoles.
 Art. 20(47) Education routière
+
 1 L'éducation routière est obligatoire dans tous les degrés de l'enseignement primaire et secondaire.
 2 A cet effet, le département peut solliciter des collaborations diverses, notamment celles des autorités municipales, cantonales et fédérales, des associations d'usagers de la route et
 des associations de parents.
 Art. 20A(47) Commission consultative
-
 1 Il est constitué une commission consultative d'éducation routière pour satisfaire aux exigences de l'article 20.
 2 En font partie :
 a) le chef du département ou son représentant;
@@ -335,12 +340,12 @@ L'enseignement primaire a pour but d'assurer le développement physique, intelle
 études ultérieures et dans la vie pratique.
 Art. 27(53)
 L'école primaire comprend 6 degrés ou années d'études. Les conditions d'admission ou de promotion des élèves sont fixées par le règlement.
+
 Art. 27A(65) Fête des promotions
 1 Les autorités communales organisent, en collaboration avec le département, le corps enseignant et les parents, la Fête des promotions à la fin de l'année scolaire. La fête doit
 respecter un caractère d'absolue neutralité politique et confessionnelle.
 2 Lors de cette fête, il est remis un souvenir d'égale valeur à tous les élèves qui franchissent une étape importante de leur scolarité. Ce souvenir est offert par l'autorité communale ou, à
 défaut, par le département.
-
 3 Les communes, les fondations, les associations et les particuliers peuvent attribuer des prix spéciaux, selon les critères fixés par le département, et avec son accord.
 
 Chapitre IV(82) Animation parascolaire
@@ -411,11 +416,11 @@ Art. 40(23)
 Art. 41
 Une allocation peut exceptionnellement être accordée aux communes rurales pour l'achat de mobilier scolaire ou pour des réparations immobilières importantes.
 Art. 42(23)
+
 Art. 43(5)
 
 Titre III Enseignement secondaire et enseignement tertiaire ne relevant pas de l'université(93)
 Chapitre I Généralités(53)
-
 Art. 44(93) Objectifs
 1 Le cycle d'orientation regroupe les degrés 7, 8 et 9 de la scolarité obligatoire. Il représente le secondaire I.
 Le cycle d'orientation vise à développer l'ouverture d'esprit, la faculté de discernement, l'autonomie, la solidarité, toutes compétences qui contribuent à l'éducation citoyenne. A
@@ -497,11 +502,11 @@ Art. 51(69) Fournitures
 2 Le montant des émoluments est fixé par le département de l'instruction publique en fonction du prix des fournitures du matériel considéré.
 3 Toutefois, les fournitures et le matériel scolaire, à l'exception du matériel destiné à des travaux spéciaux, sont mis à disposition gratuitement pour les élèves fréquentant les
 établissements du cycle d'orientation. (80)
+
 4 Il peut être demandé à l'inscription dans les établissements de l'enseignement secondaire un dépôt de garantie des fournitures et du matériel scolaire mis à disposition.
 
 Chapitre II Cycle d'orientation(53)
 Art. 52(53) Durée
-
 Les établissements du cycle d'orientation dispensent un enseignement de culture générale durant 3 années correspondant aux septième, huitième et neuvième degrés de la scolarité
 obligatoire.
 Art. 53(53) Enseignements
@@ -575,6 +580,7 @@ c) la formation d'études commerciales permettant aux élèves d'acquérir en tr
 professionnelle dans une entreprise privée ou publique, conformément à la loi fédérale sur la formation professionnelle.
 3 L'école de commerce peut également dans ses établissements, et avec l'accord préalable du conseiller d'Etat chargé du département, dispenser une formation gymnasiale au sens de
 l'article 56 de la présente loi.
+
 Art. 68(93) Direction
 1 La direction de chaque établissement est en principe confiée à un directeur.
 2 La direction générale de l'école de commerce est confiée au collège des directeurs d'établissement. Ceux-ci désignent, pour une année, un président qui est rééligible. Ils veillent en
@@ -655,12 +661,12 @@ Art. 74(86) Définition
 Le centre d'enseignement professionnel technique et artisanal dispense :
 a) l'enseignement professionnel obligatoire pour les apprentis de l'industrie et de l'artisanat, en application de la loi fédérale sur la formation professionnelle, du 19 avril 1978;
 b) l'enseignement professionnel dispensé à plein temps en vue de l'obtention d'un certificat de capacité et d'un diplôme de technicien ET;
+
 c) l'enseignement de culture générale et scientifique complémentaire à la formation professionnelle sanctionné par un certificat fédéral de capacité, menant à la maturité
 professionnelle d'orientations technique et artisanale.
 Art. 74A(86) Secteurs
 Le centre d'enseignement professionnel technique et artisanal comprend 5 domaines : 1 domaine de culture générale et scientifique et 4 domaines d'enseignement professionnel :
 a) mécanique et automobile;
-
 b) horlogerie, électricité et électronique;
 c) bâtiment;
 d) alimentation, chimie et artisanat.
@@ -734,11 +740,11 @@ Chapitre XI(102) Centre de formation professionnelle santé-social
 Art. 80(102) Définition
 1 Le centre de formation professionnelle santé-social (ci-après : centre) dispense la formation scientifique, clinique, technique et pratique, nécessaire à l'exercice des professions de la
 santé non médicales, et des professions sociales, de niveau tertiaire non HES.
+
 2 De plus, il dispense l'enseignement professionnel, en principe en alternance avec l'institution de pratique, nécessaire à l'obtention des certificats fédéraux de capacité dans les
 domaines de la santé et du social.
 3 En outre, il peut organiser des cours et/ou des stages de perfectionnement professionnel ou en faciliter l'organisation, notamment en collaboration avec les associations
 professionnelles intéressées.
-
 Art. 81(105) Filières de formation
 En application de l'article 80, alinéa 1, le centre comprend 2 divisions préparant, à plein-temps, aux professions suivantes, énumérées dans l'ordre alphabétique :
 a) ambulancières et ambulanciers,
@@ -756,6 +762,7 @@ Art. 82(74) Admission et promotion
 Art. 83(74) Durée de formation
 1 La durée des études varie de 2 à 4 ans selon les formations.
 Stages
+
 2 La formation comporte des stages organisés dans des institutions publiques, privées et auprès de professionnels privés. Le stage est soumis à contrat.
 Art. 84(74) Directions
 Directions d'école
@@ -811,14 +818,12 @@ mesure où la loi sur l'information du public et l'accès aux documents, du 5 oc
 4 L'article 11 du code de procédure pénale, du 29 septembre 1977, est réservé.
 5 L'autorité supérieure habilitée à lever le secret de fonction au sens de l'article 320, chiffre 2 du code pénal est le Conseil d'Etat, soit pour lui le conseiller d'Etat en charge du
 département.
-Art. 121 Domicile(40)
-Les fonctionnaires ont l'obligation d'avoir leur domicile et de résider effectivement dans le canton de Genève. Le Conseil d'Etat peut exceptionnellement en dispenser les professeurs de
-l'université qui, lors de leur engagement, donnent déjà un enseignement dans une autre université.
+Art. 121 (107)
 Art. 122 Nomination
+
 1 Le Conseil d'Etat est l'autorité de nomination, le cas échéant de stabilisation. (98)
 2 Le Conseil d'Etat nomme, ou le cas échéant, stabilise les fonctionnaires par un acte administratif soumis à l'accord de l'intéressé ou sollicité par lui. (98)
 3 En principe, la nomination intervient après trois années passées au service du département. Lorsque la formation professionnelle est acquise en emploi, elle intervient de surcroît une
-
 année après l'obtention du titre pédagogique requis.(98)
 4 Les membres du corps enseignant de l'université sont nommés, suivant les catégories auxquelles ils appartiennent, à terme ou pour une durée indéterminée. (98)
 Art. 123 (98) Délégation
@@ -897,10 +902,10 @@ Art. 131 (81) Recours
 a) trois juges du Tribunal administratif désignés par son président;
 b) un membre désigné par le Conseil d'Etat et choisi en dehors de ce corps;
 c) un membre choisi par le recourant parmi les membres du corps enseignant de l'ordre d'enseignement concerné. (89)
+
 2 L'un des juges du Tribunal administratif préside la commission de recours.
 3 Le recours est déposé au greffe du Tribunal administratif.
 4 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
-
 5 Le membre du personnel qui fait l'objet d'un avertissement ou d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant le conseiller ou la conseillère d'Etat chargé du
 département, qui statue définitivement.(92)
 6 Pour les membres du corps enseignant en formation, le non-renouvellement et la fin définitive de la formation en emploi sont de la compétence du tribunal administratif. (98)
@@ -950,9 +955,7 @@ d) un père de famille habitant la commune et désigné par le département;
 e) un membre du corps enseignant primaire.
 Art. 140
 Le Conseil d'Etat a toujours le droit de permuter sans indemnité un fonctionnaire d'une commune dans une autre. Il en avise préalablement les communes intéressées.
-Art. 141
-1 Les fonctionnaires (sauf ceux de Genève et de Carouge) doivent, dans la règle, habiter la commune où est située l'école ou la classe qu'ils dirigent.
-2 Si le fonctionnaire se trouve dans l'impossibilité de se procurer un logement suffisant dans la commune, le département peut l'autoriser à habiter ailleurs.
+Art. 141 (107)
 Art. 142
 Les instituteurs ne peuvent, sans l'autorisation du Conseil d'Etat, remplir les fonctions de secrétaire de commune ni exercer une industrie ou un commerce quelconque.
 
@@ -979,7 +982,6 @@ Enseignements professionnels
 
 3 Les candidats et les candidates à un poste de maître ou maîtresse secondaire d'enseignement professionnel doivent avoir un titre professionnel reconnu (ingénieur EPF, ingénieur
 HES, maîtrise fédérale ou un autre diplôme professionnel, selon les disciplines d'enseignement professionnel, ou un titre jugé équivalent) ainsi qu'une expérience professionnelle et des
-
 compétences pédagogiques certifiées.
 Art. 154 (91) Formation professionnelle initiale d'enseignant ou d'enseignante en emploi
 Enseignement général ou technique et enseignement spécial
@@ -1030,7 +1032,7 @@ Les sous-directeurs et les doyens des écoles ou sections d'école sont nommés 
 Art. 163
 La direction de chaque école est pourvue du personnel administratif nécessaire.
 
-Titre VI(36) Dispositions finales
+Titre VI(36) Dispositions finales et transitoires
 Chapitre I Clause abrogatoire
 Art. 164
 Toutes les dispositions contraires à la présente loi sont abrogées.
@@ -1049,7 +1051,7 @@ d'adoption vigueur
 
 C 1 10
 
-L sur l'instruction publique
+L sur l’instruction publique
 
 06.11.1940 14.12.1940
 
@@ -1334,6 +1336,10 @@ a. : 44A/b 10°, 49/1b 9°
 103. n.t. : 44A/b, 50/2c, chap. IXA du titre III, 74D, 74F-H
 104. n.t. : rectification selon 7C/1, B 2 05 (19, 20A, 90)
 105. n.t. : 81
+106. n. : 13/3-4; n.t. : 13/1-2, 15A
+107. a. : 121, 141
+
+LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrogation), d.t. (disposition transitoire).
 
 18.02.1988 16.04.1988
 05.10.1989 02.12.1989
@@ -1369,3 +1375,5 @@ a. : 44A/b 10°, 49/1b 9°
 19.11.2004 20.05.2005
 28.02.2006 28.02.2006
 07.04.2006 01.09.2006
+17.11.2006 27.01.2007
+01.12.2006 30.01.2007
