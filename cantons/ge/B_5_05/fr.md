@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05"
 title: "Loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux"
 lang: "fr"
-version: "2006-08-29"
-source: "https://www.lexfind.ch/tolv/174219/fr"
+version: "2007-01-30"
+source: "https://www.lexfind.ch/tolv/174220/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31310"
 format: "pdf"
 ---
@@ -146,16 +146,9 @@ b) le maintien et le développement des compétences du titulaire;
 c) les objectifs à atteindre et les dispositions à prendre pour la période à venir.
 Art. 14 Fonctionnement des services et qualité des prestations
 Aux fins d'améliorer le bon fonctionnement des services et la qualité des prestations, il est mis en place un processus d'évaluation prévoyant des entretiens individuels et de service.
-Art. 15 Domicile
-1 Les membres du personnel occupant une fonction permanente et qui sont au bénéfice d'un engagement de durée indéterminée doivent avoir leur domicile et leur résidence effective
-dans le canton de Genève.
-2 A la condition que l'éloignement de leur domicile ne porte pas préjudice à l'accomplissement de leurs devoirs de service, le Conseil d'Etat ou le conseil d'administration peut accorder
-aux fonctionnaires des dérogations pour tenir compte de la propriété d'immeubles antérieure à l'engagement, de contraintes familiales graves, de la nationalité, du taux d'activité réduit
-ou de la fin prochaine des rapports de fonction d'un membre du personnel.
-3 Le Conseil d'Etat peut déléguer cette compétence à l'office du personnel, agissant d'entente avec un département, ou aux services administratifs et financiers du département de
-l'instruction publique dans le cas de membres du personnel qui ne sont pas fonctionnaires.
-4 Le conseil d'administration peut déléguer cette compétence à la direction générale de l'établissement dans le cas de membres du personnel qui ne sont pas fonctionnaires.
-5 Sont réservés les cas des fonctionnaires exerçant leur activité dans un établissement situé hors du canton.
+Art. 15(8) Domicile
+Le Conseil d'Etat ou le conseil d'administration peut exiger des membres du personnel occupant une fonction permanente et qui sont au bénéfice d'un engagement de durée
+indéterminée, l'obligation de résidence dans le canton de Genève, si l'éloignement de leur domicile porte préjudice à l'accomplissement de leurs devoirs de service.
 
 Titre III Sanctions disciplinaires et fin des rapports de service
 Chapitre I Sanctions disciplinaires
@@ -177,13 +170,13 @@ Chapitre II Fin des rapports de service
 Section 1 Généralités
 Art. 17 Autorité compétente
 1 Le Conseil d'Etat ou le conseil d'administration est l'autorité compétente pour prononcer la fin des rapports de service.
-
 2 Le Conseil d'Etat peut déléguer cette compétence à l'office du personnel, agissant d'entente avec un département, ou aux services administratifs et financiers du département de
 l'instruction publique, pour toutes les catégories de membres du personnel n'ayant pas qualité de fonctionnaire.
 3 Le conseil d'administration peut déléguer cette compétence à la direction générale de l'établissement pour toutes les catégories de membres du personnel n'ayant pas qualité de
 fonctionnaire.
 Art. 18 Non-licenciement d'une femme enceinte
 1 Une femme enceinte ne peut pas être licenciée pendant la grossesse et au cours des 16 semaines qui suivent l'accouchement, période portée à 20 semaines en cas d'allaitement.
+
 2 Les cas de licenciement avec effet immédiat sont réservés.
 Art. 19 Non-licencement pour fait syndical
 Nul ne peut être licencié pour activité syndicale.
@@ -266,6 +259,7 @@ Art. 30 Recours contre une sanction disciplinaire
 1 Le membre du personnel régulier qui fait l'objet d'un avertissement ou d'un blâme peut porter l'affaire dans un délai de 10 jours devant le chef du département ou le directeur général
 de l'établissement.
 2 Il peut recourir au Tribunal administratif dans les autres cas de sanctions disciplinaires.
+
 Art. 31 Recours contre une décision de résiliation des rapports de service
 1 Peut recourir au Tribunal administratif pour violation de la loi tout membre du personnel dont les rapports de service ont été résiliés.
 2 Si le tribunal retient que la résiliation des rapports de service est contraire au droit, il peut proposer à l'autorité compétente la réintégration.
@@ -305,7 +299,7 @@ Intitulé
 
 B 5 05
 
-L générale relative au personnel de l'administration cantonale et des établissements publics
+L générale relative au personnel de l’administration cantonale et des établissements publics
 médicaux
 
 Date d'adoption
@@ -330,9 +324,11 @@ Entrée en vigueur
 
 17.03.2006
 09.06.2006
+01.12.2006
 
 16.05.2006
 29.08.2006
+30.01.2007
 
 Modifications :
 1. n. : 31A
@@ -343,3 +339,6 @@ Modifications :
 1/4) 1/3
 6. n.t. : 1/3, 2/3, 2A phr. 1, 3/1, 9A/5b
 7. n. : 36/3
+8. n.t. : 15
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
