@@ -4,8 +4,8 @@ sr: "916.443.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/192"
 title: "Ordonnance de l'OVF (1/06) du 16 mars 2006 instituant des mesures temporaires à la frontière pour lutter contre la peste aviaire classique"
 lang: "fr"
-version: "2006-09-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/192/20060926/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-192-20060926-fr-pdf-a.pdf"
+version: "2007-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/192/20070130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-192-20070130-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ pour lutter contre la peste aviaire classique
 
 916.443.40
 
-du 16 mars 2006 (Etat le 19 septembre 2006)
+du 16 mars 2006 (Etat le 6 février 2007)
 
 L’Office vétérinaire fédéral,
 vu l’art. 24, al. 2 de la loi du 1er juillet 1966 sur les épizooties1,
@@ -60,8 +60,7 @@ permis d’importer ces produits;
 b.
 
 aux sous-produits animaux, à l’exception des trophées de chasse non préparés et des carcasses d’oiseaux destinées à l’alimentation des animaux de zoo,
-provenant de pays qui, en vertu de l’art. 40, al. 3bis, OITE, informent régulièrement de leur situation épizootique, de l’apparition de foyers d’épizootie et
-des résultats de leurs analyses de détection de résidus dans la viande, et qui
+provenant de pays qui, en vertu de l’art. 40, al. 3bis, OITE, informent réguliè
 
 RO 2006 1081
 1
@@ -79,17 +78,18 @@ La liste des pays peut être consultée à l’adresse Internet suivante: www.bv
 
 Agriculture
 
+rement de leur situation épizootique, de l’apparition de foyers d’épizootie et
+des résultats de leurs analyses de détection de résidus dans la viande, et qui
 figurent sur la liste tenue par l’OVF desquels il est permis d’importer ces
 produits;
 c.
 
 au guano.
 
-3 Sont interdits en outre l’importation et le transit des animaux et produits animaux
+3 Sont interdits, en outre, l’importation et le transit des animaux et produits animaux
 
-suivants en provenance de Bulgarie et des régions de Croatie dans lesquelles les
-autorités compétentes ont ordonné des mesures de protection équivalentes à celles de
-la décision 2006/115/CE5 de la Commission européenne:6
+suivants en provenance des régions de Croatie dans lesquelles les autorités compétentes ont ordonné des mesures de protection équivalentes à celles de la décision
+2006/115/CE de la Commission européenne5:6
 a.
 
 les volailles de rente;
@@ -137,8 +137,7 @@ La présente ordonnance entre en vigueur le 4 avril 2006.
 2
 
 JO L 48 du 18.2.2006, p. 28
-Nouvelle teneur selon le ch. I de l'O de l'OVF du 22 août 2006, en vigueur depuis le
-26 sept. 2006 (RO 2006 3725).
+Nouvelle teneur selon le ch. I de l’O de l’OVF du 18 janv. 2007 (RO 2007 299).
 [RO 2005 4931, 2006 745]
 
 Mesures temporaires à la frontière pour lutter contre la peste aviaire classique
@@ -219,8 +218,8 @@ Mali
 
 4
 
-Mise à jour selon le ch. II de l'O de l'OVF du 22 août 2006, en vigueur depuis le
-26 sept. 2006 (RO 2006 3725).
+Mise à jour selon le ch. II des O de l’OVF du 22 août 2006 (RO 2006 3725) et du
+18 janv. 2007 (RO 2007 299).
 
 Mesures temporaires à la frontière pour lutter contre la peste aviaire classique
 
@@ -237,7 +236,6 @@ Pakistan
 République populaire de Chine, y compris la région sous administration spéciale de
 Hong Kong
 République populaire et démocratique de Corée
-Roumanie
 Russie
 Sénégal
 Sierra Leone
