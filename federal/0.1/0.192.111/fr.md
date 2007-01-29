@@ -4,8 +4,8 @@ sr: "0.192.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/2058_2058_2058"
 title: "Convention européenne du 24 avril 1986 sur la reconnaissance de la personnalité juridique des organisations internationales non gouvernementales"
 lang: "fr"
-version: "2003-08-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/2058_2058_2058/20030827/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-2058_2058_2058-20030827-fr-pdf-a.pdf"
+version: "2007-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/2058_2058_2058/20070130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-2058_2058_2058-20070130-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 20 juin 19901
 Instrument de ratification déposé par la Suisse le 24 septembre 1990
 Entrée en vigueur pour la Suisse le 1er janvier 1991
 
-(Etat le 9 septembre 2003)
+(Etat le 30 janvier 2007)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
@@ -31,13 +31,12 @@ les principes qui sont leur patrimoine commun;
 Reconnaissant que les organisations internationales non gouvernementales exercent
 une activité utile à la communauté internationale notamment dans les domaines
 scientifique, culturel, charitable, philanthropique, de la santé et de l’éducation et
-contribuent à la réalisation des buts et principes de la Charte des Nations Unies et du
-Statut du Conseil de l’Europe;
+contribuent à la réalisation des buts et principes de la Charte des Nations Unies2 et
+du Statut du Conseil de l’Europe;
 Désirant établir dans leurs relations mutuelles les règles fixant les conditions de la
 reconnaissance de la personnalité juridique de ces organisations afin de faciliter leur
 fonctionnement au niveau européen,
 Sont convenus de ce qui suit:
-
 Art. 1
 La présente Convention s’applique aux associations, fondations et autres institutions
 privées (ci-après dénommées ONG) qui remplissent les conditions suivantes:
@@ -61,6 +60,8 @@ territoire de cette Partie ou d’une autre Partie.
 RO 1990 2058; FF 1989 III 1473
 1
 RO 1990 2057
+2
+RS 0.120
 
 1
 
@@ -92,8 +93,7 @@ l’activité effectivement exercée:
 a.
 
 contrevient à la sécurité nationale, à la sûreté publique, à la défense de
-l’ordre et à la prévention du crime, à la protection de la santé ou de la
-morale, à la protection des droits et libertés d’autrui, ou
+l’ordre et à la prévention du crime, à la protection de la santé ou de la morale, à la protection des droits et libertés d’autrui, ou
 
 b.
 
@@ -133,7 +133,7 @@ Art. 7
 (1) Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du
 Conseil de l’Europe pourra inviter tout Etat non membre du Conseil à adhérer à la
 présente Convention, par une décision prise à la majorité prévue à l’art. 20.d du
-Statut du Conseil de l’Europe2 et à l’unanimité des représentants des Etats contractants ayant le droit de siéger au Comité.
+Statut du Conseil de l’Europe3 et à l’unanimité des représentants des Etats contractants ayant le droit de siéger au Comité.
 (2) Pour tout Etat adhérent, la Convention entrera en vigueur le premier jour du
 mois qui suit l’expiration d’une période de trois mois après la date de dépôt de
 l’instrument d’adhésion près le Secrétaire Général du Conseil de l’Europe.
@@ -152,7 +152,7 @@ par le Secrétaire Général.
 Art. 9
 Aucune réserve n’est admise à la présente Convention.
 
-2
+3
 
 RS 0.192.030
 
@@ -204,15 +204,17 @@ des organisations internationales non gouvernementales – Conv. européenne
 
 0.192.111
 
-Champ d’application de la convention le 27 août 2003
+Champ d'application le 30 janvier 20074
 Etats parties
 
 Ratification
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de ratification
+(Si)
 
 Autriche
 Belgique
+Chypre
 France*
 Grèce
 Macédoine
@@ -226,6 +228,7 @@ Suisse
 
 27 avril
 4 septembre
+17 mars
 26 novembre
 30 juin
 13 juillet
@@ -243,6 +246,7 @@ Entrée en vigueur
 
 1992
 1990
+2004
 1999
 1989
 2000
@@ -255,32 +259,32 @@ Entrée en vigueur
 1990
 
 1er août
+1992
+1991
 1er janvier
+1er juillet
+2004
 1er mars
-1er janvier
-1er novembre
-1er février
-1er janvier
-1er janvier
-1er janvier
-1er février
-1er janvier
-1er janvier
-
-1992
-1991
 2000
 1991
-2000
+1er janvier
+1er novembre 2000
+1er février
 1992
 1991
+1er janvier
+1er janvier
 1991
+1er janvier
 1991
 1994
+1er février
+1er janvier
 1994
+1er janvier
 1991
 
-Réserve et déclaration, voir ci-après.
+Réserves et déclarations, voir ci-après.
 
 Réserve et déclaration
 France
@@ -293,20 +297,26 @@ cette dernière sur ces différents points.
 Dans l’immédiat et dans l’attente de l’harmonisation qu’elle préconise, la République française tient à préciser que:
 1. seront présumées remplir les conditions donnant accès au bénéfice de la Convention, c’est-à-dire la poursuite d’un «but non lucratif d’utilité internationale» et
 l’exercice d’une «activité effective dans au moins deux Etats» (art. 1a):
-–
 
-les OING bénéficiant d’un statut consultatif auprès du Conseil de l’Europe
-RXGHVLQVWLWXWLRQVLQWHUQDWLRQDOHVGXV\VWþPHGHV1DWLRQV8QLHVRXHQFRUH
-d’un statut d’observateur auprès des Comités Directeurs de la coopération
-intergouvernementale du Conseil de l’Europe.
+4
+
+Une version du champ d’application mise à jour est publiée sur le site web
+du DFAE (http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 5
 
 0.192.111
 
+Organisations internationales
+
 –
 
-Organisations internationales
+les OING bénéficiant d’un statut consultatif auprès du Conseil de l’Europe
+ou des institutions internationales du systčme des Nations Unies, ou encore
+d’un statut d’observateur auprès des Comités Directeurs de la coopération
+intergouvernementale du Conseil de l’Europe.
+
+–
 
 les organisations privées à buts non lucratifs exerçant des activités dans au
 moins deux pays et ayant bénéficié d’une procédure de reconnaissance de
@@ -319,7 +329,7 @@ des critères retenus à l’art. 4.
 2. L’art. 2 de la Convention sera interprété comme n’ayant aucune conséquence,
 notamment au plan fiscal, autre que celles relatives à la reconnaissance de la personnalité juridique et de la capacité qui en découle en droit interne français.
 3. La Convention s’applique à l’ensemble du territoire de la République française.
-4./HV RUJDQLVPHV GH GURLW IUDQoDLV TXL SRXUURQW WUH UHFRQQXV EpQpILFLDLUHV GH OD
+4. Les organismes de droit français qui pourront ętre reconnus bénéficiaires de la
 Convention dans un autre Etat Partie sont : les associations, les associations reconnues d’utilité publique, les associations de droit local alsacien-mosellan, les fondations reconnues d’utilité publique, les fondations d’entreprises, les syndicats, les
 congrégations religieuses, les mutuelles et les coopératives.
 
