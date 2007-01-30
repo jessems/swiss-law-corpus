@@ -4,25 +4,24 @@ sr: "0.311.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/42/187_207_202"
 title: "Convention internationale du 30 septembre 1921 pour la suppression de la traite des femmes et des enfants (avec acte final)"
 lang: "fr"
-version: "2002-01-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/187_207_202/20020110/fr/pdf-a/fedlex-data-admin-ch-eli-cc-42-187_207_202-20020110-fr-pdf-a.pdf"
+version: "2007-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/187_207_202/20070131/fr/pdf-a/fedlex-data-admin-ch-eli-cc-42-187_207_202-20070131-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Texte original
 
+0.311.33
+
 Convention internationale
 pour la suppression
 de la traite des femmes et des enfants
-
-0.311.33
-
 Conclue à Genève le 30 septembre 1921
 Approuvée par l’Assemblée fédérale le 19 juin 19251
 Instrument de ratification déposé par la Suisse le 20 janvier 1926
 Entrée en vigueur pour la Suisse le 1er février 1926
 
-(Etat le 2 avril 2002)
+(Etat le 31 janvier 2007)
 
 L’Afrique du Sud, l’Albanie, l’Australie, l’Autriche, la Belgique, le Brésil, l’Empire
 britannique, le Canada, le Chili, la Colombie, Costa-Rica, l’Estonie, la Grèce,
@@ -37,26 +36,16 @@ Ont désigné à cet effet pour leurs plénipotentiaires:
 (Suivent les noms des plénipotentiaires)
 lesquels, après avoir communiqué leurs pleins pouvoirs reconnus en bonne et due
 forme, ont convenu des dispositions suivantes:
-Art. 1
-Les Hautes Parties contractantes conviennent pour autant qu’elles ne seraient pas
-encore Parties à l’Arrangement du 18 mai 19044 et à la Convention du 4 mai 19105
-de transmettre, dans le plus bref délai et dans la forme prévue aux Arrangement et
-Convention ci-dessus visés, leurs ratifications desdits Actes ou leurs adhésions
-auxdits Actes.
 
 RS 12 36; FF 1924 III 1059
 1
 RO 42 199. Cette approbation a pris effet le 1er fév. 1926, jour de l’entrée en vigueur
 de la LF du 30 sept. 1925 concernant la répression de la traite des femmes et des enfants
 et la répression de la circulation et du trafic des publications obscènes
-[RO 42 9. RS 3 193 art. 398 al. 2 let. m], actuellement remplacée par le CP (RS 311.0).
+[RO 42 9. RS 3 193 art. 398 al. 2 let. m]. Actuellement remplacée par le CP (RS 311.0).
 2
 RS 0.311.31
 3
-RS 0.311.32
-4
-RS 0.311.31
-5
 RS 0.311.32
 
 1
@@ -65,6 +54,12 @@ RS 0.311.32
 
 Répression de certains délits
 
+Art. 1
+Les Hautes Parties contractantes conviennent pour autant qu’elles ne seraient pas
+encore Parties à l’Arrangement du 18 mai 19044 et à la Convention du 4 mai 19105
+de transmettre, dans le plus bref délai et dans la forme prévue aux Arrangement et
+Convention ci-dessus visés, leurs ratifications desdits Actes ou leurs adhésions
+auxdits Actes.
 Art. 2
 Les Hautes Parties contractantes conviennent de prendre toutes mesures en vue de
 rechercher et de punir les individus qui se livrent à la traite des enfants de l’un et de
@@ -72,38 +67,35 @@ l’autre sexe, cette infraction étant entendue dans le sens de l’article pre
 Convention du 4 mai 1910.6
 Art. 3
 Les Hautes Parties contractantes conviennent de prendre les mesures nécessaires en
-vue de punir les tentatives d’infractions et, dans les limites légales, les actes préparatoires des infractions prévues aux articles 1 et 2 de la Convention du 4 mai
-1910.7 8
+vue de punir les tentatives d’infractions et, dans les limites légales, les actes préparatoires des infractions prévues aux articles 1 et 2 de la Convention du 4 mai 1910.7
 Art. 4
 Les Hautes Parties contractantes conviennent, au cas où il n’existerait pas entre elles
 de Conventions d’extradition, de prendre toutes les mesures qui sont en leur pouvoir
 pour l’extradition des individus prévenus des infractions visées aux articles 1 et 2 de
-la Convention du 4 mai 19109, ou condamnés pour de telles infractions.
+la Convention du 4 mai 19108, ou condamnés pour de telles infractions.
 Art. 5
-Au paragraphe B du protocole final de la Convention de 191010, les mots «vingt ans
+Au paragraphe B du protocole final de la Convention de 19109, les mots «vingt ans
 révolus» seront remplacés par les mots «vingt et un ans révolus».
 Art. 6
 Les Hautes Parties contractantes conviennent, dans le cas où elles n’auraient pas encore pris de mesures législatives ou administratives concernant l’autorisation et la
 surveillance des agences et des bureaux de placement, d’édicter des règlements dans
 ce sens afin d’assurer la protection des femmes et des enfants cherchant du travail
-dans un autre pays.11
-Art. 7
-Les Hautes Parties contractantes conviennent, en ce qui concerne leurs services
-d’immigration et d’émigration, de prendre des mesures administratives et législatives destinées à combattre la traite des femmes et des enfants. Elles conviennent notamment d’édicter les règlements nécessaires pour la protection des femmes et des
-enfants voyageant à bord des navires d’émigrants, non seulement au départ et à
-l’arrivée, mais aussi en cours de route, et à prendre des dispositions en vue de
+dans un autre pays.10
+
+4
+5
 6
 7
 8
 9
 10
-11
 
 2
 
+RS 0.311.31
 RS 0.311.32
 RS 0.311.32
-Voir l’art. 196 al. 2 CP (RS 311.0).
+RS 0.311.32
 RS 0.311.32
 RS 0.311.32 in fine.
 Voir la LF du 6 oct. 1989 sur le service de l’emploi et la location de services (RS 823.11)
@@ -114,6 +106,11 @@ Conv. de 1921
 
 0.311.33
 
+Art. 7
+Les Hautes Parties contractantes conviennent, en ce qui concerne leurs services
+d’immigration et d’émigration, de prendre des mesures administratives et législatives destinées à combattre la traite des femmes et des enfants. Elles conviennent notamment d’édicter les règlements nécessaires pour la protection des femmes et des
+enfants voyageant à bord des navires d’émigrants, non seulement au départ et à
+l’arrivée, mais aussi en cours de route, et à prendre des dispositions en vue de
 l’affichage, dans les gares et dans les ports, d’avis mettant en garde les femmes et les
 enfants contre les dangers de la traite et indiquant les lieux où ils peuvent trouver
 logement, aide et assistance.
@@ -122,33 +119,27 @@ La présente Convention, dont le texte français et le texte anglais font égale
 portera la date de ce jour et pourra être signée jusqu’au 31 mars 1922.
 Art. 9
 La présente Convention est sujette à ratification. Les instruments de ratification seront transmis au Secrétariat général de la Société des Nations, qui en notifiera la réception aux autres Membres de la Société et aux Etats admis à signer la Convention.
-Les instruments de ratification seront déposés aux archives du Secrétariat12.
-Conformément aux dispositions de l’article 18 du Pacte de la Société des Nations13,
+Les instruments de ratification seront déposés aux archives du Secrétariat11.
+Conformément aux dispositions de l’article 18 du Pacte de la Société des Nations12,
 le Secrétaire général enregistrera la présente Convention dès que le dépôt de la première ratification aura été effectué.
 Art. 10
 Les Membres de la Société des Nations n’ayant pas signé la présente Convention
 avant le 1er avril 1922 pourront y adhérer.
 Il en sera de même des Etats non Membres de la Société auxquels le Conseil de la
 Société pourra décider de communiquer officiellement la présente Convention.
-Les adhésions seront notifiées au Secrétaire général de la Société14, qui en avisera
+Les adhésions seront notifiées au Secrétaire général de la Société13, qui en avisera
 toutes les Puissances intéressées, en mentionnant la date de la notification.
 Art. 11
 La présente Convention entrera en vigueur, pour chaque Partie, à la date du dépôt de
 sa ratification ou de son acte d’adhésion.
-Art. 12
-La présente Convention pourra être dénoncée par tout Membre de la Société ou Etat,
-partie à ladite Convention, en donnant un préavis de douze mois. La dénonciation
-sera effectuée par une notification écrite adressée au Secrétaire général de la Société15. Celui-ci transmettra immédiatement à toutes les autres Parties des exemplaires de cette notification en indiquant la date de réception.
+
+11
 12
 13
-14
-15
 
 Après la dissolution de la Société des Nations, le secrétariat général des Nations Unies
 a été chargé des fonctions mentionnées ici (FF 1946 II 1181 1187 et s.).
 [RO 36 667]
-Après la dissolution de la Société des Nations, le secrétariat général des Nations Unies
-a été chargé des fonctions mentionnées ici (FF 1946 II 1181 1187 et s.).
 Après la dissolution de la Société des Nations, le secrétariat général des Nations Unies
 a été chargé des fonctions mentionnées ici (FF 1946 II 1181 1187 et s.).
 
@@ -158,9 +149,13 @@ a été chargé des fonctions mentionnées ici (FF 1946 II 1181 1187 et s.).
 
 Répression de certains délits
 
+Art. 12
+La présente Convention pourra être dénoncée par tout Membre de la Société ou Etat,
+partie à ladite Convention, en donnant un préavis de douze mois. La dénonciation
+sera effectuée par une notification écrite adressée au Secrétaire général de la Société14. Celui-ci transmettra immédiatement à toutes les autres Parties des exemplaires de cette notification en indiquant la date de réception.
 La dénonciation prendra effet un an après la date de notification au Secrétaire général et ne sera valable que pour l’Etat qui l’aura notifiée.
 Art. 13
-Le Secrétaire général de la société16 tiendra une liste de toutes les Parties qui ont
+Le Secrétaire général de la société15 tiendra une liste de toutes les Parties qui ont
 signé, ratifié ou dénoncé la présente Convention ou y ont adhéré. Cette liste pourra
 être, en tout temps, consultée par les Membres de la Société; il en sera donné publication aussi souvent que possible, suivant les instructions du Conseil.
 Art. 14
@@ -171,15 +166,18 @@ protectorats ou territoires exclus par cette déclaration.
 La dénonciation pourra également s’effectuer séparément pour toute colonie, possession d’outre-mer, protectorat ou territoire soumis à sa souveraineté ou autorité;
 les dispositions de l’article 12 s’appliqueront à cette dénonciation.
 Fait à Genève le trente septembre mil neuf cent vingt et un en un seul exemplaire,
-qui reste déposé aux archives de la Société des Nations17.
+qui reste déposé aux archives de la Société des Nations16.
 
 (Suivent les signatures)
 
+14
+15
 16
-17
 
 4
 
+Après la dissolution de la Société des Nations, le secrétariat général des Nations Unies
+a été chargé des fonctions mentionnées ici (FF 1946 II 1181 1187 et s.).
 Après la dissolution de la Société des Nations, le secrétariat général des Nations Unies a
 été chargé des fonctions mentionnées ici (FF 1946 II 1181 1187 et s.).
 Après la dissolution de la Société des Nations, le secrétariat général des Nations Unies a
@@ -214,7 +212,7 @@ facilitée par l’adoption, dans le plus grand nombre possible d’Etats, de pr
 communs et de mesures semblables;
 Considérant qu’il serait, en particulier, nécessaire, à cet effet, que ces infractions
 fussent punissables par toutes les législations;
-Considérant que l’Arrangement du 18 mai 190418 et la Convention du 4 mai 191019
+Considérant que l’Arrangement du 18 mai 190417 et la Convention du 4 mai 191018
 contiennent les principes et les mesures essentiels en cette matière et qu’une application aussi complète et aussi généralisée que possible de ces Actes serait de nature
 à apporter un remède sérieux à la situation présente,
 Recommande au Conseil de la Société des Nations:
@@ -222,8 +220,8 @@ D’inviter de la façon la plus pressante tous les Membres de la Société et l
 Etats qui n’ont pas encore ratifié l’Arrangement du 18 mai 1904 et la Convention du
 4 mai 1910, ou qui n’y ont pas adhéré, à donner leur ratification ou leur adhésion à
 ces Actes.
+17
 18
-19
 
 RS 0.311.31
 RS 0.311.32
@@ -246,7 +244,7 @@ les limites légales, les actes préparatoires des délits prévus aux articles 
 Convention du 4 mai 1910.
 IV. La Conférence émet le vœu que le Conseil de la Société des Nations demande
 aux Etats parties aux Actes de 1904 et de 1910, ou prêts à y adhérer, de porter à 21
-ans révolus l’âge indiqué à la lettre B du Protocole de clôture de 191020, et de prévoir que cet âge sera considéré comme un minimum que l’on recommande aux Etats
+ans révolus l’âge indiqué à la lettre B du Protocole de clôture de 191019, et de prévoir que cet âge sera considéré comme un minimum que l’on recommande aux Etats
 d’élever encore.
 V. La Conférence, se référant à l’article 5 de la Convention du 4 mai 1910 et désireuse de voir assurer de la manière la plus complète la répression des infractions
 prévues aux articles 1 et 2 de cette Convention, émet le vœu que, s’il n’existe pas de
@@ -269,10 +267,8 @@ que les gouvernements interviennent auprès des administrations et des compagnie
 de transport pour assurer l’affichage gratuit, dans les stations de chemins de fer et
 dans les ports, d’annonces signalant aux femmes et aux jeunes filles les dangers de
 la traite et indiquant à quel endroit refuge et assistance leur sont réservés.
-IX. La Conférence émet le vœu que les Etats qui n’ont pas encore pris des mesures
-législatives ou administratives, concernant l’autorisation et la surveillance des agences et bureaux de placement, s’engagent à édicter des règlements dans ce sens, en
 
-20
+19
 
 6
 
@@ -283,10 +279,12 @@ Conv. de 1921
 
 0.311.33
 
+IX. La Conférence émet le vœu que les Etats qui n’ont pas encore pris des mesures
+législatives ou administratives, concernant l’autorisation et la surveillance des agences et bureaux de placement, s’engagent à édicter des règlements dans ce sens, en
 vue d’assurer la protection des femmes et des enfants cherchant du travail dans un
 autre pays.
 X. La Conférence émet le vœu que le Conseil de la Société des Nations charge, en
-application de l’article 23 (c) du Pacte21, le Secrétariat général de la Société de demander à tous les Membres de la Société et aux Etats qui sont parties contractantes
+application de l’article 23 (c) du Pacte20, le Secrétariat général de la Société de demander à tous les Membres de la Société et aux Etats qui sont parties contractantes
 de l’Arrangement de 1904 et de la Convention de 1910, de lui fournir annuellement
 un rapport sur les mesures prises ou projetées par eux, en vue de réprimer la traite
 des femmes et des enfants. Ces rapports seront communiqués in extenso ou en résumé à tous les Membres de la Société et aux parties contractantes des actes susdits,
@@ -308,13 +306,8 @@ Que les assesseurs représentent:
 1. Le Bureau international pour la répression de la traite;
 2. Une organisation internationale féminine;
 3. Les sociétés internationales suivantes, individuellement ou collectivement:
-a) Association juive pour la protection des jeunes filles;
-b) Association catholique internationale des œuvres de protection de la
-jeune fille;
-c) Fédération des Unions nationales des Amies de la jeune fille.
-Que la Commission consultative se réunisse selon les besoins sur l’invitation du
-Conseil de la Société des Nations.
-21
+
+20
 
 [RO 36 667]
 
@@ -324,6 +317,18 @@ Conseil de la Société des Nations.
 
 Répression de certains délits
 
+a)
+b)
+
+Association juive pour la protection des jeunes filles;
+Association catholique internationale des œuvres de protection de la
+jeune fille;
+Fédération des Unions nationales des Amies de la jeune fille.
+
+c)
+
+Que la Commission consultative se réunisse selon les besoins sur l’invitation du
+Conseil de la Société des Nations.
 Que les dépenses de chaque représentant soient à la charge de l’Etat ou de
 l’Association qu’il représente.
 Que la Commission se tienne en contact étroit, par l’intermédiaire des assesseurs,
@@ -343,16 +348,13 @@ les informer que ces vœux ont été soumis à l’examen d’une Commission sp�
 que les questions auxquelles ils se rapportent ont fait l’objet soit de délibérations,
 soit de décisions de la Conférence.
 La Conférence décide que deux exemplaires originaux de l’acte final, signés par les
-délégués, seront établis. L’un de ces exemplaires sera déposé aux archives du Secrétariat de la Société des Nations22 et l’autre mis à la disposition du Conseil.
+délégués, seront établis. L’un de ces exemplaires sera déposé aux archives du Secrétariat de la Société des Nations21 et l’autre mis à la disposition du Conseil.
 La Conférence exprime le vœu que le Conseil de la Société des Nations transmette le
 second exemplaire original au Gouvernement français, qui conserve dans ses archives l’Arrangement de 1904 et la Convention de 1910.
 Des copies certifiées conformes seront délivrées aux Membres de la Société et aux
 Etats représentés à la Conférence.
-En foi de quoi, les délégués ont signé le présent Acte.
-Fait à Genève, le cinq juillet mil neuf cent vingt et un, en deux exemplaires originaux.
-(Suivent les signatures)
 
-22
+21
 
 8
 
@@ -363,7 +365,11 @@ Voir la note à l’al. 1 de l’art. 9 de la convention.
 Suppression de la traite des femmes et des enfants –
 Conv. de 1921
 
-Champ d’application de la convention le 10 janvier 2002
+En foi de quoi, les délégués ont signé le présent Acte.
+Fait à Genève, le cinq juillet mil neuf cent vingt et un, en deux exemplaires originaux.
+(Suivent les signatures)
+
+Champ d'application le 31 janvier 200722
 Etats parties
 
 Ratification
@@ -386,8 +392,9 @@ Brésil
 Bulgarie
 Canada
 Chili
-Chine*
-Hong Kong
+Chine
+Hong Konga
+Macaob
 Chypre
 Colombie
 Cuba
@@ -397,21 +404,6 @@ Espagne
 Fidji
 Finlande
 France
-Ghana
-Grèce
-Hongrie
-Inde*
-Iran
-Iraq*
-Irlande
-Italie*
-Jamaïque
-Japon
-Liban
-Libye
-Luxembourg
-Macédoine
-Madagascar
 
 10 avril
 28 juin
@@ -430,6 +422,7 @@ Madagascar
 15 janvier
 24 février
 6 juin
+13 décembre
 16 mai
 8 novembre
 7 mai
@@ -439,21 +432,8 @@ Madagascar
 12 juin
 16 août
 1er mars
-7 avril
-9 avril
-25 avril
-28 juin
-28 mars
-15 mai
-18 mai
-30 juin
-30 juillet
-15 décembre
-2 juin
-17 février
-31 décembre
-18 janvier
-18 février
+
+22
 
 Entrée en vigueur
 
@@ -474,6 +454,7 @@ Entrée en vigueur
 1929
 1926
 1997
+1999
 1963 S
 1934
 1923
@@ -483,21 +464,6 @@ Entrée en vigueur
 1972 S
 1926 A
 1926 A
-1958 S
-1923
-1925
-1922
-1933
-1925 A
-1934 A
-1924
-1964 S
-1925
-1930 A
-1959 A
-1929 A
-1994 S
-1963 A
 
 10 avril
 28 juin
@@ -516,6 +482,7 @@ Entrée en vigueur
 15 janvier
 24 février
 1er juillet
+20 décembre
 16 août
 8 novembre
 7 mai
@@ -525,21 +492,6 @@ Entrée en vigueur
 10 octobre
 16 août
 1er mars
-5 mars
-9 avril
-25 avril
-28 juin
-28 mars
-15 mai
-18 mai
-30 juin
-6 août
-15 décembre
-2 juin
-17 février
-31 décembre
-17 septembre
-18 février
 
 1935
 1922
@@ -558,6 +510,7 @@ Entrée en vigueur
 1929
 1926
 1997
+1999
 1960
 1934
 1923
@@ -567,250 +520,305 @@ Entrée en vigueur
 1970
 1926
 1926
-1957
-1923
-1925
-1922
-1933
-1925
-1934
-1924
-1962
-1925
-1930
-1959
-1929
-1991
-1963
+
+Une version du champ d’application mise à jour est publiée sur le site web
+du DFAE (http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+
 9
 
 0.311.33
 
-Etats parties
-
 Répression de certains délits
+
+Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Ghana
+Grèce
+Hongrie
+Inde*
+Iran
+Iraq*
+Irlande
+Italie*
+Jamaïque
+Japon
+Liban
+Libye
+Luxembourg
+Macédoine
+Madagascar
 Malawi
-25 février
 Malte
-24 mars
 Maurice
-18 juillet
 Mexique
-10 mai
 Monaco
-18 juillet
-3 avril
+Monténégro
 Myanmar*
 Nicaragua
-12 décembre
 Norvège
-16 août
 Nouvelle-Zélande
-28 juin
 Pakistan
-12 novembre
 Pays-Bas
-19 septembre
 Antilles néerlandaises
-19 septembre
+Aruba
 Philippines
-30 septembre
 Pologne
-8 octobre
 Portugal
-1er décembre
-Roumanie
-5 septembre
-Royaume-Uni
-28 juin
-Gibraltar, Belize
-18 septembre
-Iles Falkland
-8 mai
-Iles Sous-le-Vent
-7 mars
-Iles du Vent (Grenade, SaintVincent-et-les Grenadines,
-Sainte-Lucie,
-La Dominique)
-18 septembre
-Russie
-18 décembre
-Sierra Leone
-13 mars
-Singapour
-7 juin
-Slovaquie
-28 mai
-Soudan
-1er juin
-Suède
-9 juin
-Suisse
-20 janvier
-Syrie
-2 juin
 République tchèque
-30 décembre
-13 juillet
-Thaïlande*
-Trinité-et-Tobago
-11 avril
-Turquie
-15 avril
-Uruguay
-21 octobre
-Yougoslavie
+Roumanie
+Royaume-Uni
+Gibraltar
+Iles Falkland
+Iles Sous-le-Vent
+Russie
+Serbie
+Sierra Leone
+Singapour
+Slovaquie
+Soudan
+
+7 avril
+1958 S
+9 avril
+1923
+25 avril
+1925
+28 juin
+1922
+28 mars
+1933
+15 mai
+1925 A
+18 mai
+1934 A
+30 juin
+1924
+30 juillet
+1964 S
+15 décembre 1925
+2 juin
+1930 A
+17 février
+1959 A
+31 décembre 1929 A
+18 janvier
+1994 S
+18 février
+1963 A
+25 février
+1966 A
+24 mars
+1967 S
+18 juillet
+1969 S
+10 mai
+1932 A
+18 juillet
+1931 A
+23 octobre
+2006 S
+3 avril
+1939 S
+12 décembre 1935 A
+16 août
+1922
+28 juin
+1922
+12 novembre 1947 S
+19 septembre 1923
+19 septembre 1923
+30 décembre 1985
+30 septembre 1954 A
+8 octobre
+1924
+1er décembre 1923
+30 décembre 1993 S
+5 septembre 1923
+28 juin
+1922
+18 septembre 1922 A
+8 mai
+1924 A
+7 mars
+1924 A
+18 décembre 1947 A
 2 mai
-Zambie
-26 mars
-Zimbabwe
-1er décembre
-*
+1929 A
+13 mars
+1962 S
+7 juin
+1966 S
+28 mai
+1993 S
+1er juin
+1932 A
+
+5 mars
+1957
+9 avril
+1923
+25 avril
+1925
+28 juin
+1922
+28 mars
+1933
+15 mai
+1925
+18 mai
+1934
+30 juin
+1924
+6 août
+1962
+15 décembre 1925
+2 juin
+1930
+17 février
+1959
+31 décembre 1929
+17 septembre 1991
+18 février
+1963
+25 février
+1966
+21 septembre 1964
+12 mars
+1968
+10 mai
+1932
+18 juillet
+1931
+3 juin
+2006
+1er avril
+1937
+12 décembre 1935
+16 août
+1922
+28 juin
+1922
+15 août
+1947
+19 septembre 1923
+19 septembre 1923
+1er janvier
+1986
+30 septembre 1954
+8 octobre
+1924
+1er décembre 1923
+1er janvier
+1993
+5 septembre 1923
+28 juin
+1922
+18 septembre 1922
+8 mai
+1924
+7 mars
+1924
+18 décembre 1947
+2 mai
+1929
+27 avril
+1961
+9 août
+1965
+1er janvier
+1993
+1er juin
+1932
 
 10
 
-Réserves et déclarations, voir ci-après.
-
-Entrée en vigueur
-
-1966 A
-1967 S
-1969 S
-1932 A
-1931 A
-1939 S
-1935 A
-1922
-1922
-1947 S
-1923
-1923
-1954 A
-1924
-1923
-1923
-1922
-1922 A
-1924 A
-1924 A
-
-25 février
-21 septembre
-12 mars
-10 mai
-18 juillet
-1er avril
-12 décembre
-16 août
-28 juin
-15 août
-19 septembre
-19 septembre
-30 septembre
-8 octobre
-1er décembre
-5 septembre
-28 juin
-18 septembre
-8 mai
-7 mars
-
-1966
-1964
-1968
-1932
-1931
-1937
-1935
-1922
-1922
-1947
-1923
-1923
-1954
-1924
-1923
-1923
-1922
-1922
-1924
-1924
-
-1922 A
-1947 A
-1962 S
-1966 S
-1993 S
-1932 A
-1925
-1926
-1930 A
-1993 S
-1922
-1966 S
-1937 A
-1924 A
-1929 A
-1973 S
-1998 S
-
-18 septembre
-18 décembre
-27 avril
-9 août
-1er janvier
-1er juin
-9 juin
-1er février
-2 juin
-1er janvier
-13 juillet
-31 août
-15 avril
-21 octobre
-2 mai
-24 octobre
-18 avril
-
-1922
-1947
-1961
-1965
-1993
-1932
-1925
-1926
-1930
-1993
-1922
-1962
-1937
-1924
-1929
-1964
-1980
+0.311.33
 
 Suppression de la traite des femmes et des enfants –
 Conv. de 1921
 
-0.311.33
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
+
+Suède
+Suisse
+Syrie
+Thaïlande*
+Trinité-et-Tobago
+Turquie
+Uruguay
+Zambie
+Zimbabwe
+
+9 juin
+1925
+20 janvier
+1926
+2 juin
+1930 A
+13 juillet
+1922
+11 avril
+1966 S
+15 avril
+1937 A
+21 octobre
+1924 A
+26 mars
+1973 S
+1er décembre 1998 S
+
+9 juin
+1er février
+2 juin
+13 juillet
+31 août
+15 avril
+21 octobre
+24 octobre
+18 avril
+
+*
+a
+
+b
+
+1925
+1926
+1930
+1922
+1962
+1937
+1924
+1964
+1980
+
+Réserves et déclarations, voir ci-après.
+Du 18 sept. 1922 jusqu’au 30 juin 1997, la convention était applicable à Hong Kong sur
+la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet
+1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration sino-britanique du 19 déc. 1984, les
+accords qui étaient applicables à Hong Kong avant sa rétrocession à la République populaire de Chine demeurent applicables à la RAS Hong Kong.
+Du 11 août 1999 au 19 déc. 1999, la convention était applicable à Macao sur la base
+d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
+devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
+En vertu de la déclaration chinoise du 30 déc. 1985, la convention est également applicable à la RAS Macao à partir du 20 déc. 1999.
 
 Réserves et déclarations
-Chine
-Jusqu’au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une
-déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
-Hong Kong est devenue une Région administrative spéciale (RAS) de la République
-populaire de Chine. En vertu de la déclaration sino-britanique du 19 décembre 1984,
-les accords qui étaient applicable à Hong Kong avant sa rétrocession à la République
-populaire de Chine demeurent applicables à la RAS Hong Kong.
 Inde
-L'Inde se réserve entièrement le droit de substituer l’âge de seize ans ou tout âge
+L’Inde se réserve entièrement le droit de substituer l’âge de seize ans ou tout âge
 plus élevé qui pourra être fixé ultérieurement à la limite d’âge prescrite au paragraphe B du protocole final de la convention du 4 mai 191023 et à l’article 5 de la Convention de 1921.
 Iraq
 Le Gouvernement de l’Irak désire se réserver le droit de fixer l’âge limite au-dessous
@@ -818,22 +826,25 @@ de celui qui est spécifié à l’article 5 de la Convention.
 Italie
 Sous réserve que la limite d’âge des femmes et des enfants indigènes, indiquée à
 l’article 5, soit réduite de 21 ans révolus à 16 ans révolus.
-Myanmar
-Même réserve que l'Inde.
-Thaïlande
-La Thaïlande fait des réserves sur la limite d’âge prescrite au paragraphe B du protocole final de la Convention de 191024 et de l’article 5 de la présente Convention, en
-tant qu’ils s’appliquent aux ressortissants du Siam (Thaïlande).
 
 23
-24
 
-RS 0.311.32 in fine.
 RS 0.311.32 in fine.
 
 11
 
 0.311.33
 
+Répression de certains délits
+
+Myanmar
+Même réserve que l’Inde.
+Thaïlande
+La Thaïlande fait des réserves sur la limite d’âge prescrite au paragraphe B du protocole final de la Convention de 191024 et de l’article 5 de la présente Convention, en
+tant qu’ils s’appliquent aux ressortissants du Siam (Thaïlande).
+
+24
+
 12
 
-Répression de certains délits
+RS 0.311.32 in fine.
