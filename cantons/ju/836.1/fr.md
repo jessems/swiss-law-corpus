@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "836.1"
 title: "Loi sur les allocations familiales"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/47437/fr"
+version: "2007-01-31"
+source: "https://www.lexfind.ch/tolv/47439/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8910"
 format: "pdf"
 ---
@@ -45,35 +45,41 @@ mois.
 Les salariés dont l'occupation n'est que partielle ont droit à des
 allocations proportionnelles. En cas de réduction d'horaire ou
 d'intempéries, au sens de la loi fédérale sur l'assurance-chômage3), ils
-bénéficient de la totalité des allocations familiales.
+bénéficient de la totalité des allocations familiales. Les salariés qui, en
+raison de leur situation personnelle, ne peuvent exercer d’activité
+lucrative qu’à temps partiel à raison d’un taux d’activité égal ou supérieur
+à 20 %, ont également droit aux allocations familiales entières.19)
 5
 
 Les salariés étrangers dont les enfants sont domiciliés hors de Suisse
 n'ont droit qu'aux allocations prévues aux articles 8 et 12.
-6
-
-La personne qui, en raison de sa situation personnelle, ne peut exercer
-d'activité lucrative, ou ne peut en exercer une qu'à temps partiel, a droit
-aux allocations familiales entières.
 
 1
 
 836.1
 
+6
+
+La personne qui, en raison de sa situation personnelle, ne peut exercer
+d'activité lucrative, ou ne peut en exercer une qu'à temps partiel à raison
+d’un taux d’activité inférieur à 20 %, a droit aux allocations familiales
+entières.19)
 Exceptions
 
 Art. 2 1 N'a pas droit aux allocations familiales :
-a) celui qui collabore à l'entreprise de son conjoint en vertu de son
-obligation de contribuer à l'entretien de la famille;
-b) celui qui est soumis au régime des allocations familiales agricoles en
-vertu des législations fédérale et cantonale;
-c) celui qui est au bénéfice d'allocations versées sur la base de toute
+a)17) celui qui collabore à l'entreprise de son conjoint ou de son
+partenaire enregistré en vertu de son obligation de contribuer à
+l'entretien de la famille;
+b)
+celui qui est soumis au régime des allocations familiales agricoles
+en vertu des législations fédérale et cantonale;
+c)
+celui qui est au bénéfice d'allocations versées sur la base de toute
 autre réglementation.
 2
 
 Le travail accompli pendant les loisirs ne donne pas droit non plus aux
 allocations familiales, même s'il est rétribué.
-
 Employeurs
 assujettis
 
@@ -113,18 +119,18 @@ au moins égales à celles prévues par la présente loi.
 Les conditions auxquelles est subordonnée la dispense sont définies
 par voie d'ordonnance.
 
+2
+
+836.1
+
 Révocation de la
 dispense
 
 Art. 6 La dispense est révoquée par le Département lorsque les
 conditions auxquelles elle est subordonnée viennent à faire défaut ou si
 les bénéficiaires le proposent.
-
-2
-
-836.1
-
 CHAPITRE II : Allocations familiales
+
 Genre
 d'allocations
 familiales
@@ -171,11 +177,15 @@ L'allocation est également versée jusqu'à l'âge de 25 ans révolus pour
 les enfants incapables d'exercer une activité lucrative pour cause de
 maladie ou d'infirmité, pour autant qu'ils ne touchent pas une rente
 entière d'invalidité.
-
 4
 
 Le versement de l'allocation de formation professionnelle supprime le
 droit à l'allocation pour enfant.
+
+3
+
+836.1
+
 Allocation de
 naissance
 
@@ -187,11 +197,6 @@ d'accueil
 
 Art. 11 1 L'enfant mineur placé en vue d'adoption au sens du Code civil
 suisse donne droit à une allocation unique de 600 francs.
-
-3
-
-836.1
-
 2
 
 Cette allocation est versée au moment où l'enfant mineur est accueilli
@@ -224,11 +229,12 @@ Art. 14 L'allocation est versée à l'ayant droit.
 Droit aux
 allocations15)
 
-Art. 1515) Lorsque les personnes pouvant prétendre à des allocations
+Art. 1515)17) Lorsque les personnes pouvant prétendre à des allocations
 sont toutes deux salariées ou sans activité lucrative, et quel que soit leur
 statut (mariées, séparées par convention ou décision judiciaire,
-divorcées ou personnes vivant en union libre), il ne peut en aucun cas
-être perçu plus d'une allocation entière par enfant.
+divorcées, liées par un partenariat enregistré ou personnes vivant en
+union libre), il ne peut en aucun cas être perçu plus d'une allocation
+entière par enfant.
 
 a) Ayants droit
 salariés dans le
@@ -246,21 +252,20 @@ l'extérieur
 Art. 15b16) 1 Lorsqu'un ayant droit salarié dans le Canton est en
 concours avec une autre personne pouvant prétendre à des allocations
 pour enfant dans un autre canton ou à l'étranger, il est versé une demiallocation à l'ayant droit travaillant dans le Canton.
-2
-
-Il n'est pas versé d'allocation si la personne travaillant à l'extérieur du
-Canton obtient ou est en droit d'obtenir une pleine allocation.
-
-3
-
-Le versement d'allocations différentielles selon le droit communautaire
-porte sur la différence entre la demi-allocation selon la législation
-jurassienne et la demi-allocation selon le droit étranger.
 
 4
 
 836.1
 
+2
+
+Il n'est pas versé d'allocation si la personne travaillant à l'extérieur du
+Canton obtient ou est en droit d'obtenir une pleine allocation.
+3
+
+Le versement d'allocations différentielles selon le droit communautaire
+porte sur la différence entre la demi-allocation selon la législation
+jurassienne et la demi-allocation selon le droit étranger.
 c) Personnes
 sans activité
 lucrative
@@ -279,7 +284,6 @@ auquel est confiée la garde de l'enfant.
 
 En cas de garde partagée de l'enfant, le lieu de résidence prépondérant
 de ce dernier est déterminant pour le droit aux allocations.
-
 3
 
 Il n'est pas versé d'allocation lorsqu'un ayant droit dans le Canton est
@@ -310,6 +314,11 @@ déterminants pour l'assurance-vieillesse et survivants.
 
 La caisse d'allocations familiales fixe chaque année le taux de la
 cotisation et en règle la perception.
+
+5
+
+836.1
+
 4
 
 Les dispositions de la loi fédérale sur l’assurance-vieillesse et
@@ -324,11 +333,6 @@ familiales
 Art. 18 1 L'employeur tenu à cotisation doit s'annoncer, dans un délai de
 trois mois à compter du début de son assujettissement, à la caisse
 d'allocations familiales de son choix.
-
-5
-
-836.1
-
 2
 
 Tous les employeurs soumis à cotisations qui ne s'affilient pas à une
@@ -364,6 +368,11 @@ versements; il ne dépassera pas le double des dépenses annuelles.
 Les décisions de la caisse sont communiquées, par écrit, à tous les
 intéressés, notamment à l'allocataire avec indication des motifs et des
 possibilités de recours.
+
+6
+
+836.1
+
 SECTION 2 : Caisse cantonale d'allocations familiales
 Création et
 gestion
@@ -377,11 +386,6 @@ est à Saignelégier.
 L'administration de la Caisse est, au sens de l'article 63, alinéa 4, de la
 loi fédérale sur l'assurance-vieillesse et survivants, confiée à la Caisse
 de compensation du canton du Jura.
-
-6
-
-836.1
-
 4
 
 L'organisation, l'exécution, la surveillance, la responsabilité, la revision,
@@ -414,13 +418,30 @@ Le taux des cotisations des employeurs et le versement au fonds de
 réserve sont fixés par le Gouvernement.
 3
 
-Les allocations versées aux personnes sans activité lucrative sont à la
-charge des caisses reconnues. La Caisse cantonale d'allocations
-familiales établit un décompte annuel à l'intention du Gouvernement.
+Les allocations versées aux personnes sans activité lucrative au sens
+de l’article premier, alinéa 6, sont à la charge de l’Etat.19)
 4
 
-La clef de répartition entre les caisses est définie par voie
-d'ordonnance.
+Les frais d’administration résultant, pour la Caisse cantonale
+d’allocations familiales, de l’application de l’article premier, alinéa 6, sont
+à la charge de l’Etat.19)
+
+7
+
+836.1
+
+5
+
+L’Etat verse les montants nécessaires à la Caisse cantonale
+d’allocations familiales, afin de lui permettre de payer les allocations
+familiales aux personnes sans activité lucrative et d’accomplir les tâches
+administratives y relatives.20)
+6
+
+Les dépenses de l’Etat pour les allocations familiales aux personnes
+sans activité lucrative sont réparties entre l’Etat et les communes selon
+les dispositions de la loi concernant la péréquation financière21)
+applicables à l’action sociale.20)
 SECTION 3 : Caisses privées d'allocations familiales
 Reconnaissance
 
@@ -432,11 +453,6 @@ et suivants de la loi fédérale sur l'assurance-vieillesse et survivants.
 
 Il appartient au Gouvernement de prononcer cette reconnaissance ou
 de la retirer.
-
-7
-
-836.1
-
 Conditions
 
 Art. 24 1 Pour être reconnue, une caisse doit notamment disposer des
@@ -459,6 +475,17 @@ Règlement de la
 caisse
 
 Art. 26 Les caisses privées d'allocations familiales doivent établir :
+a) leur qualité de personne juridique;
+b) le siège de la caisse; si la caisse a son siège hors du Canton, un
+domicile élu doit être désigné dans celui-ci;
+c) l'organisation interne de la caisse;
+d) le genre et le montant des cotisations et allocations, ainsi que les
+principes de la perception;
+e) la revision de la caisse et le contrôle des employeurs.
+
+8
+
+836.1
 
 Obligation
 d'annoncer
@@ -470,21 +497,13 @@ modification survenue dans celui-ci.
 Responsabilité
 
 Art. 28 Les associations fondatrices répondent :
-
-a) leur qualité de personne juridique;
-b) le siège de la caisse; si la caisse a son siège hors du Canton, un
-domicile élu doit être désigné dans celui-ci;
-c) l'organisation interne de la caisse;
-d) le genre et le montant des cotisations et allocations, ainsi que les
-principes de la perception;
-e) la revision de la caisse et le contrôle des employeurs.
-
 a) des dommages causés par les actes illicites commis dans l'exercice
 de leurs fonctions par les organes et par un fonctionnaire ou employé
 de leur caisse;
 b) des dommages résultant d'une violation des prescriptions,
 intentionnelle ou due à une négligence grave, par les organes ou par
 tout fonctionnaire ou employé de leur caisse.
+
 Rapports et
 obligation de
 renseigner
@@ -493,12 +512,8 @@ Art. 29 Les caisses privées d'allocations familiales communiquent sans
 délai au Département tout changement de leur règlement. Le
 Département peut exiger la production des rapports et décomptes
 annuels, des rapports de revision ainsi que d'autres renseignements.
-
-8
-
-836.1
-
 SECTION 4 : Prescriptions communes
+
 Versement des
 allocations
 
@@ -513,7 +528,6 @@ Les caisses d'allocations familiales sont autorisées à confier aux
 employeurs le soin de procéder aux versements. Ces employeurs ont
 l'obligation de présenter périodiquement le décompte des cotisations et
 des allocations versées, établi selon les instructions de leur caisse.
-
 Réclamation
 d'allocations non
 touchées
@@ -529,6 +543,11 @@ restituer.
 
 La caisse peut renoncer à la restitution lorsque l'intéressé était de
 bonne foi et que cette mesure constituerait un cas de rigueur.
+
+9
+
+836.1
+
 3
 
 Le droit d'exiger la restitution se prescrit par un an à compter du
@@ -552,11 +571,6 @@ dispositions légales.
 Les organes de revision sont tenus de satisfaire aux conditions exigées
 par la loi fédérale sur l'assurance-vieillesse et survivants concernant la
 revision des caisses AVS et les contrôles d'employeurs.
-
-9
-
-836.1
-
 Obligation de
 garder le secret
 
@@ -580,13 +594,17 @@ application de la présente loi sont sujettes à recours devant la Chambre
 des assurances du Tribunal cantonal.
 2
 
-Pour le surplus, le Code de procédure administrative7) s'applique.
-
 Exécution
+
+Pour le surplus, le Code de procédure administrative7) s'applique.
 
 Art. 37 Les décisions passées en force des caisses d'allocations
 familiales sont assimilées à un jugement exécutoire au sens de l'article
 80 de la loi fédérale sur la poursuite pour dettes et la faillite8).
+
+10
+
+836.1
 
 Infraction aux
 prescriptions
@@ -607,14 +625,10 @@ revenait pas,
 celui qui, en qualité d'employeur, aura contrevenu sciemment aux
 devoirs que lui impose la présente loi,
 celui qui aura enfreint l'obligation de garder le secret,
-sera puni de l'emprisonnement ou de l'amende.
+sera puni d'une amende d’un montant de 50 000 francs au plus.18)
 2
 
 Il incombe au gérant de la caisse de dénoncer les infractions.
-
-10
-
-836.1
 
 Commission
 consultative
@@ -649,6 +663,11 @@ Art. 7
 …10)
 Art. 7a
 Abrogé
+
+11
+
+836.1
+
 Art. 8
 …10)
 Art. 16, al. 3
@@ -663,10 +682,6 @@ Art. 5, al. 1, première phrase
 …12)
 Art. 12, al. 1, première phrase
 …12)
-
-11
-
-836.1
 Art. 17, al. 1
 …12)
 3
@@ -685,6 +700,26 @@ Art. 14, lettre d
 …10)
 Art. 18
 …10)
+Art. 43a20) 1 Les allocations versées antérieurement à l’entrée en
+vigueur de la présente modification aux personnes sans activité lucrative
+telles que définies à l’article premier, alinéa 6, qui n’ont pas fait l’objet
+d’une répartition entre les caisses reconnues, sont à la charge de l’Etat.
+
+12
+
+836.1
+
+2
+
+Les frais d’administration résultant, pour la Caisse cantonale
+d’allocations familiales, de l’application de l’alinéa 1 sont à la charge de
+l’Etat.
+3
+
+L’Etat verse les montants nécessaires à la Caisse cantonale
+d’allocations familiales, afin de lui permettre de payer les allocations
+familiales concernées et d’accomplir les tâches administratives y
+relatives.
 Référendum
 
 Art. 44 La présente loi est soumise au référendum facultatif.
@@ -701,10 +736,6 @@ AU NOM DU PARLEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 Le président : Jean-Michel Conti
 Le secrétaire : Jean-Claude Montavon
-
-12
-
-836.1
 
 1)
 
@@ -737,9 +768,31 @@ RSJU 410.251.1
 15)
 Nouvelle teneur selon le ch. l de la loi du 8 décembre 2004, en vigueur depuis le
 1er janvier 2005
-16)
-Introduit par le ch. l de la loi du 8 décembre 2004, en vigueur depuis le 1er janvier
-2005
 2)
 
 13
+
+836.1
+
+16)
+
+Introduit par le ch. l de la loi du 8 décembre 2004, en vigueur depuis le 1er janvier
+2005
+17)
+Nouvelle teneur selon le ch. XXlX de la loi du 22 novembre 2006 portant application
+de la loi fédérale sur le partenariat enregistré entre personnes du même sexe (RSJU
+211.2), en vigueur depuis le 1er janvier 2007
+18)
+Nouvelle teneur selon le ch. XXll de la loi du 22 novembre 2006 modifiant les actes
+législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier
+2007
+19)
+Nouvelle teneur selon le ch. l de la loi du 22 novembre 2006, en vigueur depuis le
+31 janvier 2007
+20)
+Introduit par le ch. l de la loi du 22 novembre 2006, en vigueur depuis le 31 janvier
+2007
+21)
+RSJU 651
+
+14
