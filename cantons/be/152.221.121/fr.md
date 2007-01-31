@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/127459/fr"
+version: "2007-02-01"
+source: "https://www.lexfind.ch/tolv/127469/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -94,73 +94,69 @@ d
 
 e
 
-Foyer scolaire Schloss Erlach,
+Foyer scolaire Schloss Erlach (FSSE), [Teneur du 22. 11. 2006]
 
 f
 
-Foyer scolaire Landorf-Schlössli à Köniz et Kehrsatz,
+Foyer scolaire Landorf-Schlössli de Köniz et Kehrsatz (FSLS), [Teneur du 22. 11. 2006]
 
 g
 
-Ecole cantonale de logopédie de Münchenbuchsee (ELM).
+Ecole cantonale de logopédie de Münchenbuchsee (ECLM). [Teneur du 22. 11. 2006]
 
 Art. 4
 Commissions
 1 Les commissions permanentes suivantes instituées par la législation spéciale sont attribuées à la Direction de la santé
 
-publique et de la prévoyance sociale:
+publique et de la prévoyance sociale: [Alinéa 1 selon teneur du 22. 11. 2006]
 a
 
 Commission de surveillance des cliniques psychiatriques,
 
 b
 
-Commission spécialisée pour l'optique, [Teneur du 24. 10. 2001]
+Commission spécialisée pour l'optique,
 
 c
 
-Commission spécialisée pour la psychothérapie, [Teneur du 24. 10. 2001]
+Commission spécialisée pour la psychothérapie,
 
 d
 
-Comités des foyers scolaires cantonaux et de l'Ecole cantonale de logopédie de Münchenbuchsee,
+Commission spécialisée pour les médecines douces,
 
 e
 
-Commission cantonale d'éthique,
+Comités des foyers scolaires cantonaux et de l'Ecole cantonale de logopédie de Münchenbuchsee,
 
 f
 
-... [Abrogée le 30. 11. 2005]
+Commission cantonale d'éthique,
 
 g
 
-Commission spécialisée pour les soins infirmiers, [Teneur du 24. 10. 2001]
+Commission cantonale pour le service médical scolaire,
 
 h
 
-Commission cantonale pour le service médical scolaire,
+Commission cantonale de lutte contre les toxicomanies,
 
 i
 
-Commission cantonale de lutte contre les toxicomanies,
+Commission des soins psychiatriques,
 
 k
 
-Commission de médecine préventive,
+Commission des soins préhospitaliers,
 
 l
 
-Collège de santé,
+Commission de consultation prévue par la LASoc,
 
-m ... [Abrogée le 26. 10. 2005]
+m Collège de santé,
 n
 
-Commission spécialisée pour les médecines douces, [Introduite le 24. 10. 2001]
-
-o
-
-Commission de consultation prévue par la LASoc. [Introduite le 3. 8. 2005]
+Commission des soins hospitaliers.
 
 2 Le Conseil-exécutif et la Direction de la santé publique et de la prévoyance sociale peuvent constituer d'autres
 
@@ -199,8 +195,10 @@ les autres questions d'organisation au sein de la Direction.
 
 3 Il ou elle approuve les règlements d'organisation du Secrétariat général et des offices ainsi que le descriptif de poste
 
-du secrétaire général ou de la secrétaire générale, de son suppléant ou de sa suppléante, des chefs ou cheffes d'offices
-et des directeurs ou directrices des unités administratives assimilées.
+du secrétaire général ou de la secrétaire générale, des secrétaires généraux adjoints ou des secrétaires générales
+adjointes, des chefs ou cheffes d'offices et des directeurs ou directrices des unités administratives assimilées. [Teneur
+du 22. 11. 2006]
+
 Art. 6
 Secrétaire général ou secrétaire générale, chefs ou cheffes d'office
 
@@ -230,8 +228,8 @@ soumettent au directeur ou à la directrice;
 
 c
 
-traite, en collaboration avec les offices compétents, toutes les questions ayant une importance fondamentale
-pour la politique sanitaire et sociale;
+traite, en collaboration avec les offices, toutes les questions ayant une importance fondamentale pour la
+politique sanitaire et sociale; [Teneur du 22. 11. 2006]
 
 d
 
@@ -308,18 +306,64 @@ la reprographie, les fournitures, l'intendance et les services techniques;
 
 i
 
-effectue des contrôles de résultats des subventions cantonales.
+organise le relevé des statistiques fédérales obligatoires des établissements de santé, encadre l'élaboration
+des rapports en matière sociale et de santé publique et conseille les offices pour le relevé des données et la
+méthode d'évaluation. [Teneur du 22. 11. 2006]
+
+Art. 8a [Introduit le 22. 11. 2006]
+3. Tâches dans le domaine de la psychiatrie
+1 Le Secrétariat général s'occupe du domaine de la psychiatrie relevant de la Direction (Service de coordination pour la
+
+psychiatrie).
+2 Dans le cadre de l’exécution de la législation sur les soins hospitaliers en matière de psychiatrie, il est en particulier
+
+compétent pour
+a
+
+la conception et la mise en œuvre de la planification des soins,
+
+b
+
+l'élaboration des contrats conclus avec les fournisseurs de prestations,
+
+c
+
+l'examen et le suivi des projets d'investissement,
+
+d
+
+la fixation du montant des rétributions des prestations fournies et des investissements lors des décomptes
+finaux,
+
+e
+
+le contrôle de l'utilisation des rétributions accordées sur le plan de la légalité et de l'économicité,
+
+f
+
+la surveillance des fournisseurs de prestations,
+
+g
+
+l'exécution de la loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal),
+
+h
+
+l'octroi et le retrait d'autorisations,
+
+i
+
+les conseils et l'information aux fournisseurs de prestations, notamment en matière de finances, de
+comptabilité et de personnel.
 
 Art. 9
-
-3. Autres tâches
+4. Autres tâches [Teneur du 22. 11. 2006]
 Le Secrétariat général
 a
 
-s'occupe du domaine de la psychiatrie relevant de la Direction et coordonne les tâches attribuées au canton
-conformément au chapitre VI de la loi du 22 novembre 1989 sur la privation de liberté à des fins d'assistance
-et sur d'autres mesures de l'assistance personnelle [RSB 213.316] (Service de coordination pour la
-psychiatrie);
+coordonne les tâches attribuées au canton conformément à l’article 52 de la loi du 22 novembre 1989 sur la
+privation de liberté à des fins d'assistance et sur d'autres mesures de l'assistance personnelle [RSB 213.316],
+[Teneur du 22. 11. 2006]
 
 b
 
@@ -388,7 +432,8 @@ personnes âgées et handicapées.
 a
 
 la conception et la mise en œuvre de stratégies d'assistance et l'établissement de planifications dans son
-domaine de compétence,
+domaine de compétence, incluant les places nécessaires pour la formation et le perfectionnement, [Teneur du
+22. 11. 2006]
 
 b
 
@@ -421,9 +466,8 @@ la surveillance des institutions pour personnes âgées et handicapées et des p
 
 h
 
-l'exécution, dans son domaine de spécialité, de la loi fédérale du 18 mars 1994 sur l'assurance-maladie
-(LAMal) [RS 832.10], pour autant que la compétence ne relève pas du Service de la tarification sociale du
-Secrétariat général, [Teneur du 24. 10. 2001]
+l'exécution, dans son domaine de spécialité, de la loi fédérale sur l'assurance-maladie, pour autant que la
+compétence ne relève pas du Service de la tarification sociale du Secrétariat général, [Teneur du 22. 11. 2006]
 
 i
 
@@ -528,63 +572,56 @@ Office des hôpitaux (ODH)
 1 L'Office des hôpitaux exécute les tâches incombant au canton en vertu de la législation sur les hôpitaux et de la
 
 législation sur la santé publique, pour autant qu'elles ne relèvent pas d'un autre office.
-2 Il est en particulier compétent pour
+2 Dans le cadre de l'exécution de la législation sur les soins hospitaliers en matière de soins somatiques, il est en
 
+particulier compétent pour [Alinéa 2 selon teneur du 22. 11. 2006]
 a
 
-la conception et la mise en œuvre de stratégies d'assistance et l'élaboration de planifications dans le secteur
-hospitalier, incluant les places nécessaires pour la formation et le perfectionnement dans ce domaine, [Teneur
-du 26. 10. 2005]
+la conception et la mise en œuvre de la planification des soins, incluant les prestations de formation et de
+perfectionnement,
 
 b
 
-... [Abrogée le 26. 10. 2005]
+l'élaboration des contrats conclus avec les fournisseurs de prestations,
 
 c
 
-la mise en place, dans son domaine de spécialité, d'un système de financement efficace et économique,
+l'examen et le suivi des projets d'investissement,
 
 d
 
-l'élaboration des bases de données nécessaires au pilotage ainsi qu'à la planification et la gestion d'un
-système de controlling,
+la fixation du montant des rétributions des prestations fournies et des investissements lors des décomptes
+finaux,
 
 e
 
-l'examen et le suivi des projets de construction et d'équipement dans le secteur hospitalier,
+le contrôle de l'utilisation des rétributions accordées sur le plan de la légalité et de l'économicité,
 
 f
 
-la fixation des subventions de construction et d'exploitation versées aux institutions subventionnées relevant
-de son domaine et le contrôle de leur utilisation sur le plan de la légalité et de l'économicité,
+l'élaboration des décisions tarifaires dans le domaine sanitaire (Service de tarification),
 
 g
 
-... [Abrogée le 26. 10. 2005]
+la surveillance des fournisseurs de prestations,
 
 h
 
-les tarifs dans le domaine sanitaire (Service de tarification),
+l'exécution de la loi fédérale sur l'assurance-maladie,
 
 i
 
-la surveillance des institutions soumises aux législations sur les soins hospitaliers et sur la santé publique, à
-l'exception des cliniques psychiatriques, [Teneur du 26. 10. 2005]
+l'octroi et le retrait d'autorisations,
 
 k
 
-l'exécution, dans son domaine de spécialité, de la loi fédérale sur l'assurance-maladie,
+la préparation et l'exécution, dans son domaine de spécialité, des accords intercantonaux sur la rétribution des
+prestations réciproques,
 
 l
 
-les autorisations relevant de son domaine,
-
-m la préparation et l'exécution, dans son domaine de spécialité, des accords intercantonaux sur la rétribution des
-prestations réciproques dans le domaine des hôpitaux et des écoles,
-n
-
-les conseils et l'information aux hôpitaux, notamment en matière de finances, de comptabilité et de personnel.
-[Teneur du 26. 10. 2005]
+les conseils et l'information aux fournisseurs de prestations, notamment en matière de finances, de
+comptabilité et de personnel.
 
 Art. 14
 Office du pharmacien cantonal (OPHC)
@@ -634,7 +671,6 @@ accessoire.
 
 Art. 15
 Office du médecin cantonal (OMC)
-
 1 L'Office du médecin cantonal traite les affaires qui lui sont attribuées par la législation et participe à celles qui font
 
 appel à sa compétence d'expert.
@@ -667,8 +703,7 @@ la surveillance du service médical scolaire,
 
 g
 
-le service sanitaire coordonné ainsi que les aspects sanitaires du service de secours en cas de catastrophe et
-du service de sauvetage,
+le service sanitaire coordonné, [Teneur du 22. 11. 2006]
 
 h
 
@@ -690,7 +725,7 @@ l
 la reconnaissance de la formation de logopédiste au sens de l'article 50 de l'ordonnance du 27 juin 1995 sur
 l'assurance-maladie (OAMal) [RS 832.102], [Teneur du 24. 10. 2001]
 
-m les autres autorisations relevant de son domaine, [Introduite le 24. 10. 2001]
+m l'octroi et le retrait d'autorisations, [Teneur du 22. 11. 2006]
 n
 
 l'exécution des articles 119 et 120 du Code pénal suisse du 21 décembre 1937 (CP) [RS 311.0] (interruption
@@ -708,7 +743,47 @@ la réception des annonces effectuées en vertu de l’article 10, alinéa 2 de 
 sur les conditions et la procédure régissant la stérilisation de personnes (loi sur la stérilisation) [RS 211.111.1].
 [Introduite le 3. 8. 2005]
 
-3 La personne exerçant la fonction de médecin cantonal doit être titulaire du diplôme fédéral de médecine.
+3 L'Office du médecin cantonal est compétent pour l'exécution des dispositions de la législation sur les soins
+
+hospitaliers concernant la fourniture de soins préhospitaliers, en particulier pour [Alinéa 3 selon teneur du 22. 11. 2006]
+a
+
+la conception et la mise en œuvre de la planification des soins,
+
+b
+
+l'élaboration des contrats conclus avec les fournisseurs de prestations,
+
+c
+
+l'examen et le suivi des projets d'investissement,
+
+d
+
+la fixation du montant des rétributions des prestations fournies et des investissements lors des décomptes
+finaux,
+
+e
+
+le contrôle de l'utilisation des rétributions accordées sur le plan de la légalité et de l'économicité,
+
+f
+
+la surveillance des prestataires de soins préhospitaliers,
+
+g
+
+la préparation et l'exécution, dans son domaine de spécialité, des accords intercantonaux sur la rétribution des
+prestations réciproques,
+
+h
+
+les conseils et l'information aux fournisseurs de prestations, notamment en matière de finances, de
+comptabilité et de personnel.
+
+4 La personne exerçant la fonction de médecin cantonal doit être titulaire du diplôme fédéral de médecine. [Ancien
+
+alinéa 3]
 
 Art. 16
 Laboratoire cantonal (LC)
@@ -719,16 +794,21 @@ sa compétence d'expert.
 
 protection de l'environnement (loi sur la protection de l'environnement, LPE) [RS 814.01], il coordonne l'exécution des
 dispositions y relatives. [Teneur du 24. 10. 2001]
-3 Il est en particulier compétent pour [Ancien alinéa 2]
+3 Il est en particulier compétent pour
 
 a
 
-le contrôle des denrées alimentaires, de l'eau potable et des objets usuels dans les limites fixées par la
-législation sur les denrées alimentaires,
+l’exécution du contrôle des denrées alimentaires et de l'eau potable, de l'ordonnance fédérale du 23 novembre
+2005 sur la production primaire (OPPr) [RS 916.020], de l'ordonnance du DFE du 23 novembre 2005
+concernant l'hygiène dans la production primaire (OHyPPr) [RS 916.020.1], de l'ordonnance du DFE du 23
+novembre 2005 réglant l'hygiène dans la production laitière (OHyPL) [RS 916.351.021.1] ainsi que du contrôle
+des objets usuels dans les limites fixées par la législation sur les denrées alimentaires, [Teneur du 22. 11. 2006]
 
 b
 
-la surveillance du commerce des toxiques,
+l'exécution de la législation fédérale sur les produits chimiques conformément aux dispositions de l'ordonnance
+du 24 mai 2006 portant introduction à la loi fédérale sur les produits chimiques (OiLChim) [RSB 813.151],
+[Teneur du 22. 11. 2006]
 
 c
 
@@ -737,10 +817,10 @@ piscines [RSB 815.171], [Teneur du 23. 10. 2002]
 
 d
 
-l'exécution de l'ordonnance du 9 juin 1986 sur les substances dangereuses pour l'environnement (ordonnance
-sur les substances, Osubst) [RS 814.013] et de l'ordonnance du 27 février 1991 sur la protection contre les
-accidents majeurs (ordonnance sur les accidents majeurs, OPAM) [RS 814.012], pour autant qu'elle ne
-ressortisse pas à un autre office,
+l'exécution de l'ordonnance fédérale du 27 février 1991 sur la protection contre les accidents majeurs
+(ordonnance sur les accidents majeurs, OPAM) [RS 814.012] conformément aux dispositions de l'ordonnance
+du 22 septembre 1993 d'introduction de l'ordonnance fédérale sur les accidents majeurs (OiOPAM) [RSB
+820.131], [Teneur du 22. 11. 2006]
 
 e
 
@@ -758,9 +838,11 @@ dangereuses par route, par rail ou par voie navigable (ordonnance sur les consei
 
 g
 
-l'exécution de l'ordonnance du 26 novembre 2003 [Teneur du 3. 8. 2005] relative à la déclaration de produits
-agricoles issus de modes de production interdits en Suisse (ordonnance agricole sur la déclaration, OAgrD)
-[RS 916.51],
+l'exécution de l'ordonnance fédérale du 26 novembre 2003 relative à la déclaration de produits agricoles issus
+de modes de production interdits en Suisse (ordonnance agricole sur la déclaration, OAgrD) [RS 916.51] ainsi
+que pour le contrôle du commerce des vins des vignerons-encaveurs et des vigneronnes-encaveuses
+conformément aux dispositions de l'ordonnance du 29 mai 1996 sur la viticulture (OVit) [RSB 916.141.111],
+[Teneur du 22. 11. 2006]
 
 h
 
@@ -769,7 +851,7 @@ des engrais [RS 916.171], [Teneur du 23. 10. 2002]
 
 i
 
-l'inspection de l'assurance-qualité pour la production et le traitement du lait, [Ancienne lettre h]
+... [Abrogée le 22. 11. 2006]
 
 k
 
@@ -809,8 +891,8 @@ publique et de la prévoyance sociale;
 
 c
 
-sont dirigés par un directeur ou une directrice, ou par une direction collégiale, dont la suppléance est définie
-par le règlement interne.
+sont dirigés par un directeur ou une directrice, dont la suppléance est définie par le règlement interne. [Teneur
+du 22. 11. 2006]
 
 5. Personnel
 Art. 20
@@ -830,8 +912,13 @@ sept chefs ou cheffes d'office,
 
 d
 
-trois directeurs ou directrices dans les trois cliniques psychiatriques cantonales et trois directeurs ou
-directrices dans les trois autres unités administratives assimilées. [Teneur du 26. 10. 2005]
+un président ou une présidente de la Direction des SPU ainsi qu'un directeur ou une directrice de clinique tant
+pour le CPM que pour les SPJBB, [Teneur du 22. 11. 2006]
+
+e
+
+un directeur ou une directrice pour chacun des deux foyers scolaires cantonaux ainsi que pour l'Ecole
+cantonale de logopédie de Münchenbuchsee. [Introduite le 22. 11. 2006]
 
 2 Le règlement désigne les autres postes de cadres.
 
@@ -846,6 +933,7 @@ Entrée en vigueur
 2 L'article 16, alinéa 2, lettre h entre en vigueur le 1er janvier 2002.
 
 Berne, le 29 novembre 2000
+
 Au nom du Conseil-exécutif,
 la présidente: Andres
 le chancelier: Nuspliger
@@ -862,7 +950,6 @@ ROB 01–76; en vigueur dès le 1. 1. 2002
 ROB 02–49; en vigueur dès le 1. 8. 2002
 23.10.2002 O
 ROB 02–75; en vigueur dès le 1. 1. 2003
-
 3.12.2003 O
 ROB 04–01; en vigueur dès le 1. 1. 2004
 3.8.2005 O
@@ -871,3 +958,5 @@ ROB 05–71; en vigueur dès le 1. 7. 2005
 ROB 05–123; en vigueur dès le 1. 1. 2006
 30.11.2005 O
 ROB 06–10 (art. 123); O sur les soins hospitaliers (OSH); en vigueur dès le 1. 1. 2006
+22.11.2006 O
+ROB 07–11; en vigueur dès le 1. 2. 2007
