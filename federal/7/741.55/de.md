@@ -4,8 +4,8 @@ sr: "741.55"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/474"
 title: "Verordnung vom 18. Oktober 2000 über das automatisierte Administrativmassnahmen-Register (ADMAS-Register-Verordnung)"
 lang: "de"
-version: "2005-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/474/20051201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-474-20051201-de-pdf-a.pdf"
+version: "2007-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/474/20070201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-474-20070201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Administrativmassnahmen-Register
 741.55
 
 (ADMAS-Register-Verordnung)
-vom 18. Oktober 2000 (Stand am 21. Dezember 2004)
+vom 18. Oktober 2000 (Stand am 16. Januar 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 104b des Strassenverkehrsgesetzes vom 19. Dezember 19581
@@ -54,18 +54,6 @@ c.
 
 Erstellung der Statistik über Administrativmassnahmen.
 
-Art. 3
-
-Begriffe
-
-In dieser Verordnung bedeuten:
-a.
-
-eintragen:
-
-das Erfassen von Daten am Bildschirm (online) beziehungsweise deren Übermittlung und automatisiertes Erfassen in
-das Register (File-Transfer);
-
 AS 2000 2800
 1
 SR 741.01
@@ -77,6 +65,18 @@ SR 235.1
 741.55
 
 Strassenverkehr
+
+Art. 3
+
+Begriffe
+
+In dieser Verordnung bedeuten:
+a.
+
+eintragen:
+
+das Erfassen von Daten am Bildschirm (online) beziehungsweise deren Übermittlung und automatisiertes Erfassen in
+das Register (File-Transfer);
 
 b.
 
@@ -228,44 +228,29 @@ Art. 8
 Daten
 
 Folgende Daten werden in ADMAS erfasst:
-
-13
-14
-15
-
-4
-
-a.
-
-ADMAS-Nummer;
-
+a.16 persönliche Identifikationsnummer aus dem Fahrberechtigungsregister
+(FABER-PIN);
 b.
 
 kantonale Referenznummer;
 
-c.
+c.–d. ... 17
 
-als Personenstammdaten:
-1. Familienname,
-2. Geburtsname,
-3. Vorname(n),
-4. Geschlecht,
-5. Geburtsdatum,
-6. Heimatort/Geburtsort,
-7. Nationalität,
-8. Beruf (fakultativ),
-9. zu verwendende Amtssprache,
-10. bei Verwechslungsgefahr: die Identität präzisierende Bemerkungen,
-wie Elternnamen;
+13
+14
+15
+16
+17
+18
+19
+20
 
-d.
-
-Wohnadresse;
+4
 
 e.
 
 als Führerausweisdaten:
-1. Jahr der erstmaligen Erteilung eines Führerausweises,
+1. ...18
 2. Ausweisart und Kategorie(n);
 
 f.
@@ -275,24 +260,35 @@ als Massnahmedaten:
 2. Dauer (in Monaten) sowie Beginn und Ende der Massnahme(n),
 3. bis zu drei Massnahmegründe,
 4. Angabe, ob die Widerhandlung zu einem Verkehrsunfall geführt hat,
-5. Angabe, ob es sich um einen Rückfall handelt,
+5. ...19
 6. Angabe, mit welcher Fahrzeugart die Widerhandlung begangen wurde,
 7. Datum der Widerhandlung,
+8. verfügende Behörde und Verfügungsdatum,
+9.20 Angabe, ob die Widerhandlung als schwer, mittelschwer oder leicht
+beurteilt wurde.
+
 Fassung gemäss Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Dez. 2005
 (AS 2004 5073).
 Eingefügt durch Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Dez. 2005
 (AS 2004 5073).
 Eingefügt durch Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Dez. 2005
 (AS 2004 5073).
+Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
+(AS 2007 107).
+Aufgehoben durch Ziff. I der V vom 29. Nov. 2006, mit Wirkung seit 1. Febr. 2007
+(AS 2007 107).
+Aufgehoben durch Ziff. I der V vom 29. Nov. 2006, mit Wirkung seit 1. Febr. 2007
+(AS 2007 107).
+Aufgehoben durch Ziff. I der V vom 29. Nov. 2006, mit Wirkung seit 1. Febr. 2007
+(AS 2007 107).
+Eingefügt durch Ziff. I der V vom 28. April 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 2871).
 
 ADMAS-Register-Verordnung
 
-741.55
-
-8. verfügende Behörde und Verfügungsdatum,
-9.16 Angabe, ob die Widerhandlung als schwer, mittelschwer oder leicht
-beurteilt wurde.
 Art. 9
+
+741.55
 
 Datenerfassung und Korrektur fehlerhafter Einträge
 
@@ -309,69 +305,22 @@ sibilität.
 
 Berichtigung, Ergänzung oder Vernichtung durch die Entzugsbehörden oder nimmt
 nach Rücksprache mit diesen die erforderlichen Anpassungen selbst vor.
-Art. 10
+Art. 1021
 
 Entfernung von Massnahmen
 
-1 Verweigerungen, Entzüge und Aberkennungen des Lernfahr-, Führer- oder Fahr-
+1 Verweigerungen, Entzüge und Aberkennungen von Lernfahr-, Führer- oder Fahr-
 
-lehrerausweises sowie Fahrverbote werden zehn Jahre nach deren Ablauf oder deren
-Aufhebung aus ADMAS entfernt, wenn sie verfügt wurden:
-a.
+lehrerausweisen sowie Fahrverbote werden zehn Jahre nach ihrem Ablauf oder ihrer
+Aufhebung aus ADMAS entfernt, andere Massnahmen fünf Jahre nach Eintreten der
+Rechtskraft.
+2 Die Annullierung des Führerausweises auf Probe wird zehn Jahre nach der Wie-
 
-als Sicherungsmassnahme auf unbestimmte Zeit;
-
-b.
-
-als Warnungsmassnahme wegen Fahrens in angetrunkenem Zustand, Vereitelung der Blutprobe oder Fahrens unter Betäubungs- oder Arzneimitteleinfluss.
-
-1bis Die Annullierung des Führerausweises auf Probe wird zehn Jahre nach der
-Wiedererteilung eines Führerausweises entfernt.17
-2 Andere als die in Absatz 1 erwähnten Verweigerungen, Entzüge und Aberkennun-
-
-gen des Lernfahr-, Führer-, oder Fahrlehrerausweises sowie Fahrverbote werden
-fünf Jahre nach deren Aufhebung oder Ablauf aus ADMAS entfernt.
-3 Folgende Massnahmen sind fünf Jahre nach Eintreten der Rechtskraft aus ADMAS
-
-zu entfernen:
-
-16
-17
-
-a.
-
-Aufgebot zum Verkehrsunterricht;
-
-b.
-
-Anordnung einer neuen Führerprüfung;
-
-c.
-
-Anordnung einer medizinischen oder verkehrspsychologischen Untersuchung im Rahmen eines Administrativverfahrens;
-
-d.
-
-Anordnung einer Auflage im Rahmen eines Administrativverfahrens;
-
-e.
-
-Verwarnung.
-Eingefügt durch Ziff. I der V vom 28. April 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 2871).
-Eingefügt durch Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Dez. 2005
-(AS 2004 5073).
-
-5
-
-741.55
-
-Strassenverkehr
-
-4 Die Entfernung von registrierten Massnahmen wird gehemmt, wenn eine neue
+dererteilung eines Führerausweises entfernt.
+3 Die Entfernung von registrierten Massnahmen wird gehemmt, wenn eine neue
 
 Massnahme eingetragen wird; in diesem Fall werden alle Massnahmen erst nach
-Ablauf aller vom System nach den Absätzen 1–3 berechneten Verweilfristen entfernt.
+Ablauf aller vom System berechneten Verweilfristen entfernt.
 Art. 11
 
 Entfernung sämtlicher ADMAS-Daten einer Person
@@ -383,7 +332,7 @@ alle sie betreffenden Massnahmedaten entfernt worden sind;
 
 b.
 
-sie das 90. Altersjahr vollendet hat und die letzte Massnahme vor Vollendung des 85. Altersjahres verfügt wurde;
+...22
 
 c.
 
@@ -397,6 +346,21 @@ automatisierte Register
 Die für die Erteilung und den Entzug von Ausweisen zuständigen kantonalen und
 liechtensteinischen Behörden dürfen Daten aus ADMAS in eigene andere Datensysteme übernehmen, wenn sie den Schutz und die Sicherheit der Daten gewährleisten
 und diese ausschliesslich verwenden für:
+
+21
+22
+
+Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
+(AS 2007 107).
+Aufgehoben durch Ziff. I der V vom 29. Nov. 2006, mit Wirkung seit 1. Febr. 2007
+(AS 2007 107).
+
+5
+
+741.55
+
+Strassenverkehr
+
 a.
 
 die Zulassung von Personen zum Strassenverkehr;
@@ -427,14 +391,7 @@ bei der zuständigen Behörde einreichen.
 4 Auskunfts- und Berichtigungsbegehren von Privatpersonen mit Wohnsitz im Aus-
 
 land werden vom Bundesamt an die zuletzt verfügende Behörde weitergeleitet.
-
-6
-
-ADMAS-Register-Verordnung
-
 Art. 14
-
-741.55
 
 Ansprüche und Verfahren
 
@@ -454,6 +411,12 @@ Bekanntgabe von Daten an ausländische Behörden
 Das Bundesamt erteilt den zuständigen ausländischen Behörden auf deren Ersuchen
 hin Auskünfte über Einträge in ADMAS, sofern ein internationales Übereinkommen
 oder ein Staatsvertrag dies vorsieht und der ersuchende Staat Gegenrecht hält.
+
+6
+
+ADMAS-Register-Verordnung
+
+741.55
 
 5. Abschnitt: Aufsicht und Datensicherheit
 Art. 17
@@ -477,23 +440,11 @@ Daten vor Verlust und gegen jegliche unbefugte Bearbeitung, Kenntnisnahme oder
 Entwendung geschützt sind. Sie regeln insbesondere den Zugang zu den Datenstationen und sichern die Arbeitsräume wirksam gegen den Zutritt unbefugter Personen.
 2 Für die Gewährleistung der Datensicherheit gelten die Verordnung vom 14. Juni
 
-199318 zum Bundesgesetz über den Datenschutz und die Artikel 14 und 15 der Bundesinformatikverordnung vom 23. Februar 200019.
+199323 zum Bundesgesetz über den Datenschutz und die Artikel 14 und 15 der Bundesinformatikverordnung vom 23. Februar 200024.
 3 Das Bundesamt für Informatik und Telekommunikation ist für den technischen
 Unterhalt und die Einhaltung der Sicherheitsanforderungen sowie für die Verwaltung der Zugriffsberechtigungen verantwortlich.
 
-18
-19
-
-SR 235.11
-[AS 2000 1227. AS 2003 3687 Anhang Ziff. I 1]. Siehe heute: die V vom 26. Sept. 2003
-(SR 172.010.58).
-
-7
-
-741.55
 Art. 19
-
-Strassenverkehr
 
 Automatische Protokollierung
 
@@ -506,19 +457,32 @@ Art. 20
 Statistik über ADMAS
 
 Das Bundesamt veröffentlicht jährlich eine Statistik über die Administrativmassnahmen im Strassenverkehr.
+
+23
+24
+
+SR 235.11
+[AS 2000 1227. AS 2003 3687 Anhang Ziff. I 1]. Siehe heute: die V vom 26. Sept. 2003
+(SR 172.010.58).
+
+7
+
+741.55
 Art. 21
+
+Strassenverkehr
 
 Bekanntgabe von Daten zu Statistik- oder Forschungszwecken
 
 Die Bekanntgabe von in ADMAS erfassten Daten zu Statistik- oder Forschungszwecken richtet sich nach den Bestimmungen des DSG und der Verordnung vom
-14. Juni 199320 zum Bundesgesetz über den Datenschutz sowie nach dem Bundesstatistikgesetz vom 9. Oktober 199221.
+14. Juni 199325 zum Bundesgesetz über den Datenschutz sowie nach dem Bundesstatistikgesetz vom 9. Oktober 199226.
 
 7. Abschnitt: Schlussbestimmungen
 Art. 22
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 27. Oktober 197622 über die Zulassung von Personen und
+Die Verordnung vom 27. Oktober 197627 über die Zulassung von Personen und
 Fahrzeugen zum Strassenverkehr wird wie folgt geändert:
 Art. 118 und 129
 Aufgehoben
@@ -528,9 +492,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 
-20
-21
-22
+25
+26
+27
 
 8
 
