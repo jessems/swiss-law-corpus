@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordinanza del DFF del 27 gennaio 2005 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2006-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20061201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20061201-it-pdf-a.pdf"
+version: "2007-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20070201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20070201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 27 gennaio 2005 (Stato 19 dicembre 2006)
+del 27 gennaio 2005 (Stato 27 febbraio 2007)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 4 capoverso 1 e 6 capoversi 1 e 2 dell’ordinanza
@@ -161,44 +161,44 @@ MMP
 VMP
 BUT
 
-118.35
-209.15
-463.70
+152.30
+232.60
+498.00
 
 0.00
 67.00
 209.00
 
-118.35
-276.15
-672.70
+152.30
+299.60
+707.00
 
-202.20
-383.05
-864.65
+195.60
+385.35
+892.70
 
 4
 5
 6
-
 7
 
 2
 
-202.20
-316.05
-655.65
+195.60
+318.35
+683.70
 
-Aggiornato dai n. I delle O del DFF del 9 mag. 2005 (RU 2005 2255), dal 28 set. 2006
-(RU 2006 4131) e del 30 nov. 2006 (RU 2006 5351).
-RS 632.10 all.
-N. 1 dell’allegato all’O del DFE del 7 dic. 1998 concernente l’importo degli aiuti per i
-latticini e le prescrizioni relative all’importazione di latte intero in polvere
-(RS 916.350.21).
+Aggiornato dai n. I delle O del DFF del 9 mag. 2005 (RU 2005 2255), del 28 set. 2006
+(RU 2006 4131), del 30 nov. 2006 (RU 2006 5351) e del 31 gen. 2007 (RU 2007 491).
+RS 632.10, All.
+N. 1 dell’all. all’O del DFE del 7 dic. 1998 concernente l’importo degli aiuti per i latticini
+e le prescrizioni relative all’importazione di latte intero in polvere (RS 916.350.21).
 Le differenze di prezzo tra la Svizzera e l’UE corrispondono alle differenze di prezzo per
-il latte magro in polvere, il latte intero in polvere o il burro giusta il Prot. n. 2 del
-22 lug. 1972 riguardante taluni prodotti agricoli trasformati (RS 0.632.401.2),
-risp. le verifiche dei prezzi dell’UFA (periodo di verifica: da aprile a giugno 2006).
+il latte magro in polvere, il latte intero in polvere o il burro giusta il Prot. n. 2 riguardante
+taluni prodotti agricoli trasformati dell’Acc. di libero scambio del 22 lug. 1972 tra la
+Confederazione Svizzera e la Comunità economica europea (RS 0.632.401.2) risp. le
+verifiche dei prezzi dell’Ufficio federale dell'agricoltura (periodo di verifica: da lug./se.
+2006).
 
 Contributi all’esportazione dei prodotti agricoli di base
 
@@ -233,11 +233,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-736.60
+731.30
 
 =
 
-338.50
+437.80
 
 Altre esportazioni
 
@@ -268,13 +268,13 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-913.80
+941.40
 
 =
 
-581.90
+562.30
 
-4. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è pari o superiore a 1,04 si applicano le aliquote qui appresso:
+4. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è pari o superiore a 1,04 si applicano le aliquote qui appresso.
 Esportazioni verso gli Stati membri dell’UE
 
 Aliquota materie grasse del latte UE =
@@ -301,11 +301,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-817.30
+858.50
 
 =
 
-254.60
+305.60
 Aliquota
 (fr./100 kg)
 
@@ -333,11 +333,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-1049.10
+1083.60
 
 =
 
-441.20
+414.50
 
 3
 
@@ -425,12 +425,12 @@ verso altri Paesi
 82.95
 156.73
 43.23
-54.50b
-54.50b
-54.50b
-54.50b
-54.50b
-54.50b
+47.20b
+47.20b
+47.20b
+47.20b
+47.20b
+47.20b
 28.80b
 0
 0
@@ -452,12 +452,12 @@ verso altri Paesi
 82.95a
 156.73
 43.23
-59.20
-59.20
-59.20
-59.20
-59.20
-59.20
+58.20
+58.20
+58.20
+58.20
+58.20
+58.20
 28.80
 36.36c
 36.36c
@@ -546,8 +546,7 @@ d
 Per la fabbricazione di prodotti della voce di tariffa 2103.9000
 L’aliquota dei contributi all’esportazione corrisponde alla
 differenza di prezzi Svizzera – UE per farina di grano tenero
-giusta la verifica dei prezzi dell’UFA (periodo di verifica: da
-aprile a giugno 2006).
+giusta la verifica dei prezzi dell’Ufficio federale dell'agricoltura (periodo di verifica: da settembre a ottobre 2006).
 Per le merci importate a un’aliquota di dazio ridotta fa stato
 tale aliquota.
 Allo stato di sciroppo

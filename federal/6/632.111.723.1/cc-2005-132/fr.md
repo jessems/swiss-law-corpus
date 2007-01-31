@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordonnance du DFF du 27 janvier 2005 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2006-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20061201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20061201-fr-pdf-a.pdf"
+version: "2007-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20070201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20070201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 27 janvier 2005 (Etat le 19 décembre 2006)
+du 27 janvier 2005 (Etat le 27 février 2007)
 
 Le Département fédéral des finances,
 vu l’art. 4, al. 1 et 6, al. 1 et 2, de l’ordonnance du 22 décembre 2004
@@ -154,21 +154,21 @@ MMP
 VMP
 BUT
 
-118,35
-209,15
-463,70
+152,30
+232,60
+498,00
 
-202,20
-316,05
-655,65
+195,60
+318,35
+683,70
 
 0,00
 67,00
 209,00
 
-202,20
-383,05
-864,65
+195,60
+385,35
+892,70
 
 4
 5
@@ -180,23 +180,23 @@ BUT
 
 (eUE = cUE + d )
 
-118,35
-276,15
-672,70
+152,30
+299,60
+707,00
 
 (e monde = c monde + d )
 
-Mise à jour selon le ch. I des O du DFF du 9 mai 2005 (RO 2005 2255), du
-28 sept. 2006 (RO 2006 4131) et du 30 nov. 2006 (RO 2006 5351).
+Mise à jour selon le ch. I des O du DFF du 9 mai 2005 (RO 2005 2255), du 28 sept. 2006
+(RO 2006 4131), du 30 nov. 2006 (RO 2006 5351) et du 31 janv. 2007 (RO 2007 491).
 RS 632.10 annexe
-Ch. 1 de l’annexe à l’O du DFE du 7.12.1998 concernant le montant des aides pour les
+Ch. 1 de l’annexe à l’O du DFE du 7 déc. 1998 concernant le montant des aides pour les
 produits laitiers et les dispositions relatives à l’importation de poudre de lait entier
 (RS 916.350.21).
 Les différences de prix Suisse – UE correspondent aux différences de prix pour la poudre
 de lait écrémé, la poudre de lait entier et le beurre reprises dans le prot. no 2 du
-22 juillet 1972 concernant certains produits agricoles transformés (RS 0.632.401.2)
-respectivement aux relevés des prix de l’Office fédéral de l’agriculture
-(période de relevés avril–juin 2006).
+22 juillet 1972 concernant certains produits agricoles transformés (RS 0.632.401.2),
+respectivement aux relevés des prix de l’Office fédéral de l’agriculture (période de
+relevés juillet–septembre 2006).
 
 632.111.723.1
 
@@ -233,11 +233,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-736,60
+731.30
 
 =
 
-338,50
+437,80
 
 Autres exportations
 
@@ -268,11 +268,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-913,80
+941,40
 
 =
 
-581,90
+562,30
 
 4. Les taux suivants sont applicables aux produits de base dont le rapport de la
 graisse du lait en relation avec la protéine du lait est égal ou supérieur à 1,04:
@@ -303,11 +303,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-817,30
+858,50
 
 =
 
-254,60
+305,60
 
 Autres exportations
 
@@ -334,11 +334,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-1049,10
+1083,60
 
 =
 
-441,20
+414,50
 
 3
 
@@ -424,12 +424,12 @@ ex
 82.95
 156.73
 43.23
-54.50b
-54.50b
-54.50b
-54.50b
-54.50b
-54.50b
+47.20b
+47.20b
+47.20b
+47.20b
+47.20b
+47.20b
 28.80
 0
 0
@@ -452,12 +452,12 @@ ex
 82.95a
 156.73
 43.23
-59.20
-59.20
-59.20
-59.20
-59.20
-59.20
+58.20
+58.20
+58.20
+58.20
+58.20
+58.20
 28.80
 36.36c
 36.36c
@@ -544,7 +544,7 @@ Pour la fabrication de produits du numéro 2103.9000 du tarif
 Le taux des contributions à l’exportation correspond à la
 différence de prix Suisse – UE pour la farine de blé tendre
 selon les relevés des prix de l’Office fédéral de l’agriculture
-(période de relevés avril–juin 2006)
+(période de relevés septembre à octobre 2006)
 Pour les marchandises importées à un taux de droit réduit,
 le taux de la contribution à l’exportation correspond au taux
 réduit
