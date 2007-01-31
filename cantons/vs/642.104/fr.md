@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "642.104"
 title: "Beschluss betreffend den Gebührentarif der kantonalen Steuerverwaltung"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/97316/fr"
+version: "2007-02-01"
+source: "https://www.lexfind.ch/tolv/97317/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19130"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Arrêté
 fixant les émoluments
 du Service cantonal des contributions
 du 5 juillet 1995
-
+_______________________________________________________________
 Le Conseil d'Etat du canton du Valais
 vu l'article 88 de la loi du 6 octobre 1976 sur la procédure et la juridiction
 administratives;
@@ -30,7 +30,7 @@ arrête:
 Article premier
 Les émoluments et le prix des documents perçus par le Service cantonal des
 contributions sont fixés comme il suit :
-Art. 21
+Art. 21,2
 Le montant des émoluments administratifs est le suivant:
 Fr.
 a) pour le traitement d'une demande individuelle de
@@ -49,7 +49,7 @@ heure de travail
 j) pour des recherches, par heure de travail
 k) pour chaque exonération fiscale
 
-30.–
+20.–
 de 200.– à 2000.–
 20.–
 30.–
@@ -125,19 +125,23 @@ Ainsi arrêté en Conseil d'Etat, à Sion, le 5 juillet 1995.
 Le président du Conseil d'Etat: Bernard Bornet
 Le chancelier d'Etat: Henri v. Roten
 Intitulé et modifications
-
-Publication
-
 A fixant les émoluments du Service cantonal
-RO/VS 1995, 151
 des contributions du 5 juillet 1995
 1
 Modification du 19 novembre 2003: n.t.: art. 2,
 5
-BO No 49/2003
+2
+Modification du 7 février 2007: n.t.: art. 2
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+
+Publication
 
 Entrée
 en vigueur
 
+RO/VS 1995, 151
+BO No 49/2003
+BO No 9/2007
+
 1.1.2004
+1.2.2007
