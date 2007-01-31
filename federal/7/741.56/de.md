@@ -4,8 +4,8 @@ sr: "741.56"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/472"
 title: "Verordnung vom 3. September 2003 über das automatisierte Fahrzeug- und Fahrzeughalterregister (MOFIS-Register-Verordnung)"
 lang: "de"
-version: "2003-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/472/20031001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-472-20031001-de-pdf-a.pdf"
+version: "2007-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/472/20070201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-472-20070201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Fahrzeughalterregister
 741.56
 
 (MOFIS-Register-Verordnung)
-vom 3. September 2003 (Stand am 23. September 2003)
+vom 3. September 2003 (Stand am 16. Januar 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 104a Absätze 6 und 7 und 106 Absatz 1
@@ -24,7 +24,6 @@ des Strassenverkehrsgesetzes vom 19. Dezember 19581 (SVG)
 sowie die Artikel 7 Absatz 2, 16 Absatz 2 und 36 Absatz 1 des Bundesgesetzes
 vom 19. Juni 19922 über den Datenschutz (DSG),
 verordnet:
-
 Art. 1
 
 Gegenstand
@@ -263,25 +262,28 @@ Art. 7
 Die Polizeien der Schweiz und des Fürstentums Liechtenstein sowie die mit verkehrspolizeilichen Aufgaben betrauten Zollorgane dürfen Daten aus dem MOFIS in
 eigene andere Datensysteme übernehmen, wenn sie den Schutz und die Sicherheit
 der Daten gewährleisten und die Daten ausschliesslich für die Erstellung von Rapporten oder Berichten im Rahmen einer Fahndung oder einer Strafverfolgung verwenden.
-Art. 8
+Art. 7bis15
 
-Datenberichtigung
+Datenaustausch mit den Versicherern
 
-1 Stellt die zum Eintrag berechtigte Behörde fehlerhafte Eintragungen fest, berichtigt
+1 Der Versicherer meldet der Zulassungsbehörde über das MOFIS:
 
-sie die entsprechenden Daten selbst.
-2 Das Bundesamt kontrolliert die eingetragenen Daten und Mutationen auf Vollstän-
+a.
 
-digkeit und Plausibiliät.
-3 Bei unvollständigen oder fehlerhaften Einträgen veranlasst das Bundesamt deren
+die Daten nach Anhang 1 der Verkehrsversicherungsverordnung vom
+20. November 195916;
 
-Berichtigung, Ergänzung oder Löschung durch die Stelle, welche die Daten in das
-System eingetragen hat, oder es nimmt nach Rücksprache mit dieser Stelle die
-erforderlichen Anpassungen selbst vor.
-4 Bei unvollständigen oder fehlerhaften Einträgen, welche die Kontrollführung über
-die Verzollung und Versteuerung nach dem AstG15 oder die Erhebung der Abgabe
-nach dem SVAG16 betreffen, veranlasst die EZV die Berichtigung, Ergänzung oder
-Löschung durch die Stelle, welche die Daten in das System eingetragen hat, oder sie
+b.
+
+das Aussetzen oder Aufhören der Versicherung.
+
+2 Die Zulassungsbehörde meldet dem Versicherer über das MOFIS die In- bzw.
+
+Ausserverkehrsetzung des von diesem versicherten Fahrzeuges.
+3 Der Versicherer darf die Daten aus dem MOFIS in sein eigenes Datensystem
+
+übernehmen, wenn er den Schutz und die Sicherheit der Daten gewährleistet und die
+Daten ausschliesslich für eigene Versicherungszwecke verwendet.
 
 12
 13
@@ -294,13 +296,34 @@ Löschung durch die Stelle, welche die Daten in das System eingetragen hat, oder
 SR 741.51
 SR 641.51
 SR 641.81
-SR 641.51
-SR 641.81
+Eingefügt durch Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
+(AS 2007 109).
+SR 741.31
 
 MOFIS-Register-Verordnung
 
+Art. 8
+
 741.56
 
+Datenberichtigung
+
+1 Stellt die zum Eintrag berechtigte Behörde fehlerhafte Eintragungen fest, berichtigt
+
+sie die entsprechenden Daten selbst.
+2 Das Bundesamt kontrolliert die eingetragenen Daten und Mutationen auf Vollstän-
+
+digkeit und Plausibilität.
+3 Bei unvollständigen oder fehlerhaften Einträgen veranlasst das Bundesamt deren
+
+Berichtigung, Ergänzung oder Löschung durch die Stelle, welche die Daten in das
+System eingetragen hat, oder es nimmt nach Rücksprache mit dieser Stelle die
+erforderlichen Anpassungen selbst vor.
+4 Bei unvollständigen oder fehlerhaften Einträgen, welche die Kontrollführung über
+
+die Verzollung und Versteuerung nach dem AstG17 oder die Erhebung der Abgabe
+nach dem SVAG18 betreffen, veranlasst die EZV die Berichtigung, Ergänzung oder
+Löschung durch die Stelle, welche die Daten in das System eingetragen hat, oder sie
 nimmt nach Rücksprache mit dieser Stelle die erforderlichen Anpassungen selbst
 vor.
 Art. 9
@@ -333,7 +356,19 @@ müssen das Gesuch schriftlich bei der zuständigen Behörde einreichen.
 5 Auskunfts- und Berichtigungsgesuche von Privatpersonen mit Wohnsitz im Aus-
 
 land werden vom Bundesamt an die Behörde weitergeleitet, welche die letzte Mutation im MOFIS vorgenommen hat.
+
+17
+18
+
+SR 641.51
+SR 641.81
+
+5
+
+741.56
 Art. 11
+
+Strassenverkehr
 
 Standortänderung
 
@@ -348,20 +383,7 @@ Datensicherheit und Protokollierung
 
 1 Für die Gewährleistung und die Datensicherheit haben die zugriffsberechtigten
 
-Behörden die Verordnung vom 14. Juni 199317 zum Bundesgesetz über den Datenschutz (VDSG) und das Kapitel über die Informatiksicherheit in der Bundesinformatikverordnung vom 23. Februar 200018 zu beachten.
-
-17
-18
-
-SR 235.11
-SR 172.010.58
-
-5
-
-741.56
-
-Strassenverkehr
-
+Behörden die Verordnung vom 14. Juni 199319 zum Bundesgesetz über den Datenschutz (VDSG) und das Kapitel über die Informatiksicherheit in der Bundesinformatikverordnung vom 23. Februar 200020 zu beachten.
 2 Im Rahmen der Datenbearbeitung wird vom System selber protokolliert, welcher
 
 Benutzer oder welche Benutzerin wann den aktuellen Datenstand herbeigeführt hat.
@@ -391,14 +413,33 @@ Art. 16
 
 Bekanntgabe von Daten zu Statistik- oder Forschungszwecken
 
-Die Bekanntgabe von im MOFIS erfassten Daten zu Statistik- oder Forschungszwecken richtet sich nach den Bestimmungen des DSG und der VDSG19 sowie nach
-dem Bundesstatistikgesetz vom 9. Oktober 199220 und der Verordnung vom 30. Juni
-199321 über die Durchführung von statistischen Erhebungen des Bundes.
+Die Bekanntgabe von im MOFIS erfassten Daten zu Statistik- oder Forschungszwecken richtet sich nach den Bestimmungen des DSG und der VDSG21 sowie nach
+dem Bundesstatistikgesetz vom 9. Oktober 199222 und der Verordnung vom 30. Juni
+199323 über die Durchführung von statistischen Erhebungen des Bundes.
+19
+20
+21
+22
+23
+
+6
+
+SR 235.11
+[AS 2000 1227. AS 2003 3687 Anhang Ziff. I 1]. Siehe heute die V vom 26. Sept. 2003
+(SR 172.010.58).
+SR 235.11
+SR 431.01
+SR 431.012.1
+
+MOFIS-Register-Verordnung
+
 Art. 17
+
+741.56
 
 Bekanntgabe von Daten an Private
 
-Im MOFIS erfasste Daten dürfen vorbehältlich Artikel 126 Absätze 1 und 2 VZV22
+Im MOFIS erfasste Daten dürfen vorbehältlich Artikel 126 Absätze 1 und 2 VZV24
 anderen Personen als dem Halter oder der Halterin nur bekannt gegeben werden,
 wenn:
 a.
@@ -415,24 +456,7 @@ Art. 18
 Weisungen
 
 Das Bundesamt erlässt Weisungen über die Durchführung dieser Verordnung.
-
-19
-20
-21
-22
-
-6
-
-SR 235.11
-SR 431.01
-SR 431.012.1
-SR 741.51
-
-MOFIS-Register-Verordnung
-
 Art. 19
-
-741.56
 
 Übergangsbestimmungen
 
@@ -441,12 +465,17 @@ Art. 19
 des Kantons oder des Fürstentums Liechtenstein und den zur Ausstellung eidgenössischer Fahrzeugausweise zuständigen Bundesstellen, zu welchem Zeitpunkt ihre
 Systeme on-line an das MOFIS angeschlossen werden.
 2 Die Behörden nach Absatz 1, deren Systeme noch nicht on-line an das MOFIS
+
 angeschlossen sind, übernehmen bis zum Anschluss die zur Erfüllung ihrer Aufgaben notwendigen Daten dem vom Halter oder von der Halterin vorgelegten Prüfungsbericht. Sie melden dem Bundesamt mindestens wöchentlich:
+
+24
+25
+26
 
 a.
 
 die erstmaligen Zulassungen mittels Prüfungsbericht nach Artikel 75 Absatz
-1 VZV23 und einer Kopie des Versicherungsnachweises;
+1 VZV25 und einer Kopie des Versicherungsnachweises;
 
 b.
 
@@ -466,7 +495,17 @@ neuen Versicherungsnachweises;
 e.
 
 jede technische Änderung des Fahrzeuges, die der Halter oder die Halterin
-der Behörde nach Artikel 34 Absatz 2 VTS24 zu melden hat, mittels Prüfungsbericht nach Artikel 75 Absatz 3 VZV.
+der Behörde nach Artikel 34 Absatz 2 VTS26 zu melden hat, mittels Prüfungsbericht nach Artikel 75 Absatz 3 VZV.
+
+SR 741.51
+SR 741.51
+SR 741.41
+
+7
+
+741.56
+
+Strassenverkehr
 
 3 Bei
 
@@ -483,31 +522,20 @@ desamt festgelegten elektronischen Meldeverfahrens erfolgen.
 der Kantone und des Fürstentums Liechtenstein, deren Systeme noch nicht on-line
 an das MOFIS angeschlossen sind, melden der EZV bis zum Anschluss täglich die
 Daten, die für die Kontrollführung über die Verzollung und Versteuerung nach dem
-AstG25 und die Erhebung der Abgabe nach dem SVAG26 erforderlich sind.
+AstG27 und die Erhebung der Abgabe nach dem SVAG28 erforderlich sind.
 6 Die Direktion für Informatik des VBS ist bis am 31. Dezember 2004 für den Be-
 
 trieb der bisherigen MOFIS-Datenbank zuständig.
-
-23
-24
-25
-26
-
-SR 741.51
-SR 741.41
-SR 641.51
-SR 641.81
-
-7
-
-741.56
-
 Art. 20
-
-Strassenverkehr
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2003 in Kraft.
 
+27
+28
+
 8
+
+SR 641.51
+SR 641.81
