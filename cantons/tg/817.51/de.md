@@ -1,124 +1,73 @@
 ---
 jurisdiction: "TG"
 number: "817.51"
-title: "Verordnung des Regierungsrates über das Schlachten sowie die Schlachttier- und Fleischuntersuchung"
+title: "Verordnung des Regierungsrates über das Schlachten und die Fleischkontrolle"
 lang: "de"
-version: "1995-07-01"
-source: "https://www.lexfind.ch/tolv/90433/de"
+version: "2007-02-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/817.51/versions/707/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18210"
-format: "pdf"
+format: "lexwork"
 ---
 
 817.51
 
-Verordnung des Regierungsrates über das
-Schlachten sowie die Schlachttier- und
-Fleischuntersuchung (Fleischverordnung)
-vom 27. Juni 1995
+Verordnung des Regierungsrates über das Schlachten und die Fleischkontrolle
 
-§ 1
-Dem Departement für Inneres und Volkswirtschaft obliegt die Aufsicht
-über die Fleischkontrolle gemäss Fleischhygieneverordnung des Bundesrates 1) in den Bereichen Tierhaltung, Schlachtung und Fleischuntersuchung sowie in Betrieben, welche Fleisch exportieren oder Fleisch
-verarbeiten und Fleischerzeugnisse exportieren.
-§ 2
-1 Der Vollzug obliegt unter Leitung des Kantonstierarztes dem Veterinäramt.
-2 Zuständig sind:
-1. der Fleischinspektor;
-2. die Fleischkontrolleure;
-3. die vom Veterinäramt beigezogenen Bezirkstierärzte.
-3 Die Kontrolle in Zerlege-, Verarbeitungs- und Lagerbetrieben erfolgt im
-Einvernehmen mit dem kantonalen Laboratorium.
-§ 3
-Kranke oder verunfallte Tiere sind wenn immer möglich in einer Notschlachtanlage zu schlachten.
-§ 4
-1 Die Gebühren für die Fleischuntersuchung betragen je Schlachttier:
-1. Rind
-Fr. 08.–
-2. Kalb
-Fr. 06.–
-3. Schaf
-Fr. 06.–
-4. Ziege
-Fr. 06.–
-5. Schwein
-Fr. 06.–
+vom 23.01.2007 (Stand 01.02.2007)
 
-Aufsicht
+###### § 1 Aufsicht
 
-Vollzug
+<sup>1</sup> Dem Departement für Inneres und Volkswirtschaft obliegt die Aufsicht über den Vollzug der Verordnung des Bundesrates über das Schlachten und die Fleischkontrolle.
 
-Schlachtung
-kranker Tiere
+###### § 2 Vollzug
 
-Gebühren
+<sup>1</sup> Der Vollzug obliegt unter der Leitung des Kantonstierarztes oder der Kantonstierärztin dem Veterinäramt.
 
-1) SR 817.190
+<sup>2</sup> Zuständig sind:
 
-1/2000
+- 1. der Amtstierarzt oder die Amtstierärztin für Lebensmittel tierischen Ursprungs;
+- 2. die tierärztlichen Fleischkontrolleure und -kontrolleurinnen;
+- 3. die vom Amt beigezogenen amtlichen Tierärzte und Tierärztinnen.
 
-1
+<sup>3</sup> Die Kontrolle in Zerlege-, Verarbeitungs- und Lagerbetrieben erfolgt im Einvernehmen mit dem kantonalen Laboratorium.
 
-817.51
+###### § 3 Gebühren
 
-Fleischverordnung – RRV
+<sup>1</sup> Die Gebühren für die Schlachttier- und Fleischuntersuchung betragen je Schlachttier:
 
-6. Pferd
-Fr. 012.–
-7. anderes Schlachtvieh
-Fr. 008.–
-8. Zucht-Schalenwild
-Fr. 008.–
-9. Wild (zur Trichinellenuntersuchung)
-Fr. 050.–
-2 Die Grundgebühr pro Besuch des Schlachtbetriebes beträgt Fr. 20.–.
-3 Bei Grossbetrieben kann eine Pauschalisierung nach Schlachtgewicht
-vorgenommen werden.
+- 1. Rind
+- 2. Kalb
+- 3. Schaf/Ziege
+- 4. Schwein
+- 5. Pferd
+- 6. anderes Schlachtvieh
+- 7. Zuchtschalenwild
+- 8. Wild (mit Trichinellenuntersuchung)
 
-Prüfung von
-Fleischkontrolleuren
+<sup>2</sup> Die Grundgebühr pro Besuch des Schlachtbetriebes beträgt Fr. 20.–.
 
-Entschädigung
-der Fleischkontrolleure
+<sup>3</sup> Bei Grossbetrieben kann eine Pauschalisierung nach Schlachtgewicht vorgenommen werden.
 
-§ 5
-1 Die Prüfungskommission besteht aus dem Kantonstierarzt, dem Fleischinspektor sowie einem vom Departement bestimmten Fleischkontrolleur.
-2 Das Departement erteilt das Diplom.
-§ 6
-Die Entschädigung der Fleischkontrolleure richtet sich nach den §§ 14
-und 15 der Verordnung des Regierungsrates zur Besoldungsverordnung 1).
+###### § 4 Strafurteile
 
-Strafurteile
+<sup>1</sup> Bezirksämter und Gerichte haben Urteile über Widerhandlungen gegen die Lebensmittelgesetzgebung im Bereich Tierhaltung und Schlachtung dem Veterinäramt mitzuteilen.
 
-§ 7
-Die Bezirksämter und die Gerichte haben Urteile über Widerhandlungen
-gegen die Lebensmittelgesetzgebung im Bereich Tierhaltung und
-Schlachtung dem Veterinäramt mitzuteilen.
+###### § 5 Einsprache
 
-Einsprache
+<sup>1</sup> Gegen Entscheide der Fleischkontrolleure und -kontrolleurinnen kann innert fünf Tagen beim Veterinäramt Einsprache erhoben werden.
 
-§ 8
-Gegen den Entscheid des Fleischkontrolleurs kann innert fünf Tagen
-Einsprache erhoben werden.
+###### § 6 Aufhebung bisherigen Rechtes
 
-Aufhebung
-bisherigen
-Rechtes
+<sup>1</sup> Die Verordnung des Regierungsrates über das Schlachten sowie die Schlachttier- und Fleischuntersuchung (Fleischverordnung) vom 27. Juni 1995 wird aufgehoben.
 
-Inkraftsetzung
+###### § 7 Inkrafttreten
 
-§ 9
-Die Vollziehungsverordnung des Regierungsrates vom 12. März 1962 zur
-Eidgenössischen Fleischschauverordnung vom 11. Oktober 1957 wird
-aufgehoben.
-§ 10
-Diese Verordnung tritt mit Ausnahme von § 2 Absatz 2, der erst auf den
-1. Januar 1996 in Kraft gesetzt wird, auf den 1. Juli 1995 in Kraft.
+<sup>1</sup> Diese Verordnung tritt auf den 1. Februar 2007 in Kraft.
 
-1) Jetzt
+ABl. 4/2007
 
-§§ 48 ff. RRV zur Besoldungsverordnung vom 21. September 1999;
-177.223.
+# Änderungstabelle - Nach Paragraph
 
-2
-
-1/2000
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 23.01.2007 | 01.02.2007 | Erstfassung | ABl. 4/2007 |
