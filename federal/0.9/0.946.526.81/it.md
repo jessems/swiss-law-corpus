@@ -4,8 +4,8 @@ sr: "0.946.526.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/276"
 title: "Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul reciproco riconoscimento in materia di valutazione della conformità (con all. e atto finale)"
 lang: "it"
-version: "2006-09-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/276/20060929/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-276-20060929-it-pdf-a.pdf"
+version: "2007-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/276/20070201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-276-20070201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -105,11 +105,11 @@ all’Allegato 1.
 
 2
 
-Nuova espr. giusta l’art. 1 n. 1 i) dell’Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
+Nuova espr. giusta l'art. 1 n. 1 i) dell'Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
 (RU 2007 713).
-Nuova espr. giusta l’art. 1 n. 1 ii) dell’Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
+Nuova espr. giusta l'art. 1 n. 1 ii) dell'Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
 (RU 2007 713).
-Nuovo testo giusta l’art. 1 n. 2 dell’Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
+Nuovo testo giusta l'art. 1 n. 2 dell'Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
 (RU 2007 713).
 
 Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
@@ -173,11 +173,11 @@ per la revoca, la sospensione e la riconferma.
 7
 8
 
-Nuovo testo giusta l’art. 1 n. 3 dell’Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
+Nuovo testo giusta l'art. 1 n. 3 dell'Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
 (RU 2007 713).
-Nuovo testo giusta l’art. 1 n. 4 dell’Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
+Nuovo testo giusta l'art. 1 n. 4 dell'Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
 (RU 2007 713).
-Nuovo testo giusta l’art. 1 n. 5 dell’Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
+Nuovo testo giusta l'art. 1 n. 5 dell'Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
 (RU 2007 713).
 
 3
@@ -227,13 +227,13 @@ all’Allegato 1.12
 
 4
 
-Nuova espr. giusta l’art. 1 n. 6 dell’Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
+Nuova espr. giusta l'art. 1 n. 6 dell'Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
 (RU 2007 713).
-Nuova espr. giusta l’art. 1 n. 7 i) dell’Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
+Nuova espr. giusta l'art. 1 n. 7 i) dell'Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
 (RU 2007 713).
-Espr. abrogata dall’art. 1 n. 7 ii) dell’Acc. del 22 dic. 2006, con effetto dal 1° feb. 2007
+Espr. abrogata dall'art. 1 n. 7 ii) dell'Acc. del 22 dic. 2006, con effetto dal 1° feb. 2007
 (RU 2007 713).
-Per. introdotto dall’art. 1 n. 7 iii) dell’Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
+Per. introdotto dall'art. 1 n. 7 iii) dell'Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
 (RU 2007 713).
 
 Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
@@ -289,11 +289,11 @@ c)
 di decidere sulle contestazioni circa il riconoscimento degli organismi di
 valutazione della conformità di cui all’articolo 8;
 
-Nuova espr. giusta l’art. 1 n. 8 i) dell’Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
+Nuova espr. giusta l'art. 1 n. 8 i) dell'Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
 (RU 2007 713).
-Nuova espr. giusta l’art. 1 n. 8 ii) dell’Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
+Nuova espr. giusta l'art. 1 n. 8 ii) dell'Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
 (RU 2007 713).
-Per. introdotto dall’art. 1 n. 8 ii) dell’Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
+Per. introdotto dall'art. 1 n. 8 ii) dell'Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
 (RU 2007 713).
 
 5
@@ -358,9 +358,9 @@ dell’altra Parte. In tal caso, si applicano le disposizioni di cui all’artic
 
 6
 
-Nuovo testo giusta l’art. 1 n. 9 dell’Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
+Nuovo testo giusta l'art. 1 n. 9 dell'Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
 (RU 2007 713).
-Nuovo testo giusta l’art. 1 n. 10 dell’Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
+Nuovo testo giusta l'art. 1 n. 10 dell'Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
 (RU 2007 713).
 
 Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
@@ -410,9 +410,9 @@ controversia. Al Comitato vengono fornite tutte le informazioni utili per consen
 18
 19
 
-Term. introdotto dall’art. 1 n. 11 i) dell’Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
+Term. introdotto dall'art. 1 n. 11 i) dell'Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
 (RU 2007 713).
-Introdotto dall’ art. 1 n. 11 ii) dell’Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
+Introdotto dall' art. 1 n. 11 ii) dell'Acc. del 22 dic. 2006, in vigore dal 1° feb. 2007
 (RU 2007 713).
 
 7
@@ -629,8 +629,7 @@ Aggiornato dall’art. 1 della Dec. n. 2/2002 del Comitato dell’8 gen. 2003 (R
 dal n. 1 della Dec. n. 1/2005 del Comitato del 7 mar. 2005 (RU 2006 1907), dalla Dec.
 4/2005 del Comitato del 25 ott. 2005 (RU 2006 2083), dal n. 1. dalla Dec. n. 2/2005 del
 Comitato del 30 mar. 2005 (RU 2006 2193) e dalla Dec n. 3/2005 del Comitato del
-25 ott. 2005 (RU 2006 2735) e dalla Dec. 1/2006 del Comitato del 29 set. 2006
-(RU 2007 2401).
+25 ott. 2005 (RU 2006 2735).
 
 Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
 
@@ -1923,123 +1922,173 @@ Disposizioni di cui all’articolo 1 paragrafo 1
 Comunità
 europea
 
-Direttiva 71/347/CEE del Consiglio, del 12 ottobre 1971, per il
-ravvicinamento delle legislazioni degli Stati membri relative alle
-misurazioni del peso ettolitrico dei cereali (GU L 239 del
-25.10.1971, pag. 1) e successive modifiche
-Direttiva 71/349/CEE del Consiglio, del 12 ottobre 1971, per il
-ravvicinamento delle legislazioni degli Stati membri relative alla
-stazzatura delle cisterne di natanti (GU L 239 del 25.10.1971,
-pag. 15) e successive modifiche
-Direttiva 76/765/CEE del Consiglio, del 27 luglio 1976, per il
-ravvicinamento delle legislazioni degli Stati membri in materia di
-alcolometri e densimetri per alcole (GU L 262 del 27.9.1976,
-pag. 143) e successive modifiche
-Direttiva 86/217/CEE del Consiglio, del 26 maggio 1986, per il
-ravvicinamento delle legislazioni degli Stati membri relative ai
-manometri per pneumatici degli autoveicoli (GU L 152 del
-6.6.1986, pag. 48) e successive modifiche
-Direttiva 75/106/CEE del Consiglio, del 19 dicembre 1974, per il
-ravvicinamento delle legislazioni degli Stati membri relative al
-precondizionamento in volume di alcuni liquidi in imballaggi
-preconfezionati (GU L 42 del 15.2.1975, pag. 1) e successive
+Direttiva del Consiglio, del 12 ottobre 1971, per il ravvicinamento
+delle legislazioni degli Stati membri relative alle misurazioni del
+peso ettolitrico dei cereali (71/347/CEE) (GU L 239 del 28.10.1971,
+pag. 1) e successive modifiche
+Direttiva del Consiglio, del 12 ottobre 1971, per il ravvicinamento
+delle legislazioni degli Stati membri relative alla stazzatura delle
+cisterne di natanti (71/349/CEE) (GU L 239 del 28.10.1971) e
+successive modifiche
+Direttiva del Consiglio, del 17 dicembre 1974, per il ravvicinamento
+delle legislazioni degli Stati membri relative ai contatori d’acqua
+fredda (75/33/CEE) (GU L 14 del 20.1.1975, pag. 1) e successive
 modifiche
-Direttiva 75/107/CEE del Consiglio, del 19 dicembre 1974, per il
-ravvicinamento delle legislazioni degli Stati membri relative alle
-bottiglie impiegate come recipienti-misura (GU L 42 del 15.2.1975,
-pag. 14) e successive modifiche
-Direttiva 76/211/CEE del Consiglio, del 20.1.76, per il ravvicinamento delle legislazioni degli Stati membri relative al precondizionamento in volume di alcuni liquidi in imballaggi preconfezionati (GU L 46 del 21.2.1976, pag. 1) e successive modifiche
-Direttiva 80/232/CEE del Consiglio, del 15 gennaio 1980, per il
-ravvicinamento delle legislazioni degli Stati membri relative alle
-gamme di quantità nominali e capacità nominali ammesse per taluni
-prodotti in imballaggi preconfezionati (GU L 51 del 25.2.1980, pag.
-1) e successive modifiche
-
-Svizzera
+Direttiva del Consiglio, del 27 luglio 1976, per il ravvicinamento
+delle legislazioni degli Stati membri in materia di alcolometri e
+densimetri per alcole (76/765/CEE) (GU L 262 del 27.9.1976,
+pag. 143) e successive modifiche
+Direttiva del Consiglio, del 21 dicembre 1976, per il
+ravvicinamento delle legislazioni degli Stati membri relativa ai
+tassametri (77/95/CEE) (GU L 26 del 31.1.1977, pag. 59)
+e successive modifiche
+Direttiva del Consiglio, del 5 dicembre 1978, per il ravvicinamento
+delle legislazioni degli Stati membri relative alle selezionatrici
+ponderali a funzionamento automatico (78/1031/CEE) (GU L 364
+del 27.12.1978, pag. 1) e successive modifiche
+Direttiva del Consiglio, dell’11 settembre 1979, per il
+ravvicinamento delle legislazioni degli Stati membri relative ai
+contatori d’acqua calda (79/830/CEE) (GU L 259 del 15.10.1979,
+pag. 1) e successive modifiche
+Direttiva del Consiglio, del 26 maggio 1986, per il ravvicinamento
+delle legislazioni degli Stati membri relative ai manometri per
+pneumatici degli autoveicoli (86/217/CEE) (GU L 152 del 6.6.1986,
+pag. 48) e successive modifiche
+Direttiva del Consiglio, del 20 giugno 1990, sull’armonizzazione
+delle legislazioni degli Stati membri in materia di strumenti per
+pesare a funzionamento non automatico (90/384/CEE) (GU L 189
+del 20.7.1990, pag. 1) e successive modifiche
 
 34
-
-Ordinanza dell’8 giugno 1998 sulla misurazione e indicazione della
-quantità delle merci misurabili nelle transazioni commerciali
-(RS 941.281) e successive modifiche
 
 Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
 
 0.946.526.81
 
+Direttiva del Consiglio, del 19 dicembre 1974, per il
+ravvicinamento delle legislazioni degli Stati membri relative al
+precondizionamento in volume di alcuni liquidi in imballaggi
+preconfezionati (75/106/CEE) (GU L 42 del 15.2.1975, pag. 1) e
+successive modifiche
+Direttiva del Consiglio, del 19 dicembre 1974, per il
+ravvicinamento delle legislazioni degli Stati membri relative alle
+bottiglie impiegate come recipienti-misura (75/107/CEE) (GU L 42
+del 15.2.1975, pag. 14) e successive modifiche
+Direttiva del Consiglio, del 20 gennaio 1976, per il ravvicinamento
+delle legislazioni degli Stati membri relative al
+precondizionamento in massa o in volume di alcuni prodotti in
+imballaggi preconfezionati (76/211/CEE) (GU L 46 del 21.2.1976,
+pag. 1) e successive modifiche
+Direttiva del Consiglio, del 15 gennaio 1980, per il ravvicinamento
+delle legislazioni degli Stati membri relative alle gamme di
+quantità nominali e capacità nominali ammesse per taluni prodotti in
+imballaggi preconfezionati (80/232/CEE) (GU L 51 del 25.2.1980,
+pag. 1) e successive modifiche
+Svizzera
+
+Ordinanza del 21 maggio 1986 sui misuratori di energia termica
+(RS 941.231) e successive modifiche
+Ordinanza dell’8 giugno 1998 sulla misurazione e indicazione della
+quantità delle merci misurabili nelle transazioni commerciali
+(RS 941.281) e successive modifiche
 Ordinanza del 12 giugno 1998 sulle prescrizioni tecniche
 concernenti le indicazioni di quantità che figurano sugli imballaggi
-(RS 941.281.1) e successive modifiche
+preconfezionati industriali (RS 941.281.1) e successive modifiche
+Ordinanza del DFGP del 2 novembre 1999 sulle misure di volume
+(RS 941.211) e successive modifiche
+Ordinanza del 17 dicembre 1984 sulla qualificazione degli
+strumenti di misura (RS 941.210) e successive modifiche
+Ordinanza del 15 agosto 1986 sugli strumenti per pesare
+(RS 941.221.1) e successive modifiche
+
 Disposizioni di cui all’articolo 1 paragrafo 2
 Comunità
 europea
 
-Direttiva 2004/22/CE del Consiglio, del 31 marzo 2004, relativa agli
-strumenti di misura (GU L 135, 30.4.2004) e successive
-modifiche
-Direttiva 1999/103/CE del Parlamento europeo e del Consiglio, del
-24 gennaio 2000, che modifica la direttiva 80/181/CEE del
-Consiglio, del 20 dicembre 1979, sul ravvicinamento delle
-legislazioni degli Stati membri relative alle unità di misura
-(GU L 34 del 9.2.2000, pag. 17)
-Direttiva 71/316/CEE del Consiglio, del 26 luglio 1971, per il
-ravvicinamento delle legislazioni degli Stati membri relative alle
-disposizioni comuni agli strumenti di misura ed ai metodi di controllo metrologico, modificata da ultimo dalla direttiva 88/665/CEE
-del Consiglio, del 21 dicembre 1988 (GU L 382 del 31.12.1988, pag.
-42)
-Direttiva 71/317/CEE del Consiglio, del 26 luglio 1971, per il
-ravvicinamento delle legislazioni degli Stati membri relative ai pesi
-parallelepipedi di precisione media da 5 a 50 chilogrammi e ai pesi
-cilindrici di precisione media da 1 grammo a 10 chilogrammi
-(GU L 202 del 6.9.1971, pag. 14)
-Direttiva 74/148/CEE del Consiglio, del 4 marzo 1974, per il
-ravvicinamento delle legislazioni degli Stati membri relativa ai pesi
-da 1 mg a 50 kg di precisione superiore alla precisione media
-(GU L 84 del 28.3.1974, pag. 3)
-Direttiva 76/766/CEE del Consiglio, del 27 luglio 1976, per il
-ravvicinamento delle legislazioni degli Stati membri in materia di
-tavole alcolometriche (GU L 262 del 27.9.1976, pag. 149)
-
-Svizzera
-
-Legge federale del 9 giugno 1977 sulla metrologia (RU 1977 2394),
-modificata da ultimo il 18 giugno 1993 (RU 1993 3149)
-Ordinanza del 23 novembre 1994 sulle unità (RU 1994 3109)
-Ordinanza del 15 febbraio 2006 sugli strumenti di misurazione
-(RU 2006 1453)
-Ordinanza del Dipartimento federale di giustizia e polizia del
-16 aprile 2004 sugli strumenti per pesare a funzionamento non
-automatico (RU 2004 2093)
-Ordinanza del Dipartimento federale di giustizia e polizia del
-19 marzo 2006 sugli strumenti di misurazione della lunghezza
-(RU 2006 1433)
+Direttiva 1999/103/CE del Parlamento europeo e del Consiglio,
+del 24 gennaio 2000, che modifica la direttiva 80/181/CEE del
+20 dicembre 1979 sul ravvicinamento delle legislazioni degli Stati
+membri relative alle unità di misura (GU L 34 del 9.2.2000,
+pag. 17)
+Direttiva del Consiglio, del 26 luglio 1971, per il ravvicinamento
+delle legislazioni degli Stati membri relative alle disposizioni
 35
 
 0.946.526.81
 
 Commercio con l'estero
 
-Ordinanza del Dipartimento federale di giustizia e polizia del
-19 marzo 2006 sulle misure di volume (RU 2006 1525)
-Ordinanza del Dipartimento federale di giustizia e polizia del
-19 marzo 2006 sugli impianti di misurazione di liquidi diversi
-dall’acqua (RU 2006 1533)
-Ordinanza del Dipartimento federale di giustizia e polizia del
-19 marzo 2006 sugli strumenti per pesare a funzionamento
-automatico (RU 2006 1545)
-Ordinanza del Dipartimento federale di giustizia e polizia del
-19 marzo 2006 sui misuratori di energia termica (RU 2006 1569)
-Ordinanza del Dipartimento federale di giustizia e polizia del
-19 marzo 2006 sugli strumenti di misurazione delle quantità di gas
-(RU 2006 1591)
-Ordinanza del Dipartimento federale di giustizia e polizia del
-19 marzo 2006 sugli strumenti di misurazione dei gas di scarico dei
-motori a combustione (RU 2006 1599)
-Ordinanza del Dipartimento federale di giustizia e polizia del
-19 marzo 2006 sugli strumenti di misurazione dell’energia e della
-potenza elettriche (RU 2006 1613)
+comuni agli strumenti di misura ed ai metodi di controllo
+metrologico (71/316/CEE), modificata da ultimo dalla direttiva
+88/665/CEE del Consiglio del 21 dicembre 1988 (GU L 382 del
+31.12.1988, pag. 42)
+Direttiva del Consiglio, del 26 luglio 1971, per il ravvicinamento
+delle legislazioni degli Stati membri relative ai pesi parallelepipedi
+di precisione media da 5 a 50 chilogrammi e ai pesi cilindrici di
+precisione media da 1 grammo a 10 chilogrammi (71/317/CEE)
+(GU L 202 del 6.9.1971, pag. 14)
+Direttiva del Consiglio, del 26 luglio 1971, per il ravvicinamento
+delle legislazioni degli Stati membri relative ai contatori di volume
+di gas (71/318/CEE), modificata da ultimo dalla direttiva
+82/623/CEE della Commissione del 1° luglio 1982 (GU L 252 del
+27.8.1982, pag. 5)
+Direttiva del Consiglio, del 26 luglio 1971, per il ravvicinamento
+delle legislazioni degli Stati membri relative ai contatori di liquidi
+diversi dell’acqua (71/319/CEE) (GU L 202 del 6.9.1971, pag. 32)
+Direttiva del Consiglio, del 12 ottobre 1971, per il ravvicinamento
+delle legislazioni degli Stati membri relative ai dispositivi accessori
+per contatori di liquidi diversi dell’acqua (71/348/CEE) (GU L 239
+del 25.10.1971, pag. 9)
+Direttiva del Consiglio, del 19 novembre 1973, per il
+ravvicinamento delle legislazioni degli Stati membri relative alle
+misure lineari materializzate (73/362/CEE), modificata da ultimo
+dalla direttiva 85/146/CEE della Commissione del 31 gennaio 1985
+(GU L 54 del 23.2.1985, pag. 29)
+Direttiva del Consiglio, del 4 marzo 1974, per il ravvicinamento
+delle legislazioni degli Stati membri relativa ai pesi da 1 mg
+a 50 kg di precisione superiore alla precisione media (74/148/CEE)
+(GU L 84 del 28.3.1974, pag. 3)
+Direttiva del Consiglio, del 24 giugno 1975, per il ravvicinamento
+delle legislazioni degli Stati membri relative agli strumenti per
+pesare totalizzatori continui (75/410/CEE) (GU L 183 del
+14.7.1975, pag. 25)
+Direttiva del Consiglio, del 27 luglio 1976, per il ravvicinamento
+delle legislazioni degli Stati membri in materia di tavole
+alcolometriche (76/766/CEE) (GU L 262 del 27.9.1976, pag. 149)
+Direttiva del Consiglio, del 4 novembre 1976, per il
+ravvicinamento delle legislazioni degli Stati membri relative ai
+contatori di energia elettrica (76/891/CEE), modificata da ultimo
+dalla direttiva 82/621/CEE della Commissione del 1° luglio 1982
+(GU L 252 del 27.8.1982, pag. 1)
+
+36
+
+Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+
+0.946.526.81
+
+Direttiva del Consiglio, del 5 aprile 1977, per il ravvicinamento
+delle legislazioni degli Stati membri in materia di complessi di
+misurazione per liquidi diversi dell’acqua (77/313/CEE),
+modificata da ultimo dalla direttiva 82/625/CEE della
+Commissione del 1° luglio 1982 (GU L 252 del 27.8.1982,
+pag. 10)
+Svizzera
+
+Legge federale del 9 giugno 1977 sulla metrologia
+(RU 1977 2394), modificata da ultimo il 18 giugno 1993
+(RU 1993 3149)
+Ordinanza del 23 novembre 1994 sulle unità (RU 1994 3109)
+Ordinanza dell’8 aprile 1991 sugli strumenti di misura di lunghezza
+(RU 1991 1306)
+Ordinanza del 1° dicembre 1986 sugli apparecchi di misurazione per
+liquidi altri che l’acqua (RU 1987 216)
 Ordinanza del 15 agosto 1986 sui pesi (RU 1986 2022), modificata
 da ultimo il 21 novembre 1995 (RU 1995 5646)
+Ordinanza del 4 agosto 1986 sugli strumenti di misura delle
+quantità di gas (RU 1986 1491)
+Ordinanza del 4 agosto 1986 sugli apparecchi misuratori per
+l’energia e la potenza elettriche (RU 1986 1496)
 
 Sezione II
 Organismi di valutazione della conformità
@@ -2050,205 +2099,142 @@ degli organismi di valutazione della conformità.
 Sezione III
 Autorità designatrici
 Disposizioni di cui all’articolo 1 paragrafo 1
-Comunità europea
+Comunità europea:
 Belgio:
-
-Ministère des Affaires économiques/Ministerie van Economische
-Zaken
-
 Danimarca:
-
-National Agency for Enterprise and Housing
-
 Germania:
 Grecia:
-
-Ministry of Development, General secretariat of Consumer
-
 Spagna:
 
-Ministerio de Fomento
-
-36
-
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
-
-Francia:
-
-0.946.526.81
-
-Strumenti di misurazione
-Ministère de l’économie, des finances et de l’industrie, Direction de
-l’action régionale et de la petite et moyenne Industrie,
-Sous-direction de la métrologie
-Imballaggi preconfezionati
-Ministère de l’économie, des finances et de l’industrie – Direction
-générale de la consommation, de la concurrence et de la répression
-des fraudes
-
-Irlanda:
-Italia:
-Lussemburgo:
-Paesi Bassi:
-
-Ministerie van Economische Zaken
-
-Austria:
-
-Bundesministerium für Wirtschaft und Arbeit
-
-Portogallo:
-Finlandia:
-
-Kauppa- ja teollisuusministeriö/Handels- och industriministeriet
-
-Svezia:
-
-Sotto l’autorità del Governo svedese:
-Styrelsen för ackreditering och teknisk kontroll
-Per la direttiva 75/33/CEE e la direttiva 79/830/CEE: Boverket
-Per la direttiva 77/95/CEE: Vägverket
-
-Regno Unito:
-
-Department of Trade and Industry
-
-Svizzera:
-
-Ufficio federale di metrologia (METAS)
-
-Disposizioni di cui all’articolo 1 paragrafo 2
-Comunità europea
-Belgio:
-
-Ministère des Affaires économiques/Ministerie van Economische
+Ministère des Affaires Economiques/Ministerie van Economische
 Zaken
-
-Danimarca:
-
 National Agency for Enterprise and Housing
-
-Germania:
-Grecia:
-
-Ministry of Development, General secretariat of Consumer
-
-Spagna:
-
+Ministry of Development, General Secretariat of Consumer
 Ministerio de Fomento
-
-Francia:
-Irlanda:
-Italia:
-Lussemburgo:
 
 37
 
 0.946.526.81
 
-Commercio con l'estero
+Francia:
 
+Irlanda:
+Italia:
+Lussemburgo:
 Paesi Bassi:
-
-Ministerie van Economische Zaken
-
 Austria:
-
-Bundesministerium für Wirtschaft und Arbeit
-
 Portogallo:
 Finlandia:
-
-Kauppa- ja teollisuusministeriö/Handels- och industriministeriet
-
 Svezia:
 
-Sotto l’autorità del Governo svedese:
-Styrelsen för ackreditering och teknisk kontroll
-Per la direttiva 75/33/CEE e la direttiva 79/830/CEE: Boverket
-Per la direttiva 77/95/CEE: Vägverket
+Commercio con l'estero
+
+Strumenti di misura:
+Ministère de l’Economie, des Finances et de l’Industrie, Direction
+de l’action régionale et de la petite et moyenne industrie,
+Sous-direction de la métrologie
+Imballaggi preconfezionati:
+Ministère de l’Economie, des Finances et de l’Industrie – Direction
+générale de la consommation, de la concurrence et de la répression
+des fraudes
+
+Minister van Economische Zaken
+Bundesministerium für Wirtschaft und Arbeit
 
 Regno Unito:
 
+Kauppa- ja teollisuusministeriö/Handels- och industriministeriet
+Sotto l’autorità del Governo svedese:
+Styrelsen för ackreditering och teknisk kontroll
+Per la direttiva 75/33/CEE e la direttiva 79/830/CEE, Boverket
+Per la direttiva 77/95/CEE, Vägverket
 Department of Trade and Industry
 
 Svizzera:
 
-Ufficio federale di metrologia (METAS)
+Ufficio federale di metrologia e accreditamento29
+
+Disposizioni di cui all’articolo 1 paragrafo 2
+Comunità europea
+Belgio:
+Danimarca:
+Germania:
+Grecia:
+Spagna:
+Francia:
+Irlanda:
+Italia:
+Lussemburgo:
+Paesi Bassi:
+Austria:
+Portogallo:
+Finlandia:
+
+29
+
+38
+
+Ministère des Affaires Economiques/Ministerie van Economische
+Zaken
+National Agency for Enterprise and Housing
+Ministry of Development, General Secretariat of Consumer
+Ministerio de Fomento
+
+Minister van Economische Zaken
+Bundesministerium für Wirtschaft und Arbeit
+Kauppa- ja teollisuusministeriö/Handels- och industriministeriet
+
+Ora: Ufficio federale di metrologia (METAS).
+
+Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+
+Svezia:
+
+0.946.526.81
+
+Regno Unito:
+
+Sotto l’autorità del Governo svedese:
+Styrelsen för ackreditering och teknisk kontroll
+Per la direttiva 75/33/CEE e la direttiva 79/830/CEE, Boverket
+Per la direttiva 77/95/CEE, Vägverket
+Department of Trade and Industry
+
+Svizzera
+
+Ufficio federale di metrologia e accreditamento30
 
 Sezione IV
 Principi particolari per la designazione degli organismi di valutazione
 della conformità
 Per la designazione degli organismi di valutazione della conformità, le autorità
-designatrici si attengono ai principi generali dell’allegato 2, nonché, per i prodotti
-contemplati da tali direttive, dell’allegato V della direttiva 90/384/CEE e dell’articolo
-12 della direttiva 2004/22/CE.
+designatrici si attengono ai principi generali dell’Allegato 2, nonché, per i prodotti
+contemplati da tale direttiva, dell’Allegato V della direttiva 90/384/CEE.
 
 Sezione V
 Disposizioni aggiuntive
-1. Scambio d’informazioni
-Gli organismi di valutazione della conformità di cui alla sezione II mettono periodicamente a disposizione degli Stati membri e delle autorità svizzere competenti le
+1. Scambio di informazioni
+Gli organismi di valutazione della conformità di cui alla sezione II mettono periodicamente a disposizione degli Stati membri e delle autorità competenti svizzere le
 informazioni di cui al punto 1.5 dell’allegato II della direttiva 90/384/CEE.
 Gli organismi di valutazione della conformità di cui alla sezione II possono richiedere
 le informazioni di cui al punto 1.6 dell’allegato II della direttiva 90/384/CEE.
 2. Imballaggi preconfezionati
-La Svizzera riconosce i controlli effettuati conformemente alle disposizioni legislative comunitarie di cui alla sezione I, da un organismo comunitario figurante alla
-sezione II per l’immissione sul mercato svizzero degli imballaggi preconfezionati
+La Svizzera riconosce i controlli effettuati conformemente alle disposizioni legislative comunitarie di cui alla sezione I da un organismo comunitario figurante alla
+sezione II per l’immissione sul mercato in Svizzera degli imballaggi preconfezionati
 comunitari.
 Per quanto riguarda il controllo statistico dei quantitativi dichiarati sugli imballaggi
 preconfezionati, la Comunità europea riconosce il metodo svizzero specificato agli
-articoli 24–40 dell’ordinanza sulle prescrizioni tecniche concernenti le indicazioni di
+articoli 3 - 17 dell’ordinanza sulle prescrizioni tecniche concernenti le indicazioni di
 quantità che figurano sugli imballaggi preconfezionati industriali (RS 941.281.1)
-come equivalente al metodo comunitario definito agli allegati II delle direttive
-38
+come equivalente al metodo comunitario definito all’allegato II della direttiva
+75/106/CEE e all’allegato II della direttiva 76/211/CEE, modificati dalla direttiva
+78/891/CEE. I produttori svizzeri i cui imballaggi preconfezionati sono conformi alla
+legislazione comunitaria e che sono stati controllati sulla base del metodo svizzero
+appongono il marchio «e» sui loro prodotti esportati nella CE.
 
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+30
 
-0.946.526.81
-
-75/106/CEE e 76/211/CEE, modificati dalla direttiva 78/891/CEE. I produttori
-svizzeri i cui imballaggi preconfezionati sono conformi alla legislazione comunitaria
-e che sono stati controllati sulla base del metodo svizzero appongono il marchio «e»
-sui loro prodotti esportati nella CE.
-3. Apposizione dei marchi
-3.1
-
-Ai fini del presente Accordo, la direttiva 71/316/CEE del Consiglio del
-26 luglio 1971 viene adattata nel modo seguente:
-a) all’allegato I, punto 3.1, primo trattino e all’allegato II, punto 3.1.1.1,
-lettera a), primo trattino, al testo fra parentesi è aggiunto «CH per la
-Svizzera»;
-b) i disegni di cui all’allegato II, punto 3.2.1, sono completati dalle lettere
-necessarie a comporre la sigla «CH».
-
-3.2
-
-In deroga all’articolo 1 del presente Accordo, le norme relative ai marchi per
-gli strumenti di misura immessi sul mercato svizzero sono le seguenti:
-Vanno apposti il marchio CE e la marcatura metrologica supplementare o il
-marchio nazionale dello Stato membro CE interessato, come da allegato I,
-punto 3.1, primo trattino e da allegato II, punto 3.1.1.1, primo trattino, della
-direttiva 71/316/CEE del Consiglio del 26 luglio 1971.
-
-4. Strumenti di misura contemplati dalla direttiva 2004/22/CE
-4.1
-
-Scambio di informazioni, vigilanza sul mercato e cooperazione amministrativa
-A norma dell’articolo 18 della direttiva 2004/22/CE, le autorità competenti
-degli Stati membri e della Svizzera si assistono reciprocamente nell’adempimento dei loro obblighi in materia di vigilanza sul mercato.
-In particolare, le autorità competenti si scambiano:
-– le informazioni relative alla misura in cui gli strumenti da esse esaminati
-si conformano alle norme applicabili della presente direttiva
-2004/22/CE, nonché ai risultati di tali esami;
-– gli attestati di esame «CE» del tipo o del progetto, compresi gli allegati
-rilasciati dagli organismi notificati ed i supplementi, le modifiche ed i
-ritiri relativi agli attestati già rilasciati;
-– le approvazioni dei sistemi di qualità rilasciate dagli organismi notificati
-ed informazioni sui sistemi di qualità rifiutati o ritirati;
-– relazioni di valutazione redatte dagli organismi notificati, se così richiesto da altre autorità.
-Gli Stati membri e la Svizzera assicurano che vengano messe a disposizione
-degli organismi da essi notificati tutte le informazioni necessarie relative agli
-attestati e alle approvazioni dei sistemi di qualità.
+Ora: Ufficio federale di metrologia (METAS).
 
 39
 
@@ -2256,17 +2242,54 @@ attestati e alle approvazioni dei sistemi di qualità.
 
 Commercio con l'estero
 
-Ogni Parte informa l’altra in merito alle autorità competenti da essa designate
-ai fini di tale scambio di informazioni.
-4.2
+3. Apposizione dei marchi
+3.1.
 
-Documentazione tecnica e dichiarazione di conformità
-Per quanto concerne la documentazione tecnica e le dichiarazioni di conformità necessarie alle autorità nazionali a fini di ispezione, è sufficiente che i
-fabbricanti, i loro mandatari o le persone responsabili dell’immissione sul
-mercato tengano tali documenti a disposizione nel territorio di una delle due
-Parti per un periodo di almeno dieci anni a decorrere dalla data di fabbricazione dell’ultimo prodotto.
-Le Parti s’impegnano a trasmettere tutta la documentazione pertinente quando
-le autorità dell’altra Parte ne facciano richiesta.
+Ai fini del presente Accordo, la direttiva 71/316/CEE del Consiglio del
+26 luglio 1971 è adattata nel modo seguente:
+a) all’allegato I, punto 3.1, primo trattino e all’allegato II, punto 3.1.1.1,
+lettera a) primo trattino, al testo fra parentesi è aggiunto: «CH per la
+Svizzera»;
+b) i disegni di cui all’allegato II, punto 3.2.1, sono completati dalle lettere
+necessarie a comporre la sigla «CH».
+
+3.2.
+
+Ai fini del presente Accordo, l’ordinanza sulla qualificazione degli strumenti
+di misura (RS 941.210) è adattata nel modo seguente:
+nell’Allegato, al punto 3, Segni distintivi dell’ufficio bollatore, è aggiunto il
+testo seguente:
+«3.5. Uffici degli Stati membri della Comunità».
+L’identificazione degli Stati membri della Comunità europea è effettuata
+mediante le sigle definite all’allegato II della direttiva 71/316/CEE.
+
+3.3.
+
+In deroga all’articolo 1 paragrafo 2, ultima frase, del presente Accordo, le
+norme relative ai marchi per gli strumenti di misura immessi sul mercato
+svizzero sono le seguenti:
+Se la legislazione svizzera e la legislazione comunitaria sono giudicate
+equivalenti ai sensi dell’articolo 1 paragrafo 2, del presente Accordo, viene
+apposto il marchio CE o il marchio nazionale dello Stato membro CE interessato, come da allegato I, punto 3.1, primo trattino e da allegato II, punto 3.1.1.1, primo trattino della direttiva 71/316/CEE del Consiglio del
+26 luglio 1971.
+Nel caso di strumenti di misura sottoposti alla legislazione di cui all’articolo 1
+paragrafo 1, del presente Accordo, viene apposta la sigla svizzera prevista al
+punto 1 (segno d’ammissione) o al punto 21 (bollo di verificazione)
+dell’Allegato dell’ordinanza sulla qualificazione degli strumenti di misura
+(RS 941.210), accompagnata dal marchio CE insieme al marchio nazionale
+dello Stato membro CE interessato, come da allegato I, punto 3.1, primo
+trattino e da allegato II, punto 3.1.1.1, primo trattino, della direttiva
+71/316/CEE.
+
+4. Strumenti per pesare
+In deroga all’articolo 1 paragrafo 2, del presente Accordo, la Svizzera riconosce i
+certificati la conformità degli strumenti per pesare alla direttiva 90/384/CEE.
+
+40
+
+Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+
+0.946.526.81
 
 Capitolo 12: Veicoli a motore
 Sezione I
@@ -2300,13 +2323,6 @@ serbatoi di carburante liquido e ai dispositivi di protezione
 posteriori dei veicoli a motore e dei loro rimorchi (70/221/CEE),
 modificata da ultimo dalla direttiva 2000/8/CE della Commissione
 del 20 marzo 2000 (GU L 106 del 3.5.2000, pag. 7)
-
-40
-
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
-
-0.946.526.81
-
 Direttiva del Consiglio, del 20 marzo 1970, concernente il
 ravvicinamento delle legislazioni degli Stati membri all’alloggiamento ed al montaggio delle targhe posteriori d’immatricolazione dei veicoli a motore e dei loro rimorchi (70/222/CEE)
 (GU L 76 del 6.4.1970, pag. 25), adattata da ultimo dalla decisione
@@ -2318,6 +2334,13 @@ dispositivi di sterzo dei veicoli a motore e dei loro rimorchi
 (70/311/CEE), modificata da ultimo dalla direttiva 99/7/CE della
 Commissione del 26 gennaio 1999 (GU L 40 del 13.2.1999,
 pag. 36)
+
+41
+
+0.946.526.81
+
+Commercio con l'estero
+
 Direttiva del Consiglio, del 27 luglio 1970, per il ravvicinamento
 delle legislazioni degli Stati membri relative alle porte dei veicoli a
 motore e dei loro rimorchi (70/387/CEE), modificata da ultimo dalla
@@ -2344,13 +2367,6 @@ soppressione delle perturbazioni radioelettriche provocate dai
 motori ad accensione comandata dei veicoli a motore (72/245/CEE),
 modificata da ultimo dalla direttiva 95/54/CE della Commissione
 del 31 ottobre 1995 (GU L 266 dell’11.1995, pag. 1)
-
-41
-
-0.946.526.81
-
-Commercio con l'estero
-
 Direttiva del Consiglio, del 2 agosto 1972, per il ravvicinamento
 delle legislazioni degli Stati membri relative alle misure da adottare
 contro l’inquinamento prodotto dai motori diesel destinati alla
@@ -2365,6 +2381,13 @@ comando, tetto o tetto apribile, schienale e parte posteriore dei
 sedili) (74/60/CEE), modificata da ultimo dalla direttiva 2000/4/CE
 della Commissione del 28 febbraio 2000 (GU L 87 dell’8.4.2000,
 pag. 22)
+
+42
+
+Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+
+0.946.526.81
+
 Direttiva del Consiglio, del 17 dicembre 1973, concernente il
 ravvicinamento delle legislazioni degli Stati membri relative ai
 dispositivi di protezione contro un impiego non autorizzato dei
@@ -2391,13 +2414,6 @@ ravvicinamento delle legislazioni degli Stati membri relativa alle
 sporgenze esterne dei veicoli a motore (74/483/CEE), modificata da
 ultimo dalla direttiva 87/354/CEE del Consiglio del
 25 giugno 1987 (GU L 192 dell’11.7.1987, pag. 43)
-
-42
-
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
-
-0.946.526.81
-
 Direttiva del Consiglio, del 26 giugno 1975, concernente il
 ravvicinamento delle legislazioni degli Stati membri relative alla
 retromarcia e al tachimetro (indicatore di velocità) dei veicoli a
@@ -2416,6 +2432,12 @@ ancoraggi delle cinture di sicurezza dei veicoli a motore
 (76/115/CEE), modificata da ultimo dalla direttiva 96/38/CE della
 Commissione del 17 giugno 1996 (GU L 187 del 26.7.1996,
 pag. 95) e rettifica (GU L 76 del 18.3.1997, pag. 35)
+43
+
+0.946.526.81
+
+Commercio con l'estero
+
 Direttiva del Consiglio, del 27 luglio 1976, concernente il
 ravvicinamento delle legislazioni degli Stati membri relative
 all’installazione dei dispositivi di illuminazione e di segnalazione
@@ -2442,12 +2464,6 @@ dell’11 giugno 1997 (GU L 171 del 30.6.1997,
 pag. 25) e completata dalle prescrizioni tecniche dei regolamenti nn.
 7, 87 e 91 della Commissione economica per l’Europa delle Nazioni
 Unite (GU L 203 del 30.7.1997, pag. 55, 63 e 67)
-43
-
-0.946.526.81
-
-Commercio con l'estero
-
 Direttiva del Consiglio, del 27 luglio 1976, per il ravvicinamento
 delle legislazioni degli Stati membri relative agli indicatori
 luminosi di direzione dei veicoli a motore e dei loro rimorchi
@@ -2462,6 +2478,13 @@ dell’11 giugno 1997 (GU L 171 del 30.6.1997, pag. 49) e
 completata dalle prescrizioni tecniche del regolamento n. 4 della
 Commissione economica per l’Europa delle Nazioni Unite
 (GU L 203 del 30.7.1997, pag. 74)
+
+44
+
+Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+
+0.946.526.81
+
 Direttiva del Consiglio, del 27 luglio 1976, per il ravvicinamento
 delle legislazioni degli Stati membri relative ai proiettori dei
 veicoli a motore con funzione di fari abbaglianti e/o anabbaglianti
@@ -2491,13 +2514,6 @@ modificata da ultimo dalla direttiva 97/32/CE della Commissione
 (GU L 171 del 30.6.1997, pag. 63) e completata dalle prescrizioni
 tecniche del regolamento n. 23 della Commissione economica per
 l’Europa delle Nazioni Unite (GU L 203 del 30.7.1997, pag. 79)
-
-44
-
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
-
-0.946.526.81
-
 Direttiva del Consiglio, del 28 giugno 1977, per il ravvicinamento
 delle legislazioni degli Stati membri relative alle luci di
 stazionamento dei veicoli a motore (77/540/CEE), modificata da
@@ -2508,6 +2524,13 @@ delle legislazioni degli Stati membri relative alle cinture di
 sicurezza e ai sistemi di ritenuta dei veicoli a motore (77/541/CEE),
 modificata da ultimo dalla direttiva 2000/3/CE della Commissione
 del 22 febbraio 2000 (GU L 53 del 25.2.2000, pag. 1)
+
+45
+
+0.946.526.81
+
+Commercio con l'estero
+
 Direttiva del Consiglio, del 27 settembre 1977, per il
 ravvicinamento delle legislazioni degli Stati membri relativa al
 campo di visibilità del conducente dei veicoli a motore
@@ -2541,12 +2564,6 @@ ruote dei veicoli a motore (78/549/CEE), modificata da ultimo dalla
 direttiva 94/78/CE della Commissione del 21 dicembre 1994
 (GU L 354 del 31.12.1994, pag. 10) e rettifica (GU L 153 del
 4.7.1995, pag. 35)
-45
-
-0.946.526.81
-
-Commercio con l'estero
-
 Direttiva del Consiglio, del 16 ottobre 1978, per il ravvicinamento
 delle legislazioni degli Stati membri relative ai poggiatesta dei sedili
 dei veicoli a motore (78/932/CEE), modificata da ultimo dalla
@@ -2557,6 +2574,13 @@ ravvicinamento delle legislazioni degli Stati membri relative al
 consumo di carburante dei veicoli a motore (80/1268/CEE),
 modificata da ultimo dalla direttiva 99/100/CE della Commissione
 del 15 dicembre 1999 (GU L 334 del 28.12.1999, pag. 36)
+
+46
+
+Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+
+0.946.526.81
+
 Direttiva del Consiglio, del 16 dicembre 1980, per il
 ravvicinamento delle legislazioni degli Stati membri relative alla
 potenza dei motori degli autoveicoli (80/1269/CEE), modificata da
@@ -2587,13 +2611,6 @@ Direttiva del Consiglio, del 10 febbraio 1992, concernente il
 montaggio e l’impiego di limitatori di velocità per talune categorie
 di autoveicoli nella Comunità (92/6/CEE) (GU L 57 del 2.3.1992,
 pag. 27) e rettifica (GU L 244 del 30.9.1993, pag. 34)
-
-46
-
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
-
-0.946.526.81
-
 Direttiva del Consiglio, del 31 marzo 1992, relativa alle masse e alle
 dimensioni dei veicoli a motore della categoria M1 (92/21/CEE),
 modificata da ultimo dalla direttiva 95/48/CE della Commissione
@@ -2605,6 +2622,13 @@ sicurezza ed ai materiali per vetri sui veicoli a motore e sui loro
 rimorchi (92/22/CEE), modificata da ultimo dalla direttiva
 2001/92/CE del 30 ottobre 2001 (GU L 291 dell’8.11.2001,
 pag. 24)
+
+47
+
+0.946.526.81
+
+Commercio con l'estero
+
 Direttiva del Consiglio, del 31 marzo 1992, relativa ai pneumatici
 dei veicoli a motore e dei loro rimorchi nonché al loro montaggio
 (92/23/CEE), modificata da ultimo dalla direttiva 2001/43/CE del
@@ -2637,12 +2661,6 @@ veicoli stradali che circolano nella Comunità, le dimensioni
 massime autorizzate nel traffico nazionale e internazionale e i pesi
 massimi autorizzati nel traffico internazionale (96/53/CE)
 (GU L 235 del 17.9.1996, pag. 59)
-47
-
-0.946.526.81
-
-Commercio con l'estero
-
 Direttiva 96/79/CE del Parlamento Europeo e del Consiglio,
 del 16 dicembre 1996, sulla protezione degli occupanti dei veicoli a
 motore in caso di urto frontale e che modifica la direttiva
@@ -2654,6 +2672,13 @@ categorie di veicoli a motore e dei loro rimorchi e che modifica la
 direttiva 70/156/CEE, modificata da ultimo dalla direttiva
 2001/85/CE del Parlamento europeo e del Consiglio del
 20 novembre 2001 (GU L 42 del 13.2.2002, pag. 1)
+
+48
+
+Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+
+0.946.526.81
+
 Direttiva 98/91/CE del Parlamento europeo e del Consiglio,
 del 14 dicembre 1998, riguardante i veicoli a motore e i loro
 rimorchi destinati al trasporto di merci pericolose su strada e che
@@ -2684,12 +2709,6 @@ Ordinanza del 19 giugno 1995 concernente l’approvazione del tipo
 di veicoli stradali (RU 1995 3997), modificata da ultimo il
 6 settembre 2000 (RU 2000 2291)
 
-48
-
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
-
-0.946.526.81
-
 Sezione II
 Organismi di valutazione della conformità
 Il Comitato istituito dall’articolo 10 del presente Accordo stabilisce ed aggiorna,
@@ -2698,6 +2717,12 @@ delle autorità competenti in materia di omologazione, di servizi tecnici e di o
 collaudo.
 Comunità europea
 Svizzera
+
+49
+
+0.946.526.81
+
+Commercio con l'estero
 
 Autorità competenti in materia di omologazione
 Montena emc sa
@@ -2724,6 +2749,12 @@ Paesi Bassi:
 Austria:
 Portogallo:
 Finlandia:
+Svezia:
+
+Regno Unito:
+Svizzera:
+
+50
 
 Ministère des Communications et de l’Infrastructure
 Ministerie van Verkeer en Infrastructuur
@@ -2739,18 +2770,6 @@ Rijksdienst voor het Wegverkeer
 Bundesministerium für Verkehr, Innovation und Technologie
 Direcção-Geral de Viação
 Liikenneministeriö/Trafikministeriet
-
-49
-
-0.946.526.81
-
-Svezia:
-
-Regno Unito:
-Svizzera:
-
-Commercio con l'estero
-
 Sotto l’autorità del Governo svedese:
 Styrelsen för ackreditering och teknisk kontroll (SWEDAC)
 Vãgverket Statens Naturvardsverk (per gli aspetti relativi alle
@@ -2759,6 +2778,10 @@ emissioni: direttive 70/220/CEE, 72/306/CEE, 88/77/CEE,
 Department for Transport, Vehicle Certification Agency
 Ufficio federale svizzero delle strade, Worblentalstrasse 68, Ittigen
 CH-3003 Berna, Svizzera
+
+Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+
+0.946.526.81
 
 Sezione IV
 Principi particolari per la designazione degli oranismi di valutazione
@@ -2786,13 +2809,6 @@ dell’entrata in vigore dell’Accordo dalle autorità competenti in materia di
 del 20 dicembre 2001, e ancora in vigore nella CE.
 La Comunità europea riconosce le omologazioni per tipo di veicolo stabilite dalla
 Svizzera se i requisiti svizzeri sono giudicati equivalenti ai requisiti della direttiva
-
-50
-
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
-
-0.946.526.81
-
 70/156/CEE, modificata da ultimo dalla direttiva 2001/116/CE della Commissione
 del 20 dicembre 2001.
 Il riconoscimento delle omologazioni per tipo di veicolo rilasciate dalla Svizzera sarà
@@ -2801,6 +2817,12 @@ comunitaria in vigore corrispondente all’omologazione per tipo di veicolo.
 3. Clausole di salvaguardia delle omologazioni per tipo di veicolo
 Immatricolazione e immissione in servizio
 1. Ciascuno Stato membro e la Svizzera immatricolano i veicoli nuovi o ne consentono la vendita o l’immissione in servizio per motivi attinenti alla loro fabbricazione o
+51
+
+0.946.526.81
+
+Commercio con l'estero
+
 al loro funzionamento se e solo se detti veicoli sono accompagnati da un certificato di
 conformità valido. Nel caso di veicoli incompleti, ciascuno Stato membro e la Svizzera non possono vietarne la vendita, ma possono rifiutarne l’immatricolazione
 permanente o l’entrata in servizio finché non sono completati.
@@ -2831,12 +2853,6 @@ sistemi, le componenti o le entità tecniche prodotte siano conformi al tipo omo
 le misure di cui all’allegato X della direttiva quadro 70/156/CEE, modificata da
 ultimo dalla direttiva 2001/116/CEE della Commissione, del 20 dicembre 2001, per
 quanto riguarda detta omologazione, al fine di verificare, se del caso in cooperazione
-51
-
-0.946.526.81
-
-Commercio con l'estero
-
 con le autorità competenti in materia di omologazione degli altri Stati membri o della
 Svizzera, se le misure di cui al paragrafo 1 continuano ad essere adeguate e se i
 veicoli, i sistemi, le componenti o le entità tecniche prodotte rimangono conformi al
@@ -2846,6 +2862,12 @@ quadro 70/156/CEE, modificata da ultimo dalla direttiva 2001/116/CE della Commis
 specifici.
 Non conformità al tipo omologato
 1. Vi è non conformità al tipo omologato quando, rispetto alla scheda di omologazione e/o al fascicolo di omologazione, si constatano divergenze che non sono state
+52
+
+Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+
+0.946.526.81
+
 autorizzate ai sensi dell’articolo 5, paragrafo 3 o paragrafo 4 dalla Svizzera o dallo
 Stato membro che ha proceduto all’omologazione. Un veicolo non può essere considerato non conforme al tipo omologato quando le tolleranze previste da specifiche
 direttive sono rispettate.
@@ -2865,9 +2887,6 @@ all’omologazione di verificare se i veicoli, le componenti o le entità tecnic
 siano conformi al tipo omologato. Tale verifica dev’essere effettuata il più presto
 possibile e comunque entro i sei mesi successivi alla data della domanda.
 4. Nel caso:
-
-52
-
 –
 
 di un’omologazione per tipo di veicolo, qualora la non conformità di un
@@ -2884,13 +2903,9 @@ l’omologazione del veicolo chiedono alla Svizzera, allo Stato membro o agli
 Stati membri che hanno rilasciato l’omologazione del sistema, della componente, dell’entità tecnica o del veicolo incompleto di prendere le misure
 necessarie affinché i veicoli prodotti ritornino ad essere conformi al tipo
 omologato. Tali misure dovranno essere prese il più presto possibile e
-
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
-
-0.946.526.81
-
 comunque entro i sei mesi successivi alla data della domanda, se del caso in
 cooperazione con la Svizzera o con lo Stato membro che l’ha formulata.
+
 Quando è stata dimostrata una non conformità, le autorità competenti in materia di
 omologazione della Svizzera o dello Stato membro che hanno omologato il sistema, la
 componente o l’entità tecnica oppure il veicolo incompleto in questione prendono le
@@ -2899,6 +2914,13 @@ ultimo dalla direttiva 2001/116/CE della Commissione del 20 dicembre 2001.
 5. Le autorità competenti in materia di omologazione degli Stati membri e della
 Svizzera si informano reciprocamente, entro il termine di un mese, del ritiro di
 un’omologazione e dei motivi che giustificano detta misura.
+
+53
+
+0.946.526.81
+
+Commercio con l'estero
+
 6. Se la Svizzera o lo Stato che ha proceduto all’omologazione contesta il difetto di
 conformità di cui è stato informato, gli Stati membri interessati e la Svizzera si
 impegnano a risolvere la controversia. La Commissione e il Comitato sono tenuti
@@ -2929,13 +2951,6 @@ trattori agricoli o forestali a ruote (74/152/CEE), modificata da
 ultimo dalla direttiva 98/89/CE del Parlamento europeo e del
 Consiglio del 20 novembre 1998 (GU L 322 dell’1.12.1998,
 pag. 40)
-
-53
-
-0.946.526.81
-
-Commercio con l'estero
-
 Direttiva del Consiglio, del 25 giugno 1974, concernente il
 ravvicinamento delle legislazioni degli Stati membri relative ai
 retrovisori dei trattori agricoli o forestali a ruote (74/346/CEE),
@@ -2948,6 +2963,13 @@ campo di visibilità e ai tergicristallo dei trattori agricoli o forestali a
 ruote (74/347/CEE), modificata da ultimo dalla direttiva 97/54/CE
 del Parlamento europeo e del Consiglio del
 23 settembre 1997 (GU L 277 del 10.10.1997, pag. 24)
+
+54
+
+Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+
+0.946.526.81
+
 Direttiva del Consiglio, del 20 maggio 1975, concernente il
 ravvicinamento delle legislazioni degli Stati membri relative al
 dispositivo di sterzo dei trattori agricoli o forestali a ruote
@@ -2978,13 +3000,6 @@ livello sonoro all’orecchio dei conducenti dei trattori agricoli o
 forestali a ruote (77/311/CEE), modificata da ultimo dalla direttiva
 2000/63/CE della Commissione del 18 gennaio 2000 (GU L 22
 del 27.1.2000, pag. 66)
-
-54
-
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
-
-0.946.526.81
-
 Direttiva del Consiglio, del 28 giugno 1977, concernente il
 ravvicinamento delle legislazioni degli Stati membri relative ai
 dispositivi di protezione in caso di capovolgimento dei trattori
@@ -2998,6 +3013,13 @@ propulsione dei trattori agricoli o forestali a ruote (77/537/CEE),
 modificata da ultimo dalla direttiva 97/54/CE del Parlamento
 europeo e del Consiglio del 23 settembre 1997 (GU L 277 del
 10.10.1997, pag. 24)
+
+55
+
+0.946.526.81
+
+Commercio con l'estero
+
 Direttiva del Consiglio, del 25 luglio 1978, concernente il
 ravvicinamento delle legislazioni degli Stati membri relative al
 sedile del conducente dei trattori agricoli o forestali a ruote
@@ -3029,12 +3051,6 @@ dispositivi di protezione in caso di capovolgimento dei trattori
 agricoli o forestali a ruote (prove statiche) (79/622/CEE),
 modificata da ultimo dalla direttiva 99/40/CE della Commissione
 del 6 maggio 1999 (GU L 124 del 18.5.1999, pag. 11)
-55
-
-0.946.526.81
-
-Commercio con l'estero
-
 Direttiva del Consiglio, del 24 giugno 1980, per il ravvicinamento
 delle legislazioni degli Stati membri relative allo spazio di
 manovra, ai mezzi di accesso al posto di guida, nonché agli
@@ -3048,6 +3064,13 @@ trattori agricoli e forestali a ruote ed alla relativa protezione
 (86/297/CEE), modificata da ultimo dalla direttiva 97/54/CE del
 Parlamento europeo e del Consiglio del 23 settembre 1997
 (GU L 277 del 10.10.1997, pag. 24)
+
+56
+
+Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+
+0.946.526.81
+
 Direttiva del Consiglio, del 26 maggio 1986, relativa ai dispositivi di
 protezione, del tipo a due montanti posteriori, in caso di
 capovolgimento dei trattori agricoli o forestali a ruote a carreggiata
@@ -3078,16 +3101,9 @@ modificazione della direttiva 74/150/CEE del Consiglio (GU L 173
 del 12.7.2000, pag. 1)
 Svizzera
 
-56
-
 Ordinanza del 19 giugno 1995 concernente le esigenze tecniche per i
 trattori agricoli (RU 1995 4171), modificata da ultimo il
 21 agosto 2002 (RU 2002 3182)
-
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
-
-0.946.526.81
-
 Ordinanza del 19 giugno 1995 concernente l’approvazione del tipo
 di veicoli stradali (RU 1995 3997), modificata da ultimo il
 6 settembre 2000 (RU 2000 2291)
@@ -3097,6 +3113,13 @@ Organismi di valutazione della conformità
 Il Comitato istituito dall’articolo 10 del presente Accordo stabilisce ed aggiorna,
 conformemente alla procedura di cui all’articolo 11 del presente Accordo, una lista
 degli organismi di valutazione della conformità.
+
+57
+
+0.946.526.81
+
+Commercio con l'estero
+
 Comunità europea
 Svizzera
 Autorità competenti in materia di omologazione
@@ -3121,6 +3144,9 @@ Portogallo:
 Finlandia:
 Svezia:
 
+Regno Unito:
+Svizzera:
+
 Ministère des Communications et de l’Infrastructure
 Ministerie van Verkeer en Infrastructuur
 Road safety and Transport Agency
@@ -3140,18 +3166,7 @@ Styrelsen för ackreditering och teknisk kontroll (SWEDAC)
 Vãgverket Statens Naturvardsverk (per gli aspetti relativi alle
 emissioni: direttive 70/220/CEE, 72/306/CEE, 88/77/CEE,
 77/537/CEE e 2000/25/CE)
-57
-
-0.946.526.81
-
-Commercio con l'estero
-
-Regno Unito:
-
 Vehicle Certification Agency
-
-Svizzera:
-
 Ufficio federale svizzero delle strade, Worblentalstrasse 68, Ittigen
 CH-3003 Berna, Svizzera
 
@@ -3160,6 +3175,12 @@ Principi particolari per la designazione
 Per la designazione degli organismi di valutazione della conformità, le autorità
 designatrici fanno riferimento alle loro disposizioni legislative, regolamentari e
 amministrative di cui alla sezione I.
+
+58
+
+Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+
+0.946.526.81
 
 Sezione V
 Disposizioni aggiuntive
@@ -3184,13 +3205,6 @@ Svizzera se i requisiti svizzeri sono giudicati equivalenti ai requisiti della d
 Il riconoscimento delle omologazioni per tipo di veicolo rilasciate dalla Svizzera sarà
 sospeso qualora la Svizzera non adegui la sua legislazione a tutta la legislazione
 comunitaria in vigore in materia di omologazione per tipo di veicolo.
-
-58
-
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
-
-0.946.526.81
-
 3. Clausole di salvaguardia delle omologazioni per tipo di veicolo
 Immatricolazione e immissione in servizio
 1. Ciascuno Stato membro e la Svizzera consentono l’immatricolazione, la vendita o
@@ -3204,6 +3218,12 @@ alla specifica direttiva corrispondente.
 3. Se uno Stato membro o la Svizzera stabilisce che un determinato tipo di trattori,
 benché accompagnato da un certificato di conformità in corso di validità, rappresenti
 un pericolo per la sicurezza stradale o per la sicurezza sul lavoro, detto Stato membro
+59
+
+0.946.526.81
+
+Commercio con l'estero
+
 o la Svizzera può, per un periodo massimo di sei mesi, rifiutarsi di immatricolare
 nuovi trattori di quel tipo o vietarne la vendita, l’immissione in servizio o l’uso sul suo
 territorio. Lo Stato membro in questione o la Svizzera ne informa immediatamente gli
@@ -3229,15 +3249,7 @@ decorrere dalla data della loro compilazione.
 Non conformità al tipo omologato
 1. Vi è non conformità al tipo omologato quando, rispetto alla scheda informativa, si
 constatano divergenze che non sono state autorizzate, ai sensi dell’articolo 6, paragrafo 2 o paragrafo 3, della direttiva 74/150/CEE, modificata da ultimo dalla direttiva
-2001/3/CE della Commissione, dallo Stato (Stato membro o Svizzera) che ha pro-
-
-59
-
-0.946.526.81
-
-Commercio con l'estero
-
-ceduto all’omologazione. Un trattore non può essere considerato non conforme al tipo
+2001/3/CE della Commissione, dallo Stato (Stato membro o Svizzera) che ha proceduto all’omologazione. Un trattore non può essere considerato non conforme al tipo
 omologato quando le tolleranze previste da specifiche direttive sono rispettate.
 2. Se la Svizzera o uno Stato membro che ha proceduto a un’omologazione constata
 che diversi trattori accompagnati da un certificato di conformità non sono conformi al
@@ -3250,6 +3262,13 @@ conformità.
 3. Le autorità competenti in materia di omologazione degli Stati membri o della
 Svizzera si informano reciprocamente, entro il termine di un mese, della revoca di
 un’omologazione CE e dei motivi che giustificano detta misura.
+
+60
+
+Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+
+0.946.526.81
+
 4. Se la Svizzera o lo Stato che ha proceduto all’omologazione contesta il difetto di
 conformità di cui è stato informato, gli Stati (Stati membri o Svizzera) interessati si
 impegnano a risolvere la controversia. La Commissione e il Comitato sono tenuti
@@ -3275,13 +3294,6 @@ dell’OCSE e alle procedure e ai principi legislativi, regolamentari e amminist
 cui alla sezione IV.
 Le Parti accettano reciprocamente gli studi e i dati che ne derivano, prodotti dai centri
 di prova dell’altra Parte di cui alla sezione II a condizione che essi partecipino al
-
-60
-
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
-
-0.946.526.81
-
 programma di controllo di conformità alla buona pratica di laboratorio di tale Parte
 conformemente ai principi e alle disposizioni di cui sopra.
 Le Parti accettano reciprocamente le conclusioni delle valutazioni degli studi e delle
@@ -3291,6 +3303,12 @@ Sezione I
 Disposizioni legislative, regolamentari e amministrative
 Per quanto riguarda le prove dei prodotti chimici conformemente alla GLP, si applicano le parti pertinenti delle disposizioni legislative, regolamentari e amministrative
 elencate qui di seguito.
+
+61
+
+0.946.526.81
+
+Commercio con l'estero
 
 Disposizioni di cui all’articolo 1 paragrafo 1
 Comunità
@@ -3324,12 +3342,6 @@ Svizzera
 
 Non ci sono disposizioni legislative relative alla GLP
 
-61
-
-0.946.526.81
-
-Commercio con l'estero
-
 Disposizioni di cui all’articolo 1 paragrafo 2
 Comunità
 europea
@@ -3347,6 +3359,13 @@ modifica della direttiva 67/548/CEE concernente il ravvicinamento
 delle disposizioni legislative, regolamentari e amministrative
 relative alla classificazione, all’imballaggio e all’etichettatura delle
 sostanze pericolose (92/32/CEE) (GU L 154 del 5.6.1992, pag. 1)
+
+62
+
+Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+
+0.946.526.81
+
 Regolamento del Consiglio, del 23 marzo 1993, relativo alla
 valutazione e al controllo dei rischi presentati dalle sostanze
 esistenti (n. 793/93/CEE) (GU L 84 del 5.4.1993, pag. 1)
@@ -3371,13 +3390,6 @@ Direttiva della Commissione, del 27 luglio 1993, recante modifica
 alla direttiva 91/414/CEE del Consiglio relativa all’immissione in
 commercio dei fitosanitari (93/71/CEE) (GU L 221 del 31.8.1993,
 pag. 27)
-
-62
-
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
-
-0.946.526.81
-
 Direttiva della Commissione, del 14 luglio 1995, che modifica la
 direttiva 91/414/CEE del Consiglio relativa all’immissione in
 commercio dei prodotti fitosanitari (95/35/CE) (GU L 172 del
@@ -3394,6 +3406,13 @@ Legge federale del 7 ottobre 1983 sulla protezione dell’ambiente
 Ordinanza del 9 giugno 1986 sulle sostanze pericolose per
 l’ambiente (RU 1986 1254), modificata da ultimo il 17 ottobre 2001
 (RU 2001 3296)
+
+63
+
+0.946.526.81
+
+Commercio con l'estero
+
 Legge federale del 21 marzo 1969 sul commercio dei veleni
 (RU 1972 435), modificata da ultimo il 29 aprile 1998
 (RU 1998 3087)
@@ -3413,12 +3432,6 @@ Il Comitato di cui all’articolo 10 del presente Accordo stabilirà e aggiorner
 informazioni fornite dalle Parti conformemente alla Sezione V del presente capitolo,
 un elenco dei centri di prova risultati conformi ai principi GLP.
 
-63
-
-0.946.526.81
-
-Commercio con l'estero
-
 Sezione III
 Autorità designatrici
 Ai fini del presente Allegato settoriale, per «autorità designatrici» si intendono le
@@ -3429,6 +3442,21 @@ Danimarca:
 
 Germania:
 Grecia:
+
+64
+
+Ministère de la Santé Publique. Institut Scientifique pour la Santé
+Publique – Louis Pasteur. Ministerie van Volksgezondheid.
+Wetenschappelijk Instituut voor Volksgezondheid – Louis Pasteur
+Prodotti farmaceutici:
+Lægemiddelstyrelsen (Agenzia danese per i medicinali).
+Prodotti chimici industriali e pesticidi:
+National Agency for Enterprise and Housing
+Bundesministerium für Umwelt, Naturschutz und Reaktorsicherheit
+General Chemical State Laboratory
+
+Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+
 Spagna:
 
 Francia:
@@ -3444,17 +3472,12 @@ Finlandia:
 Svezia:
 
 Regno Unito:
-64
+Svizzera:
 
-Ministère de la Santé Publique. Institut Scientifique pour la Santé
-Publique – Louis Pasteur. Ministerie van Volksgezondheid.
-Wetenschappelijk Instituut voor Volksgezondheid – Louis Pasteur
-Prodotti farmaceutici:
-Lægemiddelstyrelsen (Agenzia danese per i medicinali).
-Prodotti chimici industriali e pesticidi:
-National Agency for Enterprise and Housing
-Bundesministerium für Umwelt, Naturschutz und Reaktorsicherheit
-General Chemical State Laboratory
+31
+
+0.946.526.81
+
 Agencia Española del Medicamento
 Ministerio de Ciencia y Tecnología
 Ministerio de Sanidad y Consumo
@@ -3483,15 +3506,8 @@ Läkemedelsverket (Agenzia per i prodotti medicinali)
 Tutti gli altri prodotti:
 Styrelsen för ackreditering och teknisk kontroll (SWEDAC)
 Department of Health. GLP Monitoring Authority
-
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
-
-Svizzera:
-
-0.946.526.81
-
 Studi ambientali su tutti i prodotti:
-Ufficio federale dell’ambiente, delle foreste e del paesaggio29
+Ufficio federale dell’ambiente, delle foreste e del paesaggio31
 CH-3003 Berna
 Studi sanitari sui prodotti farmaceutici:
 Swissmedic, Istituto svizzero degli agenti terapeutici
@@ -3500,6 +3516,14 @@ Studi sanitari su tutti i prodotti tranne i prodotti farmaceutici:
 Ufficio federale della sanità pubblica
 Divisione prodotti chimici
 CH-3003 Berna
+
+Ora: Ufficio federale dell’ambiente.
+
+65
+
+0.946.526.81
+
+Commercio con l'estero
 
 Sezione IV
 Principi particolari per la designazione degli organismi di valutazione
@@ -3531,20 +3555,9 @@ laboratorio (BPL) (90/18/CEE) (GU L 11 del 13.1.1990, pag. 37)
 
 Svizzera
 
-29
-
 Legge federale del 7 ottobre 1983 sulla protezione dell’ambiente
 (RU 1984 1122), modificata da ultimo il 15 dicembre 2000
 (RU 2001 2827)
-
-Ora: Ufficio federale dell’ambiente.
-
-65
-
-0.946.526.81
-
-Commercio con l'estero
-
 Ordinanza del 9 giugno 1986 sulle sostanze pericolose per
 l’ambiente (RU 1986 1254), modificata da ultimo il
 17 ottobre 2001 (RU 2001 3296)
@@ -3558,6 +3571,12 @@ dispositivi medici (RU 2001 2790)
 Ordinanza del 17 ottobre 2001 sui medicamenti (RU 2001 3420)
 Ordinanza sulla buona prassi di laboratorio (RU 2000 548),
 modificata da ultimo il 16 novembre 2001 (RU 2001 3165)
+
+66
+
+Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+
+0.946.526.81
 
 Sezione V
 Disposizioni aggiuntive
@@ -3583,13 +3602,6 @@ particolare preoccupazione, essa può designare, conformemente all’articolo 8
 dell’Accordo, uno o più esperti delle sue autorità di cui alla sezione III che partecipino
 ad un’ispezione del laboratorio o alla verifica di uno studio svolte dalle autorità
 dell’altra Parte.
-
-66
-
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
-
-0.946.526.81
-
 3. Riservatezza
 Conformemente all’articolo 13 dell’Accordo, le Parti rispettano la riservatezza di
 qualsiasi informazione portata a loro conoscenza ai sensi del presente capitolo
@@ -3603,6 +3615,12 @@ Ai sensi dell’articolo 9 dell’Accordo, ciascuna Parte può, a richiesta, par
 qualità di osservatore a un’ispezione di un centro di prova effettuata dalle autorità
 dell’altra Parte con il consenso del centro di prova interessato al fine di assicurare una
 comprensione continuativa delle procedure di ispezione dell’altra Parte.
+
+67
+
+0.946.526.81
+
+Commercio con l'estero
 
 Capitolo 15:
 Ispezioni della buona pratica di fabbricazione (Good Manufacturing
@@ -3628,12 +3646,6 @@ La buona pratica di fabbricazione (GMP) è quella parte dell’assicurazione del
 qualità che garantisce che i prodotti siano costantemente realizzati e controllati nel
 rispetto delle norme di qualità adeguate all’uso cui sono destinati e stabilite
 nell’autorizzazione per l’immissione in commercio e nelle specifiche dei prodotti. Ai
-67
-
-0.946.526.81
-
-Commercio con l'estero
-
 fini del presente capitolo, esse comprendono il sistema con il quale il produttore
 riceve le specifiche del prodotto e del processo dal titolare o dal richiedente
 dell’autorizzazione per l’immissione in commercio e si accerta che il medicinale sia
@@ -3647,7 +3659,14 @@ Certificazione dei produttori
 Su richiesta di un esportatore, di un importatore o dell’autorità competente dell’altra
 Parte, le autorità responsabili della concessione delle autorizzazioni di produzione e
 della supervisione della fabbricazione dei medicinali certificano che il produttore:
+
+68
+
+Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+
 –
+
+0.946.526.81
 
 è adeguatamente autorizzato a produrre il medicinale in questione o ad eseguire l’operazione di produzione pertinente specificata,
 
@@ -3680,12 +3699,6 @@ prodotto, il riferimento dei metodi analitici e i risultati delle analisi. Esso 
 inoltre una dichiarazione che la documentazione relativa alla lavorazione e al confezionamento della partita è stata esaminata e riscontrata conforme alle GMP. Il certificato di partita è firmato dalla persona responsabile del rilascio della partita per la
 vendita o per la fornitura, e cioè nella Comunità europea dalla «persona qualificata» di
 cui all’articolo 48 della direttiva 2001/83/CE e all’articolo 52 della direttiva
-68
-
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
-
-0.946.526.81
-
 2001/82/CE, e in Svizzera del «responsabile tecnico» di cui agli articoli 5 e 10
 dell’ordinanza sulle autorizzazioni.
 Rilascio ufficiale delle partite
@@ -3698,6 +3711,11 @@ la Svizzera, la procedura per il rilascio delle partite è specificata nell’ar
 legge federale sui medicamenti e i dispositivi medici e negli articoli 18–21
 dell’ordinanza dell’Istituto svizzero per gli agenti terapeutici concernente i requisiti
 per l’omologazione di medicamenti.
+69
+
+0.946.526.81
+
+Commercio con l'estero
 
 Sezione I
 Per quanto riguarda le GMP, si applicano le parti pertinenti delle disposizioni legislative, regolamentari e amministrative elencate qui di seguito. I requisiti di qualità di
@@ -3721,13 +3739,6 @@ Direttiva della Commissione, del 23 luglio 1991, che stabilisce i
 principi e le direttrici sulle buone prassi di fabbricazione dei
 medicinali veterinari (91/412/CEE) (GU L 228 del 17.8.1991,
 pag. 70)
-
-69
-
-0.946.526.81
-
-Commercio con l'estero
-
 Regolamento (CEE) n. 2309/93 del Consiglio, del 22 luglio 1993,
 che stabilisce le procedure comunitarie per l’autorizzazione e la
 vigilanza dei medicinali per uso umano e veterinario e che istituisce
@@ -3738,6 +3749,7 @@ Linee guida in materia di buona pratica di distribuzione dei
 medicinali per uso umano (94/C 63/03)
 Guida alle norme di buona fabbricazione, volume IV delle norme
 che disciplinano i medicinali nella Comunità europea
+
 Svizzera
 
 Legge federale del 15 dicembre 2000 sui medicamenti e i
@@ -3748,11 +3760,17 @@ Ordinanza dell’Istituto svizzero per gli agenti terapeutici del
 9 novembre 2001 concernente i requisiti per l’omologazione di
 medicamenti (RU 2001 3437)
 
+70
+
+Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+
+0.946.526.81
+
 Sezione II
 Organismi di valutazione della conformità
 Ai fini del presente capitolo, per «Organismi di valutazione della conformità» si
 intendono i servizi ufficiali di ispezione GMP di ciascuna Parte.
-Comunità europea30
+Comunità europea32
 Germania:
 Bundesministerium für Gesundheit
 Am Propsthof 78a
@@ -3765,18 +3783,6 @@ Paul-Ehrlich-Str. 51–59
 D-63225 Langen
 Tel. (49-610) 377 10 10
 Fax (49-610) 377 12 34
-
-30
-
-70
-
-La lista aggiornata dei punti di contatto dovrà essere confermata dopo verifica con
-l’EMEA.
-
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
-
-0.946.526.81
-
 Austria:
 Bundesministerium für soziale Sicherheit und Generationen
 Radetzkystrasse 2
@@ -3796,6 +3802,18 @@ Frederikssundsvej 378
 DK-2700 Bronshoj
 Tel. (45) 44 88 91 11
 Fax (45) 44 88 91 95
+
+32
+
+La lista aggiornata dei punti di contatto dovrà essere confermata dopo verifica con
+l’EMEA.
+
+71
+
+0.946.526.81
+
+Commercio con l'estero
+
 Spagna:
 Agencia Española del Medicamento
 c/Paseo del Prado, 18–20
@@ -3815,13 +3833,6 @@ Agence Française de Sécurité Sanitaire des Produits de Santé
 F-93285 Saint-Denis Cedex
 Tel. (33-1) 55 87 30 00
 Fax (33-1) 55 87 37 20
-
-71
-
-0.946.526.81
-
-Commercio con l'estero
-
 medicinali per uso veterinario:
 Agence Française de Sécurité Sanitaire des Aliments/Agence Nationale
 du Médicament Vétérinaire (AFSSA – ANMV)
@@ -3844,6 +3855,12 @@ Dublin 2
 Irlanda
 Tel. (353-1) 676 49 71
 Fax (353-1) 676 78 36
+72
+
+Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+
+0.946.526.81
+
 Italia:
 medicinali per uso umano:
 Ministero della Salute
@@ -3859,13 +3876,6 @@ Piazzale G Marconi 25
 I-00144 Roma
 Tel. (39) 06 59 94 39 46
 Fax (39) 06 59 94 33 17
-
-72
-
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
-
-0.946.526.81
-
 Lussemburgo:
 Direction de la Santé
 Villa Louvigny
@@ -3892,6 +3902,12 @@ Regno Unito:
 prodotti umani e veterinari (non immunologici):
 Medicines Control Agency
 Market Towers
+73
+
+0.946.526.81
+
+Commercio con l'estero
+
 1 Nine Elms Lane
 London SW8 5NQ
 Regno Unito
@@ -3906,13 +3922,6 @@ Surrey KT15 3LS
 Regno Unito
 Tel. (44-193) 233 69 11
 Fax (44-193) 233 66 18
-
-73
-
-0.946.526.81
-
-Commercio con l'estero
-
 Svezia
 Läkemedelsverket (Medical Products Agency)
 Husargatan 8
@@ -3941,6 +3950,12 @@ Disposizioni aggiuntive
 1. Trasmissione dei rapporti di ispezione
 Su presentazione di una richiesta motivata, i servizi ispettivi competenti forniscono
 una copia dell’ultimo rapporto di ispezione del centro di produzione oppure, del
+74
+
+Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+
+0.946.526.81
+
 centro di controllo, qualora le attività analitiche siano svolte su mandato all’esterno.
 La richiesta può riguardare un «rapporto di ispezione completo» o un «rapporto
 particolareggiato» (vedi oltre, punto 2). Ciascuna Parte tratta i suddetti rapporti di
@@ -3953,13 +3968,6 @@ Un «rapporto di ispezione completo» comprende un dossier generale d’impianto
 «Site Master File» – (compilato dal produttore o dall’ispettorato) e un verbale
 dell’ispettorato. Un «rapporto particolareggiato» risponde a specifiche richieste
 relative a un’impresa formulate dall’altra Parte.
-
-74
-
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
-
-0.946.526.81
-
 3. Riferimenti GMP
 a)
 
@@ -3997,6 +4005,12 @@ necessario, si forniscono in via riservata all’ispettorato le informazioni per
 Il regime delle spese di ispezione/stabilimento dipende dal luogo in cui opera il
 produttore. Ai produttori ubicati sul territorio dell’altra Parte non sono imputate spese
 di ispezione/stabilimento.
+75
+
+0.946.526.81
+
+Commercio con l'estero
+
 6. Clausola di salvaguardia per le ispezioni
 Ciascuna Parte si riserva il diritto di svolgere le proprie ispezioni per motivi indicati
 all’altra Parte. Tali ispezioni devono essere comunicate preventivamente all’altra
@@ -4008,12 +4022,6 @@ informazioni necessarie per il reciproco riconoscimento delle ispezioni.
 Inoltre, le autorità competenti della Svizzera e dell’UE si tengono informate di ogni
 nuovo orientamento tecnico o nuova procedura d’ispezione. Ciascuna Parte consulta
 l’altra prima di adottarli e si sforza di procedere verso il loro ravvicinamento.
-75
-
-0.946.526.81
-
-Commercio con l'estero
-
 8. Formazione degli ispettori
 Conformemente all’articolo 9 dell’Accordo, ai corsi di formazione per ispettori
 organizzati dalle autorità possono assistere gli ispettori dell’altra Parte. Le Parti
@@ -4041,17 +4049,23 @@ per la CE
 il direttore dell’Agenzia europea di valutazione dei medicinali, e
 per la Svizzera
 i servizi di ispezione GMP ufficiali elencati nella sezione II.
+76
+
+Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+
+0.946.526.81
+
 12. Divergenze d’opinione
 Entrambe le Parti fanno del loro meglio per risolvere eventuali divergenze d’opinione
 relative tra l’altro alla conformità dei produttori e alle conclusioni dei rapporti di
 ispezione. Le divergenze d’opinione irrisolte sono sottoposte al Comitato istituito ai
 sensi dell’articolo 10 dell’Accordo.
 
-76
-
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+77
 
 0.946.526.81
+
+Commercio con l'estero
 
 Allegato 2
 
@@ -4098,11 +4112,11 @@ incontri di coordinamento, partecipazione ad accordi di reciproco riconoscimento
 riunioni di appositi gruppi di lavoro. Le Parti incoraggiano inoltre gli organismi di
 accreditamento a partecipare ad accordi di reciproco riconoscimento.
 
-77
+78
+
+Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
 
 0.946.526.81
-
-Commercio con l'estero
 
 B. Sistema per verificare la competenza degli organismi di valutazione
 della conformità
@@ -4143,17 +4157,15 @@ b)
 Altre modalità
 In assenza di sistemi di accreditamento o per altri motivi le autorità responsabili chiedono agli organismi di valutazione della conformità di dimostrare la
 loro competenza in altro modo, ad esempio tramite:
-
-78
-
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
-
-–
-–
-–
-–
+79
 
 0.946.526.81
+–
+–
+–
+–
+
+Commercio con l'estero
 
 la partecipazione ad accordi regionali o internazionali di reciproco riconoscimento o a sistemi di certificazione;
 periodiche valutazioni dai pari, basate su criteri trasparenti e svolte con le
@@ -4172,6 +4184,9 @@ tali.
 D. Designazione formale
 8. Quando le Parti presentano al Comitato le loro proposte di inclusione degli organismi di valutazione della conformità negli allegati, esse trasmettono, per ciascun
 organismo, le seguenti informazioni:
+
+80
+
 a)
 
 denominazione
@@ -4196,11 +4211,9 @@ f)
 
 mezzi utilizzati per accertare la competenza dell’organismo.
 
-79
+Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
 
 0.946.526.81
-
-Commercio con l'estero
 
 Atto finale
 
@@ -4230,11 +4243,11 @@ Joseph Deiss
 Joschka Fischer
 Hans van den Broek
 
-80
-
-Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
+81
 
 0.946.526.81
+
+Commercio con l'estero
 
 Dichiarazione comune delle parti contraenti relativa alla revisione
 dell’articolo 4
@@ -4268,19 +4281,20 @@ entrata in vigore.
 Dichiarazione comune in merito a futuri negoziati supplementari
 La Comunità europea e la Confederazione svizzera dichiarano che intendono avviare
 negoziati per la conclusione di accordi nei settori di comune interesse quali
-l’aggiornamento del protocollo n. 231 dell’accordo di libero scambio del 1972 e la
+l’aggiornamento del protocollo n. 233 dell’accordo di libero scambio del 1972 e la
 partecipazione svizzera a determinati programmi comunitari per la formazione, la
 gioventù, i media, le statistiche e l’ambiente. I negoziati dovranno essere preparati
 rapidamente una volta conclusi i negoziati bilaterali attualmente in corso.
-31
+
+33
+
+82
 
 RS 0.632.401.2
 
-81
+Reciproco riconoscimento in materia di valutazione della conformità Acc. con la CE
 
 0.946.526.81
-
-Commercio con l'estero
 
 Dichiarazione relativa alla partecipazione della Svizzera ai comitati
 Il Consiglio accetta che i rappresentanti della Svizzera partecipino in veste di osservatori, per i punti che li riguardano, alle riunioni dei seguenti comitati e gruppi di
@@ -4307,10 +4321,16 @@ I rappresentanti della Svizzera non presenziano alle votazioni dei comitati.
 Per quanto riguarda gli altri comitati che si occupano dei settori contemplati dei
 presenti accordi, per i quali la Svizzera ha ripreso l’acquis comunitario o lo applica
 per equivalenza, la Commissione consulterà gli esperti della Svizzera in conformità
-dell’articolo 100 dell’accordo SEE32.
+dell’articolo 100 dell’accordo SEE34.
 
-32
-
-82
+34
 
 FF 1992 IV 481
+
+83
+
+0.946.526.81
+
+84
+
+Commercio con l'estero
