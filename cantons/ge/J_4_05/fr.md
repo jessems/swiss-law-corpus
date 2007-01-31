@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 05"
 title: "Loi sur l'assistance publique"
 lang: "fr"
-version: "2006-05-16"
-source: "https://www.lexfind.ch/tolv/173601/fr"
+version: "2007-02-01"
+source: "https://www.lexfind.ch/tolv/173602/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31255"
 format: "pdf"
 ---
@@ -35,7 +35,7 @@ ou familiales l'exigent.
 Art. 2 Champ d'application
 1 L'assistance publique s'étend aux personnes séjournant dans le canton; la législation fédérale et les conventions internationales sont réservées.
 2 Conformément à l'article 2, alinéa 1, de l'annexe I de l'Accord entre la Communauté européenne et ses Etats membres, d'une part, et la Confédération suisse, d'autre part, sur la libre
-circulation des personnes et conformément à l'article 2, alinéa 1 de l'annexe K - appendice 1 - de la convention instituant l'Association européenne de libre-échange, les personnes qui
+circulation des personnes et conformément à l'article 2, alinéa 1 de l'annexe K – appendice 1 – de la convention instituant l'Association européenne de libre-échange, les personnes qui
 ont le droit de se rendre à Genève pour y chercher un emploi et les personnes qui ont le droit de rester à ce titre à Genève après la fin d'un emploi d'une durée inférieure à un an sont
 exclues du champ d'application de la présente loi.(10)
 Art. 3 Organisation
@@ -69,6 +69,7 @@ b) en ce qui concerne l'Hospice général, au président du conseil d'administra
 3 La direction de l'office ou le président du conseil d'administration de l'Hospice général :
 a) soit annule la décision et renvoie le dossier à l'instance qui a pris la décision pour un nouvel et ultime examen;
 b) soit confirme la décision qui devient ainsi définitive. (5)
+4 L'article 12 est réservé. (13)
 Art. 5A (5) Incessibilité et insaisissabilité
 Les prestations d'assistance sont incessibles et insaisissables.
 Art. 5B (5) Biens immobiliers
@@ -87,11 +88,34 @@ personnelle et financière, ainsi que de leur communiquer tout changement de nat
 2 (11)
 3 Les autorités administratives et judiciaires, les employeurs et les organismes s'occupant de la personne qui sollicite une aide sont tenus de fournir gratuitement aux organismes
 d'assistance les renseignements et pièces nécessaires à l'application de la présente loi.(5)
-Art. 8 (11)
 
-Chapitre II(5)
+Chapitre II(13) Prestations d'aide d'urgence accordées aux personnes dont la demande d'asile a fait l'objet
+d'une décision de non-entrée en matière passée en force
 
-[Art. 9, 10, 11, 12, 13] (5)
+Art. 8 (13) Principe
+Les personnes dont la demande d'asile a fait l'objet d'une décision de non-entrée en matière passée en force, qui se trouvent dans une situation de détresse et ne sont pas en mesure
+de subvenir à leurs besoins vitaux par leurs propres moyens, ont droit aux prestations d'aide d'urgence en application de l'article 12 de la Constitution fédérale.
+Art. 9 (13) Prestations d'aide d'urgence
+1 Les prestations d'aide d'urgence sont, en principe et en tenant compte des situations personnelles notamment de la durée du séjour et du comportement, fournies en nature. Elles
+comprennent :
+le logement dans un lieu d'hébergement collectif;
+la nourriture;
+la mise à disposition de vêtements et d'articles d'hygiène de base;
+les soins de santé indispensables;
+l'octroi, en cas de besoin établi, d'autres prestations de première nécessité.
+2 Le règlement d'exécution précise la nature et l'étendue des prestations d'aide d'urgence.
+Art. 10(13) Subsidiarité des prestations et procédure
+1 Les prestations d'aide d'urgence sont subsidiaires à toute autre prestation ou source de revenu.
+2 Le demandeur doit collaborer à l'établissement des faits nécessaires au traitement de sa demande.
+3 Le demandeur obtient l'aide d'urgence sur présentation d'un document de contrôle établi par l'office cantonal de la population attestant de son identité et de sa situation juridique.
+L'office cantonal est tenu d'établir ce document séance tenante, le cas échéant à titre provisoire.
+4 Le règlement d'exécution fixe la procédure.
+Art. 11(13) Information
+Les organes d'application veillent à ce que les personnes concernées disposent de l'information sur l'obtention et la nature de ces prestations d'aide.
+Art. 12(13) Décisions et voies de droit
+Les décisions rendues en application des dispositions du présent chapitre sont écrites et motivées. Elles indiquent les voies de droit, sont notifiées sans délai et remises en mains
+propres du destinataire.
+Art. 13(5)
 
 Chapitre III Hospice général
 [Art. 14, 15, 16, 17, 18, 19, 20] (11)
@@ -146,6 +170,7 @@ concurrence de l'actif net recueilli, avant calcul des droits de succession.
 Art. 24(9) Remise
 1 Le bénéficiaire qui était de bonne foi n'est tenu au remboursement, total ou partiel, que dans la mesure où il ne serait pas mis de ce fait dans une situation difficile.
 2 Dans ce cas, il doit formuler une demande de remise dans un délai de 30 jours dès la notification de la demande de remboursement, qui doit prendre la forme d'une décision écrite et
+
 motivée. Cette demande est adressée à la direction de l'office s'agissant d'une dette envers celui-ci et à l'Hospice général s'agissant d'une dette envers cette institution.
 
 Chapitre IVA(2) Dette alimentaire des parents
@@ -171,16 +196,15 @@ ans est dépassé de moitié. (5)
 4 Lorsqu'un parent a induit en erreur les organismes d'assistance sur sa situation financière, le délai commence à courir dès que l'erreur a été découverte.
 
 Chapitre V(5) Sanctions
-Art. 26(5) Fausses déclarations
-
-1 Est passible d'une amende jusqu'à 20 000 F :
+Art. 26(12) Fausses déclarations
+1 A moins d'encourir une peine plus sévère en vertu du code pénal suisse, est passible d'une amende jusqu'à 20 000 F :
 a) celui qui, pour se procurer ou pour procurer à un tiers des prestations d'assistance, trompe sciemment l'autorité par des déclarations inexactes sur ses ressources, ses charges
 ou celles du tiers;
 b) celui qui, afin de se soustraire à l'obligation alimentaire, dissimule aux autorités qui octroient l'assistance des éléments de son revenu ou de sa fortune;
-c) celui qui, pour se soustraire ou soustraire un tiers à l'obligation de remboursement prévue aux articles 5B, 23, et 23A à 23D, dissimule des éléments de son revenu ou de sa
-fortune, ou du revenu du tiers.(9)
-2 Le département est compétent pour infliger cette amende.
-3 Toute décision prise par le département en application de l'alinéa 1 peut faire l'objet d'une réclamation auprès du chef du département, dans un délai de 30 jours dès sa notification. (6)
+c) celui qui, pour se soustraire ou soustraire un tiers à l'obligation de remboursement prévue aux articles 5B, 23 et 23A à 23D, dissimule des éléments de son revenu ou de sa
+fortune, ou du revenu du tiers.
+2 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
+3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
 
 Chapitre VI(9) Dispositions finales et transitoires
 Art. 27 Règlements d'application
@@ -206,7 +230,7 @@ Intitulé
 
 J 4 05
 
-L sur l'assistance publique
+L sur l’assistance publique
 
 Date d'adoption
 
@@ -256,9 +280,13 @@ n.t. : 15
 
 13.02.2004
 17.03.2006
+17.11.2006
+30.11.2006
 
 15.04.2004
 16.05.2006
+27.01.2007
+01.02.2007
 
 Modifications :
 1. n.t. : 12/1
@@ -268,13 +296,16 @@ n.t. : 5/1
 3. n.t. : 15/1b
 4. n. : (d. : 15/1a-d
 
-9. n. : (d. : 8/3-6
-n.t. : 1/5, 23, 24, chap. V, 26/1c
-10. n. : 2/2
-11. a. : 6, 7/2, 8, 14-20, 22
-
 24);
 
 15/1b-e) 15/1a; a. : 15/6
 
+9. n. : (d. : 8/3-6
 8/4-7) 8/3, 23A-23D, chap. VI, 30;
+n.t. : 1/5, 23, 24, chap. V, 26/1c
+10. n. : 2/2
+11. a. : 6, 7/2, 8, 14-20, 22
+12. n.t. : 26
+13. n. : 5/4, chap. II, 8, 9, 10, 11, 12
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
