@@ -4,8 +4,8 @@ sr: "531.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/956_956_956"
 title: "Verordnung vom 6. Juli 1983 über die allgemeinen Grundsätze der Vorratshaltung (Vorratshaltungsverordnung)"
 lang: "de"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/956_956_956/20010701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-956_956_956-20010701-de-pdf-a.pdf"
+version: "2007-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/956_956_956/20070201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-956_956_956-20070201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ der Vorratshaltung
 531.211
 
 (Vorratshaltungsverordnung)
-vom 6. Juli 1983 (Stand am 4. Februar 2003)
+vom 6. Juli 1983 (Stand am 19. Dezember 2006)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 4, 8, 10a, 11, 27, 28 Absatz 4, 52, 55 und 56
-des Landesversorgungsgesetzes vom 8. Oktober 19821 (LVG),2
+gestützt auf die Artikel 4, 8, 10, 10a, 11, 16, 27, 28 Absatz 4, 52, 55, 56 und 57 des
+Landesversorgungsgesetzes vom 8. Oktober 19821 (LVG),2
 verordnet:
 
 1. Abschnitt:
@@ -33,24 +33,25 @@ Freiwillig angelegte Betriebsvorräte
 
 traglichen Regelung mit dem Bund.
 2 Sie bleiben grundsätzlich auch beim Erlass von Bewirtschaftungsvorschriften den
+
 Eigentümern überlassen und werden nicht auf die Bezugsansprüche angerechnet. Die
 Verwendung dieser Vorräte im Betrieb des Eigentümers sowie die Belieferung oder
 Bedienung seiner Kundschaft haben sich jedoch stets nach den Bewirtschaftungsvorschriften zu richten.
-
 Art. 24
 Art. 35
 
 Vorbehalt von Abweichungen
 
-Ist die Versorgung mit lebenswichtigen Gütern oder Dienstleistungen infolge zunehmender kriegerischer oder machtpolitischer Bedrohung erheblich gefährdet oder gestört, so kann der Bundesrat von Artikel 1 abweichen, wenn dieser Lage nicht auf
+Ist die Versorgung mit lebenswichtigen Gütern oder Dienstleistungen infolge zunehmender kriegerischer oder machtpolitischer Bedrohung erheblich gefährdet oder
+gestört, so kann der Bundesrat von Artikel 1 abweichen, wenn dieser Lage nicht auf
 andere Weise begegnet werden kann.
 
 AS 1983 956
 1
 SR 531
 2
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
-(AS 2001 1448).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2006, in Kraft seit 1. Febr. 2007
+(AS 2006 5341).
 3
 Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
 (AS 2001 1448).
@@ -63,7 +64,6 @@ Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
 1
 
 531.211
-
 Art. 4
 
 Wirtschaftliche Verteidigung
@@ -85,9 +85,11 @@ Art. 58
 
 Obligatorische und freiwillige Pflichtlagerhaltung
 
-1 Lebenswichtige Güter, für die der Bundesrat eine Vorratshaltung vorschreibt, un-
+1 Lebenswichtige
 
-terliegen der obligatorischen Pflichtlagerhaltung.
+Güter, für die der Bundesrat eine Vorratshaltung vorschreibt,
+unterliegen der obligatorischen Pflichtlagerhaltung.
+
 2 Für lebenswichtige Güter, für die keine Vorratshaltung vorgeschrieben ist, können
 auf freiwilliger Grundlage Verträge über eine freiwillige Pflichtlagerhaltung geschlossen werden.
 
@@ -104,7 +106,9 @@ sen sein.9
 
 betätigen oder die Betätigung in regulärer Weise aufnehmen. Davon ausgenommen
 bleiben lediglich Betriebe, die vorwiegend ein Lagerhaltungsgeschäft mit Pflichtlagern betreiben (Art. 8 Abs. 7 LVG).11
-3 Für die einzelnen Wirtschaftszweige werden einheitlich lautende Pflichtlagerverträge abgeschlossen. Dabei sind die Artikel 6–11 des LVG zu beachten.
+3 Für die einzelnen Wirtschaftszweige werden einheitlich lautende Pflichtlagerver-
+
+träge abgeschlossen. Dabei sind die Artikel 6–11 des LVG zu beachten.
 
 6
 7
@@ -131,9 +135,7 @@ Eingefügt durch Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
 
 Vorratshaltung
 
-4 Die Lagerhalter müssen über Bestand, Ein- und Ausgänge des
-
-Pflichtlagers je
+4 Die Lagerhalter müssen über Bestand, Ein- und Ausgänge des Pflichtlagers je
 
 Lagerort mengenmässig genau Buch führen.
 5 Pflichtlagerwürdig sind nur Waren von handelsüblicher Qualität und Dimension.
@@ -147,10 +149,13 @@ Stellvertretende und gemeinsame Pflichtlagerhaltung
 dass der Pflichtlagerhalter einen Teil seiner Lagerpflicht einem geeigneten Dritten
 übertragen darf (stellvertretende Pflichtlagerhaltung).
 2 Als Dritte gelten auch Gesellschaften, die für einen Wirtschaftszweig vorwiegend
-das Lagerhaltungsgeschäft mit Pflichtlagern betreiben (gemeinsame Pflichtlagerhaltung).
-3 Das Eidgenössische Volkswirtschaftsdepartement (Departement) bestimmt in Wei-
 
-sungen den Anteil der Lagerpflicht, welche Pflichtlagerhalter einem Dritten übertragen dürfen.
+das Lagerhaltungsgeschäft mit Pflichtlagern betreiben (gemeinsame Pflichtlagerhaltung).
+3 Das
+
+Eidgenössische Volkswirtschaftsdepartement (Departement) bestimmt in
+Weisungen den Anteil der Lagerpflicht, welche Pflichtlagerhalter einem Dritten
+übertragen dürfen.
 Art. 7
 
 Pflichtlagerfinanzierung
@@ -158,20 +163,69 @@ Pflichtlagerfinanzierung
 1 Zur
 
 finanziellen Entlastung der Pflichtlagerhalter trifft das Departement Massnahmen, die eine Kreditbeschaffung zu niedrigem Zins ermöglichen.
+
 2 Die Pflichtlagerhalter, die einen vom Bund garantierten Bankkredit aufnehmen
+
 wollen, müssen der Bank gegenüber ihre Zahlungsfähigkeit nachweisen und für den
 Kredit Eigenwechsel zugunsten der Bank ausstellen. Der Kredit darf 90 Prozent des
 massgebenden Warenwertes des Pflichtlagers nicht überschreiten.
 3 Bei Pflichtlagern mit amortisierten Basispreisen, die deutlich unter dem Marktwert
-liegen, darf der Kredit bis 100 Prozent des massgebenden Warenwertes des Pflichtlagers betragen.13
 
+liegen, darf der Kredit bis 100 Prozent des massgebenden Warenwertes des Pflichtlagers betragen.13
+Art. 7a14
+
+Steuerliche Behandlung von Pflichtlagern
+
+1 Bei der Veranlagung der direkten Steuern des Bundes sind bei Gütern, die Gegen-
+
+stand eines Pflichtlagervertrags sind, folgende steuerwirksame Wertberichtigungen
+zulässig:
+a.
+
+bei obligatorischen Pflichtlagern höchstens 50 % auf dem Grundpreis;
+
+b.
+
+bei freiwilligen Pflichtlagern höchstens 80 % auf dem Erwerbs- oder dem
+Gestehungspreis; ist der effektive Warenwert tiefer, so bildet er die Berechnungsbasis der Wertberichtigung.
+
+2 Die Besteuerung von stillen Reserven, die durch Wertberichtigungen nach Absatz 1
+
+entstehen, erfolgt im Zeitpunkt der Auflösung der Wertberichtigung.
+12
+13
+14
+
+Eingefügt durch Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1448).
+Eingefügt durch Ziff. I der V vom 25. Nov. 1996, in Kraft seit 1. Jan. 1997
+(AS 1996 3279).
+Eingefügt durch Ziff. I der V vom 22. Nov. 2006, in Kraft seit 1. Febr. 2007
+(AS 2006 5341).
+
+3
+
+531.211
+
+Wirtschaftliche Verteidigung
+
+3 Unterliegen
+
+Lagerbestände auf Grund einer Änderung des Pflichtlagervertrags
+durch das Bundesamt nicht mehr der Pflichtlagerhaltung, so kann die Auflösung der
+nicht mehr zulässigen Wertberichtigung linear auf höchstens drei Steuerperioden
+verteilt werden. Löst der Pflichtlagerhalter die Wertberichtigung freiwillig auf, so ist
+eine Verteilung nicht zulässig.
+
+4 Bei der Veranlagung der direkten Steuern der Kantone gelten die Bestimmungen
+
+von Absatz 1 und 2 sinngemäss.
 Art. 8
 
 Unversicherbare Risiken des Pflichtlagerhalters
 
-Der Bund kann die Deckung von Risiken übernehmen, soweit diese bei privaten
-oder öffentlich-rechtlichen Instituten für Pflichtlager nicht versicherbar sind. Das
-Bundesamt umschreibt die Leistungen im Pflichtlagervertrag.
+Der Bund kann die Deckung von Risiken übernehmen, soweit diese bei privaten oder
+öffentlich-rechtlichen Instituten für Pflichtlager nicht versicherbar sind. Das Bundesamt umschreibt die Leistungen im Pflichtlagervertrag.
 Art. 9
 
 Kündigung
@@ -183,21 +237,8 @@ frist, auf Ende des Kalenderjahres oder auf den vereinbarten Zeitpunkt kündigen
 
 a.
 
-12
-13
-
 jährlich, mit dreimonatiger Kündigungsfrist, auf Ende des Kalenderjahres
 oder auf den vereinbarten Zeitpunkt;
-Eingefügt durch Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
-(AS 2001 1448).
-Eingefügt durch Ziff. I der V vom 25. Nov. 1996, in Kraft seit 1. Jan. 1997
-(AS 1996 3279).
-
-3
-
-531.211
-
-Wirtschaftliche Verteidigung
 
 b.
 
@@ -219,7 +260,26 @@ Art. 10
 Pflichtlagerkontrolle
 
 Das Bundesamt erlässt Weisungen an die mit der Durchführung der Pflichtlagerkontrolle beauftragten Organe.
-Art. 1114
+Art. 10a15
+
+Auskunftspflicht
+
+Die Eidgenössische Zollverwaltung und das Schweizerische Heilmittelinstitut
+(Swissmedic) stellen dem Bundesamt und den von ihm mit der Erteilung von Einfuhrbewilligungen oder der Erfassung der Lagerpflichtigen beauftragten Organisationen die nötigen Bewilligungs- oder Einfuhrdaten, insbesondere Zolldeklarationen,
+in geeigneter Form zur Verfügung.
+
+15
+
+4
+
+Eingefügt durch Ziff. I der V vom 22. Nov. 2006, in Kraft seit 1. Febr. 2007
+(AS 2006 5341).
+
+531.211
+
+Vorratshaltung
+
+Art. 1116
 
 Garantiefonds und ähnliche Einrichtungen
 
@@ -231,7 +291,8 @@ der Lagerkosten und des Preisrisikos sowie zur Amortisation der Pflichtlagerware
 ausgerichtet werden.
 2 Die Körperschaften müssen Bestimmungen, welche die Rechte und Pflichten der
 
-Mitglieder näher regeln und sich auf Statuten stützen, die das Departement genehmigt hat (Art. 10 Abs. 2 LVG), dem Bundesamt zur Genehmigung vorlegen.
+Mitglieder näher regeln und sich auf Statuten stützen, die das Departement genehmigt hat (Art. 10 Abs. 2 LVG), dem Bundesamt zur Genehmigung vorlegen. Die
+Genehmigung der Beiträge an Garantiefonds erfolgt durch Verfügung.17
 3 Garantiefonds
 
 und ähnliche Einrichtungen müssen jährlich mindestens einmal
@@ -241,41 +302,51 @@ dem Bundesamt jährlich einen Bericht über den Umfang und das Ergebnis der Prü
 4 Das Bundesamt oder die vom Departement beauftragte Amtsstelle wacht insbe-
 
 sondere darüber, dass die Mittel von Garantiefonds und ähnlichen Einrichtungen
-zweckentsprechend verwendet werden und dass die erhobenen Beiträge im angemessenen Verhältnis zu den benötigten Mitteln stehen.15
-
-14
-15
-
-4
-
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
-(AS 2001 1448).
-Eingefügt durch Ziff. I der V vom 15. Jan. 2003, in Kraft seit 1. Juli 2001 (AS 2003 251).
-
-531.211
-
-Vorratshaltung
-
-Art. 11a16
+zweckentsprechend verwendet werden und dass die erhobenen Beiträge im angemessenen Verhältnis zu den benötigten Mitteln stehen.18
+Art. 11a19
 
 Festsetzung der maximal zulässigen Höhe
 für Garantiefondsbeiträge
 
-1 Das Departement kann die maximal zulässige Höhe der im Rahmen des Agrarabkommens der Uruguay-Runde der WTO17 tarifizierten Garantiefondsbeiträge für
+1 Das Departement kann die maximal zulässige Höhe der im Rahmen des Agrarabkommens der Uruguay-Runde der WTO20 tarifizierten Garantiefondsbeiträge für
 Zucker, Speisefett, Speiseöl, Futtermittel und Feldsämereien bestimmen.
 2 Wird die maximal zulässige Höhe der tarifizierten Garantiefondsbeiträge aufgrund
 
 von Verpflichtungen des WTO reduziert, so erfolgt der Abbau dieser Beiträge im
 selben Verhältnis wie der Zollansatz für die betreffenden Waren.
 3 Von dieser Regel kann abgewichen werden, wenn die Ziele der wirtschaftlichen
-Landesversorgung durch die Herabsetzung der Garantiefondsbeiträge gefährdet werden oder wenn die verfügbaren Mittel der betreffenden Garantiefonds eine weitergehende Herabsetzung der Beiträge zulassen.
 
-3. Abschnitt:18
+Landesversorgung durch die Herabsetzung der Garantiefondsbeiträge gefährdet
+werden oder wenn die verfügbaren Mittel der betreffenden Garantiefonds eine weitergehende Herabsetzung der Beiträge zulassen.
+
+16
+17
+18
+19
+20
+
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1448).
+Zweiter Satz eingefügt durch Ziff. I der V vom 22. Nov. 2006, in Kraft seit 1. Febr. 2007
+(AS 2006 5341).
+Eingefügt durch Ziff. I der V vom 15. Jan. 2003, in Kraft seit 1. Juli 2001 (AS 2003 251).
+Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
+(AS 1995 1796).
+SR 0.632.20
+
+5
+
+531.211
+
+Wirtschaftliche Verteidigung
+
+3. Abschnitt:21
 Freigabe von Pflichtlagern bei schweren Mangellagen
 Art. 12
-1 Führen Marktstörungen zu schweren Mangellagen (3. Titel LVG), so kann das De-
+1 Führen Marktstörungen zu schweren Mangellagen (3. Titel LVG), so kann das
 
-partement die Freigabe von Pflichtlagern anordnen. Es kann die Freigabe von bestimmten Voraussetzungen abhängig machen.
+Departement die Freigabe von Pflichtlagern anordnen. Es kann die Freigabe von
+bestimmten Voraussetzungen abhängig machen.
 2 Das Bundesamt regelt mit den Pflichtlagerhaltern die Freigabe im Einzelfall. Im
 Bereiche der obligatorischen Pflichtlagerhaltung zieht es dafür die betroffenen Organisationen der Wirtschaft bei.
 
@@ -287,39 +358,37 @@ den Landesbedarf und die Produktionskapazitäten für lebenswichtige Güter und
 Dienstleistungen sind mit den übrigen Statistiken des Bundes zu koordinieren.
 2 Das Bundesamt kann die beim Vollzug erhaltenen Angaben statistisch auswerten.
 
-16
-17
-18
-
-Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
-(AS 1995 1796).
-SR 0.632.20
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
-(AS 2001 1448).
-
-5
-
-531.211
-
-Wirtschaftliche Verteidigung
-
 5. Abschnitt: Schlussbestimmungen
-Art. 1419
+Art. 1422
 
 Vollzug
 
 1 Das Bundesamt vollzieht diese Verordnung, soweit das Departement nicht eine an-
 
-dere Amtsstelle mit dem Vollzug beauftragt. Es kann die Durchführung von Kontrollen und Erhebungen unter seiner Aufsicht den Bereichen, Kantonen oder öffentlich-rechtlichen und privaten Körperschaften sowie Organisationen der Wirtschaft
-übertragen.
+dere Amtsstelle mit dem Vollzug beauftragt. Es kann die Durchführung von Kontrollen und Erhebungen unter seiner Aufsicht den Bereichen, Kantonen oder öffentlichrechtlichen und privaten Körperschaften sowie Organisationen der Wirtschaft übertragen.
 2 Das Departement erlässt nach Anhören der beteiligten Wirtschaftskreise zu Handen
 
 der Körperschaften, welche einen Garantiefonds oder ähnliche Einrichtungen verwalten, Weisungen im Zusammenhang mit der Durchführung der Pflichtlagerhaltung.
+
+21
+22
+
+6
+
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1448).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1448).
+
+531.211
+
+Vorratshaltung
+
 Art. 15
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 15. Juli 195820 über die wirtschaftliche Kriegsvorsorge (Vorbereitungsmassnahmen und Massnahmen in unsicheren Zeiten) wird aufgehoben.
+Die Verordnung vom 15. Juli 195823 über die wirtschaftliche Kriegsvorsorge (Vorbereitungsmassnahmen und Massnahmen in unsicheren Zeiten) wird aufgehoben.
 Art. 16
 
 Übergangsbestimmung
@@ -332,11 +401,14 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. September 1983 in Kraft.
 
-19
-20
+23
 
-6
-
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
-(AS 2001 1448).
 [AS 1958 462, 1959 597, 1969 77 Ziff. II Bst. E Ziff. 10]
+
+7
+
+531.211
+
+8
+
+Wirtschaftliche Verteidigung
