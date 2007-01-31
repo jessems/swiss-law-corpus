@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.16"
 title: "Décret fixant la répartition des dépenses scolaires entre les communes"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/46163/fr"
+version: "2007-02-01"
+source: "https://www.lexfind.ch/tolv/46164/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8642"
 format: "pdf"
 ---
@@ -38,9 +38,9 @@ d) les indemnités de déplacement versées aux enseignants (art. 91,
 al. 2, LS).
 2
 
-La répartition de l’excédent de charges des institutions spécialisées
-(art. 40, al. 2, LS) comprend les dépenses générales et les dépenses de
-fonctionnement (art. 152, ch. 2 et 3, LS).
+La prise en charge des frais d’exploitation et des dépenses
+d’investissement des institutions d’éducation spécialisée selon l’article 40
+de la loi scolaire1) est admise à la répartition des charges scolaires.7)
 Critères de
 répartition entre
 les communes
@@ -106,7 +106,10 @@ Le vice-chancelier : Jean-Claude Montavon
 3)
 4)
 5)
+
 6)
+
+7)
 
 RSJU 410.11
 RSJU 410.251.1
@@ -116,5 +119,7 @@ Nouvelle teneur selon l'article 43, alinéa 2, de la loi du 20 octobre 2004 conc
 péréquation financière (RSJU 651), en vigueur depuis le 1er janvier 2005
 Abrogés par l'article 43, alinéa 2, de la loi du 20 octobre 2004 concernant la
 péréquation financière (RSJU 651), en vigueur depuis le 1er janvier 2005
+Nouvelle teneur selon le ch. l du décret du 22 novembre 2006, en vigueur depuis le
+1er février 2007
 
 2
