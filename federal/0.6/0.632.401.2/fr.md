@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protocole n<sup>o</sup> 2 du 22 juillet 1972 concernant certains produits agricoles transformés (avec tableaux)"
 lang: "fr"
-version: "2006-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20060201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20060201-fr-pdf-a.pdf"
+version: "2007-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20070201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20070201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 3 octobre 19722
 Ratification suisse communiquée le 21 décembre 1972
 Entré en vigueur pour la Suisse le 1er janvier 1973
 
-(Etat le 11 avril 2006)
+(Etat le 1er février 2007)
 
 Art. 1
 
@@ -41,9 +41,8 @@ Art. 2
 Application de mesures de compensation des prix
 
 1. Pour tenir compte de différences du coût des matières premières agricoles utilisées dans la fabrication des produits spécifiés au tableau I, l’accord5 n’exclut pas
-l’application de mesures de compensation des prix à ces produits; à savoir le prélèvement d’éléments agricoles à l’importation et l’octroi de restitutions à l’exportation
-ou l’octroi de remboursements, de remises ou de dispenses de paiement, partielles
-ou totales de droits de douane ou de charges d’un effet équivalent.
+l’application de mesures de compensation des prix à ces produits; à savoir le prélèvement d’éléments agricoles à l’importation et l’octroi de restitutions à l’exportation ou l’octroi de remboursements, de remises ou de dispenses de paiement,
+partielles ou totales de droits de douane ou de charges d’un effet équivalent.
 2. Si une Partie contractante applique des mesures intérieures, qui réduisent le prix
 des matières premières pour les industries de transformation, ces mesures sont prises
 en compte dans le calcul des montants des compensations de prix.
@@ -173,7 +172,7 @@ n’excédant pas 75 %
 Margarine; mélanges ou préparations alimentaires de graisses ou d’huiles
 animales ou végétales ou de fractions de différentes graisses ou huiles du présent
 chapitre, autres que les graisses et huiles alimentaires et leurs fractions du
-n° 1516:
+no 1516:
 – Margarine, à l’exclusion de la margarine liquide:
 – – d’une teneur en poids de matières grasses provenant du lait excédant 10 %
 mais n’excédant pas 15 %
@@ -185,7 +184,7 @@ Chocolat et autres préparations alimentaires contenant du cacao
 Extraits de malt; préparations alimentaires de farines, semoules, amidons, fécules
 ou extraits de malt, ne contenant pas de poudre de cacao ou contenant moins de
 40 % en poids de cacao calculés sur une base entièrement dégraissée, non
-dénommées ni comprises ailleurs. Préparations alimentaires de produits n° 0401
+dénommées ni comprises ailleurs. Préparations alimentaires de produits no 0401
 à 0404, ne contenant pas de cacao ou contenant moins de 5 % en poids de cacao
 calculés sur une base entièrement dégraissée, non dénommées ni comprises
 ailleurs
@@ -234,7 +233,7 @@ ex .10
 
 4
 
-Mis à jour selon l’art. 1 de la D n° 2/2006 du Comité mixte du 31 janv. 2006
+Mis à jour selon l’art. 1 de la D no 2/2006 du Comité mixte du 31 janv. 2006
 (RO 2006 1163).
 
 Protocole n° 2
@@ -288,9 +287,9 @@ matières grasses ou plus de 5 % de sucre
 – Autres
 Eaux, y compris les eaux minérales et les eaux gazéifiées, additionnées de sucre
 ou d’autres édulcorants ou aromatisées, et autres boissons non alcooliques,
-à l’exclusion des jus de fruits ou de légumes du n° 2009
+à l’exclusion des jus de fruits ou de légumes du no 2009
 – Autres:
-– – Contenant des composants laitiers des n° 0401 et 0402
+– – Contenant des composants laitiers des no 0401 et 0402
 
 .20
 ex .20
@@ -426,8 +425,8 @@ ex .20
 
 6
 
-Mis à jour selon l’art. 1 de la D n° 2/2006 du Comité mixte du 31 janv. 2006
-(RO 2006 1163).
+Mis à jour selon l’art. 1 de la D no 2/2006 du Comité mixte du 31 janv. 2006
+(RO 2006 1163 2797).
 
 Protocole n° 2
 
@@ -472,7 +471,7 @@ n° 1516:
 – – Mélanges ou préparations culinaires utilisées pour le démoulage
 Graisses et huiles animales ou végétales et leurs fractions, cuites, oxydées,
 déshydratées, sulfurées, soufflées, standolisées ou autrement modifiées
-chimiquement, à l’exclusion de celles du n°1516; mélanges ou préparations non
+chimiquement, à l’exclusion de celles du no 1516; mélanges ou préparations non
 alimentaires de graisses ou d’huiles animales ou végétales ou de fractions de
 différentes graisses ou huiles du présent chapitre, non dénommés ni compris
 ailleurs:
@@ -561,7 +560,8 @@ glacés ou cristallisés):
 Confitures, gelées, marmelades, purées et pâtes de fruits, obtenues par cuisson,
 avec ou sans addition de sucre ou d’autres édulcorants
 Fruits et autres parties comestibles de plantes, autrement préparés ou conservés,
-avec ou sans addition de sucre ou d’autres édulcorants ou d’alcool, non dénommés ni compris ailleurs:
+avec ou sans addition de sucre ou d’autres édulcorants ou d’alcool, non
+dénommés ni compris ailleurs:
 – Fruits à coque, arachides et autres graines, même mélangés entre eux:
 – – Arachides:
 – – – Arachides grillées
@@ -637,9 +637,9 @@ Désignation des marchandises
 Levures (vivantes ou mortes); autres micro-organismes monocellulaires morts
 (à l’exception des vaccins du no 3002); poudres à lever préparées:
 – Levures vivantes (autres que la levure de panification et autres que destinées
-à l’alimentation)
+à l’alimentation des animaux)
 – Levures mortes; autres micro-organismes monocellulaires morts (autres que
-destinés à l’alimentation)
+destinés à l’alimentation des animaux)
 – Poudres à lever préparées
 Préparations pour sauces et sauces préparées; condiments et assaisonnements,
 composés; farine de moutarde et moutarde préparée:
@@ -652,18 +652,20 @@ Préparations alimentaires non dénommées ni comprises ailleurs:
 – Concentrats de protéines et substances protéiques texturées:
 – – Autres que les préparations contenant plus de 1 % de matières grasses
 provenant du lait, 1 % d’autres matières grasses ou plus de 5 % de sucre
-Eaux, y compris les eaux minérales naturelles ou artificielles et les eaux gazéifiées, non additionnées de sucre ou d’autres édulcorants ni aromatisées; glace et
-neige
+Eaux, y compris les eaux minérales naturelles ou artificielles et les eaux
+gazéifiées, non additionnées de sucre ou d’autres édulcorants ni aromatisées;
+glace et neige
 Eaux, y compris les eaux minérales et les eaux gazéifiées, additionnées de sucre
 ou d’autres édulcorants ou aromatisées, et autres boissons non alcooliques,
-à l’exclusion des jus de fruits ou de légumes du n° 2009
+à l’exclusion des jus de fruits ou de légumes du no 2009
 – Eaux, y compris les eaux minérales et les eaux gazéifiées, additionnées de
 sucre ou d’autres édulcorants ou aromatisées
 – Autres:
 – – Autres que jus de fruits ou jus de légumes dilués avec de l’eau ou
-gazéifiés et autres que contenant des composants laitiers des n° 0401 et 0402
+gazéifiés et autres que contenant des composants laitiers des no 0401 et 0402
 Bières de malt
-Vermouths et autres vins de raisins frais préparés à l’aide de plantes ou de substances aromatiques
+Vermouths et autres vins de raisins frais préparés à l’aide de plantes ou de
+substances aromatiques
 Alcool éthylique non dénaturé d’un titre alcoométrique volumique de 80 % vol ou
 plus; alcool éthylique et eaux-de-vie dénaturés de tous titres
 Alcool éthylique non dénaturé d’un titre alcoométrique volumique de moins de
@@ -727,11 +729,11 @@ Lait entier en poudre
 Lait écrémé en poudre
 Beurre
 Sucre blanc
-Œufs1
+Œufsa
 Pommes de terre fraîches
-Graisse végétale2
-1
-2
+Graisse végétaleb
+a
+b
 
 8
 
@@ -747,49 +749,49 @@ suisse/communautaire
 CHF pour
 100 kg net
 
-CHF pour
+CHF. pour
 100 kg net
 
-CHF pour
+CHF. pour
 100 kg net
 
-55,36
-35,39
-48,45
-26,48
-29,42
-99,96
-583,10
-456,50
-897,00
+51,36
+34,12
+45,04
+27,61
+30,46
+95,50
+653,33
+457,33
+905,00
 0,00
 255,00
 42,00
 390,00
 
-17,88
-26,51
-17,82
-20,33
-20,67
-37,36
-370,70
-315,29
-433,29
+23,54
+28,22
+23,16
+20,78
+24,85
+48,26
+354,29
+304,39
+406,98
 0,00
 205,50
 21,00
 160,00
 
-37,48
-8,88
-30,63
-6,15
-8,75
-62,60
-212,40
-141,21
-463,71
+27,80
+5,90
+21,90
+6,85
+5,60
+47,25
+299,05
+152,95
+498,00
 0,00
 49,50
 21,00
@@ -800,8 +802,8 @@ facteur 0,85.
 Prix pour les graisses végétales (destinées à la boulangerie et à l’industrie alimentaire)
 avec une teneur en graisse de 100 %.
 
-Nouvelle teneur selon l’art. 1 de la D no 1/2006 du Comité mixte du 31 janv. 2006
-(RO 2006 1159).
+Nouvelle teneur selon l’art. 1 de la D no 1/2007 du Comité mixte CE-Suisse
+du 31 janv. 2007 (RO 2007 4125).
 
 0.632.401.2
 
@@ -812,7 +814,8 @@ Régime suisse des importations
 a)
 
 Le droit de douane pour les produits énumérés dans l’appendice au présent
-tableau est un élément agricole calculé sur la base de la masse nette. Les recettes standard sont spécifiées dans l’appendice.
+tableau est un élément agricole calculé sur la base de la masse nette. Les
+recettes standard sont spécifiées dans l’appendice.
 
 b)
 
@@ -833,71 +836,8 @@ Sucre blanc
 œufs
 Pommes de terre fraîches
 Graisse végétale
-1
 
-9
-
-Montant de base
-à compter de l’entrée
-en vigueur
-
-Montant de base
-après trois années
-à compter de l’entrée
-en vigueur
-
-CHF pour
-100 kg net
-
-CHF pour
-100 kg net
-
-34,00
-8,00
-28,00
-6,00
-8,00
-54,00
-191,00
-127,00
-464,001
-0,00
-36,00
-19,00
-207,00
-
-32,00
-8,00
-26,00
-5,00
-7,00
-51,00
-181,00
-120,00
-464,001
-0,00
-36,00
-18,00
-196,00
-
-Compte tenu des avantages découlant de l’aide au beurre octroyée au titre du
-règlement (CE) n° 2571/97 de la Commission du 15 déc. 1997, le montant de
-base du beurre n’est pas réduit par rapport à la différence de prix du
-tableau III.
-
-Mis à jour selon l’art. 1 des D no 1/2006 du Comité mixte du 31 janv. 2006
-(RO 2006 1159) et n° 2/2006 du 31 janv. 2006 (RO 2006 1163).
-
-11
-
-0.632.401.2
 c)
-
-Régime tarifaire selon les accords avec la CEE et la CECA
-
-Le droit de douane pour les produits énumérés dans le tableau ci-dessous est
-égal à zéro.
-N° du tarif douanier suisse10
 
 1901.9099
 1904.9020
@@ -915,18 +855,72 @@ ex 2202.9090
 2208.9010
 2208.9099
 
-d)
-
-2208.9021
-2208.9022
-
 10
 
-12
+Montant de base
+après trois années
+à compter de l’entrée
+en vigueur
+
+CHF. pour
+100 kg net
+
+CHF. pour
+100 kg net
+
+25,00
+5,00
+20,00
+6,00
+5,00
+43,00
+269,00
+138,00
+473,00
+0,00
+36,00
+19,00
+207,00
+
+24,00
+5,00
+19,00
+6,00
+5,00
+40,00
+254,00
+130,00
+448,00
+0,00
+36,00
+18,00
+196,00
+
+Le droit de douane pour les produits énumérés dans le tableau ci-dessous est
+égal à zéro.
+N° du tarif douanier suisse10
+
+9
+
+Montant de base
+à compter de l’entrée
+en vigueur
+
+Observations
 
 Autres que chutney de mangue liquide
 
-Contenant des composants laitiers des n° 0401 et 0402
+Contenant des composants laitiers des no 0401 et 0402
+
+Mis à jour selon l’art. 1 des D no 1/2006 du Comité mixte du 31 janv. 2006
+(RO 2006 1159), n° 2/2006 du 31 janv. 2006 (RO 2006 1163) et no 1/2007 du Comité
+mixte CE-Suisse du 31 janv. 2007 (RO 2007 4125).
+RS 632.10 annexe
+
+11
+
+0.632.401.2
+d)
 
 A compter de l’application du présent Protocole, les droits de douane pour
 les produits énumérés dans le tableau ci-dessous sont réduits à zéro en trois
@@ -934,9 +928,14 @@ les produits énumérés dans le tableau ci-dessous sont réduits à zéro en tr
 N° du tarif douanier
 suisse
 
+2208.9021
+2208.9022
+
 e)
 
-Observations
+12
+
+Régime tarifaire selon les accords avec la CEE et la CECA
 
 Droit appliqué à compter Droit appliqué après une
 de l’entrée en vigueur
@@ -966,8 +965,6 @@ Les numéros de tarif figurant dans le présent tableau se réfèrent aux numér
 applicables en Suisse au 1er janvier 2002. Sans préjudice de l’art. 12bis de
 l’accord, les termes du présent tableau ne seront pas affectés par d’éventuels
 changements apportés à la nomenclature du tarif.
-
-RS 632.10 annexe
 
 Appendice au tableau IV
 
@@ -1086,7 +1083,7 @@ dans le tableau ci-dessous.
 
 Recettes standards suisses
 
-Protocole n° 2
+Protocole no 2
 
 D’une teneur en poids
 de matières grasses de
@@ -1254,7 +1251,7 @@ N° du tarif
 Observations
 douanier suisse
 
-Protocole n° 2
+Protocole no 2
 
 Blé
 dur
@@ -1549,7 +1546,7 @@ N° du tarif
 Observations
 douanier suisse
 
-Protocole n° 2
+Protocole no 2
 
 œufs
 
@@ -1809,7 +1806,7 @@ N° du tarif
 Observations
 douanier suisse
 
-Protocole n° 2
+Protocole no 2
 
 œufs
 
@@ -2101,7 +2098,7 @@ N° du tarif
 Observations
 douanier suisse
 
-Protocole n° 2
+Protocole no 2
 
 œufs
 
@@ -2366,7 +2363,7 @@ N° du tarif
 Observations
 douanier suisse
 
-Protocole n° 2
+Protocole no 2
 
 Lait
 entier en
@@ -2706,7 +2703,7 @@ N° du tarif
 Observations
 douanier suisse
 
-Protocole n° 2
+Protocole no 2
 
 15
 
@@ -2963,7 +2960,7 @@ N° du tarif
 Observations
 douanier suisse
 
-Protocole n° 2
+Protocole no 2
 
 Lait
 entier en
@@ -3240,7 +3237,7 @@ N° du tarif
 Observations
 douanier suisse
 
-Protocole n° 2
+Protocole no 2
 
 Lait
 entier en
@@ -3558,7 +3555,7 @@ N° du tarif
 Observations
 douanier suisse
 
-Protocole n° 2
+Protocole no 2
 
 32
 
@@ -3703,7 +3700,7 @@ N° du tarif
 Observations
 douanier suisse
 
-Protocole n° 2
+Protocole no 2
 
 Blé
 dur
@@ -3950,7 +3947,7 @@ N° du tarif
 Observations
 douanier suisse
 
-Protocole n° 2
+Protocole no 2
 
 Blé
 dur
@@ -4260,7 +4257,7 @@ N° du tarif
 Observations
 douanier suisse
 
-Protocole n° 2
+Protocole no 2
 
 20
 
@@ -4286,7 +4283,8 @@ Régime tarifaire selon les accords avec la CEE et la CECA
 Appendice du protocole n° 2
 
 Dispositions concernant la coopération administrative
-1. Les Parties contractantes conviennent que la coopération administrative est essentielle pour la mise en œuvre et le contrôle du traitement préférentiel accordé au
+1. Les Parties contractantes conviennent que la coopération administrative est
+essentielle pour la mise en œuvre et le contrôle du traitement préférentiel accordé au
 titre du présent Protocole et soulignent leur engagement à lutter contre les irrégularités et la fraude dans les affaires douanières et associées.
 2. Lorsqu’une Partie contractante a constaté, sur la base d’informations objectives,
 un défaut de coopération administrative et/ou des irrégularités ou une fraude au titre
@@ -4328,7 +4326,8 @@ acceptable pour les deux Parties contractantes.
 
 b)
 
-Lorsque les Parties contractantes ont ouvert des consultations au sein du comité mixte conformément à ce qui précède et n’ont pas trouvé de solution
+Lorsque les Parties contractantes ont ouvert des consultations au sein du
+comité mixte conformément à ce qui précède et n’ont pas trouvé de solution
 acceptable dans un délai de 3 mois suivant la notification, la Partie contractante concernée peut temporairement suspendre le traitement préférentiel
 pertinent du ou des produit(s) concerné(s). Une suspension temporaire est
 notifiée sans délai au comité mixte.
@@ -4339,15 +4338,17 @@ c)
 
 0.632.401.2
 
-Les suspensions temporaires prévues par le présent appendice ne peuvent aller au-delà de ce qui est nécessaire pour protéger les intérêts financiers de la
-Partie contractante concernée. Elles ne peuvent excéder une durée de six
+Les suspensions temporaires prévues par le présent appendice ne peuvent
+aller au-delà de ce qui est nécessaire pour protéger les intérêts financiers de
+la Partie contractante concernée. Elles ne peuvent excéder une durée de six
 mois, qui peut être renouvelée. Les suspensions temporaires sont notifiées
 immédiatement après leur adoption au comité mixte. Elles font l’objet de
 consultations périodiques au sein du comité mixte en particulier en vue d’y
 mettre fin dès que les conditions de leur application cessent d’exister.
 
 5. En même temps que la notification au comité mixte visée au point 4, point a), du
-présent appendice, la Partie contractante concernée devrait publier un avis aux importateurs dans son journal officiel. L’avis aux importateurs devrait indiquer que,
+présent appendice, la Partie contractante concernée devrait publier un avis aux
+importateurs dans son journal officiel. L’avis aux importateurs devrait indiquer que,
 pour le produit concerné, il a été constaté, sur la base d’informations objectives, un
 défaut de coopération administrative et/ou des irrégularités ou une fraude.
 
