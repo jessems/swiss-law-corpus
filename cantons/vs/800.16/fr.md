@@ -1,140 +1,116 @@
 ---
 jurisdiction: "VS"
 number: "800.16"
-title: "Verordnung über die Zurverfügungstellung der Infrastrukturen der Krankenanstalten und medizinisch-technischen Instituten an das Gesundheitsnetz Wallis"
+title: "Verordnung zur Übertragung der Infrastrukturen der Spitäler"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/95129/fr"
+version: "2007-02-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/800.16/versions/1116/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18829"
-format: "pdf"
+format: "lexwork"
 ---
 
 800.16
--1-
 
-Ordonnance
-sur la mise à disposition du Réseau Santé Valais
-des infrastructures hospitalières et des instituts
-médico-techniques
-du 12 novembre 2003
+Ordonnance<br>sur le transfert des infrastructures hospitalières
 
-Le Conseil d’Etat du canton du Valais
-vu le décret sur le Réseau Santé Valais du 4 septembre 2003, en particulier les
-articles 14, 15 et 17 lettre e;
-sur la proposition du département de la santé, des affaires sociales et de
-l’énergie,
+du 31.01.2007 (état 01.02.2007)
+
+Le Conseil d'Etat du canton du Valais
+
+vu la loi sur les établissements et les institutions sanitaires du 12 octobre 2006, en particulier les articles 45 à 51;
+
+sur la proposition du Département de la santé, des affaires sociales et de l'énergie,
+
 ordonne:
-Article premier Buts et champ d’application
-1
-La présente ordonnance précise les modalités de la mise à disposition du
-Réseau Santé Valais (RSV) des infrastructures des établissements hospitaliers
-et des instituts médico-techniques relevant du RSV.
-2
-Elle s’applique aux établissements et instituts médico-techniques (ci-après
-les établissements) mentionnés à l’article 5 alinéa 1 du décret du 4 septembre
-2003 sur le RSV (ci-après le décret). Des conventions spécifiques fixent les
-modalités particulières d’application pour:
-a) l’hôpital du Chablais (convention entre les départements de la santé des
-cantons de Vaud et du Valais, le RSV et l’hôpital du Chablais);
-b) les établissements sanitaires cantonaux (convention entre le département,
-le RSV et les établissements sanitaires cantonaux);
-c) les instituts médico-techniques (convention entre le département, le RSV et
-les instituts médico-techniques).
-3
-Dans la mesure où les dispositions de la présente ordonnance concernent les
-obligations des établissements pour la période antérieure au 1er janvier 2004
-ainsi que leurs obligations concernant la gestion des biens qui ne sont pas
-directement liés aux activités hospitalières relevant du RSV, le statut juridique
-des établissements avant cette date doit être pris en compte. Dans ce cas, les
-établissements sont désignés ci-après comme les propriétaires
-d’établissements.
-Art. 2
-Infrastructures nécessaires à l’activité hospitalière
-1
-L’ensemble des infrastructures (terrains, immeubles, bâtiments, parkings et
-autres ouvrages, équipements techniques, médicaux et administratifs, mobilier
 
-800.16
--2et autres biens nécessaires à l’exploitation hospitalière) est mis gratuitement à
-disposition du RSV.
-2
-Seuls les bâtiments du personnel et les bâtiments ne servant pas à
-l’exploitation hospitalière au sens de l’article 14 alinéa 3 du décret (ci-après
-les exploitations annexes) restent gérés par les propriétaires des établissements.
-3
-Pour l’entrée en vigueur du décret sur le RSV, les établissements établissent
-l’inventaire complet des infrastructures mises à disposition du RSV. Cet inventaire est signé par les propriétaires des établissements ainsi que par le RSV
-puis soumis au département pour approbation.
-4
-Dès le 1er janvier 2004, le RSV tient un inventaire par établissement de tous
-les nouveaux investissements dont la valeur est supérieure à un montant fixé
-par le RSV.
-Art. 3
+###### Art. 1 But et champ d'application
 
-Gestion des infrastructures et prise en charge des dépenses
-d’entretien
-1
-La compétence de gérer, d’entretenir, de rénover et de transformer les infrastructures mises à disposition appartient exclusivement au RSV.
-2
-Le RSV, dans le cadre des budgets d’exploitation annuels, prend en charge
-l’intégralité des frais d’entretien et l’ensemble des charges d’exploitation liées
-aux infrastructures mises à disposition (charges usuelles, assurances, contrats
-d’entretien, etc.).
-3
-Les propriétaires des établissements supportent l’ensemble des charges et
-produits liés aux frais d’exploitation et d’investissement des exploitations
-annexes.
-Art. 4
-Dépenses de rénovation et de transformation des infrastructures
-1
-Lors de travaux de rénovation ou de transformation, le RSV informe, lors de
-l’élaboration du budget annuel d’investissements, les propriétaires
-d’établissements des projets prévus.
-2
-Les cas d’urgences demeurent réservés.
-3
-Les coûts des rénovations et transformations sont entièrement à la charge du
-RSV.
-Art. 5
-Interdiction de vendre ou de procéder à des actes analogues
-1
-Les propriétaires des établissements ont l’interdiction de vendre ou d’aliéner
-de quelque autre manière les infrastructures mises à disposition du RSV.
-2
-Dès l’entrée en vigueur du décret, le RSV requiert l’inscription au Registre
-foncier de l’interdiction de procéder à la vente ou à tout autre acte analogue de
-disposition juridique sur le patrimoine immobilier nécessaire à l’exercice des
-activités relevant de la planification sanitaire.
-Art. 6
-Relations entre le RSV et les propriétaires des établissements
-1
-Une convention régissant l’exécution de cette ordonnance sera passée, avant
-l’entrée en vigueur du décret, entre le RSV et chaque propriétaire
-d’établissement mettant ses infrastructures à disposition.
+<sup>1</sup> La présente ordonnance précise les modalités de transfert de propriété des infrastructures hospitalières de type immobilier (terrains et constructions), des associations hospitalières et des congrégations religieuses au Canton en vue de leur mise à disposition au RSV.
 
-800.16
--32
+<sup>2</sup> L'ordonnance prévoit également les modalités de transfert de la propriété des infrastructures hospitalières de type mobilier (équipements) des associations hospitalières, des congrégations religieuses et du Canton au RSV.
 
-Ces conventions sont soumises à l’approbation du département.
+<sup>3</sup> Demeurent réservées les conventions existantes ou à venir concernant l'hôpital du Chablais et l'Institut central des hôpitaux valaisans.
 
-Art. 7
-Application
-Le département est chargé de l’application de la présente ordonnance. Il édicte
-les directives utiles.
-Art. 8
-Voies de droit
-1
-Sous réserve de dispositions particulières de la législation fédérale et cantonale, les dispositions de la LPJA sont applicables aux décisions du RSV, du
-département et du Conseil d’Etat.
-2
-La procédure de réclamation prévue par la LPJA est applicable aux décisions
-du RSV et du département.
-Art. 9
-Dispositions finales
-1
-La présente ordonnance a effet pour la même durée que le décret.
-2
-Elle est publiée au Bulletin officiel pour entrer en vigueur au 1er janvier
-2004.
-Ainsi adopté en Conseil d’Etat, à Sion, le 12 novembre 2003.
-Le président du Conseil d’Etat: Jean-Jacques Rey-Bellet
+<sup>4</sup> Une ordonnance particulière règle les modalités de la mise à disposition du RSV des infrastructures immobilières acquises par le Canton.
+
+###### Art. 2 Procédure de transfert et d'indemnisation (terrains, constructions et équipements)
+
+<sup>1</sup> Pour fixer les indemnités à verser à chaque propriétaire des infrastructures à transférer, le Conseil d'Etat s'appuie sur les propositions de la commission paritaire instituée par le Décret sur le RSV du 4 septembre 2003 ainsi que sur les éventuels accords intervenus entre les associations hospitalières ou les congrégations religieuses et le canton pour fixer les indemnités à verser à chaque propriétaire des infrastructures à transférer.
+
+<sup>2</sup> Le transfert des infrastructures intervient le jour de l'entrée en vigueur de la présente ordonnance. L'inscription au registre foncier intervient sur simple présentation des conventions rédigées en la forme écrite et approuvées par le Conseil d'Etat ou des décisions prises par ledit Conseil en matière de transfert des infrastructures.
+
+<sup>3</sup> Le canton indemnise les associations ou congrégations religieuses pour les infrastructures transférées dans les trente jours suivant l'inscription au registre foncier.
+
+<sup>4</sup> Les opérations de transfert et d'inscription des droits de préemption sont exonérées de tout impôt, taxe ou émolument au plan communal et cantonal. Sont réservés les impôts, taxes ou émoluments liés à une vente subséquente des infrastructures.
+
+###### Art. 3 Mode de calcul des indemnisations
+
+<sup>1</sup> S'il est établi qu'une indemnisation est due au propriétaire des infrastructures transférées au Canton, les règles de calcul suivantes sont appliquées.
+
+<sup>2</sup> Les terrains qui ont été subventionnés ne peuvent pas faire l'objet d'une indemnisation. Quant aux terrains qui n'ont pas été subventionnés par le canton, ils peuvent être indemnisés, sauf accord plus favorable au canton, sur la base de leur valeur cadastrale.
+
+<sup>3</sup> Les constructions peuvent faire l'objet d'une indemnisation à condition d'avoir été financées par les communes ou congrégations religieuses. Les associations ou congrégations religieuses doivent apporter la preuve de ce financement. Un amortissement linéaire de 4.5 pour cent calculé sur les investissements consentis est appliqué dans le calcul de l'indemnisation et ceci jusqu'à la fin de la durée du Décret sur le RSV.
+
+<sup>4</sup> Les équipements peuvent faire l'objet d'une indemnisation à condition d'avoir été financés par les communes ou congrégations religieuses. Les associations ou congrégations religieuses doivent apporter la preuve de ce financement. Un amortissement linéaire de 10 pour cent calculé sur un tiers des investissements consentis et de 20 pour cent calculé sur deux tiers des investissements consentis est appliqué dans le calcul de l'indemnisation et ceci jusqu'à la fin de la durée du Décret sur le RSV.
+
+<sup>5</sup> Les intérêts payés par les anciens propriétaires pour les investissements non reconnus et, partant, non subventionnés par l'Etat ne font l'objet d'aucune indemnisation.
+
+###### Art. 4 Modalités du transfert
+
+<sup>1</sup> Si une association de communes ou une congrégation religieuse devait conserver, la propriété d'une infrastructure, les charges annuelles (intérêts et amortissements financiers) de cette infrastructure sont couvertes par le propriétaire. Demeurent réservées les décisions du Conseil d'Etat quant à l'affectation de ces infrastructures à d'autres fins sanitaires.
+
+<sup>2</sup> Les biens transférés doivent être francs de gage; si des gages devaient subsister sur les biens, les propriétaires doivent les faire radier avant le transfert.
+
+###### Art. 5 Restitution de subventions
+
+<sup>1</sup> En cas de non transfert de biens acquis à la faveur de subventions de l'Etat, le Canton peut réclamer une restitution de subventions, conformément à la loi sur les subventions du 13 novembre 1995 et à la décision du Conseil d'Etat du 7 novembre 1990 sur la reprise du service de la dette par le canton.
+
+###### Art. 6 Vente subséquente des infrastructures: participation au bénéfice
+
+<sup>1</sup> En cas de vente subséquente des infrastructures, le bénéfice de la vente revenant à l'ancien propriétaire est calculé sur la base du prix de vente déduction faite des investissements payés par le canton, de tout ce qu'a payé le canton dans le cadre du service de la dette et du montant octroyé par le canton dans le cadre de l'indemnisation au moment du transfert des infrastructures.
+
+<sup>2</sup> En cas de vente subséquente d'une partie des infrastructures d'un même immeuble. Le bénéfice est calculé au pro rata des mètres carrés pour le terrain et au pro rata des mètres cubes pour les constructions.
+
+<sup>3</sup> Dans le cadre du délai prévu par la loi, la part du bénéfice revenant à l'ancien propriétaire est de 100 pour cent la première année et diminue d'un pourcent par année dès l'entrée en vigueur de la loi.
+
+###### Art. 7 Vente subséquente des infrastructures: droit de préemption
+
+<sup>1</sup> Le droit de préemption prévu par la loi est annoté au registre foncier.
+
+<sup>2</sup> Le titulaire du droit de préemption peut acquérir l'immeuble aux conditions dont le vendeur est convenu avec le tiers, déduction faite de la part de bénéfice lui revenant, prévue par la présente ordonnance.
+
+###### Art. 8 Transfert de propriété des équipements
+
+<sup>1</sup> Les associations hospitalières, les congrégations religieuses et le canton pour ce qui concerne le CVP et le IPVR, transfèrent au RSV la propriété des équipements hospitaliers (mobilier nécessaire à l'exploitation hospitalière, équipements techniques, médicaux et administratifs).
+
+<sup>2</sup> Le transfert des équipements du CVP et des IPVR ne donne pas lieu à une indemnisation.
+
+###### Art. 9 Responsabilité résiduelle des associations
+
+<sup>1</sup> Les anciens propriétaires sont responsables des engagements qu'ils ont contractés jusqu'à la clôture des comptes 2003 et assument les obligations découlant des engagements qui n'ont pas été repris par le RSV ou le canton.
+
+<sup>2</sup> Les obligations concernant la gestion des infrastructures non transférées qui ne sont pas directement liées aux activités hospitalières relevant du RSV et l'ensemble des charges et produits liés aux frais d'exploitation et d'investissement de ces infrastructures, incombent aux anciens propriétaires des établissements.
+
+###### Art. 10 Application
+
+<sup>1</sup> Le Département est chargé de l'application de la présente ordonnance. Il édicte les directives utiles à ce sujet.
+
+###### Art. 11 Dispositions finales
+
+<sup>1</sup> La présente ordonnance entre en vigueur à la même date que la loi
+
+<sup>2</sup> Elle est publiée au bulletin officiel.
+
+RCV BO/Abl. 6/2007, 5/2007
+
+# Tableau des modifications par date de décision
+
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 31.01.2007 | 01.02.2007 | Acte législatif | première version | BO/Abl. 6/2007, 5/2007 |
+
+# Tableau des modifications par disposition
+
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 31.01.2007 | 01.02.2007 | première version | BO/Abl. 6/2007, 5/2007 |
