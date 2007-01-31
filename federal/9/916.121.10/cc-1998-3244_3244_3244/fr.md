@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Ordonnance du 7 décembre 1998 sur l'importation et l'exportation de légumes, de fruits et de plantes horticoles (OIELFP)"
 short: "OIELFP"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20070101-fr-pdf-a.pdf"
+version: "2007-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20070201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20070201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de fruits et de plantes horticoles
 916.121.10
 
 (OIELFP)
-du 7 décembre 1998 (Etat le 2 août 2006)
+du 7 décembre 1998 (Etat le 16 janvier 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 10, 21, al. 2 et 4, art. 177, 180, al. 3, art. 181, al. 3, et 185, al. 3,
@@ -430,6 +430,7 @@ Art. 16
 Attribution des parts des contingents tarifaires nos 20 et 21
 
 1 L’office répartit les contingents tarifaires nos 20 et 21 selon la procédure de la mise
+
 aux enchères.
 2 Il
 
@@ -1168,7 +1169,7 @@ Règlement (CE) no 1508/2001 de la Commission du
 24 juillet 2001 fixant la norme de commercialisation
 applicable aux oignons et modifiant le règlement (CEE)
 no 2213/83 (JO L 200 25.07.01 p. 14).
-Modifié en dernier lieu par le règlement no 907/2004
+Modifié en dernier lieu par le règlement n° 907/2004
 (JO L 163 30.04.04 p. 50)
 
 0703.2000
@@ -1195,25 +1196,23 @@ choux-fleurs (JO L 135 08.05.98 p. 18).
 Modifié en dernier lieu par le règlement no 907/2004
 (JO L 163 30.04.04 p. 50)
 
-0704.9011/9049 et
 0704.2010/2019 et
 0709.4010/4099 et
 0709.7010/7019
 
 Règlement (CEE) no 1591/87 de la Commission du
-5 juin 1987 fixant des normes de qualité pour les choux
-pommés, les choux de Bruxelles, les céleris à côtes et
-les épinards (JO L 146 06.06.87 p. 36).
-Modifié en dernier lieu par le règlement no 386/2005
-(JO L 62 09.03.05 p. 3)
+5 juin 1987 fixant la norme de qualité pour les choux de
+Bruxelles, les céleris à côtes et les épinards
+(JO L 146 06.06.87 p. 36).
+Modifié en dernier lieu par le règlement no 634/2006
+(JO L 112 26.04.06 p. 3)
 
 39
 
 16
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 12 oct. 2005 (RO 2005 5203).
-Mise à jour par le ch. II 14 de l’annexe 4 à l’O du 28 juin 2006, en vigueur depuis
-le 1er janv. 2007 (RO 2006 2995).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 26 oct. 2006, en vigueur depuis le
+1er fév. 2007 (RO 2007 127).
 
 Importation et exportation de légumes, de fruits et de plantes horticoles
 
@@ -1223,6 +1222,13 @@ Organisation de marché
 No du tarif
 
 Normes communautaires concernant les légumes frais et les fruits frais
+
+0704.9011/9049
+
+Règlement (CE) no 634/2006 de la Commission du
+25 avril 2006 fixant la norme de commercialisation applicable
+aux choux pommés et modifiant le règlement (CEE)
+no 1591/87 (JO L 112 26.04.06 p. 3)
 
 0705.1111/1999 et
 0705.2910/2929
@@ -1274,6 +1280,26 @@ les haricots (JO L 129 11.05.01 p. 4).
 Modifié en dernier lieu par le règlement no 907/2004
 (JO L 163 30.04.04 p. 50)
 
+0709.1010/1019
+
+Règlement (CE) no 1466/2003 de la Commission du
+19 août 2003 fixant la norme de commercialisation
+applicable aux artichauts et modifiant le règlement (CE)
+no 963/98 (JO L 210 20.08.03 p. 6).
+Modifié en dernier lieu par le règlement no 907/2004
+(JO L 163 30.04.04 p. 50)
+
+17
+
+916.121.10
+
+Agriculture
+
+Organisation de marché
+No du tarif
+
+Normes communautaires concernant les légumes frais et les fruits frais
+
 0709.2010/2090
 
 Règlement (CE) no 2377/1999 de la Commission du
@@ -1289,17 +1315,6 @@ Règlement (CEE) no 1292/81 de la Commission du
 les aubergines (JO L 129 15.05.81 p. 38).
 Modifié en dernier lieu par le règlement no 907/2004
 (JO L 163 30.04.04 p. 50)
-
-17
-
-916.121.10
-
-Agriculture
-
-Organisation de marché
-No du tarif
-
-Normes communautaires concernant les légumes frais et les fruits frais
 
 0709.5100
 
@@ -1322,16 +1337,7 @@ Modifié en dernier lieu par le règlement no 907/2004
 Règlement (CE) no 1757/2003 de la Commission du
 3 octobre 2003 fixant la norme de commercialisation
 applicable aux courgettes et modifiant le règlement (CEE)
-n° 1292/81 (JO L 252 04.10.03 p. 11).
-Modifié en dernier lieu par le règlement no 907/2004
-(JO L 163 30.04.04 p. 50)
-
-0709.9083/9089
-
-Règlement (CE) no 1466/2003 de la Commission du
-19 août 2003 fixant la norme de commercialisation
-applicable aux artichauts et modifiant le règlement (CE)
-no 963/98 (JO L 210 20.08.03 p. 6).
+no 1292/81 (JO L 252 04.10.03 p. 11).
 Modifié en dernier lieu par le règlement no 907/2004
 (JO L 163 30.04.04 p. 50)
 
@@ -1340,7 +1346,7 @@ Modifié en dernier lieu par le règlement no 907/2004
 Règlement (CE) no 1284/2002 de la Commission du
 15 juillet 2002 fixant la norme de commercialisation
 applicable aux noisettes en coques (JO L 187 16.07.02 p. 14).
-Modifié en dernier lieu par le règlement no° 907/2004
+Modifié en dernier lieu par le règlement no 907/2004
 (JO L 163 30.04.04 p. 50)
 
 0802.3190
@@ -1391,8 +1397,8 @@ Règlement (CE) no 1615/2001 de la Commission du
 7 août 2001 fixant la norme de commercialisation applicable
 aux melons et modifiant le règlement (CE) no 1093/97
 (JO L 214 08.08.01 p. 21).
-Modifié en dernier lieu par le règlement no 907/2004
-(JO L 163 30.04.04 p. 50)
+Modifié en dernier lieu par le règlement no 1016/2006
+(JO L 183 05.07.06 p. 9)
 
 0808.1021/1039
 
@@ -1457,7 +1463,7 @@ Modifié en dernier lieu par le règlement no 379/2005
 Règlement (CE) no 843/2002 de la Commission du
 21 mai 2002 fixant la norme de commercialisation
 applicable aux fraises et modifiant le règlement (CEE)
-n° 899/87 (JO L 134 22.05.02 p. 24).
+no 899/87 (JO L 134 22.05.02 p. 24).
 Modifié en dernier lieu par le règlement no 907/2004
 (JO L 163 30.04.04 p. 50)
 
