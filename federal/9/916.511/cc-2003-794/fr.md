@@ -4,8 +4,8 @@ sr: "916.511"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/794"
 title: "Ordonnance de l'OFAG du 2 décembre 2003 concernant les pays exemptés de la déclaration obligatoire selon l'ordonnance agricole sur la déclaration (Liste des pays OAgrD)"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20060101-fr-pdf-a.pdf"
+version: "2007-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20070201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20070201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OFAG
 concernant les pays exemptés de la déclaration obligatoire
 selon l’ordonnance agricole sur la déclaration
 (Liste des pays OAgrD)
-du 2 décembre 2003 (Etat le 17 janvier 2006)
+du 2 décembre 2003 (Etat le 30 janvier 2007)
 
 L’Office fédéral de l’agriculture,
 vu l’art. 7, al. 1, de l’ordonnance agricole du 26 novembre 2003 sur la déclaration1,
@@ -82,6 +82,7 @@ Interdiction
 Allemagne
 Autriche
 Belgique
+Bulgarie
 Chypre
 Danemark
 Espagne
@@ -99,14 +100,15 @@ Malte
 Pays-Bas
 Pologne
 Portugal
+République
+tchèque
+Roumanie
 Royaume-Uni
 Slovaquie
 Slovénie
 Suède
-République
-tchèque
 
-Règlement (CE) n° 1831/2003
+Règlement (CE) no 1831/2003
 du Parlement européen et du
 Conseil du 22 septembre 2003
 relatif aux additifs destinés à
@@ -147,10 +149,8 @@ l’interdiction d’utilisation de
 certaines substances à effet
 hormonal ou thyréostatique et
 des substances β-agonistes dans
-les spéculations animales et
-abrogeant les directives
-81/602/CEE, 88/146/CEE et
-88/299/CEE
+les spéculations animales et abrogeant les directives 81/602/CEE,
+88/146/CEE et 88/299/CEE
 
 Résolution N° 447/2004
 
@@ -172,7 +172,8 @@ domestiques
 
 Mise à jour selon le ch. I des O de l’OFAG du 1er juin 2004 (RO 2004 2977),
 du 1er juillet 2004 (RO 2004 3533), du 29 juillet 2004 (RO 2004 3647), du 29 oct. 2004
-(RO 2004 4547), du 1er déc. 2005 (RO 2005 5653) et du 20 déc. 2005 (RO 2006 65).
+(RO 2004 4547), du 1er déc. 2005 (RO 2005 5653) du 20 déc. 2005 (RO 2006 65) et du
+17 janv. 2007 (RO 2007 229).
 
 916.511
 
@@ -237,30 +238,6 @@ domestique, lapins
 domestiques, gibier
 d’élevage à onglons
 
-Ministry of agriculture and
-forests, Sofia;
-Order No 13; 9 May 2001 and
-List of allowed fodder additives
-
-chevaux, moutons,
-hormones et
-chèvres, pintades,
-SPAM
-oies, canards, pigeons,
-cailles d’élevage, gibier
-d’élevage à onglons
-
-Bulgarie
-
-Canada
-
-bovins, porcs, poules
-à l’engrais, dindes
-à l’engrais, lapins
-domestiques
-
-hormones
-
 Canadian Food Inspection
 Agency (CFIA), «Compendium
 of Medicating Ingredient
@@ -309,21 +286,6 @@ d’élevage à onglons
 
 hormones
 
-3
-
-916.511
-
-Agriculture
-
-Pays
-
-Base légale
-
-Catégorie animale
-
-Interdiction
-équivalente pour
-
 Croatie
 
 Loi sur la protection des
@@ -338,6 +300,23 @@ domestiques, gibier
 d’élevage à onglons
 
 hormones
+
+Canada
+
+3
+
+916.511
+
+Agriculture
+
+Pays
+
+Base légale
+
+Catégorie animale
+
+Interdiction
+équivalente pour
 
 Etats-Unis
 
@@ -414,40 +393,9 @@ domestiques, chèvres
 
 hormones
 
-bovins, chevaux,
-moutons, chèvres,
-porcs, volaille
-domestique, lapins
-domestiques, gibier
-d’élevage à onglons
-
-hormones
-
 Paraguay
 
-4
-
 Decree No 19.268/06/66
-
-916.511
-
-Pays exemptés de la déclaration obligatoire
-
-Pays
-
-Base légale
-
-Catégorie animale
-
-Interdiction
-équivalente pour
-
-Roumanie
-
-Ministerul agriculturii,
-alimentatiei si padurilor;
-Ordinul nr. 298 din
-6 august 2001
 
 bovins, chevaux,
 moutons, chèvres,
@@ -463,13 +411,6 @@ Thaïlande
 Notification of the Ministry of
 Agriculture 2539 (A.D. 1996)
 
-SPAM
-
-Uruguay
-
-Decree 915/988
-Decree 328/93
-
 chevaux, moutons,
 chèvres, dindes à
 l’engrais, pintades,
@@ -477,9 +418,30 @@ oies, pigeons, cailles
 d’élevage, lapins
 domestiques, gibier
 d’élevage à onglons
-chevaux
 
-Zimbabwe
+SPAM
+
+4
+
+916.511
+
+Pays exemptés de la déclaration obligatoire
+
+Pays
+
+Base légale
+
+Catégorie animale
+
+Interdiction
+équivalente pour
+
+Uruguay
+
+Decree 915/988
+Decree 328/93
+
+chevaux
 
 hormones
 et SPAM
@@ -502,6 +464,8 @@ bovins, moutons,
 chèvres, volaille
 domestique
 
+Zimbabwe
+
 hormones
 
 5
@@ -521,6 +485,7 @@ Catégorie animale
 Allemagne
 Autriche
 Belgique
+Bulgarie
 Chypre
 Danemark
 Espagne
@@ -538,14 +503,15 @@ Malte
 Pays-Bas
 Pologne
 Portugal
+République
+tchèque
+Roumanie
 Royaume-Uni
 Slovaquie
 Slovénie
 Suède
-République
-tchèque
 
-Règlement (CEE) n° 2092/91
+Règlement (CEE) no 2092/91
 du Conseil, du 24 juin 1991,
 concernant le mode de
 production biologique de
@@ -568,4 +534,4 @@ biologique
 Interdiction
 équivalente pour
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 29 oct. 2004 (RO 2004 4547).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 17 janv. 2007 (RO 2007 229).
