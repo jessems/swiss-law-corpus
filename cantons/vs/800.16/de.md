@@ -1,129 +1,116 @@
 ---
 jurisdiction: "VS"
 number: "800.16"
-title: "Verordnung über die Zurverfügungstellung der Infrastrukturen der Krankenanstalten und medizinisch-technischen Instituten an das Gesundheitsnetz Wallis"
+title: "Verordnung zur Übertragung der Infrastrukturen der Spitäler"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/95129/de"
+version: "2007-02-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/800.16/versions/1116/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18829"
-format: "pdf"
+format: "lexwork"
 ---
 
 800.16
--1-
 
-Verordnung
-über die Zurverfügungstellung der
-Infrastrukturen der Krankenanstalten und
-medizinisch-technischen Instituten
-an das Gesundheitsnetz Wallis
-vom 12. November 2003
+Verordnung<br>zur Übertragung der Infrastrukturen der Spitäler
 
-Der Staatsrat des Kantons Wallis
-eingesehen das Dekret über das Gesundheitsnetz Wallis vom 4. September
-2003, insbesondere die Artikel 14, 15 und 17 Buchstabe e;
+vom 31.01.2007 (Stand 01.02.2007)
+
+Der Staatsrat des Kantons Wallis,
+
+eingesehen das Gesetz über die Krankenanstalten und -institutionen vom 12. Oktober 2006, insbesondere die Artikel 45 bis 51;
+
 auf Antrag des Departements für Gesundheit, Sozialwesen und Energie,
+
 verordnet:
-Art. 1
-Zielsetzung und Anwendungsbereich
-1
-Die vorliegende Verordnung präzisiert die Modalitäten, gemäss denen dem
-Gesundheitsnetz Wallis (GNW) Infrastrukturen von Krankenanstalten und
-medizinisch-technischen Instituten, die in die Zuständigkeit des GNW fallen,
-zur Verfügung gestellt werden.
-2
-Sie gilt für die Krankenanstalten und medizinisch-technischen Institute
-(nachstehend Anstalten), welche in Artikel 5 Absatz 1 des Dekrets vom 4.
-September 2003 über das GNW (nachstehend das Dekret) erwähnt sind. Separate Verträge legen die besonderen Anwendungsmodalitäten für folgende Bereiche fest:
-a) das Spital des Chablais (Vertrag zwischen den Gesundheitsdepartementen
-der Kantone Waadt und Wallis, dem GNW und dem Spital des Chablais);
-b) die kantonalen Krankenanstalten (Vertrag zwischen dem Departement,
-dem GNW und den kantonalen Krankenanstalten);
-c) die medizinisch-technischen Institute (Vertrag zwischen dem Departement,
-dem GNW und den medizinisch-technischen Instituten).
-3
-Sofern die Bestimmungen der vorliegenden Verordnung die Verpflichtungen
-der Anstalten für die Zeit vor dem 1. Januar 2004 sowie ihre Verpflichtungen
-in Bezug auf die Verwaltung von Vermögenswerten betreffen, die in keinem
-direkten Zusammenhang mit den Spitaltätigkeiten im Rahmen des GNW stehen, ist die Rechtsstellung der Anstalten vor diesem Datum zu berücksichtigen. In diesem Fall werden die Anstalten nachstehend als Anstaltsbesitzer
-bezeichnet.
 
-800.16
--2Art. 2
-Für die Spitaltätigkeit notwendige Infrastrukturen
-1
-Die gesamte Infrastruktur (Grundstücke, Wohnhäuser, Gebäude, Parkplätze
-und sonstige Baulichkeiten, technische, medizinische und administrative Ausrüstungen, Mobiliar und sonstige Güter, die für den Spitalbetrieb notwendig
-sind) wird dem GNW gratis zur Verfügung gestellt.
-2
-Nur die Personalgebäude und die Gebäude, die nicht für den Spitalbetrieb im
-Sinne von Artikel 14 Absatz 3 des Dekrets dienen (nachstehend die Nebenbetriebe) werden weiterhin von den Anstaltsbesitzern verwaltet.
-3
-Für das Inkrafttreten des Dekrets über das GNW erstellen die Anstalten ein
-vollständiges Inventar der Infrastrukturen, die dem GNW zur Verfügung gestellt werden. Dieses Inventar wird von den Anstaltsbesitzern und vom GNW
-unterzeichnet und dann dem Departement zur Genehmigung vorgelegt.
-4
-Ab dem 1. Januar 2004 führt das GNW pro Anstalt ein Inventar über alle
-neuen Investitionen, deren Wert einen vom GNW festgelegten Betrag überschreitet.
-Art. 3
+###### Art. 1 Zweck und Anwendungsbereich
 
-Verwaltung der Infrastrukturen und Übernahme der Unterhaltskosten
-1
-Die Zuständigkeit für die Verwaltung, den Unterhalt, die Renovierung und
-den Umbau der zur Verfügung gestellten Infrastrukturen liegt ausschliesslich
-beim GNW.
-2
-Im Rahmen der jährlichen Betriebsbudgets übernimmt das GNW alle Unterhaltskosten sowie die gesamten Betriebskosten im Zusammenhang mit den
-zur Verfügung gestellten Infrastrukturen (übliche Nebenkosen, Versicherung,
-Wartungsverträge etc.).
-3
-Die Anstaltsbesitzer übernehmen die Gesamtheit der Kosten und Erträge im
-Zusammenhang mit den Betriebs- und Investitionskosten der Nebenbetriebe.
-Art. 4
-Kosten für Renovierung und Umbau der Infrastrukturen
-1
-Im Falle von Renovierungs- oder Umbauarbeiten informiert das GNW anlässlich der Ausarbeitung des jährlichen Investitionsvoranschlags die Anstaltsbesitzer von den vorgesehenen Projekten.
-2
-Notfälle sind vorbehalten.
-3
-Die Kosten für Renovierungen und Umbauten gehen vollständig zu Lasten
-des GNW.
-Art. 5
+<sup>1</sup> Die vorliegende Verordnung präzisiert die Modalitäten der Übertragung des Eigentums an den Spitalinfrastrukturen vom Typ Immobilien (Grundstücke und Gebäude) von den Spitalvereinen und den religiösen Kongregationen an den Kanton, der diese dem GNW zur Verfügung stellt.
 
-Verbot des Verkaufs oder gleichkommender rechtlicher
-Handlungen
-1
-Den Anstaltsbesitzern ist es verboten, die dem GNW zur Verfügung gestellten Infrastrukturen zu verkaufen oder in anderer Form zu veräussern.
-2
-Sofort nach Inkrafttreten des Dekrets beantragt das GNW, dass im Grundbuch das Verbot eines Verkaufs oder einer gleichkommenden rechtlichen
-Handlung über das Immobilienvermögen eingetragen wird, das für die Ausübung der Tätigkeiten notwendig ist, die in die Zuständigkeit der Gesundheitsplanung fallen.
+<sup>2</sup> Die Verordnung sieht gleichzeitig die Modalitäten der Übertragung des Eigentums an den Spitalinfrastrukturen vom Typ Mobiliar (Ausrüstungen) von den Spitalvereinen, den religiösen Kongregationen und dem Kanton an das GNW vor.
 
-800.16
--3Art. 6
-Beziehungen zwischen dem GNW und den Anstaltsbesitzern
-1
-Vor dem Inkrafttreten des Dekrets wird zwischen dem GNW und jedem Anstaltsbesitzer, der Infrastrukturen zur Verfügung stellt, ein Vertrag für die
-Umsetzung der vorliegenden Verordnung abgeschlossen.
-2
-Diese Verträge werden dem Departement zur Genehmigung unterbreitet.
-Art. 7
-Umsetzung
-Die Umsetzung der vorliegenden Verordnung ist Aufgabe des Departements,
-das die zweckdienlichen Richtlinien erlässt.
-Art. 8
-Rechtsmittel
-1
-Vorbehaltlich besonderer Bestimmungen der eidgenössischen und kantonalen Gesetzgebung gelten für die Beschlüsse des GNW, des Departements und
-des Staatsrats die Bestimmungen des VVRG.
-2
-Das im VVRG vorgesehene Rekursverfahren gilt für die Beschlüsse des
-GNW und des Departements.
-Art. 9
-Schlussbestimmungen
-1
-Die vorliegende Verordnung hat die gleiche Gültigkeitsdauer wie das Dekret.
-2
-Sie wird im Amtsblatt veröffentlicht und tritt am 1. Januar 2004 in Kraft.
-So angenommen im Staatsrat zu Sitten, den 12. November 2003.
-Der Präsident des Staatsrats: Jean-Jacques Rey-Bellet
-Der Staatskanzler: Henri v. Roten
+<sup>3</sup> Vorbehalten bleiben die bestehenden oder zukünftigen Verträge betreffend das Spital des Chablais und das Zentralinstitut der Walliser Spitäler.
+
+<sup>4</sup> Die Modalitäten der zur Verfügung Stellung der vom Kanton erworbenen immobilen Infrastrukturen zugunsten des GNW werden in einer separaten Verordnung geregelt.
+
+###### Art. 2 Übertragungs- und Entschädigungsverfahren (Grundstücke, Gebäude und Ausrüstungen)
+
+<sup>1</sup> Zur Festlegung der Entschädigung, die jedem Eigentümer bei der Übertragung seiner Infrastrukturen zusteht, stützt sich der Staatsrat sowohl auf die Vorschläge der paritätischen Kommission, welche mit dem Dekret vom 4. September 2003 über das GNW eingesetzt wurde, als auch auf die möglichen Abkommen zwischen den Spitalvereinen oder den religiösen Kongregationen und dem Kanton.
+
+<sup>2</sup> Die Übertragung der Infrastrukturen erfolgt am Tag des Inkrafttretens dieser Verordnung. Der Eintrag im Grundbuch erfolgt nach einfachem Vorweisen der schriftlichen Konventionen, die vom Staatsrat genehmigt wurden oder der vom Staatsrat gefällten Entscheide im Zusammenhang mit der Übertragung der Infrastrukturen.
+
+<sup>3</sup> Der Kanton entschädigt die Vereine oder religiösen Kongregationen für die übertragenen Infrastrukturen binnen dreissig Tagen nach dem Eintrag im Grundbuch.
+
+<sup>4</sup> Die Eigentumsübertragungen und Eintragungen des Vorkaufsrechts sind auf kommunaler und kantonaler Ebene steuer-, abgaben- und gebührenfrei. Davon ausgenommen sind Steuern, Abgaben und Gebühren im Zusammenhang mit einem nachfolgenden Verkauf der Infrastrukturen.
+
+###### Art. 3 Berechnungsmethode der Entschädigungen
+
+<sup>1</sup> Falls festgelegt wird, dass dem Eigentümer der Infrastrukturen, die dem Kanton übertragen wurden, eine Entschädigung geschuldet wird, werden die folgenden Regeln angewendet.
+
+<sup>2</sup> Die Grundstücke, die subventioniert wurden, können nicht Gegenstand einer Entschädigung sein. Grundstücke, die nicht vom Kanton subventioniert wurden, können gemäss Katasterwert entschädigt werden, ausser bei einer Vereinbarung, die für den Kanton besser ist.
+
+<sup>3</sup> Die Gebäude können Gegenstand einer Entschädigung sein, wenn diese von den Gemeinden oder einer religiösen Kongregation finanziert wurden. Die Vereine oder religiösen Kongregationen müssen diese Finanzierung nachweisen. Für die Berechnung der Entschädigung werden die bewilligten Investitionen linear mit 4.5 Prozent bis zum Ablauf des Dekrets über das GNW abgeschrieben.
+
+<sup>4</sup> Die Ausrüstungen können Gegenstand einer Entschädigung sein, wenn sie von den Gemeinden oder den religiösen Kongregationen finanziert wurden. Die Vereine oder religiösen Kongregationen müssen diese Finanzierung nachweisen. Für die Berechnung der Entschädigung wird ein Drittel der bewilligten Investitionen linear mit 10 Prozent und zwei Drittel linear mit 20 Prozent bis zum Ablauf des Dekrets über das GNW abgeschrieben.
+
+<sup>5</sup> Die von den ehemaligen Eigentümern bezahlten Zinsen für die nicht anerkannten und folglich nicht vom Kanton subventionierten Investitionen sind nicht Gegenstand einer Entschädigung.
+
+###### Art. 4 Modalitäten der Übertragung
+
+<sup>1</sup> Wenn eine Vereinigung von Gemeinden oder eine religiöse Kongregation das Eigentum an einer Infrastruktur beibehalten sollte, so werden die jährlichen Kosten (Zinsen und finanzielle Abschreibungen) dieser Infrastruktur vom Eigentümer gedeckt. Vorbehalten bleiben die Entscheide des Staatsrates bezüglich der Verwendung dieser Infrastrukturen für andere Gesundheitszwecke.
+
+<sup>2</sup> Die übertragenen Güter müssen pfandfrei sein; falls die Güter nicht pfandfrei sein sollten, müssen die Eigentümer dies vor der Übertragung löschen lassen.
+
+###### Art. 5 Rückerstattung der Subvention
+
+<sup>1</sup> Falls Objekte nicht übertragen werden, welche beim Kauf vom Staat subventioniert wurden, kann der Kanton gemäß Subventionsgesetz vom 13. November 1995 und dem Entscheid des Staatsrates vom 7. November 1990 über die Übernahme der Schulden durch den Kanton eine Rückerstattung der Subventionen fordern.
+
+###### Art. 6 Nachfolgender Verkauf der Infrastrukturen: Gewinnbeteiligung
+
+<sup>1</sup> Im Falle eines nachfolgenden Verkaufs der übertragenen Infrastrukturen gehört der Gewinn des Verkaufs dem ehemaligen Eigentümer. Dieser berechnet sich aus dem Verkaufspreis abzüglich der vom Kanton getätigten Investitionen, den Übernahmen der Schulden durch den Kanton und der Entschädigung, welche der Kanton bei der Übertragung dem ehemaligen Eigentümer erstattet hat.
+
+<sup>2</sup> Beim nachfolgenden Verkauf eines Teiles der Infrastrukturen von einem Gebäude wird der Gewinn aus dem Verhältnis der Anzahl Quadratmeter zum gesamten Grundstück und aus dem Verhältnis der Anzahl Kubikmeter zum gesamten Bau errechnet.
+
+<sup>3</sup> Im Rahmen der gesetzlichen Fristen erhält der Eigentümer im ersten Jahr 100 Prozent des Gewinns. Ab Inkrafttreten des Gesetzes sinkt dieser Prozentsatz jährlich um ein Prozent.
+
+###### Art. 7 Nachfolgender Verkauf der Infrastrukturen: Vorkaufsrecht
+
+<sup>1</sup> Das im Gesetz vorgesehene Vorverkaufsrecht wird im Grundbuch eingetragen.
+
+<sup>2</sup> Der Inhaber des Vorkaufsrechts kann das Gebäude unter den Bedingungen erwerben, die der Verkäufer mit der Drittperson vereinbart hat, abzüglich des ihm gemäss der vorliegenden Verordnung zustehenden Gewinns.
+
+###### Art. 8 Übertragung des Eigentums an den Ausrüstungen
+
+<sup>1</sup> Die Spitalvereine, die religiösen Kongregationen und der Kanton für die Walliser Lungenklinik (CVP) und die IPVR übertragen dem GNW das Eigentum an den Ausrüstungen der Spitäler (für den Spitalbetrieb notwendiges Mobiliar, technische, medizinische und administrative Geräte).
+
+<sup>2</sup> Die Übertragung der Ausrüstungen der CVP und der IPVR sind nicht Gegenstand einer Entschädigung.
+
+###### Art. 9 Resthaftung der Vereine
+
+<sup>1</sup> Die ehemaligen Eigentümer sind verantwortlich für die Verpflichtungen, die sie bis zum Abschluss der Konten 2003 eingegangen sind, und kommen für die daraus folgenden Verpflichtungen auf, die weder vom Kanton noch vom GNW übernommen werden.
+
+<sup>2</sup> Die Verpflichtungen im Zusammenhang mit der Verwaltung der nicht übertragenen Infrastrukturen die nicht direkt mit den für das GNW relevanten Spitalaktivitäten zusammenhängen und alle Kosten und Einnahmen im Zusammenhang mit den Betriebs- und Investitionskosten dieser Infrastrukturen gehen zu Lasten der ehemaligen Eigentümer der Institutionen.
+
+###### Art. 10 Anwendung
+
+<sup>1</sup> Das Departement wird mit der Ausführung dieser Verordnung beauftragt. Es erlässt die nötigen Richtlinien.
+
+###### Art. 11 Schlussbestimmungen
+
+<sup>1</sup> Die vorliegende Verordnung tritt gleichzeitig mit dem Gesetz in Kraft.
+
+<sup>2</sup> Sie wird im Amtsblatt publiziert.
+
+CSW BO/Abl. 6/2007, 5/2007
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 31.01.2007 | 01.02.2007 | Erlass | Erstfassung | BO/Abl. 6/2007, 5/2007 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 31.01.2007 | 01.02.2007 | Erstfassung | BO/Abl. 6/2007, 5/2007 |
