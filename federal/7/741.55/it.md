@@ -4,8 +4,8 @@ sr: "741.55"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/474"
 title: "Ordinanza del 18 ottobre 2000 concernente il registro automatizzato delle misure amministrative (Ordinanza sul registro ADMAS)"
 lang: "it"
-version: "2005-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/474/20051201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-474-20051201-it-pdf-a.pdf"
+version: "2007-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/474/20070201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-474-20070201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ amministrative
 741.55
 
 (Ordinanza sul registro ADMAS)
-del 18 ottobre 2000 (Stato 21 dicembre 2004)
+del 18 ottobre 2000 (Stato 16 gennaio 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 104b della legge federale del 19 dicembre 19581
@@ -234,35 +234,23 @@ Art. 8
 Dati
 
 In ADMAS sono raccolti i seguenti dati:
-
-14
-15
-16
-
-4
-
-a.
-
-numero ADMAS;
-
+a.17 numero d’identificazione personale del registro delle autorizzazioni a condurre (NIP FABER);
 b.
 
 numero di riferimento cantonale;
 
-c.
+c. e d ...18
 
-dati personali:
-1. cognome,
-2. cognome di nascita,
-3. nome (i),
-4. sesso,
-5. data di nascita,
-6. attinenza/luogo di nascita,
-7. nazionalità,
-8. professione (facoltativo),
-9. lingua ufficiale da utilizzare,
-10. qualora sussista il rischio di confondere persone: indicazioni più precise
-in merito all’identità, ad esempio i cognomi dei genitori;
+14
+15
+16
+17
+18
+19
+20
+21
+
+4
 
 d.
 
@@ -271,7 +259,7 @@ indirizzo;
 e.
 
 dati relativi alla licenza di condurre:
-1. anno del primo rilascio di una licenza di condurre,
+1. ...19
 2. tipo di licenza e categoria(e);
 
 f.
@@ -281,24 +269,30 @@ dati relativi alle misure amministrative:
 2. durata (in mesi) nonché inizio e fine della(e) misura(e),
 3. fino a tre motivi all’origine di una misura,
 4. menzione di un’eventuale incidente provocato dall’infrazione,
-5. menzione se trattasi di recidiva,
+5. ...20
 6. menzione del tipo di veicolo con cui è stata commessa l’infrazione,
 7. data dell’infrazione,
+8. autorità cui compete la decisione e data della stessa,
+9.21 menzione se l’infrazione è stata giudicata grave, mediamente grave o
+leggera.
+
 Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005
 (RU 2004 5073).
 Introdotta dal n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005
 (RU 2004 5073).
 Introdotta dal n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005
 (RU 2004 5073).
+Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 107).
+Abrogate dal n. I dell’O del 29 nov. 2006, con effetto dal 1° feb. 2007 (RU 2007 107).
+Abrogato dal n. I dell’O del 29 nov. 2006, con effetto dal 1° feb. 2007 (RU 2007 107).
+Abrogato dal n. I dell’O del 29 nov. 2006, con effetto dal 1° feb. 2007 (RU 2007 107).
+Introdotto dal n. I dell’O del 28 apr. 2004, in vigore dal 1° gen. 2005 (RU 2004 2871).
 
 O sul registro ADMAS
 
-741.55
-
-8. autorità cui compete la decisione e data della stessa,
-9.17 menzione se l’infrazione è stata giudicata grave, mediamente grave o
-leggera.
 Art. 9
+
+741.55
 
 Raccolta dei dati e correzione delle registrazioni lacunose
 
@@ -314,73 +308,22 @@ nose, esse correggono, completano o eliminano i dati corrispondenti.
 tenti per la revoca delle licenze di procedere alla correzione, al completamento o
 all’eliminazione oppure, dopo aver consultato tali autorità, effettua esso stesso i
 necessari adeguamenti.
-Art. 10
+Art. 1022
 
 Rimozione di misure
 
-1 Il rifiuto, la revoca e il divieto di fare uso della licenza per allievo conducente,
+1 Il rifiuto, la revoca e il divieto di fare uso di licenze per allievo conducente, di
 
-della licenza di condurre o della licenza per maestro conducente nonché i divieti di
-circolare sono rimossi da ADMAS dieci anni dopo la loro scadenza o abrogazione,
-se sono stati decisi:
-a.
+licenze di condurre o di licenze per maestro conducente nonché i divieti di circolare
+sono rimossi da ADMAS dieci anni dopo la loro scadenza o abrogazione, le altre
+misure cinque anni dopo che sono passate in giudicato.
+2 L’annullamento della licenza di condurre in prova è rimosso dieci anni dopo il
 
-quale misura cautelare per una durata illimitata;
+nuovo rilascio di una licenza di condurre.
+3 La rimozione di misure figuranti nel registro è sospesa se una nuova misura vi è
 
-b.
-
-quale misura di ammonimento a seguito di guida in stato di ebrietà, elusione
-del prelievo del sangue o guida sotto l’effetto di stupefacenti o medicinali.
-
-1bis L’annullamento della licenza di condurre in prova è rimosso dieci anni dopo il
-nuovo rilascio di una licenza di condurre.18
-2 Rifiuti, revoche e divieti di fare uso della licenza per allievo conducente, della
-
-licenza di condurre o della licenza per maestro conducente, diversi da quelli menzionati nel capoverso 1, nonché i divieti di circolare sono rimossi da ADMAS cinque
-anni dopo la loro abrogazione o scadenza.
-3 Le seguenti misure devono essere rimosse da ADMAS cinque anni dopo che sono
-
-passate in giudicato:
-
-17
-18
-
-a.
-
-convocazione a un corso di educazione stradale;
-
-b.
-
-ordine di sottoporsi a un nuovo esame di conducente;
-
-c.
-
-prescrizione di un esame medico o psicologico in materia di circolazione
-stradale nell’ambito di un procedimento amministrativo;
-
-Introdotto dal n. I dell’O del 28 apr. 2004, in vigore dal 1° gen. 2005 (RU 2004 2871).
-Introdotto dal n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005
-(RU 2004 5073).
-
-5
-
-741.55
-
-Circolazione stradale
-
-d.
-
-imposizione di una condizione speciale nell’ambito di un procedimento
-amministrativo;
-
-e.
-
-ammonimento.
-
-4 La rimozione delle misure registrate è sospesa quando viene registrata una nuova
-
-misura; in questo caso tutte le misure sono rimosse soltanto dopo la scadenza di tutti
-i periodi di attesa calcolati dal sistema conformemente ai capoversi 1–3.
+registrata; in questo caso, tutte le misure sono rimosse soltanto dopo la scadenza di
+tutti i periodi di attesa calcolati dal sistema.
 Art. 11
 
 Rimozione da ADMAS di tutti i dati concernenti una persona
@@ -392,8 +335,7 @@ tutte le misure che la riguardano sono state rimosse;
 
 b.
 
-la persona ha compiuto 90 anni e l’ultima misura è stata notificata prima del
-compimento degli 85 anni;
+...23
 
 c.
 
@@ -405,6 +347,10 @@ Trasferimento di dati da ADMAS in altri registri automatizzati
 
 Le autorità cantonali e del Principato del Liechtenstein competenti per il rilascio e la
 revoca di licenze possono trasferire dati da ADMAS nelle proprie banche dati, purché ne garantiscano la protezione e la sicurezza e li utilizzino esclusivamente per:
+
+22
+23
+
 a.
 
 l’ammissione di persone alla circolazione stradale;
@@ -413,6 +359,15 @@ b.
 
 il rilascio di informazioni alle autorità preposte al perseguimento penale e
 alle autorità giudiziarie penali in merito ai precedenti di un conducente.
+
+Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 107).
+Abrogata dal n. I dell’O del 29 nov. 2006, con effetto dal 1° feb. 2007 (RU 2007 107).
+
+5
+
+741.55
+
+Circolazione stradale
 
 Sezione 4: Diritto all’informazione
 Art. 13
@@ -436,14 +391,7 @@ vengano corretti, completati o rimossi dal registro. Esse devono presentare la r
 
 richieste di informazione e di correzione presentate da privati domiciliati
 all’estero sono inoltrate dall’Ufficio federale all’autorità che ha deciso per ultima.
-
-6
-
-O sul registro ADMAS
-
 Art. 14
-
-741.55
 
 Diritti e procedura
 
@@ -475,7 +423,13 @@ conformemente alle prescrizioni.
 2 Esse garantiscono in particolare che solo dati esatti e completamente aggiornati
 
 siano registrati in ADMAS o notificati all’organo competente.
+6
+
+O sul registro ADMAS
+
 Art. 18
+
+741.55
 
 Misure organizzative e tecniche
 
@@ -486,26 +440,15 @@ protetti contro la perdita, il trattamento, la consultazione o la sottrazione da
 persone non autorizzate. Esse disciplinano in particolare l’accesso alle sedi in cui
 sono trattati i dati e controllano che i locali di lavoro non siano accessibili a persone
 non autorizzate.
-2 Per garantire la sicurezza dei dati si applicano l’ordinanza del 14 giugno 199319
+2 Per garantire la sicurezza dei dati si applicano l’ordinanza del 14 giugno 199324
 
 relativa alla legge federale sulla protezione dei dati e gli articoli 14 e 15
-dell’ordinanza del 23 febbraio 200020 sull’informatica nell’Amministrazione federale.
+dell’ordinanza del 23 febbraio 200025 sull’informatica nell’Amministrazione federale.
 3 L’Ufficio federale dell’informatica e della telecomunicazione è responsabile per la
 
 manutenzione tecnica e per l’osservanza dei requisiti di sicurezza nonché per la
 gestione delle autorizzazioni di accesso.
-19
-20
-
-RS 235.11
-[RU 2000 1227. RU 2003 3687 all. I 1]. Vedi ora l’O del 26 set. 2003 (RS 172.010.58).
-
-7
-
-741.55
 Art. 19
-
-Circolazione stradale
 
 Aggiornamento automatico
 
@@ -524,15 +467,33 @@ Art. 21
 Comunicazione di dati a fini statistici o di ricerca
 
 La comunicazione dei dati raccolti nel registro ADMAS a fini statistici o di ricerca
-si basa sulle disposizioni della LPD, dell’ ordinanza del 14 giugno 199321 sulla protezione dei dati e della legge federale del 9 ottobre 199222 sulla statistica federale.
+si basa sulle disposizioni della LPD, dell’ ordinanza del 14 giugno 199326 sulla protezione dei dati e della legge federale del 9 ottobre 199227 sulla statistica federale.
 
 Sezione 7: Disposizioni finali
 Art. 22
 
 Modifica del diritto vigente
 
-L’ordinanza del 27 ottobre 197623 sull’ammissione alla circolazione di persone e
+L’ordinanza del 27 ottobre 197628 sull’ammissione alla circolazione di persone e
 veicoli è modificata come segue:
+24
+25
+26
+27
+28
+
+RS 235.11
+[RU 2000 1227. RU 2003 3687 all. I 1]. Vedi ora l’O del 26 set. 2003 (RS 172.010.58).
+RS 235.11
+RS 431.01
+RS 741.51
+
+7
+
+741.55
+
+Circolazione stradale
+
 Art. 118 e 129
 Abrogati
 Art. 23
@@ -541,12 +502,4 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2001.
 
-21
-22
-23
-
 8
-
-RS 235.11
-RS 431.01
-RS 741.51
