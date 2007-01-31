@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/124402/fr"
+version: "2007-02-01"
+source: "https://www.lexfind.ch/tolv/124449/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -356,9 +356,9 @@ encoches).
 titre gratuit lorsque cela sert l'accomplissement de tâches publiques.
 Art. 25
 2. Rapports, documents d'information, annuaires
-1 Les rapports, documents d'information, annuaires, documents soumis à la consultation [Teneur du 17. 6.
+1 Les rapports, documents d'information, annuaires, documents soumis à la consultation [Teneur du 17. 5.
 
-2005], documents destinés au Grand Conseil et autres documents analogues sont fournis au tarif suivant:
+2006], documents destinés au Grand Conseil et autres documents analogues sont fournis au tarif suivant:
 
 Nombre de pages
 
@@ -563,7 +563,10 @@ de prévoyance (Ordonnance sur les fondations; RSB 212.223.1):
 germanophone du canton de Berne (RSB 430.210.511) [Abrogée par O du 13. 4. 2005 sur la Haute
 école pédagogique germanophone (OHEP): RSB 436.911]:
 5. Ordonnance du 28 mai 1986 sur les examens du brevet d'enseignement secondaire pour la
-partie de langue allemande du canton de Berne (RSB 430.213.311):
+partie de langue allemande du canton de Berne (RSB 430.213.311) [Abrogée par la modification
+du 28. 6. 2006 de l'O sur la Haute école pédagogique germanophone (OHEP); RSB 436.911; ROB 06–
+77]:
+
 6. Ordonnance du 7 juillet 1982 sur la formation et les examens du brevet secondaire (RSB
 430.213.321.1):
 7. Ordonnance du 22 novembre 1977 sur la formation, les examens et le brevet des maîtres de
@@ -602,7 +605,8 @@ institution de soins aux malades (RSB 812.131.11) [Abrogée par O du 30. 11. 200
 hospitaliers (OSH); RSB 812.112]:
 24. Ordonnance du 1er mai 1985 relative à la loi fédérale sur les stupéfiants (RSB 813.131):
 25. Ordonnance d'introduction du 27 octobre 1993 de la loi fédérale sur le commerce des toxiques
-(RSB 813.151):
+(RSB 813.151) [Abrogée par O du 24. 5. 2006 portant introduction de la loi fédérale sur les produits
+chimiques (OiLChim); RSB 813.151]:
 26. Ordonnance du 21 mars 1990 sur les pharmacies publiques et privées ainsi que les pharmacies
 d'hôpitaux (Ordonnance sur les pharmacies) (RSB 813.41):
 27. Ordonnance du 21 mars 1990 sur les drogueries (RSB 813.45):
@@ -618,7 +622,8 @@ santé publique et de la prévoyance sociale (OO SAP), RSB 152.221.121; ROB 02�
 32. Ordonnance du 1er décembre 1982 sur le commerce des vins (RSB 817.421):
 33. Ordonnance du 16 mai 1990 relative à l'étude d'impact sur l'environnement (OCEIE) (RSB
 820.111):
-34. Ordonnance du 16 mai 1990 sur les substances (RSB 820.121):
+34. Ordonnance du 16 mai 1990 sur les substances (RSB 820.121) [Abrogée par O du 24. 5. 2006
+portant introduction de la loi fédérale sur les produits chimiques (OiLChim); RSB 813.151]:
 35. Ordonnance du 22 septembre 1993 d'introduction de l'ordonnance fédérale sur les accidents
 majeurs (OiOPAM; RSB 820.131):
 36. Ordonnance du 23 mai 1990 d'exécution de la loi sur la protection de l'air (OCPAIR) (RSB
@@ -637,9 +642,9 @@ foyers et des familles à des personnes âgées ou handicapées (RSB 862.51):
 animaux (RSB 916.812):
 44. Ordonnance du 25 mars 1992 sur la chasse et sur la protection du gibier et des oiseaux (RSB
 922.111) [Abrogée par O du 26. 2. 2003 sur la chasse (OCh); RSB 922.111] :
+
 45. Ordonnance du 4 juin 1975 concernant les examens d'aptitude des chasseurs (RSB 922.21)
 [Abrogée par O du 26. 2. 2003 sur la chasse (OCh); RSB 922.111] :
-
 46. Ordonnance du 14 octobre 1992 sur l'examen complémentaire pour les chasseurs (RSB 922.25)
 [Abrogée par O du 26. 2. 2003 sur la chasse (OCh); RSB 922.111] :
 47. Ordonnance du 17 mai 1977 sur la pêche professionnelle (RSB 923.21):
@@ -3760,82 +3765,53 @@ Laboratoire cantonal
 6.1 [Abrogé le 19. 6.
 2002]
 
-6.2
+6.2 [Teneur du 22. 11.
+2006]
+
+Contrôles en application de la selon le temps requis
+loi fédérale du 7 octobre 1983
+sur la protection de
+l’environnement (loi sur la
+protection de l’environnement,
+LPE) [RS 814.01] et
+contestations relevant de la
+législation fédérale sur les
+produits chimiques et de
+l’ordonnance du 15 juin 2001
+sur les conseillers à la
+sécurité pour le transport de
+marchandises dangereuses
+par route, par rail ou par voie
+navigable (ordonnance sur les
+conseillers à la sécurité,OCS)
+[RS 741.622]
+
+6.3 [Teneur du 22. 11.
+2006]
 
 Les émoluments perçus pour
-les autorisations, contrôles et
-autres mesures relevant du
-champ d'application de la
+le contrôle des denrées
+alimentaires sont régis par la
 législation fédérale sur les
-toxiques sont régis par ladite
-législation.
+denrées alimentaires.
 
-6.3
+6.4 [Abrogé le 22. 11.
 
-Les émoluments perçus pour
-les autorisations, contrôles et
-autres mesures relevant du
-champ d'application de la
-législation fédérale sur les
-denrées alimentaires sont
-régis par ladite législation.
+...
 
-6.4 [Teneur du 11. 12.
-2002]
+2006]
 
-6.5 [Introduit le 19. 6.
-2002]
+6.5 [Teneur du 22. 11.
+2006]
 
-Le tarif arrêté les 12/13
-septembre 2002 par
-l'Association des chimistes
-cantonaux de Suisse pour le
-contrôle officiel des denrées
-alimentaires s'applique aux
-analyses et aux inspections
-faites par le Laboratoire
-cantonal.
-Inspection complémentaire
-dans le cadre de la garantie
-de qualité (Service central
-SICL, Inspection laitière)
+Décision de suspension de la 50
+livraison du lait
 
-6.5.1 [Introduit le 19. 6. Producteurs et productrices
-2002]
-de lait
+6.5.1 à 6.5.6 [Abrogés
 
-55
+...
 
-6.5.2 [Introduit le 19. 6. Centres collecteurs de lait
-
-110
-
-2002]
-
-6.5.3 [Introduit le 19. 6. Entreprises d'estivage de
-2002]
-transformation du lait
-
-110
-
-6.5.4 [Introduit le 19. 6. Entreprises agricoles de
-2002]
-transformation du lait
-
-110
-
-6.5.5 [Introduit le 19. 6. Autres entreprises
-2002]
-commerciales de
-transformation du lait
-
-220
-
-6.5.6 [Introduit le 19. 6. Entreprises d'affinage
-
-220
-
-2002]
+le 22. 11. 2006]
 
 6.6 [Introduit le 25. 5.
 2005]
@@ -3876,40 +3852,24 @@ le contrôle du commerce des
 vins des vignerons-encaveurs
 et des vigneronnesencaveuses
 
-6.7.1 [Introduit le 25. 5. Emolument de contrôle
-2005]
-ordinaire
+6.7.1 [Teneur du 22. 11. Contrôle ordinaire
+2006]
 
-1,5 centime par litre de
-vin encavé (min. CHF
-50)
+6.7.2 [Teneur du 22. 11. Emolument supplémentaire
+2006]
+en cas de contrôle
+extraordinaire
 
-6.7.2 [Introduit le 25. 5. Emolument supplémentaire
-2005]
-en cas de contestations
-pouvant être levées sans
-contrôle supplémentaire de
-l’exploitation
-
+100 plus 1 centime par
+litre de vin encavé
+(max. CHF 800.–)
 100
 
-6.7.3 [Introduit le 25. 5. Emolument supplémentaire
-2005]
-en cas de contestations
-entraînant un contrôle
-supplémentaire de
-l’exploitation
-
-300
-
-6.7.4 [Introduit le 25. 5. Emolument supplémentaire
-2005]
-en cas de contestations
-entraînant deux contrôles
-supplémentaires de
-l’exploitation ou plus
-
-selon le temps requis
+6.7.3 [Teneur du 22. 11. Contrôle supplémentaire suite selon le temps requis
+2006]
+à la constatation de défauts
+6.7.4 [Abrogé le 22. 11. ...
+2006]
 
 7.
 
@@ -3937,11 +3897,11 @@ commissions spécialisées
 
 2001]
 
+8.2
+
 gratuit
 
 100 à 10 000
-
-8.2
 
 Autorisations, contrôles et
 50 à 1000
@@ -3962,6 +3922,17 @@ Autorisations, mesures de
 contrôle et autres dispositions
 de la Commission d'éthique
 
+8.5 [Introduit le 22. 11.
+
+Autorisation pour la mise sur gratuit
+pied de prestations relevant
+de l’aide sociale
+institutionnelle (art. 60 de la loi
+du 11 juin 2001 sur l’aide
+sociale [LASoc] [RSB 860.1])
+
+2006]
+
 9.
 
 Dispositions communes
@@ -3972,8 +3943,9 @@ Reconnaissance
 gratuit
 d'autorisations
 extracantonales d'exercer la
-profession selon l'article 4,
-alinéa 2 de la loi fédérale du 6
+profession selon les
+dispositions [Teneur du 22. 11.
+2006] de la loi fédérale du 6
 octobre 1995 sur le marché
 intérieur (LMI) [RS 943.02]
 
@@ -4092,10 +4064,6 @@ notamment en cas de traitement
 et d’admission d’oppositions
 nombreuses et complexes
 
-200 à 2000
-
-selon le temps requis
-
 2.9
 
 Prolongation de la durée de
@@ -4131,6 +4099,10 @@ Autorisation de commencer à
 300
 construire de façon anticipée (art.
 39, al. 3 DPC [RSB 725.1])
+
+200 à 2000
+
+selon le temps requis
 
 2.14
 
@@ -4237,6 +4209,9 @@ Prestations de l’atelier de
 l’OACOT pour des tiers (à
 l’extérieur de la JCE)
 
+selon le temps requis, 100 au
+minimum
+
 3.
 
 Emoluments de l'Office des
@@ -4274,9 +4249,6 @@ d'adoptions
 Emoluments de l'Office des
 assurances sociales et de la
 surveillance des fondations
-
-selon le temps requis, 100 au
-minimum
 
 350 à 800
 
@@ -4388,6 +4360,9 @@ une fortune brute
 ne dépassant pas 100 000 francs 200
 ne dépassant pas 200 000 francs 300
 ne dépassant pas 500 000 francs 500
+
+4.1.8
+
 ne dépassant pas 1 000 000
 francs
 
@@ -4418,8 +4393,6 @@ L'émolument de base annuel se
 monte au maximum à
 
 3000
-
-4.1.8
 
 Supplément à l'émolument de
 base annuel prélevé auprès des
@@ -4523,7 +4496,6 @@ Reconnaissance en tant
 qu'organe de contrôle ou expert
 en matière de prévoyance
 professionnelle
-
 –
 
 pour la première fondation
@@ -4625,10 +4597,6 @@ Approbation et modification des 200 à 1000
 statuts d'une caisse d'allocations
 familiales
 
-200
-
-500 à 1000
-
 4.3.3
 
 Approbation et modification des
@@ -4655,6 +4623,10 @@ les examens préalables
 suivants sont facturés à la
 moitié du tarif prévu au
 chiffre 4.3.2 ou 4.3.3.
+
+200
+
+500 à 1000
 
 100 à 1000
 
@@ -4817,6 +4789,9 @@ pour l'établissement de
 nouveaux feuillets est calculé en
 application du chiffre 2.1.5. cidessous.
 1.5
+
+Passation publique simplifiée
+
 Pour toutes les opérations
 effectuées dans le cadre du
 décret du 16 novembre 1925 sur
@@ -4830,9 +4805,6 @@ perçu qu'un émolument calculé
 en fonction du temps employé,
 mais équivalant à 1200 points au
 plus.
-
-Passation publique simplifiée
-
 1.6
 
 Réduction des émoluments
@@ -4954,13 +4926,13 @@ ordinaire, par feuillet
 
 30
 
+100
+
 2.2
 
 Servitudes et charges foncières
 
 50
-
-100
 
 Inscription ou modification d'une
 servitude ou d'une charge
@@ -4993,12 +4965,12 @@ Modification d'un gage immobilier 20
 dégrèvement, transformation,
 cession et changement de rang,
 etc.), par gage
-
 Si plusieurs modifications sont
 demandées simultanément pour
 le même gage immobilier,
 l'émolument ne sera perçu
 qu'une seule fois.
+
 2.3.4
 
 Délivrance d'un nouveau titre
@@ -5057,6 +5029,8 @@ Pour les autres extraits (pièces
 justificatives, registres
 accessoires)
 
+selon le temps requis
+
 2.5.3
 
 Communications par télécopieur, 10
@@ -5082,15 +5056,12 @@ communications aux communes
 et aux géomètres
 d'arrondissement
 
-selon le temps requis
-
 20
 
 Annexe V A [Teneur du 20. 12. 2000 ]
 Emoluments de la Direction de la police et des affaires militaires (sans l'OCRN et la Police cantonale)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs est obtenu en multipliant le
 nombre de points par la valeur du point indiquée à l'article 4 de la partie générale. Les émoluments fixés
-
 en fonction du temps sont régis par l'article 8 de la partie générale.
 Points
 1.
@@ -5167,6 +5138,10 @@ découle à des particuliers
 mineurs, par demande (art. 13,
 al. 1 LDC)
 
+15
+
+300
+
 3.1.1.3
 
 Octroi du droit de cité cantonal et 1800
@@ -5199,12 +5174,6 @@ par demande
 Libération du droit de cité suisse 100
 (art. 42 LN [RS 141.0])
 
-15
-
-300
-
-100 à 200
-
 3.1.1.7
 
 Constatation du droit de cité
@@ -5227,6 +5196,8 @@ personnelles aux autorités de la
 commune d’origine (art. 49, al. 1
 OEC [RS 211.112.2] et art. 21, al.
 1 OCEC [RSB 212.121])
+
+100 à 200
 
 200 à 500
 
@@ -5340,6 +5311,8 @@ jusqu'à 150 places
 
 plus de 150 places
 
+2100
+
 5.3
 
 Réception d'abris construits et
@@ -5347,8 +5320,6 @@ Réception d'abris construits et
 «Instructions techniques pour la
 construction d'abris privés, ITAP
 1984»
-
-2100
 
 Par abri, pour des abris
 contenant:
@@ -5576,8 +5547,6 @@ Suisse du nord-ouest
 
 Expertises de véhicules
 
-80.– à 400.–
-
 1.8.1
 
 Voitures automobiles légères
@@ -5606,6 +5575,8 @@ véhicules agricoles
 b
 
 véhicules industriels
+
+80.– à 400.–
 
 60.– à 300.–
 120.– à 600.–
@@ -5719,6 +5690,9 @@ de gaz d'échappement et de bruit
 Autres expertises de véhicules
 ne figurant pas explicitement
 dans le présent tarif
+
+1.9
+
 a
 
 exigeant une activité
@@ -5730,20 +5704,18 @@ exigeant une activité
 administrative plus
 importante
 
+Traitement des rapports
+d'expertises asa pour les cycles
+et des rapports d'expertises des
+véhicules contrôlés par la
+branche automobile
+
 60.– à 300.–
 
 30.– à 150.– [Teneur du 17. 5.
 2006]
 
 120.– à 600.–
-
-1.9
-
-Traitement des rapports
-d'expertises asa pour les cycles
-et des rapports d'expertises des
-véhicules contrôlés par la
-branche automobile
 
 20.– à 80.–
 
@@ -5752,8 +5724,6 @@ branche automobile
 Expertises des modifications de
 véhicules destinés aux
 handicapés physiques
-
-gratuit
 
 1.11
 
@@ -5790,6 +5760,8 @@ d
 mesure des émissions de
 bruit
 
+gratuit
+
 50.– à 300.–
 
 150.– à 750.–
@@ -5813,8 +5785,6 @@ un autre canton
 
 Désistement tardif ou non
 présentation à un examen
-
-20.– à 100.–
 
 1.13.1
 
@@ -5870,13 +5840,19 @@ Contrôle périodique
 
 120.– à 300.–
 
+20.– à 100.–
+
+tarif selon l'émolument applicable
+à l'examen concerné
+
+tarif selon l'émolument applicable
+au contrôle concerné
+
 2.2
 
 Contrôle des écoles de
 conduite/cours d'instruction en
 matière de circulation routière
-
-120.– à 600.–
 
 3.
 
@@ -5925,11 +5901,7 @@ l'examen de contrôle des
 moniteurs ou monitrices de
 conduite
 
-tarif selon l'émolument applicable
-à l'examen concerné
-
-tarif selon l'émolument applicable
-au contrôle concerné
+120.– à 600.–
 
 20.– à 100.–
 
@@ -6007,8 +5979,6 @@ détentrices de permis de
 conduire ou les moniteurs et
 monitrices de conduite
 
-30.– à 150.–
-
 3.2
 
 Permis de détenteurs et
@@ -6030,8 +6000,6 @@ Etablissement d'un permis de
 60.– à 100.–
 circulation collectif pour véhicules
 à moteur, remorques ou bateaux
-
-20.– à 100.–
 
 3.2.3
 
@@ -6070,6 +6038,10 @@ véhicule de remplacement
 (les autorisations pour une durée
 allant jusqu'à 24 heures sont
 établies gratuitement)
+
+30.– à 150.–
+
+20.– à 100.–
 
 3.2.7
 
@@ -6132,15 +6104,14 @@ b
 
 pour bateaux
 
-Autres permis, autorisations ou
-attestations ne figurant pas
-explicitement dans le présent
-tarif
-
 200.– à 1000.–
 
 100.– à 500.–
 
+Autres permis, autorisations ou
+attestations ne figurant pas
+explicitement dans le présent
+tarif
 a
 
 pour les détenteurs ou
@@ -6166,6 +6137,8 @@ de montage de tachygraphes,
 d'enregistreurs de fin de
 parcours ou de dispositifs de
 limitation de vitesse
+
+150.– à 750.–
 
 3.2.14
 
@@ -6198,6 +6171,9 @@ Manifestations de sport cycliste,
 motorisé, pédestre ou nautique,
 et autorisations pour le sport
 nautique
+
+3.3.2
+
 a
 
 manifestations de sport
@@ -6228,7 +6204,10 @@ e
 manifestations de sport
 nautique
 
-150.– à 750.–
+f
+
+autorisations pour le sport
+nautique
 
 70.– à 350.–
 
@@ -6239,13 +6218,6 @@ nautique
 200.– à 1000.–
 
 150.– à 750.–
-
-f
-
-3.3.2
-
-autorisations pour le sport
-nautique
 
 150.– à 750.–
 
@@ -6272,6 +6244,10 @@ point a, avec une durée de
 validité d'un an au
 maximum
 
+50.– à 250.–
+
+80.– à 400.–
+
 c
 
 autorisations similaires à
@@ -6291,7 +6267,6 @@ point a:
 aa exception relative au
 poids, par tranche d'une
 tonne
-
 bb exception relative à la
 largeur et à la hauteur, par
 tranche de 25 centimètres
@@ -6302,34 +6277,13 @@ dd porte-à-faux avant et/ou
 arrière
 ee par parcours ou course
 supplémentaire
+
+3.3.3
+
 ff
 
 prolongation d'un mois de
 la durée de validité
-
-50.– à 250.–
-
-80.– à 400.–
-
-200.– à 1000.–
-
-3.– à 15.–
-
-10.– à 40.–
-
-10.– à 40.–
-
-10.– à 40.–
-
-10.– à 40.–
-
-20.– à 100.–
-
-3.3.3
-
-3.3.4
-
-3.3.5
 
 e
 
@@ -6346,6 +6300,20 @@ f
 traitement spécial des
 demandes ayant été
 présentées trop tard
+
+200.– à 1000.–
+
+3.– à 15.–
+
+10.– à 40.–
+
+10.– à 40.–
+
+10.– à 40.–
+
+10.– à 40.–
+
+20.– à 100.–
 
 60.– à 300.–
 
@@ -6368,6 +6336,10 @@ durant plusieurs mois
 50.– à 250.–
 
 100.– à 500.–
+
+3.3.4
+
+3.3.5
 
 Autorisations pour les véhicules
 réservés au trafic interne d'une
@@ -6573,6 +6545,7 @@ bateaux
 4.1.1
 
 Refus
+
 a de délivrer un permis d'élève
 conducteur ou conductrice
 
@@ -6632,7 +6605,6 @@ véhicules à moteur
 100.– à 400.–
 
 b émolument par suite d'absence 100.– à 400.–
-
 4.1.6
 
 Traitement d'une demande de
@@ -6668,12 +6640,16 @@ alinéa 3 OAC
 Retrait du permis de moniteur ou 200.– à 1000.–
 monitrice de conduite
 
+100.– à 500.–
+
 4.2.3
 
 Prescription d'un examen de
 contrôle ou d'un nouvel examen
 de moniteur ou monitrice de
 conduite
+
+150.– à 750.–
 
 4.3
 
@@ -6721,14 +6697,6 @@ pas été retiré malgré l'invitation à
 le faire ou de procéder à des
 éclaircissements particuliers
 
-100.– à 500.–
-
-150.– à 750.–
-
-100.– à 500.–
-
-50.– à 250.–
-
 4.4.3
 
 Autres mesures prises ou
@@ -6759,6 +6727,11 @@ Divers
 
 Prestations relevant de
 l'informatique
+
+100.– à 500.–
+
+50.– à 250.–
+
 a personnel
 
 selon l'accord contractuel
@@ -6841,7 +6814,6 @@ d'examens, examens de conduite
 pour bateaux et inspections de
 bateaux suivant le lieu,
 inspections des lieux, etc.)
-
 avoyage aller-retour pour se
 rendre chez un client ou une
 cliente
@@ -7026,6 +6998,8 @@ spécialisées (format A4)
 
 80
 
+10
+
 1.4.3
 
 Map (extraits de cartes A4) avec
@@ -7113,12 +7087,6 @@ Mesures du bruit
 
 Travail sur les lieux
 
-10
-
-30
-
-selon le temps requis
-
 selon le temps requis
 
 2.4.2
@@ -7180,6 +7148,12 @@ par jour
 
 Récupération de véhicules
 abandonnés
+
+30
+
+selon le temps requis
+
+40
 
 2.7.1
 
@@ -7264,12 +7238,6 @@ A l'étranger
 Information pour radiodiffusion et 15
 télédiffusion
 
-40
-
-selon le temps requis
-
-5–20
-
 2.10.5
 
 Communications téléphoniques
@@ -7325,6 +7293,14 @@ Actions de recherches par cas,
 jusqu'au montant des frais
 effectifs
 
+selon le temps requis
+
+5–20
+
+frais effectifs
+
+80
+
 2.15 [Teneur du 23. 3. 2005]
 
 Installations d'alarme en cas
@@ -7337,20 +7313,18 @@ Installations avec raccordement
 direct à la police
 a
 
-frais effectifs
-
-80
-
 Emolument annuel pour:
 dispositif d'alarme en cas
 d'agression/d'effraction
 (type A)
-
 dispositif d'alarme en cas
 d'agression/d'effraction
 (type B)
 dispositif d'alarme incendie
 (type F)
+
+2.15.2 [Teneur du 23. 3. 2005]
+
 b
 
 Les installations d'alarme
@@ -7379,8 +7353,6 @@ service)
 
 600
 
-2.15.2 [Teneur du 23. 3. 2005]
-
 Emolument pour fausse alarme
 (sauf alarme incendie) dans le
 cas d'une installation avec ou
@@ -7399,6 +7371,8 @@ l'alarme est transmise à la
 Police cantonale par une
 centrale d'alarme privée
 via Alarmlink
+
+400
 
 b
 
@@ -7423,8 +7397,6 @@ autre moyen (sans passer
 par un raccordement à la
 police ou une centrale
 d'alarme privée)
-
-400
 
 450
 
@@ -7530,6 +7502,8 @@ Matériel à remplacer
 
 frais effectifs
 
+selon le temps requis
+
 4.4
 
 Pompe centrifuge, par heure
@@ -7613,14 +7587,6 @@ Stationnement d'un bateau en
 cale sèche avec chariot de
 transport, par jour
 
-selon le temps requis
-
-170
-
-10
-
-20
-
 4.9.5
 
 Utilisation d'électricité, forfaitaire, 5
@@ -7662,6 +7628,12 @@ Les émoluments selon les
 chiffres 2 à 4 de la présente
 annexe peuvent être réduits
 lorsque
+
+170
+
+10
+
+20
 
 5.2
 
@@ -7755,6 +7727,7 @@ matière fiscale
 
 Décisions de remise en matière
 fiscale portant sur un montant de
+
 a
 
 moins de 2000 francs par
@@ -7975,14 +7948,10 @@ fait d'apprentissage et pour les
 élèves des écoles privées
 spécialisées
 
-200
-
 3.6
 
 Ecoles professionnelles,
 réprimande écrite
-
-de 50 à 100
 
 3.7
 
@@ -8017,6 +7986,12 @@ de Tramelan
 
 Carte d'utilisateur annuelle
 
+200
+
+de 50 à 100
+
+20
+
 3.9.2
 
 Carte d'utilisateur annuelle pour 10
@@ -8041,15 +8016,13 @@ de 10 à 50
 
 Office de l'enseignement
 supérieur
-
-20
-
 Les émoluments indiqués aux
 chiffres 4.1 et 4.2 comprennent
 les frais d'établissement des
 diplômes et des brevets ainsi que
 des certificats d'équivalence ou
 de reconnaissance.
+
 4.1
 
 Brevet d'enseignant
@@ -8113,8 +8086,6 @@ Examen propédeutique
 
 75
 
-100
-
 4.1.9
 
 Leçon probatoire
@@ -8157,6 +8128,8 @@ Frais d'annulation après
 confirmation de l'inscription
 
 50
+
+100
 
 4.3.3
 
@@ -8253,7 +8226,6 @@ Annexe VIII
 Emoluments de la Direction des travaux publics, des transports et de l'énergie
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs est obtenu en multipliant le
 nombre de points par la valeur du point indiquée à l'article 4 de la partie générale. Les émoluments fixés
-
 en fonction du temps sont régis par l'article 8 de la partie générale.
 La détermination précise du nombre de points à l'intérieur des fourchettes indiquées incombe aux offices,
 qui se référeront à des critères objectifs. Les émoluments qui, constituant des cas isolés, ne figurent pas
@@ -8337,7 +8309,6 @@ tiers dans les limites des
 distances minimales légales d’une
 installation existante ou en voie
 de réalisation
-
 Les frais découlant de l’activité
 exercée par l’Inspection fédérale
 des pipelines ou d’autres services
@@ -8348,6 +8319,7 @@ construction et de l’exploitation
 sont facturés directement au
 requérant par l’autorité
 compétente.
+
 2.
 
 Emoluments de l'Office de
@@ -8424,9 +8396,6 @@ d
 Couche d'informations
 altimétrie
 
-selon tarif de l'Office fédéral de
-topographie (swisstopo)
-
 8
 2
 0,5
@@ -8439,9 +8408,9 @@ topographie (swisstopo)
 4
 1
 
+selon tarif de l'Office fédéral de
+topographie (swisstopo)
 2.1.2
-
-2.1.3
 
 Pour la remise de données
 graphiques, par plan et selon le
@@ -8458,15 +8427,16 @@ c
 
 A1 (594x841 mm)
 
-d
-
-plan du registre foncier
-(600x870 mm)
-
 gratuit
 50
 100
-100
+
+d
+
+2.1.3
+
+plan du registre foncier
+(600x870 mm)
 
 La remise des données peut être
 conclue par abonnement pour une
@@ -8532,6 +8502,21 @@ niveau de tolérance 3
 
 niveaux de tolérance 4 et 5
 
+d
+
+Couche d'informations
+altimétrie
+
+selon tarif de l'Office fédéral de
+topographie (swisstopo)
+2.1.4
+
+100
+
+N'ont à payer que les frais de
+traitement exigés par le service
+qui remet les données:
+
 1,2
 0,4
 0,1
@@ -8544,18 +8529,6 @@ niveaux de tolérance 4 et 5
 0,8
 0,2
 
-d
-
-Couche d'informations
-altimétrie
-
-selon tarif de l'Office fédéral de
-topographie (swisstopo)
-2.1.4
-
-N'ont à payer que les frais de
-traitement exigés par le service
-qui remet les données:
 a
 
 la Confédération et le
@@ -8630,12 +8603,12 @@ a
 premier fichier de données,
 par commande
 
+135
+
 b
 
 tout fichier supplémentaire
 de la même commande
-
-135
 
 60
 
@@ -8710,6 +8683,8 @@ c
 
 Communes
 
+5000
+
 La base de calcul est le nombre
 de membres (P) de la commune
 au 31 décembre de l’année
@@ -8719,8 +8694,6 @@ membres (P) se fonde sur le
 dernier recensement de la
 population.
 d
-
-35* √ Ρ
 
 Géomètres conservateurs
 et géomètres
@@ -8741,7 +8714,7 @@ situation au 31 décembre de
 l’année précédente.
 e
 
-5000
+35* √ Ρ
 
 Notaires
 
@@ -8795,15 +8768,16 @@ Frais de préparation par heure
 
 2.9
 
+Marchés publics
+
+90
+
 2.10
 
 2.11
 
 3.
 
-90
-
-Marchés publics
 a
 
 émolument de base
@@ -8891,9 +8865,7 @@ loi sur l’utilisation des eaux (LUE)
 Approbation du tracé des
 conduites au sens de la LAEE
 
-100 à 500
-
-gratuit
+3.3.2
 
 a
 
@@ -8909,14 +8881,15 @@ b
 traitement d’oppositions
 téméraires
 
+Approbation de zones de
+protection au sens de la LAEE
+
+100 à 500
+
+gratuit
 400 à 4000
 
 200 à 2000
-
-3.3.2
-
-Approbation de zones de
-protection au sens de la LAEE
 
 gratuit
 
@@ -9003,6 +8976,11 @@ b
 
 avec utilisation du treuil
 
+c
+
+avec utilisation du treuil et
+des stabilisateurs
+
 120
 
 100 à 2000
@@ -9010,20 +8988,11 @@ gratuit
 
 250
 310
-
-c
-
-avec utilisation du treuil et
-des stabilisateurs
-
 340
 
 Les utilisations de longue durée
 peuvent être facturées sur une
 base forfaitaire.
-
-3.4.2
-
 Selon les moyens engagés, un
 émolument forfaitaire de mise à
 disposition peut également être
@@ -9035,6 +9004,8 @@ Utilisation de matériel
 supplémentaire
 
 selon les frais effectifs
+
+3.4.2
 
 Utilisation du bateau faucardeur
 sur le lac de Wohlen, par heure
@@ -9117,7 +9088,6 @@ gestion des déchets
 
 Emoluments valables pour
 plusieurs sections
-
 a
 
 Autorisations en matière de
@@ -9209,10 +9179,6 @@ Autorisations d'accepter
 des déchets spéciaux au
 sens de l'ODS
 
-200 à 3000
-
-4.6
-
 c
 
 Autorisations au sens de
@@ -9226,6 +9192,14 @@ des décharges bioactives
 et des décharges pour
 résidus stabilisés
 
+200 à 3000
+
+200 à 1500
+
+1000 à 3000
+
+4.6
+
 e
 
 Autorisations d'exploiter
@@ -9236,10 +9210,6 @@ f
 
 Autorisations de postes de
 collecte communaux
-
-200 à 1500
-
-1000 à 3000
 
 100 à 750
 
@@ -9575,7 +9545,6 @@ traitement de demandes de
 dérogation et d'accès
 riverains, vérification de
 niveaux sonores, etc.
-
 120
 –
 
@@ -9751,19 +9720,17 @@ l'ordonnance sur les routes
 nationales: transformations
 à proximité des routes
 nationales
-
 120
 –
 
 Emolument forfaitaire
 de base
 
+100 à 800
 –
 
 Emolument de
 traitement
-
-100 à 800
 
 h
 
@@ -9826,18 +9793,20 @@ route
 Emolument forfaitaire
 de base
 
-100 à 800
 –
-
-•
 
 Emolument de
 traitement
+
+100 à 800
+
+•
 
 en vertu des articles 59 et
 66 LCER [RSB 732.11]:
 approbation d'autorisations
 et de dérogations
+
 120
 –
 
@@ -9882,8 +9851,6 @@ sens de l'article 53 LCER
 
 par m2de terrain occupé
 
-5 à 50
-
 k
 
 Emolument de prélèvement
@@ -9916,6 +9883,7 @@ base
 
 Emolument de traitement
 
+5 à 50
 5 à 15
 
 120
@@ -10113,6 +10081,7 @@ de plus de 700 000 francs à 800 430
 000 francs
 de plus de 800 000 francs à 900 490
 000 francs
+
 de plus de 900 000 francs à 1
 000 000 francs
 
@@ -10172,14 +10141,14 @@ une telle mesure
 
 100 à 1000
 
-30
-
 4.5
 
 Désignation du représentant ou
 de la représentante d'une
 communauté héréditaire (art.
 602, 3e al. CCS), par personne
+
+70
 
 4.6
 
@@ -10202,7 +10171,7 @@ pour une fortune brute
 de plus de 25 000 francs à 200
 000 francs
 
-70
+30
 
 50
 
@@ -10210,9 +10179,6 @@ de plus de 25 000 francs à 200
 
 de plus de 200 000 francs à 500 150
 000 francs
-
-4.9
-
 de plus de 500 000 francs à 1
 000 000 francs
 
@@ -10226,6 +10192,8 @@ de plus de 1 000 000 francs à 2
 de plus de 2 000 000 francs
 
 500
+
+4.9
 
 Travaux préparatoires en vue
 d'un inventaire successoral
@@ -10325,6 +10293,10 @@ construire générale: 0,7
 pour mille des frais de
 construction
 
+100 à 20 000
+
+700 à 14 000
+
 –
 
 Demande de permis de
@@ -10333,10 +10305,6 @@ d’exécution), consécutive
 à l’octroi d’un permis
 général: 0,5 pour mille des
 frais de construction
-
-100 à 20 000
-
-700 à 14 000
 
 500 à 10 000
 
@@ -10490,7 +10458,6 @@ de plus de 300 000 francs à 400 245
 000 francs
 de plus de 400 000 francs à 500 270
 000 francs
-
 de plus de 500 000 francs à 600 325
 000 francs
 de plus de 600 000 francs à 700 380
@@ -10501,9 +10468,6 @@ de plus de 800 000 francs à 900 485
 000 francs
 de plus de 900 000 francs à 1
 000 000 francs
-
-540
-
 Un équivalent de 150 points est
 en outre dû par tranche
 supplémentaire d'un million de
@@ -10515,6 +10479,8 @@ francs.
 10.
 
 Divers
+
+540
 
 10.1
 
@@ -10572,7 +10538,6 @@ ROB 95–63 (art. 16); O sur la pêche; en vigueur dès le 1. 1. 1996
 ROB 95–86; en vigueur dès le 1. 1. 1996
 II.
 La présente modification entre en vigueur le 1erjanvier 1996. Les nouveaux montants (chiffre 2.4)
-
 s'appliquent à partir de l'année fiscale 1995 à tous les plans de répartition qui n'ont pas encore été notifiés
 à cette date.
 25.10.1995 O
@@ -10592,6 +10557,7 @@ ROB 96–41; en vigueur dès le 1. 8. 1996
 26.6.1996 O
 ROB 96–49 (art. 27); O sur les procédures de consultation et de corapport; en vigueur dès le 1. 8. 1996
 9.10.1996 O
+
 ROB 96–85 (II.); O concernant les examens d'admission à l'Université de Berne; en vigueur dès le 1. 1.
 1997
 23.10.1996 O
@@ -10625,7 +10591,6 @@ ROB 98–45; en vigueur dès le 1. 10. 1998
 Dispositions transitoires
 Les émoluments annuels au sens du chiffre 2.1, lettre c de l'annexe VIII de l'ordonnance du 22 février
 1995 fixant les émoluments de l'administration cantonale s'appliquent également aux contrats de remise
-
 de données par abonnement conclus avant l'entrée en vigueur de la présente modification.
 14.10.1998 O
 ROB 98–74 (art.15); O cantonale sur les installations de transport par conduites; en vigueur dès le 28. 12.
@@ -10645,6 +10610,7 @@ ROB 99–51; en vigueur dès le 1. 8. 1999
 19.5.1999 O
 ROB 99–53; en vigueur dès le 1. 8. 1999
 20.10.1999 O
+
 ROB 99–90; en vigueur dès le 1. 1. 2000
 27.10.1999 O
 ROB 99–92; en vigueur dès le 1. 1. 2000
@@ -10676,7 +10642,6 @@ Dispositions transitoires
 1. La réglementation en vigueur jusqu'au 31 décembre 2001 reste applicable aux participants au
 semestre d'hiver 2001/2002 qui suivent le perfectionnement modulaire en agriculture et
 économie domestique.
-
 2. Les écoles spécialisées 1 et 2 du cld sont gratuites pour les participants au semestre d'hiver
 2001/2002.
 Entrée en vigueur
@@ -10698,6 +10663,7 @@ ressortissants suisses (Ordonnance cantonale sur les documents d'identité, OCDI
 10. 2002
 23.10.2002 O
 ROB 02–86; en vigueur dès le 1. 1. 2003
+
 27.11.2002 O
 ROB 03–4; en vigueur dès le 1. 1. 2003
 27.11.2002 O
@@ -10730,7 +10696,6 @@ vigueur dès le 1. 1. 2004
 22.10.2003 O
 ROB 03–96; en vigueur dès le 1. 1. 2004
 3.12.2003 O
-
 ROB 04–33 (art. 197); O sur le pilotage des finances et des prestations (OFP); en vigueur dès le 1. 1.
 2005
 17.3.2004 O
@@ -10752,6 +10717,7 @@ ROB 04–84 (art. 71); O cantonale sur la circulation routière (OCCR); en vigue
 20.10.2004 O
 ROB 04–86; O sur la mise en œuvre des mesures ESPP dans le domaine de compétence de la Direction
 des travaux publics, des transports et de l'énergie; en vigueur dès le 1. 1. 2005
+
 26.1.2005 O
 ROB 05–11 (II); O sur l'organisation et les tâches de la Direction des travaux publics, des transports et de
 l'énergie (O d'organisation TTE, OO TTE); en vigueur dès le 1. 4. 2005
@@ -10784,7 +10750,6 @@ ROB 06–36 (art. 20); O sur la procédure de naturalisation et d'admission au d
 naturalisation, ONat); en vigueur dès le 1. 6. 2006
 17.5.2006 O
 ROB 06–63 (II.); O sur les procédures de consultation et de corapport (OPC); en vigueur dès le 1. 8. 2006
-
 17.5.2006 O
 ROB 06–66 (II.); O cantonale sur la circulation routière (OCCR); en vigueur dès le 1. 1. 2007
 16.8.2006 O
@@ -10796,3 +10761,5 @@ ROB 06–115 (art. 13); O sur les installations de tir sportif; en vigueur dès 
 25.10.2006 O
 ROB 06–117 (II); O sur la production et la commercialisation dans l'agriculture (OPCA); en vigueur dès le
 1. 1. 2007
+22.11.2006 O
+ROB 07–13; en vigueur dès le 1. 2. 2007
