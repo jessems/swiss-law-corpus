@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/686"
 title: "Ordinanza del DDPS del 28 novembre 2003 sull'organizzazione dell'esercito (OOE-DDPS)"
 short: "OOE-DDPS"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/686/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-686-20060101-it-pdf-a.pdf"
+version: "2007-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/686/20070201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-686-20070201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’organizzazione dell’esercito
 513.111
 
 (OOE-DDPS)
-del 28 novembre 2003 (Stato 13 dicembre 2005)
+del 28 novembre 2003 (Stato 16 gennaio 2007)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e
 dello sport,
@@ -123,7 +123,7 @@ Appendici 1–25
 5
 
 Le appendici, e le loro modifiche, non sono pubblicate nella RU
-(vedi anche RU 2004 5385, 2005 5445).
+(vedi anche RU 2004 5385, 2005 5445, 2007 81).
 
 3
 
