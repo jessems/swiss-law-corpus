@@ -4,8 +4,8 @@ sr: "741.56"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/472"
 title: "Ordinanza del 3 settembre 2003 concernente il registro automatizzato dei veicoli e dei detentori (Ordinanza sul registro MOFIS)"
 lang: "it"
-version: "2003-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/472/20031001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-472-20031001-it-pdf-a.pdf"
+version: "2007-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/472/20070201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-472-20070201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ dei veicoli e dei detentori
 741.56
 
 (Ordinanza sul registro MOFIS)
-del 3 settembre 2003 (Stato 23 settembre 2003)
+del 3 settembre 2003 (Stato 16 gennaio 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 104a capoversi 6 e 7 e 106 capoverso 1 della legge del
@@ -24,7 +24,6 @@ visti gli articoli 104a capoversi 6 e 7 e 106 capoverso 1 della legge del
 visti gli articoli 7 capoverso 2, 16 capoverso 2 e 36 capoverso 1 della legge federale
 del 19 giugno 19922 sulla protezione dei dati (LPD),
 ordina:
-
 Art. 1
 
 Oggetto
@@ -140,6 +139,7 @@ e l’approvvigionamento economico del Paese,
 6. la ricerca.
 
 2 L’Ufficio federale stabilisce, d’intesa con il DDPS, l’Amministrazione federale
+
 delle dogane (AFD) e le autorità dei Cantoni e del Principato del Liechtenstein
 4
 5
@@ -175,11 +175,12 @@ veicoli e targhe di controllo segnalate per la ricerca mediante il sistema infor
 
 sull’imposizione secondo la LIAut8. Essa può anche affidare tale compito alle autorità competenti per il rilascio e la revoca delle licenze di circolazione.
 4 L’autorità competente in seno al DDPS immette i dati necessari per l’occupazione
+
 e il noleggio dei veicoli destinati all’esercito, alla protezione civile e all’approvvigionamento economico del Paese.
 5 Le autorità della Confederazione, dei Cantoni e del Principato del Liechtenstein
-
 competenti per il rilascio e la revoca delle licenze di circolazione immettono i dati
 necessari riguardanti:
+
 a.
 
 la prima immatricolazione del veicolo;
@@ -209,10 +210,9 @@ ogni messa fuori circolazione definitiva del veicolo.
 6 Le autorità dei Cantoni e del Principato del Liechtenstein competenti per il rilascio
 
 e la revoca delle licenze di circolazione immettono i dati necessari per la riscossione
-della tassa conformemente alla LTTP 10.
+della tassa conformemente alla LTTP10.
 7 L’Ufficio federale registra le comunicazioni della prefettura di Singen relative ai
-veicoli del territorio doganale D-Büsingen, che gli sono trasmesse dall’AFD
-mediante il rapporto di perizia di cui all’articolo 75 capoverso 1 dell’ordinanza del
+veicoli del territorio doganale D-Büsingen, che gli sono trasmesse dall’AFD mediante il rapporto di perizia di cui all’articolo 75 capoverso 1 dell’ordinanza del
 27 ottobre 197611 sull’ammissione alla circolazione (OAC).
 7
 8
@@ -238,6 +238,7 @@ Trasmissione di dati da parte degli importatori e dei fabbricanti
 di veicoli
 
 1 Gli importatori e i fabbricanti di veicoli che importano o fabbricano in serie in
+
 Svizzera devono notificare i dati relativi al veicolo contenuti nel rapporto di perizia
 di cui all’articolo 75 capoverso 1 OAC12. È fatto salvo l’articolo 74 capoverso 1
 lettera a OAC.
@@ -266,23 +267,28 @@ doganali incaricati di compiti di polizia stradale, possono immettere dati del M
 in altri sistemi di dati propri, se ne garantiscono la protezione e la sicurezza e li
 utilizzano esclusivamente per l’allestimento di rapporti nell’ambito di una ricerca o
 di un perseguimento penale.
-Art. 8
+Art. 7bis15
 
-Rettifica dei dati
+Scambio di dati con gli assicuratori
 
-1 Qualora constati registrazioni errate, l’autorità preposta all’immissione dei dati
+1 L’assicuratore comunica alle autorità d’immatricolazione per il tramite di MOFIS:
 
-rettifica direttamente i dati corrispondenti.
-2 L’Ufficio federale controlla i dati e le mutazioni registrati quanto alla loro
-completezza e plausibilità.
-3 In caso di registrazioni incomplete o errate, l’Ufficio federale predispone la loro
-rettifica, il loro completamento o la loro cancellazione per il tramite del servizio che
-ha immesso i dati nel sistema oppure, d’intesa con tale servizio, esegue esso stesso i
-necessari adeguamenti.
-4 In caso di registrazioni incomplete o errate, che riguardano la tenuta dei controlli
-sullo sdoganamento e sull’imposizione conformemente alla LIAut15 o la riscossione
-della tassa conformemente alla LTTP16, l’AFD predispone la rettifica, il completamento o la cancellazione per il tramite del servizio che ha immesso i dati nel sistema
-oppure, d’intesa con tale servizio, esegue esso stesso i necessari adeguamenti.
+a.
+
+i dati di cui all’allegato 1 dell’ordinanza del 20 novembre 195916 sull’assicurazione dei veicoli;
+
+b.
+
+la sospensione o la cessazione dell’assicurazione.
+
+2 Le
+
+autorità d’immatricolazione comunicano all’assicuratore, per il tramite di
+MOFIS, la messa in circolazione o la messa fuori circolazione del veicolo assicurato.
+
+3 L’assicuratore può riprendere i dati di MOFIS nel proprio sistema di dati se ne
+
+garantisce la protezione e la sicurezza e li utilizza unicamente per suoi scopi assicurativi.
 
 12
 13
@@ -295,13 +301,35 @@ oppure, d’intesa con tale servizio, esegue esso stesso i necessari adeguamenti
 RS 741.51
 RS 641.51
 RS 641.81
-RS 641.51
-RS 641.81
+Introdotto dal n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 109).
+RS 741.31
 
 741.56
 
 Registro MOFIS
 
+Art. 8
+
+Rettifica dei dati
+
+1 Qualora constati registrazioni errate, l’autorità preposta all’immissione dei dati
+
+rettifica direttamente i dati corrispondenti.
+2 L’Ufficio
+
+federale controlla i dati e le mutazioni registrati quanto alla loro
+completezza e plausibilità.
+
+3 In caso di registrazioni incomplete o errate, l’Ufficio federale predispone la loro
+
+rettifica, il loro completamento o la loro cancellazione per il tramite del servizio che
+ha immesso i dati nel sistema oppure, d’intesa con tale servizio, esegue esso stesso i
+necessari adeguamenti.
+4 In caso di registrazioni incomplete o errate, che riguardano la tenuta dei controlli
+
+sullo sdoganamento e sull’imposizione conformemente alla LIAut17 o la riscossione
+della tassa conformemente alla LTTP18, l’AFD predispone la rettifica, il completamento o la cancellazione per il tramite del servizio che ha immesso i dati nel sistema
+oppure, d’intesa con tale servizio, esegue esso stesso i necessari adeguamenti.
 Art. 9
 
 Conservazione dei dati
@@ -327,14 +355,26 @@ qualificarsi.
 rapidamente possibile, ma al più tardi entro 30 giorni dal ricevimento della richiesta
 d’informazioni.
 4 I detentori possono esigere che i dati inesatti che li riguardano o che riguardano il
-
 veicolo siano rettificati, completati o eliminati dal MOFIS. Essi devono inoltrare tale
 richiesta per scritto all’autorità competente.
-5 Le richieste d’informazioni e di rettifica di privati domiciliati all’estero sono
+5 Le
+
+richieste d’informazioni e di rettifica di privati domiciliati all’estero sono
 trasmesse dall’Ufficio federale all’autorità che ha eseguito l’ultima mutazione nel
 MOFIS.
 
+17
+18
+
+RS 641.51
+RS 641.81
+
+5
+
+741.56
 Art. 11
+
+Circolazione stradale
 
 Cambiamento di luogo di stanza
 
@@ -347,25 +387,13 @@ Sicurezza dei dati e registrazione degli utenti
 
 1 Al fine di garantire la sicurezza dei dati, le autorità aventi diritto d’accesso devono
 
-osservare l’ordinanza del 14 giugno 199317 sulla protezione dei dati (OLPD) e il
-capitolo sulla sicurezza informatica nell’ordinanza del 23 febbraio 200018
+osservare l’ordinanza del 14 giugno 199319 sulla protezione dei dati (OLPD) e il
+capitolo sulla sicurezza informatica nell’ordinanza del 23 febbraio 200020
 sull’informatica nell’Amministrazione federale.
 2 Nell’ambito del trattamento dei dati, il sistema registra automaticamente gli utenti
+
 che hanno aggiornato lo stato dei dati, come pure il momento dell’aggiornamento.
-
-17
-18
-
-RS 235.11
-RS 172.010.58
-
-5
-
-741.56
-
 Art. 13
-
-Circolazione stradale
 
 Controllo interno dei dati
 
@@ -380,9 +408,9 @@ Responsabilità e sorveglianza
 
 servizio che immette i dati nel sistema.
 2 L’Ufficio federale dell’informatica e della telecomunicazione è responsabile della
+
 manutenzione tecnica e dell’osservanza dei requisiti di sicurezza, nonché della
 gestione delle autorizzazioni d’accesso degli utenti.
-
 Art. 15
 
 Comunicazione di dati ad autorità estere
@@ -394,14 +422,33 @@ Art. 16
 Comunicazione di dati a fini statistici o di ricerca
 
 La comunicazione di dati registrati nel MOFIS a fini statistici o di ricerca è retta
-dalle disposizioni della LPD e dall’OLPD19, nonché dalla legge del 9 ottobre 199220
-sulla statistica federale e dall’ordinanza del 30 giugno 199321 sull’esecuzione di
+dalle disposizioni della LPD e dall’OLPD21, nonché dalla legge del 9 ottobre 199222
+sulla statistica federale e dall’ordinanza del 30 giugno 199323 sull’esecuzione di
 rilevazioni statistiche federali.
+19
+20
+21
+22
+23
+
+6
+
+RS 235.11
+[RU 2000 1227. RU 2003 3687 all. I 1]. Vedi ora l’O del 26 sett. 2003 sull’informatica
+nell’Amministrazione federale (RS 172.010.58).
+RS 235.11
+RS 431.01
+RS 431.012.1
+
+741.56
+
+Registro MOFIS
+
 Art. 17
 
 Comunicazione di dati a privati
 
-Fatto salvo l’articolo 126 capoversi 1 e 2 OAC22, i dati registrati nel MOFIS possono essere comunicati a persone diverse dal detentore solo se:
+Fatto salvo l’articolo 126 capoversi 1 e 2 OAC24, i dati registrati nel MOFIS possono essere comunicati a persone diverse dal detentore solo se:
 a.
 
 è fatto valere un interesse sufficiente nell’ambito di un procedimento; e
@@ -424,23 +471,6 @@ Disposizioni transitorie
 tenstein e i servizi della Confederazione competenti per il rilascio delle licenze di
 circolazione federali, l’Ufficio federale stabilisce il momento in cui i loro sistemi
 saranno collegati online al MOFIS.
-
-19
-20
-21
-22
-
-6
-
-RS 235.11
-RS 431.01
-RS 431.012.1
-RS 741.51
-
-Registro MOFIS
-
-741.56
-
 2 Le autorità di cui al capoverso 1, i cui sistemi non sono ancora collegati online al
 
 MOFIS, riprendono nel frattempo i dati necessari all’adempimento dei loro compiti
@@ -448,7 +478,7 @@ dal rapporto di perizia presentato dal detentore. Esse notificano almeno settima
 a.
 
 le prime immatricolazioni mediante il rapporto di perizia secondo l’articolo
-75 capoverso 1 OAC23 e una copia dell’attestato d’assicurazione;
+75 capoverso 1 OAC25 e una copia dell’attestato d’assicurazione;
 
 b.
 
@@ -456,10 +486,9 @@ ogni cambiamento di detentore mediante una copia dell’attestato d’assicurazi
 
 c.
 
-ogni cambiamento di assicuratore di responsabilità civile (con codice) o
-della targa di controllo con indicazione della data (valevole fino al ritiro
-dalla circolazione – valevole a partire dalla messa in circolazione) mediante
-una copia dell’attestato d’assicurazione;
+ogni cambiamento di assicuratore di responsabilità civile (con codice) o della targa di controllo con indicazione della data (valevole fino al ritiro dalla
+circolazione – valevole a partire dalla messa in circolazione) mediante una
+copia dell’attestato d’assicurazione;
 
 d.
 
@@ -470,7 +499,7 @@ veicolo mediante una copia del nuovo attestato d’assicurazione;
 e.
 
 ogni modifica tecnica del veicolo, che il detentore deve notificare all’autorità
-secondo l’articolo 34 capoverso 2 OETV24, mediante il rapporto di perizia
+secondo l’articolo 34 capoverso 2 OETV26, mediante il rapporto di perizia
 secondo l’articolo 75 capoverso 3 OAC.
 
 3 Nel caso di rimorchi, le prime ammissioni alla circolazione e le modifiche tecniche
@@ -478,39 +507,44 @@ secondo l’articolo 75 capoverso 3 OAC.
 devono essere comunicate alle autorità di cui al capoverso 1, i cui sistemi non sono
 ancora collegati online al MOFIS, mediante il rapporto di perizia secondo l’articolo 75 capoverso 1 o 3 OAC, le mutazioni o i ritiri dalla circolazione mediante una
 copia della licenza di circolazione.
-4 Le
 
-comunicazioni di cui ai capoversi 2 e 3 possono essere trasmesse anche
-mediante una procedura elettronica di notifica stabilita dall’Ufficio federale.
-5 Le autorità dei Cantoni e del Principato del Liechtenstein competenti per il rilascio
-e la revoca delle licenze di circolazione, i cui sistemi non sono ancora collegati
-online al MOFIS, comunicano nel frattempo all’AFD giornalmente i dati necessari
-per la tenuta dei controlli sullo sdoganamento e sull’imposizione secondo la LIAut25
-e la riscossione della tassa secondo la LTTP26.
-6
-La Direzione dell’informatica del DDPS è responsabile sino al 31 dicembre 2004
-dell’esercizio della precedente banca dati MOFIS.
-
-23
 24
 25
 26
 
 RS 741.51
+RS 741.51
 RS 741.41
-RS 641.51
-RS 641.81
 
 7
 
 741.56
 
-Art. 20
-
 Circolazione stradale
+
+4 Le comunicazioni di cui ai capoversi 2 e 3 possono essere trasmesse anche median-
+
+te una procedura elettronica di notifica stabilita dall’Ufficio federale.
+5 Le autorità dei Cantoni e del Principato del Liechtenstein competenti per il rilascio
+
+e la revoca delle licenze di circolazione, i cui sistemi non sono ancora collegati
+online al MOFIS, comunicano nel frattempo all’AFD giornalmente i dati necessari
+per la tenuta dei controlli sullo sdoganamento e sull’imposizione secondo la LIAut27
+e la riscossione della tassa secondo la LTTP28.
+6
+
+La Direzione dell’informatica del DDPS è responsabile sino al 31 dicembre 2004
+dell’esercizio della precedente banca dati MOFIS.
+Art. 20
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2003.
 
+27
+28
+
 8
+
+RS 641.51
+RS 641.81
