@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/127459/de"
+version: "2007-02-01"
+source: "https://www.lexfind.ch/tolv/127469/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -94,11 +94,11 @@ d
 
 e
 
-Schulheim Schloss Erlach,
+Schulheim Schloss Erlach (SHE), [Fassung vom 22. 11. 2006]
 
 f
 
-Schulheim Landorf Köniz-Schlössli Kehrsatz,
+Schulheim Landorf Köniz – Schlössli Kehrsatz (SHLS), [Fassung vom 22. 11. 2006]
 
 g
 
@@ -108,59 +108,55 @@ Art. 4
 Kommissionen
 1 Der Gesundheits- und Fürsorgedirektion sind folgende, durch besondere Gesetzgebung eingesetzte ständige
 
-Kommissionen zugeordnet:
+Kommissionen zugeordnet: [Absatz 1 Fassung vom 22. 11. 2006]
 a
 
 Aufsichtskommission psychiatrischer Kliniken,
 
 b
 
-Fachkommission Augenoptik, [Fassung vom 24. 10. 2001]
+Fachkommission Augenoptik,
 
 c
 
-Fachkommission Psychotherapie, [Fassung vom 24. 10. 2001]
+Fachkommission Psychotherapie,
 
 d
 
-Heimkommissionen der kantonalen Schulheime und der Kantonalen Sprachheilschule Münchenbuchsee,
+Fachkommission natürliche Heilmethoden,
 
 e
 
-Kantonale Ethikkommission,
+Heimkommissionen der kantonalen Schulheime und der Kantonalen Sprachheilschule Münchenbuchsee,
 
 f
 
-... [Aufgehoben am 30. 11. 2005]
+Kantonale Ethikkommission,
 
 g
 
-Fachkommission Pflegewesen, [Fassung vom 24. 10. 2001]
+Kantonale Kommission für den schulärztlichen Dienst,
 
 h
 
-Kantonale Kommission für den schulärztlichen Dienst,
+Kantonale Kommission zur Bekämpfung des Suchtmittelmissbrauchs,
 
 i
 
-Kantonale Kommission zur Bekämpfung des Suchtmittelmissbrauchs,
+Kommission Psychiatrie,
 
 k
 
-Kommission für Präventivmedizin,
+Kommission Rettungswesen,
 
 l
 
-Sanitätskollegium,
+Konsultationskommission SHG,
 
-m ... [Aufgehoben am 26. 10. 2005]
+m Sanitätskollegium,
 n
 
-Fachkommission natürliche Heilmethoden [Eingefügt am 24. 10. 2001]
-
-o
-
-Konsultationskommission SHG. [Eingefügt am 3. 8. 2005]
+Spitalversorgungskommission.
 
 2 Der Regierungsrat und die Gesundheits- und Fürsorgedirektion können weitere nicht ständige beratende
 
@@ -198,14 +194,14 @@ e
 
 weitere, die Organisation der Direktion betreffende Fragen.
 
-3 Die Direktorin oder der Direktor genehmigt die Organisationsreglemente des Generalsekretariats und der Ämter sowie
+3 Sie oder er genehmigt die Organisationsreglemente des Generalsekretariats und der Ämter sowie die
 
-die Stellenbeschreibungen der Generalsekretärin, des Generalsekretärs, der stellvertretenden Generalsekretärin, des
-stellvertretenden Generalsekretärs, der Amtsvorsteherinnen und Amtsvorsteher und der Leitungen der gleichgestellten
-Organisationseinheiten.
+Stellenbeschreibungen der Generalsekretärin oder des Generalsekretärs, der stellvertretenden Generalsekretärinnen
+und Generalsekretäre, der Amtsvorsteherinnen und Amtsvorsteher und der Leitungen der gleichgestellten
+Organisationseinheiten. [Fassung vom 22. 11. 2006]
 Art. 6
-
 Generalsekretärin oder Generalsekretär,
+
 Vorsteherinnen und Vorsteher
 1 Die Generalsekretärin oder der Generalsekretär und die Vorsteherinnen und Vorsteher der Ämter sorgen für die
 
@@ -234,8 +230,8 @@ oder dem Direktor unterbreiten,
 
 c
 
-sorgt zusammen mit den zuständigen Ämtern für die Bearbeitung aller Fragen, die für die Gesundheits- und
-Fürsorgepolitik von grundsätzlicher Bedeutung sind,
+sorgt zusammen mit den Ämtern für die Bearbeitung aller Fragen, die für die Gesundheits- und Sozialpolitik
+von grundsätzlicher Bedeutung sind, [Fassung vom 22. 11. 2006]
 
 d
 
@@ -269,9 +265,9 @@ betreut unter Beizug der Ämter das Mitberichtsverfahren,
 k
 
 koordiniert gemeinsam mit den anderen beteiligten Direktionen die Tätigkeit in allen Bereichen des
-Gesundheits- und Fürsorgewesens, sorgt für die Vertretung des Kantons in den interkantonalen
-Koordinationsorganen des Gesundheits- und Fürsorgewesens und sichert die Verbindung zu den Behörden
-des Bundes.
+Gesundheits- und Sozialwesens, sorgt für die Vertretung des Kantons in den interkantonalen
+Koordinationsorganen des Gesundheits- und Sozialwesens und sichert die Verbindung zu den Behörden des
+Bundes. [Fassung vom 22. 11. 2006]
 
 Art. 8
 2. Querschnitts- und Dienstleistungsaufgaben
@@ -313,16 +309,62 @@ Beschaffungswesen, Hausverwaltung und -unterhalt,
 
 i
 
-nimmt Erfolgskontrollen von Staatsbeiträgen vor.
+sorgt für die Erhebung der obligatorischen Bundesstatistiken der stationären Betriebe des
+Gesundheitswesens, betreut den Gesundheits- und Sozialbericht und berät die Ämter in Fragen der
+Datenerhebung sowie der Evaluationsmethodik. [Fassung vom 22. 11. 2006]
+
+Art. 8a [Eingefügt am 22. 11. 2006]
+3. Aufgaben im Bereich Psychiatrie
+1 Das Generalsekretariat betreut den Fachbereich Psychiatrie der Direktion (Dienststelle Psychiatrie).
+2 Es ist im Rahmen des Vollzugs der Spitalversorgungsgesetzgebung im Fachbereich Psychiatrie insbesondere
+
+zuständig für
+a
+
+die Erarbeitung und Umsetzung der Versorgungsplanung,
+
+b
+
+die Vorbereitung der Leistungsverträge mit den Leistungserbringern,
+
+c
+
+die Prüfung und Begleitung von Investitionsprojekten,
+
+d
+
+die Festsetzung der Abgeltungen für die erbrachten Leistungen und für die Investitionen in den jeweiligen
+Endabrechnungen,
+
+e
+
+die Kontrolle der Verwendung der erbrachten Abgeltungen auf Gesetzmässigkeit und Wirtschaftlichkeit hin,
+
+f
+
+die Aufsicht über die Leistungserbringer,
+
+g
+
+den Vollzug des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG),
+
+h
+
+die Erteilung und den Entzug von Bewilligungen,
+
+i
+
+die Beratung von Leistungserbringern in Fachfragen sowie Fragen des Finanz-, Rechnungs- und
+Personalwesens.
 
 Art. 9
-3. Weitere Aufgaben
+4. Weitere Aufgaben
 Das Generalsekretariat
 a
 
-betreut den Fachbereich Psychiatrie der Direktion und koordiniert die dem Kanton gemäss dem VI. Abschnitt
-des Gesetzes vom 22. November 1989 über die fürsorgerische Freiheitsentziehung und andere Massnahmen
-der persönlichen Fürsorge [BSG 213.316]) übertragenen Aufgaben (Dienststelle Psychiatrie),
+koordiniert die dem Kanton gemäss Artikel 52 des Gesetzes vom 22. November 1989 über die fürsorgerische
+Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge (FFEG [BSG 213.316]) übertragenen
+Aufgaben, [Fassung vom 22. 11. 2006]
 
 b
 
@@ -390,7 +432,8 @@ Behinderung.
 
 a
 
-die Erarbeitung und Umsetzung versorgungspolitischer Strategien und für die Planung in seinem Bereich,
+die Erarbeitung und Umsetzung versorgungspolitischer Strategien und für die Planung in seinem Bereich mit
+Einschluss der erforderlichen Aus- und Weiterbildungsplätze, [Fassung vom 22. 11. 2006]
 
 b
 
@@ -424,9 +467,8 @@ die Aufsicht über die Institutionen im Alters- und Behindertenbereich und die B
 
 h
 
-den Vollzug des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG) [SR 832.10] in
-seinem Bereich, soweit nicht die Dienststelle Tarife im Sozialwesen des Generalsekretariats zuständig ist,
-[Fassung vom 24. 10. 2001]
+den Vollzug des Bundesgesetzes über die Krankenversicherung in seinem Bereich, soweit nicht die
+Dienststelle Tarife im Sozialwesen des Generalsekretariats zuständig ist, [Fassung vom 22. 11. 2006]
 
 i
 
@@ -530,65 +572,59 @@ Spitalamt (SPA)
 1 Das Spitalamt vollzieht die dem Kanton obliegenden Aufgaben im Bereich der Spital- und Gesundheitsgesetzgebung,
 
 soweit nicht andere Ämter zuständig sind.
-2 Es ist insbesondere zuständig für
+2 Es ist im Rahmen des Vollzugs der Spitalversorgungsgesetzgebung im Bereich somatischer Leistungen insbesondere
 
+zuständig für [Absatz 2 Fassung vom 22. 11. 2006]
 a
 
-die Erarbeitung und Umsetzung versorgungspolitischer Strategien und für die Planung im Spitalbereich sowie
-die dafür erforderlichen Aus- und Weiterbildungsplätze, [Fassung vom 26. 10. 2005]
+die Erarbeitung und Umsetzung der Versorgungsplanung mit Einschluss der Aus- und
+Weiterbildungsleistungen,
 
 b
 
-... [Aufgehoben am 26. 10. 2005]
+die Vorbereitung der Leistungsverträge mit den Leistungserbringern,
 
 c
 
-die Sicherung eines wirksamen und wirtschaftlichen Finanzierungssystems in seinem Bereich,
+die Prüfung und Begleitung von Investitionsprojekten,
 
 d
 
-die Erarbeitung der zur Steuerung und Planung notwendigen Datengrundlagen und die Führung eines
-Controllings,
+die Festsetzung der Abgeltungen für die erbrachten Leistungen und für die Investitionen in den jeweiligen
+Endabrechnungen,
 
 e
 
-die Prüfung und Begleitung von Bau- und Einrichtungsprojekten im Spitalbereich,
+die Kontrolle der Verwendung der erbrachten Abgeltungen auf Gesetzmässigkeit und Wirtschaftlichkeit hin,
 
 f
 
-die Festsetzung von Bau- und Betriebsbeiträgen an die subventionierten Institutionen in seinem Bereich und
-die Kontrolle deren Verwendung auf Gesetzmässigkeit und Wirtschaftlichkeit hin,
+die Vorbereitung der Tarifentscheide im Gesundheitsbereich (Fachstelle Tarife),
 
 g
 
-... [Aufgehoben am 26. 10. 2005]
+die Aufsicht über die Leistungserbringer,
 
 h
 
-die Tarife im Gesundheitsbereich (Fachstelle Tarife),
+den Vollzug des Bundesgesetzes über die Krankenversicherung,
 
 i
 
-die Aufsicht über die der Spitalversorgungs- und Gesundheitsgesetzgebung unterstehenden Institutionen mit
-Ausnahme der psychiatrischen Kliniken, [Fassung vom 26. 10. 2005]
+die Erteilung und den Entzug von Bewilligungen,
 
 k
 
-den Vollzug des Bundesgesetzes über die Krankenversicherung in seinem Bereich,
+die Vorbereitung und den Vollzug interkantonaler Abkommen über die Abgeltung gegenseitiger Leistungen,
 
 l
 
-Bewilligungen und Zulassungen in seinem Bereich,
-
-m die Vorbereitung und den Vollzug interkantonaler Abkommen über die Abgeltung gegenseitiger Leistungen im
-Bereich Spitäler und Schulen,
-n
-
-die Beratung von Spitälern in Fachfragen sowie in Fragen des Finanz-, Rechnungs- und Personalwesens.
-[Fassung vom 26. 10. 2005]
+die Beratung von Leistungserbringern in Fachfragen sowie Fragen des Finanz-, Rechnungs- und
+Personalwesens.
 
 Art. 14
 Kantonsapothekeramt (KAPA)
+
 1 Das Kantonsapothekeramt bearbeitet alle Geschäfte, die ihm die Gesetzgebung zuweist oder deren Natur seine
 
 Mitwirkung als Fachinstanz erfordert.
@@ -664,12 +700,11 @@ die Aufsicht über den schulärztlichen Dienst,
 
 g
 
-den koordinierten Sanitätsdienst sowie die sanitätsdienstlichen Belange der Katastrophenbewältigung und des
-Rettungswesens,
+den koordinierten Sanitätsdienst, [Fassung vom 22. 11. 2006]
 
 h
 
-den Vollzug des Bundesgesetzes über die Krankenversicherung [SR 832.10] (KVG) in seinem Bereich,
+den Vollzug des Bundesgesetzes über die Krankenversicherung (KVG [SR 832.10]) in seinem Bereich,
 insbesondere der Kostenübernahme gemäss Artikel 41 Absatz 3 KVG,
 
 i
@@ -679,24 +714,24 @@ die Entgegennahme von Meldungen gemäss Artikel 44 Absatz 2 KVG, [Fassung vom 24
 k
 
 die Erteilung von Bewilligungen gemäss Artikel 8 des Bundesgesetzes vom 18. Dezember 1998 über die
-medizinisch unterstützte Fortpflanzung (Fortpflanzungsmedizingesetz, FMedG) [SR 814.90]und die Erfüllung
+medizinisch unterstützte Fortpflanzung (Fortpflanzungsmedizingesetz, FMedG [SR 814.90]) und die Erfüllung
 der weiteren Aufgaben der kantonalen Bewilligungsbehörde nach diesem Gesetz, [Fassung vom 24. 10. 2001]
 
 l
 
 die Anerkennung der Fachausbildung von Logopädinnen und Logopäden gemäss Artikel 50 der Verordnung
-vom 27. Juni 1995 über die Krankenversicherung (KVV) [SR 832.102], [Fassung vom 24. 10. 2001]
+vom 27. Juni 1995 über die Krankenversicherung (KVV [SR 832.102]), [Fassung vom 24. 10. 2001]
 
-m weitere Bewilligungen und Zulassungen in seinem Bereich, [Fassung vom 24. 10. 2001]
+m die Erteilung und den Entzug von Bewilligungen, [Fassung vom 22. 11. 2006]
 n
 
-den Vollzug von Artikel 119 und 120 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (StBG)
-[SR 311.0] (Schwangerschaftsabbruch), [Fassung vom 23. 10. 2002]
+den Vollzug von Artikel 119 und 120 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (StBG
+[SR 311.0]) (Schwangerschaftsabbruch), [Fassung vom 23. 10. 2002]
 
 o
 
 die Entbindung von der Schweigepflicht gemäss Artikel 8 Absatz 2 und Artikel 27 Absatz 2 des
-Gesundheitsgesetzes vom 2. Dezember 1984 (GesG) [BSG 811.01], [Fassung vom 24. 10. 2001]
+Gesundheitsgesetzes vom 2. Dezember 1984 (GesG [BSG 811.01]), [Fassung vom 24. 10. 2001]
 
 p
 
@@ -704,7 +739,46 @@ die Entgegennahme von Meldungen gemäss Artikel 10 Absatz 2 des Bundesgesetzes v
 2004 über Voraussetzungen und Verfahren bei Sterilisationen (Sterilisationsgesetz, SterG [SR 211.111.1]).
 [Eingefügt am 3. 8. 2005]
 
-3 Die Kantonsärztin oder der Kantonsarzt muss im Besitze des eidgenössischen Arztdiploms sein.
+3 Das Kantonsarztamt ist zuständig für den Vollzug der Spitalversorgungsgesetzgebung betreffend die Versorgung mit
+
+Rettungsleistungen, insbesondere für [Absatz 3 Fassung vom 22. 11. 2006]
+a
+
+die Erarbeitung und Umsetzung der Versorgungsplanung,
+
+b
+
+die Vorbereitung der Leistungsverträge mit den Leistungserbringern,
+
+c
+
+die Prüfung und Begleitung von Investitionsprojekten,
+
+d
+
+die Festsetzung der Abgeltungen für die erbrachten Leistungen und für die Investitionen in den jeweiligen
+Endabrechnungen,
+
+e
+
+die Kontrolle der Verwendung der erbrachten Abgeltungen auf Gesetzmässigkeit und Wirtschaftlichkeit hin,
+
+f
+
+die Aufsicht über die Erbringer von Rettungsleistungen,
+
+g
+
+die Vorbereitung und den Vollzug interkantonaler Abkommen über die Abgeltung gegenseitiger Leistungen,
+
+h
+
+die Beratung von Leistungserbringern in Fachfragen sowie Fragen des Finanz-, Rechnungs- und
+Personalwesens.
+
+4 Die Kantonsärztin oder der Kantonsarzt muss im Besitze des eidgenössischen Arztdiploms sein. [Entspricht dem
+
+bisherigen Absatz 3]
 
 Art. 16
 Kantonales Laboratorium (KL)
@@ -715,16 +789,22 @@ Mitwirkung als Fachinstanz erfordert.
 
 Umweltschutz (Umweltschutzgesetz, USG) [SR 814.01]und koordiniert den Vollzug in diesem Bereich. [Fassung vom 24.
 10. 2001]
-3 Es ist insbesondere zuständig für [Absatz 3 entspricht dem bisherigen Absatz 2]
+3 Es ist insbesondere zuständig für
 
 a
 
-den Vollzug der Lebensmittel- und Trinkwasserkontrolle sowie die Kontrolle von Gebrauchsgegenständen im
-Rahmen der Lebensmittelgesetzgebung,
+den Vollzug der Lebensmittel- und Trinkwasserkontrolle einschliesslich der Verordnung des Bundesrates vom
+23. November 2005 über die Primärproduktion (VPrP [SR 916.020]), der Verordnung des EVD vom 23.
+November 2005 über die Hygiene bei der Primärproduktion (VHyPrP [SR 916.020.1]) und der Verordnung des
+EVD vom 23. November 2005 über die Hygiene bei der Milchproduktion (VHyMP [SR 916.351.021.1]) sowie für
+die Kontrolle von Gebrauchsgegenständen im Rahmen der Lebensmittelgesetzgebung, [Fassung vom 22. 11.
+2006]
 
 b
 
-die Überwachung des Verkehrs mit Giften,
+den Vollzug der eidgenössischen Chemikaliengesetzgebung nach den Bestimmungen der
+Einführungsverordnung vom 24. Mai 2006 zur eidgenössischen Chemikaliengesetzgebung (EV ChemG [BSG
+813.151]), [Fassung vom 22. 11. 2006]
 
 c
 
@@ -733,9 +813,9 @@ die Kontrolle der Badewasserhygiene nach der Verordnung vom 12. November 1985 ü
 
 d
 
-den Vollzug der Verordnung vom 9. Juni 1986 über umweltgefährdende Stoffe (Stoffverordnung, StoV [SR
-814.013]) und der Verordnung vom 27. Februar 1991 über den Schutz vor Störfällen (Störfallverordnung, StFV
-[SR 814.012]), soweit nicht andere Ämter zuständig sind,
+den Vollzug der Verordnung des Bundesrates vom 27. Februar 1991 über den Schutz vor Störfällen
+(Störfallverordnung, StFV [SR 814.012]) nach den Bestimmungen der Einführungsverordnung vom 22.
+September 1993 zur eidgenössischen Störfallverordnung (EV StFV [BSG 820.131]), [Fassung vom 22. 11. 2006]
 
 e
 
@@ -752,9 +832,11 @@ geschlossenen Systemen (Einschliessungsverordnung, ESV [SR 814.912]), der Verord
 
 g
 
-den Vollzug der Verordnung vom 26. November 2003 über die Deklaration für landwirtschaftliche Erzeugnisse
-aus in der Schweiz verbotener Produktion (Landwirtschaftliche Deklarationsverordnung, LDV [SR 916.51]),
-[Fassung vom 3. 8. 2005]
+den Vollzug der Verordnung des Bundesrates vom 26. November 2003 über die Deklaration für
+landwirtschaftliche Erzeugnisse aus in der Schweiz verbotener Produktion (Landwirtschaftliche
+Deklarationsverordnung, LDV [SR 916.51]) sowie die Weinhandelskontrolle der Selbsteinkellererinnen und
+Selbsteinkellerer nach den Bestimmungen der Rebbauverordnung vom 29. Mai 1996 (RebV [BSG
+916.141.111]), [Fassung vom 22. 11. 2006]
 
 h
 
@@ -763,8 +845,7 @@ Düngern [SR 916.171], [Fassung vom 23. 10. 2002]
 
 i
 
-die Inspektion der Qualitätssicherung bei der Milchproduktion und -verarbeitung, [Entspricht dem bisherigen
-Buchstaben h]
+... [Aufgehoben am 22. 11. 2006]
 
 k
 
@@ -773,6 +854,7 @@ das Bewilligungswesen in seinem Bereich. [Entspricht dem bisherigen Buchstaben i
 4 Die Kantonschemikerin oder der Kantonschemiker muss im Besitz des eidgenössischen Lebensmittelchemikerdiploms
 
 sein. [Entspricht dem bisherigen Absatz 3]
+
 Art. 17 [Fassung vom 3. 7. 2002]
 Kantonale Psychiatriekliniken
 1 Die drei kantonalen Psychiatriekliniken gemäss Artikel 3 Buchstaben a bis c erfüllen die ihnen erteilten
@@ -804,8 +886,8 @@ Dienste in Organisations- oder Geschäftsreglementen und Organigrammen fest, wel
 
 c
 
-werden durch eine Vorsteherin oder einen Vorsteher bzw. durch eine kollegiale Heim- oder Schulleitung
-geleitet, deren oder dessen Stellvertretung im Organisations- oder Geschäftsreglement zu regeln ist.
+werden von einer Vorsteherin oder einem Vorsteher geleitet, deren oder dessen Stellvertretung im
+Organisations- oder Geschäftsreglement zu regeln ist. [Fassung vom 22. 11. 2006]
 
 5. Personal
 Art. 20
@@ -825,8 +907,13 @@ sieben Amtsvorsteherinnen oder Amtsvorsteher,
 
 d
 
-drei Direktorinnen oder Direktoren für die drei kantonalen Psychiatriekliniken und drei Vorsteherinnen oder
-Vorsteher für die weiteren drei gleichgestellten Organisationseinheiten. [Fassung vom 26. 10. 2005]
+eine Vorsitzende oder einen Vorsitzenden der Geschäftsleitung der UPD sowie je eine Klinikdirektorin einen
+Klinikdirektor des PZM und der PDBBJ, [Fassung vom 22. 11. 2006]
+
+e
+
+drei Vorsteherinnen oder Vorsteher der beiden kantonalen Schulheime und der Kantonalen Sprachheilschule
+Münchenbuchsee. [Eingefügt am 22. 11. 2006]
 
 2 Die Geschäftsordnung bezeichnet die übrigen Kaderstellen.
 
@@ -841,6 +928,7 @@ Inkrafttreten
 2 Artikel 16 Absatz 2 Buchstabe h tritt am 1. Januar 2002 in Kraft.
 
 Bern, 29. November 2000
+
 Im Namen des Regierungsrates
 Die Präsidentin: Andres
 Der Staatsschreiber: Nuspliger
@@ -857,7 +945,6 @@ BAG 01–76, in Kraft am 1. 1. 2002
 BAG 02–49, in Kraft am 1. 8. 2002
 23.10.2002 V
 BAG 02–75, in Kraft am 1. 1. 2003
-
 3.12.2003 V
 BAG 04–1, in Kraft am 1. 1. 2004
 3.8.2005 V
@@ -866,3 +953,5 @@ BAG 05–71, in Kraft am 1. 7. 2005
 BAG 05–123, in Kraft am 1. 1. 2006
 30.11.2005 V
 Spitalversorgungsverordnung, BAG 06–10 (Art. 123), in Kraft am 1. 1. 2006
+22.11.2006 V
+BAG 07–11, in Kraft am 1. 2. 2007
