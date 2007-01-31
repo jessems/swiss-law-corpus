@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "211.1"
 title: "Loi d'introduction du Code civil suisse"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/48039/fr"
+version: "2007-02-01"
+source: "https://www.lexfind.ch/tolv/48041/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9049"
 format: "pdf"
 ---
@@ -363,15 +363,15 @@ Art. 25 L'autorité tutélaire est tenue, sous sa responsabilité (art. 32, al. 
 LiCC), de donner un tuteur à toute personne mineure qui n'est pas sous
 autorité parentale.
 
-II. Obligation de
-dénoncer les
-parents
-négligents
+II. Droit d'aviser
+et obligation de
+signaler
 
-Art. 26 Lorsque des parents ne remplissent pas leurs devoirs envers leurs
-enfants, le fonctionnaire qui en acquiert connaissance dans l'exercice de ses
-fonctions est tenu d'en informer l'autorité tutélaire; de même, toute personne
-qui l'apprend a le droit de le faire.
+Art. 2643) Le droit d'aviser l'autorité tutélaire ou l'obligation de l'informer d'une
+situation dans laquelle un enfant est victime de mauvais traitements, ne reçoit
+pas les soins ou l'attention commandée par les circonstances, ou dont les
+intérêts ne sont pas sauvegardés de manière adéquate, se règle
+conformément aux articles 12 et 13 de la loi sur la politique de la jeunesse44).
 
 III. Surveillance
 des enfants
@@ -417,7 +417,6 @@ parentale (art. 298, al. 2, CC);
 (art. 324 et 325 CC);
 3. pour recevoir avis des cas où il y a lieu à tutelle (art. 368, 369 et 371 CC);
 4. pour publier le retrait provisoire de la capacité civile (art. 386, al. 2, CC);
-
 7
 
 211.1
@@ -1285,16 +1284,16 @@ La somme à payer pour purger peut être fixée par estimation officielle
 (art. 91, al. 1, ch. 1, LiCC), si tous les créanciers en font la demande et que
 l'acquéreur y consente.
 
-e) en faveur de l'Etablissement d'assurance immobilière pour les primes dues
+a) en faveur de l'Etablissement d'assurance immobilière pour les primes dues
 au titre de l'assurance incendie obligatoire des bâtiments;
-f) en faveur des communes pour la taxe immobilière, la taxe des digues, la
+b) en faveur des communes pour la taxe immobilière, la taxe des digues, la
 taxe d'épuration des eaux usées et les redevances relatives à la fourniture
 de l'eau potable;
-g) en faveur de l'Etat pour les redevances relatives aux concessions
+c) en faveur de l'Etat pour les redevances relatives aux concessions
 hydrauliques et les droits de succession et de donation;
-h) en faveur des syndicats d'améliorations foncières pour les redevances
+d) en faveur des syndicats d'améliorations foncières pour les redevances
 dues par les propriétaires fonciers;
-i) en faveur de l'Etat pour les crédits d'investissement forestiers octroyés à
+e) en faveur de l'Etat pour les crédits d'investissement forestiers octroyés à
 des particuliers pour des travaux liés à un bien-fonds.21)
 
 20
@@ -1907,6 +1906,11 @@ application de la loi fédérale sur le partenariat enregistré entre personnes 
 Abrogé par le ch. XVl de l'annexe à la loi du 22 novembre 2006 portant application de la loi
 fédérale sur le partenariat enregistré entre personnes du même sexe (RSJU 211.2), en
 vigueur depuis le 1er janvier 2007
+43)
+Nouvelle teneur selon l'art. 24 de la loi du 22 novembre 2006 sur la politique de la
+jeunesse (RSJU 853.21), en vigueur depuis le 1er février 2007
+44)
+RSJU 853.21
 
 30
 
@@ -1953,7 +1957,7 @@ I. En général ................................................................
 
 211.1
 Article
-II. Obligation de dénoncer les parents négligents ........................................................ 26
+II. Droit d'aviser et obligation de signaler...................................................................... 26
 III. Surveillance des enfants placés.............................................................................. 27
 E. Organisation de la tutelle
 I. Autorités de tutelle
