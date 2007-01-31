@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/344"
 title: "Organisationsverordnung vom 14. Juni 1999 für das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (OV-WBF)"
 short: "OV-WBF"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-344-20070101-de-pdf-a.pdf"
+version: "2007-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20070201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-344-20070201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Organisationsverordnung
 für das Eidgenössische Volkswirtschaftsdepartement
 (OV–EVD)
-vom 14. Juni 1999 (Stand am 14. November 2006)
+vom 14. Juni 1999 (Stand am 1. Februar 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 55 des Regierungs- und
@@ -153,6 +153,9 @@ und Zusammenarbeit (DEZA) des Eidgenössischen Departements für auswärtige
 Angelegenheiten (EDA), der Entwicklungspolitik und Ostzusammenarbeit.
 2 Das SECO verfolgt insbesondere folgende Ziele:
 
+3
+4
+
 a.
 
 Es strebt ein nachhaltiges Wirtschaftswachstum auf der Grundlage einer in
@@ -201,19 +204,16 @@ k.3
 Es betreibt die Schweizerische Akkreditierungsstelle (SAS), die private und
 öffentliche Prüf- und Konformitätsbewertungsstellen in der Schweiz nach international anerkannten Anforderungen akkreditiert.
 
-3 Im Bereich der Entwicklungs- und Ostzusammenarbeit sind die Aufgaben und
+l.4
 
-Zuständigkeiten des SECO in besonderen Erlassen4 festgelegt.
-
-3
-4
+Es erleichtert die Verabschiedung und die Umsetzung von Massnahmen zur
+Reduktion der administrativen Belastung der kleinen und mittleren Unternehmen (KMU) und zur Sicherstellung einer kohärenten KMU-Politik des
+Bundes.
 
 Eingefügt durch Ziff. III 3 der V vom 10. März 2006 (AS 2006 1089).
-V vom 12. Dez. 1977 über die internationale Entwicklungszusammenarbeit und
-humanitäre Hilfe (SR 974.01).
-V vom 6. Mai 1992 über die Zusammenarbeit mit den Staaten Osteuropas (SR 974.11).
-V vom 14. Aug. 1991 über die Durchführung von Umweltprogrammen und -projekten
-von globaler Bedeutung in Entwicklungsländern (SR 172.018).
+Eingefügt durch Art. 15 der V vom 8. Dez. 2006 über die Koordination der Politik des
+Bundes zugunsten der kleinen und mittleren Unternehmen, in Kraft seit 1. Febr. 2007
+(SR 172.091).
 
 3
 
@@ -221,6 +221,9 @@ von globaler Bedeutung in Entwicklungsländern (SR 172.018).
 
 Bundeskanzlei und eidgenössische Departemente
 
+3 Im Bereich der Entwicklungs- und Ostzusammenarbeit sind die Aufgaben und
+
+Zuständigkeiten des SECO in besonderen Erlassen5 festgelegt.
 4 Das SECO ist zuständig für die wirtschaftspolitische Gesetzgebung; vorbehalten
 
 bleiben die arbeitsmarktlichen Aufgaben des Eidgenössischen Justiz- und Polizeidepartements (EJPD) im Ausländer- und Flüchtlingswesen und die privatrechtliche
@@ -252,32 +255,31 @@ Wissen in innovative Produkte und Verfahren.
 
 3 Innerhalb des BBT ist die Kommission für Technologie und Innovation (KTI) das
 
-Kompetenzzentrum für Innovationsförderung sowie Wissens- und Technologietransfer. Organisation und Aufgaben der KTI werden durch besondere Erlasse5 geregelt.
+Kompetenzzentrum für Innovationsförderung sowie Wissens- und Technologietransfer. Organisation und Aufgaben der KTI werden durch besondere Erlasse6 geregelt.
 4 Aufgaben
 
 im Zusammenhang mit dem Eidgenössischen Hochschulinstitut für
 Berufsbildung (EHB), die in die Zuständigkeit des Departements fallen, kann dieses
-dem BBT übertragen.6
+dem BBT übertragen.7
 
 5 Im Politikbereich von Bildung, Forschung und Technologie tragen das BBT und
 
-das Staatssekretariat7 des EDI gemeinsam die Verantwortung für die strategische
+das Staatssekretariat8 des EDI gemeinsam die Verantwortung für die strategische
 Leistungs- und Ressourcenplanung. Das BBT trägt die primäre Verantwortung für
 die Berufsbildungs-, Fachhochschul- und Technologiepolitik des Bundes einschliesslich der internationalen Aufgaben im Bereich der Technologiepolitik.
-Art. 7
-
-Bundesamt für Landwirtschaft
-
-1 Das Bundesamt für Landwirtschaft (BLW) ist das Kompetenzzentrum des Bundes
-
-für den Agrarsektor.
-
 5
+
 6
 7
+8
 
 4
 
+V vom 12. Dez. 1977 über die internationale Entwicklungszusammenarbeit und
+humanitäre Hilfe (SR 974.01).
+V vom 6. Mai 1992 über die Zusammenarbeit mit den Staaten Osteuropas (SR 974.11).
+V vom 14. Aug. 1991 über die Durchführung von Umweltprogrammen und -projekten
+von globaler Bedeutung in Entwicklungsländern (SR 172.018).
 V vom 17. Dez. 1982 über Bundesbeiträge zur Förderung von Technologie und
 Innovation (SR 823.312).
 Fassung gemäss Anhang Ziff. 1 der EHB-Verordnung vom 14. Sept. 2005, in Kraft seit
@@ -287,8 +289,15 @@ Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
 Organisationsverordnung für das Eidgenössische Volkswirtschaftsdepartement
 
+Art. 7
+
 172.216.1
 
+Bundesamt für Landwirtschaft
+
+1 Das Bundesamt für Landwirtschaft (BLW) ist das Kompetenzzentrum des Bundes
+
+für den Agrarsektor.
 2 Das BLW verfolgt insbesondere folgende Ziele:
 
 a.
@@ -308,19 +317,19 @@ BLW sind die eidgenössischen landwirtschaftlichen Forschungsanstalten
 unterstellt. Sie sind die Kompetenzzentren des Bundes im Bereich der landwirtschaftlichen Forschung. Sie unterstützen die Landwirtschaft im Bestreben, qualitativ
 hochwertige und wettbewerbsfähige Produkte im Einklang mit dem Prinzip der
 nachhaltigen Entwicklung zu erzeugen. Ihre Organisation und ihre Aufgaben werden
-durch besondere Erlasse8 geregelt.
+durch besondere Erlasse9 geregelt.
 
 4 Dem
 
 BLW ist das Eidgenössische Gestüt Avenches unterstellt. Dieses ist das
-Kompetenzzentrum des Bundes zur Unterstützung einer konkurrenzfähigen bäuerlichen Pferdezucht, die im Einklang steht mit dem Prinzip der nachhaltigen Entwicklung. Seine Organisation und seine Aufgaben werden durch besondere Erlasse9
+Kompetenzzentrum des Bundes zur Unterstützung einer konkurrenzfähigen bäuerlichen Pferdezucht, die im Einklang steht mit dem Prinzip der nachhaltigen Entwicklung. Seine Organisation und seine Aufgaben werden durch besondere Erlasse10
 geregelt.
 5 Das BLW führt das Sekretariat des nationalen Komitees der Ernährungs- und
 
 Landwirtschaftsorganisation der Vereinten Nationen (FAO-Komitee).
 6 Im Bereich des geistigen Eigentums nimmt das BLW die Aufgaben nach dem Sor-
 
-tenschutzgesetz vom 20. März 197510 wahr.
+tenschutzgesetz vom 20. März 197511 wahr.
 Art. 8
 
 Bundesamt für Veterinärwesen
@@ -333,19 +342,9 @@ Handel.
 
 folgende Ziele:
 
-8
 9
 10
-
-a.
-
-Es stellt sicher, dass die Tiere frei sind von Tierseuchen, die auf andere Tiere
-und auf den Menschen übertragbar sind.
-
-b.
-
-Es sorgt für den Schutz der Tiere vor Schmerzen, Leiden oder Schäden und
-für die nachhaltige Nutzung frei lebender Tiere.
+11
 
 Art. 114 und 115 des Landwirtschaftsgesetzes vom 29. April 1998 (SR 910.1).
 V vom 9. Juni 2006 über die landwirtschaftliche Forschung (SR 915.7).
@@ -358,6 +357,16 @@ SR 232.16
 172.216.1
 
 Bundeskanzlei und eidgenössische Departemente
+
+a.
+
+Es stellt sicher, dass die Tiere frei sind von Tierseuchen, die auf andere Tiere
+und auf den Menschen übertragbar sind.
+
+b.
+
+Es sorgt für den Schutz der Tiere vor Schmerzen, Leiden oder Schäden und
+für die nachhaltige Nutzung frei lebender Tiere.
 
 c.
 
@@ -408,16 +417,9 @@ und Solidarität an.
 3 Die
 
 Organisation der wirtschaftlichen Landesversorgung wird durch besondere
-Erlasse geregelt11.
-Art. 10
+Erlasse geregelt12.
 
-Bundesamt für Wohnungswesen
-
-1 Das Bundesamt für Wohnungswesen (BWO) ist das Kompetenzzentrum des Bun-
-
-des im Bereich der Wohnungspolitik; es ist für Massnahmen der Wohnbau- und
-Eigentumsförderung zuständig und erfüllt mietrechtliche Aufgaben.
-11
+12
 
 6
 
@@ -427,8 +429,16 @@ Landesversorgung (SR 531.11).
 
 Organisationsverordnung für das Eidgenössische Volkswirtschaftsdepartement
 
+Art. 10
+
 172.216.1
 
+Bundesamt für Wohnungswesen
+
+1 Das Bundesamt für Wohnungswesen (BWO) ist das Kompetenzzentrum des Bun-
+
+des im Bereich der Wohnungspolitik; es ist für Massnahmen der Wohnbau- und
+Eigentumsförderung zuständig und erfüllt mietrechtliche Aufgaben.
 2 Das BWO verfolgt insbesondere folgende Ziele:
 
 a.
@@ -450,7 +460,7 @@ Es fördert paritätische Vertragsbeziehungen zwischen Vermietern und Mietern, n
 
 3 Das BWO erfüllt die mietrechtlichen Aufgaben gestützt auf Artikel 34septies der
 
-Bundesverfassung12; im Übrigen ist das Mietrecht Sache des EJPD.
+Bundesverfassung13; im Übrigen ist das Mietrecht Sache des EJPD.
 
 3. Abschnitt:
 Weitere Verwaltungseinheiten der zentralen Bundesverwaltung
@@ -466,7 +476,7 @@ der Preise, die nicht das Ergebnis wirksamen Wettbewerbs sind.
 bräuchlichen Preisen sowie die Schaffung von Transparenz.
 3 Organisation und Aufgaben der Preisüberwachung werden durch besondere Erlas-
 
-se13 geregelt.
+se14 geregelt.
 Art. 12
 
 Das Büro für Konsumentenfragen
@@ -477,11 +487,11 @@ Belange der Konsumentinnen und Konsumenten im Rahmen der allgemeinen Wirtschafts
 2 Organisation
 
 und Aufgaben des Büros für Konsumentenfragen werden durch
-besondere Erlasse14 geregelt.
+besondere Erlasse15 geregelt.
 
-12
 13
 14
+15
 
 [BS 1 3; AS 1987 282]. Siehe heute: Art. 109 der Bundesverfassung vom 18. April 1999
 (SR 101).
@@ -529,7 +539,7 @@ e.
 Es informiert über die schweizerische Integrationspolitik, die europäische
 Integration im Allgemeinen und das Europarecht.
 
-Art. 1415
+Art. 1416
 
 Die Vollzugsstelle und die Zulassungskommission
 für den Zivildienst
@@ -565,7 +575,7 @@ persönlichen Anhörungen der gesuchstellenden Personen durch und entscheidet di
 Zulassungsgesuche. Sie gewährleistet eine rasche, sachgerechte Behandlung der
 Gesuche.
 
-15
+16
 
 8
 
@@ -593,7 +603,7 @@ Die Wettbewerbskommission
 
 1 Die Wettbewerbskommission (WEKO) und ihr Sekretariat sind das Kompetenz-
 
-zentrum des Bundes in Wettbewerbsfragen und Fragen des Binnenmarktgesetzes16.
+zentrum des Bundes in Wettbewerbsfragen und Fragen des Binnenmarktgesetzes17.
 2 Die WEKO verfolgt insbesondere folgende Ziele:
 
 a.
@@ -607,14 +617,14 @@ Sie fördert den diskriminierungsfreien Zugang zum Binnenmarkt Schweiz.
 2bis Die WEKO ist in ihrem Zuständigkeitsbereich zur Einreichung von Verwal-
 
 tungsgerichtsbeschwerden befugt (Art. 103 Bst. b Bundesrechtspflegegesetz vom
-16. Dez. 194317).18
-3 Organisation und Aufgaben der WEKO werden durch besondere Erlasse19 geregelt.
+16. Dez. 194318).19
+3 Organisation und Aufgaben der WEKO werden durch besondere Erlasse20 geregelt.
 
-16
 17
-
 18
+
 19
+20
 
 Binnenmarktgesetz vom 6. Okt. 1995 (SR 943.02).
 Kartellgesetz vom 6. Okt. 1995 (SR 251).
@@ -640,7 +650,7 @@ Luftfahrtgesetz vom 21. Dez. 1948 (SR 748.0).
 9
 
 172.216.1
-Art. 15a20
+Art. 15a21
 
 Bundeskanzlei und eidgenössische Departemente
 
@@ -651,13 +661,13 @@ Eidgenössisches Hochschulinstitut für Berufsbildung
 Berufspädagogik, der Berufsbildung und der Berufsentwicklung.
 2 Organisation und Aufgaben des Hochschulinstituts werden durch die EHB-Ver-
 
-ordnung vom 14. September 200521 geregelt.
-Art. 15b22
+ordnung vom 14. September 200522 geregelt.
+Art. 15b23
 
 Die Schweizerische Exportrisikoversicherung
 
 Organisation und Aufgaben der Schweizerischen Exportrisikoversicherung (SERV)
-sind im Exportrisikoversicherungsgesetz vom 16. Dezember 200523 geregelt.
+sind im Exportrisikoversicherungsgesetz vom 16. Dezember 200524 geregelt.
 
 4. Kapitel: Schlussbestimmungen
 Art. 16
@@ -673,27 +683,27 @@ Aufhebung und Änderung bisherigen Rechts
 
 a.
 
-der Bundesratsbeschluss vom 15. Januar 194624 über die Organisation des
+der Bundesratsbeschluss vom 15. Januar 194625 über die Organisation des
 Bundesamtes für Industrie, Gewerbe und Arbeit;
 
 b.
 
-die Verordnung vom 1. Juli 199225 über das Institut für Viruskrankheiten
+die Verordnung vom 1. Juli 199226 über das Institut für Viruskrankheiten
 und Immunprophylaxe.
 
-2 Die Verordnung vom 9. Mai 197926 über die Aufgaben der Departemente, Grup-
+2 Die Verordnung vom 9. Mai 197927 über die Aufgaben der Departemente, Grup-
 
 pen und Ämter wird wie folgt geändert:
 7. Abschnitt (Art. 12 und 13)
 Aufgehoben
 
-20
 21
 22
 23
 24
 25
 26
+27
 
 10
 
@@ -714,7 +724,7 @@ Organisationsverordnung für das Eidgenössische Volkswirtschaftsdepartement
 
 172.216.1
 
-3 Die Delegationsverordnung vom 28. März 199027 wird wie folgt geändert:
+3 Die Delegationsverordnung vom 28. März 199028 wird wie folgt geändert:
 
 6. Abschnitt (Art. 20 und 21)
 Aufgehoben
@@ -727,7 +737,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1999 in Kraft.
 
-27
+28
 
 [AS 1990 606, 1996 2239, 1998 660, 1999 913, 2000 243 Anhang Ziff. 4 291 Anhang
 Ziff. II 3 1239 Art. 12 Ziff. 2 1837 Art. 19 Ziff. 2. AS 2001 267 Art. 32 Bst. c]
@@ -739,9 +749,9 @@ Ziff. II 3 1239 Art. 12 Ziff. 2 1837 Art. 19 Ziff. 2. AS 2001 267 Art. 32 Bst. c
 Bundeskanzlei und eidgenössische Departemente
 
 Beilage
-...28
+...29
 
-28
+29
 
 12
 
