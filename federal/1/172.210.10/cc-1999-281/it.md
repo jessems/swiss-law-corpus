@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/281"
 title: "Ordinanza del 5 maggio 1999 sull'organizzazione della Cancelleria federale (OrgCaF)"
 short: "OrgCaF"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/281/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-281-20050101-it-pdf-a.pdf"
+version: "2007-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/281/20070201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-281-20070201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’organizzazione della Cancelleria federale
 172.210.10
 
 (OrgCaF)
-del 5 maggio 1999 (Stato 9 novembre 2004)
+del 5 maggio 1999 (Stato 13 febbraio 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 31 capoverso 3 e 47 capoverso 2 della legge del 21 marzo 19971
@@ -141,6 +141,9 @@ per il cittadino. Provvede affinché la parità di trattamento delle lingue sia
 garantita.
 2. La Cancelleria federale allestisce la versione italiana dei testi ufficiali
 dell’Assemblea federale e dell’Amministrazione federale.
+3.6 La Cancelleria federale coordina le traduzioni in inglese di testi ufficiali
+importanti, segnatamente di atti legislativi scelti del diritto federale, e
+provvede affinché siano accessibili al pubblico in modo centralizzato.
 
 f.
 
@@ -151,31 +154,79 @@ nonché la giurisprudenza delle autorità amministrative della Confederazione;
 contribuisce ad assicurare la qualità richiesta in materia di tecnica di pubblicazione e di tecnica legislativa.
 
 Sezione 3: Compiti e competenze particolari
-Art. 5
+Art. 57
 
 Pubblicazione della giurisprudenza delle autorità amministrative della
 Confederazione
 
-La Cancelleria federale pubblica:
+1 In collaborazione con i servizi interessati, la Cancelleria federale pubblica i testi
+
+concernenti il diritto federale di importanza fondamentale per la giurisprudenza delle
+autorità amministrative e d’interesse generale per una cerchia specializzata più ampia
+e che emanano segnatamente dal Consiglio federale, dai dipartimenti o dalla Cancelleria federale oppure da un’altra unità dell’Amministrazione federale. Si tratta in
+particolare dei testi seguenti:
 a.
 
-le decisioni passate in giudicato e altre comunicazioni di importanza fondamentale e d’interesse generale che emanano dal Consiglio federale, dall’Amministrazione federale e dalle autorità giudiziarie federali;
+decisioni di riferimento;
 
 b.
 
-estratti di sentenze e decisioni degli organi della Corte europea dei diritti
-dell’uomo, che concernono la Svizzera.
+perizie e altri testi idonei ad assicurare una prassi coerente in seno all’Amministrazione federale o a contribuire all’applicazione e all’interpretazione
+uniformi del diritto federale.
 
-Art. 6
+2 I testi sono pubblicati regolarmente on line nell’ambito dell’offerta Internet della
 
-Pubblicazione di elenchi
+Cancelleria federale.
 
-1 La Cancelleria federale pubblica l’Annuario federale e altri elenchi per facilitare la
+6
+7
 
-comunicazione fra i collaboratori dell’Amministrazione federale.
-2 Può rendere accessibili, per mezzo della procedura di richiamo, segnatamente per la
+Introdotto dal n. I dell’O del 31 gen. 2007 (RU 2007 349).
+Nuovo testo giusta il n. I dell’O del 31 gen. 2007 (RU 2007 349).
 
-pubblicazione elettronica di elenchi, dati personali come:
+3
+
+172.210.10
+
+Cancelleria federale e dipartimenti federali
+
+Pubblicazione dell’Annuario federale e di altri elenchi
+
+Art. 68
+
+1 La Cancelleria federale pubblica l’Annuario federale. Questo contiene:
+
+a.
+
+i nomi dei membri dell’Assemblea federale;
+
+b.
+
+i nomi dei membri dei tribunali della Confederazione;
+
+c.
+
+gli organigrammi dell’Amministrazione federale, dei singoli dipartimenti e
+della Cancelleria federale;
+
+d.
+
+i più importanti nomi, indirizzi, numeri di telefono e di fax nonché gli indirizzi
+e-mail dell’Amministrazione, dei Servizi del Parlamento e di altre importanti
+organizzazioni di diritto pubblico che svolgono compiti amministrativi della
+Confederazione.
+
+2 La Cancelleria federale può pubblicare altri elenchi, in particolare quelli che rendono accessibile al pubblico l’offerta di informazioni e le prestazioni di servizi
+secondo l’articolo 4 lettera c numero 2.
+3 Può delegare la pubblicazione di elenchi ad altre unità amministrative.
+
+Art. 6a9
+
+Pubblicazione elettronica di dati personali
+
+1 La Cancelleria federale, in particolare in relazione alla pubblicazione elettronica di
+
+elenchi, può rendere accessibili on line all’interno dell’Amministrazione dati personali come:
 a.
 
 il cognome e il nome;
@@ -194,7 +245,7 @@ la lingua ufficiale utilizzata;
 
 e.
 
-i numeri di telefono, di fax e del cercapersone;
+i numeri di telefono e di fax;
 
 f.
 
@@ -204,24 +255,30 @@ g.
 
 i protocolli di comunicazione utilizzati e parti di informazioni codificate.
 
-3
+2 La Cancelleria federale permette a persone esterne all’Amministrazione l’accesso
 
-172.210.10
+on line ai dati personali degli agenti dell’Amministrazione federale che fungono da
+interlocutori per i terzi, sempre che la loro funzione lo esiga. In relazione alla pubblicazione elettronica dell’Annuario federale, permette l’accesso on line ai dati di altre
+persone soltanto se opportuno e necessario per la funzione svolta da queste ultime.
+3 Su proposta dell’interessato, la Cancelleria federale può rendere accessibili on line
 
-Cancelleria federale e dipartimenti federali
+altri dati personali legati direttamente alla funzione. L’interessato deve essere reso
+attento ai rischi della procedura on line. L’interessato può revocare in ogni momento il
+proprio consenso alla pubblicazione estesa dei propri dati.
 
-3 Su proposta dell’interessato, e fatto salvo il diritto di modifica o revoca di costui,
+8
+9
 
-può rendere accessibili per mezzo della procedura di richiamo altri dati personali
-legati direttamente alla funzione. L’interessato deve essere reso attento ai rischi della
-procedura di richiamo.
-4 Le persone esterne all’Amministrazione hanno accesso, per mezzo della procedura
+4
 
-di richiamo, soltanto ai dati personali dei collaboratori dell’Amministrazione che
-fungono da interlocutori per i terzi.
-5 La Cancelleria federale può delegare questi compiti ad altre unità amministrative.
+Nuovo testo giusta il n. I dell’O del 31 gen. 2007 (RU 2007 349).
+Introdotto dal n. I dell’O del 31 gen. 2007 (RU 2007 349).
+
+Organizzazione della Cancelleria federale
 
 Art. 7
+
+172.210.10
 
 Legalizzazioni
 
@@ -236,9 +293,8 @@ diritto pubblico nell’interesse dell’intero Paese;
 b.
 
 apposizione della postilla conformemente all’articolo 2 della Convenzione
-internazionale dell’Aia del 5 ottobre 19616 che sopprime la legalizzazione
-degli atti pubblici esteri e del decreto federale del 27 aprile 19727 che approva
-detta Convenzione.
+internazionale dell’Aia del 5 ottobre 196110 che sopprime la legalizzazione
+degli atti pubblici esteri e del decreto federale del 27 aprile 197211 che approva detta Convenzione.
 
 Art. 8
 
@@ -250,7 +306,7 @@ federale.
 Sezione 4:
 Unità amministrative dell’Amministrazione federale centrale
 subordinate alla Cancelleria federale
-Art. 98
+Art. 912
 Art. 10
 
 Biblioteca centrale del Parlamento e dell’Amministrazione federale
@@ -259,40 +315,43 @@ Biblioteca centrale del Parlamento e dell’Amministrazione federale
 
 (BCPAF) sono retti dalle pertinenti disposizioni del diritto federale, segnatamente dal
 regolamento della Biblioteca centrale del Parlamento e dell’Amministrazione federale
-del 23 giugno 19699.
-6
-7
-8
-9
-
-4
-
-RS 0.172.030.4
-RS 172.030.4
-Abrogato dal n. III dell’O del 21 ago. 2002 (RU 2002 2827).
-RS 432.22
-
-Organizzazione della Cancelleria federale
-
-172.210.10
-
+del 23 giugno 196913.
 2 Il capo della BCPAF dirige il Servizio di coordinazione delle biblioteche e dei centri
 
 di documentazione dell’Amministrazione federale. I compiti di questo servizio sono
-retti dalle istruzioni del 30 maggio 199410 concernenti il coordinamento e la cooperazione delle biblioteche e dei servizi di documentazione dell’Amministrazione
+retti dalle istruzioni del 30 maggio 199414 concernenti il coordinamento e la cooperazione delle biblioteche e dei servizi di documentazione dell’Amministrazione
 federale.
 3 Inoltre, la BCPAF si occupa dello scambio internazionale di documenti ufficiali in
 
-applicazione della Convenzione del 15 marzo 188611 per lo scambio internazionale
+applicazione della Convenzione del 15 marzo 188615 per lo scambio internazionale
 degli atti officiali e di altre pubblicazioni.
+10
+11
+12
+13
+14
+15
+
+RS 0.172.030.4
+RU 1973 348
+Abrogato dal n. III dell’O del 21 ago. 2002 (RU 2002 2827).
+RS 432.22
+FF 1994 III 700
+RS 0.434.1
+
+5
+
+172.210.10
+
+Cancelleria federale e dipartimenti federali
 
 Sezione 5:
 Unità amministrative dell’Amministrazione federale decentralizzata
 aggregate alla Cancelleria federale
 Art. 11
-1 L’Incaricato federale della protezione dei dati è aggregato amministrativamente alla
+1 L’Incaricato federale della protezione dei dati e della trasparenza 16 è aggregato
 
-Cancelleria federale.
+amministrativamente alla Cancelleria federale.
 2 La sua organizzazione e i suoi compiti sono retti dalla legislazione sulla protezione
 
 dei dati.
@@ -310,23 +369,8 @@ Art. 13
 
 Collaboratori personali
 
-Il Cancelliere della Confederazione può assumere collaboratori personali alle condizioni definite dall’ordinanza del 25 febbraio 198112 relativa ai rapporti d’impiego dei
+Il Cancelliere della Confederazione può assumere collaboratori personali alle condizioni definite dall’ordinanza del 25 febbraio 198117 relativa ai rapporti d’impiego dei
 collaboratori personali dei capi di dipartimento.
-
-10
-11
-12
-
-FF 1994 III 700
-RS 0.434.1
-[RU 1981 172 817, 1989 37, 1994 284, 1997 239, 1999 470 1408. RU 2001 2197 allegato
-n. I 7]
-
-5
-
-172.210.10
-
-Cancelleria federale e dipartimenti federali
 
 Sezione 7: Disposizioni finali
 Art. 14
@@ -334,32 +378,52 @@ Art. 14
 Diritto previgente: abrogazione
 
 Sono abrogate:
+
+16
+17
+18
+19
+
+6
+
 a.
 
-l’ordinanza del 30 giugno 199313 sull’organizzazione e i compiti della Cancelleria federale;
+l’ordinanza del 30 giugno 199318 sull’organizzazione e i compiti della Cancelleria federale;
 
 b.
 
-l’ordinanza del 19 giugno 199514 concernente il Servizio di controllo amministrativo.
+l’ordinanza del 19 giugno 199519 concernente il Servizio di controllo amministrativo.
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+[RU 1981 172 817, 1989 37, 1994 284, 1997 239, 1999 470 1408. RU 2001 2197 all. n. I 7]
+[RU 1993 2076, 1998 664 1492 art. 13 n. 2]
+[RU 1995 3637]
+
+Organizzazione della Cancelleria federale
 
 Art. 15
+
+172.210.10
 
 Disposizione transitoria
 
 I Servizi del Parlamento sono aggregati amministrativamente alla Cancelleria federale
-fino all’entrata in vigore della nuova Costituzione federale15.
+fino all’entrata in vigore della nuova Costituzione federale20.
 Art. 16
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° giugno 1999.
 
-13
-14
-15
+20
 
-6
-
-[RU 1993 2076, 1998 664 1492 art. 13 n. 2]
-[RU 1995 3637]
 RS 101
+
+7
+
+172.210.10
+
+8
+
+Cancelleria federale e dipartimenti federali
