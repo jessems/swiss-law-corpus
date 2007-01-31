@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "328.1"
 title: "Dekret betreffend die Gebühren in Strafsachen"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/119473/fr"
+version: "2007-02-01"
+source: "https://www.lexfind.ch/tolv/119496/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21656"
 format: "pdf"
 ---
@@ -118,7 +118,8 @@ concurrence de la moitié.
 III. Emoluments concernant les procédures de mandat de répression
 Art. 14 [Teneur du 14. 12. 2004]
 Emolument concernant la procédure du mandat de répression [Teneur du 14. 12. 2004]
-Un émolument de 30 à 200 points est perçu dans une procédure de mandat de répression.
+Un émolument de 30 à 500 [Teneur du 5. 9. 2007] points est perçu dans une procédure de mandat de
+répression.
 Art. 15
 ... [Abrogé le 14. 12. 2004]
 Art. 16 [Teneur du 14. 12. 2004]
@@ -136,7 +137,7 @@ est,
 Points
 a
 
-dans les affaires ressortissant au 50 à 300
+dans les affaires ressortissant au 50 à 600 [Teneur du 5. 9. 2007]
 président ou à la présidente de
 tribunal, de
 
@@ -156,14 +157,19 @@ Pour un jugement final sur le fond, l’émolument forfaitaire est,
 Points
 a
 
-dans les affaires ressortissant au 50 à 300
+dans les affaires ressortissant au 250 à 3500 [Teneur du 17. 1.
+2007; rectifié par la commission de
 président ou à la présidente de
+rédaction en application de l'article
 tribunal, de
+25, alinéas 1 et 3 de la loi du 18
+janvier 1993 sur les publications
+officielles (LPO); RSB 103.1]
+
 l’émolument minimal pouvant
 être réduit jusqu’à concurrence
 de la moitié lorsque les frais
 occasionnés sont peu élevés
-
 b
 
 dans les affaires ressortissant au 250 à 14 000
@@ -175,11 +181,11 @@ dans les affaires ressortissant au 3000 à 30 000
 Tribunal pénal économique, de
 
 IVa. Emoluments concernant les procédures de révocation et les décisions judiciaires ultérieures
+
 [Introduit le 14. 12. 2004]
 
 Art. 18a [Introduit le 14. 12. 2004]
 Emolument
-
 Pour les décisions en procédure de révocation (art.46 CPS [RS 311.0]) et pour les décisions judiciaires
 ultérieures au sens de l’article 27 de la loi du 6 octobre 1940 sur l’introduction du Code pénal suisse
 (LiCPS) [RSB 311.1], un émolument de 50 à 2000 points est perçu.
@@ -267,6 +273,7 @@ Tribunal pénal économique, de
 600 à 6000
 
 VII. Emoluments de la Chambre d'accusation
+
 Art. 23
 
 Pour les ordonnances, décisions et arrêts rendus 150 à 1500
@@ -344,15 +351,14 @@ qu'en procédure de prise à partie au sens de
 l'article 18 LOJ [RSB 161.1], l'émolument est de
 3
 
-Il n'est pas perçu d'émolument pour les décisions
-concernant le droit d'autorités ainsi que
-d'institutions d'assurance de droit public de
-consulter les dossiers.
-
 100 à 400
 
 10 à 80
 
+Il n'est pas perçu d'émolument pour les décisions
+concernant le droit d'autorités ainsi que
+d'institutions d'assurance de droit public de
+consulter les dossiers.
 X. Indemnités de témoins, honoraires d'experts et d'expertes et d'interprètes
 Art. 27
 Indemnité de témoin
@@ -416,10 +422,10 @@ allant jusqu'à une demi-journée.
 
 page.
 Art. 30
+
 Autres débours
 Les montants fixés à l'article 27 s'appliquent également aux indemnités de déplacement et de repas et
 aux autres suppléments versés aux experts et expertes ainsi qu'aux interprètes.
-
 Art. 31
 Cas particuliers
 Dans des cas particuliers, les indemnités des témoins et les honoraires des experts et des expertes ainsi
@@ -458,9 +464,14 @@ novembre 1996 fixant les émoluments en matière pénale, de l’article 8 du d�
 1997 fixant les émoluments du Tribunal administratif et des autorités de justice administrative
 indépendantes de l’administration (Demo TAJA) ainsi que de l’article 8 du décret du 7 novembre
 1996 sur les émoluments des tribunaux civils (DEmoCiv) entre en vigueur le 1er septembre 2006.
+
 3. Les autres modifications du décret du 7 novembre 1996 fixant les émoluments en matière pénale
 adoptées par le Grand Conseil le 14 décembre 2004 qui comportent des modifications indirectes
 du décret du 25 novembre 1876 concernant les inhumations, du décret du 10 février 1970
 concernant le règlement-norme sur les constructions ainsi que du décret du 22 mars 1994
 concernant la procédure d’octroi du permis de construire (DPC) entrent en vigueur le 1er janvier
 2007
+17.1.2007 D
+ROB 07–24; en vigueur dès le 1. 2. 2007
+5.9.2007 D
+ROB 08–23; en vigueur dès le 1. 4. 2008
