@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "610.110"
 title: "Verordnung zum Gesetz über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/19778/de"
+version: "2007-02-01"
+source: "https://www.lexfind.ch/tolv/19780/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4572"
 format: "pdf"
 ---
@@ -24,9 +24,8 @@ die Bestimmungen des Gesetzes eingehalten werden.
 2
 Soweit die Kompetenzen nicht dem Grossen Rat, dem Regierungsrat
 oder einer anderen organisatorischen Einheit übertragen sind, entscheidet und handelt das Finanzdepartement.
-§ 2.2) Für die Koordination und Erstellung des gesamtstaatlichen
-Budgets und der Staatsrechnung ist die Abteilung Rechnungswesen/
-Controlling zuständig.
+§ 2.2)Für die Koordination und Erstellung des gesamtstaatlichen
+Budgets und der Staatsrechnung ist die Finanzverwaltung zuständig.
 2
 Für die Verwaltung der Liegenschaften im Finanzvermögen und der
 Liegenschaften im Verwaltungsvermögen, welche nicht öffentlichen
@@ -38,17 +37,18 @@ Für die Verwaltung der übrigen Werte des Finanzvermögens ist die
 Finanzverwaltung zuständig. Sie ist auch die zuständige Behörde gemäss § 11 des Gesetzes über die Handänderungssteuer vom 26. Juni
 1996.
 5
-Alle vier Abteilungen sind Dienststellen des Finanzdepartementes.
+Alle drei Abteilungen sind Dienststellen des Finanzdepartementes.
 
 1)
 2)
 
 SG 610.100.
-§ 2: Abs. 3 eingefügt durch RRB vom 8. 5. 2001 (wirksam seit 1. 6. 2001); dadurch wurden die bisherigen Abs. 3 und 4 zu Abs. 4 und 5. Abs. 5 (bisher Abs. 4)
+§ 2: Abs. 1 und 5 in der Fassung des RRB vom 23. 1. 2007 (wirksam seit 1. 2.
+2007); Abs. 3 eingefügt durch RRB vom 8. 5. 2001 (wirksam seit 1. 6. 2001); dadurch wurden die bisherigen Abs. 3 und 4 zu Abs. 4 und 5. Abs. 5 (bisher Abs. 4)
 geändert durch denselben RRB.
 
 1
-1. 1. 2007 75
+1. 5. 2007 76
 
 610.110
 
@@ -120,7 +120,7 @@ III. Ausgaben- und Vollzugskompetenzen im Verwaltungsvermögen
 dringlichen Ausgaben müssen die Departemente innerhalb des entsprechenden Dienststellenbudgets oder mindestens innerhalb des Departementsbudgets wenn möglich konkrete Kompensation anbieten.
 
 3
-1. 1. 2007 75
+1. 5. 2007 76
 
 610.110
 
@@ -175,27 +175,7 @@ Finanzhaushalt: V
 610.110
 
 IV. Rechnungswesen/Controlling
-§ 14. Der Abteilung Rechnungswesen/Controlling (RWC) obliegen
-folgende Hauptaufgaben:
-a) Koordination des staatlichen Rechnungswesens, insbesondere
-Schaffung der Voraussetzungen für eine kantonsweite, einheitliche Rechnungsdarstellung und eine ebensolche Buchungspraxis
-auf sämtlichen Ebenen der kantonalen Verwaltung;
-b) Koordination und Begleitung der gesamtstaatlichen Rechnungsabschlüsse sowie finanzielle Konsolidierung der Einzelabschlüsse
-in der kantonalen Verwaltung;
-c) Koordination und Begleitung des gesamtstaatlichen Budgetprozesses;
-d) Koordination und Begleitung der gesamtstaatlichen Finanz- und
-Investitionsplanung;
-e) Finanzielle Berichterstattung auf gesamtstaatlicher Ebene;
-f) Koordination und Überwachung des Aufbaus und der Führung
-von Instrumenten des innerbetrieblichen Rechnungswesens und
-Controllings in der kantonalen Verwaltung;
-g) Kompetenzzentrum für die Weiterentwicklung und den softwaremässigen Betrieb und Unterhalt der gesamtstaatlichen Rechnungswesen- und Controlling-Systeme;
-h) Kompetenzzentrum für betriebswirtschaftliche Fragen auf gesamtstaatlicher Ebene;
-i) Durchführung des gesamtkantonalen Risikomanagements und
-Abwicklung aller Versicherungsangelegenheiten des Kantons.7)
-§ 15. Das RWC ist berechtigt, Beratungsaufträge im Bereich des
-Rechnungswesens/Rechnungswesensysteme von Institutionen und Organisationen mit öffentlicher oder gemeinnütziger Zwecksetzung
-gegen Bezahlung der Vollkosten zu übernehmen, sofern es der Auslastungsgrad des RWC erlaubt.
+§§ 14, 15.7)
 V. Zentralstelle für staatlichen Liegenschaftsverkehr
 § 16. Der Zentralstelle für staatlichen Liegenschaftsverkehr (ZLV)
 obliegen vorbehältlich abweichender Vorschriften folgende Hauptaufgaben:
@@ -206,18 +186,6 @@ den Richtlinien und Zielen des Regierungsrates, unter Berücksichtigung von Gesi
 unter Wahrung einer angemessenen Rentabilität;
 c) Beschaffung der für die öffentliche Verwaltung notwendigen Liegenschaften und Behandlung der Liegenschaftstransaktionen des
 Verwaltungsvermögens.
-
-7)
-
-§ 14 lit. i beigefügt durch RRB vom 4. 7. 2006 (wirksam seit 1. 1. 2007).
-
-5
-1. 1. 2007 75
-
-610.110
-
-Finanzordnung
-
 § 17. Insbesondere fallen in die Zuständigkeit der ZLV:
 a) Beschaffung von Landreserven und deren zweckmässige Nutzung
 und Erschliessung;
@@ -234,24 +202,49 @@ Liegenschaftenbuchhaltung (Vermögensstatus, Rentabilität).
 § 19. Die ZLV ist berechtigt, Aufträge zur Liegenschaftenverwaltung
 von Institutionen und Organisationen mit öffentlicher oder gemeinnütziger Zwecksetzung gegen Bezahlung der Vollkosten zu übernehmen,
 sofern es der Auslastungsgrad der ZLV erlaubt.
+
+7)
+
+§§ 14 und 15 aufgehoben durch RRB vom 23. 1. 2007 (wirksam seit 1. 2. 2007).
+
+5
+1. 5. 2007 76
+
+610.110
+
+Finanzordnung
+
 VI. Finanzverwaltung
-§ 20.8) Der Finanzverwaltung obliegen folgende Hauptaufgaben:
-a) Zentrale Bewirtschaftung der Finanzaktiven und -passiven des
+§ 20.8)Der Finanzverwaltung obliegen folgende Hauptaufgaben:
+a) Koordination des staatlichen Rechnungswesens, insbesondere
+Schaffung der Voraussetzungen für eine kantonsweite, einheitliche Rechnungsdarstellung und eine ebensolche Buchungspraxis
+auf sämtlichen Ebenen der kantonalen Verwaltung;
+b) Koordination und Begleitung der gesamtstaatlichen Rechnungsabschlüsse sowie finanzielle Konsolidierung der Einzelabschlüsse
+in der kantonalen Verwaltung;
+c) Koordination und Begleitung des gesamtstaatlichen Budgetprozesses;
+d) Koordination und Begleitung der gesamtstaatlichen Finanz- und
+Investitionsplanung;
+e) Finanzielle Berichterstattung auf gesamtstaatlicher Ebene;
+f) Koordination und Überwachung des Aufbaus und der Führung
+von Instrumenten des innerbetrieblichen Rechnungswesens und
+Controllings in der kantonalen Verwaltung;
+g) Kompetenzzentrum für die Weiterentwicklung und den softwaremässigen Betrieb und Unterhalt der gesamtstaatlichen Rechnungswesen- und Controlling-Systeme;
+h) Kompetenzzentrum für betriebswirtschaftliche Fragen auf gesamtstaatlicher Ebene;
+i) Durchführung des gesamtkantonalen Risikomanagements und
+Abwicklung aller Versicherungsangelegenheiten des Kantons;
+j) Zentrale Bewirtschaftung der Finanzaktiven und -passiven des
 Kantons (Asset- & Liability-Management), sofern die Kompetenz
 nicht ausdrücklich dem Finanzdepartement, dem Regierungsrat
 oder dem Grossen Rat vorbehalten ist;
-b) Abwicklung des zentralen Zahlungsverkehrs des Kantons;
-c) Führen der Staatskasse;
-d)
-e) Kompetenzzentrum für finanzielle, finanzpolitische und volkswirtschaftliche Fragen auf gesamtstaatlicher Ebene.
+k) Abwicklung des zentralen Zahlungsverkehrs des Kantons;
+l) Führen der Staatskasse;
+m) Kompetenzzentrum für finanzielle, finanzpolitische und volkswirtschaftliche Fragen auf gesamtstaatlicher Ebene.
 
 8)
 
 6
 
-§ 20: lit. c in der Fassung von Abschn. II des RRB vom 11. 11. 2003 (wirksam seit
-31. 12. 2003); lit. d aufgehoben durch RRB vom 4. 7. 2006 (wirksam seit 1. 1.
-2007).
+§ 20 und 23 in der Fassung des RRB vom 23. 1. 2007 (wirksam seit 1. 2. 2007).
 
 Finanzhaushalt: V
 
@@ -271,18 +264,24 @@ und es sind für alle Maximalbeträge festzusetzen.
 Die Bonität der Schuldner ist nach Bankgrundsätzen abzuklären und
 periodisch sowie bei besonderer Veranlassung zu überprüfen.
 § 22. Die Finanzverwaltung orientiert das Finanzdepartement monatlich über alle getätigten Geld- und Kapitalmarktgeschäfte.
-§ 23. Die Finanzverwaltung ist berechtigt, Aufträge zur Vermögensverwaltung von Institutionen und Organisationen mit öffentlicher oder
-gemeinnütziger Zwecksetzung gegen Bezahlung der Vollkosten zu
-übernehmen, sofern es der Auslastungsgrad der Finanzverwaltung erlaubt.
+§ 23.9) Die Finanzverwaltung ist berechtigt,
+a) Beratungsaufträge im Bereich des Rechnungswesens / der Rechnungswesenssysteme von Institutionen und Organisationen mit
+öffentlicher oder gemeinnütziger Zwecksetzung gegen Bezahlung
+der Vollkosten zu übernehmen,
+b) Aufträge zur Vermögensverwaltung von Institutionen und Organisationen mit öffentlicher oder gemeinnütziger Zwecksetzung
+gegen Bezahlung der Vollkosten zu übernehmen,
+sofern es der Auslastungsgrad der Finanzverwaltung erlaubt.
 VII. Finanzkontrolle
-§§ 24, 25.9)
+§§ 24, 25.10)
 
 9)
+10)
 
+§ 23: Siehe Fussnote 8.
 §§ 24 und 25 aufgehoben durch RRB vom 3. 8. 2004 (wirksam seit 8. 8. 2004).
 
 7
-1. 1. 2007 75
+1. 5. 2007 76
 
 610.110
 
@@ -309,9 +308,9 @@ a) Verordnung über die Finanzkontrolle Basel-Stadt vom 29. April
 1969,
 b) Verordnung über die Zentralstelle für staatlichen Liegenschaftsverkehr vom 17. Oktober 1978,
 c) Verordnung betreffend Festgeldanlagen vom 27. November 1990.
-§ 28. Diese Verordnung ist zu publizieren; sie wird sofort wirksam.10)
+§ 28. Diese Verordnung ist zu publizieren; sie wird sofort wirksam.11)
 
-10)
+11)
 
 8
 
