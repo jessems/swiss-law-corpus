@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "800.1"
 title: "Gesundheitsgesetz"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/98232/fr"
+version: "2007-02-01"
+source: "https://www.lexfind.ch/tolv/98233/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19255"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Loi
 sur la santé
 du 9 février 1996
-
+______________________________________________________________
 Le Grand Conseil du canton du Valais
 vu les articles 19, 31 et 42 de la Constitution cantonale;
 vu les dispositions de la loi fédérale sur l'assurance-maladie (LAMal) du 18
@@ -933,7 +933,7 @@ d) établissements de cure balnéaire;
 e) instituts médico-techniques liés aux hôpitaux;
 f) laboratoires d'analyses médicales;
 g) centres de recherche;
-h) ligues de santé et autres institutions sp écialisées.
+h) ligues de santé et autres institutions spécialisées.
 2
 Le Conseil d'Etat peut définir d'autres catégories d'établissements ou institutions sanitaires.
 
@@ -998,241 +998,10 @@ faire de la publicité.
 Le Conseil d'Etat définit les exceptions autorisées en tenant compte des usages en la matière concernant notamment l'ouverture et la fermeture des établissements et institutions sanitaires, les prestations offertes ainsi que le nom
 et le titre du ou des responsables.
 
-Titre 7: Planification sanitaire et subventionnement des
+Titre 7: Planification sanitaire et subve ntionnement des
 établissements et institutions sanitaires d'intérêt public
-Chapitre 1: Planification sanitaire
-Art. 951
-Planification sanitaire
-1
-Le Conseil d'Etat définit périodiquement, par la planification, sa politique
-sanitaire et en informe tous les quatre ans au moins le Grand Conseil.
-2
-La planification sanitaire est établie en conformité à la législation fédérale en
-la matière. Elle porte notamment sur:
-a) l’évaluation des besoins de santé;
-b) la définition des objectifs de la politique de santé;
-c) la promotion de la santé et la prévention des maladies et des accidents;
-d) la délimitation des régions sanitaires;
-e) la liste des établissements et institutions sanitaires, en prenant en considération de manière adéquate les institutions et établissements privés;
-f) les mandats de prestations aux établissements et institutions sanitaires portant notamment sur:
-- l’ouverture de nouveaux services et l’introduction de nouvelles disciplines médicales ou la fermeture de services et la suppression de disciplines,
-- la répartition des disciplines médicales hospitalières,
-- la possibilité de confier ou de retirer la gestion de certaines disciplines
-ou activités hospitalières à des entreprises privées,
-- la possibilité de reconnaître, de façon temporaire ou permanente, un
-caractère cantonal à certaines disciplines ou activités médicales spécialisées exercées dans des établissements ou instituts médico-techniques relevant du RSV;
-g) le nombre total de lits de chaque établissement et, cas échéant, la proportion de lits réservés aux patients privés;
-h) la coordination de l’action des différents partenaires de la santé dans le
-cadre d’une conception globale du système de santé intégrant les établissements hospitaliers, les établissements médico-sociaux, les centres médico-sociaux, les autres établissements et établissements sanitaires et les partenaires du secteur ambulatoire;
-i) l’évaluation de la qualité et de l’efficacité des prestations fournies en fonction des besoins de santé et des objectifs de la politique de la santé.
-Art. 961
-Reconnaissance d'intérêt public
-1
-Le Conseil d’Etat reconnaît le caractère d’intérêt public des établissements et
-institutions sanitaires qui, dépendant ou non de personnes morales de droit
-public, mettent en œuvre la planification sanitaire arrêtée par le Conseil
-d’Etat.
-
-800.1
-- 21 2
-
-Le Conseil d'Etat peut reconnaître le caractère d'intérêt public d'établissements et institutions sanitaires situés hors canton pour autant qu'ils répondent
-à un besoin qui ne peut être satisfait dans le canton.
-
-Chapitre 2: Conditions de subventionnement
-Art. 97
-Conditions générales
-Le subventionnement des établissements et institutions sanitaires d'intérêt
-public est soumis aux conditions générales suivantes :
-a) reconnaissance de leur caractère d'intérêt public par le Conseil d'Etat;
-b) introduction d'un plan comptable analytique uniforme pour chaque type
-d'établissements et d'institutions;
-c) approbation par le département des budgets et des comptes sous l'angle du
-subventionnement;
-d) établissement des statistiques et autres instruments de mesure nécessaires à
-l'application de la présente loi;
-e) concours à la formation du personnel des établissements et institutions
-sanitaires publics;
-f) participation à des projets d'études et de recherche en matière de santé publique et de prévention;
-g) respect des décisions et des directives du Conseil d'Etat et du département
-en matière tarifaire et de conventions;
-h) respect des modalités de planification, de subventionnement et de financement fixées par le Conseil d'Etat sur préavis de la commission de planification et de la commission des conventions.
-Art. 981
-Conditions spécifiques de subventionnement du RSV
-1
-Le Grand Conseil peut, par décret, créer un établissement de droit public
-autonome, le Réseau Santé Valais (RSV), selon sa dénomination actuelle,
-chargé de la mise en œuvre de la planification sanitaire.
-2
-Le subventionnement du RSV est soumis aux conditions spécifiques supplémentaires suivantes:
-a) introduction et application d’un plan comptable financier et analytique
-uniforme;
-b) élaboration et présentation au département, par le RSV, des budgets, des
-comptes et de l’affectation des résultats d’exploitation des établissements
-hospitaliers relevant de sa compétence. L’affectation des bénéfices
-d’exploitation et la couverture des pertes d’exploitation incombent au
-RSV. Pour les activités médicales déléguées par l’Etat, les résultats
-d’exploitation relèvent du département;
-c) approbation, par le département, des budgets, des comptes et de
-l’affectation des résultats du RSV, sous l’angle du subventionnement cantonal;
-d) respect des modalités de planification, de subventionnement et de financement fixées en conformité au droit applicable;
-e) approbation, par le département, de la création ou du renouvellement d’un
-poste de médecin-chef sous l’angle de la planification sanitaire;
-f) organisation d’une permanence médicale;
-g) organisation, conformément à la planification, d’un service d’urgences
-dans les établissements de soins aigus;
-
-800.1
-- 22 h) organisation, conformément à la planification, d’un service d’urgences préhospitalières couvrant tout le canton en collaboration avec les partenaires
-concernés.
-Art. 99
-Zones hospitalières
-1
-Les communes doivent être rattachées à une zone hospitalière prévue par la
-planification sanitaire.
-2
-Les communes participent aux dépenses de construction et d'exploitation du
-ou des établissements auxquels elles sont rattachées.
-3
-Au sein d'une même zone, les communes se répartissent librement les montants à verser à l'hôpital. Si aucun accord n'intervient, le Conseil d'Etat fixe la
-répartition entre les communes en se fondant, notamment, sur les critères suivants:
-a) population;
-b) capacité financière;
-c) préciput de la commune-siège et des communes qui en retirent un avantage
-économique notable;
-d) journées d'hospitalisation.
-
-Chapitre 3: Modalités de subventionnement
-Art. 100 Dépenses retenues
-1
-Le subventionnement au sens de la présente loi ne porte que sur les dépenses
-retenues, à savoir:
-a) les dépenses en rapport avec la planification sanitaire arrêtée par le Conseil
-d'Etat;
-b) les dépenses prévues dans les budgets d'investissements et d'exploitation
-des établissements et institutions sanitaires subventionnés et approuvés annuellement par le département.
-2
-Des demandes de crédits budgétaires supplémentaires justifiés par la nécessité, l'urgence et l'imprévisibilité peuvent être déposées en cours d'exercice par
-les établissements ou institutions sanitaires subventionnés. Le département
-décide de l'acceptation ou du refus de ces demandes.
-Art. 100bis1 Dépenses retenues
-1
-Pour les établissements hospitaliers relevant du RSV, les dépenses retenues
-sont celles en rapport avec la planification sanitaire et les mandats de prestations ainsi que les dépenses approuvées par le département conformément à
-l’article 98 alinéa 2 lettres b et c de la loi.
-2
-Les dépenses d’équipement et de fonctionnement du RSV, approuvées annuellement par le département, sont des dépenses retenues.
-3
-Le RSV rassemble les crédits budgétaires supplémentaires justifiés par la
-nécessité, l’urgence et l’imprévisibilité déposées par les établissements hosp italiers relevant de sa compétence et se prononce sur leur justification. Le département décide, dans le cadre de ses compétences, de l’acceptation ou du
-refus de ces demandes. Le cas échéant, il les transmet au Conseil d’Etat ou au
-Grand Conseil selon les procédures en vigueur.
-
-800.1
-- 23 Art. 1011 Dépenses non retenues
-1
-Pour les établissements hospitaliers relevant du RSV les dépenses non retenues sont celles pour lesquelles une participation financière du canton est exclue parce qu’elles ne répondent pas aux exigences de l’art. 100bis de la loi.
-2
-Ces dépenses non retenues sont prises en charge par le RSV.
-Art. 102 Commission de planification: a) Attributions
-1
-Le Conseil d'Etat nomme une commission de planification sanitaire. Cette
-commission est un organe consultatif du Conseil d'Etat en matière de planification sanitaire cantonale. Elle émet toute proposition utile dans ce domaine.
-2
-Le Conseil d'Etat précise les attributions de la commission de planification
-chargée notamment de se prononcer sur:
-a) les normes définissant les besoins en lits des différents établissements sanitaires subventionnés;
-b) l'introduction et la répartition des disciplines médicales entre les établissements hospitaliers subventionnés;
-c) les propositions de construction, de transformation et d'équipement des
-établissements subventionnés.
-Art. 1031 b) Composition
-1
-La commission de planification est présidée par le chef du service de la santé
-publique. Elle comprend onze à treize membres soit: trois représentants des
-communes et au moins un représentant du RSV, des établissements médicosociaux, des centres médico-sociaux, des assureurs, du corps médical, du personnel soignant des établissements sanitaires et des autres professionnels de la
-santé.
-2
-Le Conseil d'Etat fixe les modalités de fonctionnement de cette commission.
-Art. 104 Commission des conventions: a) Attributions
-1
-Le Conseil d'Etat nomme une commission des conventions.
-2
-Cette commission est un organe consultatif du Conseil d'Etat chargée de lui
-adresser toutes les propositions utiles notamment sur :
-a) les conventions tarifaires passées entre partenaires dans le cadre de la législation fédérale sur l'assurance maladie;
-b) les modalités d'octroi des subventions aux dépenses d'exploitation des établissements sanitaires portant notamment sur :
-– l'introduction d'un budget global en tant qu'instrument de gestion et de
-financement des hôpitaux et des autres établissements sanitaires publics;
-– les tarifs qui peuvent se concevoir sous la forme de forfait journalier, de
-forfait par patient, forfait par cas ou sous d'autres formes.
-Art. 1051 b) Composition
-1
-La commission des conventions regroupe les partenaires aux conventions
-découlant de l'application de la législation fédérale sur l'assurance maladie.
-2
-La commission est composée de onze membres nommés par le Conseil
-d'Etat. Elle comprend:
-- le chef du service de la santé publique, comme président;
-- deux représentants du RSV;
-- deux représentants des assureurs autorisés à pratiquer en Valais l'assurance
-maladie sociale;
-
-800.1
-- 24 - deux représentants du corps médical désignés par la Société médicale du
-Valais;
-- deux représentants des communes désignés par la Fédération des communes valaisannes;
-- un représentant des établissements médico-sociaux désigné par l'Association valaisanne des établissements médico-sociaux;
-- un représentant des centres médico-sociaux désigné par le Groupement
-valaisan des centres médico-sociaux.
-3
-En fonction des objets traités la commission fera appel à des représentants
-d'autres partenaires concernés.
-4
-Le Conseil d'Etat fixe les modalités de fonctionnement de cette commission.
-
-Chapitre 4: Subventionnement des dépenses d'investissements
-Art. 106 Objet
-Le subventionnement des dépenses d'investissements porte sur la participation
-financière des collectivités publiques aux dépenses de construction, d'équipement et de transformation des établissements et institutions sanitaires reconnus d'intérêt public.
-Art. 1071 Dépenses d’investissements
-Les dépenses d’investissements des établissements hospitaliers relevant du
-RSV sont prises en charge intégralement par le canton dans la mesure où ces
-dépenses concernent les activités relatives aux mandats de prestations et constituent des dépenses retenues au sens de l’article 100bis de la loi.
-Art. 108 Etablissements sanitaires cantonaux
-1
-Les dépenses d'investissements des établissements sanitaires cantonaux sont
-prises en charge intégralement par le canton.
-2
-Le Grand Conseil est compétent pour toute décision relative à la création
-d'établissements sanitaires cantonaux ou à la modification du statut de ceux
-existant. L'organisation de ces établissements est réglée par le Conseil d'Etat.
-Art. 109 Etablissements ou institutions sanitaires intercantonaux
-1
-Les dépenses d'investissements des établissements ou institutions sanitaires
-dépendant de plusieurs cantons sont prises en charge par le canton au prorata
-de sa participation, sous réserve d'un autre accord intercantonal.
-2
-Le Grand Conseil est compétent pour toute décision relative à la participation à de tels établissements ou institutions sanitaires ou à la modification du
-statut de ceux existant.
-Art. 110 Disciplines à caractère cantonal
-1
-Les dépenses d'investissements relatifs aux disciplines à caractère cantonal
-sont prises en charge intégralement par le canton.
-2
-Le Conseil d'Etat, dans le cadre de la planification sanitaire, peut reconnaître, de façon temporaire ou permanente, un caractère cantonal à certaines disciplines spécialisées des hôpitaux ou des instituts médico-techniques liés aux
-hôpitaux.
-
-800.1
-- 25 Art. 111 Instituts médico-techniques liés aux hôpitaux
-La participation du canton aux dépenses d'investissements des instituts médico-techniques liés aux hôpitaux s'élève à 80 pour-cent des dépenses retenues.
-Art. 112 Etablissements ou institutions sanitaires situés hors du canton
-1
-Des subventions aux dépenses d'investissements des établissements ou institutions sanitaires situés hors canton reconnus d'intérêt public peuvent être
-accordées par le canton.
-2
-Le taux de subventionnement et les relations avec ces établissements ou institutions sont fixés par conventions passées par le Conseil d'Etat et soumises à
-l'approbation du Grand Conseil lorsque les limites de compétences financières
-l'exigent.
+Art. 95 à 1122
+Abrogés
 Art. 113 Etablissements médico-sociaux pour personnes âgées
 La participation du canton aux dépenses d'investissements des établissements
 médico-sociaux pour personnes âgées s'élève à 30 pour-cent des dépenses
@@ -1240,85 +1009,8 @@ retenues.
 Art. 114 Centres médico-sociaux
 La participation du canton aux dépenses d'investissements des centres médicosociaux s'élève au 50 pour-cent des dépenses retenues, le solde étant à la
 charge des communes.
-Art. 115 Autres établissements ou institutions
-1
-Le Conseil d'Etat peut accorder, dans le cadre du budget, des subventions
-aux dépenses d'investissements d'autres établissements ou institutions sanitaires reconnus d'intérêt public.
-2
-Le Conseil d'Etat fixe le taux et les modalités de ces subventions en tenant
-compte de la planification sanitaire.
-Art. 116 Restitution des subventions
-1
-Si un établissement ou une institution sanitaire subventionné est soustrait à
-sa destination, le Conseil d'Etat peut demander la restitution de la subvention,
-y compris l'intérêt à partir de la naissance du droit à la restitution.
-2
-Le montant à restituer est fonction du rapport entre la durée pendant laquelle
-l'établissement ou l'institution sanitaire a poursuivi son activité conformément
-aux conditions de subventionnement, et la durée prévue de cette activité.
-
-Chapitre 5: Subventionnement des dépenses d'exploitation
-Art. 117 Objet
-Le subventionnement des dépenses d'exploitation porte sur la participation
-financière des collectivités publiques aux dépenses d'exploitation des établissements et institutions sanitaires reconnus d'intérêt public.
-
-800.1
-- 26 Art. 1181
-
-Dépenses d’exploitation des établissements hospitaliers relevant
-du RSV
-1
-La participation du canton aux dépenses d’exploitation des établissements
-hospitaliers relevant du RSV est établie en prenant en compte la participation
-des assureurs-maladie prévue dans la LAMal sous forme de forfaits fixés par
-convention.
-2
-La participation des assureurs couvre au maximum le 50 pour cent des coûts
-imputables, selon la LAMal.
-3
-Le solde des dépenses d'exploitation des établissements relevant du RSV est
-supporté par le canton dans la mesure où ces dépenses concernent les activités
-relatives aux mandats de prestations et constituent des dépenses retenues au
-sens de l’art. 100bis de la loi.
-Art. 1191 Etablissements hospitaliers cantonaux
-La participation du canton aux dépenses d’exploitation des établissements
-hospitaliers cantonaux porte sur les coûts, imputables selon la législation fédérale sur l’assurance-maladie, non pris en charge par les assureurs-maladie
-ainsi que par les autres assureurs sociaux ou privés.
-Art. 120 Etablissements ou institutions sanitaires intercantonaux
-Les dépenses d'exploitation des établissements ou institutions sanitaires dépendant de plusieurs cantons sont prises en charge par le canton au prorata de
-sa participation, sous réserve d'un autre accord intercantonal.
-Art. 121 Disciplines à caractère cantonal
-La participation du canton aux dépenses d'exploitation relatives à une discipline à caractère cantonal s'élève à 50 pour-cent des coûts imputables de la
-division commune conformément à la législation fédérale.
-Art. 122 Instituts médico-techniques liés aux hôpitaux
-1
-Les dépenses d'exploitation des instituts médico-techniques liés aux hôpitaux
-peuvent être prises en charge par le canton jusqu'à 40 pour-cent des dépenses
-retenues.
-2
-Le cas échéant, le montant subventionné est arrêté par voie budgétaire par le
-Conseil d'Etat.
-Art. 123 Etablissements ou institutions sanitaires situés hors canton
-1
-Des subventions aux dépenses d'exploitation des établissements ou institutions sanitaires situés hors canton reconnus d'intérêt public peuvent être accordées par le canton.
-2
-Le taux de subventionnement et les relations avec ces établissements ou institutions sont fixés par conventions passées par le Conseil d'Etat et soumises à
-l'approbation du Grand Conseil lorsque les limites de compétences financières
-l'exigent.
-Art. 124 Hospitalisation hors canton
-1
-Si pour des raisons médicales, un assuré résidant en Valais recourt aux services d'un hôpital public ou subventionné par les pouvoirs publics situé hors
-canton, le canton du Valais prend en charge la différence entre les coûts factu-
-
-800.1
-- 27 rés et les tarifs appliqués aux résidents du canton-siège de l'hôpital conformément au droit fédéral.
-2
-Le Conseil d'Etat fixe les modalités et prévoit annuellement, par voie budgétaire, les moyens nécessaires, à l'application du présent article. Les modalités
-portent notamment sur :
-a) les instances habilitées à se prononcer sur la prise en charge financière par
-le canton des hospitalisations hors canton médicalement justifiées;
-b) le contrôle financier de la participation cantonale;
-c) la conclusion de conventions entre le canton et des établissements hospitaliers situés hors canton.
+Art. 115 à 1242
+Abrogés
 Art. 1251 Etablissements médico-sociaux pour personnes âgées
 La participation du canton aux dépenses d’exploitation des établissements
 médico-sociaux pour personnes âgées s’élève à 30 pour cent des dépenses
@@ -1330,62 +1022,8 @@ La participation du canton aux dépenses d'exploitation des centres médicosocia
 2
 Le canton peut participer, jusqu'à 30 pour-cent des dépenses retenues, aux
 dépenses d'autres organisations ou institutions médico-sociales.
-Art. 127 Autres établissements ou institutions
-1
-Le Conseil d'Etat peut accorder, dans le cadre de sa compétence financière,
-des subventions aux dépenses d'exploitation d'autres établissements ou institutions sanitaires reconnus d'intérêt public, notamment les réseaux régionaux de
-santé.
-2
-Le Conseil d'Etat fixe le taux et les modalités de ces subventions en tenant
-compte de la planification sanitaire.
-Art. 127bis1
-Services de consultations psychiatriques
-Le canton couvre les dépenses retenues du service de consultations psychiatriques et de l’hôpital de jour des établissements psychiatriques et psychogériatriques cantonaux pour les prestations qui ne peuvent être prises en charge par
-les assureurs-maladie ou d’autres assureurs.
-Art. 127ter1
-Soins semi-hospitaliers
-La participation actuelle des collectivités publiques aux dépenses retenues
-pour les soins semi-hospitaliers est supprimée.
-Art. 127quater1
-Frais de formation et de recherche
-Les frais de formation et de recherche au sens de l’article 49 alinéa 1 LAMal
-sont supportés intégralement par l’Etat.
-
-800.1
-- 28 Art. 127quinquies1 Patients bénéficiant d’assurances sociales autres que la
-LAMal
-Pour les patients domiciliés dans le canton, bénéficiant d'assurances sociales
-autres que la LAMal, l’Etat finance le 25 pour cent du coût des prestations,
-selon les tarifs facturés et convenus.
-
-Chapitre 6: Ecoles et programmes de formation
-Art. 128 Ecoles et programmes de formation
-1
-Le Conseil d'Etat reconnaît le caractère d'intérêt public des écoles ou programmes de formation pour les professions de la santé non médicales. Il collabore avec les organismes et institutions publics ou privés oeuvrant au niveau
-cantonal, intercantonal ou fédéral dans le domaine de la formation des professionnels de la santé.
-2
-Le canton prend en charge l'excédent des dépenses retenues, y compris les
-charges annuelles sur investissements, des écoles ou des programmes de formation pour les professions de la santé non médicales dont le caractère d'intérêt public a été reconnu par le Conseil d'Etat.
-3
-Le canton peut prendre en charge, totalement ou partiellement, les dépenses
-d'exploitation retenues de programmes de formation dont le caractère d'intérêt
-public a été reconnu par le Conseil d'Etat.
-4
-Des subventions aux dépenses d'écoles ou de programmes de formation hors
-canton reconnus d'intérêt public peuvent être accordées par le canton. Le taux
-de subventionnement et les relations avec les établissements concernés sont
-fixés par conventions passées par le Conseil d'Etat et soumises à l'approbation
-du Grand Conseil lorsque les limites de compétences financières l'exigent.
-
-Chapitre 7: Contrôles et sanctions
-Art. 129 Surveillance et contrôle
-Les établissements et institutions sanitaires d'intérêt public qui sont au bénéfice de subventions font l'objet de contrôles de la part du canton portant sur le
-respect de la mission, le budget, les comptes et l'affectation des subventions.
-Art. 130 Sanctions
-Sur proposition du département, le Conseil d'Etat réduit, suspend ou supprime
-les subventions aux établissements et autres institutions sanitaires d'intérêt
-public si les contrôles effectués révèlent des violations de la législation sur le
-subventionnement des établissements et institutions sanitaires.
+Art. 127 à 1302
+Abrogés
 
 Titre 8: Médicaments et dispositifs médicaux
 Chapitre 1: Principes généraux
@@ -1395,7 +1033,7 @@ Le présent titre a pour objet le contrôle des médicaments et dispositifs méd
 la protection des êtres humains.
 
 800.1
-- 29 2
+- 21 2
 
 Les personnes qui livrent des médicaments et dispositifs médicaux dans le
 canton mais qui n'y sont pas domiciliées doivent également se conformer aux
@@ -1449,7 +1087,7 @@ L'exploitation des pharmacies et des drogueries est soumise à l'autorisation
 du département.
 
 800.1
-- 30 Art. 136 b) commerces spécialisés
+- 22 Art. 136 b) commerces spécialisés
 Les professionnels de la santé peuvent exceptionnellement être autorisés dans
 l'exercice de leur profession à faire le commerce de détail de dispositifs médicaux.
 Art. 137 c) conditions
@@ -1459,7 +1097,7 @@ faire le commerce de gros ou de détail, n'est accordée qu'aux personnes qui
 possèdent les titres, les qualifications et les connaissances nécessaires et qui
 disposent des locaux, équipements et installations appropriés.
 2
-Le Conseil d'Etat fixe par voie d'ordonnance les exigences requises pour
+Le Conseil d'Etat fixe par voie d'ordonnance les exi gences requises pour
 chaque activité.
 Art. 138 Prescription
 1
@@ -1471,7 +1109,7 @@ Les ordonnances médicales sont exécutées par les pharmaciens.
 Les professionnels de la santé sont tenus de contribuer à la lutte contre
 l'usage inadéquat et dangereux des médicaments et dispositifs médicaux.
 
-Chapitre 3 : Inspection, mesures de protection de la santé publ ique et sanctions
+Chapitre 3: Inspection, mesures de protection de la santé publ ique et sanctions
 Art. 139 Inspection
 1
 Par l'intermédiaire du pharmacien cantonal, le département est habilité à
@@ -1491,7 +1129,7 @@ La publicité pour les médicaments et dispositifs médicaux est autorisée dans
 les limites prévues par l'OICM et l'OFSP.
 
 800.1
-- 31 -
+- 23 -
 
 Titre 9: Police sanitaire
 Art. 143 Répartition des compétences
@@ -1544,7 +1182,7 @@ Les analyses microbiologiques effectuées dans un but épidémiologique sont
 gratuites pour les personnes domiciliées dans le canton.
 
 800.1
-- 32 2
+- 24 2
 
 Si la source d'infection est détectée au sein d'un commerce ou d'une entreprise qui fabrique, traite, entrepose, transporte ou distribue des denrées alimentaires, les frais provoqués par l'enquête épidémiologique du personnel et
 ceux de désinfection sont à la charge de l'entreprise.
@@ -1591,7 +1229,7 @@ Les cimetières relèvent des communes. Ils sont soumis comme tous les lieux
 de sépulture à la surveillance du département pour tout ce qui concerne l'in-
 
 800.1
-- 33 humation, l'incinération, le transport des cadavres ainsi que les interventions
+- 25 humation, l'incinération, le transport des cadavres ainsi que les interventions
 pratiquées sur eux.
 2
 Les conditions d'inhumation, d'incinération, de transport des cadavres ainsi
@@ -1639,7 +1277,7 @@ mois, les deux peines pouvant être cumulées, celui qui:
 a) se sera prévalu d'une formation sans être porteur des titres requis et de fa-
 
 800.1
-- 34 çon à induire délibérément en erreur les tiers de bonne foi;
+- 26 çon à induire délibérément en erreur les tiers de bonne foi;
 b) aura sans autorisation exercé une profession de la santé;
 c) aura contrevenu aux dispositions de la présente loi et de ses ordonnances.
 2
@@ -1690,7 +1328,7 @@ affaires sociales demeurent à la charge de ce département.
 Durant la période 1996 - 1997 prévue à l'art. 8 de l'ordonnance fédérale du
 
 800.1
-- 35 12 avril 1995 concernant l'entrée en vigueur et l'introduction de la loi fédérale
+- 27 12 avril 1995 concernant l'entrée en vigueur et l'introduction de la loi fédérale
 du 18 mars 1994 sur l'assurance-maladie, la répartition des subventions d'exploitation des établissements hospitaliers entre le canton et les communes est
 la suivante:
 Canton
@@ -1728,8 +1366,8 @@ La présente loi est soumise au référendum facultatif.
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 Ainsi adopté en seconds débats en séance du Grand Conseil, à Sion, le
 9 février 1996.
-Le président du Grand Conseil : Jean-René Fournier
-Les secrétaires : Florian Boisset, Herbert Marty
+Le président du Grand Conseil: Jean-René Fournier
+Les secrétaires: Florian Boisset, Herbert Marty
 Intitulé et modifications
 
 Publication
@@ -1740,6 +1378,9 @@ modification du 4 sept. 2003: n.: art. 100bis,
 127bis, 127ter, 127quater, 127quinquies; n.t.:
 art. 4, 95, 96, 98, 100, 101, 103, 105, 107, 118,
 119, 125
+2
+modification du 12 octobre 2006: a.: art. 95 à
+112, 115 à 124, 127 à 130
 a.: abrogé, n.: nouveau, n.t.: nouvelle teneur
 
 RO/VS 1996, 37
@@ -1748,6 +1389,10 @@ Entrée
 en vigueur
 1.12.1996
 
-BO No 39/2003
+RO/VS 2003, 37
 
 1.1.2004
+
+BO No 43/2006
+
+1.2.2007
