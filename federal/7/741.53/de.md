@@ -4,8 +4,8 @@ sr: "741.53"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/364"
 title: "Verordnung vom 23. August 2000 über das Fahrberechtigungsregister"
 lang: "de"
-version: "2006-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/364/20061101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-364-20061101-de-pdf-a.pdf"
+version: "2007-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/364/20070201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-364-20070201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 741.53
 
-vom 23. August 2000 (Stand am 9. Mai 2006)
+vom 23. August 2000 (Stand am 16. Januar 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 104c des Strassenverkehrsgesetzes vom 19. Dezember 19582
@@ -147,11 +147,10 @@ Fahrberechtigungsregister
 741.53
 
 10. Datum der nächsten medizinischen Kontrolluntersuchung,
-11.17 von schweizerischen Behörden verfügte aktuelle Ausweisentzüge,
-Verweigerungen, Aberkennungen und Fahrverbote,
-12.18 von ausländischen Behörden verfügte aktuelle Ausweisentzüge, Verweigerungen, Aberkennungen und Fahrverbote gegenüber Personen mit
-ausländischem Lernfahr- oder Führerausweis und Wohnsitz in der
-Schweiz;
+11.17 von schweizerischen und liechtensteinischen Behörden verfügte aktuelle Ausweisentzüge, Aberkennungen und Fahrverbote,
+12.18 von ausländischen Behörden verfügte aktuelle Ausweisentzüge, Aberkennungen und Fahrverbote gegenüber Personen mit ausländischem
+Lernfahr- oder Führerausweis und Wohnsitz in der Schweiz oder im
+Fürstentum Liechtenstein;
 f.
 
 Kategoriendaten:
@@ -160,10 +159,10 @@ Kategoriendaten:
 3. Prüfungsort (Kanton oder Staat),
 4. Ablaufdatum,
 5. Beschränkungen,
-6.19 von schweizerischen Behörden verfügte aktuelle Entzüge, Verweigerungen und Aberkennungen einzelner Kategorien,
-7.20 von ausländischen Behörden verfügte aktuelle Entzüge, Verweigerungen und Aberkennungen einzelner Kategorien gegenüber Personen mit
-ausländischem Lernfahr- oder Führerausweis und Wohnsitz in der
-Schweiz.
+6.19 von schweizerischen oder liechtensteinischen Behörden verfügte aktuelle Entzüge und Aberkennungen einzelner Kategorien,
+7.20 von ausländischen Behörden verfügte aktuelle Entzüge und Aberkennungen einzelner Kategorien gegenüber Personen mit ausländischem
+Lernfahr- oder Führerausweis und Wohnsitz in der Schweiz oder im
+Fürstentum Liechtenstein.
 
 Art. 4
 
@@ -189,13 +188,13 @@ den Entzug zuständige Behörde keine Mutation vorgenommen hat.23
 23
 
 Eingefügt durch Ziff. I der V vom 3. Juli 2002 (AS 2002 3316). Fassung gemäss Ziff. I
-der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1685).
+der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007 (AS 2007 105).
 Eingefügt durch Ziff. I der V vom 3. Juli 2002 (AS 2002 3316). Fassung gemäss Ziff. I
-der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1685).
+der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007 (AS 2007 105).
 Eingefügt durch Ziff. I der V vom 3. Juli 2002 (AS 2002 3316). Fassung gemäss Ziff. I
-der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1685).
+der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007 (AS 2007 105).
 Eingefügt durch Ziff. I der V vom 3. Juli 2002 (AS 2002 3316). Fassung gemäss Ziff. I
-der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1685).
+der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007 (AS 2007 105).
 Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
 (AS 2006 1685).
 Eingefügt durch Ziff. I der V vom 3. Juli 2002 (AS 2002 3316). Fassung gemäss Ziff. I
@@ -273,7 +272,7 @@ j.
 
 Name und Wohnort.26
 
-2 Nach den selben Abfragekriterien erhalten die Verkehrspolizeien und Zollorgane
+2 Nach denselben Abfragekriterien erhalten die Verkehrspolizeien und Zollorgane
 
 Einsicht in die für die Kontrolle der Fahrberechtigungen erforderlichen Daten. Nicht
 erforderlich sind die Daten betreffend die medizinischen Kontrolluntersuchungen

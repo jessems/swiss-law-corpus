@@ -4,8 +4,8 @@ sr: "741.53"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/364"
 title: "Ordonnance du 23 août 2000 sur le registre des autorisations de conduire"
 lang: "fr"
-version: "2006-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/364/20061101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-364-20061101-fr-pdf-a.pdf"
+version: "2007-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/364/20070201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-364-20070201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur le registre des autorisations de conduire1
 
 741.53
 
-du 23 août 2000 (Etat le 9 mai 2006)
+du 23 août 2000 (Etat le 16 janvier 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 104c de la loi fédérale du 19 décembre 1958 sur la circulation routière2,
@@ -148,10 +148,10 @@ Registre des autorisations de conduire
 
 9. la date du dernier examen médical,
 10. la date du prochain examen médical,
-11.17 les actuels retraits de permis, refus, interdictions de faire usage et interdictions de circuler prononcés par des autorités suisses,
-12.18 les actuels retraits de permis, refus, interdictions de faire usage et interdictions de circuler prononcés par des autorités étrangères à l’encontre
-de personnes qui, domiciliées en Suisse, possèdent un permis étranger
-d’élève conducteur ou de conduire;
+11.17 les actuels retraits de permis, interdictions de faire usage et interdictions de circuler prononcés par les autorités suisses ou liechtensteinoises,
+12.18 les actuels retraits de permis, interdictions de faire usage et interdictions de circuler prononcés par des autorités étrangères à l’encontre de
+personnes qui, domiciliées en Suisse ou dans la Principauté de Liechtenstein, possèdent un permis étranger d’élève conducteur ou de
+conduire;
 f.
 
 Données relatives à la catégorie
@@ -160,11 +160,12 @@ Données relatives à la catégorie
 3. le lieu de l’examen (canton ou Etat),
 4. la date d’échéance,
 5. les restrictions,
-6.19 les actuels retraits, refus et interdictions de faire usage de certaines
-catégories prononcés par des autorités suisses,
-7.20 les actuels retraits, refus et interdictions de faire usage de certaines
-catégories prononcés par des autorités étrangères à l’encontre de personnes qui, domiciliées en Suisse, possèdent un permis étranger d’élève
-conducteur ou de conduire.
+6.19 les actuels retraits et interdictions de faire usage de certaines catégories
+décidés par les autorités suisses ou liechtensteinoises,
+7.20 les actuels retraits et interdictions de faire usage de certaines catégories
+prononcés par des autorités étrangères à l’encontre de personnes qui,
+domiciliées en Suisse et dans la Principauté de Liechtenstein, possèdent
+un permis étranger d’élève conducteur ou de conduire.
 
 Art. 4
 
@@ -188,13 +189,13 @@ ch. 11 et 12, et f, ch. 6 et 7).22
 22
 
 Introduit par le ch. I de l’O du 3 juillet 2002 (RO 2002 3316). Nouvelle teneur selon le
-ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1685).
+ch. I de l'O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 105).
 Introduit par le ch. I de l’O du 3 juillet 2002 (RO 2002 3316). Nouvelle teneur selon le
-ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1685).
+ch. I de l'O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 105).
 Introduit par le ch. I de l’O du 3 juillet 2002 (RO 2002 3316). Nouvelle teneur selon le
-ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1685).
+ch. I de l'O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 105).
 Introduit par le ch. I de l’O du 3 juillet 2002 (RO 2002 3316). Nouvelle teneur selon le
-ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1685).
+ch. I de l'O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 105).
 Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
 (RO 2006 1685).
 Introduit par le ch. I de l’O du 3 juillet 2002 (RO 2002 3316). Nouvelle teneur selon le
