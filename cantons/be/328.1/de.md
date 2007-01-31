@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "328.1"
 title: "Dekret betreffend die Gebühren in Strafsachen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/119473/de"
+version: "2007-02-01"
+source: "https://www.lexfind.ch/tolv/119496/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21656"
 format: "pdf"
 ---
@@ -166,34 +166,46 @@ Bei Erledigung durch Endurteil in der Hauptsache beträgt die Pauschalgebühr
 Taxpunkte
 a
 
-in Fällen der Gerichtspräsidentin 50 bis 300
+in Fällen der Gerichtspräsidentin
 oder des Gerichtspräsidenten
 In Fällen mit geringem Aufwand
 kann die Minimalgebühr bis auf
 die Hälfte herabgesetzt werden.
 
+250 bis 3 500 [Fassung vom 17. 1.
+
 b
 
-in Fällen des Kreisgerichts
+in Fällen des Kreisgerichtes
 
 250 bis 14 000
 
 c
 
 in Fällen des
-Wirtschaftsstrafgerichts
+Wirtschaftsstrafgerichtes
 
-3000 bis 30 000
+3 000 bis 30 000
+
+2007; durch die
+Redaktionskommission in
+Anwendung von Artikel 25 des
+Publikationsgesetzes berichtigt.]
 
 IVa. Gebühren bei Widerrufsverfahren und nachträglichen richterlichen Entscheiden [Eingefügt am
 14. 12. 2004]
 
+Art. 18a [Eingefügt am 14. 12. 2004]
+Gebühr
+Für Entscheide im Widerrufsverfahren (Art. 46 StGB) und für nachträgliche richterliche Entscheide
+gemäss Artikel 27 des Gesetzes vom 6. Oktober 1940 betreffend die Einführung des Schweizerischen
+Strafgesetzbuches (EG StGB [BSG 311.1]) wird eine Gebühr von 50 bis 2000 Taxpunkten erhoben.
 V. Gebühren im Rechtsmittelverfahren
+
 Art. 19
 Appellationsverfahren
 Für Beschlüsse, Verfügungen oder Entscheide im Appellationsverfahren sind zu beziehen
 Taxpunkte
-
 a
 
 in Fällen der Gerichtspräsidentin 50 bis 3500
@@ -282,7 +294,6 @@ beschliesst.
 nach Gesetz erfolgt, beträgt die Gebühr 50 bis 800 Taxpunkte. Sie ist auf Vorschlag der
 Staatsanwaltschaft durch das urteilende Gerichte festzusetzen.
 IX. Sonstige Gebühren
-
 Art. 25
 Kanzleigebühren, welche nicht in der Pauschalgebühr inbegriffen sind, werden bezogen
 Taxpunkte
@@ -426,8 +437,8 @@ Personen und der Übersetzerinnen oder Übersetzer über den tarifmässigen Höc
 angemessen erhöht werden. Vor der Festsetzung der Entschädigung ist die Zustimmung der Justiz-,
 Gemeinde- und Kirchendirektion einzuholen.
 XI. Übergangs- und Schlussbestimmungen
-Art. 32
 
+Art. 32
 Übergangsbestimmung
 Die Bestimmungen dieses Dekretes finden auf alle im Zeitpunkt des Inkrafttretens hängigen Geschäfte
 Anwendung.
@@ -465,3 +476,5 @@ Dekretes vom 7. November 1996 betreffend die Gebühren in Strafsachen mit indire
 Dekretes vom 10. Februar 1970 über das Normalbaureglement sowie des Dekretes vom 22.
 März 1994 über das Baubewilligungsverfahren (Baubewilligungsdekret, BewD) treten am 1.
 Januar 2007 in Kraft.
+17.1.2007 D
+BAG 07–24, in Kraft am 1. 2. 2007
