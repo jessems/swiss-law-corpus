@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Verordnung vom 19. Juni 1995 über die Typengenehmigung von Strassenfahrzeugen (TGV)"
 short: "TGV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20070101-de-pdf-a.pdf"
+version: "2007-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20070201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20070201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -32,7 +32,7 @@ Gegenstand und Geltungsbereich
 1 Diese Verordnung regelt das Typengenehmigungsverfahren für dem SVG unter-
 
 stehende Fahrzeuge, Fahrgestelle, Fahrzeugsysteme, Fahrzeugteile, Ausrüstungsgegenstände und Schutzvorrichtungen für Fahrzeugbenützer.
-2 …3
+2 ...3
 
 Art. 2
 
@@ -101,9 +101,7 @@ Fahrzeugsysteme: alle Systeme für einen Fahrzeugtyp, welche technische
 Vorschriften erfüllen müssen, wie die Bremsanlage oder die Einrichtungen
 zur Abgasreinigung;
 
-k.7 Hersteller oder Herstellerin: die Person oder Stelle, die gegenüber der
-Typengenehmigungsbehörde für alle Belange des Typengenehmigungsverfahrens sowie für die Sicherstellung der Übereinstimmung der Produktion
-verantwortlich ist. Sie muss nicht direkt an allen Herstellungsphasen des
+k.7 Hersteller oder Herstellerin: die Person oder Stelle, die gegenüber der Typengenehmigungsbehörde für alle Belange des Typengenehmigungsverfahrens sowie für die Sicherstellung der Übereinstimmung der Produktion verantwortlich ist. Sie muss nicht direkt an allen Herstellungsphasen des
 Fahrzeugs, Systems oder Fahrzeugteils, das Gegenstand des Typengenehmigungsverfahrens ist, beteiligt sein;
 l.8
 
@@ -170,8 +168,8 @@ Befreiung von der Typengenehmigung
 1 Zum Eigengebrauch importierte Fahrzeuge und Fahrgestelle sind von der Typen-
 
 genehmigung befreit und können bei der kantonalen Zulassungsstelle direkt angemeldet werden.13
-1bis …14
-2 …15
+1bis ...14
+2 ...15
 3 Von der Typengenehmigung befreit sind für schweizerische Hersteller jährlich
 
 höchstens fünf von ihnen hergestellte Fahrzeuge oder Fahrgestelle des gleichen
@@ -531,7 +529,13 @@ Prüfunterlagen und -vorschriften
 Die Prüfvorschriften und -unterlagen richten sich nach der Verordnung vom 19. Juni
 1995 über die technischen Anforderungen an Strassenfahrzeuge (VTS)48 sowie den
 darin aufgeführten EG-Richtlinien und ECE-Reglementen.
+Art. 20
 
+Vorführung
+
+1 Der Gesuchsteller oder die Gesuchstellerin führt den angemeldeten Gegenstand in
+
+Originalausführung oder unter Angabe der bereits vorgenommenen Änderungen vor.
 40
 41
 42
@@ -561,15 +565,8 @@ SR 741.41
 
 Typengenehmigung von Strassenfahrzeugen
 
-Art. 20
-
 741.511
 
-Vorführung
-
-1 Der Gesuchsteller oder die Gesuchstellerin führt den angemeldeten Gegenstand in
-
-Originalausführung oder unter Angabe der bereits vorgenommenen Änderungen vor.
 2 Er oder Sie ist für den serienkonformen und betriebssicheren Zustand des Prüf-
 
 gegenstandes und, wenn auf dem Anmeldeformular verlangt, auch für das sichere
@@ -577,7 +574,7 @@ Anbringen der Ladung verantwortlich.
 3 Fahrzeuge, Fahrgestelle und Fahrzeugsysteme sind von einer Person vorzuführen,
 
 die über die technische Beschaffenheit und die Ausrüstung Auskunft erteilen kann.
-…49.
+...49.
 Art. 2150
 
 Ort der technischen Prüfung
@@ -610,24 +607,25 @@ Konformitätszeichen
 1 Die Genehmigungsstelle erteilt für Fahrzeugteile, Ausrüstungsgegenstände oder
 
 Schutzvorrichtungen gleichzeitig mit der Typengenehmigung ein Konformitätszeichen, das auf allen in den Verkehr kommenden, genehmigten Gegenständen unverwischbar angebracht werden muss.
+2 Die
+
+Importeure von Fahrzeugteilen, Ausrüstungsgegenständen oder Schutzvorrichtungen müssen, auch wenn für den betreffenden Gegenstand ein Konformitätszeichen vorliegt, gewährleisten, dass die Typengenehmigung erteilt ist.52
 
 49
 50
 51
+52
 
 Satz aufgehoben durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
 Fassung gemäss Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
 Aufgehoben durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
+Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
 
 9
 
 741.511
 
 Strassenverkehr
-
-2 Die
-
-Importeure von Fahrzeugteilen, Ausrüstungsgegenständen oder Schutzvorrichtungen müssen, auch wenn für den betreffenden Gegenstand ein Konformitätszeichen vorliegt, gewährleisten, dass die Typengenehmigung erteilt ist.52
 
 3. Kapitel: Konformitätsüberprüfung
 Art. 26
@@ -668,8 +666,7 @@ Negatives Prüfergebnis
 genehmigten Typ entspricht, so muss der Inhaber oder die Inhaberin der Typengenehmigung dem Bundesamt innert 30 Tagen mitteilen, ob er oder sie:
 a.
 
-das Prüfergebnis anerkennt und sich zu einer Rückruf-, Kontroll- und
-Instandstellungsaktion nach Artikel 29 verpflichtet; oder
+das Prüfergebnis anerkennt und sich zu einer Rückruf-, Kontroll- und Instandstellungsaktion nach Artikel 29 verpflichtet; oder
 
 b.
 
@@ -678,14 +675,13 @@ die Durchführung einer endgültigen Stichprobe nach Artikel 30 verlangt.
 2 In gleicher Weise wird auch aufgrund des negativen Ergebnisses einer ausländi-
 
 schen Konformitätsüberprüfung vorgegangen.
-52
+
 53
 54
 55
 
 10
 
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
 Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
 (AS 2007 95).
 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
@@ -702,8 +698,7 @@ Rückruf-, Kontroll- und Instandstellungsaktionen
 
 1 Entspricht der geprüfte Gegenstand nicht dem genehmigten Typ, muss der Inhaber
 
-oder die Inhaberin der Typengenehmigung alle von ihm oder ihr in Verkehr
-gebrachten oder zum Verkauf bereitgestellten Gegenstände des gleichen Typs zurückrufen, kontrollieren und instand stellen.
+oder die Inhaberin der Typengenehmigung alle von ihm oder ihr in Verkehr gebrachten oder zum Verkauf bereitgestellten Gegenstände des gleichen Typs zurückrufen, kontrollieren und instand stellen.
 2 Der Inhaber oder die Inhaberin der Typengenehmigung hat die Rückruf-, Kontroll-
 
 und Instandstellungsaktion in höchstens zwölf Monaten seit der Anordnung durchzuführen. Das Bundesamt ist laufend über den Stand der Arbeiten zu informieren.
@@ -781,8 +776,7 @@ Schutzvorrichtungen mit ausländischen Konformitätszeichen nicht auf den Markt
 gebracht werden dürfen, wenn:
 a.
 
-die verlangten Nachweise, Informationen oder Gegenstände nicht innert
-angemessener Frist zur Verfügung gestellt werden; oder
+die verlangten Nachweise, Informationen oder Gegenstände nicht innert angemessener Frist zur Verfügung gestellt werden; oder
 
 b.
 
@@ -844,11 +838,10 @@ Gebührenzuschlag
 
 Das Bundesamt kann Zuschläge bis zu 50 Prozent auf der Gebühr nach Anhang 3
 erheben, namentlich wenn:
-a.60 Amtshandlungen auf begründetes Ersuchen des Antragstellers oder der
-Antragstellerin ausnahmsweise prioritär behandelt werden;
+a.60 Amtshandlungen auf begründetes Ersuchen des Antragstellers oder der Antragstellerin ausnahmsweise prioritär behandelt werden;
 b.
 
-…61
+...61
 
 c.
 
@@ -857,7 +850,7 @@ Zeitaufwand benötigt;
 
 d.
 
-…62
+...62
 
 Art. 38
 
@@ -961,13 +954,13 @@ Typengenehmigung von Strassenfahrzeugen
 
 741.511
 
-5. Kapitel: Strafbestimmungen64
-Art. 4365
+5. Kapitel: Strafbestimmungen64 65
+Art. 4366
 Art. 44
 
-…66
+... 67
 
-Mit Busse wird bestraft, sofern keine strengere Strafbestimmung anwendbar ist:67
+Mit Haft oder Busse wird bestraft, sofern keine strengere Strafbestimmung anwendbar ist:
 a.
 
 wer im Rahmen des Typengenehmigungsverfahrens unrichtige oder unvollständige Angaben macht;
@@ -976,8 +969,7 @@ b.
 
 wer an typengenehmigten Fahrzeugen oder Gegenständen Änderungen vornimmt, ohne dies zu melden;
 
-c.68 wer mehr als die in Artikel 4 Absätze 1–3 festgelegte Anzahl Fahrzeuge
-oder Fahrgestelle in Verkehr bringt.
+c.68 wer mehr als die in Artikel 4 Absätze 1–3 festgelegte Anzahl Fahrzeuge oder Fahrgestelle in Verkehr bringt.
 
 6. Kapitel: Schlussbestimmungen
 Art. 45
@@ -1004,20 +996,20 @@ Personen und Fahrzeugen zum Strassenverkehr (VZV) werden aufgehoben.
 66
 
 67
+
 68
 69
 70
 
 Fassung gemäss Ziff. II 65 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
 (AS 2006 4705).
-Aufgehoben durch Ziff. II 65 der V vom 8. Nov. 2006 über die Anpassung von
-Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
-1. Jan. 2007 (AS 2006 4705).
-Aufgehoben durch Ziff. II 65 der V vom 8. Nov. 2006 über die Anpassung von
-Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
-1. Jan. 2007 (AS 2006 4705).
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+Aufgehoben durch Ziff. II 65 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan.
+2007 (AS 2006 4705).
+Aufgehoben durch Ziff. II 65 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan.
+2007 (AS 2006 4705).
 Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
 (AS 2007 95).
 Fassung gemäss Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
@@ -1091,7 +1083,7 @@ Schweiz das entsprechende Reglement ratifiziert hat.
 Lichter
 – obligatorische und fakultative Beleuchtungs- und optische Warnvorrichtungen;
 – automatische Licht-Ein- und Umschaltgeräte;
-
+– Vorrichtungen für Blendschutz und zur Änderung der Lichtwirkung;
 Bereinigt gemäss Ziff. II Abs. 1 der V vom 2. Sept. 1998 (AS 1998 2501), Ziff. II Abs. 2
 der V vom 6. Sept. 2000 (AS 2000 2291), Ziff. I der V vom 3. Juli 2002 (AS 2002 3309),
 Ziff. II der V vom 21. Aug. 2002 (AS 2002 3310), Art. 29 Abs. 2 Ziff. 5 der V vom 29.
@@ -1105,11 +1097,9 @@ SR 741.41
 
 741.511
 –
-–
 
 Strassenverkehr
 
-Vorrichtungen für Blendschutz und zur Änderung der Lichtwirkung;
 vorgeschriebene Rückstrahler.
 
 Ausgenommen sind:
@@ -1185,9 +1175,11 @@ Funkfernbedienungen
 
 Bundesamt für Metrologie (metas) Lichter, Rückstrahler und Signalvorrichtungen
 Lindenweg 50
-sowie Geschwindigkeitsbegrenzer, Fahrt3084 Wabern
-schreiber, Restwegschreiber und Funktionsprüfungen von Einlageblättern für Fahrtschreiber und von Fahrtschreiberkarten und
-Druckerpapier zum digitalen Fahrtschreiber
+sowie Geschwindigkeitsbegrenzer, Fahrtschrei3084 Wabern
+ber, Restwegschreiber und Funktionsprüfungen
+von Einlageblättern für Fahrtschreiber und von
+Fahrtschreiberkarten und Druckerpapier zum
+digitalen Fahrtschreiber
 Eidgenössisches Gefahrengutinspektorat (EGI) oder Verein für
 technische Inspektionen (SVTI)
 Richtistrasse 15
@@ -1333,7 +1325,7 @@ Zusatzkarte, Ergänzungen, Nachträge und Korrekturen
 
 2
 
-…
+...
 
 3
 
@@ -1417,11 +1409,11 @@ und gilt für Aufwendungen, die nicht dem üblichen Prüfungsumfang entsprechen.
 
 6
 
-…
+...
 
 7
 
-…
+...
 
 8
 
@@ -1430,7 +1422,7 @@ Die Gebühr beträgt für:
 
 8.1
 
-…
+...
 
 8.2
 

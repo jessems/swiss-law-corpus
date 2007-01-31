@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Ordonnance du 19 juin 1995 sur la réception par type des véhicules routiers (ORT)"
 short: "ORT"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20070101-fr-pdf-a.pdf"
+version: "2007-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20070201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20070201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -965,15 +965,15 @@ ral fait valoir sa créance à l’égard de l’assujetti.
 
 Chapitre 5
 
-Dispositions pénales64
+Dispositions pénales64 65
 
-Art. 4365
+Art. 4366
 Art. 44
 
-... 66
+... 67
 
-Est punie de l’amende, pour autant qu’aucune autre disposition pénale plus sévère ne
-soit applicable, toute personne qui:67
+Est punie des arrêts ou de l’amende, pour autant qu’aucune autre disposition pénale
+plus sévère ne soit applicable, toute personne qui:68
 a.
 
 fournit des indications erronées ou incomplètes dans le cadre de la procédure
@@ -984,7 +984,7 @@ b.
 entreprend des modifications sur des véhicules ou des objets dont le type a
 été réceptionné, sans les annoncer;
 
-c.68 met sur le marché plus de véhicules ou de châssis que le nombre fixé à
+c.69 met sur le marché plus de véhicules ou de châssis que le nombre fixé à
 l’art. 4, al. 3.
 
 64
@@ -994,19 +994,24 @@ l’art. 4, al. 3.
 66
 
 67
+
 68
+69
 
 14
 
 Nouvelle teneur selon le ch. II 65 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
 du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
 1er janv. 2007 (RO 2006 4705).
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
 Abrogé par le ch. II 65 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
 (RO 2006 4705).
 Abrogé par le ch. II 65 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
 (RO 2006 4705).
-Nouvelle teneur selon l'art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007
+(RO 2007 95).
 Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007
 (RO 2007 95).
 
@@ -1024,7 +1029,7 @@ Exécution
 
 1 L’office fédéral peut édicter des directives et des instructions pour régler les moda-
 
-lités relatives à l’exécution de la présente ordonnance. Il peut autoriser des dérogations dans des cas particuliers.69
+lités relatives à l’exécution de la présente ordonnance. Il peut autoriser des dérogations dans des cas particuliers.70
 2 Il peut régler, en plus de la vérification de conformité selon l’art. 26 et suivants, la
 
 surveillance des véhicules immatriculés.
@@ -1032,7 +1037,7 @@ Art. 46
 
 Abrogation du droit en vigueur
 
-Les art. 98 à 104 de l’ordonnance du 27 octobre 1976 réglant l’admission des personnes et des véhicules à la circulation routière (OAC)70 sont abrogés.
+Les art. 98 à 104 de l’ordonnance du 27 octobre 1976 réglant l’admission des personnes et des véhicules à la circulation routière (OAC)71 sont abrogés.
 Art. 47
 
 Dispositions transitoires
@@ -1049,8 +1054,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1995.
 
-69
 70
+71
 
 Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
 RS 741.51
@@ -1061,7 +1066,7 @@ RS 741.51
 
 Circulation routière
 
-Annexe 171
+Annexe 172
 (art. 3)
 
 Véhicules et objets soumis à la réception par type
@@ -1081,7 +1086,7 @@ légers à moteur, les quadricycles à moteur, les tricycles à moteur, les cycl
 Font exception:
 – les trolleybus;
 – les véhicules militaires au sens de l’ordonnance du 11 février 2004 sur
-la circulation militaire (OCM)72, si des dérogations à l’OETV73 sont
+la circulation militaire (OCM)73, si des dérogations à l’OETV74 sont
 prévues;
 – les véhicules des personnes qui bénéficient de privilèges et d’immunités
 diplomatiques;
@@ -1103,10 +1108,10 @@ base d’un règlement CEE ratifié par la Suisse.
 
 2.1
 
-71
-
 72
+
 73
+74
 
 16
 
@@ -1184,7 +1189,7 @@ selon l’art. 101 OETV;
 
 Circulation routière
 
-Annexe 274
+Annexe 275
 (art. 5, 18 et 21)
 
 1. Organes de réception
@@ -1204,7 +1209,7 @@ de protection pour les utilisateurs d’un véhicule
 selon l’annexe 1, pour autant qu’ils ne soient
 pas expertisés par un autre organe mentionné
 ci-après, expertises des émissions de fumées et
-expertises selon l’art. 41, al. 4 et 5, OETV75
+expertises selon l’art. 41, al. 4 et 5, OETV76
 
 Office fédéral de la
 communication (OFCOM)
@@ -1247,8 +1252,8 @@ des émissions de gaz d’échappement et
 de fumées et mesure de la consommation
 de carburant
 
-74
 75
+76
 
 18
 
@@ -1307,8 +1312,8 @@ du gaz et des eaux (SSIGE) ou
 Inspection Technique de l’Industrie à l’exception du récipient à gaz, de ses
 soupapes, dispositifs de sécurité et des éléments
 gazière Suisse (ITIGS)
-Grütlistrasse 44
 de fixation
+Grütlistrasse 44
 8002 Zurich
 Association suisse pour la
 technique du soudage (ASS)
@@ -1347,7 +1352,7 @@ Expertise électrotechnique des véhicules
 
 Circulation routière
 
-Annexe 376
+Annexe 377
 (art. 32)
 
 Emoluments
@@ -1412,12 +1417,12 @@ rapports d’expertise des véhicules. Les rapports d’expertise qui
 n’en sont pas munis sont renvoyés. L’émolument additionnel
 pour les cyclomoteurs et les véhicules qui leur sont assimilés est
 perçu par l’organe de réception auprès du titulaire de la réception
-par type, conformément à des listes ad hoc (art. 92, al. 4, OAC77).
+par type, conformément à des listes ad hoc (art. 92, al. 4, OAC78).
 L’office fédéral peut consulter la déclaration de douane.
 
-76
-
 77
+
+78
 
 20
 
@@ -1526,9 +1531,9 @@ du travail
 
 Circulation routière
 
-Annexe 478
+Annexe 479
 
-78
+79
 
 22
 
@@ -1538,10 +1543,10 @@ Abrogée par le ch. II al. 3 de l’O du 29 nov. 2006, avec effet au 1er fév. 2
 Réception par type des véhicules routiers
 
 741.511
-Annexe 579
+Annexe 580
 (art. 8)
 
-79
+80
 
 Abrogée par le ch. II al. 3 de l’O du 6 sept. 2000 (RO 2000 2291).
 
