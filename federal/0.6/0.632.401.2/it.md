@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protocollo n. 2 del 22 luglio 1972 riguardante taluni prodotti agricoli trasformati"
 lang: "it"
-version: "2006-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20060201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20060201-it-pdf-a.pdf"
+version: "2007-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20070201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20070201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 3 ottobre 19722
 Ratificazione svizzera comunicata il 21 dicembre 1972
 Entrato in vigore per la Svizzera il 1° gennaio 1973
 
-(Stato 11 aprile 2006)
+(Stato 1° febbraio 2007)
 
 Art. 1
 
@@ -199,7 +199,6 @@ congelati, diversi dai prodotti della voce 2006:
 – – sotto forma di farina, semolino o fiocchi
 Altri ortaggi e legumi preparati o conservati ma non nell’aceto o acido acetico, non
 congelati, diversi dai prodotti della voce 2006:
-– Patate:
 
 .10
 ex .10
@@ -225,7 +224,7 @@ ex .90
 .10
 ex .10
 2005
-.20
+
 6
 
 4
@@ -241,9 +240,11 @@ Codice SA
 
 Denominazione dei prodotti
 
+.20
 ex .20
 2008
 
+– Patate:
 – – sotto forma di farina, semolino o fiocchi
 Frutta ed altre parti commestibili di piante, altrimenti preparate o conservate, con o
 senza aggiunta di zuccheri o di altri dolcificanti o di alcole, non nominate né
@@ -251,12 +252,12 @@ comprese altrove:
 – Frutta a guscio, arachidi ed altri semi, anche mescolati tra loro:
 – – Arachidi:
 – – Burro di arachidi
-Estratti, essenze e concentrati di caffè, di tè o di mate e preparazioni a base di questi
-prodotti o a base di caffè, tè o mate; cicoria torrefatta ed altri succedanei torrefatti
-del caffè e loro estratti, essenze e concentrati:
-– Estratti, essenze e concentrati di caffè e preparazioni a base di questi estratti,
-essenze o concentrati, o a base di caffè:
-– – Preparazioni a base di estratti, essenze o concentrati, o a base di caffè:
+Estratti, essenze e concentrati di caffé, di tè o di mate e preparazioni a base di questi
+prodotti o a base di caffé, tè o mate; cicoria torrefatta ed altri succedanei torrefatti
+del caffé e loro estratti, essenze e concentrati:
+– Estratti, essenze e concentrati di caffé e preparazioni a base di questi estratti,
+essenze o concentrati, o a base di caffé:
+– – Preparazioni a base di estratti, essenze o concentrati, o a base di caffé:
 – – – Aventi tenore, in peso, di materie grasse provenienti dal latte uguale o
 superiore a 1,5 %, di proteine provenienti dal latte uguale o superiore a
 2,5 %, di zuccheri uguale o superiore a 5 %, o di amido uguale o superiore
@@ -264,7 +265,7 @@ a 5 %.
 – Estratti, essenze e concentrati di tè o di mate e preparazioni a base di questi
 estratti, essenze o concentrati o a base di tè o di mate:
 – – Aventi tenore, in peso, di materie grasse provenienti dal latte uguale o
-superiore a 1,5%, di proteine provenienti dal latte uguale o superiore a
+superiore a 1,5 %, di proteine provenienti dal latte uguale o superiore a
 2,5 %, di zuccheri uguale o superiore a 5 %, o di amido uguale o superiore
 a5%
 Preparazioni per salse e salse preparate; condimenti composti; farina di senapa e
@@ -277,8 +278,8 @@ preparazioni alimentari composte omogeneizzate
 Gelati, anche contenenti cacao
 Preparazioni alimentari non nominate né comprese altrove:
 – Concentrati di proteine e sostanze proteiche testurizzate:
-– – Contenenti più dell’1% di materie grasse provenienti dal latte, di altre
-materie grasse o più del 5% di zuccheri
+– – Contenenti più dell’1 % di materie grasse provenienti dal latte, di altre
+materie grasse o più del 5 % di zuccheri
 – altri
 Acque, comprese le acque minerali e le acque gassate, con aggiunta di zuccheri o di
 altri dolcificanti o aromatizzate, e altre bevande non alcoliche, esclusi i succhi di
@@ -575,8 +576,6 @@ Lieviti (vivi o morti): altri microorganismi monocellulari morti (esclusi i vacc
 della voce 3002); lieviti in polvere, preparati:
 – Lieviti vivi (diversi dai lieviti di panificazione e da quelli per l’alimentazione
 animale)
-– Lieviti morti; altri microrganismi monocellulari morti, per uso diverso
-dall’alimentazione animale
 
 2001
 .90
@@ -608,7 +607,6 @@ ex .20
 .30
 2102
 ex .10
-ex .20
 
 8
 
@@ -618,6 +616,7 @@ Prot. n. 2
 
 Codice SA
 
+ex .20
 .30
 2103
 .10
@@ -647,6 +646,8 @@ ex.90
 
 Denominazione dei prodotti
 
+– Lieviti morti; altri microrganismi monocellulari morti, per uso diverso
+dall’alimentazione animale
 – Lieviti in polvere preparati
 Preparazioni per salse e salse preparate; condimenti composti; farina di senapa e
 senapa preparata:
@@ -704,11 +705,11 @@ Latte intero in polvere
 Latte scremato in polvere
 Burro
 Zucchero bianco
-Uova1
+Uovaa
 Patate fresche
-Grasso vegetale2
-1
-2
+Grasso vegetaleb
+a
+b
 
 8
 
@@ -729,43 +730,43 @@ CHF per 100 kg netti
 
 CHF per 100 kg netti
 
-55,36
-35,39
-48,45
-26,48
-29,42
-99,96
-583,10
-456,50
-897,00
+51,36
+34,12
+45,04
+27,61
+30,46
+95,50
+653,33
+457,33
+905,00
 0,00
 255,00
 42,00
 390,00
 
-17,88
-26,51
-17,82
-20,33
-20,67
-37,36
-370,70
-315,29
-433,29
+23,54
+28,22
+23,16
+20,78
+24,85
+48,26
+354,29
+304,39
+406,98
 0,00
 205,50
 21,00
 160,00
 
-37,48
-8,88
-30,63
-6,15
-8,75
-62,60
-212,40
-141,21
-463,71
+27,80
+5,90
+21,90
+6,85
+5,60
+47,25
+299,05
+152,95
+498,00
 0,00
 49,50
 21,00
@@ -776,8 +777,8 @@ il coefficiente 0,85.
 Prezzi dei grassi vegetali (destinati all’industria dei prodotti da forno e alimentare) aventi
 un tenore di materia grassa pari al 100 %.
 
-Nuovo testo giusta l’art. 1 della Dec. n. 1/2006 del Comitato misto del 31 gen. 2006
-(RU 2006 1159).
+Nuovo testo giusta l’art. 1 della Dec. n. 1/2007 del Comitato misto del 31 gen. 2007
+(RU 2007 4125).
 
 0.632.401.2
 
@@ -797,6 +798,12 @@ Importi di base per le materie prime di origine agricola presi in considerazione
 per il calcolo degli elementi agricoli:
 Materia prima agricola
 
+Importo di base applicato Importo di base
+dall’entrata in vigore
+applicato tre anni
+dopo l’entrata in
+vigore
+
 Frumento tenero
 Frumento duro
 Segala
@@ -810,65 +817,8 @@ Zucchero bianco
 Uova
 Patate fresche
 Grasso vegetale
-1
 
-9
-
-Importo di base applicato Importo di base
-dall’entrata in vigore
-applicato tre anni
-dopo l’entrata in
-vigore
-CHF per 100 kg netti
-
-CHF per 100 kg netti
-
-34,00
-8,00
-28,00
-6,00
-8,00
-54,00
-191,00
-127,00
-464,001
-0,00
-36,00
-19,00
-207,00
-
-32,00
-8,00
-26,00
-5,00
-7,00
-51,00
-181,00
-120,00
-464,001
-0,00
-36,00
-18,00
-196,00
-
-Tenuto conto delle sovvenzioni accordate al burro nel quadro del regolamento
-della Commissione (CE) 2571/97 del 15 dic. 1997, l’importo di base applicato al
-burro non è ridotto rispetto alla differenza di prezzo di cui alla tabella III.
-
-Aggiornata dall’art. 1 delle Dec. n. 1/2006 del Comitato misto del 31 gen. 2006
-(RU 2006 1159) e n. 2/2006 del Comitato misto del 31 gen. 2006 (RU 2006 1163).
-
-11
-
-0.632.401.2
 c)
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Il dazio doganale per i prodotti elencati nella tabella che segue è pari a zero.
-Voce tariffaria svizzera10
-
-Osservazioni
 
 1901.9099
 1904.9020
@@ -886,24 +836,73 @@ ex 2202.9090
 2208.9010
 2208.9099
 
-d)
-
-2208.9021
-2208.9022
-
 10
 
-12
+CHF per 100 kg netti
+
+25,00
+5,00
+20,00
+6,00
+5,00
+43,00
+269,00
+138,00
+473,00
+0,00
+36,00
+19,00
+207,00
+
+24,00
+5,00
+19,00
+6,00
+5,00
+40,00
+254,00
+130,00
+448,00
+0,00
+36,00
+18,00
+196,00
+
+Il dazio doganale per i prodotti elencati nella tabella che segue è pari a zero.
+Voce tariffaria svizzera10
+
+9
+
+CHF per 100 kg netti
+
+Osservazioni
+
+Diverse dal «chutney» di mango liquido
 
 Contenenti componenti del latte delle voci 0401 e 0402
+
+Aggiornata dall’art. 1 delle Dec. n. 1/2006 del Comitato misto del 31 gen. 2006
+(RU 2006 1159), n. 2/2006 del Comitato misto del 31 gen. 2006 (RU 2006 1163) e n.
+1/2007 del Comitato misto del 31 gen. 2007 (RU 2007 4125).
+RS 632.10, All.
+
+11
+
+0.632.401.2
+d)
 
 Con l’applicazione del presente protocollo i dazi doganali per i prodotti
 elencati nella tabella qui di seguito sono ridotti a zero in tre fasi annue uguali.
 Voce tariffaria svizzera
 
+2208.9021
+2208.9022
+
 e)
 
-Diverse dal «chutney» di mango liquido
+12
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
 Dazio applicato
 dall’entrata in vigore
@@ -929,11 +928,8 @@ CHF per 100 kg lordi
 Zero
 Zero
 
-Le voci tariffarie indicate nella presente tabella si riferiscono a quelle applicabili in Svizzera il 1° gennaio 2002. Fermo restando l’articolo 12
-dell’Accordo, i cambiamenti eventualmente apportati alla nomenclatura
-doganale non modificano i termini della presente tabella.
-
-RS 632.10 all.
+Le voci tariffarie indicate nella presente tabella si riferiscono a quelle applicabili in Svizzera il 1° gennaio 2002. Fermo restando l’articolo 12 dell’Accordo, i cambiamenti eventualmente apportati alla nomenclatura doganale
+non modificano i termini della presente tabella.
 
 Appendice della tabella IV
 
@@ -950,13 +946,13 @@ tenero
 20
 8
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
 all’ 1 % e uguale o
 inferiore al 3 %
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
 al 3 %
 
 0403.9041
@@ -1048,28 +1044,28 @@ Ricette standard svizzere
 
 Prot. n. 2
 
-Con un tenore, in peso, di
-materie grasse uguale o
+Con un tenore, in peso,
+di materie grasse uguale o
 superiore al 39 % ma
 inferiore al 75 %
 
-Con un tenore, in peso, di
-materie grasse uguale o
+Con un tenore, in peso,
+di materie grasse uguale o
 superiore al 39 % ma
 inferiore al75 %
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
 al 10 % e uguale o
 inferiore al 15 %
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
 al 10 % e uguale o
 inferiore al 15 %
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
 al 10 % e uguale o
 inferiore al 15 %
 
@@ -1152,28 +1148,23 @@ vegetale
 
 0.632.401.2
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
 al 10 % e uguale o
 inferiore al 15 %
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
 al 10 % e uguale o
 inferiore al 15 %
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
 al 10 % e uguale o
 inferiore al 15 %
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
-al 10 % e uguale o
-inferiore al 15 %
-
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
 al 10 % e uguale o
 inferiore al 15 %
 
@@ -1191,6 +1182,18 @@ ex
 
 15
 
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
+al 10 % e uguale o
+inferiore al 15 %
+
+1517.1071
+
+Voce tariffaria Osservazioni
+svizzera
+
+Prot. n. 2
+
 Orzo
 
 Granturco Farina di
@@ -1202,13 +1205,6 @@ Kg di materia prima per 100 kg netti di prodotto finito
 Frumento Frumento Segala
 tenero
 duro
-
-1517.1071
-
-Voce tariffaria Osservazioni
-svizzera
-
-Prot. n. 2
 
 Latte
 intero in
@@ -1251,12 +1247,6 @@ vegetale
 
 0.632.401.2
 
-Orzo
-
-Granturco Farina di
-frumento
-tenero
-
 40
 
 1704.1030
@@ -1265,8 +1255,8 @@ tenero
 
 32
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
 al 10 % e uguale o
 inferiore al 15 %
 
@@ -1275,36 +1265,42 @@ ex
 
 1704.1020
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
 al 10 % e uguale o
 inferiore al 15 %
 
 ex
 1517.9061
 
+Granturco Farina di
+frumento
+tenero
+
 16
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
 al 10 % e uguale o
 inferiore al 15 %
 
 ex
 1517.9010
 
-1704.1010
-
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
-al 10 % e uguale o
-inferiore al 15 %
+Orzo
 
 Kg di materia prima per 100 kg netti di prodotto finito
 
 Frumento Frumento Segala
 tenero
 duro
+
+1704.1010
+
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
+al 10 % e uguale o
+inferiore al 15 %
 
 ex
 1517.1099
@@ -1489,17 +1485,17 @@ tenero
 
 1806.2015
 
-Avente tenore, in peso, di
-materie grasse superiore
-al 15 %
+Avente tenore, in peso,
+di materie grasse
+superiore al 15 %
 
 ex
 1806.2095
 
 18
 
-Avente tenore, in peso, di
-materie grasse uguale o
+Avente tenore, in peso,
+di materie grasse uguale o
 inferiore al 15 %
 
 ex
@@ -1511,9 +1507,9 @@ ex
 
 1806.2093
 
-Avente tenore, in peso, di
-materie grasse superiore
-al 15 %
+Avente tenore, in peso,
+di materie grasse
+superiore al 15 %
 
 20
 
@@ -1604,8 +1600,6 @@ vegetale
 
 0.632.401.2
 
-Orzo
-
 Granturco Farina di
 frumento
 tenero
@@ -1641,8 +1635,6 @@ tenero
 
 40
 
-12
-
 45
 
 45
@@ -1653,7 +1645,7 @@ tenero
 
 Zucchero
 
-1806.3111
+12
 
 2
 
@@ -1666,14 +1658,7 @@ Burro
 scremato
 in polvere
 
-55
-
-Avente tenore, in peso, di
-materie grasse superiore
-al 2 % e uguale o inferiore al 20 %
-
-ex
-1806.2097
+1806.3111
 
 6
 
@@ -1683,21 +1668,34 @@ Latte
 intero in
 polvere
 
-1806.2099
+55
 
-Avente tenore, in peso, di
-materie grasse superiore
-al 20 %
+Avente tenore, in peso,
+di materie grasse
+superiore al 2 % e uguale
+o inferiore al 20 %
 
-Avente tenore, in peso, di
-materie grasse superiore
-al 2 % e uguale o inferiore al 15 %
+ex
+1806.2097
+
+Orzo
 
 Kg di materia prima per 100 kg netti di prodotto finito
 
 Frumento Frumento Segala
 tenero
 duro
+
+1806.2099
+
+Avente tenore, in peso,
+di materie grasse
+superiore al 20 %
+
+Avente tenore, in peso,
+di materie grasse
+superiore al 2 % e uguale
+o inferiore al 15 %
 
 ex
 1806.2097
@@ -1738,28 +1736,29 @@ Granturco Farina di
 frumento
 tenero
 
-Avente tenore, in peso, di
-materie grasse superiore
-all’8 % e uguale o
-inferiore al 15 %
+Avente tenore, in peso,
+di materie grasse
+superiore all’8 % e
+uguale o inferiore al 15 %
 
 ex
 1806.9021
 
 20
 
-Avente tenore, in peso, di
-materie grasse superiore
-al 15 %
+Avente tenore, in peso,
+di materie grasse
+superiore al 15 %
 
 ex
 1806.9021
 
 1806.9019
 
-Avente tenore, in peso, di
-materie grasse superiore
-al 2 % e uguale o inferiore all’8 %
+Avente tenore, in peso,
+di materie grasse
+superiore al 2 % e uguale
+o inferiore all’8 %
 6
 
 6
@@ -1783,10 +1782,10 @@ ex
 
 8
 
-Avente tenore, in peso, di
-materie grasse superiore
-all’8 % e uguale o
-inferiore al 15 %
+Avente tenore, in peso,
+di materie grasse
+superiore all’8 % e
+uguale o inferiore al 15 %
 
 ex
 1806.9011
@@ -1801,9 +1800,9 @@ ex
 
 Zucchero
 
-Avente tenore, in peso, di
-materie grasse superiore
-al 15 %
+Avente tenore, in peso,
+di materie grasse
+superiore al 15 %
 
 6
 
@@ -1858,16 +1857,14 @@ vegetale
 
 0.632.401.2
 
-Orzo
-
 Granturco Farina di
 frumento
 tenero
 
 21
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
 all’ 1 % e uguale o
 inferiore all’ 1,5 %
 
@@ -1886,8 +1883,8 @@ ex
 
 40
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
 al 6 % e uguale o
 inferiore al 12 %
 
@@ -1902,8 +1899,8 @@ ex
 
 40
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
 al 3 % e uguale o
 inferiore al 6 %
 
@@ -1936,9 +1933,12 @@ polvere
 
 55
 
-Avente tenore, in peso, di
-materie grasse superiore
-al 2 % e uguale o inferiore all’8 %
+Avente tenore, in peso,
+di materie grasse
+superiore al 2 % e uguale
+o inferiore all’8 %
+
+Orzo
 
 Kg di materia prima per 100 kg netti di prodotto finito
 
@@ -1974,8 +1974,6 @@ vegetale
 
 0.632.401.2
 
-Orzo
-
 50
 55
 70
@@ -2008,23 +2006,25 @@ ex
 
 30
 
-50
-
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
-all’1 % e uguale o
-inferiore al 3 %
-
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
-all’1,5 % e uguale o
-inferiore al 3 %
-
 40
 
 Granturco Farina di
 frumento
 tenero
+
+50
+
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
+all’1 % e uguale o
+inferiore al 3 %
+
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
+all’1,5 % e uguale o
+inferiore al 3 %
+
+Orzo
 
 Kg di materia prima per 100 kg netti di prodotto finito
 
@@ -2119,10 +2119,8 @@ vegetale
 
 0.632.401.2
 
-Orzo
-
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
 al 3 % e uguale o
 inferiore al 6 %
 
@@ -2133,8 +2131,8 @@ ex
 
 55
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
 all’1 % e uguale o
 inferiore al 3 %
 
@@ -2149,34 +2147,36 @@ ex
 
 52
 
-50
-
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
-al 6 % e uguale o
-inferiore al 12 %
-
-ex
-1901.2083
-
-1901.2091
-
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
-al 3% e uguale o
-inferiore al 6%
-
 52
 
 Granturco Farina di
 frumento
 tenero
 
+50
+
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
+al 6 % e uguale o
+inferiore al 12 %
+
+ex
+1901.2083
+
+Orzo
+
 Kg di materia prima per 100 kg netti di prodotto finito
 
 Frumento Frumento Segala
 tenero
 duro
+
+1901.2091
+
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
+al 3% e uguale o
+inferiore al 6%
 
 ex
 1901.2083
@@ -2245,12 +2245,6 @@ vegetale
 
 0.632.401.2
 
-Orzo
-
-60
-
-1901.9019
-
 24
 
 5
@@ -2288,34 +2282,40 @@ polvere
 
 60
 
-1901.9018
+1901.9019
 
 1901.9022
 
 60
 
-1901.9012
+1901.9018
 
 166
 
 60
 
-1901.9011
+1901.9012
 
 1901.9021
 
-90
+60
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
-al 6 % e uguale o
-inferiore al 12 %
+1901.9011
 
 55
 
 Granturco Farina di
 frumento
 tenero
+
+90
+
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
+al 6 % e uguale o
+inferiore al 12 %
+
+Orzo
 
 Kg di materia prima per 100 kg netti di prodotto finito
 
@@ -2674,6 +2674,8 @@ vegetale
 
 0.632.401.2
 
+Orzo
+
 5
 
 5
@@ -2730,20 +2732,18 @@ Granturco Farina di
 frumento
 tenero
 
-1904.1090
-
-1904.1010
-
-Orzo
-
 Kg di materia prima per 100 kg netti di prodotto finito
 
 Frumento Frumento Segala
 tenero
 duro
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
+1904.1090
+
+1904.1010
+
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
 all’1 % e uguale o
 inferiore al 3 %
 
@@ -2808,10 +2808,8 @@ vegetale
 
 0.632.401.2
 
-Orzo
-
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
 al 3 % e uguale o
 inferiore al 6 %
 
@@ -2822,8 +2820,8 @@ ex
 
 50
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
 all’1 % e uguale o
 inferiore al 3 %
 
@@ -2840,31 +2838,33 @@ ex
 
 35
 
-Aventi tenore, in peso, di
-materie grasse provenienti dal latte superiore
+Granturco Farina di
+frumento
+tenero
+
+35
+
+Aventi tenore, in peso,
+di materie grasse provenienti dal latte superiore
 al 9 %
 
 ex
 1905.2010
 
-1905.2020
-
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
-al 3 % e uguale o
-inferiore al 9 %
-
-35
-
-Granturco Farina di
-frumento
-tenero
+Orzo
 
 Kg di materia prima per 100 kg netti di prodotto finito
 
 Frumento Frumento Segala
 tenero
 duro
+
+1905.2020
+
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
+al 3 % e uguale o
+inferiore al 9 %
 
 ex
 1905.2010
@@ -2921,33 +2921,24 @@ vegetale
 
 0.632.401.2
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
-al 6 % e uguale o
-inferiore al 15 %
-
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
 al 15 %
 
-Aventi tenore, in peso, di
-materie grasse superiore
-all’1 % e uguale o
+Aventi tenore, in peso,
+di materie grasse superiore all’1 % e uguale o
 inferiore al 3 %
 
-Aventi tenore, in peso, di
-materie grasse superiore
-al 3 % e uguale o
+Aventi tenore, in peso,
+di materie grasse superiore al 3 % e uguale o
 inferiore al 6 %
 
-Aventi tenore, in peso, di
-materie grasse superiore
-al 6 % e uguale o
+Aventi tenore, in peso,
+di materie grasse superiore al 6 % e uguale o
 inferiore al 15 %
 
-Aventi tenore, in peso, di
-materie grasse superiore
-al 15 %
+Aventi tenore, in peso,
+di materie grasse superiore al 15 %
 
 ex
 1905.3110
@@ -2965,6 +2956,19 @@ ex
 1905.3190
 
 29
+
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
+al 6 % e uguale o
+inferiore al 15 %
+
+ex
+1905.3110
+
+Voce tariffaria Osservazioni
+svizzera
+
+Prot. n. 2
 
 Orzo
 
@@ -2989,14 +2993,6 @@ Kg di materia prima per 100 kg netti di prodotto finito
 Frumento Frumento Segala
 tenero
 duro
-
-ex
-1905.3110
-
-Voce tariffaria Osservazioni
-svizzera
-
-Prot. n. 2
 
 Latte
 intero in
@@ -3343,8 +3339,8 @@ vegetale
 
 10
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte uguale o
+Avente tenore, in peso,
+di materie grasse provenienti dal latte uguale o
 superiore all’1,5 %, di
 proteine del latte uguale o
 superiore al 2,5 %, di
@@ -3373,8 +3369,8 @@ Uova
 
 Zucchero
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte uguale o
+Avente tenore, in peso,
+di materie grasse provenienti dal latte uguale o
 superiore all’1,5 %, di
 proteine del latte uguale o
 superiore al 2,5 %, di
@@ -3418,8 +3414,8 @@ svizzera
 
 Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte uguale o
+Avente tenore, in peso,
+di materie grasse provenienti dal latte uguale o
 superiore all’1,5 %, di
 proteine del latte uguale o
 superiore al 2,5 %, di
@@ -3442,12 +3438,12 @@ grasse provenienti da
 latte uguale o inferiore al
 3 %, non contenente altre
 materie grasse oppure
-avente tenore, in peso, di
-altre materie grasse
+avente tenore, in peso,
+di altre materie grasse
 uguale o inferiore al 3 %
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte uguale o
+Avente tenore, in peso,
+di materie grasse provenienti dal latte uguale o
 superiore all’1,5 %, di
 proteine del latte uguale o
 superiore al 2,5 %, di
@@ -3536,8 +3532,8 @@ latte uguale o inferiore al
 peso, di altre materie
 grasse superiore al 10 %
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
 al 3 % e uguale o
 inferiore al 7 %
 
@@ -3608,18 +3604,13 @@ vegetale
 
 0.632.401.2
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
-al 7 % e uguale o
-inferiore al 10 %
-
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
 al 10 % e uguale o
 inferiore al 13 %
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
 al 13 %
 
 ex
@@ -3627,6 +3618,8 @@ ex
 
 ex
 2105.0000
+
+Orzo
 
 35
 
@@ -3693,17 +3686,20 @@ Granturco Farina di
 frumento
 tenero
 
-2106.9021
-
-2106.1011
-
-Orzo
-
 Kg di materia prima per 100 kg netti di prodotto finito
 
 Frumento Frumento Segala
 tenero
 duro
+
+2106.9021
+
+2106.1011
+
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
+al 7 % e uguale o
+inferiore al 10 %
 
 ex
 2105.0000
@@ -3729,28 +3725,23 @@ vegetale
 
 0.632.401.2
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
-al 20 % e uguale o
-inferiore al 35 %
-
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
 al 35 % e uguale o
 inferiore al 50 %
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
 al 20 % e uguale o
 inferiore al 35 %
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
 al 35 % e uguale o
 inferiore al 50 %
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
 al 3 % e uguale o
 inferiore al 6 %
 
@@ -3768,6 +3759,17 @@ ex
 
 36
 
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
+al 20 % e uguale o
+inferiore al 35 %
+
+ex
+2106.9085
+
+Voce tariffaria Osservazioni
+svizzera
+
 Orzo
 
 Granturco Farina di
@@ -3779,12 +3781,6 @@ Kg di materia prima per 100 kg netti di prodotto finito
 Frumento Frumento Segala
 tenero
 duro
-
-ex
-2106.9085
-
-Voce tariffaria Osservazioni
-svizzera
 
 Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
@@ -3829,29 +3825,23 @@ vegetale
 
 0.632.401.2
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
-al 6 % e uguale o
-inferiore al 12 %
-
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
 al 12 % e uguale o
 inferiore al 20 %
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
 all’1 % e uguale o
 inferiore al 1,5 %
 
-Avente tenore, in peso, di
-materie grasse provenienti dal latte superiore
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
 all’1,5 % e uguale o
 inferiore al 3 %
 
-Avente tenore, in peso, di
-materie grasse superiore
-al 40 % e uguale o
+Avente tenore, in peso,
+di materie grasse superiore al 40 % e uguale o
 inferiore al 60 %
 
 ex
@@ -3868,6 +3858,19 @@ ex
 
 37
 
+Avente tenore, in peso,
+di materie grasse provenienti dal latte superiore
+al 6 % e uguale o
+inferiore al 12 %
+
+ex
+2106.9087
+
+Voce tariffaria Osservazioni
+svizzera
+
+Prot. n. 2
+
 Orzo
 
 Granturco Farina di
@@ -3879,14 +3882,6 @@ Kg di materia prima per 100 kg netti di prodotto finito
 Frumento Frumento Segala
 tenero
 duro
-
-ex
-2106.9087
-
-Voce tariffaria Osservazioni
-svizzera
-
-Prot. n. 2
 
 10
 
@@ -3945,15 +3940,9 @@ vegetale
 
 0.632.401.2
 
-Orzo
-
-Granturco Farina di
-frumento
-tenero
-
-Avente tenore, in peso, di
-materie grasse superiore
-al 5 % e uguale o inferiore al 10 %
+Avente tenore, in peso,
+di materie grasse superiore al 5 % e uguale o
+inferiore al 10 %
 
 ex
 2106.9093
@@ -3970,37 +3959,7 @@ ex
 
 10
 
-35
-
-35
-
-25
-
-35
-
-Avente tenore, in peso, di
-materie grasse superiore
-all’1 % e uguale o
-inferiore al 5 %
-
-ex
-2106.9093
-
 15
-
-25
-
-Zucchero
-
-2106.9095
-
-Avente tenore, in peso, di
-materie grasse superiore
-al 25 % e uguale o
-inferiore al 40 %
-
-ex
-2106.9092
 
 15
 
@@ -4011,31 +3970,64 @@ Burro
 scremato
 in polvere
 
-60
+35
 
-Avente tenore, in peso, di
-materie grasse superiore
-al 10 % e uguale o
-inferiore al 25 %
+35
+
+25
+
+25
+
+Zucchero
+
+35
+
+Avente tenore, in peso,
+di materie grasse superiore all’1 % e uguale o
+inferiore al 5 %
 
 ex
-2106.9092
+2106.9093
 
 Latte
 intero in
 polvere
 
-2106.9094
+2106.9095
 
-Avente tenore, in peso, di
-materie grasse
-superiore al 60 %
+Avente tenore, in peso,
+di materie grasse superiore al 25 % e uguale o
+inferiore al 40 %
+
+ex
+2106.9092
+
+Granturco Farina di
+frumento
+tenero
+
+60
+
+Avente tenore, in peso,
+di materie grasse superiore al 10 % e uguale o
+inferiore al 25 %
+
+ex
+2106.9092
+
+Orzo
 
 Kg di materia prima per 100 kg netti di prodotto finito
 
 Frumento Frumento Segala
 tenero
 duro
+
+2106.9094
+
+Avente tenore, in peso,
+di materie grasse
+superiore al 60 %
 
 ex
 2106.9091
@@ -4154,8 +4146,7 @@ Disposizioni in tema di cooperazione amministrativa
 ai fini dell’attuazione e del controllo del trattamento preferenziale concesso ai sensi
 del presente protocollo e sottolineano il loro impegno a combattere le irregolarità e le
 frodi in ambito doganale.
-2. Qualora, in base ad informazioni oggettive, una delle parti contraenti abbia
-constatato l’assenza di cooperazione amministrativa in una determinata circostanza
+2. Qualora, in base ad informazioni oggettive, una delle parti contraenti abbia constatato l’assenza di cooperazione amministrativa in una determinata circostanza
 oppure irregolarità o frodi ai sensi del presente protocollo, essa può sospendere
 temporaneamente il trattamento preferenziale in questione per il prodotto o i prodotti
 di cui al presente allegato.
@@ -4215,11 +4206,9 @@ affinché possano essere revocate non appena cessano di esistere le condizioni
 che ne hanno motivato l’applicazione.
 
 5. Contemporaneamente alla notifica al comitato misto ai sensi del paragrafo 4,
-lettera a) della presente appendice, la parte contraente in questione è tenuta a
-pubblicare un avviso agli importatori sulla propria Gazzetta ufficiale.
-L’avviso agli importatori deve informarli che, per il prodotto in questione,
-sono state constatate sulla base di informazioni oggettive l’assenza di
-cooperazione e/o frodi o irregolarità.
+lettera a) della presente appendice, la parte contraente in questione è tenuta a pubblicare un avviso agli importatori sulla propria Gazzetta ufficiale. L’avviso agli
+importatori deve informarli che, per il prodotto in questione, sono state constatate
+sulla base di informazioni oggettive l’assenza di cooperazione e/o frodi o irregolarità.
 
 41
 

@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protokoll Nr. 2 vom 22. Juli 1972 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse (mit Tabellen)"
 lang: "de"
-version: "2006-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20060201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20060201-de-pdf-a.pdf"
+version: "2007-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20070201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20070201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 3. Oktober 19722
 Schweizerische. Ratifikation mitgeteilt am 21. Dezember 1972
 In Kraft getreten am 1. Januar 1973
 
-(Stand am 11. April 2006)
+(Stand am 1. Februar 2007)
 
 Art. 1
 
@@ -180,16 +180,17 @@ Schokolade und andere kakaohaltige Lebensmittelzubereitungen
 Malzextrakt; Lebensmittelzubereitungen aus Mehl, Grütze, Griess, Stärke oder
 Malzextrakt, ohne Gehalt an Kakao oder mit einem Gehalt an Kakao, berechnet
 als vollständig entfetteter Kakao, von weniger als 40 GHT, anderweit weder
-genannt noch inbegriffen; Lebensmittelzubereitungen aus Waren der Positionen 0401 bis 0404, ohne Gehalt an Kakao oder mit einem Gehalt an Kakao,
-berechnet als vollständig entfetteter Kakao, von weniger als 5 GHT, anderweit
-weder genannt noch inbegriffen
+genannt noch inbegriffen; Lebensmittelzubereitungen aus Waren der
+Positionen 0401 bis 0404, ohne Gehalt an Kakao oder mit einem Gehalt an
+Kakao, berechnet als vollständig entfetteter Kakao, von weniger als 5 GHT,
+anderweit weder genannt noch inbegriffen
 Teigwaren, auch gekocht oder gefüllt (mit Fleisch oder anderen Stoffen) oder in
 anderer Weise zubereitet, z.B. Spaghetti, Makkaroni, Nudeln, Lasagne, Gnocchi,
 Ravioli, Cannelloni; Couscous, auch zubereitet
-Lebensmittel, durch Aufblähen oder Rösten von Getreide oder Getreideerzeugnissen hergestellt (z.B. Cornflakes); Getreide (ausgenommen Mais) in Form von
-Körnern oder Flocken oder anders bearbeiteten Körnern, ausgenommen Mehl,
-Grütze und Griess, vorgekocht oder in anderer Weise zubereitet, anderweit weder
-genannt noch inbegriffen
+Lebensmittel, durch Aufblähen oder Rösten von Getreide oder Getreideerzeugnissen hergestellt (z.B. Cornflakes); Getreide (ausgenommen Mais) in
+Form von Körnern oder Flocken oder anders bearbeiteten Körnern, ausgenommen
+Mehl, Grütze und Griess, vorgekocht oder in anderer Weise zubereitet, anderweit
+weder genannt noch inbegriffen
 Backwaren, auch kakaohaltig; Hostien, leere Oblatenkapseln von der für Arzneiwaren verwendeten Art, Siegeloblaten, getrocknete Teigblätter aus Mehl oder
 Stärke und ähnliche Waren
 Anderes Gemüse, anders als mit Essig oder Essigsäure zubereitet oder haltbar
@@ -250,9 +251,10 @@ Alkohol, anderweit weder genannt noch inbegriffen:
 – Schalenfrüchte, Erdnüsse und andere Samen, auch miteinander vermischt:
 – – Erdnüsse:
 – – – Erdnussbutter
-Auszüge, Essenzen und Konzentrate aus Kaffee, Tee oder Mate und Zubereitungen auf der Grundlage dieser Waren oder auf der Grundlage von Kaffee, Tee oder
-Mate; geröstete Zichorien und andere geröstete Kaffeemittel sowie Auszüge,
-Essenzen und Konzentrate hieraus:
+Auszüge, Essenzen und Konzentrate aus Kaffee, Tee oder Mate und
+Zubereitungen auf der Grundlage dieser Waren oder auf der Grundlage von
+Kaffee, Tee oder Mate; geröstete Zichorien und andere geröstete Kaffeemittel
+sowie Auszüge, Essenzen und Konzentrate hieraus:
 – Auszüge, Essenzen und Konzentrate aus Kaffee und Zubereitungen auf der
 Grundlage dieser Auszüge, Essenzen und Konzentrate oder auf der Grundlage
 von Kaffee:
@@ -733,11 +735,11 @@ Vollmilchpulver
 Magermilchpulver
 Butter
 Weisszucker
-Eier1
+Eiera
 Kartoffeln, frisch
-Pflanzliche Fette2
-1
-2
+Pflanzliche Fetteb
+a
+b
 
 8
 
@@ -764,43 +766,43 @@ CHF je
 CHF je
 100 kg Eigengewicht
 
-55,36
-35,39
-48,45
-26,48
-29,42
-99,96
-583,10
-456,50
-897,00
+51,36
+34,12
+45,04
+27,61
+30,46
+95,50
+653,33
+457,33
+905,00
 0,00
 255,00
 42,00
 390,00
 
-17,88
-26,51
-17,82
-20,33
-20,67
-37,36
-370,70
-315,29
-433,29
+23,54
+28,22
+23,16
+20,78
+24,85
+48,26
+354,29
+304,39
+406,98
 0,00
 205,50
 21,00
 160,00
 
-37,48
-8,88
-30,63
-6,15
-8,75
-62,60
-212,40
-141,21
-463,71
+27,80
+5,90
+21,90
+6,85
+5,60
+47,25
+299,05
+152,95
+498,00
 0,00
 49,50
 21,00
@@ -811,8 +813,8 @@ Faktor 0,85.
 Preise für pflanzliche Fette (zum Backen und für die Nahrungsmittelindustrie) mit einem
 Fettgehalt von 100 GHT.
 
-Fassung gemäss Art. 1 des Beschlusses Nr. 1/2006 des Gemischten Ausschusses
-vom 31. Jan. 2006 (AS 2006 1159).
+Fassung gemäss Art. 1 des Beschlusses Nr. 1/2007 des Gemischten Ausschusses
+vom 31. Jan. 2007 (AS 2007 4125).
 
 Prot. Nr. 2
 
@@ -844,45 +846,9 @@ Weisszucker
 Eier
 Kartoffeln, frisch
 Pflanzliche Fette
-1
 
 c)
 
-CHF je 100 kg
-Eigengewicht
-
-CHF je 100 kg
-Eigengewicht
-
-34,00
-8,00
-28,00
-6,00
-8,00
-54,00
-191,00
-127,00
-464,001
-0,00
-36,00
-19,00
-207,00
-
-32,00
-8,00
-26,00
-5,00
-7,00
-51,00
-181,00
-120,00
-464,001
-0,00
-36,00
-18,00
-196,00
-
-Der Zoll für die in der folgenden Tabelle genannten Waren ist gleich Null.
 1901.9099
 1904.9020
 1905.9040
@@ -895,6 +861,9 @@ ex 2103.9000
 2106.9030
 2106.9040
 2106.9099
+ex 2202.9090
+2208.9010
+2208.9099
 
 10
 
@@ -902,11 +871,41 @@ Grundbetrag
 ab Inkrafttreten
 + 3 Jahre
 
-Angesichts der nach Verordnung (EG) Nr. 2571/97 der Kommission vom
-15. Dezember 1997 und den nachfolgenden Verordnungen gewährten Beihilfe
-für Butter wird der Grundbetrag für Butter gegenüber der Preisdifferenz in
-Tabelle III nicht verringert.
+CHF je 100 kg
+Eigengewicht
 
+CHF je 100 kg
+Eigengewicht
+
+25,00
+5,00
+20,00
+6,00
+5,00
+43,00
+269,00
+138,00
+473,00
+0,00
+36,00
+19,00
+207,00
+
+24,00
+5,00
+19,00
+6,00
+5,00
+40,00
+254,00
+130,00
+448,00
+0,00
+36,00
+18,00
+196,00
+
+Der Zoll für die in der folgenden Tabelle genannten Waren ist gleich Null.
 Schweizerische Zollposition10
 
 9
@@ -918,27 +917,17 @@ Anmerkungen
 
 ausgenommen Mango-Chutney, flüssig
 
+Milcherzeugnisse der Positionen 0401 und 0402
+enthaltend
+
 Bereinigt durch Art. 1 der Beschlüsse Nr. 1 /2006 und Nr. 2/2006 des Gemischten
-Ausschusses vom 31. Jan. 2006 (AS 2006 1159 1163).
+Ausschusses vom 31. Jan. 2006 (AS 2006 1159 1163) und Nr. 1/2007 des Gemischten
+Ausschusses vom 31. Jan. 2007 (AS 2007 4125).
 SR 632.10 Anhang
 
 11
 
 0.632.401.2
-
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
-
-Schweizerische Zollposition10
-
-Anmerkungen
-
-ex 2202.9090
-
-Milcherzeugnisse der Positionen 0401 und 0402
-enthaltend
-
-2208.9010
-2208.9099
 
 d)
 
@@ -953,6 +942,8 @@ Zollposition
 e)
 
 12
+
+Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
 Zoll ab Inkrafttreten
 
