@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "800.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/98232/de"
+version: "2007-02-01"
+source: "https://www.lexfind.ch/tolv/98233/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19255"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 
 Gesundheitsgesetz
 vom 9. Februar 1996
-
+______________________________________________________________
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 19, 31 und 42 der Kantonsverfassung;
 eingesehen das Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG);
@@ -531,7 +531,7 @@ Organen ist nur im unmittelbaren therapeutischen Interesse des Empfängers
 erlaubt.
 3
 Die Entnahme von nicht regenerierbarem Gewebe oder nicht regenerierbaren
-Organen an Minderjährigen oder urteilsfähigen Bevormundeten ist untersagt .
+Organen an Minderjährigen oder urteilsfähigen Bevormundeten ist untersagt.
 In Ausnahmefällen kann eine solche Entnahme durch die Vormundschaftsbehörde bewilligt werden, wenn der Empfänger ein naher Verwandter (Vater,
 Mutter, Kind, Bruder, Schwester) des Spenders ist und wenn er ohne die Einpflanzung einen schweren Gesundheitsschaden zu gewärtigen hätte.
 Art. 48
@@ -1027,402 +1027,31 @@ sowie die Namen und Titel der verantwortlichen Person(en) betrifft.
 
 7. Abschnitt: Gesundheitsplanung und Subventionierung der
 gemeinnützigen Krankenanstalten und -Institutionen
-1. Kapitel: Gesundheitsplanung
-Art. 951
-Gesundheitsplanung
-1
-Der Staatsrat bestimmt periodisch, mittels der Planung, seine Gesundheitspolitik und informiert den Grossen Rat alle vier Jahre darüber.
+Art. 95 bis 1122
+Aufgehoben
 
 800.1
-- 22 2
-
-Die Gesundheitsplanung wird in Übereinstimmung mit der diesbezüglichen
-Bundesgesetzgebung erstellt. Sie umfasst namentlich:
-a) die Bestimmung der Gesundheitsbedürfnisse;
-b) die Bestimmung der Ziele der Gesundheitspolitik;
-c) die Gesundheitsförderung und die Verhütung von Krankheiten und Unfällen;
-d) die Abgrenzung der Gesundheitsregionen;
-e) die Liste der Krankenanstalten und -institutionen, unter angemessener Berücksichtigung der privaten Institutionen und Anstalten;
-f) die Leistungsaufträge an die Krankenanstalten und –institutionen, insbesondere auf dem Gebiet:
-- der Eröffnung von neuen Abteilungen und der Einführung von neuen
-medizinischen Disziplinen oder der Schliessung von Abteilungen und
-der Aufhebung von medizinischen Disziplinen,
-- der Verteilung der spitalmedizinischen Disziplinen,
-- der Möglichkeit, privaten Unternehmen die Verwaltung von gewissen
-Spitaldisziplinen und –tätigkeiten zu übertragen oder zu entziehen,
-- der Möglichkeit, gewisse spezialmedizinische Disziplinen und Tätigkeiten, die in den dem GNW unterstellten medizinaltechnischen Anstalten
-und –instituten ausgeführt werden, vorübergehend oder ständig als kantonal anzuerkennen;
-g) die Gesamtzahl der Betten jeder Anstalt und gegebenenfalls den Anteil von
-Betten, welche für die Privatpatienten bestimmt sind;
-h) die Koordination der Tätigkeit der verschiedenen Partner des Gesundheitswesens im Rahmen einer Gesamtkonzeption des Gesundheitssystems,
-welche die Spitäler, die Pflegeheime, die Sozialmedizinischen Zentren, die
-anderen Gesundheitseinrichtungen und –institutionen und die Partner des
-ambulanten Bereichs umfasst;
-i) die Evaluation der Qualität und der Effizienz der erbrachten Leistungen in
-bezug auf die Gesundheitsbedürfnisse und die Ziele der Gesundheitspolitik.
-3
-Die Erstellung, die Auswertung und die Veröffentlichung der Statistiken, die
-für den Vollzug dieses Gesetzes erforderlich sind, werden durch den Staatsrat
-in Zusammenarbeit mit den betroffenen Partnern geregelt.
-4
-Die für die Bestimmung der Gesundheitsplanung erforderlichen Mittel werden alljährlich vom Staatsrat im Budget festgelegt.
-Art. 961
-Anerkennung des gemeinnützigen Charakters
-1
-Der Staatsrat anerkennt jene Krankenanstalten und -institutionen als gemeinnützig, die die Gesundheitsplanung des Staatsrats verwirklichen, unabhängig
-davon, ob sie von juristischen Personen des öffentlichen Rechts abhängen
-oder nicht.
-2
-Der Staatsrat kann ausserkantonale Krankenanstalten und -institutionen als
-gemeinnützig anerkennen, sofern sie einem Bedürfnis entsprechen, welches
-im Kanton Wallis nicht gedeckt werden kann.
-
-800.1
-- 23 -
-
-2. Kapitel: Subventionierungsbedingungen
-Art. 97
-Allgemeine Bedingungen
-Die Subventionierung gemeinnütziger Krankenanstalten und -institutionen
-unterliegt folgenden allgemeinen Bedingungen:
-a) Anerkennung ihrer Gemeinnützigkeit durch den Staatsrat;
-b) Einführung für jeden Anstalts- und Institutionstyp einer einheitlichen Kostenrechnung;
-c) Genehmigung, aus dem Gesichtspunkt der Subventionierung, der Voranschläge und Rechnungen durch das Departement;
-d) Erstellung der für die Anwendung dieses Gesetzes erforderlichen Statistiken und anderen Instrumente;
-e) Mitwirkung an der Ausbildung des Personals der öffentlichen Krankenanstalten und -institutionen;
-f) Mitwirkung an Studien- und Forschungsprojekten im Bereich des Gesundheitswesens und der Prävention;
-g) Einhaltung der Entscheide und Richtlinien des Staatrates und des Departementes im Bereich der Tarife und Konventionen;
-h) Einhaltung der Modalitäten der Planung, der Subventionierung und der
-Finanzierung, welche vom Staatsrat auf Antrag der Planungs- und Konventionskommission beschlossen werden.
-Art. 981
-Besondere Subventionierungsbedingungen für das GNW
-1
-Der Grosse Rat kann per Dekret eine autonome öffentlich-rechtliche Einrichtung, das Gesundheitsnetz Wallis (GNW), gemäss seiner gegenwärtigen Bezeichnung schaffen, welches mit der Umsetzung der Gesundheitsplanung beauftragt wird.
-2
-Die Subventionierung des GNW unterliegt den nachfolgenden, zusätzlichen
-besonderen Bedingungen:
-a) Einführung und Anwendung eines einheitlichen finanziellen und analytischen Kontenplanes;
-b) Ausarbeitung und Vorstellung der Budgets, Rechnungen sowie der Verwendung der Betriebsergebnisse der Spitäler unter seiner Zuständigkeit vor
-dem Departement. Die Verwendung der Betriebsüberschüsse und die Deckung der Betriebsverluste fallen in die Zuständigkeit des GNW. Für die
-vom Staat delegierten medizinischen Tätigkeiten fallen die Betriebsergebnisse in den Zuständigkeitsbereich des Departements;
-c) Genehmigung des Budgets, der Rechnung und der Verwendung der Ergebnisse des GNW durch das Departement unter dem Gesichtspunkt der kantonalen Subventionierung;
-d) Einhaltung der Planungs-, Subventionierungs- und Finanzierungsmodalitäten, welche in Übereinstimmung mit dem geltenden Recht festgelegt werden;
-e) Genehmigung durch das Departement der Schaffung und Verlängerung
-von Chefarztstellen unter dem Gesichtspunkt der Gesundheitsplanung;
-f) Organisation einer medizinischen Permanenz;
-g) Organisation eines Notfalldienstes in den Akutspitälern gemäss der Gesundheitsplanung;
-
-800.1
-- 24 h) Organisation in Zusammenarbeit mit den betreffenden Partnern eines Notfalldienstes vor dem Spitaleintritt, der gemäss der Gesundheitsplanung das
-ganze Kantonsgebiet abdeckt.
-Art. 99
-Spitalzonen
-1
-Die Gemeinden müssen einer der durch die Gesundheitsplanung vorgesehenen Spitalzone angeschlossen sein.
-2
-Die Gemeinden beteiligen sich an den Investitions- und Betriebskosten der
-Anstalt(en), denen sie zugeteilt sind.
-3
-Innerhalb einer gleichen Zone verteilen die Gemeinden nach freiem Ermessen unter sich die an das Spital zu leistenden Beträge. Kommt keine Einigung
-zustande, setzt der Staatsrat die Verteilung zwischen den Gemeinden fest,
-indem er sich namentlich auf folgende Kriterien stützt:
-a) Bevölkerung;
-b) Finanzkraft;
-c) Vorzugsanteil der Standortgemeinde sowie der Gemeinden, die durch das
-Spital einen namhaften wirtschaftlichen Vorteil erlangen;
-d) Spitaltage.
-
-3. Kapitel: Subventionierungsmodalitäten
-Art. 100 Berücksichtigte Ausgaben
-1
-Die Subventionierung im Sinne dieses Gesetzes bezieht sich ausschliesslich
-auf die berücksichtigten Ausgaben. Diese umfassen folgende Ausgaben:
-a) Ausgaben, die im Zusammenhang mit der vom Staatsrat verabschiedeten
-Gesundheitsplanung anfallen;
-b) Die in den Investitions- und Betriebsvoranschlägen der subventionierten
-Krankenanstalten und -institutionen vorgesehenen Ausgaben, die alljährlich vom Departement bewilligt werden.
-2
-Die subventionierten Krankenanstalten und -institutionen können im Verlauf
-des Geschäftsjahres zusätzliche, durch Notwendigkeit, Dringlichkeit und Unvoraussehbarkeit gerechtfertigte Budgetkredite verlangen. Das Departement
-entscheidet über Annahme oder Ablehnung dieser Gesuche.
-Art. 100bis1 Berücksichtigte Ausgaben der Spitäler
-1
-Für die Spitäler unter der Zuständigkeit des GNW werden die Ausgaben
-berücksichtigt, die im Zusammenhang mit der Spitalplanung und dem Leistungsauftrag stehen, sowie diejenigen, die gemäss Artikel 98 Absatz 2 Buchstaben b und c des Gesetzes vom Departement bewilligt wurden.
-2
-Die Ausgaben für die Ausrüstung und den Betrieb des GNW, die jährlich
-vom Departement genehmigt werden, werden berücksichtigt.
-3
-Das GNW fasst die zusätzlichen Budgetkredite zusammen, die aufgrund der
-Notwendigkeit, Dringlichkeit und Unvorhersehbarkeit gerechtfertigt sind und
-durch die Spitäler unter seiner Zuständigkeit beantragt worden sind. Es spricht
-sich über deren Berechtigung aus. Das Departement entscheidet im Rahmen
-seiner Kompetenzen über die Annahme oder Ablehnung dieser Gesuche. Gegebenenfalls übermittelt es dieselben an den Staatsrat oder an den Grossen Rat
-gemäss den sich in Kraft befindenden Verfahren.
-
-800.1
-- 25 Art. 1011 Nicht berücksichtigte Ausgaben
-1
-Für die Spitäler unter der Zuständigkeit des GNW werden diejenigen Ausgaben nicht berücksichtigt, für die eine finanzielle Beteiligung des Kantons ausgeschlossen ist, weil sie die Voraussetzungen von Artikel 100bis des Gesetzes
-nicht erfüllen.
-2
-Diese nicht berücksichtigten Ausgaben werden vom GNW übernommen.
-Art. 102 Planungskommission: a) Aufgaben
-1
-Der Staatsrat ernennt eine Kommission für Gesundheitsplanung. Diese
-Kommission berät den Staatsrat in Fragen kantonaler Gesundheitsplanung. Sie
-erarbeitet diesbezüglich alle zweckmässigen Vorschläge.
-2
-Der Staatsrat umschreibt die Aufgaben der Planungskommission, die sich
-namentlich zu folgenden Fragen auszusprechen hat:
-a) Normen für die Bestimmung des Bettenbedarfs der verschiedenen subventionierten Krankenanstalten;
-b) Einführung medizinischer Disziplinen sowie deren Verteilung auf die subventionierten Spitäler;
-c) Vorschläge bezüglich Bau, Umbau sowie Ausrüstung der subventionierten
-Einrichtungen.
-Art. 1031 b) Zusammensetzung
-1
-Die Planungskommission wird durch den Chef der Dienststelle für Gesundheitswesen präsidiert. Sie umfasst elf bis dreizehn Mitglieder, darunter drei
-Vertreter der Gemeinden, und wenigstens je einen Vertreter des GNW, der
-Pflegeheime, der Sozialmedizinischen Zentren, der Versicherer, der Ärzteschaft, des Pflegepersonals der Krankenanstalten sowie der übrigen Gesundheitsfachpersonen.
-2
-Der Staatsrat regelt die Amtstätigkeit dieser Kommission.
-Art. 104 Konventionskommission: a) Aufgaben
-1
-Der Staatsrat ernennt eine Konventionskommission.
-2
-Diese Kommission ist ein beratendes Organ des Staatsrates und hat diesem
-alle zweckmässigen Vorschläge zu unterbreiten, namentlich über:
-a) die zwischen den Partnern im Rahmen der Bundesgesetzgebung über die
-Krankenversicherung abgeschlossenen Tarifverträge;
-b) die Modalitäten der Subventionszuteilung an die Betriebsausgaben der
-Krankenanstalten, namentlich über:
-– die Einführung eines Globalbudgets als Instrument der Verwaltung und
-Finanzierung der Spitäler und der übrigen Krankenanstalten;
-– die Tarife, welche die Form einer Tagespauschale, einer Pauschale pro
-Patient, einer Pauschale pro Fall oder eine andere Form annehmen können.
-Art. 1051 b) Zusammensetzung
-1
-Die Konventionskommission umfasst die Partner der aus der Anwendung der
-Bundesgesetzgebung über die Krankenversicherung entspringenden Verträge.
-2
-Die Kommission setzt sich aus elf Mitgliedern zusammen. Sie umfasst:
-- den Chef der Dienststelle für Gesundheitswesen als Präsident;
-
-800.1
-- 26 - zwei Vertreter des GNW;
-- zwei Vertreter der Versicherer, die ermächtigt sind, im Kanton Wallis die
-soziale Krankenversicherung durchzuführen;
-- zwei Vertreter der Ärzteschaft, die durch den Walliser Ärzteverband bezeichnet werden;
-- zwei vom Walliser Gemeindeverband ernannte Vertreter der Gemeinden;
-- einen Vertreter der Pflegeheime, der durch die Walliser Vereinigung der
-Alters- und Pflegeheime bestimmt wird;
-- einen Vertreter der Sozialmedizinischen Zentren, der durch die Walliser
-Vereinigung der Sozialmedizinischen Zentren bestimmt wird.
-3
-Je nach behandeltem Gegenstand kann die Kommission an die Vertreter anderer betroffener Partner gelangen.
-4
-Der Staatsrat regelt die Amtstätigkeit dieser Kommission.
-
-4. Kapitel: Subventionierung der Investitionsausgaben
-Art. 106 Gegenstand
-Die Subventionierung der Investitionsausgaben umfasst finanzielle Beteiligungen der öffentlichen Hand an den Kosten für den Bau, die Einrichtung und
-den Umbau gemeinnütziger Krankenanstalten und -institutionen.
-Art. 1071 Investitionsausgaben
-Die Investitionsausgaben der Spitäler unter der Zuständigkeit des GNW werden vollumfänglich durch den Kanton übernommen, soweit diese Ausgaben
-Tätigkeiten im Zusammenhang mit dem Leistungsauftrag betreffen und berücksichtigte Ausgaben im Sinn von Artikel 100bis des Gesetzes darstellen.
-Art. 108 Kantonale Krankenanstalten
-1
-Die Investitionsausgaben der kantonalen medizinischen Anstalten werden
-vollumfänglich vom Kanton übernommen.
-2
-Der Grosse Rat ist zuständig für die Schaffung kantonaler medizinischer
-Anstalten sowie für die Abänderung der Statuten bestehender Anstalten. Der
-Staatsrat regelt die Organisationsweise dieser Anstalten.
-Art. 109 Interkantonale Krankenanstalten und -institutionen
-1
-Die Investitionsausgaben der von mehreren Kantonen betriebenen Krankenanstalten oder -institutionen werden durch den Kanton im Verhältnis seiner
-Beteiligung übernommen. Vorbehalten bleiben anderslautende Bestimmungen
-interkantonaler Abkommen.
-2
-Der Grosse Rat ist zuständig für alle Beschlüsse betreffend die Beteiligung
-an solchen Anstalten oder Institutionen sowie für die Abänderung ihres Statuts.
-Art. 110 Dienste mit kantonalem Charakter
-1
-Die Investitionsausgaben der Dienste mit kantonalem Charakter werden vollständig durch den Kanton übernommen.
-
-800.1
-- 27 2
-
-Der Staatsrat kann im Rahmen der Gesundheitsplanung vorübergehend oder
-dauernd bestimmten spezialisierten Diensten der Spitäler oder der an Spitäler
-angegliederten medizinisch-technischen Institute einen kantonalen Charakter
-zuerkennen.
-Art. 111 An Spitäler angegliederte medizinisch-technische Institute
-Der Kanton beteiligt sich mit 80 Prozent der berücksichtigten Ausgaben an
-den Investitionsausgaben der an Spitäler angegliederten medizinischtechnischen Institute.
-Art. 112 Ausserkantonale Krankenanstalten und -institutionen
-1
-Der Kanton kann Investitionsausgaben von ausserkantonalen, als gemeinnützig anerkannten Krankenanstalten oder -institutionen subventionieren.
-2
-Der Subventionierungssatz und die Beziehungen mit diesen Anstalten werden durch den Staatsrat vertraglich geregelt. Überschreiten diese Verträge die
-finanziellen Kompetenzen des Staatsrats, so sind sie dem Grossen Rat zur
-Genehmigung zu unterbreiten.
-Art. 113 Pflegeheime für Betagte
+- 22 Art. 113 Pflegeheime für Betagte
 Der Kanton beteiligt sich mit 30 Prozent der berücksichtigten Ausgaben an
 den Investitionsausgaben der Pflegeheime für Betagte.
 Art. 114 Sozialmedizinische Zentren
 Der Kanton beteiligt sich mit 50 Prozent der berücksichtigten Ausgaben an
 den Investitionsausgaben der Sozialmedizinischen Zentren. Der Saldo wird
 durch die Gemeinden gedeckt.
-Art. 115 Andere Anstalten oder Institutionen
-1
-Der Staatsrat kann im Rahmen des Budgets die Investitionsausgaben anderer,
-als gemeinnützig anerkannte Krankenanstalten oder -institutionen subventionieren.
-2
-Der Staatsrat setzt den Subventionierungssatz sowie die Subventionierungsmodalitäten fest, und trägt dabei der Gesundheitsplanung Rechnung.
-Art. 116 Rückerstattung von Subventionen
-1
-Entspricht eine subventionierte Krankenanstalt oder -institution nicht mehr
-ihrer ursprünglichen Zweckbestimmung, kann der Staatsrat die Subvention
-zurückfordern. Die Zinsen können ab dem Zeitpunkt der Änderung der
-Zweckbestimmung zurückgefordert werden.
-2
-Die Höhe der Rückerstattung berechnet sich nach dem Verhältnis der Zeitdauer, in welcher die Krankenanstalt oder -institution ihre Tätigkeit gemäss
-den Subventionsbedingungen geführt hat, und der ursprünglich geplanten
-Dauer dieser Tätigkeit.
-
-800.1
-- 28 -
-
-5. Kapitel: Subventionierung der Betriebsausgaben
-Art. 117 Gegenstand
-Die Subventionierung der Betriebsausgaben umfasst die finanzielle Beteiligung der öffentlichen Hand an den Betriebsausgaben der als gemeinnützig
-anerkannten Krankenanstalten und -institutionen.
-Art. 1181 Betriebsausgaben der Spitäler unter der Zuständigkeit des GNW
-1
-Die Beteiligung des Kantons an den Betriebsausgaben der Spitäler unter der
-Zuständigkeit des GNW wird unter Berücksichtigung der Beteiligung der
-Krankenversicherer ermittelt, die im KVG in Form von vertraglich festgelegten Pauschalen vorgesehen ist.
-2
-Die Beteiligung der Versicherer deckt maximal 50 Prozent der anrechenbaren Kosten gemäss KVG ab.
-3
-Der Saldo der Betriebsausgaben der Spitäler unter der Zuständigkeit des
-GNW wird vom Kanton übernommen, soweit die Ausgaben Tätigkeiten im
-Zusammenhang mit den Leistungsaufträgen betreffen und berücksichtigte
-Ausgaben im Sinn von Artikel 100bis des Gesetzes darstellen.
-Art. 1191 Kantonale Spitäler
-Die Beteiligung des Kantons an den Betriebsausgaben der kantonalen Spitäler
-bezieht sich auf die anrechenbaren Kosten gemäss der Bundesgesetzgebung
-über die Krankenversicherung, welche nicht durch die Krankenversicherer
-sowie durch die übrigen Sozialversicherungen oder Privatversicherer übernommen werden.
-Art. 120 Interkantonale Krankenanstalten und -institutionen
-Die Betriebsausgaben der von mehreren Kantonen betriebenen Krankenanstalten oder -institutionen werden, unter Vorbehalt eines anderslautenden interkantonalen Abkommens, durch den Kanton im Verhältnis seiner Beteiligung
-übernommen.
-Art. 121 Dienste mit kantonalem Charakter
-Die Beteiligung des Kantons an den Betriebsausgaben von Diensten mit kantonalem Charakter beträgt 50 Prozent der gemäss Bundesgesetzgebung anrechenbaren Kosten der Allgemeinabteilung.
-Art. 122 An Spitäler angegliederte medizinisch-technische Institute
-1
-Der Kanton kann sich bis zu 40 Prozent der berücksichtigten Ausgaben an
-den Betriebsausgaben der an Spitäler angegliederten medizinisch-technischen
-Institute beteiligen.
-2
-Der subventionierte Betrag ist gegebenenfalls durch den Staatsrat im Budget
-festzusetzen.
-Art. 123 Ausserkantonale Krankenanstalten und -institutionen
-1
-Der Kanton kann die Betriebsausgaben der ausserkantonalen, als gemeinnützig anerkannten Krankenanstalten oder -institutionen subventionieren.
-
-800.1
-- 29 2
-
-Der Subventionierungssatz und die Beziehungen mit diesen Krankenanstalten oder -institutionen werden durch den Staatsrat vertraglich geregelt. Überschreiten diese Verträge die finanziellen Kompetenzen des Staatsrats, so sind
-sie dem Grossen Rat zur Genehmigung zu unterbreiten.
-Art. 124 Ausserkantonale Hospitalisationen
-1
-Beansprucht ein im Kanton Wallis wohnhafter Versicherter aus medizinischen Gründen die Dienste eines ausserkantonalen, öffentlichen oder durch
-die öffentliche Hand subventionierten Spitals, so übernimmt der Kanton Wallis gemäss Bundesrecht den Betrag, der sich aus der Differenz zwischen den
-verrechneten Kosten und den auf die Einwohner des Standortkantons des Sp itals angewendeten Tarifen ergibt.
-2
-Der Staatsrat bestimmt die Modalitäten und setzt alljährlich im Budget die
-zur Durchsetzung dieses Artikels erforderlichen Mittel fest. Die Modalitäten
-betreffen namentlich:
-a) die Bezeichnung der Instanzen, die darüber entscheiden, ob der Kanton die
-Kosten für medizinisch gerechtfertigte, ausserkantonale Hospitalisationen
-übernimmt;
-b) die Kontrolle der finanziellen Beteiligung des Kantons;
-c) den Abschluss von Verträgen zwischen dem Kanton und ausserkantonalen
-Krankenanstalten.
+Art. 115 bis 1242
+Aufgehoben
 Art. 1251 Pflegeheime für Betagte
 Die Beteiligung des Kantons an den Betriebsausgaben der Pflegeheime für
 Betagte beträgt 30 Prozent der berücksichtigten Ausgaben, gestützt auf periodischen Erhebungen und entsprechend der Planung.
 Art. 126 Sozialmedizinische Zentren
 1
-Die Beteiligung des Kantons an den Betriebsausgaben der sozialmedizinischen Zentren beträgt 50 Proz ent des Überschusses der berücksichtigten Ausgaben. Der Saldo wird durch die Gemeinden übernommen.
+Die Beteiligung des Kantons an den Betriebsausgaben der sozialmedizinischen Zentren beträgt 50 Prozent des Überschusses der berücksichtigten Ausgaben. Der Saldo wird durch die Gemeinden übernommen.
 2
 Der Kanton kann sich, bis zu 30 Prozent der berücksichtigten Ausgaben, an
 den Ausgaben anderer sozialmedizinischer Organisationen oder Institutionen
 beteiligen.
-Art. 127 Andere Anstalten oder Institutionen
-1
-Der Staatsrat kann im Rahmen seiner Finanzkompetenz die Betriebsausgaben anderer, als gemeinnützig anerkannter Krankenanstalten oder -Institutionen,
-namentlich der regionalen Gesundheitsnetze, subventionieren.
-2
-Der Subventionierungssatz sowie die Subventionierungsbedingungen werden
-vom Staatsrat im Rahmen der Gesundheitsplanung festgesetzt.
-Art. 127bis1
-Psychiatrische ambulante Dienste
-Der Kanton deckt die berücksichtigten Ausgaben der psychiatrischen ambulanten Dienste und der Tagesklinik der kantonalen psychiatrischen und psychogeriatrischen Anstalten in Bezug auf die Leistungen, welche nicht durch
-die Krankenversicherer oder durch andere Versicherer übernommen werden
-können.
-
-800.1
-- 30 1
-
-Art. 127ter
-Teilstationäre Spitalpflege
-Die gegenwärtige Beteiligung der öffentlichen Gemeinwesen an den berücksichtigten Ausgaben teilstationärer Spitalpflege wird aufgehoben.
-Art. 127quater1
-Kosten für Lehre und Forschung
-Die Kosten für Lehre und Forschung im Sinne von Artikel 49 Absatz 1 KVG
-werden vollständig vom Staat übernommen.
-Art. 127quinquies1 Patienten, welche Leistungen von Sozialversicherern
-ausserhalb des KVG beziehen
-Für die im Wallis wohnhaften Patienten, für welche andere Versicherungen
-als die Krankenversicherer zuständig sind, finanziert der Staat 25 Prozent der
-Kosten der Leistungen gemäss den fakturierten und vereinbarten Tarifen.
-
-6. Kapitel: Schulen und Ausbildungsprogramme
-Art. 128 Schulen und Ausbildungsprogramme
-1
-Der Staatsrat anerkennt den gemeinnützigen Charakter der Schulen oder
-Ausbildungsprogramme für nichtmedizinische Berufe des Gesundheitswesens.
-Er pflegt die Zusammenarbeit mit den privaten oder öffentlichen Organen und
-Institutionen, die sich auf kantonaler oder interkantonaler Ebene sowie auf
-Bundesebene der Ausbildung der Gesundheitsfachpersonen widmen.
-2
-Der Kanton übernimmt den Überschuss der berücksichtigten Ausgaben, inklusive die jährlich anfallenden Lasten auf Investitionsausgaben, der Schulen
-und Ausbildungsprogramme für nichtmedizinische Berufe des Gesundheitswesens, deren gemeinnütziger Charakter vom Staatsrat anerkannt wurde.
-3
-Der Kanton kann im Rahmen des Staatsbudgets die berücksichtigten Betriebskosten der Ausbildungsprogramme, deren gemeinnütziger Charakter
-durch den Staatsrat anerkannt wurde, vollständig oder teilweise übernehmen.
-4
-Der Kanton kann die Ausgaben ausserkantonaler, als gemeinnützig anerkannter Schulen oder Ausbildungsprogramme subventionieren. Der Subventionierungssatz und die Beziehungen mit diesen Anstalten werden durch den
-Staatsrat vertraglich geregelt. Überschreiten diese Verträge die finanziellen
-Kompetenzen des Staatsrats, so sind sie dem Grossen Rat zur Genehmigung
-zu unterbreiten.
-
-7. Kapitel: Kontrollen und Sanktionen
-Art. 129 Überwachung und Kontrolle
-Die subventionierten gemeinnützigen Krankenanstalten und -institutionen
-unterliegen der Kontrolle durch den Kanton. Diese Kontrolle betrifft insbesondere die Respektierung des Leistungsauftrages, das Budget, die Rechnung
-sowie die Verwendung der Subventionen.
-Art. 130 Sanktionen
-Die den gemeinnützigen Krankenanstalten und -institutionen gewährten Subventionen werden auf Vorschlag des Departementes vom Staatsrat einge-
-
-800.1
-- 31 schränkt, suspendiert oder aufgehoben, wenn die durchgeführten Kontrollen
-Widerhandlungen gegen die Gesetzgebung über die Subventionierung der
-Krankenanstalten und -institutionen aufzeigen.
+Art. 127 bis 1302
+Aufgehoben
 
 8. Abschnitt: Arzneimittel und Medizinprodukte
 1. Kapitel: Allgemeines
@@ -1443,7 +1072,9 @@ die Medizinprodukte, sind anwendbar.
 2
 Inverkehrsetzung im Sinne dieses Gesetzes umfasst die Herstellung, die Zubereitung, den Besitz, das Anbieten zwecks Verkaufs, die Vermittlung, den
 Kauf, den Verkauf und die Lieferung.
-Art. 133 Blut und Blutprodukte
+
+800.1
+- 23 Art. 133 Blut und Blutprodukte
 Blut sowie Blutprodukte unterliegen diesem Gesetz im Rahmen der entsprechenden Bundesgesetzgebung.
 
 2. Kapitel: Bewilligung
@@ -1462,9 +1093,7 @@ Art. 135 Herstellung, Grosshandel und Detailhandel: a) Grundsatz
 Herstellung, Grosshandel und Detailhandel von Arzneimitteln und Medizinprodukten sind bewilligungspflichtig. Zuständig für die Erteilung der Bewilligung ist das Departement.
 2
 Der Detailhandel von Arzneimitteln und Medizinprodukten, deren öffentlicher Verkauf durch die Vereinbarung und deren Ausführungsreglement oder
-
-800.1
-- 32 durch die Bundesgesetzgebung eingeschränkt wird, ist den Apothekern und,
+durch die Bundesgesetzgebung eingeschränkt wird, ist den Apothekern und,
 im Rahmen der Bestimmungen der Vereinbarung und des Ausführungsreglementes sowie der Bundesgesetzgebung, den Drogisten vorbehalten.
 3
 Ärzte und Zahnärzte können in dringenden Fällen Arzneimittel selbst dispensieren.
@@ -1484,7 +1113,9 @@ Arzneimitteln und Medizinprodukten wird nur erteilt, wenn der Gesuchsteller
 2
 Der Staatsrat regelt auf dem Verordnungswege die Anforderungen, die an
 die einzelnen Tätigkeiten gestellt werden.
-Art. 138 Verschreibung
+
+800.1
+- 24 Art. 138 Verschreibung
 1
 Die Verschreibung von Arzneimitteln und Medizinprodukten ist, im Rahmen
 ihrer jeweiligen Kompetenzen, den Ärzten und Zahnärzten vorbehalten, die
@@ -1508,9 +1139,7 @@ die entsprechenden Vorschriften erfüllt sind.
 2
 Der Kanton kann einen Teil dieser Aufgaben an ein unabhängiges Organ
 delegieren.
-
-800.1
-- 33 Art. 140 Verbot: a) Grundsatz
+Art. 140 Verbot: a) Grundsatz
 Das Departement kann die Herstellung und die Inverkehrsetzung von Arzneimitteln und Medizinprodukten, welche eine Gefahr für die Gesundheit darstellen, verbieten.
 Art. 141 b) Einziehung
 Das Departement kann die Einziehung und Vernichtung von Arzneimitteln
@@ -1531,6 +1160,9 @@ Die Gemeinden sind auf ihrem Gebiet zuständig für die öffentliche Hygiene.
 Beim Vollzug von gesundheitspolizeilichen Aufgaben arbeiten sie mit dem
 Kanton zusammen.
 
+800.1
+- 25 -
+
 1. Kapitel: Bekämpfung von übertragbaren Krankheiten
 Art. 144 Behörden
 1
@@ -1550,10 +1182,7 @@ b) die Anordnung bestimmter Massnahmen, insbesondere:
 – Desinfizierung öffentlicher oder privater Räumlichkeiten;
 – alle anderen, durch die Umstände gebotenen Massnahmen.
 c) die Anwendung der Bestimmungen über die Meldung von Fällen übertragbarer Krankheiten.
-
-800.1
-- 34 3
-
+3
 Der Staatsrat regelt auf dem Verordnungsweg die Einzelheiten betreffend die
 Anwendung der Bundesgesetzgebung über die Bekämpfung von übertragbaren Krankheiten, namentlich die Kompetenzen des Kantonsarztes, der Dienststelle für Gesundheitswesen, der Gemeinden, der Bezirksärzte und der Krankenanstalten.
 Art. 145 Koordinationskommission
@@ -1576,6 +1205,9 @@ Gesundheitsfachpersonen, die der Meldepflicht für übertragbare Krankheiten
 unterliegen, haben dem Kantonsarzt fristgerecht Meldung über Fälle solcher
 Krankheiten im Sinne der Bundesgesetzgebung zu erstatten.
 
+800.1
+- 26 -
+
 2. Kapitel: Bekämpfung des Suchtmittelmissbrauchs
 Art. 148 Behörden
 1
@@ -1592,10 +1224,7 @@ Art. 149 Kommission für die Bekämpfung des Suchtmittelmissbrauchs
 1
 Der Staatsrat ernennt eine Kommission für die Bekämpfung des Suchtmittelmissbrauchs. Diese Kommission hat beratende Funktionen im Bereich der
 Bekämpfung des Suchtmittelmissbrauchs.
-
-800.1
-- 35 2
-
+2
 Der Staatsrat regelt die Aufgaben, die Zusammensetzung und die Arbeitsweise dieser Kommission.
 Art. 150 Delegierung von Aufgaben
 1
@@ -1622,6 +1251,9 @@ Transports von Leichen sowie der Eingriffe an Leichen der Aufsicht des Departeme
 Der Staatsrat regelt auf dem Verordnungsweg die Bedingungen der Erdbestattung, der Feuerbestattung, des Transports von Leichen sowie der Eingriffe
 an Leichen.
 
+800.1
+- 27 -
+
 10. Abschnitt: Strafbestimmungen und Rechtsmittel
 Art. 153 Verwaltungsstrafen
 1
@@ -1638,10 +1270,7 @@ Eine Busse kann neben einem Verweis und neben einer Einschränkung oder
 einem Entzug der Bewilligung ausgesprochen werden.
 3
 Diese Verwaltungsstrafen können mit der Aufforderung verbunden werden,
-eine Zusatzausbildung zu absolvieren oder die Wiederherstellung der Über-
-
-800.1
-- 36 einstimmung mit den Bedingungen der Berufsausübung oder des Betriebs zu
+eine Zusatzausbildung zu absolvieren oder die Wiederherstellung der Übereinstimmung mit den Bedingungen der Berufsausübung oder des Betriebs zu
 veranlassen.
 4
 Bei Verletzung von Berufspflichten hat das Departement die Aufsichtskommission für Berufe des Gesundheitswesens anzuhören.
@@ -1667,7 +1296,9 @@ diese Strafen kumulierbar sind, wird bestraft:
 a) wer sich, ohne über die entsprechenden Titel zu verfügen, als Vertreter
 eines Berufes ausgibt, um gutgläubige Dritte in vorsätzlicher Weise irrezuführen;
 b) wer ohne die entsprechende Bewilligung einen Beruf des Gesundheitswesens ausübt;
-c) wer gegen Bestimmungen dieses Gesetzes oder seiner Ausführungsverordnungen verstösst.
+
+800.1
+- 28 c) wer gegen Bestimmungen dieses Gesetzes oder seiner Ausführungsverordnungen verstösst.
 2
 Bei wiederholter Begehung kann die Busse verdoppelt werden.
 3
@@ -1682,9 +1313,6 @@ geahndet werden können, zuständig. Die Bestimmungen über das Verwaltungsstraf
 Der ordentliche Strafrichter ist für die mit Busse und/oder Haft bedrohten
 Übertretungen zuständig. Die Bestimmungen der Strafprozessordnung sind
 anwendbar.
-
-800.1
-- 37 -
 
 11. Abschnitt: Übergangs- und Schlussbestimmungen
 Art. 158 Tierärzte
@@ -1708,10 +1336,12 @@ Verwaltungsrechtspflege: Art. 75 Buchstabe f: gegen die Entscheide in Sachen Ges
 Art. 161 Übergangsbestimmungen
 1
 Die subventionierten Spitäler verfügen über eine Frist von fünf Jahren ab
-Inkrafttreten dieses Gesetzes, um einen öffentlich-rechtlichen oder
-privatrechtlichen Gemeindeverband im Sinne von Art. 98 lit. f dieses Gesetzes
-zu bilden.
-2
+Inkrafttreten dieses Gesetzes, um einen öffentlich-rechtlichen oder privatrechtlichen Gemeindeverband im Sinne von Art. 98 lit. f dieses Gesetzes zu
+bilden.
+
+800.1
+-12
+
 Die den Pflegeheimen für Betagte durch das Departement für Sozialdienste
 vor dem 31. Dezember 1995 genehmigten Subventionen der Investitionsausgaben verbleiben zu Lasten dieses Departementes.
 3
@@ -1740,11 +1370,8 @@ Gesamt
 4
 Subventionierungssatz der Betriebsausgaben für Pflegebetten der Pflegeheime für Betagte entsprechend Art. 125 des vorliegenden Gesetzes wird für das
 Jahr 1996 bei 20 Prozent beibehalten.
-
-800.1
-- 38 5
-
-Der Kanton deckt die jährlichen, auf den vor dem 1. Januar 1990 bewilligt en
+5
+Der Kanton deckt die jährlichen, auf den vor dem 1. Januar 1990 bewilligten
 Investitionen berechneten Lasten der Spitäler. Die mit den eingeleiteten Renovationsarbeiten in der Chronischkrankenabteilung des Spitals Martinach
 und in der Chronischkrankenabteilung des St-Josefsheimes in Susten verbundenen Investitionskosten werden ebenfalls durch den Kanton übernommen.
 Art. 162
@@ -1757,17 +1384,25 @@ So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 9. Februar
 Der Präsident des Grossen Rates: Jean-René Fournier
 Die Schriftführer: Herbert Marty, Florian Boisset
 Titel und Änderungen
-
-Publikation
-
 Gesundheitsgesetz vom 9. Februar 1996
-GS/VS 1996, 101
 1
 Änderung vom 4. September 2003: n.: Art. 100bis,
 127bis, 127ter, 127quater, 127quinquies; n.W.: Art.
-4, 95, 96, 98, 100, 101, 103, 105, 107, 118, 119, 125 BO Nr. 39/2003
+4, 95, 96, 98, 100, 101, 103, 105, 107, 118, 119, 125
+2
+Änderung vom 12. Oktober 2006: a. Art. 95 bis
+112, 115 bis 124, 127 bis 130
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
+Publikation
+
 In Kraft
-1.12.1996
+
+GS/VS 1996, 101 1.12.1996
+GS/VS 2003, 39
+
 1.1.2004
+
+Abl. Nr. 43/2006
+
+1.2.2007
