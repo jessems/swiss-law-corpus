@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.111.2"
 title: "Statut der Universität Bern"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/114054/de"
+version: "2007-02-01"
+source: "https://www.lexfind.ch/tolv/114066/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21025"
 format: "pdf"
 ---
@@ -611,31 +611,32 @@ d
 
 wer aus disziplinarischen Gründen mit einem unbefristeten Hausverbot belegt wurde.
 
-Art. 50
+Art. 50 [Fassung vom 22. 11. 2006]
 Fristen
-1 Voranmeldung und Immatrikulation erfolgen einmal jährlich für jeweils zwei Semester
+1 Die Voranmeldung erfolgt für ein Herbst- oder ein Frühjahrssemester.
+2 Immatrikulation und Verlängerung der Immatrikulation erfolgen jeweils für das Herbst- und für das
 
-(Jahresimmatrikulation).
-2 Es gelten dabei folgende Fristen:
+Frühjahrssemester (Semesterimmatrikulation).
+3 Voranmeldung und Immatrikulation für den Eintritt ins erste Semester eines Bachelorstudiums erfolgen
+
+nur für das Herbstsemester.
+4 Es gelten dabei folgende Fristen:
 
 a
 
-für die Voranmeldung: jeweils bis zum 1. Juni,
+für die Voranmeldung für das Herbstsemester jeweils bis zum 30. April und für die Voranmeldung
+für das Frühjahrssemester bis zum 15. Dezember,
 
 b
 
-für die Immatrikulation, Verlängerung der Immatrikulation, Beurlaubung und Exmatrikulation:
-jeweils bis zum 30. September.
+für die Immatrikulation, Verlängerung der Immatrikulation, Beurlaubung und Exmatrikulation für
+das Herbstsemester jeweils bis zum 31. August und für das Frühjahrssemester bis zum 31.
+Januar.
 
-3 Nach Ablauf der Voranmeldefrist, jedoch vor Ablauf der Immatrikulationsfrist eingereichte
+5 In begründeten Fällen kann ein Gesuch um verspätete Voranmeldung bis zehn Tage vor
 
-Voranmeldungsgesuche können nur bewilligt werden, wenn wichtige Gründe für die Verspätung gegeben
-sind. Diesfalls können sie nach Absprache mit den Fakultäten in der Reihenfolge des zeitlichen Eingangs
-nur berücksichtigt werden, wenn die Aufnahmefähigkeit im entsprechenden Studienfach noch nicht
-erschöpft ist.
-4 Bei Nichteinhaltung aller anderen Gesuchsfristen ohne Vorliegen wichtiger Gründe wird auf das
-
-entsprechende Gesuch nicht eingetreten.
+Vorlesungsstart gestellt werden. Die Einhaltung von Anmeldefristen für allenfalls erforderliche
+Ergänzungsprüfungen und Sprachtests bleibt vorbehalten.
 Art. 51
 Korrespondenz
 1 Die Korrespondenz zwischen der Universität und den Studierenden erfolgt per Post oder auf
@@ -675,8 +676,8 @@ liegenden Massnahmen treffen. Die Strafverfolgung bleibt vorbehalten.
 3 Das Disziplinarrecht der Mitarbeiterinnen und Mitarbeiter richtet sich nach den Vorschriften der
 
 kantonalen Personalgesetzgebung.
-IV. Mitwirkung und Mitbestimmung
 
+IV. Mitwirkung und Mitbestimmung
 1. Allgemeines
 Art. 53
 Wahlrecht, Stellvertretung und Amtsgeheimnis
@@ -736,8 +737,8 @@ Bestimmungen der Statuten der Vereinigung der Studierenden.
 
 Vereinigungen der Dozentinnen und Dozenten gemäss Artikel 21 Absatz 1 Buchstaben b bis f UniG, der
 Assistentinnen und Assistenten sowie der Studierenden ab.
-Art. 58
 
+Art. 58
 Vereinigung der Dozentinnen und Dozenten gemäss Artikel 21 Absatz 1 Buchstaben b bis f UniG und der
 Assistentinnen und Assistenten
 1 Der Senat bezeichnet die zur Mitwirkung und Mitbestimmung befugte Vereinigung der Dozentinnen und
@@ -799,7 +800,6 @@ reglementarischen Bestimmungen.
 2 Die wissenschaftlich tätigen Einheiten gemäss Artikel 48 Absatz 3 UniG [BSG 436.11] können eine
 
 solche Mitwirkung und Mitbestimmung (Institutskonferenz) auch selbständig einführen.
-
 V. Organisation
 1. Gesamtuniversitäre Einrichtungen
 1.1 Senat
@@ -895,8 +895,8 @@ wählt die Delegierten in wissenschafts- und hochschulpolitische Gremien.
 4 Der Senat kann Ausschüsse bilden.
 
 Art. 66
-Arbeitsweise
 
+Arbeitsweise
 1 Der Senat tritt mindestens einmal im Semester zusammen. Die Rektorin oder der Rektor, jede Fakultät,
 
 die Konferenz der gesamtuniversitären Einheiten, die Kantonale Konferenz der Lehrerinnen- und
@@ -1104,7 +1104,7 @@ d
 
 Kommissionen der Zentralen Dienste:
 1. Archivkommission,
-2. Immatrikulationskommission,
+2. ... [Aufgehoben am 22. 11. 2006]
 3. Kommission für Internationale Beziehungen,
 4. Kommission für die Gleichstellung von Frauen und Männern an der Universität Bern,
 5. Kommission für Informatikdienste,
@@ -1160,6 +1160,7 @@ und der Universitätsleitung gegebenenfalls als Anträge der Kommissionsminderhe
 3 Das Weitere regeln die Kommissionsreglemente.
 
 Art. 75
+
 2. Insbesondere der Finanz- und Planungskommission [Fassung vom 29. 6. 2005]
 1 Die Universitätsleitung orientiert die Finanz- und Planungskommission [Fassung vom 29. 6. 2005]
 
@@ -1334,6 +1335,7 @@ Studienpläne
 2 Die Fakultäten stimmen ihr Lehrangebot auch mit demjenigen anderer Fakultäten und weiterer, diesen
 
 entsprechenden Organisationseinheiten ab, soweit interfakultäre Studiengänge vorgesehen sind.
+
 Art. 84
 Studienzeitbeschränkung
 1 Die Studienreglemente können die Dauer der einzelnen Studiengänge und Studienabschnitte
@@ -1393,8 +1395,8 @@ Diese Kommission und ihre Vorsitzende oder ihr Vorsitzender sind Organe der Univ
 4 Eine nicht wissenschaftlich tätige gesamtuniversitäre Einheit untersteht der Universitätsleitung. Sie kann
 
 einer Ständigen Kommission zugeordnet werden, welche die Einheit bei der Erfüllung ihrer Aufgaben
-
 unterstützt.
+
 Art. 89
 Konferenz der gesamtuniversitären Einheiten
 1 Der Konferenz der gesamtuniversitären Einheiten gehören die Direktorinnen und Direktoren der
@@ -1476,8 +1478,8 @@ der Professur der Koordinationsstelle.
 Art. 92
 ... [Aufgehoben am 29. 6. 2005]
 4. Die Kantonale Konferenz der Lehrerinnen- und Lehrerbildung
-
 Art. 93
+
 Die Beziehung zwischen der Universität und der Kantonalen Konferenz der Lehrerinnen- und
 Lehrerbildung richtet sich nach der Gesetzgebung über die Universität und die Lehrerinnen- und
 Lehrerbildung.
@@ -1535,6 +1537,7 @@ Regelung von Rechtsverhältnissen
 2 Insbesondere sind die Ergebnisse von Vor-, Zwischen- und Schlussprüfungen in der Form der
 
 Verfügung zu eröffnen und mit einer Rechtsmittelbelehrung zu versehen.
+
 Art. 98
 Verfahren
 1 Gegen Verfügungen der Organe der Universität mit Ausnahme von Verfügungen des Senats und der
@@ -1583,8 +1586,8 @@ Der Rektor: Schäublin
 Vom Regierungsrat genehmigt am 17. 12. 1997
 Anhang
 17.12.1997 St
-
 BAG 98–11, in Kraft am 1. 3. 1998 bzw. 1. 9. 1998
+
 Änderungen
 31.5.2000 St
 BAG 00–62, in Kraft am 1. 9. 2000
@@ -1603,3 +1606,5 @@ BAG 03–2, in Kraft am 1. 12. 2002
 BAG 05–68, in Kraft am 1. 9 2005
 22.2.2006 St
 BAG 06–35, in Kraft am 1. 5. 2006
+22.11.2006 St
+BAG 07–14, in Kraft am 1. 2. 2007
