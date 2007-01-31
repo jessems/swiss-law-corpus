@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/685"
 title: "Ordinanza del 26 novembre 2003 sull'organizzazione dell'esercito (OOE)"
 short: "OOE"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20060101-it-pdf-a.pdf"
+version: "2007-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20070201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20070201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’organizzazione dell’esercito
 513.11
 
 (OOE)
-del 26 novembre 2003 (Stato 6 dicembre 2005)
+del 26 novembre 2003 (Stato 16 gennaio 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 60 capoverso 3, 102 capoverso 1bis e 150 capoverso 1 della legge
@@ -259,7 +259,7 @@ Appendice10
 10
 
 La presente appendice, e le sue modifiche, non sono pubblicate nella RU (vedi anche
-RU 2004 5047, 2005 5253).
+RU 2004 5047, 2005 5253, 2007 79).
 
 5
 
