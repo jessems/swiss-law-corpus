@@ -4,8 +4,8 @@ sr: "916.511"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/794"
 title: "Ordinanza dell'UFAG del 2 dicembre 2003 concernente i Paesi esentati dall'obbligo di dichiarazione in virtù dell'ordinanza sulle dichiarazioni agricole (Elenco dei Paesi ODAgr)"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20060101-it-pdf-a.pdf"
+version: "2007-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20070201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20070201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’UFAG
 concernente i Paesi esentati dall’obbligo di dichiarazione
 in virtù dell’ordinanza sulle dichiarazioni agricole
 (Elenco dei Paesi ODAgr)
-del 2 dicembre 2003 (Stato 17 gennaio 2006)
+del 2 dicembre 2003 (Stato 30 gennaio 2007)
 
 L’Ufficio federale dell’agricoltura,
 visto l’articolo 7 capoverso 1 dell’ordinanza del 26 novembre 20031 sulle
@@ -80,40 +80,41 @@ Divieto
 equiparabile per
 
 Austria
-Regolamento (CE) n. 1831/2003 Bovini, equini, ovini, Ormoni e ASAM
+Regolamento (CE) n. 1831/2003 Bovini, Equini, ovini, Ormoni e ASAM
 Belgio
 del Parlamento europeo e del
 caprini, suini, pollame
-Cipro
+Bulgaria
 Consiglio, del 22 settembre 2003, domestico, conigli
+Cipro
+sugli additivi destinati all’alimen- domestici, selvaggina da
 Danimarca
-sugli additivi destinati
-domestici, selvaggina
+tazione animale
+allevamento biungulata
 Estonia
-all’alimentazione animale
-da allevamento biunguFinlandia
-lata
-Francia
-Germania
+Finlandia
 Direttiva 96/22/CEE del
-Gran Bretagna
+Francia
 Consiglio, del 29 aprile 1996
+Germania
+concernente il divieto d’utilizzaGran Bretagna
+zione di talune sostanze ad azione
 Grecia
-concernente il divieto
+ormonale, tireostatica e delle
 Irlanda
-d’utilizzazione di talune sostanItalia
-ze ad azione ormonale, tireostaLettonia
-tica e delle sostanze β-agoniste
+sostanze β-agoniste nelle produItalia
+zioni animali e che abroga le
+Lettonia
+direttive 81/602/CEE,
 Lituania
-nelle produzioni animali e che
-Lussemburgo
-abroga le direttive 81/602/CEE,
-Malta
 88/146/CEE e 88/299/CEE
+Lussemburgo
+Malta
 Paesi Bassi
 Polonia
 Portogallo
 Repubblica Ceca
+Romania
 Slovacchia
 Slovenia
 Spagna
@@ -145,9 +146,10 @@ Pollame domestico
 
 Ormoni
 
-Aggiornato giusta i n. I delle O dell’UFAG del 1° giu. 2004 (RU 2004 2977),
+Aggiornato dai n. I delle O dell’UFAG del 1° giu. 2004 (RU 2004 2977),
 del 1° lug. 2004 (RU 2004 3533), del 29 lug. 2004 (RU 2004 3647), del 29 ott. 2004
-(RU 2004 4547), del 1° dic. 2005 (RU 2005 5653) e del 20 dic. 2005 (RU 2006 65).
+(RU 2004 4547), del 1° dic. 2005 (RU 2005 5653), del 20 dic. 2005 (RU 2006 65) e del
+17 gen. 2007 (RU 2007 229).
 
 916.511
 
@@ -191,24 +193,6 @@ suini, pollame domestico, conigli
 domestici, selvaggina
 da allevamento
 biungulata
-
-Ministry of agriculture and
-forests, Sofia;
-Order No 13; 9 May 2001 and
-List of allowed fodder additives
-
-Equini, ovini, caprini, Ormoni e ASAM
-faraone, oche, anatre,
-piccioni, quaglie da
-allevamento e selvaggina da allevamento
-biungulata
-
-Bulgaria
-
-Bovini, suini, polli da Ormoni
-ingrasso, tacchini da
-ingrasso, conigli domestici
-Canada
 
 Canadian Food Inspection
 Agency (CFIA), «Compendium
@@ -262,6 +246,32 @@ domestico, conigli
 domestici, selvaggina da
 allevamento biungulata
 
+Israele
+
+Control of goods and services
+order (Poultry treated with
+hormones or fed chemical
+substances), 5920–1959
+
+Pollame domestico
+
+Islanda
+
+Regulations:
+539/2000;
+340/2001;
+509/2004
+
+Bovini, equini, ovini, Ormoni e ASAM
+caprini, suini, pollame
+domestico, conigli
+domestici, selvaggina da
+allevamento biungulata
+
+Canada
+
+Ormoni
+
 3
 
 916.511
@@ -276,30 +286,6 @@ Categoria di animali
 
 Divieto
 equiparabile per
-
-Israele
-
-Control of goods and services
-order (Poultry treated with
-hormones or fed chemical
-substances), 5920–1959
-
-Pollame domestico
-
-Ormoni
-
-Islanda
-
-Regulations:
-539/2000;
-340/2001;
-509/2004
-
-Bovini, equini, ovini, Ormoni e ASAM
-caprini, suini, pollame
-domestico, conigli
-domestici, selvaggina da
-allevamento biungulata
 
 Namibia
 
@@ -338,21 +324,6 @@ domestici, selvaggina
 da allevamento
 biungulata
 
-Romania
-
-Ministerul agriculturii,
-alimentatiei si padurilor;
-Ordinul nr. 298 din
-6 august 2001
-
-Bovini, equini,
-Ormoni
-ovini, caprini, suini,
-pollame domestico,
-conigli domestici,
-selvaggina da
-allevamento biungulata
-
 Sudafrica
 
 Fertilizers, farm feeds,
@@ -373,8 +344,6 @@ Ormoni
 
 Thailandia
 
-4
-
 Notification of the Ministry of
 Agriculture 2539 (A.D. 1996)
 
@@ -387,28 +356,12 @@ conigli domestici,
 selvaggina da
 allevamento biungulata
 
-916.511
-
-Paesi esentati dall’obbligo di dichiarazione
-
-Paese
-
-Base legale
-
-Categoria di animali
-
-Divieto
-equiparabile per
-
 Uruguay
 
 Decree 915/988
 Decree 328/93
 
 Equini
-
-Ormoni e
-ASAM
 
 Decree 915/988
 
@@ -435,6 +388,24 @@ USA
 
 Suini,
 pollame domestico
+
+4
+
+Ormoni e
+ASAM
+
+Ormoni
+
+916.511
+
+Paesi esentati dall’obbligo di dichiarazione
+
+Paese
+
+Base legale
+
+Categoria di animali
+
 Zimbabwe
 
 Control of Goods (Livestock
@@ -443,7 +414,9 @@ Hormones) Regulations 1988
 pollame domestico
 [Statutory instrument 24 of 1988]
 
-Ormoni
+Divieto
+equiparabile per
+
 Ormoni
 
 5
@@ -470,19 +443,20 @@ Allevamento
 Belgio
 del Consiglio, del 24 giugno
 (Gallus domesticus) di in batteria
-Cipro
+Bulgaria
 1991 relativo al metodo di
 produzione biologica
-Danimarca
+Cipro
 produzione biologico di prodotti
-Estonia
+Danimarca
 agricoli e all’indicazione
-Finlandia
+Estonia
 di tale metodo sui prodotti
-Francia
+Finlandia
 agricoli e sulle derrate
-Germania
+Francia
 alimentari
+Germania
 Gran Bretagna
 Grecia
 Irlanda
@@ -495,6 +469,7 @@ Paesi Bassi
 Polonia
 Portogallo
 Repubblica Ceca
+Romania
 Slovacchia
 Slovenia
 Spagna
@@ -505,4 +480,4 @@ Ungheria
 
 6
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 29 ott. 2004 (RU 2004 4547).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 17 gen. 2007 (RU 2007 229).

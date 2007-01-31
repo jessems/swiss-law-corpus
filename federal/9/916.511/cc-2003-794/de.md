@@ -4,8 +4,8 @@ sr: "916.511"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/794"
 title: "Verordnung des BLW vom 2. Dezember 2003 über die von der Deklarationspflicht befreiten Länder nach landwirtschaftlicher Deklarationsverordnung (LDV-Länderliste)"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20060101-de-pdf-a.pdf"
+version: "2007-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20070201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20070201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLW
 über die von der Deklarationspflicht befreiten Länder
 nach landwirtschaftlicher Deklarationsverordnung
 (LDV-Länderliste)
-vom 2. Dezember 2003 (Stand am 17. Januar 2006)
+vom 2. Dezember 2003 (Stand am 30. Januar 2007)
 
 Das Bundesamt für Landwirtschaft,
 gestützt auf Artikel 7 Absatz 1 der landwirtschaftlichen Deklarationsverordnung
@@ -77,6 +77,7 @@ Land
 Gesetzesgrundlage
 
 Belgien
+Bulgarien
 Dänemark
 Deutschland
 Estland
@@ -94,25 +95,24 @@ Niederlande
 Österreich
 Polen
 Portugal
+Rumänien
 Schweden
 Slowakei
 Slowenien
 Spanien
 Tschechische
-Republik
+Repulik
 Ungarn
 Zypern
 
 Verordnung (EG) Nr. 1831/2003 Rind, Pferd, Schaf,
+Hormone
 des europäischen Parlaments
-Ziege, Schwein,
+Ziege, Schwein, Haus- und AML
 und des Rates vom
-Hausgeflügel,
-22. September 2003 über
-Hauskaninchen,
-Zusatzstoffe zur Verwendung
-Zucht-Schalenwild
-in der Tierernährung
+geflügel, Haus22. September 2003 über Zusatz- kaninchen, Zuchtstoffe zur Verwendung in der
+Schalenwild
+Tierernährung
 
 Argentinien
 
@@ -127,16 +127,11 @@ Botsuana
 Gleichwertiges
 Verbot für
 
-Hormone
-und AML
-
 Richtlinie 96/22/EG des Rates
 vom 29. April 1996 über das
 Verbot der Verwendung
 bestimmter Stoffe mit hormonaler bzw. thyreostatischer
-Wirkung und von β-Agonisten in
-der tierischen Erzeugung und zur
-Aufhebung der
+Wirkung und von β-Agonisten in der tierischen Erzeugung und zur Aufhebung der
 Richtlinien 81/602/EWG,
 88/146/EWG und 88/299/EWG
 
@@ -176,13 +171,13 @@ Rind, Pferd, Schaf,
 Ziege, Schwein,
 Hausgeflügel,
 Hauskaninchen,
-Zucht-Schalenwild
 
 Hormone
 
 Bereinigt gemäss Ziff. I der V des BLW vom 1. Juni 2004 (AS 2004 2977), 1. Juli 2004
 (AS 2004 3533), 29. Juli 2004 (AS 2004 3647), 29. Okt. 2004 (AS 2004 4547),
-1. Dez. 2005 (AS 2005 5653) und vom 20. Dez. 2005 (AS 2006 65).
+1. Dez. 2005 (AS 2005 5653), 20. Dez. 2005 (AS 2006 65) und vom 17. Jan. 2007
+(AS 2007 229).
 
 916.511
 
@@ -197,6 +192,7 @@ Tierkategorie
 Gleichwertiges
 Verbot für
 
+Zucht-Schalenwild
 Brasilien
 
 Instrucao Normativo
@@ -215,23 +211,6 @@ Schwein, Hausgeflügel,
 Hauskaninchen,
 Zucht-Schalenwild
 
-Ministry of agriculture and
-forests, Sofia;
-Order No 13; 9 May 2001 and
-List of allowed fodder additives
-
-Pferd, Schaf, Ziege,
-Hormone
-Perlhuhn, Gans, Ente, und AML
-Taube, Zucht-Wachtel,
-Zucht-Schalenwild
-
-Bulgarien
-
-Rind, Schwein,
-Hormone
-Mast- und Truthühner,
-Hauskaninchen
 Chile
 
 Resolución No 1.856 de
@@ -306,6 +285,12 @@ Hausgeflügel
 
 Hormone
 
+Kroatien
+
+Tierschutzgesetz
+(«Official Gazette»
+Nr. 19/1999, 25. Februar)
+
 Rind, Pferd, Schaf,
 Ziege, Schwein,
 Hausgeflügel,
@@ -314,11 +299,18 @@ Zucht-Schalenwild
 
 Hormone
 
-Kroatien
+Namibia
 
-Tierschutzgesetz
-(«Official Gazette»
-Nr. 19/1999, 25. Februar)
+Regulations No. 219 and
+220 of 1994
+
+Rind, Pferd, Schaf,
+Ziege, Schwein,
+Hausgeflügel,
+Hauskaninchen,
+Zucht-Schalenwild
+
+Hormone
 
 3
 
@@ -334,19 +326,6 @@ Tierkategorie
 
 Gleichwertiges
 Verbot für
-
-Namibia
-
-Regulations No. 219 and
-220 of 1994
-
-Rind, Pferd, Schaf,
-Ziege, Schwein,
-Hausgeflügel,
-Hauskaninchen,
-Zucht-Schalenwild
-
-Hormone
 
 Neuseeland
 
@@ -365,21 +344,6 @@ Hormone
 Paraguay
 
 Decree No 19.268/06/66
-
-Rind, Pferd, Schaf,
-Ziege, Schwein,
-Hausgeflügel,
-Hauskaninchen,
-Zucht-Schalenwild
-
-Hormone
-
-Rumänien
-
-ministerul agriculturii,
-alimentatiei si padurilor;
-Ordinul nr. 298 din
-6 august 2001
 
 Rind, Pferd, Schaf,
 Ziege, Schwein,
@@ -440,6 +404,8 @@ Hauskaninchen, ZuchtSchalenwild
 
 USA
 
+Zimbabwe
+
 4
 
 Center for Veterinary Medicine, Ziegen, Pferd,
@@ -453,19 +419,6 @@ Hausgeflügel
 
 Hormone
 und AML
-Hormone
-
-916.511
-
-Deklarationspflicht befreiter Länder
-
-Land
-
-Gesetzesgrundlage
-
-Tierkategorie
-
-Zimbabwe
 
 Control of Goods (Livestock
 Rind, Schaf, Ziege,
@@ -473,16 +426,13 @@ Hormones) Regulations 1988
 Hausgeflügel
 [Statutory instrument 24 of 1988]
 
-Gleichwertiges
-Verbot für
+Hormone
 
 Hormone
 
-5
-
 916.511
 
-Landwirtschaft
+Deklarationspflicht befreiter Länder
 
 Anhang 23
 (Art. 3)
@@ -496,6 +446,7 @@ Gleichwertiges
 Verbot für
 
 Belgien
+Bulgarien
 Dänemark
 Deutschland
 Estland
@@ -513,6 +464,7 @@ Niederlande
 Österreich
 Polen
 Portugal
+Rumänien
 Schweden
 Slowakei
 Slowenien
@@ -527,7 +479,8 @@ Nr. 2092/91 des Rates vom
 24. Juni 1991 über den
 ökologischen Landbau und die
 entsprechende Kennzeichnung
-der landwirtschaftlichen Erzeugnisse und Lebensmittel
+der landwirtschaftlichen
+Erzeugnisse und Lebensmittel
 
 Haushuhn
 (Gallus domesticus)
@@ -538,6 +491,13 @@ Käfighaltung
 
 3
 
+Fassung gemäss Ziff. I der V des BLW vom 29. Okt. 2004 (AS 2004 4547). Bereinigt
+gemäss Ziff. I der V des BLW vom 17. Jan. 2007 (AS 2007 229).
+
+5
+
+916.511
+
 6
 
-Fassung gemäss Ziff. I der V des BLW vom 29. Okt. 2004 (AS 2004 4547).
+Landwirtschaft
