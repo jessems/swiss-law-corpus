@@ -1,36 +1,206 @@
 ---
 jurisdiction: "AR"
 number: "341.4"
-title: "Verordnung über die gemeinnützige Arbeit"
+title: "Verordnung für den Vollzug gemeinnütziger Arbeit"
 lang: "de"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/186956/de"
+version: "2007-02-01"
+source: "https://www.lexfind.ch/tolv/8002/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2194"
 format: "pdf"
 ---
 
-583
-
-Ausserrhodische Gesetzessammlung
-
 341.4
 
-Verordnung über die gemeinnützige Arbeit
-Änderung vom 9. Januar 1996
-Der Regierungsrat des Kantons Appenzell A.Rh.
-beschliesst:
+Verordnung
+für den Vollzug gemeinnütziger Arbeit
+vom 23. Januar 2007 (Stand 1. Februar 2007)
 
-I.
-Die Verordnung vom 28. Juni 1994 über die gemeinnützige Arbeit wird wie
-folgt geändert:
-Art. 5
+Der Regierungsrat von Appenzell Ausserrhoden,
+gestützt auf das Schweizerische Strafgesetzbuch vom 21. Dezember
+19371) sowie die Richtlinien der Ostschweizerischen Strafvollzugskommission vom 7. April 2006 für den Vollzug von gemeinnütziger Arbeit,
+verordnet:
+Art. 1
 
-Durchführung
+Gemeinnützige Arbeit
 
 1
 
-Die gemeinnützige Arbeit ist in einem Zeitraum von längstens neun Monaten zu leisten.
-Abs. 2 unverändert
+Als gemeinnützig gilt eine Arbeit, die unentgeltlich zu Gunsten sozialer Einrichtungen, Werke in öffentlichem Interesse oder hilfsbedürftiger Personen
+geleistet wird2).
+Art. 2
 
-II.
-Die Änderung tritt rückwirkend auf den 1. Januar 1996 in Kraft.
+Gericht
+
+1
+
+Das Gericht prüft vor dem Erlass des Urteils, ob die zu verurteilende Person bereit und fähig ist, gemeinnützige Arbeit zu leisten. Das Gericht leitet
+das rechtskräftige Urteil an die Vollzugsbehörde.
+Art. 3
+
+Vollzugsbehörde
+
+1
+
+Der Vollzug der Bestimmungen über die gemeinnützige Arbeit obliegt dem
+Justizsekretariat. Es überwacht die gemeinnützige Arbeit und führt Kontrollen bei der arbeitgebenden Einsatzinstitution durch.
+2
+
+Das Justizsekretariat führt eine Liste der Einsatzinstitutionen, die zur
+Durchführung der gemeinnützigen Arbeit bereit und geeignet sind.
+3
+
+Die Listen der Einsatzinstitutionen der Vollzugsbehörden der angrenzenden Kantone werden anerkannt.
+1)
+2)
+
+StGB (SR 311.0)
+vgl. Art. 37 StGB
+
+975
+
+1
+
+341.4
+Art. 4
+1
+
+Ausserrhodische Gesetzessammlung
+
+Vollzug
+a) Vereinbarung
+
+Das Justizsekretariat übergibt der verurteilten Person
+
+a)
+b)
+
+die Liste der kantonalen Einsatzinstitutionen und
+das Formular zur Vereinbarung des gerichtlich angeordneten gemeinnützigen Arbeitseinsatzes.
+
+2
+
+Die verurteilte Person wählt aus der erhaltenen Liste innert der angesetzten Frist eine Einsatzinstitution aus. Die verurteilte Person und die Einsatzinstitution schliessen über den Arbeitseinsatz eine gegenseitig unterzeichnete
+Vereinbarung ab.
+3
+
+Reicht die verurteilte Person innert der Frist keine Einsatzvereinbarung ein
+oder wird der von ihr gewünschte Einsatz abgelehnt, kann das Justizsekretariat der verurteilten Person eine geeignete Tätigkeit zuweisen.
+Art. 5
+
+b) Bewilligung
+
+1
+
+Die Vollzugsbewilligung des Justizsekretariats enthält im Wesentlichen die
+Rahmenbedingungen der gemeinnützigen Arbeit, insbesondere Art und
+Form sowie den Zeitraum, innert welchem der Arbeitseinsatz zu leisten ist,
+die Personalien der verurteilten Person sowie die Adresse der arbeitgebenden Einsatzinstitution mit der verantwortlichen Bezugsperson.
+Art. 6
+
+c) Arbeitseinsatz
+
+1
+
+Die verurteilte Person muss pro Woche in der Regel mindestens acht Stunden gemeinnützige Arbeit leisten.
+2
+
+Die Gesamtdauer einer gemeinnützigen Arbeit darf längstens zwei Jahre
+bzw. bei Übertretungen längstens ein Jahr dauern.
+3
+
+Die gemeinnützige Arbeit wird neben der ordentlichen Arbeits- und Ausbildungszeit, in der Freizeit oder während der Ferien geleistet.
+4
+
+Die finanziellen Aufwendungen für die Reise zur Einsatzinstitution und Verpflegung während des gemeinnützigen Arbeitseinsatzes hat die verurteilte
+Person selber zu tragen.
+
+2
+
+Ausserrhodische Gesetzessammlung
+
+Art. 7
+
+341.4
+
+d) Pflichten der Einsatzinstitution
+
+1
+
+Die verantwortliche Bezugsperson der arbeitgebenden Einsatzinstitution ist
+verpflichtet, der Vollzugsbehörde Verletzungen der Rahmenbedingungen,
+insbesondere wenn vereinbarte Arbeitseinsätze oder Abmachungen bezüglich der Arbeitspflicht nicht eingehalten werden, umgehend zu melden.
+2
+
+Die arbeitgebende Institution bescheinigt der Vollzugsbehörde den erfolgreichen Abschluss der gemeinnützigen Arbeit.
+Art. 8
+
+e) Abbruch
+
+1
+
+Die gemeinnützige Arbeit wird namentlich abgebrochen, wenn die verurteilte Person trotz schriftlicher Mahnung des Justizsekretariats:
+a)
+b)
+c)
+d)
+
+e)
+f)
+g)
+
+den in der Vollzugsbewilligung festgelegten Arbeitseinsatz unentschuldigt nicht antritt;
+die mit der Einsatzinstitution vereinbarten Arbeitseinsätze und Abmachungen nicht einhält;
+die in der Vollzugsbewilligung festgelegten Auflagen und Bedingungen
+nicht einhält;
+zu Arbeitseinsätzen in alkoholisiertem Zustand, unter Drogeneinfluss
+oder sonst in nicht arbeitsfähigem Zustand erscheint. Vorbehalten
+bleibt die ärztlich verordnete Medikation;
+grobfahrlässig Schäden verursacht oder Material der arbeitgebenden
+Institution verschleudert;
+sich ungebührlich benimmt oder das Personal der Einsatzinstitution
+beleidigt oder dessen Anweisungen nicht befolgt;
+die Zustimmung zurückzieht und auf eine Fortsetzung der gemeinnützigen Arbeit verzichtet.
+
+2
+
+Nach einem Abbruch entscheidet die zuständige Gerichtsinstanz auf Antrag der Vollzugsbehörde über die nachträgliche Sanktion.
+Art. 9
+
+Unfallversicherung und Haftung
+
+1
+
+Die verurteilte Person wird für die Verrichtung der gemeinnützigen Arbeit
+durch den Vollzugskanton gegen Unfall versichert, soweit keine andere Versicherungsdeckung besteht.
+
+3
+
+341.4
+
+Ausserrhodische Gesetzessammlung
+
+2
+
+Der Vollzugskanton haftet Dritten für Schäden, welche die verurteilte Person bei der Leistung der gemeinnützigen Arbeit verursacht, soweit keine andere Versicherungsdeckung (private Haftpflichtversicherung, Betriebshaftpflichtversicherung, usw.) besteht und die arbeitgebende Institution kein Verschulden bei der Organisation der Arbeit trifft.
+3
+
+Hat der Vollzugskanton Schadenersatz geleistet, so kann er auf die verurteilte Person Rückgriff nehmen, soweit diese den Schaden grobfahrlässig
+oder vorsätzlich verursacht hat.
+Art. 10
+
+Aufhebung bisherigen Rechts/Inkrafttreten
+
+1
+
+Dieser Verordnung widersprechende Bestimmungen werden aufgehoben.
+Insbesondere aufgehoben wird die Verordnung vom 28. Juni 1994 über die
+gemeinnützige Arbeit1).
+2
+
+Die Verordnung tritt am 1. Februar 2007 in Kraft.
+
+1)
+
+bGS 341.4; lf. Nr. 495
+
+4
