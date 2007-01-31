@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "642.104"
 title: "Beschluss betreffend den Gebührentarif der kantonalen Steuerverwaltung"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/97316/de"
+version: "2007-02-01"
+source: "https://www.lexfind.ch/tolv/97317/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19130"
 format: "pdf"
 ---
@@ -16,6 +16,7 @@ Beschluss
 betreffend den Gebührentarif der kantonalen
 Steuerverwaltung
 vom 5. Juli 1995
+______________________________________________________________
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 88 des Gesetzes vom 6. Oktober 1976 über das Verwaltungsverfahren und die Verwaltungsrechtspflege;
@@ -27,11 +28,11 @@ beschliesst:
 
 Art. 1
 Die Gebühren und der Preis für die bei der kantonalen Steuerverwaltung bezogenen Unterlagen werden wie folgt festgelegt:
-Art. 21
+Art. 21,2
 Die Verwaltungsgebühren betragen:
 Fr.
 a) für die Behandlung von Fristverlängerungen eines Einzelgesuches
-30.–
+20.–
 b) aufgehoben
 c) für Entscheide und Vormeinungen
 von
@@ -103,8 +104,12 @@ Steuerverwaltung vom 5. Juli 1995
 GS/VS 1995, 154
 1
 Änderung vom 19. November 2003: n.W.: Art. 2, 5 Abl. Nr. 49/2003
+2
+Änderung vom 7. Februar 2007: n.W.: Art. 2
+Abl. Nr. 9/2007
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut.
 
 In Kraft
 
 1.1.2004
+1.2.2007
