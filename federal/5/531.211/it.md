@@ -4,8 +4,8 @@ sr: "531.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/956_956_956"
 title: "Ordinanza del 6 luglio 1983 sui principi generali della costituzione di scorte (Ordinanza sulla costituzione di scorte)"
 lang: "it"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/956_956_956/20010701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-956_956_956-20010701-it-pdf-a.pdf"
+version: "2007-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/956_956_956/20070201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-956_956_956-20070201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,10 @@ sui principi generali della costituzione di scorte
 531.211
 
 (Ordinanza sulla costituzione di scorte)
-del 6 luglio 1983 (Stato 4 febbraio 2003)
+del 6 luglio 1983 (Stato 19 dicembre 2006)
 
 Il Consiglio federale svizzero,
-visti gli articoli 4, 8, 10a, 11, 27, 28 capoverso 4, 52, 55 e 56 della legge
+visti gli articoli 4, 8, 10, 10a, 11, 16, 27, 28 capoverso 4, 52, 55, 56 e 57 della legge
 dell’8 ottobre 19821 sull’approvvigionamento del Paese (LAP),2
 ordina:
 
@@ -31,9 +31,9 @@ Scorte d’esercizio volontariamente costituite
 
 ad alcuna disciplina contrattuale da stipularsi con la Confederazione.
 2 Anche in caso di emanazione di prescrizioni sul disciplinamento delle merci, esse
+
 rimangono per principio a disposizione dei proprietari e non sono computate sui
 contingenti cui questi hanno diritto. L’uso di queste scorte nell’azienda del proprietario e le forniture alla clientela devono nondimeno essere sempre conformi alle prescrizioni sul disciplinamento delle merci.
-
 Art. 24
 Art. 35
 
@@ -41,15 +41,15 @@ Deroghe riservate
 
 Il Consiglio federale può derogare all’articolo 1 qualora l’approvvigionamento in
 beni e servizi d’importanza vitale sia seriamente minacciato o perturbato a causa di
-un conflitto armato o di altri eventi egemonici e non si possa rimediare altrimenti
-alla situazione.
+un conflitto armato o di altri eventi egemonici e non si possa rimediare altrimenti alla
+situazione.
 
 RU 1983 956
 1
 RS 531
 2
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
-(RU 2001 1448).
+Nuovo testo giusta il n. I dell’O del 22 nov. 2006, in vigore dal 1° feb. 2007
+(RU 2006 5341).
 3
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
 (RU 2001 1448).
@@ -62,7 +62,6 @@ Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 200
 1
 
 531.211
-
 Art. 4
 
 Difesa economica
@@ -74,9 +73,9 @@ Scorte domestiche
 le) informa periodicamente la popolazione sulla necessità di costituire scorte domestiche.
 2 Le scorte costituite per il proprio fabbisogno da un’economia domestica o da una
 
-persona sola rimangono a disposizione dei proprietari anche in caso di emanazione
-di prescrizioni sul disciplinamento delle merci e non sono computate sui contingenti
-cui questi hanno diritto.
+persona sola rimangono a disposizione dei proprietari anche in caso di emanazione di
+prescrizioni sul disciplinamento delle merci e non sono computate sui contingenti cui
+questi hanno diritto.
 3 ...6
 
 Sezione 2: Costituzione di scorte obbligatorie7
@@ -87,9 +86,9 @@ Costituzione imperativa e volontaria di scorte obbligatorie
 1 I beni d’importanza vitale per i quali il Consiglio federale prescrive la costituzione
 
 di scorte sottostanno alla costituzione imperativa di scorte obbligatorie.
-2 I beni d’importanza vitale per i quali non è prescritta la costituzione di scorte pos-
+2 I beni d’importanza vitale per i quali non è prescritta la costituzione di scorte
 
-sono, su una base facoltativa, essere oggetto di contratti per la costituzione volontaria di scorte obbligatorie.
+possono, su una base facoltativa, essere oggetto di contratti per la costituzione volontaria di scorte obbligatorie.
 Art. 6
 
 Contratti per la costituzione di scorte obbligatorie
@@ -100,14 +99,16 @@ Contratti per la costituzione di scorte obbligatorie
 nale o doganale svizzero.9
 2bis Le aziende depositarie devono essere iscritte nel registro di commercio.10
 2ter Esse devono esercitare o assumere un’attività regolare nel ramo economico di cui
+
 si tratta. Fanno eccezione soltanto le aziende la cui attività principale consiste nella
 gestione di depositi con scorte obbligatorie (art. 8 cpv. 7 LAP).11
-3 Per i singoli rami economici, sono stipulati contratti uniformi. In merito, vanno osservati gli articoli 6 a 11 LAP.
-4 I depositari delle scorte devono tenere una contabilità che fornisca indicazioni pre-
+3 Per i singoli rami economici, sono stipulati contratti uniformi. In merito, vanno os-
 
-cise quanto alla consistenza, alle entrate e alle uscite delle scorte obbligatorie per
+servati gli articoli 6 a 11 LAP.
+4 I depositari delle scorte devono tenere una contabilità che fornisca indicazioni
+
+precise quanto alla consistenza, alle entrate e alle uscite delle scorte obbligatorie per
 ogni luogo di deposito.
-
 6
 7
 8
@@ -142,11 +143,14 @@ Costituzione di scorte obbligatorie da parte di terzi o in comune
 
 di scorte obbligatorie può prevedere che il depositario possa trasferire una parte del
 suo obbligo di costituire scorte a un terzo qualificato (costituzione di scorte obbligatorie da parte di terzi).
-2 Sono considerati terzi anche le società la cui attività principale consiste nella gestione di depositi con scorte obbligatorie per un determinato ramo dell’economia
-(costituzione di scorte obbligatorie in comune).
-3 Il Dipartimento federale dell’economia (Dipartimento) determina mediante istruzioni la parte dell’obbligo di costituire scorte che i depositari possono trasferire a
-terzi.
+2 Sono considerati terzi anche le società la cui attività principale consiste nella ge-
 
+stione di depositi con scorte obbligatorie per un determinato ramo dell’economia
+(costituzione di scorte obbligatorie in comune).
+3 Il Dipartimento federale dell’economia (Dipartimento) determina mediante istru-
+
+zioni la parte dell’obbligo di costituire scorte che i depositari possono trasferire a
+terzi.
 Art. 7
 
 Finanziamento delle scorte obbligatorie
@@ -155,13 +159,60 @@ Finanziamento delle scorte obbligatorie
 
 prende provvedimenti volti a procurare crediti a basso saggio d’interesse.
 2 I depositari delle scorte obbligatorie che intendono assumere un credito bancario
+
 garantito dalla Confederazione devono, nei confronti della banca, dimostrare la loro
-solvibilità ed emettere, per il credito, pagherò cambiari in favore della banca. Il credito non deve superare il 90 per cento del valore determinante delle merci oggetto
+solvibilità ed emettere, per il credito, pagherò cambiari in favore della banca. Il
+credito non deve superare il 90 per cento del valore determinante delle merci oggetto
 della scorta obbligatoria.
 3 Se i prezzi di base delle merci oggetto di scorte obbligatorie sono ammortizzati e si
+
 situano nettamente al di sotto del valore di mercato, il credito può ammontare fino al
 100 per cento del valore determinante delle merci oggetto della scorta obbligatoria.13
+Art. 7a14
 
+Modalità di tassazione delle scorte obbligatorie
+
+1 Per i beni che sono oggetto di un contratto per la costituzione di scorte obbligatorie
+
+al momento dell’allestimento dell’imposta federale diretta sono ammesse le seguenti
+rettifiche di valore:
+a.
+
+per la costituzione imperativa di scorte obbligatorie, al massimo il 50% del
+prezzo di base;
+
+b.
+
+per la costituzione volontaria di scorte obbligatorie, al massimo l’80% del
+prezzo d’acquisto o di produzione; se è inferiore, il prezzo effettivo della
+merce serve di base per calcolare la rettifica di valore.
+
+2 La tassazione di riserve latenti risultanti dalle rettifiche di valore giusta il capoverso
+1 avviene al momento della liquidazione di queste ultime.
+
+12
+13
+14
+
+Introdotto dal n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001 (RU 2001 1448).
+Introdotto dal n. I dell’O del 25 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3279).
+Introdotto dal n. I dell’O del 22 nov. 2006, in vigore dal 1° feb. 2007 (RU 2006 5341).
+
+3
+
+531.211
+
+Difesa economica
+
+3 Qualora in seguito a una modifica del contratto effettuata dall’Ufficio federale il
+
+contenuto delle riserve non sia più soggetto alla costituzione di scorte obbligatorie, la
+liquidazione della rettifica di valore non più giustificata può essere ripartita in modo
+lineare su tre periodi fiscali al massimo. Se liquida volontariamente la rettifica di valore, il depositario della scorta obbligatoria non ha il diritto di procedere a una ripartizione.
+4 Le
+
+disposizioni dei capoversi 1 e 2 si applicano per analogia all’allestimento
+dell’imposta cantonale diretta.
 Art. 8
 
 Rischi inassicurabili del depositario delle scorte obbligatorie
@@ -179,20 +230,8 @@ disdire il contratto per la fine dell’anno civile o per la data convenuta nel 
 
 a.
 
-12
-13
-
 ogni anno, per la fine dell’anno civile o per la data convenuta nel contratto,
 con preavviso di tre mesi;
-
-Introdotto dal n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001 (RU 2001 1448).
-Introdotto dal n.I dell’O del 25 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3279).
-
-3
-
-531.211
-
-Difesa economica
 
 b.
 
@@ -203,82 +242,108 @@ c.
 in ogni tempo, con effetto immediato, se il depositario delle scorte obbligatorie ha commesso una violazione contrattuale grave e di tal natura da lasciar
 presumere che più non dia garanzia quanto all’esecuzione del contratto.
 
-3 In caso di scioglimento di un contratto imperativo per la costituzione di scorte ob-
+3 In caso di scioglimento di un contratto imperativo per la costituzione di scorte
 
-bligatorie, il diritto di importare decade, eccetto che risulti dall’adempimento di altre
-condizioni e oneri (art. 8 LAP).
+obbligatorie, il diritto di importare decade, eccetto che risulti dall’adempimento di
+altre condizioni e oneri (art. 8 LAP).
 Art. 10
 
 Controllo delle scorte obbligatorie
 
 L’Ufficio federale emana istruzioni per gli organi incaricati dell’esecuzione del controllo delle scorte obbligatorie.
-Art. 1114
+Art. 10a15
+
+Obbligo di fornire informazioni
+
+L’Amministrazione federale delle dogane e l’Istituto svizzero per gli agenti terapeutici (Swissmedic) mettono, nella dovuta forma, i dati necessari per le autorizzazioni e
+le importazioni, in particolare le dichiarazioni doganali, a disposizione dell’Ufficio
+federale e delle organizzazioni da esso incaricate di rilasciare i permessi d’importazione o di censire i depositari delle scorte obbligatorie.
+
+15
+
+4
+
+Introdotto dal n. I dell’O del 22 nov. 2006, in vigore dal 1° feb. 2007 (RU 2006 5341).
+
+Costituzione di scorte
+
+Art. 1116
+
+531.211
 
 Fondi di garanzia e istituzioni analoghe
 
 1 Se un ramo economico costituisce un fondo di garanzia o istituzioni analoghe per
 
-assicurare la costituzione delle scorte obbligatorie e i compiti connessi sono affidati
-a una corporazione, gli statuti devono determinare giusta quali criteri generali si potranno prelevare contributi sulle importazioni o su merci che vengono messe in
+assicurare la costituzione delle scorte obbligatorie e i compiti connessi sono affidati a
+una corporazione, gli statuti devono determinare giusta quali criteri generali si potranno prelevare contributi sulle importazioni o su merci che vengono messe in
 commercio per la prima volta e versare indennità ai depositari delle scorte obbligatorie al fine di sopperire alle spese di deposito e al rischio di un ribasso dei prezzi,
 nonché di ammortare le merci oggetto delle scorte obbligatorie.
-2 Le disposizioni emanate da una corporazione per precisare i diritti e gli obblighi
+2 Le disposizioni emanate da una corporazione per precisare i diritti e gli obblighi dei
 
-dei membri e fondate sugli statuti approvati dal Dipartimento (art. 10 cpv. 2 LAP)
-devono essere sottoposte per approvazione all’Ufficio federale.
+membri e fondate sugli statuti approvati dal Dipartimento (art. 10 cpv. 2 LAP) devono essere sottoposte per approvazione all’Ufficio federale. L’approvazione dei
+contributi versati ai fondi di garanzia avviene sotto forma di decisione.17
 3 I fondi di garanzia e altre istituzioni analoghe devono essere esaminati almeno una
-
 volta all’anno da organi di controllo o di revisione indipendenti. Questi presentano
 annualmente all’Ufficio federale un rapporto sull’estensione e sul risultato dell’esame.
 4 L’Ufficio federale o il servizio designato dal Dipartimento vigila in particolare
+
 affinché i mezzi finanziari dei fondi di garanzia e di altre istituzioni analoghe siano
 usati conformemente al loro scopo e affinché i contributi riscossi siano proporzionati
-al fabbisogno finanziario.15
-
-Art. 11a16
+al fabbisogno finanziario.18
+Art. 11a19
 
 Fissazione del livello massimo dei contributi ai fondi di garanzia
 
-1 Il Dipartimento può fissare il livello massimo dei contributi ai fondi di garanzia ta-
+1 Il Dipartimento può fissare il livello massimo dei contributi ai fondi di garanzia
 
-rifficati nel contesto dell’accordo agrario dell’Uruguay-Round/OMC per lo zucchero, i grassi e gli oli commestibili, i foraggi e i semi da foraggio.
+tarifficati nel contesto dell’accordo agrario dell’Uruguay-Round/OMC per lo zucchero, i grassi e gli oli commestibili, i foraggi e i semi da foraggio.
+2 Se il livello massimo dei contributi ai fondi di garanzia tarifficati è ridotto in fun-
 
-14
-15
+zione degli obblighi dell’OMC, detti montanti sono ridotti nella stessa proporzione
+dell’aliquota doganale per le merci interessate.
+3 È possibile derogare a tale regola qualora gli obiettivi di approvvigionamento eco-
+
+nomico del Paese siano minacciati dall’abbassamento dei contributi ai fondi di garanzia o i mezzi disponibili dei fondi di garanzia in questione permettano di ridurre i
+contributi in misura maggiore.
+
 16
-
-4
+17
+18
+19
 
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
 (RU 2001 1448).
+Secondo per. introdotto dal n. I dell’O del 22 nov. 2006, in vigore dal 1° feb. 2007
+(RU 2006 5341).
 Introdotto dal n. I dell’O del 15 gen. 2003, in vigore dal 1° lug. 2001 (RU 2003 251).
 Introdotto dal n.I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995 (RU 1995 1796).
 
-Costituzione di scorte
+5
 
 531.211
 
-2 Se il livello massimo dei contributi ai fondi di garanzia tarifficati è ridotto in funzione degli obblighi dell’OMC, detti montanti sono ridotti nella stessa proporzione
-dell’aliquota doganale per le merci interessate.
-3 È possibile derogare a tale regola qualora gli obiettivi di approvvigionamento economico del Paese siano minacciati dall’abbassamento dei contributi ai fondi di garanzia o i mezzi disponibili dei fondi di garanzia in questione permettano di ridurre i
-contributi in misura maggiore.
+Difesa economica
 
-Sezione 3:17 Liberazione di scorte obbligatorie in caso di grave penuria
+Sezione 3:20 Liberazione di scorte obbligatorie in caso di grave penuria
 Art. 12
-1 Il Dipartimento può ordinare la liberazione di scorte obbligatorie se le perturbazio-
+1 Il Dipartimento può ordinare la liberazione di scorte obbligatorie se le perturbazioni
 
-ni dei mercati generano situazioni di grave penuria (Titolo terzo LAP). Esso può subordinare la liberazione a determinate condizioni.
+dei mercati generano situazioni di grave penuria (Titolo terzo LAP). Esso può subordinare la liberazione a determinate condizioni.
 2 L’Ufficio federale disciplina con i depositari delle scorte obbligatorie la liberazione
+
 nel singolo caso. A tal fine, nell’ambito della costituzione imperativa di scorte obbligatorie, esso fa capo alle organizzazioni interessate dell’economia.
 
 Sezione 4: Rilevamenti statistici
 Art. 13
-1 I rilevamenti statistici concernenti le scorte, le possibilità di deposito e d’immagazzinamento, il fabbisogno nazionale e le capacità di produzione per beni e servizi
+1 I rilevamenti statistici concernenti le scorte, le possibilità di deposito e d’imma-
+
+gazzinamento, il fabbisogno nazionale e le capacità di produzione per beni e servizi
 d’importanza vitale devono essere coordinati con le altre statistiche federali.
 2 L’Ufficio federale può utilizzare per fini statistici i dati ottenuti nell’esecuzione.
 
 Sezione 5: Disposizioni finali
-Art. 1418
+Art. 1421
 
 Esecuzione
 
@@ -287,42 +352,49 @@ Esecuzione
 timento non affidi l’esecuzione a un altro servizio. Esso può affidare l’esecuzione di
 controlli e rilevamenti, sotto la sua sorveglianza, ai settori dell’approvvigionamento
 economico del Paese, ai Cantoni o a corporazioni di diritto pubblico o privato nonché a organizzazioni dell’economia.
+2 Sentite le cerchie economiche interessate, il Dipartimento emana istruzioni d’ese-
 
-17
-18
-
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
-(RU 2001 1448).
-Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
-(RU 2001 1448).
-
-5
-
-531.211
-
-Difesa economica
-
-2 Sentite le cerchie economiche interessate, il Dipartimento emana istruzioni d’esecuzione relative alla costituzione delle scorte obbligatorie all’attenzione delle corporazioni che amministrano un fondo di garanzia o istituzioni analoghe.
-
+cuzione relative alla costituzione delle scorte obbligatorie all’attenzione delle corporazioni che amministrano un fondo di garanzia o istituzioni analoghe.
 Art. 15
 
 Abrogazione
 
-L’ordinanza del 15 luglio 195819 concernente la preparazione della difesa nazionale
+L’ordinanza del 15 luglio 195822 concernente la preparazione della difesa nazionale
 economica (misure preparatorie e misure da prendere in tempi malsicuri) è abrogata.
+
+20
+21
+22
+
+6
+
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
+(RU 2001 1448).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° lug. 2001
+(RU 2001 1448).
+[RU 1958 482, 1959 599, 1969 81 n. II lett. E n. 10]
+
+Costituzione di scorte
+
 Art. 16
+
+531.211
 
 Disposizione transitoria
 
-I rapporti giuridici esistenti non conformi alla presente ordinanza devono essere adeguati alle nuove disposizioni entro tre anni dall’entrata in vigore della presente ordinanza.
+I rapporti giuridici esistenti non conformi alla presente ordinanza devono essere
+adeguati alle nuove disposizioni entro tre anni dall’entrata in vigore della presente
+ordinanza.
 Art. 17
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° settembre 1983.
 
-19
+7
 
-6
+531.211
 
-[RU 1958 482, 1959 599, 1969 81 n. II lett. E n. 10]
+8
+
+Difesa economica
