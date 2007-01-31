@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.111.2"
 title: "Statut der Universität Bern"
 lang: "fr"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/114054/fr"
+version: "2007-02-01"
+source: "https://www.lexfind.ch/tolv/114066/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21025"
 format: "pdf"
 ---
@@ -617,29 +617,32 @@ d
 quiconque a été interdit d'accès à l'Université pour une durée indéterminée pour des motifs
 disciplinaires.
 
-Art. 50
+Art. 50 [Teneur du 22. 11. 2006]
 Délais
-1 L'inscription préalable et l'immatriculation ont lieu une fois par an pour deux semestres (immatriculation
+1 L’inscription préalable a lieu pour un semestre d’automne ou un semestre de printemps.
+2 L’immatriculation et la prolongation de l’immatriculation ont lieu pour le semestre d’automne et pour le
 
-annuelle).
-2 Les délais à respecter sont les suivants:
+semestre de printemps (immatriculation semestrielle).
+3 L’inscription préalable et l’immatriculation pour le premier semestre d’études bachelor n’ont lieu que pour
+
+le semestre d’automne.
+4 Les délais à respecter sont les suivants:
 
 a
 
-au plus tard le 1er juin pour l'inscription préalable, [ROB 00–62: 1. 9. 2000 — 31. 8. 2002: 15 février]
+au plus tard le 30 avril pour l’inscription préalable au semestre d’automne et au plus tard le 15
+décembre pour l’inscription préalable au semestre de printemps,
 
 b
 
-au plus tard le 30 septembre pour l'immatriculation, la prolongation de l'immatriculation,
-l'obtention d'un congé et l'exmatriculation.
+immatriculation, prolongation de l'immatriculation, obtention d'un congé et exmatriculation: au
+plus tard le 31 août pour le semestre d’automne et au plus tard le 31 janvier pour le semestre de
+printemps.
 
-3 Les demandes d'inscription préalable présentées après l'expiration du délai prévu mais avant celle du
+5 Dans des cas dûment motivés, une demande tardive d’inscription préalable peut être présentée au plus
 
-délai d'immatriculation ne peuvent être acceptées que si de justes motifs expliquent le retard. Dansce cas,
-elles peuvent être prises en compte dans leur ordre d'arrivée, avec l'accord des facultés et à condition que
-la capacité d'accueil dans la filière concernée ne soit pas encore épuisée.
-4 Toute demande qui, sans justes motifs, ne respecte pas les délais prescrits, n'est pas recevable.
-
+tard dix jours avant le début des cours. L’observation de délais d’inscription à d’éventuels examens
+complémentaires et tests linguistiques requis est réservée.
 Art. 51
 Correspondance
 1 L'Université et les étudiants et étudiantes correspondent par courrier postal ou par courrier électronique
@@ -674,11 +677,11 @@ de la doyenne de la faculté concernée et dans les cas graves, du recteur ou de
 
 l'Université et prendre les autres mesures propres à maintenir la bonne marche de l'Université. La
 poursuite judiciaire est réservée.
+
 3 Les règles disciplinaires s'appliquant au personnel universitaire sont régies par les prescriptions de la
 
 législation cantonale sur le personnel.
 IV. Participation et codécision
-
 1. Généralités
 Art. 53
 Droit de vote, remplacement et secret de fonction
@@ -740,7 +743,6 @@ régie par les dispositions des statuts de l'Association des étudiants et des �
 
 enseignant visé à l'article 21, 1er alinéa, lettres bà fLUni [RSB 436.11], des assistants et assistantes et des
 étudiants et étudiantes que pour des motifs pertinents.
-
 Art. 58
 Association du corps enseignant visé à l'article 21, 1er alinéa, lettres b à f
 LUni et des assistants et assistantes
@@ -795,6 +797,7 @@ universitaire ainsi que des étudiants et des étudiantes dans les instituts et 
 
 Art. 63
 Unités interfacultaires et unités universitaires centrales
+
 1 L'organe dont dépend chaque unité peut prévoir la participation et la codécision du personnel
 
 universitaire dans les unités interfacultaires et les unités universitaires centrales. Il édicte pour ce faire les
@@ -802,7 +805,6 @@ dispositions réglementaires nécessaires.
 2 Les unités pratiquant une activité scientifique visées à l'article 48, 3e alinéa LUni [RSB 436.11] peuvent
 
 aussi instituer elles-mêmes un tel droit de participation et de codécision (conférence d'institut).
-
 V. Organisation
 1. Organes centraux
 1.1 Le sénat
@@ -900,7 +902,6 @@ politique scientifique et de la politique universitaire.
 
 2 Il remplit les autres tâches qui lui sont assignées par la législation sur l'Université.
 3 Il peut attribuer des mandats à la direction de l'Université.
-
 4 Il peut instituer des comités.
 
 Art. 66
@@ -1082,6 +1083,7 @@ Le directeur ou la directrice académique et le directeur administratif ou la di
 respectivement à la tête de la direction académique et de la direction administrative et remplissent les
 tâches qui leur sont assignées par le règlement interne ou par le recteur ou la rectrice.
 1.3 Commissions
+
 1.3.1 Commissions permanentes
 Art. 72
 Types de commission
@@ -1109,7 +1111,7 @@ d
 
 Commission des services centraux:
 1. Commission des archives,
-2. Commission d'immatriculation,
+2. ... [Abrogé le 22. 11. 2006]
 3. Commission des relations internationales,
 4. Commission de l'égalité entre l'homme et la femme à l'Université de Berne,
 5. Commission des services informatiques,
@@ -1164,7 +1166,6 @@ pris en compte et soumis le cas échéant à la direction de l'Université à ti
 3 Les règlements des commissions fixent les modalités de détail.
 
 Art. 75
-
 2. De la Commission des finances et de la planification en particulier [Teneur du 29. 6. 2005]
 1 La direction de l'Université informe régulièrement la Commission des finances et de la planification
 
@@ -1227,6 +1228,7 @@ Tâches
 1 Les facultés remplissent les tâches qui leur sont assignées par la législation sur l'Université, le sénat et
 
 la direction de l'Université. Elles se voient attribuer les tâches qu'aucun autre organe universitaire n'est
+
 mieux à même d'accomplir (principe de subsidiarité).
 2 Elles sont notamment chargées, dans les limites de leur compétence,
 
@@ -1392,13 +1394,13 @@ Généralités
 1 Le sénat peut créer des unités universitaires centrales chargées d'accomplir des tâches scientifiques ou
 
 d'autres tâches dévolues à l'Université. Ces unités accomplissent leurs tâches conformément à la décision
+
 instituant leur création, en collaboration avec l'organe ou la commission dont elles dépendent.
 2 Les unités universitaires centrales qui pratiquent une activité scientifique dépendent chacune d'une
 
 commission permanente. Cette commission et son président ou sa présidente sont des organes de
 l'Université.
 3 Les unités universitaires centrales qui pratiquent une activité scientifique sont assimilées aux instituts.
-
 4 Les unités universitaires centrales qui ne pratiquent pas une activité scientifique sont subordonnées à la
 
 direction de l'Université. Elles peuvent dépendre d'une commission permanente qui les soutient dans
@@ -1534,6 +1536,7 @@ particulier, les taxes prélevées pour l'utilisation de l'infrastructure univer
 réduites ou supprimées.
 Art. 96
 2. Pour les bibliothèques en particulier
+
 1 La fréquentation des bibliothèques universitaires est en principe gratuite pour les membres de la
 
 communauté universitaire.
@@ -1542,7 +1545,6 @@ communauté universitaire.
 organes compétents en fixent le montant, qui requiert l'approbation de la Commission bibliothécaire
 centrale de l'Université (CBCU).
 VII. Voies de droit
-
 Art. 97
 Réglementation des rapports juridiques
 1 La réglementation des rapports juridiques se fonde sur les prescriptions de la législation cantonale.
@@ -1589,6 +1591,7 @@ Jusqu'à l'entrée en vigueur des dispositions légales concernant la Conférenc
 de formation du personnel enseignant prévues par l'article 50 LUni [RSB 436.11 du 5. 9. 1996] , la
 Conférence des institutions de formation des enseignants visée à l'article 4, 2e alinéa de la loi du 7 février
 1954 sur l'Université [RSB 436.11 du 7. 2. 1954] exerce les droits de participation et de codécision dévolus
+
 à la Conférence cantonale des institutions de formation du personnel enseignant.
 Art. 104
 Entrée en vigueur
@@ -1596,7 +1599,6 @@ Entrée en vigueur
 2 Les dispositions sur l'octroi de congés destinés à une activité de recherche ou de formation, la
 
 procédure d'immatriculation et la Commission de recours entrent en vigueur le 1er septembre 1998.
-
 Berne, 26 novembre 1997
 Au nom du sénat,
 le recteur: Schäublin
@@ -1621,3 +1623,5 @@ ROB 03–2; en vigueur dès le 1. 12. 2002
 ROB 05–68; en vigueur dès le 1. 9. 2005
 22.2.2006 St
 ROB 06–35; en vigueur dès le 1. 5. 2006
+22.11.2006 St
+ROB 07–14; en vigueur dès le 1. 2. 2007
