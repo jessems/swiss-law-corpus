@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "800.10"
-title: "Dekret über das Gesundheitsnetz Wallis"
+title: "Gesetz über die Krankenanstalten und -institutionen"
 lang: "fr"
-version: "2004-07-16"
-source: "https://www.lexfind.ch/tolv/93920/fr"
+version: "2007-02-01"
+source: "https://www.lexfind.ch/tolv/93921/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18660"
 format: "pdf"
 ---
@@ -12,506 +12,776 @@ format: "pdf"
 800.10
 -1-
 
-Décret
-sur le Réseau Santé Valais
-du 4 septembre 2003
-
+Loi
+sur les établissements et institutions sanitaires
+du 12 octobre 2006
+______________________________________________________________
 Le Grand Conseil du canton du Valais
-vu les articles 31 alinéa 1 chiffre 1 et 42 alinéa 3 de la Constitution cantonale;
-vu les dispositions de la loi fédérale sur l’assurance maladie du 18 mars 1994;
-vu les dispositions de la loi sur la santé du 9 février 1996;
-vu le décret sur le Réseau Santé Valais du 1er février 2002;
-sur la proposition du Conseil d’Etat,
-décrète:
+vu les articles 19, 31 et 42 de la Constitution cantonale;
+vu les dispositions de la loi fédérale sur l'assurance-maladie du 18 mars 1994
+(LAMal);
+sur la proposition du Conseil d'Etat,
+ordonne:
 
-Section 1: Autorités et institutions compétentes
-Article premier Autorités et institutions compétentes / Garanties
-1
-Les autorités et institutions compétentes en matière de politique hospitalière
-sont:
-- le Grand Conseil,
-- le Conseil d’Etat,
-- le Réseau Santé Valais (ci-après RSV) avec les établissements hospitaliers
-et les instituts médico-techniques qui relèvent de sa compétence.
-2
-Dans l’exercice de leurs compétences, conformément aux dispositions du
-présent décret, les autorités et institutions précitées veillent à:
-- garantir des soins de qualité, à des coûts maîtrisés, sur l’ensemble du territoire cantonal dans le cadre d’une conception globale du système de santé
-intégrant les établissements hospitaliers, en associant les établissements
-médico-sociaux, les centres médico-sociaux, les autres établissements et
-institutions sanitaires et les partenaires du secteur ambulatoire;
-- offrir des activités hospitalières sur tous les sites actuels;
-- assurer des prestations administratives rationnelles et économiques;
-- répartir les ressources équitablement, en considérant les impacts socioéconomiques de la politique hospitalière.
-3
-Les collaborations existantes et possibles sur le plan intercantonal sont prises
-en compte, notamment celles entre les autorités sanitaires vaudoises et valaisannes concernant l'Hôpital du Chablais.
+Titre premier: Principes généraux
+Art. 1
+Objet et définition
+Au sens de la présente loi, on entend par établissement ou institution sanitaire
+tout établissement ou institution sanitaire, public ou privé, ayant pour but la
+promotion, l'amélioration, la conservation ou le rétablissement de la santé.
+Leurs prestations relèvent notamment du domaine de la prévention, du diagnostic, de l'aide et des soins curatifs et palliatifs, du traitement, de la réadaptation, du transport, de l'hébergement et de l'encadrement des patients.
 Art. 2
-Compétences du Grand Conseil
-Le Grand Conseil exerce la haute surveillance sur le RSV. Il se prononce,
-après examen par une commission, sur le rapport annuel de gestion présenté
-en même temps que les comptes de l'Etat.
+Principe d’égalité
+Toute désignation de personne, de statut, de fonction ou de profession utilisée
+dans la présente loi s’applique indifféremment aux femmes et aux hommes.
+
+Titre deuxième: Planification sanitaire, politique hospitalière et
+subventionnement
+Chapitre I: Planification sanitaire
+Art. 3
+Planification sanitaire
+1
+Le Conseil d'Etat définit périodiquement, par la planification, sa politique
+sanitaire. Il en établit un rapport écrit annuel à l’attention du Grand Conseil.
+2
+La planification sanitaire est établie conformément à la législation fédérale
+en la matière. Elle porte notamment sur:
+a) l'évaluation des besoins de santé;
+b) la définition des objectifs de la politique de santé;
+c) la promotion de la santé et la prévention des maladies et des accidents;
+d) la délimitation des régions sanitaires;
 
 800.10
--2Art. 3
+-2e) la délimitation de trois zones hospitalières correspondant au Haut-Valais,
+au Valais central et au Chablais avec au moins un hôpital de soins aigus
+par zone. Les disciplines médicales de pointe sont attribuées à l’hôpital de
+Sion;
+f) la liste des établissements et institutions sanitaires, en prenant en considération de manière adéquate les institutions et établissements privés;
+g) le nombre total de lits de chaque hôpital et la proportion de lits réservés
+aux patients privés;
+h) la coordination de l’action des différents partenaires de la santé dans le
+cadre d’une conception globale du système de santé intégrant les hôpitaux,
+les établissements médico-sociaux, les centres médico-sociaux, les autres
+établissements et institutions sanitaires, les urgences pré-hospitalières et les
+partenaires du secteur ambulatoire;
+i) l’évaluation de la qualité et de l’efficience des prestations fournies en fonction des besoins de santé et des objectifs de la politique de santé.
+3
+Le département règle, en collaboration avec les partenaires concernés, l'établissement, l'analyse et la publication des statistiques que requiert l'application
+de la présente loi.
+4
+Le Conseil d'Etat prévoit annuellement par voie budgétaire les moyens nécessaires pour définir la planification sanitaire.
+Art. 4
+Mandats de prestations
+Le Conseil d’Etat fixe dans une ordonnance les modalités des mandats de
+prestations aux établissements et institutions sanitaires portant notamment sur:
+a) l’ouverture et la fermeture de services, y compris les urgences;
+b) l’introduction et la suppression de disciplines médicales, pour la prévention
+ainsi que pour les soins curatifs et palliatifs;
+c) la répartition des disciplines médicales hospitalières;
+d) l’attribution et le retrait de la gestion de certaines disciplines ou activités
+hospitalières à des entreprises privées;
+e) la reconnaissance de façon temporaire ou permanente du caractère cantonal
+à certaines disciplines ou activités médicales spécialisées exercées dans des
+hôpitaux ou institutions médico-techniques relevant du Réseau Santé Valais (RSV), tel que défini aux articles 13ss de la présente loi;
+f) la désignation des médecins-directeurs et/ou des directeurs engagés dans
+des activités à caractère cantonal ou des activités déléguées par l’Etat;
+g) l’attribution des missions confiées à un établissement ou à une institution
+dans le cadre d’activités déléguées par l’Etat.
+Art. 5
+Reconnaissance d'utilité publique / Retrait de reconnaissance
+1
+Le Conseil d'Etat peut reconnaître le caractère d'utilité publique des établissements et institutions sanitaires qui, notamment, respectent la planification
+sanitaire cantonale et ne poursuivent pas de but lucratif.
+2
+Si un établissement ou une institution sanitaires subventionnés ne sont plus
+reconnus d’utilité publique, le Conseil d'Etat peut demander la restitution de la
+subvention, y compris l'intérêt à partir de la naissance du droit à la restitution.
+3
+Le montant à restituer est fonction du rapport entre la durée pendant laquelle
+l'établissement ou l'institution sanitaire a poursuivi son activité conformément
+aux conditions de subventionnement et la durée prévue de cette activité.
+
+800.10
+-34
+
+Le Conseil d’Etat précise dans une ordonnance les conditions et modalités
+d’octroi et de retrait de la reconnaissance d’utilité publique.
+Art. 6
+Commission de planification
+1
+Le Conseil d'Etat nomme une commission de planification sanitaire. Cette
+commission est un organe consultatif du Conseil d'Etat en matière de planification sanitaire cantonale. Elle émet toute proposition utile dans ce domaine.
+2
+Le Conseil d'Etat précise les attributions de la commission de planification et
+en fixe les modalités de fonctionnement.
+3
+La commission de planification est présidée par le chef du service de la santé
+publique. Elle comprend onze à quinze membres soit: trois représentants des
+communes, issus des trois zones hospitalières, et au moins un représentant du
+RSV, des établissements médico-sociaux, des centres médico-sociaux, des
+assureurs, du corps médical, du personnel soignant des établissements sanitaires et des autres professionnels de la santé, proposés par leur association professionnelle ou faîtière.
+
+Chapitre II: Conditions et modalités de subventionnement
+Art. 7
+Conditions générales
+Le subventionnement des établissements et institutions sanitaires est soumis
+aux conditions générales suivantes:
+a) reconnaissance de leur caractère d'utilité publique par le Conseil d'Etat;
+b) respect des modalités de planification, de subventionnement et de financement fixées par le Conseil d'Etat ou par le département;
+c) respect des décisions et des directives du Conseil d'Etat et du département
+en matière tarifaire et de conventions;
+d) application d'un plan comptable financier et analytique uniforme approuvé
+par le département pour chaque type d'établissements et d'institutions;
+e) approbation par le département des budgets et des comptes sous l'angle du
+subventionnement;
+f) établissement des statistiques et autres instruments de mesure nécessaires à
+l'application de la présente loi, selon des modalités fixées par le département;
+g) participation à des projets d'études et de recherche en matière de santé publique et de prévention, selon des modalités fixées par le département;
+h) dans le cadre des moyens financiers à disposition, respect des conventions
+collectives de travail, subsidiairement des normes édictées par le département en matière de conditions sociales et salariales du personnel;
+i) participation à la formation du personnel des établissements et institutions
+sanitaires.
+Art. 8
+Objets du subventionnement
+1
+Le subventionnement des dépenses d'investissements porte sur la participation financière des collectivités publiques aux dépenses de construction,
+d'équipement et de transformation des établissements et institutions sanitaires
+reconnus d'utilité publique.
+
+800.10
+-42
+
+Le subventionnement des dépenses d'exploitation porte sur la participation
+financière des collectivités publiques aux dépenses d'exploitation des établissements et institutions sanitaires reconnus d'utilité publique.
+Art. 9
+Dépenses retenues et non retenues
+1
+Le subventionnement au sens de la présente loi ne porte que sur les dépenses
+retenues, à savoir:
+a) les dépenses en rapport avec la planification sanitaire arrêtée par le Conseil
+d'Etat;
+b) les dépenses prévues dans les budgets d'investissements et d'exploitation
+des établissements et institutions sanitaires subventionnés et approuvées
+annuellement par le département.
+2
+Des demandes de crédits budgétaires supplémentaires peuvent être déposées
+en cours d'exercice par les établissements ou institutions sanitaires subventionnés auprès du département. Ce dernier décide de l'acceptation ou du refus
+de ces demandes dans les limites prévues par la LGCAF.
+3
+Les dépenses non retenues sont prises en charge par l’établissement ou
+l’institution concernés.
+
+Chapitre III: Politique hospitalière
+Art. 10
+Autorités compétentes
+Les autorités compétentes en matière de politique hospitalière sont le Grand
+Conseil et le Conseil d’Etat.
+Art. 11
+Compétences du Grand Conseil
+Le Grand Conseil exerce la haute surveillance sur le RSV. Il se prononce,
+après examen par une commission, sur le rapport annuel de gestion.
+Art. 12
 Compétences du Conseil d’Etat
 1
 Le Conseil d’Etat établit la planification sanitaire qui comprend les mandats
-de prestations des établissements hospitaliers et des instituts médicotechniques.
+de prestations des hôpitaux et des instituts médico-techniques.
 2
-Il soumet au Grand Conseil le montant de la participation financière à accorder, par voie budgétaire, au RSV.
+Lors de l’élaboration de la planification, il veille à garantir prioritairement
+des soins de qualité dans le cadre d’une conception globale du système de
+santé intégrant les hôpitaux, les établissements médico-sociaux, les centres
+médico-sociaux, les autres établissements et institutions sanitaires et les partenaires du secteur ambulatoire.
 3
-Il conclut avec le RSV des contrats de prestations.
+Dans la mesure compatible avec la maîtrise des coûts, il veille à:
+a) offrir des activités sanitaires sur tous les sites actuels;
+b) répartir les ressources équitablement, en considérant les impacts socioéconomiques de la politique sanitaire.
 4
-Il désigne les membres du Conseil d’administration du RSV ainsi que son
-président. Il approuve préalablement la nomination du directeur général par le
-Conseil d’administration du RSV.
+Il soumet au Grand Conseil, dans le budget, le montant de la participation
+financière à accorder au RSV.
 5
-Il exerce la surveillance sur le RSV et en contrôle notamment les comptes et
-la gestion.
-Art. 4
-Institution du RSV: dénomination, statut, buts
+Il conclut avec le RSV des contrats de prestations. Il peut conclure des
+contrats de prestations avec les établissements ou institutions privés.
+
+800.10
+-56
+
+Il désigne les membres du Conseil d’administration du RSV ainsi que son
+président. Préalablement à la nomination du directeur général par le conseil
+d’administration, il approuve ou refuse la candidature retenue.
+7
+Il désigne l’organe de contrôle du RSV.
+8
+Il exerce la surveillance sur le RSV en contrôlant, notamment, la mise en
+œuvre de la planification hospitalière, sa gestion et ses comptes, par
+l’intermédiaire du département concerné. Il prend position par écrit sur le rapport annuel de gestion du RSV avant son examen par le Grand Conseil.
+9
+Il approuve les comptes annuels du RSV.
+
+Chapitre IV: Réseau Santé Valais
+Art. 13
+Statut et buts du Réseau Santé Valais
 1
-Sous la dénomination «Réseau Santé Valais», il est créé un établissement de
-droit public autonome, doté de la personnalité morale, ayant son siège à Sion.
+Le «Réseau Santé Valais» est un établissement de droit public autonome,
+doté de la personnalité morale, ayant son siège à Sion.
 2
-Le RSV a pour but d’assurer la mise en œuvre de la planification sanitaire et
-de coordonner les activités des établissements hospitaliers et des instituts médico-techniques qui relèvent de sa compétence.
-Art. 5
+Le RSV a pour but d’assurer la mise en œuvre de la planification hospitalière
+et de coordonner les activités des hôpitaux et des instituts médico-techniques
+qui le composent. Dans le cadre de la planification, le Conseil d’Etat peut
+confier d’autres mandats de prestations au RSV.
+Art. 14
+Etablissements et institutions sanitaires composant le RSV
+1
+A l’entrée en vigueur de la loi, le RSV est composé:
+a) des hôpitaux de Brigue, Viège, Sierre y compris la Clinique Ste-Claire,
+Sion, Martigny, du Chablais et la Clinique St-Amé à St-Maurice;
+b) de l’Institut central des hôpitaux valaisans (ICHV) dont les activités déléguées demeurent sous l’autorité du département;
+c) du Centre valaisan de pneumologie (CVP);
+d) des Institutions psychiatriques du Valais Romand (IPVR).
+Le Conseil d’Etat énumère les établissements et institutions sanitaires composant le RSV dans une ordonnance soumise à l’approbation du Grand Conseil
+lors de chaque modification.
+2
+Pour les établissements sanitaires cantonaux, les disciplines à caractère cantonal et les activités déléguées prévues aux articles 27, 28 et 29 de la présente
+loi, le Conseil d’Etat précise dans une ordonnance:
+a) leur mission générale;
+b) leurs tâches spécifiques;
+c) leur organisation et leur fonctionnement;
+d) leur financement;
+e) les modalités de leur collaboration avec le RSV.
+Art. 15
 Compétences du RSV
 1
-Aux fins d’atteindre ses buts, le RSV dirige et gère, en tenant compte des
-critères de qualité sanitaire, d’efficacité et d’économicité, les établissements
-hospitaliers et les instituts médico-techniques liés aux hôpitaux reconnus
-d’intérêt public et subventionnés, à savoir:
-- les hôpitaux de Brigue, Viège, Sierre y compris la Clinique Ste-Claire,
-Sion, Martigny, du Chablais et la Clinique St-Amé à St-Maurice,
-- l’Institut central des hôpitaux valaisans (ICHV),
-ainsi que les établissements sanitaires cantonaux, à savoir:
-- le Centre valaisan de pneumologie (CVP) et les Institutions psychiatriques
-du Valais romand (IPVR),
-(ci-après, les établissements hospitaliers relevant du RSV).
+Aux fins d’atteindre ses buts, le RSV dirige et gère les établissements et institutions sanitaires qui le composent.
 2
-Le RSV exerce ses compétences en application des conventions intercantonales ainsi que des dispositions des législations fédérale et cantonale notamment de la loi sur la santé, de la loi fixant le statut des fonctionnaires et employés de l’Etat du Valais et de la loi sur la gestion et le contrôle administratifs et financiers du canton.
-3
-S’agissant de l’Hôpital du Chablais, les compétences du RSV sont exercées,
-en application du présent décret, sous réserve des dispositions particulières
+Le RSV exerce ses compétences en application des dispositions des législations fédérale et cantonale, notamment de la législation sanitaire cantonale et
+de la LGCAF, ainsi que des conventions intercantonales.
+
+800.10
+-63
+
+S’agissant de l’hôpital du Chablais, les compétences du RSV sont exercées
+en application de la présente loi, sous réserve des dispositions particulières
 relevant des autorités sanitaires vaudoises et valaisannes.
 4
 Le RSV exerce en particulier les compétences suivantes:
-a) mener les négociations avec le Conseil d’Etat concernant la participation
-financière de l’Etat;
+a) négocier avec le Conseil d’Etat la participation financière de l’Etat;
 b) participer à l’élaboration de la planification sanitaire;
-c) mener les négociations tarifaires avec les assureurs et signer les conventions hospitalières y relatives;
-
-800.10
--3d) déterminer, les établissements hospitaliers relevant de sa compétence entendus, la politique salariale et budgétaire dans le cadre des moyens mis à
-disposition. Il négocie avec les partenaires sociaux, le cas échéant au
-moyen de conventions collectives de travail, les conditions salariales et sociales;
-e) répartir la participation financière du canton entre les établissements hospitaliers relevant de sa compétence, gérés comme des centres de performance, sur la base de la planification, des mandats de prestations ainsi que
-des dépenses retenues conformément à l’article 100bis de la loi sur la santé. Il veille à ce que les autres ressources permettent l’équilibre budgétaire;
-f) organiser l’élaboration et la présentation au département des budgets, des
-comptes et des résultats des établissements hospitaliers relevant de sa compétence et les arrêter définitivement;
-g) nommer, sur proposition de la direction locale concernée, les médecinschefs et d’autres titulaires de fonctions-cadre reconnues spécialisées nécessitant une coordination cantonale;
-h) proposer au Conseil d'Etat la nomination des médecins directeurs et médecins-chefs des établissements sanitaires cantonaux;
-i) édicter les directives nécessaires à la mise en œuvre et au suivi de la planification hospitalière, en particulier dans les domaines suivants:
-1. conditions-cadre d’engagement, de formation de base et continue, ainsi
+c) négocier les tarifs avec les assureurs et signer les conventions hospitalières
+y relatives, dans le cadre des moyens financiers mis à sa disposition par
+l’Etat;
+d) déterminer la politique salariale et budgétaire dans le cadre des moyens
+financiers mis à sa disposition par l’Etat. Il négocie et signe avec les partenaires sociaux, le cas échéant au moyen de conventions collectives de travail, les conditions salariales et sociales;
+e) répartir la participation financière du canton entre les établissements et
+institutions sanitaires qui le composent, gérés comme des centres de performance, sur la base de la planification, des mandats de prestations ainsi
+que des dépenses retenues conformément à l’article 9 de la présente loi. Il
+lui incombe d’assurer l’équilibre budgétaire;
+f) présenter au département les budgets, les comptes et les résultats des établissements et institutions sanitaires qui le composent et les arrêter définitivement;
+g) nommer ou licencier, sur proposition de la direction des centres concernés,
+les médecins-chefs et d’autres titulaires de fonctions cadres reconnues spécialisées nécessitant une coordination cantonale;
+h) optimiser les tâches communes à la gestion des établissements et institutions sanitaires qui le composent, en particulier la facturation, l’achat de
+biens et services (informatique, équipements, médicaments, assurances,
+etc.);
+i) informer périodiquement, dans un souci de transparence, son personnel,
+tous ses partenaires et la population sur le fonctionnement et la gestion du
+RSV;
+j) édicter les directives nécessaires à la mise en œuvre et au suivi de la planification hospitalière, en particulier dans les domaines suivants:
+1. conditions cadres d’engagement, de formation de base et continue ainsi
 que de rémunération du personnel;
-2. dotation en personnel et critères d’engagement des médecins-chefs et
-des titulaires d’autres fonctions spécialisées nécessitant une coordination cantonale;
+2. dotation en personnel et critères d’engagement et de licenciement des médecins-chefs et des titulaires d’autres fonctions spécialisées nécessitant une
+coordination cantonale;
 3. programmes de qualité;
 4. programmes de recherche, de promotion de la santé et de prévention;
 5. informatique;
 6. statistiques et autres instruments de mesure et d’analyse des activités;
 7. comptabilité financière et analytique;
 8. modalités de facturation;
-9. affectation des résultats annuels d’exploitation des hôpitaux.
-Ces directives sont soumises à l'approbation du département;
-j) optimiser les tâches communes à la gestion des établissements hospitaliers
-relevant de sa compétence, en particulier la facturation, l’achat de biens et
-services (informatique, équipements, médicaments, assurances, etc.).
-
-Section 2: Organes du Réseau Santé Valais
-Art. 6
-Organes du RSV
-Les organes du RSV sont:
-a) le Conseil d’administration qui est la plus haute instance du RSV,
-b) la direction du RSV,
-c) les directions locales.
-Art. 7
-Principe d’égalité
-Toute désignation de personne, de statut, de fonction ou de profession utilisée
-dans le présent décret s’applique indifféremment aux femmes et aux hommes.
+9. affectation des résultats annuels d’exploitation des établissements et institutions sanitaires qui le composent.
+Ces directives, dont la liste est précisée dans une ordonnance par le Conseil
+d’Etat, sont soumises à l’approbation du département.
 
 800.10
--4Art. 8
-Conseil d'administration: a) composition
+-7Art. 16
+Organes du RSV
+Les organes du RSV sont:
+a) le conseil d’administration;
+b) la direction générale;
+c) les directions des centres hospitaliers.
+Art. 17
+Conseil d'administration a) Composition
 1
-Le Conseil d’administration est composé de sept membres désignés, pour la
-durée de validité du décret, par le Conseil d’Etat qui veille à une répartition
-équilibrée entre les régions.
+Le conseil d’administration est composé de sept membres désignés, pour la
+durée d’une période administrative et durant trois périodes administratives au
+maximum, par le Conseil d’Etat qui veille à une répartition équilibrée entre les
+régions.
 2
-Ne peuvent être désignés ou être membres du Conseil d’administration:
-a) les administrateurs, les directeurs, les médecins et le personnel des établissements hospitaliers relevant du RSV;
+Ne peuvent être membres du conseil d’administration:
+a) les administrateurs, les directeurs, les médecins et le personnel des établissements et institutions sanitaires qui composent le RSV;
 b) le personnel du RSV;
 c) les fonctionnaires d’Etat;
 d) les personnes se trouvant en situation de conflit d’intérêts;
 e) les personnes âgées de 70 ans et plus au moment de la nomination.
 3
-Le Conseil d’administration peut inviter à ses séances, avec voix consultative, notamment des représentants des communes, des Conférences des directions locales, des médecins-chefs, des directions des soins infirmiers et du
-personnel des hôpitaux.
-4
-Un membre du Conseil d’administration ne peut être présent lors de discussions et de votes dans les cas prévus par l’article 10 LPJA sur la récusation.
-Art. 9
-Conseil d’administration: b) Compétences
-Le Conseil d’administration assume la responsabilité des compétences dévolues au RSV par l’article 5 du présent décret. A cette fin, il:
-a) adopte les règlements internes nécessaires, définit la composition,
-l’organisation et le mode de fonctionnement de la direction du RSV et des
-directions locales. Il fixe les délégations de compétences aux divers niveaux de la structure hiérarchique du RSV;
-b) nomme, avec l’approbation préalable du Conseil d’Etat, le directeur général dont il arrête le cahier des charges;
-c) nomme les autres membres de la direction du RSV, notamment pour les
-secteurs médical, du personnel soignant et de l’administration dont il arrête
-le cahier des charges;
-d) nomme les directions locales dont il arrête le cahier des charges;
-e) élabore le rapport annuel à l’attention du Grand Conseil;
-f) assure l’information, la coordination et le suivi des relations avec les hôpitaux, notamment à travers les Conférences des directions locales, des médecins-chefs, des directions des soins infirmiers et du personnel;
-g) peut faire appel à des experts extérieurs.
-Art. 10
-Direction du RSV
+Un membre du conseil d’administration ne peut être présent lors de discussions et de votes dans les cas prévus par l’article 10 de la loi sur la procédure
+et la juridiction administratives (LPJA) sur la récusation.
+Art. 18
+b) Compétences
+Le conseil d’administration exerce les compétences inaliénables suivantes:
+a) il adopte les règlements internes nécessaires, définit la composition,
+l’organisation et le mode de fonctionnement de la direction générale et des
+directions des centres hospitaliers. Il fixe les délégations de compétences
+aux divers niveaux de la structure hiérarchique du RSV;
+b) il nomme, avec l’approbation préalable du Conseil d’Etat, le directeur général dont il arrête le cahier des charges;
+c) il nomme les autres membres de la direction générale et des directions des
+centres hospitaliers, en veillant à une répartition équilibrée des responsabilités et des postes entre les régions, notamment pour l’administration, le
+personnel soignant et le secteur médical dont il arrête le cahier des charges;
+d) il arrête le budget et les comptes annuels;
+e) il élabore le rapport annuel à l’attention du Conseil d’Etat et du Grand
+Conseil;
+f) il assure l’information, notamment à travers la direction générale et les
+directions des centres hospitaliers;
+g) il peut faire appel à des experts extérieurs.
+Art. 19
+Direction générale du RSV et directions des centres hospitaliers
 1
-Les membres de la direction du RSV sont désignés par le Conseil
-d’administration qui veille à une répartition équilibrée des responsabilités et
-des postes entre les régions.
+La direction générale du RSV assume la gestion opérationnelle du RSV
+conformément au cahier des charges établi par le conseil d’administration.
 2
-La direction du RSV assume la gestion opérationnelle du RSV conformément au cahier des charges établi par le Conseil d’administration.
-Art. 11
-Directions locales
-1
-Pour les activités hospitalières, les directions locales dépendent de la direction du RSV. Elles exécutent les tâches qui leur sont confiées par le
+Les directions des centres hospitaliers dépendent de la direction générale du
+RSV. Elles exécutent les tâches qui leur sont confiées par la direction générale
+du RSV.
 
 800.10
--5Conseil d’administration et par la direction du RSV, en particulier les tâches
-suivantes:
-a) assurer la gestion courante de l’établissement;
-b) engager et gérer le personnel, sous réserve de l’article 5 alinéa 4 lettres d et
-g;
-c) proposer des candidats pour les postes de médecins-chefs et les autres titulaires de fonctions-cadre reconnues spécialisées nécessitant une coordination cantonale;
-d) gérer les investissements dans le cadre défini par le RSV;
-e) participer aux réseaux régionaux de santé.
-2
-Les médecins directeurs des établissements sanitaires cantonaux remplissent,
-pour leur établissement, les mêmes tâches que les directions locales.
-3
-Une convention entre les associations de communes dont relèvent, à ce jour,
-les hôpitaux reconnus d’intérêt public et subventionnés et le RSV fixe les
-conditions auxquelles la direction locale peut remplir ou non, pour le compte
-des dites associations, des tâches de gestion des biens de ces associations qui
-ne sont pas directement liées aux activités hospitalières relevant du RSV ou
-transférées au RSV.
-Art. 12
-Responsabilité
-1
-La responsabilité des membres du Conseil d’administration, de la direction
-du RSV et du personnel du RSV, de la direction et du personnel des établissements sanitaires cantonaux ainsi que de la direction et du personnel médical
-et non médical de l’ensemble des établissements relevant du RSV est régie,
-par analogie, par la loi du 10 mai 1978 sur la responsabilité des collectivités
-publiques et de leurs agents (LRCPA).
-2
-Le RSV assume la responsabilité primaire envers le lésé. L’Etat du Valais est
-responsable à titre subsidiaire envers le lésé pour le dommage que le RSV
-n’est pas en mesure de réparer.
-3
-Le RSV, respectivement l’Etat disposent d’une action récursoire envers
-l’auteur du dommage conformément aux articles 14ss. LRCPA.
-4
-Les membres des organes et du personnel cités à l’alinéa premier, auteurs
-d’un dommage direct envers le RSV ou l’Etat, répondent à titre primaire envers ceux-ci conformément à l’article 13 LRCPA. Si le dommage est causé à
-l’Etat, le RSV répond à titre subsidiaire.
-Art. 13
+-8Art. 20
 Rapports de travail
 1
-Les rapports de travail concernant les membres du Conseil d'administration
-et de la direction du RSV ainsi que l'ensemble du personnel médical et non
-médical des établissements hospitaliers relevant du RSV sont régis par le droit
-privé. Demeure réservée l'application des dispositions sur le statut des fonctionnaires au personnel des établissements sanitaires cantonaux.
+Les rapports de travail concernant la direction générale du RSV ainsi que
+l'ensemble du personnel médical et non médical des établissements et institutions sanitaires qui composent le RSV sont régis exclusivement par le droit
+privé. Demeurent réservés les articles 21, 52, 53 et 54 de la présente loi.
 2
-La loi fixera, avant l'échéance du présent décret, les modalités, la procédure
-et la date de l'harmonisation des conditions sociales et salariales de l'ensemble
-du personnel des établissements relevant du RSV.
+La direction générale et l’ensemble du personnel du RSV sont au bénéfice
+d’un statut de droit privé.
+Art. 21
+Responsabilité
+1
+La responsabilité des membres du conseil d’administration, de la direction
+générale et du personnel du RSV est régie, par analogie, par la loi sur la responsabilité des collectivités publiques et de leurs agents.
+2
+Le RSV assume la responsabilité primaire envers le lésé. L’Etat est responsable à titre subsidiaire envers le lésé pour le dommage que le RSV n’est pas
+en mesure de réparer.
+3
+Le RSV, respectivement l’Etat disposent d’une action récursoire envers
+l’auteur du dommage conformément aux articles 14ss de la loi sur la responsabilité des collectivités publiques et de leurs agents.
+4
+Les membres des organes et du personnel cités à l’alinéa 1, auteurs d’un
+dommage direct envers le RSV ou l’Etat, répondent à titre primaire envers
+ceux-ci conformément à l’article 13 de la loi sur la responsabilité des collectivités publiques et de leurs agents. Si le dommage est causé à l’Etat, le RSV
+répond à titre subsidiaire.
+
+Chapitre V: Subventionnement du Réseau Santé Valais
+Art. 22
+Conditions spécifiques d’octroi de subventions
+En complément à l’article 7, le subventionnement du RSV est soumis aux
+conditions spécifiques supplémentaires suivantes:
+a) présentation au département des budgets et des comptes;
+b) approbation par le département de l’affectation des bénéfices
+d’exploitation;
+c) approbation par le département des mesures pour la couverture des pertes
+d’exploitation;
+d) approbation, par le département, de la création ou du renouvellement d’un
+poste de médecin-chef sous l’angle de la planification sanitaire et respect
+des modalités de subventionnement des honoraires des médecins hospitaliers, établies par le Conseil d’Etat;
+e) organisation d'une permanence médicale et organisation de services
+d’urgences conformément à la planification sanitaire décidée par le Conseil
+d’Etat;
+f) organisation, conformément à la planification, d’un service d’urgences préhospitalières couvrant tout le canton en collaboration avec les partenaires
+concernés.
+Art. 23
+Participation aux dépenses d’exploitation du RSV
+1
+La participation du canton aux dépenses d'exploitation des hôpitaux, sous
+forme de forfaits par jour, par service, par pathologie ou sous toute autre
 
 800.10
--6Art. 14
-Mise à disposition des infrastructures
-1
-Les propriétaires des établissements hospitaliers et des instituts médicotechniques liés aux hôpitaux reconnus d’intérêt public et subventionnés relevant du RSV mettent à disposition de celui-ci, gratuitement, tous les immeubles, installations, équipements et autres biens nécessaires à l’exercice des
-activités relevant de la planification sanitaire. Les dépenses d’entretien et de
-transformation sont à la charge du RSV et sont subventionnées dans le cadre
-des dépenses retenues.
+-9forme, est établie en prenant en compte la participation des assureurs-maladie
+prévue dans la LAMal.
 2
-Le RSV a, dès l’entrée en vigueur du présent décret, la compétence exclusive
-de gérer ces biens. Il peut à cet effet accomplir tout acte de gestion et de disposition utile à l’exercice de ses attributions en matière sanitaire. Sont exclus
-la vente ou des actes analogues de disposition juridique sur le patrimoine immobilier. Dès l'entrée en vigueur du présent décret, il est fait mention au Registre foncier de l'interdiction de procéder à la vente ou à tout autre acte analogue de disposition juridique sur le patrimoine immobilier nécessaire à
-l'exercice des activités relevant de la planification sanitaire.
+La participation définitive du canton est déterminée en tenant compte des
+éventuels écarts d’activité. Si l’activité effective est supérieure à l’activité
+budgétée, le canton finance la part variable de la différence. Au cas où
+l’activité effective est inférieure à l’activité budgétée, le canton finance la part
+fixe de la différence. Le Conseil d’Etat fixe, dans une ordonnance, soumise au
+Grand Conseil, les modalités portant notamment sur:
+a) la détermination de la part variable et de la part fixe;
+b) la délimitation des écarts d’activités;
+c) la détermination de l’activité budgétée ainsi que les mesures correctrices.
 3
-Le Conseil d’Etat, sur proposition du RSV, précise, par voie d’ordonnance,
-les modalités de la mise à disposition des infrastructures s’agissant notamment
-des activités hospitalières relevant ou non de la planification sanitaire (exploitations annexes).
+La participation des assureurs maladie est réglée par la LAMal.
+Art. 24
+Dépenses d’investissements du RSV
+Les dépenses d’investissements des hôpitaux relevant du RSV sont prises en
+charge intégralement par le canton dans la mesure où ces dépenses concernent
+les activités relatives aux mandats de prestations et constituent des dépenses
+retenues au sens de l’article 9 de la présente loi.
+Art. 25
+
+Dépenses d’exploitation des instituts médico-techniques liés aux
+hôpitaux
+1
+Les dépenses d'exploitation retenues des instituts médico-techniques liés aux
+hôpitaux sont prises en charge par le canton.
+2
+Le cas échéant, le taux de subventionnement du canton est arrêté par le
+Conseil d'Etat.
+Art. 26
+
+Dépenses d’investissements des instituts médico-techniques liés
+aux hôpitaux
+Les dépenses d'investissements des instituts médico-techniques liés aux hôpitaux sont prises en charge intégralement par le canton.
+Art. 27
+
+Etablissements sanitaires cantonaux – création et dépenses
+d’exploitation
+1
+Le Grand Conseil est compétent pour toute décision relative à la création
+d’un établissement sanitaire cantonal ou à la modification du statut des établissements existants.
+2
+La participation du canton aux dépenses d’exploitation des établissements
+sanitaires cantonaux porte sur les coûts imputables, au sens de la législation
+sur l’assurance-maladie, non pris en charge par les assureurs maladie ni par
+les autres assureurs sociaux ou privés.
+Art. 28
+Disciplines à caractère cantonal – dépenses d’exploitation
+1
+Le Conseil d'Etat, dans le cadre de la planification sanitaire, peut reconnaître,
+de façon temporaire ou permanente, un caractère cantonal à certaines activités
+médicales ou de santé publique et/ou à certaines disciplines spécialisées.
+2
+Les résultats d'exploitation retenus des disciplines à caractère cantonal sont
+pris en charge par le canton.
+
+800.10
+- 10 Art. 29
+Activités déléguées – dépenses d’exploitation
+1
+Le Conseil d'Etat, dans le cadre de la planification sanitaire, peut déléguer,
+de façon temporaire ou permanente, l’exécution de certaines activités médicales ou de santé publique officielles à des hôpitaux ou des instituts médicotechniques liés aux hôpitaux.
+2
+Les résultats d’exploitation retenus des activités déléguées sont pris en
+charge par le canton.
+Art. 30
+Prestations d’utilité publique – dépenses d’exploitation
+1
+Pour des raisons de santé publique (sécurité des patients, accès à des soins de
+proximité, accès à des prestations non remboursées par les assurances sociales, etc.), le Conseil d’Etat peut reconnaître une mission d’utilité publique à
+certaines prestations relevant de la planification sanitaire et hospitalière dont
+le financement ne peut être assuré malgré une gestion rationnelle et efficace,
+en particulier l’organisation d’un service médical de garde et d’un service
+d’urgences 24h/24h, en collaboration avec les médecins installés et la Société
+Médicale du Valais.
+2
+Le Conseil d’Etat subventionne de manière temporaire ou permanente, dans
+le cadre de ses compétences financières et du budget, les prestations d’utilité
+publique au sens de la présente disposition.
+3
+Le Conseil d’Etat précise dans une ordonnance le taux et les modalités de ces
+subventions.
+Art. 31
+
+Etablissements sanitaires cantonaux, disciplines à caractère
+cantonal et activités déléguées - dépenses d’investissements
+1
+Les dépenses d’investissements des établissements sanitaires cantonaux sont
+prises en charge par le canton.
+2
+Les dépenses d'investissements relatives aux disciplines à caractère cantonal
+sont prises en charge par le canton.
+3
+Les dépenses d'investissements relatives aux activités déléguées sont prises
+en charge par le canton.
 4
-S’agissant de l’Hôpital du Chablais, demeurent réservées les conventions
-existantes ou à venir entre les autorités sanitaires vaudoises et valaisannes.
-Art. 14bis1
+Le canton participe à la prise en charge de certaines dépenses
+d’investissements non couvertes pour certains secteurs qui ont fait l’objet d’un
+mandat de prestations et qui ont une mission d’utilité publique, notamment le
+secteur des urgences. Le Conseil d’Etat précise dans une ordonnance les modalités pratiques.
+Art. 32
+Frais de formation et de recherche
+Les frais de formation et de recherche au sens de l’article 49 alinéa 1 LAMal
+sont pris en charge par le canton.
+Art. 33
+Patients bénéficiant d’assurances sociales autres que la LAMal
+Pour les patients domiciliés dans le canton, bénéficiant d’assurances sociales
+autres que la LAMal, le canton finance le solde du forfait applicable.
+
+800.10
+- 11 Art. 34
 Fonds de roulement
 1
-L’Etat du Valais accorde des cautionnements et/ou des prêts jusqu’à un montant maximal de 120 millions de francs pour garantir le fonds de roulement
-indispensable à l’exploitation du Réseau Santé Valais.
+L’Etat du Valais accorde les cautionnements et/ou les prêts jusqu’à un montant maximal de 30 pour cent du budget de fonctionnement annuel pour garantir le fonds de roulement indispensable à l’exploitation du RSV.
 2
 En cas de perte, le montant cumulé et reporté au bilan ne peut excéder trois
 pour cent du budget annuel d’exploitation. Au-delà de ce montant, le RSV
-doit financer les découverts.
+doit financer les découverts dès l’exercice suivant.
 3
-Le Conseil d’Etat est compétent pour fixer la forme, le montant et les conditions de l’aide.
-Art. 15
-Transfert des infrastructures
+Le Conseil d’Etat est compétent pour fixer la forme, le montant et les conditions du fonds de roulement dans la limite maximale octroyée.
+
+Chapitre VI: Autres établissements hospitaliers ou institutions
+sanitaires
+Art. 35
+
+Etablissements ou institutions sanitaires intercantonaux
+a) Dépenses d’exploitation
+Les dépenses d'exploitation des établissements ou institutions sanitaires dépendant de plusieurs cantons sont prises en charge par le canton au prorata de
+son engagement dans l’établissement ou l’institution, sous réserve d'un autre
+accord intercantonal.
+Art. 36
+b) Dépenses d’investissements
+Les dépenses d'investissements des établissements ou institutions sanitaires
+dépendant de plusieurs cantons sont prises en charge par le canton au prorata
+de son engagement dans l’établissement ou l’institution, sous réserve d'un
+autre accord intercantonal.
+Art. 37
+
+Etablissements ou institutions sanitaires situés hors canton
+a) Dépenses d’exploitation
 1
-La loi fixera, avant l’échéance du présent décret, les modalités, la procédure
-et la date du transfert au RSV des infrastructures mises à disposition.
+Des subventions aux dépenses d'exploitation des établissements ou institutions sanitaires situés hors canton reconnus d'utilité publique peuvent être
+accordées par le canton.
 2
-Les actifs et les passifs liés aux investissements concernant les infrastructures seront considérés en l’état où ils se trouvent au moment de l’entrée en vigueur du présent décret. A cette date, chaque poste du bilan portant sur les
-infrastructures sera justifié, pour chaque établissement, par un inventaire exhaustif et valorisé, vérifiable par le département.
-3
-Les éventuelles prétentions de tiers autres que les collectivités publiques, en
-particulier de congrégations religieuses, devront être justifiées, avant
-l’échéance du présent décret, pour pouvoir être prises en compte.
-4
-S’agissant de l’Hôpital du Chablais, demeurent réservées les conventions
-existantes ou à venir entre les autorités sanitaires vaudoises et valaisannes.
+Le taux de subventionnement et les relations avec ces établissements ou institutions sont fixés par conventions passées par le Conseil d'Etat et soumises à
+l'approbation du Grand Conseil lorsque les limites de compétences financières
+l'exigent.
+Art. 38
+b) Dépenses d’investissements
+1
+Des subventions aux dépenses d'investissements des établissements ou institutions sanitaires situés hors canton reconnus d'utilité publique peuvent être
+accordées par le canton.
+2
+Le taux de subventionnement et les relations avec ces établissements ou institutions sont fixés par conventions passées par le Conseil d'Etat et soumises à
+l'approbation du Grand Conseil lorsque les limites de compétences financières
+l'exigent.
 
 800.10
--7Art. 16
-Modifications de la loi sur la santé
-La loi sur la santé du 9 février 1996 est modifiée comme suit:
-Art. 4 al. 1 Conseil d’Etat
+- 12 Art. 39
+Autres établissements ou institutions
 1
-Le Conseil d’Etat définit, par la planification sanitaire, la politique cantonale
-en matière de santé et exerce la surveillance sur l’organisation sanitaire cantonale.
-Art. 95 al. 2
-Planification sanitaire
+Le Conseil d’Etat peut accorder, dans le cadre de ses compétences financières et du budget, des subventions aux dépenses d’exploitation ou
+d’investissements d’autres établissements ou institutions sanitaires reconnus
+d’utilité publique.
 2
-La planification sanitaire est établie en conformité à la législation fédérale en
-la matière. Elle porte notamment sur:
-a) l’évaluation des besoins de santé;
-b) la définition des objectifs de la politique de santé;
-c) la promotion de la santé et la prévention des maladies et des accidents;
-d) la délimitation des régions sanitaires;
-e) la liste des établissements et institutions sanitaires, en prenant en considération de manière adéquate les institutions et établissements privés;
-f) les mandats de prestations aux établissements et institutions sanitaires portant notamment sur:
-- l’ouverture de nouveaux services et l’introduction de nouvelles disciplines médicales ou la fermeture de services et la suppression de disciplines,
-- la répartition des disciplines médicales hospitalières,
-- la possibilité de confier ou de retirer la gestion de certaines disciplines
-ou activités hospitalières à des entreprises privées,
-- la possibilité de reconnaître, de façon temporaire ou permanente, un
-caractère cantonal à certaines disciplines ou activités médicales spécialisées exercées dans des établissements ou instituts médico-techniques
-relevant du RSV;
-g) le nombre total de lits de chaque établissement et, cas échéant, la proportion de lits réservés aux patients privés;
-h) la coordination de l’action des différents partenaires de la santé dans le
-cadre d’une conception globale du système de santé intégrant les établissements hospitaliers, les établissements médico-sociaux, les centres médico-sociaux, les autres établissements et établissements sanitaires et les partenaires du secteur ambulatoire;
-i) l’évaluation de la qualité et de l’efficacité des prestations fournies en fonction des besoins de santé et des objectifs de la politique de la santé.
-Art. 96 al. 1
-Reconnaissance d’intérêt public
-1
-Le Conseil d’Etat reconnaît le caractère d’intérêt public des établissements et
-institutions sanitaires qui, dépendant ou non de personnes morales de droit
-public, mettent en œuvre la planification sanitaire arrêtée par le Conseil
-d’Etat.
-
-800.10
--8Art. 98
-Conditions spécifiques de subventionnement du RSV
-1
-Le Grand Conseil peut, par décret, créer un établissement de droit public
-autonome, le Réseau Santé Valais (RSV), selon sa dénomination actuelle,
-chargé de la mise en œuvre de la planification sanitaire.
-2
-Le subventionnement du RSV est soumis aux conditions spécifiques supplémentaires suivantes:
-a) introduction et application d’un plan comptable financier et analytique
-uniforme;
-b) élaboration et présentation au département, par le RSV, des budgets, des
-comptes et de l’affectation des résultats d’exploitation des établissements
-hospitaliers relevant de sa compétence. L’affectation des bénéfices
-d’exploitation et la couverture des pertes d’exploitation incombent au
-RSV. Pour les activités médicales déléguées par l’Etat, les résultats
-d’exploitation relèvent du département;
-c) approbation, par le département, des budgets, des comptes et de
-l’affectation des résultats du RSV, sous l’angle du subventionnement cantonal;
-d) respect des modalités de planification, de subventionnement et de financement fixées en conformité au droit applicable;
-e) approbation, par le département, de la création ou du renouvellement d’un
-poste de médecin-chef sous l’angle de la planification sanitaire;
-f) organisation d’une permanence médicale;
-g) organisation, conformément à la planification, d’un service d’urgences
-dans les établissements de soins aigus;
-h) organisation, conformément à la planification, d’un service d’urgences préhospitalières couvrant tout le canton en collaboration avec les partenaires
-concernés.
-Art. 100bis Dépenses retenues
-1
-Pour les établissements hospitaliers relevant du RSV, les dépenses retenues
-sont celles en rapport avec la planification sanitaire et les mandats de prestations ainsi que les dépenses approuvées par le département conformément à
-l’article 98 alinéa 2 lettres b et c de la loi.
-2
-Les dépenses d’équipement et de fonctionnement du RSV, approuvées annuellement par le département, sont des dépenses retenues.
+Au sens de la présente disposition, on entend par autres établissements ou
+institutions notamment les réseaux régionaux de santé ainsi que des établissements ou institutions spécifiques dont la création ou l’exploitation est dictée
+par des dispositions légales fédérales, en particulier les dispositions du code
+civil sur la privation de liberté à des fins d’assistance et le droit pénal des mineurs.
 3
-Le RSV rassemble les crédits budgétaires supplémentaires justifiés par la
-nécessité, l’urgence et l’imprévisibilité déposées par les établissements hosp italiers relevant de sa compétence et se prononce sur leur justification. Le département décide, dans le cadre de ses compétences, de l’acceptation ou du
-refus de ces demandes. Le cas échéant, il les transmet au Conseil d’Etat ou au
-Grand Conseil selon les procédures en vigueur.
-Art. 101 Dépenses non retenues (nouveau)
-1
-Pour les établissements hospitaliers relevant du RSV les dépenses non retenues sont celles pour lesquelles une participation financière du canton est exclue parce qu’elles ne répondent pas aux exigences de l’art. 100bis de la loi.
-2
-Ces dépenses non retenues sont prises en charge par le RSV.
+Le Conseil d’Etat précise dans une ordonnance les modalités d’application
+en tenant compte de la planification sanitaire.
 
-800.10
--9Art. 103 al. 1
-Commission de planification: composition
+Chapitre VII: Mise en œuvre de la LAMal
+Art. 40
+Commission des conventions a) Attributions
 1
-La commission de planification est présidée par le chef du service de la santé
-publique. Elle comprend onze à treize membres soit: trois représentants des
-communes et au moins un représentant du RSV, des établissements médicosociaux, des centres médico-sociaux, des assureurs, du corps médical, du personnel soignant des établissements sanitaires et des autres professionnels de la
-santé.
-Art. 105 al. 2
-Commission des conventions: composition
+Le Conseil d'Etat nomme une commission des conventions.
+2
+Cette commission est un organe consultatif du Conseil d'Etat, chargée de lui
+adresser toutes les propositions utiles notamment sur:
+a) les conventions tarifaires passées entre partenaires dans le cadre de la législation fédérale sur l'assurance-maladie;
+b) les modalités d'octroi des subventions aux dépenses d'exploitation des établissements et institutions sanitaires portant notamment sur les tarifs.
+Art. 41
+b) Composition
+1
+La commission des conventions regroupe les partenaires aux conventions
+découlant de l'application de la législation fédérale sur l'assurance-maladie.
 2
 La commission est composée de onze membres nommés par le Conseil
 d'Etat. Elle comprend:
-- le chef du service de la santé publique, comme président;
-- deux représentants du RSV;
-- deux représentants des assureurs autorisés à pratiquer en Valais l'assurance
-maladie sociale;
-- deux représentants du corps médical désignés par la Société médicale du
+a) le chef du service de la santé publique, comme président;
+b) deux représentants du RSV;
+c) deux représentants des assureurs autorisés à pratiquer en Valais l'assurance-maladie sociale;
+d) deux représentants du corps médical désignés par la Société médicale du
 Valais;
-- deux représentants des communes désignés par la Fédération des communes valaisannes;
-- un représentant des établissements médico-sociaux désigné par l'Association valaisanne des établissements médico-sociaux;
-- un représentant des centres médico-sociaux désigné par le Groupement
+e) deux représentants des communes désignés par la Fédération des communes valaisannes;
+f) un représentant des établissements médico-sociaux désigné par l'Association valaisanne des établissements médico-sociaux;
+g) un représentant des centres médico-sociaux désigné par le Groupement
 valaisan des centres médico-sociaux.
-Art. 107 Dépenses d’investissements
-Les dépenses d’investissements des établissements hospitaliers relevant du
-RSV sont prises en charge intégralement par le canton dans la mesure où ces
-dépenses concernent les activités relatives aux mandats de prestations et constituent des dépenses retenues au sens de l’article 100bis de la loi.
-Art. 118
-
-Dépenses d’exploitation des établissements hospitaliers relevant
-du RSV
-1
-La participation du canton aux dépenses d’exploitation des établissements
-hospitaliers relevant du RSV est établie en prenant en compte la participation
-des assureurs-maladie prévue dans la LAMal sous forme de forfaits fixés par
-convention.
-2
-La participation des assureurs couvre au maximum le 50 pour cent des coûts
-imputables, selon la LAMal.
 3
-Le solde des dépenses d'exploitation des établissements relevant du RSV est
-supporté par le canton dans la mesure où ces dépenses concernent les activités
-relatives aux mandats de prestations et constituent des dépenses retenues au
-sens de l’art. 100bis de la loi.
-Art. 119 Etablissements hospitaliers cantonaux
-La participation du canton aux dépenses d’exploitation des établissements
-hospitaliers cantonaux porte sur les coûts, imputables selon la législation fédérale sur l’assurance-maladie, non pris en charge par les assureurs-maladie
-ainsi que par les autres assureurs sociaux ou privés.
+En fonction des objets traités, la commission fait appel à des représentants
+d'autres partenaires concernés.
+4
+Le Conseil d'Etat fixe les modalités de fonctionnement de cette commission.
 
 800.10
-- 10 Art. 125 Etablissements médico-sociaux pour personnes âgées
-La participation du canton aux dépenses d’exploitation des établissements
-médico-sociaux pour personnes âgées s’élève à 30 pour cent des dépenses
-retenues, sur la base d’enquêtes périodiques et conformément à la planification.
-Art. 127bis
-Services de consultations psychiatriques
-Le canton couvre les dépenses retenues du service de consultations psychiatriques et de l’hôpital de jour des établissements psychiatriques et psychogériatriques cantonaux pour les prestations qui ne peuvent être prises en charge par
-les assureurs-maladie ou d’autres assureurs.
-Art. 127ter
-Soins semi-hospitaliers
-La participation actuelle des collectivités publiques aux dépenses retenues
-pour les soins semi-hospitaliers est supprimée.
-Art. 127quater
-Frais de formation et de recherche
-Les frais de formation et de recherche au sens de l’article 49 alinéa 1 LAMal
-sont supportés intégralement par l’Etat.
-Art. 127quinquies
+- 13 Art. 42
+Hospitalisations hors canton
+1
+Si pour des raisons médicales, un assuré résidant en Valais recourt aux services d'un hôpital public ou subventionné par les pouvoirs publics situé hors
+canton, le canton du Valais prend en charge la différence entre les coûts facturés et les tarifs appliqués aux résidents du canton-siège de l'hôpital conformément au droit fédéral.
+2
+Le Conseil d'Etat fixe les modalités et prévoit annuellement, par voie budgétaire, les moyens nécessaires à l'application du présent article. Les modalités
+portent notamment sur:
+a) les instances habilitées à se prononcer sur la prise en charge financière par
+le canton des hospitalisations hors canton médicalement justifiées;
+b) le contrôle de la participation financière du canton;
+c) la conclusion de conventions entre le canton et des hôpitaux situés hors
+canton.
 
-Patients bénéficiant d’assurances sociales autres que la
-LAMal
-Pour les patients domiciliés dans le canton, bénéficiant d'assurances sociales
-autres que la LAMal, l’Etat finance le 25 pour cent du coût des prestations,
-selon les tarifs facturés et convenus.
-Art. 17
-Application
-Le Conseil d’Etat précise, par voie d’ordonnance, les modalités d’application
-du présent décret, notamment:
-a) ses compétences ainsi que celles du département et du RSV;
-b) les dispositions applicables aux différents secteurs d’activités des établissements relevant du RSV (stationnaire, ambulatoire, secteur relevant de la
-LAMal, d’autres assureurs etc.);
-c) la procédure d’élaboration et de mise en œuvre de la planification;
-d) les modalités d’octroi du subventionnement au RSV (budget, comptes,
-résultats, dépenses retenues ou non etc.);
-e) les modalités de la mise à disposition des infrastructures portant en particulier sur:
-- la définition des infrastructures nécessaires aux activités hospitalières
-relevant du RSV,
-- le subventionnement des dépenses d’entretien et de transformation,
-- l’interdiction de vendre ou de procéder à des actes analogues de disposition juridique sur le patrimoine immobilier;
-f) les modalités de l’application de l’article 161 alinéa 5 de la loi avant
-l’échéance du présent décret;
-g) les modalités de la préparation du transfert des infrastructures à l'échéance
-du décret:
+Chapitre VIII: Contrôles et sanctions
+Art. 43
+Surveillance et contrôle
+Les établissements et institutions sanitaires d'utilité publique qui sont au bénéfice de subventions font l'objet de contrôles de la part du département portant
+sur le respect de la mission, le budget, les comptes et l'affectation des subventions.
+Art. 44
+Sanctions
+Sur proposition du département, le Conseil d'Etat réduit, suspend ou supprime
+les subventions aux établissements et autres institutions sanitaires d'utilité
+publique si les contrôles effectués révèlent des violations de la législation sur
+le subventionnement des établissements et institutions sanitaires.
+
+Titre troisième: Dispositions transitoires et finales
+Chapitre I: Transfert des infrastructures
+Art. 45
+Transfert de propriété
+1
+La propriété des terrains et des constructions nécessaires à l’exercice des
+activités relevant de la planification hospitalière est transférée au canton qui
+les met à disposition du RSV. La propriété des équipements est transférée au
+RSV. Le Conseil d’Etat précise dans une ordonnance les modalités de transfert des infrastructures.
+2
+Les infrastructures de l’hôpital du Chablais et de l’Institut central des hôpitaux valaisans ne sont pas touchées par le transfert. Le transfert ultérieur des
+infrastructures de ces institutions au canton demeure réservé selon les mêmes
+conditions et modalités.
+3
+Le Conseil d’Etat dresse définitivement la liste des infrastructures hospitalières à transférer. Le transfert comprend toutes les infrastructures nécessaires à
+l’exercice des activités relevant de la planification hospitalière.
 
 800.10
-- 11 - Dès l'entrée en vigueur du présent décret, le Conseil d'Etat désigne une
-commission chargée d'étudier le transfert des infrastructures hospitalières en cas d'adoption de ce principe dans le cadre de la révision de la loi.
-- Cette commission est composée de sept membres, soit:
-- un président n'ayant aucun lien avec le canton et les communes;
-- trois représentants du canton;
-- trois personnes désignées par la Fédération des communes valaisannes.
-- Cette commission a pour mission de proposer au Conseil d'Etat:
-- les modalités de transfert définitif au RSV des infrastructures hospitalières;
-- le montant de l'indemnité éventuelle dû aux associations hospitalières,
-respectivement aux communes ou autres tiers.
-h) les modalités de la transition, à régler entre le RSV et les établissements
-hospitaliers relevant du RSV, au moment de l’entrée en vigueur du décret,
-concernant l’ensemble des actifs et des passifs des dépenses d’exploitation
-retenues en particulier:
-- la clôture des comptes des hôpitaux au jour précédant l’entrée en vigueur
-du présent décret;
-- les procédures prévues pour liquider les engagements contractés jusqu’à
-cette date. Les résultats d’exploitation reportés à cette date ne relèvent
-pas du RSV;
-- l’ouverture des comptes, le jour de l’entrée en vigueur du présent décret,
-par le RSV;
-i) les modalités d’application de l’article 127quinquies de la loi.
-Art. 18
-Dispositions finales
+- 14 4
+
+Les éventuelles prétentions de tiers autres que les collectivités publiques, en
+particulier des congrégations religieuses, ne sont prises en considération que si
+elles ont été justifiées avant l’échéance du décret du 4 septembre 2003 sur le
+RSV.
+Art. 46
+
+Charges annuelles sur les investissements hospitaliers autorisés
+avant le 1er janvier 1990
+Les charges annuelles des établissements hospitaliers calculées sur les investissements autorisés avant le 1er janvier 1990 sont couvertes par le canton.
+Art. 47
+Mise à disposition des infrastructures
 1
-Le Conseil d’Etat fixe l’entrée en vigueur du présent décret au plus tard au
-1er janvier 2004. Le décret est soumis au référendum résolutoire.
+Le canton met à disposition du RSV, gratuitement, tous les terrains et constructions nécessaires. Les dépenses d’entretien et de transformation de ces
+biens sont à la charge du canton.
 2
-Le présent décret a effet jusqu’à l’entrée en vigueur des modifications de la
-loi du 9 février 1996 sur la santé, mais au plus tard jusqu’au 1er février 2007.
+Le Conseil d’Etat précise dans une ordonnance les modalités de la mise à
+disposition des infrastructures.
 3
-Le présent décret annule et remplace le décret du 1er février 2002 sur le Réseau Santé Valais.
-Ainsi adopté en deuxième lecture en séance du Grand Conseil, à Sion, le
-4 septembre 2003.
-Le président du Grand Conseil: Jean-Paul Duroux
+Demeurent réservées les conventions existantes ou à venir concernant
+l’hôpital du Chablais et l’Institut central des hôpitaux valaisans.
+Art. 48
+Indemnisation a) Principes
+1
+Les anciens propriétaires des infrastructures transférées peuvent prétendre à
+une indemnisation pour les terrains, les constructions et les équipements.
+2
+L’indemnité est calculée en fonction de la contribution des anciens propriétaires aux investissements nécessaires pour l’acquisition, la construction et la
+transformation des biens transférés. Elle doit garantir l’égalité de traitement
+entre les associations de communes et l’équité à l’égard des congrégations
+religieuses.
+3
+Ne font pas l’objet d’une indemnisation:
+a) les investissements effectués par les établissements et qui ont été financés
+par les comptes d’exploitation;
+b) les investissements dont le financement a été assuré par le canton dans le
+cadre de la reprise de dettes des hôpitaux en 1990.
+4
+L’indemnité est versée aux anciens propriétaires. Il incombe aux associations
+de communes de répartir entre leurs membres l’indemnité qui leur revient.
+5
+Le Conseil d’Etat précise dans une ordonnance les règles de calcul
+s’appliquant pour les indemnisations.
+Art. 49
+b) Financement
+1
+Le canton prend en charge le total des indemnités à verser.
+2
+Le montant total des indemnités est financé par un crédit budgétaire spécifique.
+Art. 50
+
+Participation au bénéfice en cas de vente des infrastructures
+hospitalières
+1
+Si le canton aliène une infrastructure qui lui a été transférée en application de
+la présente loi, dans un délai de 50 ans à compter de l’entrée en vigueur de la
+loi, l’ancien propriétaire a droit au minimum à 50 pour cent du bénéfice.
+
+800.10
+- 15 2
+
+L’ancien propriétaire, à défaut la commune sur laquelle est située
+l’infrastructure, bénéficie d’un droit de préemption pour une durée de 50 ans
+dès l’entrée en vigueur de la présente disposition.
+3
+Le Conseil d’Etat précise dans une ordonnance les modalités de calcul de la
+participation au bénéfice ainsi que les modalités d’exercice du droit de préemption.
+Art. 51
+Exonération fiscale
+Les opérations de transfert et d’inscription des droits de préemption sont exonérées de tout impôt, taxe ou émolument aux plans communal et cantonal.
+
+Chapitre II: Conditions salariales et sociales du personnel des
+anciens établissements sanitaires cantonaux
+Art. 52
+
+Personnel des établissements sanitaires cantonaux a) Conditions
+salariales
+1
+Dès l’entrée en vigueur de la présente loi, l’échelle des salaires du personnel
+du RSV est appliquée au personnel des établissements sanitaires cantonaux.
+2
+Les conditions salariales antérieures sont maintenues, sous réserve de changements dans le cahier des charges.
+3
+Les modalités d’application ainsi que les dispositions transitoires sont précisées par le Conseil d’Etat dans une ordonnance.
+Art. 53
+b) Conditions sociales
+1
+Dès l’entrée en vigueur de la présente loi, les conditions sociales du personnel du RSV sont appliquées au personnel des établissements sanitaires cantonaux.
+2
+Les modalités d’application ainsi que les dispositions transitoires sont précisées par le Conseil d’Etat dans une ordonnance.
+
+Chapitre III: Prévoyance professionnelle
+Art. 54
+1
+Dès l’entrée en vigueur de la présente loi, les assurés actifs des établissements sanitaires cantonaux membres de la Caisse de prévoyance du personnel
+de l’Etat du Valais (CPPEV) sont transférés à la Caisse de prévoyance Santé
+Valais (PRESV).
+2
+Les assurés qui, à l’entrée en vigueur de la présente loi, reçoivent des rentes
+de la CPPEV restent affiliés à cette institution de prévoyance.
+3
+Le Conseil d’Etat précise dans une ordonnance les modalités particulières
+pour les assurés actifs proches de la retraite.
+4
+Le financement de la part non couverte par les capitaux propres des prestations de libre passage des assurés des établissements sanitaires cantonaux
+transférés auprès du Réseau Santé Valais est assumé par le canton de la manière suivante:
+
+800.10
+- 16 a) versement d'un montant de neuf millions de francs dans le cadre d’un crédit budgétaire spécifique au service de la santé publique en 2007;
+b) versement du solde au moyen du fonds spécial de financement prévu dans
+la loi régissant les institutions étatiques de prévoyance.
+
+Chapitre IV: Dispositions finales
+Art. 55
+Abrogation de dispositions légales
+Toutes les dispositions contraires à la présente loi sont abrogées, notamment:
+a) le décret sur le Réseau Santé Valais du 4 septembre 2003;
+b) les articles 95 à 112, 115 à 124, 127 à 130 de la loi sur la santé du 9 février
+1996.
+Art. 56
+Entrée en vigueur
+1
+La présente loi est soumise au référendum facultatif.
+2
+Le Conseil d’Etat arrête la date d’entrée en vigueur de la présente loi.1
+Ainsi adopté en deuxième lecture en séance du Grand Conseil, à Sion, le 12
+octobre 2006.
+Le président du Grand Conseil: Albert Bétrisey
 Le chef du Service parlementaire: Claude Bumann
-Intitulé et modifications
-
-Publication
-
-D sur le Réseau Santé Valais du 4 septembre
-BO No 39/2003
-2003
 1
-modification du 9 juin 2004: n.: art. 14bis
-BO No 29/2004
-a.: abrogé; n .: nouveau; n.t.: nouvelle teneur
 
-Entrée en
-vigueur
-1.1.2004
-15.7.2004
+Entrée en vigueur le 1er février 2007
