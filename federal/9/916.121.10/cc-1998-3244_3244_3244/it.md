@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione e l'esportazione di verdura, frutta e prodotti della floricoltura (OIEVFF)"
 short: "OIEVFF"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20070101-it-pdf-a.pdf"
+version: "2007-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20070201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20070201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di verdura, frutta e prodotti della floricoltura
 916.121.10
 
 (OIEVFF)
-del 7 dicembre 1998 (Stato 2 agosto 2006)
+del 7 dicembre 1998 (Stato 16 gennaio 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10, 21 capoversi 2 e 4, 177, 180 capoverso 3, 181 capoverso 3 e 185
@@ -691,7 +691,7 @@ Fiori recisi
 0603.1410/1420
 
 0603.1911
-0603.1919
+
 37
 
 10
@@ -711,7 +711,6 @@ essiccati, imbianchiti, tinti, impregnati o altrimenti preparati:
 – – – dal 1° maggio al 25 ottobre:
 – – – – importati nei limiti del contingente doganale (n. cont. 13):
 – – – – – legnosi
-– – – – – altri
 
 Aggiornato dal n. II dell’O del 10 gen. 2001 (RU 2001 330), dal n. 16 dell’all. all’O
 del 3 lug. 2001 (RU 2001 2091), dal n. II dell’O del 26 giu. 2002 (RU 2002 2509),
@@ -726,9 +725,11 @@ Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 Organizzazione del mercato Designazione della merce
 Voce di tariffa
 
+0603.1919
 0603.1921
 0603.1929
 
+– – – – – altri
 – – – – altri:
 – – – – – legnosi
 – – – – – altri
@@ -1018,6 +1019,7 @@ Ortaggi o legumi, anche cotti in acqua o al vapore, congelati:
 – – carote, cavolfiori, cavoletti di Bruxelles, broccoli, cavoli rapa,
 scorzonera, coste, lattuga romana, porri, rabarbaro, sedano,
 cipolle mangerecce e zucchine
+– miscele di ortaggi o di legumi:
 
 13
 
@@ -1030,7 +1032,6 @@ Voce di tariffa
 
 0710.9011/9019
 
-– miscele di ortaggi o di legumi:
 – – aventi tenore, in peso, di 10 % o più di piselli, fagioli, spinaci,
 tetragonie (spinaci della Nuova Zelanda) e carote, cavolfiori,
 cavoletti di Bruxelles, broccoli, cavoli rapa, scorzonera, coste,
@@ -1160,22 +1161,21 @@ i cavolfiori (GU L 135 08.05.98 pag. 18).
 Modificato l’ultima volta dal regolamento n. 907/2004
 (GU L 163 30.04.04 pag. 50)
 
-0704.9011/9049 e
 0704.2010/2019 e
 0709.4010/4099 e
 0709.7010/7019
 
 Regolamento (CEE) n. 1591/87 della Commissione,
 del 5 giugno 1987, che stabilisce norme di qualità per i cavoli
-cappucci e verzotti, i cavoli di Bruxelles, i sedani da coste e
-gli spinaci (GU L 146 06.06.87 pag. 36).
-Modificato l’ultima volta dal regolamento n. 386/2005
-(GU L 62 09.03.05 pag. 3)
+di Bruxelles, i sedani da coste e gli spinaci (GU L 146
+06.06.87 pag. 36).
+Modificato l’ultima volta dal regolamento n. 634/2006
+(GU L 112 26.04.06 pag. 3)
 
 38
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 12 ott. 2005 (RU 2005 5203). Aggiornato
-dal n. II 14 dell’all. 4 all’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2995).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 26 ott. 2006, in vigore dal 1° feb. 2007
+(RU 2007 127).
 
 15
 
@@ -1185,6 +1185,12 @@ Agricoltura
 
 Organizzazione del mercato Norme CE concernenti la frutta e la verdura fresche
 Voce di tariffa
+
+0704.9011/9049
+
+Regolamento (CE) n. 634/2006 della Commissione,
+del 25 aprile 2006, che stabilisce la norma di commercializzazione applicabile ai cavoli cappucci e verzotti e che modifica
+il regolamento (CEE) n. 1591/87 (GU L 112 26.04.06 pag. 3)
 
 0705.1111/1999 e
 0705.2910/2929
@@ -1233,19 +1239,11 @@ del 10 maggio 2001, che fissa la norma di commercializzazione per i fagiolini (G
 Modificato l’ultima volta dal regolamento n. 907/2004
 (GU L 163 30.04.04 pag. 50)
 
-0709.2010/2090
+0709.1010/1019
 
-Regolamento (CE) n. 2377/1999 della Commissione,
-del 9 novembre 1999, che fissa la norma di commercializzazione per gli asparagi (GU L 287 10.11.99 pag. 6).
-Modificato l’ultima volta dal regolamento n. 1050/2005
-(GU L 173 06.07.05 pag. 3)
-
-0709.3010/3019
-
-Regolamento (CEE) n. 1292/81 della Commissione,
-del 12 maggio 1981, che stabilisce la norma di
-commercializ-zazione applicabile alle zucchine (GU L 129
-15.05.81 pag. 38).
+Regolamento (CE) n. 1466/2003 della Commissione,
+del 19 agosto 2003, che stabilisce la norma di commercializzazione applicabile ai carciofi e modifica il regolamento (CE)
+n. 963/98 (GU L 210 20.08.03 pag. 6).
 Modificato l’ultima volta dal regolamento n. 907/2004
 (GU L 163 30.04.04 pag. 50)
 
@@ -1257,6 +1255,22 @@ Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
 Organizzazione del mercato Norme CE concernenti la frutta e la verdura fresche
 Voce di tariffa
+
+0709.2010/2090
+
+Regolamento (CE) n. 2377/1999 della Commissione,
+del 9 novembre 1999, che fissa la norma di commercializzazione per gli asparagi (GU L 287 10.11.99 pag. 6).
+Modificato l’ultima volta dal regolamento n. 1050/2005
+(GU L 173 06.07.05 pag. 3)
+
+0709.3010/3019
+
+Regolamento (CEE) n. 1292/81 della Commissione,
+del 12 maggio 1981, che stabilisce la norma di
+commercializzazione applicabile alle zucchine (GU L 129
+15.05.81 pag. 38).
+Modificato l’ultima volta dal regolamento n. 907/2004
+(GU L 163 30.04.04 pag. 50)
 
 0709.5100
 
@@ -1282,19 +1296,10 @@ regolamento (CEE) n. 1292/81 (GU L 252 04.10.03 pag. 11).
 Modificato l’ultima volta dal regolamento n. 907/2004
 (GU L 163 30.04.04 pag. 50)
 
-0709.9083/9089
-
-Regolamento (CE) n. 1466/2003 della Commissione,
-del 19 agosto 2003, che stabilisce la norma di commercializzazione applicabile ai carciofi e modifica il regolamento (CE)
-n. 963/98 (GU L 210 20.08.03 pag. 6).
-Modificato l’ultima volta dal regolamento n. 907/2004
-(GU L 163 30.04.04 pag. 50)
-
 0802.2190
 
 Regolamento (CE) n. 1284/2002 della Commissione,
-del 15 luglio 2002, che stabilisce la norma di
-commercializ-zazione applicabile alle nocciole in guscio
+del 15 luglio 2002, che stabilisce la norma di commercializzazione applicabile alle nocciole in guscio
 (GU L 187 16.07.02 pag. 14).
 Modificato l’ultima volta dal regolamento n. 907/2004
 (GU L 163 30.04.04 pag. 50)
@@ -1308,13 +1313,6 @@ commercializzazione applicabile alle noci comuni con guscio
 Modificato l’ultima volta dal regolamento n. 907/2004
 (GU L 163 30.04.04 pag. 50)
 
-0804.4000
-
-Regolamento (CE) n. 831/97 della Commissione,
-del 7 maggio 1997, che stabilisce le norme di commercializzazione per gli avocadi (GU L 119 08.05.97 pag. 13).
-Modificato l’ultima volta dal regolamento n. 387/2005
-(GU L 62 09.03.05 pag. 5)
-
 17
 
 916.121.10
@@ -1323,6 +1321,13 @@ Agricoltura
 
 Organizzazione del mercato Norme CE concernenti la frutta e la verdura fresche
 Voce di tariffa
+
+0804.4000
+
+Regolamento (CE) n. 831/97 della Commissione,
+del 7 maggio 1997, che stabilisce le norme di commercializzazione per gli avocadi (GU L 119 08.05.97 pag. 13).
+Modificato l’ultima volta dal regolamento n. 387/2005
+(GU L 62 09.03.05 pag. 5)
 
 0806.1011/1012
 
@@ -1343,8 +1348,8 @@ del 26 ottobre 2004, che stabilisce la norma di commercializzazione applicabile 
 Regolamento (CE) n. 1615/2001 della Commissione,
 del 7 agosto 2001, che stabilisce la norma di commercializzazione applicabile ai meloni e che modifica il regolamento
 (CE) n. 1093/97 (GU L 214 08.08.01 pag. 21).
-Modificato l’ultima volta dal regolamento n. 907/2004
-(GU L 163 30.04.04 pag. 50)
+Modificato l’ultima volta dal regolamento n. 1016/2006
+(GU L 183 05.07.06 pag. 9)
 
 0808.1021/1039
 
@@ -1374,13 +1379,6 @@ del 6 febbraio 2004, che stabilisce la norma di commercializzazione applicabile 
 Modificato l’ultima volta dal regolamento n. 907/2004
 (GU L 163 30.04.04 pag. 50)
 
-0809.3010/3020
-
-Regolamento (CE) n. 1861/2004 della Commissione,
-del 26 ottobre 2004, che stabilisce la norma di
-commercializzazione applicabile alle pesche e alle nettarine
-(GU L 325 28.10.04 pag. 10)
-
 18
 
 Importazione e esportazione di verdura, frutta e prodotti della floricoltura
@@ -1389,6 +1387,13 @@ Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
 Organizzazione del mercato Norme CE concernenti la frutta e la verdura fresche
 Voce di tariffa
+
+0809.3010/3020
+
+Regolamento (CE) n. 1861/2004 della Commissione,
+del 26 ottobre 2004, che stabilisce la norma di
+commercializzazione applicabile alle pesche e alle nettarine
+(GU L 325 28.10.04 pag. 10)
 
 0809.4012/4094
 
