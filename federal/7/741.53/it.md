@@ -4,15 +4,15 @@ sr: "741.53"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/364"
 title: "Ordinanza del 23 agosto 2000 concernente il registro delle autorizzazioni a condurre"
 lang: "it"
-version: "2006-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/364/20061101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-364-20061101-it-pdf-a.pdf"
+version: "2007-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/364/20070201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-364-20070201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 741.53
 Ordinanza
 concernente il registro delle autorizzazioni a condurre1
-del 23 agosto 2000 (Stato 9 maggio 2006)
+del 23 agosto 2000 (Stato 16 gennaio 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 104c della legge federale del 19 dicembre 19582 sulla circolazione
@@ -147,12 +147,11 @@ Registro delle autorizzazioni a condurre
 
 9. data dell’ultima visita medica di controllo,
 10. data della prossima visita medica di controllo,
-11.17 attuali revoche di licenze, rifiuti, divieti di far uso e divieti di circolare
-disposti dalle autorità svizzere,
-12.18 attuali revoche di licenze, rifiuti, divieti di far uso e divieti di circolare
-disposti da autorità estere nei confronti di persone titolari di licenze per
-allievo conducente e di licenze di condurre estere e aventi il domicilio in
-Svizzera;
+11.17 attuali revoche di licenze, divieti di far uso e divieti di circolare disposti
+dalle autorità svizzere o del Liechtenstein,
+12.18 attuali revoche di licenze, divieti di far uso e divieti di circolare disposti
+da autorità estere nei confronti di persone titolari di licenze per allievo
+conducente o di licenze di condurre estere e aventi il domicilio in Svizzera o nel Principato del Liechtenstein;
 f.
 
 Dati relativi alla categoria:
@@ -161,11 +160,12 @@ Dati relativi alla categoria:
 3. luogo dell’esame (Cantone o Stato),
 4. data di scadenza,
 5. limitazioni,
-6.19 attuali revoche, rifiuti e divieti di far uso di singole categorie disposti
-dalle autorità svizzere,
-7.20 attuali revoche, rifiuti e divieti di far uso di singole categorie disposti da
-autorità estere nei confronti di persone titolari di licenze per allievo
-conducente o di licenze di condurre estere e aventi il domicilio in Svizzera.
+6.19 attuali revoche e divieti di far uso di singole categorie disposti dalle
+autorità svizzere o del Liechtenstein,
+7.20 attuali revoche e divieti di far uso di singole categorie disposti da autorità
+estere nei confronti di persone titolari di licenze per allievo conducente o
+di licenze di condurre estere e aventi il domicilio in Svizzera o nel
+Principato del Liechtenstein.
 
 Art. 4
 
@@ -188,13 +188,13 @@ n. 6 e 7).22
 22
 
 Introdotto dal n. I dell’O del 3 lug. 2002 (RU 2002 3316). Nuovo testo giusta il n. I dell’O
-del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1685).
+del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 105).
 Introdotto dal n. I dell’O del 3 lug. 2002 (RU 2002 3316). Nuovo testo giusta il n. I dell’O
-del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1685).
-Introdotto dal n. I dell’O del 3 lug. 2002. Nuovo testo giusta il n. I dell’O del 29 mar. 2006,
-in vigore dal 1° nov. 2006 (RU 2006 1685).
+del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 105).
 Introdotto dal n. I dell’O del 3 lug. 2002 (RU 2002 3316). Nuovo testo giusta il n. I dell’O
-del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1685).
+del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 105).
+Introdotto dal n. I dell’O del 3 lug. 2002 (RU 2002 3316). Nuovo testo giusta il n. I dell’O
+del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 105).
 Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
 (RU 2006 1685).
 Introdotto dal n. I dell’O del 3 lug. 2002 (RU 2002 3316). Nuovo testo giusta il n. I dell’O
