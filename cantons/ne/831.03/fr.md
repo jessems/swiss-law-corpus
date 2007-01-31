@@ -3,21 +3,21 @@ jurisdiction: "NE"
 number: "831.03"
 title: "Arrêté fixant les normes pour le calcul de l'aide matérielle versée aux requérants d'asile et personnes admises provisoirement"
 lang: "fr"
-version: "2006-02-01"
-source: "https://www.lexfind.ch/tolv/53717/fr"
+version: "2007-02-01"
+source: "https://www.lexfind.ch/tolv/53718/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10103"
 format: "pdf"
 ---
 
 831.03
-13
+29
 janvier
-2006
+2007
 
 Arrêté
 fixant les normes pour le calcul de l'aide matérielle
-versée aux requérants d'asile et personnes admises
-provisoirement
+versée aux requérants d'asile
+et personnes admises provisoirement
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'action sociale (LASoc), du 25 juin 19961);
@@ -33,25 +33,19 @@ matérielle versée aux requérants d'asile et personnes admises provisoirement.
 
 Prestations versées dans les centres de premier accueil
 Entretien du
-er
-1 accueil
+1er accueil
 
 Art. 2 1Les montants forfaitaires mensuels pour l'entretien des personnes
 hébergées en centre de premier accueil sont de:
 Fr.
-
 a) pour une personne majeure ou un mineur non accompagné dès
-15 ans .........................................................................................
+15 ans ..........................................................................................
+b) pour une personne de 1 an à 17 ans révolus ..............................
+c) pour une personne dès la naissance jusqu'à 12 mois révolus ....
 
-285.–
-
-b) pour une personne de 1 an à 17 ans révolus .............................
-
-170.–
-
-c) pour une personne dès la naissance jusqu'à 12 mois révolus ...
-
-190.–
+300.—
+180.—
+200.—
 
 2
 
@@ -65,22 +59,24 @@ Entretien du
 Art. 3 1Les montants forfaitaires mensuels pour l'entretien des personnes
 hébergées en deuxième accueil en appartement sont de:
 Fr.
-
 a) pour une personne majeure ou un mineur non accompagné dès
-15 ans .........................................................................................
+15 ans ..........................................................................................
+b) pour une personne de 12 ans à 17 ans révolus ..........................
+c) pour une personne placée, de 16 ans à 17 ans révolus ..............
 
-455.–
+480.—
+300.—
+420.—
 
-b) pour un ménage de 5 personnes majeures et plus,
-par personne ...............................................................................
+d) pour une personne de 1 an à 11 ans révolus ..............................
 
-400.–
+220.—
 
-c) pour une personne de 12 ans à 17 ans révolus ..........................
+e) pour une personne dès la naissance jusqu'à 12 mois révolus ....
 
-285.–
+320.—
 
-FO 2006 No 4
+FO 2007 No 9
 1)
 RSN 831.0
 2)
@@ -89,28 +85,10 @@ RSN 132.09
 1
 
 831.03
-d) pour une personne placée, de 16 ans à 17 ans révolus .............
-
-400.–
-
-e) pour une personne de 1 an à 11 ans révolus .............................
-
-210.–
-
-f) pour une personne dès la naissance jusqu'à 12 mois révolus ...
-
-305.–
-
 2
 
-A la naissance, une prime unique de 285 francs est versée à la mère de
+A la naissance, une prime unique de 300 francs est versée à la mère de
 l'enfant, sur présentation de l'acte de naissance.
-3
-
-Un supplément à l'entretien de 95 francs par mois peut être versé pour couvrir
-certains besoins propres dus à l'état de santé, à la situation économique et
-familiale particulière du bénéficiaire. Il n'est accordé que si un examen
-approfondi en a démontré la nécessité.
 
 Prestations versées aux personnes vivant en centre d'accueil ou
 en appartement
@@ -121,22 +99,17 @@ En cas d'hospitalisation, en lieu et place du montant forfaitaire
 mensuel pour l'entretien, les bénéficiaires reçoivent un montant forfaitaire par
 semaine de:
 Fr.
+a) pour une personne majeure ou un mineur non accompagné dès
+15 ans ..........................................................................................
+b) pour une personne de 12 ans à 17 ans révolus ..........................
+c) pour une personne dès la naissance jusqu'à 11 ans révolus ......
 
 Frais d'acquisition
 du revenu
 
-a) pour une personne majeure ou un mineur non accompagné dès
-15 ans .........................................................................................
-
-25.–
-
-b) pour une personne de 12 ans à 17 ans révolus ..........................
-
-10.–
-
-c) pour une personne dès la naissance jusqu'à 11 ans révolus .....
-
-5.–
+25.—
+10.—
+5.—
 
 Art. 5 1Lorsqu'un bénéficiaire occupe un emploi à plein temps, un montant de
 300 francs par mois lui est alloué au titre de frais d'acquisition du revenu.
@@ -162,12 +135,12 @@ d'application nécessaires.
 Abrogation
 
 Art. 7 L'arrêté fixant les normes pour le calcul de l'aide matérielle versée aux
-demandeurs d'asile et personnes admises provisoirement, du 4 novembre
-19983), est abrogé.
+requérants d'asile et personnes admises provisoirement, du 13 janvier 2006,
+est abrogé3).
 
 Entrée en vigueur
 
-Art. 8 Le présent arrêté entre en vigueur le 1er février 2006.
+Art. 8 Le présent arrêté entre en vigueur le 1er février 2007.
 
 Exécution et
 publication
@@ -175,8 +148,9 @@ publication
 Art. 9 Le Département de l'économie est chargé de l'application du présent
 arrêté qui sera publié dans la Feuille officielle et inséré au Recueil de la
 législation neuchâteloise.
+
 3)
 
 2
 
-FO 1998 N° 86
+FO 2006 N° 4
