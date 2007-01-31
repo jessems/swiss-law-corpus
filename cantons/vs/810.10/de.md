@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "810.10"
 title: "Verordnung über die Gesundheitsplanung und die Subventionierung der Krankenanstalten und -institutionen"
 lang: "de"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/98176/de"
+version: "2007-02-01"
+source: "https://www.lexfind.ch/tolv/98178/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19249"
 format: "pdf"
 ---
@@ -14,501 +14,610 @@ format: "pdf"
 
 Verordnung
 über die Gesundheitsplanung und die Subventionierung der Krankenanstalten und -institutionen
-vom 1. Dezember 1999
+vom 19. Dezember 2007
+______________________________________________________________
 
-Der Staatsrat des Kantons Wallis
-eingesehen das Bundesgesetz vom 18. März 1994 über die Krankenversicherung;
-eingesehen das Gesundheitsgesetz vom 9. Februar 1996;
-auf Antrag des Departement für Gesundheit, Sozialwesen und Energie,
+Der Staatsrat des Kantons Wallis,
+eingesehen das Bundesgesetz über die Krankenversicherung vom 18. März
+1994;
+eingesehen das Gesetz über die Krankenanstalten und -institutionen vom
+12. Oktober 2006;
+auf Antrag des Departements für Gesundheit, Sozialwesen und Energie,
 verordnet:
 
-1. Kapitel: Allgemeine Bestimmungen
+1. Abschnitt: Allgemeine Bestimmungen
 Art. 1
 Zweck
-1
-Mit dieser Verordnung werden die Bestimmungen des Gesundheitsgesetzes
-vom 9. Februar 1996 (nachfolgend: das Gesetz), die sich mit der Gesundheitsplanung und mit der Subventionierung der Krankenanstalten und institutionen befassen, ausgeführt und ergänzt.
-2
-Diese Verordnung findet auf alle subventionierten Krankenanstalten und
--institutionen sowie auf die kantonalen Krankenanstalten Anwendung.
+Die vorliegende Verordnung präzisiert und ergänzt die Bestimmungen des
+Gesetzes über die Krankenanstalten und -institutionen vom 12. Oktober 2006
+(im Folgenden „GKAI“ genannt), welche die Gesundheitsplanung und die
+Subventionierung der Krankenanstalten und -institutionen betreffen.
 Art. 2
-Definitionen
-Die nachstehend aufgeführten Begriffe werden in dieser Verordnung wie folgt
-definiert:
-– Investitionsausgaben sind diejenigen Ausgaben, die eine Wertvermehrung
-der unbeweglichen Güter erzeugen und deren Verwendung sich über mehr
-als eine Rechnungsperiode hinstreckt. Die jährlichen Ausgaben, die für das
-Leasing von Mobiliar oder von Immobilien sowie für anderweitige Erwerbsformen getätigt werden, fallen ebenfalls unter die Investitionsausgaben, sofern die entsprechenden Annuitäten den vom Departement festgesetzten Minimalbetrag übersteigen.
-– Betriebsausgaben sind alle während eines Jahres anfallenden Ausgaben wie
-Löhne und andere Ausgaben, die mit der Tätigkeit und mit dem Betrieb der
-Krankenanstalten und -institutionen zusammenhängen. Als Betriebsausgaben gelten auch die Investitionsausgaben, die einen periodisch vom Departement festzusetzenden Minimalbetrag nicht übersteigen. Bei der Festsetzung dieses Minimalbetrages sind die auf Bundesebene erarbeiteten Kriterien zu berücksichtigen.
+Anwendungsbereich
+1
+Die vorliegende Verordnung findet auf alle Krankenanstalten und institutionen Anwendung, die subventioniert werden und/oder die Bestandteil
+der Gesundheitsplanung sind.
+2
+Vorbehalten bleiben die besonderen Bestimmungen, die in Anwendung von
+interkantonalen Vereinbarungen insbesondere in Bezug auf das Spital des
+Chablais sowie auf gewisse Disziplinen der Spitzenmedizin mit kantonalem
+Charakter erlassen werden und die ausnahmsweise von den Bestimmungen
+der vorliegenden Verordnung abweichen können.
+Art. 3
+Behörde
+1
+Das Departement für Gesundheit, Sozialwesen und Energie (im Folgenden
+"Departement" genannt) ist mit der Anwendung der vorliegenden Verordnung
+beauftragt.
+2
+Es erlässt bei Bedarf die nötigen Richtlinien, die insbesondere die Bedingungen und Modalitäten der Subventionierung, die Führung der Buchhaltung und
+die Unterbreitung der Voranschläge der subventionierten Krankenanstalten
+und –institutionen sowie die Modalitäten von Pilotprojekten präzisieren.
 
 810.10
--2– Berücksichtigte Ausgaben sind
-– Ausgaben, die im Zusammenhang mit der Gesundheitsplanung und namentlich mit den vom Staatsrat festgelegten Aufgaben der
-Krankenanstalten und -institutionen anfallen sowie
-– Ausgaben, die alljährlich vom Departement bewilligt werden und die in
-den Investitions- und Betriebsvoranschlägen der subventionierten Krankenanstalten und -institutionen vorgesehen sind, wobei diese Einrichtungen auf rationelle und wirtschaftliche Art geführt werden müssen und die
-ihnen zustehenden Mittel auf vernünftige Weise nutzen müssen.
-– Nichtberücksichtigte Ausgaben sind diejenigen Ausgaben, die nicht unter
-den vorstehenden Absatz fallen oder die den gesetzlichen Bestimmungen
-über die Subventionierung der Krankenanstalten und -institutionen oder den
-buchhalterischen Richtlinien widersprechen.
-– Kantonale Krankenanstalten sind Krankenanstalten, deren Aufgaben aus
-Gründen der Gesundheitsplanung nicht durch subventionierte Krankenanstalten übernommen werden können.
-– Spezialisierungen mit kantonalem Charakter, die als solche vom Staatsrat
-anerkannt werden, umfassen medizinische Disziplinen, die der gesamten
-Bevölkerung des Kantons zustehen, aber gemäss Gesundheitsplanung aus
-Gründen der Qualität, der Sicherheit und der Wirtschaftlichkeit auf eine beschränkte Anzahl von Krankenanstalten oder medizinisch-technischen Instituten konzentriert sind.
-Art. 3
-Leistungsauftrag
-Leistungsaufträge im Sinne dieser Verordnung sind Aufträge, die den Krankenanstalten und -institutionen im Hinblick auf die Erbringung bestimmter
-Leistungen zugewiesen werden, und die mit einem mehrjährigen, je nach Bedarf zu aktualisierenden Leistungsvertrag näher umschrieben werden. Der
-Leistungsvertrag hat zum Inhalt:
-a) dass der Staat:
-– die Leistungen festlegt, die in Übereinstimmung mit der Gesundheitsplanung zu erbringen sind;
-– die wichtigsten Verfahrensregeln erlässt und hierfür namentlich Kompetenzdelegationen vorsieht;
-– die notwendigen, im Gesetz vorgesehenen Mittel bereithält, um die Investitionen und einen Teil der Betriebsausgaben zu bestreiten;
-b) und dass die Krankenanstalt oder -institution:
-– sich verpflichtet, im Verhältnis zu den bewilligten Mitteln und in Übereinstimmung mit den im Leistungsauftrag festgehaltenen Regeln und
-Modalitäten die geforderten Leistungen zu erbringen;
-– sich verpflichtet, die Qualität und die Angemessenheit der Leistungen zu
-gewährleisten und die Kosten unter Kontrolle zu halten.
+-2Art. 4
+Definitionen
+Im Sinne der vorliegenden Verordnung bedeuten:
+Leistungsaufträge: Aufträge, die vom Staatsrat im Rahmen der Gesundheitsplanung einer Krankenanstalt oder -institution für die Erbringung gewisser
+Leistungen erteilt werden;
+Leistungsverträge: Verträge, die zwischen dem Staatsrat und einer Krankenanstalt oder -institution abgeschlossen werden, um die Leistungsaufträge nach
+den Grundsätzen der Leistungssteuerung zu präzisieren;
+Disziplinen mit kantonalem Charakter: Medizinische Tätigkeiten, Tätigkeiten
+auf dem Gebiet der Volksgesundheit und/oder spezialisierte Disziplinen, deren kantonale Charakter vom Staatsrat im Rahmen der Gesundheitsplanung
+vorübergehend oder dauernd anerkannt wurde; es handelt sich um Leistungen,
+die der gesamten Bevölkerung des Kantons angeboten werden, aber aus
+Gründen der Qualität, der Sicherheit, der Dauerhaftigkeit und der Kostendämmung in einer beschränkten Zahl von Krankenanstalten oder -institutionen
+angesiedelt sein müssen;
+Delegierte Tätigk eiten: Offizielle medizinische Tätigkeiten oder offizielle
+Tätigkeiten auf dem Gebiet der Volksgesundheit, deren Ausführung vom
+Staatsrat im Rahmen der Gesundheitsplanung vorübergehend oder dauernd,
+ganz oder teilweise an Spitäler oder an Spitäler angegliederte medizinischtechnische Institute delegiert wird; es handelt sich um Tätigkeiten im Bereich
+der Volksgesundheit, die auf Grund spezifischer Gesetzesbestimmungen wie
+jene zur Bekämpfung übertragbarer Krankheiten, die Gefängnismedizin, den
+fürsorgerischen Freiheitsentzug oder im Interesse der Volksgesundheit in die
+ausschliessliche Zuständigkeit des Kantons fallen. Die operative Verwaltung
+dieser offiziellen, vom Staatsrat delegierten Tätigkeiten auf dem Gebiet der
+Volksgesundheit wird unter Aufsicht und Verantwortung des Staates ausgeübt.
+Gemeinnützige Leistungen: Leistungen, die vom Staatsrat im Rahmen der
+Gesundheits- und Sp italplanung aus Gründen der Volksgesundheit als solche
+anerkannt werden (Sicherheit der Patienten, Zugang zur Pflege im Nahbereich, Zugang zu Leistungen, die von den Sozialversicherungen nicht übernommen werden, usw.), deren Finanzierung trotz einer rationellen und effizienten Geschäftsführung nicht sichergestellt werden können; es handelt sich
+insbesondere um die Organisation eines ärztlichen Bereitschaftsdienstes und
+eines durchgehenden Notfalldienstes in Zusammenarbeit mit den frei praktizierenden Ärzten und dem Walliser Ärzteverband.
 
-2. Kapitel: Subventionierungsbedingungen
-Art. 4
-Allgemeine Grundsätze
+2. Abschnitt: Gesundheitsplanung
+Art. 5
+Modalitäten der Leistungsaufträge
 1
-Subventionen im Sinne des siebenten Abschnitts des Gesetzes kommen nur
-denjenigen Krankenanstalten und -institutionen zugute, deren gemeinnütziger
-Charakter im Rahmen der Gesundheitsplanung anerkannt ist.
+Das GNW beteiligt sich an der Ausarbeitung der Gesundheitsplanung und
+der vom Staatsrat erstellten Leistungsaufträge. Es kann um Anhörung durch
+den Staatsrat ersuchen und ihm jegliche Vorschläge unterbreiten, die es für
+angebracht ansieht.
 
 810.10
 -32
 
-Darüber hinaus müssen diese Krankenanstalten und -institutionen den allgemeinen Anforderungen des Gesundheitsgesetzes und dieser Verordnung entsprechen.
+Die Leistungsaufträge an die Spitäler und an die den Spitälern angegliederten
+medizinisch-technischen Institute werden in Form einer Liste erstellt, welche
+die Kategorien von Anstalten nach ihren Leistungsaufträgen im Sinne von
+Artikel 39 KVG und Artikel 4 GKAI festlegt unter Beifügung verschiedener,
+vom Staatsrat genehmigter Konzepte und Dokumente.
 3
-Die Genehmigung der Rechnungen der Krankenanstalten und -institutionen
-durch das Departement erfolgt unter Berücksichtigung der Subventionierung.
-Vorbehalten bleiben die im Obligationenrecht vorgesehenen Kontrollen.
-Art. 5
-Richtlinien
-Das Departement erlässt Richtlinien betreffend die Anwendung der Bestimmungen dieses Kapitels. Diese Richtlinien haben insbesondere zum Inhalt:
-a) die spezifischen Subventionierungsbedingungen für jede Kategorie von
-Krankenanstalten oder -institutionen;
-b) die Umschreibung und die Einführung eines einheitlichen Buchhaltungsplans, mit welchem namentlich die Kosten der Leistungen für die verschiedenen Kategorien von Krankenanstalten und -institutionen festgestellt
-werden können;
-c) die Pflicht der subventionierten Krankenanstalten und -institutionen, bei
-der Erstellung der Tätigkeitsstatistiken, der medizinischen Statistiken und
-der übrigen Statistiken mitzuwirken, die für die Bestimmung und für die
-Evaluation der Gesundheitsplanung notwendig sind. Das Departement
-sorgt in Zusammenarbeit mit den betroffenen Kreisen dafür, dass diese
-Statistiken analysiert und veröffentlicht werden;
-d) die Einführung von Erhebungs- und Auswertungsinstrumenten, um namentlich die Qualität und die Angemessenheit der Leistungen zu gewährleisten. Mit Hilfe dieser Instrumente sollen beispielsweise der Pflegeaufwand pro Patient, die Notwendigkeit von Hospitalisierungen oder die Dauer von Spitalaufenthalten erfasst werden. Die Kosten entsprechender Pilotprojekte werden bis zu 100 Prozent vom Kanton gemäss einem vom
-Departement vorgeschlagenen Budget übernommen. Die subventionierten
-Krankenanstalten und -institutionen sind verpflichtet, an diesen Pilotprojekten mitzuwirken. Sobald sich die Einführung dieser Erhebungs- und
-Auswertungsinstrumente als geeignet erwiesen hat, beschliesst das Departement deren Anwendung auf alle betroffenen Anstalten;
-e) die Pflicht der subventionierten Krankenanstalten und -institutionen, an der
-Ausbildung der Praktikanten in den medizinischen Berufen sowie in anderen, vom Staatsrat anerkannten Ausbildungsstätten des Gesundheitswesens
-mitzuwirken, damit die in der Gesundheitsplanung festgestellten Bedürfnisse des Kantons an Gesundheitsfachpersonen gedeckt werden können.
-Des weiteren haben sie auch an der Weiterbildung der Gesundheitsfachpersonen mitzuwirken.
-Art. 6
-Medizinisch-technische Institute
-Medizinisch-technische Institute, die an Spitäler angegliedert sind, müssen
-bezüglich Führung und Subventionierung die gleichen Voraussetzungen und
-Regeln wie die anderen subventionierten medizinischen Einrichtungen gemeinnütziger Natur erfüllen, um in den Genuss von Subventionen zu kommen.
-
-810.10
--4Art. 7
-Kreditüberschreitungen und Zusatzkredite
-1
-Kreditüberschreitungen werden bei der Subventionierung nicht zugelassen
-und werden als nicht berücksichtigte Ausgaben im Sinne des Gesundheitsgesetzes, insbesondere von Artikel 101 in bezug auf die Spitäler sowie von Artikel 2 der vorliegenden Verordnung betrachtet.
-2
-Vorbehalten bleibt die allfällige Gewährung von zusätzlichen Budgetkrediten aufgrund von durch Notwendigkeit, Dringlichkeit und Unvoraussehbarkeit
-gerechtfertigten Gesuchen. Die subventionierten Krankenanstalten und –
-institutionen haben gegebenenfalls die entsprechenden Gesuche im Verlaufe
-des Geschäftsjahres zu unterbreiten. Das Departement entscheidet über Annahme oder Ablehnung dieser Gesuche.
-
-3. Kapitel: Subventionierungsmodalitäten
-Art. 8
-Zuständige Behörde
-1
-Das Departement hat insbesondere über die nichtberücksichtigten Ausgaben
-sowie über die Globalbudgets zu entscheiden.
-2
-Die allgemeinen Bestimmungen über die Kompetenzdelegation in finanziellen Belangen bleiben vorbehalten.
-Art. 9
-Investitionsausgaben
-1
-Die Investitionsausgaben müssen in den Budgets aller subventionierten
-Krankenanstalten und -institutionen aufgeführt sein.
-2
-Nach Prüfung der Schlussabrechnung werden die im Rahmen der Subventionierung berücksichtigten Ausgaben festgelegt. Diese Ausgaben müssen im
-Budgetverfahren vorgesehen und anerkannt worden sein.
-3
-Die ausgewogene Verteilung der Budgets auf die verschiedenen Anstalten
-wird nach den Kriterien der ausgeführten Tätigkeit; des Einzugsgebietes; der
-Patientenflüsse, sowie von anderen relevanten Punkten vorgenommen. Für
-spezifische Aufgaben, die einer Krankenanstalt oder -institution zugewiesen
-werden, können pauschale Subventionen bewilligt werden.
+Der Staatsrat kann Leistungsaufträge für Alters- und Pflegeheime, sozialmedizinische Zentren und sonstige Krankenanstalten oder -institutionen erstellen.
+Er genehmigt die Liste der Alters- und Pflegeheime im Sinne von Artikel 39
+Absatz 3 KVG.
 4
-Die Subventionierung von Investitionsausgaben kann in der Form eines Globalbudgets vorgenommen werden.
+Die Leistungsaufträge werden regelmässig insbesondere unter Berücksichtigung des Pflegebedarfs der Bevölkerung, der Entwicklung der medizinischen
+Technologien und der Krankenpflege sowie der Wirksamkeit, der Qualität und
+der Wirtschaftlichkeit der Leistungen aktualisiert.
+5
+Vor ihrer Erteilung werden die Leistungsaufträge der Planungskommission
+zur Stellungnahme unterbreitet.
+Art. 6
+Modalitäten der Leistungsverträge
+1
+Die Modalitäten der Umsetzung der Leistungsaufträge für die Spitäler und
+die den Spitälern angegliederten medizinisch-technischen Institute, die in das
+GNW eingebunden sind, werden durch Leistungsverträge festgelegt, die zwischen dem Staatsrat und dem GNW abgeschlossen werden.
+2
+Die Leistungsverträge können insbesondere die folgenden Elemente enthalten:
+a) die zu erbringenden Leistungen;
+b) die Ziele;
+c) die Prioritäten;
+d) die Indikatoren zur Bewertung und zum Management der Qualität, der
+Wirksamkeit und der Wirtschaftlichkeit der Leistungen;
+e) die erforderlichen personellen und finanziellen Ressourcen;
+f) die Modalitäten des Controllings und der Beurteilung der Zielerreichung;
+g) die Folgen der Nichterfüllung oder der nicht korrekten Erfüllung des Vertrags;
+h) das Verfahren zur Beilegung von Differenzen und/oder zur Mediation.
+3
+Der Staatsrat und die anderen Krankenanstalten oder -institutionen können
+mit Leistungsverträgen die Modalitäten der Umsetzung der Leistungsaufträge
+vereinbaren.
+4
+Die Leistungsverträge können in Form von Vereinbarungen erstellt werden.
+Art. 7
+Richtlinien des GNW
+1
+Das GNW erlässt die Richtlinien, welche für die Umsetzung und für die Verfolgung der Spitalplanung notwendig sind.
+2
+Diese Richtlinien behandeln insbesondere die in Artikel 15 Absatz 4 Buchstabe j GKAI genannten Bereiche.
+3
+Sie unterliegen bei ihrer Verabschiedung sowie bei späteren Änderungen der
+Genehmigung durch das Departement.
+
+810.10
+-4Art. 8
+Kantonale Krankenanstalten
+1
+Der Grossrat ist zuständig für alle Entscheide über die Schaffung einer kantonalen Krankenanstalt.
+2
+Gegebenenfalls werden der allgemeine Auftrag, die besonderen Aufgaben,
+die Organisation, die Funktionsweise, die Finanzierung und die Modalitäten
+der Zusammenarbeit mit dem GNW bei der Schaffung der Anstalt festgelegt.
+3
+Der Staatsrat ernennt die leitenden Ärzte und/oder die Direktoren, die in den
+kantonalen Krankenanstalten angestellt sind.
+Art. 9
+Disziplinen mit kantonalem Charakter
+1
+Der Staatsrat kann im Rahmen der Gesundheitsplanung bestimmten medizinischen Tätigkeiten oder Tätigkeiten auf dem Gebiet der Volksgesundheit
+und/oder bestimmten spezialisierten Disziplinen vorübergehend oder ständig
+einen kantonalen Charakter zuerkennen.
+2
+Das Departement bezeichnet auf Vorschlag des GNW die Chefärzte
+und/oder die Direktoren der Disziplinen mit kantonalem Charakter.
+3
+Der Staatsrat präzisiert in einer spezifischen Verordnung den allgemeinen
+Auftrag, die Aufgaben, die Organisation und die Funktionsweise, die Finanzierung und die Modalitäten der Zusammenarbeit der kantonalen Disziplinen
+innerhalb des oder mit dem GNW.
 Art. 10
-Besondere Modalitäten
+Delegierte Tätigkeiten
 1
-Die Kommission für Gesundheitsplanung muss zu sämtlichen in den Spitalbudgets und in den Budgets der an Spitäler angegliederten medizinischtechnischen Institute aufgeführten Investitionsausgaben ihre Stellungnahme
-abgeben.
+Der Staatsrat kann im Rahmen der Gesundheitsplanung vorübergehend oder
+ständig die Ausführung bestimmter medizinischer Tätigkeiten oder Tätigkeiten auf dem Gebiet der Volksgesundheit, die insbesondere auf spezifischen
+gesetzlichen Bestimmungen basieren, Spitälern oder Spitälern angegliederten
+medizinisch-technischen Instituten, die unter der Zuständigkeit des GNW
+stehen, oder anderen spezialisierten privaten oder öffentlichen Anstalten oder
+Einrichtungen delegieren.
 2
-Bei den Pflegeheimen für Betagte, den sozialmedizinischen Zentren und den
-Schulen werden gemäss den Richtlinien des Departements nur die wichtigeren
-Investitionen der Kommission unterbreitet.
+Die delegierten Tätigkeiten werden unter Aufsicht und Verantwortung des
+Staates ausgeführt.
+3
+Der Staatsrat ernennt die für die delegierten Tätigkeiten verpflichteten leitenden Ärzte und/oder Direktoren.
+2
+Der Staatsrat präzisiert in einer spezifischen Verordnung den allgemeinen
+Auftrag, die spezifischen Aufgaben, die Organisation und die Funktionsweise,
+die Finanzierung und die Modalitäten der Zusammenarbeit der delegierten
+Tätigkeiten innerhalb der oder mir den Anstalten und Einrichtungen.
 Art. 11
-Spitäler
-Den Spitälern sowie den an Spitäler angegliederten medizinisch-technischen
-Instituten wird für ihre Investitionsausgaben alljährlich ein Globalbudget zugeteilt.
+
+Privaten Unternehmen übertragene Spitaldisziplinen oder
+-tätigkeiten
+1
+Der Staatsrat kann im Rahmen der Gesundheitsplanung die Verwaltung gewisser Spitaldisziplinen oder -tätigkeiten privaten Unternehmen übertragen
+und entziehen.
+2
+Die an private Unternehmen übertragenen Spitaldisziplinen oder -tätigkeiten
+werden im Rahmen der Gesundheitsplanung mit Leistungsaufträgen bestimmt.
+Ihre Umsetzung wird mit einem Leistungsvertrag oder mit einer Vereinbarung
 
 810.10
--5Art. 12
-Pflegeheime
+-5bestimmt. Vorbehalten bleiben die allgemeinen Subventionsbedingungen und
+-modalitäten.
+3
+Allfällige Beziehungen zwischen dem GNW und diesen Unternehmen werden mit Vereinbarungen geregelt, die der Genehmigung durch das Departement unterliegen.
+Art. 12
+
+Anerkennung des gemeinnützigen Charakter / Modalitäten der
+Gewährung und des Entzugs
 1
-Die Investitionsausgaben der Pflegeheime für Betagte werden ab einer Höhe
-von 500 000 Franken (Stand am 1. Januar 1997) durch den Kanton subventioniert.
+Der Staatsrat kann die Krankenanstalten und -institutionen als gemeinnützig
+anerkennen, die namentlich die kantonale Gesundheitsplanung beachten und
+nicht gewinnorientiert sind. Die Anerkennung des gemeinnützigen Charakters
+kann sich auf ihre gesamte Tätigkeit oder auf einen Teil davon beziehen.
 2
-Die übrigen, nicht subventionierten Investitionsausgaben sowie die Investitionsausgaben, die weniger als 500 000 Franken betragen, können in der Bilanz
-aktiviert und alljährlich in der Betriebsrechnung amortisiert werden.
+Die Anstalten und Institutionen, deren gemeinnütziger Charakter anerkannt
+wurde, müssen insbesondere folgende Bedingungen erfüllen:
+a) ihren Aufträgen entsprechend und gemäss Gesundheitsplanung und Gesundheitsgesetz alle Patienten aufnehmen;
+b) die im GKAI, in der vorliegenden Verordnung und in den Richtlinien des
+Departements festgelegten allgemeinen Subventionsbedingungen respektieren;
+c) sonstige allfällige Aufgaben wahrnehmen, die ihnen vom Staatsrat auf
+Basis der Bedürfnisse der Bevölkerung, gemäss dem GKAI oder dem Gesundheitsgesetz erteilt werden, wie zum Beispiel die Beteiligung an einem
+Bereitschafts- oder durchgehenden Notfalldienst.
+3
+Das Gesuch um Anerkennung wird vom Departement behandelt, welches es
+der Planungskommission zur Vormeinung unterbreiten kann.
+4
+Die Anerkennung des gemeinnützigen Charakters kann jederzeit suspendiert
+oder entzogen werden, insbesondere wenn:
+a) die Anstalt oder die Institution die im Rahmen der Gewährung der Anerkennung gestellten Bedingungen nicht mehr einhält;
+b) die Sicherheit der Patienten gefährdet ist;
+c) schwerwiegende Verstösse gegen die Gesundheitsgesetzgebung festgestellt
+werden.
+5
+Das Departement kann Richtlinien erlassen, welche die einzureichenden
+Unterlagen zur Anerkennung des gemeinnützigen Charakters bestimmen.
+
+3. Abschnitt: Finanzierung des GNW
 Art. 13
-Sozialmedizinische Zentren
-1
-Die Investitionsausgaben der sozialmedizinischen Zentren werden in die
-Bilanz aufgenommen und alljährlich in der Betriebsrechnung zu einem vom
-Departement bestimmten Satz amortisiert.
-2
-Diese Amortisierungen werden im Rahmen des Überschusses der berücksichtigten Betriebsausgaben zu 50 Prozent subventioniert.
-Art. 14
-Ausbildung
-Die Investitionsausgaben der Schulen und der Ausbildungsprogramme für
-nichtmedizinische Gesundheitsberufe werden in der Bilanz aktiviert und alljährlich in der Betriebsrechnung zu einem vom Departement bestimmten Satz
-amortisiert.
-Art. 15
-Betriebsausgaben
-1
-Für die verschiedenen Kategorien von Krankenanstalten und -institutionen
-können Führungs- und Finanzierungsinstrumente in der Form von Globalbudgets vorgesehen werden. Mit dem Globalbudget wird der im Rahmen der
-Subventionierung berücksichtigte Maximalbetrag festgelegt.
-2
-Die ausgewogene Verteilung der Budgets auf die verschiedenen Anstalten
-wird nach folgenden Kriterien vorgenommen: ausgeführte Tätigkeit (casemix); Einzugsgebiet; Patientenflüsse, sowie andere relevante Punkte. Für spezifische Aufgaben, die einer Krankenanstalt oder -institution zugewiesen werden, können pauschale Subventionen bewilligt werden.
-3
-Nach Prüfung der Schlussabrechnung werden die im Rahmen der Subventionierung berücksichtigten Ausgaben festgelegt. Diese Ausgaben müssen im
-Budgetverfahren vorgesehen und anerkannt worden sein.
-Art. 16
-Medizinisch-technische Institute
-1
-Der Kanton kann sich bis zu 40 Prozent der berücksichtigten Ausgaben an
-den Betriebsausgaben der an Spitäler angegliederten medizinisch-technischen
-Institute beteiligen. Der subventionierte Betrag ist gegebenenfalls durch den
-Staatsrat im Budget festzusetzen.
-2
-Die Beziehungen zwischen dem Staat und den an Spitäler angegliederten
-medizinisch-technischen Instituten werden durch Verträge oder Leistungsaufträge geregelt.
-Art. 17
-Spezialisierungen mit kantonalem Charakter
-1
-Die Beteiligung des Kantons an den Betriebsausgaben von Spezialisierungen
-mit kantonalem Charakter beträgt 50 Prozent der gemäss Bundesgesetzgebung
-anrechenbaren Kosten der Allgemeinabteilung.
+Definitionen
+Im Sinne der vorliegenden Verordnung bedeuten:
+Budget: voraussichtlicher Betrag der Ausgaben und Einnahmen der verschiedenen Tätigkeitsbereiche;
+anrechenbare Kosten: nach der Bundesgesetzgebung definierte Betriebsausgaben;
+Investitionskosten: Ausgaben für Anlagen im Sinne der Bundesgesetzgebung;
+berücksichtigte Ausgaben: für die finanzielle Beteiligung des Kantons berücksichtigte Ausgaben:
 
 810.10
--62
-
-Die Beteiligung des Kantons an den Betriebskosten der Spezialisierungen
-mit kantonalem Charakter in den an Spitäler angegliederten medizinischtechnischen Instituten kann in der Form von Pauschalsubventionen erfolgen,
-deren Höhe je nach Leistungsauftrag und gemäss den Richtlinien des Departements festgesetzt wird.
+-6a) die Ausgaben im Zusammenhang mit der Gesundheitsplanung und mit den
+vom Staatsrat erteilten Leistungsaufträgen, die vom Departement nach Artikel 9 GKAI genehmigt wurden;
+b) den berücksichtigten Ausgaben gleichgestellt sind die Ausgaben im Zusammenhang mit der Gesundheitsplanung, die nicht in den Budgets vorgesehen sind, die jedoch durch zusätzliche Einnahmen gedeckt sind, insbesondere wegen einer Fallzahl, die höher ist als im Budget vorgesehen;
+nicht berücksichtigte Ausgaben: Ausgaben, für die eine finanzielle Beteiligung des Kantons ausgeschlossen ist;
+Finanzierung: finanzielle Beteiligung der Versicherer und des Kantons gemäss
+der relevanten Bundesgesetzgebungen (Krankenversicherung, Unfallversicherung, Invalidenversicherung, Militärversicherung, etc. ) und des Gesetzes über
+die Krankenanstalten und -institutionen;
+KVG-Spitalpauschalen: Pauschalen, die pro Tag, pro Abteilung, pro Pathologie oder in anderer Form auf der Grundlage der anrechenbaren Kosten festgelegt werden;
+anwendbare KVG-Spitalpauschalen: geltende Pauschalen, die vom Staatsrat
+oder auf Beschwerde hin vom Bundesrat genehmigt oder festgelegt wurden.
+Art. 14
+Berücksichtigte und nicht berücksichtigte Ausgaben
+1
+Die Subventionierung bezieht sich ausschliesslich auf die berücksichtigten
+Ausgaben.
+2
+Das Departement bestimmt die nicht berücksichtigten Ausgaben des GNW
+bei der Prüfung des Budgets sowie bei der Prüfung der Rechnung des GNW.
 3
-Die Beziehungen zwischen dem Staat und den Einrichtungen, denen der
-Staatsrat Dienste mit kantonalem Charakter zugewiesen hat, werden durch
-Verträge oder durch Leistungsaufträge geregelt.
+Das Departement bringt die nicht berücksichtigten Ausgaben von der ordentlichen kantonalen Beteiligung in Abzug.
+Art. 15
+Kontrollorgan des GNW
+1
+Das Kontrollorgan des GNW wird vom Staatsrat bezeichnet.
+2
+Es untersucht die Finanzen des GNW mit dem Ziel, die Wahrheit, Genauigkeit und Klarheit gemäss den geltenden Normen und der vorliegenden Verordnung zu überprüfen.
+3
+Es unterbreitet jährlich einen detaillierten Bericht an den Verwaltungsrat des
+GNW, der insbesondere die Feststellungen zur Rechnung, zum internen Kontrollsystem sowie zur Durchführung und zum Resultat der Kontrolle enthält.
+4
+Es unterbreitet jährlich einen schriftlichen Bericht an den Staatsrat mit einer
+Zusammenfassung des Resultats der Revision, seiner Meinung zur Führung
+des GNW sowie zu den Finanzen und zu deren Rechtmässigkeit gemäss geltender Gesetzgebung. Es empfiehlt die Genehmigung der Jahresrechnung mit
+oder ohne Vorbehalt oder deren Rückweisung.
+Art. 16
+Interne Revision
+1
+Das GNW baut ein internes Revisionsorgan auf, das insbesondere damit
+beauftragt ist, die Risikomanagement-, Kontroll- und Geschäftsleitungsprozesse systematisch und methodisch zu evaluieren und Vorschläge zur Stärkung deren Effizienz zu erarbeiten.
+
+810.10
+-72
+
+Das GNW informiert das Departement regelmässig über die Feststellungen
+und Vorschläge des internen Revisionsorgans.
+Art. 17
+Kontrolle durch den Staatsrat
+1
+Der Staatsrat übt die Aufsicht über das GNW aus und prüft durch das zuständige Departement namentlich die Umsetzung der Planung, die Ausführung der Leistungsaufträge und -verträge und die finanzielle Beteiligung des
+Staates. Er kann externe Experten beiziehen.
+2
+Der Staatsrat legt alljährlich im Rahmen des Budgets die personellen und
+finanziellen Mittel fest, die für die Kontrollen des GNW erforderlich sind.
 Art. 18
-Pflegeheime
-Die Ausgaben für Pflegeleistungen, die zugunsten von Betagten in Pflegeheimen erbracht werden, sind bei der Subventionierung zu berücksichtigen. Diese Ausgaben werden mittels einer analytischen Abrechnung ermittelt, welche
-alljährlich durch die Pflegeheime gemäss Richtlinien des Departements zu
-erstellen ist.
+Kontenplan
+Der finanzielle und analytische Kontenplan entspricht den Anforderungen der
+Bundesgesetzgebung und den Empfehlungen des Dachverbandes der Spitäler
+H+. Die bedeutsamen Änderungen des Kontenplans sowie der Praktiken der
+Finanzbuchhaltung und der Kostenrechnung werden dem Departement zur
+Genehmigung vorgelegt.
 Art. 19
-Sozialmedizinische Zentren
-Die sozialmedizinischen Zentren erhalten ein Globalbudget, welches 50 Prozent des Überschusses der berücksichtigten Betriebsausgaben deckt. Die definitive Beteiligung des Kantons wird nach Genehmigung der Rechnung festgelegt.
+Betriebsbudget
+1
+Das GNW erstellt bis zum 30. April zuhanden des Departements ein Betriebsrahmenbudget mit allen erforderlichen Belegen. Das Rahmenbudget
+weist die Beteiligung der öffentlichen Hand und jene der Krankenversicherer
+und anderer Garanten sowie die sonstigen Einnahmen je gesondert aus.
+2
+Das GNW erstellt bis zum 30. August ein provisorisches detailliertes Betriebsbudget (unter Einschluss eines Tätigkeitsbudgets pro Sektor) und bis
+zum 30. November ein definitives detailliertes Betriebsbudget.
+3
+Das definitive Budget für die Subventionierung wird nach der Unterzeichnung der Tarifverträge erstellt und dem Departement zur Genehmigung vorgelegt.
+4
+Das Departement präzisiert mit Richtlinien die Struktur und den Detailgrad
+des vom GNW vorzulegenden Betriebsbudgets.
 Art. 20
+Investitionsbudget
+1
+Das GNW erstellt bis zum 30. April zuhanden des Departements für vier
+Jahre ein Investitionsrahmenbudget für die Infrastrukturen und Einrichtungen
+mit den erforderlichen Belegen.
+2
+Das GNW erstellt bis zum 30. August ein jährliches Investitionsdetailbudget
+für die Infrastrukturen und Einrichtungen. Dieses Budget wird vom Departement der kantonalen Kommission für Gesundheitsplanung zur Stellungnahme
+unterbreitet.
+3
+Das definitive Investitionsbudget wird vom Kanton nach der Stellungnahme
+der kantonalen Kommission für Gesundheitsplanung genehmigt.
+Art. 21
+Modalitäten der Subventionszahlungen
+1
+Die Investitionssubventionen werden je nach durchgeführten Investitionen
+und Fortschreiten der Arbeiten in Form von Akontozahlungen an das GNW
+ausgezahlt. Der Restbetrag wird nach Genehmigung der Schlussabrechnung
+
+810.10
+-8überwiesen. Die jährlichen Rückerstattungsanträge werden vom GNW bis
+zum 30. November eingereicht.
+2
+Die Betriebssubventionen werden in monatlichen Akontozahlungen an das
+GNW ausbezahlt. Der Restbetrag wird nach Genehmigung der Subventionsabrechnungen festgesetzt.
+3
+Sofern es die Umstände rechtfertigen, insbesondere beim Fehlen eines Tarifvertrags, kann der Staatsrat die Subventionsanzahlungen vorzeitig gewähren.
+Art. 22
+Genehmigung der Ergebnisse
+1
+Das Departement genehmigt die Verwendung der Betriebsgewinne des
+GNW oder lehnt sie ab. Im Falle der Ablehnung wegen Nichtbeachtung der
+Planung und der Subventionsgrundsätze bleibt Artikel 47 dieser Verordnung
+vorbehalten.
+2
+Im Falle eines defizitären Rechnungsjahres schlägt das GNW dem Departement Massnahmen für die Deckung der Betriebsverluste zur Genehmigung
+vor.
+3
+Falls die Verlustvorträge in der Bilanz drei Prozent des jährlichen Betriebsbudgets übersteigen, muss der darüber hinausgehende Betrag vom nächstfolgenden Jahr an finanziert werden.
+Art. 23
+Beteiligung des Kantons an den Investitionsausgaben
+1
+Die Investitionsausgaben werden vom Kanton gemäss Bundesgesetzgebung
+übernommen.
+2
+Die Investitionsausgaben des GNW sowie die Investitionsausgaben für die
+Disziplinen mit kantonalem Charakter, die delegierten Tätigkeiten und die
+vom Departement anerkannten gemeinnützigen Leistungen werden nach Prüfung der definitiven Abrechnungen festgesetzt.
+3
+Die Investitionsausgaben können dem GNW in Form von Globalbeträgen
+gewährt werden.
+Art. 24
+Beteiligung des Kantons an den Betriebsausgaben
+1
+Die Beteiligung des Kantons an den Betriebsausgaben in Form von Tagespauschalen, Pauschalen nach Abteilung, nach Pathologie oder in irgendeiner
+anderen Form wird unter Berücksichtigung der im KVG vorgesehenen Beteiligung der Krankenversicherer und der anderen Garanten festgelegt.
+2
+Die definitive Beteiligung des Kantons für den stationären Bereich KVG
+wird unter Berücksichtigung der eventuellen Abweichungen der Tätigkeiten
+gemäss der Verordnung vom 20. Dezember 2006 über die Abweichungen der
+Tätigkeiten des Gesundheitsnetzes Wallis bestimmt. Die definitive Beteiligung des Kantons wird separat für den Walliser Teil des Spitals Chablais und
+für das GNW festgesetzt.
+Art. 25
+
+Betriebsausgaben / Beteiligung des Kantons und der KVGVersicherer
+1
+Die Beteiligung der Krankenversicherer an den Betriebsausgaben ist im
+KVG festgelegt.
+
+810.10
+-92
+
+Für den stationären Bereich deckt die Beteiligung des Kantons an den Betriebsausgaben des GNW den Restbetrag der anwendbaren Pauschalen.
+3
+Für das geriatrische Tagesspital deckt die Beteiligung des Kantons an den
+Betriebsausgaben des GNW den Restbetrag der anwendbaren Pauschalen.
+4
+Für das psychiatrische Ambulatorium und das Tagesspital der psychiatrischen und psychogeriatrischen Spitäler ohne die Liaisonpsychiatrie, deckt der
+Kanton die berücksichtigten Ausgaben, die nicht von den Krankenversicherern oder von anderen Versicherern übernommen werden können.
+5
+Für den Bereich der Wartebetten beträgt die Beteiligung des Kantons 65
+Prozent der den Versicherern und den Patienten in Rechnung gestellten Summe.
+6
+Der definitive Betrag der kantonalen Beteiligung wird dem GNW nach der
+Rechnungsprüfung durch das Departement bekannt gegeben.
+Art. 26
+Allfällige Zusatzbudgets
+Sofern es sich nicht um laufende Ausgaben handelt, deren Entwicklung mit
+der erforderlichen Sorgfalt verfolgt werden kann, hat das GNW die Möglichkeit, im laufenden Rechnungsjahr im Bedarfs- oder Notfall oder bei Unvorhersehbarkeit beim Departement ein Zusatzbudget zu beantragen. Das Departement entscheidet über die Annahme oder Ablehnung dieser Anträge. Gegebenenfalls übermittelt es sie nach den geltenden Verfahren an den Staatsrat
+oder an den Grossen Rat.
+Art. 27
+Änderung der Anzahl KVG-Fälle oder -Tage
+Jede Änderung von mehr als drei Prozent der Gesamtzahl KVG-Fälle oder tage gegenüber dem vom Departement genehmigten Budget muss vom GNW
+während des Rechnungsjahres gerechtfertigt und gemeldet werden.
+Art. 28
+Tarifverträge
+1
+Vor ihrer Genehmigung durch den Staatsrat werden die zwischen dem GNW
+und den Krankenversicherern ausgehandelten Tarifverträge nach KVG der
+Konventionskommission zur Stellungnahme unterbreitet.
+2
+Die Kommission gibt auch ihre Stellungnahme ab zu den Entscheiden, die
+beim Fehlen eines Tarifvertrags zu treffen sind.
+Art. 29
+
+Betriebsausgaben für Patienten anderer Sozialversicherungen als
+der Krankenversicherung
+Für Patienten, die im Kanton wohnhaft sind und Leistungen von anderen Sozialversicherungen als der Krankenversicherung (Unfallversicherung, Invalidenversicherung, Militärversicherung, etc.) beziehen, finanziert der Kanton
+den Restbetrag der anwendbaren Pauschale.
+Art. 30
+Disziplinen mit kantonalem Charakter
+Die Beteiligung des Kantons an den berücksichtigten Betriebsausgaben der
+Disziplinen mit kantonalem Charakter umfasst die nicht von den Versicherungen übernommenen anrechenbaren Kosten.
+
+810.10
+- 10 Art. 31
+Delegierte Tätigkeiten
+Die Beteiligung des Kantons an den berücksichtigen Betriebskosten umfasst
+die berücksichtigten Ausgaben im Sinne der vorliegenden Verordnung.
+Art. 32
+Gemeinnützige Leistungen
+Die Beteiligung des Kantons an den berücksichtigten Betriebskosten der gemeinnützigen Leistungen umfasst, je nach verfügbaren Mitteln, die anrechenbaren Kosten, die nicht von den Versicherern übernommen werden.
+Art. 33
+Pilotprojekte
+1
+Im Rahmen der Gesundheitsplanung, seiner finanziellen Zuständigkeiten und
+der verfügbaren Mitteln kann das Departement dem GNW eine finanzielle
+Beteiligung für Pilotprojekte gewähren, die insbesondere die Einführung von
+Instrumenten zur Messung, Analyse und Beeinflussung der Pflegequalität, der
+Patientensicherheit und der Angemessenheit der Leistungen betreffen.
+2
+Das Departement legt nach Rücksprache mit dem GNW den Satz fest und
+präzisiert mit Richtlinien die Modalitäten der Subventionierung der Pilotprojekte, an denen sich das GNW beteiligen muss.
+3
+Die Pilotprojekte unterliegen einer regelmässigen Evaluation.
+4
+Nach Evaluation entscheidet das Departement über die generelle Einführung
+dieser Instrumente in den Spitälern und medizinisch-technischen Instituten des
+GNW.
+Art. 34
+Kosten für Lehre und Forschung
+Die Kosten für Lehre und Forschung im Sinne von Artikel 49 Absatz 1 KVG
+werden gemäss den gesetzlichen Bestimmungen vom Kanton finanziert.
+Art. 35
+Geschäftsbericht, Jahresrechnung und Subventionsabrechnung
+Bis zum 30. April jedes Jahres legt das GNW einen Geschäftsbericht, alle
+Jahres- und Kostenrechnungen, einen Revisionsbericht und die Formulare für
+die Subventionierung vor.
+
+4. Abschnitt:
+
+Finanzierung der Alters- und Pflegeheime, der
+sozialmedizinischen Zentren und der anderen
+Krankenanstalten oder -institutionen
+
+Art. 36
+Alters- und Pflegeheime (APH): Investitionsausgaben
+1
+Die Beteiligung des Kantons an den Investitionsausgaben der APH beläuft
+sich auf 30 Prozent der berücksichtigten Ausgaben.
+2
+Die Investitionsausgaben der APH werden ab einem Betrag von 500'000
+Franken pro Projekt vom Kanton subventioniert.
+3
+Der Restbetrag der nicht subventionierten Investitionsausgaben und Investitionsausgaben unter 500'000 Franken können in der Bilanz aktiviert und gemäss den Richtlinien über die Rechnungsführung der Alters- und Pflegeheime
+jährlich abgeschrieben werden.
+
+810.10
+- 11 4
+
+Bedeutende Investitionen werden gemäss deren Richtlinien der Kommission
+für Gesundheitsplanung zur Stellungnahme unterbreitet.
+5
+Die Investitionssubventionen werden nach Massgabe des Fortschritts der
+Arbeiten ausbezahlt. Der Restbetrag wird nach der Genehmigung der Schlussabrechnung unter Vorbehalt der Budgetplanung des Kantons gewährt.
+Art. 37
+Sozialmedizinische Zentren (SMZ): Investitionsausgaben
+1
+Die Beteiligung des Kantons an den Investitionsausgaben der sozialmedizinischen Zentren beläuft sich auf 50 Prozent der berücksichtigten Ausgaben.
+Der Rest geht zu Lasten der Gemeinden, mit Ausnahme der Investitionen, die
+über die Betriebsrechnung finanziert werden.
+2
+Die Bedingungen und Modalitäten der Gewährung und Auszahlung der Subventionen werden in Richtlinien des Departements definiert. Diese legen insbesondere die Grenze von bedeutenden Investitionen fest, welche der Kommission für Gesundheitsplanung zur Stellungnahme unterbreitet werden müssen.
+Art. 38
+Alters- und Pflegeheime: Betriebsausgaben
+1
+Die Beteiligung des Kantons an den Betriebsausgaben der Alters- und Pflegeheime beläuft sich auf maximal 30 Prozent der berücksichtigten Ausgaben
+für die Pflege der betagten Personen auf der Grundlage periodischer Prüfung
+und gemäss der Planung.
+2
+Die berücksichtigten Ausgaben der Alters- und Pflegeheime werden auf
+Grund der jährlich gemäss den Richtlinien des Departements vorgelegten Abrechnung festgesetzt.
+3
+Die Modalitäten der Verteilung der Betriebssubventionen für die Alters- und
+Pflegeheime werden in Richtlinien des Departements definiert. Diese bestimmen Kriterien wie die Tätigkeitsbasis, die versorgte Bevölkerung, die Bettenzahl, die Lohnsumme, die Anzahl Pensionäre oder andere relevante Grössen.
+4
+Die Anzahlungen für die Betriebssubventionen werden vierteljährlich überwiesen. Die Restbeträge werden nach Genehmigung der Abrechnungen überwiesen.
+Art.39
+Sozialmedizinische Zentren: Betriebsausgaben
+1
+Die Beteiligung des Kantons an den Betriebsausgaben der sozialmedizinischen Zentren beläuft sich auf 62,5 Prozent des berücksichtigten Ausgabenüberschusses. Der Rest geht zu Lasten der Gemeinden.
+2
+Die Anzahlungen für die Betriebssubventionen werden vierteljährlich überwiesen. Die Restbeträge werden nach Genehmigung der Abrechnungen überwiesen.
+3
+Die Gemeindesubventionen werden regelmässig und grundsätzlich nach
+denselben Modalitäten wie die Subventionen des Kantons überwiesen.
+Art. 40
 Übrige Anstalten und Institutionen
 1
-Das Departement legt unter Berücksichtigung der zur Verfügung stehenden
-Budgetmittel sowie der durch den Staatsrat genehmigten oder beschlossenen
-Planungsarbeiten den Subventionierungssatz und die Subventionierungsmodalitäten der übrigen Krankenanstalten und -institutionen, insbesondere der regionalen Gesundheitsnetzen und der übrigen Pflegeeinrichtungen für Betagte
-oder anderer Krankenanstalten und -institutionen fest.
-2
-Die Subventionierung der übrigen Anstalten oder Institutionen erfolgt in
-einer ersten Etappe in der Form von Pilotprojekten. Sobald nach einer Evaluation die Zweckmässigkeit der Subventionierung dieser übrigen Anstalten oder
-Institutionen unter Beweis gestellt worden ist, unterbreitet das Departement
-dem Staatsrat Vorschläge über den Subventionierungssatz und die Subventionierungsmodalitäten. Dabei entscheidet der Staatsrat fallweise.
-Art. 21
-Ausbildung
-Die Subventionierung der Schulen und Ausbildungsprogramme für nichtmedizinische Gesundheitsberufe erfolgt mittels einem jährlichen Globalbudget,
-welches den Überschuss der berücksichtigten Betriebsausgaben deckt.
-Art. 22
-Auszahlung der Subventionen
-1
-Die Subventionen zugunsten von Arbeiten mit Investitionscharakter werden
-kontinuierlich, parallel mit dem Fortschreiten der Arbeiten ausbezahlt. Der
-Saldo wird nach Genehmigung der Abschlussrechnung ausbezahlt.
-2
-Je nach Umfang der zugesprochenen Budgets werden den Krankenanstalten
-und -institutionen viertel- oder halbjährliche Anzahlungen an die Subventionierung der Betriebsausgaben überwiesen. Der Saldo wird im folgenden Jahr
-nach der Genehmigung der Rechnung überwiesen.
+Im Rahmen der Gesundheitsplanung kann der Staatsrat andere Krankenanstalten oder -institutionen als gemeinnützig anerkennen und/oder ihnen Aufträge erteilen:
 
 810.10
--73
-
-Die Subventionen der Gemeinden an die Investitions- und Betriebskosten
-werden regelmässig und grundsätzlich in Übereinstimmung mit den für die
-kantonalen Subventionen geltenden Modalitäten ausbezahlt.
-4
-Die Gemeinden erhalten eine detaillierte Aufstellung ihrer Beteiligung nach
-Einreichen der jährlichen Abschlussrechnung durch die Krankenanstalten und
--institutionen.
-
-4. Kapitel: Anwendung des KVG
-Art. 23
-Entscheide und Richtlinien
-Die Entscheide und Richtlinien des Staatsrates sowie des Departements
-betreffend Tarife und Verträge haben den Vollzug des KVG zum Gegenstand,
-namentlich:
-a) die Art und Weise, mit welcher die den Patienten und den Versicherern
-überwälzten Kosten der Krankenanstalten und -institutionen abgerechnet
-werden (Tagespauschale, Kopfpauschale, Fallpauschale, Pauschale je nach
-Krankheit, Verrechnung der einzelnen Tätigkeiten oder andere Formen);
-b) die Höhe der Tarife sowie die Festlegung der Modalitäten, die eine Überwälzung der Betriebsausgaben aller subventionierten Spitäler und kantonalen Krankenanstalten auf die Versicherer gemäss dem vom KVG vorgesehenen Prozentsatz ermöglichen.
-Art. 24
-Liste
-Der Staatsrat erstellt eine Liste der Spitäler und der Pflegeheime gemäss Artikel 39 KVG.
-Art. 25
-Konventionskommission
-1
-Sämtliche Verträge zwischen Versicherern und Leistungserbringern, die dem
-KVG unterstehen, müssen der Konventionskommission unterbreitet werden,
-bevor sie dem Staatsrat zwecks Genehmigung weitergeleitet werden.
+- 12 a) Koordinationsstrukturen auf regionaler Ebene,
+b) Zwischenstrukturen zwischen den SMZ und den APH (Einheiten für Kurzaufenthalter, Wohnungen mit sozialmedizinischer Betreuung, Tagesheime,
+etc.), bevor eine spezifische Gesetzgebung in Kraft tritt.
+c) sowie besonderen Einrichtungen oder Institutionen, deren Schaffung oder
+Betrieb von der Bundesgesetzgebung, insbesondere den Bestimmungen des
+Zivilgesetzbuches über den fürsorgerischen Freiheitsentzug und des Jugendstrafrechts (Art. 39 GKAI), vorgeschrieben werden.
 2
-Auch wenn kein Vertrag vorhanden ist, gibt die Konventionskommission
-eine Stellungnahme über die zu treffenden Massnahmen ab.
-
-5. Kapitel: Besondere Bestimmungen für die Spitäler
-Abschnitt 1: Finanzierungsmodus
-Art. 26
-Anstalten für Akutpflege
-1
-Die Tarife der Spitäler für Akutpflege werden in der Form von Fallpauschalen festgelegt. Dabei bildet die Festlegung von pathologiebezogenen Pauschalen oder anderer Formen von Pauschalen die mittelfristige Zielsetzung.
-2
-Die Durchschnittspauschalen werden aufgrund der anrechenbaren Kosten
-gemäss Kostenstellenrechnung der Spitäler für Akutpflege ermittelt.
+Der Kanton kann sich an den berücksichtigten Ausgaben der im vorangehenden Absatz genannten anderen Anstalten oder Institutionen beteiligen, soweit
+deren Subventionierung nicht durch andere spezifische Gesetzesbestimmungen gerege lt ist.
 3
-Der Pauschalbetrag ist grundsätzlich in sämtlichen Spitäler der Akutpflege
-gleich hoch.
-4
-Für spezialisierte medizinische Tätigkeiten können besondere Pauschalen
-festgelegt werden.
-
-810.10
--8Art. 27
-Globalbudget
-1
-Die Spitäler erstellen ihr Betriebsbudget, wobei sie dafür sorgen, dass die
-prognostizierten Ausgaben durch die Einnahmen gedeckt werden.
-2
-Die Anzahl von stationären Fällen wird im gegenseitigen Einvernehmen mit
-der Dienststelle für Gesundheitswesen festgelegt. Dabei werden die anrechenbaren Kosten dieser Leistungen untersucht. Jede Überschreitung der Anzahl
-Fälle von über 3 Prozent im Vergleich zur Gesamtzahl der im Rahmen des
-Jahresbudgets vorgesehenen Fälle ist zu rechtfertigen und innert kürzester
-Frist der Dienststelle für Gesundheitswesen zu melden.
-3
-Zur Festlegung des kantonalen Globalbudgets im Sinne der Bestimmungen
-des KVG, aufgrund dessen der Anteil der Versicherer und der öffentlichen
-Gemeinwesen festgelegt wird, werden die den Anstalten der Akutpflege anrechenbaren Kosten zusammengefasst. Das Globalbudget ist für die Festlegung des Anteils der Versicherer und der öffentlichen Gemeinwesen bestimmt.
-4
-Durch die vorangehende durch ein Spital, von zuverlässigen und durch eine
-externe Instanz validierten, medizinischen Statistiken, kann das Departement
-im Verhältnis zur durchschnittlichen Schwere der in demselben Spital behandelten Fälle Korrekturen an seinem Globalbudget vornehmen.
-
-Abschnitt 2: Beteiligung des Kantons und der Gemeinden
-Art. 28
-Gegenstand
-1
-Die finanzielle Beteiligung des Kantons und der Gemeinden in Zusammenhang mit dem KVG und mit der kantonalen Gesundheitsgesetzgebung bezieht
-sich lediglich auf:
-– die Kosten für die stationären Patienten;
-– die Kosten für die teilstationären Patienten;
-– die Kosten für die Patienten, welche andere Sozialversicherer als das KVG
-beziehen.
-2
-Die Beteiligung des Kantons und der Gemeinden wird nach Anhörung der
-Spitäler durch das Departement festgelegt.
-Art. 29
-Stationäre Patienten
-1
-Die Beteiligung des Kantons und der Gemeinden bezieht sich auf die anrechenbaren Kosten der stationären Patienten, Kantonseinwohner, welche in der
-allgemeinen Abteilung im Sinne des KVG behandelt werden.
-2
-Der Kanton zu 40 Prozent und die Gemeinden zu 10 Prozent finanzieren zu
-50 Prozent die aus den Pauschalen resultierenden, anrechenbaren Kosten. Die
-Beteiligung des öffentlichen Gemeinwesens wird festgelegt, indem der vereinbarte Pauschalbetrag durch die Anzahl von Fällen multipliziert wird, welche im Rahmen der Subventionierung bei der Kontrolle der Rechnung anerkannt werden. Dabei werden die Spitäler angehört.
-3
-In bezug auf die kantonalisierten Disziplinen finanziert der Kanton zu 50
-Prozent die aus den Pauschalen resultierenden, anrechenbaren Kosten der
-Leistungen.
-
-810.10
--9Art. 30
-Teilstationäre Patienten / Definition / Abgrenzung
-1
-Die Beteiligung des Kantons und der Gemeinden bezieht sich auf die Kosten
-der teilstationären Spitalpflege, welche den KVG-Patienten in subventionierten Spitälern sowie in kantonalen Anstalten erteilt wird.
-2
-Die teilstationäre Spitalpflege umfasst die Pflege und die medizinischchirurgischen Leistungen, welche für Patienten mit einer Spitalbehandlung
-von weniger als 24 Stunden (Tagesspital oder Tagesklinik) bestimmt sind und
-den Rückgriff auf die Spitalinfrastruktur erfordern.
-3
-Das Departement erstellt und aktualisiert im Einvernehmen mit den Partnern
-die Liste der Pflege und der medizinisch-chirurgischen Leistungen, welche
-teilstationäre Spitalpflege umfassen. Bei Bedarf erstellt es diesbezüglich
-Richtlinien.
-Art. 31
-Teilstationäre Spitalpflege / Subventionierung / Tarife
-1
-Der Kanton zu 40 Prozent und die Gemeinden zu 10 Prozent finanzieren
-50 Prozent:
-– der Kosten der Pflege und der medizinisch-chirurgischen Leistungen, welche auf der Liste des Departementes aufgeführt sind und in den Anstalten
-für Akutpflege durchgeführt werden;
-– der Kosten für die Pflege und für die Leistungen des Tagesspitals, welche in
-den Anstalten oder Abteilungen für Chronischkranke oder Geriatrie erteilt
-werden.
-2
-Der Kanton finanziert 50 Prozent der Kosten für die Pflege und für die Leistungen des psychiatrischen Beratungsdienstes und des Tagesspitals der psychiatrischen und psychogeriatrischen Anstalten.
-3
-Die Leistungserbringer und die Versicherer legen auf dem Vertragswege die
-Tarife für die Rückvergütung der teilstationären Spitalpflege fest.
-Art. 32
-
-Patienten, welche Leistungen der anderen Sozialversicherer als
-das KVG beziehen
-Der Kanton zu 20 Prozent und die Gemeinden zu 5 Prozent finanzieren
-25 Prozent der in Rechnung gestellten und vereinbarten Kosten in bezug auf
-die Patienten mit Wohnort im Kanton, welche Leistungen von anderen Sozialversicherer als das KVG beziehen.
-
-Abschnitt 3: Zuteilung der Ergebnisse
-Art. 33
-Betriebsrechnung
-1
-Die Finanzrechnung zeigt das Gesamtergebnis jeder Anstalt auf.
-2
-Die Kostenrechnung bezweckt eine genauere Erfassung der Ausgaben der
-Einnahmen sowie der separaten Ergebnisse der verschiedenen Spitaltätigkeitsbereiche, insbesondere in den nachfolgenden Bereichen:
-– stationäre Patienten, pro Abteilung,
-– Privatpatienten,
-– ambulante Patienten,
-– teilstationäre Patienten,
-– Nebenbetriebe.
-
-810.10
-- 10 3
-
-Die Kostenrechnung wird aufgrund der Kostenträgerrechnung mittelfristig
-die Kosten pro Fall ermitteln. Die Spitäler erlassen diesbezüglich Richtlinien
-sowie einen Kontenplan und unterbreiten diese der Dienststelle für Gesundheitswesen zur Genehmigung.
-Art. 34
-Nebenbetriebe
-Die Ergebnisse der Nebenbetriebe, insbesondere die Personalhäuser und das
-Parking, deren Rechnung separat von der Spitaltätigkeit geführt wird und welche vorangehend durch das Departement genehmigt worden sind, sind nicht
-Bestandteil des ordentlichen Betriebsergebnisses der Spitäler.
-Art. 35
-Gewinne
-1
-Die Spitalverbände sind im Rahmen der Gesundheitsgesetzgebung für die
-Verwendung der Betriebsgewinne zuständig.
-2
-Für die Verwendung der Betriebsgewinne des Walliser Zentrums für Pneumologie ist das Departement zuständig.
-Art. 36
-Verluste
-1
-Die Deckung der Betriebsverluste wird in der Bilanz jedes Spitals aufgeführt, wobei die Spitalverbände und im Falle des Walliser Zentrums für
-Pneumologie sowie der kantonalisierten Disziplinen der Kanton dafür zuständig sind.
-2
-Bei Verlusten darf der kumulierte und in die Bilanz vorgetragene Betrag 3
-Prozent des jährlichen Betriebsbudget nicht überschreiten. Beträge, welche
-diesen Grenzbetrag überschreiten, müssen durch den Spitalverband, beziehungsweise durch den Kanton in bezug auf das Walliser Zentrum für Pneumologie, bis Ende des nächsten Rechnungsjahres finanziert werden. Dieselbe
-Bestimmung wird durch das Departement für das Walliser Zentrum für Pneumologie und für die kantonalisierten Disziplinen angewendet.
-Art. 37
-Nicht berücksichtigte Ausgaben
-1
-Die nicht berücksichtigten Ausgaben werden von den Betriebsergebnissen
-nach deren Feststellung und spätestens anlässlich der Rechnungskontrolle
-durch das Departement ausgeschlossen. Sie werden gemäss den in Artikel 101
-des Gesetzes vorgesehenen Modalitäten durch die Gemeinden der betreffenden Spitalzone spätestens am Ende des nachfolgenden Rechnungsjahres übernommen.
-2
-Die nicht berücksichtigten Ausgaben werden bei der Festlegung der anrechenbaren Ausgaben nicht berücksichtigt, welche die Festlegung der Beträge
-der fachbereichspezifischen Fallpauschalen zu Lasten der Versicherer und der
-öffentlichen Gemeinwesen ermöglicht wird.
-Art. 38
-Saldi der Fonds zur Stabilisierung der Pauschalen
-Nach Vernehmlassung bei den Versicherern und der GEHVAL unterbreitet
-das Departement dem Staatsrat Vorschläge zur Verwendung und zur Aufteilung dieser Fonds:
-– des Fonds zur Stabilisierung der Pauschalen der Spitäler der Akutpflege
-(Stand per 31.12.1997/31.12.1998);
-
-810.10
-- 11 – des Fonds zur Stabilisierung der Pauschalen der übrigen Spitäler (Stand per
-31.12.1998/31.12.1999);
-– des kantonalen Ausgleichsfonds (Stand per 31.12.1999), welcher aufgrund
-der Richtlinien des Staatsrates vom 6. Mai 1998 betreffend die Verwendung
-der Jahresergebnisse der Spitäler für die Jahre 1998 und 1999 vorgesehen
-ist.
-
-Abschnitt 4: Psychiatrische Anstalten und Anstalten für Chronischkranke
-Art. 39
-1
-Solange das auf die Tagespauschale basierende System in Kraft ist, werden
-die jährlichen Ergebnisse der Spitäler oder Abteilungen für Chronischkranke,
-der kantonalen Psychiatrie- und Psychogeriatrieanstalten und der übrigen Anstalten in einen Fonds zur Stabilisierung der Pauschale pro Spital überwiesen.
-2
-Dieser Fonds ist in der Bilanz des Spitals aufgeführt. Dabei werden sie für
-die Spitäler mit anderen Tätigkeitsbereichen (Akutpflege, Psychiatriepflege,
-Psychogeriatriepflege) im Rahmen einer separaten Rubrik aufgeführt. Die
-jährliche Festlegung der Tagespauschalen erfolgt unter Berücksichtigung der
-Situation dieses Kontos (übertragene Gewinne oder Verluste). Jede anderweitige Verwendung dieses Fonds ist ausgeschlossen.
-Art. 40
-Leistungsaufträge
-1
-Der Staatsrat teilt jeder kantonalen Krankenanstalt mehrjährige Leistungsaufträge zu, die nach Bedarf aktualisiert werden.
-2
-Das Departement kann auch den übrigen Krankenanstalten und -institutionen Leistungsaufträge zuteilen.
+Der Satz und die Modalitäten der Subventionierung werden vom Staatsrat
+auf Antrag des Departements im Rahmen seiner finanziellen Zuständigkeit
+und des Voranschlags festgelegt.
 Art. 41
-Kontrolle und Sanktionen
+Pilotprojekte
 1
-Die Aufsicht über die subventionierten Krankenanstalten und -institutionen
-im Sinne von Artikel 129 des Gesetzes sowie deren Kontrolle obliegt dem
-Departement.
+Im Rahmen der Gesundheitsplanung, der finanziellen Zuständigkeit und des
+Voranschlags kann sich das Departement finanziell an Pilotprojekten von
+Alters- und Pflegeheimen, sozialmedizinischen Zentren und anderen Krankenanstalten oder -institutionen beteiligen, die insbesondere die Einführung
+von Instrumenten zur Messung, Analyse und Beeinflussung der Pflegequalität,
+der Patientensicherheit und der Angemessenheit der Leistungen sowie neue
+Formen der Betreuung oder Begleitung von betagten Personen in der Gemeinschaft, die Gesundheitsförderung und die Prävention betreffen.
 2
-Wenn die durchgeführten Kontrollen Widerhandlungen gegen die Gesetzgebung über die Subventionierung der Krankenanstalten und -institutionen aufzeigen, spricht der Staatsrat auf Antrag des Departementes die in Artikel 130
-des Gesetzes vorgesehenen Sanktionen aus. Vorbehalten bleiben die im zehnten Abschnitt des Gesetzes enthaltenen Strafbestimmungen.
+Das Departement legt nach Rücksprache mit den Anstalten und Institutionen
+den Satz fest und präzisiert mit Richtlinien die Modalitäten der Subventionierung der Pilotprojekte, an denen sich diese Anstalten und Institutionen beteiligen müssen.
+3
+Die Pilotprojekte unterliegen einer regelmässigen Evaluation.
+4
+Nach Evaluation entscheidet das Departement über die generelle Einführung
+dieser Instrumente.
 Art. 42
-Aufgehobene Bestimmungen
-Alle Bestimmungen, die im Widerspruch zu dieser Verordnung stehen, werden aufgehoben, namentlich die Verordnung über die Gesundheitsplanung
-und die Subventionierung der Krankenanstalten und -institutionen vom 20.
-November 1996 sowie die Verordnung über die Subventionierung der teilstationären Spitalpflege vom 10. Dezember 1997
+Budgetverfahren
+Die Budgetverfahren der übrigen Krankenanstalten und -institutionen werden
+in Richtlinien des Departements genauer definiert.
+Art. 43
+Allfällige Zusatzbudgets
+Sofern es sich nicht um laufende Ausgaben handelt, deren Entwicklung mit
+der erforderlichen Sorgfalt verfolgt werden kann, können die subventionierten
+Krankenanstalten und -institutionen im laufenden Rechnungsjahr im Bedarfsoder Notfall oder bei Unvorhersehbarkeit beim Departement ein Zusatzbudget
+beantragen. Das Departement entscheidet über die Annahme oder Ablehnung
+dieser Anträge. Gegebenenfalls übermittelt es sie nach den geltenden Verfahren an den Staatsrat oder an den grossen Rat.
 
 810.10
-- 12 Art. 43
+- 13 Art. 44
+Tarifverträge
+1
+Die zwischen den Alters- und Pflegeheimen und den sozialmedizinischen
+Zentren sowie den Versicherern ausgehandelten Tarifverträge nach KVG
+werden der Konventionskommission zur Stellungnahme unterbreitet.
+2
+Die Kommission nimmt Stellung zu den Entscheiden, die beim Fehlen eines
+Tarifvertrags zu treffen sind.
+
+5. Abschnitt: Schlussbestimmungen
+Art. 45
+Kontrollen und Sanktionen
+1
+Die subventionierten Krankenanstalten und -institutionen werden vom Departement hinsichtlich der Einhaltung der Planung, der Leistungsaufträge und
+-verträge, des Voranschlages, der Rechnung und der Verwendung der Subventionen kontrolliert.
+2
+Für den Fall, dass die Krankenanstalten und -institutionen das Gesetz, die
+Verordnungen oder die Richtlinien des Departements nicht einhalten sollten,
+kürzt, suspendiert oder streicht der Staatsrat auf Antrag des Departements die
+Subventionen.
+Art. 46
+Rechtsmittel
+Unter Vorbehalt besonderer Bestimmungen findet das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG) Anwendung.
+Art. 47
+Aufhebung
+Alle Bestimmungen, die der vorliegenden Verordnung zuwiderlaufen, werden
+aufgehoben, insbesondere die Verordnung über die Gesundheitsplanung und
+die Subventionierung der Krankenanstalten und -institutionen vom 1. Dezember 1999 und die Verordnung über das Gesundheitsnetz Wallis (Planung und
+Subventionierung der Krankenanstalten) vom 12. November 2003.
+Art. 48
 Inkrafttreten
 1
-Das Departement wird mit dem Vollzug dieser Verordnung betraut.
+Das Departement ist für den Vollzug der vorliegenden Verordnung zuständig.
 2
-Diese Verordnung wird im Amtsblatt veröffentlicht und tritt auf den 1. Januar 2000 in Kraft.
-So angenommen im Staatsrat zu Sitten, den 1. Dezember 1999.
+Diese Verordnung wird im Amtsblatt veröffentlicht und tritt rückwirkend auf
+den 1. Februar 2007 in Kraft.
+3
+Die für das GNW anwendbaren Bestimmungen im Zusammenhang mit der
+Subventionierung treten rückwirkend auf den 1. Januar 2007 in Kraft.
+So beschlossen im Staatsrat zu Sitten, den 19. Dezember 2007.
 Der Präsident des Staatsrates: Jean-Jacques Rey-Bellet
 Der Staatskanzler: Henri v. Roten

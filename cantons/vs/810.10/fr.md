@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "810.10"
 title: "Verordnung über die Gesundheitsplanung und die Subventionierung der Krankenanstalten und -institutionen"
 lang: "fr"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/98176/fr"
+version: "2007-02-01"
+source: "https://www.lexfind.ch/tolv/98178/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19249"
 format: "pdf"
 ---
@@ -14,509 +14,620 @@ format: "pdf"
 
 Ordonnance
 sur la planification sanitaire et le subventionnement des établissements et institutions sanitaires
-du 1er décembre 1999
+du 19 décembre 2007
+______________________________________________________________
 
-Le Conseil d'Etat du canton du Valais
-vu la loi fédérale du 18 mars 1994 sur l'assurance-maladie;
-vu la loi du 9 février 1996 sur la santé;
+Le Conseil d'Etat du canton du Valais,
+vu la loi fédérale du 18 mars 1994 sur l’assurance-maladie;
+vu la loi du 12 octobre 2006 sur les établissements et institutions sanitaires;
 sur la proposition du Département de la santé, des affaires sociales et de
-l'énergie,
+l’énergie,
 ordonne:
 
-Chapitre 1: Dispositions générales
-Article premier But
-1
-La présente ordonnance précise et complète les dispositions de la loi du
-9 février 1996 sur la santé (ci-après la loi) concernant la planification sanitaire
-et le subventionnement des établissements et institutions sanitaires.
-2
-Elle est applicable à tous les établissements et institutions sanitaires subventionnés ainsi qu'aux établissements sanitaires cantonaux.
+Section 1: Dispositions générales
+Art. 1
+But
+La présente ordonnance précise et complète les dispositions de la loi sur les
+établissements et institutions sanitaires du 12 octobre 2006 (ci-après LEIS)
+concernant la planification sanitaire et le subventionnement des établissements
+et institutions sanitaires.
 Art. 2
-Définitions
-Au sens de la présente ordonnance on entend par :
-– dépenses d'investissements, les dépenses qui augmentent la valeur des immobilisations et dont la durée d'usage est supérieure à un exercice comptable. Les dépenses annuelles de leasing mobilier et immobilier ou d'acquisition sous d'autres formes font également partie des dépenses d'investissements lorsque les annuités y relatives dépassent le montant minimal fixé par
-le Département.
-– dépenses d'exploitation, toutes les dépenses annuelles telles que salaires et
-autres dépenses relatives au fonctionnement et à l'exploitation des établissements et institutions sanitaires. Sont considérées comme des dépenses
-d'exploitation les dépenses d'investissements inférieures à un montant minimal fixé périodiquement par le Département en tenant compte de critères
-établis sur le plan suisse.
-– dépenses retenues,
-– les dépenses en rapport avec la planification sanitaire et, notamment, la
-mission des établissements et institutions sanitaires telle que définie par
-le Conseil d'Etat ainsi que
-
-810.10
--2– les dépenses approuvées par le Département qui sont prévues dans les
-budgets d'exploitation et d'investissements des établissements et institutions sanitaires subventionnés, ces derniers devant être gérés selon les
-principes d'une gestion rationnelle et économique et d'une utilisation judicieuse des moyens à disposition.
-– dépenses non retenues, les dépenses qui ne répondent pas aux conditions
-prévues au précédent alinéa ou qui sont effectuées en violation des dispositions légales sur le subventionnement des établissements et institutions sanitaires ou en violation des dispositions et des directives sur la comptabilité.
-– établissements sanitaires cantonaux, des établissements sanitaires dont la
-mission ne peut être assumée par des établissements sanitaires subventionnés pour des raisons liées à la planification sanitaire.
-– disciplines à caractère cantonal reconnues comme telles par le Conseil
-d'Etat, des disciplines médicales offertes à toute la population du canton
-mais qui, selon la planification sanitaire, doivent être localisées dans un
-nombre limité d'établissements hospitaliers ou d'instituts médico-techniques
-pour des raisons de qualité, de sécurité et d'économie des prestations.
+Champ d’application
+1
+La présente ordonnance est applicable à tous les établissements et institutions
+sanitaires subventionnés et/ou intégrés dans la planification sanitaire.
+2
+Demeurent réservées les dispositions particulières prises en application de
+conventions intercantonales concernant notamment l’hôpital du Chablais et
+certaines disciplines médicales de pointe à caractère cantonal qui peuvent
+déroger exceptionnellement aux dispositions de la présente ordonnance.
 Art. 3
-Mandat de prestations
-Par mandat attribué à un établissement ou une institution sanitaire pour l'accomplissement de certaines prestations complété et précisé par un contrat de
-prestations, pluriannuel, actualisé selon les besoins,
-a) l'Etat:
-– définit les prestations qui doivent être fournies conformément à la planification sanitaire;
-– fixe les principales règles de fonctionnement en procédant, notamment, à
-des délégations de compétences;
-– met à disposition les ressources nécessaires prévues par la loi pour financer les investissements et une part des dépenses d'exploitation; et
-b) l'établissement ou l'institution:
-– s'engage à fournir les prestations demandées en fonction des ressources
-allouées et conformément aux règles et modalités fixées dans le mandat;
-– s'engage sur la qualité et l'adéquation des prestations ainsi que sur la
-maîtrise des coûts.
-
-Chapitre 2: Conditions de subventionnement
-Art. 4
-Principes généraux
+Autorité
 1
-Seuls les établissements et institutions sanitaires reconnus d’intérêt public
-dans le cadre de la planification sanitaire peuvent bénéficier de subventions au
-sens du titre VII de la loi.
+Le Département de la santé, des affaires sociales et de l’énergie (ci-après le
+département) est chargé de l’application de la présente ordonnance.
 2
-Ils doivent en outre respecter les conditions générales fixées dans la loi et
-dans la présente ordonnance.
-3
-L'approbation par le Département des comptes des établissements et institutions sanitaires subventionnés est effectuée sous l'angle du subventionnement.
-Demeurent réservés les contrôles prévus par le code des obligations.
+Il édicte, au besoin, les directives utiles précisant notamment les conditions
+et modalités de subventionnement, la tenue de la comptabilité et la présentation des budgets des établissements ou institutions subventionnés ainsi que les
+modalités des projets pilotes.
 
 810.10
--3Art. 5
+-2Art. 4
+Définitions
+Au sens de la présente ordonnance on entend par:
+Mandats de prestations, les mandats attribués par le Conseil d’Etat, dans le
+cadre de la planification sanitaire, à un établissement ou une institution sanitaire pour l’accomplissement de certaines prestations.
+Contrats de prestations, les contrats conclus entre le Conseil d’Etat et un établissement ou une institution sanitaire afin de préciser les mandats de prestations selon les principes de la gestion des prestations.
+Disciplines à caractère cantonal, les activités médicales ou de santé publique
+et/ou les disciplines spécialisées reconnues à caractère cantonal par le Conseil
+d’Etat, de façon temporaire ou permanente, dans le cadre de la planification
+sanitaire; il s’agit de prestations offertes à toute la population du canton mais
+qui doivent être localisées dans un nombre limité d’établissements ou
+d’institutions sanitaires, notamment pour des raisons de qualité, de sécurité, de
+pérennité et de maîtrise des coûts.
+Activités déléguées, les activités médicales ou de santé publique officielles
+dont l’exécution est déléguée à des hôpitaux ou à des instituts médicotechniques liés aux hôpitaux par le Conseil d’Etat, de façon temporaire ou
+permanente, en tout ou partie, dans le cadre de la planification sanitaire ; il
+s’agit d’activités de santé publique qui relèvent de la compétence exclusive du
+canton soit en vertu de dispositions légales spécifiques telles que celles régissant la lutte contre les maladies transmissibles, la médecine des prisons, la
+privation de liberté à des fins d’assistance, soit en raison d’un intérêt de santé
+publique particulier. La gestion opérationnelle de ces activités officielles de
+santé publique déléguées par le Conseil d’Etat est exercée sous l’autorité et
+sous la responsabilité de l’Etat.
+Prestations d’utilité publique, les prestations reconnues comme telles par le
+Conseil d’Etat dans le cadre de la planification sanitaire et hospitalière pour
+des raisons de santé publique (sécurité des patients, accès à des soins de
+proximité, accès à des prestations non remboursées par les assurances sociales, etc.), dont le financement ne peut être assuré malgré une gestion rationnelle et efficace; il s’agit en particulier de l’organisation d’un service médical
+de garde et d’un service d’urgences 24h/24h en collaboration avec les médecins installés et la Société Médicale du Valais.
 
-Directives
-
-Le Département édicte des directives concernant l'application des dispositions
-du présent chapitre portant en particulier sur:
-a) les conditions spécifiques de subventionnement pour chaque catégorie
-d'établissements ou d'institutions sanitaires;
-b) la définition et l'introduction d'un plan comptable uniforme permettant
-notamment de déterminer le coût des prestations pour chaque type d'établissements et d'institutions sanitaires;
-c) l'obligation pour les établissements et institutions sanitaires subventionnés
-de participer à l'établissement de statistiques d'activités, de statistiques médicales et d'autres statistiques nécessaires pour définir et évaluer la planification sanitaire. Il assure leur analyse et leur publication, en collaboration
-avec les partenaires concernés;
-d) l’introduction d’instruments de mesure et d’analyse pour garantir notamment la qualité et l'adéquation des prestations, comme par exemple des instruments permettant de mesurer la charge en soins par patient ou de déterminer la pertinence des admissions ou des journées d'hospitalisation. Le
-canton octroie une participation financière pour ces projets-pilote pouvant
-aller jusqu'à 100 pour cent selon le budget proposé par le Département. Les
-établissements et institutions sanitaires subventionnés doivent participer à
-ces projets-pilote. Une fois démontrée l'opportunité d'introduire ces instruments de mesure et d'analyse, le Département décide de leur application
-de façon générale à tous les établissements concernés;
-e) l'obligation pour les établissements et institutions sanitaires subventionnés
-de participer à la formation des stagiaires des professions médicales, à la
-formation des stagiaires des écoles de formation pour les autres professionnels de la santé reconnues par le Conseil d'Etat, ainsi qu'à la formation
-continue des professionnels de la santé afin de répondre aux besoins du
-canton en professionnels de la santé établis par la planification.
-Art. 6
-
-Instituts médico-techniques
-
-Pour pouvoir prétendre au subventionnement les instituts médico-techniques
-liés aux hôpitaux doivent respecter les mêmes principes et règles de gestion et
-de subventionnement que les autres établissements sanitaires sans but lucratif
-subventionnés.
-Art. 7
+Section 2: Planification sanitaire
+Art. 5
+Modalités des mandats de prestations
 1
-
-Dépassements de crédits et crédits supplémentaires
-
-Des dépassements de crédits ne sont pas admis au subventionnement et sont
-considérés comme des dépenses non retenues au sens de la loi sur la santé, en
-particulier de son article 101 s'agissant des établissements hospitaliers et de
-l'article 2 de la présente ordonnance.
+Le RSV participe à l’élaboration de la planification sanitaire et des mandats
+de prestations établis par le Conseil d’Etat. Il peut demander à être entendu
+par le Conseil d’Etat et lui présenter toute proposition qui lui parait pertinente.
 2
-Demeure réservé l'octroi éventuel de crédits budgétaires supplémentaires
-pour des demandes justifiées par la nécessité, l'urgence et l'imprévisibilité. Le
-cas échéant les demandes sont déposées en cours d'exercice par les établissements ou institutions sanitaires subventionnés. Le Département décide de l'acceptation ou du refus de ces demandes.
+Les mandats de prestations aux hôpitaux et aux instituts médico-techniques
+liés aux hôpitaux sont établis sous la forme d’une liste fixant les catégories
+d’établissements en fonction de leurs mandats au sens de l’article 39 LAMal
+et de l’article 4 LEIS accompagnés de divers concepts et documents arrêtés
+par le Conseil d’Etat.
 
 810.10
--4-
+-33
 
-Chapitre 3: Modalités d'octroi des subventions
-Art. 8
-Autorité compétente
-1
-Le Département décide des dépenses non retenues et fixe les enveloppes
-globales.
-2
-Demeurent réservées les règles ordinaires en matière de délégation de compétences financières.
-Art. 9
-Dépenses d'investissements
-1
-Les dépenses d'investissements doivent figurer au budget de chaque établissement ou institution sanitaire subventionné.
-2
-Les dépenses retenues au subventionnement sont déterminées après examen
-des comptes définitifs et doivent avoir été prévues et approuvées dans le cadre
-de la procédure budgétaire.
-3
-La répartition équitable des budgets entre les établissements se fonde sur les
-critères de l'activité déployée, de la population desservie, des flux de patients
-ou d'autres éléments pertinents. Des subventions forfaitaires peuvent être allouées pour des tâches spécifiques confiées à des établissements ou institutions sanitaires.
+Le Conseil d’Etat peut établir des mandats de prestations pour les établissements médico-sociaux, les centres médico-sociaux ainsi que pour les autres
+établissements ou institutions sanitaires. Il arrête la liste des établissements
+médico-sociaux au sens de l’article 39 alinéa 3 LAMal.
 4
-Les subventions aux dépenses d'investissements peuvent être octroyées sous
-la forme d'une enveloppe globale.
-Art. 10
-Modalités particulières
+Les mandats de prestations sont régulièrement mis à jour en tenant compte
+notamment des besoins en soins de la population, de l’évolution des technologies médicales et des pratiques de soins ainsi que de la pertinence, de la qualité et de l’économicité des prestations.
+5
+Préalablement à leur attribution, les mandats de prestations sont soumis pour
+préavis à la commission de planification.
+Art. 6
+Modalités des contrats de prestations
 1
-Toutes les dépenses d'investissements figurant au budget des hôpitaux et des
-instituts médico-techniques liés aux hôpitaux sont soumises au préavis de la
-commission de planification sanitaire.
+Les modalités de mise en œuvre des mandats de prestations pour les hôp itaux
+et les instituts médico-techniques liés aux hôpitaux composant le RSV sont
+précisées par des contrats de prestations passés entre le Conseil d’Etat et le
+RSV.
 2
-Pour les établissements médico-sociaux pour personnes âgées, les centres
-médico-sociaux et les écoles, seuls les investissements importants sont soumis
-à la commission de planification sanitaire conformément aux directives du
-Département.
-Art. 11
-Etablissements hospitaliers
-Pour les dépenses d'investissements, les établissements hospitaliers et les instituts médico-techniques liés aux hôpitaux reçoivent annuellement un budget
-global.
-Art. 12
-Etablissements médico-sociaux
+Les contrats de prestations peuvent comprendre en particulier les éléments
+suivants:
+a) les prestations à effectuer;
+b) les objectifs;
+c) les priorités;
+d) les indicateurs permettant d’évaluer et de gérer la qualité, la pertinence et
+l’économicité des prestations;
+e) les ressources humaines et financières nécessaires;
+f) les modalités de controlling et d’évaluation de la réalisation des objectifs;
+g) les conséquences de l’inexécution ou de l’exécution non-conforme du
+contrat;
+h) la procédure de règlement des différends et/ou de médiation.
+3
+Le Conseil d’Etat et les autres établissements ou institutions sanitaires peuvent convenir, par contrats de prestations, des modalités de mise en œuvre des
+mandats de prestations.
+4
+Les contrats de prestations peuvent être établis sous la forme de conventions.
+Art. 7
+Directives du RSV
 1
-Les dépenses d'investissements des établissements médico-sociaux pour personnes âgées bénéficient des subventions cantonales d'investissements à partir
-d'un montant de 500 000 francs (indice 1er janvier 1997).
+Le RSV édicte les directives nécessaires à la mise en œuvre et au suivi de la
+planification hospitalière.
 2
-Le solde des dépenses d'investissements non subventionnés et les dépenses
-d'investissements inférieures à 500 000 francs peuvent être activées au bilan et
-amorties aux taux fixés par le Département annuellement par le biais des
-comptes d'exploitation.
-Art. 13
-Centres médico-sociaux
+Ces directives portent notamment sur les domaines définis à l’article 15 alinéa 4 lettre j LEIS.
+3
+Elles sont soumises au département pour approbation lors de leur adoption
+ainsi que lors de modifications ultérieures.
+Art. 8
+Etablissements sanitaires cantonaux
 1
-Les dépenses d'investissements des centres médico-sociaux sont portées au
-bilan et amorties annuellement par le biais des comptes d'exploitation aux taux
-fixés par le Département.
+Le Grand Conseil est compétent pour toute décision relative à la création
+d’un établissement sanitaire cantonal.
+2
+Le cas échéant la mission générale, les tâches spécifiques, l’organisation, le
+fonctionnement, le financement et les modalités de collaboration avec le RSV
+seront déterminés lors de la création de l’établissement.
 
 810.10
--52
+-43
 
-Ces amortissements sont subventionnés à raison de 50 pour cent dans le cadre de l'excédent des dépenses d'exploitation retenues.
-Art. 14
-Formation
-Les dépenses d'investissements des écoles et programmes de formation pour
-les professions de la santé non médicales sont activées au bilan, puis amorties
-annuellement par le biais des comptes d'exploitation aux taux fixés par le Département.
-Art. 15
-Dépenses d'exploitation
-1
-Un budget global peut être introduit par catégorie d'établissements ou d'institutions sanitaires en tant qu'instrument de gestion et de financement. Le budget global octroyé fixe le cadre maximum admis au subventionnement.
-2
-La répartition équitable des budgets entre les établissements se fonde sur des
-critères tels que l'activité déployée (case-mix), la population desservie, les
-flux des patients ou d'autres éléments pertinents. Des subventions forfaitaires
-peuvent être allouées pour des tâches spécifiques confiées à des établissements ou institutions sanitaires.
-3
-Les dépenses retenues au subventionnement sont déterminées après examen
-des comptes définitifs et doivent avoir été prévues et approuvées dans le cadre
-de la procédure budgétaire.
-Art. 16
-Instituts médico-techniques
-1
-Les dépenses d'exploitation des instituts médico-techniques liés aux hôpitaux
-peuvent être prises en charge par le canton jusqu'à 40 pour cent des dépenses
-retenues. Le cas échéant, le montant subventionné est arrêté par voie budgétaire par le Conseil d'Etat.
-2
-Les relations entre l'Etat et les instituts médico-techniques liés aux hôpitaux
-subventionnés sont définies par des conventions ou des mandats de prestations.
-Art. 17
+Le Conseil d’Etat nomme les médecins-directeurs et/ou les directeurs engagés dans les établissements sanitaires cantonaux.
+Art. 9
 Disciplines à caractère cantonal
 1
-La participation du canton aux dépenses d'exploitation relatives à une discipline à caractère cantonal s'élève à 50 pour cent des coûts imputables de la
-division commune conformément à la législation fédérale.
+Le Conseil d’Etat, dans le cadre de la planification sanitaire, peut reconnaître, de façon temporaire ou permanente, un caractère cantonal à certaines activités médicales ou de santé publique et/ou à certaines disciplines spécialisées.
 2
-La participation du canton aux dépenses d'exploitation de disciplines à caractère cantonal des instituts médico-techniques liés aux hôpitaux peut être octroyée sous la forme d'un subventionnement forfaitaire fixé en fonction de la
-mission attribuée selon les directives du Département.
+Le département désigne les médecins-chefs et/ou les directeurs des disciplines à caractère cantonal, sur proposition du RSV.
 3
-Les relations entre l'Etat et les établissements auxquels des disciplines à caractère cantonal ont été attribuées par le Conseil d'Etat sont définies par des
-conventions ou des mandats de prestations.
-Art. 18
-Etablissements médico-sociaux
-Sont retenues au subventionnement les dépenses pour les soins aux personnes
-âgées résidant dans un établissement médico-social. Ces dépenses sont définies sur la base d'un décompte analytique présenté annuellement par chaque
-établissement conformément aux directives du Département.
+Le Conseil d’Etat précise, dans une ordonnance spécifique, la mission générale, les tâches, l’organisation et le fonctionnement, le financement et les modalités de collaboration des disciplines à caractère cantonal au sein du RSV ou
+avec le RSV.
+Art. 10
+Activités déléguées
+1
+Le Conseil d’Etat, dans le cadre de la planification sanitaire, peut déléguer,
+de façon temporaire ou permanente, l’exécution d’activités médicales ou de
+santé publique officielles fondées notamment sur des dispositions légales spécifiques à des hôpitaux ou à des instituts médico-techniques liés aux hôpitaux
+relevant du RSV ainsi qu’à d’autres établissements ou institutions sp écialisés,
+publics ou privés.
+2
+Les activités déléguées sont exercées sous l’autorité et la responsabilité de
+l’Etat.
+3
+Le Conseil d’Etat désigne les médecins-directeurs et/ou les directeurs engagés dans des activités déléguées
+4
+Le Conseil d’Etat précise, dans une ordonnance spécifique, la mission générale, les tâches spécifiques, l’organisation et le fonctionnement, le financement et les modalités de collaboration au sein ou avec les établissements et
+institutions pour ce qui concerne les activités déléguées.
+Art. 11
+
+Disciplines ou activités hospitalières confiées à des entreprises
+privées
+1
+Le Conseil d’Etat, dans le cadre de la planification sanitaire, peut confier ou
+retirer la gestion de certaines disciplines ou activités hospitalières à des entreprises privées.
+2
+Les disciplines ou activités hospitalières confiées à des entreprises privées
+sont définies par mandats de prestations dans le cadre de la planification sanitaire. Leur mise en œuvre est détaillée par contrat de prestations ou par
+convention. Demeurent réservées les conditions et les modalités générales de
+subventionnement.
+3
+Les relations éventuelles entre le RSV et ces entreprises sont précisées par
+des conventions soumises à l’approbation du département.
+Art. 12
+Reconnaissance d’utilité publique / Modalité d’octroi et de retrait
+1
+Le Conseil d'Etat peut reconnaître le caractère d'utilité publique des établissements et institutions sanitaires qui, notamment, respectent la planification
 
 810.10
--6Art. 19
-Centres médico-sociaux
-Les centres médico-sociaux reçoivent une enveloppe budgétaire globale couvrant le 50 pour cent de l'excédent des dépenses d'exploitation retenues. La
-participation cantonale définitive est établie après acceptation des comptes.
+-5sanitaire cantonale et ne poursuivent pas de but lucratif. La reconnaissance
+d’utilité publique peut porter sur tout ou partie de leurs activités.
+2
+Les établissements ou institutions reconnus utilité publique doivent remplir
+notamment les obligations suivantes:
+a) accepter tout patient en fonction de leurs missions conformément à la planification et à loi sur la santé;
+b) respecter les conditions générales de subventionnement fixées dans la
+LEIS, la présente ordonnance et les directives du département;
+c) assumer d’autres charges éventuelles imposées par le Conseil d’Etat en
+fonction des besoins de la population, conformément à la LEIS ou à la loi
+sur la santé, comme, par exemple, la participation à un service de garde ou
+de permanence.
+3
+La demande d’octroi est traitée par le département qui peut la soumettre,
+pour préavis, à la commission de planification.
+4
+La reconnaissance d’utilité publique peut être suspendue ou retirée en tout
+temps, notamment lorsque:
+a) l’établissement ou l’institution ne respecte plus les conditions posées dans
+le cadre de l’octroi de la reconnaissance;
+b) la sécurité des patients est compromise;
+c) des inobservations graves de la législation sanitaire sont constatées.
+5
+Le département peut édicter des directives détaillant les pièces à soumettre
+en vue de la reconnaissance d’utilité publique.
+
+Section 3: Financement du RSV
+Art. 13
+Définitions
+Au sens de la présente ordonnance, on entend par:
+Budget: montant prévisionnel des dépenses et recettes des différents secteurs
+d’activités.
+Coûts imputables: dépenses relatives à l'exploitation définies selon la législation fédérale.
+Coûts d'investissements: dépenses relatives aux immobilisations définies selon
+la législation fédérale.
+Dépenses retenues: dépenses retenues pour la participation financière du canton, à savoir:
+a) Les dépenses en rapport avec la planification sanitaire et avec les mandats
+de prestations, attribués par le Conseil d’Etat, et approuvées par le département, conformément à l’article 9 LEIS.
+b) Sont assimilées à des dépenses retenues, les dépenses en rapport avec la
+planification sanitaire non prévues dans les budgets mais qui sont couvertes par des recettes supplémentaires notamment en raison d’un nombre de
+cas supérieur à celui prévu dans le budget d’exploitation.
+Dépenses non retenues: dépenses pour lesquelles une participation financière
+du canton est exclue.
+
+810.10
+-6Financement: participation financière des assureurs et du canton aux dépenses
+conformément aux législations fédérales en la matière (assurance-maladie,
+assurance-accident, assurance invalidité, assurance militaire, etc.) et à la loi
+sur les établissements et institutions sanitaires.
+Forfaits hospitaliers LAMal: forfaits établis par jour, par service, par pathologie ou sous d’autres formes sur la base des coûts imputables.
+Forfaits hospitaliers LAMal applicables: forfaits en force, approuvés ou fixés
+par le Conseil d’Etat ou, sur recours, par le Conseil fédéral.
+Art. 14
+Dépenses retenues et non retenues
+1
+Le subventionnement ne porte que sur les dépenses retenues.
+2
+Le département détermine les dépenses non retenues du RSV lors de
+l’examen du budget ainsi que lors de l’examen des comptes du RSV.
+3
+Le département déduit les dépenses non retenues de la participation cantonale ordinaire.
+Art. 15
+Organe de contrôle du RSV
+1
+L’organe de contrôle du RSV est désigné par le Conseil d’Etat.
+2
+Il effectue un examen des états financiers du RSV visant à vérifier leur sincérité, leur exactitude et leur pertinence conformément aux normes en vigueur et
+à la présente ordonnance.
+3
+Il établit annuellement un rapport détaillé à l’attention du conseil
+d’administration du RSV contenant notamment les constatations relatives à
+l’établissement des comptes, au système de contrôle interne ainsi qu’à
+l’exécution et au résultat du contrôle.
+4
+Il établit annuellement un rapport écrit à l’attention du Conseil d’Etat qui
+résume le résultat de la révision et qui exprime son opinion sur la gestion du
+RSV et sur les états financiers et leur légalité par rapport à la législation en
+vigueur. Il recommande l’approbation sans réserve, avec réserve ou le renvoi
+des comptes annuels.
+Art. 16
+Audit interne
+1
+Le RSV met en place un organe d’audit interne chargé notamment d’évaluer,
+par une approche systématique et méthodique, ses processus de management
+des risques, de contrôle et de gouvernement d’entreprise, ainsi que d’élaborer
+des propositions pour renforcer leur efficacité.
+2
+Le RSV informe régulièrement le département des constatations et propositions de l’organe d’audit interne.
+Art. 17
+Contrôle du Conseil d’Etat
+1
+Le Conseil d’Etat exerce la surveillance du RSV en contrôlant notamment la
+mise en œuvre de la planification, l’exécution des mandats et des contrats de
+prestations et la participation financière de l’Etat par l’intermédiaire du département. Il peut faire appel à des experts extérieurs.
+2
+Le Conseil d’Etat définit annuellement, dans le cadre du budget, les ressources humaines et financières nécessaires pour les contrôles du RSV.
+
+810.10
+-7Art. 18
+Plan comptable
+Le plan comptable financier et analytique répond aux exigences de la législation fédérale et aux recommandations de l’association faîtière des hôpitaux
+H+. Les modifications significatives du plan comptable, ainsi que des pratiques comptables financières et analytiques, sont soumises au département
+pour approbation.
+Art. 19
+Budget d’exploitation
+1
+Le RSV établit, à l’attention du département, un budget cadre d’exploitation
+accompagné de tous les justificatifs nécessaires pour le 30 avril. Le budget
+cadre présente distinctement la participation des pouvoirs publics, celle des
+assureurs-maladie et autres garants, ainsi que les autres recettes.
+2
+Le RSV établit un budget d’exploitation provisoire détaillé (y compris un
+budget d’activité par secteur) pour le 30 août et un budget d’exploitation définitif détaillé pour le 30 novembre.
+3
+Le budget définitif de la subvention est établi après signature des conventions tarifaires et est soumis au département pour approbation.
+4
+Le département précise, par voie de directives, le niveau de détail à présenter
+par le RSV pour le budget d’exploitation.
 Art. 20
-Autres établissements ou institutions
+Budget d’investissements
 1
-Le Département fixe le taux et les modalités de subventionnement des autres
-établissements ou institutions sanitaires, notamment les réseaux régionaux de
-santé, les autres institutions de soins pour personnes âgées ou d'autres établissements ou institutions sanitaires, en tenant compte des disponibilités budgétaires et des travaux de planification sanitaire agréés ou décidés par le Conseil
-d'Etat.
+Le RSV établit, à l’attention du département, un budget cadre des investissements liés aux infrastructures et équipements sur quatre ans accompagné des
+justificatifs nécessaires pour le 30 avril.
 2
-Le subventionnement de ces autres établissements ou institutions se fait,
-dans un premier temps, sous la forme de projets-pilote. Après évaluation, une
-fois démontrée l'opportunité de subventionner ces autres établissements ou
-institutions, le Département soumet au Conseil d'Etat des propositions concernant le taux et les modalités de subventionnement. Le Conseil d'Etat décide de
-cas en cas.
+Le RSV établit un budget annuel des investissements liés aux infrastructures
+et équipements détaillé pour le 30 août. Ce budget est présenté par le département, pour préavis, à la commission cantonale de planification sanitaire.
+3
+Le budget définitif d’investissement est approuvé par le canton après préavis
+de la commission cantonale de planification sanitaire.
 Art. 21
-Formation
-Les écoles et programmes de formation pour les professions de la santé non
-médicales sont subventionnées sous la forme d'une enveloppe globale annuelle couvrant l'excédent des dépenses d'exploitation retenues.
+Modalités de versement des subventions
+1
+Les subventions d’investissements sont versées par acomptes au RSV en
+fonction des investissements réalisés et de l’avancement des travaux. Le solde
+est versé après approbation du décompte final. Les demandes de remboursement annuelles sont adressées par le RSV jusqu’au 30 novembre.
+2
+Les subventions d’exploitation sont versées au RSV par acomptes mensuels.
+Le solde est déterminé après approbation des décomptes de subventionnement.
+3
+Lorsque les circonstances le justifient, notamment en l’absence de convention tarifaire, le Conseil d’Etat peut octroyer, de manière anticipée, les acomptes liés aux subventions.
 Art. 22
-Versement des subventions
+Approbation des résultats
 1
-Les subventions liées à des travaux d'investissements sont versées au fur et à
-mesure de l'avancement des travaux. Le solde est octroyé après approbation
-du décompte final.
-2
-En fonction de l'importance des budgets alloués, des acomptes pour le subventionnement des dépenses d'exploitation sont versés trimestriellement ou
-semestriellement aux établissements ou institutions sanitaires. Les soldes sont
-versés l'année suivante après approbation des comptes.
-3
-Les subventions communales aux frais d'investissements et d'exploitation
-sont versées de façon régulière et, en principe, selon les mêmes modalités que
-les subventions cantonales.
-4
-Le décompte détaillé de leur participation sera fourni aux communes par les
-établissements ou institutions lors du dépôt des comptes annuels.
+Le département approuve ou refuse l’affectation des bénéfices d’exploitation
+du RSV. En cas de refus pour non respect de la planification et des règles de
+subventionnement demeure réservé l’article 47 de la présente ordonnance.
 
-Chapitre 4: Application de la LAMal
+810.10
+-82
+
+En cas d’exercice déficitaire, le RSV propose au département, pour approbation, des mesures pour la couverture des pertes d’exploitation.
+3
+Si les pertes reportées au bilan dépassent le trois pour cent du budget annuel
+d’exploitation, le montant excédentaire doit être financé dès l’année suivante.
 Art. 23
-Décisions et directives
-Les décisions et les directives du Conseil d'Etat et du Département en matière
-tarifaire et de conventions porteront sur l'application de la LAMal, notamment
-sur:
-a) la forme de facturation des coûts des établissements et institutions sanitaires imputables aux utilisateurs et aux assureurs (forfait journalier, forfait
-par patient, par pathologie, facturation à l'acte ou sous d'autres formes);
-
-810.10
--7b) le montant des tarifs et les modalités nécessaires pour que les dépenses
-d'exploitation de chaque hôpital subventionné et établissement sanitaire
-cantonal soient supportées par les assureurs selon le pourcentage prévu par
-la LAMal.
+Participation du canton aux dépenses d’investissements
+1
+Les dépenses d’investissements sont prises en charge par le canton conformément à la législation fédérale.
+2
+Les dépenses d’investissements du RSV y compris celles des disciplines à
+caractère cantonal, des activités déléguées et prestations d’utilité publique
+retenues par le département sont déterminées après examen des décomptes
+définitifs.
+3
+Les dépenses d’investissements peuvent être octroyées au RSV sous la forme
+d’enveloppes globales.
 Art. 24
-Liste
-La liste des hôpitaux et des établissements médico-sociaux au sens de l'article
-39 LAMal est arrêtée par le Conseil d'Etat.
+Participation du canton aux dépenses d’exploitation
+1
+La participation du canton aux dépenses d’exploitation, sous forme de forfaits par jour, par service, par pathologie ou sous toute autre forme, est établie
+en prenant en compte la participation des assureurs-maladie prévue dans la
+LAMal et celle des autres garants.
+2
+La participation définitive du canton pour le secteur stationnaire LAMal est
+déterminée en tenant compte des éventuels écarts d’activités conformément à
+l’ordonnance du 20 décembre 2006 sur les écarts d’activités. La participation
+définitive du canton est déterminée séparément pour la partie valaisanne de
+l’Hôpital du Chablais et le RSV.
 Art. 25
-Commission des conventions
-1
-Toutes les conventions entre assureurs et fournisseurs de prestations relevant
-de la LAMal sont soumises à la commission des conventions préalablement à
-leur approbation par le Conseil d'Etat.
-2
-La commission des conventions donne également son préavis sur les décisions à prendre en l'absence de convention.
 
-Chapitre 5: Dispositions particulières pour les établissements
-hospitaliers
-Section 1: Mode de financement
-Art. 26
-Etablissements de soin aigus; forfait par cas; pathologie
+Dépenses d’exploitation/Participation du canton et des assureurs
+LAMal
 1
-Les tarifs des établissements hospitaliers de soins aigus sont établis sous la
-forme de forfaits par cas, avec pour objectif à terme, la détermination de forfaits par pathologie ou sous d'autres formes.
-2
-Les forfaits moyens par cas sont calculés sur la base des coûts imputables
-ressortant de la comptabilité analytique d'exploitation des hôpitaux de soins
-aigus.
-3
-Les forfaits sont, en principe, identiques pour tous les hôpitaux de soins aigus.
-4
-Des forfaits particuliers peuvent être déterminés pour des activités médicales
-spécialisées.
-Art. 27
-Budget global
-1
-Les hôpitaux établissent leurs budgets d'exploitation en veillant à ce que les
-dépenses prévisionnelles soient couvertes par les recettes.
-2
-A cet effet, le nombre de cas de patients stationnaires est estimé par les hôpitaux d'entente avec le service de la santé publique, avec examen des coûts
-imputables de ces prestations. Tout dépassement de plus de 3 pour cent du
-nombre total de cas prévu dans le cadre du budget annuel doit être justifié et
-annoncé au service de la santé publique dans les meilleurs délais.
-3
-Pour former le budget global cantonal, au sens de la LAMal, qui sert à déterminer la part des assureurs et des collectivités publiques, les coûts imputables de l'activité des hôpitaux de soins aigus sont consolidés.
-4
-Moyennant remise préalable par un hôpital de statistiques médicales fiables
-et validées par un organisme neutre, le Département peut procéder à la correction de son enveloppe budgétaire en fonction de la gravité moyenne des cas
-traités par cet hôpital.
-
-810.10
--8-
-
-Section 2: Participation du canton et des communes
-Art. 28
-Objet
-1
-La participation du canton et des communes relevant de la LAMal et de la
-législation sanitaire cantonale porte uniquement sur:
-– les coûts pour les patients stationnaires;
-– les coûts pour les patients semi-hospitaliers;
-– les coûts pour les patients bénéficiant d'assurances sociales autres que la
+La participation des assureurs aux dépenses d’exploitation est définie par la
 LAMal.
 2
-La participation du canton et des communes est déterminée par le Département, les établissements hospitaliers entendus.
+Pour le secteur stationnaire, la participation du canton aux dépenses
+d’exploitation du RSV couvre le solde des forfaits applicables.
+3
+Pour l’hôpital de jour de gériatrie, la participation du canton aux dépenses
+d’exploitation du RSV couvre le solde des forfaits applicables.
+4
+Pour le service de consultations psychiatriques et l’hôpital de jour des hôpitaux psychiatriques et psychogériatriques, à l’exclusion de la psychiatrie de
+liaison, le canton couvre les dépenses retenues qui ne peuvent être prises en
+charge par les assureurs maladie ou d’autres assureurs.
+5
+Pour le secteur des lits d’attente, la participation du canton représente le
+65 pour cent de la somme facturée aux assureurs et aux patients.
+6
+Le montant définitif de la participation cantonale est notifié au RSV après
+examen des décomptes par le département.
+
+810.10
+-9Art. 26
+Eventuels budgets supplémentaires
+Pour autant qu’il ne s’agisse pas de dépenses courantes dont l’évolution peut
+être suivie avec la diligence requise, le RSV peut demander en cours
+d’exercice, au département, un budget supplémentaire en cas de nécessité,
+d’urgence et d’imprévisibilité. Le département décide de l’acceptation ou du
+refus de ces demandes. Le cas échéant, il les transmet au Conseil d’Etat ou au
+Grand Conseil selon les procédures en vigueur.
+Art. 27
+Variation du nombre de cas ou de journées LAMal
+Toute variation de plus de trois pour cent du nombre total de cas ou de journées LAMal prévus dans le budget notifié par le département doit être justifiée
+et annoncée par le RSV en cours d’exercice.
+Art. 28
+Conventions tarifaires
+1
+Préalablement à leur approbation par le Conseil d’Etat, les conventions tarifaires relevant de la LAMal négociées entre le RSV et les assureurs sont soumises, pour préavis, à la commission des conventions.
+2
+La commission donne également son préavis sur les décisions à prendre en
+l’absence de convention.
 Art. 29
-Patients stationnaires
-1
-La participation du canton et des communes porte sur les coûts imputables
-des patients stationnaires, ressortissants du canton, traités en division commune au sens de la LAMal.
-2
-Le canton, à raison de 40 pour cent, et les communes, à raison de 10 pour
-cent, financent le 50 pour cent des coûts imputables ressortants des forfaits. La
-participation du canton et des communes est déterminée en multipliant le
-montant des forfaits convenus par le nombre de cas retenus au subventionnement lors du contrôle des comptes, les établissements hospitaliers entendus.
-3
-Pour les disciplines à caractère cantonal, le canton finance seul le 50 pour
-cent des coûts imputables ressortant des forfaits.
+
+Dépenses d’exploitation pour les patients relevant d’autres
+assurances sociales que l’assurance-maladie
+Pour les patients domiciliés dans le canton, bénéficiant d'assurances sociales
+autres que l’assurance-maladie (assurance-accident, assurance invalidité, assurance militaire, etc.), le canton finance le solde du forfait applicable.
 Art. 30
-Patients semi-hospitaliers; définition; délimitation
-1
-La participation du canton et des communes porte sur les coûts des soins
-semi-hospitaliers donnés à des patients ressortissant du canton relevant de la
-LAMal dans des établissements hospitaliers subventionnés ainsi que dans des
-établissements hospitaliers cantonaux.
-2
-Par soins semi-hospitaliers, on entend des soins et des prestations médicochirurgicales nécessitant l'utilisation de l'infrastructure hospitalière et donnés à
-des patients traités dans l'établissement en moins de 24 heures (hôpital de jour
-ou clinique de jour).
-3
-Le Département, d'entente avec les partenaires, établit et tient à jour la liste
-des soins et prestations médico-chirurgicales constituant des soins semihospitaliers et édicte, au besoin, des directives à ce sujet.
+Disciplines à caractère cantonal
+La participation du canton aux dépenses d’exploitation retenues des disciplines à caractère cantonal porte sur les coûts imputables non pris en charge par
+les assureurs.
 Art. 31
-Soins semi-hospitaliers; subventionnement; tarifs
-1
-Le canton, à raison de 40 pour cent, et les communes, à raison de 10 pour
-cent, financent le 50 pour cent:
-– des coûts des soins et des prestations médico-chirurgicales, figurant sur la
-liste du Département, donnés dans des établissements de soins aigus,
-– des coûts pour les soins et les prestations de l'hôpital de jour donnés dans
-les établissements ou sections d'établissements pour malades chroniques ou
-de gériatrie.
-2
-Le canton finance le 50 pour cent des coûts pour les soins et les prestations
-du service de consultation psychiatrique et de l'hôpital de jour des établissements psychiatriques ainsi que psychogériatriques.
-
-810.10
--93
-
-Les fournisseurs de prestations et les assureurs fixent, par voie de convention, les tarifs pour la rémunération des soins semi-hospitaliers.
+Activités déléguées
+La participation du canton aux dépenses d’exploitation retenues des activités
+déléguées porte sur les dépenses retenues au sens de la présente ordonnance.
 Art. 32
-Patients bénéficiant d'assurances sociales autres que la LAMal
-Le canton, à raison de 20 pour cent, et les communes, à raison de 5 pour cent,
-financent le 25 pour cent du coût des prestations, selon les tarifs facturés et
-convenus, pour les patients ressortissants du canton bénéficiant d'assurances
-sociales autres que la LAMal.
-
-Section 3: Affectation des résultats
+Prestations d’utilité publique
+La participation du canton aux dépenses d’exploitation retenues des prestations d’intérêt public porte, dans la limite des disponibilités budgétaires, sur
+les coûts imputables non pris en charge par les assureurs.
 Art. 33
-Comptes d'exploitation
+Projets pilotes
 1
-La comptabilité financière fait apparaître le résultat global de chaque établissement.
-2
-La comptabilité analytique d'exploitation (ci-après CAE) fait apparaître les
-charges, les produits et les résultats séparés des différents secteurs d'activité
-hospitalière, notamment des secteurs suivants:
-– patients stationnaires, par service,
-– patients des divisions privées,
-– patients du secteur ambulatoire,
-– patients du secteur semi-hospitalier,
-– exploitations annexes.
+Dans le cadre de la planification sanitaire, des compétences financières et des
+disponibilités budgétaires le Département peut octroyer au RSV une participation financière pour des projets pilotes concernant notamment l’introduction
+d’instruments de mesure, d’analyse et de gestion de la qualité des soins, de la
+sécurité des patients et de l’adéquation des prestations.
+
+810.10
+- 10 2
+
+Le Département, après consultation du RSV, fixe le taux et précise dans des
+directives les modalités de subventionnement des projets pilotes auxquels le
+RSV doit participer.
 3
-A terme, la CAE fera apparaître les coûts par unité finale d'imputation. Les
-établissements hospitaliers édictent des directives et un plan comptable en la
-matière et les soumettent pour approbation au service de la santé publique.
+Les projets pilotes font l’objet d’une évaluation régulière.
+4
+Après évaluation, le département décide de l’introduction généralisée de ces
+instruments au sein des hôpitaux et instituts médico-techniques composant le
+RSV.
 Art. 34
-Exploitations annexes
-Les résultats des exploitations annexes à l'activité hospitalière, notamment les
-maisons du personnel et les parkings, qui font l'objet d'un décompte séparé et
-qui ont été admises au préalable par le Département, ne font pas partie des
-résultats ordinaires d'exploitation des hôpitaux.
+Frais de formation et de recherche
+Les frais de formation et de recherche au sens de l’article 49 alinéa 1 LAMal
+sont financés par le canton conformément aux dispositions légales.
 Art. 35
-Bénéfices
-1
-L'affectation des bénéfices d'exploitation des établissements hospitaliers
-relève des associations hospitalières dans le cadre de leurs statuts et de la législation sanitaire.
-2
-L'affectation des bénéfices d'exploitation du Centre valaisan de pneumologie
-relève du Département.
+
+Rapport de gestion, comptes annuels et décomptes de
+subventionnement
+Pour le 30 avril de chaque année civile, le RSV présente un rapport de gestion,
+l’ensemble des comptes annuels financiers et analytiques, un rapport de révision et les formulaires de subventionnement.
+
+Section 4: Financement des établissements médico-sociaux, des
+centres médico-sociaux et des autres établissements
+ou institutions sanitaires
 Art. 36
-Pertes
-1
-La couverture des pertes d'exploitation figure au bilan de chaque établissement hospitalier et incombe à l'association hospitalière concernée lorsqu'il
-s'agit d'un hôpital régional et au Département pour le Centre valaisan de
-pneumologie ainsi que pour les disciplines à caractère cantonal.
-2
-En cas de pertes, le montant cumulé et reporté au bilan ne peut excéder le
-3 pour cent du budget annuel d'exploitation. Au-delà de ce montant, les associa-
 
-810.10
-- 10 tions hospitalières doivent financer ces découverts pour la fin de l'exercice
-suivant. Le Département applique la même règle pour le Centre valaisan de
-pneumologie et les disciplines à caractère cantonal.
+Etablissements médico-sociaux (EMS): dépenses
+d’investissements
+1
+La participation du canton aux dépenses d’investissements des EMS pour
+personnes âgées s’élève à 30 pour cent des dépenses retenues.
+2
+Les dépenses d’investissements des EMS bénéficient des subventions cantonales d’investissements à partir d’un montant de 500'000 francs par projet.
+3
+Le solde des dépenses d’investissements non subventionnés et les dépenses
+d’investissements inférieures à 500'000 francs peuvent être activées au bilan
+et amorties annuellement selon les directives concernant la gestion financière
+des EMS.
+4
+Les investissements importants sont soumis à la commission de planification
+sanitaire dans la mesure prévue par les directives en la matière.
+5
+Les subventions d’investissements sont versées au fur et à mesure de
+l’avancement des travaux. Le solde est octroyé après approbation du décompte final sous réserve de la planification budgétaire du canton.
 Art. 37
-Dépenses non retenues
+Centres médico-sociaux (CMS): dépenses d’investissements
 1
-Les dépenses non retenues sont exclues des résultats d'exploitation dès leur
-constatation et au plus tard lors du contrôle des comptes par le Département.
-Elles sont prises en charge par les communes de la zone hospitalière concernée selon les modalités prévues à l'article 101 de la loi sur la santé au plus tard
-pour la fin de l'exercice suivant.
-2
-Les dépenses non retenues n'entrent pas en considération pour la détermination des coûts imputables permettant de calculer les forfaits par cas à charge
-des assureurs et des collectivités publiques.
-Art. 38
-Soldes des fonds de stabilisation des forfaits
-Après avoir consulté les assureurs et le GEHVAL, le Département soumet au
-Conseil d'Etat des propositions pour l'utilisation et la répartition:
-– du fonds de stabilisation des forfaits des hôpitaux de soins aigus (état au
-31.12.1997/31.12.1998);
-– du fonds de stabilisation des forfaits des autres établissements hospitaliers
-(état 31.12.1998/31.12.1999);
-– du fonds cantonal de compensation (état au 31.12.1999) prévu dans les directives du Conseil d'Etat du 6 mai 1998 concernant l'affectation des résultats annuels des hôpitaux pour les années 1998 et 1999.
-
-Section 4: Etablissements psychiatriques, pour malades
-chroniques et autres
-Art. 39
-1
-Les résultats annuels des hôpitaux ou divisions pour malades chroniques, des
-établissements cantonaux de psychiatrie et de psychogériatrie et autres sont
-affectés à un fonds de stabilisation du forfait par hôpital aussi longtemps que
-le système du forfait journalier reste en vigueur.
-2
-Ce fonds figure au bilan de l'hôpital dans une rubrique séparée du bilan des
-hôpitaux qui disposent d'autres secteurs d'activité (soins aigus, soins psychiatriques, soins psychogériatriques etc.). La fixation annuelle des forfaits journaliers tient compte de la situation de ce compte (bénéfices ou pertes reportées).
-Toute autre utilisation du fonds est exclue.
-
-Chapitre 6: Dispositions diverses et finales
-Art. 40
-Mandats de prestations
-1
-Le Conseil d'Etat confie à chaque établissement sanitaire cantonal un mandat
-de prestations pluriannuel, actualisé selon les besoins.
-2
-Le Département peut confier aux autres établissements et institutions sanitaires des mandats de prestations.
+La participation du canton aux dépenses d’investissement des centres médico-sociaux s’élève à 50 pour cent des dépenses retenues, le solde étant à la
+charge des communes, à l’exception des investissements financés par le
+compte d’exploitation.
 
 810.10
-- 11 Art. 41
-Contrôle et sanctions
+- 11 2
+
+Les conditions et modalités de l’octroi et du versement des subventions sont
+précisées dans des directives du département portant notamment sur la limite
+des investissements importants qui doivent être soumis, pour préavis, à la
+commission de planification sanitaire.
+Art. 38
+Etablissements médico-sociaux (EMS): dépenses d’exploitation
 1
-La surveillance et le contrôle des établissements et institutions subventionnés
-prévus à l'article 129 de la loi sont de la compétence du Département.
+La participation du canton aux dépenses d’exploitation des EMS pour personnes âgées s’élève au maximum à 30 pour cent des dépenses retenues pour
+les soins aux personnes âgées sur la base d’enquêtes périodiques et conformément à la planification.
 2
-Si les contrôles effectués révèlent des violations de la législation sur le subventionnement des établissements et institutions sanitaires, le Conseil d'Etat,
-sur proposition du Département, prononce les sanctions prévues à l'article 130
-de la loi. Demeurent réservées les sanctions prévues au titre dixième de la loi.
+Les dépenses retenues des EMS sont définies sur la base d’un décompte présenté annuellement conformément aux directives du département en la matière.
+3
+Les modalités de la répartition du subventionnement d’exploitation entre
+EMS sont précisées dans des directives du département portant sur des critères
+tels que l’activité, la population desservie, le nombre de lits, la masse salariale, le nombre de résidants ou d’autres critères pertinents.
+4
+Les acomptes pour les subventions d’exploitation sont versées trimestriellement. Les soldes sont versés après approbation des décomptes.
+Art. 39
+Centres médico-sociaux (CMS): dépenses d’exploitation
+1
+La participation du canton aux dépenses d’exploitation des centres médicosociaux s’élève à 62,5 pour cent de l’excédent de dépenses retenues, le solde
+étant pris en charge par les communes.
+2
+Les acomptes pour les subventions d’exploitation sont versés trimestriellement. Les soldes sont versés après approbation des décomptes.
+3
+Les subventions communales sont versées de façon régulière et, en principe,
+selon les mêmes modalités que les subventions du canton.
+Art. 40
+Autres établissements ou institutions
+1
+Dans le cadre de la planification sanitaire, le Conseil d’Etat peut reconnaître
+d’utilité publique et/ou attribuer des mandats à d’autres établissements ou
+institutions sanitaires notamment:
+a) aux structures chargées de la coordination des soins au niveau régional;
+b) à des structures intermédiaires entre les CMS et les EMS (unités d’accueil
+temporaire, appartements avec encadrement médico-social, foyers de jour,
+etc.), dans l’attente d’une législation spécifique;
+c) ainsi qu’aux établissements ou institutions spécifiques dont la création ou
+l’exploitation est dictée par des dispositions légales fédérales, en particulier
+les dispositions du code civil sur la privation de liberté à des fins
+d’assistance et le droit pénal des mineurs (art. 39 LEIS).
+2
+Le canton peut participer aux dépenses retenues des autres établissements ou
+institutions citées au précédent alinéa dans la mesure où le subventionnement
+de ces derniers n’est pas régi par d’autres dispositions légales spécifiques.
+3
+Le taux et les modalités de subventionnement sont arrêtés par le Conseil
+d’Etat, sur proposition du département, dans le cadre de ses compétences financières et du budget.
+
+810.10
+- 12 Art. 41
+Projets pilotes
+1
+Dans le cadre de la planification sanitaire, des compétences financières et des
+disponibilités budgétaires le département peut octroyer aux EMS, CMS et aux
+autres établissements ou institutions sanitaires une participation financière
+pour des projets pilotes concernant notamment l’introduction d’instruments,
+de mesure, d’analyse et de gestion de la qualité des soins, de la sécurité des
+patients et de l’adéquation des prestations ainsi que les nouvelles formes de
+prise en charge ou d’accompagnement des personnes âgées dans la collectivité, la promotion de la santé et la prévention.
+2
+Le département, après consultation des établissements et institutions concernés, fixe le taux et précise, dans des directives, les modalités de subventionnement des projets pilotes auxquels ces établissements et institutions doivent
+participer.
+3
+Les projets p ilotes font l’objet d’une évaluation régulière.
+4
+Après évaluation, le département décide de l’introduction généralisée de ces
+instruments.
 Art. 42
-Abrogation
-Sont abrogées toutes les dispositions contraires à la présente ordonnance, en
-particulier l'ordonnance du 20 novembre 1996 sur la planification et le subventionnement des établissements et institutions sanitaires ainsi que l'ordonnance du 10 décembre 1997 sur le subventionnement des soins semihospitaliers.
+Procédures budgétaires
+Les procédures budgétaires des autres établissements et institutions sanitaires
+sont précisées dans des directives du département.
 Art. 43
+Eventuels budgets supplémentaires
+Pour autant qu’il ne s’agisse pas de dépenses courantes dont l’évolution peut
+être suivie avec la diligence requise, les établissements et institutions sanitaires subventionnés peuvent demander en cours d’exercice, au département, un
+budget supplémentaire en cas de nécessité, d’urgence et d’imprévisibilité. Le
+département décide de l’acceptation ou du refus de ces demandes. Le cas
+échéant, il les transmet au Conseil d’Etat ou au Grand Conseil selon les procédures en vigueur.
+Art. 44
+Conventions tarifaires
+1
+Les conventions tarifaires relevant de la LAMal négociées entre les EMS et
+CMS et les assureurs sont soumises, pour préavis, à la commission des
+conventions.
+2
+La commission donne également son préavis sur les décisions à prendre en
+l’absence de convention.
+
+Section 5: Dispositions finales
+Art. 45
+Contrôles et sanctions
+1
+Les établissements et institutions sanitaires subventionnés font l’objet de
+contrôles par le département portant sur le respect de la planification, des
+mandats et contrats de prestations, du budget, des comptes et de l’affectation
+des subventions.
+
+810.10
+- 13 2
+
+Sur proposition du département, le Conseil d’Etat réduit, suspend ou supprime les subventions au cas où les établissements et institutions sanitaires
+subventionnés ne respecteraient pas la loi, les ordonnances ou les directives du
+département.
+Art. 46
+Voies de droit
+Sous réserve de dispositions particulières, la loi sur la procédure et la juridiction administratives (LPJA) s’applique.
+Art. 47
+Abrogation
+Toutes les dispositions contraires à la présente ordonnance sont abrogées en
+particulier l’ordonnance sur la planification sanitaire et le subventionnement
+des établissements et institutions sanitaires du 1er décembre 1999 et
+l’ordonnance sur le Réseau Santé Valais (planification et subventionnement
+des établissements hospitaliers du 12 novembre 2003).
+Art. 48
 Entrée en vigueur
 1
-Le Département est chargé de l'exécution de la présente ordonnance.
+Le département est chargé de l'application de la présente ordonnance.
 2
-Celle-ci sera publiée au Bulletin officiel pour entrer en vigueur au 1er janvier
-2000.
-Ainsi adopté en Conseil d'Etat, à Sion, le 1er décembre 1999.
+Elle est publiée au Bulletin officiel pour entrer en vigueur avec effet rétroactif au 1er février 2007.
+3
+Les dispositions en matière de subventionnement applicables au RSV entrent
+en vigueur avec effet rétroactif au 1er janvier 2007.
+Ainsi adopté en Conseil d’Etat, à Sion, le 19 décembre 2007.
 Le président du Conseil d’Etat: Jean-Jacques Rey-Bellet
 Le chancelier d’Etat: Henri v. Roten
