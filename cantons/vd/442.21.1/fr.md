@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "442.21.1"
 title: "RÈGLEMENT concernant le Fonds des estampes du Professeur Decker"
 lang: "fr"
-version: "2002-08-26"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/4b2cdfa4-c769-4934-aeb6-2bf80af10139/html"
+version: "2007-02-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/442.21.1?id=81b6651b-72c8-4d40-95e1-1feb182f6c19"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18723"
 format: "portal-html"
 ---
@@ -19,7 +19,7 @@ du 26 août 2002
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu le préavis du Département des institutions et des relations extérieures
+vu le préavis du Département des institutions et des relations extérieures[^1]
 
 arrête
 
@@ -39,21 +39,22 @@ arrête
 
 <sup>1</sup> La collection d'estampes est déposée dans un cabinet d'estampes au Musée Jenisch, à Vevey, qui la conserve et la met en valeur.
 
-###### Art. 5[^1]
+###### Art. 5[^2]
 
-<sup>1</sup> L'administration du fonds est confiée à une commission de sept membres, composée de la manière suivante :
+<sup>1</sup> L'administration du fonds est confiée à une commission de sept à dix membres composée de la manière suivante :
 
-- le doyen de la Faculté de médecine;
-- le chef du Service des affaires culturelles;
+- le doyen de la faculté en charge de la médecine à l'Université de Lausanne. Il peut désigner pour le remplacer à cette fonction un professeur en activité ou honoraire de la faculté en charge de la médecine;
+- le chef du service en charge des affaires culturelles[^1];
 - le directeur du Musée Jenisch;
-- le conservateur du Cabinet des estampes au Musée Jenisch;
-- trois personnes (dont deux représentants de la Faculté de médecine), nommées par le Conseil d'Etat, sur préavis des autres membres de la commission.
+- le conservateur du Cabinet des estampes du Musée Jenisch;
+- deux représentants de la faculté en charge de la médecine nommés pour 5 ans par le département en charge de la culture[^1] sur préavis des autres membres de la commission;
+- de un à quatre membres supplémentaires nommés pour 5 ans par le département en charge de la culture sur préavis des autres membres de la commission.
 
-<sup>2</sup> Le doyen de la Faculté de médecine assure la présidence de la commission.
+<sup>2</sup> Le doyen de la faculté en charge de la médecine ou la personne qu'il a désignée pour le remplacer assure la présidence de la commission.
 
 <sup>3</sup> La commission se réunit au moins une fois par année. Au surplus, elle s'organise elle-même.
 
-<sup>4</sup> Le Département des institutions et des relations extérieures (ci-après : DIRE) collabore à cette administration et gère le fonds.
+<sup>4</sup> Le département en charge de la culture collabore à cette administration et gère le fonds.
 
 ###### Art. 6
 
@@ -77,5 +78,5 @@ arrête
 
 <sup>1</sup> Le DIRE est chargé de l'exécution du présent règlement qui entre immédiatement en vigueur.
 
-[^1]: Historique: Modif. 1 du 07.03.2007 (Modification Al. 1,2,4; entrée en vigueur au 01.02.2007)
-[^2]: Voir l'organigramme de l'Etat de Vaud
+[^1]: Voir l'organigramme de l'Etat de Vaud
+[^2]: Historique: Modif. 1 du 07.03.2007 (Modification Al. 1,2,4; entrée en vigueur au 01.02.2007)
