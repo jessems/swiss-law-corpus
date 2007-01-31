@@ -3,67 +3,72 @@ jurisdiction: "UR"
 number: "2.4213"
 title: "PERSONALREGLEMENT"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/88864/de"
+version: "2007-02-01"
+source: "https://www.lexfind.ch/tolv/88868/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17969"
 format: "pdf"
 ---
 
-2. 4213
-(Mai 2001)
-
+2.4213
 PERSONALREGLEMENT
-(vom 24. Oktober 2000)1)
+(vom 24. Oktober 20001; Stand am 1. Februar 2007)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf Artikel 74 der Personalverordnung2),
+gestützt auf Artikel 74 der Personalverordnung vom 15. Dezember 1999
+(PV)2,
 beschliesst:
-
 1. Kapitel:
 
 ZWECK UND GELTUNGSBEREICH
 
 Artikel 1
-Dieses Reglement vollzieht die Personalverordnung2).
-2 Vorbehalten bleiben besondere Bestimmungen für einzelne Angestellte,
+1 Dieses Reglement vollzieht die Personalverordnung.
+2 Vorbehalten
+
+bleiben besondere Bestimmungen für einzelne Angestellte,
 Personalkategorien oder Sachbereiche, insbesondere für das Personal des
 Polizeikorps, des Amtes für Tiefbau und die kantonale Lehrerschaft.
-1
-
 2. Kapitel:
 
 ARBEITSVERHÄLTNIS
 
 Artikel 2
+
 Ausschreibung
-Die Ausschreibung erfolgt in weiblicher und männlicher oder in geschlechtsneutraler Form. Sie enthält gegebenenfalls Hinweise auf die Eignung der Stelle für die Teilzeitbeschäftigung und für den beruflichen Wiedereinstieg.
+
+1 Die
+
+Ausschreibung erfolgt in weiblicher und männlicher oder in geschlechtsneutraler Form. Sie enthält gegebenenfalls Hinweise auf die Eignung der Stelle für die Teilzeitbeschäftigung und für den beruflichen Wiedereinstieg.
 2 Die Ausschreibung kann insbesondere unterbleiben:
 a) wenn die Stelle durch Beförderung oder Versetzung innerhalb der Verwaltung oder ausnahmsweise auf dem Wege der Berufung besetzt wird;
 b) in Bereichen, in denen die öffentliche Ausschreibung einen unverhältnismässigen Aufwand bedeutet, namentlich für befristete Stellen oder für
 solche ohne tauglichen Stellenmarkt;
 c) wenn der Regierungsrat das aus anderen Gründen im Einzelfall beschliesst.
 3 Lehrstellen sind durch das Amt für Personal auszuschreiben.
+___________
 1
+2
 
-1)
-2)
-
-AB vom 10. November 2000.
+AB vom 10. November 2000
 RB 2.4211
 
 1
 
-2. 4213
-(Mai 2001)
-
+2.4213
 Artikel 3
+
 Anstellungsbehörde
+
 Anstellungsbehörde ist:
 a) der Regierungsrat für das höhere Kader und für Angestellte ab der Lohnklasse 16;
 b) die zuständige Direktion für alle übrigen Angestellten.
 Artikel 4
+
 Schriftlicher Arbeitsvertrag
-1 Mit jeder angestellten Person ist ein schriftlicher Arbeitsvertrag abzuschliessen. Dieser ist vorgängig vom Amt für Personal zu visieren und alsdann von den Vertragsparteien zu unterzeichnen.
+
+1 Mit
+
+jeder angestellten Person ist ein schriftlicher Arbeitsvertrag abzuschliessen. Dieser ist vorgängig vom Amt für Personal zu visieren und alsdann von den Vertragsparteien zu unterzeichnen.
 2 Der Arbeitsvertrag nennt mindestens:
 a) die Vertragsparteien;
 b) die Funktion, die auszuüben ist;
@@ -73,86 +78,114 @@ e) den Vertragsbeginn;
 f) die Vertragsdauer und
 g) den Hinweis auf das Personalrecht als Bestandteil des Arbeitsvertrages.
 3 Das Amt für Personal stellt Musterverträge zur Verfügung.
-4 Für Lehrverträge gelten die Bestimmungen des Obligationenrechts1) über
+4 Für Lehrverträge gelten die Bestimmungen des Obligationenrechts3 über
 den Lehrvertrag und des Bundesrechts über die Berufsbildung.
 Artikel 5
+
 Höheres Kader
+
 Zum höheren Kader gehören der Vorsteher oder die Vorsteherin der Kanzleidirektion, der Direktionssekretariate und der Ämter sowie der Stellvertreter oder die Stellvertreterin der Kanzleidirektion.
 Artikel 6
 
 Entschädigung bei einer Kündigung
 ohne sachlich zureichenden Grund
-Stellt das Gericht fest, dass einer angestellten Person ohne sachlich zureichenden Grund gekündigt worden ist, legt die Anstellungsbehörde im Einvernehmen mit dem Amt für Personal die Entschädigung im Sinne von Artikel 16 Absatz 4 der Personalverordnung2) fest.
+
+Stellt das Gericht fest, dass einer angestellten Person ohne sachlich zureichenden Grund gekündigt worden ist, legt die Anstellungsbehörde im Einvernehmen mit dem Amt für Personal die Entschädigung im Sinne von Artikel 16 Absatz 4 der Personalverordnung fest.
 Artikel 7
+
 Lohnfortzahlung im Todesfall
-Als nächste Angehörige im Sinne von Artikel 25 Absatz 4 der Personalverordnung2) gelten:
-1)
-2)
+
+Als nächste Angehörige im Sinne von Artikel 25 Absatz 4 der Personalverordnung gelten:
+___________
+3
+
+SR 220
 
 2
 
-SR 220
-RB 2.4211
-
-2. 4213
-(Mai 2001)
-
-a) Der Ehegatte oder die Ehegattin, Blutsverwandte in auf- oder absteigender Linie, Adoptiveltern und Adoptivkinder, Stiefeltern und Stiefkinder sowie Personen, die mit der verstorbenen Person durch ein Pflegeverhältnis verbunden waren;
+2.4213
+a) Der Ehegatte oder die Ehegattin, der eingetragene Partner oder die
+eingetragene Partnerin, Blutsverwandte in auf- oder absteigender Linie,
+Adoptiveltern und Adoptivkinder, Stiefeltern und Stiefkinder sowie
+Personen, die mit der verstorbenen Person durch ein Pflegeverhältnis
+verbunden waren;4
 b) Konkubinatspartner, sofern das Zusammenleben mit der verstorbenen
 Person mindestens fünf Jahre gedauert hat, die Unterstützung durch die
 verstorbene Person regelmässig erfolgt ist, die verstorbene Person mehr
 als die Hälfte an den Lebensunterhalt beigesteuert hat und ihr Tod eine
 wesentliche finanzielle Beeinträchtigung in der bisherigen Lebensweise
-der begünstigten Person zur Folge hat. Die begünstigte Person hat hiefür
-den Nachweis zu erbringen.
-
+der begünstigten Person zur Folge hat. Die begünstigte Person hat
+hiefür den Nachweis zu erbringen.
 3. Kapitel:
 
 PFLICHTEN DER ANGESTELLTEN
 
-1. Abschnitt: Arbeitszeit
-1. Unterabschnitt: A l l g e m e i n e B e s t i m m u n g e n
+1. Abschnitt:
+
+Arbeitszeit
+
+1. Unterabschnitt:
 Artikel 8
+
+Allgemeine Bestimmungen
+
 Soll-Arbeitszeit
-1 Die Soll-Arbeitszeit richtet sich nach Artikel 29 der Personalverordnung1).
-Sie beträgt 42 Stunden in der Woche und 8 Stunden und 24 Minuten im Tag.
+
+1 Die Soll-Arbeitszeit richtet sich nach Artikel 29 der Personalverordnung.
+
+Sie beträgt 42 Stunden in der Woche und 8 Stunden und 24 Minuten im
+Tag.
 2 Die jährliche Soll-Arbeitszeit für Vollzeitbeschäftigte ergibt sich durch die
 Multiplikation der Anzahl Arbeitstage eines Jahres mit der täglichen Soll-Arbeitszeit – unter Berücksichtigung der dienstfreien Tage.
 3 Das Amt für Personal gibt jedes Jahr die monatlich und jährlich zu leistende Soll-Arbeitszeit bekannt.
 Artikel 9
+
 Arbeitszeitrahmen
-Die normale Arbeitszeit dauert von Montag bis Freitag. In begründeten
+
+1 Die
+
+normale Arbeitszeit dauert von Montag bis Freitag. In begründeten
 Ausnahmefällen kann die vorgesetzte Person Arbeit am Wochenende bewilligen.
-2 Pro Woche werden höchstens 50 Stunden und pro Tag höchstens 12 Stunden angerechnet. Der Direktionsvorsteher oder die Direktionsvorsteherin
-kann in zwingenden Fällen Ausnahmen bewilligen.
-3 Die Arbeit kann zwischen 06.00 Uhr und 20.00 Uhr geleistet werden. Werden mehr als sechs Stunden pro Tag gearbeitet, ist eine Pause von mindestens 30 Minuten einzuhalten. Diese wird von der täglichen Arbeitszeit abgezogen.
-1
+2 Pro Woche werden höchstens 50 Stunden und pro Tag höchstens 12
+Stunden angerechnet. Der Direktionsvorsteher oder die Direktionsvorsteherin kann in zwingenden Fällen Ausnahmen bewilligen.
+3 Die Arbeit kann zwischen 06.00 Uhr und 20.00 Uhr geleistet werden. Werden mehr als sechs Stunden pro Tag gearbeitet, ist eine Pause von minde___________
+4
 
-1)
-
-RB 2.4211
+Fassung gemäss RRB vom 9. Januar 2007, in Kraft gesetzt auf den 1. Februar 2007
+(AB vom 19. Januar 2007).
 
 3
 
-2. 4213
-(Mai 2001)
+2.4213
+stens 30 Minuten einzuhalten. Diese wird von der täglichen Arbeitszeit
+abgezogen.
+Artikel 10
 
-Artikel 10 Erreichbarkeit
+Erreichbarkeit
+
 Die Erreichbarkeit der Amtsstelle für die Öffentlichkeit ist grundsätzlich von
 Montag bis Freitag wie folgt sicherzustellen:
 a) von 08.00 Uhr bis 12.00 Uhr;
 b) von 13.30 Uhr bis 17.00 Uhr.
 Artikel 11
+
 Öffnungszeiten
+
 1 Amtsstellen mit regelmässigem unangemeldetem Publikumsverkehr sind
+
 von Montag bis Freitag von 08.30 Uhr bis 11.30 Uhr und von 14.00 Uhr bis
 17.00 Uhr, am Donnerstag zudem bis 18.00 Uhr offenzuhalten.
 2 In begründeten Fällen und im Einvernehmen mit der Direktion können die
 Verwaltungsstellen abweichende Öffnungszeiten festlegen.
+2. Unterabschnitt:
+Artikel 12
 
-2. Unterabschnitt: A r b e i t s z e i t f o r m e n
-Artikel 12 Grundsatz
-Die flexiblen Arbeitszeitformen geben den Angestellten, die nicht an feste
+Arbeitszeitformen
+
+Grundsatz
+
+1 Die flexiblen Arbeitszeitformen geben den Angestellten, die nicht an feste
+
 Arbeitszeiten gebunden sind, die Möglichkeit, ihre Arbeitszeit im Rahmen
 dieses Reglements selber einzuteilen. Dabei stehen folgende drei Arbeitszeitformen zur Verfügung:
 a) gleitende Arbeitszeit;
@@ -166,71 +199,79 @@ Arbeitszeitform ist die Direktion.
 in begründeten Fällen Ausnahmen bewilligen.
 4 Die Angestellten erfassen ihre Arbeitszeit täglich. Die vorgesetzte Person
 kann die Zeiterfassung jederzeit einsehen.
-1
+Artikel 13
 
-Artikel 13 Blockzeiten
+Blockzeiten
+
 Es gelten folgende Blockzeiten:
 a) von 08.30 Uhr bis 11.30 Uhr;
 b) von 14.00 Uhr bis 16.30 Uhr.
 4
 
-2. 4213
-(Mai 2006)
+2.4213
+Artikel 14
 
-Artikel 14 Gleitzeiten
-1 Während der Gleitzeit können die Angestellten ihren Arbeitsbeginn, die Mittagspause und das Arbeitsende frei wählen, sofern die vorgesetzte Person
-keine Einschränkungen aus betrieblichen Gründen angeordnet hat.
+Gleitzeiten
+
+1 Während
+
+der Gleitzeit können die Angestellten ihren Arbeitsbeginn, die
+Mittagspause und das Arbeitsende frei wählen, sofern die vorgesetzte
+Person keine Einschränkungen aus betrieblichen Gründen angeordnet hat.
 2 Die Gleitzeit ist wie folgt festgelegt:
 a) von 06.00 Uhr bis 08.30 Uhr;
 b) von 11.30 Uhr bis 14.00 Uhr;
 c) von 16.30 Uhr bis 20.00 Uhr.
-Artikel 15 Gleitzeitsaldo
-Aus der Differenz zwischen der täglichen Soll-Arbeitszeit und der tatsächlich geleisteten Arbeitszeit ergeben sich Zeitguthaben oder Zeitschulden.
+Artikel 15
+
+Gleitzeitsaldo
+
+1 Aus der Differenz zwischen der täglichen Soll-Arbeitszeit und der tatsäch-
+
+lich geleisteten Arbeitszeit ergeben sich Zeitguthaben oder Zeitschulden.
 Diese dürfen 15 Stunden pro Monat nicht überschreiten. Die Abrechnungsperiode beträgt einen Monat.
 2 Zeitguthaben müssen grundsätzlich während der Gleitzeit kompensiert
 werden. Während der Blockzeit ist eine Kompensation höchstens im Rahmen eines Tages pro Monat möglich; sie bedarf der vorgängigen Zustimmung der vorgesetzten Person.
 3 Bei Teilzeitbeschäftigten gelten diese Regeln entsprechend dem Beschäftigungsgrad.
-1
+Artikel 16
 
-Artikel 16 Fixe Arbeitszeit
+Fixe Arbeitszeit
+
 Aus organisatorischen oder anderen betrieblichen Gründen kann die vorgesetzte Person Arbeitsbeginn und -ende pro Bereich oder individuell festlegen.
-Artikel 17 Jahresarbeitszeit
-Im Rahmen dieses Reglements können die Angestellten mit der vorgesetzten Person eine Jahresarbeitszeit vereinbaren.
+Artikel 17
+
+Jahresarbeitszeit
+
+1 Im Rahmen dieses Reglements können die Angestellten mit der vorge-
+
+setzten Person eine Jahresarbeitszeit vereinbaren.
+
 2 Die Verteilung der zu leistenden Arbeitszeit muss zum Voraus vereinbart
+
 werden. Die vereinbarte Jahresarbeitszeit muss innerhalb eines Kalenderjahres geleistet werden. Die Direktion kann bei Bedarf ein anderes geeignetes Datum für den Saldoübertrag bestimmen.
 3 Es darf ein Saldo von höchstens 80 Plus- oder Minusstunden auf die neue
 Abrechnungsperiode übertragen werden. Zeitguthaben, die am Ende der
 Abrechnungsperiode den Saldo von 80 Plusstunden überschreiten, verfallen.
-1
+Artikel 18
 
-Artikel 18 Beendigung des Arbeitsverhältnisses
+Beendigung des Arbeitsverhältnisses
+
 Wird das Arbeitsverhältnis beendigt, sind Zeitguthaben und Zeitschulden bis
 zum Austrittstag auszugleichen. Gelingt das aus beachtenswerten Gründen
 5
 
-2. 4213
-(Mai 2006)
-
+2.4213
 nicht, sind Zeitguthaben finanziell abzugelten, während Zeitschulden zu einer entsprechenden Lohnreduktion führen.
-3. Unterabschnitt: B a n d b r e i t e n m o d e l l
+3. Unterabschnitt:
+
+Bandbreitenmodell
+
 Artikel 19
-1 Sofern es der Dienstbetrieb zulässt, können Vollzeitbeschäftigte mit Einwilligung der vorgesetzten Person die ihnen zusagende Variante des folgenden
-Bandbreitenmodells wählen:
+1 Sofern
+
+es der Dienstbetrieb zulässt, können Vollzeitbeschäftigte mit
+Einwilligung der vorgesetzten Person die ihnen zusagende Variante des folgenden Bandbreitenmodells wählen:
 Variante
-
-Wöchentliche
-Arbeitszeit
-in Stunden
-
-Tägliche
-Normalarbeitszeit
-
-Lohn in
-Prozent
-
-Zusätzliche
-Ferientage
-
 1
 2
 3
@@ -243,6 +284,26 @@ Ferientage
 10
 11
 
+Tägliche
+Arbeitszeit
+in Stunden
+8,4
+8,4
+8,4
+8,2
+8,2
+8,2
+8,0
+8,0
+8,0
+7,8
+7,8
+
+5 Ausgleichstage
+1 Wochenarbeitsstunde
+
+Wöchentliche
+Normalarbeitszeit
 42
 42
 42
@@ -255,17 +316,11 @@ Ferientage
 39
 39
 
-8,4
-8,4
-8,4
-8,2
-8,2
-8,2
-8,0
-8,0
-8,0
-7,8
-7,8
+Lohn in
+Prozent
+
+Zusätzliche
+Ferientage
 
 100,0
 98,0
@@ -291,78 +346,107 @@ Ferientage
 0
 5
 
-5 Ausgleichstage
 = 2.0 % Lohnreduktion
-1 Wochenarbeitsstunde = 2.4 % Lohnreduktion
-2 Angestellte, die nach einer Variante 2 bis 11 arbeiten möchten, haben das
-ihrer vorgesetzten Person zum Voraus schriftlich zu beantragen. Der Entscheid ist dem Amt für Personal schriftlich mitzuteilen. Eine vereinbarte Variante gilt in der Regel während eines Jahres; sie kann im gleichen Verfahren
-verlängert oder geändert werden.
-2. Abschnitt: Überstundenarbeit
-Artikel 20 Grundsatz
-Als Überstundenarbeit gelten die vom Direktionsvorsteher oder von der Direktionsvorsteherin angeordneten Arbeitsstunden, welche die vereinbarte
-Arbeitszeit übersteigen. Gleichzeitig ist die angeordnete Überstundenarbeit
-dem Amt für Personal zu melden.1)
-2 Die Überstundenarbeit wird bei der Zeiterfassung separat und unabhängig
-vom Gleitzeitsaldo ausgewiesen.
-1
+= 2.4 % Lohnreduktion
 
-1)
+2 Angestellte, die nach einer Variante 2 bis 11 arbeiten möchten, haben das
+
+ihrer vorgesetzten Person zum Voraus schriftlich zu beantragen. Der Entscheid ist dem Amt für Personal schriftlich mitzuteilen. Eine vereinbarte
+Variante gilt in der Regel während eines Jahres; sie kann im gleichen
+Verfahren verlängert oder geändert werden.
+2. Abschnitt:
+
+Überstundenarbeit
+
+Artikel 20
+
+Grundsatz
+
+1 Als Überstundenarbeit gelten die vom Direktionsvorsteher oder von der Di-
+
+rektionsvorsteherin angeordneten Arbeitsstunden, welche die vereinbarte
 
 6
 
-Fassung gemäss RRB vom 10. Januar 2006, in Kraft gesetzt auf den 1. Januar 2006
-(AB vom 27. Januar 2006).
+2.4213
+Arbeitszeit übersteigen. Gleichzeitig ist die angeordnete Überstundenarbeit
+dem Amt für Personal zu melden.5
+2 Die Überstundenarbeit wird bei der Zeiterfassung separat und unabhängig
+vom Gleitzeitsaldo ausgewiesen.
+Artikel 21
 
-2. 4213
-(Mai 2006)
+Abgeltung
 
-Artikel 21 Abgeltung
-1 Die angeordnete Überstundenarbeit wird im Einvernehmen mit der vorgesetzten Person mit Freizeit kompensiert. Der Ausgleich hat grundsätzlich
+1 Die angeordnete Überstundenarbeit wird im Einvernehmen mit der vorge-
+
+setzten Person mit Freizeit kompensiert. Der Ausgleich hat grundsätzlich
 binnen eines Kalenderjahres zu erfolgen.
 2 Ist ein Zeitausgleich aus betrieblichen Gründen nicht möglich, vergütet der
-Regierungsrat die Überstundenarbeit bar, sofern und soweit die Überstundenarbeit zum Voraus angeordnet worden ist.1)
-3. Abschnitt: Absenzen
+Regierungsrat die Überstundenarbeit bar, sofern und soweit die Überstundenarbeit zum Voraus angeordnet worden ist.6
+3. Abschnitt:
+
+Absenzen
+
 Artikel 22
 
 Unbezahlte Absenzen
 a) Grundsatz
+
 1 Alle voraussehbaren Absenzen sind bewilligungspflichtig. Die Bewilligung
+
 wird erteilt, wenn es der Dienstbetrieb zulässt.
+
 2 Bei unvorhersehbaren zwingenden Absenzen hat die angestellte Person
+
 den Vorgesetzten oder die Vorgesetzte sofort nach der Absenz zu benachrichtigen.
-Artikel 23 b) Kurzabsenzen
-Kurzabsenzen sind stundenweise Abwesenheiten zur Erledigung dringender persönlicher Angelegenheiten während der Normalarbeitszeit.
+Artikel 23
+
+b) Kurzabsenzen
+
+1 Kurzabsenzen sind stundenweise Abwesenheiten zur Erledigung dringen-
+
+der persönlicher Angelegenheiten während der Normalarbeitszeit.
+
 2 Kurzabsenzen sind wenn möglich ausserhalb der Blockzeiten anzusetzen.
+
 Sie gelten nicht als Arbeitszeit. Die ausfallende Arbeitszeit muss erfasst und
 kompensiert werden.
-1
+Artikel 24
 
-Artikel 24 Bezahlte Absenzen
-Die angestellte Person hat in folgenden Fällen Anspruch auf bezahlte Absenz:
-a) eigene Vermählung einschliesslich Ab- und Anmeldung bei Amtsstellen:
-5 Tage;
-b) Geburt eigener Kinder: 2 Tage; für Frauen bleibt der Schwangerschaftsurlaub nach Artikel 59 der Personalverordnung2) vorbehalten.
-Fällt diese bezahlte Absenz in die Ferien oder auf Feiertage (ausgenommen
-Sonntage und Samstage), kann sie nachbezogen werden.
-2 Die angestellte Person hat in folgenden Fällen Anspruch auf bezahlte Absenz, sofern diese unvermeidlicherweise in die Arbeitszeit fällt:
-a) Vermählung der Eltern, Geschwister oder Kinder: 1 Tag;
-b) Todesfall des Ehegatten oder der Ehegattin, eigener Kinder oder Eltern:
-bis 3 Tage;
-1
+Bezahlte Absenzen
+
+1 Die angestellte Person hat in folgenden Fällen Anspruch auf bezahlte Ab-
+
+senz:
+a) eigene Vermählung oder Eintragung der eigenen Partnerschaft
+einschliesslich Ab- und Anmeldung bei Amtsstellen: 5 Tage;7
+___________
+5
 
 Fassung gemäss RRB vom 10. Januar 2006, in Kraft gesetzt auf den 1. Januar 2006
 (AB vom 27. Januar 2006).
-2) RB 2.4211
-1)
+6
+Fassung gemäss RRB vom 10. Januar 2006, in Kraft gesetzt auf den 1. Januar 2006
+(AB vom 27. Januar 2006).
+7
+Fassung gemäss RRB vom 9. Januar 2007, in Kraft gesetzt auf den 1. Februar 2007
+(AB vom 19. Januar 2007).
 
 7
 
-2. 4213
-(Mai 2006)
-
+2.4213
+b) Geburt eigener Kinder: 2 Tage; für Frauen bleibt der Schwangerschaftsurlaub nach Artikel 59 der Personalverordnung vorbehalten.
+Fällt diese bezahlte Absenz in die Ferien oder auf Feiertage (ausgenommen
+Sonntage und Samstage), kann sie nachbezogen werden.
+2 Die angestellte Person hat in folgenden Fällen Anspruch auf bezahlte Absenz, sofern diese unvermeidlicherweise in die Arbeitszeit fällt:
+a) Vermählung der Eltern, Geschwister oder Kinder oder Eintragung der
+Partnerschaft eines Elternteils, Geschwisters oder Kindes: 1 Tag;8
+b) Todesfall des Ehegatten oder der Ehegattin, des eingetragenen Partners
+oder der eingetragenen Partnerin, eigener Kinder oder Eltern:
+bis 3 Tage;9
 c) Todesfall der Schwiegereltern, Grosseltern oder Geschwister: 1 Tag;
-d) Beerdigung von Mitarbeiterinnen oder Mitarbeitern: 1/2 Tag;
-e) zwingende Teilnahme an einer Beerdigung: 1/2 Tag;
+d) Beerdigung von Mitarbeiterinnen oder Mitarbeitern: ½ Tag;
+e) zwingende Teilnahme an einer Beerdigung: ½ Tag;
 f) Umzug des eigenen Haushaltes: 1 Tag;
 g) Vorladung als Zeuge oder Auskunftsperson: gemäss Aufgebot;
 h) Stellensuche nach der Kündigung der Arbeitsstelle: 3 Tage;
@@ -375,126 +459,163 @@ m) Mitwirkung in öffentlichen Ämtern: bis höchstens 15 Arbeitstage pro Jahr;
 n) bei Krankheit von eigenen Kindern oder Abwesenheit der Pflegeperson:
 bis 2 Tage pro Jahr;
 o) Arzt- und Zahnarztbesuch.
-3 Die bezahlten Absenzen nach Absatz 2 dürfen nur bezogen werden, soweit
-sie erforderlich sind, um die entsprechenden Tätigkeiten auszuüben. Allfällige Erwerbsersatzleistungen sind dem Kanton abzuliefern.
+3 Die bezahlten Absenzen nach Absatz 2 dürfen nur bezogen werden,
+soweit sie erforderlich sind, um die entsprechenden Tätigkeiten auszuüben.
+Allfällige Erwerbsersatzleistungen sind dem Kanton abzuliefern.
+Artikel 25
 
-Artikel 25 Zusätzliche Absenzen
-Andere oder weitergehende bezahlte Absenzen können bewilligen:
+Zusätzliche Absenzen
+
+1 Andere oder weitergehende bezahlte Absenzen können bewilligen:
+
 a) der Direktionssekretär oder die Direktionssekretärin bzw. der Amtsvorsteher oder die Amtsvorsteherin: 3 Arbeitstage pro Jahr;
 b) der Direktionsvorsteher oder die Direktionsvorsteherin: 10 Arbeitstage
 pro Jahr;
 c) der Regierungsrat: in allen anderen Fällen.
+___________
+8
 
-1
-
-Für unbezahlte Absenzen kann die Anstellungsbehörde bis 60 Arbeitstage
-bewilligen.
-
-2
-
-Artikel 26 Schwangerschaftsurlaub
-Für den bezahlten achtwöchigen Schwangerschaftsurlaub nach Artikel 59
-der Personalverordnung1) ist der bisherige Beschäftigungsgrad massgebend, für den zusätzlichen vierwöchigen der für die Zukunft vereinbarte.
-
-1)
+Fassung gemäss RRB vom 9. Januar 2007, in Kraft gesetzt auf den 1. Februar 2007
+(AB vom 19. Januar 2007).
+9
+Fassung gemäss RRB vom 9. Januar 2007, in Kraft gesetzt auf den 1. Februar 2007
+(AB vom 19. Januar 2007).
 
 8
 
-RB 2.4211
+2.4213
+2 Für unbezahlte Absenzen kann die Anstellungsbehörde bis 60 Arbeitstage
 
-2. 4213
-(Mai 2001)
+bewilligen.
 
+Artikel 2610
 4. Kapitel:
 
 RECHTE DER ANGESTELLTEN
 
-1. Abschnitt: Lohn
+1. Abschnitt:
+
+Lohn
+
 Artikel 27
 
 Einreihung der Stelle
 a) Grundlagen
-1 Das Amt für Personal ermittelt in Zusammenarbeit mit der jeweiligen Direktion für jede Stelle entsprechend dem Schwierigkeitsgrad die zutreffenden
-Lohnklassen. Es kann sich dabei von Fachpersonen beraten lassen.
+
+1 Das
+
+Amt für Personal ermittelt in Zusammenarbeit mit der jeweiligen
+Direktion für jede Stelle entsprechend dem Schwierigkeitsgrad die zutreffenden Lohnklassen. Es kann sich dabei von Fachpersonen beraten lassen.
 2 Die Direktionen haben zu diesem Zweck dem Amt für Personal die erforderlichen Unterlagen zur Verfügung zu stellen.
 3 Gestützt darauf erlässt der Regierungsrat den Einreihungsplan.
-Artikel 28 b) Einreihung im Einzelfall
+Artikel 28
+
+b) Einreihung im Einzelfall
+
 Im Rahmen des Einreihungsplanes unterbreitet die Anstellungsbehörde
 ihren Vorschlag zur Einreihung der Stelle dem Amt für Personal.
-Artikel 29 Neubewertung
-Hat sich der Schwierigkeitsgrad einer Stelle wesentlich verändert, ermittelt
+Artikel 29
+
+Neubewertung
+
+1 Hat sich der Schwierigkeitsgrad einer Stelle wesentlich verändert, ermittelt
+
 das Amt für Personal, auf Antrag der Anstellungsbehörde oder von sich aus,
 die neu zutreffenden Lohnklassen.
 2 Ersucht die angestellte Person um eine Neubewertung, entscheidet die Direktion, ob das Neubewertungsverfahren eingeleitet werden soll.
 3 Die Direktion hat die wesentlichen Veränderungen des Schwierigkeitsgrades zu begründen sowie die allenfalls geänderten Unterlagen, wie Organigramme, Pflichtenhefte und Anforderungsprofile, einzureichen.
 4 Gesuche um eine Neubewertung aus nicht organisatorischen Gründen
 sind dem Amt für Personal jeweils bis zum 31. März einzureichen.
-1
 
-Artikel 30 Ausserordentliche Zuwendungen
-Auf Antrag der Finanzdirektion bestimmt der Regierungsrat jährlich die
-Höchstsumme, die insgesamt für ausserordentliche Zuwendungen zur Verfügung steht, und den Anteil, der davon jeder Direktion zugeteilt ist.
-2 In diesem Rahmen und gestützt auf Artikel 42 der Personalverordnung1)
-entscheidet die für den Stufenanstieg zuständige Behörde, ob und für wen
-sie eine ausserordentliche Zuwendung verfügen will.
-1
+___________
+10
 
-1)
-
-RB 2.4211
+Fassung gemäss RRB vom 9. Januar 2007, in Kraft gesetzt auf den 1. Februar 2007
+(AB vom 19. Januar 2007).
 
 9
 
-2. 4213
-(Mai 2001)
+2.4213
+Artikel 30
 
-Artikel 31 Stundenlohn und Fixum
-1 Angestellte, die weniger als drei Monate oder mit einem Beschäftigungsgrad unter 40 Prozent angestellt sind, können mit einem Stundenlohn oder
+Ausserordentliche Zuwendungen
+
+1 Auf
+
+Antrag der Finanzdirektion bestimmt der Regierungsrat jährlich die
+Höchstsumme, die insgesamt für ausserordentliche Zuwendungen zur Verfügung steht, und den Anteil, der davon jeder Direktion zugeteilt ist.
+2 In diesem Rahmen und gestützt auf Artikel 42 der Personalverordnung
+entscheidet die für den Stufenanstieg zuständige Behörde, ob und für wen
+sie eine ausserordentliche Zuwendung verfügen will.
+Artikel 31
+
+Stundenlohn und Fixum
+
+1 Angestellte, die weniger als drei Monate oder mit einem Beschäftigungs-
+
+grad unter 40 Prozent angestellt sind, können mit einem Stundenlohn oder
 einem Fixum entschädigt werden.
 2 Der Stundenlohn ist auf der Grundlage der Normalarbeitszeit anhand des
 Schwierigkeitsgrades und der Lohnklasse gemäss dem Einreihungsplan zu
 berechnen. Das Fixum ist nach den gleichen Kriterien festzulegen.
 3 Das Amt für Personal stellt den Direktionen eine entsprechende Stundenlohntabelle zur Verfügung.
-4 Mit dem Stundenlohn oder dem Fixum sind sämtliche Ansprüche der Angestellten abgegolten. Die Bestandteile des Stundenlohns, wie Ferienanteil
-und Sachentschädigung, sind im Arbeitsvertrag mit der betreffenden Person
-auszuweisen.
-Artikel 32 Lohn bei Krankheit befristet beschäftigter Angestellter
-Die Regelung nach Artikel 54 Absatz 1 und 2 der Personalverordnung1) gilt
+4 Mit dem Stundenlohn oder dem Fixum sind sämtliche Ansprüche der
+Angestellten abgegolten. Die Bestandteile des Stundenlohns, wie Ferienanteil und Sachentschädigung, sind im Arbeitsvertrag mit der betreffenden
+Person auszuweisen.
+Artikel 32
+
+Lohn bei Krankheit befristet beschäftigter Angestellter
+
+Die Regelung nach Artikel 54 Absatz 1 und 2 der Personalverordnung gilt
 auch für Angestellte, die in einem befristeten Anstellungsverhältnis zum
 Kanton stehen.
+2. Abschnitt:
 
-2. Abschnitt: Zulagen, Dienstaltersgeschenk
+Zulagen, Dienstaltersgeschenk
 und besondere Vergütungen
-1. Unterabschnitt: D i e n s t a l t e r s g e s c h e n k u n d S t e l l v e r t r e t u n g
-Artikel 33 Dienstaltersgeschenk
+
+1. Unterabschnitt:
+Artikel 33
+
+Dienstaltersgeschenk und Stellvertretung
+
+Dienstaltersgeschenk
+
 Der Anspruch auf ein Dienstaltersgeschenk besteht nur, wenn die entsprechenden Dienstjahre voll erfüllt sind. Er wird bei 25 und 40 Dienstjahren
 durch einen Regierungsratsbeschluss und bei den übrigen durch einen Direktionsbeschluss festgelegt.
-Artikel 34 Stellvertretung
-1 Wird eine angestellte Person länger als drei Monate für eine höher eingereihte Funktion eingesetzt, so hat sie grundsätzlich Anspruch auf eine Vergütung.
-2 Kein Anspruch auf Vergütung besteht, wenn die Stellvertretung in den Aufgabenbereich der angestellten Person gehört, keine besonderen Anforderungen stellt oder der Ausbildung der stellvertretenden Person dient.
-1)
-
-RB 2.4211
 
 10
 
-2. 4213
-(Mai 2001)
-3 Die Vergütung beträgt pro Arbeitstag höchstens 1/
-260 der Verbesserung, die
-für die höher eingestufte Aufgabe in Frage kommt.
+2.4213
+Artikel 34
 
-2. Unterabschnitt: S p e s e n
-Artikel 35 Verpflegung und Übernachtung
-1 Die angestellte Person hat für Amtsverrichtungen ausserhalb des Arbeitsortes Anspruch auf folgende Entschädigungen:
+Stellvertretung
+
+1 Wird eine angestellte Person länger als drei Monate für eine höher einge-
+
+reihte Funktion eingesetzt, so hat sie grundsätzlich Anspruch auf eine Vergütung.
+2 Kein Anspruch auf Vergütung besteht, wenn die Stellvertretung in den Aufgabenbereich der angestellten Person gehört, keine besonderen Anforderungen stellt oder der Ausbildung der stellvertretenden Person dient.
+3 Die Vergütung beträgt pro Arbeitstag höchstens 1/260 der Verbesserung,
+die für die höher eingestufte Aufgabe in Frage kommt.
+2. Unterabschnitt:
+Artikel 35
+
+Spesen
+
+Verpflegung und Übernachtung
+
+1 Die angestellte Person hat für Amtsverrichtungen ausserhalb des Arbeits-
+
+ortes Anspruch auf folgende Entschädigungen:
 a) für jede Hauptmahlzeit
 Fr. 22.—
 b) für das Frühstück
-Fr. 8.—
+Fr.
+8.—
 c) für Nebenauslagen innerhalb des Kantons
-Fr. 5.—
-d) für Nebenauslagen ausserhalb des Kantons
-Fr. 12.—
+Fr.
+5.—
+d) für Nebenauslagen ausserhalb des Kantons Fr. 12.—
 e) als Rucksackentschädigung
 Fr. 15.—
 f) für Übernachten und Frühstück
@@ -504,29 +625,38 @@ wenn und soweit tatsächlich Auslagen entstanden sind.
 3 Sofern die Vergütung die tatsächlichen Auslagen der angestellten Person
 nicht deckt, hat sie Anspruch auf Ersatz der tatsächlichen Auslagen, wenn
 der Mehraufwand ausgewiesen und begründet ist.
-Artikel 36 Reisespesen
-Für Dienstfahrten sind in der Regel die öffentlichen Verkehrsmittel zu
+Artikel 36
+
+Reisespesen
+
+1 Für
+
+Dienstfahrten sind in der Regel die öffentlichen Verkehrsmittel zu
 benützen.
-2 Die Angestellten haben grundsätzlich Anspruch auf die Vergütung der Kosten für ein Billett zweiter Klasse.
+2 Die Angestellten haben grundsätzlich Anspruch auf die Vergütung der
+Kosten für ein Billett zweiter Klasse.
 3 Anspruch auf die Vergütung der Kosten eines Erstklassbillettes haben:
 a) Angestellte ab der Lohnklasse 12 und höhere;
 b) Angestellte, die eine in der ersten Klasse reisende Person dienstlich begleiten.
-4 Die Angestellten haben Anspruch auf die Vergütung der Taxispesen, sofern
-besondere Umstände die Benützung dieses Transportmittels erfordern.
-1
+4 Die Angestellten haben Anspruch auf die Vergütung der Taxispesen,
+sofern besondere Umstände die Benützung dieses Transportmittels
+erfordern.
+11
 
+2.4213
 Artikel 37
 
 Private Motorfahrzeuge
 a) Bewilligung
+
 Können erheblich Zeit und Kosten eingespart werden oder ist der Einsatz eines Motorfahrzeuges bedeutend zweckmässiger, so kann die Anstellungsbehörde die Benützung des privaten Motorfahrzeuges generell oder im Einzelfall bewilligen.
-11
+Artikel 38
 
-2. 4213
-(Mai 2001)
+b) Spesenersatz
 
-Artikel 38 b) Spesenersatz
-1 Für bewilligte Fahrten mit Privatfahrzeugen hat die angestellte Person Anspruch auf folgende Vergütungen pro effektiv gefahrenen Kilometer:
+1 Für bewilligte Fahrten mit Privatfahrzeugen hat die angestellte Person An-
+
+spruch auf folgende Vergütungen pro effektiv gefahrenen Kilometer:
 a) mit Personenwagen Fr. –.70;
 b) mit Motorrädern Fr. –.35;
 c) Parkgebühren nach Aufwand.
@@ -535,227 +665,289 @@ Fahrstrecke vom Arbeitsplatz an den auswärtigen Ort oder direkt vom
 Wohnsitz an diesen Ort.
 3 Mit dem Spesenersatz sind sämtliche Ansprüche für die Benützung des
 Privatfahrzeuges abgegolten.
-Artikel 39 c) besondere Verhältnisse
-Für die Benützung des Privatfahrzeuges zu Dienstfahrten, die jährlich
-12’000 km übersteigen, trifft die Direktion mit der angestellten Person eine
+Artikel 39
+
+c) besondere Verhältnisse
+
+1 Für
+
+die Benützung des Privatfahrzeuges zu Dienstfahrten, die jährlich
+12'000 km übersteigen, trifft die Direktion mit der angestellten Person eine
 Sonderregelung, die der Finanzkontrolle und dem Amt für Personal mitzuteilen ist.
 2 Angestellten, die ihr Motorfahrzeug regelmässig und vorwiegend unter besonders schwierigen Verhältnissen auf Dienstfahrten einsetzen oder deren
 Fahrzeug ausserordentlich beansprucht wird, kann die Direktion im Einvernehmen mit dem Amt für Personal einen Zuschlag bis zehn Rappen pro Kilometer bewilligen.
-1
+Artikel 40
 
-Artikel 40 Reisen ins Ausland
+Reisen ins Ausland
+
 Dienstreisen ins Ausland bedürfen vorgängig der Zustimmung des Direktionsvorstehers oder der Direktionsvorsteherin.
-Artikel 41 Abrechnung
+Artikel 41
+
+Abrechnung
+
 Spesenvergütungen sind in der Regel monatlich, spätestens quartalsweise
 geltend zu machen.
 
-3. Unterabschnitt: S i t z u n g e n
-Artikel 42
-Nimmt die angestellte Person an Sitzungen und Delegationen teil, die zum
-grössten Teil ausserhalb der normalen Arbeitszeit oder an dienstfreien Tagen stattfinden, kann sie die gleiche Entschädigung beanspruchen wie die
-beauftragten Personen nach der Nebenamtsverordnung1).
-
-1
-
-1)
-
-RB 2.2251
-
 12
 
-2. 4213
-(Mai 2001)
+2.4213
+3. Unterabschnitt:
 
-Bei solchen Sitzungen enthält die Zeitausweiskarte als Arbeitsende den
+Sitzungen
+
+Artikel 42
+1 Nimmt die angestellte Person an Sitzungen und Delegationen teil, die zum
+
+grössten Teil ausserhalb der normalen Arbeitszeit oder an dienstfreien Tagen stattfinden, kann sie die gleiche Entschädigung beanspruchen wie die
+beauftragten Personen nach der Nebenamtsverordnung11.
+2 Bei solchen Sitzungen enthält die Zeitausweiskarte als Arbeitsende den
 Eintrag 19.00 Uhr. Der Anspruch auf Überzeitentschädigung oder Kompensation entfällt.
-3 Die Bezugsberechtigung für ein Sitzgeld an Arbeitstagen erfordert folgende
-zeitliche Beanspruchung:
+3 Die Bezugsberechtigung für ein Sitzgeld an Arbeitstagen erfordert
+folgende zeitliche Beanspruchung:
 a) länger als 19.30 Uhr, halbtägiges Sitzgeld;
 b) länger als 20.30 Uhr, ganztägiges Sitzgeld;
 c) Beginn ab 19.30 Uhr, ganztägiges Sitzgeld.
-4 Die angestellte Person kann sich anstelle des Sitzgeldes die Dauer der Sitzung auch als Arbeitszeit anrechnen lassen.
-2
+4 Die angestellte Person kann sich anstelle des Sitzgeldes die Dauer der
+Sitzung auch als Arbeitszeit anrechnen lassen.
+4. Unterabschnitt:
+Artikel 43
 
-4. Unterabschnitt: S o n n t a g s -, N a c h t - u n d P i k e t t d i e n s t
-Artikel 43 Sonntagsdienst
-Die angestellte Person hat für Dienstleistungen an Samstagen und Sonntagen sowie an eidgenössischen und kantonalen Feiertagen Anspruch auf
+Sonntags-, Nacht- und Pikettdienst
+
+Sonntagsdienst
+
+1 Die angestellte Person hat für Dienstleistungen an Samstagen und Sonn-
+
+tagen sowie an eidgenössischen und kantonalen Feiertagen Anspruch auf
 eine Vergütung.
 2 Die Vergütung beträgt 25 Prozent des massgebenden Stundenlohnansatzes.
 3 Sitzungen und Delegationen gelten nicht als Sonntagsdienst.
-1
+Artikel 44
 
-Artikel 44 Nachtdienst
-Die angestellte Person hat für Dienstleistungen in der Zeit zwischen 20.00
+Nachtdienst
+
+1 Die angestellte Person hat für Dienstleistungen in der Zeit zwischen 20.00
+
 Uhr und 06.00 Uhr Anspruch auf eine Vergütung. Die Vergütung beträgt
 Fr. 5.— pro Arbeitsstunde.
 2 Nacht-, Samstags- und Sonntagszulagen werden nicht kumulativ ausgerichtet. Massgeblich ist jene Zulage, die für die Angestellten am günstigsten
 ist.
 3 Beträgt die zusammenhängend geleistete Nachtarbeit vier und mehr Stunden, wird der angestellten Person eine Verpflegungsentschädigung von
 Fr. 15.— ausgerichtet.
-1
+___________
+11
 
-Artikel 45 Pikettdienst
-Pikettdienst ist entweder Präsenzdienst am Arbeitsort oder Bereitschaftsdienst zu Hause oder an einem der Aufgebotsstelle bekannten Ort, von wo
-aus die angestellte Person in kurzer Zeit einsatzbereit ist.
-2 Die Zulage für angeordneten Präsenzdienst beträgt Fr. 2.— pro Stunde zuzüglich einen Zeitausgleich von 20 Prozent für die auf ganze Stunden aufgerundete Präsenzzeit.
-1
+RB 2.2251
 
 13
 
-2. 4213
-(Mai 2001)
+2.4213
+Artikel 45
 
-Die Zulage für angeordneten Bereitschaftsdienst beträgt Fr. 1.— pro Stunde. Soweit es der Dienstbetrieb gestattet, kann der Bereitschaftsdienst mit
+Pikettdienst
+
+1 Pikettdienst ist entweder Präsenzdienst am Arbeitsort oder Bereitschafts-
+
+dienst zu Hause oder an einem der Aufgebotsstelle bekannten Ort, von wo
+aus die angestellte Person in kurzer Zeit einsatzbereit ist.
+2 Die Zulage für angeordneten Präsenzdienst beträgt Fr. 2.— pro Stunde
+zuzüglich einen Zeitausgleich von 20 Prozent für die auf ganze Stunden
+aufgerundete Präsenzzeit.
+3 Die Zulage für angeordneten Bereitschaftsdienst beträgt Fr. 1.— pro Stunde. Soweit es der Dienstbetrieb gestattet, kann der Bereitschaftsdienst mit
 Freizeit abgegolten werden. Die Dauer der Freizeit richtet sich nach dem
 Stundenlohn der angestellten Person und nach der Höhe der aufgelaufenen
 Pikettzulagen.
 4 Arbeitsleistungen während des Pikettdienstes gelten als Überstundenarbeit.
-3
+5. Unterabschnitt:
 
-5. Unterabschnitt: D i e n s t - u n d S c h u t z k l e i d e r
+Dienst- und Schutzkleider
+
 Artikel 46
 Die Direktionen bestimmen, welchen Angestellten Dienst- und Schutzkleider
 zugeteilt werden.
+3. Abschnitt:
 
-3. Abschnitt: Ferien
-Artikel 47 Berechnung im Eintritts- und Austrittsjahr
+Ferien
+
+Artikel 47
+
+Berechnung im Eintritts- und Austrittsjahr
+
 Im Eintritts- und Austrittsjahr werden die Ferien im Verhältnis zur Dauer des
 Arbeitsverhältnisses im betreffenden Kalenderjahr gewährt. Der Anspruch
 wird auf halbe Tage aufgerundet. Für zu viel bezogene Ferientage im Austrittsjahr bleibt eine Lohnrückforderung vorbehalten.
-Artikel 48 Nachbezug
-Kann die angestellte Person die Ferien aus dienstlichen oder anderen
+Artikel 48
+
+Nachbezug
+
+1 Kann
+
+die angestellte Person die Ferien aus dienstlichen oder anderen
 wichtigen Gründen im laufenden Kalenderjahr nicht beziehen, muss sie diese bis spätestens Mitte des folgenden Kalenderjahres nachbeziehen.
 2 Der Nachbezug von Ferien bedarf der Bewilligung des jeweiligen Direktionsvorstehers oder der Direktionsvorsteherin.
-1
+Artikel 49
 
-Artikel 49 Nachgewährung
+Nachgewährung
+
 Arbeitsfreie Tage, die in die Ferien fallen, werden nachgewährt, sofern es
 sich nicht um Samstage oder Sonntage handelt.
-Artikel 50 Entschädigung
-Für nicht bezogene Ferien wird grundsätzlich keine finanzielle Entschädigung ausgerichtet.
-
-1
-
 14
 
-2. 4213
-(Mai 2001)
+2.4213
+Artikel 50
 
-Wenn die Ferien vor der Versetzung in den Ruhestand oder vor Ablauf der
+Entschädigung
+
+1 Für nicht bezogene Ferien wird grundsätzlich keine finanzielle Entschädi-
+
+gung ausgerichtet.
+
+2 Wenn die Ferien vor der Versetzung in den Ruhestand oder vor Ablauf der
+
 Kündigungsfrist aus dienstlichen Gründen nicht mehr bezogen werden können, so ist eine Entschädigung für den Ferienanspruch im Austrittsjahr auszurichten.
+Artikel 51
 
-2
+Kürzung
 
-Artikel 51 Kürzung
-Bei unbezahltem Urlaub wird der nächste Ferienanspruch für jeden vollen
+1 Bei unbezahltem Urlaub wird der nächste Ferienanspruch für jeden vollen
+
 Monat Abwesenheit um einen Zwölftel gekürzt.
-2 Eine entsprechende Kürzung findet auch statt nach dem 90. Tag bei
+entsprechende Kürzung findet auch statt nach dem 90. Tag bei
 Dienstaussetzung infolge Krankheit oder Nichtbetriebsunfall und nach dem
 30. Tag bei Militär-, Zivilschutz- oder Zivildienst.
-1
 
-Artikel 52 Krankheit, Unfall und Schwangerschaft
-Wird die angestellte Person während den Ferien nachweisbar derart krank
+2 Eine
+
+Artikel 52
+
+Krankheit, Unfall und Schwangerschaft
+
+1 Wird die angestellte Person während den Ferien nachweisbar derart krank
+
 oder erleidet sie einen Unfall, dass dem Ferienzweck der Erholung nicht
 mehr entsprochen werden kann, darf sie die Anzahl Ferientage nachbeziehen; einzelne Tage vorübergehender Unpässlichkeit genügen dazu nicht.
 2 Ferien, die mit dem Schwangerschaftsurlaub zusammenfallen, werden
 nachgewährt.
-1
+Artikel 53
 
-Artikel 53 Ferien bei Stundenlohn
+Ferien bei Stundenlohn
+
 Bei kurzfristigen Arbeitsverhältnissen mit stark wechselnder Beschäftigung
 wird der Ferienanspruch durch den entsprechenden Lohnzuschlag abgegolten.
-
 5. Kapitel:
 
 WEITERBILDUNG
 
-Artikel 54 Weiterbildungsprogramm
-Das Amt für Personal koordiniert die allgemeinen Weiterbildungsmassnahmen innerhalb der Verwaltung. Es orientiert über die Weiterbildungsmöglichkeiten und legt dem Regierungsrat jährlich ein Weiterbildungsprogramm zur
+Artikel 54
+
+Weiterbildungsprogramm
+
+1 Das Amt für Personal koordiniert die allgemeinen Weiterbildungsmassnah-
+
+men innerhalb der Verwaltung. Es orientiert über die Weiterbildungsmöglichkeiten und legt dem Regierungsrat jährlich ein Weiterbildungsprogramm zur
 Genehmigung vor.
 2 Die Fachausbildung ist Sache der Direktionen.
-1
-
-Artikel 55 Weiterbildungsurlaub und Kostenbeiträge
-Im Rahmen der bewilligten Kredite können die Direktionen den Angestellten Kostenbeiträge für den Besuch von Weiterbildungsveranstaltungen ausrichten.
-
-1
 
 15
 
-2. 4213
-(Mai 2001)
+2.4213
+Artikel 55
 
-Die Dauer eines bezahlten oder unbezahlten Weiterbildungsurlaubes sowie die Höhe eines Kostenbeitrages hängen von der zu erwartenden Auswirkung des Weiterbildungskurses auf die berufliche Funktion der angestellten Person ab.
+Weiterbildungsurlaub und Kostenbeiträge
+
+1 Im Rahmen der bewilligten Kredite können die Direktionen den Angestell-
+
+ten Kostenbeiträge für den Besuch von Weiterbildungsveranstaltungen ausrichten.
+2 Die Dauer eines bezahlten oder unbezahlten Weiterbildungsurlaubes sowie die Höhe eines Kostenbeitrages hängen von der zu erwartenden Auswirkung des Weiterbildungskurses auf die berufliche Funktion der angestellten Person ab.
 3 Der volle Lohn wird nur ausgerichtet, wenn die Weiterbildung der angestellten Person der beruflichen Funktion unmittelbar zugute kommt. Hat der
 Kanton nur ein teilweises oder mittelbares Interesse an der Weiterbildung,
-ist der Lohn angemessen zu kürzen oder es ist nach Artikel 25 Urlaub zu gewähren.
+ist der Lohn angemessen zu kürzen oder es ist nach Artikel 25 Urlaub zu
+gewähren.
 4 Bei freiwilligem Austritt aus dem Staatsdienst oder bei selbstverschuldeter
-Entlassung innert fünf Jahren nach Kursabschluss hat die angestellte Person den gewährten Kantonsbeitrag wie folgt zurückzubezahlen:
-a) im 1. Jahr nach Kursabschluss
+Entlassung innert fünf Jahren nach Kursabschluss hat die angestellte
+Person den gewährten Kantonsbeitrag wie folgt zurückzubezahlen:
+a)
+im 1. Jahr nach Kursabschluss
 70 Prozent;
-b) im 2. Jahr nach Kursabschluss
+b)
+im 2. Jahr nach Kursabschluss
 60 Prozent;
-c) im 3. Jahr nach Kursabschluss
+c)
+im 3. Jahr nach Kursabschluss
 50 Prozent;
-d) im 4. Jahr nach Kursabschluss
+d)
+im 4. Jahr nach Kursabschluss
 35 Prozent;
-e) im 5. Jahr nach Kursabschluss
+e)
+im 5. Jahr nach Kursabschluss
 20 Prozent.
-Kostenbeiträge von weniger als Fr. 3’000.— müssen nicht zurückbezahlt
+Kostenbeiträge von weniger als Fr. 3 000.— müssen nicht zurückbezahlt
 werden. Die zuständige Direktion hat den Rückerstattungsbetrag zu berechnen, in Rechnung zu stellen und den Eingang zu kontrollieren.
-2
-
 6. Kapitel:
 
 ORGANISATION
 
-Artikel 56 Kommission für Personalfragen
-Die Kommission für Personalfragen besteht aus acht Mitgliedern, die je zur
-Hälfte vom Regierungsrat und von den Personalverbänden bestimmt werden. Den Vorsitz für je ein Jahr übernimmt abwechselnd ein Mitglied aus der
-Delegation des Regierungsrates und eines aus jener der Personalverbände.
-Das Amt für Personal führt das Sekretariat. Im Übrigen konstituiert sich die
-Kommission selbstständig.
+Artikel 56
+
+Kommission für Personalfragen
+
+1 Die Kommission für Personalfragen besteht aus acht Mitgliedern, die je
+
+zur Hälfte vom Regierungsrat und von den Personalverbänden bestimmt
+werden. Den Vorsitz für je ein Jahr übernimmt abwechselnd ein Mitglied aus
+der Delegation des Regierungsrates und eines aus jener der Personalverbände. Das Amt für Personal führt das Sekretariat. Im Übrigen
+konstituiert sich die Kommission selbstständig.
 2 Die Kommission:
 a) ist Gesprächspartnerin und beratendes Organ des Regierungsrates für
 alle wichtigen, allgemeinen Personalangelegenheiten;
 b) erörtert Grundsätze und Entscheidungsgrundlagen für die Personalpolitik
 der kantonalen Verwaltung;
 c) prüft wichtige, allgemeine Personal- und Organisationsgeschäfte und unterbreitet dazu Vorschläge.
-1
-
 16
 
-2. 4213
-(Mai 2001)
+2.4213
+Artikel 57
 
-Artikel 57 Finanzdirektion
+Finanzdirektion
+
 Die Finanzdirektion kann der Verwaltung in den Bereichen Personal und Organisation Weisungen erteilen.
-Artikel 58 Amt für Personal
-1 Die Direktionen arbeiten im Personalbereich mit dem Amt für Personal zusammen.
-2 Wo die Personalverordnung1) oder dieses Reglement im Einzelfall das Einvernehmen mit dem Amt für Personal vorsieht, wird das Geschäft diesem
-vorgängig zur Stellungnahme vorgelegt. Bei Uneinigkeit entscheidet der Regierungsrat.
-3 Die Aufgaben richten sich nach der Personalverordnung1) und nach dem
-Organisationsreglement2).
+Artikel 58
 
+Amt für Personal
+
+1 Die Direktionen arbeiten im Personalbereich mit dem Amt für Personal zu-
+
+sammen.
+
+2 Wo die Personalverordnung oder dieses Reglement im Einzelfall das Ein-
+
+vernehmen mit dem Amt für Personal vorsieht, wird das Geschäft diesem
+vorgängig zur Stellungnahme vorgelegt. Bei Uneinigkeit entscheidet der Regierungsrat.
+3 Die Aufgaben richten sich nach der Personalverordnung und nach dem
+Organisationsreglement12.
 7. Kapitel:
 
 SCHLUSSBESTIMMUNGEN
 
-Artikel 59 Aufhebung bisherigen Rechts
-Das Reglement zur Dienst- und Besoldungsverordnung für die Mitarbeiter
-der kantonalen Verwaltung3) wird aufgehoben.
-Artikel 60 Inkrafttreten
-Dieses Reglement tritt am 1. Januar 2001 in Kraft.
+Artikel 59
 
+Aufhebung bisherigen Rechts
+
+Das Reglement vom 2. Dezember 1985 zur Dienst- und Besoldungsverordnung für die Mitarbeiter der kantonalen Verwaltung (DBR)13 wird aufgehoben.
+Artikel 60
+
+Inkrafttreten
+
+Dieses Reglement tritt am 1. Januar 2001 in Kraft.
 Im Namen des Regierungsrates
 Der Landammann: Martin Furrer
 Der Kanzleidirektor: Dr. Peter Huber
 
-RB 2.4211
+___________
+12
+13
+
 RB 2.3322
-3) RB 2.4213
-1)
-2)
+RB 2.4213
 
 17
