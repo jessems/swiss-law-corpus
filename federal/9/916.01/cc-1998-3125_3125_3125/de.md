@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20070101-de-pdf-a.pdf"
+version: "2007-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20070201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20070201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 9. Januar 2007)
+vom 7. Dezember 1998 (Stand am 13. Februar 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -738,8 +738,8 @@ Erlasse im Zusammenhang mit Abkommen vom 26. Okt. 2004 zwischen der Schweiz und
 der EG über landwirtschaftliche Verarbeitungserzeugnisse (AS 2005 503), Ziff. II Abs. 1
 der V vom 23. Nov. 2005 (AS 2005 5539), Ziff. I der V vom 1. März 2006 (AS 2006
 889), Ziff. II Abs. 1 der V vom 9. Juni 2006 (AS 2006 2507), Ziff. II 11 der V vom 28.
-Juni 2006 (AS 2006 2995), Ziff. I der V des EVD vom 27. Nov. 2006 (AS 2006 5177)
-und Ziff. I der V des BLW vom 18. Dez. 2006 (AS 2007 65).
+Juni 2006 (AS 2006 2995), Ziff. I der V des EVD vom 27. Nov. 2006 (AS 2006 5177),
+Ziff. I der V des BLW vom 23. Jan. 2007 (AS 2007 295).
 
 12
 
@@ -1915,17 +1915,17 @@ Tarif-Nr. Zollansatz
 
 16.00
 15.00
-13.00 *
+11.00 *
 4.85
-13.00 *
+11.00 *
 0.35
-1.20 *
-12.00 *
+1.00 *
+10.00 *
 4.85
-12.00 *
+10.00 *
 0.35
-1.20 *
-13.00 *
+1.00 *
+11.00 *
 4.85
 9.00
 9.00
@@ -1937,16 +1937,16 @@ Tarif-Nr. Zollansatz
 0.95
 51.00
 0.95
-0.25 *
+0.00 *
 45.90
 7.00
 14.00
-9.00 *
+9.00
 0.35
 0.95
 28.35
-13.00 *
-18.00 *
+13.00
+18.00
 11.00
 38.00
 38.00
@@ -1960,9 +1960,9 @@ Tarif-Nr. Zollansatz
 10.35
 42.85
 10.35
-15.00 *
-9.00 *
-11.00 *
+13.00 *
+2.00 *
+4.00 *
 0.00
 0.00
 
@@ -2023,50 +2023,50 @@ Tarif-Nr. Zollansatz
 1108.1410
 
 14.00
-13.00 *
-1.30 *
-13.00 *
+11.00 *
+1.10 *
+11.00 *
 4.85
-12.00 *
+10.00 *
 1.25
-1.20 *
-12.00 *
+1.00 *
+10.00 *
 4.85
-12.00 *
+10.00 *
 0.35
-1.30 *
+1.10 *
 19.00
-7.00
-5.00
+4.40 *
+3.15 *
 7.00
 14.00
-13.00 *
-13.00 *
-12.00 *
-6.00 *
-12.00 *
-0.20 *
+13.00
+13.00
+12.00
+6.00
+12.00
+0.00 *
 49.00
-13.00 *
+13.00
 0.95
 3.35
-0.25 *
+0.25
 0.95
 16.00
-16.00 *
-0.40 *
-15.00 *
-19.00 *
-19.00 *
-19.00 *
+14.00 *
+0.40
+15.00
+19.00
+19.00
+19.00
 12.00
-19.00 *
-21.00 *
-19.00 *
-24.00 *
-19.00 *
+19.00
+21.00
+19.00
+24.00
+19.00
 8.00
-24.00 *
+24.00
 96.65
 23.00
 22.00
@@ -2132,39 +2132,39 @@ Tarif-Nr. Zollansatz
 1108.1420
 
 0.00
-13.00 *
+13.00
 1.25
-1.30 *
-12.00 *
+1.10 *
+10.00 *
 4.85
-12.00 *
+10.00 *
 1.25
-1.20 *
-12.00 *
+1.00 *
+10.00 *
 4.85
-12.00 *
+10.00 *
 0.35
 18.00
 12.00
 12.00
 14.00
 1.00
-1.30 *
-1.30 *
-1.20 *
-0.35 *
-1.80 *
+1.30
+1.30
+1.20
+0.35
+1.80
 45.90
 0.85
-1.30 *
+1.30
 8.00
 7.00
 0.95
 3.00
 0.50
-1.60 *
-19.00 *
-16.00 *
+1.40 *
+19.00
+16.00
 4.85
 4.85
 10.35
@@ -2179,8 +2179,8 @@ Tarif-Nr. Zollansatz
 31.00
 14.00
 19.00
-10.00 *
-12.00 *
+3.00 *
+5.00 *
 0.00
 3.00
 
@@ -2241,30 +2241,30 @@ Tarif-Nr. Zollansatz
 1108.1911
 
 15.00
-13.00 *
-13.00 *
+13.00
+11.00 *
 0.35
-1.20 *
-12.00 *
+1.00 *
+10.00 *
 4.85
-12.00 *
+10.00 *
 1.25
-1.20 *
-12.00 *
+1.00 *
+10.00 *
 4.85
-13.00 *
+11.00 *
 16.00
-7.00
-5.00
+4.40 *
+3.15 *
 14.00
 11.90
 46.00
 61.00
-56.50
-2.75 *
+27.50 *
+2.75
 48.00
-1.00 *
-3.25 *
+0.00 *
+3.25
 0.95
 3.35
 0.95
@@ -2272,20 +2272,20 @@ Tarif-Nr. Zollansatz
 0.10
 62.00
 0.95
-16.00 *
-20.00 *
-19.00 *
-19.00 *
-15.00 *
-21.00 *
-19.00 *
+16.00
 18.00 *
-21.00 *
-18.00 *
-18.00 *
-21.00 *
+19.00
+19.00
+14.00 *
+21.00
+19.00
+17.00 *
+21.00
+17.00 *
+18.00
+21.00
 74.10
-24.00 *
+24.00
 16.00
 0.00
 0.00
@@ -2366,10 +2366,10 @@ Tarif-Nr. Zollansatz
 14.00
 0.10
 50.70
-0.00 *
+0.00
 0.10
 60.80
-0.00 *
+0.00
 0.10
 60.80
 2.00
@@ -2383,7 +2383,7 @@ Tarif-Nr. Zollansatz
 57.90
 12.00
 0.10
-62.20
+61.15 *
 16.00
 0.10
 36.25
@@ -2400,14 +2400,14 @@ Tarif-Nr. Zollansatz
 31.00
 0.00
 19.00
-0.00 *
+0.00
 0.00
 15.00
 0.00
 0.00
 0.00
 0.00
-18.00
+10.00 *
 15.00
 0.00
 0.00
@@ -2475,7 +2475,7 @@ Tarif-Nr. Zollansatz
 2302.1010
 
 10.35
-11.00 *
+8.00 *
 0.10
 0.10
 0.10
@@ -2500,7 +2500,7 @@ Tarif-Nr. Zollansatz
 50.70
 0.10
 0.10
-55.05
+53.90 *
 0.10
 0.10
 29.00
@@ -2509,7 +2509,7 @@ Tarif-Nr. Zollansatz
 12.00
 23.00
 0.00
-13.00
+11.00 *
 0.00
 0.00
 0.00
@@ -2529,7 +2529,7 @@ Tarif-Nr. Zollansatz
 0.00
 0.00
 17.00
-13.00 *
+11.00 *
 
 Tarif-Nr. Zollansatz
 [1]
@@ -2598,13 +2598,13 @@ Tarif-Nr. Zollansatz
 18.00
 0.10
 83.95
-6.00 *
+4.00 *
 0.10
 53.60
-0.00 *
+0.00
 0.10
 53.60
-0.00 *
+0.00
 0.10
 59.10
 8.00
@@ -2617,12 +2617,12 @@ Tarif-Nr. Zollansatz
 0.10
 50.70
 8.00
-1.15
+0.10 *
 65.15
 5.00
 0.10
 72.80
-13.00 *
+10.00 *
 1.20
 8.00
 17.00
@@ -2646,7 +2646,7 @@ Tarif-Nr. Zollansatz
 0.00
 0.00
 27.00
-13.00 *
+11.00 *
 
 Tarif-Nr. Zollansatz
 [1]
@@ -2710,7 +2710,7 @@ Tarif-Nr. Zollansatz
 
 10.35
 24.70
-1.10 *
+0.80 *
 44.35
 0.10
 0.10
@@ -2733,13 +2733,13 @@ Tarif-Nr. Zollansatz
 0.10
 0.10
 43.45
-1.25
-1.25
+0.10 *
+0.10 *
 57.90
 0.10
 0.10
 65.55
-13.00 *
+10.00 *
 22.00
 12.00
 0.00
@@ -2750,7 +2750,7 @@ Tarif-Nr. Zollansatz
 12.00
 9.00
 0.00
-16.00
+10.00 *
 2.00
 27.00
 15.00
@@ -2758,12 +2758,12 @@ Tarif-Nr. Zollansatz
 37.00
 0.00
 17.00
-2.00 *
+0.00 *
 0.00
 8.00
 0.00
 27.00
-17.00
+15.00 *
 
 23
 
@@ -2784,10 +2784,10 @@ Tarif-Nr. Zollansatz
 3505.1010
 3823.1210
 
-13.00 *
+11.00 *
 0.00
 10.00
-11.00
+8.00 *
 16.00
 13.00
 0.00
@@ -2807,12 +2807,12 @@ Tarif-Nr. Zollansatz
 3505.2010
 3823.1910
 
-13.00 *
-9.00 *
+11.00 *
+6.00 *
 1.00
-11.00
-2.00
 8.00 *
+2.00
+5.00 *
 172.00
 22.00
 16.00
@@ -2830,12 +2830,12 @@ Tarif-Nr. Zollansatz
 3809.1010
 
 0.00
-12.00
+10.00 *
 8.00
-8.00
+6.00 *
 7.00
 10.00
-14.00 *
+13.00 *
 28.00
 
 Tarif-Nr. Zollansatz
@@ -2850,13 +2850,13 @@ Tarif-Nr. Zollansatz
 2309.9089
 3823.1110
 
-17.00
-8.00
+15.00 *
+5.00 *
 10.00
-15.00
-0.00 *
-14.00 *
-14.00 *
+13.00 *
+0.00
+13.00 *
+13.00 *
 17.00
 
 [1] Neu festgelegte Zollansätze sind mit einem «*» gekennzeichnet
@@ -5244,7 +5244,6 @@ Tiere der Schweinegattung
 
 1010
 9110
-9210
 
 100
 
@@ -5268,9 +5267,10 @@ Zusammenhang mit Abkommen vom 26. Okt. 2004 zwischen der Schweiz und der EG
 (AS 2005 4697), Ziff. II Abs. 1 der V vom 23. Nov. 2005 (AS 2005 5539), Anhang
 Ziff. 5 der V vom 1. März 2006 über die Änderung der Anhänge zum Zolltarifgesetz und
 weiterer Erlasse im Zusammenhang mit dem Wegfall der Denaturierung von Brotgetreide
-(AS 2006 867), Ziff. I der V des BLW vom 25. Juli 2006 (AS 2006 3311), Ziff. I der V
-des EVD vom 16. Okt. 2006 (AS 2006 4187) sowie Ziff. I Abs. 1 der V vom 8. Nov.
-2006, in Kraft seit 1. Jan. 2007 (AS 2006 4845).
+(AS 2006 867), Ziff. I der V des BLW vom 25. Juli 2006 (AS 2006 3311), Ziff. II der V
+vom 9. Juni 2006 (AS 2006 2507), Anhang 4 Ziff. II 11 der V vom 28. Juni 2006 (AS
+2006 2995), Ziff. I Abs. 1 der V vom 8. Nov. 2006 (AS 2006 4845) und Ziff. I der V des
+EVD vom 30. Jan. 2007 (AS 2007 383).
 
 916.01
 
@@ -5284,8 +5284,6 @@ Erzeugnis
 Tarifnummer(n)
 
 Umfang des Zollkontingentes (Stück)
-
-[1]
 
 [1]
 
@@ -5323,6 +5321,10 @@ Samen von Stieren
 
 (Dosen)
 800 000
+
+[1]
+
+9210
 
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 
@@ -6040,17 +6042,6 @@ Nahrungsmittelindustrie
 16 428
 17 307
 
-Nummer des
-Zollkontingentes
-
-Erzeugnis
-
-Tarifnummer(n)
-
-Umfang des
-Zollkontingentes
-(Tonnen brutto)
-
 [1]
 
 [1]
@@ -6073,9 +6064,6 @@ Eiprodukte getrocknet
 
 Landwirtschaft
 
-9110
-3502. 1110
-
 Nummer des
 Zollkontingentes
 
@@ -6095,6 +6083,8 @@ Zollkontingentes
 
 [1]
 
+9110
+3502. 1110
 11
 
 Eiprodukte andere
@@ -6171,10 +6161,11 @@ Kartoffeln, inklusive Saatkartoffeln
 
 48
 
-Vorübergehende Erhöhung des Zollkontingentes für 200643
+Vorübergehende Erhöhung des
+Zollkontingentes für 200743
 Vorübergehende Erhöhung des Zollkontingentes für 200644
 
-gültig ab 8. März 2006
+gültig ab 1. Februar 2007
 gültig ab 15. Mai 2006
 
 0701. 1010
@@ -6187,7 +6178,7 @@ gültig ab 15. Mai 2006
 
 8 800
 
-5 000
+44 000
 
 916.01
 
@@ -6242,8 +6233,8 @@ Kartoffelprodukte
 2022
 2092
 2093
-9021
-9051
+9921
+9951
 
 4 000
 
@@ -6285,10 +6276,6 @@ Zollkontingentes
 0091
 0703. 1011
 1013
-1020
-1021
-1030
-1031
 
 166 076
 [2]
@@ -6317,6 +6304,10 @@ Zollkontingentes
 
 [1]
 
+1020
+1021
+1030
+1031
 1040
 1041
 1050
@@ -6367,10 +6358,6 @@ Zollkontingentes
 1920
 1921
 1930
-1931
-1940
-1941
-1950
 
 50
 
@@ -6393,6 +6380,10 @@ Zollkontingentes
 
 [1]
 
+1931
+1940
+1941
+1950
 1951
 1990
 1991
@@ -6444,10 +6435,6 @@ ex
 0708. 1010
 1011
 1020
-1021
-2010
-2021
-2028
 
 51
 
@@ -6470,6 +6457,10 @@ Zollkontingentes
 
 [1]
 
+1021
+2010
+2021
+2028
 2031
 2038
 2041
@@ -6627,30 +6618,14 @@ ex
 [3]
 
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
+[2] Die Überschreitung der Zollkontingentsmenge ist möglich
+[3] Ohne Produkte zur industriellen Weiterverarbeitung
 
 53
 
 916.01
 
-Nummer des
-Zollkontingentes
-
 Landwirtschaft
-
-Erzeugnis
-
-Tarifnummer(n)
-
-Umfang des
-Zollkontingentes
-(Tonnen)
-
-[1]
-
-[1]
-
-[2] Die Überschreitung der Zollkontingentsmenge ist möglich
-[3] Ohne Produkte zur industriellen Weiterverarbeitung
 
 11. Marktordnung Mostobst und Obstprodukte
 Nummer des
@@ -6693,8 +6668,6 @@ autonomes Zollkontingent
 Erzeugnisse aus Kernobst
 (in Kernobstäquivalenten)
 autonomes Zollkontingent
-
-54
 
 0808. 1011
 2011
@@ -6747,30 +6720,13 @@ ex
 
 ex
 
+[1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
+
+54
+
 916.01
 
 Agrareinfuhrverordnung
-
-Nummer des
-Zollkontingentes
-
-Erzeugnis
-
-Tarifnummer(n)
-
-Umfang des
-Zollkontingentes
-(Tonnen)
-
-[1]
-
-[1]
-
-[1]
-
-[1]
-
-[1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 
 12. Marktordnungen Hartweizen, Brot- und Grobgetreide
 Nummer des
@@ -6783,6 +6739,7 @@ Tarifnummer(n)
 Umfang des
 Zollkontingentes
 (Tonnen)
+[1]
 
 26
 
@@ -6818,8 +6775,6 @@ Ernährung
 70 000.00
 [2]
 
-[1]
-
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 [2] Die Überschreitung der Zollkontingentsmenge ist möglich
 
@@ -6833,6 +6788,7 @@ Tarifnummer(n)
 
 Umfang des
 Zollkontingentes (hl)
+[1]
 
 22
 
@@ -6854,35 +6810,22 @@ Wein
 
 2204. 2121
 2131
-
-1 700 000
-
-[1]
-
-55
-
-916.01
-
-Nummer des
-Zollkontingentes
-
-Landwirtschaft
-
-Erzeugnis
-
-Tarifnummer(n)
-
-Umfang des
-Zollkontingentes (hl)
-[1]
-
 2141
 2921
 2922
 2931
 2932
+
+1 700 000
+
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 [2] Die Überschreitung der Zollkontingentsmenge ist möglich
+
+55
+
+916.01
+
+Landwirtschaft
 
 14. Zubereitungen der für die Tierfütterung verwendeten Art
 Nummer des
