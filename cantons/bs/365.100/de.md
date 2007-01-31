@@ -3,114 +3,371 @@ jurisdiction: "BS"
 number: "365.100"
 title: "Gesetz betreffend das Halten von Hunden"
 lang: "de"
-version: "2000-12-31"
-source: "https://www.lexfind.ch/tolv/14460/de"
+version: "2007-02-01"
+source: "https://www.lexfind.ch/tolv/187258/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3460"
 format: "pdf"
 ---
 
+365.100
+
 Hundegesetz
+
+Gesetz betreffend das Halten von Hunden
+(Hundegesetz)
+Vom 14. Dezember 2006 (Stand 1. Februar 2007)
+Der Grosse Rat des Kantons Basel-Stadt,
+nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 05.2052.01 vom 4. Juli 2006 sowie
+in den Bericht der Gesundheits- und Sozialkommission Nr. 05.2052.02 vom 8. November 2006,
+beschliesst:
+
+I. Allgemeine Bestimmungen
+§ 1
+
+Zweck
+
+Dieses Gesetz legt die Voraussetzungen fest, unter denen Hunde, insbesondere auch potentiell gefährliche Hunde, im Kanton angeschafft, gehalten und ausgeführt werden können und dürfen.
+1
+
+§ 2
+
+Grundsätze und Pflichten
+
+Hunde müssen so gehalten werden, dass weder Mensch noch Tier durch sie weder belästigt noch gefährdet werden.
+2
+Die Hundehaltung hat den von der Tierschutzgesetzgebung und der Tierseuchengesetzgebung ver langten Anforderungen zu entsprechen.
+3
+Hundehalterinnen und Hundehalter sind zur Beseitigung des Kots ihrer Hunde auf öffentlichem
+Grund und Boden sowie auf landwirtschaftlich genutzten Bodenflächen verpflichtet.
+4
+Hundehalterinnen und Hundehalter müssen für ihren Hund eine Haftpflichtversicherung abschliessen. Die Versicherung für einen potentiell gefährlichen Hund muss die mit der Haltung eines solchen
+Hundes verbundenen besonderen Risiken sowohl betreffend die Halterin oder den Halter als auch derjenigen Person, die den Hund tatsächlich beaufsichtigt, ausdrücklich abdecken.
+1
+
+§ 3
+1
+2
+
+Kennzeichnungs- und Registrierungspflicht
+
+Alle im Kanton Basel-Stadt gehaltenen Hunde sind mit einem Mikrochip kennzeichnen zu lassen.
+Die Kennzeichnung neugeborener Hunde muss spätestens drei Monate nach der Geburt erfolgen.
+
+§ 4
+
+Registrierungsstelle
+
+Der Regierungsrat bezeichnet eine Stelle, bei welcher die anlässlich der Kennzeichnung erhobenen
+Daten zu melden sind. Diese erfasst die Daten und legt ein Register an.
+2
+Der Zugang zur Datenbank ist nicht öffentlich. Hundehalterinnen und Hundehalter können die ihre
+Hunde betreffenden Daten abfragen.
+3
+Hundehalterinnen und Hundehalter sind verpflichtet, Handänderungen von Hunden und Adressänderungen der Registrierungsstelle innerhalb von 10 Tagen seit der erfolgten Änderung zu melden. Ebenso müssen sie den Tod eines Hundes innert 10 Tagen melden.
+1
+
+§ 5
+1
+2
+
+Hundesteuer
+
+Für jeden im Kanton gehaltenen Hund ist eine jährliche Steuer zu entrichten.
+Die Steuerpflicht wird begründet:
+a)
+wenn der Hund ein Alter von drei Monaten erreicht
+b) wenn der Hund für länger als sechs Wochen im Kantonsgebiet gehalten werden soll.
+1
 
 365.100
 
-Gesetz betreffend das Halten von Hunden (Hundegesetz)
-Vom 21. Januar 1982
-Der Grosse Rat des Kantons Basel-Stadt, auf den Antrag seiner
-Kommission, beschliesst:
-§ 1. Hunde müssen so gehalten werden, dass die Öffentlichkeit nicht
-belästigt wird.
-2
-Die Hundehalter sind für die Beseitigung des Kots ihrer Hunde auf
-öffentlichem Grund und Boden verpflichtet; Ausnahmen sind in der
-Verordnung geregelt.
-3
-Die Hundehaltung hat der Tierschutzgesetzgebung zu entsprechen.
-§ 2.1) Für jeden in der Einwohnergemeinde Basel gehaltenen, über
-drei Monate alten Hund ist eine jährliche Steuer im Betrage von
-Fr. 150.– sowie eine Zeichen- und Einschreibgebühr, deren Höhe durch
-den Regierungsrat festgelegt wird, zu entrichten.
-2
-Die Landgemeinden Riehen und Bettingen setzen die Höhe des
-Steuerbetrages selbst fest.
-3
-Wird von einer Person oder in einer Haushaltung oder in einem Betrieb mehr als ein Hund gehalten, so ist für jeden weiteren Hund die
-doppelte Steuer zu entrichten.
+Hundegesetz
+
+Hundehalterinnen und Hundehalter sind verpflichtet, einen Hund unverzüglich nach Erreichen des
+gesetzlichen Mindestalters oder innert 10 Tagen nach dessen Anschaffung respektive nach Zuzug in
+den Kanton Basel-Stadt bei der zuständigen kantonalen Behörde anzumelden.
 4
-Wer mehr als zwei Hunde hält oder Hunde gewerbsmässig züchtet,
-bedarf einer Bewilligung des Veterinäramtes.
+Die jährliche Steuer für in der Einwohnergemeinde Basel gehaltene Hunde beträgt CHF 160.
 5
-Das Halten von potentiell gefährlichen Hunden bedarf einer Bewilligung des Veterinäramtes. Bei der geplanten Anschaffung eines Hundes
-muss diese Bewilligung vor dem Erwerb des Hundes eingeholt werden.
-Sie wird erteilt, wenn
-a) die Hundehalterin oder der Hundehalter den Nachweis über genügend kynologische Fachkenntnisse erbringt, über einen guten
-Leumund verfügt und nicht wegen Gewaltdelikten oder Förderung der Prostitution vorbestraft ist;
-b) die Hundehalterin oder der Hundehalter mindestens 20 Jahre alt
-ist;
-c) ein Herkunftsnachweis des Hundes erbracht wird, aus dem hervorgeht, dass der Hund aus einer Zucht kommt, die den kynologischen Anforderungen genügt und im Rahmen der Tierschutzgesetzgebung vertretbar ist;
-d) das Tier mittels Mikrochip eindeutig gekennzeichnet wird.
+Die Gemeinden Riehen und Bettingen setzen die Höhe des Steuerbetrages selbst fest.
 6
-Das Veterinäramt ist berechtigt, einen Hund bei Feststellen von Verhaltensauffälligkeiten zu Lasten der Hundehalterin oder des Hundehalters unter Beobachtung zu stellen. Das Nähere, insbesondere weitere Auflagen und Bedingungen, wird durch die Verordnung bestimmt.
+Die für in Riehen und Bettingen gehaltene Hunde erhobene Steuer wird, nach Abzug eines Verwaltungskostenanteils, an die betreffende Gemeinde weitergeleitet.
+7
+Wird von einer Person oder in einem Haushalt oder in einem Betrieb mehr als ein Hund gehalten, so
+ist für den zweiten und jeden weiteren Hund die doppelte Steuer zu entrichten.
+3
+
+§ 6
+
+Erlass der Hundesteuer
+
+1
+
+Keine Steuer muss bezahlt werden für
+a)
+Diensthunde der Polizei, des Grenzwachtkorps und des Militärs;
+b) Hunde, die zur Durchführung von bewilligten Tierversuchen gehalten werden;
+c)
+Hunde in Tierheimen, die bei einer neuen Halterin oder einem neuen Halter platziert werden
+sollen;
+d) Hunde, die sich nur vorübergehend und jährlich längstens sechs Wochen im Kantonsgebiet
+aufhalten und mittels Mikrochip oder mittels Tätowierung markiert sind.
+
+2
+
+Die Steuer kann ganz oder teilweise erlassen werden
+a)
+für Blindenführhunde;
+b) aus sozialen Gründen und in Härtefällen.
+
+Die vom zuständigen Departement bezeichnete Stelle entscheidet über entsprechende Gesuche.
+3
+Für den erfolgreichen Besuch eines anerkannten Hunde-Erziehungskurses kann eine einmalige Reduktion der Hundesteuer pro Hund gewährt werden.
+§ 7
+
+Halten von mehr als zwei Hunden, Bewilligungspflicht
+
+Wer mehr als zwei Hunde im Alter von mehr als 12 Wochen hält oder zu halten gedenkt, bedarf einer
+Bewilligung der zuständigen Stelle.
+1
+
+II. Potentiell gefährliche Hunde
+§ 8
+
+Definition
+
+Als potentiell gefährliche Hunde gelten alle Vertreter von Hunderassen, bei welchen aufgrund ihrer
+Zucht und Abstammung oder aufgrund von Erfahrungswerten ein erhöhtes Gefahrenpotential (wie
+z.B. Aggressionspotential) erwartet werden muss. Mit eingeschlossen sind neben rassereinen Hunden
+auch Kreuzungen mit solchen Rassen und Einzelhunde, deren äusseres Erscheinungsbild vermuten
+lässt, dass sie von einer potentiell gefährlichen Rasse abstammen.
+1
+
+§ 9
+
+Bewilligungspflicht
+
+Das Halten eines potentiell gefährlichen Hundes bedarf einer Bewilligung der zuständigen Stelle.
+Die Bewilligung ist vor der Anschaffung des Hundes einzuholen. Dabei wird überprüft, ob die zukünftige Hundehalterin oder der zukünftige Hundehalter alle gemäss § 10 verlangten Voraussetzungen
+erfüllt, die zur Haltung eines solchen Hundes verlangt werden.
+1
+2
+
+§ 10
+
+Bewilligungsvoraussetzungen und -erteilung
+
+Die Bewilligung zum Halten eines potentiell gefährlichen Hundes wird erteilt, wenn folgende Voraussetzungen kumulativ erfüllt sind:
+a)
+Die Hundehalterin oder der Hundehalter erbringt den Nachweis der genügenden kynologischen Fachkenntnisse;
+1
+
+2
+
+365.100
+
+Hundegesetz
+
+b)
+
+c)
+d)
+
+e)
+
+f)
+
+sie bzw. er verfügt über einen ungetrübten Leumund und ist nicht wegen eines Deliktes vorbestraft, welches das Halten eines potentiell gefährlichen Hundes als problematisch für das
+Leben, die Gesundheit oder das Eigentum Dritter erscheinen lässt;
+die Gesuchstellerin oder der Gesuchsteller ist mindestens 18 Jahre alt;
+es wurde ein Herkunftsnachweis des Hundes erbracht, aus dem hervorgeht, dass der Hund
+aus einer Zucht oder einer Haltung stammt, die den kynologischen Anforderungen genügt
+und der Tierschutzgesetzgebung entspricht;
+es wurden keine offensichtlichen Verhaltensauffälligkeiten beim Hund festgestellt; werden
+solche festgestellt und wären alle anderen Voraussetzungen gegeben, kann die Bewilligung
+mit sichernden Auflagen verbunden werden;
+wenn kein weiterer Hund im Alter von mehr als 12 Wochen im gleichen Haushalt gehalten
+wird.
+
+Falls notwendig, können im Einzelfall mit der Bewilligungserteilung weitere Auflagen und Bedingungen verbunden werden.
+2
+
+§ 11
+
+Bewilligungsverweigerung
+
+Die Bewilligung wird verweigert, wenn eine der Voraussetzungen gemäss § 10 hievor nicht erfüllt ist
+und bzw. oder, wenn ein berechtigter und begründeter Verdacht besteht, dass die Anschaffung und
+Haltung des potentiell gefährlichen Hundes zur Vornahme oder Duldung unerlaubter oder widerrechtlicher Handlungen erfolgen soll.
+2
+Personen, welchen die Erteilung einer Bewilligung wegen Nichterfüllens der Voraussetzungen von §
+10 hievor verweigert würde, dürfen potentiell gefährliche Hunde auf Kantonsgebiet nicht ausführen.
+1
+
+§ 12
+
+Änderung in den persönlichen Verhältnissen
+
+Ändern sich die persönlichen Verhältnisse der Hundehalterin bzw. des Hundehalters, so kann die Be willigung zur Haltung eines potentiell gefährlichen Hundes in Wiedererwägung gezogen werden.
+1
+
+§ 13
+
+Zuzug in den Kanton Basel-Stadt
+
+Für Personen, die beim Zuzug in den Kanton Basel-Stadt einen potentiell gefährlichen Hund halten,
+gilt Folgendes:
+a) Personen, die sich mit einem potentiell gefährlichen Hund im Kanton niederlassen, müssen inner halb von 10 Tagen eine Haltebewilligung beantragen;
+b) Kennt der Herkunftskanton ebenfalls eine Bewilligungspflicht für potentiell gefährliche Hunde,
+kann auf die Bewilligung des Herkunftskantons abgestellt werden;
+c) Werden die Voraussetzungen gemäss § 10 hievor nicht vollumfänglich erfüllt, darf der Hund mit
+Bewilligung der zuständigen Stelle nur behalten werden, wenn:
+– der Hund schon längere Zeit gehalten wird;
+– die Beurteilung des Hundes keine offensichtlichen Anzeichen einer Gefährdung ergeben hat.
+1
+
+§ 14
+
+Verbot von potentiell gefährlichen Hunden
+
+Der Regierungsrat wird ermächtigt, auf Antrag des zuständigen Departementes den Import, die Zucht
+und/oder die Haltung von bestimmten Rassen potentiell gefährlicher Hunde für das ganze Kantonsgebiet zu verbieten.
+2
+Der Regierungsrat erstellt auf Antrag des zuständigen Departementes eine Liste der als potentiell ge fährlich eingestuften Hunderassen und deren Kreuzungen.
+1
+
+3
+
+365.100
+
+Hundegesetz
+
+III. Verschiedene Bestimmungen
+§ 15
+
+Andere verhaltensauffällige Hunde
+
+Die vom zuständigen Departement bezeichnete Stelle kann im Einzelfall die Vorschriften über das
+Halten potentiell gefährlicher Hunde auch für andere verhaltensauffällige Hunde zur Anwendung bringen, die ein der Situation nicht angemessenes oder ein ausgeprägtes Aggressionsverhalten gegen Menschen oder Tiere zeigen.
+1
+
+§ 16
+
+Entlaufene, zugelaufene oder herrenlose Hunde
+
+Der Regierungsrat bezeichnet die Tierfundmeldestelle gemäss Art. 720a ZGB.
+Entlaufene und/oder zugelaufene sowie herrenlose Hunde sind möglichst rasch, spätestens aber innerhalb von zwei Tagen dieser Stelle zu melden.
+1
+2
+
+§ 17
+
+Massnahmen
+
+Zeigt ein Hund Verhaltensauffälligkeiten, entscheidet die vom Regierungsrat als zuständig bezeichnete Stelle über die zu treffenden Massnahmen.
+2
+Als Massnahmen können einzeln oder kumulativ angeordnet werden:
+a)
+Unterstellung des Hundes unter temporäre Beobachtung;
+b) Verpflichtung der Hundehalterin oder des Hundehalters zum Besuche einer Verhaltenstherapie mit dem Hund;
+c)
+Durchführung eines Verhaltenstestes mit dem Hund;
+d) Bezeichnung bzw. Festlegung von Personen, welche den Hund ausführen dürfen;
+e)
+Verpflichtung zum Anlegen eines völlig sichernden Maulkorbes ausserhalb privater
+Wohnräume;
+f)
+Verpflichtung, den Hund immer an der Leine zu führen;
+g) Verbot, einen Hund zum Schutzdienst auszubilden und einzusetzen;
+h) Entzug des Hundes zur Neuplatzierung;
+i)
+Einschläferung des Hundes.
+1
+
+Ist Gefahr im Verzuge oder besteht sonstwie dringender und begründeter Verdacht, dass von einem
+potentiell gefährlichen Hund oder einem anderen in seinem Verhalten auffälligen Hund eine ernsthafte
+Gefahr ausgeht, kann dieser zur Wahrung der öffentlichen Sicherheit bis zu einem rechtskräftigen Entscheid beschlagnahmt und an einem sicheren Ort in Obhut gegeben werden. Die Kosten für die Unterbringung des Hundes gehen zu Lasten der Hundehalterin oder des Hundehalters.
+4
+Weitere Massnahmen im Einzelfall werden vorbehalten.
+3
+
+§ 18
+
+Verbot des Haltens oder Ausführens eines Hundes
+
+Hat die zuständige Stelle Grund zur Annahme, dass eine Person den Pflichten einer korrekten Hundehaltung bzw. den Pflichten des korrekten Ausführens von Hunden nicht nachkommen wird bzw. kann
+oder ihre Pflichten in grober Weise verletzt, kann sie einzeln oder kumulativ
+a)
+dieser Person das Halten von Hunden generell verbieten;
+b) dieser Person das Ausführen von Hunden generell verbieten.
+1
+
+§ 19
+
+Diensthunde
+
+Das Halten von Diensthunden der Polizei und des Grenzwachtkorps ist von der Bewilligungspflicht
+ausgenommen. Die gemäss § 17 hievor vorgesehenen Massnahmen gelten sinngemäss auch für diese
+Hunde.
+1
+
+4
+
+365.100
+
+Hundegesetz
+
+§ 20
+
+Meldepflicht
+
+Tierärztinnen und Tierärzte, Ärztinnen und Ärzte, Polizeiorgane, Zollorgane und Hundeausbildende
+sind verpflichtet, der zuständigen Stelle Vorfälle zu melden, bei denen ein Hund:
+a)
+Menschen oder Tiere erheblich verletzt hat;
+b) Anzeichen eines ausgeprägten Aggressionsverhaltens zeigt.
+1
+
+Die zuständige Stelle nimmt ebenfalls Meldungen von geschädigten Personen und aus der Bevölkerung entgegen.
+3
+Geht eine Meldung ein, so überprüft die zuständige Stelle den Sachverhalt. Ergibt die Überprüfung,
+dass ein Hund verhaltensauffällig ist, insbesondere ein ausgeprägtes Aggressionsverhalten zeigt, sind
+Massnahmen gemäss den §§ 17 und 18 hievor anzuordnen.
+2
+
+IV. Schlussbestimmungen
+§ 21
+
+Strafbestimmungen
+
+Zuwiderhandlungen gegen dieses Gesetz und dessen Vollzugserlasse werden nach den Bestimmungen des Kantonalen Übertretungsstrafgesetzes (ÜstG) bestraft.
+1
+
+§ 22
+
+Ausführungsbestimmungen
+
+Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Ausführungsbestimmungen.
+1
+
+§ 23
+
+Aufhebung bisherigen Rechts
+
+Mit dem Erlass dieses Gesetzes wird das Gesetz betreffend das Halten von Hunden vom 21. Januar
+1982 aufgehoben.
+1
+
+§ 24
+
+Wirksamkeit
+
+Das Gesetz ist zu publizieren. Es unterliegt dem Referendum und wird nach Eintritt der Rechtskraft
+sofort wirksam. 1)
+1
 
 1)
 
-§ 2: Abs. 1 in der Fassung des GRB vom 17. 12. 1992 (wirksam seit 1. 4. 1993);
-Abs. 5 und 6 beigefügt durch GRB vom 15. 11. 2000 (wirksam seit 31. 12. 2000).
+Wirksam seit 1. 2. 2007.
 
-1
-1. 1. 2001 57
-
-365.100
-
-Tierhaltung und Tierschutz
-
-§ 3. Das Steuerjahr dauert vom 1. April bis 31. März.
-Die Art der Steuererhebung und die Einzelheiten des Steuerbezugs
-werden vom Regierungsrat auf dem Verordnungsweg geregelt.
-3
-Entsteht oder entfällt der Grund der Steuererhebung im Laufe des
-Steuerjahres, so ist die Steuer für dasjenige Kalendervierteljahr nicht
-geschuldet, in welchem der Hund nicht gehalten wird. Bereits bezahlte
-Steuern werden zurückerstattet, sofern der Hundehalter das Kontrollzeichen an das Veterinäramt zurückgibt und den Verzicht auf eine weitere Hundehaltung bekanntgibt.
-2
-
-§ 4. Hunde, die im Laufe des Steuerjahres
-– das steuerpflichtige Alter von drei Monaten erreichen,
-– in andere Haltung übergegangen sind oder
-– in den Kanton eingeführt wurden,
-müssen innert 14 Tagen dem Veterinäramt zur Versteuerung angemeldet werden.
-§ 5. Von der Besteuerung ausgenommen ist das Halten von Hunden
-für wissenschaftliche Untersuchungen, die aufgrund der Tierschutzgesetzgebung bewilligt werden.
-§ 6. Die Steuer kann ganz oder teilweise erlassen werden:
-a) aus sozialen Gründen und in Härtefällen;
-b) für Blindenführhunde;
-c) für ausgebildete Schutz-, Sanitäts- und Katastrophenhunde, sofern
-diese alljährlich eine Prüfung mit höherem Schwierigkeitsgrad ablegen und den Behörden für Dienstleistungen zur Verfügung stehen;
-d) wenn der Hund nicht länger als sechs Wochen im Kantonsgebiet
-gehalten wird;
-e) für Diensthunde der Bundesverwaltung oder der kantonalen Polizeiorgane, Militärhunde oder Hunde von Berufskonsulaten.
-Solche Hunde haben jedoch gültige Kontrollzeichen zu tragen.
-§ 7.2) Bei Nichtbezahlen der Hundesteuer kann nach erfolgloser
-Mahnung und Verzeigung an das Polizeigericht ein Hundehalteverbot
-ausgesprochen werden.
-§ 8. Die Steuer fällt für die in der Einwohnergemeinde Basel gehaltenen Hunde in die Staatskasse, für die in Riehen und Bettingen gehaltenen Hunde, nach Abzug des Verwaltungskostenanteils, in die betreffende Gemeindekasse.
-§ 9. Der Regierungsrat kann die Hundehalter verpflichten, eine ausreichende Haftpflichtversicherung abzuschliessen.
-§ 10. Der Regierungsrat erlässt in einer Verordnung die erforderlichen Ausführungsbestimmungen.
-2)
-
-2
-
-§ 7 in der Fassung des GRB vom 17. 12. 1992 (wirksam seit 1. 4. 1993).
-
-Hundegesetz
-
-365.100
-
-§ 11. Zuwiderhandlungen gegen dieses Gesetz und gegen die Verordnung betreffend das Halten von Hunden werden nach den Bestimmungen des Kantonalen Übertretungsstrafgesetzes bestraft. Fehlbare Hundehalter können auch zum Besuch eines Kurses über Hundehaltung
-verpflichtet werden.
-§ 12. Das Gesetz betreffend das Halten von Hunden vom 12. Februar
-1970 wird aufgehoben.
-Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und
-wird nach Eintritt der Rechtskraft am 1. April 1982 wirksam.
-
-3
-1. 1. 2001 57
+5
