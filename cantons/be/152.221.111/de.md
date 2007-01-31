@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.111"
 title: "Verordnung über die Organisation und die Aufgaben der Volkswirtschaftsdirektion"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/127827/de"
+version: "2007-02-01"
+source: "https://www.lexfind.ch/tolv/127841/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22801"
 format: "pdf"
 ---
@@ -52,8 +52,8 @@ Gewerbebetrieben. [Fassung vom 20. 9. 2000]
 
 a
 
-koordiniert die Tätigkeiten der Direktionen in den Bereichen Wirtschaft, Landwirtschaft und
-Forsten,
+koordiniert die Tätigkeiten der Direktionen in den Bereichen Wirtschaft, Landwirtschaft und Wald
+[Fassung vom 8. 11. 2006] ,
 
 b
 
@@ -99,12 +99,11 @@ e
 2 Das Generalsekretariat und die Ämter gliedern sich je nach Bedarf in Stäbe, Abteilungen,
 
 Unterabteilungen und Dienststellen.
-
 3 Für die folgenden Sachgebiete werden dezentralisierte Zweigstellen der Zentralverwaltung gebildet:
 
 a
 
-landwirtschaftliche Bildung und Beratung,
+landwirtschaftliche Beratung, [Fassung vom 8. 11. 2006]
 
 b
 
@@ -133,7 +132,7 @@ Gebäudeversicherung (GVB) und
 
 c
 
-Gesellschaft zur Förderung der bernischen Wirtschaft.
+... [Aufgehoben am 8. 11. 2006]
 
 2 Die Volkswirtschaftsdirektion vertritt den Kanton gegenüber diesen Unternehmen und Institutionen in
 
@@ -153,7 +152,7 @@ Volkswirtschaftskommission,
 
 b
 
-Fachkommission für Tourismus,
+Tourismusbeirat, [Fassung vom 8. 11. 2006]
 
 c
 
@@ -191,7 +190,7 @@ l
 
 ... [Aufgehoben am 22. 10. 2003] ,
 
-m Berufsbildungskommission, [Fassung vom 20. 9. 2000]
+m ... [Aufgehoben am 8. 11. 2006]
 n
 
 ... [Aufgehoben am 20. 9. 2000]
@@ -206,8 +205,7 @@ p
 
 q
 
-Aufsichtskommission des Milchwirtschaftlichen Inspektions- und Beratungsdienstes, [Fassung
-vom 20. 9. 2000]
+... [Aufgehoben am 8. 11. 2006]
 
 r
 
@@ -339,7 +337,9 @@ vermittelt den Verkehr mit der Gebäudeversicherung des Kantons Bern.
 
 Art. 8
 Amt für Landwirtschaft und Natur (LANAT) [Fassung vom 22. 10. 2003]
-1 Das Amt für Landwirtschaft befasst sich insbesondere mit Fragen
+1 Das Amt für Landwirtschaft und Natur befasst sich insbesondere mit Fragen [Einleitungssatz Fassung
+
+vom 8. 11. 2006]
 
 a
 
@@ -352,8 +352,8 @@ des landwirtschaftlichen Meliorationswesens und der Wohnbausanierung, [Fassung v
 
 c
 
-des landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Berufs-, Weiterbildungs- und
-Beratungswesens,
+des landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Weiterbildungs- und
+Beratungswesens, [Fassung vom 8. 11. 2006]
 
 d
 
@@ -417,8 +417,8 @@ der Waldwirtschaft und der Staatswaldbewirtschaftung,
 
 c
 
-der forstlichen Bodenverbesserungen, anderer Forstverbesserungen und des Schutzes vor
-Naturgefahren,
+der forstlichen Bodenverbesserungen, anderer Waldverbesserungen [Fassung vom 8. 11. 2006]
+und des Schutzes vor Naturgefahren,
 
 d
 
@@ -527,7 +527,6 @@ d
 VI. Schlussbestimmungen
 Art. 13
 Änderung von Erlassen
-
 Folgende Erlasse werden geändert:
 1. Die Verordnung vom 18. November 1992 über die Volkswirtschaftskommission
 [BSG 152.221.111.1] :
@@ -563,9 +562,11 @@ Geschäfte, für welche vor dem 1. Januar 2001 Beiträge gestützt auf das Bunde
 1970 über die Verbesserung der Wohnverhältnisse in Berggebieten [SR 844] zugesprochen wurden,
 bleiben in der Zuständigkeit des Amtes für wirtschaftliche Entwicklung.
 26.2.2003 V
-
 BAG 03–31, in Kraft am 1. 5. 2003
 22.10.2003 V
 BAG 03–97, in Kraft am 1. 1. 2004
 27.10.2004 V
+
 Kantonale Verordnung über den Bevölkerungsschutz, BAG 04–91 (Art. 60), in Kraft am 1. 1. 2005
+8.11.2006 V
+BAG 07–8, in Kraft am 1. 2. 2007
