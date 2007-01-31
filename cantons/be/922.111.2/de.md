@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.111.2"
 title: "Direktionsverordnung über die Jagdprüfung"
 lang: "de"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/100343/de"
+version: "2007-02-01"
+source: "https://www.lexfind.ch/tolv/100350/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19582"
 format: "pdf"
 ---
@@ -23,3 +23,6 @@ Schwand
 Anhang
 18.5.2004 DV
 BAG 04–40, in Kraft am 1. 8. 2004
+Änderung
+25.10.2006 DV
+BAG 06–113, in Kraft am 1. 2. 2007
