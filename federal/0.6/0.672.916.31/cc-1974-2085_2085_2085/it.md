@@ -4,14 +4,15 @@ sr: "0.672.916.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/2085_2085_2085"
 title: "Convenzione del 30 gennaio 1974 tra la Confederazione Svizzera e la Repubblica d'Austria intesa ad evitare la doppia imposizione nel campo delle imposte sul reddito e sulla sostanza (con Protocollo e scambio di lettere)"
 lang: "it"
-version: "2001-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2085_2085_2085/20010913/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-2085_2085_2085-20010913-it-pdf-a.pdf"
+version: "2007-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2085_2085_2085/20070202/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-2085_2085_2085-20070202-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Traduzione1
 
 0.672.916.31
+
 Convenzione
 tra la Confederazione Svizzera e la Repubblica d’Austria
 intesa ad evitare la doppia imposizione nel campo delle
@@ -21,7 +22,7 @@ Approvata dall’Assemblea federale il 16 settembre 19742
 Istrumenti di ratificazione scambiati il 4 dicembre 1974
 Entrata in vigore il 4 dicembre 1974
 
-(Stato 8 luglio 2003)
+(Stato 2 febbraio 2007)
 
 La Confederazione Svizzera
 e
@@ -29,7 +30,6 @@ La Repubblica d’Austria,
 mosse dal desiderio di evitare la doppia imposizione nel campo del reddito e della
 sostanza,
 hanno convenuto quanto segue:
-
 Art. 1
 La presente convenzione si applica alle persone che sono residenti di uno o di
 entrambi gli Stati contraenti.
@@ -53,7 +53,7 @@ b. l’imposta sulle società;
 
 RU 1974 2085; FF 1974 I 793
 1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. ted. della presente
+Il testo originale tedesco è pubblicato sotto lo stesso numero nell’ediz. ted. della presente
 Raccolta.
 2
 RU 1974 2083
@@ -61,7 +61,6 @@ RU 1974 2083
 1
 
 0.672.916.31
-
 c.
 d.
 e.
@@ -72,7 +71,7 @@ i.
 j.
 2.
 
-Imposte
+Doppia imposizione
 
 l’imposta sulle retribuzioni concesse ai membri dei consigli d’amministrazione;
 l’imposta sulla sostanza;
@@ -80,8 +79,8 @@ i contributi sulle sostanze sottratte alle imposte sulle successioni;
 l’imposta sulle aziende, compresa l’imposta sul totale dei salari;
 l’imposta fondiaria;
 il contributo delle aziende agricole e forestali;
-le quote delle aziende agricole e forestali al fondo di compensazione
-per gli aiuti familiari;
+le quote delle aziende agricole e forestali al fondo di compensazione per
+gli aiuti familiari;
 l’imposta sul valore delle proprietà fondiarie non edificate (dappresso
 designate come «imposta austriaca»);
 
@@ -98,8 +97,8 @@ aziendali, capitali e riserve, ecc.)
 analoga, che verranno in seguito istituite in aggiunta alle imposte attuali o in loro
 sostituzione.
 (5) Le disposizioni della convenzione concernente l’imposizione dei benefici delle
-aziende s’applicano per analogia all’imposta sulle aziende riscosse su basi diverse
-da quelle che sono l’utile o la sostanza.
+aziende s’applicano per analogia all’imposta sulle aziende riscosse su basi diverse da
+quelle che sono l’utile o la sostanza.
 Art. 3
 (1) Ai fini della presente convenzione, a meno che il contesto non richieda una
 diversa interpretazione:
@@ -108,8 +107,7 @@ diversa interpretazione:
 
 a.
 
-il termine «persona» comprende le persone fisiche, le società e ogni altra
-unione di persone;
+il termine «persona» comprende le persone fisiche, le società e ogni altra unione di persone;
 
 b.
 
@@ -120,8 +118,7 @@ c.
 
 le espressioni «impresa di uno Stato contraente» e «impresa dell’altro Stato
 contraente» designano rispettivamente un’impresa esercitata da un residente
-di uno Stato contraente e un’impresa esercitata da un residente dell’altro
-Stato contraente;
+di uno Stato contraente e un’impresa esercitata da un residente dell’altro Stato contraente;
 
 Imposte sul reddito e sulla sostanza – Conv. con l’Austria
 
@@ -139,8 +136,7 @@ rappresentante autorizzato;
 e.
 
 il termine «cittadini» designa:
-aa. tutte le persone fisiche che possiedono la cittadinanza di uno Stato
-contraente;
+aa. tutte le persone fisiche che possiedono la cittadinanza di uno Stato contraente;
 bb. tutte le persone giuridiche, società di persone e associazioni costituite
 conformemente alla vigente legislazione di uno Stato contraente.
 
@@ -150,7 +146,8 @@ non richieda un’interpretazione diversa, il significato che ad essa viene attr
 dalla legislazione di detto Stato relativa alle imposte oggetto della convenzione.
 Art. 4
 (1) Ai fini della presente convenzione, l’espressione «residente di uno Stato
-contraente» designa ogni persona che, in virtù della legislazione di detto Stato, è assoggettabile illimitatamente ad imposta nello Stato stesso.
+contraente» designa ogni persona che, in virtù della legislazione di detto Stato, è
+assoggettabile illimitatamente ad imposta nello Stato stesso.
 (2) Quando, in base alla disposizione del paragrafo 1, una persona fisica è considerata residente di entrambi gli Stati contraenti, il caso viene risolto secondo le regole
 seguenti:
 a.
@@ -189,14 +186,14 @@ quale è avvenuto il cambiamento di domicilio. L’assoggettamento all’imposta
 
 0.672.916.31
 
-Imposte
+Doppia imposizione
 
 cui è determinante la residenza inizia nell’altro Stato col primo giorno del mese
 civile successivo al cambiamento di domicilio.
 (4) Non è considerata «residente di uno Stato contraente» la persona fisica non
 assoggettata alle imposte generalmente riscosse nello Stato contraente di cui essa
-sarebbe residente giusta le disposizioni che precedono, per tutti i redditi generalmente imponibili giusta la legislazione fiscale di detto Stato e provenienti dall’altro
-Stato contraente.
+sarebbe residente giusta le disposizioni che precedono, per tutti i redditi generalmente imponibili giusta la legislazione fiscale di detto Stato e provenienti dall’altro Stato
+contraente.
 (5) Se, giusta il paragrafo 1, una società è considerata residente in ciascuno degli
 Stati contraenti, fa stato la sede centro della direzione effettiva. Il fatto che una
 persona abbia una partecipazione alla società o prenda decisioni riguardanti tutto un
@@ -204,7 +201,9 @@ gruppo, nel caso di società appartenenti a un gruppo, non costituisce per detta
 società il centro della direzione effettiva in cui vengono prese le decisioni o in cui
 detta persona è residente.
 Art. 5
-(1) Ai fini della presente convenzione, l’espressione «stabile organizzazione» designa una sede fissa di affari dove l’impresa esplica, in tutto o in parte, la sua attività.
+(1) Ai fini della presente convenzione, l’espressione «stabile organizzazione»
+designa una sede fissa di affari dove l’impresa esplica, in tutto o in parte, la sua
+attività.
 (2) L’espressione «stabile organizzazione» comprende in particolare:
 a.
 
@@ -261,13 +260,13 @@ fornire informazioni, di ricerche scientifiche o di attività analoghe che
 abbiano carattere preparatorio o ausiliare.
 
 (4) Una persona che agisce in uno Stato contraente per conto di un’impresa
-dell’altro Stato contraente – diversa da un agente che goda di uno statuto indipendente, di cui al paragrafo 5 – è considerata «stabile organizzazione» nel primo Stato
-4
+dell’altro Stato contraente – diversa da un agente che goda di uno statuto indipen4
 
 Imposte sul reddito e sulla sostanza – Conv. con l’Austria
 
 0.672.916.31
 
+dente, di cui al paragrafo 5 – è considerata «stabile organizzazione» nel primo Stato
 se dispone in detto Stato di poteri che esercita abitualmente e che le consentono di
 concludere contratti a nome dell’impresa, salvo il caso che l’attività di detta persona
 sia limitata all’acquisto di merci per l’impresa.
@@ -282,14 +281,15 @@ organizzazione dell’altra.
 Art. 6
 (1) I redditi derivanti da beni immobili sono imponibili nello Stato contraente dove
 detti beni sono situati.
-(2) L'espressione «beni immobili» è definita in conformità del diritto dello Stato
+(2) L’espressione «beni immobili» è definita in conformità del diritto dello Stato
 contraente dove i beni stessi sono situati. Detta espressione comprende, in ogni caso,
 gli accessori, le scorte vive o morte delle imprese agricole e forestali, i diritti ai quali
 si applicano le disposizioni di legge riguardanti la proprietà fondiaria, l’usufrutto di
 beni immobili e i diritti a canoni variabili o fissi per lo sfruttamento o la concessione
 dello sfruttamento di giacimenti minerari, sorgenti ed altre ricchezze del suolo. Le
 navi, i battelli e gli aeromobili non sono considerati beni immobili.
-(3) Le disposizioni del paragrafo 1 si applicano ai redditi derivanti dall’utilizzazione diretta, dalla locazione o dall’affitto, ovvero da qualsiasi altra forma
+(3) Le disposizioni del paragrafo 1 si applicano ai redditi derivanti dall’utilizzazione
+diretta, dalla locazione o dall’affitto, ovvero da qualsiasi altra forma
 d’utilizzazione di beni immobili.
 (4) Le disposizioni dei paragrafi 1 e 3 si applicano anche ai redditi derivanti da beni
 immobili di un’impresa e ai redditi di beni immobili che servono all’esercizio di una
@@ -303,15 +303,15 @@ nella misura in cui sono attribuibili alla stabile organizzazione.
 (2) Quando un’impresa di uno Stato contraente svolge la sua attività nell’altro Stato
 contraente per mezzo di una stabile organizzazione ivi situata, in ciascuno Stato
 contraente sono attribuiti a detta stabile organizzazione gli utili che si ritiene potessero essere stati da essa conseguiti se fosse stata un’impresa distinta e separata, che
-svolgesse attività identiche o analoghe, in condizioni identiche e analoghe, e avesse
-trattato in tutta indipendenza con l’impresa di cui è stabile organizzazione.
 
 5
 
 0.672.916.31
 
-Imposte
+Doppia imposizione
 
+svolgesse attività identiche o analoghe, in condizioni identiche e analoghe, e avesse
+trattato in tutta indipendenza con l’impresa di cui è stabile organizzazione.
 (3) Nella determinazione degli utili di una stabile organizzazione sono ammesse in
 deduzione le spese sostenute per gli scopi che si prefigge la stabile organizzazione,
 comprese le spese di direzione e quelle generali di amministrazione, sia nello Stato
@@ -347,15 +347,14 @@ imponibili soltanto nello Stato contraente dove si trova la sede della direzione
 (3) Se la sede della direzione effettiva dell’impresa di navigazione marittima o
 interna si trova a bordo di una nave o di un battello, si considera che questa sede si
 trova nello Stato contraente in cui è ubicato il porto d’attracco di tale nave o di tale
-battello, oppure, in mancanza di un porto d’attracco, nello Stato contraente di cui è
-residente la persona esercente la nave o il battello.
-
 6
 
 Imposte sul reddito e sulla sostanza – Conv. con l’Austria
 
 0.672.916.31
 
+battello, oppure, in mancanza di un porto d’attracco, nello Stato contraente di cui è
+residente la persona esercente la nave o il battello.
 (4) La disposizione del paragrafo 1 si applica parimente:
 a.
 
@@ -364,9 +363,8 @@ mediante veicoli noleggiati;
 
 b.
 
-alle agenzie, in quanto le loro attività siano in rapporto diretto con
-l’esercizio della navigazione marittima, interna o aerea oppure un servizio
-d’apporto; e
+alle agenzie, in quanto le loro attività siano in rapporto diretto con l’esercizio
+della navigazione marittima, interna o aerea oppure un servizio d’apporto; e
 
 c.
 
@@ -384,39 +382,39 @@ contraente, o quando
 b.
 
 le medesime persone partecipano, direttamente o indirettamente, alla
-direzione, al controllo o al capitale di un’impresa di uno Stato contraente e
-di un’impresa dell’altro Stato contraente,
+direzione, al controllo o al capitale di un’impresa di uno Stato contraente e di
+un’impresa dell’altro Stato contraente,
 
 e quando, nell’uno e nell’altro caso, le due imprese, nelle loro relazioni commerciali
 o finanziarie, sono vincolate da condizioni accettate o imposte, diverse da quelle che
 fossero state convenute tra imprese indipendenti, gli utili che, senza tali condizioni,
 sarebbero stati conseguiti da una delle imprese ma che, a causa di dette condizioni,
-non sono stati conseguiti, possono essere inclusi negli utili di detta impresa e imposti di conseguenza.
+non sono stati conseguiti, possono essere inclusi negli utili di detta impresa e imposti
+di conseguenza.
 Art. 10
 (1) I dividendi pagati da una società, che ha sede o direzione in uno Stato
 contraente, a un residente dell’altro Stato contraente sono imponibili in quest’altro
 Stato.
-(2) Nondimeno tali dividendi possono essere imposti nello Stato contraente in cui la
+(2)3 Nondimeno tali dividendi possono essere imposti nello Stato contraente in cui la
 società che li distribuisce ha la sede o la direzione e in conformità della legislazione
 di questo Stato; l’imposta così stabilita non può però eccedere il 15 per cento
 dell’ammontare lordo dei dividendi. Tuttavia, questi dividendi sono esenti da imposta nel suddetto Stato contraente se il beneficiario è una società (diversa da una
-società di persone), che detiene direttamente almeno il 20 per cento del capitale
-della società che paga i dividendi.3
+società di persone), che detiene direttamente almeno il 20 per cento del capitale della
+società che paga i dividendi.
 (3) Ai fini del presente articolo, il termine «dividendi» designa i redditi derivanti da
 azioni, azioni o buoni di godimento, azioni minerarie, quote di fondatore o altre
-quote di partecipazione agli utili, ad eccezione dei crediti, come anche i redditi di
-
 3
 
-Nuovo testo giusta l’art. I del Prot. del 20 lug. 2000, approvato dall’AF il 18 giu. 2001,
-ed in vigore dal 13 set. 2001 (RU 2003 1909 1908; FF 2000 4917).
+Nuovo testo giusta l’art. I del Prot. del 20 lug. 2000, approvato dall’AF il 18 giu. 2001, ed
+in vigore dal 13 set. 2001 (RU 2003 1909 1908; FF 2000 4917).
 
 7
 
 0.672.916.31
 
-Imposte
+Doppia imposizione
 
+quote di partecipazione agli utili, ad eccezione dei crediti, come anche i redditi di
 altre quote sociali assimilati ai redditi d’azioni dalla legislazione fiscale dello Stato
 di cui la società distributrice è residente.
 (4) Le disposizioni dei paragrafi 1 e 2 non si applicano quando il beneficiario dei
@@ -454,8 +452,6 @@ si considerano provenienti dallo Stato contraente in cui è situata la stabile o
 ciascuno di loro e terze persone, l’ammontare degli interessi pagati, tenuto conto del
 credito per il quale sono pagati, ecceda l’ammontare che sarebbe stato convenuto tra
 debitore e creditore in assenza di dette relazioni, le disposizioni del presente articolo
-si applicano soltanto a quest’ultimo ammontare. In tal caso, la parte eccedente dei
-
 4
 
 8
@@ -467,51 +463,53 @@ Imposte sul reddito e sulla sostanza – Conv. con l’Austria
 
 0.672.916.31
 
+si applicano soltanto a quest’ultimo ammontare. In tal caso, la parte eccedente dei
 pagamenti rimane imponibile in conformità della legislazione di ciascuno Stato
 contraente, tenuto conto delle altre disposizioni della presente Convenzione.
-Art. 12
-(1) I diritti di licenza provenienti da uno Stato contraente e pagati a un residente
-dell’altro Stato contraente sono imponibili in detto altro Stato.
-(2) Tuttavia, tali diritti possono essere imposti nello Stato contraente da dove provengono, in conformità della legislazione di questo Stato, ma l’aliquota d’imposta
-così applicata non può eccedere il 5 per cento dell’ammontare lordo dei diritti di licenza.
-(3) Ai fini del presente articolo il termine «diritti di licenza» designa i compensi di
+Art. 125
+(1) I diritti di licenza provenienti da uno Stato contraente e il cui beneficiario è un
+residente dell’altro Stato contraente sono imponibili soltanto in detto altro Stato.
+(2) Ai fini del presente articolo il termine «diritti di licenza» designa i compensi di
 qualsiasi specie corrisposti per l’uso o la concessione dell’uso di diritti d’autore su
 opere letterarie, artistiche o scientifiche, comprese le pellicole cinematografiche e le
 registrazioni d’immagini o di suono, di brevetti, marchi di fabbrica o di commercio,
-disegni o modelli, progetti formule o processi segreti, come pure per l’uso o la
-concessione dell’uso di attrezzature industriali, commerciali o scientifiche e per
-informazioni concernenti esperienze di carattere industriale, commerciale o scientifico.
-(4) I diritti di licenza si considerano provenire da uno Stato contraente quando il
+disegni o modelli, progetti formule o processi segreti, e per informazioni concernenti
+esperienze di carattere industriale, commerciale o scientifico.
+(3) I diritti di licenza si considerano provenire da uno Stato contraente quando il
 debitore è questo Stato stesso, una sua suddivisione politica, un suo ente locale o un
 suo residente. Tuttavia, quando il debitore dei diritti di licenza, sia esso residente o
 no di uno Stato contraente, ha in uno Stato contraente una stabile organizzazione per
 la quale è stato conchiuso il contratto generatore dei diritti di licenza, e tali diritti
 sono a carico della stabile organizzazione, i diritti di licenza si considerano provenire dallo Stato contraente dove è situata la stabile organizzazione.
-(5) Le disposizioni dei paragrafi 1 e 2 non si applicano quando il beneficiario dei
-diritti di licenza, residente di uno Stato contraente, ha, nell’altro Stato contraente da
-dove provengono i diritti di licenza, una stabile organizzazione alla quale è effettivamente connesso il diritto o il bene generatore dei diritti di licenza. In tal caso
+(4) Le disposizioni del paragrafo 1 non si applicano quando il beneficiario dei diritti
+di licenza, residente di uno Stato contraente, ha, nell’altro Stato contraente da dove
+provengono i diritti di licenza, una stabile organizzazione alla quale è effettivamente
+connesso il diritto o il bene generatore dei diritti di licenza. In tal caso
 trovano applicazione le disposizioni dell’articolo 7.
-(6) Qualora, in conseguenza di particolari relazioni esistenti tra debitore e creditore
-o tra ciascuno di essi e terze persone, l’ammontare dei diritti di licenza pagati, tenuto
+(5) Qualora, in conseguenza di particolari relazioni esistenti tra debitore e creditore o
+tra ciascuno di essi e terze persone, l’ammontare dei diritti di licenza pagati, tenuto
 conto della prestazione per la quale sono versati, ecceda l’ammontare che sarebbe
 stato convenuto tra debitore e creditore in assenza di dette relazioni, le disposizioni
 del presente articolo si applicano soltanto a quest’ultimo ammontare. In tal caso, la
 parte eccedente dei pagamenti resta imponibile in conformità della legislazione di
-ciascuno Stato contraente, tenuto conto delle altre disposizioni della presente
-convenzione.
+ciascuno Stato contraente, tenuto conto delle altre disposizioni della presente convenzione.
 Art. 13
 (1) I profitti derivanti dall’alienazione di beni immobili, come definiti nel paragrafo 2 dell’articolo 6, sono imponibili nello Stato contraente dove detti beni sono
 situati.
+(2) I profitti derivanti dall’alienazione di beni mobili facenti parte dell’attivo di una
+stabile organizzazione che un’impresa di uno Stato contraente ha nell’altro Stato
+contraente, o di beni mobili facenti parte di una sede fissa della quale un residente di
+5
+
+Nuovo testo giusta l’art. I del prot. del 21 mar. 2006, approvato dall’AF il 6 ott. 2006 e in
+vigore dal 2 feb. 2007 (RS 0.672.916.312).
 
 9
 
 0.672.916.31
 
-Imposte
+Doppia imposizione
 
-(2) I profitti derivanti dall’alienazione di beni mobili facenti parte dell’attivo di una
-stabile organizzazione che un’impresa di uno Stato contraente ha nell’altro Stato
-contraente, o di beni mobili facenti parte di una sede fissa della quale un residente di
 uno Stato contraente dispone nell’altro Stato contraente per l’esercizio di una libera
 professione, compresi i profitti analoghi derivanti dall’alienazione totale di detta
 stabile organizzazione (unitamente o no alla relativa impresa) o di detta sede fissa,
@@ -519,20 +517,18 @@ sono imponibili in questo altro Stato. Tuttavia, i profitti derivanti dall’ali
 dei beni mobili considerati nel paragrafo 3 dell’articolo 22 sono imponibili soltanto
 nello Stato contraente nel quale i beni di cui trattasi sono imponibili secondo le
 disposizioni di detto articolo.
-(3) I profitti derivanti dall’alienazione di ogni altro bene non menzionato nei paragrafi 1 e 2 sono imponibili soltanto nello Stato contraente del quale il cedente è residente.
-(4) Nonostante le disposizioni del paragrafo 3, gli utili dell’alienazione completa o
-parziale di una partecipazione sostanziale a una società sono imponibili nello Stato
-contraente in cui la società risiede se il cedente è una persona fisica residente
-dell’altro Stato contraente:
-a.
-b.
-
-che nel quinquennio precedente all’alienazione è stata residente del primo
-Stato contraente giusta l’articolo 4 e
-non è assoggettata nell’altro Stato a nessuna imposta sugli utili di capitali.
-Vi è partecipazione sostanziale se il cedente disponeva, indirettamente o
-direttamente, di oltre un quarto del capitale sociale.
-
+(3) I profitti derivanti dall’alienazione di ogni altro bene non menzionato nei paragrafi 1 e 2 sono imponibili soltanto nello Stato contraente del quale il cedente è
+residente.
+(4)6 Nel caso di una persona fisica che era residente di uno Stato contraente ed è
+divenuta residente dell’altro Stato contraente, il paragrafo 3 non pregiudica il diritto
+del primo Stato contraente di tassare fino al momento del cambiamento della residenza, secondo il diritto interno di detto Stato, la plusvalenza derivante dalle quote
+di partecipazione a società, nel caso in cui queste quote vengano alienate o misure
+prese da questa persona comportino la perdita del diritto d’imposizione da parte del
+primo Stato. Il solo cambiamento di residenza non comporta una tassazione. Se il
+primo Stato contraente impone la plusvalenza in funzione del primo periodo del
+presente paragrafo, l’altro Stato contraente ammetterà a titolo di spese di acquisto
+l’importo che il primo Stato contraente ha considerato quale ricavo come base per la
+determinazione dell’utile da alienazione.
 Art. 14
 (1) I redditi che un residente di uno Stato contraente ritrae dall’esercizio di una
 libera professione o da altre attività indipendenti di carattere analogo sono imponibili soltanto in detto Stato, a meno che il residente non disponga abitualmente
@@ -547,7 +543,12 @@ Art. 15
 rimunerazioni analoghe che un residente di uno Stato contraente riceve in corrispettivo di un’attività dipendente sono imponibili soltanto in detto Stato, a meno che tale
 attività non venga svolta nell’altro Stato contraente. In quest’ultimo caso, le rimunerazioni percepite a detto titolo sono imponibili in quest’altro Stato.
 
+6
+
 10
+
+Nuovo testo giusta l’art. II del prot. del 21 mar. 2006, approvato dall’AF il 6 ott. 2006 e in
+vigore dal 2 feb. 2007 (RS 0.672.916.312). Vedi anche l'art. IX par. 3 di detto prot..
 
 Imposte sul reddito e sulla sostanza – Conv. con l’Austria
 
@@ -568,51 +569,60 @@ residente dell’altro Stato; e
 
 c.
 
-l’onere delle rimunerazioni non sia sostenuto da una stabile organizzazione
-o sede fissa che il datore di lavoro ha nell’altro Stato.
+l’onere delle rimunerazioni non sia sostenuto da una stabile organizzazione o
+sede fissa che il datore di lavoro ha nell’altro Stato.
 
 (3) Nonostante le disposizioni precedenti del presente articolo, le rimunerazioni
 dovute per attività dipendente svolta a bordo di navi o di aeromobili in traffico
 internazionale o a bordo di battelli adibiti alla navigazione interna sono imponibili
 nello Stato contraente nel quale si trova la direzione effettiva dell’impresa.
-(4) Chiunque, in qualità di frontaliere, risiede in uno Stato nella zona limitrofa e
-lavora nella zona limitrofa nell’altro Stato facendo regolarmente la spola nei giorni
-feriali è imposto per il suo reddito nello Stato di residenza. Lo Stato del luogo di lavoro può nondimeno riscuotere su detti redditi un’imposta del tre per cento5
-mediante trattenuta alla fonte. Se è riscossa tale imposta, lo Stato di residenza del
-frontaliere la computa nell’imposta gravante il reddito di cui si tratta.
+(4) ... 7
 Art. 16
 La partecipazione agli utili (tantièmes), i gettoni di presenza e le altre retribuzioni
 analoghe che un residente di uno Stato contraente riceve come membro del consiglio
 di amministrazione o di vigilanza di una società che ha la sede o la direzione
 nell’altro Stato contraente sono imponibili in detto altro Stato.
-Art. 17
-(1) Nonostante le disposizioni degli articoli 7, 14 e 15, i redditi che i professionisti
-dello spettacolo, quali artisti di teatro, del cinema, della radio o della televisione, i
-musicisti e gli sportivi ritraggono come tali dalle loro prestazioni personali, sono
-imponibili nello Stato contraente dove dette attività sono svolte. La stessa regola si
-applica ai redditi maturati a un’altra persona per l’attività o la messa a disposizione
-dell’artista o dello sportivo.
-(2) Le disposizioni del paragrafo 1 non si applicano ai redditi provenienti da attività
-di artisti professionisti sostenute, direttamente o indirettamente ma in modo preponderante, con sussidi pubblici.
+Art. 178
+(1) Nonostante le disposizioni degli articoli 7, 14 e 15, i redditi che un residente di
+uno Stato contraente ritrae dalle sue prestazioni personali esercitate nell’altro Stato
+contraente in qualità di artista, come artista di teatro, del cinema, della radio o della
+televisione, o in qualità di musicista nonché di sportivo sono imponibili in detto altro
+Stato.
+(2) Quando il reddito proveniente da prestazioni personali esercitate da un artista o
+da uno sportivo in tale qualità è attribuito a una persona diversa dall’artista o dallo
+sportivo medesimo, detto reddito può essere tassato, nonostante le disposizioni degli
+articoli 7, 14 e 15, nello Stato contraente dove dette prestazioni sono svolte. Le
+disposizioni del presente paragrafo non si applicano qualora né l’artista, né lo sportivo, né persone a lui associate abbiano un interesse economico agli utili di quest’altra
+persona o qualora quest’altra persona non abbia in un’influenza diretta sull’attività
+culturale dell’artista o sportivo in detto Stato contraente.
+(3) I paragrafi 1 e 2 non si applicano ai redditi dell’attività esercitata da un artista o
+uno sportivo in uno Stato contraente, qualora il soggiorno in detto Stato sia finanziato interamente o per la maggior parte da fondi pubblici dell’altro Stato contraente, da
+una sua suddivisione territoriale o da un’istituzione riconosciuta d’interesse pubbli7
+8
 
-5
-
-Nuova espansione giusta l’art. I n. 1 del Prot. del 18 gen. 1994, approvato dall’AF il
-21 set. 1994 e in vigore dal 1° mag. 1995 (RU 1995 1323 1322; FF 1994 II 401).
+Abrogato dall’art. III del prot. del 21 mar. 2006, approvato dall’AF il 6 ott. 2006 e in
+vigore dal 2 feb. 2007 (RS 0.672.916.312).
+Nuovo testo giusta l’art. IV del prot. del 21 mar. 2006, approvato dall’AF il 6 ott. 2006 e
+in vigore dal 2 feb. 2007 (RS 0.672.916.312).
 
 11
 
 0.672.916.31
 
-Imposte
+Doppia imposizione
 
+co. In questo caso tutti redditi possono essere tassati solo nello Stato contraente di
+cui la persona è residente. Ciò vale anche per le orchestre, compagnie di teatro,
+balletto e simili nonché per i membri di detti enti culturali, nel caso in cui tali enti
+esercitano permanentemente la loro attività senza scopo di lucro e questa circostanza
+è confermata dall’autorità competente dello Stato di residenza.
 Art. 18
 Salve le disposizioni del paragrafo 1 dell’articolo 19, le pensioni e le altre rimunerazioni analoghe pagate a un residente di uno Stato contraente per un precedente
 lavoro dipendente sono imponibili soltanto in questo Stato.
 Art. 19
 (1) Le rimunerazioni, comprese le pensioni, versate da uno Stato contraente a titolo
 di prestazioni di servizio o di lavoro attuali o precedenti sono imponibili in questo
-Stato6. Tale regola s’applica anche quando tali rimunerazioni sono versate da un
+Stato9. Tale regola s’applica anche quando tali rimunerazioni sono versate da un
 «Land» federale, un Cantone, Comune, una comunanza o un’altra persona giuridica
 di diritto pubblico di uno dei due Stati.
 (2) La qualità di persona giuridica di diritto pubblico si determina secondo la legislazione dello Stato in cui la persona giuridica è costituita.
@@ -632,13 +642,8 @@ dell’articolo 6, è imponibile nello Stato contraente dove i beni stessi sono 
 (2) La sostanza costituita da beni mobili, facenti parte dell’attivo di una stabile
 organizzazione di un’impresa o da beni mobili di pertinenza di una sede fissa che
 serve all’esercizio di una libera professione, è imponibile nello Stato contraente
-dove è situata la stabile organizzazione o la sede fissa. Tale norma si applica pure
-alle partecipazioni di cui al paragrafo 8 dell’articolo 7.
-(3) Le navi e gli aeromobili esercitati in traffico internazionale e i battelli adibiti
-alla navigazione interna, come i beni mobili relativi al loro esercizio, sono imponibili soltanto nello Stato contraente dove si trova la sede della direzione effettiva
-dell’impresa.
 
-6
+9
 
 12
 
@@ -649,6 +654,12 @@ Imposte sul reddito e sulla sostanza – Conv. con l’Austria
 
 0.672.916.31
 
+dove è situata la stabile organizzazione o la sede fissa. Tale norma si applica pure
+alle partecipazioni di cui al paragrafo 8 dell’articolo 7.
+(3) Le navi e gli aeromobili esercitati in traffico internazionale e i battelli adibiti alla
+navigazione interna, come i beni mobili relativi al loro esercizio, sono imponibili
+soltanto nello Stato contraente dove si trova la sede della direzione effettiva
+dell’impresa.
 (4) Ogni altro elemento della sostanza di un residente di uno Stato contraente è
 imponibile soltanto in questo Stato.
 (5) Se una compagnia d’assicurazione di uno Stato contraente esercita l’attività
@@ -663,29 +674,40 @@ Art. 23
 (1) Se un residente in uno Stato contraente percepisce redditi o possiede una
 sostanza che, conformemente alle disposizioni della convenzione, sono imponibili
 nell’altro Stato contraente, il primo Stato esenta da imposta detti redditi o detta
-sostanza, con riserva dei paragrafi seguenti, ma può, per determinare l’imposta attenente al rimanente reddito o alla rimanente sostanza di questo residente, applicare
-l’aliquota corrispondente all’intero reddito o all’intera sostanza, senza tener conto
+sostanza, con riserva dei paragrafi seguenti, ma può, per determinare l’imposta
+attenente al rimanente reddito o alla rimanente sostanza di questo residente, applicare l’aliquota corrispondente all’intero reddito o all’intera sostanza, senza tener conto
 dell’esenzione.
-(2) Nonostante le disposizioni del paragrafo 1, l’Austria impone i redditi di cui
-all’articolo 19 (ad eccezione delle pensioni) che un residente dell’Austria percepisce
-da casse pubbliche svizzere in corrispettivo di un’attività esercitata in Svizzera. Se
-un residente dell’Austria riscuote redditi di cui agli articoli 10, 11, 12 e 19, che giusta le disposizioni della presente Convenzione sono imponibili in Svizzera e in
-Austria, l’Austria computa nell’imposta gravante i redditi di questo beneficiario una
-somma corrispondente all’imposta pagata in Svizzera. La somma computata non può
-però eccedere la parte d’imposta, calcolata prima del computo, corrispondente ai
-redditi riscossi in Svizzera.7
-(3) Se un residente della Svizzera percepisce redditi che, conformemente alle disposizioni degli articoli 10 a 12, sono imponibili in Austria, la Svizzera concede a sua
+(2)10 Nonostante le disposizioni del paragrafo 1, l’Austria può imporre i redditi di
+cui all’articolo 15 paragrafo 1 nonché i redditi di cui all’articolo 19 (ad eccezione
+delle pensioni) che un residente dell’Austria percepisce da casse pubbliche svizzere
+in corrispettivo di un’attività esercitata in Svizzera. Se un residente dell’Austria
+ritrae redditi di cui agli articoli 10, 15 e 19, che giusta le disposizioni della presente Convenzione sono imponibili in Svizzera e in Austria, l’Austria computa
+nell’imposta gravante i redditi di questo beneficiario una somma corrispondente
+all’imposta pagata in Svizzera; la somma computata non può però eccedere la parte
+d’imposta, calcolata prima del computo, corrispondente ai redditi riscossi in Svizzera.
+(3) Se un residente della Svizzera percepisce redditi che, conformemente alle disposizioni dell’articolo 1011, sono imponibili in Austria, la Svizzera concede a sua
 domanda uno sgravio d’imposta. Esso consiste:
 
-7
+10
+11
+
+Nuovo testo giusta l’art. V n. 1 del prot. del 21 mar. 2006, approvato dall’AF il 6 ott.
+2006 e in vigore dal 2 feb. 2007 (RS 0.672.916.312).
+Nuovo rinvio giusta l’art. V n. 2 del prot. del 21 mar. 2006, approvato dall’AF il 6 ott.
+2006 e in vigore dal 2 feb. 2007 (RS 0.672.916.312).
+
+13
+
+0.672.916.31
+
+Doppia imposizione
 
 a.
 
 nel computo dell’imposta pagata in Austria, conformemente alle disposizioni
-degli articoli 10 a 12, nell’imposta svizzera attenente ai redditi di cui trattasi
-di questo residente; la somma così computata non può tuttavia eccedere la
-frazione dell’imposta svizzera, calcolata prima del computo, corrispondente
-ai redditi imposti in Austria, o
+dell'articolo 1012, nell’imposta svizzera attenente ai redditi di cui trattasi di
+questo residente; la somma così computata non può tuttavia eccedere la frazione dell’imposta svizzera, calcolata prima del computo, corrispondente ai
+redditi imposti in Austria, o
 
 b.
 
@@ -696,15 +718,6 @@ c.
 in una esenzione parziale dei redditi di cui si tratta dall’imposta svizzera, ma
 almeno in una deduzione dell’imposta pagata in Austria dall’ammontare
 lordo dei redditi percepiti dall’Austria.
-
-Nuovo testo giusta l’art. I n. 3 del Prot. del 18 gen. 1994, approvato dall’AF il 21 set.
-1994 e in vigore dal 1° mag. 1995 (RU 1995 1322; FF 1994 II 401).
-
-13
-
-0.672.916.31
-
-Imposte
 
 La Svizzera determina la natura dello sgravio e ne disciplina la procedura secondo le
 disposizioni sull’esecuzione delle convenzioni internazionali conchiuse dalla
@@ -732,6 +745,18 @@ Art. 25
 da uno o da entrambi gli Stati contraenti implicano o implicheranno per lui
 un’imposizione non conforme alle disposizioni della presente convenzione, egli può,
 indipendentemente dai rimedi giuridici previsti dalla legislazione nazionale di detti
+
+12
+
+14
+
+Nuovo rinvio giusta l’art. V n. 2 del prot. del 21 mar. 2006, approvato dall’AF il 6 ott.
+2006 e in vigore dal 2 feb. 2007 (RS 0.672.916.312).
+
+Imposte sul reddito e sulla sostanza – Conv. con l’Austria
+
+0.672.916.31
+
 Stati, sottoporre il caso all’autorità competente dello Stato contraente del quale è
 residente.
 (2) Detta autorità competente, se il reclamo le appare fondato ed essa stessa non è in
@@ -745,54 +770,113 @@ altresì concertarsi al fine di evitare la doppia imposizione nei casi non previ
 convenzione.
 (4) Le autorità competenti degli Stati contraenti possono comunicare direttamente
 fra di loro al fine di pervenire ad un accordo nel senso dei paragrafi precedenti. Se
-
-14
-
-Imposte sul reddito e sulla sostanza – Conv. con l’Austria
-
-0.672.916.31
-
 per giungere a detto accordo appare consigliabile uno scambio orale dei rispettivi
 punti di vista, esso può aver luogo in seno ad una commissione composta di rappresentanti delle autorità competenti degli Stati contraenti.
 Art. 26
-(1) Le autorità competenti degli Stati contraenti possono, su richiesta, scambiarsi le
-informazioni (che le legislazioni fiscali dei due Stati consentono di ottenere
-nell’ambito della normale prassi amministrativa) necessarie per applicare correttamente la presente convenzione. Le informazioni così scambiate debbono essere
-tenute segrete e possono essere rivelate soltanto alle persone incaricate dell’accertamento, della riscossione, della giurisdizione e del perseguimento penale in materia
-d’imposte che formano oggetto della presente convenzione. Non possono essere
-scambiate informazioni che potrebbero rivelare segreti commerciali, bancari, industriali, professionali o metodi commerciali.
-(2) Le disposizioni del presente articolo non possono, in alcun caso, essere interpretate come facenti obbligo ad uno Stato contraente di prendere provvedimenti
-amministrativi in deroga alle sue prescrizioni o prassi amministrative, ovvero contrari alla sua sovranità, alla sicurezza, ai suoi interessi generali o all’ordine pubblico, o
-di fornire informazioni che non possono essere ottenute in base alla sua legislazione
-e a quello dello Stato che le chiede.
+(1)13 a) Le autorità competenti degli Stati contraenti si scambiano su richiesta le
+informazioni che le legislazioni fiscali dei due Stati consentono di ottenere,
+necessarie per applicare la presente Convenzione nonché, in aggiunta, per
+l’applicazione del diritto interno nel caso di società holding, nella misura in
+cui si tratta di imposte che sono oggetto della Convenzione.14
+b)
+
+Per l’applicazione del diritto interno è garantita l’assistenza amministrativa
+in caso di frode fiscale. Gli Stati contraenti adottano le pertinenti misure di
+diritto interno per l’attuazione di queste disposizioni.
+
+Le informazioni così scambiate devono essere tenute segrete e possono essere rivelate soltanto alle persone incaricate dell’accertamento, della riscossione, della giurisdizione e del perseguimento penale in materia di imposte che sono oggetto della
+presente Convenzione. Non potranno essere scambiate informazioni che possano
+rivelare segreti commerciali o d’affari, industriali o professionali oppure metodi
+commerciali. Sono fatte salve le restrizioni del segreto bancario in caso di frode
+fiscale menzionate nel Protocollo.
+(2) Le disposizioni del presente articolo non possono, in alcun caso, essere interpretate come facenti obbligo ad uno Stato contraente di prendere provvedimenti amministrativi in deroga alle sue prescrizioni o prassi amministrative, ovvero contrari alla
+sua sovranità, alla sicurezza, ai suoi interessi generali o all’ordine pubblico, o di
+fornire informazioni che non possono essere ottenute in base alla sua legislazione e a
+quello dello Stato che le chiede.
+
+13
+14
+
+Nuovo rinvio giusta l’art. VI del prot. del 21 mar. 2006, approvato dall’AF il 6 ott. 2006 e
+in vigore dal 2 feb. 2007 (RS 0.672.916.312).
+Vedi anche l'art IX par. 4 del prot. del 21 mar. 2006.
+
+15
+
+0.672.916.31
+
+Doppia imposizione
+
+Art. 26a15
+(1) Gli Stati contraenti prestano reciprocamente assistenza amministrativa
+nell’esecuzione di pretese fiscali concernenti rimunerazioni, che una persona ha
+conseguito con l’esercizio di un’attività dipendente nello Stato contraente richiesto,
+qualora gli importi riscossi siano dovuti allo Stato richiedente, in quanto passati in
+giudicato, e questa persona abbia adottato misure per eludere la riscossione di questi
+importi.
+(2) L’assistenza in materia di esecuzione avviene mediante costituzione in pegno e
+pignoramento del salario.
+(3) Il presente articolo non deve essere interpretato come un obbligo per uno Stato
+contraente a:
+a)
+
+eseguire misure amministrative in deroga alle norme legali o alla prassi
+amministrativa di uno o dell’altro Stato contraente;
+
+b)
+
+eseguire misure contrarie all’ordine pubblico;
+
+c)
+
+prestare assistenza amministrativa quando l’altro Stato contraente non ha
+esaurito tutti i provvedimenti d’esecuzione e di garanzia sostenibili di cui
+dispone secondo le sue norme legali o la sua prassi amministrativa;
+
+d)
+
+prestare assistenza amministrativa nei casi in cui l’onere amministrativo per
+detto Stato contraente fosse chiaramente sproporzionato rispetto ai benefici
+per l’altro Stato contraente.
+
 Art. 27
-(1) Le disposizioni della presente convenzione non pregiudicano i privilegi fiscali
-di cui fruiscono i funzionari di una missione diplomatica o consolare e i loro familiari, in virtù di norme generali del diritto internazionale o di disposizioni di accordi
+(1) Le disposizioni della presente convenzione non pregiudicano i privilegi fiscali di
+cui fruiscono i funzionari di una missione diplomatica o consolare e i loro familiari,
+in virtù di norme generali del diritto internazionale o di disposizioni di accordi
 particolari.
 (2) Nella misura in cui, a cagione dei privilegi diplomatici o consolari di cui fruisce
 una persona in virtù di norme generali del diritto internazionale o di disposizioni di
 accordi internazionali particolari, il reddito o la sostanza non sono imponibili nello
 Stato accreditatario, il diritto d’imposizione è riservato allo Stato accreditante.
 (3) Ai fini della convenzione, i membri di una rappresentanza diplomatica o consolare di uno Stato contraente accreditata presso l’altro Stato contraente o presso uno
-Stato terzo, nonché i loro familiari che hanno la cittadinanza dello Stato accreditante, sono considerati residenti dello Stato accreditante qualora vi siano assoggettati ai
+Stato terzo, nonché i loro familiari che hanno la cittadinanza dello Stato accreditante,
+sono considerati residenti dello Stato accreditante qualora vi siano assoggettati ai
 medesimi obblighi, quanto alle imposte sul reddito e sulla sostanza, dei residenti di
 detto Stato.
-(4) La convenzione non si applica alle organizzazioni internazionali, o ai loro organi o funzionari, né ai membri di una rappresentanza diplomatica o consolare di uno
-Stato terzo e ai loro familiari che si trovano bensì sul territorio di uno Stato contraente, ma non sono trattati come residenti nell’uno o nell’altro Stato contraente,
-quanto alle imposte sul reddito e sulla sostanza.
+(4) La convenzione non si applica alle organizzazioni internazionali, o ai loro organi
+o funzionari, né ai membri di una rappresentanza diplomatica o consolare di uno
+Stato terzo e ai loro familiari che si trovano bensì sul territorio di uno Stato contra-
 
 15
 
+16
+
+Introdotto dall’art. VII del prot. del 21 mar. 2006, approvato dall’AF il 6 ott. 2006 e in
+vigore dal 2 feb. 2007 (RS 0.672.916.312).
+
+Imposte sul reddito e sulla sostanza – Conv. con l’Austria
+
 0.672.916.31
 
-Imposte
-
+ente, ma non sono trattati come residenti nell’uno o nell’altro Stato contraente,
+quanto alle imposte sul reddito e sulla sostanza.
 Art. 28
 (1) Se le imposte gravanti i dividendi, gli interessi e i diritti di licenza sono riscosse
 in uno dei due Stati contraenti mediante trattenuta alla fonte, il diritto di procedere
 alla trattenuta fiscale non è pregiudicato dalla presente convenzione.
 (2) Nondimeno, l’imposta riscossa mediante trattenuta alla fonte dev’essere rifusa
-su domanda nella misura in cui la sua riscossione è limitata dalla convenzione. Invece del rimborso è lecito, su domanda, rinunciare alla deduzione dell’imposta
+su domanda nella misura in cui la sua riscossione è limitata dalla convenzione.
+Invece del rimborso è lecito, su domanda, rinunciare alla deduzione dell’imposta
 gravante i diritti di licenza.
 (3) Il termine per la presentazione di una domanda di rimborso è di tre anni dopo la
 fine dell’anno civile in cui sono scaduti i dividendi, gli interessi o i diritti di licenza.
@@ -812,26 +896,27 @@ presente convenzione, né tanto meno lo sgravio dall’imposta, previsto all’a
 Art. 29
 La convenzione fra la Repubblica d’Austria e la Confederazione Svizzera intesa ad
 evitare le doppie imposizioni nel campo delle imposte sul reddito e sulla sostanza
-come anche nel campo delle imposte sulle successioni del 12 novembre 19538 cessa
+come anche nel campo delle imposte sulle successioni del 12 novembre 195316 cessa
 di produrre gli effetti al momento dell’entrata in vigore della presente convenzione
 nella misura in cui si tratta di imposte dirette giusta il capitolo II. Le pertinenti
 disposizioni della convenzione non sono più applicabili alle imposte cui la presente
 convenzione è applicabile conformemente all’articolo 30.
+
+16
+
+[RU 1954 1004, 1974 2105 art. 12]
+
+17
+
+0.672.916.31
+
+Doppia imposizione
+
 Art. 30
 (1) La presente convenzione sarà ratificata e gli strumenti di ratificazione saranno
 scambiati a Berna appena possibile.
 (2) Essa entrerà in vigore dopo lo scambio degli strumenti di ratificazione e si
 applicherà:
-8
-
-16
-
-[RU 1954 1004; RS 0.672.916.32 art. 12]
-
-Imposte sul reddito e sulla sostanza – Conv. con l’Austria
-
-0.672.916.31
-
 a.
 
 alle imposte riscosse mediante trattenuta (alla fonte) sui redditi conseguiti
@@ -871,11 +956,11 @@ O. Rossetti
 
 A. Twaroch
 
-17
+18
+
+Imposte sul reddito e sulla sostanza – Conv. con l’Austria
 
 0.672.916.31
-
-Imposte
 
 Protocollo dei negoziati
 del 1° febbraio 1973
@@ -890,14 +975,14 @@ decreto della Corte costituzionale austriaca del 12 dicembre 1968, e che l’asc
 del valore capitalizzato delle licenze al capitale aziendale non può superare, a contare dal 1° gennaio 1972, il triplo dei diritti annui di licenza, in virtù della legge di
 stima nel tenore del 12 maggio 1971.
 ad articolo 15
-Circa le quote alla sicurezza sociale svizzera (AVS/AI) e alle casse-pensioni svizzere, la delegazione austriaca dichiara che quelle relative alle assicurazioni obbligatorie sono riconosciute, dalla legislazione del proprio Paese, come spese di pubblicità
-e che, per le altre, si esaminerà liberamente in qual misura si possano trovare favorevoli soluzioni ai casi rigorosi.
+Circa le quote alla sicurezza sociale svizzera (AVS/AI) e alle casse-pensioni svizzere, la delegazione austriaca dichiara che quelle relative alle assicurazioni obbligatorie sono riconosciute, dalla legislazione del proprio Paese, come spese di pubblicità e
+che, per le altre, si esaminerà liberamente in qual misura si possano trovare favorevoli soluzioni ai casi rigorosi.
 ad articolo 23
 La delegazione austriaca dichiara che i membri non residenti di società di persone
 austriache non possono ottenere alcun computo fiscale ma che i casi rigorosi possono comunque essere leniti tramite il § 48 della Bundesabgabenordnung.
 ad articolo 25
-Circa le ristrutturazioni aziendali (trasformazioni, incorporazioni di stabili organizzazioni, fusioni o scissioni), le autorità competenti ricercheranno assieme, nel
-quadro dei disposti dell’articolo 25, il modo d’evitare rigori ingiustificabili, procedenti dalle legislazioni interne.
+Circa le ristrutturazioni aziendali (trasformazioni, incorporazioni di stabili organizzazioni, fusioni o scissioni), le autorità competenti ricercheranno assieme, nel quadro dei disposti dell’articolo 25, il modo d’evitare rigori ingiustificabili, procedenti
+dalle legislazioni interne.
 
 Il Direttore
 dell’Amministrazione federale
@@ -911,4 +996,48 @@ K. Locher
 
 A. Twaroch
 
+19
+
+0.672.916.31
+
+Doppia imposizione
+
+Protocollo finale17
+1. Ad articolo 17 paragrafo 2
+Resta inteso che le persone che si occupano unicamente di mediare o pubblicizzare
+artisti o sportivi non rientrano nelle disposizioni dell’articolo 17 paragrafo 2. In
+questi casi sono tassate solo le rimunerazioni di artisti o sportivi ai sensi dell’articolo 17 conseguite nello Stato in cui tali artisti o sportivi hanno svolto la loro prestazione.
+2. Ad articolo 26
+2.1 Entrambi gli Stati partono dal presupposto che, conformemente al paragrafo 1
+lettera a, vengono scambiate solo le informazioni in possesso delle autorità fiscali e
+che non richiedono l’esecuzione di provvedimenti speciali d’inchiesta.
+2.2 In Svizzera sono considerate società holding le società ai sensi dell’articolo 28
+capoverso 2 della legge federale del 14 dicembre 199018 sull’armonizzazione delle
+imposte dirette e in Austria le società analoghe alle società holding svizzere.
+2.3 Resta inteso che l’espressione «frode fiscale» rappresenta in entrambi gli Stati
+contraenti un delitto fiscale punibile con la pena privativa della libertà.
+2.4 Resta inteso che il segreto bancario non impedisce in caso di frode fiscale di
+reperire presso le banche prove documentali e di trasmetterle all’autorità competente
+dello Stato richiedente. Una comunicazione di informazioni presuppone tuttavia una
+relazione diretta tra il comportamento fraudolento e l’auspicato provvedimento di
+assistenza amministrativa e che sia avviato il previsto procedimento penale inteso a
+punire la frode fiscale.
+2.5 Le parti convengono che l’applicazione delle disposizioni dell’articolo 26 paragrafo 1 lettera b nonché del presente Protocollo presuppone la reciprocità giuridica
+ed effettiva. È inoltre convenuto che l’assistenza amministrativa ai sensi di detto
+paragrafo non comprende nessun provvedimento finalizzato alla mera raccolta di
+prove.
+3. Ad articolo 26a
+Vi è una misura volta a eludere la riscossione di pretese fiscali anche quando la
+persona consegue redditi da attività dipendente e non impiega detti redditi per estinguere le imposte gravanti tali redditi, sebbene sia economicamente in grado di farlo.
+4. Per le persone residenti dell’Austria e di cui all’articolo 15 paragrafo 1, la Confederazione Svizzera versa annualmente al Ministero federale delle finanze una compensazione pari al 12,5 per cento delle entrate fiscali svizzere dall’imposizione del
+reddito delle persone che esercitano un’attività dipendente. Qualora il rapporto dei
+movimenti di frontalieri tra gli Stati contraenti dovesse mutare considerevolmente,
+sarà esaminata la questione di una perequazione fiscale bilaterale
+17
 18
+
+20
+
+Introdotto dall’art. VIII del prot. del 21 mar. 2006, approvato dall’AF il 6 ott. 2006 e in
+vigore dal 2 feb. 2007 (RS 0.672.916.312).
+RS 642.14
