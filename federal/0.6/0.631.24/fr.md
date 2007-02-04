@@ -4,8 +4,8 @@ sr: "0.631.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685"
 title: "Convention du 26 juin 1990 relative à l'admission temporaire (avec annexes)"
 lang: "fr"
-version: "2006-04-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20060410/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20060410-fr-pdf-a.pdf"
+version: "2007-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20070205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20070205-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 21 septembre 19941
 Instrument de ratification déposé par la Suisse le 11 mai 1995
 Entrée en vigueur pour la Suisse le 1er août 1995
 
-(Etat le 6 juin 2006)
+(Etat le 5 février 2007)
 
 Préambule
 Les Parties contractantes à la présente Convention, élaborée sous les auspices du
@@ -1359,19 +1359,18 @@ de ventilation, etc.);
 C. Matériel de télévision, tel que:
 – appareils de prise de vues de télévision;
 – télécinéma;
-
-33
-
-0.631.24
-
-Régime général
-
 – instruments et appareils de mesure et de contrôle technique;
 – appareils de transmission et de retransmission;
 – appareils de communication;
 – appareils d’enregistrement ou de reproduction du son ou des images (magnétophones, magnétoscopes, lecteurs vidéo, microphones, tables de mixage, enceintes
 acoustiques);
 – matériel d’éclairage (projecteurs, transformateurs, pieds);
+33
+
+0.631.24
+
+Régime général
+
 – matériel de montage;
 – accessoires (horlogers, chronomètres, boussoles, objectifs, photomètres, pieds,
 chargeurs de batterie, cassettes, groupes électrogènes, transformateurs, batteries et
@@ -1450,6 +1449,9 @@ D. Matériel nécessaire aux experts chargés de combattre la pollution.
 E. Instruments et appareils nécessaires aux médecins, chirurgiens, vétérinaires,
 sages-femmes et aux personnes exerçant des professions similaires.
 F. Matériel nécessaire aux experts en archéologie, paléontologie, géographie, zoologie, etc.
+G. Matériel nécessaire aux artistes, aux troupes de théâtre et aux orchestres, tel que
+tous les objets utilisés pour la représentation, instruments de musique, décors et
+costumes, etc.
 
 36
 
@@ -1457,9 +1459,6 @@ Admission temporaire
 
 0.631.24
 
-G. Matériel nécessaire aux artistes, aux troupes de théâtre et aux orchestres, tel que
-tous les objets utilisés pour la représentation, instruments de musique, décors et
-costumes, etc.
 H. Matériel nécessaire aux conférenciers pour illustrer leur exposé.
 I. Matériel nécessaire lors des voyages effectués pour prendre des photos (appareils
 de photographie de tous les types, cassettes, posemètres, objectifs, pieds, accumulateurs, courroies de transmission, chargeurs de batteries, moniteurs, matériel d’éclairage, articles de mode et accessoires pour mannequins, etc.).
@@ -2909,136 +2908,309 @@ prévues à l’Article 29 de la présente Convention, à l’égard de l’Arti
 
 Régime général
 
-Champ d’application le 10 avril 200620
+Champ d’application le 5 février 200720
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Afrique du Sud*
 Algérie*
+Allemagne*
+Andorre*
 Australie*
 Autriche*
+Bélarus*
+Belgique*
+Bulgarie*
+Chili*
 Chine*
+Chypre*
+Communauté européenne
+(CE/UE/CEE)*
+Croatie*
 Danemark*
 Espagne*
+Estonie*
+Finlande*
+France*
+Grèce*
 Hong Kong*
+Hongrie*
+Irlande*
+Italie*
 Jordanie*
+Lettonie*
 Liechtenstein*
 Lituanie*
+Luxembourg*
+Macédoine*
+Mali*
+Malte*
 Maurice*
 Mongolie*
 Nigéria*
+Pakistan*
+Pays-Bas*
 Pologne*
-République tchèque*
-Slovaquie*
-Slovénie*
-Suisse*
-Tadjikistan*
-Zimbabwe*
 
+18 mai
 8 mai
+18 juin
+2 septembre
 9 janvier
 29 septembre
-27 août
+7 mai
 18 juin
-18 juin
-15 février
-24 juin
-11 mai
-26 février
-7 juin
-5 juin
-10 juin
-12 septembre
-24 novembre
-22 septembre
-23 octobre
-11 mai
+11 mars
+3 mars
 27 août
-17 novembre
+25 octobre
 
-Entrée en vigueur
-
+2004 A
 1998
+1997
+1998 A
 1992 A
 1994 A
-1993 A
-1997
-1997
-1995 A
-1992 A
-1995
 1998 A
-1995 A
+1997
 2003 A
-1993
-1995 A
-1999
-2000 A
-2000 A
-1995
-1997 A
-1992
+2004 A
+1993 A
+2004 A
 
+18 août
 8 août
+18 septembre
+2 décembre
 27 novembre
 29 décembre
-27 novembre
+7 août
 18 septembre
-18 septembre
-15 mai
+11 juin
+3 juin
 27 novembre
-11 août
-26 mai
-7 septembre
-5 septembre
-27 novembre
-12 décembre
-24 février
-22 décembre
-23 janvier
-11 août
-27 novembre
-27 novembre
+25 janvier
 
+2004
+1998
+1997
 1998
 1993
 1994
+1998
+1997
+2003
+2004
 1993
+2005
+
+18 juin
+1er mars
+18 juin
+18 juin
+17 janvier
+18 juin
+18 juin
+18 juin
+15 février
+31 janvier
+18 juin
+18 juin
+24 juin
+16 juillet
+11 mai
+26 février
+18 juin
+21 avril
+8 octobre
+8 janvier
+7 juin
+5 juin
+10 juin
+18 mai
+18 juin
+12 septembre
+
+1997
+1999 A
+1997
+1997
+1996 A
+1997 A
+1997
+1997 A
+1995 A
+2005
+1997
+1997
+1992 A
+1999 A
+1995
+1998 A
+1997
+2006 A
+2004 A
+2001 A
+1995 A
+2003 A
+1993
+2004
+1997
+1995 A
+
+18 septembre
+1er juin
+18 septembre
+18 septembre
+17 avril
+18 septembre
+18 septembre
+18 septembre
+15 mai
+30 avril
+18 septembre
+18 septembre
+27 novembre
+16 octobre
+11 août
+26 mai
+18 septembre
+21 juillet
+8 janvier
+8 avril
+7 septembre
+5 septembre
+27 novembre
+18 août
+18 septembre
+12 décembre
+
+1997
+1999
+1997
+1997
+1996
+1997
 1997
 1997
 1995
+2005
+1997
+1997
 1993
+1999
 1995
 1998
+1997
+2006
+2005
+2001
 1995
 2003
 1993
-1995
-2000
-2000
-2001
-1995
+2004
 1997
-1993
-
-*
-
-Réserves et déclarations.
-Le texte des réserves formulées par la Suisse à l’égard de certaines dispositions des
-annexes peut être consulté auprès de la Direction générale des douanes, section des
-affaires internationales, 3003 Berne.
+1995
 
 20
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html.).
-
 74
+
+Entrée en vigueur
+
+La présente publication complète celle qui figure au RO 2006 2121.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+
+0.631.24
 
 Admission temporaire
 
-0.631.24
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Portugal*
+République tchèque*
+Roumanie*
+Royaume-Uni*
+Russie*
+Slovaquie*
+Slovénie*
+Suède*
+Suisse*
+Tadjikistan*
+Turquie*
+Ukraine*
+Zimbabwe*
+
+18 juin
+24 novembre
+26 novembre
+18 juin
+18 avril
+22 septembre
+23 octobre
+18 juin
+11 mai
+27 août
+15 décembre
+22 juin
+17 novembre
+
+*
+
+Entrée en vigueur
+
+1997
+1999
+2002 A
+1997
+1996 A
+2000 A
+2000 A
+1997 A
+1995
+1997 A
+2004
+2004 A
+1992
+
+18 septembre
+24 février
+26 février
+18 septembre
+18 juillet
+22 décembre
+23 janvier
+18 septembre
+11 août
+27 novembre
+15 mars
+22 septembre
+27 novembre
+
+1997
+2000
+2003
+1997
+1996
+2000
+2001
+1997
+1995
+1997
+2005
+2004
+1993
+
+Réserves et déclarations.
+Le texte des réserves à l’égard de certaines dispositions des annexes peut être consulté
+auprès de la Direction générale des douanes, section des affaires internationales,
+3003 Berne.
 
 Réserves et déclarations
 Suisse21
@@ -3051,9 +3223,8 @@ Annexe B.5
 Annexe B.6
 Annexe B.7
 Annexe B.8
-Annexe B.9
-Annexe C
-Annexe D
+
+21
 
 relative aux titres d’admission temporaire (carnets ATA,
 carnets CPD).
@@ -3070,6 +3241,19 @@ relative aux effets personnels des voyageurs et aux marchandises
 importées dans un but sportif.
 relative au matériel de propagande touristique.
 relative aux marchandises importées en trafic frontalier.
+
+Art. 1 al. 1 let. b de l’AF du 21 sept. 1994 (RO 1995 4683).
+
+75
+
+0.631.24
+
+Annexe B.9
+Annexe C
+Annexe D
+
+Régime général
+
 relative aux marchandises importées dans un but humanitaire.
 relative aux moyens de transport.
 relative aux animaux.
@@ -3079,21 +3263,13 @@ celle-ci est liée à la Confédération suisse par un traité d’union douani�
 
 Champ d’application des annexes23 le 10 avril 2006
 
-21
 22
 23
 
-Art. 1, al. 1, let. b, de l’AF du 21 sept. 1994 (RO 1995 4683).
+76
+
 RS 0.631.112.514
 Le champ d’application des annexes n’est pas publié dans le RO. Il peut être consulté
 à l’adresse du Site Internet de l’Organisation mondiale des douanes:
 http://www.wcoomd.org/ie/fr/Conventions/conventions.html ou obtenu auprès
 de la Direction générale des douanes, section des affaires internationales, 3003 Berne.
-
-75
-
-0.631.24
-
-76
-
-Régime général
