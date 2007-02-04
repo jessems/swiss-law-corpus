@@ -4,8 +4,8 @@ sr: "0.631.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685"
 title: "Übereinkommen vom 26. Juni 1990 über die vorübergehende Verwendung (mit Anlagen)"
 lang: "de"
-version: "2006-04-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20060410/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20060410-de-pdf-a.pdf"
+version: "2007-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20070205/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20070205-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 21. September 19942
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Mai 1995
 In Kraft getreten für die Schweiz am 11. August 1995
 
-(Stand am 6. Juni 2006)
+(Stand am 5. Februar 2007)
 
 Präambel
 Die Vertragsparteien dieses Übereinkommens, das im Rahmen des Rates für die
@@ -56,7 +56,7 @@ AS 1995 4683
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 sind wie folgt übereingekommen:
 
@@ -158,7 +158,7 @@ SR 0.631.121.2
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 (2) Wird eine Sicherheitsleistung nach Absatz 1 verlangt, so kann Personen, die das
 Verfahren der vorübergehenden Verwendung regelmässig in Anspruch nehmen,
@@ -231,7 +231,7 @@ oder Freizonen verbracht, in Zolllager eingelagert oder in ein Transitverfahren
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 Art. 13
 Die vorübergehende Verwendung kann durch Überführung der Waren in den freien
@@ -305,7 +305,7 @@ Ordnung, öffentlichen Sicherheit, öffentlichen Hygiene oder Gesundheit, aus ve
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 Zuwiderhandlungen
 Art. 20
@@ -375,7 +375,7 @@ Verwaltungsausschusses als verbindlich anzunehmen.
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 Unterzeichnung, Ratifikation und Beitritt
 Art. 24
@@ -466,7 +466,7 @@ oder dieser Partei den anderen Vertragsparteien und den Unterzeichnern oder gege
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 Inkrafttreten
 Art. 26
@@ -539,7 +539,7 @@ gemäss Artikel 26 in Kraft getreten ist, kündigen.
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 (3) Die Kündigung wird sechs Monate nach Eingang der Kündigungsurkunde beim
 Depositar wirksam.
@@ -600,7 +600,7 @@ SR 0.120
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 Anlage A
 
@@ -678,7 +678,7 @@ vorübergehende Verwendung auszugeben.
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 (2) Ein bürgender Verband wird von einer Vertragspartei nur zugelassen, wenn
 seine Bürgschaft sich auf die im Gebiet dieser Vertragspartei entstandenen Verbindlichkeiten aus Vorgängen mit Waren (einschliesslich Beförderungsmittel) erstreckt,
@@ -756,7 +756,7 @@ nicht innerhalb eines Jahres geliefert, so erlischt die Haftung des bürgenden V
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 Kapitel V
 Erledigung der Zollpapiere für die vorübergehende Verwendung
@@ -847,7 +847,7 @@ Verwendung sind gebührenfrei.
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 Art. 13
 Bei Vernichtung oder Zerstörung, Verlust oder Diebstahl eines Zollpapiers für die
@@ -907,7 +907,7 @@ SR 0.631.244.57
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 Anhang I zu Anlage A
 Appendix I to Annex A
@@ -949,7 +949,7 @@ initials of the international guaranteeing chain to which it belongs.
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 Anlage B. 1.
 
@@ -1062,7 +1062,7 @@ späteren Veranstaltung ausgestellt oder verwendet werden sollen, im Gebiet der
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 vorübergehenden Verwendung verbleiben dürfen, sofern die in den Gesetzen und
 sonstigen Vorschriften dieses Gebietes vorgesehenen Voraussetzungen erfüllt und
@@ -1152,7 +1152,7 @@ SR 0.631.244.56
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 Anlage B.2.
 
@@ -1247,7 +1247,7 @@ im Gebiet der vorübergehenden Verwendung festgesetzt werden.
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 Art. 6
 Jede Vertragspartei ist berechtigt, die vorübergehende Verwendung der in den
@@ -1322,7 +1322,7 @@ B. Rundfunkausrüstung, wie
 –
 
 Fernmeldegeräte, wie Sende-Empfangsgeräte oder Sender, Terminals für
-Netzoder Kabelanschluss, Satellitenverbindungen;
+Netz- oder Kabelanschluss, Satellitenverbindungen;
 
 –
 
@@ -1354,7 +1354,7 @@ telekinematographische Geräte;
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 –
 
@@ -1387,7 +1387,7 @@ Betriebszubehör (Uhren, Stoppuhren, Kompasse, Objektive, Belichtungsmesser, Sta
 
 –
 
-unbespielte oder bespielte Ton- oder Bildträger (Vor- oder Nachspann, StationsErkennungszeichen, Musikeinblendungen usw.);
+unbespielte oder bespielte Ton- oder Bildträger (Vor- oder Nachspann, Stations-Erkennungszeichen, Musikeinblendungen usw.);
 
 –
 
@@ -1483,7 +1483,7 @@ B. Für die vorstehenden Zwecke gebaute oder besonders hergerichtete Fahrzeuge.
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 Anhang III
 
@@ -1565,7 +1565,7 @@ wie bewegliche Prüfeinheiten, fahrbare Werkstätten und fahrbare Laboratorien.
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 Anlage B.3.
 
@@ -1666,7 +1666,7 @@ beladene und unbeladene Behälter sowie Behälterzubehör und Behälterausrüstu
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 führt zu werden, oder die gesondert vorübergehend eingeführt werden, um
 zusammen mit einem Behälter wiederausgeführt zu werden;
@@ -1773,7 +1773,7 @@ zu Artikel 5 Absatz 1 dieser Anlage einlegen.
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 Art. 8
 Die Anhänge dieser Anlage sind Bestandteil dieser Anlage.
@@ -1835,7 +1835,7 @@ Werbung für bestimmte Waren oder bestimmte Zwecke verwendet werden können.
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 Anhang II
 
@@ -1926,7 +1926,7 @@ einer Person stehen, die ihren Sitz ausserhalb des Gebietes der vorübergehenden
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 b)
 
@@ -1994,7 +1994,7 @@ kulturelle Zwecke eingeführt werden;
 0.631.24
 b)
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 Ersatzteile für das nach Buchstabe a) in die vorübergehende Verwendung
 übergeführte wissenschaftliche Gerät und Lehrmaterial sowie Werkzeuge,
@@ -2056,7 +2056,7 @@ SR 0.631.242.012
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 Anhang I
 
@@ -2159,7 +2159,7 @@ Teile, Ersatzteile und Zubehör von Betreuungsgut.
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 Anhang III
 
@@ -2224,7 +2224,7 @@ nach Artikel 2 des Übereinkommens zur vorübergehenden Verwendung zugelassen.
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 Kapitel III
 Verschiedene Bestimmungen
@@ -2305,7 +2305,7 @@ Tennisschläger, Surfbretter, Windsurfer, Golfausrüstung, Flugdrachen, Paraglei
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 Anhang II
 
@@ -2450,7 +2450,7 @@ Apparate für Blut- und Urinuntersuchungen.
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 Anlage B.7.
 
@@ -2506,7 +2506,7 @@ vom Hundert Geschäftsreklame enthalten;
 
 c)
 
-technisches Material, das den von den nationalen offiziellen Fremdenverkehrsorganisationen anerkannten Vertretern oder bezeichneten Korrespondenten übersandt wird und das nicht zur Verteilung bestimmt ist, wie Jahrbücher, Telephonverzeichnisse, Hotellisten, Messekataloge, handwerkliche
+technisches Material, das den von den nationalen offiziellen Fremdenverkehrsorganisationen anerkannten Vertretern oder bezeichneten Korrespondenten übersandt wird und das nicht zur Verteilung bestimmt ist, wie Jahrbücher, Telefonverzeichnisse, Hotellisten, Messekataloge, handwerkliche
 Muster von geringem Wert, Prospekte über Museen, Universitäten, Bäder
 und ähnliche Einrichtungen.
 
@@ -2527,7 +2527,7 @@ SR 0.631.250.211
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 Anhang
 
@@ -2595,7 +2595,7 @@ zur vorübergehenden Verwendung zugelassen.
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 Kapitel III
 Verschiedene Bestimmungen
@@ -2679,7 +2679,7 @@ vorübergehenden Verwendung zugelassene Personen bestimmt sein.
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 Art. 4
 (1) Statt Vorlage eines Zollpapiers und anstelle einer Sicherheitsleistung kann für
@@ -2748,7 +2748,7 @@ gewöhnliche Kraftstoffbehälter.
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 Kapitel II
 Geltungsbereich
@@ -2845,7 +2845,7 @@ sobald die Beförderung beendet ist, für die sie eingeführt worden sind.
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 (2) Beförderungsmittel zum eigenen Gebrauch dürfen innerhalb eines Zeitraums
 von jeweils zwölf Monaten für die Dauer. von sechs Monaten – auch mit Unterbrechungen – im Gebiet der vorübergehenden Verwendung verbleiben.
@@ -2933,7 +2933,7 @@ müssen die Tiere einer Person gehören, die ihren Sitz oder Wohnsitz ausserhalb
 0.631.24
 b)
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 müssen Zugtiere, die zur Nutzung von Grundstücken in der Grenzzone der
 vorübergehenden Verwendung eingesetzt werden, von Bewohnern der gegenüberliegenden Grenzzone eingeführt werden.
@@ -2986,7 +2986,7 @@ Blindenhunde usw.).
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
 Anlage E
 
@@ -3060,138 +3060,310 @@ Artikel 2 dieser Anlage in Bezug auf die teilweise Befreiung von den Eingangsabg
 
 0.631.24
 
-Zollordnung im allgemeinen
+Zollordnung im Allgemeinen
 
-Geltungsbereich am 10. April 200621
+Geltungsbereich am 5. Februar 200721
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
 Algerien*
+Andorra*
 Australien*
+Belarus*
+Belgien*
+Bulgarien*
+Chile*
 China*
 Dänemark*
+Deutschland*
+Estland*
+Europäische Gemeinschaft
+(EG/EU/EWG)*
+Finnland*
+Frankreich*
+Griechenland*
 Hongkong*
+Irland*
+Italien*
 Jordanien*
+Kroatien*
+Lettland*
 Liechtenstein*
 Litauen*
+Luxemburg*
+Mali*
+Malta*
 Mauritius*
+Mazedonien*
 Mongolei*
+Niederlande*
 Nigeria*
 Österreich*
+Pakistan*
 Polen*
+Portugal*
+Rumänien*
+Russland*
+Schweden*
 Schweiz*
+
+8. Mai
+2. September
+9. Januar
+7. Mai
+18. Juni
+11. März
+3. März
+27. August
+18. Juni
+18. Juni
+17. Januar
+
+1998
+1998 B
+1992 B
+1998 B
+1997
+2003 B
+2004 B
+1993 B
+1997
+1997
+1996 B
+
+8. August
+2. Dezember
+27. November
+7. August
+18. September
+11. Juni
+3. Juni
+27. November
+18. September
+18. September
+17. April
+
+1998
+1998
+1993
+1998
+1997
+2003
+2004
+1993
+1997
+1997
+1996
+
+18. Juni
+18. Juni
+18. Juni
+18. Juni
+15. Februar
+18. Juni
+18. Juni
+24. Juni
+1. März
+16. Juli
+11. Mai
+26. Februar
+18. Juni
+8. Oktober
+8. Januar
+7. Juni
+21. April
+5. Juni
+18. Juni
+10. Juni
+29. September
+18. Mai
+12. September
+18. Juni
+26. November
+18. April
+18. Juni
+11. Mai
+
+1997
+1997 B
+1997
+1997 B
+1995 B
+1997
+1997
+1992 B
+1999 B
+1999 B
+1995
+1998 B
+1997
+2004 B
+2001 B
+1995 B
+2006 B
+2003 B
+1997
+1993
+1994 B
+2004
+1995 B
+1997
+2002 B
+1996 B
+1997 B
+1995
+
+18. September
+18. September
+18. September
+18. September
+15. Mai
+18. September
+18. September
+27. November
+1. Juni
+16. Oktober
+11. August
+26. Mai
+18. September
+8. Januar
+8. April
+7. September
+21. Juli
+5. September
+18. September
+27. November
+29. Dezember
+18. August
+12. Dezember
+18. September
+26. Februar
+18. Juli
+18. September
+11. August
+
+1997
+1997
+1997
+1997
+1995
+1997
+1997
+1993
+1999
+1999
+1995
+1998
+1997
+2005
+2001
+1995
+2006
+2003
+1997
+1993
+1994
+2004
+1995
+1997
+2003
+1996
+1997
+1995
+
+21
+
+74
+
+Inkrafttreten
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
+0.631.24
+
+Vorübergehende Verwendung
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
 Simbabwe*
 Slowakei*
 Slowenien*
 Spanien*
+Südafrika*
 Tadschikistan*
 Tschechische Republik*
+Türkei*
+Ukraine*
+Ungarn*
+Vereinigtes Königreich*
+Zypern*
 
-8. Mai
-9. Januar
-27. August
-18. Juni
-15. Februar
-24. Juni
-11. Mai
-26. Februar
-7. Juni
-5. Juni
-10. Juni
-29. September
-12. September
-11. Mai
 17. November
 22. September
 23. Oktober
 18. Juni
+18. Mai
 27. August
 24. November
+15. Dezember
+22. Juni
+31. Januar
+18. Juni
+25. Oktober
+
+*
 
 Inkrafttreten
 
-1998
-1992 B
-1993 B
-1997
-1995 B
-1992 B
-1995
-1998 B
-1995 B
-2003 B
-1993
-1994 B
-1995 B
-1995
 1992
 2000 B
 2000 B
 1997
+2004 B
 1997 B
 1999
+2004
+2004 B
+2005
+1997
+2004 B
 
-8. August
-27. November
-27. November
-18. September
-15. Mai
-27. November
-11. August
-26. Mai
-7. September
-5. September
-27. November
-29. Dezember
-12. Dezember
-11. August
 27. November
 22. Dezember
 23. Januar
 18. September
+18. August
 27. November
 24. Februar
+15. März
+22. September
+30. April
+18. September
+25. Januar
 
-1998
-1993
-1993
-1997
-1995
-1993
-1995
-1998
-1995
-2003
-1993
-1994
-1995
-1995
 1993
 2000
 2001
 1997
+2004
 1997
 2000
-
-*
+2005
+2004
+2005
+1997
+2005
 
 Vorbehalte und Erklärungen.
 Der Wortlaut der Vorbehalte gegenüber einzelnen Bestimmungen in den Anlagen kann
 bei der Oberzolldirektion, Sektion für internationale Angelegenheiten, 3003 Bern,
 eingesehen werden.
-
-21
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
-
-74
-
-Vorübergehende Verwendung
-
-0.631.24
 
 Vorbehalte und Erklärungen
 Schweiz22
@@ -3207,6 +3379,7 @@ Anlage B.8
 Anlage B.9
 Anlage C
 Anlage D
+22
 
 über Zollpapiere für die vorübergehende Verwendung (Carnets
 ATA, Carnets CPD).
@@ -3226,27 +3399,27 @@ Sportzwecken eingeführte Waren.
 über Beförderungsmittel.
 über Tiere.
 
+Art. 1 Abs. 1 Bst. b des BB vom 21. Sept. 1994 (AS 1995 4683).
+
+75
+
+0.631.24
+
+Zollordnung im Allgemeinen
+
 Das Übereinkommen gilt für das Fürstentum Liechtenstein, solange dieses durch
 einen Zollanschlussvertrag23 an die Schweizerische Eidgenossenschaft gebunden ist.
 
 Geltungsbereich der Anlagen am 10. April 200624
 
-22
 23
 24
 
-Art. 1 Abs. 1 Bst. b des BB vom 21. Sept. 1994 (AS 1995 4683).
+76
+
 SR 0.631.112.514
 Der Geltungsbereich der Anlagen wird in der AS nicht veröffentlicht. Er kann auf der
 Internet Seite der Weltzollorganisation (World Customs Organization)
 http://www.wcoomd.org/ie/fr/Conventions/conventions.html eingesehen oder bei der
 Oberzolldirektion, Sektion für internationale Angelegenheiten, 3003 Bern, bezogen
 werden.
-
-75
-
-0.631.24
-
-76
-
-Zollordnung im allgemeinen

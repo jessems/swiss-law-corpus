@@ -4,8 +4,8 @@ sr: "0.631.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685"
 title: "Convenzione del 26 giugno 1990 relativa all'ammissione temporanea (con All.)"
 lang: "it"
-version: "2006-04-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20060410/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20060410-it-pdf-a.pdf"
+version: "2007-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20070205/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20070205-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 21 settembre 19942
 Ratificata con strumento depositato dalla Svizzera l’11 maggio 1995
 Entrata in vigore per la Svizzera l’11 agosto 1995
 
-(Stato 6 giugno 2006)
+(Stato 5 febbraio 2007)
 
 Preambolo
 Le Parti contraenti della presente convenzione, elaborata sotto gli auspici del Consiglio di cooperazione doganale,
@@ -2010,7 +2010,7 @@ Art. 1
 Ai fini dell’applicazione del presente allegato, si intendono per:
 a)
 
-«merci importate a fini educativi, scientifici o cultirali»:
+«merci importate a fini educativi, scientifici o culturali»:
 il materiale scientifico e didattico, il materiale per il conforto dei marittimi e
 ogni altra merce importata nel quadro di un’attività educativa, scientifica o
 culturale;
@@ -2254,7 +2254,8 @@ b)
 «effetti personali»:
 tutti gli articoli, nuovi o usati, di cui un viaggiatore possa ragionevolmente
 aver bisogno per uso personale durante il viaggio, in considerazione di tutte
-le circostanze del medesimo, ad esclusione di qualsiasi merce importata a fini commerciali. La lista illustrativa degli effetti personali figura nell’appendice I del presente allegato;
+le circostanze del medesimo, ad esclusione di qualsiasi merce importata a fini commerciali. La lista illustrativa degli effetti personali figura
+nell’appendice I del presente allegato;
 
 c)
 
@@ -2853,7 +2854,8 @@ Parte contraente può accettare che una persona residente nel suo territorio uti
 per conto e su istruzioni del beneficiario dell’ammissione temporanea.
 
 Art. 8
-Ciascuna Parte contraente ha il diritto di rifiutare o di revocare il beneficio dell’ammissione temporanea:
+Ciascuna Parte contraente ha il diritto di rifiutare o di revocare il beneficio
+dell’ammissione temporanea:
 a)
 
 ai mezzi di trasporto per uso commerciale utilizzati nel traffico interno:
@@ -2864,7 +2866,9 @@ ai mezzi di trasporto per uso privato utilizzati per uso commerciale nel traffic
 
 c)
 
-ai mezzi di trasporto dati in locazione dopo l’importazione o, se erano in locazione al momento dell’importazione, a quelli rilocati o sublocati a fini diversi dall’esportazione immediata.
+ai mezzi di trasporto dati in locazione dopo l’importazione o, se erano in
+locazione al momento dell’importazione, a quelli rilocati o sublocati a fini
+diversi dall’esportazione immediata.
 
 Art. 9
 1. La riesportazione dei mezzi di trasporto per uso commerciale avviene una volta
@@ -3101,124 +3105,306 @@ allegato, in merito alla sospensione parziale delle tasse all’importazione.
 
 Ordinamento generale
 
-Campo d’applicazione il 10 aprile 200621
+Campo d'applicazione il 5 febbraio 200721
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Algeria*
+Andorra*
 Australia*
 Austria*
+Belarus*
+Belgio*
+Bulgaria*
+Ceca, Repubblica*
+Cile*
 Cina*
+Cipro*
+Comunità europea (CE/UE/CEE)*
+Croazia*
 Danimarca*
+Estonia*
+Finlandia*
+Francia*
+Germania*
 Giordania*
-Hong Kong*
+Grecia*
+Hong Kong* a
+Irlanda*
+Italia*
+Lettonia*
 Liechtenstein*
 Lituania*
+Lussemburgo*
+Macedonia*
+Mali*
+Malta*
 Maurizio*
 Mongolia*
 Nigeria*
+Paesi Bassi*
+Pakistan*
 Polonia*
-Repubblica Ceca*
-Slovacchia*
-Slovenia*
-Spagna*
-Svizzera*
-Tagikistan*
-Zimbabwe*
+Portogallo*
+Regno Unito*
+Romania*
+Russia*
 
 8 maggio
+2 settembre
 9 gennaio
 29 settembre
+7 maggio
+18 giugno
+11 marzo
+24 novembre
+3 marzo
 27 agosto
+25 ottobre
+18 giugno
+1° marzo
+18 giugno
+17 gennaio
+18 giugno
+18 giugno
 18 giugno
 24 giugno
+18 giugno
 15 febbraio
+18 giugno
+18 giugno
+16 luglio
 11 maggio
 26 febbraio
+18 giugno
+21 aprile
+8 ottobre
+8 gennaio
 7 giugno
 5 giugno
 10 giugno
-12 settembre
-24 novembre
-22 settembre
-23 ottobre
 18 giugno
-11 maggio
-27 agosto
-17 novembre
+18 maggio
+12 settembre
+18 giugno
+18 giugno
+26 novembre
+18 aprile
 
-*
+21
+
+74
 
 Entrata in vigore
 
 1998
+1998 A
 1992 A
 1994 A
+1998 A
+1997
+2003 A
+1999
+2004 A
 1993 A
+2004 A
+1997
+1999 A
+1997
+1996 A
+1997 A
+1997
 1997
 1992 A
+1997 A
 1995 A
+1997
+1997
+1999 A
 1995
 1998 A
+1997
+2006 A
+2004 A
+2001 A
 1995 A
 2003 A
 1993
-1995 A
-1999
-2000 A
-2000 A
 1997
-1995
-1997 A
-1992
+2004
+1995 A
+1997
+1997
+2002 A
+1996 A
 
 8 agosto
+2 dicembre
 27 novembre
 29 dicembre
+7 agosto
+18 settembre
+11 giugno
+24 febbraio
+3 giugno
 27 novembre
+25 gennaio
+18 settembre
+1° giugno
+18 settembre
+17 aprile
+18 settembre
+18 settembre
 18 settembre
 27 novembre
+18 settembre
 15 maggio
+18 settembre
+18 settembre
+16 ottobre
 11 agosto
 26 maggio
+18 settembre
+21 luglio
+8 gennaio
+8 aprile
 7 settembre
 5 settembre
 27 novembre
-12 dicembre
-24 febbraio
-22 dicembre
-23 gennaio
 18 settembre
-11 agosto
-27 novembre
-27 novembre
+18 agosto
+12 dicembre
+18 settembre
+18 settembre
+26 febbraio
+18 luglio
 
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
+1998
 1998
 1993
 1994
+1998
+1997
+2003
+2000
+2004
 1993
+2005
+1997
+1999
+1997
+1996
+1997
+1997
 1997
 1993
+1997
 1995
+1997
+1997
+1999
 1995
 1998
+1997
+2006
+2005
+2001
 1995
 2003
 1993
+1997
+2004
 1995
-2000
+1997
+1997
+2003
+1996
+
+0.631.24
+
+Ammissione temporanea
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Slovacchia*
+Slovenia*
+Spagna*
+Sudafrica*
+Svezia*
+Svizzera*
+Tagikistan*
+Turchia*
+Ucraina*
+Ungheria*
+Zimbabwe*
+
+22 settembre
+23 ottobre
+18 giugno
+18 maggio
+18 giugno
+11 maggio
+27 agosto
+15 dicembre
+22 giugno
+31 gennaio
+17 novembre
+
+*
+
+a
+
+Entrata in vigore
+
+2000 A
+2000 A
+1997
+2004 A
+1997 A
+1995
+1997 A
+2004
+2004 A
+2005
+1992
+
+22 dicembre
+23 gennaio
+18 settembre
+18 agosto
+18 settembre
+11 agosto
+27 novembre
+15 marzo
+22 settembre
+30 aprile
+27 novembre
+
 2000
 2001
 1997
+2004
+1997
 1995
 1997
+2005
+2004
+2005
 1993
 
 Riserve e dichiarazioni.
-Il testo delle riserve circa talune disposizioni degli allegati può essere consultato presso la
-Direzione generale delle dogane, Sezione degli affari internazionali, 3003 Berna.
+Il testo delle riserve circa talune disposizioni degli all., non è pubblicato. Può essere
+consultato presso la Direzione generale delle dogane, Sezione degli affari internazionali,
+3003 Berna.
+Amministrazione doganale.
 
 Riserve e dichiarazioni
 Svizzera22
@@ -3227,11 +3413,15 @@ Allegato A
 Allegato B.1
 Allegato B.2
 Allegato B.3
+Allegato B.5
+Allegato B.6
+Allegato B.7
+Allegato B.8
+Allegato B.9
+Allegato C
+Allegato D
 
-21
 22
-
-74
 
 relativo ai titoli di ammissione temporanea (Carnet ATA,
 Carnet CPD).
@@ -3241,23 +3431,6 @@ manifestazione analoga.
 relativo al materiale professionale.
 relativo ai contenitori, alle palette, agli imballaggi, ai campioni e alle
 altre merci importate nel quadro di un’operazione commerciale.
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
-Art. 1 cpv. 1 lett. b del DF del 21 set. 1994 (RU 1995 4683).
-
-Ammissione temporanea
-
-Allegato B.5
-Allegato B.6
-Allegato B.7
-Allegato B.8
-Allegato B.9
-Allegato C
-Allegato D
-
-0.631.24
-
 relativo alle merci importate a fini educativi, scientifici o culturali.
 relativo agli effetti personali dei viaggiatori e alle merci importate
 a fini sportivi.
@@ -3267,6 +3440,14 @@ relativo alle merci importate a fini umanitari.
 concernente i mezzi di trasporto.
 relativo agli animali.
 
+Art. 1 cpv. 1 lett. b del DF del 21 set. 1994 (RU 1995 4683).
+
+75
+
+0.631.24
+
+Ordinamento generale
+
 La Convenzione si applica anche al Principato del Liechtenstein, finché esso rimane
 vincolato alla Confederazione Svizzera da un Trattato di unione doganale23.
 
@@ -3275,16 +3456,10 @@ Campo d’applicazione degli allegati il 10 aprile 200624
 23
 24
 
+76
+
 RS 0.631.112.514
 Il campo d’applicazione degli all. non è pubblicato nella RU. I testi francese e inglese
 possono essere consultati sul sito internet dell’Organizzazione mondiale delle dogane
 http://www.wcoomd.org/ie/fr/Conventions/conventions.html oppure ottenuti presso
 la Direzione generale delle dogane, Sezione degli affari internazionali, 3003 Berna.
-
-75
-
-0.631.24
-
-76
-
-Ordinamento generale
