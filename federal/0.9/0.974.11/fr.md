@@ -4,8 +4,8 @@ sr: "0.974.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287"
 title: "Acte constitutif de l'Organisation des Nations Unies pour le développement industriel, du 8 avril 1979 (avec annexes)"
 lang: "fr"
-version: "2004-06-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20040617/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20040617-fr-pdf-a.pdf"
+version: "2007-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20070205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20070205-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 20 juin 19801
 Instrument de ratification déposé par la Suisse le 10 février 1981
 Entré en vigueur pour la Suisse le 21 juin 1985
 
-(Etat le 31 août 2004)
+(Etat le 5 février 2007)
 
 Préambule
 Les Etats parties au présent Acte constitutif,
@@ -72,7 +72,8 @@ Ayant présent à l’esprit ces idées directrices,
 Désireux d’établir, aux termes du Chap. IX de la Charte des Nations Unies, une institution spécialisée portant le nom d’Organisation des Nations Unies pour le développement industriel (ONUDI) (ci-après dénommée «l’Organisation») qui devra
 jouer le rôle central et être responsable d’examiner et de promouvoir la coordination
 de toutes les activités menées dans le domaine du développement industriel par les
-organismes des Nations Unies, conformément aux attributions que la Charte des Nations Unies confère au Conseil économique et social, ainsi qu’aux accords applicables en matière de relations,
+organismes des Nations Unies, conformément aux attributions que la Charte des
+Nations Unies confère au Conseil économique et social, ainsi qu’aux accords applicables en matière de relations,
 Conviennent du présent Acte constitutif.
 
 Chapitre premier
@@ -89,13 +90,15 @@ Art. 2
 
 Fonctions
 
-Pour atteindre ses objectifs susmentionnés, l’Organisation prend, d’une manière générale, toutes les mesures nécessaires et appropriées et, en particulier:
+Pour atteindre ses objectifs susmentionnés, l’Organisation prend, d’une manière
+générale, toutes les mesures nécessaires et appropriées et, en particulier:
 
 2
 
 a)
 
-Favorise et fournit, selon les besoins, une assistance aux pays en développement, pour la promotion et l’accélération de leur industrialisation, et en particulier pour le développement, l’expansion et la modernisation de leurs industries;
+Favorise et fournit, selon les besoins, une assistance aux pays en développement, pour la promotion et l’accélération de leur industrialisation, et en particulier pour le développement, l’expansion et la modernisation de leurs
+industries;
 
 b)
 
@@ -161,19 +164,18 @@ l’utilisation de technologies industrielles, et y contribue, compte tenu de la
 situation socio-économique et des besoins particuliers des industries concernées, en prenant particulièrement en considération le transfert de technologies des pays industrialisés aux pays en développement, ainsi qu’entre pays
 en développement eux-mêmes;
 
-k)
-
-Organise et favorise des programmes de formation industrielle visant à aider
-les pays en développement à former le personnel technique et les autres per-
-
 3
 
 0.974.11
 
 Coopération technique et scientifique
 
-sonnels appropriés nécessaires à divers stades pour leur développement
+k)
+
+Organise et favorise des programmes de formation industrielle visant à aider
+les pays en développement à former le personnel technique et les autres personnels appropriés nécessaires à divers stades pour leur développement
 industriel accéléré;
+
 l)
 
 Donne des conseils et une assistance, en étroite coopération avec les organismes compétents des Nations Unies, les institutions spécialisées et l’Agence
@@ -190,9 +192,8 @@ et les pays développés;
 
 o)
 
-Contribue, en coopération avec d’autres organismes appropriés, à la
-planification régionale du développement industriel des pays en développement dans le cadre des groupements régionaux et sous-régionaux de ces
-pays;
+Contribue, en coopération avec d’autres organismes appropriés, à la planification régionale du développement industriel des pays en développement
+dans le cadre des groupements régionaux et sous-régionaux de ces pays;
 
 p)
 
@@ -232,13 +233,13 @@ b)
 
 Les Etats autres que ceux visés à l’al. a) peuvent être admis comme Membres de l’Organisation en devenant parties au présent Acte constitutif
 conformément au par. 3 de l’Art. 24 et à l’al. c) du par. 2 de l’Art. 25, après
-que leur admission a été approuvée par la Conférence, à la majorité des deux
-tiers des Membres présents et votants, sur recommandation du Conseil.
 
 0.974.11
 
 ONUDI
 
+que leur admission a été approuvée par la Conférence, à la majorité des deux
+tiers des Membres présents et votants, sur recommandation du Conseil.
 Art. 4
 
 Observateurs
@@ -319,7 +320,8 @@ Directeur général, sur la demande du Conseil ou de la majorité de tous les
 Membres.
 
 b) La Conférence tient sa session ordinaire au Siège de l’Organisation, à moins
-qu’elle n’en décide autrement. Le Conseil détermine le lieu où doivent se tenir les sessions extraordinaires.
+qu’elle n’en décide autrement. Le Conseil détermine le lieu où doivent se
+tenir les sessions extraordinaires.
 3. Outre les autres fonctions spécifiées dans le présent Acte constitutif, la Conférence:
 
 6
@@ -330,14 +332,12 @@ Détermine les principes directeurs et les orientations générales de l’Organ
 
 b)
 
-Examine les rapports du Conseil, du Directeur général et des organes
-subsidiaires de la Conférence;
+Examine les rapports du Conseil, du Directeur général et des organes subsidiaires de la Conférence;
 
 c)
 
-Approuve le programme de travail, le budget ordinaire et le budget
-opérationnel de l’Organisation conformément aux dispositions de l’Art. 14,
-fixe le barème des quotes-parts conformément aux dispositions de l’Art. 15,
+Approuve le programme de travail, le budget ordinaire et le budget opérationnel de l’Organisation conformément aux dispositions de l’Art. 14, fixe le
+barème des quotes-parts conformément aux dispositions de l’Art. 15,
 approuve le règlement financier de l’Organisation et contrôle l’utilisation
 effective des ressources financières de l’Organisation;
 
@@ -510,13 +510,15 @@ adjoints et autres personnels dont l’Organisation peut avoir besoin.
 Conseil, pour une période de quatre ans. Il peut être nommé pour une seconde
 période de quatre ans, à l’issue de laquelle il n’est plus rééligible.
 3. Le Directeur général est le plus haut fonctionnaire de l’Organisation. Sous
-réserve des directives générales ou spéciales de la Conférence ou du Conseil, le Directeur général a la responsabilité générale et le pouvoir de diriger les travaux de
+réserve des directives générales ou spéciales de la Conférence ou du Conseil, le
+Directeur général a la responsabilité générale et le pouvoir de diriger les travaux de
 l’Organisation. Sous l’autorité et le contrôle du Conseil, le Directeur général est responsable de l’engagement, de l’organisation et de la direction du personnel.
 4. Dans l’accomplissement de leurs devoirs, le Directeur général et le personnel ne
 peuvent solliciter ni accepter d’instructions d’aucun gouvernement ni d’aucune autorité extérieure à l’Organisation. Ils doivent s’abstenir de tout acte incompatible avec
 leur situation de fonctionnaires internationaux, et ne sont responsables qu’envers
-l’Organisation. Chaque Membre s’engage à respecter le caractère exclusivement international des fonctions du Directeur général et du personnel, et à ne pas chercher à
-les influencer dans l’exécution de leur tâche.
+l’Organisation. Chaque Membre s’engage à respecter le caractère exclusivement
+international des fonctions du Directeur général et du personnel, et à ne pas chercher
+à les influencer dans l’exécution de leur tâche.
 5. Le personnel est nommé par le Directeur général, conformément aux règles à
 fixer par la Conférence sur recommandation du Conseil. Les nominations aux fonctions de Directeur général adjoint sont soumises à l’approbation du Conseil. Les
 conditions d’emploi du personnel sont conformes, autant que possible, à celles du
@@ -563,8 +565,9 @@ Dépenses à financer par des contributions volontaires à l’Organisation et
 toutes autres ressources qui peuvent être prévues dans le règlement financier
 (appelées le «budget opérationnel»).
 
-3. Le budget ordinaire pourvoit aux dépenses d’administration, aux dépenses de recherche, aux autres dépenses ordinaires de l’Organisation et aux dépenses ayant trait
-aux autres activités ainsi qu’il est prévu dans l’Annexe II.
+3. Le budget ordinaire pourvoit aux dépenses d’administration, aux dépenses de
+recherche, aux autres dépenses ordinaires de l’Organisation et aux dépenses ayant
+trait aux autres activités ainsi qu’il est prévu dans l’Annexe II.
 4. Le budget opérationnel pourvoit aux dépenses d’assistance technique et autres
 activités connexes.
 Art. 14
@@ -603,11 +606,13 @@ qu’au budget ordinaire et au budget opérationnel correspondants, conformémen
 
 5. Si besoin est, des prévisions additionnelles ou révisées relatives au budget ordinaire ou au budget opérationnel sont établies et approuvées conformément aux dispositions des par. 1 à 4 ci-dessus et aux dispositions du règlement financier.
 6. Aucune résolution ou décision ni aucun amendement pouvant avoir des incidences financières, qui n’a pas été déjà examiné conformément aux par. 2 et 3, ne peut
-être approuvé par la Conférence s’il n’est accompagné d’un état des incidences financières établi par le Directeur général. Aucune résolution ou décision ni aucun
+être approuvé par la Conférence s’il n’est accompagné d’un état des incidences
+financières établi par le Directeur général. Aucune résolution ou décision ni aucun
 amendement dont le Directeur général prévoit qu’il donnera lieu à des dépenses, ne
 peut être approuvé par la Conférence tant que le Comité des programmes et des budgets, puis le Conseil, siégeant en même temps que la Conférence, n’auront pas eu la
 possibilité d’agir conformément aux dispositions des par. 2 et 3. Le Conseil présente
-ses décisions à la Conférence. Ces résolutions, décisions et amendements sont approuvés par la Conférence à la majorité des deux tiers de tous les Membres.
+ses décisions à la Conférence. Ces résolutions, décisions et amendements sont
+approuvés par la Conférence à la majorité des deux tiers de tous les Membres.
 Art. 15
 
 Contributions mises en recouvrement
@@ -619,19 +624,21 @@ budgets.
 2. Le barème des quotes-parts s’inspire autant que possible du barème le plus récent
 employé par l’Organisation des Nations Unies. La quote-part d’aucun Membre ne
 peut dépasser vingt-cinq pour cent du budget ordinaire de l’Organisation.
-
-11
-
-0.974.11
 Art. 16
-
-Coopération technique et scientifique
 
 Contributions volontaires à l’Organisation
 
 Sous réserve du Règlement financier de l’Organisation, le Directeur général peut, au
 nom de l’Organisation, accepter des contributions volontaires à l’Organisation –
-notamment dons, legs et subventions – faites par des gouvernements, des organisations intergouvernementales ou des organisations ou autres sources non gouvernementales, sous réserve que les conditions attachées à ces contributions volontaires
+notamment dons, legs et subventions – faites par des gouvernements, des organisations intergouvernementales ou des organisations ou autres sources non gouverne-
+
+11
+
+0.974.11
+
+Coopération technique et scientifique
+
+mentales, sous réserve que les conditions attachées à ces contributions volontaires
 soient compatibles avec les objectifs et la politique de l’Organisation.
 Art. 17
 
@@ -660,7 +667,8 @@ Art. 19
 
 Relations avec d’autres organisations
 
-1. Le Directeur général peut, avec l’approbation du Conseil et sous réserve des directives établies par la Conférence:
+1. Le Directeur général peut, avec l’approbation du Conseil et sous réserve des
+directives établies par la Conférence:
 a)
 
 Conclure des accords établissant des relations appropriées avec d’autres
@@ -669,11 +677,11 @@ intergouvernementales ou gouvernementales;
 
 b)
 
-Etablir des relations appropriées avec des organisations non gouvernementales et autres ayant des activités apparentées à celles de l’Organisation.
-Lorsqu’il établit des relations de ce genre avec des organisations nationales,
-le Directeur général consulte les gouvernements intéressés.
+Etablir des relations appropriées avec des organisations non gouvernementales et autres ayant des activités apparentées à celles de l’Organisation. Lorsqu’il établit des relations de ce genre avec des organisations nationales, le
+Directeur général consulte les gouvernements intéressés.
 
-2. Sous réserve de ces accords et relations, le Directeur général peut établir des arrangements de travail avec lesdites organisations.
+2. Sous réserve de ces accords et relations, le Directeur général peut établir des
+arrangements de travail avec lesdites organisations.
 
 12
 
@@ -755,7 +763,8 @@ s’il en est autrement, à une commission de conciliation.
 Les règles relatives aux procédures et au fonctionnement du tribunal arbitral
 et de la commission de conciliation sont énoncées dans l’Annexe III au présent Acte constitutif.
 2. La Conférence et le Conseil sont l’une et l’autre habilités, sous réserve de
-l’autorisation de l’Assemblée générale des Nations Unies, à demander à la Cour internationale de justice de donner un avis consultatif sur toute question juridique se
+l’autorisation de l’Assemblée générale des Nations Unies, à demander à la Cour
+internationale de justice de donner un avis consultatif sur toute question juridique se
 posant dans le cadre des activités de l’Organisation.
 Art. 23
 
@@ -763,7 +772,8 @@ Amendements
 
 1. Après la deuxième session ordinaire de la Conférence, tout Membre peut, à
 n’importe quel moment, proposer des amendements au présent Acte constitutif. Le
-texte des amendements proposés est promptement communiqué par le Directeur général à tous les Membres, et ne peut être examiné par la Conférence qu’une fois
+texte des amendements proposés est promptement communiqué par le Directeur
+général à tous les Membres, et ne peut être examiné par la Conférence qu’une fois
 écoulé un délai de quatre-vingt-dix jours après l’envoi dudit texte.
 2. Sous réserve des dispositions du par. 3, un amendement entre en vigueur et a
 force obligatoire à l’égard de tous les Membres lorsque:
@@ -975,8 +985,7 @@ ainsi nommés, le Secrétaire général de l’Organisation des Nations
 Unies nomme à la demande de l’une quelconque des parties, dans les
 trois mois suivant ladite demande, les membres manquants, y compris
 le Président.
-c) Si un siège devient vacant au tribunal ou à la commission, il y est
-pourvu dans un délai d’un mois, conformément à l’alinéa a), ou ultérieurement conformément à l’al. b).
+c) Si un siège devient vacant au tribunal ou à la commission, il y est pourvu dans un délai d’un mois, conformément à l’alinéa a), ou ultérieurement conformément à l’al. b).
 
 3.
 
@@ -984,17 +993,17 @@ Procédures et fonctionnement
 a) Le tribunal ou la commission fixe sa procédure. Toutes les décisions
 touchant toute question de procédure et de fond peuvent être rendues à
 la majorité des membres.
-b) Les membres du tribunal ou de la commission sont rémunérés
-conformément au règlement financier de l’Organisation. Le Directeur
-général fournit les services de secrétariat nécessaires, en consultation
-avec le Président du tribunal ou de la commission. Tous les frais du tri19
+b) Les membres du tribunal ou de la commission sont rémunérés conformément au règlement financier de l’Organisation. Le Directeur général
+fournit les services de secrétariat nécessaires, en consultation avec le
+Président du tribunal ou de la commission. Tous les frais du tribunal ou
+19
 
 0.974.11
 
 Coopération technique et scientifique
 
-bunal ou de la commission et de ses membres, mais non des parties au
-différend, sont à la charge de l’Organisation.
+de la commission et de ses membres, mais non des parties au différend,
+sont à la charge de l’Organisation.
 4.
 
 20
@@ -1010,7 +1019,7 @@ recommandations dont lesdites parties tiennent le plus grand compte.
 
 ONUDI
 
-Champ d’application de l’Acte constitutif le 17 juin 2004
+Champ d’application le 5 février 20073
 Etats parties
 
 Ratification
@@ -1031,7 +1040,7 @@ Bahamas
 Bahreïn
 Bangladesh
 Barbade
-Bélarus
+Bélarus*
 Belgique
 Belize
 Bénin
@@ -1040,7 +1049,7 @@ Bolivie
 Bosnie et Herzégovine
 Botswana
 Brésil
-Bulgarie
+Bulgarie*
 Burkina Faso
 Burundi
 Cambodge
@@ -1056,9 +1065,6 @@ Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
 Costa Rica
-Côte d'Ivoire
-Croatie
-Cuba
 
 9 septembre
 24 octobre
@@ -1100,9 +1106,8 @@ Cuba
 14 septembre
 30 décembre
 26 octobre
-4 novembre
-2 juin
-16 mars
+
+3
 
 Entrée en vigueur
 
@@ -1146,9 +1151,6 @@ Entrée en vigueur
 1981
 1980
 1987
-1981
-1992 A
-1981
 
 21 juin
 24 octobre
@@ -1190,9 +1192,6 @@ Entrée en vigueur
 24 juin
 21 juin
 26 octobre
-21 juin
-2 juin
-21 juin
 
 1985
 2000
@@ -1234,9 +1233,10 @@ Entrée en vigueur
 1985
 1985
 1987
-1985
-1992
-1985
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+
 21
 
 0.974.11
@@ -1248,6 +1248,9 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Côte d’Ivoire
+Croatie
+Cuba
 Danemark
 Djibouti
 Dominique
@@ -1269,8 +1272,8 @@ Grèce
 Grenade
 Guatemala
 Guinée
-Guinée-Bissau
 Guinée équatoriale
+Guinée-Bissau
 Guyana
 Haïti
 Honduras
@@ -1289,11 +1292,11 @@ Kazakhstan
 Kenya
 Kirghizistan
 Koweït
-Laos
-Lesotho
-Liban
-Libéria
+Laos*
 
+4 novembre
+2 juin
+16 mars
 27 mai
 20 août
 8 juin
@@ -1315,8 +1318,8 @@ Libéria
 16 janvier
 8 juillet
 23 juin
-17 mars
 4 mai
+17 mars
 17 juillet
 9 juillet
 3 mars
@@ -1336,14 +1339,14 @@ Libéria
 8 avril
 7 avril
 3 juin
-18 juin
-2 août
-10 mai
 
 22
 
 Entrée en vigueur
 
+1981
+1992 A
+1981
 1981
 1991
 1982
@@ -1365,8 +1368,8 @@ Entrée en vigueur
 1986 A
 1983
 1980
-1983
 1984
+1983
 1984
 1982
 1983
@@ -1386,10 +1389,10 @@ Entrée en vigueur
 1993 A
 1982
 1980
-1981
-1983
-1990
 
+21 juin
+2 juin
+21 juin
 21 juin
 20 août
 27 novembre
@@ -1411,8 +1414,8 @@ Entrée en vigueur
 16 janvier
 21 juin
 21 juin
-21 juin
 20 janvier
+21 juin
 19 juillet
 5 août
 21 juin
@@ -1432,10 +1435,10 @@ Entrée en vigueur
 8 avril
 30 juillet
 3 septembre
-21 juin
-6 août
-10 mai
 
+1985
+1992
+1985
 1985
 1991
 1985
@@ -1457,8 +1460,8 @@ Entrée en vigueur
 1986
 1985
 1985
-1985
 1986
+1985
 1985
 1985
 1985
@@ -1478,9 +1481,6 @@ Entrée en vigueur
 1993
 1985
 1985
-1985
-1985
-1990
 
 0.974.11
 
@@ -1491,6 +1491,9 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Lesotho
+Liban
+Libéria
 Libye
 Lituanie
 Luxembourg
@@ -1507,7 +1510,8 @@ Mauritanie
 Mexique
 Moldova
 Monaco
-Mongolie
+Mongolie*
+Monténégro
 Mozambique
 Myanmar
 Namibie
@@ -1528,15 +1532,14 @@ Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
 Antilles néerlandaises
+Aruba
 Pérou
 Philippines
 Pologne
-Portugal
-Qatar
-République centrafricaine
-République dominicaine
-République tchèque
 
+18 juin
+2 août
+10 mai
 29 janvier
 17 octobre
 9 septembre
@@ -1554,6 +1557,7 @@ République tchèque
 1er juin
 23 janvier
 3 juin
+22 novembre
 14 décembre
 12 avril
 21 février
@@ -1574,17 +1578,16 @@ République tchèque
 2 décembre
 10 octobre
 10 octobre
+24 décembre
 13 septembre
 7 janvier
 5 mars
-21 mai
-9 décembre
-8 janvier
-29 mars
-22 janvier
 
 Entrée en vigueur
 
+1981
+1983
+1990
 1981
 1991 A
 1983
@@ -1602,6 +1605,7 @@ Entrée en vigueur
 1993 A
 2003 A
 1985
+2006 A
 1983
 1990 A
 1986 A
@@ -1622,15 +1626,14 @@ Entrée en vigueur
 1981
 1980
 1980
+1985
 1982
 1980
 1985
-1984
-1985 A
-1982
-1983
-1993 A
 
+21 juin
+6 août
+10 mai
 8 août
 17 octobre
 21 juin
@@ -1648,6 +1651,7 @@ Entrée en vigueur
 1er juin
 23 janvier
 21 juin
+22 novembre
 13 novembre
 12 avril
 21 février
@@ -1668,15 +1672,14 @@ Entrée en vigueur
 18 juillet
 21 juin
 21 juin
+1er janvier
 21 juin
 21 juin
 21 juin
-21 juin
-9 décembre
-9 janvier
-21 juin
-22 janvier
 
+1985
+1985
+1990
 1985
 1991
 1985
@@ -1694,6 +1697,7 @@ Entrée en vigueur
 1993
 2003
 1985
+2006
 1985
 1990
 1986
@@ -1714,121 +1718,123 @@ Entrée en vigueur
 1985
 1985
 1985
-1985
-1985
-1985
-1985
-1985
 1986
 1985
-1993
+1985
+1985
 23
 
 0.974.11
 
-Etats parties
-
 Coopération technique et scientifique
+
+Etats parties
 
 Ratification
 Adhésion (A)
 
+Portugal
+Qatar
+République centrafricaine
+République dominicaine
+République tchèque
 Roumanie
-28 novembre
 Royaume-Uni
-7 juillet
 Russie
-22 mai
 Rwanda
-18 janvier
-Saint-Kitts-et-Nevis
-11 décembre
-Saint-Vincent-et-les Grenadines30 mars
 Sainte-Lucie
-11 août
+Saint-Kitts-et-Nevis
+Saint-Vincent-et-les Grenadines
 Sao Tomé-et-Principe
-22 février
 Sénégal
-24 octobre
-Serbie-et-Monténégro
-6 décembre
+Serbie
 Seychelles
-21 avril
 Sierra Leone
-7 mars
 Slovaquie
-20 janvier
 Slovénie
-11 juin
 Somalie
-20 novembre
 Soudan
-30 septembre
 Sri Lanka
-25 septembre
 Suède
-28 juillet
 Suisse
-10 février
 Suriname
-8 octobre
 Swaziland
-19 août
 Syrie
-6 décembre
 Tadjikistan
-9 juin
 Tanzanie
-3 octobre
 Tchad
-22 août
 Thaïlande
-29 janvier
 Timor-Leste
-31 juillet
 Togo
-8 septembre
 Tonga
-13 août
 Trinité-et-Tobago
-2 mai
 Tunisie
-2 février
 Turkménistan
-16 février
 Turquie
-5 mai
-Ukraine
-10 juin
+Ukraine*
 Uruguay
-24 décembre
 Vanuatu
-17 août
 Venezuela
-28 janvier
-Vietnam
-6 mai
-Yémen
+
+21 mai
+9 décembre
+8 janvier
+29 mars
+22 janvier
+28 novembre
+7 juillet
+22 mai
+18 janvier
+11 août
+11 décembre
+30 mars
+22 février
+24 octobre
+6 décembre
+21 avril
+7 mars
+20 janvier
+11 juin
+20 novembre
+30 septembre
+25 septembre
+28 juillet
+10 février
+8 octobre
+19 août
+6 décembre
+9 juin
+3 octobre
+22 août
 29 janvier
-Zambie
-15 mai
-Zimbabwe
-21 juin
-*
+31 juillet
+8 septembre
+13 août
+2 mai
+2 février
+16 février
+5 mai
+10 juin
+24 décembre
+17 août
+28 janvier
 
 24
 
-Réserves et déclarations, voir ci-après.
-
 Entrée en vigueur
 
+1984
+1985 A
+1982
+1983
+1993 A
 1980
 1983
 1985
 1983
+1982
 1985 A
 1987 A
-1982
 1985
 1983
 2000 A
@@ -1859,18 +1865,19 @@ Entrée en vigueur
 1980
 1987 A
 1983
-1983
-1982
-1981
-1985 A
 
 21 juin
+9 décembre
+9 janvier
+21 juin
+22 janvier
 21 juin
 21 juin
 21 juin
+21 juin
+19 novembre
 11 décembre
 30 mars
-19 novembre
 14 avril
 21 juin
 6 décembre
@@ -1901,18 +1908,19 @@ Entrée en vigueur
 21 juin
 17 août
 21 juin
-19 juillet
-29 juillet
-21 juin
-21 juin
 
+1985
+1985
+1986
+1985
+1993
+1985
 1985
 1985
 1985
 1985
 1985
 1987
-1985
 1986
 1985
 2000
@@ -1943,28 +1951,50 @@ Entrée en vigueur
 1985
 1987
 1985
-1985
-1985
-1985
-1985
-
-ONUDI
 
 0.974.11
 
-Réserves et déclarations
-Israël
-Le Gouvernement de l’Etat d’Israël, conformément à l’art. 21, par. 2b), dudit Acte
-constitutif, n’appliquera pas la Convention sur les privilèges et immunités des
-Nations Unies à l’Organisation des Nations Unies sur le développement industriel.
-Italie
-Le Gouvernement italien appliquera, aux termes de l’art. 21, par. 2b), de l’Acte
-constitutif, la Convention sur les privilèges et les immunités des Nations Unies du
-13 février 1946.
-Le Gouvernement italien se réserve la possibilité de prendre en considération les
-émoluments exempts d’impôts, versés par l’Organisation des Nations Unies sur le
-développement industriel (ONUDI) à ses fonctionnaires ressortissants italien ou résidents permanents en Italie, pour le calcul du montant de l’impôt à percevoir sur les
-revenus d’autre sources.
+ONUDI
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Vietnam
+Yémen
+Zambie
+Zimbabwe
+
+6 mai
+29 janvier
+15 mai
+21 juin
+
+*
+
+Entrée en vigueur
+
+1983
+1982
+1981
+1985 A
+
+19 juillet
+29 juillet
+21 juin
+21 juin
+
+1985
+1985
+1985
+1985
+
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
 
 25
 

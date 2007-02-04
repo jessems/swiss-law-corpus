@@ -4,8 +4,8 @@ sr: "0.974.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287"
 title: "Atto costitutivo dell'Organizzazione delle Nazioni Unite per lo sviluppo industriale, dell'8 aprile 1979 (con All.)"
 lang: "it"
-version: "2004-06-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20040617/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20040617-it-pdf-a.pdf"
+version: "2007-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20070205/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20070205-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 20 giugno 19802
 Ratificato con strumenti depositati dalla Svizzera il 10 febbraio 1981
 Entrato in vigore per la Svizzera il 21 giugno 1985
 
-(Stato 31 agosto 2004)
+(Stato 5 febbraio 2007)
 
 Preambolo
 Gli Stati partecipi del presente Atto costitutivo,
@@ -48,7 +48,7 @@ RU 1985 1287; FF 1979 III 1033
 Il testo originale francese è pubblicato sotto lo stesso numero nell’edizione francese della
 presente Raccolta.
 2
-Art. 1, cpv. 1 del DF del 20 giugno 1980 (RU 1985 1286)
+Art. 1, cpv. 1 del DF del 20 giugno 1980 (RU 1985 1286).
 3
 RS 0.120
 
@@ -94,15 +94,10 @@ Funzioni
 
 Per conseguire i predetti obiettivi, l’Organizzazione prende, in modo generale, tutti i
 provvedimenti necessari e appropriati, e segnatamente:
-a)
 
 4
 
 2
-
-Favorisce e fornisce, secondo i bisogni, l’assistenza ai Paesi in sviluppo per
-promuovere ed accelerare la loro industrializzazione, e particolarmente per
-sviluppare, potenziare ed ammodernare le loro fabbriche;
 
 Gli Stati Uniti avrebbero desiderato sostituire la locuzione: «all’instaurazione di un nuovo
 ordine economico internazionale» mediante quest’altra locuzione: «al nuovo ordine
@@ -111,6 +106,12 @@ economico internazionale in divenire».
 ONUDI
 
 0.974.11
+
+a)
+
+Favorisce e fornisce, secondo i bisogni, l’assistenza ai Paesi in sviluppo per
+promuovere ed accelerare la loro industrializzazione, e particolarmente per
+sviluppare, potenziare ed ammodernare le loro fabbriche;
 
 b)
 
@@ -129,9 +130,7 @@ diversi adoperano per risolvere i problemi dell’industrializzazione;
 
 d)
 
-Promuove e favorisce l’elaborazione e l’utilizzazione di tecniche pianificatorie, come anche contribuisce a formulare programmi di sviluppo e
-programmi scientifici e tecnologici, nonché piani d’industrializzazione per i
-settori pubblico, cooperativo e privato;
+Promuove e favorisce l’elaborazione e l’utilizzazione di tecniche pianificatorie, come anche contribuisce a formulare programmi di sviluppo e programmi scientifici e tecnologici, nonché piani d’industrializzazione per i settori pubblico, cooperativo e privato;
 
 e)
 
@@ -157,9 +156,7 @@ h)
 Serve da centro di scambio d’informazioni industriali e, conseguentemente,
 riunisce e controlla selettivamente, poi analizza ed elabora per la diffusione,
 i dati concernenti i vari aspetti dello sviluppo industriale a livello globale,
-regionale e nazionale, nonché a livello settoriale, compresi gli scambi
-concernenti i dati sperimentali e le realizzazioni tecnologiche dei Paesi industrialmente progrediti e di quelli in sviluppo, dotati di sistemi sociali ed
-economici differenti;
+regionale e nazionale, nonché a livello settoriale, compresi gli scambi concernenti i dati sperimentali e le realizzazioni tecnologiche dei Paesi industrialmente progrediti e di quelli in sviluppo, dotati di sistemi sociali ed economici differenti;
 
 i)
 
@@ -172,15 +169,14 @@ j)
 
 Promuove e favorisce l’elaborazione e la selezione, l’adeguamento, il trasferimento e l’impiego delle tecnologie industriali, e vi contribuisce, tenendo
 conto della situazione socio-economica e dei bisogni particolari delle pertinenti industrie e, segnatamente, appuntando l’attenzione sul trasferimento di
-tecnologie dai Paesi industrializzati verso quelli in sviluppo, nonché tra i
-Paesi in sviluppo stessi;
-
 3
 
 0.974.11
 
 Cooperazione economica e tecnica
 
+tecnologie dai Paesi industrializzati verso quelli in sviluppo, nonché tra i
+Paesi in sviluppo stessi;
 k)
 
 Organizza e favorisce programmi di addestramento industriale, per aiutare i
@@ -232,29 +228,27 @@ Art. 3
 Membri
 
 La qualità di Membro dell’Organizzazione è accessibile a tutti gli Stati che aderiscono agli obiettivi e ai principi della medesima:
+a)
 
 4
-
-a)
 
 Gli Stati membri dell’Organizzazione delle Nazioni Unite o membri di
 un’istituzione specializzata o dell’Agenzia internazionale dell’energia nucleare possono essere ammessi, come Membri dell’Organizzazione, ove partecipino al presente Atto costitutivo, giusta l’articolo 24 e il paragrafo 2
 dell’articolo 25;
 
-b)
-
-Gli Stati diversi da quelli indicati nel capoverso a) possono venire ammessi
-come Membri dell’Organizzazione qualora partecipino al presente Atto
-costitutivo giusta il paragrafo 3 dell’articolo 24 e il capoverso c) del paragrafo 2 dell’articolo 25, purché la loro ammissione sia stata approvata dalla
-
 0.974.11
 
 ONUDI
 
-Conferenza, con la maggioranza dei due terzi dei Membri presenti e votanti,
-su raccomandazione del Consiglio.
+b)
+
 Art. 4
 
+Gli Stati diversi da quelli indicati nel capoverso a) possono venire ammessi
+come Membri dell’Organizzazione qualora partecipino al presente Atto
+costitutivo giusta il paragrafo 3 dell’articolo 24 e il capoverso c) del paragrafo 2 dell’articolo 25, purché la loro ammissione sia stata approvata dalla
+Conferenza, con la maggioranza dei due terzi dei Membri presenti e votanti,
+su raccomandazione del Consiglio.
 Osservatori
 
 l. Lo statuto d’osservatore presso l’Organizzazione è riconosciuto, a domanda, agli
@@ -363,14 +357,14 @@ Può adottare, a maggioranza di due terzi dei Membri presenti e votanti,
 convenzioni o accordi, concernenti qualunque questione di competenza
 dell’Organizzazione, e fare raccomandazioni ai Membri circa tali atti;
 
-0.974.11
-
-ONUDI
-
 e)
 
 Formula raccomandazioni ai Membri e alle organizzazioni internazionali su
 questioni che ricadono nella competenza della Organizzazione;
+
+0.974.11
+
+ONUDI
 
 f)
 
@@ -417,22 +411,21 @@ contraria del Consiglio.
 delegategli dalla Conferenza, il Consiglio assume le seguenti:
 a)
 
-Persegue, operando sotto l’autorità della Conferenza, l’attuazione del
-programma di lavoro approvato e del bilancio ordinario, o operativo, corrispondente, nonché l’attuazione delle altre decisioni della Conferenza;
+Persegue, operando sotto l’autorità della Conferenza, l’attuazione del programma di lavoro approvato e del bilancio ordinario, o operativo, corrispondente, nonché l’attuazione delle altre decisioni della Conferenza;
 
 b)
 
 Raccomanda alla Conferenza una scala delle quoteparti per le spese ascrivibili al bilancio ordinario;
+
+c)
+
+Fa rapporto alla Conferenza, ad ogni sessione ordinaria, circa le proprie attività;
 
 7
 
 0.974.11
 
 Cooperazione economica e tecnica
-
-c)
-
-Fa rapporto alla Conferenza, ad ogni sessione ordinaria, circa le proprie attività;
 
 d)
 
@@ -448,8 +441,7 @@ dell’Organizzazione;
 
 f)
 
-Designa, quando il posto di Direttore generale divenisse vacante tra le
-sessioni della Conferenza, un Direttore generale interinale, con funzione sino
+Designa, quando il posto di Direttore generale divenisse vacante tra le sessioni della Conferenza, un Direttore generale interinale, con funzione sino
 alla successiva sessione ordinaria o straordinaria della Conferenza;
 
 g)
@@ -490,16 +482,16 @@ b)
 Le sessioni si tengono presso la sede dell’Organizzazione, tranne decisione
 contraria del Consiglio.
 
+4. Il Comitato:
+a)
+
 8
+
+Esercita le funzioni a lui assegnate giusta l’articolo 14;
 
 0.974.11
 
 ONUDI
-
-4. Il Comitato:
-a)
-
-Esercita le funzioni a lui assegnate giusta l’articolo 14;
 
 b)
 
@@ -545,6 +537,9 @@ d’impiego del personale devono risultare quanto possibile conformi a quelle de
 personale sottoposto al regime comune delle Nazioni Unite. Considerazione dominante, nell’assunzione e nello stabilimento delle condizioni d’impiego, deve essere
 la necessità d’assicurare all’Organizzazione i servizi di persone altamente qualificate, competenti e integre. Sarà adeguatamente presa in considerazione l’importanza di
 un reclutamento effettuato su una base geografica ampia ed equa.
+6. Il Direttore generale agisce in tale sua qualità a tutte le riunioni della Conferenza,
+del Consiglio e del Comitato dei programmi e bilanci, nonché nello svolgimento di
+ogni altra funzione attribuitagli da questi organi. Egli redige un rapporto annuo sulle
 
 9
 
@@ -552,9 +547,6 @@ un reclutamento effettuato su una base geografica ampia ed equa.
 
 Cooperazione economica e tecnica
 
-6. Il Direttore generale agisce in tale sua qualità a tutte le riunioni della Conferenza,
-del Consiglio e del Comitato dei programmi e bilanci, nonché nello svolgimento di
-ogni altra funzione attribuitagli da questi organi. Egli redige un rapporto annuo sulle
 attività dell’Organizzazione. Inoltre presenta alla Conferenza o al Consiglio,
 secondo i casi, tutti gli altri rapporti che risultassero necessari.
 
@@ -601,6 +593,9 @@ presenta al Consiglio le proprie raccomandazioni circa il programma di lavoro e 
 corrispondenti preventivi, relativi al bilancio ordinario ed al bilancio operativo. Le
 raccomandazioni del Comitato vanno adottate con la maggioranza dei due terzi dei
 membri presenti e votanti.
+3. Il Consiglio esamina le proposte del Direttore generale contemporaneamente alle
+raccomandazioni del Comitato dei programmi e bilanci, ed adotta il programma di
+lavoro, il bilancio ordinario e quello operativo, con le modifiche che ritiene necessa-
 
 10
 
@@ -608,9 +603,7 @@ membri presenti e votanti.
 
 ONUDI
 
-3. Il Consiglio esamina le proposte del Direttore generale contemporaneamente alle
-raccomandazioni del Comitato dei programmi e bilanci, ed adotta il programma di
-lavoro, il bilancio ordinario e quello operativo, con le modifiche che ritiene necessarie, onde sottoporli alla Conferenza per esame ed approvazione. Il Consiglio adotta
+rie, onde sottoporli alla Conferenza per esame ed approvazione. Il Consiglio adotta
 questi testi con la maggioranza dei due terzi dei membri presenti e votanti.
 4. a)
 
@@ -651,19 +644,19 @@ Con riserva del regolamento finanziario dell’Organizzazione, il Direttore gene
 può, a nome della medesima, accettare contributi spontanei, segnatamente doni,
 legati e sussidi, fatti da governi, enti intergovernativi, organismi o altre fonti non
 governative, con riserva che le condizioni connesse a tali contributi risultino compatibili con le finalità e con la politica dell’Organizzazione.
-
-11
-
-0.974.11
 Art. 17
-
-Cooperazione economica e tecnica
 
 Fondo di sviluppo industriale
 
 Per aumentarne le risorse e rafforzarne l’idoneità a rispondere rapidamente e flessibilmente ai bisogni dei Paesi in sviluppo, l’Organizzazione vien dotata d’un Fondo
 di sviluppo industriale, finanziato mediante i contributi spontanei, di cui nell’articolo
-16, e le altre fonti che fossero previste nel regolamento finanziario dell’Organizzazione. Il Direttore generale amministra il Fondo di sviluppo industriale, giusta le
+16, e le altre fonti che fossero previste nel regolamento finanziario dell’Organiz11
+
+0.974.11
+
+Cooperazione economica e tecnica
+
+zazione. Il Direttore generale amministra il Fondo di sviluppo industriale, giusta le
 direttive generali di funzionamento, stabilite, dalla Conferenza o dal Consiglio in
 nome della Conferenza, nel quadro del regolamento finanziario dell’Organizzazione.
 
@@ -689,8 +682,7 @@ delle Nazioni Unite e con altri organismi intergovernativi o governativi;
 b)
 
 Stabilire relazioni appropriate con organismi non governativi o altri enti
-svolgenti un’attività affine a quella dell’Organizzazione. Il Direttore generale, se imposta relazioni di questo genere con organismi nazionali, deve
-consultare i governi interessati.
+svolgenti un’attività affine a quella dell’Organizzazione. Il Direttore generale, se imposta relazioni di questo genere con organismi nazionali, deve consultare i governi interessati.
 
 2. Fatti salvi questi accordi e queste relazioni, il Direttore generale può stabilire
 delle intese di lavoro con dette organizzazioni.
@@ -704,13 +696,6 @@ Sede
 1. L’Organizzazione ha sede in Vienna. La Conferenza può cambiare il luogo di
 sede con la maggioranza dei due terzi di tutti i Membri.
 2. L’Organizzazione conchiude un accordo di sede con il governo ospitante.
-
-12
-
-0.974.11
-
-ONUDI
-
 Art. 21
 
 Capacità giuridica, privilegi e immunità
@@ -719,6 +704,12 @@ Capacità giuridica, privilegi e immunità
 giuridica e dei privilegi ed immunità necessari per esercitare le proprie funzioni e
 raggiungere i propri obiettivi. I rappresentanti dei Membri e i funzionari dell’Organizzazione godono dei privilegi ed immunità necessari per esercitare con piena
 indipendenza le loro funzioni nell’ambito dell’Organizzazione.
+12
+
+0.974.11
+
+ONUDI
+
 2. La capacità giuridica, i privilegi e le immunità, di cui nel paragrafo 1, saranno:
 a)
 
@@ -731,12 +722,11 @@ b)
 
 Sul territorio di ogni Membro che non ha aderito, quanto all’Organizzazione,
 alla Convenzione sui privilegi e immunità delle istituzioni specializzate ma
-che ha aderito alla Convenzione sui privilegi e immunità delle Nazioni
-Unite, quelli definiti in quest’ultima Convenzione, a meno che detto Stato
-non abbia notificato al Depositario, all’atto del deposito del suo strumento di
-ratificazione, accettazione, approvazione o adesione, che non intende applicare quest’ultima Convenzione all’Organizzazione; la Convenzione sui
-privilegi e immunità delle Nazioni Unite cessa allora di applicarsi
-all’Organizzazione trenta giorni dopo la predetta notificazione.
+che ha aderito alla Convenzione sui privilegi e immunità delle Nazioni Unite, quelli definiti in quest’ultima Convenzione, a meno che detto Stato non
+abbia notificato al Depositario, all’atto del deposito del suo strumento di ratificazione, accettazione, approvazione o adesione, che non intende applicare
+quest’ultima Convenzione all’Organizzazione; la Convenzione sui privilegi
+e immunità delle Nazioni Unite cessa allora di applicarsi all’Organizzazione
+trenta giorni dopo la predetta notificazione.
 
 c)
 
@@ -749,11 +739,9 @@ Composizione delle controversie e pareri
 1. a)
 
 Ogni controversia tra due o più Membri, vertente sull’interpretazione o
-sull’applicazione del presente Atto costitutivo o dei suoi annessi, non
-composta negozialmente, va sottoposta al Consiglio, a meno che le parti in
-lite convengano un altro modo di regolamento. Se la controversia concerne
-particolarmente un Membro non rappresentato nel Consiglio, detto Membro
-ha il diritto di farsi rappresentare conformemente alle norme che il Consiglio
+sull’applicazione del presente Atto costitutivo o dei suoi annessi, non composta negozialmente, va sottoposta al Consiglio, a meno che le parti in lite
+convengano un altro modo di regolamento. Se la controversia concerne particolarmente un Membro non rappresentato nel Consiglio, detto Membro ha
+il diritto di farsi rappresentare conformemente alle norme che il Consiglio
 adotterà.
 
 b)
@@ -771,13 +759,6 @@ sia ii) in caso diverso, a una commissione conciliativa.
 Le norme relative alle procedure e al funzionamento del tribunale arbitrale e
 della commissione conciliativa sono enunciate nell’allegato III del presente
 Atto costitutivo.
-
-13
-
-0.974.11
-
-Cooperazione economica e tecnica
-
 2. La Conferenza e il Consiglio sono ambedue facoltati, riservata l’autorizzazione
 dell’Assemblea generale delle Nazioni Unite, a chiedere alla Corte internazionale di
 giustizia di dare un parere consultivo su qualunque questione giuridica insorgente
@@ -789,6 +770,12 @@ Emendamenti
 1. Dopo la seconda sessione ordinaria della Conferenza, ogni Membro può, in
 qualunque momento, proporre emendamenti al presente Atto costitutivo. Il testo
 degli emendamenti proposti va sollecitamente comunicato, dal Direttore generale, a
+13
+
+0.974.11
+
+Cooperazione economica e tecnica
+
 tutti i Membri e non può essere esaminato dalla Conferenza se non trascorso un
 termine di novanta giorni dopo l’invio.
 2. Con riserva dei disposti del paragrafo 3, un emendamento entra in vigore ed
@@ -838,13 +825,6 @@ approvazione di questi Stati andranno depositati presso il Depositario.
 dell’articolo 25, gli Stati, di cui nel capoverso a) dell’articolo 3, che non l’avessero
 firmato, nonché gli Stati la cui domanda d’ammissione fosse stata approvata giusta il
 capoverso b) del detto articolo, potranno aderirvi depositando un strumento d’adesione.
-
-14
-
-0.974.11
-
-ONUDI
-
 Art. 25
 
 Entrata in vigore
@@ -855,8 +835,14 @@ affinché l’Atto stesso entri in vigore.
 2. Il presente Atto costitutivo entrerà in vigore:
 a)
 
+14
+
 Per gli Stati che avranno proceduto alla notifica, di cui nel paragrafo 1, alla
 data d’entrata in vigore del presente Atto costitutivo;
+
+0.974.11
+
+ONUDI
 
 b)
 
@@ -956,10 +942,9 @@ Onde rendere più efficace il programma di lavoro dell’Organizzazione nel
 settore dello sviluppo industriale, il bilancio ordinario finanzia del pari altre
 attività, finanziate finora dal capitolo 15 del bilancio ordinario dell’Organizzazione delle Nazioni Unite, sino a concorrenza del 6 per cento del totale del
 bilancio ordinario. Queste attività sono destinate a rafforzare il contributo
-dell’Organizzazione al sistema di sviluppo delle Nazioni Unite, tenendo
-conto dell’importanza d’utilizzare il meccanismo di programmazione Paese
-per Paese, del Programma delle Nazioni Unite per lo sviluppo – subordinato
-al consenso del Paese interessato – in quanto quadro di riferimento per dette
+dell’Organizzazione al sistema di sviluppo delle Nazioni Unite, tenendo conto dell’importanza d’utilizzare il meccanismo di programmazione Paese per
+Paese, del Programma delle Nazioni Unite per lo sviluppo – subordinato al
+consenso del Paese interessato – in quanto quadro di riferimento per dette
 attività.
 
 17
@@ -996,8 +981,7 @@ possono avvisarne il Direttore generale nei tre mesi successivi al compimento di
 
 Istituzione del tribunale o della commissione
 a) Le parti in lite nominano all’unanimità, secondo il bisogno, 3 arbitri o 3
-conciliatori e designano uno di essi come Presidente del tribunale o
-della commissione.
+conciliatori e designano uno di essi come Presidente del tribunale o della commissione.
 b) Se nei 3 mesi successivi alla notifica di cui nel paragrafo 1 qui innanzi,
 uno o più membri del tribunale o della commissione non sono stati così
 nominati, il Segretariato generale dell’Organizzazione delle Nazioni
@@ -1012,10 +996,8 @@ Procedure e funzionamento
 a) Il tribunale o la commissione stabilisce la propria procedura. Tutte le
 decisioni su questioni procedurali e di fondo possono essere pronunciate a maggioranza dei membri.
 b) I membri del tribunale o della commissione sono rimunerati giusta il
-regolamento finanziario dell’Organizzazione. Il Direttore generale
-presta i servizi di segreteria necessari consultandosi col Presidente del
-tribunale o della commissione. Tutte le spese del tribunale o della
-commissione e dei loro membri, ma non delle parti in lite vanno a carico dell’Organizzazione.
+regolamento finanziario dell’Organizzazione. Il Direttore generale presta i servizi di segreteria necessari consultandosi col Presidente del tribunale o della commissione. Tutte le spese del tribunale o della commissione e dei loro membri, ma non delle parti in lite vanno a carico
+dell’Organizzazione.
 
 ONUDI
 
@@ -1033,7 +1015,7 @@ rapporto che comunica a tutte le parti in lite e che contiene delle raccomandazi
 
 Cooperazione economica e tecnica
 
-Campo d’applicazione dell’Atto costitutivo il 17 giugno 2004
+Campo d’applicazione il 5 febbraio 20075
 Stati partecipanti
 
 Ratifica
@@ -1052,7 +1034,7 @@ Bahamas
 Bahrein
 Bangladesh
 Barbados
-Belarus
+Belarus*
 Belgio
 Belize
 Benin
@@ -1061,12 +1043,13 @@ Bolivia
 Bosnia e Erzegovina
 Botswana
 Brasile
-Bulgaria
+Bulgaria*
 Burkina Faso
 Burundi
 Cambogia
 Camerun
 Capo Verde
+Ceca, Repubblica
 Ciad
 Cile
 Cina
@@ -1076,12 +1059,6 @@ Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
-Corea (Sud)
-Costa Rica
-Croazia
-Cuba
-Côte d'Ivoire
-Danimarca
 
 9 settembre
 19 aprile
@@ -1111,6 +1088,7 @@ Danimarca
 18 settembre
 18 agosto
 27 novembre
+22 gennaio
 22 agosto
 12 novembre
 14 febbraio
@@ -1120,12 +1098,8 @@ Danimarca
 16 maggio
 9 luglio
 14 settembre
-30 dicembre
-26 ottobre
-2 giugno
-16 marzo
-4 novembre
-27 maggio
+
+5
 
 20
 
@@ -1159,6 +1133,7 @@ Entrata in vigore
 1995 A
 1981
 1984
+1993 A
 1991
 1981
 1980
@@ -1167,12 +1142,6 @@ Entrata in vigore
 1985
 1983
 1982
-1981
-1980
-1987
-1992 A
-1981
-1981
 1981
 
 21 giugno
@@ -1203,6 +1172,7 @@ Entrata in vigore
 18 settembre
 21 giugno
 21 giugno
+22 gennaio
 22 agosto
 21 giugno
 21 giugno
@@ -1212,12 +1182,9 @@ Entrata in vigore
 12 luglio
 8 luglio
 24 giugno
-21 giugno
-26 ottobre
-2 giugno
-21 giugno
-21 giugno
-21 giugno
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 1985
 1988
@@ -1247,18 +1214,13 @@ Entrata in vigore
 1995
 1985
 1985
+1993
 1991
 1985
 1985
 1985
 1985
 1986
-1985
-1985
-1985
-1985
-1987
-1992
 1985
 1985
 1985
@@ -1272,7 +1234,14 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Corea (Sud)
+Costa Rica
+Côte d’Ivoire
+Croazia
+Cuba
+Danimarca
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
@@ -1308,17 +1277,15 @@ Iraq
 Irlanda
 Israele*
 Italia*
-Kazakstan
-Kenya
-Kirghizistan
-Kuwait
-Laos
-Lesotho
-Libano
-Liberia
-Libia
 
+30 dicembre
+26 ottobre
+4 novembre
+2 giugno
+16 marzo
+27 maggio
 8 giugno
+29 marzo
 15 aprile
 9 gennaio
 29 gennaio
@@ -1354,19 +1321,17 @@ Libia
 17 luglio
 25 novembre
 25 marzo
-3 giugno
-13 novembre
-8 aprile
-7 aprile
-3 giugno
-18 giugno
-2 agosto
-10 maggio
-29 gennaio
 
 Entrata in vigore
 
+1980
+1987
+1981
+1992 A
+1981
+1981
 1982
+1983
 1982
 1981
 1988
@@ -1402,17 +1367,15 @@ Entrata in vigore
 1984
 1983
 1985
-1997 A
-1981
-1993 A
-1982
-1980
-1981
-1983
-1990
-1981
 
+21 giugno
+26 ottobre
+21 giugno
+2 giugno
+21 giugno
+21 giugno
 27 novembre
+21 giugno
 21 giugno
 21 giugno
 29 gennaio
@@ -1448,16 +1411,14 @@ Entrata in vigore
 21 giugno
 21 giugno
 21 giugno
-3 giugno
-21 giugno
-8 aprile
-30 luglio
-3 settembre
-21 giugno
-6 agosto
-10 maggio
-8 agosto
 
+1985
+1987
+1985
+1992
+1985
+1985
+1985
 1985
 1985
 1985
@@ -1494,15 +1455,7 @@ Entrata in vigore
 1985
 1985
 1985
-1997
-1985
-1993
-1985
-1985
-1985
-1985
-1990
-1985
+
 21
 
 0.974.11
@@ -1514,6 +1467,15 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Kazakstan
+Kenya
+Kirghizistan
+Kuwait
+Laos*
+Lesotho
+Libano
+Liberia
+Libia
 Lituania
 Lussemburgo
 Macedonia
@@ -1529,7 +1491,8 @@ Maurizio
 Messico
 Moldova
 Monaco
-Mongolia
+Mongolia*
+Montenegro
 Mozambico
 Myanmar
 Namibia
@@ -1544,22 +1507,19 @@ Niue
 Oman
 Paesi Bassi
 Antille olandesi
+Aruba
 Pakistan
 Panama
-Papua Nuova Guinea
-Paraguay
-Perù
-Polonia
-Portogallo
-Qatar
-Regno Unito
-Rep. Centrafricana
-Repubblica Ceca
-Repubblica Dominicana
-Romania
-Ruanda
-Russia
 
+3 giugno
+13 novembre
+8 aprile
+7 aprile
+3 giugno
+18 giugno
+2 agosto
+10 maggio
+29 gennaio
 17 ottobre
 9 settembre
 27 maggio
@@ -1576,6 +1536,7 @@ Russia
 1° giugno
 23 gennaio
 3 giugno
+22 novembre
 14 dicembre
 12 aprile
 21 febbraio
@@ -1590,26 +1551,23 @@ Russia
 6 luglio
 10 ottobre
 10 ottobre
+24 dicembre
 29 ottobre
 23 luglio
-10 settembre
-2 dicembre
-13 settembre
-5 marzo
-21 maggio
-9 dicembre
-7 luglio
-8 gennaio
-22 gennaio
-29 marzo
-28 novembre
-18 gennaio
-22 maggio
 
 22
 
 Entrata in vigore
 
+1997 A
+1981
+1993 A
+1982
+1980
+1981
+1983
+1990
+1981
 1991 A
 1983
 1993 A
@@ -1626,6 +1584,7 @@ Entrata in vigore
 1993 A
 2003 A
 1985
+2006 A
 1983
 1990 A
 1986 A
@@ -1640,22 +1599,19 @@ Entrata in vigore
 1981
 1980
 1980
+1985
 1979
 1980
-1986
-1981
-1982
-1985
-1984
-1985 A
-1983
-1982
-1993 A
-1983
-1980
-1983
-1985
 
+3 giugno
+21 giugno
+8 aprile
+30 luglio
+3 settembre
+21 giugno
+6 agosto
+10 maggio
+8 agosto
 17 ottobre
 21 giugno
 27 maggio
@@ -1672,6 +1628,7 @@ Entrata in vigore
 1° giugno
 23 gennaio
 21 giugno
+22 novembre
 13 novembre
 12 aprile
 21 febbraio
@@ -1686,22 +1643,19 @@ Entrata in vigore
 21 giugno
 21 giugno
 21 giugno
-21 giugno
-21 giugno
-10 settembre
-18 luglio
-21 giugno
-21 giugno
-21 giugno
-9 dicembre
-21 giugno
-9 gennaio
-22 gennaio
-21 giugno
-21 giugno
+1° gennaio
 21 giugno
 21 giugno
 
+1997
+1985
+1993
+1985
+1985
+1985
+1985
+1990
+1985
 1991
 1985
 1993
@@ -1718,6 +1672,7 @@ Entrata in vigore
 1993
 2003
 1985
+2006
 1985
 1990
 1986
@@ -1732,19 +1687,7 @@ Entrata in vigore
 1985
 1985
 1985
-1985
-1985
 1986
-1985
-1985
-1985
-1985
-1985
-1985
-1986
-1993
-1985
-1985
 1985
 1985
 
@@ -1757,12 +1700,24 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Papua Nuova Guinea
+Paraguay
+Perù
+Polonia
+Portogallo
+Qatar
+Regno Unito
+Rep. Centrafricana
+Romania
+Ruanda
+Russia
 Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
+São Tomé e Príncipe
 Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Sierra Leone
 Siria
 Slovacchia
@@ -1776,7 +1731,6 @@ Suriname
 Svezia
 Svizzera
 Swaziland
-São Tomé e Príncipe
 Tagikistan
 Tanzania
 Thailandia
@@ -1787,21 +1741,24 @@ Trinidad e Tobago
 Tunisia
 Turchia
 Turkmenistan
-Ucraina
+Ucraina*
 Uganda
-Ungheria
-Uruguay
-Uzbekistan
-Vanuatu
-Venezuela
-Vietnam
-Yemen
-Zambia
-Zimbabwe
 
+10 settembre
+2 dicembre
+13 settembre
+5 marzo
+21 maggio
+9 dicembre
+7 luglio
+8 gennaio
+28 novembre
+18 gennaio
+22 maggio
 11 dicembre
 11 agosto
 30 marzo
+22 febbraio
 21 aprile
 24 ottobre
 6 dicembre
@@ -1818,7 +1775,6 @@ Zimbabwe
 28 luglio
 10 febbraio
 19 agosto
-22 febbraio
 9 giugno
 3 ottobre
 29 gennaio
@@ -1831,23 +1787,24 @@ Zimbabwe
 16 febbraio
 10 giugno
 23 marzo
-15 agosto
-24 dicembre
-26 aprile
-17 agosto
-28 gennaio
-6 maggio
-29 gennaio
-15 maggio
-21 giugno
-
-*
 
 Entrata in vigore
 
+1986
+1981
+1982
+1985
+1984
+1985 A
+1983
+1982
+1980
+1983
+1985
 1985 A
 1982
 1987 A
+1985
 1982
 1983
 2000 A
@@ -1864,7 +1821,6 @@ Entrata in vigore
 1980
 1981
 1981
-1985
 1993 A
 1980
 1981
@@ -1877,19 +1833,22 @@ Entrata in vigore
 1995 A
 1985
 1983
-1983
-1980
-1994 A
-1987 A
-1983
-1983
-1982
-1981
-1985 A
 
+10 settembre
+18 luglio
+21 giugno
+21 giugno
+21 giugno
+9 dicembre
+21 giugno
+9 gennaio
+21 giugno
+21 giugno
+21 giugno
 11 dicembre
 19 novembre
 30 marzo
+14 aprile
 19 agosto
 21 giugno
 6 dicembre
@@ -1906,7 +1865,6 @@ Entrata in vigore
 21 giugno
 21 giugno
 3 aprile
-14 aprile
 9 giugno
 21 giugno
 21 giugno
@@ -1919,19 +1877,22 @@ Entrata in vigore
 16 febbraio
 21 giugno
 5 dicembre
-2 luglio
-21 giugno
-26 aprile
-17 agosto
-21 giugno
-19 luglio
-29 luglio
-21 giugno
-21 giugno
 
+1986
+1985
+1985
+1985
+1985
+1985
+1985
+1986
+1985
+1985
+1985
 1985
 1985
 1987
+1986
 1985
 1985
 2000
@@ -1948,7 +1909,6 @@ Entrata in vigore
 1985
 1985
 1986
-1986
 1993
 1985
 1985
@@ -1961,6 +1921,60 @@ Entrata in vigore
 1995
 1985
 1985
+
+23
+
+0.974.11
+
+Cooperazione economica e tecnica
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Ungheria
+Uruguay
+Uzbekistan
+Vanuatu
+Venezuela
+Vietnam
+Yemen
+Zambia
+Zimbabwe
+
+15 agosto
+24 dicembre
+26 aprile
+17 agosto
+28 gennaio
+6 maggio
+29 gennaio
+15 maggio
+21 giugno
+
+Entrata in vigore
+
+1983
+1980
+1994 A
+1987 A
+1983
+1983
+1982
+1981
+1985 A
+
+2 luglio
+21 giugno
+26 aprile
+17 agosto
+21 giugno
+19 luglio
+29 luglio
+21 giugno
+21 giugno
+
 1985
 1985
 1994
@@ -1971,25 +1985,10 @@ Entrata in vigore
 1985
 1985
 
-Riserve e dichiarazioni, vedi qui appresso.
-
-23
-
-0.974.11
-
-Cooperazione economica e tecnica
-
-Dichiarazioni
-Israele
-Il Governo dello Stato d’Israele, giusta l’articolo 21 paragrafo 2b) dell’Atto costitutivo, non applicherà la Convenzione sui privilegi e le immunità delle Nazioni Unite
-all’Organizzazione delle Nazioni Unite sullo sviluppo industriale.
-Italia
-Il Governo italiano applicherà, conformemente all’articolo 21 paragrafo 2b)
-dell’Atto costitutivo, la Convenzione sui privilegi e le immunità delle Nazioni Unite
-del 13 febbraio 1946.
-Il Governo italiano si riserva la possibilità di prendere in considerazione gli stipendi
-esenti da imposte, versati dall’Organizzazione delle Nazioni Unite sullo sviluppo
-industriale (ONUDI) ai suoi funzionari cittadini italiani o residenti stabilmente in
-Italia, per il calcolo dell’imposta da riscuotere sui redditi di altra provenienza.
+* Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
+consultare sul sito Internet dell’Organizzazione della Nazioni Unite:
+http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione trattati internazionali, 3003 Berna.
 
 24
