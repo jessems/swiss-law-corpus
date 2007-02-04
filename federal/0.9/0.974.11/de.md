@@ -4,8 +4,8 @@ sr: "0.974.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287"
 title: "Satzung der Organisation der Vereinten Nationen vom 8. April 1979 für industrielle Entwicklung (mit Anhängen)"
 lang: "de"
-version: "2004-06-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20040617/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20040617-de-pdf-a.pdf"
+version: "2007-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20070205/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20070205-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 20. Juni 19802
 Schweizerische Ratifikationsurkunde hinterlegt am 10. Februar 1981
 In Kraft getreten für die Schweiz am 21. Juni 1985
 
-(Stand am 31. August 2004)
+(Stand am 5. Februar 2007)
 
 Präambel
 Die Vertragsstaaten dieser Satzung,
@@ -36,9 +36,7 @@ dass es notwendig ist, eine gerechte und ausgewogene Wirtschafts- und Sozialordn
 durch Schaffung zweckmässiger und gerechter internationaler Wirtschaftsbeziehungen, durch wirksame soziale und wirtschaftliche Änderungen und durch Förderung
 der notwendigen strukturellen Änderungen in der Entwicklung der Weltwirtschaft,
 dass die Industrialisierung eine wirksame Wachstumshilfe ist, die entscheidende
-Bedeutung hat für die schnelle wirtschaftliche und soziale Entwicklung, insbesondere der Entwicklungsländer, für die Anhebung des Lebensstandards und der
-Lebensqualität der Völker aller Länder und für die Schaffung einer gerechten
-Wirtschafts- und Sozialordnung,
+Bedeutung hat für die schnelle wirtschaftliche und soziale Entwicklung, insbesondere der Entwicklungsländer, für die Anhebung des Lebensstandards und der Lebensqualität der Völker aller Länder und für die Schaffung einer gerechten Wirtschaftsund Sozialordnung,
 dass alle Länder das uneingeschränkte Recht auf Industrialisierung haben und dass
 jeder Industrialisierungsprozess den wesentlichen Zielen einer autarken und integrierten sozialökonomischen Entwicklung entsprechen muss und die notwendigen
 Änderungen herbeiführen sollte, die eine gerechte und echte Beteiligung aller Völker an der Industrialisierung ihrer Länder sicherstellen,
@@ -93,15 +91,16 @@ Aufgaben
 
 Die Organisation trifft ganz allgemein alle Massnahmen, die zur Verwirklichung der
 oben genannten Ziele notwendig und zweckmässig sind, und unternimmt im besonderen folgende Schritte:
-a)
 
 2
-
-Sie begünstigt und leistet, je nach Bedarf, Unterstützung für die Entwicklungsländer bei der Förderung und Beschleunigung ihrer Industrialisierung,
 
 UNIDO
 
 0.974.11
+
+a)
+
+Sie begünstigt und leistet, je nach Bedarf, Unterstützung für die Entwicklungsländer bei der Förderung und Beschleunigung ihrer Industrialisierung,
 insbesondere bei der Entwicklung, Erweiterung und Modernisierung ihrer
 Industrien;
 
@@ -154,19 +153,19 @@ entwickelten Binnen- und Inselländer sowie der von Wirtschaftskrisen und
 Naturkatastrophen am härtesten betroffenen Entwicklungsländer besondere
 Aufmerksamkeit, ohne die Interessen der anderen Entwicklungsländer aus
 dem Blick zu verlieren;
-
-j)
-
-sie fördert, begünstigt und unterstützt die Entwicklung, Auswahl, Anpassung, Weitergabe und Anwendung industrieller Technologien, wobei sie den
 3
 
 0.974.11
 
 Wirtschaftliche und technische Zusammenarbeit
 
+j)
+
+sie fördert, begünstigt und unterstützt die Entwicklung, Auswahl, Anpassung, Weitergabe und Anwendung industrieller Technologien, wobei sie den
 sozialökonomischen Bedingungen und den besonderen Bedürfnissen der
 betreffenden Industrie Rechnung trägt und die Weitergabe von Technologien
 der Industrie- an die Entwicklungsländer und auch zwischen den Entwicklungsländern selbst besonders berücksichtigt;
+
 k)
 
 sie organisiert und fördert industrielle Ausbildungsprogramme, die den Entwicklungsländern helfen sollen, technisches und sonstiges geeignetes Personal auszubilden, das auf verschiedenen Stufen für die beschleunigte industrielle Entwicklung benötigt wird;
@@ -215,26 +214,28 @@ Mitglieder
 
 Die Mitgliedschaft in der Organisation steht allen Staaten offen, die den Zielen und
 Grundsätzen der Organisation zustimmen:
-a)
 
 4
-
-Mitgliedstaaten der Vereinten Nationen oder einer ihrer Spezialorganisationen oder der Internationalen Atomenergie-Agentur können Mitglieder der
 
 0.974.11
 
 UNIDO
 
+a)
+
+Mitgliedstaaten der Vereinten Nationen oder einer ihrer Spezialorganisationen oder der Internationalen Atomenergie-Agentur können Mitglieder der
 Organisation werden, indem sie nach Artikel 24 und Artikel 25 Absatz 2
 Vertragsparteien dieser Satzung werden.
-b)
 
-Art. 4
+b)
 
 Andere als die unter Buchstabe a genannten Staaten können Mitglieder der
 Organisation werden, indem sie nach Artikel 24 Absatz 3 und Artikel 25
 Absatz 2 Buchstabe c Vertragsparteien dieser Satzung werden, nachdem ihre
 Aufnahme auf Empfehlung des Rates von der Konferenz mit Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder gebilligt wurde.
+
+Art. 4
+
 Beobachter
 
 1. Die Rechtsstellung eines Beobachters bei der Organisation wird auf Antrag den
@@ -610,8 +611,9 @@ können und die noch nicht nach den Absätzen 2 und 3 geprüft wurden, können v
 der Konferenz nur genehmigt werden, wenn ihnen ein vom Generaldirektor aufgestellter Kostenvoranschlag beigefügt ist. Entschliessungen, Beschlüsse oder Änderungen, die nach Ansicht des Generaldirektors mit Kosten verbunden sind, können
 von der Konferenz nicht genehmigt werden, bevor der Programm- und Haushaltsausschuss und danach der Rat, die zur gleichen Zeit wie die Konferenz tagen,
 Gelegenheit hatten, nach den Absätzen 2 und 3 tätig zu werden. Der Rat legt seine
-Beschlüsse der Konferenz vor. Die Genehmigung solcher Entschliessungen, Beschlüsse und Änderungen durch die Konferenz bedarf der Zweidrittelmehrheit aller
-Mitglieder.
+Beschlüsse der Konferenz vor. Die Genehmigung solcher Entschliessungen,
+Beschlüsse und Änderungen durch die Konferenz bedarf der Zweidrittelmehrheit
+aller Mitglieder.
 Art. 15
 
 Pflichtbeiträge
@@ -645,11 +647,9 @@ Fonds für industrielle Entwicklung
 Um die Mittel der Organisation zu mehren und ihre Fähigkeit zu verbessern, den
 Bedürfnissen der Entwicklungsländer schnell und flexibel zu entsprechen, verfügt
 die Organisation über einen Fonds für industrielle Entwicklung, der durch die in
-Artikel 16 vorgesehenen freiwilligen Beiträge an die Organisation und andere
-gegebenenfalls in der Finanzordnung der Organisation vorgesehene Einnahmen
-gespeist wird. Der Generaldirektor verwaltet den Fonds für industrielle Entwicklung
-gemäss den von der Konferenz oder vom Rat im Namen der Konferenz aufgestellten
-allgemeinen Richtlinien über den Betrieb des Fonds und gemäss der Finanzordnung
+Artikel 16 vorgesehenen freiwilligen Beiträge an die Organisation und andere gegebenenfalls in der Finanzordnung der Organisation vorgesehene Einnahmen gespeist
+wird. Der Generaldirektor verwaltet den Fonds für industrielle Entwicklung gemäss
+den von der Konferenz oder vom Rat im Namen der Konferenz aufgestellten allgemeinen Richtlinien über den Betrieb des Fonds und gemäss der Finanzordnung
 der Organisation.
 
 Kapitel V
@@ -1006,11 +1006,13 @@ Parteien ernstlich zu berücksichtigen haben.
 
 UNIDO
 
-Geltungsbereich der Satzung am 17. Juni 2004
+Geltungsbereich vom 5. Februar 20074
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+
+Inkrafttreten
 
 Afghanistan
 Ägypten
@@ -1026,7 +1028,7 @@ Bahamas
 Bahrain
 Bangladesch
 Barbados
-Belarus
+Belarus*
 Belgien
 Belize
 Benin
@@ -1035,13 +1037,13 @@ Bolivien
 Bosnien und Herzegowina
 Botsuana
 Brasilien
-Bulgarien
+Bulgarien*
 Burkina Faso
 Burundi
 Chile
 China
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Deutschland
 Dominica
@@ -1052,187 +1054,160 @@ El Salvador
 Eritrea
 Fidschi
 Finnland
-Frankreich
-Gabun
-Gambia
 
-9. September
+9. September 1981
 9. Januar
+1981
 19. April
-6. November
-9. August
-4. Mai
-6. März
-12. Mai
-23. November
-23. Februar
-13. November
-4. April
-5. November
-30. Mai
-17. Juni
-18. November
-27. Februar
-3. März
-25. Oktober
-9. Januar
-1. Oktober
-21. Juni
-10. Dezember
-5. Juni
-9. Juli
-9. August
-12. November
-14. Februar
-26. Oktober
-4. November
-27. Mai
-13. Juli
-8. Juni
-29. März
-20. August
-15. April
-29. Januar
-20. Juni
-21. Dezember
-5. Juni
-30. März
-1. Februar
-12. Juni
-
-In-Kraft-Treten
-
-1981
-1981
 1988 B
-1980
+6. November 1980
+9. August
 1985
+4. Mai
 1984
+6. März
 1981
-1992 B
-1993 B
-1981
-1986 B
-1986 B
-1980
-1980
-1985
-1981
-1986 B
-1983
-1983
-1981
-1992 B
-1985 B
-1980
-1985
-1982
-1982
-1981
-1980
-1987
-1981
-1981
-1983
-1982
-1983
-1991
-1982
-1988
-1995 B
-1981
-1981
-1982
-1982
-1986 B
-
-21. Juni
-21. Juni
-19. April
-21. Juni
-9. August
-20. Januar
-21. Juni
 12. Mai
-23. November
-21. Juni
-13. November
+1992 B
+23. November 1993 B
+23. Februar
+1981
+13. November 1986 B
 4. April
-28. Juni
-21. Juni
-21. Juni
-21. Juni
+1986 B
+5. November 1980
+30. Mai
+1980
+17. Juni
+1985
+18. November 1981
 27. Februar
-8. August
-23. August
-21. Juni
+1986 B
+3. März
+1983
+25. Oktober
+1983
+9. Januar
+1981
 1. Oktober
+1992 B
 21. Juni
-21. Juni
-21. Juni
-16. Juli
+1985 B
+10. Dezember 1980
+5. Juni
+1985
+9. Juli
+1982
 9. August
-21. Juni
-21. Juni
+1982
+12. November 1981
+14. Februar
+1980
 26. Oktober
-21. Juni
-21. Juni
-21. Juni
-27. November
-21. Juni
-20. August
-21. Juni
-29. Januar
-20. Juni
-30. Dezember
-21. Juni
-21. Juni
-6. August
-12. Juni
-
-1985
-1985
-1988
-1985
-1985
-1986
-1985
-1992
-1993
-1985
-1986
-1986
-1985
-1985
-1985
-1985
-1986
-1985
-1985
-1985
-1992
-1985
-1985
-1985
-1985
-1985
-1985
-1985
 1987
-1985
-1985
-1985
-1985
-1985
+4. November 1981
+27. Mai
+1981
+13. Juli
+1983
+8. Juni
+1982
+29. März
+1983
+20. August
 1991
-1985
+15. April
+1982
+29. Januar
 1988
-1995
+20. Juni
+1995 B
+21. Dezember 1981
+5. Juni
+1981
+
+21. Juni
 1985
+21. Juni
 1985
+19. April
+1988
+21. Juni
 1985
+9. August
 1985
+20. Januar
 1986
+21. Juni
+1985
+12. Mai
+1992
+23. November 1993
+21. Juni
+1985
+13. November 1986
+4. April
+1986
+28. Juni
+1985
+21. Juni
+1985
+21. Juni
+1985
+21. Juni
+1985
+27. Februar
+1986
+8. August
+1985
+23. August
+1985
+21. Juni
+1985
+1. Oktober
+1992
+21. Juni
+1985
+21. Juni
+1985
+21. Juni
+1985
+16. Juli
+1985
+9. August
+1985
+21. Juni
+1985
+21. Juni
+1985
+26. Oktober
+1987
+21. Juni
+1985
+21. Juni
+1985
+21. Juni
+1985
+27. November 1985
+21. Juni
+1985
+20. August
+1991
+21. Juni
+1985
+29. Januar
+1988
+20. Juni
+1995
+30. Dezember 1985
+21. Juni
+1985
+
+4
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
 21
 
 0.974.11
@@ -1244,6 +1219,11 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+Frankreich
+Gabun
+Gambia
 Georgien
 Ghana
 Grenada
@@ -1281,202 +1261,182 @@ Korea (Süd-)
 Kroatien
 Kuba
 Kuwait
-Laos
+Laos*
 Lesotho
 Libanon
 Liberia
 Libyen
-Litauen
-Luxemburg
-Madagaskar
 
+30. März
+1982
+1. Februar
+1982
+12. Juni
+1986 B
 30. Oktober
+1992 B
 8. Februar
+1982
 16. Januar
+1986 B
 10. Juni
+1983
 8. Juli
+1983
 23. Juni
+1980
 17. März
+1983
 17. Juli
+1984
 9. Juli
+1982
 3. März
+1983
 21. Januar
-10. November
+1980
+10. November 1980
 23. Januar
+1981
 9. August
+1985
 17. Juli
-25. November
+1984
+25. November 1983
 25. März
-10. Dezember
+1985
+10. Dezember 1982
 3. Juni
+1980
 29. Januar
+1982
 30. August
-18. September
+1982
+18. September 1995 B
 18. August
-27. November
+1981
+27. November 1984
 3. Juni
-9. Dezember
-13. November
+1997 B
+9. Dezember 1985 B
+13. November 1981
 8. April
-25. November
+1993 B
+25. November 1981
 10. Mai
+1985
 16. Mai
+1983
 9. Juli
-14. September
-30. Dezember
+1982
+14. September 1981
+30. Dezember 1980
 2. Juni
+1992 B
 16. März
+1981
 7. April
+1982
 3. Juni
+1980
 18. Juni
+1981
 2. August
+1983
 10. Mai
+1990
 29. Januar
-17. Oktober
-9. September
-18. Januar
+1981
+
+21. Juni
+1985
+6. August
+1985
+12. Juni
+1986
+30. Oktober
+1992
+30. Juli
+1985
+16. Januar
+1986
+21. Juni
+1985
+21. Juni
+1985
+21. Juni
+1985
+21. Juni
+1985
+19. Juli
+1985
+5. August
+1985
+21. Juni
+1985
+21. Juni
+1985
+21. Juni
+1985
+27. Juni
+1985
+9. August
+1985
+21. Juni
+1985
+21. Juni
+1985
+21. Juni
+1985
+21. Juni
+1985
+21. Juni
+1985
+29. Juli
+1985
+29. Oktober
+1985
+18. September 1995
+21. Juni
+1985
+21. Juni
+1985
+3. Juni
+1997
+9. Dezember 1985
+21. Juni
+1985
+8. April
+1993
+30. Juli
+1985
+9. Januar
+1986
+12. Juli
+1985
+8. Juli
+1985
+24. Juni
+1985
+21. Juni
+1985
+2. Juni
+1992
+21. Juni
+1985
+30. Juli
+1985
+3. September 1985
+21. Juni
+1985
+6. August
+1985
+10. Mai
+1990
+8. August
+1985
 
 22
-
-In-Kraft-Treten
-
-1992 B
-1982
-1986 B
-1983
-1983
-1980
-1983
-1984
-1982
-1983
-1980
-1980
-1981
-1985
-1984
-1983
-1985
-1982
-1980
-1982
-1982
-1995 B
-1981
-1984
-1997 B
-1985 B
-1981
-1993 B
-1981
-1985
-1983
-1982
-1981
-1980
-1992 B
-1981
-1982
-1980
-1981
-1983
-1990
-1981
-1991 B
-1983
-1980
-
-30. Oktober
-30. Juli
-16. Januar
-21. Juni
-21. Juni
-21. Juni
-21. Juni
-19. Juli
-5. August
-21. Juni
-21. Juni
-21. Juni
-27. Juni
-9. August
-21. Juni
-21. Juni
-21. Juni
-21. Juni
-21. Juni
-29. Juli
-29. Oktober
-18. September
-21. Juni
-21. Juni
-3. Juni
-9. Dezember
-21. Juni
-8. April
-30. Juli
-9. Januar
-12. Juli
-8. Juli
-24. Juni
-21. Juni
-2. Juni
-21. Juni
-30. Juli
-3. September
-21. Juni
-6. August
-10. Mai
-8. August
-17. Oktober
-21. Juni
-21. Juni
-
-1992
-1985
-1986
-1985
-1985
-1985
-1985
-1985
-1985
-1985
-1985
-1985
-1985
-1985
-1985
-1985
-1985
-1985
-1985
-1985
-1985
-1995
-1985
-1985
-1997
-1985
-1985
-1993
-1985
-1986
-1985
-1985
-1985
-1985
-1992
-1985
-1985
-1985
-1985
-1985
-1990
-1985
-1991
-1985
-1985
 
 0.974.11
 
@@ -1487,234 +1447,219 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+Litauen
+Luxemburg
+Madagaskar
 Malawi
-30. Mai
 Malaysia
-28. Juli
 Malediven
-10. Mai
 Mali
-24. Juli
 Malta
-4. November
 Marokko
-30. Juli
 Mauretanien
-29. Juni
 Mauritius
-9. Dezember
 Mazedonien
-27. Mai
 Mexiko
-21. Januar
 Moldau
-1. Juni
 Monaco
-23. Januar
-Mongolei
-3. Juni
+Mongolei*
+Montenegro
 Mosambik
-14. Dezember
 Myanmar
-12. April
 Namibia
-21. Februar
 Nepal
-6. Dezember
 Neuseeland
-19. Juli
 Cook-Inseln
-19. Juli
 Niue
-19. Juli
 Nicaragua
-28. März
 Niederlande
-10. Oktober
+Aruba
 Niederländische Antillen
-10. Oktober
 Niger
-22. August
 Nigeria
-19. Dezember
 Norwegen
-13. Februar
 Oman
-6. Juli
 Österreich
-14. Mai
 Pakistan
-29. Oktober
 Panama
-23. Juli
 Papua-Neuguinea
-10. September
 Paraguay
-2. Dezember
 Peru
-13. September
 Philippinen
-7. Januar
 Polen
-5. März
 Portugal
-21. Mai
 Ruanda
-18. Januar
 Rumänien
-28. November
 Russland
-22. Mai
 Sambia
-15. Mai
-St. Kitts und Nevis
-11. Dezember
-St. Lucia
-11. August
-St. Vincent und die Grenadinen 30. März
-São Tomé und Príncipe
-22. Februar
-Saudi-Arabien
-21. Juni
 
-In-Kraft-Treten
-
+17. Oktober
+1991 B
+9. September 1983
+18. Januar
 1980
+30. Mai
 1980
-1988 B
-1981
-1982
-1985
-1981
-1981
-1993 B
+28. Juli
 1980
-1993 B
-2003 B
-1985
-1983
-1990 B
-1986 B
-1983
-1985
-1985
-1981
-1980
-1980
-1980
-1980
-1980
-1981
-1981
-1981
-1979
-1980
-1986
-1981
-1982
-1980
-1985
-1984
-1983
-1980
-1985
-1981
-1985 B
-1982
-1987 B
-1985
-1985 B
-
-19. Juli
-21. Juni
 10. Mai
-17. Juli
-21. Juni
+1988 B
+24. Juli
+1981
+4. November 1982
 30. Juli
-9. August
-21. Juni
+1985
+29. Juni
+1981
+9. Dezember 1981
 27. Mai
-21. Juni
+1993 B
+21. Januar
+1980
 1. Juni
+1993 B
 23. Januar
-21. Juni
-13. November
+2003 B
+3. Juni
+1985
+22. November 2006 B
+14. Dezember 1983
 12. April
+1990 B
 21. Februar
-8. August
+1986 B
+6. Dezember 1983
 19. Juli
+1985
 19. Juli
+1985
 19. Juli
-1. Juli
-21. Juni
-21. Juni
-21. Juni
-21. Juni
-21. Juni
-21. Juni
-21. Juni
-21. Juni
-21. Juni
-10. September
-18. Juli
-21. Juni
-21. Juni
-21. Juni
-21. Juni
-21. Juni
-21. Juni
-21. Juni
-21. Juni
-11. Dezember
-19. November
-30. März
-14. April
-21. Juni
+1981
+28. März
+1980
+10. Oktober
+1980
+24. Dezember 1985
+10. Oktober
+1980
+22. August
+1980
+19. Dezember 1980
+13. Februar
+1981
+6. Juli
+1981
+14. Mai
+1981
+29. Oktober
+1979
+23. Juli
+1980
+10. September 1986
+2. Dezember 1981
+13. September 1982
+7. Januar
+1980
+5. März
+1985
+21. Mai
+1984
+18. Januar
+1983
+28. November 1980
+22. Mai
+1985
+15. Mai
+1981
 
+17. Oktober
+1991
+21. Juni
 1985
+21. Juni
 1985
+19. Juli
+1985
+21. Juni
+1985
+10. Mai
 1988
+17. Juli
 1985
+21. Juni
 1985
+30. Juli
 1985
+9. August
 1985
+21. Juni
 1985
+27. Mai
 1993
+21. Juni
 1985
+1. Juni
 1993
+23. Januar
 2003
+21. Juni
 1985
-1985
+22. November 2006
+13. November 1985
+12. April
 1990
+21. Februar
 1986
+8. August
 1985
+19. Juli
 1985
+19. Juli
 1985
+19. Juli
 1985
+1. Juli
 1985
+21. Juni
 1985
-1985
-1985
-1985
-1985
-1985
-1985
-1985
-1985
+1. Januar
 1986
+21. Juni
 1985
+21. Juni
 1985
+21. Juni
 1985
+21. Juni
 1985
+21. Juni
 1985
+21. Juni
 1985
+21. Juni
 1985
+21. Juni
 1985
+10. September 1986
+18. Juli
 1985
+21. Juni
 1985
+21. Juni
 1985
-1987
-1986
+21. Juni
+1985
+21. Juni
+1985
+21. Juni
+1985
+21. Juni
+1985
+21. Juni
+1985
+21. Juni
 1985
 23
 
@@ -1727,10 +1672,14 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+São Tomé und Príncipe
+Saudi-Arabien
 Schweden
 Schweiz
 Senegal
-Serbien und Montenegro
+Serbien
 Seychellen
 Sierra Leone
 Simbabwe
@@ -1739,6 +1688,9 @@ Slowenien
 Somalia
 Spanien
 Sri Lanka
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
 Südafrika
 Sudan
 Suriname
@@ -1757,7 +1709,7 @@ Tunesien
 Türkei
 Turkmenistan
 Uganda
-Ukraine
+Ukraine*
 Ungarn
 Uruguay
 Usbekistan
@@ -1765,202 +1717,204 @@ Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
 Vereinigtes Königreich
+
+22. Februar
+1985
+21. Juni
+1985 B
+28. Juli
+1980
+10. Februar
+1981
+24. Oktober
+1983
+6. Dezember 2000 B
+21. April
+1982
+7. März
+1983
+21. Juni
+1985 B
+20. Januar
+1993 B
+11. Juni
+1992 B
+20. November 1981
+21. September 1981
+25. September 1981
+11. Dezember 1985 B
+11. August
+1982
+30. März
+1987 B
+24. Oktober
+2000 B
+30. September 1981
+8. Oktober
+1981
+19. August
+1981
+6. Dezember 1982
+9. Juni
+1993 B
+3. Oktober
+1980
+29. Januar
+1981
+31. Juli
+2003 B
+8. September 1981
+13. August
+1986 B
+2. Mai
+1980
+22. August
+1991
+22. Januar
+1993 B
+2. Februar
+1981
+5. Mai
+1982
+16. Februar
+1995 B
+23. März
+1983
+10. Juni
+1985
+15. August
+1983
+24. Dezember 1980
+26. April
+1994 B
+17. August
+1987 B
+28. Januar
+1983
+4. Dezember 1981
+7. Juli
+1983
+
+14. April
+1986
+21. Juni
+1985
+21. Juni
+1985
+21. Juni
+1985
+21. Juni
+1985
+6. Dezember 2000
+19. August
+1985
+15. August
+1985
+21. Juni
+1985
+20. Januar
+1993
+11. Juni
+1992
+15. November 1985
+21. Juni
+1985
+21. Juni
+1985
+11. Dezember 1985
+19. November 1985
+30. März
+1987
+24. Oktober
+2000
+28. Juni
+1985
+24. Dezember 1985
+3. April
+1986
+21. Juni
+1985
+9. Juni
+1993
+21. Juni
+1985
+21. Juni
+1985
+31. Juli
+2003
+25. Juni
+1985
+13. August
+1986
+15. Juli
+1985
+22. August
+1991
+22. Januar
+1993
+21. Juni
+1985
+21. Juni
+1985
+16. Februar
+1995
+5. Dezember 1985
+21. Juni
+1985
+2. Juli
+1985
+21. Juni
+1985
+26. April
+1994
+17. August
+1987
+21. Juni
+1985
+1. August
+1985
+21. Juni
+1985
+
+24
+
+0.974.11
+
+UNIDO
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
 Vietnam
 Zentralafrikanische Republik
 Zypern
 
-28. Juli
-10. Februar
-24. Oktober
-6. Dezember
-21. April
-7. März
-21. Juni
-20. Januar
-11. Juni
-20. November
-21. September
-25. September
-24. Oktober
-30. September
-8. Oktober
-19. August
-6. Dezember
-9. Juni
-3. Oktober
-29. Januar
-31. Juli
-8. September
-13. August
-2. Mai
-22. August
-22. Januar
-2. Februar
-5. Mai
-16. Februar
-23. März
-10. Juni
-15. August
-24. Dezember
-26. April
-17. August
-28. Januar
-4. Dezember
-7. Juli
 6. Mai
 8. Januar
 28. April
 
 *
 
-24
+Inkrafttreten
 
-Vorbehalte und Erklärungen siehe hiernach.
-
-In-Kraft-Treten
-
-1980
-1981
-1983
-2000 B
-1982
-1983
-1985 B
-1993 B
-1992 B
-1981
-1981
-1981
-2000 B
-1981
-1981
-1981
-1982
-1993 B
-1980
-1981
-2003 B
-1981
-1986 B
-1980
-1991
-1993 B
-1981
-1982
-1995 B
-1983
-1985
-1983
-1980
-1994 B
-1987 B
-1983
-1981
-1983
 1983
 1982
 1983
 
-21. Juni
-21. Juni
-21. Juni
-6. Dezember
-19. August
-15. August
-21. Juni
-20. Januar
-11. Juni
-15. November
-21. Juni
-21. Juni
-24. Oktober
-28. Juni
-24. Dezember
-3. April
-21. Juni
-9. Juni
-21. Juni
-21. Juni
-31. Juli
-25. Juni
-13. August
-15. Juli
-22. August
-22. Januar
-21. Juni
-21. Juni
-16. Februar
-5. Dezember
-21. Juni
-2. Juli
-21. Juni
-26. April
-17. August
-21. Juni
-1. August
-21. Juni
 19. Juli
 9. Januar
 21. Juni
 
 1985
-1985
-1985
-2000
-1985
-1985
-1985
-1993
-1992
-1985
-1985
-1985
-2000
-1985
-1985
-1986
-1985
-1993
-1985
-1985
-2003
-1985
-1986
-1985
-1991
-1993
-1985
-1985
-1995
-1985
-1985
-1985
-1985
-1994
-1987
-1985
-1985
-1985
-1985
 1986
 1985
 
-UNIDO
-
-0.974.11
-
-Erklärungen
-Israel
-In Übereinstimmung mit Artikel 21 Absatz 2 Buchstabe b der genannten Satzung
-wird die Regierung des Staates Israel das Übereinkommen über die Vorrechte und
-Immunitäten der Vereinten Nationen nicht auf die Organisation der Vereinten
-Nationen für industrielle Entwicklung anwenden.
-Italien
-Gemäss Artikel 21 Absatz 2 Buchstabe b der Satzung wird die italienische Regierung das Übereinkommen über die Vorrechte und Immunitäten der Vereinten Nationen vom 13. Februar 1946 anwenden.
-Die italienische Regierung behält sich die Möglichkeit vor, die von der Organisation
-der Vereinten Nationen für industrielle Entwicklung (UNIDO) an ihre Beamten
-italienischer Staatsbürgerschaft oder mit Wohnsitz in Italien ausgerichteten steuerfreien Bezüge für die Berechnung des steuerbaren Betrages heranzuziehen, der für
-die Einkünfte aus anderen Quellen erhoben wird.
+Vorbehalte und Erklärungen
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
+http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 25
 
