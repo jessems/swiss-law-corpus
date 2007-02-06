@@ -4,8 +4,8 @@ sr: "0.191.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/918_960_876"
 title: "Fakultativprotokoll vom 24. April 1963 zum Wiener Übereinkommen über konsularische Beziehungen betreffend die obligatorische Beilegung von Streitigkeiten"
 lang: "de"
-version: "2004-02-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/918_960_876/20040213/de/pdf-a/fedlex-data-admin-ch-eli-cc-1968-918_960_876-20040213-de-pdf-a.pdf"
+version: "2007-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/918_960_876/20070207/de/pdf-a/fedlex-data-admin-ch-eli-cc-1968-918_960_876-20070207-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 18. Dezember 19642
 Schweizerische Ratifikationsurkunde hinterlegt am 3. Mai 1965
 In Kraft getreten für die Schweiz am 19. März 1967
 
-(Stand am 16. März 2004)
+(Stand am 7. Februar 2007)
 
 Die Vertragsstaaten dieses Protokolls und des Wiener Übereinkommens über konsularische Beziehungen3, im folgenden als «Übereinkommen» bezeichnet, das von der
 vom 4. März bis zum 22. April 1963 in Wien abgehaltenen Konferenz der Vereinten
@@ -120,11 +120,13 @@ Geschehen zu Wien am vierundzwanzigsten April neunzehnhundertdreiundsechzig.
 
 Konsularische Beziehungen
 
-Geltungsbereich des Protokolls am 13. Februar 2004
+Geltungsbereich am 7. Februar 20074
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+
+Inkrafttreten
 
 Australien
 Belgien
@@ -166,189 +168,157 @@ Panama
 Paraguay
 Philippinen
 Schweden
-Schweiz
-Senegal
-Seychellen
 
 12. Februar
-9. September
+1973 B
+9. September 1970
 11. Juli
+1989 B
 11. August
-15. November
-7. September
+1964
+15. November 1972
+7. September 1971
 4. März
+1964
 21. Oktober
+1991 B
 2. Juli
-31. Dezember
+1980
+31. Dezember 1970
 23. Februar
-28. November
+1965
+28. November 1977 B
 5. Juni
+1975 B
 1. Juni
+1978 B
 25. Juni
+1969
 3. Oktober
+1983 B
 1. Juli
+1965 B
 7. März
+1977 B
 9. August
+1973 B
 18. Mai
+1966
 8. März
+1972
 17. Februar
+1967 B
 23. Februar
+1981 B
 13. Mai
+1970 B
 15. März
-28. September
-10. September
+2002 B
+28. September 1965 B
+10. September 1974 B
 9. Januar
-17. Dezember
-17. Dezember
-17. Dezember
+1990 B
+17. Dezember 1985 B
+17. Dezember 1985
+17. Dezember 1985
 21. Juni
+1978
 13. Februar
+1980
 31. Mai
+1974 B
 12. Juni
+1969
 29. März
+1976 B
 28. August
-23. Dezember
-15. November
+1967
+23. Dezember 1969 B
+15. November 1965
 19. März
-3. Mai
-29. April
-29. Mai
+1974
+
+14. März
+1973
+9. Oktober
+1970
+10. August
+1989
+19. März
+1967
+15. Dezember 1972
+7. Oktober
+1971
+19. März
+1967
+20. November 1991
+1. August
+1980
+30. Januar
+1971
+19. März
+1967
+28. Dezember 1977
+5. Juli
+1975
+1. Juli
+1978
+25. Juli
+1969
+2. November 1983
+19. März
+1967
+6. April
+1977
+8. September 1973
+19. März
+1967
+7. April
+1972
+19. März
+1967
+25. März
+1981
+12. Juni
+1970
+14. April
+2002
+19. März
+1967
+10. Oktober
+1974
+8. Februar
+1990
+16. Januar
+1986
+16. Januar
+1986
+16. Januar
+1986
+21. Juli
+1978
+14. März
+1980
+30. Juni
+1974
+12. Juli
+1969
+28. April
+1976
+27. September 1967
+22. Januar
+1970
+19. März
+1967
+18. April
+1974
 
 4
 
-In-Kraft-Treten
+4
 
-1973 B
-1970
-1989 B
-1964
-1972
-1971
-1964
-1991 B
-1980
-1970
-1965
-1977 B
-1975 B
-1978 B
-1969
-1983 B
-1965 B
-1977 B
-1973 B
-1966
-1972
-1967 B
-1981 B
-1970 B
-2002 B
-1965 B
-1974 B
-1990 B
-1985 B
-1985
-1985
-1978
-1980
-1974 B
-1969
-1976 B
-1967
-1969 B
-1965
-1974
-1965
-1966 B
-1979 B
-
-14. März
-9. Oktober
-10. August
-19. März
-15. Dezember
-7. Oktober
-19. März
-20. November
-1. August
-30. Januar
-19. März
-28. Dezember
-5. Juli
-1. Juli
-25. Juli
-2. November
-19. März
-6. April
-8. September
-19. März
-7. April
-19. März
-25. März
-12. Juni
-14. April
-19. März
-10. Oktober
-8. Februar
-16. Januar
-16. Januar
-16. Januar
-21. Juli
-14. März
-30. Juni
-12. Juli
-28. April
-27. September
-22. Januar
-19. März
-18. April
-19. März
-19. März
-28. Juni
-
-1973
-1970
-1989
-1967
-1972
-1971
-1967
-1991
-1980
-1971
-1967
-1977
-1975
-1978
-1969
-1983
-1967
-1977
-1973
-1967
-1972
-1967
-1981
-1970
-2002
-1967
-1974
-1990
-1986
-1986
-1986
-1978
-1980
-1974
-1969
-1976
-1967
-1970
-1967
-1974
-1967
-1967
-1979
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.191.021
 
@@ -359,51 +329,45 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Schweiz
+3. Mai
+1965
+Senegal
+29. April
+1966 B
+Seychellen
+29. Mai
+1979 B
 Slowakei
 27. April
+1999 B
 Suriname
-11. September
+11. September 1980 B
 Ungarn
-8. Dezember
-Vereinigte Staaten
-24. November
+8. Dezember 1989 B
 Vereinigtes Königreich
 9. Mai
-Assoziierte Staaten
-(Antigua Dominica
-Grenada, St. Christoph
-und Nevis, Anguilla,
-St. Lucia und St. Vincent) 9. Mai
-Gebiete unter territorialer
-Souveränität des
-Vereinigten Königreichs 9. Mai
-
-In-Kraft-Treten
-
-1999 B
-1980 B
-1989 B
-1969
+1972
+Gebiete unter territorialer Souveränität des Vereinigten Königreichs
+9. Mai
 1972
 
+Inkrafttreten
+
+19. März
+19. März
+28. Juni
 27. Mai
 11. Oktober
 7. Januar
-24. Dezember
 8. Juni
 
+1967
+1967
+1979
 1999
 1980
 1990
-1969
-1972
-
-1972
-
-8. Juni
-
-1972
-
 1972
 
 8. Juni
