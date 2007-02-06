@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "731.250.1"
 title: "Règlement d'utilisation du fonds cantonal des eaux"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/60350/fr"
+version: "2007-02-07"
+source: "https://www.lexfind.ch/tolv/60352/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11420"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 d'utilisation du fonds cantonal des eaux
 
 Etat au
-24 mai 2006
+7 février 2007
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le fonds cantonal des eaux, du 23 juin 19991);
@@ -28,7 +28,6 @@ vu la loi sur les subventions, du 1er février 19994);
 sur la proposition du conseiller d'Etat, chef du Département de la gestion du
 territoire,
 arrête:
-
 CHAPITRE PREMIER
 Dispositions générales
 Buts
@@ -70,7 +69,6 @@ Le SCPE est l'organe d'exécution du département.
 Le financement des études et des frais de fonctionnement du service dans les
 domaines de l'adduction d'eau et dans celui des eaux usées, en particulier les
 activités en relation avec la surveillance des stations d'épuration des eaux
-
 FO 1999 No 93
 1)
 RSN 731.250
@@ -555,12 +553,11 @@ géomatiques qui en découlent ................................................
 
 20%
 
-d)
-
 l'étude du concept d'évacuation et les avant-projets ...............
+
 30%
 
-3. Collecteurs situés hors de la zone à bâtir:
+d)
 
 11)
 
@@ -569,6 +566,7 @@ l'étude du concept d'évacuation et les avant-projets ...............
 Teneur selon A du 6 septembre 2000 (FO 2000 N° 69)
 
 731.250.1
+3. Collecteurs situés hors de la zone à bâtir:
 a)
 
 reliant un périmètre des égouts à un autre périmètre ou à
@@ -631,7 +629,13 @@ Exceptionnellement, une subvention complémentaire peut être accordée aux
 communes qui doivent supporter des frais particulièrement élevés; toutefois, la
 subvention cantonale ne peut être supérieure à 60% des frais ou la somme
 des subventions fédérales et cantonales à 90%.
-Art. 3012)
+Installation
+d’intérêt cantonal
+
+Art. 3012) Lorsqu’une installation ou un ouvrage dessert l’ensemble des
+communes du canton, son coût de construction peut être subventionné à
+100%.
+
 Dépenses ne
 donnant pas lieu à
 subvention
@@ -648,16 +652,18 @@ e) les recherches d'eau potable entreprises sans base scientifique suffisante;
 f) les groupes de pompage avec chaudron de compensation;
 g) les conduites, ouvrages et véhicules destinés à l'utilisation des boues et des
 gaz en dehors de STEP;
-h) les installations de transport et d'utilisation de la chaleur ou de l'énergie
-produite par les usines d'incinération ou les STEP.
 
 12)
 
-Abrogé par A du 6 septembre 2000 (FO 2000 N° 69)
+Abrogé par A du 6 septembre 2000 (FO 2000 N° 69), réintroduit par A du 7 février 2007 (FO
+2007 N° 12)
 
 7
 
 731.250.1
+h) les installations de transport et d'utilisation de la chaleur ou de l'énergie
+produite par les usines d'incinération ou les STEP.
+
 CHAPITRE 4
 Dispositions finales
 Dispositions
