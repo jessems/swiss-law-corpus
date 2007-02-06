@@ -4,8 +4,8 @@ sr: "0.191.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/918_960_876"
 title: "Protocole de signature facultative du 24 avril 1963 à la Convention de Vienne sur les relations consulaires, concernant le règlement obligatoire des différends"
 lang: "fr"
-version: "2004-02-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/918_960_876/20040213/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1968-918_960_876-20040213-fr-pdf-a.pdf"
+version: "2007-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/918_960_876/20070207/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1968-918_960_876-20070207-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 18 décembre 19641
 Instrument de ratification déposé par la Suisse le 3 mai 1965
 Entré en vigueur pour la Suisse le 19 mars 1967
 
-(Etat le 16 mars 2004)
+(Etat le 7 février 2007)
 
 Les Etats parties au présent Protocole et à la Convention de Vienne sur les relations
 consulaires2, ci-après dénommée «la Convention», qui a été adoptée par la Conférence des Nations Unies tenue à Vienne du 4 mars au 22 avril 1963,
@@ -123,7 +123,7 @@ Fait à Vienne, le vingt-quatre avril mil neuf cent soixante-trois.
 
 Relations consulaires
 
-Champ d’application du protocole le 13 février 2004
+Champ d'application le 7 février 20073
 Etats parties
 
 Ratification
@@ -138,7 +138,6 @@ Burkina Faso
 Corée (Sud)
 Danemark
 Estonie
-Etats-Unis
 Finlande
 France
 Gabon
@@ -180,7 +179,6 @@ République dominicaine
 7 mars
 15 novembre
 21 octobre
-24 novembre
 2 juillet
 31 décembre
 23 février
@@ -213,6 +211,8 @@ République dominicaine
 15 novembre
 4 mars
 
+3
+
 4
 
 Entrée en vigueur
@@ -226,7 +226,6 @@ Entrée en vigueur
 1977 A
 1972
 1991 A
-1969
 1980
 1970
 1965
@@ -268,7 +267,6 @@ Entrée en vigueur
 6 avril
 15 décembre
 20 novembre
-24 décembre
 1er août
 30 janvier
 19 mars
@@ -310,7 +308,6 @@ Entrée en vigueur
 1977
 1972
 1991
-1969
 1980
 1971
 1967
@@ -343,6 +340,9 @@ Entrée en vigueur
 1967
 1967
 
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+
 0.191.021
 
 Règlement obligaroire des différends – Protocole
@@ -352,43 +352,33 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Royaume-Uni
-9 mai
-Etats associés (Antigua,
-Dominique, Grenade,
-Saint-Christophe-et-Nevis,
-Anguilla, Sainte-Lucie et
-Saint-Vincent)
-9 mai
-Territoires sous la souveraineté territoriale du
-Royaume-Uni
-9 mai
-Sénégal
-29 avril
-Seychelles
-29 mai
-Slovaquie
-27 avril
-Suède
-19 mars
-Suisse
-3 mai
-Suriname
-11 septembre
-
 Entrée en vigueur
 
+Royaume-Uni
+Territoires sous la souveraineté
+territoriale du Royaume-Uni
+Sénégal
+Seychelles
+Slovaquie
+Suède
+Suisse
+Suriname
+
+9 mai
+
 1972
 
 8 juin
 
 1972
 
-1972
-
-8 juin
-
-1972
+9 mai
+29 avril
+29 mai
+27 avril
+19 mars
+3 mai
+11 septembre
 
 1972
 1966 A

@@ -4,8 +4,8 @@ sr: "0.191.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/918_960_876"
 title: "Protocollo di firma facoltativa del 24 aprile 1963 alla Convenzione di Vienna sulle relazioni consolari, concernente il regolamento obbligatorio delle controversie"
 lang: "it"
-version: "2004-02-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/918_960_876/20040213/it/pdf-a/fedlex-data-admin-ch-eli-cc-1968-918_960_876-20040213-it-pdf-a.pdf"
+version: "2007-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/918_960_876/20070207/it/pdf-a/fedlex-data-admin-ch-eli-cc-1968-918_960_876-20070207-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 18 dicembre 19642
 Istrumento di ratificazione depositato dalla Svizzera il 3 maggio 1965
 Entrato in vigore per la Svizzera il 19 marzo 1967
 
-(Stato 16 marzo 2004)
+(Stato 7 febbraio 2007)
 
 Gli Stati Parti al presente Protocollo e alla Convenzione di Vienna sulle relazioni
 consolari3, chiamata appresso «Convenzione», approvata dalla Conferenza delle
@@ -91,7 +91,7 @@ sia entrato in vigore conformemente al paragrafo 1, esso entrerà in vigore il t
 
 2
 
-Regolamento obbligatorio delle controversie – Protocollo
+Regolamento obbligatorio delle controversie – Prot.
 
 0.191.021
 
@@ -112,7 +112,7 @@ il giorno in cui il presente Protocollo entrerà in vigore conformemente
 all’articolo VIII.
 
 Art. X
-L’originale del presente Protocollo, i cui testi inglese, cinese, spagnuolo, francese,
+L’originale del presente Protocollo, i cui testi inglese, cinese, spagnolo, francese,
 russo fanno parimente fede, sarà depositato presso il Segretario generale dell’Organizzazione delle Nazioni Unite, che ne invierà copia, certificata conforme, a tutti gli
 Stati menzionati nell’articolo V.
 In fede di che, i plenipotenziari sottoscritti, a ciò debitamente autorizzati dai loro
@@ -126,7 +126,7 @@ Fatto a Vienna, il ventiquattro aprile millenovecentosessantatre.
 
 Relazioni consolari
 
-Campo d'applicazione del protocollo il 13 febbraio 2004
+Campo d'applicazione il 7 febbraio 20074
 Stati partecipanti
 
 Ratifica
@@ -139,6 +139,7 @@ Bulgaria
 Burkina Faso
 Corea (Sud)
 Danimarca
+Dominicana, Repubblica
 Estonia
 Filippine
 Finlandia
@@ -169,7 +170,6 @@ Antille olandesi
 Aruba
 Pakistan
 Panama
-Paraguay
 
 12 febbraio
 12 giugno
@@ -178,6 +178,7 @@ Paraguay
 11 agosto
 7 marzo
 15 novembre
+4 marzo
 21 ottobre
 15 novembre
 2 luglio
@@ -208,7 +209,8 @@ Paraguay
 17 dicembre
 29 marzo
 28 agosto
-23 dicembre
+
+4
 
 4
 
@@ -221,6 +223,7 @@ Entrata in vigore
 1964
 1977 A
 1972
+1964
 1991 A
 1965
 1980
@@ -251,7 +254,6 @@ Entrata in vigore
 1985
 1976 A
 1967
-1969 A
 
 14 marzo
 12 luglio
@@ -260,6 +262,7 @@ Entrata in vigore
 19 marzo
 6 aprile
 15 dicembre
+19 marzo
 20 novembre
 19 marzo
 1° agosto
@@ -290,7 +293,9 @@ Entrata in vigore
 16 gennaio
 28 aprile
 27 settembre
-22 gennaio
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 1973
 1969
@@ -299,6 +304,7 @@ Entrata in vigore
 1967
 1977
 1972
+1967
 1991
 1967
 1980
@@ -329,11 +335,10 @@ Entrata in vigore
 1986
 1976
 1967
-1970
 
 0.191.021
 
-Regolamento obbligatorio delle controversie – Protocollo
+Regolamento obbligatorio delle controversie – Prot.
 
 Stati partecipanti
 
@@ -342,68 +347,61 @@ Adesione (A)
 
 Entrata in vigore
 
+Paraguay
 Regno Unito
-Stati associati (Antigua,
-Dominica, Grenada, San
-Cristoforo e Nevis,
-Anguilla, Santa Lucia e
-S. Vincenzo)
 Territori sotto la sovranità
-territoriale del Regno
-Unito
-Repubblica Dominicana
+territoriale del Regno Unito
 Seicelle
 Senegal
 Slovacchia
-Stati Uniti
 Suriname
 Svezia
 Svizzera
 Ungheria
 
+23 dicembre
 9 maggio
 
+1969 A
 1972
 
+22 gennaio
 8 giugno
 
+1970
 1972
 
-4 marzo
+9 maggio
 29 maggio
 29 aprile
 27 aprile
-24 novembre
 11 settembre
 19 marzo
 3 maggio
 8 dicembre
 
-1964
+1972
 1979 A
 1966 A
 1999 A
-1969
 1980 A
 1974
 1965
 1989 A
 
-19 marzo
+8 giugno
 28 giugno
 19 marzo
 27 maggio
-24 dicembre
 11 ottobre
 18 aprile
 19 marzo
 7 gennaio
 
-1967
+1972
 1979
 1967
 1999
-1969
 1980
 1974
 1967
