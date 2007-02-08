@@ -4,8 +4,8 @@ sr: "0.631.250.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/647_647_647"
 title: "Convention douanière du 2 décembre 1972 relative aux conteneurs 1972 (avec annexes et protocole de signature)"
 lang: "fr"
-version: "2004-06-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/647_647_647/20040609/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-647_647_647-20040609-fr-pdf-a.pdf"
+version: "2007-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/647_647_647/20070209/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-647_647_647-20070209-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 17 mars 19761
 Instrument de ratification déposé par la Suisse le 12 octobre 1976
 Entrée en vigueur pour la Suisse le 12 avril 1977
 
-(Etat le 24 août 2004)
+(Etat le 9 février 2007)
 
 Préambule
 Les Parties contractantes,
@@ -34,9 +34,9 @@ Aux fins de la présente Convention, on entend:
 a)
 
 Par «droits et taxes à l’importation», les droits de douane et tous autres
-droits, taxes, redevances et impositions diverses qui sont perçus à
-l’importation ou à l’occasion de l’importation de marchandises, à l’exception
-des redevances et impositions dont le montant est limité au coût approximatif des services rendus;
+droits, taxes, redevances et impositions diverses qui sont perçus à l’importation ou à l’occasion de l’importation de marchandises, à l’exception des
+redevances et impositions dont le montant est limité au coût approximatif
+des services rendus;
 
 b)
 
@@ -46,7 +46,8 @@ charge de réexportation;
 
 c)
 
-par «conteneur», un engin de transport (cadre, citerne amovible ou autre engin analogue):
+par «conteneur», un engin de transport (cadre, citerne amovible ou autre
+engin analogue):
 i) constituant un compartiment, totalement ou partiellement clos, destiné à
 contenir des marchandises;
 ii) ayant un caractère permanent et étant de ce fait suffisamment résistant
@@ -89,15 +90,16 @@ par «exploitant» d’un conteneur, la personne qui, propriétaire ou non de ce
 conteneur, en contrôle effectivement l’utilisation.
 
 Art. 2
-Pour bénéficier des facilités prévues par la présente Convention, les conteneurs devront être revêtus de marques dans les conditions définies à l’Annexe 1.
+Pour bénéficier des facilités prévues par la présente Convention, les conteneurs
+devront être revêtus de marques dans les conditions définies à l’Annexe 1.
 
 Chapitre II
 Admission temporaire
 a) Facilités d’admission temporaire
 Art. 3
 1. Chacune des Parties Contractantes accordera l’admission temporaire, dans les
-conditions prévues aux articles 4 et 9, aux conteneurs, qu’ils soient chargés ou non
-de marchandises.
+conditions prévues aux art. 4 et 9, aux conteneurs, qu’ils soient chargés ou non de
+marchandises.
 2. Chacune des Parties Contractantes se réserve le droit de ne pas accorder
 l’admission temporaire aux conteneurs qui ont fait l’objet d’un achat, d’une locationvente, d’un louage3 ou d’un contrat similaire, conclu par une personne domiciliée ou
 établie sur son territoire.
@@ -111,25 +113,24 @@ prolongée par les autorités douanières compétentes.
 
 2
 
-Dernière phrase introduite par la modification adoptée par le Conseil fédéral le 30 août
-1989, en vigueur depuis le 1er mars 1990 (RO 1990 468).
+Dernière phrase introduite par la modification adoptée par le Conseil fédéral le
+30 août 1989, en vigueur depuis le 1er mars 1990 (RO 1990 468).
 RO 1988 634
 
 Conteneurs – Conv. de 1972
 
 0.631.250.112
 
-2. La réexportation des conteneurs placés en admission temporaire pourra s’effectuer
-par tout bureau de douane compétent même si ce bureau est diffèrent du bureau
-d’admission temporaire.
+2. La réexportation des conteneurs placés en admission temporaire pourra
+s’effectuer par tout bureau de douane compétent même si ce bureau est diffèrent du
+bureau d’admission temporaire.
 Art. 5
-1. Nonobstant l’obligation de réexportation prescrite au paragraphe 1 de l’article 4,
-la réexportation des conteneurs gravement endommagés ne sera pas exigée, pourvu
-qu’ils soient, conformément à la réglementation du pays intéressé et selon ce que les
-autorités douanières de ce pays permettent: ou
+1. Nonobstant l’obligation de réexportation prescrite au par. 1 de l’art. 4, la réexportation des conteneurs gravement endommagés ne sera pas exigée, pourvu qu’ils
+soient, conformément à la réglementation du pays intéressé et selon ce que les autorités douanières de ce pays permettent: ou
 a)
 
-soumis aux droits et taxes à l’importation dus à la date et selon l’état dans lequel ils sont présentés; ou
+soumis aux droits et taxes à l’importation dus à la date et selon l’état dans
+lequel ils sont présentés; ou
 
 b)
 
@@ -141,21 +142,23 @@ détruits, sous contrôle officiel, aux frais des intéressés, les déchets et 
 selon l’état dans lequel ils sont présentés.
 
 2. Lorsqu’un conteneur placé en admission temporaire ne pourra être réexporté par
-suite d’une saisie, l’obligation de réexportation prévue au paragraphe 1 de l’article 4
-sera suspendue pendant la durée de la saisie.
+suite d’une saisie, l’obligation de réexportation prévue au par. 1 de l’art. 4 sera
+suspendue pendant la durée de la saisie.
 
 b) Procédure d’admission temporaire
 Art. 6
-Sans préjudice des dispositions des articles 7 et 8, les conteneurs importés temporairement dans les conditions définies par la présente Convention seront placés en admission temporaire sans qu’il soit exigé de documents douaniers lors de leur importation et de leur réexportation et sans constitution de garantie.
+Sans préjudice des dispositions des art. 7 et 8, les conteneurs importés temporairement dans les conditions définies par la présente Convention seront placés en
+admission temporaire sans qu’il soit exigé de documents douaniers lors de leur
+importation et de leur réexportation et sans constitution de garantie.
 Art. 7
 Chacune des Parties Contractantes pourra subordonner l’admission temporaire des
 conteneurs à l’accomplissement de tout ou partie des dispositions de la procédure
 d’admission temporaire décrite à l’Annexe 2.
 Art. 8
 Chacune des Parties Contractantes conservera le droit, dans le cas où les dispositions
-de l’article 6 ne pourraient être appliquées, d’exiger qu’il soit fourni une certaine
-forme de garantie et/ou produit des documents douaniers concernant l’importation et
-la réexportation du conteneur.
+de l’art. 6 ne pourraient être appliquées, d’exiger qu’il soit fourni une certaine forme
+de garantie et/ou produit des documents douaniers concernant l’importation et la
+réexportation du conteneur.
 
 3
 
@@ -166,11 +169,13 @@ Régime général
 c) Conditions d’utilisation des conteneurs placés en admission
 temporaire
 Art. 9
-1. Les Parties Contractantes permettront l’utilisation des conteneurs placés en admission temporaire conformément aux dispositions de la présente Convention pour
-le transport de marchandises en trafic interne, auquel cas chaque Partie Contractante
-aura la faculté d’imposer tout ou partie des conditions énoncées à l’Annexe 3.
-2. La facilité prévue au paragraphe 1 sera accordée sans préjudice de la réglementation en vigueur sur le territoire de chaque Partie Contractante en ce qui concerne les
-véhicules tracteurs ou porteurs de conteneurs.
+1. Les Parties Contractantes permettront l’utilisation des conteneurs placés en
+admission temporaire conformément aux dispositions de la présente Convention
+pour le transport de marchandises en trafic interne, auquel cas chaque Partie
+Contractante aura la faculté d’imposer tout ou partie des conditions énoncées à
+l’Annexe 3.
+2. La facilité prévue au par. 1 sera accordée sans préjudice de la réglementation en
+vigueur sur le territoire de chaque Partie Contractante en ce qui concerne les véhicules tracteurs ou porteurs de conteneurs.
 
 d) Cas particuliers
 Art. 10
@@ -190,16 +195,16 @@ c)
 
 détruites, sous contrôle officiel, aux frais des intéressés.
 
-3. Les dispositions des articles 6, 7 et 8 seront applicables, mutatis mutandis, à
-l’admission temporaire de pièces détachées, visée au paragraphe 1.
+3. Les dispositions des art. 6, 7 et 8 seront applicables, mutatis mutandis, à
+l’admission temporaire de pièces détachées, visée au par. 1.
 Art. 11
-1. Les Parties Contractantes conviennent d’accorder l’admission temporaire aux accessoires et équipements de conteneurs admis temporairement qui sont soit importés
-avec un conteneur pour être réexportés isolément ou avec un autre conteneur, soit
+1. Les Parties Contractantes conviennent d’accorder l’admission temporaire aux
+accessoires et équipements de conteneurs admis temporairement qui sont soit importés avec un conteneur pour être réexportés isolément ou avec un autre conteneur, soit
 isolément pour être réexportés avec un conteneur.
-2. Les dispositions du paragraphe 2 de l’article 3 et des articles 4, 5, 6, 7 et 8 seront
-applicables, mutatis mutandis, à l’admission temporaire des accessoires et équipements de conteneurs visée au paragraphe 1. Ces accessoires et équipements peuvent
-être utilisés pour le trafic interne, conformément aux dispositions du paragraphe 1 de
-l’article 9, lorsqu’ils sont transportés avec un conteneur qui bénéficie des dispositions de ce même paragraphe.
+2. Les dispositions du par. 2 de l’art. 3 et des art. 4, 5, 6, 7 et 8 seront applicables,
+mutatis mutandis, à l’admission temporaire des accessoires et équipements de conteneurs visée au par. 1. Ces accessoires et équipements peuvent être utilisés pour le
+trafic interne, conformément aux dispositions du par. 1 de l’art. 9, lorsqu’ils sont
+transportés avec un conteneur qui bénéficie des dispositions de ce même paragraphe.
 
 4
 
@@ -215,11 +220,11 @@ Art. 12
 conteneurs devront satisfaire aux dispositions du Règlement qui figure à l’Annexe 4.
 2. L’agrément sera accordé selon une des procédures prévues à l’Annexe 5.
 3. Les conteneurs qui sont agréés par une Partie Contractante pour le transport sous
-scellement douanier seront admis par les autres Parties Contractantes sous tout régime de transport international impliquant ce scellement.
+scellement douanier seront admis par les autres Parties Contractantes sous tout
+régime de transport international impliquant ce scellement.
 4. Chaque Partie Contractante se réserve le droit de refuser de reconnaître la validité
-de l’agrément des conteneurs qui ne satisfont pas aux conditions prévues à l’Annexe
-4. Toutefois, les Parties Contractantes éviteront de retarder le transport lorsque les
-déficiences constatées sont d’importance mineure et ne créent aucun risque de
+de l’agrément des conteneurs qui ne satisfont pas aux conditions prévues à l’Annexe 4. Toutefois, les Parties Contractantes éviteront de retarder le transport lorsque
+les déficiences constatées sont d’importance mineure et ne créent aucun risque de
 fraude.
 5. Avant d’être réutilisé pour le transport de marchandises sous scellement douanier,
 le conteneur dont l’agrément n’est plus reconnu devra, soit être remis en l’état qui
@@ -227,10 +232,9 @@ avait justifié son agrément, soit faire l’objet d’un nouvel agrément.
 6. Lorsqu’il apparaît qu’une déficience existait au moment où le conteneur a été
 agréé, l’autorité compétente responsable de l’agrément doit en être informée.
 7. S’il est constaté que des conteneurs agréés pour le transport de marchandises sous
-scellement douanier conformément aux procédures visées au paragraphe 1 a) et b) de
-l’Annexe 5 ne satisfont pas aux prescriptions techniques visées à l’Annexe 4,
-l’autorité qui a donné l’agrément prendra toutes les mesures nécessaires pour que
-soit assurée la conformité des conteneurs à ces prescriptions techniques, ou pour retirer l’agrément.
+scellement douanier conformément aux procédures visées au par. 1 a) et b) de l’Annexe 5 ne satisfont pas aux prescriptions techniques visées à l’Annexe 4, l’autorité
+qui a donné l’agrément prendra toutes les mesures nécessaires pour que soit assurée
+la conformité des conteneurs à ces prescriptions techniques, ou pour retirer l’agrément.
 
 Chapitre IV
 Notes explicatives
@@ -256,7 +260,8 @@ Toute infraction aux dispositions de la présente Convention, toute substitution
 fausse déclaration, ou manoeuvre ayant pour effet de faire bénéficier indûment une
 personne ou un objet des dispositions de la présente Convention, exposera le contrevenant, dans le pays où l’infraction a été commise, aux sanctions prévues par la législation de ce pays.
 Art. 16
-Les Parties Contractantes se communiqueront mutuellement, sur demande, les informations nécessaires à l’application des dispositions de la présente Convention,
+Les Parties Contractantes se communiqueront mutuellement, sur demande, les
+informations nécessaires à l’application des dispositions de la présente Convention,
 notamment celles relatives à l’agrément des conteneurs, ainsi qu’aux caractéristiques
 techniques de leur construction.
 Art. 17
@@ -268,13 +273,13 @@ Art. 18
 
 Signature, ratification, acceptation, approbation et adhésion
 
-1. La présente Convention sera ouverte, jusqu’au 15 janvier 1973, à l’Office des Nations Unies à Genève, puis du 1er février 1973 au 31 décembre 1973, inclusivement,
-au Siège de l’Organisation des Nations Unies à New York, à la signature de tous les
-Etats Membres de l’Organisation des Nations Unies ou membres de l’une de ses
-institutions spécialisées ou de l’Agence internationale de l’énergie atomique ainsi
-que de tout Etat Partie au Statut de la Cour internationale de Justice, et de tout autre
-Etat invité par l’Assemblée générale de l’Organisation des Nations Unies à devenir
-Partie à la présente Convention.
+1. La présente Convention sera ouverte, jusqu’au 15 janvier 1973, à l’Office des
+Nations Unies à Genève, puis du 1er février 1973 au 31 décembre 1973, inclusivement, au Siège de l’Organisation des Nations Unies à New York, à la signature de
+tous les Etats Membres de l’Organisation des Nations Unies ou membres de l’une de
+ses institutions spécialisées ou de l’Agence internationale de l’énergie atomique
+ainsi que de tout Etat Partie au Statut de la Cour internationale de Justice, et de tout
+autre Etat invité par l’Assemblée générale de l’Organisation des Nations Unies à
+devenir Partie à la présente Convention.
 2. La présente Convention est sujette à ratification, acceptation ou approbation par
 les Etats signataires.
 
@@ -284,7 +289,7 @@ Conteneurs – Conv. de 1972
 
 0.631.250.112
 
-3. La présente Convention restera ouverte à l’adhésion de tout Etat visé au paragraphe 1.
+3. La présente Convention restera ouverte à l’adhésion de tout Etat visé au par. 1.
 4. Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion seront
 déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
 Art. 19
@@ -298,11 +303,11 @@ y adhérera après le dépôt du cinquième instrument de ratification, d’acce
 d’approbation ou d’adhésion, la présente Convention entrera en vigueur six mois
 après la date du dépôt, par cet Etat de son instrument de ratification, d’acceptation,
 d’approbation ou d’adhésion.
-3. Tout instrument de ratification, d’acceptation, d’approbation ou d’adhésion déposé après l’entrée en vigueur d’un amendement à la présente Convention sera
+3. Tout instrument de ratification, d’acceptation, d’approbation ou d’adhésion
+déposé après l’entrée en vigueur d’un amendement à la présente Convention sera
 considéré comme s’appliquant au texte modifié de la Convention.
-4. Tout instrument de cette nature déposé après l’acceptation d’un amendement mais
-avant son entrée en vigueur sera considéré comme s’appliquant au texte modifié de
-la Convention à la date de l’entrée en vigueur de l’amendement.
+4. Tout instrument de cette nature déposé après l’acceptation d’un amendement
+mais avant son entrée en vigueur sera considéré comme s’appliquant au texte modifié de la Convention à la date de l’entrée en vigueur de l’amendement.
 Art. 20
 
 Abrogation de la Convention douanière relative aux containers
@@ -311,20 +316,24 @@ Abrogation de la Convention douanière relative aux containers
 1. A son entrée en vigueur, la présente Convention abrogera et remplacera, dans les
 relations entre les Parties à la présente Convention, la Convention douanière relative
 aux containers ouverte à la signature à Genève le 18 mai 19564.
-2. Nonobstant les dispositions des paragraphes 1, 2 et 4 de l’article 12, les conteneurs agréés selon les dispositions de la Convention douanière relative aux containers (1956) ou selon celles des accords passés sous l’égide des Nations Unies qui en
-ont découlé seront acceptés pour le transport des marchandises sous scellement
-douanier par les Parties Contractantes, pourvu qu’ils continuent de remplir les conditions selon lesquelles ils avaient été alors agréés. A cette fin, les certificats
-d’agrément délivrés selon les conditions de la Convention douanière relative aux
-containers (1956) pourront être remplacés par une plaque d’agrément au plus tard à
-l’expiration de leur délai de validité.
+2. Nonobstant les dispositions des par. 1, 2 et 4 de l’art. 12, les conteneurs agréés
+selon les dispositions de la Convention douanière relative aux containers (1956) ou
+selon celles des accords passés sous l’égide des Nations Unies qui en ont découlé
+seront acceptés pour le transport des marchandises sous scellement douanier par les
+Parties Contractantes, pourvu qu’ils continuent de remplir les conditions selon
+lesquelles ils avaient été alors agréés. A cette fin, les certificats d’agrément délivrés
+selon les conditions de la Convention douanière relative aux containers (1956)
+pourront être remplacés par une plaque d’agrément au plus tard à l’expiration de leur
+délai de validité.
 Art. 21
 
-Procédure d’amendement de la présente Convention, y compris ses
-Annexes
+Procédure d’amendement de la présente Convention,
+y compris ses Annexes
 
 1. Toute Partie Contractante pourra proposer un ou plusieurs amendements à la présente Convention. Le texte de toute proposition d’amendement sera adressé au
 Conseil de coopération douanière qui en donnera communication à toutes les Parties
-Contractantes et en informera ceux des Etats visés à l’article 18 qui ne sont pas
+Contractantes et en informera ceux des Etats visés à l’art. 18 qui ne sont pas Parties
+
 4
 
 RS 0.631.250.111
@@ -335,8 +344,7 @@ RS 0.631.250.111
 
 Régime général
 
-Parties Contractantes. Le Conseil de coopération douanière convoquera également,
-conformément au règlement intérieur prévu à l’Annexe 7, un Comité de gestion.
+Contractantes. Le Conseil de coopération douanière convoquera également, conformément au règlement intérieur prévu à l’Annexe 7, un Comité de gestion.
 2. Toute proposition d’amendement présentée conformément au paragraphe précédent ou élaborée au cours de la réunion du Comité, et adoptée par le Comité à la
 majorité des deux tiers des présents et votants, sera communiquée au Secrétaire
 général de l’Organisation des Nations Unies.
@@ -348,30 +356,34 @@ précédent sera réputée acceptée si aucune Partie Contractante n’a élevé
 dans un délai de 12 mois à compter de la date de la communication de la proposition
 d’amendement par le Secrétaire général de l’Organisation des Nations Unies.
 5. Le Secrétaire général de l’Organisation des Nations Unies fera connaître le plus
-tôt possible à toutes les Parties Contractantes et à ceux des Etats visés à l’article 18
-qui ne sont pas Parties Contractantes si une objection a été élevée contre la proposition d’amendement. Si une objection a été élevée contre la proposition
-d’amendement, l’amendement sera réputé ne pas avoir été accepté et n’aura aucun
-effet. Si aucune objection n’a été communiquée au Secrétaire général de
-l’Organisation des Nations Unies, l’amendement entrera en vigueur pour toutes les
-Parties Contractantes trois mois après l’expiration du délai de 12 mois mentionné au
-paragraphe précédent ou à toute date postérieure fixée par le Comité de gestion au
-moment de l’adoption de l’amendement.
+tôt possible à toutes les Parties Contractantes et à ceux des Etats visés à l’art. 18 qui
+ne sont pas Parties Contractantes si une objection a été élevée contre la proposition
+d’amendement. Si une objection a été élevée contre la proposition d’amendement,
+l’amendement sera réputé ne pas avoir été accepté et n’aura aucun effet. Si aucune
+objection n’a été communiquée au Secrétaire général de l’Organisation des Nations
+Unies, l’amendement entrera en vigueur pour toutes les Parties Contractantes trois
+mois après l’expiration du délai de 12 mois mentionné au paragraphe précédent ou à
+toute date postérieure fixée par le Comité de gestion au moment de l’adoption de
+l’amendement.
 6. Toute Partie contractante peut, par notification adressée au Secrétaire général de
 l’Organisation des Nations Unies, demander la convocation d’une conférence chargée de reviser la présente Convention. Le Secrétaire général de l’Organisation des
 Nations Unies notifiera la demande à toutes les Parties Contractantes et convoquera
-une conférence de revision si, dans un délai de quatre mois après la date de sa notification, un tiers au moins des Parties Contractantes lui ont fait connaître qu’elles approuvent la demande. Le Secrétaire général de l’Organisation des Nations Unies
-convoquera également une telle conférence sur notification d’une demande du Comité de gestion. Le Comité de gestion fera une telle demande si celle-ci est approuvée par la majorité des présents et votants. Si une conférence est convoquée conformément au présent paragraphe, le Secrétaire général de l’Organisation des Nations
-Unies invitera tous les Etats visés à l’article 18 à y participer.
+une conférence de revision si, dans un délai de quatre mois après la date de sa notification, un tiers au moins des Parties Contractantes lui ont fait connaître qu’elles
+approuvent la demande. Le Secrétaire général de l’Organisation des Nations Unies
+convoquera également une telle conférence sur notification d’une demande du
+Comité de gestion. Le Comité de gestion fera une telle demande si celle-ci est
+approuvée par la majorité des présents et votants. Si une conférence est convoquée
+conformément au présent paragraphe, le Secrétaire général de l’Organisation des
+Nations Unies invitera tous les Etats visés à l’art. 18 à y participer.
 Art. 22
 
 Procédure spéciale d’amendement des Annexes 1, 4, 5 et 6
 
-1. Indépendamment de la procédure d’amendement prévue à l’article 21, les Annexes 1, 4, 5 et 6 pourront être amendées comme en dispose le présent article et
-conformément au règlement intérieur prévu à l’Annexe 7.
+1. Indépendamment de la procédure d’amendement prévue à l’art. 21, les Annexes
+1, 4, 5 et 6 pourront être amendées comme en dispose le présent article et conformément au règlement intérieur prévu à l’Annexe 7.
 2. Toute Partie Contractante communiquera les propositions d’amendement au
-Conseil de coopération douanière. Celui-ci les portera à l’attention des Parties
-Contractantes et de ceux des Etats visés à l’article 18 qui ne sont pas Parties
-Contractantes, et il convoquera le Comité de gestion.
+Conseil de coopération douanière. Celui-ci les portera à l’attention des Parties Contractantes et de ceux des Etats visés à l’art. 18 qui ne sont pas Parties Contractantes,
+et il convoquera le Comité de gestion.
 8
 
 Conteneurs – Conv. de 1972
@@ -379,31 +391,35 @@ Conteneurs – Conv. de 1972
 0.631.250.112
 
 3. Toute proposition d’amendement présentée conformément au paragraphe précédent ou élaborée au cours de la réunion du Comité, et adoptée par le Comité à la
-majorité des deux tiers des présents et votants, sera communiquée au Secrétaire générale de l’Organisation des Nations Unies.
+majorité des deux tiers des présents et votants, sera communiquée au Secrétaire
+générale de l’Organisation des Nations Unies.
 4. Le Secrétaire général de l’Organisation des Nations Unies communiquera
 l’amendement aux Parties Contractantes pour acceptation et en informera ceux des
-Etats visés à l’article 18 qui ne sont pas Parties Contractantes.
-5. L’amendement sera réputé accepté à moins que, dans un délai de 12 mois à compter de la date à laquelle la proposition d’amendement a été communiquée par le
+Etats visés à l’art. 18 qui ne sont pas Parties Contractantes.
+5. L’amendement sera réputé accepté à moins que, dans un délai de 12 mois à
+compter de la date à laquelle la proposition d’amendement a été communiquée par le
 Secrétaire général de l’Organisation des Nations Unies aux Parties, un cinquième
 des Parties Contractantes, ou cinq Parties Contractantes si ce chiffre est inférieur,
 n’aient notifié au Secrétaire général de l’Organisation des Nations Unies qu’elles
 élèvent des objections contre cette proposition d’amendement. Une proposition
 d’amendement qui n’est pas acceptée n’aura aucun effet.
-6. Si l’amendement est accepté, il entrera en vigueur, pour toutes les Parties Contractantes qui n’auront pas élevé d’objections contre la proposition d’amendement trois
-mois après l’expiration du délai de 12 mois visé au paragraphe précédent ou à toute
-autre date postérieure fixée par le Comité de gestion au moment de l’adoption de
-l’amendement. Au moment de l’adoption d’un amendement, le Comité pourra également décider qu’au cours d’une période transitoire les Annexes existantes resteront
-en vigueur, en tout ou en partie, en même temps que l’amendement.
+6. Si l’amendement est accepté, il entrera en vigueur, pour toutes les Parties Contractantes qui n’auront pas élevé d’objections contre la proposition d’amendement
+trois mois après l’expiration du délai de 12 mois visé au paragraphe précédent ou à
+toute autre date postérieure fixée par le Comité de gestion au moment de l’adoption
+de l’amendement. Au moment de l’adoption d’un amendement, le Comité pourra
+également décider qu’au cours d’une période transitoire les Annexes existantes
+resteront en vigueur, en tout ou en partie, en même temps que l’amendement.
 7. Le Secrétaire général de l’Organisation des Nations Unies notifiera la date de
 l’entrée en vigueur de l’amendement aux Parties Contractantes et en informera ceux
-des Etats visés à l’article 18 qui ne sont pas Parties Contractantes.
+des Etats visés à l’art. 18 qui ne sont pas Parties Contractantes.
 Art. 23
 
 Dénonciation
 
 Toute Partie Contractante pourra dénoncer la présente Convention par le dépôt d’un
-instrument auprès du Secrétaire général de l’Organisation des Nations Unies. La dénonciation prendra effet un an après la date de ce dépôt auprès du Secrétaire général
-de l’Organisation des Nations Unies.
+instrument auprès du Secrétaire général de l’Organisation des Nations Unies. La
+dénonciation prendra effet un an après la date de ce dépôt auprès du Secrétaire
+général de l’Organisation des Nations Unies.
 Art. 24
 
 Extinction
@@ -427,10 +443,11 @@ Régime général
 
 de ces parties pourra demander au Secrétaire général de l’Organisation des Nations
 Unies de procéder à la nomination de l’arbitre ou du président du tribunal arbitral.
-2. La décision du tribunal arbitral constitué conformément aux dispositions du paragraphe 1 aura force obligatoire pour les parties au différend.
+2. La décision du tribunal arbitral constitué conformément aux dispositions du
+par. 1 aura force obligatoire pour les parties au différend.
 3. Le tribunal arbitral arrêtera son propre règlement intérieur.
-4. Les décisions du tribunal arbitral concernant tant la procédure et le lieu de réunion
-que toute controverse dont il serait saisi seront prises à la majorité.
+4. Les décisions du tribunal arbitral concernant tant la procédure et le lieu de
+réunion que toute controverse dont il serait saisi seront prises à la majorité.
 5. Toute controverse qui pourrait surgir entre les parties au différend au sujet de
 l’interprétation et de l’exécution de la sentence arbitrale pourra être portée par l’une
 des parties devant le tribunal arbitral qui a rendu la sentence pour être jugée par lui.
@@ -439,13 +456,12 @@ Art. 26
 Réserves
 
 1. Les réserves à la présente Convention seront autorisées, à l’exclusion de celles
-portant sur les dispositions de l’article premier et des articles 2 à 8 et 12 à 17, des
-articles 20 et 25, et du présent article, ainsi que sur celles des Annexes, à condition
-que ces réserves soient communiquées par écrit et, si elles le sont avant le dépôt de
-l’instrument de ratification, d’acceptation, d’approbation ou d’adhésion, qu’elles
-soient confirmées dans cet instrument. Le Secrétaire général de l’Organisation des
-Nations Unies communiquera ces réserves à tous les Etats visés à l’article 18.
-2. Toute réserve communiquée en vertu du paragraphe 1:
+portant sur les dispositions de l’article premier et des art. 2 à 8 et 12 à 17, des art. 20
+et 25, et du présent article, ainsi que sur celles des Annexes, à condition que ces
+réserves soient communiquées par écrit et, si elles le sont avant le dépôt de l’instrument de ratification, d’acceptation, d’approbation ou d’adhésion, qu’elles soient
+confirmées dans cet instrument. Le Secrétaire général de l’Organisation des Nations
+Unies communiquera ces réserves à tous les Etats visés à l’art. 18.
+2. Toute réserve communiquée en vertu du par. 1:
 a)
 
 modifie, pour la Partie Contractante qui l’a formulée, les dispositions de la
@@ -458,50 +474,52 @@ modifie ces dispositions dans la même mesure pour les autres Parties
 Contractantes dans leurs relations avec la Partie Contractante qui a formulé
 la réserve.
 
-3. Toute Partie Contractante ayant communiqué une réserve en vertu du paragraphe
-1 pourra la retirer à tout moment par notification au Secrétaire général de
-l’Organisation des Nations Unies.
+3. Toute Partie Contractante ayant communiqué une réserve en vertu du par. 1
+pourra la retirer à tout moment par notification au Secrétaire général de l’Organisation des Nations Unies.
 Art. 27
 
 Notification
 
-Outre les notifications et communications prévues aux articles 21, 22 et 26, le Secrétaire général de l’Organisation des Nations Unies notifiera à tous les Etats visés à
-l’article 18:
+Outre les notifications et communications prévues aux art. 21, 22 et 26, le Secrétaire
+général de l’Organisation des Nations Unies notifiera à tous les Etats visés à
+l’art. 18:
 
 10
 
 a)
 
 Les signatures, ratifications, acceptations, approbations et adhésions au titre
-de l’article 18,
+de l’art. 18,
 
 b)
 
 les dates d’entrée en vigueur de la présente Convention conformément à
-l’article 19,
+l’art. 19,
 
 c)
 
 la date d’entrée en vigueur des amendements à la présente Convention,
-conformément aux articles 21 et 22,
-
-d)
-
-les dénonciations au titre de l’article 23,
+conformément aux art. 21 et 22,
 
 Conteneurs – Conv. de 1972
 
+d)
+
+les dénonciations au titre de l’art. 23,
+
 e)
+
+l’extinction de la présente Convention au titre de l’art. 24.
+
 Art. 28
 
 0.631.250.112
 
-l’extinction de la présente Convention au titre de l’article 24.
 Textes authentiques
 
 L’original de la présente Convention, dont les versions en langues anglaise, chinoise,
 espagnole, française et russe font également foi, sera déposé auprès du Secrétaire
-général de l’Organisation des Nations Unies qui en communiquera des copies certifiées conformes à tous les Etats visés à l’article 18.
+général de l’Organisation des Nations Unies qui en communiquera des copies certifiées conformes à tous les Etats visés à l’art. 18.
 En foi de quoi, les plénipotentiaires soussignés, à ce dûment autorisés par leurs gouvernements, ont signé la présente Convention.
 Fait à Genève, le deux décembre mil neuf cent soixante-douze.
 (Suivent les signatures)
@@ -565,12 +583,12 @@ Conteneurs – Conv. de 1972
 0.631.250.112
 Annexe 2
 
-Procédure d’admission temporaire prévue à l’article 7
+Procédure d’admission temporaire prévue à l’art. 7
 de la présente Convention
-1. Pour l’application des dispositions de l’article 7 de la présente Convention, chaque Partie Contractante utilisera, pour le contrôle des mouvements de conteneurs
-placés en admission temporaire, les documents sur lesquels l’enregistrement des
-mouvements de ces conteneurs est effectué par les propriétaires, les exploitants ou
-leur représentant.
+1. Pour l’application des dispositions de l’art. 7 de la présente Convention, chaque
+Partie Contractante utilisera, pour le contrôle des mouvements de conteneurs placés
+en admission temporaire, les documents sur lesquels l’enregistrement des mouvements de ces conteneurs est effectué par les propriétaires, les exploitants ou leur
+représentant.
 2. Les dispositions suivantes seront appliquées:
 a)
 
@@ -597,8 +615,8 @@ Régime général
 Annexe 3
 
 Utilisation des conteneurs en trafic interne
-Pour l’utilisation sur son territoire des conteneurs en trafic interne prévue à l’article
-9 de la présente Convention, chaque Partie Contractante aura la faculté d’imposer les
+Pour l’utilisation sur son territoire des conteneurs en trafic interne prévue à l’art. 9
+de la présente Convention, chaque Partie Contractante aura la faculté d’imposer les
 conditions ci-après:
 a) le trajet amènera le conteneur en empruntant un itinéraire raisonnablement direct
 au lieu ou plus près du lieu où des marchandises à exporter doivent être chargées ou
@@ -648,10 +666,10 @@ Structure des conteneurs
 a)
 
 les éléments constitutifs du conteneur (parois, plancher, portes, toit, montants, cadres, traverses, etc.) seront assemblés soit au moyen de dispositifs ne
-pouvant être enlevés et remis en place de l’extérieur sans laisser de traces visibles, soit selon des méthodes ayant pour effet de constituer un ensemble ne
-pouvant être modifié sans laisser de traces visibles. Si les parois, le plancher,
-les portes et le toit sont constitués d’éléments divers, ces éléments devront
-répondre aux mêmes prescriptions et être suffisamment résistants;
+pouvant être enlevés et remis en place de l’extérieur sans laisser de traces
+visibles, soit selon des méthodes ayant pour effet de constituer un ensemble
+ne pouvant être modifié sans laisser de traces visibles. Si les parois, le plancher, les portes et le toit sont constitués d’éléments divers, ces éléments
+devront répondre aux mêmes prescriptions et être suffisamment résistants;
 
 b)
 
@@ -669,9 +687,9 @@ empêchant d’avoir accès à l’intérieur du conteneur. Ce dispositif ne dev
 pas pouvoir être enlevé et remis en place de l’extérieur sans laisser de traces
 visibles.
 
-Mise à jour selon les modifications adoptée par le Conseil fédéral le 11 août 1982 (RO
-1983 336). approuvée par le Conseil fédéral le 13 mars 1995, en vigueur depuis le 10 juin
-1995 (RO 1997 738).
+Mise à jour selon les modifications adoptée par le Conseil fédéral le 11 août 1982
+(RO 1983 336). approuvée par le Conseil fédéral le 13 mars 1995, en vigueur depuis le
+10 juin 1995 (RO 1997 738).
 
 15
 
@@ -679,10 +697,9 @@ Mise à jour selon les modifications adoptée par le Conseil fédéral le 11 ao�
 
 Régime général
 
-2. Nonobstant les dispositions de l’alinéa c) de l’article premier du présent Règlement, les éléments constitutifs du conteneur qui, pour des raisons pratiques, doivent
-comporter des espaces vides (par exemple, entre les cloisons d’une paroi double),
-seront admis. Afin que ces espaces ne puissent être utilisés pour y dissimuler des
-marchandises:
+2. Nonobstant les dispositions de l’al. c) de l’article premier du présent Règlement,
+les éléments constitutifs du conteneur qui, pour des raisons pratiques, doivent comporter des espaces vides (par exemple, entre les cloisons d’une paroi double), seront
+admis. Afin que ces espaces ne puissent être utilisés pour y dissimuler des marchandises:
 i)
 
 si le revêtement intérieur du conteneur recouvre la paroi sur toute sa hauteur
@@ -703,7 +720,7 @@ Art. 3
 Conteneurs repliables ou démontables
 
 Les conteneurs repliables ou démontables seront soumis aux dispositions de l’article
-premier et de l’article 2 du présent Règlement; au surplus, ils devront comporter un
+premier et de l’art. 2 du présent Règlement; au surplus, ils devront comporter un
 système de verrouillage bloquant les diverses parties une fois le conteneur monté. Ce
 système de verrouillage devra pouvoir être scellé par la douane lorsqu’il se trouvera
 à l’extérieur du conteneur une fois ce dernier monté.
@@ -711,20 +728,21 @@ Art. 4
 
 Conteneurs bâchés
 
-1. Les conteneurs bâchés satisferont aux conditions de l’article premier et des articles 2 et 3 du présent Règlement dans la mesure où elles sont susceptibles de leur
-être appliquées. Ils seront en outre conformes aux dispositions du présent article.
+1. Les conteneurs bâchés satisferont aux conditions de l’article premier et des art. 2
+et 3 du présent Règlement dans la mesure où elles sont susceptibles de leur être
+appliquées. Ils seront en outre conformes aux dispositions du présent article.
 2. La bâche sera soit en forte toile, soit en tissu recouvert de matière plastique ou
 caoutchouté, non extensible et suffisamment résistant. Elle sera en bon état et
 confectionnée de manière qu’une fois placé le dispositif de fermeture, on ne puisse
 avoir accès au chargement sans laisser de traces visibles.
 3. Si la bâche est faite de plusieurs pièces, les bords de ces pièces seront repliés l’un
 dans l’autre et assemblés au moyen de deux coutures éloignées d’au moins 15 mm.
-Ces coutures seront faites conformément au croquis No 1 joint au présent Règlement; toutefois, lorsque, pour certaines parties de la bâche (telles que rabats et angles renforcés), il n’est pas possible d’assembler les pièces de cette façon, il suffira
-de replier le bord de la partie supérieure et de faire les coutures conformément au
-croquis No 2 ou 2a)joints au présent Règlement. L’une des coutures ne sera visible
-que de l’intérieur et la couleur du fil utilisé pour cette couture devra être de couleur
-nettement différente de la couleur de la bâche ainsi que de la couleur du fil utilisé
-pour l’autre couture. Toutes les coutures seront faites à la machine.
+Ces coutures seront faites conformément au croquis No 1 joint au présent Règlement; toutefois, lorsque, pour certaines parties de la bâche (telles que rabats et
+angles renforcés), il n’est pas possible d’assembler les pièces de cette façon, il
+suffira de replier le bord de la partie supérieure et de faire les coutures conformément au croquis No 2 ou 2a)joints au présent Règlement. L’une des coutures ne sera
+visible que de l’intérieur et la couleur du fil utilisé pour cette couture devra être de
+couleur nettement différente de la couleur de la bâche ainsi que de la couleur du fil
+utilisé pour l’autre couture. Toutes les coutures seront faites à la machine.
 4. Si la bâche est en tissu recouvert de matière plastique et faite de plusieurs pièces,
 ces pièces pourront également être assemblées par soudure conformément au croquis
 No 3 joint au présent Règlement. Le bord d’une pièce recouvrira le bord de l’autre
@@ -746,11 +764,13 @@ moyen de deux coutures visibles et distantes d’au moins 15 mm; la couleur du f
 visible de l’intérieur sera différente de celle du fil visible de l’extérieur et de celle de
 la bâche; toutes les coutures seront faites à la machine. Lorsque le raccommodage
 d’une bâche endommagée près des bords doit être opéré en remplaçant la partie
-abîmée par une pièce, la couture pourra aussi s’effectuer conformément aux prescriptions du paragraphe 3 du présent article et du croquis No 1 joint au présent Règlement. Les raccommodages des bâches en tissu recouvert de matière plastique
-pourront également être effectués suivant la méthode décrite au paragraphe 4 du présent article mais, dans ce cas, le ruban de matière plastique devra être apposé sur les
-deux faces de la bâche, la pièce étant posée sur la face interne.
+abîmée par une pièce, la couture pourra aussi s’effectuer conformément aux prescriptions du paragraphe 3 du présent article et du croquis No 1 joint au présent
+Règlement. Les raccommodages des bâches en tissu recouvert de matière plastique
+pourront également être effectués suivant la méthode décrite au par. 4 du présent
+article mais, dans ce cas, le ruban de matière plastique devra être apposé sur les deux
+faces de la bâche, la pièce étant posée sur la face interne.
 6. La bâche sera fixée au conteneur de façon à répondre strictement aux conditions
-des alinéas a) et b) de l’article premier du présent Règlement. Les systèmes suivants
+des al. a) et b) de l’article premier du présent Règlement. Les systèmes suivants
 pourront être utilisés:
 a)
 
@@ -776,7 +796,8 @@ Lorsqu’un système de verrouillage de bâche est utilisé, il doit, en positio
 verrouillée, raccorder la bâche de façon étanche à l’extérieur du conteneur (à
 titre d’exemple, voir le croquis no 6).
 
-7. La bâche sera supportée par une superstructure adéquate (montants, parois, arceaux, lattes, etc.).
+7. La bâche sera supportée par une superstructure adéquate (montants, parois,
+arceaux, lattes, etc.).
 8. L’intervalle entre les anneaux et entre les oeillets ne dépassera pas 200 mm. Toutefois, il pourra être supérieur à cette valeur, sans cependant dépasser 300 mm, entre
 les anneaux et entre les oeillets situés de part et d’autre d’un montant, si le mode de
 construction du conteneur et de la bâche est tel qu’il interdise tout accès à l’intérieur
@@ -796,33 +817,35 @@ b)
 
 des cordes de chanvre ou de sisal d’un diamètre d’au moins 8 mm, entourées
 d’une gaine en matière plastique transparente non extensible. Les câbles
-pourront être entourés d’une gaine en matière plastique transparente non extensible.
+pourront être entourés d’une gaine en matière plastique transparente non
+extensible.
 Dans les cas où la bâche doit être fixée à l’armature dans un système de
-construction qui, par ailleurs, est conforme aux dispositions du paragraphe 6
-a) du présent article, on peut utiliser une lanière comme moyen de fixation
-(le croquis no 7, joint au présent Règlement, montre un exemple de système
-de construction de ce type). La lanière doit être conforme aux prescriptions
-stipulées au paragraphe 11 c) en ce qui concerne sa matière, ses dimensions
-et sa forme.
+construction qui, par ailleurs, est conforme aux dispositions du par. 6 a) du
+présent article, on peut utiliser une lanière comme moyen de fixation (le croquis no 7, joint au présent Règlement, montre un exemple de système de
+construction de ce type). La lanière doit être conforme aux prescriptions stipulées au par. 11 c) en ce qui concerne sa matière, ses dimensions et sa
+forme.
 
-10. Chaque câble ou corde devra être d’une seule pièce et muni d’un embout de métal dur à chaque extrémité. Le dispositif d’attache de chaque embout métallique devra comporter un rivet creux traversant le câble ou la corde et permettant le passage
-du fil ou de la bande du scellement douanier. Le câble ou la corde devra rester visible de part et d’autre du rivet creux, de façon qu’il soit possible de s’assurer que ce
-câble ou cette corde est bien d’une seule pièce (voir le croquis No 5 joint au présent
-Règlement).
+10. Chaque câble ou corde devra être d’une seule pièce et muni d’un embout de
+métal dur à chaque extrémité. Le dispositif d’attache de chaque embout métallique
+devra comporter un rivet creux traversant le câble ou la corde et permettant le passage du fil ou de la bande du scellement douanier. Le câble ou la corde devra rester
+visible de part et d’autre du rivet creux, de façon qu’il soit possible de s’assurer que
+ce câble ou cette corde est bien d’une seule pièce (voir le croquis No 5 joint au
+présent Règlement).
 11. Aux ouvertures servant au chargement et au déchargement pratiquées dans la
 bâche, les deux surfaces seront jointes. On pourra utiliser les systèmes suivants:
 a)
 
 Les deux bords de la bâche se chevaucheront de façon suffisante. En outre,
 leur fermeture sera assurée par:
-i) un rabat cousu ou soudé conformément aux paragraphes 3 et 4 du présent article;
-ii) des anneaux et des œillets satisfaisant aux conditions du paragraphe 8
-du présent article; ces anneaux devront être fabriqués en métal; et
+i) un rabat cousu ou soudé conformément aux par. 3 et 4 du présent article;
+ii) des anneaux et des œillets satisfaisant aux conditions du par. 8 du présent article; ces anneaux devront être fabriqués en métal; et
 iii) une lanière faite d’une matière appropriée, d’une seule pièce et non extensible, d’au moins 20 mm de largeur et 3 mm d’épaisseur, passant
 dans les anneaux et retenant ensemble les deux bords de la bâche ainsi
 que le rabat; cette lanière sera fixée à l’intérieur de la bâche et pourvue:
-– soit d’un œillet pour recevoir le câble ou la corde visé au paragraphe 9 du présent article,
-– soit d’un œillet qui puisse être appliqué sur l’anneau métallique visé au paragraphe 9 du présent article.
+– soit d’un œillet pour recevoir le câble ou la corde visé au par. 9 du
+présent article,
+– soit d’un œillet qui puisse être appliqué sur l’anneau métallique
+visé au par. 9 du présent article.
 Lorsqu’il existe un dispositif spécial (chicane, etc.) empêchant d’avoir accès
 au conteneur sans laisser de traces visibles, un rabat ne sera pas exigé.
 
@@ -832,15 +855,16 @@ b)
 
 Un système spécial de verrouillage tenant les bords des bâches étroitement
 serrés lorsque le conteneur est fermé et scellé. Ce système sera muni d’une
-ouverture travers laquelle l’anneau de métal visé au paragraphe 6 du présent
-article pourra passer et être assujetti par la corde ou le câble visé au paragraphe 9 du présent article (voir le croquis no 8 joint au présent Règlement).
+ouverture travers laquelle l’anneau de métal visé au par. 6 du présent article
+pourra passer et être assujetti par la corde ou le câble visé au par. 9 du présent article (voir le croquis no 8 joint au présent Règlement).
 
 Conteneurs – Conv. de 1972
 
 0.631.250.112
 
 12. Les marques d’identification devant figurer sur le conteneur en vertu de
-l’Annexe 1, ainsi que la plaque d’agrément prévue à l’Annexe 5, ne devront en aucun cas être recouvertes par la bâche.
+l’Annexe 1, ainsi que la plaque d’agrément prévue à l’Annexe 5, ne devront en
+aucun cas être recouvertes par la bâche.
 Art. 5
 
 Dispositions transitoires
@@ -909,17 +933,18 @@ pour le chargement et le déchargement sont réunis par une tige de verrouillage
 aluminium. Sur toute leur longueur, les ouvertures de la bâche sont munies d’une
 corde ou d’un câble enserrés dans un ourlet (voir croquis 8.1), de telle sorte qu’il est
 impossible de sortir la bâche de la gorge de la tige de verrouillage. L’ourlet est du
-côté extérieur et soudé selon les prescriptions du paragraphe 4 de l’article 4 de
-l’annexe 4 à la Convention. Les bords doivent être introduits dans les gorges de la
-tige de verrouillage en aluminium puis poussés dans les deux glissières longitudinales parallèles. Quand la tige de verrouillage est en position verticale, les bords de la
-bâche sont réunis. A la limite supérieure de l’ouverture, la tige de verrouillage est
-bloquée par une plaque de plastique transparent rivetée à la bâche (voir croquis 8.2).
-La tige de verrouillage est en deux parties, reliées par une charnière rivetée, ce qui
-permet de la plier pour la mettre en place ou l’enlever plus facilement. Cette charnière doit être conçue de manière à empêcher que l’on puisse enlever la broche
-quand le système est verrouillé (voir croquis 8.3). Une ouverture est ménagée en bas
-de la tige de verrouillage pour laisser passer l’anneau. Cette ouverture est ovale et
-permet tout juste le passage de l’anneau (voir croquis 8.4). La corde ou le câble de
-fermeture sont passés dans cet anneau pour bloquer la tige de verrouillage.
+côté extérieur et soudé selon les prescriptions du par. 4 de l’art. 4 de l’annexe 4 à la
+Convention. Les bords doivent être introduits dans les gorges de la tige de verrouillage en aluminium puis poussés dans les deux glissières longitudinales parallèles.
+Quand la tige de verrouillage est en position verticale, les bords de la bâche sont
+réunis. A la limite supérieure de l’ouverture, la tige de verrouillage est bloquée par
+une plaque de plastique transparent rivetée à la bâche (voir croquis 8.2). La tige de
+verrouillage est en deux parties, reliées par une charnière rivetée, ce qui permet de la
+plier pour la mettre en place ou l’enlever plus facilement. Cette charnière doit être
+conçue de manière à empêcher que l’on puisse enlever la broche quand le système
+est verrouillé (voir croquis 8.3). Une ouverture est ménagée en bas de la tige de
+verrouillage pour laisser passer l’anneau. Cette ouverture est ovale et permet tout
+juste le passage de l’anneau (voir croquis 8.4). La corde ou le câble de fermeture
+sont passés dans cet anneau pour bloquer la tige de verrouillage.
 
 28
 
@@ -953,48 +978,48 @@ présente Annexe, sera constituée par une plaque de métal mesurant au moins 20
 sur 10 cm. Elle portera, sur sa surface, gravées en creux ou en relief, ou autrement
 inscrites de manière à être lisibles en permanence, les indications ci-après exprimées
 au moins en français ou en anglais:
-
-8
-
 a)
 
 la mention «Agréé pour le transport sous scellement douanier»;
 
-b)8
-
-le nom du pays où le conteneur a été agréé soit en toutes lettres, soit au
+b)8 le nom du pays où le conteneur a été agréé soit en toutes lettres, soit au
 moyen du code de pays ISO alpha-2 prévu dans la norme internationale ISO
 3166, soit du signe distinctif utilisé pour indiquer le pays d’immatriculation
 des véhicules automobiles en circulation routière internationale et le numéro
-du certificat d’agrément (chiffres, lettres, etc.), ainsi que l’année de l’agrément (par exemple «NL/26/73» signifie: Pays-Bas, certificat d’agrément no
-26, délivré en 1973);
+du certificat d’agrément (chiffres, lettres, etc.), ainsi que l’année de l’agrément (par exemple «NL/26/73» signifie: Pays-Bas, certificat d’agrément
+no 26, délivré en 1973);
 
-c)
+8
 
-le numéro d’ordre du conteneur, attribué par le constructeur (numéro de fabrication);
-
-Nouvelle teneur selon la modification adoptée par le Conseil fédéral le 4 mars 1985, en
-vigueur depuis le 18 sept. 1985 (RO 1985 1088).
+Nouvelle teneur selon la modification adoptée par le Conseil fédéral le 4 mars 1985,
+en vigueur depuis le 18 sept. 1985 (RO 1985 1088).
 
 29
 
 0.631.250.112
-d)
 
 Régime général
+
+c)
+
+le numéro d’ordre du conteneur, attribué par le constructeur (numéro de
+fabrication);
+
+d)
 
 si le conteneur a été agréé par type de construction, les numéros ou lettres
 d’identification du type du conteneur.
 
 6. Si un conteneur ne satisfait plus aux conditions techniques prescrites pour son
 agrément, il devra, avant de pouvoir être utilisé pour le transport de marchandises
-sous scellement douanier, être remis dans l’état qui lui avait valu l’agrément, de manière à satisfaire à nouveau à ces conditions techniques.
+sous scellement douanier, être remis dans l’état qui lui avait valu l’agrément, de
+manière à satisfaire à nouveau à ces conditions techniques.
 7. Lorsque les caractéristiques essentielles d’un conteneur sont modifiées, ce conteneur ne sera plus couvert par l’agrément accordé et devra être agréé de nouveau par
 l’autorité compétente avant de pouvoir être utilisé pour le transport de marchandises
 sous scellement douanier.
 
 Dispositions particulières à l’agrément par type de construction
-au stade de la fabrication.
+au stade de la fabrication
 8. Lorsque les conteneurs sont fabriqués en série selon un même type de construction, le constructeur pourra demander l’agrément par type de construction à
 l’autorité compétente du pays de fabrication.
 9. Le constructeur devra indiquer, dans sa demande, les numéros ou les lettres
@@ -1009,7 +1034,8 @@ qu’elle désire examiner;
 
 b)
 
-à permettre à l’autorité compétente d’examiner d’autres unités à tout moment au cours de la production de la série du type considéré;
+à permettre à l’autorité compétente d’examiner d’autres unités à tout
+moment au cours de la production de la série du type considéré;
 
 c)
 
@@ -1032,30 +1058,32 @@ type de construction prévu pour pouvoir accorder l’agrément.
 compétente ait constaté, par l’examen d’un conteneur ou de plusieurs conteneurs
 fabriqués selon ce type de construction, que les conteneurs de ce type satisfont aux
 conditions techniques prescrites à l’Annexe 4.
-14. Lorsqu’un type de conteneur est agréé, il sera délivré au demandeur un seul certificat d’agrément conforme au modèle No II reproduit à l’appendice 2 de la présente
 30
 
 Conteneurs – Conv. de 1972
 
 0.631.250.112
 
+14. Lorsqu’un type de conteneur est agréé, il sera délivré au demandeur un seul certificat d’agrément conforme au modèle No II reproduit à l’appendice 2 de la présente
 Annexe et valable pour tous les conteneurs qui seront construits conformément aux
-spécifications du type agréé. Ce certificat autorise le constructeur à apposer, sur chaque conteneur de la série du type, la plaque d’agrément du modèle décrit au paragraphe 5 de la présente Annexe.
+spécifications du type agréé. Ce certificat autorise le constructeur à apposer, sur chaque conteneur de la série du type, la plaque d’agrément du modèle décrit au par. 5 de
+la présente Annexe.
 
 Dispositions particulières à l’agrément à un stade postérieur
 à la fabrication
 15. Lorsque l’agrément n’a pas été demandé au stade de la fabrication, le propriétaire, l’exploitant ou le représentant de l’un ou de l’autre pourront demander
 l’agrément à l’autorité compétente à laquelle il leur est possible de présenter le
 conteneur ou les conteneurs qu’ils désirent faire agréer.
-16. Toute demande d’agrément soumise dans le cas prévu au paragraphe 15 de la
-présente Annexe devra indiquer le numéro d’ordre (numéro de fabrication) porté sur
-chaque conteneur par le constructeur.
+16. Toute demande d’agrément soumise dans le cas prévu au par. 15 de la présente
+Annexe devra indiquer le numéro d’ordre (numéro de fabrication) porté sur chaque
+conteneur par le constructeur.
 17. L’autorité compétente procédera à l’inspection d’autant de conteneurs qu’elle le
 jugera nécessaire et délivrera, après avoir constaté que ce conteneur ou ces conteneurs satisfont aux conditions techniques indiquées à l’Annexe 4, un certificat
-d’agrément conforme au modèle No III reproduit à l’appendice 3 de la présente Annexe et valable uniquement pour le nombre de conteneurs agréés. Ce certificat, qui
-portera le numéro ou les numéros d’ordre du constructeur du conteneur ou des
+d’agrément conforme au modèle No III reproduit à l’appendice 3 de la présente
+Annexe et valable uniquement pour le nombre de conteneurs agréés. Ce certificat,
+qui portera le numéro ou les numéros d’ordre du constructeur du conteneur ou des
 conteneurs auxquels il se rapporte, autorisera le demandeur à apposer sur chaque
-conteneur agréé la plaque d’agrément prévue au paragraphe 5 de la présente Annexe.
+conteneur agréé la plaque d’agrément prévue au par. 5 de la présente Annexe.
 
 31
 
@@ -1118,11 +1146,9 @@ Les notes explicatives ne modifient pas les dispositions de la présente
 Convention ou de ses Annexes; elles en précisent simplement le contenu, la
 signification et la portée.
 
-iii) En particulier, eu égard aux principes définis par les dispositions de l’article
-12 et de l’Annexe 4 de la présente Convention, relatifs à l’agrément des
-conteneurs pour le transport sous scellement douanier, les notes explicatives
-précisent, s’il y a lieu, les techniques de construction qui doivent être acceptées par les Parties Contractantes comme répondant à ces dispositions. Elles
-précisent aussi, le cas échéant, les techniques de construction qui ne satisfont
+iii) En particulier, eu égard aux principes définis par les dispositions de l’art. 12
+et de l’Annexe 4 de la présente Convention, relatifs à l’agrément des conteneurs pour le transport sous scellement douanier, les notes explicatives précisent, s’il y a lieu, les techniques de construction qui doivent être acceptées
+par les Parties Contractantes comme répondant à ces dispositions. Elles précisent aussi, le cas échéant, les techniques de construction qui ne satisfont
 pas à ces dispositions.
 iv) Les notes explicatives sont un instrument d’application des dispositions de la
 présente Convention et de ses Annexes en fonction de l’évolution des techniques et des exigences d’ordre économique.
@@ -1134,7 +1160,7 @@ Texte principal de la convention
 0.1
 
 Article premier
-Alinéa c) i) – Conteneurs «partiellement clos»
+Al. c) i) – Conteneurs «partiellement clos»
 
 0.1.c)i)-1
 
@@ -1143,7 +1169,8 @@ Alinéa c) i) – Conteneurs «partiellement clos»
 36
 
 On entend par «conteneurs constituant un compartiment partiellement
-clos» au sens de l’alinéa c) i) de l’article premier, des engins généralement constitués par un plancher et une superstructure délimitant un espace de chargement équivalent à celui d’un conteneur clos. La superstructure est généralement faite d’éléments métalliques constituant la
+clos» au sens de l’alinéa c) i) de l’article premier, des engins généralement constitués par un plancher et une superstructure délimitant un
+espace de chargement équivalent à celui d’un conteneur clos. La superstructure est généralement faite d’éléments métalliques constituant la
 carcasse d’un conteneur. Ces types de conteneurs peuvent comporter
 également une ou plusieurs parois latérales ou frontales. Certains de ces
 conteneurs comportent simplement un toit relié au plancher par des
@@ -1161,7 +1188,7 @@ Conteneurs – Conv. de 1972
 
 0.631.250.112
 
-Alinéa c) – Accessoires et équipements du conteneur
+Al. c) – Accessoires et équipements du conteneur
 0.1.c)-1
 
 L’expression «accessoires et équipements du conteneur» englobe, en
@@ -1171,7 +1198,7 @@ b) petits appareils (enregistreurs de température ou de chocs, etc.)
 conçus pour indiquer ou enregistrer les variations des conditions
 ambiantes et les chocs;
 c) cloisons intérieures, palettes, rayons, supports, crochets et autres dispositifs analogues servant à l’arrimage des marchandises.
-Alinéa c) – Carrosseries amovibles
+Al. c) – Carrosseries amovibles
 
 0.1 c)-2
 
@@ -1186,15 +1213,16 @@ Annexe 1
 
 1.1
 
-Paragraphe 1 – Utilisation de feuilles en matière plastique pour les
-marques et les numéros d’identification figurant sur des conteneurs
+Par. 1 – Utilisation de feuilles en matière plastique pour les marques et
+les numéros d’identification figurant sur des conteneurs
 
 1.1-1
 
 Pour que les marques et les numéros d’identification figurant sur les
 conteneurs puissent être considérés comme inscrits de façon durable
 lorsqu’une feuille en matière plastique est utilisée, les conditions ciaprès doivent être remplies:
-a) Un adhésif de qualité sera utilisé. La bande, une fois appliquée, devra présenter une résistance à la traction plus faible que la force
+a) Un adhésif de qualité sera utilisé. La bande, une fois appliquée,
+devra présenter une résistance à la traction plus faible que la force
 d’adhésion de sorte qu’il soit impossible de décoller la bande sans
 l’endommager. Une bande obtenue par coulage satisfait à ces exigences. Une bande fabriquée par calandrage ne pourra pas être utilisée.
 b) Lorsque les marques et les numéros d’identification devront être
@@ -1218,11 +1246,11 @@ Annexe 4
 
 4.2
 
-Article 2
+Art. 2
 
 Régime général
 
-Paragraphe 1, alinéa a) – Assemblage des éléments constitutifs
+Par. 1, al. a) – Assemblage des éléments constitutifs
 4.2.1.a)-1 a) Lorsque des dispositifs d’assemblage (rivets, vis, boulons et écrous,
 etc.) sont utilisés, un nombre suffisant de ces dispositifs seront placés de l’extérieur, traverseront les éléments assemblés et dépasseront
 à l’intérieur où ils seront fixés de manière sûre (par exemple, rivés,
@@ -1230,26 +1258,27 @@ soudés, bagués ou boulonnés et rivés ou soudés sur l’écrou). Toutefois l
 intervention de part de l’intérieur. Nonobstant ce qui précède, le
 plancher des conteneurs peut être fixé au moyen de vis autotaraudeuses, de rivets autoperceurs, de rivets insérés au moyen d’une charge
 explosive ou de clous insérés pneumatiquement, placés de l’intérieur
-et traversant à angle droit le plancher et les traverses métalliques inférieures, à condition que, sauf dans le cas des vis autotaraudeuses,
+et traversant à angle droit le plancher et les traverses métalliques
+inférieures, à condition que, sauf dans le cas des vis autotaraudeuses,
 certaines des extrémités soient noyées dans la partie extérieure de la
 traverse ou soudées sur elle.
-b) L’autorité compétente détermine le nombre et la nature des dispositifs d’assemblage qui doivent satisfaire aux conditions de l’alinéa a)
-de la présente note, en s’assurant qu’il n’est pas possible de déplacer
-les éléments constitutifs ainsi assemblés sans laisser de traces visibles. Le choix et la pose des autres dispositifs d’assemblage ne sont
+b) L’autorité compétente détermine le nombre et la nature des dispositifs d’assemblage qui doivent satisfaire aux conditions de l’al. a) de
+la présente note, en s’assurant qu’il n’est pas possible de déplacer les
+éléments constitutifs ainsi assemblés sans laisser de traces visibles.
+Le choix et la pose des autres dispositifs d’assemblage ne sont
 soumis à aucune restriction.
 c) Les dispositifs d’assemblage qui peuvent être enlevés et remplacés
 sans laisser de traces visibles par action sur un seul côté, c’est-à-dire
 sans qu’il soit nécessaire d’intervenir de part et d’autre des éléments
-à assembler, ne seront pas admis au sens de l’alinéa a) de la présente
+à assembler, ne seront pas admis au sens de l’al. a) de la présente
 note. Il s’agit, en particulier, des rivets à expansion, des rivets
 «aveugles» et similaires. Néanmoins, les rivets aveugles peuvent
-servir à condition qu’un nombre suffisant d’autres dispositifs
-d’assemblage décrits dans la Note explicative 4.2.1.a)-1 a) de
-l’annexe 6 à la Convention soit utilisé pour l’assemblage des éléments constitutifs.
+servir à condition qu’un nombre suffisant d’autres dispositifs d’assemblage décrits dans la Note explicative 4.2.1.a)-1 a) de l’annexe 6
+à la Convention soit utilisé pour l’assemblage des éléments constitutifs.
 d) Les modes d’assemblage décrits ci-dessus s’appliquent aux conteneurs spéciaux, par exemple aux conteneurs isothermes, aux conteneurs frigorifiques et aux conteneurs citernes, dans la mesure où ils
 ne sont pas incompatibles avec les prescriptions techniques auxquelles ces conteneurs doivent satisfaire eu égard à leur utilisation.
 Lorsqu’il n’est pas possible, pour des raisons techniques, de fixer les
-éléments de la façon décrite à l’alinéa a) de la présente note, les éléments constitutifs pourront être assemblés au moyen des dispositifs
+éléments de la façon décrite à l’al. a) de la présente note, les éléments constitutifs pourront être assemblés au moyen des dispositifs
 visés à l’alinéa c) de la présente note, à condition que le dispositif de
 fixation utilisé sur la face intérieure de la paroi ne soit pas accessible
 de l’extérieur.
@@ -1260,7 +1289,7 @@ Conteneurs – Conv. de 1972
 
 0.631.250.112
 
-Paragraphe 1, alinéa b) – Portes et autres systèmes de fermeture
+Par. 1, al. b) – Portes et autres systèmes de fermeture
 4.2.1.b)-1 a) Le dispositif permettant l’apposition du scellement douanier doit:
 i) être fixé par soudure ou à l’aide d’au moins deux dispositifs
 d’assemblage conformes à l’alinéa a) de la note explicative
@@ -1268,33 +1297,31 @@ d’assemblage conformes à l’alinéa a) de la note explicative
 ii) être conçu de telle manière qu’il ne puisse, une fois le conteneur
 fermé et scellé, être enlevé sans laisser de traces visibles.
 Il doit aussi:
-comporter
-des trous d’au moins 11 mm de diamètre ou des fentes
-iii)
+iii) comporter des trous d’au moins 11 mm de diamètre ou des fentes
 d’au moins 11 mm de long sur 3 mm de large, et
 iv) présenter une sûreté égale quel que soit le type de scellement
 utilisé.
 b) Les charnières, pentures, gonds et autres dispositifs d’attache des
 portes, etc., devront être fixés conformément aux prescriptions de
-l’alinéa a) i) et ii) de la présente note. De plus, les différentes parties
+l’al. a) i) et ii) de la présente note. De plus, les différentes parties
 constitutives des dispositifs d’attache (axes ou tiges des charnières
-ou des gonds, par exemple), pour autant qu’elles soient indispensables pour garantir la sécurité douanière du conteneur (voir croquis no
-7 joint à la présente annexe) seront agencées de manière à ne pas
+ou des gonds, par exemple), pour autant qu’elles soient indispensables pour garantir la sécurité douanière du conteneur (voir croquis
+no 7 joint à la présente annexe) seront agencées de manière à ne pas
 pouvoir être enlevées ou démontées sans laisser de traces visibles
 lorsque le conteneur est fermé et scellé. Toutefois, lorsque le dispositif d’attache n’est pas accessible de l’extérieur, il suffira que la
 porte, etc., une fois fermée et scellée, ne puisse en être retirée sans
 laisser de traces visibles. Lorsque la porte ou le système de fermeture
 comporte plus de deux gonds, seuls les deux gonds qui sont les plus
 proches des extrémités de la porte doivent être fixés conformément
-aux prescriptions de l’alinéa a) i) et ii) ci-dessus.
+aux prescriptions de l’al. a) i) et ii) ci-dessus.
 c) Exceptionnellement, dans le cas de conteneurs calorifugés, le dispositif de scellement douanier, les charnières et les autres pièces dont
 l’enlèvement permettrait d’accéder à l’intérieur du conteneur ou à
 des espaces dans lesquels des marchandises pourraient être cachées,
 peuvent être fixés aux portes de ce conteneur au moyen des systèmes
 suivants:
 i) Des boulons ou des vis de fixation introduits depuis l’extérieur
-mais qui ne satisfont pas par ailleurs aux exigences de l’alinéa a)
-de la note explicative 4.2.1.a)-1 ci-dessus, sous réserve:
+mais qui ne satisfont pas par ailleurs aux exigences de l’al. a) de
+la note explicative 4.2.1.a)-1 ci-dessus, sous réserve:
 que les pointes des boulons ou des vis de fixation soient ancrées
 dans une plaque taraudée ou dans un dispositif semblable monté
 derrière le panneau extérieur de la porte; et
@@ -1313,11 +1340,12 @@ Régime général
 ii) Un dispositif de fixation introduit de l’intérieur de la porte isolée, sous réserve:
 que la tige de fixation et le collier de blocage du dispositif soient
 assemblés au moyen d’un outillage pneumatique ou hydraulique
-et soient fixés derrière une plaque ou un dispositif analogue inséré entre le revêtement extérieur de la porte et l’isolant; et
+et soient fixés derrière une plaque ou un dispositif analogue
+inséré entre le revêtement extérieur de la porte et l’isolant; et
 que la tête de la tige de fixation ne soit pas accessible de
 l’intérieur du conteneur; et
-qu’un nombre suffisant de colliers de blocage et de tiges de fixation soient soudés ensemble et qu’il ne soit pas possible
-d’enlever les dispositifs sans laisser de traces visibles (voir croquis no 8 joint à la présente annexe).
+qu’un nombre suffisant de colliers de blocage et de tiges de fixation soient soudés ensemble et qu’il ne soit pas possible d’enlever les dispositifs sans laisser de traces visibles (voir croquis
+no 8 joint à la présente annexe).
 Le terme «conteneur calorifugé» doit être interprété comme
 s’appliquant aux conteneurs frigorifiques et isothermes.
 d) Les conteneurs comportant un nombre important de fermetures telles
@@ -1328,19 +1356,24 @@ seront reliées par un dispositif commun exigeant un seul scellement
 ou pourvues d’un couvercle répondant au même but.
 e) Les conteneurs à tout ouvrant seront construits de manière à limiter
 autant que possible le nombre de scellements douaniers.
-Paragraphe 1, alinéa c) – Ouvertures de ventilation
+Par. 1, al. c) – Ouvertures de ventilation
 4.2.1.c)-1 a) Leur dimension maximale ne devra pas, en principe, dépasser 400 mm.
 b) Les ouvertures permettant l’accès direct au conteneur seront obturées:
-i) par une toile métallique ou une plaque métallique perforée (dimension maximale des trous: 3 mm dans les deux cas) et protégée par un grillage métallique soudé (dimension maximale des
-mailles: 10 mm); ou
+i) par une toile métallique ou une plaque métallique perforée
+(dimension maximale des trous: 3 mm dans les deux cas) et
+protégée par un grillage métallique soudé (dimension maximale
+des mailles: 10 mm); ou
 ii) par une plaque métallique perforée unique d’épaisseur suffisante
 (dimension maximale des trous: 3 mm; épaisseur de la plaque:
 au moins 1 mm).
 c) Les ouvertures ne permettant pas l’accès direct au conteneur (par
-exemple du fait de l’utilisation de systèmes de coudes ou de chicanes) doivent être munies des dispositifs mentionnés à l’alinéa b),
-dans lesquels cependant les dimensions des trous et mailles peuvent
+exemple du fait de l’utilisation de systèmes de coudes ou de chicanes) doivent être munies des dispositifs mentionnés à l’al. b), dans
+lesquels cependant les dimensions des trous et mailles peuvent
 atteindre 10 mm (pour la toile métallique ou la plaque métallique) et
 20 mm (pour le grillage métallique).
+d) Lorsque des ouvertures seront pratiquées dans des bâches, les dispositifs mentionnés à l’al. b) de la présente note seront en principe
+exigés. Cependant, les systèmes d’obturation constitués par une plaque métallique perforée placée à l’extérieur et une toile de métal ou
+d’une autre matière, fixée à l’intérieur, seront admis.
 
 40
 
@@ -1348,10 +1381,6 @@ Conteneurs – Conv. de 1972
 
 0.631.250.112
 
-d) Lorsque des ouvertures seront pratiquées dans des bâches, les dispositifs mentionnés à l’alinéa b) de la présente note seront en principe
-exigés. Cependant, les systèmes d’obturation constitués par une
-plaque métallique perforée placée à l’extérieur et une toile de métal
-ou d’une autre matière, fixée à l’intérieur, seront admis.
 e) Des dispositifs identiques non métalliques pourront être admis à la
 condition que les dimensions des trous et des mailles soient respectées et que le matériau utilisé soit suffisamment résistant pour que
 ces trous ou ces mailles ne puissent pas être agrandis sensiblement
@@ -1360,33 +1389,40 @@ pas pouvoir être remplacé en agissant d’un seul côté de la bâche.
 f) L’ouverture de ventilation peut être équipée d’un dispositif de protection. Ce dispositif sera fixé à la bâche de façon à permettre un
 contrôle douanier de cette ouverture. Il sera fixé à la bâche à une
 distance d’au moins 5 cm de l’écran de l’ouverture de ventilation.
-Paragraphe l’alinéa c) – Ouvertures d’écoulement
+Par. 1, al. c) – Ouvertures d’écoulement
 4.2.1.c)-2 a) Leur dimension maximale ne devra pas, en principe, dépasser 35 mm.
 b) Les ouvertures permettant l’accès direct aux marchandises seront
-pourvues des dispositifs indiqués à l’alinéa b) de la note explicative
+pourvues des dispositifs indiqués à l’al. b) de la note explicative
 4.2.1.c)-1 pour les ouvertures de ventilation.
 c) Lorsque les ouvertures d’écoulement ne permettent pas l’accès direct
-aux marchandises, les dispositifs visés à l’alinéa b) de la présente
-note ne seront pas exigés, à condition que les ouvertures soient pourvues d’un système sûr de chicanes, facilement accessible de
-l’intérieur du conteneur.
+aux marchandises, les dispositifs visés à l’al. b) de la présente note
+ne seront pas exigés, à condition que les ouvertures soient pourvues
+d’un système sûr de chicanes, facilement accessible de l’intérieur du
+conteneur.
 4.4
 
-Article 4
-Paragraphe 3 – Bâches faites de plusieurs pièces
+Art. 4
+Par. 3 – Bâches faites de plusieurs pièces
 
 4.4.3-1
 
-a) Les diverses pièces d’une même bâche peuvent être faites de matériaux différents, satisfaisant aux dispositions du paragraphe 2 de
-l’article 4 de l’Annexe 4.
+a) Les diverses pièces d’une même bâche peuvent être faites de matériaux différents, satisfaisant aux dispositions du par. 2 de l’art. 4 de
+l’Annexe 4.
 b) Dans la confection de la bâche, toute disposition des pièces donnant
 des garanties de sécurité suffisantes sera admise, à condition que
-l’assemblage soit réalisé conformément aux prescriptions de l’article
-4 de l’Annexe 4.
-Paragraphe 6, alinéa a) – Conteneurs bâchés à anneaux coulissants
+l’assemblage soit réalisé conformément aux prescriptions de l’art. 4
+de l’Annexe 4.
+Par. 6, al. a) – Conteneurs bâchés à anneaux coulissants
 
-4.4.6.a)-1 Les croquis N° 1, N° 2 et N° 3,joints à la présente Annexe, offrent des
+4.4.6.a)-1 Les croquis No 1, No 2 et No 3, joints à la présente Annexe, offrent des
 exemples de dispositif de fixation de la bâche d’un conteneur et de système de fixation des bâches autour des ferrures de coin des conteneurs,
 acceptables par la douane.
+4.4.6.a)-2 Des anneaux de fixation en métal coulissant sur les barres métalliques
+fixées aux conteneurs sont acceptables aux fins du présent paragraphe
+(voir croquis no 5 joint à la présente annexe) à condition:
+a) que les barres soient fixées au conteneur à des intervalles maximaux
+de 60 cm, de telle manière qu’on ne puisse les enlever et les remettre
+en place sans laisser de traces visibles;
 
 41
 
@@ -1394,63 +1430,59 @@ acceptables par la douane.
 
 Régime général
 
-4.4.6.a)-2 Des anneaux de fixation en métal coulissant sur les barres métalliques
-fixées aux conteneurs sont acceptables aux fins du présent paragraphe
-(voir croquis n° 5 joint à la présente annexe) à condition:
-a) que les barres soient fixées au conteneur à des intervalles maximaux
-de 60 cm, de telle manière qu’on ne puisse les enlever et les remettre
-en place sans laisser de traces visibles;
 b) que les anneaux soient faits d’une double boucle ou pourvus d’une
 barre centrale et qu’ils soient fabriqués d’une seule pièce sans soudure;
-c) que la bâche soit fixée au conteneur d’une façon qui satisfasse strictement à la condition énoncée à l’alinéa a) de l’article premier de
+c) que la bâche soit fixée au conteneur d’une façon qui satisfasse strictement à la condition énoncée à l’al. a) de l’article premier de
 l’annexe 4 à la présente Convention.
-Paragraphe 6, alinéa a) – Conteneurs bâchés munis de pontets-tourniquets
+Par. 6, al. a) – Conteneurs bâchés munis de pontets-tourniquets
 4.4.6.a)-3 Des pontets-tourniquets métalliques, dont chacun pivote dans un étrier
-métallique fixé au conteneur, sont acceptables aux fins du présent paragraphe (voir le croquis n° 6 ci-joint), à condition:
+métallique fixé au conteneur, sont acceptables aux fins du présent paragraphe (voir le croquis no 6 ci-joint), à condition:
 a) que chaque étrier soit fixé au conteneur de telle manière qu’on ne
 puisse l’enlever et le remettre en place sans laisser de traces visibles;
 b) que le ressort de chaque étrier soit complètement enfermé dans un
 couvercle métallique en forme de cloche.
-Paragraphe 6, alinéa b) – Bâches attachées de manière permanente
+Par. 6, al. b) – Bâches attachées de manière permanente
 4.4.6.b)-1 Lorsqu’un ou plusieurs bords de la bâche sont fixés de manière permanente au corps du conteneur, la bâche sera maintenue par une bande ou
 des bandes de métal ou de tout autre matériau approprié, ancrée au corps
 du conteneur par des dispositifs d’assemblage satisfaisant aux exigences
-de l’alinéa a) de la note 4.2.1.a)-1 de la présente annexe.
-Paragraphe 8 – Espaces entre les anneaux et entre les œillets
+de l’al. a) de la note 4.2.1.a)-1 de la présente annexe.
+Par. 8 – Espaces entre les anneaux et entre les œillets
 4.4.8-1
 
 Les espaces supérieurs à 200 mm mais ne dépassant pas 300 mm sont
 admissibles au-dessus des montants si les anneaux sont encastrés dans
 les panneaux latéraux et si les œillets sont ovales et suffisamment petits
 pour passer tout juste au-dessus des anneaux.
-Paragraphe 9 – Câbles de fermeture avec âme en textile
+Par. 9 – Câbles de fermeture avec âme en textile
 
 4.4.9-1
-
-42
 
 Sont admissibles, aux fins de ce paragraphe, les câbles constitués par une
 âme en matière textile entourée d’au moins quatre torons constitués uniquement de fils d’acier et recouvrant entièrement l’âme, à condition que
 le diamètre de ces câbles soit d’au moins 3 mm (sans tenir compte,
 éventuellement, d’une gaine en matière plastique transparente).
+Par. 11, al. a) i – Rabat de tension des bâches
+
+4.4.11.a)-1 Sur de nombreux conteneurs, la bâche est munie à l’extérieur d’un rabat
+horizontal percé d’oeillets s’étendant le long de la paroi latérale du
+conteneur. Ces rabats, appelés rabats de tension, sont destinés à permettre de tendre la bâche à l’aide de cordes ou de dispositifs semblables.
+Ces rabats ont été utilisés pour cacher des entailles horizontales pratiquées dans les bâches, qui permettaient d’accéder de manière illicite aux
+marchandises transportées dans le conteneur. C’est pourquoi il est
+recommandé de ne pas autoriser l’utilisation de rabats de ce type. Ils
+peuvent être remplacés par les dispositifs suivants:
+42
 
 Conteneurs – Conv. de 1972
 
 0.631.250.112
 
-Paragraphe 11, alinéa a) i – Rabat de tension des bâches
-4.4.11.a)-1 Sur de nombreux conteneurs, la bâche est munie à l’extérieur d’un rabat
-horizontal percé d’oeillets s’étendant le long de la paroi latérale du
-conteneur. Ces rabats, appelés rabats de tension, sont destinés à permettre de tendre la bâche à l’aide de cordes ou de dispositifs semblables.
-Ces rabats ont été utilisés pour cacher des entailles horizontales pratiquées dans les bâches, qui permettaient d’accéder de manière illicite aux
-marchandises transportées dans le conteneur. C’est pourquoi il est recommandé de ne pas autoriser l’utilisation de rabats de ce type. Ils peuvent être remplacés par les dispositifs suivants:
 a) rabats de tension d’un type semblable, fixés à l’intérieur de la bâche;
 ou
 b) petits rabats individuels percés chacun d’un oeillet, fixés sur la face
 extérieure de la bâche et répartis à des intervalles tels qu’ils permettent de tendre la bâche de manière satisfaisante.
 Une autre solution, possible dans certains cas, consiste à éviter
 l’utilisation des rabats de tension sur les bâches.
-Paragraphe 11, alinéa a) iii) – Lanière des bâches
+Par. 11, al. a) iii) – Lanière des bâches
 4.4.11.a)-2 Les matières suivantes sont considérées comme convenant pour la
 confection des lanières:
 a) cuir;
@@ -1458,10 +1490,10 @@ b) matières textiles, non extensibles, y compris le tissu recouvert de
 matière plastique ou caoutchouté, à condition qu’elles ne puissent
 être soudées ou reconstituées après rupture sans laisser de traces apparentes. En outre, la matière plastique de recouvrement des lanières
 sera transparente et sa surface sera lisse.
-4.4.11.a)-3 Le dispositif présenté dans le croquis N° 3 joint à la présente Annexe
-répond aux prescriptions de la dernière partie du paragraphe 11.a) de
-l’article 4 de l’Annexe 4. Il répond aussi aux prescriptions de l’alinéa a)
-du paragraphe 6 de l’article 4 de l’Annexe 4.
+4.4.11.a)-3 Le dispositif présenté dans le croquis No 3 joint à la présente Annexe
+répond aux prescriptions de la dernière partie du par. 11.a) de l’art. 4 de
+l’Annexe 4. Il répond aussi aux prescriptions de l’al. a) du par. 6 de
+l’art. 4 de l’Annexe 4.
 
 5.
 
@@ -1469,7 +1501,7 @@ Annexe 5
 
 5.1
 
-Paragraphe 1 – Agrément pour des ensembles de conteneurs bâchés
+Par. 1 – Agrément pour des ensembles de conteneurs bâchés
 
 5.1-1
 
@@ -1501,8 +1533,8 @@ Croquis No 3
 
 Autre exemple de dispositif de fixation d’une bâche de conteneur
 Le dispositif reproduit ci-dessous répond aux prescriptions de la dernière partie du
-paragraphe 11.a) de l’article 4 de l’Annexe 4. Il répond aussi aux prescriptions du
-paragraphe 6 de l’article 4 de l’Annexe 4.
+par. 11.a) de l’art. 4 de l’Annexe 4. Il répond aussi aux prescriptions du par. 6 de
+l’art. 4 de l’Annexe 4.
 
 46
 
@@ -1546,7 +1578,7 @@ Composition et règlement intérieur du Comité de gestion
 Art. 1
 1. Les Parties Contractantes sont membres du Comité de gestion.
 2. Le Comité peut décider que les administrations compétentes des Etats visés à
-l’article 18 de la présente Convention qui ne sont pas Parties Contractantes ou les
+l’art. 18 de la présente Convention qui ne sont pas Parties Contractantes ou les
 représentants des organisations internationales pourront, pour les questions les intéressant, assister aux sessions du Comité en qualité d’observateurs.
 Art. 2
 Le Conseil de coopération douanière fournit au Comité les services de secrétariat
@@ -1558,35 +1590,39 @@ Les administrations compétentes des Parties Contractantes communiquent au
 Conseil de coopération douanière des propositions motivées d’amendements à la
 présente Convention, ainsi que les demandes d’inscription de questions à l’ordre du
 jour des sessions du Comité. Le Conseil de coopération douanière porte ces communications à la connaissance des autorités compétentes des Parties Contractantes et de
-ceux des Etats visés à l’article 18 de la présente Convention qui ne sont pas Parties
+ceux des Etats visés à l’art. 18 de la présente Convention qui ne sont pas Parties
 Contractantes.
 Art. 5
 1. Le Conseil de coopération douanière convoque le Comité à une date fixée par ce
-dernier, mais au moins une fois tous les deux ans et également sur demande des administrations compétentes d’au moins cinq Parties contractantes.12 Il distribue le
+dernier, mais au moins une fois tous les deux ans et également sur demande des
+administrations compétentes d’au moins cinq Parties contractantes.12 Il distribue le
 projet d’ordre du jour aux administrations compétentes des Parties Contractantes et
-de ceux des Etats visés à l’article 18 de la présente Convention qui ne sont pas Parties Contractantes six semaines au moins avant la session du Comité.
+de ceux des Etats visés à l’art. 18 de la présente Convention qui ne sont pas Parties
+Contractantes six semaines au moins avant la session du Comité.
 
 12
 
 52
 
-Nouvelle teneur selon la modification adoptée par le Conseil fédéral le 4 mars 1985, en
-vigueur depuis le 18 sept. 1985 (RO 1985 1088).
+Nouvelle teneur selon la modification adoptée par le Conseil fédéral le 4 mars 1985,
+en vigueur depuis le 18 sept. 1985 (RO 1985 1088).
 
 Conteneurs – Conv. de 1972
 
 0.631.250.112
 
-2. Sur décision du Comité prise en vertu des dispositions du paragraphe 2 de l’article
-premier du présent Règlement, le Conseil de coopération douanière invite les administrations compétentes de ceux des Etats visés à l’article 18 de la présente Convention qui ne sont pas Parties Contractantes, ainsi que les organisations internationales
+2. Sur décision du Comité prise en vertu des dispositions du par. 2 de l’article
+premier du présent Règlement, le Conseil de coopération douanière invite les administrations compétentes de ceux des Etats visés à l’art. 18 de la présente Convention
+qui ne sont pas Parties Contractantes, ainsi que les organisations internationales
 intéressées, à se faire représenter par des observateurs aux sessions du Comité.
 Art. 6
 Les propositions sont mises aux voix. Chaque Partie Contractante représentée à la
 réunion dispose d’une voix. Les propositions autres que les amendements à la présente Convention sont adoptées par le Comité à la majorité des suffrages exprimés
 par les membres présents et votants. Les amendements à la présente Convention,
 ainsi que les décisions concernant l’entrée en vigueur de ses amendements dans le
-cas prévu du paragraphe 5 de l’article 21 et du paragraphe 6 de l’article 22 de la présente Convention sont adoptés à la majorité des deux tiers des suffrages exprimés
-par les membres présents et votants.
+cas prévu du par. 5 de l’art. 21 et du par. 6 de l’art. 22 de la présente Convention
+sont adoptés à la majorité des deux tiers des suffrages exprimés par les membres
+présents et votants.
 Art. 7
 Le Comité adopte un rapport avant la clôture de sa session.
 Art. 8
@@ -1602,22 +1638,21 @@ Régime général
 Protocole de signature
 Au moment de procéder à la signature de la présente Convention portant la date de
 ce jour, les soussignés, dûment autorisés par leurs gouvernements, font les déclarations suivantes:
-1. La reconnaissance du principe de l’admission temporaire des conteneurs est incompatible avec la procédure consistant à ajouter le poids ou la valeur du conteneur
-placé en admission temporaire au poids ou à la valeur des marchandises pour le calcul des droits et taxes perçus à l’importation. La majoration du poids de la marchandise d’un coefficient de tare déterminé légalement pour les marchandises transportées en conteneurs est admise, à condition qu’elle soit appliquée en raison de
+1. La reconnaissance du principe de l’admission temporaire des conteneurs est
+incompatible avec la procédure consistant à ajouter le poids ou la valeur du conteneur placé en admission temporaire au poids ou à la valeur des marchandises pour le
+calcul des droits et taxes perçus à l’importation. La majoration du poids de la marchandise d’un coefficient de tare déterminé légalement pour les marchandises transportées en conteneurs est admise, à condition qu’elle soit appliquée en raison de
 l’absence ou de la nature de l’emballage et non du fait que les marchandises sont
 transportés par conteneurs.
 2. Les dispositions de la présente Convention ne limitent en rien l’application des
 dispositions nationales ou des accords internationaux de caractère non douanier qui
 réglementent l’utilisation des conteneurs.
 3. La limitation du volume intérieur à un mètre cube prévue à l’article premier de la
-présente Convention n’implique pas l’application de règles plus restrictives aux
-conteneurs d’un volume inférieur et les Parties Contractantes s’efforceront
-d’appliquer à ces derniers une procédure d’admission temporaire équivalant à celle
-qu’elles appliquent aux conteneurs définis dans la présente Convention.
+présente Convention n’implique pas l’application de règles plus restrictives aux conteneurs d’un volume inférieur et les Parties Contractantes s’efforceront d’appliquer à
+ces derniers une procédure d’admission temporaire équivalant à celle qu’elles appliquent aux conteneurs définis dans la présente Convention.
 4. En ce qui concerne les procédures d’admission temporaire des conteneurs prévues
-par les dispositions des articles 6, 7 et 8 de la présente Convention, les Parties
-Contractantes reconnaissent que la suppression de tout document douanier et de
-toutes garanties d’ordre douanier leur permettrait d’atteindre l’un des objectifs principaux de la présente Convention et elles s’efforceront de parvenir à ce résultat.
+par les dispositions des art. 6, 7 et 8 de la présente Convention, les Parties Contractantes reconnaissent que la suppression de tout document douanier et de toutes
+garanties d’ordre douanier leur permettrait d’atteindre l’un des objectifs principaux
+de la présente Convention et elles s’efforceront de parvenir à ce résultat.
 (Suivent les signatures)
 
 54
@@ -1626,21 +1661,26 @@ toutes garanties d’ordre douanier leur permettrait d’atteindre l’un des ob
 
 Conteneurs – Conv. de 1972
 
-Champ d’application de la convention le 9 juin 2004
+Champ d'application le 9 février 200713
 Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
 
 Algérie
+Arménie
 Australie
 Autriche
+Azerbaïdjan*
 Bélarus*
 Bulgarie
 Canada
 Chine
-Hong Kong
+Hong Konga
 Corée (Sud)
 Cuba*
 Espagne*
@@ -1649,92 +1689,80 @@ Finlande
 Géorgie
 Hongrie
 Indonésie
+Kazakhstan
+Libéria
 Lituanie
 Maroc
+Monténégro
 Nouvelle-Zélande*
 Ouzbékistan
 Pologne
 République tchèque
-Roumanie
+Roumanie*
 Russie*
-Serbie-et-Monténégro
+Serbie
 Slovaquie
 Suisse*
-Trinité-et-Tobago
-Turquie*
-Ukraine*
 
-14 décembre
-10 novembre
+14 décembre 1978 A
+9 juin
+2006 A
+10 novembre 1975 A
 17 juin
-1er septembre
+1977
+17 janvier
+2005 A
+1er septembre 1976
 22 février
-10 décembre
+1977
+10 décembre 1975
 22 janvier
-6 juin
-19 octobre
-23 novembre
-16 avril
-12 novembre
-22 février
-2 juin
-12 décembre
-11 octobre
-27 mars
-14 août
-20 décembre
-27 novembre
-29 avril
-2 juin
-6 mars
-23 août
-6 septembre
-28 mai
-12 octobre
-23 mars
-13 juillet
-1er septembre
-
-*
-
-a
-
-Entrée en vigueur
-
-1978 A
-1975 A
-1977
-1976
-1977
-1975
 1986 A
+6 juin
 1997
+19 octobre
 1984
-1984 A
+23 novembre 1984 A
+16 avril
 1975 A
-1984
+12 novembre 1984
+22 février
 1983
+2 juin
 1999 A
-1973
+12 décembre 1973
+11 octobre
 1989 A
+25 janvier
+2005 A
+16 septembre 2005 A
+27 mars
 2002 A
+14 août
 1990 A
-1974 A
-1996 A
+23 octobre
+2006
+20 décembre 1974 A
+27 novembre 1996 A
+29 avril
 1982
+2 juin
 1993 S
+6 mars
 1975
+23 août
 1976
-2001 A
+6 septembre 2001 A
+28 mai
 1993 S
-1976
-1990 A
-1994
+12 octobre
 1976
 
 14 juin
+9 décembre
 10 mai
 17 décembre
+17 juillet
 1er mars
 22 août
 10 juin
@@ -1748,8 +1776,11 @@ Entrée en vigueur
 2 décembre
 6 décembre
 11 avril
+25 juillet
+16 mars
 27 septembre
 14 février
+3 juin
 6 décembre
 27 mai
 29 octobre
@@ -1759,13 +1790,14 @@ Entrée en vigueur
 6 mars
 1er janvier
 12 avril
-23 septembre
-13 janvier
-1er mars
+
+13
 
 1979
+2006
 1976
 1977
+2005
 1977
 1977
 1976
@@ -1779,8 +1811,11 @@ Entrée en vigueur
 1999
 1975
 1990
+2005
+2006
 2002
 1991
+2006
 1975
 1997
 1982
@@ -1790,11 +1825,46 @@ Entrée en vigueur
 2002
 1993
 1977
-1990
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+
+55
+
+0.631.250.112
+
+Régime général
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
+
+Trinité-et-Tobago
+Turquie*
+Ukraine*
+
+23 mars
+1990 A
+13 juillet
+1994
+1er septembre 1976
+
+23 septembre 1990
+13 janvier
 1995
+1er mars
 1977
 
-Réserves et déclarations, voir ci-après.
+*
+
+a
+
+Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
 RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
 des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit international
@@ -1805,22 +1875,16 @@ Hong Kong est devenue une Région administrative spéciale (RAS) de la Républiq
 populaire de Chine. En vertu de la déclaration chinoise du 20 juin 1997, la Convention est
 également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
 
-55
-
-0.631.250.112
-
-Régime général
-
 Réserves et déclarations
 Suisse
-a) La Suisse accorde le bénéfice de l’admission temporaire aux conteneurs conformément à la procédure définie à l’article 6 de la convention;
+a) La Suisse accorde le bénéfice de l’admission temporaire aux conteneurs conformément à la procédure définie à l’art. 6 de la convention;
 b) L’utilisation en trafic interne des conteneurs placés en admission temporaire,
-prévue à l’article 9 de la convention, est autorisée aux deux conditions énoncées à
+prévue à l’art. 9 de la convention, est autorisée aux deux conditions énoncées à
 l’annexe 3 de la convention;
 c) La convention étend ses effets à la Principauté de Liechtenstein aussi longtemps
-que celle-ci est liée à la Suisse par un traité d’union douanière13.
+que celle-ci est liée à la Suisse par un traité d’union douanière14.
 
-13
+14
 
 56
 
