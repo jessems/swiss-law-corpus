@@ -4,8 +4,8 @@ sr: "0.631.121.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1953/42_42_42"
 title: "Convenzione del 15 dicembre 1950 che istituisce un consiglio di cooperazione doganale (con All. e Protocollo)"
 lang: "it"
-version: "2005-07-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20050718/it/pdf-a/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20050718-it-pdf-a.pdf"
+version: "2007-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20070209/it/pdf-a/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20070209-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 18 giugno 19522
 Istrumento d’adesione depositato dalla Svizzera il 19 dicembre 1952
 Entrata in vigore per la Svizzera il 19 dicembre 1952
 
-(Stato 16 agosto 2005)
+(Stato 9 febbraio 2007)
 
 I Governi firmatari della presente Convenzione,
 considerando l’opportunità di assicurare ai loro regimi doganali la massima concordanza e uniformità e, sopra tutto di studiare i problemi inerenti allo sviluppo e al
@@ -43,8 +43,9 @@ cui ammissione come membro a sé sia accetta al Consiglio.
 b. –
 
 Il Governo di un territorio doganale autonomo, che sia Membro a sé del
-Consiglio in virtù del precedente paragrafo a (ii), cesserà di esserlo dal momento in cui la Parte Contraente che assume la responsabilità ufficiale delle
-sue relazioni diplomatiche ne avrà notificato il recesso.
+Consiglio in virtù del precedente paragrafo a (ii), cesserà di esserlo dal
+momento in cui la Parte Contraente che assume la responsabilità ufficiale
+delle sue relazioni diplomatiche ne avrà notificato il recesso.
 
 c. –
 
@@ -119,7 +120,8 @@ di cooperare con le altre organizzazioni intergovernative in questioni di sua
 competenza.
 
 Art. IV
-I Membri del Consiglio forniranno a quest’ultimo, quando ne sono richiesti, le informazioni e la documentazione necessarie all’adempimento della sua missione;
+I Membri del Consiglio forniranno a quest’ultimo, quando ne sono richiesti, le
+informazioni e la documentazione necessarie all’adempimento della sua missione;
 tuttavia, nessun Membro del Consiglio sarà tenuto a fornire informazioni confidenziali la cui divulgazione ostacolasse l’applicazione della legge, fosse contraria
 3
 
@@ -128,7 +130,8 @@ tuttavia, nessun Membro del Consiglio sarà tenuto a fornire informazioni confid
 2
 
 RU 1960 307. La Svizzera ha denunciato questa conv. con effetto dal 31 dic. 1988
-(RU 1988 1299). Vedi ora la conv. internazionale del 14 giu. 1983 sul sistema armonizzato di designazione e di codificazione delle merci (RS 0.632.11).
+(RU 1988 1299). Vedi ora la conv. internazionale del 14 giu. 1983 sul sistema
+armonizzato di designazione e di codificazione delle merci (RS 0.632.11).
 La Svizzera non ha aderito a questa Convenzione.
 
 Consiglio di cooperazione doganale
@@ -193,10 +196,11 @@ a. –
 Ogni Membro del Consiglio dispone di un voto, tuttavia nessun Membro può
 partecipare alla votazione sulle questioni concernenti l’interpretazione e
 l’applicazione delle Convenzioni in vigore, indicate nell’articolo III, lettera
-d, che precede, se queste non gli sono applicabili, né sugli emendamenti a tali convenzioni;
-
+d, che precede, se queste non gli sono applicabili, né sugli emendamenti a
+tali convenzioni;
 RU 1960 307. La Svizzera ha denunciato questa conv. con effetto dal 31 dic. 1988
-(RU 1988 1299). Vedi ora la conv. internazionale del 14 giu. 1983 sul sistema armonizzato di designazione e di codificazione delle merci (RS 0.632.11).
+(RU 1988 1299). Vedi ora la conv. internazionale del 14 giu. 1983 sul sistema
+armonizzato di designazione e di codificazione delle merci (RS 0.632.11).
 La Svizzera non ha aderito a questa Convenzione.
 
 3
@@ -219,7 +223,8 @@ intergovernativi, le relazioni atte ad assicurare la collaborazione nel prosegui
 
 b. –
 
-il Consiglio può conchiudere accordi che facilitino le consultazioni e la cooperazione con le organizzazioni non governative che hanno interesse alle
+il Consiglio può conchiudere accordi che facilitino le consultazioni e la
+cooperazione con le organizzazioni non governative che hanno interesse alle
 questioni di sua competenza.
 
 Art. X
@@ -388,7 +393,10 @@ Consiglio di cooperazione doganale
 Allegato
 
 Capacità giuridica, privilegi e immunità del consiglio
-Art. I. – Definizioni
+Art. I
+
+Definizioni
+
 Sezione 1
 Per l’applicazione del presente Allegato:
 (i)
@@ -400,7 +408,10 @@ delle sue attribuzioni organiche;
 (ii) Agli effetti dell’articolo V, con l’espressione «rappresentanti dei Membri» si
 intendono tutti i rappresentanti, i rappresentanti supplenti, i periti tecnici e i
 segretari delle delegazioni.
-Art. II. – Personalità giuridica
+Art. II
+
+Personalità giuridica
+
 Sezione 2
 Il Consiglio ha la personalità giuridica. Esso può:
 a.
@@ -416,7 +427,10 @@ c.
 stare in giudizio.
 
 Nell’esercizio di dette facoltà il Segretariato generale rappresenta il Consiglio.
-Art. III. – Patrimonio
+Art. III
+
+Patrimonio
+
 Sezione 3
 Il Consiglio, come pure il suo patrimonio e i suoi averi, ovunque si trovino e chiunque ne sia il detentore, godono dell’immunità giurisdizionale, salvo in casi particolari per i quali esso vi abbia espressamente rinunciato. Rimane tuttavia inteso che la
 rinuncia non può estendersi a misure d’esecuzione.
@@ -427,17 +441,20 @@ esenti da perquisizione, requisizione, confisca, espropriazione e da ogni altra 
 di coercizione esecutiva, amministrativa, giudiziaria o legislativa.
 Sezione 5
 Gli archivi del Consiglio e, in genere, tutti i documenti di sua proprietà o in suo possesso sono, ovunque si trovino, inviolabili.
+
+7
+
+0.631.121.2
+
+Ordinamento generale
+
 Sezione 6
 Senza essere soggetto a controllo, a regolamento o a moratoria il Consiglio può:
 a.
 
 possedere valori di qualsiasi natura e tenere conti in qualsiasi moneta;
-7
 
-0.631.121.2
 b.
-
-Ordinamento generale
 
 il Consiglio è libero di trasferire i suoi fondi da un paese a un altro oppure
 nell’interno di qualsiasi paese e di convertire in qualunque moneta tutti i
@@ -457,7 +474,8 @@ b.
 
 esenti da qualsiasi dazio, divieto o restrizione d’importazione o di esportazione, sugli oggetti che il Consiglio importa o esporta per suo uso ufficiale.
 Tuttavia, rimane inteso che gli oggetti importati in virtù di questa franchigia
-non potranno essere venduti nel territorio del Paese nel quale sono stati introdotti se non alle condizioni ammesse dal Governo di detto paese;
+non potranno essere venduti nel territorio del Paese nel quale sono stati
+introdotti se non alle condizioni ammesse dal Governo di detto paese;
 
 c.
 
@@ -467,16 +485,16 @@ Sezione 9
 Sebbene il Consiglio non pretenda l’esenzione da tasse di consumo o di vendita, che
 incidano sul prezzo di beni mobili e immobili, tuttavia, se gli acquisti gravati da siffatte imposte sono rilevanti, i Membri del Consiglio, ogni qualvolta sarà loro possibile, prenderanno gli accordi amministrativi necessari per ottenerne la remissione
 oppure la restituzione.
-Art. IV. – Facilitazioni in materia di comunicazioni
+Art. IV
+
+Facilitazioni in materia di comunicazioni
+
 Sezione 10
 Per le sue comunicazioni ufficiali il Consiglio gode, nel territorio di ciascun Membro, d’un trattamento non meno favorevole di quello concesso da questo Membro a
 qualsiasi altro Governo, compresa la sua missione diplomatica, in materia di priorità,
 tariffe e tasse della posta lettere, cablogrammi, telegrammi, radiotelegrammi, telefotografie, comunicazioni telefoniche e altre, come anche in materia di tariffe di stampa per le comunicazioni alla stampa e alla radio.
 Sezione 11
 La corrispondenza ufficiale e le altre comunicazioni ufficiali del consiglio non possono essere sottoposte a censura.
-La presente sezione non può in nessun modo essere interpretata come divieto di
-prendere adeguati provvedimenti di sicurezza, che saranno fissati di concerto tra il
-Consiglio e uno dei suoi Membri.
 
 8
 
@@ -484,7 +502,13 @@ Consiglio di cooperazione doganale
 
 0.631.121.2
 
-Art. V. – Rappresentanti dei Membri
+La presente sezione non può in nessun modo essere interpretata come divieto di
+prendere adeguati provvedimenti di sicurezza, che saranno fissati di concerto tra il
+Consiglio e uno dei suoi Membri.
+Art. V
+
+Rappresentanti dei Membri
+
 Sezione 12
 Quando il Consiglio, il Comitato tecnico permanente e gli altri Comitati del Consiglio si riuniscono, i rappresentanti dei Membri godono, nell’esercizio delle loro funzioni e nei viaggi di andata al luogo di riunione o di ritorno da esso, dei seguenti
 privilegi e immunità:
@@ -518,7 +542,8 @@ diplomatiche di grado corrispondente, per quanto concerne il loro bagaglio
 personale.
 
 Sezione 13
-Per garantire ai rappresentanti dei Membri del Consiglio, del Comitato tecnico e degli altri Comitati del Consiglio completa libertà di parola e completa indipendenza
+Per garantire ai rappresentanti dei Membri del Consiglio, del Comitato tecnico e
+degli altri Comitati del Consiglio completa libertà di parola e completa indipendenza
 nell’esercizio delle loro funzioni, essi continueranno a fruire, anche dopo cessazione
 del loro mandato, dell’immunità giurisdizionale per quanto concerne le parole, gli
 scritti o gli atti emanati da essi nell’esercizio delle loro funzioni.
@@ -528,9 +553,6 @@ personale profitto ma allo scopo di garantire l’esercizio, in completa indipen
 delle loro funzioni relative al Consiglio. Ne consegue, che un Membro non ha solamente il diritto ma altresì il dovere di togliere l’immunità al suo rappresentante in
 tutti i casi in cui, a suo parere, questa impedisce che sia fatta giustizia e quando
 l’immunità può essere tolta senza pregiudizio dello scopo per il quale è stata concessa.
-Sezione 15
-Le disposizioni delle Sezioni 12 e 13 non sono opponibili alle autorità dello Stato di
-cui la persona è attinente o del quale essa è o è stata rappresentante.
 
 9
 
@@ -538,7 +560,13 @@ cui la persona è attinente o del quale essa è o è stata rappresentante.
 
 Ordinamento generale
 
-Art. VI. – Funzionari del Consiglio
+Sezione 15
+Le disposizioni delle Sezioni 12 e 13 non sono opponibili alle autorità dello Stato di
+cui la persona è attinente o del quale essa è o è stata rappresentante.
+Art. VI
+
+Funzionari del Consiglio
+
 Sezione 16
 Il Consiglio designa le categorie di funzionari ai quali si applicano le disposizioni
 del presente articolo.
@@ -574,18 +602,18 @@ rimpatrio che i membri delle missioni diplomatiche di grado corrispondente;
 f.
 
 godono del diritto d’importare in franchigia il loro mobilio e i loro effetti
-allorchè per la prima volta assumono le funzioni nel paese interessato e di riesportarli parimente in franchigia nel paese di domicilio al cessare delle loro
-funzioni.
+allorchè per la prima volta assumono le funzioni nel paese interessato e di
+riesportarli parimente in franchigia nel paese di domicilio al cessare delle
+loro funzioni.
 
 Sezione 18
 Oltre ai privilegi e alle immunità previsti nella Sezione 17, il Segretario del Consiglio, il suo coniuge e i figli minorenni godono dei privilegi, immunità, esenzioni e
-facilitazioni concesse ai capi di missioni diplomatiche conformemente al diritto internazionale.
+facilitazioni concesse ai capi di missioni diplomatiche conformemente al diritto
+internazionale.
 Il Segretario generale aggiunto godrà dei privilegi, immunità, esenzioni e facilitazioni concesse ai rappresentanti diplomatici di grado corrispondente.
 Sezione 19
 I privilegi e le immunità sono concessi ai funzionari esclusivamente nell’interesse
 del Consiglio e non per il loro profitto personale. Il Segretario generale può e deve
-togliere l’immunità concessa a un funzionario in tutti i casi in cui, a suo parere, questa impedisce che sia fatta giustizia e quando l’immunità può essere tolta senza pregiudizio degli interessi del Consiglio. Solo il Consiglio ha il diritto di togliere
-l’immunità al Segretario generale.
 
 10
 
@@ -593,7 +621,12 @@ Consiglio di cooperazione doganale
 
 0.631.121.2
 
-Art. VII – Periti in missione per il Consiglio
+togliere l’immunità concessa a un funzionario in tutti i casi in cui, a suo parere, questa impedisce che sia fatta giustizia e quando l’immunità può essere tolta senza pregiudizio degli interessi del Consiglio. Solo il Consiglio ha il diritto di togliere
+l’immunità al Segretario generale.
+Art. VII
+
+Periti in missione per il Consiglio
+
 Sezione 20
 I periti (che non siano i funzionari previsti nell’articolo VI) in missione per il Consiglio e durante detta missione, compreso il viaggio, godono dei privilegi, delle
 immunità e delle facilitazioni necessari al libero esercizio delle loro funzioni; in
@@ -618,7 +651,10 @@ Consiglio e non a loro personale profitto. Il Segretario generale può e deve to
 l’immunità concessa a un perito in tutti i casi in cui, a suo parere, questa impedisce
 che sia fatta giustizia e quando l’immunità può essere tolta senza pregiudizio degli
 interessi del Consiglio.
-Art. VIII. – Abuso dei privilegi
+Art. VIII
+
+Abuso dei privilegi
+
 Sezione 22
 Quando il Consiglio, il Comitato tecnico permanente e i Comitati del Consiglio si
 riuniscono, i rappresentanti dei Membri e i funzionari previsti nelle Sezioni 16 e 20,
@@ -630,25 +666,31 @@ Governo ad abbandonare il paese, con riserva delle seguenti disposizioni:
 (i)
 
 I rappresentanti dei Membri del Consiglio e le persone che conformemente
-alla Sezione 18 godono dell’immunità diplomatica non potranno essere costretti ad abbandonare il paese se non conformemente alla procedura diplomatica applicabile ai rappresentanti diplomatici accreditati in questo paese.
+alla Sezione 18 godono dell’immunità diplomatica non potranno essere
+costretti ad abbandonare il paese se non conformemente alla procedura
+diplomatica applicabile ai rappresentanti diplomatici accreditati in questo
+paese.
 
-(ii) Se si tratta di funzionario al quale non si applichino le disposizioni della Sezione 18, nessuna decisione d’espulsione potrà essere presa senza
-l’approvazione del Ministero degli Affari Esteri del paese di cui si tratta, il
-quale non potrà concederla prima d’aver udito il Segretario generale del
-Consiglio; quest’ultimo avrà inoltre il diritto d’intervenire a favore della persona contro la quale sia stata intentata una procedura d’espulsione.
-
+(ii) Se si tratta di funzionario al quale non si applichino le disposizioni della
+Sezione 18, nessuna decisione d’espulsione potrà essere presa senza l’approvazione del Ministero degli Affari Esteri del paese di cui si tratta, il quale
 11
 
 0.631.121.2
 
 Ordinamento generale
 
+non potrà concederla prima d’aver udito il Segretario generale del Consiglio;
+quest’ultimo avrà inoltre il diritto d’intervenire a favore della persona contro
+la quale sia stata intentata una procedura d’espulsione.
 Sezione 23
 Il Segretario generale collabora in ogni tempo con le autorità competenti dei Membri
 del Consiglio nell’intento di facilitare una buona amministrazione della giustizia, di
 assicurare l’osservanza dei regolamenti di polizia e di evitare qualsiasi abuso che
 potesse derivare dai privilegi, immunità e facilitazioni enumerati nel presente Allegato.
-Art. IX. – Regolamento delle controversie
+Art. IX
+
+Regolamento delle controversie
+
 Sezione 24
 Il Consiglio dovrà prevedere procedure appropriate per il componimento
 a.
@@ -662,7 +704,10 @@ delle controversie in cui fosse coinvolto un funzionario del Consiglio, che in
 virtù della sua posizione ufficiale gode dell’immunità, allorché questa non
 sia stata levata conformemente alle disposizioni delle Sezioni 19 e 21.
 
-Art. X. – Accordi complementari
+Art. X
+
+Accordi complementari
+
 Sezione 25
 Il Consiglio può conchiudere accordi complementari con una o più Parti contraenti
 per completare nei rapporti con le stesse le disposizioni del presente Allegato.
@@ -699,7 +744,8 @@ entra in vigore il giorno del deposito degli strumenti di ratificazione presso i
 ratificazione.
 5. Il presente Protocollo diventa caduco se il Gruppo di Studi o il Consiglio di
 Cooperazione Doganale è sciolto oppure se la condizione giuridica del Gruppo di
-Studi, in seguito a fusione con altra organizzazione o per qualsiasi altra causa, mutasse.
+Studi, in seguito a fusione con altra organizzazione o per qualsiasi altra causa,
+mutasse.
 
 13
 
@@ -720,7 +766,7 @@ Governi firmatari e a tutti i Governi che firmeranno la Convenzione oppure vi ad
 
 Consiglio di cooperazione doganale
 
-Campo d'applicazione della convenzione il 18 luglio 2005
+Campo d'applicazione il 9 febbraio 20077
 Stati partecipanti
 
 Ratifica
@@ -757,18 +803,12 @@ Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
+Ciad
 Cile
 Cina
 Hong Konga b
 Macaoa c
-Cipro
-Colombia
-Comore
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corea (Sud)
-Costa Rica
-Croazia
 
 10 agosto
 31 agosto
@@ -801,18 +841,14 @@ Croazia
 9 aprile
 12 ottobre
 1° luglio
+1° gennaio
+16 febbraio
 1° luglio
 18 luglio
 1° luglio
 7 luglio
-31 agosto
-1° luglio
-1° luglio
-2 settembre
-26 luglio
-2 luglio
-29 agosto
-1° luglio
+
+7
 
 Entrata in vigore
 
@@ -847,18 +883,12 @@ Entrata in vigore
 1965 A
 1971 A
 1992 A
+1993 A
+2005 A
 1966 A
 1983 A
 1987
 1993
-1967 A
-1993 A
-1993 A
-1975 A
-1972 A
-1968 A
-2001 A
-1993 A
 
 10 agosto
 31 agosto
@@ -891,18 +921,12 @@ Entrata in vigore
 9 aprile
 12 ottobre
 1° luglio
+1° gennaio
+16 febbraio
 1° luglio
 18 luglio
 1° luglio
 7 luglio
-31 agosto
-1° luglio
-1° luglio
-2 settembre
-26 luglio
-2 luglio
-29 agosto
-1° luglio
 
 2004
 1992
@@ -935,18 +959,16 @@ Entrata in vigore
 1965
 1971
 1992
+1993
+2005
 1966
 1983
 1987
 1993
-1967
-1993
-1993
-1975
-1972
-1968
-2001
-1993
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
 15
 
 0.631.121.2
@@ -958,11 +980,21 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Cipro
+Colombia
+Comore
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corea (Sud)
+Costa Rica
+Côte d'Ivoire
+Croazia
 Cuba
-Côte d’Ivoire
 Danimarca
+Dominicana, Repubblica
 Ecuador
 Egitto
+El Salvador
 Emirati Arabi Uniti
 Eritrea
 Estonia
@@ -984,31 +1016,29 @@ Guatemala
 Guinea
 Guyana
 Haiti
+Honduras
 India
 Indonesia
 Iran
 Iraq
 Irlanda
 Islanda
-Israele
-Italia
-Kazakstan
-Kenya
-Kirghizistan
-Kuwait
-Lesotho
-Lettonia
-Libano
-Liberia
-Libia
-Lituania
-Lussemburgo
 
-11 luglio
+31 agosto
+1° luglio
+1° luglio
 2 settembre
+26 luglio
+2 luglio
+29 agosto
+2 settembre
+1° luglio
+11 luglio
 19 ottobre
+28 luglio
 16 dicembre
 26 ottobre
+7 luglio
 7 febbraio
 8 agosto
 18 giugno
@@ -1030,35 +1060,33 @@ Lussemburgo
 30 ottobre
 29 luglio
 31 gennaio
+8 dicembre
 15 febbraio
 30 aprile
 16 ottobre
 6 giugno
 23 settembre
 15 febbraio
-23 maggio
-20 novembre
-30 giugno
-24 maggio
-10 febbraio
-4 ottobre
-2 agosto
-22 giugno
-20 maggio
-7 gennaio
-11 gennaio
-18 giugno
-23 gennaio
 
 16
 
 Entrata in vigore
 
-1988 A
+1967 A
+1993 A
+1993 A
+1975 A
+1972 A
+1968 A
+2001 A
 1963 A
+1993 A
+1988 A
 1951
+2004 A
 1997 A
 1956 A
+2005 A
 1979 A
 1995 A
 1992 A
@@ -1080,31 +1108,29 @@ Entrata in vigore
 1991 A
 1976 A
 1958 A
+2005 A
 1971 A
 1957 A
 1959 A
 1990 A
 1952 A
 1971
-1958 A
-1952
-1992 A
-1965 A
-2000 A
-1993 A
-1978 A
-1992 A
-1960 A
-1975 A
-1983 A
-1992 A
-1953
 
-11 luglio
+31 agosto
+1° luglio
+1° luglio
 2 settembre
+26 luglio
+2 luglio
+29 agosto
+2 settembre
+1° luglio
+11 luglio
 4 novembre
+28 luglio
 16 dicembre
 26 ottobre
+7 luglio
 7 febbraio
 8 agosto
 18 giugno
@@ -1126,31 +1152,29 @@ Entrata in vigore
 30 ottobre
 29 luglio
 31 gennaio
+8 dicembre
 15 febbraio
 30 aprile
 16 ottobre
 6 giugno
 4 novembre
 15 febbraio
-23 maggio
-20 novembre
-30 giugno
-24 maggio
-10 febbraio
-4 ottobre
-2 agosto
-22 giugno
-20 maggio
-7 gennaio
-11 gennaio
-18 giugno
-23 gennaio
 
-1988
+1967
+1993
+1993
+1975
+1972
+1968
+2001
 1963
+1993
+1988
 1952
+2004
 1997
 1956
+2005
 1979
 1995
 1992
@@ -1172,25 +1196,13 @@ Entrata in vigore
 1991
 1976
 1958
+2005
 1971
 1957
 1959
 1990
 1952
 1971
-1958
-1952
-1992
-1965
-2000
-1993
-1978
-1992
-1960
-1975
-1983
-1992
-1953
 
 0.631.121.2
 
@@ -1201,6 +1213,20 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Israele
+Italia
+Kazakstan
+Kenya
+Kirghizistan
+Kuwait
+Laos
+Lesotho
+Lettonia
+Libano
+Liberia
+Libia
+Lituania
+Lussemburgo
 Macedonia
 Madagascar
 Malawi
@@ -1214,6 +1240,7 @@ Maurizio
 Messico
 Moldova
 Mongolia
+Montenegro
 Mozambico
 Myanmar
 Namibia
@@ -1228,25 +1255,21 @@ Paesi Bassi
 Antille olandesi
 Pakistan
 Panama
-Papua Nuova Guinea
-Paraguay
-Perù
-Polonia
-Portogallo
-Qatar
-Regno Unito
-Rep. Centrafricana
-Repubblica Ceca
-Repubblica Dominicana
-Romania
-Ruanda
-Russia
-Saint Lucia
-Samoa
-Seicelle
-Senegal
-Serbia e Montenegro
 
+23 maggio
+20 novembre
+30 giugno
+24 maggio
+10 febbraio
+4 ottobre
+16 gennaio
+2 agosto
+22 giugno
+20 maggio
+7 gennaio
+11 gennaio
+18 giugno
+23 gennaio
 1° luglio
 18 febbraio
 6 giugno
@@ -1260,6 +1283,7 @@ Serbia e Montenegro
 8 febbraio
 28 ottobre
 17 settembre
+24 ottobre
 1° luglio
 25 marzo
 30 giugno
@@ -1274,27 +1298,23 @@ Serbia e Montenegro
 1° luglio
 16 novembre
 8 marzo
-18 marzo
-3 ottobre
-27 gennaio
-17 luglio
-26 gennaio
-4 maggio
-12 settembre
-28 luglio
-1° gennaio
-28 luglio
-15 gennaio
-3 marzo
-8 luglio
-12 maggio
-1° ottobre
-25 luglio
-10 marzo
-27 marzo
 
 Entrata in vigore
 
+1958 A
+1952
+1992 A
+1965 A
+2000 A
+1993 A
+2007 A
+1978 A
+1992 A
+1960 A
+1975 A
+1983 A
+1992 A
+1953
 1994 A
 1964 A
 1966 A
@@ -1308,6 +1328,7 @@ Entrata in vigore
 1988 A
 1994 A
 1991 A
+2006 A
 1987 A
 1991 A
 1992 A
@@ -1322,25 +1343,21 @@ Entrata in vigore
 2001
 1955 A
 1996 A
-2002 A
-1969 A
-1970 A
-1974 A
-1953
-1992 A
-1952
-1986 A
-1993 A
-2004 A
-1969 A
-1964 A
-1991 A
-2005 A
-2001 A
-2000 A
-1976 A
-2001 A
 
+23 maggio
+20 novembre
+30 giugno
+24 maggio
+10 febbraio
+4 ottobre
+16 gennaio
+2 agosto
+22 giugno
+20 maggio
+7 gennaio
+11 gennaio
+18 giugno
+23 gennaio
 1° luglio
 18 febbraio
 6 giugno
@@ -1354,6 +1371,7 @@ Entrata in vigore
 8 febbraio
 28 ottobre
 17 settembre
+24 ottobre
 1° luglio
 25 marzo
 30 giugno
@@ -1368,25 +1386,21 @@ Entrata in vigore
 1° luglio
 16 novembre
 8 marzo
-18 marzo
-3 ottobre
-27 gennaio
-17 luglio
-26 gennaio
-4 maggio
-4 novembre
-28 luglio
-1° gennaio
-28 luglio
-15 gennaio
-3 marzo
-8 luglio
-12 maggio
-1° ottobre
-25 luglio
-10 marzo
-27 marzo
 
+1958
+1952
+1992
+1965
+2000
+1993
+2007
+1978
+1992
+1960
+1975
+1983
+1992
+1953
 1994
 1964
 1966
@@ -1400,6 +1414,7 @@ Entrata in vigore
 1988
 1994
 1991
+2006
 1987
 1991
 1992
@@ -1414,24 +1429,7 @@ Entrata in vigore
 2001
 1955
 1996
-2002
-1969
-1970
-1974
-1953
-1992
-1952
-1986
-1993
-2004
-1969
-1964
-1991
-2005
-2001
-2000
-1976
-2001
+
 17
 
 0.631.121.2
@@ -1443,6 +1441,22 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Papua Nuova Guinea
+Paraguay
+Perù
+Polonia
+Portogallo
+Qatar
+Regno Unito
+Rep. Centrafricana
+Romania
+Ruanda
+Russia
+Saint Lucia
+Samoa
+Seicelle
+Senegal
+Serbia
 Sierra Leone
 Singapore
 Siria
@@ -1461,6 +1475,7 @@ Tanzania
 Thailandia
 Timor-Leste
 Togo
+Tonga
 Trinidad e Tobago
 Tunisia
 Turchia
@@ -1468,14 +1483,23 @@ Turkmenistan
 Ucraina
 Uganda
 Ungheria
-Uruguay
-Uzbekistan
-Venezuela
-Vietnam
-Yemen
-Zambia
-Zimbabwe
 
+18 marzo
+3 ottobre
+27 gennaio
+17 luglio
+26 gennaio
+4 maggio
+12 settembre
+28 luglio
+15 gennaio
+3 marzo
+8 luglio
+12 maggio
+1° ottobre
+25 luglio
+10 marzo
+27 marzo
 6 novembre
 9 luglio
 3 novembre
@@ -1494,6 +1518,7 @@ Zimbabwe
 4 febbraio
 19 settembre
 12 febbraio
+1° luglio
 15 ottobre
 20 luglio
 6 giugno
@@ -1501,16 +1526,27 @@ Zimbabwe
 26 giugno
 3 novembre
 16 settembre
-16 settembre
-28 luglio
-1° luglio
-1° luglio
-1° luglio
-27 settembre
-19 marzo
+
+18
 
 Entrata in vigore
 
+2002 A
+1969 A
+1970 A
+1974 A
+1953
+1992 A
+1952
+1986 A
+1969 A
+1964 A
+1991 A
+2005 A
+2001 A
+2000 A
+1976 A
+2001 A
 1975 A
 1975 A
 1959 A
@@ -1529,6 +1565,7 @@ Entrata in vigore
 1972 A
 2003 A
 1990 A
+2005 A
 1973 A
 1966 A
 1951 A
@@ -1536,14 +1573,23 @@ Entrata in vigore
 1992 A
 1964 A
 1968 A
-1977 A
-1992 A
-1996 A
-1993 A
-1993 A
-1978 A
-1981 A
 
+18 marzo
+3 ottobre
+27 gennaio
+17 luglio
+26 gennaio
+4 maggio
+4 novembre
+28 luglio
+15 gennaio
+3 marzo
+8 luglio
+12 maggio
+1° ottobre
+25 luglio
+10 marzo
+27 marzo
 6 novembre
 9 luglio
 3 novembre
@@ -1562,6 +1608,7 @@ Entrata in vigore
 4 febbraio
 19 settembre
 12 febbraio
+1° luglio
 15 ottobre
 20 luglio
 4 novembre
@@ -1569,14 +1616,23 @@ Entrata in vigore
 26 giugno
 3 novembre
 16 settembre
-16 settembre
-28 luglio
-1° luglio
-1° luglio
-1° luglio
-27 settembre
-19 marzo
 
+2002
+1969
+1970
+1974
+1953
+1992
+1952
+1986
+1969
+1964
+1991
+2005
+2001
+2000
+1976
+2001
 1975
 1975
 1959
@@ -1595,6 +1651,7 @@ Entrata in vigore
 1972
 2003
 1990
+2005
 1973
 1966
 1952
@@ -1602,6 +1659,52 @@ Entrata in vigore
 1992
 1964
 1968
+
+0.631.121.2
+
+Consiglio di cooperazione doganale
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Uruguay
+Uzbekistan
+Venezuela
+Vietnam
+Yemen
+Zambia
+Zimbabwe
+
+16 settembre
+28 luglio
+1° luglio
+1° luglio
+1° luglio
+27 settembre
+19 marzo
+
+*
+
+Entrata in vigore
+
+1977 A
+1992 A
+1996 A
+1993 A
+1993 A
+1978 A
+1981 A
+
+16 settembre
+28 luglio
+1° luglio
+1° luglio
+1° luglio
+27 settembre
+19 marzo
+
 1977
 1992
 1996
@@ -1612,17 +1715,17 @@ Entrata in vigore
 
 Riserve e dichiarazioni, vedi qui appresso.
 Ammissione giusta l’art. IIa)ii) della Conv.
-b Dal 13 lug. 1987 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
-c Dal 7 lug. 1993 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione
-d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
-*
+Dal 13 lug. 1987 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
+dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
+una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
+Dal 7 lug. 1993 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una
+dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è una
+Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
+
 a
+b
 
-18
-
-Consiglio di cooperazione doganale
-
-0.631.121.2
+c
 
 Riserve e dichiarazioni
 Australia
