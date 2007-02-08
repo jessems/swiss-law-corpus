@@ -4,8 +4,8 @@ sr: "0.631.122"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/764_764_764"
 title: "Convenzione internazionale del 21 ottobre 1982 sull'armonizzazione dei controlli delle merci alle frontiere (con All.)"
 lang: "it"
-version: "2004-04-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/764_764_764/20040430/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-764_764_764-20040430-it-pdf-a.pdf"
+version: "2007-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/764_764_764/20070209/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-764_764_764-20070209-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 17 settembre 19852
 Istrumento di ratificazione depositato dalla Svizzera il 21 gennaio 1986
 Entrata in vigore per la Svizzera il 21 aprile 1986
 
-(Stato 3 agosto 2004)
+(Stato 9 febbraio 2007)
 
 Preambolo
 Le Parti contraenti,
@@ -48,11 +48,11 @@ legislazione doganale, della riscossione dei dazi e delle tasse all’importazio
 merci;
 
 RU 1986 764; FF 1985 I 1041
+1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
 RU 1986 763
-1
 
 1
 
@@ -85,7 +85,8 @@ prodotti vegetali;
 
 f)
 
-per «controllo di conformità alle norme tecniche», il controllo inteso a verificare che le merci siano conformi alle norme internazionali o nazionali minime previste dalla legislazione e dalla regolamentazione ad esse relative;
+per «controllo di conformità alle norme tecniche», il controllo inteso a verificare che le merci siano conformi alle norme internazionali o nazionali
+minime previste dalla legislazione e dalla regolamentazione ad esse relative;
 
 g)
 
@@ -111,8 +112,7 @@ Art. 3
 Campo d’applicazione
 
 1. La presente Convenzione si applica a tutti i movimenti di merci importate, esportate o in transito, che attraversano una o più frontiere marittime, aeree o terrestri.
-2. La presente Convenzione si applica a tutti i servizi di controllo delle Parti
-contraenti.
+2. La presente Convenzione si applica a tutti i servizi di controllo delle Parti contraenti.
 
 2
 
@@ -225,8 +225,9 @@ Art. 11
 Ordine pubblico
 
 1. Nessuna disposizione della presente Convenzione è di ostacolo all’applicazione
-di divieti o di restrizioni all’importazione, esportazione o transito imposte per
-ragioni di ordine pubblico ed in particolare di pubblica sicurezza, di moralità pubblica, di salute pubblica o di tutela dell’ambiente, del patrimonio culturale o della proprietà industriale, commerciale e intellettuale.
+di divieti o di restrizioni all’importazione, esportazione o transito imposte per ragioni di ordine pubblico ed in particolare di pubblica sicurezza, di moralità pubblica, di
+salute pubblica o di tutela dell’ambiente, del patrimonio culturale o della proprietà
+industriale, commerciale e intellettuale.
 2. Tuttavia, ogni qualvolta ciò sia possibile, e senza compromettere l’efficacia dei
 controlli, le Parti contraenti cercheranno di applicare ai controlli per i quali si faccia
 ricorso alle misure di cui al precedente paragrafo 1 le disposizioni della presente
@@ -243,8 +244,7 @@ Art. 12
 Misure d’urgenza
 
 1. Le misure d’urgenza che le Parti contraenti possono essere indotte a prendere a
-seguito di circostanze particolari devono essere proporzionate alle cause che le
-giustificano ed essere sospese o abrogate qualora ne vengano meno i motivi.
+seguito di circostanze particolari devono essere proporzionate alle cause che le giustificano ed essere sospese o abrogate qualora ne vengano meno i motivi.
 2. Ogni qualvolta sarà possibile e senza nuocere all’efficacia delle misure, le Parti
 contraenti pubblicheranno le disposizioni relative a tali misure.
 Art. 13
@@ -278,17 +278,20 @@ settori contemplati dalla presente Convenzione.
 potranno – per le questioni che rientrano nella loro competenza – esercitare a proprio
 nome i diritti e assumere le responsabilità che la presente Convenzione conferisce
 comunque ai loro Stati membri che sono Parti contraenti della presente Convenzione. In tal caso, gli Stati membri delle citate organizzazioni non saranno autorizzati ad esercitare singolarmente questi diritti, ivi compreso il diritto di voto.
-3. Gli Stati cui sopra possono divenire Parti contraenti della presente Convenzione:
-a)
-
-depositando uno strumento di ratifica, di accettazione o di approvazione dopo averlo firmato; ovvero
 
 5
 
 0.631.122
-b)
 
 Ordinamento generale
+
+3. Gli Stati cui sopra possono divenire Parti contraenti della presente Convenzione:
+a)
+
+depositando uno strumento di ratifica, di accettazione o di approvazione
+dopo averlo firmato; ovvero
+
+b)
 
 depositando uno strumento di adesione.
 
@@ -325,27 +328,29 @@ Art. 19
 Estinzione
 
 Qualora, dopo l’entrata in vigore della presente Convenzione, il numero degli Stati
-che sono Parti contraenti si riduca a meno di cinque per un periodo qualunque di 12
-mesi consecutivi, la presente Convenzione cesserà di essere valida a partire dalla
+che sono Parti contraenti si riduca a meno di cinque per un periodo qualunque di
+12 mesi consecutivi, la presente Convenzione cesserà di essere valida a partire dalla
 fine del suddetto periodo di 12 mesi.
-Art. 20
-
-Composizione delle vertenze
-
-1. Qualsiasi vertenza fra due o più Parti contraenti inerente all’interpretazione o
-all’applicazione della presente Convenzione sarà composta, nella misura del possibile, mediante negoziazione tra le Parti in lite ovvero in altro modo.
 
 6
 
 Armonizzazione dei controlli delle merci alle frontiere
 
+Art. 20
+
 0.631.122
 
+Composizione delle vertenze
+
+1. Qualsiasi vertenza fra due o più Parti contraenti inerente all’interpretazione o
+all’applicazione della presente Convenzione sarà composta, nella misura del possibile, mediante negoziazione tra le Parti in lite ovvero in altro modo.
 2. Qualsiasi vertenza tra due o più Parti contraenti in merito all’interpretazione o
 all’applicazione della presente Convenzione, che non possa essere composta nel
 modo previsto al paragrafo 1 del presente articolo, sarà deferita, su richiesta di una
 di esse, ad un tribunale arbitrale così costituito: ciascuna delle Parti in lite designerà
-un arbitro e questi arbitri, a loro volta, designeranno un altro arbitro che sarà il presidente. Se, tre mesi dopo aver ricevuto una richiesta, una delle Parti non ha designato l’arbitro, o se gli arbitri non hanno potuto scegliere il presidente, una qualunque delle Parti potrà chiedere al Segretario generale dell’Organizzazione delle Nazioni Unite di procedere alla nomina dell’arbitro o del presidente del tribunale arbitrale.
+un arbitro e questi arbitri, a loro volta, designeranno un altro arbitro che sarà il presidente. Se, tre mesi dopo aver ricevuto una richiesta, una delle Parti non ha designato l’arbitro, o se gli arbitri non hanno potuto scegliere il presidente, una qualunque delle Parti potrà chiedere al Segretario generale dell’Organizzazione delle
+Nazioni Unite di procedere alla nomina dell’arbitro o del presidente del tribunale
+arbitrale.
 3. La decisione del tribunale arbitrale costituito in conformità delle disposizioni del
 paragrafo 2 sarà definitiva ed avrà forza vincolante per le Parti in lite.
 4. Il tribunale arbitrale stabilirà il proprio regolamento interno.
@@ -371,7 +376,13 @@ mediante notifica trasmessa al Segretario generale dell’Organizzazione delle N
 Unite.
 3. Fatta eccezione per le riserve previste al paragrafo 1 del presente articolo, non
 sarà ammessa alcuna riserva alla presente Convenzione.
+
+7
+
+0.631.122
 Art. 22
+
+Ordinamento generale
 
 Procedura di emendamento della presente Convenzione
 
@@ -379,14 +390,8 @@ Procedura di emendamento della presente Convenzione
 proposta di una Parte contraente in base alla procedura prevista nel presente articolo.
 2. Qualsiasi emendamento proposto alla presente Convenzione verrà esaminato da
 un Comitato di gestione composto da tutte le Parti contraenti in conformità del
-regolamento interno di cui all’allegato 7. Qualsiasi emendamento di questo tipo, esaminato o elaborato durante la riunione del Comitato di gestione e adottato dal
-7
-
-0.631.122
-
-Ordinamento generale
-
-Comitato, sarà comunicato dal Segretario generale dell’Organizzazione delle Nazioni Unite alle Parti contraenti per accettazione.
+regolamento interno di cui all’allegato 7. Qualsiasi emendamento di questo tipo, esaminato o elaborato durante la riunione del Comitato di gestione e adottato dal Comitato, sarà comunicato dal Segretario generale dell’Organizzazione delle Nazioni
+Unite alle Parti contraenti per accettazione.
 3. Qualsiasi emendamento proposto comunicato in applicazione delle disposizioni
 del paragrafo precedente entrerà in vigore, per tutte le Parti contraenti, tre mesi dopo
 lo scadere di un periodo di 12 mesi successivi alla data in cui è stata trasmessa la
@@ -425,19 +430,20 @@ notifichi il proprio accordo su tale convocazione.
 
 iii) Tuttavia, se il Segretario generale dell’Organizzazione delle Nazioni Unite
 ritenga che una proposta di revisione sia assimilabile ad una proposta di
-emendamento ai sensi del paragrafo 1 dell’articolo 22, potrà con l’accordo
-della Parte contraente che ha fatto la proposta avviare la procedura di emendamento prevista dall’articolo 22, al posto della procedura di revisione.
-Art. 25
-
-Notifiche
-
-Oltre alle notifiche e comunicazioni previste dagli articoli 23 e 24, il Segretario generale dell’Organizzazione delle Nazioni Unite notificherà a tutti gli Stati:
 8
 
 Armonizzazione dei controlli delle merci alle frontiere
 
 0.631.122
 
+emendamento ai sensi del paragrafo 1 dell’articolo 22, potrà con l’accordo
+della Parte contraente che ha fatto la proposta avviare la procedura di emendamento prevista dall’articolo 22, al posto della procedura di revisione.
+Art. 25
+
+Notifiche
+
+Oltre alle notifiche e comunicazioni previste dagli articoli 23 e 24, il Segretario
+generale dell’Organizzazione delle Nazioni Unite notificherà a tutti gli Stati:
 a)
 
 le firme, ratifiche, accettazioni, approvazioni e adesioni in virtù dell’articolo
@@ -540,9 +546,20 @@ Informazioni
 
 Ogni Parte contraente farà in modo che informazioni sui punti indicati in appresso
 possano essere facilmente ottenute da qualunque persona interessata:
-– Le merci soggette ad un’ispezione medico-sanitaria,
-– I luoghi in cui le merci in questione possono essere presentate per l’ispezione,
-– Le prescrizioni legali e regolamentari relative all’ispezione medico-sanitaria unitamente alle rispettive procedure di applicazione generale.
+–
+
+Le merci soggette ad un’ispezione medico-sanitaria,
+
+–
+
+I luoghi in cui le merci in questione possono essere presentate per
+l’ispezione,
+
+–
+
+Le prescrizioni legali e regolamentari relative all’ispezione medico-sanitaria
+unitamente alle rispettive procedure di applicazione generale.
+
 Art. 3
 
 Organizzazione dei controlli
@@ -555,8 +572,8 @@ tecniche di trasporto utilizzate, che le merci non possono alterarsi, né dar lu
 contagio nel corso del trasporto.
 3. Nell’ambito delle convenzioni vigenti, le Parti contraenti si adopereranno al fine
 di ridurre, nella misura del possibile, i controlli materiali di merci deperibili effettuati durante il percorso.
-4. Qualora le merci debbano essere messe in deposito in attesa dei risultati dell’ispezione medico-sanitaria, i competenti servizi di controllo delle Parti contraenti
-faranno in modo che il deposito avvenga in condizioni tali da consentire la conservazione delle merci e con il minimo di formalità doganali.
+4. Qualora le merci debbano essere messe in deposito in attesa dei risultati dell’ispezione medico-sanitaria, i competenti servizi di controllo delle Parti contraenti faranno in modo che il deposito avvenga in condizioni tali da consentire la conservazione
+delle merci e con il minimo di formalità doganali.
 Art. 4
 
 Merci in transito
@@ -564,19 +581,19 @@ Merci in transito
 Nell’ambito delle convenzioni vigenti, le Parti contraenti rinunceranno, per quanto
 possibile, all’ispezione medico-sanitaria delle merci in transito, purché non vi sia da
 temere alcun rischio di contagio.
+
+11
+
+0.631.122
 Art. 5
+
+Ordinamento generale
 
 Cooperazione
 
 1. I servizi addetti all’ispezione medico-sanitaria collaboreranno con i corrispondenti servizi delle altre Parti contraenti al fine di accelerare il passaggio delle merci
 deperibili soggette all’ispezione medico-sanitaria, in particolare mediante lo scambio
 di informazioni utili.
-11
-
-0.631.122
-
-Ordinamento generale
-
 2. Qualora una spedizione di merci deperibili sia trattenuta nel corso dell’ispezione
 medico-sanitaria, il servizio responsabile si adopererà per informarne, al più presto,
 il corrispondente servizio del Paese di esportazione indicando i motivi del fermo e le
@@ -609,20 +626,37 @@ Art. 3
 Informazioni
 
 Ogni Parte contraente farà in modo che qualunque persona interessata possa facilmente ottenere informazioni sui punti appresso indicati:
-– Le merci soggette ad un’ispezione veterinaria,
-– I luoghi in cui le merci possono essere presentate per l’ispezione,
-– Le malattie che è obbligatorio dichiarare,
-– Le prescrizioni legali e regolamentari relative all’ispezione veterinaria unitariamente alle rispettive procedure di applicazione generale.
+–
+
+Le merci soggette ad un’ispezione veterinaria,
+
+–
+
+I luoghi in cui le merci possono essere presentate per l’ispezione,
+
+–
+
+Le malattie che è obbligatorio dichiarare,
+
+–
+
+Le prescrizioni legali e regolamentari relative all’ispezione veterinaria unitariamente alle rispettive procedure di applicazione generale.
+
 Art. 4
 
 Organizzazione dei controlli
 
 1. Le Parti contraenti si adopereranno al fine di:
-– predisporre, per quanto necessario e dove ciò sia possibile, apposite attrezzature
-per l’ispezione veterinaria, in corrispondenza delle esigenze del traffico,
-– agevolare la circolazione delle merci, in particolare mediante il coordinamento
-degli orari di lavoro dei servizi veterinari e dei servizi doganali e accettando di
-espletare le formalità al di fuori degli orari normali, qualora sia stato preventivamente annunciato il loro arrivo.
+–
+
+predisporre, per quanto necessario e dove ciò sia possibile, apposite attrezzature per l’ispezione veterinaria, in corrispondenza delle esigenze del traffico,
+
+–
+
+agevolare la circolazione delle merci, in particolare mediante il coordinamento degli orari di lavoro dei servizi veterinari e dei servizi doganali e
+accettando di espletare le formalità al di fuori degli orari normali, qualora sia
+stato preventivamente annunciato il loro arrivo.
+
 2. L’ispezione veterinaria dei prodotti animali potrà essere effettuata anche in punti
 situati all’interno del Paese purché, sulla base delle giustificazioni addotte e dei
 mezzi di trasporto utilizzati, risulti che i prodotti non possano alterarsi, né dar luogo
@@ -645,7 +679,8 @@ Art. 5
 
 Merci in transito
 
-Nell’ambito delle convenzioni in vigore, le Parti contraenti rinunceranno, nella misura del possibile, all’ispezione veterinaria dei prodotti animali in transito, purché
+Nell’ambito delle convenzioni in vigore, le Parti contraenti rinunceranno, nella
+misura del possibile, all’ispezione veterinaria dei prodotti animali in transito, purché
 non sia da temere alcun rischio di contagio.
 Art. 6
 
@@ -670,8 +705,7 @@ Art. 1
 
 Principi
 
-L’ispezione fitosanitaria si effettua, a prescindere dal luogo in cui è eseguita,
-secondo i principi definiti dalla presente Convenzione, in particolare nell’allegato 1.
+L’ispezione fitosanitaria si effettua, a prescindere dal luogo in cui è eseguita, secondo i principi definiti dalla presente Convenzione, in particolare nell’allegato 1.
 Art. 2
 
 Definizioni
@@ -684,23 +718,39 @@ Art. 3
 Informazioni
 
 Ogni Parte contraente farà in modo che qualunque persona interessata possa facilmente ottenere informazioni sui punti indicati in appresso:
-– Le merci soggette a condizioni fitosanitarie speciali,
-– I luoghi in cui taluni vegetali e prodotti vegetali possono essere presentati per
-l’ispezione,
-– L’elenco dei nemici dei vegetali e dei prodotti vegetali per i quali sono in vigore
-divieti o restrizioni,
-– Le prescrizioni legali o regolamentari relative all’ispezione fitosanitaria unitamente alle rispettive procedure d’applicazione generale.
+–
+
+Le merci soggette a condizioni fitosanitarie speciali,
+
+–
+
+I luoghi in cui taluni vegetali e prodotti vegetali possono essere presentati
+per l’ispezione,
+
+–
+
+L’elenco dei nemici dei vegetali e dei prodotti vegetali per i quali sono in
+vigore divieti o restrizioni,
+
+–
+
+Le prescrizioni legali o regolamentari relative all’ispezione fitosanitaria unitamente alle rispettive procedure d’applicazione generale.
+
 Art. 4
 
 Organizzazione dei controlli
 
 1. Le Parti contraenti si adopereranno al fine di:
-– predisporre, per quanto necessario ed ove ciò sia possibile, apposite attrezzature
-per l’ispezione fitosanitaria, il deposito, la disinfestazione e la disinfezione, in
-corrispondenza delle esigenze del traffico,
-– agevolare la circolazione delle merci, in particolare mediante il coordinamento
-degli orari di lavoro dei servizi fitosanitari e dei servizi doganali ed accettando di
-espletare, al di fuori degli orari normali, le formalità per le merci deperibili, qualora sia stato preventivamente annunciato il loro arrivo.
+–
+
+predisporre, per quanto necessario ed ove ciò sia possibile, apposite attrezzature per l’ispezione fitosanitaria, il deposito, la disinfestazione e la disinfezione, in corrispondenza delle esigenze del traffico,
+
+–
+
+agevolare la circolazione delle merci, in particolare mediante il coordinamento degli orari di lavoro dei servizi fitosanitari e dei servizi doganali ed
+accettando di espletare, al di fuori degli orari normali, le formalità per le
+merci deperibili, qualora sia stato preventivamente annunciato il loro arrivo.
+
 2. L’ispezione fitosanitaria dei vegetali e dei prodotti vegetali potrà essere effettuata
 anche in punti situati all’interno del Paese purché, sulla base delle motivazioni
 addotte e dei mezzi di trasporto utilizzati, risulti che le merci non possano dar luogo
@@ -708,7 +758,6 @@ ad infestazione nel corso del trasporto.
 3. Nell’ambito delle convenzioni in vigore, le Parti contraenti si adopereranno al
 fine di ridurre, per quanto possibile, i controlli materiali dei vegetali e dei prodotti
 vegetali deperibili effettuati durante il percorso.
-
 15
 
 0.631.122
@@ -724,7 +773,8 @@ Art. 5
 Merci in transito
 
 Nell’ambito delle convenzioni in vigore, le Parti contraenti rinunceranno, per quanto
-è possibile, all’ispezione fitosanitaria delle merci in transito, a meno che questa misura sia necessaria per la protezione dei propri vegetali.
+è possibile, all’ispezione fitosanitaria delle merci in transito, a meno che questa
+misura sia necessaria per la protezione dei propri vegetali.
 Art. 6
 
 Cooperazione
@@ -757,10 +807,20 @@ Art. 2
 Informazioni
 
 Ogni Parte contraente farà in modo che qualunque persona interessata possa facilmente ottenere informazioni sui punti indicati in appresso:
-– Le norme che essa esplica,
-– I luoghi in cui le merci possono essere presentate per l’ispezione,
-– Le prescrizioni legali e regolamentari relative al controllo della conformità alle
-norme tecniche, unitamente alle rispettive procedure d’applicazione generale.
+–
+
+Le norme che essa esplica,
+
+–
+
+I luoghi in cui le merci possono essere presentate per l’ispezione,
+
+–
+
+Le prescrizioni legali e regolamentari relative al controllo della conformità
+alle norme tecniche, unitamente alle rispettive procedure d’applicazione
+generale.
+
 Art. 3
 
 Armonizzazione delle norme
@@ -771,21 +831,25 @@ Art. 4
 Organizzazione dei controlli
 
 1. Le Parti contraenti si adopereranno al fine di:
-– predisporre, per quanto necessario e dove ciò sia possibile, posti di controllo della
-conformità alle norme tecniche, in corrispondenza delle esigenze del traffico,
-– agevolare la circolazione delle merci, in particolare mediante il coordinamento
-degli orari di lavoro del servizio incaricato del controllo di conformità alle norme
-tecniche e dei servizi doganali, ed accettando di espletare, al di fuori degli orari
-normali, formalità per le merci deperibili, qualora l’arrivo di queste ultime sia
-stato preventivamente annunciato.
+–
+
+predisporre, per quanto necessario e dove ciò sia possibile, posti di controllo
+della conformità alle norme tecniche, in corrispondenza delle esigenze del
+traffico,
+
+–
+
+agevolare la circolazione delle merci, in particolare mediante il coordinamento degli orari di lavoro del servizio incaricato del controllo di conformità
+alle norme tecniche e dei servizi doganali, ed accettando di espletare, al di
+fuori degli orari normali, formalità per le merci deperibili, qualora l’arrivo di
+queste ultime sia stato preventivamente annunciato.
+
 2. Il controllo della conformità alle norme tecniche potrà essere anche effettuato in
 punti situati all’interno del Paese purché, sulla base delle motivazioni addotte e dei
 mezzi di trasporto utilizzati, risulti che le merci – e particolarmente i prodotti deperibili – non possono alterarsi durante il trasporto.
 3. Nell’ambito delle convenzioni in vigore, le Parti contraenti si adopereranno per
 ridurre, nella misura del possibile, i controlli materiali effettuati durante il percorso
 sulle merci deperibili soggette al controllo della conformità alle norme tecniche.
-4. Le Parti contraenti organizzeranno il controllo della conformità alle norme tecniche armonizzando, ogniqualvolta ciò sia possibile, le procedure del servizio responsabile di tali controlli e, all’occorrenza, dei servizi competenti per gli altri controlli
-ed ispezioni.
 
 17
 
@@ -793,9 +857,10 @@ ed ispezioni.
 
 Ordinamento generale
 
+4. Le Parti contraenti organizzeranno il controllo della conformità alle norme tecniche armonizzando, ogniqualvolta ciò sia possibile, le procedure del servizio responsabile di tali controlli e, all’occorrenza, dei servizi competenti per gli altri controlli
+ed ispezioni.
 5. Nel caso di merci deperibili trattenute in attesa dei risultati del controllo della
-conformità alle norme tecniche, i competenti servizi di controllo delle Parti
-contraenti si adopereranno affinché il deposito delle merci o la sosta dei mezzi di trasporto avvengano con il minimo di formalità doganali, in condizioni che consentano
+conformità alle norme tecniche, i competenti servizi di controllo delle Parti contraenti si adopereranno affinché il deposito delle merci o la sosta dei mezzi di trasporto avvengano con il minimo di formalità doganali, in condizioni che consentano
 la conservazione delle merci.
 Art. 5
 
@@ -807,9 +872,7 @@ Art. 6
 
 Cooperazione
 
-1. I servizi responsabili del controllo della conformità alle norme tecniche collaboreranno con i corrispondenti servizi delle altre Parti contraenti per accelerare il
-passaggio delle merci deperibili soggette al controllo della conformità alle norme
-tecniche, in particolare mediante lo scambio di informazioni utili.
+1. I servizi responsabili del controllo della conformità alle norme tecniche collaboreranno con i corrispondenti servizi delle altre Parti contraenti per accelerare il passaggio delle merci deperibili soggette al controllo della conformità alle norme tecniche, in particolare mediante lo scambio di informazioni utili.
 2. Qualora una spedizione di merci deperibili sia trattenuta nel corso del controllo
 della conformità alle norme tecniche, il servizio responsabile si adopererà per informarne al più presto il corrispondente servizio del Paese d’esportazione, indicando i
 motivi del fermo e le misure adottate per quel che riguarda le merci.
@@ -834,19 +897,29 @@ Art. 2
 Informazioni
 
 Ogni Parte contraente farà in modo che qualunque persona interessata possa facilmente ottenere informazioni sui punti indicati in appresso:
-– I luoghi in cui le merci possono essere presentate per l’ispezione,
-– Le prescrizioni legali e regolamentari relative al controllo della qualità, unitamente alle rispettive procedure d’applicazione generale.
+–
+
+I luoghi in cui le merci possono essere presentate per l’ispezione,
+
+–
+
+Le prescrizioni legali e regolamentari relative al controllo della qualità, unitamente alle rispettive procedure d’applicazione generale.
+
 Art. 3
 
 Organizzazione dei controlli
 
 1. Le Parti contraenti si adopereranno al fine di:
-– predisporre, per quanto necessario e dove ciò sia possibile, posti di controllo della
-qualità, in corrispondenza delle esigenze del traffico,
-– agevolare la circolazione delle merci, in particolare mediante il coordinamento
-degli orari di lavoro del servizio incaricato del controllo della qualità e dei servizi
-doganali, ed accettando di espletare, al di fuori degli orari normali, formalità per
-le merci deperibili qualora il loro arrivo sia stato preventivamente annunciato.
+–
+
+predisporre, per quanto necessario e dove ciò sia possibile, posti di controllo
+della qualità, in corrispondenza delle esigenze del traffico,
+
+–
+
+agevolare la circolazione delle merci, in particolare mediante il coordinamento degli orari di lavoro del servizio incaricato del controllo della qualità
+e dei servizi doganali, ed accettando di espletare, al di fuori degli orari normali, formalità per le merci deperibili qualora il loro arrivo sia stato preventivamente annunciato.
+
 2. Il controllo della qualità potrà essere anche effettuato in punti situati all’interno
 del Paese purché le procedure utilizzate contribuiscano ad agevolare la circolazione
 internazionale delle merci.
@@ -860,19 +933,17 @@ Art. 4
 Merci in transito
 
 Di norma i controlli di qualità non si applicano alle merci in transito diretto.
-Art. 5
 
-Cooperazione
-
-1. I servizi responsabili del controllo della qualità collaboreranno con i corrispondenti servizi delle altre Parti contraenti per accelerare il passaggio delle merci
-deperibili soggette al controllo della qualità, in particolare mediante lo scambio di
-informazioni utili.
 19
 
 0.631.122
+Art. 5
 
 Ordinamento generale
 
+Cooperazione
+
+1. I servizi responsabili del controllo della qualità collaboreranno con i corrispondenti servizi delle altre Parti contraenti per accelerare il passaggio delle merci deperibili soggette al controllo della qualità, in particolare mediante lo scambio di informazioni utili.
 2. Qualora una spedizione di merci deperibili sia trattenuta nel corso del controllo
 della qualità, il servizio responsabile si adopererà per informarne al più presto il corrispondente servizio del Paese d’esportazione, indicando i motivi del fermo e le
 misure adottate per quel che riguarda le merci.
@@ -911,8 +982,7 @@ Art. 4
 
 Convocazioni
 
-Il Segretario esecutivo della Commissione economica per l’Europa convoca il
-Comitato:
+Il Segretario esecutivo della Commissione economica per l’Europa convoca il Comitato:
 i)
 
 due anni dopo l’entrata in vigore della Convenzione;
@@ -966,7 +1036,8 @@ v)
 Art. 8
 
 Gli emendamenti alla presente Convenzione sono adottati a maggioranza di
-due terzi dei membri presenti e votanti in base alle condizioni definite ai paragrafi ii) e iii) precedenti.
+due terzi dei membri presenti e votanti in base alle condizioni definite ai
+paragrafi ii) e iii) precedenti.
 Resoconto
 
 Il Comitato adotta il proprio resoconto prima della chiusura della sessione.
@@ -983,7 +1054,7 @@ Comitato decida diversamente.
 
 Armonizzazione dei controlli delle merci alle frontiere
 
-Campo d'applicazione della convenzione 30 aprile 2004
+Campo d'applicazione il 9 febbraio 20073
 Stati partecipanti
 
 Ratifica
@@ -991,18 +1062,17 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
+Albania
 Armenia
 Austria
 Azerbaigian
+Belarus
 Belgio
-Bielosussia
-Bosnia - Erzegovina
+Bosnia e Erzegovina
 Bulgaria
+Ceca, Repubblica
 Cipro*
-Comunità europea
-(CE/UE/CEE)
+Comunità europea (CE/UE/CEE)
 Croazia
 Cuba*
 Danimarca
@@ -1010,68 +1080,36 @@ Estonia
 Finlandia
 Francia
 Georgia
-Germania*
+Germania
 Grecia
 Irlanda
 Italia
+Kazakstan
 Kirghizistan
 Lesotho
 Lettonia
+Liberia
 Lituania
 Lussemburgo
 Macedonia
+Montenegro
 Norvegia
 Paesi Bassi*
 Antille olandesi
 Aruba
 Polonia
 Portogallo
-Regno Unito*
-Gibilterra
-Guernesey
-Isola di Man
-Jersey
-Montserrat
-Sant'Elena e dipendenze
-(Ascension e Tristan da
-Cunha)
 
+28 dicembre
 8 dicembre
 22 luglio
 8 maggio
-12 giugno
 5 aprile
+12 giugno
 1° settembre
 27 febbraio
+30 settembre
 1° luglio
-
-1993 A
-1987 A
-2000 A
-1987
-1993 A
-1993 S
-1998 A
-2002 A
-
-8 marzo
-22 ottobre
-8 agosto
-12 settembre
-5 luglio
-6 marzo
-27 maggio
-1° ottobre
-
-1994
-1987
-2000
-1987
-1993
-1992
-1998
-2002
-
 12 giugno
 20 maggio
 15 aprile
@@ -1084,25 +1122,36 @@ Cunha)
 12 giugno
 12 giugno
 12 giugno
+25 gennaio
 2 aprile
 30 marzo
 18 dicembre
+16 settembre
 7 dicembre
 12 giugno
 20 dicembre
+23 ottobre
 10 luglio
 12 giugno
 12 giugno
 12 giugno
 6 dicembre
 10 novembre
-12 giugno
-12 giugno
-12 giugno
-12 giugno
-12 giugno
-12 giugno
 
+3
+
+Entrata in vigore
+
+2004 A
+1993 A
+1987 A
+2000 A
+1993 A
+1987
+1993 S
+1998 A
+1993 S
+2002 A
 1987
 1994 S
 1992 A
@@ -1115,25 +1164,32 @@ Cunha)
 1987
 1987
 1987
+2005 A
 1998 A
 1988 A
 2003 A
+2005 A
 1995 A
 1987
 1999 S
+2006 S
 1985 A
 1987
 1987
 1987
 1996 A
 1987 A
-1987
-1987
-1987
-1987
-1987
-1987
 
+28 marzo
+8 marzo
+22 ottobre
+8 agosto
+5 luglio
+12 settembre
+6 marzo
+27 maggio
+1° gennaio
+1° ottobre
 12 settembre
 15 ottobre
 15 luglio
@@ -1146,25 +1202,32 @@ Cunha)
 12 settembre
 12 settembre
 12 settembre
+25 aprile
 2 luglio
 30 giugno
 18 marzo
+16 dicembre
 7 marzo
 12 settembre
 17 novembre
+3 giugno
 15 ottobre
 12 settembre
 12 settembre
 12 settembre
 6 marzo
 10 febbraio
-12 settembre
-12 settembre
-12 settembre
-12 settembre
-12 settembre
-12 settembre
 
+2005
+1994
+1987
+2000
+1993
+1987
+1992
+1998
+1993
+2002
 1987
 1985
 1992
@@ -1177,78 +1240,104 @@ Cunha)
 1987
 1987
 1987
+2005
 1998
 1988
 2004
+2005
 1996
 1987
 1991
+2006
 1985
 1987
 1987
 1987
 1997
 1988
-1987
-1987
-1987
-1987
-1987
-1987
 
-12 giugno
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
-1987
-
-12 settembre
-
-1987
 23
 
 0.631.122
 
-Ordinamento generale
-
 Stati partecipanti
+
+Ordinamento generale
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
-Repubblica Ceca
+Regno Unito
+12 giugno
+Gibilterra
+12 giugno
+Guernesey
+12 giugno
+Isola di Man
+12 giugno
+Jersey
+12 giugno
+Montserrat
+12 giugno
+Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
+12 giugno
 Romania
-Russia*
-Serbia e Montenegro
-Slovacchia
-Slovenia
-Spagna
-Sudafrica*
-Svezia
-Svizzera*
-Ucraina
-Ungheria*
-Uzbekistan
-
-30 settembre
 10 novembre
+Russia
 28 gennaio
+Serbia
 12 marzo
+Slovacchia
 28 maggio
+Slovenia
 6 luglio
+Spagna
 2 luglio
+Sudafrica*
 24 febbraio
+Svezia
 15 luglio
+Svizzera*
 21 gennaio
+Turchia
+21 marzo
+Ucraina
 12 settembre
+Ungheria*
 26 gennaio
+Uzbekistan
 27 novembre
-
 *
 
 Entrata in vigore
 
-1993 S
+1987
+1987
+1987
+1987
+1987
+1987
+
+12 settembre
+12 settembre
+12 settembre
+12 settembre
+12 settembre
+12 settembre
+
+1987
+1987
+1987
+1987
+1987
+1987
+
+1987
 2000 A
 1986 A
 2001 S
@@ -1258,11 +1347,12 @@ Entrata in vigore
 1987 A
 1985 A
 1986
+2006 A
 2003 A
 1984
 1996 A
 
-1° gennaio
+12 settembre
 10 febbraio
 28 aprile
 27 aprile
@@ -1272,11 +1362,12 @@ Entrata in vigore
 24 maggio
 15 ottobre
 21 aprile
+21 giugno
 12 dicembre
 15 ottobre
 27 febbraio
 
-1993
+1987
 2001
 1986
 1992
@@ -1286,23 +1377,24 @@ Entrata in vigore
 1987
 1985
 1986
+2006
 2003
 1985
 1997
 
 Riserve e dichiarazioni, vedi qui appresso.
 Le riserve e le dichiarazioni, ad eccezione della dichiarazione della Svizzera, non sono
-pubblicate nella RU. I testi francese e inglese possono essere consultati sul sito internet
+pubblicate nella RU. I testi francese e inglese possono essere consultati sul sito Internet
 dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuti presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
-Berna.
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
+3003 Berna.
 
 Dichiarazione
 Svizzera
 La convenzione si applica pure al Principato del Liechtenstein, fintanto che resterà
-legato alla Svizzera da un trattato d’unione doganale3.
+legato alla Svizzera da un trattato d’unione doganale4.
 
-3
+4
 
 24
 

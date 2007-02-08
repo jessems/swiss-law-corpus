@@ -4,8 +4,8 @@ sr: "0.631.122"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/764_764_764"
 title: "Internationales Übereinkommen vom 21. Oktober 1982 zur Harmonisierung der Warenkontrollen an den Grenzen (mit Anlagen)"
 lang: "de"
-version: "2004-04-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/764_764_764/20040430/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-764_764_764-20040430-de-pdf-a.pdf"
+version: "2007-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/764_764_764/20070209/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-764_764_764-20070209-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 17. September 19852
 Schweizerische Ratifikationsurkunde hinterlegt am 21. Januar 1986
 in Kraft getreten für die Schweiz am 21. April 1986
 
-(Stand am 3. August 2004)
+(Stand am 9. Februar 2007)
 
 Präambel
 Die Vertragsparteien,
@@ -67,7 +67,8 @@ Zollordnung im allgemeinen
 
 c)
 
-«Gesundheitsrechtliche Kontrolle» die zum Schutz des Lebens und der Gesundheit von Menschen durchgeführten Kontrollmassnahmen, mit Ausnahme der tierärztlichen Kontrolle;
+«Gesundheitsrechtliche Kontrolle» die zum Schutz des Lebens und der
+Gesundheit von Menschen durchgeführten Kontrollmassnahmen, mit Ausnahme der tierärztlichen Kontrolle;
 
 d)
 
@@ -86,7 +87,8 @@ f)
 
 «Kontrolle der Einhaltung technischer Normen» die Kontrollmassnahmen,
 durch die geprüft werden soll, ob die Waren den in den einschlägigen
-Rechts- und Verwaltungsvorschriften festgelegten internationalen oder innerstaatlichen Mindestnormen entsprechen;
+Rechts- und Verwaltungsvorschriften festgelegten internationalen oder
+innerstaatlichen Mindestnormen entsprechen;
 
 g)
 
@@ -104,7 +106,8 @@ Ziel
 
 Zur Erleichterung des internationalen Warenverkehrs zielt dieses Übereinkommen
 darauf ab, die Anforderungen bezüglich der zu erfüllenden Förmlichkeiten sowie
-Zahl und Dauer der Kontrollen, insbesondere durch die innerstaatliche und internationale Koordinierung der Kontrollverfahren und ihrer Anwendungsmethoden, herabzusetzen.
+Zahl und Dauer der Kontrollen, insbesondere durch die innerstaatliche und internationale Koordinierung der Kontrollverfahren und ihrer Anwendungsmethoden,
+herabzusetzen.
 Art. 3
 
 Geltungsbereich
@@ -155,7 +158,9 @@ Art. 6
 Internationale Zusammenarbeit
 
 Die Vertragsparteien verpflichten sich, untereinander zusammenzuarbeiten und jede
-notwendige Zusammenarbeit mit den zuständigen internationalen Organen zu suchen, um die Ziele dieses Übereinkommens zu erreichen; sie verpflichten sich ferner, erforderlichenfalls den Abschluss neuer multilateraler oder bilateraler Übereinkünfte oder Vereinbarungen anzustreben.
+notwendige Zusammenarbeit mit den zuständigen internationalen Organen zu
+suchen, um die Ziele dieses Übereinkommens zu erreichen; sie verpflichten sich
+ferner, erforderlichenfalls den Abschluss neuer multilateraler oder bilateraler Übereinkünfte oder Vereinbarungen anzustreben.
 Art. 7
 
 Zusammenarbeit zwischen benachbarten Staaten
@@ -198,7 +203,8 @@ fördern, die an das Rahmenmuster der Vereinten Nationen angepasst sind.
 2. Die Vertragsparteien erkennen alle durch ein geeignetes technisches Verfahren
 erstellten Dokumente an, sofern sie den amtlichen Vorschriften bezüglich ihrer
 Form, Echtheit und Bestätigung entsprechen sowie leserlich und verständlich sind.
-3. Die Vertragsparteien stellen sicher, dass die erforderlichen Dokumente in genauer Befolgung der einschlägigen Rechtsvorschriften erstellt und beglaubigt
+3. Die Vertragsparteien stellen sicher, dass die erforderlichen Dokumente in
+genauer Befolgung der einschlägigen Rechtsvorschriften erstellt und beglaubigt
 werden.
 
 Kapitel III
@@ -262,15 +268,18 @@ Vertragsparteien des Übereinkommens geschlossen haben, bevor sie Vertragspartei
 Art. 15
 Dieses Übereinkommen steht weder der Anwendung weitergehender Erleichterungen entgegen, die zwei oder mehr Vertragsparteien einander gewähren möchten,
 noch dem Recht der in Artikel 16 genannten regionalen Organisationen zur wirtschaftlichen Integration, die Vertragsparteien sind, ihre eigenen Rechtsvorschriften
-auf die Kontrollen an ihren inneren Grenzen anzuwenden, vorausgesetzt, dass dadurch in keiner Weise die sich aus diesem Übereinkommen ergebenden Erleichterungen eingeschränkt werden.
+auf die Kontrollen an ihren inneren Grenzen anzuwenden, vorausgesetzt, dass
+dadurch in keiner Weise die sich aus diesem Übereinkommen ergebenden Erleichterungen eingeschränkt werden.
 Art. 16
 
 Unterzeichnung, Ratifikation, Annahme, Genehmigung und Beitritt
 
 1. Dieses Übereinkommen, das beim Generalsekretär der Vereinten Nationen hinterlegt wird, steht allen Staaten und den aus souveränen Staaten zusammengesetzten
-regionalen Organisationen zur wirtschaftlichen Integration, die befugt sind, internationale Übereinkünfte in den durch das Übereinkommen erfassten Bereichen auszuhandeln, abzuschliessen und anzuwenden, zur Teilnahme offen.
-2. Die in Absatz 1 genannten regionalen Organisationen zur wirtschaftlichen Integration können auf in ihre Zuständigkeit fallenden Gebieten in eigenem Namen die
-Rechte ausüben und die Verpflichtungen erfüllen, die das Übereinkommen sonst
+regionalen Organisationen zur wirtschaftlichen Integration, die befugt sind, internationale Übereinkünfte in den durch das Übereinkommen erfassten Bereichen
+auszuhandeln, abzuschliessen und anzuwenden, zur Teilnahme offen.
+2. Die in Absatz 1 genannten regionalen Organisationen zur wirtschaftlichen
+Integration können auf in ihre Zuständigkeit fallenden Gebieten in eigenem Namen
+die Rechte ausüben und die Verpflichtungen erfüllen, die das Übereinkommen sonst
 ihren Mitgliedstaaten überträgt, die Vertragsparteien dieses Übereinkommens sind.
 In diesen Fällen sind die Mitgliedstaaten dieser Organisationen nicht berechtigt,
 diese Rechte einschliesslich des Stimmrechts individuell auszuüben.
@@ -293,8 +302,7 @@ indem sie eine Beitrittsurkunde hinterlegen.
 oder
 4. Dieses Übereinkommen liegt für alle Staaten und die in Absatz 1 genannten
 regionalen Organisationen zur wirtschaftlichen Integration beim Büro der Vereinten
-Nationen in Genf vom 1. April 1983 bis einschliesslich 31. März 1984 zur
-Unterzeichnung auf.
+Nationen in Genf vom 1. April 1983 bis einschliesslich 31. März 1984 zur Unterzeichnung auf.
 5. Ab 1. April 1984 liegt es für sie auch zum Beitritt auf.
 6. Die Ratifikations-, Annahme-, Genehmigungs- und Beitrittsurkunden werden
 beim Generalsekretär der Vereinten Nationen hinterlegt.
@@ -497,12 +505,14 @@ Art. 3
 
 Organisationen der Kontrollen
 
-1. Sind verschiedene Kontrollen am selben Ort durchzuführen, so treffen die zuständigen Dienste alle erforderlichen Vorkehrungen, um sie möglichst gleichzeitig
+1. Sind verschiedene Kontrollen am selben Ort durchzuführen, so treffen die
+zuständigen Dienste alle erforderlichen Vorkehrungen, um sie möglichst gleichzeitig
 oder unverzüglich nacheinander durchzuführen. Sie bemühen sich, ihre Vorschriften
 bezüglich der Dokumente und Informationen zu koordinieren.
 2. Insbesondere treffen die zuständigen Dienste alle geeigneten Vorkehrungen,
 damit das erforderliche Personal und die benötigten Einrichtungen dort zur Verfügung stehen, wo die Kontrollen durchgeführt werden.
-3. Der Zoll kann auf Grund ausdrücklicher Übertragung der entsprechenden Befugnisse durch die zuständigen Dienste in deren Namen alle oder einen Teil der
+3. Der Zoll kann auf Grund ausdrücklicher Übertragung der entsprechenden
+Befugnisse durch die zuständigen Dienste in deren Namen alle oder einen Teil der
 Kontrollen durchführen, für die diese Dienste zuständig sind. In diesem Fall sorgen
 diese Dienste dafür, dass dem Zoll die erforderlichen Mittel zur Verfügung gestellt
 werden.
@@ -646,7 +656,8 @@ Kontrolle entsprechend den Erfordernissen des Verkehrs einzurichten;
 –
 
 den Warenverkehr insbesondere durch Abstimmung der Dienstzeiten der
-tierärztlichen Dienste und der Zollstellen sowie durch Genehmigung der Abfertigung ausserhalb der normalen Dienstzeiten zu erleichtern, sofern die
+tierärztlichen Dienste und der Zollstellen sowie durch Genehmigung der
+Abfertigung ausserhalb der normalen Dienstzeiten zu erleichtern, sofern die
 Ankunft dieser Waren im Voraus mitgeteilt worden ist.
 
 2. Die tierärztliche Kontrolle tierischer Erzeugnisse kann auch im Landesinnern
@@ -835,7 +846,8 @@ technischer Normen entsprechend den Erfordernissen des Verkehrs einzurichten;
 den Warenverkehr insbesondere durch Abstimmung der Dienstzeiten des für
 die Kontrolle der Einhaltung technischer Normen zuständigen Dienstes und
 der Zollstellen sowie durch Genehmigung der Abfertigung verderblicher
-Waren ausserhalb der normalen Dienstzeiten zu erleichtern, sofern die Ankunft dieser Waren im Voraus mitgeteilt worden ist.
+Waren ausserhalb der normalen Dienstzeiten zu erleichtern, sofern die
+Ankunft dieser Waren im Voraus mitgeteilt worden ist.
 
 2. Die Kontrolle der Einhaltung technischer Normen kann auch im Landesinnern
 durchgeführt werden, sofern nachgewiesen werden kann und die Beförderungsmittel
@@ -1046,312 +1058,308 @@ etwas anderes beschliesst.
 
 Harmonisierung der Warenkontrollen an den Grenzen
 
-Geltungsbereich des Übereinkommens am 30. April 2004
+Geltungsbereich am 9. Februar 20073
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+Albanien
 Armenien
-8. Dezember
 Aserbaidschan
-8. Mai
 Belarus
-5. April
 Belgien
-12. Juni
-Bosnien und Herzegowina 1. September
+Bosnien und Herzegowina
 Bulgarien
-27. Februar
-Deutschland*
-12. Juni
+Deutschland
 Dänemark
-12. Juni
 Estland
-4. März
 Europäische Gemeinschaft
-12. Juni
 (EG/EU/EWG)
 Finnland
-8. August
 Frankreich
-12. Juni
 Georgien
-2. Juni
 Griechenland
-12. Juni
 Irland
-12. Juni
 Italien
-12. Juni
+Kasachstan
 Kirgisistan
-2. April
 Kroatien
-20. Mai
 Kuba*
-15. April
 Lesotho
-30. März
 Lettland
-18. Dezember
+Liberia
 Litauen
-7. Dezember
 Luxemburg
-12. Juni
 Mazedonien
-20. Dezember
-Niederlande*
-12. Juni
+Montenegro
+Niederlande
 Aruba
-12. Juni
-Niederländische Antillen 12. Juni
+Niederländische Antillen
 Norwegen
-10. Juli
 Österreich
-22. Juli
 Polen
-6. Dezember
 Portugal
-10. November
 Rumänien
-10. November
-Russland*
-28. Januar
+Russland
 Schweden
-15. Juli
 Schweiz*
-21. Januar
-Serbien und Montenegro
-12. März
-Slowakei
-28. Mai
-Slowenien
-6. Juli
-Spanien
-2. Juli
-Südafrika*
-24. Februar
-Tschechische Republik
-30. September
-Ukraine
-12. September
 
-In-Kraft-Treten
-
-1993 B
+28. Dezember 2004 B
+8. Dezember 1993 B
+8. Mai
 2000 B
+5. April
 1993 B
+12. Juni
 1987
-1993 N
+1. September 1993 N
+27. Februar
 1998 B
+12. Juni
 1987
+12. Juni
 1987
+4. März
 1996 B
 
+28. März
+2005
 8. März
-8. August
-5. Juli
-12. September
-6. März
-27. Mai
-12. September
-12. September
-4. Juni
-
 1994
+8. August
 2000
+5. Juli
 1993
-1987
-1992
-1998
-1987
-1987
-1996
-
-1987
-1985 B
-1987
-1999 B
-1987
-1987
-1987
-1998 B
-1994 N
-1992 B
-1988 B
-2003 B
-1995 B
-1987
-1999 N
-1987
-1987
-1987
-1985 B
-1987 B
-1996 B
-1987 B
-2000 B
-1986 B
-1985 B
-1986
-2001 N
-1993 N
-1992 N
-1984 B
-1987 B
-1993 N
-2003 B
-
-12. September
-8. November
-12. September
-2. September
-12. September
-12. September
-12. September
-2. Juli
-15. Oktober
-15. Juli
-30. Juni
-18. März
-7. März
-12. September
-17. November
-12. September
-12. September
-12. September
-15. Oktober
-22. Oktober
+12. September 1987
 6. März
-10. Februar
-10. Februar
-28. April
-15. Oktober
-21. April
-27. April
-1. Januar
-25. Juni
-15. Oktober
-24. Mai
-1. Januar
-12. Dezember
-
-1987
-1985
-1987
-1999
-1987
-1987
-1987
+1992
+27. Mai
 1998
-1985
-1992
-1988
-2004
+12. September 1987
+12. September 1987
+4. Juni
 1996
+
+12. Juni
 1987
-1991
+8. August
+1985 B
+12. Juni
 1987
+2. Juni
+1999 B
+12. Juni
 1987
+12. Juni
 1987
-1985
+12. Juni
 1987
-1997
-1988
-2001
+25. Januar
+2005 B
+2. April
+1998 B
+20. Mai
+1994 N
+15. April
+1992 B
+30. März
+1988 B
+18. Dezember 2003 B
+16. September 2005 B
+7. Dezember 1995 B
+12. Juni
+1987
+20. Dezember 1999 N
+23. Oktober
+2006 N
+12. Juni
+1987
+12. Juni
+1987
+12. Juni
+1987
+10. Juli
+1985 B
+22. Juli
+1987 B
+6. Dezember 1996 B
+10. November 1987 B
+10. November 2000 B
+28. Januar
+1986 B
+15. Juli
+1985 B
+21. Januar
 1986
+
+12. September 1987
+8. November 1985
+12. September 1987
+2. September 1999
+12. September 1987
+12. September 1987
+12. September 1987
+25. April
+2005
+2. Juli
+1998
+15. Oktober
 1985
-1986
+15. Juli
 1992
-1993
-1991
+30. Juni
+1988
+18. März
+2004
+16. Dezember 2005
+7. März
+1996
+12. September 1987
+17. November 1991
+3. Juni
+2006
+12. September 1987
+12. September 1987
+12. September 1987
+15. Oktober
 1985
+22. Oktober
 1987
-1993
-2003
+6. März
+1997
+10. Februar
+1988
+10. Februar
+2001
+28. April
+1986
+15. Oktober
+1985
+21. April
+1986
+
+3
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
 23
 
 0.631.122
 
-Vertragsstaaten
-
 Zollordnung im allgemeinen
+
+Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+Serbien
+Slowakei
+Slowenien
+Spanien
+Südafrika*
+Tschechische Republik
+Türkei
+Ukraine
 Ungarn*
-26. Januar
 Usbekistan
-27. November
-Vereinigtes Königreich*
-12. Juni
+Vereinigtes Königreich
 Gibraltar
-12. Juni
 Guernsey
-12. Juni
 Insel Man
-12. Juni
 Jersey
-12. Juni
 Montserrat
-12. Juni
-St. Helena und Nebengebiete (Ascension und
-Tristan da Cunha)
-12. Juni
+St. Helena und Nebengebiete
+(Ascension und Tristan da
+Cunha)
 Zypern*
-1. Juli
-*
 
-In-Kraft-Treten
-
+12. März
+2001 N
+28. Mai
+1993 N
+6. Juli
+1992 N
+2. Juli
+1984 B
+24. Februar
+1987 B
+30. September 1993 N
+21. März
+2006 B
+12. September 2003 B
+26. Januar
 1984
-1996 B
+27. November 1996 B
+12. Juni
 1987
+12. Juni
 1987
+12. Juni
 1987
+12. Juni
 1987
+12. Juni
 1987
+12. Juni
 1987
 
+27. April
+1992
+1. Januar
+1993
+25. Juni
+1991
 15. Oktober
-27. Februar
-12. September
-12. September
-12. September
-12. September
-12. September
-12. September
-
 1985
+24. Mai
+1987
+1. Januar
+1993
+21. Juni
+2006
+12. Dezember 2003
+15. Oktober
+1985
+27. Februar
 1997
-1987
-1987
-1987
-1987
-1987
-1987
+12. September 1987
+12. September 1987
+12. September 1987
+12. September 1987
+12. September 1987
+12. September 1987
+
+12. Juni
+1. Juli
+
+12. September 1987
+1. Oktober
+2002
+
+*
 
 1987
 2002 B
 
-12. September
-1. Oktober
-
-1987
-2002
-
 Vorbehalte und Erklärungen
 Die Vorbehalte und Erklärungen (mit Ausnahme jener der Schweiz) werden in der AS
-nicht veröffentlicht. Die französischen und englischen Texte können auf der InternetSeite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion
-für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+nicht veröffentlicht. Die französischen und englischen Texte können auf der Internet-Seite
+der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Erklärungen
 Schweiz
 Das Übereinkommen erstreckt sich auch auf das Fürstentum Liechtenstein, solange
-dieses durch einen Zollanschlussvertrag3 mit der Schweiz verbunden ist.
+dieses durch einen Zollanschlussvertrag4 mit der Schweiz verbunden ist.
 
-3
+4
 
 24
 
