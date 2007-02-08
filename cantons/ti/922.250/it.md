@@ -1,133 +1,138 @@
 ---
 jurisdiction: "TI"
 number: "922.250"
-title: "Regolamento per l’ottenimento del certificato d’abilitazione alla caccia"
+title: "Regolamento per l'ottenimento del certificato d'abilitazione alla caccia"
 lang: "it"
-version: "2006-09-15"
-source: "https://www.lexfind.ch/tolv/117479/it"
+version: "2007-02-09"
+source: "https://www.lexfind.ch/tolv/117499/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21373"
 format: "pdf"
 ---
 
 8.5.1.3
 Regolamento
-per l’ottenimento del certificato d’abilitazione alla caccia
+per l'ottenimento del certificato d'abilitazione alla caccia
 (del 13 gennaio 1993)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamati:
-la Legge federale sulla caccia e la protezione dei mammiferi e degli uccelli selvatici del 20 giugno 1986
-(LCP);1)
-l’Ordinanza federale sulla caccia e la protezione dei mammiferi e degli uccelli selvatici del 29 febbraio
-1988 (OCP);2)
-la Legge cantonale sulla caccia e la protezione dei mammiferi e degli uccelli selvatici dell’11 dicembre
-1990 (LCC);
-il Regolamento cantonale sulla caccia e la protezione dei mammiferi e degli uccelli selvatici dell’11
-agosto 1992 (RALCC), in particolare l’art. 24,
+la Legge federale sulla caccia e la protezione dei mammiferi e degli uccelli selvatici del 20
+giugno 1986 (LCP);[1]
+l'Ordinanza federale sulla caccia e la protezione dei mammiferi e degli uccelli selvatici del
+29 febbraio 1988 (OCP);[2]
+la Legge cantonale sulla caccia e la protezione dei mammiferi e degli uccelli selvatici
+dell'11 dicembre 1990 (LCC);
+il Regolamento cantonale sulla caccia e la protezione dei mammiferi e degli uccelli
+selvatici dell'11 agosto 1992 (RALCC), in particolare l'art. 24,
 d e c r e: t a
 CAPITOLO I
 Norme generali
 Scopo
 Art. 1
-Il presente regolamento ha lo scopo di assicurare l’istruzione dei candidati cacciatori e di
-accertare le loro conoscenze teoriche e pratiche per poter correttamente esercitare la caccia.
+Il presente regolamento ha lo scopo di assicurare l'istruzione dei candidati
+cacciatori e di accertare le loro conoscenze teoriche e pratiche per poter correttamente
+esercitare la caccia.
 Competenze
-1All’Ufficio caccia e pesca (in seguito UCP) sono affidate:
+1All'Ufficio caccia e pesca (in seguito UCP) sono affidate:
 Art. 2
 a)
-l’applicazione del presente regolamento, ad eccezione dei compiti espressamente attribuiti alla
-Commissione esame;
-b) l’organizzazione degli esami di abilitazione.
-2Alla Commissione esame (in seguito Commissione) compete lo svolgimento e la vigilanza degli esami di
-abilitazione e la relativa valutazione; alla vigilanza possono collaborare gli agenti della polizia della caccia.
+l'applicazione del presente regolamento, ad eccezione dei compiti espressamente
+attribuiti alla Commissione esame;
+b) l'organizzazione degli esami di abilitazione.
+2Alla Commissione esame (in seguito Commissione) compete lo svolgimento e la vigilanza
+degli esami di abilitazione e la relativa valutazione; alla vigilanza possono collaborare gli
+agenti della polizia della caccia.
 CAPITOLO II
 Organizzazione
 Organizzazione interna della Commissione
-1La Commissione designa fra i suoi membri i responsabili delle singole sessioni o prove
+1La Commissione designa fra i suoi membri i responsabili delle singole sessioni o
 Art. 3
-d’esame.
+prove d'esame.
 2Il Presidente della Commissione è designato dal Consiglio di Stato.
 CAPITOLO III
-Presupposti per l’ottenimento del certificato d’abilitazione
-Domanda per l’ottenimento del certificato
-di abilitazione
-1
+Presupposti per l'ottenimento del certificato d'abilitazione
+Domanda per l'ottenimento
+del certificato di abilitazione
+1Può richiedere l'ottenimento del certificato d'abilitazione colui che:
 Art. 4
-Può richiedere l’ottenimento del certificato d’abilitazione colui che:
-a) ha compiuto i 16 anni; 3)
+a) ha compiuto i 17 anni;
 b) è cittadino svizzero oppure straniero domiciliato o dimorante (permesso B) in Svizzera;
-c)
-se privato del diritto di cacciare, al momento della scadenza del termine di iscrizione deve ancora
-scontare un massimo di 2 anni.
-2La domanda va inoltrata per lettera raccomandata entro il 31 dicembre di ogni anno tramite formulario
-ufficiale da richiedere all’UCP, allegando:
+c) se privato del diritto di cacciare, al momento della scadenza del termine di iscrizione deve
+ancora scontare un massimo di 2 anni.
+2La domanda va inoltrata per lettera raccomandata entro il 31 dicembre di ogni anno tramite
+formulario ufficiale da richiedere all'UCP, allegando:
 a) una fotografia formato passaporto recente;
-b) copia della ricevuta di versamento del premio attestante la copertura assicurativa per la responsabilità
-civile per una somma minima di fr. 2,0 mio.
-3L'UCP veriﬁcata la ricevibilità della domanda, invia al richiedente la tessera d'iscrizione, il materiale teorico
-e l'elenco delle giornate di formazione teorica e pratica obbligatorie previste all'art. 8 cpv. 1.4)
+b)
+copia della ricevuta di versamento del premio attestante la copertura assicurativa per la
+responsabilità civile per una somma minima di fr. 2,0 mio.
+3L'UCP veriﬁcata la ricevibilità della domanda, invia al richiedente la tessera d'iscrizione, il
+materiale teorico e l'elenco delle giornate di formazione teorica e pratica obbligatorie previste
+all'art. 8 cpv. 1.[3]
+4
 
-4La tassa d’iscrizione è fissata a fr. 250.--, oltre al costo del materiale didattico pari a fr. 100.--.
+4La tassa d'iscrizione è fissata a fr. 250.--, oltre al costo del materiale didattico pari a fr. 100.--.
 
-Rimborso della tassa d’iscrizione
-1In caso di rinuncia per motivi di forza maggiore e quando ne sia fatta richiesta documentata
+Rimborso della tassa d'iscrizione
+1In caso di rinuncia per motivi di forza maggiore e quando ne sia fatta richiesta
 Art. 5
-all’UCP entro la prima giornata di formazione, la tassa d’iscrizione è rimborsata in ragione di fr. 200.(deduzione di fr. 50.- per copertura delle spese amministrative).
-2L’importo di fr. 100.- (costo del materiale) non viene rimborsato.
+documentata all'UCP entro la prima giornata di formazione, la tassa d'iscrizione è rimborsata
+in ragione di fr. 200.- (deduzione di fr. 50.- per copertura delle spese amministrative).
+2L'importo di fr. 100.- (costo del materiale) non viene rimborsato.
 Ottenimento del certificato di abilitazione
-Art. 65)
+Art. 6[4]
 Il certificato di abilitazione viene rilasciato a colui che:
-a) ha partecipato a tutte le giornate di formazione, di cura della selvaggina e di lavoro obbligatorie previste
-all'art. 8;
+a)
+ha partecipato a tutte le giornate di formazione, di cura della selvaggina e di lavoro
+obbligatorie previste all'art. 8;
 b) ha superato l'esame di abilitazione.
 CAPITOLO IV
 Giornate di formazione, di cura della selvaggina e di lavoro
-Giornate di formazione, di cura della
-selvaggina e di lavoro
+Giornate di formazione, di cura
+della selvaggina e di lavoro
 a) definizione
-Art. 76)
-Le giornate di formazione, di cura della selvaggina e di lavoro obbligatorie possono comprendere
-in particolare censimenti diurni e notturni, valorizzazione biotopi, aiuto ai posti di controllo, tiro e maneggio
-dell'arma, giornate teoriche.
+Art. 7[5]
+Le giornate di formazione, di cura della selvaggina e di lavoro obbligatorie
+possono comprendere in particolare censimenti diurni e notturni, valorizzazione biotopi, aiuto
+ai posti di controllo, tiro e maneggio dell'arma, giornate teoriche.
 b) organizzazione, numero delle giornate,
 tessera di iscrizione
-1Le giornate di formazione, di cura della selvaggina e di lavoro obbligatorie sono organizzate
-Art. 87)
-dall'UCP.
-2La Federazione e le singole società venatorie possono organizzare delle ulteriori giornate di formazione la
-cui frequenza è facoltativa.
-3L’UCP ﬁssa sulla tessera d’iscrizione il genere e il numero di giornate obbligatorie per ogni candidato
-cacciatore.8)
+1Le giornate di formazione, di cura della selvaggina e di lavoro obbligatorie sono
+Art. 8[6]
+organizzate dall'UCP.
+2La Federazione e le singole società venatorie possono organizzare delle ulteriori giornate di
+formazione la cui frequenza è facoltativa.
+3L'UCP ﬁssa sulla tessera d'iscrizione il genere e il numero di giornate obbligatorie per ogni
+candidato cacciatore.[7]
 CAPITOLO V
 Esame di abilitazione
-Ammissione all’esame di abilitazione
-1
+Ammissione all'esame di abilitazione
+1È ammesso all'esame di abilitazione colui che:
 Art. 9
-È ammesso all’esame di abilitazione colui che:
-a) ha compiuto i 17 anni; 9)
-b) è in possesso di una tessera personale d’iscrizione valida; 10)
+a) ha compiuto 18 anni entro il 31 dicembre;
+b) è in possesso di una tessera personale d'iscrizione valida;[8]
 c) è cittadino svizzero oppure straniero domiciliato o dimorante (permesso B) in Svizzera;
-d) se privato del diritto di cacciare, la privazione scade entro il 31 dicembre dell’anno in cui viene inoltrata
-la richiesta.
-2L’iscrizione all’esame o alle singole sessioni avviene tramite l’invio per lettera raccomandata all’UCP della
-tessera d’iscrizione entro il 30 aprile di ogni anno.11)
-Validità della tessera d’iscrizione
-Art. 1012) La tessera d’iscrizione perde la sua validità:
-a) dopo 5 anni a decorrere dalla data d’emissione
-b) in caso di bocciatura durante quattro sessioni d’esame.
-Forma e contenuto dell’esame
-1L’esame comporta una sessione scritta, una orale e una di tiro.
+d) se privato del diritto di cacciare, la privazione scade entro il 31 dicembre dell'anno in cui
+viene inoltrata la richiesta.
+2L'iscrizione all'esame o alle singole sessioni avviene tramite l'invio per lettera raccomandata
+all'UCP della tessera d'iscrizione entro il 30 aprile di ogni anno.[9]
+Validità della tessera d'iscrizione
+Art. 10[10] La tessera d'iscrizione perde la sua validità:
+a) dopo 5 anni a decorrere dalla data d'emissione
+b) in caso di bocciatura durante quattro sessioni d'esame.
+Forma e contenuto dell'esame
+1L'esame comporta una sessione scritta, una orale e una di tiro.
 Art. 11
-2La Commissione fissa al momento dell’iscrizione le modalità d’esame di ogni singola sessione. 13)
+2La Commissione ﬁssa al momento dell'iscrizione le modalità d'esame di ogni singola
+sessione.[11]
 3Ad ogni sessione il candidato deve presentarsi con un documento di legittimazione valido.
-Tassa in caso di ripetizione di una sessione d’esame
-Art. 1214) In caso di ripetizione di una sessione d’esame, sono fissate le seguenti tasse d’iscrizione:
+Tassa in caso di ripetizione
+di una sessione d'esame
+Art. 12[12]
+In caso di ripetizione di una sessione d'esame, sono ﬁssate le seguenti tasse
+d'iscrizione:
 a) per la ripetizione della sessione scritta: fr. 150.--;
 b) per la ripetizione della sessione orale: fr. 100.--;
-
-c)
-
-per la ripetizione della sessione di tiro: fr. 50.--.
+c) per la ripetizione della sessione di tiro: fr. 50.--.
 
 Auditori
 1Gli esami non sono pubblici.
@@ -135,174 +140,121 @@ Art. 13
 2Il Presidente, sentito il parere della Commissione, può in via eccezionale accordare deroghe.
 Sessione scritta
 Art. 14
-La sessione scritta comprende domande che vertono fra l’altro sui seguenti argomenti:
+La sessione scritta comprende domande che vertono fra l'altro sui seguenti
+argomenti:
 a) legislazione sulla caccia, sulla protezione ambientale e sulla protezione animale;
 b) principi ecologici, sistematica e biologia della selvaggina;
 c) conoscenze delle armi e delle munizioni, nozioni di balistica;
 d) etica venatoria ed ausiliari del cacciatore.
 Sessione orale
-1Sono ammessi alla sessione orale i candidati che hanno superato la sessione scritta.
+1Sono ammessi alla sessione orale i candidati che hanno superato la sessione
 Art. 15
-2La sessione orale comprende una o più prove concernenti fra l’altro i seguenti argomenti:
+scritta.
+2La sessione orale comprende una o più prove concernenti fra l'altro i seguenti argomenti:
 a) legislazione sulla caccia, sulla protezione ambientale e sulla protezione animale;
-b) principi ecologici, sistematica e biologia della fauna, malattie, determinazione dell’età della selvaggina,
-riconoscimento delle tracce e delle impronte degli animali;
+b)
+principi ecologici, sistematica e biologia della fauna, malattie, determinazione dell'età
+della selvaggina, riconoscimento delle tracce e delle impronte degli animali;
 c) etica venatoria, equipaggiamento del cacciatore;
-d) rapporto bosco-selvaggina, riconoscimento e prevenzione dei danni alla foresta ed all’agricoltura, cura
-dei biotopi;
+d)
+rapporto bosco-selvaggina, riconoscimento e prevenzione dei danni alla foresta ed
+all'agricoltura, cura dei biotopi;
 e) cani da caccia;
-f) igiene delle carni;
-g)
-conoscenza, maneggio, porto e manutenzione dell’arma, munizioni e balistica, stima delle distanze,
-trappole.
+f)
+igiene delle carni;
+g) conoscenza, maneggio, porto e manutenzione dell'arma, munizioni e balistica, stima delle
+distanze, trappole.
 Sessione di tiro
-1Sono ammessi alla sessione di tiro i candidati che hanno superato la sessione orale.
+1Sono ammessi alla sessione di tiro i candidati che hanno superato la sessione
 Art. 16
+orale.
 2La sessione di tiro comprende una o più prove concernenti in particolare:
 a) tiro con fucile a palla;
 b) tiro con fucile a pallini;
-c) maneggio e porto dell’arma.
-3Le armi e i sistemi di mira devono essere conformi alle prescrizioni vigenti in materia di caccia.
+c) maneggio e porto dell'arma.
+3Le armi e i sistemi di mira devono essere conformi alle prescrizioni vigenti in materia di
+caccia.
 Convocazione
-1La convocazione alle singole sessioni è inviata ad ogni candidato per lettera raccomandata.
+1La convocazione alle singole sessioni è inviata ad ogni candidato per lettera
 Art. 17
-2La convocazione al tiro può essere consegnata direttamente ai candidati che hanno superato la sessione
-orale.
+raccomandata.
+2La convocazione al tiro può essere consegnata direttamente ai candidati che hanno superato
+la sessione orale.
 CAPITOLO VI
 Valutazioni
 Competenza
 Art. 18
 
-La Commissione è competente per decidere sul superamento dell’esame.
+La Commissione è competente per decidere sul superamento dell'esame.
 
 Sessione scritta
-1La sessione scritta è superata se il candidato raggiunge il punteggio minimo ﬁssato dalla
+1La sessione scritta è superata se il candidato raggiunge il punteggio minimo
 Art. 19
-Commissione.15)
-2Il risultato della sessione scritta viene comunicato per iscritto al candidato entro 15 giorni dalla data della
-sessione.
+fissato dalla Commissione.[13]
+2Il risultato della sessione scritta viene comunicato per iscritto al candidato entro 15 giorni
+dalla data della sessione.
 Sessione orale
-1La prestazione in ciascuna prova orale viene valutata da almeno due membri della
-Art. 2016)
-Commissione esaminatrice con il seguente punteggio: 1 punto (insuﬃciente); 2 punti (debole), 3 punti
-(sufficiente); 4 punti (buono).
-2La sessione orale è superata se il candidato raggiunge il punteggio complessivo minimo ﬁssato dalla
-Commissione e se in nessuna prova ottiene il punteggio 1.
-3Al candidato non è concessa la partecipazione alle prove rimanenti qualora in una prova ottenga il
-punteggio 1, oppure non gli sia più possibile raggiungere il punteggio complessivo minimo richiesto per il
-superamento della sessione.
+Art. 20[14] 1La prestazione in ciascuna prova orale viene valutata da almeno due membri
+della Commissione esaminatrice con il seguente punteggio: 1 punto (insuﬃciente); 2 punti
+(debole), 3 punti (sufficiente); 4 punti (buono).
+2La sessione orale è superata se il candidato raggiunge il punteggio complessivo minimo
+fissato dalla Commissione e se in nessuna prova ottiene il punteggio 1.
+3Al candidato non è concessa la partecipazione alle prove rimanenti qualora in una prova
+ottenga il punteggio 1, oppure non gli sia più possibile raggiungere il punteggio complessivo
+minimo richiesto per il superamento della sessione.
+4In caso di ripetizione della sessione orale il candidato deve presentarsi a tutte le prove ﬁssate
 
-4In caso di ripetizione della sessione orale il candidato deve presentarsi a tutte le prove ﬁssate quell’anno
-
-dalla Commissione.
+quell'anno dalla Commissione.
 Sessione di tiro
-Art. 2117) 1La sessione di tiro è superata se per ogni singola prova si ottengono i punteggi minimi ﬁssati
-dalla Commissione.
-2In caso di bocciatura, al candidato non è concessa la partecipazione alle prove rimanenti.
-3In caso di ripetizione della sessione di tiro il candidato deve presentarsi a tutte le prove ﬁssate quell’anno
-dalla Commissione.
+Art. 21[15] 1La sessione di tiro è superata se per ogni singola prova si ottengono i punteggi
+minimi fissati dalla Commissione.
+2In caso di bocciatura, al candidato:
+a) non è concessa la partecipazione alle prove rimanenti;
+b) è concessa la possibilità di ripetere una volta tutta la sessione di tiro nell'arco della stessa
+giornata.[16]
+3In caso di ripetizione della sessione di tiro il candidato deve presentarsi a tutte le prove
+fissate quell'anno dalla Commissione.
 Presenza e comportamento durante
-la sessione d’esame
-1L’esame è considerato non superato se il candidato non si è presentato ad una sessione
+la sessione d'esame
+1L'esame è considerato non superato se il candidato non si è presentato ad una
 Art. 22
-d’esame senza una valida giustificazione.
-2Essa deve essere inviata per lettera raccomandata all’UCP, di regola almeno 10 giorni prima della data
-prevista.
-3I candidati che denotano un comportamento scorretto durante gli esami (ad esempio sorpresi a copiare o a
-suggerire), vengono immediatamente allontanati e l’esame è considerato non superato.
+sessione d'esame senza una valida giustificazione.
+2Essa deve essere inviata per lettera raccomandata all'UCP, di regola almeno 10 giorni prima
+della data prevista.
+3I candidati che denotano un comportamento scorretto durante gli esami (ad esempio sorpresi
+a copiare o a suggerire), vengono immediatamente allontanati e l'esame è considerato non
+superato.
 CAPITOLO VII
 Ricorsi, norme transitorie e finali
 Ricorsi
-Art. 2318) Contro le decisioni della Commissione o del suo Presidente può essere interposto ricorso entro
-15 giorni presso il Consiglio di Stato.
-Art. 24-25 ...19)
+Art. 23[17] Contro le decisioni della Commissione o del suo Presidente può essere interposto
+ricorso entro 15 giorni presso il Consiglio di Stato.
+Art. 24-25 ...[18]
 Entrata in vigore
-1Il presente regolamento viene pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi
+1Il presente regolamento viene pubblicato nel Bollettino uﬃciale delle leggi e degli
 Art. 26
-ed entra in vigore20)immediatamente.
-2Esso abroga il regolamento dipartimentale concernente l’esame dei candidati cacciatori del 2 gennaio
-1986.
-
+atti esecutivi ed entra in vigore[19] immediatamente.
+2Esso abroga il regolamento dipartimentale concernente l'esame dei candidati cacciatori del 2
+gennaio 1986.
 Pubblicato nel BU 1993, 44.
 
-Note:
-1)
-
-RS 922.0
-
-2)
-
-RS 922.01
-
-3)
-
-Lett. modificata dal R 12.9.2006; in vigore dal 15.9.2006 - BU 2006, 325.
-
-4)
-
-Cpv. modificato dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
-
-5)
-
-Art. modificati dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
-
-6)
-
-Art. modificati dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
-
-7)
-
-Art. modificati dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
-
-8)
-
-Cpv. introdotto dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
-
-9)
-
-Lett. modificata dal R 12.9.2006; in vigore dal 15.9.2006 - BU 2006, 325.
-
-10)
-
-Lett. modificata dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
-
-11)
-
-Cpv. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
-
-12)
-1999, 50
-
-Art. modiﬁcato dal R 28.1.2003; in vigore dal 31.1.2003 - BU 2003, 50; precedente modiﬁca: BU
-
-13)
-
-Cpv. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
-
-14)
-
-Art. modificato dal R 23.2.2005; in vigore dal 25.2.2005 - BU 2005, 73.
-
-15)
-
-Cpv. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
-
-16)
-
-Art. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
-
-17)
-
-Art. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
-
-18)
-
-Art. modificato dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
-
-19)
-
-Art. abrogati dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
-
-20)
-
-Entrata in vigore: 19 gennaio 1993 - BU 1993, 44.
+[1] RS 922.0
+[2] RS 922.01
+[3] Cpv. modificato dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
+[4] Art. modificati dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
+[5] Art. modificati dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
+[6] Art. modificati dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
+[7] Cpv. introdotto dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
+[8] Lett. modificata dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
+[9] Cpv. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
+[10] Art. modiﬁcato dal R 28.1.2003; in vigore dal 31.1.2003 - BU 2003, 50; precedente modiﬁca:
+BU 1999, 50.
+[11] Cpv. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
+[12] Art. modificato dal R 23.2.2005; in vigore dal 25.2.2005 - BU 2005, 73.
+[13] Cpv. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
+[14] Art. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
+[15] Art. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
+[16] Cpv. modificato dal R 6.2.2007; in vigore dal 9.2.2007 - BU 2007, 53.
+[17] Art. modificato dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
+[18] Art. abrogati dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
+[19] Entrata in vigore: 19 gennaio 1993 - BU 1993, 44.
