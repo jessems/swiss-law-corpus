@@ -4,8 +4,8 @@ sr: "0.631.244.52"
 eli: "https://fedlex.data.admin.ch/eli/cc/1955/1005_1030_1038"
 title: "Convention internationale du 7 novembre 1952 pour faciliter l'importation des échantillons commerciaux et du matériel publicitaire"
 lang: "fr"
-version: "2004-06-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/1005_1030_1038/20040607/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1955-1005_1030_1038-20040607-fr-pdf-a.pdf"
+version: "2007-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/1005_1030_1038/20070209/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1955-1005_1030_1038-20070209-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 6 octobre 19541
 Instrument d’adhésion déposé par la Suisse le 4 décembre 1954
 Entrée en vigueur pour la Suisse le 20 novembre 1955
 
-(Etat le 24 août 2004)
+(Etat le 9 février 2007)
 
 Les gouvernements signataires de la présente Convention,
 Convaincus que l’adoption de règles communes concernant l’importation des échantillons de marchandises de toute espèce, qu’il s’agisse de produits naturels ou d’articles manufacturés, et du matériel publicitaire facilitera l’expansion du commerce
@@ -37,9 +37,9 @@ a.
 Le terme «droits à l’importation» désigne les droits de douane et tous autres
 droits et taxes perçus à l’importation ou à l’occasion de l’importation ainsi
 que tous les droits d’accise et taxes intérieures dont sont passibles les articles
-importés, à l’exclusion toutefois des redevances et impositions qui sont limitées au coût approximatif des services rendus et qui ne constituent pas une
-protection indirecte des produits nationaux ou des taxes de caractère fiscal à
-l’importation;
+importés, à l’exclusion toutefois des redevances et impositions qui sont
+limitées au coût approximatif des services rendus et qui ne constituent pas
+une protection indirecte des produits nationaux ou des taxes de caractère fiscal à l’importation;
 
 b.
 
@@ -47,9 +47,10 @@ Le terme «personnes» désigne les personnes physiques ou morales;
 
 c.
 
-Les références au territoire d’une Partie contractante visent son territoire métropolitain et tout autre territoire que cette Partie contractante représente sur
-le plan international et auquel s’étend l’application de la Convention,
-conformément à l’article XIII.
+Les références au territoire d’une Partie contractante visent son territoire
+métropolitain et tout autre territoire que cette Partie contractante représente
+sur le plan international et auquel s’étend l’application de la Convention,
+conformément à l’art. XIII.
 
 Art. II
 
@@ -59,6 +60,7 @@ de valeur négligeable
 1. Chaque Partie contractante exonérera des droits à l’importation les échantillons
 de marchandises de toute espèce importés sur son territoire, à la condition qu’ils
 n’aient qu’une valeur négligeable et ne puissent servir qu’à la recherche de commandes concernant des marchandises de l’espèce représentée par les échantillons en
+vue de leur importation. Pour déterminer si les échantillons ont ou non une valeur
 RO 1955 1030; FF 1954 I 593
 1
 RO 1955 1029
@@ -69,14 +71,16 @@ RO 1955 1029
 
 Régime général
 
-vue de leur importation. Pour déterminer si les échantillons ont ou non une valeur
 négligeable, les autorités douanières du territoire d’importation pourront tenir
-compte de la valeur de chaque échantillon considéré individuellement ou de la valeur totale de tous les échantillons faisant partie d’un même envoi. La valeur des envois expédiés par le même expéditeur à des destinataires différents ne sera pas totalisée pour l’application du présent paragraphe, alors même que ces envois seraient
-importés simultanément.
+compte de la valeur de chaque échantillon considéré individuellement ou de la
+valeur totale de tous les échantillons faisant partie d’un même envoi. La valeur des
+envois expédiés par le même expéditeur à des destinataires différents ne sera pas
+totalisée pour l’application du présent paragraphe, alors même que ces envois
+seraient importés simultanément.
 2. Les autorités douanières du territoire d’importation pourront exiger que, pour
-pouvoir bénéficier de l’exonération des droits à l’importation conformément au paragraphe 1 du présent article, les échantillons soient rendus inutilisables comme
-marchandises par marquage, lacération, perforation ou autrement sans toutefois que
-cette opération puisse avoir pour effet de leur faire perdre leur qualité d’échantillons.
+pouvoir bénéficier de l’exonération des droits à l’importation conformément au
+par. 1 du présent article, les échantillons soient rendus inutilisables comme marchandises par marquage, lacération, perforation ou autrement sans toutefois que cette
+opération puisse avoir pour effet de leur faire perdre leur qualité d’échantillons.
 Art. III
 
 Admission d’autres échantillons en franchise temporaire des droits
@@ -87,7 +91,8 @@ qui sont représentatifs d’une catégorie déterminée de marchandises déjà 
 qui sont des modèles de marchandise dont la fabrication est envisagée, à la condition:
 a.
 
-Qu’ils appartiennent à une personne établie à l’étranger et qu’ils soient importés dans le seul but d’être présentés ou de faire l’objet d’une démonstration dans le territoire d’importation, en vue de rechercher des commandes
+Qu’ils appartiennent à une personne établie à l’étranger et qu’ils soient
+importés dans le seul but d’être présentés ou de faire l’objet d’une démonstration dans le territoire d’importation, en vue de rechercher des commandes
 de marchandises qui seront expédiées de l’étranger;
 
 b.
@@ -115,7 +120,7 @@ Parties contractantes moyennant consignation du montant des droits à l’import
 et des autres sommes éventuellement exigibles ou engagement cautionné garantissant leur paiement éventuel. Les sommes consignées (à l’exception de celles qui
 pourraient être exigées en vertu de l’article VI de la présente Convention) ne devront
 pas cependant dépasser le montant des droits à l’importation majoré de 10 pour 100.
-3. Pour bénéficier des facilités prévues par le présent article, les personnes intéressées devront se conformer aux lois et règlements édictés en la matière par les auto-
+3. Pour bénéficier des facilités prévues par le présent article, les personnes intéressées devront se conformer aux lois et règlements édictés en la matière par les autorités du territoire d’importation et aux formalités douanières en vigueur dans ce
 
 2
 
@@ -123,7 +128,6 @@ Echantillons commerciaux et matériel publicitaire. Importation
 
 0.631.244.52
 
-rités du territoire d’importation et aux formalités douanières en vigueur dans ce
 territoire. En ce qui concerne les matériels industriels et agricoles et les véhicules de
 transport dont la valeur en douane excède 1000 dollars des Etats-Unis (ou leur
 contre-valeur en une autre monnaie), les importateurs pourront être tenus de déclarer
@@ -136,22 +140,25 @@ pour les besoins de la démonstration.
 4. En règle générale, les autorités douanières du pays d’importation devront considérer comme suffisantes pour l’identification ultérieure des échantillons les marques
 qui y auront été apposées par les autorités douanières d’une Partie contractante, à la
 condition que ces échantillons soient accompagnés d’une liste descriptive certifiée
-exacte par les autorités douanières de cette Partie contractante. Des marques supplémentaires ne devront être apposées sur les échantillons que dans le cas où les autorités douanières du pays d’importation l’estimeraient nécessaire pour assurer
+exacte par les autorités douanières de cette Partie contractante. Des marques supplémentaires ne devront être apposées sur les échantillons que dans le cas où les
+autorités douanières du pays d’importation l’estimeraient nécessaire pour assurer
 l’identification des échantillons lors de leur réexportation. Les marques apposées sur
 les échantillons ne devront pas les rendre inutilisables.
 5. Le délai fixé pour la réexportation des échantillons qui bénéficieront de
 l’exonération des droits à l’importation prévue par le présent article ne devra pas être
 inférieur à six mois. Après l’expiration du délai fixé pour la réexportation, les droits
 à l’importation et les autres sommes éventuellement exigibles pourront être perçus
-sur les échantillons qui n’auront pas été réexportés. Ils pourront être également perçus, sans attendre l’expiration de ce délai, sur les échantillons qui cesseront de répondre aux conditions fixées par le paragraphe 1 du présent article.
+sur les échantillons qui n’auront pas été réexportés. Ils pourront être également perçus, sans attendre l’expiration de ce délai, sur les échantillons qui cesseront de
+répondre aux conditions fixées par le par. 1 du présent article.
 6. Lors de la réexportation, dans le délai fixé, des échantillons importés dans les
 conditions prévues par le présent article, le remboursement des sommes consignées
-ou la libération de la caution fournie au moment de l’importation en vertu du paragraphe 2 de ce même article, sera effectué sans retard auprès de l’un des bureaux de
-douane situés à la frontière ou à l’intérieur du territoire qui auront été habilités à cet
-effet, sous réserve, le cas échéant, de la déduction des droits et des autres sommes
-afférents aux échantillons qui n’auraient pas été présentés en vue de leur réexportation. Dans certaines circonstances spéciales, les dépôts pourront être cependant restitués d’une autre manière, à la condition que cette restitution ait lieu rapidement.
-Chaque Partie contractante publiera une liste des bureaux de douane habilités pour
-ces opérations.
+ou la libération de la caution fournie au moment de l’importation en vertu du par. 2
+de ce même article, sera effectué sans retard auprès de l’un des bureaux de douane
+situés à la frontière ou à l’intérieur du territoire qui auront été habilités à cet effet,
+sous réserve, le cas échéant, de la déduction des droits et des autres sommes afférents aux échantillons qui n’auraient pas été présentés en vue de leur réexportation.
+Dans certaines circonstances spéciales, les dépôts pourront être cependant restitués
+d’une autre manière, à la condition que cette restitution ait lieu rapidement. Chaque
+Partie contractante publiera une liste des bureaux de douane habilités pour ces opérations.
 Art. IV
 
 Importation de matériels publicitaires en franchise des droits
@@ -163,15 +170,15 @@ a.
 
 A des marchandises mises en vente ou en location, ou
 
-3
-
-0.631.244.52
 b.
-
-Régime général
 
 A des prestations de services offertes en matière de transport ou d’assurance
 commerciale,
+3
+
+0.631.244.52
+
+Régime général
 
 par une personne établie sur le territoire d’une autre Partie contractante, lorsque ces
 documents seront importés du territoire d’une Partie contractante quelconque à la
@@ -181,8 +188,8 @@ condition que chaque envoi:
 (iii) ne dépasse pas le poids brut de 1 kilogramme quel que soit le nombre
 des documents et des exemplaires.
 L’envoi simultané d’un certain nombre de colis à différents destinataires dans le territoire d’importation ne sera pas de nature à priver ces colis de l’exonération si chaque destinataire ne reçoit qu’un seul colis.
-2. Nonobstant les dispositions du paragraphe 1 du présent article, une Partie
-contractante ne sera pas tenue d’exonérer des droits à l’importation sur son territoire:
+2. Nonobstant les dispositions du par. 1 du présent article, une Partie contractante ne
+sera pas tenue d’exonérer des droits à l’importation sur son territoire:
 a.
 
 Les catalogues, prix courants et notices commerciales qui ne portent pas, de
@@ -200,7 +207,7 @@ Art. V
 Admission des films publicitaires en franchise temporaire des droits
 à l’importation
 
-Sous les conditions fixées par l’article III de la présente Convention, chaque Partie
+Sous les conditions fixées par l’art. III de la présente Convention, chaque Partie
 contractante accordera les facilités prévues par cet article aux films cinématographiques positifs, de caractère publicitaire, d’une largeur ne dépassant pas 16 mm.,
 lorsqu’il sera établi, à la satisfaction des autorités douanières, qu’il s’agit de films
 reproduisant essentiellement des photographies (avec ou sans bande sonore) montrant la nature ou le fonctionnement de produits ou de matériels dont les qualités ne
@@ -236,23 +243,25 @@ moyen de contingents, de licences d’importation ou d’autres procédés, sur 
 a.
 
 Qui bénéficieront de l’exonération des droits à l’importation en vertu des
-dispositions des articles II ou IV de la présente Convention (ou qui en bénéficieraient si elles étaient passibles de droits); ou
+dispositions des art. II ou IV de la présente Convention (ou qui en bénéficieraient si elles étaient passibles de droits); ou
 
 b.
 
-Qui seront admises en franchise temporaire en vertu des dispositions des articles III ou V de la présente Convention (ou qui bénéficieraient de cette
-franchise si elles étaient passibles de droits);
+Qui seront admises en franchise temporaire en vertu des dispositions des
+art. III ou V de la présente Convention (ou qui bénéficieraient de cette franchise si elles étaient passibles de droits);
 
 pourvu que l’importation de ces marchandises ne donne naissance à aucun paiement
 sauf pour le règlement du fret et des assurances ou pour celui des services rendus
 dans le territoire par une personne établie dans ce territoire.
-2. En ce qui concerne les marchandises qui bénéficieront de l’admission en franchise temporaire en vertu des dispositions des articles III ou V de la présente
-Convention (ou qui en bénéficieraient si elles étaient passibles de droits), la suspension des prohibitions ou restrictions d’importation ne s’appliquera que pendant la
-période où l’admission en franchise temporaire est autorisée (ou serait autorisée si
-ces marchandises étaient passibles de droits). Dans le cas où ces marchandises ne
-seraient pas réexportées pendant la période où l’application des prohibitions ou restrictions est suspendue en vertu du paragraphe 1 du présent article, les autorités du
-pays d’importation pourront prendre les mesures qui auraient été appliquées si les
-prohibitions ou les restrictions à l’importation n’avaient pas été suspendues. Les autorités du territoire d’importation pourront exiger à cet effet des garanties appropriées, telles que le dépôt d’un cautionnement spécial distinct de celui destiné à garantir le paiement des droits à l’importation.
+2. En ce qui concerne les marchandises qui bénéficieront de l’admission en franchise temporaire en vertu des dispositions des art. III ou V de la présente Convention
+(ou qui en bénéficieraient si elles étaient passibles de droits), la suspension des
+prohibitions ou restrictions d’importation ne s’appliquera que pendant la période où
+l’admission en franchise temporaire est autorisée (ou serait autorisée si ces marchandises étaient passibles de droits). Dans le cas où ces marchandises ne seraient
+pas réexportées pendant la période où l’application des prohibitions ou restrictions
+est suspendue en vertu du par. 1 du présent article, les autorités du pays d’importation pourront prendre les mesures qui auraient été appliquées si les prohibitions ou
+les restrictions à l’importation n’avaient pas été suspendues. Les autorités du territoire d’importation pourront exiger à cet effet des garanties appropriées, telles que le
+dépôt d’un cautionnement spécial distinct de celui destiné à garantir le paiement des
+droits à l’importation.
 3. Les dispositions de la présente Convention n’empêcheront pas une Partie contractante d’appliquer des prohibitions ou des restrictions d’importation:
 a.
 
@@ -312,7 +321,8 @@ personne ou à un organisme accepté d’un commun accord par les Parties contra
 mettre d’accord sur le choix de cette personne ou organisme, l’une quelconque
 d’entre elles pourra demander au Président de la Cour internationale de Justice de
 désigner un arbitre.
-3. La décision rendue par la personne ou l’organisme désigné en vertu du paragraphe 2 du présent article sera obligatoire pour les Parties contractantes intéressées.
+3. La décision rendue par la personne ou l’organisme désigné en vertu du par. 2 du
+présent article sera obligatoire pour les Parties contractantes intéressées.
 Art. IX
 
 Signature et ratification
@@ -320,7 +330,8 @@ Signature et ratification
 1. La présente Convention sera ouverte jusqu’au 30 juin 1953 à la signature des
 gouvernements de toutes les Parties contractantes à l’Accord général sur les tarifs
 douaniers et le commerce2, ainsi qu’à celle des gouvernements de tous les Etats
-Membres des Nations Unies ou de tout autre Etat à qui le Secrétaire général des Nations Unies aura communiqué, à cette fin, une copie de la présente Convention.
+Membres des Nations Unies ou de tout autre Etat à qui le Secrétaire général des
+Nations Unies aura communiqué, à cette fin, une copie de la présente Convention.
 2. La présente Convention sera soumise à la ratification ou à l’acceptation des gouvernements signataires conformément à la procédure prévue par leur constitution.
 Les instruments de ratification ou d’acceptation seront déposés auprès du Secrétaire
 général des Nations Unies.
@@ -329,7 +340,7 @@ Art. X
 Adhésion
 
 1. La présente Convention sera ouverte à l’adhésion des gouvernements des Etats
-visés au paragraphe 1 de l’article IX.
+visés au par. 1 de l’art. IX.
 
 2
 
@@ -347,7 +358,8 @@ Art. XI
 
 Entrée en vigueur
 
-Lorsque quinze des gouvernements visés à l’article IX auront déposé leurs instruments de ratification, d’acceptation ou d’adhésion, la présente Convention entrera en
+Lorsque quinze des gouvernements visés à l’art. IX auront déposé leurs instruments
+de ratification, d’acceptation ou d’adhésion, la présente Convention entrera en
 vigueur à leur égard le trentième jour qui suivra la date du dépôt du quinzième instrument de ratification, d’acceptation ou d’adhésion. Elle entrera en vigueur à
 l’égard de tout autre gouvernement le trentième jour qui suivra le dépôt par celui-ci
 de son instrument de ratification, d’acceptation ou d’adhésion.
@@ -370,21 +382,19 @@ s’appliquera à un ou plusieurs des territoires qu’il représente sur le pla
 et la Convention s’appliquera aux territoires désignés dans ladite notification à partir
 du trentième jour qui suivra la date à laquelle le Secrétaire général des Nations Unies
 aura reçu cette notification ou à la date à laquelle la Convention entrera en vigueur
-en vertu de l’article XI si cette dernière date est postérieure.
-2. Tout gouvernement qui, aux termes du paragraphe 1 du présent article, a fait une
-déclaration étendant la présente Convention à un territoire qu’il représente sur le
-plan international, pourra dénoncer la Convention pour ce territoire particulier,
-conformément aux dispositions de l’article XII.
+en vertu de l’art. XI si cette dernière date est postérieure.
+2. Tout gouvernement qui, aux termes du par. 1 du présent article, a fait une déclaration étendant la présente Convention à un territoire qu’il représente sur le plan
+international, pourra dénoncer la Convention pour ce territoire particulier, conformément aux dispositions de l’art. XII.
 Art. XIV
 
 Réserves
 
 1. Tout Etat pourra, lors de la signature ou du dépôt de son instrument de ratification, d’acceptation ou d’adhésion, déclarer qu’il ne se considérera pas comme lié par
 certaines dispositions de la présente Convention spécifiées par lui.
-2. En notifiant, conformément à l’article XIII de la présente Convention, que
-celle-ci s’appliquera à un ou plusieurs des territoires qu’il représente sur le plan international, tout Etat pourra faire une déclaration analogue à celle qui est prévue par
-le paragraphe 1 du présent article pour tous les territoires visés dans la notification
-ou pour l’un quelconque d’entre eux.
+2. En notifiant, conformément à l’art. XIII de la présente Convention, que celle-ci
+s’appliquera à un ou plusieurs des territoires qu’il représente sur le plan international, tout Etat pourra faire une déclaration analogue à celle qui est prévue par le
+par. 1 du présent article pour tous les territoires visés dans la notification ou pour
+l’un quelconque d’entre eux.
 3. Lorsqu’un Etat formulera une réserve concernant l’un quelconque des articles de
 la présente Convention au moment de la signature, de la ratification, de l’ac7
 
@@ -392,14 +402,17 @@ la présente Convention au moment de la signature, de la ratification, de l’ac
 
 Régime général
 
-ceptation, de l’adhésion ou de la notification prévue par l’article XIII ci-dessus, le
+ceptation, de l’adhésion ou de la notification prévue par l’art. XIII ci-dessus, le
 Secrétaire général des Nations Unies communiquera le texte de cette réserve à tous
 les Etats qui sont ou peuvent devenir parties à cette Convention. Tout Etat qui aura
 signé, ratifié ou accepté cette Convention ou qui y aura adhéré avant que la réserve
 ait été formulée (ou, si la Convention n’est pas entrée en vigueur, qui aura signé,
-ratifié, ou accepté cette Convention ou y aura adhéré à la date de son entrée en vigueur) aura le droit de faire des objections contre l’une quelconque de ces réserves.
-Si aucun Etat autorisé à faire des objections n’a fait parvenir d’objections au Secrétaire général des Nations Unies au plus tard le quatre-vingt-dixième jour qui suit la
-date de sa communication (ou qui suit la date de l’entrée en vigueur de la Convention si cette date est postérieure), ladite réserve sera considérée comme acceptée.
+ratifié, ou accepté cette Convention ou y aura adhéré à la date de son entrée en
+vigueur) aura le droit de faire des objections contre l’une quelconque de ces réserves. Si aucun Etat autorisé à faire des objections n’a fait parvenir d’objections au
+Secrétaire général des Nations Unies au plus tard le quatre-vingt-dixième jour qui
+suit la date de sa communication (ou qui suit la date de l’entrée en vigueur de la
+Convention si cette date est postérieure), ladite réserve sera considérée comme
+acceptée.
 4. Dans le cas où il recevrait communication d’une objection de la part d’un Etat qui
 est autorisé à en formuler, le Secrétaire général des Nations Unies notifiera cette
 objection à l’Etat qui a formulé la réserve en l’invitant à lui faire connaître s’il est
@@ -407,12 +420,12 @@ disposé à retirer sa réserve ou s’il préfère, selon le cas, renoncer à l
 l’acceptation, à l’adhésion ou à l’application de la Convention au territoire (ou aux
 territoires) auquel s’appliquait la réserve.
 5. Un Etat qui a formulé une réserve au sujet de laquelle une objection a été faite,
-conformément au paragraphe 3 du présent article, ne deviendra Partie contractante à
-la Convention que si cette objection a été retirée ou a cessé d’être valable dans les
-conditions fixées au paragraphe 6 de ce même article; il ne pourra revendiquer le
-bénéfice de cette Convention pour un territoire qu’il représente sur le plan international en faveur duquel il a formulé une réserve qui a donné lieu à une objection,
-conformément au paragraphe 3 du présent article, que si cette objection a été retirée
-ou a cessé d’être valable dans les conditions fixées au paragraphe 6 ci-après.
+conformément au par. 3 du présent article, ne deviendra Partie contractante à la
+Convention que si cette objection a été retirée ou a cessé d’être valable dans les
+conditions fixées au par. 6 de ce même article; il ne pourra revendiquer le bénéfice
+de cette Convention pour un territoire qu’il représente sur le plan international en
+faveur duquel il a formulé une réserve qui a donné lieu à une objection, conformément au par. 3 du présent article, que si cette objection a été retirée ou a cessé d’être
+valable dans les conditions fixées au par. 6 ci-après.
 6. Toute objection formulée par un Etat qui a signé la convention sans la ratifier ou
 l’accepter cessera d’être valable si, dans les douze mois qui suivent la date à laquelle
 il l’a formulée, ledit Etat n’a pas ratifié ou accepté la Convention.
@@ -422,8 +435,7 @@ Notification des signatures, ratifications, acceptations et adhésions
 
 Le Secrétaire général des Nations Unies notifiera à tous les Etats signataires et adhérents, ainsi qu’aux autres Etats qui en feront la demande, les signatures, ratifications
 et acceptations de la présente Convention, ainsi que les adhésions à ladite Convention; il leur notifiera également la date à laquelle la Convention entrera en vigueur et
-toute notification reçue par lui en vertu des articles XII et XIII.
-En foi de quoi, les plénipotentiaires soussignés ont signé la présente Convention.
+toute notification reçue par lui en vertu des art. XII et XIII.
 
 8
 
@@ -431,6 +443,7 @@ Echantillons commerciaux et matériel publicitaire. Importation
 
 0.631.244.52
 
+En foi de quoi, les plénipotentiaires soussignés ont signé la présente Convention.
 Fait à Genève le sept novembre mil neuf cent cinquante-deux, en langues française
 et anglaise, les deux textes faisant également foi, en un seul exemplaire qui sera déposé aux archives des Nations Unies. Le Secrétaire général des Nations Unies
 transmettra à tous les Etats signataires et adhérents des copies conformes de cette
@@ -443,7 +456,7 @@ Convention.
 
 Régime général
 
-Champ d’application de la convention le 7 juin 2004
+Champ d’application le 9 février 20073
 Etats parties
 
 Ratification
@@ -452,83 +465,50 @@ Déclaration de
 succession (S)
 
 Allemagne*
-2 septembre
 Australie
-6 janvier
 Autriche
-8 juin
 Belgique
-28 août
 Bosnie et Herzégovine
-12 janvier
 Canada
-12 juin
 Chine
 Hong Konga
-6 juin
 Chypre
-16 mai
 Congo (Kinshasa)
-31 mai
 Corée (Sud)
-12 juin
 Croatie
-31 août
 Cuba*
-26 avril
 Danemark
-5 octobre
 Egypte
-29 septembre
 Espagne
-9 septembre
 Etats-Unis
-17 septembre
-Toutes les possessions
-américaines, à l’exception
-des Iles Samoa am., Ile de
-Guam, Récif Kingman, Ile
-Johnston, Iles Midway,
-Iles Vierges et Ile Wake 17 septembre
 Fidji
-31 octobre
 Finlande
-27 mai
 France
-7 février
 Ghana
-7 avril
 Grèce
-10 février
 Guinée
-8 mai
 Haïti
-12 février
 Hongrie
-3 juin
 Inde*
-3 août
 Indonésie
-21 avril
 Iran
-11 juin
 Irlande
-23 avril
 Islande
-28 avril
 Israël
-8 octobre
 Italie
-20 février
 Jamaïque
-11 novembre
 Japon
-2 août
 Kenya
-3 septembre
-10
+Libéria
+Luxembourg
+Malaisie
 
-Entrée en vigueur
+2 septembre
+6 janvier
+8 juin
+28 août
+12 janvier
+12 juin
 
 1955
 1956 A
@@ -551,6 +531,38 @@ Entrée en vigueur
 1992
 1974
 
+6 juin
+16 mai
+31 mai
+12 juin
+31 août
+26 avril
+5 octobre
+29 septembre
+9 septembre
+17 septembre
+31 octobre
+27 mai
+7 février
+7 avril
+10 février
+8 mai
+12 février
+3 juin
+3 août
+21 avril
+11 juin
+23 avril
+28 avril
+8 octobre
+20 février
+11 novembre
+2 août
+3 septembre
+16 septembre
+9 septembre
+21 août
+
 1997
 1963 S
 1962 S
@@ -561,30 +573,6 @@ Entrée en vigueur
 1955 A
 1954 A
 1957
-
-1er juillet
-16 août
-30 juin
-12 juillet
-8 octobre
-26 mai
-20 novembre
-20 novembre
-20 novembre
-17 octobre
-
-1997
-1960
-1960
-1978
-1991
-1976
-1955
-1955
-1955
-1957
-
-1957 A
 1972 S
 1954 A
 1964 A
@@ -603,7 +591,19 @@ Entrée en vigueur
 1963 S
 1955 A
 1965 A
+2005 A
+1957 A
+1958 S
 
+1er juillet
+16 août
+30 juin
+12 juillet
+8 octobre
+26 mai
+20 novembre
+20 novembre
+20 novembre
 17 octobre
 10 octobre
 20 novembre
@@ -623,7 +623,19 @@ Entrée en vigueur
 6 août
 20 novembre
 3 octobre
+16 octobre
+9 octobre
+31 août
 
+1997
+1960
+1960
+1978
+1991
+1976
+1955
+1955
+1955
 1957
 1970
 1955
@@ -643,8 +655,22 @@ Entrée en vigueur
 1962
 1955
 1965
+2005
+1957
+1957
+
+3
+
+10
+
+Entrée en vigueur
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 Echantillons commerciaux et matériel publicitaire. Importation
+
+0.631.244.52
 
 Etats parties
 
@@ -653,11 +679,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Luxembourg
-Malaisie
+Entrée en vigueur
+
 Malte*
 Maurice
 Mexique*
+Monténégro
 Nigéria
 Norvège
 Nouvelle-Zélande
@@ -681,7 +708,7 @@ Iles Falkland
 Iles Vierges britanniques
 Sainte-Hélène
 Rwanda
-Serbie-et-Monténégro
+Serbie
 Sierra Leone
 Singapour
 Slovaquie
@@ -692,93 +719,75 @@ Suisse*
 Tanzanie*
 Thaïlande
 
-9 septembre
-21 août
 27 juin
-18 juillet
-7 novembre
-26 juin
-2 novembre
-19 avril
-19 avril
-19 avril
-19 avril
-15 avril
-12 octobre
-3 mai
-3 mai
-24 décembre
-18 février
-24 septembre
-2 juin
-15 novembre
-21 octobre
-5 février
-5 février
-21 octobre
-5 février
-5 février
-5 février
-1er décembre
-12 mars
-13 mars
-7 juin
-28 mai
-3 novembre
-28 octobre
-23 février
-4 décembre
-28 novembre
-30 novembre
-
-0.631.244.52
-
-Entrée en vigueur
-
-1957 A
-1958 S
 1968 S
+18 juillet
 1969 S
-2000 A
+7 novembre 2000 A
+23 octobre
+2006 S
+26 juin
 1961 S
-1954 A
+2 novembre 1954 A
+19 avril
 1957 A
+19 avril
 1957 A
+19 avril
 1957 A
+19 avril
 1957 A
+15 avril
 1965 A
+12 octobre
 1953 A
+3 mai
 1955 A
+3 mai
 1955 A
-1985
+24 décembre 1985
+18 février
 1960 A
-1956 A
+24 septembre 1956 A
+2 juin
 1993 S
-1968 A
+15 novembre 1968 A
+21 octobre
 1955
+5 février
 1957 A
+5 février
 1957 A
+21 octobre
 1955 A
+5 février
 1957 A
+5 février
 1957 A
+5 février
 1957 A
-1964 S
+1er décembre 1964 S
+12 mars
 2001 S
+13 mars
 1962 S
+7 juin
 1966 S
+28 mai
 1993 S
-1992 S
+3 novembre 1992 S
+28 octobre
 1959 A
+23 février
 1955
-1954 A
-1962 A
-1994 A
+4 décembre 1954 A
+28 novembre 1962 A
+30 novembre 1994 A
 
-9 octobre
-31 août
 21 septembre
 12 mars
 7 décembre
+3 juin
 1er octobre
 20 novembre
 19 mai
@@ -813,11 +822,10 @@ Entrée en vigueur
 28 décembre
 30 décembre
 
-1957
-1957
 1964
 1968
 2000
+2006
 1960
 1955
 1957
@@ -893,24 +901,25 @@ Entrée en vigueur
 1962
 1957
 
-Réserves et déclarations, voir ci-après.
+Réserves et déclarations.
 Les réserves et déclarations, à l’exception de la déclaration de la Suisse, ne sont pas
-publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse
-du site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du
-droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-Jusqu’au au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
-d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet
-1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la
-Convention est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-Au 1er janv. 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis
-son autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte
-que le fonctionnement des relations constitutionnelles internes au sein du Royaume.
+publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
+site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
+Jusqu’au au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une
+déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997, Hong
+Kong est devenue une Région administrative spéciale (RAS) de la République populaire
+de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est également
+applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+Au 1er janv. 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son
+autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le
+fonctionnement des relations constitutionnelles internes au sein du Royaume.
 
 Déclaration
 Suisse
-La convention s’applique également à la Principauté de Liechtenstein, aussi longtemps que celle-ci reste liée à la Suisse par un traité d’union douanière3.
+La convention s’applique également à la Principauté de Liechtenstein, aussi longtemps que celle-ci reste liée à la Suisse par un traité d’union douanière4.
 
-3
+4
 
 12
 

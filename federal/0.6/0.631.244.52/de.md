@@ -4,8 +4,8 @@ sr: "0.631.244.52"
 eli: "https://fedlex.data.admin.ch/eli/cc/1955/1005_1030_1038"
 title: "Internationales Abkommen vom 7. November 1952 zur Erleichterung der Einfuhr von Handelsmustern und Werbematerial"
 lang: "de"
-version: "2004-06-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/1005_1030_1038/20040607/de/pdf-a/fedlex-data-admin-ch-eli-cc-1955-1005_1030_1038-20040607-de-pdf-a.pdf"
+version: "2007-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/1005_1030_1038/20070209/de/pdf-a/fedlex-data-admin-ch-eli-cc-1955-1005_1030_1038-20070209-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,10 +18,10 @@ zur Erleichterung der Einfuhr
 von Handelsmustern und Werbematerial
 Abgeschlossen in Genf am 7. November 1952
 Von der Bundesversammlung genehmigt am 6. Oktober 19542
-Schweizerische Beitrittsurkunde hinterlegt am 4. Dezember 19 54
+Schweizerische Beitrittsurkunde hinterlegt am 4. Dezember 1954
 In Kraft getreten für die Schweiz am 20. November 1955
 
-(Stand am 24. August 2004)
+(Stand am 9. Februar 2007)
 
 Die dieses Abkommen unterzeichnenden Regierungen,
 überzeugt, dass die Annahme einheitlicher Regeln über die Einfuhr von Mustern von
@@ -72,8 +72,10 @@ AS 1955 1003
 Zollordnung im allgemeinen
 
 nicht, können die Zollbehörden des Einfuhrgebietes den Wert jedes einzelnen Musters oder den Gesamtwert aller zu einer Sendung gehörenden Muster in Betracht
-ziehen. Der Wert mehrerer vom selben Absender an verschiedene Empfänger gerichteten Sendungen darf bei Anwendung dieses Abschnittes nicht zusammen erfasst
-werden, auch wenn die verschiedenen Sendungen gleichzeitig eingeführt werden.
+ziehen. Der Wert mehrerer vom selben Absender an verschiedene Empfänger
+gerichteten Sendungen darf bei Anwendung dieses Abschnittes nicht zusammen
+erfasst werden, auch wenn die verschiedenen Sendungen gleichzeitig eingeführt
+werden.
 2. Die Zollbehörden des Einfuhrgebietes können verlangen, dass die Muster, um auf
 Grund von Abschnitt 1 dieses Artikels in den Genuss der Zollfreiheit zu kommen,
 durch Markierung, Zerreissen, Durchlochen oder auf andere Weise als Handelsware
@@ -95,7 +97,8 @@ eingeführt werden sollen,
 b.
 
 dass sie, solange sie sich im Einfuhrgebiet befinden.. weder verkauft, noch,
-ausser zu Vorführungszwecken, zu ihrem normalen Gebrauch oder auf irgendeine Weise vermietet oder gegen Entschädigung verwendet werden;
+ausser zu Vorführungszwecken, zu ihrem normalen Gebrauch oder auf
+irgendeine Weise vermietet oder gegen Entschädigung verwendet werden;
 
 c.
 
@@ -121,7 +124,6 @@ nicht überschreiten.
 Einfuhrlandes in diesem Zusammenhang erlassenen Gesetzen und Reglementen und
 den in diesem Gebiete zu Recht bestehenden Zollformalitäten unterziehen. Was
 Industrie- und Landwirtschaftsmaterial und Transportfahrzeuge anbetrifft, deren
-Verzollungswert 1000 USA-Dollar (oder den Gegenwert in anderer Währung)
 
 2
 
@@ -129,6 +131,7 @@ Handelsmuster und Werbematerial – Erleichterung der Einfuhr
 
 0.631.244.52
 
+Verzollungswert 1000 USA-Dollar (oder den Gegenwert in anderer Währung)
 übersteigt, können die Importeure zur Angabe des Bestimmungsortes dieses Materials bzw. dieser Fahrzeuge verpflichtet werden; sie können von den Zollbehörden des
 Einfuhrlandes überdies ersucht werden, jederzeit nachzuweisen, dass sich dieses
 Material bzw. diese Fahrzeuge am angegebenen Orte befinden. Die Zollbehörden
@@ -144,7 +147,8 @@ angebrachten Kennzeichen dürfen die Muster nicht unbrauchbar werden.
 5. Die für die Wiederausfuhr der nach diesem Artikel einfuhrzollfreien Muster
 angesetzte Frist darf nicht kürzer als sechs Monate sein. Nach Ablauf der zur Wiederausfuhr eingeräumten Frist können der Einfuhrzoll und die anderen möglicherweise geschuldeten Beträge auf den nicht wieder ausgeführten Mustern erhoben
 werden. Desgleichen können sie ohne Rücksicht auf den Ablauf dieser Frist auf
-Mustern erhoben werden, die den im Abschnitt 1 dieses Artikels festgesetzten Bedingungen nicht mehr genügen.
+Mustern erhoben werden, die den im Abschnitt 1 dieses Artikels festgesetzten
+Bedingungen nicht mehr genügen.
 6. Bei der fristgemässen Wiederausfuhr der Muster, welche auf Grund der in diesem
 Artikel gestellten Bedingungen eingeführt wurden, sind die bei ihrer Einfuhr gemäss
 Abschnitt 2 dieses Artikels hinterlegten Beträge und bestellten Sicherheiten von
@@ -172,13 +176,13 @@ Transportgewerbes oder der kommerziellen Versicherung angeboten werden,
 
 wenn diese Drucksachen aus dem Gebiete irgendeiner Vertragspartei eingeführt
 werden und unter der Bedingung, dass jede Sendung
-(i) nur aus einer Drucksache besteht, oder,
 3
 
 0.631.244.52
 
 Zollordnung im allgemeinen
 
+(i) nur aus einer Drucksache besteht, oder,
 (ii) wenn sie aus mehreren Drucksachen besteht, von jeder nur ein Exemplar enthält, oder
 (iii) ohne Rücksicht auf die Zahl der Drucksachen und Exemplare brutto
 nicht mehr als ein Kilogramm wiegt.
@@ -237,7 +241,6 @@ Vorübergehende Abweichung von Verboten und Beschränkungen
 -beschränkungen, sei es in Form von Kontingenten, Einfuhrbewilligungen oder
 anderen Massnahmen, anwenden, die sich auf Waren aus dem Gebiete einer anderen
 Vertragspartei beziehen, die
-
 4
 
 Handelsmuster und Werbematerial – Erleichterung der Einfuhr
@@ -262,7 +265,8 @@ Bestimmungen im Genusse der vorübergehenden zollfreien Einfuhr stehen (oder
 ständen, wenn es sich um zollpflichtige Waren handeln würde), gelangt die Aufhebung der Einfuhrverbote oder -beschränkungen nur für die Zeit zur Anwendung,
 während welcher die vorübergehende zollfreie Einfuhr gestattet ist (oder gestattet
 wäre, wenn es sich um zollpflichtige Waren handeln würde). Werden diese Waren
-während der Zeit, da die Anwendung der Verbote und Beschränkungen kraft Abschnitt 1 dieses Artikels aufgehoben ist, nicht wieder ausgeführt, so können die
+während der Zeit, da die Anwendung der Verbote und Beschränkungen kraft
+Abschnitt 1 dieses Artikels aufgehoben ist, nicht wieder ausgeführt, so können die
 Behörden des Einfuhrlandes die Massnahmen treffen, welche angewandt worden
 wären, wenn die Einfuhrverbote und Beschränkungen nicht aufgehoben worden
 wären. Zu diesem Zwecke können die Behörden des Einfuhrgebietes geeignete
@@ -324,8 +328,7 @@ Auslegung oder Anwendung dieses Abkommens entstehen könnte, wird nach Möglichk
 einer Person oder Organisation unterbreitet, auf die sich die streitenden Vertragsparteien geeinigt haben; wenn sich diese Parteien in der Wahl einer solchen Person oder
 Organisation nicht einigen können, kann jede von ihnen den Präsidenten des Internationalen Gerichtshofes um Bezeichnung eines Schiedsrichters ersuchen.
 3. Der Entscheid, welcher von der im Abschnitt 2 dieses Artikels bezeichneten
-Person oder Organisation gefällt wird, ist für die beteiligten Vertragsparteien
-verbindlich.
+Person oder Organisation gefällt wird, ist für die beteiligten Vertragsparteien verbindlich.
 Art. IX
 
 Unterzeichnung und Ratifikation
@@ -387,7 +390,8 @@ dieser Mitteilung beim Generalsekretär der Vereinten Nationen oder, wenn dieses
 Datum das spätere ist, vom Tage des Inkrafttretens der Vereinbarung gemäss Artikel
 XI an, auf die in der Mitteilung genannten Gebiete erstreckt.
 2. Jede Regierung, welche gemäss Abschnitt 1 dieses Artikels eine Erklärung abgegeben hat, wonach sich dieses Abkommen auf ein in internationaler Beziehung von
-ihr vertretenes Gebiet erstreckt, kann es für dieses besondere Gebiet nach den Bestimmungen von Artikel XII kündigen.
+ihr vertretenes Gebiet erstreckt, kann es für dieses besondere Gebiet nach den
+Bestimmungen von Artikel XII kündigen.
 Art. XIV
 
 Vorbehalte
@@ -428,25 +432,21 @@ Vertragspartei, nachdem der Einspruch widerrufen oder auf Grund der in Abschnitt
 6 dieses Artikels enthaltenen Bestimmungen wirkungslos geworden ist; er kann, in
 bezug auf ein Gebiet, das er in internationaler Beziehung vertritt und zu dessen
 Gunsten er einen Vorbehalt gemacht hat, der gemäss Abschnitt 3 dieses Artikels
-Gegenstand eines Einspruches ist, nicht beanspruchen, in den Genuss dieses Abkommens zu gelangen, solange dieser Einspruch nicht widerrufen oder auf Grund
+Gegenstand eines Einspruches ist, nicht beanspruchen, in den Genuss dieses
+Abkommens zu gelangen, solange dieser Einspruch nicht widerrufen oder auf Grund
 der Bestimmungen des folgenden Abschnitts 6 verwirkt ist.
 6. Alle Einsprüche von Staaten, welche das Abkommen unterzeichnet, aber nicht
 ratifiziert oder angenommen haben, verlieren ihre Wirksamkeit, wenn der sie anmeldende Staat zwölf Monate nach ihrer Anmeldung das Abkommen nicht ratifiziert
 oder angenommen hat.
 Art. XV
 
-Bekanntgabe von Unterzeichnung, Ratifikation, Annahme und
-Beitritt
+Bekanntgabe von Unterzeichnung, Ratifikation,
+Annahme und Beitritt
 
 Der Generalsekretär der Vereinten Nationen gibt allen Signatar- und beitretenden
 Staaten sowie den übrigen darum ersuchenden Staaten von Unterzeichnung, Ratifikation und Annahme dieses Abkommens und von den Beitritten Kenntnis; er teilt
 ihnen auch das Datum mit, an dem das Abkommen in Kraft tritt und gibt ihnen von
 den Mitteilungen Kenntnis, die er kraft Artikel XII und XIII erhält.
-Zu Urkund dessen haben die unterzeichneten Bevollmächtigten das vorliegende
-Abkommen unterzeichnet.
-Geschehen in Genf, den siebten November tausendneunhundertzweiundfünfzig, in
-französischer und englischer Sprache, wobei beide Texte gleicherweise gültig sind,
-in einer einzigen Ausfertigung, verwahrt in den Archiven der Vereinten Nationen.
 
 8
 
@@ -454,6 +454,11 @@ Handelsmuster und Werbematerial – Erleichterung der Einfuhr
 
 0.631.244.52
 
+Zu Urkund dessen haben die unterzeichneten Bevollmächtigten das vorliegende
+Abkommen unterzeichnet.
+Geschehen in Genf, den siebten November tausendneunhundertzweiundfünfzig, in
+französischer und englischer Sprache, wobei beide Texte gleicherweise gültig sind,
+in einer einzigen Ausfertigung, verwahrt in den Archiven der Vereinten Nationen.
 Der Generalsekretär der Vereinten Nationen wird allen Signatarstaaten und Beitretenden beglaubigte Abschriften dieses Abkommens übermitteln.
 (Es folgen die Unterschriften)
 
@@ -463,19 +468,21 @@ Der Generalsekretär der Vereinten Nationen wird allen Signatarstaaten und Beitr
 
 Zollordnung im allgemeinen
 
-Geltungsbereich des Abkommens am 7. Juni 2004
+Geltungsbereich am 9. Februar 20074
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Ägypten
 Australien
 Belgien
 Bosnien und Herzegowina
-China
-Hongkonga
+China-Hongkonga
 Dänemark
 Deutschland*
 Fidschi
@@ -500,11 +507,161 @@ Kongo (Kinshasa)
 Korea (Süd-)
 Kroatien
 Kuba*
+Liberia
 Luxemburg
 Malaysia
 Malta*
 Mauritius
 Mexiko*
+Montenegro
+
+29. September 1955 B
+6. Januar
+1956 B
+28. August
+1957
+12. Januar
+1994 N
+6. Juni
+1997
+5. Oktober
+1955 B
+2. September 1955
+31. Oktober
+1972 N
+27. Mai
+1954 B
+7. Februar
+1964 B
+7. April
+1958 N
+10. Februar
+1955
+8. Mai
+1962 B
+12. Februar
+1958 B
+3. August
+1954 B
+21. April
+1954 B
+11. Juni
+1970 B
+23. April
+1959 B
+28. April
+1977 B
+8. Oktober
+1957 B
+20. Februar
+1958 B
+11. November 1963 N
+2. August
+1955 B
+12. Juni
+1974 B
+3. September 1965 B
+31. Mai
+1962 N
+12. Juni
+1978 B
+31. August
+1994 N
+26. April
+1976 B
+16. September 2005 B
+9. September 1957 B
+21. August
+1958 N
+27. Juni
+1968 N
+18. Juli
+1969 N
+7. November 2000 B
+23. Oktober
+2006 N
+
+20. November 1955
+5. Februar
+1956
+27. September 1957
+6. März
+1992
+1. Juli
+1997
+20. November 1955
+20. November 1955
+10. Oktober
+1970
+20. November 1955
+8. März
+1964
+5. März
+1957
+20. November 1955
+7. Juni
+1962
+14. März
+1958
+20. November 1955
+20. November 1955
+11. Juli
+1970
+23. Mai
+1959
+28. Mai
+1977
+7. November 1957
+22. März
+1958
+6. August
+1962
+20. November 1955
+12. Juli
+1974
+3. Oktober
+1965
+30. Juni
+1960
+12. Juli
+1978
+8. Oktober
+1991
+26. Mai
+1976
+16. Oktober
+2005
+9. Oktober
+1957
+31. August
+1957
+21. September 1964
+12. März
+1968
+7. Dezember 2000
+3. Juni
+2006
+
+4
+
+10
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
+Handelsmuster und Werbematerial – Erleichterung der Einfuhr
+
+0.631.244.52
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
+
 Neuseeland
 Cook-Inseln
 Niue
@@ -512,441 +669,217 @@ Tokelau
 Niederlande
 Arubab
 Niederländische Antillen
-
-29. September
-6. Januar
-28. August
-12. Januar
-
-1955 B
-1956 B
-1957
-1994 N
-
-20. November
-5. Februar
-27. September
-6. März
-
-1955
-1956
-1957
-1992
-
-6. Juni
-5. Oktober
-2. September
-31. Oktober
-27. Mai
-7. Februar
-7. April
-10. Februar
-8. Mai
-12. Februar
-3. August
-21. April
-11. Juni
-23. April
-28. April
-8. Oktober
-20. Februar
-11. November
-2. August
-12. Juni
-3. September
-31. Mai
-12. Juni
-31. August
-26. April
-9. September
-21. August
-27. Juni
-18. Juli
-7. November
-19. April
-19. April
-19. April
-19. April
-3. Mai
-24. Dezember
-3. Mai
-
-1997
-1955 B
-1955
-1972 N
-1954 B
-1964 B
-1958 N
-1955
-1962 B
-1958 B
-1954 B
-1954 B
-1970 B
-1959 B
-1977 B
-1957 B
-1958 B
-1963 N
-1955 B
-1974 B
-1965 B
-1962 N
-1978 B
-1994 N
-1976 B
-1957 B
-1958 N
-1968 N
-1969 N
-2000 B
-1957 B
-1957 B
-1957 B
-1957 B
-1955 B
-1985
-1955 B
-
-1. Juli
-20. November
-20. November
-10. Oktober
-20. November
-8. März
-5. März
-20. November
-7. Juni
-14. März
-20. November
-20. November
-11. Juli
-23. Mai
-28. Mai
-7. November
-22. März
-6. August
-20. November
-12. Juli
-3. Oktober
-30. Juni
-12. Juli
-8. Oktober
-26. Mai
-9. Oktober
-31. August
-21. September
-12. März
-7. Dezember
-19. Mai
-19. Mai
-19. Mai
-19. Mai
-20. November
-1. Januar
-20. November
-
-1997
-1955
-1955
-1970
-1955
-1964
-1957
-1955
-1962
-1958
-1955
-1955
-1970
-1959
-1977
-1957
-1958
-1962
-1955
-1974
-1965
-1960
-1978
-1991
-1976
-1957
-1957
-1964
-1968
-2000
-1957
-1957
-1957
-1957
-1955
-1986
-1955
-
-10
-
-In-Kraft-Treten
-
-Handelsmuster und Werbematerial – Erleichterung der Einfuhr
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
 Nigeria
-26. Juni
 Norwegen
-2. November
 Österreich
-8. Juni
 Pakistan
-12. Oktober
 Polen
-18. Februar
 Portugal
-24. September
 Ruanda
-1. Dezember
 Rumänien*
-15. November
 Schweden
-23. Februar
-4. Dezember
 Schweiz*
-Serbien und Montenegro
-12. März
+Serbien
 Sierra Leone
-13. März
 Singapur
-7. Juni
 Slowakei
-28. Mai
 Slowenien
-3. November
 Spanien
-9. September
 Sri Lanka
-28. Oktober
 Tansania*
-28. November
 Thailand
-30. November
 Tonga
-11. November
 Trinidad und Tobago*
-11. April
 Tschechische Republik
-2. Juni
 Türkei
-8. Dezember
 Uganda*
-15. April
 Ungarn
-3. Juni
 Vereinigte Staaten
-17. September
-Alle amerikanischen
-Besitzungen, mit
-Ausnahme der
-Amerikanischen SamoaInseln, der Insel Guam,
-dem Kingman Riff, der
-Johnston-Insel, den Midway-Inseln, den JungfernInseln und der Insel Wake 17. September
-Amerikanisch-Samoa
-17. September
-Amerikanische Jungfern17. September
-inseln
-Guam
-17. September
 Vereinigtes Königreich
-21. Oktober
 Anguilla
-5. Februar
 Britische Jungferninseln
-5. Februar
 Falklandinseln
-5. Februar
 Gibraltar
-5. Februar
-
-0.631.244.52
-
-In-Kraft-Treten
-
-1961 N
-1954 B
-1956 B
-1953 B
-1960 B
-1956 B
-1964 N
-1968 B
-1955
-1954 B
-2001 N
-1962 N
-1966 N
-1993 N
-1992 N
-1954 B
-1959 B
-1962 B
-1994 B
-1977 N
-1966 N
-1993 N
-1956 B
-1965 B
-1957 B
-1957
-
-1. Oktober
-20. November
-8. Juli
-20. November
-19. März
-24. Oktober
-1. Juli
-15. Dezember
-20. November
-20. November
-27. April
-27. April
-9. August
-1. Januar
-25. Juni
-20. November
-27. November
-28. Dezember
-30. Dezember
-4. Juni
-31. August
-1. Januar
-7. Januar
-15. Mai
-3. Juli
-17. Oktober
-
-1960
-1955
-1956
-1955
-1960
-1956
-1962
-1968
-1955
-1955
-1992
-1961
-1965
-1993
-1991
-1955
-1959
-1962
-1994
-1970
-1962
-1993
-1957
-1965
-1957
-1957
-
-1957 B
-1957 B
-
-17. Oktober
-17. Oktober
-
-1957
-1957
-
-1957 B
-1957 B
-1955
-1957 B
-1957 B
-1957 B
-1957 B
-
-17. Oktober
-17. Oktober
-20. November
-7. März
-7. März
-7. März
-7. März
-
-1957
-1957
-1955
-1957
-1957
-1957
-1957
-11
-
-0.631.244.52
-
-Zollordnung im allgemeinen
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
+Grenada
 Insel Man
 St. Helena
 Zypern
 
+19. April
+1957 B
+19. April
+1957 B
+19. April
+1957 B
+19. April
+1957 B
+3. Mai
+1955 B
+24. Dezember 1985
+3. Mai
+1955 B
+26. Juni
+1961 N
+2. November 1954 B
+8. Juni
+1956 B
+12. Oktober
+1953 B
+18. Februar
+1960 B
+24. September 1956 B
+1. Dezember 1964 N
+15. November 1968 B
+23. Februar
+1955
+4. Dezember 1954 B
+12. März
+2001 N
+13. März
+1962 N
+7. Juni
+1966 N
+28. Mai
+1993 N
+3. November 1992 N
+9. September 1954 B
+28. Oktober
+1959 B
+28. November 1962 B
+30. November 1994 B
+11. November 1977 N
+11. April
+1966 N
+2. Juni
+1993 N
+8. Dezember 1956 B
+15. April
+1965 B
+3. Juni
+1957 B
+17. September 1957
 21. Oktober
+1955
 5. Februar
+1957 B
+5. Februar
+1957 B
+5. Februar
+1957 B
+5. Februar
+1957 B
+5. Februar
+1957
+21. Oktober
+1955 B
+5. Februar
+1957 B
 16. Mai
+1963 N
 
+19. Mai
+1957
+19. Mai
+1957
+19. Mai
+1957
+19. Mai
+1957
+20. November 1955
+1. Januar
+1986
+20. November 1955
+1. Oktober
+1960
+20. November 1955
+8. Juli
+1956
+20. November 1955
+19. März
+1960
+24. Oktober
+1956
+1. Juli
+1962
+15. Dezember 1968
+20. November 1955
+20. November 1955
+27. April
+1992
+27. April
+1961
+9. August
+1965
+1. Januar
+1993
+25. Juni
+1991
+20. November 1955
+27. November 1959
+28. Dezember 1962
+30. Dezember 1994
+4. Juni
+1970
+31. August
+1962
+1. Januar
+1993
+7. Januar
+1957
+15. Mai
+1965
+3. Juli
+1957
+17. Oktober
+1957
+20. November 1955
+7. März
+1957
+7. März
+1957
+7. März
+1957
+7. März
+1957
+7. März
+1957
+20. November 1955
+7. März
+1957
+16. August
+1960
+
+11
+
+0.631.244.52
 *
 
 a
 
 b
 
-In-Kraft-Treten
+Zollordnung im allgemeinen
 
-1955 B
-1957 B
-1963 N
-
-20. November
-7. März
-16. August
-
-1955
-1957
-1960
-
-Vorbehalte und Erklärungen siehe hiernach.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der InternetSeite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion
-für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997
-bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China.
-Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit
-dem 1. Juli 1997 auch in der SAR Hongkong anwendbar
+jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung
+des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet
+Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China.
+Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit dem
+1. Juli 1997 auch in der SAR Hongkong anwendbar
 Am 1. Januar 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen
-war, die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung betrifft nur die internen verfassungsrechtlichen Beziehungen innerhalb des
-Königreichs der Niederlande
+war, die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung
+betrifft nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs
+der Niederlande
 
 Erklärung
 Schweiz
 Das Abkommen erstreckt sich auch auf das Fürstentum Liechtenstein, solange dieses
-durch einen Zollanschlussvertrag4 mit der Schweiz verbunden ist.
+durch einen Zollanschlussvertrag5 mit der Schweiz verbunden ist.
 
-4
+5
 
 12
 
