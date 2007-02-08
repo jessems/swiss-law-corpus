@@ -4,8 +4,8 @@ sr: "0.631.244.52"
 eli: "https://fedlex.data.admin.ch/eli/cc/1955/1005_1030_1038"
 title: "Convenzione internazionale del 7 novembre 1952 per facilitare l'importazione di campioni commerciali e di materiale pubblicitario"
 lang: "it"
-version: "2004-06-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/1005_1030_1038/20040607/it/pdf-a/fedlex-data-admin-ch-eli-cc-1955-1005_1030_1038-20040607-it-pdf-a.pdf"
+version: "2007-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/1005_1030_1038/20070209/it/pdf-a/fedlex-data-admin-ch-eli-cc-1955-1005_1030_1038-20070209-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,11 +21,11 @@ Approvata dall’Assemblea federale il 6 ottobre 19542
 Istrumento d’adesione depositato dalla Svizzera il 4 dicembre 1954
 Entrata in vigore per la Svizzera il 20 novembre 1955
 
-(Stato 24 agosto 2004)
+(Stato 9 febbraio 2007)
 
 I governi firmatari della presente Convenzione,
-Convinti che l’approvazione di norme comuni concernenti l’importazione di
-campioni commerciali di qualsiasi specie, sia prodotti naturali, sia articoli manufatturati, e di materiale pubblicitario agevolerà l’espansione del commercio internazionale,
+Convinti che l’approvazione di norme comuni concernenti l’importazione di campioni commerciali di qualsiasi specie, sia prodotti naturali, sia articoli manufatturati, e
+di materiale pubblicitario agevolerà l’espansione del commercio internazionale,
 Hanno convenuto quanto segue:
 Art. I
 
@@ -60,8 +60,7 @@ trascurabile
 1. Ciascuna Parte contraente esenterà dai dazi d’importazione i campioni di merce di
 qualsiasi genere importati sul suo territorio, a condizione che siano di valore
 trascurabile e che servano solo alla domanda di ordinazioni di merci della specie
-rappresentata dai campioni, in vista della loro importazione. Per determinare se i
-RU 1995 1038; FF 1954 I 617 ediz. ted. 593 ediz. franc.
+rappresentata dai campioni, in vista della loro importazione. Per determinare se i campioni sono o no di valore trascurabile, le autorità doganali del territorio d’importaRU 1995 1038; FF 1954 I 617 ediz. ted. 593 ediz. franc.
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolta.
@@ -74,7 +73,7 @@ RU 1995 1037
 
 Ordinamento generale
 
-campioni sono o no di valore trascurabile, le autorità doganali del territorio d’importazione potranno tener conto del valore di ogni campione considerato individualmente o
+zione potranno tener conto del valore di ogni campione considerato individualmente o
 del valore totale di tutti i campioni che fanno parte della stessa spedizione. I valori
 delle spedizioni fatte dallo stesso mittente a destinatari diversi non saranno sommati
 per l’applicazione del presente paragrafo, anche se dette spedizioni fossero importate
@@ -101,8 +100,7 @@ che saranno spedite dall’estero;
 b.
 
 che essi non siano venduti né destinati al loro uso normale, salvo per i bisogni
-della dimostrazione, né usati in qualsiasi modo in locazione o verso
-rimunerazione mentre si trovano sul territorio del paese d’importazione;
+della dimostrazione, né usati in qualsiasi modo in locazione o verso rimunerazione mentre si trovano sul territorio del paese d’importazione;
 
 c.
 
@@ -115,8 +113,7 @@ destinatario in quantità tali per cui, presi nel loro insieme, non possono più
 essere considerati campioni secondo gli usi commerciali normali.
 
 2. I campioni soggetti a dazi d’importazione, importati dal territorio di una Parte
-contraente, con o senza l’intervento di un viaggiatore di commercio, da parte di
-persone domiciliate sul territorio di una Parte contraente qualsiasi saranno ammessi in
+contraente, con o senza l’intervento di un viaggiatore di commercio, da parte di persone domiciliate sul territorio di una Parte contraente qualsiasi saranno ammessi in
 franchigia temporanea dei dazi d’importazione sul territorio di ciascuna delle Parti
 contraenti, mediante deposito dell’importo dei dazi d’importazione e di altri importi
 eventualmente esigibili o mediante cauzione che garantisca il loro eventuale pagamento. Gli importi depositati (eccettuati quelli che potrebbero essere riscossi in virtù
@@ -142,13 +139,12 @@ modo il loro funzionamento, durante il termine stabilito per l’ammissione in f
 dimostrazione.
 4. Di regola, le autorità doganali del paese d’importazione dovranno considerare
 sufficienti per l’identificazione ulteriore dei campioni i segni di riconoscimento
-apposti dalle autorità doganali di una Parte contraente, a condizione che detti
-campioni siano accompagnati da un elenco descrittivo, riconosciuto esatto dalle
-autorità doganali di detta Parte contraente. Segni di riconoscimento supplementari
-dovranno essere apposti sui campioni solo qualora le autorità doganali del paese
-d’importazione lo ritenessero necessario per assicurare l’identificazione dei campioni
-al momento della loro riesportazione. 1 segni di riconoscimento apposti sui campioni
-non devono essere tali da renderli inutilizzabili.
+apposti dalle autorità doganali di una Parte contraente, a condizione che detti campioni siano accompagnati da un elenco descrittivo, riconosciuto esatto dalle autorità
+doganali di detta Parte contraente. Segni di riconoscimento supplementari dovranno
+essere apposti sui campioni solo qualora le autorità doganali del paese d’importazione
+lo ritenessero necessario per assicurare l’identificazione dei campioni al momento
+della loro riesportazione. 1 segni di riconoscimento apposti sui campioni non devono
+essere tali da renderli inutilizzabili.
 5. Il termine stabilito per la riesportazione dei campioni che beneficiano dell’esenzione dai dazi d’importazione previsto dal presente articolo non deve essere inferiore
 ai sei mesi. Dopo la scadenza del termine stabilito per la riesportazione, i dazi
 d’importazione e gli altri importi eventualmente esigibili potranno essere riscossi sui
@@ -197,8 +193,7 @@ degli esemplari.
 La spedizione simultanea di un certo numero di pacchetti a diversi destinatari nel
 territorio del Paese d’importazione non è motivo per rifiutare l’esenzione di questi
 pacchetti, se ciascun destinatario ne riceve solo uno.
-2. Nonostante le disposizioni del paragrafo 1 del presente articolo, una Parte
-contraente non sarà tenuta a esentare dai dazi sul suo territorio:
+2. Nonostante le disposizioni del paragrafo 1 del presente articolo, una Parte contraente non sarà tenuta a esentare dai dazi sul suo territorio:
 a.
 
 cataloghi, listini dei prezzi e annunci commerciali, dai quali non risulti apparentemente il nome dell’azienda estera che produce, vende o mette in locazione le merci o che offre prestazioni di servizi in materia di trasporto o di
@@ -273,8 +268,7 @@ divieti o le limitazioni d’importazione non fossero state sospese. Le autorit�
 territorio d’importazione potranno esigere a questo scopo garanzie appropriate, quali
 una speciale cauzione diversa da quella destinata a garantire il pagamento dei dazi
 d’importazione.
-3. Le disposizioni della presente Convenzione non impediranno a una Parte
-contraente di applicare divieti o limitazioni d’importazione:
+3. Le disposizioni della presente Convenzione non impediranno a una Parte contraente di applicare divieti o limitazioni d’importazione:
 a.
 
 necessari alla protezione della pubblica moralità o degli interessi essenziali
@@ -291,9 +285,9 @@ che si riferiscono all’importazione dell’oro o dell’argento;
 
 d.
 
-necessari ad assicurare l’applicazione delle leggi e dei regolamenti che
-concernono l’applicazione dei provvedimenti doganali, il mantenimento in
-vigore dei monopoli dello Stato e la protezione dei brevetti, marche di fabbrica e diritti d’autore e di riproduzione;
+necessari ad assicurare l’applicazione delle leggi e dei regolamenti che concernono l’applicazione dei provvedimenti doganali, il mantenimento in vigore
+dei monopoli dello Stato e la protezione dei brevetti, marche di fabbrica e
+diritti d’autore e di riproduzione;
 
 5
 
@@ -329,8 +323,7 @@ Disciplinamento delle contestazioni
 1. Qualsiasi contestazione che dovesse sorgere fra due o più Parti contraenti circa
 l’interpretazione o l’applicazione della presente Convenzione sarà, nella misura del
 possibile, risolta mediante negoziati diretti fra esse.
-2. Qualsiasi contestazione che non fosse risolta mediante negoziati diretti sarà
-sottoposta a una persona o a un organismo designati di comune accordo dalle Parti
+2. Qualsiasi contestazione che non fosse risolta mediante negoziati diretti sarà sottoposta a una persona o a un organismo designati di comune accordo dalle Parti
 contraenti fra le quali sorge la contestazione; tuttavia, se dette Parti contraenti non
 possono intendersi sulla scelta della persona o dell’organismo, ciascuna di esse può
 chiedere al Presidente della Corte internazionale di Giustizia di designare un arbitro.
@@ -400,9 +393,7 @@ Nazioni Unite avrà ricevuto la notificazione o dal giorno in cui la Convenzione
 in vigore in virtù dell’articolo XI, se detta data è posteriore.
 2. Ciascun governo che, ai sensi del paragrafo 1 del presente articolo, ha fatto una
 dichiarazione in virtù della quale l’applicazione della presente Convenzione è estesa a
-un territorio che esso rappresenta sul piano internazionale, potrà disdire la
-Convenzione per questo territorio particolare, conformemente alle disposizioni
-dell’articolo XII.
+un territorio che esso rappresenta sul piano internazionale, potrà disdire la Convenzione per questo territorio particolare, conformemente alle disposizioni dell’articolo XII.
 
 7
 
@@ -414,8 +405,7 @@ Ordinamento generale
 Riserve
 
 1. Ciascun Stato può, al momento della firma o del deposito del suo strumento di
-ratificazione, d’approvazione o di adesione, dichiarare che non si considererà
-vincolato da certe disposizioni della presente Convenzione da esso specificate.
+ratificazione, d’approvazione o di adesione, dichiarare che non si considererà vincolato da certe disposizioni della presente Convenzione da esso specificate.
 2. Notificando, conformemente all’articolo XIII della presente Convenzione, che
 questa si applicherà a uno o più territori che esso rappresenta sul piano internazionale,
 ciascun Stato può presentare una dichiarazione analoga a quella prevista dal paragrafo
@@ -467,9 +457,7 @@ notificazione che avrà ricevuto in virtù degli articoli XII e XIII.
 In fede di che i plenipotenziari sottoscritti hanno firmato la presente Convenzione.
 Fatto a Ginevra il sette novembre millenovecentocinquantadue, in lingua francese e
 inglese, i due testi facendo parimente fede, in un solo esemplare che sarà depositato
-negli archivi delle Nazioni Unite. Il Segretario generale delle Nazioni Unite
-trasmetterà a tutti gli Stati firmatari e aderenti copie conformi della presente
-Convenzione.
+negli archivi delle Nazioni Unite. Il Segretario generale delle Nazioni Unite trasmetterà a tutti gli Stati firmatari e aderenti copie conformi della presente Convenzione.
 (Seguono le firme)
 
 9
@@ -478,7 +466,7 @@ Convenzione.
 
 Ordinamento generale
 
-Campo d'applicazione della convenzione il 7 giugno 2004
+Campo d'applicazione il 9 febbraio 20074
 Stati partecipanti
 
 Ratifica
@@ -491,6 +479,7 @@ Austria
 Belgio
 Bosnia e Erzegovina
 Canada
+Ceca, Repubblica
 Cina
 Hong Konga
 Cipro
@@ -518,36 +507,37 @@ Islanda
 Israele
 Italia
 Kenya
+Liberia
 Lussemburgo
 Malaysia
-Malta*
-Maurizio
-Messico*
-Nigeria
 
 6 gennaio
 8 giugno
 28 agosto
 12 gennaio
 12 giugno
+2 giugno
 
 1956 A
 1956 A
 1957
 1994 S
 1974 A
+1993 S
 
 5 febbraio
 8 luglio
 27 settembre
 6 marzo
 12 luglio
+1° gennaio
 
 1956
 1956
 1957
 1992
 1974
+1993
 
 6 giugno
 16 maggio
@@ -575,12 +565,9 @@ Nigeria
 8 ottobre
 20 febbraio
 3 settembre
+16 settembre
 9 settembre
 21 agosto
-27 giugno
-18 luglio
-7 novembre
-26 giugno
 
 1997
 1963 S
@@ -608,12 +595,9 @@ Nigeria
 1957 A
 1958 A
 1965 A
+2005 A
 1957 A
 1958 S
-1968 S
-1969 S
-2000 A
-1961 S
 
 1° luglio
 16 agosto
@@ -641,12 +625,9 @@ Nigeria
 7 novembre
 22 marzo
 3 ottobre
+16 ottobre
 9 ottobre
 31 agosto
-21 settembre
-12 marzo
-7 dicembre
-1° ottobre
 
 1997
 1960
@@ -674,16 +655,18 @@ Nigeria
 1957
 1958
 1965
+2005
 1957
 1957
-1964
-1968
-2000
-1960
+
+4
 
 10
 
 Entrata in vigore
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del DFAE
+(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 Campioni commerciali e materiale pubblicitario – Importazione
 
@@ -694,85 +677,97 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Malta*
+Maurizio
+Messico*
+Montenegro
+Nigeria
 Norvegia
-2 novembre
 Nuova Zelanda
-19 aprile
 Isole Cook
-19 aprile
 Niue
-19 aprile
 Tokelau
-19 aprile
 Paesi Bassi
-3 maggio
 Antille olandesi
-3 maggio
 Arubab
-24 dicembre
 Pakistan
-12 ottobre
 Polonia
-18 febbraio
 Portogallo
-24 settembre
 Regno Unito
-21 ottobre
 Anguilla
-5 febbraio
 Gibilterra
-5 febbraio
 Isola di Man
-21 ottobre
 Isole Falkland
-5 febbraio
 Isole Vergini britanniche
-5 febbraio
 Sant'Elena
-5 febbraio
-Repubblica Ceca
-2 giugno
 Romania*
-15 novembre
 Ruanda
-1° dicembre
-Serbia e Montenegro
-12 marzo
+Serbia
 Sierra Leone
-13 marzo
 Singapore
-7 giugno
 Slovacchia
-28 maggio
 Slovenia
-3 novembre
 Spagna
-9 settembre
 Sri Lanka
-28 ottobre
 Stati Uniti
-17 settembre
-Guam
-17 settembre
-Isole Vergini americane
-17 settembre
-Samoa americane
-17 settembre
-Tutti possedimenti americani
-ad eccezione delle Isole
-Samoa am., Isola di Guam,
-Recif Kingman, Isola Johnston, Isole Midway, Isole Vergini e Isola Wake 17 settembre
 Svezia
-23 febbraio
 Svizzera*
-4 dicembre
 Tanzania*
+Thailandia
+Tonga
+Trinidad e Tobago*
+Turchia
+
+27 giugno
+18 luglio
+7 novembre
+23 ottobre
+26 giugno
+2 novembre
+19 aprile
+19 aprile
+19 aprile
+19 aprile
+3 maggio
+3 maggio
+24 dicembre
+12 ottobre
+18 febbraio
+24 settembre
+21 ottobre
+5 febbraio
+5 febbraio
+21 ottobre
+5 febbraio
+5 febbraio
+5 febbraio
+15 novembre
+1° dicembre
+12 marzo
+13 marzo
+7 giugno
+28 maggio
+3 novembre
+9 settembre
+28 ottobre
+17 settembre
+23 febbraio
+4 dicembre
 28 novembre
+30 novembre
+11 novembre
+11 aprile
+8 dicembre
 
 0.631.244.52
 
 Entrata in vigore
 
+1968 S
+1969 S
+2000 A
+2006 S
+1961 S
 1954 A
 1957 A
 1957 A
@@ -791,7 +786,6 @@ Entrata in vigore
 1957 A
 1957 A
 1957 A
-1993 S
 1968 A
 1964 S
 2001 S
@@ -802,10 +796,19 @@ Entrata in vigore
 1954 A
 1959 A
 1957
-1957 A
-1957 A
-1957 A
+1955
+1954 A
+1962 A
+1994 A
+1977 S
+1966 S
+1956 A
 
+21 settembre
+12 marzo
+7 dicembre
+3 giugno
+1° ottobre
 20 novembre
 19 maggio
 19 maggio
@@ -824,7 +827,6 @@ Entrata in vigore
 7 marzo
 7 marzo
 7 marzo
-1° gennaio
 15 dicembre
 1° luglio
 27 aprile
@@ -835,10 +837,19 @@ Entrata in vigore
 20 novembre
 27 novembre
 17 ottobre
-17 ottobre
-17 ottobre
-17 ottobre
+20 novembre
+20 novembre
+28 dicembre
+30 dicembre
+4 giugno
+31 agosto
+7 gennaio
 
+1964
+1968
+2000
+2006
+1960
 1955
 1957
 1957
@@ -857,7 +868,6 @@ Entrata in vigore
 1957
 1957
 1957
-1993
 1968
 1962
 1992
@@ -868,24 +878,13 @@ Entrata in vigore
 1955
 1959
 1957
-1957
-1957
-1957
-
-1957 A
-1955
-1954 A
-1962 A
-
-17 ottobre
-20 novembre
-20 novembre
-28 dicembre
-
-1957
 1955
 1955
 1962
+1994
+1970
+1962
+1957
 
 11
 
@@ -900,17 +899,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Thailandia
-Tonga
-Trinidad e Tobago*
-Turchia
 Uganda*
 Ungheria
 
-30 novembre
-11 novembre
-11 aprile
-8 dicembre
 15 aprile
 3 giugno
 
@@ -922,38 +913,25 @@ b
 
 Entrata in vigore
 
-1994 A
-1977 S
-1966 S
-1956 A
 1965 A
 1957 A
 
-30 dicembre
-4 giugno
-31 agosto
-7 gennaio
 15 maggio
 3 luglio
 
-1994
-1970
-1962
-1957
 1965
 1957
 
 Riserve e dichiarazioni, vedi qui appresso.
-Le riserve e dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della
-Svizzera. I testi francese e inglese possono essere consultati sul sito internet
-dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuti presso
-la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
-3003 Berna.
+Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella
+RU. I testi francese e inglese possono essere consultati sul sito internet dell’Organizzazione
+delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Fino al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una dichiarazione
 d’estensione territoriale del Regno Unito. Dal 1° lug. 1997 Hong Kong è diventata una
-Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù
-della dichiarazione cinese del 6 giu. 1997, la Convenzione è applicabile anche alla RAS
-Hong Kong dal 1° lug. 1997.
+Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
+dichiarazione cinese del 6 giu. 1997, la Convenzione è applicabile anche alla RAS Hong
+Kong dal 1° lug. 1997.
 Il 1° gen. 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto
 l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti
 unicamente sulle relazioni di diritto costituzionale interne al Regno.
@@ -961,9 +939,9 @@ unicamente sulle relazioni di diritto costituzionale interne al Regno.
 Dichiarazione
 Svizzera
 La convenzione s’applica parimenti al Principato del Liechtenstein fintantoché esso
-sarà vincolato alla Svizzera da un trattato d’unione doganale4.
+sarà vincolato alla Svizzera da un trattato d’unione doganale5.
 
-4
+5
 
 12
 
