@@ -4,8 +4,8 @@ sr: "0.631.250.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/647_647_647"
 title: "Convenzione doganale del 2 dicembre 1972 concernente i contenitori, 1972 (con alllegati e protocollo di firma)"
 lang: "it"
-version: "2004-06-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/647_647_647/20040609/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-647_647_647-20040609-it-pdf-a.pdf"
+version: "2007-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/647_647_647/20070209/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-647_647_647-20070209-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 17 marzo 19762
 Istrumento di ratificazione depositato dalla Svizzera il 12 ottobre 1976
 Entrata in vigore per la Svizzera il 12 aprile 1977
 
-(Stato 24 agosto 2004)
+(Stato 9 febbraio 2007)
 
 Preambolo
 Le Parti contraenti,
@@ -33,23 +33,20 @@ Art. 1
 Secondo la presente Convenzione, sono considerati:
 a)
 
-«tributi d’entrata» i dazi e tutti gli altri tributi, imposte, tasse ed aggravi diversi riscossi all’atto dell’importazione o in correlazione con l’importazione
-di merci, escluse le tasse e gli aggravi il cui importo è limitato al costo
-approssimativo dei servizi resi;
+«tributi d’entrata» i dazi e tutti gli altri tributi, imposte, tasse ed aggravi
+diversi riscossi all’atto dell’importazione o in correlazione con
+l’importazione di merci, escluse le tasse e gli aggravi il cui importo è limitato al costo approssimativo dei servizi resi;
 
 b)
 
-«importazione temporanea», l’importazione temporanea in franchigia di
-tributi d’entrata e senza divieti né restrizioni d’importazione, con l’obbligo
-della riesportazione;
+«importazione temporanea», l’importazione temporanea in franchigia di tributi d’entrata e senza divieti né restrizioni d’importazione, con l’obbligo della riesportazione;
 
 c)
 
 «contenitore», un recipiente per il trasporto (cassa mobile, cisterna amovibile o altro recipiente analogo):
 i) rappresentante un corpo cavo, interamente o parzialmente chiuso, destinato a contenere merci;
 ii) di natura durevole e quindi abbastanza resistente da poter essere adoperato più volte;
-iii) costruito particolarmente per agevolare il trasporto di merci, senza
-trasbordo, in uno o più generi di trasporto;
+iii) costruito particolarmente per agevolare il trasporto di merci, senza trasbordo, in uno o più generi di trasporto;
 
 RU 1977 647; FF 1975 II 795
 1
@@ -143,8 +140,7 @@ b) Procedura dell’importazione temporanea
 Art. 6
 Senza pregiudizio delle disposizioni degli articoli 7 e 8, i contenitori importati temporaneamente alle condizioni stabilite dalla presente Convenzione saranno ammessi
 temporaneamente all’importazione senza esigere, all’atto della loro importazione e
-riesportazione, la presentazione di documenti doganali o la prestazione di una
-garanzia.
+riesportazione, la presentazione di documenti doganali o la prestazione di una garanzia.
 Art. 7
 Ciascuna delle Parti Contraenti potrà subordinare l’importazione temporanea dei
 contenitori all’adempimento di tutte o parte delle disposizioni della procedura d’importazione temporanea descritta nell’Allegato 2.
@@ -170,8 +166,7 @@ veicoli trattori o trasportatori di contenitori.
 
 d) Casi particolari
 Art. 10
-1. I pezzi di ricambio per il riassetto dei contenitori importati temporaneamente sono
-ammessi all’importazione temporanea.
+1. I pezzi di ricambio per il riassetto dei contenitori importati temporaneamente sono ammessi all’importazione temporanea.
 2. I pezzi sostituiti, non riesportati, saranno, conformemente alle disposizioni del
 paese interessato e secondo quanto permettono le autorità doganali di tale paese:
 a)
@@ -193,10 +188,9 @@ Art. 11
 1. Le Parti Contraenti si dichiarano disposte ad ammettere all’importazione temporanea anche gli accessori e gli equipaggiamenti di contenitori che sono importati
 temporaneamente con un contenitore per essere riesportati separatamente o insieme
 con un altro contenitore, oppure che sono importati separatamente a titolo temporaneo per essere riesportati con un contenitore.
-2. Le disposizioni del paragrafo 2 dell’articolo 3 e degli articoli 4, 5, 6, 7 e 8 saranno
-applicabili, mutatis mutandis, anche all’importazione temporanea degli accessori e
-equipaggiamenti di contenitori menzionati al paragrafo 1. Tali accessori e equipaggiamenti possono essere impiegati nel traffico interno, conformemente alle disposizioni del paragrafo 1 dell’articolo 9, quando sono trasportati con un contenitore che
-beneficia delle disposizioni del citato paragrafo.
+2. Le disposizioni del paragrafo 2 dell’articolo 3 e degli articoli 4, 5, 6, 7 e 8 saranno applicabili, mutatis mutandis, anche all’importazione temporanea degli accessori e equipaggiamenti di contenitori menzionati al paragrafo 1. Tali accessori e
+equipaggiamenti possono essere impiegati nel traffico interno, conformemente alle
+disposizioni del paragrafo 1 dell’articolo 9, quando sono trasportati con un contenitore che beneficia delle disposizioni del citato paragrafo.
 
 4
 
@@ -210,7 +204,8 @@ doganale
 Art. 12
 1. Per essere ammessi al trasporto di merci sotto chiusura doganale, i contenitori
 devono soddisfare alle disposizioni dell’Allegato 4.
-2. L’ammissione sarà concessa secondo una delle procedure previste nell’Allegato 5.
+2. L’ammissione sarà concessa secondo una delle procedure previste nell’Allegato
+5.
 3. I contenitori ammessi da una Parte Contraente per il trasporto sotto chiusura
 doganale, saranno riconosciuti dalle altre Parti Contraenti per qualsiasi procedura di
 trasporto internazionale sotto chiusura doganale.
@@ -245,8 +240,7 @@ Disposizione diverse
 Art. 14
 La presente Convenzione non impedisce alle Parti Contraenti di concedere più
 ampie agevolezze in base a disposizioni autonome o sulla scorta di accordi bilaterali
-o multilaterali, sempreché tali agevolezze non intralcino l’applicazione della
-Convenzione.
+o multilaterali, sempreché tali agevolezze non intralcino l’applicazione della Convenzione.
 Art. 15
 Qualsiasi infrazione alle disposizioni della presente Convenzione, qualsiasi sostituzione, falsa dichiarazione o azione avente per effetto di far beneficiare indebitamente
 una persona o una cosa delle disposizioni della presente Convenzione, esporrà il
@@ -282,9 +276,7 @@ Contenitori - Conv. del 1972
 
 3. La presente Convenzione resterà aperta all’adesione di ogni Stato menzionato al
 paragrafo 1.
-4. Gli strumenti di ratificazione, d’accettazione, d’approvazione o d’adesione
-saranno depositati presso il Segretario generale dell’Organizzazione delle Nazioni
-Unite.
+4. Gli strumenti di ratificazione, d’accettazione, d’approvazione o d’adesione saranno depositati presso il Segretario generale dell’Organizzazione delle Nazioni Unite.
 Art. 19
 
 Entrata in vigore
@@ -312,17 +304,16 @@ concernente le casse mobili, aperta alla firma a Ginevra il 18 maggio 19565.
 ammessi secondo le disposizioni della Convenzione doganale concernente le casse
 mobili (1956) o secondo quelle degli accordi stipulati, sulla scorta di detta Convenzione, sotto l’egida delle Nazioni Unite, saranno accettati dalle Parti Contraenti per il
 trasporto delle merci sotto chiusura doganale, sempreché continuino ad adempiere le
-condizioni alle quali furono a suo tempo ammessi. A tal uopo, i certificati di
-ammissione rilasciati secondo le condizioni della Convenzione doganale concernente le casse mobili (1956) potranno essere sostituiti da una targa d’ammissione, al
-più tardi alla scadenza del loro termine di validità.
+condizioni alle quali furono a suo tempo ammessi. A tal uopo, i certificati di ammissione rilasciati secondo le condizioni della Convenzione doganale concernente le
+casse mobili (1956) potranno essere sostituiti da una targa d’ammissione, al più tardi
+alla scadenza del loro termine di validità.
 Art. 21
 
 Procedura d’emendamento della presente Convenzione, compresi
 i suoi Allegati
 
-1. Ogni Parte Contraente potrà proporre uno o più emendamenti alla presente
-Convenzione. Il testo di ogni proposta di emendamento sarà trasmesso al Consiglio
-di cooperazione doganale, il quale lo comunicherà a tutte le Parti Contraenti e infor5
+1. Ogni Parte Contraente potrà proporre uno o più emendamenti alla presente Convenzione. Il testo di ogni proposta di emendamento sarà trasmesso al Consiglio di
+cooperazione doganale, il quale lo comunicherà a tutte le Parti Contraenti e informerà adeguatamente gli Stati menzionati all’articolo 18, che non sono Parti Con5
 
 RS 0.631.250.111
 
@@ -332,7 +323,7 @@ RS 0.631.250.111
 
 Ordinamento generale
 
-merà adeguatamente gli Stati menzionati all’articolo 18, che non sono Parti Contraenti. Il Consiglio di cooperazione doganale convocherà parimenti, conformemente
+traenti. Il Consiglio di cooperazione doganale convocherà parimenti, conformemente
 al regolamento interno previsto all’Allegato 7, un Comitato di gestione.
 2. Ogni proposta di emendamento presentata conformemente al paragrafo che precede o elaborata durante una riunione del Comitato e adottata dal Comitato alla
 maggioranza di due terzi dei presenti e votanti, sarà comunicata al Segretario generale dell’Organizzazione delle Nazioni Unite.
@@ -415,18 +406,16 @@ Art. 25
 Componimento di controversie
 
 1. Ogni controversia tra due o più Parti Contraenti concernente l’interpretazione o
-l’applicazione della presente Convenzione, che non può essere regolata mediante negoziazioni o in altro modo, sarà sottoposta, a richiesta di una di esse, a un tribunale
-9
+l’applicazione della presente Convenzione, che non può essere regolata mediante
+negoziazioni o in altro modo, sarà sottoposta, a richiesta di una di esse, a un tribuna9
 
 0.631.250.112
 
 Ordinamento generale
 
-arbitrale così composto: ciascuna delle Parti coinvolte nella controversia nominerà
-un arbitro; i due arbitri nomineranno a loro volta un terzo arbitro che fungerà da
-presidente. Se tre mesi dopo aver ricevuto la richiesta una delle Parti non ha ancora
-designato un arbitro, oppure se gli arbitri non hanno ancora scelto un presidente,
-ciascuna delle Parti potrà chiedere al Segretario generale dell’Organizzazione delle
+le arbitrale così composto: ciascuna delle Parti coinvolte nella controversia nominerà
+un arbitro; i due arbitri nomineranno a loro volta un terzo arbitro che fungerà da presidente. Se tre mesi dopo aver ricevuto la richiesta una delle Parti non ha ancora
+designato un arbitro, oppure se gli arbitri non hanno ancora scelto un presidente, ciascuna delle Parti potrà chiedere al Segretario generale dell’Organizzazione delle
 Nazioni Unite di procedere alla nomina di un arbitro o del presidente del tribunale
 arbitrale.
 2. La decisione del tribunale arbitrale costituito conformemente alle disposizioni del
@@ -479,8 +468,7 @@ Contenitori - Conv. del 1972
 
 b)
 
-le date d’entrata in vigore della presente Convenzione a tenore dell’articolo
-19;
+le date d’entrata in vigore della presente Convenzione a tenore dell’articolo 19;
 
 c)
 
@@ -503,7 +491,8 @@ L’originale della presente Convenzione, le cui versioni in lingua cinese, fran
 inglese, russa e spagnola fanno egualmente fede, sarà depositato presso il Segretario
 generale dell’Organizzazione delle Nazioni Unite, il quale trasmetterà delle copie di
 detto documento a tutti gli Stati menzionati all’articolo 18.
-In fede di che i plenipotenziari sottoscritti, a ciò debitamente autorizzati dai loro governi, hanno firmato la presente Convenzione.
+In fede di che i plenipotenziari sottoscritti, a ciò debitamente autorizzati dai loro
+governi, hanno firmato la presente Convenzione.
 Fatto a Ginevra, il due dicembre millenovecentosettantadue.
 (Seguono le firme)
 
@@ -535,8 +524,10 @@ fissato.
 oppure con il codice del Paese ISO alfa 2 previsto nelle norme internazionali ISO
 3166 ovvero con la sigla nazionale usata nel traffico stradale internazionale per i
 veicoli a motore.6 Ogni paese può subordinare l’impiego del suo nome o della sua
-sigla sui contenitori all’osservanza delle proprie prescrizioni legali. Il nome del proprietario o del detentore può essere indicato integralmente oppure con una sigla invalsa nell’uso, ad esclusione dei simboli come emblemi o stemmi.7
-3. I contenitori ammessi per il trasporto sotto chiusura doganale devono inoltre recare le seguenti indicazioni, che saranno apposte anche sulla targa d’ammissione
+sigla sui contenitori all’osservanza delle proprie prescrizioni legali. Il nome del proprietario o del detentore può essere indicato integralmente oppure con una sigla
+invalsa nell’uso, ad esclusione dei simboli come emblemi o stemmi.7
+3. I contenitori ammessi per il trasporto sotto chiusura doganale devono inoltre
+recare le seguenti indicazioni, che saranno apposte anche sulla targa d’ammissione
 conformemente alle prescrizioni dell’Allegato 5:
 
 6
@@ -566,7 +557,8 @@ Allegato 2
 Procedura dell’importazione temporanea
 secondo l’articolo 7 della Convenzione
 1. Ai fini dell’applicazione dell’articolo 7, il controllo dell’impiego dei contenitori
-importati temporaneamente sarà effettuato da ogni Parte Contraente in base alle registrazioni fatte dai proprietari, dai detentori o dai loro rappresentanti.
+importati temporaneamente sarà effettuato da ogni Parte Contraente in base alle
+registrazioni fatte dai proprietari, dai detentori o dai loro rappresentanti.
 2. Sono applicabili le seguenti disposizioni:
 a)
 
@@ -589,7 +581,8 @@ Ordinamento generale
 Allegato 3
 
 Impiego dei contenitori nel traffico interno
-Ogni Parte Contraente è autorizzata a subordinare alle condizioni indicate qui appresso l’impiego dei contenitori sul suo territorio, nel traffico interno, previsto
+Ogni Parte Contraente è autorizzata a subordinare alle condizioni indicate qui
+appresso l’impiego dei contenitori sul suo territorio, nel traffico interno, previsto
 all’articolo 9 della Convenzione:
 
 14
@@ -639,8 +632,7 @@ Art. 2
 
 Struttura dei contenitori
 
-1. Affinché i contenitori soddisfino alle condizioni del succitato articolo 1 è richiesto
-quanto segue:
+1. Affinché i contenitori soddisfino alle condizioni del succitato articolo 1 è richiesto quanto segue:
 
 8
 
@@ -649,20 +641,24 @@ a)
 gli elementi costitutivi del contenitore (pareti, pavimento, porte, tetto, montanti, telai, traverse, ecc.) devono essere commessi sia mediante dispositivi
 che non possono essere rimossi e riapplicati dall’esterno senza lasciare tracce visibili, sia fissandoli in modo da costituire un tutto che non possa essere
 modificato senza lasciare tracce visibili. Se le pareti, il pavimento, le porte e
-il tetto sono costituiti da diversi elementi, quest’ultimi devono soddisfare alle medesime condizioni ed essere sufficientemente resistenti;
+il tetto sono costituiti da diversi elementi, quest’ultimi devono soddisfare
+alle medesime condizioni ed essere sufficientemente resistenti;
 
 b)
 
 le porte e tutti gli altri congegni di chiusura (compresi i rubinetti, i passi
 d’uomo, le flange, ecc.) vanno provvisti di un dispositivo che permetta
-l’apposizione della chiusura doganale. Detto dispositivo non deve poter essere rimosso e riapplicato dall’esterno senza lasciare tracce visibili e anche la
-porta o la chiusura non dovrà poter essere aperta senza danneggiare la chiusura doganale. Quest’ultima dev’essere sufficientemente protetta. Sono ammessi i tetti scorrevoli;
+l’apposizione della chiusura doganale. Detto dispositivo non deve poter
+essere rimosso e riapplicato dall’esterno senza lasciare tracce visibili e anche
+la porta o la chiusura non dovrà poter essere aperta senza danneggiare la
+chiusura doganale. Quest’ultima dev’essere sufficientemente protetta. Sono
+ammessi i tetti scorrevoli;
 
 c)
 
-le aperture di aerazione e di scolo vanno provviste di un dispositivo che impedisca l’accesso all’interno del contenitore. Tale dispositivo sarà costruito
-in modo da non poter essere rimosso e riapplicato dall’esterno senza lasciare
-tracce visibili.
+le aperture di aerazione e di scolo vanno provviste di un dispositivo che
+impedisca l’accesso all’interno del contenitore. Tale dispositivo sarà costruito in modo da non poter essere rimosso e riapplicato dall’esterno senza
+lasciare tracce visibili.
 
 Aggiornato giusta le mod. adottate dal CF l’11 ago. 1982 (RU 1983 336),
 il 13 mar. 1995, in vigore dal 10 giu. 1995 (RU 1997 738).
@@ -679,7 +675,9 @@ spazi vuoti, sono ammessi (ad es. interstizi di doppie pareti). Per impedire che
 spazi siano utilizzati per dissimularvi merci:
 i)
 
-se il rivestimento interno del contenitore ricopre la parete su tutta la sua altezza dal pavimento al tetto, oppure se, in altri casi, lo spazio fra questo rivestimento e la parete esterna è completamente chiuso, il rivestimento
+se il rivestimento interno del contenitore ricopre la parete su tutta la sua
+altezza dal pavimento al tetto, oppure se, in altri casi, lo spazio fra questo
+rivestimento e la parete esterna è completamente chiuso, il rivestimento
 dev’essere apposto in modo tale da non potere essere smontato e riapplicato
 senza lasciare tracce visibili, e;
 
@@ -707,29 +705,36 @@ inoltre adempiere le condizioni del presente articolo.
 2. Il copertone dev’essere di tela olono, oppure di tessuto gommato o ricoperto di
 materia plastica, inestensibile e sufficientemente resistente. Esso dev’essere in
 buono stato e confezionato in modo che dopo l’apposizione del dispositivo di chiusura non sia possibile accedere al carico senza lasciare tracce visibili.
-3. Se il copertone è costituito da diversi pezzi, gli orli di quest’ultimi saranno ripiegati l’uno nell’altro e commessi mediante due cuciture distanti tra loro almeno 15
-mm. Le cuciture vanno eseguite conformemente all’illustrazione n. 1 allegata alle
+3. Se il copertone è costituito da diversi pezzi, gli orli di quest’ultimi saranno ripiegati l’uno nell’altro e commessi mediante due cuciture distanti tra loro almeno
+15 mm. Le cuciture vanno eseguite conformemente all’illustrazione n. 1 allegata alle
 presenti prescrizioni; tuttavia, se certe parti del copertone non possono essere commesse in tal modo (ad es. trattandosi di raddoppiature e di angoli rinforzati), basterà
 ripiegare l’orlo della parte superiore ed eseguire le cuciture secondo le illustrazioni
 n. 2 o 2a) allegate alle presenti prescrizioni.
 4. Se il copertone è costituito da diversi pezzi di tessuto ricoperto di uno strato di
-materia plastica, i pezzi possono essere commessi anche mediante saldatura, conformemente all’illustrazione n. 3. Gli orli dei pezzi vanno sovrapposti su almeno 15
-mm e fusi insieme su tutta la larghezza di 15 mm. Il bordo del lato esterno dev’essere ricoperto di un nastro di materia plastica, della larghezza di almeno 7 mm, che
-sarà fissato con il medesimo procedimento di saldatura. Sul nastro di materia plastica, nonché ai due lati dello stesso, su una larghezza di almeno 3 mm, si imprimerà
+materia plastica, i pezzi possono essere commessi anche mediante saldatura, conformemente all’illustrazione n. 3. Gli orli dei pezzi vanno sovrapposti su almeno
+15 mm e fusi insieme su tutta la larghezza di 15 mm. Il bordo del lato esterno
+dev’essere ricoperto di un nastro di materia plastica, della larghezza di almeno
+7 mm, che sarà fissato con il medesimo procedimento di saldatura. Sul nastro di
+materia plastica, nonché ai due lati dello stesso, su una larghezza di almeno 3 mm, si
 16
 
 Contenitori - Conv. del 1972
 
 0.631.250.112
 
-un rilievo uniforme e ben visibile. La saldatura va eseguita in modo che i pezzi non
-possano essere separati e poi ricongiunti senza lasciare tracce visibili.
-5. Le raccomodature saranno eseguite conformemente all’illustrazione n. 4; a tal uopo gli orli dovranno essere ripiegati l’uno nell’altro e congiunti mediante due cuciture visibili e distanti tra loro almeno 15 mm; il colore del filo visibile dall’interno
-dev’essere diverso da quello del filo visibile dall’esterno e dal colore del copertone.
-Tutte le cuciture vanno eseguite a macchina. Se un copertone deteriorato ai bordi
-dev’essere raccomodato inserendo delle toppe nei punti danneggiati, le cuciture possono essere eseguite anche secondo il paragrafo 3 del presente articolo, conformemente all’illustrazione n. 1. I copertoni costituiti da tessuto ricoperto di uno strato di
-materia plastica possono essere riparati anche secondo il metodo descritto al paragrafo 4 del presente articolo, ma in tal caso la toppa va applicata sulla faccia interna
-e il nastro di materia plastica apposto su entrambe le facce del copertone.
+imprimerà un rilievo uniforme e ben visibile. La saldatura va eseguita in modo che i
+pezzi non possano essere separati e poi ricongiunti senza lasciare tracce visibili.
+5. Le raccomodature saranno eseguite conformemente all’illustrazione n. 4; a tal
+uopo gli orli dovranno essere ripiegati l’uno nell’altro e congiunti mediante due
+cuciture visibili e distanti tra loro almeno 15 mm; il colore del filo visibile
+dall’interno dev’essere diverso da quello del filo visibile dall’esterno e dal colore del
+copertone. Tutte le cuciture vanno eseguite a macchina. Se un copertone deteriorato
+ai bordi dev’essere raccomodato inserendo delle toppe nei punti danneggiati, le
+cuciture possono essere eseguite anche secondo il paragrafo 3 del presente articolo,
+conformemente all’illustrazione n. 1. I copertoni costituiti da tessuto ricoperto di uno
+strato di materia plastica possono essere riparati anche secondo il metodo descritto al
+paragrafo 4 del presente articolo, ma in tal caso la toppa va applicata sulla faccia
+interna e il nastro di materia plastica apposto su entrambe le facce del copertone.
 6. Il copertone dev’essere fissato al contenitore in modo che siano integralmente
 adempite le condizioni menzionate nell’articolo 1 lettera a) e b) delle presenti prescrizioni. Possono essere impiegati i seguenti sistemi:
 a)
@@ -740,12 +745,15 @@ ii) occhielli inseriti nell’orlo del copertone;
 iii) un mezzo di chiusura introdotto negli anelli, sopra il copertone, visibile
 dall’esterno su tutta la sua lunghezza.
 Il copertone deve ricoprire le parti solide del contenitore su una larghezza di
-almeno 250 mm, misurata dal centro degli anelli di fissazione, tranne nei casi in cui il contenitore sia già costruito in modo da impedire qualsiasi accesso alle merci.
+almeno 250 mm, misurata dal centro degli anelli di fissazione, tranne nei
+casi in cui il contenitore sia già costruito in modo da impedire qualsiasi
+accesso alle merci.
 
 b)
 
 Se l’orlo di un copertone dev’essere fissato durevolmente al contenitore, le
-due superfici devono essere commesse senza lasciare interstizi e fissate mediante dispositivi solidi.
+due superfici devono essere commesse senza lasciare interstizi e fissate
+mediante dispositivi solidi.
 
 c)
 
@@ -753,11 +761,19 @@ Se si utilizza un dispositivo di chiusura a catenaccio per copertoni, questo, in
 posizione chiusa, deve permettere al copertone di aderire perfettamente alla
 parte esterna del contenitore (come esempio, cfr. illustrazione n. 6).
 
-7. Il copertone deve essere sostenuto da una sovrastruttura adeguata (montanti, pareti, staffe, assi, ecc.).
+7. Il copertone deve essere sostenuto da una sovrastruttura adeguata (montanti,
+pareti, staffe, assi, ecc.).
 8. Lo spazio tra gli anelli e quello tra gli occhielli non deve superare 200 mm. Esso
 può tuttavia essere superiore - ma non deve sorpassare 300 mm tra gli anelli e gli
 occhielli situati da una parte e dall’altra di un montante, se il genere della costruzione del contenitore e del copertone è tale da impedire qualsiasi accesso all’interno
 del contenitore. Gli occhielli vanno rinforzati.
+
+17
+
+0.631.250.112
+
+Ordinamento generale
+
 9. Per fissare il copertone si utilizzeranno:
 a)
 
@@ -766,15 +782,8 @@ cavi di acciaio d’un diametro di almeno 3 mm, oppure
 b)
 
 corde di canapa o di sisal d’un diametro di almeno 8 mm, provviste di una
-guaina di materia plastica trasparente e inestensibile. I cavi di acciaio pos-
+guaina di materia plastica trasparente e inestensibile. I cavi di acciaio possono essere provvisti di una guaina di materia plastica trasparente e inestensibile.
 
-17
-
-0.631.250.112
-
-Ordinamento generale
-
-sono essere provvisti di una guaina di materia plastica trasparente e inestensibile.
 Se il copertone deve essere fissato in un sistema di costruzione peraltro conforme
 alle disposizioni del paragrafo 6 a) del presente articolo, può essere utilizzata una
 correggia per fissazione (l’illustrazione n. 7 qui aggiunta mostra un esempio di sistema di costruzione di questo tipo). La correggia deve essere conforme alle prescrizioni previste nel paragrafo 11c) per quanto riguarda il materiale, le dimensioni e la
@@ -785,7 +794,8 @@ ribadino cavo, attraversante il cavo o la corda, per introdurvi la cordicella o 
 metallico della chiusura doganale. Il cavo o la corda dovranno essere visibili da
 ambo le parti del ribadino cavo, affinché si possa accertare che sono costituiti da un
 sol pezzo (v. illustrazione n. 5).
-11. Nelle aperture che servono al carico e scarico delle merci, le due superfici devono essere congiunte. Si potrà far uso dei seguenti sistemi:
+11. Nelle aperture che servono al carico e scarico delle merci, le due superfici
+devono essere congiunte. Si potrà far uso dei seguenti sistemi:
 a)
 
 I due orli del copertone devono essere sufficientemente sovrapposti. La loro
@@ -802,25 +812,25 @@ parte interna del copertone e provvista:
 paragrafo 9 del presente articolo,
 – sia di un occhiello per accogliere l’anello metallico menzionato al
 paragrafo 9 del presente articolo.
-Non è necessaria una raddoppiatura allorché il veicolo è già munito di un dispositivo speciale (bloccaggio ecc.) che impedisce di accedere al compartimento riservato al carico senza lasciare tracce visibili.
+Non è necessaria una raddoppiatura allorché il veicolo è già munito di un
+dispositivo speciale (bloccaggio ecc.) che impedisce di accedere al compartimento riservato al carico senza lasciare tracce visibili.
 
 b)
 
-Uno speciale sistema di chiusura di sicurezza che mantiene gli orli dei copertoni strettamente uniti quando il compartimento riservato al carico è chiuso e
-sigillato. Questo sistema sarà munito di un’apertura attraverso la quale si farà passare l’anello metallico menzionato al paragrafo 6 del presente articolo
-per poi assicurarlo con una corda o un cavo menzionati al paragrafo 9 del
-presente articolo (v. ad es. l’illustrazione n. 8 acclusa alle presenti prescrizioni).
-
-12. Il copertone non dovrà mai coprire né i contrassegni da apporre sul contenitore
-giusta l’Allegato 1, né la targa d’ammissione prescritta nell’Allegato 5.
-
 18
+
+Uno speciale sistema di chiusura di sicurezza che mantiene gli orli dei copertoni strettamente uniti quando il compartimento riservato al carico è chiuso e
+sigillato. Questo sistema sarà munito di un’apertura attraverso la quale si
+farà passare l’anello metallico menzionato al paragrafo 6 del presente articolo per poi assicurarlo con una corda o un cavo menzionati al paragrafo 9 del
 
 Contenitori - Conv. del 1972
 
-Art. 5
-
 0.631.250.112
+
+presente articolo (v. ad es. l’illustrazione n. 8 acclusa alle presenti prescrizioni).
+12. Il copertone non dovrà mai coprire né i contrassegni da apporre sul contenitore
+giusta l’Allegato 1, né la targa d’ammissione prescritta nell’Allegato 5.
+Art. 5
 
 Disposizioni transitorie
 
@@ -912,8 +922,9 @@ Illustrazione n. 7
 Esempio di copertone fissato ad un’armatura specialmente concepita
 
 Descrizione:
-È ammessa la fissazione del copertone ai contenitori sempre che gli anelli siano incastrati nel profilo e la parte esterna non superi la profondità massima del profilo. La
-larghezza del profilo deve essere il più possibile ridotta.
+È ammessa la fissazione del copertone ai contenitori sempre che gli anelli siano
+incastrati nel profilo e la parte esterna non superi la profondità massima del profilo.
+La larghezza del profilo deve essere il più possibile ridotta.
 
 27
 
@@ -937,11 +948,15 @@ d’una corda o d’un cavo fissati in un occhiello (v. illustrazione n. 8.1), i
 che risulta impossibile togliere il copertone dalla scanalatura dell’asta di chiusura di
 sicurezza. L’occhiello si trova all’esterno ed è saldato secondo le prescrizioni del
 paragrafo 4 dell’articolo 4 dell’allegato 4 della Convenzione. Gli orli devono essere
-introdotti nelle scanalature dell’asta di chiusura di sicurezza in alluminio e poi introdotti nelle due guide di scorrimento longitudinali parallele. Quando l’asta di chiusura di sicurezza è in posizione verticale gli orli del copertone devono essere uniti.
-All’estremità superiore dell’apertura l’asta di chiusura di sicurezza è bloccata da una
-placca di plastica trasparente ribattuta al copertone (v. illustrazione n. 8.2). L’asta di
-chiusura di sicurezza consta di due parti, collegate da una cerniera ribattuta in modo
-da poterla piegare per sistemarla o toglierla più facilmente. Detta cerniera deve essere ideata in maniera tale da impedire l’asportazione del fermaglio quando il sistema è chiuso (v. illustrazione n. 8.3). Nella parte inferiore dell’asta di chiusura di
+introdotti nelle scanalature dell’asta di chiusura di sicurezza in alluminio e poi
+introdotti nelle due guide di scorrimento longitudinali parallele. Quando l’asta di
+chiusura di sicurezza è in posizione verticale gli orli del copertone devono essere
+uniti. All’estremità superiore dell’apertura l’asta di chiusura di sicurezza è bloccata
+da una placca di plastica trasparente ribattuta al copertone (v. illustrazione n. 8.2).
+L’asta di chiusura di sicurezza consta di due parti, collegate da una cerniera ribattuta
+in modo da poterla piegare per sistemarla o toglierla più facilmente. Detta cerniera
+deve essere ideata in maniera tale da impedire l’asportazione del fermaglio quando il
+sistema è chiuso (v. illustrazione n. 8.3). Nella parte inferiore dell’asta di chiusura di
 sicurezza bisogna prevedere un’apertura per lasciar passare l’anello. Questa apertura
 è ovale e deve appena permettere il passaggio dell’anello (v. illustrazione n. 8.4). La
 corda o il cavo di chiusura TIR vengono fatti passare in questo anello per bloccare
@@ -985,39 +1000,37 @@ a)
 le parole «Agréé pour le transport sous scellement douanier» o «Approved
 for transport under Customs seal»;
 
-b)9 il nome del Paese nel quale il contenitore è stato ammesso, indicato interamente o con il codice del Paese ISO alfa 2 previsto nella norma internazionale ISO 3166, ovvero con la sigla nazionale usata nel traffico stradale
-internazionale per i veicoli a motore nonché il numero del certificato di
-ammissione (cifre, lettere, ecc.) e l’anno d’ammissione (ad esempio
-«NL/26/73» significa: Paesi Bassi, certificato d’ammissione n. 26, rilasciato
-nel 1973);
+b)9 il nome del Paese nel quale il contenitore è stato ammesso, indicato interamente o con il codice del Paese ISO alfa 2 previsto nella norma internazionale ISO 3166, ovvero con la sigla nazionale usata nel traffico stradale internazionale per i veicoli a motore nonché il numero del certificato di ammissione (cifre, lettere, ecc.) e l’anno d’ammissione (ad esempio «NL/26/73»
+significa: Paesi Bassi, certificato d’ammissione n. 26, rilasciato nel 1973);
+c)
 
 9
 
 30
 
-c)
-
 il numero progressivo del contenitore, designato dal costruttore (numero di
 fabbricazione);
-
-d)
-
-se il contenitore è stato ammesso secondo il tipo di costruzione, i numeri o le
-lettere di riconoscimento del tipo del contenitore.
 
 Nuovo testo giusta la mod. adottata dal CF il 4 mar. 1985, in vigore dal 18 set. 1985
 (RU 1985 1088).
 
 Contenitori - Conv. del 1972
 
+d)
+
 0.631.250.112
+
+se il contenitore è stato ammesso secondo il tipo di costruzione, i numeri o le
+lettere di riconoscimento del tipo del contenitore.
 
 6. Se un contenitore non adempie più le condizioni tecniche prescritte per la sua
 ammissione, prima di riutilizzarlo per il trasporto di merci sotto chiusura doganale
 dovrà essere rimesso nello stato che aveva giustificato la sua ammissione, affinché
 adempia nuovamente le condizioni tecniche.
-7. La modificazione delle caratteristiche essenziali di un contenitore annulla la validità del certificato rilasciato; prima di poterlo utilizzare per il trasporto di merci
+7. La modificazione delle caratteristiche essenziali di un contenitore annulla la
+validità del certificato rilasciato; prima di poterlo utilizzare per il trasporto di merci
 sotto chiusura doganale, il contenitore dovrà essere nuovamente ammesso dall’autorità competente.
+
 Disposizioni particolari per l’ammissione secondo il tipo di costruzione
 allo stadio della fabbricazione
 8. Se i contenitori sono fabbricati in serie, secondo il medesimo tipo di costruzione,
@@ -1042,10 +1055,8 @@ modificazione dei disegni e della descrizione del tipo di costruzione;
 
 d)
 
-ad apporre sui contenitori, in un posto ben visibile, oltre alle indicazioni
-della targa d’ammissione, anche i numeri o le lettere di riconoscimento del
-tipo, nonché il numero progressivo della serie del rispettivo tipo (numero di
-fabbricazione);
+ad apporre sui contenitori, in un posto ben visibile, oltre alle indicazioni della targa d’ammissione, anche i numeri o le lettere di riconoscimento del tipo,
+nonché il numero progressivo della serie del rispettivo tipo (numero di fabbricazione);
 
 e)
 
@@ -1054,12 +1065,9 @@ ammesso.
 
 12. Dato il caso, l’autorità competente comunica le modificazioni che devono essere
 apportate al tipo di costruzione previsto, affinché possa accordare l’ammissione.
-13. In nessun caso l’ammissione sarà concessa prima che l’autorità competente abbia
-accertato, mediante esame di uno o di diversi contenitori del medesimo tipo di
+13. In nessun caso l’ammissione sarà concessa prima che l’autorità competente
+abbia accertato, mediante esame di uno o di diversi contenitori del medesimo tipo di
 costruzione, che i contenitori adempiono le condizioni tecniche prescritte nell’Allegato 4.
-14. Se un tipo di contenitore è ammesso, sarà rilasciato al richiedente un solo certificato d’ammissione conforme al modello II, illustrato nell’appendice 2 del presente
-Allegato, valevole per tutti i contenitori costruiti secondo la descrizione del tipo
-ammesso. Il certificato autorizza il costruttore ad apporre, su ogni contenitore della
 
 31
 
@@ -1067,14 +1075,20 @@ ammesso. Il certificato autorizza il costruttore ad apporre, su ogni contenitore
 
 Ordinamento generale
 
+14. Se un tipo di contenitore è ammesso, sarà rilasciato al richiedente un solo certificato d’ammissione conforme al modello II, illustrato nell’appendice 2 del presente
+Allegato, valevole per tutti i contenitori costruiti secondo la descrizione del tipo
+ammesso. Il certificato autorizza il costruttore ad apporre, su ogni contenitore della
 serie del rispettivo tipo, la targa d’ammissione descritta al paragrafo 5 del presente
 Allegato.
-Disposizioni particolari per l’ammissione ad uno stadio successivo a quello
-della fabbricazione
+
+Disposizioni particolari per l’ammissione ad uno stadio successivo a
+quello della fabbricazione
 15. Se l’ammissione non è stata chiesta allo stadio della fabbricazione, il proprietario, il detentore o il loro rappresentante potranno chiederla all’autorità competente
 cui essi hanno la possibilità di presentare il contenitore o i contenitori che desiderano
 far ammettere.
-16. In ogni domanda d’ammissione giusta il paragrafo 15 del presente Allegato, bisogna indicare il numero progressivo (numero di fabbricazione) apposto dal costruttore su ogni contenitore.
+16. In ogni domanda d’ammissione giusta il paragrafo 15 del presente Allegato,
+bisogna indicare il numero progressivo (numero di fabbricazione) apposto dal
+costruttore su ogni contenitore.
 17. L’autorità competente esamina la quantità di contenitori che essa reputa necessaria; dopo aver accertato che i contenitori adempiono le condizioni tecniche prescritte nell’Allegato 4, essa rilascia un certificato d’ammissione conforme al modello
 III, illustrato nell’appendice 3 del presente Allegato, valevole unicamente per la
 quantità di contenitori ammessi. Detto certificato, nel quale devono essere indicati i
@@ -1095,17 +1109,25 @@ Modello N. I – Targa d’ammissione
 
 0.631.250.112
 
-34
-
 Ordinamento generale
 
-Contenitori - Conv. del 1972
-
-0.631.250.112
 Appendice I dell’Allegato 5
 
 Modello N. I – Targa d’ammissione
 (testo francese)
+
+34
+
+Contenitori - Conv. del 1972
+
+0.631.250.112
+Appendice 2 dell’Allegato 5
+
+Modello N. II10
+
+10
+
+Questo certificato, pubblicato nella RU 1977 647, non è riprodotto nella RS.
 
 35
 
@@ -1113,11 +1135,11 @@ Modello N. I – Targa d’ammissione
 
 Ordinamento generale
 
-Appendice 2 dell’Allegato 5
+Appendice 3 dell’Allegato 5
 
-Modello N. II10
+Modello N. III11
 
-10
+11
 
 36
 
@@ -1126,20 +1148,6 @@ Questo certificato, pubblicato nella RU 1977 647, non è riprodotto nella RS.
 Contenitori - Conv. del 1972
 
 0.631.250.112
-Appendice 3 dell’Allegato 5
-
-Modello N. III11
-
-11
-
-Questo certificato, pubblicato nella RU 1977 647, non è riprodotto nella RS.
-
-37
-
-0.631.250.112
-
-Ordinamento generale
-
 Allegato 6
 
 Note esplicative
@@ -1156,14 +1164,13 @@ occorra, le tecniche di costruzione che devono essere riconosciute dalle Parti C
 tecniche di costruzione che non soddisfano a tali disposizioni.
 iv) Le note esplicative costituiscono uno strumento per l’applicazione delle disposizioni della presente Convenzione e dei suoi Allegati in funzione dell’evoluzione
 delle tecniche e delle esigenze d’ordine economico.
+
 0.
-
-Tenore delle Convenzione
-
 0.1
 
+Tenore delle Convenzione
 Articolo 1
-Lettera c), i) - Contenitori parzialmente chiusi
+Lettera c), i) – Contenitori parzialmente chiusi
 
 0.1.c)i)-1 A tenore della lettera c), i) dell’articolo 1, per «contenitore rappresentante
 un corpo cavo parzialmente chiuso» s’intende un contenitore generalmente costituito da un pavimento e da una sovrastruttura delimitante uno
@@ -1172,15 +1179,19 @@ sovrastruttura è di solito composta di elementi metallici formanti la carcassa 
 essere provvisti di una o più pareti laterali o frontali. Taluni di detti contenitori sono costituiti solo da un tetto collegato al pavimento mediante
 montanti verticali. I contenitori di tal genere sono segnatamente utilizzati
 per il trasporto di merci voluminose (ad esempio autovetture).
-Lettera c) - Accessori e equipaggiamento del contenitore
+Lettera c) – Accessori e equipaggiamento del contenitore
 0.1.c)-1
-
-38
 
 La designazione «accessori e equipaggiamento del contenitore» comprende segnatamente i seguenti dispositivi, anche se amovibili:
 a)
 
 strumenti destinati a controllare, modificare o mantenere la temperatura all’interno del contenitore;
+
+37
+
+0.631.250.112
+
+Ordinamento generale
 
 b)
 
@@ -1188,15 +1199,12 @@ piccoli apparecchi (registratori della temperatura o di urti, ecc.),
 aventi lo scopo di indicare o registrare le modificazioni delle
 condizioni ambientali e gli urti;
 
-Contenitori - Conv. del 1972
-
 c)
 
-0.631.250.112
+pareti divisorie interne, palette, ripiani, supporti, ganci e altri
+dispositivi analoghi per il collocamento delle merci.
 
-pareti divisorie interne, palette, ripiani, supporti, ganci e altri dispositivi analoghi per il collocamento delle merci.
-
-Lettera c)12 - Carrozzerie amovibili
+Lettera c)12 – Carrozzerie amovibili
 0.1.c)-2
 
 Per «carrozzeria amovibile» s’intende un compartimento di carico sprovvisto di mezzi di locomozione e concepito in particolare per essere trasportato su veicolo stradale; il telaio del veicolo e la parte inferiore della
@@ -1208,7 +1216,8 @@ Allegato 113
 
 1.1
 
-Paragrafo 1 - Utilizzazione di fogli di plastica per i contrassegni e i numeri d’identificazione figuranti sui contenitori
+Paragrafo 1 – Utilizzazione di fogli di plastica per i contrassegni e
+i numeri d’identificazione figuranti sui contenitori
 
 1.1-1
 
@@ -1219,6 +1228,8 @@ appresso:
 
 12
 13
+
+38
 
 a)
 
@@ -1244,20 +1255,18 @@ Introdotta dalla mod. adottata dal CF il 30 ago. 1989, in vigore dal 1° mar. 19
 Introdotto dalla mod. adottata dal CF il 6 ott. 1986, in vigore dal 1° gen. 1988
 (RU 1986 1902).
 
-39
-
-0.631.250.112
-
-Ordinamento generale
+Contenitori - Conv. del 1972
 
 4.
+
+0.631.250.112
 
 Allegato 4
 
 4.2
 
 Articolo 2
-Paragrafo I lettera a) - Commettitura di elementi costitutivi
+Paragrafo I lettera a) – Commettitura di elementi costitutivi
 
 4.2.1.a)-1
 
@@ -1265,17 +1274,20 @@ Paragrafo I lettera a) - Commettitura di elementi costitutivi
 15
 16
 
-40
-
 a)
 
 Se sono impiegati dei congegni di giunzione (ribadini, viti, bulloni e dadi, ecc.), gli stessi dovranno essere applicati in quantità
-sufficiente dall’esterno, sporgere all’interno degli elementi costitutivi e ivi essere saldamente fissati (ad esempio, ribaditi, saldati, provvisti di anelli di chiusura oppure avvitati e ribaditi o saldati sul dado).14 Tuttavia, i ribadini tradizionali (ossia quelli la
-cui posa dev’essere effettuata su entrambe le facce degli elementi
-commessi), potranno essere applicati anche dall’interno. Ciò nonostante, il pavimento dei contenitori può essere fissato mediante
-viti mordenti, ribadini a percussione o a pressione, apposti
-dall’interno e penetranti ad angolo retto nel pavimento e nelle sottostanti traverse metalliche, sempreché trattandosi di viti mordenti - l’estremità di alcuni di essi affondi sino alla parte esterna
-delle traverse, oppure sia saldata sulle stesse.15
+sufficiente dall’esterno, sporgere all’interno degli elementi costitutivi e ivi essere saldamente fissati (ad esempio, ribaditi, saldati,
+provvisti di anelli di chiusura oppure avvitati e ribaditi o saldati
+sul dado).14 Tuttavia, i ribadini tradizionali (ossia quelli la cui
+posa dev’essere effettuata su entrambe le facce degli elementi
+commessi), potranno essere applicati anche dall’interno. Ciò
+nonostante, il pavimento dei contenitori può essere fissato
+mediante viti mordenti, ribadini a percussione o a pressione,
+apposti dall’interno e penetranti ad angolo retto nel pavimento e
+nelle sottostanti traverse metalliche, sempreché trattandosi di viti
+mordenti - l’estremità di alcuni di essi affondi sino alla parte
+esterna delle traverse, oppure sia saldata sulle stesse.15
 
 b)
 
@@ -1301,22 +1313,30 @@ dall’8 mar. 1983 (RU 1983 336).
 Per. introdotto dalla mod. adottata dal CF il 13 mar. 1995, in vigore dal 10 giu. 1995
 (RU 1997 738).
 
-Contenitori - Conv. del 1972
-
-d)
+39
 
 0.631.250.112
 
-I suddescritti sistemi di commettitura sono applicabili ai contenitori speciali, ad esempio contenitori isotermici, contenitori frigoriferi e contenitori cisterne, sempreché gli stessi non siano incompatibili con le prescrizioni tecniche cui tali contenitori devono soddisfare per quanto concerne la loro utilizzazione. Allorché per ragioni tecniche non è possibile fissare gli elementi nel
-modo descritto alla lettera a) della presente nota, gli elementi costitutivi potranno essere commessi impiegando i congegni previsti alla lettera c) della presente nota, a condizione che il congegno
-di giunzione, apposto sulla faccia interna della parete, non sia accessibile dall’esterno.
+d)
 
-Paragrafo 1 lettera b) - Porte e altri congegni di chiusura
+Ordinamento generale
+
+I suddescritti sistemi di commettitura sono applicabili ai contenitori speciali, ad esempio contenitori isotermici, contenitori frigoriferi e contenitori cisterne, sempreché gli stessi non siano
+incompatibili con le prescrizioni tecniche cui tali contenitori
+devono soddisfare per quanto concerne la loro utilizzazione.
+Allorché per ragioni tecniche non è possibile fissare gli elementi
+nel modo descritto alla lettera a) della presente nota, gli elementi
+costitutivi potranno essere commessi impiegando i congegni previsti alla lettera c) della presente nota, a condizione che il congegno di giunzione, apposto sulla faccia interna della parete, non sia
+accessibile dall’esterno.
+
+Paragrafo 1 lettera b) – Porte e altri congegni di chiusura
 4.2.1.b)-1
 
 17
 18
 19
+
+40
 
 a)
 
@@ -1324,7 +1344,9 @@ Il dispositivo che permette l’apposizione della chiusura doganale
 dev’essere:
 i) fissato mediante saldatura o impiegando almeno due congegni di giunzione secondo la lettera a) della nota esplicativa
 4.2.1.a)-1; oppure
-ii)17 costituito in modo che, una volta chiuso il contenitore e apposta la chiusura doganale, non possa essere tolto senza lasciare tracce visibili.
+ii)17 costituito in modo che, una volta chiuso il contenitore e
+apposta la chiusura doganale, non possa essere tolto senza
+lasciare tracce visibili.
 Esso deve inoltre:
 iii)18 essere provvisto di fori d’un diametro di almeno 11 mm o di
 fessure aventi almeno 1 mm di lunghezza e 3 mm di larghezza, e
@@ -1338,26 +1360,28 @@ Nuovo testo giusta la mod. adottata dal CF il 4 mar. 1985, in vigore dal 18 set.
 Introdotto dalla mod. adottata dal CF il 4 mar. 1985, in vigore dal 18 set. 1985
 (RU 1985 1088).
 
-41
-
-0.631.250.112
+Contenitori - Conv. del 1972
 
 b)
 
-Ordinamento generale
+0.631.250.112
 
-Le cerniere, le bandelle, i cardini e gli altri dispositivi di montaggio delle porte, ecc., devono essere apposti secondo le prescrizioni della lettera a) i) e ii) della presente nota.20 Inoltre, le diverse parti del dispositivo d’arresto (ad es. lastre, perni, cardini),
-sempre che siano indispensabili per garantire la sicurezza doganale del contenitore (cfr. illustrazione n. 7 aggiunta al presente allegato), saranno fissate in modo che, una volta chiuso il contenitore e apposta la chiusura doganale, non possano essere tolte o
-smontate senza lasciare tracce visibili.21 Se invece il dispositivo
-d’arresto non è accessibile dall’esterno, basterà ad esempio che la
-porta – dopo essere stata chiusa e provvista della chiusura doganale – non possa essere rimossa senza lasciare tracce visibili. Se
-una porta o un congegno di chiusura è provvisto di più di due
-cardini, solo i due cardini più vicini alle estremità della porta saranno fissati secondo le prescrizioni della lettera a) i) e ii) della
-presente nota esplicativa.22
+Le cerniere, le bandelle, i cardini e gli altri dispositivi di montaggio delle porte, ecc., devono essere apposti secondo le prescrizioni della lettera a) i) e ii) della presente nota.20 Inoltre, le
+diverse parti del dispositivo d’arresto (ad es. lastre, perni, cardini), sempre che siano indispensabili per garantire la sicurezza
+doganale del contenitore (cfr. illustrazione n. 7 aggiunta al presente allegato), saranno fissate in modo che, una volta chiuso il
+contenitore e apposta la chiusura doganale, non possano essere
+tolte o smontate senza lasciare tracce visibili.21 Se invece il
+dispositivo d’arresto non è accessibile dall’esterno, basterà ad
+esempio che la porta – dopo essere stata chiusa e provvista della
+chiusura doganale – non possa essere rimossa senza lasciare tracce visibili. Se una porta o un congegno di chiusura è provvisto di
+più di due cardini, solo i due cardini più vicini alle estremità della
+porta saranno fissati secondo le prescrizioni della lettera a) i) e ii)
+della presente nota esplicativa.22
 
-c)23 In via straordinaria, trattandosi di veicoli provvisti di compartimenti calorifughi riservati al carico, il dispositivo di chiusura doganale, i cardini e le altre parti la cui asportazione permetterebbe
-di accedere all’interno del compartimento riservato al carico o a
-spazi nei quali le merci potrebbero essere nascoste, possono essere fissati alle porte di tale compartimento riservato al carico
+c)23 In via straordinaria, trattandosi di veicoli provvisti di compartimenti calorifughi riservati al carico, il dispositivo di chiusura
+doganale, i cardini e le altre parti la cui asportazione permetterebbe di accedere all’interno del compartimento riservato al carico o
+a spazi nei quali le merci potrebbero essere nascoste, possono
+essere fissati alle porte di tale compartimento riservato al carico
 mediante i mezzi seguenti:
 i) bulloni o viti di fissazione introdotti dall’esterno, ma che del
 rimanente non soddisfano le condizioni della lettera a) della
@@ -1367,14 +1391,13 @@ filettata o in un dispositivo analogo montato dietro il pannello esterno della p
 le teste di un adeguato numero di tali bulloni o viti siano saldate al dispositivo di chiusura doganale, ai cardini, ecc., in
 modo che siano completamente deformate e che i bulloni o
 le viti di fissazione non possano essere rimossi senza lasciare
-tracce visibili (vedi illustrazione n. 1 annessa al presente allegato.
+tracce visibili (vedi illustrazione n. 1 annessa al presente
+allegato.
 
 20
 21
 22
 23
-
-42
 
 Nuovo testo giusta la mod. adottata dal CF il 4 mar. 1985, in vigore dal 18 set. 1985
 (RU 1985 1088).
@@ -1385,15 +1408,18 @@ Nuovo testo dell’ultimo per. giusta la mod. adottata dal CF il 4 mar. 1985, in
 Introdotta dalla mod. adottata dal CF l’11 ago. 1982 (RU 1983 336). Nuovo testo giusta la
 mod. adottata dal CF il 13 mar. 1995, in vigore dal 10 giu. 1995 (RU 1997 738).
 
-Contenitori - Conv. del 1972
-
-ii)
+41
 
 0.631.250.112
 
+Ordinamento generale
+
+ii)
+
 Un dispositivo di fissazione introdotto dall’esterno della porta isolata, sempreché:
 il perno di fissazione e la rosetta di bloccaggio del dispositivo siano assemblati per mezzo di un utensile pneumatico o
-idraulico e siano fissati dietro una lastra o un dispositivo analogo inserito tra il rivestimento esterno della porta e
+idraulico e siano fissati dietro una lastra o un dispositivo
+analogo inserito tra il rivestimento esterno della porta e
 l’isolante; e
 la testa del perno di fissazione non sia accessibile dall’interno del compartimento riservato al carico; e
 un numero sufficiente di rosette di bloccaggio e di perni di
@@ -1412,7 +1438,7 @@ chiusura doganale, oppure provviste di un coperchio che adempie
 il medesimo scopo.
 e)25 I contenitori provvisti di tetto scorrevole devono essere costruiti
 in modo da limitare al minimo le chiusure doganali.
-Paragrafo 1 lettera c) - Aperture d’aerazione
+Paragrafo 1 lettera c) – Aperture d’aerazione
 4.2.1.c)-1
 
 a)
@@ -1420,27 +1446,29 @@ a)
 Per principio, tali aperture dovranno avere una dimensione di al
 massimo 400 mm.
 
-b)26 Le aperture che permettono l’accesso diretto al contenitore devono essere chiuse:
+b)26 Le aperture che permettono l’accesso diretto al contenitore
+devono essere chiuse:
 i) da un telone metallico o lastra metallica perforata (dimensione massima dei fori: 3 mm in ambedue i casi) e protetto
 da una griglia di metallo saldato (dimensione massima delle
 maglie: 10 mm); o
-ii) da una lastra metallica perforata di spessore sufficiente (dimensione massima dei fori: 3 mm; spessore della lastra: 1
-mm almeno).
+ii) da una lastra metallica perforata di spessore sufficiente
+(dimensione massima dei fori: 3 mm; spessore della lastra:
+1 mm almeno).
 
 24
 25
 26
 
-Lettera c originaria.
-Lettera d originaria.
+42
+
+Originaria lett. c.
+Originaria lett. d.
 Nuovo testo giusta la mod. adottata dal CF il 13 mar. 1995, in vigore dal 10 giu. 1995
 (RU 1997 738).
 
-43
+Contenitori - Conv. del 1972
 
 0.631.250.112
-
-Ordinamento generale
 
 c)27 Le aperture che non permettono l’accesso diretto al contenitore
 (per esempio a causa dell’impiego di condotte di ventilazione con
@@ -1454,20 +1482,19 @@ Se il copertone è provvisto di aperture, si dovrà per principio esigere che si
 congegno d’ostruzione costituita da una lamiera di metallo perforata, apposta all’esterno, e una tela di metallo o d’un’altra materia, fissata all’interno.
 
 e)28 Potranno essere ammessi dei dispositivi analoghi non metallici,
-alla condizione che le dimensioni dei fori e delle maglie siano rispettate e che il materiale impiegato sia sufficientemente resistente in modo che tali fori o maglie non possano essere notevolmente ampliati senza visibile deteriorazione. Inoltre, il dispositivo d’aerazione non deve poter essere sostituito operando su un
+alla condizione che le dimensioni dei fori e delle maglie siano
+rispettate e che il materiale impiegato sia sufficientemente resistente in modo che tali fori o maglie non possano essere notevolmente ampliati senza visibile deteriorazione. Inoltre, il dispositivo d’aerazione non deve poter essere sostituito operando su un
 solo lato del copertone.
 f)29 L’apertura di aerazione può essere provvista di un dispositivo di
 protezione. Quest’ultimo sarà fissato al copertone in modo che sia
-possibile il controllo doganale dell’apertura. Esso è fissato al copertone a una distanza di almeno 5 cm dalla griglia dell’apertura
-d’aerazione.
-Paragrafo 1 lettera c) - Aperture di scolo
+possibile il controllo doganale dell’apertura. Esso è fissato al
+copertone a una distanza di almeno 5 cm dalla griglia dell’apertura d’aerazione.
+Paragrafo 1 lettera c) – Aperture di scolo
 4.2.1.c)-2
 
 27
 28
 29
-
-44
 
 a)
 
@@ -1475,9 +1502,8 @@ Per principio, le stesse dovranno avere un’apertura di al massimo 35 mm.
 
 b)
 
-Le aperture che permettono l’accesso diretto alle merci saranno munite dei dispositivi prescritti per le aperture
-d’aerazione, menzionati alla lettera b) della nota esplicativa
-4.2.1.c)-1.
+Le aperture che permettono l’accesso diretto alle merci saranno munite dei dispositivi prescritti per le aperture d’aerazione,
+menzionati alla lettera b) della nota esplicativa 4.2.1.c)-1.
 
 c)
 
@@ -1494,32 +1520,36 @@ Introdotta dalla mod. adottata dal CF l’11 ago. 1982, in vigore dall’8 mar. 
 Introdotta dalla mod. adottata dal CF il 4 mar. 1985, in vigore dal 18 set. 1985
 (RU 1985 1088).
 
-Contenitori - Conv. del 1972
-
-4.4
+43
 
 0.631.250.112
 
+4.4
+
+Ordinamento generale
+
 Articolo 4
-Paragrafo 3 - Copertoni costituiti da diversi pezzi
+Paragrafo 3 – Copertoni costituiti da diversi pezzi
 
 4.4.3-1
 
 a)
 
-I vari pezzi di un copertone possono essere costituiti da diverse materie, conformemente alle prescrizioni dell’articolo 4,
-paragrafo 2 dell’Allegato 4.
+I vari pezzi di un copertone possono essere costituiti da diverse materie, conformemente alle prescrizioni dell’articolo 4, paragrafo 2 dell’Allegato 4.
 
 b)
 
-La disposizione dei vari pezzi di un copertone può essere effettuata a beneplacito, purché dia sufficienti garanzie di sicurezza e a condizione che la commettitura sia eseguita conformemente alle prescrizioni dell’articolo 4 dell’Allegato 4.
+La disposizione dei vari pezzi di un copertone può essere
+effettuata a beneplacito, purché dia sufficienti garanzie di sicurezza e a condizione che la commettitura sia eseguita conformemente alle prescrizioni dell’articolo 4 dell’Allegato 4.
 
-Paragrafo 6, lettera a) - Contenitori provvisti di copertone con anelli
+Paragrafo 6, lettera a) – Contenitori provvisti di copertone con anelli
 scorrevoli30
 4.4.6.a)-1
 
-Le illustrazioni n. 1, 2 e 3, annesse al presente Allegato, mostrano degli esempi di dispositivi atti a fissare il copertone sul contenitore, risp.
-ad assicurarlo attorno ai montanti angolari del contenitore, il cui impiego è ammesso dalla dogana.
+Le illustrazioni n. 1, 2 e 3, annesse al presente Allegato, mostrano
+degli esempi di dispositivi atti a fissare il copertone sul contenitore,
+risp. ad assicurarlo attorno ai montanti angolari del contenitore, il cui
+impiego è ammesso dalla dogana.
 
 4.4.6.a)-231
 
@@ -1529,7 +1559,8 @@ contenitori (v. illustrazione n. 5 annessa al presente allegato), sempreché
 a)
 
 le barre siano fissate al veicolo a intervalli massimi di 60 cm,
-in modo che non possano essere tolte e riapplicate senza lasciare tracce visibili;
+in modo che non possano essere tolte e riapplicate senza
+lasciare tracce visibili;
 
 b)
 
@@ -1541,17 +1572,23 @@ il copertone sia fissato al contenitore in modo da soddisfare
 rigorosamente alla condizione menzionata alla lettera a)
 dell’articolo uno dell’allegato 4 alla presente Convenzione.
 
-Paragrafo 6, lettera a) i)32 - Contenitori provvisti di copertone con
+Paragrafo 6, lettera a) i)32 – Contenitori provvisti di copertone con
 anelli girevoli
 4.4.6.a)-333
+
+Gli anelli metallici girevoli, ciascuno in una staffa metallica fissata al
+contenitore sono ammessi giusta il presente paragrafo (vedi illustrazione n. 6) alle condizioni che:
+a)
 
 30
 31
 32
 33
 
-Gli anelli metallici girevoli, ciascuno in una staffa metallica fissata al
-contenitore sono ammessi giusta il presente paragrafo (vedi illustrazione n. 6) alle condizioni che:
+44
+
+ciascuna staffa sia fissata al contenitore in modo da non poter
+essere rimossa senza lasciare tracce visibili;
 
 Introdotta dalla mod. adottata dal CF l’11 ago. 1982, in vigore dall’8 mar. 1983
 (RU 1983 336).
@@ -1562,28 +1599,21 @@ Introdotto dalla mod. adottata dal CF il 4 mar. 1985, in vigore dal 18 set. 1985
 Introdotto dalla mod. adottata dal CF il 4 mar. 1985, in vigore dal 18 set. 1985
 (RU 1985 1088).
 
-45
-
-0.631.250.112
-
-Ordinamento generale
-
-a)
-
-ciascuna staffa sia fissata al contenitore in modo da non poter
-essere rimossa senza lasciare tracce visibili;
+Contenitori - Conv. del 1972
 
 b)
+
+0.631.250.112
 
 la molla di ciascuna staffa sia completamente in una campana
 metallica.
 
-Paragrafo 6, lettera b)34 - Copertoni fissati in modo permanente
+Paragrafo 6, lettera b)34 – Copertoni fissati in modo permanente
 4.4.6.b)-135
 
 Se uno o più orli del copertone sono fissati al contenitore in modo permanente, il copertone sarà trattenuto da uno o più nastri di metallo o di
-altro materiale confacente, ancorato al contenitore mediante dispositivi di giunzione rispondenti alle esigenze della lettera a) della
-nota 4.2.1.a) del presente allegato.
+altro materiale confacente, ancorato al contenitore mediante dispositivi di giunzione rispondenti alle esigenze della lettera a) della nota
+4.2.1.a) del presente allegato.
 Paragrafo 836 – Spazi fra gli anelli e gli occhielli
 
 4.4.8-137
@@ -1591,13 +1621,16 @@ Paragrafo 836 – Spazi fra gli anelli e gli occhielli
 Gli spazi di oltre 200 mm ma non superiori a 300 mm sono ammessi
 al di sopra dei montanti, se gli anelli sono incastrati nelle pareti laterali e se gli occhielli sono ovali e sufficientemente piccoli per passare
 proprio sopra gli anelli.
-Paragrafo 938 - Cavi e corde con anima di materia tessile
+Paragrafo 938 – Cavi e corde con anima di materia tessile
 
 4.4.9-139
 
-Sono ammessi anche i cavi con anima di materia tessile avvolta in almeno quattro trefoli40, costituiti esclusivamente da fili d’acciaio ricoprenti interamente l’anima, a condizione che il diametro di detti cavi
-sia di almeno 3 mm (misurato senza l’eventuale guaina di materia plastica trasparente).
-Paragrafo 11 lettera a) i)41 - Raddoppiatura di tensione dei copertoni
+Sono ammessi anche i cavi con anima di materia tessile avvolta in
+almeno quattro trefoli40, costituiti esclusivamente da fili d’acciaio
+ricoprenti interamente l’anima, a condizione che il diametro di detti
+cavi sia di almeno 3 mm (misurato senza l’eventuale guaina di materia
+plastica trasparente).
+Paragrafo 11 lettera a) i)41 – Raddoppiatura di tensione dei copertoni
 
 4.4.11.a)-142
 
@@ -1612,8 +1645,6 @@ Paragrafo 11 lettera a) i)41 - Raddoppiatura di tensione dei copertoni
 40
 41
 42
-
-46
 
 Su numerosi contenitori il copertone è munito, all’esterno, di una raddoppiatura orizzontale provvista di occhielli lungo la parete laterale
 del contenitore. Tali raddoppiature, denominate raddoppiature di tensione, sono destinate a consentire di tendere il copertone mediante
@@ -1638,9 +1669,11 @@ dall’8 mar. 1983 (RU 1983 336).
 Originario 4.4.10.a)-1. Introdotto dalla mod. adottata dal CF l’11 ago. 1982, in vigore
 dall’8 mar. 1983 (RU 1983 336).
 
-Contenitori - Conv. del 1972
+45
 
 0.631.250.112
+
+Ordinamento generale
 
 Siffatte raddoppiature sono state utilizzate per celare degli intagli praticati orizzontalmente nei copertoni e che permettevano di accedere
 illecitamente alle merci trasportate nel contenitore. Si raccomanda
@@ -1656,7 +1689,7 @@ piccole raddoppiature singole, provviste ognuna di un occhiello, fissate sulla f
 intervalli che consentono di tendere il copertone in modo soddisfacente.
 
 Un’altra soluzione, possibile in certi casi, consiste nell’evitare l’impiego delle raddoppiature di tensione sui copertoni.
-Paragrafo 11 lettera a) iii)43 - Corregge di copertoni
+Paragrafo 11 lettera a) iii)43 – Corregge di copertoni
 4.4.11.a)-244 Le seguenti materie sono reputate atte alla fabbricazione di corregge:
 a)
 
@@ -1664,7 +1697,8 @@ cuoio;
 
 b)45 materie tessili non estensibili, compreso il tessuto plastificato
 o gommato, a condizione che non possano essere saldate o ricongiunte dopo la loro rottura senza lasciare tracce visibili.
-Inoltre la materia plastica di copertura delle corregge dovrà essere trasparente e la sua superficie liscia.
+Inoltre la materia plastica di copertura delle corregge dovrà
+essere trasparente e la sua superficie liscia.
 4.4.11.a)-346
 
 Il dispositivo riprodotto nell’illustrazione n. 3 del presente Allegato è
@@ -1678,19 +1712,22 @@ Allegato 5
 
 5.1
 
-Paragrafo 1 - Ammissione di contenitori abbinati, provvisti di copertoni
+Paragrafo 1 – Ammissione di contenitori abbinati, provvisti
+di copertoni
 
 5.1-1
 
 Se due contenitori provvisti di copertoni, ammessi per il trasporto di
 merci sotto chiusura doganale, sono riuniti in un unico contenitore
 munito di un solo copertone, il quale adempie le condizioni per il trasporto sotto chiusura doganale, non si esigerà per detto contenitore
-abbinato nè un certificato d’ammissione particolare, nè una targa
+abbinato né un certificato d’ammissione particolare, né una targa
 d’ammissione particolare.
 
 43
 44
 45
+46
+
 46
 
 Originario par. 10 lett. c).
@@ -1700,33 +1737,31 @@ Nuovo testo giusta la mod. adottata dal CF l’11 ago. 1982, in vigore dall’8 
 Originario 4.4.10.c)-2. Aggiornato giusta la mod. adottata dal CF il 13 mar. 1995,
 in vigore dal 10 giu. 1995 (RU 1997 738).
 
+Contenitori - Conv. del 1972
+
+0.631.250.112
+Illustrazione n. 1
+
+Dispositivo per fissare il copertone sul contenitore
+Il dispositivo illustrato qui appresso è conforme alle prescrizioni dell’articolo 4 paragrafo 6 lettera a) dell’Allegato 4.
+
 47
 
 0.631.250.112
 
 Ordinamento generale
 
-Illustrazione n. 1
+Illustrazione n. 2
 
-Dispositivo per fissare il copertone sul contenitore
-Il dispositivo illustrato qui appresso è conforme alle prescrizioni dell’articolo 4 paragrafo 6 lettera a) dell’Allegato 4.
+Dispositivo per fissare il copertone attorno ai montanti d’angolo
+Il dispositivo illustrato qui appresso è conforme alle prescrizioni dell’articolo 4
+capoverso 6 lettera a) dell’Allegato 4.
 
 48
 
 Contenitori - Conv. del 1972
 
 0.631.250.112
-Illustrazione n. 2
-
-Dispositivo per fissare il copertone attorno ai montanti d’angolo
-Il dispositivo illustrato qui appresso è conforme alle prescrizioni dell’articolo 4 capoverso 6 lettera a) dell’Allegato 4.
-
-49
-
-0.631.250.112
-
-Ordinamento generale
-
 Illustrazione n. 347
 
 Altro esempio di un dispositivo per fissare il copertone
@@ -1735,20 +1770,36 @@ dell’articolo 4 paragrafo 6 dell’Allegato 4.
 
 47
 
-50
-
 Aggiornato giusta la mod. adottata dal CF il 13 mar. 1995, in vigore dal 10 giu. 1995
 (RU 1997 738).
 
-Contenitori - Conv. del 1972
+49
 
 0.631.250.112
+
+Ordinamento generale
+
 Illustrazione n. 448
 
 Esempio di cerniera e chiusura doganale per la parte dei contenitori
 calorifughi
 
 48
+
+50
+
+Introdotta dalla mod. adottata dal CF l’11 ago. 1982, in vigore dall’8 mar. 1983
+(RU 1983 336).
+
+Contenitori - Conv. del 1972
+
+0.631.250.112
+Appendice 3
+Illustrazione n. 549
+
+Contenitori provvisti di copertoni od anelli scorrevoli
+
+49
 
 Introdotta dalla mod. adottata dal CF l’11 ago. 1982, in vigore dall’8 mar. 1983
 (RU 1983 336).
@@ -1759,12 +1810,11 @@ Introdotta dalla mod. adottata dal CF l’11 ago. 1982, in vigore dall’8 mar. 
 
 Ordinamento generale
 
-Appendice 3
-Illustrazione n. 549
+Illustrazione n. 650
 
-Contenitori provvisti di copertoni od anelli scorrevoli
+Esempio di anello metallico girevole (modello «D»)
 
-49
+50
 
 52
 
@@ -1774,21 +1824,6 @@ Introdotta dalla mod. adottata dal CF l’11 ago. 1982, in vigore dall’8 mar. 
 Contenitori - Conv. del 1972
 
 0.631.250.112
-Illustrazione n. 650
-
-Esempio di anello metallico girevole (modello «D»)
-
-50
-
-Introdotta dalla mod. adottata dal CF l’11 ago. 1982, in vigore dall’8 mar. 1983
-(RU 1983 336).
-
-53
-
-0.631.250.112
-
-Ordinamento generale
-
 Illustrazione n. 751
 
 Esempio di una cerniera che non ha bisogno
@@ -1799,14 +1834,14 @@ d’arresto senza lasciare tracce visibili, anche se il perno non protetto è st
 
 51
 
-54
-
 Introdotta dalla mod. adottata dal CF il 13 mar. 1995, in vigore dal 10 giu. 1995
 (RU 1997 738).
 
+53
+
 0.631.250.112
 
-Contenitori - Conv. del 1972
+Ordinamento generale
 
 Illustrazione n. 852
 
@@ -1815,16 +1850,10 @@ della porta isolata
 
 52
 
+54
+
 Introdotta dalla mod. adottata dal CF il 13 mar. 1995, in vigore dal 10 giu. 1995
 (RU 1997 738).
-
-55
-
-0.631.250.112
-
-56
-
-Ordinamento generale
 
 Contenitori - Conv. del 1972
 
@@ -1851,8 +1880,7 @@ Art. 5
 1. Il consiglio di cooperazione doganale convoca il Comitato, in date stabilite da
 quest’ultimo, ma almeno una volta per biennio nonché su richiesta delle amministrazioni competenti di almeno cinque Parti Contraenti.53 Esso trasmette il progetto
 dell’ordine del giorno alle amministrazioni competenti delle Parti Contraenti e agli
-Stati menzionati all’articolo 18 della presente Convenzione, che non sono Parti
-Contraenti, almeno sei settimane prima dell’inizio della sessione del Comitato.
+Stati menzionati all’articolo 18 della presente Convenzione, che non sono Parti Contraenti, almeno sei settimane prima dell’inizio della sessione del Comitato.
 2. Su decisione del Comitato, presa in virtù delle disposizioni del paragrafo 2
 dell’articolo 1 del presente Regolamento, il Consiglio di cooperazione doganale
 invita le amministrazioni competenti degli Stati menzionati all’articolo 18 della
@@ -1863,7 +1891,7 @@ presente Convenzione, che non sono Parti Contraenti, nonché le organizzazioni
 Nuovo testo giusta la mod. adottata dal CF il 4 mar. 1985, in vigore dal 18 set. 1985
 (RU 1985 1088).
 
-57
+55
 
 0.631.250.112
 
@@ -1882,7 +1910,7 @@ Art. 8
 Se il presente Allegato non prevede disposizioni pertinenti, fa stato il Regolamento
 interno del Consiglio di cooperazione doganale, salvo che il Comitato decida diversamente.
 
-58
+56
 
 Contenitori - Conv. del 1972
 
@@ -1907,13 +1935,13 @@ Contraenti riconoscono che la soppressione di tutti i documenti doganali e di qu
 Convenzione e dichiarano di voler intensificare gli sforzi per giungere a tale risultato.
 (Seguono le firme)
 
-59
+57
 
 0.631.250.112
 
 Ordinamento generale
 
-Campo di applicazione della convenzione il 9 giugno 2004
+Campo d'applicazione il 9 febbraio 200754
 Stati partecipanti
 
 Ratifica
@@ -1922,26 +1950,31 @@ Dichiarazione di
 successione (S)
 
 Algeria
+Armenia
 Australia
 Austria
+Azerbaigian*
 Belarus*
 Bulgaria
 Canada
+Ceca, Repubblica
 Cina
-Hong Konga
+Hong Kong
 Corea (Sud)
 Cuba*
 Finlandia
 Georgia
 Indonesia
+Kazakstan
+Liberia
 Lituania
 Marocco
+Montenegro
 Nuova Zelanda*
 Polonia
-Repubblica Ceca
-Romania
+Romania*
 Russia*
-Serbia e Montenegro
+Serbia
 Slovacchia
 Spagna*
 Stati Uniti
@@ -1949,15 +1982,16 @@ Svizzera*
 Trinidad e Tobago
 Turchia*
 Ucraina*
-Ungheria
-Uzbekistan
 
 14 dicembre
+9 giugno
 10 novembre
 17 giugno
+17 gennaio
 1° settembre
 22 febbraio
 10 dicembre
+2 giugno
 22 gennaio
 6 giugno
 19 ottobre
@@ -1965,11 +1999,13 @@ Uzbekistan
 22 febbraio
 2 giugno
 11 ottobre
+25 gennaio
+16 settembre
 27 marzo
 14 agosto
+23 ottobre
 20 dicembre
 29 aprile
-2 giugno
 6 marzo
 23 agosto
 6 settembre
@@ -1980,23 +2016,22 @@ Uzbekistan
 23 marzo
 13 luglio
 1° settembre
-12 dicembre
-27 novembre
 
-*
+54
 
-a
-
-60
+58
 
 Entrata in vigore
 
 1978 A
+2006 A
 1975 A
 1977
+2005 A
 1976
 1977
 1975
+1993 S
 1986 A
 1997
 1984
@@ -2004,11 +2039,13 @@ Entrata in vigore
 1983
 1999 A
 1989 A
+2005 A
+2005 A
 2002 A
 1990 A
+2006
 1974 A
 1982
-1993 S
 1975
 1976
 2001 A
@@ -2019,15 +2056,16 @@ Entrata in vigore
 1990 A
 1994
 1976
-1973
-1996 A
 
 14 giugno
+9 dicembre
 10 maggio
 17 dicembre
+17 luglio
 1° marzo
 22 agosto
 10 giugno
+1° gennaio
 22 luglio
 1° luglio
 19 aprile
@@ -2035,11 +2073,13 @@ Entrata in vigore
 22 agosto
 2 dicembre
 11 aprile
+25 luglio
+16 marzo
 27 settembre
 14 febbraio
+3 giugno
 6 dicembre
 29 ottobre
-1° gennaio
 6 dicembre
 23 febbraio
 6 marzo
@@ -2050,15 +2090,19 @@ Entrata in vigore
 23 settembre
 13 gennaio
 1° marzo
-6 dicembre
-27 maggio
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 1979
+2006
 1976
 1977
+2005
 1977
 1977
 1976
+1993
 1986
 1997
 1985
@@ -2066,11 +2110,13 @@ Entrata in vigore
 1983
 1999
 1990
+2005
+2006
 2002
 1991
+2006
 1975
 1982
-1993
 1975
 1977
 2002
@@ -2081,29 +2127,48 @@ Entrata in vigore
 1990
 1995
 1977
-1975
-1997
 
-Riserve e dichiarazioni, vedi qui appresso.
-Le Riserve e dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della
-Svizzera. I testi francesi e inglesi si possono consultare sul Sito Internet
-dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ od ottenere presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
-3003 Berna.
-Fino al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione
-d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una
-Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtú della
-dichiarazione cinese del 20 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong
-dal 1° lug. 1997.
+0.631.250.112
 
 Contenitori - Conv. del 1972
 
-0.631.250.112
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Ungheria
+Uzbekistan
+
+12 dicembre
+27 novembre
+
+*
+
+Entrata in vigore
+
+1973
+1996 A
+
+6 dicembre
+27 maggio
+
+1975
+1997
+
+Riserve e dichiarazioni.
+Le Riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate
+nella RU. I testi francesi e inglesi si possono consultare sul sito Internet
+dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ od ottenere presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
+3003 Berna.
 
 Riserve e dichiarazioni
 Svizzera
 
-54
+55
 
 a)
 
@@ -2112,21 +2177,19 @@ procedura dell’articolo 6 della Convenzione;
 
 b)
 
-L’impiego in traffico interno dei contenitori in ammissione temporanea
-giusta l’articolo 9 della Convenzione, è permesso alle due condizioni enunciate nell’allegato 3;
+L’impiego in traffico interno dei contenitori in ammissione temporanea giusta l’articolo 9 della Convenzione, è permesso alle due condizioni enunciate
+nell’allegato 3;
 
 c)
 
-La Convenzione estende i propri effetti al Principato del Liechtenstein54
-fintanto che questo rimarrà vincolato alla Svizzera da un trattato d’unione
-doganale.
+La Convenzione estende i propri effetti al Principato del Liechtenstein55 fintanto che questo rimarrà vincolato alla Svizzera da un trattato d’unione doganale.
 
 RS 0.631.112.514
 
-61
+59
 
 0.631.250.112
 
-62
+60
 
 Ordinamento generale
