@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/502"
 title: "Verordnung des UVEK vom 28. Juni 2005 über die Fachbewilligung für die Verwendung von Pflanzenschutzmitteln in speziellen Bereichen (VFB-SB)"
 short: "VFB-SB"
 lang: "de"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/502/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-502-20050801-de-pdf-a.pdf"
+version: "2007-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/502/20070215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-502-20070215-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des UVEK
 über die Fachbewilligung für die Verwendung
 von Pflanzenschutzmitteln in speziellen Bereichen
 (VFB-SB)
-vom 28. Juni 2005 (Stand am 26. Juli 2005)
+vom 28. Juni 2005 (Stand am 13. Februar 2007)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK),
@@ -86,9 +86,9 @@ Ausbildungsabschlüsse von Schulen und Berufsbildungsinstitutionen
 1 Ein bestimmter Ausbildungsabschluss gilt als einer Fachbewilligung gleichwertig,
 
 wenn er den Anforderungen dieser Verordnung entspricht.
-2 Das Bundesamt für Umwelt, Wald und Landschaft (BUWAL) entscheidet über die
+2 Das Bundesamt für Umwelt (BAFU)3 entscheidet über die Gleichwertigkeit auf
 
-Gleichwertigkeit auf Gesuch einer Schule oder einer Berufsbildungseinrichtung.
+Gesuch einer Schule oder einer Berufsbildungseinrichtung.
 3 Dem Gesuch müssen der Lehrplan und das Prüfungsreglement beiliegen.
 4 Der Ausweis über den Abschluss einer als gleichwertig anerkannten Ausbildung
 
@@ -110,7 +110,13 @@ Gleichgestellte Fachbewilligungen
 Fachbewilligungen aus Mitgliedstaaten der Europäischen Union (EU) und der Europäischen Freihandelsassoziation (EFTA) sind schweizerischen Fachbewilligungen
 gleichgestellt.
 
+3
+
 2
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Anpassung
+wurde im ganzen Text vorgenommen.
 
 Fachbewilligung für die Verwendung
 von Pflanzenschutzmitteln in speziellen Bereichen
@@ -141,7 +147,7 @@ Sie führt eine Prüfungsstatistik.
 
 d.
 
-Sie erstattet dem BUWAL jährlich Bericht.
+Sie erstattet dem BAFU jährlich Bericht.
 
 e.
 
@@ -178,9 +184,9 @@ Sie führen ein nicht öffentliches Verzeichnis über die von ihnen ausgestellte
 
 Art. 9
 
-BUWAL
+BAFU
 
-Das BUWAL hat folgende Aufgaben und Befugnisse:
+Das BAFU hat folgende Aufgaben und Befugnisse:
 a.
 
 Es bestellt einen Fachbewilligungsausschuss.
@@ -220,7 +226,7 @@ Fachbewilligungsausschuss
 und Organisationen vertreten:
 a.
 
-das BUWAL;
+das BAFU;
 
 b.
 
@@ -259,28 +265,30 @@ j.
 
 die Schweizerische Gesellschaft für Chemische Industrie.
 
-2 Das BUWAL führt den Vorsitz.
-3 Der Fachbewilligungsausschuss berät das BUWAL in Fragen des Vollzugs dieser
+2 Das BAFU führt den Vorsitz.
+3 Der Fachbewilligungsausschuss berät das BAFU in Fragen des Vollzugs dieser
 
 Verordnung.
 
 5. Abschnitt: Gebühren
 Art. 11
 1 Die Gebühren für die Fachprüfungen richten sich nach Anhang 2 Ziffer 6.
-2 Für die Gebühren des BUWAL für den Vollzug dieser Verordnung gilt die Chemi-
+2 Für die Gebühren des BAFU für den Vollzug dieser Verordnung gilt die Chemika-
 
-kaliengebührenverordnung vom 18. Mai 20053.
+liengebührenverordnung vom 18. Mai 20054.
 
-6. Abschnitt: Beschwerden
-Art. 12
-Gegen Verfügungen nach dieser Verordnung kann bei der Rekurskommission für
-Chemikalien Beschwerde erhoben werden.
+6. Abschnitt: ...
+Art. 125
 
-3
+4
+5
 
 4
 
 SR 813.153.1
+Aufgehoben durch Ziff. I 2 der V des UVEK vom 26. Jan. 2007 über die Änderung von
+Verordnungen im Zusammenhang mit der Neuregelung der Bundesrechtspflege
+(AS 2007 357).
 
 Fachbewilligung für die Verwendung
 von Pflanzenschutzmitteln in speziellen Bereichen
@@ -804,21 +812,20 @@ der Prüfung zu bezahlen.
 der Anmeldefrist mitgeteilt, ob die Prüfung durchgeführt wird. Zusammen mit dieser
 Mitteilung wird ihnen das Reglement über die Fachprüfungen zugestellt.
 
+12
+
+Fachbewilligung für die Verwendung
+von Pflanzenschutzmitteln in speziellen Bereichen
+
 6
+
+814.812.35
 
 Gebühr
 
 1 Die Gebühr für die Prüfung beträgt je nach Aufwand 100–500 Franken. Sie darf
 
 höchstens kostendeckend sein.
-
-12
-
-Fachbewilligung für die Verwendung
-von Pflanzenschutzmitteln in speziellen Bereichen
-
-814.812.35
-
 2 In begründeten Fällen kann die Gebühr ganz oder teilweise zurückerstattet werden.
 
 7
@@ -871,18 +878,19 @@ Examinatoren zu täuschen versuchen, von der Prüfung aus.
 
 2 In diesem Fall gilt die Prüfung als nicht bestanden.
 
-12
-
-Ausstellen der Fachbewilligung
-
-Nach Bestehen der Prüfung wird der geprüften Person eine Fachbewilligung ausgestellt.
 13
 
 814.812.35
 
-13
+12
 
 Schutz des ökologischen Gleichgewichts
+
+Ausstellen der Fachbewilligung
+
+Nach Bestehen der Prüfung wird der geprüften Person eine Fachbewilligung ausgestellt.
+
+13
 
 Recht auf Einsicht
 
