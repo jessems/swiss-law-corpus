@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/501"
 title: "Ordinanza del DATEC del 28 giugno 2005 concernente l'autorizzazione speciale per l'impiego di prodotti fitosanitari nell'agricoltura, nell'orticoltura e nel giardinaggio (OASAOG)"
 short: "OASAOG"
 lang: "it"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/501/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-501-20050801-it-pdf-a.pdf"
+version: "2007-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/501/20070215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-501-20070215-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’autorizzazione speciale
 per l’impiego di prodotti fitosanitari nell’agricoltura,
 nell’orticoltura e nel giardinaggio
 (OASAOG)
-del 28 giugno 2005 (Stato 26 luglio 2005)
+del 28 giugno 2005 (Stato 13 febbraio 2007)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
 delle comunicazioni (DATEC),
@@ -93,10 +93,9 @@ Diplomi rilasciati da scuole e istituti di formazione professionale
 1 Un determinato diploma è considerato equivalente a un’autorizzazione speciale se è
 
 conforme ai requisiti definiti nella presente ordinanza.
-2 L’Ufficio federale dell’ambiente, delle foreste e del paesaggio (UFAFP) decide in
+2 L’Ufficio federale dell’ambiente (UFAM) 3 decide in merito all’equivalenza dei
 
-merito all’equivalenza dei diplomi su domanda di una scuola o di un istituto di
-formazione professionale.
+diplomi su domanda di una scuola o di un istituto di formazione professionale.
 3 Alla domanda devono essere allegati il piano di studi e il regolamento d’esame.
 4 Il certificato di diploma relativo a una formazione riconosciuta come equivalente ha
 
@@ -120,7 +119,13 @@ Le autorizzazioni speciali rilasciate in Stati membri dell’Unione europea (UE)
 dell’Associazione europea di libero scambio (AELS) sono equiparate a quelle emesse
 in Svizzera.
 
+3
+
 2
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
+modifica è stato tenuto conto in tutto il presente testo.
 
 Autorizzazione speciale per l’impiego di prodotti fitosanitari
 nell’agricoltura, nell’orticoltura e nel giardinaggio
@@ -158,7 +163,7 @@ tengono una statistica degli esami;
 
 d.
 
-redigono un rapporto annuale destinato all’UFAFP;
+redigono un rapporto annuale destinato all’UFAM;
 
 e.
 
@@ -195,9 +200,9 @@ tengono un elenco non pubblico delle autorizzazioni speciali da essi rilasciate.
 
 Art. 9
 
-UFAFP
+UFAM
 
-L’UFAFP ha i seguenti compiti e le seguenti attribuzioni:
+L’UFAM ha i seguenti compiti e le seguenti attribuzioni:
 a.
 
 nomina una commissione per il rilascio delle autorizzazioni speciali;
@@ -239,7 +244,7 @@ Commissione per il rilascio delle autorizzazioni speciali
 seguenti uffici amministrativi e le seguenti organizzazioni:
 a.
 
-l’UFAFP;
+l’UFAM;
 
 b.
 
@@ -269,29 +274,30 @@ h.
 
 la Società svizzera delle industrie chimiche.
 
-2 L’UFAFP presiede la commissione.
+2 L’UFAM presiede la commissione.
 3 La commissione per il rilascio delle autorizzazioni speciali fornisce consulenza
 
-all’UFAFP per le questioni concernenti l’esecuzione della presente ordinanza.
+all’UFAM per le questioni concernenti l’esecuzione della presente ordinanza.
 
 Sezione 5: Tasse, emolumenti
 Art. 11
 1 Le tasse d’iscrizione agli esami tecnici sono disciplinate nell’allegato 2 numero 6.
-2 Gli emolumenti riscossi dall’UFAFP per l’esecuzione della presente ordinanza sono
-
+2 Gli emolumenti riscossi dall’UFAM per l’esecuzione della presente ordinanza sono
 disciplinati nell’ordinanza del 18 maggio 20053 sugli emolumenti in materia di
 prodotti chimici.
 
-Sezione 6: Ricorsi
-Art. 12
-Contro le decisioni secondo la presente ordinanza può essere interposto ricorso alla
-Commissione di ricorso in materia di prodotti chimici.
+Sezione 6: ...
+Art. 124
 
 3
+4
 
 4
 
 RS 813.153.1
+Abrogato dal n. I 1 dell'O del DATEC del 26 gen. 2007 concernente la modifica di
+ordinanze in relazione con la riforma dell’organizzazione giudiziaria federale
+(RU 2007 357).
 
 Autorizzazione speciale per l’impiego di prodotti fitosanitari
 nell’agricoltura, nell’orticoltura e nel giardinaggio
