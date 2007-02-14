@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/503"
 title: "Verordnung des UVEK vom 28. Juni 2005 über die Fachbewilligung für die Verwendung von Pflanzenschutzmitteln in der Waldwirtschaft (VFB-W)"
 short: "VFB-W"
 lang: "de"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/503/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-503-20050801-de-pdf-a.pdf"
+version: "2007-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/503/20070215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-503-20070215-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von Pflanzenschutzmitteln in der Waldwirtschaft
 814.812.36
 
 (VFB-W)
-vom 28. Juni 2005 (Stand am 26. Juli 2005)
+vom 28. Juni 2005 (Stand am 13. Februar 2007)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK),
@@ -96,9 +96,9 @@ Ausbildungsabschlüsse von Schulen und Berufsbildungsinstitutionen
 1 Ein bestimmter Ausbildungsabschluss gilt als einer Fachbewilligung gleichwertig,
 
 wenn er den Anforderungen dieser Verordnung entspricht.
-2 Das Bundesamt für Umwelt, Wald und Landschaft (BUWAL) entscheidet über die
+2 Das Bundesamt für Umwelt (BAFU)3 entscheidet über die Gleichwertigkeit auf
 
-Gleichwertigkeit auf Gesuch einer Schule oder einer Berufsbildungseinrichtung.
+Gesuch einer Schule oder einer Berufsbildungseinrichtung.
 3 Dem Gesuch müssen der Lehrplan und das Prüfungsreglement beiliegen.
 4 Der Ausweis über den Abschluss einer als gleichwertig anerkannten Ausbildung
 
@@ -121,6 +121,19 @@ Gleichgestellte Fachbewilligungen
 Fachbewilligungen aus Mitgliedstaaten der Europäischen Union (EU) und der Europäischen Freihandelsassoziation (EFTA) sind schweizerischen Fachbewilligungen
 gleichgestellt.
 
+3
+
+2
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Anpassung
+wurde im ganzen Text vorgenommen.
+
+Fachbewilligung für die Verwendung
+von Pflanzenschutzmitteln in der Waldwirtschaft
+
+814.812.36
+
 4. Abschnitt: Aufgaben der zuständigen Stellen
 Art. 7
 
@@ -129,9 +142,6 @@ Trägerschaft
 1 Die Trägerschaft für die Organisation von Fachprüfungen nach dieser Verordnung
 
 besteht aus:
-
-2
-
 a.
 
 dem Bildungszentrum Wald Lyss;
@@ -139,11 +149,6 @@ dem Bildungszentrum Wald Lyss;
 b.
 
 dem Bildungszentrum Wald Maienfeld.
-
-Fachbewilligung für die Verwendung
-von Pflanzenschutzmitteln in der Waldwirtschaft
-
-814.812.36
 
 2 Sie hat namentlich folgende Aufgaben:
 
@@ -161,7 +166,7 @@ Sie führt eine Prüfungsstatistik.
 
 d.
 
-Sie erstattet dem BUWAL jährlich Bericht.
+Sie erstattet dem BAFU jährlich Bericht.
 
 e.
 
@@ -198,9 +203,9 @@ Sie führen ein nicht öffentliches Verzeichnis über die von ihnen ausgestellte
 
 Art. 9
 
-BUWAL
+BAFU
 
-Das BUWAL hat folgende Aufgaben und Befugnisse:
+Das BAFU hat folgende Aufgaben und Befugnisse:
 a.
 
 Es bestellt einen Fachbewilligungsausschuss.
@@ -216,6 +221,12 @@ Es führt ein Verzeichnis der von der Trägerschaft bezeichneten Prüfungsstelle
 d.
 
 Es entscheidet über Gesuche um Anerkennung gleichwertiger Ausbildungsabschlüsse und führt ein Verzeichnis der als gleichwertig anerkannten Ausbildungsabschlüsse.
+
+3
+
+814.812.36
+
+Schutz des ökologischen Gleichgewichts
 
 e.
 
@@ -235,16 +246,11 @@ Fachbewilligungsausschuss
 und Organisationen vertreten:
 a.
 
-das BUWAL;
+das BAFU;
 
 b.
 
 das Bundesamt für Gesundheit;
-3
-
-814.812.36
-
-Schutz des ökologischen Gleichgewichts
 
 c.
 
@@ -286,24 +292,19 @@ l.
 
 die Waldwirtschaft Schweiz.
 
-2 Das BUWAL führt den Vorsitz.
-3 Der Fachbewilligungsausschuss berät das BUWAL in Fragen des Vollzugs dieser
+2 Das BAFU führt den Vorsitz.
+3 Der Fachbewilligungsausschuss berät das BAFU in Fragen des Vollzugs dieser
 
 Verordnung.
 
 5. Abschnitt: Gebühren
 Art. 11
 1 Die Gebühren für die Fachprüfungen richten sich nach Anhang 2 Ziffer 6.
-2 Für die Gebühren des BUWAL für den Vollzug dieser Verordnung gilt die Chemi-
+2 Für die Gebühren des BAFU für den Vollzug dieser Verordnung gilt die Chemika-
 
-kaliengebührenverordnung vom 18. Mai 20053.
+liengebührenverordnung vom 18. Mai 20054.
 
-6. Abschnitt: Beschwerden
-Art. 12
-Gegen Verfügungen nach dieser Verordnung kann bei der Rekurskommission für
-Chemikalien Beschwerde erhoben werden.
-
-3
+4
 
 4
 
@@ -314,9 +315,18 @@ von Pflanzenschutzmitteln in der Waldwirtschaft
 
 814.812.36
 
+6. Abschnitt: ...
+Art. 125
+
 7. Abschnitt: Inkrafttreten
 Art. 13
 Diese Verordnung tritt am 1. August 2005 in Kraft.
+
+5
+
+Aufgehoben durch Ziff. I 3 der V des UVEK vom 26. Jan. 2007 über die Änderung von
+Verordnungen im Zusammenhang mit der Neuregelung der Bundesrechtspflege
+(AS 2007 357).
 
 5
 

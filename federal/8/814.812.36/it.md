@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/503"
 title: "Ordinanza del DATEC del 28 giugno 2005 concernente l'autorizzazione speciale per l'impiego di prodotti fitosanitari nell'economia forestale (OASEF)"
 short: "OASEF"
 lang: "it"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/503/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-503-20050801-it-pdf-a.pdf"
+version: "2007-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/503/20070215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-503-20070215-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DATEC
 concernente l’autorizzazione speciale
 per l’impiego di prodotti fitosanitari nell’economia forestale
 (OASEF)
-del 28 giugno 2005 (Stato 26 luglio 2005)
+del 28 giugno 2005 (Stato 13 febbraio 2007)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
 delle comunicazioni (DATEC),
@@ -98,10 +98,9 @@ Diplomi rilasciati da scuole e istituti di formazione professionale
 1 Un determinato diploma è considerato equivalente a un’autorizzazione speciale se è
 
 conforme ai requisiti definiti nella presente ordinanza.
-2 L’Ufficio federale dell’ambiente, delle foreste e del paesaggio (UFAFP) decide in
+2 L’Ufficio federale dell’ambiente (UFAM) 1 decide in merito all’equivalenza dei
 
-merito all’equivalenza dei diplomi su domanda di una scuola o di un istituto di
-formazione professionale.
+diplomi su domanda di una scuola o di un istituto di formazione professionale.
 3 Alla domanda devono essere allegati il piano di studi e il regolamento d’esame.
 4 Il certificato di diploma relativo a una formazione riconosciuta come equivalente ha
 
@@ -117,20 +116,26 @@ validità.
 2 Gli esami riconosciuti secondo il diritto anteriore come equivalenti a un’autorizzazione speciale hanno valore di autorizzazione speciale secondo la presente
 ordinanza.
 
+1
+
+2
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
+modifica è stato tenuto conto in tutto il presente testo.
+
+Autorizzazione speciale
+per l’impiego di prodotti fitosanitari nell’economia forestale
+
 Art. 6
+
+814.812.36
 
 Autorizzazioni speciali equiparate
 
 Le autorizzazioni speciali rilasciate in Stati membri dell’Unione europea (UE) e
 dell’Associazione europea di libero scambio (AELS) sono equiparate a quelle emesse
 in Svizzera.
-
-2
-
-Autorizzazione speciale
-per l’impiego di prodotti fitosanitari nell’economia forestale
-
-814.812.36
 
 Sezione 4: Compiti degli organi competenti
 Art. 7
@@ -164,7 +169,7 @@ tiene una statistica degli esami;
 
 d.
 
-redige un rapporto annuale destinato all’UFAFP;
+redige un rapporto annuale destinato all’UFAM;
 
 e.
 
@@ -201,9 +206,9 @@ tengono un elenco non pubblico delle autorizzazioni speciali da essi rilasciate.
 
 Art. 9
 
-UFAFP
+UFAM
 
-L’UFAFP ha i seguenti compiti e le seguenti attribuzioni:
+L’UFAM ha i seguenti compiti e le seguenti attribuzioni:
 a.
 
 nomina una commissione per il rilascio delle autorizzazioni speciali;
@@ -220,6 +225,11 @@ d.
 
 decide in merito alle domande di riconoscimento di diplomi equivalenti e
 tiene un elenco dei diplomi riconosciuti come equivalenti;
+3
+
+814.812.36
+
+Protezione dell'equilibrio ecologico
 
 e.
 
@@ -231,12 +241,7 @@ f.
 
 definisce un modello per l’autorizzazione speciale.
 
-3
-
-814.812.36
 Art. 10
-
-Protezione dell'equilibrio ecologico
 
 Commissione per il rilascio delle autorizzazioni speciali
 
@@ -245,7 +250,7 @@ Commissione per il rilascio delle autorizzazioni speciali
 seguenti uffici amministrativi e le seguenti organizzazioni:
 a.
 
-l’UFAFP;
+l’UFAM;
 
 b.
 
@@ -291,23 +296,17 @@ l.
 
 Economia forestale associazione svizzera.
 
-2 L’UFAFP presiede la commissione.
+2 L’UFAM presiede la commissione.
 3 La commissione per il rilascio delle autorizzazioni speciali fornisce consulenza
 
-all’UFAFP per le questioni concernenti l’esecuzione della presente ordinanza.
+all’UFAM per le questioni concernenti l’esecuzione della presente ordinanza.
 
 Sezione 5: Tasse, emolumenti
 Art. 11
 1 Le tasse d’iscrizione agli esami tecnici sono disciplinate nell’allegato 2 numero 6.
-2 Gli emolumenti riscossi dall’UFAFP per l’esecuzione della presente ordinanza sono
-
+2 Gli emolumenti riscossi dall’UFAM per l’esecuzione della presente ordinanza sono
 disciplinati nell’ordinanza del 18 maggio 20053 sugli emolumenti in materia di
 prodotti chimici.
-
-Sezione 6: Ricorsi
-Art. 12
-Contro le decisioni secondo la presente ordinanza può essere interposto ricorso alla
-Commissione di ricorso in materia di prodotti chimici.
 
 3
 
@@ -320,9 +319,18 @@ per l’impiego di prodotti fitosanitari nell’economia forestale
 
 814.812.36
 
+Sezione 6: ...
+Art. 122
+
 Sezione 7: Entrata in vigore
 Art. 13
 La presente ordinanza entra in vigore il 1º agosto 2005.
+
+2
+
+Abrogato dal n. I 3 dell'O del DATEC del 26 gen. 2007 concernente la modifica di
+ordinanze in relazione con la riforma dell’organizzazione giudiziaria federale
+(RU 2007 357).
 
 5
 
