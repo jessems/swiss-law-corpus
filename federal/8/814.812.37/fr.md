@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/504"
 title: "Ordonnance du DETEC du 28 juin 2005 relative au permis pour l'emploi de produits pour la conservation du bois (OPer-B)"
 short: "OPer-B"
 lang: "fr"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/504/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-504-20050801-fr-pdf-a.pdf"
+version: "2007-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/504/20070215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-504-20070215-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ pour la conservation du bois
 814.812.37
 
 (OPer-B)
-du 28 juin 2005 (Etat le 26 juillet 2005)
+du 28 juin 2005 (Etat le 13 février 2007)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication (DETEC),
@@ -93,9 +93,9 @@ formation professionnelle
 1 Un diplôme est considéré comme équivalent à un permis s’il satisfait aux exigen-
 
 ces de la présente ordonnance.
-2 L’Office fédéral de l’environnement, des forêts et du paysage (OFEFP) statue sur
+2 L’Office fédéral de l’environnement (OFEV)3 statue sur cette équivalence à la
 
-cette équivalence à la demande de l’école ou de l’institution de formation professionnelle concernée.
+demande de l’école ou de l’institution de formation professionnelle concernée.
 3 Le plan d’étude et le règlement d’examen doivent être joints à la demande.
 4 Le diplôme attestant une formation reconnue comme équivalente a valeur de per-
 
@@ -129,8 +129,13 @@ Institution responsable
 1 L’institution responsable de l’organisation des examens prévus par la présente or-
 
 donnance est la Haute école d’architecture, de génie civil et du bois.
+3
 
 2
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette modification dans tout le présent texte.
 
 Permis pour l’emploi de produits pour la conservation du bois
 
@@ -152,7 +157,7 @@ c.
 
 d.
 
-remettre un rapport annuel à l’OFEFP;
+remettre un rapport annuel à l’OFEV;
 
 e.
 
@@ -190,9 +195,9 @@ f.
 
 Art. 9
 
-OFEFP
+OFEV
 
-Les tâches et les compétences de l’OFEFP sont les suivantes:
+Les tâches et les compétences de l’OFEV sont les suivantes:
 a.
 
 instituer une commission des permis;
@@ -221,7 +226,7 @@ f.
 
 élaborer un modèle de permis.
 
-Art. 7
+Art. 10
 
 Commission des permis
 
@@ -230,7 +235,7 @@ Commission des permis
 tés dans la commission des permis:
 a.
 
-l’OFEFP;
+l’OFEV;
 
 b.
 
@@ -287,9 +292,8 @@ n.
 
 la Fédération romande des maîtres plâtriers-peintres.
 
-2 L’OFEFP assure la présidence.
-3 La commission des permis conseille l’OFEFP pour les questions d’exécution de la
-
+2 L’OFEV assure la présidence.
+3 La commission des permis conseille l’OFEV pour les questions d’exécution de la
 présente ordonnance.
 
 Section 5
@@ -298,18 +302,16 @@ Emoluments
 
 Art. 11
 1 Les émoluments prélevés pour les examens sont fixés à l’annexe 2, ch. 6.
-2 Les émoluments prélevés par l’OFEFP dans le cadre de l’exécution de la présente
+2 Les émoluments prélevés par l’OFEV dans le cadre de l’exécution de la présente
 
 ordonnance sont fixés dans l’ordonnance du 18 mai 2005 sur les émoluments relatifs
-aux produits chimiques3.
+aux produits chimiques4.
 
 Section 6
 
-Recours
+...
 
-Art. 12
-Les décisions prises en vertu de la présente ordonnance peuvent faire l’objet d’un
-recours auprès de la Commission de recours pour les produits chimiques.
+Art. 125
 
 Section 7
 
@@ -317,11 +319,14 @@ Entrée en vigueur
 
 Art. 13
 La présente ordonnance entre en vigueur le 1er août 2005.
-3
+
+4
+5
 
 4
 
 RS 813.153.1
+Abrogé par le ch. I 4 de l'O du DETEC du 26 janv. 2007 sur la modification d'ordonnances en relation avec la nouvelle procédure fédérale (RO 2007 357).
 
 Permis pour l’emploi de produits pour la conservation du bois
 
