@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/505"
 title: "Ordonnance du DETEC du 28 juin 2005 relative au permis pour l'utilisation de fluides frigorigènes (OPer-Fl)"
 short: "OPer-Fl"
 lang: "fr"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/505/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-505-20050801-fr-pdf-a.pdf"
+version: "2007-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/505/20070215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-505-20070215-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance du DETEC
 relative au permis pour l’utilisation de fluides frigorigènes
 (OPer-Fl)
-du 28 juin 2005 (Etat le 26 juillet 2005)
+du 28 juin 2005 (Etat le 13 février 2007)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication (DETEC),
@@ -81,9 +81,9 @@ formation professionnelle
 1 Un diplôme est considéré comme équivalent à un permis s’il satisfait aux exigen-
 
 ces de la présente ordonnance.
-2 L’Office fédéral de l’environnement, des forêts et du paysage (OFEFP) statue sur
+2 L’Office fédéral de l’environnement (OFEV)2 statue sur cette équivalence à la
 
-cette équivalence à la demande de l’école ou de l’institution de formation professionnelle concernée.
+demande de l’école ou de l’institution de formation professionnelle concernée.
 3 Le plan d’étude et le règlement d’examen doivent être joints à la demande.
 4 Le diplôme attestant une formation reconnue comme équivalente a valeur de per-
 
@@ -121,6 +121,8 @@ donnance est l’Association suisse du froid.
 
 2
 
+2
+
 a.
 
 désigner et surveiller les organes chargés des examens;
@@ -135,12 +137,15 @@ c.
 
 d.
 
-remettre un rapport annuel à l’OFEFP;
+remettre un rapport annuel à l’OFEV;
 
 e.
 
 veiller à ce que soient proposés des cours de préparation aux examens selon
 les besoins.
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette modification dans tout le présent texte.
 
 Permis pour l’utilisation de fluides frigorigènes
 
@@ -177,9 +182,9 @@ f.
 
 Art. 9
 
-OFEFP
+OFEV
 
-Les tâches et les compétences de l’OFEFP sont les suivantes:
+Les tâches et les compétences de l’OFEV sont les suivantes:
 a.
 
 instituer une commission des permis;
@@ -217,7 +222,7 @@ Commission des permis
 tés dans la commission des permis:
 a.
 
-l’OFEFP;
+l’OFEV;
 
 b.
 
@@ -270,9 +275,8 @@ l.
 l’Association suisse des entreprises de chauffage et de ventilation;
 
 m. l’Association des importateurs suisses d’automobiles.
-2 L’OFEFP assure la présidence.
-3 La commission des permis conseille l’OFEFP pour les questions d’exécution de la
-
+2 L’OFEV assure la présidence.
+3 La commission des permis conseille l’OFEV pour les questions d’exécution de la
 présente ordonnance.
 
 Section 5
@@ -281,18 +285,16 @@ Emoluments
 
 Art. 11
 1 Les émoluments prélevés pour les examens sont fixés à l’annexe 2, ch. 6.
-2 Les émoluments prélevés par l’OFEFP dans le cadre de l’exécution de la présente
+2 Les émoluments prélevés par l’OFEV dans le cadre de l’exécution de la présente
 
 ordonnance sont fixés dans l’ordonnance du 18 mai 2005 sur les émoluments relatifs
-aux produits chimiques2.
+aux produits chimiques3.
 
 Section 6
 
-Recours
+...
 
-Art. 12
-Les décisions prises en vertu de la présente ordonnance peuvent faire l’objet d’un
-recours auprès de la Commission de recours pour les produits chimiques.
+Art. 124
 
 Section 7
 
@@ -301,11 +303,13 @@ Entrée en vigueur
 Art. 13
 La présente ordonnance entre en vigueur le 1er août 2005.
 
-2
+3
+4
 
 4
 
 RS 813.153.1
+Abrogé par le ch. I 5 de l'O du DETEC du 26 janv. 2007 sur la modification d'ordonnances en relation avec la nouvelle procédure fédérale (RO 2007 357).
 
 Permis pour l’utilisation de fluides frigorigènes
 

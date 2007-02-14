@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/505"
 title: "Verordnung des UVEK vom 28. Juni 2005 über die Fachbewilligung für den Umgang mit Kältemitteln (VFB-K)"
 short: "VFB-K"
 lang: "de"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/505/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-505-20050801-de-pdf-a.pdf"
+version: "2007-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/505/20070215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-505-20070215-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des UVEK
 über die Fachbewilligung für den Umgang mit Kältemitteln
 (VFB-K)
-vom 28. Juni 2005 (Stand am 26. Juli 2005)
+vom 28. Juni 2005 (Stand am 13. Februar 2007)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK),
@@ -75,9 +75,9 @@ Ausbildungsabschlüsse von Schulen und Berufsbildungsinstitutionen
 1 Ein bestimmter Ausbildungsabschluss gilt als einer Fachbewilligung gleichwertig,
 
 wenn er den Anforderungen dieser Verordnung entspricht.
-2 Das Bundesamt für Umwelt, Wald und Landschaft (BUWAL) entscheidet über die
+2 Das Bundesamt für Umwelt (BAFU)2 entscheidet über die Gleichwertigkeit auf
 
-Gleichwertigkeit auf Gesuch einer Schule oder einer Berufsbildungseinrichtung.
+Gesuch einer Schule oder einer Berufsbildungseinrichtung.
 3 Dem Gesuch müssen der Lehrplan und das Prüfungsreglement beiliegen.
 4 Der Ausweis über den Abschluss einer als gleichwertig anerkannten Ausbildung
 
@@ -109,9 +109,19 @@ Trägerschaft
 1 Die Trägerschaft für die Organisation von Fachprüfungen nach dieser Verordnung
 
 ist der Schweizerische Verein für Kältetechnik.
-2 Sie hat namentlich folgende Aufgaben:
+2
 
 2
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Anpassung
+wurde im ganzen Text vorgenommen.
+
+Fachbewilligung für den Umgang mit Kältemitteln
+
+814.812.38
+
+2 Sie hat namentlich folgende Aufgaben:
 
 a.
 
@@ -121,17 +131,13 @@ b.
 
 Sie koordiniert die Fachprüfungen.
 
-Fachbewilligung für den Umgang mit Kältemitteln
-
-814.812.38
-
 c.
 
 Sie führt eine Prüfungsstatistik.
 
 d.
 
-Sie erstattet dem BUWAL jährlich Bericht.
+Sie erstattet dem BAFU jährlich Bericht.
 
 e.
 
@@ -168,9 +174,9 @@ Sie führen ein nicht öffentliches Verzeichnis über die von ihnen ausgestellte
 
 Art. 9
 
-BUWAL
+BAFU
 
-Das BUWAL hat folgende Aufgaben und Befugnisse:
+Das BAFU hat folgende Aufgaben und Befugnisse:
 a.
 
 Es bestellt einen Fachbewilligungsausschuss.
@@ -205,11 +211,16 @@ Fachbewilligungsausschuss
 und Organisationen vertreten:
 a.
 
-das BUWAL;
+das BAFU;
 
 b.
 
 das Bundesamt für Gesundheit;
+3
+
+814.812.38
+
+Schutz des ökologischen Gleichgewichts
 
 c.
 
@@ -222,11 +233,6 @@ die Schweizerische Unfallversicherungsanstalt;
 e.
 
 das Eidgenössische Büro für Konsumentenfragen;
-3
-
-814.812.38
-
-Schutz des ökologischen Gleichgewichts
 
 f.
 
@@ -257,32 +263,34 @@ l.
 der Verband Schweizerischer Heizungs- und Lüftungsfirmen;
 
 m. die Vereinigung Schweizerischer Automobil-Importeure.
-2 Das BUWAL führt den Vorsitz.
-3 Der Fachbewilligungsausschuss berät das BUWAL in Fragen des Vollzugs dieser
+2 Das BAFU führt den Vorsitz.
+3 Der Fachbewilligungsausschuss berät das BAFU in Fragen des Vollzugs dieser
 
 Verordnung.
 
 5. Abschnitt: Gebühren
 Art. 11
 1 Die Gebühren für die Fachprüfungen richten sich nach Anhang 2 Ziffer 6.
-2 Für die Gebühren des BUWAL für den Vollzug dieser Verordnung gilt die Chemi-
+2 Für die Gebühren des BAFU für den Vollzug dieser Verordnung gilt die Chemika-
 
-kaliengebührenverordnung vom 18. Mai 20052.
+liengebührenverordnung vom 18. Mai 20053.
 
-6. Abschnitt: Beschwerden
-Art. 12
-Gegen Verfügungen nach dieser Verordnung kann bei der Rekurskommission für
-Chemikalien Beschwerde erhoben werden.
+6. Abschnitt: ...
+Art. 124
 
 7. Abschnitt: Inkrafttreten
 Art. 13
 Diese Verordnung tritt am 1. August 2005 in Kraft.
 
-2
+3
+4
 
 4
 
 SR 813.153.1
+Aufgehoben durch Ziff. I 5 der V des UVEK vom 26. Jan. 2007 über die Änderung von
+Verordnungen im Zusammenhang mit der Neuregelung der Bundesrechtspflege
+(AS 2007 357).
 
 Fachbewilligung für den Umgang mit Kältemitteln
 
