@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/501"
 title: "Verordnung des UVEK vom 28. Juni 2005 über die Fachbewilligung für die Verwendung von Pflanzenschutzmitteln in der Landwirtschaft und im Gartenbau (VFB-LG)"
 short: "VFB-LG"
 lang: "de"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/501/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-501-20050801-de-pdf-a.pdf"
+version: "2007-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/501/20070215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-501-20070215-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ und im Gartenbau
 814.812.34
 
 (VFB-LG)
-vom 28. Juni 2005 (Stand am 26. Juli 2005)
+vom 28. Juni 2005 (Stand am 13. Februar 2007)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK),
@@ -93,9 +93,9 @@ Ausbildungsabschlüsse von Schulen und Berufsbildungsinstitutionen
 1 Ein bestimmter Ausbildungsabschluss gilt als einer Fachbewilligung gleichwertig,
 
 wenn er den Anforderungen dieser Verordnung entspricht.
-2 Das Bundesamt für Umwelt, Wald und Landschaft (BUWAL) entscheidet über die
+2 Das Bundesamt für Umwelt (BAFU)3 entscheidet über die Gleichwertigkeit auf
 
-Gleichwertigkeit auf Gesuch einer Schule oder einer Berufsbildungseinrichtung.
+Gesuch einer Schule oder einer Berufsbildungseinrichtung.
 3 Dem Gesuch müssen der Lehrplan und das Prüfungsreglement beiliegen.
 4 Der Ausweis über den Abschluss einer als gleichwertig anerkannten Ausbildung
 
@@ -120,7 +120,13 @@ Gleichgestellte Fachbewilligungen
 Fachbewilligungen aus Mitgliedstaaten der Europäischen Union (EU) und der Europäischen Freihandelsassoziation (EFTA) sind schweizerischen Fachbewilligungen
 gleichgestellt.
 
+3
+
 2
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Anpassung
+wurde im ganzen Text vorgenommen.
 
 Fachbewilligung für die Verwendung von Pflanzenschutzmitteln in der
 Landwirtschaft und im Gartenbau
@@ -159,7 +165,7 @@ Sie führen eine Prüfungsstatistik.
 
 d.
 
-Sie erstatten dem BUWAL jährlich Bericht.
+Sie erstatten dem BAFU jährlich Bericht.
 
 e.
 
@@ -196,9 +202,9 @@ Sie führen ein nicht öffentliches Verzeichnis über die von ihnen ausgestellte
 
 Art. 9
 
-BUWAL
+BAFU
 
-Das BUWAL hat folgende Aufgaben und Befugnisse:
+Das BAFU hat folgende Aufgaben und Befugnisse:
 a.
 
 Es bestellt einen Fachbewilligungsausschuss.
@@ -239,7 +245,7 @@ Fachbewilligungsausschuss
 und Organisationen vertreten:
 a.
 
-das BUWAL;
+das BAFU;
 
 b.
 
@@ -269,28 +275,30 @@ h.
 
 die Schweizerische Gesellschaft für Chemische Industrie.
 
-2 Das BUWAL führt den Vorsitz.
-3 Der Fachbewilligungsausschuss berät das BUWAL in Fragen des Vollzugs dieser
+2 Das BAFU führt den Vorsitz.
+3 Der Fachbewilligungsausschuss berät das BAFU in Fragen des Vollzugs dieser
 
 Verordnung.
 
 5. Abschnitt: Gebühren
 Art. 11
 1 Die Gebühren für die Fachprüfungen richten sich nach Anhang 2 Ziffer 6.
-2 Für die Gebühren des BUWAL für den Vollzug dieser Verordnung gilt die Chemi-
+2 Für die Gebühren des BAFU für den Vollzug dieser Verordnung gilt die Chemika-
 
-kaliengebührenverordnung vom 18. Mai 20053.
+liengebührenverordnung vom 18. Mai 20054.
 
-6. Abschnitt: Beschwerden
-Art. 12
-Gegen Verfügungen nach dieser Verordnung kann bei der Rekurskommission für
-Chemikalien Beschwerde erhoben werden.
+6. Abschnitt: ...
+Art. 125
 
-3
+4
+5
 
 4
 
 SR 813.153.1
+Aufgehoben durch Ziff. I 1 der V des UVEK vom 26. Jan. 2007 über die Änderung von
+Verordnungen im Zusammenhang mit der Neuregelung der Bundesrechtspflege
+(AS 2007 357).
 
 Fachbewilligung für die Verwendung von Pflanzenschutzmitteln in der
 Landwirtschaft und im Gartenbau
@@ -482,14 +490,15 @@ am Arbeitsplatz
 3.2.2 die richtigen persönlichen Schutzausrüstungen
 auswählen, einsetzen und instand halten
 können;
-3.2.3 ergonomische Arbeitsweisen und Geräte
-beschreiben und technische Hilfsmittel zur
+
 7
 
 814.812.34
 
 Schutz des ökologischen Gleichgewichts
 
+3.2.3 ergonomische Arbeitsweisen und Geräte
+beschreiben und technische Hilfsmittel zur
 Arbeitserleichterung gemäss dem Stand der
 Technik verwenden können;
 3.2.4 die speziellen Anforderungen an den Schutz
@@ -541,28 +550,28 @@ Befall die Toleranzgrenze überschritten und
 welche Bekämpfungsmassnahme angebracht
 ist;
 
-3.6
-
 8
-
-Vorbeugung und
-gezielte Anwendung
-
-3.6.1 die Bedeutung der Fruchtfolge und geeigneter
-Kulturmassnahmen für einen nachhaltigen
-Pflanzenschutz erklären können;
 
 Fachbewilligung für die Verwendung von Pflanzenschutzmitteln in der
 Landwirtschaft und im Gartenbau
 
+3.6
+
+Vorbeugung und
+gezielte Anwendung
+
 814.812.34
 
+3.6.1 die Bedeutung der Fruchtfolge und geeigneter
+Kulturmassnahmen für einen nachhaltigen
+Pflanzenschutz erklären können;
 3.6.2 die Bedingungen für einen gezielten Pflanzenschutz (Anwendungszeitpunkt, selektive
 Applikation, Einsatz selektiver Mittel)
 erläutern können;
 3.6.3 die Vor- und Nachteile verschiedener
 Bekämpfungsmassnahmen aufzählen und
 bezüglich Umweltverträglichkeit und Wirksamkeit bewerten können;
+
 3.7
 
 nichtchemische
@@ -604,6 +613,12 @@ die direkten Bekämpfungsmassnahmen wichtiger
 Schadorganismen anhand von Entscheidungshilfen
 erläutern und die gezielte und zweckmässige Ausführung sowie die notwendigen Vorsichtsmassnahmen beschreiben können.
 
+9
+
+814.812.34
+
+Schutz des ökologischen Gleichgewichts
+
 4
 
 Umweltverträglichkeit, sachgerechte Verwendung und Entsorgung
@@ -618,12 +633,6 @@ von Chemikalien
 das Kennzeichnungssystem, die Gefahrenmerkmale
 und -symbole sowie die Bedeutung der R- und
 S-Sätze erläutern können;
-
-9
-
-814.812.34
-
-Schutz des ökologischen Gleichgewichts
 
 4.2
 
@@ -673,6 +682,13 @@ von Unterlagen beschreiben können;
 aufzählen können (z. B. Luftbelastung durch
 Verdunstung, Störung ökologischer Gleichgewichte, Abtrift);
 
+10
+
+Fachbewilligung für die Verwendung von Pflanzenschutzmitteln in der
+Landwirtschaft und im Gartenbau
+
+814.812.34
+
 4.6
 
 Resistenz
@@ -688,18 +704,11 @@ Umweltverhalten
 
 4.7.1 Pflanzenschutzmittel hinsichtlich Abbaubarkeit und Umweltverhalten anhand von
 Entscheidungshilfen beurteilen können;
-
-10
-
-Fachbewilligung für die Verwendung von Pflanzenschutzmitteln in der
-Landwirtschaft und im Gartenbau
-
-814.812.34
-
 4.7.2 anhand von Entscheidungshilfen Wirkstoffe
 bzw. Mittel nennen können, welche zur Auswaschung neigen, in Schutzzonen verboten
 oder im Boden besonders schlecht abbaubar
 sind;
+
 4.8
 
 Mittelwahl
@@ -761,20 +770,21 @@ Düsen
 
 5.3.1 die verschiedenen Düsentypen und deren
 Haupteigenschaften (Eignung) nennen können;
-5.3.2 erklären können, welche Auswirkungen
-Düsengrösse und Druck auf Grösse, Drift und
-Penetration der Brühetropfen haben;
 
-5.4
-
-Luftmenge
-
-Bedeutung der Luftmenge und der Luftgeschwindigkeit beim Einsatz von Gebläsespritzen erklären können;
 11
 
 814.812.34
 
 Schutz des ökologischen Gleichgewichts
+
+5.3.2 erklären können, welche Auswirkungen
+Düsengrösse und Druck auf Grösse, Drift und
+Penetration der Brühetropfen haben;
+5.4
+
+Luftmenge
+
+Bedeutung der Luftmenge und der Luftgeschwindigkeit beim Einsatz von Gebläsespritzen erklären können;
 
 5.5
 
