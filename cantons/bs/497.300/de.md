@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "497.300"
 title: "Denkmalverzeichnis"
 lang: "de"
-version: "2006-06-22"
-source: "https://www.lexfind.ch/tolv/13128/de"
+version: "2007-02-18"
+source: "https://www.lexfind.ch/tolv/13129/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3216"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ Schlussbestimmungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 20
 
 1
-1. 10. 2006 74
+1. 5. 2007 76
 
 leere Seite
 
@@ -118,7 +118,7 @@ RRB vom 10. 6. 1987 (wirksam seit 18. 6. 1987).
 2)
 
 3
-1. 10. 2006 74
+1. 5. 2007 76
 
 497.300
 
@@ -263,7 +263,7 @@ Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in «Gesundheitsdep
 (wirksam seit 1. 7. 2005).
 
 5
-1. 10. 2006 74
+1. 5. 2007 76
 
 497.300
 Augustinergasse 1
@@ -424,7 +424,7 @@ RRB vom 13. 7. 1999 (wirksam seit 18. 7. 1999).
 26)
 
 7
-1. 10. 2006 74
+1. 5. 2007 76
 
 497.300
 
@@ -545,8 +545,7 @@ Heuberg Unterer 3
 42)
 Hirzbrunnenstrasse
 5842)
-43)
-Holbeinstrasse 95
+Holbeinstrasse 9543)
 44)
 43a)
 Holeestrasse
@@ -630,7 +629,7 @@ RRB vom 23. 8. 1988 (rechtskräftig mit Appellationsgerichtsurteil vom 14. 4.
 42)
 
 9
-1. 10. 2006 74
+1. 5. 2007 76
 
 497.300
 
@@ -825,7 +824,7 @@ RRB vom 21. 12. 1993 (rechtskräftig mit Appellationsgerichtsurteil vom
 15. 11. 1996).
 
 11
-1. 10. 2006 74
+1. 5. 2007 76
 
 497.300
 
@@ -956,6 +955,8 @@ St. Oswald Pfruendhus
 Rheinsprung 18/
 Wendelstörferhof (Weisses Haus)
 Martinsgasse 3/5
+Zur Augenweide
+Rheinsprung 2062a)
 Rheinsprung 21
 Augustinerschütte
 Rheinweg Ob. 23/Rheingasse 28
@@ -981,8 +982,8 @@ Riehentorstrasse 14
 Stehlins Hus
 Zum Torstübli
 Riehentorstrasse 2765)
-Riehentorstrasse 2965)
 Zum Klösterlin
+Riehentorstrasse 2965)
 65)
 
 59)
@@ -996,6 +997,8 @@ Adressen Reverenzgässlein 8/Utengasse 48.
 Siehe Fussnote 59.
 62)
 Siehe Fussnote 59.
+62a)
+RRB vom 13. 2. 2007 (wirksam seit 18. 2. 2007).
 63)
 Siehe Fussnote 59.
 64)
@@ -1006,7 +1009,7 @@ RRB vom 6. 9. 2005 (wirksam seit 2. 10. 2005).
 RRB vom 23. 8. 1983 (wirksam seit 28. 8. 1983).
 
 13
-1. 10. 2006 74
+1. 5. 2007 76
 
 497.300
 Rittergasse 1
@@ -1178,7 +1181,7 @@ RRB vom 13. 8. 1991 (wirksam seit 18. 8. 1991).
 Siehe Fussnote 27.
 
 15
-1. 10. 2006 74
+1. 5. 2007 76
 
 497.300
 
@@ -1306,7 +1309,7 @@ Weberbrunnen
 Caritasbrunnen Waisenhaus
 
 17
-1. 10. 2006 74
+1. 5. 2007 76
 
 497.300
 
@@ -1454,7 +1457,7 @@ RRB vom 11. 9. 1984 (rechtskräftig mit Appellationsgerichtsurteil vom 31. 5.
 94a)
 
 19
-1. 10. 2006 74
+1. 5. 2007 76
 
 497.300
 
