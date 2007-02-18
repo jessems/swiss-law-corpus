@@ -4,8 +4,8 @@ sr: "0.101.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/396"
 title: "Protocole n<sup>o</sup> 13 du 3 mai 2002 à la Convention de sauvegarde des droits de l'homme et des libertés fondamentales, relatif à l'abolition de la peine de mort en toutes circonstances"
 lang: "fr"
-version: "2006-04-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20060421/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20060421-fr-pdf-a.pdf"
+version: "2007-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20070219/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20070219-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Conclu à Vilnius le 3 mai 2002
 Instrument de ratification déposé par la Suisse le 3 mai 2002
 Entré en vigueur pour la Suisse le 1er juillet 2003
 
-(Etat le 30 mai 2006)
+(Etat le 19 février 2007)
 
 Les Etats membres du Conseil de l’Europe, signataires du présent Protocole,
 convaincus que le droit de toute personne à la vie est une valeur fondamentale dans
@@ -142,17 +142,14 @@ Fait à Vilnius, le 3 mai 2002, en français et en anglais, les deux textes fais
 l’Europe. Le Secrétaire général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe.
 (Suivent les signatures)
 
-3
-
-0.101.093
-
-Droits de l'homme et libertés fondamentales
-
-Champ d’application le 21 avril 20063
+Champ d'application le 19 février 20073
 Etats parties
 
 Ratification
 
+Entrée en vigueur
+
+Albanie
 Allemagne
 Andorre
 Autriche
@@ -165,75 +162,151 @@ Danemark
 Groenland
 Iles Féroé
 Estonie
-Finlande
-Géorgie*
-Grèce
-Hongrie
-Irlande
-Islande
-Liechtenstein
-Lituanie
-Luxembourg
-Macédoine
-Malte
-Monaco
-Norvège
-Pays-Bas
-Antilles néerlandaises
-Aruba
-Portugal
-République tchèque
-Roumanie
-Royaume-Uni
-Akrotiri et Dhekelia
-Guernesey
-Ile de Man
-Jersey
-Saint-Marin
-Serbie-et-Monténégro
-Slovaquie
 
+6 février
+2007
 11 octobre
+2004
 26 mars
+2003
 12 janvier
+2004
 23 juin
+2003
 29 juillet
+2003
 13 février
+2003
 12 mars
+2003
 3 février
-28 novembre
+2003
+28 novembre 2002
 1er mai
-1er novembre
+2004
+1er novembre 2003
 25 février
-29 novembre
-22 mai
+2004
+
+1er juin
+2007
 1er février
-16 juillet
-3 mai
-10 novembre
-5 décembre
-29 janvier
-21 mars
-13 juillet
-3 mai
-30 novembre
-16 août
-10 février
-10 février
-10 février
-3 octobre
-2 juillet
-7 avril
-10 octobre
-1er avril
-16 avril
-16 avril
-16 avril
-25 avril
-3 mars
-18 août
+2005
+1er juillet
+2003
+1er mai
+2004
+1er octobre
+2003
+1er novembre 2003
+1er juillet
+2003
+1er juillet
+2003
+1er juillet
+2003
+2003
+1er juillet
+1er mai
+2004
+1er novembre 2003
+1er juin
+2004
 
 3
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+
+3
+
+0.101.093
+
+Etats parties
+
+Droits de l'homme et libertés fondamentales
+
+Ratification
+
+Finlande
+29 novembre
+Géorgie*
+22 mai
+Grèce
+1er février
+Hongrie
+16 juillet
+Irlande
+3 mai
+Islande
+10 novembre
+Liechtenstein
+5 décembre
+Lituanie
+29 janvier
+Luxembourg
+21 mars
+Macédoine
+13 juillet
+Malte
+3 mai
+Moldova
+18 octobre
+Monaco
+30 novembre
+Norvège
+16 août
+Pays-Bas
+10 février
+Antilles néerlandaises
+10 février
+Aruba
+10 février
+Portugal
+3 octobre
+République tchèque
+2 juillet
+Roumanie
+7 avril
+Royaume-Uni
+10 octobre
+Akrotiri et Dhekelia
+1er avril
+Anguilla
+30 janvier
+Bermudes
+30 janvier
+Géorgie du Sud et Iles Sandwich
+du Sud
+30 janvier
+Gibraltar
+30 janvier
+Guernesey
+16 avril
+Ile de Man
+16 avril
+Iles Falkland
+30 janvier
+Iles Turques et Caïques
+30 janvier
+Jersey
+16 avril
+Montserrat
+30 janvier
+Sainte-Hélène et dépendances
+(Ascension et Tristan da
+Cunha)
+30 janvier
+Saint-Marin
+25 avril
+Serbie
+3 mars
+Slovaquie
+18 août
+Slovénie
+4 décembre
+Suède
+22 avril
 
 4
 
@@ -241,18 +314,6 @@ Entrée en vigueur
 
 2004
 2003
-2004
-2003
-2003
-2003
-2003
-2003
-2002
-2004
-2003
-2004
-2004
-2003
 2005
 2003
 2002
@@ -262,6 +323,7 @@ Entrée en vigueur
 2006
 2004
 2002
+2006
 2005
 2005
 2006
@@ -272,95 +334,98 @@ Entrée en vigueur
 2003
 2003
 2004
-2004
-2004
-2004
-2003
-2004
-2005
+2007
+2007
 
-1er février
+1er mars
+2005
+1er septembre 2003
+1er juin
+2005
+1er novembre 2003
+1er juillet
+2003
+1er mars
+2005
+2003
 1er juillet
 1er mai
-1er octobre
-1er novembre
+2004
 1er juillet
+2006
+1er novembre 2004
 1er juillet
-1er juillet
-1er juillet
-1er mai
-1er novembre
-1er juin
-1er mars
-1er septembre
-1er juin
-1er novembre
-1er juillet
-1er mars
-1er juillet
-1er mai
-1er juillet
-1er novembre
-1er juillet
-1er mars
-1er décembre
-1er juin
-1er juin
-1er juin
+2003
 1er février
-1er novembre
-1er août
+2007
+2006
+1er mars
+1er décembre 2005
+1er juin
+2006
+2006
+1er juin
+1er juin
+2006
 1er février
+2004
+1er novembre 2004
+1er août
+2003
+1er février
+2004
+1er août
+2004
+1er mai
+2007
+1er mai
+2007
+
+2007
+2007
+2004
+2004
+2007
+2007
+2004
+2007
+
+1er mai
+1er mai
 1er août
 1er août
+1er mai
+1er mai
 1er août
+1er mai
+
+2007
+2003
+2004
+2005
+2003
+2003
+
+1er mai
+2007
 1er août
-1er août
+2003
 1er juillet
-1er décembre
+2004
+1er décembre 2005
+1er avril
+2004
+1er août
+2003
 
-2005
-2003
-2004
-2003
-2003
-2003
-2003
-2003
-2003
-2004
-2003
-2004
-2005
-2003
-2005
-2003
-2003
-2005
-2003
-2004
-2006
-2004
-2003
-2006
-2005
-2006
-2006
-2006
+2007
+2007
 2004
 2004
-2003
+2007
+2007
 2004
-2004
-2004
-2004
-2004
-2003
-2004
-2005
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+2007
 
 0.101.093
 
@@ -370,14 +435,10 @@ Etats parties
 
 Ratification
 
-Slovénie
-Suède
 Suisse
 Turquie
 Ukraine
 
-4 décembre
-22 avril
 3 mai
 20 février
 11 mars
@@ -386,20 +447,14 @@ Ukraine
 
 Entrée en vigueur
 
-2003
-2003
 2002
 2006
 2003
 
-1er avril
-1er août
 1er juillet
 1er juin
 1er juillet
 
-2004
-2003
 2003
 2006
 2003
