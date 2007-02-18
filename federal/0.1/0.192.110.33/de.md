@@ -4,8 +4,8 @@ sr: "0.192.110.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/702_702_702"
 title: "Drittes Zusatzprotokoll vom 6. März 1959 zum Allgemeinen Abkommen über die Vorrechte und Befreiungen des Europarates (mit der Satzung des Wiedereingliederungsfonds und einer Anlage)"
 lang: "de"
-version: "2004-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/702_702_702/20040316/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-702_702_702-20040316-de-pdf-a.pdf"
+version: "2007-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/702_702_702/20070219/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-702_702_702-20070219-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 27. September 19732
 Schweizerische Beitrittsurkunde hinterlegt am 13. Dezember 1973
 In Kraft getreten für die Schweiz am 1. Januar 1974
 
-(Stand am 20. Juli 2004)
+(Stand am 19. Februar 2007)
 
 Die Unterzeichnerregierungen als Mitglieder des Europarats, Unterzeichner des
 Allgemeinen Abkommens über die Vorrechte und Befreiungen des Europarats3 oder
@@ -86,8 +86,9 @@ Jedoch
 
 kann keine Rechtsverfolgung von diesen Gerichtsbehörden einerseits gegen
 den Fonds von einem Mitgliedstaat oder von Personen, die für Rechnung
-dieses Mitgliedstaats handeln oder von ihm abgetretene Rechte geltend machen, und andererseits von dem Fonds gegen einen Mitgliedstaat oder gegen
-die genannten Personen eingeleitet werden,
+dieses Mitgliedstaats handeln oder von ihm abgetretene Rechte geltend
+machen, und andererseits von dem Fonds gegen einen Mitgliedstaat oder
+gegen die genannten Personen eingeleitet werden,
 
 (ii) werden Streitigkeiten aus Anleihe- oder Anleihegarantieverträgen, die der
 Fonds mit einem Mitgliedstaat oder einem anderen von diesem Staat zugelassenen Anleihenehmer abgeschlossen hat, durch ein in diesen Verträgen zu
@@ -198,7 +199,8 @@ Beträge unterliegen keiner Besteuerung.
 Art. 11
 Die Befreiungen und Vorrechte werden den in dem Artikel 10 bezeichneten Personen nicht zu ihrem persönlichen Vorteil gewährt, sondern zu dem Zweck, die Wahrnehmung ihrer Aufgaben in voller Unabhängigkeit sicherzustellen. Daher hat ein
 Mitglied nicht nur das Recht, sondern auch die Pflicht, die Befreiung seines Vertreters in allen Fällen aufzuheben, in denen nach seiner Auffassung die Befreiung
-verhindern würde, dass der Gerechtigkeit Genüge geschieht, und in denen die Befreiung ohne Beeinträchtigung des Zwecks, für den sie gewährt wird, aufgehoben
+verhindern würde, dass der Gerechtigkeit Genüge geschieht, und in denen die
+Befreiung ohne Beeinträchtigung des Zwecks, für den sie gewährt wird, aufgehoben
 werden kann.
 Art. 12
 (a) Die Artikel 10 und 11 können nicht gegenüber den Behörden des Staates
@@ -283,13 +285,16 @@ Archiv des Europarats hinterlegt wird. Der Generalsekretär übermittelt jedem U
 
 Internationale Organisationen
 
-Geltungsbereich des Dritten Zusatzprotokolls am 16. März 2004
+Geltungsbereich des Dritten Zusatzprotokolls vom 19. Februar 20076
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+In-Kraft-Treten
+
 Belgien
+Bosnien und Herzegowina
 Dänemark
 Deutschland*
 Estland*
@@ -310,103 +315,90 @@ Slowenien
 Spanien*
 Tschechische Republik*
 Türkei
+Ungarn
 Zypern
 
 26. Oktober
+1962
+17. November 2005 B
 5. Oktober
+1989 B
 8. August
-17. Dezember
+1963
+17. Dezember 1998 B
 10. März
+1978
 29. Mai
+1961
 16. Februar
+1971
 15. März
+1963
 11. Oktober
-14. Dezember
-11. Dezember
+1997 B
+14. Dezember 2000 B
+11. Dezember 1979 B
 19. Oktober
-13. September
+2000 B
+13. September 1960
 7. Juni
+1977 B
 8. August
-18. September
-13. Dezember
+1978 B
+18. September 1992 B
+13. Dezember 1973 B
 18. März
-16. Dezember
+1997 B
+16. Dezember 1996 B
 9. Februar
+2001 B
 16. Januar
-30. November
+1975
+2. September 2004 B
+30. November 1967 B
+
+15. März
+1963
+17. November 2005
+5. Oktober
+1989
+8. August
+1963
+17. Dezember 1998
+10. März
+1978
+15. März
+1963
+16. Februar
+1971
+15. März
+1963
+11. Oktober
+1997
+14. Dezember 2000
+11. Dezember 1979
+19. Oktober
+2000
+15. März
+1963
+7. Juni
+1977
+8. August
+1978
+18. September 1992
+1. Januar
+1974
+18. März
+1997
+16. Dezember 1996
+9. Februar
+2001
+16. Januar
+1975
+2. September 2004
+30. November 1967
 
 *
-
-In-Kraft-Treten
-
-1962
-1989 B
-1963
-1998 B
-1978
-1961
-1971
-1963
-1997 B
-2000 B
-1979 B
-2000 B
-1960
-1977 B
-1978 B
-1992 B
-1973 B
-1997 B
-1996 B
-2001 B
-1975
-1967 B
-
-15. März
-5. Oktober
-8. August
-17. Dezember
-10. März
-15. März
-16. Februar
-15. März
-11. Oktober
-14. Dezember
-11. Dezember
-19. Oktober
-15. März
-7. Juni
-8. August
-18. September
-1. Januar
-18. März
-16. Dezember
-9. Februar
-16. Januar
-30. November
-
-1963
-1989
-1963
-1998
-1978
-1963
-1971
-1963
-1997
-2000
-1979
-2000
-1963
-1977
-1978
-1992
-1974
-1997
-1996
-2001
-1975
-1967
 
 Vorbehalte und Erklärungen siehe hiernach.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
@@ -414,30 +406,36 @@ jener der Schweiz. Die französischen und englischen Texte können auf der Inter
 des Europarates: http://conventions.coe.int/treaty/FR/cadreprincipal htm eingesehen oder
 bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
-Vorbehalte und Erklärungen
-Schweiz6
-Zu Artikel 7 Absatz 2: Was die Steuerbefreiung anbelangt, kann die Schweiz den
-Anleihen des Wiedereingliederungsfonds keine weitergehenden Vorteile gewähren
-als die, welche sie ihren eigenen Anleihen zugesteht. Artikel 7 Absatz 2 kann demzufolge für die Schweiz keine Verpflichtung enthalten, die in diesem Absatz vorgesehenen Massnahmen zu ergreifen.
 6
 
-8
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
-Art. 2 Abs. 1 des BB vom 27. Sept. 1973 (AS 1974 700)
+8
 
 Vorrechte und Immunitäten des Europarates –
 Drittes Zusatzprotokoll
 
 0.192.110.33
 
+Vorbehalte und Erklärungen
+Schweiz7
+Zu Artikel 7 Absatz 2: Was die Steuerbefreiung anbelangt, kann die Schweiz den
+Anleihen des Wiedereingliederungsfonds keine weitergehenden Vorteile gewähren
+als die, welche sie ihren eigenen Anleihen zugesteht. Artikel 7 Absatz 2 kann demzufolge für die Schweiz keine Verpflichtung enthalten, die in diesem Absatz vorgesehenen Massnahmen zu ergreifen.
 Zu Artikel 7 Absatz 4 Buchstabe b: Was die Niederschlagung oder Erstattung der
 indirekten Abgaben anbelangt, die einen Bestandteil des Preises von Liegenschaften
 oder beweglichen Sachen oder von Dienstleistungen bilden, kann die Schweiz dem
 Fonds für seine Warenkäufe oder für seine Beanspruchung von Diensten in der
-Schweiz, die für seinen Dienstgebrauch auf schweizerischem Hoheitsgebiet bestimmt sind, keine weitergehenden Vorteile gewähren als die, welche sie ihren
+Schweiz, die für seinen Dienstgebrauch auf schweizerischem Hoheitsgebiet
+bestimmt sind, keine weitergehenden Vorteile gewähren als die, welche sie ihren
 eigenen Warenkäufen oder ihrer Beanspruchung von Dienstleistungen zugesteht.
 Artikel 7 Absatz 4 Buchstabe b kann demzufolge für die Schweiz keine Verpflichtung enthalten, die in dieser Klausel für Waren oder Dienstleistungen, die vom
 Fonds auf schweizerischem Hoheitsgebiet verwendet werden, vorgesehenen Massnahmen zu ergreifen.
+
+7
+
+Art. 2 Abs. 1 des BB vom 27. Sept. 1973 (AS 1974 700)
 
 9
 
@@ -449,7 +447,7 @@ Anlage
 
 Satzung
 des Wiedereingliederungsfonds des Europarats
-Von der Bundesversammlung genehmigt am 27. September 19737
+Von der Bundesversammlung genehmigt am 27. September 19738
 In Kraft getreten für die Schweiz am 1. Januar 1974
 
 Art. 1
@@ -472,7 +470,8 @@ europäischen Länder ergeben oder ergeben können, und zwar:
 des Fonds gemäss Artikel 6 dieser Satzung genehmigt sind und die Schaffung neuer Beschäftigungsmöglichkeiten für diese Personen vorsehen,
 (b) durch Finanzierung von Wiedereingliederungsprogrammen, die von einem
 Mitglied des Fonds genehmigt sind und die Gewährung von Darlehen oder
-die Begleichung von Ausgaben zugunsten von Personen vorsehen, die in Europa wohnhaft sind, sich in einem anderen europäischen oder aussereuropäischen Lande ansiedeln wollen und sich verpflichten, diese Darlehen oder
+die Begleichung von Ausgaben zugunsten von Personen vorsehen, die in
+Europa wohnhaft sind, sich in einem anderen europäischen oder aussereuropäischen Lande ansiedeln wollen und sich verpflichten, diese Darlehen oder
 Ausgaben in Höhe der von dem Fonds vorgestreckten Beträge zurückzuerstatten.
 Art. 3
 
@@ -484,7 +483,7 @@ dem Fonds zugelassene Regierungen können unter besonderen Bedingungen, die der
 Fonds für jeden Fall festsetzen kann, und unter Beachtung der Bestimmungen des
 Artikels 4 § 2 (a) (ii), Mitglieder des Fonds werden.
 
-7
+8
 
 10
 
@@ -553,25 +552,28 @@ die einer von diesem Mitglied anerkannten juristischen Person gewährt werden;
 (iii) Darlehen, für die eine Mitgliedsregierung des Fonds Bürgschaft leistet und
 welche Auswanderern durch Vermittlung des Mitglieds oder durch Vermittlung einer von diesem Mitglied anerkannten juristischen Person gewährt
 werden;
-(iv) Darlehen, die einer von einer Mitgliedsregierung des Fonds anerkannten juristischen Person gewährt werden, wenn der Verwaltungsrat der Auffassung
-ist, dass ausreichende Bürgschaften für das beantragte Darlehen vorhanden
-sind, und dass sie den in Paragraph 3 bezeichneten Bedingungen für die in
-den Ziffern (i), (ii) und (iii) vorgesehenen Darlehen entsprechen8.
+(iv) Darlehen, die einer von einer Mitgliedsregierung des Fonds anerkannten
+juristischen Person gewährt werden, wenn der Verwaltungsrat der Auffassung ist, dass ausreichende Bürgschaften für das beantragte Darlehen vorhanden sind, und dass sie den in Paragraph 3 bezeichneten Bedingungen für
+die in den Ziffern (i), (ii) und (iii) vorgesehenen Darlehen entsprechen9.
 § 2– Bürgschaften
 Der Fonds kann zu Bedingungen, die in jedem Einzelfall zu bestimmen sind, Bürgschaft für die Transaktionen leisten, die sich aus der Verwirklichung der in Artikel 2
 vorgesehenen Ziele ergeben.
 § 3 – Verpflichtungen des Darlehnsnehmers oder des Bürgen
 (a) Die Verpflichtungen, welche die Mitgliedsregierungen des Fonds in Bezug
 auf die ihnen nach § 1 (i) dieses Artikels bewilligten Darlehen eingehen, und
-die von den Mitgliedsregierungen des Fonds nach § 1 (ii) und (iii) dieses Artikels geleisteten Bürgschaften müssen in Jedem Fall das unbedingte Versprechen enthalten:
+die von den Mitgliedsregierungen des Fonds nach § 1 (ii) und (iii) dieses
+Artikels geleisteten Bürgschaften müssen in Jedem Fall das unbedingte Versprechen enthalten:
 (i) innerhalb einer bestimmten Frist einen bestimmten, auf eine bestimmte
 Währung lautenden Betrag zurückzuzahlen; und
-(ii) für den bestimmten Betrag Zinsen und eine Provision zu einem bestimmten Satz Zu bestimmten Fälligkeitsterminen von einem bestimmten Zeitpunkt an zu zahlen.
+(ii) für den bestimmten Betrag Zinsen und eine Provision zu einem
+bestimmten Satz Zu bestimmten Fälligkeitsterminen von einem
+bestimmten Zeitpunkt an zu zahlen.
 (b) Um die Währungen zu bestimmen, auf welche die Verpflichtungen der Mitgliedsregierungen des Fonds in ihrer Eigenschaft als Darlehnsnehmer oder
-Bürgen lauten, ist der Fonds bestrebt, ein gleichbleibendes Verhältnis in Bezug auf Wert und Devisen zwischen seinen Guthaben einschliesslich seiner
-Verpflichtungen und den von seinen Mitgliedern eingezahlten Zeichnungsbeträgen einschliesslich aller auf Grund von Artikel 4 § 3 geleisteten Zahlungen aufrechtzuerhalten.
+Bürgen lauten, ist der Fonds bestrebt, ein gleichbleibendes Verhältnis in
+Bezug auf Wert und Devisen zwischen seinen Guthaben einschliesslich seiner Verpflichtungen und den von seinen Mitgliedern eingezahlten Zeichnungsbeträgen einschliesslich aller auf Grund von Artikel 4 § 3 geleisteten
+Zahlungen aufrechtzuerhalten.
 
-8
+9
 
 12
 
@@ -651,7 +653,8 @@ Fonds für die Verwirklichung seiner Ziele festzusetzen;
 dem Fonds beizutreten, die Bedingungen für diesen Beitritt und die Zahl der
 von diesen Regierungen zu zeichnenden Anteilscheine festzusetzen,
 (f) den Gouverneur zu ernennen, abzuberufen und seinen Rücktritt entgegenzunehmen;
-(g) die internationalen oder sonstigen gesetzgeberischen Massnahmen zu empfehlen, welche die Mitglieder zu treffen haben, um namentlich die Sonderregelung für die Guthaben oder Vermögenswerte des Fonds in ihrem Hoheitsgebiet oder im Hoheitsgebiet dritter Staaten sowie die sich für die
+(g) die internationalen oder sonstigen gesetzgeberischen Massnahmen zu empfehlen, welche die Mitglieder zu treffen haben, um namentlich die Sonderregelung für die Guthaben oder Vermögenswerte des Fonds in ihrem
+Hoheitsgebiet oder im Hoheitsgebiet dritter Staaten sowie die sich für die
 Mitglieder aus den besonderen Transaktionen des Fonds ergebenden Verpflichtungen festzulegen,
 (h) diese Satzung zu ändern, ohne jedoch ihre Ziele zu verändern;
 (i)
@@ -710,7 +713,8 @@ Jedes ernannte Mitglied des Verwaltungsrats verbleibt in seinem Amt, bis es von
 dem Mitglied des Fonds, von dem es ernannt wurde, abberufen wird. Die ausscheidenden Mitglieder des Rates können stets wiederernannt oder wiedergewählt werden.
 § 4 – Verfahren für die Entscheidungen des Verwaltungsrats
 (a) Der Verwaltungsrat tritt nach Einberufung durch seinen Vorsitzenden, sooft
-wie dies erforderlich erscheint, mindestens jedoch einmal im Vierteljahr, zusammen;
+wie dies erforderlich erscheint, mindestens jedoch einmal im Vierteljahr,
+zusammen;
 (b) die Entscheidungen des Verwaltungsrats werden mit Stimmenmehrheit der
 anwesenden Mitglieder getroffen. Der Rat kann nur dann rechtsgültig Entscheidungen treffen, wenn mindestens zwei Drittel seiner Mitglieder anwesend sind.
 
@@ -804,8 +808,9 @@ Schuldners befindet, kann zur Teilnahme an der Verteilung zugelassen werden, sol
 des Fonds als Anteil den Betrag, den es nach Artikel 4 eingezahlt hat, und
 zwar in der Währung, in der diese Einzahlung vorgenommen wurde, oder,
 wenn dies nicht möglich ist, den nach dem am Tage der Aufteilung geltenden Wechselkurs errechneten Gegenwert in anderen Devisen. Gestattet das
-reine Aktivvermögen des Fonds keine vollständige Rückzahlung dieser Anteile, so wird der etwaige Fehlbetrag zwischen allen Mitgliedern des Fonds
-im gleichen Verhältnis geteilt.
+reine Aktivvermögen des Fonds keine vollständige Rückzahlung dieser
+Anteile, so wird der etwaige Fehlbetrag zwischen allen Mitgliedern des
+Fonds im gleichen Verhältnis geteilt.
 
 17
 
@@ -875,7 +880,7 @@ Anlage
 
 Beitragstabelle zum «Wiedereingliederungsfonds des
 Europarats» unter Zugrundelegung
-eines Gesamtbetrages von 10 000 000 Dollar9
+eines Gesamtbetrages von 10 000 000 Dollar10
 
 Belgien
 Bundesrepublik
@@ -988,7 +993,7 @@ Landeswährung
 Die prozentuale Aufteilung entspricht dem für die Beiträge zum Haushalt des Europarats
 angenommenen Prozentsatz.
 
-9
+10
 
 20
 
@@ -1000,63 +1005,81 @@ Drittes Zusatzprotokoll
 
 0.192.110.33
 
-Geltungsbereich der Satzung am 16. März 2004
+Geltungsbereich der Satzung am 19. Februar 2007
 Mitglieder des Fonds
 
 seit
 
+Albanien
 Belgien
+Bosnien und Herzegowina
 Bulgarien
 Dänemark
 Deutschland
+Estland
 Finnland
 Frankreich
+Georgien
 Griechenland
 Heiliger Stuhl
+Irland
 Island
 Italien
-Jugoslawien*
 Kroatien
+Lettland
 Liechtenstein
 Litauen
 Luxemburg
 Malta
 Mazedonien
+Moldau
 Niederlande
 Norwegen
+Polen
 Portugal
 Rumänien
 San Marino
 Schweden
 Schweiz
+Serbien
+Slowakei
 Slowenien
 Spanien
+Tschechische Republik
 Türkei
+Ungarn
 Zypern
 
+24. Juni
+1999
 16. April
 1956
+18. Dezember 2003
 28. Mai
 1994
 1. April
 1978
 16. April
 1956
+1. April
+1998
 13. Mai
 1991
 16. April
 1956
+10. Januar
+2007
 16. April
 1956
 4. September 1973
+30. November 2004
 16. April
 1956
 16. April
 1956
-22. Oktober
-1986
 24. Juni
 1997
+14. September 1998
 1. Januar
 1976
 8. Januar
@@ -1066,10 +1089,14 @@ Zypern
 1. März
 1973
 15. Dezember 1997
+4. Mai
+1998
 1. Januar
 1978
 1. Januar
 1978
+17. August
+1998
 1. August
 1976
 5. März
@@ -1080,12 +1107,19 @@ Zypern
 1977
 1. Januar
 1974
+23. April
+2004
+22. Dezember 1998
 1. Februar
 1994
 1. Januar
 1978
+12. februar
+1999
 16. April
 1956
+10. März
+1998
 18. Oktober
 1962
 
