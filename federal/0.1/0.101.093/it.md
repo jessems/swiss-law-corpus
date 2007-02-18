@@ -4,8 +4,8 @@ sr: "0.101.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/396"
 title: "Protocollo n. 13 del 3 maggio 2002 alla Convenzione per la salvaguardia dei diritti dell'uomo e delle liberta fondamentali, relativo all'abolizione della pena di morte in qualsiasi circostanza"
 lang: "it"
-version: "2006-04-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20060421/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20060421-it-pdf-a.pdf"
+version: "2007-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20070219/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20070219-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Concluso a Vilnius il 3 maggio 2002
 Ratificato con strumenti di ratifica depositati dalla Svizzera il 3 maggio 2002
 Entrato in vigore per la Svizzera il 1° luglio 2003
 
-(Stato 30 maggio 2006)
+(Stato 19 febbraio 2007)
 
 Gli Stati membri del Consiglio d’Europa, firmatari del presente Protocollo,
 convinti che il diritto di qualsiasi persona alla vita è un valore fondamentale in una
@@ -152,16 +152,18 @@ certificata conforme a ciascuno degli Stati Membri del Consiglio d’Europa.
 
 Diritti dell'uomo e libertà fondamentali
 
-Campo di applicazione il 21 aprile 20064
+Campo d'applicazione il 19 febbraio 20074
 Stati partecipanti
 
 Ratifica
 
+Albania
 Andorra
 Austria
 Belgio
 Bosnia e Erzegovina
 Bulgaria
+Ceca, Repubblica
 Cipro
 Croazia
 Danimarca
@@ -179,6 +181,7 @@ Lituania
 Lussemburgo
 Macedonia
 Malta
+Moldova
 Monaco
 Norvegia
 Paesi Bassi
@@ -187,22 +190,22 @@ Aruba
 Portogallo
 Regno Unito
 Akrotiri e Dhekelia
+Anguilla
+Bermuda
+Georgia del Sud e Isole
+Sandwich del Sud
+Gibilterra
 Guernesey
 Isola di Man
-Jersey
-Repubblica Ceca
-Romania
-San Marino
-Serbia e Montenegro
-Slovacchia
-Slovenia
-Svezia
+Isole Falkland
 
+6 febbraio
 26 marzo
 12 gennaio
 23 giugno
 29 luglio
 13 febbraio
+2 luglio
 12 marzo
 3 febbraio
 28 novembre
@@ -220,6 +223,7 @@ Svezia
 21 marzo
 13 luglio
 3 maggio
+18 ottobre
 30 novembre
 16 agosto
 10 febbraio
@@ -228,28 +232,16 @@ Svezia
 3 ottobre
 10 ottobre
 1° aprile
-16 aprile
-16 aprile
-16 aprile
-2 luglio
-7 aprile
-25 aprile
-3 marzo
-18 agosto
-4 dicembre
-22 aprile
+30 gennaio
+30 gennaio
 
-4
-
-4
-
-Entrata in vigore
-
+2007
 2003
 2004
 2003
 2003
 2003
+2004
 2003
 2003
 2002
@@ -267,6 +259,7 @@ Entrata in vigore
 2006
 2004
 2002
+2006
 2005
 2005
 2006
@@ -275,17 +268,11 @@ Entrata in vigore
 2003
 2003
 2004
-2004
-2004
-2004
-2004
-2003
-2003
-2004
-2005
-2003
-2003
+2007
+2007
 
+1° giugno
+2007
 1° luglio
 2003
 1° maggio
@@ -295,6 +282,7 @@ Entrata in vigore
 1° novembre 2003
 1° luglio
 2003
+1° novembre 2004
 1° luglio
 2003
 1° luglio
@@ -325,6 +313,7 @@ Entrata in vigore
 1° novembre 2004
 1° luglio
 2003
+1° febbraio 2007
 1° marzo
 2006
 1° dicembre 2005
@@ -338,13 +327,108 @@ Entrata in vigore
 1° febbraio 2004
 1° agosto
 2004
-1° agosto
+1° maggio
+2007
+1° maggio
+2007
+
+30 gennaio
+30 gennaio
+16 aprile
+16 aprile
+30 gennaio
+
+2007
+2007
 2004
-1° agosto
 2004
+2007
+
+1° maggio
+1° maggio
 1° agosto
+1° agosto
+1° maggio
+
+4
+
+4
+
+Entrata in vigore
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
+2007
+2007
 2004
-1° novembre 2004
+2004
+2007
+
+0.101.093
+
+Abolizione della pena di morte in qualsiasi circostanza –
+Protocollo n. 13
+
+Stati partecipanti
+
+Ratifica
+
+Isole Turche e Caicos
+Jersey
+Montserrat
+Sant’Elena e dipendenze
+(Ascension e Tristan
+da Cunha)
+Romania
+San Marino
+Serbia
+Slovacchia
+Slovenia
+Svezia
+Svizzera
+Turchia
+Ucraina
+Ungheria
+
+30 gennaio
+16 aprile
+30 gennaio
+
+2007
+2004
+2007
+
+1° maggio
+1° agosto
+1° maggio
+
+30 gennaio
+7 aprile
+25 aprile
+3 marzo
+18 agosto
+4 dicembre
+22 aprile
+3 maggio
+20 febbraio
+11 marzo
+16 luglio
+
+2007
+2003
+2003
+2004
+2005
+2003
+2003
+2002
+2006
+2003
+2003
+
+1° maggio
+2007
 1° agosto
 2003
 1° agosto
@@ -356,38 +440,6 @@ Entrata in vigore
 2004
 1° agosto
 2003
-
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del
-DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
-
-0.101.093
-
-Abolizione della pena di morte in qualsiasi circostanza –
-Protocollo n. 13
-
-Stati partecipanti
-
-Ratifica
-
-Svizzera
-Turchia
-Ucraina
-Ungheria
-
-3 maggio
-20 febbraio
-11 marzo
-16 luglio
-
-*
-
-Entrata in vigore
-
-2002
-2006
-2003
-2003
-
 1° luglio
 2003
 1° giugno
@@ -396,12 +448,19 @@ Entrata in vigore
 2003
 1° novembre 2003
 
+*
+
+Entrata in vigore
+
+2007
+2004
+2007
+
 Riserve e dichiarazioni.
 Le riserve e dichiarazione non sono pubblicate nella RU. I testi francesi e inglesi si
-possono consultare sul sito internet del Consiglio d'Europa:
-http://conventions.coe.int/treaty/FR/cadreprincipal
-od ottenere alla Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
-internazionali, 3003 Berna.
+possono consultare sul sito internet del Consiglio d’Europa:
+http://conventions.coe.int/treaty/FR/cadreprincipal od ottenere alla Direzione del diritto
+internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 
 5
 
