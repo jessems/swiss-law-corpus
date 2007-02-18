@@ -4,8 +4,8 @@ sr: "0.101.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/396"
 title: "Protokoll Nr. 13 vom 3. Mai 2002 zur Konvention zum Schutz der Menschenrechte und Grundfreiheiten über die vollständige Abschaffung der Todesstrafe"
 lang: "de"
-version: "2006-04-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20060421/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20060421-de-pdf-a.pdf"
+version: "2007-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20070219/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20070219-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen in Wilna am 3. Mai 2002
 Schweizerische Ratifikationsurkunde hinterlegt am 3. Mai 2002
 In Kraft getreten für die Schweiz am 1. Juli 2003
 
-(Stand am 30. Mai 2006)
+(Stand am 19. Februar 2007)
 
 Die Mitgliedstaaten des Europarats, die dieses Protokoll unterzeichnen,
 in der Überzeugung, dass in einer demokratischen Gesellschaft das Recht jedes
@@ -148,13 +148,14 @@ Mitgliedstaaten des Europarats beglaubigte Abschriften.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 21. April 20064
+Geltungsbereich am 19. Februar 20074
 Vertragsstaaten
 
 Ratifikation
 
 Inkrafttreten
 
+Albanien
 Andorra
 Belgien
 Bosnien und Herzegowina
@@ -175,6 +176,7 @@ Litauen
 Luxemburg
 Malta
 Mazedonien
+Moldau
 Monaco
 Niederlande
 Aruba
@@ -186,16 +188,16 @@ Rumänien
 San Marino
 Schweden
 Schweiz
-Serbien und Montenegro
+Serbien
 Slowakei
 Slowenien
 Tschechische Republik
 Türkei
 Ukraine
 Ungarn
-Vereinigtes Königreich
-Akrotiri und Dhekelia
 
+6. Februar
+2007
 26. März
 2003
 23. Juni
@@ -231,6 +233,8 @@ Akrotiri und Dhekelia
 2002
 13. Juli
 2004
+18. Oktober
+2006
 30. November 2005
 10. Februar
 2006
@@ -265,11 +269,9 @@ Akrotiri und Dhekelia
 2003
 16. Juli
 2003
-10. Oktober
-2003
-1. April
-2004
 
+1. Juni
+2007
 1. Juli
 2003
 1. Oktober 2003
@@ -305,6 +307,8 @@ Akrotiri und Dhekelia
 1. Juli
 2003
 1. November 2004
+1. Februar
+2007
 1. März
 2006
 1. Juni
@@ -337,17 +341,13 @@ Akrotiri und Dhekelia
 1. Juli
 2003
 1. November 2003
-1. Februar
-2004
-1. August
-2004
 
 4
 
 4
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.101.093
 
@@ -357,34 +357,95 @@ Vertragsstaaten
 
 Ratifikation
 
+Vereinigtes Königreich
+Akrotiri und Dhekelia
+Anguilla
+Bermudas
+Falklandinseln
+Gibraltar
 Guernsey
 Insel Man
 Jersey
+Montserrat
+St. Helena und Nebengebiete
+(Ascension und Tristan da
+Cunha)
+Südgeorgien und Südliche
+Sandwichinseln
+Turks- und Caicosinseln
 Zypern
 
+10. Oktober
+1. April
+30. Januar
+30. Januar
+30. Januar
+30. Januar
 16. April
 16. April
 16. April
+30. Januar
+
+2003
+2004
+2007
+2007
+2007
+2007
+2004
+2004
+2004
+2007
+
+1. Februar
+1. August
+1. Mai
+1. Mai
+1. Mai
+1. Mai
+1. August
+1. August
+1. August
+1. Mai
+
+2004
+2004
+2007
+2007
+2007
+2007
+2004
+2004
+2004
+2007
+
+30. Januar
+
+2007
+
+1. Mai
+
+2007
+
+30. Januar
+30. Januar
 12. März
+
+2007
+2007
+2003
+
+1. Mai
+1. Mai
+1. Juli
+
+2007
+2007
+2003
 
 *
 
 Inkrafttreten
-
-2004
-2004
-2004
-2003
-
-1. August
-1. August
-1. August
-1. Juli
-
-2004
-2004
-2004
-2003
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
