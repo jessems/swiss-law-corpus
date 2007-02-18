@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "804.10"
 title: "Règlement sur les produits thérapeutiques, les pharmacies et les drogueries"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/61980/fr"
+version: "2007-02-19"
+source: "https://www.lexfind.ch/tolv/61981/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11711"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ octobre
 Règlement
 sur les produits thérapeutiques,
 les pharmacies et les drogueries
+
+Etat au
+19 février 2007
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les médicaments et les dispositifs médicaux (loi sur les
@@ -70,7 +73,9 @@ Il est chargé du contrôle et de la surveillance:
 a) des pharmacies et autres institutions qui fabriquent, distribuent, remettent
 ou administrent des médicaments, des dispositifs médicaux et des
 stupéfiants;
-
+b) des fabricants et des commerces de gros en collaboration avec l'Inspectorat
+de Suisse occidentale des produits thérapeutiques (ISOPTh) sur mandat de
+Swissmedic;
 FO 2006 No 80
 1)
 RS 812.21
@@ -80,9 +85,6 @@ RSN 800.1
 1
 
 804.10
-b) des fabricants et des commerces de gros en collaboration avec l'Inspectorat
-de Suisse occidentale des produits thérapeutiques (ISOPTh) sur mandat de
-Swissmedic;
 c) des personnes autorisées à remettre ou à administrer des médicaments à
 titre indépendant;
 d) des commerces de détail dont l'assortiment médicamenteux n'est pas
@@ -161,9 +163,6 @@ préalable du pharmacien cantonal avant leur mise sur le marché.
 
 Le pharmacien cantonal établit des directives spécifiques fixant les exigences
 pour l'octroi de l'autorisation. Il peut exiger des frais d’expertises.
-2
-
-804.10
 3
 
 L'autorisation est délivrée contre émolument.
@@ -172,6 +171,9 @@ L'autorisation est délivrée contre émolument.
 
 L'autorisation est limitée à cinq ans au maximum.
 
+2
+
+804.10
 5
 
 Son renouvellement, qui peut être soumis à émolument, doit faire l'objet d'une
@@ -258,6 +260,9 @@ b) exception
 
 Des médicaments figurant dans la catégorie de remise D, notamment certains
 produits homéopathiques, compléments vitaminés, produits à application
+locale et médicaments phyto-thérapeutiques sans action sur le système
+nerveux central ou qui ne sont pas des laxatifs stimulants, peuvent toutefois
+être tolérés dans ces zones.
 3)
 
 RS 812.212.21
@@ -265,9 +270,6 @@ RS 812.212.21
 3
 
 804.10
-locale et médicaments phyto-thérapeutiques sans action sur le système
-nerveux central ou qui ne sont pas des laxatifs stimulants, peuvent toutefois
-être tolérés dans ces zones.
 Vente par
 correspondance
 a) principe
@@ -413,6 +415,7 @@ l'ordonnance lorsqu'il constate une incompatibilité ou relève une interaction
 médicamenteuse notoire ou importante, voire une contre-indication. Il l'informe
 également lorsque l'ordonnance n'est pas clairement rédigée ou contient une
 anomalie.
+
 5
 
 804.10
@@ -634,23 +637,22 @@ matérielles
 
 Art. 37
 
+1
+
 Le demandeur doit démontrer que:
 
 1. l'organisation de la pharmacie publique est adéquate en vue de remplir les
 obligations visées dans le présent règlement et qu'elle dispose notamment
 d'un système de qualité qui fait l'objet d'un document écrit;
-
+2. la pharmacie publique dispose d'un accès direct sur la voie publique ou d'un
+hall ouvert au public, facilement accessible en tout temps;
 4)
 
 8
 
-1
-
 RSN 801.100
 
 804.10
-2. la pharmacie publique dispose d'un accès direct sur la voie publique ou d'un
-hall ouvert au public, facilement accessible en tout temps;
 3. elle est séparée de tout autre commerce et dispose des locaux et de
 l'équipement nécessaires répondant aux exigences fédérales et cantonale
 en la matière;
@@ -703,6 +705,10 @@ publique
 Art. 38 1Toute pharmacie publique est placée sous la responsabilité d'un
 pharmacien ou d'une pharmacienne, au bénéfice d'une autorisation de
 pratique délivrée par le département selon les articles 53 et suivants LS.
+2
+
+Un pharmacien ne peut assumer la responsabilité de plus d'une pharmacie
+publique.
 
 5)
 
@@ -711,10 +717,6 @@ RS 813.1
 9
 
 804.10
-2
-
-Un pharmacien ne peut assumer la responsabilité de plus d'une pharmacie
-publique.
 3
 
 Deux pharmaciens peuvent se partager la responsabilité d'une même
@@ -789,6 +791,7 @@ pharmacien
 
 Art. 44 1Le pharmacien responsable doit être présent dans son officine durant
 les heures d'ouverture.
+
 6)
 
 10
@@ -855,22 +858,15 @@ de garde doivent être affichés à la devanture des pharmacies publiques.
 Section 2: Pharmacies d'hôpitaux et autres institutions
 Autorisations
 
-Art. 49 1Les pharmacies d'hôpitaux doivent être
+Art. 497) 1Les pharmacies d'hôpitaux doivent être au bénéfice d'une
 autorisation d'exploitation délivrée par le département.
-
-au
-
-bénéfice
-
-d'une
-
 2
 
 Toutes les autres institutions, soit les cliniques, les homes, les homes
-médicalisés de même que toutes autres institutions de droit public qui
-détiennent un stock de médicaments destinés à leurs patients ou à leurs
-pensionnaires doivent être au bénéfice d'une autorisation du département de
-tenir une pharmacie d'institution.
+médicalisés, de même que toutes autres institutions de droit public ou de droit
+privé qui détiennent un stock de médicaments destinés à leurs patients ou à
+leurs pensionnaires doivent être au bénéfice d’une autorisation du
+département de tenir une pharmacie d’institution.
 3
 
 L'autorisation mentionne le nom du pharmacien ou de la pharmacienne
@@ -883,14 +879,18 @@ e, alinéas 3 et 4, 39 à 41, 43, 45 et 46 s'appliquent par analogie.
 
 Seules les pharmacies d'hôpitaux peuvent fabriquer des médicaments.
 
+7)
+
+Teneur selon A du 19 février 2007 (FO 2007 N° 15)
+
+11
+
+804.10
 6
 
 Les pharmacies d'hôpitaux peuvent remettre des médicaments, sur
 prescription médicale, au personnel ainsi qu'aux patients ambulatoires, pour
 lesquels la dispensation à l'hôpital, sous contrôle médical, est nécessaire.
-11
-
-804.10
 Conditions
 matérielles
 a) pharmacies
@@ -958,7 +958,6 @@ pharmacies d'hôpitaux ou d'autres institutions. Cette fonction peut également
 être exercée par un pharmacien ou une pharmacienne responsable d'une
 pharmacie publique ou d'une autre institution pour autant que les exigences du
 présent règlement soient respectées.
-
 12
 
 804.10
@@ -1032,12 +1031,13 @@ au public, facilement accessible en tout temps;
 rigoureuse propreté;
 4. elle comprend les locaux nécessaires à son activité, notamment:
 a) un local de vente;
-b) un laboratoire équipé permettant de fabriquer et conditionner des
-médicaments conformément aux règles des bonnes pratiques de
-fabrication en vigueur de la pharmacopée;
+
 13
 
 804.10
+b) un laboratoire équipé permettant de fabriquer et conditionner des
+médicaments conformément aux règles des bonnes pratiques de
+fabrication en vigueur de la pharmacopée;
 c) un local ou une zone de stockage des médicaments, cas échéant avec
 une climatisation, permettant de respecter les conditions de conservation
 édictées par la pharmacopée; ce local doit comprendre une armoire
@@ -1106,8 +1106,6 @@ Désignation
 
 Art. 64 Les noms et prénoms du ou des droguistes responsables figurent en
 entier sur les portes d'entrée ou à la devanture de la droguerie et sont suivis de
-la mention, en toutes lettres, de "droguiste-s responsable-s". Ces noms doivent
-toujours être bien visibles.
 
 14
 
@@ -1119,6 +1117,8 @@ Elle est renouvelée automatiquement, pour autant que les conditions de son
 octroi soient toujours remplies.
 
 804.10
+la mention, en toutes lettres, de "droguiste-s responsable-s". Ces noms doivent
+toujours être bien visibles.
 Indépendance du
 droguiste
 responsable
@@ -1188,11 +1188,11 @@ de l'autorisation
 Art. 70 La demande d'autorisation de stocker du sang ou des produits
 sanguins est adressée au pharmacien cantonal. Elle est accompagnée du nom
 du responsable technique et d'assurance qualité, de son curriculum vitae, ainsi
-que d'un descriptif des locaux, des équipements et du système d'assurancequalité mis en place.
 
 15
 
 804.10
+que d'un descriptif des locaux, des équipements et du système d'assurancequalité mis en place.
 Délivrance de
 l'autorisation
 
@@ -1217,7 +1217,7 @@ médicaux
 Contrôle cantonal
 
 Art. 72 1Le pharmacien cantonal est l'autorité définie par l'article 24, alinéa 2,
-de l'ordonnance sur les dispositifs médicaux (ODim), du 17 octobre 20017),
+de l'ordonnance sur les dispositifs médicaux (ODim), du 17 octobre 20018),
 pour opérer le contrôle:
 a) du commerce de détail et des points de remise;
 b) de la fabrication artisanale des dispositifs sur mesure, des systèmes et des
@@ -1254,19 +1254,19 @@ en matière de produits thérapeutiques.
 
 Il peut faire appel à un expert spécialisé dans un domaine particulier des
 produits thérapeutiques et collaborer avec les autres services de l'Etat.
-3
 
-Il peut également collaborer avec les pharmaciens cantonaux des autres
-cantons dans le but d'édicter des directives communes en vue d'harmoniser
-les critères d'inspection.
-
-7)
+8)
 
 16
 
 RS 812.213
 
 804.10
+3
+
+Il peut également collaborer avec les pharmaciens cantonaux des autres
+cantons dans le but d'édicter des directives communes en vue d'harmoniser
+les critères d'inspection.
 Attributions
 
 Art. 75 Afin de vérifier la conformité des produits thérapeutiques aux
@@ -1323,6 +1323,10 @@ l'intéressé qui conteste les résultats obtenus peut demander une contreexpert
 
 Si la contre-expertise confirme les conclusions du pharmacien cantonal, celleci est mise à la charge de l'exploitant. Dans le cas contraire, elle incombe à
 l'Etat.
+
+17
+
+804.10
 Elimination des
 produits
 thérapeutiques
@@ -1333,16 +1337,6 @@ Art. 79 1Le pharmacien cantonal ordonne l'élimination immédiate des
 médicaments ainsi que des dispositifs médicaux périmés, altérés ou non
 autorisés.
 
-17
-
-804.10
-2
-
-Si la mesure fixée à l'alinéa 1 ne suffit pas ou apparaît d'emblée dénuée
-d'effets, le pharmacien cantonal séquestre et, le cas échéant, procède à la
-destruction des produits thérapeutiques non autorisés ou falsifiés ou encore
-présentant un danger grave pour la santé. Dans ces circonstances, il est tenu
-de dénoncer ces infractions au ministère public.
 Procès-verbal
 d'inspection
 
@@ -1350,6 +1344,15 @@ Art. 80 1Chaque inspection fait l'objet d'un procès-verbal écrit adressé à
 l'intéressé qui contient notamment des observations faites durant la visite ainsi
 qu'une liste des écarts constatés par rapport aux exigences découlant des
 dispositions fédérale et cantonale en matière de produits thérapeutiques.
+
+2
+
+Si la mesure fixée à l'alinéa 1 ne suffit pas ou apparaît d'emblée dénuée
+d'effets, le pharmacien cantonal séquestre et, le cas échéant, procède à la
+destruction des produits thérapeutiques non autorisés ou falsifiés ou encore
+présentant un danger grave pour la santé. Dans ces circonstances, il est tenu
+de dénoncer ces infractions au ministère public.
+
 2
 
 Le procès-verbal fixe un délai raisonnable à l'intéressé afin qu'il puisse
@@ -1358,7 +1361,7 @@ présenter un calendrier de mesures destiné à remédier aux écarts observés.
 
 En cas de contestation, l'intéressé peut requérir une décision motivée
 susceptible de recours, au sens de la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19798).
+administratives (LPJA), du 27 juin 19799).
 
 Section 3: Inspections extraordinaires
 Principe
@@ -1389,7 +1392,7 @@ c) si la surveillance révèle d'autres manquements graves dans la gestion de
 l'entreprise, de l'institution ou du commerce ou dans la qualité des
 prestations offertes.
 
-8)
+9)
 
 18
 
@@ -1450,8 +1453,8 @@ Abrogation
 
 Art. 88 Sont abrogés dès l'entrée en vigueur du présent règlement:
 a) le règlement sur l'exploitation des pharmacies, la fabrication et le commerce
-des agents thérapeutiques, du 15 février 19849);
-b) le règlement sur l'exploitation des drogueries, du 4 mai 198810).
+des agents thérapeutiques, du 15 février 198410);
+b) le règlement sur l'exploitation des drogueries, du 4 mai 198811).
 
 Entrée en vigueur
 
@@ -1466,10 +1469,306 @@ Le présent règlement entre en vigueur le 1er janvier 2007.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-9)
 10)
+11)
 
 RLN X 126
 RLN XIII 323
 
 19
+
+804.10
+REGLEMENT SUR LES PRODUITS
+PHARMACIES ET LES DROGUERIES
+
+THERAPEUTIQUES,
+
+LES
+
+TABLE DES MATIERES
+Articles
+
+CHAPITRE 1 Dispositions générales
+But ...............................................................................
+Autorités compétentes
+a) Département de la santé et des affaires sociales ...
+b) pharmacien cantonal ..............................................
+CHAPITRE 2
+
+Fabrication et mise sur le marché
+Principe .......................................................................
+Autorisation cantonale de fabrication ..........................
+Conditions d'octroi de l'autorisation .............................
+Délivrance de l'autorisation .........................................
+Autorisation cantonale de mise sur le marché ............
+Interdiction ...................................................................
+
+CHAPITRE 3
+
+Prescription et remise
+
+Section 1
+
+Généralités
+Prescription .................................................................
+Remise de médicaments soumis à ordonnance .........
+Remise de médicaments non soumis à ordonnance ..
+Limitation du libre service
+a) principe ...................................................................
+b) exception ................................................................
+Vente par correspondance
+a) principe ...................................................................
+b) autorisation cantonale ............................................
+Importation de médicaments prêts à l'emploi non
+autorisés; tenue d'un registre ......................................
+
+Section 2
+
+4
+5
+6
+7
+8
+9
+
+10
+11
+12
+13
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+
+Remise de médicaments non soumis à
+ordonnance
+Identification des fabrications médicamenteuses
+personnalisées ............................................................
+Remise de médicaments
+a) sur conseil du pharmacien ......................................
+b) sur conseil du pharmacien ou du droguiste ............
+c) par les services de planification familiale ...............
+
+20
+
+2
+3
+
+Ordonnances
+Présentation ................................................................
+Exécution ....................................................................
+Validation ....................................................................
+Vérifications subséquentes .........................................
+Renouvellement ..........................................................
+Remplacement d'un médicament ................................
+Prescription de stupéfiants ..........................................
+Dossier du patient .......................................................
+Livre des ordonnances ................................................
+Identification des préparations magistrales .................
+
+Section 3
+
+1
+
+27
+28
+29
+30
+
+804.10
+Médicaments délivrés en vrac .....................................
+
+Section 4
+
+Utilisation de médicaments soumis à
+ordonnance
+Catégories professionnelles soumises à autorisation ..
+Directives ....................................................................
+
+CHAPITRE 4
+
+Exploitation
+
+Section 1
+
+Pharmacies publiques
+Autorisation .................................................................
+Demande écrite ...........................................................
+Obligation de renseigner .............................................
+Conditions matérielles .................................................
+Responsabilité d'une pharmacie publique ...................
+Instruction de la demande ...........................................
+Décision ......................................................................
+Durée et renouvellement .............................................
+Désignation .................................................................
+Indépendance du pharmacien responsable ................
+Présence d'un pharmacien ..........................................
+Démission ...................................................................
+Mutation dans le personnel .........................................
+Service de garde et service de nuit .............................
+Pharmacie de garde ....................................................
+
+Section 2
+
+32
+33
+
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+
+Pharmacies d'hôpitaux et autres institutions
+Autorisation .................................................................
+Conditions matérielles .................................................
+a) pharmacies d'hôpitaux et autres institutions ...........
+b) pharmacies d'unités ................................................
+Procédure de qualité ...................................................
+Responsabilité .............................................................
+Contrat d'assistance pharmaceutique .........................
+Livraison de médicaments ..........................................
+
+Section 3
+
+31
+
+49
+50
+51
+52
+53
+54
+55
+
+Drogueries
+Autorisation .................................................................
+Demande écrite ...........................................................
+Obligation de renseigner .............................................
+Conditions matérielles .................................................
+Responsabilité d'une droguerie ...................................
+Instruction de la demande ...........................................
+Décision ......................................................................
+Durée et renouvellement .............................................
+Désignation .................................................................
+Indépendance du droguiste responsable ....................
+Présence d'un droguiste ..............................................
+Démission ...................................................................
+Mutations dans le personnel .......................................
+
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+67
+68
+
+CHAPITRE 5 Dispositions particulières applicables au sang et
+
+autres produits sanguins
+Autorisation cantonale de stocker du sang et des
+produits sanguins ........................................................
+Conditions d'octroi de l'autorisation .............................
+
+69
+70
+
+21
+
+804.10
+Délivrance de l'autorisation .........................................
+
+71
+
+CHAPITRE 6 Dispositions particulières concernant
+
+l'utilisation des dispositifs médicaux
+Contrôle cantonal ........................................................
+Compétences ..............................................................
+
+72
+73
+
+CHAPITRE 7 Inspections
+Section 1
+Organisation
+Autorité compétente ....................................................
+Attributions ..................................................................
+
+Section 2
+
+Inspections ordinaires
+Principe .......................................................................
+Périodicité ...................................................................
+Contre-expertises ........................................................
+Elimination des produits thérapeutiques périmés ou
+non autorisés ...............................................................
+Procès-verbal d'inspection ..........................................
+
+Section 3
+
+74
+75
+76
+77
+78
+79
+80
+
+Inspections extraordinaires
+Principe .......................................................................
+Emoluments ................................................................
+
+81
+82
+
+CHAPITRE 8 Mesures administratives
+Retrait de l'autorisation ................................................
+
+83
+
+CHAPITRE 9 Dispositions transitoires et finales
+Autorisation d'exploiter une pharmacie ou une
+droguerie publiques et une pharmacie d'hôpital ou
+de tenir une pharmacie d'institution .............................
+Autorisation de fabriquer .............................................
+Spécialités de comptoir ...............................................
+Dépôt de médicaments ...............................................
+Abrogation ...................................................................
+Entrée en vigueur ........................................................
+
+22
+
+84
+85
+86
+87
+88
+89
