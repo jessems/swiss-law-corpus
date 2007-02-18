@@ -4,8 +4,8 @@ sr: "0.108"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/239"
 title: "Übereinkommen vom 18. Dezember 1979 zur Beseitigung jeder Form von Diskriminierung der Frau"
 lang: "de"
-version: "2006-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20060125/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20060125-de-pdf-a.pdf"
+version: "2007-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20070219/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20070219-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. Oktober 19962
 Schweizerische Ratifikationsurkunde hinterlegt am 27. März 1997
 In Kraft getreten für die Schweiz am 26. April 1997
 
-(Stand am 11. April 2006)
+(Stand am 19. Februar 2007)
 
 Die Vertragsstaaten dieses Übereinkommens –
 im Hinblick darauf, dass die Charta der Vereinten Nationen3 den Glauben an die
@@ -642,7 +642,7 @@ Geschehen in New York am 18. Dezember 1979.
 
 Beseitigung jeder Form von Diskriminierung der Frau - Übereink.
 
-Geltungsbereich am 25. Januar 20065
+Geltungsbereich am 19. Februar 20075
 Vertragsstaaten
 
 Ratifikation
@@ -678,19 +678,19 @@ Bolivien
 Bosnien und Herzegowina
 Botsuana
 Brasilien*
+Brunei*
 Bulgarien
 Burkina Faso
 Burundi
-Chile
+Chile*
 China*
 Hongkonga
 Macau* b
+Cook-Inseln*
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark* **
 Deutschland* **
-Dominica
-Dominikanische Republik
 
 5. März
 2003
@@ -738,6 +738,8 @@ Dominikanische Republik
 1996 B
 1. Februar
 1984
+24. Mai
+2006 B
 8. Februar
 1982
 14. Oktober
@@ -750,6 +752,8 @@ Dominikanische Republik
 1996
 19. Oktober
 1999
+11. August
+2006 B
 4. April
 1986
 18. Dezember 1995
@@ -757,8 +761,6 @@ Dominikanische Republik
 1983
 10. Juli
 1985
-15. September 1980
-2. September 1982
 
 4. April
 2003
@@ -805,6 +807,8 @@ Dominikanische Republik
 12. September 1996
 2. März
 1984
+23. Juni
+2006
 10. März
 1982
 13. November 1987
@@ -815,6 +819,7 @@ Dominikanische Republik
 3. September 1981
 13. November 1996
 20. Dezember 1999
+10. September 2006
 4. Mai
 1986
 17. Januar
@@ -823,14 +828,11 @@ Dominikanische Republik
 1983
 9. August
 1985
-3. September 1981
-2. Oktober
-1982
 
 5
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 15
 
@@ -847,6 +849,8 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Dominica
+Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador*
@@ -889,9 +893,9 @@ Kiribati
 Kolumbien
 Komoren
 Kongo (Brazzaville)
-Kongo (Kinshasa)
-Korea (Nord-)*
 
+15. September 1980
+2. September 1982
 2. Dezember 1998 B
 9. November 1981
 19. August
@@ -967,11 +971,10 @@ Korea (Nord-)*
 1994 B
 26. Juli
 1982
-17. Oktober
-1986
-27. Februar
-2001 B
 
+3. September 1981
+2. Oktober
+1982
 1. Januar
 1999
 9. Dezember 1981
@@ -1037,9 +1040,6 @@ Korea (Nord-)*
 30. November 1994
 25. August
 1982
-16. November 1986
-29. März
-2001
 
 16
 
@@ -1056,6 +1056,8 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Kongo (Kinshasa)
+Korea (Nord-)*
 Korea (Süd-)*
 Kroatien
 Kuba*
@@ -1076,6 +1078,7 @@ Malediven*
 Mali
 Malta*
 Marokko*
+Marshallinseln
 Mauretanien*
 Mauritius*
 Mazedonien
@@ -1084,6 +1087,7 @@ Mikronesien*
 Moldau
 Monaco*
 Mongolei
+Montenegro
 Mosambik
 Myanmar*
 Namibia
@@ -1096,11 +1100,11 @@ Niederlande* **
 Aruba
 Niederländische Antillen
 Niger*
-Nigeria
-Norwegen**
-Österreich* **
-Pakistan*
 
+17. Oktober
+1986
+27. Februar
+2001 B
 27. Dezember 1984
 9. September 1992 N
 17. Juli
@@ -1136,6 +1140,8 @@ Pakistan*
 1991 B
 21. Juni
 1993 B
+2. März
+2006 B
 10. Mai
 2001 B
 9. Juli
@@ -1151,6 +1157,8 @@ Pakistan*
 2005 B
 20. Juli
 1981
+23. Oktober
+2006 N
 21. April
 1997 B
 22. Juli
@@ -1174,15 +1182,10 @@ Pakistan*
 1991
 8. Oktober
 1999 B
-13. Juni
-1985
-21. Mai
-1981
-31. März
-1982
-12. März
-1996 B
 
+16. November 1986
+29. März
+2001
 26. Januar
 1985
 8. Oktober
@@ -1220,6 +1223,8 @@ Pakistan*
 1991
 21. Juli
 1993
+1. April
+2006
 9. Juni
 2001
 8. August
@@ -1233,6 +1238,8 @@ Pakistan*
 17. April
 2005
 3. September 1981
+3. Juni
+2006
 16. Mai
 1997
 21. August
@@ -1254,13 +1261,6 @@ Pakistan*
 22. August
 1991
 7. November 1999
-13. Juli
-1985
-3. September 1981
-30. April
-1982
-11. April
-1996
 17
 
 0.108
@@ -1276,6 +1276,11 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Nigeria
+Norwegen**
+Oman*
+Österreich* **
+Pakistan*
 Panama
 Papua-Neuguinea
 Paraguay
@@ -1315,12 +1320,17 @@ Tansania
 Thailand*
 Timor-Leste
 Togo
-Trinidad und Tobago*
-Tschad
-Tschechische Republik
-Tunesien*
-Türkei*
 
+13. Juni
+1985
+21. Mai
+1981
+7. Februar
+2006 B
+31. März
+1982
+12. März
+1996 B
 29. Oktober
 1981
 12. Januar
@@ -1393,15 +1403,16 @@ Türkei*
 16. April
 2003 B
 26. September 1983 B
-12. Januar
-1990
-9. Juni
-1995 B
-22. Februar
-1993 N
-20. September 1985
-20. Dezember 1985 B
 
+13. Juli
+1985
+3. September 1981
+9. März
+2006
+30. April
+1982
+11. April
+1996
 28. November 1981
 11. Februar
 1995
@@ -1465,16 +1476,6 @@ Türkei*
 2003
 26. Oktober
 1983
-11. Februar
-1990
-9. Juli
-1995
-1. Januar
-1993
-20. Oktober
-1985
-19. Januar
-1986
 
 18
 
@@ -1491,11 +1492,16 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Trinidad und Tobago*
+Tschad
+Tschechische Republik
+Tunesien*
+Türkei*
 Turkmenistan
 Tuvalu
 Uganda
 Ukraine
-Ungarn
+Ungarn**
 Uruguay
 Usbekistan
 Vanuatu
@@ -1512,6 +1518,14 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern
 
+12. Januar
+1990
+9. Juni
+1995 B
+22. Februar
+1993 N
+20. September 1985
+20. Dezember 1985 B
 1. Mai
 1997 B
 6. Oktober
@@ -1539,6 +1553,16 @@ Zypern
 7. April
 1986
 
+11. Februar
+1990
+9. Juli
+1995
+1. Januar
+1993
+20. Oktober
+1985
+19. Januar
+1986
 31. Mai
 1997
 5. November 1999

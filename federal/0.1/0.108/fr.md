@@ -4,8 +4,8 @@ sr: "0.108"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/239"
 title: "Convention du 18 décembre 1979 sur l'élimination de toutes les formes de discrimination à l'égard des femmes"
 lang: "fr"
-version: "2006-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20060125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20060125-fr-pdf-a.pdf"
+version: "2007-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20070219/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20070219-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 4 octobre 19961
 Instrument de ratification déposé par la Suisse le 27 mars 1997
 Entrée en vigueur pour la Suisse le 26 avril 1997
 
-(Etat le 11 avril 2006)
+(Etat le 19 février 2007)
 
 Les Etats parties à la présente Convention,
 Notant que la Charte des Nations Unies2 réaffirme la foi dans les droits fondamentaux de l’homme, dans la dignité et la valeur de la personne humaine et dans
@@ -656,7 +656,7 @@ En foi de quoi, les soussignés, à ce dûment habilités, ont signé la présen
 Fait à New York le 18 décembre 1979.
 (Suivent les signatures)
 
-Champ d’application le 25 janvier 20064
+Champ d’application le 19 février 20074
 Etats parties
 
 Ratification
@@ -796,7 +796,7 @@ Entrée en vigueur
 1990
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 Elimination de toutes les formes de discrimination à l'égard des femmes - conv.
 
@@ -810,6 +810,7 @@ succession (S)
 Bosnie et Herzégovine
 Botswana
 Brésil*
+Brunéi*
 Bulgarie
 Burkina Faso
 Burundi
@@ -850,11 +851,11 @@ Gabon
 Gambie
 Géorgie
 Ghana
-Grèce**
 
 1er septembre
 13 août
 1er février
+24 mai
 8 février
 14 octobre
 8 janvier
@@ -895,7 +896,6 @@ Grèce**
 16 avril
 26 octobre
 2 janvier
-7 juin
 
 0.108
 
@@ -904,6 +904,7 @@ Entrée en vigueur
 1993 S
 1996 A
 1984
+2006 A
 1982
 1987 A
 1992
@@ -944,11 +945,11 @@ Entrée en vigueur
 1993
 1994 A
 1986
-1983
 
 6 mars
 12 septembre
 2 mars
+23 juin
 10 mars
 13 novembre
 7 février
@@ -989,11 +990,11 @@ Entrée en vigueur
 16 mai
 25 novembre
 1er février
-7 juillet
 
 1992
 1996
 1984
+2006
 1982
 1987
 1992
@@ -1034,7 +1035,6 @@ Entrée en vigueur
 1993
 1994
 1986
-1983
 15
 
 0.108
@@ -1048,6 +1048,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Grèce**
 Grenade
 Guatemala
 Guinée
@@ -1056,7 +1057,9 @@ Guinée-Bissau
 Guyana
 Haïti
 Honduras
-Hongrie
+Hongrie**
+Iles Cook*
+Iles Marshall
 Inde*
 Indonésie*
 Iraq*
@@ -1089,10 +1092,8 @@ Maldives*
 Mali
 Malte*
 Maroc*
-Maurice*
-Mauritanie*
-Mexique* **
 
+7 juin
 30 août
 12 août
 9 août
@@ -1102,6 +1103,8 @@ Mexique* **
 20 juillet
 3 mars
 22 décembre
+11 août
+2 mars
 9 juillet
 13 septembre
 13 août
@@ -1134,14 +1137,12 @@ Mexique* **
 10 septembre
 8 mars
 21 juin
-9 juillet
-10 mai
-23 mars
 
 16
 
 Entrée en vigueur
 
+1983
 1990
 1982
 1982
@@ -1151,6 +1152,8 @@ Entrée en vigueur
 1981
 1983
 1980
+2006 A
+2006 A
 1993
 1984
 1986 A
@@ -1183,10 +1186,8 @@ Entrée en vigueur
 1985
 1991 A
 1993 A
-1984 A
-2001 A
-1981
 
+7 juillet
 29 septembre
 11 septembre
 8 septembre
@@ -1196,6 +1197,8 @@ Entrée en vigueur
 3 septembre
 2 avril
 3 septembre
+10 septembre
+1er avril
 8 août
 13 octobre
 12 septembre
@@ -1228,10 +1231,8 @@ Entrée en vigueur
 10 octobre
 7 avril
 21 juillet
-8 août
-9 juin
-3 septembre
 
+1983
 1990
 1982
 1982
@@ -1241,6 +1242,8 @@ Entrée en vigueur
 1981
 1983
 1981
+2006
+2006
 1993
 1984
 1986
@@ -1273,9 +1276,6 @@ Entrée en vigueur
 1985
 1991
 1993
-1984
-2001
-1981
 
 Elimination de toutes les formes de discrimination à l'égard des femmes - conv.
 
@@ -1286,6 +1286,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Maurice*
+9 juillet
+Mauritanie*
+10 mai
+23 mars
+Mexique* **
 Micronésie*
 1er septembre
 Moldova
@@ -1294,6 +1300,8 @@ Monaco*
 18 mars
 Mongolie
 20 juillet
+Monténégro
+23 octobre
 Mozambique
 21 avril
 Myanmar*
@@ -1308,14 +1316,16 @@ Niger*
 8 octobre
 Nigéria
 13 juin
-Norvège**
 21 mai
+Norvège**
 Nouvelle-Zélande*
 10 janvier
+10 janvier
 Iles Cook*
-10 janvier
-10 janvier
 Nioué*
+10 janvier
+Oman*
+7 février
 Ouganda
 22 juillet
 Ouzbékistan
@@ -1348,39 +1358,33 @@ République dominicaine
 2 septembre
 République tchèque
 22 février
-Roumanie**
 7 janvier
+Roumanie**
 Royaume-Uni* **
 7 avril
 Géorgie du Sud et Iles Sandwich 7 avril
 du Sud*
 Ile de Man*
 7 avril
-7 avril
 Iles Falkland*
+7 avril
 Iles Turques et Caïques*
 7 avril
 Iles Vierges britanniques*
 7 avril
-Russie
-23 janvier
-Rwanda
-2 mars
-Sainte-Lucie
-8 octobre
-Saint-Kitts-et-Nevis
-25 avril
-Saint-Vincent-et-les Grenadines
-4 août
 
 0.108
 
 Entrée en vigueur
 
+1984 A
+2001 A
+1981
 2004 A
 1994 A
 2005 A
 1981
+2006 S
 1997 A
 1997 A
 1992 A
@@ -1392,6 +1396,7 @@ Entrée en vigueur
 1985
 1985
 1985
+2006 A
 1985
 1995 A
 1996 A
@@ -1412,10 +1417,14 @@ Entrée en vigueur
 1986
 1986
 
+8 août
+9 juin
+3 septembre
 1er octobre
 31 juillet
 17 avril
 3 septembre
+3 juin
 16 mai
 21 août
 23 décembre
@@ -1427,6 +1436,7 @@ Entrée en vigueur
 9 février
 9 février
 9 février
+9 mars
 21 août
 18 août
 11 avril
@@ -1447,10 +1457,14 @@ Entrée en vigueur
 7 mai
 7 mai
 
+1984
+2001
+1981
 2004
 1994
 2005
 1981
+2006
 1997
 1997
 1992
@@ -1462,6 +1476,7 @@ Entrée en vigueur
 1985
 1985
 1985
+2006
 1985
 1995
 1996
@@ -1486,31 +1501,16 @@ Entrée en vigueur
 1986
 1986
 1986
-1981
-1981
-1982 A
-1985 A
-1981 A
 
 7 mai
 7 mai
 7 mai
 7 mai
-3 septembre
-3 septembre
-7 novembre
-25 mai
-3 septembre
 
 1986
 1986
 1986
 1986
-1981
-1981
-1982
-1985
-1981
 17
 
 0.108
@@ -1524,6 +1524,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Russie
+Rwanda
+Sainte-Lucie
+Saint-Kitts-et-Nevis
+Saint-Vincent-et-les Grenadines
 Salomon, Iles
 Samoa
 Sao Tomé-et-Principe
@@ -1558,6 +1563,11 @@ Venezuela*
 Vietnam*
 Yémen*
 
+23 janvier
+2 mars
+8 octobre
+25 avril
+4 août
 6 mai
 25 septembre
 3 juin
@@ -1596,6 +1606,11 @@ Yémen*
 
 Entrée en vigueur
 
+1981
+1981
+1982 A
+1985 A
+1981 A
 2002 A
 1992 A
 2003
@@ -1630,6 +1645,11 @@ Entrée en vigueur
 1982
 1984 A
 
+3 septembre
+3 septembre
+7 novembre
+25 mai
+3 septembre
 5 juin
 25 octobre
 3 juillet
@@ -1664,6 +1684,11 @@ Entrée en vigueur
 19 mars
 29 juin
 
+1981
+1981
+1982
+1985
+1981
 2002
 1992
 2003
