@@ -4,13 +4,14 @@ sr: "0.192.110.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/702_702_702"
 title: "Terzo protocollo addizionale del 6 marzo 1959 all'Accordo generale su i privilegi e le immunità del Consiglio d'Europa (con Statuto del Fondo di ristabilimento e Allegato)"
 lang: "it"
-version: "2004-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/702_702_702/20040316/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-702_702_702-20040316-it-pdf-a.pdf"
+version: "2007-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/702_702_702/20070219/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-702_702_702-20070219-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.192.110.33
 Traduzione1
+
+0.192.110.33
 
 Terzo Protocollo addizionale
 all’Accordo generale su i privilegi e le immunità
@@ -20,7 +21,7 @@ Approvato dall’Assemblea federale il 27 settembre 19732
 Istrumento d’adesione depositato dalla Svizzera il 13 dicembre 1973
 Entrato in vigore per la Svizzera il lo gennaio 1974
 
-(Stato 20 luglio 2004)
+(Stato 19 febbraio 2007)
 
 I Governi firmatari, Membri del Consiglio d’Europa, firmatari dell’Accordo generale su i privilegi e le immunità del Consiglio d’Europa3 o Parti di questo Accordo e
 nel contempo Membri del Fondo di ristabilimento del Consiglio d’Europa per i
@@ -40,6 +41,8 @@ Statuto, personalità e capacità
 Art. 1
 Lo Statuto del Fondo di Ristabilimento del Consiglio d’Europa, approvato con
 Risoluzione (56) 9 del Comitato dei Ministri, o emendato, sia da quest’ultimo, sia
+dal Comitato di Direzione che agisce nell’ambito dell’articolo IX (h) di questo
+Statuto, è parte integrante del presente Protocollo.
 RU 1974 702; FF 1973 1373
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -49,7 +52,7 @@ Art. 2 cpv. 1 del DF del 27 set. 1973 (RU 1974 700).
 3
 RS 0.192.110.3
 4
-Il testo dello statuto di questo Fondo è allegato al presente protocollo.
+Il testo dello Stat. di questo Fondo è all. al presente Prot.
 5
 RS 0.192.030
 
@@ -59,8 +62,6 @@ RS 0.192.030
 
 Organizzazioni internazionali
 
-dal Comitato di Direzione che agisce nell’ambito dell’articolo IX (h) di questo
-Statuto, è parte integrante del presente Protocollo.
 Il Fondo di Ristabilimento del Consiglio d’Europa ha piena personalità giuridica e
 specificatamente ha capacità di:
 (i)
@@ -100,14 +101,14 @@ sono sottratti a qualsiasi forma di pignoramento, sequestro o esecuzione prima c
 contro il Fondo sia stato reso un giudizio esecutorio non più suscettibile d’essere
 impugnato con i mezzi ordinari di ricorso.
 L’esecuzione forzata, sul territorio degli Stati membri del Fondo, delle sentenze
-pronunciate in seguito a una delle procedure arbitrali previste all’articolo 2 capover2
+pronunciate in seguito a una delle procedure arbitrali previste all’articolo 2 capoverso 3 è effettuata secondo le vie di diritto in vigore in ciascuno degli Stati e dopo che
+sarà stata apposta – senz’altro controllo di quello della verifica dell’autenticità di
+2
 
-Privilegi e immunità del Consiglio d’Europa – Terzo Protocollo addizionale
+Privilegi e immunità del Consiglio d’Europa – Terzo Prot. addizionale
 
 0.192.110.33
 
-so 3 è effettuata secondo le vie di diritto in vigore in ciascuno degli Stati e dopo che
-sarà stata apposta – senz’altro controllo di quello della verifica dell’autenticità di
 queste sentenze, della loro conformità alle regole di competenza e procedura stabilite
 dal Regolamento dei Mutui del Fondo, e dell’assenza di contraddizione fra le dette
 sentenze e un giudizio definitivo intervenuto nel paese interessato – la formula
@@ -139,6 +140,8 @@ Il Fondo di Ristabilimento è esonerato da ogni imposta, negli Stati membri del
 Fondo, sulle transazioni o operazioni relative ai prestiti che il Fondo contrae per
 devolverne il prodotto, conformemente al proprio scopo, alle necessità dei rifugiati e
 degli eccedenti di popolazione e ai mutui che consente o che garantisce alle condizioni statutarie previste.
+Nessuna esenzione è accordata al Fondo per quel che concerne imposte, tasse e
+diritti corrispondenti alla pura rimunerazione di servizi di pubblica utilità.
 
 3
 
@@ -146,8 +149,6 @@ degli eccedenti di popolazione e ai mutui che consente o che garantisce alle con
 
 Organizzazioni internazionali
 
-Nessuna esenzione è accordata al Fondo per quel che concerne imposte, tasse e
-diritti corrispondenti alla pura rimunerazione di servizi di pubblica utilità.
 I Governi degli Stati membri prendono, ogni volta che ciò è loro possibile, le disposizioni adeguate in vista:
 (a) dell’esenzione dalle imposte sui redditi spettanti agli interessi delle obbligazioni emesse o dei prestiti contratti dal Fondo;
 (b) della remissione o del rimborso del montante dei diritti indiretti e delle tasse
@@ -178,17 +179,16 @@ ogni Stato membro, per le loro comunicazioni ufficiali, un trattamento almeno
 favorevole quanto quello accordato da questo Membro alle missioni diplomatiche di
 ogni altro governo. La corrispondenza ufficiale o le altre comunicazioni ufficiali
 degli organi del Fondo non possono essere sottoposte a censura.
-
-4
-
-Privilegi e immunità del Consiglio d’Europa – Terzo Protocollo addizionale
-
-0.192.110.33
-
 Art. 10
 I membri del Comitato di Direzione, del Consiglio d’Amministrazione e dei Comitato di Sorveglianza godono dell’immunità di giurisdizione per gli atti compiti dagli
 stessi, compresi le parole e gli scritti, nella loro qualità ufficiale e nel limite delle
-loro competenze. Tale immunità continuerà a essere loro accordata anche a espirazione del mandato. Essi beneficiano inoltre, per quel che concerne le restrizioni
+loro competenze. Tale immunità continuerà a essere loro accordata anche a espira4
+
+Privilegi e immunità del Consiglio d’Europa – Terzo Prot. addizionale
+
+0.192.110.33
+
+zione del mandato. Essi beneficiano inoltre, per quel che concerne le restrizioni
 all’immigrazione, la registrazione degli stranieri, il regolamento di cambio e le
 agevolezze di viaggio, dello stesso trattamento dì quello accordato dagli Stati membri ai rappresentanti di altri Governi del Fondo che possiedono uno statuto equivalente. Le somme loro concesse in spese di rappresentanza o le spese inerenti
 all’esercizio delle loro funzioni non sottostanno ad alcuna imposizione fiscale.
@@ -217,14 +217,14 @@ del Consiglio d’Europa per quel che concerne sia il Governatore sia gli agenti
 Il Segretario Generale, dopo aver consultato il Governatore, può e deve levare
 l’immunità accordata ad un agente in tutti i casi dove, a suo parere, l’immunità
 impedisse l’esercizio normale della giustizia e possa essere levata senza nuocere al
+buon funzionamento del Fondo. Il Comitato della Direzione del Fondo è competente
+per decidere di levare le immunità al Governatore.
+
 5
 
 0.192.110.33
 
 Organizzazioni internazionali
-
-buon funzionamento del Fondo. Il Comitato della Direzione del Fondo è competente
-per decidere di levare le immunità al Governatore.
 
 Titolo V
 Applicazione dell’Accordo
@@ -258,18 +258,17 @@ Art. 17
 Ogni Governo divenuto, dopo la firma del presente Protocollo, Membro del Fondo,
 può aderire al Protocollo depositando uno strumento d’adesione presso il Segretario
 Generale del Consiglio d’Europa. Tale adesione avrà effetto alla data del deposito
-
-6
-
-Privilegi e immunità del Consiglio d’Europa – Terzo Protocollo addizionale
-
-0.192.110.33
-
 qualora l’adesione ha avuto luogo dopo l’entrata in vigore del Protocollo e alla data
 dell’entrata in vigore del Protocollo qualora l’adesione fosse anteriore.
 Ogni Governo che ha deposto uno strumento d’adesione prima dell’entrata in vigore
 dei Protocollo, lo applicherà subito, temporaneamente, nella misura compatibile con
 le proprie regole costituzionali.
+6
+
+Privilegi e immunità del Consiglio d’Europa – Terzo Prot. addizionale
+
+0.192.110.33
+
 In fede di che, i plenipotenziari sottoscritti, hanno firmato il presente Protocollo.
 Fatto a Strasburgo, il 6 marzo 1959, nelle lingue francese e inglese, i cui testi fanno
 egualmente fede, in un solo esemplare, che sarà depositato nell’archivio del Consiglio d’Europa.
@@ -283,13 +282,15 @@ firmatari o aderenti.
 
 Organizzazioni internazionali
 
-Campo d'applicazione del terzo protocollo addizionale il 16 marzo 2004
+Campo d’applicazione del Protocollo il 19 febbraio 20076
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Belgio
+Bosnia e Erzegovina
+Ceca, Repubblica*
 Cipro
 Croazia
 Danimarca
@@ -305,14 +306,16 @@ Lituania*
 Lussemburgo
 Malta
 Paesi Bassi*
-Repubblica Ceca*
 Slovenia
 Spagna*
 Svezia*
 Svizzera*
 Turchia
+Ungheria
 
 26 ottobre
+17 novembre
+9 febbraio
 30 novembre
 11 ottobre
 5 ottobre
@@ -328,20 +331,18 @@ Turchia
 13 settembre
 7 giugno
 8 agosto
-9 febbraio
 18 marzo
 16 dicembre
 18 settembre
 13 dicembre
 16 gennaio
-
-*
-
-8
+2 settembre
 
 Entrata in vigore
 
 1962
+2005 A
+2001 A
 1967 A
 1997 A
 1989 A
@@ -357,14 +358,16 @@ Entrata in vigore
 1960
 1977 A
 1978 A
-2001 A
 1997 A
 1996 A
 1992 A
 1973 A
 1975
+2004 A
 
 15 marzo
+17 novembre
+9 febbraio
 30 novembre
 11 ottobre
 5 ottobre
@@ -380,14 +383,16 @@ Entrata in vigore
 15 marzo
 7 giugno
 8 agosto
-9 febbraio
 18 marzo
 16 dicembre
 18 settembre
 1° gennaio
 16 gennaio
+2 settembre
 
 1963
+2005
+2001
 1967
 1997
 1989
@@ -403,26 +408,35 @@ Entrata in vigore
 1963
 1977
 1978
-2001
 1997
 1996
 1992
 1974
 1975
+2004
 
-Riserve e dichiarazione, vedi qui appresso.
-Le riserve e dichiarazione, ad eccezione di quella della Svizzera, non sono pubblicate nella
-RU. I testi in francese e in inglese possono essere consultati sul sito Internet del Consiglio
-d’Europa: http://conventions.coe.int/treaty/FR/cadreprincipal.htm oppure ottenuti presso
-la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
-3003 Berna.
+*
 
-Privilegi e immunità del Consiglio d’Europa – Terzo Protocollo addizionale
+Riserve e dichiarazioni.
+Le riserve e dichiarazione, ad eccezione di quella della Svizzera, non sono pubblicate
+nella RU. I testi in francese e in inglese possono essere consultati sul sito Internet del
+Consiglio d’Europa: http://conventions.coe.int/treaty/FR/cadreprincipal.htm oppure
+ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
+internazionali, 3003 Berna.
+
+6
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
+8
+
+Privilegi e immunità del Consiglio d’Europa – Terzo Prot. addizionale
 
 0.192.110.33
 
 Riserve e dichiarazioni
-Svizzera6
+Svizzera7
 Articolo 7 comma 2 per quel che concerne l’esonero delle imposte, la Confederazione Svizzera non è in grado d’accordare ai prestiti del Fondo di ristabilimento
 vantaggi superiori a quelli spettanti ai propri prestiti. Il comma 2 dell’articolo 7 non
 comporta quindi, per questo Governo, alcun obbligo d’emanare i disposti ivi previsti.
@@ -434,7 +448,7 @@ servizi ai quali essa fa ricorso. L’articolo 7 comma 4 lettera (b) non comport
 per questo Governo, alcun obbligo d’emanare i dispositivi ivi previsti per merci o
 servizi forniti al Fondo e utilizzati su territorio svizzero.
 
-6
+7
 
 Art. 2 cpv. 1 del DF del 27 set. 1973 (RU 1974 700).
 
@@ -448,7 +462,7 @@ Allegato
 
 Statuto
 del Fondo di Ristabilimento del Consiglio d’Europa
-Approvato dall’Assemblea federale il 27 settembre 19737
+Approvato dall’Assemblea federale il 27 settembre 19738
 Entrato in vigore per la Svizzera il lo gennaio 1974
 
 Art. 1
@@ -480,13 +494,13 @@ ammessi ad aderire al Fondo possono divenirne Membri, alle condizioni speciali c
 il Fondo può stabilire per ogni caso, conformemente alle disposizioni dell’articolo 4,
 sezione 2 (a) (ii).
 
-7
+8
 
 10
 
 Art. 1 cpv. 1 del DF del 27 set. 1973 (RU 1974 700).
 
-Privilegi e immunità del Consiglio d’Europa – Terzo Protocollo addizionale
+Privilegi e immunità del Consiglio d’Europa – Terzo Prot. addizionale
 
 Art. 4
 
@@ -500,7 +514,8 @@ sottoscritti dai Membri. Ogni titolo ha lo stesso valore nominale. 1 Membri si l
 Sezione 2 – Sottoscrizione
 (a) Ogni Membro sottoscrive un numero di titoli di partecipazione:
 (i) Il numero dei titoli di partecipazione messi a disposizione di ogni Stato
-membro del Consiglio d’Europa è fissato nella tabella allegata al presente statuto. Ciascuno di questi Membri del Fondo sottoscrive il numero di titoli di partecipazione che desidera, senza che la sottoscrizione iniziale possa tuttavia essere inferiore al quarto del numero di titoli che
+membro del Consiglio d’Europa è fissato nella tabella allegata al presente statuto. Ciascuno di questi Membri del Fondo sottoscrive il numero di titoli di partecipazione che desidera, senza che la sottoscrizione
+iniziale possa tuttavia essere inferiore al quarto del numero di titoli che
 gli sono riservati.
 (ii) Il numero dei titoli di partecipazione degli altri Membri aderenti al
 Fondo, sarà fissato d’accordo con il Comitato di Direzione del Fondo,
@@ -542,9 +557,9 @@ giuridica riconosciuta da questo Membro;
 (iii) mutui garantiti da un governo membro del Fondo e concessi a emigranti
 tramite il Membro o ogni persona giuridica riconosciuta da questo Membro;
 (iv) mutui accordati a ogni persona giuridica riconosciuta da un governo membro
-del Fondo qualora il Consiglio d’Amministrazione reputa che il mutuo richiesto è fornito di garanzie sufficienti e risponde alle condizioni specificate
-alla Sezione 3 più sopra, concernente i mutui previsti ai paragrafi (i), (ii), e
-(iii) della presente sezione8.
+del Fondo qualora il Consiglio d’Amministrazione reputa che il mutuo
+richiesto è fornito di garanzie sufficienti e risponde alle condizioni specificate alla Sezione 3 più sopra, concernente i mutui previsti ai paragrafi (i), (ii), e
+(iii) della presente sezione9.
 Sezione 2 – Garanzie
 Il Fondo può accordare garanzie per le operazioni derivanti dalla realizzazione degli
 scopi previsti all’articolo 2, a condizioni da determinarsi in ogni caso singolo.
@@ -568,13 +583,13 @@ Nei contratti di mutuo garantiti in virtù della sezione 1 (ii) e (iii) del pres
 titolo di questa garanzia, subentra al Fondo nei confronti dell’assuntore o degli
 assuntori del mutuo.
 
-8
+9
 
 12
 
 Risoluzione Il (1957) del Comitato di direzione.
 
-Privilegi e immunità del Consiglio d’Europa – Terzo Protocollo addizionale
+Privilegi e immunità del Consiglio d’Europa – Terzo Prot. addizionale
 
 0.192.110.33
 
@@ -646,8 +661,9 @@ in prestito fondi e fissare i diritti da accordare ai finanziatori o ai prestato
 compresi i loro diritti sugli averi del Fondo;
 (c) fissare le scadenze di liberazione secondo i bisogni del Fondo per la realizzazione dei suoi scopi;
 (d) fissare i principi di gestione del Fondo;
-(e) autorizzare i governi altri dai governi membri del Consiglio d’Europa ad aderire al Fondo, fissare le condizioni di tale ammissione e il numero dei titoli
-di partecipazione da sottoscrivere da questi governi;
+(e) autorizzare i governi altri dai governi membri del Consiglio d’Europa ad
+aderire al Fondo, fissare le condizioni di tale ammissione e il numero dei
+titoli di partecipazione da sottoscrivere da questi governi;
 (f) nominare il Governatore, revocarlo, accettarne le dimissioni;
 (g) raccomandare le misure legislative, internazionali o altre che i Membri adotteranno, specialmente per definire il regime speciale degli averi o beni del
 Fondo sul proprio territorio o sul territorio terzo, e gli impegni dei Membri
@@ -685,12 +701,13 @@ dell’articolo 7, sezione 2;
 
 14
 
-Privilegi e immunità del Consiglio d’Europa – Terzo Protocollo addizionale
+Privilegi e immunità del Consiglio d’Europa – Terzo Prot. addizionale
 
 0.192.110.33
 
-(b) approvare il bilancio di funzionamento del Fondo seguendo il principio secondo il quale le spese di gestione non possono eccedere i redditi d’interessi
-e di commissioni;
+(b) approvare il bilancio di funzionamento del Fondo seguendo il principio
+secondo il quale le spese di gestione non possono eccedere i redditi
+d’interessi e di commissioni;
 (c) dare al Governatore le direttive d’ordine generale o particolare;
 (d) stabilire il regolamento interno del Fondo e specialmente le condizioni di concessione di mutui o di garanzie di mutui;
 (e) presentare annualmente al Rappresentante Speciale, per essere sottoposto al
@@ -772,7 +789,7 @@ fissata dal Consiglio d’amministrazione.
 
 16
 
-Privilegi e immunità del Consiglio d’Europa – Terzo Protocollo addizionale
+Privilegi e immunità del Consiglio d’Europa – Terzo Prot. addizionale
 
 Art. 14
 
@@ -829,18 +846,20 @@ Il Governatore notificherà ai Membri del Fondo la data alla quale quest’ultim
 pronto ad iniziare la propria attività.
 Sezione 3 – Adesione
 (a) Ogni Membro del Consiglio d’Europa che non è Membro del Fondo può
-aderirvi indirizzando una dichiarazione al Comitato dei Ministri. Tale dichiarazione deve contenere l’accettazione del presente statuto da parte del Governo aderente e la sottoscrizione da parte di questo governo del numero di
-titoli di partecipazione fissato d’intesa con il Comitato di Direzione, conformemente all’articolo 4 del presente statuto.
+aderirvi indirizzando una dichiarazione al Comitato dei Ministri. Tale dichiarazione deve contenere l’accettazione del presente statuto da parte del
+Governo aderente e la sottoscrizione da parte di questo governo del numero
+di titoli di partecipazione fissato d’intesa con il Comitato di Direzione, conformemente all’articolo 4 del presente statuto.
 (b) Ogni governo non membro del Consiglio d’Europa che, conformemente alla
 sezione 1 paragrafo (e) dell’articolo 9 è stato ammesso ad aderire al Fondo,
 può aderirvi deponendo presso il Segretario Generale del Consiglio uno
 strumento nel quale certifica di accettare il presente statuto, di sottoscrivere
-il numero di titoli di partecipazione fissato d’accordo con il Comitato di Direzione, conformemente all’articolo 4 del presente statuto, di aver preso tutte
-le misure necessarie onde poter adempiere a tutti gli obblighi emananti dal
-presente statuto e di essersi conformato a tutte le condizioni d’ammissione
-fissate dal Comitato di Direzione.
+il numero di titoli di partecipazione fissato d’accordo con il Comitato di
+Direzione, conformemente all’articolo 4 del presente statuto, di aver preso
+tutte le misure necessarie onde poter adempiere a tutti gli obblighi emananti
+dal presente statuto e di essersi conformato a tutte le condizioni d’ammissione fissate dal Comitato di Direzione.
 (c) Il Segretario Generale del Consiglio d’Europa notificherà al Governatore e a
-tutti i Membri del Fondo ricevuta di ogni dichiarazione d’adesione e del deposito di ogni strumento d’adesione in applicazione dei paragrafi precedenti.
+tutti i Membri del Fondo ricevuta di ogni dichiarazione d’adesione e del
+deposito di ogni strumento d’adesione in applicazione dei paragrafi precedenti.
 Sezione 4 – Interpretazione del presente statuto
 Ogni decisione del Consiglio d’amministrazione relativa all’interpretazione del
 presente statuto può, su richiesta di un Membro essere portata davanti al Comitato di
@@ -854,19 +873,18 @@ membro del Consiglio che ha aderito al Fondo.
 
 18
 
-Privilegi e immunità del Consiglio d’Europa – Terzo Protocollo addizionale
+Privilegi e immunità del Consiglio d’Europa – Terzo Prot. addizionale
 
 0.192.110.33
 Allegato
 
 Tabella dei contributi al «Fondo di Ristabilimento del Consiglio
-d’Europa» sulla base di 10 milioni di dollari9
+d’Europa» sulla base di 10 milioni di dollari10
 
 Belgio
 Danimarca
 Francia
-Repubblica federale
-tedesca
+Germania
 Grecia
 Islanda
 Irlanda
@@ -889,29 +907,9 @@ titoli in
 ragione di 1 per
 1000 dollari
 
-Tasso
-di cambio
-(1.1.1955)
-
-Contributi
-in valuta nazionale
-
 3,3
 1,8
 18,4
-
-330
-180
-1 840
-
-0,02
-0,1448
-0,002857
-
-16 500 000
-1 243 094
-644 032 202
-
 18,4
 3,3
 0,2
@@ -925,6 +923,9 @@ in valuta nazionale
 7,8
 18,4
 
+330
+180
+1 840
 1 840
 330
 20
@@ -938,6 +939,20 @@ in valuta nazionale
 780
 1 840
 
+100,0
+
+10 000
+
+Tasso
+di cambio
+(1.1.1955)
+
+Contributi
+in valuta nazionale
+
+0,02
+0,1448
+0,002857
 0,2381
 0,03333
 0,614
@@ -951,6 +966,9 @@ in valuta nazionale
 0,3571
 2,80
 
+16 500 000
+1 243 094
+644 032 202
 7 727 845
 9 900 990
 325 733
@@ -964,13 +982,9 @@ in valuta nazionale
 2 184 262
 657 142
 
-100,0
-
-10 000
-
 La percentuale di ripartizione è quella adottata per i contributi al Consiglio d’Europa.
 
-9
+10
 
 La Svizzera ha sottoscritto titoli di partecipazione per una somma capitalizzabile
 di 180 000 dollari (art. 1 del DF del 28 set. 1978 – RS 192.11).
@@ -981,68 +995,90 @@ di 180 000 dollari (art. 1 del DF del 28 set. 1978 – RS 192.11).
 
 Organizzazioni internazionali
 
-Campo d’applicazione dello statuto il 16 marzo 2004
+Campo d’applicazione dello Statuto il 19 febbraio 2007
 Membri del Fondo
 
 dal:
 
+Albania
 Belgio
+Bosnia e Herzegovina
 Bulgaria
+Ceca, Repubblica
 Cipro
 Croazia
 Danimarca
+Estonia
 Finlandia
 Francia
+Georgia
+Germania
 Grecia
+Irlanda
 Islanda
 Italia
+Lettonia
 Liechtenstein
 Lituania
 Lussemburgo
 Macedonia
 Malta
+Moldova
 Norvegia
 Olanda
+Polonia
 Portogallo
-Repubblica federale di Germania
 Romania
-Santa Sede
 San Marino
+Santa Sede
+Serbia
+Slovacchia
 Slovenia
 Spagna
 Svezia
 Svizzera
 Turchia
-Yugoslavia*
+Ungheria
 
+24 giugno
 16 aprile
+18 dicembre
 28 maggio
+12 febbraio
 18 ottobre
 24 giugno
 1° aprile
+1° aprile
 13 maggio
 16 aprile
+10 gennaio
 16 aprile
 16 aprile
+30 novembre
 16 aprile
+16 aprile
+14 settembre
 1° gennaio
 8 gennaio
 16 aprile
 15 dicembre
 1° marzo
+4 maggio
 1° gennaio
 1° gennaio
+17 agosto
 1° agosto
-16 aprile
 5 marzo
-4 settembre
 27 aprile
+4 settembre
+23 aprile
+22 dicembre
 1 febbraio
 1° gennaio
 1° luglio
 1° gennaio
 16 aprile
-22 ottobre
+10 marzo
 
 *
 
@@ -1050,31 +1086,42 @@ Yugoslavia*
 
 Membro associato.
 
+1999
 1956
+2003
 1994
+1999
 1962
 1997
 1978
+1998
 1991
 1956
+2007
 1956
 1956
+2004
 1956
+1956
+1998
 1976
 1996
 1956
 1997
 1973
+1998
 1978
 1978
+1998
 1976
-1956
 1996
-1973
 1989
+1973
+2004
+1998
 1994
 1978
 1977
 1974
 1956
-1986
+1998
