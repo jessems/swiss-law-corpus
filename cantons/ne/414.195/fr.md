@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.195"
 title: "Arrêté concernant l'apprentissage et l'examen de fin d'apprentissage de forestier-bûcheron"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/61517/fr"
+version: "2007-02-19"
+source: "https://www.lexfind.ch/tolv/61518/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11627"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant l'apprentissage et l'examen
 de fin d'apprentissage de forestier-bûcheron
 
 Etat au
-24 mai 2006
+19 février 2007
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
@@ -147,33 +147,33 @@ Art. 1012) L'apprenti qui a subi avec succès l'examen de fin d'apprentissage
 reçoit le certificat fédéral de capacité délivré par le Département de l'éducation,
 de la culture et des sports.
 
-Frais des examens Art. 11
+Frais des examens Art. 1113)
 médicaux
 
-Les frais des deux examens médicaux obligatoires sont supportés par
-les pouvoirs publics, à raison de 50% par l'Etat de Neuchâtel et de 50% par la
-commune de domicile de l'apprenti ou par la commune du lieu d'apprentissage
-pour les apprentis domiciliés hors du canton.
+Les frais de l'examen médical obligatoire sont supportés par
+l'apprenant-e, ses représentants légaux ou par l'employeur.
 
 Frais de cours
 
 Art. 12 Le financement du solde des frais de cours d'introduction est
 supporté, après déduction des subsides fédéraux, en totalité par l'Etat de
+Neuchâtel. Le financement du solde des frais du cours supplémentaire est
 10)
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 12)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+13)
+Teneur selon A du 19 février 2007 (FO 2007 N° 15)
 11)
 
 2
 
 414.195
-Neuchâtel. Le financement du solde des frais du cours supplémentaire est
 supporté, après déduction des subsides fédéraux et autres participations, à
 raison de 50% par l'Etat et 50% par l'entreprise d'apprentissage.
-Autorité de recours Art. 1313)
+Autorité de recours Art. 1314)
 
 1
 
@@ -181,7 +181,7 @@ Les décisions rendues en application du présent règlement
 peuvent faire l'objet d'un recours, dans les vingt jours, en deux exemplaires, au
 Département de l'éducation, de la culture et des sports, puis au Tribunal
 administratif, conformément à la loi cantonale sur la procédure et la juridiction
-administratives, du 27 juin 197914).
+administratives, du 27 juin 197915).
 
 2
 
@@ -190,24 +190,24 @@ conclusions et les moyens de preuve éventuels.
 Abrogation
 
 Art. 14 L'arrêté concernant l'apprentissage et l'examen de fin d'apprentissage
-de forestier-bûcheron, du 19 août 198715), est abrogé.
+de forestier-bûcheron, du 19 août 198716), est abrogé.
 
 Dispositions
 finales
 
-Art. 1516) Le Département de l'éducation, de la culture et des sports et le
+Art. 1517) Le Département de l'éducation, de la culture et des sports et le
 Département de la gestion du territoire sont chargés de l'exécution du présent
 arrêté qui entre en vigueur immédiatement. Il sera publié dans la Feuille
 officielle et inséré au Recueil de la législation neuchâteloise.
 
-13)
+14)
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 RSN 152.130
-15)
-RLN XIII 26
 16)
+RLN XIII 26
+17)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-14)
+15)
 
 3
