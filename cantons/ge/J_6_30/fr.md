@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 30"
 title: "Loi concernant l'attribution de subventions aux institutions recevant des enfants d'âge préscolaire"
 lang: "fr"
-version: "1989-04-01"
-source: "https://www.lexfind.ch/tolv/171154/fr"
+version: "2007-02-20"
+source: "https://www.lexfind.ch/tolv/171158/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31014"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Loi concernant l'attribution de subventions aux
 institutions recevant des enfants d'âge
 préscolaire
+(LASIEP)
 
 J 6 30
 
@@ -34,7 +35,7 @@ a) en faire la demande à l'autorité municipale;
 b) répondre aux conditions de la loi sur le placement de mineurs hors du foyer familial, du 27 janvier 1989; (1)
 c) soumettre son budget et son compte d'exploitation à l'autorité communale.
 Art. 5 Principe
-1 L'autorité communale prend sa décision après consultation du service de protection de la jeunesse.
+1 L'autorité communale prend sa décision après consultation du service de protection des mineurs (2).
 2 Le subventionnement est basé sur le principe de l'encouragement aux conditions optima.
 3 Le montant de la subvention est fixé par la commune.
 Art. 6 Nature du subventionnement
@@ -52,7 +53,8 @@ Intitulé
 
 J 6 30
 
-L concernant l'attribution de subventions aux institutions recevant des enfants d'âge préscolaire
+L concernant l’attribution de subventions aux institutions recevant des enfants d’âge
+préscolaire
 
 Date d'adoption
 
@@ -63,10 +65,11 @@ Entrée en vigueur
 01.01.1972
 
 27.01.1989
+20.02.2007
 
 01.04.1989
+20.02.2007
 
-Modification :
+Modifications :
 1. n.t. : 4/b
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+2. n.t.: rectification selon 7C/1, B 2 05 (5/1)
