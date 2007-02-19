@@ -4,203 +4,93 @@ sr: "0.812.321"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1259_1259_1259"
 title: "Protocole additionnel du 24 juin 1976 à l'Accord européen sur l'échange de réactifs pour la détermination des groupes tissulaires"
 lang: "fr"
-version: "2006-06-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1259_1259_1259/20060621/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1259_1259_1259-20060621-fr-pdf-a.pdf"
-format: "pdf"
+version: "2007-02-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1259_1259_1259/20070220/fr/xml/fedlex-data-admin-ch-eli-cc-1977-1259_1259_1259-20070220-fr-xml-2.xml"
+format: "akn"
 ---
+
+(Etat le 20 février 2007)0.812.321[^1]as as
+
+0.812.321
 
 Texte original
 
-0.812.321
+Protocole additionnel<br>à l’Accord européen sur l’échange de réactifs<br>pour la détermination des groupes tissulaires
 
-Protocole additionnel
-à l’Accord européen sur l’échange de réactifs
-pour la détermination des groupes tissulaires
-Conclu à Strasbourg le 24 juin 1976
-Entré en vigueur pour la Suisse le 23 avril 1977
+Conclu à Strasbourg le 24 juin 1976<br>Entré en vigueur pour la Suisse le 23 avril 1977
 
-(Etat le 15 août 2006)
+(Etat le 20 février 2007)
 
-Les Etats membres du Conseil de l’Europe, signataires de l’Accord européen sur
-l’échange de réactifs pour la détermination des groupes tissulaires1 (ci-après dénommé «l’Accord» et du présent Protocole additionnel,
-Vu les dispositions de l’article 5, paragraphe 1 de l’Accord, aux termes duquel «les
-Parties Contractantes prendront toutes mesures nécessaires en vue d’exempter de
-tous droits d’importation les réactifs pour la détermination des groupes tissulaires
-mis à leur disposition par les autres Parties»;
-Considérant qu’en ce qui concerne les Etats membres de la Communauté Economique Européenne, l’engagement d’accorder cette exemption relève de la compétence
-de ladite Communauté qui dispose des pouvoirs nécessaires à cet effet en vertu du
-Traité qui l’a instituée;
-Considérant dès lors que pour les besoins de l’application de l’article 5, paragraphe 1 de l’Accord, il importe que la Communauté Economique Européenne
-puisse être Partie Contractante à l’Accord,
+Les Etats membres du Conseil de l’Europe, signataires de l’Accord européen sur l’échange de réactifs pour la détermination des groupes tissulaires[^2] (ci-après dénommé «l’Accord» et du présent Protocole additionnel,
+
+Vu les dispositions de l’art. 5, par. 1 de l’Accord, aux termes duquel «les Parties Contractantes prendront toutes mesures nécessaires en vue d’exempter de tous droits d’importation les réactifs pour la détermination des groupes tissulaires mis à leur disposition par les autres Parties»;
+
+Considérant qu’en ce qui concerne les Etats membres de la Communauté Economique Européenne, l’engagement d’accorder cette exemption relève de la compétence de ladite Communauté qui dispose des pouvoirs nécessaires à cet effet en vertu du Traité qui l’a instituée;
+
+Considérant dès lors que pour les besoins de l’application de l’art. 5, par. 1 de l’Accord, il importe que la Communauté Economique Européenne puisse être Partie Contractante à l’Accord,
+
 Sont convenus de ce qui suit:
-Art. 1
-La Communauté Economique Européenne peut devenir Partie Contractante à
-l’Accord par la signature de celui-ci.
-Art. 2
-Le présent Protocole additionnel est ouvert à la signature des Etats signataires de
-l’Accord qui peuvent devenir Parties au Protocole additionnel en suivant la procédure prévue à l’article 7 de l’Accord.
 
-RO 1977 1259
-1
-RS 812.32
+###### Art. 1
 
-1
+La Communauté Economique Européenne peut devenir Partie Contractante à l’Accord par la signature de celui-ci.
 
-0.812.321
+###### Art. 2
 
-Substances thérapeutiques. Matériel médical et de laboratoire
+Le présent Protocole additionnel est ouvert à la signature des Etats signataires de l’Accord qui peuvent devenir Parties au Protocole additionnel en suivant la procédure prévue à l’art. 7 de l’Accord.
 
-Art. 3
-Aucun Etat ne peut devenir Partie Contractante à l’Accord sans devenir en même
-temps Partie Contractante au présent Protocole additionnel, qui fait partie intégrante
-de l’Accord.
-Art. 4
+###### Art. 3
+
+Aucun Etat ne peut devenir Partie Contractante à l’Accord sans devenir en même temps Partie Contractante au présent Protocole additionnel, qui fait partie intégrante de l’Accord.
+
+###### Art. 4
+
 Le présent Protocole additionnel entrera en vigueur en même temps que l’Accord.
-Art. 5
+
+###### Art. 5
+
 Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil et à la Communauté Economique Européenne:
-a.
 
-toute signature du présent Protocole additionnel;
+- a. toute signature du présent Protocole additionnel;
+- b. le dépôt de tout instrument de ratification ou d’acceptation;
+- c. la date d’entrée en vigueur du présent Protocole additionnel.
 
-b.
+*En foi de quoi,* les soussignées, dûment autorisés à cet effet, ont signé le présent Protocole.
 
-le dépôt de tout instrument de ratification ou d’acceptation;
+Fait à Strasbourg, le 24 juin 1976, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacune des Parties signataires et adhérentes.
 
-c.
-
-la date d’entrée en vigueur du présent Protocole additionnel.
-
-En foi de quoi, les soussignées, dûment autorisés à cet effet, ont signé le présent
-Protocole.
-Fait à Strasbourg, le 24 juin 1976, en français et en anglais, les deux textes faisant
-également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de
-l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie
-certifiée conforme à chacune des Parties signataires et adhérentes.
 (Suivent les signatures)
 
-2
+Champ d’application le 20 février 2007
 
-Echange de réactifs pour la détermination des groupes tissulaires – Prot. add.
+| Etats parties | Ratification<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
+|---|---|---|---|---|
+| Belgique | 13 septembre | 1979 | 14 octobre | 1979 |
+| Chypre | 13 septembre | 1977 | 23 avril | 1977 |
+| Danemark | 5 juillet | 1978 | 6 août | 1978 |
+| Finlande | 22 décembre | 1994 | 23 janvier | 1995 |
+| France | 22 mars | 1977 | 23 avril | 1977 |
+| Grèce | 11 septembre | 1987 | 12 octobre | 1987 |
+| Irlande | 18 janvier | 1984 Si | 19 février | 1984 |
+| Italie | 15 juin | 1983 | 16 juillet | 1983 |
+| Liechtenstein | 27 janvier | 1983 | 28 février | 1983 |
+| Luxembourg | 12 avril | 1978 | 13 mai | 1978 |
+| Pays-Bas* | 12 avril | 1978 | 13 mai | 1978 |
+| Royaume-Uni | 8 février | 1979 Si | 9 mars | 1979 |
+| [tab]Guernesey | 6 mai | 1980 | 6 mai | 1980 |
+| [tab]Ile de Man | 6 mai | 1980 | 6 mai | 1980 |
+| [tab]Jersey | 6 mai | 1980 | 6 mai | 1980 |
+| Slovaquie | 21 janvier | 1999 | 22 janvier | 1999 |
+| Slovénie | 4 octobre | 2000 | 5 novembre | 2000 |
+| Suisse | 25 janvier | 1977 Si | 23 avril | 1977 |
+| Turquie | 1<sup>er</sup> décembre | 2004 | 2 janvier | 2005 |
+| * | Réserves et déclarations, voir ci-après. |  |  |  |
 
-0.812.321
+# Déclaration
 
-Champ d'application le 21 juin 20062
-Etats parties
-
-Ratification
-Signature sans
-réserve de ratification
-(Si)
-
-Entrée en vigueur
-
-Belgique
-Chypre
-Danemark
-Finlande
-France
-Grèce
-Irlande
-Italie
-Liechtenstein
-Luxembourg
-Pays-Bas*
-Royaume-Uni*
-Guernesey
-Ile de Man
-Jersey
-Suisse
-Turquie
-
-13 septembre
-13 septembre
-5 juillet
-22 décembre
-22 mars
-11 septembre
-18 janvier
-15 juin
-27 janvier
-12 avril
-12 avril
-8 février
-6 mai
-6 mai
-6 mai
-25 janvier
-1er décembre
-
-14 octobre
-23 avril
-6 août
-23 janvier
-23 avril
-12 octobre
-19 février
-16 juillet
-28 février
-13 mai
-13 mai
-9 mars
-6 mai
-6 mai
-6 mai
-23 avril
-2 janvier
-
-*
-
-1979
-1977
-1978
-1994
-1977
-1987
-1984 Si
-1983
-1983
-1978
-1978
-1979 Si
-1980
-1980
-1980
-1977 Si
-2004
-
-1979
-1977
-1978
-1995
-1977
-1987
-1984
-1983
-1983
-1978
-1978
-1979
-1980
-1980
-1980
-1977
-2005
-
-Réserves et déclarations, voir ci-après.
-
-Déclaration
 Pays-Bas
+
 Le protocole est applicable au Royaume en Europe.
 
-2
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
-
-3
-
-0.812.321
-
-4
-
-Substances thérapeutiques. Matériel médical et de laboratoire
+[^1]: RO 1977 1259
+[^2]: RS 812.32
