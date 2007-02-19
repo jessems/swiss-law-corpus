@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 17"
 title: "Loi de procédure fiscale"
 lang: "fr"
-version: "2006-08-29"
-source: "https://www.lexfind.ch/tolv/175729/fr"
+version: "2007-02-20"
+source: "https://www.lexfind.ch/tolv/175730/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31450"
 format: "pdf"
 ---
@@ -84,25 +84,25 @@ dont elles ont eu connaissance.
 4 Les dispositions de l'article 46 sont applicables aux membres des autorités visées à l'article 12, alinéa 1, lettres c et h.
 5 Tout fonctionnaire public, qui a révélé sans autorisation à un tiers un renseignement porté à sa connaissance sur une déclaration, un rôle de contribuable, une pièce annexe fournie
 par le contribuable ou sur la situation de son compte d'impôts est passible de la révocation, sans préjudice des peines prévues à l'article 320 du Code pénal.
-Art. 12 Exceptions au secret fiscal
-En faveur d'autres autorités cantonales
+Art. 12(2) Exceptions au secret fiscal
+En faveur des autorités cantonales
 
 1 Le département est autorisé à communiquer les renseignements nécessaires à l'application de la loi sur l'encouragement aux études, du 4 octobre 1989; de la loi sur l'orientation, la
 formation professionnelle, et le travail des jeunes gens, du 21 juin 1985 (3e partie, titre I, chapitre II); de la loi sur la formation continue des adultes, du 18 mai 2000; de la loi
-d'application de la loi fédérale sur l'assurance-maladie du 29 mai 1997; de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977 (chapitre III); de la loi
-générale sur les contributions publiques, du 9 novembre 1887; de la loi d'application du Code civil et du Code des obligations, du 7 mai 1981; de la loi sur la statistique publique
+d'application de la loi fédérale sur l'assurance-maladie, du 29 mai 1997; de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977 (chapitre III); de la loi
+générale sur les contributions publiques, du 9 novembre 1887; de la loi d'application du code civil et du code des obligations, du 7 mai 1981; de la loi sur la statistique publique
 cantonale, du 11 mars 1993; du règlement d'application de diverses dispositions fiscales fédérales, du 30 décembre 1958; de la présente loi; de la loi sur les prestations cantonales
-accordées aux chômeurs en fin de droit, du 18 novembre 1994; de la loi sur l'assistance publique, du 19 septembre 1980; de la loi sur les allocations familiales, du 1er mars 1996; de la
 
-loi sur le fonds pour la famille, du 1er mars 1996; de la loi sur le service de l'emploi et de la location de services, du 18 septembre 1992; de la loi d'application de la loi fédérale sur
-l'assurance-vieillesse et survivants, du 13 décembre 1947; de la loi sur les prestations fédérales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 14
-octobre 1965; de la loi sur les prestations cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 25 octobre 1968; de la loi relative à l'office
-cantonal de l'assurance-invalidité, du 10 juin 1993; de la loi fédérale sur le séjour et l'établissement des étrangers, du 26 mars 1931; du règlement d'application de l'ordonnance du
-Conseil fédéral limitant le nombre des étrangers, du 2 février 1977; de la loi sur l'énergie, du 18 septembre 1986, respectivement :
+accordées aux chômeurs en fin de droit, du 18 novembre 1994; de la loi sur l'assistance publique, du 19 septembre 1980; de la loi sur les allocations familiales, du 1er mars 1996; de la
+loi sur le service de l'emploi et la location de services, du 18 septembre 1992; de la loi sur les prestations fédérales complémentaires à l'assurance-vieillesse et survivants et à
+l'assurance-invalidité, du 14 octobre 1965,de la loi sur les prestations cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 25 octobre
+1968;de laloi relative à l'office cantonal des assurances sociales, du 20 septembre 2002; de la loi fédérale sur le séjour et l'établissement des étrangers, du 26 mars 1931; du règlement
+d'application de l'ordonnance du Conseil fédéral limitant le nombre des étrangers, du 25 septembre 2002; de la loi sur l'énergie, du 18 septembre 1986 ; de la loi sur l'avance et le
+recouvrement des pensions alimentaires, du 22 avril 1977 ; du règlement sur l'assistance juridique, du 18 mars 1996 ; de la loi sur l'aide à domicile, du 16 février 1992, de la loi sur le
+revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005 respectivement :(1)
 a) au personnel du service des allocations d'études et d'apprentissage du département de l'instruction publique;
 b) au personnel du service de l'assurance-maladie;
-c) à la commission des allocations spéciales, à la commission cantonale de recours en matière d'assurance-vieillesse et survivants, d'assurance-invalidité, d'allocations pour
-perte de gain et de prestations fédérales et cantonales complémentaires à l'AVS-AI, et au Tribunal administratif pour l'instruction des cas dont ils sont saisis;
+c) à la commission des allocations spéciales, au Tribunal cantonal des assurances sociales et au Tribunal administratif pour l'instruction des cas dont ils sont saisis; (1)
 d) au personnel du service du logement et du service de la surtaxe chargé du contrôle des conditions relatives aux locataires et de la perception des surtaxes;
 e) au personnel des communes genevoises, chargé du traitement des bordereaux de la taxe professionnelle communale;
 f) au personnel du registre foncier et de la direction cantonale de la mensuration officielle;
@@ -118,8 +118,9 @@ branche du bâtiment;
 m) au personnel de la caisse cantonale genevoise de compensation;
 n) au personnel de l'office cantonal des personnes âgées (OCPA) chargé d'appliquer la législation sur les prestations fédérales et cantonales complémentaires à l'AVS-AI;
 o) au personnel de l'office cantonal de l'assurance-invalidité (OCAI) chargé d'appliquer la loi fédérale sur l'assurance-invalidité, du 19 juin 1959;
-p) au service de la main-d'œuvre étrangère;
+p) à l'office cantonal de l'inspection et des relations du travail (5);
 q) au personnel de l'autorité compétente chargée de l'application de la loi sur l'énergie, du 18 septembre 1986.
+r) au personnel des offices et services chargés de l'application de la loi sur le revenu déterminant le droit aux prestations sociales cantonales du 19 mai 2005. (1)
 2 Le Conseil d'Etat édicte les dispositions d'exécution nécessaires de l'alinéa 1 du présent article.
 En cas de poursuite pénale
 
@@ -183,9 +184,9 @@ Art. 19 Notification
 1 Les décisions de taxation sont notifiées au contribuable par écrit et indiquent les voies de droit. Les autres décisions et prononcés doivent, en outre, être motivés.
 2 Toutes les communications à faire au contribuable lui sont adressées sous pli fermé. Elles sont recommandées lorsque la loi l'exige.
 3 Le département peut exiger que le contribuable qui a son domicile ou son siège à l'étranger désigne un représentant en Suisse.
+
 4 Lorsque le contribuable n'a pas de domicile connu ou qu'il se trouve à l'étranger, sans avoir de représentant ou de domicile de notification en Suisse, les décisions ou prononcés lui
 sont notifiés valablement par publication dans la Feuille d'avis officielle.
-
 Art. 20 Représentation contractuelle
 1 Le contribuable peut se faire représenter contractuellement devant les autorités chargées de l'application de la législation fiscale, dans la mesure où sa collaboration personnelle n'est
 pas nécessaire.
@@ -261,13 +262,13 @@ c) l'état complet des titres et des créances ainsi que celui des dettes.
 2 Les personnes physiques dont le revenu provient d'une activité lucrative indépendante et les personnes morales doivent joindre à leur déclaration, à chaque période fiscale, les
 extraits de comptes signés (bilan, compte de résultats et, le cas échéant, annexe) de la période concernée ou, à défaut d'une comptabilité tenue conformément à l'usage commercial,
 un état des actifs et des passifs, un relevé des recettes et des dépenses ainsi que des prélèvements et apports privés.
-Art. 29A(2) Déclaration sur un autre support ou par des moyens électroniques
+Art. 29A(3) Déclaration sur un autre support ou par des moyens électroniques
 1 Le contribuable peut également déposer sa déclaration par des moyens de transmission électronique des données ou sur un autre support que la formule officielle.
 2 Le Conseil d'Etat arrête les conditions que le contribuable doit respecter.
+
 Art. 30 Obligations propres aux propriétaires d'immeubles
 1 Le contribuable propriétaire d'un immeuble est tenu de communiquer au département l'état des revenus bruts de chacun des immeubles qu'il possède ou exploite, ainsi que tous
 autres renseignements jugés nécessaires pour déterminer la situation et la valeur exacte de chaque immeuble et de son revenu.
-
 2 Il doit notamment fournir au département la formule pour les nouvelles constructions, le questionnaire pour déterminer la valeur locative, un état locatif annuel pour chaque immeuble
 locatif, toutes pièces justifiant les loyers encaissés et toutes autres pièces nécessaires propres à justifier une déduction prévue par la législation fiscale.
 Art. 31 Collaboration ultérieure du contribuable
@@ -350,9 +351,9 @@ férié officiel, le délai expire le premier jour ouvrable qui suit.
 3 Passé le délai de trente jours, une réclamation tardive n'est recevable que si le contribuable établit que, par suite de service militaire, de service civil, de maladie, d'absence du pays
 ou pour d'autres motifs sérieux, il a été empêché de présenter sa réclamation en temps utile et qu'il l'a déposée dans les 30 jours après la fin de l'empêchement.
 Art. 42 Compétence du département
+
 1 Le département jouit des mêmes compétences dans la procédure de réclamation que dans celle de taxation.
 2 Aucune suite n'est donnée au retrait de la réclamation s'il apparaît, au vu des circonstances, que la taxation était inexacte.
-
 Art. 43 Décision
 1 Le département prend, après instruction, une décision sur la réclamation. Il peut déterminer à nouveau tous les éléments de l'impôt et, après avoir entendu le contribuable, également
 modifier la taxation au désavantage de celui-ci.
@@ -430,10 +431,10 @@ Art. 54 Pouvoirs de décision du Tribunal administratif et recours au Tribunal f
 1 Le Tribunal administratif prend sa décision après instruction du recours. Il peut à nouveau déterminer tous les éléments imposables et, après avoir entendu le contribuable, il peut
 également modifier la taxation au désavantage de ce dernier.
 2 La décision est motivée et notifiée par écrit au contribuable ainsi qu'au département, partie à la procédure. Dans le cas visé à l'alinéa 3 du présent article, la décision est notifiée à
+
 l'Administration fédérale des contributions.
 3 Le jugement du Tribunal administratif peut faire l'objet d'un recours de droit administratif devant le Tribunal fédéral, lorsqu'il porte sur une matière réglée dans les titres deuxième à
 cinquième et sixième, chapitre 1 er, LHID.
-
 4 Le contribuable, le département et l'Administration fédérale des contributions ont le droit de recourir.
 5 En cas d'acceptation du recours, le Tribunal fédéral annule la décision attaquée et renvoie l'affaire pour nouvelle décision à l'autorité inférieure.
 
@@ -510,10 +511,10 @@ Chapitre III Procédure
 Art. 64 Mesures conservatoires
 1 Les héritiers et les personnes qui administrent ou ont la garde des biens successoraux ne peuvent pas en disposer, avant l'inventaire, sans l'assentiment du département.
 2 Afin d'assurer l'exactitude de l'inventaire, le département peut ordonner l'apposition immédiate de scellés.
+
 Art. 65 Obligation de collaborer
 1 Les héritiers, les représentants légaux d'héritiers, l'administrateur de la succession et l'exécuteur testamentaire doivent :
 a) donner, conformément à la vérité, tous renseignements utiles à la détermination de la fortune du défunt, de son conjoint ainsi que de celle des enfants mineurs sous son
-
 autorité parentale;
 b) produire tous les livres, pièces justificatives, relevés de situation ou autres documents permettant d'établir l'état de la succession;
 c) donner accès à tous les locaux et meubles dont disposait le défunt.
@@ -593,10 +594,10 @@ punie d'une amende.
 personnalité juridique.
 
 Chapitre IV Procédure
+
 Art. 75 En général
 1 Le département est l'autorité compétente en matière de poursuite en cas de soustraction d'impôt et de violation des règles de procédure.
 2 L'instruction terminée, l'autorité compétente rend une décision de condamnation ou de non-lieu, qui est notifiée par écrit à l'intéressé.
-
 3 Les dispositions sur les principes généraux de procédure, les procédures de taxation et de recours s'appliquent par analogie.
 Art. 76 En cas de soustraction d'impôt
 1 L'ouverture d'une procédure pénale pour soustraction d'impôt doit être communiquée par écrit à l'intéressé. Celui-ci est invité à s'exprimer sur les griefs retenus à son encontre.
@@ -625,17 +626,14 @@ novembre 1887.
 Titre II Délits
 Art. 79 Usage de faux
 1 Celui qui, dans le but de commettre une soustraction d'impôt au sens des articles 69 à 71, fait usage de titres faux, falsifiés ou inexacts quant à leur contenu, tels que des livres
-comptables, des bilans, des comptes de résultats, des annexes ou des certificats de salaire et autres attestations de tiers, dans le dessein de tromper le département, sera puni de
-l'emprisonnement ou de l'amende jusqu'à 30 000 F.
+comptables, des bilans, des comptes de résultats, des annexes ou des certificats de salaire et autres attestations de tiers, dans le dessein de tromper le département, sera puni d'une
+peine privative de liberté de trois ans au plus ou d'une peine pécuniaire.(4)
 2 La répression de la soustraction d'impôt demeure réservée.
-Art. 80 Procédure et exécution
-1 Le département dénonce le délit fiscal au Ministère public cantonal.
-2 Le Tribunal de police est compétent pour juger des délits fiscaux.
-3 Pour le surplus, les dispositions du Code de procédure pénale, du 29 septembre 1977, sont applicables.
-Art. 81 Prescription de la poursuite pénale
-1 La poursuite pénale des délits fiscaux se prescrit par dix ans à compter du jour où le délinquant a exercé sa dernière activité coupable.
-2 La prescription est interrompue par tout acte de procédure tendant à la poursuite du délit introduit à l'encontre de l'auteur, de l'instigateur ou du complice. L'interruption est opposable
-à chacune de ces personnes. Un nouveau délai commence à courir à chaque interruption; la prescription ne peut toutefois être prolongée de plus de cinq ans.
+Art. 80(4) Procédure
+1 Le département dénonce le délit fiscal au procureur général.
+2 Les dispositions du code de procédure pénale s'appliquent.
+Art. 81(4) Prescription de la poursuite pénale
+La poursuite pénale des délits fiscaux se prescrit par 15 ans à compter du jour où le délinquant a exercé sa dernière activité coupable.
 
 Titre III Dispositions générales du Code pénal suisse
 Art. 82
@@ -662,20 +660,31 @@ D 3 17
 
 L de procédure fiscale
 
+04.10.2001
+
 Date d'adoption
+01.01.2002
 
 Entrée en vigueur
 
-04.10.2001
+1. n. : 12/1r; n.t. : 12/1, 12/1c
+2. n.t. : rectification selon 7C/1, B 2 05 (12)
+3. n. : 29A
+4. n.t. : 79/1, 80, 81
+5. n.t. : rectification selon 7C/1, B 2 05 (12/1p)
 
-01.01.2002
-
+19.05.2005
 30.05.2006
 23.06.2006
+17.11.2006
+20.02.2007
 
+01.01.2007
 30.05.2006
 29.08.2006
+27.01.2007
+20.02.2007
 
 Modifications :
-1. n.t. : rectification selon 7C/1, B 2 05 (12)
-2. n. : 29A
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
