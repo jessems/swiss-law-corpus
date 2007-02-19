@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 15.01"
 title: "Règlement d'application de la loi sur les prestations cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/170016/fr"
+version: "2007-02-20"
+source: "https://www.lexfind.ch/tolv/170019/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30902"
 format: "pdf"
 ---
@@ -13,6 +13,7 @@ Règlement d'application de la loi sur les
 prestations cantonales complémentaires à
 l'assurance-vieillesse et survivants et à
 l'assurance-invalidité
+(RPCC)
 
 J 7 15.01
 
@@ -22,15 +23,15 @@ du 25 juin 1999
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
 vu l'article 3, alinéa 3, de la loi sur les prestations cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 25 octobre 1968; (2)
-vu l'ordonnance 03 concernant les adaptations dans le régime des prestations complémentaires à l'AVS/AI arrêtée par le Conseil fédéral, (2)
+vu l'ordonnance 07 concernant les adaptations dans le régime des prestations complémentaires à l'AVS/AI du 22 septembre 2006, (6)
 arrête :
 
 Chapitre I Conditions pour bénéficier des prestations
 Art. 1 Résidence et placement
 1 Le bénéficiaire qui séjourne hors du canton plus de 3 mois au total par année perd son droit aux prestations à moins qu'il ne s'agisse d'une hospitalisation ou d'un placement dans un
 home ou dans un établissement médico-social pour personnes âgées ou invalides.
-2 Sont notamment considérées comme autorités compétentes pour le placement de l'intéressé hors canton : les Hôpitaux universitaires de Genève, le tuteur général, le service de
-protection de la jeunesse, Pro Infirmis.
+2 Sont notamment considérées comme autorités compétentes pour le placement de l'intéressé hors canton : les Hôpitaux universitaires de Genève, le service des tutelles d'adultes (7),
+le service de protection des mineurs(7), Pro Infirmis.
 3 Exceptionnellement, des prestations peuvent être versées à un orphelin ou un invalide placé hors du canton par ses propres parents ou représentants légaux. L'opportunité du
 placement peut être soumise à l'appréciation a posteriori des autorités mentionnées à l'alinéa 2. Les prestations sont calculées de façon à ne pas assurer au bénéficiaire une situation
 économique réelle plus aisée que s'il avait été placé dans le canton.
@@ -45,24 +46,26 @@ départ. Dans le cas contraire, le délai de carence recommence à courir.
 
 Chapitre II Règles pour le calcul des prestations
 Art. 3 Montants
-1 Le revenu minimum cantonal d'aide sociale garanti, dès le 1 er janvier 2005, s'élève à :
-a) 23 477 F, s'il s'agit d'une personne célibataire, veuve, divorcée, séparée de corps ou de fait;
-b) 35 216 F, s'il s'agit d'un couple, dont l'un des conjoints a atteint l'âge de la retraite;
-c) 11 739 F, s'il s'agit d'un orphelin;
-d) 23 477 F, s'il s'agit d'un invalide dont le taux d'invalidité est inférieur à 70%;
-e) 26 999 F, s'il s'agit d'un invalide dont le taux d'invalidité est de 70% ou plus;
-f) 35 216 F, s'il s'agit d'un invalide dont le taux d'invalidité est inférieur à 70% et dont le conjoint est, soit une personne valide, soit une personne invalide dont le taux d'invalidité
-est inférieur à 70%;
-g) 38 738 F, s'il s'agit d'un invalide dont le taux d'invalidité est de 70% ou plus et dont le conjoint est, soit une personne valide, soit une personne invalide dont le taux d'invalidité
-est inférieur à 70%;
-h) 41 085 F, s'il s'agit d'un invalide dont le taux d'invalidité est de 70% ou plus et dont le conjoint est un invalide dont le taux d'invalidité est de 70% ou plus;
-i) 11 739 F, pour le 1 er et 2 e enfant à charge;
-j) 7 747 F, pour le 3 e et 4 e enfant ou orphelin;
-k) 3 874 F, à partir du 5 e enfant ou orphelin et pour les suivants. (4)
+1 Le revenu minimum cantonal d'aide sociale garanti, dès le 1 er janvier 2007, s'élève à : (6)
+a) 24 134 F, s'il s'agit d'une personne célibataire, veuve, divorcée, dont le partenariat enregistré a été dissous, ou qui vit séparée de son conjoint ou de son partenaire enregistré;
+b) 36 201 F, s'il s'agit d'un couple, dont l'un des conjoints ou des partenaires enregistrés a atteint l'âge de la retraite;
+c) 12 067 F, s'il s'agit d'un orphelin;
+d) 24 134 F, s'il s'agit d'un invalide dont le taux d'invalidité est inférieur à 70%;
+e) 27 754 F, s'il s'agit d'un invalide dont le taux d'invalidité est de 70% ou plus;
+f) 36 201 F, s'il s'agit d'un invalide dont le taux d'invalidité est inférieur à 70% et dont le conjoint ou le partenaire enregistré est soit une personne valide, soit une personne invalide
+dont le taux d'invalidité est inférieur à 70%;
+g) 39 821 F, s'il s'agit d'un invalide dont le taux d'invalidité est de 70% ou plus et dont le conjoint ou le partenaire enregistré est soit une personne valide, soit une personne
+invalide dont le taux d'invalidité est inférieur à 70%;
+h) 42 235 F, s'il s'agit d'un invalide dont le taux d'invalidité est de 70% ou plus et dont le conjoint ou le partenaire enregistré est un invalide dont le taux d'invalidité est de 70% ou
+plus;
+i) 12 067 F, pour le 1 er et 2 e enfant à charge;
+j) 7 964 F, pour le 3 e et 4 e enfant ou orphelin;
+k) 3 982 F, à partir du 5 e enfant ou orphelin et pour les suivants. (6)
 2 Lorsque le bénéficiaire d'une prestation d'invalidité atteint l'âge de la retraite, son revenu minimum cantonal d'aide sociale est calculé avec les montants prévus pour la couverture
-des besoins vitaux des invalides. S'il est marié, le montant prévu pour la couverture des besoins vitaux du couple correspond aux montants prévus sous lettres g ou h, mentionnés cidessus.
+des besoins vitaux des invalides. S'il est marié ou lié par un partenariat enregistré, le montant prévu pour la couverture des besoins vitaux du couple correspond aux montants prévus
+sous lettres g ou h, mentionnés ci-dessus.(5)
 3 Le forfait pour dépenses personnelles, prévu par l'article 6, alinéa 2, lettre b, de la loi, s'élève à 3 600 F par an pour les personnes âgées et à 4 800 F par an pour les invalides. Son
-versement est suspendu lorsque le pensionnaire dispose d'un montant capitalisé supérieur à 1 200 F.
+versement est suspendu lorsque le pensionnaire dispose d'un montant capitalisé supérieur à 1 200 F (personnes âgées) et 1 600 F (personnes invalides). (6)
 Art. 4 Dépense pour loyer
 1 La dépense maximale reconnue par année pour le loyer, au sens de l'article 6, alinéa 1, lettre a, de la loi, s'élève à 13 200 F pour les personnes seules et à 15 000 F pour les couples
 et les personnes qui ont des enfants ayant ou donnant droit à une rente.(1)
@@ -92,10 +95,10 @@ Art. 7A (4) Participation financière et modalités pour la remise des abonnemen
 est de 60 F par année et par abonnement.
 2 L'office communique aux TPG, par voie électronique, la liste des personnes pouvant bénéficier de la remise d'un abonnement.
 3 Les TPG sont chargés de la remise des abonnements aux ayants droit, sur présentation du justificatif du paiement de la participation financière.
+
 4 Les TPG communiquent à l'office, par voie électronique, la liste des personnes ayant effectivement bénéficié de la remise d'un abonnement et le type d'abonnement délivré.
 
 Chapitre IV Procédure de demande, de versement et de restitution des prestations indues et demande de
-
 remise (3)
 Art. 8 Information
 1 L'office pratique une politique d'information à l'égard des ayants droit potentiels.
@@ -104,8 +107,8 @@ modifications légales et de tout fait nouveau.
 Art. 9 Demande
 1 La demande déposée au titre de la loi sur les prestations fédérales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 14 octobre 1965, tient lieu de
 demande pour les prestations complémentaires cantonales.
-2 L'ayant droit, son représentant légal, son conjoint, ses parents ou grands-parents, ses enfants ou petits enfants, ses frères et sœurs, ainsi que le tiers ou l'autorité au sens de l'article
-22 de la loi, sont compétents pour faire la demande. Ils doivent la signer.
+2 L'ayant droit, son représentant légal, son conjoint ou son partenaire enregistré, ses parents ou grands-parents, ses enfants ou petits-enfants, ses frères et sœurs, ainsi que le tiers ou
+l'autorité au sens de l'article 22 de la loi, sont compétents pour faire la demande. Ils doivent la signer.(5)
 3 L'intéressé qui déclare à l'office un fait de nature à entraîner le versement de prestations de la loi qui est à la base du présent règlement est dispensé de présenter une nouvelle
 demande, s'il s'agit :
 a) d'un bénéficiaire de la loi sur les prestations complémentaires fédérales;
@@ -167,16 +170,16 @@ b) la complexité de l'affaire l'exige;
 c) l'intéressé est dans le besoin.
 3 Le refus de l'assistance juridique gratuite fait l'objet d'une décision susceptible d'être attaquée par la voie du recours auprès du Tribunal cantonal des assurances sociales.
 
-Chapitre VI(3) Dispositions finales
+Chapitre VI(3) Dispositions finales et transitoires
 Art. 21(3) Clause abrogatoire
 1 Le règlement d'application de la loi sur les prestations cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 23 décembre 1998, est abrogé.
+
 Modification du 22 décembre 2004
 
 2 Le règlement relatif à la remise d'abonnements des transports publics, du 5 janvier 1972, est abrogé. (4)
 Art. 22(3) Entrée en vigueur
-
 Le présent règlement entre en vigueur rétroactivement le 1 er janvier 1999.
-Art. 23(3) Disposition transitoire
+Art. 23(3) Dispositions transitoires
 Le département de l'action sociale et de la santé est chargé de discuter avec les associations représentatives des bénéficiaires les modalités de versement rétroactif des prestations
 pour l'année 1999.
 
@@ -188,8 +191,8 @@ Date d'adoption Entrée en vigueur
 
 J 7 15.01
 
-R d'application de la loi sur les prestations cantonales complémentaires à l'assurance-vieillesse et
-survivants et à l'assurance-invalidité
+R d’application de la loi sur les prestations cantonales complémentaires à l’assurance-vieillesse et
+survivants et à l’assurance-invalidité
 
 25.06.1999
 
@@ -204,8 +207,14 @@ survivants et à l'assurance-invalidité
 01.10.2004
 
 22.12.2004
+01.11.2006
+29.11.2006
+20.02.2007
 
 01.01.2005
+01.01.2007
+01.01.2007
+20.02.2007
 
 Modifications :
 1. n.t. : 3/1, 4/1, 13
@@ -214,7 +223,8 @@ Modifications :
 21-23) 15-20, (d. : chap. V
 n.t. : 9/4, 14, chap. IV
 4. n. : chap. IIIA, 7A, 21/2; n.t. : 3/1, 6
+5. n.t. : 3/1a, 3/1b, 3/1f, 3/1g, 3/1h, 3/2, 9/2
+6. n.t. : 2°cons., 3/1, 3/3
+7. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 
 chap. VI) chap. V;
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
