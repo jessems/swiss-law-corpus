@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 30"
 title: "Loi sur les juridictions pour enfants et adolescents"
 lang: "fr"
-version: "2001-02-10"
-source: "https://www.lexfind.ch/tolv/173709/fr"
+version: "2007-02-20"
+source: "https://www.lexfind.ch/tolv/173710/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31268"
 format: "pdf"
 ---
@@ -23,9 +23,10 @@ décrète ce qui suit :
 
 Titre I Enfants
 Art. 1 Compétence
-1 Le directeur du service de protection de la jeunesse (ci-après : le directeur), ou l'un de ses adjoints, exerce la fonction de juge des enfants. Il est assisté, en règle générale, d'un
+1 Le directeur du service de protection des mineurs (7) (ci-après : le directeur), ou l'un de ses adjoints, exerce la fonction de juge des enfants. Il est assisté, en règle générale, d'un
 secrétaire.
-2 Il procède à l'instruction de toutes les infractions commises par les enfants (art. 82 du code pénal) et statue sur celles-ci. Demeurent réservés les articles 5, alinéa 2, 7 et 8.
+2 Il procède à l'instruction de toutes les infractions commises par un mineur âgé de moins de 15 ans au moment de l'acte (enfant) et statue sur celles-ci. (6) Demeurent réservés les
+articles 5, alinéa 2, 7 et 8.
 Art. 2 Information
 Au début de l'information, le directeur recueille les renseignements médico-sociaux, notamment auprès des services de l'office de la jeunesse.
 Art. 3 Convocation et audition
@@ -42,9 +43,17 @@ Art. 5 Mesures provisoires
 1 Le directeur peut ordonner l'observation et l'expertise en milieu naturel.
 2 Si l'observation, l'expertise et le placement provisoire hors du milieu naturel s'imposent, le directeur transmet la cause au Tribunal de la jeunesse (ci-après : le tribunal) avec un
 préavis.
+Art. 5A (6) Recours
+1 Toutes les décisions prises par le directeur au cours de l'instruction préparatoire sont susceptibles de recours devant la Chambre de recours de la Cour de justice.
+2 Le mineur capable de discernement et ses représentants légaux ont qualité pour recourir.
+3 Le délai de recours est de 10 jours à compter de celui où connaissance a été prise de la décision.
+4 Le recours, sommairement motivé, est déposé ou adressé au greffe de la Cour de justice.
+5 Le président de la Chambre de recours avise le directeur, qui transmet son dossier avec ses observations.
+6 Si elles en font la demande, les personnes visées à l'alinéa 2 sont entendues.
+7 Le recours n'a d'effet suspensif que si le président de la Chambre de recours le décide.
 Art. 6 Décision
 1 L'instruction terminée, le directeur statue.
-2 La décision, non susceptible d'appel, est motivée en fait et en droit. Elle est notifiée au représentant légal et, pour ses pupilles, au service du tuteur général.
+2 Motivée en fait et en droit, la décision est notifiée au mineur capable de discernement, à ses représentants légaux et au procureur général. (6)
 Art. 7 Restriction de compétence
 Les mesures qui ont pour conséquence d'éloigner l'enfant de son milieu naturel sont proposées par le directeur au tribunal, qui statue.
 Art. 8 Dessaisissement volontaire
@@ -53,21 +62,31 @@ Art. 9 Renvoi
 Dans les cas prévus par les articles 5, alinéas 2, 7 et 8, les dispositions du titre II sont applicables.
 Art. 10 Exécution des décisions
 Le directeur est l'autorité d'exécution.
+Art. 10A(6) Cassation
+1 Les décisions prises par le directeur en sa qualité d'autorité de jugement et d'autorité d'exécution peuvent faire l'objet d'un pourvoi en cassation.
+2 Le mineur capable de discernement, ses représentants légaux et le procureur général, qui acquiert la qualité de partie pour ce stade de la procédure, ont qualité pour recourir.
+3 Les articles 340 à 356 du code de procédure pénale, du 29 septembre 1977, s'appliquent.
+4 Le pourvoi en cassation n'a d'effet suspensif que si le président de la Cour le décide.
+Art. 10B(6) Révision
+1 Les décisions prises par le directeur en sa qualité d'autorité de jugement et d'autorité d'exécution peuvent faire l'objet d'une demande en révision.
+2 Le mineur capable de discernement, ses représentants légaux et le procureur général, qui acquiert la qualité de partie pour ce stade de la procédure, ont qualité pour agir.
+3 Les articles 357 et 359 à 368 du code de procédure pénale, du 29 septembre 1977, s'appliquent.
 
 Titre II Adolescents
 Chapitre I Compétence
-Art. 11 En général
-Le tribunal connaît de toutes les infractions commises par les adolescents (art. 89 code pénal).
+Art. 11(6) En général
+Le tribunal connaît de toutes les infractions commises par un mineur âgé de 15 ans ou plus au moment de l'acte (adolescent).
 Art. 12 Contraventions
 1 Le tribunal est saisi des contraventions commises par les adolescents, sauf paiement ou transaction devant l'autorité administrative.
-2 Si l'adolescent ou son représentant légal conteste, conformément aux dispositions du code de procédure pénale, l'infraction ou le montant de l'amende ou si celle-ci n'est pas payée,
-l'un des juges instruit et statue.
+2 Si l'adolescent ou son représentant légal conteste, conformément aux dispositions du code de procédure pénale, du 29 septembre 1977, l'infraction ou le montant de l'amende ou si
+celle-ci n'est pas payée, l'un des juges instruit et statue.
 3 Le juge peut aussi soumettre la cause au tribunal pour que celui-ci statue, notamment en cas de récidive.
 
-Chapitre II Information
-Section 1 Instruction préparatoire
+Chapitre II Instruction préparatoire(6)
+Section 1 Opérations d'enquête (6)
 Art. 13 Organisation
 1 L'un des juges procède à l'information.
+
 2 Au besoin, il charge un juge assesseur d'instruire la cause en tout ou en partie.
 3 En règle générale, le juge est assisté d'un greffier.
 Art. 14 Procédure
@@ -76,8 +95,8 @@ Art. 15 Ouverture de l'information
 Dès qu'il est saisi, le juge en avise l'adolescent, le représentant légal, le gardien ou celui qui exerce l'autorité domestique.
 Art. 16 Etude de personnalité
 1 Au début de l'information, le juge recueille les renseignements médico-sociaux.
-2 Les services de l'office de la jeunesse, dans les limites de l'article 7 de la loi sur l'office de la jeunesse, et l'office d'orientation et de formation professionnelle transmettent les
-dossiers, les renseignements ou les rapports qu'ils possèdent sur l'adolescent.
+2 Les services de l'office de la jeunesse, dans les limites de l'article 7 de la loi sur l'office de la jeunesse, et l'office pour l'orientation, la formation professionnelle et continue
+transmettent les dossiers, les renseignements ou les rapports qu'ils possèdent sur l'adolescent.
 Art. 17 Convocation
 1 L'adolescent, son représentant légal, ainsi que toute personne pouvant contribuer à une meilleure connaissance des faits ou de la personnalité de l'adolescent, sont convoqués par
 simple lettre. Ils peuvent aussi l'être par tout autre moyen permettant de les atteindre.
@@ -87,7 +106,6 @@ Art. 18 Mandat de comparution
 1 Le mandat de comparution est l'ordre écrit décerné par le juge pour convoquer et, au besoin, faire conduire devant lui une personne qu'il doit entendre.
 2 L'ordre mentionne en quelle qualité la personne est convoquée ainsi que les conséquences du défaut de comparution.
 3 Le mandat est signifié soit par le greffe, soit par un agent de la force publique. (5)
-
 Art. 19 Interrogatoire
 Le juge interroge l'adolescent sur tous les faits à charge ou à décharge, sur les circonstances et les mobiles de l'acte, sur ses antécédents et sa situation personnelle.
 Art. 20 Témoignage
@@ -102,9 +120,12 @@ c) le conjoint.
 Art. 22 Procès-verbal
 1 Toutes les déclarations sont consignées dans un procès-verbal, qui est lu et signé par leur auteur, le juge, le greffier, l'interprète.
 2 Si l'auteur ne veut ou ne peut pas lire ou signer, mention en est faite avec indication des motifs.
-Art. 22A(3) Autopsie
-Le juge peut ordonner l'autopsie, l'exhumation et l'examen d'un cadavre et charger l'institut universitaire de médecine légale de faire rapport sur les circonstances et les causes du
-décès.
+Art. 22A(6) Mesures de contrainte
+Le juge peut ordonner :
+a) l'autopsie, l'exhumation et l'examen d'un cadavre et charger l'institut universitaire de médecine légale de faire rapport sur les circonstances et les causes du décès;
+b) la prise de sang, le prélèvement de substances, l'examen médical et la fouille du corps, conformément à l'article 110 du code de procédure pénale, du 29 septembre 1977;
+c) la visite domiciliaire et la perquisition, conformément aux articles 178 à 180 du code de procédure pénale, du 29 septembre 1977;
+d) la saisie de documents, d'objets et de valeurs patrimoniales, conformément à l'article 181 du code de procédure pénale, du 29 septembre 1977.
 
 Section 2 Mesures provisoires
 Art. 23 Mandat d'amener
@@ -133,16 +154,20 @@ Art. 26 Compétence du tribunal
 3 Ses décisions sont motivées et communiquées à l'adolescent et à son représentant légal, au gardien ou à la personne qui exerce l'autorité domestique.
 Art. 27 Modification des mesures
 A la demande de tout intéressé ou d'office, les mesures provisoires peuvent être modifiées par l'autorité qui en a décidé.
-Art. 28 Recours
-1 Seules les décisions prises par le tribunal en application des articles 26 et 27 peuvent faire l'objet d'un recours devant la Cour de justice, siégeant en chambre du conseil. (2)
-2 Le recours n'a pas d'effet suspensif.
-Art. 29 Qualité pour recourir
-L'adolescent capable de discernement, le représentant légal, le gardien ou la personne qui exerce l'autorité domestique ont qualité pour recourir.
-Art. 30 Délai de recours
-1 Le délai de recours est de 20 jours.
-2 Le recours est sommairement motivé. Il est déposé au greffe de la Cour de justice ou lui est envoyé par pli recommandé.
-3 Le président de la chambre avise le tribunal qui transmet son dossier avec ses observations. (2)
-4 Si elles en font la demande, les personnes visées à l'article 29 doivent être entendues.
+
+Section 3(6) Recours
+Art. 28(6) Décisions susceptibles de recours
+Toutes les décisions prises par le juge ou le tribunal au cours de l'instruction préparatoire sont susceptibles de recours devant la Chambre de recours de la Cour de justice.
+Art. 29(6) Qualité pour recourir
+1 Le mineur capable de discernement et ses représentants légaux ont qualité pour recourir.
+2 La personne directement touchée par une mesure de contrainte a également qualité pour recourir.
+Art. 30(6) Procédure
+1 Le délai de recours est de 10 jours à compter de celui où connaissance a été prise de la décision.
+2 Le recours, sommairement motivé, est déposé ou adressé au greffe de la Cour de justice.
+3 Le président de la Chambre de recours avise le juge ou le tribunal, qui transmet son dossier avec ses observations.
+4 Si elles en font la demande, les personnes visées à l'article 29 sont entendues.
+
+5 Le recours n'a d'effet suspensif que si le président de la Chambre de recours le décide.
 
 Chapitre III Débats et jugement
 Art. 31 Citation
@@ -166,49 +191,48 @@ Le greffier tient un procès-verbal sommaire de l'audience.
 Art. 36 Jugement
 1 Sitôt les débats clos, le tribunal statue à la majorité des voix.
 2 Le président explique le jugement, qui est ensuite rédigé, motivé en fait et en droit.
-
 Art. 37 Décision sans débats
 Sur rapport du président, et avec l'accord du représentant légal et de l'adolescent, le tribunal peut statuer sans débats, notamment si l'étude de personnalité de l'adolescent le justifie et
 si les faits ne sont pas contestés.
-Art. 38 Communication
-1 Le dispositif du jugement est notifié à l'adolescent, au représentant légal, au gardien ou à la personne qui exerce l'autorité domestique.
-2 Copie du jugement est communiquée au service de protection de la jeunesse et, pour ses pupilles, au service du tuteur général.
+Art. 38(6) Communication
+1 Le jugement est notifié dans son intégralité au mineur capable de discernement, à ses représentants légaux et au procureur général. L'article 54, alinéa 2, est réservé.
+2 Copie du jugement est communiquée au service de protection des mineurs (7).
 
 Chapitre IV Voies de recours
-Art. 39 Cassation et révision
-1 Les jugements du tribunal (art. 36 et 37) ne sont pas susceptibles d'appel.
-2 La voie de la cassation et celle de la révision sont ouvertes à l'adolescent capable de discernement, au représentant légal, au gardien, à la personne qui exerce l'autorité domestique,
-ainsi qu'au procureur général. Ce dernier a la qualité de partie à ce stade de la procédure.
-3 La déclaration du pourvoi en cassation doit, à peine de déchéance, être faite dans les 5 jours, par écrit, au greffe de la Cour de justice par le recourant ou, pour lui, par son avocat.
-4 Les articles 340, 344 à 352, 354 à 357, 359, 360, 362 à 367 sont applicables par analogie, dans la mesure où ils ne traitent pas du pourvoi en cassation ou de la demande de révision
-de la partie civile.(4)
-5 Les débats et le prononcé de l'arrêt ont lieu à huis clos.
-Art. 40 Effet suspensif
-1 Le recours n'a pas d'effet suspensif.
-2 Cependant, si une peine a été prononcée, l'effet suspensif peut être accordé, sur requête, par le président de la Cour de cassation.
+Art. 39(6) Cassation
+1 Les jugements rendus par le tribunal en sa qualité d'autorité de jugement peuvent faire l'objet d'un pourvoi en cassation.
+2 Le mineur capable de discernement, ses représentants légaux et le procureur général, qui acquiert la qualité de partie pour ce stade de la procédure, ont qualité pour recourir.
+3 Les articles 340 à 356 du code de procédure pénale, du 29 septembre 1977, s'appliquent.
+4 Le pourvoi en cassation n'a d'effet suspensif que si le président de la Cour le décide.
+Art. 40(6) Révision
+1 Les jugements rendus par le tribunal en sa qualité d'autorité de jugement peuvent faire l'objet d'une demande en révision.
+2 Le mineur capable de discernement, ses représentants légaux et le procureur général, qui acquiert la qualité de partie pour ce stade de la procédure, ont qualité pour agir.
+3 Les articles 357 et 359 à 368 du code de procédure pénale, du 29 septembre 1977, s'appliquent.
 
 Chapitre V Exécution
-Art. 41 Autorité d'exécution
-1 Le tribunal est autorité d'exécution, sous réserve des articles 44 et 45.
-2 L'avertissement prévu par les articles 94, chiffre 2, 95, chiffre 5, et 96, chiffre 3, du code pénal, incombe au juge.
-Art. 42 Mesures et patronage
-1 Le service de protection de la jeunesse et, pour ses pupilles, le service du tuteur général peuvent être appelés à prêter leur concours pour organiser le placement familial ou
-institutionnel de l'enfant ou de l'adolescent.
+Art. 41(6) Exécution
+1 Le tribunal est l'autorité d'exécution, sous réserve de l'article 45.
+2 Il se saisit d'office; il peut aussi être saisi par le mineur capable de discernement et ses représentants légaux.
+3 Les articles 31 à 38 s'appliquent par analogie.
+Art. 42 Services spécialisés(6)
+1 Le service de protection des mineurs (7) peut être appelé à prêter son concours pour organiser le placement familial ou institutionnel de l'enfant ou de l'adolescent.
 2 Ces services sont en outre chargés d'assumer l'assistance éducative et le patronage, d'organiser l'exécution d'un travail, de surveiller l'éducation et de suivre l'évolution de l'enfant ou
 de l'adolescent.
-3 D'autres services officiels, notamment la fondation officielle de la jeunesse, l'office d'orientation et de formation professionnelle, l'Hospice général, le bureau d'aide sociale, peuvent
-être appelés à contribuer à l'exécution de ces mesures.
+3 D'autres services officiels, notamment la fondation officielle de la jeunesse, l'office pour l'orientation, la formation professionnelle et continue, l'Hospice général, le bureau d'aide
+sociale, peuvent être appelés à contribuer à l'exécution de ces mesures.
 4 Exceptionnellement, ces tâches peuvent être confiées à un organisme privé ou à une personne de confiance.
 Art. 43 Rapports
-1 Le tribunal donne aux services de protection de la jeunesse et du tuteur général, aux autres services officiels, aux organisations privées et aux personnes de confiance toutes
-instructions utiles.
+1 Le tribunal donne au service de protection des mineurs (7), aux autres services officiels, aux organisations privées et aux personnes de confiance toutes instructions utiles.
 2 Ceux-ci rendent compte périodiquement au tribunal et, en outre, chaque fois qu'ils en sont requis, de l'évolution et de la situation personnelle de l'enfant ou de l'adolescent.
 3 S'il y a lieu, ils font des propositions motivées en vue de modifier les mesures prises ou d'y mettre fin.
-Art. 44 Sanction disciplinaire
-Le transfert à titre temporaire pour raison disciplinaire d'un adolescent dans un établissement approprié est ordonné par le juge (art. 93 ter, al. 2, 2 e phrase, code pénal). La durée de
-cette sanction ne peut pas excéder 15 jours.
-Art. 45 Amendes
-Le Conseil d'Etat est chargé de recouvrer les amendes.
+Art. 44(6) Cassation
+1 Les jugements rendus par le tribunal en sa qualité d'autorité d'exécution peuvent faire l'objet d'un pourvoi en cassation.
+2 L'article 39, alinéas 2 à 4, s'applique.
+Art. 44A(6) Révision
+1 Les jugements rendus par le tribunal en sa qualité d'autorité d'exécution peuvent faire l'objet d'une demande en révision.
+2 L'article 40, alinéas 2 et 3, s'applique.
+Art. 45(6) Amendes
+Le département des institutions est chargé du recouvrement des amendes.
 
 Titre III Dispositions générales
 Art. 46 Saisine directe
@@ -216,36 +240,51 @@ Art. 46 Saisine directe
 légal ou la personne sous l'autorité de laquelle il est placé, avant même qu'une enquête de police soit ouverte.
 2 Si leurs déclarations et celles de l'auteur de l'infraction sont suffisantes, la juridiction compétente procède elle-même à l'enquête conformément aux dispositions de la présente loi.
 Art. 47 Transmission, disjonction
+
 1 Le procureur général, les juges d'instruction, la Chambre d'accusation et la police saisissent immédiatement les juridictions compétentes des infractions commises par des enfants ou
 des adolescents.
 2 Les causes dans lesquelles des enfants ou des adolescents sont impliqués avec des adultes sont disjointes.
-Art. 48 Avocat
-1 L'enfant et l'adolescent peuvent être assistés d'un avocat.
-2 Sur requête et en cas de besoin, le juge désigne un avocat d'office.
+Art. 48(6) Police
+1 Sauf prescription contraire de la présente loi, le chef de la police et ses subordonnés procèdent conformément aux dispositions du code de procédure pénale, du 29 septembre 1977,
+et de la loi sur la police, du 26 octobre 1957.
+2 Leur activité demeure soumise au contrôle du procureur général, conformément aux articles 114A et 114B du code de procédure pénale, du 29 septembre 1977.
 Art. 49 Lésé
 1 Aucune constitution de partie civile n'est admise devant les juridictions pour enfants et adolescents; les réclamations civiles du lésé demeurent réservées.
 2 Les articles 8, alinéa 1, et 9, alinéas 1 à 3, de la loi fédérale sur l'aide aux victimes d'infractions, du 4 octobre 1991, ne s'appliquent pas devant les juridictions pour enfants et
 adolescents.(4)
 Art. 50 Gratuité de la procédure
 Tous les actes de la procédure sont gratuits.
-Art. 51 Frais de placement
-1 Le père et la mère contribuent aux frais d'entretien en cas d'éloignement du milieu naturel; la part non couverte reste à la charge de l'Etat.
-2 L'Etat supporte les frais de détention.
+Art. 51(6) Indemnisation des personnes détenues ou poursuivies à tort
+1 L'indemnisation des personnes détenues ou poursuivies à tort est réglée par l'article 379 du code de procédure pénale, du 29 septembre 1977.
+2 Le Tribunal de la jeunesse connaît des demandes d'indemnisation. L'article 380, alinéas 2 à 4, du code de procédure pénale, du 29 septembre 1977, s'applique.
+3 Dans le délai de 14 jours à partir de la notification du jugement, l'accusé ou ses ayants droits et le procureur général, qui acquiert la qualité de partie pour ce stade de la procédure,
+peuvent faire appel du jugement du Tribunal de la jeunesse auprès de la Cour de justice. L'article 380A, alinéas 2 et 3, du code de procédure pénale, du 29 septembre 1977, s'applique.
 Art. 52 Classement provisoire
 1 Si le juge estime que les circonstances ne justifient pas un jugement, il peut classer la procédure.
 2 Toutefois, sur demande écrite du représentant légal, de l'enfant ou de l'adolescent ou du procureur général, le juge ou le tribunal sont tenus de rendre un jugement.
-Art. 53 Huis clos
-1 L'information et les débats ont lieu à huis clos. Il est interdit d'en rendre compte. Tout contrevenant est passible des peines de police.
-2 Exceptionnellement, le juge peut envoyer un communiqué à la presse, sans aucune révélation d'identité.
-Art. 54 Accès au dossier
-1 Le dossier, à l'exception des pièces relatives à la personnalité, peut être consulté par toute personne justifiant d'un intérêt légitime.
-2 Les renseignements de personnalité ne sont communiqués que dans les limites et sous la forme fixées par le juge.
-3 L'avocat a accès au dossier. En ce qui concerne les pièces relatives à la personnalité, il n'en peut faire état qu'à huis clos.
-Art. 55 Communication à l'autorité tutélaire
+Art. 53(6) Médiation
+1 Le directeur ou le juge peut requérir une médiation en faisant appel à un médiateur pénal au sens des articles 156 et suivants de la loi sur l'organisation judiciaire, du 22 novembre
+1941. Il en informe les parties en cause ou leur conseil par écrit, en précisant la portée de la médiation.
+2 Le directeur ou le juge transmet au médiateur pénal les pièces indispensables du dossier. Pendant la médiation, il reste maître de l'action pénale.
+3 Le médiateur pénal convoque les personnes en litige, en rappelant le caractère volontaire de leur participation. Elles peuvent, si elles le désirent, se faire assister de leur conseil. Une
+copie du présent article est en outre jointe à la convocation.
+4 Le directeur ou le juge peut en tout temps s'enquérir de l'état d'avancement de la médiation.
+5 Lorsqu'il estime que sa mission est achevée, le médiateur pénal porte à la connaissance du directeur ou du juge le résultat de la médiation. Si celle-ci a abouti, il lui communique les
+termes de l'accord intervenu entre les personnes en litige et lui remet, le cas échéant, les preuves de son exécution. Dans le cas contraire, il se borne à en constater l'échec.
+6 Il n'y a pas de retour de la procédure au médiateur pénal.
+7 Quelle que soit l'issue de la médiation, nul ne peut ultérieurement se prévaloir devant une autorité pénale de ce qui a été déclaré devant le médiateur pénal.
+Art. 54(6) Accès au dossier d'une procédure pendante
+1 Les parties et leurs conseils ont accès à l'intégralité du dossier relatif à une procédure pendante. Ils peuvent en lever copie.
+2 Lorsque la protection du mineur le requiert, certaines informations peuvent toutefois lui être cachées. La mesure ne peut être étendue aux conseils, ni aux représentants légaux.
+3 Le directeur ou le juge détermine dans quelles limites et sous quelle forme d'autres autorités ou particuliers peuvent accéder au dossier.
+Art. 55(6) Dossier des procédures closes
+1 Les dossiers d'instruction, de jugement et d'exécution relatifs à une procédure close sont conservés jusqu'à la décision relative à leur versement aux Archives d'Etat.
+2 Jusqu'à cette échéance, ils peuvent être consultés par toute personne ou autorité justifiant d'un intérêt légitime.
+3 Le directeur ou le juge détermine l'étendue et la forme de la consultation en fonction de l'intérêt allégué.
+4 La loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs, du 29 septembre 1977, régit la conservation et la consultation des
+dossiers de police.
 
-Si une intervention de l'autorité tutélaire lui paraît souhaitable, le juge l'en informe.
-
-Titre IV Dispositions finales
+Titre IV Dispositions finales et transitoires
 Art. 56 Clause abrogatoire
 La loi sur la Chambre pénale de l'enfance, du 7 décembre 1940, est abrogée.
 Art. 57 Entrée en vigueur
@@ -253,18 +292,20 @@ Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
 Art. 58 Dispositions transitoires
 1 Dès leur entrée en vigueur, les présentes dispositions sont applicables aux procédures non encore jugées.
 2 Les actes régulièrement accomplis selon les formes de l'ancienne loi restent valables.
+3 La recevabilité, l'instruction et le jugement des oppositions et des recours cantonaux dirigés contre les décisions rendues avant l'entrée en vigueur de la révision du 26 janvier 2007
+demeurent soumis aux règles d'organisation judiciaire et de procédure de l'ancien droit. Pour le surplus, le nouveau droit s'applique aux procédures en cours.(6)
 
 RSG
 
 Intitulé
 
-E 4 30
-
-L sur les juridictions pour enfants et adolescents
-
 Date d'adoption
 
 Entrée en vigueur
+
+E 4 30
+
+L sur les juridictions pour enfants et adolescents
 
 21.09.1973
 
@@ -275,12 +316,18 @@ Entrée en vigueur
 16.09.1988
 30.04.1993
 15.12.2000
+26.01.2007
 
 23.12.1978
 08.01.1983
 12.11.1988
 26.06.1993
 10.02.2001
+27.03.2007
+
+20.02.2007
+
+20.02.2007
 
 Modifications :
 1. n.t. : 39/4
@@ -288,5 +335,8 @@ Modifications :
 3. n. : 22A
 4. n. : 49/2; n.t. : 39/4
 5. n.t. : 18/3
+6. n. : 5A, 10A, 10B, section 3 du chap. II du titre II, 44A, 58/3;
+n.t. : 1/2 phr. 1, 6/2, 11, chap. II du titre II, section 1 du chap. II du titre II, 22A, 28, 29, 30, 38, 39, 40, 41, 42 (note), 44, 45, 48, 51, 53, 54, 55
+7. n.t. : rectification selon 7C/1, B 2 05 (1/1, 38/2, 42/1, 43/1)
 
 Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
