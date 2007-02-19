@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05.01"
 title: "Règlement d'application de la loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/174485/fr"
+version: "2007-02-20"
+source: "https://www.lexfind.ch/tolv/174486/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31332"
 format: "pdf"
 ---
@@ -115,8 +115,7 @@ l'exception de son article 20.
 Art. 14 Prévention incendie
 1 Afin de garantir la protection des travailleurs, les compétences de l'office en matière de prévention incendie se limitent au contrôle du respect :
 a) des dispositions y relatives de l'ordonnance 4 relative à la loi sur le travail ainsi que des articles 36 et 40 OPA, s'agissant des entreprises industrielles ou assimilées, au sens
-de l'article 1, alinéa 2, OLT4. L'office peut requérir l'avis technique du service sécurité-salubrité dépendant du département des constructions et des technologies de
-l'information;(2)
+de l'article 1, alinéa 2, OLT4. L'office peut requérir l'avis technique de la sécurité civile dépendant du département des constructions et des technologies de l'information;(4)
 b) des articles 36 et 40 OPA uniquement, s'agissant des entreprises non-industrielles ou soumises à la loi sur l'assurance-accidents uniquement (mesures de protection des
 travailleurs contre un danger d'explosion ou d'incendie, accessibilité des dispositifs d'alarme et du matériel de lutte contre le feu, information des travailleurs).
 2 Les compétences du département des constructions et des technologies de l'information (2) ainsi que celles du département des institutions (2) sont réservées pour le surplus.
@@ -183,8 +182,8 @@ b) le Bureau suisse de prévention des accidents (bpa);
 c) la fondation Agri-Sécurité Suisse (agriss);
 d) la Société Suisse de l'Industrie du Gaz et des Eaux (SSIGE);
 e) l'Association suisse pour la technique du soudage (ASS);
-
 f) l'Association suisse d'inspection technique (ASIT);
+
 g) l'Organe de contrôle du Concordat intercantonal pour téléphériques et skilifts (IKSS).
 Art. 23 Générateurs de vapeur et récipients de vapeur ou sous pression
 1 Toute installation ou modification de générateurs de vapeur et de récipients de vapeur ou sous pression, au sens des articles 32 de l'ordonnance concernant l'établissement et
@@ -270,8 +269,8 @@ b) les projets ayant fait l'objet d'une étude d'impact sur l'environnement;
 c) les établissements publics régis par la loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987.
 Art. 34 Risques industriels et biologiques
 1 L'office établit et tient à jour le cadastre cantonal des risques, conformément à l'article 9 lettre c du règlement d'application des dispositions fédérales relatives à la protection contre
-
 les accidents majeurs et les organismes dangereux pour l'environnement, du 21 août 2001.
+
 2 Sur demande, il fournit aux services concernés et à la population des renseignements, dans les limites prescrites par le règlement précité.
 3 Le cadastre des risques est constitué notamment par l'ensemble des données récoltées dans le cadre des missions décrites dans ce même règlement.
 Art. 35 Moyens
@@ -355,8 +354,8 @@ s'assure en particulier que les quorums sont atteints.
 4 Il prépare le texte des décisions de caractère cantonal.
 Art. 46 Requête d'extension ordinaire
 1 L'extension doit être demandée par toutes les parties signataires et adressée au Conseil d'Etat avec copie pour l'office.
-
 2 Le Conseil d'Etat nomme, le cas échéant, les experts indépendants, au sens de l'article 11 LECCT.
+
 3 Le Conseil d'Etat statue relativement aux frais engendrés par la procédure d'extension. Cette décision est assimilée à un jugement exécutoire, conformément à l'article 15 LECCT.
 Art. 47 Requête d'extension facilitée
 L'extension prévue par l'article 29 de la loi doit être demandée par le conseil de surveillance, agissant avec l'accord des parties signataires. Elle est adressée au Conseil d'Etat, avec
@@ -394,7 +393,7 @@ Art. 52 Organes compétents
 Les différents organes compétents, au sens de l'article 35 de la loi, sont :
 a) l'office;
 b) l'office cantonal de la population dépendant du département des institutions; (2)
-c) l'office de la main-d'œuvre étrangère dépendant du département de la solidarité et de l'emploi; (2)
+c) (5)
 d) le conseil de surveillance;
 e) les commissions paritaires instituées par les conventions collectives de travail étendues.
 Art. 53 Procédure
@@ -445,8 +444,8 @@ k) données propres au registre du commerce;
 l) numéro de téléphone;
 m) numéro de télécopieur;
 n) adresse de messagerie électronique;
-
 o) données relatives à l'emploi;
+
 p) données relatives aux conventions collectives de travail et aux usages;
 q) données de gestion propres au répertoire et qui ne peuvent être considérées comme confidentielles au niveau de l'entreprise.
 Art. 60 Droit des personnes concernées
@@ -775,7 +774,7 @@ Intitulé
 
 J 1 05.01
 
-R d'application de la loi sur l'inspection et les relations du travail (RIRT)
+R d’application de la loi sur l'inspection et les relations du travail (RIRT)
 
 Date d'adoption
 
@@ -788,12 +787,20 @@ Entrée en vigueur
 15.02.2006
 30.05.2006
 22.08.2006
+13.12.2006
+20.02.2007
 
 23.02.2006
 30.05.2006
 01.09.2006
+01.01.2007
+20.02.2007
 
 Modifications :
 1. n.t. : 38/1a, 39
 2. n.t. : rectification selon 7C/1, B 2 05 (6, 12, 14, 32, 33, 52, 62)
 3. n.t. : 31/a
+4. n.t. : 14/1a
+5. a. : 52/c
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
