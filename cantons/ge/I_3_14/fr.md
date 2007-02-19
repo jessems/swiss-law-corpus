@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 14"
 title: "Convention intercantonale sur la surveillance, l'autorisation et la répartition du bénéfice de loteries et paris exploités sur le plan intercantonal ou sur l'ensemble de la Suisse"
 lang: "fr"
-version: "2006-02-07"
-source: "https://www.lexfind.ch/tolv/178552/fr"
+version: "2007-02-20"
+source: "https://www.lexfind.ch/tolv/178556/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31717"
 format: "pdf"
 ---
@@ -13,11 +13,13 @@ Convention intercantonale sur la surveillance,
 l'autorisation et la répartition du bénéfice de
 loteries et paris exploités sur le plan
 intercantonal ou sur l'ensemble de la Suisse
+(CILP)
 
 I 3 14
 
 Tableau historique
 du 7 janvier 2005
+(Entrée en vigueur : 1 er juillet 2006)
 
 LES CANTONS,
 vu les articles 15, 16 et 34 de la loi fédérale sur les loteries et les paris professionnels du 8 juin 1923,
@@ -95,10 +97,10 @@ décembre 1968 sur la procédure administrative (LPA).
 
 Chapitre 3 Autorisation et surveillance de loteries et paris exploités sur le plan intercantonal ou sur
 l'ensemble de la Suisse
+
 Section 1 Autorisations
 Art. 14 Homologations
-
-Les loteries et paris relevant de la présente convention nécessitent une homologation préalablepar la commission des loteries et paris.
+Les loteries et paris relevant de la présente convention nécessitent une homologation préalable par la commission des loteries et paris.
 La commission :
 a) examine les demandes et mène la procédure de requête;
 b) rend les décisions d'homologation qu'elle communique aux cantons avant leur notification.
@@ -113,7 +115,7 @@ La commission notifie la décision d'homologation à la société requérante et
 Section 2 Dépendance au jeu et publicité
 Art. 17 Mesures de prévention contre la dépendance au jeu
 La commission examine lors de l'homologationle potentiel de dépendance du jeu de loterie ou du pari et prend les mesures nécessaires, en particulier dans l'intérêt de la prévention
-contre la dépendance au jeu et dans celui de la protection de la jeunesse.
+contre la dépendance au jeu et dans celui de la protection des mineurs(1).
 La commission peut contraindre les entreprises de loteries et de paris à rendre largement accessibles des informations sur la dépendance au jeu, sa prévention et les possibilités de
 traitement, partout où les loteries ou paris sont proposés. Là où cela n'est pas réalisable, les entreprises de loteries et paris peuvent être tenues d'indiquer où ces informations sont
 disponibles.
@@ -183,10 +185,10 @@ Art. 31 Modification de la convention
 Sur proposition d'un canton ou de la commission des loteries et paris, la Conférence spécialisée des membres de gouvernements concernés par la loi sur les loteries et le marché des
 loteries engage immédiatement une révision partielle ou totale de la convention.
 La modification entre en vigueur dès que tous les cantons l'ont approuvée.
+
 Art. 32 Dispositions transitoires
 Les homologations de loteries et paris intercantonaux ou nationaux de même que les décisions sur l'affectation des bénéfices intervenues avant l'entrée en vigueur de la présente
 convention ne sont pas touchées par celle-ci.
-
 Les autorisations d'exploitation accordées en vertu du droit précédemment en vigueur à des loteries et des paris dans des cantons où ceux-ci n'ont pas encore été exploités sont régies
 par la présente convention. Les sociétés organisatrices adresseront leurs demandes d'autorisation d'exploitation à la commission des loteries et paris.
 Dès l'entrée en vigueur de la présente convention, les autres dispositions de celles-ci, et notamment celles qui concernent la taxe sur la dépendance au jeu, la publicité, la surveillance
@@ -215,12 +217,93 @@ vigueur
 
 07.01.2005
 
-Modification : néant
+01.07.2006
 
-Cantons parties à l'accord intercantonal
+1. n.t. : rectification selon 7C/1, B 2 05 (17)
 
-Date
-d'adhésion
+20.02.2007
 
-Entrée en
-vigueur
+20.02.2007
+
+1. Appenzell Rhodes-Extérieures
+2. Appenzell Rhodes-Intérieures
+3. Argovie
+4. Bâle-Campagne
+5. Bâle-Ville
+6. Berne
+7. Fribourg
+8. Genève
+9. Glaris
+10. Grisons
+11. Jura
+12. Lucerne
+13. Neuchâtel
+14. Nidwald
+15. Obwald
+16. Saint-Gall
+17. Schaffhouse
+18. Schwyz
+19. Soleure
+20. Tessin
+21. Thurgovie
+22. Uri
+23. Valais
+24. Vaud
+25. Zoug
+26. Zurich
+
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+
+Modification :
