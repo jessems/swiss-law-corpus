@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05.01"
 title: "Règlement d'application de la loi sur l'exercice des droits politiques"
 lang: "fr"
-version: "2004-10-05"
-source: "https://www.lexfind.ch/tolv/172960/fr"
+version: "2007-02-20"
+source: "https://www.lexfind.ch/tolv/172961/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31194"
 format: "pdf"
 ---
@@ -30,7 +30,7 @@ arrête:
 
 Chapitre I Autorité compétente
 Art. 1 Autorité compétente
-1 La chancellerie d'Etat est chargée de l'application de la loi et du présent règlement.
+1 La chancellerie d'Etat et le département des institutions (7) sont chargés de l'application de la loi et du présent règlement.
 2 Elle collabore avec l'office cantonal de la population (ci-après : office).
 
 Chapitre II Rôles électoraux
@@ -50,7 +50,8 @@ Radiation d'office
 
 Chapitre III Dépôt des prises de position et des listes de candidats
 Art. 4 Dispositions générales
-1 La chancellerie d'Etat fait publier dans la Feuille d'avis officielle les modalités pour le dépôt des prises de position pour les votations et des listes de candidats pour les élections.
+1 Le service des votations et élections (7) fait publier dans la Feuille d'avis officielle les modalités pour le dépôt des prises de position pour les votations et des listes de candidats pour
+les élections.
 Formules
 
 2 Les partis politiques, autres associations ou groupements peuvent obtenir auprès du service des votations et élections (ci-après : service) les formules officielles sous forme d'un
@@ -59,7 +60,7 @@ dossier de dépôt.
 
 Chapitre IV Locaux de vote, date des opérations électorales et heures de scrutin
 Art. 5 Locaux de vote
-1 La chancellerie d'Etat dispose des bâtiments publics, à l'exception des lieux de culte, pour désigner le local de vote adéquat dans chaque arrondissement électoral.
+1 Le service des votations et élections (7) dispose des bâtiments publics, à l'exception des lieux de culte, pour désigner le local de vote adéquat dans chaque arrondissement électoral.
 2 Cette désignation s'effectue avec l'accord des autorités communales.
 Art. 6 Date des opérations électorales
 Le calendrier annuel probable des opérations électorales fédérales, cantonales et communales est communiqué aux communes.
@@ -95,7 +96,7 @@ commune une recommandation de vote, accompagnée d'une brève explication.
 Chapitre V Publication et affichage
 
 Art. 9 Publication
-La chancellerie d'Etat fait publier dans la Feuille d'avis officielle :
+Le service des votations et élections (7) fait publier dans la Feuille d'avis officielle :
 Prises de position
 
 a) les prises de position régulièrement déposées sur les sujets soumis à votation. Ces derniers sont publiés dans l'ordre suivant :
@@ -106,7 +107,7 @@ Listes des candidats
 
 b) les listes des candidats régulièrement déposées avec leur numéro d'ordre au plus tard 8 jours avant le dernier jour du scrutin.
 Art. 10 Affichage
-La chancellerie d'Etat fait afficher sur la voie publique, dans les locaux de vote et dans les isoloirs :
+Le service des votations et élections (7) fait afficher sur la voie publique, dans les locaux de vote et dans les isoloirs :
 Prises de position
 
 a) les prises de position régulièrement déposées, dans l'ordre suivant :
@@ -135,9 +136,10 @@ Chapitre VI Organisation du scrutin
 Art. 11 Présidence des locaux de vote
 Indemnités
 
-1 Les présidents, vice-présidents et délégués nommés par la chancellerie d'Etat pour diriger et surveiller les opérations électorales peuvent recevoir les indemnités suivantes :
+1 Les présidents, vice-présidents et délégués nommés par le service des votations et élections (7) pour diriger et surveiller les opérations électorales peuvent recevoir les indemnités
+suivantes :
 a) pour les présidents et vice-présidents des locaux de vote, un montant défini par les communes et à leur charge;
-b) pour les délégués de la chancellerie d'Etat selon la durée du mandat, de 150 à 500 F à charge de la chancellerie d'Etat.
+b) pour les délégués du service des votations et élections (7) selon la durée du mandat, de 150 à 500 F à charge du service des votations et élections (7).
 Limite d'âge
 
 2 La limite d'âge est fixée à 70 ans.
@@ -158,11 +160,11 @@ Exemption d'office
 4 Sont exemptés d'office de la fonction de juré les électeurs âgés de plus de 65 ans, les députés aux Chambres fédérales, les membres du Grand Conseil, les conseillers d'Etat, les
 magistrats du pouvoir judiciaire, à l'exception des juges prud'hommes, les membres des conseils administratifs, les maires, les adjoints et les ecclésiastiques, ainsi que les électeurs en
 service public à la date des opérations électorales.
-Art. 13 Délégués désignés par le service
+Art. 13 Délégués désignés par le service des votations et élections (7)
 1 Le service peut, dans des cas exceptionnels, désigner des délégués chargés de procéder aux opérations de dépouillement en collaboration avec le président et le vice-président du
 local de vote.
-2 Dans le cadre du dépouillement des votations ou élections spéciales et sur autorisation de la chancellerie d'Etat, des membres du service sont désignés pour fonctionner comme
-délégués auprès des institutions concernées pour procéder et diriger le dépouillement.
+2 Dans le cadre du dépouillement des votations ou élections spéciales et sur autorisation du département des institutions (7), des membres du service sont désignés pour fonctionner
+comme délégués auprès des institutions concernées pour procéder et diriger le dépouillement.
 Art. 14 Instructions
 Des instructions relatives à l'organisation et au dépouillement du scrutin sont adressées par le service aux responsables des locaux de vote, lors de chaque opération électorale.
 
@@ -175,7 +177,7 @@ Contrôle
 Art. 16 Transmission des votes anticipés et par correspondance
 1 Le vendredi précédant le scrutin, la police livre aux communes, à l'exception de la Ville de Genève, les boîtes grises contenant le matériel électoral et les enveloppes du vote par
 anticipation.
-2 En accord avec la chancellerie d'Etat, cette tâche peut être prise en charge par les autorités communales pour l'ensemble des locaux de vote de la commune.
+2 En accord avec le service des votations et élections (7), cette tâche peut être prise en charge par les autorités communales pour l'ensemble des locaux de vote de la commune.
 Art. 17 Urnes rouges et jaunes
 1 Les urnes rouges et jaunes doivent être scellées par la présidence du local de vote avant l'ouverture du scrutin.
 2 Seul le clapet supérieur de l'urne rouge et jaune doit être ouvert pendant le scrutin. (5)
@@ -195,11 +197,11 @@ officiel conformément à la directive concernant l'impression des bulletins él
 Chapitre IX Exercice du droit de vote
 Section 1 Carte de vote
 Art. 20 Carte de vote
+
 1 Les pouvoirs publics expédient à chaque électeur une carte de vote ainsi que le matériel électoral nécessaire pour prendre part aux opérations électorales.
 Obligatoire
 
 2 Nul ne peut exercer son droit de vote s'il n'est pas titulaire de sa carte de vote.
-
 Duplicata
 
 3 En cas de perte de sa carte de vote, l'électeur peut en obtenir un duplicata auprès de l'office pendant les heures de bureau et les heures de scrutin. (2)
@@ -290,6 +292,7 @@ Chapitre XI Participation de l'Etat aux frais électoraux
 Art. 32 Montants
 1 La participation de l'Etat aux frais électoraux des partis politiques, autres associations ou groupements prenant part à une élection, dont les listes remplissent les conditions fixées par
 la loi, est fixée comme suit :
+
 a) élections fédérales
 
 10 000 F
@@ -331,7 +334,7 @@ Paiement
 
 Chapitre XII Taxes
 Art. 33 Principe
-1 Le service ne peut fournir des listes de données personnelles aux particuliers que sur autorisation de la chancellerie d'Etat.
+1 Le service ne peut fournir des listes de données personnelles aux particuliers que sur autorisation du département des institutions (7).
 Tarifs
 
 2 Les tarifs d'impression sont les suivants :
@@ -348,8 +351,8 @@ Expédition
 enveloppes est de 300 F jusqu'à 1 000 électeurs et par tranche de 1 000 électeurs.
 Caution pour frais d'impression
 
-4 Lorsque les bulletins électoraux sont imprimés par la chancellerie d'Etat alors que les frais d'impression sont à la charge des partis politiques, autres associations ou groupements, la
-chancellerie d'Etat peut exiger le dépôt d'une avance en espèces avant de procéder à l'enregistrement de la liste des candidats.(4)
+4 Lorsque les bulletins électoraux sont imprimés par le service des votations et élections (7) alors que les frais d'impression sont à la charge des partis politiques, autres associations ou
+groupements, le service des votations et élections(7) peut exiger le dépôt d'une avance en espèces avant de procéder à l'enregistrement de la liste des candidats.
 
 Chapitre XIII Dispositions finales
 Art. 34 Clause abrogatoire
@@ -366,7 +369,7 @@ Intitulé
 
 A 5 05.01
 
-R d'application de la loi sur l'exercice des droits politiques
+R d’application de la loi sur l’exercice des droits politiques
 
 Date d'adoption
 
@@ -382,6 +385,7 @@ Entrée en vigueur
 02.06.1997
 23.06.1999
 27.09.2004
+20.02.2007
 
 26.01.1995
 01.02.1996
@@ -389,6 +393,7 @@ Entrée en vigueur
 12.06.1997
 01.10.1999
 05.10.2004
+20.02.2007
 
 Modifications :
 1. n.t. : 8
@@ -397,5 +402,6 @@ Modifications :
 4. n. : 33/4
 5. n.t. : 3/1, 15/1, 17/2-3, 22, 25/1
 6. n. : chap. IVA, 8A-8E
+7. n.t. : rectification selon 7C/1, B 2 05 (1/1, 4/1, 5/1, 9 phr. 1, 10 phr. 1, 11/1, 11/1b, 13 (note), 13/2, 16/2, 33/1, 33/4)
 
 Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
