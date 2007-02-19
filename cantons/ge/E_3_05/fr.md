@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "E 3 05"
 title: "Loi de procédure civile"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/169493/fr"
+version: "2007-02-20"
+source: "https://www.lexfind.ch/tolv/169495/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30859"
 format: "pdf"
 ---
 
 Loi de procédure civile
+(LPC)
 
 E 3 05
 
@@ -87,8 +88,8 @@ d) pour toute autre personne morale, au président ou, à son défaut, au géran
 e) pour une indivision, à tous les indivis; en cas d'indivision contractuelle (art. 336 et suivants du code civil), au chef ou au gérant de l'indivision s'il en a été désigné un et s'il est
 inscrit au registre du commerce;
 f) pour une personne qui doit être pourvue d'un tuteur, à ce tuteur; d'un curateur, à ce curateur pour les actes soumis à sa curatelle; à défaut de tuteur ou de curateur, au président
-de l'autorité tutélaire. La signification n'en doit pas moins être faite aussi à la personne elle-même, à moins qu'elle ne soit mineure.
 
+de l'autorité tutélaire. La signification n'en doit pas moins être faite aussi à la personne elle-même, à moins qu'elle ne soit mineure.
 2 Lorsque les personnes auxquelles la signification doit être faite ne sont pas personnellement atteintes, la copie est remise à un fonctionnaire ou à un employé.
 Art. 20 Interdiction de signifier
 1 Sauf en matière de mesures conservatoires urgentes, aucun acte d'huissier ne peut être signifié :
@@ -246,8 +247,8 @@ Art. 58 Dépôt de la demande
 1 Le dépôt de l'assignation ou de la requête en homologation d'une convention de médiation, au greffe du Tribunal de première instance, constitue l'introduction de la demande et lie
 l'instance, sous réserve de l'article 64, alinéa 3.(27)
 2 Le greffe enregistre cette demande sur un registre ad hoc, appose la mention du jour de la réception sur l'assignation et convoque les parties.
-3 L'assignation est déposée avec autant de copies qu'il y a de parties défenderesses. Toutes pièces utiles doivent être jointes.
 
+3 L'assignation est déposée avec autant de copies qu'il y a de parties défenderesses. Toutes pièces utiles doivent être jointes.
 Art. 59 Citation
 1 Le greffier cite par écrit les parties dans les 3 jours à comparaître dans un délai de 10 jours francs et de 15 jours au plus et adresse en même temps à la partie défenderesse une
 copie de l'assignation ou de la requête et lui fait savoir qu'elle peut prendre connaissance au greffe des pièces déposées par la partie demanderesse. Les frais de convocation sont
@@ -482,6 +483,7 @@ dépens de l'incident et, s'il y a lieu, aux peines prévues contre les parties.
 3 Le juge, dans les cas prévus par le présent article, n'ajourne pas son jugement si la cause est suffisamment instruite.
 Art. 96 Jugement contradictoire
 1 Si la partie ne se présente pas à l'audience de plaidoirie, le jugement rendu n'en est pas moins considéré comme contradictoire.
+
 2 Il en est de même dans le cas prévu par l'article 138, alinéa 2.
 
 Titre VI Moyens de défense dirigés contre l'instance et sûretés(20)
@@ -559,8 +561,8 @@ La suspension est constatée par un jugement.
 Art. 115 Effets
 1 Dès la suspension de la cause, les délais sont suspendus et aucun acte d'instruction ne peut être accompli.
 2 Les procédés postérieurs à la cause de suspension sont nuls.
-3 Toutefois, si l'une des causes de suspension prévue à l'article 113, lettres b à f, survient après les plaidoiries ou le dépôt des conclusions et que la cause est en état d'être jugée au
 
+3 Toutefois, si l'une des causes de suspension prévue à l'article 113, lettres b à f, survient après les plaidoiries ou le dépôt des conclusions et que la cause est en état d'être jugée au
 fond, le jugement doit néanmoins être prononcé.
 Art. 116 Reprise de l'instance
 1 La reprise de l'instance est requise par assignation ou par requête commune des parties.
@@ -635,8 +637,8 @@ Dans les cas visés à l'article précédent, les conclusions et les pièces doi
 Ce délai peut être abrégé d'accord entre les parties.
 Art. 135 (26) Non-comparution à l'audience de plaidoirie
 La partie qui ne se présente pas à l'audience de plaidoirie est présumée persister dans les termes de ses dernières conclusions.
-Art. 136 Contenu de la plaidoirie
 
+Art. 136 Contenu de la plaidoirie
 1 La plaidoirie comprend :
 a) demande et réplique de la part du demandeur;
 b) défense et duplique de la part du défendeur.
@@ -1593,8 +1595,8 @@ d'application du code civil et du code des obligations) (3)
 
 Art. 361 Requête
 1 Le Tribunal de première instance est saisi par une requête.
-2 Si les époux ont un enfant mineur, une copie de la requête est adressée par le greffe au Service de protection de la jeunesse (ci-après : SPDJ), en vue de l'établissement d'un rapport
-d'évaluation comprenant les solutions envisagées par les parents à l'égard de l'enfant, ainsi que l'opinion de ce dernier à ce sujet.(22)
+2 Si les époux ont un enfant mineur, une copie de la requête est adressée par le greffe au service de protection des mineurs (30), en vue de l'établissement d'un rapport d'évaluation
+comprenant les solutions envisagées par les parents à l'égard de l'enfant, ainsi que l'opinion de ce dernier à ce sujet.(22)
 3 Les parties sont convoquées par écrit. (22)
 4 Toutefois, les mesures permises par l'article 178 du code civil sont ordonnées et exécutées conformément aux articles 326, alinéas 1, 2 et 3 et 327. (22)
 Art. 362 (19) Comparution des parties
@@ -1639,8 +1641,8 @@ Art. 368B(19) Etablissement des faits
 2 Il peut procéder à toutes mesures probatoires utiles.
 3 Il entend les père et mère et le mineur intéressé, à moins que son âge ou d'autres motifs importants ne s'opposent à son audition. Les articles 387A à 387D sont applicables par
 analogie.(22)
-4 Le Tribunal peut également charger le SPDJ d'établir un rapport d'évaluation comprenant les solutions envisagées par les parents à l'égard de l'enfant, ainsi que l'opinion de ce dernier
-à ce sujet.(22)
+4 Le Tribunal peut également charger le service de protection des mineurs (30) d'établir un rapport d'évaluation comprenant les solutions envisagées par les parents à l'égard de l'enfant,
+ainsi que l'opinion de ce dernier à ce sujet.(22)
 Art. 368C(19) Recours
 L'article 375 de la présente loi est applicable.
 
@@ -1689,8 +1691,8 @@ Art. 379 (19) Procédure applicable
 Art. 380 (19) Dépôt des requêtes ou demandes
 1 Le juge est saisi par une requête ou une demande en double exemplaire, accompagnée des pièces d'état civil avec une traduction officielle, si elles ne sont pas rédigées dans l'une
 des langues nationales. En cas d'urgence, il suffit de justifier avoir requis lesdites pièces ou traductions.
-2 Si les époux ont un enfant mineur, une copie supplémentaire de la requête ou de la demande est adressée par le greffe au SPDJ en vue de l'établissement d'un rapport d'évaluation
-comprenant les solutions envisagées par les parents à l'égard de l'enfant, ainsi que l'opinion de ce dernier à ce sujet.(22)
+2 Si les époux ont un enfant mineur, une copie supplémentaire de la requête ou de la demande est adressée par le greffe au service de protection des mineurs (30) en vue de
+l'établissement d'un rapport d'évaluation comprenant les solutions envisagées par les parents à l'égard de l'enfant, ainsi que l'opinion de ce dernier à ce sujet.(22)
 3 Le juge peut d'emblée, le cas échéant dans la suite de la procédure, décider de confier une expertise psychologique soit de la situation de l'enfant, soit du fonctionnement familial, à
 un psychologue ou pédopsychiatre ayant la formation et l'expérience professionnelle requises.(22)
 4 Le dépôt au greffe de la requête ou de la demande crée la litispendance. (22)
@@ -1746,31 +1748,31 @@ connaissance et qu'il n'y consignera aucune déclaration sans son accord.
 l'expertise psychologique ordonnée en application de l'article 380, alinéa 3, s'il estime nécessaire de l'entendre personnellement. Il est tenu d'écouter l'enfant si celui-ci en fait la
 demande.
 Art. 387C(22) Audition déléguée
-1 Lorsque le juge renonce à entendre lui-même l'enfant, il peut déléguer l'audition au Service de protection de la jeunesse (ci-après : SPDJ) ou à une tierce personne ayant la formation
-et l'expérience professionnelles requises.
-Audition déléguée au SPDJ
+1 Lorsque le juge renonce à entendre lui-même l'enfant, il peut déléguer l'audition au service de protection des mineurs (30) ou à une tierce personne ayant la formation et l'expérience
+professionnelles requises.
+Audition déléguée au service de protection des mineurs (30)
 
-2 En cas d'audition déléguée au SPDJ, ce service est tenu, dans le cadre de la mission conférée par le juge :
+2 En cas d'audition déléguée au service de protection des mineurs (30), ce service est tenu, dans le cadre de la mission conférée par le juge :
 a) d'aviser les parents qu'un de ses collaborateurs doit rencontrer leur enfant hors de leur présence et de leurs avocats, afin notamment :
 1° de lui expliquer l'objet de la demande, ses conséquences en ce qui le concerne, ainsi que ses droits;
 2° de l'entendre et de recueillir son opinion quant aux solutions envisagées dans le cadre de l'attribution de la garde et de l'autorité parentale, ainsi que de l'aménagement de
 ses relations personnelles avec ses parents;
-3° de lui signaler qu'il peut demander en tout temps à être entendu par le juge ou par un collaborateur du SPDJ;
+3° de lui signaler qu'il peut demander en tout temps à être entendu par le juge ou par un collaborateur du service de protection des mineurs (30);
 b) de charger un de ses collaborateurs de rencontrer l'enfant en un lieu approprié en fonction de son âge, afin notamment :
 1° de lui donner les explications relevant du paragraphe a) ci-dessus;
 2° de l'écouter et recueillir son opinion sur les mesures envisagées qui le concernent;
 3° de consigner l'opinion exprimée par l'enfant de la manière qu'il estime la plus appropriée en obtenant explicitement son accord pour que ses déclarations soient transmises
 au juge;
 4° d'indiquer à l'enfant qu'il peut demander en tout temps à être entendu par le juge pour lui communiquer toute déclaration dont il n'a pas souhaité la transcription dans le
-rapport du SPDJ destiné au juge;
+rapport du service de protection des mineurs(30) destiné au juge;
 5° de communiquer au juge le compte-rendu de l'audition de l'enfant, en complément du rapport d'évaluation prévu à l'article 380, alinéa 2.
 Audition déléguée à une tierce personne
 
 3 Lorsque le juge délègue l'audition de l'enfant à une tierce personne, l'alinéa 2 est applicable par analogie.
 Art. 387D(22) Procédure en cas d'appel
-En cas d'appel contre le jugement portant sur des décisions touchant l'enfant, la Cour de justice charge le SPDJ d'en informer ce dernier, ainsi que de la réouverture d'une nouvelle
-procédure. Le SPDJ demande à l'enfant s'il a des observations à transmettre à la Cour de justice ou s'il demande à être entendu par un juge. Dans ce dernier cas, les articles 387A à
-387C sont applicables par analogie.
+En cas d'appel contre le jugement portant sur des décisions touchant l'enfant, la Cour de justice charge le service de protection des mineurs (30) d'en informer ce dernier, ainsi que de la
+réouverture d'une nouvelle procédure. Le service de protection des mineurs(30) demande à l'enfant s'il a des observations à transmettre à la Cour de justice ou s'il demande à être
+entendu par un juge. Dans ce dernier cas, les articles 387A à 387C sont applicables par analogie.
 
 Section 2(19) Requête commune
 Art. 388 (19) Accord complet ou partiel
@@ -1827,8 +1829,8 @@ au divorce sur requête commune. (22)
 2 Les faits connus avant le jugement de première instance et les moyens de preuve y relatifs doivent être invoqués au plus tard dans le premier échange de mémoires en appel devant
 la Cour.
 3 Les conclusions nouvelles sont recevables pour autant qu'elles soient fondées sur des faits ou des moyens de preuve nouveaux.
-Art. 395 Renonciation au jugement
 
+Art. 395 Renonciation au jugement
 Tout jugement ou arrêt prononçant le divorce ou la séparation de corps est réputé nul et non avenu si les deux parties ont, dans le délai fixé pour l'opposition, l'appel ou le recours au
 Tribunal fédéral ou encore dans un délai de 30 jours à dater du retrait de l'opposition ou de l'appel, déclaré renoncer au divorce ou à la séparation de corps. Cette déclaration, qui est
 irrévocable en ce qui concerne le jugement ou l'arrêt rendu, doit être faite par écrit et déposée auprès du greffier de la juridiction chargée de communiquer le jugement ou l'arrêt en vue
@@ -1911,8 +1913,8 @@ générales de la procédure et de l'article 374 du code civil.(13)
 Art. 408 Appel
 1 Le jugement est prononcé en premier ressort.
 2 Le délai d'appel est de 30 jours.
-3 Le greffier de la Cour de justice en informe le Tribunal tutélaire qui transmet d'office le dossier complet avec le jugement attaqué. (13)
 
+3 Le greffier de la Cour de justice en informe le Tribunal tutélaire qui transmet d'office le dossier complet avec le jugement attaqué. (13)
 4 La procédure est la même que devant le Tribunal tutélaire. (13)
 Art. 409 Mainlevée de l'interdiction
 1 Les dispositions du présent chapitre sont applicables à la demande de mainlevée de l'interdiction.
@@ -2063,8 +2065,8 @@ Délai
 1 Les jugements du Tribunal des baux et loyers peuvent, dans les limites de la loi, faire l'objet d'un appel devant la Cour de justice, dans un délai de 30 jours dès leur notification. En
 matière de mesures provisionnelles, le délai est de 10 jours.(9)
 2 Les dispositions de la loi sur la juridiction des prud'hommes, du 21 juin 1990, relatives aux compétences de la Cour mixte, sont réservées. (6)
-Art. 444 Forme
 
+Art. 444 Forme
 1 L'appel est formé par une requête motivée déposée ou adressée par pli recommandé en double exemplaire au greffe de la Cour de justice.
 2 Le tribunal transmet d'office le dossier complet de la cause dont est appel, avec la décision attaquée.
 Art. 445 (26)Procédure
@@ -2222,7 +2224,6 @@ devant le Tribunal de première instance.
 4 Le juge peut cependant ordonner la suspension de l'exécution si des sûretés suffisantes sont fournies. Il en informe le procureur général.
 
 Chapitre V Réception des sûretés et autres dispositions
-
 Art. 478 Sûretés
 1 Les sûretés consistent notamment en espèces, nantissements, gages immobiliers ou cautionnements solidaires.
 2 Elles sont présentées au juge qui les admet ou les refuse. Les sûretés sont reçues par le greffier.
@@ -2303,8 +2304,8 @@ Art. 494 Compétence
 1 Le juge de paix procède à l'inventaire ou commet un notaire à cette fin.
 2 Un ou plusieurs experts peuvent être désignés pour l'estimation des objets inventoriés.
 Art. 495 Qualité pour agir
-Tous ceux qui ont le droit de requérir l'apposition des scellés peuvent solliciter l'établissement de l'inventaire.
 
+Tous ceux qui ont le droit de requérir l'apposition des scellés peuvent solliciter l'établissement de l'inventaire.
 Art. 496 Convocation des intéressés
 Sont convoqués à l'ouverture et à la clôture de l'inventaire :
 a) le conjoint survivant;
@@ -2386,8 +2387,8 @@ Art. 513 Adjudication
 Art. 514 Vente à tout prix
 1 Dans le cas où faute d'enchérisseur il y a lieu à une vente au-dessous de l'estimation, il y est procédé sans nouveau cahier des charges, après les mesures de publicité prévues aux
 articles 507 et 508.
-2 La date fixée pour la vente est notifiée aux parties selon la procédure prévue à l'article 505.
 
+2 La date fixée pour la vente est notifiée aux parties selon la procédure prévue à l'article 505.
 Art. 515 Demeure de l'adjudicataire
 1 Faute par l'adjudicataire de payer le prix au terme fixé ou 8 jours après une sommation demeurée infructueuse, la vente est purement et simplement résiliée et le notaire procède à de
 nouvelles enchères, dans un délai qui ne peut être inférieur à 15 jours.
@@ -2512,6 +2513,7 @@ a. : 129/1 (d. : 129/2
 n.t. : 56/1, 58/1, 69
 28. n.t. : rectification selon 7C/1, B 2 05 (421)
 29. n.t. : 411/2a, 419, 420
+30. n.t. : rectification selon 7C/1, B 2 05 (361/2, 368B/4, 380/2, 387C/1, 387C/2 (sous-note), 387C/2 phr. 1, 387C/2a-b, 387D)
 
 17.04.1993
 25.06.1994
@@ -2538,3 +2540,4 @@ n.t. : 56/1, 58/1, 69
 28.10.2004 01.01.2005
 28.02.2006 28.02.2006
 07.04.2006 01.09.2006
+20.02.2007 20.02.2007
