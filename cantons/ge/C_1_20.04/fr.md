@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "C 1 20.04"
 title: "Règlement concernant l'allocation d'encouragement à la formation"
 lang: "fr"
-version: "2005-04-02"
-source: "https://www.lexfind.ch/tolv/177743/fr"
+version: "2007-02-20"
+source: "https://www.lexfind.ch/tolv/177746/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31635"
 format: "pdf"
 ---
 
 Règlement concernant l'allocation
 d'encouragement à la formation
+(RAEF)
 
 C 1 20.04
 
@@ -37,7 +38,7 @@ Référence au revenu du groupe familial, au revenu propre et au revenu du coupl
 Le présent règlement s'applique :
 a) à l'apprenti ou l'apprentie, ou à l'étudiant ou l'étudiante célibataire qui dépend de son répondant tel que spécifié à l'article 3 du présent règlement;
 b) à l'apprenti ou l'apprentie, ou à l'étudiant ou l'étudiante qui répond aux exigences de l'indépendance économique telle que définie à l'article 4 du présent règlement;
-c) à l'apprenti ou l'apprentie, ou à l'étudiant ou l'étudiante marié.
+c) à l'apprenti ou à l'apprentie, ou à l'étudiant ou l'étudiante marié ou lié par un partenariat enregistré. (4)
 Art. 3 Cercle des bénéficiaires
 Répondant
 
@@ -69,11 +70,11 @@ fiscale du répondant;
 4° pendant la formation, exerce, en principe, une activité rémunérée;
 5° n'est pas reconnu comme charge dans la déclaration fiscale d'un tiers;
 b) le jeune en formation lorsqu'il est orphelin de père et de mère;
-c) le jeune en formation pour lequel le service de la protection de la jeunesse ou le service du tuteur général apporte la preuve du défaut de groupe familial, au sens social et
+c) le jeune en formation pour lequel le service de protection des mineurs (5) ou le service des tutelles d'adultes (5) apporte la preuve du défaut de groupe familial, au sens social et
 économique du terme, état découlant d'une rupture totale et durable des rapports avec ses parents ou son répondant intervenue avant la majorité;
 d) le jeune en formation qui s'est vu octroyer le statut de réfugié par l'autorité fédérale compétente après avoir été demandeur d'asile dans notre canton et dont le répondant n'est
 pas domicilié en Suisse;
-e) le jeune en formation, lorsqu'il est marié, veuf, divorcé ou séparé de corps;
+e) le jeune en formation, lorsqu'il est marié ou lié par un partenariat enregistré, veuf, divorcé, séparé de corps ou dont le partenariat a été dissous; (4)
 f) le célibataire lorsqu'il exerce, durant sa formation, le droit de garde sur un ou plusieurs enfants.
 Arrêt d'activité rémunérée ne constituant pas une interruption
 
@@ -112,10 +113,10 @@ Etudiant ou étudiante selon la loi sur l'encouragement aux études
 Etablissements d'enseignement
 
 a) dans un établissement de la division postobligatoire de l'enseignement secondaire genevois, selon l'article 7 du règlement d'application de la loi sur l'encouragement aux
+
 études, du 3 juin 1991;
 b) à l'université de Genève, dans un institut qui est en relation avec elle, ainsi que dans les établissements universitaires suisses et étrangers, définis aux articles 8 à 11 du
 règlement d'application de la loi sur l'encouragement aux études;
-
 c) dans un des établissements subventionnés par le canton, énumérés aux articles 12 et 13 du règlement d'application de la loi sur l'encouragement aux études;
 d) dans un autre établissement non universitaire, suisse ou étranger, conformément aux articles 14 à 16 du règlement d'application de la loi sur l'encouragement aux études;
 e) dans un établissement privé, non subventionné et situé dans le canton, lorsqu'il prépare à un certificat de maturité reconnu par l'autorité fédérale et intercantonale.
@@ -158,18 +159,17 @@ g) à l'étudiant ou l'étudiante qui jouit du statut de réfugié après avoir 
 
 Chapitre II Barèmes applicables - Montant des allocations
 Art. 11 Groupe familial
-1 Le calcul de l'allocation de l'apprenti ou de l'apprentie et de l'étudiant ou de l'étudiante dépendant du répondant est fondé sur le revenu déterminant du groupe familial auquel il
-appartient.
+1 Le calcul de l'allocation de l'apprenti et de l'étudiant dépendant du répondant est fondé sur le revenu déterminant du groupe familial auquel il appartient. (4)
 2 Le groupe familial est composé :
-a) du répondant et de son conjoint dans la mesure où il n'y a pas de séparation de corps;
-b) des enfants mineurs et majeurs, apprentis ou étudiants, à l'exception de ceux qui sont mariés ou considérés comme indépendants en vertu de la loi sur l'encouragement aux
-études, du 4 octobre 1989, ou de la loi sur l'orientation, la formation professionnelle et le travail des jeunes gens, du 21 juin 1985;
+a) du répondant et de son conjoint dans la mesure où il n'y a pas de séparation de corps, ou du répondant et de son partenaire enregistré; (4)
+b) des enfants mineurs et majeurs, apprentis ou étudiants, à l'exception de ceux qui sont mariés, liés par un partenariat enregistré ou considérés comme indépendants en vertu
+de la loi sur l'encouragement aux études, du 4 octobre 1989, ou de la loi sur l'orientation, la formation professionnelle et le travail des jeunes gens, du 21 juin 1985;(4)
 c) des autres enfants de moins de 20 ans non salariés;
 d) des enfants de moins de 20 ans salariés qui n'ont pas un domicile séparé.
 Art. 12 Revenu déterminant du groupe familial
 Le revenu déterminant du groupe familial se compose de la somme :
-a) des revenus bruts du répondant et de son conjoint dans la mesure où il n'y a pas de séparation de corps, après déduction du total des allocations familiales reçues jusqu'à
-concurrence du montant fixé par la législation genevoise sur les allocations familiales;
+a) des revenus bruts du répondant et de son conjoint ou de son partenaire enregistré, dans la mesure où il n'y a pas de séparation de corps, après déduction du total des
+allocations familiales reçues jusqu'à concurrence du montant fixé par la législation genevoise sur les allocations familiales;(4)
 b) du total des revenus bruts des enfants de moins de 20 ans qui font ménage commun, des apprentis et étudiants, après déduction d'une franchise égale à autant de fois 7 780 F
 que la famille compte d'enfants âgés de plus de 15 ans mais de moins de 20 ans, d'apprentis et d'étudiants, qui font ménage commun; (2)
 c) du 15e de la fortune nette totale de l'ensemble des personnes appartenant au groupe familial, après déduction d'une franchise de 30 000 F par personne.
@@ -180,15 +180,11 @@ législation genevoise sur les allocations familiales.
 2 La fortune nette est déterminée par l'administration fiscale cantonale, en application de la loi générale sur les contributions publiques, les déductions sociales prévues à l'article 50 de
 la loi précitée n'étant pas prises en compte.
 Art. 14(2) Limite de revenu déterminant
-Apprenti ou étudiant dépendant du répondant de moins de 20 ans suivant un premier cycle
-
 1 Lors du calcul de l'allocation complète pour le célibataire ou la célibataire en formation désigné à l'article 2, lettre a, de moins de 20 ans suivant un premier cycle de formation
 postobligatoire, la limite du revenu brut déterminant du groupe familial pris en considération se compose de la somme de base de 38 290 F, augmentée :
 a) d'un montant de 20 608 F résultant de l'application des articles 120A, alinéa 1, de la loi sur l'orientation, la formation professionnelle et le travail des jeunes gens, et 36A, alinéa
 1, de la loi sur l'encouragement aux études;
 b) et de 7 780 F par membre du groupe familial.
-Moins de 20 ans suivant un second cycle et plus de 20 ans
-
 2 Lors du calcul de l'allocation complète pour le célibataire ou la célibataire en formation désigné à l'article 2, lettre a, quand il est âgé de moins de 20 ans et qu'il suit un second cycle
 de formation postobligatoire ou quand il est âgé de plus de 20 ans, la limite du revenu brut déterminant du groupe familial pris en considération se compose de la somme de base de
 38 290 F, augmentée :
@@ -197,22 +193,19 @@ a) d'un montant de 27 767 F résultant de l'application des articles 120A, alin�
 b) et de 7 780 F par membre du groupe familial;
 c) et de 5 380 F lorsque le célibataire ou la célibataire en formation est apprenti ou apprentie, ou étudiant ou étudiante à Genève;
 d) ou de 10 760 F lorsqu'il poursuit sa formation hors de Genève.
-3 Lorsque les parents ou le répondant et son conjoint ne font pas ménage commun et qu'ils sont au bénéfice d'une décision judiciaire ordonnant des mesures protectrices de l'union
-conjugale, ou des mesures provisoires ou préprovisoires dans le cadre d'une procédure de divorce ou de séparation de corps, la limite du revenu brut déterminant du groupe familial est
-augmentée de 5 380 F par membre du groupe familial.
-Art. 15(2) Limite du revenu déterminant
-Apprenti ou apprentie, ou étudiant ou étudiante indépendant
-
-Lors du calcul de l'allocation complète pour le célibataire ou la célibataire en formation désigné à l'article 2, lettre b, la limite du revenu brut déterminant qui lui est propre se compose
-d'un montant de 15 550 F augmenté :
-a) d'un montant de 27 767 F résultant de l'application des articles 120A, alinéa 1, de la loi sur l'orientation, la formation professionnelle et le travail des jeunes gens, et 36A, de la
-loi sur l'encouragement aux études;
-b) et de 7 780 F par enfant à charge au sens de la loi générale sur les contributions publiques.
+3 La limite du revenu brut déterminant du groupe familial est augmentée de 5 380 F par membre du groupe familial, lorsque :
+a) les parents ou le répondant et son conjoint ne font pas ménage commun et qu'ils sont au bénéfice d'une décision judiciaire ordonnant des mesures protectrices de l'union
+conjugale, ou des mesures provisoires ou préprovisoires dans le cadre d'une procédure de divorce ou de séparation de corps;
+b) le répondant et son partenaire enregistré ne font pas ménage commun et sont au bénéfice d'une décision judiciaire réglant les effets de la vie commune. (4)
+Art. 15(4) Augmentation de la limite du revenu déterminant
+La limite du revenu déterminant du groupe familial défini selon les alinéas 1 et 2 est augmentée de 5 380 F par membre du groupe familial, lorsque :
+a) les parents ou le répondant et son conjoint ne font pas ménage commun et qu'ils sont au bénéfice d'une décision judiciaire ordonnant des mesures protectrices de l'union
+conjugale, ou des mesures provisoires ou préprovisoires dans le cadre d'une procédure de divorce ou de séparation de corps;
+b) lorsque le répondant et son partenaire enregistré ne font pas ménage commun et sont au bénéfice d'une décision judiciaire réglant les effets de la suspension de la vie
+commune.
 Art. 16(2) Limite du revenu déterminant
-Apprenti ou apprentie, ou étudiant ou étudiante marié
-
-Lors du calcul de l'allocation complète pour l'apprenti ou l'apprentie, ou l'étudiant ou l'étudiante marié en formation désigné à l'article 2, lettre c, la limite du revenu brut déterminant du
-couple se compose d'un montant de 32 300 F augmenté :
+Lors du calcul de l'allocation complète pour l'apprenti ou l'étudiant marié ou lié par un partenariat enregistré désigné à l'article 2, lettre c, la limite du revenu brut déterminant du couple
+se compose d'un montant de 32 300 F augmenté : (4)
 a) d'un montant de 27 767 F résultant de l'application des articles 120A, alinéa 1, de la loi sur l'orientation, la formation professionnelle et le travail des jeunes gens, et 36A, alinéa
 1, de la loi sur l'encouragement aux études;
 b) et de 7 780 F pour chaque enfant à charge au sens de la loi générale sur les contributions publiques.
@@ -220,10 +213,10 @@ Art. 17 Allocation complète
 
 1 L'allocation d'encouragement à la formation complète est fixée à 220 F par mois, conformément à l'article 8, l'alinéa 1, de la loi sur les allocations familiales, du 1 er mars 1996.
 2 Ce montant est adapté selon les dispositions de l'article 8, alinéa 2, de la loi sur les allocations familiales.
-Art. 18 Allocation réduite
-Lorsque le revenu brut déterminant du groupe familial, respectivement du célibataire ou de la célibataire en formation, du couple marié de l'apprenti ou de l'apprentie, ou de celui de
-l'étudiant ou de l'étudiante dépasse les limites fixées aux articles 14, 15 et 16 du présent règlement, l'allocation complète d'encouragement à la formation est diminuée de 60% du
-dépassement. L'allocation est supprimée si elle n'atteint pas 250 F par an.
+Art. 18(4) Allocation réduite
+Lorsque le revenu brut déterminant du groupe familial, respectivement du célibataire en formation, du couple marié ou lié par un partenariat enregistré, de l'apprenti, ou de celui de
+l'étudiant dépasse les limites fixées aux articles 14, 15 et 16 du présent règlement, l'allocation complète d'encouragement à la formation est diminuée de 60% du dépassement.
+L'allocation est supprimée si elle n'atteint pas 250 F par an.
 Art. 19 Allocations spéciales d'encouragement à la formation
 Poursuite normale de la formation
 
@@ -324,14 +317,21 @@ Entrée en vigueur
 16.09.1998
 28.08.2002
 23.03.2005
+01.11.2006
 
 24.09.1998
 01.09.2002
 02.04.2005
+01.01.2007
+
+20.02.2007
+
+20.02.2007
 
 Modifications :
 1. n.t. : 24
 2. n.t. : 4/1a 2°, 12/b, 14-16
 3. n.t. : 5/c
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+4. n.t. : 2/c, 4/1e, 11/1, 11/2a, 11/2b, 12/a, 14/3, 15, 16 phr. 1, 18;
+a. : 14/1-2 (sous-notes)
+5. n.t. : rectification selon 7C/1, B 2 05 (4/1c)
