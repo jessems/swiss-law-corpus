@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 20"
 title: "Loi sur l'encouragement aux études"
 lang: "fr"
-version: "2004-08-24"
-source: "https://www.lexfind.ch/tolv/171093/fr"
+version: "2007-02-20"
+source: "https://www.lexfind.ch/tolv/171095/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31007"
 format: "pdf"
 ---
@@ -199,7 +199,7 @@ b) du total des revenus bruts des enfants de moins de 20 ans qui font ménage co
 que la famille compte d'enfants âgés de plus de 15 ans mais de moins de 20 ans, d'apprentis et d'étudiants, qui font ménage commun; (7)
 c) du quinzième de la fortune nette totale de l'ensemble des personnes appartenant au groupe familial, après déduction d'une franchise de 30 000 F par personne.
 Art. 18 Limite du revenu déterminant du groupe familial
-Etudiant de moins de 20 ans suivant un 1 ercycle de formation (7)
+Etudiant de moins de 20 ans suivant un 1 er cycle de formation (7)
 1 Lors de la détermination du droit à une allocation complète d'un étudiant de moins de 20 ans qui suit un premier cycle de formation postobligatoire, la limite du revenu déterminant de
 son groupe familial se compose d'une somme de 36 710 F (3) augmentée de 7 460 F (3) par membre du groupe familial.
 Etudiant de plus de 20 ans suivant un 2 e cycle de formation (7)
@@ -234,7 +234,7 @@ e) n'est pas reconnu comme charge dans la déclaration fiscale d'un tiers.
 lesquelles l'activité n'est pas réputée interrompue, telles que les périodes de maternité, de service militaire, de maladie, de chômage.
 3 Est également considéré comme économiquement indépendant :
 a) l'orphelin de père et de mère;
-b) l'étudiant majeur pour lequel le service de protection de la jeunesse ou le service du tuteur général apporte la preuve du défaut de groupe familial, au sens social et
+b) l'étudiant majeur pour lequel le service de protection des mineurs (16) ou le service des tutelles d'adultes (16) apporte la preuve du défaut de groupe familial, au sens social et
 économique du terme, état découlant d'une rupture totale et durable des rapports avec ses parents ou son répondant intervenue avant la majorité;
 c) l'étudiant qui s'est vu octroyer le statut de réfugié par l'autorité fédérale compétente après avoir été demandeur d'asile dans le canton, et dont le répondant n'est pas domicilié
 en Suisse;
@@ -481,14 +481,15 @@ reçu l'aide financière.
 3 L'obligation de restituer s'éteint à l'expiration d'un délai d'une année à compter du jour où le service des allocations d'études a eu connaissance des faits qui justifient la restitution.
 Dans tous les cas, elle s'éteint 5 ans après l'octroi de l'aide.
 Art. 50 Sanctions pénales
-1 Celui qui, par des indications inexactes ou incomplètes, obtient ou tente d'obtenir, pour lui-même ou pour autrui, une allocation d'études indue est passible d'une amende de 10 000 F
-au plus et, en outre, dans les cas graves, des arrêts de police pour 3 mois au plus.
-2 Les dispositions générales de la loi pénale genevoise, du 20 septembre 1941, sont, par ailleurs, applicables.
+1 Celui qui, par des indications inexactes ou incomplètes, obtient ou tente d'obtenir, pour lui-même ou pour autrui, une allocation d'études indue sera puni de l'amende, à moins
+d'encourir une peine plus sévère en vertu du code pénal suisse.(15)
+2 Le département de l'instruction publique prononce l'amende; il peut déléguer cette compétence à l'un de ses services. (15)
+3 Les articles 212 à 216 du code de procédure pénale s'appliquent. (15)
 Art. 51 Secret fiscal
 Les membres de la commission des allocations spéciales et les membres du personnel du service des allocations d'études sont tenus au secret de fonction. Ils prêtent le serment prévu
 pour le personnel de l'administration des contributions publiques.
 
-Titre II Dispositions finales
+Titre II Dispositions finales et transitoires
 Art. 52 Règlement
 Le Conseil d'Etat est chargé d'édicter le règlement d'application de la présente loi.
 Art. 53 Clause abrogatoire
@@ -505,7 +506,7 @@ Intitulé
 
 C 1 20
 
-L sur l'encouragement aux études
+L sur l’encouragement aux études
 
 Date d'adoption
 
@@ -514,16 +515,6 @@ Entrée en vigueur
 04.10.1989
 
 01.09.1991
-
-1. n.t. : 54-55
-2. n.t. : 11/2, 13/1, 17/b, 18/1, 18/2a-b, 18/3, 19/1b 1°-2°, 21/1a-d, 21/2, 24/1-2, 32/1-3, 33/2-3, 36/2 (ACE)
-3. n.t. : 11/2, 13/1, 17/b, 18/1, 18/2a-b, 18/3, 19/1b 1°-2°, 21/1a-d, 21/2, 24/1-2 (ACE)
-4. n. : 46/2 ne déploie ses effets que jusqu'au 31.08.1997
-5. n.t. : 11
-6. n. : 36A;
-n.t. : chap. IV du titre II de la troisième partie, 36
-7. n.t. : 16/2c-d, 17/b, 18/1-2 (sous-note), 32/1 (note), 32/3 (note)
-8. a. : 46/2
 
 07.06.1990
 10.06.1991
@@ -539,14 +530,8 @@ n.t. : chap. IV du titre II de la troisième partie, 36
 01.09.1995
 01.01.1997
 
-9. n. : (d. : 6/1b-e
-6/1c-f) 6/1b
-10. a. : titre III de la quatrième partie, 44
-11. n.t. : 21/2, 23/2, 24/1-2, 29/1
-12. n.t. : 36A/3b; a. : 36A/3c
-13. n. : 46/2
-14. n.t. : 4/1b, 6/1b
-
+26.04.1996
+—
 19.03.1998
 
 01.01.1996
@@ -558,16 +543,33 @@ n.t. : chap. IV du titre II de la troisième partie, 36
 21.09.2001
 28.06.2002
 11.06.2004
+17.11.2006
+20.02.2007
 
 01.01.2000
 01.01.2001
 01.01.2002
 01.09.2002
 24.08.2004
+27.01.2007
+20.02.2007
 
 Modifications :
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
-26.04.1996
--
+1. n.t. : 54-55
+2. n.t. : 11/2, 13/1, 17/b, 18/1, 18/2a-b, 18/3, 19/1b 1°-2°, 21/1a-d, 21/2, 24/1-2, 32/1-3, 33/2-3, 36/2 (ACE)
+3. n.t. : 11/2, 13/1, 17/b, 18/1, 18/2a-b, 18/3, 19/1b 1°-2°, 21/1a-d, 21/2, 24/1-2 (ACE)
+4. n. : 46/2 ne déploie ses effets que jusqu’au 31.08.1997
+5. n.t. : 11
+6. n. : 36A;
+n.t. : chap. IV du titre II de la troisième partie, 36
+7. n.t. : 16/2c-d, 17/b, 18/1-2 (sous-note), 32/1 (note), 32/3 (note)
+8. a. : 46/2
+9. n. : (d. : 6/1b-e
+6/1c-f) 6/1b
+10. a. : titre III de la quatrième partie, 44
+11. n.t. : 21/2, 23/2, 24/1-2, 29/1
+12. n.t. : 36A/3b; a. : 36A/3c
+13. n. : 46/2
+14. n.t. : 4/1b, 6/1b
+15. n.: 50/3; n.t. : 50/1-2
+16. n.t. : rectification selon 7C/1, B 2 05 (19/3b)
