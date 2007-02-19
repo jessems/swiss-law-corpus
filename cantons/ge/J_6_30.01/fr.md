@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 30.01"
 title: "Règlement d'application de la loi concernant l'attribution de subventions aux institutions recevant des enfants d'âge préscolaire"
 lang: "fr"
-version: "1989-06-01"
-source: "https://www.lexfind.ch/tolv/173045/fr"
+version: "2007-02-20"
+source: "https://www.lexfind.ch/tolv/173048/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31199"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Règlement d'application de la loi concernant
 l'attribution de subventions aux institutions
 recevant des enfants d'âge préscolaire
+(RASIEP)
 
 J 6 30.01
 
@@ -36,7 +37,7 @@ b) recevoir tous les enfants, sans distinction de nationalité, ni de religion;
 c) répondre aux conditions de la loi sur le placement de mineurs hors du foyer familial, du 27 janvier 1989; (1)
 d) soumettre annuellement, son rapport d'activité, son budget, son bilan et son compte d'exploitation à l'autorité communale compétente;
 e) fixer le prix de pension selon un barème basé sur les revenus. Il est tenu compte de la situation sociale des usagers de l'institution.
-2 L'autorité communale prend sa décision après avoir reçu le préavis du service de protection de la jeunesse.
+2 L'autorité communale prend sa décision après avoir reçu le préavis du service de protection des mineurs (2).
 Art. 3 Montant de la subvention
 L'autorité communale fixe le montant de la subvention sur la base de l'encouragement aux conditions optimales.
 Art. 4 Conditions optimales
@@ -47,8 +48,8 @@ a) les enfants sont répartis en groupes aussi indépendants que possible, selon
 3° de 19 à 36 mois,
 4° de 3 à 5 ans;
 b) le personnel employé est en nombre suffisant, spécialisé dans le domaine de la petite enfance et si possible attaché aux mêmes enfants;
-c) le nombre maximum des enfants est proportionnel à la surface totale, y compris les services communs; il est établi selon les normes admises par le service de protection de la
-jeunesse;
+c) le nombre maximum des enfants est proportionnel à la surface totale, y compris les services communs; il est établi selon les normes admises par le service de protection des
+mineurs (2);
 d) le matériel mis à la disposition des enfants répond aux besoins éducatifs et sanitaires correspondant à leur âge;
 e) les heures d'ouverture correspondent, dans la mesure du possible, aux horaires de travail des parents. Le cas des jardins d'enfants et garderies reste réservé.
 
@@ -62,18 +63,19 @@ Entrée en vigueur
 
 J 6 30.01
 
-R d'application de la loi concernant l'attribution de subventions aux institutions recevant des enfants
-d'âge préscolaire
+R d’application de la loi concernant l’attribution de subventions aux institutions recevant des enfants
+d’âge préscolaire
 
 21.03.1973
 
 29.03.1973
 
 24.05.1989
+20.02.2007
 
 01.06.1989
+20.02.2007
 
-Modification :
+Modifications :
 1. n.t. : 2/1c
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+2. n.t.: rectification selon 7C/1, B 2 05 (2/2, 4/c)
