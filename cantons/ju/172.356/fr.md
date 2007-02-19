@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "172.356"
-title: "Ordonnance concernant les indemnités journalières et de déplacement des membres de commissions cantonales"
+title: "Ordonnance concernant la durée des mandats et les indemnités journalières et de déplacement des membres de commissions cantonales"
 lang: "fr"
-version: "1988-06-01"
-source: "https://www.lexfind.ch/tolv/47206/fr"
+version: "2007-02-20"
+source: "https://www.lexfind.ch/tolv/47209/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8869"
 format: "pdf"
 ---
@@ -12,19 +12,23 @@ format: "pdf"
 172.356
 
 Ordonnance
-concernant les indemnités journalières et de déplacement
-des membres de commissions cantonales
+concernant la durée des mandats et les indemnités
+journalières et de déplacement des membres de
+commissions cantonales3)
 du 11 novembre 1980
 
 Le Gouvernement de la République et Canton du Jura
+vu l’article 13 de la loi d’organisation du Gouvernement et de
+l’administration cantonale du 26 octobre 19786),5)
 arrête :
+
 Champ
 d'application
 
-Article premier 1 La présente ordonnance règle les indemnités
-journalières et de déplacement des membres de commissions
-cantonales, pour autant qu'il n'existe pas de prescriptions particulières à
-cet effet.
+Article premier 1 La présente ordonnance règle la durée des mandats
+et les indemnités journalières et de déplacement des membres de
+commissions cantonales, pour autant qu'il n'existe pas de prescriptions
+particulières à cet effet.4)
 
 Conseil
 consultatif des
@@ -36,6 +40,11 @@ Canton du Jura
 
 2
 
+Terminologie
+
+Art. 1a5) Les termes utilisés dans la présente ordonnance pour désigner
+des personnes s’appliquent indifféremment aux femmes et aux hommes.
+
 Commission
 cantonale
 
@@ -43,6 +52,38 @@ Art. 2 Sont réputées commissions cantonales celles qui reposent sur
 des dispositions légales ou celles qui sont instituées par le
 Gouvernement.
 
+Durée des
+mandats
+
+Art. 2a5) 1 Sous réserve de dispositions légales contraires et de l’alinéa
+2, les membres des commissions désignés pour une période déterminée,
+en particulier pour tout ou partie d’une législature, peuvent être
+renommés deux fois.
+
+Les membres du Conseil consultatif des Jurassiens domiciliés à
+l'extérieur de la République et Canton du Jura sont indemnisés
+conformément au règlement de celui-ci.1)
+
+2
+
+L’autorité de nomination peut renommer des membres plus de deux
+fois pour des motifs justifiés.
+
+1
+
+172.356
+
+3
+
+Sous réserve de dispositions légales contraires, le mandat des
+membres d’une commission qui poursuit son activité au-delà d’une
+période de nomination cesse la veille du jour où les nouveaux membres
+sont désignés, mais au plus tard dans les six mois qui suivent le terme
+de cette période.
+4
+
+Le présent article s’applique par analogie aux membres de groupes de
+travail.
 Membres,
 secrétaires
 
@@ -54,25 +95,22 @@ collaborateurs
 
 2
 
-Indemnités
-journalières
-
-Art. 42) Les indemnités journalières des membres des commissions
-cantonales sont les suivantes :
-
-Les membres du Conseil consultatif des Jurassiens domiciliés à
-l'extérieur de la République et Canton du Jura sont indemnisés
-conformément au règlement de celui-ci.1)
-
 Le département compétent peut désigner, d'entente avec le
 Département des Finances et de la Police, des experts et en règle
 générale un, exceptionnellement deux autres collaborateurs de la
 commission, qui ont droit aux indemnités fixées pour les membres.
 
+Indemnités
+journalières
+
+Art. 42) Les indemnités journalières des membres des commissions
+cantonales sont les suivantes :
 Francs
 a)
 
 b)
+
+c)
 
 pour une journée entière :
 - pour les membres domiciliés au lieu de la séance ou de
@@ -82,23 +120,12 @@ pour une demi-journée :
 - pour les membres domiciliés au lieu de la séance ou de
 l'examen :
 - pour les autres membres :
-
-90.—
-100.—
-
-45.—
-50.—
-
-1
-
-172.356
-c)
-
 pour une séance de moins de deux heures :
 pour une séance de moins de trois heures :
 
-25.—
-35.—
+90.100.-
+
+45.50.25.35.-
 
 les séances de plus de trois heures sont assimilables à des
 demi-journées;
@@ -110,17 +137,21 @@ pour la nuitée, y compris le petit déjeuner, les dépenses
 effectives sont remboursées jusqu'à concurrence d'un
 maximum de :
 
-50.—
+50.-
 
 ces dépenses seront dûment justifiées;
 e)
 
-Indemnités de
-déplacement
-
 si la nuitée est prévue pour l'ensemble de la commission,
 les indemnités sont fixées avant chaque séance, d'entente
 avec le Département des Finances et de la Police.
+
+2
+
+172.356
+
+Indemnités de
+déplacement
 
 Art. 5 1 En fait d'indemnité de déplacement, l'intéressé a droit au
 remboursement du prix du billet de chemin de fer, deuxième classe.
@@ -139,8 +170,7 @@ cantonales est abrogée.
 Entrée en
 vigueur
 
-Art. 7 La présente ordonnance entre en vigueur le vigueur 1er janvier
-1981.
+Art. 7 La présente ordonnance entre en vigueur le 1er janvier 1981.
 Delémont, le 11 novembre 1980
 
 AU NOM DU GOUVERNEMENT DE LA
@@ -152,12 +182,18 @@ Le chancelier : Joseph Boinay
 
 2)
 
-er
+3)
+4)
+5)
+6)
 
-Introduit par le ch. l de l'ordonnance du 31 mai 1983, en vigueur depuis le 1 juillet
+Introduit par le ch. l de l'ordonnance du 31 mai 1983, en vigueur depuis le 1er juillet
 1983
 Nouvelle teneur selon le ch. l de l'ordonnance du 3 mai 1988, en vigueur depuis le
-er
-1 juin 1988
+1er juin 1988
+Nouvelle teneur du titre selon le ch. l de l'ordonnance du 20 février 2007
+Nouvelle teneur selon le ch. l de l'ordonnance du 20 février 2007
+Introduit par le ch. l de l'ordonnance du 20 février 2007
+RSJU 172.11
 
-2
+3
