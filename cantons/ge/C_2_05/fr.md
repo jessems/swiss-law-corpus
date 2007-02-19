@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05"
 title: "Loi sur l'orientation, la formation professionnelle et le travail des jeunes gens"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/176378/fr"
+version: "2007-02-20"
+source: "https://www.lexfind.ch/tolv/176379/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31507"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Art. 4 Collaborations
 Pour assurer l'orientation professionnelle, conçue comme une aide continue aux jeunes gens et aux adultes, et pour faciliter la réalisation du choix des études ou d'une profession,
 l'office collabore notamment avec :
 a) les détenteurs de l'autorité parentale;
-b) les départements de l'économie et de la santé et de la solidarité et de l'emploi; (19)
+b) les départements de l'économie et de la santé et de la solidarité et de l'emploi; (27)
 c) les associations professionnelles et les entreprises;
 d) les instances intercantonales et fédérales compétentes. (19)
 Art. 5 Conseillers et conseillères d'orientation et personnes chargées de l'information professionnelle
@@ -622,8 +622,8 @@ b) à défaut de parent ayant la garde, celui des parents qui pourvoit effective
 c) celui des parents qui a pourvu, de manière prépondérante et durable, pendant sa minorité, à l'entretien de l'apprenti majeur.
 2 En l'absence d'un répondant au sens de l'alinéa 1, est considéré comme son propre répondant :
 a) l'orphelin de père et de mère;
-b) l'apprenti dont le service de protection de la jeunesse ou le service du tuteur général apporte la preuve qu'il n'a plus, au sens social et économique, de groupe familial à la suite
-d'une rupture durable des rapports avec ses parents ou ses répondants.
+b) l'apprenti dont le service de protection des mineurs (29) ou le service des tutelles d'adultes (29) apporte la preuve qu'il n'a plus, au sens social et économique, de groupe familial
+à la suite d'une rupture durable des rapports avec ses parents ou ses répondants.
 3 Est considéré également comme son propre répondant, l'apprenti, dont les parents ne sont pas domiciliés en Suisse, qui jouit d'un statut de réfugié accordé par l'autorité fédérale
 compétente et qui a obtenu le droit d'asile dans notre canton.
 Groupe familial
@@ -658,7 +658,7 @@ L'apprenti visé à l'article 97 a droit à l'allocation pour autant :
 a) que le revenu du groupe familial auquel il appartient ne dépasse pas la limite du revenu déterminant défini à l'article 99;
 b) qu'il poursuive normalement son apprentissage selon la législation fédérale et cantonale en la matière;
 c) que son répondant ou lui-même ne soit pas exempté des impôts sur le revenu et sur la fortune en vertu des exemptions fiscales en matière internationale prévues par l'article
-16 de la loi sur l'imposition des personnes physiques (Objet de l'impôt - Assujettissement à l'impôt);(22)
+16 de la loi sur l'imposition des personnes physiques (Objet de l'impôt – Assujettissement à l'impôt);(22)
 d) que lui-même ou son répondant n'ait pas été taxé d'office.
 Art. 101 (7) Montant de l'allocation d'apprentissage
 1 L'apprenti qui remplit les conditions fixées par la loi a droit à une allocation de 4 120 F (9) par an, pour la première année de formation. Cette allocation est augmentée de 820 F (9) par
@@ -712,10 +712,11 @@ Art. 112 Aide indûment reçue
 mauvaise foi de celui qui a reçu ces allocations.
 3 Le droit pour l'Etat d'exiger cette restitution se prescrit par une année dès la connaissance par le département des faits justifiant la restitution, mais au plus par 5 ans dès le paiement
 des allocations.
-Art. 113 Sanctions pénales
-1 Celui qui, par des indications inexactes ou incomplètes, obtient ou tente d'obtenir de manière illicite, pour lui-même ou pour autrui, une allocation d'apprentissage indue, est passible
-d'une amende de 10 000 F au plus et, en outre, dans les cas graves, des arrêts de police pour 3 mois au plus.
-2 Les dispositions générales de la loi pénale genevoise, du 20 septembre 1941, sont applicables.
+Art. 113 (28) Sanctions pénales
+1 Celui qui, par des indications inexactes ou incomplètes, obtient ou tente d'obtenir, pour lui-même ou pour autrui, une allocation d'apprentissage indue sera puni de l'amende, à moins
+d'encourir une peine plus sévère en vertu du code pénal suisse.
+2 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
+3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
 Art. 114 Secret fiscal
 Le personnel qui administre les allocations d'apprentissage est tenu au secret de fonction. Il prête le serment prévu pour le personnel de l'administration des contributions publiques.
 
@@ -741,7 +742,7 @@ Art. 117 Conditions et modalités d'octroi
 1 Les exonérations et remboursements de taxes, les prêts ainsi que les allocations ne sont pas accordés aux personnes :
 a) qui peuvent bénéficier de prestations pour le perfectionnement professionnel en vertu d'autres dispositions légales;
 b) qui suivent un perfectionnement professionnel en Suisse ou à l'étranger alors qu'il existe une formation équivalente à Genève;
-c) qui sont exemptés des impôts sur le revenu et la fortune en vertu de l'article 16 de la loi sur l'imposition des personnes physiques (Objet de l'impôt - Assujettissement à
+c) qui sont exemptés des impôts sur le revenu et la fortune en vertu de l'article 16 de la loi sur l'imposition des personnes physiques (Objet de l'impôt – Assujettissement à
 l'impôt). (22)
 2 Les exonérations de taxes, les prêts ainsi que les allocations ne sont accordés que si la formation préalable du candidat permet de penser qu'il doit pouvoir tirer profit du
 perfectionnement envisagé.
@@ -752,8 +753,8 @@ Art. 118 Montant
 1 Le montant de l'allocation est fixé conformément à l'article 101, alinéa 2. Cette allocation totale est diminuée de 60% du revenu brut de l'allocataire après déduction d'une franchise de
 20 760 F(10) sur ce revenu. Cette franchise est augmentée de 7 460 F (10) par personne du groupe familial supplémentaire. Cette somme est portée à 10 200 F (10) pour le conjoint qui
 n'est pas au bénéfice d'une allocation de formation. L'article 98, alinéa 5, lettre c, est applicable par analogie.(7)
-2 Le montant maximal des allocations et prêts accordés ne peut être supérieur à 19 880 F (9) par an.
 
+2 Le montant maximal des allocations et prêts accordés ne peut être supérieur à 19 880 F (9) par an.
 3 Le montant des exonérations et remboursements de taxes ainsi que des prêts est calculé dans chaque cas par le service, compte tenu des autres aides financières qui peuvent être
 accordées.(19)
 4 Le service sollicite au besoin, avec l'accord de l'intéressé, les institutions qui encouragent le perfectionnement professionnel. (19)
@@ -831,6 +832,7 @@ b) faciliter l'insertion des jeunes gens dans le monde du travail, notamment par
 2 L'office cantonal de l'inspection et des relations du travail prend les dispositions tendant à :
 a) assurer aux jeunes gens des mesures de protection à l'engagement;
 b) contrôler les conditions de travail des jeunes gens conformément aux dispositions cantonales et fédérales de protection des travailleurs et travailleuses, applicables aux jeunes
+
 gens.
 
 Chapitre II Dispositions spéciales de protection
@@ -913,9 +915,9 @@ continue des adultes, ainsi que de protection du travail des jeunes gens.(14)
 des arts et de la culture.(21)
 3 Le Conseil central interprofessionnel est composé de 42 membres et d'un nombre égal de suppléants nommés pour 4 ans par le Conseil d'Etat, soit :
 a) 14 représentants des associations professionnelles d'employeurs, proposés par celles-ci, en priorité désignés parmi des personnes émanant des milieux de formation,
+
 siégeant avec voix délibérative;
 b) 14 représentants des associations professionnelles de travailleurs, proposés par celles-ci, en priorité désignés parmi des personnes émanant des milieux de formation,
-
 siégeant avec voix délibérative;
 c) 14 représentants de l'Etat choisis au sein des départements et des établissements de droit public concernés, siégeant avec voix consultative. (21)
 Art. 136 (21) Bureau et secrétariat
@@ -1002,8 +1004,8 @@ c) exercer la profession depuis 3 ans au moins ou l'avoir exercée pendant 10 an
 d) ne pas avoir cessé de l'exercer depuis plus de 10 ans;
 e) ne pas être âgés de plus de 70 ans.
 3 Le département peut accorder des dérogations.
-4 En cas de démission, de décès ou d'empêchement durable, l'office procède au remplacement d'un membre pour la fin de la période administrative en cours, sur proposition de
 
+4 En cas de démission, de décès ou d'empêchement durable, l'office procède au remplacement d'un membre pour la fin de la période administrative en cours, sur proposition de
 l'association professionnelle intéressée.
 5 Les membres des commissions d'apprentissage sont tenus de garder le secret de fonction, conformément à l'article 3 de la loi concernant les membres des commissions officielles,
 du 24 septembre 1965.
@@ -1065,12 +1067,14 @@ Tribunaux de prud'hommes sont compétents à l'égard des différends d'ordre ci
 que pour les litiges conformes à l'article 342, alinéa 2, du code des obligations.
 
 Chapitre II Dispositions pénales
-Art. 155 Infractions aux dispositions du droit fédéral
-1 Le Tribunal de police connaît des infractions à la loi fédérale ainsi qu'à son ordonnance d'exécution.
-2 Toutefois, le département peut prononcer l'avertissement ou l'amende sous réserve du recours au Tribunal de police.
-Art. 156 Infractions aux dispositions du droit cantonal
-1 Sont passibles de l'avertissement ou de l'amende, les contrevenants aux dispositions des troisième et quatrième parties de la présente loi.
-2 Le Tribunal de police connaît de ces contraventions; toutefois, l'office peut prononcer l'avertissement et le département l'amende sous réserve du recours au Tribunal de police.
+Art. 155 (28) Infractions aux dispositions du droit fédéral
+1 Le département prononce l'avertissement et l'amende prévus par les articles 62 et 63 de la loi fédérale sur la formation professionnelle, du 13 décembre 2002; il peut déléguer cette
+compétence à l'un de ses services.
+2 Les articles 212 à 216 du code de procédure pénale s'appliquent.
+Art. 156 (28) Infractions aux dispositions du droit cantonal
+1 Les contrevenants aux dispositions des troisième et quatrième parties de la présente loi seront punis de l'avertissement ou de l'amende.
+2 Le département prononce l'avertissement et l'amende; il peut déléguer cette compétence à l'un de ses services.
+3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
 Art. 157 Compétence du Tribunal de la jeunesse
 Demeure réservée la compétence du Tribunal de la jeunesse.
 Art. 158 Compétence disciplinaire
@@ -1082,7 +1086,6 @@ Le Conseil d'Etat édicte les règlements d'exécution de la présente loi.
 
 Chapitre IV Dispositions finales
 Art. 160 Clause abrogatoire
-
 La loi sur l'orientation, la formation professionnelle et le travail des jeunes gens, du 15 mars 1969, est abrogée.
 Art. 161 Entrée en vigueur
 La présente loi entre en vigueur le 1 er septembre 1985.
@@ -1099,7 +1102,7 @@ vigueur
 
 C 2 05
 
-L sur l'orientation, la formation professionnelle et le travail des jeunes gens
+L sur l’orientation, la formation professionnelle et le travail des jeunes gens
 
 21.06.1985
 
@@ -1129,7 +1132,7 @@ L sur l'orientation, la formation professionnelle et le travail des jeunes gens
 18.09.1992
 12. n.t. : 42
 18.12.1992
-13. n. : 109/2 ne déploie ses effets que jusqu'au 31.08.1997
+13. n. : 109/2 ne déploie ses effets que jusqu’au 31.08.1997
 17.12.1993
 14. n.t. : 135/1
 12.10.1995
@@ -1165,8 +1168,12 @@ n.t. : 3, 75/2, 86 phr. 1, 115/1, 135/2-3, 136, 137/1b, 137/1d, 137/f
 14.11.2002
 26. n.t. : 88B/2
 07.10.2005
-27. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (4)
+27. n.t. : rectification selon 7C/1, B 2 05 (4)
 30.05.2006
+28. n.t. : 113, 155, 156
+17.11.2006
+29. n.t. : rectification selon 7C/1, B 2 05 (98/2b)
+20.02.2007
 
 01.09.1986
 01.09.1987
@@ -1186,6 +1193,8 @@ n.t. : 3, 75/2, 86 phr. 1, 115/1, 135/2-3, 136, 137/1b, 137/1d, 137/f
 
 Modifications :
 
+LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrogation), d.t. (disposition transitoire).
+
 01.01.1997
 
 01.01.1998
@@ -1200,3 +1209,5 @@ Modifications :
 01.08.2003
 10.12.2005
 30.05.2006
+27.01.2007
+20.02.2007
