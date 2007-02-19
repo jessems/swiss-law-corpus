@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "F 2 10.03"
 title: "Règlement d'application des dispositions sur le séjour et l'établissement des étrangers"
 lang: "fr"
-version: "2004-06-03"
-source: "https://www.lexfind.ch/tolv/171226/fr"
+version: "2007-02-20"
+source: "https://www.lexfind.ch/tolv/171229/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31019"
 format: "pdf"
 ---
 
 Règlement d'application des dispositions sur le
 séjour et l'établissement des étrangers
+(RDSEE)
 
 F 2 10.03
 
@@ -41,28 +42,28 @@ degré de surpopulation étrangère.
 Art. 2 Autorisation d'établissement
 1 Après la libération du contrôle fédéral, l'office cantonal de la population (3) accorde une autorisation d'établissement à l'étranger dans la mesure où il n'y a aucun motif de le renvoyer
 ou de l'expulser.
-2 Lorsqu'il y a motif d'expulsion ou de renvoi, le département des institutions ou l'office cantonal de la population (3) peuvent renoncer à de telles mesures et, au lieu de délivrer
+2 Lorsqu'il y a motif d'expulsion ou de renvoi, le département des institutions (14) ou l'office cantonal de la population (3) peuvent renoncer à de telles mesures et, au lieu de délivrer
 l'autorisation d'établissement, renouveler l'autorisation de séjour conformément au principe de la proportionnalité.
 3 Les accords internationaux et l'article 60 , alinéa 2 de la loi fédérale sur l'asile, du 26 juin 1998, demeurent réservés. (9)
 Art. 3 (10)
 
 Chapitre II Travailleurs étrangers
 Art. 4 (9) Autorité compétente
-En règle générale, l'office cantonal de la population requiert une décision préalable ou un avis du département de la solidarité et de l'emploi, soit pour lui de l'office de la main-d'œuvre
-étrangère. La décision préalable ou l'avis lie l'office cantonal de la population, qui peut néanmoins refuser l'autorisation si des considérations autres que celles qui ont trait à la situation
-de l'économie ou du marché du travail l'exigent. Il fait connaître à l'office de la main-d'œuvre étrangère les décisions qu'il prend contrairement à son avis ou sans son avis et lui indique
-les motifs qui l'y ont amené.
+En règle générale, l'office cantonal de la population requiert une décision préalable ou un avis du département de la solidarité et de l'emploi (14), soit pour lui l'office cantonal de
+l'inspection et des relations du travail(16). La décision préalable ou l'avis lie l'office cantonal de la population, qui peut néanmoins refuser l'autorisation si des considérations autres que
+celles qui ont trait à la situation de l'économie ou du marché du travail l'exigent. Il fait connaître à l'office de l'inspection et des relations du travail(16) les décisions qu'il prend
+contrairement à son avis ou sans son avis et lui indique les motifs qui l'y ont amené.
 Art. 5 Procédure
-1 Conformément à l'ordonnance limitant le nombre des étrangers et à l'ordonnance sur l'introduction progressive de la libre circulation des personnes, l'office de la main-d'œuvre
-étrangère veille à ce que les travailleurs étrangers en cause soient traités, pour un même travail, sur le même pied que les Suisses, notamment quant aux conditions de rémunération
-et de travail en usage, à Genève, dans la profession.(11)
+1 Conformément à l'ordonnance limitant le nombre des étrangers et à l'ordonnance sur l'introduction progressive de la libre circulation des personnes, l'office cantonal de l'inspection et
+des relations du travail(16) veille à ce que les travailleurs étrangers en cause soient traités, pour un même travail, sur le même pied que les Suisses, notamment quant aux conditions
+de rémunération et de travail en usage, à Genève, dans la profession.(11)
 2 L'office cantonal de l'inspection et des relations du travail fait connaître aux employeurs non liés par une convention collective de travail au sens des articles 356 à 362 du code des
 obligations, du 30 mars 1911, les usages de leur profession.
 3 Les employeurs visés par l'alinéa 2 sont tenus de signer un engagement officiel de respecter les usages de leur profession. (1) Ils doivent respecter les usages depuis la date à
 laquelle l'engagement a été signé.(2)
 4 L'office cantonal de l'inspection et des relations du travail contrôle le respect des usages.
-5 L'office de la main-d'œuvre étrangère prend sa décision ou établit son préavis en se fondant notamment sur la situation du marché de l'emploi et sur les avis motivés des partenaires
-sociaux entrant en ligne de compte ainsi que, le cas échéant, sur celui de l'office cantonal de l'inspection et des relations du travail.(9)
+5 L'office cantonal de l'inspection et des relations du travail (16) prend sa décision ou établit son préavis en se fondant notamment sur la situation du marché de l'emploi et sur les avis
+motivés des partenaires sociaux entrant en ligne de compte ainsi que, le cas échéant, sur celui de l'office cantonal de l'inspection et des relations du travail.(9)
 6 La procédure est régie, pour le surplus, par le règlement d'application de l'ordonnance du Conseil fédéral limitant le nombre des étrangers, du 25 septembre 2002. (11)
 Art. 6 Autorisation de prise d'emploi
 1 L'étranger ne peut prendre un emploi et l'employeur ne peut l'occuper que si l'autorisation de police des étrangers leur en donne la faculté.
@@ -83,18 +84,20 @@ Art. 9 Fourniture
 2 Il peut être exigé de l'employeur qu'il prélève une partie du salaire de l'étranger concerné pour alimenter un dépôt de garantie.
 3 Une dispense, partielle ou totale, de fournir les garanties peut être accordée en cas d'indigence ou pour tout autre motif analogue et impérieux, pour la durée de l'empêchement.
 Art. 10 Autorités compétentes
-1 Le département des institutions est l'autorité compétente pour statuer en matière de garanties financières, lorsqu'une demande de dispense est déposée.
+1 Le département des institutions (14) est l'autorité compétente pour statuer en matière de garanties financières, lorsqu'une demande de dispense est déposée.
 2 L'office cantonal de la population (3) décide dans les autres cas.
 Art. 11 Fin de l'obligation de garantie
 Les garanties ne peuvent être retirées par l'intéressé que contre restitution de l'autorisation de police des étrangers en cas de départ définitif, de dépôt de papiers réguliers ou à la suite
 de la naturalisation genevoise. En cas de décès, cette garantie cesse de déployer ses effets un an après la transcription de l'acte de décès auprès de l'office cantonal de la
+
 population.(3) Lorsque le titulaire d'une autorisation de police des étrangers quitte Genève en restant au bénéfice d'une assurance de retour, les garanties ne sont restituées qu'après
 l'échéance du droit de retour.
 
 Chapitre IV Annonces et délais
 Art. 12 Changement d'état civil ou d'adresse
 1 Les titulaires d'une autorisation de séjour ou d'établissement, ou de toute autre autorisation de police des étrangers, doivent, dans les 15 jours, annoncer personnellement à l'office
-cantonal de la population(3) tout changement survenu dans leur état de famille (soit : mariage, séparation, divorce et naissance), ainsi que tout changement d'adresse.
+cantonal de la population tout changement survenu dans leur état de famille (soit : mariage, partenariat enregistré, séparation, divorce, dissolution du partenariat enregistré et
+naissance), ainsi que tout changement d'adresse.(15)
 2 En cas de décès du titulaire, l'annonce doit être faite par un membre de la famille ou par l'employeur.
 Art. 13(12) Dépôt des demandes
 Les demandes de prolongation d'une autorisation de séjour ou d'établissement, ou de toute autre autorisation de police des étrangers, doivent être adressées ou déposées
@@ -136,7 +139,7 @@ Art. 18 Sanctions
 a) l'étranger qui n'a pas annoncé son arrivée dans le délai légal;
 b) le titulaire d'une autorisation de séjour ou d'établissement, ou de toute autre autorisation de police des étrangers, qui n'a pas présenté sa demande de prolongation 15 jours au
 moins avant son échéance;
-c) l'étranger qui n'a pas annoncé son changement d'adresse ou tout changement survenu dans son état de famille;
+c) l'étranger qui n'a pas annoncé son changement d'adresse ou tout changement survenu dans son état de famille, conformément à l'article 12, alinéa 1; (15)
 d) l'étranger qui a cessé d'être au bénéfice d'une autorisation familiale et qui n'a pas présenté une demande d'autorisation personnelle dans les 15 jours dès son changement de
 situation;
 e) le logeur qui n'a pas annoncé l'arrivée ou le départ de l'étranger qu'il hébergeait, alors qu'il y était tenu en vertu de l'article 13 du présent règlement ou de toute autre
@@ -161,7 +164,7 @@ Intitulé
 
 F 2 10.03
 
-R d'application des dispositions sur le séjour et l'établissement des étrangers
+R d’application des dispositions sur le séjour et l’établissement des étrangers
 
 Date d'adoption
 
@@ -201,9 +204,15 @@ Entrée en vigueur
 
 11.12.2002
 26.05.2004
+28.02.2006
+01.11.2006
+20.02.2007
 
 01.01.2003
 03.06.2004
+28.02.2006
+01.01.2007
+20.02.2007
 
 Modifications :
 1. n.t. : 5/3 phr. 1
@@ -223,3 +232,6 @@ a. : 9°-12°cons; chap. IV A, 17A-17C
 n.t. : 5/1, 5/6
 12. n.t. : 13
 13. n.t. : 7°cons.
+14. n.t. : rectification selon 7C/1, B 2 05 (2, 4, 10)
+15. n.t. : 12/1, 18/1c
+16. n.t. : rectification selon 7C/1, B 2 05 (4, 5/1, 5/5)
