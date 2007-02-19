@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "J 6 29.01"
 title: "Règlement sur les structures d'accueil de la petite enfance et sur l'accueil familial à la journée"
 lang: "fr"
-version: "2005-12-29"
-source: "https://www.lexfind.ch/tolv/178559/fr"
+version: "2007-02-20"
+source: "https://www.lexfind.ch/tolv/178562/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31718"
 format: "pdf"
 ---
 
 Règlement sur les structures d'accueil de la
 petite enfance et sur l'accueil familial à la journée
+(RSAPE)
 
 J 6 29.01
 
@@ -19,19 +20,19 @@ du 21 décembre 2005
 (Entrée en vigueur : 29 décembre 2005)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
-vu l'article 19 de la loi sur les structures d'accueil de la petite enfance et sur l'accueil familial à la journée (ci-après : la loi), du 14 novembre 2003,
+vu l'article 19 de la loi sur les structures d'accueil de la petite enfance et sur l'accueil familial à la journée, du 14 novembre 2003 (ci-après : la loi),
 arrête :
 
 Chapitre I Champ d'application et exécution
 Art. 1 But
 Le présent règlement a pour but de préciser :
 a) les conditions d'autorisation et de surveillance des structures de la petite enfance, des familles d'accueil et des structures de coordination au sens de l'ordonnance fédérale
-réglant le placement d'enfants à des fins d'entretien et en vue d'adoption, du 19 octobre 1977 (ci-après ordonnance fédérale);
+réglant le placement d'enfants à des fins d'entretien et en vue d'adoption, du 19 octobre 1977 (ci-après : ordonnance fédérale);
 b) les conditions d'octroi des subventions accordées aux communes au titre du soutien aux structures d'accueil de la petite enfance et aux structures de coordination de l'accueil
 familial à la journée;
 c) la mission de la commission cantonale et de l'observatoire de la petite enfance.
 Art. 2 Autorité d'application et d'exécution
-1 Le département de l'instruction publique (ci-après le département), soit pour lui la direction générale de l'office de la jeunesse, agit en tant qu'autorité de surveillance au sens de
+1 Le département de l'instruction publique (ci-après : le département), soit pour lui la direction générale de l'office de la jeunesse, agit en tant qu'autorité de surveillance au sens de
 l'ordonnance fédérale et est chargé de l'exécution de la loi cantonale et du présent règlement.
 2 Par ailleurs, le service de santé de la jeunesse est compétent s'agissant de l'hygiène et de la santé des mineurs dans le secteur de la petite enfance, conformément à l'article 8 de la
 loi sur l'office de la jeunesse, du 28 juin 1958.
@@ -75,8 +76,8 @@ Elle veille à ce que les conditions dont dépend l'autorisation soient remplies
 communale concernée.
 Art. 9 Normes d'encadrement pédagogique
 1 En vue de garantir la qualité de la prise en charge éducative, les structures d'accueil de la petite enfance doivent employer du personnel qualifié.
-2 La répartition du personnel éducatif dans les équipes doit respecter la proportion de 2/3 d'éducatrices et éducateurs diplômés pour 1/3 d'éducatrices et éducateurs auxiliaires (ou
-aides). Une proportion de ½ de titulaires du diplôme et ½ d'auxiliaires peut être tolérée en cas de pénurie de personnel qualifié.
+2 La répartition du personnel éducatif dans les équipes doit respecter la proportion de ⅔ d'éducatrices et éducateurs diplômés pour ⅓ d'éducatrices et éducateurs auxiliaires (ou aides).
+Une proportion de ½ de titulaires du diplôme et ½ d'auxiliaires peut être tolérée en cas de pénurie de personnel qualifié.
 3 Les normes d'encadrement, utiles pour le calcul du nombre de postes éducatifs dont doit disposer une institution pour être autorisée, sont les suivantes :
 a) enfants de moins de 12 mois : 1 adulte présent pour 4 enfants présents;
 b) enfants de 12 à 24 mois : 1 adulte présent pour 5 enfants présents;
@@ -97,9 +98,9 @@ les conditions de logement offrent toute garantie que l'enfant placé bénéfici
 développement et que le bien-être des autres enfants vivant dans la famille sera sauvegardé.
 3 Par ailleurs, les requérantes et requérants doivent être majeurs, avoir l'expérience de l'éducation d'enfants, présenter un extrait du casier judiciaire, maîtriser la langue française
 parlée et répondre aux exigences de formation de l'article 16 du présent règlement.
+
 4 L'autorisation délivrée par l'autorité de surveillance est établie pour une durée limitée et indique explicitement le nom de la personne qui assure le travail d'accueil et le nombre
 maximum d'enfants pouvant être accueillis simultanément.
-
 Art. 11 Surveillance des familles d'accueil
 1 L'autorité de surveillance fait, au domicile des familles d'accueil, des visites aussi fréquentes que nécessaire, mais au moins une visite par an.
 2 Elle s'assure que les conditions auxquelles est subordonnée l'autorisation sont remplies et prend l'avis de la personne autorisée qui assure la coordination des familles d'accueil.
@@ -178,16 +179,16 @@ Art. 21 Contributions extraordinaires lors de la création de nouvelles places
 2 Elle est unique pour les communes qui ne bénéficient pas du supplément péréquatif et est versée durant cinq ans, de manière linéairement dégressive, aux communes qui bénéficient
 du supplément péréquatif.
 3 Elle est déterminée en fonction de l'indice de capacité financière de chaque commune concernée.
-Art.22 Subvention d'investissement
+Art. 22 Subvention d'investissement
 La demande de subvention doit comporter le descriptif précis du projet et tout document utile à son examen.
 
 Chapitre VI Commission cantonale de la petite enfance
-Art. 23 Compétences et mission
 
+Art. 23 Compétences et mission
 1 La commission émet des préavis et peut formuler des recommandations ou énoncer toute proposition utile concernant la politique de la petite enfance.
 2 Elle favorise la communication et la coordination entre les instances, services ou partenaires privés et publics qui agissent dans le domaine de la petite enfance.
 3 Elle publie annuellement un rapport sur le développement du secteur de la petite enfance dans le canton.
-Art 24 Fonctionnement
+Art. 24 Fonctionnement
 1 La commission est rattachée administrativement à la direction générale de l'office de la jeunesse qui en assure la présidence et le secrétariat.
 2 La commission tient un procès-verbal de ses séances.
 3 Le budget de fonctionnement de la commission est inscrit au budget de la direction générale de l'office de la jeunesse.
@@ -197,7 +198,7 @@ Art. 25 Composition
 1 La commission cantonale de la petite enfance est composée de 22 membres, soit :
 a) de trois représentants de l'Etat, à savoir :
 1° la directrice ou le directeur général de l'office de la jeunesse ou son représentant;
-2° la directrice ou le directeur du service de protection de la jeunesse ou son représentant;
+2° la directrice ou le directeur du service de protection des mineurs (1) ou son représentant;
 3° la directrice ou le directeur du service pour la promotion de l'égalité entre homme et femme ou son représentant;
 b) de trois représentants des communes, à savoir :
 1° 2 représentants de l'association des communes genevoises;
@@ -266,10 +267,17 @@ J 6 29.01
 
 R sur les structures d'accueil de la petite enfance et sur l'accueil familial à la journée
 
-Modification : néant
-
 Date d'adoption
-21.12.2005
 
 Entrée en vigueur
+
+21.12.2005
+
 29.12.2005
+
+20.02.2007
+
+20.02.2007
+
+Modifications :
+1. n.t.: rectification selon 7C/1, B 2 05 (25/1a 2°)
