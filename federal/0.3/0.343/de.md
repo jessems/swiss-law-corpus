@@ -4,8 +4,8 @@ sr: "0.343"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/761_761_761"
 title: "Übereinkommen vom 21. März 1983 über die Überstellung verurteilter Personen"
 lang: "de"
-version: "2004-08-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/761_761_761/20040806/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-761_761_761-20040806-de-pdf-a.pdf"
+version: "2007-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/761_761_761/20070223/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-761_761_761-20070223-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 18. Juni 19872
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Januar 1988
 In Kraft getreten für die Schweiz am 1. Mai 1988
 
-(Stand am 5. Oktober 2004)
+(Stand am 23. Februar 2007)
 
 Die Mitgliedstaaten des Europarats und die anderen Staaten, die dieses
 Übereinkommen unterzeichnen,
@@ -528,7 +528,7 @@ dieses Übereinkommens beteiligt haben, sowie allen zum Beitritt zu diesem Über
 
 Überstellung verurteilter Personen - Übereink.
 
-Geltungsbereich des Übereinkommens am 6. August 2004
+Geltungsbereich am 23. Februar 20074
 Vertragsstaaten
 
 Ratifikation
@@ -542,12 +542,14 @@ Australien
 Bahamas*
 Belgien*
 Bolivien*
+Bosnien und Herzegowina
 Bulgarien*
 Chile
 Costa Rica
 Dänemark*
 Färöer
 Deutschland* **
+Ecuador*
 Estland*
 Finnland*
 Frankreich*
@@ -559,6 +561,7 @@ Israel*
 Italien*
 Japan*
 Kanada
+Korea (Süd-)*
 Kroatien*
 Lettland*
 Liechtenstein*
@@ -568,15 +571,7 @@ Malta*
 Mauritius*
 Mazedonien
 Moldau*
-Niederlande*
-Aruba*
-Niederländische Antillen*
-Norwegen*
-Österreich*
-Panama*
-Polen*
-Portugal*
-Rumänien*
+Montenegro
 
 4. April
 13. Juli
@@ -586,12 +581,14 @@ Rumänien*
 12. November
 6. August
 26. Februar
+15. April
 17. Juni
 30. Juli
 14. April
 16. Januar
 1. Mai
 31. Oktober
+12. Juli
 28. April
 29. Januar
 11. Februar
@@ -603,6 +600,7 @@ Rumänien*
 30. Juni
 17. Februar
 13. Mai
+20. Juli
 25. Januar
 2. Mai
 14. Januar
@@ -612,17 +610,11 @@ Rumänien*
 18. Juni
 28. Juli
 12. Mai
-30. September
-28. Februar
-28. Februar
-9. Dezember
-9. September
-5. Juli
-8. November
-28. Juni
-23. August
+6. Juni
 
-In-Kraft-Treten
+4
+
+Inkrafttreten
 
 2000
 2000
@@ -632,12 +624,14 @@ In-Kraft-Treten
 1991 B
 1990
 2004 B
+2005
 1994
 1998 B
 1998 B
 1987
 1988
 1991
+2005 B
 1997
 1987 B
 1985
@@ -649,6 +643,7 @@ In-Kraft-Treten
 1989
 2003 B
 1985
+2005 B
 1995 B
 1997
 1998
@@ -658,15 +653,7 @@ In-Kraft-Treten
 2004 B
 1999
 2004
-1987
-1996
-1996
-1992
-1986
-1999 B
-1994
-1993
-1996
+2006 N
 
 1. August
 1. November
@@ -676,12 +663,14 @@ In-Kraft-Treten
 1. März
 1. Dezember
 1. Juni
+1. August
 1. Oktober
 1. November
 1. August
 1. Mai
 1. Mai
 1. Februar
+1. November
 1. August
 1. Mai
 1. Juli
@@ -693,6 +682,7 @@ In-Kraft-Treten
 1. Oktober
 1. Juni
 1. September
+1. November
 1. Mai
 1. September
 1. Mai
@@ -702,15 +692,7 @@ In-Kraft-Treten
 1. Oktober
 1. November
 1. September
-1. Januar
-1. Juni
-1. Juni
-1. April
-1. Januar
-1. November
-1. März
-1. Oktober
-1. Dezember
+6. Juni
 
 2000
 2000
@@ -720,12 +702,14 @@ In-Kraft-Treten
 1992
 1990
 2004
+2005
 1994
 1998
 1998
 1987
 1988
 1992
+2005
 1997
 1987
 1985
@@ -737,6 +721,7 @@ In-Kraft-Treten
 1989
 2003
 1985
+2005
 1995
 1997
 1998
@@ -746,94 +731,99 @@ In-Kraft-Treten
 2004
 1999
 2004
-1988
-1996
-1996
-1993
-1987
-1999
-1995
-1993
-1996
+2006
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
 11
 
 0.343
 
-Vertragsstaaten
-
 Strafvollzug
+
+Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Niederlande*
+Aruba*
+Niederländische Antillen*
+Norwegen*
+Österreich*
+Panama*
+Polen*
+Portugal*
+Rumänien*
+San Marino*
 Schweden* **
-9. Januar
 Schweiz*
-15. Januar
-Serbien und Montenegro
-11. April
+Serbien
 Slowakei* a
-15. April
 Slowenien
-16. September
 Spanien*
-11. März
 Tonga
-3. Juli
 Trinidad und Tobago
-22. März
 Tschechische Republika
-15. April
 Türkei*
-3. September
 Ukraine
-28. September
 Ungarn*
-13. Juli
 Venezuela
-11. Juni
 Vereinigte Staaten*
-11. März
-30. April
 Vereinigtes Königreich*
 Akrotiri und Dhekelia*
-23. Januar
 Anguilla*
-23. Januar
-Bermudas
-10. September
+Bermudas*
 Britische Jungferninseln*
-2. September
 Britisches Territorium im
 Indischen Ozean*
-23. Januar
-23. Januar
 Falklandinseln*
 Gibraltar*
-23. Januar
-19. August
 Insel Man*
 Kaimaninseln*
-23. Januar
 Montserrat*
+
+30. September
+28. Februar
+28. Februar
+9. Dezember
+9. September
+5. Juli
+8. November
+28. Juni
+23. August
+25. Juni
+9. Januar
+15. Januar
+11. April
+15. April
+16. September
+11. März
+3. Juli
+22. März
+15. April
+3. September
+28. September
+13. Juli
+11. Juni
+11. März
+30. April
 23. Januar
-Pitcairn-Inseln (Ducie, Oeno,
-Henderson und Pitcairn)* 23. Januar
-St. Helena und Nebengebiete
-(Ascension und Tristan da
 23. Januar
-Cunha)*
-Zypern
-18. April
-*
-**
+10. September
+2. September
 
-a
-
-12
-
-In-Kraft-Treten
-
+1987
+1996
+1996
+1992
+1986
+1999 B
+1994
+1993
+1996
+2004
 1985
 1988
 2002 B
@@ -854,6 +844,16 @@ In-Kraft-Treten
 2002
 1988
 
+1. Januar
+1. Juni
+1. Juni
+1. April
+1. Januar
+1. November
+1. März
+1. Oktober
+1. Dezember
+1. Oktober
 1. Juli
 1. Mai
 1. August
@@ -874,6 +874,16 @@ In-Kraft-Treten
 1. Januar
 1. Januar
 
+1988
+1996
+1996
+1993
+1987
+1999
+1995
+1993
+1996
+2004
 1985
 1988
 2002
@@ -893,6 +903,13 @@ In-Kraft-Treten
 1987
 2003
 1989
+
+23. Januar
+23. Januar
+23. Januar
+19. August
+23. Januar
+23. Januar
 
 1987
 1987
@@ -914,6 +931,32 @@ In-Kraft-Treten
 1986
 1987
 1987
+
+12
+
+Inkrafttreten
+
+0.343
+
+Überstellung verurteilter Personen - Übereink.
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Pitcairn-Inseln (Ducie, Oeno,
+Henderson und Pitcairn)* 23. Januar
+St. Helena und Nebengebiete
+(Ascension und Tristan da
+Cunha)*
+23. Januar
+Zypern
+18. April
+*
+**
+
+Inkrafttreten
 
 1987
 
@@ -939,18 +982,20 @@ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 30
 bezogen werden.
 Datum der Hinterlegung der Ratifikationsurkunde durch die Tschechoslowakei.
 
-Überstellung verurteilter Personen - Übereink.
-
-0.343
+a
 
 Vorbehalte und Erklärungen
-Schweiz4
+Schweiz5
 a. Artikel 3 Absatz 3
 Die Schweiz schliesst, sofern sie Vollstreckungsstaat ist, die Anwendung des in
 Artikel 9 Absatz 1 Buchstabe b vorgesehenen Verfahrens aus;
 b. Artikel 5 Absatz 3
-Die Schweiz erklärt, dass das Bundesamt für Justiz5 des Eidgenössischen Justiz- und
+Die Schweiz erklärt, dass das Bundesamt für Justiz6 des Eidgenössischen Justiz- und
 Polizeidepartementes die im Sinne von Artikel 5 Absatz 3 zuständige Übermittlungs- und Empfangsbehörde ist für:
+
+5
+6
+
 –
 
 Mitteilungen gemäss Artikel 4 Absätze 2-4;
@@ -971,6 +1016,16 @@ Mitteilungen gemäss Artikel 14 und 15;
 
 Durchlieferungsersuchen und Antworten gemäss Artikel 16;
 
+Art. 1 Abs. 2 des BB vom 18. Juni 1987 (AS 1988 759)
+Die Bezeichnung der Verwaltungseinheit in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung wurde im
+ganzen Text vorgenommen.
+
+13
+
+0.343
+
+Strafvollzug
+
 c. Artikel 6 Absatz 2 Buchstabe a
 Die Schweiz legt Artikel 6 Absatz 2 Buchstabe a dahingehend aus, dass der beglaubigten Abschrift des Urteils eine Vollstreckbarkeitsbestätigung beigefügt werden
 muss;
@@ -982,17 +1037,4 @@ Die Schweiz verlangt, dass an sie gerichtete Überstellungsersuchen und Unterlag
 soweit sie nicht in deutscher, französischer oder italienischer Sprache abgefasst sind,
 mit einer Übersetzung in eine dieser Sprachen vorgelegt werden.
 
-4
-5
-
-Art. 1 Abs. 2 des BB vom 18. Juni 1987 (AS 1988 759)
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. Die Anpassung wurde im ganzen Text
-vorgenommen.
-
-13
-
-0.343
-
 14
-
-Strafvollzug

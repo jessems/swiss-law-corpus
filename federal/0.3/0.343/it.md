@@ -4,8 +4,8 @@ sr: "0.343"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/761_761_761"
 title: "Convenzione del 21 marzo 1983 sul trasferimento dei condannati"
 lang: "it"
-version: "2004-08-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/761_761_761/20040806/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-761_761_761-20040806-it-pdf-a.pdf"
+version: "2007-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/761_761_761/20070223/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-761_761_761-20070223-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 18 giugno 19872
 Istrumento di ratificazione depositato dalla Svizzera il 15 gennaio 1988
 Entrata in vigore per la Svizzera il 1° maggio 1988
 
-(Stato 5 ottobre 2004)
+(Stato 23 febbraio 2007)
 
 Gli Stati membri del Consiglio d’Europa e gli altri Stati, firmatari della presente
 Convenzione,
@@ -564,7 +564,7 @@ Stato invitato ad aderirvi.
 
 Trasferimento dei condannati – Conv.
 
-Campo di applicazione della convenzione il 6 agosto 2004
+Campo d'applicazione il 23 aprile febbraio 20074
 Stati partecipanti
 
 Ratifica
@@ -579,14 +579,18 @@ Azerbaigian*
 Bahamas*
 Belgio*
 Bolivia*
+Bosnia e Erzegovina
 Bulgaria*
 Canada
+Ceca, Repubblicaa
 Cile
 Cipro
+Corea (Sud)*
 Costa Rica
 Croazia*
 Danimarca*
 Isole Faeröer
+Ecuador*
 Estonia*
 Finlandia*
 Francia*
@@ -602,17 +606,6 @@ Lettonia*
 Liechtenstein*
 Lituania*
 Lussemburgo*
-Macedonia
-Malta*
-Maurizio*
-Moldova*
-Norvegia*
-Paesi Bassi*
-Antille olandesi
-Aruba
-Panama*
-Polonia*
-Portogallo*
 
 4 aprile
 13 luglio
@@ -623,14 +616,18 @@ Portogallo*
 12 novembre
 6 agosto
 26 febbraio
+15 aprile
 17 giugno
 13 maggio
+15 aprile
 30 luglio
 18 aprile
+20 luglio
 14 aprile
 25 gennaio
 16 gennaio
 1° maggio
+12 luglio
 28 aprile
 29 gennaio
 11 febbraio
@@ -646,17 +643,8 @@ Portogallo*
 14 gennaio
 24 maggio
 9 ottobre
-28 luglio
-26 marzo
-18 giugno
-12 maggio
-9 dicembre
-30 settembre
-28 febbraio
-28 febbraio
-5 luglio
-8 novembre
-28 giugno
+
+4
 
 Entrata in vigore
 
@@ -669,14 +657,18 @@ Entrata in vigore
 1991 A
 1990
 2004 A
+2005
 1994
 1985
+1992
 1998 A
 1986
+2005 A
 1998 A
 1995 A
 1987
 1988
+2005 A
 1997
 1987 A
 1985
@@ -692,105 +684,65 @@ Entrata in vigore
 1998
 1996
 1987
-1999
-1991
-2004 A
-2004
-1992
-1987
-1996
-1996
-1999 A
-1994
-1993
 
 1° agosto
-1° novembre
-1° settembre
-1° gennaio
-1° gennaio
-1° maggio
-1° marzo
-1° dicembre
-1° giugno
-1° ottobre
-1° settembre
-1° novembre
-1° agosto
-1° agosto
-1° maggio
-1° maggio
-1° maggio
-1° agosto
-1° maggio
-1° luglio
-1° febbraio
-1° febbraio
-1° giugno
-1° aprile
-1° novembre
-1° dicembre
-1° gennaio
-1° ottobre
-1° settembre
-1° maggio
-1° settembre
-1° febbraio
-1° novembre
-1° luglio
-1° ottobre
-1° settembre
-1° aprile
-1° gennaio
-1° giugno
-1° giugno
-1° novembre
-1° marzo
-1° ottobre
-
 2000
-2000
+1° novembre 2000
+1° settembre 2001
+1° gennaio 2003
+1° gennaio 1987
+1° maggio
 2001
-2003
-1987
-2001
+1° marzo
 1992
-1990
+1° dicembre 1990
+1° giugno
 2004
+1° agosto
+2005
+1° ottobre
 1994
-1985
-1998
+1° settembre 1985
+1° gennaio 1993
+1° novembre 1998
+1° agosto
 1986
+1° novembre 2005
+1° agosto
 1998
+1° maggio
 1995
+1° maggio
 1987
+1° maggio
 1988
+1° novembre 2005
+1° agosto
 1997
+1° maggio
 1987
+1° luglio
 1985
-1998
-1992
+1° febbraio 1998
+1° febbraio 1992
+1° giugno
 2003
+1° aprile
 1988
-1995
-1993
-1998
+1° novembre 1995
+1° dicembre 1993
+1° gennaio 1998
+1° ottobre
 1989
-1997
+1° settembre 1997
+1° maggio
 1998
-1996
-1988
-1999
-1991
-2004
-2004
-1993
-1988
-1996
-1996
-1999
-1995
-1993
+1° settembre 1996
+1° febbraio 1988
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
 11
 
 0.343
@@ -802,16 +754,43 @@ Esecuzione
 Ratifica
 Adesione (A)
 
+Macedonia
+28 luglio
+26 marzo
+Malta*
+Maurizio*
+18 giugno
+Moldova*
+12 maggio
+Montenegro
+6 giugno
+9 dicembre
+Norvegia*
+Paesi Bassi*
+30 settembre
+28 febbraio
+Antille olandesi*
+Aruba*
+28 febbraio
+Panama*
+5 luglio
+8 novembre
+Polonia*
+Portogallo*
+28 giugno
 Regno Unito*
 30 aprile
+23 gennaio
 Akrotiri e Dhekelia*
-23 gennaio
-23 gennaio
 Anguilla*
-Bermuda
-10 settembre
-Gibilterra*
 23 gennaio
+Bermuda*
+10 settembre
+23 gennaio
+Gibilterra*
+gruppo Pitcairn (Ducie, Oeno,
+23 gennaio
+Henderson e Pitcairn)*
 19 agosto
 Isola di Man*
 Isole Caimane*
@@ -822,19 +801,16 @@ Isole Falkland*
 Isole Vergini britanniche*
 Montserrat*
 23 gennaio
-Sant'Elena e dipendenze
-(Ascension e Tristan da
+Sant'Elena e dipendenze (Ascension e Tristan da Cunha)*
 23 gennaio
-Cunha)*
-Territorio britannico
-dell'Oceano Indiano*
+Territorio britannico dell'Oceano
 23 gennaio
-gruppo Pitcairn (Ducie, Oeno, Henderson e Pitcairn)* 23 gennaio
-15 aprile
-Repubblica Cecaa
+Indiano*
 Romania*
 23 agosto
-Serbia e Montenegro
+San Marino*
+25 giugno
+Serbia
 11 aprile
 Slovacchia* a
 15 aprile
@@ -842,8 +818,8 @@ Slovenia
 16 settembre
 Spagna*
 11 marzo
-11 marzo
 Stati Uniti*
+11 marzo
 Svezia* **
 9 gennaio
 Svizzera*
@@ -856,23 +832,59 @@ Turchia*
 3 settembre
 Ucraina
 28 settembre
-Ungheria*
-13 luglio
-Venezuela
-11 giugno
-*
-**
-
-a
 
 12
 
 Entrata in vigore
 
+1999
+1991
+2004 A
+2004
+2006 S
+1992
+1987
+1996
+1996
+1999 A
+1994
+1993
 1985
 1987
 1987
 2002
+1987
+
+1° novembre 1999
+1° luglio
+1991
+1° ottobre
+2004
+1° settembre 2004
+6 giugno
+2006
+1° aprile
+1993
+1° gennaio 1988
+1° giugno
+1996
+1° giugno
+1996
+1° novembre 1999
+1° marzo
+1995
+1° ottobre
+1993
+1° agosto
+1985
+1° maggio
+1987
+1° maggio
+1987
+1° gennaio 2003
+1° maggio
+1987
+
 1987
 1986
 1987
@@ -880,10 +892,6 @@ Entrata in vigore
 1988
 1987
 
-1° agosto
-1° maggio
-1° maggio
-1° gennaio
 1° maggio
 1° dicembre
 1° maggio
@@ -891,10 +899,6 @@ Entrata in vigore
 1° gennaio
 1° maggio
 
-1985
-1987
-1987
-2003
 1987
 1986
 1987
@@ -909,14 +913,8 @@ Entrata in vigore
 1987
 
 1987
-
-1° maggio
-
-1987
-
-1987
-1992
 1996
+2004
 2002 A
 1992
 1993
@@ -928,63 +926,74 @@ Entrata in vigore
 1994 A
 1987
 1995 A
-1993
-2003 A
 
 1° maggio
-1° gennaio
-1° dicembre
-1° agosto
-1° gennaio
-1° gennaio
-1° luglio
-1° luglio
-1° luglio
-1° maggio
-1° novembre
-1° luglio
-1° gennaio
-1° gennaio
-1° novembre
-1° ottobre
-
 1987
-1993
-1996
+1° dicembre 1996
+1° ottobre
+2004
+1° agosto
 2002
-1993
-1994
+1° gennaio 1993
+1° gennaio 1994
+1° luglio
 1985
+1° luglio
 1985
+1° luglio
 1985
+1° maggio
 1988
-2000
+1° novembre 2000
+1° luglio
 1994
-1988
-1996
-1993
-2003
-
-Riserve e dichiarazioni, vedi qui appresso.
-Obiezioni, vedi qui appresso.
-Le riserve, dichiarazione e obiezioni non sono pubblicate nella RU, ad eccezione di quelle
-della Svizzera. I testi francesi e inglesi si possono consultare sul Sito Internet del
-Consiglio d’Europa: http://conventions.coe.int/treaty/FR/cadreprincipal.htm od ottenere
-presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
-internazionali, 3003 Berna..
-Data di deposito dello strumento di ratificazione della Cecoslovacchia.
-
-Trasferimento dei condannati – Conv.
+1° gennaio 1988
+1° gennaio 1996
 
 0.343
 
+Trasferimento dei condannati – Conv.
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Ungheria*
+Venezuela
+
+13 luglio
+11 giugno
+
+a
+
+Entrata in vigore
+
+1993
+2003 A
+
+1° novembre 1993
+1° ottobre
+2003
+
+Data di deposito dello strumento di ratificazione della Cecoslovacchia
+Riserve e dichiarazioni.
+Obiezioni.
+Le riserve, dichiarazione ed obietzioni, ad eccezione di quelle della Svizzera, non sono
+pubblicate nella RU. I testi francesi e inglesi si possono consultare sul sito Internet del
+Consiglio d’Europa: http://conventions.coe.int od ottenere presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+
+*
+**
+
 Riserve e dichiarazioni
-Svizzera4
+Svizzera5
 a. Ad articolo 3 paragrafo 3
 La Svizzera esclude l’applicazione della procedura prevista dall’articolo 9 paragrafo
 1 lettera b nei casi in cui essa è Stato d’esecuzione.
 b. Ad articolo 5 paragrafo 3
-La Svizzera dichiara che l’Ufficio federale di giustizia5 del Dipartimento federale di
+La Svizzera dichiara che l’Ufficio federale di giustizia6 del Dipartimento federale di
 giustizia e polizia è l’autorità competente ai sensi dell’articolo 5 paragrafo 3 per
 trasmettere e ricevere:
 –
@@ -1015,21 +1024,22 @@ La Svizzera considera irrevocabile il consenso al trasferimento a partire dal
 momento in cui l’Ufficio federale di giustizia, in virtù dell’accordo con gli Stati
 interessati, ha deciso il trasferimento.
 e. Ad articolo 17 paragrafo 3
-La Svizzera esige che le domande di trasferimento e gli atti a sostegno siano accompagnati da una traduzione in lingua italiana, tedesca o francese, nella misura in cui
-non siano redatti in una di queste lingue.
 
-4
 5
+6
 
 Art. 1 cpv. 2 del DF del 18 giu. 1987 (RU 1988 759).
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
-15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato
-tenuto conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell'O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
+modifica è stato tenuto conto in tutto il presente testo.
 
 13
 
 0.343
 
-14
-
 Esecuzione
+
+La Svizzera esige che le domande di trasferimento e gli atti a sostegno siano accompagnati da una traduzione in lingua italiana, tedesca o francese, nella misura in cui
+non siano redatti in una di queste lingue.
+
+14
