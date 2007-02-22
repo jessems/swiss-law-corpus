@@ -4,8 +4,8 @@ sr: "0.343"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/761_761_761"
 title: "Convention du 21 mars 1983 sur le transfèrement des personnes condamnées"
 lang: "fr"
-version: "2004-08-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/761_761_761/20040806/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-761_761_761-20040806-fr-pdf-a.pdf"
+version: "2007-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/761_761_761/20070223/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-761_761_761-20070223-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 18 juin 19871
 Instrument de ratification déposé par la Suisse le 15 janvier 1988
 Entrée en vigueur pour la Suisse le 1er mai 1988
 
-(Etat le 5 octobre 2004)
+(Etat le 23 février 2007)
 
 Les Etats membres du Conseil de l’Europe et les autres Etats, signataires
 de la présente Convention,
@@ -562,7 +562,7 @@ Etat invité à adhérer à celle-ci.
 
 Transfèrement des personnes condamnées - conv.
 
-Champ d’application de la convention le 6 août 2004
+Champ d'application le 23 février 20073
 Etats parties
 
 Ratification
@@ -578,14 +578,17 @@ Azerbaïdjan*
 Bahamas*
 Belgique*
 Bolivie*
+Bosnie et Herzégovine
 Bulgarie*
 Canada
 Chili
 Chypre
+Corée (Sud)*
 Costa Rica
 Croatie*
 Danemark*
 Iles Féroé
+Equateur*
 Espagne*
 Estonie*
 Etats-Unis*
@@ -603,12 +606,6 @@ Lettonie*
 Liechtenstein*
 Lituanie*
 Luxembourg*
-Macédoine
-Malte*
-Maurice*
-Moldova*
-Norvège*
-Panama*
 
 4 avril
 31 octobre
@@ -620,14 +617,17 @@ Panama*
 12 novembre
 6 août
 26 février
+15 avril
 17 juin
 13 mai
 30 juillet
 18 avril
+20 juillet
 14 avril
 25 janvier
 16 janvier
 1er mai
+12 juillet
 11 mars
 28 avril
 11 mars
@@ -645,12 +645,8 @@ Panama*
 14 janvier
 24 mai
 9 octobre
-28 juillet
-26 mars
-18 juin
-12 mai
-9 décembre
-5 juillet
+
+3
 
 Entrée en vigueur
 
@@ -664,14 +660,17 @@ Entrée en vigueur
 1991 A
 1990
 2004 A
+2005
 1994
 1985
 1998 A
 1986
+2005 A
 1998 A
 1995 A
 1987
 1988
+2005 A
 1985
 1997
 1985
@@ -689,158 +688,172 @@ Entrée en vigueur
 1998
 1996
 1987
-1999
-1991
-2004 A
-2004
-1992
-1999 A
 
 1er août
+2000
 1er février
-1er novembre
-1er septembre
+1992
+1er novembre 2000
+1er septembre 2001
 1er janvier
+2003
 1er janvier
+1987
 1er mai
+2001
 1er mars
-1er décembre
-1er juin
-1er octobre
-1er septembre
-1er novembre
-1er août
-1er août
-1er mai
-1er mai
-1er mai
-1er juillet
-1er août
-1er juillet
-1er mai
-1er juillet
-1er février
-1er avril
-1er novembre
-1er novembre
-1er décembre
-1er janvier
-1er octobre
-1er juin
-1er septembre
-1er mai
-1er septembre
-1er février
-1er novembre
-1er juillet
-1er octobre
-1er septembre
-1er avril
-1er novembre
-
-2000
 1992
-2000
-2001
-2003
-1987
-2001
-1992
-1990
+1er décembre 1990
+1er juin
 2004
-1994
-1985
-1998
+1er août
+2005
+1er octobre 1994
+1er septembre 1985
+1er novembre 1998
 1986
+1er août
+1er novembre 2005
+1er août
 1998
+1er mai
 1995
+1er mai
 1987
+1er mai
 1988
+1er novembre 2005
+1er juillet
 1985
+1er août
 1997
+1er juillet
 1985
+1er mai
 1987
+1er juillet
 1985
+1er février
 1998
+1er avril
 1988
-1993
-1995
-1993
+1er novembre 1993
+1er novembre 1995
+1er décembre 1993
+1er janvier
 1998
-1989
+1er octobre 1989
+1er juin
 2003
-1997
+1er septembre 1997
+1er mai
 1998
-1996
+1er septembre 1996
+1er février
 1988
-1999
-1991
-2004
-2004
-1993
-1999
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 11
 
 0.343
 
-Exécution des peines
-
 Etats parties
+
+Exécution des peines
 
 Ratification
 Adhésion (A)
 
-Pays-Bas*
-Antilles néerlandaises
-Aruba
-Pologne*
-Portugal*
-République tchèquea
-Roumanie*
-Royaume-Uni*
-Akrotiri et Dhekelia*
-Anguilla*
-Bermudes
-Gibraltar*
-Ile de Man*
-Iles Cayman*
-Iles Falkland*
-Iles Pitcairn (Ducie, Oeno,
-Henderson et Pitcairn)*
-Iles Vierges britanniques*
-Montserrat*
-Sainte-Hélène et dépendances (Ascension et Tristan
-da Cunha)*
-Territoire britannique de
-l'Océan Indien*
-Serbie-et-Monténégro
-Slovaquie* a
-Slovénie
-Suède* **
-Suisse*
-Tonga
-Trinité-et-Tobago
-Turquie*
-Ukraine
-Venezuela
-
+Macédoine
+28 juillet
+26 mars
+Malte*
+Maurice*
+18 juin
+Moldova*
+12 mai
+Monténégro
+6 juin
+9 décembre
+Norvège*
+Panama*
+5 juillet
 30 septembre
+Pays-Bas*
+Antilles néerlandaises*
 28 février
+Aruba*
 28 février
 8 novembre
+Pologne*
+Portugal*
 28 juin
+République tchèque a
 15 avril
 23 août
+Roumanie*
+Royaume-Uni*
 30 avril
+Akrotiri et Dhekelia*
 23 janvier
 23 janvier
+Anguilla*
+Bermudes
 10 septembre
+Gibraltar*
 23 janvier
 19 août
+Ile de Man*
+Iles Cayman*
 23 janvier
+Iles Falkland*
 23 janvier
+Iles Pitcairn (Ducie, Oeno,
+23 janvier
+Henderson et Pitcairn)*
+Iles Vierges britanniques*
+2 septembre
+Montserrat*
+23 janvier
+Sainte-Hélène et dépendances
+(Ascension et Tristan da
+Cunha)*
+23 janvier
+Territoire britannique de l'Océan
+23 janvier
+Indien*
+Saint-Marin*
+25 jiun
+Serbie
+11 avril
+Slovaquie* a
+15 avril
+Slovénie
+16 septembre
+Suède* **
+9 janvier
+Suisse*
+15 janvier
+Tonga
+3 juillet
+Trinité-et-Tobago
+22 mars
+Turquie*
+3 septembre
 
+12
+
+Entrée en vigueur
+
+1999
+1991
+2004 A
+2004
+2002 S
+1992
+1999 A
 1987
 1996
 1996
@@ -857,41 +870,43 @@ Venezuela
 1987
 1987
 
+1er novembre 1999
+1er juillet
+1991
+1er octobre 2004
+1er septembre 2004
+6 juin
+2006
+1er avril
+1993
+1er novembre 1999
 1er janvier
-1er juin
-1er juin
-1er mars
-1er octobre
-1er janvier
-1er décembre
-1er août
-1er mai
-1er mai
-1er janvier
-1er mai
-1er décembre
-1er mai
-1er mai
-
 1988
+1er juin
 1996
+1er juin
 1996
+1er mars
 1995
+1er octobre 1993
+1er janvier
 1993
-1993
-1996
+1er décembre 1996
+1er août
 1985
+1er mai
 1987
+1er mai
 1987
+1er janvier
 2003
+1er mai
 1987
-1986
+1er décembre 1986
+1er mai
 1987
+1er mai
 1987
-
-23 janvier
-2 septembre
-23 janvier
 
 1987
 1988
@@ -905,27 +920,14 @@ Venezuela
 1989
 1987
 
-23 janvier
-
 1987
 
 1er mai
 
 1987
 
-23 janvier
-11 avril
-15 avril
-16 septembre
-9 janvier
-15 janvier
-3 juillet
-22 mars
-3 septembre
-28 septembre
-11 juin
-
 1987
+2004
 2002 A
 1992
 1993
@@ -934,61 +936,69 @@ Venezuela
 2000 A
 1994 A
 1987
-1995 A
-2003 A
-
-1er mai
-1er août
-1er janvier
-1er janvier
-1er juillet
-1er mai
-1er novembre
-1er juillet
-1er janvier
-1er janvier
-1er octobre
 
 1987
+1er mai
+1er octobre 2004
+1er août
 2002
+1er janvier
 1993
+1er janvier
 1994
+1er juillet
 1985
+1er mai
 1988
-2000
+1er novembre 2000
+1er juillet
 1994
+1er janvier
 1988
-1996
-2003
+
+0.343
+
+Transfèrement des personnes condamnées - conv.
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Entrée en vigueur
+
+Ukraine
+Venezuela
+
+28 septembre 1995 A
+11 juin
+2003 A
+
+1er janvier
+1er octobre
 
 *
 **
 
 a
 
-12
+1996
+2003
 
-Entrée en vigueur
-
-Réserves et déclarations, voir ci-après.
-Objections, voir ci-après.
+Réserves et déclarations.
+Ojections.
 Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
 publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
-site Internet du Conseil de l’Europe:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
-Date du dépôt de l’instrument de ratification par la Tchécoslovaquie.
-
-Transfèrement des personnes condamnées - conv.
-
-0.343
+site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction
+du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+Date du dépôt de l'instrument de ratification par la Tchécoslovaquie.
 
 Réserves et déclarations
-Suisse3
+Suisse4
 a. Article 3, paragraphe 3
 La Suisse exclut l’application de la procédure prévue à l’article 9, paragraphe 1, lettre b, dans les cas où elle est l’Etat d’exécution;
 b. Article 5, paragraphe 3
-La Suisse déclare que l’Office fédéral de la justice4 du Département fédéral de justice et police est l’autorité compétente, au sens de l’article 5, paragraphe 3, pour
+La Suisse déclare que l’Office fédéral de la justice5 du Département fédéral de justice et police est l’autorité compétente, au sens de l’article 5, paragraphe 3, pour
 adresser et recevoir:
 – les informations prévues par l’article 4, paragraphes 2 à 4;
 – les demandes de transfèrement et les réponses prévues par l’article 2, paragraphe
@@ -1004,21 +1014,23 @@ d. Article 7, paragraphe 1
 La Suisse considère que le consentement au transfèrement est irrévocable dès le
 moment où, en raison de l’accord des Etats concernés, l’Office fédéral de la justice a
 statué sur le transfèrement;
-e. Article 17, paragraphe 3
-La Suisse exige que les demandes de transfèrement et les pièces à l’appui soient accompagnées d’une traduction en langue française, allemande ou italienne, si elles ne
-sont pas rédigées dans l’une de ces langues.
 
-3
 4
+5
 
 Art. 1 al. 2 de l’AF du 18 juin 1987 (RO 1988 759).
-La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du 15 juin
-1998 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette modification dans tout le présent texte.
+La désignation de l'unité administrative a été adaptée selon l'art. 16 al. 3 de l'O du
+17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette
+modification dans tout le présent texte.
 
 13
 
 0.343
 
-14
-
 Exécution des peines
+
+e. Article 17, paragraphe 3
+La Suisse exige que les demandes de transfèrement et les pièces à l’appui soient accompagnées d’une traduction en langue française, allemande ou italienne, si elles ne
+sont pas rédigées dans l’une de ces langues.
+
+14
