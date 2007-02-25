@@ -1,143 +1,113 @@
 ---
 jurisdiction: "AI"
 number: "941.210"
-title: "Verordnung über Mass und Gewicht für den Kanton Appenzell I. Rh."
+title: "Verordnung über das Eichwesen"
 lang: "de"
-version: "1876-11-09"
-source: "https://www.lexfind.ch/tolv/187834/de"
+version: "2007-02-26"
+source: "https://www.lexfind.ch/tolv/2937/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/935"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 12. Nachtrag – Juni 1981
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+
+941.210
+
 1
 
-1003
-
 Verordnung
-über Mass und Gewicht
-für den Kanton Appenzell I. Rh.
-vom 9. November 1876
+über das Eichwesen
+vom 26. Februar 2007
 
-Der Grosse Rat des Kantons Appenzell I. Rh.
+Der Grosse Rat des Kantons Appenzell I.Rh.,
+in Ausführung von Art. 14 des Bundesgesetzes über das Messwesen vom 9. Juni
+1977 und der zugehörigen Verordnungen sowie gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
 beschliesst:
 Art. 1
-Die Oberaufsicht über Mass und Gewicht, welche bei der Standeskommission
-steht, wird durch die Polizeidirektion ausgeübt.
+1
+
+Die Oberaufsicht über das Eichwesen obliegt der Standeskommission, der Vollzug
+dem Justiz-, Polizei- und Militärdepartement (nachfolgend Departement genannt).
+2
+
+Das Departement kann den Vollzug ganz oder teilweise Dritten übertragen.
 Art. 2
-Zur näheren Vollziehung der einschlägigen Gesetze und Verordnungen werden
-zwei Eichmeister aufgestellt und der Leitung der kantonalen Polizeidirektion untergeordnet und zwar:
-a) ein solcher für den inneren Landesteil, umfassend die Bezirke:
-Appenzell,
-Schwende,
-Rüte,
-Schlatt-Haslen,
-Gonten und
-b) ein solcher für den äusseren Landesteil, umfassend den Bezirk Oberegg.
+
+Der Kanton Appenzell I.Rh. bildet einen Eichkreis.
 Art. 3
 1
 
-Die Polizeidirektion trifft Vorsorge, dass die Eichstätten mit den gesetzlich vorgeschriebenen Probemassen und Gewichten versehen seien und hält je innerhalb
-drei Jahren einmal unter Beiziehung des betreffenden Eichmeisters allgemeine
-Nachschau über den Gebrauch von gesetzlichem Mass und Gewicht im Kanton.
+Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
 
 2
 
-Ferner sind die Bezirksvorstände gehalten, alljährlich wenigstens einmal über den
-Verkauf von vollgewichtigem und gutgebackenem Brot, sowie anderer Lebensmittel Nachschau zu halten, wobei sie für die sogenannte Brotfacht einen im Kanton
-angestellten Eichmeister und für den Untersuch anderer Lebensmittel (namentlich
-von Getränken) beliebige Fachmänner beizuziehen haben.
-
-Gesetzessammlung Appenzell I. Rh. – 12. Nachtrag – Juni 1981
-
-1003
-
-2
-
-Art. 4
-1
-
-Der Eichmeister für den inneren Landesteil wird von der Standeskommission und
-derjenige für Oberegg von der gleichen Behörde auf Vorschlag des dortigen Bezirksrates gewählt.
-
-2
-
-Beide werden von ihrer Wahlbehörde in Pflicht genommen und haben für gute
-Aufbewahrung und Erhaltung der vorgeschriebenen Normal- und Gebrauchsprobemas-se, Probegewichte und Ausrüstungsgegenstände zu sorgen, wofür sie verantwortlich sind.
-
+Sie ersetzt die Verordnung über Mass und Gewicht für den Kanton Appenzell I. Rh.
+vom 9. November 1876.
 3
 
-Im übrigen liegen ihnen die durch eidgenössische Vorschriften und durch vorliegende Verordnung auferlegten Pflichten ob.
-Art. 5
+Die Verordnung über die Gebühren der kantonalen Verwaltung vom 26. März 2001
+(GebV) wird durch eine neue Ziffer 2534 mit folgendem Wortlaut ergänzt:
+2534
 
-1
+Eichwesen
+- Nebst den eidg. Eichgebühren werden Fahrspesen, vor allem für Gewichtstransporte, in Rechnung gestellt:
+ohne Gewichtstransport oder bis 20 kg
+über
+20
+bis
+50 kg
+über
+50
+bis
+100 kg
+über
+100
+bis
+200 kg
+über
+200
+bis
+500 kg
+über
+500
+bis
+1000 kg
+über
+1000
+bis
+1500 kg
+über
+1500
+bis
+2000 kg
 
-Die Eichmeister beziehen für ihre Arbeit eine Entschädigung nach eidgenössischem Tarif.
+15.–
+19.–
+25.–
+35.–
+40.–
+51.–
+62.–
+78.–
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+
+941.210
 
 2
 
-Für aussergewöhnliche Arbeiten, Reisegelder und Spesen wird die Entschädigung
-nebst dem Jahresgehalt und den Taggeldern von der Standeskommission reguliert.
-Art. 6
-
-1
-
-Als gesetzliches Mass für Torf und Kohlen, wenn sie nicht nach dem Gewicht verkauft werden, dient eine Kiste von 1m Länge, 1m Breite und 1m Höhe, welche einen Raummeter fasst.
-
-2
-
-Für Kalk, Gips usw. ist ein halber Raummeter zulässig. Die mit diesen Kisten zu
-messenden Materialien werden darin nicht aufgehäuft, sondern nur bis zum oberen
-Rand der Kiste eingefüllt.
-
-3
-
-Bezirke, in welchen solche Masse Bedürfnis sind, haben dafür zu sorgen, dass die
-erforderlichen Masse angeschafft und dem Publikum zur Verfügung gestellt werden.
-
+- Ist in einem Betrieb mehr als eine Waage gleichzeitig zu eichen, so wird die Spesenvergütung für
+die grösste Waage berechnet. Für jede weitere
+Waage wird ein Zuschlag von 10% des für sie
+gültigen Ansatzes verrechnet.
+- Tanksäulen
+25.–
+- Abgasmessgeräte
+25.–
+- Durchlaufzähler mit grossen Durchflussleistungen nach Aufwand
+- Weitere Auslagen im Sinne von Art. 6 Abs. 4 der nach Aufwand
+Verordnung über die Eich- und Kontrollgebühren
+im Messwesen vom 23. November 2005 (Eichgebührenverordnung)
 4
 
-Das Heu wird mit dem Doppelmeter gemessen, welcher den Heumessern vom
-Staate unentgeltlich angeschafft wird.
-
-5
-
-Das Brennholz soll, besondere Vereinbarung vorbehalten, eine Scheiterlänge von
-einem Meter haben; für den Verkauf desselben ist eine Messrahme erforderlich,
-welche nach Anleitung von Art. 16 der eidgenössischen Vollziehungsverordnung
-über Mass und Gewicht vom 22. Weinmonat 1875 konstruiert sein muss.
-
-6
-
-Heumesser und solche Personen, welche sich mit der Messung von Torf usw.
-abgeben, haben sich bei der Standeskommission über ihre Befähigung auszuweisen und sich in Eid oder ins Gelöbnis nehmen zu lassen.
-
-Gesetzessammlung Appenzell I. Rh. – 12. Nachtrag – Juni 1981
-3
-
-1003
-
-Art. 7
-Folgende Lebensmittel dürfen auf Märkten und im Verkehr überhaupt nur nach
-dem Gewicht verkauft werden:
-a) Brot in Laiben;
-b) alle Sorten von Mehl, Grüsch, Fruchtabgang;
-c) Getreide aller Art, Mais, Erbsen, Bohnen;
-d) grünes und dürres Obst, Kartoffeln, Kabis und Rüben.
-Art. 8
-Die bei jeder Nachschau als unrichtig befundenen Masse, Gewichte und Waagen
-sind auf die Eichstätte zu schaffen und in Ordnung bringen zu lassen.
-Art. 9
-1
-
-Zuwiderhandlungen gegen die gesetzlichen Vorschriften über Mass und Gewicht
-oder gegen die darauf bezüglichen Verordnungen werden von den Bezirksgerichten nach Massgabe von Art. 15 und 16 des Bundesgesetzes vom 3. Juli 1875 abgewandelt, sofern sie nicht als Betrug nach bestehenden kantonalen Vorschriften
-zu behandeln sind.
-
-2
-
-Von den bezogenen Bussen kommt ein Drittel dem Anzeiger zu, die übrigen zwei
-Drittel fallen in die Bezirkskasse.
-Art. 10
-Durch vorliegende Verordnung sind die Art. 7 und 8 der Polizeiverordnung vom 26.
-Wintermonat 1874 aufgehoben.
+Die Standeskommission hebt die Absätze 2 bis 4 dieses Artikels nach deren Vollzug auf.
