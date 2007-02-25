@@ -3,22 +3,23 @@ jurisdiction: "AI"
 number: "172.110"
 title: "Verordnung über die Departemente"
 lang: "de"
-version: "2003-06-23"
-source: "https://www.lexfind.ch/tolv/187449/de"
+version: "2007-02-26"
+source: "https://www.lexfind.ch/tolv/3867/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1131"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 1
 
-171
+172.110
 
 Verordnung
 über die Departemente (DepV)
-vom 26. März 20011
+vom 26. März 2001 1
+
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,2
+gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, 2
 beschliesst:
 l. Gliederung der Departemente
 Art. 1
@@ -48,20 +49,19 @@ Bau
 – Energiewesen
 Umwelt
 – Gewässerschutz (inkl. Bau, Betrieb und Unterhalt)
-1 Mit Revisionen vom 24. Februar 2003 und 23. Juni 2003.
+– Umweltschutz (inkl. Bau, Betrieb und Unterhalt)
+1 Mit Revisionen vom 24. Februar 2003, 23. Juni 2003 und 26. Februar 2007.
 2 Titel abgeändert durch GrRB vom 23. Juni 2003.
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
-171
+172.110
 
-–
 –
 –
 
 2
 
-Umweltschutz (inkl. Bau, Betrieb und Unterhalt)
 Schadendienste und Feuerwehr
 Jagd und Fischerei
 Art. 3
@@ -121,17 +121,13 @@ Gesundheit
 – Krankentransporte
 – SPITEX
 – Drogen- und Suchtberatung
+– Lebensmittelkontrolle
+– Vollzugsaufgaben KVG
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 3
 
-–
-–
-
-171
-
-Lebensmittelkontrolle
-Vollzugsaufgaben KVG
+172.110
 
 Soziales
 – Sozialversicherungen
@@ -143,10 +139,11 @@ Soziales
 – Bürgerheime Appenzell und Oberegg
 – Asylbetreuung inkl. baulicher Unterhalt Asylzentrum
 – Flüchtlingsfürsorge
-Art. 61
+Art. 6 1
 Justiz, Polizei und Militär
 Justiz
-– Administration der Gerichte, Gerichtskanzleien und der Staatsanwaltschaft, soweit diese nicht selbst zuständig sind.
+– Administration der Gerichte, Gerichtskanzleien und der Staatsanwaltschaft,
+soweit diese nicht selbst zuständig sind.
 – Strafvollzug
 – Opferhilfe
 – Eichwesen
@@ -166,24 +163,21 @@ Landwirtschaft
 – Förderung / Unterstützung
 – Milchwirtschaft
 – Meliorationen
+– Betriebsberatung
+– Boden- und Pachtrecht
+– Veterinärwesen /Tierseuchenbekämpfung
 1 abgeändert durch GrRB vom 24. Februar 2003
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
-171
+172.110
 
-–
-–
-–
 –
 –
 –
 
 4
 
-Betriebsberatung
-Boden- und Pachtrecht
-Veterinärwesen /Tierseuchenbekämpfung
 Tierschutz
 Landwirtschaftliche Berufsschule und -bildung
 Landwirtschaftliche Liegenschaften
@@ -192,7 +186,7 @@ Forstwirtschaft
 – Forstwesen
 – Staatswaldungen
 – Forstwirtschaftliche Schulen
-Art. 81
+Art. 8 1
 Volkswirtschaft
 –
 –
@@ -210,7 +204,7 @@ Volkswirtschaft
 Wirtschaftspolitik und Wirtschaftsförderung
 Handelsregisteramt (inkl. Erhebung von Wechselprotesten)
 Investitionshilfe für Berggebiete (IHG) inkl. Entwicklungskonzept
-Stiftungs- und BVG-Aufsicht
+Stiftungsaufsicht
 Öffentlicher Verkehr
 Tourismus
 Arbeitsamt und Arbeitsvermittlung
@@ -244,16 +238,16 @@ Bürgerrecht
 Organisation von Anlässen
 Drucksachen- und Materialzentrale / Telefon / Weibeldienst
 
-1 abgeändert durch GrRB vom 24. Februar 2003
+1 Abgeändert durch GrRB vom 24. Februar 2003 und 26. Februar 2007 (vierte Lemma).
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 5
 
-171
+172.110
 
 Art. 10
 Aufgaben, die unter den Art. 2 bis 9 nicht aufgeführt sind, werden von der Standeskommission zugewiesen.
-Art. 111
+Art. 11 1
 Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
 
 1 Abgeändert durch GrRB vom 23. Juni 2003.
