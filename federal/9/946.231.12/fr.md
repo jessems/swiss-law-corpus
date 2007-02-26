@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Ordonnance du 22 juin 2005 instituant des mesures à l'encontre de la République démocratique du Congo"
 lang: "fr"
-version: "2006-02-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20060214/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20060214-fr-pdf-a.pdf"
+version: "2007-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20070227/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20070227-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre de la République
 démocratique du Congo
-du 22 juin 2005 (Etat le 14 février 2006)
+du 22 juin 2005 (Etat le 27 février 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -39,9 +39,8 @@ compris d’armes et de munitions, de véhicules et d’équipement militaires, 
 d’assistance, y compris le financement et l’aide financière, liés à la fourniture, à la
 production, à l’entretien et à l’utilisation des biens visés par l’al. 1 ou se rapportant à
 des activités militaires en République démocratique du Congo sont interdits.
-3 Le
+3 Le Secrétariat d’Etat à l’économie (SECO) peut, après consultation des offices
 
-Secrétariat d’Etat à l’économie (seco) peut, après consultation des offices
 compétents du Département fédéral des affaires étrangères (DFAE), autoriser des
 exceptions aux interdictions prévues aux al. 1 et 2:
 a.
@@ -87,7 +86,7 @@ sonnes physiques, entreprises et entités citées à l’annexe sont gelés.
 2 Il est interdit de fournir des avoirs aux personnes physiques, entreprises et entités
 
 visées par le gel des avoirs ou de mettre à leur disposition, directement ou indirectement, des avoirs ou des ressources économiques.
-3 Le seco peut, exceptionnellement, après avoir consulté les offices compétents du
+3 Le SECO peut, exceptionnellement, après avoir consulté les offices compétents du
 
 DFAE et du Département fédéral des finances, autoriser des versements prélevés sur
 des comptes bloqués, des transferts de biens en capital gelés et le déblocage de
@@ -155,15 +154,15 @@ Art. 5
 
 Contrôle et exécution
 
-1 Le seco surveille l’exécution des mesures de coercition prévues aux art. 1 et 2.
+1 Le SECO surveille l’exécution des mesures de coercition prévues aux art. 1 et 2.
 2 L’Office fédéral des migrations surveille l’exécution de l’interdiction d’entrée et
 
 de transit prévue à l’art. 4.
 3 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
-4 Sur instructions du seco, les autorités compétentes prennent les mesures nécessai-
+4 Sur instructions du SECO, les autorités compétentes prennent les mesures néces-
 
-res pour le gel des ressources économiques, par exemple la mention d’un blocage du
-registre foncier ou la saisie ou la mise sous scellé des biens de luxe.
+saires pour le gel des ressources économiques, par exemple la mention d’un blocage
+du registre foncier ou la saisie ou la mise sous scellé des biens de luxe.
 Art. 6
 
 Déclaration obligatoire
@@ -171,7 +170,7 @@ Déclaration obligatoire
 1 Les personnes ou les institutions qui détiennent ou gèrent des avoirs ou qui ont
 
 connaissance de ressources économiques dont il faut admettre qu’ils tombent sous le
-coup du gel selon l’art. 2, al. 1, doivent le déclarer sans délai au seco.
+coup du gel selon l’art. 2, al. 1, doivent le déclarer sans délai au SECO.
 2 Sur la déclaration doivent figurer le nom du bénéficiaire, l’objet et la valeur des
 
 avoirs et des ressources économiques gelés.
@@ -185,7 +184,9 @@ LEmb.
 2 Quiconque viole les dispositions de l’art. 6 est puni conformément à l’art. 10
 
 LEmb.
-3 Le seco poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut ordonner des saisies ou des confiscations.
+3 Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut
+
+ordonner des saisies ou des confiscations.
 
 Section 3
 
@@ -231,7 +232,7 @@ Ituri
 DATE OF BIRTH/
 PLACE OF BIRTH
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 24 janv. 2006 (RO 2006 389).
+Nouvelle teneur selon le ch. I de l’O du DFE du 20 fév. 2007 (RO 2007 511).
 
 FIRST NAME
 
@@ -288,55 +289,64 @@ FIRST NAME
 
 Kahwa Panga
 
-Douglas
+Iruta Douglas
 
 Sylvestre
 
-Dr Ignace
+Dr. Ignace
 
 LAST NAME
 
 MANDRO
 
-MPANO
+MPAMO
 
 MUDACUMURA
 
-MURWANASHAYAKA
+MURWANASHYAKA
 
 Mesures à l'encontre du Congo
 
 Ignace
 
+Douglas Iruta Mpamo
+
+Yves Khawa Panga
+Mandro
+Mpano
+
+Mandro Panga Kahwa
+
 Yves Andoul Karim
 
-Butera
-(Rwanda)
-14 May 1963
-
-20.08.1973
-
-Kawa Panga Mandro
 Kawa Mandro
 
-Bunia
-
-DATE OF BIRTH/
-PLACE OF BIRTH
+Kawa Panga Mandro
 
 Kawa Panga
 
 ALIAS
 
-International travel documents
-issued by German authorities in
-Mannheim, Germany:
-– No. A 0089711 (issued
-27 Nov. 2001 and valid until
-26 Nov. 2007)
-– No. A 0131463 (issued
-12 June 2003 and valid until
-26 Nov. 2007)
+Ngoma, Butare
+(Rwanda)
+
+14 May 1963,
+Butera (Rwanda)
+
+29 December
+1965, Goma,
+DRC (formerly
+Zaire)
+
+28 December
+1965, Bashali,
+Masisi
+
+20 August 1973,
+Bunia
+
+DATE OF BIRTH/
+PLACE OF BIRTH
 
 Resident in Germany
 
@@ -347,6 +357,9 @@ Known as:
 Rwandan
 
 Rwandan
+
+Address:
+Bld Kanyamuhanga 52, Goma
 
 Based in Goma
 
@@ -372,10 +385,10 @@ the armed groups and militias
 referred to in paragraph 20 of
 Res. 1493 (2003).
 
-Manager of the Compagnie
-Aérienne des Grands Lacs
-and of Great Lakes Business
-Company.
+Owner/Manager of the
+Compagnie Aérienne des
+Grands Lacs and of Great
+Lakes Business Company.
 
 Ex-President of PUSIC, one
 of the armed groups and
@@ -416,17 +429,18 @@ NYAKUNI
 
 Commerce extérieur
 
+Laurent Nkunda Batware
+
 Laurent Nkunda Mahoro
 Batware
 
 Laurent Nkundabatware
+2 February 1967
 
-North Kivu/
-Rutshuru
+Ugandan
 
 Known as:
 «General Nkunda»
-Ugandan
 
 Currently unlocated. Sightings
 in Rwanda and Goma.
@@ -448,15 +462,17 @@ PASSPORT/IDENTIFYING
 INFORMATION
 
 Floribert Ndjabu
-06.02.1967
+6 February
+1967, North
+Kivu/Rutshuru
 
 South Kivu
 
 DATE OF BIRTH/
 PLACE OF BIRTH
 
-Arrested and placed under house
-arrest in Kinshasa since
+Arrested and placed under
+house arrest in Kinshasa since
 March 2005.
 
 Floribert Njabu
@@ -469,6 +485,12 @@ Jules Mutebusi
 
 ALIAS
 
+Founder, National Congress
+for the People’s Defense,
+2006; Senior Officer, Rally
+for Congolese DemocracyGoma (RCD-G), 1998-2006;
+Officer Rwandan Patriotic
+Front (RPF), 1992-1998.
 Trade partnership with
 Commandant Jérôme.
 
@@ -532,26 +554,25 @@ ALIAS
 Goma, North
 Kivu
 
-Known as:
-«Omari»
-«Mr Omari»
-Congolese
+6 June 1949,
+Ariwara, DRC
 
-06.06.1949
+DATE OF BIRTH/
+PLACE OF BIRTH
 
 Known as:
 «Terminator»
 «Major»
 
+Known as:
+«Omari»
+«Mr Omari»
+Congolese
+
 Congolese
 
 PASSPORT/IDENTIFYING
 INFORMATION
-
-Ariwara, DRC
-
-DATE OF BIRTH/
-PLACE OF BIRTH
 
 UPC/L military commander.
 The UPC/L is one of the
@@ -559,8 +580,8 @@ armed groups and militias
 referred to in paragraph 20 of
 Res. 1493 (2003).
 
-President of FEC in
-Aru territory.
+President of FEC in Aru
+territory.
 
 DESIGNATION/JUSTIFICATION
 
