@@ -4,8 +4,8 @@ sr: "0.343.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/648"
 title: "Protocole additionnel du 18 décembre 1997 à la Convention sur le transfèrement des personnes condamnées"
 lang: "fr"
-version: "2004-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/648/20041001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-648-20041001-fr-pdf-a.pdf"
+version: "2007-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/648/20070227/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-648-20070227-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 19 décembre 20031
 Instrument de ratification déposé par la Suisse le 18 juin 2004
 Entré en vigueur pour la Suisse le 1er octobre 2004
 
-(Etat le 5 octobre 2004)
+(Etat le 27 février 2007)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, et les autres Etats signataires
@@ -50,7 +50,7 @@ se réfugiant sur le territoire de la première Partie avant d’avoir accompli 
 à ce que celle-ci se charge de l’exécution de la condamnation.
 RO 2004 4307; FF 2002 4036
 1
-Art. 1 al. 1 de l'AF du 19 déc. 2003 (RO 2004 4161)
+Art. 1 al. 1 de l’AF du 19 déc. 2003 (RO 2004 4161)
 2
 RS 0.343
 
@@ -183,9 +183,6 @@ Notifications
 
 Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du
 Conseil de l’Europe, à tout Signataire, à toute Partie et à tout autre Etat qui a été invité à adhérer à la Convention:
-
-4
-
 a)
 
 toute signature;
@@ -204,70 +201,76 @@ d)
 
 tout autre acte, déclaration, notification ou communication ayant trait au présent Protocole.
 
-Transfèrement des personnes condamnées - Prot. add.
+En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent Protocole.
+
+4
 
 0.343.1
 
-En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent Protocole.
+Transfèrement des personnes condamnées - Prot. add.
+
 Fait à Strasbourg, le 18 décembre 1997, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du
 Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe,
 aux autres Etats signataires de la Convention et à tout Etat invité à adhérer à la
 Convention.
 (Suivent les signatures)
 
-5
-
-0.343.1
-
-Exécution des peines
-
-Champ d’application du protocole le 1er octobre 2004
+Champ d'application le 27 février 20073
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Autriche
+Belgique*
 Bulgarie
 Chypre
 Danemark*
 Estonie
 Finlande
+France
 Géorgie
+Grèce
 Hongrie
+Irlande*
 Islande
+Lettonie
 Liechtenstein
 Lituanie
 Luxembourg
 Macédoine
 Malte
 Moldova*
+Monténégro
 Norvège
 Pays-Bas*
 Pologne
 République tchèque
 Roumanie*
 Saint-Marin
-Serbie-et-Monténégro
-Suède
-Suisse
-Ukraine
+Serbie
 
 7 décembre
+26 mai
 30 mars
 1er juin
 10 septembre
 27 octobre
 3 avril
+10 janvier
 13 avril
+13 septembre
 4 mai
+13 décembre
 25 mai
+2 juin
 13 mai
 31 janvier
 15 juillet
 28 juillet
 26 novembre
 12 mai
+6 juin
 25 septembre
 18 juin
 1er février
@@ -275,6 +278,105 @@ Ukraine
 7 décembre
 25 juin
 30 septembre
+
+3
+
+Entrée en vigueur
+
+2000
+2005
+2004
+2001
+2001
+1999
+2001
+2006
+2000
+2005
+2001
+2006
+2000
+2005
+2003
+2001
+2003
+1999
+2003
+2004
+2006 S
+2000
+2002
+2000
+2002
+2001
+2004
+2002 A
+
+1er avril
+2001
+1er septembre 2005
+2004
+1er juillet
+1er octobre 2001
+1er janvier
+2002
+2000
+1er juin
+1er août
+2001
+1er mai
+2006
+2000
+1er août
+1er janvier
+2006
+1er septembre 2001
+1er avril
+2007
+1er septembre 2000
+1er octobre 2005
+1er septembre 2003
+1er mai
+2001
+1er novembre 2003
+1er juin
+2000
+1er mars
+2004
+1er septembre 2004
+6 juin
+2006
+1er janvier
+2001
+1er octobre 2002
+1er juin
+2000
+2003
+1er février
+1er avril
+2002
+1er octobre 2004
+1er janvier
+2003
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+
+5
+
+0.343.1
+
+Exécution des peines
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Suède
+Suisse
+Ukraine
+
 24 novembre
 18 juin
 1er juillet
@@ -287,85 +389,15 @@ Entrée en vigueur
 
 2000
 2004
-2001
-2001
-1999
-2001
-2000
-2001
-2000
-2003
-2001
-2003
-1999
-2003
-2004
-2000
-2002
-2000
-2002
-2001
-2004
-2002 A
-2000
-2004
 2003
 
-1er avril
-1er juillet
-1er octobre
-1er janvier
-1er juin
-1er août
-1er août
-1er septembre
-1er septembre
-1er septembre
-1er mai
-1er novembre
-1er juin
 1er mars
-1er septembre
-1er janvier
-1er octobre
-1er juin
-1er février
-1er avril
-1er octobre
-1er janvier
-1er mars
-1er octobre
-1er novembre
+2001
+1er octobre 2004
+1er novembre 2003
 
-Réserves et déclarations, voir ci-après.
+Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm
-ou obtenus à la Direction du droit international public (DDIP),
+http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-
-2001
-2004
-2001
-2002
-2000
-2001
-2000
-2001
-2000
-2003
-2001
-2003
-2000
-2004
-2004
-2001
-2002
-2000
-2003
-2002
-2004
-2003
-2001
-2004
-2003

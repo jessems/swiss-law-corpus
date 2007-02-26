@@ -4,8 +4,8 @@ sr: "0.343.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/648"
 title: "Protocollo addizionale del 18 dicembre 1997 alla Convenzione sul trasferimento dei condannati"
 lang: "it"
-version: "2004-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/648/20041001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-648-20041001-it-pdf-a.pdf"
+version: "2007-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/648/20070227/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-648-20070227-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 19 dicembre 20032
 Ratificato con strumenti depositati dalla Svizzera il 18 giugno 2004
 Entrato in vigore per la Svizzera il 1° ottobre 2004
 
-(Stato 5 ottobre 2004)
+(Stato 27 febbraio 2007)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa e gli altri Stati, firmatari del presente
@@ -51,7 +51,7 @@ può chiedere alla prima Parte di incaricarsi dell’esecuzione di detta condann
 la documentazione a sostegno della richiesta, o in attesa della decisione relativa a
 RU 2004 4307; FF 2002 3864
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell' ediz. franc. della
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ ediz. franc. della
 presente Raccolta.
 2
 Art. 1 cpv. 1 del DF del 19 dic. 2003 (RU 2004 4161).
@@ -232,56 +232,68 @@ della Convenzione e ad ogni Stato invitato ad aderire alla Convenzione.
 
 Esecuzione
 
-Campo d’applicazione del protocollo il 1° ottobre 2004
+Campo d'applicazione il 27 febbraio 20074
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Austria
+Belgio*
 Bulgaria
+Ceca, Repubblica
 Cipro
 Danimarca*
 Estonia
 Finlandia
+Francia
 Georgia
+Grecia
+Irlanda*
 Islanda
+Lettonia
 Liechtenstein
 Lituania
 Lussemburgo
 Macedonia
 Malta
 Moldova*
+Montenegro
 Norvegia
 Paesi Bassi*
 Polonia
-Repubblica Ceca
 Romania*
 San Marino
-Serbia e Montenegro
+Serbia
 Svezia
 Svizzera
 Ucraina
 Ungheria
 
 7 dicembre
+26 maggio
 30 marzo
+2 ottobre
 1° giugno
 10 settembre
 27 ottobre
 3 aprile
+10 gennaio
 13 aprile
+13 settembre
+13 dicembre
 25 maggio
+2 giugno
 13 maggio
 31 gennaio
 15 luglio
 28 luglio
 26 novembre
 12 maggio
+6 giugno
 25 settembre
 18 giugno
 1° febbraio
-2 ottobre
 7 dicembre
 25 giugno
 30 settembre
@@ -290,30 +302,32 @@ Ungheria
 1° luglio
 4 maggio
 
-*
-
-6
-
 Entrata in vigore
 
 2000
+2005
 2004
+2002
 2001
 2001
 1999
 2001
+2006
 2000
+2005
+2006
 2000
+2005
 2003
 2001
 2003
 1999
 2003
 2004
+2006 S
 2000
 2002
 2000
-2002
 2001
 2004
 2002 A
@@ -323,58 +337,66 @@ Entrata in vigore
 2001
 
 1° aprile
+2001
+1° settembre 2005
 1° luglio
+2004
+1° febbraio 2003
 1° ottobre
-1° gennaio
+2001
+1° gennaio 2002
 1° giugno
+2000
 1° agosto
-1° agosto
-1° settembre
-1° settembre
+2001
 1° maggio
-1° novembre
-1° giugno
-1° marzo
-1° settembre
-1° gennaio
-1° ottobre
-1° giugno
-1° febbraio
+2006
+1° agosto
+2000
+1° gennaio 2006
 1° aprile
+2007
+1° settembre 2000
 1° ottobre
-1° gennaio
+2005
+1° settembre 2003
+1° maggio
+2001
+1° novembre 2003
+1° giugno
+2000
 1° marzo
+2004
+1° settembre 2004
+6 giugno
+2006
+1° gennaio 2001
 1° ottobre
-1° novembre
-1° settembre
+2002
+1° giugno
+2000
+1° aprile
+2002
+1° ottobre
+2004
+1° gennaio 2003
+1° marzo
+2001
+1° ottobre
+2004
+1° novembre 2003
+1° settembre 2001
 
-2001
-2004
-2001
-2002
-2000
-2001
-2000
-2000
-2003
-2001
-2003
-2000
-2004
-2004
-2001
-2002
-2000
-2003
-2002
-2004
-2003
-2001
-2004
-2003
-2001
+*
 
-Riserve e dichiarazioni, vedi qui appresso.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
-essere consultati sul sito internet del Consiglio d’Europa:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono consultare sul sito Internet del Consiglio d’Europa: http://conventions.coe.int od
+ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
+internazionali, 3003 Berna.
+
+4
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
+6

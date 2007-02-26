@@ -4,8 +4,8 @@ sr: "0.343.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/648"
 title: "Zusatzprotokoll vom 18. Dezember 1997 zum Übereinkommen über die Überstellung verurteilter Personen"
 lang: "de"
-version: "2004-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/648/20041001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-648-20041001-de-pdf-a.pdf"
+version: "2007-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/648/20070227/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-648-20070227-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 19. Dezember 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 18. Juni 2004
 In Kraft getreten für die Schweiz am 1. Oktober 2004
 
-(Stand am 5. Oktober 2004)
+(Stand am 27. Februar 2007)
 
 Präambel
 Die Mitgliedstaaten des Europarats und die anderen Staaten, die dieses Protokoll
@@ -230,24 +230,30 @@ im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats ü
 
 Strafvollzug
 
-Geltungsbereich des Protokolls am 1. Oktober 2004
+Geltungsbereich am 27. Februar 20075
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Belgien*
 Bulgarien
 Dänemark*
 Estland
 Finnland
+Frankreich
 Georgien
+Griechenland
+Irland*
 Island
+Lettland
 Liechtenstein
 Litauen
 Luxemburg
 Malta
 Mazedonien
 Moldau*
+Montenegro
 Niederlande*
 Norwegen
 Österreich
@@ -256,24 +262,30 @@ Rumänien*
 San Marino
 Schweden
 Schweiz
-Serbien und Montenegro
+Serbien
 Tschechische Republik
 Ukraine
 Ungarn
 Zypern
 
+26. Mai
 30. März
 10. September
 27. Oktober
 3. April
+10. Januar
 13. April
+13. September
+13. Dezember
 25. Mai
+2. Juni
 13. Mai
 31. Januar
 15. Juli
 26. November
 28. Juli
 12. Mai
+6. Juni
 18. Juni
 25. September
 7. Dezember
@@ -288,24 +300,26 @@ Zypern
 4. Mai
 1. Juni
 
-*
+Inkrafttreten
 
-6
-
-In-Kraft-Treten
-
+2005
 2004
 2001
 1999
 2001
+2006
 2000
+2005
+2006
 2000
+2005
 2003
 2001
 2003
 2003
 1999
 2004
+2006 N
 2002
 2000
 2000
@@ -320,18 +334,24 @@ In-Kraft-Treten
 2001
 2001
 
+1. September
 1. Juli
 1. Januar
 1. Juni
 1. August
+1. Mai
 1. August
+1. Januar
+1. April
 1. September
+1. Oktober
 1. September
 1. Mai
 1. November
 1. März
 1. Juni
 1. September
+6. Juni
 1. Oktober
 1. Januar
 1. April
@@ -346,18 +366,24 @@ In-Kraft-Treten
 1. September
 1. Oktober
 
+2005
 2004
 2002
 2000
 2001
+2006
 2000
+2006
+2007
 2000
+2005
 2003
 2001
 2003
 2004
 2000
 2004
+2006
 2002
 2001
 2001
@@ -372,8 +398,17 @@ In-Kraft-Treten
 2001
 2001
 
+*
+
 Vorbehalte und Erklärungen siehe hiernach.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internet-Seite des Europarates:
 http://conventions.coe.int/treaty/FR/cadreprincipal htm eingesehen oder bei der Direktion
 für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+
+5
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
+6
