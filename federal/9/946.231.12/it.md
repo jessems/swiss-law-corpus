@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Ordinanza del 22 giugno 2005 che istituisce provvedimenti nei confronti della Repubblica democratica del Congo"
 lang: "it"
-version: "2006-02-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20060214/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20060214-it-pdf-a.pdf"
+version: "2007-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20070227/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20070227-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Repubblica democratica del Congo
 
 946.231.12
 
-del 22 giugno 2005 (Stato 14 febbraio 2006)
+del 22 giugno 2005 (Stato 27 febbraio 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20021 sugli embarghi (LEmb),
@@ -39,10 +39,10 @@ assistenza, compresi il finanziamento e l’assistenza finanziaria, connessi con
 fornitura, la produzione, la manutenzione o l’utilizzazione del materiale d’armamento
 di cui al capoverso 1 nonché con attività militari nella Repubblica democratica del
 Congo.
-3 Il Segretariato di Stato dell’economia (Seco) può, d’intesa con i competenti uffici
+3 La Segreteria di Stato dell’economia (SECO)3 può, d’intesa con i competenti uffici
+
 del Dipartimento federale degli affari esteri (DFAE), autorizzare deroghe ai divieti di
 cui ai capoversi 1 e 2 per:
-
 a.
 
 l’utilizzazione esclusiva da parte della missione delle Nazioni Unite nella
@@ -53,7 +53,23 @@ b.
 la fornitura di materiale militare non letale esclusivamente destinato a scopi
 umanitari o di protezione;
 
+RU 2005 2551
+1
+RS 946.231
+2
+www.un.org/documents/scres.htm
+3
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell'O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
+modifica è stato tenuto conto in tutto il presente testo.
+
+1
+
+946.231.12
+
 c.
+
+Commercio con l'estero
 
 l’utilizzazione esclusiva da parte di unità dell’esercito e della polizia della
 Repubblica democratica del Congo che hanno portato a termine il processo
@@ -62,21 +78,9 @@ designate dal Governo d’unità nazionale e di transizione d’intesa con la
 MONUC e sono notificate preliminarmente al competente comitato ONU per
 le sanzioni.
 
-RU 2005 2551
-1
-RS 946.231
-2
-www.un.org/documents/scres.htm
+4 Sono fatte salve le disposizioni della legge del 13 dicembre 19964 sul controllo dei
 
-1
-
-946.231.12
-
-Commercio con l'estero
-
-4 Sono fatte salve le disposizioni della legge del 13 dicembre 19963 sul controllo dei
-
-beni a duplice impiego e della legge federale del 13 dicembre 19964 sul materiale
+beni a duplice impiego e della legge federale del 13 dicembre 19965 sul materiale
 bellico.
 Art. 2
 
@@ -90,7 +94,7 @@ fisiche, delle imprese e delle organizzazioni menzionate nell’allegato sono bl
 sottostanno al blocco, oppure mettere a loro disposizione, direttamente o indirettamente, averi e risorse economiche.
 3 D’intesa con gli uffici competenti del DFAE e del Dipartimento federale delle
 
-finanze, il Seco può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati, nonché la liberazione delle risorse economiche
+finanze, la SECO può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati, nonché la liberazione delle risorse economiche
 bloccate per tutelare interessi svizzeri o per prevenire casi di rigore.
 Art. 3
 
@@ -98,8 +102,8 @@ Definizioni
 
 Nella presente ordinanza si intende per:
 
-3
 4
+5
 
 2
 
@@ -124,20 +128,20 @@ risorse economiche: i valori patrimoniali di ogni genere, indipendentemente
 dal fatto che siano materiali o immateriali, mobili o immobili, in particolare
 gli immobili e i beni di lusso, fatti salvi gli averi di cui alla lettera a;
 
-d.
-
-blocco delle risorse economiche: l’impedimento dell’impiego di tali risorse
-per acquisire averi, merci o servizi, comprese la vendita, la locazione o la
-costituzione in pegno delle risorse medesime.
-
 RS 946.202
 RS 514.51
 
 Provvedimenti nei confronti del Congo
 
-Art. 4
+d.
 
 946.231.12
+
+blocco delle risorse economiche: l’impedimento dell’impiego di tali risorse
+per acquisire averi, merci o servizi, comprese la vendita, la locazione o la
+costituzione in pegno delle risorse medesime.
+
+Art. 4
 
 Divieto di entrata e di transito
 
@@ -154,16 +158,15 @@ Art. 5
 
 Controllo ed esecuzione
 
-1 Il Seco sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1 e 2.
+1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1 e 2.
 2 L’Ufficio federale della migrazione sorveglia l’esecuzione del divieto di entrata e di
 
 transito di cui all’articolo 4.
 3 Il controllo al confine è di competenza dell’Amministrazione federale delle dogane.
-4 Su indicazione del Seco, le autorità competenti adottano i provvedimenti necessari
+4 Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro
+fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento
+di beni di lusso.
 
-al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di
-un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di beni di
-lusso.
 Art. 6
 
 Dichiarazioni obbligatorie
@@ -172,7 +175,7 @@ Dichiarazioni obbligatorie
 
 a conoscenza di risorse economiche presumibilmente rientranti nel campo
 d’applicazione del blocco di cui all’articolo 2 capoverso 1, lo dichiarano senza
-indugio al Seco.
+indugio alla SECO.
 2 Le dichiarazioni indicano i nomi dei beneficiari, l’oggetto e il valore degli averi e
 
 delle risorse economiche bloccati.
@@ -188,9 +191,9 @@ all’articolo 9 LEmb.
 viola l’articolo 6 della presente ordinanza è punito conformemente
 all’articolo 10 LEmb.
 
-3 Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dal Seco;
+3 Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla
 
-esso può ordinare sequestri o confische.
+SECO; esso può ordinare sequestri o confische.
 
 3
 
@@ -204,7 +207,7 @@ La presente ordinanza entra in vigore il 23 giugno 2005.
 
 Commercio con l'estero
 
-5
+6
 
 Frank Kakolele
 
@@ -237,7 +240,7 @@ Ituri
 DATE OF BIRTH/
 PLACE OF BIRTH
 
-Nuovo testo giusta il n. I dell’O del DFE del 24 gen. 2006 (RU 2006 389).
+Nuovo testo giusta il n. I dell’O del DFE del 20 feb. 2007 (RU 2007 511).
 
 FIRST NAME
 
@@ -286,7 +289,7 @@ DESIGNATION/JUSTIFICATION
 
 5
 
-Allegato5
+Allegato6
 (art. 2 cpv. 1 e 4 cpv. 1)
 
 946.231.12
@@ -297,71 +300,84 @@ FIRST NAME
 
 Kahwa Panga
 
-Douglas
+Iruta Douglas
 
 Sylvestre
 
-Dr Ignace
+Dr. Ignace
 
 LAST NAME
 
 MANDRO
 
-MPANO
+MPAMO
 
 MUDACUMURA
 
-MURWANASHA-YAKA
+MURWANASHYAKA
 
 946.231.12
 
 Ignace
 
+Douglas Iruta Mpamo
+
+Yves Khawa Panga
+Mandro
+Mpano
+
+Mandro Panga Kahwa
+
 Yves Andoul Karim
 
-Butera (Rwanda)
-14 May 1963
-
-20.08.1973
-
-Kawa Panga Mandro
 Kawa Mandro
 
-Bunia
-
-DATE OF BIRTH/
-PLACE OF BIRTH
+Kawa Panga Mandro
 
 Kawa Panga
 
 ALIAS
 
-International travel documents
-issued by German authorities in
-Mannheim, Germany:
-– No. A 0089711 (issued
-27 Nov. 2001 and valid until
-26 Nov. 2007)
-– No. A 0131463 (issued
-12 June 2003 and valid until
-26 Nov. 2007)
+Ngoma, Butare
+(Rwanda)
+
+14 May 1963,
+Butera (Rwanda)
+
+29 December
+1965, Goma,
+DRC (formerly
+Zaire)
+
+28 December
+1965, Bashali,
+Masisi
+
+20 August 1973,
+Bunia
+
+DATE OF BIRTH/
+PLACE OF BIRTH
 
 Resident in Germany
 
 Known as:
-«Radja”
+«Radja»
 «Mupenzi Bernard»
 «General Major Mupenzi»
 Rwandan
 
 Rwandan
 
+Address:
+Bld Kanyamuhanga 52, Goma
+
 Based in Goma
 
 Congolese
 
 Known as:
-«Chief Kahwa”
+«Chief Kahwa»
 «Kawa»
 
 Congolese
@@ -374,15 +390,16 @@ the armed groups and militias
 referred to in paragraph 20 of
 Res. 1493 (2003).
 
-Manager of the Compagnie
-Aérienne des Grands Lacs and
-of Great Lakes Business
-Company.
 FDLR Commander on the
 ground. The FDLR is one of
 the armed groups and militias
 referred to in paragraph 20 of
 Res. 1493 (2003).
+
+Owner/Manager of the
+Compagnie Aérienne des
+Grands Lacs and of Great
+Lakes Business Company.
 
 Ex-President of PUSIC, one
 of the armed groups and
@@ -401,8 +418,7 @@ Jules
 
 Matthieu, Cui
 
-Floribert
-Ngabu
+Floribert Ngabu
 
 Laurent
 
@@ -422,17 +438,18 @@ NYAKUNI
 
 Provvedimenti nei confronti del Congo
 
+Laurent Nkunda Batware
+
 Laurent Nkunda Mahoro
 Batware
 
 Laurent Nkundabatware
+2 February 1967
 
-North Kivu/
-Rutshuru
+Ugandan
 
 Known as:
 «General Nkunda»
-Ugandan
 
 Currently unlocated. Sightings
 in Rwanda and Goma.
@@ -454,15 +471,17 @@ PASSPORT/IDENTIFYING
 INFORMATION
 
 Floribert Ndjabu
-06.02.1967
+6 February
+1967, North
+Kivu/Rutshuru
 
 South Kivu
 
 DATE OF BIRTH/
 PLACE OF BIRTH
 
-Arrested and placed under
-house arrest in Kinshasa since
+Arrested and placed under house
+arrest in Kinshasa since
 March 2005.
 
 Floribert Njabu
@@ -475,12 +494,21 @@ Jules Mutebusi
 
 ALIAS
 
+Founder, National Congress
+for the People’s Defense,
+2006; Senior Officer, Rally
+for Congolese Democracy-Goma (RCD-G),
+1998-2006; Officer Rwandan
+Patriotic Front (RPF),
+1992-1998.
 Trade partnership with
 Commandant Jérôme.
 
 Former RCD-G General.
 Joined forces with other
 elements of former RCD-G.
+
+7
 
 FNI Chief of Staff and former
 Chief of Staff of the FRPI, one
@@ -501,8 +529,6 @@ with other elements of former
 RCD-G.
 
 DESIGNATION/JUSTIFICATION
-
-7
 
 946.231.12
 
@@ -540,26 +566,25 @@ ALIAS
 Goma, North
 Kivu
 
-Known as:
-«Omari»
-«Mr Omari»
-Congolese
+6 June 1949,
+Ariwara, DRC
 
-06.06.1949
+DATE OF BIRTH/
+PLACE OF BIRTH
 
 Known as:
 «Terminator»
 «Major»
 
+Known as:
+«Omari»
+«Mr Omari»
+Congolese
+
 Congolese
 
 PASSPORT/IDENTIFYING
 INFORMATION
-
-Ariwara, DRC
-
-DATE OF BIRTH/
-PLACE OF BIRTH
 
 UPC/L military commander.
 The UPC/L is one of the
@@ -567,8 +592,8 @@ armed groups and militias
 referred to in paragraph 20 of
 Res. 1493 (2003).
 
-President of FEC in
-Aru territory.
+President of FEC in Aru
+territory.
 
 DESIGNATION/JUSTIFICATION
 

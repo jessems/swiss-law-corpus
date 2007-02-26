@@ -4,16 +4,18 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Verordnung vom 22. Juni 2005 über Massnahmen gegenüber der Demokratischen Republik Kongo"
 lang: "de"
-version: "2006-02-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20060214/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20060214-de-pdf-a.pdf"
+version: "2007-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20070227/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20070227-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-946.231.12
 Verordnung
-über Massnahmen gegenüber der Demokratischen
-Republik Kongo
-vom 22. Juni 2005 (Stand am 14. Februar 2006)
+über Massnahmen gegenüber der
+Demokratischen Republik Kongo
+
+946.231.12
+
+vom 22. Juni 2005 (Stand am 27. Februar 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -35,10 +37,10 @@ Demokratischen Republik Kongo sind verboten.
 Unterstützung, einschliesslich Finanzierung und finanzieller Unterstützung, im
 Zusammenhang mit der Lieferung, der Herstellung, dem Unterhalt oder der Verwendung von Rüstungsgütern nach Absatz 1 sowie mit militärischen Aktivitäten in
 der Demokratischen Republik Kongo sind verboten.
-3 Das Staatssekretariat für Wirtschaft (seco) kann nach Rücksprache mit den zustän-
+3 Das
 
-digen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten
-(EDA) Ausnahmen von den Verboten der Absätze 1 und 2 bewilligen:
+Staatssekretariat für Wirtschaft (SECO) kann nach Rücksprache mit den
+zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) Ausnahmen von den Verboten der Absätze 1 und 2 bewilligen:
 a.
 
 zur ausschliesslichen Verwendung durch die Mission der Vereinten Nationen in der Demokratischen Republik Kongo (MONUC);
@@ -85,9 +87,11 @@ befinden, sind gesperrt.
 
 nehmen und Organisationen Gelder zu überweisen oder Gelder und wirtschaftliche
 Ressourcen sonstwie direkt oder indirekt zur Verfügung zu stellen.
-3 Ausnahmsweise kann das seco nach Rücksprache mit den zuständigen Stellen des
+3 Ausnahmsweise kann das SECO nach Rücksprache mit den zuständigen Stellen
 
-EDA und des Eidgenössischen Finanzdepartements Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen zur Wahrung schweizerischer Interessen oder zur Vermeidung von Härtefällen bewilligen.
+des EDA und des Eidgenössischen Finanzdepartements Zahlungen aus gesperrten
+Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter
+wirtschaftlicher Ressourcen zur Wahrung schweizerischer Interessen oder zur Vermeidung von Härtefällen bewilligen.
 Art. 3
 
 Begriffsbestimmungen
@@ -150,17 +154,17 @@ Art. 5
 
 Kontrolle und Vollzug
 
-1 Das seco überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 1
+1 Das SECO überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 1
 
 und 2.
 2 Das Bundesamt für Migration überwacht den Vollzug des Ein- und Durchreise-
 
 verbots nach Artikel 4.
 3 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
-4 Die zuständigen Behörden ergreifen auf Anweisung des seco die für die Sperrung
+4 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sper-
 
-wirtschaftlicher Ressourcen notwendigen Massnahmen, zum Beispiel die Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung
-von Luxusgütern.
+rung wirtschaftlicher Ressourcen notwendigen Massnahmen, zum Beispiel die
+Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
 Art. 6
 
 Meldepflichten
@@ -168,7 +172,7 @@ Meldepflichten
 1 Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaft-
 
 lichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung
-nach Artikel 2 Absatz 1 fallen, müssen dies dem seco unverzüglich melden.
+nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
 
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
@@ -178,9 +182,9 @@ Strafbestimmungen
 
 1 Wer gegen Artikel 1, 2 oder 4 verstösst, wird nach Artikel 9 EmbG bestraft.
 2 Wer gegen Artikel 6 verstösst, wird nach Artikel 10 EmbG bestraft.
-3 Verstösse nach den Artikeln 9 und 10 EmbG werden vom seco verfolgt und beur-
+3 Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und
 
-teilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
+beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
 3. Abschnitt: Inkrafttreten
 Art. 8
@@ -223,7 +227,7 @@ Ituri
 DATE OF BIRTH/
 PLACE OF BIRTH
 
-Fassung gemäss Ziff. I der V des EVD vom 24. Jan. 2006 (AS 2006 389).
+Fassung gemäss Ziff. I der V des EVD vom 20. Febr. 2007 (AS 2007 511).
 
 FIRST NAME
 
@@ -282,39 +286,37 @@ FIRST NAME
 
 Kahwa Panga
 
-Douglas
+Iruta Douglas
 
 Sylvestre
 
-Dr Ignace
+Dr. Ignace
 
 LAST NAME
 
 MANDRO
 
-MPANO
+MPAMO
 
 MUDACUMURA
 
-MURWANASHAYAKA
+MURWANASHYAKA
 
 Ignace
 
+Douglas Iruta Mpamo
+
+Yves Khawa Panga
+Mandro
+Mpano
+
+Mandro Panga Kahwa
+
 Yves Andoul Karim
 
-Butera
-(Rwanda)
-14 May 1963
-
-20.08.1973
-
-Kawa Panga Mandro
 Kawa Mandro
 
-Bunia
-
-DATE OF BIRTH/
-PLACE OF BIRTH
+Kawa Panga Mandro
 
 Kawa Panga
 
@@ -322,15 +324,27 @@ ALIAS
 
 Massnahmen gegenüber der Demokratischen Republik Kongo
 
-International travel documents
-issued by German authorities in
-Mannheim, Germany:
-– No. A 0089711 (issued
-27 Nov. 2001 and valid until
-26 Nov. 2007)
-– No. A 0131463 (issued
-12 June 2003 and valid until
-26 Nov. 2007)
+Ngoma, Butare
+(Rwanda)
+
+14 May 1963,
+Butera
+(Rwanda)
+
+29 December
+1965, Goma,
+DRC (formerly
+Zaire)
+
+28 December
+1965, Bashali,
+Masisi
+
+20 August 1973,
+Bunia
+
+DATE OF BIRTH/
+PLACE OF BIRTH
 
 Resident in Germany
 
@@ -341,6 +355,9 @@ Known as:
 Rwandan
 
 Rwandan
+
+Address:
+Bld Kanyamuhanga 52, Goma
 
 Based in Goma
 
@@ -360,15 +377,16 @@ the armed groups and militias
 referred to in paragraph 20 of
 Res. 1493 (2003).
 
-Manager of the Compagnie
-Aérienne des Grands Lacs
-and of Great Lakes Business
-Company.
 FDLR Commander on the
 ground. The FDLR is one of
 the armed groups and militias
 referred to in paragraph 20 of
 Res. 1493 (2003).
+
+Owner/Manager of the
+Compagnie Aérienne des
+Grands Lacs and of Great
+Lakes Business Company.
 
 Ex-President of PUSIC, one
 of the armed groups and
@@ -409,17 +427,18 @@ NYAKUNI
 
 Aussenhandel
 
+Laurent Nkunda Batware
+
 Laurent Nkunda Mahoro
 Batware
 
 Laurent Nkundabatware
+2 February 1967
 
-North Kivu/
-Rutshuru
+Ugandan
 
 Known as:
 «General Nkunda»
-Ugandan
 
 Currently unlocated. Sightings
 in Rwanda and Goma.
@@ -441,15 +460,17 @@ PASSPORT/IDENTIFYING
 INFORMATION
 
 Floribert Ndjabu
-06.02.1967
+6 February
+1967, North
+Kivu/Rutshuru
 
 South Kivu
 
 DATE OF BIRTH/
 PLACE OF BIRTH
 
-Arrested and placed under house
-arrest in Kinshasa since
+Arrested and placed under
+house arrest in Kinshasa since
 March 2005.
 
 Floribert Njabu
@@ -462,6 +483,12 @@ Jules Mutebusi
 
 ALIAS
 
+Founder, National Congress
+for the People’s Defense,
+2006; Senior Officer, Rally
+for Congolese DemocracyGoma (RCD-G), 1998-2006;
+Officer Rwandan Patriotic
+Front (RPF), 1992-1998.
 Trade partnership with
 Commandant Jérôme.
 
@@ -525,26 +552,25 @@ Massnahmen gegenüber der Demokratischen Republik Kongo
 Goma, North
 Kivu
 
-Known as:
-«Omari»
-«Mr Omari»
-Congolese
+6 June 1949,
+Ariwara, DRC
 
-06.06.1949
+DATE OF BIRTH/
+PLACE OF BIRTH
 
 Known as:
 «Terminator»
 «Major»
 
+Known as:
+«Omari»
+«Mr Omari»
+Congolese
+
 Congolese
 
 PASSPORT/IDENTIFYING
 INFORMATION
-
-Ariwara, DRC
-
-DATE OF BIRTH/
-PLACE OF BIRTH
 
 UPC/L military commander.
 The UPC/L is one of the
@@ -552,8 +578,8 @@ armed groups and militias
 referred to in paragraph 20 of
 Res. 1493 (2003).
 
-President of FEC in
-Aru territory.
+President of FEC in Aru
+territory.
 
 DESIGNATION/JUSTIFICATION
 
