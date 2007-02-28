@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "651"
 title: "Loi concernant la péréquation financière"
 lang: "fr"
-version: "2007-02-01"
-source: "https://www.lexfind.ch/tolv/48955/fr"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/48957/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9241"
 format: "pdf"
 ---
@@ -378,15 +378,29 @@ Etat
 Communes
 %
 
+1.
+1.1
+
+Action sociale
+Service dentaire scolaire25)
+
 60
+50
 
 40
+50
+
+2.
+
+Assurances sociales
 
 66,66 (deux tiers)
 
 33,33 (un tiers)
 
-3. Allocations familiales dans
+3.
+
+Allocations familiales dans
 l'agriculture après couverture
 par les contributions de
 l'agriculture
@@ -395,13 +409,17 @@ l'agriculture
 
 0
 
-4. Santé
+4.
+
+Santé
 
 100
 
 0
 
-5. Enseignement (dépenses dites
+5.
+
+Enseignement (dépenses dites
 générales selon les articles
 2)
 152 et 153 de la loi scolaire
@@ -414,15 +432,14 @@ de la loi scolaire)24)
 
 69
 
-6. Mesures en faveur des
+Mesures en faveur des
 demandeurs d'emploi
 
 50
 
 50
 
-1. Action sociale
-2. Assurances sociales
+6.
 
 Critère de
 répartition entre
@@ -432,7 +449,6 @@ Art. 31 La population résidante conformément aux données du Bureau
 cantonal de la statistique constitue le critère de répartition de l'ensemble des
 charges appartenant au système de péréquation financière indirecte entre les
 communes.
-
 7
 
 651
@@ -789,6 +805,9 @@ RSJU 917.14
 24)
 Nouvelle teneur selon le ch. l de la loi du 22 novembre 2006, en vigueur depuis le
 1er février 2007
+25)
+Nouvelle teneur selon le ch. l de la loi du 13 décembre 2006, en vigueur depuis le 1er mars
+2007
 18)
 
 15
