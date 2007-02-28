@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordinanza del 20 settembre 1999 sull'agevolazione doganale secondo l'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OAD"
 lang: "it"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20070201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20070201-it-pdf-a.pdf"
+version: "2007-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20070301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20070301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’agevolazione doganale secondo l’impiego
 631.146.31
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 20 settembre 1999 (Stato 27 febbraio 2007)
+del 20 settembre 1999 (Stato 1° marzo 2007)
 
 Il Dipartimento federale delle finanze,
 visto il decreto del Consiglio federale del 21 luglio 19421
@@ -169,8 +169,9 @@ del 16 mar. 2006 (RU 2006 1073), del 31 mar. 2006 (RU 2006 1257), del 19 apr. 20
 del 30 giu. 2006 (RU 2006 2859), del 31 lug. 2006 (RU 2006 3245), del 12 set. 2006
 (RU 2006 3923), del 28 set. 2006 (RU 2006 4129), del 31 ott. 2006 (RU 2006 4543),
 del 30 nov. 2006 (RU 2006 5349), del 12 dic. 2006 (RU 2006 5705), del 29 dic. 2006
-(RU 2007 223), del 29 gen. 2007 (RU 2007 279) e del 31 gen. 2007 (RU 2007 485).
-RS 632.10, Allegato.
+(RU 2007 223), del 29 gen. 2007 (RU 2007 279), del 31 gen. 2007 (RU 2007 485) e del
+28 feb. 2007 (RU 2007 731).
+RS 632.10 allegato.
 
 631.146.31
 
@@ -550,7 +551,7 @@ foraggiamento
 2.—
 1.85
 —.50
-4.50
+3.50
 
 —.60
 
@@ -641,7 +642,7 @@ favore
 Fr. / 100 kg
 peso lordo
 
-7.—
+6.—
 
 6.50
 
@@ -904,7 +905,7 @@ per il foraggiamento
 40.—
 
 10.—
-10.80
+11.40
 
 10.—
 10.—
@@ -1018,7 +1019,7 @@ peso lordo
 10.—
 esente
 
-—.15
+esente
 
 1.85
 
@@ -1877,11 +1878,11 @@ dei loro esteri e di acido
 gluconico
 per la raffinazione
 
-22.29
+20.43
 
 per usi tecnici
 
-4.94
+4.53
 
 utilizzato come sostanza
 nutritiva per i batteri
@@ -1891,7 +1892,7 @@ per la fabbricazione di
 corn flakes e prodotti
 simili
 
-––.70
+––.64
 
 per l’ulteriore
 lavorazione industriale
@@ -1902,7 +1903,7 @@ lavorazione industriale
 
 3.—
 
-31.68
+29.04
 
 6.—
 
