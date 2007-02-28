@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
 title: "Bundesgesetz vom 18. Dezember 1987 über das Internationale Privatrecht (IPRG)"
 short: "IPRG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1776_1776_1776-20070101-de-pdf-a.pdf"
+version: "2007-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20070301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1776_1776_1776-20070301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 291
 
 (IPRG)
-vom 18. Dezember 1987 (Stand am 18. April 2006)
+vom 18. Dezember 1987 (Stand am 20. Februar 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Zuständigkeit des Bundes in auswärtigen Angelegenheiten1
@@ -499,7 +499,7 @@ in der Schweiz entschieden worden ist oder dass er in einem
 Drittstaat früher entschieden worden ist und dieser Entscheid
 in der Schweiz anerkannt werden kann.
 
-3 Im übrigen darf die Entscheidung in der Sache selbst nicht nach-
+3 Im Übrigen darf die Entscheidung in der Sache selbst nicht nach-
 
 geprüft werden.
 Art. 28
@@ -870,7 +870,7 @@ b. Modalitäten
 
 1 Die Rechtswahl muss schriftlich vereinbart sein oder sich eindeutig
 
-aus dem Ehevertrag ergeben. Im übrigen untersteht sie dem gewählten Recht.
+aus dem Ehevertrag ergeben. Im Übrigen untersteht sie dem gewählten Recht.
 2 Die
 
 Rechtswahl kann jederzeit getroffen oder geändert werden.
@@ -1441,10 +1441,9 @@ Schutz Minderjähriger (Art. 85) und das Erbrecht (Art. 96) sind vorbehalten.
 5. Kapitel:
 Vormundschaft und andere Schutzmassnahmen
 Art. 85
-1 Für den Schutz von Minderjährigen gilt in bezug auf die Zuständig-
+1 Für den Schutz von Minderjährigen gilt in Bezug auf die Zustän-
 
-keit der schweizerischen Gerichte oder Behörden, das anwendbare
-Recht und die Anerkennung ausländischer Entscheidungen oder
+digkeit der schweizerischen Gerichte oder Behörden, das anwendbare Recht und die Anerkennung ausländischer Entscheidungen oder
 Massnahmen das Haager Übereinkommen vom 5. Oktober 196114
 über die Zuständigkeit der Behörden und das anzuwendende Recht
 auf dem Gebiet des Schutzes von Minderjährigen.
@@ -1973,8 +1972,7 @@ a. Rechtswahl
 1 Der Vertrag untersteht dem von den Parteien gewählten Recht.
 2 Die Rechtswahl muss ausdrücklich sein oder sich eindeutig aus
 
-dem Vertrag oder aus den Umständen ergeben. Im übrigen untersteht
-sie dem gewählten Recht.
+dem Vertrag oder aus den Umständen ergeben. Im Übrigen untersteht sie dem gewählten Recht.
 3 Die
 
 Rechtswahl kann jederzeit getroffen oder geändert werden.
@@ -2382,10 +2380,12 @@ des Staates, in dem das Grundstück liegt, oder dem Recht des Staates, in dem de
 
 f. Persönlichkeitsverletzung
 
-1 Ansprüche aus Verletzung der Persönlichkeit durch Medien, insbe-
+1 Ansprüche aus Verletzung der Persönlichkeit durch Medien, ins-
 
 Art. 139
-sondere durch Presse, Radio, Fernsehen oder durch andere Informationsmittel in der Öffentlichkeit unterstehen nach Wahl des Geschädigten:
+besondere durch Presse, Radio, Fernsehen oder durch andere
+Informationsmittel in der Öffentlichkeit unterstehen nach Wahl des
+Geschädigten:
 a.
 
 dem Recht des Staates, in dem der Geschädigte seinen
@@ -3316,7 +3316,7 @@ III. Schiedsvereinbarung
 
 Telefax oder in einer anderen Form der Übermittlung zu erfolgen,
 die den Nachweis der Vereinbarung durch Text ermöglicht.
-2 Die Schiedsvereinbarung ist im übrigen gültig, wenn sie dem von
+2 Die Schiedsvereinbarung ist im Übrigen gültig, wenn sie dem von
 
 den Parteien gewählten, dem auf die Streitsache, insbesondere dem
 auf den Hauptvertrag anwendbaren oder dem schweizerischen Recht
@@ -3443,6 +3443,11 @@ VII. Zuständigkeit
 1 Das Schiedsgericht entscheidet selbst über seine Zuständigkeit.
 
 Art. 186
+1bis Es entscheidet über seine Zuständigkeit ungeachtet einer bereits
+vor einem staatlichen Gericht oder einem anderen Schiedsgericht
+hängigen Klage über denselben Gegenstand zwischen denselben
+Parteien, es sei denn, dass beachtenswerte Gründe ein Aussetzen des
+Verfahrens erfordern.49
 2 Die Einrede der Unzuständigkeit ist vor der Einlassung auf die
 
 Hauptsache zu erheben.
@@ -3463,17 +3468,11 @@ dem Recht, mit dem die Streitsache am engsten zusammenhängt.
 2 Die Parteien können das Schiedsgericht ermächtigen, nach Billig-
 
 keit zu entscheiden.
-Art. 188
-2. Teilentscheid
 
-Haben die Parteien nichts anderes vereinbart, so kann das Schiedsgericht Teilentscheide treffen.
+49
 
-3. Schiedsentscheid
-
-1 Der Entscheid ergeht nach dem Verfahren und in der Form, welche
-
-Art. 189
-die Parteien vereinbart haben.
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (Schiedsgerichtsbarkeit.
+Zuständigkeit), in Kraft seit 1. März 2007 (AS 2007 387 388; BBl 2006 4677 4691).
 
 53
 
@@ -3481,6 +3480,17 @@ die Parteien vereinbart haben.
 
 Internationales Privatrecht
 
+Art. 188
+2. Teilentscheid
+
+Haben die Parteien nichts anderes vereinbart, so kann das Schiedsgericht Teilentscheide treffen.
+Art. 189
+
+3. Schiedsentscheid
+
+1 Der Entscheid ergeht nach dem Verfahren und in der Form, welche
+
+die Parteien vereinbart haben.
 2 Fehlt eine solche Vereinbarung, so wird er mit Stimmenmehrheit
 
 gefällt oder, falls sich keine Stimmenmehrheit ergibt, durch den Präsidenten des Schiedsgerichts. Der Entscheid ist schriftlich abzufassen, zu begründen, zu datieren und zu unterzeichnen. Es genügt die
@@ -3520,11 +3530,18 @@ wenn der Entscheid mit dem Ordre public unvereinbar ist.
 
 genannten Gründen angefochten werden; die Beschwerdefrist
 beginnt mit der Zustellung des Vorentscheides.
-Art. 19149
+
+54
+
+291
+
+Bundesgesetz
+
+Art. 19150
 2. Beschwerdeinstanz
 
 Einzige Beschwerdeinstanz ist das schweizerische Bundesgericht.
-Das Verfahren richtet sich nach Artikel 77 des Bundesgerichtsgesetzes vom 17. Juni 200550.
+Das Verfahren richtet sich nach Artikel 77 des Bundesgerichtsgesetzes vom 17. Juni 200551.
 
 X. Verzicht auf
 Rechtsmittel
@@ -3538,22 +3555,8 @@ Anfechtungsgründe gemäss Artikel 190 Absatz 2 ausschliessen.
 
 die Parteien eine Anfechtung der Entscheide vollständig
 ausgeschlossen und sollen die Entscheide in der Schweiz vollstreckt
-
-49
-50
-
-54
-
-Fassung gemäss Anhang Ziff. 8 des Bundesgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.110).
-SR 173.110
-
-291
-
-Bundesgesetz
-
 werden, so gilt das New Yorker Übereinkommen vom 10. Juni
-195851 über die Anerkennung und Vollstreckung ausländischer
+195852 über die Anerkennung und Vollstreckung ausländischer
 Schiedssprüche sinngemäss.
 Art. 193
 XI. Vollstreckbarkeitsbescheinigung
@@ -3573,8 +3576,25 @@ Art. 194
 XII. Ausländische
 Schiedssprüche
 
-Für die Anerkennung und Vollstreckung ausländischer Schiedssprüche gilt das New Yorker Übereinkommen vom 10. Juni 195852 über
+50
+51
+52
+53
+
+Für die Anerkennung und Vollstreckung ausländischer Schiedssprüche gilt das New Yorker Übereinkommen vom 10. Juni 195853 über
 die Anerkennung und Vollstreckung ausländischer Schiedssprüche.
+
+Fassung gemäss Anhang Ziff. 8 des Bundesgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.110).
+SR 173.110
+SR 0.277.12
+SR 0.277.12
+
+55
+
+291
+
+Internationales Privatrecht
 
 13. Kapitel: Schlussbestimmungen
 1. Abschnitt:
@@ -3594,18 +3614,6 @@ gen, die vor Inkrafttreten dieses Gesetzes entstanden und abgeschlossen sind, be
 
 gen, die vor Inkrafttreten dieses Gesetzes entstanden, aber auf Dauer
 angelegt sind, beurteilen sich nach bisherigem Recht. Mit dem
-51
-52
-
-SR 0.277.12
-SR 0.277.12
-
-55
-
-291
-
-Internationales Privatrecht
-
 Inkrafttreten dieses Gesetzes richtet sich die Wirkung nach neuem
 Recht.
 Art. 197
@@ -3626,11 +3634,17 @@ Art. 198
 2. Anwendbares
 Recht
 
+56
+
 Für Klagen oder Begehren, die beim Inkrafttreten dieses Gesetzes in
 erster Instanz hängig sind, bestimmt sich das anwendbare Recht nach
 diesem Gesetz.
-Art. 199
 
+291
+
+Bundesgesetz
+
+Art. 199
 3. Anerkennung
 und Vollstreckung
 ausländischer
@@ -3645,17 +3659,17 @@ Art. 200
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 198953
+Datum des Inkrafttretens: 1. Januar 198954
 
-53
-
-56
+54
 
 BRB vom 27. Okt. 1988 (AS 1988 1831)
 
+57
+
 291
 
-Bundesgesetz
+Internationales Privatrecht
 
 Anhang
 
@@ -3663,20 +3677,22 @@ Aufhebung und Änderung des geltenden Bundesrechts
 I. Aufhebung des geltenden Bundesrechts
 Es werden aufgehoben:
 
-54
 55
 56
 57
 58
 59
+60
+
+58
 
 a.
 
-das Bundesgesetz vom 25. Juni 189154 betreffend die zivilrechtlichen Verhältnisse der Niedergelassenen und Aufenthalter;
+das Bundesgesetz vom 25. Juni 189155 betreffend die zivilrechtlichen Verhältnisse der Niedergelassenen und Aufenthalter;
 
 b.
 
-Artikel 418b Absatz 2 des Obligationenrechts55;
+Artikel 418b Absatz 2 des Obligationenrechts56;
 
 c.
 
@@ -3684,21 +3700,21 @@ Artikel 14 der Schluss- und Übergangsbestimmungen zum Obligationenrecht;
 
 d.
 
-Artikel 85 des Strassenverkehrsgesetzes vom 19. Dezember 195856;
+Artikel 85 des Strassenverkehrsgesetzes vom 19. Dezember 195857;
 
 e.
 
-Artikel 30 des Bundesgesetzes vom 26. September 189057 betreffend den
+Artikel 30 des Bundesgesetzes vom 26. September 189058 betreffend den
 Schutz der Fabrik- und Handelsmarken, der Auszeichnungen;
 
 f.
 
-Artikel 14 Absatz 3 des Bundesgesetzes vom 30. März 190058 betreffend die
+Artikel 14 Absatz 3 des Bundesgesetzes vom 30. März 190059 betreffend die
 gewerblichen Muster und Modelle;
 
 g.
 
-Artikel 41 Absatz 2 des Bundesgesetzes vom 20. März 197559 über den
+Artikel 41 Absatz 2 des Bundesgesetzes vom 20. März 197560 über den
 Schutz von Pflanzenzüchtungen.
 
 [BS 2 737; AS 1972 2819 Ziff. II 1, 1977 237 Ziff. II 1, 1986 122 Ziff. II 1]
@@ -3710,14 +3726,12 @@ AS 1993 274 Art. 74]
 1995 1784 5050 Anhang Ziff. 3. AS 2002 1456 Anhang Ziff. 1]
 SR 232.16
 
-57
+Bundesgesetz
 
 291
 
-Internationales Privatrecht
-
 II. Änderung des geltenden Bundesrechts
-1. Bundesrechtspflegegesetz vom 16. Dezember 194360
+1. Bundesrechtspflegegesetz vom 16. Dezember 194361
 Art. 43 Randtitel und Abs. 1
 ...
 Art. 43a
@@ -3735,9 +3749,7 @@ Art. 60 Abs. 1 Bst. c
 Art. 61 Abs. 1
 ...
 
-60
-
-58
+61
 
 [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
@@ -3753,33 +3765,29 @@ Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029 Art. 11 Abs. 2, 2002 8
 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985 Anhang Ziff. II 1 4719
 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]
 
-Bundesgesetz
+59
 
 291
+
+Internationales Privatrecht
 
 Art. 68 Abs. 1 und 1bis
 ...
 Art. 85 Bst. c
 ...
 
-2. Bundesgesetz vom 25. Juni 195461 betreffend die Erfindungspatente
+2. Bundesgesetz vom 25. Juni 195462 betreffend die Erfindungspatente
 Art. 75 Abs. 1 Bst. b
 ...
 
-3. Bundeszivilprozess vom 4. Dezember 194762
+3. Bundeszivilprozess vom 4. Dezember 194763
 Art. 2 Abs. 2
 ...
 
-61
 62
-
-SR 232.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
-SR 273. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
-
-59
-
-291
+63
 
 60
 
-Internationales Privatrecht
+SR 232.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
+SR 273. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
