@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.1.1"
 title: "Gesetz über die Handänderungs- und Grundpfandrechtssteuern"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/25889/de"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/25891/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5697"
 format: "pdf"
 ---
@@ -238,20 +238,17 @@ l) Grundstücksübertragungen
 im
 Zusammenhang
 mit
-Bodenverbesserungen, die vom Meliorationsamt oder vom Amt für
-Wald,
-Wild
-und
-Fischerei
-visiert
-wurden,
-sowie
-Eigentumsübertragungen im Zusammenhang mit katastertechnisch
-bedingten Grenzbereinigungen von geringer Bedeutung;
+Bodenverbesserungen, die vom für die Bodenverbesserungen
+zuständigen Amt 1) oder vom Amt für Wald, Wild und Fischerei visiert
+wurden, sowie Eigentumsübertragungen im Zusammenhang mit
+katastertechnisch bedingten Grenzbereinigungen von geringer
+Bedeutung;
 m) die in anderen gesetzlichen Bestimmungen ausdrücklich vorgesehenen
 Fälle.
 2 Die Stellung der eingetragenen Partner entspricht derjenigen der
 Ehegatten.
+1) Heute: Amt für Landwirtschaft.
+
 Art. 10
 2. Grundpfandrechte
 Von den Grundpfandrechtssteuern sind befreit:
@@ -267,16 +264,17 @@ sofern das ursprüngliche Pfandrecht auf einem im Kanton gelegenen
 Grundstück errichtet wurde;
 d) die in anderen gesetzlichen Bestimmungen ausdrücklich vorgesehenen
 Fälle.
-Art. 11
-VIII. Schuldner
-1 Die Steuern und Zusatzabgaben schulden:
-a) der Erwerber bei Grundstücksübertragungen;
+
 5
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
 635.1.1
 
+Art. 11
+VIII. Schuldner
+1 Die Steuern und Zusatzabgaben schulden:
+a) der Erwerber bei Grundstücksübertragungen;
 b) die am Tausch beteiligten Parteien; bei einem Aufpreis die Partei, die
 diesen schuldet;
 c) der Begünstigte bei der Begründung beschränkter dinglicher Rechte
