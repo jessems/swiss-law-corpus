@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.16"
 title: "Beschluss über die Kantonsbeiträge an die Bodenverbesserungen"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/19762/fr"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/19763/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4570"
 format: "pdf"
 ---
@@ -58,9 +58,9 @@ l’environnement et des animaux ainsi qu’à l’aménagement du territoire.
 que dans les limites des crédits budgétaires approuvés par le Grand
 Conseil.
 3 Lorsque les crédits disponibles ne suffisent pas à couvrir toutes les
-demandes de subventions, le Service des améliorations foncières établit un
-ordre de priorités, qui s’applique aux demandes pendantes et à celles qui
-seront déposées ultérieurement.
+demandes de subventions, le Service de l’agriculture établit un ordre de
+priorités, qui s’applique aux demandes pendantes et à celles qui seront
+déposées ultérieurement.
 Art. 3
 1 Les taux et les montants forfaitaires fixés dans le présent arrêté peuvent
 être modifiés pour être adaptés aux subventions fédérales et pour tenir
@@ -79,15 +79,25 @@ dépassera cependant pas les taux maximaux prévus dans le présent arrêté.
 2 Le montant forfaitaire est réduit lorsque l’exécution diffère sensiblement
 du projet et de la description des travaux et qu’il en résulte une diminution
 du coût.
-Art. 5
-La législation fédérale relative aux contributions aux améliorations
-structurelles dans l’agriculture est applicable par analogie à toutes les
+
 2
 
 917.16
 
 Améliorations foncières, subventions cantonales – A
 
+Art. 4a
+1 La Direction des institutions, de l’agriculture et des forêts peut déléguer
+au Service de l’agriculture la compétence de statuer sur les subventions
+lorsque leur montant n’excède pas 50 000 francs.
+2 Les demandes de subventions sont soumises pour préavis à la
+Commission pour l’amélioration des structures en agriculture si le montant
+de la subvention est supérieur à 150 000 francs ou, lorsque plusieurs aides
+peuvent être octroyées pour le même objet (aide combinée), si le montant
+global excède 250 000 francs.
+Art. 5
+La législation fédérale relative aux contributions aux améliorations
+structurelles dans l’agriculture est applicable par analogie à toutes les
 questions concernant l’octroi de subventions qui ne sont pas réglées par le
 présent arrêté.
 CHAPITRE 2
@@ -114,45 +124,71 @@ Un supplément maximal de 3 points de pourcentage peut être attribué
 exceptionnellement, notamment si le financement de l’entreprise
 représente une charge extraordinaire par rapport à la région considérée.
 Avant de se prononcer, le Conseil d’Etat prend l’avis de la
-Commission consultative en matière d’améliorations foncières.
+Commission pour l’amélioration des structures en agriculture.
 
 * Abréviations : Pl signifie « plaine », Pc signifie « préalpine des collines » et
 M signifie « montagne ».
 
 b) Constructions rurales
-1. Bâtiments d’exploitation, bâtiments alpestres et leurs annexes :
-– bâtiments des exploitations en région Pc et M 1 à 4 :
-• forfait de 90 % du forfait fédéral
-– bâtiments des exploitations en région Pl :
-• forfait de 60 % du forfait fédéral prévu en région Pc
-2. Ouvrages servant au stockage des engrais de ferme :
-– ouvrages des exploitations en région Pc et M1 à 4 :
-• forfait égal au forfait fédéral
-– ouvrages des exploitations en région Pl :
-• forfait de 80 % du forfait prévu en région Pc
-– ouvrages des porcheries des fromageries villageoises ou liées à
-celles-ci en vue de mettre en valeur les sous-produits de
+– en région Pc et M1 à M4 : forfait de 90 % du forfait fédéral ;
 3
 
 917.16
 
 Améliorations foncières, subventions cantonales – A
 
-fabrication ainsi qu’ouvrages des communes des classes 3 à 6 et
-des autres collectivités de droit public :
-• forfait de 80 % du forfait prévu pour les ouvrages des
-exploitations situées dans la même région
-Pour les ouvrages groupant les engrais de ferme d’au moins deux
-exploitations, il est accordé un supplément maximal de 10 %.
-Pour ceux qui sont réalisés sans l’aide de subventions fédérales, le
-canton assure la part de la Confédération.
-Pour les fosses sans dalle supérieure, les montants forfaitaires sont
-réduits de 20 %.
-3. Bâtiments et équipements communautaires destinés à la
-transformation et au stockage de produits agricoles régionaux en
-région M1 à M4 :
-• taux de 10 %, mais au plus 50 000 francs par entreprises.
+– en région Pl : forfait de 60 % du forfait fédéral prévu en région Pc.
 c) Chemins :
+Régions
+Pc + M1
+
+M2 à 4
+
+–
+
+27 %
+
+32 %
+
+4%
+5%
+6%
+7%
+8%
+9%
+
+10 %
+12 %
+14 %
+15 %
+17 %
+19 %
+
+13 %
+14 %
+16 %
+18 %
+20 %
+22 %
+
+12 %
+
+21 %
+
+23 %
+
+25 %
+
+35 %
+
+40 %
+
+18 %
+
+21 %
+
+23 %
+
 Pl
 
 1. Chemins d’alpage
@@ -174,79 +210,34 @@ Classe 5
 Classe 6
 – lorsque le maître de
 l’ouvrage est un seul ou
-
-–
-
-–
-–
-–
-–
-–
-–
-
-Régions
-Pc + M1
-
-M2 à 4
-
-27 %
-
-32 %
-
-10 %
-12 %
-14 %
-15 %
-17 %
-19 %
-
-13 %
-14 %
-16 %
-18 %
-20 %
-22 %
-
-4
-
-917.16
-
-Améliorations foncières, subventions cantonales – A
-
 plusieurs propriétaires
-constitués ou non en syndicat
-–
-–
+constitués ou non en
+syndicat
 3. Chemins d’alpage et chemins
 d’accès à des fermes réalisés
 dans des circonstances
 exceptionnelles (coûts très
-élevés et moyens financiers très
-faibles du maître de l’ouvrage) 25 %
-4. Chemins d’exploitation
-construits dans le cadre d’un
+élevés et moyens financiers
+très faibles du maître de
+l’ouvrage)
+4. Chemins d’exploitation avec
 groupement volontaire de
-parcelles
-18 %
+parcelles ou sans groupement
+lorsque celui-ci n’est pas
+nécessaire
 
-21 %
+4
 
-23 %
+Améliorations foncières, subventions cantonales – A
 
-35 %
-
-40 %
-
-21 %
-
-23 %
+917.16
 
 d) Projet d’entreprise à buts multiples
 • Taux de 75 %
 Le taux de 75 % est un taux maximal qui tient compte de l’aide
 accordée sur la base d’autres dispositions légales fédérales ou
 cantonales.
-e) Autres entreprises d’améliorations foncières reconnues par la
+e) Autres entreprises d’améliorations structurelles reconnues par la
 Confédération et ne figurant pas sous les lettres a à d
 • Taux de 70 % du taux fédéral, arrondi au pour-cent supérieur
 Toutefois, pour les adductions d’eau bénéficiant d’une autre
@@ -265,14 +256,7 @@ syndicat d’améliorations foncières ou par une ou plusieurs communes et
 dont le devis des coûts subventionnables ou le montant de la subvention
 n’atteint pas respectivement 30 000 francs ou 8000 francs ne sont pas
 subventionnées.
-5
-
-Améliorations foncières, subventions cantonales – A
-
-917.16
-
 2 Toutefois, pour les constructions rurales il n’est pas versé de subvention
-
 lorsque le montant de celle-ci est inférieur à 8000 francs.
 CHAPITRE 3
 Fonds des améliorations foncières
@@ -280,6 +264,13 @@ Art. 8
 Les entreprises d’améliorations foncières énumérées ci-après peuvent être
 subventionnées avec le Fonds des améliorations foncières, jusqu’à
 concurrence des taux et des montants forfaitaires suivants :
+
+5
+
+Améliorations foncières, subventions cantonales – A
+
+917.16
+
 a) les études dans le domaine du génie rural et des bâtiments ruraux ainsi
 que l’application de techniques nouvelles dans ce domaine : jusqu’à un
 taux de 30 % ;
@@ -306,13 +297,6 @@ améliorations foncières.
 2 Toutefois, pour les entreprises figurant à l’article 8 let. b, qui concernent
 des constructions rurales, il n’est pas versé de subvention lorsque le
 montant de celle-ci est inférieur à 8000 francs.
-
-6
-
-Améliorations foncières, subventions cantonales – A
-
-917.16
-
 CHAPITRE 4
 Dispositions finales
 Art. 10
@@ -321,6 +305,12 @@ Art. 11
 Sont abrogés :
 a) l’arrêté du 4 février 1986 fixant le barème des subventions cantonales
 en faveur d’améliorations foncières (RSF 917.14) ;
+6
+
+Améliorations foncières, subventions cantonales – A
+
+917.16
+
 b) l’arrêté du 27 février 1979 concernant l’utilisation du Fonds des
 améliorations foncières (RSF 917.21).
 Art. 12
