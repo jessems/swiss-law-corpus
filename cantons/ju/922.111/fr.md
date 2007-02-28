@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "922.111"
-title: "Ordonnance portant exécution de la loi du 26 octobre 1978 sur la chasse et la protection du gibier et des oiseaux"
+title: "Ordonnance sur la chasse et la protection de la faune sauvage"
 lang: "fr"
-version: "1979-01-01"
-source: "https://www.lexfind.ch/tolv/46415/fr"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/46422/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8699"
 format: "pdf"
 ---
@@ -12,1105 +12,1153 @@ format: "pdf"
 922.111
 
 Ordonnance
-portant exécution de la loi du 26 octobre 1978 sur la
-chasse et la protection du gibier et des oiseaux1)
-du 6 décembre 1978
+sur la chasse et la protection de la faune sauvage
+du 6 février 2007
 
-L'Assemblée constituante de la République et Canton du Jura,
-vu l'article 3 des dispositions finales et transitoires de la Constitution
-cantonale,
-vu l'article 63 de la loi du 26 octobre 1978 sur la chasse et la protection
-du gibier et des oiseaux (loi sur la chasse) (LCh)2),
+Le Gouvernement de la République et Canton du Jura,
+vu la loi fédérale du 20 juin 1986 sur la chasse et la protection des
+mammifères et oiseaux sauvages (loi fédérale sur la chasse, LChP)1),
+vu l'ordonnance fédérale du 29 février 1988 sur la chasse et la protection des
+mammifères et oiseaux sauvages (ordonnance fédérale sur la chasse,
+OChP)2),
+vu la loi du 11 décembre 2002 sur la chasse et la protection de la faune
+sauvage (loi sur la chasse)3),
 arrête :
 
-CHAPITRE PREMIER : Droit de chasse et émoluments de patente
-Droit de chasse
+CHAPITRE PREMIER : Dispositions générales
+Terminologie
 
-Article premier 1 Est autorisé à chasser le titulaire régulier d'une
-autorisation de chasser accordée par l'Office des eaux et de la protection
-de la nature.
+Article premier Les termes utilisés dans la présente ordonnance pour
+désigner des personnes s'appliquent indifféremment aux femmes et aux
+hommes.
+
+Commission de
+la faune :
+a) Composition
+
+Art. 2 1 La composition de la commission de la faune est la suivante :
+a) quatre représentants de la chasse;
+b) deux représentants de la protection de la nature;
+c) un représentant de l'économie forestière;
+d) un représentant de l'agriculture.
 2
 
-Le droit des exploitants de propriétés foncières de détruire des espèces
-déterminées d'animaux nuisibles, au sens de l'article 45 de la loi sur la
-chasse, demeure réservé.
-Autorisations
+La commission peut faire appel à des spécialistes pour l'examen de
+problèmes particuliers.
+b) Fonctionnement
 
-Art. 2 Les diverses autorisations de chasser sont réglées dans
-l'ordonnance annuelle.
+Art. 3 1 La commission se réunit au moins une fois par année.
+2
 
-Gibier pouvant
-être chassé;
-validité des
-autorisations de
-chasser
-
-Art. 3 Sous réserve des restrictions de temps et de lieu, ainsi que des
-exceptions statuées à titre particulier, les autorisations de chasser
-donnent le droit de tirer les animaux suivants :
-Chamois
-Chevreuils
-Lièvres
-Sangliers
-Faisans mâles
-Perdrix
-Oiseaux de passage dont la chasse est permise
-Palmipèdes dont la chasse est permise
-Corvidés dont la chasse est permise
-Autre gibier à plumes dont la chasse est permise
-Carnassiers dont la chasse est permise
+Le secrétariat est assuré par l'Office des eaux et de la protection de la
+nature.
 
 1
 
 922.111
 
-Oiseaux de
-passage dont la
-chasse est
-permise
+c) Attributions
 
-Art. 4 Les oiseaux de passage dont la chasse est permise au sens de
-l'article 3 ci-dessus sont les suivants :
-Bécasse commune
-Bécassine
-Double bécassine
-Bécassine sourde
+Art. 4 1 La commission est consultée par le Gouvernement et le Département
+de l'Environnement et de l'Equipement (dénommé ci-après : "Département"),
+notamment sur :
+a) les mesures à prendre pour assurer la conservation durable de la faune
+sauvage et des biotopes qui lui sont favorables;
+b) les projets susceptibles d'influencer la diversité et la densité de la faune
+sauvage;
+c) les projets législatifs concernant la chasse et la protection de la faune
+sauvage;
+d) les mesures exceptionnelles de prévention des dommages visés à l'article
+52, alinéas 1 et 2, de même que les mesures de lutte contre les
+épizooties.
+2
 
-Palmipèdes dont
-la chasse est
-permise
+Elle peut faire toutes propositions qui lui paraissent nécessaires en matière
+de chasse et de protection de la faune sauvage.
+d) Indemnisation
+des membres
 
-Caille
-Pigeon ramier
-Pigeon colombin
+Art. 5 Les membres de la commission et les experts sont indemnisés
+conformément à l'ordonnance concernant les indemnités journalières et de
+déplacement des membres de commissions cantonales4).
 
-Art. 5 Les palmipèdes dont la chasse est permise au sens de l'article 3
-ci-dessus sont les suivants :
-Oies sauvages
-Canards sauvages (sauf nette rousse)
-Foulque
+Délégation de
+tâches
 
-Corvidés dont la
-chasse est
-permise
+Art. 6 1 La Fédération cantonale jurassienne des chasseurs (ci-après : "la
+Fédération") assure l'organisation et l'encadrement des épreuves périodiques
+de tir et des journées de travail dans le domaine du patrimoine naturel, au
+sens de l'article 18, lettres e et f, de la loi sur la chasse3).
+2
 
-Art. 6 Les corvidés dont la chasse est permise au sens de l'article 3 cidessus sont les suivants :
-Grand corbeau
-Corneille noire, corneille mantelée, freux
-Pie
-Geai
+Elle élabore chaque année, en collaboration avec l'Office des eaux et de la
+protection de la nature, des directives qu'elle soumet à l'approbation du
+Département. Ces directives indiqueront notamment :
+a) le programme et le calendrier des épreuves de tir et des journées de
+travail;
+b) le nom des différents animateurs;
+c) le budget détaillé et une proposition de finance d'inscription.
 
-Autre gibier à
-plumes dont la
-chasse est
-permise
+3
 
-Art. 7 Sont réputées autre gibier à plumes, au sens de l'article 3 cidessus, les espèces suivantes :
-Coq de bouleau (petit tétras)
-Tétras hybride (mâle et femelle)
-Moineaux
+Une contribution financière est versée à la Fédération pour couvrir tout ou
+partie des frais liés à l'accomplissement de ces tâches.
 
-Carnassiers dont
-la chasse est
-permise
+CHAPITRE II : Formation et examens des candidats chasseurs
+Principe
 
-Art. 8 Les carnassiers pouvant être chassés, à teneur de l'article 3 cidessus, sont les suivants :
-Blaireau
-Renard
-Chat domestique rôdant
-ou braconnant
-Martre
-
-Fouine
-Putois
-Belette
-Hermine
-Ecureuil
-
-Election de
-domicile
-
-Art. 9 Les requérants qui ne sont pas domiciliés dans le canton du Jura
-devront y faire élection de domicile. Ce dernier sera indiqué dans la
-demande.
-
-Domicile
-
-Art. 10 Pour l'établissement ou le domicile, au sens des prescriptions
-régissant la chasse, le dépôt des papiers d'identité dans le canton du
-Jura et la possession d'un permis d'établissement font règle.
+Art. 7 Pour obtenir le certificat d'aptitude à la chasse, les candidats
+chasseurs doivent avoir passé avec succès les examens jurassiens au terme
+d'une période de formation obligatoire de deux années.
 
 2
 
 922.111
 
-Chasse d'hiver
+Organisation de
+la formation
 
-Art. 11 1 L'Office des eaux et de la protection de la nature statue selon
-sa libre appréciation sur la demande d'une autorisation de chasse
-d'hiver.
+Art. 8 1 La formation des candidats chasseurs est déléguée à la Fédération.
 2
 
-L'autorisation de chasse d'hiver n'est délivrée qu'aux titulaires de la
-patente de chasse d'automne de l'année en cours. Dans des conditions
-particulières, l'Office des eaux et de la protection de la nature peut
-remettre l'autorisation de chasse d'hiver aux carnassiers à des
-requérants ne possédant pas la patente de chasse d'automne. Pour
-ceux-ci, l'Office des eaux et de la protection de la nature fixe le
-supplément pour les dommages causés par le gibier ainsi qu'une
-contribution destinée à la conservation du gibier.
+La Fédération élabore chaque année des directives qu'elle soumet à
+l'approbation du Département.
 3
 
-Elle est refusée ou retirée :
+Ces directives indiqueront notamment :
 
-a) si les statistiques ne sont pas fournies;
-b) si le requérant a été, pendant les deux dernières années, condamné
-à une amende de 100 francs ou plus pour infraction aux prescriptions
-sur la chasse.
-CHAPITRE II : Prescriptions concernant la chasse
-SECTION 1 : Statistique du gibier tiré et contrôle
-Marques à gibier
+a) le programme et le calendrier de formation;
+b) le nom des différents animateurs ou instructeurs;
+c) les supports didactiques;
+d) les cours et travaux pratiques obligatoires;
+e) les éventuels cours et travaux pratiques de rattrapage;
+f) les frais de la formation et la finance d'inscription.
+Période de
+formation
 
-Art. 12 1 Chaque chamois, chevreuil ou lièvre tiré sera muni à une
-oreille de la marque à gibier appropriée.
+Art. 9 1 En principe, une nouvelle période de formation est mise sur pied
+chaque année.
 2
 
-Chaque coq faisan tiré sera muni à une patte, entre deux doigts, de la
-marque à gibier appropriée.
+La Fédération peut reporter la formation d'une ou de plusieurs années si le
+nombre de candidats chasseurs inscrits est insuffisant.
+Finance
+d'inscription
+
+Art. 10 1 La Fédération perçoit auprès des candidats chasseurs une finance
+d'inscription couvrant les frais de formation.
+2
+
+La renonciation à la formation ne donne pas droit au remboursement de la
+finance d'inscription.
+Subventions
+
+Art. 11 L'Etat peut verser une contribution financière exceptionnelle à la
+Fédération lorsque :
+a) de nouveaux supports didactiques doivent être élaborés;
+b) le faible nombre de candidats chasseurs ne permet plus de couvrir les
+frais de formation sans une augmentation excessive de la finance
+d'inscription.
+
+Programme de
+formation
+
+Art. 12 1 Le programme de la première année de formation comprend :
+a) une activité de protection de la nature et de la faune;
+b) une instruction théorique et pratique portant sur :
+la connaissance de la nature;
+la connaissance des chiens de chasse;
+la législation en matière de chasse, de faune et de protection de la
+nature;
+les maladies du gibier et des chiens.
+
 3
 
-Dès qu'il a pris possession d'un gibier tiré, le chasseur doit le munir, sur
-les lieux, de la marque à gibier appropriée.
+922.111
+2
+
+Le programme de la deuxième année de formation comprend une instruction
+théorique et pratique portant sur les matières suivantes :
+a) la connaissance de la faune sauvage;
+b) les principes de gestion du gibier et de ses habitats;
+c) le maniement des armes et la sécurité;
+d) l'estimation de distances et les aptitudes au tir;
+e) la pratique et l'éthique de la chasse.
+
+Inscription à la
+formation
+
+Art. 13 1 L'inscription à la formation est adressée à l'Office des eaux et de la
+protection de la nature, sur formule officielle, au plus tard le 31 janvier de
+l'année en cours.
+2
+
+Le candidat chasseur qui requiert son inscription à la formation doit être âgé
+d'au moins 16 ans révolus au 31 janvier.
+
+Assurance
+obligatoire
+
+Art. 14 Le candidat chasseur en formation doit être au bénéfice d'une
+assurance responsabilité civile en matière de chasse, à concurrence du
+montant minimal de la couverture fixée par le Conseil fédéral.
+
+Organisation des
+examens :
+commission des
+examens
+
+Art. 15 1 L'organisation des examens est confiée à une commission des
+examens formée de cinq membres au moins.
+2
+
+Le Département nomme le président et les autres membres de la
+commission. La durée du mandat est de quatre ans.
+
+3
+
+Parmi les membres de la commission figure un représentant de l'Office des
+eaux et de la protection de la nature.
 4
 
-L'utilisation d'autres marques à gibier que celles qui sont prescrites,
-ainsi que leur échange entre chasseurs et leur modification, sont
-punissables.
+La commission accomplit les tâches suivantes :
+
+a) elle édicte un règlement précisant notamment les modalités des examens,
+les barèmes et les critères de réussite;
+b) elle organise et surveille les sessions d'examens;
+c) elle prépare les examens théoriques et pratiques;
+d) elle statue sur l'admission aux examens;
+e) elle attribue les notes;
+f) elle notifie aux candidats chasseurs les résultats des examens.
 5
 
-Les chamois, chevreuils, lièvres, faisans et autres espèces de gibier qui
-doivent être marquées seront séquestrés et utilisés au profit de l'Etat s'ils
-ne portent pas la marque à gibier appropriée après leur tir.
-Contrôle du
+Le règlement de la commission est soumis à l'approbation du Département.
+
+6
+
+La commission peut faire appel à des experts pour préparer les examens et
+y procéder.
+
+4
+
+922.111
+7
+
+Les membres de la commission et les experts sont indemnisés
+conformément à l'ordonnance concernant les indemnités journalières et de
+déplacement des membres de commissions cantonales4).
+Programme des
+examens
+
+Art. 16 1 Les examens comportent deux sessions et portent sur le
+programme de formation figurant à l'article 12 de la présente ordonnance.
+2
+
+Les examens de première année comportent des épreuves écrites et orales.
+
+3
+
+Les examens de deuxième année comportent :
+
+a) des épreuves écrites et orales;
+b) une épreuve pratique sur le maniement des armes et la sécurité;
+c) une épreuve pratique sur l'estimation de distances et les aptitudes au tir.
+4
+
+La réussite des examens de première année est requise pour accéder à la
+formation et aux examens de la deuxième année.
+Inscription et
+admission aux
+examens
+
+Art. 17 1 L'inscription aux examens est adressée à l'Office des eaux et de la
+protection de la nature, sur formule officielle, au plus tard 40 jours avant les
+sessions.
+2
+
+Sont admis aux examens les candidats chasseurs qui, en plus des
+conditions figurant à l'article 14 de la loi sur la chasse3) :
+a) ont effectué, avant les examens de première année, l'activité de protection
+de la nature et de la faune prescrite;
+b) ont suivi les cours et travaux pratiques obligatoires.
+3
+
+La commission des examens peut, dans des cas justifiés, autoriser des
+exceptions.
+Emoluments
+
+Art. 18 1 Au moment de leur inscription aux examens, les candidats
+chasseurs s'acquittent d'un émolument administratif.
+2
+
+L'émolument est fixé par le Gouvernement conformément à l'article 15 de la
+loi sur la chasse3).
+3
+
+En cas de répétition des examens consécutive à un échec, seule la moitié
+de l'émolument est perçue.
+
+5
+
+922.111
+
+4
+
+Lorsqu'un candidat chasseur ne peut se présenter aux examens pour un cas
+de force majeure dûment motivé, l'émolument versé lui est restitué, après
+déduction des frais administratifs.
+
+Répétition des
+examens
+
+Art. 19 1 Les examens théoriques et pratiques peuvent être répétés deux fois,
+mais au plus tôt après un délai d'une année. Le candidat chasseur devant
+répéter des examens n'est pas tenu de suivre à nouveau les cours de
+formation.
+2
+
+Après le troisième échec, le candidat chasseur devra recommencer la
+formation pour pouvoir se présenter à nouveau aux examens.
+Voies de droit
+
+Art. 20 1 Les décisions de la commission des examens relatives aux résultats
+des examens peuvent faire l'objet d'une opposition, puis d'un recours au
+Gouvernement dans les trente jours suivant leur notification, conformément
+au Code de procédure administrative5).
+2
+
+Les autres décisions peuvent être contestées conformément au Code de
+procédure administrative5).
+CHAPITRE III : Surveillance de la chasse et de la faune sauvage
+
+Garde auxiliaire :
+a) Nomination
+
+Art. 21 Les gardes auxiliaires sont nommés par le Département pour une
+durée de quatre ans correspondant à la période administrative.
+
+b) Conditions
+d’engagement
+
+Art. 22 Pour être nommé en qualité de garde auxiliaire, le candidat doit
+notamment :
+a) disposer de bonnes connaissances en matière de faune et de chasse;
+b) posséder un permis de chasse jurassien;
+c) ne pas figurer au casier judiciaire pour une infraction inconciliable avec la
+fonction d'agent de la police judiciaire.
+
+c) Révocation
+
+Art. 23 Le Département peut en tout temps révoquer un garde auxiliaire qui :
+a) ne répond plus aux conditions de nomination;
+b) a commis une infraction en matière de chasse, de pêche ou de protection
+de la nature;
+c) a fait preuve de négligence dans l'exercice de ses fonctions;
+d) ne donne pas satisfaction;
+e) ne participe pas, sans motif valable, aux réunions et aux cours de
+formation continue.
+6
+
+922.111
+
+d) Suspension
+provisoire
+
+Art. 24 Le Département peut suspendre de ses fonctions, immédiatement et
+jusqu’au terme de la procédure pénale, un garde auxiliaire soupçonné d’avoir
+commis une infraction en matière de chasse, de pêche ou de protection de la
+nature.
+
+e) Démission
+
+Art. 25 Le garde auxiliaire peut démissionner de ses fonctions pour la fin d'un
+mois, moyennant un préavis de trois mois adressé par écrit au Département.
+
+Service de piquet
+
+Art. 26 1 L'Office des eaux et de la protection de la nature met en place un
+service de piquet destiné à gérer les situations d'urgence en matière de
+chasse et de protection de la faune sauvage. Chaque garde est tenu d'y
+participer.
+2
+
+Le garde de piquet ne peut quitter le canton. Il doit être atteignable en tout
+temps.
+3
+
+Armes
+
+Le garde de piquet a droit à une indemnité fixée par le Gouvernement.
+
+Art. 27 1 Le garde porte une arme de défense personnelle. Il ne peut l’utiliser
+que pour assurer sa propre sécurité. Une formation adéquate en matière
+d'emploi et de maniement des armes lui est dispensée.
+2
+
+Le garde et le garde auxiliaire disposent des armes de chasse nécessaires à
+l'exécution de leur tâche.
+Matériel du
+garde à charge
+de l'Etat
+
+Art. 28 1 L'armement, l'habillement et l'équipement du garde sont fournis par
+l'Etat et remis à titre de prêt.
+2
+
+En cas de résiliation des rapports de service, ces effets doivent être
+restitués, sauf décision contraire du Département.
+Entretien du
+matériel
+
+Art. 29 1 Le garde est tenu de maintenir en bon état son matériel et d'en user
+de manière appropriée.
+2
+
+Il doit également veiller au bon fonctionnement du matériel dont l'Office des
+eaux et de la protection de la nature lui a confié la responsabilité.
+Formation
+
+Art. 30 1 Une fois nommé, le garde doit passer les examens professionnels
+fédéraux de garde-pêche et de garde-faune dans les meilleurs délais.
+
+7
+
+922.111
+2
+
+Une formation adéquate lui est dispensée pour l’exercice de ses fonctions
+d’agent de la police judiciaire.
+
+3
+
+Le garde et le garde auxiliaire sont tenus de participer aux cours de
+formation organisés par l’Office des eaux et de la protection de la nature.
+
+Règlement de
+service
+
+Art. 31 1 Les prescriptions relatives à l'horaire de travail, aux armes et au
+matériel du garde sont fixées dans le règlement de service adopté par le
+Département.
+2
+
+Le Département règle de même les droits et obligations du garde auxiliaire.
+
+CHAPITRE IV : Protection de la faune sauvage
+Appropriation du
 gibier
 
-Art. 13 1 Tout chamois ou chevreuil tiré sera présenté le même jour, par
-le chasseur qui en a la légitime possession, à un organe officiel de
-contrôle.
+Art. 32 1 La personne ayant trouvé un animal sauvage mort ou une partie de
+celui-ci peut l'acquérir en priorité, sous réserve des dispositions figurant à
+l'alinéa 2. L'Office des eaux et de la protection de la nature définit les espèces
+remises à titre gratuit ou onéreux et fixe les tarifs.
+2
 
-3
+Lorsque un animal sauvage trouvé mort ou une partie de celui-ci présente un
+intérêt scientifique ou pédagogique, il est remis au Musée jurassien des
+sciences naturelles. L'Office des eaux et de la protection de la nature peut
+aussi décider de le conserver pour ses propres besoins ou le remettre à une
+institution de recherche.
+
+Animaux
+sauvages devant
+être soignés
+
+Art. 33 1 L'Office des eaux et de la protection de la nature veille à faire
+soigner les animaux retrouvés blessés, qui appartiennent aux catégories
+suivantes :
+a) les carnivores protégés (art. 7, al. 1, LChP1));
+b) les rapaces;
+c) les oiseaux vulnérables, en danger ou menacés d'extinction qui figurent
+dans la liste rouge des espèces menacées de Suisse, au sens de l'article
+14, alinéa 3, de l'ordonnance fédérale sur la protection de la nature et du
+paysage6);
+d) les oiseaux migrateurs rares ou menacés.
+2
+
+Le garde peut prendre la décision de les euthanasier selon :
+
+a) la nature des blessures qu'il aura constatées;
+b) l'état sanitaire de l'animal;
+c) les places disponibles dans les centres de soins reconnus.
+
+8
 
 922.111
 
+Espèces rares
+ou menacées
+
+Art. 34 1 Après avoir requis l'avis de la commission de la faune et des milieux
+concernés, le Département définit les espèces rares ou menacées pour
+lesquelles des mesures de protection sont prioritaires.
 2
 
-Si un organe de contrôle ne peut être atteint, ou ne peut l'être qu'avec
-de grandes difficultés le jour du tir, les chevreuils ou les chamois tirés
-pourront exceptionnellement être présentés le jour suivant à un organe
-officiel de contrôle. Le chasseur devra exposer plausiblement le motif de
-ce contrôle tardif.
-Organes de
-contrôle
+L'Office des eaux et de la protection de la nature élabore des plans d'action
+pour la sauvegarde à long terme de ces espèces, d'entente avec les services
+et milieux concernés.
+Mesures de
+protection de la
+faune sauvage
 
-Art. 14 1 Les organes de contrôle pour les chamois et les chevreuils
-sont : les gardes-chasse, les agents de la police cantonale et municipale,
-les surveillants volontaires de la chasse et les organes forestiers de
-l'Etat. Le Département de l'Environnement et de l'Equipement (dénommé
-ci-après "Département") peut, lorsque la chose se justifie, charger du
-contrôle d'autres personnes encore.
+Art. 35 1 Les mesures de protection de la faune sauvage, au sens des
+articles 60, alinéa 2, et 63, alinéa 1, de la loi sur la chasse3), qui peuvent être
+encouragées par l'Etat sont notamment les suivantes :
+a) la mise en place, sur les terres agricoles, d'une végétation herbacée
+pluriannuelle favorable à la faune sauvage, telles que les jachères florales;
+b) la plantation d'éléments bocagers sur les terres agricoles;
+c) le développement de pratiques culturales favorables à la faune sauvage
+menacée;
+d) la revitalisation de tronçons de cours d'eau ou la création de plans d'eau et
+de biotopes humides;
+e) l'entretien de biotopes forestiers intéressants du point de vue de la
+protection de la faune sauvage menacée;
+f) l'aménagement de sites de nidification pour les espèces d'oiseaux rares
+ou menacées;
+g) l'adaptation de bâtiments et d'installations dans le but de permettre à des
+espèces rares d'y trouver refuge ou d'y nicher;
+h) le lâcher d'espèces animales disparues ou fortement menacées, pour
+autant qu'il s'accompagne d'un programme de reconstitution de biotopes;
+i) les campagnes visant à protéger la faune sauvage des accidents de la
+route;
+j) les campagnes de sauvegarde des jeunes animaux et l'aide à la recherche
+d'animaux blessés.
 2
 
-Les organes de contrôle pour le chamois et le chevreuil ont le droit et
-l'obligation de procéder au contrôle et à l'inscription sur la feuille de
-contrôle des animaux tirés.
+Des contributions financières peuvent être accordées à des collectivités
+publiques, à des organisations oeuvrant pour la protection de la faune ainsi
+qu'à des particuliers qui participent à la réalisation des mesures de protection
+mentionnées à l’alinéa 1.
 3
 
-Le titulaire de la patente est tenu de présenter sur demande, à tout
-organe de la police de la chasse, les pièces établissant son droit de
-chasser, ainsi que les feuilles de contrôle des animaux tirés et les
-marques à gibier; il exigera au besoin l'inscription sur sa feuille de
-contrôle des animaux tirés par l'office de contrôle compétent. Les
-infractions sont punies conformément à l'article 286 du Code pénal
-suisse3).
-Art. 15 1 Seules pourront être utilisées les formules de contrôle de
-l'année courante établies à cet effet.
-2
-
-Il est interdit d'utiliser d'autres formules que celles qui sont prescrites,
-de les remettre à d'autres chasseurs, de même que d'en modifier le
-texte.
-3
-
-Les formules de contrôle seront remplies en double par le chasseur qui
-les tiendra à la disposition de l'organe de contrôle. Ce dernier complète
-les inscriptions conformément aux indications imprimées. Un double sera
-remis au chasseur qui devra le transmettre au nouveau propriétaire, si le
-gibier est vendu ou cédé.
+L'Office des eaux et de la protection de la nature peut également mettre à
+disposition de la main-d'œuvre et du matériel.
 4
 
-L'organe de contrôle remet immédiatement l'autre double au gardechasse compétent.
-5
+La demande de contribution doit être accompagnée d'un projet chiffré des
+mesures et actions envisagées.
 
-Après le dépouillement, le garde-chasse envoie les feuilles de contrôle
-à l'Office des eaux et de la protection de la nature, au plus tard jusqu'au
-16 novembre.
+9
 
+922.111
+
+Déplacements
+de la faune
+sauvage
+
+Art. 36 1 L'Etat assure une perméabilité suffisante, pour la faune sauvage,
+des voies de communication.
+2
+
+Les passages à faune ne doivent pas être entravés par des constructions,
+des installations ou dépôts de tout genre, ainsi que par des modes
+d'exploitation non conformes.
+Détention et
+élevage
+d'animaux
+sauvages
+
+Art. 37 1 L'Office des eaux et de la protection de la nature peut contrôler en
+tout temps les installations de détention et d'élevage d'animaux sauvages.
+2
+
+L'autorisation de détention et d'élevage d'oiseaux sauvages n'est accordée
+que lorsque ces derniers font l'objet d'une attestation officielle d'un canton ou
+d'une société de protection, d'étude ou d'élevage d'oiseaux reconnue
+indiquant leur origine.
+Autorisations
+spéciales pour la
+capture et le tir
+d'animaux
+sauvages
+
+Art. 38 1 L'Office des eaux et de la protection de la nature peut autoriser la
+capture et le tir d'animaux sauvages dans les cas suivants :
+a) réalisation d'une étude scientifique;
+b) piégeage à des fins didactiques;
+c) suivis sanitaires et lutte contre les épizooties;
+d) élimination d'animaux blessés ou affaiblis ainsi que d'animaux dont le
+lâcher est interdit, au sens de l'article 8, alinéa 1, de l'ordonnance fédérale
+sur la chasse2);
+e) maintien de l'équilibre des espèces;
+f) prévention des dommages causés aux cultures, aux forêts et aux animaux
+de rente.
+2
+
+Il fixe dans chaque cas les conditions d'autorisation.
+
+3
+
+Dans les cas visés aux lettres c, d et f citées ci-dessus et pour autant que la
+situation justifie une intervention rapide, l'autorisation peut être délivrée
+directement par un garde.
+
+Lâchers
+d'animaux
+sauvages
+
+Art. 39 1 Les lâchers d'animaux sauvages sont soumis à l'autorisation de
+l'Office des eaux et de la protection de la nature. Ce dernier fixe les conditions
+de lâcher et impose notamment un suivi des animaux introduits.
+2
+
+Lorsque les animaux devant être lâchés sont susceptibles de provoquer des
+dommages à la forêt ou aux cultures, l'Office des eaux et de la protection de
+la nature consulte préalablement les services et milieux concernés.
+
+10
+
+922.111
+
+3
+
+Les lâchers sont autorisés pour autant que les conditions de vie de l'espèce
+paraissent assurées à long terme et que d'autres moyens ne permettent pas
+d'assurer sa conservation.
 4
 
-922.111
-
-6
-
-Après avoir rempli les feuilles de contrôle, l'organe compétent inscrira,
-dans la formule spéciale du gibier tiré jointe à la patente de chasse, une
-mention datée et signée constatant l'abattage.
-Inscription sur la
-formule de
-contrôle
-
-Art. 16 1 Il est interdit aux organes de contrôle de remplir et de signer la
-formule de contrôle sans avoir, au préalable, contrôlé personnellement
-l'animal.
-
-Contrôle
-personnel
-
-2
-
-Confiscation
-d'animaux
-
-Art. 17 1 Les animaux morts à la suite d'une chute, inutilisables,
-malades, blessés, déchiquetés par des chiens de chasse ou illicitement
-tirés sont imputés au chiffre maximal à celui qui les a tirés. Ils seront
-pourvus d'une marque à gibier et inscrits au contrôle du gibier tiré. En
-cas de tir d'une pièce malade, l'Office des eaux et de la protection de la
-nature peut remplacer la marque à gibier.
-
-Un agent de surveillance ne peut opérer le contrôle pour les animaux
-qu'il a lui-même tirés et il ne peut opérer le contrôle dans le groupe de
-chasse dont il fait partie. Toute contravention à cette prescription est
-punissable.
-
-2
-
-Si des animaux blessés ont été recherchés sans succès selon les
-règles classiques appliquées dans l'exercice de la chasse et que le
-garde-chasse ait été régulièrement avisé, l'Office des eaux et de la
-protection de la nature peut renoncer au retrait d'une marque à gibier.
-Achat et vente
-d'animaux
-
-Art. 18 L'achat et la vente de chamois, de chevreuils, de lièvres et
-autres espèces de gibier ne portant pas la marque à gibier sont interdits;
-il en est de même de l'achat et de la vente de chamois et de chevreuils
-qui ne sont pas accompagnés de la formule de contrôle ou d'une autre
-pièce justifiant la provenance régulière de l'animal.
-SECTION 2 : Restrictions quant au lieu
-
-Chasse en plein
-champ
-
-Art. 19 1 Est réputé chasse en plein champ, pendant les mois d'octobre
-et de novembre, tout acte visant la chasse tels que la recherche, la
-levée, la poursuite et le tir systématique de gibier hors de la forêt.
-2
-
-Le gibier se trouvant dans les champs peut être tiré de la forêt ou de
-routes et chemins longeant cette dernière.
-Chasse en forêt
-
-Art. 20 1 Par forêt au sens de l'article 19 ci-dessus, on entend tout
-terrain boisé ainsi que les alluvions boisées, avec les digues de hautes
-eaux les longeant, et les essarts.
-
-5
-
-922.111
-
-2
-
-Les petits massifs d'arbres, les bosquets au milieu des terrains cultivés
-et les haies vives sont assimilés aux terres arables (plein champ).
-Exceptions à la
-chasse en plein
-champ
-
-Art. 21 Ne sont pas non plus compris dans l'interdiction de la chasse en
-plein champ : les pâturages ainsi que les endroits non boisés de la zone
-des collines et des montagnes sis à une altitude plus élevée que la limite
-générale des cultures, les eaux et leurs rives, ainsi que les zones de
-roseaux ou les zones incultes voisines.
-
-Bâtiments
-habités;
-exceptions
-
-Art. 22 La chasse aux carnassiers peut être exercée dans des
-bâtiments habités de manière permanente et leurs abords immédiats, si
-le propriétaire en donne l'autorisation.
-
-Rayon de 100 m
-
-Art. 23 1 Conformément à l'article 28, alinéa 2, lettre c, de la loi sur la
-chasse, la chasse est interdite dans un rayon de 100 m des maisons
-habitées en permanence (forêts exceptées).
-2
-
-La restriction ci-dessus n'est pas valable dans la forêt, de même si une
-forêt se trouve entre les maisons et le chasseur. Il est en revanche
-interdit de tirer vers l'extérieur, depuis la lisière d'une forêt, en direction
-de maisons habitées, distantes de moins de 100 m.
-3
-
-Il est permis de se déplacer à moins de 100 m d'une maison habitée
-avec une arme non chargée.
-SECTION 3 : Restrictions quant au temps
-Jours de relâche
-
-Art. 24 1 Sont déclarés jours de relâche : le mardi, le jeudi et le vendredi.
-2
-
-Sous réserve des exceptions particulières statuées à titre spécial
-(art. 28 LCh), toute chasse est interdite les jours de relâche.
-Jours de relâche;
-exceptions
-
-Art. 25 Les jours de relâche fixés à l'article 24 ci-dessus ne s'appliquent
-pas à la chasse d'hiver.
-
-Jours fériés
-officiels
-
-Art. 26 Sont jours fériés officiels :
-a) les dimanches;
-b) Nouvel-An, le 2 janvier, Vendredi saint, le lundi de Pâques, le 1er mai,
-l'Ascension, le lundi de Pentecôte, la Fête-Dieu, le 23 juin,
-l'Assomption, la Toussaint et Noël.
-
-6
-
-922.111
-
-Heures
-
-Temps de
-chasse;
-exception quant
-aux permis
-spéciaux
-
-Art. 27 Il n'est permis de tirer le gibier que si la visibilité est suffisante et
-aux heures indiquées ci-après :
-Affût aux blaireaux,
-Autre chasse
-renards, sangliers et ratons
-laveurs
-
-Affût aux canards
-
-Septembre
-Octobre
-Novembre
-Décembre
-Janvier
-Février
-
-jusqu'à 20h00
-jusqu'à 18h30
-jusqu'à 18h15
-jusqu'à 18h00
-jusqu'à 18h30
-jusqu'à 19h00
-
-:
-:
-:
-:
-:
-:
-
-dès 4h00
-dès 6h00
-dès 6h00
-dès 6h00
-dès 6h00
-dès 6h00
-
-de 5h30 à 18h45
-de 6h00 à 18h00
-de 7h00 à 17h15
-de 8h00 à 17h00
-de 7h45 à 17h30
-de 7h00 à 18h00
-
-Art. 28 Les restrictions apportées aux temps de chasse ne touchent pas
-les permis spéciaux (sauf art. 26). Les mesures de défense prévues à
-l'article 45 de la loi sur la chasse sont de même autorisées en tout temps.
-
-SECTION 4 : Restrictions personnelles
-Interdiction
-d'effectuer le tir
-de compensation
-
-Art. 29 Le tir de compensation n'est pas autorisé pour la chasse aux
-chamois et aux petits tétras. Cette interdiction peut être étendue à
-d'autres espèces de gibier par le Département.
-
-Autorisation de
-procéder au tir
-de compensation
-
-Art. 30 1 Les chasseurs pratiquant la chasse en commun sont autorisés
-à s'entendre entre eux pour procéder au tir de compensation, c'est-à-dire
-à abattre pour le compte d'un participant possédant la patente de
-chasse, le nombre de chevreuils, lièvres et faisans autorisé.
-2
-
-Il est permis de changer de groupe.
-
-3
-
-Lors du tir de compensation, le détenteur des marques à gibier devra
-mentionner, sur la feuille de statistique d'automne, les chevreuils, les
-lièvres et les faisans munis de ses propres marques.
-Signaux de
-chasse
-
-Art. 31 Après avoir tiré un gibier en forêt (chevreuil, lièvre, renard), les
-chasseurs doivent corner la mort en s'inspirant des signaux de chasse.
-
-Chasse de SaintHubert; tir de
-compensation
-
-Art. 32 1 Lors d'une chasse de société (chasse de Saint-Hubert),
-organisée conformément à l'article 43 ci-après, tout chasseur participant
-à la chasse pourra, après entente avec les autres membres du groupe,
-autoriser ces derniers à tirer en lieu et place les chevreuils et lièvres qu'il
-est encore en droit de tirer (tir de compensation), sous réserve de porter
-présence à la partie de chasse.
-
-7
-
-922.111
-
-2
-
-Aucune chasse de Saint-Hubert avec tir de compensation ne pourra
-être organisée avant la dernière semaine d'octobre.
-SECTION 5 : Chiens de chasse
-Emploi de chiens
-de chasse
-
-Art. 33 1 Sous réserve des restrictions prévues ci-après, il peut être
-employé pour la chasse d'automne, par chasseur, au maximum deux
-chiens de chasse, quelle que soit leur race.
-2
-
-Il est interdit :
-
-a) d'employer des chiens d'autres races;
-b) d'employer des chiens courants, des petits chiens courants, des
-chiens de terriers, bassets et fox-terriers, pendant la chasse de
-septembre;
-c) d'employer des chiens courants et des petits chiens courants pendant
-la chasse d'hiver.
-3
-
-Le Département peut, si cela se justifie, autoriser des exceptions dans
-le cadre des dispositions fédérales.
-Chiens
-impropres à la
-chasse
-
-Art. 34 Les gardes-chasse peuvent interdire aux chasseurs d'employer
-des chiens qui seraient impropres à la chasse.
-
-Poursuite du
-gibier dans les
-refuges
-
-Art. 35 Les chiens poursuivant un gibier, et qui franchiraient les limites
-d'un refuge, ne peuvent être recherchés par le chasseur que s'il dépose
-son arme avant de pénétrer dans le territoire à ban.
-
-Chasse aux
-palmipèdes
-
-Art. 36 1 La chasse aux palmipèdes, au sens de l'article 27 ci-dessus,
-n'est autorisée, pendant la chasse d'automne et d'hiver, que si l'on utilise
-un chien bien dressé pour le rapport à l'eau.
-2
-
-Si cette chasse se pratique en groupe, deux chasseurs au plus peuvent
-utiliser le même chien, à condition qu'ils se tiennent distants l'un de
-l'autre de moins de 100 m.
-Dressage et
-examen des
+Dérangement de
+la faune par les
 chiens
 
-Art. 37 1 Les gardes-chasse peuvent remettre des autorisations pour
-dresser, examiner et essayer des chiens de chasse dans une région
-ouverte à la chasse. Ces lâchers doivent se faire en août et en
-septembre sous la surveillance d'un garde-chasse ou d'un garde
-volontaire.
+Les compétences de la Confédération en la matière demeurent réservées.
+
+Art. 40 1 Il est interdit de laisser les chiens errer, rechercher ou poursuivre
+des animaux sauvages.
 2
 
-Les requêtes doivent être adressées aux gardes-chasse. Les conditions
-et l'émolument sont fixés dans l'ordonnance annuelle.
-
-8
-
-922.111
-
-Chiens de
-chasse;
-exceptions
-
-Art. 38 Les restrictions concernant l'emploi de chiens ne s'appliquent
-pas aux permis spéciaux.
-SECTION 6 : Chasse aux sangliers
-
-Chasse aux
-sangliers
-
-Art. 39 1 Pour autant qu'elle ne soit pas réglée dans l'ordonnance
-annuelle sur la chasse, la chasse aux sangliers n'est permise que
-moyennant une autorisation spéciale du Département.
-2
-
-Les sociétés de chasse peuvent proposer au Département des
-chasseurs qualifiés qui pourront être chargés de l'organisation de la
-chasse aux sangliers. Leur nombre sera limité à quatre par district.
+Est considéré comme errant tout chien se trouvant hors du contrôle de son
+détenteur.
 3
 
-Les chasseurs ainsi proposés pourront être nommés par le
-Département comme chefs de chasse pour un temps déterminé.
+En forêt, les chiens doivent pouvoir être maîtrisés constamment par leur
+détenteur et, à défaut, seront tenus en laisse.
 4
 
-Le chef de chasse ne pourra admettre comme participant à une chasse
-aux sangliers que des chasseurs détenteurs de la patente de chasse
-d'automne valable pour la période de chasse courante. Il est permis de
-faire appel à des traqueurs non armés.
-5
+Les prescriptions particulières du Département concernant l'utilisation des
+chiens de chasse demeurent réservées.
+Essais de chiens
+de chasse
 
-Les participants à une chasse aux sangliers sont responsables de tous
-les dommages pouvant résulter de celle-ci. Ils sont tenus de se
-conformer aux ordres du chef de chasse.
-6
-
-Si un ayant droit ne participant pas à la traque abat un sanglier dans le
-voisinage d'une traque organisée, ce sont les dispositions de l'article 40
-ci-dessous qui sont applicables.
-7
-
-Pour les traques aux sangliers, il ne pourra être fait usage que d'armes
-dont l'emploi et la construction technique répondent aux prescriptions
-fédérales et cantonales sur la chasse. Pour les traques, il faudra avoir un
-chien de rouge à disposition.
-8
-
-Des traques aux sangliers pourront aussi avoir lieu les jours de relâche,
-mais non pas les jours fériés et de grandes fêtes reconnus par l'Etat, ni la
-nuit.
-9
-
-Avant de procéder à une traque aux sangliers, le chef de chasse
-informera le garde-chasse compétent en indiquant le plan de chasse,
-soit :
-a) la région où la chasse se déroulera;
-b) le lieu de rassemblement des chasseurs;
-c) l'heure exacte du rassemblement.
-
-9
-
-922.111
-
-10
-
-Les sangliers abattus sont la propriété des chasseurs participant à la
-traque. Un émolument de 40 francs sera versé au garde-chasse, à
-destination de l'Etat, pour chaque sanglier abattu.
-11
-
-Lorsque la traque est terminée, le chef de chasse est tenu de fournir
-un rapport écrit au garde-chasse compétent, qui le transmettra à l'Office
-des eaux et de la protection de la nature.
-SECTION 7 : généralités
-Propriété du
-gibier tué
-
-Art. 40 1 Le gibier abattu de manière licite appartient à celui qui l'a levé,
-poursuivi, traqué lui-même, ou fait chasser par ses chiens, sur lequel il a
-tiré, et qui peut en justifier.
+Art. 41 1 Seuls les titulaires d'un permis de chasse jurassien valable pour la
+saison en cours peuvent procéder à des essais de chiens de chasse. Ces
+derniers peuvent être réalisés du 1er août au 30 septembre, en dehors des
+jours de chasse.
 2
 
-Lorsqu'un animal poursuivi par un premier chasseur est abattu par un
-autre chasseur, ce dernier doit le remettre au premier contre versement
-de la finance de tir, à moins que les deux intéressés n'en conviennent
-autrement entre eux.
+Les titulaires d'un permis de chasse d'un autre canton ou étranger ainsi que
+les candidats chasseurs doivent requérir une autorisation auprès de l'Office
+des eaux et de la protection de la nature pour procéder à de tels essais. Cette
+autorisation est soumise au paiement d'un émolument administratif.
+Dérangements
+a) Principe
+
+Art. 42 1 Il est interdit de déranger la faune sauvage volontairement et de
+quelque manière que ce soit.
+2
+
+L'Office des eaux et de la protection de la nature peut exiger que des travaux
+agricoles ou forestiers soient différés ou que des mesures de précaution
+particulières soient prises si la présence d'espèces rares ou menacées est
+constatée et que leur survie pourrait être mise en péril par ces travaux.
 3
 
-S'il est versé une finance de tir, l'animal tiré est porté au compte du
-chasseur qui en prend possession régulièrement.
-4
-
-Les intéressés sont tenus de se rechercher mutuellement.
-
-5
-
-Si les intéressés ne peuvent s'entendre, l'autorité judiciaire statue,
-moyennant un émolument équitable que supporte la partie perdante.
-6
-
-Une avance de frais peut être exigée du requérant.
-
-7
-
-Lorsqu'un animal blessé par un chasseur est tué par un organe de la
-police de la chasse, celui-ci peut percevoir la finance de tir au profit de
-l'Etat.
-8
-
-Les trophées appartiennent au chasseur à qui le gibier revient
-légalement.
-Finance du tir
-
-Art. 41 La finance de tir au sens de l'article 40 ci-dessus est fixée
-comme suit pour chaque animal :
-Chevreuil et chamois
-Lièvre
-Sanglier
-
-Fr.
-Fr.
-Fr.
-
-15.-4.-20.--
-
-10
-
-922.111
-
-Habilité à la
-chasse
-Recherches
-
-Art. 42 1 Le gibier sur lequel il a été tiré sera recherché d'après les us et
-coutumes de la chasse (chien de rouge), jusqu'à ce qu'il soit certain qu'il
-n'a pas été blessé. Si un chevreuil ou un chamois n'est pas atteint
-mortellement, le chasseur a l'obligation de marquer immédiatement, de
-façon distincte (si possible à l'aide de brisées), l'endroit où il se trouvait
-au moment du tir ainsi que l'emplacement du gibier lors du coup de feu. Il
-y cherchera les indices de tir laissés par le gibier (sang, fragments d'os,
-poils, contenu d'estomac, etc.), pour autant que le chasseur n'ait pu
-constater de son poste que le gibier est tombé à un autre endroit.
-2
-
-Le Département peut édicter des prescriptions pour l'utilisation de
-chiens de rouge pour la recherche du gibier.
-Chasse par
-groupes
-
-Art. 43 1 Il est interdit de pratiquer la chasse d'automne (y compris la
-chasse au chamois) par groupe de plus de cinq chasseurs. Pour la
-chasse en plein champ, les groupes ne pourront pas compter plus de
-trois chasseurs.
-2
-
-Toute société de chasse a le droit, durant la chasse d'automne,
-d'organiser une chasse pour ses membres (chasse de Saint-Hubert).
-3
-
-Toute société de chasse a le droit, durant la chasse d'hiver, d'organiser
-une ou deux chasses spéciales aux renards et blaireaux dans la région
-du domicile. Le Département fixe les conditions d'organisation de ces
-chasses spéciales.
-CHAPITRE III : Protection du gibier et des oiseaux
-Animaux
-protégés
-
-Art. 44 1 Sont déclarés animaux protégés :
-a) les espèces d'animaux énumérées à l'article 4 de la loi fédérale sur la
-chasse et la protection des oiseaux (LFCh)4);
-b) le cerf, le lapin de garenne, le coq de bruyère, le lagopède, la
-bartavelle, toutes les espèces de plongeons, de grèbes et les
-cormorans.
-2
-
-Si les circonstances l'exigent, le Département peut exceptionnellement
-modifier la liste des animaux propres à être chassés et des animaux
-protégés.
-Gibier tué,
-blessé ou troublé
-accidentellement
-
-Art. 45 Quiconque, lors de récoltes ou de quelque autre façon, tue ou
-blesse par mégarde du gibier, ou le trouble de telle sorte qu'il faut
-compter avec sa perte, doit en aviser immédiatement le garde-chasse ou
-le poste de police cantonale ou municipale le plus proche.
+L'entretien des haies et des bosquets ainsi que de la végétation
+buissonnante des pâturages et des berges est interdit du 1er avril au 31 juillet.
+Demeurent réservés les cas de nécessité pour lesquels une autorisation au
+sens de l'article 43 ci-dessous peut être délivré.
 
 11
 
 922.111
 
-Gibier tombé
+b) Autorisation,
+préavis
 
-Art. 46 1 Sont réputés gibier tombé : le gibier blessé, malade ou mort,
-mutilé par la faux, les jeunes sujets abandonnés, etc., ainsi que tous les
-animaux qui ne peuvent pas se mouvoir librement. Il en est de même de
-tout gibier qui doit être abattu indépendamment du droit de chasse
-d'automne et d'hiver, parce qu'il est blessé et n'est plus viable.
+Art. 43 1 Une autorisation ou un préavis de l'Office des eaux et de la
+protection de la nature est nécessaire pour tout aménagement, activité ou
+manifestation susceptible de déranger la faune sauvage.
 2
 
-Tous les cas de gibier tombé seront signalés immédiatement au gardechasse ou au poste de police cantonale ou municipale le plus proche.
+Sont notamment soumis à autorisation :
+
+a) les manifestations cynologiques au cours desquelles des chiens sont
+lâchés;
+b) la prise de vues photographiques ou cinématographiques au moyen
+d'appareils à déclenchement automatique;
+c) l'observation de la faune sauvage ou la recherche d'empreintes au moyen
+de sources lumineuses artificielles, d'appareils de vision nocturne et
+d'appareils de reproduction de son;
+d) l'installation de postes d'observation pour la faune sauvage.
 3
 
-Le gibier tombé ne pourra être tué que moyennant une autorisation
-spéciale de l'=ffice des eaux et de la protection de la nature.
+Font notamment l'objet d'un préavis :
+
+a) les manifestations se déroulant en forêt;
+b) les plans d'affectation selon la législation sur l'aménagement du territoire;
+c) les plans d'aménagement forestiers communaux;
+d) les projets de construction en dehors de la zone à bâtir;
+e) la destruction ou la modification de constructions utilisées comme refuge
+ou lieu de nidification par la faune sauvage menacée;
+f) les remaniements parcellaires;
+g) les défrichements;
+h) l'aménagement de routes et de chemins forestiers, de pistes de ski et de
+chemins pédestres ou équestres.
 4
 
-Le gibier de ce genre qui a été trouvé ne peut être enlevé qu'en avisant
-immédiatement le garde-chasse ou, en son absence, le poste de police
-cantonale ou municipale le plus proche. Quiconque contrevient à cette
-obligation est punissable et doit des dommages-intérêts à l'Etat. Ces
-prescriptions s'appliquent également, par analogie, aux parties utilisables
-de ce gibier, telles que peau, cornes, bois, etc.
-5
+L'Office des eaux et de la protection de la nature peut refuser une
+autorisation, émettre un préavis négatif ou demander une compensation dans
+les cas suivants :
+a) l'aménagement, l'activité ou la manifestation est susceptible de déranger
+des espèces rares ou menacées, d'entraver la libre migration de la faune
+sauvage ou a lieu pendant la période générale de reproduction et de
+dépendance de la faune sauvage (du 1er avril au 31 juillet);
+b) l'activité ou la manifestation est planifiée dans un refuge au sens de
+l'article 44 ci-dessous.
 
-L'Office des eaux et de la protection de la nature dispose du gibier
-tombé viable et fixe les conditions dans lesquelles il peut être conservé
-par celui qui l'a trouvé.
-6
+Refuges
 
-Le gibier mort, mais propre à la consommation, est vendu au profit de
-l'Etat par les organes mentionnés à l'alinéa 4 ci-dessus. Si la police
-utilise le gibier, une copie du procès-verbal concernant l'utilisation du
-gibier devra être remise au garde-chasse compétent.
-7
-
-S'il est impropre à la consommation, le gibier tombé doit être éliminé.
-
-Brocards sans
-bois
-
-Art. 47 Il est interdit de tirer les brocards sans bois pendant la chasse
-d'automne.
-
-Chats errants
-
-Art. 48 1 Le tir des chats domestiques errants est autorisé, si on les
-trouve dans la forêt en train de braconner, ou si leur comportement laisse
-supposer qu'ils sont retournés à l'état sauvage.
-2
-
-Le tir à proximité de bâtiments, d'habitations ou d'exploitations est
-interdit.
-3
-
-Le Département peut prendre des dispositions particulières s'il existe
-un danger d'épizooties.
-Chiens errants
-ou en chasse
-
-Art. 49 Le Département fixe les conditions sous lesquelles il est permis
-de tirer les chiens errants ou qui chassent le gibier.
+Art. 44 1 Les refuges sont des zones ayant pour but de préserver la faune
+sauvage des dérangements et de conserver les espèces rares ou menacées.
 
 12
 
 922.111
 
-Refuges
-
-Art. 50 1 La délimitation des refuges est fixée par une ordonnance sur
-les refuges de chasse du canton du Jura5).
 2
 
-En cas de doute, la description textuelle des limites fait règle. S'il y a
-incertitude relativement aux limites d'un refuge ou à un endroit de
-passage, le garde-chasse compétent décide, en informant
-immédiatement le Département.
-Dispositions
-spéciales
-concernant les
-refuges
-
-Art. 51 1 Les chasseurs domiciliés dans un refuge ne doivent le
-traverser que par le plus court chemin établi et avec arme déchargée.
-2
-
-Lorsqu'il n'existe pas d'autre chemin, ou qu'il s'agirait d'un trop grand
-détour, les chasseurs peuvent, pour atteindre la région ouverte, traverser
-des refuges, mais seulement par les chemins établis et avec arme
-déchargée.
+Pour atteindre ces objectifs, les mesures de protection de la faune sauvage
+suivantes peuvent être prises dans ces zones :
+a) interdiction totale de chasser;
+b) interdiction de chasser certaines espèces;
+c) interdiction de chasser lors de certaines périodes;
+d) interdiction de quitter les chemins balisés;
+e) interdiction de porter une arme;
+f) limitation ou interdiction des activités dérangeantes;
+g) reconstitution d'habitats dégradés.
 3
 
-Les routes et chemins formant des limites de refuges peuvent être
-suivis avec une arme chargée.
-Conservation du
-gibier
+Le Gouvernement délimite les refuges et fixe les mesures de protection de la
+faune sauvage qui s'y appliquent.
+Nourrissage
 
-Art. 52 Le Département, après avoir consulté la commission de la faune,
-édicte un règlement relatif à la conservation du gibier pour l'exécution de
-mesures destinées à la protection de la faune et de la flore. Tout
-chasseur est tenu, dans la mesure du possible, de participer à l'exécution
-de telles mesures.
-CHAPITRE IV : Protection de la propriété foncière
+Art. 45 Le nourrissage des mammifères sauvages et des rapaces est soumis
+à l'autorisation de l'Office des eaux et de la protection de la nature. L'accord
+du propriétaire du bien-fonds est réservé.
 
-Carnassiers
+Naturalisation
+d'animaux
+sauvages
 
-Art. 53 Sont réputés carnassiers pouvant être tués, dans les conditions
-fixées à l'article 45 de la loi sur la chasse, par les propriétaires fonciers
-ou leurs mandataires : les blaireaux, renards, martres, fouines, putois,
-belettes et hermines.
+Art. 46 1 Toute personne domiciliée dans le canton et pratiquant la
+naturalisation d'animaux sauvages doit se faire enregistrer auprès de l'Office
+des eaux et de la protection de la nature.
+2
 
-Mesures de
-défense
-personnelle
-autorisées
+Tout animal sauvage doit être consigné dans un registre dès son entrée
+dans un atelier de naturalisation. L'Office des eaux et de la protection de la
+nature définit les indications devant obligatoirement figurer dans le registre.
+Une copie du registre est adressée chaque année à l'Office des eaux et de la
+protection de la nature.
+3
 
-Art. 54 Les mesures de défense personnelle autorisées par l'article 45
-de la loi sur la chasse peuvent être prises dans les régions ouvertes à la
-chasse et dans les refuges cantonaux. Pour les refuges fédéraux, ce
-sont les dispositions fédérales qui sont applicables, et pour les réserves
-naturelles, les arrêtés y relatifs du Gouvernement.
+Les animaux dont la naturalisation doit être déclarée à l'Office des eaux et
+de la protection de la nature au sens de l'article 5, alinéas 3 et 4, de
+l'ordonnance fédérale sur la chasse2) seront munis d'un signe distinctif dès
+leur entrée dans un atelier de naturalisation. Ce signe doit permettre leur
+identification en tout temps. Les travaux de naturalisation ne peuvent débuter
+que si l'Office des eaux et de la protection de la nature n'a pas fait valoir, dans
+les quinze jours suivant la déclaration, un intérêt scientifique ou pédagogique
+pour conserver la propriété de l'animal, conformément à l'article 32, alinéa 2.
+Animaux
+sauvages
+abattus
+illégalement
+
+Art. 47 1 Les dommages causés par un délit de chasse ou une contravention
+doivent, conformément à l'article 23 de la loi fédérale sur la chasse1), être
+réparés dans la mesure suivante :
+a) Putois, belette, chat sauvage
+b) Autres carnivores protégés (art. 7, al. 1, LChP1))
+
+1 000 francs
+3 000 francs
 
 13
 
 922.111
+c) Artiodactyles et lièvre brun
+d) Autres mammifères
+e) Rapaces diurnes et nocturnes
+f) Grand tétras, gélinotte des bois
+g) Autres oiseaux
 
-Contributions
-pour les mesures
-de protection
-
-Art. 55 1 Pour les versements faits par les communes conformément à
-l'article 25, lettres b à d, de la loi sur la chasse, les contributions sont
-réparties de la manière suivante :
-1. Prise en charge intégrale des frais :
-a) pour la création de zones de protection et de bosquets pour les
-oiseaux, pour autant que le projet ainsi que le devis aient d'abord
-été approuvés par le Département;
-b) plantation de buissons au bord des cours d'eau en faveur de la
-protection des oiseaux.
-2. Livraison gratuite de nichoirs et de nids d'hirondelles artificiels placés
-sur terrain public.
-3. Prise en charge des frais de matériel pour les mesures destinées à
-prévenir les dégâts causés par le gibier :
-a) moyens mécaniques pour la protection des plantes forestières;
-b) moyens chimiques de protection.
-4. Prise en charge des frais de matériel pour la construction de râteliers
-à fourrage pour les chevreuils, les lièvres et les faisans.
-5. Contributions aux écoles pour l'exécution de mesures destinées à
-prévenir les dégâts causés par le gibier.
-6. Octroi de primes pour tir légal de corneilles, de pies et de geais.
-2
-
-Les requêtes pour le versement de contributions doivent être formulées
-auprès de l'Office des eaux et de la protection de la nature.
-CHAPITRE V : Dispositions pénales
-Infractions aux
-prescriptions
-relatives à la
-chasse
-
-Art. 56 1 En tant que les dispositions fédérales sur la chasse et la
-protection des oiseaux ne sont pas applicables, les contraventions à la
-présente ordonnance et aux dispositions rendues pour son application
-seront réprimées conformément à l'article 55 de la loi sur la chasse.
-
-Confiscation et
-utilisation
-d'animaux
+1 000 francs
+800 francs
+3 000 francs
+3 000 francs
+500 francs
 
 2
 
-Confiscation
-d'armes et
-engins
+La réparation exigée est fixée dans une décision de l'Office des eaux et de
+la protection de la nature.
+CHAPITRE V : Dommages causés par la faune sauvage
+
+SECTION 1 : Prévention des dommages
+Mesures
+générales de
+prévention
+
+Art. 48 1 L'Office des eaux et de la protection de la nature peut organiser des
+tirs complémentaires lorsque la régulation des espèces par la chasse ou les
+autres mesures de prévention des dommages se révèlent inefficaces.
+2
+
+Lorsqu'il s'agit d'espèces protégées, seuls la capture ou le tir d'animaux
+isolés sont autorisés; l'assentiment préalable du Département fédéral de
+l’environnement, des transports, de l’énergie et de la communication (DETEC)
+demeure réservé (art. 12, al. 4, LChP1)).
 
 3
 
-Armes à feu
-prohibées; mise
-hors d'usage
+L'affouragement de la faune sauvage relève de la compétence de l'Office
+des eaux et de la protection de la nature. Il tend en particulier à maintenir les
+hardes de sangliers en milieu forestier et à favoriser leur dispersion.
 
 4
 
-Les animaux illicitement capturés, tenus en captivité, tués, mis en
-vente, acquis, aliénés, transportés, importés, exportés ou transités,
-seront confisqués et utilisés au profit de l'Etat lors même qu'aucune
-personne déterminée ne serait punissable (art. 60 LFCh).
-Les armes prohibées emportées à la chasse, de même que les engins
-interdits, seront confisqués sans égard à la punissabilité d'une personne
-déterminée.
-Les fusils-cannes, armes à feu pliables, démontables ou faites pour
-être dissimulées d'une autre manière, seront en outre rendus inutilisables
-(art. 44 et 60 LFCh).
+L'Office des eaux et de la protection de la nature réunit une fois par année
+les services et milieux concernés afin d'examiner les mesures
+d'affouragement à prendre.
+5
+
+L'Office des eaux et de la protection de la nature établit et met à jour
+régulièrement, d'entente avec l'Office des forêts et après consultation des
+milieux concernés, un plan d'affouragement comprenant :
+a) la liste des sites d'affouragement autorisés;
+b) la liste des personnes habilitées à nourrir;
+c) le type et la quantité d'aliments à distribuer;
+d) les périodes autorisées.
 
 14
 
 922.111
 
-5
-
-Les armes et engins non prohibés qui servent à commettre un délit de
-chasse peuvent être confisqués même si aucune personne déterminée
-n'est punissable.
-Séquestre
-provisoire
-
 6
 
-Armes et engins
-confisqués
+L'Office des eaux et de la protection de la nature établit et met à jour
+régulièrement une statistique des dommages provoqués par la faune
+sauvage. Cette statistique est accompagnée d'un plan indiquant la répartition
+géographique des dommages. Ces documents peuvent être consultés par les
+milieux intéressés.
+Mesures de
+prévention par
+les propriétaires
+ou leurs ayants
+droit
 
-7
-
-Indemnités
-
-Art. 57 1 Pour le gibier tiré, tué ou capturé illicitement il sera versé à
-l'Etat, en vertu de l'article 64 de la loi fédérale sur la chasse et la
-protection des oiseaux, les indemnités suivantes :
-
-Les organes de la police de la chasse doivent séquestrer
-provisoirement ou mettre en sûreté de quelque autre manière les objets
-ayant servi à commettre un acte punissable, ou susceptibles de
-constituer des moyens de preuve (art. 74 du Code de procédure
-pénale6)).
-Les armes et engins confisqués seront envoyés à l'Office des eaux et
-de la protection de la nature après clôture de la procédure pénale.
-
-Autour
-Biche
-Blaireau
-Bouquetin femelle
-Bouquetin mâle
-Brocard
-Castor
-Cerf
-Chamois femelle
-Chamois mâle
-Chevrette
-Cygne
-Ecureuil
-Epervier
-Faisan
-
-Fr.
-100.1 200.40.3 000.2 000.500.300.1 000.800.600.700.50.10.100.50.-
-
-Faon du cerf
-
-800.-
-
-Faon du chamois
-
-500.-
-
-Faon du chevreuil
-Faucon crécerelle
-Faucon hobereau
-Faucon pèlerin
-Grand-duc
-Grand tétras
-Hérisson
-Lièvre
-Loutre
-Lynx
-Martre
-Petit tétras
-Putois
-Renard
-Sanglier
-Autres hiboux et
-chouettes
-Autres oiseaux pouvant
-être chassés ou qui sont
-protégés
-
-Fr.
-200.100.200.500.800.500.50.100.1 000.300.200.200.200.40.500.100.-
-
-50.-
-
+Art. 49 1 Les exploitants de biens-fonds sont responsables de la prise des
+mesures de prévention dictées par les circonstances.
 2
 
-Lorsque les animaux sont tirés ou tués intentionnellement, il y a lieu de
-doubler l'indemnité.
+Les mesures de prévention sont notamment :
+
+a) la pose de clôtures ou d'autres moyens reconnus;
+b) la pose de protections individuelles aux arbres et arbustes;
+c) l'utilisation, sous réserve d'autorisation, de produits répulsifs compatibles
+avec l'environnement;
+d) l'acquisition d'animaux de garde (âne, chien, etc.).
 3
 
-Lorsque l'animal tiré ou tué illicitement peut être séquestré, sa valeur
-marchande est déduite de l'indemnité à payer.
+Lorsque l'Office des eaux et de la protection de la nature estime justifié la
+mise en place de telles mesures, une contribution financière est versée pour
+l'achat du matériel adéquat, à charge du Fonds des dommages causés par la
+faune sauvage. L'Office des eaux et de la protection de la nature peut
+toutefois mettre à disposition son propre matériel.
 4
 
-Les indemnités encaissées sont portées au compte d'Etat.
+Les frais de pose, d'entretien et d'exploitation du matériel sont à la charge
+des exploitants.
+5
 
+Aucune contribution financière ne sera versée :
+
+a) pour les installations habituellement nécessaires à la garde de petits
+animaux tels que volailles, lapins, etc.;
+b) pour les mesures de prévention visant à protéger les cultures dont le
+produit est destiné essentiellement à la consommation personnelle de
+l'exploitant.
+Contributions
+financières
+
+Art. 50 1 La contribution financière concerne la totalité des frais d'acquisition
+admis. Pour les pépinières, la contribution ne dépassera pas la moitié des
+frais admis.
+2
+
+L'Office des eaux et de la protection de la nature fixe au besoin des forfaits,
+de même que la période durant laquelle aucune nouvelle contribution
+financière ne sera versée pour le remplacement du matériel.
+3
+
+L'Office des eaux et de la protection de la nature décide dans chaque cas du
+montant de la contribution qui sera versée.
 15
 
 922.111
 
-Droit à une part
-de l'amende
+Mesures
+individuelles de
+protection
 
-Art. 58 1 Lors d'infractions volontaires aux prescriptions fédérales
-concernant la chasse, l'Office des eaux et de la protection de la nature
-verse au dénonciateur un tiers de l'amende infligée, mais cependant au
-maximum 300 francs.
+Art. 51 1 Avec l'autorisation de l'Office des eaux et de la protection de la
+nature, les exploitants peuvent, dans les limites de leurs fonds, prendre des
+mesures individuelles en vue de protéger de la faune sauvage les animaux
+domestiques, les biens-fonds et les cultures.
 2
 
-Pour les infractions par négligence aux prescriptions fédérales sur la
-chasse, la part à l'amende est fixée, en règle générale, à 5 francs.
-CHAPITRE VI : Autorités
-Département de
-l'Environnement
-et de
-l'Equipement
+De telles mesures peuvent être prises contre le renard, la fouine, la martre,
+la corneille noire, la pie, le geai des chênes et le pigeon domestique retourné
+à l'état sauvage, ainsi que contre les animaux protégés désignés à l'article 9,
+alinéa 1, de l'ordonnance fédérale sur la chasse2).
+3
 
-Art. 59 1 Le Département est l'autorité de surveillance pour tout le
-domaine de la chasse. Il exerce cette surveillance par l'intermédiaire de
-l'Office des eaux et de la protection de la nature.
+Les renards, fouines et martres ne peuvent être tirés ou capturés que dans
+un rayon de 200 mètres autour des maisons d'habitation et des bâtiments
+d'exploitation. Le tir ou la capture de ces espèces doit être annoncé à l'Office
+des eaux et de la protection de la nature dans les deux jours.
+4
 
-Office des eaux
-et de la
-protection de la
-nature
+L'Office des eaux et de la protection de la nature détermine les moyens et
+engins de chasse les mieux adaptés à l'espèce et au lieu.
+SECTION 2 : Indemnisation des dommages
 
+Dommages
+indemnisés
+
+Art. 52 1 Les dommages suivants sont indemnisés :
+a) les dommages causés aux cultures et aux forêts par les espèces pouvant
+être chassées;
+b) les dommages importants causés aux prairies et aux pâturages par les
+sangliers et les blaireaux;
+c) les dommages causés aux animaux de rente par les carnassiers protégés
+et les rapaces.
 2
 
-L'Office des eaux et de la protection de la nature dirige et contrôle la
-chasse. Il administre la régie de la chasse ainsi que les établissements
-d'élevage de gibier de l'Etat.
-CHAPITRE VII : Disposition finale
+Les dommages causés aux prairies et aux pâturages par les sangliers et les
+blaireaux peuvent aussi être réparés directement par les organisations
+cantonales de chasseurs, sous la surveillance de l'Office des eaux et de la
+protection de la nature.
+
+Dommages non
+indemnisés
+
+Art. 53 Les dommages suivants ne sont pas indemnisés :
+a) les dommages inférieurs à 200 francs par année et par exploitant;
+b) les dommages causés par des animaux contre lesquels il est possible de
+prendre des mesures individuelles de protection en vertu de l'article 51 cidessus;
+c) les dommages causés à la forêt et ne portant pas préjudice à sa
+conservation, à ses fonctions ou à sa régénération;
+
+16
+
+922.111
+d) les dommages causés aux cultures dont le produit est destiné
+essentiellement à la consommation personnelle de l'exploitant;
+e) les dommages causés aux prairies, pâturages et forêts propriété de
+collectivités publiques et exploités par ces dernières;
+f) les dommages causés aux cultures horticoles et aux pépinières.
+Annonce du
+dommage
+
+Art. 54 Tous les dommages causés par la faune sauvage doivent être
+annoncés à l'Office des eaux et de la protection de la nature immédiatement
+après avoir été constatés.
+
+Experts
+
+Art. 55 1 Le Département nomme un nombre suffisant d'experts chargés de
+procéder aux estimations.
+2
+
+Les experts devront acquérir les connaissances nécessaires en économie
+forestière et agricole. L'Office des eaux et de la protection de la nature veille à
+leur formation en collaboration avec les services concernés.
+3
+
+Le Département, en accord avec le Département des Finances, fixe le
+montant des indemnités versées aux experts qui n'appartiennent pas à
+l'administration cantonale.
+Estimation
+a) Moment
+
+Art. 56 1 L'estimation des dommages a lieu dans les meilleurs délais après
+leur annonce.
+2
+
+Jusqu'au moment de l'estimation, il est interdit aux exploitants de procéder à
+des récoltes qui empêcheraient par la suite de déterminer la cause et
+l'étendue du dommage.
+b) Autorité
+d'estimation
+
+Art. 57 1 L'estimation est faite par un expert désigné par l'Office des eaux et
+de la protection de la nature et choisi parmi les experts nommés par le
+Département.
+2
+
+Dans les cas complexes, l'expert peut, avec l'accord de l'Office des eaux et
+de la protection de la nature, s'adjoindre le concours d'un spécialiste
+indépendant.
+c) Obligation du
+lésé
+
+Art. 58 Le lésé ou son représentant est tenu d'assister à l'estimation.
+
+d) Mode de
+procéder
+
+Art. 59 Au besoin, le Département précise dans des directives le mode de
+procéder à l'estimation.
+
+17
+
+922.111
+
+e) Procès-verbal
+
+Art. 60 1 Le résultat de l'estimation est consigné dans un procès-verbal signé
+par l'expert.
+2
+
+Le lésé ou son représentant est également invité à signer le procès-verbal;
+s'il y consent, l'estimation est réputée acceptée, sous réserve de la décision
+de l'Office des eaux et de la protection de la nature relative à la fixation de
+l'indemnité.
+3
+
+Le procès-verbal est ensuite adressé à l'Office des eaux et de la protection
+de la nature en vue de la fixation de l'indemnité.
+
+Indemnités
+a) Taux
+
+Art. 61 1 Les taux des indemnités versées pour les dommages causés aux
+différents types de biens (arbres, céréales, herbes, produits maraîchers,
+animaux, etc.) sont fixés dans un arrêté du Département, sur proposition de
+l'Office des eaux et de la protection de la nature et après consultation des
+services concernés. L'arrêté définit également les dommages aux prairies et
+pâturages qui sont considérés comme importants et qui, de ce fait, seront
+indemnisés.
+2
+
+Pour la fixation de ces taux, il est tenu compte notamment des
+recommandations de la Société forestière suisse, de la Société suisse
+d'assurance contre la grêle et de l'Union suisse des paysans, ainsi que de la
+législation sur les épizooties.
+3
+
+Les dommages causés aux prairies et aux pâturages qui peuvent être
+réparés avant le début de la période de végétation ne donneront lieu à
+aucune indemnité pour perte de rendement.
+
+4
+
+Les indemnités versées sont imputées au Fonds des dommages causés par
+la faune sauvage.
+
+b) Réduction,
+refus
+
+Art. 62 L'Office des eaux et de la protection de la nature réduit l'indemnité ou,
+dans les cas graves, en refuse le versement lorsque :
+a) la demande contient volontairement des indications inexactes;
+b) la cause ou l'étendue du dommage n'ont pas pu être déterminées de façon
+certaine;
+c) l'annonce du dommage a été faite tardivement et que, de ce fait, des
+mesures de prévention en vue d'éviter de nouveaux dommages n'ont pas
+pu être mises en place rapidement;
+d) les mesures de prévention raisonnables n'ont pas été prises ou la pose ou
+l'entretien du matériel de prévention ont été négligés;
+
+18
+
+922.111
+e) les plantations forestières endommagées n'ont pas été effectuées avec
+des essences adaptées à la station.
+c) Fixation de
+l'indemnité
+
+Art. 63 1 Le montant de l'indemnité est fixé par l'Office des eaux et de la
+protection de la nature sur la base du procès-verbal d'estimation et compte
+tenu d'une éventuelle réduction de l'indemnité. Le refus de l'indemnité
+demeure réservé.
+2
+
+Lorsqu'il est établi que la demande d'indemnisation était abusive, les frais de
+la procédure sont mis à la charge du requérant.
+SECTION 3 : Voies de droit
+Voies de droit
+
+Art. 64 1 La décision de l'Office des eaux et de la protection de la nature
+fixant le montant de l'indemnité ou en refusant l'octroi (art. 63), de même que
+celle relative au versement de contributions financières (art. 50), peuvent faire
+l'objet d'une opposition, puis d'un recours à la Chambre administrative du
+Tribunal cantonal, conformément au Code de procédure administrative5). Le
+délai d'opposition et de recours contre la décision prise en vertu de l'article 63
+est de cinq jours.
+2
+
+Si l'opposition porte sur l'estimation du dommage, l'Office des eaux et de la
+protection de la nature désigne, au besoin, un nouvel expert pour procéder à
+une estimation complémentaire à laquelle assistera le premier expert.
+CHAPITRE VI : Dispositions finales
+Abrogation
+
+Art. 65 Les ordonnances suivantes sont abrogées :
+a) ordonnance du 28 octobre 2003 concernant la prévention et
+l'indemnisation des dommages causés par la faune sauvage;
+b) ordonnance du 5 octobre 2004 relative à la formation et aux examens des
+candidats chasseurs;
+c) ordonnance du 6 décembre 1978 portant exécution de la loi du 26 octobre
+1978 sur la chasse et la protection du gibier et des oiseaux;
+d) ordonnance du 6 décembre 1978 concernant le contrôle et l'utilisation des
+armes de chasse;
+e) ordonnance du 6 décembre 1978 sur les refuges de chasse;
+f) ordonnance du 6 décembre 1978 sur le fonds en faveur de la recherche
+concernant le gibier.
+
+19
+
+922.111
 
 Entrée en
 vigueur
 
-Art. 60 Le Gouvernement fixe la date de l'entrée en vigueur7) de la
-présente ordonnance.
-Delémont, le 6 décembre 1978
+Art. 66 La présente ordonnance entre en vigueur le 1er mars 2007.
+Delémont, le 6 février 2007
 
-AU NOM DE L'ASSEMBLEE CONSTITUANTE
-DE LA REPUBLIQUE ET CANTON DU JURA
-Le président : François Lachat
-Le secrétaire général : Joseph Boinay
+AU NOM DU GOUVERNEMENT DE LA
+REPUBLIQUE ET CANTON DU JURA
+Le président : Laurent Schaffter
+Le chancelier : Sigismond Jacquod
+
+Les articles 40, 42 à 44 et 51 ont été approuvés par le Département fédéral de
+l'environnement, des transports, de l'énergie et de la communication le 25 avril 2007
 
 1)
-
 2)
 3)
 4)
 5)
 6)
-7)
 
-Ordonnance d'exécution du 26 mai 1967 de la loi du 9 avril 1967 sur la chasse, ainsi
-que la protection du gibier et des oiseaux (RSB 922.111)
-RSJU 922.11
-RS 311.0
 RS 922.0
-RSJU 922.63
-RSJU 321.1
-er
-1 janvier 1979
+RS 922.01
+RSJU 922.11
+RSJU 172.356
+RSJU 175.1
+RS 451.1
 
-16
+20
