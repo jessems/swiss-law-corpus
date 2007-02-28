@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
 title: "Loi fédérale du 18 décembre 1987 sur le droit international privé (LDIP)"
 short: "LDIP"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1776_1776_1776-20070101-fr-pdf-a.pdf"
+version: "2007-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20070301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1776_1776_1776-20070301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le droit international privé
 291
 
 (LDIP)
-du 18 décembre 1987 (Etat le 18 avril 2006)
+du 18 décembre 1987 (Etat le 20 février 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu la compétence de la Confédération en matière de relations extérieures1,
@@ -813,6 +813,10 @@ Régimes matrimoniaux
 Art. 51
 I. Compétence
 
+11
+
+12
+
 Sont compétentes pour connaître des actions ou ordonner les mesures
 relatives aux régimes matrimoniaux:
 a.
@@ -834,6 +838,12 @@ dans les autres cas, les autorités judiciaires ou administratives
 suisses compétentes pour statuer sur les effets du mariage
 (art. 46, 47).
 
+RS 0.211.213.01
+
+291
+
+Loi fédérale
+
 Art. 52
 II. Droit
 applicable
@@ -841,28 +851,18 @@ applicable
 de droit
 a. Principe
 
-11
-
-12
-
 1 Le régime matrimonial est régi par le droit choisi par les époux.
-2 Les époux peuvent choisir le droit de l’Etat dans lequel ils sont tous
 
-deux domiciliés ou seront domiciliés après la célébration du mariage,
-
-RS 0.211.213.01
-
-291
-
-Loi fédérale
-
-ou le droit d’un Etat dont l’un d’eux a la nationalité. L’art. 23, al. 2,
-n’est pas applicable.
-Art. 53
 b. Modalités
 
 1 L’élection de droit doit faire l’objet d’une convention écrite ou res-
 
+2 Les époux peuvent choisir le droit de l’Etat dans lequel ils sont tous
+
+deux domiciliés ou seront domiciliés après la célébration du mariage,
+ou le droit d’un Etat dont l’un d’eux a la nationalité. L’art. 23, al. 2,
+n’est pas applicable.
+Art. 53
 sortir d’une façon certaine des dispositions du contrat de mariage; en
 outre, elle est régie par le droit choisi.
 2 L’élection de droit peut être faite ou modifiée en tout temps. Si elle
@@ -908,6 +908,13 @@ mariage. Les époux peuvent convenir par écrit d’exclure la rétroactivité.
 2 Le changement de domicile n’a pas d’effet sur le droit applicable
 
 lorsque les époux sont convenus par écrit de maintenir le droit antérieur ou lorsqu’ils sont liés par un contrat de mariage.
+
+13
+
+291
+
+Droit international privé
+
 Art. 56
 3. Forme
 du contrat
@@ -916,14 +923,8 @@ de mariage
 Le contrat de mariage est valable quant à la forme s’il satisfait aux
 conditions du droit applicable au fond ou du droit du lieu où l’acte a
 été passé.
-
-13
-
-291
-
-Droit international privé
-
 Art. 57
+
 4. Rapports
 juridiques avec
 les tiers
@@ -983,6 +984,11 @@ I. Compétence
 14
 
 Sont compétents pour connaître d’une action en divorce ou en séparation de corps:
+
+291
+
+Loi fédérale
+
 a.
 
 les tribunaux suisses du domicile de l’époux défendeur;
@@ -992,23 +998,18 @@ b.
 les tribunaux suisses du domicile de l’époux demandeur, si
 celui-ci réside en Suisse depuis une année ou est suisse.
 
-291
-
-Loi fédérale
-
 Art. 60
 2. For d’origine
 
 Lorsque les époux ne sont pas domiciliés en Suisse et que l’un d’eux
 est suisse, les tribunaux du lieu d’origine sont compétents pour connaître d’une action en divorce ou en séparation de corps, si l’action ne
 peut être intentée au domicile de l’un des époux ou si l’on ne peut raisonnablement exiger qu’elle le soit.
+Art. 61
 
 II. Droit
 applicable
 
 1 Le divorce et la séparation de corps sont régis par le droit suisse.
-
-Art. 61
 2 Toutefois, lorsque les époux ont une nationalité étrangère commune
 
 et qu’un seul est domicilié en Suisse, leur droit national commun est
@@ -1049,15 +1050,14 @@ sur les effets accessoires.
 
 effets accessoires du divorce ou de la séparation de corps. Sont réservées les dispositions de la présente loi relatives au nom (art. 37 à 40), à
 l’obligation alimentaire entre époux (art. 49), au régime matrimonial
-(art. 52 à 57), aux effets de la filiation (art. 82 et 83) et à la protection
-des mineurs (art. 85).
-
 15
 
 291
 
 Droit international privé
 
+(art. 52 à 57), aux effets de la filiation (art. 82 et 83) et à la protection
+des mineurs (art. 85).
 Art. 64
 V. Complément
 ou modification
@@ -1775,7 +1775,8 @@ droit qui s’applique a ceux-ci.
 
 le droit mis en gage.
 Art. 106
-b. Titres représentatifs de
+b. Titres
+représentatifs de
 marchandises
 
 1 Le droit désigné dans un titre détermine si ce titre représente la mar-
@@ -3089,7 +3090,7 @@ si la décision est exécutoire dans l’Etat où elle a été rendue;
 
 b.
 
-s’il n’y a pas de motif de refus au sens de l’art. 27, et
+s’il n’y a pas de motif de refus au sens de l’art. 27; et
 
 c.
 
@@ -3425,6 +3426,9 @@ requerra le concours du juge du siège du tribunal arbitral.
 Art. 186
 
 VII. Compétence 1 Le tribunal arbitral statue sur sa propre compétence.
+1bis Il statue sur sa compétence sans égard à une action ayant le même
+objet déjà pendante entre les mêmes parties devant un autre tribunal
+étatique ou arbitral, sauf si des motifs sérieux commandent de suspendre la procédure.49
 2 L’exception d’incompétence doit être soulevée préalablement à toute
 
 défense sur le fond.
@@ -3467,6 +3471,8 @@ définitif.
 Recours
 1. Principe
 
+49
+
 50
 
 1 La sentence est définitive dès sa communication.
@@ -3475,6 +3481,13 @@ Recours
 a.
 
 lorsque l’arbitre unique a été irrégulièrement désigné ou le tribunal arbitral irrégulièrement composé;
+
+Introduit par le ch. I de la LF du 6 oct. 2006 (Arbitrage. Compétence), en vigueur depuis le
+1er mars 2007 (RO 2007 387 388; FF 2006 4469 4481).
+
+291
+
+Loi fédérale
 
 b.
 
@@ -3486,10 +3499,6 @@ c.
 lorsque le tribunal arbitral a statué au-delà des demandes dont
 il était saisi ou lorsqu’il a omis de se prononcer sur un des
 chefs de la demande;
-
-291
-
-Loi fédérale
 
 d.
 
@@ -3504,12 +3513,12 @@ lorsque la sentence est incompatible avec l’ordre public.
 
 l’al. 2, let. a et b, est ouvert; le délai court dès la communication de la
 décision.
-Art. 19149
+Art. 19150
 2. Autorité de
 recours
 
 Le recours n’est ouvert que devant le Tribunal fédéral. La procédure
-est régie par l’art. 77 de la loi du 17 juin 2005 sur le Tribunal fédéral50.
+est régie par l’art. 77 de la loi du 17 juin 2005 sur le Tribunal fédéral51.
 
 X. Renonciation
 au recours
@@ -3526,7 +3535,7 @@ l’art. 190, al. 2.
 
 celles-ci doivent être exécutées en Suisse, la convention de New York
 du 10 juin 1958 pour la reconnaissance et l’exécution des sentences
-arbitrales étrangères51 s’applique par analogie.
+arbitrales étrangères52 s’applique par analogie.
 Art. 193
 XI. Dépôt et
 certificat de
@@ -3542,24 +3551,14 @@ est exécutoire.
 
 été rendue conformément aux dispositions de la présente loi; un tel
 certificat vaut dépôt.
-Art. 194
-XII. Sentences
-arbitrales
-étrangères
 
-49
 50
 51
 52
 
-La reconnaissance et l’exécution des sentences arbitrales étrangères
-sont régies par la convention de New York du 10 juin 1958 pour la
-reconnaissance et l’exécution des sentences arbitrales étrangères52.
-
 Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral,
 en vigueur depuis le 1er janv. 2007 (RS 173.110).
 RS 173.110
-RS 0.277.12
 RS 0.277.12
 
 51
@@ -3567,6 +3566,15 @@ RS 0.277.12
 291
 
 Droit international privé
+
+Art. 194
+XII. Sentences
+arbitrales
+étrangères
+
+La reconnaissance et l’exécution des sentences arbitrales étrangères
+sont régies par la convention de New York du 10 juin 1958 pour la
+reconnaissance et l’exécution des sentences arbitrales étrangères53.
 
 Chapitre 13 Dispositions finales
 Section 1
@@ -3607,6 +3615,17 @@ tés judiciaires ou administratives suisses avant l’entrée en vigueur de
 la présente loi, peuvent à nouveau être introduites après son entrée en
 vigueur, si la compétence d’une autorité suisse est dorénavant établie
 par la nouvelle loi et si la prétention litigieuse peut encore être invoquée.
+
+53
+
+52
+
+RS 0.277.12
+
+291
+
+Loi fédérale
+
 Art. 198
 2. Droit
 applicable
@@ -3618,14 +3637,8 @@ Art. 199
 3. Reconnaissance et
 exécution
 
-52
-
 Les requêtes en reconnaissance ou en exécution d’une décision étrangère qui étaient pendantes lors de l’entrée en vigueur de la présente loi
 sont régies par celle-ci en ce qui concerne les conditions de la reconnaissance et de l’exécution.
-
-291
-
-Loi fédérale
 
 Section 3
 
@@ -3635,9 +3648,9 @@ Art. 200
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 198953
+Date de l’entrée en vigueur: 1er janvier 198954
 
-53
+54
 
 ACF du 27 oct. 1988 (RO 1988 1827)
 
@@ -3653,46 +3666,46 @@ Abrogation et modification du droit en vigueur
 I. Abrogation du droit en vigueur
 Sont abrogées dès l’entrée en vigueur de la présente loi:
 
-54
 55
 56
 57
 58
 59
 60
+61
 
 54
 
 a.
 
-la loi fédérale du 25 juin 1891 sur les rapports de droit civil des citoyens établis ou en séjour54;
+la loi fédérale du 25 juin 1891 sur les rapports de droit civil des citoyens établis ou en séjour55;
 
 b.
 
-l’art. 418b, al. 2, du code des obligations55;
+l’art. 418b, al. 2, du code des obligations56;
 
 c.
 
-l’art. 14 des dispositions finales et transitoires du code des obligations56;
+l’art. 14 des dispositions finales et transitoires du code des obligations57;
 
 d.
 
-l’art. 85 de la loi fédérale du 19 décembre 1958 sur la circulation routière57;
+l’art. 85 de la loi fédérale du 19 décembre 1958 sur la circulation routière58;
 
 e.
 
 l’art. 30 de la loi fédérale du 26 septembre 1890 concernant la protection des
 marques de fabrique et de commerce, des indications de provenance et des
-mentions de récompenses industrielles58;
+mentions de récompenses industrielles59;
 
 f.
 
 l’art. 14, al. 3, de la loi fédérale du 30 mars 1900 sur les dessins et modèles
-industriels59;
+industriels60;
 
 g.
 
-l’art. 41, al. 2, de la loi fédérale du 20 mars 1975 sur la protection des obtentions végétales60.
+l’art. 41, al. 2, de la loi fédérale du 20 mars 1975 sur la protection des obtentions végétales61.
 
 [RS 2 727; RO 1972 2873 ch. II 1, 1977 237 ch. II 1, 1986 122 ch. II 1]
 RS 220
@@ -3708,7 +3721,7 @@ Loi fédérale
 291
 
 II. Modifications du droit en vigueur
-1. Loi fédérale d’organisation judiciaire du 16 décembre 194361
+1. Loi fédérale d’organisation judiciaire du 16 décembre 194362
 Art. 43, titre marginal et al. 1
 ...
 Art. 43a
@@ -3726,7 +3739,7 @@ Art. 60, al. 1, let c
 Art. 61, al. 1
 ...
 
-61
+62
 
 [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
@@ -3752,16 +3765,16 @@ Art. 68 al. 1 et 1bis
 Art. 85, let. c
 ...
 
-2. Loi fédérale du 25 juin 1954 sur les brevets d’invention62
+2. Loi fédérale du 25 juin 1954 sur les brevets d’invention63
 Art. 75, al. 1, let. b
 ...
 
-3. Loi fédérale de procédure civile fédérale du 4 décembre 194763
+3. Loi fédérale de procédure civile fédérale du 4 décembre 194764
 Art. 2, al. 2
 ...
 
-62
 63
+64
 
 56
 
