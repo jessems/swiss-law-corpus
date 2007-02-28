@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordinanza del DFF del 27 gennaio 2005 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20070201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20070201-it-pdf-a.pdf"
+version: "2007-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20070301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20070301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 27 gennaio 2005 (Stato 27 febbraio 2007)
+del 27 gennaio 2005 (Stato 1° marzo 2007)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 4 capoverso 1 e 6 capoversi 1 e 2 dell’ordinanza
@@ -178,6 +178,7 @@ BUT
 892.70
 
 4
+
 5
 6
 7
@@ -189,15 +190,16 @@ BUT
 683.70
 
 Aggiornato dai n. I delle O del DFF del 9 mag. 2005 (RU 2005 2255), del 28 set. 2006
-(RU 2006 4131), del 30 nov. 2006 (RU 2006 5351) e del 31 gen. 2007 (RU 2007 491).
-RS 632.10, All.
+(RU 2006 4131), del 30 nov. 2006 (RU 2006 5351), del 31 gen. 2007 (RU 2007 491) e
+del 28 feb. 2007 (RU 2007 733).
+RS 632.10 allegato
 N. 1 dell’all. all’O del DFE del 7 dic. 1998 concernente l’importo degli aiuti per i latticini
 e le prescrizioni relative all’importazione di latte intero in polvere (RS 916.350.21).
 Le differenze di prezzo tra la Svizzera e l’UE corrispondono alle differenze di prezzo per
 il latte magro in polvere, il latte intero in polvere o il burro giusta il Prot. n. 2 riguardante
 taluni prodotti agricoli trasformati dell’Acc. di libero scambio del 22 lug. 1972 tra la
 Confederazione Svizzera e la Comunità economica europea (RS 0.632.401.2) risp. le
-verifiche dei prezzi dell’Ufficio federale dell'agricoltura (periodo di verifica: da lug./se.
+verifiche dei prezzi dell’Ufficio federale dell’agricoltura (periodo di verifica: da lug./se.
 2006).
 
 Contributi all’esportazione dei prodotti agricoli di base
@@ -459,20 +461,20 @@ verso altri Paesi
 58.20
 58.20
 28.80
-36.36c
-36.36c
-36.18c
+33.33c
+33.33c
+33.17c
 14.65c, d
 18.89c
 0c
-10.89c
+10.01c
 61.61c
-13.33c
-30.36c
-9.35c
+12.22c
+27.83c
+8.91c
 61.61c
 53.55c
-30.36c
+27.83c
 18.89c
 
 632.111.723.1
@@ -522,13 +524,13 @@ verso altri Paesi
 
 53.55c
 11.00c
-36.36c
-21.21c
-13.33c
+33.33c
+19.49c
+12.22c
 18.89c
 53.55c
-24.97c
-13.64c
+22.88c
+12.54c
 11.00c
 11.00c
 53.55c
@@ -543,16 +545,14 @@ b
 c
 d
 
-Per la fabbricazione di prodotti della voce di tariffa 2103.9000
+Per la fabbricazione di prodotti della voce di tariffa 2103.9000 1.05
 L’aliquota dei contributi all’esportazione corrisponde alla
 differenza di prezzi Svizzera – UE per farina di grano tenero
-giusta la verifica dei prezzi dell’Ufficio federale dell'agricoltura (periodo di verifica: da settembre a ottobre 2006).
+giusta la verifica dei prezzi dell’UFA (periodo di verifica: da
+settembre a ottobre 2006).
 Per le merci importate a un’aliquota di dazio ridotta fa stato
 tale aliquota.
 Allo stato di sciroppo
-
-1.05
-
 15.95
 
 5
