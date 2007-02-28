@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 10.02"
 title: "Règlement d'application de l'ordonnance limitant le nombre des étrangers"
 lang: "fr"
-version: "2006-07-06"
-source: "https://www.lexfind.ch/tolv/174745/fr"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/174746/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31355"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ Chapitre II Autorités compétentes et commission tripartite
 Art. 3 Autorités compétentes
 1 Le département de la solidarité et de l'emploi (1) (ci-après : le département) est chargé, conjointement avec le département des institutions, (1) de l'application de l'ordonnance.
 2 Le département des institutions, (1) soit l'office cantonal de la population, reçoit les demandes d'autorisation de séjour pour prise d'emploi portant le nom du travailleur concerné et
-requiert le préavis du département, soit l'office de la main-d'œuvre étrangère (ci-après : l'office) dans les cas prévus par la loi.
+requiert le préavis du département, soit l'office cantonal de l'inspection et des relations du travail (5) (ci-après : l'office) dans les cas prévus par la loi.
 3 Le département prend l'avis du conseil de surveillance du marché de l'emploi, institué par la loi cantonale sur le service de l'emploi et la location de services, du 18 septembre 1992,
 pour toutes les questions relatives à l'application du présent règlement.
 4 Le conseil de surveillance du marché de l'emploi peut nommer des groupes de travail chargés de traiter des problèmes de main-d'œuvre étrangère dans des secteurs particuliers de
@@ -64,7 +64,7 @@ Art. 4 Commission tripartite pour l'économie(2)
 2 Cette commission comprend :
 a) le directeur de l'office ou son suppléant;
 b) 3 représentants des départements cantonaux intéressés;
-c) 7 représentants des employeurs et 7 représentants des travailleurs.
+c) 4 représentants des employeurs et 4 représentants des travailleurs. (6)
 3 Assiste aux séances de la commission au titre d'expert, lorsque cela est nécessaire, un représentant du secteur de la santé ou un représentant du secteur de l'enseignement.
 Art. 5 Organisation
 1 La commission est présidée par le directeur de l'office ou son suppléant.
@@ -78,10 +78,10 @@ marché de l'emploi suisse ainsi que celui des Etats parties à un accord sur la
 2 Le Conseil d'Etat, sur préavis du conseil de surveillance du marché de l'emploi, répartit le nombre d'unités des contingents entre les secteurs de l'économie.
 Art. 7 Autorisations à l'année (permis B)
 1 Les demandes de permis B au sens de l'article 14 de l'ordonnance doivent parvenir à l'office cantonal de la population au moyen du formulaire officiel.
-2 L'office de la main-d'œuvre étrangère prend sa décision après consultation de la commission tripartite.
+2 L'office cantonal de l'inspection et des relations du travail (5) prend sa décision après consultation de la commission tripartite.
 Art. 8 Autorisations de courte durée (permis L)
 1 Les demandes de permis L au sens de l'article 20 de l'ordonnance doivent parvenir à l'office cantonal de la population au moyen du formulaire officiel.
-2 L'office de la main-d'œuvre étrangère prend sa décision après consultation de la commission tripartite.
+2 L'office cantonal de l'inspection et des relations du travail (5) prend sa décision après consultation de la commission tripartite.
 3 L'autorisation de courte durée peut être prolongée conformément à l'article 20, alinéa 3, de l'ordonnance.
 
 Chapitre IV Autorisations non contingentées
@@ -89,15 +89,15 @@ Section 1 Autorisations pour frontaliers (permis G)
 Art. 9 Dépôt de la demande
 Les demandes de permis G au sens de l'article 23, de l'ordonnance, doivent parvenir à l'office cantonal de la population au moyen du formulaire officiel.
 Art. 10 Préavis de la commission tripartite
-1 Sont soumises à l'appréciation de la commission tripartite prévue à l'article 4, les demandes concernant :
 
+1 Sont soumises à l'appréciation de la commission tripartite prévue à l'article 4, les demandes concernant :
 a) les travailleurs frontaliers prenant un emploi pour la première fois;
 b) les travailleurs frontaliers reprenant un emploi après une interruption supérieure à 3 mois lorsqu'ils ne totalisent pas 10 ans d'activité, respectivement 6 mois au-delà de 10 ans
 d'activité;
 c) les travailleurs frontaliers changeant de place lorsqu'ils sont occupés à Genève depuis moins de 2 ans;
 d) les travailleurs frontaliers changeant de profession.
-2 Lors de l'octroi d'autorisations pour frontaliers, l'office de la main-d'œuvre étrangère veille à ce que le nombre de ceux-ci se situe dans une proportion appropriée par rapport à l'effectif
-total du personnel de l'entreprise, conformément à l'article 24, alinéa 1, de l'ordonnance.
+2 Lors de l'octroi d'autorisations pour frontaliers, l'office cantonal de l'inspection et des relations du travail (5) veille à ce que le nombre de ceux-ci se situe dans une proportion appropriée
+par rapport à l'effectif total du personnel de l'entreprise, conformément à l'article 24, alinéa 1, de l'ordonnance.
 
 Section 2 Autres autorisations
 Art. 11 Préavis de la commission tripartite
@@ -112,7 +112,7 @@ Art. 12(2) Travailleurs détachés et indépendants d'un Etat non partie à un a
 1 Toute prestation de service, quelle qu'en soit la durée, exécutée par un travailleur détaché par une entreprise établie dans un Etat qui n'est pas partie à un accord sur la libre
 circulation ou par un indépendant ressortissant d'un Etat qui n'est pas partie à un accord sur la libre circulation, est soumise à autorisation et régie par les dispositions de l'ordonnance.
 2 Les demandes d'autorisation doivent parvenir à l'office cantonal de la population au moyen du formulaire officiel.
-3 L'office de la main-d'œuvre étrangère rend un préavis conformément aux dispositions de l'ordonnance.
+3 L'office cantonal de l'inspection et des relations du travail (5) rend un préavis conformément aux dispositions de l'ordonnance.
 Art. 13(2) Autres prestations
 1 Toute prestation de services exécutée par un travailleur détaché par une entreprise établie dans un Etat partie à un accord sur la libre circulation et dont la durée est supérieure à 90
 jours par année civile ou à 3 mois consécutifs est soumise à autorisation et régie par les dispositions de l'ordonnance.
@@ -123,7 +123,7 @@ ou à 3 mois consécutifs est soumise à autorisation et régie par les disposit
 4 Toute prestation de services, quelle qu'en soit la durée, qui relève de la location de services et des services financiers est soumise à autorisation et régie par les dispositions de
 l'ordonnance.
 5 Les demandes d'autorisation doivent parvenir à l'office cantonal de la population au moyen du formulaire officiel.
-6 L'office de la main-d'œuvre étrangère rend un préavis conformément aux dispositions de l'ordonnance.
+6 L'office cantonal de l'inspection et des relations du travail (5) étrangère rend un préavis conformément aux dispositions de l'ordonnance.
 [Art. 14, 15, 16, 17, 18] (2)
 
 Chapitre VI Procédure
@@ -149,30 +149,40 @@ Une taxe administrative est perçue auprès des employeurs pour chaque demande i
 Art. 24 Barème
 1 Le montant de la taxe est fixé selon la nature de l'autorisation de travail sollicitée.
 2 L'examen par l'office des demandes d'autorisation de travail est facturé selon le barème suivant :
-a) demandes de courte durée (articles 13, lettre c, et 20, alinéa 4, de l'ordonnance)
-
-50 F(2)
-
-b) demandes d'autorisation pour frontaliers, séjour de courte durée ainsi que pour les autorisations ne donnant pas lieu à une prise d'unité sur les contingents
-
-150 F
-
-c) demandes d'autorisation de séjour à l'année et autres demandes nécessitant un examen analogue
-
-250 F
-
-d) demandes de changement de place ou de profession soumises à contrôle pour les ressortissants étrangers résidents et les frontaliers
+a) demandes de courte durée (article 13, lettre c, et 20,
+alinéa 4, de l'ordonnance)
 
 50 F
 
-e) décision constatant le non-respect des prescriptions du droit des étrangers (avertissement)
+b) demandes d'autorisation pour l'exercice d'une première activité des requérants d'asile et des personnes admises à titre provisoire
 
-250 F (2)
+50 F
 
-f) décision de non-entrée en matière en cas de violation du droit des étrangers
+c) demandes d'autorisation pour frontalier, séjour de courte durée et exercice d'une première activité dans le cadre du regroupement familial
 
-500 F (2)
+200 F
 
+d) demandes d'autorisation de séjour à l'année
+
+300 F
+
+e) demandes de changement de canton, de place et de profession soumises à contrôle pour les ressortissants étrangers résidents et les frontaliers
+
+50 F
+
+f) demandes de prolongation et de renouvellement des autorisations
+
+50 F
+
+g) décision constatant le non-respect des prescriptions du droit des étrangers (avertissement)
+
+250 F
+
+h) décision de non-entrée en matière en cas de violation du droit des étrangers
+
+500 F (4)
+
+3 Les demandes en reconsidération sont soumises aux mêmes taxes que celles applicables aux demandes initiales. (4)
 Art. 25 Perception
 Les décisions de l'office sont facturées par l'office dès réception du dossier de l'office cantonal de la population.
 
@@ -184,6 +194,7 @@ Art. 27 Recours contre les décisions de l'office cantonal de la population
 Reste réservé le recours contre les décisions de l'office cantonal de la population fondées sur d'autres motifs, conformément à la loi d'application de la loi fédérale sur le séjour et
 l'établissement des étrangers, du 16 juin 1988.
 Art. 28 Autorisations provisoires
+
 Durant la procédure de recours, l'office cantonal de la population ne peut délivrer d'autorisation provisoire en faveur du ressortissant étranger faisant l'objet de la décision contre
 laquelle le recours est interjeté.
 
@@ -204,7 +215,7 @@ Intitulé
 
 J 2 10.02
 
-R d'application de l'ordonnance limitant le nombre des étrangers
+R d’application de l’ordonnance limitant le nombre des étrangers
 
 Date d'adoption
 
@@ -220,8 +231,24 @@ Entrée en vigueur
 28.02.2006
 06.07.2006
 
+06.12.2006
+07.02.2007
+20.02.2007
+21.02.2007
+
+01.01.2007
+15.02.2007
+20.02.2007
+01.03.2007
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3)
 2. n. : 24/2e-f;
 n.t. : préambule, 1, 2/1a, 4 (note), 12, 13, 24/2a, 26;
 a. : sections 1-2 du chap. V, 14-18
+3. n.t. : 24/2b, 24/2c
+4. n. : 24/3; n.t. : 24/2
+5. n.t. : rectification selon 7C/1, B 2 05 (3/2, 7/2, 8/2, 10/2, 12/3, 13/6)
+6. n.t. : 4/2c
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
