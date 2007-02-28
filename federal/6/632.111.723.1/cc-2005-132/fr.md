@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordonnance du DFF du 27 janvier 2005 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20070201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20070201-fr-pdf-a.pdf"
+version: "2007-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20070301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20070301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 27 janvier 2005 (Etat le 27 février 2007)
+du 27 janvier 2005 (Etat le 1er mars 2007)
 
 Le Département fédéral des finances,
 vu l’art. 4, al. 1 et 6, al. 1 et 2, de l’ordonnance du 22 décembre 2004
@@ -187,7 +187,7 @@ BUT
 (e monde = c monde + d )
 
 Mise à jour selon le ch. I des O du DFF du 9 mai 2005 (RO 2005 2255), du 28 sept. 2006
-(RO 2006 4131), du 30 nov. 2006 (RO 2006 5351) et du 31 janv. 2007 (RO 2007 491).
+(RO 2006 4131), du 31 janv. 2007 (RO 2007 491) et du 28 fév. 2007 (RO 2007 733).
 RS 632.10 annexe
 Ch. 1 de l’annexe à l’O du DFE du 7 déc. 1998 concernant le montant des aides pour les
 produits laitiers et les dispositions relatives à l’importation de poudre de lait entier
@@ -377,7 +377,8 @@ ch. 3 et 4
 Taux des contributions à l’exportation pour les matières
 de base autres que celles du lait
 
-Les taux des contributions à l’exportation pour les produits agricoles de base suivants s’élèvent à:
+Les taux des contributions à l’exportation pour les produits agricoles de base
+suivants s’élèvent à:
 Numéro du tarif des douanes
 
 Taux en fr. par 100 kg
@@ -459,20 +460,20 @@ ex
 58.20
 58.20
 28.80
-36.36c
-36.36c
-36.18c
+33.33c
+33.33c
+33.17c
 14.65c, d
 18.89c
 0c
-10.89c
+10.01c
 61.61c
-13.33c
-30.36c
-9.35c
+12.22c
+27.83c
+8.91c
 61.61c
 53.55c
-30.36c
+27.83c
 18.89c
 53.55c
 
@@ -518,13 +519,13 @@ vers les autres pays
 0
 
 11.00c
-36.36c
-21.21c
-13.33c
+33.33c
+19.49c
+12.22c
 18.89c
 53.55c
-24.97c
-13.64c
+22.88c
+12.54c
 11.00c
 11.00c
 53.55c
@@ -544,7 +545,7 @@ Pour la fabrication de produits du numéro 2103.9000 du tarif
 Le taux des contributions à l’exportation correspond à la
 différence de prix Suisse – UE pour la farine de blé tendre
 selon les relevés des prix de l’Office fédéral de l’agriculture
-(période de relevés septembre à octobre 2006)
+(période de relevés septembre–octobre 2006)
 Pour les marchandises importées à un taux de droit réduit,
 le taux de la contribution à l’exportation correspond au taux
 réduit
