@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "282.222"
-title: "Verordnung über die Ausbildung und Prüfung der Betreibungs- und Konkursbeamtinnen und -beamten"
+title: "Verordnung über die Ausbildung der Betreibungs- und Konkursbeamtinnen sowie Betreibungs- und Konkursbeamten"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/120026/fr"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/120032/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21735"
 format: "pdf"
 ---
@@ -21,15 +21,20 @@ dettes et la faillite (LiLP) [RSB 281.1],
 sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
 arrête:
 
-Art. 1
+Art. 1 [Teneur du 19. 12. 2007]
 But
-La présente ordonnance réglemente la formation dans le domaine des poursuites et des faillites ainsi que
-dans les domaines annexes afin de garantir une offre optimale et de donner aux personnes intéressées la
-possibilité de se préparer au certificat de capacité fédéral (art. 5 LiLP [RSB 281.1]).
+1 La présente ordonnance réglemente la formation dans le domaine des poursuites et des faillites ainsi
+
+que dans les domaines annexes afin de garantir une offre optimale et de donner aux personnes
+intéressées la possibilité de se préparer au certificat de capacité fédéral (art. 5 LiLP) [RSB 281.1]).
+2 Elle précise quels employés et employées doivent disposer de quel type de certificat fédéral.
+
 Art. 2
 Formation requise
-1 Doivent être titulaires d’un certificat de capacité conformément à l’article 5, alinéa 2 LiLP [RSB 281.1]
+1 Les employés et employées suivants des offices régionaux des poursuites et des faillites ainsi que de
 
+leurs agences doivent être titulaires d’un certificat de capacité fédéral avec spécialisation dans le domaine
+des poursuites ou dans celui des faillites (art. 5, al. 2 LiLP): [Teneur du 19. 12. 2007]
 a
 
 les préposés et préposées aux poursuites et faillites des quatre offices régionaux,
@@ -66,11 +71,11 @@ Art. 4
 suprême, de toutes les personnes chargées de la formation, et d’un représentant ou d’une représentante
 de la Direction de la justice, des affaires communales et des affaires ecclésiastiques. Un membre peut
 siéger simultanément dans les deux commissions.
+
 2 La durée du mandat est de quatre ans. Le mandat se termine automatiquement si un membre quitte la
 
 fonction en raison de laquelle il a été nommé. Un remplaçant ou une remplaçante est nommée pour la
 durée du mandat restante.
-
 Art. 5
 Cours
 1 Les commissions de la formation décident d’entente avec la Direction de la justice, des affaires
@@ -139,6 +144,7 @@ Art. 10
 Indemnités
 Les membres des commissions ainsi que les personnes chargées de la formation touchent les indemnités
 suivantes:
+
 a
 
 Formation:
@@ -171,7 +177,10 @@ Berne, le 20 décembre 2006
 Au nom du Conseil-exécutif,
 le président: Luginbühl
 le chancelier: Nuspliger
-Approuvée par le Département fédéral de justice et police le 15 janvier 2007
+Approuvée par le Département fédéral de justice et police le 15 janvier 200
 Appendice
 20.12.2006 O
 ROB 07–22; en vigueur dès le 1. 3. 2007
+Modification
+19.12.2007 O
+ROB 08–15; en vigueur dès le 1. 4. 2008

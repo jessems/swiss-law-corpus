@@ -1,30 +1,37 @@
 ---
 jurisdiction: "BE"
 number: "282.222"
-title: "Verordnung über die Ausbildung und Prüfung der Betreibungs- und Konkursbeamtinnen und -beamten"
+title: "Verordnung über die Ausbildung der Betreibungs- und Konkursbeamtinnen sowie Betreibungs- und Konkursbeamten"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/120026/de"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/120032/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21735"
 format: "pdf"
 ---
 
 282.222
-28. März 2001
+20. Dezember 2006
 
 Verordnung
-über die Ausbildung und Prüfung der Betreibungs- und
-Konkursbeamtinnen und -beamten (VAP)
+über die Ausbildung der Betreibungs- und Konkursbeamtinnen sowie
+Betreibungs- und Konkursbeamten (AUV)
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 5 Absatz 3 des Einführungsgesetzes vom 16. März 1995 zum Bundesgesetz über
-Schuldbetreibung und Konkurs (EGSchKG) [BSG 281.1],
+Schuldbetreibung und Konkurs (EGSchKG [BSG 281.1]),
 auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
 beschliesst:
+
 Art. 1
-Fähigkeitsausweis
+Zweck
+Diese Verordnung regelt die Ausbildung im Bereich Betreibungs- und Konkurswesen sowie zugehörige
+Fachbereiche, um ein optimales Angebot zu gewährleisten und den Interessierten die Möglichkeit zu
+geben, sich auf die Erlangung des eidgenössischen Fähigkeitsausweises vorzubereiten (Art. 5 EGSchKG
+[BSG 281.1]).
+Art. 2
+Ausbildungsobligatorium
 1 Folgende Angestellte der regionalen Betreibungs- und Konkursämter sowie deren Dienststellen müssen
 
-den Fähigkeitsausweis gemäss Artikel 5 Absatz 2 EGSchKG [BSG 281.1] besitzen:
+den Fähigkeitsausweis gemäss Artikel 5 Absatz 2 EGSchKG besitzen:
 a
 
 die Vorsteherinnen und Vorsteher der vier regionalen Betreibungs- und Konkursämter,
@@ -34,159 +41,128 @@ b
 die dezentralen Betreibungs- und Konkursbeamtinnen und -beamten als Leiterinnen und Leiter
 der Dienststellen.
 
-2 Der Fähigkeitsausweis wird von der Aufsichtsbehörde in Schuldbetreibungs- und Konkurssachen für den
+2 Bewerberinnen und Bewerber für den Fähigkeitsausweis besuchen die Ausbildung, die der Kanton Bern
 
-Kanton Bern (kantonale Aufsichtsbehörde) auf Grund einer von der Bewerberin oder dem Bewerber
-abgelegten Prüfung ausgestellt.
+organisiert. Die Ausbildung kann mit dem eidgenössischen Fähigkeitsausweis abgeschlossen werden.
 3 Die kantonale Aufsichtsbehörde kann einer geeigneten Bewerberin oder einem geeigneten Bewerber
 
-einen provisorischen Fähigkeitsausweis ausstellen. Dieser fällt dahin, wenn der Fähigkeitsausweis nicht
-binnen der von der kantonalen Aufsichtsbehörde angesetzten Frist erworben wird.
-4 Vor dem 1. Januar 1997 im Kanton Bern gewählte Betreibungs- und Konkursbeamtinnen und -beamte
+einen provisorischen Fähigkeitsausweis ausstellen. Dieser fällt dahin, wenn der eidgenössische
+Fähigkeitsausweis nicht binnen der von der kantonalen Aufsichtsbehörde angesetzten Frist erworben wird.
+4 Keinen Fähigkeitsausweis benötigen die Inhaberinnen und Inhaber eines Anwalts- oder eines
 
-müssen keine Prüfung ablegen. Dasselbe gilt für Bewerberinnen und Bewerber, die ein Anwalts- oder ein
-Notariatspatent [Fassung vom 25. 10. 2006] , eine entsprechende universitäre Ausbildung oder einen
-gleichwertigen Fähigkeitsausweis eines anderen Kantons besitzen. Über weitere Ausnahmen entscheidet
-die kantonale Aufsichtsbehörde.
-5 Die kantonale Aufsichtsbehörde kann besonders fachkundigen Personen einen Fähigkeitsausweis
-
-verleihen.
-Art. 2
-Kantonale Aufsichtsbehörde in SchKG-Sachen
-1 Die kantonale Aufsichtsbehörde wählt eine französisch- und eine deutschsprachige
-
-Prüfungskommission.
-2 Sie bezeichnet die Präsidentinnen oder Präsidenten der beiden Kommissionen.
-3 Sie führt im Einvernehmen mit der Justiz-, Gemeinde- und Kirchendirektion Ausbildungskurse durch.
-4 Sie kann die Anzahl der Kursteilnehmerinnen und -teilnehmer beschränken. Bei der Zulassung erhalten
-
-Angestellte der bernischen Betreibungs- und Konkursämter in der Regel den Vorzug gegenüber
-aussenstehenden Bewerberinnen und Bewerbern.
+Notariatspatents, einer entsprechenden universitären Ausbildung, eines gleichwertigen eidgenössischen
+oder kantonalen Fähigkeitsausweises sowie die zur Zeit des Inkrafttretens dieser Verordnung amtierenden
+Vorsteherinnen und Vorsteher der Betreibungs- und Konkursämter und die Leiterinnen und Leiter der
+Dienststellen. Über weitere Ausnahmen entscheidet die kantonale Aufsichtsbehörde.
 Art. 3
-Prüfungskommissionen
-1 Die beiden Prüfungskommissionen bestehen je aus einer Oberrichterin oder einem Oberrichter, zwei
+Ausbildungskommissionen
+1. Ernennung
+1 Die kantonale Aufsichtsbehörde ernennt eine französisch- sowie eine deutschsprachige
 
-weiteren Mitgliedern, zwei Ersatzleuten, den jeweiligen Prüfungsexpertinnen und -experten sowie einer
-Sekretärin oder einem Sekretär. Mitglieder der einen Kommission können auch in die andere gewählt
-werden.
-2 Die Amtsdauer beträgt vier Jahre.
+Ausbildungskommission.
+2 Sie bezeichnet die Präsidentinnen oder Präsidenten der beiden Kommissionen.
 
 Art. 4
-Kurse und Prüfungen, Zulassungsgesuche
-1 Ausbildungskurse und Prüfungen finden in deutscher und französischer Sprache nach Bedarf statt.
-2 Wer am Kurs teilnehmen will, muss sich gleichzeitig zur Prüfung anmelden.
-3 Gesuche um Zulassung zum Kurs und zur Prüfung sind bei der kantonalen Aufsichtsbehörde
+2. Zusammensetzung
+1 Die beiden Ausbildungskommissionen bestehen je aus mindestens einer Oberrichterin oder einem
 
-einzureichen. Beizulegen sind:
-a
+Oberrichter, allen Ausbilderinnen und Ausbildern sowie einer Vertretung der Justiz-, Gemeinde- und
+Kirchendirektion. Mitglieder der einen Kommission können auch in die andere gewählt werden.
+2 Die Amtsdauer beträgt vier Jahre. Sie endet automatisch mit der Niederlegung der jeweiligen Funktion.
 
-ein Lebenslauf, aus dem insbesondere solide Grundkenntnisse und langjährige Erfahrung im
-Bereich Schuldbetreibung und Konkurs hervorgehen,
-
-b
-
-ein Handlungsfähigkeitszeugnis,
-
-c
-
-ein Auszug aus dem Strafregister,
-
-d
-
-die Bescheinigung, dass über die Bewerberin oder den Bewerber in den letzten fünf Jahren keine
-Verlustscheine ausgestellt wurden.
-
-4 Die Kurs- und Prüfungsgebühr ist nach Zulassung zum Kurs und vor dessen Beginn zu bezahlen.
-
-Nichtbezahlung hat den Ausschluss von Kurs und Prüfung zur Folge.
+Ersatzwahlen werden für den Rest der laufenden Amtsperiode getroffen.
 Art. 5
-Prüfungsfächer
-Prüfungsfächer sind
-a
+Kurse
+1 Die Ausbildungskommissionen beschliessen nach Rücksprache mit der Justiz-, Gemeinde- und
 
-das Bundesgesetz über Schuldbetreibung und Konkurs, das Einführungsgesetz zum
-Bundesgesetz über Schuldbetreibung und Konkurs, die Verordnungen und die Kreisschreiben
-des Bundesrates und des Bundesgerichts (insbesondere Konkursverordnung, Verordnung über
-die Zwangsverwertung von Grundstücken) sowie die für das Betreibungs- und Konkursverfahren
-wesentlichen Weisungen der kantonalen Aufsichtsbehörde,
+Kirchendirektion, ob und in welchem Rhythmus die Ausbildung stattfindet. Verzichten sie auf eine eigene
+Durchführung, stellen sie sicher, dass Interessentinnen und Interessenten zweckmässige Ausbildungen
+bei anderen Anbietern besuchen können.
+2 Die Ausbildungskommissionen können die Anzahl der Kursteilnehmerinnen und -teilnehmer
 
-b
-
-die Grundzüge der kantonalen Behördenorganisation,
-
-c
-
-die für das Betreibungs- und Konkursverfahren wesentlichen Bestimmungen des
-Bundesprivatrechts, der Erlasse über den Erwerb von Grundstücken durch Personen im Ausland
-und der Zivilprozessordnung.
-
+beschränken. Bei der Zulassung erhalten Angestellte der bernischen Betreibungs- und Konkursämter in
+der Regel den Vorzug gegenüber aussenstehenden Bewerberinnen und Bewerbern.
 Art. 6
-Prüfung
-1 Die Prüfung besteht aus einem schriftlichen und einem mündlichen Teil.
-2 Der schriftliche Teil umfasst eine Klausurarbeit von vier Stunden. Die erforderlichen Erlasse werden zur
+Anmeldung
+1 Anmeldungen zu den Modulen, welche die Ausbildungskommissionen durchführen, sind bei der
 
-Verfügung gestellt.
-3 Zum mündlichen Teil wird zugelassen, wer im schriftlichen Teil eine genügende Note erzielt hat. Der
+kantonalen Aufsichtsbehörde einzureichen. Bei internen Anmeldungen ist der Dienstweg einzuhalten.
+2 Die Kursgebühr ist nach Zulassung zum Kurs und vor dessen Beginn zu bezahlen. Nichtbezahlung hat
 
-mündliche Teil dauert eine Stunde.
-4 Über die mündliche Prüfung ist ein Protokoll zu führen.
-
+den Ausschluss vom Kurs zur Folge.
 Art. 7
-Bewertung
-1 Die schriftliche und die mündliche Leistung der Bewerberin oder des Bewerbers werden auf Vorschlag
+Ausbildung im fachlichen Bereich
+1 Die Ausbildung wird in folgende Module gegliedert:
 
-der Prüfungsexpertinnen und -experten durch die Prüfungskommission mit je einer Note bewertet.
-Folgende Noten stehen zur Verfügung:
-6 sehr gut
+Modul Grundlagen, Einleitungsverfahren
+1:
+Modul Pfändungsverfahren
+2:
+Modul Verwertung (ohne Liegenschaften)
+3:
+Modul Grundstücksverwertung
+4:
+Modul Konkurse
+5:
+2 Über weitere notwendige Module entscheiden die Ausbildungskommissionen.
 
-3 ungenügend
-
-5 gut
-
-2 schwach
-
-4 genügend
-
-1 völlig ungenügend
-
-2 Es kann auch mit halben Noten bewertet werden.
-3 Die Prüfung gilt als bestanden, wenn die Bewerberin oder der Bewerber im Durchschnitt beider Noten
-
-eine genügende Schlussbewertung (Note 4 oder höher) erzielt.
 Art. 8
+Ausbildung im Führungsbereich
+1 Neben dem eidgenössischen Fähigkeitsausweis oder einem Ausweis gemäss Artikel 2 Absatz 4 stellt
 
-Wiederholen der Prüfung
-1 Der schriftliche und der mündliche Prüfungsteil dürfen insgesamt höchstens zweimal wiederholt werden.
-2 Wer die Prüfung nicht bestanden hat, wird an einem nächsten Prüfungstermin zur Wiederholung des
+der Besuch eines Führungskurses Wahlvoraussetzung zur Leitung eines Betreibungs- und Konkursamts
+oder einer Dienststelle dar. Die Führungskurse, die vom Personalamt angeboten werden, gelten als
+genügend.
+2 Der Besuch ist bei der Bewerbung um eine Anstellung als Vorsteherin, Vorsteher, Dienststellenleiterin
 
-mündlichen Prüfungsteils zugelassen (Art. 6 Abs. 3). Im Fall des erneuten Nichtbestehens muss die ganze
-Prüfung wiederholt werden.
+oder Dienststellenleiter zu belegen. Wurde der Kurs noch nicht besucht, kann die Justiz , Gemeinde- und
+Kirchendirektion Frist ansetzen, um dies nachzuholen.
 Art. 9
 Gebühren
-1 Die Gebühr für den Kurs beträgt 2 000 Franken.
-2 Die Gebühr für die Prüfung beträgt 500 Franken.
-3 Für das Wiederholen des mündlichen Prüfungsteils wird die halbe Gebühr gemäss Absatz 2 erhoben.
+1 Die Gebühr für den Besuch beträgt pro Modul 1000 Taxpunkte für die Module 1 bis 3 und 1800
 
+Taxpunkte für die Module 4, 5 sowie die weiteren von der Ausbildungskommission beschlossenen Module.
+2 Die Justiz-, Gemeinde- und Kirchendirektion kann den bei ihr angestellten Personen die Kosten für den
+
+Besuch der Module oder einer entsprechenden externen Ausbildung zurückerstatten.
 Art. 10
 Entschädigung
-Die Entschädigung der Kommissionsmitglieder sowie der Referentinnen und Referenten in den
-Ausbildungskursen richtet sich sinngemäss nach der Verordnung vom 25. 10. 2006 über die
-Entschädigung der Mitglieder der Anwalts- und der Notariatsprüfungskommission (EMPV [BSG 166.21])
-[Fassung vom 25. 10. 2006] .
+Die Kommissionsmitglieder sowie die Referentinnen und Referenten in den Ausbildungskursen beziehen
+die folgenden Entschädigungen:
+
+a
+
+Ausbildung:
+½ Tag: 150.– Franken
+1 Tag: 300.– Franken
+
+b
+
+Vorbereitung:
+Pauschalentschädigung für Ausbildende:
+500.– bis 1000.– Franken pro Modul
+Die Ausbildungskommission legt die jeweilige Höhe unter Berücksichtigung des konkreten
+Aufwands fest.
+
+c
+
+Auslagen:
+Die Auslagen werden nach den Bestimmungen der Verordnung vom 2. Juli 1980 über die
+Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen [BSG 152.256]
+ersetzt.
+
 Art. 11
 Aufhebung eines Erlasses
-Die Verordnung vom 9. Oktober 1996 über die Ausbildung und Prüfung der Betreibungs- und
-Konkursbeamtinnen und -beamten (BSG 282.321) wird aufgehoben.
+Die Verordnung vom 28. März 2001 über die Ausbildung und Prüfung der Betreibungs- und
+Konkursbeamtinnen und -beamten (VAP) (BSG 282.222) wird aufgehoben.
 Art. 12
-Diese Verordnung tritt am 1. Juni 2001 in Kraft.
-Bern, 28. März 2001
+Inkrafttreten
+Diese Verordnung tritt am 1. März 2007 in Kraft.
+Bern, 20. Dezember 2006
 Im Namen des Regierungsrates
-Die Präsidentin: Andres
+Der Präsident: Luginbühl
 Der Staatsschreiber: Nuspliger
-Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 26. April 2001.
+Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 15. Januar 2007
 Anhang
-28.3.2001 V
-BAG 01–29, in Kraft am 1. 6. 2001
-Änderung
-25.10.2006 V
-BAG 06–122, in Kraft am 1. 1. 2007
+20.12.2006 V
+BAG 07–22, in Kraft am 1. 3. 2007
