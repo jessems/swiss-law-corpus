@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "812.19"
 title: "Beschluss über die Lagerung von Hofdünger"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/21293/de"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/21294/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4856"
 format: "pdf"
 ---
@@ -61,7 +61,7 @@ Art. 1
 Die Lagerkapazität für Hofdünger und Abwasser wird gemäss den
 Richtlinien errechnet, die vom Amt für Umwelt (AfU) in Abstimmung mit
 dem Landwirtschaftlichen Institut des Kantons Freiburg (LIG) und dem
-Meliorationsamt (MelA) aufgestellt wurden.
+Amt für Landwirtschaft (LwA) aufgestellt wurden.
 Art. 2
 1 Das zur Lagerung von Gülle und Vollgülle erforderliche Volumen
 (erforderliches Volumen) hängt von der Höhe über Meer ab, auf der der
@@ -164,7 +164,7 @@ verursachten Investitionskosten; sie werden in dem Mass erhöht, als der
 Verzug andauert. Für die Berechnung dieser Kosten wird von einer
 Amortisationsdauer von 33 Jahren ausgegangen.
 3 Auf der Grundlage eines genehmigten Beitragsgesuches kann das AfU in
-Absprache mit dem MelA eine Verlängerung der Frist zur Anpassung der
+Absprache mit dem LwA eine Verlängerung der Frist zur Anpassung der
 Lagervolumen einräumen, wenn der Staat wegen fehlender Geldmittel die
 versprochenen Beiträge nicht ausrichten kann.
 
@@ -209,6 +209,7 @@ mindestens 3000 Franken
 
 Art. 8
 1 Entscheide, die aufgrund des vorliegenden Beschlusses getroffen werden,
+
 können
 mit
 Beschwerde
@@ -227,9 +228,3 @@ Art. 9
 aufgenommen und im Sonderdruck herausgegeben.
 
 4
-
-Lagerung von Hofdünger – B
-
-812.19
-
-5
