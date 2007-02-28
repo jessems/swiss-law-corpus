@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "222.4.3"
 title: "Ausführungsgesetz zum Bundesgesetz über die landwirtschaftliche Pacht"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/28465/fr"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/28466/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6050"
 format: "pdf"
 ---
@@ -51,9 +51,7 @@ Bail à ferme agricole – L
 sens de l’article 21 et porté à la connaissance des intéressés à l’ouverture
 des enchères ou lors de la mise en soumission.
 3 Si plusieurs enchérisseurs ou soumissionnaires offrent le prix maximal
-fixé, le bailleur choisit librement le fermier parmi eux. En pareil cas,
-toutefois, les communes, les paroisses et les autres collectivités publiques
-doivent choisir le fermier sortant, s’il a donné satisfaction jusqu’alors.
+fixé, le bailleur choisit librement le fermier parmi eux.
 4 Les dispositions du chapitre II sont réservées.
 CHAPITRE II
 Droit de préaffermage et droit préférentiel
@@ -72,20 +70,28 @@ enregistré.
 3 Le droit de préaffermage devient caduc si le rapport contractuel de bail
 avec le descendant est insupportable pour le bailleur du fait de
 circonstances graves.
-
 Art. 5
+
 b) à l’égard des tiers
+
 1 Le droit de préaffermage n’est opposable aux tiers que s’il est mentionné
+
 au registre foncier.
+
 2 La mention est opérée par le conservateur, sur requête du titulaire ayant
+
 apporté la preuve de son identité et de son âge.
+
 3 Le descendant qui a 18 ans révolus peut demander la mention de son
+
 droit sans le consentement de son représentant légal.
+
 Art. 6
 Exercice
 Le bailleur est tenu d’informer sans délai ses descendants de la
 conclusion du bail avec un tiers et du contenu du contrat.
-
+2 Le titulaire du droit de préaffermage fait valoir son droit par avis écrit au
+bailleur dans les trente jours qui suivent sa prise de connaissance du
 1
 
 2
@@ -94,9 +100,6 @@ Bail à ferme agricole – L
 
 222.4.3
 
-2 Le titulaire du droit de préaffermage fait valoir son droit par avis écrit au
-
-bailleur dans les trente jours qui suivent sa prise de connaissance du
 contrat, mais au plus tard dans les trois mois dès l’entrée du tiers en
 jouissance.
 Art. 7
@@ -131,17 +134,16 @@ Les alpages et pâturages sis dans la région de montagne, soit dans les
 zones définies comme telles par le cadastre fédéral de la production
 agricole et dans la zone préalpine des collines, sont soumis à un droit
 préférentiel d’affermage.
-
+Art. 13
+Titulaires
+1 Les agriculteurs domiciliés dans la région de montagne définie ci-dessus
+bénéficient du droit préférentiel :
 3
 
 Bail à ferme agricole – L
 
 222.4.3
 
-Art. 13
-Titulaires
-1 Les agriculteurs domiciliés dans la région de montagne définie ci-dessus
-bénéficient du droit préférentiel :
 a) s’ils entendent utiliser les alpages et pâturages, en partie au moins,
 pour leur propre bétail et
 b) s’ils exploitent une entreprise agricole dans la même commune que les
@@ -175,13 +177,6 @@ Art. 16
 Communication
 Le bailleur informe immédiatement et par écrit de leur éviction les autres
 titulaires qui ont fait valoir leur droit.
-
-4
-
-Bail à ferme agricole – L
-
-222.4.3
-
 Art. 17
 
 Action en constatation de droit
@@ -189,6 +184,12 @@ a) Délai
 1 Dans les trente jours dès la réception de la communication du bailleur
 informant de la conclusion du contrat ou après la connaissance de la
 conclusion de ce contrat, le titulaire du droit préférentiel peut demander au
+4
+
+Bail à ferme agricole – L
+
+222.4.3
+
 juge de constater l’existence de son droit de se substituer à l’attributaire
 (art. 19).
 2 Dans tous les cas, la faculté d’ouvrir action s’éteint à l’expiration d’un
@@ -218,6 +219,9 @@ a) la requête suspend les effets de la résiliation ;
 b) il n’y a pas lieu à prestation de sûretés ;
 c) ...
 d) il n’y a pas de vacances judiciaires ;
+e) ...
+f) le président peut autoriser les parties à se faire représenter ou assister
+par un membre de leur famille.
 
 5
 
@@ -225,9 +229,6 @@ Bail à ferme agricole – L
 
 222.4.3
 
-e) ...
-f) le président peut autoriser les parties à se faire représenter ou assister
-par un membre de leur famille.
 SECTION II
 Décisions administratives
 Art. 21
@@ -236,13 +237,10 @@ Autorité compétente
 questions qui relèvent de l’autorité administrative selon la loi fédérale.
 2 Elle statue notamment sur les demandes d’approbation, d’autorisation,
 ainsi que sur les oppositions.
-3 L’Autorité foncière cantonale peut se saisir d’office des cas d’opposition
-dans les délais légaux (LBFA art. 33 al. 5 ; art. 43 al. 2).
+3…
 4 Lorsque l’objet soumis à l’Autorité foncière cantonale est de nature non
 contentieuse, le président décide.
-5 Le Conseil d’Etat fixe les modalités de cette délégation de compétence. Il
-édicte les prescriptions nécessaires sur l’organisation de l’Autorité foncière
-cantonale.
+5 Le Conseil d’Etat fixe les modalités de cette délégation de compétence.
 Art. 22
 Approbation
 Sont soumis à l’approbation de l’Autorité foncière cantonale :
@@ -261,16 +259,17 @@ Opposition
 1 Il peut être formé opposition auprès de l’Autorité foncière cantonale
 contre :
 a) l’affermage complémentaire ;
+b) le fermage d’immeubles agricoles.
+2 Le Service de l’agriculture a qualité pour former opposition.
+3 Les contrats portant sur l’affermage complémentaire ainsi que le fermage
+d’immeubles agricoles doivent être présentés au Service de l’agriculture.
+
 6
 
 Bail à ferme agricole – L
 
 222.4.3
 
-b) le fermage d’immeubles agricoles.
-2 Le Service de l’agriculture a également qualité pour former opposition.
-3 Les contrats portant sur l’affermage complémentaire ainsi que le fermage
-d’immeubles agricoles doivent être présentés au Service de l’agriculture.
 Art. 25
 Décision en constatation
 1 Chaque partie qui a un intérêt légitime peut demander à l’Autorité
@@ -298,8 +297,11 @@ ni du fait qu’il s’agit d’une reconduction.
 4 Une avance de frais peut être exigée.
 Art. 28
 Recours
-Les décisions de l’Autorité foncière cantonale sont sujettes à recours au
+1 Les décisions de l’Autorité foncière cantonale sont sujettes à recours au
 Tribunal administratif.
+2 Les décisions du conseil communal quant à l’attribution des terres
+communales sous forme d’affermage sont sujettes à recours conformément
+à l’article 153 de la loi du 25 septembre 1980 sur les communes.
 
 7
 
