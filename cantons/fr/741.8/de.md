@@ -3,317 +3,345 @@ jurisdiction: "FR"
 number: "741.8"
 title: "Ausführungsgesetz zum Bundesgesetz vom 8. März 1960 über die Nationalstrassen"
 lang: "de"
-version: "2004-02-01"
-source: "https://www.lexfind.ch/tolv/27424/de"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/27429/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5902"
 format: "pdf"
 ---
 
 741.8
-Ausführungsgesetz
-vom 14. Februar 1961
-
-zum Bundesgesetz vom 8. März 1960 über die
-Nationalstrassen
+Ausführungsgesetz zum Bundesgesetz vom 8. März 1960
+über die Nationalstrassen (AGNSG)
+vom 14.02.1961 (Fassung in Kraft getreten am 01.03.2007)
 
 Der Grosse Rat des Kantons Freiburg
-gestützt auf das Bundesgesetz über die Nationalstrassen vom 8. März
-1960;
+gestützt auf das Bundesgesetz über die Nationalstrassen vom 8. März 1960;
 gestützt auf die Botschaft des Staatsrates vom 24. Januar 1961;
 auf Antrag dieser Behörde,
 
 beschliesst:
-I. ABSCHNITT
+1
+
 Hoheits- und Eigentumsverhältnisse
+
 Art. 1
 (BG 8)
+1
 Die auf Kantonsgebiet gelegenen Nationalstrassen sind kantonales
 Gemeingut.
-II. ABSCHNITT
+2
+
 Ausführungsbehörden und -organe
+
 Art. 2
+1
 Die Ausführung des Bundesgesetzes über die Nationalstrassen obliegt den
 in diesem Abschnitt bezeichneten Behörden und Organen.
 Art. 3
 Staatsrat
-Der Staatsrat:
-a) beaufsichtigt den Bau, den Unterhalt und die Benützung der
-Nationalstrassen;
 1
-
-Nationalstrassen – G
-
-741.8
-
+Der Staatsrat:
+a) beaufsichtigt den Bau, den Unterhalt und die Benützung der Nationalstrassen;
 b) gibt dem Eidgenössischen Departement des Innern sein Gutachten ab
 über vorsorgliche Freihaltung des Strassenraumes (BG 14 Abs. 1);
-c) unterbreitet zu Handen der zuständigen eidgenössischen Behörden
-Anträge zu den generellen Projekten und arbeitet mit diesen Behörden
+c) unterbreitet zu Handen der zuständigen eidgenössischen Behörden Anträge zu den generellen Projekten und arbeitet mit diesen Behörden
 zur Bereinigung dieser Projekte zusammen (BG 19);
 d) ordnet die Ausarbeitung der Ausführungsprojekte an und beaufsichtigt
 diese Ausarbeitung (BG 21);
-e) nimmt Stellung zu Entschädigungsansprüchen wegen Beschränkung
+1
+
+741.8
+
+Nationalstrassen – G
+
+e)
+
+f)
+g)
+h)
+
+i)
+j)
+k)
+
+nimmt Stellung zu Entschädigungsansprüchen wegen Beschränkung
 des Grundeigentums durch Projektierungszonen oder Festlegung von
 Baulinien (BG 18 Abs. 2, 25 Abs. 2);
-f) setzt auf Antrag der Grundstückkommission für Nationalstrassen die
+setzt auf Antrag der Grundstückkommission für Nationalstrassen die
 geeignete Landerwerbsart fest (BG 30 Abs. 1, 32 Abs. 1);
-g) ordnet die Massnahmen zur Verwendung des frei gewordenen Landes
+ordnet die Massnahmen zur Verwendung des frei gewordenen Landes
 an (BG 40);
-h) beschliesst oder beantragt - in den der Bundesbehörde vorbehaltenen
+beschliesst oder beantragt - in den der Bundesbehörde vorbehaltenen
 Fällen - die vorzeitige Besitzeinweisung des erforderlichen Landes
 (BG 37, 39 Abs. 3);
-i) vergibt die Bau-, Umbau- und Unterhaltsarbeiten (BG 41);
-j) beschliesst die Übergabe der Nationalstrassen an den Verkehr (BG 43);
-k) …
+vergibt die Bau-, Umbau- und Unterhaltsarbeiten (BG 41);
+beschliesst die Übergabe der Nationalstrassen an den Verkehr (BG 43);
+…
+
 Art. 4
 Direktion
-1 Die für die Strassen zuständige Direktion 1) (die Direktion) ist mit der
-Ausarbeitung der Projekte, dem Bau und dem Unterhalt der
-Nationalstrassen beauftragt sowie mit den technischen Einrichtungen und
-ihren Nebenanlagen.
-2 Sie ergreift alle Ausführungsmassnahmen zum Bundesgesetz, die nicht
+1
+Die für die Strassen zuständige Direktion 1) (die Direktion) ist mit der Ausarbeitung der Projekte, dem Bau und dem Unterhalt der Nationalstrassen
+beauftragt sowie mit den technischen Einrichtungen und ihren Nebenanlagen.
+2
+Sie ergreift alle Ausführungsmassnahmen zum Bundesgesetz, die nicht
 ausdrücklich einer anderen Behörde vorbehalten sind.
-3 Sie befindet insbesondere über die in Artikel 16 Abs. 2 und 24 Abs. 2 des
-Bundesgesetzes vorgesehenen Baugesuche. Sie erfüllt diese Aufgaben
-selbständig oder durch ihre Dienstabteilungen. Sie kann die Mitarbeit
-privater Büros veranlassen.
-1) Heute: Raumplanungs-, Umwelt- und Baudirektion.
-
+3
+Sie befindet insbesondere über die in Artikel 16 Abs. 2 und 24 Abs. 2 des
+Bundesgesetzes vorgesehenen Baugesuche. Sie erfüllt diese Aufgaben selbständig oder durch ihre Dienstabteilungen. Sie kann die Mitarbeit privater
+Büros veranlassen.
 Art. 5
 Amt
+1
 Das vom Staatsrat bestellte Autobahnamt untersteht der Direktion. Es ist
-mit der Ausarbeitung der Ausführungsprojekte, dem Bau und dem
-Unterhalt der Nationalstrassen beauftragt.
-2
-
-Nationalstrassen – G
-
-741.8
-
+mit der Ausarbeitung der Ausführungsprojekte, dem Bau und dem Unterhalt
+der Nationalstrassen beauftragt.
 Art. 6
 Grundstückkommission für Nationalstrassen
+1
 Der Staatsrat bestellt eine Grundstückkommission für Nationalstrassen.
-Das Autobahnamt, das Meliorationsamt, das Amt für Vermessung und
-Geomatik und das Amt für Wald, Wild und Fischerei stellen je ein
-Mitglied.
-Art. 7
+Das Autobahnamt, das Amt für Landwirtschaft, das Amt für Vermessung
+und Geomatik und das Amt für Wald, Wild und Fischerei stellen je ein Mitglied.
 
-Befugnisse der Kommission
-Im Allgemeinen
-1
-Die Grundstückkommission für Nationalstrassen prüft in
-Zusammenarbeit mit dem Meliorationsamt und den anderen beteiligten
-Dienstabteilungen oder Organen die für jeden Fall geeignetste
-Bodenerwerbsart.
-2 Sie beschliesst den Abschluss von Verträgen über freihändigen Ankauf
-von Land für den Strassenbau oder Landumlegung, unter Vorbehalt der
-Genehmigung durch den Staatsrat.
-3
-Sie prüft die Zweckmässigkeit und die Möglichkeiten von
-Landumlegungen.
-4 Sie beantragt gegebenenfalls den Landerwerb im Enteignungsverfahren.
-5 Sie unterbreitet dem Staatsrat motivierte Anträge.
-III. ABSCHNITT
-Verfahren zur Genehmigung der Pläne und Festsetzung der
-Entschädigung
-Art. 8
-Projektierungszonen (BG 14)
-Die vom Eidgenössischen Departement des Innern festgelegten
-Projektierungszonen werden durch Vermittlung der Direktion in den
-beteiligten Gemeinden öffentlich bekannt gemacht.
-2 Die Bekanntmachung erfolgt durch zweimalige Veröffentlichung im
-Amtsblatt, durch öffentlichen Anschlag und durch Hinterlegung der Pläne
-auf der Gemeindeschreiberei.
-3 Die bereinigten Pläne für Projektierungszonen werden auf der
-Gemeindeschreiberei aufgelegt, wo jedermann, der ein Interesse nachweist,
-in dieselben Einsicht nehmen kann.
-1
+1)
 
-3
+Heute: Raumplanungs-, Umwelt- und Baudirektion.
 
-Nationalstrassen – G
+2
 
 741.8
 
+Nationalstrassen – G
+
+Art. 7
+Befugnisse der Kommission Im Allgemeinen
+1
+Die Grundstückkommission für Nationalstrassen prüft in Zusammenarbeit
+mit dem Amt für Landwirtschaft und den anderen beteiligten Dienstabtei lungen oder Organen die für jeden Fall geeignetste Bodenerwerbsart.
+2
+Sie beschliesst den Abschluss von Verträgen über freihändigen Ankauf von
+Land für den Strassenbau oder Landumlegung, unter Vorbehalt der Genehmigung durch den Staatsrat.
+3
+Sie prüft die Zweckmässigkeit und die Möglichkeiten von Landumlegungen.
+4
+Sie beantragt gegebenenfalls den Landerwerb im Enteignungsverfahren.
+5
+Sie unterbreitet dem Staatsrat motivierte Anträge.
+3
+
+Verfahren zur Genehmigung der Pläne und Festsetzung der
+Entschädigung
+
+Art. 8
+Projektierungszonen (BG 14)
+1
+Die vom Eidgenössischen Departement des Innern festgelegten Projektierungszonen werden durch Vermittlung der Direktion in den beteiligten
+Gemeinden öffentlich bekannt gemacht.
+2
+Die Bekanntmachung erfolgt durch zweimalige Veröffentlichung im Amtsblatt, durch öffentlichen Anschlag und durch Hinterlegung der Pläne auf der
+Gemeindeschreiberei.
+3
+Die bereinigten Pläne für Projektierungszonen werden auf der Gemeinde schreiberei aufgelegt, wo jedermann, der ein Interesse nachweist, in dieselben Einsicht nehmen kann.
 Art. 9
 
-Generelle Projekte (BG 19, 20)
-a) Vernehmlassung und Veröffentlichung
-1 Die generellen Projekte werden in den betroffenen Gemeinden während
-30 Tagen in die Vernehmlassung gegeben.
-2 Die Hinterlegung der Pläne auf der Gemeindeverwaltung wird durch
-Veröffentlichung im Amtsblatt und durch öffentlichen Anschlag bekannt
-gegeben. Die betroffenen Grundeigentümer werden mit eingeschriebenem
-Brief informiert.
+Generelle Projekte (BG 19, 20) – Vernehmlassung und Veröffentlichung
+1
+Die generellen Projekte werden in den betroffenen Gemeinden während 30
+Tagen in die Vernehmlassung gegeben.
+2
+Die Hinterlegung der Pläne auf der Gemeindeverwaltung wird durch Veröffentlichung im Amtsblatt und durch öffentlichen Anschlag bekannt gegeben. Die betroffenen Grundeigentümer werden mit eingeschriebenem Brief
+informiert.
 3
-Während der Vernehmlassungsfrist können die betroffenen
-Grundeigentümer sowie die betroffenen Personen, Verbände und
-Dienststellen ihre Bemerkungen mit eingeschriebenem Brief an den
-Gemeinderat richten.
+Während der Vernehmlassungsfrist können die betroffenen Grundeigentümer sowie die betroffenen Personen, Verbände und Dienststellen ihre Bemerkungen mit eingeschriebenem Brief an den Gemeinderat richten.
+
+3
+
+741.8
+
+Nationalstrassen – G
+
 Art. 10
-
-b) Stellungnahme und Antrag
-
-1 Der Gemeinderat prüft innert 30 Tagen nach Ende der Vernehmlassung
-
-die Projekte und nimmt dazu Stellung, wobei er die Bemerkungen der
-betroffenen Eigentümer sowie der betroffenen Personen, Verbände oder
-Dienststellen berücksichtigt.
-2 Der Staatsrat verfasst anschliessend seine Anträge und übermittelt sie
-zusammen mit den Vernehmlassungen der Gemeinden dem zuständigen
-Bundesamt zur Bereinigung der Projekte.
+Generelle Projekte (BG 19, 20) – Stellungnahme und Antrag
+1
+Der Gemeinderat prüft innert 30 Tagen nach Ende der Vernehmlassung die
+Projekte und nimmt dazu Stellung, wobei er die Bemerkungen der betroffenen Eigentümer sowie der betroffenen Personen, Verbände oder Dienststel len berücksichtigt.
+2
+Der Staatsrat verfasst anschliessend seine Anträge und übermittelt sie zusammen mit den Vernehmlassungen der Gemeinden dem zuständigen Bundesamt zur Bereinigung der Projekte.
 Art. 11
 Pläne der Ausführungsprojekte (BG 27b, 27c)
-1 Das Plangenehmigungsgesuch für die Ausführungsprojekte wird
-publiziert und während 30 Tagen öffentlich aufgelegt.
-2 Die Pläne werden auf der Verwaltung der Gemeinden hinterlegt, deren
-Gebiet betroffen ist.
-3 Die Hinterlegung der Pläne wird im Amtsblatt veröffentlicht, durch
-öffentlichen Anschlag und mit eingeschriebenem Brief an die betroffenen
-Grundeigentümer bekannt gegeben.
+1
+Das Plangenehmigungsgesuch für die Ausführungsprojekte wird publiziert
+und während 30 Tagen öffentlich aufgelegt.
+2
+Die Pläne werden auf der Verwaltung der Gemeinden hinterlegt, deren Gebiet betroffen ist.
+3
+Die Hinterlegung der Pläne wird im Amtsblatt veröffentlicht, durch öffent lichen Anschlag und mit eingeschriebenem Brief an die betroffenen Grundeigentümer bekannt gegeben.
 Art. 12
-...
 
-(BG 27 Abs. 1)
+…
 
 Art. 13
 Baulinienpläne (BG 29)
-Die vom zuständigen eidgenössischen Departement genehmigten
-Baulinienpläne werden zur Einsichtnahme auf der Gemeindeverwaltung
-hinterlegt. Diese Hinterlegung wird durch Anzeige im Amtsblatt bekannt
-gegeben. Mit dieser Veröffentlichung werden die Baulinien rechtswirksam.
-4
+1
+Die vom zuständigen eidgenössischen Departement genehmigten Baulinienpläne werden zur Einsichtnahme auf der Gemeindeverwaltung hinterlegt.
+Diese Hinterlegung wird durch Anzeige im Amtsblatt bekannt gegeben. Mit
+dieser Veröffentlichung werden die Baulinien rechtswirksam.
+Art. 14
 
-Nationalstrassen – G
+Entschädigungs-Festsetzungs-Verfahren (BG 18 Abs. 2, 25 Abs.
+3)
+1
+Wer wegen Beschränkung des Grundeigentums durch Projektierungszonen
+oder wegen Baulinien auf eine Entschädigung Anspruch erhebt, hat der Direktion ein schriftliches und motiviertes Gesuch in eingeschriebenem Brief
+zuzustellen:
+a) längstens innert 30 Tagen nach Aufhebung der Projektierungszonen,
+wenn die Beschränkung auf diesen gründet;
+b) längstens innert 5 Jahren nach dem Tage, an welchem die Eigentumsbeschränkung wegen Baulinien rechtswirksam geworden ist.
+2
+Die Grundstückkommission für Nationalstrassen hört die Beteiligten an
+und ergreift alle geeigneten Massnahmen, um dem Staatsrat die Stellungnahme zu diesen Ansprüchen zu ermöglichen.
+
+4
 
 741.8
 
-Art. 14
+Nationalstrassen – G
+3
 
-Entschädigungs-Festsetzungs-Verfahren (BG 18 Abs. 2, 25
-Abs. 3)
-1
-Wer
-wegen
-Beschränkung
-des
-Grundeigentums
-durch
-Projektierungszonen oder wegen Baulinien auf eine Entschädigung
-Anspruch erhebt, hat der Direktion ein schriftliches und motiviertes
-Gesuch in eingeschriebenem Brief zuzustellen:
-a) längstens innert 30 Tagen nach Aufhebung der Projektierungszonen,
-wenn die Beschränkung auf diesen gründet;
-b) längstens innert 5 Jahren nach dem Tage, an welchem die
-Eigentumsbeschränkung wegen Baulinien rechtswirksam geworden ist.
-2 Die Grundstückkommission für Nationalstrassen hört die Beteiligten an
-und ergreift alle geeigneten Massnahmen, um dem Staatsrat die
-Stellungnahme zu diesen Ansprüchen zu ermöglichen.
-3 In Ermangelung einer Einigung, wird das in Artikel 57 ff. des
-Bundesgesetzes vom 20. Juni 1930 über die Enteignung vorgesehene
-Verfahren angehoben.
-IV. ABSCHNITT
+In Ermangelung einer Einigung, wird das in Artikel 57 ff. des Bundesgesetzes vom 20. Juni 1930 über die Enteignung vorgesehene Verfahren angehoben.
+4
+
 Baubeschränkungen
+
 Art. 15
-Die Direktion kann sich jedem Bau oder Umbau widersetzen, wenn
-vorauszusehen ist, dass er innert der Baulinien einer künftigen
-Nationalstrasse zu liegen kommt oder den Bau beeinträchtigen oder
-verteuern würde. Diese Einsprache kann auch geltend gemacht werden, um
-den Zugang oder die Verbindung zu einer Nationalstrasse zu sichern.
+1
+Die Direktion kann sich jedem Bau oder Umbau widersetzen, wenn vorauszusehen ist, dass er innert der Baulinien einer künftigen Nationalstrasse
+zu liegen kommt oder den Bau beeinträchtigen oder verteuern würde. Diese
+Einsprache kann auch geltend gemacht werden, um den Zugang oder die
+Verbindung zu einer Nationalstrasse zu sichern.
 Art. 16
-1 Die im vorliegenden Artikel erwähnte Einsprache wird als hinfällig
+1
+Die im vorliegenden Artikel erwähnte Einsprache wird als hinfällig
 betrachtet, wenn nicht innert 6 Monaten die Projektierungszone oder die
 Baulinien festgesetzt werden.
-2 Die in Artikel 15 vorgesehene Beschränkung gibt nicht Anspruch auf
-eine Entschädigung.
+2
+Die in Artikel 15 vorgesehene Beschränkung gibt nicht Anspruch auf eine
+Entschädigung.
+5
+
+Landerwerb und Massnahmen im Interesse der Bodennutzung
+
+Art. 17
+Landerwerb (BG 30, 32 Abs. 1)
+1
+Der Staatsrat erwirbt die für den Bau der Nationalstrassen erforderlichen
+Landparzellen gemäss dem im Bundesgesetz über die Nationalstrassen vorgesehenen Verfahren.
+Art. 18
+Landumlegungsverfahren (BG 31, 32 Abs. 2)
+1
+Das Landumlegungsverfahren erfolgt namentlich in der Form von Güter zusammenlegungen, gemäss den entsprechenden eidgenössischen und
+kantonalen Vorschriften und den besonderen Vorschriften des vorliegenden
+Gesetzes.
+Art. 19
+Perimeter
+1
+Das Umlegungsverfahren kann auf das Gemeindegebiet beschränkt werden, das von der Nationalstrasse durchzogen wird.
+2
+Es kann auch auf das Gemeindegebiet oder auf mehrere Gemeinden ausge dehnt werden.
 
 5
 
-Nationalstrassen – G
-
 741.8
 
-V. ABSCHNITT
-Landerwerb und Massnahmen im Interesse der Bodennutzung
-Art. 17
-Landerwerb (BG 30, 32 Abs. 1)
-Der Staatsrat erwirbt die für den Bau der Nationalstrassen erforderlichen
-Landparzellen gemäss dem im Bundesgesetz über die Nationalstrassen
-vorgesehenen Verfahren.
-Art. 18
-Landumlegungsverfahren (BG 31, 32 Abs. 2)
-Das Landumlegungsverfahren erfolgt namentlich in der Form von
-Güterzusammenlegungen, gemäss den entsprechenden eidgenössischen
-und kantonalen Vorschriften und den besonderen Vorschriften des
-vorliegenden Gesetzes.
-Art. 19
-Perimeter
-1 Das Umlegungsverfahren kann auf das Gemeindegebiet beschränkt
-werden, das von der Nationalstrasse durchzogen wird.
-2 Es kann auch auf das Gemeindegebiet oder auf mehrere Gemeinden
-ausgedehnt werden.
-3 Es muss unter allen Umständen:
-a) eine rationelle Neugruppierung der Betriebe auf der einen Strassenseite
-sichern oder, wenn dies nicht möglich ist, eine Neugruppierung
-vorsehen, welche so weit als möglich das Überschreiten der Strasse
-vermeidet;
-b) die am wieder zu erstellenden oder neu zu bauenden Strassen- und
-Kanalisationsnetz und an jeder anderen Arbeit im Gefolge des
-Nationalstrassenbaues beteiligten Landparzellen einschliessen.
+Nationalstrassen – G
+3
+
+Es muss unter allen Umständen:
+a) eine rationelle Neugruppierung der Betriebe auf der einen Strassenseite sichern oder, wenn dies nicht möglich ist, eine Neugruppierung vorsehen, welche so weit als möglich das Überschreiten der Strasse vermeidet;
+b) die am wieder zu erstellenden oder neu zu bauenden Strassen- und Ka nalisationsnetz und an jeder anderen Arbeit im Gefolge des Nationalstrassenbaues beteiligten Landparzellen einschliessen.
 Art. 20
 Vorprojekte zur Güterzusammenlegung (BG 33)
-1 Soweit Güter- und Waldzusammenlegungen in Aussicht genommen
-werden, sind wenn möglich gleichzeitig mit den generellen
-Strassenprojekten Vorprojekte für die Zusammenlegung aufzustellen, dies
-unter der Leitung des Meliorationsamtes und unter Mitarbeit der
-Grundstückkommission für Nationalstrassen und der beteiligten kantonalen
-Dienstabteilungen.
-2 Sie sind den zuständigen eidgenössischen Dienstabteilungen zur
-Genehmigung zu unterbreiten und den Eigentümern zur Kenntnis zu
-bringen.
+1
+Soweit Güter- und Waldzusammenlegungen in Aussicht genommen werden, sind wenn möglich gleichzeitig mit den generellen Strassenprojekten
+Vorprojekte für die Zusammenlegung aufzustellen, dies unter der Leitung
+des Amtes für Landwirtschaft und unter Mitarbeit der Grundstückkommission für Nationalstrassen und der beteiligten kantonalen Dienstabteilungen.
+2
+Sie sind den zuständigen eidgenössischen Dienstabteilungen zur Genehmigung zu unterbreiten und den Eigentümern zur Kenntnis zu bringen.
+Art. 21
+Freiwillige Gründung der Genossenschaften
+1
+Hat der Staatsrat beschlossen, gemäss dem Landumlegungsverfahren vorzugehen, so beruft die Grundstückkommission die Eigentümer zur Generalversammlung ein, um eine Körperschaft zu gründen.
+2
+In der Regel beschliesst die Versammlung im gleichen Beschluss die Gründung der Genossenschaft und die Verwirklichung des Ausführungsprojektes.
+3
+Die Grundstückkommission vertritt den Staat in der Genossenschaft.
+Art. 22
+Güterzusammenlegungen gemäss 703 ZGB (BG 34)
+1
+Wird längs einer Nationalstrasse eine Landumlegung notwendig, so kann
+das Amt für Landwirtschaft den Grundeigentümern eine Frist von längstens
+vier Monaten setzen, um sich über eine allgemeine Zusammenlegung von
+Wald und landwirtschaftlichen Gütern gemäss Artikel 703 ZGB auszusprechen.
+Art. 23
+Anordnung (BG 36)
+1
+Kann die Körperschaft nicht gegründet werden oder kommt sie ihren Ver pflichtungen nicht nach, so kann der Staatsrat gemäss dem Gesetz über die
+Bodenverbesserungen von Amtes wegen dagegen vorgehen.
 
 6
 
-Nationalstrassen – G
-
 741.8
 
-Art. 21
-Freiwillige Gründung der Genossenschaften
-1 Hat der Staatsrat beschlossen, gemäss dem Landumlegungsverfahren
-vorzugehen, so beruft die Grundstückkommission die Eigentümer zur
-Generalversammlung ein, um eine Körperschaft zu gründen.
-2 In der Regel beschliesst die Versammlung im gleichen Beschluss die
-Gründung der Genossenschaft und die Verwirklichung des
-Ausführungsprojektes.
-3 Die Grundstückkommission vertritt den Staat in der Genossenschaft.
-Art. 22
-Güterzusammenlegungen gemäss 703 ZGB (BG 34)
-Wird längs einer Nationalstrasse eine Landumlegung notwendig, so kann
-das Meliorationsamt den Grundeigentümern eine Frist von längstens vier
-Monaten setzen, um sich über eine allgemeine Zusammenlegung von Wald
-und landwirtschaftlichen Gütern gemäss Artikel 703 ZGB auszusprechen.
-Art. 23
-Anordnung (BG 36)
-Kann die Körperschaft nicht gegründet werden oder kommt sie ihren
-Verpflichtungen nicht nach, so kann der Staatsrat gemäss dem Gesetz über
-die Bodenverbesserungen von Amtes wegen dagegen vorgehen.
+Nationalstrassen – G
+
 Art. 24
-
 Vorzeitige Besitzeinweisung (BG 37)
-
-1 Ist die vorzeitige Inbesitznahme des erforderlichen Landes notwendig, so
-
-hört die Grundstückkommission zunächst die Beteiligten an und ergreift
-alle geeigneten Massnahmen für die Bewertung des Bodens.
-2 Im Falle einer Güterzusammenlegung ist der Artikel 124 des Gesetzes
-über die Bodenverbesserungen anwendbar.
+1
+Ist die vorzeitige Inbesitznahme des erforderlichen Landes notwendig, so
+hört die Grundstückkommission zunächst die Beteiligten an und ergreift alle
+geeigneten Massnahmen für die Bewertung des Bodens.
+2
+Im Falle einer Güterzusammenlegung ist der Artikel 124 des Gesetzes über
+die Bodenverbesserungen anwendbar.
 Art. 25
 Massnahmen für die Bodennutzung (BG 40)
+1
 Die Grundstückkommission prüft in Zusammenarbeit mit den beteiligten
-technischen Dienstabteilungen die geeigneten Massnahmen, um den
-infolge Durchschneidung und Trennung von Grundstücken entstehenden
-Nachteilen entgegenzuwirken.
+technischen Dienstabteilungen die geeigneten Massnahmen, um den infolge
+Durchschneidung und Trennung von Grundstücken entstehenden Nachteilen
+entgegenzuwirken.
+6
+
+Verschiedene Bestimmungen
+
+Art. 26
+Nebenanlagen (BG 7, 49, 50)
+1
+Die erforderlichen Rechte zum Bau, zur Erweiterung und zum Betrieb der
+Nebenanlagen werden vom Staatsrat in Form einer Konzession verliehen.
+2
+Der Staatsrat setzt für jeden Fall die Einzelheiten des Betriebes und die
+vom Betriebsinhaber zu zahlende Abgabe fest.
+Art. 27
+(BG 51, 52)
+1
+Schadenersatzansprüche aus Massnahmen zur Gewährleistung der Verkehrssicherheit sind schriftlich und motiviert bei der Direktion geltend zu
+machen, und zwar innert Jahresfrist vom Tage an, da der Geschädigte vom
+Schaden Kenntnis erhielt und jedenfalls innert 10 Jahren nach dem Schadenseintritt.
+2
+Kann die Entschädigung nicht vereinbart werden, so wird sie gemäss Arti kel 60 Abs. 2 des Bundesgesetzes über die Enteignung durch den Präsidenten der Schätzungskommission festgelegt.
+7
+
+Schlussbestimmung
+
+Art. 28
+1
+Der Staatsrat ist mit der Ausführung dieses Gesetzes, dessen Inkrafttreten
+er festsetzt, beauftragt. 2)
+
+2)
+
+Promulgierung durch Beschluss vom 31.03.1961.
 
 7
 
@@ -321,34 +349,330 @@ Nachteilen entgegenzuwirken.
 
 Nationalstrassen – G
 
-VI. ABSCHNITT
-Verschiedene Bestimmungen
-Art. 26
-Nebenanlagen (BG 7, 49, 50)
-1 Die erforderlichen Rechte zum Bau, zur Erweiterung und zum Betrieb der
-Nebenanlagen werden vom Staatsrat in Form einer Konzession verliehen.
-2 Der Staatsrat setzt für jeden Fall die Einzelheiten des Betriebes und die
-vom Betriebsinhaber zu zahlende Abgabe fest.
-Art. 27
-(BG 51, 52)
-1 Schadenersatzansprüche aus Massnahmen zur Gewährleistung der
-Verkehrssicherheit sind schriftlich und motiviert bei der Direktion geltend
-zu machen, und zwar innert Jahresfrist vom Tage an, da der Geschädigte
-vom Schaden Kenntnis erhielt und jedenfalls innert 10 Jahren nach dem
-Schadenseintritt.
-2 Kann die Entschädigung nicht vereinbart werden, so wird sie gemäss
-Artikel 60 Abs. 2 des Bundesgesetzes über die Enteignung durch den
-Präsidenten der Schätzungskommission festgelegt.
-VII. ABSCHNITT
-Schlussbestimmung
-Art. 28
-Der Staatsrat ist mit der Ausführung dieses Gesetzes, dessen Inkrafttreten
-er festsetzt, beauftragt. 1)
-1) Promulgierung durch Beschluss vom 31.3.1961.
-
-———————
-
 Genehmigung
-Dieses Gesetz ist vom Bundesrat am 21.3.1961 genehmigt worden.
+Dieses Gesetz ist vom Bundesrat am 21.03.1961 genehmigt worden.
 
 8
+
+741.8
+
+Nationalstrassen – G
+
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+14.02.1961
+30.05.1990
+30.05.1990
+30.05.1990
+30.05.1990
+25.09.1991
+25.09.1991
+20.09.2000
+20.09.2000
+20.09.2000
+20.09.2000
+20.09.2000
+20.09.2000
+20.09.2000
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+07.11.2003
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+
+Berührtes Element
+Erlass
+Art. 18
+Art. 21
+Art. 23
+Art. 24
+Art. 3
+Art. 13
+Art. 5
+Art. 6
+Art. 9
+Art. 10
+Art. 11
+Art. 12
+Art. 13
+Art. 4
+Art. 5
+Art. 6
+Art. 7
+Art. 8
+Art. 14
+Art. 15
+Art. 20
+Art. 27
+Art. 6
+Art. 6
+Art. 7
+Art. 20
+Art. 22
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Inkrafttreten
+31.03.1961
+01.01.1991
+01.01.1991
+01.01.1991
+01.01.1991
+01.01.1992
+01.01.1992
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.02.2004
+01.03.2007
+01.03.2007
+01.03.2007
+01.03.2007
+
+Quelle (ASF seit 2002)
+BL/AGS 1961 f 15 / d 14
+BL/AGS 1990 f 241 / d 242
+BL/AGS 1990 f 241 / d 242
+BL/AGS 1990 f 241 / d 242
+BL/AGS 1990 f 241 / d 242
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 2000 f 564 / d 541
+AGS 2000 d 541
+BL/AGS 2000 f 564 / d 541
+BL/AGS 2000 f 564 / d 541
+BL/AGS 2000 f 564 / d 541
+BL/AGS 2000 f 564 / d 541
+BL/AGS 2000 f 564 / d 541
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2002_120
+2003_161
+2007_044
+2007_044
+2007_044
+2007_044
+
+Inkrafttreten
+31.03.1961
+01.01.1992
+01.01.2003
+01.01.2001
+01.01.2003
+01.01.2001
+01.01.2003
+01.02.2004
+01.03.2007
+01.01.2003
+01.03.2007
+01.01.2003
+01.01.2001
+01.01.2001
+01.01.2001
+
+Quelle (ASF seit 2002)
+BL/AGS 1961 f 15 / d 14
+BL/AGS 1991 f 448 / d 455
+2002_120
+BL/AGS 2000 f 564 / d 541
+2002_120
+AGS 2000 d 541
+2002_120
+2003_161
+2007_044
+2002_120
+2007_044
+2002_120
+BL/AGS 2000 f 564 / d 541
+BL/AGS 2000 f 564 / d 541
+BL/AGS 2000 f 564 / d 541
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+Art. 3
+Art. 4
+Art. 5
+Art. 5
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 7
+Art. 7
+Art. 8
+Art. 9
+Art. 10
+Art. 11
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Beschluss
+14.02.1961
+25.09.1991
+14.11.2002
+20.09.2000
+14.11.2002
+20.09.2000
+14.11.2002
+07.11.2003
+27.03.2007
+14.11.2002
+27.03.2007
+14.11.2002
+20.09.2000
+20.09.2000
+20.09.2000
+
+9
+
+741.8
+
+Nationalstrassen – G
+Berührtes Element
+Art. 12
+Art. 13
+Art. 13
+Art. 14
+Art. 15
+Art. 18
+Art. 20
+Art. 20
+Art. 21
+Art. 22
+Art. 23
+Art. 24
+Art. 27
+
+Änderungstyp
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Beschluss
+20.09.2000
+25.09.1991
+20.09.2000
+14.11.2002
+14.11.2002
+30.05.1990
+14.11.2002
+27.03.2007
+30.05.1990
+27.03.2007
+30.05.1990
+30.05.1990
+14.11.2002
+
+10
+
+Inkrafttreten
+01.01.2001
+01.01.1992
+01.01.2001
+01.01.2003
+01.01.2003
+01.01.1991
+01.01.2003
+01.03.2007
+01.01.1991
+01.03.2007
+01.01.1991
+01.01.1991
+01.01.2003
+
+Quelle (ASF seit 2002)
+BL/AGS 2000 f 564 / d 541
+BL/AGS 1991 f 448 / d 455
+BL/AGS 2000 f 564 / d 541
+2002_120
+2002_120
+BL/AGS 1990 f 241 / d 242
+2002_120
+2007_044
+BL/AGS 1990 f 241 / d 242
+2007_044
+BL/AGS 1990 f 241 / d 242
+BL/AGS 1990 f 241 / d 242
+2002_120
