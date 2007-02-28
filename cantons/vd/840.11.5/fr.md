@@ -1,446 +1,455 @@
 ---
 jurisdiction: "VD"
 number: "840.11.5"
-title: "RÈGLEMENT concernant les prêts à la création et à l'amélioration de logements en milieu rural"
+title: "RÈGLEMENT sur les prêts au logement"
 lang: "fr"
-version: "1997-04-09"
-source: "https://www.lexfind.ch/tolv/110697/fr"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/110717/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20659"
 format: "pdf"
 ---
 
-840.11.5
+Adopté le 17.01.2007, entrée en vigueur le 01.03.2007 - Etat au 01.03.2007 (en vigueur)
+
 RÈGLEMENT
-concernant les prêts à la création et à l'amélioration de logements en milieu rural
-(RPLMR)
-du 30 mars 1988 (état: 01.04.2004)
+sur les prêts au logement
+(RPL)
+
+840.11.5
+
+du 17 janvier 2007
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu les articles 13, lettre a, et 32 de la loi du 9 septembre 1975 sur le logement A
-vu l'article 16 du règlement du 16 décembre 1977 appliquant la loi du 9 septembre
-1975 sur le logement B
-vu l'article 10 de la loi du 27 mai 1987 relative à une promotion de l'économie agricole montagnarde C
-vu le rapport du Conseil d'Etat au Grand Conseil sur la politique du logement du 8
-décembre 1986
-vu le préavis du Département de l'agriculture, de l'industrie et du commerce D
-
+vu la loi sur le logement du 9 septembre 1975 A
+vu le préavis du Département de l'économie
 arrête
 
-Chapitre I
+TITRE I
+
+DISPOSITIONS GÉNÉRALES
+
 Art. 1
+But
 1
+Le présent règlement a pour but de régler les modalités de l'octroi des prêts au logement en application de l'article 32 de la
+loi sur le logement du 9 septembre 1975 (ci-après : la loi) A.
+2
 
-Définition et principe
-Définition
+L'Etat peut octroyer des prêts sans intérêts (ci-après : prêt) pour :
+a. la transformation, l'agrandissement ou la création de logements dans les volumes existants des maisons
+d'habitation sises dans les zones périphériques;
+b. le financement de la construction ou la rénovation de la partie immobilière de logements protégés destinés à
+l'accueil des personnes âgées au sens de la loi d'aide aux personnes recourant à l'action médico-sociale du 24
+janvier 2006 B.
 
-Les prêts à la création et à l'amélioration de logements en milieu rural sont des
-prêts sans intérêt, destinés à favoriser l'entretien, la modernisation ou l'agrandissement de maisons d'habitation situées en milieu rural. Ils s'adressent à des propriétaires de condition modeste à moyenne, exploitant ou donnant à ferme leur
-domaine.
+Art. 2
+Définitions
+1
+Les zones périphériques au sens du règlement sont, en principe, les communes ou parties de communes hors zones
+urbaines. Le Conseil d'Etat peut arrêter la liste des zones considérées comme étant périphériques.
+2
+
+Les logements protégés destinés à l'accueil des personnes âgées sont adaptés aux besoins spécifiques de cette catégorie de
+la population.
+Art. 3
+Bénéficiaires des prêts
+1
+Peuvent bénéficier d'un prêt les personnes physiques et morales conformément à l'article 12 de la loi sur le logement A.
+Art. 4
+Autorité compétente
+1
+Le service en charge du logement (ci-après : le service) Aest, dans les limites fixées à l'article 12a de la loi B, l'autorité
+compétente au sens du présent règlement.
+2
+
+Pour les prêts aux logements dans les zones périphériques, le service peut déléguer l'instruction du dossier et le contrôle
+du respect des dispositions du règlement à un établissement de droit privé ou de droit public cantonal doté de la
+personnalité juridique.
+3
+
+Pour les prêts aux logements protégés, le service peut déléguer l'instruction du dossier et le contrôle du respect des
+dispositions du règlement au service compétent du département en charge de la santé et de l'action sociale.
+
+TITRE II
+
+LES PRÊTS AUX LOGEMENTS DANS LES ZONES PÉRIPHÉRIQUES
+
+Chapitre I
+
+Conditions d'octroi
+
+Art. 5
+Conditions financières
+1
+Le prêt est octroyé pour des travaux qui ne peuvent pas être financés par des crédits bancaires en premier rang et si les
+nouvelles charges résultant de l'investissement envisagé apparaissent supportables pour le propriétaire, compte tenu de
+l'ensemble de ses obligations financières.
+2
+
+Le montant des fonds propres investis doit s'élever au moins à 10% du capital.
+
+3
+
+Le montant du prêt peut représenter au maximum 20% de l'investissement.
 
 840.11.5
 
-R. création de logements en milieu rural
+R. prêts au logement
 
-Art. 2
-
-Principe
-
+Art. 6
+Conditions techniques
 1
-
-Les prêts définis à l'article premier sont consentis exclusivement, à concurrence
-de leur coût, pour des travaux ou la part des travaux:
-a.
-
-qui ne peuvent donner lieu à des prestations octroyées en vertu de la législation sur les crédits d'investissement dans l'agriculture et l'aide aux
-exploitations paysannes A, ou en application de la législation sur les mesures de compensation liées à la création de zones agricoles B;
-
-b.
-
-qui ne peuvent être financés par les fonds propres du propriétaire. Lorsqu'il est exploitant, le propriétaire doit notamment engager ses propres
-ressources ainsi que celles de son conjoint dans la mesure où elles ne sont
-pas nécessaires pour couvrir les frais d'exploitation courants, constituer
-une réserve appropriée, ou satisfaire aux besoins ordinaires de la famille;
-
-c.
-
-qui ne peuvent être financés par des crédits bancaires au taux du premier
-rang.
+Les travaux susceptibles de faire l'objet d'un prêt doivent être commandés par l'état physique du bâtiment, favoriser une
+amélioration judicieuse de son habitabilité et consister en la création de nouveaux logements. Ils doivent être économiques,
+tant dans leur conception, que dans leur réalisation.
 
 Chapitre II
 
-Conditions
-
-SECTION I
-
-CONDITIONS GÉNÉRALES A
-
-Art. 3
-
-Conditions d'octroi des prêts
-a) conditions personnelles
-
-1
-Seules les personnes physiques peuvent bénéficier d'un prêt à la création et à
-l'amélioration de logements en milieu rural.
-
-Art. 4
-
-b) conditions financières
-
-1
-
-Un prêt ne peut être accordé que dans la mesure où les nouvelles charges résultant
-de l'investissement envisagé apparaissent supportables pour le propriétaire, compte tenu des autres obligations financières auxquelles il doit faire face et du délai
-maximum d'amortissement défini à l'article 6, alinéa 2, du présent règlement.
-Art. 5
-
-c) conditions techniques
-
-1
-
-Les réalisations susceptibles de faire l'objet d'un prêt doivent être commandées
-par l'état physique du bâtiment, favoriser une amélioration judicieuse de son habitabilité, ou consister en la création de nouveaux logements. Elles doivent être économiques, tant dans leur conception que dans leur réalisation.
-Art. 6
-1
-
-Conditions de remboursement
-a) délai d'amortissement
-
-Le Département de l'agriculture, de l'industrie et du commerce (ci-après: le
-département) A fixe le délai d'amortissement du prêt en fonction de la charge que
-le propriétaire peut supporter, dans les limites fixées à l'alinéa 2 du présent article.
-
-840.11.5
-
-Logement
-2
-
-Les prêts consentis en application de ce règlement doivent être amortis dans un
-délai maximum de 16 ans. Dans des cas exceptionnels, cette limite pourra toutefois
-être portée à 20 ans.
-
-3
-
-Si, pendant que le délai d'amortissement court, la situation financière du propriétaire s'améliore de façon sensible et durable, au point qu'une prestation accrue peut
-raisonnablement être exigée de lui, le département peut, après avoir entendu l'intéressé, décider une majoration du taux de l'amortissement. Les nouvelles obligations imposées tiendront compte des besoins ordinaires du propriétaire et de sa
-famille.
-Art. 7
-1
-
-b) mode de remboursement
-
-Le remboursement du prêt intervient par annuités fixes.
-
-Art. 8
-
-c) remboursement anticipé volontaire
-
-1
-
-Le propriétaire peut en tout temps et sans résiliation préalable rembourser tout ou
-partie du prêt.
-Art. 9
-
-d) remboursement anticipé imposé
-
-1
-
-Le département peut dénoncer le prêt en tout temps, moyennant préavis donné au
-moins six semaines à l'avance, notamment:
-a.
-b.
-c.
-d.
-Art. 10
-
-lorsqu'une amélioration sensible de la situation financière du propriétaire
-rend superflue la participation des pouvoirs publics au financement de
-l'investissement effectué;
-lorsque la maison d'habitation entretenue, modernisée ou agrandie avec
-l'aide d'un prêt est aliénée, sous quelque forme que ce soit;
-lorsque l'entretien de l'immeuble est négligé;
-lorsque le propriétaire, nonobstant un avertissement, ne paie pas dans le
-délai d'un mois l'annuité de remboursement.
-Conditions d'occupation
-a) principe
-
-1
-
-Les logements créés ou rénovés avec l'aide d'un prêt qui ne sont pas destinés au
-propre usage du propriétaire ne peuvent être loués, tant que le prêt n'est pas intégralement remboursé, qu'à des personnes remplissant les conditions définies aux
-articles 11 et 12 du présent règlement.
-2
-
-L'article 15 de ce règlement est expressément réservé.
-
-Art. 11
-1
-
-b) conditions de revenus
-
-Les revenus des locataires mentionnés à l'article 10 du présent règlement doivent
-se situer dans un rapport équitable avec le loyer qu'ils doivent assumer.
-
-840.11.5
-
-R. création de logements en milieu rural
-
-2
-
-Le loyer net est fixé par le département, sur la base d'un juste rendement de l'investissement effectué par le propriétaire. Il ne peut être augmenté sans l'accord du
-département tant que le prêt n'est pas remboursé.
-
-3
-
-En règle générale, le loyer net ne doit pas représenter, au moment de la conclusion
-du bail, un montant inférieur aux 20% des revenus bruts du locataire, auxquels il
-convient d'ajouter, s'il y a lieu, ceux des personnes faisant ménage commun avec
-lui.
-Art. 12
-
-c) conditions de degré d'occupation
-
-1
-
-Les logements qui ne sont pas destinés au propre usage du propriétaire ne peuvent
-être loués, en règle générale, qu'à des personnes remplissant, au moment de la conclusion du bail, les conditions de degré d'occupation suivantes:
-
-Appartement de:
-
-Nombre de personnes minimum:
-
-1 pièce
-
-1 personne
-
-2 pièces
-
-1 personne
-
-3 pièces
-
-2 personnes
-
-4 pièces
-
-3 personnes
-
-5 pièces
-
-4 personnes
-
-6 pièces
-
-5 personnes
-
-Art. 13 2
-
-...
-
-Art. 14 2
-
-...
-
-Art. 15 2
-
-...
-
-Chapitre III
-Art. 16
-1
-
 Procédure
 
-Autorité compétente
-
-Le département est compétent pour statuer sur les demandes de prêt et de mise en
-location de logements créés ou rénovés avec l'aide de prêts. Il prend les mesures
-qu'impose la modification de la situation financière du propriétaire, l'aliénation de
-l'immeuble, ou la violation des obligations imposées au propriétaire par le présent
-règlement.
-
-840.11.5
-
-Logement
-2
-
-Il peut confier l'instruction des dossiers à un service juridiquement indépendant
-de l'administration, constitué sous la forme d'un établissement de droit privé ou de
-droit public cantonal.
-Demande de prêt 2
-a) Présentation de la demande
-
-Art. 17
+Art. 7
+Demande de prêt
 1
-
-La demande de prêt doit être présentée par le propriétaire au moyen de la formule
-ad hoc établie par le département. Elle est adressée:
-a.
-
-au département, Service du logement, pour les prêts requis en application
-de la loi du 9 septembre 1975 sur le logement A;
-
-b.
-
-...
-
+La demande est présentée au service par le propriétaire au moyen du formulaire ad hoc établi par le service.
 2
 
-Si, conformément à l'article 16, alinéa 2, du présent règlement, l'instruction des
-dossiers est confiée à un service indépendant de l'administration, les demandes de
-prêt peuvent lui être directement adressées.
-
+Le propriétaire est tenu de fournir tous les renseignements et documents nécessaires à l'examen de la demande. Il autorise
+le service ou, le cas échéant, l'établissement chargé de l'instruction du dossier, à obtenir tous les renseignements utiles pour
+l'examen de la demande conformément à l'article 22a de la loi A.
 3
 
-Le propriétaire est tenu de fournir tous les renseignements et documents nécessaires à l'examen de la demande. Il autorise le département ou, le cas échéant, l'établissement chargé de l'instruction des dossiers à prendre auprès de tiers tous
-renseignements, notamment sur ses revenus et sa fortune.
+La demande de prêt doit être présentée avant le début des travaux accompagnée d'une copie du permis de construire.
 
 4
 
-La demande de prêt doit être présentée avant le début des travaux. Seule l'acceptation de la demande autorise le propriétaire à entreprendre les travaux pour lesquels un prêt est requis. Dans des cas dûment fondés, une autorisation de mise en
-chantier anticipée peut toutefois être accordée par le département.
-Art. 18
+Le service peut autoriser, dans des cas justifiés et sur requête du propriétaire, le début anticipé des travaux.
 
-b) Examen de la demande; moment déterminant
-
+Art. 8
+Examen de la demande
 1
-
-Le moment déterminant pour apprécier le bien-fondé de la demande est celui de
-sa présentation.
-Art. 19
-
-c) Décision
-
+Le moment déterminant pour apprécier le bien-fondé de la demande est celui de sa présentation.
+Art. 9
+Décision sur la demande d'octroi d'un prêt
 1
-
-Lorsque le propriétaire remplit les conditions d'octroi d'un prêt, le département
-prend une décision dans laquelle il fixe son montant et le délai de son amortissement. Il arrête également, s'il y a lieu, le loyer maximum auquel le logement peut
-être loué, ainsi que les conditions d'occupation que les locataires doivent remplir,
-conformément aux articles 10 à 12 du présent règlement.
+La décision d'octroi fixe le montant du prêt, les annuités et le délai de remboursement. Si le logement est destiné à la
+location, la décision d'octroi indique le montant des loyers.
 2
 
-Lorsque les conditions d'octroi d'un prêt ne sont pas remplies, le département
-prend une décision de refus.
-3
+La décision est communiquée au propriétaire par lettre recommandée et précise les délai et voie de recours. La décision de
+refus est motivée.
 
-Dans tous les cas, le département communique sa décision au propriétaire sous
-pli recommandé. La décision doit être motivée. Elle précise en outre la voie, le
-mode et le délai de recours.
+Chapitre III
 
-840.11.5
-Art. 20
+Mise en location
 
-R. création de logements en milieu rural
-
+Art. 10
 Demande de mise en location
-a) Principe
-
 1
-
-Si, alors que le prêt n'est pas encore intégralement remboursé, le propriétaire désire louer le logement qu'il occupe et pour lequel il a bénéficié d'un prêt, il présente
-une demande de mise en location au département. Celui-ci fixe le loyer maximum
-auquel le logement peut être loué, de même que les conditions d'occupation que les
-locataires doivent remplir, conformément aux articles 10 à 12 du présent règlement.
-Art. 21
-
-b) Procédure
-
-1
-
-La demande de mise en location est adressée au département, Service du logement.
+Le propriétaire qui veut mettre en location un ou plusieurs logements de la maison d'habitation qui a bénéficié d'un prêt au
+logement doit présenter une demande à l'autorité compétente avant la signature des baux, au moyen du formulaire ad hoc
+établi par le service.
 2
 
-Si, conformément à l'article 16, alinéa 2, du présent règlement, l'instruction des
-dossiers est confiée à un service indépendant de l'administration, la demande peut
-lui être directement adressée.
+Le service vérifie le décompte final des travaux, notamment sur le respect des conditions techniques.
 
-3
-
-Le département communique sa décision au propriétaire dans les formes définies
-à l'article 19, alinéa 3, du présent règlement.
-
-Chapitre IV
-Art. 22
-
-Obligations du propriétaire
-
-Obligation d'entretien
-
+Art. 11
+Contrôle du loyer mensuel net
 1
-
-Les habitations construites ou rénovées avec l'aide d'un prêt doivent être entretenues de façon appropriée.
-Art. 23
-
-Obligation d'informer
-
-1
-
-Le propriétaire est tenu de signaler immédiatement au département toute modification de situation susceptible de donner lieu à un remboursement accéléré ou anticipé du prêt, conformément à l'article 6, alinéa 3, et à l'article 9 du présent
-règlement.
-Art. 24
-
-Exercice du droit d'emption
-
-1
-
-L'Etat de Vaud est au bénéfice d'un droit d'emption pendant toute la durée de remboursement du prêt. Les conditions d'exercice de ce droit sont celles définies à l'article 21, alinéas 1 et 3, de la loi du 9 septembre 1975 sur le logement A, sous les
-réserves suivantes:
+Lors de l'entrée des locataires dans le logement, le propriétaire informe le service sur le montant du loyer fixé pour le
+logement concerné.
 2
 
-En cas de désaccord entre les parties quant à la détermination du prix d'achat, le
-litige est tranché par un collège de trois arbitres. L'un d'eux est désigné par le département, un autre par le propriétaire. Les deux premiers désignent le troisième,
-qui fonctionne comme président. Leur décision n'est pas susceptible de recours.
+Le service contrôle le loyer mensuel net, non compris les frais accessoires, sur la base du rendement de l'investissement
+effectué par le propriétaire.
+Art. 12
+Variation des loyers
+1
+Le loyer mensuel net ne peut pas être augmenté sans le consentement du service tant et aussi longtemps que le prêt n'a pas
+été intégralement remboursé.
+2
+
+Le consentement du service est accordé lorsque l'augmentation résulte de l'indexation annuelle à l'indice suisse des prix à
+la consommation.
+
+TITRE III
+
+LES PRÊTS AUX LOGEMENTS PROTÉGÉS
+
+Chapitre I
+
+Conditions d'octroi
+
+Art. 13
+Besoin de logements protégés
+1
+Toute demande de prêt doit être accompagnée du préavis de l'autorité communale du lieu de situation de l'immeuble sur le
+besoin de ce type de logements.
+Art. 14
+Exploitation de l'immeuble
+1
+Le prêt est octroyé lorsque les modalités d'exploitation de l'immeuble au sens de la loi d'aide aux personnes recourant à
+l'action médico-sociale du 24 janvier 2006 A, telles que fixées par le service compétent du département en charge de la
+santé et de l'action sociale, sont respectées.
 
 840.11.5
 
-Logement
+Logement en général
 
-Chapitre V
+Art. 15
+Conditions financières
+1
+Le prêt est octroyé lorsque les nouvelles charges résultant de l'investissement envisagé apparaissent supportables pour le
+propriétaire, compte tenu de l'ensemble de ses obligations financières.
+2
 
-Contrôle
+Le montant des fonds propres investis doit s'élever au moins à 10% du capital nécessaire à la construction ou la
+rénovation des logements protégés.
+Art. 16
+Conditions techniques et de coûts
+1
+Les logements protégés doivent être construits conformément aux directives techniques adoptées par le service. Tous les
+travaux doivent être mis en soumission.
+2
 
+Les coûts de construction de la partie consacrée aux logements protégés doivent rester dans les limites fixées par le
+service.
+
+Chapitre II
+
+Procédure
+
+Art. 17
+Demande de prêt
+1
+Le propriétaire dépose au service, avant le début des travaux, deux exemplaires du projet de construction ou de rénovation
+de logements protégés accompagné du formulaire ad hoc de demande de prêt et du préavis communal conformément à
+l'article 13 du règlement.
+2
+
+Le service adresse un exemplaire du dossier au service compétent du département en charge de la santé et de l'action
+sociale, afin que celui-ci puisse donner son préavis.
+3
+
+La demande de prêt doit être présentée avant le début des travaux accompagnée d'une copie du permis de construire.
+
+Art. 18
+Examen de la demande
+1
+Le moment déterminant pour apprécier le bien-fondé de la demande de prêt est celui du préavis au sens de l'article 17,
+alinéa 2.
+2
+
+Le propriétaire est tenu de fournir tous les renseignements et documents nécessaires à l'examen de la demande.
+
+Art. 19
+Montant des prêts
+1
+Le capital prêté pour la totalité des prêts aux logements protégés ne peut être supérieur à 30 millions de francs, ni
+dépasser, pour chaque construction ou rénovation, le 20% de l'investissement.
+Art. 20
+Décision sur la demande d'octroi d'un prêt
+1
+Le service rend la décision sur la demande d'octroi d'un prêt pour logements protégés.
+2
+
+La décision d'octroi fixe le montant du prêt, les annuités et le délai de remboursement. Elle est communiquée au
+propriétaire par lettre recommandée et indique les délai et voie de recours. La décision de refus est motivée.
+
+Chapitre III
+
+Mise en location
+
+Art. 21
+Décompte final des travaux
+1
+Le service vérifie le décompte final des travaux, notamment sur le respect des conditions techniques et de coûts.
+Art. 22
+Contrôle et variation des loyers
+1
+Lors de l'entrée des locataires dans les logements protégés, le propriétaire informe le service du montant des loyers fixés
+pour chacun de ces logements.
+2
+
+Le service contrôle les loyers mensuels nets des logements protégés, non compris les frais accessoires, sur la base du
+rendement de l'investissement du propriétaire.
+3
+
+Le loyer mensuel net ne peut pas être augmenté sans le consentement du service tant et aussi longtemps que le prêt n'a pas
+été intégralement remboursé.
+4
+
+Le consentement du service est accordé lorsque l'augmentation résulte de l'indexation annuelle à l'indice suisse des prix à
+la consommation.
+Art. 23
+Conditions d'attribution des logements
+1
+Les logements protégés sont, en principe, réservés aux personnes âgées au sens de la loi d'aide aux personnes recourant à
+l'action médico-sociale du 24 janvier 2006 A.
+2
+3
+
+Le service peut vérifier en tout temps que ces logements soient attribués conformément à l'alinéa 1.
+
+Le propriétaire peut être appelé à payer un intérêt sur la totalité ou le solde du prêt lorsque le service constate que la
+condition prévue à l'alinéa 1 n'est pas ou plus respectée.
+
+840.11.5
+
+TITRE IV
+
+R. prêts au logement
+
+LE REMBOURSEMENT DES PRÊTS AUX LOGEMENTS DANS LES ZONES
+PÉRIPHÉRIQUES ET AUX LOGEMENTS PROTÉGÉS
+
+Art. 24
+Délai de remboursement
+1
+Le prêt doit être remboursé dans un délai de 15 ans dès le versement de la première annuité.
+2
+
+L'autorité compétente peut déroger au principe de l'alinéa 1, sur requête motivée du propriétaire, mais au maximum
+jusqu'à 20 ans dès le versement de la première annuité.
 Art. 25
+Mode de remboursement
 1
-
-Le département peut vérifier en tout temps que le propriétaire remplit les obligations qui lui sont imposées. Il peut confier cette tâche à l'établissement mentionné
-à l'article 16, alinéa 2, du présent règlement, à charge pour celui-ci de signaler les
-contrevenants au département.
-
-Chapitre VI
-
-Sanctions
-
+Le remboursement du prêt intervient par annuités fixes.
 Art. 26
+Remboursement anticipé volontaire
 1
+Le propriétaire peut, en tout temps et sans résiliation préalable, rembourser tout ou partie du prêt.
+Art. 27
+Remboursement anticipé imposé
+1
+Le service peut dénoncer le prêt en tout temps, moyennant un préavis de 30 jours lorsque :
+a. la maison d'habitation sise dans une zone périphérique dont le propriétaire a obtenu un prêt au sens du présent
+règlement est aliénée;
+b. l'entretien de l'immeuble est négligé;
+c. le propriétaire n'applique pas les loyers contrôlés par le service;
+d. le propriétaire ne paie pas, nonobstant un avertissement, dans le délai d'un mois l'annuité de remboursement.
+e. lors de la présentation du décompte final des travaux, le propriétaire ne respecte pas les conditions techniques
+et de coûts.
 
-Les infractions au présent règlement sont passibles des sanctions prévues à l'article 33 de la loi du 9 septembre 1975 sur le logement A.
+TITRE V
 
-Chapitre VII
-Art. 27 1
-
-Recours
-
-...
-
-Chapitre VIII
-
-Disposition transitoire
+OBLIGATIONS DU PROPRIÉTAIRE
 
 Art. 28
+Obligation d'entretien
 1
-
-Le département peut renoncer à exiger le paiement de l'intérêt sur le solde encore
-dû des prêts à la création et à l'amélioration de logements en milieu rural consentis
-avant l'entrée en vigueur du présent règlement. Dans ce cas, les montants normalement dus à titre d'intérêt servent à l'amortissement du prêt, l'annuité demeurant
-inchangée.
-
-Chapitre IX
-
-Disposition finale
-
+Les logements construits ou rénovés avec l'aide d'un prêt doivent être entretenus de façon appropriée.
 Art. 29
+Obligation d'information
 1
+Le propriétaire est tenu de signaler immédiatement au service toute modification de la situation financière de l'immeuble.
 
-Le Département de l'agriculture, de l'industrie et du commerce A est chargé de
-l'exécution du présent règlement qui entre immédiatement en vigueur.
+TITRE VI
+
+CONTRÔLE, SANCTIONS PÉNALES ET RECOUR
+
+Art. 30
+Contrôle
+1
+Le service peut vérifier en tout temps que le propriétaire remplit les obligations qui découlent du présent règlement.
+Art. 31
+Sanctions pénales
+1
+Les infractions au présent règlement sont passibles des sanctions conformément à l'article 33 de la loi A.
+Art. 32
+Recours
+1
+Les décisions du service peuvent faire l'objet d'un recours auprès du département en charge du logement Adans les 20
+jours dès leur notification.
+Art. 33
+Disposition transitoire
+1
+Le règlement du 30 mars 1988 concernant les prêts à la création et à l'amélioration de logements en milieu rural est
+abrogé.
+2
+
+Les prêts accordés avant l'entrée en vigueur du présent règlement demeurent régis par la législation en vigueur au moment
+de leur octroi.
+Art. 34
+Entrée en vigueur
+1
+Le Département de l'économie est chargé de l'exécution du présent règlement qui entre en vigueur le 1er mars 2007.
+
+Tableau des modifications ( RPL )
+
+840.11.5
+
+en vigueur
+Etat au 01.03.2007
+
+Règlement sur les prêts au logement (RPL)
+du 17.01.2007
+
+(RA/FAO 06.02.2007)
+
+ev le 01.03.2007
+
+(RA/FAO 06.02.2007)
+
+Tableau des commentaires (RPL)
+
+840.11.5
+
+en vigueur
+
+lien vers acte en vigueur
+
+Règlement sur les prêts au logement (RPL)
+du 17.01.2007
+Préambule
+Comm. A : Loi du 09.09.1975 sur le logement ( RSV 840.11)
+
+Art. 1
+
+lien vers article
+
+Comm. A : Loi du 09.09.1975 sur le logement ( RSV 840.11)
+Comm. B : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( RSV 850.11)
+
+Art. 3
+
+lien vers article
+
+Comm. A : Loi du 09.09.1975 sur le logement ( RSV 840.11)
+
+Art. 4
+
+lien vers article
+
+Comm. A : Actuellement Service de l'économie, du logement et du tourisme
+Comm. B : Loi du 09.09.1975 sur le logement ( RSV 840.11)
+
+Art. 7
+
+lien vers article
+
+Comm. A : Loi du 09.09.1975 sur le logement ( RSV 840.11)
+
+Art. 14
+
+lien vers article
+
+Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( RSV 850.11)
+
+Art. 23
+
+lien vers article
+
+Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( RSV 850.11)
+
+Art. 31
+
+lien vers article
+
+Comm. A : Loi du 09.09.1975 sur le logement ( RSV 840.11)
+
+Art. 32
+
+lien vers article
+
+Comm. A : Actuellement Département de l'économie
