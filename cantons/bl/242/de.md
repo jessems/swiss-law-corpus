@@ -1,921 +1,775 @@
 ---
 jurisdiction: "BL"
 number: "242"
-title: "Gesetz über die Jugendstrafrechtspflege"
+title: "Gesetz über das Jugendstrafverfahren"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/10426/de"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/10430/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2821"
 format: "pdf"
 ---
 
-242
-
 1
 
+242
+
+> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
+woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
+sind. > Mehr
+
 Gesetz
-über die Jugendstrafrechtspflege
-Vom 1. Dezember 1980 1
+über das Jugendstrafverfahren (JStVG)
+Vom 13. Dezember 2006 1
 
-GS 27.672
+Erlasstitel
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf die Artikel 369, 371 und
-373 des Schweizerischen Strafgesetzbuches (StGB)2 sowie § 26 Absatz 2 der
-Staatsverfassung, beschliesst:
+Gesetz über das Jugendstrafverfahren
+
+SGS-Nr.
+
+242
+
+GS-Nr.
+
+36.35
+
+GS 36.0035
+
+Erlassdatum 13. Dezember 2006
+In Kraft seit
+
+Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1 der
+Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 2 , beschliesst:
+
+1. März 2007
+
 A.
 
 Grundsätze
 
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+Datum
+
+GS-Nr.
+
+In Kraft seit
+
+Bemerkungen
+
 §1
-Ziel
-1
-Ziel der Jugendstrafrechtspflege ist Erziehung und Fürsorge. Für die Wahl der
-Massnahmen und Strafen ist das Wohl des Kindes oder Jugendlichen massgebend.
+Gegenstand und Anwendungsbereich
+Dieses Gesetz regelt die Verfolgung und Beurteilung der von Jugendlichen im
+Sinne von Artikel 3 des Bundesgesetzes über das Jugendstrafrecht (Jugendstrafgesetz, JStG)3 verübten Straftaten sowie den Vollzug der gegen Jugendliche
+verhängten Sanktionen.
 2
-Den Fehlbaren ist die Unrechtmässigkeit ihrer Handlungen verständlich zu
-machen.
+Vorbehalten bleibt das Verfahren nach dem Ordnungsbussengesetz4 und den
+sich darauf stützenden Erlassen sowie das Verfahren nach dem Bundesgesetz
+über das Verwaltungsstrafrecht5 .
+3
+Dieses Gesetz bestimmt die Strafbehörden und legt deren Aufgaben fest.
+1
+
 §2
-Geltungsbereich
-Dieses Gesetz findet Anwendung auf Kinder oder Jugendliche im Sinne des
-Strafgesetzbuches, die eine Handlung begehen, die nach den Bestimmungen
-des eidgenössischen oder kantonalen Rechts mit Strafe bedroht ist.
+Grundsätze
+Bei der Anwendung dieses Gesetzes sind Schutz und Erziehung der Jugendlichen massgebend. Neben den Aspekten der Strafverfahren gegen Erwachsene
+sind stets auch die pädagogischen Ziele des Strafverfahrens zu beachten.
 2
-Vorbehalten bleibt in bezug auf Jugendliche das Verfahren nach dem Bundesgesetz über Ordnungsbussen im Strassenverkehr3 und den sich darauf
-stützenden Erlassen sowie das Verfahren nach dem Bundesgesetz über das
-Verwaltungsstrafrecht4 .
+Die zuständigen Behörden achten auf allen Stufen des Strafverfahrens darauf,
+die Jugendlichen zu respektieren, sie persönlich anzuhören und ihnen zu ermöglichen, sich am Verfahren zu beteiligen. Sie streben an, dass die Jugendlichen im Strafverfahren und Strafvollzug durchgehend von den gleichen Personen betreut werden.
+3
+Im gesamten Verfahren ist dem Alter und der Reife der Jugendlichen Rechnung
+zu tragen.
+
 1
-
-B.
-
-Behördenorganisation
-
-I.
-
-Allgemeines
 
 1
 2
 3
 4
+5
 
-In der Volksabstimmung vom 5. April 1981 angenommen.
-SR 311.0
+Vom Landrat mit Vierfüntelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am 15. Februar 2007.
+GS 29.276, SGS 100
+Bbl 2003 4445
 SR 741.03
 SR 313.0
 
-77 - 1.9.2006
+79 - 1.9.2007
+
+2
 
 242
 
+3
+
+Verhältnis zur Strafprozessordnung und zu den Bestimmungen
+über die Behörden der Strafverfolgung
+1
+Soweit dieses Gesetz nichts anderes bestimmt, sind die Vorschriften des
+Gesetzes betreffend die Strafprozessordnung (StPO)1 , des Gesetzes über die
+Organisation der Gerichte und der Strafverfolgungsbehörden (GOG)2 und des
+Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (VwOG)3 sinngemäss anwendbar und im Lichte der Zielsetzungen von
+Artikel 2 JStG 4 und § 2 dieses Gesetzes auszulegen.
 2
+Das Privatklageverfahren gemäss §§ 207ff. StPO findet gegenüber Jugendlichen keine Anwendung.
+
+1.
+
 §3
-Organe
-Die Jugendstrafrechtspflege wird ausgeübt durch:
-a. die Jugendanwaltschaft,
-b. das Jugendgericht,
-c. die wohnörtliche Vormundschaftsbehörde,
-d.1 das Kantonsgericht (Abteilung Zivil- und Strafrecht).
 
-§ 42
-Wahl, Anstellung
-Für die Wahl des Jugendgerichts und die Anstellung der Jugendanwältin oder
-des Jugendanwalts gelten die Bestimmungen des Gesetzes vom 22. Februar
-20013 über die Organisation der Gerichte und der Strafverfolgungsbehörden.
-§ 54
-§ 65
+B.
 
-II.
+§6
+Jugenddienst
+Die Polizei unterhält einen Jugenddienst.
+2
+Die Mitarbeiterinnen und Mitarbeiter des Jugenddienstes der Polizei unterstehen in ihrer Tätigkeit gegenüber jugendlichen Angeschuldigten der W eisungsbefugnis der Verfahrensleitung nach § 5 und den Bestimmungen über das Strafverfahren gegen Jugendliche.
+3
+Im Bereich der Prävention unterstehen diese Mitarbeiterinnen und Mitarbeiter
+der W eisungsbefugnis der Jugendanwaltschaft. Ausgenommen sind präventive
+Tätigkeiten bei aktuellen Gefährdungssituationen im Rahmen der Gefahrenabwehr.
 
+Zuständigkeit
 Jugendanwaltschaft
 
-§7
-Zusammensetzung
-Die Geschäfte der Jugendanwaltschaft werden vom Jugendanwalt und seinem
-Stellvertreter besorgt. Ihm werden die erforderlichen Untersuchungs- und Polizeibeamten, Sozialarbeiter und Kanzleiangestellten beigegeben.
-§8
-Befugnisse
-1
-Die Jugendanwaltschaft übt im Untersuchungs- und Anklageverfahren die
-Befugnisse aus, die im Erwachsenenstrafverfahren den Statthalterämtern und der
-Staatsanwaltschaft zustehen.
-2
-Der Jugendanwalt übt die ihm durch dieses Gesetz zugewiesenen richterlichen
-und vollziehenden Funktionen aus.
+Grundsatz
 
-III.
+§4
+Trennung von Verfahren
+1
+Verfahren, die sowohl erwachsene als auch jugendliche Angeschuldigte betreffen, werden getrennt geführt.
+2
+Ist die angeschuldigte jugendliche Person älter als 15 Jahre und gebieten es
+die Interessen der Untersuchung, können die Jugendanwaltschaft und das
+zuständige Statthalteramt die Verfahren zusammen führen oder einer dieser
+Behörden zuweisen.
+3
+Einigen sich die Jugendanwaltschaft und das Statthalteramt nicht über eine
+gemeinsame Untersuchung, bleiben die Verfahren getrennt. § 2 Absatz 2 Satz 2
+der Strafprozessordnung ist nicht anwendbar.
+4
+Auch bei Untersuchungen nach Absatz 2 erfolgen Anklage und Beurteilung von
+erwachsenen und jugendlichen Angeschuldigten stets getrennt vor den jeweils
+zuständigen Behörden.
+
+II. Sachliche Zuständigkeit
+§5
+Grundsatz
+Sofern dieses Gesetz nichts anderes bestimmt, ist die jeweilige Verfahrensleitung zuständige Behörde im Sinne des Jugendstrafgesetzes.
 
 1
 2
 3
 4
+
+Polizei
+
+1
+
+2.
+I.
+
+242
+
+GS 33.825, SGS 251
+GS 34.161, SGS 170
+GS 28.436, SGS 140
+Bbl 2003 4445
+
+79 - 1.9.2007
+
+§7
+Aufgaben
+1
+Die Jugendanwaltschaft übt im Untersuchungs-, Anklage- und Strafbefehlsverfahren die Befugnisse aus, die im Erwachsenenstrafverfahren den Statthalterämtern und der Staatsanwaltschaft zustehen.
+2
+Die Jugendanwaltschaft ist Vollzugsbehörde im Sinne des Jugendstrafgesetzes; vorbehalten bleibt § 37 Absatz 2.
+3
+Die Jugendanwaltschaft trägt im Rahmen ihres Auftrags und im Verbund mit
+anderen Behörden und Fachstellen zur Prävention von Jugendgewalt und Jugendkriminalität bei.
+4
+Die Jugendanwaltschaft unterstützt die mit dem Vollzug beauftragten Personen,
+Familien und Heime bei ihren Bemühungen um die soziale Eingliederung der
+Verurteilten. Sie pflegt den persönlichen Kontakt mit den in Heimen und Pflegefamilien untergebrachten Jugendlichen.
+§8
+Leitung, Unterstellung
+1
+Die leitende Jugendanwältin oder der leitende Jugendanwalt führt die Geschäfte der Jugendanwaltschaft und vertritt diese nach aussen.
+2
+Die leitende Jugendanwältin oder der leitende Jugendanwalt und die Jugendanwältin oder der Jugendanwalt führen ihre Verfahren selbständig und unabhängig von W eisungen des Regierungsrats. Sie beachten dabei den Grundsatz der
+Kontinuität der Bezugsperson.
+3
+Aufsichtsbehörde über die Jugendanwaltschaft ist der Regierungsrat.
+§9
+Zuständigkeit für Strafbefehle
+Die Jugendanwaltschaft ist zuständig für den Erlass von Strafbefehlen, wenn
+folgende Sanktionen ausgesprochen werden sollen:
+
+1
+
+79 - 1.9.2007
+
+4
+
+242
+
 5
+
+a. Verweis, Busse oder persönliche Leistung;
+b. Freiheitsentzug bis zu 6 Monaten;
+c. W iderruf einer bedingt ausgesprochenen Busse, einer persönlichen Leistung
+oder eines bedingt ausgesprochenen Freiheitsentzugs von höchstens 6
+Monaten;
+d. Einsetzen einer Aufsicht für den Jugendlichen in Anwendung von Artikel 12
+JStG und Erteilen von Weisungen an die Eltern;
+e. Anordnen einer persönlichen Betreuung für den Jugendlichen in Anwendung
+von Artikel 13 JStG;
+f. Einschränkung der elterlichen Sorge und Ausstattung der von ihr mit der
+Aufgabe betrauten Person mit den in Artikel 13 Absatz 2 JStG erwähnten
+Befugnissen und Aufgaben;
+g. ambulante Behandlung in Anwendung von Artikel 14 JStG;
+h. Unterbringung des Jugendlichen bei einer Privatperson in Anwendung von
+Artikel 15 Absatz 1 JStG;
+i. das Beantragen oder die Übertragung von Massnahmen an die Behörden des
+Zivilrechts nach Artikel 20 Absätze 1 und 2 JStG.
+
+3
+
+2
+
+4.
+
+Die Jugendanwaltschaft kann im Strafbefehl über Zivilansprüche entscheiden
+a. soweit sie nicht bestritten sind, oder
+b. wenn sich die Beurteilungsgrundlagen einwandfrei aus dem Beweisverfahren
+ergeben und keine besonderen Abklärungen erfordern, oder
+c. wenn dadurch das Verfahren nicht verzögert wird.
+Andernfalls verweist sie die Zivilansprüche auf den Zivilweg.
+3
+Die Entscheide nach Absatz 2 Satz 2 sind endgültig.
+
+3.
+
+Präsidium des Jugendgerichts
+
+§ 10
+Zuständigkeit
+Das Präsidium des Jugendgerichts ist zuständig für einen beantragten Freiheitsentzug von mehr als 6 und bis zu 12 Monaten.
+2
+Das Präsidium des Jugendgerichts beurteilt Einsprachen:
+a. gegen Entscheide der Jugendanwaltschaft auf Nichtanhandnahme oder
+Einstellung des Verfahrens (§§ 128 Absatz 3 und 136 Absatz 2 StPO);
+b. gegen Strafbefehle der Jugendanwaltschaft (§ 134 StPO);
+c. gegen Umwandlungsentscheide der Jugendanwaltschaft bezüglich Busse,
+persönlicher Leistung oder Freiheitsentzug nach den Artikeln 23 Absatz 6, 24
+Absatz 5 und 26 JStG;
+d. gegen Entscheide der Jugendanwaltschaft betreffend Verfall der Sicherheitsleistung.
+
+1
+
+79 - 1.9.2007
+
+242
+
+Das Präsidium des Jugendgerichts ist zuständig für:
+a. Beschwerden gegen verfahrensleitende Anordnungen gemäss § 120 StPO,
+Ordnungsbussen sowie Entscheide nach § 24 Absatz 1;
+b. Beschwerden gegen Untersuchungshaft (§ 81 Absatz 3 StPO) und abgewiesene Haftentlassungsbeschwerden (§ 85 Absatz 3 StPO);
+c. periodische Haftüberprüfung und Haftverlängerung (§ 86 StPO);
+d. Beschwerden gegen Vollzugsentscheide nach § 38 einschliesslich Kostenentscheide.
+
+4
+Das Präsidium des Jugendgerichts kann über Zivilansprüche entscheiden,
+soweit sie nicht bestritten sind oder wenn sich die Beurteilungsgrundlagen
+einwandfrei aus dem Beweisverfahren ergeben und keine besonderen Abklärungen erfordern. Andernfalls kann es die Zivilansprüche nur dem Grundsatz nach
+beurteilen oder auf den Zivilweg verweisen.
+5
+Die Entscheide betreffend Verweisung auf den Zivilweg nach Absatz 4 Satz 2
+sind endgültig.
 
 Jugendgericht
 
-Fassung vom 22. Februar 2001 (GS 34.195), in Kraft seit 1. April 2002.
-Fassung vom 22. Februar 2001 (GS 34.195), in Kraft seit 1. April 2002.
-SGS 170
-Aufgehoben am 22. Februar 2001 (GS 195), mit Wirkung ab 1. April 2002.
-Aufgehoben am 16. Dezember 1993 (GS 31.865), mit Wirkung ab 1. Januar 1995.
-
-242
-
+§ 11
+Zusammensetzung, Zuständigkeit
+1
+Das Jugendgericht tagt mit dem Präsidium und zwei Richterinnen oder Richtern
+sowie einem Gerichtsschreiber oder einer Gerichtsschreiberin.
+2
+Das Jugendgericht ist zuständig:
+a. wenn eine Freiheitsstrafe von mehr als 12 Monaten beantragt wird;
+b. für die Unterbringung nach Artikel 15 JStG; vorbehalten bleibt § 9 Absatz 1
+Buchstabe h.
 3
 
-§ 91
-Zusammensetzung, Verbindung von Funktionen
-Das Jugendgericht tagt mit dem Präsidium und zwei Richterinnen und Richtern.
-2
-Die Präsidial- und Schreiberfunktion können einer präsidierenden Person und
-einer Gerichtsschreiberin oder einem Gerichtsschreiber eines anderen Gerichts
-übertragen werden.
-1
+Das Jugendgericht kann über Zivilansprüche entscheiden, soweit sie nicht
+bestritten sind oder wenn sich die Beurteilungsgrundlagen einwandfrei aus dem
+Beweisverfahren ergeben und keine besonderen Abklärungen erfordern. Andernfalls kann es die Zivilansprüche nur dem Grundsatz nach beurteilen oder auf den
+Zivilweg verweisen.
+4
+Die Entscheide betreffend Verweisung auf den Zivilweg nach Absatz 3 Satz 2
+sind endgültig.
 
-§ 10
-Befugnisse
-Das Jugendgericht übt die richterlichen Befugnisse erster Instanz im Strafverfahren gegen Jugendliche aus, soweit sie nicht dem Jugendanwalt zustehen. Ferner
-beurteilt es Einsprachen gegen Entscheide des Jugendanwaltes und Appellationen gegen Urteile der Vormundschaftsbehörden.
-2
-Für Einspracheentscheide im Verfahren gegen Kinder gelten die §§ 51–54
-sinngemäss.
+5.
 
-1
-
-IV.
-
-Vormundschaftsbehörden
-
-§ 11
-Befugnisse
-Die Vormundschaftsbehörden üben die richterlichen Befugnisse erster Instanz im
-Strafverfahren gegen Kinder aus, soweit sie nicht dem Jugendanwalt zustehen.
-
-V.
-
-Aufsicht
+Kantonsgericht
 
 § 12
-Aufsichtsbehörden
-Aufsichtsbehörde über die Jugendanwaltschaft und die Vormundschaftsbehörden im Sinne dieses Gesetzes ist der Regierungsrat.
-2
-...2
+Zuständigkeit
+Die Dreierkammer der Abteilung Zivil- und Strafrecht des Kantonsgerichts entscheidet über:
 
-1
-
-C.
-
-Allgem eine Verfahrensvorschriften
-
-§ 133
-Anwendbares Recht
-Soweit dieses Gesetz keine abweichenden Bestimmungen enthält, sind die
-Bestimmungen des Gesetzes vom 3. Juni 1999 4 betreffend die Strafprozessordnung und des Gesetzes vom 22. Februar 2001 5 über die Organisation der
-Gerichte und der Strafverfolgungsbehörden sinngemäss anwendbar.
-1
-2
-3
-4
-5
-
-Fassung vom 22. Februar 2001 (GS 34.195), in Kraft seit 1. April 2002.
-Aufgehoben am 22. Februar 2001 (GS 195), mit Wirkung ab 1. April 2002.
-Fassung vom 22. Februar 2001 (GS 34.195), in Kraft seit 1. April 2002.
-GS 33.825, SGS 251
-SGS 170
-
-77 - 1.9.2006
-
-4
-
-242
-
-§ 14
-Trennung des Verfahrens
-Sind von einem Verfahren gleichzeitig Erwachsene und Jugendliche betroffen,
-so sind die Verfahren in der Regel getrennt zu führen.
-2
-In Ausnahmefällen können der Jugendanwalt und der örtlich zuständige Statthalter mit Zustimmung des Jugendgerichtspräsidenten eine Vereinigung der
-Verfahren beschliessen und die Untersuchung gemeinsam führen. Anklage und
-Beurteilung haben jedoch getrennt zu erfolgen.
-3
-Sind von einem Verfahren gleichzeitig Erwachsene und Kinder betroffen, so
-sind die Verfahren getrennt zu führen.
-4
-Sind von einem Verfahren gleichzeitig Jugendliche und Kinder betroffen, so
-kann eine einheitliche Untersuchung geführt werden.
-
-1
-
-§ 15
-Zustellung
-1
-Alle Zustellungen zuhanden von Kindern und Jugendlichen sind an den gesetzlichen Vertreter zu richten.
-2
-Sofern ein Angeschuldigter sich infolge vormundschaftlicher Massnahmen nicht
-in der Obhut des Inhabers der elterlichen Gewalt befindet, hat die Zustellung
-auch an den Obhutgeber zu erfolgen.
-§ 16
-Verteidigung
-1
-Der gesetzliche Vertreter ist befugt, eine geeignete Person, die nicht Rechtsanwalt sein muss, als Verteidiger beizuziehen.
-2
-Dieses Recht steht auch dem Jugendlichen persönlich zu.
-§ 17
-Amtliche Verteidigung
-1
-Im Verfahren gegen Jugendliche bestellt der Jugendgerichtspräsident dem
-Angeschuldigten eine geeignete Person, die nicht Rechtsanwalt sein muss, als
-Verteidiger:
-a. wenn der gesetzliche Vertreter die Interessen des Angeschuldigten nicht
-hinreichend wahren kann,
-b. wenn der Jugendliche mit der Einweisung in ein Erziehungsheim,gemäss
-Artikel 91 Ziffer 2 StGB rechnen muss.
-2
-
-Die Kosten des amtlichen Verteidigers können den Eltern oder dem Jugendlichen auferlegt werden, sofern sie über genügend Mittel verfügen.
-3
-Im Verfahren gegen Kinder steht die Befugnis zur Ernennung eines amtlichen
-Verteidigers dem Präsidenten des Jugendgerichts zu. Die Absätze 1 und 2 sind
-entsprechend anwendbar.
-§ 18
-Parteirechte der Kinder
-Die Ausübung der Parteirechte von Kindern ist Sache ihrer gesetzlichen Ver-
-
-242
-
-5
-
-242
+79 - 1.9.2007
 
 6
 
-treter.
-§ 19
-Akteneinsicht
-Dem Angeschuldigten, seinem gesetzlichen Vertreter und dem Verteidiger ist
-auf Verlangen Akteneinsicht zu gewähren, wenn dadurch die Strafverfolgung
-nicht gefährdet wird. Nach Schluss der Untersuchung darf die Akteneinsicht
-wegen Gefährdung der Strafverfolgung nicht mehr verweigert werden.
-2
-Sofern überwiegende schutzwürdige Interessen eines Angeschuldigten oder
-seiner Angehörigen dies erfordern, kann ihnen die Einsicht in einzelne Aktenstücke wie psychiatrische Gutachten und andere Berichte zur Person verweigert
-werden. Wer von solchen Akten Kenntnis erhält, namentlich der Verteidiger,
-Beistand oder Vormund, darf deren Inhalt dem Angeschuldigten und allenfalls
-dessen Angehörigen nicht bekanntgeben. Kann einer Partei volle Akteneinsicht
-nicht gewährt werden, so hat ihr die zuständige Behörde belastende Tatsachen
-in geeigneter Form mitzuteilen.
-
-1
-
-§ 20
-Zivilklage
-Im Strafverfahren gegen Jugendliche ist der Geschädigte befugt, adhäsionsweise eine Zivilklage einzureichen. Bei Beurteilung des Falles durch das Jugendgericht ist dieses für deren Behandlung zuständig.
-2
-Bei Beurteilung des Falles durch den Jugendanwalt kann dieser über die
-Zivilklage gegen Jugendliche einen bedingten Entscheid treffen.
-3
-Der Entscheid des Jugendanwaltes gilt als rechtskräftiges gerichtliches Urteil,
-wenn die Betroffenen nicht innert 10 Tagen seit Zustellung beim Jugendgericht
-Einsprache erheben.
-4
-Im Verfahren gegen Kinder ist die adhäsionsweise Geltendmachung eines
-Zivilanspruches ausgeschlossen.
-1
-
-§ 21
-Abwesenheitsverfahren
-1
-Auf das Verfahren gegen Abwesende sind die entsprechenden Bestimmungen
-der Strafprozessordnung für das Verfahren auf öffentliche Klage entsprechend
-anwendbar.
-2
-Vorbehalten bleiben die Bestimmungen dieses Gesetzes über die Dispensation
-sowie das Verfahren vor den Vormundschaftsbehörden und vor dem Kantonsgericht.1
-
-D.
-
-Besondere Verfahrensvorschriften
-
-I.
-
-Untersuchung
-
-1
-
-Fassung vom 22. Februar 2001 (GS 34.195), in Kraft seit 1. April 2002.
-
-77 - 1.9.2006
-
-§ 22
-Anzeige, Einreichung
-Strafanzeigen und Strafanträge gegen Jugendliche und Kinder sind der Jugendanwaltschaft einzureichen. Die Polizei und die Statthalterämter haben bei ihnen
-eingegangene Anzeigen an die Jugendanwaltschaft weiterzuleiten, sobald
-feststeht, dass Jugendliche oder Kinder als Täter in Frage kommen.
-§ 231
-Ausschluss des Privatklageverfahrens
-1
-Das Privatklageverfahren gemäss Gesetz vom 3. Juni 1999 2 betreffend die
-Strafprozessordnung (StPO) ist gegenüber Jugendlichen und Kindern nicht
-anwendbar.
-2
-Die Verfolgung der Delikte gemäss § 13 der Strafprozessordnung setzt die
-Einreichung eines Strafantrags bei der Jugendanwaltschaft voraus.
-§ 24
-Anzeigepflicht
-Behörden und Beamte der Strafrechtspflege, der Strafverfolgung und der Polizei
-sind verpflichtet, Straftaten von Jugendlichen und Kindern, von denen sie bei
-ihrer Amtstätigkeit Kenntnis erhalten und die von Amtes wegen zu verfolgen sind,
-anzuzeigen.
-§ 25
-Zuständigkeit
-Zuständig zur Führung von Strafuntersuchungen gegen Jugendliche und Kinder
-ist die Jugendanwaltschaft.
-§ 26
-Polizeiliche Ermittlungen
-Die polizeilichen Ermittlungen beschränken sich auf jene Massnahmen, die
-nötig sind, um Spuren und Merkmale von strafbaren Handlungen unverändert zu
-erhalten, und die ohne offensichtliche Nachteile für das Verfahren nicht aufgeschoben werden können.
-2
-Die Polizei orientiert den Jugendanwalt unverzüglich über diese Ermittlungen.
-Weitere werden nur im Auftrag des Jugendanwaltes vorgenommen.
-
-1
-
-§ 27
-Beweiserhebungen
-1
-Für die Beweiserhebungen gelten vorbehältlich abweichender Bestimmungen
-dieses Gesetzes die entsprechenden Vorschriften der Strafprozessordnung über
-die Untersuchung im ordentlichen Verfahren sinngemäss.
-2
-Bei der Einvernahme von Kindern und Jugendlichen als Angeschuldigte oder
-Zeugen ist ihrem Alter und ihrer psychischen Belastbarkeit Rechnung zu tragen.
-1
-2
-
-Fassung vom 22. Februar 2001 (GS 34.195), in Kraft seit 1. April 2002.
-GS 33.825, SGS 251
-
 242
-
-8
-
-Kinder können sich nur mit Zustimmung ihres gesetzlichen Vertreters auf das
-Zeugnisverweigerungsrecht berufen.
-
-2
 
 7
-3
 
-§ 28
-Abklärung der persönlichen Verhältnisse
-Die Jugendanwaltschaft hat die persönlichen Verhältnisse des Jugendlichen und
-des Kindes gründlich abzuklären. Sie ist befugt, neben den ordentlichen Beweismitteln Auskunftspersonen einzuvernehmen sowie schriftliche Berichte bei
-Amtsstellen, Behörden und anderen Institutionen, die sich mit Jugendfragen zu
-befassen haben, und freipraktizierenden Psychiatern oder Psychologen einzuholen.
-§ 29
-Zwangsmassnahmen
-Zwangsmassnahmen dürfen nur angeordnet werden, wenn sich der Zweck der
-Strafverfolgung mit anderen Mitteln nicht durchsetzen lässt. Die diesbezüglichen
-Bestimmungen der Strafprozessordnung sind, vorbehältlich abweichender
-Bestimmungen dieses Gesetzes, anwendbar. Zuständig für die Anordnung ist,
-unter Vorbehalt von § 32, der Jugendanwalt.
-§ 30
-Leibesvisitationen
-Leibesvisitationen an Kindern und Jugendlichen sind von einer Person gleichen
-Geschlechts oder von einem Arzt vorzunehmen.
-§ 31
-Untersuchungshaft
-1
-Die Anordnung von Untersuchungshaft ist nur zulässig, wenn ein Haftgrund
-gemäss Strafprozessordnung (StPO)1 vorliegt und der Sicherungszweck nicht
-durch andere Mittel, insbesondere Hinterlegung einer Sicherheitsleistung oder
-Einweisung in ein Heim, eine Heilanstalt oder eine geeignete Familie erreicht
-werden kann. Sie ist zeitlich zu befristen. Eine Verlängerung ist möglich, sofern
-die Haftvoraussetzungen andauern.2
-2
-Die Anordnung von Untersuchungshaft ist in der Regel bei Verfahren wegen
-Übertretungen ausgeschlossen.
-3
-In der Untersuchungshaft sind Kinder und Jugendliche von Erwachsenen zu
-trennen.
-§ 32
-Vorsorgliche Massnahmen
-Der Angeschuldigte kann bei Vorliegen eines Haftgrundes oder einer erheblichen Gefährdung der körperlichen und geistigen Entwicklung schon während der
-Untersuchung in ein Erziehungsheim, eine Heilanstalt oder eine geeignete
-Familie eingewiesen werden. Zuständig ist der Präsident der urteilenden Instanz.
+a. Beschwerden gegen das Jugendgericht bzw. dessen Präsidium betreffend
+Anordnung einer stationären Beobachtung im Sinne von Artikel 9 JStG und
+Ordnungsbussen;
+b. Appellationen und Nichtigkeitsbeschwerden gegen erstinstanzliche Urteile
+des Jugendgerichts bzw. seines Präsidiums.
 
-1
-
-1
 2
 
-GS 33.825, SGS 251
-Fassung vom 22. Februar 2001 (GS 34.195), in Kraft seit 1. April 2002.
-
-77 - 1.9.2006
+C.
 
 242
 
-Der gesetzliche Vertreter des Kindes und des Jugendlichen sowie der Jugendliche selber sind vor der Anordnung der vorsorglichen Massnahme anzuhören.
+Fällt der Grund für die notwendige Verteidigung dahin, widerruft die Verfahrensleitung das Mandat oder schränkt es ein.
+§ 16
+Prozessbeistand, Verbeiständung
+Die Bestellung des Prozessbeistandes nach § 20 StPO erfolgt durch die Verfahrensleitung. Die Anhörung einer Fachstelle ist fakultativ.
+
+Parteien und Verteidigung
+D.
+
+§ 13
+Parteien
+Parteien im Strafverfahren gegen Jugendliche sind:
+a. die in § 14 StPO genannten Personen und, solange diese nicht mündig sind,
+deren gesetzliche Vertretungen;
+b. die Jugendanwaltschaft im Verfahren vor den Gerichten.
+§ 14
+Ausübung der Parteirechte
+1
+Die angeschuldigten Jugendlichen werden durch ihre gesetzliche Vertretung
+vertreten, können aber, nach Massgabe ihres Alters und ihrer Reife, ihre Meinung selbständig äussern.
+2
+Die Ausübung der Parteirechte von angeschuldigten Jugendlichen, welche das
+15. Altersjahr noch nicht erreicht haben, ist Sache der gesetzlichen Vertretung.
+Nach erreichtem 15. Altersjahr können sowohl die Jugendlichen selbst als auch
+ihre gesetzliche Vertretung die Parteirechte wahrnehmen. Zivilansprüche können
+sie nach Massgabe ihrer zivilrechtlichen Handlungsfähigkeit anerkennen.
 3
-Die Anordnung von vorsorglichen Massnahmen ist bei Verfahren wegen Übertretungen ausgeschlossen.
+Die gesetzliche Vertretung kann von der Teilnahme an bestimmten Verfahrenshandlungen ausgeschlossen werden, sofern dies die Interessen der angeschuldigten Jugendlichen oder der Untersuchung erfordern, namentlich:
+a. bei Verdacht auf Beteiligung an den strafbaren Handlungen;
+b. bei Kollusionsgefahr;
+c. wenn Gefahr droht, dass ihre Teilnahme die pädagogischen Zielsetzungen
+erheblich erschwert oder vereitelt.
 4
-Die Kosten der vorsorglichen Massnahme werden als Vollzugskosten behandelt.
-§ 33
-Beobachtungsaufenthalt
-Der Angeschuldigte kann zur Abklärung seiner persönlichen Verhältnisse für eine
-beschränkte Dauer in eine Beobachtungsstation eingewiesen werden (Artikel 83
-und 90 StGB).
-§ 34
-Beschwerde
-Der gesetzliche Vertreter des Angeschuldigten, sein Verteidiger und der Jugendliche können gegen die Anwendung von Zwangsmassnahmen gemäss den
-§§ 30 ff. innert 5 Tagen seit Eröffnung beim Jugendgericht Beschwerde erheben.
-Dieses entscheidet endgültig.
 
-II.
+Die gesetzliche Vertretung muss im Verfahren mitwirken, wenn die Verfahrensleitung dies anordnet. Bei Nichtbefolgung kann die Verfahrensleitung die gesetzliche Vertretung verwarnen oder ihr eine Ordnungsbusse bis zu 1'000 Franken
+auferlegen.
+§ 15
+Bestellung der notwendigen Verteidigung, Widerruf
+Die Verfahrensleitung bestellt die notwendige Verteidigung und bewilligt die
+unentgeltliche Verteidigung und Verbeiständung.
 
-Abschluss der Untersuchung
+1
 
-§ 35
-Aktenschluss
-Ist der Jugendanwalt zur Beurteilung zuständig, setzt er den Vertreter des Angeschuldigten mündlich oder schriftlich vom Abschluss der Voruntersuchung in
-Kenntnis und gibt ihm Gelegenheit zur Vernehmlassung. Erfolgt die Mitteilung
-mündlich, so ist darüber ein Protokoll zu erstellen.
-§ 36
-Entscheid des Jugendanwalts
-Der Jugendanwalt erlässt nach Abschluss der Untersuchung einen Entscheid
-a. gegenüber Jugendlichen:
-1. wenn er einen Verweis, eine Busse oder eine Arbeitsleistung für angebracht hält,
-2. wenn er eine Erziehungshilfe anordnen will,
-3. wenn er von einer Massnahme oder Strafe absehen oder deren Anordnung aufschieben will,
-4. wenn er das Verfahren einstellen will;
-b. gegenüber Kindern:
-1. wenn er von einer Disziplinarstrafe absehen will,
-2. wenn er das Verfahren einstellen will.
+79 - 1.9.2007
+
+Allgemeine Verfahrensvorschriften
+
+§ 17
+Akteneinsicht
+Die Einsicht in Informationen über die persönlichen Verhältnisse der angeschuldigten jugendlichen Person kann für sie selber oder die gesetzliche Vertretung
+eingeschränkt werden, wenn ein überwiegendes schutzwürdiges Interesse
+besteht.
+2
+Personen, welchen gemäss Absatz 1 nicht volle Akteneinsicht gewährt wird,
+teilt die Verfahrensleitung Inhalte, in welche die Einsicht eingeschränkt ist, in
+geeigneter Form mit.
+3
+Die Zivilpartei hat keine Einsicht in Informationen über die persönlichen Verhältnisse der angeschuldigten jugendlichen Person.
+4
+Die Verteidigung kann die gesamten Akten einsehen. Inhalte, in welche die
+Einsicht eingeschränkt ist, darf sie niemandem zur Kenntnis geben.
+5
+Die Akteneinsicht erfolgt in der Regel bei der Verfahrensleitung.
+1
+
+§ 18
+Geheimhaltung, Aktenaufbewahrung
+1
+Neben den in § 27 StPO genannten Gründen sind Mitteilungen an Drittpersonen
+zulässig, wenn dies nach dem Zweck des Strafverfahrens erforderlich ist.
+2
+Soweit es für den Schutz und die Erziehung der jugendlichen Person erforderlich erscheint, können auch Institutionen und Personen, die in einem besonderen
+Verhältnis zur unmündigen Person stehen und ein schutzwürdiges Interesse
+haben, über das Strafverfahren oder einzelne Verfahrensschritte in Kenntnis
+gesetzt werden.
+3
+Mitteilungen an Behörden und ausserkantonale Amtsstellen sind zulässig, wenn
+die Informationen zur Erfüllung einer gesetzlichen Aufgabe benötigt werden.
+4
+Erfolgen Mitteilungen an Dritte, sind diese ihrerseits zur Geheimhaltung verpflichtet.
+§ 19
+Entschädigung
+Bei Einstellungen nach den Artikeln 7 und 8 JStG sind § 31 Absatz 2 Satz 1 und
+§ 33 Absatz 1 StPO nicht anwendbar.
+
+79 - 1.9.2007
+
+8
 
 242
 
 9
 
+§ 20
+Verfahrenskosten
+1
+Jugendliche und ihre gesetzliche Vertretung tragen die Verfahrenskosten, die
+Gebühren der Strafverfolgung und der Gerichte, die Kosten der amtlichen Verteidigung sowie die Vollzugskosten solidarisch.
+2
+Diese können ihnen auch bei Freispruch oder Verfahrenseinstellung ganz oder
+teilweise überbunden werden, wenn die angeschuldigte jugendliche Person oder
+die gesetzliche Vertretung die Untersuchung durch ihr Verhalten verschuldet
+oder in unzulässiger Weise erschwert hat.
+3
+Die Kosten des Mediationsverfahrens gelten als Verfahrenskosten.
+
+E.
+
+§ 21
+Zustellungen
+1
+Zustellungen erfolgen zuhanden der Jugendlichen an deren gesetzliche Vertretung.
+2
+Die Zustellung erfolgt nur an die Jugendlichen, wenn die Benachrichtigung der
+gesetzlichen Vertretung aus Gründen des Verfahrenszweckes später erfolgen
+oder unterbleiben soll.
+3
+Im Übrigen gilt § 28 StPO.
+§ 22
+Teilnahme an Verfahrenshandlungen
+1
+Die Verfahrensleitung kann die Parteien von der Teilnahme an bestimmten
+Verfahrenshandlungen ausschliessen, wenn Gründe gemäss § 39 StPO vorliegen oder die Rücksicht auf das jugendliche Alter und die ungestörte Entwicklung
+der beteiligten Jugendlichen dies erfordert.
+2
+Die Zivilpartei kann sich nur schriftlich am Verfahren beteiligen.
+3
+Die Zivilpartei nimmt nicht an der Hauptverhandlung teil.
+§ 23
+Zusammenarbeit
+1
+Bei der Abklärung der persönlichen Verhältnisse der Jugendlichen arbeitet die
+Jugendanwaltschaft mit den Behörden der Straf- und der Zivilrechtspflege sowie
+der Verwaltung, mit öffentlichen und privaten Einrichtungen und mit Personen
+aus dem medizinischen oder sozialen Bereich zusammen und holt bei ihnen die
+erforderlichen Auskünfte ein.
+2
+Die ersuchten Behörden, Einrichtungen und Personen sind unter Vorbehalt
+allfälliger Zeugnisverweigerungsrechte verpflichtet, die verlangten Auskünfte zu
+erteilen.
+
+79 - 1.9.2007
+
+I.
+
+242
+Untersuchung, Hauptverhandlung und Urteil
+Zwangsmassnahmen
+
+§ 24
+
+Vorsorglich angeordnete Massnahmen und Beobachtung;
+Schutzmassnahmen
+1
+Die Jugendanwaltschaft ist zuständig für:
+a. die vorsorgliche Anordnung von Schutzmassnahmen nach Artikel 5 in Verbindung mit den Artikeln 12 - 14 JStG sowie für die vorsorgliche Unterbringung
+bei Privatpersonen nach Artikel 15 Absatz 1 JStG;
+b. die Anordnung der Beobachtung in einer spezialisierten Einrichtung nach
+Artikel 9 JStG.
+2
+
+Das Präsidium des Jugendgerichts ist zuständig für die vorsorgliche Anordnung
+von Schutzmassnahmen nach Artikel 5 in Verbindung mit Artikel 15 JStG.
+3
+Die vorsorglichen Schutzmassnahmen und die Beobachtung werden schriftlich
+angeordnet und begründet.
+§ 25
+Untersuchungshaft
+1
+Die Anordnung von Untersuchungshaft ist nur zulässig, wenn ein Haftgrund
+gemäss Strafprozessordnung vorliegt und der Sicherungszweck nicht durch
+andere Mittel, insbesondere Hinterlegung einer Sicherheitsleistung oder Einweisung in ein Heim, eine Heilanstalt oder eine geeignete Familie erreicht werden kann.
+2
+Neben den besonderen Haftgründen gemäss § 77 Buchstaben a - c StPO
+können Jugendliche in Haft genommen werden:
+a. zur Abklärung der Notwendigkeit einer Anordnung stationärer Beobachtungen
+und Schutzmassnahmen;
+b. wenn die angeschuldigte jugendliche Person in ihrer weiteren Entwicklung an
+ihrem Aufenthaltsort erheblich gefährdet ist.
+3
+
+Die Untersuchungshaft ist zeitlich zu befristen. Sie kann verlängert werden,
+sofern die Haftvoraussetzungen andauern.
+
+§ 26
+Benachrichtigung bei vorläufiger Festnahme oder Verhaftung
+1
+Bei der vorläufigen Festnahme oder Verhaftung von Jugendlichen ist umgehend
+auch deren gesetzliche Vertretung zu informieren.
+2
+Die Benachrichtigung der gesetzlichen Vertretung kann später erfolgen, wenn
+und solange dies die Interessen der angeschuldigten Jugendlichen oder der
+Untersuchung erfordern, namentlich bei Verdacht auf Beteiligung an den strafbaren Handlungen oder bei Kollusionsgefahr.
+
+79 - 1.9.2007
+
 10
 
 242
 
-§ 37
-Eröffnung des Entscheides
-1
-Der Entscheid ist dem Jugendlichen und dem gesetzlichen Vertreter des Angeschuldigten schriftlich mit Rechtsmittelbelehrung zu eröffnen.
-2
-Der Angeschuldigte ist in der Regel zur Entgegennahme der mündlichen Erläuterung des Entscheides auf die Jugendanwaltschaft vorzuladen.
-
-§ 41
-Instruktion
-Ist die Sache dem Gericht überwiesen, so setzt der Jugendgerichtspräsident den
-Verhandlungstermin an und trifft die zur Durchführung der Hauptverhandlung
-erforderlichen Anordnungen. Die Parteien sind von diesen Anordnungen in
-Kenntnis zu setzen.
-
-§ 38
-Einsprache
-1
-Gegen Entscheide des Jugendanwaltes gemäss § 36 Buchstabe a Ziffern 1 und
-2 sowie Buchstabe b Ziffer 1 können der Jugendliche, der gesetzliche Vertreter
-und der Verteidiger innert 10 Tagen seit Zustellung des schriftlichen Entscheides
-bei der Jugendanwaltschaft Einsprache zuhanden des Jugendgerichts oder der
-Vormundschaftsbehörde erheben.
-2
-Die zuständige richterliche Instanz ist in der Festsetzung der Sanktion frei.
-
-§ 42
-Aktenzirkulation
-Der Präsident kann, sofern es ihm zweckmässig erscheint, die Zirkulation der
-gesamten Verfahrensakten oder einzelner Aktenstücke bei den Richtern anordnen. Die Parteien sind hierüber in Kenntnis zu setzen.
-
-§ 39
-Überweisung
-Ist der Jugendanwalt nicht zuständig, einen Entscheid zu treffen, so hat er im
-Verfahren gegen Jugendliche Anklage vor dem Jugendgericht zu erheben und im
-Verfahren gegen Kinder einen Schlussbericht mit Antrag zuhanden der Vormundschaftsbehörde zu erstellen.
-
-§ 43
-Anwesenheit des Jugendanwalts
-Der Jugendanwalt ist zur Anwesenheit an der Hauptverhandlung verpflichtet,
-wenn er gegen den Jugendlichen eine Massnahme gemäss den Artikeln 91 ff.
-StGB beantragt, wenn der Jugendliche den ihm in der Anklage zur Last gelegten
-Sachverhalt bestreitet, und in den übrigen Fällen, wenn der Präsident dies
-anordnet.
-§ 44
-Anwesenheit des Jugendlichen
-Der Jugendliche ist zur Anwesenheit an der Hauptverhandlung verpflichtet.
-2
-Der Präsident ist befugt, ihn bei Vorliegen besonderer Gründe mit Zustimmung
-des Jugendanwalts von der Teilnahme an der Hauptverhandlung zu dispensieren.
-3
-Der Präsident kann den Jugendlichen in begründeten Fällen ganz oder teilweise
-von der Verhandlung ausschliessen. Der Jugendliche ist in diesem Falle angemessen über das Ergebnis der unter seinem Ausschluss durchgeführten
-Verhandlung zu orientieren.
-
-1
-
-§ 40
-Beschwerde an das Kantonsgericht1
-Innert 10 Tagen seit Zustellung kann beim Kantonsgericht (Abteilung Zivil- und
-Strafrecht) Beschwerde erhoben werden:2
-a. von dem Angeschuldigten, seinem gesetzlichen Vertreter oder dem Verteidiger gegen die Anklage, wenn er die Unzuständigkeit des Jugendgerichts
-geltend machen will;
-b. vom Verletzten gegen den Einstellungsbeschluss des Jugendanwaltes, wenn
-er die Überweisung des Falles an die zuständige richterliche Instanz verlangen will;
-c. von der im Einstellungsbeschluss mit Kosten belasteten Partei oder ihrem
-gesetzlichen Vertreter, wenn sie dartun will, die Kosten seien ihr zu Unrecht
-überbunden worden.
-
-E.
-I.
-
-1
-2
-
-§ 45
-Anwesenheit des gesetzlichen Vertreters
-Der gesetzliche Vertreter ist zur Anwesenheit an der Hauptverhandlung verpflichtet, wenn der Präsident dies anordnet.
-2
-Sofern das Verfahrensinteresse dies erfordert, ist der Präsident befugt, ihn
-teilweise von der Verhandlung auszuschliessen. Die Orientierungspflicht gemäss
-§ 44 Absatz 3 gilt entsprechend.
-
-1
-
-Gerichtliches Verfahren
-Jugendgericht
-
-Fassung vom 22. Februar 2001 (GS 34.195), in Kraft seit 1. April 2002.
-Fassung vom 22. Februar 2001 (GS 34.195), in Kraft seit 1. April 2002.
-
-77 - 1.9.2006
-
-§ 46
-Beteiligung des Zivilklägers
-Der Zivilkläger kann sich nur schriftlich am Verfahren beteiligen. Er wird zur
-Hauptverhandlung nicht vorgeladen.
-
-242
+§ 27
+Ersatzmassnahmen, Weisungen
+Anstelle von Untersuchungshaft kann neben den in der Strafprozessordnung
+genannten Ersatzmassnahmen insbesondere auch die Kontaktsperre zu anderen
+Personen, die sich an strafbaren Handlungen der angeschuldigten jugendlichen
+Person beteiligt oder sonstwie einen ungünstigen Einfluss auf die persönliche
+Entwicklung der angeschuldigten jugendlichen Person haben, angeordnet werden.
+II. Beendigung der Untersuchung
+§ 28
+Einstellung des Verfahrens
+Für die Einstellung des Verfahrens aufgrund von § 136 StPO und den Artikeln 7
+und 8 JStG ist die Jugendanwaltschaft zuständig.
 
 11
-§§ 47 und 481
-
-§ 49
-Urteilseröffnung
-1
-Das Urteil wird mündlich an der Hauptverhandlung eröffnet. Der Präsident fügt
-der Verkündung des Urteils eine kurze Begründung unter Vorbehalt der schriftlichen Ausfertigung bei und belehrt die Parteien über die Rechtsmittel.
 2
-Den abwesenden Parteien ist das Urteilsdispositiv mit Rechtsmittelbelehrung
-zuzustellen.
+
+Das Präsidium kann sie bei Vorliegen besonderer Gründe mit Zustimmung der
+Jugendanwaltschaft von der Teilnahme an der Hauptverhandlung dispensieren.
 3
-Dem Zivilkläger wird das Urteil im Dispositiv mit Rechtsmittelbelehrung schriftlich eröffnet.
+Das Präsidium kann sie in begründeten Fällen ganz oder teilweise von der
+Verhandlung ausschliessen. In diesem Fall sind sie angemessen über das
+Ergebnis der unter ihrem Ausschluss durchgeführten Verhandlung zu orientieren.
+4
+Die Jugendanwaltschaft ist generell vom Erscheinen an der Hauptverhandlung
+dispensiert, wenn das Präsidium nichts anderes anordnet.
+5
+Die Zivilpartei kann sich nur schriftlich am Verfahren beteiligen. Sie wird zur
+Hauptverhandlung nicht vorgeladen.
+
+IV. Rechtsmittel
+1.
+
+§ 29
+Durchführung der Mediation
+1
+Die von der Jugendanwaltschaft mit dem Mediationsverfahren nach Artikel 8
+Absatz 1 JStG Beauftragten klären mit den Parteien ab, ob ein Mediationsverfahren durchführbar ist.
+2
+Am Mediationsverfahren nehmen die angeschuldigten Jugendlichen, die Opfer
+und die Zivilparteien teil. Deren Vertretungen können zum Mediationsverfahren
+zugelassen werden, wenn es der mit der Mediation beauftragten Person nützlich
+erscheint.
+3
+Lassen sich die Parteien auf das Mediationsverfahren ein und kommt eine
+Einigung zwischen den angeschuldigten Jugendlichen und den Zivilparteien
+zustande, wird die getroffene Vereinbarung schriftlich festgehalten und von
+beiden Parteien unterzeichnet. Die Parteien und die Jugendanwaltschaft erhalten
+je ein Exemplar der unterzeichneten Vereinbarung.
+4
+Lassen sich die Parteien nicht auf das Mediationsverfahren ein oder kommt
+keine Einigung zustande, hebt die Jugendanwaltschaft die vorläufige Einstellung
+des Verfahrens auf und führt die Untersuchung weiter.
+§ 30
+Strafbefehl: persönliche Befragung, Eröffnung
+Eine persönliche Befragung muss neben den Voraussetzungen von § 132 StPO
+dann vorgenommen werden, wenn eine Abklärung der persönlichen Verhältnisse
+nach Artikel 9 JStG erforderlich ist.
+III. Hauptverhandlung und Urteil
+§ 31
+Persönliches Erscheinen
+Die angeschuldigte jugendliche Person und ihre gesetzliche Vertretung sind zur
+Anwesenheit an der Hauptverhandlung verpflichtet.
+
+1
+
+79 - 1.9.2007
 
 242
 
-12
-eigneter Form mündlich über den Urteilsinhalt orientiert.
+Allgemein
 
-F.
-
-Rechtsmittel
-
-I.
-
-Appellation
-
-§ 55
-Appellationsrecht
-Gegen Urteile der Vormundschaftsbehörden können der gesetzliche Vertreter
-des Kindes, der Verteidiger und der Jugendanwalt an das Jugendgericht appellieren.
-
-§ 502
-
-II.
-
-Vormundschaftsbehörde
-
-§ 51
-Aktenzirkulation
-Die Akten werden vor dem Entscheid bei den Mitgliedern der Vormundschaftsbehörde, soweit dies tunlich ist, in Zirkulation gesetzt.
-§ 52
-Entscheid
-Die Vormundschaftsbehörde trifft ihren Entscheid in der Regel in Abwesenheit
-der Parteien aufgrund der Akten.
+§ 32
+Appellation und Nichtigkeitsbeschwerde
+Die Parteien können innert 10 Tagen seit Eröffnung des Urteils Appellation bei
+der Dreierkammer der Abteilung Zivil- und Strafrecht des Kantonsgerichts erheben gegen die Urteile:
+a. des Jugendgerichtspräsidiums, sofern ein Freiheitsentzug angeordnet wurde;
+b. des Jugendgerichts, sofern ein Freiheitsentzug oder eine Unterbringung in
+einer Erziehungs- oder Behandlungseinrichtung angeordnet wurde.
 2
-Wenn es im Interesse des Verfahrens geboten ist, ist der Präsident befugt,
-ausnahmsweise den Angeschuldigten, seinen gesetzlichen Vertreter sowie
-Personen, die das 14. Altersjahr überschritten haben, als Zeugen vorzuladen. Er
-kann auch einen Experten zur mündlichen Berichterstattung vorladen.
+In den übrigen Fällen ausserhalb von Absatz 1 können die Parteien gegen die
+Urteile des Jugendgerichtspräsidiums und des Jugendgerichts innert 10 Tagen
+seit Eröffnung des Urteils Nichtigkeitsbeschwerde bei der Dreierkammer der
+Abteilung Zivil- und Strafrecht des Kantonsgerichts erheben.
 3
-Bei Vorladung des Angeschuldigten und von Beweispersonen ist die Vorladung
-des gesetzlichen Vertreters und eines allfälligen Verteidigers obligatorisch. § 47
-ist entsprechend anwendbar.
-
-§ 56
-Kognitionsbefugnis
-Das Jugendgericht ist gegenüber den Anträgen der Parteien frei. Es stellt fest, ob
-das Urteil der Vormundschaftsbehörde ganz oder teilweise abzuändern oder ob
-es zu bestätigen ist. Eine Abänderung des Urteils zum Nachteil des Kindes ist
-jedoch nur zulässig, wenn der Jugendanwalt appelliert hat.
-§ 57
-Verfahren
-Für das Verfahren vor Jugendgericht gelten die §§ 51–54 sinngemäss.
-
+Die Zivilpartei ist zur Beschwerde bezüglich ihrer zivilrechtlichen Ansprüche
+berechtigt, wenn sie sich bereits zuvor am Verfahren beteiligt hat, im Urteil
+materiell über ihre zivilrechtlichen Ansprüche entschieden worden ist und die
+Voraussetzungen für die Appellation in Zivilsachen erfüllt sind, oder wenn sie im
+Jugendgerichtsurteil mit Prozesskosten belastet worden ist.
+4
+Das Kantonsgericht behandelt Appellationen und Nichtigkeitsbeschwerden in
+Jugendstrafverfahren vordringlich.
 1
 
-§ 53
-Urteilsberatung
-Die Urteilsberatung ist geheim.
-
-II.
+2.
 
 Nichtigkeitsbeschwerde
 
-§ 58
-Beschwerderecht
-1
-Gegen die Urteile des Jugendgerichts können der Verurteilte, sein gesetzlicher
-Vertreter, der Verteidiger und der Jugendanwalt innert 10 Tagen seit Eröffnung
-des Urteils Beschwerde beim Kantonsgericht (Abteilung Zivil- und Strafrecht)
-erheben.1
-2
-Dem Zivilkläger steht ein Beschwerderecht dann zu, wenn ein verurteilender
-Entscheid vorliegt und seine Klage abgewiesen worden ist.
-§ 59
+§ 33
 Kognitionsbefugnis
-Das Kantonsgericht kann im Rahmen der Nichtigkeitsbeschwerde überprüfen:2
-a. ob die entscheidende richterliche Instanz zuständig gewesen ist,
-b. ob sie wesentliche Verfahrensvorschriften verletzt hat,
-c. ob sie den Sachverhalt zutreffen,d gewürdigt hat,
+Die Dreierkammer der Abteilung Zivil- und Strafrecht des Kantonsgerichts kann
+im Rahmen der Nichtigkeitsbeschwerde überprüfen, ob die entscheidende
+richterliche Instanz:
 
 1
 
-§ 54
-Urteilseröffnung
+79 - 1.9.2007
+
+12
+
+242
+
+a. zuständig gewesen ist;
+b. wesentliche Verfahrensvorschriften verletzt hat;
+c. den Sachverhalt richtig und vollständig festgestellt und zutreffend gewürdigt
+hat;
+d. hinsichtlich der Strafbarkeit der verurteilten Person oder bei der Bestimmung
+der Sanktion das Gesetz richtig angewandt hat;
+e. sich bei der Bemessung der Sanktion Willkür oder Verletzung der Grenzen
+des richterlichen Ermessens hat zuschulden kommen lassen.
+2
+
+Die Dreierkammer der Abteilung Zivil- und Strafrecht des Kantonsgerichts ist in
+der Feststellung der Nichtigkeitsgründe gegenüber den Anträgen der Parteien
+frei.
+3
+Eine Aufhebung des Urteils aufgrund eines sich zum Nachteil der verurteilten
+Person auswirkenden Nichtigkeitsgrundes ist nur dann zulässig, wenn die Jugendanwaltschaft zulasten der verurteilten Person Nichtigkeitsbeschwerde
+erhoben hat.
+§ 34
+Aufschiebende Wirkung
+Die Nichtigkeitsbeschwerde hat keine aufschiebende W irkung, sofern das Präsidium der Abteilung Zivil- und Strafrecht des Kantonsgerichts nicht etwas anderes
+entscheidet.
+§ 35
+Verhandlung
 1
-Das Urteil wird dem Jugendanwalt und dem gesetzlichen Vertreter schriftlich mit
-Rechtsmittelbelehrung eröffnet.
+Die Dreierkammer der Abteilung Zivil- und Strafrecht des Kantonsgerichts
+entscheidet nach Einholung einer schriftlichen Vernehmlassung der Vorinstanz
+und Parteien ohne Parteiverhandlung über die Nichtigkeitsbeschwerde.
 2
-Die Kinder werden durch einen Vertreter der Vormundschaftsbehörde in ge1
-2
-
-Aufgehoben am 16. Dezember 1993 (GS 31.865), mit Wirkung ab 1. Januar 1995.
-Aufgehoben am 14. Dezember 1994 (GS 32.110), mit Wirkung ab 1. Juli 1995.
-
-77 - 1.9.2006
-
-1
-2
-
-Fassung vom 22. Februar 2001 (GS 34.195), in Kraft seit 1. April 2002.
-Fassung vom 22. Februar 2001 (GS 34.195), in Kraft seit 1. April 2002.
+Das Präsidium der Abteilung Zivil- und Strafrecht des Kantonsgerichts kann
+eine Parteiverhandlung anordnen, sofern dies im Interesse des Verfahrens als
+notwendig erachtet wird.
+3
+Die Beratung ist geheim. Der Entscheid wird schriftlich eröffnet.
 
 13
 
 242
 
-d.
+2
 
-ob sie hinsichtlich der Strafbarkeit des Verurteilten oder bei der Bestimmung
-der Sanktion das Gesetz richtig ausgelegt hat,
-ob sie sich bei der Bemessung der Sanktion Willkür oder Verletzung der
-Grenzen des richterlichen Ermessens hat zuschulden kommen lassen.
-
-e.
-
-242
-
-14
+Der Vollzug von Arbeitsleistungen bei Jugendlichen bis zum vollendeten 15.
+Altersjahr kann durch die Vormundschaftsbehörde der Wohnsitzgemeinde übernommen werden.
+§ 38
+Vollzugsbeschwerde
+Folgende Vollzugsentscheide der Jugendanwaltschaft können mittels Beschwerde beim Jugendgericht angefochten werden:
+a. die Änderung der Massnahme;
+b. die Verweigerung oder der W iderruf der bedingten Entlassung;
+c. die Überweisung an eine andere Einrichtung;
+d. die Beendigung der Massnahme;
+e. die Auferlegung von Vollzugskosten im Sinne von § 39 dieses Gesetzes.
+§ 39
+Vollzugskosten
 1
-
-Im Falle der Gutheissung der Beschwerde ist das Urteil ganz oder teilweise
-aufzuheben und der Fall zur Neubeurteilung an die Vorinstanz zurückzuweisen.
+Die Kosten der im Laufe des Verfahrens angeordneten Beobachtung oder
+vorsorglichen Unterbringung sind als Vollzugskosten für Schutzmassnahmen zu
+behandeln.
 2
-Sofern ein Freispruch nach Beschwerde des Jugendanwaltes aufgehoben wird,
-hat das Jugendgericht auch über die Zivilklage neu zu entscheiden.
-
-2
-
-Das Kantonsgericht ist in der Feststellung der Nichtigkeitsgründe gegenüber
-den Anträgen der Parteien frei.1 Eine Aufhebung des Urteils aufgrund eines sich
-zum Nachteil des Verurteilten auswirkenden Nichtigkeitsgrundes ist jedoch nur
-dann zulässig, wenn der Jugendanwalt zulasten des Verurteilten Nichtigkeitsbeschwerde erhoben hat.
-
-III.
-
-Revision
-
-§ 66
-Voraussetzungen und Verfahren
-Bei Urteilen des Jugendgerichts und der Vormundschaftsbehörde ist die Revision zulässig. Die Bestimmungen der Strafprozessordnung sind vorbehältlich
-Absatz 2 entsprechend anwendbar.
-2
-Gegen freisprechende Urteile ist die Wiederaufnahme nicht zulässig.
-1
-
-§ 60 2
-Besetzung des Kantonsgerichts
-Über die Beschwerde entscheidet die Dreierkammer der Abteilung Zivil- und
-Strafrecht des Kantonsgerichts.
-§ 61
-Beschwerdebegründung
-Die Beschwerde ist schriftlich zu begründen. Das Präsidium der Abteilung Zivilund Strafrecht des Kantonsgerichts kann für die Begründung eine zusätzliche
-Frist gewähren3
-§ 624
-Aufschiebende Wirkung
-Die Beschwerde hat aufschiebende Wirkung, sofern das Präsidium der Abteilung
-Zivil- und Strafrecht des Kantonsgerichts nicht etwas anderes entscheidet.
-§ 63
-Verhandlung des Kantonsgerichts5
-Das Kantonsgericht entscheidet nach Einholung einer schriftlichen Vernehmlassung der anderen Partei in der Regel ohne Parteiverhandlung über die Beschwerde.6
-2
-Der Präsident kann eine Parteiverhandlung anordnen, sofern er es im Interesse
-des Verfahrens als notwendig erachtet. § 47 ist entsprechend anwendbar.
-
-1
-
-§ 64
-Beratung und Eröffnung
-Die Beratung des Kantonsgerichts ist geheim.7 Der Entscheid wird schriftlich eröffnet.
-§ 65
+Die gesetzliche Vertretung sowie die W ohnsitzgemeinden haben sich gemäss
+den Bestimmungen über die Jugendhilfe der Sozialhilfegesetzgebung an den
+Kosten des Vollzuges der Schutzmassnahmen sowie der ambulanten oder
+stationären Beobachtung und Begutachtung zu beteiligen.
+3
+Verfahrenskosten im Zusammenhang mit dem Urteilsvollzug werden den
+Jugendlichen und der gesetzlichen Vertretung ganz oder teilweise auferlegt,
+wenn sie schuldhaft den Vollzug einer Strafe oder Schutzmassnahme erschwert
+haben.
 
 G.
 
-Vollzug
-
-I.
-
-Zuständigkeit
-
-§ 67
-Durchführung des Vollzugs
-1
-Der Jugendanwalt ist zuständig für den Vollzug der Erziehungsmassnahmen
-(Artikel 91, 93 bis und 93 ter StGB), der besonderen Behandlung (Artikel 92 StGB)
-und von Verweisen, Bussen und Arbeitsleistung bei Jugendlichen.
-2
-Die Vormundschaftsbehörden sind zuständig für den Vollzug von Erziehungsmassnahmen (Artikel 84 StGB), der besonderen Behandlung (Artikel 85 StGB)
-und von Disziplinarstrafen bei Kindern.
-3
-Der Jugendanwalt und die Vormundschaftsbehörden können geeignete Personen und Institutionen mit dem Vollzug beauftragen.
-§ 68
-Schutzaufsicht
-Die Durchführung der Schutzaufsicht bei bedingter Entlassung aus Erziehungsmassnahmen und der besonderen Behandlung obliegt den vom Regierungsrat
-mit der Schutzaufsicht über Strafentlassene betrauten Organen.
-
-Inhalt des Beschwerdeentscheides
-II.
-
-1
-2
-3
-4
-5
-6
-7
-
-Fassung vom 22. Februar 2001 (GS 34.195), in Kraft seit 1. April 2002.
-Fassung vom 22. Februar 2001 (GS 34.195), in Kraft seit 1. April 2002.
-Fassung vom 22. Februar 2001 (GS 34.195), in Kraft seit 1. April 2002.
-Fassung vom 22. Februar 2001 (GS 34.195), in Kraft seit 1. April 2002.
-Fassung vom 22. Februar 2001 (GS 34.195), in Kraft seit 1. April 2002.
-Fassung vom 22. Februar 2001 (GS 34.195), in Kraft seit 1. April 2002.
-Fassung vom 22. Februar 2001 (GS 34.195), in Kraft seit 1. April 2002.
-
-77 - 1.9.2006
-
-Durchführung des Vollzugs
-
-§ 69
-Anhörung des gesetzlichen Vertreters
-Vor der Bezeichnung der Pflegefamilie oder des Heimes bei Erziehungsmassnahmen und vor dem Vollzug einer besonderen Behandlung ist der gesetzliche
-
-242
-
-15
-
-242
-
-16
-
-Vertreter des Verurteilten anzuhören.
-II.
-§ 70
-Betreuung
-Die Jugendanwaltschaft und die vormundschaftlichen Organe unterstützen die
-mit dem Vollzug beauftragten Personen, Familien und Heime bei ihren Bemühungen um die Wiedereingliederung des Verurteilten in die Freiheit. Sie pflegen den
-persönlichen Kontakt mit den in Heimen und Pflegefamilien untergebrachten
-Kindern und Jugendlichen.
-
-III.
-
-Spätere Entscheide
-
-§ 71
-Zuständige Behörde
-Die zuständige Behörde für die gemäss Bundesrecht nach rechtskräftiger Verurteilung zu treffenden Vollzugsentscheide wird durch den Landrat bestimmt.
-§ 72
-Rechtsmittel
-1
-Gegen Vollzugsentscheide des Jugendanwalts und der Vormundschaftsbehörde kann Einsprache an das Jugendgericht erhoben werden. Dieses entscheidet endgültig.
-2
-Gegen erstinstanzliche Vollzugsentscheide des Jugendgerichts ist die Nichtigkeitsbeschwerde an das Kantonsgericht (Abteilung Zivil- und Strafrecht) gemäss
-den §§ 58 ff. zulässig.1
-
-H.
-
-Kosten
-
-I.
-
-Verfahrenskosten
-
-§ 732
-Kostenpflicht
-1
-Kinder, Jugendliche und Inhaberinnen und Inhaber der elterlichen Sorge tragen
-die Verfahrenskosten, Entscheidsgebühren und Urteilsgebühren solidarisch.
-2
-Diese können ihnen auch bei Freispruch oder Verfahrenseinstellung ganz oder
-teilweise überbunden werden, wenn die angeschuldigte Person oder die Inhaberinnen und Inhaber der elterlichen Sorge die Untersuchung durch ihr Verhalten
-verschuldet oder in unzulässiger Weise erschwert haben.
-§ 743
-1
-2
-3
-
-Fassung vom 22. Februar 2001 (GS 34.195), in Kraft seit 1. April 2002.
-Fassung vom 23. Juni 2005 (GS 35.656), in Kraft seit 1. Januar 2006.
-Aufgehoben am 23. Juni 2006 (GS 35.656), mit Wirkung ab 1. Januar 2006.
-
-77 - 1.9.2006
-
-Kosten des Vollzugs und des Beobachtungsaufenthaltes
-
-§ 75
-Kostentragung
-1
-Die Kosten des Vollzugs der Einschliessungsstrafe trägt der Kanton.
-2
-Die Kosten des Vollzugs der Massnahme oder des Beobachtungsaufenthaltes
-trägt der Kanton.1
-2bis
-Die Unterhaltspflichtigen sowie die Wohnsitzgemeinden haben sich gemäss
-den Bestimmungen über die Jugendhilfe der Sozialhilfegesetzgebung an den
-Kosten zu beteiligen, sofern die Institution, in welcher die Massnahme oder der
-Beobachtungsaufenthalt vollzogen wird, nicht dem Konkordat vom 4. März 1959 2
-über den Vollzug von Strafen und Massnahmen nach dem schweizerischen
-Strafgesetzbuch und dem Recht der Kantone der Nordwest- und Innerschweiz
-untersteht.3
-
-I.
-
 Schlussbestimmungen
 
-§ 76
-Übergangsbestimmung
-Die am Tag des Inkrafttretens hängigen Strafverfahren werden nach den Bestimmungen dieses Gesetzes weitergeführt. Anstelle der Statthalterämter, der
-Staatsanwaltschaft und der Überweisungsbehörde tritt die Jugendanwaltschaft,
-anstelle der Schulpflege die Vormundschaftsbehörde und anstelle des Jugendgerichts als Vollzugsinstanz der Jugendanwalt.
-§ 77
-Aufhebung bisherigen Rechts
-Es werden aufgehoben:
-a. die §§ 1 Ziffer 6, 13, 24 Absatz 7 und 31 Absatz 2 Buchstabe a des Gerichtsverfassungsgesetzes vom 30. Oktober 19414 ,
-b. die §§ 219–239 und 241 Absatz 4 des Gesetzes vom 30. Oktober 1941 5 betreffend die Strafprozessordnung (StPO).
-§ 78
-Änderung bisherigen Rechts
-Das Gerichtsverfassungsgesetz vom 30. Oktober 1941 wird wie folgt geändert:
-...6
+§ 36
+Inhalt des Beschwerdeentscheides
+Im Falle einer Gutheissung der Nichtigkeitsbeschwerde wird das Urteil ganz oder
+teilweise aufgehoben und der Fall zur Neubeurteilung an die Vorinstanz zurückgewiesen.
+
+§ 40
+Übergangsrecht
+Die am Tage des Inkrafttretens dieses Gesetzes hängigen Strafuntersuchungen
+werden nach den Bestimmungen dieses Gesetzes weitergeführt. Vor den Vormundschaftsbehörden oder dem Jugendgericht hängige Fälle werden nach
+bisherigem Recht abgeschlossen.
+
+F.
+
+§ 41
+Änderung bestehenden Rechts
+Das Gesetz über die Organisation der Gerichte und der Strafverfolgungsbehörden vom 22. Februar 2001 1 wird wie folgt geändert: ...2
+
+Urteilsvollzug
+
+§ 37
+Grundsatz
+Die Jugendanwaltschaft kann zum Vollzug der Entscheide und Urteile geeignete öffentliche und private Einrichtungen oder Privatpersonen beiziehen.
 
 1
 2
-3
-4
-5
-6
 
-Fassung vom 21. Juni 2001 (GS 34.155), in Kraft seit 1. Januar 2002.
-GS 21.614, SGS 261.2
-Ergänzung vom 21. Juni 2001 (GS 34.155), in Kraft seit 1. Januar 2002.
-GS 18.672, SGS 170
-GS 18.609, SGS 251
-§ 1 Absatz 2, § 14 Absätze 4–6 (SGS 170)
+79 - 1.9.2007
 
-17
-§ 79
-Inkrafttreten
-Der Landrat beschliesst das Inkrafttreten dieses Gesetzes.1
+79 - 1.9.2007
 
 1
 
-Durch LRB vom 30. April 1981 auf den 1. Juli 1982 in Kraft gesetzt.
+GS 34.161, SGS 170
+GS 36.47
 
-77 - 1.9.2006
+14
 
 242
+
+§ 42
+Aufhebung bestehenden Rechts
+Das Gesetz vom 1. Dezember 1980 1 über die Jugendstrafrechtspflege wird aufgehoben.
+§ 43
+Inkrafttreten
+Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes 2 .
+
+1
+2
+
+GS 27.672, SGS 242
+Vom Regierungsrat am 13. März 2007 rückwirkend auf den 1. März 2007 in Kraft gesetzt.
+
+79 - 1.9.2007
