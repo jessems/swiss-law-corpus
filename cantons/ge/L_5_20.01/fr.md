@@ -1,17 +1,17 @@
 ---
 jurisdiction: "GE"
 number: "L 5 20.01"
-title: "Règlement d'application de la loi sur les démolitions, transformations et rénovations de maisons d'habitation"
+title: "Règlement d’application de la loi sur les démolitions, transformations et rénovations de maisons d’habitation"
 lang: "fr"
-version: "2000-04-27"
-source: "https://www.lexfind.ch/tolv/172547/fr"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/172551/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31153"
 format: "pdf"
 ---
 
-Règlement d'application de la loi sur les
+Règlement d’application de la loi sur les
 démolitions, transformations et rénovations de
-maisons d'habitation
+maisons d’habitation
 (RDTR)
 
 L 5 20.01
@@ -20,84 +20,83 @@ Tableau historique
 du 29 avril 1996
 (Entrée en vigueur : 9 mai 1996)
 
-Le CONSEIL D'ETAT de la République et canton de Genève
+Le CONSEIL D’ETAT de la République et canton de Genève
 arrête :
 
-Chapitre I Transformations, changements d'affectations et démolitions
+Chapitre I Transformations, changements d’affectations et démolitions
 Section 1 Définitions
-Art. 1 Transformations - Architecture
-Les travaux de transformation modifiant l'architecture d'un bâtiment sont ceux portant soit sur le style ou le caractère du bâtiment, sa destination, ses structures, sa conception, son
+Art. 1 Transformations – Architecture
+Les travaux de transformation modifiant l’architecture d’un bâtiment sont ceux portant soit sur le style ou le caractère du bâtiment, sa destination, ses structures, sa conception, son
 aspect, ses éléments constitutifs intérieurs ou extérieurs, son équipement.
 Art. 2 Distribution intérieure
-Les travaux de transformation modifiant la distribution intérieure d'un bâtiment sont ceux portant sur les éléments de maçonnerie, de charpente, de galandages ou de menuiserie
+Les travaux de transformation modifiant la distribution intérieure d’un bâtiment sont ceux portant sur les éléments de maçonnerie, de charpente, de galandages ou de menuiserie
 intérieure du bâtiment et modifiant la typologie des appartements.
 Art. 3 (2) Ouverture de chantier
-En règle générale, l'exécution des travaux visés à l'article 3, alinéa 2, de la loi sur les démolitions, transformations et rénovations de maisons d'habitation, du 25 janvier 1996 (ci-après :
-loi), nécessite une déclaration d'ouverture de chantier au sens de l'article 4 du règlement sur les chantiers, du 30 juillet 1958.
+En règle générale, l’exécution des travaux visés à l’article 3, alinéa 2, de la loi sur les démolitions, transformations et rénovations de maisons d’habitation, du 25 janvier 1996 (ci-après :
+loi), nécessite une déclaration d’ouverture de chantier au sens de l’article 4 du règlement sur les chantiers, du 30 juillet 1958.
 Art. 4 Résidences meublées
-1 A l'exclusion des chambres meublées isolées, la résidence meublée est un logement qui est loué meublé à des fins commerciales dans une maison d'habitation.
-2 Les appartements meublés loués par un employeur au profit de ses employés ne sont pas assimilés à des résidences meublées dans la mesure où cette location n'implique pas de
+1 A l’exclusion des chambres meublées isolées, la résidence meublée est un logement qui est loué meublé à des fins commerciales dans une maison d’habitation.
+2 Les appartements meublés loués par un employeur au profit de ses employés ne sont pas assimilés à des résidences meublées dans la mesure où cette location n’implique pas de
 prise de bénéfice.
-3 L'autorisation de remplacer des locaux à destination de logements par une résidence meublée est limitée à la durée maximum de 10 ans. Elle est renouvelable.
+3 L’autorisation de remplacer des locaux à destination de logements par une résidence meublée est limitée à la durée maximum de 10 ans. Elle est renouvelable.
 
 Section 2 Procédure
 Art. 5 (2) Pièces à fournir
-1 Lors du dépôt d'une demande d'autorisation portant sur des travaux de démolition ou de transformation, le requérant communique au département des constructions et des
-technologies de l'information (ci-après : département), en cas de démolition, un rapport technique sur l'état de l'immeuble et, en cas de transformation, la liste complète des travaux
+1 Lors du dépôt d’une demande d’autorisation portant sur des travaux de démolition ou de transformation, le requérant communique au département des constructions et des
+technologies de l’information(3) (ci-après : département), en cas de démolition, un rapport technique sur l’état de l’immeuble et, en cas de transformation, la liste complète des travaux
 projetés. Dans les deux cas, les indications et les documents relatifs aux montants des loyers, au coût des travaux et à leur incidence sur les loyers sont également fournis.
-2 Dans la situation décrite à l'article 11, alinéa 3, de la loi, il appartient au requérant de démontrer, par toutes pièces utiles, que le propriétaire n'est pas en mesure de supporter
-économiquement le coût des travaux sans majoration de loyer. Par pièces utiles, le département fait prioritairement référence à un calcul de rendement de l'immeuble. Subsidiairement,
-il peut être recouru à une étude comparative entre les loyers de l'immeuble et ceux résultant des statistiques publiées chaque année par le canton, étant précisé qu'à année de
+2 Dans la situation décrite à l’article 11, alinéa 3, de la loi, il appartient au requérant de démontrer, par toutes pièces utiles, que le propriétaire n’est pas en mesure de supporter
+économiquement le coût des travaux sans majoration de loyer. Par pièces utiles, le département fait prioritairement référence à un calcul de rendement de l’immeuble. Subsidiairement,
+il peut être recouru à une étude comparative entre les loyers de l’immeuble et ceux résultant des statistiques publiées chaque année par le canton, étant précisé qu’à année de
 construction égale, la limite au-delà de laquelle le propriétaire est présumé pouvoir supporter économiquement le coût des travaux sans majoration de loyer est fixée, sauf exception, au
 3 e quartile. Le département tient compte, dans son appréciation, des autres facteurs de hausse et de baisse à prendre en considération au sens des articles 269 et suivants du code
 des obligations.
 Art. 5A (2) Travaux pris en compte
-Par l'ensemble des travaux à effectuer tel que mentionné à l'article 11, alinéa 1, de la loi, il convient d'entendre l'intégralité des travaux faisant l'objet de la requête en autorisation de
+Par l’ensemble des travaux à effectuer tel que mentionné à l’article 11, alinéa 1, de la loi, il convient d’entendre l’intégralité des travaux faisant l’objet de la requête en autorisation de
 construire déposée.
 Art. 6 Information et consultation des locataires
-1 L'information et la consultation préalables des locataires, au sens de l'article 43 de la loi, font l'objet de communications écrites adressées personnellement à chaque locataire avant
-le dépôt de la demande d'autorisation au département. L'information aux locataires comprend le rappel de l'octroi d'une allocation de logement.
-2 Les locataires sont les personnes titulaires d'un logement dans l'immeuble, à l'exclusion de celles qui occupent des lieux de manière illicite au regard de l'article 186 du code pénal
+1 L’information et la consultation préalables des locataires, au sens de l’article 43 de la loi, font l’objet de communications écrites adressées personnellement à chaque locataire avant
+le dépôt de la demande d’autorisation au département. L’information aux locataires comprend le rappel de l’octroi d’une allocation de logement.
+2 Les locataires sont les personnes titulaires d’un logement dans l’immeuble, à l’exclusion de celles qui occupent des lieux de manière illicite au regard de l’article 186 du code pénal
 suisse (violation de domicile).
-3 Le département veille à ce que les travaux dont l'autorisation est sollicitée correspondent à ceux qui ont fait l'objet de la consultation auprès des locataires, conformément à l'article 43
+3 Le département veille à ce que les travaux dont l’autorisation est sollicitée correspondent à ceux qui ont fait l’objet de la consultation auprès des locataires, conformément à l’article 43
 de la loi.
-Art. 7 Compensation en cas de changement d'affectation
-1 En cas d'opération de compensation à un changement d'affectation au sens de l'article 8, alinéa 2, de la loi, la requête en changement d'affectation doit être déposée simultanément à
-celle portant sur la compensation projetée. Les 2 requêtes et les 2 autorisations sont publiées simultanément.
-2 Les requêtes en changement d'affectation portant sur un seul appartement peuvent être traitées par voie de procédure accélérée.
+Art. 7 Compensation en cas de changement d’affectation
+1 En cas d’opération de compensation à un changement d’affectation au sens de l’article 8, alinéa 2, de la loi, la requête en changement d’affectation doit être déposée simultanément
+à celle portant sur la compensation projetée. Les 2 requêtes et les 2 autorisations sont publiées simultanément.
+2 Les requêtes en changement d’affectation portant sur un seul appartement peuvent être traitées par voie de procédure accélérée.
 
 Section 3(2) Réaffectation en logements de locaux à usage commercial, administratif, artisanal ou industriel
 Art. 7A (2) Définitions
-1 La notion de pénurie prévue à l'article 15, alinéa 6, de la loi est identique à celle définie par l'article 11, alinéa 1, du présent règlement.
+1 La notion de pénurie prévue à l’article 15, alinéa 6, de la loi est identique à celle définie par l’article 11, alinéa 1, du présent règlement.
 2 Les locaux à usage commercial, administratif, artisanal ou industriel réaffectés en logements doivent correspondre, après travaux, par leur genre aux besoins prépondérants de la
 population.
 Art. 7B (2) Demande de renseignements
-Lorsqu'il constate que des locaux à usage commercial, administratif, artisanal ou industriel précédemment affectés au logement sont vides, le département interpelle le propriétaire. Il
-attire son attention sur la teneur de l'article 15, alinéa 6, de la loi et l'invite, aux fins de respecter son droit d'être entendu, à indiquer par écrit dans les 15 jours les motifs et la date
+Lorsqu’il constate que des locaux à usage commercial, administratif, artisanal ou industriel précédemment affectés au logement sont vides, le département interpelle le propriétaire. Il
+attire son attention sur la teneur de l’article 15, alinéa 6, de la loi et l’invite, aux fins de respecter son droit d’être entendu, à indiquer par écrit dans les 15 jours les motifs et la date
 depuis laquelle les locaux en cause sont vides.
 Art. 7C (2) Sommation
-A l'expiration du délai fixé à l'article 7B, si le propriétaire ne donne pas suite à la demande de renseignements ou s'il n'apporte pas la preuve d'un motif légitime quant au maintien de
-locaux vides depuis plus de 24 mois, le département peut lui adresser une sommation, en l'invitant à relouer lesdits locaux vides dans un délai de 3 mois à un loyer correspondant à
+A l’expiration du délai fixé à l’article 7B, si le propriétaire ne donne pas suite à la demande de renseignements ou s’il n’apporte pas la preuve d’un motif légitime quant au maintien de
+locaux vides depuis plus de 24 mois, le département peut lui adresser une sommation, en l’invitant à relouer lesdits locaux vides dans un délai de 3 mois à un loyer correspondant à
 celui du marché.
 Art. 7D (2) Décision
-A l'échéance du délai prévu à l'article 7C, le département peut ordonner au propriétaire de réaffecter en logements les locaux vides.
+A l’échéance du délai prévu à l’article 7C, le département peut ordonner au propriétaire de réaffecter en logements les locaux vides.
 
 Chapitre II Bonus conjoncturel à la rénovation
-Section 1 Commission d'attribution
+Section 1 Commission d’attribution
 Art. 8 Composition de la commission
-1 La commission est composée de 5 membres, soit un représentant de chacune des entités énoncées à l'article 19, alinéa 2, de la loi.
+1 La commission est composée de 5 membres, soit un représentant de chacune des entités énoncées à l’article 19, alinéa 2, de la loi.
 Nomination et durée du mandat
 
-2 Après consultation des milieux intéressés, le Conseil d'Etat nomme les 5 membres titulaires de la commission ainsi que 10 membres suppléants. L'échéance du mandat est fixée au
-31 décembre 1997. En cas d'ouverture d'un nouveau crédit par le Grand Conseil au sens de l'article 17, alinéa 6, de la loi, le mandat peut être renouvelé.
+2 Après consultation des milieux intéressés, le Conseil d’Etat nomme les 5 membres titulaires de la commission ainsi que 10 membres suppléants. L’échéance du mandat est fixée au
+31 décembre 1997. En cas d’ouverture d’un nouveau crédit par le Grand Conseil au sens de l’article 17, alinéa 6, de la loi, le mandat peut être renouvelé.
 Présidence et secrétariat
 
-3 La commission est présidée par le représentant de l'Etat. Elle dispose d'un secrétariat permanent mis à disposition par le département.
-
+3 La commission est présidée par le représentant de l’Etat. Elle dispose d’un secrétariat permanent mis à disposition par le département.
 Frais
 
-4 Les frais d'administration et de fonctionnement de la commission, ainsi que la rétribution des fonctions de ses membres, sont supportés par le budget du département. La
-rémunération des membres de la commission est fixée par le département sur la base des normes générales définies par le Conseil d'Etat.(1)
+4 Les frais d’administration et de fonctionnement de la commission, ainsi que la rétribution des fonctions de ses membres, sont supportés par le budget du département. La
+rémunération des membres de la commission est fixée par le département sur la base des normes générales définies par le Conseil d’Etat.(1)
 Fonctionnement
 
 5 La commission se réunit aussi souvent que nécessaire mais au minimum une fois par mois.
@@ -108,75 +107,75 @@ Secret de fonction
 Section 2 Procédure
 Art. 9 Demande de subvention
 1 Les demandes de subvention sont adressées au département simultanément au dépôt de la requête en autorisation de construire portant sur des travaux de rénovation ou en cours
-d'instruction de ladite requête.
+d’instruction de ladite requête.
 2 Les demandes de subvention sont motivées et accompagnées de toutes pièces utiles et complémentaires à celles déjà fournies dans le cadre de la requête en autorisation de
 construire.
-3 Les demandes de subvention sont présentées avec deux plans financiers après travaux, l'un sans subventionnement et l'autre avec le subventionnement demandé.
+3 Les demandes de subvention sont présentées avec deux plans financiers après travaux, l’un sans subventionnement et l’autre avec le subventionnement demandé.
 Art. 10 Procédure
-1 Le département enregistre les demandes de subvention et les transmet dans les 30 jours à la commission d'attribution pour préavis.
-2 La décision du département est notifiée au requérant. Elle n'est pas publiée.
-3 L'autorisation de construire portant sur les travaux bénéficiant d'une subvention n'est délivrée que si la décision relative à l'octroi de la subvention est définitive.
-4 Si les travaux ne sont pas engagés dans un délai de 3 mois suivant l'entrée en force de l'autorisation de construire, la décision d'octroi d'une subvention devient caduque. Lorsque
+1 Le département enregistre les demandes de subvention et les transmet dans les 30 jours à la commission d’attribution pour préavis.
+2 La décision du département est notifiée au requérant. Elle n’est pas publiée.
+3 L’autorisation de construire portant sur les travaux bénéficiant d’une subvention n’est délivrée que si la décision relative à l’octroi de la subvention est définitive.
+4 Si les travaux ne sont pas engagés dans un délai de 3 mois suivant l’entrée en force de l’autorisation de construire, la décision d’octroi d’une subvention devient caduque. Lorsque
 des circonstances objectives le justifient, le département peut, sur demande du requérant et à titre exceptionnel, prolonger ce délai de 3 mois supplémentaires. (1)
 
-Chapitre III Mesures visant à lutter contre la pénurie d'appartements locatifs
+Chapitre III Mesures visant à lutter contre la pénurie d’appartements locatifs
 Section 1 Appartements assujettis
 Art. 11 Pénurie
-1 Les catégories de logements où sévit la pénurie sont déterminées chaque année par arrêté du Conseil d'Etat en fonction du nombre de pièces par appartement.
+1 Les catégories de logements où sévit la pénurie sont déterminées chaque année par arrêté du Conseil d’Etat en fonction du nombre de pièces par appartement.
 Attestations notariales
 
-2 Les notaires peuvent attester qu'une aliénation immobilière porte sur une maison individuelle, sur un appartement ne faisant pas partie d'une catégorie de logements où sévit la
-pénurie ou sur un appartement neuf, destiné à la vente et qui n'a jamais été loué ni offert en location. Ils engagent leur responsabilité à cet égard.
+2 Les notaires peuvent attester qu’une aliénation immobilière porte sur une maison individuelle, sur un appartement ne faisant pas partie d’une catégorie de logements où sévit la
+pénurie ou sur un appartement neuf, destiné à la vente et qui n’a jamais été loué ni offert en location. Ils engagent leur responsabilité à cet égard.
 Appartements assujettis
 
-3 Par appartement jusqu'alors offert en location, au sens de l'article 39, alinéa 1, de la loi, il faut entendre, soit :
-a) l'appartement loué lors du dépôt de la requête en autorisation d'aliéner;
-b) l'appartement vide ou vacant lors du dépôt de la requête en autorisation d'aliéner, mais qui a précédemment été loué par son propriétaire actuel;
-c) l'appartement occupé, lors du dépôt de la requête en autorisation d'aliéner, par son propriétaire, si celui-ci a précédemment loué l'appartement considéré. (2)
-4 Nonobstant la teneur de l'alinéa 3, une autorisation d'aliéner doit impérativement être requise en cas de vente d'un ou plusieurs appartement(s) acquis par voie d'adjudication. (2)
+3 Par appartement jusqu’alors offert en location, au sens de l’article 39, alinéa 1, de la loi, il faut entendre, soit :
+a) l’appartement loué lors du dépôt de la requête en autorisation d’aliéner;
+b) l’appartement vide ou vacant lors du dépôt de la requête en autorisation d’aliéner, mais qui a précédemment été loué par son propriétaire actuel;
+c) l’appartement occupé, lors du dépôt de la requête en autorisation d’aliéner, par son propriétaire, si celui-ci a précédemment loué l’appartement considéré. (2)
+4 Nonobstant la teneur de l’alinéa 3, une autorisation d’aliéner doit impérativement être requise en cas de vente d’un ou plusieurs appartement(s) acquis par voie d’adjudication. (2)
 
-Section 2 Procédure relative à l'aliénation
+Section 2 Procédure relative à l’aliénation
 des appartements destinés à la location
 Art. 12 Requête
-1 Le vendeur, qui a l'obligation de solliciter l'autorisation prévue à l'article 39, alinéa 1, de la loi, adresse, à l'aide du formulaire ad hoc et avant la conclusion de l'aliénation, une requête
+1 Le vendeur, qui a l’obligation de solliciter l’autorisation prévue à l’article 39, alinéa 1, de la loi, adresse, à l’aide du formulaire ad hoc et avant la conclusion de l’aliénation, une requête
 au département. (2)
-2 Le formulaire ad hoc a pour but notamment de localiser l'appartement mis en vente, de connaître son statut, la désignation du propriétaire, de l'acquéreur, du locataire éventuel, le
-descriptif de l'appartement et ses conditions de vente.
+2 Le formulaire ad hoc a pour but notamment de localiser l’appartement mis en vente, de connaître son statut, la désignation du propriétaire, de l’acquéreur, du locataire éventuel, le
+descriptif de l’appartement et ses conditions de vente.
 Art. 13 Pesée des intérêts
-1 Dans le cadre de l'examen de la requête en autorisation, le département procède à la pesée des intérêts publics et privés en présence.
+1 Dans le cadre de l’examen de la requête en autorisation, le département procède à la pesée des intérêts publics et privés en présence.
 Acquisition par le locataire en place
 
-2 En cas de projet d'acquisition au sens de l'article 39, alinéa 3, de la loi, le vendeur et le locataire en place désireux de se porter acquéreur de son logement informent par écrit les
-autres locataires de l'immeuble de la transaction envisagée. Les locataires qui acceptent l'acquisition doivent le faire par écrit.(2)
+2 En cas de projet d’acquisition au sens de l’article 39, alinéa 3, de la loi, le vendeur et le locataire en place désireux de se porter acquéreur de son logement informent par écrit les
+autres locataires de l’immeuble de la transaction envisagée. Les locataires qui acceptent l’acquisition doivent le faire par écrit. (2)
 Intérêt privé prépondérant
 
-3 L'intérêt privé est présumé l'emporter sur l'intérêt public lorsque le propriétaire doit vendre l'appartement pour l'un des motifs suivants :
+3 L’intérêt privé est présumé l’emporter sur l’intérêt public lorsque le propriétaire doit vendre l’appartement pour l’un des motifs suivants :
 a) nécessité de liquider un régime matrimonial ou une succession;
-Conditions de l'autorisation
+Conditions de l’autorisation
 
-b) nécessité de satisfaire aux exigences d'un plan de désendettement;
-c) prise d'un nouveau domicile en dehors du canton.
+b) nécessité de satisfaire aux exigences d’un plan de désendettement;
+c) prise d’un nouveau domicile en dehors du canton.
 Art. 14
-1 L'autorisation d'aliéner délivrée par le département comporte la désignation exacte de l'appartement ainsi que celle du vendeur et de l'acquéreur, de même que le prix de vente
+1 L’autorisation d’aliéner délivrée par le département comporte la désignation exacte de l’appartement ainsi que celle du vendeur et de l’acquéreur, de même que le prix de vente
 convenu par eux.
-2 L'autorisation peut être subordonnée au relogement, à des conditions économiques et sociales satisfaisantes, du locataire de l'appartement.
-3 L'autorisation n'est valable qu'à l'égard des personnes nommément désignées par celle-ci; l'acquisition à titre fiduciaire n'est pas admise.
-Art. 15(2) Caducité de l'autorisation
-L'autorisation est caduque si l'aliénation envisagée n'est pas conclue dans un délai de 6 mois à compter de son entrée en force.
+2 L’autorisation peut être subordonnée au relogement, à des conditions économiques et sociales satisfaisantes, du locataire de l’appartement.
+3 L’autorisation n’est valable qu’à l’égard des personnes nommément désignées par celle-ci; l’acquisition à titre fiduciaire n’est pas admise.
+Art. 15(2) Caducité de l’autorisation
+L’autorisation est caduque si l’aliénation envisagée n’est pas conclue dans un délai de 6 mois à compter de son entrée en force.
 Art. 16 Concours des mandataires
-Les agents immobiliers, les notaires ou autres mandataires professionnels, dont le concours est sollicité en vue de la passation d'un acte de vente d'un appartement jusqu'alors offert en
-location, ont l'obligation de s'assurer préalablement de la délivrance par le département de l'autorisation d'aliéner.
+Les agents immobiliers, les notaires ou autres mandataires professionnels, dont le concours est sollicité en vue de la passation d’un acte de vente d’un appartement jusqu’alors offert
+en location, ont l’obligation de s’assurer préalablement de la délivrance par le département de l’autorisation d’aliéner.
 Art. 17 Registre foncier
-1 Toute réquisition au registre foncier de constitution d'une copropriété par étages ou de mutation d'une part de copropriété par étages déjà existante portant sur un appartement
+1 Toute réquisition au registre foncier de constitution d’une copropriété par étages ou de mutation d’une part de copropriété par étages déjà existante portant sur un appartement
 jusque-là offert en location doit être communiquée sans délai par le registre foncier au département.
-2 Le conservateur du registre foncier écarte toute réquisition d'inscription d'une aliénation d'une part de copropriété par étages portant sur un appartement qui n'est pas assortie d'une
-autorisation du département au sens de l'article 39 de la loi, ou d'une attestation du notaire établie conformément à l'article 11, alinéa 2, du présent règlement.
-Art. 18 Emoluments
-Le département perçoit un émolument de 200 F à 1000 F pour toute décision rendue en application de l'article 39 de la loi.
+2 Le conservateur du registre foncier écarte toute réquisition d’inscription d’une aliénation d’une part de copropriété par étages portant sur un appartement qui n’est pas assortie d’une
+autorisation du département au sens de l’article 39 de la loi, ou d’une attestation du notaire établie conformément à l’article 11, alinéa 2, du présent règlement.
+Art. 18(4) Emoluments
+Le département perçoit un émolument de 220 F à 1 100 F pour toute décision rendue en application de l'article 39 de la loi.
 
-Chapitre IV Disposition finale
+Chapitre IV Dispositions finales et transitoires
 Art. 19 Clause abrogatoire
-Le règlement d'application de la loi sur les démolitions, transformations et rénovations de maisons d'habitation, du 27 juillet 1983, est abrogé.
+Le règlement d’application de la loi sur les démolitions, transformations et rénovations de maisons d’habitation, du 27 juillet 1983, est abrogé.
 
 RSG
 
@@ -184,8 +183,8 @@ Intitulé
 
 L 5 20.01
 
-R d'application de la loi sur les démolitions, transformations et rénovations de maisons
-d'habitation
+R d’application de la loi sur les démolitions, transformations et rénovations de maisons
+d’habitation
 
 Date d'adoption
 
@@ -201,8 +200,16 @@ Entrée en vigueur
 02.04.1998
 27.04.2000
 
+28.02.2006
+21.02.2007
+
+28.02.2006
+01.03.2007
+
 Modifications :
 1. n. : 10/4 phr. 2; n.t. : 8/4
 2. n. : 5A, section 3 du chap. I, 7A-7D, 11/3, 11/3 (sous-note), 11/4;
 n.t. : 3, 5, 12/1, 13/2, 15;
 a. : 4/4
+3. n.t. : rectification selon 7C/1, B 2 05 (5)
+4. n.t. : 18
