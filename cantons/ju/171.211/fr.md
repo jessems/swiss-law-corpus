@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "171.211"
 title: "Règlement du Parlement de la République et Canton du Jura"
 lang: "fr"
-version: "1999-03-01"
-source: "https://www.lexfind.ch/tolv/45843/fr"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/45846/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8565"
 format: "pdf"
 ---
@@ -27,8 +27,8 @@ Article premier 1 La séance constitutive de la législature a lieu sous la
 présidence de l’aîné des députés présents.
 2
 
-Le plus jeune député de chaque groupe fonctionne en qualité de scrutateur
-provisoire.
+Le plus jeune député de chaque groupe fonctionne en qualité de
+scrutateur provisoire.
 3
 
 Validation des
@@ -41,24 +41,24 @@ Art. 2 1 Le Gouvernement présente un rapport sur l’élection des députés.
 
 Après délibération, le Parlement constate le résultat de son élection ainsi
 que celui de l’élection des suppléants. Le Parlement valide les résultats
-nonobstant d’éventuels recours à la Cour constitutionnelle contre l’élection de
-députés et de suppléants.
+nonobstant d’éventuels recours à la Cour constitutionnelle contre l’élection
+de députés et de suppléants.
 3
 
 Le député dont l’élection est contestée s’abstient de prendre part à la
 discussion de son cas.
 Appel
 
-Art. 3 Après validation de l’élection, l’aîné des députés présents procède à
-l’appel nominal.
+Art. 33) Après validation de l’élection, le Secrétaire du Parlement
+(dénommé ci-après : "le secrétaire") procède à l’appel nominal.
 
 Promesse
 solennelle
 
 Art. 4 1 La promesse solennelle est la suivante :
-« Je promets de défendre les libertés et les droits du peuple et des citoyens,
-de respecter la Constitution et les lois et de remplir consciencieusement les
-devoirs de ma charge ».
+« Je promets de défendre les libertés et les droits du peuple et des
+citoyens, de respecter la Constitution et les lois et de remplir
+consciencieusement les devoirs de ma charge ».
 
 1
 
@@ -71,12 +71,13 @@ A l’appel de son nom, le député, debout, répond :
 « Je le promets ».
 3
 
-Après avoir fait la promesse solennelle, l’aîné des députés reçoit celle des
-autres députés et des députés suppléants.
+Après avoir fait la promesse solennelle lue par le secrétaire, l’aîné des
+députés reçoit celle des autres députés et des suppléants.3)
 Discours
 inaugural
 
-Art. 5 Le discours inaugural est prononcé par le plus jeune député présent.
+Art. 5 Le discours inaugural est prononcé par le plus jeune député
+présent.
 
 Election du
 président, des
@@ -84,13 +85,14 @@ vice-présidents
 et des
 scrutateurs
 
-Art. 6 1 En décembre, le Parlement élit, au scrutin secret et pour une année,
-le président et les deux vice-présidents. Il élit également deux scrutateurs et
-deux scrutateurs suppléants.
+Art. 6 1 En décembre, le Parlement élit, au scrutin secret et pour une
+année, le président et les deux vice-présidents. Il élit également deux
+scrutateurs et deux scrutateurs suppléants.
 2
 
-Le président et les autres organes du Parlement entrent en fonction dès leur
-élection lors de la séance constitutive. Le Bureau se constitue le 1er janvier.
+Le président et les autres organes du Parlement entrent en fonction dès
+leur élection lors de la séance constitutive. Le Bureau se constitue le 1er
+janvier.
 SECTION 2 : Séance plénière (plenum)
 Envoi de la
 convocation
@@ -99,8 +101,9 @@ Art. 7 1 La convocation est envoyée en principe deux semaines avant la
 séance. Elle énumère les objets à traiter.
 2
 
-Elle est accompagnée de tous les projets soumis aux délibérations du
-Parlement.
+Elle est accompagnée de tous les objets soumis aux délibérations du
+Parlement.3)
+
 Séances
 
 Art. 8 1 En règle générale, les séances du Parlement ont lieu le mercredi.
@@ -112,19 +115,13 @@ Feuille de
 présence
 
 Art. 9 1 Les députés s’inscrivent personnellement en signant la feuille de
-présence tenue par les scrutateurs. Ceux qui, sans motif valable, n’y figurent
-pas, n’ont droit ni au jeton de présence, ni à l’indemnité de déplacement. Le
-Bureau tranche les contestations.
+présence tenue par les scrutateurs. Ceux qui, sans motif valable, n’y
+figurent pas, n’ont droit ni au jeton de présence, ni à l’indemnité de
+déplacement. Le Bureau tranche les contestations.
 
 Quorum
 
 2
-
-Observateurs
-
-Art. 10 Le Bureau peut inviter des observateurs à assister aux séances du
-Parlement. Ils peuvent s’exprimer avec l’accord de ce dernier. Ils n’ont pas le
-droit de faire des propositions.
 
 Le président s’assure que le quorum est constamment atteint. En cas de
 doute, il ordonne un appel nominal.
@@ -133,17 +130,22 @@ doute, il ordonne un appel nominal.
 
 171.211
 
-Observateurs du
-Jura méridional
+Hôtes du
+Parlement
 
-Art. 11 1 Le Bureau peut inviter des observateurs du Jura méridional à
-assister aux séances du Parlement. Les commissions peuvent les inviter à
-certaines de leurs séances.
+Art. 103) Le Bureau peut inviter ses hôtes à assister aux séances du
+Parlement et à s'y exprimer.
+
+Observateurs
+
+Art. 11 1 Le Bureau peut inviter des observateurs du Jura méridional ou
+d'autres observateurs à assister aux séances du Parlement. Les
+commissions peuvent les inviter à certaines de leurs séances.3)
 2
 
-Lors des débats, ces observateurs peuvent s’exprimer avec l’approbation du
-Parlement. Ils n’ont pas le droit de faire des propositions.
-
+Lors des débats, ces observateurs peuvent s’exprimer avec l’approbation
+du Parlement. Ils n’ont pas le droit de faire des propositions, ni de déposer
+des interventions parlementaires.3)
 3
 
 Ils ont droit aux mêmes indemnités de séance et de déplacement que les
@@ -151,34 +153,33 @@ députés lorsqu’ils assistent à une séance plénière ou à une séance de
 commission.
 Public
 
-Art. 12 Le président peut rappeler à l’ordre des personnes qui troubleraient le
-déroulement des débats et faire expulser celles qui ne respecteraient pas ses
-consignes. Il peut ordonner l’évacuation de la salle. La séance est suspendue
-jusqu’à l’exécution de cet ordre.
+Art. 12
+Le président peut rappeler à l’ordre des personnes qui
+troubleraient le déroulement des débats et faire expulser celles qui ne
+respecteraient pas ses consignes. Il peut ordonner l’évacuation de la salle.
+La séance est suspendue jusqu’à l’exécution de cet ordre.
 
 Scrutateurs
 
 Art. 13 1 Les scrutateurs contrôlent la feuille de présence.
 2
 
-Lors des votes, ils dénombrent les voix sous la surveillance du président, qui
-proclame les résultats.
-
+Lors des votes, ils dénombrent les voix sous la surveillance du président,
+qui proclame les résultats.
 3
 
-Ils prennent les dispositions nécessaires en vue des votes au bulletin secret.
-
+Ils prennent les dispositions nécessaires en vue des votes au bulletin
+secret.
 4
 
-En cas de nécessité, le président demande au Parlement de désigner des
-scrutateurs extraordinaires.
-
+En cas de nécessité, le président demande au Parlement de désigner
+des scrutateurs extraordinaires.
 Procès-verbal
 
 Art. 14 1 Le procès-verbal indique notamment :
 a) le nom du président et le nombre des députés présents;
-b) les objets mis en délibération, la teneur des propositions et le résultat des
-votes et des élections, avec le nombre de voix.
+b) les objets mis en délibération, la teneur des propositions et le résultat
+des votes et des élections, avec le nombre de voix.
 2
 
 Le procès-verbal est signé par le président et le secrétaire.
@@ -187,22 +188,23 @@ Le procès-verbal est signé par le président et le secrétaire.
 
 Il est distribué aux députés.
 
+3
+
+171.211
+
 4
 
 Les projets ayant servi de base aux délibérations, de même que tous les
 actes du Parlement, sont annexés au procès-verbal.
 5
 
-Le procès-verbal n’est valable qu’après avoir été approuvé. Il ne peut en être
-fait des expéditions, copies ou extraits préalables.
-3
-
-171.211
+Le procès-verbal n'est valable qu'après avoir été approuvé.3)
 
 6
 
 Il est considéré comme approuvé si aucune rectification n’est demandée
 avant la clôture de la séance qui suit.
+
 7
 
 Si le secrétaire est empêché, le président désigne, avec l’accord du
@@ -210,21 +212,19 @@ Parlement, une personne chargée de tenir le procès-verbal.
 
 8
 
-Les demandes de rectification doivent être remises au président, qui les fait
-approuver par le Parlement.
-
+Les demandes de rectification doivent être remises au président, qui les
+fait approuver par le Parlement.
 9
 
 Le procès-verbal ne peut être rectifié que sur le plan rédactionnel ou s’il
 s’agit d’erreurs de transcription. La rectification ne saurait modifier une
 décision rendue par le Parlement.
+
 Enregistrement
 et publication
 des débats
 
-1
-Art. 15
-Les débats sont sténographiés ou enregistrés sur bande
+Art. 15 1 Les débats sont sténographiés ou enregistrés sur bande
 magnétique.
 2
 
@@ -243,33 +243,32 @@ Introduction des
 objets à traiter
 
 Art. 16 Les objets à traiter par le Parlement sont introduits :
-
-Forme de la
-discussion
-
-Art. 17 1 La discussion porte d’abord sur l’entrée en matière. Si celle-ci n’est
-pas combattue, le Parlement passe à la discussion de détail.
-
 a) par un projet ou une proposition d’une commission parlementaire;
 b) par une proposition d’un ou de plusieurs députés;
 c) par un projet ou une proposition du Gouvernement.
 
-2
+Forme de la
+discussion
 
-La discussion est ouverte, en règle générale, par un exposé du rapporteur
-de la majorité de la commission. Ont alors la parole les rapporteurs des
-minorités de la commission, puis les représentants des groupes et les autres
-membres de la commission. Ensuite, la discussion générale est ouverte.
-Cette dernière étant close, les rapporteurs de la commission et le
-représentant du Gouvernement s’expriment.
+Art. 17 1 La discussion porte d’abord sur l’entrée en matière. Si celle-ci
+n’est pas combattue, le Parlement passe à la discussion de détail.
+
 4
 
 171.211
+
+2
+
+La discussion est ouverte, en règle générale, par un exposé du
+rapporteur de la majorité de la commission. Ont alors la parole les
+rapporteurs des minorités de la commission, puis les représentants des
+groupes et les autres membres de la commission. Ensuite, la discussion
+générale est ouverte. Cette dernière étant close, les rapporteurs de la
+commission et le représentant du Gouvernement s’expriment.
 3
 
 Si un projet ou une proposition émane du Gouvernement, l’alinéa qui
 précède s’applique par analogie.
-
 4
 
 Toute proposition peut être retirée par l’auteur jusqu’au vote y relatif.
@@ -277,24 +276,25 @@ Toute proposition peut être retirée par l’auteur jusqu’au vote y relatif.
 5
 
 Les amendements tendent à introduire une modification du texte de la
-proposition principale émanant du Gouvernement ou de la commission.
-
+proposition principale émanant du Gouvernement et de la commission. Ils
+ne peuvent porter sur des dispositions autres que celles visées par le texte
+de la proposition principale, à moins qu'ils se rapportent directement à une
+intervention parlementaire dont le délai de réalisation est dépassé.3)
 Orateurs
 
 Art. 18 1 Tout orateur doit s’annoncer au président et ne peut s’exprimer
 qu’après avoir obtenu la parole.
 2
 
-Nul n’est autorisé à parler plus de deux fois sur le même objet. Le président
-peut faire une exception en faveur des représentants des groupes. La parole
-ne saurait être refusée aux rapporteurs de la commission qui ont des
-rectifications à présenter.
-
+Nul n’est autorisé à parler plus de deux fois sur le même objet. Le
+président peut faire une exception en faveur des représentants des
+groupes. La parole ne saurait être refusée aux rapporteurs de la
+commission qui ont des rectifications à présenter.
 3
 
-Les députés en butte à des attaques personnelles ont le droit d’y répondre
-brièvement, mais en se limitant à l’objet de ces attaques. Par analogie, le
-même droit est reconnu aux groupes et aux ministres.
+Les députés en butte à des attaques personnelles ont le droit d’y
+répondre brièvement, mais en se limitant à l’objet de ces attaques. Par
+analogie, le même droit est reconnu aux groupes et aux ministres.
 Ordre de la
 discussion
 
@@ -304,11 +304,14 @@ sont annoncés.
 
 Les demandes ne peuvent être faites qu’une fois la discussion déclarée
 ouverte.
-
 3
 
 Un orateur ne peut obtenir la parole une seconde fois tant qu’un député
 annoncé ne s’est pas encore exprimé.
+
+5
+
+171.211
 
 Durée des
 exposés
@@ -320,46 +323,39 @@ rapporteurs des commissions ni aux ministres.
 Participation du
 président
 
-Art. 21 Lorsque le président veut prendre part aux débats, il cède son siège à
-son remplaçant et s’exprime à la tribune.
+Art. 21 Lorsque le président veut prendre part aux débats, il cède son
+siège à son remplaçant et s’exprime à la tribune.
 
 Propositions
 
-Art. 22 1 Toute proposition doit être clairement formulée et, si le président le
-requiert, présentée par écrit.
+Art. 22 1 Toute proposition doit être clairement formulée et, si le président
+le requiert, présentée par écrit.
 2
 
 Les propositions qui ne sont pas directement en rapport avec l’objet en
 discussion sont éliminées.
-5
-
-171.211
-
 Motion d’ordre
 
-Art. 23 Toute motion d’ordre est liquidée sur-le-champ. La discussion
-générale est suspendue jusqu’à décision prise sur la motion d’ordre.
+Art. 233) Toute motion d’ordre est liquidée sur-le-champ. Elle ne concerne
+que la procédure des débats et ne peut porter sur le fond de ceux-ci. La
+discussion générale est suspendue jusqu’à décision prise sur la motion
+d’ordre.
 
 Clôture de la
 discussion
 
-Art. 24
-close.
-
-1
-
-Lorsque la parole n’est plus demandée, la discussion est déclarée
-
+Art. 24 1 Lorsque la parole n’est plus demandée, la discussion est
+déclarée close.
 2
 
 Si la clôture de la discussion est proposée, elle doit être mise aux voix
-immédiatement. Si elle est acceptée, seuls les députés annoncés obtiennent
-encore la parole.
+immédiatement. Si elle est acceptée, seuls les députés annoncés
+obtiennent encore la parole.
 Interruption de
 séance
 
-Art. 25 Le président peut décider une interruption de séance sur proposition
-d’un député ou de son propre chef.
+Art. 25 Le président peut décider une interruption de séance sur
+proposition d’un député ou de son propre chef.
 
 Réouverture de
 la discussion
@@ -368,71 +364,84 @@ Art. 26 1 Chaque député peut demander, après la discussion des articles,
 qu’on revienne sur l’un ou l’autre de ceux-ci.
 2
 
-Le Parlement se prononce sans débat sur cette proposition.
-
 Programme de
 législature
 
-Art. 27 Les débats concernant le programme gouvernemental de législature
-et la réalisation dudit programme ont lieu sans entrée en matière. Ils ne sont
-pas clos par un vote.
+Le Parlement se prononce sans débat sur cette proposition.
+
+Art. 27 Les débats concernant le programme gouvernemental de
+législature et la réalisation dudit programme ont lieu sans entrée en
+matière. Ils ne sont pas clos par un vote.
+
+6
+
+171.211
 
 Programme de
 développement
 économique
 
-Art. 28 1 Les débats concernant l’adoption du programme de développement
-économique constituent l’entrée en matière de l’arrêté portant approbation de
-ce dernier, qui suit la procédure normale des débats.
+1
+Art. 28
+Les débats concernant l’adoption du programme de
+développement économique constituent l’entrée en matière de l’arrêté
+portant approbation de ce dernier, qui suit la procédure normale des
+débats.
 2
 
 Les débats relatifs à la réalisation du programme de développement
-économique ont lieu sans entrée en matière. Ils ne sont pas clos par un vote.
-
+économique ont lieu sans entrée en matière. Ils ne sont pas clos par un
+vote.
 Rapports
 annuels
 
-Art. 29 Les débats concernant les rapports annuels ont lieu sans entrée en
-matière. Ils sont clos par un vote.
+Art. 29 Les débats concernant les rapports annuels ont lieu sans entrée
+en matière. Ils sont clos par un vote.
 
 Autres rapports
 
-Art. 30 Le Bureau fixe la procédure applicable aux autres rapports soumis au
-Parlement.
+Art. 30 1 Le Bureau fixe la procédure applicable aux autres rapports
+soumis au Parlement.
+2
 
+Le rapport gouvernemental sur la reconstitution de l'unité du Jura est
+adressé au Parlement quinze jours avant le traitement de cet objet en
+séance plénière.4)
 Consultations
 fédérales
 
 Art. 31 1 Le Parlement se prononce sur la réponse donnée par le
 Gouvernement aux consultations fédérales touchant les objets reconnus
 importants par le Bureau.
-
-6
-
-171.211
 2
 
-La discussion est ouverte par un exposé du rapporteur du Gouvernement.
-Ont ensuite la parole les représentants des groupes, puis les autres députés.
-La discussion close, le ministre s’exprime.
+La discussion est ouverte par un exposé du rapporteur du
+Gouvernement. Ont ensuite la parole les représentants des groupes, puis
+les autres députés. La discussion close, le ministre s’exprime.
 3
 
-Le Parlement se prononce par un vote sur la réponse du Gouvernement qu’il
-ne peut modifier.
+Le Parlement se prononce par un vote sur la réponse du Gouvernement
+qu’il ne peut modifier.
 4
 
-Les présidents de groupe reçoivent copie de la réponse du Gouvernement
-aux consultations fédérales.
+Les présidents de groupe reçoivent copie de la réponse du
+Gouvernement aux consultations fédérales.
 SECTION 4 : Bureau
 Compétences
 
-Art. 32 1 Le Bureau se réunit en principe avant chaque séance plénière, sur
-décision du président ou si deux de ses membres le demandent.
+Art. 32 1 Le Bureau se réunit en principe avant chaque séance plénière,
+sur décision du président ou si deux de ses membres le demandent.
+
+7
+
+171.211
+
 2
 
 Il fixe la date, le lieu et l’ordre du jour des séances qui est envoyé
 immédiatement aux députés. En règle générale, seuls les objets traités par
 une commission sont inscrits à l’ordre du jour.
+
 3
 
 Il détermine le nombre des séances de groupes qui donnent lieu à
@@ -444,133 +453,147 @@ Il fixe la durée des vacances parlementaires.
 5
 
 Il détermine les cas dans lesquels les partis n’ayant pas accès aux
-commissions spéciales peuvent y déléguer chacun un représentant avec voix
-consultative.
+commissions spéciales peuvent y déléguer chacun un représentant avec
+voix consultative.
+
 6
 
 Le président du Parlement communique sans délai aux députés les
 décisions et les propositions du Bureau.
+7
+
+Il adopte le projet de budget du Parlement, qui est inscrit au projet de
+budget de l'Etat.4)
+
+8)
+
+Il décide de tout ce qui touche à l'organisation structurelle du Secrétariat
+du Parlement.4)
+
 SECTION 5 : Commissions
 Organisation
 
-Art. 33 Le président de la commission convoque cette dernière et veille à ce
-qu’elle s’acquitte à temps de la tâche qui lui incombe. En règle générale, dès
-que la commission est constituée, le président fixe la date des séances
-d’entente avec les membres de la commission et le ministre concerné.
-
-7
-
-171.211
+Art. 33 Le président de la commission convoque cette dernière et veille à
+ce qu’elle s’acquitte à temps de la tâche qui lui incombe. En règle
+générale, dès que la commission est constituée, le président fixe la date
+des séances d’entente avec les membres de la commission et le ministre
+concerné.
 
 Répartition des
 sièges
 
 Art. 34 1 Au sein des commissions, le système proportionnel du plus fort
-quotient est appliqué à la répartition des sièges entre les groupes, selon les
-règles suivantes :
+quotient est appliqué à la répartition des sièges entre les groupes, selon
+les règles suivantes :
 a) le nombre total des députés de l’ensemble des groupes est divisé par le
 nombre des sièges à répartir, augmenté d’un; le résultat, arrondi au
 nombre entier immédiatement supérieur, est le quotient;
+
+8
+
+171.211
 b) chaque groupe obtient autant de sièges que le nombre de ses députés
 contient de fois le quotient;
-c) si tous les sièges ne sont pas répartis, le nombre des députés de chaque
-groupe est divisé par le nombre des sièges qu’il a déjà obtenus, augmenté
-d’un; un siège est attribué au groupe qui a le plus fort quotient; l’opération
-se répète jusqu’à ce que tous les sièges soient répartis;
-d) si, dans le cas prévu sous lettre c, plusieurs groupes présentent le même
-quotient, le siège est attribué au groupe qui a le plus fort reste dans
-l’opération décrite sous lettre b;
-e) si plusieurs groupes ont un nombre égal de députés, le siège vacant est
-attribué au groupe dont la formation politique a obtenu, lors de l’élection
-du Parlement et pour l’ensemble du Canton, le plus grand nombre
-d’équivalents-électeurs; les équivalents-électeurs résultent de la division,
-pour chaque district, du nombre de suffrages de chaque liste par le
-nombre de députés revenant au district, les résultats obtenus étant
-ensuite additionnés.
+c) si tous les sièges ne sont pas répartis, le nombre des députés de
+chaque groupe est divisé par le nombre des sièges qu’il a déjà
+obtenus, augmenté d’un; un siège est attribué au groupe qui a le plus
+fort quotient; l’opération se répète jusqu’à ce que tous les sièges soient
+répartis;
+d) si, dans le cas prévu sous lettre c, plusieurs groupes présentent le
+même quotient, le siège est attribué au groupe qui a le plus fort reste
+dans l’opération décrite sous lettre b;
+e) si plusieurs groupes ont un nombre égal de députés, le siège vacant
+est attribué au groupe dont la formation politique a obtenu, lors de
+l’élection du Parlement et pour l’ensemble du Canton, le plus grand
+nombre d’équivalents-électeurs; les équivalents-électeurs résultent de
+la division, pour chaque district, du nombre de suffrages de chaque
+liste par le nombre de députés revenant au district, les résultats
+obtenus étant ensuite additionnés.
 2
 
 Tout parti qui ne peut accéder aux commissions a la garantie d’y avoir un
 représentant avec voix consultative. Toutefois, l’ensemble des formations
 politiques visées par cette disposition ne peut envoyer qu’un délégué par
-commission. En cas de désaccord entre elles, le Bureau tranche. L’article 32,
-alinéa 5, est réservé. Le représentant de ce parti peut faire des propositions
-en commission mais il ne peut rapporter au plenum sur les travaux et les
-décisions de la commission.
-
+commission. En cas de désaccord entre elles, le Bureau tranche. L’article
+32, alinéa 5, est réservé. Le représentant de ce parti peut faire des
+propositions en commission mais il ne peut rapporter au plenum sur les
+travaux et les décisions de la commission.
 Droits des
 commissions
 
 Art. 35 1 Les commissions reçoivent, sur demande, un extrait des procèsverbaux et actes du Gouvernement et des départements qui se rapportent
 aux objets dont elles ont à connaître. Elles peuvent, d’entente avec le
-ministre, consulter des fonctionnaires. Avec l’accord du Bureau, elles peuvent
-requérir l’avis d’experts ou de toute personne dont le conseil peut être utile. A
-la demande de la commission, le ministre l’informe des dossiers de son
-département.
+ministre, consulter des fonctionnaires. Avec l’accord du Bureau, elles
+peuvent requérir l’avis d’experts ou de toute personne dont le conseil peut
+être utile. A la demande de la commission, le ministre l’informe des
+dossiers de son département.
 2
 
-Avec l’accord du Bureau et dans le cadre de leurs séances ordinaires, les
-commissions permanentes peuvent traiter d’objets relevant de leur sphère
-d’activité.
-
-8
-
-171.211
-
+Les commissions permanentes peuvent demander à être informées par
+le Gouvernement sur des objets relevant de leur sphère d'activité.
+Toutefois, elles ne peuvent être consultées sur un futur projet législatif.3)
 3
 
 Les ministres sont invités, avec voix consultative, aux séances des
 commissions. Ils peuvent se faire représenter.
+
+9
+
+171.211
+
 4
 
-Le Secrétariat du Parlement envoie, dans les dix jours, le procès-verbal aux
-membres et aux remplaçants de la commission concernée, aux membres du
-Bureau, aux ministres ainsi qu’au chancelier d’Etat. Les noms des
-intervenants figurent au procès-verbal. Après la décision du Parlement, le
-procès-verbal est accessible aux autres députés dans l’exercice de leur
-fonction ainsi qu’aux personnes ou autorités qui en ont besoin pour
-l’application du droit ou pour une recherche scientifique. L’article 14, alinéa 3,
-de la loi d’organisation du Parlement est réservé.
+Le Secrétariat du Parlement envoie, dans les dix jours, le procès-verbal
+aux membres et aux remplaçants de la commission concernée, aux
+membres du Bureau, aux ministres ainsi qu’au chancelier d’Etat. Les noms
+des intervenants figurent au procès-verbal. Après la décision du
+Parlement, le procès-verbal est accessible aux autres députés dans
+l’exercice de leur fonction ainsi qu’aux personnes ou autorités qui en ont
+besoin pour l’application du droit ou pour une recherche scientifique.
+L’article 14, alinéa 3, de la loi d’organisation du Parlement est réservé.
 5
 
-Lorsqu’une commission veut renvoyer un dossier au Gouvernement, elle en
-saisit le Bureau, qui le renvoie au Gouvernement.
+Lorsqu’une commission veut renvoyer un dossier au Gouvernement, elle
+en saisit le Bureau, qui le renvoie au Gouvernement.
 
 6
 
 Le procès-verbal de la dernière séance d’une commission est accepté
-tacitement par les commissaires, sous réserve de corrections agréées par ces
-derniers.
+tacitement par les commissaires, sous réserve de corrections agréées par
+ces derniers.
 Délégation
 d’affaires
 
 Art. 36 En cas de nécessité, le président du Parlement peut déléguer la
-préparation d’une affaire à une commission permanente, à une commission
-spéciale déjà instituée ou au Bureau.
+préparation d’une affaire à une commission permanente, à une
+commission spéciale déjà instituée ou au Bureau.
 
 Commissions
 permanentes
 
 Art. 37 1 Au début de chaque législature et pour la durée de celle-ci, le
-Parlement, après avoir constitué son Bureau, nomme immédiatement en son
-sein les commissions permanentes suivantes :
+Parlement, après avoir constitué son Bureau, nomme immédiatement en
+son sein les commissions permanentes suivantes :
 a) la commission de gestion et des finances;
 b) la commission de l’environnement et de l’équipement;
-c) la commission de la justice et des pétitions;
-d) la commission de la coopération et de la réunification;
+c)3) la commission de la justice;
+d)3) la commission des affaires extérieures et de la réunification;
 e) la commission de l’économie;
-f) la commission de la santé;
+f)
+la commission de la santé;
 g) la commission de l’éducation et de la formation.
 2
 
 Le mandat desdites commissions est défini par le présent règlement. Le
 Parlement peut leur déléguer d’autres affaires.
+
 3
 
 Les présidents des commissions permanentes sont élus par le Parlement
 pour une législature ou pour la fin d’icelle si l’élection a lieu en cours de
 législature. Chaque commission désigne son vice-président.
 
-9
+10
 
 171.211
 
@@ -592,123 +615,132 @@ qu’elle constate au sein de l’administration.
 
 Elle est chargée :
 
-a) d’examiner le compte d’Etat, le budget, les plans financiers, les demandes
-de crédits supplémentaires, les propositions d’emprunts et de dépenses
-pour autant qu’une autre commission n’ait pas été désignée à cet effet;
+a) d’examiner le compte d’Etat, le budget, les plans financiers, les
+demandes de crédits supplémentaires, les propositions d’emprunts et
+de dépenses pour autant qu’une autre commission n’ait pas été
+désignée à cet effet;
 b) de veiller à ce que les crédits votés reçoivent l’emploi voulu et ne soient
 pas dépassés.
 4
 
-En accord avec le Bureau, le Gouvernement peut lui confier d’autres tâches.
-
+En accord avec le Bureau, le Gouvernement peut lui confier d’autres
+tâches.
 5
 
-La commission examine chaque année le rapport de la Banque cantonale du
-Jura.
-
+La commission examine chaque année le rapport de la Banque cantonale
+du Jura.
 6
 
-La commission a le droit de procéder à toutes les investigations qu’elle juge
-utiles tant dans les départements que dans les services ou établissements
-administrés par l’Etat. A cet effet, elle peut requérir les services du Contrôle
-des finances. Lorsque ses investigations portent sur une affaire importante, la
-commission entend le ministre intéressé.
+La commission a le droit de procéder à toutes les investigations qu’elle
+juge utiles tant dans les départements que dans les services ou
+établissements administrés par l’Etat. A cet effet, elle peut requérir les
+services du Contrôle des finances. Lorsque ses investigations portent sur
+une affaire importante, la commission entend le ministre intéressé.
 Commission de
 l’environnement
 et de
 l’équipement
 
-Art. 39 1 La commission de l’environnement et de l’équipement se compose
-de sept membres.
+Art. 39 1 La commission de l’environnement et de l’équipement se
+compose de sept membres.
 2
 
-Elle examine, sous l’angle de la conception d’ensemble, de la planification,
-de l’urgence, du coût et de l’utilisation des crédits votés, les affaires qui ont
-trait à l’environnement, aux travaux publics, aux transports et à l’énergie, et
-qui doivent être soumises au Parlement. Elle lui fait ses propositions.
-
+Elle examine, sous l’angle de la conception d’ensemble, de la
+planification, de l’urgence, du coût et de l’utilisation des crédits votés, les
+affaires dont le Parlement doit connaître et qui ont trait à l’environnement,
+aux travaux publics, aux constructions, aux transports et à l’énergie. Elle
+fait ses propositions au plénum du Parlement.3)
 3
 
 Les affaires qui ne concernent que des mesures de financement sont
-traitées par la commission de gestion et des finances, qui fait ses propositions
-au Parlement.
-Commission de
-la justice et des
-pétitions
+traitées par la commission de gestion et des finances, qui fait ses
+propositions au Parlement.
 
-Art. 40 1 La commission de la justice et des pétitions se compose de sept
-membres.
-10
+11
 
 171.211
+
+Commission de
+la justice
+
+Art. 40 1 La commission de la justice se compose de sept membres.3)
 2
 
-Elle préavise, à l’intention du plenum, les pétitions, les recours en grâce, les
-demandes d’amnistie, les prises à partie et les plaintes adressées au
-Parlement ainsi que les décisions relatives aux conflits de compétence dans
-lesquels la Cour constitutionnelle est partie. Elle vérifie la gestion des
-tribunaux et fait ses propositions au Parlement. Le préavis de la commission
-est soumis au vote du plenum.
+Elle vérifie la gestion des tribunaux. Elle préavise, à l’intention du plénum,
+les recours en grâce, les demandes d’amnistie, les prises à partie et les
+plaintes adressées au Parlement ainsi que les décisions relatives aux
+conflits de compétence dans lesquels la Cour constitutionnelle est partie.
+Elle fait ses propositions au plénum du Parlement.3)
+
 3
 
 Elle examine les conditions de détention qui règnent dans les prisons
-jurassiennes et les établissements pénitentiaires soumis à un concordat sur
-l’exécution des peines et mesures concernant les adultes condamnés par les
-tribunaux jurassiens. Elle visite les établissements où une autorité pénale
-jurassienne a placé des adolescents. Elle entend les détenus sur demande de
-ceux-ci.
-Commission de
-la coopération et
-de la
-réunification
+jurassiennes et les établissements pénitentiaires soumis à un concordat
+sur l’exécution des peines et mesures concernant les adultes condamnés
+par les tribunaux jurassiens. Elle visite les établissements où une autorité
+pénale jurassienne a placé des adolescents. Elle entend les détenus sur
+demande de ceux-ci.
 
-Art. 41 1 La commission de la coopération et de la réunification se compose
-de sept membres.
+Commission des
+affaires
+extérieures et de
+la réunification
+
+Art. 413) 1 La commission des affaires extérieures et de la réunification se
+compose de sept membres.
 2
 
-Elle examine les affaires qui ont trait à la coopération et à la réunification du
-Jura, et dont le Parlement doit connaître. Elle lui fait ses propositions.
+Elle examine les affaires dont le Parlement doit connaître et qui ont trait à
+la coopération et à la réunification du Jura, ainsi que les conventions et les
+concordats intercantonaux relevant de la compétence du Parlement. Elle
+fait ses propositions au plénum du Parlement.
+3
+
+Elle représente le Parlement jurassien dans les organes
+interparlementaires chargés de veiller au respect des conventions
+intercantonales et de contrôler le fonctionnement des institutions
+intercantonales d'application, sous réserve de l'article 40, alinéa 3.
+
 Commission de
 l’économie
 
 Art. 42 1 La commission de l’économie se compose de sept membres.
 2
 
-Elle examine les affaires qui ont trait à l’économie publique et qui doivent
-être soumises au Parlement. Elle lui fait ses propositions.
+Elle examine les affaires dont le Parlement doit connaître et qui ont trait à
+l’économie publique et à la fiscalité. Elle fait ses propositions au plénum du
+Parlement.3)
 Commission
 de la santé
 
 Art. 43 1 La commission de la santé se compose de sept membres.
-2
 
-Elle examine les affaires qui ont trait à la santé publique, notamment
-l’enveloppe budgétaire annuelle et les comptes du Centre de gestion
-hospitalière, les crédits d’investissements pour les constructions hospitalières
-et la planification sanitaire et hospitalière, et qui doivent être soumises au
-Parlement. Elle lui fait ses propositions.
-
-Commission de
-l’éducation et de
-la formation
-
-Art. 44 1 La commission de l’éducation et de la formation se compose de sept
-membres.
-2
-
-Elle examine les affaires qui ont trait à l’éducation et à la formation
-professionnelle et qui doivent être soumises au Parlement. Elle lui fait ses
-propositions.
-
-11
+12
 
 171.211
 
+2
+
+Elle examine les affaires dont le Parlement doit connaître et qui ont trait à
+la santé publique, notamment l’enveloppe budgétaire annuelle, les
+comptes et le rapport d'activité de l'Hôpital du Jura, les crédits
+d’investissements pour les constructions hospitalières et la planification
+sanitaire et hospitalière. Elle fait ses propositions au plénum du
+Parlement.3)
+Commission de
+la formation
+
+Art. 443) 1 La commission de la formation se compose de sept membres.
+2
+
+Elle examine les affaires dont le Parlement doit connaître et qui ont trait à
+l’éducation et à la formation professionnelle. Elle fait ses propositions au
+plénum du Parlement.
 Commissions
 spéciales
 
-Art. 45 1 Le Parlement peut renvoyer à une commission spéciale tout objet
-devant être traité par lui.
+Art. 45 1 Le Parlement peut renvoyer à une commission spéciale tout
+objet devant être traité par lui.
 2
 
 Le Bureau détermine le mandat et fixe le nombre de membres de la
@@ -720,33 +752,37 @@ tous les cas à la fin de la législature.
 Commission de
 rédaction
 
-Art. 46 1 Sur proposition des groupes, le Bureau nomme une commission de
-rédaction de cinq membres pour la durée de la législature.
+Art. 46 1 Sur proposition des groupes, le Bureau nomme une commission
+de rédaction de cinq membres pour la durée de la législature.
 2
 
 Elle examine les projets de revisions constitutionnelles et de lois après la
 première lecture, et après la seconde si le Parlement le décide. Le Bureau
 peut lui soumettre également d’autres textes, notamment les décrets d’une
-certaine importance. Elle n’a pas qualité pour apporter des modifications d’ordre matériel. Il lui est loisible de s’adjoindre des experts.
+certaine importance. Elle n’a pas qualité pour apporter des modifications
+d’ordre matériel. Il lui est loisible de s’adjoindre des experts.
 3
 
-Le président de la commission parlementaire chargée de l’examen du projet
-fait partie de la commission de rédaction à titre non permanent et avec voix
-consultative.
+Le président de la commission parlementaire chargée de l’examen du
+projet fait partie de la commission de rédaction à titre non permanent et
+avec voix consultative.
 Commission
 d’enquête
 
-Art. 47 Une commission d’enquête, créée conformément à l’article 20, alinéa
-2, de la loi d’organisation du Parlement, établit à l’intention du plenum un
-rapport final. Celui-ci est remis au Bureau qui, après avoir entendu la
-commission, en arrête les modalités de publication et de traitement.
-SECTION 6 : Initiative parlementaire
+Art. 47 Une commission d’enquête, créée conformément à l’article 20,
+alinéa 2, de la loi d’organisation du Parlement, établit à l’intention du
+plenum un rapport final. Celui-ci est remis au Bureau qui, après avoir
+entendu la commission, en arrête les modalités de publication et de
+traitement.
 
+13
+
+171.211
+
+SECTION 6 : Initiative parlementaire
 Forme
 
-1
-Art. 48
-L’initiative parlementaire est déposée par écrit, signée et
+Art. 48 1 L’initiative parlementaire est déposée par écrit, signée et
 accompagnée d’un exposé des motifs, sur le bureau du président.
 2
 
@@ -756,16 +792,13 @@ Commission
 
 Art. 49 1 La commission chargée d’examiner l’initiative peut proposer d’en
 modifier le texte ou lui opposer un contre-projet. Elle peut, avec l’accord du
-Gouvernement, se faire assister par des agents de l’administration cantonale.
-
-12
-
-171.211
-
+Gouvernement, se faire assister par des agents de l’administration
+cantonale.
 2
 
-L’auteur d’une initiative parlementaire siège au sein de la commission avec
-voix consultative s’il n’en fait pas partie à un autre titre.
+L’auteur d’une initiative parlementaire siège au sein de la commission
+avec voix consultative s’il n’en fait pas partie à un autre titre.
+
 Consultation du
 Gouvernement
 
@@ -775,41 +808,50 @@ transmettre son avis à cette dernière.
 Contre-projet
 gouvernemental
 
-Art. 51 Si le Gouvernement présente un contre-projet, le débat d’entrée en
-matière est précédé d’un débat portant sur le choix entre l’initiative et le
+Art. 51 Si le Gouvernement présente un contre-projet, le débat d’entrée
+en matière est précédé d’un débat portant sur le choix entre l’initiative et le
 contre-projet. Ce débat donne lieu à un vote.
 SECTION 7 : Autres interventions parlementaires
 
 Forme
 
-Art. 52 1 Toute intervention écrite doit porter un titre qui résume la matière.
+Art. 52
+matière.
+
+1
+
+Toute intervention écrite doit porter un titre qui résume la
+
 2
 
-Les motions, postulats, interpellations, questions écrites et motions internes
-sont éliminés si les auteurs n’appartiennent plus au Parlement.
+Les motions, postulats, interpellations, questions écrites et motions
+internes sont éliminés si les auteurs n’appartiennent plus au Parlement.
 3
 
 En cas de nécessité, le Bureau peut prolonger les délais appliqués aux
 interventions.
-
 4
 
-Le retrait d’une intervention parlementaire est possible jusqu’au vote y relatif.
-La décision de l’auteur ne fait l’objet d’aucun débat.
+Le retrait d’une intervention parlementaire est possible jusqu’au vote y
+relatif. La décision de l’auteur ne fait l’objet d’aucun débat.
 5
 
-Seul l’un des signataires d’une intervention peut la développer au plenum.
+Seul l’un des signataires d’une intervention peut la développer au
+plenum.
+
+14
+
+171.211
 
 6
 
 Durant les vacances parlementaires, les délais de traitement des
 interventions parlementaires sont suspendus.
-
 Motion et
 postulat
 
-Art. 53 1 Motions et postulats sont déposés écrits et signés sur le bureau du
-président, qui les communique aux députés dans un délai de huit jours.
+Art. 53 1 Motions et postulats sont déposés écrits et signés sur le bureau
+du président, qui les communique aux députés dans un délai de huit jours.
 2
 
 Ils sont traités au plus tard quatre mois après avoir été déposés, à moins
@@ -823,68 +865,69 @@ figurent.
 
 Les motions et les postulats liés à un objet en délibération sont portés
 simultanément à l’ordre du jour de la séance.
-13
-
-171.211
 5
 
 Sur proposition d’un député ou du Gouvernement, le Parlement peut
 accepter une motion sous forme de postulat ou un postulat sous forme de
-motion, pour autant que l’auteur ou le député qui a développé l’intervention ait
-donné son accord, qui est définitif.
+motion, pour autant que l’auteur ou le député qui a développé l’intervention
+ait donné son accord, qui est définitif.
 6
 
 Les motions ou les postulats sont développés oralement par l’un des
-signataires. La parole est ensuite donnée au représentant du Gouvernement
-puis, sous réserve de l’alinéa 8, la discussion générale est ouverte. Celle-ci
-étant close, l’auteur de la motion ou du postulat, ou le député qui a développé
-cette intervention, ainsi que le ministre, peuvent encore s’exprimer, puis
-répliquer et dupliquer, le temps de parole de chacun étant alors limité à deux
-minutes.
+signataires. La parole est ensuite donnée au représentant du
+Gouvernement puis, sous réserve de l’alinéa 8, la discussion générale est
+ouverte. Après avoir entendu la position des groupes, l’auteur de la motion
+ou du postulat, ou le député qui a développé l'intervention, se détermine
+sur la position du Gouvernement. La discussion générale étant close,
+l’auteur de la motion ou du postulat, ou le député qui a développé cette
+intervention, ainsi que le ministre, peuvent encore s’exprimer, puis
+répliquer et dupliquer, le temps de parole de chacun étant alors limité à
+deux minutes.3)
 7
 
 La motion et le postulat déposés peuvent être simultanément développés
-par écrit. Dans ce cas, le Gouvernement répond par écrit. Le développement
-de la motion et du postulat et la réponse du Gouvernemental sont
-communiqués aux députés au plus tard dix jours avant que l’objet ne soit
-traité au Parlement.
-
+par écrit. Dans ce cas, le Gouvernement répond par écrit. Le
+développement de la motion et du postulat et la réponse du
+Gouvernemental sont communiqués aux députés au plus tard dix jours
+avant que l’objet ne soit traité au Parlement.
 8
 
 Lorsqu’une motion ou un postulat n’est pas combattu, la discussion n’est
 ouverte que sur décision du Parlement.
+
+15
+
+171.211
+
 9
 
 Lorsqu’une motion ou un postulat est susceptible de fractionnement, les
-divers points peuvent donner lieu à des votes séparés, moyennant l’accord de
-l’auteur ou du député qui a développé cette intervention.
+divers points peuvent donner lieu à des votes séparés, moyennant l’accord
+de l’auteur ou du député qui a développé cette intervention.
 10
 
 Réalisation
 
 Le Parlement se prononce après clôture de la discussion.
 
-Art. 54 1 Les motions et les postulats acceptés sont transmis, pour rapport et
-propositions, au Gouvernement qui doit statuer dans les deux ans s’il s’agit
-d’une motion et dans les douze mois s’il s’agit d’un postulat.
+Art. 54 1 Les motions et les postulats acceptés sont transmis, pour rapport
+et propositions, au Gouvernement qui doit statuer dans les deux ans s’il
+s’agit d’une motion et dans les douze mois s’il s’agit d’un postulat.
 2
 
-L’auteur d’une motion ou d’un postulat siège au sein de la commission avec
-voix consultative s’il n’en fait pas partie à un autre titre.
+L’auteur d’une motion ou d’un postulat siège au sein de la commission
+avec voix consultative s’il n’en fait pas partie à un autre titre.
 
 3
 
 Le Gouvernement dresse, dans un rapport bisannuel, l’état de réalisation
 des motions et des postulats acceptés par le Parlement. Les postulats sont
-réputés réalisés lorsque le rapport du Gouvernement est remis aux députés.
+réputés réalisés lorsque le rapport du Gouvernement est remis aux
+députés.
 Interpellation
 
 Art. 55 1 L’interpellation, écrite et signée, est déposée sur le bureau du
 président, qui la communique aux députés dans un délai de huit jours.
-
-14
-
-171.211
 2
 
 Le député développe son interpellation lors de la séance suivante.
@@ -895,8 +938,8 @@ Le Gouvernement répond immédiatement ou à la prochaine séance.
 
 4
 
-L’interpellateur déclare ensuite s’il est satisfait, partiellement satisfait ou non
-satisfait de la réponse.
+L’interpellateur déclare ensuite s’il est satisfait, partiellement satisfait ou
+non satisfait de la réponse.
 
 Question écrite
 
@@ -908,17 +951,20 @@ La discussion est ouverte si douze députés le demandent à main levée.
 
 L’interpellation ne donne lieu à aucun vote.
 
-Art. 56 1 La question écrite, signée, est adressée au président du Parlement
-qui la transmet au Gouvernement et en communique le texte aux députés
-dans un délai de dix jours.
+Art. 56 1 La question écrite, signée, est adressée au président du
+Parlement qui la transmet au Gouvernement et en communique le texte
+aux députés dans un délai de dix jours.
 2
 
 Le Gouvernement communique sa réponse, par écrit, à tous les députés,
 dans un délai de deux mois.
 3
 
-L’auteur d’une question écrite déclare ensuite s’il est satisfait, partiellement
-satisfait ou non satisfait de la réponse.
+L’auteur d’une question écrite déclare ensuite s’il est satisfait,
+partiellement satisfait ou non satisfait de la réponse.
+16
+
+171.211
 
 Question orale
 
@@ -930,41 +976,37 @@ La discussion est ouverte si douze députés le demandent à main levée.
 
 La question écrite ne donne lieu à aucun vote.
 
-Art. 57 1 Une heure est consacrée aux questions orales toutes les deux
-séances. Les députés qui désirent intervenir s’inscrivent personnellement
-auprès des scrutateurs. Ils ne peuvent poser une nouvelle question orale
-avant que tous les autres députés inscrits se soient exprimés.
+Art. 57 1 Une heure est consacrée aux questions orales à chaque séance.
+Au plus tôt une demi-heure avant l'ouverture de la séance, Les députés qui
+désirent intervenir s’inscrivent personnellement. Ils peuvent poser une
+nouvelle question orale après que tous les autres députés inscrits se sont
+exprimés.3)
 2
 
 Le député dispose de deux minutes pour poser sa question, après quoi le
-Gouvernement y répond sur-le-champ durant quatre minutes au maximum. La
-discussion n’est pas ouverte.
+Gouvernement y répond sur-le-champ durant quatre minutes au maximum.
+La discussion n’est pas ouverte.
 3
 
-L’auteur d’une question orale déclare ensuite s’il est satisfait, partiellement
-satisfait ou non satisfait de la réponse.
-
+L’auteur d’une question orale déclare ensuite s’il est satisfait,
+partiellement satisfait ou non satisfait de la réponse.
 4
-
-La question orale ne donne lieu à aucun vote.
-
-15
-
-171.211
 
 Résolution
 
-Art. 58 1 La résolution, signée par quinze députés, est remise au président en
-cours de séance.
+La question orale ne donne lieu à aucun vote.
+
+Art. 58 1 La résolution, signée par quinze députés, est remise au président
+en cours de séance.
 2
 
-Le texte en est communiqué immédiatement, par écrit, à tous les députés.
-
+Le texte en est communiqué immédiatement, par écrit, à tous les
+députés.
 3
 
-Le projet de résolution est développé et discuté lors de la séance, à moins
-que l’auteur n’accepte qu’il soit traité au cours de la séance suivante.
-
+Le projet de résolution est développé et discuté lors de la séance, à
+moins que l’auteur n’accepte qu’il soit traité au cours de la séance
+suivante.
 4
 
 Motion interne
@@ -972,50 +1014,53 @@ Motion interne
 La résolution est adoptée si elle recueille trente et une voix.
 
 Art. 59 1 La procédure relative aux motions et aux postulats est applicable
-par analogie à la motion interne. Le Gouvernement ne se prononce pas mais
-peut participer à la discussion.
+par analogie à la motion interne. Le Gouvernement ne se prononce pas
+mais peut participer à la discussion.
 2
 
-La motion interne acceptée est transmise, pour rapport et propositions, au
-Bureau ou à une commission qui doit statuer dans les deux ans.
+La motion interne acceptée est transmise, pour rapport et propositions,
+au Bureau ou à une commission qui doit statuer dans les deux ans.
 3
 
 Lorsque le Parlement veut exercer ses compétences en matière fédérale,
 prévues à l’article 84, lettres o et p, de la Constitution cantonale2), il adopte
 une motion interne.
+17
+
+171.211
+
 SECTION 8 : Votes
 Mise aux voix
 
-Art. 60 1 Le président soumet au Parlement l’ordre dans lequel les questions
-sont mises aux voix.
+Art. 60 1 Le président soumet au Parlement l’ordre dans lequel les
+questions sont mises aux voix.
 2
 
 Ordre des votes
 
 S’il surgit une contestation, le Parlement décide.
 
-Art. 61 1 Les sous-amendements sont mis aux voix avant les amendements
-et ceux-ci avant la proposition principale. Le texte adopté en première lecture
-tient lieu de proposition principale pour la seconde lecture. S’il y a plus de
-deux propositions principales, elles sont mises aux voix ensemble et chaque
-député ne peut voter que pour l’une d’entre elles. Si aucune n’atteint la
-majorité absolue, celle qui a obtenu le moins de voix est éliminée. En cas
-d’égalité, le président décide de la proposition à éliminer.
+1
+Art. 61
+Les sous-amendements sont mis aux voix avant les
+amendements et ceux-ci avant la proposition principale. Le texte adopté en
+première lecture tient lieu de proposition principale pour la seconde lecture.
+S’il y a plus de deux propositions principales, elles sont mises aux voix
+ensemble et chaque député ne peut voter que pour l’une d’entre elles. Si
+aucune n’atteint la majorité absolue, celle qui a obtenu le moins de voix est
+éliminée. En cas d’égalité, le président décide de la proposition à éliminer.
 2
 
 On continue à voter sur les propositions restantes jusqu’à ce que l’une
 d’elles obtienne la majorité absolue. Lorsqu’un objet est susceptible de
-fractionnement, on procède à des votes séparés si la demande en est faite.
-
-16
-
-171.211
+fractionnement, on procède à des votes séparés si la demande en est
+faite.
 
 Vote final
 
 Art. 62 Lorsqu’aucune proposition n’est faite et que la discussion n’est pas
-demandée lors de la deuxième lecture, le Parlement procède immédiatement
-au vote final.
+demandée lors de la deuxième lecture, le Parlement procède
+immédiatement au vote final.
 
 Mode de vote
 
@@ -1032,14 +1077,19 @@ Le vote a lieu au scrutin secret si quinze députés présents en font la
 demande.
 4
 
-Lorsque le vote par appel nominal et le scrutin secret sont demandés pour
-un même objet, le Parlement choisit le mode de vote au scrutin secret.
+Lorsque le vote par appel nominal et le scrutin secret sont demandés
+pour un même objet, le Parlement choisit le mode de vote au scrutin
+secret.
+
+18
+
+171.211
+
 5
 
 En ce qui concerne les recours en grâce, le vote a lieu au scrutin secret
 lorsque le Parlement est saisi de propositions divergentes. L’entrée en
 matière n’est pas sanctionnée par un vote.
-
 6
 
 Le vote a lieu au scrutin secret pour lever l’immunité d’un parlementaire.
@@ -1048,63 +1098,61 @@ Vote du
 président
 a) au Parlement
 
-Art. 64 1 Lors des votes à main levée, le président ne vote que s’il y a égalité
-des voix.
+Art. 64 1 Lors des votes à main levée, le président ne vote que s’il y a
+égalité des voix.
 2
 
-Dans les votes au scrutin secret ou par appel nominal, une proposition est
-réputée rejetée en cas d’égalité des voix.
+Dans les votes au scrutin secret ou par appel nominal, une proposition
+est réputée rejetée en cas d’égalité des voix.
 b) au Bureau
 et dans les
 commissions
 
-Art. 65 Au sein du Bureau et des commissions, le président vote et, en cas
-d’égalité, tranche.
+Art. 65 Au sein du Bureau et des commissions, le président vote et, en
+cas d’égalité, tranche.
 SECTION 9 : Elections
 
 Procédure
 
 Art. 66 1 Les bulletins de vote sont déposés ensemble dans l’urne. Ils sont
 détruits après la séance.
-
-17
-
-171.211
-
 2
 
-Si le nombre des bulletins rentrés excède celui des bulletins délivrés, le tour
-de scrutin est annulé et répété.
+Si le nombre des bulletins rentrés excède celui des bulletins délivrés, le
+tour de scrutin est annulé et répété.
 3
 
-Pour le calcul de la majorité, il n’est tenu compte ni des bulletins blancs, ni
-des bulletins nuls.
-
+Pour le calcul de la majorité, il n’est tenu compte ni des bulletins blancs,
+ni des bulletins nuls.
 4
 
-Si le nombre des candidats ayant obtenu la majorité absolue dépasse celui
-des sièges à repourvoir, les candidats qui ont recueilli le moins de voix sont
-éliminés.
+Si le nombre des candidats ayant obtenu la majorité absolue dépasse
+celui des sièges à repourvoir, les candidats qui ont recueilli le moins de
+voix sont éliminés.
 5
 
-Les deux premiers tours de scrutin sont libres. Dès le troisième tour, seules
-demeurent éligibles les personnes ayant obtenu au moins une voix lors d’un
-des tours précédents. A chaque tour, le candidat qui a obtenu le moins de
-voix est éliminé. Si plusieurs candidats recueillent le même nombre de voix,
-un scrutin de ballottage détermine lequel d’entre eux doit être éliminé. Dès le
-quatrième tour, l’élection a lieu à la majorité relative.
+Les deux premiers tours de scrutin sont libres. Dès le troisième tour,
+seules demeurent éligibles les personnes ayant obtenu au moins une voix
+lors d’un des tours précédents. A chaque tour, le candidat qui a obtenu le
+moins de voix est éliminé. Si plusieurs candidats recueillent le même
+nombre de voix, un scrutin de ballottage détermine lequel d’entre eux doit
+être éliminé. Dès le quatrième tour, l’élection a lieu à la majorité relative.
 6
 
-Si, lors de ce scrutin de ballottage, les deux candidats obtiennent le même
-nombre de suffrages, le sort décide.
+Si, lors de ce scrutin de ballottage, les deux candidats obtiennent le
+même nombre de suffrages, le sort décide.
+
+19
+
+171.211
 7
 
-Lorsque le nombre de candidats présentés en vue de la constitution d’une
-commission permanente est égal à celui des sièges à pourvoir, l’élection est
-tacite. Elle l’est également pour les élections des membres et des suppléants
-de la commission des recours en matière d’impôts, des membres de la
-commission de la protection des données, des membres de la commission du
-fonds de péréquation et des jurés fédéraux.
+Lorsque le nombre de candidats présentés en vue de la constitution
+d’une commission permanente est égal à celui des sièges à pourvoir,
+l’élection est tacite. Elle l’est également pour les élections des membres et
+des suppléants de la commission des recours en matière d’impôts, des
+membres de la commission de la protection des données à caractère
+personnel et des membres de la commission du fonds de péréquation.3)
 SECTION 10 : Dispositions finales
 Revision
 
@@ -1114,10 +1162,6 @@ règlement.
 Abrogation
 
 Art. 68 Le règlement du Parlement du 26 avril 1979 est abrogé.
-
-18
-
-171.211
 
 Entrée en
 vigueur
@@ -1132,105 +1176,114 @@ Le vice-chancelier : Jean-Claude Montavon
 
 1)
 2)
+3)
+
+4)
 
 RSJU 171.21
 RSJU 101
-
-19
-
-171.211
-TABLE DES MATIERES
-Article
-SECTION 1 : Séance constitutive
-Ouverture de la législature ................................................................................................. 1
-Validation des élections...................................................................................................... 2
-Appel .................................................................................................................................. 3
-Promesse solennelle .......................................................................................................... 4
-Discours inaugural.............................................................................................................. 5
-Election du président, des vice-présidents et des scrutateurs............................................ 6
-SECTION 2 : Séance plénière (plenum)
-Envoi de la convocation ..................................................................................................... 7
-Séances ............................................................................................................................. 8
-Feuille de présence ............................................................................................................ 9
-Quorum .............................................................................................................................. 9
-Observateurs.................................................................................................................... 10
-Observateurs du Jura méridional ..................................................................................... 11
-Public ............................................................................................................................... 12
-Scrutateurs ....................................................................................................................... 13
-Procès-verbal ................................................................................................................... 14
-Enregistrement et publication des débats ........................................................................ 15
-SECTION 3 : Débats
-Introduction des objets à traiter ........................................................................................ 16
-Forme de la discussion .................................................................................................... 17
-Orateurs ........................................................................................................................... 18
-Ordre de la discussion...................................................................................................... 19
-Durée des exposés .......................................................................................................... 20
-Participation du président................................................................................................. 21
-Propositions ..................................................................................................................... 22
-Motion d’ordre .................................................................................................................. 23
-Clôture de la discussion ................................................................................................... 24
-Interruption de séance...................................................................................................... 26
-Réouverture de la discussion ........................................................................................... 26
-Programme de législature ................................................................................................ 27
-Programme de développement économique.................................................................... 28
-Rapports annuels ............................................................................................................. 29
-Autres rapports................................................................................................................. 30
-Consultations fédérales.................................................................................................... 31
+Nouvelle teneur selon le ch. l du règlement du 13 décembre 2006, en vigueur depuis le
+1er mars 2007
+Introduit par le ch. l du règlement du 13 décembre 2006, en vigueur depuis le 1er mars
+2007
 
 20
 
 171.211
+
+TABLE DES MATIERES
 Article
-SECTION 4 : Bureau
-Compétences................................................................................................................... 32
-SECTION 5 : Commissions
-Organisation..................................................................................................................... 33
-Répartition des sièges ..................................................................................................... 34
-Droits des commissions ................................................................................................... 35
-Délégation d’affaires ........................................................................................................ 36
-Commissions permanentes.............................................................................................. 37
-Commission de gestion et des finances........................................................................... 38
-Commission de l’environnement et de l’équipement........................................................ 39
-Commission de la justice et des pétitions ........................................................................ 40
-Commission de la coopération et de la réunification........................................................ 41
-Commission de l’économie .............................................................................................. 42
-Commission de la santé................................................................................................... 43
-Commission de l’éducation et de la formation.................................................................. 44
-Commissions spéciales ................................................................................................... 45
-Commission de rédaction ................................................................................................ 46
-Commission d’enquête .................................................................................................... 47
-SECTION 6 : Initiative parlementaire
-Forme .............................................................................................................................. 48
-Commission ..................................................................................................................... 49
-Consultation du Gouvernement ....................................................................................... 50
-Contre-projet gouvernemental ......................................................................................... 51
-SECTION 7 : Autres interventions parlementaires
-Forme .............................................................................................................................. 52
-Motion et postulat............................................................................................................. 53
-Réalisation ....................................................................................................................... 54
-Interpellation .................................................................................................................... 55
-Question écrite................................................................................................................. 56
-Question orale.................................................................................................................. 57
-Résolution ........................................................................................................................ 58
-Motion interne .................................................................................................................. 59
-SECTION 8 : Votes
-Mise aux voix ................................................................................................................... 60
-Ordre des votes ............................................................................................................... 61
+SECTION 1 : Séance constitutive
+Ouverture de la législature............................................................................................. 1
+Validation des élections ................................................................................................. 2
+Appel ............................................................................................................................. 3
+Promesse solennelle ..................................................................................................... 4
+Discours inaugural ......................................................................................................... 5
+Election du président, des vice-présidents et des scrutateurs ....................................... 6
+SECTION 2 : Séance plénière (plenum)
+Envoi de la convocation ..................................................................................................... 7
+Séances ............................................................................................................................. 8
+Feuille de présence............................................................................................................ 9
+Quorum .............................................................................................................................. 9
+Hôtes du Parlement ......................................................................................................... 10
+Observateurs ................................................................................................................... 11
+Public ............................................................................................................................... 12
+Scrutateurs....................................................................................................................... 13
+Procès-verbal................................................................................................................... 14
+Enregistrement et publication des débats ........................................................................ 15
+SECTION 3 : Débats
+Introduction des objets à traiter.................................................................................... 16
+Forme de la discussion................................................................................................ 17
+Orateurs....................................................................................................................... 18
+Ordre de la discussion ................................................................................................. 19
+Durée des exposés...................................................................................................... 20
+Participation du président ............................................................................................ 21
+Propositions ................................................................................................................. 22
+Motion d’ordre.............................................................................................................. 23
+Clôture de la discussion............................................................................................... 24
+Interruption de séance ................................................................................................. 26
+Réouverture de la discussion....................................................................................... 26
+Programme de législature............................................................................................ 27
+Programme de développement économique ............................................................... 28
+Rapports annuels......................................................................................................... 29
+Autres rapports ............................................................................................................ 30
+Consultations fédérales ............................................................................................... 31
 
 21
 
 171.211
+
 Article
-Vote final .......................................................................................................................... 62
-Mode de vote.................................................................................................................... 63
-Vote du président
-a) au Parlement................................................................................................................ 64
-b) au Bureau et dans les commissions............................................................................. 65
-SECTION 9 : Elections
-Procédure......................................................................................................................... 66
-SECTION 10 : Dispositions finales
-Revision ........................................................................................................................... 67
-Abrogation ........................................................................................................................ 68
-Entrée en vigueur ............................................................................................................. 69
+SECTION 4 : Bureau
+Compétences ............................................................................................................... 32
+SECTION 5 : Commissions
+Organisation................................................................................................................. 33
+Répartition des sièges.................................................................................................. 34
+Droits des commissions ............................................................................................... 35
+Délégation d’affaires .................................................................................................... 36
+Commissions permanentes.......................................................................................... 37
+Commission de gestion et des finances....................................................................... 38
+Commission de l’environnement et de l’équipement .................................................... 39
+Commission de la justice ............................................................................................. 40
+Commission des affaires extérieures et de la réunification .......................................... 41
+Commission de l’économie .......................................................................................... 42
+Commission de la santé............................................................................................... 43
+Commission de la formation......................................................................................... 44
+Commissions spéciales................................................................................................ 45
+Commission de rédaction............................................................................................. 46
+Commission d’enquête................................................................................................. 47
+SECTION 6 : Initiative parlementaire
+Forme........................................................................................................................... 48
+Commission ................................................................................................................. 49
+Consultation du Gouvernement ................................................................................... 50
+Contre-projet gouvernemental...................................................................................... 51
+SECTION 7 : Autres interventions parlementaires
+Forme........................................................................................................................... 52
+Motion et postulat......................................................................................................... 53
+Réalisation ................................................................................................................... 54
+Interpellation ................................................................................................................ 55
+Question écrite ............................................................................................................. 56
+Question orale.............................................................................................................. 57
+Résolution .................................................................................................................... 58
+Motion interne .............................................................................................................. 59
+SECTION 8 : Votes
+Mise aux voix ............................................................................................................... 60
 
 22
+
+171.211
+Article
+Ordre des votes ........................................................................................................... 61
+Vote final...................................................................................................................... 62
+Mode de vote ............................................................................................................... 63
+Vote du président
+a) au Parlement ........................................................................................................... 64
+b) au Bureau et dans les commissions ........................................................................ 65
+SECTION 9 : Elections
+Procédure .................................................................................................................... 66
+SECTION 10 : Dispositions finales
+Revision ....................................................................................................................... 67
+Abrogation ................................................................................................................... 68
+Entrée en vigueur ........................................................................................................ 69
+
+23
