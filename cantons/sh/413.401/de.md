@@ -1,21 +1,24 @@
 ---
 jurisdiction: "SH"
 number: "413.401"
-title: "Verordnung des Erziehungsrates über Aufnahme, Zeugnisse und Promotion sowie die Diplomprüfung der Schüler der Diplommittelschule (DMS)"
+title: "Verordnung des Erziehungsrates über Aufnahme, Zeugnisse und Promotion der Schülerinnen und Schüler der Fachmittelschule sowie über den Abschluss mit Fachmittelschulausweis oder mit Fachmaturität"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/73524/de"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/73526/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14552"
 format: "pdf"
 ---
 
 Verordnung des Erziehungsrates
-über Aufnahme, Zeugnisse und Promotion sowie die Diplomprüfung der Schüler der
-Diplommittelschule (DMS)
-vom 22. Mai 2002
+über Aufnahme, Zeugnisse und
+Promotion der Schülerinnen und
+Schüler der Fachmittelschule
+sowie über den Abschluss mit Fachmittelschulausweis oder mit Fachmaturität (FMS-Verordnung)
+vom 24. Januar 2007
 
-Der Erziehungsrat des Kantons Schaffhausen
-gestützt auf §§ 17 Abs. 2, 20 und 54 Abs. 1 lit.a des Schuldekrets vom 27. April 1981
+Der Erziehungsrat des Kantons Schaffhausen,
+gestützt auf Art. 46 Abs. 3 des Schulgesetzes vom 27. April 1981 sowie § 17 Abs. 2, § 20 und § 54 Abs. 1 lit. a des Schuldekretes vom 27. April
+1981,
 verordnet:
 
 I.
@@ -26,63 +29,63 @@ A.
 
 Allgemeine Bestimmungen
 
-§ 1
-Aufnahme-prüfung
+§1
+Aufnahmeprüfung
 
-Die Aufnahme der Schülerinnen und Schüler erfolgt nur auf Beginn eines neuen Schuljahres. Alle angemeldeten Schüler müssen eine
-Aufnahmeprüfung absolvieren. Vorbehalten bleiben Aufnahmen gemäss § 5 und § 19.
-§ 2
+Die Aufnahme der Schülerinnen und Schüler erfolgt nur auf Beginn eines neuen Schuljahres. Alle angemeldeten Schülerinnen und Schüler
+müssen eine Aufnahmeprüfung absolvieren. Vorbehalten bleiben Aufnahmen gemäss § 5 und § 19.
+§2
 Anmeldung
 1 Die Anmeldung zur Aufnahmeprüfung muss die Noten des letzten Zeugnisses in den Prüfungsfächern enthalten, ergänzt mit einer
 
-umfassenden Beurteilung der Eignung der Schülerinnen und Schüler für die Diplommittelschule sowie einer begründeten Stellungnahme
+umfassenden Beurteilung der Eignung der Schülerinnen und Schüler für die Fachmittelschule sowie einer begründeten Stellungnahme
 ("empfohlen" oder "nicht empfohlen") des Klassenlehrers oder der Klassenlehrerin. Die Meinung der anderen Fachlehrkräfte muss darin
 einbezogen sein.
 2 Nur in besonderen Fällen darf eine Schülerin oder ein Schüler als "noch nicht beurteilbar" qualifiziert werden.
 
-§ 3
+§3
 Alter
 
 Schülerinnen und Schüler, die mehr als zwei Jahre älter sind als diejenigen des entsprechenden Schülerjahrganges, werden nur mit Zustimmung
-der Schulleitung zur Aufnahmeprüfung zugelassen (§ 17 Abs. 2 Schuldekret). Sie müssen ihrer Anmeldung ein begründetes Gesuch beilegen.
-§ 4
-Aufnahmeprü-fungskonferenz
+der Schulleitung zur Aufnahmeprüfung zugelassen. Sie müssen ihrer Anmeldung ein begründetes Gesuch beilegen.
+§4
+Aufnahmeprüfungskonferenz
 1 Alle prüfenden Lehrkräfte bilden die Aufnahmeprüfungskonferenz. Diese entscheidet über die Aufnahme.
-2 Jede Kandidatin, jeder Kandidat muss durch eine Lehrkraft der bisherigen Schule (wenn möglich durch den Klassenlehrer oder die
+2 Jede Kandidatin bzw. jeder Kandidat muss durch eine Lehrkraft der bisherigen Schule (wenn möglich durch den Klassenlehrer oder die
 
 Klassenlehrerin) vertreten sein. Sie nimmt mit beratender Stimme und Antragsrecht an den Verhandlungen teil.
-§ 5
-Übertritt aus anderen Diplom-mittelschulen
-1 Schülerinnen und Schüler aus von der Erziehungsdirektorenkonferenz anerkannten Diplommittelschulen können prüfungsfrei eintreten. Sie
+§5
+Übertritt aus anderen Fachmittelschulen
+1 Schülerinnen und Schüler aus von der Erziehungsdirektorenkonferenz anerkannten Fachmittelschulen können prüfungsfrei eintreten. Sie
 
 werden in dem Promotionsstatus übernommen, welchen sie an der früheren Schule inne hatten.
-2 Der Übertritt muss spätestens zu Beginn der 3. Klasse erfolgen. Über Ausnahmefälle entscheidet die Rektoratskommission.
-3 Die genauen Übertrittsbedingungen werden von der Rektoratskommission festgelegt.
+2 Der Übertritt muss spätestens zu Beginn der 3. Klasse erfolgen. Über Ausnahmefälle entscheidet die Schulleitung.
+3 Die genauen Übertrittsbedingungen werden von der Schulleitung festgelegt.
 
-§ 6
+§6
 Austritt
 
-Eine Schülerin bzw. ein Schüler kann, gestützt auf eine schriftliche Mitteilung eines Inhabers der elterlichen Sorge bzw. der mündigen Schülerin
-oder des mündigen Schülers, jederzeit aus der Schule austreten. Besondere Austrittszeugnisse werden nicht ausgestellt.
+Eine Schülerin bzw. ein Schüler kann, gestützt auf eine schriftliche Mitteilung einer Inhaberin oder eines Inhabers der elterlichen Sorge bzw. der
+mündigen Schülerin oder des mündigen Schülers, jederzeit aus der Schule austreten. Besondere Austrittszeugnisse werden nicht ausgestellt.
 
 B.
 
 Aufnahme in die erste Klasse
 
-§ 7
-Voraus-setzungen
-1 Voraussetzung für den Eintritt in die erste Klasse ist die erfolgreiche Absolvierung der 3. Klasse der Sekundarschule oder eine entsprechende
+§7
+Voraussetzungen
 
+Voraussetzung für den Eintritt in die erste Klasse ist die erfolgreiche Absolvierung der 3. Klasse der Sekundarschule oder eine gleichwertige
 Schulbildung.
-§ 8
+§8
 Prüfungsfächer
 1 Die Prüfungsfächer sind Deutsch, Französisch und Mathematik.
 2 Es wird schriftlich geprüft.
 
-§ 9
+§9
 Prüfungsstoff
 1 Die Prüfung erstreckt sich auf den Stoff der ersten bis dritten Klasse der Sekundarschule.
-2 Über die genaue Abgrenzung des Prüfungsstoffes verständigt sich die Kantonsschule mit der Sekundarschule.
+2 Die genaue Abgrenzung des Prüfungsstoffes legt die Kantonsschule in Absprache mit der Sekundarschule fest.
 
 § 10
 Vorbereitung und Durchführung
@@ -91,20 +94,20 @@ Die Prüfung wird von der Kantonsschule durchgeführt. Zur Vorbereitung der Prü
 beigezogen.
 § 11
 Aufnahme
-1 Provisorische Aufnahme erfolgt, wenn die Notensumme der Prüfungsfächer mindestens 12 beträgt
-2 Bei Prüfungsversagen erfolgt die provisorische Aufnahme durch Beschluss der Prüfungskonferenz auf Antrag der Klassenlehrerin oder des
+1 Provisorische Aufnahme erfolgt, wenn die Notensumme der Prüfungsfächer mindestens 12 beträgt.
+2 Bei Prüfungsversagen erfolgt die provisorische Aufnahme durch Beschluss der Aufnahmeprüfungskonferenz auf Antrag der Klassenlehrerin
 
-Klassenlehrers. Das Antragsrecht besteht nur, wenn die Schülerin oder der Schüler auf dem Anmeldeblatt empfohlen oder mit zureichender
-Begründung als nicht beurteilbar qualifiziert worden ist. Auf dem Anmeldeblatt empfohlen werden sollen nur Schülerinnen und Schüler, welche
-der Klassenlehrer oder die Klassenlehrerin aufgrund ihrer bisherigen Leistungen für die DMS geeignet hält.
+oder des Klassenlehrers. Das Antragsrecht besteht nur, wenn die Schülerin oder der Schüler auf dem Anmeldeblatt empfohlen oder mit
+zureichender Begründung als nicht beurteilbar qualifiziert worden ist. Auf dem Anmeldeblatt empfohlen werden sollen nur Schülerinnen und
+Schüler, welche der Klassenlehrer oder die Klassenlehrerin aufgrund ihrer bisherigen Leistungen für die Fachmittelschule geeignet hält.
 § 12
 Probezeit
-1 Die Probezeit dauert ein Semester. Die Promotionskonferenz entscheidet über die definitive Aufnahme oder Abweisung nach den ordentlichen
+1 Die Probezeit dauert ein Semester. Die Promotionskonferenz entscheidet über die definitive Aufnahme oder Abweisung nach den
 
 Promotionsbestimmungen.
 2 In Berücksichtigung ausserordentlicher Umstände kann die Promotionskonferenz die Probezeit für einzelne Schülerinnen und Schüler, welche
 
-die Promotionsbedingungen nicht erfüllen, ausnahmsweise um ein Semester verlängern.
+die Promotionsbedingungen nicht erfüllen, um ein Semester verlängern.
 3 Bei Nichterfüllung der Promotionsbestimmungen nach verlängertem Provisorium kann die 1. Klasse nicht wiederholt werden.
 
 C.
@@ -112,18 +115,18 @@ C.
 Aufnahme in die zweite Klasse
 
 § 13
-Voraus-setzungen
+Voraussetzungen
 
-Bei entsprechender Vorbildung kann eine Aufnahmeprüfung in die 2. Klasse der Diplommittelschule abgelegt werden. Die Prüfung findet zur
-gleichen Zeit statt wie die Aufnahmeprüfung in die 1. Klasse
+Bei entsprechender Vorbildung kann eine Aufnahmeprüfung in die 2. Klasse der Fachmittelschule abgelegt werden. Die Prüfung findet zur
+gleichen Zeit statt wie die Aufnahmeprüfung in die 1. Klasse.
 § 14
 Prüfungsfächer und Prüfungsstoff
 1 Die Aufnahmeprüfung erstreckt sich auf die Promotionsfächer der ersten Klasse. Verlangt wird die Beherrschung des Lehrstoffes der ersten
 
-Klasse der Diplommittelschule.
-2 In Deutsch, der 2. Landessprache (Französisch) und der 3. Sprache (Englisch) und Mathematik wird schriftlich geprüft; in den übrigen Fächern
-kann schriftlich oder mündlich geprüft werden. 2)
+Klasse der Fachmittelschule.
+2 In Deutsch, der 2. Landesprache (Französisch) und der 3. Sprache (Englisch) und Mathematik wird schriftlich geprüft; in den übrigen Fächern
 
+kann schriftlich oder mündlich geprüft werden.
 § 15
 Vorbereitung und Durchführung
 
@@ -139,104 +142,108 @@ nur erfolgen, wenn eine erfolgreiche Nacharbeit im Laufe eines Semesters möglic
 § 17
 Provisorium
 
-Das Provisorium dauert ein Semester. Die Promotionskonferenz entscheidet nach den ordentlichen Promotionsbestimmungen über definitive
-Aufnahme oder Remotion der Schülerin oder des Schülers.
-
-D.
-
-Hospitantinnen und Hospitanten
-
-§ 18
-Hospitantinnen und Hospitanten
-1 Die Aufsichtskommission kann Schülerinnen und Schülern die Aufnahme als Hospitantin bzw. Hospitant ermöglichen (§ 18 Abs. 1
-
-Schuldekret).
-2 Die Hospitantinnen und Hospitanten sind der Schulordnung unterstellt, nicht aber der Promotionsordnung; sie erhalten keine Schulzeugnisse.
+Das Provisorium dauert ein Semester. Die Promotionskonferenz entscheidet nach den Promotionsbestimmungen über die definitive Aufnahme
+oder Remotion der Schülerin oder des Schülers.
 
 II.
 
 Übertritt innerhalb der Kantonsschule
 
-§ 19
+§ 18
 Übertritt aus der Maturitätsschule
-1 Der Übertritt aus der Maturitätsabteilung an die Diplommittelschule muss bis spätestens zu Beginn der 3. Klasse erfolgen.
-2 Die Rektoratskommission legt die Übertrittsbedingungen fest und entscheidet über den Übertritt.
+1 Der Übertritt aus der Maturitätsabteilung an die Fachmittelschule muss bis spätestens zu Beginn der 3. Klasse erfolgen.
+2 Die Schulleitung legt die Übertrittsbedingungen fest und entscheidet über den Übertritt.
 
-§ 20
+§ 19
 Wechsel des Berufsfeldes
-1 Der Wechsel des Berufsfeldes ist spätestens auf Beginn der 3. Klasse auf begründeten Antrag an die DMS-Leitung möglich.
+1 Der Wechsel des Berufsfeldes ist auf begründeten Antrag an die FMS-Leitung möglich.
 2 Schülerinnen und Schüler, welche auf der gleichen Stufe in ein anderes Berufsfeld übertreten möchten, müssen in denjenigen
 
-Promotionsfächern des künftigen Berufsfeldes, welche sie im Verlauf der 2. Klasse nicht besucht haben, eine Prüfung ablegen. Für das Bestehen
-der Prüfung muss die Durchschnittsnote 4 erreicht werden.
+Promotionsfächern des künftigen Berufsfeldes, welche sie nicht besucht haben, eine Prüfung ablegen. Für das Bestehen der Prüfung muss die
+Durchschnittsnote 4 erreicht werden.
 3 Wurden die betroffenen Fächer im Rahmen des Wahlfachunterrichts weiter besucht, entfällt die Prüfung.
 
-§ 21
+§ 20
 Fächerwechsel
 
-Über den Wechsel der Wahl- bzw. Pflichtwahlfächer entscheidet die DMS-Leitung.
+Über den Wechsel der Wahl- bzw. Pflichtwahlfächer entscheidet die FMS-Leitung.
 
 III.
 
 Zeugnisse und Promotion
 
-§ 22
+§ 21
 Zeugnisse,
 Noten
 1 Am Ende der Probezeit und am Ende jedes Schuljahres wird ein Zeugnis ausgestellt. Für die Zeugnisse der 2. und 3. Klasse werden die
 
 erbrachten Leistungen des ganzen Schuljahres berücksichtigt. Schülerinnen und Schüler, die am Ende der 1. Klasse nur provisorisch promoviert
-werden konnten, erhalten auch in der Mitte der 2. Klasse ein Zeugnis.
+werden konnten, erhalten auch nach dem 1. Semester der 2. Klasse ein Zeugnis.
 2 Die Leistungen werden in ganzen und halben Noten ausgedrückt. 6 ist die höchste und 1 die tiefste Note. Noten unter 4 stehen für
 
 ungenügende Leistungen.
-§ 23
-Promotions-fächer
+§ 22
+Promotionsfächer
 
 Die Promotionsfächer sind:
 1.
 
 in der 1. Klasse: Deutsch, Französisch, Englisch, Geschichte, Geographie, Wirtschaft und Recht, Mathematik, Biologie, Chemie, Physik,
-Bildnerisches Gestalten, Musik, Sport inkl. Gymnastik und Tanz. 2)
+Bildnerisches Gestalten, Musik, Sport inkl. Gymnastik und Tanz.
 
-2. in der 2. Klasse:
+2.
+
+in der 2. Klasse:
 a)
 
 unabhängig vom Berufsfeld: Deutsch, Französisch, Englisch, Geschichte, Staatskunde, Geographie, Psychologie/Pädagogik,
-Mathematik, Biologie, Sport inkl. Gymnastik und Tanz; 2)
+Mathematik, Biologie, Sport inkl. Gymnastik und Tanz;
 
-b) Berufsfeld Gesundheit: Chemie, Physik, Bildnerisches Gestalten oder Musik;
-c) Berufsfeld Erziehung: Chemie oder Physik, Bildnerisches Gestalten, Musik;
-d) Berufsfeld Soziales: Chemie oder Physik, Bildnerisches Gestalten oder Musik, Wirtschaft und Recht.
-3. in der 3. Klasse:
-a) unabhängig vom Berufsfeld: Deutsch, Französisch, Englisch, Mathematik, Sport inkl. Gymnastik und Tanz; 2)
-b) Berufsfeld Gesundheit: Geschichte oder Geographie oder Rechtskunde, Philosophie/Ethik, Biologie, Chemie, Bildnerisches Gestalten
-oder Musik;
+b) Berufsfeld Gesundheit/Naturwissenschaften: Chemie, Physik, Bildnerisches Gestalten oder Musik;
 c)
 
-Berufsfeld Erziehung: Geschichte oder Geographie oder Rechtskunde, Chemie oder Physik, Bildnerisches Gestalten, Musik und
-Instrument (Instrument nur bei Schwerpunkt Musik), ein Wahlfach;
+Berufsfeld Pädagogik/Kommunikation: Chemie oder Physik, Bildnerisches Gestalten, Musik und Instrument (Instrument nur bei
+Schwerpunkt Musik);
 
-d) Berufsfeld Soziales: Geschichte oder Geographie, Chemie oder Physik, Bildnerisches Gestalten oder Musik, Wirtschaft und Recht,
+d) Berufsfeld Soziales: Chemie oder Physik, Bildnerisches Gestalten oder Musik, Wirtschaft und Recht.
+3.
 
-Philosophie/Ethik.
-§ 24
-Promotions-bedingungen
+in der 3. Klasse:
+a) unabhängig vom Berufsfeld: Deutsch, Französisch, Englisch, Mathematik, Sport inkl. Gymnastik und Tanz;
+b) Berufsfeld Gesundheit/Naturwissenschaften: Geschichte oder Geographie oder Rechtskunde, Philosophie und Ethik, zwei Fächer aus
+Biologie, Chemie und Physik, Bildnerisches Gestalten oder Musik;
+c)
 
-Eine Schülerin oder ein Schüler der Diplommittelschule wird definitiv promoviert, wenn
+Berufsfeld Pädagogik/Kommunikation: Geschichte oder Geographie oder Rechtskunde, Biologie oder Chemie oder Physik,
+Bildnerisches Gestalten, Musik und Instrument (Instrument nur bei Schwerpunkt Musik), Kommunikation und Medien;
+
+d) Berufsfeld Soziales: Geschichte oder Geographie, Biologie oder Chemie oder Physik, Bildnerisches Gestalten oder Musik, Wirtschaft
+und Recht, Philosophie und Ethik.
+§ 23
+
+Promotionsbedingungen
+
+Eine Schülerin oder ein Schüler der Fachmittelschule wird definitiv promoviert, wenn
 a) in den Promotionsfächern die Durchschnittsnote 4 erreicht und
-b) nicht mehr als drei Noten unter 4 erteilt wurden.
-§ 25
+b)
+
+nicht mehr als drei Noten unter 4 erteilt wurden und
+
+c)
+
+die Summe der Notenabweichungen von 4 nach unten nicht mehr als 2 Punkte beträgt.
+
+§ 24
 Promotion, Remotion
 1 Die Promotion erfolgt aufgrund der Zeugnisnoten in den Promotionsfächern durch Beschluss der Promotionskonferenz.
-2 Die definitive Promotion erfolgt, wenn die Zeugnisnoten den ordentlichen Promotionsbedingungen genügen. Sind die Bedingungen für die
+2 Die definitive Promotion erfolgt, wenn die Zeugnisnoten den Promotionsbedingungen genügen. Sind die Bedingungen für die definitive
 
-definitive Promotion gemäss § 24 nicht erfüllt, wird am Ende der 1. Klasse für die Dauer eines Semesters ein Provisorium verfügt. Genügen die
+Promotion gemäss § 24 nicht erfüllt, wird am Ende der 1. Klasse für die Dauer eines Semesters ein Provisorium verfügt. Genügen die
 Leistungen auch nach Ablauf dieses Semesters nicht, erfolgt die Remotion.
-3 Am Ende der 2. Klasse kann aufgrund der ordentlichen Promotionsbedingungen nur eine definitive Promotion oder eine Remotion erfolgen.
+3 Am Ende der 2. Klasse kann aufgrund der Promotionsbedingungen nur eine definitive Promotion oder eine Remotion erfolgen.
 4 Das Zeugnis am Ende der 3. Klasse hat keine Promotionswirkung.
 
-§ 26
+§ 25
 Zwischenbericht
 1 Die Leistungen der provisorisch promovierten Schülerinnen und Schüler werden jeweils nach einem Quartal in einem schriftlichen
 
@@ -244,17 +251,17 @@ Zwischenbericht beurteilt.
 2 In der 2. und 3. Klasse werden alle Schülerinnen und Schüler jeweils nach dem ersten Semester in einem schriftlichen Zwischenbericht
 
 beurteilt.
-§ 27
+§ 26
 Repetition
 1 Repetentinnen und Repetenten werden nur provisorisch in eine entsprechend tiefere Klasse aufgenommen.
 2 Eine freiwillige Repetition unterliegt den gleichen Regeln wie eine Remotion.
 
-§ 28
+§ 27
 Ausschluss
 1 Die zweite Remotion führt zum Ausschluss aus der Schule.
-2 Das Nichtbestehen der Diplomprüfung gilt nicht als Remotion.
+2 Das Nichtbestehen der Abschlussprüfung gilt nicht als Remotion.
 
-§ 29
+§ 28
 Bemerkungen im Zeugnis
 1 Unter der Rubrik "Bemerkungen" können im Zeugnis Eintragungen über die Absenzen und das Betragen der Schülerin oder des Schülers
 
@@ -267,221 +274,394 @@ IV.
 
 Beurteilung der Leistungen in Freifächern und besonderen Unterrichtsformen
 
-§ 30
+§ 29
 Blockunterricht
 1 Die Bewertung der im Blockunterricht erbrachten Leistungen fliesst in die Note des jeweiligen Grundlagen- bzw. Pflichtwahlfaches ein.
 
-Vorbehalten bleibt Abs. 2.
-2 Staatskunde wird mit einer Note und Informatik mit dem Vermerk "besucht" ins Zeugnis eingetragen.
+Vorbehalten bleiben Abs. 2 und § 30.
+2 Informatik wird mit dem Vermerk "besucht" ins Zeugnis eingetragen.
 
-§ 31
+§ 30
 Projekte
 
-Projekte werden mit der näheren Bezeichnung (Fachbereich/Kurztitel) ins Zeugnis eingetragen.
+Projekte werden mit der näheren Bezeichnung (Fachbereich bzw. Kurztitel) ins Zeugnis eingetragen.
+§ 31
+Selbstständige Arbeit
+1 Die selbstständige Arbeit wird mit der näheren Bezeichnung (Fachbereich bzw. Titel) und deren Schlussnote in den Fachmittelschulausweis
+
+eingetragen.
+2 Die Schlussnote der selbstständigen Arbeit zählt zu den Fachnoten des Fachmittelschulausweises.
+
 § 32
-Diplomarbeit
-1 Die Diplomarbeit wird mit der näheren Bezeichnung (Fachbereich/Titel) und deren Schlussnote ins Diplomzeugnis eingetragen.
-2 Die Schlussnote der Diplomarbeit zählt als Diplomfach.
-
-§ 33
-
 Wahlfächer
 
 In allen Wahlfächern werden Noten erteilt.
-§ 34
+§ 33
 Freifächer
 
-In den sprachlichen Fächern und im Instrumentalunterricht werden Noten erteilt. In allen übrigen Freifächern wird der Vermerk "besucht" ins
-Zeugnis eingetragen.
+In den sprachlichen Fächern werden Noten erteilt. In allen übrigen Freifächern wird der Vermerk "besucht" ins Zeugnis eingetragen.
 
 V.
 
-Diplomprüfung
+Abschlussprüfung
 
-§ 35
+§ 34
 Zulassung
 
-Zur Diplomprüfung sind diejenigen Schülerinnen und Schüler zugelassen, welche das letzte Jahr vor der Prüfung an der Diplommittelschule
-Schaffhausen absolviert haben. Über Ausnahmefälle entscheidet die Rektoratskommission.
-§ 36
-Prüfungs-kommission
-1 Die Diplomprüfung steht unter Aufsicht der Diplomprüfungskommission, welche vom Erziehungsrat gewählt wird (§ 21 Schuldekret).
+Zur Abschlussprüfung sind diejenigen Schülerinnen und Schüler zugelassen, welche das letzte Jahr vor der Prüfung an der Fachmittelschule
+Schaffhausen absolviert haben. Über Ausnahmefälle entscheidet die Schulleitung.
+§ 35
+Prüfungskommission
+1 Die Abschlussprüfung steht unter Aufsicht der Prüfungskommission, welche vom Erziehungsrat gewählt wird.
 2 Dieser Kommission gehören an: Ein Mitglied des Erziehungsrates als Präsidentin bzw. Präsident, ein Mitglied der Aufsichtskommission, die
 
-Schulleiterin bzw. der Schulleiter der Diplommittelschule sowie zwei weitere Mitglieder der Schulleitung. Der Erziehungsrat bestimmt bei der
-Wahl auch Ersatzkommissionsmitglieder für allfällige Stellvertretungen gewählter Mitglieder.
-§ 37
-Diplomfächer
-1 Die sechs Diplomfächer für alle Berufsfelder sind Deutsch, eine zweite Landessprache, eine zweite Fremdsprache, Mathematik, Sport inkl.
+Schulleiterin bzw. der Schulleiter der Fachmittelschule sowie zwei weitere Mitglieder der Schulleitung der Kantonsschule. Der Erziehungsrat
+bestimmt bei der Wahl auch Ersatzkommissionsmitglieder für allfällige Stellvertretungen gewählter Mitglieder.
+§ 36
+Fachmittelschulausweis
+1 Der Fachmittelschulausweis umfasst für alle Berufsfelder die sieben Fächer Deutsch, eine zweite Landessprache, eine zweite Fremdsprache,
 
-Gymnastik und Tanz sowie die Diplomarbeit.
-2 Die vier vom Berufsfeld abhängigen Diplomfächer sind
+Mathematik, Pädagogik/Psychologie, Sport inkl. Gymnastik und Tanz sowie die selbstständige Arbeit.
+2 Die fünf vom Berufsfeld abhängigen Fächer sind
 
-a) im Berufsfeld Gesundheit: Geschichte oder Geographie oder Rechtskunde, zwei Fächer aus Biologie und Chemie und Physik, Bildnerisches
-Gestalten oder Musik;
-b) im Berufsfeld Erziehung: Geschichte oder Geographie oder Rechtskunde, Biologie oder Chemie oder Physik, Bildnerisches Gestalten,
-Musik und Instrument (Instrument nur bei Schwerpunkt Musik);
+a)
+
+im Berufsfeld Gesundheit/Naturwissenschaften: Geschichte oder Geographie oder Rechtskunde, Philosophie und Ethik, zwei Fächer aus
+Biologie, Chemie und Physik, Bildnerisches Gestalten oder Musik;
+
+b)
+
+im Berufsfeld Pädagogik/Kommunikation: Geschichte oder Geographie oder Rechtskunde, Biologie oder Chemie oder Physik,
+Bildnerisches Gestalten, Musik und Instrument (Instrument nur bei Schwerpunkt Musik), Kommunikation und Medien;
+
 c)
 
-im Berufsfeld Soziales: Geschichte oder Geographie oder Philosophie, Wirtschaft und Recht, Biologie oder Chemie oder Physik,
-Bildnerisches Gestalten oder Musik.
+im Berufsfeld Soziales: Geschichte oder Geographie, Biologie oder Chemie oder Physik, Bildnerisches Gestalten oder Musik, Wirtschaft
+und Recht, Philosophie und Ethik.
 
-3 Als Diplomfächer können nur Fächer gewählt werden, welche in der 3. Klasse besucht worden sind.
+3 Die in den obigen Aufzählungen enthaltenen berufsfeldbezogenen Fächer sind
 
-§ 38
+a) im Berufsfeld Gesundheit/Naturwissenschaften: zwei Fächer aus Biologie, Chemie und Physik;
+b)
+
+im Berufsfeld Pädagogik/Kommunikation: Bildnerisches Gestalten (Schwerpunkt) oder Musik und Instrument (Schwerpunkt),
+Kommunikation und Medien;
+
+c)
+
+im Berufsfeld Soziales: Wirtschaft und Recht, Philosophie und Ethik.
+
+4 Als Fächer für die Erlangung des Fachmittelschulausweises können nur Fächer gewählt werden, welche in der 3. Klasse besucht worden sind
+
+mit Ausnahme des Faches Pädagogik/Psychologie, bei dem die Erfahrungsnote, welche am Ende der 2. Klasse gesetzt worden ist, eingetragen
+wird.
+§ 37
 Prüfungsfächer
 
-Die sechs Prüfungsfächer für die verschiedenen Berufsfelder sind bzw. geprüft wird:
-1. im Berufsfeld Gesundheit:
+Die sechs Prüfungsfächer für die verschiedenen Berufsfelder sind:
+1.
+
+im Berufsfeld Gesundheit/Naturwissenschaften:
 a) Deutsch: schriftlich und mündlich;
-b) eine Fremdsprache: schriftlich und mündlich;
-c) Mathematik: schriftlich;
-d) Biologie oder Physik oder Chemie: schriftlich und Chemie praktisch;
+b)
+
+Eine Fremdsprache: schriftlich und mündlich;
+
+c)
+
+Mathematik: schriftlich;
+
+d)
+
+Biologie oder Chemie oder Physik: schriftlich, mündlich und praktisch;
+
 e) Geschichte oder Geographie oder Rechtskunde: mündlich;
 f)
+2.
 
-Bildnerisches Gestalten oder Musik: praktisch bzw. mündlich.
+Bildnerisches Gestalten oder Musik: mündlich und praktisch.
 
-2. im Berufsfeld Erziehung:
+im Berufsfeld Pädagogik/Kommunikation:
 a) Deutsch: schriftlich und mündlich;
-b) zweite Landessprache: schriftlich und mündlich;
-c) zweite Fremdsprache: schriftlich und mündlich;
-d) Mathematik: schriftlich;
-e) Biologie oder Physik oder Chemie oder Geschichte oder Geographie oder Rechtskunde: mündlich;
+b)
+
+Eine Fremdsprache: schriftlich und mündlich;
+
+c)
+
+Mathematik: schriftlich;
+
+d)
+
+Schwerpunkt Bildnerisches Gestalten oder Musik und Instrument oder Kommunikation und Medien: schriftlich, mündlich und
+praktisch.
+
+e) Geschichte oder Geographie oder Rechtskunde: mündlich;
+f)
+3.
+
+Biologie oder Physik oder Chemie: mündlich und praktisch.
+
+im Berufsfeld Soziales:
+
+a) Deutsch: schriftlich und mündlich;
+b)
+
+Eine Fremdsprache: schriftlich und mündlich;
+
+c)
+
+Mathematik: schriftlich;
+
+d)
+
+Wirtschaft und Recht: schriftlich und mündlich;
+
+e) Biologie oder Physik oder Chemie: mündlich;
 f)
 
-Bildnerisches Gestalten oder Musik und Instrument: praktisch/schriftlich bzw. mündlich.
+Bildnerisches Gestalten oder Musik: mündlich und praktisch.
 
-3. im Berufsfeld Soziales:
-a) Deutsch: schriftlich und mündlich;
-b) eine Fremdsprache: schriftlich und mündlich;
-c) Mathematik: schriftlich;
-d) Wirtschaft und Recht: schriftlich und mündlich;
-e) Biologie oder Physik oder Chemie: schriftlich oder mündlich;
-
-f)
-
-Bildnerisches Gestalten oder Musik: praktisch bzw. mündlich.
-
-§ 39
-Vorbereitung und
-Durchführung
+§ 38
+Vorbereitung und Durchführung
 
 Die Prüfung wird in der Regel von der Lehrkraft vorbereitet und abgenommen, die im letzten Schuljahr das betreffende Fach unterrichtet hat.
 Die Fachlehrerin oder der Fachlehrer und eine Expertin oder ein Experte beurteilen die Leistungen der Kandidatinnen und Kandidaten
 gemeinsam. Die Fachlehrerin bzw. der Fachlehrer beantragt die Note.
-§ 40
+§ 39
 Prüfungsstoff, Prüfungsdauer
 1 Die Prüfung erstreckt sich im Wesentlichen über den Unterrichtsstoff der letzten beiden Jahre.
 2 Eine mündliche Prüfung dauert höchstens 15 Minuten, eine Instrumentalprüfung dauert 30 Minuten, eine schriftliche oder praktische (Labor,
 
-Bildnerisches Gestalten) Arbeit höchstens 4 Stunden. Wo nicht bereits bestimmt, wird die Dauer durch Rektoratskommission festgelegt.
-§ 41
+Bildnerisches Gestalten) Arbeit höchstens 4 Stunden. Wo nicht bereits bestimmt, wird die Dauer durch die Schulleitung festgelegt.
+§ 40
 Hilfsmittel
 
-Die DMS-Leitung entscheidet auf Antrag der Fachlehrerinnen und Fachlehrer über die erlaubten Hilfsmittel.
-§ 42
-Erfahrungs-noten, Diplomnoten
+Die FMS-Leitung entscheidet auf Antrag der Fachlehrerinnen und Fachlehrer über die erlaubten Hilfsmittel.
+§ 41
+Erfahrungs-noten, Schlussnoten
 1 Vor Beginn der Prüfung wird für jedes Fach aufgrund der Leistungen des letzten Ausbildungsjahres die Erfahrungsnote festgestellt.
-2 Die Diplomnote ergibt sich als Durchschnitt aus der Erfahrungs- und der Prüfungsnote. In Fächern, in denen nicht geprüft wird, wird die
+2 Die Schlussnote ergibt sich als Durchschnitt aus der Erfahrungs- und der Prüfungsnote. In Fächern, in denen nicht geprüft wird, wird die
 
-Erfahrungsnote in das Diplom eingetragen.
-3 Bei der Diplomarbeit wird die aus schriftlicher Arbeit und allfälliger mündlicher Präsentation resultierende Schlussnote in das Diplom
+Erfahrungsnote in den Fachmittelschulausweis eingetragen.
+3 Bei der selbstständigen Arbeit wird die aus schriftlicher Arbeit und allfälliger mündlicher Präsentation resultierende Schlussnote in den
 
-eingetragen.
-4 Die Prüfungsnoten und die Diplomnoten werden in ganzen oder halben Zahlen ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter 4
+Fachmittelschulausweis eingetragen.
+4 Die Prüfungsnoten und die Schlussnoten werden in ganzen oder halben Zahlen ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter 4
 
 stehen für ungenügende Leistungen.
-5 Liegt die Erfahrungsnote oder das Mittel aus Erfahrungs- und Prüfungsnote genau in der Mitte zwischen zwei möglichen Schlussnoten,
+5 Liegt die Erfahrungsnote oder der Durchschnitt aus Erfahrungs- und Prüfungsnote genau in der Mitte zwischen zwei möglichen Schlussnoten,
 
-beantragt die Fachlehrerin oder der Fachlehrer die Schlussnote und die DMS-Prüfungskommission entscheidet darüber.
+beantragt die Fachlehrerin oder der Fachlehrer die Schlussnote und die Prüfungskommission entscheidet darüber.
+§ 42
+Bestehensnormen
+
+Die Abschlussprüfung ist bestanden, wenn
+a) als Durchschnitt sämtlicher Schlussnoten mindestens die Note 4 erreicht und
+b)
+
+nicht mehr als drei Noten unter 4 erteilt wurden und
+
+c)
+
+die Summe der Notenabweichungen von 4 nach unten nicht mehr als 2 Punkte beträgt.
+
 § 43
-Bestehens-normen
-
-Die Diplomprüfung ist bestanden,
-a) wenn als Mittel sämtlicher Diplomnoten mindestens eine 4 erreicht wird und
-b) nicht mehr als drei Noten unter 4 erteilt wurden.
-§ 44
 Unredlichkeit
 
 Wer unerlaubte Hilfsmittel verwendet oder sich anderweitig unerlaubte Vorteile verschafft, hat die Prüfung nicht bestanden.
-§ 45
+§ 44
 Wiederholung der Prüfung
 
-Zur Erlangung des DMS-Diploms sind zwei Versuche zulässig. Das letzte Jahr vor der Prüfung muss wiederholt werden. Die Diplomarbeit muss
-ebenfalls wiederholt werden.
-§ 46
-Diplomausweis
+Zur Erlangung des Fachmittelschulausweises sind zwei Versuche zulässig. Das letzte Jahr vor der Prüfung muss wiederholt werden. Die
+selbstständige Arbeit muss ebenfalls wiederholt werden.
+§ 45
+Fachmitteschulausweis
 
-Der Diplomausweis enthält:
-a) Die Aufschriften "Kanton Schaffhausen", "Diplommittelschule" und "Diplom" und darunter den Vermerk "ausgestellt nach den Richtlinien
-der EDK für die Anerkennung der Diplome für Diplommittelschulen";
-b) DMS-Diplom, Kantonsschule Schaffhausen, Diplommittelschule;
+Der Fachmittelschulausweis enthält:
+a)
+
+Die Aufschriften „Kanton Schaffhausen“, „Fachmittelschule“ und „Fachmittelschulausweis“ und darunter den Vermerk
+“gesamtschweizerisch anerkannter Fachmittelschulausweis ausgestellt nach dem Reglement der EDK über die Anerkennung der
+Abschlüsse von Fachmittelschulen“;
+
+b)
+
+Fachmittelschulausweis, Kantonsschule Schaffhausen; Fachmittelschule;
+
 c)
 
-den Namen, Vornamen, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der
-Inhaberin oder des Inhabers;
+den Namen, Vornamen, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit) und das Geburtsdatum der Inhaberin oder des
+Inhabers;
 
-d) die Angabe der Zeit, während der die Inhaberin oder der Inhaber die Schule besucht hat;
-e) die Diplomnoten der Diplomfächer nach § 37;
+d)
+
+die Angabe der Zeit, während der die Inhaberin oder der Inhaber die Schule besucht hat;
+
+e) die Bewertungen der Fächer der Allgemeinbildung nach § 36 Abs. 1;
 f)
 
-das Thema und die Bewertung der Diplomarbeit;
+die Bewertung der belegten berufsfeldbezogenen Fächer nach § 36 Abs. 2 und 3;
 
-g) das Berufsfeld;
-h) die Unterschrift der Leiterin oder des Leiters der DMS, des Rektors oder der Rektorin der Kantonsschule sowie des Vorstehers des
-Erziehungsdepartements;
+g)
+
+das Thema und die Bewertung der selbstständigen Arbeit;
+
+h)
+
+das Berufsfeld;
 
 i)
+
+die Unterschrift der Leiterin oder des Leiters der Fachmittelschule, der Rektorin oder des Rektors der Kantonsschule sowie der Vorsteherin
+oder des Vorstehers des Erziehungsdepartementes;
+
+j)
 
 den Ort und das Datum.
 
 VI.
 
-Besondere Fälle
+Praktikum und Fachmaturität
 
+§ 46
+Praktikum
+
+In den ersten beiden Jahren absolvieren die Schülerinnen und Schüler ein dreiwöchiges betreutes ausserschulisches Praktikum, wobei
+mindestens eine und höchstens zwei der drei Wochen in die Ferien fallen.
 § 47
-Nicht geregelte Fälle
+Fachmaturität
+1 Für den Erwerb der Fachmaturität ist nach Erlangen des Fachmittelschulausweises im gewählten Berufsfeld ein ausgewiesenes Praktikum zu
 
-In allen nicht geregelten Fällen entscheidet die Rektoratskommission.
+absolvieren.
+2 Das Praktikum wird mit einer Fachmaturitätsarbeit im gewählten Berufsfeld in Form eines Praktikumberichtes mit Evaluation oder in Form
+
+einer spezifischen Arbeit aus dem Bereich der praktischen Leistungen abgeschlossen. Der Bericht ist schriftlich vorzulegen und schriftlich oder
+mündlich zu verteidigen.
+3 Die Fachmaturität ist bestanden, wenn die Voraussetzungen für die Erteilung des Fachmittelschulausweises erfüllt sind und als Durchschnitt
+
+aus der Fachmaturitätsarbeit und deren schriftlicher oder mündlicher Verteidigung mindestens die Note 4 erreicht wird.
+4 Als ausgewiesene Praktika zählen
+
+a)
+
+für das Berufsfeld Gesundheit: ein berufsspezifisches Praktikum von 40 Wochen, wovon 8 Wochen der Vorbereitung, Begleitung und
+Auswertung des Praktikums dienen;
+
+b)
+
+für das Berufsfeld Naturwissenschaften: ein berufsspezifisches Praktikum von 40 Wochen;
+
+c)
+
+für das Berufsfeld Kommunikation: ein berufsspezifisches Praktikum im Bereich Kommunikation und Medien von 40 Wochen;
+
+d)
+
+für das Berufsfeld Soziales: eine qualifizierte Arbeitspraxis von 40 Wochen.
+
+5 Die Schulleitung erlässt in Zusammenarbeit mit Experten aus der Fachwelt die Richtlinien für die Organisation der Berufspraxis sowie die
+
+Anforderungen an die Fachmaturitätsarbeit.
+6 Die praktischen Leistungen und die Fachmaturitätsarbeit werden in Zusammenarbeit mit den Betreuern des Praktikums beurteilt.
+7 Die Fachmaturität ist spätestens zwei Jahre nach Erlangen des Fachmittelschulausweises abzulegen.
+
+§ 48
+Fachmaturitätszeugnis
+
+Das Fachmaturitätszeugnis enthält:
+a)
+
+Die Aufschriften „Kanton Schaffhausen“, „Fachmittelschule“ und „Fachmaturitätszeugnis“ und darunter den Vermerk
+“gesamtschweizerisch anerkanntes Fachmaturitätszeugnis ausgestellt nach dem Reglement der EDK für die Anerkennung der Abschlüsse
+von Fachmittelschulen“;
+
+b)
+
+Fachmaturitätszeugnis, Kantonsschule Schaffhausen; Fachmittelschule;
+
+c)
+
+den Namen, Vornamen, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit) und das Geburtsdatum der Inhaberin oder des
+Inhabers;
+
+d)
+
+die Angabe der Zeit, während der die Inhaberin oder der Inhaber die Schule besucht hat;
+
+e) die Bewertungen der Fächer der Allgemeinbildung nach § 36 Abs. 1;
+f)
+
+die Bewertung der belegten berufsfeldbezogenen Fächer nach § 36 Abs. 2 und 3;
+
+g)
+
+das Thema und die Bewertung der selbstständigen Arbeit;
+
+h)
+
+die Beurteilung der praktischen Leistungen bzw. der zusätzlichen Allgemeinbildung für den Zugang zu den Pädagogischen Hochschulen;
+
+i)
+
+das Thema und die Beurteilung der Fachmaturitätsarbeit;
+
+j)
+
+das Berufsfeld;
+
+k)
+
+die Unterschrift der Leiterin oder des Leiters der Fachmittelschule, der Rektorin oder des Rektors der Kantonsschule sowie der Vorsteherin
+oder des Vorstehers des Erziehungsdepartementes;
+
+l)
+
+den Ort und das Datum.
 
 VII.
 
-Rekurswesen
+Besondere Fälle
 
-§ 48
+§ 49
+Nicht geregelte Fälle
+
+In allen nicht geregelten Fällen entscheidet die Schulleitung.
+
+VIII. Rekurswesen
+§ 50
 Instanzen, Fristen, Verfahren
-1 Gegen Entscheide der Rektoratskommission oder der Lehrerkonferenz kann bei der Aufsichtskommission Rekurs erhoben werden.
-2 Gegen Entscheide der DMS–Prüfungskommission oder Aufsichtskommission kann beim Erziehungsrat Rekurs erhoben werden.
+1 Gegen Entscheide der Konferenzen oder der Schulleitung kann bei der Aufsichtskommission Rekurs erhoben werden.
+2 Gegen Entscheide der Prüfungskommission oder Aufsichtskommission kann beim Erziehungsrat Rekurs erhoben werden.
 3 Die Frist für sämtliche Rekurse beträgt 20 Tage, sofern nicht in besonders dringlichen Fällen die anordnende Behörde die Frist abkürzt.
 4 Das Verfahren richtet sich nach den Vorschriften des Gesetzes über den Rechtsschutz in Verwaltungssachen.
 
-§ 49
-Eröffnung und Rechtsmittel- belehrung
+§ 51
+Eröffnung und Rechtsmittelbelehrung
 
 Sämtliche Entscheide über die Nichtzulassung zur Aufnahmeprüfung, das Nichtbestehen der Aufnahmeprüfung oder der Probezeit, die
-Versetzung ins Provisorium, die Remotion, die Rückweisung von der Diplomprüfung wegen Unredlichkeit oder das Nichtbestehen der
-Diplomprüfung sind den Betroffenen begründet bzw. unter Bekanntgabe der Noten mit einer Rechtsmittelbelehrung zuzustellen.
+Versetzung ins Provisorium, die Remotion, die Rückweisung von der Abschlussprüfung wegen Unredlichkeit oder das Nichtbestehen der
+Abschlussprüfung sind den Betroffenen begründet bzw. unter Bekanntgabe der Noten mit einer Rechtsmittelbelehrung schriftlich zuzustellen.
 
-VIII.
+IX.
 
-Schlussbestimmungen
+Übergangs- und Schlussbestimmungen
 
-§ 50
+§ 52
 Inkrafttreten
-1 Diese Verordnung tritt am 1. August 2002 in Kraft.
-2 Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
-3 Sie ersetzt die gleichnamige Verordnung vom 26. Januar 1984
+1 Diese Verordnung tritt am 1. März 2007 in Kraft.
+2 Sie ersetzt die Verordnung des Erziehungsrates über Aufnahme, Zeugnisse und Promotion sowie die Diplomprüfung der Schüler der
 
-§ 51
+Diplommittelschule vom 22. Mai 2002.
+3 Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
+
+§ 53
 Übergangs-bestimmung
 
-Für Schülerinnen und
-Schüler, welche bis im Sommer des Jahres 2004 das Diplom ablegen, gilt weiterhin die Verordnung des Erziehungsrates über Aufnahme,
-Zeugnisse und Promotion sowie die Diplomprüfung der Schüler der Diplommittelschule (DMS) vom 26. Januar 1984.
+Für Schülerinnen und Schüler, welche im Schuljahr 2006/2007 die 1. oder 2. Klasse der Diplommittelschule absolvieren oder die
+Diplommittelschule abschliessen, gilt bis zum Ende des Schuljahres 2006/2007 weiterhin die Verordnung des Erziehungsrates über Aufnahme,
+Zeugnisse und Promotion sowie die Diplomprüfung der Schüler der Diplommittelschule vom 22. Mai 2002.
 
 Fussnoten:
-Amtsblatt 2002, S. 797
-1) Amtsblatt 2002, S. 797.
-2) Fassung gemäss ERB vom 25. Januar 2006, in Kraft getreten am 1. August
-2006 (Amtsblatt 2006, S. 144).
+Amtsblatt 2007, S. 21
+1) Amtsblatt 2007, S. 211.
