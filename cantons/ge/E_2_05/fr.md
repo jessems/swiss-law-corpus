@@ -1,15 +1,15 @@
 ---
 jurisdiction: "GE"
 number: "E 2 05"
-title: "Loi sur l'organisation judiciaire"
+title: "Loi sur l’organisation judiciaire"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/171563/fr"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/171565/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
 
-Loi sur l'organisation judiciaire
+Loi sur l’organisation judiciaire
 
 E 2 05
 
@@ -24,16 +24,16 @@ décrète ce qui suit :
 Titre I(17) Généralités
 Art. 1
 Le pouvoir judiciaire est exercé dans la République et canton de Genève par :
-a) des tribunaux de prud'hommes;
+a) des tribunaux de prud’hommes;
 b) une justice de paix;
 c) un tribunal de première instance; (17)
 d) un tribunal de police;
 e) une cour de justice;(17)
-f) une cour d'assises;
+f) une cour d’assises;
 g) une cour correctionnelle;
 h) un ministère public;
-i) des juges d'instruction; (17)
-j) une chambre d'accusation;
+i) des juges d’instruction;(17)
+j) une chambre d’accusation;
 k) un Tribunal tutélaire;(103)
 l) un Tribunal de la jeunesse; (36)
 m) une cour de cassation;
@@ -41,67 +41,68 @@ n) un Tribunal administratif; (30)
 o) un Tribunal des conflits; (30)
 p) un Tribunal des baux et loyers; (49)
 q) une commission de surveillance des offices des poursuites et des faillites; (117)
-r) un Tribunal cantonal des assurances sociales. (119)
+r) un Tribunal cantonal des assurances sociales; (119)
+s) un Tribunal d’application des peines et des mesures.(134)
 Art. 2
-1 Le nombre des juges à la Cour de justice, celui des juges du Tribunal de première instance, celui des juges d'instruction, celui des juges du Tribunal tutélaire et celui des substituts du
+1 Le nombre des juges à la Cour de justice, celui des juges du Tribunal de première instance, celui des juges d’instruction, celui des juges du Tribunal tutélaire et celui des substituts du
 procureur général est fixé par le Grand Conseil tous les six ans, six mois au moins avant les élections judiciaires.(103)
-2 Dans l'intervalle, si le nombre des juges ou des substituts n'atteint pas le maximum légal et si les circonstances l'exigent, le Grand Conseil peut l'augmenter jusqu'à concurrence de
+2 Dans l’intervalle, si le nombre des juges ou des substituts n’atteint pas le maximum légal et si les circonstances l’exigent, le Grand Conseil peut l’augmenter jusqu’à concurrence de
 ce maximum.(21)
-3 Il peut aussi, en cas de vacance, le diminuer et le ramener jusqu'au minimum légal.
-4 Par nombre des juges, il faut entendre le nombre de postes à plein temps pouvant être dédoublés en postes à mi-temps dans les juridictions où la loi l'autorise. (114)
+3 Il peut aussi, en cas de vacance, le diminuer et le ramener jusqu’au minimum légal.
+4 Par nombre des juges, il faut entendre le nombre de postes à plein temps pouvant être dédoublés en postes à mi-temps dans les juridictions où la loi l’autorise. (114)
 Art. 2A (114)
-1 Lors de l'application de l'article 2, le Grand Conseil fixe le nombre des juges à mi-temps au sein des juridictions mentionnées à l'article 60C, alinéa 1, y compris le Tribunal
-administratif, après avoir recueilli l'avis du Conseil supérieur de la magistrature, qui consulte la commission de gestion du pouvoir judiciaire et les présidents des juridictions
+1 Lors de l’application de l’article 2, le Grand Conseil fixe le nombre des juges à mi-temps au sein des juridictions mentionnées à l’article 60C, alinéa 1, y compris le Tribunal
+administratif, après avoir recueilli l’avis du Conseil supérieur de la magistrature, qui consulte la commission de gestion du pouvoir judiciaire et les présidents des juridictions
 concernées.
-2 La proportion des juges à mi-temps dans les juridictions peut évoluer, à l'occasion de la mise en oeuvre de l'article 60C, alinéas 2 à 4.
+2 La proportion des juges à mi-temps dans les juridictions peut évoluer, à l’occasion de la mise en oeuvre de l’article 60C, alinéas 2 à 4.
 Art. 2B (114)
 1 Les présidents et vice-présidents de la Cour de cassation, de la Cour de justice, du Tribunal de première instance, du Tribunal administratif, du Tribunal cantonal des assurances
 sociales, du collège des juges d'instruction et du Tribunal tutélaire et Justice de paix sont élus par les juges titulaires de chacune de ces juridictions, à l'exclusion des assesseurs, parmi
 leurs pairs.(119)
-2 Chaque président et vice-président est élu pour 3 ans et n'est immédiatement rééligible à la même fonction qu'une seule fois.
+2 Chaque président et vice-président est élu pour 3 ans et n’est immédiatement rééligible à la même fonction qu’une seule fois.
 Art. 2C (114)
-1 Les élections ont lieu au bulletin secret, à l'occasion d'un plénum de la juridiction auquel sont convoqués les magistrats ayant le droit de vote.
-2 Est élu au premier tour le juge qui a obtenu la majorité absolue. Est élu au deuxième tour le juge qui a obtenu le plus de voix. En cas d'égalité, le premier en rang (art. 67) est
+1 Les élections ont lieu au bulletin secret, à l’occasion d’un plénum de la juridiction auquel sont convoqués les magistrats ayant le droit de vote.
+2 Est élu au premier tour le juge qui a obtenu la majorité absolue. Est élu au deuxième tour le juge qui a obtenu le plus de voix. En cas d’égalité, le premier en rang (art. 67) est
 proclamé élu.
-3 La commission de gestion du pouvoir judiciaire valide les élections et en communique le résultat au Grand Conseil, ainsi qu'au Conseil d'Etat.
-4 Les noms des présidents et vice-présidents élus sont publiés dans la Feuille d'avis officielle.
+3 La commission de gestion du pouvoir judiciaire valide les élections et en communique le résultat au Grand Conseil, ainsi qu’au Conseil d’Etat.
+4 Les noms des présidents et vice-présidents élus sont publiés dans la Feuille d’avis officielle.
 
-Titre II Tribunaux de prud'hommes
+Titre II Tribunaux de prud’hommes
 Art. 3 (24)
 Art. 4 (24)
-La loi sur la juridiction des prud'hommes règle la compétence, l'organisation et la procédure de ces tribunaux.
+La loi sur la juridiction des prud’hommes règle la compétence, l’organisation et la procédure de ces tribunaux.
 
 Titre III Justice de paix et Tribunal tutélaire(103)
 Art. 5 (103)
 1 Le Tribunal tutélaire se compose de 4 à 6 juges, dont un président et un vice-président; ils ont en outre 4 suppléants.
 2 Le Tribunal tutélaire siège à huis clos. (109)
-3 Chaque juge est titulaire d'une chambre, où il siège comme juge unique. (109)
+3 Chaque juge est titulaire d’une chambre, où il siège comme juge unique. (109)
 4 Les juges du Tribunal tutélaire exercent également les fonctions de juge de paix. (109)
 Art. 6 (82)
 Les juges se suppléent entre eux.
 Art. 7 (59)
-Les juges de paix exercent, en matière de juridiction non contentieuse, toutes les attributions qui leur sont conférées par les dispositions de la loi d'application du code civil et du code
+Les juges de paix exercent, en matière de juridiction non contentieuse, toutes les attributions qui leur sont conférées par les dispositions de la loi d’application du code civil et du code
 des obligations, du 7 mai 1981 et des autres lois en vigueur.
 Art. 8 (42)
 Art. 9
 1 Les juges de paix sont chargés de prévenir les procès. (103)
-2 A cet effet, il peut toujours, d'office ou sur la demande de l'une d'elles, appeler les parties devant lui pour chercher à les concilier.
-3 Dans ce cas, les parties sont appelées en conciliation en Chambre du conseil par une simple lettre du juge de paix indiquant l'objet de la demande, et sans frais. Les transactions
-conciliatoires sont constatées, le cas échéant, conformément aux dispositions de la loi de procédure civile sur la conciliation.
+2 A cet effet, il peut toujours, d’office ou sur la demande de l’une d’elles, appeler les parties devant lui pour chercher à les concilier.
 
+3 Dans ce cas, les parties sont appelées en conciliation en Chambre du conseil par une simple lettre du juge de paix indiquant l’objet de la demande, et sans frais. Les transactions
+conciliatoires sont constatées, le cas échéant, conformément aux dispositions de la loi de procédure civile sur la conciliation.
 4 Les juges de paix homologuent les conventions de médiation qui relèvent de leur compétence et qui leur sont soumises par les parties conformément aux dispositions du titre IIIA de
 la loi de procédure civile, du 10 avril 1987.(128)
 Art. 10(66)
-1 Toute cause dont la somme en litige n'excède pas 8 000 F doit, pour être introduite devant le Tribunal de première instance, avoir été préalablement soumise à une tentative de
+1 Toute cause dont la somme en litige n’excède pas 8 000 F doit, pour être introduite devant le Tribunal de première instance, avoir été préalablement soumise à une tentative de
 conciliation devant le juge de paix en Chambre du conseil.
-2 La loi de procédure civile règle les conditions de l'essai obligatoire de conciliation.
+2 La loi de procédure civile règle les conditions de l’essai obligatoire de conciliation.
 Art. 11(104)
-1 Le juge de paix, saisi en application de l'article 10, tranche au vu des pièces produites, sans instruction et sans débat public, tout litige dont le montant ne dépasse pas 8 000 F, si les
+1 Le juge de paix, saisi en application de l’article 10, tranche au vu des pièces produites, sans instruction et sans débat public, tout litige dont le montant ne dépasse pas 8 000 F, si les
 faits ne sont pas contestés ou si la partie citée fait défaut ou encore si les parties le requièrent expressément.
 2 Il en est de même dans les causes où, déduction faite de la somme reconnue par la partie défenderesse, le litige ne porte plus que sur une différence de 8 000 F ou moins.
 Art. 11A(80)
-1 Le juge de paix tranche les litiges entre les professionnels de la santé au sens de la loi sur la santé, du 7 avril 2006, et leurs patients, à propos de notes d'honoraires dont le montant
-n'excède pas 8 000 F, qui ne peuvent être traitées par les voies de droit instituées par la loi fédérale sur l'assurance-maladie, du 18 mars 1994. (132)
+1 Le juge de paix tranche les litiges entre les professionnels de la santé au sens de la loi sur la santé, du 7 avril 2006, et leurs patients, à propos de notes d’honoraires dont le montant
+n’excède pas 8 000 F, qui ne peuvent être traitées par les voies de droit instituées par la loi fédérale sur l’assurance-maladie, du 18 mars 1994.(132)
 2 Toutefois, si les faits sont contestés, il doit les élucider. Les articles 71, alinéas 1 et 2, 218 à 245, 255 à 260 de la loi sur la procédure civile, du 6 décembre 1987, sont applicables.
 Art. 11B(130)
 Le juge de paix exerce les attributions prévues par la loi sur les violences domestiques, du 16 septembre 2005.
@@ -110,48 +111,48 @@ Titre IV(36) Tribunal de la jeunesse
 Art. 12(57)
 1 Le Tribunal de la jeunesse est composé :
 a) de 3 juges juristes et de 4 suppléants; ces magistrats doivent remplir les conditions prévues aux articles 60 et 60B; (122)
-b) de 2 juges assesseurs médecins et de 2 juges assesseurs spécialistes de l'éducation, ainsi que de 3 juges assesseurs suppléants pour chacune de ces catégories.
+b) de 2 juges assesseurs médecins et de 2 juges assesseurs spécialistes de l’éducation, ainsi que de 3 juges assesseurs suppléants pour chacune de ces catégories.
 2 Le Tribunal de la jeunesse siège à 3 juges, soit 1 juge juriste, qui le préside, et 1 assesseur de chacune des catégories ci-dessus.
 Art. 13(36)
 La compétence et la juridiction du Tribunal de la jeunesse sont réglées par la loi sur les juridictions pour enfants et adolescents, du 21 septembre 1973.
 
 Titre V(82) Tribunal de première instance
 Art. 14(82)
-1 Le Tribunal de première instance se compose de 15 à 20 juges, dont 1 président, 1 vice-président et de 14 juges suppléants.
-2 Chaque juge est titulaire d'une chambre où il siège comme juge unique.
+1 Le Tribunal de première instance se compose de 20 à 25 juges, dont 1 président et 1 vice-président, ainsi que de 18 juges suppléants. (134)
+2 Chaque juge est titulaire d’une chambre où il siège comme juge unique.
 3 Les juges se suppléent entre eux.
 Art. 15(82)
 Art. 16
-La loi de procédure civile règle les conditions de l'essai obligatoire de conciliation.
+La loi de procédure civile règle les conditions de l’essai obligatoire de conciliation.
 Art. 17(47)
-1 Sauf en ce qui concerne les causes dont connaît le Tribunal de police et les cas spéciaux prévus par la loi de procédure civile, le président du tribunal procède, en Chambre du
-conseil, à la répartition des causes.
+1 Le président du Tribunal procède, en Chambre du conseil, à la répartition des causes, à l'exception de celles de la compétence du Tribunal de police et du Tribunal d'application des
+peines et des mesures, et sous réserve des cas spéciaux prévus par la loi de procédure civile.(134)
 2 Il statue sur les incidents relatifs à cette répartition, en conformité des articles suivants.
 Art. 18(66)
 Toute cause dont la somme en litige est supérieure à 8 000 F doit, pour être introduite devant le Tribunal de première instance, avoir été préalablement soumise à une tentative de
 conciliation devant la Chambre de conciliation du tribunal siégeant en Chambre du conseil.
 Art. 19(66)
-Les contestations jusqu'à concurrence de 8 000 F en capital sont instruites et jugées suivant les règles de la procédure accélérée.
+Les contestations jusqu’à concurrence de 8 000 F en capital sont instruites et jugées suivant les règles de la procédure accélérée.
 Art. 20
-En cas de contestation sur le renvoi des affaires devant l'une ou l'autre des chambres, l'incident est tranché par la chambre devant laquelle la cause est introduite, préalablement à
-toute autre exception ou défense, d'après les règles de la procédure sommaire.
+En cas de contestation sur le renvoi des affaires devant l’une ou l’autre des chambres, l’incident est tranché par la chambre devant laquelle la cause est introduite, préalablement à
+toute autre exception ou défense, d’après les règles de la procédure sommaire.
 Art. 21
-Aucun recours n'est admis contre le jugement rendu dans le cas de l'article précédent.
+Aucun recours n’est admis contre le jugement rendu dans le cas de l’article précédent.
 Art. 22(66)
-1 Le Tribunal de première instance connaît en dernier ressort de toutes les contestations en matière civile et commerciale, mobilière et immobilière jusqu'à concurrence de 8 000 F en
+1 Le Tribunal de première instance connaît en dernier ressort de toutes les contestations en matière civile et commerciale, mobilière et immobilière jusqu’à concurrence de 8 000 F en
 capital.
-2 Il ne connaît de toutes les autres affaires qu'en premier ressort.
+2 Il ne connaît de toutes les autres affaires qu’en premier ressort.
 Art. 23
 1 Le Tribunal de première instance connaît aussi en dernier ressort, et dans les limites de sa compétence, de toutes les affaires dans lesquelles les parties ont déclaré renoncer à la
-faculté d'appel. Pour être valable, le consentement des parties doit être consigné sur la feuille d'audience; il peut l'être jusqu'au moment de la plaidoirie.
-2 On ne peut renoncer à la faculté d'appel dans les causes pour lesquelles il est interdit de transiger.
+faculté d’appel. Pour être valable, le consentement des parties doit être consigné sur la feuille d’audience; il peut l’être jusqu’au moment de la plaidoirie.
+2 On ne peut renoncer à la faculté d’appel dans les causes pour lesquelles il est interdit de transiger.
 Art. 24
 La compétence en dernier ressort se règle non sur la somme adjugée mais sur la somme demandée par les dernières conclusions.
 Art. 25
-Si la demande principale et la demande reconventionnelle, formées devant le Tribunal de première instance, n'excèdent ni l'une ni l'autre sa compétence en dernier ressort, il statue en
+Si la demande principale et la demande reconventionnelle, formées devant le Tribunal de première instance, n’excèdent ni l’une ni l’autre sa compétence en dernier ressort, il statue en
 dernier ressort sur les deux demandes.
 Art. 26(112)
-Tous les incidents se jugent en dernier ressort, sauf ceux relatifs au renvoi des affaires devant les différentes chambres du tribunal, sur lesquels aucun recours n'est admis, et ceux
+Tous les incidents se jugent en dernier ressort, sauf ceux relatifs au renvoi des affaires devant les différentes chambres du tribunal, sur lesquels aucun recours n’est admis, et ceux
 relatifs à la compétence qui sont toujours rendus en premier ressort.
 Art. 27(112)
 Le Tribunal de première instance est chargé de tous les actes de la juridiction contentieuse ou non contentieuse, sauf de ceux que la loi attribue expressément à une autre autorité
@@ -159,151 +160,134 @@ judiciaire ou administrative.
 
 Titre VA(82) Tribunal de police
 Art. 27A(82)
-Le Tribunal de police se compose d'une ou plusieurs chambres formées chacune d'un juge au Tribunal de première instance, qui la préside, et de 2 juges assesseurs. Sont élus à cet
+Le Tribunal de police se compose d’une ou plusieurs chambres formées chacune d’un juge au Tribunal de première instance, qui la préside, et de 2 juges assesseurs. Sont élus à cet
+
 effet 4 juges assesseurs et 8 juges assesseurs suppléants.
+Art. 28(134)
+1 Le Tribunal de police connaît des infractions à propos desquelles le procureur général entend requérir l'amende, une peine pécuniaire, un travail d’intérêt général ou une peine
+privative de liberté ne dépassant pas 2 ans.
+2 Le Tribunal de police est lié par ce maximum de peine. Cependant, lorsqu'il estime qu'une peine supérieure devrait être prononcée, il renvoie la cause au procureur général. Cette
+décision n'est pas susceptible de recours.
 
-Art. 28(39)
-1 Le Tribunal de police connaît :
-a) des infractions au code pénal passibles des arrêts, de l'amende ou d'une peine d'emprisonnement ne dépassant pas 6 mois;
-b) des infractions au code pénal commises par négligence; (102)
-c) des infractions dont la connaissance lui est spécialement attribuée par la loi d'application du code pénal et de la loi fédérale sur le droit pénal administratif, par une autre loi ou
-un règlement cantonal;(43)
-d) des infractions aux dispositions pénales du droit fédéral autre que le code pénal sous réserve de la lettre e; (102)
-e) des infractions à la loi fédérale sur les stupéfiants à propos desquelles le Ministère public n'entend pas requérir une peine supérieure à 5 ans de réclusion. Le Tribunal de police
-est lié par ce maximum de peine. Cependant, lorsqu'il estime qu'une peine supérieure devrait être infligée, il renvoie la cause au Ministère public. Cette décision n'est pas
-susceptible de recours. (102)
-2 Le Tribunal de police connaît, avec le consentement du prévenu, de toutes les infractions au code pénal pour lesquelles le Ministère public n'entend pas requérir une peine privative
-de liberté supérieure à 18 mois. Le Tribunal de police est lié par ce maximum de peine. Cependant, lorsqu'il estime qu'une peine supérieure devrait être infligée, il renvoie la cause au
-Ministère public. Cette décision n'est pas susceptible de recours.(102)
-3 S'il y a concours entre une infraction à la loi fédérale sur les stupéfiants et une infraction à une autre loi, le Tribunal de police connaît également de cette autre infraction, dans les
-limites fixées à l'alinéa 1, lettre e. Si cette autre infraction est passible de la réclusion, le consentement du prévenu est nécessaire.(102)
-4 Le Tribunal de police exerce, en outre, les attributions qui lui sont conférées par la loi d'application du code pénal et de la loi fédérale sur le droit administratif, ainsi que par le code de
-procédure pénale.(102)
-
-Titre VI(39) Cour de justice, Cour d'assises et Cour correctionnelle
+Titre VI(39) Cour de justice, Cour d’assises et Cour correctionnelle
 Chapitre I(39) Cour de justice
 Art. 29(64)
-1 La Cour de justice comprend 12 à 18 juges, dont un président, un vice-président, 10 à 20 juges suppléants, dont 5 désignés pour siéger en priorité à la Chambre d'appel des
-prud'hommes, 10 juges assesseurs rattachés à la Chambre d'appel en matière de baux et loyers, soit 5 choisis dans les groupements représentatifs des locataires et 5 dans les milieux
-immobiliers, ainsi que 2 juges assesseurs et 4 juges assesseurs suppléants rattachés à la Chambre d'accusation pour l'examen des demandes de mise en liberté et de prolongation de
+1 La Cour de justice comprend 12 à 18 juges, dont un président, un vice-président, 10 à 20 juges suppléants, dont 5 désignés pour siéger en priorité à la Chambre d’appel des
+prud’hommes, 10 juges assesseurs rattachés à la Chambre d’appel en matière de baux et loyers, soit 5 choisis dans les groupements représentatifs des locataires et 5 dans les milieux
+immobiliers, ainsi que 2 juges assesseurs et 4 juges assesseurs suppléants rattachés à la Chambre d’accusation pour l’examen des demandes de mise en liberté et de prolongation de
 la détention.(105)
 2 Les juges réunis en plenum se répartissent les fonctions. Ils se suppléent entre eux.
 Art. 30(64)
 1 La Cour de justice comprend :
 a) des chambres civiles;
 b) (96)
-c) 1 chambre fonctionnant en qualité d'autorité de surveillance;
+c) 1 chambre fonctionnant en qualité d’autorité de surveillance;
 d) 1 chambre de recours;
-e) 1 chambre d'appel en matière de baux et loyers;
+e) 1 chambre d’appel en matière de baux et loyers;
 f) 1 chambre pénale;
-g) 1 chambre d'accusation. (98)
+g) 1 chambre d’accusation.(98)
 2 Chaque chambre siège à 3 juges; elle est présidée par le président de la cour, par le vice-président ou par le juge désigné en plenum.
 3 Le président de la cour procède, en Chambre du conseil, à la répartition des causes entre les chambres.
 Art. 31(64)
 1 Les chambres civiles connaissent :
-a) en qualité de juridiction d'appel :
+a) en qualité de juridiction d’appel :
 1° des jugements prononcés par le Tribunal de première instance au fond, sur incident ou exception, sous réserve des compétences de la Cour mixte prévues par la loi sur la
-juridiction des prud'hommes, du 21 juin 1990,
+juridiction des prud’hommes, du 21 juin 1990,
 2° sous la même réserve, des jugements prononcés par le juge de paix chargé des conciliations; (91)
 b) en qualité de juridiction cantonale unique :
-1° des causes que les parties conviennent de porter directement devant la Cour de justice sans s'adresser au Tribunal de première instance dans les cas seulement où
-l'appel en aurait été recevable,
-2° des causes pour lesquelles les lois fédérales ou cantonales ne prévoient qu'une seule juridiction cantonale,
+1° des causes que les parties conviennent de porter directement devant la Cour de justice sans s’adresser au Tribunal de première instance dans les cas seulement où
+l’appel en aurait été recevable,
+2° des causes pour lesquelles les lois fédérales ou cantonales ne prévoient qu’une seule juridiction cantonale,
 3° des causes relatives au droit de réponse (art. 28 l, du code civil), (73)
 4° des causes relatives à la protection des raisons de commerce (art. 956, CO), (73)
 c) en qualité de juridiction supérieure en matière de concordat : des causes pour lesquelles la législation fédérale le prévoit;
 d) en qualité de juridiction de recours : des ordonnances du Tribunal de première instance, statuant en matière de mesures provisionnelles.
 2 Les chambres civiles, siégeant en Chambre du conseil, fonctionnent :
-a) comme autorité chargée de prononcer l'adoption;
-b) comme juridiction cantonale en matière de mesures conservatoires ou provisionnelles dans les causes pour lesquelles les lois fédérales ou cantonales ne prévoient qu'une
+a) comme autorité chargée de prononcer l’adoption;
+b) comme juridiction cantonale en matière de mesures conservatoires ou provisionnelles dans les causes pour lesquelles les lois fédérales ou cantonales ne prévoient qu’une
 seule instance cantonale.
 Art. 32(64)
-S'il existe une connexité entre l'une des actions dont la cour connaît en vertu de l'article 31, alinéa 1, lettre b, chiffres 2° et 3°, et une autre action, la cour connaît également de celle-ci, à
-condition qu'elle soit susceptible de recours en réforme au Tribunal fédéral.
+S’il existe une connexité entre l’une des actions dont la cour connaît en vertu de l’article 31, alinéa 1, lettre b, chiffres 2° et 3°, et une autre action, la cour connaît également de celle-ci, à
+condition qu’elle soit susceptible de recours en réforme au Tribunal fédéral.
 Art. 33(64)
-Lorsqu'une chambre civile entend déroger à la jurisprudence, elle ne peut le faire qu'à la suite d'une décision prise par l'ensemble des chambres civiles. Cette décision lie la chambre
-qui doit statuer sur la demande ou l'appel.
+Lorsqu’une chambre civile entend déroger à la jurisprudence, elle ne peut le faire qu’à la suite d’une décision prise par l’ensemble des chambres civiles. Cette décision lie la chambre
+qui doit statuer sur la demande ou l’appel.
 Art. 34(96)
 Art. 35(115)
-Une chambre fonctionne comme autorité de surveillance de l'autorité tutélaire, du registre foncier, du registre du commerce et du registre des régimes matrimoniaux. Elle siège en
+Une chambre fonctionne comme autorité de surveillance de l’autorité tutélaire, du registre foncier, du registre du commerce et du registre des régimes matrimoniaux. Elle siège en
 Chambre du conseil.
 Art. 35A(64)
 1 Une chambre fonctionne comme autorité de recours :
-a) du Tribunal de la jeunesse;
+a) du juge des enfants et du Tribunal de la jeunesse; (134)
 b) de la commission de surveillance des professions de la santé et des droits des patients pour les décisions rendues en application de la loi concernant la privation de liberté à
-des fins d'assistance, du 7 avril 2006; (133)
-c) du Tribunal tutélaire en matière d'interdiction, de conseil légal et de privation de liberté à des fins d'assistance; (103)
-d) du département de l'instruction publique en vertu de la loi sur le placement des mineurs hors du foyer familial. (85)
-e) de la Justice de paix, pour les décisions rendues en application de l'article 1, lettres e à j, de la loi d'application du code civil et du code des obligations. (103)
+des fins d’assistance, du 7 avril 2006;(133)
+c) du Tribunal tutélaire en matière d’interdiction, de conseil légal et de privation de liberté à des fins d’assistance; (103)
+d) du département de l’instruction publique en vertu de la loi sur le placement des mineurs hors du foyer familial. (85)
+e) de la Justice de paix, pour les décisions rendues en application de l’article 1, lettres e à j, de la loi d’application du code civil et du code des obligations. (103)
 2 Elle siège en Chambre du conseil.
 Art. 35B(70)
-1 La Chambre d'appel en matière de baux et loyers connaît des jugements rendus par le Tribunal des baux et loyers dans les contestations fondées sur l'article 56A. (110)
-2 Elle siège avec le concours de 2 juges assesseurs représentant respectivement les groupements visés à l'article 29, alinéa 1.
+1 La Chambre d’appel en matière de baux et loyers connaît des jugements rendus par le Tribunal des baux et loyers dans les contestations fondées sur l’article 56A. (110)
+2 Elle siège avec le concours de 2 juges assesseurs représentant respectivement les groupements visés à l’article 29, alinéa 1.
 Art. 35C(65)
 La Chambre pénale connaît :
 a) des appels des jugements du Tribunal de police;
-b) de tous les cas qui sont attribués à la Cour de justice par la loi d'application du code pénal et d'autres lois fédérales en matière pénale, du 14 mars 1975, ainsi que par le code
-de procédure pénale, du 29 septembre 1977;
+b) des appels des jugements du Tribunal d’application des peines et des mesures; (134)
+c) de tous les cas qui sont attribués à la Cour de justice par la loi d'application du code pénal suisse et d'autres lois fédérales en matière pénale, du 17 novembre 2006, ainsi que
+par le code de procédure pénale, du 29 septembre 1977.(135)
 
-c) des confiscations ou dévolutions fondées sur les articles 24 de la loi fédérale sur les stupéfiants, du 3 octobre 1951, et 33 de la loi fédérale sur l'acquisition d'immeubles par
-des personnes domiciliées à l'étranger, du 16 décembre 1983. La procédure est réglée par les articles 218H à 218J du code de procédure pénale, du 29 septembre 1977. (78)
-
-Chapitre II(39) Cour d'assises
+Chapitre II(39) Cour d’assises
 Art. 36(39)
-1 La Cour d'assises est composée du président de la Cour de justice ou du juge délégué par lui, qui la préside, et de 12 jurés.
-2 Elle connaît :
-a) des infractions au code pénal passibles de réclusion pouvant dépasser 5 ans, à propos desquelles le procureur général entend requérir une peine supérieure à 5 ans de
-réclusion;(92)
-b) des infractions à la loi fédérale sur les stupéfiants, du 3 octobre 1951, à propos desquelles le procureur général entend requérir une peine supérieure à 5 ans de réclusion. (41)
+1 La Cour d’assises est composée du président de la Cour de justice ou du juge délégué par lui, qui la préside, et de 12 jurés.
+2 Elle connaît des infractions à propos desquelles le procureur général entend requérir une peine privative de liberté supérieure à 8 ans. (134)
 
 Chapitre III(39) Cour correctionnelle
+
 Art. 37(39)
-La Cour correctionnelle siège avec ou sans le concours du jury.
-Art. 37A(39)
-1 La Cour correctionnelle avec jury est composée d'un juge de la Cour de justice, qui la préside, et de 6 jurés.
-2 Elle connaît :
-a) de toutes les infractions dont la connaissance lui est spécialement attribuée par la loi;
-b) de toutes les infractions que la loi ne place pas expressément dans la compétence d'une autre juridiction.
-3 Elle ne peut prononcer une peine supérieure à 5 ans de réclusion. Toutefois, en cas d'application des articles 67 et 68 du code pénal, la peine peut être, au maximum, de 7 ans et
-demi de réclusion.(92)
-Art. 37B(64)
-La Chambre pénale de la cour constitue la Cour correctionnelle siégeant sans le concours du jury.
+1 La Cour correctionnelle siège avec ou sans le concours du jury.
+2 La Cour correctionnelle avec jury est composée d'un juge de la Cour de justice, qui la préside, et de 6 jurés. (134)
+3 La Chambre pénale de la Cour de justice constitue la Cour correctionnelle siégeant sans le concours du jury. (134)
+Art. 37A(134)
+1 La Cour correctionnelle connaît des infractions à propos desquelles le procureur général entend requérir une peine privative de liberté supérieure à 2 ans, mais ne dépassant pas 8
+ans.
+2 La Cour correctionnelle est liée par ce maximum de peine. Cependant, lorsqu'elle estime qu'une peine supérieure devrait être prononcée, elle renvoie la cause au procureur général.
+Cette décision n'est pas susceptible de recours.
+Art. 37B(134)
 
 Chapitre IV(50) Jury
 Art. 37C(50) Jurés
 Les jurés sont pris parmi les électeurs âgés de plus de 25 ans et de moins de 60 ans, domiciliés à Genève.
 Art. 37D(50) Déchéance
 Ne peuvent être jurés :
-a) les personnes condamnées à la réclusion ou à l'emprisonnement pour une infraction intentionnelle, tant qu'elles n'ont pas obtenu leur réhabilitation; toutefois, les condamnations
-avec sursis cessent d'être prises en considération une année après l'expiration du délai d'épreuve;
-b) les personnes ayant fait l'objet, en vertu d'une décision judiciaire, d'un internement pour alcoolisme, toxicomanie ou trouble mental, ayant pris fin moins de 10 ans auparavant;
-c) les faillis déclarés inexcusables, tant que leur réhabilitation n'a pas été prononcée.
+a) les personnes condamnées à la réclusion ou à l’emprisonnement pour une infraction intentionnelle, tant qu’elles n’ont pas obtenu leur réhabilitation; toutefois, les
+condamnations avec sursis cessent d’être prises en considération une année après l’expiration du délai d’épreuve;
+b) les personnes ayant fait l’objet, en vertu d’une décision judiciaire, d’un internement pour alcoolisme, toxicomanie ou trouble mental, ayant pris fin moins de 10 ans auparavant;
+c) les faillis déclarés inexcusables, tant que leur réhabilitation n’a pas été prononcée.
 Art. 37E (50) Incapacités
-Ne peuvent siéger les personnes qu'une infirmité ou la méconnaissance de la langue française empêche de suivre les débats ou de participer aux délibérations.
+Ne peuvent siéger les personnes qu’une infirmité ou la méconnaissance de la langue française empêche de suivre les débats ou de participer aux délibérations.
 Art. 37F(50) Incompatibilités
 Les fonctions de juré sont incompatibles avec celles :
-a) de conseiller d'Etat;
+a) de conseiller d’Etat;
 b) de magistrat du pouvoir judiciaire;
-c) d'ecclésiastique.
+c) d’ecclésiastique.
 Art. 37G(50) Procédure de nomination
 1 Chaque année, il est dressé une liste de présentation de 1 700 jurés au moins pour tous les conseils municipaux du canton. (88)
 2 Chaque commune en fournit un nombre correspondant à 1% de ses habitants de nationalité suisse, toute fraction supérieure à 50 habitants comptant pour une centaine; toutefois,
 chaque commune désigne au moins 3 jurés.
-3 Le tableau de répartition est arrêté par le Conseil d'Etat sur la base de la population au 31 décembre de l'année précédente.
+3 Le tableau de répartition est arrêté par le Conseil d’Etat sur la base de la population au 31 décembre de l’année précédente.
 4 Les jurés sont désignés, en séance publique, par chaque conseil municipal et choisis parmi les électeurs domiciliés dans la commune, compte tenu des articles 37C à 37F. Le Conseil
 peut faire préparer sa liste par une commission.
-5 Cette désignation a lieu, pour l'année suivante, avant le 15 avril de chaque année.
-6 Les noms des jurés ainsi désignés sont transmis, avant le 1 er mai, par l'autorité communale au Conseil d'Etat qui charge le chef du département des institutions (131) de s'assurer
-qu'ils figurent sur le fichier de la population et qu'aucun n'est exclu par la loi des fonctions de juré, et de transmettre les listes au président du Grand Conseil.
-7 La loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985, fixe la procédure à suivre pour l'établissement de la liste définitive des
+5 Cette désignation a lieu, pour l’année suivante, avant le 15 avril de chaque année.
+6 Les noms des jurés ainsi désignés sont transmis, avant le 1 er mai, par l’autorité communale au Conseil d’Etat qui charge le chef du département des institutions (131) de s’assurer
+qu’ils figurent sur le fichier de la population et qu’aucun n’est exclu par la loi des fonctions de juré, et de transmettre les listes au président du Grand Conseil.
+7 La loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985, fixe la procédure à suivre pour l’établissement de la liste définitive des
 1 500 jurés.(88)
 Art. 37H(50) Obligation
 Les fonctions de juré sont obligatoires.
 Art. 37I(50) Avis aux jurés
-Le Conseil d'Etat informe chaque juré de sa nomination.
+Le Conseil d’Etat informe chaque juré de sa nomination.
 Art. 37J (50) Noms rayés de la liste
-1 Le Conseil d'Etat communique au président de la Cour de justice la liste des jurés et les avis de nomination qui n'ont pu être délivrés.
-2 Le président de la Cour de justice raie de la liste les noms des jurés qui n'ont pas été atteints, ainsi que les noms de ceux qui ne remplissent pas les conditions légales pour siéger.
+1 Le Conseil d’Etat communique au président de la Cour de justice la liste des jurés et les avis de nomination qui n’ont pu être délivrés.
+2 Le président de la Cour de justice raie de la liste les noms des jurés qui n’ont pas été atteints, ainsi que les noms de ceux qui ne remplissent pas les conditions légales pour siéger.
 3 Procès-verbal est dressé de ces opérations.
 
 Titre VII Ministère public
@@ -312,64 +296,64 @@ Art. 38(94)
 2 Le magistrat qui a exercé la fonction de procureur général, de procureur ou de substitut et qui a été élu ultérieurement dans une autre juridiction peut exercer, à titre exceptionnel et
 comme suppléant, sa précédente fonction.
 Art. 39(94)
-Si leur ministère est requis devant un tribunal, le procureur général, les procureurs et les substituts sont remplacés, en cas d'absence ou d'empêchement, par un juge ou un juge
+Si leur ministère est requis devant un tribunal, le procureur général, les procureurs et les substituts sont remplacés, en cas d’absence ou d’empêchement, par un juge ou un juge
 suppléant de ce tribunal.
 Art. 40(94)
-En cas de maladie, d'absence ou d'empêchement prolongé, le procureur général est remplacé par le procureur désigné par lui ou, à défaut, par le premier en rang des procureurs ou
+En cas de maladie, d’absence ou d’empêchement prolongé, le procureur général est remplacé par le procureur désigné par lui ou, à défaut, par le premier en rang des procureurs ou
 des substituts.
 Art. 41(94)
 Art. 42(94)
-1 Le procureur général organise l'activité du Ministère public.
-
+1 Le procureur général organise l’activité du Ministère public.
 2 Il répartit les fonctions du Ministère public entre lui, les procureurs et les substituts.
 3 Le Ministère public doit se faire représenter devant les juridictions pénales.
 Art. 43
 1 Outre les attributions qui lui sont conférées par le code de procédure pénale, le procureur général veille : (53)
 a) au maintien des lois et règlements;
 b) à la conservation des droits et des propriétés publiques;
-c) en général à tout ce qui peut concerner l'ordre public.
-2 Il défère toutes les infractions aux lois, qui parviennent à sa connaissance, au Conseil d'Etat ou aux tribunaux, suivant la nature desdites infractions.
+c) en général à tout ce qui peut concerner l’ordre public.
+2 Il défère toutes les infractions aux lois, qui parviennent à sa connaissance, au Conseil d’Etat ou aux tribunaux, suivant la nature desdites infractions.
 Art. 44(69)
-1 Devant la Cour de justice et le Tribunal de première instance, le procureur général est entendu, à sa demande, chaque fois qu'il l'estime nécessaire en raison de l'intérêt public ainsi
-que dans les causes concernant l'état des personnes et les mineurs.
+1 Devant la Cour de justice et le Tribunal de première instance, le procureur général est entendu, à sa demande, chaque fois qu’il l’estime nécessaire en raison de l’intérêt public ainsi
+que dans les causes concernant l’état des personnes et les mineurs.
 2 Il doit être entendu dans toutes les causes concernant les interdits, les absents, les successions vacantes, dans les déclinatoires pour incompétence, les causes en vérification
-d'écritures, en interprétation et en révision de jugements et dans tous les autres cas où la loi le prescrit.
+d’écritures, en interprétation et en révision de jugements et dans tous les autres cas où la loi le prescrit.
 3 Toutefois, le procureur général ne peut appeler que dans les causes où il est partie.
+
 Art. 45(94)
-1 En dehors des cas où l'exécution forcée a lieu en conformité de la loi sur la poursuite pour dettes et la faillite, le Ministère public est chargé de tenir la main à l'exécution des
-jugements. Il poursuit ou surveille cette exécution dans toutes les dispositions qui intéressent l'ordre public.
-2 Il peut, sur la demande des parties, enjoindre aux huissiers de prêter leur ministère et requérir main-forte, lorsque c'est nécessaire.
+1 En dehors des cas où l’exécution forcée a lieu en conformité de la loi sur la poursuite pour dettes et la faillite, le Ministère public est chargé de tenir la main à l’exécution des
+jugements. Il poursuit ou surveille cette exécution dans toutes les dispositions qui intéressent l’ordre public.
+2 Il peut, sur la demande des parties, enjoindre aux huissiers de prêter leur ministère et requérir main-forte, lorsque c’est nécessaire.
 3 Les agents de la force publique peuvent, à cet effet, être requis directement par le Ministère public.
 Art. 46(94)
 Outre les attributions ci-dessus, le procureur général, les procureurs et les substituts exercent toutes les autres attributions particulières que les lois leur accordent.
 
-Titre VIII Juges d'instruction
+Titre VIII Juges d’instruction
 Art. 47(44)
-1 Le collège des juges d'instruction se compose de 9 à 15 membres, dont un président et un vice-président.
-2 Le président du collège, ou, à défaut, le vice-président organise et coordonne l'activité de la juridiction. Il décide de l'attribution des procédures, veille à l'avancement de celles-ci et
-modifie s'il y a lieu les décisions prises à cet égard. Il assure à ses collègues aide et conseils.(93)
-3 En cas d'absence ou d'empêchement d'un des juges d'instruction, celui-ci peut être remplacé dans tout ou partie de ses attributions par un autre juge d'instruction, par un des juges du
-Tribunal de première instance ou par un des juges suppléants de ce tribunal.
+1 Le collège des juges d’instruction se compose de 9 à 15 membres, dont un président et un vice-président.
+2 Le président du collège, ou, à défaut, le vice-président organise et coordonne l’activité de la juridiction. Il décide de l’attribution des procédures, veille à l’avancement de celles-ci et
+modifie s’il y a lieu les décisions prises à cet égard. Il assure à ses collègues aide et conseils.(93)
+3 En cas d’absence ou d’empêchement d’un des juges d’instruction, celui-ci peut être remplacé dans tout ou partie de ses attributions par un autre juge d’instruction, par un des juges
+du Tribunal de première instance ou par un des juges suppléants de ce tribunal.
 Art. 47A(87)
-1 Le collège des juges d'instruction comprend une section formée d'au moins 4 juges spécialisés à qui sont, en priorité, attribuées les affaires complexes, de nature économique ou
+1 Le collège des juges d’instruction comprend une section formée d’au moins 4 juges spécialisés à qui sont, en priorité, attribuées les affaires complexes, de nature économique ou
 criminelle.
 2 Les juges de cette section sont déchargés de la permanence.
 Art. 48(44)
-1 Le juge d'instruction accomplit tous les actes de l'instruction préparatoire et ceux relevant de l'entraide judiciaire. Il exerce en outre les attributions particulières que lui confère la loi.
+1 Le juge d’instruction accomplit tous les actes de l’instruction préparatoire et ceux relevant de l’entraide judiciaire. Il exerce en outre les attributions particulières que lui confère la loi.
 2 Il a le droit de requérir directement la force publique.
-3 Dans les cas prévus par la loi, le juge d'instruction peut déléguer à un officier de police judiciaire certaines de ses compétences.
+3 Dans les cas prévus par la loi, le juge d’instruction peut déléguer à un officier de police judiciaire certaines de ses compétences.
 Art. 49
-1 Dans l'exercice de ses fonctions, le juge d'instruction doit être accompagné d'un greffier ou d'un commis assermenté. Le greffier dresse les actes écrits de la procédure. (44)
-2 En cas d'absence ou d'empêchement du greffier ou des commis assermentés, leurs fonctions peuvent être momentanément remplies par un citoyen, nommé d'office par un juge
-d'instruction et auquel ce magistrat fait prêter serment d'écrire fidèlement tout ce qu'il lui dictera.
+1 Dans l’exercice de ses fonctions, le juge d’instruction doit être accompagné d’un greffier ou d’un commis assermenté. Le greffier dresse les actes écrits de la procédure. (44)
+2 En cas d’absence ou d’empêchement du greffier ou des commis assermentés, leurs fonctions peuvent être momentanément remplies par un citoyen, nommé d’office par un juge
+d’instruction et auquel ce magistrat fait prêter serment d’écrire fidèlement tout ce qu’il lui dictera.
 
-Titre IX Chambre d'accusation
+Titre IX Chambre d’accusation
 Art. 50(101)
-Les juges assesseurs de la Chambre d'accusation peuvent être remplacés par les juges assesseurs suppléants du Tribunal de police.
+Les juges assesseurs de la Chambre d’accusation peuvent être remplacés par les juges assesseurs suppléants du Tribunal de police.
 Art. 50A(82)
-1 La Chambre d'accusation exerce les compétences qui lui sont conférées par le code de procédure pénale et par la loi d'application du code pénal et d'autres lois fédérales en matière
+1 La Chambre d’accusation exerce les compétences qui lui sont conférées par le code de procédure pénale et par la loi d’application du code pénal et d’autres lois fédérales en matière
 pénale.
-2 Lorsqu'elle est saisie d'une demande de mise en liberté ou de prolongation de la détention, elle est composée d'un juge à la Cour, qui la préside, assisté de 2 juges assesseurs élus à
+2 Lorsqu’elle est saisie d’une demande de mise en liberté ou de prolongation de la détention, elle est composée d’un juge à la Cour, qui la préside, assisté de 2 juges assesseurs élus à
 cet effet.(98)
 
 Titre X Cour de cassation
@@ -380,70 +364,81 @@ Art. 51(52)
 Art. 52(52)
 La Cour de cassation connaît des pourvois en cassation et en révision.
 Art. 53(94)
-Le procureur général, un procureur ou un substitut remplissent devant cette cour l'office de Ministère public.
+Le procureur général, un procureur ou un substitut remplissent devant cette cour l’office de Ministère public.
 Art. 54(84)
-Les fonctions de membre de la Cour de cassation sont compatibles avec celles de professeur à la faculté de droit de l'université de Genève et d'avocat.
+Les fonctions de membre de la Cour de cassation sont compatibles avec celles de professeur à la faculté de droit de l’université de Genève et d’avocat.
 Art. 55(52)
-Les avocats ne peuvent accepter les fonctions de membre titulaire de la Cour de cassation qu'en renonçant à exercer leur profession devant les juridictions pénales.
+Les avocats ne peuvent accepter les fonctions de membre titulaire de la Cour de cassation qu’en renonçant à exercer leur profession devant les juridictions pénales.
+
+Titre XA(134) Tribunal d’application des peines et des mesures
+Art. 55A(134) Composition
+1 Le Tribunal d’application des peines et des mesures se compose d'une ou plusieurs chambres formées chacune d'un juge au Tribunal de première instance, qui la préside.
+2 Toutefois, le tribunal siège dans la composition de trois juges dans les procédures postérieures à une décision rendue par la Chambre d’accusation, la Cour correctionnelle ou la Cour
+d’assises.
+Art. 55B(135) Compétences
+Les compétences du Tribunal d'application des peines et des mesures sont définies par la loi d'application du code pénal suisse et d'autres lois fédérales en matière pénale, du 17
+novembre 2006, ainsi que par le code de procédure pénale, du 29 septembre 1977.
+Art. 55C(134) Procédure
+La procédure devant le Tribunal d’application des peines et des mesures est régie par le code de procédure pénale, du 29 septembre 1977.
 
 Titre XI(108) Tribunal administratif
 Art. 56(108) Composition
 Le Tribunal administratif se compose de 5 juges, dont un président et un vice-président, et de 5 suppléants.
 Art. 56A(108) Recours
-1 Le Tribunal administratif est l'autorité supérieure ordinaire de recours en matière administrative.
+1 Le Tribunal administratif est l’autorité supérieure ordinaire de recours en matière administrative.
 2 Le recours au Tribunal administratif est ouvert contre les décisions des autorités et juridictions administratives, au sens des articles 4, 5, 6, alinéa 1, lettre d et 57, de la loi sur la
 procédure administrative, du 12 septembre 1985, sauf exception prévue par la loi.
-3 Le recours au Tribunal administratif est également ouvert dans d'autres cas, lorsque la loi le prévoit expressément.
-
+3 Le recours au Tribunal administratif est également ouvert dans d’autres cas, lorsque la loi le prévoit expressément.
 Art. 56B(108) Exclusion du recours
-1 Le recours au Tribunal administratif n'est pas recevable contre les décisions pour lesquelles le droit fédéral ou une loi cantonale prévoit une autre voie de recours.
-2 Il n'est pas recevable contre les décisions des instances suivantes :
-a) la commission de recours des fonctionnaires de l'instruction publique;
-b) la commission de recours de l'université;
+1 Le recours au Tribunal administratif n’est pas recevable contre les décisions pour lesquelles le droit fédéral ou une loi cantonale prévoit une autre voie de recours.
+
+2 Il n’est pas recevable contre les décisions des instances suivantes :
+a) la commission de recours des fonctionnaires de l’instruction publique;
+b) la commission de recours de l’université;
 c) la commission de recours des fonctionnaires de police et de la prison;
-d) la commission cantonale de recours de police des étrangers, sauf lorsqu'elle statue en matière de mesures de contrainte en vertu du chapitre II de la loi d'application de la loi
-fédérale sur le séjour et l'établissement des étrangers, du 16 juin 1988;
+d) la commission cantonale de recours de police des étrangers, sauf lorsqu’elle statue en matière de mesures de contrainte en vertu du chapitre II de la loi d’application de la loi
+fédérale sur le séjour et l’établissement des étrangers, du 16 juin 1988;
 e) le Tribunal cantonal des assurances sociales; (119)
 f) la commission centrale des améliorations foncières. (119)
-3 Il n'est pas non plus recevable contre les décisions suivantes :
+3 Il n’est pas non plus recevable contre les décisions suivantes :
 a) décisions portant sur des subventions, crédits, garanties, indemnités et autres avantages ou prestations pécuniaires de droit public auxquels la loi ne confère pas un droit;
-b) décisions relatives à l'approbation d'actes normatifs, de budgets ou de tarifs;
-c) décisions portant sur des remises ou des ajournements d'impôts, d'émoluments ou d'autres contributions publiques;
+b) décisions relatives à l’approbation d’actes normatifs, de budgets ou de tarifs;
+c) décisions portant sur des remises ou des ajournements d’impôts, d’émoluments ou d’autres contributions publiques;
 d) décisions portant sur le refus de concessions auxquelles la loi ne confère pas un droit;
-e) décisions sur la révocation totale ou partielle d'une décision contre laquelle le recours au Tribunal administratif n'est pas ouvert, sauf dans les cas visés aux lettres a, c et d du
+e) décisions sur la révocation totale ou partielle d’une décision contre laquelle le recours au Tribunal administratif n’est pas ouvert, sauf dans les cas visés aux lettres a, c et d du
 présent alinéa.
-4 Le recours au Tribunal administratif n'est recevable que dans la mesure où une disposition légale, réglementaire ou statutaire spéciale le prévoit contre les décisions suivantes :
-a) décisions concernant le statut et les rapports de service des fonctionnaires et autres membres du personnel de l'Etat, des communes, et des autres corporations et
-établissements de droit public; toutefois, lorsque ces décisions sont prises en application de l'article 5, alinéa 1, de la loi fédérale du 24 mars 1995 sur l'égalité entre femmes et
+4 Le recours au Tribunal administratif n’est recevable que dans la mesure où une disposition légale, réglementaire ou statutaire spéciale le prévoit contre les décisions suivantes :
+a) décisions concernant le statut et les rapports de service des fonctionnaires et autres membres du personnel de l’Etat, des communes, et des autres corporations et
+établissements de droit public; toutefois, lorsque ces décisions sont prises en application de l’article 5, alinéa 1, de la loi fédérale du 24 mars 1995 sur l’égalité entre femmes et
 hommes, le recours au Tribunal administratif est en tout état de cause ouvert, si aucune autre instance de recours indépendante cantonale ne peut être saisie;
 b) décisions relatives aux examens scolaires et professionnels;
-c) décisions relatives à l'attribution des marchés publics.
+c) décisions relatives à l’attribution des marchés publics.
 Art. 56C(119)
 Art. 56D(108) Protection civile
-Le Tribunal administratif connaît en instance unique des contestations prévues à l'article 65, alinéa 1, de la loi fédérale du 17 juin 1994 sur la protection civile et à l'article 15 de la loi
+Le Tribunal administratif connaît en instance unique des contestations prévues à l’article 65, alinéa 1, de la loi fédérale du 17 juin 1994 sur la protection civile et à l’article 15 de la loi
 fédérale du 4 octobre 1963 sur les constructions de protection civile.
 Art. 56E (116) Droit de rectification des institutions
-Le Tribunal administratif connaît en instance unique des contestations prévues à l'article 38 de la loi sur l'information du public et l'accès aux documents, du 5 octobre 2001.
+Le Tribunal administratif connaît en instance unique des contestations prévues à l’article 38 de la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001.
 Art. 56F(116) Plénum et section
 1 Le Tribunal administratif siège, au nombre de 5 juges, en matière de :
-a) votations et d'élections;
+a) votations et d’élections;
 b) contentieux de la fonction publique;
-c) décisions relatives à l'acquisition d'immeubles par des personnes à l'étranger;
-d) décisions de l'office cantonal du logement;
-e) décisions de la commission cantonale de conciliation et d'estimation;
+c) décisions relatives à l’acquisition d’immeubles par des personnes à l’étranger;
+d) décisions de l’office cantonal du logement;
+e) décisions de la commission cantonale de conciliation et d’estimation;
 f) décisions des commissions de recours;
-g) décisions du Conseil d'Etat.
+g) décisions du Conseil d’Etat.
 2 Dans les autres causes, le Tribunal administratif peut, par règlement, décider de siéger en section de 3 juges.
-3 Lorsqu'une section entend se prononcer sur une question de principe, changer de jurisprudence ou amorcer un tel changement, elle ne peut le faire qu'à la suite d'une décision du
+3 Lorsqu’une section entend se prononcer sur une question de principe, changer de jurisprudence ou amorcer un tel changement, elle ne peut le faire qu’à la suite d’une décision du
 tribunal siégeant à 5 juges.
 Art. 56G(116) Action pécuniaire
 1 Le Tribunal administratif siégeant au nombre de 5 juges connaît en instance unique des actions relatives à des prétentions de nature pécuniaire fondées sur le droit public cantonal,
-de même que sur la loi fédérale du 24 mars 1995 sur l'égalité entre femmes et hommes, qui ne peuvent pas faire l'objet d'une décision au sens de l'article 56A, alinéa 2, de la présente
+de même que sur la loi fédérale du 24 mars 1995 sur l’égalité entre femmes et hommes, qui ne peuvent pas faire l’objet d’une décision au sens de l’article 56A, alinéa 2, de la présente
 loi, et qui découlent :
-a) des rapports entre l'Etat, les communes, les autres corporations et établissements de droit public et leurs agents publics;
-b) des régimes de retraite des agents publics de l'Etat, des communes et des autres corporations et établissements de droit public;
-c) d'un contrat de droit public.
-2 Les dispositions sur les recours de la loi sur la procédure administrative, du 12 septembre 1985, s'appliquent par analogie aux actions visées à l'alinéa 1.
+a) des rapports entre l’Etat, les communes, les autres corporations et établissements de droit public et leurs agents publics;
+b) des régimes de retraite des agents publics de l’Etat, des communes et des autres corporations et établissements de droit public;
+c) d’un contrat de droit public.
+2 Les dispositions sur les recours de la loi sur la procédure administrative, du 12 septembre 1985, s’appliquent par analogie aux actions visées à l’alinéa 1.
 Art. 56H(116) Conciliation
 1 Le Tribunal administratif peut en tout temps procéder à une tentative de conciliation.
 2 Il peut déléguer un de ses membres à cet effet.
@@ -452,16 +447,16 @@ Le Tribunal administratif prononce ses arrêts et décisions en Chambre du conse
 
 Titre XIA(108) Tribunal des conflits
 Art. 56J (116) But et composition
-1 Le Tribunal des conflits est chargé de trancher les questions de compétence entre une juridiction administrative d'une part et une juridiction civile ou pénale d'autre part.
-2 Il est composé de 3 juges, à savoir d'un président, d'un membre du Tribunal administratif et d'un membre de la Cour de justice.
+1 Le Tribunal des conflits est chargé de trancher les questions de compétence entre une juridiction administrative d’une part et une juridiction civile ou pénale d’autre part.
+2 Il est composé de 3 juges, à savoir d’un président, d’un membre du Tribunal administratif et d’un membre de la Cour de justice.
 3 Le président du Tribunal des conflits et son suppléant sont élus en même temps et selon le même mode que les autres magistrats du pouvoir judiciaire.
 4 Les autres juges sont désignés par leur juridiction respective.
 Art. 56K(116) Greffe
 Le greffe du Tribunal administratif fonctionne comme greffe du Tribunal des conflits.
 Art. 56L(116) Objet du recours et procédure
-1 Toute partie peut recourir auprès du Tribunal des conflits contre une décision rendue en dernière instance cantonale par l'une des juridictions mentionnées à l'article 56H, alinéa 1, cidessus :
-a) lorsque la juridiction a admis sa compétence et que le recourant allègue que le litige ressortit à l'autre ordre de juridiction;
-b) lorsque la juridiction a décliné sa compétence pour le motif que le litige ressortit à l'autre ordre de juridiction et que le recourant allègue qu'elle l'a fait à tort.
+1 Toute partie peut recourir auprès du Tribunal des conflits contre une décision rendue en dernière instance cantonale par l’une des juridictions mentionnées à l’article 56H, alinéa 1, cidessus :
+a) lorsque la juridiction a admis sa compétence et que le recourant allègue que le litige ressortit à l’autre ordre de juridiction;
+b) lorsque la juridiction a décliné sa compétence pour le motif que le litige ressortit à l’autre ordre de juridiction et que le recourant allègue qu’elle l’a fait à tort.
 2 La procédure de recours devant le Tribunal des conflits est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 
 Titre XII(52) Tribunal des baux et loyers
@@ -474,39 +469,39 @@ b) sur les litiges relevant de la loi protégeant les garanties fournies par les
 e et VIIIe bis du code des obligations, portant sur une chose
 
 Art. 56N(116)
-1 Le Tribunal des baux et loyers se compose d'une ou plusieurs chambres formées chacune d'un juge du Tribunal de première instance, qui la préside, et de 2 juges assesseurs choisis
-l'un parmi les groupements représentatifs des locataires ou des organisations défendant des intérêts semblables et l'autre parmi les milieux immobiliers. Les juges se suppléent entre
+1 Le Tribunal des baux et loyers se compose d’une ou plusieurs chambres formées chacune d’un juge du Tribunal de première instance, qui la préside, et de 2 juges assesseurs choisis
+l’un parmi les groupements représentatifs des locataires ou des organisations défendant des intérêts semblables et l’autre parmi les milieux immobiliers. Les juges se suppléent entre
 eux.
-2 12 juges assesseurs au moins de chacune des catégories visées à l'alinéa 1 sont élus selon le même mode que les autres magistrats du pouvoir judiciaire.
-3 Les demandes en évacuation du locataire ou du fermier fondées sur les articles 257 d et 282 du code des obligations sont instruites et jugées par un président d'une chambre siégeant
+2 12 juges assesseurs au moins de chacune des catégories visées à l’alinéa 1 sont élus selon le même mode que les autres magistrats du pouvoir judiciaire.
+3 Les demandes en évacuation du locataire ou du fermier fondées sur les articles 257 d et 282 du code des obligations sont instruites et jugées par un président d’une chambre siégeant
 sans les assesseurs.
-
 Art. 56O(116)
-La loi instituant la commission de conciliation en matière de baux et loyers, du 4 décembre 1977, règle les conditions de l'essai obligatoire de conciliation.
+La loi instituant la commission de conciliation en matière de baux et loyers, du 4 décembre 1977, règle les conditions de l’essai obligatoire de conciliation.
+
 Art. 56P (116)
 1 Le Tribunal connaît en dernier ressort de toutes les contestations ne dépassant pas 8 000 F en capital et de celles fondées sur le chapitre II du titre VIII e du code des obligations.
 2 Le Tribunal connaît des autres contestations en premier ressort.
 
 Titre XIII(117) Commission de surveillance des offices des poursuites et des faillites
 Art. 56Q(117) Composition
-1 La Commission de surveillance des offices des poursuites et des faillites se compose de plusieurs sections formées chacune d'un juge qui la préside, et de juges assesseurs .
-2 Sont élus à cet effet : deux juges et deux juges suppléants ainsi que huit juges assesseurs et quatre juges assesseurs suppléants.
-3 Les juges assesseurs et leurs suppléants doivent être titulaires du brevet d'avocat ou bénéficier du statut de réviseur au sens de l'article 1 de l'Ordonnance fédérale sur les
-qualifications professionnelles des réviseurs particulièrement qualifiés, du 15 juin 1992.
+1 La commission de surveillance des offices des poursuites et des faillites se compose de deux juges et de huit juges assesseurs. Elle a deux juges suppléants et quatre juges
+assesseurs suppléants.(136)
+2 Les juges assesseurs et leurs suppléants doivent être titulaires du brevet d’avocat ou bénéficier du statut de réviseur au sens de l’article 1 de l’Ordonnance fédérale sur les
+qualifications professionnelles des réviseurs particulièrement qualifiés, du 15 juin 1992.(136)
 Art. 56R(117) Compétences
-1 La commission de surveillance des offices des poursuites et des faillites est compétente pour ordonner en qualité d'autorité cantonale de surveillance toutes les mesures imposées
-par ses tâches d'inspection et de contrôle.
-2 Elle prononce également les mesures disciplinaires prévues à l'article 14, alinéa 1, chiffres 1 et 2, de la loi fédérale sur la poursuite pour dettes et la faillite, du 16 mars 1912.
-3 La commission de surveillance des offices des poursuites et des faillites est l'autorité compétente pour statuer sur les plaintes conformément à l'article 17 de la loi fédérale.
+1 La commission de surveillance des offices des poursuites et des faillites est compétente pour ordonner en qualité d’autorité cantonale de surveillance toutes les mesures imposées
+par ses tâches d’inspection et de contrôle.
+2 Elle prononce également les mesures disciplinaires prévues par l’article 14, alinéa 2, de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889. (136)
+3 La commission de surveillance des offices des poursuites et des faillites est l’autorité compétente pour statuer sur les plaintes conformément à l’article 17 de la loi fédérale.
 Art. 56S (117) Procédure
-La loi d'application de la loi fédérale sur la poursuite pour dettes et la faillite règle la procédure.
+La loi d’application de la loi fédérale sur la poursuite pour dettes et la faillite règle la procédure.
 
 Titre XIV(119) Tribunal cantonal des assurances sociales
 Art. 56T(119) Composition
 Le Tribunal cantonal des assurances sociales se compose de :
 a) 5 juges, dont un président et un vice-président;
 b) 5 suppléants;
-c) 16 juges assesseurs représentant paritairement les partenaires sociaux. Ceux-ci doivent bénéficier d'une formation spécifique sur les questions juridiques et d'assurances
+c) 16 juges assesseurs représentant paritairement les partenaires sociaux. Ceux-ci doivent bénéficier d’une formation spécifique sur les questions juridiques et d’assurances
 sociales dont les modalités sont fixées par le règlement.(127)
 Art. 56U(119) Fonctionnement
 1 Le Tribunal cantonal des assurances sociales siège au nombre d'un juge et 2 assesseurs, représentant chacun l'un des partenaires sociaux. Les assesseurs siègent à tour de rôle.
@@ -546,169 +541,167 @@ Art. 56W (119) Conciliation
 Titre I Juridiction en général
 Art. 57(112)
 1 En matière civile et sous réserve des dispositions des traités internationaux faisant partie du droit fédéral, de la constitution fédérale, des lois fédérales, notamment la loi fédérale sur
-les fors en matière civile, du 24 mars 2000 (ci-après : LFors), et de l'article 57A, toute action est intentée devant le juge du domicile ou du siège de la partie défenderesse, ou encore de
-l'une des parties défenderesses en cas de consorité.
-2 Les règles de for prévues par la LFors s'appliquent dans les matières régies par le droit privé cantonal.
+les fors en matière civile, du 24 mars 2000 (ci-après : LFors), et de l’article 57A, toute action est intentée devant le juge du domicile ou du siège de la partie défenderesse, ou encore de
+l’une des parties défenderesses en cas de consorité.
+2 Les règles de for prévues par la LFors s’appliquent dans les matières régies par le droit privé cantonal.
 3 Le juge ne déclinera sa compétence fondée sur une élection de for en matière interne ou internationale que si les conséquences de cette élection sont inacceptables par rapport à la
 mission conférée aux juridictions soumises à la présente loi.
 Art. 57A(112)
-1 En matière civile, le juge connaît d'une requête en sauvegarde de la preuve, telle l'expertise provisionnelle ou l'audition provisoire d'un témoin, dans les deux cas suivants :
+1 En matière civile, le juge connaît d’une requête en sauvegarde de la preuve, telle l’expertise provisionnelle ou l’audition provisoire d’un témoin, dans les deux cas suivants :
 – la preuve est située dans le canton;
-– l'instance sur le fond est de la compétence des autorités genevoises.
-2 Le juge de l'action principale est également compétent pour connaître de l'intervention et de l'action en garantie dirigée par une des parties au procès principal contre le tiers garant
+– l’instance sur le fond est de la compétence des autorités genevoises.
+2 Le juge de l’action principale est également compétent pour connaître de l’intervention et de l’action en garantie dirigée par une des parties au procès principal contre le tiers garant
 (art. 8 LFors).
-3 Il n'y a pas d'exception d'incompétence territoriale en matière de conclusions civiles prises devant le juge pénal (art. 28 LFors).
+3 Il n’y a pas d’exception d’incompétence territoriale en matière de conclusions civiles prises devant le juge pénal (art. 28 LFors).
 Art. 58
 En matière pénale, la compétence des tribunaux genevois est réglée par le code pénal et les lois cantonales.
 Art. 59(44)
 
 Titre II Dispositions générales concernant les autorités judiciaires
+
 Art. 60(15)
-Sous réserve des conditions d'âge énumérées à l'article 60B, les conditions d'éligibilité aux fonctions de magistrat du pouvoir judiciaire sont les suivantes :
-a) être citoyen suisse laïque et avoir l'exercice de ses droits politiques dans le canton; (71)
-b) n'avoir subi aucune condamnation criminelle ou correctionnelle pour des faits portant atteinte à la probité et à l'honneur;
-c) ne pas être l'objet d'un acte de défaut de biens délivré dans des conditions portant atteinte à la probité et à l'honneur;
-d) être titulaire du brevet d'avocat. Toutefois, pour les juges à la Cour de cassation, cette exigence peut être remplacée par le titre de professeur à la faculté de droit de
-l'université de Genève.(39)
+Sous réserve des conditions d’âge énumérées à l’article 60B, les conditions d’éligibilité aux fonctions de magistrat du pouvoir judiciaire sont les suivantes :
+a) être citoyen suisse laïque et avoir l’exercice de ses droits politiques dans le canton; (71)
+b) n’avoir subi aucune condamnation criminelle ou correctionnelle pour des faits portant atteinte à la probité et à l’honneur;
+c) ne pas être l’objet d’un acte de défaut de biens délivré dans des conditions portant atteinte à la probité et à l’honneur;
+d) être titulaire du brevet d’avocat. Toutefois, pour les juges à la Cour de cassation, cette exigence peut être remplacée par le titre de professeur à la faculté de droit de
+l’université de Genève. (39)
 Art. 60A
-1 Les conditions d'ordre professionnel prévues à l'article 60 ne sont pas applicables aux juges assesseurs. (104)
-2 Les conditions d'éligibilité au Tribunal de la jeunesse sont fixées à l'article 12 de la présente loi. (36)
-3 Les conditions d'éligibilité des juges assesseurs au Tribunal des baux et loyers sont fixées en conformité de l'article 56N. (121)
-4 Les conditions d'éligibilité des juges assesseurs à la commission de surveillance des offices des poursuites et des faillites sont fixées à l'article 56Q, alinéa 3, de la présente loi.
-
-(117)
-
+1 Les conditions d’ordre professionnel prévues à l’article 60 ne sont pas applicables aux juges assesseurs. (104)
+2 Les conditions d’éligibilité au Tribunal de la jeunesse sont fixées à l’article 12 de la présente loi. (36)
+3 Les conditions d’éligibilité des juges assesseurs au Tribunal des baux et loyers sont fixées en conformité de l’article 56N. (121)
+4 Les conditions d’éligibilité des juges assesseurs à la commission de surveillance des offices des poursuites et des faillites sont fixées à l’article 56Q, alinéa 3, de la présente loi. (117)
 5 Les conditions d'éligibilité des juges assesseurs au Tribunal cantonal des assurances sociales sont fixées à l'article 56T de la présente loi. (119)
 Art. 60B(15)
-L'âge de 25 ans accomplis est requis pour être élu magistrat du pouvoir judiciaire ou juge suppléant, exception faite pour la charge de substitut du procureur général.
+L’âge de 25 ans accomplis est requis pour être élu magistrat du pouvoir judiciaire ou juge suppléant, exception faite pour la charge de substitut du procureur général.
 Art. 60C(114)
 1 Les magistrats de la Cour de justice, du Tribunal administratif, du Tribunal de première instance, du Tribunal tutélaire et du Tribunal cantonal des assurances sociales peuvent exercer
 leur fonction à mi-temps. L'article 60D concernant les juges à la Cour de justice est réservé. (119)
-2 Les demandes relatives à une modification du taux d'activité des magistrats en fonction sont soumises au Conseil supérieur de la magistrature, qui statue sur préavis de la
+2 Les demandes relatives à une modification du taux d’activité des magistrats en fonction sont soumises au Conseil supérieur de la magistrature, qui statue sur préavis de la
 commission de gestion du pouvoir judiciaire et du président de la juridiction concernée. Le Conseil supérieur de la magistrature peut refuser les demandes ou en fixer la date de prise
-d'effet si cela est nécessaire pour assurer le bon fonctionnement de la juridiction.
-3 En cas de vacance au sein d'une juridiction mentionnée à l'alinéa 1, les juges à mi-temps qui en font partie peuvent, dans l'ordre de leur rang au sens de l'article 67, demander à
+d’effet si cela est nécessaire pour assurer le bon fonctionnement de la juridiction.
+3 En cas de vacance au sein d’une juridiction mentionnée à l’alinéa 1, les juges à mi-temps qui en font partie peuvent, dans l’ordre de leur rang au sens de l’article 67, demander à
 occuper un poste à plein temps.
-4 Si un poste à plein temps demeure vacant, le Grand Conseil peut élire deux juges à mi-temps, après avoir recueilli l'avis du Conseil supérieur de la magistrature, qui consulte la
+4 Si un poste à plein temps demeure vacant, le Grand Conseil peut élire deux juges à mi-temps, après avoir recueilli l’avis du Conseil supérieur de la magistrature, qui consulte la
 commission de gestion du pouvoir judiciaire et le président de la juridiction concernée.
-5 Les dossiers sont répartis entre les magistrats qui composent une juridiction en proportion de leur taux d'activité.
+5 Les dossiers sont répartis entre les magistrats qui composent une juridiction en proportion de leur taux d’activité.
 Art. 60D(114)
-En cours de mandat, les juges à plein temps de la Cour de justice peuvent également demander à réduire leur activité, pour autant que leur taux d'occupation atteigne 50% au moins.
+En cours de mandat, les juges à plein temps de la Cour de justice peuvent également demander à réduire leur activité, pour autant que leur taux d’occupation atteigne 50% au moins.
 Art. 60E (114)
-Les magistrats du pouvoir judiciaire exerçant leur fonction à temps partiel ne peuvent bénéficier d'une retraite anticipée.
+Les magistrats du pouvoir judiciaire exerçant leur fonction à temps partiel ne peuvent bénéficier d’une retraite anticipée.
 Art. 60F(114)
-1 Les magistrats du pouvoir judiciaire qui ont atteint l'âge de 65 ans doivent se retirer à la fin du mois dans lequel ils atteignent cet âge. (46)
-2 Cette limite d'âge est portée à 72 ans pour :
+1 Les magistrats du pouvoir judiciaire qui ont atteint l’âge de 65 ans doivent se retirer à la fin du mois dans lequel ils atteignent cet âge. (46)
+2 Cette limite d’âge est portée à 72 ans pour :
 a) les juges de la Cour de cassation;
 b) le président du Tribunal des conflits;
 c) les juges assesseurs;
-d) les juges prud'hommes, y compris le président de la Cour d'appel; (110)
+d) les juges prud’hommes, y compris le président de la Cour d’appel; (110)
 e) les juges suppléants.(62)
-3 L'élection de leurs successeurs a lieu 6 mois avant le terme fixé aux alinéas 1 et 2. L'article 119, alinéa 4, de la loi sur l'exercice des droits politiques, du 15 octobre 1982, est
+3 L’élection de leurs successeurs a lieu 6 mois avant le terme fixé aux alinéas 1 et 2. L’article 119, alinéa 4, de la loi sur l’exercice des droits politiques, du 15 octobre 1982, est
 réservé.(63)
 Art. 61(7)
-1 Les parents ou alliés, jusqu'au degré d'oncle ou de neveu inclusivement, ne peuvent être ensemble membres d'un même tribunal. En cas d'alliance survenue depuis l'élection, celui
-qui l'a contractée cesse ses fonctions.
-2 La restriction imposée par cette disposition ne s'applique pas à la Cour de justice civile, pour autant toutefois que les parents ou alliés ne fassent pas partie ensemble de la même
-chambre ou de la même section. En cas d'alliance survenue depuis l'élection, celui qui l'a contractée ne peut plus faire partie de la même chambre ou de la même section que son allié.
+1 Les parents ou alliés, jusqu’au degré d’oncle ou de neveu inclusivement, ne peuvent être ensemble membres d’un même tribunal. En cas d’alliance survenue depuis l’élection, celui
+qui l’a contractée cesse ses fonctions.
+2 La restriction imposée par cette disposition ne s’applique pas à la Cour de justice civile, pour autant toutefois que les parents ou alliés ne fassent pas partie ensemble de la même
+chambre ou de la même section. En cas d’alliance survenue depuis l’élection, celui qui l’a contractée ne peut plus faire partie de la même chambre ou de la même section que son allié.
 Art. 62
-Les dispositions de l'article précédent sont observées entre les membres du Ministère public, ainsi qu'entre les juges d'instruction.
+Les dispositions de l’article précédent sont observées entre les membres du Ministère public, ainsi qu’entre les juges d’instruction.
 Art. 63(106)
-1 Les fonctions de magistrat du pouvoir judiciaire sont incompatibles avec l'exercice de toute autre activité lucrative, à l'exception de :
-a) membre d'une autorité ou d'une juridiction administrative, si la qualité de magistrat est requise par la loi ou le règlement;
+1 Les fonctions de magistrat du pouvoir judiciaire sont incompatibles avec l’exercice de toute autre activité lucrative, à l’exception de :
+a) membre d’une autorité ou d’une juridiction administrative, si la qualité de magistrat est requise par la loi ou le règlement;
 b) juge suppléant au Tribunal fédéral et au Tribunal fédéral des assurances;
 c) enseignant universitaire, à raison de deux heures par semaine au plus, et sans rémunération;
 d) arbitre.
-2 Ces fonctions accessoires ne sont admises qu'avec l'accord, donné de cas en cas, du président de juridiction et dans la mesure où elles ne nuisent pas à l'exercice de la charge du
+2 Ces fonctions accessoires ne sont admises qu’avec l’accord, donné de cas en cas, du président de juridiction et dans la mesure où elles ne nuisent pas à l’exercice de la charge du
 magistrat concerné et au fonctionnement de sa juridiction.
-3 L'exercice, même lucratif, d'une activité scientifique ou artistique est permis, dans la mesure où il est compatible avec la dignité de la fonction de magistrat et où il ne nuit pas à
-l'exercice de la charge du magistrat concerné et au fonctionnement de sa juridiction.
-4 Les magistrats du pouvoir judiciaire ne peuvent être administrateur, associé, gérant ou représentant d'une personne morale à but lucratif, sauf lorsqu'il s'agit d'une entité de droit
+3 L’exercice, même lucratif, d’une activité scientifique ou artistique est permis, dans la mesure où il est compatible avec la dignité de la fonction de magistrat et où il ne nuit pas à
+l’exercice de la charge du magistrat concerné et au fonctionnement de sa juridiction.
+4 Les magistrats du pouvoir judiciaire ne peuvent être administrateur, associé, gérant ou représentant d’une personne morale à but lucratif, sauf lorsqu’il s’agit d’une entité de droit
 public ou poursuivant un intérêt public.
 Art. 64(106)
 La fonction de juge de paix est incompatible avec celle de membre de la fondation officielle de la jeunesse.
 Art. 65(106)
 Les articles 60C et 63 ne sont pas applicables aux fonctions de juge à la Cour de cassation, président du Tribunal des conflits, juge assesseur, juge suppléant et membre des
-Tribunaux des prud'hommes.
+Tribunaux des prud’hommes.
 Art. 66(84)
-1 Les incompatibilités avec la fonction de notaire et l'exercice de la profession d'avocat sont réglées par les lois régissant ces professions. (106)
-2 Le notaire qui accepte les fonctions de procureur général, de procureur, de substitut ou de juge peut reprendre son état de notaire, dès qu'il a quitté ses nouvelles fonctions. (94)
+1 Les incompatibilités avec la fonction de notaire et l’exercice de la profession d’avocat sont réglées par les lois régissant ces professions. (106)
+2 Le notaire qui accepte les fonctions de procureur général, de procureur, de substitut ou de juge peut reprendre son état de notaire, dès qu’il a quitté ses nouvelles fonctions. (94)
 Art. 67(29)
 Entre les juges et magistrats de la même juridiction, le rang est réglé :
 a) par la date de leur élection, pour ceux qui sont élus dans différentes opérations;
-b) par l'âge, pour ceux qui sont élus dans la même opération.
+b) par l’âge, pour ceux qui sont élus dans la même opération.
 Art. 68
 En cas de réélection immédiate, le magistrat réélu conserve le rang de sa première élection.
-Art. 69(29)
-En cas d'empêchement ou de récusation, le président de la Cour de cassation, les présidents et vice-présidents de la Cour de justice et du Tribunal de première instance sont
-remplacés par un autre juge de leur juridiction, en respectant en règle générale le rang d'ancienneté fixé par l'article 67.
-
+Art. 69(134)
+En cas d’empêchement ou de récusation, les présidents et vice-présidents de la Cour de cassation, de la Cour de justice et du Tribunal de première instance sont remplacés par un
+autre juge de leur juridiction, en respectant en règle générale le rang d’ancienneté fixé par l’article 67.
 Art. 70
-Si, pour cause d'empêchement ou de récusation, les juges d'un tribunal sont réduits au-dessous du nombre requis pour juger, les suppléants sont appelés à tour de rôle pour compléter
-ce nombre, les juges assesseurs sont remplacés de même par leurs suppléants, le tout sauf ce qui a été dit à l'article 51 concernant les juges à la Cour de cassation.
+Si, pour cause d’empêchement ou de récusation, les juges d’un tribunal sont réduits au-dessous du nombre requis pour juger, les suppléants sont appelés à tour de rôle pour
+compléter ce nombre, les juges assesseurs sont remplacés de même par leurs suppléants, le tout sauf ce qui a été dit à l’article 51 concernant les juges à la Cour de cassation.
+
 Art. 71
 Si les tribunaux et le parquet ne peuvent se compléter de la manière indiquée par la loi, le Grand Conseil élit des suppléants en nombre suffisant.
 Art. 72
-1 Les juges et suppléants ne peuvent s'absenter du canton sans en prévenir le président du tribunal auquel ils appartiennent, les substituts et procureurs sans en prévenir le procureur
-général et obtenir leur permission, si l'absence doit durer plus de huit jours.(97)
-2 Le procureur général, les juges d'instruction, les présidents des tribunaux et les juges de paix ne peuvent s'absenter du canton au-delà de 8 jours, les juges et les suppléants, les
-procureurs et les substituts au-delà d'un mois sans la permission du conseil supérieur de la magistrature, sous peine :(97)
-a) s'ils reçoivent un traitement, d'en être privés pendant la durée de leur absence;
-b) d'être considérés comme démissionnaires et d'être remplacés si leur absence a duré plus de 3 mois. (94)
+1 Les juges et suppléants ne peuvent s’absenter du canton sans en prévenir le président du tribunal auquel ils appartiennent, les substituts et procureurs sans en prévenir le procureur
+général et obtenir leur permission, si l’absence doit durer plus de huit jours. (97)
+2 Le procureur général, les juges d’instruction, les présidents des tribunaux et les juges de paix ne peuvent s’absenter du canton au-delà de 8 jours, les juges et les suppléants, les
+procureurs et les substituts au-delà d’un mois sans la permission du conseil supérieur de la magistrature, sous peine :(97)
+a) s’ils reçoivent un traitement, d’en être privés pendant la durée de leur absence;
+b) d’être considérés comme démissionnaires et d’être remplacés si leur absence a duré plus de 3 mois. (94)
 Art. 73
-1 Avant d'entrer en fonctions, les membres des tribunaux, les juges d'instruction, les juges de paix et les juges du Tribunal de la jeunesse font devant le Grand Conseil la promesse
+1 Avant d’entrer en fonctions, les membres des tribunaux, les juges d’instruction, les juges de paix et les juges du Tribunal de la jeunesse font devant le Grand Conseil la promesse
 suivante : (44)
 « Je jure ou je promets solennellement : (16)
-d'être fidèle à la République et canton de Genève comme citoyen et comme juge;
-de rendre la justice à tous également, au pauvre comme au riche, au faible comme au puissant, à l'étranger comme à l'habitant du pays;
-de m'attacher strictement aux lois et à l'intention de la loi;
+d’être fidèle à la République et canton de Genève comme citoyen et comme juge;
+de rendre la justice à tous également, au pauvre comme au riche, au faible comme au puissant, à l’étranger comme à l’habitant du pays;
+de m’attacher strictement aux lois et à l’intention de la loi;
 de remplir mon office avec dignité, rigueur, assiduité, diligence et humanité; (106)
-de ne point fléchir dans l'exercice de mes fonctions, ni par intérêt, ni par faiblesse, ni par espérance, ni par crainte, ni par faveur, ni par haine pour l'une ou l'autre des parties;
-de n'écouter, enfin, aucune sollicitation et de ne recevoir, ni directement ni indirectement, aucun présent, aucune faveur, aucune promesse à l'occasion de mes fonctions. »
-2 Les juges prud'hommes font devant le Conseil d'Etat la promesse suivante :
-« Je jure ou je promets solennellement en ma qualité de juge prud'hommes et d'élu du monde du travail :
-d'être fidèle à la République et canton de Genève;
-de rendre la justice à tous également, au pauvre comme au riche, au faible comme au puissant, à l'étranger comme à l'habitant du pays;
-de m'attacher strictement aux lois et à l'intention de la loi;
+de ne point fléchir dans l’exercice de mes fonctions, ni par intérêt, ni par faiblesse, ni par espérance, ni par crainte, ni par faveur, ni par haine pour l’une ou l’autre des parties;
+de n’écouter, enfin, aucune sollicitation et de ne recevoir, ni directement ni indirectement, aucun présent, aucune faveur, aucune promesse à l’occasion de mes fonctions. »
+2 Les juges prud’hommes font devant le Conseil d’Etat la promesse suivante :
+« Je jure ou je promets solennellement en ma qualité de juge prud’hommes et d’élu du monde du travail :
+d’être fidèle à la République et canton de Genève;
+de rendre la justice à tous également, au pauvre comme au riche, au faible comme au puissant, à l’étranger comme à l’habitant du pays;
+de m’attacher strictement aux lois et à l’intention de la loi;
 de remplir mon office avec dignité, rigueur, assiduité, diligence et humanité;
-de ne point fléchir dans l'exercice de mes fonctions, ni par intérêt, ni par faiblesse, ni par espérance, ni par crainte, ni par faveur, ni par haine pour l'une ou l'autre des parties;
-de n'écouter, enfin, aucune sollicitation et de ne recevoir, ni directement ni indirectement, aucun présent, aucune faveur, aucune promesse à l'occasion de mes fonctions. » (118)
+de ne point fléchir dans l’exercice de mes fonctions, ni par intérêt, ni par faiblesse, ni par espérance, ni par crainte, ni par faveur, ni par haine pour l’une ou l’autre des parties;
+de n’écouter, enfin, aucune sollicitation et de ne recevoir, ni directement ni indirectement, aucun présent, aucune faveur, aucune promesse à l’occasion de mes fonctions. » (118)
 3 Les membres du Ministère public font devant le Grand Conseil la promesse suivante :
 « Je jure ou je promets solennellement : (16)
-d'être fidèle à la République et canton de Genève comme citoyen et en ce qui concerne mon office;
+d’être fidèle à la République et canton de Genève comme citoyen et en ce qui concerne mon office;
 de rechercher avec vigilance et de déférer aux autorités compétentes toutes les infractions aux lois et de poursuivre les contrevenants sans aucune acception de personne, le
-riche comme le pauvre, le puissant comme le faible, l'habitant du pays comme l'étranger;
-de veiller à l'observation des règlements et de défendre tous les intérêts que la société me confie, ceux des mineurs, des interdits et de toutes les personnes qui réclament une
+riche comme le pauvre, le puissant comme le faible, l’habitant du pays comme l’étranger;
+de veiller à l’observation des règlements et de défendre tous les intérêts que la société me confie, ceux des mineurs, des interdits et de toutes les personnes qui réclament une
 protection plus spéciale;
-de m'attacher strictement aux lois et à l'intention de la loi;
+de m’attacher strictement aux lois et à l’intention de la loi;
 de remplir mon office avec dignité, rigueur, assiduité, diligence et humanité; (106)
-de ne point fléchir dans l'exercice de mes fonctions, ni par intérêt, ni par faiblesse, ni par espérance, ni par crainte, ni par faveur, ni par haine pour l'une ou l'autre des parties;
-de n'écouter, enfin, aucune sollicitation et de ne recevoir, ni directement ni indirectement, aucun présent, aucune faveur, aucune promesse à l'occasion de mes fonctions. » (24)
+de ne point fléchir dans l’exercice de mes fonctions, ni par intérêt, ni par faiblesse, ni par espérance, ni par crainte, ni par faveur, ni par haine pour l’une ou l’autre des parties;
+de n’écouter, enfin, aucune sollicitation et de ne recevoir, ni directement ni indirectement, aucun présent, aucune faveur, aucune promesse à l’occasion de mes fonctions. » (24)
 Art. 74(34)
 Art. 75(2)
-Sans préjudice des règles relatives à l'organisation intérieure et au fonctionnement des tribunaux et sous réserve des compétences disciplinaires du Conseil supérieur de la
-magistrature, le Conseil d'Etat veille à ce que les tribunaux remplissent leurs fonctions avec exactitude. Les magistrats du pouvoir (45) judiciaire sont soumis pendant la durée de leur
-charge à la surveillance d'un Conseil supérieur de la magistrature dont la composition et les compétences disciplinaires sont déterminées par la loi.
+Sans préjudice des règles relatives à l’organisation intérieure et au fonctionnement des tribunaux et sous réserve des compétences disciplinaires du Conseil supérieur de la
+magistrature, le Conseil d’Etat veille à ce que les tribunaux remplissent leurs fonctions avec exactitude. Les magistrats du pouvoir(45) judiciaire sont soumis pendant la durée de leur
+charge à la surveillance d’un Conseil supérieur de la magistrature dont la composition et les compétences disciplinaires sont déterminées par la loi.
 
 Titre III Organisation intérieure et fonctionnement du Pouvoir judiciaire(111)
 Art. 75A(111)
-1 L'organisation et la gestion des moyens administratifs dévolus au fonctionnement du Pouvoir judiciaire sont assurées par une Commission de gestion.
+1 L’organisation et la gestion des moyens administratifs dévolus au fonctionnement du Pouvoir judiciaire sont assurées par une Commission de gestion.
 2 La Commission de gestion choisit le personnel des services centraux et des greffes. Ce personnel lui est rattaché hiérarchiquement, soit par délégation au secrétaire général du
-Pouvoir judiciaire. Il est géré administrativement par l'Office du personnel de l'Etat sur délégation de la Commission de gestion. Il lui est appliqué le statut de la fonction publique selon
-la loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux, du 4 décembre 1997, et la loi concernant le traitement et les diverses
-prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973. La Commission de gestion exerce les compétences conférées au
-chef du département en matière disciplinaire par la loi générale précitée. L'acte formel d'engagement et de nomination du personnel, le retour d'un fonctionnaire au statut d'employé en
-période probatoire pour une durée maximale de 3 ans et la résiliation des rapports de service sont effectués par le Conseil d'Etat, sur préavis de la Commission de gestion.
-3 Les moyens financiers nécessaires au fonctionnement du Pouvoir judiciaire font l'objet d'une inscription annuelle au budget de l'Etat, votée par le Grand Conseil, dans le cadre et
-selon la procédure de l'approbation du budget de l'Etat et conformément à la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993. La proposition de la
-Commission de gestion est soumise à l'approbation du Conseil d'Etat. Elle est intégrée au projet de budget général de l'Etat sous un chapitre séparé du projet de budget du
-département des institutions. (131) Si le Conseil d'Etat modifie la proposition de la Commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
+Pouvoir judiciaire. Il est géré administrativement par l’Office du personnel de l’Etat sur délégation de la Commission de gestion. Il lui est appliqué le statut de la fonction publique selon
+la loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux, du 4 décembre 1997, et la loi concernant le traitement et les diverses
+prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973. La Commission de gestion exerce les compétences conférées au
+chef du département en matière disciplinaire par la loi générale précitée. L’acte formel d’engagement et de nomination du personnel, le retour d’un fonctionnaire au statut d’employé en
+période probatoire pour une durée maximale de 3 ans et la résiliation des rapports de service sont effectués par le Conseil d’Etat, sur préavis de la Commission de gestion.
+3 Les moyens financiers nécessaires au fonctionnement du Pouvoir judiciaire font l’objet d’une inscription annuelle au budget de l’Etat, votée par le Grand Conseil, dans le cadre et
+selon la procédure de l’approbation du budget de l’Etat et conformément à la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993. La proposition de la
+Commission de gestion est soumise à l’approbation du Conseil d’Etat. Elle est intégrée au projet de budget général de l’Etat sous un chapitre séparé du projet de budget du
+département des institutions. (131) Si le Conseil d’Etat modifie la proposition de la Commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
 4 La Commission de gestion assume en outre toutes les tâches qui lui sont dévolues par la loi, notamment :
-a) coordonner l'usage des moyens administratifs et financiers accordés au pouvoir judiciaire;
+a) coordonner l’usage des moyens administratifs et financiers accordés au pouvoir judiciaire;
 b) surveiller le fonctionnement des services centraux et des greffes;
-c) établir le compte rendu annuel de l'administration et des finances du Pouvoir judiciaire;
+c) établir le compte rendu annuel de l’administration et des finances du Pouvoir judiciaire;
 d) veiller à ce que les magistrats du Pouvoir judiciaire puissent compléter leur formation professionnelle;
-e) donner au Conseil supérieur de la magistrature un préavis sur les demandes de modification de leur taux d'activité présentées par les magistrats;
+e) donner au Conseil supérieur de la magistrature un préavis sur les demandes de modification de leur taux d’activité présentées par les magistrats;
 f) valider les élections des présidents et vice-président des juridictions;
 g) lever le secret de fonction du personnel des services centraux et des greffes.
 Art. 75B(97)
@@ -716,34 +709,34 @@ Art. 75B(97)
 première instance, du collège des juges d'instruction, du Tribunal tutélaire et de la Justice de paix, du Tribunal de la jeunesse, du Tribunal cantonal des assurances sociales, de la
 commission de surveillance des offices des poursuites et des faillites et de l'un des présidents de la Chambre d'appel des prud'hommes, désigné par la Cour de justice, ainsi que de
 deux fonctionnaires ayant le droit de vote au sens de l'alinéa 5.(119)
-2 En cas d'empêchement, le procureur général est remplacé par un procureur, les présidents par leur vice-président ou par un autre membre de la même juridiction, désigné par eux, le
-fonctionnaire élu par le candidat suivant de sa liste ou à défaut, par un fonctionnaire éligible désigné par la majorité absolue des signataires de sa liste. En cas d'empêchement du
+2 En cas d’empêchement, le procureur général est remplacé par un procureur, les présidents par leur vice-président ou par un autre membre de la même juridiction, désigné par eux, le
+fonctionnaire élu par le candidat suivant de sa liste ou à défaut, par un fonctionnaire éligible désigné par la majorité absolue des signataires de sa liste. En cas d’empêchement du
 procureur général, la commission est présidée par le président de la Cour de justice. (111)
 3 Le secrétaire général assiste aux séances de la commission, avec voix consultative. (111)
 4 Les deux fonctionnaires du pouvoir judiciaire sont élus pour 2 ans au bulletin secret selon le système de la représentation proportionnelle appliqué aux élections fédérales pour le
-Conseil national, à l'exception de la disposition concernant le cumul. Ils perdent leur qualité s'ils cessent leur activité au service du pouvoir judiciaire.
-5 Ont le droit de vote pour élire ces 2 fonctionnaires les membres du personnel du pouvoir judiciaire nommés ou qui ont, au 31 décembre de l'année qui précède l'élection, accompli
+Conseil national, à l’exception de la disposition concernant le cumul. Ils perdent leur qualité s’ils cessent leur activité au service du pouvoir judiciaire.
+5 Ont le droit de vote pour élire ces 2 fonctionnaires les membres du personnel du pouvoir judiciaire nommés ou qui ont, au 31 décembre de l’année qui précède l’élection, accompli
 sans discontinuer leur période probatoire et qui doivent au moins la moitié de leur temps à leur fonction.
 Art. 75C(111)
 La Commission de gestion peut déléguer partie de ses tâches à un bureau de trois membres, choisis en son sein, assistés du secrétaire général.
 Art. 75D(111)
-Le secrétaire général assure l'exécution des décisions de la Commission de gestion.
+Le secrétaire général assure l’exécution des décisions de la Commission de gestion.
 Art. 76(106)
-
-Les présidents sont chargés d'exercer les tâches qui leur sont confiées par la loi, notamment de convoquer les tribunaux, de les tenir en activité et de veiller à ce que tous les membres
+Les présidents sont chargés d’exercer les tâches qui leur sont confiées par la loi, notamment de convoquer les tribunaux, de les tenir en activité et de veiller à ce que tous les membres
 remplissent leurs fonctions avec exactitude et avec la dignité qui convient à leur caractère.
+
 Art. 77(94)
-Le procureur général exerce sur les procureurs et les substituts, le président du Collège des juges d'instruction sur ses collègues, la même surveillance que celle prévue à l'article 76.
+Le procureur général exerce sur les procureurs et les substituts, le président du Collège des juges d’instruction sur ses collègues, la même surveillance que celle prévue à l’article 76.
 Art. 78
-1 Il est fait par chaque tribunal un règlement particulier sur les jours et les heures de ces audiences ordinaires, sur l'ordre de service des juges, sur la distribution des affaires et sur les
+1 Il est fait par chaque tribunal un règlement particulier sur les jours et les heures de ces audiences ordinaires, sur l’ordre de service des juges, sur la distribution des affaires et sur les
 conditions auxquelles ses membres peuvent accepter des arbitrages.(64)
-2 Le règlement de chaque tribunal est soumis à l'approbation de la commission de gestion. (97)
+2 Le règlement de chaque tribunal est soumis à l’approbation de la commission de gestion. (97)
 Art. 79(79)
-Les tribunaux ne tiennent pas d'audience les dimanches et jours fériés.
+Les tribunaux ne tiennent pas d’audience les dimanches et jours fériés.
 Art. 79A(79)
-1 Chaque année, la commission de gestion fixe la durée et l'époque des féries pour la Cour de justice civile, le Tribunal de première instance et le Tribunal des baux et loyers. (97)
+1 Chaque année, la commission de gestion fixe la durée et l’époque des féries pour la Cour de justice civile, le Tribunal de première instance et le Tribunal des baux et loyers. (97)
 2 En matière civile, aucune audience ne doit avoir lieu pendant les féries.
-3 L'alinéa 2 ne s'applique pas aux conciliations, aux mesures provisionnelles, y compris les séquestres, aux mesures protectrices de l'union conjugale, aux mesures préprovisoires et
+3 L’alinéa 2 ne s’applique pas aux conciliations, aux mesures provisionnelles, y compris les séquestres, aux mesures protectrices de l’union conjugale, aux mesures préprovisoires et
 provisoires (art. 145 du code civil), à la procédure sommaire et à celle prévue pour les évacuations, aux matières relevant de la loi fédérale sur la poursuite pour dettes et la faillite.
 Art. 80(59)
 Les audiences des tribunaux civils et les plaidoiries devant eux sont publiques, sauf :
@@ -752,69 +745,69 @@ b) dans les cas où la discussion publique peut entraîner scandale.
 Art. 81
 Le président de chaque tribunal a la police des audiences.
 Art. 82(57)
-Tout individu qui, dans une séance publique, se rend coupable d'un manque de respect aux tribunaux ou cause quelque désordre ou tumulte, peut être expulsé de la salle ou arrêté surle-champ et conduit en prison pour 24 heures au plus, sur l'ordre du président (art. 20 de la constitution genevoise).
+Tout individu qui, dans une séance publique, se rend coupable d’un manque de respect aux tribunaux ou cause quelque désordre ou tumulte, peut être expulsé de la salle ou arrêté surle-champ et conduit en prison pour 24 heures au plus, sur l’ordre du président (art. 20 dela constitution de la République et canton de Genève, du 24 mai 1847).
 Art. 83
-Si le délit commis est de nature à mériter une peine plus forte que celle fixée à l'article précédent, le prévenu est conduit en prison et renvoyé devant le tribunal compétent.
+Si le délit commis est de nature à mériter une peine plus forte que celle fixée à l’article précédent, le prévenu est conduit en prison et renvoyé devant le tribunal compétent.
 Art. 84
 Nul ne peut être juge dans sa propre cause.
 Art. 85
 1 Tout juge est récusable :
-a) s'il est parent ou allié des parties ou de l'une d'elles jusqu'au sixième degré inclusivement;
-b) si la femme du juge est parente ou alliée de l'une des parties ou si le juge est parent ou allié de la femme d'une des parties au degré ci-dessus, lorsque la femme est vivante
-ou qu'étant décédée il en existe des enfants.
-2 Si la femme est décédée, divorcée et s'il n'y a pas d'enfants, la récusation ne s'étend que jusqu'au second degré inclusivement.
-3 Tout juge et tout magistrat du Ministère public doit se récuser s'il est parent ou allié jusqu'au quatrième degré de l'avocat plaidant.
+a) s’il est parent ou allié des parties ou de l’une d’elles jusqu’au sixième degré inclusivement;
+b) si la femme du juge est parente ou alliée de l’une des parties ou si le juge est parent ou allié de la femme d’une des parties au degré ci-dessus, lorsque la femme est vivante
+ou qu’étant décédée il en existe des enfants.
+2 Si la femme est décédée, divorcée et s’il n’y a pas d’enfants, la récusation ne s’étend que jusqu’au second degré inclusivement.
+3 Tout juge et tout magistrat du Ministère public doit se récuser s’il est parent ou allié jusqu’au quatrième degré de l’avocat plaidant.
 Art. 86
-Dans tous les procès où une masse de créanciers est intéressée, les récusations pour cause de parenté ou d'alliance ne s'étendent aux juges, parents ou alliés desdits créanciers, que
-jusqu'au troisième degré inclusivement.
+Dans tous les procès où une masse de créanciers est intéressée, les récusations pour cause de parenté ou d’alliance ne s’étendent aux juges, parents ou alliés desdits créanciers, que
+jusqu’au troisième degré inclusivement.
 Art. 87(48)
 Art. 88
-Ne sont pas récusables les parents ou alliés de ceux qui sont en cause en qualité de tuteurs ou curateurs, de directeurs d'une masse ou union de créanciers, d'administrateurs d'un
-établissement public ou de charité, à moins que lesdits tuteurs, curateurs, directeurs ou administrateurs n'aient un intérêt personnel.
+Ne sont pas récusables les parents ou alliés de ceux qui sont en cause en qualité de tuteurs ou curateurs, de directeurs d’une masse ou union de créanciers, d’administrateurs d’un
+établissement public ou de charité, à moins que lesdits tuteurs, curateurs, directeurs ou administrateurs n’aient un intérêt personnel.
 Art. 89
 Tout juge est récusable :
-a) si lui, sa femme, leurs ascendants ou descendants, ou leurs alliés dans la même ligne, ont un différend sur pareille question que celle dont il s'agit entre les parties;
-b) s'ils ont un procès, en leur nom, devant un tribunal où l'une des parties soit juge;
-c) si, dans les cinq ans qui ont précédé la récusation, il y a eu procès pénal entre eux et l'une des parties, son conjoint, ses parents ou alliés en ligne directe;
-d) si, entre les mêmes personnes, il y a eu procès civil qui n'ait été terminé que dans les six mois précédant la récusation, ou s'il y a encore pendant entre elles un procès civil
-pourvu que, s'il a été intenté par la partie, il l'ait été avant l'instance dans laquelle la récusation est proposée.
+a) si lui, sa femme, leurs ascendants ou descendants, ou leurs alliés dans la même ligne, ont un différend sur pareille question que celle dont il s’agit entre les parties;
+b) s’ils ont un procès, en leur nom, devant un tribunal où l’une des parties soit juge;
+c) si, dans les cinq ans qui ont précédé la récusation, il y a eu procès pénal entre eux et l’une des parties, son conjoint, ses parents ou alliés en ligne directe;
+d) si, entre les mêmes personnes, il y a eu procès civil qui n’ait été terminé que dans les six mois précédant la récusation, ou s’il y a encore pendant entre elles un procès civil
+pourvu que, s’il a été intenté par la partie, il l’ait été avant l’instance dans laquelle la récusation est proposée.
 Art. 90
 Tout juge est récusable :
-a) si lui, sa femme ou ses enfants mineurs, sont créanciers, débiteurs ou cautions de l'une des parties;
-b) s'il est héritier présomptif ou donataire de l'une des parties, ou si l'une des parties est sa présomptive héritière;
-c) s'il est maître, associé ou commensal de l'une des parties ou s'il existe entre eux un bail à ferme;
-d) s'il est tuteur, subrogé-tuteur, curateur, conseiller judiciaire, conseiller tutélaire ou curatélaire de l'une des parties;
-e) s'il est administrateur de quelque établissement, société ou direction partie dans la cause.
+a) si lui, sa femme ou ses enfants mineurs, sont créanciers, débiteurs ou cautions de l’une des parties;
+b) s’il est héritier présomptif ou donataire de l’une des parties, ou si l’une des parties est sa présomptive héritière;
+c) s’il est maître, associé ou commensal de l’une des parties ou s’il existe entre eux un bail à ferme;
+d) s’il est tuteur, subrogé-tuteur, curateur, conseiller judiciaire, conseiller tutélaire ou curatélaire de l’une des parties;
+e) s’il est administrateur de quelque établissement, société ou direction partie dans la cause.
 Art. 91
 Tout juge est récusable :
-a) s'il a donné conseil, plaidé ou écrit sur le différend;
-b) s'il a sollicité, recommandé ou fourni aux frais du procès;
-c) s'il en a précédemment connu comme juge dans une autre juridiction, comme arbitre ou comme expert; (52)
-d) s'il a déposé comme témoin;
-e) s'il a manifesté son avis avant le temps d'émettre son opinion pour le jugement;
-f) si, depuis l'instance, il a accepté un repas chez l'une des parties ou à leurs frais;
-g) s'il a reçu de l'une des parties des présents ou des promesses de présents ou de services;
-h) s'il a fait relativement à la cause quelque promesse ou quelque menace à l'une des parties;
-i) s'il a, de toute autre manière, témoigné haine ou faveur pour l'une des parties.
+a) s’il a donné conseil, plaidé ou écrit sur le différend;
+b) s’il a sollicité, recommandé ou fourni aux frais du procès;
+c) s’il en a précédemment connu comme juge dans une autre juridiction, comme arbitre ou comme expert; (52)
+d) s’il a déposé comme témoin;
+e) s’il a manifesté son avis avant le temps d’émettre son opinion pour le jugement;
+f) si, depuis l’instance, il a accepté un repas chez l’une des parties ou à leurs frais;
+g) s’il a reçu de l’une des parties des présents ou des promesses de présents ou de services;
+h) s’il a fait relativement à la cause quelque promesse ou quelque menace à l’une des parties;
+i) s’il a, de toute autre manière, témoigné haine ou faveur pour l’une des parties.
 Art. 92
-La loi laisse aux tribunaux le pouvoir de décider si d'autres causes, qui peuvent être proposées, sont assez graves pour motiver la récusation.
+La loi laisse aux tribunaux le pouvoir de décider si d’autres causes, qui peuvent être proposées, sont assez graves pour motiver la récusation.
 Art. 93
-Les causes de récusation ci-dessus ont lieu, tant au pénal qu'au civil, sans préjudice des récusations plus étendues que peut déterminer le code de procédure pénale.
+Les causes de récusation ci-dessus ont lieu, tant au pénal qu’au civil, sans préjudice des récusations plus étendues que peut déterminer le code de procédure pénale.
 Art. 94
-Tout juge qui a connaissance d'une cause de récusation en sa personne est tenu de la déclarer au tribunal qui décide s'il doit s'abstenir.
+Tout juge qui a connaissance d’une cause de récusation en sa personne est tenu de la déclarer au tribunal qui décide s’il doit s’abstenir.
 Art. 95
-En matière civile, sauf lorsqu'il s'agit de question d'état, un juge récusable peut demeurer juge si toutes les parties en cause sont capables de contracter par elles-mêmes et si, avant le
+En matière civile, sauf lorsqu’il s’agit de question d’état, un juge récusable peut demeurer juge si toutes les parties en cause sont capables de contracter par elles-mêmes et si, avant le
 jugement rendu sur la récusation, elles le requièrent en personne ou par un fondé de pouvoir spécial. Le jugement fait mention expresse de la réquisition des parties.
 Art. 96
-1 Si les faits, sur lesquels est fondée la récusation, sont antérieurs à l'instance, les parties doivent la proposer d'entrée de cause et avant de prendre les conclusions.
-2 Si les faits n'ont eu lieu que depuis l'instance, les parties doivent proposer la récusation dès qu'elles en ont acquis la connaissance.
+1 Si les faits, sur lesquels est fondée la récusation, sont antérieurs à l’instance, les parties doivent la proposer d’entrée de cause et avant de prendre les conclusions.
+2 Si les faits n’ont eu lieu que depuis l’instance, les parties doivent proposer la récusation dès qu’elles en ont acquis la connaissance.
 Art. 97
 Dans tous les cas la récusation est non recevable :
+a) s’il a été procédé devant le juge, postérieurement à la connaissance acquise par les parties des faits sur lesquels elles fondent la récusation;
+b) si elle n’a pas été proposée avant la prononciation du jugement de la cause.
 
-a) s'il a été procédé devant le juge, postérieurement à la connaissance acquise par les parties des faits sur lesquels elles fondent la récusation;
-b) si elle n'a pas été proposée avant la prononciation du jugement de la cause.
 Art. 98(49)
-1 Toute récusation est proposée par requête signée de la partie ou de son avocat, ou d'un représentant autorisé par la loi.
+1 Toute récusation est proposée par requête signée de la partie ou de son avocat, ou d’un représentant autorisé par la loi.
 2 Cette requête est remise au président, ou si la récusation est dirigée contre lui, au vice-président.
 3 Si la requête est dirigée contre un juge du Tribunal des baux et loyers, la requête est remise au président du Tribunal de première instance.
 4 Si la requête est dirigée contre le procureur général, elle est remise au président de la Cour de cassation. (99)
@@ -823,94 +816,94 @@ Art. 99(49)
 demandée. Il ne peut être fait aucun autre acte de procédure.
 2 Si la récusation est dirigée contre le procureur général, la décision est prise par la Cour de cassation. (99)
 3 Si la récusation est dirigée contre un juge du Tribunal des baux et loyers, la décision est prise par une chambre de ce tribunal désignée par le président du Tribunal de première
-instance et composée de juges n'ayant pas connu de la cause. (99)
+instance et composée de juges n’ayant pas connu de la cause.(99)
 4 Les décisions sont rendues à huis clos. Elles ne sont pas susceptibles de recours. (99)
 Art. 100
 Le juge récusé ne peut être présent à la délibération sur la récusation. Si la récusation est jugée valable, il est tenu de se retirer. Il ne peut, sous quelque prétexte que ce soit, être
-présent en la chambre de délibération pendant qu'on y traite l'affaire qui a donné lieu à la récusation.
+présent en la chambre de délibération pendant qu’on y traite l’affaire qui a donné lieu à la récusation.
 Art. 101 (99)
 Les dispositions ci-dessus sur les causes de récusation et sur le mode de les proposer et de juger sont appliquées comme suit :
-a) au procureur général, aux procureurs et aux substituts, sauf les lettres e, f, h, et i de l'article 91;
-b) aux juges d'instruction;
+a) au procureur général, aux procureurs et aux substituts, sauf les lettres e, f, h, et i de l’article 91;
+b) aux juges d’instruction;
 c) aux juges de paix, même en ce qui concerne leur fonction de juridiction non contentieuse;
 d) aux greffiers des tribunaux, par analogie.
 Art. 102
 1 Les juges délibèrent en secret. Ils opinent à leur tour, en commençant par le dernier en rang et en finissant par le président. Dans les affaires où il a été nommé un rapporteur, celui-ci
 opine le premier.
-2 Le secret de fonction couvre les délibérations et votes intervenant à l'occasion d'audiences que les juridictions, le conseil supérieur de la magistrature et les autres autorités judiciaires
-tiennent à huis clos ou en chambre du conseil.(116)
+2 Le secret de fonction couvre les délibérations et votes intervenant à l’occasion d’audiences que les juridictions, le conseil supérieur de la magistrature et les autres autorités
+judiciaires tiennent à huis clos ou en chambre du conseil.(116)
 Art. 103
 Tous les jugements sont motivés. Ils sont prononcés publiquement, sauf les cas où la loi autorise la prononciation en Chambre du conseil.
 Art. 104
-1 Les feuilles d'audience et tous les autres registres contenant les actes d'un tribunal font mention des membres qui ont siégé.
+1 Les feuilles d’audience et tous les autres registres contenant les actes d’un tribunal font mention des membres qui ont siégé.
 2 Ils sont signés par le président et par le greffier dans les huit jours.
 Art. 105 (94)
 Les expéditions exécutoires de tous les actes et jugements sont rédigées comme suit :
-« Au nom du peuple souverain, Nous Conseil d'Etat de la République et canton de Genève, faisons savoir que (la Cour ou le Tribunal) a rendu le jugement (copier ici le
-jugement); mandons et ordonnons à tous huissiers, sur ce requis, de mettre le présent jugement à exécution, au procureur général, aux procureurs et aux substituts d'y tenir la
-main, à tous les officiers de la force publique de prêter main-forte lorsqu'ils en sont légalement requis. En foi de quoi, etc. »
+« Au nom du peuple souverain, Nous Conseil d’Etat de la République et canton de Genève, faisons savoir que (la Cour ou le Tribunal) a rendu le jugement (copier ici le
+jugement); mandons et ordonnons à tous huissiers, sur ce requis, de mettre le présent jugement à exécution, au procureur général, aux procureurs et aux substituts d’y tenir la
+main, à tous les officiers de la force publique de prêter main-forte lorsqu’ils en sont légalement requis. En foi de quoi, etc. »
 Art. 106 (97)
 Tous les tribunaux ont des sceaux qui portent les armoiries de la République et dont la forme est déterminée par la commission de gestion. Les sceaux portent pour légende la
 désignation du tribunal.
 Art. 107 (16)
 Les expéditions des jugements sont revêtues du sceau du tribunal qui les a rendus.
 Art. 108 (97)
-1 Chaque année, au plus tard à mi-février, les tribunaux établissent un rapport de leurs activités pour l'année écoulée, comportant l'indication du nombre de leurs opérations et les
+1 Chaque année, au plus tard à mi-février, les tribunaux établissent un rapport de leurs activités pour l’année écoulée, comportant l’indication du nombre de leurs opérations et les
 informations utiles à en expliquer la marche.
 2 Les rapports sont soumis à la commission de gestion, qui les complète par ses propres observations et ses remarques et par un rapport sur la marche des services centraux du
-pouvoir judiciaire. Le rapport général est ensuite transmis au Conseil d'Etat.
+pouvoir judiciaire. Le rapport général est ensuite transmis au Conseil d’Etat.
 Art. 109
 1 Le rapport contient notamment, pour les affaires civiles : (97)
 a) le nombre des causes portées sur le rôle du tribunal;
-b) le nombre de celles qui ont été retirées ou terminées par conciliation, arbitrage ou transaction, ainsi que le nombre de celles jugées dans l'année de leur mise au rôle, et le
+b) le nombre de celles qui ont été retirées ou terminées par conciliation, arbitrage ou transaction, ainsi que le nombre de celles jugées dans l’année de leur mise au rôle, et le
 nombre des causes anciennes jugées dans ladite année;
 c) le nombre de celles qui ont été jugées par défaut, contradictoirement en premier ou en dernier ressort;
 d) le nombre des affaires restant à juger.
 2 Ce rapport indique de plus, séparément, selon les attributions de chaque tribunal, le nombre des divorces, des séparations de corps, des séparations de biens, des faillites et des
-réhabilitations qui ont eu lieu dans l'année.(97)
-3 Le tableau des opérations de chaque tribunal est rendu public par la voie de l'impression.
+réhabilitations qui ont eu lieu dans l’année. (97)
+3 Le tableau des opérations de chaque tribunal est rendu public par la voie de l’impression.
 Art. 110 (97)
-Le rapport des juges de paix contient notamment l'indication :
+Le rapport des juges de paix contient notamment l’indication :
 a) du nombre et de la nature des actes de juridiction volontaire;
 b) du nombre des conciliations opérées par eux.
 Art. 111 (19)
-Le Conseil d'Etat donne connaissance au Grand Conseil des tableaux et des rapports qui lui ont été adressés par les tribunaux et les juges de paix, en même temps qu'il lui présente le
-compte rendu visé à l'alinéa 2 de l'article 117 de la constitution.
+Le Conseil d’Etat donne connaissance au Grand Conseil des tableaux et des rapports qui lui ont été adressés par les tribunaux et les juges de paix, en même temps qu’il lui présente le
+compte rendu visé à l’alinéa 2 de l’article 117 de la constitution.
 
 Titre IV Greffiers
 Art. 112 (57)
-1 Le procureur général, la Cour de justice, le Tribunal de première instance, le Tribunal de police, le Tribunal des baux et loyers, le collège des juges d'instruction, le Tribunal de la
-jeunesse, la Justice de paix et Tribunal tutélaire, le Tribunal administratif, le Tribunal cantonal des assurances sociales et la commission de surveillance des offices des poursuites et
-des faillites ont chacun leur greffier.(119)
+1 Le procureur général, la Cour de justice, le Tribunal de première instance, le Tribunal des baux et loyers, le Tribunal de police, le Tribunal d'application des peines et des mesures, le
+collège des juges d'instruction, le Tribunal de la jeunesse, la Justice de paix et Tribunal tutélaire, le Tribunal administratif, le Tribunal cantonal des assurances sociales et la commission
+de surveillance des offices des poursuites et des faillites ont chacun leur greffier.(134)
 2 Les greffiers ont sous leurs ordres et sous leur direction les commis assermentés et les autres employés du greffe.
 Art. 113 (111)
 Art. 114
-Avant d'entrer en fonctions, chaque greffier prête devant la commission de gestion le serment suivant : (97)
+Avant d’entrer en fonctions, chaque greffier prête devant la commission de gestion le serment suivant : (97)
 « Je jure ou je promets solennellement : (16)
-d'être fidèle à la République et canton de Genève et d'obéir au tribunal auquel je suis attaché;
+d’être fidèle à la République et canton de Genève et d’obéir au tribunal auquel je suis attaché;
 de rédiger fidèlement les jugements et les autres actes qui me sont confiés;
-d'expédier promptement et sans préférence à chaque partie les pièces qui devront lui être délivrées;
-
+d’expédier promptement et sans préférence à chaque partie les pièces qui devront lui être délivrées;
 de conserver soigneusement les registres et les pièces remis à ma garde;
 de ne rien exiger au-delà de ce qui est porté dans le tarif des émoluments de mon office;
 de me conformer scrupuleusement et avec exactitude à tout ce qui est prescrit par la loi et les règlements, relativement à mes fonctions;
-de ne recevoir aucun présent et aucune faveur à l'occasion de mon office et de n'écouter aucune sollicitation tendant à me détourner de mon devoir;
+
+de ne recevoir aucun présent et aucune faveur à l’occasion de mon office et de n’écouter aucune sollicitation tendant à me détourner de mon devoir;
 de garder le secret de fonction sur toutes les informations que la loi ou les instructions reçues ne me permettent pas de divulguer; (116)
-et, en général, d'apporter à l'exécution des travaux qui me seront confiés, fidélité, discrétion, zèle et exactitude. » (116)
+et, en général, d’apporter à l’exécution des travaux qui me seront confiés, fidélité, discrétion, zèle et exactitude. » (116)
 Art. 115 (57)
 Art. 116
-En cas de récusation, d'absence ou d'autre empêchement, le greffier de chaque tribunal est remplacé par ses commis assermentés et, à défaut de ceux-ci, par une personne désignée
+En cas de récusation, d’absence ou d’autre empêchement, le greffier de chaque tribunal est remplacé par ses commis assermentés et, à défaut de ceux-ci, par une personne désignée
 par le président et qui prête, entre ses mains, le serment de remplir fidèlement les fonctions auxquelles elle est appelée.
 Art. 117 (57)
 Art. 118 (97)
-Les commis assermentés doivent être majeurs et prêter, devant l'assemblée plénière des magistrats de la juridiction à laquelle ils sont affectés, le serment prévu à l'article 114.
+Les commis assermentés doivent être majeurs et prêter, devant l’assemblée plénière des magistrats de la juridiction à laquelle ils sont affectés, le serment prévu à l’article 114.
 Art. 119
 Les greffes sont sous la surveillance spéciale des présidents des tribunaux, des juges auxquels ils sont rattachés et sous celle du procureur général.
 Art. 120 (97)
-1 Le Conseil d'Etat édicte, après consultation des juridictions concernées, les règlements sur les tarifs des émoluments à percevoir par les greffiers pour les divers actes de procédure
+1 Le Conseil d’Etat édicte, après consultation des juridictions concernées, les règlements sur les tarifs des émoluments à percevoir par les greffiers pour les divers actes de procédure
 qui sont de leur ressort.
 2 La commission de gestion édicte les règlements sur :
-a) les jours et heures d'ouverture des greffes;
+a) les jours et heures d’ouverture des greffes;
 b) le nombre et la forme des registres et des répertoires que tiennent les greffiers.
 Art. 121 (57)
 Les parties avancent au greffe les émoluments fixés réglementairement.
@@ -920,66 +913,66 @@ Art. 123 (57)
 
 Titre V Avocats
 Art. 124 (72)
-Les règles relatives à l'exercice de la profession d'avocat sont fixées par la loi sur la profession d'avocat, du 15 mars 1985.
+Les règles relatives à l’exercice de la profession d’avocat sont fixées par la loi sur la profession d’avocat, du 15 mars 1985.
 [Art. 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143](72)
 
 Titre VA(51) Assistance juridique
 Art. 143A(51)
-1 Le président du Tribunal de première instance accorde l'assistance juridique sur sa demande à toute personne physique dont la fortune ou les revenus ne sont pas suffisants pour
-couvrir les frais d'une procédure civile, pénale ou administrative relevant de la compétence des juridictions du canton, ou pour lui assurer l'aide et les conseils d'un avocat ou d'un
+1 Le président du Tribunal de première instance accorde l’assistance juridique sur sa demande à toute personne physique dont la fortune ou les revenus ne sont pas suffisants pour
+couvrir les frais d’une procédure civile, pénale ou administrative relevant de la compétence des juridictions du canton, ou pour lui assurer l’aide et les conseils d’un avocat ou d’un
 avocat stagiaire lorsque ceux-ci sont nécessaires.
-2 L'assistance juridique peut être refusée, sauf à un inculpé, s'il est manifeste que les prétentions et les moyens de défense du requérant sont mal fondés.
-3 En cas de refus ou de retrait de l'assistance juridique, la personne qui l'a sollicitée peut recourir par écrit dans les 30 jours dès la notification de la décision auprès du président de la
+2 L’assistance juridique peut être refusée, sauf à un inculpé, un accusé ou à un condamné dans une procédure postérieure au jugement, s’il est manifeste que les prétentions et les
+moyens de défense du requérant sont mal fondés.(134)
+3 En cas de refus ou de retrait de l’assistance juridique, la personne qui l’a sollicitée peut recourir par écrit dans les 30 jours dès la notification de la décision auprès du président de la
 Cour de justice. En règle générale, le recourant est entendu.
-4 Le Conseil d'Etat édicte le règlement d'application qui fixe les conditions selon lesquelles l'assistance juridique est accordée, refusée ou retirée, ainsi que les droits du défenseur à une
+4 Le Conseil d’Etat édicte le règlement d’application qui fixe les conditions selon lesquelles l’assistance juridique est accordée, refusée ou retirée, ainsi que les droits du défenseur à une
 indemnisation et au remboursement de ses frais.
 
 Titre VI Huissiers judiciaires
 Art. 144 (25) Nomination
-Le Conseil d'Etat nomme les huissiers près les tribunaux et en fixe le nombre.
+Le Conseil d’Etat nomme les huissiers près les tribunaux et en fixe le nombre.
 Art. 145 (25) Conditions
-Pour être nommé aux fonctions d'huissier judiciaire, il faut :
+Pour être nommé aux fonctions d’huissier judiciaire, il faut :
 a) être citoyen suisse, âgé de 25 ans révolus et domicilié dans le canton;
 b) jouir des droits civils et politiques;
-c) justifier d'un stage pratique de 5 ans, sur le territoire du canton, dans une étude d'huissier, d'avocat ou de notaire, ou au greffe d'une juridiction;
-d) avoir subi avec succès un examen portant sur les connaissances théoriques et pratiques nécessaires à l'exercice de la profession;
-e) n'être l'objet d'aucun acte de défaut de biens ni être en état de faillite;
-f) n'avoir fait l'objet d'aucune condamnation pour une infraction intentionnelle portant atteinte à la probité et à l'honneur.
+c) justifier d’un stage pratique de 5 ans, sur le territoire du canton, dans une étude d’huissier, d’avocat ou de notaire, ou au greffe d’une juridiction;
+d) avoir subi avec succès un examen portant sur les connaissances théoriques et pratiques nécessaires à l’exercice de la profession;
+e) n’être l’objet d’aucun acte de défaut de biens ni être en état de faillite;
+f) n’avoir fait l’objet d’aucune condamnation pour une infraction intentionnelle portant atteinte à la probité et à l’honneur.
 Art. 145A(25) Incompatibilités
-1 Les fonctions d'huissier judiciaire sont incompatibles avec celles d'avocat et de notaire.
+1 Les fonctions d’huissier judiciaire sont incompatibles avec celles d’avocat et de notaire.
 2 Les huissiers ne peuvent exercer une autre profession inconciliable avec les devoirs ou la dignité de leur charge.
 Art. 146 (25) Serment
-Avant d'entrer en fonction, les huissiers prêtent devant le Conseil d'Etat le serment suivant :
+Avant d’entrer en fonction, les huissiers prêtent devant le Conseil d’Etat le serment suivant :
 « Je jure ou je promets solennellement :
-d'être fidèle à la République et canton de Genève;
-d'obéir aux tribunaux et d'exécuter scrupuleusement, avec promptitude, sans user de surprise ni de vexation, les ordres qui me seront donnés;
-d'observer une stricte impartialité dans l'exécution des mandats qui me seront confiés;
-de me conformer exactement aux lois et aux règlements dans l'exercice de mes fonctions. »
+d’être fidèle à la République et canton de Genève;
+d’obéir aux tribunaux et d’exécuter scrupuleusement, avec promptitude, sans user de surprise ni de vexation, les ordres qui me seront donnés;
+d’observer une stricte impartialité dans l’exécution des mandats qui me seront confiés;
+de me conformer exactement aux lois et aux règlements dans l’exercice de mes fonctions. »
 Art. 147 (25) Attributions
-1 Les huissiers judiciaires sont chargés d'instrumenter dans toute l'étendue du canton et d'assurer le service près les tribunaux.
-2 Ils sont autorisés à dresser les protêts concurremment avec les notaires, moyennant le dépôt d'une garantie de 10 000 F agréée par le Conseil d'Etat. Cette garantie ne peut être
-retirée, par les intéressés ou leurs ayants droit, que 3 ans après que l'autorisation de dresser les protêts a été rapportée ou est devenue caduque.
+1 Les huissiers judiciaires sont chargés d’instrumenter dans toute l’étendue du canton et d’assurer le service près les tribunaux.
+2 Ils sont autorisés à dresser les protêts concurremment avec les notaires, moyennant le dépôt d’une garantie de 10 000 F agréée par le Conseil d’Etat. Cette garantie ne peut être
+retirée, par les intéressés ou leurs ayants droit, que 3 ans après que l’autorisation de dresser les protêts a été rapportée ou est devenue caduque.
 3 Les huissiers sont en outre chargés de tous les actes que la loi leur confie, en particulier des ventes aux enchères volontaires ou par autorité de justice.
-4 Ils peuvent être appelés à suppléer les huissiers du Parquet ou ceux de l'office des poursuites et de l'office des faillites.
+4 Ils peuvent être appelés à suppléer les huissiers du Parquet ou ceux de l’office des poursuites et de l’office des faillites.
 Art. 148 (25) Obligation de procéder personnellement
 1 Les huissiers judiciaires sont tenus de procéder personnellement aux divers actes de leur ministère.
 Exceptions
 
 2 Ils peuvent toutefois se faire remplacer aux audiences des tribunaux par un clerc majeur agréé par le président.
 3 Ils peuvent également, sous leur responsabilité, faire dresser les protêts et assigner les témoins par un clerc majeur, citoyen suisse jouissant des droits civils et politiques et autorisé
-par le département des institutions (131) sur le vu d'un certificat délivré par le procureur général.
-
+par le département des institutions (131) sur le vu d’un certificat délivré par le procureur général.
 Art. 149 (25) Commission de surveillance
 Composition
 
-1 Les huissiers judiciaires sont soumis, sans préjudice des règles du droit commun, à la surveillance d'une commission de 7 membres, comprenant :
+1 Les huissiers judiciaires sont soumis, sans préjudice des règles du droit commun, à la surveillance d’une commission de 7 membres, comprenant :
 a) le procureur général;
 b) le président de la Cour de justice;
 c) le président du Tribunal de première instance;
 d) 2 membres et 2 suppléants élus par les huissiers judiciaires;
-e) 2 membres et 2 suppléants désignés par le Conseil d'Etat.
-2 Les membres désignés à l'alinéa 1, lettres d et e, sont élus pour 4 ans. (77)
-3 La composition de la commission est fixée par arrêté du Conseil d'Etat. (77)
+e) 2 membres et 2 suppléants désignés par le Conseil d’Etat.
+2 Les membres désignés à l’alinéa 1, lettres d et e, sont élus pour 4 ans. (77)
+3 La composition de la commission est fixée par arrêté du Conseil d’Etat. (77)
 Art. 149A(77) Délibération
 1 La commission siège à huis clos. Elle délibère valablement lorsque 5 au moins de ses membres sont présents.
 2 Le secrétariat est assuré par le département chargé de la justice.
@@ -987,25 +980,25 @@ Art. 149B(77) Récusation
 Les cas de récusation des membres de la commission sont les mêmes que ceux prévus aux articles 85 à 101 de la présente loi pour la récusation des juges. La commission statue sur
 les demandes de récusation. Ses décisions ne sont pas susceptibles de recours.
 Art. 149C(94) Suppléance
-En cas d'empêchement ou de récusation, le procureur général est remplacé par le premier en rang des procureurs ou des substituts, les présidents de la Cour de justice et du Tribunal
+En cas d’empêchement ou de récusation, le procureur général est remplacé par le premier en rang des procureurs ou des substituts, les présidents de la Cour de justice et du Tribunal
 de première instance par leur vice-président ou par le juge le plus ancien et les autres membres de la commission par leur suppléant.
 Art. 149D(77) Manquements aux devoirs professionnels
 1 La commission statue sur tout manquement aux devoirs professionnels. Si un tel manquement est constaté, elle peut, suivant la gravité du cas, prononcer un avertissement ou un
 blâme.
-2 La suspension pour un an au plus et la destitution peuvent être prononcées, sur le préavis de la commission, par le Conseil d'Etat.
-3 L'amende jusqu'à 20 000 F peut aussi être prononcée par l'autorité qui a infligé une des sanctions prévues aux alinéas 1 et 2; elle peut être cumulée avec une autre sanction.
+2 La suspension pour un an au plus et la destitution peuvent être prononcées, sur le préavis de la commission, par le Conseil d’Etat.
+3 L’amende jusqu’à 20 000 F peut aussi être prononcée par l’autorité qui a infligé une des sanctions prévues aux alinéas 1 et 2; elle peut être cumulée avec une autre sanction.
 4 Les décisions de la commission prononçant uniquement un avertissement ou un blâme sont définitives. (108)
 Art. 149E(77) Décision
-1 Les décisions sont motivées et notifiées par pli recommandé à l'intéressé.
-2 Aucune sanction ne peut être prononcée sans que l'huissier en cause, qui peut se faire assister par un avocat, ait été entendu ou dûment convoqué.
+1 Les décisions sont motivées et notifiées par pli recommandé à l’intéressé.
+2 Aucune sanction ne peut être prononcée sans que l’huissier en cause, qui peut se faire assister par un avocat, ait été entendu ou dûment convoqué.
 Art. 149F (77) Dénonciation
-Si la procédure a été ouverte sur une dénonciation, l'auteur de cette dernière est avisé de la suite qui lui a été donnée. Il n'a pas accès au dossier et il ne lui est pas donné
+Si la procédure a été ouverte sur une dénonciation, l’auteur de cette dernière est avisé de la suite qui lui a été donnée. Il n’a pas accès au dossier et il ne lui est pas donné
 connaissance des considérants de la décision.
 Art. 150 (25) Règlements
-Le Conseil d'Etat fixe par règlement :
+Le Conseil d’Etat fixe par règlement :
 a) les obligations des huissiers judiciaires et leur service près les tribunaux;
 b) le tarif de leurs émoluments;
-c) les modalités de l'examen prévu par l'article 145, lettre d;
+c) les modalités de l’examen prévu par l’article 145, lettre d;
 d) la procédure applicable devant la commission de surveillance.
 
 Titre VII Fonctions judiciaires des maires et adjoints
@@ -1016,7 +1009,7 @@ Ils sont encore spécialement tenus de chercher à prévenir les procès et à c
 Art. 153
 Les maires et adjoints tiennent un registre particulier où ils transcrivent sans frais et certifient les transactions opérées. Ce registre est déposé dans les archives de la mairie.
 Art. 154
-1 Chaque année, dans le mois de janvier, les maires transmettent au greffe de la Justice de paix le tableau des conciliations qui ont eu lieu, par leur intermédiaire, dans l'année écoulée.
+1 Chaque année, dans le mois de janvier, les maires transmettent au greffe de la Justice de paix le tableau des conciliations qui ont eu lieu, par leur intermédiaire, dans l’année écoulée.
 2 Un extrait desdits tableaux, dressé par le juge de paix, est joint aux tableaux mentionnés dans les articles 108 et suivants.
 
 Titre VIII Offices des poursuites et des faillites
@@ -1027,38 +1020,38 @@ du 16 mars 1912.
 Titre IX(128) Médiateurs
 Chapitre I(128) Médiateurs pénaux
 Art. 156 (113) Médiateur pénal
-1 Le procureur général peut charger un médiateur pénal (ci-après : médiateur) de rechercher une solution librement négociée entre des personnes en litige pour des faits susceptibles
-de constituer une infraction pénale.
-2 Les médiateurs sont agréés par le Conseil d'Etat.
+1 Dans les cas prévus par la loi, un médiateur pénal (ci-après : médiateur) peut être chargé de rechercher une solution librement négociée entre des personnes en litige pour des faits
+susceptibles de constituer une infraction pénale.(134)
+2 Les médiateurs sont agréés par le Conseil d’Etat.
 3 Pour être médiateur il faut :
 a) être âgé de trente ans au moins;
-b) être au bénéfice d'un diplôme universitaire ou d'une formation jugée adéquate;
-c) disposer d'une bonne expérience professionnelle;
+b) être au bénéfice d’un diplôme universitaire ou d’une formation jugée adéquate;
+c) disposer d’une bonne expérience professionnelle;
 d) avoir des connaissances suffisantes en droit pénal et en procédure pénale;
-e) disposer de qualifications et d'aptitudes particulières en matière de médiation;
-f) n'être l'objet d'aucune inscription au casier judiciaire pour une infraction intentionnelle portant atteinte à la probité et à l'honneur.
+e) disposer de qualifications et d’aptitudes particulières en matière de médiation;
+f) n’être l’objet d’aucune inscription au casier judiciaire pour une infraction intentionnelle portant atteinte à la probité et à l’honneur.
 4 Le médiateur peut en outre avoir bénéficié de formations spéciales concernant en particulier la médiation touchant des personnes socialement ou psychologiquement fragiles.
 Art. 157 (113) Tableau des médiateurs
-Le Conseil d'Etat tient un tableau des médiateurs faisant, le cas échéant, référence à leur qualification particulière au sens de l'article 156, alinéa 4.
+Le Conseil d’Etat tient un tableau des médiateurs faisant, le cas échéant, référence à leur qualification particulière au sens de l’article 156, alinéa 4.
 Art. 158 (113) Serment
-Avant d'entrer en fonction, le médiateur pénal prête devant le Conseil d'Etat le serment suivant :
+Avant d’entrer en fonction, le médiateur pénal prête devant le Conseil d’Etat le serment suivant :
 « Je jure ou je promets solennellement :
-d'exercer ma mission dans le respect des lois, avec honneur, compétence et humanité,
-de sauvegarder l'indépendance inhérente à ma mission,
-de n'exercer aucune pression sur les personnes en litige afin d'obtenir leur adhésion à une entente qui ne serait pas librement négociée,
+d’exercer ma mission dans le respect des lois, avec honneur, compétence et humanité,
+de sauvegarder l’indépendance inhérente à ma mission,
+de n’exercer aucune pression sur les personnes en litige afin d’obtenir leur adhésion à une entente qui ne serait pas librement négociée,
 de veiller à ce que les personnes en litige concluent une entente libre et réfléchie,
-de ne plus intervenir d'aucune manière dans la procédure une fois ma mission achevée,
+de ne plus intervenir d’aucune manière dans la procédure une fois ma mission achevée,
 de préserver le caractère secret de la médiation. »
-
 Art. 159 (113) Indépendance et impartialité
+
 1 Le médiateur pénal exerce ses fonctions en toute indépendance et impartialité, sans exercer sur les personnes en litige une quelconque pression destinée à obtenir leur adhésion à
 une entente qui ne serait pas librement consentie.
-2 Il doit se récuser dès lors que l'une des causes prévues aux articles 84 à 91 est réalisée.
+2 Il doit se récuser dès lors que l’une des causes prévues aux articles 84 à 91 est réalisée.
 Art. 160 (113) Obligation de garder le secret
-Le médiateur pénal est tenu de garder le secret sur les faits dont il a acquis la connaissance dans l'exercice de ses fonctions et sur les opérations auxquelles il a procédé, participé ou
+Le médiateur pénal est tenu de garder le secret sur les faits dont il a acquis la connaissance dans l’exercice de ses fonctions et sur les opérations auxquelles il a procédé, participé ou
 assisté.
 Art. 161 (113) Témoignage et dossier
-1 Le médiateur pénal ne peut être entendu à quelque titre que ce soit sur les faits dont il a acquis la connaissance dans l'exercice de ses fonctions ou sur les opérations auxquelles il a
+1 Le médiateur pénal ne peut être entendu à quelque titre que ce soit sur les faits dont il a acquis la connaissance dans l’exercice de ses fonctions ou sur les opérations auxquelles il a
 procédé, participé ou assisté.
 2 Le dossier du médiateur pénal est insaisissable.
 
@@ -1066,14 +1059,14 @@ Chapitre II(128) Médiateurs civils
 Art. 161A(128) Médiateur civil
 1 Les tribunaux civils peuvent proposer aux parties de recourir à un médiateur civil (ci-après : médiateur) ou une institution de médiation afin qu'elles puissent – avec le concours de
 celui-ci – rechercher une solution librement négociée et élaborée par elles.
-2 Les médiateurs et institutions de médiation sont agréés par le Conseil d'Etat.
+2 Les médiateurs et institutions de médiation sont agréés par le Conseil d’Etat.
 3 Pour être médiateur il faut :
 a) être âgé de trente ans au moins;
-b) être au bénéfice d'un diplôme universitaire ou d'une formation jugée adéquate;
-c) disposer d'une bonne expérience professionnelle;
+b) être au bénéfice d’un diplôme universitaire ou d’une formation jugée adéquate;
+c) disposer d’une bonne expérience professionnelle;
 d) avoir une expérience ou des connaissances suffisantes dans le domaine concerné;
-e) disposer de qualifications et d'aptitudes particulières en matière de médiation;
-f) n'être l'objet d'aucune inscription au casier judiciaire pour une infraction intentionnelle portant atteinte à la probité et à l'honneur.
+e) disposer de qualifications et d’aptitudes particulières en matière de médiation;
+f) n’être l’objet d’aucune inscription au casier judiciaire pour une infraction intentionnelle portant atteinte à la probité et à l’honneur.
 4 Pour être inscrites au tableau, les institutions de médiation déposent :
 a) leurs statuts;
 b) leur règlement;
@@ -1085,11 +1078,11 @@ Pour les tribunaux civils, le Conseil d'Etat dresse et tient à jour un tableau 
 Art. 161C(128) Serment
 Avant d'entrer en fonction, le médiateur civil prête devant le Conseil d'Etat le serment suivant :
 « Je jure ou je promets solennellement :
-d'exercer la médiation dans le respect des lois, avec honneur, compétence et humanité,
-de sauvegarder l'indépendance inhérente à la médiation,
-de n'exercer aucune pression sur les personnes en litige afin d'obtenir leur adhésion à une entente qui ne serait pas librement négociée,
+d’exercer la médiation dans le respect des lois, avec honneur, compétence et humanité,
+de sauvegarder l’indépendance inhérente à la médiation,
+de n’exercer aucune pression sur les personnes en litige afin d’obtenir leur adhésion à une entente qui ne serait pas librement négociée,
 de veiller à ce que les personnes en litige concluent une entente libre et réfléchie,
-de ne plus intervenir d'aucune manière dans la procédure une fois la médiation terminée,
+de ne plus intervenir d’aucune manière dans la procédure une fois la médiation terminée,
 de préserver le caractère secret de la médiation. »
 Art. 161D(128) Indépendance, neutralité et impartialité
 1 Le médiateur civil exerce ses fonctions en toute indépendance, neutralité et impartialité, sans exercer sur les personnes en litige une quelconque pression destinée à obtenir leur
@@ -1097,9 +1090,10 @@ adhésion à une entente qui ne serait pas librement consentie.
 2 Il doit se récuser dès lors que l'une des causes prévues aux articles 84 à 91 est réalisée, à moins que toutes les parties, dûment informées, consentent expressément à ce que la
 médiation ait lieu.
 Art. 161E(128) Confidentialité
-1 Le médiateur civil est tenu de garder le secret sur les faits dont il a eu connaissance dans l'exercice de la médiation et sur les opérations auxquelles il a procédé, participé ou assisté;
-cette obligation subsiste alors même qu'il n'exerce plus l'activité de médiateur.
-2 Quelle que soit l'issue de la médiation, aucune des parties ne peut se prévaloir, dans la suite du procès, de ce qui a été déclaré devant le médiateur civil.
+1 Le médiateur civil est tenu de garder le secret sur les faits dont il a eu connaissance dans l’exercice de la médiation et sur les opérations auxquelles il a procédé, participé ou assisté;
+cette obligation subsiste alors même qu’il n'exerce plus l'activité de médiateur.
+2 Quelle que soit l’issue de la médiation, aucune des parties ne peut se prévaloir, dans la suite du procès, de ce qui a été déclaré devant le médiateur civil.
+3 Le médiateur civil qui contrevient à l'alinéa premier sera puni de l'amende. (134)
 Art. 161F (128) Témoignage et dossier
 1 Le médiateur civil ne peut être entendu à quelque titre que ce soit sur les faits dont il a eu connaissance dans l'exercice de la médiation ou sur les opérations auxquelles il a procédé,
 participé ou assisté.
@@ -1128,13 +1122,12 @@ b) le blâme;
 c) l'amende jusqu'à 10 000 F;
 d) la radiation provisoire pour un an au plus;
 e) la radiation définitive.
-3 Demeurent réservées les sanctions encourues en cas d'infractions prévues par l'article 37, alinéa 1, chiffre 54, de la loi pénale genevoise du 20 septembre 1941.
 Art. 161I(128) Radiation
 Outre les radiations disciplinaires prévues par l'article 161H, alinéa 2, lettres d ou e, sont également radiés du tableau les médiateurs et les institutions de médiation qui ne remplissent
 plus les condition requises par les articles 156, 158 à 160, 161A et 161C à 161E.
 Art. 161J(128) Prescription
-
 La prescription de la poursuite disciplinaire et celle de la sanction est de cinq ans.
+
 Art. 161K(128) Règlement d'exécution
 Le Conseil d'Etat édicte les dispositions réglementaires nécessaires à l'exécution du présent titre.
 
@@ -1142,8 +1135,8 @@ Titre X(124) Disposition transitoire
 Art. 162 (124) Disposition transitoire
 Modification du 13 février 2004
 
-En dérogation à l'article 56U, alinéa 1, le Tribunal cantonal des assurances sociales siège au nombre de 3 juges, sans assesseur, jusqu'à l'entrée en fonction des juges assesseurs élus
-conformément à l'article 56T, lettre c (loi 9078 du 14 novembre 2003, entrée en vigueur le 10 janvier 2004); l'instruction des causes peut être conduite par un juge.
+En dérogation à l’article 56U, alinéa 1, le Tribunal cantonal des assurances sociales siège au nombre de 3 juges, sans assesseur, jusqu’à l’entrée en fonction des juges assesseurs élus
+conformément à l’article 56T, lettre c (loi 9078 du 14 novembre 2003, entrée en vigueur le 10 janvier 2004); l’instruction des causes peut être conduite par un juge.
 
 RSG
 
@@ -1151,7 +1144,7 @@ Intitulé
 
 E 2 05
 
-L sur l'organisation judiciaire
+L sur l’organisation judiciaire
 
 Date d'adoption
 
@@ -1354,7 +1347,7 @@ n.t. : première partie, titre I de la première partie, 1/c, 1/e, 1/i, 3/2, 8, 
 15.05.1982
 01.07.1983
 
-a. édition mise au net par le Conseil d'Etat sur délégation du Grand Conseil
+a. édition mise au net par le Conseil d’Etat sur délégation du Grand Conseil
 (cf. dispositions finales)
 Modifications :
 
@@ -1439,7 +1432,8 @@ a. : 31/b 4°
 74. n.t. : 56
 75. n.t. : 37G/1, 37G/7
 76. n.t. : 60D/2d
-77. n. : 149/2-3, 149C-149F; n.t. : 149A-149B
+77. n. : 149/2-3, 149C-149F;
+n.t. : 149A-149B
 78. n. : 35C/c
 79. n. : 79A; n.t. : 79
 80. n. : 11A
@@ -1455,7 +1449,8 @@ a. : 15
 88. n.t. : 37G/1, 37G/7
 89. n.t. : 56A-56B, 56D
 90. n. : 38/2
-91. n. : 26/2, 35B/1 phr. 2; n.t. : 31/1a, 34/c
+91. n. : 26/2, 35B/1 phr. 2;
+n.t. : 31/1a, 34/c
 92. n. : 37A/3; n.t. : 36/2a
 93. n. : 2A/3; n.t. : 47/2
 94. n.t. : 38-40, 42, 45-46, 53, 63/1, 66/2, 72/2, 77, 101 phr. 1, 101/a, 105, 149C;
@@ -1490,7 +1485,7 @@ n.t. : titre XI de la première partie, 56, 112/1, 149D/4
 a. : 113
 112. n. : 57A,
 n.t. : 26-27, 56C/c, 57,
-113. n. : titre IX de la deuxième partie, 156- 161
+113. n. : titre IX de la deuxième partie, 156-161
 114. n. : 2/4, ( d. : 2A-2B
 2B-2C) 2A, 60E,
 (d. : 60D
@@ -1500,9 +1495,7 @@ n.t. : 60C
 n.t. : 35, titre VIII de la deuxième partie, 155
 (voir PL 8658)
 116. n. : (d. : 56E-56G
-
 56F-56H) 56E,
-
 (d. : 56H-56N
 56J-56P) 56I, 102/2, 114 in fine
 117. n. : 1/q, titre XIII de la première partie, 56Q-56S, 60A/4;
@@ -1528,7 +1521,6 @@ n.t. : titre IX de la deuxième partie
 130. n. : 11B
 131. n.t. : rectification selon 7C/1, B 2 05 (37G, 75A, 148)
 132. n.t. : 11A/1
-133. n.t. : 35A/1b
 
 11.11.1982
 16.12.1982
@@ -1556,16 +1548,18 @@ n.t. : titre IX de la deuxième partie
 13.09.1985
 05.06.1986
 19.09.1986
+
+01.01.1986
+21.06.1986
+02.08.1986
+15.11.1986
+
 19.09.1986
 10.04.1987
 07.05.1987
 05.06.1987
 05.06.1987
 
-01.01.1986
-21.06.1986
-02.08.1986
-15.11.1986
 15.11.1986
 01.08.1987
 24.12.1987
@@ -1581,9 +1575,6 @@ n.t. : titre IX de la deuxième partie
 26.04.1990
 21.06.1990
 21.06.1990
-12.10.1990
-03.05.1991
-28.11.1991
 
 21.01.1989
 21.01.1989
@@ -1594,6 +1585,11 @@ n.t. : titre IX de la deuxième partie
 01.07.1990
 18.08.1990
 18.08.1990
+
+12.10.1990
+03.05.1991
+28.11.1991
+
 08.12.1990
 11.04.1992
 25.01.1992
@@ -1702,12 +1698,29 @@ n.t. : titre IX de la deuxième partie
 16.09.2005
 28.02.2006
 07.04.2006
-07.04.2006
 
 01.07.2005
 22.11.2005
 28.02.2006
 01.09.2006
-01.09.2006
 
-LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrogation), d.t. (disposition transitoire).
+133. n.t. : 35A/1b
+134. n. : 1/s, titre XA, 55A, 55B, 55C, 161E/3;
+n.t. : 14/1, 17/1, 28, 35A/1a, 35C/b-c, 36/2, 37/2-3, 37A, 69, 112/1, 143A/2, 156/1;
+a. : 37B, 161H/3
+135. n.t. : 35C/c, 55B
+136. n.t. : 56Q/1, 56R/2;
+a. : 56Q/2 (d. : 56Q/3
+56Q/2)
+
+07.04.2006
+13.10.2006
+
+01.09.2006
+01.01.2007
+
+17.11.2006
+01.12.2006
+
+27.01.2007
+01.03.2007
