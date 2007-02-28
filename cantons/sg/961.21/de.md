@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "961.21"
 title: "Zivilprozessverordnung"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/72954/de"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/72955/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14434"
 format: "pdf"
 ---
@@ -313,13 +313,34 @@ V.Bundesgesetz über das bäuerliche Bodenrecht6869
 91.70 Art. 40 Abs. 2 (Massnahmen betreffend Veräusserung eines durch die
 Ehegatten gemeinsam bewirtschafteten landwirtschaftlichen Gewerbes)
 
-Anhang 271
+VI.Partnerschaftsgesetz72
+92. Art. 3 Abs. 2 (Zustimmung des gesetzlichen Vertreters zur Eintragung
+der Partnerschaft einer entmündigten Person)
+93. Art. 13 Abs. 2 und 3 (Festsetzung der Geldleistungen an den Unterhalt
+und Anweisung an die Schuldner)
+94. Art. 14 Abs. 2 (Massnahmen betreffend die gemeinsame Wohnung)
+95. Art. 15 Abs. 2 Bst. a und Abs. 4 (Erweiterung und Entzug der
+Vertretungsbefugnis eines eingetragenen Partners)
+96. Art. 16 Abs. 2 (Auskunftspflicht)
+97. Art. 17 Abs. 2 und 4 (Regelung des Getrenntlebens)
+98. Art. 20 (Aufnahme eines Inventars der Vermögenswerte)
+99. Art. 22 (Beschränkung der Verfügungsbefugnis)
+100. Art. 23 (Einräumung von Zahlungsfristen bei Schulden zwischen den
+Partnern)
+101. Art. 25 Abs. 4 (Wiederherstellung des früheren Vermögensstandes)
+102. Art. 34 Abs. 4 (Anweisung an die Schuldner und Sicherstellung der
+Unterhaltsbeiträge)
+103. Art. 35 (vorsorgliche Massnahmen im Verfahren betreffend Auflösung
+der eingetragenen Partnerschaft)
+
+Anhang 273
 Gesetzesvorschriften, die von als Einzelrichter im summarischen Verfahren
 eingesetzten Gerichtsschreibern angewendet werden
 
-I.Bundesgesetz über Schuldbetreibung und Konkurs 72
+I.Bundesgesetz über Schuldbetreibung und Konkurs 74
 1. Art. 68b (Anordnung der Gütertrennung)
 2. Art. 77 (Zulassung des nachträglichen Rechtsvorschlags)
+
 3. Art. 80 bis 84 und 279 (Rechtsöffnung)
 4. Art. 85 (Aufhebung und Einstellung einer Betreibung)
 5. Art. 83, 162, 170 und 183 (Aufnahme eines Güterverzeichnisses und
@@ -339,15 +360,14 @@ Vermögens)
 14. Art. 293 bis 350 (Nachlassverfahren, einvernehmliche private
 Schuldenbereinigung, Notstundung)
 
-II.Schweizerisches Zivilgesetzbuch 73
-
+II.Schweizerisches Zivilgesetzbuch 75
 15 Art. 132, 177, 291 und 292 (Anweisung an die Schuldner und
 Sicherstellung der Unterhaltsbeiträge)
-16. Art. 712i, 779d, 779k und 837 bis 839 sowie Art. 523 OR 74 (vorläufige
+16. Art. 712i, 779d, 779k und 837 bis 839 sowie Art. 523 OR 76 (vorläufige
 Eintragung gesetzlicher Grundpfandrechte)
 17. Art. 870 und 871 (Kraftloserklärung von Grundpfandtiteln)
 
-III.Schweizerisches Obligationenrecht75
+III.Schweizerisches Obligationenrecht77
 18. Art. 971, 978, 981 bis 988, 1072 bis 1080, 1098 und 1143
 (Kraftloserklärung von Wertpapieren)
 
@@ -356,7 +376,9 @@ EG zum BG über das bäuerliche Bodenrecht vom 1. März 1994, nGS 29-38
 (sGS 613.11); Nachtrag vom 19. November 1996, nGS 31-139; Art. 25 der V
 über das Scheidnungsverfahren vom 5. Oktober 1999, nGS 34-122 (sGS
 961.22); Art. 12 der V über die Amtsnotariate vom 13. Juni 2000, nGS 35-43
-(sGS 911.21); II. Nachtrag vom 13. Mai 2003, nGS 38-61.
+(sGS 911.21); II. Nachtrag vom 13. Mai 2003, nGS 38-61; Abschnitt II Ziff. 4
+des X. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch vom
+13. Februar 2009, nGS 42-54 (sGS 911.11).
 2 sGS 961.2.
 3 sGS 941.1.
 4 Fassung des Ingresses gemäss II. Nachtrag.
@@ -387,6 +409,7 @@ Abs. 1 Bst. b ZPG, sGS 961.2.
 23 nGS 25-44 (sGS 961.163).
 24 nGS 31-139.
 25 sGS 161.11.
+
 26 BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1.
 27 Fassung gemäss Nachtrag.
 28 Fassung gemäss Nachtrag.
@@ -410,7 +433,6 @@ Abs. 1 Bst. b ZPG, sGS 961.2.
 (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
 45 Für Fälle aus dem Recht der Handelsgesellschaften und der
 Genossenschaft ist der Handelsgerichtspräsident zuständig, siehe Art. 9 ZPG,
-
 sGS 961.2.
 46 Fassung gemäss II. Nachtrag.
 47 Fassung gemäss Nachtrag.
@@ -443,8 +465,11 @@ sGS 961.2.
 211.412.11.
 69 Eingefügt durch V zum EG zum BG über das bäuerliche Bodenrecht.
 70 Eingefügt durch V zum EG zum BG über das bäuerliche Bodenrecht.
-71 Eingefügt durch II. Nachtrag.
-72 SR 281.1.
-73 SR 210.
-74 SR 220.
-75 SR 220.
+71 Abschnitt eingefügt durch X. Nachtrag zur EV zum Schweizerischen
+Zivilgesetzbuch.
+72 SR 211.231.
+73 Eingefügt durch II. Nachtrag.
+74 SR 281.1.
+75 SR 210.
+76 SR 220.
+77 SR 220.
