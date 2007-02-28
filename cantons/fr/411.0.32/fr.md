@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.0.32"
 title: "Beschluss über die Einsetzung einer kantonalen Kommission für schulische Betreuung und Integration der Kinder von Migrantinnen und Migranten"
 lang: "fr"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/22506/fr"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/22507/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5134"
 format: "pdf"
 ---
@@ -37,57 +37,41 @@ DICS).
 Art. 2
 La Commission est composée des membres suivants nommés par le
 Conseil d’Etat :
-a) une personne représentant le cycle d’orientation francophone ;
-b) une personne représentant le cycle d’orientation alémanique ;
-c) un inspecteur ou une inspectrice des écoles primaires francophones ;
-d) un inspecteur ou une inspectrice des écoles primaires alémaniques ;
+a) le coordinateur ou la coordinatrice de la scolarisation des enfants de
+migrants de la partie francophone ;
+b) le coordinateur ou la coordinatrice de la scolarisation des enfants de
+migrants de la partie alémanique ;
 1
 
 Enfants de migrants, Commission de scolarisation – A
 
 411.0.32
 
-e) une personne représentant les enseignants et enseignantes des
-structures d’accueil de l’école primaire francophone ;
-f) le coordinateur ou la coordinatrice de la scolarisation des enfants de
-migrants de la partie francophone ;
-g) le coordinateur ou la coordinatrice de la scolarisation des enfants de
-migrants de la partie alémanique ;
-h) une personne représentant l’enseignement secondaire du deuxième
-degré ;
-i) une personne représentant l’enseignement spécialisé ;
-j) une personne représentant les classes d’intégration de l’école
+c) une personne représentant l’inspection des écoles enfantines et
+primaires ;
+d) une personne représentant les directions des écoles du cycle
+d’orientation ;
+e) une personne représentant les conseillers et conseillères en orientation
 professionnelle ;
-k) une personne représentant les conseillers et conseillères en orientation
-professionnelle ;
-l) une personne représentant le Centre de contact suisses-immigrés/SOS
-Racisme ;
-m) une personne représentant la Croix-Rouge fribourgeoise ;
-n) une personne représentant Caritas Suisse ;
-o) une personne représentant l’Association fribourgeoise des parents
-d’élèves ;
-p) une personne représentant la Direction de la santé et des affaires
+f) une personne représentant la Direction de la santé et des affaires
 sociales ;
-q) une personne représentant l’Association fribourgeoise des communes ;
-r) une personne représentant le Service de l’enfance et de la jeunesse ;
-s) une personne représentant la Direction de la sécurité et de la justice ;
-t) une personne représentant la Direction des finances ;
-u) une personne représentant la direction des écoles de la ville de
+g) une personne représentant la Direction de la sécurité et de la justice ;
+h) une personne représentant le Service de l’enfance et de la jeunesse ;
+i) une personne représentant les associations de parents d’élèves ;
+j) une personne représentant l’Association fribourgeoise des communes ;
+k) une personne représentant la direction des écoles de la ville de
 Fribourg ;
-v) le ou la délégué-e à l’intégration ;
-w) une personne représentant les chef-fe-s de service de la DICS, qui en
-assume la présidence.
+l) une personne représentant la Croix-Rouge fribourgeoise ;
+m) une personne représentant Caritas Suisse ;
+n) une personne représentant le Forum pour l’intégration des migrantes et
+des migrants (FIMM), section fribourgeoise ;
+o) une personne représentant les chef-fe-s de service de la Direction de
+l’instruction publique, de la culture et du sport, qui en assume la
+présidence.
 Art. 3
 La Commission exerce les attributions suivantes :
 a) elle s’informe régulièrement de la situation des classes et des questions
 relevant de la scolarisation des enfants de migrants ;
-
-2
-
-Enfants de migrants, Commission de scolarisation – A
-
-411.0.32
-
 b) elle informe les Directions concernées chaque fois que la situation le
 requiert et leur propose, le cas échéant, les mesures adéquates ;
 c) elle émet des propositions de formation initiale et continue des
@@ -97,6 +81,13 @@ d) elle propose les mesures adéquates pour renforcer la mise en réseau des
 enseignants et enseignantes des classes d’accueil, des classes de langue
 et des cours de langue ainsi que des personnes s’occupant des enfants
 de migrants ;
+
+2
+
+Enfants de migrants, Commission de scolarisation – A
+
+411.0.32
+
 e) elle propose les mesures à mettre en place pour la scolarisation des
 enfants de migrants ;
 f) elle émet des propositions visant à améliorer l’efficacité des mesures
