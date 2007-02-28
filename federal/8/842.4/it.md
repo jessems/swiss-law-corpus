@@ -4,8 +4,8 @@ sr: "842.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/60"
 title: "Ordinanza dell'UFAB del 27 gennaio 2004 concernente i limiti dei costi e gli importi dei mutui per gli oggetti locativi o in proprietà"
 lang: "it"
-version: "2004-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/60/20040201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-60-20040201-it-pdf-a.pdf"
+version: "2007-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/60/20070301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-60-20070301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,9 +15,9 @@ per gli oggetti locativi o in proprietà
 
 842.4
 
-del 27 gennaio 2004 (Stato 3 febbraio 2004)
+del 27 gennaio 2004 (Stato 1° marzo 2007)
 
-L’Ufficio federale delle abitazioni,
+L’Ufficio federale delle abitazioni (UFAB),
 visti gli articoli 8 capoverso 2, 16 capoverso 2 e 24 capoverso 4 della legge federale
 del 21 marzo 20031 che promuove un’offerta di alloggi a pigioni e prezzi moderati
 (LPrA),
@@ -28,9 +28,8 @@ Art. 1
 
 Principio
 
-L’Ufficio federale delle abitazioni (Ufficio federale) classifica in una graduatoria di
-costi l’ubicazione di un’abitazione secondo la qualità del luogo d’insediamento.
-Esso verifica periodicamente tale classificazione.
+L’UFAB classifica in una graduatoria di costi l’ubicazione di un’abitazione secondo
+la qualità del luogo d’insediamento. Esso verifica periodicamente tale classificazione.
 Art. 2
 
 Calcolo del numero di vani
@@ -43,8 +42,9 @@ Limiti dei costi per le abitazioni locative
 
 1 Per i mutui diretti, i mutui di fondi di rotazione e le fideiussioni accordati per la
 
-costruzione di abitazioni locative nuove o per il rinnovo di abitazioni locative esistenti, i costi d’impianto o di rinnovo computabili non possono superare i livelli seguenti secondo la graduatoria:
-Grandezza dell’abitazione
+costruzione di abitazioni locative nuove o per il rinnovo di abitazioni locative esistenti, i costi d’impianto o di rinnovo computabili non possono superare i livelli
+seguenti secondo la graduatoria:
+Dimensioni dell’abitazione
 
 Livello I
 
@@ -64,45 +64,47 @@ Abitazione di 3 vani
 Abitazione di 4 vani
 Abitazione di 5 vani
 
-110 000
-160 000
-210 000
-270 000
-330 000
-
-130 000
-185 000
-240 000
-305 000
-370 000
-
-150 000
-210 000
-270 000
-340 000
-410 000
-
+115 000
 170 000
-235 000
-300 000
-375 000
-450 000
-
-190 000
-260 000
-330 000
-410 000
-490 000
-
-210 000
+225 000
 285 000
+345 000
+
+135 000
+195 000
+255 000
+320 000
+390 000
+
+160 000
+225 000
+290 000
 360 000
-445 000
-530 000
+435 000
+
+180 000
+250 000
+320 000
+400 000
+480 000
+
+205 000
+280 000
+355 000
+440 000
+525 000
+
+225 000
+305 000
+385 000
+475 000
+565 000 .2
 
 RU 2004 659
 1
 RS 842
+2
+Nuovo testo giusta il n. I dell'O dell'UFAB del 27 feb. 2007 (RU 2007 679).
 
 1
 
@@ -113,15 +115,15 @@ Condizioni d'abitazione
 2 Entro i limiti dei costi fissati al capoverso 1, la pigione ottenibile per abitazioni
 
 comparabili nella rispettiva ubicazione è determinante per il riconoscimento dei costi.
-Art. 4
+Art. 43
 
-Limiti dei costi per gli oggetti in proprietà
+Limiti dei costi per oggetti in proprietà
 
 1 Per i mutui diretti e i mutui di fondi di rotazione accordati per l’acquisto di abita-
 
 zioni in proprietà per piani, i costi d’impianto computabili non possono superare i
 livelli seguenti secondo la graduatoria:
-Grandezza dell’abitazione
+Dimensioni dell’abitazione
 
 Livello I
 
@@ -140,40 +142,41 @@ Abitazione di 3 vani
 Abitazione di 4 vani
 Abitazione di 5 vani
 
-200 000
-250 000
-305 000
-360 000
-
-225 000
-280 000
-340 000
-400 000
-
-250 000
-310 000
+210 000
+265 000
+320 000
 375 000
-440 000
 
-275 000
-340 000
-410 000
-480 000
+235 000
+295 000
+355 000
+420 000
 
-300 000
-370 000
-445 000
-520 000
-
+265 000
 325 000
-400 000
-480 000
-560 000
+395 000
+460 000
+
+290 000
+355 000
+430 000
+505 000
+
+320 000
+390 000
+470 000
+550 000
+
+345 000
+420 000
+505 000
+590 000
 
 2 Per i mutui diretti e i mutui di fondi di rotazione accordati per le case a schiera e le
 
-case unifamiliari, i costi d’impianto computabili non possono superare i livelli seguenti secondo la graduatoria:
-Grandezza dell’abitazione
+case unifamiliari, i costi d’impianto computabili non possono superare i livelli
+seguenti secondo la graduatoria:
+Dimensioni dell’abitazione
 
 Livello I
 
@@ -191,67 +194,72 @@ Abitazione di 3 vani
 Abitazione di 4 vani
 Abitazione di 5 vani
 
-330 000
-375 000
-450 000
+345 000
+390 000
+470 000
 
-370 000
-425 000
-505 000
-
-410 000
-475 000
-560 000
-
-450 000
+385 000
+440 000
 525 000
-615 000
 
-490 000
-575 000
-670 000
+430 000
+495 000
+585 000
 
-530 000
-625 000
-725 000
+470 000
+550 000
+645 000
 
-3 In caso di acquisto di un oggetto in proprietà di più di cinque anni, sempreché la
-manutenzione sia normale, i limiti dei costi sono abbassati come segue:
+510 000
+600 000
+700 000
+
+550 000
+650 000
+760 000
+
+3 In caso di acquisto di un oggetto in proprietà di più di cinque anni, i limiti dei costi
+sono ridotti, se si tratta di oggetti mantenuti normalmente, come segue:
 
 a.
 
-0,7 percento del limite dei costi all’anno per gli anni da 0 a 10;
+0,7 per cento del limite dei costi all’anno per gli anni 0 a 10;
 
 b.
 
-0,9 percento del limite dei costi all’anno per gli anni da 11 a 20; e
+0,9 per cento del limite dei costi all’anno per gli anni 11 a 20; e
 
 c.
 
-1,2 percento del limite dei costi all’anno per ogni ulteriore anno.
+1,2 per cento del limite dei costi all’anno per ogni ulteriore anno.
 
-4 Per gli oggetti che vengono promossi mediante fideiussioni accordate dalle coope-
+4 Per gli oggetti che vengono promossi mediante fideiussioni da parte delle coopera-
 
-rative di fideiussione ipotecaria, l’Ufficio federale può aumentare i limiti dei costi
-nella misura del 20 percento al massimo.
+tive di fideiussione ipotecaria, l’UFAB può aumentare i limiti dei costi nella misura
+del 15 per cento al massimo.
 Art. 5
 
 Limiti dei costi per le aree di parcheggio e i locali secondari
 
-1 Per le aree di parcheggio e i locali secondari appartenenti a oggetti locativi e a og-
+1 Per le aree di parcheggio e i locali secondari appartenenti a oggetti locativi e a
 
-getti in proprietà, i costi d’impianto computabili non possono superare i livelli seguenti secondo la graduatoria:
+oggetti in proprietà, i costi d’impianto computabili non possono superare i livelli
+seguenti secondo la graduatoria:
+
+3
 
 2
 
-842.4
+Nuovo testo giusta il n. I dell'O dell'UFAB del 27 feb. 2007 (RU 2007 679).
 
 Oggetti locativi o in proprietà. Limiti dei costi e importi dei mutui
 
-Garage o posteggio in un’autorimessa
+Garage o parcheggio in un’autorimessa
 Parcheggio coperto
 Parcheggio all’aperto
 Locale secondario
+
+842.4
 
 Livello I + II
 
@@ -259,20 +267,20 @@ Livello III + IV
 
 Livello V + VI
 
-23 000
-13 000
+24 000
+14 000
 5 000
-10 000
+11 000
 
-25 000
-16 000
-6 000
-13 000
+27 000
+17 000
+7 000
+14 000
 
-28 000
+30 000
 20 000
-8 000
-16 000
+9 000
+17 000 . 4
 
 2 Di regola, i costi d’impianto computabili per le abitazioni locative corrispondono
 
@@ -337,6 +345,9 @@ mutuo ammonta a 50 000 franchi al massimo.
 75 percento degli investimenti per migliorie di valorizzazione riconosciuti come tali
 dal Servizio competente. L’importo dei mutui fissato al capoverso 1 costituisce il
 limite superiore.
+4
+
+Nuovo testo giusta il n. I dell'O dell'UFAB del 27 feb. 2007 (RU 2007 679).
 
 3
 

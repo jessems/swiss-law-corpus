@@ -4,8 +4,8 @@ sr: "842.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/60"
 title: "Ordonnance de l'OFL du 27 janvier 2004 concernant les limites de coûts et les montants des prêts en faveur des immeubles locatifs ou en propriété"
 lang: "fr"
-version: "2004-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/60/20040201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-60-20040201-fr-pdf-a.pdf"
+version: "2007-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/60/20070301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-60-20070301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,9 +13,9 @@ format: "pdf"
 Ordonnance de l’OFL
 concernant les limites de coûts et les montants des prêts
 en faveur des immeubles locatifs ou en propriété
-du 27 janvier 2004 (Etat le 3 février 2004)
+du 27 janvier 2004 (Etat le 1er mars 2007)
 
-L’Office fédéral du logement,
+L’Office fédéral du logement (OFL),
 vu les art. 8, al. 2, 16, al. 2, et 24, al. 4, de la loi fédérale du 21 mars 2003
 encourageant le logement à loyer ou à prix modérés (LOG)1,
 arrête:
@@ -28,8 +28,8 @@ Art. 1
 
 Principe
 
-L’Office fédéral du logement (office) classifie les immeubles par niveaux en fonction de l’endroit où il se trouvent pour déterminer les limites des coûts à prendre en
-compte. Il réexamine périodiquement cette classification.
+L’OFL classifie les immeubles par niveaux en fonction de l’endroit où il se trouvent
+pour déterminer les limites des coûts à prendre en compte. Il réexamine périodiquement cette classification.
 Art. 2
 
 Calcul du nombre de pièces
@@ -64,41 +64,41 @@ Niveau VI
 4 pièces
 5 pièces
 
-110 000
-160 000
-210 000
-270 000
-330 000
-
-130 000
-185 000
-240 000
-305 000
-370 000
-
-150 000
-210 000
-270 000
-340 000
-410 000
-
+115 000
 170 000
-235 000
-300 000
-375 000
-450 000
-
-190 000
-260 000
-330 000
-410 000
-490 000
-
-210 000
+225 000
 285 000
+345 000
+
+135 000
+195 000
+255 000
+320 000
+390 000
+
+160 000
+225 000
+290 000
 360 000
-445 000
-530 000
+435 000
+
+180 000
+250 000
+320 000
+400 000
+480 000
+
+205 000
+280 000
+355 000
+440 000
+525 000
+
+225 000
+305 000
+385 000
+475 000
+565 000. 2
 
 2 Les coûts sont pris en compte à l’intérieur des limites fixées à l’al. 1 en fonction
 des loyers demandés pour des logements comparables situés au même endroit.
@@ -106,6 +106,8 @@ des loyers demandés pour des logements comparables situés au même endroit.
 RO 2004 659
 1
 RS 842
+2
+Nouvelle teneur selon le ch. I de l'O de l'OFL du 27 fév. 2007 (RO 2007 679).
 
 1
 
@@ -113,7 +115,7 @@ RS 842
 
 Habitat
 
-Art. 4
+Art. 43
 
 Limites de coûts pour les immeubles en propriété
 
@@ -140,35 +142,35 @@ Niveau VI
 4 pièces
 5 pièces
 
-200 000
-250 000
-305 000
-360 000
-
-225 000
-280 000
-340 000
-400 000
-
-250 000
-310 000
+210 000
+265 000
+320 000
 375 000
-440 000
 
-275 000
-340 000
-410 000
-480 000
+235 000
+295 000
+355 000
+420 000
 
-300 000
-370 000
-445 000
-520 000
-
+265 000
 325 000
-400 000
-480 000
-560 000
+395 000
+460 000
+
+290 000
+355 000
+430 000
+505 000
+
+320 000
+390 000
+470 000
+550 000
+
+345 000
+420 000
+505 000
+590 000
 
 2 Pour les prêts directs et les prêts du Fonds de roulement accordés pour des maisons
 
@@ -192,29 +194,29 @@ Niveau VI
 4 pièces
 5 pièces
 
-330 000
-375 000
-450 000
+345 000
+390 000
+470 000
 
-370 000
-425 000
-505 000
-
-410 000
-475 000
-560 000
-
-450 000
+385 000
+440 000
 525 000
-615 000
 
-490 000
-575 000
-670 000
+430 000
+495 000
+585 000
 
-530 000
-625 000
-725 000
+470 000
+550 000
+645 000
+
+510 000
+600 000
+700 000
+
+550 000
+650 000
+760 000
 
 3 En cas d’acquisition d’un objet en propriété de plus de cinq ans et normalement
 
@@ -233,8 +235,8 @@ c.
 
 4 Pour les objets qui bénéficient de l’encouragement sous la forme de cautionne-
 
-ments accordés par des coopératives de cautionnement hypothécaire, l’office peut
-relever les limites de coûts jusqu’à 20 %.
+ments accordés par des coopératives de cautionnement hypothécaire, l’OFL peut
+relever les limites de coûts jusqu’à 15 %.
 Art. 5
 
 Limites de coûts pour les places de parking et les locaux annexes
@@ -249,6 +251,9 @@ Place de parking couverte
 Place de parking en plein air
 Local annexe
 
+3
+4
+
 2
 
 Niveau I + II
@@ -257,20 +262,23 @@ Niveau III + IV
 
 Niveau V + VI
 
-23 000
-13 000
+24 000
+14 000
 5 000
-10 000
+11 000
 
-25 000
-16 000
-6 000
-13 000
+27 000
+17 000
+7 000
+14 000
 
-28 000
+30 000
 20 000
-8 000
-16 000
+9 000
+17 000. 4
+
+Nouvelle teneur selon le ch. I de l'O de l'OFL du 27 fév. 2007 (RO 2007 679).
+Nouvelle teneur selon le ch. I de l'O de l'OFL du 27 fév. 2007 (RO 2007 679).
 
 Immeubles locatifs ou en propriété. Limites de coûts et montants des prêts
 
@@ -297,8 +305,7 @@ des mesures spéciales permettant des économies d’énergie;
 
 b.
 
-des mesures de construction spéciales en faveur des personnes âgées ou
-handicapées.
+des mesures de construction spéciales en faveur des personnes âgées ou handicapées.
 
 Section 2
 

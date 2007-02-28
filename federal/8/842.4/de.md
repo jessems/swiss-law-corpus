@@ -4,8 +4,8 @@ sr: "842.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/60"
 title: "Verordnung des BWO vom 27. Januar 2004 über die Kostenlimiten und Darlehensbeträge für Miet- und Eigentumsobjekte"
 lang: "de"
-version: "2004-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/60/20040201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-60-20040201-de-pdf-a.pdf"
+version: "2007-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/60/20070301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-60-20070301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,9 +14,9 @@ format: "pdf"
 Verordnung des BWO
 über die Kostenlimiten und Darlehensbeträge
 für Miet- und Eigentumsobjekte
-vom 27. Januar 2004 (Stand am 3. Februar 2004)
+vom 27. Januar 2004 (Stand am 1. März 2007)
 
-Das Bundesamt für Wohnungswesen,
+Das Bundesamt für Wohnungswesen (BWO),
 gestützt auf die Artikel 8 Absatz 2, 16 Absatz 2 und 24 Absatz 4 des Bundesgesetzes
 vom 21. März 20031 über die Förderung von preisgünstigem Wohnraum (WFG),
 verordnet:
@@ -26,7 +26,8 @@ Art. 1
 
 Grundsatz
 
-Das Bundesamt für Wohnungswesen (Bundesamt) teilt den Standort eines Wohnobjektes auf Grund der Standortqualität in eine Kostenstufe ein. Es überprüft die Einteilung periodisch.
+Das BWO teilt den Standort eines Wohnobjektes auf Grund der Standortqualität in
+eine Kostenstufe ein. Es überprüft die Einteilung periodisch.
 Art. 2
 
 Berechnung der Zimmerzahl
@@ -39,7 +40,7 @@ Kostenlimiten für Mietwohnungen
 
 1 Bei neu erstellten Mietwohnungen sowie für die Erneuerung von Mietwohnungen
 
-können für Direktdarlehen, Fonds de roulement-Darlehen und Bürgschaften je nach
+können für Direktdarlehen, Fonds-de-Roulement-Darlehen und Bürgschaften je nach
 Kostenstufe höchstens folgende Anlage- beziehungsweise Erneuerungskosten geltend gemacht werden:
 Wohnungsgrösse
 
@@ -61,41 +62,41 @@ Stufe VI
 4-Zimmerwohnung
 5-Zimmerwohnung
 
-110 000
-160 000
-210 000
-270 000
-330 000
-
-130 000
-185 000
-240 000
-305 000
-370 000
-
-150 000
-210 000
-270 000
-340 000
-410 000
-
+115 000
 170 000
-235 000
-300 000
-375 000
-450 000
-
-190 000
-260 000
-330 000
-410 000
-490 000
-
-210 000
+225 000
 285 000
+345 000
+
+135 000
+195 000
+255 000
+320 000
+390 000
+
+160 000
+225 000
+290 000
 360 000
-445 000
-530 000
+435 000
+
+180 000
+250 000
+320 000
+400 000
+480 000
+
+205 000
+280 000
+355 000
+440 000
+525 000
+
+225 000
+305 000
+385 000
+475 000
+565 000.2
 
 2 Innerhalb der Kostenlimiten nach Absatz 1 ist der am jeweiligen Standort für ver-
 
@@ -103,6 +104,8 @@ gleichbare Wohnungen erzielbare Mietzins für die Anerkennung der Kosten massgeb
 AS 2004 659
 1
 SR 842
+2
+Fassung gemäss Ziff. I der V des BWO vom 27. Febr. 2007 (AS 2007 679).
 
 1
 
@@ -110,13 +113,13 @@ SR 842
 
 Wohnverhältnisse
 
-Art. 4
+Art. 43
 
 Kostenlimiten für Eigentumsobjekte
 
 1 Bei
 
-Stockwerkeigentum können für Direktdarlehen und Fonds de roulementDarlehen je nach Kostenstufe höchstens folgende Anlagekosten geltend gemacht
+Stockwerkeigentum können für Direktdarlehen und Fonds-de-RoulementDarlehen je nach Kostenstufe höchstens folgende Anlagekosten geltend gemacht
 werden:
 
 Wohnungsgrösse
@@ -138,39 +141,39 @@ Stufe VI
 4-Zimmerwohnung
 5-Zimmerwohnung
 
-200 000
-250 000
-305 000
-360 000
-
-225 000
-280 000
-340 000
-400 000
-
-250 000
-310 000
+210 000
+265 000
+320 000
 375 000
-440 000
 
-275 000
-340 000
-410 000
-480 000
+235 000
+295 000
+355 000
+420 000
 
-300 000
-370 000
-445 000
-520 000
-
+265 000
 325 000
-400 000
-480 000
-560 000
+395 000
+460 000
 
-2 Bei Reihen- und Einfamilienhäusern können für Direktdarlehen und Fonds de
+290 000
+355 000
+430 000
+505 000
 
-roulement-Darlehen höchstens folgende Anlagekosten geltend gemacht werden:
+320 000
+390 000
+470 000
+550 000
+
+345 000
+420 000
+505 000
+590 000
+
+2 Bei Reihen- und Einfamilienhäusern können für Direktdarlehen und Fonds-de-
+
+Roulement-Darlehen höchstens folgende Anlagekosten geltend gemacht werden:
 Wohnungsgrösse
 
 Stufe I
@@ -189,33 +192,33 @@ Stufe VI
 4-Zimmerwohnung
 5-Zimmerwohnung
 
-330 000
-375 000
-450 000
+345 000
+390 000
+470 000
 
-370 000
-425 000
-505 000
-
-410 000
-475 000
-560 000
-
-450 000
+385 000
+440 000
 525 000
-615 000
 
-490 000
-575 000
-670 000
+430 000
+495 000
+585 000
 
-530 000
-625 000
-725 000
+470 000
+550 000
+645 000
 
-3 Beim Erwerb eines mehr als fünf Jahre alten Eigentumsobjektes werden die Kos-
+510 000
+600 000
+700 000
 
-tenlimiten bei ordentlich unterhaltenen Objekten wie folgt reduziert:
+550 000
+650 000
+760 000
+
+3 Beim Erwerb eines mehr als fünf Jahre alten Eigentumsobjektes werden die Kosten
+
+bei ordentlich unterhaltenen Objekten wie folgt reduziert:
 a.
 
 0,7 Prozent der Kostenlimite pro Jahr für die Jahre 0 bis 10;
@@ -230,8 +233,7 @@ c.
 
 4 Für Objekte, die mit Bürgschaften der Hypothekar-Bürgschaftsgenossenschaften
 
-gefördert werden, kann das Bundesamt die Kostenlimiten um bis zu 20 Prozent
-erhöhen.
+gefördert werden, kann das BWO die Kostenlimiten um bis zu 15 Prozent erhöhen.
 Art. 5
 
 Kostenlimiten für Abstellplätze und Nebenräume
@@ -251,31 +253,36 @@ Stufe III + IV
 
 Stufe V + VI
 
-23 000
-13 000
+24 000
+14 000
 5 000
-10 000
+11 000
 
-25 000
-16 000
-6 000
-13 000
+27 000
+17 000
+7 000
+14 000
 
-28 000
+30 000
 20 000
-8 000
-16 000
+9 000
+17 000.4
 
 2 Für Mietwohnungen können in der Regel für jede Wohnung die Kosten für einen
 
-Garagenplatz, einen Einstellhallenplatz, einen gedeckten Parkplatz oder einen Parkplatz im Freien und für jeweils drei Wohnungen die Kosten für einen Nebenraum
+Garagenplatz, einen Einstellhallenplatz, einen gedeckten Parkplatz oder einen Park3
+4
 
 2
+
+Fassung gemäss Ziff. I der V des BWO vom 27. Febr. 2007 (AS 2007 679).
+Fassung gemäss Ziff. I der V des BWO vom 27. Febr. 2007 (AS 2007 679).
 
 Kostenlimiten und Darlehensbeträge für Miet- und Eigentumsobjekte
 
 842.4
 
+platz im Freien und für jeweils drei Wohnungen die Kosten für einen Nebenraum
 geltend gemacht werden. Ein wesentlich davon abweichendes Angebot muss mit
 Stockwerkeigentumsbegründung ausgeschieden und separat finanziert werden.
 3 Für Eigentumsobjekte können die Kosten für einen Garagen-, einen Einstellhallen-
