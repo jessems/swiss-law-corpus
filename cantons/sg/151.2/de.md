@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "151.2"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/81166/de"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/81170/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16433"
 format: "pdf"
 ---
@@ -2112,12 +2112,12 @@ geeignete Weise Sachverhalte abklären.
 ...
 
 II. Zwangsmassnahmen
-Einzelne Zwangsmassnahmen
+Massnahmen
 Art. 238.141
 1
-Die Regierung trifft angemessene Massnahmen zur Wiederherstellung oder
-Sicherung der gesetzlichen Ordnung.
-2 Sie kann insbesondere:
+Das zuständige Departement trifft angemessene Massnahmen zur
+Wiederherstellung oder Sicherung der gesetzlichen Ordnung.
+2 Es kann insbesondere:
 a) anstelle eines Gemeindeorgans handeln;
 b) Ersatzvornahmen anordnen;
 c) Reglemente erlassen;
@@ -2164,34 +2164,37 @@ Verwaltungsstreitsachen
 Art. 242.
 1 Der Rechtsschutz in Verwaltungsstreitsachen richtet sich nach den
 Vorschriften des Gesetzes über die Verwaltungsrechtspflege 143.
-Beschwerden gegen Beschlüsse
-a) Kassationsbeschwerde wegen Rechtswidrigkeit
-Art. 243.
-1 Beschlüsse der Bürgerschaft sowie referendumspflichtige Beschlüsse
+Abstimmungsbeschwerde
+a) wegen Rechtswidrigkeit
+Art. 243.144
+1
+Beschlüsse der Bürgerschaft sowie referendumspflichtige Beschlüsse
 können von Stimmberechtigten und von anderen Personen, die an der
-Änderung oder Aufhebung ein eigenes schutzwürdiges Interesse dartun,
-wegen Rechtswidrigkeit mit Kassationsbeschwerde beim zuständigen
-Departement144 angefochten werden.
+Änderung oder Aufhebung des Beschlusses ein eigenes schutzwürdiges
+Interesse dartun, wegen Rechtswidrigkeit mit Abstimmungsbeschwerde beim
+zuständigen Departement angefochten werden.
 2
 Die Beschwerde ist innert vierzehn Tagen seit Annahme des angefochtenen
 Beschlusses oder seit unbenütztem Ablauf der Referendumsfrist einzureichen.
-b) Kassationsbeschwerde wegen Verfahrensmängeln
-Art. 244.
+3 Das zuständige Departement kann:
+a) den Beschluss der Bürgerschaft oder den referendumspflichtigen
+Beschluss aufheben;
+b) angemessene Massnahmen treffen. Art. 238 dieses Erlasses wird
+sachgemäss angewendet.
+b) wegen Verfahrensmängeln
+Art. 244.145
 1
-Beschlüsse der Bürgerschaft können von Stimmberechtigten wegen
-Verfahrensmängeln, die bei der amtlichen Vorbereitung oder Durchführung
-der Abstimmung vorgekommen sind, mit Kassationsbeschwerde beim
-zuständigen Departement145 angefochten werden.
-2
-Verfahrensmängel in der Bürgerversammlung gelten als Kassationsgründe
+Vorbereitung und Durchführung von Abstimmungen können von
+Stimmberechtigten wegen Verfahrensmängeln angefochten werden.
+2 Verfahrensmängel in der Bürgerversammlung gelten als Beschwerdegründe
 nur, wenn sie in der Versammlung gerügt worden sind oder wenn der
 Beschwerdeführer nachweist, dass es ihm trotz zumutbarer Sorgfalt
 unmöglich war, die Verfahrensmängel wahrzunehmen oder zu rügen.
-3
-Die Beschwerde ist innert vierzehn Tagen seit der Abstimmung
-einzureichen. Das zuständige Departement146 hebt den Beschluss auf, wenn
-der Verfahrensmangel von entscheidendem Einfluss auf das Ergebnis der
-Abstimmung gewesen ist oder hätte sein können.
+3 Die Beschwerde ist innert vierzehn Tagen seit Bekanntwerden des
+Beschwerdegrundes, spätestens innert vierzehn Tagen seit der Abstimmung
+einzureichen. Das zuständige Departement sagt die Abstimmung ab oder hebt
+sie auf, wenn der Verfahrensmangel von entscheidendem Einfluss auf das
+Ergebnis sein könnte, gewesen ist oder hätte sein können.
 c) Minderheitsbeschwerde
 Art. 245.
 1
@@ -2207,7 +2210,7 @@ Art. 246.
 1
 Soweit dieses Gesetz nichts anderes bestimmt, richten sich
 Kassationsbeschwerde und Minderheitsbeschwerde sachgemäss nach den
-Vorschriften des Gesetzes über die Verwaltungsrechtspflege 147 betreffend
+Vorschriften des Gesetzes über die Verwaltungsrechtspflege 146 betreffend
 den Rekurs.
 2. Rechtsschutz der Gemeinden
 
@@ -2217,42 +2220,40 @@ Art. 247.
 Der Gemeinde, dem selbständigen öffentlich-rechtlichen Unternehmen, dem
 Zweckverband und dem Gemeindeverband stehen gegen aufsichtsrechtliche
 Massnahmen die Rechtsmittel nach den Vorschriften des Gesetzes über die
-Verwaltungsrechtspflege148 offen.
+Verwaltungsrechtspflege147 offen.
 
 ZEHNTER TEIL: SCHLUSSBESTIMMUNGEN
 Änderung bisherigen Rechts
 a) G über die Urnenabstimmungen
 Art. 248.
-Das Gesetz über die Urnenabstimmungen vom 4. Juli 1971149 wird wie folgt
+Das Gesetz über die Urnenabstimmungen vom 4. Juli 1971148 wird wie folgt
+
 geändert:
 
-Art. 5. Randtitel. 150
+Art. 5. Randtitel. 149
 b) Öffentlichkeit
 
 Art. 5bis (neu).
-1
-Das Stimmregister steht den Stimmberechtigten zur Einsicht
+1 Das Stimmregister steht den Stimmberechtigten zur Einsicht
 offen.
-Art. 40 Abs. 3. 151
+Art. 40 Abs. 3. 150
 Art. 46 Abs. 1.
-1
-Stimmberechtigte können bei kantonalen Abstimmungen beim
+1 Stimmberechtigte können bei kantonalen Abstimmungen beim
 Regierungsrat Beschwerde führen.
 b) Organisationsgesetz
-Art. 249.152
+Art. 249.151
 c) Verantwortlichkeitsgesetz
 Art. 250.
-Das Verantwortlichkeitsgesetz vom 7. Dezember 1959 153 wird wie folgt
+Das Verantwortlichkeitsgesetz vom 7. Dezember 1959 152 wird wie folgt
 geändert:
 
 Art. 10 Abs. 3.
-1
-Für die Gemeinden sind die Vorschriften des
+1 Für die Gemeinden sind die Vorschriften des
 Gemeindegesetzes massgebend.
 d) Konfessionengesetz
 Art. 251.
 Das Gesetz über die Besorgung der Angelegenheiten des katholischen und
-des evangelischen Konfessionsteiles vom 25. Juni 1923 154 wird wie folgt
+des evangelischen Konfessionsteiles vom 25. Juni 1923 153 wird wie folgt
 geändert:
 
 Art. 2 Abs. 2.
@@ -2267,11 +2268,10 @@ e) GRB betreffend die christkatholische Genossenschaft in St.Gallen
 Art. 252.
 Der Grossratsbeschluss betreffend Anerkennung der christkatholischen
 Genossenschaft in St.Gallen als öffentlich-rechtliche kirchliche Korporation
-vom 17. Mai 1899155 wird wie folgt geändert:
+vom 17. Mai 1899154 wird wie folgt geändert:
 
 Art. 3.
-1
-Für die Organisation gelten die von der christkatholischen
+1 Für die Organisation gelten die von der christkatholischen
 Genossenschaft erlassenen Vorschriften. Diese haben sich nach
 der staatlichen Gesetzgebung über die Spezialgemeinden zu
 richten, soweit nicht besondere Verhältnisse eine Abweichung
@@ -2279,24 +2279,24 @@ rechtfertigen.
 2
 Die Vorschriften des Gesetzes über die Besorgung der
 Angelegenheiten des katholischen und des evangelischen
-Konfessionsteiles156 werden sachgemäss angewendet.
-f) Erziehungsgesetz157
-Art. 253.158
+Konfessionsteiles155 werden sachgemäss angewendet.
+f) Erziehungsgesetz156
+Art. 253.157
 1
 
 g) Fürsorgegesetz
-Art. 254.159
-h) Baugesetz160
-Art. 255.161
+Art. 254.158
+h) Baugesetz159
+Art. 255.160
 1
 
 i) EG zum ZGB
+
 Art. 256.
 Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 3. Juli
-1911/22. Juni 1942162 wird wie folgt geändert:
+1911/22. Juni 1942161 wird wie folgt geändert:
 
 Nach Art. 35 wird als Überschrift eingefügt: IIIbis.
-
 Beglaubigungen und Zeugnisse
 Zuständigkeit
 
@@ -2311,8 +2311,7 @@ Gemeinderatsschreiber zuständig.
 Regierungsrat und Gemeinderat können weitere Dienststellen
 und Beamte mit diesen Aufgaben betrauen.
 Art. 43 Abs. 1 Ziff. 3 und 4 (neu).
-1
-Als öffentlich-rechtliche juristische Personen (Art. 59 Abs. 1
+1 Als öffentlich-rechtliche juristische Personen (Art. 59 Abs. 1
 ZGB) gelten:
 3.die örtlichen Korporationen, die vom Regierungsrat oder vom
 zuständigen Departement anerkannt sind;
@@ -2338,7 +2337,7 @@ Gemeinderates selbst leiten. Der Regierungsrat kann durch
 Verordnung nähere Vorschriften erlassen.
 k) G über die Verwaltungsrechtspflege
 Art. 257.
-Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 163 wird wie
+Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 162 wird wie
 folgt geändert:
 
 Art. 1 Abs. 1 lit. a.
@@ -2361,12 +2360,13 @@ Körperschaft oder einer selbständigen öffentlich-rechtlichen
 Anstalt kann sich der Rekurrent vor der kantonalen
 Rekursinstanz nicht auf die Unangemessenheit der Verfügung
 oder des Entscheides berufen. Ausgenommen sind
+
 Angelegenheiten, in denen eine Körperschaft oder eine Anstalt
 Staatsbeiträge erhält.
+
 Art. 59 Abs. 1 lit. c Ziff. 1 und 2bis (neu).
 1 Sofern gegen den letztinstanzlichen kantonalen Entscheid kein
 anderes Bundesrechtsmittel als die staatsrechtliche Beschwerde
-
 an das Bundesgericht offensteht, kann beim Verwaltungsgericht
 Beschwerde erhoben werden gegen:
 c)Verfügungen und Entscheide des Regierungsrates in
@@ -2377,7 +2377,6 @@ sind Entscheide über Minderheitsbeschwerden gemäss Art.
 2bis.Staatsaufsicht über öffentlich-rechtliche Körperschaften
 und selbständige öffentlich-rechtliche Anstalten, wenn
 Verletzung der Autonomie geltend gemacht wird;
-
 In Art. 72 lit. a werden die Worte «Gemeinden und öffentlichrechtlichen Korporationen» durch die Worte «öffentlichrechtlichen Körperschaften» ersetzt.
 Aufhebung bisherigen Rechts
 Art. 258.
@@ -2385,9 +2384,8 @@ Art. 258.
 Es werden aufgehoben:
 a) der Grossratsbeschluss über eine Übergangsordnung für die
 Gemeindeorganisation (Urnenabstimmung anstelle der
-Bürgerversammlung) vom 9. Januar 1973164,
-165
-b)
+Bürgerversammlung) vom 9. Januar 1973163,
+b)164
 Übergangsbestimmungen
 a) Gemeindeordnungen, Reglemente, Statuten
 Art. 259.
@@ -2403,7 +2401,7 @@ b) Schulkorporationen
 Art. 260.
 1 Die bei Erlass dieses Gesetzes bestehenden öffentlich-rechtlichen
 Schulkorporationen werden in Schulgemeinden umgewandelt.
-Art. 260bis. 166
+Art. 260bis. 165
 Vorschriften und Vereinbarungen des Regierungsrates
 Art. 261.
 1 Der Regierungsrat erlässt durch Verordnung die in diesem Gesetz
@@ -2417,8 +2415,8 @@ Art. 262.
 1
 Der Regierungsrat bestimmt den Vollzugsbeginn dieses Gesetzes.
 
-Schlussbestimmungen des Nachtragsgesetzes vom 1. Juni 2000167
-II.168
+Schlussbestimmungen des Nachtragsgesetzes vom 1. Juni 2000166
+II.167
 III.
 1. Dieses Nachtragsgesetz wird ab 1. Januar 2001 angewendet.
 2. Die Erneuerungswahl der Gemeindebehörden für die Amtsdauer
@@ -2428,7 +2426,7 @@ durchgeführt.
 Recht abgeschlossen. Der Voranschlag für das Jahr 2001 wird nach den
 Vorschriften dieses Nachtragsgesetzes aufgestellt.
 
-Anhang169
+Anhang168
 Einteilung des Kantons St.Gallen in politische Gemeinden und in
 Ortsgemeinden
 (Art. 13 und 18 des Gesetzes)
@@ -2503,11 +2501,6 @@ Vilters-Wangs
 Bad Ragaz
 Pfäfers
 
-Mels
-Flums
-
-Walenstadt
-
 Mörschwil
 Goldach
 Steinach
@@ -2554,14 +2547,11 @@ Bad Ragaz
 Pfäfers
 Valens
 Vasön
-Vättis
+
 Mels
-Weisstannen
-Flums-Dorf
-Flums-Grossberg
-Flums-Kleinberg
+Flums
+
 Walenstadt
-Berschis
 
 Quarten
 
@@ -2575,6 +2565,14 @@ Benken
 Kaltbrunn
 Rieden
 
+Vättis
+Mels
+Weisstannen
+Flums-Dorf
+Flums-Grossberg
+Flums-Kleinberg
+Walenstadt
+Berschis
 Tscherlach
 Walenstadtberg
 Quarten
@@ -2657,18 +2655,9 @@ Ganterschwil
 Jonschwil
 Oberuzwil
 
-Henau
+Uzwil
 Flawil
 Degersheim
-
-Wil
-
-Wil
-Broschhofen
-Zuzwil
-Oberbüren
-Niederbüren
-Niederhelfenschwil
 
 Brunnadern
 St.Peterzell
@@ -2680,8 +2669,18 @@ Niederglatt
 Flawil
 Degersheim
 Magdenau
+
 Wil
 
+Wil
+Broschhofen
+
+Wil
+
+Zuzwil
+Oberbüren
+Niederbüren
+Niederhelfenschwil
 Gossau
 
 Gossau
@@ -2716,7 +2715,8 @@ Ortsgemeinden Häggenschwil und Waldkirch vom 14. Dezember 2004, nGS
 40-4 (sGS 151.22); Art. 7 des G über die Vereinigung der politischen
 Gemeinden Rapperswil und Jona vom 24. Januar 2006, nGS 41-24 (sGS
 151.32); Abschnitt II Ziff. 2 des III. Nachtrags zum StP vom 21. November
-2006, nGS 42-30 (sGS 962.1).
+2006, nGS 42-30 (sGS 962.1); Abschnitt II Ziff. 3 des V. Nachtrags zur VRP
+vom 23. Januar 2007, nGS 42-55 (sGS 951.1).
 2 ABl 1976, 1227.
 3 sGS 17.
 4 Departement für Inneres und Militär, soweit nicht Angelegenheiten
@@ -2749,6 +2749,7 @@ sGS 141.3.
 23 Vgl. Art. 90 Abs. 1 KV, sGS 111.1.
 24 Fassung gemäss NG.
 25 Art. 81 Abs. 1 KV, sGS 111.1.
+
 26 sGS 125.3.
 27 Fassung gemäss Abschnitt II Ziff. 2 des II. NG zum UAG.
 28 Eingefügt durch Abschnitt II Ziff. 2 des II. NG zum UAG.
@@ -2758,7 +2759,6 @@ Erziehungsdepartement; Art. 22 lit. c und Art. 23 lit. c GeschR, sGS 141.3.
 31 Art. 138 dieses G.
 32 Art. 93 Abs. 1 KV, sGS 111.1.
 33 Art. 6 UAG, sGS 125.3.
-
 34 Fassung gemäss NG.
 35 sGS 951.1.
 36 Geändert durch III. Nachtrag zum StP.
@@ -2822,6 +2822,7 @@ Erziehungsdepartement; Art. 22 lit. c und Art. 23 lit. c GeschR, sGS 141.3.
 90 Fassung gemäss NG.
 91 DG, sGS 161.3; Art. 312 bis 322 des Schweizerischen Strafgesetzbuchs
 vom 21. Dezember 1937, SR 311.0; VG, sGS 161.1.
+
 92 Art. 14bis ff. VG, sGS 161.1.
 93 Fassung gemäss NG.
 94 Fassung gemäss NG.
@@ -2831,7 +2832,6 @@ vom 21. Dezember 1937, SR 311.0; VG, sGS 161.1.
 98 Fassung gemäss NG.
 99 Fassung gemäss NG.
 100 Fassung gemäss NG.
-
 101 Fassung gemäss NG.
 102 Fassung gemäss NG.
 103 Fassung gemäss NG.
@@ -2879,41 +2879,40 @@ sGS 141.3.
 138 Eingefügt durch StVG.
 139 Aufgehoben durch StVG.
 140 Abs. 2 aufgehoben durch StVG.
-141 Fassung gemäss NG.
+141 Geändert durch V. Nachtrag zur VRP.
 142 Fassung gemäss NG.
 143 sGS 951.1.
-144 Geändert durch III. NG zum VRP.
-145 Geändert durch III. NG zum VRP.
-146 Geändert durch III. NG zum VRP.
+144 Geändert durch V. Nachtrag zur VRP.
+145 Geändert durch V. Nachtrag zur VRP.
+146 sGS 951.1.
 147 sGS 951.1.
-148 sGS 951.1.
-149 sGS 125.3.
-150 Überholt durch Abschnitt I des II. NG zum UAG vom 9. November
+148 sGS 125.3.
+149 Überholt durch Abschnitt I des II. NG zum UAG vom 9. November
 1989, nGS 24-53 (sGS 125.3).
-151 Überholt durch Absschnitt III des IV. NG zum RIG vom 11. April
+150 Überholt durch Absschnitt III des IV. NG zum RIG vom 11. April
 1996, nGS 32-3, (sGS 125.1).
-152 Überholt durch Art. 106 lit. a StVG vom 16. Juni 1994, nGS 29-68 (sGS
+151 Überholt durch Art. 106 lit. a StVG vom 16. Juni 1994, nGS 29-68 (sGS
 140.1).
-153 sGS 161.1.
-154 sGS 171.1.
-155 sGS 171.3.
-156 sGS 171.1.
-157 nGS 9, 859.
-158 Überholt durch Art. 139 lit. a VSG, sGS 213.1.
-159 Überholt durch Art. 55 lit. b SHG vom 27. September 1998, nGS, nGS
-33-104 (sGS 381.1).
-160 sGS 731.1.
-161 Überholt durch Abschnitt I des NG zum BauG vom 6. Januar 1983, nGS
+152 sGS 161.1.
+153 sGS 171.1.
 
+154 sGS 171.3.
+155 sGS 171.1.
+156 nGS 9, 859.
+157 Überholt durch Art. 139 lit. a VSG, sGS 213.1.
+158 Überholt durch Art. 55 lit. b SHG vom 27. September 1998, nGS, nGS
+33-104 (sGS 381.1).
+159 sGS 731.1.
+160 Überholt durch Abschnitt I des NG zum BauG vom 6. Januar 1983, nGS
 18-56 (sGS 731.1).
-162 sGS 911.1.
-163 sGS 951.1.
-164 nGS 9, 1 (sGS 151.11).
-165 Überholt durch Art. 19 UeStG, sGS 921.1.
-166 Eingefügt durch StrG; aufgehoben durch GGU.
-167 nGS 35-49.
-168 Abschnitt II der Schlussbestimmungen des NG vom 1. Juni 2000 (nGS
+161 sGS 911.1.
+162 sGS 951.1.
+163 nGS 9, 1 (sGS 151.11).
+164 Überholt durch Art. 19 UeStG, sGS 921.1.
+165 Eingefügt durch StrG; aufgehoben durch GGU.
+166 nGS 35-49.
+167 Abschnitt II der Schlussbestimmungen des NG vom 1. Juni 2000 (nGS
 35-49) ändert 16 Gesetze.
-169 Geändert durch RRB über die Aufhebung der Ortsgemeinden
+168 Geändert durch RRB über die Aufhebung der Ortsgemeinden
 Häggenschwil und Waldkirch; G über die Vereinigung der politischen
 Gemeinden Rapperswil und Jona
