@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "616.11"
 title: "Subventionsreglement"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/23000/de"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/23002/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5232"
 format: "pdf"
 ---
@@ -335,22 +335,17 @@ Individualbeitrag
 
 141.1.1
 
-210.1
-
 …
 Gesetz vom 22. Juni 2001 über die finanzielle
 Beteiligung des Staates an den Wahlkampfkosten
 (BWKG)
 Art. 2: Beitrag an die Wahlkampfkosten
-FH
 Grossratsgesetz vom 6. September 2006
 Art. 26 Abs. 4 und 169 sowie Buchstabe C des
 Anhangs: Beitrag an die Deckung der Sekretariatsund Betriebskosten der Fraktionen
-A
 Gesetz vom 27. November 1973 über die
 Jugendstrafrechtspflege
 Art. 80 Abs. 1: Kostgelder jugendlicher Straftäter
-IB
 Dekret vom 11. November 1999 über die Förderung
 der Gemeindezusammenschlüsse
 Art.
@@ -360,12 +355,20 @@ zur
 Förderung
 der
 Gemeindezusammenschlüsse
+
 FH
-Einführungsgesetz vom 22. November 1911 zum
-Schweizerischen Zivilgesetzbuch für den Kanton
+
+A
+
+IB
+
+FH
+
 7
 
 Subventionsreglement
+
+210.1
 
 32.4
 
@@ -379,22 +382,19 @@ Subventionsreglement
 
 420.1
 
-616.11
-
+Einführungsgesetz vom 22. November 1911 zum
+Schweizerischen Zivilgesetzbuch für den Kanton
 Freiburg
 Art. 55: Subventionen an die Ehe- und
 Familienberatungsstellen
-FH
 Art. 86 Abs. 3: Subventionen für die Aufsicht über die
 Aufnahmeplätze von Pflegekindern
-A
 Ausführungsgesetz vom 8. Oktober 1992 zur
 Bundesgesetzgebung über die Hilfe an Opfer von
 Straftaten
 Art. 6 Abs. 1 und 2: Übernahme der Kosten der
 Institutionen, die Aufgaben auf dem Gebiet der Hilfe
 an Opfer von Straftaten erfüllen
-A
 Gesetz vom 23. Mai 1985 über den Kindergarten, die
 Primarschule
 und
@@ -408,7 +408,6 @@ des
 schulpsychologischen,
 des
 logopädischen und psychomotorischen Dienstes
-A
 Gesetz
 vom
 11.
@@ -418,26 +417,37 @@ April
 den
 Mittelschulunterricht
 Art. 71 Abs. 1: Subventionen an Privatschulen
-FH
 Dekret vom 10. Februar 1976 über Beiträge an den
 Bau von Primarschulen und Kindergärten
 Art. 1 Abs. 1: Subventionen an den Bau und den
 Umbau von Primarschulen und Kindergärten
-A
 Gesetz vom 14. Februar 1951 über den Mittelschulund Sekundarunterricht
 [Schulbauten und freie öffentliche Schulen]
 Art. 9 Abs. 1: Subventionen an den Bau und den
 Umbau von Orientierungsschulen
-A
 Art. 9 Abs. 2: Subventionen für den Kauf und das
 Mieten von provisorischen Schulräumen der
 Orientierungsschule
-A
 Einführungsgesetz vom 19. September 1985 zum
 Bundesgesetz über die Berufsbildung
-Art. 30 Abs. 1 Bst. a: Beiträge an die Ausgaben für
-den Bau, den Unterhalt und den Betrieb der
-Räumlichkeiten und Einrichtungen der Berufsschulen A
+
+616.11
+
+FH
+A
+
+A
+
+A
+
+FH
+
+A
+
+A
+
+A
+
 8
 
 Subventionsreglement
@@ -454,6 +464,9 @@ Subventionsreglement
 
 482.1
 
+Art. 30 Abs. 1 Bst. a: Beiträge an die Ausgaben für
+den Bau, den Unterhalt und den Betrieb der
+Räumlichkeiten und Einrichtungen der Berufsschulen
 Art.
 36
 Abs.
@@ -493,14 +506,11 @@ Gesetz vom 7. November 1991 über den Schutz der
 Kulturgüter
 Art. 13 Abs. 1 und 2: Beteiligung des Staates an den
 Kosten der Erhaltung geschützter Kulturgüter
-Art. 13 Abs. 1 und 2: Beteiligung des Staates an den
-Kosten der Restauration geschützter Kulturgüter
-Art. 33 Bst. d: Beteiligung des Staates an der
-Finanzierung der Einrichtung und des Baus von
 
 616.11
-A
 
+A
+A
 FH
 
 IB
@@ -516,7 +526,6 @@ IB
 FH
 
 A
-FH
 
 9
 
@@ -534,51 +543,43 @@ Subventionsreglement
 
 780.1
 
-616.11
-
+Art. 13 Abs. 1 und 2: Beteiligung des Staates an den
+Kosten der Restauration geschützter Kulturgüter
+Art. 33 Bst. d: Beteiligung des Staates an der
+Finanzierung der Einrichtung und des Baus von
 Schutzräumen, die für geschützte Kulturgüter
 bestimmt sind
-A
 Art.
 42:
 Subventionen
 für
 archäologische
 Ausgrabungen durch Dritte
-FH
 Beschluss vom 10. April 1990 über die Erhaltung des
 Baukulturgutes der Alpen
 Art. 8: Subventionen des Staates für die Kosten zur
 Erhaltung der geschützten Alphütten
-FH
 Gesetz vom 31. Dezember 1913 zur Subventionierung
 der Schiessübungen
 Art. 1: Subventionen für die Schiessübungen
-FH
 …
 …
 Gesetz vom 26. November 1975 über den Wasserbau
 Art. 41 Abs. 1: Subventionen für die Ausbau- und die
 Instandsetzungsarbeiten der Wasserläufe
-A
-bis
-Art. 41 : Subventionen für die Erhaltungsarbeiten der
+Art. 41bis: Subventionen für die Erhaltungsarbeiten der
 Wasserläufe
-A
 Energiegesetz vom 9. Juni 2000
 Art. 23 Abs. 2: Subventionen für Massnahmen zur
 sparsamen und rationellen Energienutzung und zur
 Nutzung erneuerbarer Energien
-FH
 Art. 24 Abs. 1 und 2: Subventionen für Forschung und
 Entwicklung im Energiebereich
-FH
 Verkehrsgesetz vom 20. September 1994
 Art. 35 Bst. a: Beiträge für die Untersuchungen, die
 für die Erstellung der Rahmenentwürfe und die
 Verwirklichung der Investitionen im Verkehrsbereich
 notwendig sind
-FH
 Art.
 36:
 Beiträge
@@ -586,19 +587,26 @@ für
 Investitionen
 der
 Transportunternehmen des Regionalverkehrs
+
+616.11
 FH
-Art. 37: Beiträge für die von regionalen
-Verkehrsverbunden vorgesehenen Investitionen
-FH
-Art. 39 und 40 Abs. 1: Betriebsbeiträge an
-Transportunternehmen des Regionalverkehrs
+
 A
-Art.
-41
-Abs.
-1:
-Betriebsbeiträge
-an
+FH
+
+FH
+
+FH
+
+A
+A
+
+FH
+FH
+
+FH
+FH
+
 10
 
 Subventionsreglement
@@ -611,28 +619,30 @@ Subventionsreglement
 
 822.0.1
 
-823.1
-
-616.11
-
+Art. 37: Beiträge für die von regionalen
+Verkehrsverbunden vorgesehenen Investitionen
+Art. 39 und 40 Abs. 1: Betriebsbeiträge an
+Transportunternehmen des Regionalverkehrs
+Art.
+41
+Abs.
+1:
+Betriebsbeiträge
+an
 Transportunternehmen mit einem Leistungsauftrag
 eines Regionalverbunds
-FH
 Art. 42 Abs. 1: Beiträge an interkantonale
 Tarifverbunde
-FH
 Art. 43 Abs. 1: Beiträge zur Anschaffung von
 Spezialfahrzeugen für den Behindertentransport
-FH
 Ausführungsgesetz vom 22. Mai 1974 zum
 Bundesgesetz vom 8. Oktober 1971 über den Schutz
 der Gewässer gegen Verunreinigung
 Art. 52 Abs. 1: Subventionen an Bauten und Anlagen
 zur Beseitigung und Wiederverwertung von festen
 Abfällen
-A
 Art. 52 Abs. 1 und 2: Subventionen an Bauten und
-Anlagen zur Ableitung und Reinigung von Abwässern A
+Anlagen zur Ableitung und Reinigung von Abwässern
 Beschluss vom 28. November 2000 über die
 Verringerung
 der
@@ -643,41 +653,46 @@ landwirtschaftlichen Bodenbewirtschaftung
 Art. 4 Abs. 2: Übernahme durch den Staat eines Teils
 der Abgeltung an die Landwirte für die vereinbarten
 Massnahmen
-A
 Gesundheitsgesetz vom 16. November 1999
 Art. 28 Abs. 2: Subventionen an Projekte zur
 Gesundheitsförderung und Prävention und an die auf
 diesem Gebiet tätigen Institutionen
-FH
 Art. 98 Abs. 1: Subventionen für die Schulen und die
 Ausund
 Weiterbildungsprogramme
 im
 Gesundheitssektor
-FH
 Spitalgesetz vom 23. Februar 1984
 Art. 24 Abs. 1: Subventionen für die Kosten von Bau-,
 Vergrösserungsund
 Renovationsarbeiten
 der
 Bezirksspitäler
+
+616.11
+FH
 A
-Art.
-26:
-Anteil
-des
-Staates
-am
-Betriebskostenüberschuss der Bezirksspitäler
+
+FH
+FH
+FH
+
 A
-Gesetz vom 27. September 1990 über die spitalexterne
-Krankenpflege und die Familienhilfe
-Art. 15 Abs. 1: Subventionen für die spitalexterne
-Krankenpflege und die Familienhilfe
 A
+
+A
+
+FH
+
+FH
+
+A
+
 11
 
 Subventionsreglement
+
+823.1
 
 831.0.1
 
@@ -690,38 +705,38 @@ Subventionsreglement
 
 836.1
 
-836.3
-
-616.11
-
+Art.
+26:
+Anteil
+des
+Staates
+am
+Betriebskostenüberschuss der Bezirksspitäler
+Gesetz vom 27. September 1990 über die spitalexterne
+Krankenpflege und die Familienhilfe
+Art. 15 Abs. 1: Subventionen für die spitalexterne
+Krankenpflege und die Familienhilfe
 Sozialhilfegesetz vom 14. November 1991
 Art. 32: Sozialhilfebeiträge an die Gemeinden für
 Personen mit Wohnsitz im Kanton
-A
 Art. 32a Bst. a und b: Subventionen an die Gemeinden
 für die Kosten der Eingliederungsmassnahmen
-A
 Art. 32a Bst. d: Subventionen für die Kosten der
 spezialisierten Sozialdienste, denen die Gewährung
 von Sozialhilfe an gewisse Personengruppen
 übertragen wurde
-A
 Art. 33: Sozialhilfe an Personen ohne Wohnsitz im
 Kanton
-IB
 Gesetz vom 20. Mai 1986 für Hilfe an Sonderheime
 für Behinderte oder Schwererziehbare
 Art. 7 Abs. 1: Betriebsbeiträge an Sonderheime für
 Behinderte oder Schwererziehbare und professionelle
 Pflegefamilien
-FH
 Gesetz vom 23. März 2000 über Pflegeheime für
 Betagte
 Art. 22 Abs. 1: Beiträge an die Betreuungskosten in
 Pflegeheimen
-IB
 Art. 27 Abs. 3: Finanzhilfen für die Tagesstätten
-FH
 ...
 Gesetz vom 28. September 1995 über die
 Einrichtungen zur Betreuung von Kindern im
@@ -729,27 +744,32 @@ Vorschulalter
 Art. 3 Abs. 3: Subventionen für die Ausbildung des
 Erziehungspersonals der Einrichtungen zur Betreuung
 von Kindern im Vorschulalter
-A
 Gesetz vom 26. September 1990 über die
 Familienzulagen
-Art. 24 Abs. 1: Familienzulagen zugunsten der
-nichterwerbstätigen Personen in bescheidenen
-Verhältnissen
+
+616.11
+A
+
+A
+
+A
+A
+
+A
 IB
-Gesetz
-vom
-6.
-Juni
-1991
-über
-die
-Mutterschaftsbeiträge
-Art. 16: Mutterschaftsbeiträge zugunsten der Frauen
-in wirtschaftlich bescheidenen Verhältnissen
+
+FH
+
 IB
+FH
+
+A
+
 12
 
 Subventionsreglement
+
+836.3
 
 841.3.1
 
@@ -764,10 +784,19 @@ Subventionsreglement
 
 900.1
 
-900.3
-
-616.11
-
+Art. 24 Abs. 1: Familienzulagen zugunsten der
+nichterwerbstätigen Personen in bescheidenen
+Verhältnissen
+Gesetz
+vom
+6.
+Juni
+1991
+über
+die
+Mutterschaftsbeiträge
+Art. 16: Mutterschaftsbeiträge zugunsten der Frauen
+in wirtschaftlich bescheidenen Verhältnissen
 Gesetz
 vom
 16.
@@ -778,23 +807,19 @@ Ergänzungsleistungen zur Alters-, Hinterlassenenund Invalidenversicherung
 Art. 15 Abs. 1: Beitrag des Staates an die
 Ergänzungsleistungen zur Alters-, Hinterlassenen- und
 Invalidenversicherung
-IB
 Ausführungsgesetz vom 24. November 1995 zum
 Bundesgesetz über die Krankenversicherung (KVGG)
 Art. 10 Abs.1: Subventionen zur Prämienverbilligung
 in der Krankenversicherung
-IB
 Gesetz vom 18. November 1971 betreffend Errichtung
 einer Schülerunfallversicherung
 Art. 6 und 7: Anteil des Staates an den Prämien der
 Schülerunfallversicherung
-IB
 Gesetz vom 13. November 1996 über die
 Beschäftigung und die Arbeitslosenhilfe (BAHG)
 Art. 22 Abs. 1: Subventionen für die kantonalen
 Massnahmen zur beruflichen Wiedereingliederung
 von Stellensuchenden und Arbeitslosen
-FH
 …
 Gesetz vom 26. September 1985 über die
 Sozialwohnbauförderung
@@ -803,17 +828,38 @@ Art.
 Abs.
 1:
 Zusatzhilfe
-zur FH
+zur
 Sozialwohnbauförderung
 Gesetz vom 3. Oktober 1996 über die
 Wirtschaftsförderung (WFG)
 Art. 7 Abs. 1 und 11: Finanzielle Beiträge für die
 Gründung, die Ansiedlung und die Erweiterung von
 Unternehmen und für die Innovationsförderung
+
+616.11
+
+IB
+
+IB
+
+IB
+
+IB
+
+IB
+
 FH
+
+FH
+
+FH
+
+13
+
+Subventionsreglement
+
 Art. 14 Abs. 1: Investitionshilfe zur Verbesserung der
 regionalen Attraktivität
-FH
 Art.
 16:
 Subventionen
@@ -821,86 +867,66 @@ an
 die
 regionalen
 Entwicklungsverbände in den Flachlandregionen
-FH
+900.3
 Dekret vom 20. November 1997 über die Förderung
 von regionalen Gründerzentren
 Art. 1 Abs. 1: Beiträge für die Schaffung von
 regionalen Gründerzentren
-FH
-13
-
-Subventionsreglement
-
-616.11
-
 901.1
-
 Ausführungsgesetz vom 27. November 1998 zum
 Bundesgesetz über Investitionshilfe für Berggebiete
 (IHGG)
 Art. 6: Investitionshilfe für Berggebiete
-FH
 Art. 8 Abs. 1: Subventionen an die regionalen
 Entwicklungsverbände in den Berggebieten
-FH
-910.4
-Dekret vom 27. Mai 1994 über die Schaffung eines
-kantonalen Landwirtschaftsfonds
-Art. 4 Bst. a: Darlehen des Landwirtschaftsfonds an
-Landwirtschaftsbetriebe
-FH
-910.5
-Gesetz vom 21. November 1997 über die Förderung
-der landwirtschaftlichen Erzeugnisse (FLEG)
-Art. 6 Abs. 1 Bst. c und d: Finanzhilfen für die
-Massnahmen zur Förderung der landwirtschaftlichen
-Erzeugnisse
-FH
-912.4.11 Ausführungsbeschluss vom 20. September 1993 zum
-Bundesbeschluss über den Rebbau
-Art.
-17
-Abs.
-1:
-Finanzhilfen
-für
-die
-Rebbergerneuerung
-FH
-913.0.1
-Gesetz vom 16. Mai 1961 über die Verbesserung der
-Rindvieh-, Pferde- und Kleinviehzucht
-Art. 12 Abs. 1: Beiträge und Prämien für die
-Viehzucht
-FH
-Art. 12 Abs. 2: Unterstützung der Durchführung von
-Zucht- und Schlachtviehmärkten
-FH
-913.5.5
-Gesetz
-vom
-17.
-November
-1992
-über
-Sömmerungsbeiträge
-Art. 1 Abs. 1: Sömmerungsbeiträge
-FH
+910.1
+Gesetz vom 3. Oktober 2006 über die Landwirtschaft
+(LandwG)
+Art. 16 ff.: Landwirtschaftsfonds
+Art. 23 ff.: Förderung und wirtschaftliche
+Entwicklung
+Art. 30 ff.: Sömmerungsbeiträge
+Art. 35 ff.: Anbaumethoden und -techniken
+Art. 39: Betriebshilfen für Betriebe in Schwierigkeiten
+910.11
+Landwirtschaftsreglement (LandwR) vom 27. März
+2007
+Art. 5: Marktentlastung
 914.10.6 Ausführungsgesetz vom 22. Mai 1997 zur
 Bundesgesetzgebung über die Entsorgung tierischer
 Abfälle
 Art. 14 Abs. 1: Beiträge an die Infrastruktur-,
 Betriebs- und Entsorgungskosten tierischer Abfälle
-A
 914.20.1 Gesetz vom 13. Februar 2003 über die
 Nutztierversicherung (NTVG)
 Art. 21 Abs. 2: Beteiligung des Staats an den Kosten
 der Tierseuchenbekämpfung und der ausgerichteten
+Entschädigungen sowie an den Verwaltungskosten der
+Sanima
+
+616.11
+FH
+FH
+
+FH
+
+FH
+FH
+
+FH
+FH
+FH
+FH
+FH
+
+FH
+
+A
+
+A
 14
 
 Subventionsreglement
-
-915.5
 
 917.1
 
@@ -910,16 +936,6 @@ Subventionsreglement
 
 951.1
 
-616.11
-
-Entschädigungen sowie an den Verwaltungskosten der
-Sanima
-A
-Dekret vom 30. Juli 1935 zur Errichtung einer
-kantonalen landwirtschaftlichen Entschuldungskasse
-Art. 3 Abs. 2: Beiträge des Staates an die Autonome
-Landwirtschaftliche Amortisationskasse
-FH
 Gesetz
 vom
 30.
@@ -930,39 +946,50 @@ die
 Bodenverbesserungen
 Art. 179 Abs. 1: Ordentliche Subventionen für
 freiwillige Bodenverbesserungen
-FH
 Art. 179 Abs. 1: Ordentliche Subventionen für
 angeordnete Bodenverbesserungen
-A
-Art. 179 Abs. 1: Subventionen für Hofdüngeranlagen A
+Art. 179 Abs. 1: Subventionen für Hofdüngeranlagen
 Art. 188: Subventionen aus dem Fonds für
 Bodenverbesserungen
-FH
 Gesetz vom 2. März 1999 über den Wald und den
 Schutz vor Naturereignissen (WSG)
 Art. 64 Abs. 1: Subventionen für Massnahmen zum
 Schutz vor Naturereignissen, für Massnahmen zur
 Verhütung und Behebung von Waldschäden sowie für
 angeordnete waldbauliche Massnahmen
-A
 Art. 64 Abs. 1: Subventionen für freiwillige
 Massnahmen zur Bewirtschaftung des Waldes
-FH
 Art. 64 Abs. 2: Subventionen für die Bewirtschaftung
 der öffentlichen Wälder, die Förderung der
 Verwendung des einheimischen Holzes, die Beratung
 und die Waldverbesserungen
-FH
 Gesetz vom 15. Mai 1979 über die Fischerei
 Art. 41 Bst. d: Finanzielle Massnahmen zur Förderung
 des Absatzes inländischer Fische
-FH
 Gesetz vom 20. September 1990 über den Tourismus
 Art. 21 Bst. a: Jährlicher Beitrag des Staates an den
 Freiburger Tourismusverband (FTV)
-A
 Art. 23 Abs. 1: Jährliche Beiträge an die regionalen
 Tourismusverbände
+Art. 40 Abs. 1 Bst. a und 2: Subventionen über den
+Tourismusförderungsfonds
+
+616.11
+
+FH
+A
+A
+FH
+
+A
+FH
+
+FH
+
+FH
+
+A
+FH
 FH
 
 15
@@ -970,9 +997,5 @@ FH
 Subventionsreglement
 
 616.11
-
-Art. 40 Abs. 1 Bst. a und 2: Subventionen über den
-Tourismusförderungsfonds
-FH
 
 16
