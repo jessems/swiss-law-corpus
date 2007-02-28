@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/29456/fr"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/29457/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -97,7 +97,7 @@ Unités administratives des Directions et de la Chancellerie – O
 
 c) le Service des communes (SCom) ;
 d) le Service de l’agriculture (SAgri) ;
-e) le Service des améliorations foncières (SAF) ;
+e) …
 f) le Service vétérinaire (SVet) ;
 g) le Service des forêts et de la faune (SFF).
 2 Lui sont rattachées administrativement les unités suivantes :
@@ -105,7 +105,7 @@ a) les Préfectures ;
 b) le Bureau de l’égalité hommes-femmes et de la famille (BEF) ;
 c) l’Institut agricole de l’Etat de Fribourg (IAG) ;
 d) l’Etablissement d’assurance des animaux de rente (SANIMA) ;
-e) la Caisse autonome d’amortissement de la dette agricole (CADA).
+e) …
 Art. 4
 Direction de l’économie et de l’emploi (DEE)
 1 La Direction de l’économie et de l’emploi comprend les unités
