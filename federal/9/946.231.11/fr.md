@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordonnance du 29 novembre 2002 sur le commerce international des diamants bruts (Ordonnance sur les diamants)"
 lang: "fr"
-version: "2006-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20061205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20061205-fr-pdf-a.pdf"
+version: "2007-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20070301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20070301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 sur le commerce international des diamants bruts
 (Ordonnance sur les diamants)
-du 29 novembre 2002 (Etat le 5 décembre 2006)
+du 29 novembre 2002 (Etat le 27 février 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos1,
@@ -234,7 +234,6 @@ Bangladesh
 Bélarus
 Botswana
 Brésil
-Bulgarie
 Canada
 Chine
 Communauté européenne
@@ -261,7 +260,6 @@ Norvège
 Nouvelle-Zélande
 République centrafricaine
 République démocratique du Congo
-Roumanie
 Russie
 Sierra Leone
 Singapour
@@ -285,5 +283,5 @@ Nouvelle teneur selon le ch. I de l’O du DFE du 20 mai 2003 (RO 2003 1200). Mi
 jour selon le ch. I des O du DFE du 28 août 2003 (RO 2003 3260), du 22 sept. 2003
 (RO 2003 3493), du 20 oct. 2003 (RO 2003 3771), du 13 nov. 2003 (RO 2003 4075),
 du 4 mai 2004 (RO 2004 2415), du 30 juin 2004 (RO 2004 3387), du 13 juillet 2004
-(RO 2004 3449), du 15 août 2005 (RO 2005 4389), du 28 sept. 2005 (RO 2005 4699) et
-du 28 nov. 2006 (RO 2006 4865).
+(RO 2004 3449), du 15 août 2005 (RO 2005 4389), du 28 sept. 2005 (RO 2005 4699), du
+28 nov. 2006 (RO 2006 4865) et du 19 fév. 2007 (RO 2007 509).

@@ -4,16 +4,19 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Verordnung vom 29. November 2002 über den internationalen Handel mit Rohdiamanten (Diamantenverordnung)"
 lang: "de"
-version: "2006-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20061205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20061205-de-pdf-a.pdf"
+version: "2007-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20070301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20070301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-946.231.11
 Verordnung
-über den internationalen Handel mit Rohdiamanten
+über den internationalen Handel
+mit Rohdiamanten
+
+946.231.11
+
 (Diamantenverordnung)
-vom 29. November 2002 (Stand am 5. Dezember 2006)
+vom 29. November 2002 (Stand am 27. Februar 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021,
@@ -67,8 +70,6 @@ c.
 
 klar ersichtlich ist, dass das Zertifikat zur Sendung gehört.
 
-2 Unregelmässigkeiten werden von den Zollbehörden dem SECO gemeldet.
-
 AS 2002 4357
 1
 SR 946.231
@@ -80,9 +81,12 @@ SR 632.10 Anhang
 1
 
 946.231.11
-Art. 4
 
 Aussenhandel
+
+2 Unregelmässigkeiten werden von den Zollbehörden dem SECO gemeldet.
+
+Art. 4
 
 Ausfuhr
 
@@ -154,7 +158,6 @@ Aufbewahrung von Unterlagen
 
 Alle für den Handel mit Rohdiamanten wesentlichen Unterlagen sind während fünf
 Jahren vom Datum der zollamtlichen Abfertigung an aufzubewahren und den zuständigen Behörden auf Verlangen auszuhändigen.
-
 2
 
 Diamantenverordnung
@@ -236,7 +239,6 @@ Bangladesch
 Belarus
 Botswana
 Brasilien
-Bulgarien
 China
 Côte d’Ivoire (Elfenbeinküste)
 Demokratische Republik Kongo
@@ -260,7 +262,6 @@ Namibia
 Neuseeland
 Norwegen
 Republik Korea
-Rumänien
 Russland
 Schweiz
 Sierra Leone
@@ -288,5 +289,5 @@ Fassung gemäss Ziff. I der V des EVD vom 20. Mai 2003 (AS 2003 1200). Bereinigt
 gemäss Ziff. I der V des EVD vom 28. Aug. 2003 (AS 2003 3260), 22. Sept. 2003
 (AS 2003 3493), 20. Okt. 2003 (AS 2003 3771), 13. Nov. 2003 (AS 2003 4075),
 4. Mai 2004 (AS 2004 2415), 30. Juni 2004 (AS 2004 3387), 13. Juli 2004
-(AS 2004 3449), 15. Aug. 2005 (AS 2005 4389), 28. Sept. 2005 (AS 2005 4699) und
-28. Nov. 2006 (AS 2006 4865).
+(AS 2004 3449), 15. Aug. 2005 (AS 2005 4389), 28. Sept. 2005 (AS 2005 4699),
+28. Nov. 2006 (AS 2006 4865) und 19. Febr. 2007 (AS 2007 509).
