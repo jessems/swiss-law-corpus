@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "812.19"
 title: "Beschluss über die Lagerung von Hofdünger"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/21293/fr"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/21294/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4856"
 format: "pdf"
 ---
@@ -53,8 +53,8 @@ Arrête :
 Art. 1
 La quantité d’engrais de ferme et d’eaux usées à entreposer est calculée
 selon les directives établies par le Service de l’environnement (SEn), en
-accord avec l’Institut agricole de l’Etat de Fribourg (IAG) et le Service des
-améliorations foncières (SAF).
+accord avec l’Institut agricole de l’Etat de Fribourg (IAG) et le Service de
+l’agriculture (SAgri).
 Art. 2
 1 Le volume nécessaire à l’entreposage du purin et du lisier (ci-après : le
 volume nécessaire) est lié à l’altitude de l’exploitation (altitude des
@@ -74,11 +74,11 @@ Durée d’entreposage
 jusqu’à 600 mètres
 4 mois
 entre 601 et 700 mètres
-4 ½mois
+4 ½ mois
 entre 701 et 800 mètres
 5 mois
 entre 801 et 900 mètres
-5 ½mois
+5 ½ mois
 dès 901 mètres
 6 mois.
 2 Les étables qui ne sont occupées que passagèrement par le bétail durant la
@@ -141,9 +141,11 @@ mesures nécessaires afin de respecter les prescriptions en matière de
 protection des eaux.
 Art. 4
 1 Le SEn fixe le volume nécessaire ainsi que le délai d’assainissement. Il
+
 communique un projet de décision aux personnes intéressées, en leur
 impartissant un délai pour émettre leurs observations.
 2 La décision est notifiée au propriétaire et, le cas échéant, à l’exploitant.
+
 Art. 5
 1 Lorsque le délai d’assainissement n’est pas respecté, le Service de
 l’agriculture diminue ou supprime les paiements directs complémentaires
@@ -153,8 +155,8 @@ aux frais annuels d’investissements représentés par l’assainissement ; ell
 sont augmentées en fonction de l’importance du retard. Pour le calcul de
 ces frais, il sera tenu compte d’un amortissement sur trente-trois ans.
 3 Sur la base d’une demande de subvention acceptée, le SEn, avec l’accord
-du SAF, peut octroyer une prolongation du délai d’assainissement, lorsque
-les disponibilités budgétaires ne permettent pas à l’Etat de verser la
+du SAgri, peut octroyer une prolongation du délai d’assainissement,
+lorsque les disponibilités budgétaires ne permettent pas à l’Etat de verser la
 subvention promise.
 Art. 6
 1 Lorsque l’exécution des travaux d’assainissement ne peut pas être
