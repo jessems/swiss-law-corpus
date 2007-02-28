@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.11"
 title: "Loi d’organisation du Gouvernement et de l’administration cantonale"
 lang: "fr"
-version: "1991-07-01"
-source: "https://www.lexfind.ch/tolv/47037/fr"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/47039/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8843"
 format: "pdf"
 ---
@@ -48,9 +48,7 @@ nécessaires.
 
 Ils respectent le cadre financier qui leur est assigné et restreignent
 autant que possible leurs frais de fonctionnement.
-
 TITRE DEUXIEME : Le Gouvernement
-
 CHAPITRE PREMIER : Le Gouvernement : autorité collégiale
 Mission
 
@@ -195,16 +193,16 @@ Chancellerie, à des services ou offices subordonnés et à certains
 fonctionnaires, la compétence de prendre des décisions et autres
 mesures administratives et celle de conclure des contrats.
 
+3
+
+172.11
+
 Conflits de
 compétence
 
 Art. 12 Le Gouvernement statue en dernier ressort et à titre définitif sur
 les conflits de compétence entre autorités administratives (art. 30 et
 suivants du Code de procédure administrative).
-
-3
-
-172.11
 
 Désignation de
 commissions et
@@ -260,6 +258,10 @@ a) il planifie et coordonne les travaux du Gouvernement;
 b) il est responsable de la préparation des séances du Gouvernement,
 dont il arrête l'ordre du jour en collaboration avec les chefs de
 département et le chancelier;
+
+4
+
+172.11
 c) il informe régulièrement ses collègues des affaires gouvernementales
 en cours;
 d) il veille, en collaboration avec le chancelier, à ce que la population
@@ -267,10 +269,6 @@ soit informée des travaux du Gouvernement et de l'administration;
 e) il veille à ce que le Gouvernement exerce efficacement la surveillance
 de l'administration cantonale; il peut proposer à ce sujet les mesures
 qu'il estime opportunes;
-
-4
-
-172.11
 f) il coordonne l'activité du Gouvernement avec les travaux du
 Parlement;
 g) il représente le Gouvernement dans le Canton et à l'extérieur de
@@ -298,10 +296,9 @@ Art. 21 Le président et le vice-président du Gouvernement sont élus par
 le Parlement (art. 94 CJU) pour la durée d'un an. Ils ne sont pas
 immédiatement rééligibles; au surplus, ils ne sont éligibles qu'une seule
 fois par législature à chacune de ces fonctions.
-
 TITRE TROISIEME : Les unités administratives
-
 CHAPITRE PREMIER : La Chancellerie d'Etat
+
 Statut
 
 Art. 22
@@ -320,6 +317,11 @@ Art. 24 1 Le chancelier dirige la Chancellerie d'Etat.
 
 Dans cette fonction, il accomplit les tâches énumérées à l'article 34 de
 la présente loi.
+
+5
+
+172.11
+
 Attributions du
 Art. 25 1 Le chancelier seconde le Gouvernement et en particulier son
 chancelier
@@ -334,10 +336,6 @@ a) il assiste le président du Gouvernement et les chefs de département
 dans la planification et la coordination des activités gouvernementales
 et départementales;
 b) il assiste le Gouvernement dans l'élaboration du programme de
-
-5
-
-172.11
 politique générale et du rapport sur la réalisation de ce programme,
 ainsi que dans l'établissement des rapports annuels de gestion;
 c) il est chargé du protocole;
@@ -352,38 +350,17 @@ Le chancelier reçoit du Gouvernement et de son président les
 instructions nécessaires à l'accomplissement de ses tâches. Il peut en
 outre être appelé par le Gouvernement à effectuer des contrôles dans
 l'administration et à le conseiller dans l'organisation de celle-ci.
-Attributions du
-chancelier
-concernant
-l'activité
-parlementaire
-
-Art. 265) Le chancelier assume la fonction de secrétaire du Parlement.
-
+Art. 265)
 Art. 26a6) Le chancelier assure la coordination entre le Gouvernement et
 le Parlement.
 Renvoi
 
 Art. 277) Pour le reste, les attributions de la Chancellerie sont réglées
 par voie de décret.
-
-Le vicechancelier
-
-Art. 28 1 Le vice-chancelier est le suppléant du chancelier.
-2
-
-Il est nommé par le Gouvernement.
-
-3
-
-Il assume les tâches que lui confie le chancelier5).
-
-4
-
-…8)
-
+Art. 285)
 CHAPITRE II : Les départements
 subordonnés
+
 Organisation
 
 et
@@ -396,7 +373,7 @@ et
 
 offices
 
-Art. 29 1 L'administration cantonale est divisée en cinq départements
+Art. 29 1 L'administration cantonale est divisée en cinq départements.
 2
 
 Chaque département comprend des services fixes regroupés en blocs
@@ -477,13 +454,12 @@ Art. 34 Les chefs de département, de service et d'office ont en
 particulier les tâches suivantes :
 a) ils définissent périodiquement les objectifs à atteindre et les tâches à
 accomplir;
-b) ils planifient les activités dont ils sont responsables et préparent leur
-budget;
 
 7
 
 172.11
-
+b) ils planifient les activités dont ils sont responsables et préparent leur
+budget;
 c) ils rendent les décisions et, le cas échéant, édictent les directives qui
 sont de leur compétence;
 d) ils contrôlent et coordonnent les activités des services et offices qui
@@ -537,21 +513,20 @@ Il définit les principales tâches des départements, de la Chancellerie et
 des services et offices qui leur sont subordonnés.
 4
 
-Le pouvoir
-d'organisation du
-Gouvernement et
-de l'administration
-
 Il peut aussi supprimer des unités administratives citées à l'alinéa 1.
-
-Art. 38 1 Dans les limites de la présente loi et des décrets du Parlement,
-le Gouvernement précise au besoin l'organisation et les compétences
-des départements et des organes qui leur sont subordonnés.
 
 8
 
 172.11
 
+Le pouvoir
+d'organisation du
+Gouvernement et
+de l'administration
+
+Art. 38 1 Dans les limites de la présente loi et des décrets du Parlement,
+le Gouvernement précise au besoin l'organisation et les compétences
+des départements et des organes qui leur sont subordonnés.
 2
 
 Le Gouvernement, les chefs de département, le chancelier, les chefs
@@ -582,37 +557,39 @@ Le président : François Lachat
 Le secrétaire général : Joseph Boinay
 
 1)
+2)
+3)
+4)
+
+5)
+
+6)
 
 RSJU 101
 RSJU 175.1
-3)
 RSJU 170.51
-4)
-er
-Abrogée par la section 1 de la loi du 11 septembre 1980, en vigueur depuis le 1
+Abrogée par la section 1 de la loi du 11 septembre 1980, en vigueur depuis le 1er
 janvier 1981
-5)
-er
-Nouvelle teneur selon le ch. l de la loi du 20 décembre 1990, en vigueur depuis le 1
-juillet 1991
-6)
-er
-Introduit par le ch. l de la loi du 20 décembre 1990, en vigueur depuis le 1 juillet
+Abrogé par le ch. ll, alinéa 1, de la loi du 13 décembre 2006, en vigueur depuis le 1er
+mars 2007
+Introduit par le ch. l de la loi du 20 décembre 1990, en vigueur depuis le 1er juillet
 1991
+
+9
+
+172.11
 7)
+
 Abrogé par la section 1 de la loi du 25 octobre 1990, en vigueur depuis le 15 janvier
-er
-1991. Introduit par le ch. l de la loi du 20 décembre 1990, en vigueur depuis le 1
+1991. Introduit par le ch. l de la loi du 20 décembre 1990, en vigueur depuis le 1er
 juillet 1991
 8)
-er
-Abrogé par le ch. l de la loi du 20 décembre 1990, en vigueur depuis le 1 juillet
+Abrogé par le ch. l de la loi du 20 décembre 1990, en vigueur depuis le 1er juillet
 1991
 9)
 Nouvelle teneur selon la section 1 de la loi du 25 octobre 1990, en vigueur depuis le
 15 janvier 1991
 10)
 5 décembre 1978
-2)
 
-9
+10
