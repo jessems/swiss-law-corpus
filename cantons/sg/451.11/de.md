@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "451.11"
 title: "Polizeiverordnung"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/72452/de"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/72454/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14336"
 format: "pdf"
 ---
@@ -301,12 +301,14 @@ Art. 33.34
 Versetzung Pikettdienst, bezahlt der Staat bei einem Umzug innerhalb eines
 Jahres nach dem Dienstortwechsel die Kosten des Möbeltransportes sowie
 eine Umzugsentschädigung von:
-a) Fr. 1380.- an verheiratete Polizeibeamte;
+a) Fr. 1380.- an verheiratete und in eingetragener Partnerschaft lebende
+Polizeibeamte;
 b) Fr. 1380.- an Polizeibeamte, die zusammen mit wenigstens einem eigenen,
 im Sinn der Kinderzulagengesetzgebung 35 nichterwerbenden oder in
 Ausbildung stehenden Kind im gleichen Haushalt wohnen;
 c) Fr. 690.- an übrige Polizeibeamte.
-2 Bei disziplinarischer Versetzung bestehen keine finanziellen Ansprüche.
+2
+Bei disziplinarischer Versetzung bestehen keine finanziellen Ansprüche.
 
 Art. 34. 36
 1
@@ -326,8 +328,7 @@ Untersuchungsamtes St.Gallen
 Inkonvenienzzulagen
 a) Grundsatz
 Art. 36.38
-1
-Inkonvenienzzulagen werden ausgerichtet für:
+1 Inkonvenienzzulagen werden ausgerichtet für:
 a) den Sonntagsdienst zwischen 07.00 und 19.00 Uhr;
 abis) den Samstagsdienst zwischen 07.00 und 19.00 Uhr;
 b) den Nachtdienst zwischen 19.00 und 07.00 Uhr;
@@ -339,7 +340,8 @@ b) besondere Bestimmungen
 Art. 37.
 1 39
 ...
-2 ...40
+2 40
+...
 3
 Für den Bereitschaftsdienst an dienstfreien Werktagen wird die Zulage für
 Bereitschaftsdienst am Samstag ausgerichtet.
@@ -359,8 +361,7 @@ Schuhe, Uhren und Brillen, werden angemessen vergütet, wenn diese in
 Ausübung dienstlicher Pflichten beschädigt werden.
 Diensthund
 Art. 43.45
-1
-Für einen Diensthund, der die Wesensprüfung bestanden oder die
+1 Für einen Diensthund, der die Wesensprüfung bestanden oder die
 Tauglichkeitsprüfung für Betäubungsmittel-Suchhunde mit wenigstens
 «teileinsatzfähig» abgelegt hat, werden eine einmalige Entschädigung von Fr.
 1035.- und eine jährliche Entschädigung für Futter von Fr. 1800.ausgerichtet.
@@ -373,8 +374,8 @@ Die Übernahme von Tierarztkosten zur Erhaltung der Einsatzfähigkeit und
 die Entschädigung für den dienstlichen Gebrauch eines Hundes ausserhalb der
 Polizeistation werden vom Polizeikommando im Einvernehmen mit dem
 Personalamt festgesetzt.
-Weitere Entschädigungen
 
+Weitere Entschädigungen
 Art. 44.
 1
 Das Polizeikommando setzt im Einvernehmen mit dem Personalamt die
@@ -386,8 +387,7 @@ Art. 45.
 1
 Das Justiz- und Polizeidepartement kann für besonders ausgezeichnete
 Dienstleistungen Prämien ausrichten.
-2
-Über Prämien bis zu Fr. 100.- entscheidet das Polizeikommando.
+2 Über Prämien bis zu Fr. 100.- entscheidet das Polizeikommando.
 Art. 46. 46
 1
 
@@ -442,27 +442,29 @@ Art. 53. 55
 Kantonspolizei56 kann insbesondere erhöht werden, wenn in einer Gemeinde:
 a) eine dauernde Bereitschaft sichergestellt werden muss;
 b) regelmässig wiederkehrende Einsätze im sicherheitspolizeilichen Bereich
+
 geleistet werden müssen.
 
 II. Dienstvorschriften für Polizeikräfte
 1. Zwangsmittel
 Zuführung auf Anordnung von Verwaltungsbehörden
 Art. 54.
-1
-Eine Verwaltungsbehörde oder ein von ihr beauftragtes Organ kann die
+1 Eine Verwaltungsbehörde oder ein von ihr beauftragtes Organ kann die
 polizeiliche Zuführung einer Person anordnen, wenn:
 a) eine gesetzliche Pflicht zum persönlichen Erscheinen besteht;
 b) das persönliche Erscheinen zur Abklärung eines Sachverhaltes
 unerlässlich ist und keine anderen geeigneten Mittel, wie Erhebungen bei
 Amtsstellen oder Privaten, zur Verfügung stehen.
-2 Ist nicht Gefahr im Verzug, so darf die Zuführung erst angeordnet werden,
+2
+Ist nicht Gefahr im Verzug, so darf die Zuführung erst angeordnet werden,
 wenn der Betroffene erfolglos zum freiwilligen Erscheinen aufgefordert und
 die Zuführung unter Ansetzung einer angemessenen Frist angedroht worden
 ist.
 Einbringung57 und Gewahrsam 58
 a) Voraussetzungen der Einbringung
 Art. 55.59
-1 Die Einbringung einer Person ist insbesondere zulässig, wenn diese:
+1
+Die Einbringung einer Person ist insbesondere zulässig, wenn diese:
 a) bei oder unmittelbar nach der Begehung eines Verbrechens oder
 Vergehens angetroffen wird;
 b) eines Verbrechens oder Vergehens dringend verdächtigt wird und Fluchtoder Kollusionsgefahr besteht;
@@ -470,17 +472,17 @@ c) bei einer Übertretung angetroffen wird und sich über die Personalien nicht
 ausweist oder trotz Aufforderung nicht von der Übertretung ablässt.
 b) Durchführung
 Art. 56.60
-1 Jedes unnötige Aufsehen ist zu vermeiden.
-2
-Die eingebrachte oder in Gewahrsam genommene Person ist zu überwachen,
+1
+Jedes unnötige Aufsehen ist zu vermeiden.
+2 Die eingebrachte oder in Gewahrsam genommene Person ist zu überwachen,
 soweit dies erforderlich erscheint.
-3 Sie ist vor Angriffen Dritter zu schützen.
+3
+Sie ist vor Angriffen Dritter zu schützen.
 c) Abnahme von Gegenständen
 Art. 57.
 1 Gegenstände, welche die betroffene Person auf sich trägt, sind ihr
 abzunehmen, soweit dies aus Sicherheitsgründen erforderlich ist.
-2
-Über die abgenommenen Gegenstände wird ein Verzeichnis geführt.
+2 Über die abgenommenen Gegenstände wird ein Verzeichnis geführt.
 3 Die Beseitigung oder die Vernichtung von Gegenständen, die mit einer
 strafbaren Handlung in Beziehung stehen, ist zu verhindern.
 Öffnen verschlossener Räume
@@ -500,20 +502,19 @@ b) in Gewahrsam genommenen und einzubringenden Personen;
 c) Ausschaffungshäftlingen.
 Durchführung
 Art. 60.66
-1
-Die Transporte werden durch die Polizei oder im Auftrag der Polizei durch
+1 Die Transporte werden durch die Polizei oder im Auftrag der Polizei durch
 Gefangenenbetreuer oder aufgrund einer öffentlich-rechtlichen Vereinbarung
 durch Dritte durchgeführt.
 Art. 61.67
 Art. 62.68
+
 Fesselung
 Art. 63.69
-
 1 Der Transportierte wird in der Regel gefesselt.
-
 Durchsuchung70
 Art. 64.
-1 Der Transportierte kann bei Übernahme und Übergabe durchsucht werden.
+1
+Der Transportierte kann bei Übernahme und Übergabe durchsucht werden.
 2 Die mitgeführten Gegenstände werden auf ihre Vollständigkeit geprüft.
 
 3. Polizeilicher Informationsaustausch 71
@@ -522,8 +523,7 @@ Art. 64bis.72
 III. Schlussbestimmungen
 Dienstreglement
 Art. 65.
-1
-Das Justiz- und Polizeidepartement erlässt durch Dienstreglement nähere
+1 Das Justiz- und Polizeidepartement erlässt durch Dienstreglement nähere
 Vorschriften, insbesondere über:
 a) die Organisation der Dienstzweige;
 b) Uniform und Ausrüstung;
@@ -535,22 +535,21 @@ Die Einführungsverordnung zum Bundesgesetz über den Strassenverkehr vom
 20. November 1979 73 wird wie folgt geändert:
 
 Art. 3 Abs. 1.
-1
-Das Polizeikommando kann ausserhalb der Arbeitszeit des
+1 Das Polizeikommando kann ausserhalb der Arbeitszeit des
 Strassenverkehrs- und Schiffahrtsamtes in dringenden Fällen
 Bewilligungen für Sonntags- und Nachtfahrten erteilen.
 Ersatzfahrzeuge
 
 Art. 17bis (neu).
-1
-Das Strassenverkehrs- und Schiffahrtsamt sowie die
+1 Das Strassenverkehrs- und Schiffahrtsamt sowie die
 Kantonspolizei und die Stadtpolizei St.Gallen erteilen
 Bewilligungen für die Übertragung der Kontrollschilder auf ein
 Ersatzfahrzeug.
 Entfernung von Fahrzeugen
 
 Art. 17ter (neu).
-1 Die Polizei kann vorschriftswidrig aufgestellte Fahrzeuge, die
+1
+Die Polizei kann vorschriftswidrig aufgestellte Fahrzeuge, die
 den Verkehr erschweren oder gefährden, auf Kosten und Gefahr
 des Führers entfernen, wenn dieser nicht erreichbar ist oder sich
 weigert, das Fahrzeug wegzustellen.
@@ -573,9 +572,9 @@ Art. 70.
 1 nGS 15-70; nGS 24-12; nGS 29-23; nGS 34-33. In Vollzug ab 1. Januar
 1981. Geändert durch Abschnitt II des X. Nachtrags zur VV zur Dienst- und
 Besoldungsordnung für das Staatspersonal vom 20. November 1984, nGS 1994 (sGS 143.21) [aufgehoben durch VStD, sGS 143.20]; Nachtrag vom
+
 2. Dezember 1986, nGS 21-139; II. Nachtrag vom 22. November 1988, nGS
 23-78; Abschnitt II des XIV. Nachtrags zur VV zur Dienst- und
-
 Besoldungsordnung für das Staatspersonal vom 6. Februar 1990, nGS 25-23
 (sGS 143.21) [aufgehoben durch VStD, sGS 143.20]; III. Nachtrag vom
 15. Januar 1991, nGS 26-12; IV. Nachtrag vom 1. Juli 1997, nGS 32-59; V.
@@ -585,7 +584,9 @@ Verordnung über die Gefängnisse und Vollzugsanstalten vom 13. Juni 2000,
 nGS 35-46 (sGS 962.14); VI. Nachtrag vom 14. November 2000, nGS 35-60;
 VII. Nachtrag vom 22. Februar 2005, nGS 40-24;Art. 36 der Verordnung über
 das Informationssystem der Kantonspolizei vom 16. Mai 2006, nGS NE258
-(sGS 451.12).
+(sGS 451.12); Abschnitt II Ziff. 1 des X. Nachtrags zur EV zum
+Schweizerischen Zivilgesetzbuch vom 13. Februar 2007, nGS 42-54 (sGS
+911.11).
 2 sGS 451.1.
 3 Art. 15 ff. PG, sGS 451.1.
 4 Fassung gemäss VII. Nachtrag.
@@ -618,7 +619,8 @@ das Informationssystem der Kantonspolizei vom 16. Mai 2006, nGS NE258
 31 Aufgehoben durch V. Nachtrag.
 32 Eingefügt durch II. Nachtrag; aufgehoben durch V. Nachtrag.
 33 Aufgehoben durch V. Nachtrag.
-34 Fassung gemäss VII. Nachtrag.
+34 Geändert durch X. Nachtrag zur EV zum Schweizerischen
+Zivilgesetzbuch.
 35 Siehe KZG, sGS 371.1, und KZV, sGS 371.11.
 36 Aufgehoben durch V. Nachtrag.
 37 Fassung gemäss VII. Nachtrag.
@@ -643,12 +645,12 @@ Vollzugsanstalten.
 52 Eingefügt durch V. Nachtrag.
 53 Art 26 Abs. 2 PG, sGS 451.1.
 54 Art. 27 PG, sGS 451.1; Überschrift beziehtsich auf Art. 52bis und 53.
+
 55 Fassung gemäss V. Nachtrag.
 56 Art. 27 Abs. 2 PG, sGS 451.1.
 57 Art. 114 StP, sGS 962.1.
 58 Art. 40 ff. PG, sGS 451.1.
 59 Fassung gemäss VII. Nachtrag.
-
 60 Fassung gemäss VII. Nachtrag.
 61 Fassung gemäss VII. Nachtrag.
 62 Art. 146 f. StP, sGS 962.1.
