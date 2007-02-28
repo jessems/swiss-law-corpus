@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/29456/de"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/29457/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -81,7 +81,7 @@ a) das Generalsekretariat (GS-ILFD);
 b) das Amt für Zivilstandswesen und Einbürgerungen (ZEA);
 c) das Amt für Gemeinden (GemA);
 d) das Amt für Landwirtschaft (LwA);
-e) das Meliorationsamt (MelA);
+e) …
 2
 
 122.0.13
@@ -96,7 +96,7 @@ b) das Büro für die Gleichstellung von Frau und Mann und für
 Familienfragen (GFB);
 c) das Landwirtschaftliche Institut des Kantons Freiburg (LIG);
 d) die Nutztierversicherungsanstalt (SANIMA);
-e) die Autonome Landwirtschaftliche Amortisationskasse (ALAK).
+e) …
 Art. 4
 Volkswirtschaftsdirektion (VWD)
 1 Der Volkswirtschaftsdirektion sind folgende Verwaltungseinheiten
