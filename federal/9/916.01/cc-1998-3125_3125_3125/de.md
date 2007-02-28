@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20070201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20070201-de-pdf-a.pdf"
+version: "2007-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20070301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20070301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 13. Februar 2007)
+vom 7. Dezember 1998 (Stand am 1. März 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -738,8 +738,8 @@ Erlasse im Zusammenhang mit Abkommen vom 26. Okt. 2004 zwischen der Schweiz und
 der EG über landwirtschaftliche Verarbeitungserzeugnisse (AS 2005 503), Ziff. II Abs. 1
 der V vom 23. Nov. 2005 (AS 2005 5539), Ziff. I der V vom 1. März 2006 (AS 2006
 889), Ziff. II Abs. 1 der V vom 9. Juni 2006 (AS 2006 2507), Ziff. II 11 der V vom 28.
-Juni 2006 (AS 2006 2995), Ziff. I der V des EVD vom 27. Nov. 2006 (AS 2006 5177),
-Ziff. I der V des BLW vom 23. Jan. 2007 (AS 2007 295).
+Juni 2006 (AS 2006 2995), Ziff. I der V des BLW vom 23. Jan. 2007 (AS 2007 295) und
+Ziff. I der V des EVD vom 27. Febr. 2007 (AS 2007 555).
 
 12
 
@@ -3451,6 +3451,8 @@ Ergänzender Text
 16. Marktordnung Sämereien
 Tarifnummer
 
+ex
+
 Zollansatz
 je 100 kg
 brutto
@@ -3487,8 +3489,6 @@ brutto
 
 0.00
 
-ex
-
 Ergänzender Text
 
 Keine GEB erforderlich
@@ -3507,6 +3507,12 @@ Cichorium intybus L. Partim
 
 [1] Vom Generaltarif abweichende Zollansätze sind kursiv und fett gedruckt
 
+28
+
+916.01
+
+Agrareinfuhrverordnung
+
 17. Marktordnung Zucker
 Tarifnummer
 
@@ -3514,7 +3520,7 @@ Tarifnummer
 
 1702.
 
-28
+[1]
 
 1100
 1200
@@ -3523,32 +3529,6 @@ Tarifnummer
 9999
 3029
 3032
-
-Zollansatz
-Ergänzender Text
-je 100 kg brutto
-[1]
-(Fr.)
-
-36.00
-36.00
-18.70
-18.70
-36.00
-9.90
-61.00
-
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-
-916.01
-
-Agrareinfuhrverordnung
-
-Tarifnummer
-
 3038
 3042
 3048
@@ -3563,7 +3543,6 @@ Tarifnummer
 9033
 9034
 9038
-[1]
 
 Zollansatz
 Ergänzender Text
@@ -3571,21 +3550,32 @@ je 100 kg brutto
 [1]
 (Fr.)
 
-13.20
-27.60
-8.50
+33.00
+33.00
+18.70
+18.70
+33.00
+9.10
 61.00
-27.60
-36.00
-21.00
-13.20
+12.10
+25.30
+8.10
+61.00
+25.30
+33.00
+19.30
+12.10
 18.70
 18.70
-22.70
-12.40
+20.80
+11.40
 10.00
 10.00
 
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
 Keine GEB erforderlich
 Keine GEB erforderlich
 Keine GEB erforderlich
@@ -3637,26 +3627,16 @@ Ergänzender Text
 2149
 2150
 2929
-2939
 
 300.00
 242.00
 245.00
 25.00 Keine GEB erforderlich [2]
 327.00
-108.00
 
 (je hl)
 
 (je hl)
-
-(je 100 kg brutto)
-
-2941
-2942
-
-29.00
-29.00
 
 29
 
@@ -3674,11 +3654,23 @@ brutto
 Ergänzender Text
 
 (Fr.)
-(je hl)
+
+2939
+
+108.00
+(je 100 kg brutto)
+
+2941
+2942
+
+29.00
+29.00
 
 3000
 
 34.00 keine GEB erforderlich
+
+(je hl)
 
 [1] Vom Generaltarif abweichende Zollansätze sind kursiv
 und fett gedruckt
