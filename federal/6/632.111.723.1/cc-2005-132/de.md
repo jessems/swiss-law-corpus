@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Verordnung des EFD vom 27. Januar 2005 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20070201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20070201-de-pdf-a.pdf"
+version: "2007-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20070301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20070301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 27. Januar 2005 (Stand am 27. Februar 2007)
+vom 27. Januar 2005 (Stand am 1. März 2007)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 4 Absatz 1 und 6 Absätze 1 und 2 der Ausfuhrbeitragsverordnung vom 22. Dezember 20041
@@ -186,8 +186,8 @@ EU
 2
 
 Bereinigt gemäss Ziff. I der V des EFD vom 9. Mai 2005 (AS 2005 2255), vom
-28. Sept. 2006 (AS 2006 4131), vom 30. Nov. 2006 (AS 2006 5351) und vom
-31. Jan. 2007 (AS 2007 491).
+28. Sept. 2006 (AS 2006 4131), vom 30. Nov. 2006 (AS 2006 5351) , vom
+31. Jan. 2007 (AS 2007 491) und vom 28. Febr. 2007 (AS 2007 733).
 SR 632.10 Anhang
 Ziff. 1 des Anhangs zur V des EVD vom 7. Dez. 1998 über die Höhe der Beihilfen für
 Milchprodukte und Vorschriften für die Einfuhr von Vollmilchpulver (SR 916.350.21).
@@ -373,31 +373,11 @@ Ausfuhrbeitragsansätze für andere als Milchgrundstoffe
 Die Ausfuhrbeitragsansätze für folgende landwirtschaftliche Grundstoffe betragen:
 Zolltarifnummer
 
-Ansatz in Fr. je 100 kg
-Für Ausfuhren
-nach EU-Mitgliedstaaten
-
-Für Ausfuhren
-nach anderen Ländern
-
-ex
-
 0408. 1110/1190
 1910/1990
 9110/9190
 ex
 9910/9990
-
-215.15
-82.95
-156.73
-43.23
-
-215.15
-82.95a
-156.73
-43.23
-
 1101. 0049
 1102. 1049
 1103. 1199
@@ -421,10 +401,21 @@ ex
 3048
 4019
 4021
-4029
-6010
-6021
+ex
 
+4
+
+Ansatz in Fr. je 100 kg
+Für Ausfuhren
+nach EU-Mitgliedstaaten
+
+Für Ausfuhren
+nach anderen Ländern
+
+215.15
+82.95
+156.73
+43.23
 47.20b
 47.20b
 47.20b
@@ -445,10 +436,11 @@ ex
 0
 0
 0
-0
-0
-0
 
+215.15
+82.95a
+156.73
+43.23
 58.20
 58.20
 58.20
@@ -456,24 +448,19 @@ ex
 58.20
 58.20
 28.80
-36.36c
-36.36c
-36.18c
+33.33c
+33.33c
+33.17c
 14.65c, d
 18.89c
 0c
-10.89c
+10.01c
 61.61c
-13.33c
-30.36c
-9.35c
+12.22c
+27.83c
+8.91c
 61.61c
 53.55c
-30.36c
-18.89c
-53.55c
-
-4
 
 632.111.723.1
 
@@ -485,6 +472,9 @@ Ansatz in Fr. je 100 kg
 Für Ausfuhren
 nach EU-Mitgliedstaaten
 
+4029
+6010
+6021
 6028
 9019
 9022
@@ -514,18 +504,24 @@ nach EU-Mitgliedstaaten
 0
 0
 0
+0
+0
+0
 
 Für Ausfuhren
 nach anderen Ländern
 
-11.00c
-36.36c
-21.21c
-13.33c
+27.83c
 18.89c
 53.55c
-24.97c
-13.64c
+11.00c
+33.33c
+19.49c
+12.22c
+18.89c
+53.55c
+22.88c
+12.54c
 11.00c
 11.00c
 53.55c
@@ -544,11 +540,9 @@ d
 Zur Herstellung von Produkten der Tarifnummer 2103.9000
 Der Ausfuhrbeitragsansatz entspricht der Preisdifferenz
 Schweiz – EU für Weichweizenmehl gemäss Preiserhebung
-des Bundesamts für Landwirtschaft (Erhebungsperiode Sept.
-bis Okt. 2006).
+des BLW (Erhebungsperiode September bis Oktober 2006).
 Für Waren, die zu einem reduzierten Zollansatz eingeführt
-worden sind, entspricht der Ausfuhrbeitragsansatz dem
-reduzierten Zollansatz.
+worden sind, entspricht der Ausfuhrbeitragsansatz dem reduzierten Zollansatz.
 In Sirupform
 
 1.05
