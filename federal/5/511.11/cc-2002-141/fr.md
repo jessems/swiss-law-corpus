@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/141"
 title: "Ordonnance du 10 avril 2002 sur le recrutement (OREC)"
 short: "OREC"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/141/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-141-20070101-fr-pdf-a.pdf"
+version: "2007-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/141/20070301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-141-20070301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le recrutement
 511.11
 
 (OREC)
-du 10 avril 2002 (Etat le 5 décembre 2006)
+du 10 avril 2002 (Etat le 20 février 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 3, al. 3, 8, al. 1 et 2, 16, al. 2, 41, al. 3, 120, al. 1, 144, al. 1, 148h et
@@ -56,11 +56,6 @@ d.
 des conscrits et des militaires ayant envoyé une demande d’accomplir du
 service militaire sans arme.
 
-2 Le recrutement des citoyens et des citoyennes suisses résidant à l’étranger est réglé
-
-par l’ordonnance du 24 septembre 2004 concernant les obligations militaires des
-Suisses et des Suissesses de l’étranger et des doubles nationaux4.5
-
 RO 2002 723
 1
 RS 510.10
@@ -70,12 +65,6 @@ art. 76 ch. 1]. Voir actuellement la LF du 4 oct. 2002 sur la protection de la p
 sur la protection civile (RS 520.1).
 3
 RS 824.0
-4
-RS 511.13
-5
-Nouvelle teneur selon l’art. 7 de l’O du 24 sept. 2004 concernant les obligations militaires
-des Suisses et des Suissesses de l’étranger ainsi que des doubles nationaux, en vigueur
-depuis le 1er janv. 2005 (RS 511.13).
 
 1
 
@@ -83,6 +72,10 @@ depuis le 1er janv. 2005 (RS 511.13).
 
 Obligations militaires
 
+2 Le recrutement des citoyens et des citoyennes suisses résidant à l’étranger est réglé
+
+par l’ordonnance du 24 septembre 2004 concernant les obligations militaires des
+Suisses et des Suissesses de l’étranger et des doubles nationaux4.5
 3 Le
 
 recrutement des candidates au Service de la Croix-Rouge est réglé par
@@ -142,6 +135,24 @@ dice 1 précise leurs emplacements ainsi que les zones de recrutement.
 
 ment ou en partie en dehors des centres de recrutement.
 
+4
+5
+
+6
+
+2
+
+RS 511.13
+Nouvelle teneur selon l’art. 7 de l’O du 24 sept. 2004 concernant les obligations militaires
+des Suisses et des Suissesses de l’étranger ainsi que des doubles nationaux, en vigueur
+depuis le 1er janv. 2005 (RS 511.13).
+[RO 1994 2462, 1995 4317, 1999 589. RO 2006 4177 art. 14]. Voir actuellement l’O du
+29 sept. 2006 (RS 513.52).
+
+511.11
+
+Recrutement
+
 Chapitre 2
 Section 1
 
@@ -158,17 +169,6 @@ citoyens et citoyennes suisses résidant à la Suisse reçoivent, de la part des
 une information écrite préalable au sujet de l’obligation et des possibilités de servir
 dans l’armée, dans le service civil, dans la protection civile et dans le Service de la
 Croix-Rouge, ainsi que sur l’instruction préalable au service.
-6
-
-2
-
-[RO 1994 2462, 1995 4317, 1999 589. RO 2006 4177 art. 14]. Voir actuellement l’O du
-29 sept. 2006 (RS 513.52).
-
-511.11
-
-Recrutement
-
 2 Les
 
 communes fournissent gratuitement aux cantons les données personnelles
@@ -226,26 +226,24 @@ le déroulement des jours de recrutement;
 journées de recrutement seront saisies, notamment:7
 a.
 
-les données concernant la santé, au moyen du questionnaire médical rempli
-au préalable;
-
-b.
-
-les dates souhaitées par les participantes et participants en ce qui concerne
-les journées de recrutement et le début de l’instruction militaire.
-
-3 Les conscrits reçoivent leur livret de service lors de la journée d’information.
-
 7
 
+les données concernant la santé, au moyen du questionnaire médical rempli
+au préalable;
 Nouvelle teneur selon l’art. 44 de l’O du 10 déc. 2004 sur les contrôles militaires
 (RS 511.22).
 
 3
 
 511.11
+b.
 
 Obligations militaires
+
+les dates souhaitées par les participantes et participants en ce qui concerne
+les journées de recrutement et le début de l’instruction militaire.
+
+3 Les conscrits reçoivent leur livret de service lors de la journée d’information.
 
 Section 2
 Personnes s’annonçant pour accomplir un service volontaire
@@ -295,6 +293,9 @@ Art. 8
 Convocation
 
 Les personnes suivantes sont convoquées aux journées de recrutement:
+
+4
+
 a.
 
 tous les conscrits qui atteignent l’âge de 19 ans révolus pendant l’année en
@@ -310,6 +311,10 @@ c.
 les conscrits plus jeunes à partir de 18 ans révolus qui désirent accomplir
 l’école de recrues de manière anticipée.
 
+511.11
+
+Recrutement
+
 Art. 9
 
 Déplacement de la participation aux journées de recrutement
@@ -320,17 +325,15 @@ vent être adressées au commandement d’arrondissement du canton de domicile.
 1bis Un déplacement de la participation aux journées de recrutement n’est en règle
 générale possible que jusqu’à l’âge de 22 ans. Au-delà, un déplacement ne peut être
 autorisé que pour une année au maximum et uniquement si un motif contraignant au
-
-4
-
-511.11
-
-Recrutement
-
 sens de l’art. 31 de l’ordonnance du 19 novembre 2003 concernant les obligations
 militaires (OOMi)8 peut être avancé ou si une participation n’est pas possible pour
 des raisons médicales. Dans l’année au cours de laquelle le conscrit atteint 25 ans,
 un déplacement n’est autorisé que dans la même année.9
+1bis Un déplacement de la participation aux journées de recrutement n’est en règle
+générale possible que jusqu’à l’âge de 22 ans. Au-delà, un déplacement ne peut être
+autorisé que pour une année au maximum et uniquement si une participation est
+impossible pour des raisons médicales. Dans l’année au cours de laquelle le conscrit
+atteint 25 ans, un déplacement n’est autorisé que dans la même année.10
 2 La
 
 nouvelle date de la participation doit être fixée avec l’autorisation d’une
@@ -338,7 +341,7 @@ demande de déplacement.
 
 3 Les prescriptions de l’OOMi s’appliquent par ailleurs au déplacement de la partici-
 
-pation aux journées de recrutement.10
+pation aux journées de recrutement.11
 Art. 10
 
 Durée et imputation
@@ -364,24 +367,37 @@ le retour.
 4 La
 
 personne qui est licenciée prématurément sans évaluation complète de
-l’aptitude au service doit répéter la totalité des journées de recrutement.11
+l’aptitude au service doit répéter la totalité des journées de recrutement.12
 
-5 Au demeurant, les prescriptions de l’OOMi12 s’appliquent à l’imputation des
-journées de recrutement.13
+8
+9
+10
+
+11
+12
+
+RS 512.21
+Introduit par l’art. 44 de l’O du 10 déc. 2004 sur les contrôles militaires (RS 511.22).
+Nouvelle teneur selon l’art. 44 de l’O du 10 déc. 2004 sur les contrôles militaires
+(RS 511.22). Introduit par le ch. I de l’O du 31 janv. 2007, en vigueur depuis le
+1er mars 2007 (RO 2007 389).
+Introduit par l’art. 44 de l’O du 10 déc. 2004 sur les contrôles militaires (RS 511.22).
+Introduit par l’art. 44 de l’O du 10 déc. 2004 sur les contrôles militaires (RS 511.22).
+
+5
+
+511.11
+
+Obligations militaires
+
+5 Au demeurant, les prescriptions de l’OOMi13 s’appliquent à l’imputation des
+journées de recrutement.14
 
 Art. 11
 
 Objet des journées de recrutement
 
 Les tâches suivantes sont effectuées pendant les journées de recrutement:
-
-8
-9
-10
-11
-12
-13
-
 a.
 
 évaluer le profil de prestations des conscrits;
@@ -400,30 +416,25 @@ d.
 affecter les conscrits à l’armée ou à la protection civile, les transférer aux
 autorités d’admission au service civil ou les déclarer inaptes au service;
 
-RS 512.21
-Introduit par l’art. 44 de l’O du 10 déc. 2004 sur les contrôles militaires (RS 511.22).
-Introduit par l’art. 44 de l’O du 10 déc. 2004 sur les contrôles militaires (RS 511.22).
-Introduit par l’art. 44 de l’O du 10 déc. 2004 sur les contrôles militaires (RS 511.22).
-RS 512.21
-Introduit par l’art. 44 de l’O du 10 déc. 2004 sur les contrôles militaires (RS 511.22).
-
-5
-
-511.11
 e.
-
-Obligations militaires
 
 déterminer le début et le lieu de l’instruction militaire, de l’instruction dans
 la protection civile ou du premier service civil.
 
-Art. 1214
+Art. 1215
 
 Profil de prestations
 
 1 Afin de déterminer leur profil de prestations, les conscrits sont soumis à des exa-
 
 mens relatifs à:
+
+13
+14
+15
+
+6
+
 a.
 
 leur état de santé;
@@ -456,6 +467,16 @@ leur aptitude: examens d’aptitude liés à la fonction dans le but de savoir s
 sont aptes à exercer une certaine fonction, pour autant que cette aptitude ne
 ressorte pas du profil de prestations selon les let. a à f;
 
+RS 512.21
+Introduit par l’art. 44 de l’O du 10 déc. 2004 sur les contrôles militaires (RS 511.22).
+Nouvelle teneur selon l’annexe 3 à l’O du 24 nov. 2004 concernant l’appréciation
+médicale de l’aptitude au service et de l’aptitude à faire service, en vigueur depuis le
+1er janv. 2005 (RS 511.12).
+
+511.11
+
+Recrutement
+
 g.
 
 leur potentiel de cadre:
@@ -468,30 +489,13 @@ leur potentiel de cadre:
 fonctions particulières, qui requièrent de la part des conscrits des qualités physiques,
 intellectuelles et psychiques très élevées ou une formation préparatoire. Les épreuves ont lieu durant les journées de recrutement dans la mesure où les conditions
 locales et le temps le permettent.
-Art. 12a15
+Art. 12a16
 
 Evaluations, examens et interprétation
 
 1 En collaboration avec les services spécialisés compétents, l’Etat-major de conduite
 
 de l’armée détermine:
-14
-
-15
-
-6
-
-Nouvelle teneur selon l’annexe 3 à l’O du 24 nov. 2004 concernant l’appréciation
-médicale de l’aptitude au service et de l’aptitude à faire service, en vigueur depuis le
-1er janv. 2005 (RS 511.12).
-Introduit par l’annexe 3 à l’O du 24 nov. 2004 concernant l’appréciation médicale de
-l’aptitude au service et de l’aptitude à faire service, en vigueur depuis le 1er janv. 2005
-(RS 511.12).
-
-511.11
-
-Recrutement
-
 a.
 
 le niveau des examens;
@@ -522,7 +526,7 @@ b.
 
 les examens à passer et les tableaux d’évaluation.
 
-Art. 12b16
+Art. 12b17
 
 Profil de prestations pour le service de la promotion de la paix
 
@@ -536,6 +540,24 @@ Aptitude au service
 1 Celui qui, sur la base de son profil de prestations, satisfait aux exigences du service
 
 militaire, est apte au service militaire.
+
+16
+
+17
+
+Introduit par l’annexe 3 à l’O du 24 nov. 2004 concernant l’appréciation médicale de
+l’aptitude au service et de l’aptitude à faire service, en vigueur depuis le 1er janv. 2005
+(RS 511.12).
+Introduit par l’annexe 3 à l’O du 24 nov. 2004 concernant l’appréciation médicale de
+l’aptitude au service et de l’aptitude à faire service, en vigueur depuis le 1er janv. 2005
+(RS 511.12).
+
+7
+
+511.11
+
+Obligations militaires
+
 2 Celui qui, sur la base de son profil de prestations, ne satisfait pas aux exigences du
 
 service militaire, mais remplit les conditions requises pour le service de protection,
@@ -546,31 +568,9 @@ de protection est inapte au service.
 4 L’appréciation médicale de l’aptitude au service militaire ou au service de protec-
 
 tion civile est effectuée sur la base de l’ordonnance du 9 septembre 1998 concernant
-l’appréciation médicale de l’aptitude au service et de l’aptitude à faire service17 ainsi
+l’appréciation médicale de l’aptitude au service et de l’aptitude à faire service18 ainsi
 que de l’ordonnance du 5 décembre 2003 concernant l’appréciation médicale des
-personnes astreintes à servir dans la protection civile18.19
-
-16
-
-17
-18
-19
-
-Introduit par l’annexe 3 à l’O du 24 nov. 2004 concernant l’appréciation médicale de
-l’aptitude au service et de l’aptitude à faire service, en vigueur depuis le 1er janv. 2005
-(RS 511.12).
-[RO 1998 2656, 2002 723 appendice 2 ch. 3. RO 2004 4955 art. 17 al. 1].
-Voir actuellement l’O du 24 nov. 2004 (RS 511.12).
-RS 520.15
-Nouvelle teneur selon l’art. 24 de l’O du 5 déc. 2003 concernant l’appréciation médicale
-des personnes astreintes à servir dans la protection civile (RS 520.15).
-
-7
-
-511.11
-
-Obligations militaires
-
+personnes astreintes à servir dans la protection civile19.20
 Art. 14
 
 Affectation des conscrits
@@ -591,36 +591,20 @@ Affectation à une fonction
 1 Les conscrits qui ont été incorporés dans l’armée ou dans la protection civile sont
 
 affectés à une fonction de l’armée ou de la protection civile à la fin du recrutement.
-L’affectation se fait selon les critères suivants:20
+L’affectation se fait selon les critères suivants:21
 a.
 
 le profil de prestations du conscrit;
 
-b.21 le profil d’exigences des différentes fonctions de l’armée ou de la protection
+b.22
+
+le profil d’exigences des différentes fonctions de l’armée ou de la protection
 civile;
-c.22 les besoins de l’armée ou de la protection civile;
-d.
 
-les intérêts du conscrit, dans la mesure du possible;
+c.23 les besoins de l’armée ou de la protection civile;
 
-e.23 les aptitudes que le conscrit a acquises dans les cours d’instruction prémilitaire, dans la mesure du possible.
-2 On procède à l’affectation sur la base d’un entretien qui a lieu entre le conscrit et
-
-un représentant du centre de recrutement, et au cours duquel les possibilités d’affectation sont discutées en fonction des critères déterminés.
-3 Immédiatement
-
-après l’entretien de recrutement, on communique par écrit au
-conscrit son affectation, ainsi que le début et le lieu de l’instruction.
-
-4 ...24
-
-Section 4
-
-Convocation à l’école de recrues
-
-Art. 16
-1 La convocation à l’école de recrues relève de la compétence du Grpa.
-
+18
+19
 20
 21
 22
@@ -629,6 +613,19 @@ Art. 16
 
 8
 
+d.
+
+les intérêts du conscrit, dans la mesure du possible;
+
+e.24
+
+les aptitudes que le conscrit a acquises dans les cours d’instruction prémilitaire, dans la mesure du possible.
+
+[RO 1998 2656, 2002 723 appendice 2 ch. 3. RO 2004 4955 art. 17 al. 1].
+Voir actuellement l’O du 24 nov. 2004 (RS 511.12).
+RS 520.15
+Nouvelle teneur selon l’art. 24 de l’O du 5 déc. 2003 concernant l’appréciation médicale
+des personnes astreintes à servir dans la protection civile (RS 520.15).
 Nouvelle teneur selon le ch. III 2 de l’O du 9 nov. 2005, en vigueur depuis le
 1er janv. 2006 (RO 2005 5099).
 Nouvelle teneur selon le ch. III 2 de l’O du 9 nov. 2005, en vigueur depuis le
@@ -637,13 +634,27 @@ Nouvelle teneur selon le ch. III 2 de l’O du 9 nov. 2005, en vigueur depuis le
 1er janv. 2006 (RO 2005 5099).
 Introduite par l’art. 9 ch. 1 de l’O du 26 nov. 2003 concernant l’instruction prémilitaire,
 en vigueur depuis le 1er janv. 2004 (RS 512.15).
-Abrogé par le ch. III 2 de l’O du 9 nov. 2005, avec effet au 1er janv. 2006
-(RO 2005 5099).
 
 511.11
 
 Recrutement
 
+2 On procède à l’affectation sur la base d’un entretien qui a lieu entre le conscrit et
+
+un représentant du centre de recrutement, et au cours duquel les possibilités d’affectation sont discutées en fonction des critères déterminés.
+3 Immédiatement
+
+après l’entretien de recrutement, on communique par écrit au
+conscrit son affectation, ainsi que le début et le lieu de l’instruction.
+
+4 ...25
+
+Section 4
+
+Convocation à l’école de recrues
+
+Art. 16
+1 La convocation à l’école de recrues relève de la compétence du Grpa.
 2 Les demandes de déplacement de l’école de recrues doivent être adressées au
 
 commandement d’arrondissement du canton de domicile.
@@ -652,8 +663,8 @@ commandement d’arrondissement du canton de domicile.
 est accordée, on fixera simultanément la nouvelle date de l’école de recrues.
 4 Au
 
-demeurant, les prescriptions de l’OOMi25 s’appliquent au déplacement de
-l’école de recrues.26
+demeurant, les prescriptions de l’OOMi26 s’appliquent au déplacement de
+l’école de recrues.27
 
 Chapitre 3
 Section 1
@@ -681,10 +692,23 @@ Contenu de la demande
 
 service militaire sans arme. Il expose les motifs personnels, liés à sa conscience, qui
 l’ont amenés à se prononcer contre le service militaire armé.
-2 Les pièces suivantes doivent être jointes à la demande:
-
 25
 26
+27
+
+Abrogé par le ch. III 2 de l’O du 9 nov. 2005, avec effet au 1er janv. 2006
+(RO 2005 5099).
+RS 512.21
+Nouvelle teneur selon l’art. 44 de l’O du 10 déc. 2004 sur les contrôles militaires
+(RS 511.22).
+
+9
+
+511.11
+
+Obligations militaires
+
+2 Les pièces suivantes doivent être jointes à la demande:
 
 a.
 
@@ -708,16 +732,6 @@ e.
 
 un rapport de conduite du commandant sous les ordres duquel le requérant a
 accompli son dernier service militaire.
-
-RS 512.21
-Nouvelle teneur selon l’art. 44 de l’O du 10 déc. 2004 sur les contrôles militaires
-(RS 511.22).
-
-9
-
-511.11
-
-Obligations militaires
 
 Art. 19
 
@@ -767,7 +781,17 @@ Procédure
 
 1 La procédure est établie en fonction de la loi du 20 décembre 1968 sur la procédure
 
-administrative27, dans la mesure où la présente ordonnance ne contient pas de dispositions particulières.
+administrative28, dans la mesure où la présente ordonnance ne contient pas de dispositions particulières.
+28
+
+10
+
+RS 172.021
+
+511.11
+
+Recrutement
+
 2 Les requérants sont entendus par l’autorité chargée d’accorder les autorisations.
 
 Elle peut demander des renseignements, des documents et des rapports supplémentaires.
@@ -783,16 +807,6 @@ tuites. Aucune indemnité n’est versée aux parties.
 6 L’autorité chargée d’accorder les autorisations communique sa décision aux requé-
 
 rants oralement et par écrit, en l’accompagnant d’une brève justification.
-27
-
-10
-
-RS 172.021
-
-511.11
-
-Recrutement
-
 Art. 22
 
 Recours
@@ -800,11 +814,11 @@ Recours
 1 La décision peut être attaquée dans les 30 jours depuis sa notification écrite en
 
 adressant un recours au DDPS.
-2 Le DDPS fait appel à des commissions techniques pour l’instruction des recours.28
+2 Le DDPS fait appel à des commissions techniques pour l’instruction des recours.29
 3 Il nomme les membres de cette commission pour une durée de quatre ans, sur pro-
 
 position des autorités militaires cantonales.
-4 ...29
+4 ...30
 
 Section 3
 
@@ -825,7 +839,22 @@ seront pas instruits à l’usage d’armes ou à leur l’entretien.
 2 Pour prévenir toute mise en danger, ils devront toutefois apprendre à assurer une
 
 arme.
+
+29
+30
+
+Nouvelle teneur selon l’art. 44 de l’O du 10 déc. 2004 sur les contrôles militaires
+(RS 511.22).
+Abrogé par le ch. II 35 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
+Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
+(RO 2006 4705).
+
+11
+
+511.11
 Art. 25
+
+Obligations militaires
 
 Armement ultérieur
 
@@ -841,32 +870,11 @@ Art. 26
 
 ou de s’engager dans le service de promotion de la paix devront se soumettre à des
 examens portant sur:
-28
-29
-
-Nouvelle teneur selon l’art. 44 de l’O du 10 déc. 2004 sur les contrôles militaires
-(RS 511.22).
-Abrogé par le ch. II 35 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
-Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
-(RO 2006 4705).
-
-11
-
-511.11
-a.
-b.
-c.
-d.
-e.
-
-Obligations militaires
-
-leur état de santé;
-leur aptitude physique;
-leur intelligence et leur personnalité;
-leur psychisme;
-leur compétence sociale.
-
+a. leur état de santé;
+b. leur aptitude physique;
+c. leur intelligence et leur personnalité;
+d. leur psychisme;
+e. leur compétence sociale.
 2 Le contenu des examens et des tests est déterminé par le DDPS. Ce dernier peut
 
 prescrire d’autres examens nécessaires pour les missions spéciales dans le service de
@@ -889,66 +897,51 @@ Traitement des données
 
 Art. 27
 
-Données de contrôle30
+Données de contrôle31
 
 1 Le traitement des données pour le recrutement des conscrits et pour les fonctions
 
 de cadres dans l’armée est effectué sur la base du système de gestion du personnel
 de l’armée (PISA).
-2 Le traitement des données en détails est réglé par l’ordonnance du 7 décembre
-
-1998 sur les contrôles militaires31 et par l’ordonnance du 19 octobre 1994 sur les
-contrôles de la protection civile32.
-3 Le traitement des données concernant le recrutement pour le service de promotion
-
-de la paix est réglé dans les textes légaux suivants:
-
-30
-
 31
-32
-33
-
-34
 
 12
-
-a.
-
-ordonnance du 24 avril 1996 sur l’engagement de personnel dans des actions
-de maintien de la paix et de bons offices33;
-
-b.
-
-ordonnance du 26 février 1997 sur le service de promotion de la paix34.
 
 Introduit par l’annexe 3 à l’O du 24 nov. 2004 concernant l’appréciation médicale de
 l’aptitude au service et de l’aptitude à faire service, en vigueur depuis le 1er janv. 2005
 (RS 511.12).
-[RO 1999 941 2903 art. 121 ch. 1, 2001 190 ch. I art. 121 ch. 1. RO 2004 5299 art. 43].
-Voir actuellement l'O du 10 déc. 2004 (RS 511.22).
-[RO 1994 2688, 1998 2678. RO 2003 5147 art. 42 let. g]. Voir actuellement l’O du
-5 déc. 2003 sur la protection civile (RS 520.11).
-[RO 1996 1343, 1999 2449, 2001 121. RO 2005 5607 art. 41]. Voir actuellement l’O du
-2 déc. 2005 sur le personnel affecté à la promotion de la paix, au renforcement des droits
-de l’homme et à l’aide humanitaire (RS 172.220.111.9).
-RS 172.221.104.41
 
 511.11
 
 Recrutement
 
+2 Le traitement des données en détails est réglé par l’ordonnance du 7 décembre
+
+1998 sur les contrôles militaires32 et par l’ordonnance du 19 octobre 1994 sur les
+contrôles de la protection civile33.
+3 Le traitement des données concernant le recrutement pour le service de promotion
+
+de la paix est réglé dans les textes légaux suivants:
+a.
+
+ordonnance du 24 avril 1996 sur l’engagement de personnel dans des actions
+de maintien de la paix et de bons offices34;
+
+b.
+
+ordonnance du 26 février 1997 sur le service de promotion de la paix35.
+
 4 Le traitement des données médicales des personnes astreintes à servir dans la pro-
 
-tection civile est réglé dans l’ordonnance du 9 septembre 1998 concernant l’appréciation médicale de l’aptitude au service et de l’aptitude à faire service35.36
-Art. 27a37
+tection civile est réglé dans l’ordonnance du 9 septembre 1998 concernant l’appréciation médicale de l’aptitude au service et de l’aptitude à faire service36.37
+Art. 27a38
 
 Données médicales du recrutement
 
 1 Le traitement des données sanitaires est soumis aux dispositions de l’ordonnance
 
 du 24 novembre 2004 concernant l’appréciation médicale de l’aptitude au service et
-de l’aptitude à faire service (OAMAS)38. Les médecins employés par l’Etat-major
+de l’aptitude à faire service (OAMAS)39. Les médecins employés par l’Etat-major
 de conduite de l’armée relèvent et traitent les données sanitaires pendant la durée du
 recrutement (données médicales du recrutement). L’Etat-major de conduite de
 l’armée est le détenteur du fichier des données.
@@ -968,25 +961,25 @@ Exécution
 1 Le DDPS procède aux recrutements et en règle l’exécution. Il peut charger les
 
 organes du recrutement d’émettre des directives.
-2
-
-Il règle en particulier le passage de l’actuel système du recrutement au nouveau
-système selon la présente ordonnance jusqu’à ce que la disponibilité opérationnelle
-des centres de recrutement soit intégralement réalisée.
-
-3 En ce qui concerne le service civil, l’exécution doit se faire en accord avec le
-
-département compétent.
-4 Les cantons se chargent de l’admission des conscrits dans les contrôles militaires.
-
-Ils procèdent à l’information préalable et à la journée d’information pour les conscrits et convoquent ces derniers aux journées de recrutement.
+32
+33
+34
 
 35
 36
 37
-
 38
 
+39
+
+[RO 1999 941 2903 art. 121 ch. 1, 2001 190 ch. I art. 121 ch. 1. RO 2004 5299 art. 43].
+Voir actuellement l’O du 10 déc. 2004 (RS 511.22).
+[RO 1994 2688, 1998 2678. RO 2003 5147 art. 42 let. g]. Voir actuellement l’O du
+5 déc. 2003 sur la protection civile (RS 520.11).
+[RO 1996 1343, 1999 2449, 2001 121. RO 2005 5607 art. 41]. Voir actuellement l’O du
+2 déc. 2005 sur le personnel affecté à la promotion de la paix, au renforcement des droits
+de l’homme et à l’aide humanitaire (RS 172.220.111.9).
+RS 172.221.104.41
 [RO 1998 2656, 2002 723 appendice 2 ch. 3. RO 2004 4955 art. 17 al. 1].
 Voir actuellement l’O du 24 nov. 2004 (RS 511.12).
 Nouvelle teneur selon l’art. 24 de l’O du 5 déc. 2003 concernant l’appréciation médicale
@@ -999,9 +992,22 @@ RS 511.12
 13
 
 511.11
-Art. 29
 
 Obligations militaires
+
+2
+
+Il règle en particulier le passage de l’actuel système du recrutement au nouveau
+système selon la présente ordonnance jusqu’à ce que la disponibilité opérationnelle
+des centres de recrutement soit intégralement réalisée.
+
+3 En ce qui concerne le service civil, l’exécution doit se faire en accord avec le
+
+département compétent.
+4 Les cantons se chargent de l’admission des conscrits dans les contrôles militaires.
+
+Ils procèdent à l’information préalable et à la journée d’information pour les conscrits et convoquent ces derniers aux journées de recrutement.
+Art. 29
 
 Abrogation et modification du droit en vigueur
 
@@ -1009,12 +1015,12 @@ Abrogation et modification du droit en vigueur
 
 a.
 
-l’ordonnance du 17 août 1994 concernant le recrutement des conscrits39;
+l’ordonnance du 17 août 1994 concernant le recrutement des conscrits40;
 
 b.
 
 l’ordonnance du 16 septembre 1996 concernant le service militaire sans
-arme pour des raisons de conscience40.
+arme pour des raisons de conscience41.
 
 2 Les modifications du droit en vigueur figurent à l’appendice 2
 
@@ -1024,8 +1030,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2002.
 
-39
 40
+41
 
 14
 
@@ -1037,7 +1043,7 @@ La présente ordonnance entre en vigueur le 1er mai 2002.
 Recrutement
 
 Appendice 1
-(art. 3, al. 3)
+(art. 3, al. 1)
 
 Emplacements des centres de recrutement et zones
 de recrutement
@@ -1126,17 +1132,17 @@ Les ordonnances ci-après sont modifiées de la manière suivante:
 
 1. Ordonnance du 13 décembre 1999 sur l’organisation
 du Département fédéral de la défense, de la protection de la population
-et des sports (Org-DDPS)41
+et des sports (Org-DDPS)42
 Art. 7, let. a, ch. 1
 ...
 
 2. Ordonnance du 21 octobre 1987 concernant l’encouragement
-de la gymnastique et des sports42
+de la gymnastique et des sports43
 Art. 35, al. 2
 ...
 
 3. Ordonnance du 9 septembre 1998 concernant l’appréciation
-médicale de l’aptitude au service et de l’aptitude à faire service43
+médicale de l’aptitude au service et de l’aptitude à faire service44
 Art. 9, al. 2 et 3
 ...
 Art. 14, al. 2, let. a
@@ -1145,9 +1151,9 @@ Art. 16, al. 1, let. a et b, phrase introductive
 Ne concerne que le texte allemand.
 Art. 18, al. 1, 2e phrase
 ...
-41
 42
 43
+44
 
 16
 
@@ -1175,7 +1181,7 @@ Abrogés
 
 4. Ordonnance du 20 septembre 1999 concernant la durée du service
 militaire, les services d’instruction ainsi que les promotions et
-les mutations dans l’armée44
+les mutations dans l’armée45
 Art. 2, al. 1, let. b
 ...
 Art. 4, al. 2
@@ -1185,7 +1191,7 @@ Art. 45, al. 2, let. d
 Art. 60, al. 1 à 4
 ...
 
-44
+45
 
 [RO 1999 2903, 2001 190 2197 annexe ch. II 7. RO 2003 4609 art. 84 let. a]
 
@@ -1204,25 +1210,25 @@ ch. 1, colonnes 3, 4, 5 et 7
 ...
 
 5. Ordonnance du 16 novembre 1994 sur l’organisation de l’armée
-(OOA)45
+(OOA)46
 Art. 12, al. 3
 ...
 Art. 35, al. 2, let. f
 ...
 
-6. Ordonnance du 19 octobre 1994 sur la protection civile46
+6. Ordonnance du 19 octobre 1994 sur la protection civile47
 Art. 19b
 ...
 Art. 19c
 ...
 
-7. Ordonnance du 10 novembre 1993 sur l’assurance militaire (OAM)47
+7. Ordonnance du 10 novembre 1993 sur l’assurance militaire (OAM)48
 Art. 28, al. 1
 ...
 
-45
 46
 47
+48
 
 18
 
@@ -1236,14 +1242,14 @@ Recrutement
 511.11
 
 8. Règlement du 24 décembre 1959 sur les allocations pour perte de
-gain (RAPG)48
+gain (RAPG)49
 Titre précédant l’art. 12b
 
 ...
 Art. 12b
 ...
 
-48
+49
 
 [RO 1959 2209, 1964 329, 1969 323 , 1973 2056 2153, 1976 63, 1981 1020 art. 5,
 1983 919 art. 5, 1987 1397, 1992 1842, 1994 2177, 1996 2685 appendice 3 ch. 9,
