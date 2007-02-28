@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "217.11"
 title: "Gesetz über die Universität St.Gallen"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/71428/de"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/71429/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14137"
 format: "pdf"
 ---
@@ -425,79 +425,78 @@ Art. 43.
 Beschlüsse der Organe des Mittelbaus und der Studentenschaft können mit
 Rekurs angefochten werden.
 2 Die Teilkörperschaft bezeichnet in den Statuten die Rekursinstanz.
-d) Universitätsrat96
-Art. 44.
-1 Mit Rekurs beim Universitätsrat können angefochten werden: 97
+d) Universitätsrat
+Art. 44.96
+1 Mit Rekurs beim Universitätsrat können angefochten werden:
 a) Verfügungen des Senatsausschusses, des Senates und der
 
 Disziplinarkommission;
-b)98 Entscheide des Senatsausschusses, der Rekurskommission und der von
-der Teilkörperschaft bezeichneten Rekursinstanz. Der Entscheid des
-Universitätsrates ist endgültig.
+b) Entscheide des Senatsausschusses, der Rekurskommission und der von der
+Teilkörperschaft bezeichneten Rekursinstanz.
 
 Anfechtung von Prüfungen
 Art. 45.
-1
-Angefochtene Verfügungen über Prüfungsergebnisse werden auf
+1 Angefochtene Verfügungen über Prüfungsergebnisse werden auf
 Rechtswidrigkeit überprüft.
 
 VIII. Wissenschaftliche Institute und Forschungsstellen
 Stellung
 Art. 46.
-1 Wissenschaftliche Institute und Forschungsstellen sind der Universität
-angegliedert.99 Sie werden gesondert geleitet und verwaltet. Sie haben keine
+1
+Wissenschaftliche Institute und Forschungsstellen sind der Universität
+angegliedert.97 Sie werden gesondert geleitet und verwaltet. Sie haben keine
 eigene Rechtspersönlichkeit.
-2 Sie regeln Bestand, Organisation und Aufgaben durch Satzung 100.
-3
-Die wissenschaftlichen Institute führen eigene Rechnung im Rahmen des
-Universitätshaushaltes.101
+2 Sie regeln Bestand, Organisation und Aufgaben durch Satzung 98.
+3 Die wissenschaftlichen Institute führen eigene Rechnung im Rahmen des
+Universitätshaushaltes.99
 
 IX. Finanzhaushalt
 Ausgaben
 a) ordentliche
 Art. 47.
-1
-Die Universität finanziert die laufenden Ausgaben durch Gebühren,
-Vermögenserträge und besondere Einnahmen.102
-2
-Der Staat trägt die nicht gedeckten Ausgaben und bezieht die
+1 Die Universität finanziert die laufenden Ausgaben durch Gebühren,
+Vermögenserträge und besondere Einnahmen.100
+2 Der Staat trägt die nicht gedeckten Ausgaben und bezieht die
 Bundesbeiträge.
 b) ausserordentliche
 Art. 48.
 1 Der Staat trägt die ausserordentlichen Ausgaben, soweit diese nicht durch
 Bundes- und andere Beiträge gedeckt werden.
 Voranschlag
-Art. 49. 103
-1 Die Regierung unterbreitet dem Grossen Rat mit dem Staatsvoranschlag
+Art. 49. 101
+1
+Die Regierung unterbreitet dem Grossen Rat mit dem Staatsvoranschlag
 Bericht und Antrag über die Leistungen des Staates an die Universität.
 Rechnung
-Art. 50. 104
-1 Die Regierung unterbreitet dem Grossen Rat mit der Staatsrechnung die
+Art. 50. 102
+1
+Die Regierung unterbreitet dem Grossen Rat mit der Staatsrechnung die
 Jahresrechnung über die Leistungen des Staates an die Universität.
 
-IXbis. Universitäre Koordination105
+IXbis. Universitäre Koordination103
 Interkantonale Vereinbarungen
-Art. 50bis.106
-1
-Der Staat kann interkantonalen Vereinbarungen über universitäre
+Art. 50bis.104
+1 Der Staat kann interkantonalen Vereinbarungen über universitäre
 Koordination beitreten.
 
 X. Verhältnis zur Pädagogischen Hochschule
 Zusammenarbeit
 Art. 51.
-1 Universität und Pädagogische Hochschule 107 arbeiten in Lehre und
-Forschung zusammen.108
-2 Sie nutzen Einrichtungen soweit möglich gemeinsam.
+1
+Universität und Pädagogische Hochschule 105 arbeiten in Lehre und
+Forschung zusammen.106
+2
+Sie nutzen Einrichtungen soweit möglich gemeinsam.
 3 Der Rektor der Universität vertritt in interkantonalen, nationalen und
 internationalen Universitätsorganisationen in der Regel auch die
-Pädagogische Hochschule.109
+Pädagogische Hochschule.107
 
 XI. Schlussbestimmungen
 Änderung bisherigen Rechts
 a) G über die Pädagogische Hochschule
-
 Art. 52.
-Das Gesetz über die Pädagogische Hochschule vom 12. Juni 1980 110 wird
+
+Das Gesetz über die Pädagogische Hochschule vom 12. Juni 1980 108 wird
 wie folgt geändert:
 
 Nach Art. 36 wird die Überschrift «Vbis. Verhältnis zur
@@ -506,18 +505,19 @@ Sozialwissenschaften» eingefügt.
 Zusammenarbeit
 
 Art. 36bis (neu).
-1
-Pädagogische Hochschule und Hochschule St.Gallen für
+1 Pädagogische Hochschule und Hochschule St.Gallen für
 Wirtschafts- und Sozialwissenschaften arbeiten in Lehre und
 Forschung zusammen.
-2 Sie nutzen Einrichtungen soweit möglich gemeinsam.
+2
+Sie nutzen Einrichtungen soweit möglich gemeinsam.
 b) G über die Verwaltungsrechtspflege
 Art. 53.
-Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 111 wird wie
+Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 109 wird wie
 folgt geändert:
 
 Art. 59 Abs. 1 lit. c Ziff. 4 (neu).
-1 Sofern gegen den letztinstanzlichen kantonalen Entscheid kein
+1
+Sofern gegen den letztinstanzlichen kantonalen Entscheid kein
 anderes Bundesrechtsmittel als die staatsrechtliche Beschwerde
 an das Bundesgericht offensteht, kann beim Verwaltungsgericht
 Beschwerde erhoben werden gegen:
@@ -529,21 +529,24 @@ des Regierungsrates, so kann Beschwerde gegen den
 Genehmigungsbeschluss erhoben werden;
 Aufhebung bisherigen Rechts
 Art. 54.
-1 Es werden aufgehoben:
-a) das Gesetz über die Handels-Hochschule vom 1. Januar 1955 112;
+1
+Es werden aufgehoben:
+a) das Gesetz über die Handels-Hochschule vom 1. Januar 1955 110;
 b) das Gesetz über Finanzhaushalt und Trägerschaft der Hochschule
-St.Gallen vom 13. Juni 1976 113.
+St.Gallen vom 13. Juni 1976 111.
 Vollzugsbeginn
-Art. 55. 114
-1 Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.
+Art. 55. 112
+1
+Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.
 
 1 Fassung gemäss NG.
 2 nGS 23-70. Vom Grossen Rat erlassen am 13. April 1988; nach
 unbenützter Referendumsfrist rechtsgültig geworden am 26. Mai 1988; in
-Vollzug ab 1. Januar 1989. Geändert durch NG vom 6. April 1995, nGS 3074; II. NG vom 9. November 2000, 35-54.
+Vollzug ab 1. Januar 1989. Geändert durch NG vom 6. April 1995, nGS 3074; II. NG vom 9. November 2000, 35-54; Abschnitt II Ziff. 6 des V.
+Nachtrags zur VRP vom 23. Januar 2007, nGS 42-55 (sGS 951.1).
 3 ABl 1987, 1861.
 4 Fassung gemäss NG.
-5 sGS 111.1.
+5 nGS 25-61 (sGS 111.1).
 6 Fassung gemäss NG.
 7 Fassung gemäss NG.
 8 Fassung gemäss NG.
@@ -561,8 +564,8 @@ Vollzug ab 1. Januar 1989. Geändert durch NG vom 6. April 1995, nGS 3074; II. N
 20 sGS 217.3.
 21 Eingefügt durch NG.
 22 Aufgehoben durch NG.
+23 Fassung gemäss NG.
 
-23
 24
 25
 26
@@ -634,8 +637,8 @@ Vollzug ab 1. Januar 1989. Geändert durch NG vom 6. April 1995, nGS 3074; II. N
 92
 93
 94
+95
 
-Fassung gemäss NG.
 sGS 217.15.
 sGS 217.17.
 sGS 217.5 und 217.6.
@@ -707,24 +710,22 @@ Fassung gemäss NG.
 sGS 161.3.
 sGS 951.1.
 Fassung gemäss NG.
+Fassung gemäss NG.
 
-95 Fassung gemäss NG.
-96 Fassung gemäss NG.
+96 Geändert durch V. Nachtrag zur VRP.
 97 Fassung gemäss NG.
-98 Fassung gemäss NG.
+98 sGS 217.5 und 217.6.
 99 Fassung gemäss NG.
-100 sGS 217.5 und 217.6.
+100 Fassung gemäss NG.
 101 Fassung gemäss NG.
 102 Fassung gemäss NG.
-103 Fassung gemäss NG.
-104 Fassung gemäss NG.
-105 Eingefügt durch II. NG.
-106 Eingefügt durch II. NG.
-107 Vgl. PHG, sGS 215.2.
-108 Fassung gemäss NG.
-109 Fassung gemäss NG.
-110 sGS 215.2.
-111 sGS 951.1.
-112 nGS 12-67 (sGS 217.11).
-113 nGS 11-47 (sGS 217.12).
-114 Fassung gemäss NG.
+103 Eingefügt durch II. NG.
+104 Eingefügt durch II. NG.
+105 Vgl. PHG, sGS 215.2.
+106 Fassung gemäss NG.
+107 Fassung gemäss NG.
+108 sGS 215.2.
+109 sGS 951.1.
+110 nGS 12-67 (sGS 217.11).
+111 nGS 11-47 (sGS 217.12).
+112 Fassung gemäss NG.
