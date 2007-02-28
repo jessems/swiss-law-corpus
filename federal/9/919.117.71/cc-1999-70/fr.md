@@ -4,8 +4,8 @@ sr: "919.117.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/70"
 title: "Ordonnance du 7 décembre 1998 sur le relevé et le traitement de données agricoles (Ordonnance sur les données agricoles)"
 lang: "fr"
-version: "2006-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/70/20060901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-70-20060901-fr-pdf-a.pdf"
+version: "2007-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/70/20070301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-70-20070301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur le relevé et le traitement de données agricoles
 919.117.71
 
 (Ordonnance sur les données agricoles)
-du 7 décembre 1998 (Etat le 21 mars 2006)
+du 7 décembre 1998 (Etat le 23 janvier 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 177, al. 1, et 185, al. 2 et 3, de la loi du 29 avril 1998 sur l’agriculture1;
@@ -569,8 +569,7 @@ surfaces cultivées (annexe 2, nos I à V), en vue du remboursement de l’impô
 sur les huiles minérales, ainsi que les données portant sur le lait et les produits laitiers exportés (annexe 3, nos I à V), en vue des aides accordées dans
 le secteur laitier;
 e.36 à l’Office fédéral de l’environnement: les données relatives à l’identification
-des exploitations, à l’effectif de bétail, à l’estivage, aux surfaces cultivées et
-aux paiements (annexe 2, nos I, III à V, IX, XI, XIII à XVII), ainsi que les
+des exploitations et des personnes, à l’effectif de bétail, à l’estivage, aux surfaces cultivées et aux versements (annexe 2, nos I à V, IX, XI, XIII à XVII)
 32
 33
 34
@@ -587,15 +586,18 @@ Nouvelle teneur selon le ch. I de l’O du 7 nov. 2001, en vigueur depuis le 1er
 (RO 2001 3554).
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4963).
-Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
-(RO 2006 897).
+Nouvelle teneur selon l’art. 12 de l’O du 15 déc. 2006 sur le registre de polluants et des
+transferts de déchets et de polluants dans les eaux usées, en vigueur depuis le
+1er mars 2007 (RS 814.017).
 
 Données agricoles
 
 919.117.71
 
-données concernant le stockage de fruits et de produits à base de fruits, en
-vue d’évaluer les mesures existantes et de préparer de nouvelles mesures;
+ainsi que les données concernant le stockage de fruits et de produits de
+fruits, en vue de l’évaluation des mesures existantes, de la préparation de
+nouvelles mesures et de l’inscription de ces données au registre des rejets de
+polluants et des transferts de déchets et de polluants dans les eaux usées;
 f.37 à l’Office vétérinaire fédéral, à l’Institut de virologie et d’immunoprophylaxie, aux offices vétérinaires cantonaux, à l’exploitant de la BDTA et aux
 services d’inspection et de consultation en matière d’économie laitière: les
 données relatives à l’identification des exploitations et des personnes, à
@@ -620,8 +622,7 @@ j.43 aux services cantonaux de l’agriculture: les données relatives à l’id
 des paiements directs, de même que les données relatives aux peuplements
 des cultures fruitières (annexe 2, partie 1, no XVIII) en vue de l’exécution
 des mesures liées à la culture fruitière;
-k.44 à l’OCBIO: les données relatives à l’identification des exploitations et des
-personnes, à l’effectif de bétail, aux surfaces cultivées, au contingentement
+
 37
 38
 39
@@ -629,7 +630,6 @@ personnes, à l’effectif de bétail, aux surfaces cultivées, au contingenteme
 41
 42
 43
-44
 
 Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
 (RO 2006 897).
@@ -642,8 +642,6 @@ Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1
 (RO 2006 897).
 Introduite par le ch. I de l’O du 12 janv. 2000, en vigueur depuis le 1er mars 2000
 (RO 2000 646).
-Introduite par le ch. I de l’O du 31 mai 2000, en vigueur depuis le 1er juillet 2000
-(RO 2000 1492).
 
 9
 
@@ -651,6 +649,8 @@ Introduite par le ch. I de l’O du 31 mai 2000, en vigueur depuis le 1er juille
 
 Agriculture
 
+k.44 à l’OCBIO: les données relatives à l’identification des exploitations et des
+personnes, à l’effectif de bétail, aux surfaces cultivées, au contingentement
 laitier, aux surfaces de compensation écologique, ainsi qu’au versement des
 contributions écologiques et des contributions d’estivage (annexe 2, partie 1,
 nos I à V, VII, IX, XI et XVI), pour l’exécution des contrôles dans les exploitations biologiques;
@@ -677,15 +677,8 @@ personnes.50
 3 Les destinataires mentionnés à l’al. 1 sont chargés de la protection des données
 
 dans leur domaine d’attributions.
-Art. 16
 
-Publication des données
-
-L’office, les organes chargés des relevés et les destinataires des données ne peuvent
-publier les données contenues dans les systèmes d’information que sous une forme
-excluant toute possibilité d’en tirer des déductions concernant des personnes ou des
-entreprises.
-
+44
 45
 46
 47
@@ -695,6 +688,8 @@ entreprises.
 
 10
 
+Introduite par le ch. I de l’O du 31 mai 2000, en vigueur depuis le 1er juillet 2000
+(RO 2000 1492).
 Introduite par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4963).
 Introduite par le ch. I de l’O du 26 nov. 2003 (RO 2003 4963). Nouvelle teneur selon le
@@ -709,9 +704,17 @@ Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1
 
 Données agricoles
 
-Art. 17
+Art. 16
 
 919.117.71
+
+Publication des données
+
+L’office, les organes chargés des relevés et les destinataires des données ne peuvent
+publier les données contenues dans les systèmes d’information que sous une forme
+excluant toute possibilité d’en tirer des déductions concernant des personnes ou des
+entreprises.
+Art. 17
 
 Archivage
 
@@ -751,24 +754,15 @@ n’en dispose pas autrement.
 3 Les frais liés aux mesures s’imposant suite à des indications fausses ou incomplè-
 
 tes incombent à l’auteur de ces indications.
-Art. 20a54
-Art. 21
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 1999.
 
 51
 52
 53
-54
 
 Nouvelle teneur selon le ch. II 5 de l’annexe à l’O du 26 sept. 2003 sur l’informatique
 dans l’administration fédérale (RS 172.010.58).
 RS 235.11
 RS 172.010.58
-Introduit par le ch. I de l’O du 26 nov. 2003 (RO 2003 4963). Abrogé par le ch. I de l’O
-du 1er mars 2006, avec effet au 1er mai 2006 (RO 2006 897).
 
 11
 
@@ -776,6 +770,23 @@ du 1er mars 2006, avec effet au 1er mai 2006 (RO 2006 897).
 
 Agriculture
 
+Art. 20a54
+Art. 21
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 1999.
+
+54
+
+12
+
+Introduit par le ch. I de l’O du 26 nov. 2003 (RO 2003 4963). Abrogé par le ch. I de l’O
+du 1er mars 2006, avec effet au 1er mai 2006 (RO 2006 897).
+
+Données agricoles
+
+919.117.71
 Annexe 155
 
 1
@@ -836,17 +847,17 @@ USP
 55
 56
 
-12
-
 Nouvelle teneur selon le ch. II de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
 (RO 2006 897).
 RS 910.18
 
-Données agricoles
+13
+
+919.117.71
 
 2
 
-919.117.71
+Agriculture
 
 Transmission de données à d’autres systèmes
 
@@ -903,15 +914,15 @@ Zone des collines
 Surface agricole utile
 Zone intermédiaire
 
-13
-
 14
+
+15
 
 57
 
 II
 
-– Numéro d’exploitation
+– numéro d’exploitation
 cantonal
 – numéro du fournisseur
 de lait
@@ -1013,37 +1024,13 @@ C
 OFAE RFA
 
 C
+C
+
+C
 
 C
 
 OFEV
-
-Nouvelle teneur selon le ch. II de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006 (RO 2006 897).
-
-– Numéro personnel cantonal
-– Nom, adresse et commune
-de domicile de la personne
-ou commune-siège
-de la société
-– numéro de téléphone,
-adresse électronique
-
-– forme d’exploitation et
-de communauté
-– région d’appartenance
-(région de plaine,
-de montagne, d’estivage)
-– zone d’exploitation
-– orientation microéconomique
-– n° BDTA
-
-Description du contenu
-
-N°
-
-Contenu et accès aux systèmes d’information
-
-Agriculture
 
 C
 
@@ -1186,25 +1173,47 @@ Annexe 257
 
 919.117.71
 
-Données de l’entreprise
+Nouvelle teneur selon l’art. 12 de l’O du 15 déc. 2006 sur le registre de polluants et des transferts de déchets et de polluants dans les eaux usées, en vigueur
+depuis le 1er mars 2007 (RS 814.017).
+
+– numéro personnel cantonal
+– nom, adresse et commune
+de domicile de la personne
+ou commune-siège
+de la société
+– numéro de téléphone,
+adresse électronique
+
+– forme d’exploitation et
+de communauté
+– région d’appartenance
+(région de plaine,
+de montagne, d’estivage)
+– zone d’exploitation
+– orientation microéconomique
+– no BDTA
+
+Description du contenu
+
+N°
+
+Contenu et accès aux systèmes d’information
+
+Données agricoles
+
+données de l’entreprise
 exploitée à l’année:
-– Nombre et catégories
+– nombre et catégories
 d’animaux estivés
 – durée d’estivage
 – type d’exploitation des
 surfaces (PER, bio)
 
-– surface de l’exploitation
-– forêt
-– surfaces improductives
-
 IV
 
-V
+16
 
-15
-
-Nombre d’animaux des
+nombre d’animaux des
 catégories suivantes:
 – bovins
 – équidés
@@ -1215,106 +1224,14 @@ catégories suivantes:
 – volaille de rente
 – autres animaux
 
-catégories d’animaux et
-durée de l’estivage
-selon questionnaires
-
-catégories d’animaux
-selon questionnaires
-
-SMSA
-
-C
-C
-C
-
-C
-C
-
-A
-A
-A
-A
-A
-
-C
-
-C
-C
-C
-C
-C
-C
-C
-C
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-C
-C
-C
-
-C
-L
-
-C
-
-C
-C
-C
-C
-C
-C
-C
-C
-
-L
-
-A
-A
-
-C
-
-L
-
-L
-
-OFS
-
-A
-
-C
-
-OFAG SR
-HE
-USP
-
+– année de naissance
+de l’exploitant ou année
+de fondation de l’entreprise
 – principale activité
 professionnelle
 – forme juridique
 – relation bancaire ou postale
 et adresse de paiement
-
-Transmission à
-d’autres
-systèmes
-
-A
-
-Remarques
-
-– année de naissance
-de l’exploitant ou année
-de fondation de l’entreprise
 
 Description du contenu
 
@@ -1322,14 +1239,52 @@ III
 
 N°
 
-Données agricoles
+Agriculture
+
+catégories d’animaux et
+durée de l’estivage
+selon questionnaires
+
+catégories d’animaux
+selon questionnaires
+
+Remarques
+
+SMSA
+
+Transmission à
+d’autres
+systèmes
 
 C
 C
 C
 
+A
+A
+
 C
 C
+C
+C
+C
+C
+C
+C
+
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+C
+L
 
 C
 
@@ -1342,6 +1297,40 @@ C
 C
 C
 
+L
+
+C
+
+A
+A
+
+L
+L
+
+C
+
+OFS
+
+A
+
+A
+
+OFAG SR
+HE
+USP
+
+C
+C
+
+C
+
+C
+C
+C
+C
+C
+C
+C
 C
 
 C
@@ -1360,10 +1349,6 @@ C
 C
 
 OFAE RFA
-
-C
-C
-C
 
 C
 C
@@ -1437,14 +1422,6 @@ C
 C
 
 D
-D
-D
-
-C
-C
-C
-
-D
 C
 D, L C
 
@@ -1476,10 +1453,6 @@ C
 
 C
 
-C
-
-C
-C
 C
 
 C
@@ -1538,18 +1511,26 @@ SCEF
 
 919.117.71
 
-16
+17
+
+V
 
 N°
 
 Remarques
 
+surface de l’exploitation
+forêt
+surfaces improductives
+surfaces dont l’affectation
+principale n’est pas
+l’exploitation agricole
 – surface agricole utile
-– terres ouvertes subdivisées données concernant
+– terres ouvertes, subdivisées données concernant
 selon les cultures
 les surfaces selon
 questionnaires
-– surfaces herbagères
+– surfaces herbagères,
 subdivisées selon
 le genre d’utilisation
 – surfaces de cultures
@@ -1557,8 +1538,9 @@ données concernant les
 pérennes, subdivisées
 surfaces selon questionselon les cultures
 naires
-– surfaces cultivées toute
-l’année sous abri, subdivisées selon les cultures
+– surfaces cultivées sous abri,
+subdivisées selon les
+cultures
 – autres surfaces faisant
 partie de la SAU,
 subdivisées selon les
@@ -1571,49 +1553,42 @@ tradition à l’étranger
 – surfaces à l’étranger qui
 ne sont pas exploitées par
 tradition
-– surfaces viticoles en forte
-pente et en terrasses
-(déclivité à partir de 30 %)
 
-– surfaces dont l’affectation
-principale n’est pas
-l’exploitation agricole
+–
+–
+–
+–
 
 Description du contenu
 
-Agriculture
+Données agricoles
 
+C
+C
+
+C
+C
+C
+
+A
+A
+
+A
+A
+A
+
+C
+
+A
 SMSA
-C
 
-C
-C
-C
-
-A
-
-A
-A
-A
-A
-
-C
-
-A
-
-C
-
-A
-
-C
-
-C
 C
 
 C
 
 C
 
+C
 C
 
 C
@@ -1626,22 +1601,33 @@ L
 C
 
 C
+C
+
+A
+Recense- A
+ments
+OFS
+A
+
+C
+C
+C
+C
 
 OFS
 
 C
 C
-
-A
+C
+C
 
 OFAG SR
 HE
 USP
 
 A
-Recense- A
-ments
-OFS
+A
+A
 A
 
 Transmission à
@@ -1665,7 +1651,8 @@ C
 C
 
 C
-
+C
+C
 C
 
 C
@@ -1682,6 +1669,8 @@ C
 C
 
 C
+C
+
 C
 
 OFAE RFA
@@ -1702,6 +1691,9 @@ C
 C
 C
 
+C
+C
+C
 C
 
 OFEV
@@ -1725,22 +1717,23 @@ OVC
 BDTA
 
 C
+C
+C
+C
 
+D
+
+D
 D
 
 D
 
 D
-D
 
 D
 
 D
 
-D
-
-D
-
 C
 
 C
@@ -1772,6 +1765,9 @@ C
 C
 C
 
+C
+C
+C
 C
 
 C
@@ -1812,39 +1808,31 @@ D
 C
 
 D
+D
+D
+D
 
 OCA
 SCEF
 
 919.117.71
 
-17
+A
 
-–
+18
 
-–
-
-–
-
-–
-
+type de contingent
 données selon l’enquête
-annuelle
 contingent de base
-des services administratifs chargés
-contingent supplémentaire du contingentement
-laitier
-adaptations de contingent, et des aides accordées
-subdivisées selon les motifs dans le secteur laitier
-lait commercialisé en kg
-A
+annuelle des services
+contingent supplémentaire administratifs chargés du
+adaptations de contingent, contingentement laitier et
+subdivisées selon les motifs des aides accordées dans
+le secteur laitier
 
 A
-
 A
-
-A
-
+D
 A
 
 L
@@ -1858,27 +1846,17 @@ C
 C
 
 C
-
 C
-
 C
-
-C
-
-C
-
-C
-
-C
-
-C
-
 C
 
 L
 
 C
 
+C
+C
+C
 C
 
 L
@@ -1893,7 +1871,10 @@ OFAG SR
 HE
 USP
 
-– Type de contingent
+–
+–
+–
+–
 
 Transmission à
 d’autres
@@ -1903,8 +1884,8 @@ VII
 
 Remarques
 
-Nombre de personnes
-main-d’oeuvre selon
+nombre de personnes
+main-d’œuvre selon
 Recenseoccupées, selon le taux
 formulaire de base et
 ments
@@ -1926,13 +1907,17 @@ A
 de la famille de sexe féminin
 travaillant dans l’exploitation (travaux de ménage
 non compris)
-– main-d’oeuvre masculine
+– main-d’œuvre masculine
 A
 non familiale
-– main-d’oeuvre féminine
+– main-d’œuvre féminine
 A
 non familiale (travaux
 de ménage non compris)
+
+– surfaces viticoles en forte
+pente et en terrasses
+(déclivité à partir de 30 %)
 
 Description du contenu
 
@@ -1940,24 +1925,9 @@ VI
 
 N°
 
-Données agricoles
+Agriculture
 
 C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
 C
 C
 
@@ -1970,15 +1940,24 @@ C
 C
 
 C
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+C
+
 C
 
 OFAE RFA
 
 OFEV
-
-C
-
-C
 
 OVF OFSP
 IVI
@@ -1987,9 +1966,6 @@ OVC
 BDTA
 
 C
-
-C
-
 C
 
 D, L
@@ -2002,40 +1978,26 @@ D, L
 
 D, L
 D, L
+
+D
 
 OCA
 SCEF
 
+D
+D
 C
-
-D
-
-D
-
-D
-
-D
-
 D
 
 C
-
+C
+C
 C
 
 C
-
 C
 
 C
-
-C
-
-C
-
-C
-
-C
-
 C
 
 SACL SAAL DGD OC- OPI
@@ -2043,24 +2005,25 @@ BIO
 
 919.117.71
 
-18
+19
 
 SCE donnant droit à la
 contribution:
-– prairies extensives,
-subdivisées selon les
-différentes catégories
-– surfaces à litière,
-subdivisées selon les
-différentes catégories
-– haies et bosquets champêtres, subdivisées selon les
-différentes catégories
+– prairies extensives, subdivisées selon les différentes
+catégories de contributions
+– surfaces à litière, subdivisées
+selon les différentes
+catégories de contributions
+– haies et bosquets
+champêtres, subdivisées
+selon les différentes
+catégories de contributions
 
 IX
 
 Remarques
 
-– Surface utile donnant droit données relatives au
+– surface utile donnant droit données relatives au
 à la contribution,
 versement des contribusubdivisée selon les
 tions à la surface
@@ -2070,6 +2033,7 @@ des limites de revenu et
 de fortune
 – contribution à la surface
 
+– lait commercialisé en kg
 – taxe pour dépassement
 du contingent laitier
 – transfert de contingent
@@ -2077,7 +2041,7 @@ du contingent laitier
 – lait commercialisé en vente
 directe
 – composition du lait
-(protéine, matière grasse)
+(protéines, matière grasse)
 – statut s’agissant de l’ensilage
 
 Description du contenu
@@ -2086,7 +2050,7 @@ VIII
 
 N°
 
-Agriculture
+Données agricoles
 
 Transmission à
 d’autres
@@ -2130,7 +2094,9 @@ A
 A
 
 C
+C
 
+A
 A
 
 OFAG SR
@@ -2158,9 +2124,11 @@ C
 C
 
 C
+C
 
 OFS
 
+C
 C
 
 OFAE RFA
@@ -2172,6 +2140,10 @@ C
 C
 
 OFEV
+
+C
+
+C
 
 C
 
@@ -2198,6 +2170,8 @@ D
 C
 C
 
+C
+
 OCA
 SCEF
 
@@ -2209,15 +2183,21 @@ D
 D
 C
 
-D
-
-C
-
-C
-
-C
 C
 D
+
+C
+
+C
+
+C
+C
+D
+
+D
+C
+
+C
 
 C
 
@@ -2236,15 +2216,14 @@ BIO
 
 919.117.71
 
-19
+20
 
 N°
 
 Remarques
 
-– prairies peu intensives,
-subdivisées selon les
-différentes catégories
+– prairies peu intensives, subdivisées selon les différentes
+catégories de contributions
 – jachères florales
 – jachères tournantes
 – bandes culturales extensives
@@ -2256,10 +2235,10 @@ surface totale donnant droit
 SCE imputables ne donnant
 surfaces de compensation
 pas droit à la contribution
-écologiques
+écologique
 – pâturages extensifs
 – pâturages boisés
-– Arbres fruitiers haute-tige
+– arbres fruitiers haute-tige
 (1 arbre = 1 are)
 – arbres indigènes isolés
 adaptés au site
@@ -2275,238 +2254,8 @@ rocheux
 stabilisés
 – surfaces viticoles à haute
 diversité biologique
-– autres surfaces de compensation écologique
 
 Description du contenu
-
-Données agricoles
-
-Transmission à
-d’autres
-systèmes
-
-C
-C
-C
-C
-C
-C
-
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-OFAG SR
-HE
-USP
-
-C
-
-C
-
-C
-C
-
-C
-
-C
-C
-
-C
-
-C
-C
-C
-
-C
-
-C
-C
-C
-C
-
-C
-
-OFS
-
-C
-
-OFAE RFA
-
-C
-
-C
-
-C
-C
-
-C
-
-C
-C
-
-C
-
-C
-C
-C
-
-C
-
-C
-C
-C
-C
-
-C
-
-OFEV
-
-OVF OFSP
-IVI
-LC
-OVC
-BDTA
-
-D
-
-D
-
-D
-D
-
-D
-
-D
-D
-
-D
-
-D
-D
-D
-
-D
-
-D
-D
-D
-D
-
-D
-
-OCA
-SCEF
-
-C
-
-C
-
-C
-C
-
-C
-
-C
-C
-
-C
-
-C
-C
-C
-
-C
-
-C
-C
-C
-C
-
-C
-
-SACL SAAL DGD OC- OPI
-BIO
-
-919.117.71
-
-20
-
-– Nombre de bovins
-de rente donnant droit à
-la contribution, en UGB
-
-XI
-
-données relatives au
-versement des contributions à l’éthologie:
-systèmes de stabulation
-particulièrement respectueux des animaux
-
-données relatives au
-versement des contributions écologiques
-(culture biologique)
-
-Remarques
-
-– nombre de chèvres et de
-lapins donnant droit à la
-contribution, en UGB
-– nombre de porcs donnant
-droit à la contribution, en
-UGB
-– nombre de volailles donnant
-à la contribution, en UGB
-– contribution totale pour les
-systèmes de stabulation
-– Nombre de bovins donnant données relatives
-droit à la contribution, en
-au versement des
-UGB
-contributions à
-l’éthologie: sorties
-régulières en plein air
-
-– Contribution totale pour
-la culture biologique
-
-– compensation écologique,
-surface totale ne donnant pas
-droit à la contribution (II)
-– total SCE (I + II)
-
-Description du contenu
-
-X
-
-N°
 
 Agriculture
 
@@ -2519,8 +2268,228 @@ C
 C
 C
 C
+C
+
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
 
 A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+OFAG SR
+HE
+USP
+
+C
+
+C
+C
+
+C
+
+C
+C
+
+C
+
+C
+C
+C
+
+C
+
+C
+C
+C
+C
+
+C
+
+OFS
+
+C
+
+OFAE RFA
+
+C
+
+C
+C
+
+C
+
+C
+C
+
+C
+
+C
+C
+C
+
+C
+
+C
+C
+C
+C
+
+C
+
+OFEV
+
+OVF OFSP
+IVI
+LC
+OVC
+BDTA
+
+D
+
+D
+D
+
+D
+
+D
+D
+
+D
+
+D
+D
+D
+
+D
+
+D
+D
+D
+D
+
+D
+
+OCA
+SCEF
+
+C
+
+C
+C
+
+C
+
+C
+C
+
+C
+
+C
+C
+C
+
+C
+
+C
+C
+C
+C
+
+C
+
+SACL SAAL DGD OC- OPI
+BIO
+
+919.117.71
+
+21
+
+– nombre de bovins
+de rente donnant droit à
+la contribution, en UGB
+
+XI
+
+– nombre de chèvres et de
+lapins donnant droit à la
+contribution, en UGB
+– nombre de porcs donnant
+droit à la contribution, en
+UGB
+– nombre de volailles donnant
+droit à la contribution, en
+UGB
+– contribution totale pour les
+systèmes de stabulation
+particulièrement respectueux
+des animaux
+
+– contribution totale pour
+la culture biologique
+
+– autres surfaces de compensation écologique
+– compensation écologique,
+surface totale ne donnant pas
+droit à la contribution (II)
+– total SCE (I + II)
+
+Description du contenu
+
+X
+
+N°
+
+Données agricoles
+
+données relatives au
+versement des
+contributions à
+l’éthologie: systèmes de
+stabulation particulièrement respectueux des
+animaux
+
+données relatives au
+versement des contributions écologiques
+(culture biologique)
+
+Remarques
+
+Transmission à
+d’autres
+systèmes
+
+C
+
+A
+
+C
+C
+C
+C
+
 A
 A
 A
@@ -2536,6 +2505,7 @@ C
 C
 
 A
+
 A
 
 C
@@ -2630,19 +2600,9 @@ BIO
 
 919.117.71
 
-21
+22
 
-–
-
-–
-–
-–
-
-–
-
-–
-
-– Nombre d’UGBFG
+– nombre d’UGBFG
 
 XIII
 
@@ -2650,27 +2610,27 @@ montant total des
 contributions à l’écologie
 et à l’éthologie
 
+données relatives
+au versement des
+contributions à
+l’éthologie: sorties
+régulières en plein air
+
 Remarques
 
 données relatives
 au versement de
 contributions
-nombre d’UGBFG donnant pour la garde d’animaux
+– nombre d’UGBFG donnant pour la garde d’animaux
 droit aux contributions,
 consommant des
 selon les différentes
 fourrages grossiers
-catégories
-nombre d’UGBFG selon
+catégories de contributions
+– nombre d’UGBFG selon
 la limite d’octroi
-nombre d’UGBFG estivées
-contingent laitier
-réduction pour dépassement
-des limites de revenu et de
-fortune
-montant versé
 
-– Montant total versé
+– montant total versé
 
 – nombre d’autres animaux
 de rente consommant des
@@ -2686,13 +2646,17 @@ contribution, en UGB
 – contributions totales pour les
 sorties régulières en plein air
 
+– nombre de bovins de rente
+donnant droit à la
+contribution, en UGB
+
 Description du contenu
 
 XII
 
 N°
 
-Données agricoles
+Agriculture
 
 Transmission à
 d’autres
@@ -2700,31 +2664,19 @@ systèmes
 
 C
 C
-C
 
 A
 A
-A
 
-A
-
-A
-A
-A
-
-A
-
-A
-
-C
-
-C
 C
 C
 
 C
 
-C
+A
+A
+
+A
 
 C
 
@@ -2735,6 +2687,10 @@ A
 A
 
 C
+
+C
+
+A
 
 A
 
@@ -2742,10 +2698,6 @@ OFAG SR
 HE
 USP
 
-C
-
-C
-C
 C
 
 C
@@ -2769,7 +2721,6 @@ OFS
 OFAE RFA
 
 C
-C
 
 C
 
@@ -2791,10 +2742,6 @@ LC
 OVC
 BDTA
 
-D
-
-D
-D
 D
 
 D
@@ -2822,34 +2769,27 @@ C
 
 C
 
+C
+
 SACL SAAL DGD OC- OPI
 BIO
 
 919.117.71
 
-22
+23
 
 XV
 
-– vignobles en terrasses
-(à partir de 30 %)
-– réduction pour dépassement
-des limites de revenu et de
-fortune
-– montant versé pour les
-cultures des champs et les
-cultures fourragères en pente
-
-– Cultures des champs et
+– cultures des champs et
 données relatives au
 cultures fourragères en
-versement de contribupente, selon les différences tions pour des terrains
-catégories de contribution en pente en
+versement de contribupente, selon les différentes tions pour des terrains
+catégories de contributions en pente en
 – cultures des champs et
 culture des champs,
 cultures fourragères en forte en cultures fourragères
 pente, selon les différentes et en viticulture
-catégories de contribution
+catégories de contributions
 – vignobles en forte pente
 (30 à 50 %)
 – vignobles en forte pente
@@ -2865,8 +2805,9 @@ catégories de contribution
 Remarques
 
 données relatives au
-versement de contributions pour la garde
-d’animaux
+versement de
+contributions pour la
+garde d’animaux
 nombre d’UGBFG donnant dans des conditions de
 droit aux contributions
 production difficiles
@@ -2876,48 +2817,40 @@ des limites de revenu et
 de fortune
 montant versé
 
+– nombre d’UGBFG estivées
+– contingent laitier
+– réduction pour dépassement
+des limites de revenu et de
+fortune
+– montant versé
+
 Description du contenu
 
-XIV – Nombre d’UGBFG
+XIV – nombre d’UGBFG
 
 N°
 
-Agriculture
+Données agricoles
 
 Transmission à
 d’autres
 systèmes
 
 C
-C
-
-A
 
 C
 
-A
-
-A
-
 C
-
-A
-
-C
-
 C
 
 A
 
 A
+A
 
 C
 
 C
-
-C
-C
-
 C
 
 C
@@ -2931,6 +2864,19 @@ A
 
 A
 
+C
+
+C
+
+A
+A
+
+C
+C
+C
+
+A
+A
 A
 
 OFAG SR
@@ -2948,16 +2894,16 @@ C
 C
 
 C
-
 C
 
 C
 
 C
-C
 
 C
 
+C
+C
 C
 
 OFS
@@ -2976,6 +2922,7 @@ C
 
 C
 
+C
 C
 
 OFEV
@@ -2997,16 +2944,16 @@ D
 D
 
 D
-
 D
 
 D
 
 D
-D
 
 D
 
+D
+D
 D
 
 OCA
@@ -3017,6 +2964,14 @@ BIO
 
 919.117.71
 
+– vignobles en terrasses
+(à partir de 30 %)
+– réduction pour dépassement
+des limites de revenu et de
+fortune
+– montant versé pour les
+cultures des champs et les
+cultures fourragères en pente
 – montant versé pour les
 vignobles en pente
 
@@ -3030,25 +2985,18 @@ d’estivage
 
 Remarques
 
-23
+24
 
-58
-
-RS 910.133
-
-– surfaces affectées au féveroles, aux lupins et aux pois
-protéagineux fourragers
-(légumineuses à graines)
-
-XVII – Surfaces affectés au colza, données relatives au
+XVII – surfaces affectées au colza, données relatives au
 au soja, au tournesol, aux
-versement des contricourges à huile, au lin et au butions à la culture
+versement des
+courges à huile, au lin et au contributions à la culture
 chanvre (oléagineux)
 
-XVI Exploitations d’estivage,
+XVI exploitations d’estivage,
 de pâturage et de pâturages
 communautaires:
-– Nombre d’animaux estivés
+– nombre d’animaux estivés
 par catégorie
 – durée d’estivage
 – surface des pâturages
@@ -3056,13 +3004,13 @@ d’estivage
 – charge usuelle fixée
 – charge effective
 – réductions selon
-l’art. 16 OCes58t
+l’art. 16 OCest
 – contributions d’estivage:
 montant versé
 
 N°
 
-Données agricoles
+Agriculture
 
 SMSA
 
@@ -3071,34 +3019,43 @@ d’autres
 systèmes
 
 C
+
+A
+C
+
 C
 C
 C
 
 A
-A
-A
-A
-
-A
-
-C
-
-C
-
-C
-C
-
 A
 A
 
 A
 
 C
+C
 
 C
 
 A
+
+A
+A
+
+C
+
+A
+
+C
+
+C
+
+A
+
+A
+
+C
 
 A
 
@@ -3111,12 +3068,16 @@ C
 C
 
 C
+C
+C
 
 C
 C
+
 C
 
 C
+
 C
 
 C
@@ -3132,8 +3093,8 @@ OFAE RFA
 C
 
 C
-
 C
+
 C
 
 C
@@ -3144,6 +3105,7 @@ C
 C
 
 C
+
 C
 
 C
@@ -3159,11 +3121,16 @@ D
 D
 
 D
-
 D
 D
 
 D
+D
+
+D
+
+D
+
 D
 
 D
@@ -3198,12 +3165,46 @@ BIO
 
 919.117.71
 
+25
+
+Remarques
+
+Transmission à
+d’autres
+systèmes
+
+C
+
+C
+C
+C
 C
 C
 
 A
 
-XVIII – Effectifs cultures fruitières données du recensement Recense- A
+A
+A
+A
+A
+A
+
+C
+C
+
+C
+
+C
+
+C
+
+A
+
+OFAG SR
+HE
+USP
+
+données du recensement Recense- A
 annuel des cultures
 ments
 fruitières en Suisse
@@ -3221,54 +3222,10 @@ du calibre des fruits
 des cultures de pommes
 et de poires en Suisse
 
-24
-
-A
-
-C
-
-A
-
-XIX Comptabilité relative aux fruits
-à pépins:
-– provenance, transformation, données nécessaires à des
-et sorties de pommes et
-fins statistiques et relatie poires
-ves au versement des
-contributions pour la
-mise en valeur des fruits
-
-C
-
-A
-
-C
-
-C
-C
-
-C
-
-C
-
-A
-
-OFAG SR
-HE
-USP
-
-C
-
-Transmission à
-d’autres
-systèmes
-
-A
-
-Remarques
-
-C
-
+– surfaces affectées aux
+féveroles, aux lupins et aux
+pois protéagineux fourragers
+(légumineuses à graines)
 – surfaces affectées aux
 plantes à fibres à l’exception
 du chanvre, subdivisées
@@ -3286,11 +3243,13 @@ contributions à la culture
 
 Description du contenu
 
-A
+XVIII – effectifs cultures fruitières
 
 N°
 
-Agriculture
+Données agricoles
+
+C
 
 C
 
@@ -3309,6 +3268,8 @@ C
 OFS
 
 OFAE RFA
+
+C
 
 C
 
@@ -3334,6 +3295,8 @@ D
 
 D
 
+D
+
 OCA
 SCEF
 
@@ -3342,7 +3305,7 @@ BIO
 
 919.117.71
 
-25
+Description du contenu
 
 Remarques
 
@@ -3354,14 +3317,33 @@ totaux
 aux contributions
 – aides à l’investissement
 
-– Données sur l’exploitation
+– données sur l’exploitation
+
+26
+
+XXI – aide aux exploitations
+paysannes
+
+XX
 
 données relatives à l’aide
 aux exploitations
 
 données relatives au
-versement des contributions pour les améliorations structurelles
+versement des
+contributions pour les
+améliorations
+structurelles
 
+XIX comptabilité relative aux fruits
+à pépins:
+– provenance, transformation données nécessaires à des
+et sorties de pommes et
+fins statistiques et
+de poires
+relatives au versement
+des contributions pour la
+mise en valeur des fruits
 – entrées, transformation,
 sorties et stocks de produits
 de pommes et de poires
@@ -3371,36 +3353,33 @@ produits de fruits
 l’approvisionnement en
 produits alimentaires
 
-Description du contenu
-
-XXI – Aide aux exploitations
-paysannes
-
-XX
-
 N°
 
-Données agricoles
+Agriculture
 
 Transmission à
 d’autres
 systèmes
 
-C, D
-
-C, D
-
-C, D
-
-C, D
-
-C, D
-
-C, D
+C
 
 A
 
+C, D
+
+C, D
+
+C, D
+
+C, D
+
+C, D
+
+C, D
+
 C
+
+A
 
 OFAG SR
 HE
@@ -3428,13 +3407,9 @@ BIO
 
 919.117.71
 
-26
+27
 
-59
-
-IV
-
-quantité, produit
+58
 
 SMSA
 
@@ -3445,12 +3420,6 @@ SMSA
 Transmission à
 d’autres
 systèmes
-
-C
-
-C
-
-C
 
 C
 
@@ -3507,8 +3476,6 @@ C
 C
 
 C
-
-C
 C
 C
 
@@ -3521,8 +3488,6 @@ C
 C
 
 OFAE RFA
-
-C
 
 C
 
@@ -3545,9 +3510,6 @@ IVI
 OVC
 
 Nouvelle teneur selon le ch. II de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006 (RO 2006 897).
-
-Sorties de matières premières
-– lait
 
 – produits laitiers
 
@@ -3600,16 +3562,8 @@ N°
 
 Contenu et accès aux systèmes d’information
 
-Agriculture
+Données agricoles
 
-C
-
-C
-
-C
-
-C
-C
 C
 
 C
@@ -3620,7 +3574,11 @@ C
 
 C
 
-D
+C
+C
+C
+
+C
 
 D
 
@@ -3645,17 +3603,13 @@ C
 C
 
 C
-
-C
-C
-C
-
-C
-
-C
 C
 C
 
+C
+
+C
+C
 C
 
 C
@@ -3677,28 +3631,27 @@ OFSP OCA SACL SAAL DGD OC- SICL
 LC
 BIO
 
-Annexe 359
+Annexe 358
 
 919.117.71
 
-27
+28
 
 VII
 
 VI
 
-V
+Transformation du lait
+– intrants: laits et produits
+laitiers
 
-N°
+V
 
 Ordonnance sur l’agriculture
 biologique
 – nom et adresse de
 l’entreprise
 – type d’activité et de produits
-– ensemble des parcelles,
-date de la dernière utilisation
-de produits autorisés
 
 – montant des aides versées
 
@@ -3713,15 +3666,17 @@ fabriqués
 – montant des suppléments
 et aides versés
 
-Transformation du lait
-– intrants: laits et produits
-laitiers
-
+Sorties de matières premières
+– lait
 – produits laitiers
 
 Description du contenu
 
-Données agricoles
+IV
+
+N°
+
+Agriculture
 
 Transmission à
 d’autres
@@ -3747,10 +3702,11 @@ crème de petit-lait,
 crème de lait centrifugé,
 succédanés du lait
 
+quantité, produit
+
 Remarques
 
 C
-C
 
 C
 
@@ -3758,6 +3714,7 @@ C
 
 C
 
+C
 C
 
 OFEV OVF
@@ -3765,7 +3722,6 @@ IVI
 OVC
 
 C
-C
 
 C
 
@@ -3773,6 +3729,7 @@ C
 
 C
 
+C
 C
 
 OFAE RFA
@@ -3787,6 +3744,7 @@ C
 
 C
 
+C
 C
 
 OFS
@@ -3808,11 +3766,13 @@ C
 C
 
 C
-
 C
 
 C
 
+C
+
+C
 C
 
 OFAG SR
@@ -3820,7 +3780,6 @@ HE
 USP
 
 C
-C
 
 C
 
@@ -3831,6 +3790,9 @@ C
 C
 
 C
+C
+
+D
 
 D
 
@@ -3841,7 +3803,6 @@ D
 D
 
 D
-
 D
 
 C
@@ -3849,9 +3810,55 @@ C
 C
 
 C
+C
 
 D
+
 D
+
+C
+
+OFSP OCA SACL SAAL DGD OC- SICL
+LC
+BIO
+
+919.117.71
+
+29
+
+N°
+
+– ensemble des parcelles,
+date de la dernière utilisation
+de produits autorisés
+
+Description du contenu
+
+Données agricoles
+
+Remarques
+
+Transmission à
+d’autres
+systèmes
+
+C
+
+OFAG SR
+HE
+USP
+
+OFS
+
+OFAE RFA
+
+C
+
+OFEV OVF
+IVI
+OVC
+
+C
 
 D
 
@@ -3863,6 +3870,6 @@ BIO
 
 919.117.71
 
-28
+30
 
 Agriculture
