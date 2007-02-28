@@ -1,38 +1,73 @@
 ---
 jurisdiction: "GE"
 number: "B 5 15.24"
-title: "Règlement fixant les indemnités pour l'utilisation des voitures automobiles ou motocycles, propriété particulière de membres du personnel de l'administration cantonale"
+title: "Règlement fixant les débours, frais de représentation et de déplacement et autres dépenses en faveur du personnel de l'administration cantonale"
 lang: "fr"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/170125/fr"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/170128/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30913"
 format: "pdf"
 ---
 
-Règlement fixant les indemnités pour l'utilisation
-des voitures automobiles ou motocycles,
-propriété particulière de membres du personnel
-de l'administration cantonale(5)
+Règlement fixant les débours, frais de
+représentation et de déplacement et autres
+dépenses en faveur du personnel de
+l'administration cantonale
+(RDébours)
 
 B 5 15.24
 
 Tableau historique
-du 8 novembre 1966
-(Entrée en vigueur : 1 er janvier 1967)
+du 21 février 2007
+(Entrée en vigueur : 1 er mars 2007)
 
 Le CONSEIL D'ETAT de la République et canton de Genève
 arrête :
-Art. 1 (5) Principe
-Les déplacements professionnels à l'intérieur du canton de Genève et notamment en ville doivent être effectués de préférence avec les moyens de transport publics. Lorsque ce mode
-de transport n'est pas approprié, les membres du personnel peuvent, avec l'accord de leur département, utiliser leur voiture automobile ou motocycle particulier et ont droit à une
-indemnité calculée conformément au présent règlement.
-Art. 2 (5) Usage occasionnel
-1 Lorsque l'usage du véhicule pour un déplacement professionnel est occasionnel, le membre du personnel reçoit une indemnité correspondant à :
+Chapitre I Généralités
+Art. 1 Champ d'application et principes
+1 Les magistrats et les membres du personnel de l'administration cantonale sont soumis au présent règlement.
+2 Les débours, frais de repas, de représentation ou de déplacement et autres dépenses en faveur du personnel sont soumis au principe de l'emploi judicieux et économique des
+moyens. Autrement dit, ils doivent être nécessaires et proportionnés à l'accomplissement des tâches publiques.
+3 Ils doivent être soumis à l'approbation préalable du chef du département ou du chancelier d'Etat qui peut déléguer cette compétence.
+4 Les frais effectifs sont remboursés sur la base des justificatifs originaux détaillés.
+
+Chapitre II Déplacements
+Art. 2 Principes
+1 Tout déplacement hors du canton de plus d'un jour doit être soumis à l'approbation préalable du chef du département ou du chancelier d'Etat qui peut déléguer cette compétence.
+2 Lorsque les nécessités du service l'exigent, les membres du personnel ont droit à des indemnités de déplacement, à l'exclusion de toutes vacations.
+3 Les déplacements professionnels doivent en principe être effectués avec les moyens de transport publics. Les déplacements en taxi ne sont pas remboursés, sauf circonstances
+exceptionnelles et justifiées.
+4 Les déplacements doivent être effectués sur la base des tarifs les plus avantageux; à cet effet, les départements ou la chancellerie d'Etat mettront à disposition des membres du
+personnel :
+a) des cartes multiparcours au porteur sur le réseau de transport public genevois, délivrées par le service autorisé;
+b) un abonnement CFF demi-tarif pour les déplacements en Suisse, lorsque celui-ci est plus avantageux; en contrepartie les frais de déplacement seront remboursés sur la base
+du prix du billet de chemin de fer demi-tarif ou d'une carte d'abonnement journalière.
+5 Les magistrats et les cadres supérieurs de l'administration cantonale ont droit au remboursement de leurs frais de transport sur la base du prix d'un billet CFF de 1 re classe; les
+autres membres du personnel sont remboursés sur la base du prix d'un billet CFF de 2e classe.
+6 Lorsque l'usage des transports publics n'est pas approprié, eu égard au lieu de destination ou à l'activité professionnelle déployée, ou que l'usage d'un véhicule privé s'avère
+financièrement plus avantageux, les membres du personnel peuvent, avec l'accord de leur département ou de la chancellerie d'Etat, utiliser leur voiture automobile ou motocycle
+particulier et ont droit à une indemnité kilométrique fixée par application des articles 3 à 8 du présent règlement.
+7 Les frais de déplacement par avion sont remboursés sur la base d'un billet en classe économique. Exceptionnellement, des dérogations peuvent être admises. Elles requièrent
+l'autorisation préalable du département ou de la chancellerie d'Etat.
+Art. 3 Usage occasionnel d'un véhicule privé
+1 Les membres du personnel qui font un usage occasionnel de leur voiture automobile ou de leur motocycle à des fins professionnelles, au sens de l'article 2, alinéa 6, reçoivent une
+indemnité correspondant à :
 a) 0,60 F par kilomètre parcouru pour une voiture automobile;
 b) 0,30 F par kilomètre parcouru pour un motocycle.
 2 L'usage occasionnel d'un vélomoteur ne donne droit à aucune indemnité.
-Art. 3 (5) Indemnité forfaitaire annuelle
-1 Lorsque l'usage d'une voiture automobile ou d'un motocycle à des fins professionnelles correspond au moins à 2 000 km par an, le membre du personnel reçoit une indemnité
+3 Les collaborateurs concernés fournissent à la fin de chaque mois à leur département ou à la chancellerie d'Etat le détail du nombre de kilomètres parcourus au service de l'Etat, avec
+la justification sommaire des parcours effectués. L'indemnité leur est versée au cours du mois suivant.
+4 Les frais de parking ne sont pas pris en charge, sauf en cas de déplacement de plusieurs collaborateurs dans un même véhicule hors canton. Des demandes d'exception motivées,
+préavisées par la personne responsable du service, doivent être transmises au département ou à la chancellerie d'Etat pour validation.
+Art. 4 Usage régulier d'un véhicule privé
+1 Au début de chaque année civile et après examen des justificatifs, les départements ou la chancellerie d'Etat déterminent la liste des membres de leur personnel qui peuvent
+bénéficier d'une indemnité forfaitaire annuelle au sens du présent règlement.
+2 Seul l'usage professionnel du véhicule entre en ligne de compte dans le calcul de l'indemnité forfaitaire annuelle; sont notamment exclus les trajets entre le domicile et le lieu de
+travail. Les déplacements hors du canton de Genève n'entrent pas en ligne de compte : ils font l'objet d'une facturation conforme aux articles 2, alinéa 6, et 3.
+3 Les intéressés doivent être constamment en mesure de justifier à l'égard de leur département ou de la chancellerie d'Etat du nombre de kilomètres parcourus au service de l'Etat.
+4 Tout changement de fonction ou modification déterminante de cahier des charges doit donner lieu à une nouvelle évaluation.
+Art. 5 Indemnité forfaitaire annuelle
+1 Lorsque l'usage régulier d'une voiture automobile ou d'un motocycle à des fins professionnelles correspond au moins à 2 000 km par an, le membre du personnel reçoit une indemnité
 annuelle forfaitaire fixée selon le barème suivant :
 Indemnité annuelle
 Nombre de kilomètres Voiture automobile Motocycle
@@ -116,115 +151,129 @@ F
 
 5 100
 
--
+—
 
 8 500 à 8 999
 
 5 400
 
--
+—
 
 9 000 à 9 499
 
 5 700
 
--
+—
 
 9 500 à 10 000
 
 6 000
 
--
+—
 
-2 Au-delà de 10 000 km par an pour un véhicule automobile et de 7 500 km par an pour un motocycle, l'indemnité est fixée d'entente entre le département intéressé et l'office du
-personnel.
+2 Au-delà de 10 000 km par an pour un véhicule automobile et de 7 500 km par an pour un motocycle, l'indemnité est fixée d'entente entre le département intéressé ou la chancellerie
+d'Etat et l'office du personnel de l'Etat.
 3 L'usage quotidien d'un vélomoteur pour les besoins du service donne droit à une indemnité forfaitaire mensuelle de 60 F.
-4 En cas d'accident, la prise en charge des dégâts matériels, au sens de l'article 6A, n'entrera en considération que pour les seuls types de véhicules donnant lieu à indemnisation,
+4 En cas d'accident, la prise en charge des dégâts matériels, au sens de l'article 6, n'entrera en considération que pour les seuls types de véhicules donnant lieu à indemnisation,
 conformément au présent article.
-Art. 4 (5) Détermination de l'indemnité forfaitaire annuelle
-Au début de chaque année civile et après examen des justificatifs, les départements ou la chancellerie d'Etat déterminent la liste des membres de leur personnel qui peuvent bénéficier
-d'une indemnité forfaitaire annuelle au sens du présent règlement. Seul l'usage professionnel du véhicule entre en ligne de compte dans le calcul de l'indemnité forfaitaire annuelle; sont
-notamment exclus les trajets entre le domicile et le lieu de travail. Les déplacements hors du canton de Genève n'entrent pas en ligne de compte.
-Art. 5 Justification des parcours
-1 Les fonctionnaires qui font un usage occasionnel de leur voiture automobile (art. 2) fournissent à la fin de chaque mois à la comptabilité de leur département le détail du nombre de
-kilomètres parcourus au service de l'Etat, avec la justification sommaire des parcours effectués. L'indemnité leur est versée au cours du mois suivant.
-2 Les fonctionnaires qui font un usage régulier de leur voiture automobile (art. 3) doivent être constamment en mesure de justifier à l'égard du chef de leur département du nombre de
-kilomètres parcourus au service de l'Etat.
-Art. 6 Paiement des indemnités
-1 Les indemnités sont versées par l'office du personnel.
-2 Les indemnités pour usage occasionnel, prévues à l'article 2, sont versées au cours du mois qui suit celui à la fin duquel le décompte des kilomètres parcourus a été fourni par le
-fonctionnaire.
-3 Les indemnités annuelles forfaitaires, prévues à l'article 3, sont versées à raison de 12 mensualités dans le courant de l'année civile. (4)
-Art. 6A (1) Garantie en cas de dégâts matériels
+5 Les frais de parking sont inclus dans l'indemnité kilométrique.
+
+Art. 6 Garantie en cas de dégâts matériels
 1 Si le véhicule utilisé lors d'un déplacement professionnel est endommagé par suite d'accident de la circulation, sans qu'un tiers en soit responsable, les frais de réparation sont
 remboursés sous déduction d'une franchise de :
 a) 500 F pour un véhicule automobile;
 b) 300 F pour un motocycle;
 c) 200 F pour un vélomoteur.
-
-Le trajet séparant le domicile du lieu de travail ne constitue pas un déplacement professionnel au sens du présent règlement. (5)
+Le trajet séparant le domicile du lieu de travail ne constitue pas un déplacement professionnel au sens du présent règlement.
 2 En cas de dommage important, un expert peut être appelé à évaluer les frais de réparation. En cas de dommage total, la valeur vénale du véhicule avant l'accident est déterminante
-pour l'indemnisation. Dans tous les cas, l'indemnité octroyée ne saurait dépasser :
+pour l'indemnisation.
+Dans tous les cas, l'indemnité octroyée ne saurait dépasser :
 a) 32 000 F pour un véhicule automobile;
 b) 6 000 F pour un motocycle;
 c) 1 000 F pour un vélomoteur,
-au maximum, sous déduction de la franchise prévue à l'alinéa précédent. (5)
+au maximum, sous déduction de la franchise prévue à l'alinéa précédent.
 3 Les dégâts dus à l'usure ou au mauvais fonctionnement du véhicule sont à la charge du propriétaire.
 4 Sont réservés les dommages dus à une faute grave du conducteur.
 5 Tout accident pour lequel une indemnité est demandée doit faire l'objet d'une déclaration de l'intéressé au service des assurances de l'Etat, dûment visée par le supérieur
-hiérarchique. (3)
+hiérarchique.
 Art. 7 Réduction
-L'indemnité annuelle prévue à l'article 3 est réduite proportionnellement en cas d'absence prolongée du fonctionnaire (congés annuels exceptés) ou d'immobilisation prolongée de son
-véhicule.
+L'indemnité annuelle prévue à l'article 5 est réduite proportionnellement en cas d'absence de plus de 2 mois du collaborateur (congés annuels exceptés) ou d'immobilisation prolongée
+de son véhicule.
 Art. 8 Dispositions spéciales
 Demeurent réservées les dispositions spéciales relatives aux voitures automobiles des fonctionnaires de police.
-Art. 9 Entrée en vigueur
-Le présent règlement entre en vigueur le 1 er janvier 1967.
-Art. 10 Clause abrogatoire
-Le règlement fixant les indemnités pour l'utilisation des voitures automobiles, propriété particulière de fonctionnaires de l'administration cantonale, du 1 er mars 1955, est abrogé.
-Art. 11(5) Dispositions transitoires
-1 Dans le courant de l'année 1996, tous les membres du personnel au bénéfice d'un forfait kilométrique annuel de 2 000 km au moins transmettront au secrétariat général de leur
-département les justificatifs nécessaires à la détermination du forfait kilométrique annuel de l'année 1997.
-2 Les déplacements professionnels inférieurs à 2 000 km par an seront indemnisés sur la base d'un relevé mensuel. Ces déplacements donneront lieu à une indemnité pour usage
-occasionnel du véhicule, au sens de l'article 2.
+
+Chapitre III Frais de repas et d'hébergement et autres indemnités
+Art. 9 Frais de repas et d'hébergement consécutifs à un déplacement
+1 Si, lors d'un déplacement dans ou à l'extérieur du canton et par suite des exigences du service, le membre du personnel doit exceptionnellement prendre son repas de midi sur place,
+ses frais effectifs sont remboursés à concurrence d'un montant maximal de 30 F, sur présentation des justificatifs détaillés.
+2 Le remboursement du repas du soir n'est possible, selon les mêmes modalités, qu'en cas de retour après 20 heures (arrivée en gare de Genève).
+3 De manière générale, le prix des alcools forts, les articles de tabac ainsi que les pourboires ne sont pas pris en charge par l'Etat.
+4 Les frais d'hébergement remboursés comprennent le prix de la nuit et du petit déjeuner dans un hôtel de catégorie moyenne, sur la base des justificatifs détaillés.
+5 Aucune indemnité n'est due lorsque les frais de repas ou de logement sont pris en charge forfaitairement dans le cadre d'un séminaire ou d'un perfectionnement professionnel.
+6 Toute autre indemnité ou vacation est exclue. La pratique de l'horaire avec pause réduite à midi ne donne notamment droit à aucune indemnité.
+Art. 10 Repas de travail
+1 Il s'agit de repas pris lors d'une rencontre agendée tenant lieu exclusivement de séances de travail. Ces repas réunissent en principe des personnes de différents services et
+demeurent de nature exceptionnelle. Montants remboursés2 Le choix du restaurant ainsi que les prix des menus et boissons devant être raisonnables, seuls les frais effectifs sont
+remboursés, à concurrence d'un montant maximum de 30 F par personne.
+Art. 11 Frais de représentation
+1 Sont concernés les frais de repas engagés par un membre du personnel qui, de par sa fonction, a un devoir de représentation envers des tiers, partenaires de l'administration.
+Montants remboursés
+
+2 Le montant maximum admis est de 30 F par personne, selon la note de frais détaillée.
+Art. 12 Frais de réception
+1 Sont concernés les apéritifs organisés dans le cadre d'un événement particulier ou d'une cérémonie officielle réunissant des collaborateurs et collaboratrices et des tiers externes à
+l'administration.
+Montants remboursés
+
+2 Le montant maximum admis est de 30 F par personne, selon les frais effectifs et la note de frais détaillée.
+Art. 13 Montants supérieurs
+Les montants admis aux articles 10, alinéa 2, 11, alinéa 2, et 12, alinéa 2, peuvent être exceptionnellement augmentés, sur autorisation expresse du secrétaire général de département
+ou de la chancellerie d'Etat.
+Art. 14 Frais liés aux apéritifs ou repas de fin d'année et aux départs à la retraite
+1 Une fois par année, un apéritif ou un repas peut être organisé par les services, avec prise en charge par l'Etat d'un montant maximum par personne pour l'une ou l'autre de ces
+occasions.
+2 Pour les départs à la retraite, un apéritif peut être organisé par le service.
+Montants remboursés
+
+3 Le montant pris en charge par l'Etat ne doit pas dépasser 30 F par personne.
+Art. 15 Attentions faites à des membres du personnel
+1 Le département ou la chancellerie d'Etat prend en charge l'envoi de fleurs à un membre du personnel hospitalisé des suites d'une maladie ou d'un accident ou absent de longue date.
+2 Le département ou la chancellerie d'Etat prend en charge une couronne mortuaire lors du décès d'un membre du personnel en activité, de son conjoint ou d'un de ses enfants.
+
+Chapitre IV Modalités de remboursement
+Art. 16 Modalités de remboursement
+1 Les indemnités sont payées par l'office du personnel de l'Etat, au cours du mois qui suit celui à la fin duquel le décompte des kilomètres parcourus a été fourni par le collaborateur.
+Les indemnités annuelles forfaitaires sont versées à raison de 12 mensualités dans le courant de l'année civile.
+2 Dans tous les cas, la demande de remboursement des frais effectifs doit être établie sur une formule ad hoc accompagnée des pièces justificatives originales; elle doit être signée par
+le bénéficiaire ainsi que par son supérieur hiérarchique direct, et adressée au service autorisé du département ou de la chancellerie d'Etat pour vérification.
+3 La demande de remboursement relative aux articles 10, 11 et 14 mentionne précisément le motif du repas, l'identité et la qualité des participants.
+4 Des avances peuvent être accordées aux membres du personnel lorsque les frais à engager sont importants.
+5 Après l'approbation préalable du chef du département ou du chancelier d'Etat qui peut déléguer cette compétence, la facturation des frais de réception, de représentation ou de repas
+de travail engagés peut être envoyée au département concerné ou à la chancellerie d'Etat.
+6 Les montants des frais sont versés par chaque département concerné, par la chancellerie d'Etat ou par l'office du personnel de l'Etat.
+
+Chapitre V Dispositions finales et transitoires
+Art. 17 Clause abrogatoire
+Sont abrogés :
+a) le règlement fixant les indemnités pour l'utilisation des voitures automobiles ou motocycles, propriété particulière de membres du personnel de l'administration cantonale, du 8
+novembre 1966;
+b) le règlement fixant les indemnités de déplacement aux membres du personnel de l'Etat, du 13 juin 2001.
+Art. 18 Entrée en vigueur
+Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
 RSG
 
 Intitulé
 
+Date d'adoption Entrée en vigueur
+
 B 5 15.24
 
-R fixant les indemnités pour l'utilisation des voitures automobiles ou motocycles, propriété particulière de
-membres du personnel de l'administration cantonale
+R fixant les débours, frais de représentation et de déplacement et autres dépenses en faveur du
+personnel de l’administration cantonale
 
-Date
-d'adoption
+21.02.2007
 
-Entrée en
-vigueur
+Modification : néant
 
-08.11.1966
-
-01.01.1967
-
-26.12.1979
-02.11.1983
-20.11.1991
-23.11.1991
-31.07.1996
-
-01.01.1980
-01.01.1984
-01.01.1992
-01.01.1992
-01.01.1997
-
-Modifications :
-1. n. : 3/3, 6A; n.t. : 2, 3/1
-2. n.t. : 2, 3/1, 3/3
-3. n.t. : 6A/1-2, 6A/5
-4. n.t. : 6/3
-5. n. : 11;
-n.t. : intitulé du règlement, 1-4, 6A/1-2
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+01.03.2007
