@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "616.11"
 title: "Subventionsreglement"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/23000/fr"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/23002/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5232"
 format: "pdf"
 ---
@@ -204,11 +204,8 @@ est rattachée administrativement à la Direction des finances.
 fixe, sur la proposition de la Direction des finances, les objectifs à
 atteindre.
 Art. 18
-
 Directions concernées
-
 1 Les Directions concernées sont chargées d’exécuter les examens dans les
-
 délais fixés par la planification.
 2 Elles mettent en place à cet effet une organisation appropriée.
 3 Elles présentent à la Commission un rapport sur chaque examen effectué
@@ -295,38 +292,45 @@ contribution individuelle
 
 210.1
 
-32.4
-
 …
 Loi du 22 juin 2001 sur la participation de l’Etat aux
 frais de campagne électorale (LPFC)
-Art. 2 : contributions aux frais de campagne électorale AF
+Art. 2 : contributions aux frais de campagne électorale
 Loi du 6 septembre 2006 sur le Grand Conseil
 Art. 26 al. 4 et 169 ainsi que la lettre C de son
-annexe : contribution à la couverture des frais de I
+annexe : contribution à la couverture des frais de
 secrétariat et de fonctionnement des groupes
 parlementaires
 Loi du 27 novembre 1973 sur la juridiction pénale des
 mineurs
 Art. 80 al. 1 : pensions de jeunes délinquants
-CI
 Décret du 11 novembre 1999 relatif à
 l’encouragement aux fusions de communes
 Art. 3 : aides financières d’encouragement aux fusions
 de communes
-AF
 Loi du 22 novembre 1911 d’application du code civil
 suisse pour le canton de Fribourg
 Art. 55 : subventions aux offices de consultation
 conjugale ou familiale
-AF
 Art. 86 al. 3 : subventions pour la surveillance des
 placements d’enfants
+
+AF
+
 I
-Loi du 8 octobre 1992 d’application de la législation
+
+CI
+
+AF
+
+AF
+I
+
 7
 
 Subventions – R
+
+32.4
 
 411.0.1
 
@@ -340,6 +344,7 @@ Subventions – R
 
 44.1
 
+Loi du 8 octobre 1992 d’application de la législation
 fédérale sur l’aide aux victimes d’infractions
 Art. 6 al. 1 et 2 : prise en charge des frais des
 institutions d’aide aux victimes d’infractions
@@ -375,8 +380,6 @@ Art. 36 al. 1 : subventions pour le préapprentissage et
 pour le perfectionnement professionnel
 Loi du 28 novembre 1990 sur les bourses et prêts de
 formation
-Art. 1 : bourses et prêts personnels pour les frais de
-formation
 
 616.11
 
@@ -396,7 +399,6 @@ I
 I
 AF
 
-CI
 8
 
 Subventions – R
@@ -413,15 +415,12 @@ Subventions – R
 
 482.43
 
-514.2
-
-616.11
-
+Art. 1 : bourses et prêts personnels pour les frais de
+formation
 Loi du 21 novembre 1997 sur la formation des adultes
 (LFAd)
 Art. 6 al. 1 et art. 7 al. 1 : subventions pour la
 formation des adultes
-AF
 Règlement du 10 septembre 1974 d’application de la
 législation
 fédérale
@@ -430,47 +429,55 @@ l’éducation
 physique et les sports dans les écoles
 Art. 10 al. 2 : participation de l’Etat aux frais du sport
 scolaire facultatif
-AF
 Loi du 24 mai 1991 sur les affaires culturelles
 Art. 6 al. 2 : subventions pour la construction ou
 l’acquisition de bâtiments à vocation interrégionale
 affectés à des manifestations culturelles
-AF
 Art. 8 al. 1 : subventions pour la promotion d’activités
 culturelles
-AF
 Art. 8 al. 1 : aides à la création
-CI
 Loi du 2 octobre 1991 sur les institutions culturelles
 de l’Etat
 Art. 4 al. 3 : participation de l’Etat au financement
 d’institutions culturelles fondées par des tiers
-AF
 Loi du 7 novembre 1991 sur la protection des biens
 culturels
 Art. 13 al. 1 et 2 : participation de l’Etat aux frais de
 conservation des biens culturels protégés
-I
 Art. 13 al. 1 et 2 : participation de l’Etat aux frais de
 restauration des biens culturels protégés
-AF
 Art. 33 let. d : participation de l’Etat au financement
 de l’aménagement et de la construction d’abris
 destinés aux biens culturels protégés
-I
 Art. 42 : subventions pour les fouilles archéologiques
 effectuées par des tiers
-AF
 Arrêté du 10 avril 1990 relatif à la conservation du
 patrimoine architectural alpestre
-Art. 8 : subventions de l’Etat pour les frais de
-conservation des chalets d’alpage protégés
+
+616.11
+CI
+
 AF
-Loi du 31 décembre 1913 sur la subvention des
+
+AF
+
+AF
+AF
+CI
+
+AF
+
+I
+AF
+
+I
+AF
 
 9
 
 Subventions – R
+
+514.2
 
 52.1
 741.1
@@ -480,55 +487,62 @@ Subventions – R
 
 780.1
 
-616.11
-
+Art. 8 : subventions de l’Etat pour les frais de
+conservation des chalets d’alpage protégés
+Loi du 31 décembre 1913 sur la subvention des
 exercices de tir
 Art. 1 : subventions pour les exercices de tir
-AF
 …
 …
 Loi du 26 novembre 1975 sur l’aménagement des eaux
 Art. 41 al. 1 : subventions pour les travaux
 d’aménagement et de réfection des cours d’eau
-I
-bis
-Art. 41 : subventions pour les travaux de
+Art. 41bis : subventions pour les travaux de
 conservation des cours d’eau
-I
 Loi du 9 juin 2000 sur l’énergie
 Art. 23 al. 2 : subventions pour les mesures permettant
 l’utilisation économe et rationnelle de l’énergie et le
 recours aux énergies renouvelables
-AF
 Art. 24 al. 1 et 2 : subventions pour la recherche et le
 développement en matière d’énergie
-AF
 Loi du 20 septembre 1994 sur les transports
 Art. 35 let. a : contributions financières pour les
 études nécessaires à l’élaboration des projets généraux
-et à la réalisation des investissements en matière de AF
+et à la réalisation des investissements en matière de
 transport
 Art. 36 : contributions financières pour les
 investissements des entreprises de transport assurant le
 trafic régional
-AF
 Art. 37 : contributions financières pour les
 investissements prévus par les communautés
 régionales de transports
-AF
 Art. 39 et art. 40 al. 1 : contributions financières pour
 les frais d’exploitation des entreprises de transport
 assurant le trafic régional
-I
 Art. 41 al. 1 : contributions financières pour les frais
 d’exploitation des entreprises de transport mandatées
 par une communauté régionale
+
+616.11
 AF
-Art. 42 al. 1 : contributions financières aux
-communautés tarifaires intercantonales
+
 AF
-Art. 43 al. 1 : contributions financières pour
-l’acquisition de véhicules spéciaux pour le transport
+
+I
+I
+
+AF
+AF
+
+AF
+
+AF
+
+AF
+
+I
+
+AF
 
 10
 
@@ -546,6 +560,10 @@ Subventions – R
 
 831.0.1
 
+Art. 42 al. 1 : contributions financières aux
+communautés tarifaires intercantonales
+Art. 43 al. 1 : contributions financières pour
+l’acquisition de véhicules spéciaux pour le transport
 de personnes handicapées
 Loi du 22 mai 1974 d’application de la loi fédérale du
 8 octobre 1971 sur la protection des eaux contre la
@@ -579,14 +597,12 @@ familiale à domicile
 Art. 15 al. 1 : subventions pour les soins et l’aide
 familiale à domicile
 Loi du 14 novembre 1991 sur l’aide sociale
-Art. 32 : subventions aux communes pour l’aide
-sociale des personnes domiciliées dans le canton
-Art. 32a let. a et b : subventions aux communes pour
-les mesures d’insertion sociale
 
 616.11
 AF
 
+AF
+
 I
 
 I
@@ -602,8 +618,6 @@ I
 
 I
 
-I
-I
 11
 
 Subventions – R
@@ -621,15 +635,14 @@ Subventions – R
 
 841.3.1
 
-842.1.1
-
-616.11
-
+Art. 32 : subventions aux communes pour l’aide
+sociale des personnes domiciliées dans le canton
+Art. 32a let. a et b : subventions aux communes pour
+les mesures d’insertion sociale
 Art. 32a let. d : subventions pour les frais des services
 sociaux spécialisés ayant reçu le mandat d’octroyer
 l’aide sociale à certains groupes de personnes
-I
-Art. 33 : aide sociale des personnes sans domicile dans CI
+Art. 33 : aide sociale des personnes sans domicile dans
 le canton
 Loi du 20 mai 1986 d’aide aux institutions
 spécialisées pour personnes handicapées ou
@@ -637,38 +650,50 @@ inadaptées
 Art. 7 al. 1 : contributions aux frais d’exploitation des
 institutions spécialisées pour personnes handicapées
 ou inadaptées et des familles d’accueil professionnelles
-AF
 Loi du 23 mars 2000 sur les établissements médicosociaux pour personnes âgées (LEMS)
 Art. 22 al. 1 : contributions pour les frais
 d’accompagnement dans les établissements médicosociaux
-CI
-Art. 27 al. 3 : aides financières pour les foyers de jour AF
+Art. 27 al. 3 : aides financières pour les foyers de jour
 ...
 Loi du 28 septembre 1995 sur les structures d’accueil
 de la petite enfance
 Art. 3 al. 3 : subventions pour la formation du
 personnel éducatif des structures d’accueil de la petite
 enfance
-I
 Loi du 26 septembre 1990 sur les allocations
 familiales
 Art. 24 al. 1 : allocations familiales en faveur des
-personnes sans activité lucrative de condition modeste CI
+personnes sans activité lucrative de condition modeste
 Loi du 6 juin 1991 sur les allocations de maternité
 Art. 16 : allocations de maternité en faveur des
 femmes dans une situation économique modeste
-CI
 Loi du 16 novembre 1965 sur les prestations
 complémentaires à l’assurance-vieillesse, survivants
 et invalidité
-Art. 15 al. 1 : contribution de l’Etat aux prestations
-complémentaires à l’assurance-vieillesse, survivants et
-invalidité
+
+616.11
+I
+I
+
+I
 CI
-Loi du 24 novembre 1995 d’application de la loi
+
+AF
+
+CI
+AF
+
+I
+
+CI
+
+CI
+
 12
 
 Subventions – R
+
+842.1.1
 
 842.2.4
 
@@ -681,118 +706,128 @@ Subventions – R
 
 900.3
 
-901.1
-
-616.11
-
+Art. 15 al. 1 : contribution de l’Etat aux prestations
+complémentaires à l’assurance-vieillesse, survivants et
+invalidité
+Loi du 24 novembre 1995 d’application de la loi
 fédérale sur l’assurance-maladie (LALAMal)
 Art. 10 al.1 : subventions pour la réduction des primes
 de l’assurance-maladie
-CI
 Loi du 18 novembre 1971 créant une assurance
 scolaire contre les accidents
 Art. 6 et art. 7 : part de l’Etat aux primes de
 l’assurance scolaire contre les accidents
-CI
 Loi du 13 novembre 1996 sur l’emploi et l’aide aux
 chômeurs (LEAC)
 Art. 22 al. 1 : subventions pour les mesures cantonales
 de réinsertion professionnelle des demandeurs
 d’emploi et des chômeurs
-AF
 …
 Loi du 26 septembre 1985 encourageant la
 construction de logements à caractère social
 Art. 5 al. 1 : aide complémentaire pour
 l’encouragement à la construction de logements à
 caractère social
-AF
 Loi du 3 octobre 1996 sur la promotion économique
 (LPEc)
 Art. 7 al. 1 et art. 11 : contributions financières pour la
 création, l’implantation et l’extension d’entreprises et
 pour l’innovation
-AF
 Art. 14 al. 1 : aide aux investissements propres à
 renforcer l’attractivité régionale
-AF
 Art. 16 : subventions aux associations de
 développement régional dans les régions de plaine
-AF
 Décret du 20 novembre 1997 relatif à
 l’encouragement de la réalisation de centres
 régionaux de création d’entreprises
 Art. 1 al. 1 : contributions de l’Etat pour la réalisation
 de centres régionaux de création d’entreprises
+
+616.11
+
+CI
+
+CI
+
+CI
+
 AF
+
+AF
+
+AF
+AF
+AF
+
+AF
+
+13
+
+Subventions – R
+
 Loi du 27 novembre 1998 d’application de la loi
 fédérale sur l’aide aux investissements dans les
 régions de montagne (LALIM)
 Art. 6 : aides en matière d’investissements dans les
 régions de montagne
-AF
-13
-
-Subventions – R
-
-616.11
-
 Art. 8 al. 1 : subventions aux associations de
-développement régional dans les régions de montagne AF
-910.4
-Décret du 27 mai 1994 portant création d’un Fonds
-rural cantonal
-Art. 4 let. a : prêts aux exploitations agricoles par le
-Fonds rural cantonal
-AF
-910.5
-Loi du 21 novembre 1997 sur la promotion des
-produits agricoles (LPPA)
-Art. 6 al. 1 let. c et d : aides financières pour les
-mesures de promotion des produits agricoles
-AF
-912.4.11 Arrêté du 20 septembre 1993 d’exécution de l’arrêté
-fédéral sur la viticulture
-Art. 17 al. 1 : aides financières pour la reconstitution
-des vignobles
-AF
-913.0.1
-Loi du 16 mai 1961 sur l’amélioration des espèces
-bovine, chevaline et du menu bétail
-Art. 12 al. 1 : subsides et primes pour l’élevage
-AF
-Art. 12 al. 2 : mesures de soutien au marché de bétail
-d’élevage et de boucherie
-AF
-913.5.5
-Loi du 17 novembre 1992 instituant des contributions
-à l’estivage
-Art. 1 al. 1 : contributions à l’estivage du bétail
-AF
+développement régional dans les régions de montagne
+910.1
+Loi du 3 octobre 2006 sur l’agriculture (LAgri)
+Art. 16ss : Fonds rural
+Art. 23ss : promotion et développement économique
+Art. 30ss : contributions d’estivage
+Art. 35ss : méthodes et techniques culturales
+Art. 39 : aide aux exploitations paysannes en difficulté
+910.11
+Règlement du 27 mars 2007 sur l’agriculture (RAgri)
+Art. 5 : Allégement du marché
 914.10.6 Loi du 22 mai 1997 d’application de la législation
 fédérale sur l’élimination des déchets animaux
 Art. 14 al. 1 : participation de l’Etat aux frais
 d’infrastructure, d’exploitation et d’élimination des
 déchets animaux
-I
 914.20.1 Loi du 13 février 2003 sur l’assurance des animaux de
 rente (LAAR)
 Art. 21 al. 2 : contribution de l’Etat aux frais de lutte
 contre les épizooties et aux indemnités versées ainsi
 qu’aux frais administratifs de Sanima
+917.1
+Loi du 30 mai 1990 sur les améliorations foncières
+Art. 179 al. 1 : subventions ordinaires pour les
+améliorations foncières librement décidées
+Art. 179 al. 1 : subventions ordinaires pour les
+améliorations foncières imposées
+Art. 179 al. 1 : subventions pour les ouvrages servant
+au stockage des engrais de ferme
+Art. 188 : subventions par le Fonds des améliorations
+foncières
+
+616.11
+
+901.1
+
+AF
+AF
+AF
+AF
+AF
+AF
+AF
+AF
+
 I
-915.5
-Décret du 30 juillet 1935 concernant la création d’une
-caisse cantonale d’amortissement de la dette agricole
-Art. 3 al. 2 : versements de l’Etat à la Caisse
-autonome d’amortissement de la dette agricole
+
+I
+
+AF
+I
+I
 AF
 
 14
 
 Subventions – R
-
-917.1
 
 921.1
 
@@ -800,53 +835,40 @@ Subventions – R
 
 951.1
 
-616.11
-
-Loi du 30 mai 1990 sur les améliorations foncières
-Art. 179 al. 1 : subventions ordinaires pour les
-améliorations foncières librement décidées
-AF
-Art. 179 al. 1 : subventions ordinaires pour les
-améliorations foncières imposées
-I
-Art. 179 al. 1 : subventions pour les ouvrages servant
-au stockage des engrais de ferme
-I
-Art. 188 : subventions par le Fonds des améliorations
-foncières
-AF
 Loi du 2 mars 1999 sur les forêts et la protection
 contre les catastrophes naturelles (LFCN)
 Art. 64 al. 1 : subventions pour les mesures de
 protection contre les catastrophes naturelles, pour les
 mesures de prévention et réparation des dégâts aux
-forêts, ainsi que pour les mesures sylvicoles prescrites I
+forêts, ainsi que pour les mesures sylvicoles prescrites
 Art. 64 al. 1 : subventions pour les mesures librement
 décidées de gestion des forêts
-AF
 Art. 64 al. 2 : subventions pour la gestion des forêts
 publiques, la promotion du bois, la vulgarisation et les
 améliorations forestières
-AF
 Loi du 15 mai 1979 sur la pêche
 Art. 41 let. d : mesures financières en vue
 d’encourager l’écoulement du poisson indigène
-AF
 Loi du 20 septembre 1990 sur le tourisme
 Art. 21 let. a : participation annuelle de l’Etat aux
-ressources de l’Union fribourgeoise du tourisme I
+ressources de l’Union fribourgeoise du tourisme
 (UFT)
 Art. 23 al. 1 : contributions annuelles aux associations
 touristiques régionales
-AF
 Art. 40 al. 1 let. a et al. 2 : subventions par le Fonds
 d’équipement touristique
-AF
-
-15
-
-Subventions – R
 
 616.11
 
-16
+I
+AF
+
+AF
+
+AF
+
+I
+AF
+AF
+
+15
