@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "351.5"
 title: "Ergänzungsleistungsgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/73773/de"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/73774/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14601"
 format: "pdf"
 ---
@@ -126,68 +126,78 @@ Anspruch und Höhe der Ergänzungsleistungen.
 Sie eröffnet die Verfügung:
 a) dem Gesuchsteller;
 b) der Gemeindezweigstelle.
-c) Rückerstattung 22
-Art. 12. 23
-1 Die in den letzten fünf Jahren an Alleinstehende oder an Ehepaare
+b bis) Einsprache
+Art. 11bis.22
+1 Gegen Verfügungen der Sozialversicherungsanstalt kann innert dreissig
+Tagen Einsprache erhoben werden.
+c) Rückerstattung 23
+Art. 12. 24
+1
+Die in den letzten fünf Jahren an Alleinstehende oder an Ehepaare
 ausgerichteten ausserordentlichen Ergänzungsleistungen werden aus dem
 Nachlass des Bezügers zurückerstattet, soweit der Nachlass nach Abzug der
 Todesfallkosten den halben Betrag des für Alleinstehende und für Ehepaare
 massgebenden Reinvermögens nach Art. 5 lit. b dieses Gesetzes übersteigt.
 d) ergänzendes Recht
-Art. 13.
-1
-Sachgemäss angewendet werden die Bestimmungen der
-Bundesgesetzgebung über:
-a) Auszahlung der Renten der eidgenössischen Alters- und
-Hinterlassenenversicherung24;
 
-b) Gewährleistung zweckgemässer Verwendung der Renten25;
+Art. 13.25
+1 Soweit dieses Gesetz keine Regelung enthält, werden die Bestimmungen der
+Bundesgesetzgebung über die Ergänzungsleistungen26 und über den
+Allgemeinen Teil des Sozialversicherungsrechts27 sachgemäss angewendet,
+insbesondere für:
+a) Auszahlung der Geldleistungen 28 und Vergütungszinsen 29;
+b) Gewährleistung zweckgemässer Verwendung der Leistungen 30 sowie
+Verrechnung31;
 c) Rückforderung und Erlass der Rückerstattung unrechtmässig bezogener
-Renten der eidgenössischen Alters- und Hinterlassenenversicherung26.
-
+Leistungen 32;
+d) Berechnung und Stillstand sowie Wiederherstellung der Fristen 33;
+e) Kosten und Parteientschädigung 34;
+f) Amts- und Verwaltungshilfe 35.
 Auskunftspflicht
 Art. 14.
 1
 Gesuchsteller und Bezüger erteilen über die massgebenden Verhältnisse
 wahrheitsgetreu und vollständig Auskunft und reichen nötigenfalls
 Unterlagen ein.
-2
-Sie ermächtigen nötigenfalls Amtsstellen, Banken, Versicherungen, Ärzte,
+2 Sie ermächtigen nötigenfalls Amtsstellen, Banken, Versicherungen, Ärzte,
 Arbeitgeber und Stellen, von denen sie betreut werden, Auskünfte zu erteilen.
-3 Verwaltungs- und Rechtspflegebehörden erteilen den Gemeindezweigstellen
+3
+Verwaltungs- und Rechtspflegebehörden erteilen den Gemeindezweigstellen
 und der Sozialversicherungsanstalt des Kantons St.Gallen die erforderlichen
 Auskünfte und reichen die erforderlichen Unterlagen ein, ohne Kosten zu
-erheben.27
+erheben.36
 Meldepflicht
 Art. 15.
 1
 Der Bezüger meldet der Gemeindezweigstelle oder der
 Sozialversicherungsanstalt des Kantons St.Gallen Tatsachen, die Anspruch
-oder Berechnung verändern.28
-2 Die Gemeindezweigstelle leitet die Mitteilung und eigene Wahrnehmungen
-an die Sozialversicherungsanstalt des Kantons St.Gallen.29
+oder Berechnung verändern.37
+2
+Die Gemeindezweigstelle leitet die Mitteilung und eigene Wahrnehmungen
+an die Sozialversicherungsanstalt des Kantons St.Gallen.38
 3
 Die Sozialversicherungsanstalt des Kantons St.Gallen meldet der
 kantonalen Steuerverwaltung jährlich die Bezüger von ausserordentlichen
-Ergänzungsleistungen.30
+Ergänzungsleistungen.39
 
 IV. Finanzierung
 Grundsatz
-Art. 16.31
-1 Ergänzungsleistungen nach diesem Gesetz, die nicht durch Beiträge des
+Art. 16.40
+1
+Ergänzungsleistungen nach diesem Gesetz, die nicht durch Beiträge des
 Bundes gedeckt werden, tragen der Staat und die politischen Gemeinden je
 zur Hälfte.
-2
-Die politische Gemeinde trägt die Verwaltungskosten der
+2 Die politische Gemeinde trägt die Verwaltungskosten der
 Gemeindezweigstelle, der Staat die übrigen Verwaltungskosten.
 Anteil
 a) Staat
-Art. 17. 32
+Art. 17. 41
 1
 
 b) politische Gemeinde
 Art. 18.
-1 Der Anteil der politischen Gemeinde wird nach der Einwohnerzahl am Ende
+1
+Der Anteil der politischen Gemeinde wird nach der Einwohnerzahl am Ende
 des Vorjahrs ermittelt.
 2
 Grundlage bildet die eidgenössische Statistik des jährlichen
@@ -196,12 +206,13 @@ Bevölkerungsstandes.
 V. Schlussbestimmungen
 Änderung bisherigen Rechts
 a) Fürsorgegesetz
-Art. 19. 33
+Art. 19. 42
 1
 
 a) G über die Verwaltungsrechtspflege
 Art. 20.
-Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 34 wird wie
+
+Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 43 wird wie
 folgt geändert:
 
 Art. 42 lit. a bis.
@@ -212,19 +223,16 @@ abis)Verfügungen der Ausgleichskasse des Kantons St.Gallen
 über Ergänzungsleistungen;
 Aufhebung bisherigen Rechts
 Art. 21.
-
 1
-
 Das Gesetz über Ergänzungsleistungen zur eidgenössischen Alters-,
-Hinterlassenen- und Invalidenversicherung vom 20. März 196635 wird
+Hinterlassenen- und Invalidenversicherung vom 20. März 196644 wird
 aufgehoben.
-
 Übergangsbestimmung
 Art. 22.
 1 Die Anrechnung der Krankheitskosten, die vor Vollzugsbeginn dieses
 Gesetzes in Rechnung gestellt wurden, richtet sich nach dem Gesetz über
 Ergänzungsleistungen zur eidgenössischen Alters-, Hinterlassenen- und
-Invalidenversicherung vom 20. März 196636.
+Invalidenversicherung vom 20. März 196645.
 Vollzugsbeginn
 Art. 23.
 1
@@ -234,20 +242,20 @@ Finanzreferendum
 Art. 24.
 1
 Dieses Gesetz untersteht nach Art. 6 des Gesetzes über Referendum und
-Initiative37 dem obligatorischen Finanzreferendum.
+Initiative46 dem obligatorischen Finanzreferendum.
 
 Schlussbestimmungen des II. Nachtragsgesetzes vom 6. November
-199738
+199747
 II.
 Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 3. Juli
-1911/22. Juni 194239 wird wie folgt geändert:
+1911/22. Juni 194248 wird wie folgt geändert:
 
 Art. 77 zweiter Satz.
 1 Er dient zur Finanzierung des Anteils des Staates an die
 Ergänzungsleistungen zur eidgenössischen Alters-,
 Hinterlassenen- und Invalidenversicherung.
 
-Schlussbestimmungen des III. Nachtragsgesetzes vom 14. Januar 199940
+Schlussbestimmungen des III. Nachtragsgesetzes vom 14. Januar 199949
 II.
 
 Im ganzen Text wird «Regierungsrat» unter Anpassung an den Text durch
@@ -259,7 +267,7 @@ a) nach Vollzugsbeginn dieses Nachtragsgesetzes verfügt werden;
 b) rückwirkend auf einen vor Vollzugsbeginn liegenden Zeitpunkt
 auszurichten sind.
 
-Schlussbestimmung des IV. Nachtrags vom 26. September 200441
+Schlussbestimmung des IV. Nachtrags vom 26. September 200450
 II.
 Ausländischen Bezügern von ausserordentlichen Ergänzungsleistungen,
 welche die Voraussetzung nach Art. 5bis dieses Erlasses nicht erfüllen,
@@ -275,8 +283,9 @@ Invalidenversicherung vom 13. Januar 1994, nGS 29-84 (sGS 350.1); II. NG
 vom 6. November 1997, nGS 32-94; Art. 47 SHG vom 27. September 1998,
 nGS 33-104 (sGS 381.1); III. NG vom 14. Januar 1999, nGS 34-29; IV.
 Nachtrag vom 26. September 2004, nGS 39-114; Abschnitt II des II.
-Nachtrags zum StG vom 24. September 2006, nGS 41-85 (sGS 811.1).
-
+Nachtrags zum StG vom 24. September 2006, nGS 41-85 (sGS 811.1);
+Abschnitt II Ziff. 10 des V. Nachtrags zur VRP vom 23. Januar 2007, nGS
+42-55 (sGS 951.1).
 2 ABl 1991, 305.
 3 Ergänzungsleistungen zur Alters-, Hinterlassenen- und
 Invalidenversicherung, SR 831.3.
@@ -305,32 +314,60 @@ Hinterlassenen- und Invalidenversicherung, sGS 350.1.
 Hinterlassenen- und Invalidenversicherung, sGS 350.1.
 21 Geändert durch EG zur Bundesgesetzgebung über die Alters-,
 Hinterlassenen- und Invalidenversicherung, sGS 350.1.
-22 Fassung gemäss III. NG.
+22 Eingefügt durch V. Nachtrag zum VRP.
 23 Fassung gemäss III. NG.
-24 Art. 44 des BG über die Alters- und Hinterlassenenversicherung vom 20.
-Dezember 1946, SR 831.10; Art. 71 ff. der eidgV über die Alters- und
-Hinterlassenenversicherung vom 31. Oktober 1947, SR 831.101.
-25 Art. 45 des BG über Ergänzungsleistungen zur Alters-, Hinterlassenenund Invalidenversicherung vom 19. März 1965, SR 831.10; Art. 76 der eidgV
-über die Alters- und Hinterlassenenversicherung vom 31. Oktober 1947, SR
-831.101.
-26 Art. 47 des BG über Ergänzungsleistungen zur Alters-, Hinterlassenenund Invalidenversicherung vom 19. März 1965, SR 831.10; Art. 78 ff. der
-eidgV über die Alters- und Hinterlassenenversicherung vom 31. Oktober
-1947, SR 831.101.
-27 Geändert durch EG zur Bundesgesetzgebung über die Alters-,
+24 Fassung gemäss III. NG.
+25 Geändert durch V. Nachtrag zum VRP.
+26 Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenenund Invalidenversicherung, SR 831.30. Verordnung über die
+Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung,
+SR 831.301.
+27 SR 830.1.
+28 Art. 19 des BG über den Allgemeinen Teil des Sozialversicherungsrechts
+vom 6. Oktober 2000, SR 830.1.
+29 Art. 26 Abs. 2 des BG über den Allgemeinen Teil des
+Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1.
+30 Art. 20 des BG über den Allgemeinen Teil des Sozialversicherungsrechts
+vom 6. Oktober 2000, SR 830.1.
+31 Art. 27 der Verordnung über die Ergänzungsleistungen zur Alters-,
+Hinterlassenen- und Invalidenversicherung, SR 831.301.
+32 Art. 25 des BG über den Allgemeinen Teil des Sozialversicherungsrechts
+vom 6. Oktober 2000, SR 830.1; Art. 2 bis 5 der eidgV über den Allgemeinen
+Teil des Sozialversicherungsrechts vom 11. September 2002, SR 830.11.
+33 Art. 38 ff. des BG über den Allgemeinen Teil des
+Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1.
+34 Art. 52 Abs. 3 und Art. 61 Bst. a und g des BG über den Allgemeinen
+Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1.
+35 Art. 32 des BG über den Allgemeinen Teil des Sozialversicherungsrechts
+vom 6. Oktober 2000, SR 830.1.
+36 Geändert durch EG zur Bundesgesetzgebung über die Alters-,
 Hinterlassenen- und Invalidenversicherung, sGS 350.1.
-28 Geändert durch EG zur Bundesgesetzgebung über die Alters-,
+37 Geändert durch EG zur Bundesgesetzgebung über die Alters-,
 Hinterlassenen- und Invalidenversicherung, sGS 350.1.
-29 Geändert durch EG zur Bundesgesetzgebung über die Alters-,
+38 Geändert durch EG zur Bundesgesetzgebung über die Alters-,
 Hinterlassenen- und Invalidenversicherung, sGS 350.1.
-30 Eingefügt durch III. NG.
-31 Geändert durch II. Nachtrag zum StG.
-32 Aufgehoben durch II. NG.
-33 Überholt durch SHG, sGS 381.1.
-34 sGS 951.1.
-35 nGS 23-24 (sGS 351.5).
-36 nGS 23-24 (sGS 351.5).
-37 sGS 125.1.
-38 nGS 32-94.
-39 sGS 911.1.
-40 nGS 34-29.
-41 nGS 39-114.
+
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+
+Eingefügt durch III. NG.
+Geändert durch II. Nachtrag zum StG.
+Aufgehoben durch II. NG.
+Überholt durch SHG, sGS 381.1.
+sGS 951.1.
+nGS 23-24 (sGS 351.5).
+nGS 23-24 (sGS 351.5).
+sGS 125.1.
+nGS 32-94.
+sGS 911.1.
+nGS 34-29.
+nGS 39-114.
