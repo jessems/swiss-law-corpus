@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.01"
 title: "Règlement d'application de la loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2006-03-23"
-source: "https://www.lexfind.ch/tolv/176265/fr"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/176266/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31498"
 format: "pdf"
 ---
@@ -431,7 +431,9 @@ d) sur les voies mesurant au moins 12 m de largeur entre alignement, de petits b
 3° leurs longueurs cumulées en projection au sol ne dépassent pas le tiers (1/3) de celle de la façade multipliée par le nombre d'étages,
 4° ne se trouvent à moins de 0,50 m de l'alignement du trottoir,
 5° ne s'approchent à moins de 1,80 m de l'axe d'une voie ferrée.
+
 2 a) La longueur totale des balcons, calculée selon la lettre d, chiffre 3, peut être disposée librement sur la façade;
+
 b) les bow-windows peuvent être groupés horizontalement par 2 au plus;
 c) la longueur totale des autres avant-corps de la façade, calculée selon la lettre d, 3°, peut, sur préavis favorable de la commission d'architecture, être disposée librement sur la
 façade.(46)
@@ -447,10 +449,9 @@ Art. 27 Sur toiture
 que celles-ci soient contenues à l'intérieur des pentes de 35°.
 3 Le département peut également accorder des dérogations en vue de faciliter la pose d'installations de captage de l'énergie solaire.(8)
 4 Restent réservées les dispositions applicables aux cheminées (art. 109).(8)
-
 Art. 28 Distances sur angles
-1 Pour calculer, sur les angles, les distances entre constructions et limites de propriété ou entre 2 bâtiments, on raccorde par des courbes tangentes la limite des distances nécessaires à chaque
 
+1 Pour calculer, sur les angles, les distances entre constructions et limites de propriété ou entre 2 bâtiments, on raccorde par des courbes tangentes la limite des distances nécessaires à chaque
 façade (voir croquis n° IX).
 2 Des dérogations à ce principe (vues droites croisées) peuvent être accordées, sur préavis de la commission d'architecture, dans les première, deuxième et troisième zones, si elles sont
 nécessaires à la construction de maisons d'angle dans les groupes de maisons en voie d'achèvement.
@@ -478,8 +479,8 @@ Art. 32 Plaque de contrôle
 
 2 La plaque de contrôle doit être apposée sur le chantier dès son ouverture et jusqu'à l'achèvement des travaux, de manière à être nettement visible de la voie publique ou de l'accès principal au
 chantier.
-
 3 La plaque de contrôle doit être restituée à l'achèvement des travaux, soit lors de la délivrance du permis d'habiter, d'occuper ou d'exploiter.
+
 4 Si les travaux n'ont pas été entrepris, la plaque de contrôle doit être restituée au plus tard à l'échéance du délai de validité de l'autorisation.
 
 5 L'obligation de faire apposer la plaque de contrôle de manière adéquate, de la restitution, de même que celle d'en prévenir ou d'en empêcher tout usage abusif, incombent au requérant.
@@ -643,10 +644,9 @@ de l'escalier le plus proche aboutissant à l'extérieur.(74)
 3 La pente d'un escalier ne peut excéder 35°.(74)
 
 4 Les escaliers doivent être munis d'une main courante. Les escaliers de plus de 2 m de large doivent être munis de 2 mains courantes. Ceux de plus de 3 m de large doivent en outre être
+
 pourvus, sur demande du département, d'une main courante en leur milieu.(74)
-
 5 Les cages d'escaliers doivent être aérées sur l'extérieur de la construction.(74)
-
 6 Par analogie, les dispositions de l'article 50 relatives à la hauteur des garde-corps s'appliquent aux mains courantes.(74)
 
 7 Les escaliers d'une largeur de 70 cm et avec une pente de 45° maximum peuvent être exceptionnellement admis pour l'accès à des locaux considérés comme secondaires, tels que grenier ou
@@ -709,12 +709,10 @@ mode de collecte des déchets choisi par la commune. Les communes établissent d
 3 Les locaux ainsi que leurs gaines de ventilation doivent avoir une résistance au feu F60 avec porte T30 à fermeture automatique.
 
 4 Les locaux doivent être facilement accessibles et exempts de toute marche ou autres obstacles pouvant gêner la manœuvre des conteneurs. En particulier, toutes les portes situées sur le
-
 passage des conteneurs entre le local et la voie publique doivent avoir 1 m de passage libre au moins et les couloirs 1,20 m.
+
 5 Sur préavis de la commune, le département peut exiger un emplacement extérieur pour la levée des conteneurs. Les emplacements extérieurs sont aménagés en étroite concertation avec les
-
 services de voirie communaux, de manière par exemple à ce que les conteneurs ne soient pas exposés aux intempéries et ne soient pas trop visibles depuis le domaine public.
-
 Art. 62A(86) Emplacements extérieurs pour le tri sélectif en cas de transformation ou de réalisation d'ensembles
 Dans les cas de transformation d'un immeuble non doté d'un local à conteneurs ou lors d'un projet prévoyant la réalisation de plusieurs immeubles ou villas, le département peut exiger, sur
 préavis de la commune et conformément à ses directives établies en accord avec le département de l'intérieur, de l'agriculture et de l'environnement, un emplacement extérieur équipé des
@@ -722,7 +720,6 @@ installations permettant le tri sélectif des déchets. Les emplacements extéri
 les installations ne soient pas exposées aux intempéries et ne soient pas trop visibles depuis le domaine public.
 
 Section 5 Distribution d'eau
-
 Art. 63(17) Distribution de l'eau potable
 1 L'eau de boisson doit être distribuée dans tous les W.-C., salles d'eau, cuisines.
 
@@ -815,10 +812,10 @@ l'organisation et l'intervention des sapeurs-pompiers, du 25 juillet 1990.
 Art. 97(74)
 
 Art. 98(74) Accès au sous-sol
+
 1 Les plans des caves, des étages en sous-sol et de leurs accès, de même que les plans des installations des Services industriels de Genève, doivent être déposés dans un coffret à porte
 
 métallique munie d'une serrure à cylindre normalisée agréée par les Services industriels, situé à proximité immédiate de l'entrée principale de l'immeuble avec inscription « Feu ». Le coffret doit
-
 également contenir les clefs d'un type autre que le type « Services industriels », dûment étiquetées, des accès aux étages en sous-sol, aux caves et aux combles.
 2 Le présent article n'est pas applicable aux villas.
 [Art. 99, 100, 101, 102, 103](74)
@@ -883,7 +880,6 @@ Art. 115 Vides d'étages
 2 Cette hauteur peut être réduite pour les dégagements et les locaux sanitaires.(11)
 
 3 S'agissant des locaux de travail en sous-sol, les vides d'étage doivent respecter ceux visés dans les dispositions citées à l'alinéa 1. Toutefois, dans des cas exceptionnels, le département peut
-
 autoriser pour des locaux existants des vides d'étage de 2,20 m. Demeurent réservées les dispositions en matière de législation sur le travail.(88)
 
 Art. 116(17) Locaux à ventiler
@@ -895,7 +891,6 @@ Art. 116A(74) Conception des ventilations
 
 a) assurer une bonne circulation d'air et avoir une section utile de 1,5 dm2 au moins;
 b) être pourvues au départ d'une grille dont la surface utile ne doit pas être inférieure à la section de la gaine.
-
 2 La ventilation directe sur les courettes est interdite.
 
 Art. 117(17) Ventilation naturelle
@@ -923,6 +918,7 @@ une porte.
 Art. 123 Logements en sous-sol
 Lors de toutes transformations qui permettent la création d'un nouvel appartement, les logements existant en sous-sol doivent être supprimés.
 Art. 124(46) Hauteur
+
 Les locaux existants ayant moins de 2,20 m de hauteur (vide d'étage) sur la moitié ou plus de leur surface ne peuvent en aucun cas être utilisés pour l'habitation.
 
 Section 14 Eclairage
@@ -1023,8 +1019,8 @@ l'organisation et l'intervention des sapeurs-pompiers, du 25 juillet 1990, incom
 
 Art. 158(74) Application
 Les établissements actuellement en possession d'une autorisation d'exploiter peuvent être soumis en tout ou partie aux dispositions de la présente section ainsi qu'à celles des prescriptions de
-l'Association s'ils changent de propriétaire, de locataire ou d'exploitant, s'ils subissent des transformations importantes ou, enfin, si le département le juge nécessaire.
 
+l'Association s'ils changent de propriétaire, de locataire ou d'exploitant, s'ils subissent des transformations importantes ou, enfin, si le département le juge nécessaire.
 [Art. 159, 160, 161, 162, 163, 164, 165, 166, 167](74)
 Art. 168 Eclairage
 1 L'éclairage général d'une salle de spectacle doit pouvoir être commandé de 2 points différents, dont l'un au moins doit se trouver dans la salle ou dans ses abords immédiats mais en dehors de
@@ -1116,11 +1112,11 @@ b) les voies d'accès doivent avoir des dimensions permettant l'attente d'un nom
 colonnes de distribution mais ne peut être inférieur à 5;
 c) le nombre minimum de places d'attente est augmenté de 15 au moins, s'il est adjoint à la station une installation de lavage automatique;
 d) si des places de stationnement existant sur le domaine public sont supprimées du fait de la construction de la station, elles doivent être remplacées sur le domaine privé pour l'usage
+
 public.
-
 2 Le département peut déroger à la présente disposition s'il ne s'agit pas d'une route appartenant à l'une des catégories mentionnées aux articles 213 à 215 et pour autant que la dérogation
-
 soit compatible avec les exigences de la circulation.
+
 Art. 213 Routes nationales
 1 La loi fédérale sur les routes nationales, du 8 mars 1960, et ses dispositions d'application demeurent réservées en ce qui concerne la construction et la transformation d'une station sise le long
 d'une route nationale.
@@ -1180,7 +1176,6 @@ Art. 217 Généralités
 Champ d'application
 
 1 Le présent règlement s'applique à tout emplacement affecté durant toute l'année, ou une partie de l'année seulement, à l'installation, à titre d'habitation temporaire, de tentes, caravanes et
-
 véhicules assimilés.
 2 Une installation de campement, particulièrement une caravane, laissée à demeure sur un terrain, lors même qu'elle ne serait pas occupée de manière continue, peut être considérée, selon les
 cas, comme habitation.
@@ -1191,8 +1186,8 @@ Art. 219 Occupation du terrain
 1 Le taux d'occupation maximum d'un camp est de 33 personnes pour 1000 m2 de terrain utilisable (chemins et installations sanitaires compris).
 
 2 On compte en moyenne 3 personnes par installation, ce qui détermine donc une surface de 90 m2 par installation.
-Art. 220 Accès
 
+Art. 220 Accès
 1 L'accès au camp doit être prévu de manière à faciliter le passage des automobiles et des caravanes.
 Limites
 
@@ -1306,9 +1301,9 @@ c) qu'elles soient inscrites dans un gabarit limité par une ligne faisant un an
 Section 4 Quatrième zone
 Art. 238 Gabarits de hauteur
 Tant sur rue que sur cour, les constructions ne doivent pas dépasser les gabarits figurés au croquis n° III (voir également : modes de calcul, articles 20 à 31).
+
 Art. 239(39) Profondeur des constructions
 La profondeur des constructions autorisées en limite de propriété, selon les dispositions de l'article 33, alinéa 1, de la loi, est mesurée selon les indications du croquis n° VI.
-
 Art. 240 Constructions en limite de propriété
 1 Ne peuvent être édifiés à la limite de 2 propriétés privées en dérogation aux dispositions sur les distances entre bâtiments que :
 a) des murs en attente dans les conditions particulières fixées par la loi;
@@ -1397,12 +1392,13 @@ dérogation ne peut être accordée en limite de propriété, sauf s'il s'agit d
 
 Chapitre VIII Emoluments
 Art. 254 Principe
-
 1 Le département perçoit lors de la constitution des dossiers et pour toute autorisation qu'il délivre en application de la loi et de ses règlements d'application, les émoluments calculés selon les
+
 dispositions du présent chapitre.
 Exonération
 
 2 Exceptionnellement, l'émolument peut être réduit jusqu'à 50% pour des projets d'intérêt général, en particulier lorsque ceux-ci sont présentés par la Confédération, le canton ou les
+
 communes, ou par des établissements publics qui en dépendent, ainsi que pour les projets de constructions de logements subventionnés par les pouvoirs publics.
 3 Sont notamment considérés d'intérêt général, les écoles, les garderies d'enfants, les églises, les cliniques, les hôpitaux, les centres sportifs et les installations techniques des services publics.
 Art. 255(39) Perception
@@ -1410,12 +1406,14 @@ Le département notifie également un bordereau relatif à l'émolument administ
 Art. 256 Saillies sur voie publique
 Les saillies sur le domaine public font l'objet de redevances prévues par les lois sur le domaine public, les routes et les cours d'eau.
 Art. 257 Base du tarif
+
 1 Pour les réponses aux demandes préalables, les autorisations de construire et les autorisations d'occuper des maisons destinées à l'habitation, au commerce ou à l'industrie, l'émolument est
 fixe ou proportionnel à la surface de plancher utile dont l'édification est projetée; l'émolument de base est calculé par unité de surface de 10 m2; il est indivisible.
-
 2 Pour les autorisations de construire et la mise en service de dépôts de liquides inflammables, l'émolument est fixe ou proportionnel à la contenance des réservoirs dont l'édification est
+
 projetée; l'émolument de base est calculé par unité de volume de 1000 litres; il est indivisible.
 3 Dans tous les autres cas, l'émolument est fixe.
+
 Art. 258 Mode de calcul
 1 La surface des planchers utile prise en compte pour le calcul de l'émolument est égale au produit de l'aire de projection au sol du bâtiment qui fait l'objet de l'autorisation par le nombre
 
@@ -1430,107 +1428,103 @@ Le tarif des émoluments est le suivant :
 1 Emoluments d'enregistrement de dossier :
 
 Demande préalable Demande définitive Demande démolition
-A. Immeubles d'habitation, com-merciaux, bâtiments industriels
+A. Immeubles d'habitation, commerciaux, bâtiments industriels
 
-100 F
+110 F
 
-200 F
+220 F
 
-100 F
+110 F
 
 Demande complémentaire
 
-50 F
+55 F
 
-100 F
+110 F
 
-50 F
+55 F
 
 B. Villas et habitations rurales
 
-50 F
+55 F
 
-100 F
+110 F
 
-50 F
+55 F
 
 Demande complémentaire
 C. Autres requêtes
 Demande complémentaire
 
-50 F
+55 F
 
-50 F
+55 F
 
-50 F
+55 F
 
-50 F
+55 F
 
-50 F
+55 F
 
-50 F
+55 F
 
-50 F
+55 F
 
-50 F
+55 F
 
-50 F
+55 F
 
-Aucune demande d'autorisation n'est enregistrée tant que l'émolument y relatif n'a pas été acquitté.(15)
+Aucune demande d'autorisation n'est enregistrée tant que l'émolument y relatif n'a pas été acquitté.(93)
 2 Emoluments d'autorisation :
 
 I. Maisons destinées à l'habitation, au commerce ou à l'industrie
 A. Demandes préalables :
-Objet
-
 Par unité
 
 Min.
 
-Fixe
-
 1. Immeubles d'habitation, villas, habitations rurales
 
-1,50 F
+Objet
 
-500 F
+1,70 F
 
+550 F
+
+Fixe
 —
 
 2. Bâtiments industriels
 
-1,50 F
-
-1000 F
-
-—
-
-3 F 2000 F (23)
+1,70 F 1 100 F
 
 —
 
 3. Bâtiments commerciaux
-4. Constructions basses, garages, entrepôts, constructions agricoles
 
-0,70 F
-
-300 F
+3,30 F 2 200 F
 
 —
+
+4. Constructions basses, garages, entrepôts, constructions agricoles
+
+0,80 F
+
+—
+
+330 F
 
 5. Constructions de peu d'importance
 
 —
 
-—
-
-100 F
+— 110 F
 
 6. Autres autorisations
 
 —
 
-— 100 F(23)
+— 110 F
 
 B. Demandes définitives :
 Objet
@@ -1542,65 +1536,69 @@ Min.
 
 Fixe
 
-10 F 1000 F
+11 F 1 100 F
 
 —
 
-8F
-
-500 F
-
-—
-
-- jusqu'à 25 unités
-
-8F
-
-200 F
-
-—
-
-- au-delà de 25 unités
-
-12 F 1000 F — (23)
-
-- surtaxe en zone de développement :
+– surtaxe en zone de développement :
 1.1 Immeubles d'habitation
+
+8,80 F
+
+550 F
+
+—
+
+– jusqu'à 25 unités
+
+8,80 F
+
+220 F
+
+—
+
+– au-delà de 25 unités
+
+13,20 F 1 100 F
+
+—
+
+6,60 F 1 650 F
+
+—
+
+4,40 F
+
+220 F
+
+—
+
+22 F 4 400 F
+
+—
+
+11 F 1 100 F
+
+—
+
 1.2 Villas
 
 2. Bâtiments industriels
-
-6 F 1500 F
-
-—
-
-200 F
-
-—
-
-20 F 4000 F
-
-—
-
-- surtaxe en zone de développement
+– surtaxe en zone de développement
 3. Bâtiments commerciaux
-- surtaxe en zone de développement
-
-4F
-
-10 F 1000 F — (23)
-
+– surtaxe en zone de développement
 4. Constructions basses, garages, entrepôts, constructions agricoles
+– surtaxe en zone de développement
 
-5F
+5,50 F
 
-300 F
+330 F
 
 —
 
-4F
+4,40 F
 
-100 F
+110 F
 
 —
 
@@ -1608,9 +1606,7 @@ Fixe
 
 —
 
-—
-
-100 F
+— 110 F
 
 6. Clôtures, murs de clôture, portails
 
@@ -1618,9 +1614,25 @@ Fixe
 
 —
 
-50 F
+55 F
 
-- surtaxe en zone de développement
+3,30 F
+
+110 F
+
+—
+
+11 F
+
+110 F
+
+—
+
+0,60 F
+
+110 F
+
+—
 
 7. Parc de stationnement à ciel ouvert
 8. Piscines
@@ -1629,19 +1641,13 @@ Fixe
 11. Transformations
 12. Autres autorisations
 
-3F
-
-100 F
-
 —
 
-100 F
+— 110 F
 
-—
+11 F
 
-0,50 F
-
-100 F
+110 F
 
 —
 
@@ -1649,50 +1655,34 @@ Fixe
 
 —
 
-100 F
-
-10 F
-
-100 F
-
-—
-
-—
-
-—
-
-50 F
-
-10 F
+55 F
 
 En cas de constructions mixtes (commerce, logements), le tarif utilisé est celui de la partie la plus importante.
 C. Demandes de démolition :
 Objet
+1. Immeubles d'habitation jusqu'à 4 logements
+– plus de 4 logements
 
 Par unité Min. Fixe
+—
 
-1. Immeubles d'habitation jusqu'à 4 logements
-- plus de 4 logements
+— 110 F
 
 —
 
-— 100 F
-
-—
-
-— 500 F
+— 550 F
 
 2. Immeubles industriels
 
 —
 
-— 200 F
+— 220 F
 
 3. Immeubles commerciaux
 
 —
 
-— 500 F
+— 550 F
 
 4. Constructions de peu d'importance, constructions agricoles, divers
 
@@ -1700,7 +1690,7 @@ Par unité Min. Fixe
 
 —
 
-50 F
+55 F
 
 D. Demandes d'autorisation d'occuper ou d'habiter :
 Objet
@@ -1726,13 +1716,12 @@ la dizaine de F supérieure
 
 —
 
-50 F(15)
-
 —
 
-E. Demandes accélérées d'autorisation de construire,
-suivant l'objet de 100 à 1000 F(49)
+55 F
 
+E. Demandes accélérées d'autorisation de construire,
+suivant l'objet de 110 à 1 100 F
 II. Dépôts de liquides inflammables
 A. Autorisations de construire :
 Objet
@@ -1745,66 +1734,66 @@ Min.
 
 Fixe
 
-4F
+4,40 F
 
-50 F
+55 F
 
 —
 
 de 51 à 500 m3
 
-1,50 F
+1,70 F
 
-200 F
+220 F
 
 —
 
 plus de 500 m3
 
-0,10 F
+0,20 F
 
-750 F
-
-—
+825 F
 
 —
 
 —
 
-50 F
+—
+
+55 F
 
 2. Colonnes de distribution (simples ou doubles)
 B. Mises en service et dépôts :
 
-50% des émoluments fixés sous lettre A autorisations de construire, minimum 50 F
+50% des émoluments fixés sous lettre A autorisations de construire, minimum 55 F
 
 III. Ascenseurs et monte-charge
 A. Autorisations de construire :
+Objet
+
 Par unité Min.
 
 Fixe
 
 1. Jusqu'à 50 kg de charge
 
-Objet
-
 —
 
 —
 
-50 F
+55 F
 
 2. De plus de 50 kg à 450 kg de charge
 
 —
 
-— 100 F
+— 110 F
 
 3. De plus de 450 kg de charge
 
 —
 
-— 200 F
+— 220 F
 
 4. Escaliers (par élément) et tapis roulants
 
@@ -1812,7 +1801,7 @@ Objet
 
 —
 
-50 F
+55 F
 
 IV. Divers
 1. Plaques de contrôle
@@ -1821,7 +1810,7 @@ IV. Divers
 
 —
 
-25 F(53)
+27,50 F
 
 2. Visites supplémentaires
 
@@ -1829,7 +1818,7 @@ IV. Divers
 
 —
 
-75 F
+82,50 F
 
 3. Double d'autorisation
 (par document)
@@ -1838,15 +1827,14 @@ IV. Divers
 
 —
 
-10 F
+11 F
 
-4. Autorisations complémentaires définitives ou préalables de 10 à 50% de la taxe perçue primitivement y compris la surtaxe « zone de développement
-de 100 à 1000 F(53)
+4. Autorisations complémentaires définitives ou préalables de 10 à 50% de la taxe perçue primitivement y compris la surtaxe « zone de développement »
+de 110 à 1 100 F(93)
 
 5. Prorogations d'autorisations de construire suivant l'objet
 
-3 Un émolument de 200 F est perçu lorsqu'un dossier est mal présenté ou manifestement incomplet et que, pour ce motif, il doit être renvoyé au requérant.(15)
-
+3 Un émolument de 220 F est perçu lorsqu'un dossier est mal présenté ou manifestement incomplet et que, pour ce motif, il doit être renvoyé au requérant.(93)
 4 Lorsqu'une demande implique l'octroi d'une dérogation ou lorsqu'elle nécessite un examen relativement long ou complexe, l'émolument est fixé dans chaque cas.(15)
 
 5 Lorsque l'instruction d'une demande entraîne des frais particuliers, tels que notamment des frais ou débours provoqués à une mise à l'enquête publique ou le recours à une expertise, le
@@ -1868,16 +1856,15 @@ Art. 262 Restitution
 1 Pendant le délai de 30 jours à compter de leur évacuation, les choses conservées sont tenues à disposition de leur propriétaire.
 Frais divers, émolument, amende
 
-2 La restitution de ces choses est subordonnée au paiement des frais d'évacuation et de gardiennage, d'un émolument fixe de 15 F et, le cas échéant, de l'amende.
+2 La restitution de ces choses est subordonnée au paiement des frais d'évacuation et de gardiennage, d'un émolument fixe de 16,50 F et, le cas échéant, de l'amende.(93)
 Art. 263 Interpellation
 1 A l'échéance du délai fixé à l'article 261, alinéa 1, les propriétaires intéressés sont invités, par avis inséré dans la Feuille d'avis officielle, à retirer les choses conservées dans les 10 jours à
-
 compter de la publication.
 
 Elimination
 
 2 A défaut, ils sont réputés renoncer à la restitution des choses conservées qui sont dès lors éliminées sans délai.
-Art. 264 Tarif
+Art. 264(93) Tarif
 Le montant des frais est calculé conformément au tarif ci-après :
 a)
 
@@ -1891,11 +1878,11 @@ selon débours
 
 1° 100 kg par mois
 
-0,50 F
+0,70 F
 
 2° 1 m2 ou 1 m3 par mois
 
-1,00 F
+1,10 F
 
 Art. 265(39)
 
@@ -2068,7 +2055,7 @@ L 5 05.01
 
 Intitulé
 
-R d'application de la loi sur les constructions et les
+R d’application de la loi sur les constructions et les
 installations diverses
 
 Modifications :
@@ -2589,6 +2576,18 @@ a. : 7/2d, 9/2d, 10/2d, 10B/2d, 28/3
 15.03.2006
 
 23.03.2006
+
+92. n.t. : 6/2, 105A/1a, 105E/1
+
+13.12.2006
+
+01.01.2007
+
+93. n.t. : 259/1, 259/2, 259/3, 262/2, 264
+
+21.02.2007
+
+01.03.2007
 
 133/2) 133/1
 
