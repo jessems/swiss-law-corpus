@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.15"
 title: "Verordnung über die Umweltverträglichkeitsprüfungen und die massgeblichen Verfahren"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/25951/fr"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/25952/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5701"
 format: "pdf"
 ---
@@ -51,6 +51,7 @@ Etudes d'impact sur l'environnement – O
 2 La conformité du projet à d’autres prescriptions est réservée, notamment
 
 celles qui ont trait à l’aménagement du territoire.
+
 CHAPITRE II
 Procédures et compétences
 Art. 3
@@ -116,8 +117,8 @@ foncières (Annexe 3), la procédure décisive est celle de l’approbation de
 l’avant-projet (art. 18a et 18b de la loi sur les améliorations foncières).
 2 La Direction des institutions, de l’agriculture et des forêts est l’autorité
 compétente.
-3 Le Service des améliorations foncières est le service de coordination pour
-les projets de type 80.1 de l’annexe OEIE.
+3 Le Service de l’agriculture est le service de coordination pour les projets
+de type 80.1 de l’annexe OEIE.
 4 Le Service des forêts et de la faune est le service de coordination pour les
 projets de type 80.2 de l’annexe OEIE.
 Art. 8
@@ -210,8 +211,8 @@ implantées des installations soumises à EIE, doit être examinée sur la base
 d’un rapport au sens de l’article 47 de l’ordonnance fédérale sur
 l’aménagement du territoire. Sont en particulier visées les zones à bâtir
 destinées à des installations engendrant un fort trafic (parcs de
-stationnement pour véhicules, centres commerciaux, installations de loisirs,
-etc.).
+stationnement pour véhicules, centres commerciaux, installations de
+loisirs, etc.).
 Art. 13
 Notice d’impact
 1 Pour les objets non soumis à une EIE mais qui présentent un impact
@@ -228,6 +229,7 @@ Etudes d'impact sur l'environnement – O
 nécessaires à l’autorité pour apprécier l’impact du projet sur
 l’environnement. Toutefois, elle n’est pas soumise aux dispositions des
 articles 13, 15, 18 et 20 OEIE.
+
 Art. 14
 Suivi environnemental de chantier
 1
@@ -364,6 +366,7 @@ Constructions hydrauliques 1)
 
 interdites selon les articles 47 let. a et 48 al. 1 de la loi du 26 novembre 1975
 sur l'aménagement des eaux.
+
 N°
 
 Type d’installation
