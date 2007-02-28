@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "140.1"
 title: "Staatsverwaltungsgesetz"
 lang: "de"
-version: "2005-12-01"
-source: "https://www.lexfind.ch/tolv/76476/de"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/76477/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15305"
 format: "pdf"
 ---
@@ -787,25 +787,28 @@ Laboratorien.
 2 Sie kann sich weitere Wahlen vorbehalten.
 
 b) Departemente und Staatskanzlei
-Art. 91. 59
+Art. 91.59
 1 Departemente und Staatskanzlei wählen, soweit keine andere Behörde
 zuständig ist.
+2 Die Regierung kann die Zuständigkeit durch Verordnung an Ämter,
+Anstalten oder Abteilungen übertragen.
 Dienstrechtliche Verfügungen
 a) Grundsatz
 Art. 92. 60
 1 Die Wahlbehörde erlässt die das Dienstverhältnis betreffenden
 Verfügungen.
-2 Hat das Volk oder der Grosse Rat gewählt, ist die Regierung zuständig.
+2
+Hat das Volk oder der Grosse Rat gewählt, ist die Regierung zuständig.
 b) Delegation
 Art. 93. 61
 1 Die Regierung kann dienstrechtliche Befugnisse durch Verordnung den
 Departementen und der Staatskanzlei übertragen.
 c) Zustimmung
-Art. 94. 62
-1 Dienstrechtliche Verfügungen der Departemente und der Staatskanzlei
-können durch Verordnung von der Zustimmung des Finanzdepartementes
-abhängig gemacht werden.
-2 Kommt keine Einigung zustande, entscheidet die Regierung.
+Art. 94.62
+1 Dienstrechtliche Verfügungen können durch Verordnung von der
+Zustimmung des Finanzdepartementes abhängig gemacht werden.
+2
+Kommt keine Einigung zustande, entscheidet die Regierung.
 
 V. Schlussbestimmungen
 Verordnungen
@@ -833,8 +836,7 @@ Art. 230 lit. c wird aufgehoben.
 c) Einreichung von Unterlagen
 
 Art. 233bis.
-1
-Die Gemeinden reichen dem zuständigen Departement ein:
+1 Die Gemeinden reichen dem zuständigen Departement ein:
 a)Beschlüsse über Jahresrechnung, Voranschlag und Steuerfuss;
 b)Protokoll der Bürgerversammlung.
 Art. 234 bis 236 und Art. 237 Abs. 2 werden aufgehoben.
@@ -846,14 +848,11 @@ Angestellten (Verantwortlichkeitsgesetz) vom 7. Dezember 195965 wird wie
 folgt geändert:
 
 Art. 10 Abs. 2.
-
 1 Gegenüber den Regierungsräten und dem Staatssekretär sowie
-
 gegenüber Mitgliedern des Kassationsgerichtes, des
 Kantonsgerichtes, der Anklagekammer und des
 Verwaltungsgerichtes bleibt die Geltendmachung dem Grossen
 Rat vorbehalten.
-
 c) Volksschulgesetz
 Art. 98.
 Das Volksschulgesetz vom 13. Januar 1983 66 wird wie folgt geändert:
@@ -864,8 +863,7 @@ Art. 99.
 Das Polizeigesetz vom 10. April 1980 67 wird wie folgt geändert:
 
 Art. 5 Abs. 2.
-1
-Notverordnungen werden längstens ein Jahr angewendet.
+1 Notverordnungen werden längstens ein Jahr angewendet.
 e) Gastwirtschaftsgesetz
 Art. 100.
 Das Gastwirtschaftsgesetz vom 1. Dezember 1983 68 wird wie folgt geändert:
@@ -899,8 +897,7 @@ folgt geändert:
 
 Art. 59 Abs. 1 lit. c Ziff. 13bis wird aufgehoben.
 Art. 59 Abs. 1 lit. d (neu).
-1
-Sofern gegen den letztinstanzlichen kantonalen Entscheid kein
+1 Sofern gegen den letztinstanzlichen kantonalen Entscheid kein
 anderes Bundesrechtsmittel als die staatsrechtliche Beschwerde
 an das Bundesgericht offensteht, kann beim Verwaltungsgericht
 Beschwerde erhoben werden gegen:
@@ -963,7 +960,8 @@ Vollzug ab 1. Januar 1996; Art. 67 bis 94 in Vollzug ab 1. Juli 1996; Art. 43
 bis 51, 59 bis 64 und 106 lit. b in Vollzug ab 1. Januar 1997. Geändert durch
 Abschnitt II Ziff. 32 des III. NG zum VRP vom 9. November 1995, nGS 3127 sGS 951.1); NG vom 1. Juli 1999, nGS 35-15; Art. 19 des G über die
 Spitalverbunde vom 22. September 2002, nGS 37-84 (sGS 320.2); II.
-Nachtrag vom 24. Januar 2006, nGS 41-45.
+Nachtrag vom 24. Januar 2006, nGS 41-45; Abschnitt II Ziff. 2 des V.
+Nachtrags zur VRP vom 23. Januar 2007, nGS 42-55 (sGS 951.1).
 2 ABl 1993, 758.
 3 nGS 25-61 (sGS 111.1).
 4 nGS 18-2 (sGS 111.11).
@@ -974,8 +972,8 @@ Nachtrag vom 24. Januar 2006, nGS 41-45.
 9 Vgl. jedoch Art.75 KV, sGS 111.1.
 10 Geändert durch III. NG zum VRP.
 11 Fassung gemäss NG.
-12 Aufgehoben durch NG.
 
+12 Aufgehoben durch NG.
 13 In Vollzug ab 1. Januar 1996.
 14 In Vollzug ab 1. Januar 1996.
 15 In Vollzug ab 1. Januar 1996.
@@ -1024,10 +1022,10 @@ Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
 56 In Vollzug ab 1. Juli 1996.
 57 In Vollzug ab 1. Juli 1996.
 58 Geändert durch G über die Spitalverbunde.
-59 In Vollzug ab 1. Juli 1996.
+59 Geändert durch V. Nachtrag zur VRP.
 60 In Vollzug ab 1. Juli 1996.
 61 In Vollzug ab 1. Juli 1996.
-62 In Vollzug ab 1. Juli 1996.
+62 Geändert durch V. Nachtrag zur VRP.
 63 sGS 151.2.
 64 In Vollzug ab 1. Januar 1996.
 65 sGS 161.1.
@@ -1047,4 +1045,5 @@ Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
 bis 94, 96 Abs. 1 und Art. 106 lit. b dieses Gesetzes. Art. 8 bis 11, 40 bis 42
 und 96 Abs. 1 in Vollzug ab 1. Januar 1996; Art. 67 bis 94 in Vollzug ab 1.
 Juli 1996; Art. 43 bis 51, 59 bis 64 und 106 lit. b in Vollzug ab 1. Januar
+
 1997.
