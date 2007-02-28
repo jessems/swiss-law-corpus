@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "D 3 30.03"
 title: "Règlement d'application de l'article 8A de la loi sur les droits d'enregistrement"
 lang: "fr"
-version: "2006-03-01"
-source: "https://www.lexfind.ch/tolv/170105/fr"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/170107/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30912"
 format: "pdf"
 ---
 
 Règlement d'application de l'article 8A de la loi
 sur les droits d'enregistrement
+(RDE)
 
 D 3 30.03
 
@@ -19,14 +20,14 @@ du 1 er mars 2004
 (Entrée en vigueur : 4 mars 2004)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
-vu l'article 8A de la loi sur les droits d'enregistrement, du 9 octobre 1969 (ci-après : loi),
+vu l'article 8A de la loi sur les droits d'enregistrement, du 9 octobre 1969 (ci‑après : loi),
 arrête :
 
 Chapitre I Indexation annuelle
 Art. 1 Indexation des montants légaux
 Indice déterminant
 
-1 Les montants fixés à l'article 8A, alinéa 1 de la loi sont adaptés à l'évolution annuelle de l'indice genevois des prix de la construction (avril 2003 = 100), indice agrégé « bâtiment », du
+1 Les montants fixés à l'article 8A, alinéa 1, de la loi sont adaptés à l'évolution annuelle de l'indice genevois des prix de la construction (avril 2003 = 100), indice agrégé « bâtiment », du
 mois d'octobre de l'année précédente.
 2 Le niveau de l'indice pour l'année de référence 2004 est celui d'octobre 2003, qui s'élève à 100,5 points.
 Adaptation périodique et publication
@@ -34,12 +35,12 @@ Adaptation périodique et publication
 3 L'adaptation est calculée au mois de janvier de chaque année, la première fois en 2005.
 4 Les montants indexés, arrondis au franc, sont publiés dans le présent règlement; ils sont applicables pour les actes instrumentés et les opérations effectuées dès le 1 er mars de
 chaque année.
-Adaptation au 1er mars 2006
+Adaptation au 1er mars 2007
 
-5 Pour l'adaptation en 2006, le niveau de l'indice s'élève à 103,5 points. (2)
+5 Pour l'adaptation en 2007, le niveau de l'indice s'élève à 107,8 points. (3)
 6 Les montants indexés s'élèvent à :
-valeur maximale des opérations : 1 029 851 F;
-réduction du droit de vente : 15 448 F. (2)
+valeur maximale des opérations : 1 072 637 F;
+réduction du droit de vente : 16 090 F. (3)
 
 Chapitre II Réduction des droits
 Art. 2 Actes et opérations visés par la loi
@@ -103,7 +104,7 @@ Intitulé
 
 D 3 30.03
 
-R d'application de l'article 8A de la loi sur les droits d'enregistrement
+R d’application de l'article 8A de la loi sur les droits d'enregistrement
 
 Date d'adoption
 
@@ -115,10 +116,13 @@ Entrée en vigueur
 
 16.02.2005
 15.02.2006
+21.02.2007
 
 01.03.2005
 01.03.2006
+01.03.2007
 
 Modifications :
-1. n. : 1/5-6
-2. n.t. : 1/5-6
+1. n. : 1/5, 1/6
+2. n.t. : 1/5, 1/6
+3. n.t. : 1/5, 1/6
