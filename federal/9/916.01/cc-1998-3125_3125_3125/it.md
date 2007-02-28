@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20070201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20070201-it-pdf-a.pdf"
+version: "2007-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20070301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20070301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 13 febbraio 2007)
+del 7 dicembre 1998 (Stato 1° marzo 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 5, 24 capoverso 1, 177 e 185
@@ -727,8 +727,8 @@ altri decreti in correlazione con l’Acc. del 26 ott. 2004 fra la Svizzera e la
 i prodotti agricoli trasformati (RU 2005 503), dal n. II cpv. 1 dell’O del 23 nov. 2005
 (RU 2005 5539), dal n. I dell’O del 1° mar. 2006 (RU 2006 889), dal n. II cpv. 1 dell’O
 del 9 giu. 2006 (RU 2006 2507), dal n. II 11 dell’all. 4 all’O del 28 giu. 2006 (RU 2006
-2995), dal n. I dell’O del DFE del 27 nov. 2006 (RU 2006 5177) e dal n. I dell’O
-dell’UFAG del 23 gen. 2007 (RU 2007 295).
+2995), dai n. I delle O del DFE del 27 feb. 2007 (RU 2007 555) e dell'UFAG del 20 feb.
+2007 (RU 2007 557).
 
 12
 
@@ -819,7 +819,6 @@ per 100 kg lordi:
 3019
 3091
 3099
-0202. 1011
 
 94.00
 758.00
@@ -833,7 +832,6 @@ per 100 kg lordi:
 2212.00
 159.00
 2212.00
-94.00
 
 13
 
@@ -850,6 +848,7 @@ lordi
 [1]
 (Fr.)
 
+0202. 1011
 1019
 1091
 1099
@@ -901,10 +900,10 @@ lordi
 1029
 1091
 1099
-2110
 
 14
 
+94.00
 758.00
 69.00
 758.00
@@ -956,7 +955,6 @@ lordi
 919.00
 109.00
 919.00
-110.00
 
 Testo complementare
 
@@ -976,6 +974,7 @@ Testo complementare
 
 (Fr.)
 
+2110
 2190
 2210
 2290
@@ -1027,8 +1026,8 @@ Testo complementare
 9931
 9941
 9951
-9961
 
+110.00
 153.00
 190.00
 919.00
@@ -1080,7 +1079,6 @@ Testo complementare
 30.00
 30.00
 30.00
-30.00
 
 15
 
@@ -1100,6 +1098,7 @@ Testo complementare
 
 (Fr.)
 
+9961
 9971
 9981
 0504. 0039
@@ -1129,6 +1128,7 @@ Testo complementare
 9011
 9019
 
+30.00
 30.00
 30.00
 0.50
@@ -1172,7 +1172,6 @@ Voce di tariffa
 9910
 0403. 1020
 9091
-0404. 1000
 
 16
 
@@ -1193,7 +1192,6 @@ lordi
 [2]
 
 18.00
-170.00
 
 Testo complementare
 
@@ -1208,9 +1206,11 @@ lordi
 [1]
 (Fr.)
 
+0404. 1000
 0406. 9051
 9059
 
+170.00
 50.00
 50.00
 
@@ -1287,7 +1287,6 @@ Testo complementare
 9011
 9012
 9019
-0604. 1010
 
 38.10
 1.40
@@ -1296,9 +1295,7 @@ Testo complementare
 1.40
 0.20
 5.20
-0.00
 
-PGI non necessario
 PGI non necessario
 PGI non necessario
 PGI non necessario
@@ -1325,6 +1322,7 @@ Testo complementare
 
 (Fr.)
 
+0604. 1010
 9111
 9119
 9190
@@ -1332,11 +1330,13 @@ Testo complementare
 0713. 3319
 
 0.00
+0.00
 5.00
 0.00
 0.00
 0.00
 
+PGI non necessario
 PGI non necessario
 PGI non necessario
 PGI non necessario
@@ -1874,17 +1874,17 @@ di dazio
 
 16.00
 15.00
-11.00 *
+11.00
 4.85
-11.00 *
+11.00
 0.35
-1.00 *
-10.00 *
+1.00
+10.00
 4.85
-10.00 *
+10.00
 0.35
-1.00 *
-11.00 *
+1.00
+11.00
 4.85
 9.00
 9.00
@@ -1896,11 +1896,11 @@ di dazio
 0.95
 51.00
 0.95
-0.00 *
+0.00
 45.90
 7.00
 14.00
-9.00
+7.00 *
 0.35
 0.95
 28.35
@@ -1954,37 +1954,37 @@ di dazio
 [1]
 
 14.00
-11.00 *
-1.10 *
-11.00 *
+11.00
+1.10
+11.00
 4.85
-10.00 *
+10.00
 1.25
-1.00 *
-10.00 *
+1.00
+10.00
 4.85
-10.00 *
+10.00
 0.35
-1.10 *
+1.10
 19.00
-4.40 *
-3.15 *
+4.40
+3.15
 7.00
 14.00
 13.00
 13.00
 12.00
-6.00
-12.00
-0.00 *
+5.00 *
+10.00 *
+0.00
 49.00
-13.00
+11.00 *
 0.95
 3.35
-0.25
+0.20 *
 0.95
 16.00
-14.00 *
+12.00 *
 0.40
 15.00
 19.00
@@ -2035,17 +2035,17 @@ di dazio
 [1]
 
 0.00
-13.00
+11.00 *
 1.25
-1.10 *
-10.00 *
+1.10
+10.00
 4.85
-10.00 *
+10.00
 1.25
-1.00 *
-10.00 *
+1.00
+10.00
 4.85
-10.00 *
+10.00
 0.35
 18.00
 12.00
@@ -2055,19 +2055,19 @@ di dazio
 1.30
 1.30
 1.20
-0.35
-1.80
+0.30 *
+1.50 *
 45.90
 0.85
-1.30
+1.10 *
 8.00
 7.00
 0.95
 3.00
 0.50
-1.40 *
+1.20 *
 19.00
-16.00
+14.00 *
 4.85
 4.85
 
@@ -2116,30 +2116,30 @@ di dazio
 [1]
 
 15.00
-13.00
 11.00 *
+11.00
 0.35
-1.00 *
-10.00 *
+1.00
+10.00
 4.85
-10.00 *
+10.00
 1.25
-1.00 *
-10.00 *
+1.00
+10.00
 4.85
-11.00 *
+11.00
 16.00
-4.40 *
-3.15 *
+4.40
+3.15
 14.00
 11.90
 46.00
 61.00
-27.50 *
-2.75
+27.50
+2.30 *
 48.00
-0.00 *
-3.25
+0.00
+2.75 *
 0.95
 3.35
 0.95
@@ -2148,9 +2148,9 @@ di dazio
 62.00
 0.95
 16.00
-18.00 *
+16.00 *
 19.00
-19.00
+17.00 *
 
 916.01
 
@@ -2231,9 +2231,9 @@ di dazio
 10.35
 42.85
 10.35
-13.00 *
+13.00
+0.00 *
 2.00 *
-4.00 *
 0.00
 0.00
 5.00
@@ -2251,7 +2251,7 @@ di dazio
 0.00
 0.10
 60.80
-2.00
+0.00 *
 0.10
 66.45
 5.00
@@ -2262,7 +2262,7 @@ di dazio
 57.90
 12.00
 0.10
-61.15 *
+61.15
 16.00
 0.10
 36.25
@@ -2347,7 +2347,7 @@ di dazio
 21.00
 19.00
 24.00
-19.00
+17.00 *
 8.00
 24.00
 96.65
@@ -2358,7 +2358,7 @@ di dazio
 10.35
 10.35
 10.35
-8.00 *
+6.00 *
 0.10
 0.10
 0.10
@@ -2383,7 +2383,7 @@ di dazio
 50.70
 0.10
 0.10
-53.90 *
+53.90
 0.10
 0.10
 29.00
@@ -2392,7 +2392,7 @@ di dazio
 12.00
 23.00
 0.00
-11.00 *
+11.00
 0.00
 0.00
 0.00
@@ -2474,8 +2474,8 @@ di dazio
 31.00
 14.00
 19.00
+1.00 *
 3.00 *
-5.00 *
 0.00
 3.00
 5.00
@@ -2485,7 +2485,7 @@ di dazio
 18.00
 0.10
 83.95
-4.00 *
+4.00
 0.10
 53.60
 0.00
@@ -2494,7 +2494,7 @@ di dazio
 0.00
 0.10
 59.10
-8.00
+6.00 *
 0.10
 29.00
 14.00
@@ -2504,12 +2504,12 @@ di dazio
 0.10
 50.70
 8.00
-0.10 *
+0.10
 65.15
 5.00
 0.10
 72.80
-10.00 *
+8.00 *
 1.20
 8.00
 17.00
@@ -2583,14 +2583,14 @@ Aliquota
 di dazio
 [1]
 
-14.00 *
+14.00
 21.00
 19.00
-17.00 *
-21.00
-17.00 *
+17.00
+19.00 *
+17.00
 18.00
-21.00
+19.00 *
 74.10
 24.00
 16.00
@@ -2601,7 +2601,7 @@ di dazio
 6.35
 10.35
 24.70
-0.80 *
+0.60 *
 44.35
 0.10
 0.10
@@ -2624,13 +2624,13 @@ di dazio
 0.10
 0.10
 43.45
-0.10 *
-0.10 *
+0.10
+0.10
 57.90
 0.10
 0.10
 65.55
-10.00 *
+8.00 *
 22.00
 12.00
 0.00
@@ -2689,16 +2689,16 @@ di dazio
 0.00
 0.00
 0.00
-10.00 *
+5.00 *
 15.00
 0.00
 0.00
 0.00
 0.00
-11.00 *
+9.00 *
 0.00
 10.00
-8.00 *
+4.00 *
 16.00
 13.00
 0.00
@@ -2753,13 +2753,13 @@ di dazio
 0.00
 0.00
 17.00
-11.00 *
-11.00 *
-6.00 *
+9.00 *
+9.00 *
+6.00
 1.00
-8.00 *
+4.00 *
 2.00
-5.00 *
+4.00 *
 172.00
 22.00
 16.00
@@ -2811,14 +2811,14 @@ di dazio
 0.00
 0.00
 27.00
-11.00 *
+9.00 *
 0.00
-10.00 *
-8.00
-6.00 *
-7.00
 10.00
-13.00 *
+8.00
+6.00
+7.00
+6.00 *
+12.00 *
 28.00
 
 Voce di
@@ -2855,7 +2855,7 @@ di dazio
 
 9.00
 0.00
-10.00 *
+10.00
 2.00
 27.00
 15.00
@@ -2863,19 +2863,19 @@ di dazio
 37.00
 0.00
 17.00
-0.00 *
+0.00
 0.00
 8.00
 0.00
 27.00
-15.00 *
-15.00 *
-5.00 *
+13.00 *
+15.00
+5.00
 10.00
-13.00 *
+13.00
 0.00
-13.00 *
-13.00 *
+12.00 *
+12.00 *
 17.00
 
 [1] Le nuove aliquote di dazio sono contrassegnate con «*»
@@ -3536,8 +3536,8 @@ per 100 kg lordi
 [1]
 (Fr.)
 
-36.00
-36.00
+33.00
+33.00
 18.70
 18.70
 
@@ -3565,7 +3565,6 @@ Voce di tariffa
 9033
 9034
 9038
-[1]
 
 916.01
 
@@ -3576,21 +3575,21 @@ per 100 kg lordi
 [1]
 (Fr.)
 
-36.00
-9.90
+33.00
+9.10
 61.00
-13.20
-27.60
-8.50
+12.10
+25.30
+8.10
 61.00
-27.60
-36.00
-21.00
-13.20
+25.30
+33.00
+19.30
+12.10
 18.70
 18.70
-22.70
-12.40
+20.80
+11.40
 10.00
 10.00
 
@@ -3607,7 +3606,7 @@ PGI non necessario
 PGI non necessario
 PGI non necessario
 
-In corsivo e grassetto le aliquote di dazio che divergono
+[1] In corsivo e grassetto le aliquote di dazio che divergono
 dalla tariffa generale
 
 18. Disciplinamento del mercato: vino, succo d’uva e mosto
@@ -5216,10 +5215,6 @@ Animali della specie suina
 
 100
 
-04
-
-Contingente doganale n. 04
-
 42
 
 40
@@ -5275,9 +5270,11 @@ doganale
 (pezzo)
 [1]
 
+04
 04.1
 04.2
 
+Contingente doganale n. 04
 ripartito come segue:
 Animali della specie ovina
 Animali della specie caprina
@@ -5361,7 +5358,6 @@ Carne koscher di animali della specie
 ovina
 2110
 2210
-2310
 
 05.1
 
@@ -5421,6 +5417,7 @@ Altre carni
 
 42
 
+2310
 3010
 4110
 4210
@@ -5473,7 +5470,6 @@ Altre carni
 3091
 0204. 1010
 2110
-2210
 
 300
 
@@ -5505,6 +5501,7 @@ doganale
 
 [1]
 
+2210
 2310
 3010
 4110
@@ -5529,10 +5526,11 @@ doganale
 9011
 05.71
 
-2000
-[a]
+05.711
 
 05.712
+
+05.713
 
 di cui carne della specie bovina dei
 numeri 05.711, 05.712 e 05.713 delle voci
@@ -5562,19 +5560,14 @@ dell’agricoltura delle voci seguenti:
 3011
 3091
 [c] quantità minima
-
-05.713
-
 di cui il rimanente:
-
-–
-
-05.711
-
 0201. 2091
 3091
 0202. 2091
 3091
+
+2000
+[a]
 
 700
 [b]
@@ -5582,7 +5575,7 @@ di cui il rimanente:
 500
 [c]
 
-0206. 1011
+–
 
 43
 
@@ -5628,6 +5621,9 @@ di cui carne equina delle voci seguenti:
 
 06.4
 
+44
+
+0206. 1011
 2110
 0204. 1010
 2110
@@ -5680,9 +5676,6 @@ di pollame
 3511
 3591
 3691
-0210. 9931
-
-44
 
 4500
 [d]
@@ -5724,6 +5717,7 @@ doganale
 
 [1]
 
+0210. 9931
 9941
 9951
 9961
@@ -5828,13 +5822,10 @@ Latticini diversi
 
 0404.
 0405.
-07.4
 
 [4]
 200
 [5]
-
-Burro
 
 45
 
@@ -5856,8 +5847,10 @@ tariffa
 
 [1]
 
+07.4
 07.41
 
+Burro
 Fresco, non salato
 Altro
 ...
@@ -5868,6 +5861,19 @@ Aumento temporaneo del contingente
 doganale per il 2006
 altre materie grasse del latte
 «Contingente Fontal»
+
+07.41.1
+07.41.2
+07.41.3
+07.41.4
+07.41.5
+07.42
+07.5
+
+Contingente
+doganale
+(tonnellate)
+[1]
 
 0405.
 
@@ -5886,22 +5892,9 @@ altre materie grasse del latte
 
 4500
 
-07.41.1
-07.41.2
-07.41.3
-07.41.4
-07.41.5
-07.42
-07.5
-
 0405.
 ex 0406.
 ex
-
-Contingente
-doganale
-(tonnellate)
-[1]
 
 10
 2624
@@ -5960,7 +5953,6 @@ Altri latticini
 4029
 4081
 4089
-9011
 
 [8]
 
@@ -5987,6 +5979,7 @@ doganale
 (tonnellate)
 [1]
 
+9011
 9019
 9021
 9031
