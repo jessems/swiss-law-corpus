@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "222.4.3"
 title: "Ausführungsgesetz zum Bundesgesetz über die landwirtschaftliche Pacht"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/28465/de"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/28466/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6050"
 format: "pdf"
 ---
@@ -56,10 +56,7 @@ von Artikel 21 festgelegt und den Interessenten bei der Eröffnung der
 Versteigerung oder bei der Submission bekanntgegeben wurde.
 3 Bieten mehrere Steigerer oder Submissionäre den festgesetzten
 Höchstpreis, so wählt der Verpächter den Pächter unter ihnen nach freiem
-Ermessen aus. Die Gemeinden, die Pfarreien und die andern
-Körperschaften und Anstalten des öffentlichen Rechtes müssen jedoch in
-einem solchen Fall den bisherigen Pächter wählen, sofern er sich bis anhin
-bewährt hat.
+Ermessen aus.
 4 Die Bestimmungen des II. Kapitels sind vorbehalten.
 II. KAPITEL
 Vorpachtrecht und Vorzugspachtrecht
@@ -88,6 +85,7 @@ hat, vorgenommen.
 3 Hat der Nachkomme das 18. Altersjahr vollendet, so kann er auch ohne
 Zustimmung seines gesetzlichen Vertreters verlangen, dass sein
 Vorpachtrecht angemerkt wird.
+
 2
 
 Landwirtschaftliche Pacht – G
@@ -224,7 +222,6 @@ Ordentliche Gerichtsbarkeit
 1 Streitigkeiten zivilrechtlicher Natur betreffend Pachtverträge beurteilt
 unter Vorbehalt von Artikel 20 der ordentliche Zivilrichter.
 2 ...
-
 5
 
 Landwirtschaftliche Pacht – G
@@ -258,31 +255,24 @@ namentlich
 über
 Genehmigungsund
 Bewilligungsgesuche sowie über Einsprachen.
-3 Die Kantonale Behörde für Grundstückverkehr kann sich innerhalb der
-gesetzlichen Fristen von Amtes wegen mit den Einsprachefällen befassen
-(LPG Art. 33 Abs. 5 und 43 Abs. 2).
+3…
 4 Wird der Kantonalen Behörde für Grundstückverkehr ein nicht
 bestrittener Gegenstand unterbreitet, so entscheidet der Präsident.
-5 Der Staatsrat setzt die Einzelheiten dieser Kompetenzdelegation fest. Er
-erlässt die notwendigen Bestimmungen zur Organisation der Kantonalen
-Behörde für Grundstückverkehr.
+5 Der Staatsrat setzt die Einzelheiten dieser Kompetenzdelegation fest.
 Art. 22
 Genehmigung
 Der Genehmigung durch die Kantonale Behörde für Grundstückverkehr
 sind unterstellt:
 a) Vereinbarungen, die für landwirtschaftliche Gewerbe eine Pachtdauer
 von weniger als neun Jahren vorsehen;
+b) Vereinbarungen, die für landwirtschaftliche Grundstücke eine
+Pachtdauer von weniger als sechs Jahren vorsehen;
+c) der Pachtzins für ein landwirtschaftliches Gewerbe.
 6
 
 Landwirtschaftliche Pacht – G
 
 222.4.3
-
-b) Vereinbarungen, die für landwirtschaftliche Grundstücke
-Pachtdauer von weniger als sechs Jahren vorsehen;
-c) der Pachtzins für ein landwirtschaftliches Gewerbe.
-
-eine
 
 Art. 23
 Bewilligung
@@ -300,7 +290,7 @@ Einsprache
 erhoben werden gegen:
 a) die Zupacht;
 b) den Pachtzins für landwirtschaftliche Grundstücke.
-2 Das Amt für Landwirtschaft kann ebenfalls Einsprache erheben.
+2 Das Amt für Landwirtschaft kann Einsprache erheben.
 3 Die Verträge über eine Zupacht oder über den Pachtzins für
 landwirtschaftliche Grundstücke müssen dem Amt für Landwirtschaft
 unterbreitet werden.
@@ -322,6 +312,10 @@ Gesuch müssen zwei Exemplare des Vertrages beigelegt werden, wenn
 dieser in schriftlicher Form abgeschlossen wurde.
 3 Die Kantonale Behörde für Grundstückverkehr stellt den Sachverhalt von
 Amtes wegen fest.
+Art. 27
+Gebühren
+1 Der Staatsrat setzt den Tarif der von der Kantonalen Behörde für
+Grundstückverkehr erhobenen Gebühren fest.
 
 7
 
@@ -329,24 +323,31 @@ Amtes wegen fest.
 
 Landwirtschaftliche Pacht – G
 
-Art. 27
-Gebühren
-1 Der Staatsrat setzt den Tarif der von der Kantonalen Behörde für
-Grundstückverkehr erhobenen Gebühren fest.
 2 Bei der Berechnung der Gebühren wird weder die Pachtdauer noch der
+
 Umstand, dass es sich um eine Pachterneuerung handelt, berücksichtigt.
+
 3 Kanzleikosten sowie Kosten für Gutachten und für die Vorbereitung des
+
 Entscheides werden zu den Gebühren hinzugezählt.
+
 4 Es kann ein Kostenvorschuss verlangt werden.
+
 Art. 28
 Beschwerde
-Gegen die Entscheide der Kantonalen Behörde für Grundstückverkehr ist
+1 Gegen die Entscheide der Kantonalen Behörde für Grundstückverkehr ist
 die Beschwerde an das Verwaltungsgericht zulässig.
+2 Verfügungen des Gemeinderats über die Verpachtung von Gemeindeland
+können gemäss Artikel 153 des Gesetzes vom 25. September 1980 über die
+Gemeinden mit Beschwerde angefochten werden.
 IV. KAPITEL
 Schlussbestimmungen
 Art. 29
+
 Änderungen
+
 1 Das Einführungsgesetz vom 25. November 1952 zum Bundesgesetz vom
+
 12. Juni 1951 über die Erhaltung des bäuerlichen Grundbesitzes wird wie
 folgt geändert:
 …
