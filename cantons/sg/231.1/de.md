@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "231.1"
 title: "Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung"
 lang: "de"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/77997/de"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/77998/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15661"
 format: "pdf"
 ---
@@ -448,37 +448,42 @@ Art. 61.
 des Gesetzes über die Verwaltungsrechtspflege93, soweit dieses Gesetz nichts
 anderes bestimmt.
 Rekurs
-a) Berufsschulkommission
-Art. 62.
-1
-Verfügungen unterer Organe der Berufsschulen können mit Rekurs bei der
-Berufsschulkommission angefochten werden.
-2 Der Entscheid über Rekurse gegen Schulnoten ist endgültig.
+a) Rektor
+Art. 62.94
+1 Verfügungen unterer Organe der Berufsschulen können mit Rekurs beim
+Rektor angefochten werden.
+abis) Berufsschulkommission
+Art. 62bis.95
+1 Verfügungen und Entscheide des Rektors können mit Rekurs bei der
+Berufsschulkommission angefochten werden, soweit dieses Gesetz nicht den
+Weiterzug an das Erziehungsdepartement vorsieht.
+2 Die Berufsschulkommission entscheidet endgültig über:
+a) Zeugnisnoten;
+b) Disziplinarmassnahmen des Lehrers gegen Schüler;
+c) Schülerurlaub.
 b) zuständiges Departement
-Art. 63.
-1 Mit Rekurs beim zuständigen Departement 94können angefochten werden:
-a) Verfügungen und Rekursentscheide der Berufsschulkommission,
-ausgenommen Verfügungen gegenüber Gemeinden;
+Art. 63.96
+1 Mit Rekurs beim zuständigen Departement 97 können angefochten werden:
+a) Verfügungen und Entscheide der Berufsschulkommission;
 b) Verfügungen über die Aufnahme in die Berufsmittelschulen und den
 Ausschluss davon;
 c) Verfügungen über das Ergebnis der Lehrabschlussprüfung und der
-Abschlussprüfung der Berufsmittelschule, einschliesslich Noten;
-d)95
-2 Der Entscheid ist endgültig.
+Abschlussprüfung der Berufsmittelschule, einschliesslich Noten.
 Disziplinarrecht
 Art. 64.
-1
-Lehrer und Schulorgane unterstehen dem Disziplinargesetz 96.
+1 Lehrer und Schulorgane unterstehen dem Disziplinargesetz 98.
 Zivilrechtliche Streitigkeiten
 Art. 65.
-1 Bei zivilrechtlichen Streitigkeiten aus Lehr- und Anlehrvertrag führt das
+1
+Bei zivilrechtlichen Streitigkeiten aus Lehr- und Anlehrvertrag führt das
 Amt für Berufsbildung auf Begehren einer Partei vor der Klageanhebung
-einen Schlichtungsversuch durch. ...97
+einen Schlichtungsversuch durch. ...99
 
 IX. Schlussbestimmungen
 Vollzugsvorschriften
-Art. 66. 98
-1 Die Regierung erlässt durch Verordnung die zum Vollzug dieses Gesetzes
+Art. 66. 100
+1
+Die Regierung erlässt durch Verordnung die zum Vollzug dieses Gesetzes
 erforderlichen Vorschriften, insbesondere über:
 a) Organisation und Durchführung von Zwischenprüfungen;
 b) Verfahren zur Ausrichtung von Staatsbeiträgen.
@@ -486,21 +491,21 @@ Aufhebung bisherigen Rechts
 Art. 67.
 1
 Das Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung
-vom 19. Mai 196899 wird aufgehoben.
+vom 19. Mai 1968101 wird aufgehoben.
 Vollzugsbeginn
-Art. 68. 100
+
+Art. 68. 102
 1
 Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.
 Finanzreferendum
 Art. 69.
 1 Dieses Gesetz untersteht gemäss Art. 6 des Gesetzes über Referendum und
-
-Initiative101 dem obligatorischen Finanzreferendum.
+Initiative103 dem obligatorischen Finanzreferendum.
 
 Schlussbestimmungen des IV. Nachtragsgesetzes vom 24. September
-2000102
+2000104
 II.
-Das Steuergesetz vom 9. April 1998 103 wird wie folgt geändert:
+Das Steuergesetz vom 9. April 1998 105 wird wie folgt geändert:
 b) Gemeindeanteile
 
 Art. 8.
@@ -512,9 +517,9 @@ den Gewinn- und Kapitalsteuern sowie zu den
 Minimalsteuern auf Grundstücken;
 b)120 Prozent der einfachen Steuer von den festen Zuschlägen
 zu den Grundstückgewinnsteuern.
-2 Vorbehalten bleibt Art. 28bis des Finanzausgleichsgesetzes 104.
-3
-Führt der katholische Konfessionsteil in St.Gallen eine
+2
+Vorbehalten bleibt Art. 28bis des Finanzausgleichsgesetzes 106.
+3 Führt der katholische Konfessionsteil in St.Gallen eine
 Sekundar- oder Realschule, erhält er einen angemessenen Anteil
 an den der politischen Gemeinde St.Gallen zukommenden
 Gemeindeanteilen.
@@ -538,9 +543,11 @@ NG vom 9. Januar 1997, nGS 32-42; Abschnitt I des GRB über die
 Änderung des EG zur Bundesgesetzgebung über die Berufsbildung vom
 2. April 1998, nGS 33-38 (sGS 231.10); Abschnitt VI des III. NG zum VSG
 vom 18. Juni 1998, nGS 33-57 (sGS 213.1); IV. NG vom 24. September
-2000, nGS 36-75; V. Nachtrag vom 29. Juni 2004, nGS 39-76.
+2000, nGS 36-75; V. Nachtrag vom 29. Juni 2004, nGS 39-76; Abschnitt II
+Ziff. 7 des V. Nachtrags zur VRP vom 23. Januar 2007, nGS 42-55 (sGS
+951.1).
 2 ABl 1982, 197.
-3 sGS 111.1.
+3 nGS 25-61 (sGS 111.1).
 4 BG über die Berufsbildung vom 19. April 1978, SR 412.10; eidgV über
 die Berufsbildung vom 7. November 1979, SR 412.101; Art. 5 ff. des eidg
 Landwirtschaftsgesetzes vom 9. Oktober 1951, SR 910.1; eidgV über die
@@ -551,6 +558,7 @@ die Berufsbildung vom 7. November 1979, SR 412.101; Art. 5 ff. des eidg
 Landwirtschaftsgesetzes vom 9. Oktober 1951, SR 910.1; eidgV über die
 landwirtschaftliche Berufsbildung vom 13. Dezember 1993, SR 915.1.
 7 BG über die Berufsbildung vom 19. April 1978, SR 412.10; eidgV über
+
 die Berufsbildung vom 7. November 1979, SR 412.101; Art. 5 ff. des eidg
 Landwirtschaftsgesetzes vom 9. Oktober 1951, SR 910.1; eidgV über die
 landwirtschaftliche Berufsbildung vom 13. Dezember 1993, SR 915.1.
@@ -559,7 +567,6 @@ landwirtschaftliche Berufsbildung vom 13. Dezember 1993, SR 915.1.
 SR 412.101.
 9 Eingefügt durch IV. NG.
 10 Fassung gemäss IV. NG.
-
 11 Aufgehoben durch IV. NG.
 12 Fassung gemäss IV. NG.
 13 Aufgehoben durch IV. NG.
@@ -624,6 +631,7 @@ SR 412.10.
 412.10; Art. 40 ff. der eidgV über die Berufsbildung vom 7. November 1979,
 SR 412.101.
 52 Vgl. Art. 9 ff. dieses G.
+
 53 Vgl. Art. 15 des BG über die Berufsbildung vom 19. April 1978, SR
 412.10.
 54 Vgl. Art. 41 der eidgV über die Berufsbildung vom 7. November 1979,
@@ -632,7 +640,6 @@ SR 412.101.
 56 Vgl. Art. 42 der eidgV über die Berufsbildung vom 7. November 1979,
 SR 412.101.
 57 Vgl. Art. 50 des BG über die Berufsbildung vom 19. April 1978, SR
-
 412.10; Art. 43der eidgV über die Berufsbildung vom 7. November 1979, SR
 412.101.
 58 Fassung gemäss IV. NG.
@@ -683,14 +690,16 @@ April 1978, SR 412.10.
 91 Aufgehoben durch IV. NG.
 92 Aufgehoben durch IV. NG.
 93 sGS 951.1.
-94 Erziehungsdepartement; Art. 23 lit. d GeschR, sGS 141.3.
-95 Aufgehoben durch III. NG.
-96 sGS 161.3.
-97 Zweiter Satz aufgehoben durch ZPG.
-98 Fassung gemäss IV. NG.
-99 nGS 5, 382 (sGS 231.1).
+94 Geändert durch V. Nachtrag zur VRP.
+95 Eingefügt durch V. Nachtrag zur VRP.
+96 Geändert durch V. Nachtrag zur VRP.
+97 Erziehungsdepartement; Art. 23 Bst. d GeschR, sGS 141.3.
+98 sGS 161.3.
+99 Zweiter Satz aufgehoben durch ZPG.
 100 Fassung gemäss IV. NG.
-101 sGS 125.1.
-102 nGS 36-75.
-103 sGS 811.1.
-104 sGS 813.1.
+101 nGS 5, 382 (sGS 231.1).
+102 Fassung gemäss IV. NG.
+103 sGS 125.1.
+104 nGS 36-75.
+105 sGS 811.1.
+106 sGS 813.1.
