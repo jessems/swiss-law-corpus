@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "168.11"
 title: "Kantonales Anwaltsgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/123279/de"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/123285/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22190"
 format: "pdf"
 ---
@@ -319,8 +319,15 @@ Die Anwältinnen und Anwälte melden ohne Verzug jede Änderung der registrierte
 Anwaltskammer.
 Art. 27
 Löschung
-Wenn eine Voraussetzung für den Registereintrag nicht mehr erfüllt ist, verfügt die Anwaltskammer die
+1 Wenn eine Voraussetzung für den Registereintrag nicht mehr erfüllt ist, verfügt die Anwaltskammer die
+
 Löschung.
+2 Gerichte, Verwaltungs- und Strafverfolgungsbehörden melden Vorfälle der Anwaltskammer, wenn diese
+
+die Löschung der Anwältin oder des Anwalts aus dem Anwaltsregister zur Folge haben könnten. [Fassung
+vom 17. 1. 2007 ; durch die Redaktionskommission in Anwendung von Artikel 25 des Publikationsgesetzes
+berichtigt.]
+
 Art. 28
 Veröffentlichung
 1 Die Eintragung und die Löschung einer Anwältin oder eines Anwalts im Anwaltsregister werden im
@@ -354,6 +361,7 @@ Bern, wenn sie zur Parteivertretung gemäss Artikel 7 Absatz 1 berechtigt sind.
 
 Anwältinnen und Anwälte für ihre Tätigkeit in einem anderen Kanton, sofern dessen Aufsichtsbehörde ihre
 Zuständigkeit ablehnt.
+
 Art. 32
 Anzeige, Meldung und Einleitung von Amtes wegen
 1 Vorfälle, die ein Einschreiten gegen eine Anwältin oder einen Anwalt als erforderlich erscheinen lassen,
@@ -422,10 +430,10 @@ Durchführung in rechtlich vorwerfbarer Weise erschwert hat.
 5 Die anzeigende Person kann zur Bezahlung des Parteikostenersatzes oder der Parteientschädigung
 
 verpflichtet werden, wenn sie mutwillig oder grobfahrlässig gehandelt hat.
+
 8. Befreiung vom Berufsgeheimnis
 Art. 37
 Gesuch
-
 Die Anwältin oder der Anwalt kann die Anwaltskammer schriftlich um Befreiung vom Berufsgeheimnis
 ersuchen, wenn die Auftraggeberin oder der Auftraggeber die Einwilligung nicht erteilt oder diese nicht
 eingeholt werden kann.
@@ -487,12 +495,12 @@ Prozesses.
 5 Der Parteikostenersatz kann von der Höhe des Honorars abweichen.
 
 10. Amtlich bestellte Anwältinnen und Anwälte
+
 Art. 42
 Entschädigung
 1 Der Kanton entschädigt die amtlich bestellten Anwältinnen und Anwälte mit zwei Dritteln des
 
 tarifmässigen Parteikostenersatzes. Mit dem gleichen Ansatz sind die Aufwendungen für die Erlangung
-
 des Rechts auf unentgeltliche Prozessführung zu entschädigen. Auslagen und Mehrwertsteuer werden
 zusätzlich entschädigt.
 2 Die Gemeinden entschädigen die amtlich bestellten Anwältinnen und Anwälte in Verfahren vor den
@@ -563,10 +571,10 @@ Art. 46
 Zulassung zur Anwaltsprüfung für Notarinnen und Notare
 Wer das bernische Notariatspatent nach den bis zum 31. Dezember 1994 geltenden Bestimmungen
 erworben hat, wird zur Anwaltsprüfung zugelassen.
+
 Art. 47
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
-
 1. Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21]):
 2. Gesetz vom 14. März 1995 über die Organisation der Gerichtsbehörden in Zivil- und Strafsachen
 (GOG [BSG 161.1]):
@@ -592,3 +600,6 @@ Der Vizestaatsschreiber: Krähenbühl
 Anhang
 28.3.2006 G
 BAG 06–94, in Kraft am 1. 1. 2007
+Änderungen
+17.1.2007 G
+BAG 07–23, in Kraft am 1. 3. 2007
