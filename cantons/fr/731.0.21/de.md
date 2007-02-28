@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "731.0.21"
 title: "Verordnung betreffend die Richtlinien für die Gewährung von Beiträgen an die Kosten der Feuerschutz- und Feuerbekämpfungsmassnahmen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/21309/de"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/21310/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4863"
 format: "pdf"
 ---
@@ -88,7 +88,6 @@ zuständig.
 angehören.
 3 Sie kann die Änderung von Installationen oder Arbeiten verlangen, die
 nicht dem genehmigten Projekt entsprechen, sowie die Behebung von
-
 2
 
 Feuerschutz- und Feuerbekämpfungsmassnahmen, Beiträge – V
@@ -173,11 +172,11 @@ Fall die diesbezüglichen Bedingungen auf.
 Kreislaufsystem anzuordnen.
 4 Der Rohrdurchmesser der Hydrantenleitungen darf nicht unter 100 mm
 liegen.
-5 Die verlangte Mindestmenge in den Hydrantenleitungen beträgt 20 l/Sek.,
-um den gleichzeitigen Einsatz von 4 Strahlrohren mit einer Leistung von je
-5 l/Sek. mit einem Druck von mindestens 3 Atmosphären zu gewährleisten.
-Übersteigt der Druck 10 Atmosphären, so kann die Gebäudeversicherung
-den Einbau von Druckreduzier-Ventilen verlangen.
+5 Die verlangte Mindestmenge in den Hydrantenleitungen beträgt 20
+l/Sek., um den gleichzeitigen Einsatz von 4 Strahlrohren mit einer Leistung
+von je 5 l/Sek. mit einem Druck von mindestens 3 Atmosphären zu
+gewährleisten. Übersteigt der Druck 10 Atmosphären, so kann die
+Gebäudeversicherung den Einbau von Druckreduzier-Ventilen verlangen.
 6 Die Leitungen sind mindestens 1.00 m tief ins Erdreich zu versetzen,
 gemessen von der Bodenoberfläche bis Oberkant-Rohrleitung.
 7
@@ -199,6 +198,7 @@ Feuerschutz- und Feuerbekämpfungsmassnahmen, Beiträge – V
 Schieber-System ist so anzuordnen, dass bei Leitungsbruch oder
 Reparatur-Arbeiten in einem Abschnitt die andern Netzteile durch das
 Kreissystem gespiesen werden können.
+
 Art. 14
 Niederdruck
 Beträgt der Druck bei den Hydranten weniger als 3 Atmosphären wie in
@@ -233,7 +233,6 @@ Arbeits-Ausschreibung und Übergabe
 Arbeiten, welche auf über 100 000 Franken geschätzt werden, haben
 Gegenstand einer öffentlichen Ausschreibung zu sein, publiziert im
 Amtsblatt des Kantons.
-
 1
 
 5
@@ -326,9 +325,11 @@ Beschaffenheit und den Durchmesser der Schläuche.
 C. Gedeckte Behälter für die direkte Wasserentnahme (Feuerweiher)
 Art. 27
 Einzureichende Unterlagen
-1 Dem Beitragsgesuch sind ein Situationsplan im Massstab des
+Dem Beitragsgesuch sind ein Situationsplan im Massstab des
 Katasterplanes, die durch einen Tiefbau-Ingenieur ausgefertigten Baupläne
 und ein detaillierter Kostenvoranschlag beizulegen.
+
+1
 
 7
 
@@ -340,11 +341,15 @@ Feuerschutz- und Feuerbekämpfungsmassnahmen, Beiträge – V
 
 Die Vergleichsaufstellung der Eingaben ist vor Inangriffnahme der
 Arbeiten zu unterbreiten.
+
 Art. 28
+
 Bauausführung
+
 1 Der Standort eines Behälters für die direkte Wasserentnahme ist durch
+
 die Gebäudeversicherung zu genehmigen.
-2 Die Behälter sind in Beton auszuführen. Der Boden und die Wände
+Die Behälter sind in Beton auszuführen. Der Boden und die Wände
 müssen vollständig wasserundurchlässig sein. Die Betondecke ist so zu
 berechnen, dass sie ein Tanklöschfahrzeug trägt (10 Tonnen). Für die
 direkte Wasserentnahme durch die Pumpen sind in der Behälterdecke zwei
@@ -354,6 +359,8 @@ versehen.
 4 Die Behälter dürfen nicht gespiesen werden durch Abwasser,
 Brunnenüberläufe, Entwässerungsabflüsse usw.
 5 Offene Feuerweiher sind nicht beitragsberechtigt.
+2
+
 Art. 29
 Inhalt der Behälter
 1 Die Behälter für die direkte Wasserentnahme müssen einen Inhalt von
@@ -406,11 +413,17 @@ die Wirksamkeit der Stauvorrichtung zu prüfen, und der Bach ist von der
 Stauung aufwärts von Zeit zu Zeit zu reinigen.
 E. Material und persönliche Ausrüstung
 Art. 36
+
 Beitrags- Bedingungen
+
 1 Das Brandbekämpfungsmaterial muss den Normen und Richtlinien des
+
 Schweizerischen Feuerwehrverbandes (SFV) entsprechen.
+
 2 Die persönliche Ausrüstung der Feuerwehrmänner hat den Vorschriften
+
 der geltenden Verordnung über die Feuerpolizei zu genügen.
+
 Art. 37
 Beitragsgesuch
 Für alle Geräte- und Materialanschaffungen im Betrag von mehr als 3000
@@ -458,8 +471,8 @@ Mechanische Zweiradleitern und Auto-Drehleitern
 
 gemäss den Normen des SFV, bevor sie in den Dienst gestellt werden, zu
 prüfen.
-2 Für Leitern, die nicht restlos den Normen des SFV entsprechen, wird kein
-Beitrag gewährt.
+2 Für Leitern, die nicht restlos den Normen des SFV entsprechen, wird
+kein Beitrag gewährt.
 3 Die Leitern sind regelmässig gemäss den Richtlinien des SFV zu
 kontrollieren. Ist ihre Stabilität ungewiss, so muss bei der
 Gebäudeversicherung eine Prüfung verlangt werden.
@@ -542,14 +555,13 @@ Sinne, dass für den Kauf des Apparates dennoch ein Beitrag bezahlt
 wird. Der Entscheid wird von der Gebäudeversicherung gefällt.
 Art. 44
 Persönliche Ausrüstung
-Dem Beitragsgesuch mit Kostenvoranschlag ist ein Stoffmuster
+1 Dem Beitragsgesuch mit Kostenvoranschlag ist ein Stoffmuster
 beizulegen. Nur die Stoffarbe grau/schwarz ist zulässig.
 2 Die persönliche Ausrüstung umfasst mindestens: Helm, Weste, Hose und
 Gurt.
 3 Wasserdichte Westen, Offiziers- und Kader-Mützen sowie die
 Ausrüstung von Spezial-Mannschaften (Elektriker, Polizei usw.) sind
 beitragsberechtigt.
-1
 
 12
 
@@ -623,12 +635,13 @@ beizulegen.
 Arbeiten einzureichen.
 Art. 53
 Bauweise
-1
 Magazine für Motorspritzen, Tanklöschfahrzeuge und andere
 Motorfahrzeuge sind gemäss den Vorschriften der gültigen Verordnung
 über die Feuerpolizei, hinsichtlich Motorfahrzeuge, zu erstellen.
 2 Der Standort, auf welchem ein Magazin erstellt werden soll, ist
 vorgängig von der Gebäudeversicherung zu genehmigen.
+1
+
 Art. 54
 Prüfung des Projektes
 1 Die Projekte werden von der Gebäudeversicherung geprüft, welche die
@@ -746,6 +759,7 @@ Die Gebäudeversicherung kann ebenfalls die Organisation einer
 Betriebsfeuerwehr, die Beschaffung des nötigen Materials für die
 Bekämpfung von Brandausbrüchen und die Installation von
 Innenhydranten verlangen.
+
 J. Installation von Blitzableitern
 Art. 69
 Anrecht auf Beitrag
@@ -830,6 +844,7 @@ Feuerschutz- und Feuerbekämpfungsmassnahmen, Beiträge – V
 2 Der Beitrag wird nur gewährt, wenn die Brandmauer bis zum Dachfirst
 
 geführt wird.
+
 Art. 77
 Beitragsauszahlung
 1 Die Auszahlung des Beitrages erfolgt erst nach Anerkennung der
@@ -842,8 +857,15 @@ gestellt wurden.
 verursachten Kosten des Unternehmers, des Zimmermannes und des
 Dachdeckers berücksichtigt.
 4 Für Gebäudeteile, die noch anderweitig beitragsberechtigt sind,
-besonders vom Meliorationsamt, wird von der Gebäudeversicherung kein
-Beitrag gewährt.
+besonders
+vom
+Amt
+für
+Landwirtschaft,
+wird
+von
+der
+Gebäudeversicherung kein Beitrag gewährt.
 Verschiedene Bestimmungen
 Art. 78
 Betrügerische Machenschaften
@@ -878,6 +900,7 @@ Feuerschutz- und Feuerbekämpfungsmassnahmen, Beiträge – V
 Bei der Aufhebung oder beim Verkauf von subventionierten
 Installationen oder Material wird die volle oder teilweise Rückerstattung
 des Beitrages verlangt.
+
 Art. 82
 Verfall
 Der Beitragsanspruch verfällt:
