@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.55.1"
 title: "RÈGLEMENT fixant les émoluments en matière administrative"
 lang: "fr"
-version: "2007-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/4dc9077a-0254-4ae6-af74-a6c97d680cdc/html"
+version: "2007-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/3b2af9c6-34c7-4daa-94c6-10d6ec9dbd23/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19961"
 format: "portal-html"
 ---
@@ -420,15 +420,16 @@ arrête
 | 5. | Frais occasionnés par le contrôle des comptes effectués par l'autorité fiscale au sens de l'article 253 de la loi du 4 juillet 2000 sur les impôts directs cantonaux (LI <sup>[^25]</sup> ) |  | Fr. 250.- | à | Fr. 5000.- |
 | 6. | Autres études faites pour les contribuables ou les mandataires et conseils |  |  |  | Fr. 200.- par heure |
 | 7. | Décision sur recours en matière de Registre foncier |  | Fr. 90.- | à | Fr. 900.- |
-| 8. | En matière de surveillance des fondations: |  |  |  |  |
-|  | a) | Emolument annuel de surveillance (en fonction de la fortune) | Fr. 300.- | à | Fr. 3000.- |
-|  | b) | Mise sous surveillance, modification de statuts, liquidations partielle ou totale, dissolution, fusion, reprise de patrimoine | Fr. 300.- | à | Fr. 3000.- |
-|  | c) | Examen de règlement, de modification de règlement, de contrats et de plans de répartition | Fr. 300.- | à | Fr. 1000.- |
-|  | d) | Inscription, modification ou radiation d'une mention au registre de la prévoyance professionnelle | Fr. 300.- | à | Fr. 1000.- |
-|  | e) | Décision sur plainte ou tout autre acte | Fr. 300.- | à | Fr. 3000.- |
-|  | f) | Mesures propres à éliminer les insuffisances constatées | Fr. 1000.- | à | Fr. 3000.- |
+| 8. | En matière de surveillance des fondations : |  |  |  |  |
+|  | a) | Emolument annuel de surveillance (en fonction de la fortune) | Fr. 300.- | à | Fr. 5000.- |
+|  | b) | Mise sous surveillance, modification de statuts, dispense d'organe de révision, liquidation totale, dissolution, fusion, reprise de patrimoine | Fr. 300.- | à | Fr. 4000.- |
+|  | c) | Examen de règlement, de modification de règlement, de contrats, de conventions et de plans de répartition | Fr. 300.- | à | Fr. 4000.- |
+|  | d) | Inscription, modification ou radiation d'une mention au registre de la prévoyance professionnelle | Fr. 300.- | à | Fr. 2000.- |
+|  | e) | Décision sur plainte ou tout autre acte | Fr. 300.- | à | Fr. 5000.- |
+|  | f) | Mesures propres à éliminer les insuffisances constatées | Fr. 1000.- | à | Fr. 5000.- |
 |  | g) | Frais liés à des demandes de renseignements, de liste des fondations ou de copie de pièces | Fr. 50.- | à | Fr. 500.- |
-|  | h) | Frais de rappel et de sommation | Fr. 200.- |  |  |
+|  | h) | Demandes telles que prolongation de délai, dispense, etc. | Fr. 100.- | à | Fr. 500.- |
+|  | i) | Frais de rappel et de sommation | Fr. 200.- | à | Fr. 500.- |
 
 # Chapitre VIII Dispositions en matière de contentieux administratif
 
