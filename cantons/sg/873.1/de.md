@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "873.1"
 title: "Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/76367/de"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/76369/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15279"
 format: "pdf"
 ---
@@ -710,65 +710,66 @@ VI. Rechtspflege
 Einsprache bei der Verwaltung
 Art. 54.122
 1
-Gegen Verfügungen der Verwaltung über Versicherungswerte kann innert
+Gegen Verfügungen der Verwaltung über Versicherungspflicht,
+Versicherungswerte, Prämien und Versicherungsleistungen kann innert
 dreissig Tagen Einsprache erhoben werden.
 Rekurs bei der Verwaltungskommission
 Art. 55.123
-1 Verfügungen und Einspracheentscheide der Verwaltung über
-Versicherungspflicht, Versicherungswerte, Prämien und
-Versicherungsleistungen können innert vierzehn Tagen mit Rekurs bei der
-Verwaltungskommission angefochten werden.
+1
+Einspracheentscheide der Verwaltung über Versicherungspflicht,
+Versicherungswerte, Prämien und Versicherungsleistungen können innert
+vierzehn Tagen mit Rekurs bei der Verwaltungskommission angefochten
+werden.
 Beschwerde an das Verwaltungsgericht
 Art. 56.124
-1
-Gegen Entscheide der Verwaltungskommission über Versicherungspflicht,
+1 Gegen Entscheide der Verwaltungskommission über Versicherungspflicht,
 Versicherungswerte, Prämien und Versicherungsleistungen kann Beschwerde
+
 beim Verwaltungsgericht erhoben werden.
 
 Weitere Vorschriften
-Art. 57.
+Art. 57.125
 1
-Soweit dieses Gesetz nichts anderes bestimmt, finden die allgemeinen
-gesetzlichen Vorschriften über das Verfahren vor den
-Verwaltungsbehörden125 Anwendung.
+Soweit dieses Gesetz nichts anderes bestimmt, findet das Gesetz über die
+Verwaltungsrechtspflege126 Anwendung.
 2
-Vorbehalten bleiben die Vorschriften über das gerichtliche Verfahren 126 und
-über die Gebäude- und die Schadenschätzungen127.
+Vorbehalten bleiben die Vorschriften über das gerichtliche Verfahren und
+über die Gebäude- und die Schadenschätzungen.
 
 VII. Schlussbestimmungen
 Vorschriften der Regierung
-Art. 58.128
-1
-Die Regierung bestimmt auf dem Verordnungswege:
+Art. 58.127
+1 Die Regierung bestimmt auf dem Verordnungswege:
 1. welche Bauten und Gebäudebestandteile nicht unter die Versicherung
 fallen und welche Sachen und Einrichtungen, die nicht
 Gebäudebestandteile sind, in die Versicherung einbezogen werden;
 2. die Schätzungsregeln;
 3. die Beiträge aus dem Feuerschutzfond und aus dem Fond für die
 Verhütung von Elementarschäden.
-2 Die Regierung bestimmt den Sitz der Anstalt und erlässt die übrigen zum
+2
 
+Die Regierung bestimmt den Sitz der Anstalt und erlässt die übrigen zum
 Vollzuge dieses Gesetzes erforderlichen Vorschriften.
-3
-Die politischen Gemeinden können zur Mitwirkung beim Vollzug
+3 Die politischen Gemeinden können zur Mitwirkung beim Vollzug
 herangezogen werden.
 
-Art. 59. 129
+Art. 59. 128
 Aufhebung bisherigen Rechtes
 Art. 60.
-1 Das Gesetz über die Gebäudeversicherung vom 22. Juni 1925 130 wird
+1
+Das Gesetz über die Gebäudeversicherung vom 22. Juni 1925 129 wird
 aufgehoben.
 Übergangsbestimmungen
-Art. 61.131
-Art. 62.132
-Art. 63.133
+Art. 61.130
+Art. 62.131
+Art. 63.132
 Vollzugsbeginn
 Art. 64.
-1 Die Regierung 134 bestimmt, wann dieses Gesetz in Vollzug tritt. 135
+1 Die Regierung 133 bestimmt, wann dieses Gesetz in Vollzug tritt. 134
 
-Schlussbestimmungen des II. Nachtragsgesetzes vom 11. Januar 1996136
+Schlussbestimmungen des II. Nachtragsgesetzes vom 11. Januar 1996135
 II.
-Das Gesetz über den Feuerschutz vom 18. Juni 1968 137 wird wie folgt
+Das Gesetz über den Feuerschutz vom 18. Juni 1968 136 wird wie folgt
 geändert:
 
 Überschrift nach Art. 51quinquies (neu). IIIbis. Beiträge
@@ -784,11 +785,10 @@ fest. Sie kann Veranlagung und Bezug der
 Gebäudeversicherungsanstalt übertragen.
 III.
 
-Im Gesetz über die Gebäudeversicherung vom 26. Dezember 1960 138 wird
+Im Gesetz über die Gebäudeversicherung vom 26. Dezember 1960 137 wird
 «Regierungsrat» unter Anpassung an den Text ersetzt durch «Regierung».
 
 1 nGS 1, 467; nGS 12-27; nGS 13-118. Vom Grossen Rat erlassen am
-
 24. November 1960, nach unbenützter Referendumsfrist rechtsgültig
 geworden am 26. Dezember 1960, in Vollzug ab 1. Januar 1961. Geändert
 durch Art. 127 VRP vom 16. Mai 1965, nGS 3, 477 (sGS 951.1); Art. 60 FSG
@@ -799,7 +799,8 @@ Vollzug ab 1. März 1977; Art. 22 bis 24 und die Aufhebung von Art. 25 und
 Schlussbestimmungen des VII. Nachtrags zur VV zum GVG, sGS 873.11; II.
 NG vom 11. Januar 1996, nGS 31-133; Abschnitt II Ziff. 5 des NG zum
 StVG vom 1. Juli 1999, nGS 35-15 (sGS 140.1); Art. 16 GGS vom
-9. November 2000, nGS 35-64 (sGS 814.1).
+9. November 2000, nGS 35-64 (sGS 814.1); Abschnitt II Ziff. 23 des
+V. Nachtrag zur VRP vom 23. Januar 2007, nGS 42-55 (sGS 951.1).
 2 ABl 1959, 1016.
 3 G über die Gebäudeversicherung vom 22. Juni 1925, bGS 4, 589.
 4 Eingefügt durch II. NG.
@@ -859,9 +860,9 @@ Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
 52 Fassung gemäss II. NG
 53 sGS 873.11.
 54 Fassung gemäss II. NG.
+
 55 Fassung gemäss II. NG.
 56 Fassung gemäss II. NG.
-
 57 Eingefügt durch II. NG.
 58 sGS 873.11.
 59 Eingefügt durch II. NG.
@@ -932,9 +933,9 @@ März 1949, SR 510.30.
 115 Vgl. Art. 41 ff. des BG betreffend die Ergänzung des Schweizerischen
 Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
 220.
+
 116 Vgl. Art. 149 Abs. 1 des BG betreffend die Ergänzung des
 Schweizerischen Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom
-
 30. März 1911, SR 220.
 117 Vgl. Art. 149 Abs. 2 des BG betreffend die Ergänzung des
 Schweizerischen Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom
@@ -952,23 +953,19 @@ sGS 161.1.
 Blitzschutzkontrolleure, sGS 871.13.
 121 G über Beitragsleistung von Feuerversicherungsgesellschaften zu
 Feuerlöschzwecken, sGS 872.1.
-122 Geändert durch GGS.
-123 Geändert durch GGS.
+122 Geändert durch V. Nachtrag zur VRP.
+123 Geändert durch V. Nachtrag zur VRP.
 124 Geändert durch GGS.
-125 Art. 6 ff. VRP, sGS 951.1.
-126 nGS 22-56 (sGS 961.1).
-127 Der Vorbehalt ist in Bezug auf die Gebäude- und die Schadenschätzung
-überholt durch die Gesetzgebung über die Durchführung der
-Grundstückschätzung, sGS 814.1 und 814.11, sowie die V zum GVG, sGS
-873.11.
-128 Geändert durch GGS.
-129 Aufgehoben durch StG.
-130 bGS 4, 589.
+125 Geändert durch V. Nachtrag zur VRP.
+126 sGS 951.1.
+127 Geändert durch GGS.
+128 Aufgehoben durch StG.
+129 bGS 4, 589.
+130 Überholt durch Vollzug.
 131 Überholt durch Vollzug.
 132 Überholt durch Vollzug.
-133 Überholt durch Vollzug.
-134 Fassung gemäss II. NG.
-135 In Vollzug ab 1. Januar 1961.
-136 nGS 31-133.
-137 sGS 871.1.
-138 sGS 873.1.
+133 Fassung gemäss II. NG.
+134 In Vollzug ab 1. Januar 1961.
+135 nGS 31-133.
+136 sGS 871.1.
+137 sGS 873.1.
