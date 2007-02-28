@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.16"
 title: "Beschluss über die Kantonsbeiträge an die Bodenverbesserungen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/19762/de"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/19763/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4570"
 format: "pdf"
 ---
@@ -60,8 +60,8 @@ Raumplanung Rechnung getragen.
 grundsätzlich nur im Rahmen der vom Grossen Rat genehmigten
 Voranschlagskredite getroffen werden.
 3 Reichen die verfügbaren Kredite nicht zur Finanzierung aller
-Beitragsgesuche aus, so legt das Meliorationsamt die Prioritäten für die
-hängigen und die später eingereichten Gesuche fest.
+Beitragsgesuche aus, so legt das Amt für Landwirtschaft die Prioritäten für
+die hängigen und die später eingereichten Gesuche fest.
 Art. 3
 1 Die in diesem Beschluss festgelegten Beitragssätze und Pauschalbeträge
 können geändert werden, um den Bundesbeiträgen und dem
@@ -88,6 +88,23 @@ Kosten niedriger sind.
 
 Bodenverbesserungen, Kantonsbeiträge – B
 
+Art. 4a
+1 Die Direktion der Institutionen und der Land- und Forstwirtschaft kann
+dem Amt für Landwirtschaft die Zuständigkeit übertragen, über Gesuche
+bis 50 000 Franken zu entscheiden.
+2
+Die
+Beitragsgesuche
+werden
+der
+Kommission
+für
+die
+Strukturverbesserungen in der Landwirtschaft zur Stellungnahme
+unterbreitet, wenn es sich um Beträge von über 150 000 Franken handelt,
+oder, wenn für das gleiche Objekt mehrere Hilfen gewährt werden können
+(kombinierte Finanzhilfe), der Gesamtbetrag mehr als 250 000 Franken
+beträgt.
 Art. 5
 Die Bundesgesetzgebung über Beiträge an Strukturverbesserungen in der
 Landwirtschaft gilt sinngemäss für alle in diesem Beschluss nicht
@@ -119,44 +136,20 @@ Ausnahmsweise kann ein Zuschlag von max. 3 Prozentpunkten
 gewährt werden, insbesondere wenn die Finanzierung des
 Unternehmens eine ausserordentliche Belastung für die entsprechende
 Region darstellt. Bevor sich der Staatsrat dazu äussert, holt er die
-Stellungnahme der Konsultativkommission für Meliorationsfragen ein.
-b) Landwirtschaftliche Hochbauten
-1. Ökonomiegebäude, Alpgebäude und ihre Nebengebäude:
-– Bauten von Betrieben in der VHz und Bz 1–4:
-• Pauschale von 90 % des Pauschalbeitrags des Bundes
-– Bauten von Betrieben in der Tz:
-• Pauschale von 60 % des für die VHz vorgesehenen
-Pauschalbeitrags des Bundes
-2. Hofdüngeranlagen:
-– Anlagen von Betrieben in der VHz und Bz 1–4:
-• Pauschale in der Höhe des Pauschalbeitrags des Bundes
-– Anlagen von Betrieben in der Tz:
+Stellungnahme der Kommission für die Strukturverbesserungen in der
+Landwirtschaft ein.
 
 3
 
 917.16
 
 Bodenverbesserungen, Kantonsbeiträge – B
-•
 
-Pauschale von 80 % des für die VHz vorgesehenen
-Pauschalbeitrags
-– Anlagen für die Schweineställe von Dorfsennereien oder deren
-Anlagen zur Verwertung der Nebenprodukte sowie Anlagen der
-Gemeinden der Klassen 3–6 und der übrigen öffentlichrechtlichen Körperschaften:
-• Pauschale von 80 % des Pauschalbeitrags für Anlagen der
-in derselben Region gelegenen Betriebe
-Für Anlagen, die den Hofdünger von mindestens zwei Betrieben
-aufnehmen, wird ein Zuschlag von höchstens 10 % gewährt.
-Bei Anlagen, die ohne Unterstützung des Bundes erstellt werden,
-gewährleistet der Kanton den Anteil des Bundes.
-Bei offenen Jauchegruben werden die Pauschalbeiträge um 20 %
-gekürzt.
-3. Gemeinschaftliche Bauten und Einrichtungen zur Verarbeitung und
-Lagerung regionaler landwirtschaftlicher Erzeugnisse in der Bz 1–
-4:
-• Satz von 10 %, jedoch höchstens 50 000 Franken pro
-Unternehmen.
+b) Landwirtschaftliche Hochbauten
+– in der VHz und Bz 1–4: Pauschale von 90 % des Pauschalbeitrags
+des Bundes;
+– in der Tz: Pauschale von 60 % des für die VHz vorgesehenen
+Pauschalbeitrags des Bundes.
 c) Wege
 Tz
 
@@ -170,17 +163,33 @@ Beitragssatz anhand der
 Gemeindeklassifikation gemäss
 folgender Tabelle festgelegt:
 Klasse 1
-–
+4%
 Klasse 2
-–
+5%
 Klasse 3
-–
+6%
 Klasse 4
-–
+7%
 Klasse 5
-–
+8%
 Klasse 6
-–
+9%
+– Besteht die Bauherrschaft
+aus Eigentümerinnen und
+Eigentümern, unabhängig
+davon, ob sie
+genossenschaftlich
+organisiert sind
+12 %
+3. Alpwege und Hofzufahrten,
+bei aussergewöhnlichen
+Umständen (sehr hohe Kosten
+und beschränkte finanzielle
+Mittel des Bauherrn)
+25 %
+4. Güterwege, im
+Zusammenhang mit einer
+freiwilligen Flurbereinigung
 
 Zonen
 VHz + Bz1
@@ -205,29 +214,6 @@ Bz 2–4
 20 %
 22 %
 
-4
-
-917.16
-
-Bodenverbesserungen, Kantonsbeiträge – B
-
-– Sind ein oder mehrere
-Eigentümer Bauherr,
-unabhängig davon, ob sie
-genossenschaftlich
-organisiert sind
-–
-3. Alpwege und Hofzufahrten, bei
-aussergewöhnlichen Umständen
-(sehr hohe Kosten und
-beschränkte finanzielle Mittel
-des Bauherrn)
-25 %
-4. Güterwege, im Zusammenhang
-mit einer freiwilligen
-Flurbereinigung
-18 %
-
 21 %
 
 23 %
@@ -235,6 +221,17 @@ Flurbereinigung
 35 %
 
 40 %
+
+4
+
+917.16
+
+Bodenverbesserungen, Kantonsbeiträge – B
+
+oder, falls nicht nötig, ohne
+eine solche
+
+18 %
 
 21 %
 
@@ -270,6 +267,10 @@ Bodenverbesserungsunternehmen, deren anrechenbare Kosten auf unter 15
 Franken veranschlagt wird, sowie an die von mehreren Eigentümern, einer
 Bodenverbesserungskörperschaft oder mehreren Gemeinden realisierten
 Unternehmen, deren beitragsberechtigte Kosten auf unter 30 000 Franken
+veranschlagt werden bzw. deren Beitrag auf unter 8000 Franken
+veranschlagt wird, werden keine Beiträge ausgerichtet.
+2 Für landwirtschaftliche Hochbauten werden jedoch keine Beiträge unter
+8000 Franken gewährt.
 
 5
 
@@ -277,10 +278,6 @@ Bodenverbesserungen, Kantonsbeiträge – B
 
 917.16
 
-veranschlagt werden bzw. deren Beitrag auf unter 8000 Franken
-veranschlagt wird, werden keine Beiträge ausgerichtet.
-2 Für landwirtschaftliche Hochbauten werden jedoch keine Beiträge unter
-8000 Franken gewährt.
 3. KAPITEL
 Fonds für Bodenverbesserungen
 Art. 8
@@ -290,8 +287,8 @@ Bodenverbesserungen unterstützt werden:
 a) die Studien auf dem Gebiet der Kulturtechnik und der
 landwirtschaftlichen Hochbauten sowie der Anwendung von neuen
 Techniken auf diesem Gebiet bis zum Satz von 30 %;
-b) die Bodenverbesserungsunternehmen von geringer Kostenhöhe bis zum
-Satz von 35 %, höchstens jedoch 40 000 Franken pro Fall;
+b) die Bodenverbesserungsunternehmen von geringer Kostenhöhe bis
+zum Satz von 35 %, höchstens jedoch 40 000 Franken pro Fall;
 c) die freiwilligen landwirtschaftlichen Flurbereinigungen, die in
 wirtschaftlicher Form durchgeführt werden, bis zum Satz von 30 %;
 d) die Wiederinstandstellung von Alpwegen für die durch Naturgewalten
@@ -313,6 +310,9 @@ Bodenverbesserungskörperschaft oder mehreren Gemeinden realisiert
 werden und deren beitragsberechtigte Kosten auf unter 30 000 Franken
 veranschlagt werden, werden keine Beiträge des Fonds für
 Bodenverbesserungen ausgerichtet.
+2 Für Unternehmen nach Artikel 8 Bst. b, die landwirtschaftliche
+Hochbauten betreffen, werden jedoch keine Beiträge unter 8000 Franken
+gewährt.
 
 6
 
@@ -320,11 +320,6 @@ Bodenverbesserungen, Kantonsbeiträge – B
 
 917.16
 
-2
-
-Für Unternehmen nach Artikel 8 Bst. b, die landwirtschaftliche
-Hochbauten betreffen, werden jedoch keine Beiträge unter 8000 Franken
-gewährt.
 4. KAPITEL
 Schlussbestimmungen
 Art. 10
