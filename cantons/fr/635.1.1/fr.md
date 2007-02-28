@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.1.1"
 title: "Gesetz über die Handänderungs- und Grundpfandrechtssteuern"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/25889/fr"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/25891/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5697"
 format: "pdf"
 ---
@@ -189,12 +189,14 @@ société immobilière à un détenteur de droits de participation revêtant la
 qualité de personne physique, en proportion de ses droits et en cas de
 liquidation totale de la société;
 l) les transferts immobiliers déterminés par des opérations
-d’améliorations foncières et visés par le Service des améliorations
-foncières ou le Service des forêts et de la faune ainsi que les transferts
-de propriétés réalisés en vue d’une régularisation peu importante de
-limites dictées par des raisons cadastrales;
+d’améliorations foncières et visés par le service en charge des
+améliorations foncières 1) ou le Service des forêts et de la faune ainsi
+que les transferts de propriétés réalisés en vue d’une régularisation peu
+importante de limites dictées par des raisons cadastrales;
 m) les cas expressément prévus par d’autres dispositions légales.
 2 Les partenaires enregistrés ont le même statut que les époux.
+1) Actuellement : Service de l’agriculture.
+
 Art. 10
 2. Gages immobiliers
 Sont exonérés des droits sur les gages immobiliers:
@@ -221,7 +223,6 @@ d) par le cédant du droit d’acquérir un immeuble ou une part d’immeuble,
 respectivement par le renonçant à un tel droit, et par le cédant d’un
 droit de préemption ou le renonçant à un tel droit;
 e) par le propriétaire de l’objet du gage en matière de gage immobilier.
-
 5
 
 Droits de mutation et droits sur les gages immobiliers – L
