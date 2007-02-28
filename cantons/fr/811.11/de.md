@@ -3,184 +3,161 @@ jurisdiction: "FR"
 number: "811.11"
 title: "Verordnung über den Bodenschutz"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/27721/de"
+version: "2007-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/811.11/versions/5453/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5943"
-format: "pdf"
+format: "lexwork"
 ---
 
 811.11
-Verordnung
-vom 20. August 2002
 
-über den Bodenschutz
+Verordnung über den Bodenschutz
+
+vom 20.08.2002 (Fassung in Kraft getreten am 01.03.2007)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf die Artikel 33, 34, 35 und 42 des Bundesgesetzes vom 7.
-Oktober 1983 über den Umweltschutz (USG);
-gestützt auf den Artikel 27 des Bundesgesetzes vom 24. Januar 1991 über
-den Schutz der Gewässer (GSchG);
-gestützt auf die Bundesverordnung vom 1. Juli 1998 über Belastungen des
-Bodens (VBBo);
-gestützt auf den Artikel 60 und den Anhang 4.5 der Bundesverordnung
-vom 9. Juni 1986 über umweltgefährdende Stoffe (StoV);
-auf Antrag der Baudirektion und der Direktion des Innern und der
-Landwirtschaft,
+
+gestützt auf die Artikel 33, 34, 35 und 42 des Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz (USG);
+
+gestützt auf den Artikel 27 des Bundesgesetzes vom 24. Januar 1991 über den Schutz der Gewässer (GSchG);
+
+gestützt auf die Bundesverordnung vom 1. Juli 1998 über Belastungen des Bodens (VBBo);
+
+gestützt auf den Artikel 60 und den Anhang 4.5 der Bundesverordnung vom 9. Juni 1986 über umweltgefährdende Stoffe (StoV);
+
+auf Antrag der Baudirektion und der Direktion des Innern und der Landwirtschaft,
 
 beschliesst:
-Art. 1
-Vollzugsorgane
-Die Vollzugsorgane für die Bestimmungen über den Bodenschutz sind:
-a) die Raumplanungs-, Umwelt- und Baudirektion;
-b) die Direktion der Institutionen und der Land- und Forstwirtschaft;
-c) das Amt für Umwelt;
-d) das Amt für Landwirtschaft (LwA);
-e) das Landwirtschaftliche Institut des Kantons Freiburg;
-f) das Amt für Wald, Wild und Fischerei;
-g) das Meliorationsamt;
-h) das Bau- und Raumplanungsamt.
 
-1
+###### Art. 1 Vollzugsorgane
 
-Bodenschutz – V
+<sup>1</sup> Die Vollzugsorgane für die Bestimmungen über den Bodenschutz sind:
 
-811.11
+- a) die Raumplanungs-, Umwelt- und Baudirektion;
+- b) die Direktion der Institutionen und der Land- und Forstwirtschaft;
+- c) das Amt für Umwelt;
+- d) das Amt für Landwirtschaft (LwA);
+- e) das Landwirtschaftliche Institut des Kantons Freiburg;
+- f) das Amt für Wald, Wild und Fischerei;
+- g) …
+- h) das Bau- und Raumplanungsamt.
 
-Art. 2
-Begriffe
-1 Landwirtschaftliche Böden sind Böden in einer Landwirtschaftszone oder
-Böden in einer Bauzone, die noch landwirtschaftlich genutzt werden.
-2 Die Waldböden umfassen alle mit Wald bewachsenen Böden.
-3 Nicht landwirtschaftliche Böden sind Böden in einer Bauzone, die nicht
-landwirtschaftlich genutzt werden.
-Art. 3
+###### Art. 2 Begriffe
 
-Zuständigkeiten der Raumplanungs-, Umwelt- und
-Baudirektion
-1 Bei chemischen Belastungen von landwirtschaftlichen und nicht
-landwirtschaftlichen Böden, die nicht auf die landwirtschaftliche Nutzung
-zurückzuführen sind, trifft die Raumplanungs-, Umwelt- und Baudirektion
-die Entscheide gemäss Artikel 8 Abs. 3 und 4, Artikel 9 Abs. 2 und Artikel
-10 VBBo.
-2 Sie kann bestimmte Entscheide für die in Absatz 1 genannten Fälle dem
-Amt für Umwelt delegieren.
-Art. 4
+<sup>1</sup> Landwirtschaftliche Böden sind Böden in einer Landwirtschaftszone oder Böden in einer Bauzone, die noch landwirtschaftlich genutzt werden.
 
-Zuständigkeiten der Direktion der Institutionen und der Landund Forstwirtschaft
-1 Die Direktion der Institutionen und der Land- und Forstwirtschaft trifft
-die Entscheide gemäss Artikel 6 Abs. 2, Artikel 8 Abs. 3 und 4, Artikel 9
-Abs. 2 und Artikel 10 VBBo für Waldböden sowie für landwirtschaftliche
-Böden bei physikalischen oder chemischen Belastungen, die auf die
-landwirtschaftliche Nutzung zurückzuführen sind.
-2 Sie kann bestimmte Entscheide für die in Absatz 1 genannten Fälle dem
-Amt für Landwirtschaft oder dem Amt für Wald, Wild und Fischerei
-delegieren.
-Art. 5
-Aufgaben des Amts für Umwelt
-1 Das Amt für Umwelt vollzieht die Aufgaben nach Artikel 4 Abs. 1 und 3,
-Artikel 5, Artikel 8 Abs. 1 und 2 und Artikel 9 Abs. 1 VBBo für die nicht
-landwirtschaftlichen Böden.
-2 Es sorgt für die Anwendung der VBBo bei Bodenveränderungen auf
-Baustellen in einer Bauzone. Zu diesem Zweck kann es vom Bauherrn eine
-bodenkundliche Baubegleitung durch eine Fachstelle verlangen.
-3 Es gewährleistet die Koordination mit dem Kataster der belasteten
-Standorte.
+<sup>2</sup> Die Waldböden umfassen alle mit Wald bewachsenen Böden.
 
-2
+<sup>3</sup> Nicht landwirtschaftliche Böden sind Böden in einer Bauzone, die nicht landwirtschaftlich genutzt werden.
 
-Bodenschutz – V
+###### Art. 3 Zuständigkeiten der Raumplanungs-, Umwelt- und Baudirektion
 
-811.11
+<sup>1</sup> Bei chemischen Belastungen von landwirtschaftlichen und nicht landwirtschaftlichen Böden, die nicht auf die landwirtschaftliche Nutzung zurückzuführen sind, trifft die Raumplanungs-, Umwelt- und Baudirektion die Entscheide gemäss Artikel 8 Abs. 3 und 4, Artikel 9 Abs. 2 und Artikel 10 VBBo.
 
-Art. 6
-Aufgaben des Amts für Landwirtschaft
-1 Das Amt für Landwirtschaft wirkt beim Vollzug von Artikel 4 Abs. 1 und
-3, Artikel 5, Artikel 8 Abs. 1 und 2 und Artikel 9 Abs. 1 VBBo bei
-landwirtschaftlichen Böden mit, indem es die im Rahmen des ökologischen
-Leistungsnachweises erforderlichen Kontrollen durchführt.
-2 Es achtet unter Vorbehalt von Artikel 9 auf die Anwendung der VBBo
-bei Bodenveränderungen auf Baustellen in Landwirtschaftszonen. Zu
-diesem Zweck kann es vom Bauherrn eine bodenkundliche Baubegleitung
-durch eine Fachstelle verlangen.
-3
-Es begutachtet die Baubewilligungsgesuche für Anlagen zur
-Nutztierhaltung.
-Art. 7
+<sup>2</sup> Sie kann bestimmte Entscheide für die in Absatz 1 genannten Fälle dem Amt für Umwelt delegieren.
 
-Aufgaben des Landwirtschaftlichen Instituts des Kantons
-Freiburg
-1 Das Landwirtschaftliche Institut des Kantons Freiburg übernimmt die
-Aufgaben, die zur Vermeidung von physikalischen Bodenbelastungen auf
-landwirtschaftlichen Böden (Anbautechnik, aktive Massnahmen usw.) und
-von chemischen Bodenbelastungen, die durch die landwirtschaftliche
-Nutzung verursacht werden können, erforderlich sind.
-2 Es vollzieht die Aufgaben nach Artikel 4 Abs. 1 und 3, Artikel 5, Artikel
-8 Abs. 1 und 2 und Artikel 9 Abs. 1 VBBo für landwirtschaftliche Böden,
-mit Ausnahme der Kontrolle der Bodenschutzmassnahmen im Rahmen des
-ökologischen Leistungsnachweises.
-3 Es kontrolliert die Düngerbilanzen für diejenigen Flächen, die für die
-Ausbringung des aus rezykliertem organischem Material bestehenden
-Düngers
-notwendig
-sind,
-namentlich
-im
-Rahmen
-der
-Baubewilligungsgesuche für Anlagen zur Nutztierhaltung.
-Art. 8
-Aufgaben des Amts für Wald, Wild und Fischerei
-1 Das Amt für Wald, Wild und Fischerei übernimmt die Aufgaben zur
-Vermeidung von Bodenbelastungen im Wald, insbesondere die im Artikel
-6 VBBo erwähnten Aufgaben.
-2 Es vollzieht ausserdem die Aufgaben nach Artikel 4 Abs. 1 und 3, Artikel
-5, Artikel 8 Abs. 1 und 2 und Artikel 9 Abs. 1 VBBo für die Waldböden.
-Art. 9
-Aufgaben des Meliorationsamts
-1 Das Meliorationsamt achtet vor der Genehmigung durch die Direktion
-der Institutionen und der Land- und Forstwirtschaft auf die Anwendung
-der VBBo bei Bodenveränderungen aufgrund von Meliorationsprojekten.
+###### Art. 4 Zuständigkeiten der Direktion der Institutionen und der Land- und Forstwirtschaft
 
-3
+<sup>1</sup> Die Direktion der Institutionen und der Land- und Forstwirtschaft trifft die Entscheide gemäss Artikel 6 Abs. 2, Artikel 8 Abs. 3 und 4, Artikel 9 Abs. 2 und Artikel 10 VBBo für Waldböden sowie für landwirtschaftliche Böden bei physikalischen oder chemischen Belastungen, die auf die landwirtschaftliche Nutzung zurückzuführen sind.
 
-Bodenschutz – V
+<sup>2</sup> Sie kann bestimmte Entscheide für die in Absatz 1 genannten Fälle dem Amt für Landwirtschaft oder dem Amt für Wald, Wild und Fischerei delegieren.
 
-811.11
+###### Art. 5 Aufgaben des Amts für Umwelt
 
-2 Es prüft vor der Genehmigung durch die Direktion der Institutionen und
+<sup>1</sup> Das Amt für Umwelt vollzieht die Aufgaben nach Artikel 4 Abs. 1 und 3, Artikel 5, Artikel 8 Abs. 1 und 2 und Artikel 9 Abs. 1 VBBo für die nicht landwirtschaftlichen Böden.
 
-der Land- und Forstwirtschaft, ob aktive Bodenschutzmassnahmen gegen
-die Erosion in die Meliorationsprojekte integriert wurden, insbesondere bei
-Güterzusammenlegungen.
-Art. 10
-Aufgaben des Bau- und Raumplanungsamts
-Das Bau- und Raumplanungsamt achtet in Zusammenarbeit mit den
-betroffenen Dienststellen auf die Berücksichtigung der im kantonalen
-Richtplan genannten Grundsätze, insbesondere zur Dimensionierung der
-Bauzonen und zur Erhaltung der guten Ackerböden und Waldflächen.
-Art. 11
-Koordination
-1 Die Koordinationsgruppe für den Boden besteht aus Vertretern des Amts
-für Umwelt, des Landwirtschaftlichen Instituts des Kantons Freiburg, des
-Amts für Landwirtschaft, des Bau- und Raumplanungsamts, des Amts für
-Wald, Wild und Fischerei und des Meliorationsamtes. Sie erarbeitet das
-kantonale Bodenschutzkonzept nach den Zielen und Grundsätzen des
-kantonalen
-Richtplans
-und
-nach
-den
-Ergebnissen
-des
-Bodenbeobachtungsnetzes.
-2 Der dem Amt für Umwelt angegliederte Koordinator für den Boden sorgt
-für die allgemeine Koordination des qualitativen und quantitativen
-Bodenschutzes, welche die notwendigen Beziehungen zu den anderen
-Kantonen und den Bundesbehörden umfasst.
-3 Die Aufgaben des Koordinators für den Boden werden in einem
-Pflichtenheft festgelegt und von den zuständigen Direktionen genehmigt.
-Art. 12
-Inkrafttreten
-Diese Verordnung tritt am 1. September 2002 in Kraft.
+<sup>2</sup> Es sorgt für die Anwendung der VBBo bei Bodenveränderungen auf Baustellen in einer Bauzone. Zu diesem Zweck kann es vom Bauherrn eine bodenkundliche Baubegleitung durch eine Fachstelle verlangen.
 
-4
+<sup>3</sup> Es gewährleistet die Koordination mit dem Kataster der belasteten Standorte.
+
+###### Art. 6 Aufgaben des Amts für Landwirtschaft
+
+<sup>1</sup> Das Amt für Landwirtschaft wirkt beim Vollzug von Artikel 4 Abs. 1 und 3, Artikel 5, Artikel 8 Abs. 1 und 2 und Artikel 9 Abs. 1 VBBo bei landwirtschaftlichen Böden mit, indem es die im Rahmen des ökologischen Leistungsnachweises erforderlichen Kontrollen durchführt.
+
+<sup>2</sup> Es achtet auf die Anwendung der VBBo bei Bodenveränderungen auf Baustellen in Landwirtschaftszonen. Zu diesem Zweck kann es vom Bauherrn eine bodenkundliche Baubegleitung durch eine Fachstelle verlangen.
+
+<sup>2<sup>bis</sup></sup> Es prüft vor der Genehmigung durch die Direktion der Institutionen und der Land- und Forstwirtschaft, ob insbesondere bei Güterzusammenlegungen aktive Bodenschutzmassnahmen gegen die Erosion in die Meliorationsprojekte integriert wurden.
+
+<sup>3</sup> Es begutachtet die Baubewilligungsgesuche für Anlagen zur Nutztierhaltung.
+
+###### Art. 7 Aufgaben des Landwirtschaftlichen Instituts des Kantons Freiburg
+
+<sup>1</sup> Das Landwirtschaftliche Institut des Kantons Freiburg übernimmt die Aufgaben, die zur Vermeidung von physikalischen Bodenbelastungen auf landwirtschaftlichen Böden (Anbautechnik, aktive Massnahmen usw.) und von chemischen Bodenbelastungen, die durch die landwirtschaftliche Nutzung verursacht werden können, erforderlich sind.
+
+<sup>2</sup> Es vollzieht die Aufgaben nach Artikel 4 Abs. 1 und 3, Artikel 5, Artikel 8 Abs. 1 und 2 und Artikel 9 Abs. 1 VBBo für landwirtschaftliche Böden, mit Ausnahme der Kontrolle der Bodenschutzmassnahmen im Rahmen des ökologischen Leistungsnachweises.
+
+<sup>3</sup> Es kontrolliert die Düngerbilanzen für diejenigen Flächen, die für die Ausbringung des aus rezykliertem organischem Material bestehenden Düngers notwendig sind, namentlich im Rahmen der Baubewilligungsgesuche für Anlagen zur Nutztierhaltung.
+
+###### Art. 8 Aufgaben des Amts für Wald, Wild und Fischerei
+
+<sup>1</sup> Das Amt für Wald, Wild und Fischerei übernimmt die Aufgaben zur Vermeidung von Bodenbelastungen im Wald, insbesondere die im Artikel 6 VBBo erwähnten Aufgaben.
+
+<sup>2</sup> Es vollzieht ausserdem die Aufgaben nach Artikel 4 Abs. 1 und 3, Artikel 5, Artikel 8 Abs. 1 und 2 und Artikel 9 Abs. 1 VBBo für die Waldböden.
+
+###### Art. 9 …
+
+###### Art. 10 Aufgaben des Bau- und Raumplanungsamts
+
+<sup>1</sup> Das Bau- und Raumplanungsamt achtet in Zusammenarbeit mit den betroffenen Dienststellen auf die Berücksichtigung der im kantonalen Richtplan genannten Grundsätze, insbesondere zur Dimensionierung der Bauzonen und zur Erhaltung der guten Ackerböden und Waldflächen.
+
+###### Art. 11 Koordination
+
+<sup>1</sup> In der Koordinationsgruppe für den Boden sind das Amt für Umwelt, das Landwirtschaftliche Institut des Kantons Freiburg, das Amt für Landwirtschaft, das Bau- und Raumplanungsamt und das Amt für Wald, Wild und Fischerei vertreten. Sie erarbeitet das kantonale Bodenschutzkonzept nach den Zielen und Grundsätzen des kantonalen Richtplans und nach den Ergebnissen des Bodenbeobachtungsnetzes.
+
+<sup>2</sup> Der dem Amt für Umwelt angegliederte Koordinator für den Boden sorgt für die allgemeine Koordination des qualitativen und quantitativen Bodenschutzes, welche die notwendigen Beziehungen zu den anderen Kantonen und den Bundesbehörden umfasst.
+
+<sup>3</sup> Die Aufgaben des Koordinators für den Boden werden in einem Pflichtenheft festgelegt und von den zuständigen Direktionen genehmigt.
+
+###### Art. 12 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. September 2002 in Kraft.
+
+2002_081
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 20.08.2002 | Erlass | Grunderlass | 01.09.2002 | 2002_081 |
+| 14.11.2002 | Art. 1 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 3 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 4 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 5 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 9 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 11 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 6 | geändert | 01.01.2003 | 2002_120 (d) |
+| 14.11.2002 | Art. 7 | geändert | 01.01.2003 | 2002_120 (d) |
+| 14.11.2002 | Art. 8 | geändert | 01.01.2003 | 2002_120 (d) |
+| 14.11.2002 | Art. 10 | geändert | 01.01.2003 | 2002_120 (f) |
+| 08.04.2003 | Art. 1 | geändert | 01.01.2003 | 2003_054 |
+| 08.04.2003 | Art. 4 | geändert | 01.01.2003 | 2003_054 |
+| 08.04.2003 | Art. 6 | geändert | 01.01.2003 | 2003_054 |
+| 08.04.2003 | Art. 11 | geändert | 01.01.2003 | 2003_054 |
+| 27.03.2007 | Art. 1 | geändert | 01.03.2007 | 2007_044 |
+| 27.03.2007 | Art. 6 | geändert | 01.03.2007 | 2007_044 |
+| 27.03.2007 | Art. 9 | aufgehoben | 01.03.2007 | 2007_044 |
+| 27.03.2007 | Art. 11 | geändert | 01.03.2007 | 2007_044 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 20.08.2002 | 01.09.2002 | 2002_081 |
+| Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 1 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 1 | geändert | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 4 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 5 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 6 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 6 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 6 | geändert | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Art. 7 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 8 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 9 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 9 | aufgehoben | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Art. 10 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
+| Art. 11 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 11 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 11 | geändert | 27.03.2007 | 01.03.2007 | 2007_044 |
