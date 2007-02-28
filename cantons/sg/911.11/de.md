@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "911.11"
 title: "Einführungsverordnung zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/76010/de"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/76012/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15185"
 format: "pdf"
 ---
@@ -38,16 +38,16 @@ Departement für Inneres und Militär einzureichen.
 2 Das Departement für Inneres und Militär führt die Untersuchung im Sinne
 von Art. 268 a des Zivilgesetzbuches8 und holt die für die Aussprechung der
 Adoption erforderlichen Zustimmungen ein.
-Ibis. Eheungültigkeitsklage
-Art. 4bis. 9
-1 Das Departement für Inneres und Militär erhebt die Klage auf
-Ungültigerklärung der Ehe.10
+Ibis. Eheungültigkeitsklage und Klage auf Ungültigerklärung der
+eingetragenen Partnerschaft
+Art. 4bis.9
+1 Das Departement des Innern erhebt die Klage auf Ungültigerklärung der
+Ehe10 und der eingetragenen Partnerschaft.
 II. Güterrechtsregister 11
 a) Behörden
 Art. 5.
 1 Das Handelsregisteramt verwahrt das Güterrechtsregister. 12
-2
-Die kantonale Aufsichtsbehörde für Schuldbetreibung und Konkurs 13 führt
+2 Die kantonale Aufsichtsbehörde für Schuldbetreibung und Konkurs 13 führt
 die Aufsicht über das Güterrechtsregister.14
 Art. 6.15
 Art. 7.16
@@ -56,7 +56,8 @@ III. Schutz des Kindesvermögens
 a) Inventar 18
 Art. 9.
 1 ...19
-2 Der Elternteil, dem die elterliche Sorge 20 allein zusteht, hat der
+2
+Der Elternteil, dem die elterliche Sorge 20 allein zusteht, hat der
 Vormundschaftsbehörde innert Monatsfrist, nachdem er alleiniger Inhaber der
 elterlichen Sorge21 geworden ist, ein Inventar über das Kindesvermögen
 einzureichen.22 Wird dem Kind ein Beistand nach Art. 309 Abs. 1 ZGB23
@@ -64,11 +65,12 @@ ernannt, so beginnt die Frist mit der Aufhebung der Beistandschaft.24
 3
 Kommt der Elternteil dieser Verpflichtung nicht nach, so setzt ihm die
 Vormundschaftsbehörde für die Einreichung des Inventars eine angemessene
-Frist an. Wird diese nicht eingehalten oder bestehen Gründe zur Annahme,
 
+Frist an. Wird diese nicht eingehalten oder bestehen Gründe zur Annahme,
 dass ein eingereichtes Inventar unrichtig oder unvollständig ist, so nimmt die
 Vormundschaftsbehörde ein amtliches Inventar25 auf.26
-4 Im Inventar sind das ganze Kindesvermögen, der Bestand von
+4
+Im Inventar sind das ganze Kindesvermögen, der Bestand von
 Gemeinschaftsvermögen, an denen das Kind Anteil hat, nach den einzelnen
 Aktiv- und Passivposten sowie der dem Kinde zustehende Anteil an
 Gemeinschaftsvermögen anzugeben. Das Inventar des Elternteils ist mit der
@@ -113,8 +115,7 @@ Ist der Bevormundete urteilsfähig, so wird ihm eine Kopie zugestellt und
 Gelegenheit zur Stellungnahme gegeben.
 b) Anlage37
 Art. 16. 38
-1
-Das vormundschaftlich verwaltete Vermögen ist mit Zustimmung der
+1 Das vormundschaftlich verwaltete Vermögen ist mit Zustimmung der
 Vormundschaftsbehörde auf Konten oder Sparheften einer Bank39 mit Sitz in
 der Schweiz oder in risikoarmen Werttiteln anzulegen.
 2
@@ -136,8 +137,8 @@ die Zugriffsrechte. Der Vertrag bedarf der Genehmigung des Justiz- und
 Polizeidepartementes, soweit er von dessen Mustervertrag abweicht.
 3
 Rückzüge von Vermögensteilen bedürfen der Zustimmung der
-Vormundschaftsbehörde. Ausgenommen sind Vermögensteile, die dem
 
+Vormundschaftsbehörde. Ausgenommen sind Vermögensteile, die dem
 Vormund von der Vormundschaftsbehörde für den Zahlungsverkehr
 freigegeben wurden. Für Rückzüge von Vermögensteilen vertreten der
 Präsident oder dessen Stellvertreter und der Sekretär oder dessen
@@ -186,15 +187,13 @@ Die Rechnung muss die Einnahmen und Ausgaben aufführen sowie eine
 deutliche Darstellung des Vermögensbestandes und der seit der letzten
 Rechnungsablegung eingetretenen Veränderungen enthalten. Sie soll mit
 Belegen begleitet sein.
-4
-Zugleich ist über die persönliche Betreuung des Bevormundeten Bericht zu
+4 Zugleich ist über die persönliche Betreuung des Bevormundeten Bericht zu
 erstatten, bei Minderjährigen insbesondere über deren Erziehung und
 Ausbildung.58
 5
 Die Rechnungsablegung erstreckt sich nicht auf das freie Vermögen des
 Bevormundeten gemäss Art. 414 des Zivilgesetzbuches59.
-6
-Die Rechnungen sind, wenn die Voraussetzungen des Art. 413 Abs. 3 des
+6 Die Rechnungen sind, wenn die Voraussetzungen des Art. 413 Abs. 3 des
 Zivilgesetzbuches60 zutreffen, auch vom Bevormundeten zu unterzeichnen.
 7
 Der Beistand und der Beirat haben im Rahmen der ihnen übertragenen
@@ -205,13 +204,14 @@ Vormund aufgestellten einschlägigen Bestimmungen sachgemäss
 Anwendung.
 bb) Versäumnis
 Art. 23.61
-1 Ist der Vormund trotz Aufforderung und Fristansetzung durch die
+1
+Ist der Vormund trotz Aufforderung und Fristansetzung durch die
 Vormundschaftsbehörde in der Rechnungsablegung oder Berichterstattung
 säumig, so kann ihn die Vormundschaftsbehörde mit Ordnungsbusse bis
 Fr. 100.- belegen. Bei Säumnis nach weiterer, unter Hinweis auf die
 Strafdrohung des Art. 292 des Schweizerischen Strafgesetzbuches62 verfügter
-Fristansetzung hat die Vormundschaftsbehörde bei der Staatsanwaltschaft
 
+Fristansetzung hat die Vormundschaftsbehörde bei der Staatsanwaltschaft
 Strafverfolgung wegen Ungehorsams gegen amtliche Verfügungen zu
 beantragen. Die Rechnungsablegung und Berichterstattung kann nach Wahl
 der Vormundschaftsbehörde durch Entlassung und Ersetzung des Säumigen
@@ -220,7 +220,8 @@ ist für die Kosten haftbar.
 
 cc) Rechnungsablegung durch Stellvertreter
 Art. 24.
-1 Ist der Vormund gestorben oder zur Rechnungsstellung unfähig geworden,
+1
+Ist der Vormund gestorben oder zur Rechnungsstellung unfähig geworden,
 so ist letztere von der Vormundschaftsbehörde einem Stellvertreter zu
 übertragen.63 Angehörige des Vormundes, gegebenenfalls auch Betreibungsund Konkursbeamte, haben dem Stellvertreter bei Erstellung der Rechnung
 und des Berichtes an die Hand zu gehen und die sachbezüglichen Materialien
@@ -230,8 +231,7 @@ Art. 25. 64
 1
 Rechnung und Bericht (Art. 423 ZGB 65) werden zu den Akten der
 Vormundschaftsbehörde genommen.
-2
-Der Genehmigungsvermerk der Vormundschaftsbehörde wird auf der
+2 Der Genehmigungsvermerk der Vormundschaftsbehörde wird auf der
 geprüften Rechnung angebracht.
 3
 Der Vormund erhält eine Kopie der Rechnung.
@@ -258,8 +258,7 @@ Departement von jedem Falle eines erblosen Nachlasses Anzeige zu machen.
 II. Siegelung
 1. Behörde
 Art. 31.72
-1
-Die Siegelung wird in den durch Art. 83 des Einführungsgesetzes 73
+1 Die Siegelung wird in den durch Art. 83 des Einführungsgesetzes 73
 vorgesehenen Fällen vom Amtsnotariat des letzten Wohnsitzes des
 Erblassers 74 und, wenn dieser nicht im Kanton wohnhaft war, vom
 Amtsnotariat des Ortes, wo die zu sichernden Gegenstände sich befinden,
@@ -276,21 +275,19 @@ Art. 33.
 1
 Die Hausgenossen werden aufgefordert, anzugeben, wo sich die
 Wertgegenstände usw. befinden.
-2
-Die Schränke, Kassen, Schubladen und dergleichen, in denen sich die
+2 Die Schränke, Kassen, Schubladen und dergleichen, in denen sich die
 Gegenstände befinden, sind zu schliessen und so mit Siegeln zu versehen,
 dass sie ohne deren Verletzung nicht geöffnet werden können.
 3
 Über die Siegelung ist ein Protokoll aufzunehmen.
 4. Verwahrung von Gegenständen
+
 Art. 34.75
-
-1 Wenn begründeter Verdacht besteht, dass die Gegenstände trotz der
-
+1
+Wenn begründeter Verdacht besteht, dass die Gegenstände trotz der
 Anlegung der Siegel beiseite geschafft würden, oder wenn sonst Gefahr für
 die Sicherheit vorhanden ist, so hat das Amtsnotariat die Gegenstände gegen
 Ausstellung einer Quittung in Verwahrung zu nehmen.
-
 5. Polizeiliche Hilfe
 Art. 35.76
 1
@@ -298,8 +295,7 @@ Stösst die Siegelung auf Widerstand, so kann polizeiliche Hilfe angerufen
 werden.
 6. Entsiegelung
 Art. 36.
-1
-Bei der Entsiegelung haben, wenn tunlich, die gleichen Beamten
+1 Bei der Entsiegelung haben, wenn tunlich, die gleichen Beamten
 mitzuwirken wie bei der Siegelung. Sie haben sich davon zu überzeugen, dass
 die Siegel unverletzt sind. Sind die Siegel nicht unverletzt gefunden worden,
 so ist hierüber ein genaues Protokoll aufzunehmen und Strafanzeige77 zu
@@ -315,7 +311,8 @@ nicht letztwillige Verfügungen oder Erbverträge des Erblassers oder
 Ausschlagungserklärungen von Erben, allenfalls Annahme- oder
 Ausschlagungserklärungen der vormundschaftlichen Behörden (Art. 422
 Ziff. 5 ZGB), vorliegen.
-2 Wo eine Ausschlagung in Betracht kommt, wird die Erbbescheinigung nicht
+2
+Wo eine Ausschlagung in Betracht kommt, wird die Erbbescheinigung nicht
 vor Ablauf von drei Monaten nach dem Tode des Erblassers ausgestellt, es sei
 denn, dass die Erben vorher ausdrücklich die Annahme der Erbschaft
 erklären.
@@ -330,7 +327,8 @@ EG 78
 Art. 40bis.82
 VI. Willensvollstreckung durch Mitarbeiter des Amtsnotariates
 Art. 40ter.83
-1 Die Übernahme eines Mandats als Willensvollstrecker durch einen
+1
+Die Übernahme eines Mandats als Willensvollstrecker durch einen
 Mitarbeiter eines Amtsnotariates bedarf der Bewilligung des zuständigen
 Departementes.
 2
@@ -353,19 +351,16 @@ Konkurs88 führen die Aufsicht über die Registerführung.89
 II. Viehverpfändung
 EG 173
 1. Verschreibungsprotokoll
+
 Art. 42.
-
 1
-
 Die Verpfändung von Vieh ohne Übertragung des Besitzes durch
 Eintragung in ein Verschreibungsprotokoll90 geschieht nach den Vorschriften
 der Verordnung des Bundesrates betreffend die Viehverpfändung vom 30.
 Oktober 191791.
-
 2. Verschreibungsbehörden
 Art. 43.
-1
-Die Viehverschreibungsprotokolle werden vom Betreibungsbeamten
+1 Die Viehverschreibungsprotokolle werden vom Betreibungsbeamten
 geführt.
 2
 Die untere und die obere Aufsichtsbehörde für Schuldbetreibung und
@@ -409,8 +404,7 @@ IIbis. Dauernde Bodenverschiebungen
 Art. 46bis.101
 1 Das Vermessungsamt bezeichnet die Gebiete mit dauernden
 Bodenverschiebungen.
-2
-Es meldet die Zugehörigkeit eines Grundstücks zu einem solchen Gebiet
+2 Es meldet die Zugehörigkeit eines Grundstücks zu einem solchen Gebiet
 zur Anmerkung im Grundbuch an102.
 III. Tret- und Ausstreckrecht
 Art. 47. 103
@@ -424,10 +418,13 @@ Grundeigentümern, Nutzniessern oder Pächtern die erforderlichen
 einschränkenden Verbote. 105 Wird der Entscheid des Richters angerufen, so
 kann der Gemeinderat ein von ihm verfügtes Verbot als einstweilen
 vollziehbar erklären.
-2 Gewerbsmässiges Ausgraben von Wurzeln auf fremdem Boden ist ohne
+2
+Gewerbsmässiges Ausgraben von Wurzeln auf fremdem Boden ist ohne
 Bewilligung des Bewirtschafters des Grundstücks nicht gestattet.
-3 Der Gebrauch eines Strähls zum Beerensammeln auf fremdem Boden ist
 
+3
+
+Der Gebrauch eines Strähls zum Beerensammeln auf fremdem Boden ist
 untersagt.
 Zweiter Teil: Öffentliche Beurkundung von Rechtsgeschäften betreffend
 Grundstücke
@@ -435,7 +432,8 @@ Grundstücke
 I. Zuständigkeit
 1. Sachliche Zuständigkeit
 Art. 49.106
-1 Unter den Begriff «Grundbuchsachen» 107, für die der Grundbuchverwalter
+1
+Unter den Begriff «Grundbuchsachen» 107, für die der Grundbuchverwalter
 zur öffentlichen Beurkundung zuständig ist, fallen im Grundbuch
 eintragungsfähige oder vormerkbare Rechtsverhältnisse, Vorverträge zu
 eintragungsfähigen oder vormerkbaren Rechtsverhältnissen sowie Verträge
@@ -448,40 +446,35 @@ Kapitalerhöhung, kann die öffentliche Beurkundung der Eigentumsänderung
 am Grundstück auch von jeder für die genannten Fälle zuständigen
 Urkundsperson vorgenommen werden. In die Urkunde ist ein vollständiger
 Grundbuchauszug aufzunehmen.
-3
-...
-4 Findet die Übertragung von dinglichen Rechten und vormerkbaren
+3 ...
+4
+Findet die Übertragung von dinglichen Rechten und vormerkbaren
 Rechtsverhältnissen im Rahmen des Bundesgesetzes über Fusion, Spaltung,
 Umwandlung und Vermögensübertragung vom 3. Oktober 2003108 statt, ist
 der Grundbuchverwalter für die öffentliche Beurkundung nicht zuständig.
 2. Örtliche Zuständigkeit
 a) im allgemeinen
 Art. 50.
-1
-Zuständig zur öffentlichen Beurkundung ist der Grundbuchverwalter der
+1 Zuständig zur öffentlichen Beurkundung ist der Grundbuchverwalter der
 Gemeinde, in deren Gebiet das Grundstück liegt.
 b) im innerkantonalen Verkehr
 Art. 51.109
-1
-Rechtsgeschäfte über dingliche Rechte an einem Grundstück, das in zwei
+1 Rechtsgeschäfte über dingliche Rechte an einem Grundstück, das in zwei
 oder mehreren st.gallischen Gemeinden liegt, oder an mehreren
 Grundstücken, die getrennt in zwei oder mehreren st.gallischen Gemeinden
 liegen, einschliesslich der Tauschverträge, werden durch den
 Grundbuchverwalter derjenigen Gemeinde öffentlich beurkundet, in deren
 Gebiet der grössere Teil der Gesamtfläche des oder der beteiligten
 Grundstücke liegt.
-2
-Bezieht sich ein Rechtsgeschäft auf mehrere, nicht ausschliesslich aus
+2 Bezieht sich ein Rechtsgeschäft auf mehrere, nicht ausschliesslich aus
 Liegenschaften bestehende Grundstücke in mehreren st.gallischen
 Gemeinden, ist zur öffentlichen Beurkundung jeder Grundbuchverwalter
 zuständig, in dessen Grundbuchkreis ein Grundstück liegt.
-3
-Beim Einbezug eines Grundstücks in ein bestehendes Grundpfandrecht
+3 Beim Einbezug eines Grundstücks in ein bestehendes Grundpfandrecht
 (Pfandvermehrung) ist derjenige Grundbuchverwalter zur öffentlichen
 Beurkundung zuständig, in dessen Grundbuchkreis das neu zu verpfändende
 Grundstück liegt.
-4
-Zur öffentlichen Beurkundung einer Dienstbarkeit ist derjenige
+4 Zur öffentlichen Beurkundung einer Dienstbarkeit ist derjenige
 Grundbuchverwalter zuständig, in dessen Grundbuchkreis das zu belastende
 Grundstück liegt. Sind aufgrund des gleichen Vertrags Grundstücke in zwei
 oder mehreren Grundbuchkreisen zu belasten, ist zur öffentlichen
@@ -496,9 +489,11 @@ die Urkundsperson desjenigen Kantons, in deren Gebiet die grössere Fläche
 liegt, nach den dort geltenden Vorschriften.111
 bb) Mehrere Grundstücke in verschiedenen Kantonen
 Art. 53.
-1 Die öffentliche Beurkundung von Rechtsgeschäften über dingliche Rechte
+1
+Die öffentliche Beurkundung von Rechtsgeschäften über dingliche Rechte
 an mehreren Grundstücken, die getrennt in zwei oder mehreren Kantonen
 liegen, erfolgt nach den interkantonalen Übereinkommen112.
+
 2 Bestehen keine Übereinkommen, so erfolgt die öffentliche Beurkundung des
 
 ganzen Rechtsgeschäfts in jedem Kanton. Der Vorbehalt der mehrfachen
@@ -506,7 +501,8 @@ Beurkundung wird in die Urkunde aufgenommen.113
 
 d) Beurkundung ausser Grundbuchkreis
 Art. 54.114
-1 Zur Beurkundung von Rechtsgeschäften über dingliche Rechte an
+1
+Zur Beurkundung von Rechtsgeschäften über dingliche Rechte an
 Grundstücken darf sich die örtlich zuständige Urkundsperson in jedem Falle
 auf das Gebiet einer anderen st.gallischen Gemeinde und, soweit
 interkantonale Übereinkommen115 es vorsehen, auch in einen andern Kanton
@@ -519,7 +515,8 @@ ZGB116 vorgeschriebenen Verfahren und nach folgenden Vorschriften.
 2. Ausweise
 a) fehlende
 Art. 56.117
-1 Beim Fehlen der in Art. 18 Abs. 2 und 3 EG zum ZGB 118 vorgeschriebenen
+1
+Beim Fehlen der in Art. 18 Abs. 2 und 3 EG zum ZGB 118 vorgeschriebenen
 Ausweise über die Vertretungsbefugnis, die Rechts- und Handlungsfähigkeit
 oder die notwendige Zustimmung eines Dritten oder Bewilligung einer
 Behörde kann die öffentliche Beurkundung gleichwohl vorgenommen
@@ -529,34 +526,37 @@ Mangel zu erwähnen unter Nennung der fehlenden Ausweise.
 Zweifel hinsichtlich der Urteilsfähigkeit bestehen, ist in der Urkunde zu
 erwähnen, dass die Erklärung eines Sachverständigen über die
 Urteilsfähigkeit beizubringen ist119.
-3 Bevor die erforderlichen Ausweise über die Identität der Parteien und ihrer
+3
+Bevor die erforderlichen Ausweise über die Identität der Parteien und ihrer
 Vertreter erbracht sind, darf die öffentliche Beurkundung nicht stattfinden.
 b) Form, Urschrift, Kopie
 Art. 57.120
-1 Die Ausweise nach Art. 56 sind in der Regel in Urschrift vorzulegen. Die
+1
+Die Ausweise nach Art. 56 sind in der Regel in Urschrift vorzulegen. Die
 Urkundsperson kann nach ihrem Ermessen die amtliche Beglaubigung der
 Unterschriften 121 verlangen.
-2 Kopien von Ausweisen nach Abs. 1 dieser Bestimmung können verwendet
+2
+Kopien von Ausweisen nach Abs. 1 dieser Bestimmung können verwendet
 werden, wenn sie amtlich beglaubigt sind.
 3. Verwendung loser Blätter
 Art. 58.122
-1 Die Niederschrift erfolgt auf losen Blättern.
+1
+Die Niederschrift erfolgt auf losen Blättern.
 4. Mitwirkung eines Angestellten
 Art. 59.123
-1
-Die Urkundsperson kann die Niederschrift und Vorlesung der Urkunde
+1 Die Urkundsperson kann die Niederschrift und Vorlesung der Urkunde
 einem Angestellten übertragen. Die Vorlesung durch den Angestellten hat in
 Anwesenheit der Urkundsperson zu erfolgen.
 5. Inhalt der Urkunde
 Unterlagen
 Art. 60.124
-1 In die Urkunde betreffend Übertragung von Grundstücken, Begründung von
+1
+In die Urkunde betreffend Übertragung von Grundstücken, Begründung von
 Stockwerkeigentum, einer Nutzniessung, eines Wohnrechts, eines
 selbständigen und dauernden Baurechts, eines Kaufs- und Rückkaufsrechts
 sowie eines limitierten Vorkaufsrechts ist ein vollständiger Grundbuchauszug
 aufzunehmen.
-2
-Sind Grundstücke ausserhalb des Kreises der zuständigen Urkundsperson
+2 Sind Grundstücke ausserhalb des Kreises der zuständigen Urkundsperson
 Gegenstand des Rechtsgeschäfts125, ist vor der Beurkundung ein
 entsprechender Grundbuchauszug einzuholen.
 6. Belastungsgrenze
@@ -564,10 +564,11 @@ Art. 61.126
 1 Muss bei der Errichtung von Grundpfandrechten eine gesetzliche
 Belastungsgrenze127 eingehalten werden, ist diese in den Anmeldungsbelegen
 anzugeben.
-7. Zustimmung eines Dritten, behördliche Bewilligung
 
+7. Zustimmung eines Dritten, behördliche Bewilligung
 Art. 62.128
-1 Bei der Beurkundung von Rechtsgeschäften, die der Zustimmung eines
+1
+Bei der Beurkundung von Rechtsgeschäften, die der Zustimmung eines
 Dritten oder der behördlichen Bewilligung bedürfen, soll, wenn diese nicht
 schon in der Urkunde selbst enthalten ist, auf dieses Erfordernis oder auf die
 bereits erteilte Zustimmung oder Bewilligung verwiesen werden.
@@ -579,8 +580,7 @@ Rechtsgeschäftes, so sind Lage und Grenzen bei der Beurkundung durch
 zuverlässige Pläne oder Grenzbeschreibungen festzustellen.
 9. Rechtswidrige Geschäfte
 Art. 64.129
-1
-Die Urkundsperson hat die öffentliche Beurkundung von Rechtsgeschäften,
+1 Die Urkundsperson hat die öffentliche Beurkundung von Rechtsgeschäften,
 die einen rechtswidrigen Inhalt haben, zu verweigern.
 10. Beurkundung mit Ausschluss dinglicher Wirkung
 Art. 65.130
@@ -606,15 +606,13 @@ eidgenössischen Verordnung betreffend das Grundbuch vom 22. Februar
 I. Aufnahme in die altrechtlichen Protokolle
 1. Liegenschaftsbeschreibung
 Art. 67.
-1
-Vor Einführung des Grundbuches erfolgt die Aufnahme des Grundstückes
+1 Vor Einführung des Grundbuches erfolgt die Aufnahme des Grundstückes
 durch die Herstellung der Liegenschaftsbeschreibung bei der öffentlichen
 Beurkundung eines Handänderungs- oder Grundpfandvertrages (Art. 60 Abs.
 1) und Aufnahme in das Handänderungs- bzw. Pfandprotokoll (Art. 186 Ziff.
 1 und 2 EG zum ZGB136), nach Anlage der provisorischen
 Grundbuchblätter137 in diese Blätter.
-2
-Bevor der Grundbuchverwalter ein neues Gebäude in die
+2 Bevor der Grundbuchverwalter ein neues Gebäude in die
 Liegenschaftsbeschreibung aufnimmt, hat er sich durch Augenschein oder
 andere Beweismittel über dessen Bestehen und Standort Sicherheit zu
 verschaffen.
@@ -632,12 +630,12 @@ II. Hauptbuchanlage und Grundstücknummern 140
 Art. 69. 141
 1 Die Aufnahme der Grundstücke in das eidgenössische Grundbuch erfolgt
 durch Anlegung der vorgeschriebenen Hauptbuchblätter.142
-2
-Die Grundbuchblattnummern müssen mit den im Vermessungswerk
 
+2
+
+Die Grundbuchblattnummern müssen mit den im Vermessungswerk
 zugeteilten Grundstücknummern übereinstimmen.
-3
-Die Nummern für selbständige und dauernde Rechte sowie für
+3 Die Nummern für selbständige und dauernde Rechte sowie für
 Miteigentums- und Stockwerkeigentumsanteile sind mit dem Geometer
 festzulegen und dürfen im Vermessungswerk für Liegenschaften nicht mehr
 verwendet werden.
@@ -651,25 +649,23 @@ Grundbuch dieses Kreises aufzunehmen.
 aufnehmenden Amte einen vollständigen Grundbuchauszug zuzustellen mit
 dem Gesuche um Aufnahme des Grundstückes und Eintragung der bisher
 eingetragenen dinglichen Rechte.
-3 Soweit zur Feststellung des Umfanges eingetragener dinglicher Rechte die
+3
+Soweit zur Feststellung des Umfanges eingetragener dinglicher Rechte die
 Belege in Anspruch genommen werden müssen, sind dem Auszuge die
 entsprechenden Belegabschriften beizulegen.
 4 Auf Grund der Mitteilung des aufnehmenden Amtes, dass die Aufnahme
 erfolgt sei, wird das bisherige Grundbuchblatt geschlossen. Auf diesem und
 dem Blatt der Neuaufnahme sind gegenseitige Verweisungen anzubringen.
-5
-Vor Einführung des Grundbuches erfolgt die Neuaufnahme durch einen
+5 Vor Einführung des Grundbuches erfolgt die Neuaufnahme durch einen
 entsprechenden Eintrag im Handänderungsprotokoll.
-6
-Die Eintragungen in den Protokollen des bisher zuständigen
+6 Die Eintragungen in den Protokollen des bisher zuständigen
 Grundbuchamtes sind mit roter Tinte zu streichen und mit Hinweisen auf die
 Eintragung im Nachbarkreise zu versehen.
 2. Voraussetzungen der Eintragung 144
 I. Anmeldung
 1. Form
 Art. 71.
-1
-Die Anmeldung beim Grundbuchamt erfolgt in der Regel auf gedrucktem
+1 Die Anmeldung beim Grundbuchamt erfolgt in der Regel auf gedrucktem
 Formular. Sie kann auch in das Rechtsgrundgeschäft aufgenommen werden,
 wenn alle gesetzlichen Voraussetzungen für die Eintragung erfüllt sind.
 2. Grundstücke in verschiedenen Kreisen
@@ -684,36 +680,37 @@ Zuständigkeit zur Vornahme der öffentlichen Beurkundung (Art. 51 bis 53)
 Anwendung.
 b) Anmeldung zur Miteintragung
 Art. 73.
-1
-Im Falle von Miteintragungen gemäss Art. 72 hat das zur Entgegennahme
+1 Im Falle von Miteintragungen gemäss Art. 72 hat das zur Entgegennahme
 der Anmeldung und zur ersten Eintragung zuständige Grundbuchamt den
 übrigen Grundbuchämtern zum Zwecke der Miteintragung unverzüglich die
 erforderlichen Mitteilungen zu machen unter Beilage einer Abschrift des
 Rechtsgrundgeschäftes, nicht aber der Verfügungsrechtsausweise.
-2 Die Miteintragung auf ein zusammenhängendes Grundstück erfolgt unter
+2
+Die Miteintragung auf ein zusammenhängendes Grundstück erfolgt unter
 dem Datum der ersten Eintragung, die Miteintragung auf getrennte
 Grundstücke dagegen unter dem Datum der Anmeldung beim
 miteintragenden Amt.
 c) Rückmeldung und Anzeigen
 Art. 74.
-1 Von der erfolgten Miteintragung ist dem ersteintragenden Grundbuchamt
+1
+Von der erfolgten Miteintragung ist dem ersteintragenden Grundbuchamt
 unverzüglich Rückmeldung zu erstatten unter Angabe des Datums der
 Miteintragung und, wo das Grundbuch noch nicht eingeführt ist, der
 Protokollstelle der Miteintragung.
-2
-Die erforderlichen Anzeigen, ausgenommen die Handänderungsanzeigen
+2 Die erforderlichen Anzeigen, ausgenommen die Handänderungsanzeigen
 zuhanden der Steuerbehörden, sind von dem ersteintragenden Grundbuchamte
 zu erlassen.
 Art. 75. 145
-II. Rechtsgrundausweis
 
+II. Rechtsgrundausweis
 1. Erbgang
 Art. 76. 146
 2. Erbteilung
 Art. 77. 147
 3. Freiwillige öffentliche Versteigerung
 Art. 78. 148
-1 Der Steigerungsakt über die freiwillige öffentliche Versteigerung (Art. 229
+1
+Der Steigerungsakt über die freiwillige öffentliche Versteigerung (Art. 229
 Abs. 2 und 3 OR149) von Grundstücken muss die genaue Bezeichnung des
 Versteigerers, des Steigerungsgegenstandes mit allen Rechten und Pflichten
 und des Ersteigerers sowie Ort und Zeit der Steigerung, den Zuschlag und die
@@ -721,7 +718,8 @@ Unterschriften des Gantleiters und des Grundbuchverwalters enthalten. Er soll
 auch vom Ersteigerer unterzeichnet werden.
 4. Enteignung
 Art. 79. 150
-1 Im Fall der Enteignung sind dem Grundbuchamt der
+1
+Im Fall der Enteignung sind dem Grundbuchamt der
 Entschädigungsnachweis und einer der folgenden Belege vorzulegen:
 a) die nach Einleitung des Enteignungsverfahrens zustandegekommene
 ausseramtliche Einigungsvereinbarung;151
@@ -734,14 +732,12 @@ Bestätigung des Präsidenten der Schätzungskommission beizubringen, dass
 keine Schätzung verlangt wurde.
 5. Grenzbereinigung
 Art. 80. 154
-1
-Grenzbereinigungen gemäss Art. 118 ff. des Baugesetzes 155 werden
+1 Grenzbereinigungen gemäss Art. 118 ff. des Baugesetzes 155 werden
 aufgrund des rechtskräftigen Entscheides auf Anmeldung des Gemeinderates
 in das Grundbuch eingetragen.
 6. Aneignung
 Art. 81.
-1
-Bei der Aneignung herrenlosen Landes 156 hat der Grundbuchverwalter vor
+1 Bei der Aneignung herrenlosen Landes 156 hat der Grundbuchverwalter vor
 der Eintragung die Akten dem Regierungsrat einzureichen und seine
 Weisungen einzuholen.
 7. Urteil
@@ -749,29 +745,29 @@ Art. 82.
 1 Als Urteil im Sinne von Art. 18 Abs. 2 lit. d GBV 157, 158 gilt die
 gerichtliche Eigentumszusprache (Art. 665 Abs. 2 ZGB 159) oder ein
 entsprechender Vergleich, der einem gerichtlichen Urteil gleichgestellt ist.
-2
-Wird durch das Urteil bloss eine Verpflichtung zur Eigentumsübertragung
+2 Wird durch das Urteil bloss eine Verpflichtung zur Eigentumsübertragung
 begründet, so erfolgt die Eintragung auf Anmeldung des Verpflichteten.
 8. Ausserordentliche Ersitzung
 Art. 83. 160
-1
-Im Falle der ausserordentlichen Ersitzung (Art. 662 Abs. 3 ZGB 161) wird
+1 Im Falle der ausserordentlichen Ersitzung (Art. 662 Abs. 3 ZGB 161) wird
 der erforderliche Ausweis durch eine Verfügung des
 Bezirksgerichtspräsidenten erbracht.
 III. Stockwerkeigentum
 Art. 83bis.162
-1 Die für die Grundstückschätzung zuständige Fachperson 163 stellt die
+1
+Die für die Grundstückschätzung zuständige Fachperson 163 stellt die
 amtliche Bestätigung nach Art. 33b Abs. 2 und Art. 33c Abs. 3 GBV 164 aus.
 3. Die Eintragungen vor Einführung des Grundbuches 165
 I. Eintragungsformen 166
 Art. 84.
-1
-Vor Einführung des Grundbuches kommt in bezug auf Entstehung,
+1 Vor Einführung des Grundbuches kommt in bezug auf Entstehung,
 Übertragung, Umänderung und Untergang dinglicher Rechte die
 Grundbuchwirkung nach Art. 48 SchlT zum ZGB167 den in Art. 186 Ziff. 1
 bis 3 EG168 bezeichneten Formen zu.
-2 Die Art. 25 bis 52 a GBV 169 werden sinngemäss angewendet, soweit sie
+2
+Die Art. 25 bis 52 a GBV 169 werden sinngemäss angewendet, soweit sie
 nicht ausschliesslich das eidgenössische Grundbuch zur Voraussetzung
+
 haben. 170
 
 II. Protokolle171
@@ -797,8 +793,7 @@ oder der leeren Pfandstelle begründet.173 Entsteht infolge Teillöschung eines
 Grundpfandrechtes eine leere Pfandstelle, so ist sie gegenüber dem
 reduzierten Pfandrecht mangels anderer Abrede in den nachgehenden Rang
 einzutragen.
-2
-Nach Anlage des provisorischen Grundbuches erfolgt die Eintragung der
+2 Nach Anlage des provisorischen Grundbuches erfolgt die Eintragung der
 leeren Pfandstellen nur noch in diesen Blättern.
 4. Ausstellung der Schuldbriefe und Gülten und der Urkunden über die
 Grundpfandverschreibungen 174
@@ -836,8 +831,8 @@ c) Änderungen im Grundeigentum infolge Überganges eines ganzen
 Vermögens nach Gesellschaftsrecht werden auf Anmeldung des
 Berechtigten im Handänderungsprotokoll bzw. Grundbuch eingetragen,
 besonders in den Fällen nach Art. 748, 749, 750, 751, 770 Abs. 3, Art.
-826, 914, 915 und Schlussbestimmung Art. 4 OR184, Art. 14
 
+826, 914, 915 und Schlussbestimmung Art. 4 OR184, Art. 14
 Bankengesetz185, ebenso Änderungen im Grundeigentum bei Vereinigung
 öffentlich-rechtlicher Korporationen nach Spezialgesetzen sowie in andern
 Fällen, in denen die Gesetzgebung eine Vermögensübernahme ohne
@@ -858,8 +853,7 @@ bei Zerlegung eines Pfandrechtes oder Zusammenziehung mehrerer
 Pfandrechte, so ist die ursprüngliche Eintragung mit roter Tinte diagonal zu
 streichen. Beim bisherigen und beim neuen Eintrage sind gegenseitige
 Verweisungen anzubringen.
-3
-Jede Änderung ist vom Grundbuchverwalter zu unterzeichnen und mit dem
+3 Jede Änderung ist vom Grundbuchverwalter zu unterzeichnen und mit dem
 Datum und einer Belegverweisung zu versehen.
 2. Form der Löschung
 Art. 95.
@@ -869,7 +863,8 @@ vom Grundbuchverwalter zu unterzeichnen und mit dem Datum der
 Löschung und einer Belegverweisung zu versehen.
 3. Löschung bei Anleihensobligationen
 Art. 96.
-1 Die Löschung der zur Sicherung von Anleihensobligationen bestimmten
+1
+Die Löschung der zur Sicherung von Anleihensobligationen bestimmten
 Grundpfandrechte (Art. 875 ZGB 187) darf erst erfolgen, nachdem die
 grundpfändlich gesicherten Anleihenstitel samt Zinscoupons eingezogen und
 entkräftet sind.
@@ -879,12 +874,14 @@ Art. 97.
 1 Im Falle der Kraftloserklärung eines Pfandtitels nach Art. 870 ZGB 188 wird
 auf Verfügung des Bezirksgerichtspräsidenten oder auf Begehren der
 Beteiligten ein neuer Pfandtitel ausgefertigt. 189
-2 Ist die Pfandforderung untergegangen, so wird der Eintrag des Pfandrechtes
+2
+Ist die Pfandforderung untergegangen, so wird der Eintrag des Pfandrechtes
 auf Grund einer Löschungsbewilligung des rechtmässigen Gläubigers mit
 Zustimmung des Grundeigentümers gelöscht.
 b) nach Art. 871 ZGB
 Art. 98.
-1 Im Falle der gerichtlichen Kraftloserklärung eines Pfandtitels nach Art. 871
+1
+Im Falle der gerichtlichen Kraftloserklärung eines Pfandtitels nach Art. 871
 ZGB190 erfolgt die Löschung des Eintrages auf Grund des gerichtlichen
 Urteils.
 c) Aufbewahrung der Entscheide auf Kraftloserklärung
@@ -894,7 +891,8 @@ nach Art. 870 oder 871 ZGB191 verfügt wird, werden bei den
 Grundbuchbelegen eingereiht.
 5. Verzeichnis der entkräfteten Pfandtitel
 Art. 100.
-1 Die entkräfteten und die durch den Richter kraftlos erklärten sowie die nach
+1
+Die entkräfteten und die durch den Richter kraftlos erklärten sowie die nach
 Art. 69 VZG192 gelöschten Pfandtitel sind jeweilen sofort unter fortlaufenden
 Ordnungsnummern in das Verzeichnis der entkräfteten Pfandtitel
 einzuschreiben.
@@ -902,8 +900,8 @@ einzuschreiben.
 Anleihensobligationen (Art. 875 ZGB193) bestimmt waren, so sind ausser
 dem allenfalls zu entkräftenden Schuldbriefe auch die entkräfteten oder
 kraftlos erklärten Anleihenstitel mit Zinscoupons unter Angabe der
-Gesamtsumme und der Gesamtzahl dieser Titel in das Verzeichnis der
 
+Gesamtsumme und der Gesamtzahl dieser Titel in das Verzeichnis der
 entkräfteten Pfandtitel einzuschreiben und bei diesen aufzubewahren.
 3 Beim Löschungsvermerk auf dem Titel (Art. 64 Abs. 2 GBV 194) ist die
 Ordnungsnummer der Einschreibung im Verzeichnis der entkräfteten Titel
@@ -912,15 +910,15 @@ anzugeben.
 6. Aufbewahrung, Aushändigung und Vernichtung entkräfteter
 Pfandurkunden bei Neuausstellung195
 Art. 101.196
-1 Pfandtitel und Pfandverschreibungen mit Ausstelldatum vor 1870 sind
+1
+Pfandtitel und Pfandverschreibungen mit Ausstelldatum vor 1870 sind
 schonend zu entkräften und dauernd im Gemeindearchiv aufzubewahren oder
 nach zehn Jahren an das Staatsarchiv abzuliefern. Dieses kann die
 Ablieferung solcher Urkunden im Original oder in Kopie verlangen.
 2 Pfandtitel und Pfandverschreibungen mit Ausstelldatum ab 1870 sind nach
 Ablauf von zehn Jahren seit Entkräftung und Grundbucheinführung zu
 vernichten, wenn sie nicht im Gemeindearchiv aufbewahrt werden.
-3
-Auf begründetes Gesuch kann das Grundbuchamt mit Zustimmung des
+3 Auf begründetes Gesuch kann das Grundbuchamt mit Zustimmung des
 Grundbuchinspektorates und des Staatsarchives ausnahmsweise die
 Aushändigung entkräfteter Pfandurkunden bewilligen, wenn besondere
 schützenswerte Interessen glaubhaft gemacht werden.
@@ -969,6 +967,7 @@ erfüllt sind. In der Anmeldung oder den Beilagen soll auf die
 zugrundeliegenden Bestimmungen verwiesen werden.
 7. Anmerkungen206
 
+7. Anmerkungen206
 I. Anmerkbare Verhältnisse
 1. Fälle
 Art. 108.207
@@ -1029,15 +1028,15 @@ in die neuen Handänderungseinträge aufzunehmen.
 Art. 115.224
 3. Bereinigung der Dienstbarkeiten
 Art. 116.225
-4. Bereinigung der Grundpfandrechte und der Grundlasten
 
+4. Bereinigung der Grundpfandrechte und der Grundlasten
 Art. 117.
-1 Die Verteilung der Pfandsumme oder der Ablösungssumme und der
+1
+Die Verteilung der Pfandsumme oder der Ablösungssumme und der
 teilbaren Leistungen einer Grundlast soll womöglich auf Grund einer
 schriftlichen Parteiabrede erfolgen.
 2 Die Bestimmungen über die Belastungsgrenze bleiben vorbehalten.
-3
-Verbleiben alle Grundstückteile im Eigentum des bisherigen
+3 Verbleiben alle Grundstückteile im Eigentum des bisherigen
 Grundeigentümers, so können die bestehenden Grundpfandrechte ohne
 Verteilung der Pfandhaft als Gesamtpfandrechte (Art. 798 ZGB226) auf die
 neugebildeten Grundstücke übertragen werden.
@@ -1061,11 +1060,13 @@ eingetragen.
 III. Verfügungshindernisse
 Vermarkung
 Art. 120.
-1 Solange die Grundbuchvermessung nicht besteht, darf der
+1
+Solange die Grundbuchvermessung nicht besteht, darf der
 Grundbuchverwalter die Teilung von Grundstücken und die Veräusserung
 oder Verpfändung von Teilen erst eintragen, nachdem er sich Gewissheit
 verschafft hat, dass die neuen Grundstückgrenzen gehörig vermarkt sind.
-2 Ebenso darf die Vereinigung von Grundstücken und die Veräusserung oder
+2
+Ebenso darf die Vereinigung von Grundstücken und die Veräusserung oder
 Verpfändung des Gesamtgrundstücks erst eingetragen werden, nachdem die
 auf den bisherigen Grundstücken eingetragenen Rechte und Lasten im Sinne
 von Art. 91 bis 93 GBV228 bereinigt sind.
@@ -1512,7 +1513,7 @@ vom 5. Dezember 2000, nGS 36-23 (sGS 814.11); Abschnitt II des Nachtrags
 der V über die Amtsnotariate vom 2. Juli 2002, nGS 37-65 (sGS911.21); IX.
 Nachtrag vom 10. Februar 2004, nGS 39-49; Art. 21 V über die öffentliche
 Beurkundung und die Beglaubigung vom 2. November 2005, nGS 40-67
-(sGS 151.51).
+(sGS 151.51); X. Nachtrag vom 13. Februar 2007, nGS 42-54.
 2 sGS 911.1.
 3 ZStV, sGS 912.1.
 4 Aufgehoben durch Bereinigungsverordnung (Abs. 1) und StrV (Abs. 2 bis
@@ -1521,7 +1522,7 @@ Beurkundung und die Beglaubigung vom 2. November 2005, nGS 40-67
 6 Aufgehoben durch AVS.
 7 Geändert durch V über die Amtsnotariate.
 8 SR 210.
-9 Eingefügt durch VSch.
+9 Fassung gemäss X. Nachtrag.
 10 Art. 106 des Schweizerischen Zivilgesetzbuches vom 10. Dezember
 1907, SR 210.
 11 Geändert durch RRB über eherechtliche Verfahren vor dem
