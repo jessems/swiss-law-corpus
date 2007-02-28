@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20070201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20070201-de-pdf-a.pdf"
+version: "2007-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20070301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20070301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 27. Februar 2007)
+vom 20. September 1999 (Stand am 1. März 2007)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -170,7 +170,7 @@ vom 14. Juni 2006 (AS 2006 2407), vom 30. Juni 2006 (AS 2006 2859), vom 31. Juli
 2006 (AS 2006 3245), vom 12. Sept. 2006 (AS 2006 3923), vom 28. Sept. 2006 (AS 2006
 4129), vom 31. Okt. 2006 (AS 2006 4543), vom 30. Nov. 2006 (AS 2006 5349), vom 12.
 Dez. 2006 (AS 2006 5705), vom 29. Dez. 2006 (AS 2007 223), vom 29. Jan. 2007 (AS
-2007 279) und vom 31. Jan. 2007 (AS 2007 485).
+2007 279), vom 31. Jan. 2007 (AS 2007 485) und vom 28. Febr. 2007 (AS 2007 731).
 SR 632.10 Anhang
 
 631.146.31
@@ -456,7 +456,7 @@ Gerste
 00 69
 1005.
 1007.
-1008.
+1007.
 1008.
 1008.
 1008.
@@ -465,7 +465,7 @@ Gerste
 
 90 29
 00 29
-10 29
+00 29
 10 29
 20 29
 30 20
@@ -474,7 +474,7 @@ Gerste
 
 Maiskörner
 Körnersorghum
-Buchweizen
+Körnersorghum
 Buchweizen
 Hirse
 Kanariensaat
@@ -514,7 +514,7 @@ zur Herstellung von
 Nahrungsmitteln mit
 Futtermittelanfall
 zur Herstellung von
-Nahrungsmitteln ohne
+Nahrungsmitteln mit
 Futtermittelanfall
 zur Herstellung von
 Nahrungsmitteln mit
@@ -538,12 +538,12 @@ Futtermittelanfall
 
 1.85
 —.50
-4.50
-—.60
+3.50
+3.50
 6.—
 1.50
 8.—
-7.—
+6.––
 6.50
 
 5
@@ -857,7 +857,7 @@ brutto
 40.—
 4.—
 10.—
-12.60
+11.40
 10.—
 10.—
 10.—
@@ -871,7 +871,7 @@ brutto
 1.50
 10.—
 frei
-—.15
+frei
 
 631.146.31
 
@@ -1728,8 +1728,13 @@ Kristallzucker, fest, unbearbeitet, ohne
 Rohzucker, fest,
 11 00 unbearbeitet, ohne
 12 00 Zusatz von Aroma- oder Farbstoffen
-
 1702.
+Glukose, fest, chemisch rein oder nicht
+30 29
+30 38
+1702.
+Glukosesirup
+30 48
 
 16
 
@@ -1737,11 +1742,6 @@ Rohzucker, fest,
 10 99
 20 93
 20 98
-
-30 29
-30 38
-
-Glukose, fest, chemisch rein oder nicht
 
 Zollansatz
 Fr. je 100 kg
@@ -1769,16 +1769,22 @@ zur Herstellung von
 Mannit, Sorbit, deren
 Ester und Gluconsäure
 
-22.29
+20.43
 
 zur Raffinierung
 
-31.68
+29.04
 
 zu technischen
 Zwecken
 
-4.94
+4.53
+
+als Nährstoff für
+Bakterien bei der
+Herstellung pharmazeutischer Produkte
+
+––.64
 
 1.––
 –.10
@@ -1790,21 +1796,6 @@ Zollbegünstigungsverordnung
 Tarifnummer
 
 Warenbezeichnung
-
-Verwendung
-
-1702.
-
-Glukosesirup
-
-als Nährstoff für
-Bakterien bei der
-Herstellung pharmazeutischer Produkte
-zur Herstellung von
-Cornflakes und
-dergleichen
-
-30 48
 
 1904.
 
@@ -1833,6 +1824,12 @@ von mehr als 5 kg, mit einem Gehalt an
 Trockensubstanz von 25 Gewichtsprozent oder mehr, aus Tomaten und
 Wasser bestehend, auch mit Salz oder
 anderen Würzzusätzen
+
+Verwendung
+
+zur Herstellung von
+Cornflakes und
+dergleichen
 
 zur industriellen
 Weiterverarbeitung
@@ -1882,8 +1879,6 @@ Weiterverarbeitung
 Zollansatz
 Fr. je 100 kg
 brutto
-
-––.70
 
 6.—
 
