@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "210.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch für den Kanton Freiburg"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/26057/de"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/26060/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5717"
 format: "pdf"
 ---
@@ -1379,7 +1379,7 @@ XIII. Die gesetzlichen Erben
 Art. 143
 …
 
-ZGB 463 Abs. 2, 464
+ZGB 463 al. 2, 464
 
 31
 
@@ -2150,7 +2150,7 @@ Art. 231
 Die Bestimmungen über die Lichtöffnungen finden keine Anwendung auf
 Grundstücke, die durch öffentliches Gebiet voneinander getrennt sind.
 Beschränkungen in der Bepflanzung
-Art. 232 ZGB 688
+Art. 232 ZGB 688 Abs. 3
 Hochstämmige Bäume, die keine Obstbäume sind, Nuss- und
 Kastanienbäume dürfen nicht näher als 6 m von der Grenze der beiden
 Grundstücke entfernt gepflanzt werden; andere Obstbäume mit Ausnahme
@@ -2161,19 +2161,18 @@ Birken und dergleichen, 60 cm.
 2 Diese Vorschriften beziehen sich nicht auf Bäume, die am Waldsaum, an
 Abhängen und an Schluchten stehen oder die Abgrenzung zweier
 Alpweiden bilden.
-3 Ist das anstossende Grundstück Rebland, so müssen Hochstämme, die
-nicht Obstbäume sind, sowie Nuss- und Kastanienbäume mindestens 12 m,
-die übrigen Obstbäume und diejenigen Bäume, die beschnitten werden,
-mindestens 6 m von der Grenze stehen.
+3 Ist das anstossende Grundstück Rebland, so müssen alle Bäume und
+Pflanzen grundsätzlich niedriger sein als der Abstand zwischen besagtem
+Grundstück und ihrem Standort.
 1
 
 Art. 233 ZGB 688
-Der Nachbar kann die Beseitigung von Bäumen verlangen, die in
-geringerer Entfernung von seinem Grundstück stehen, wenn deren
-Eigentümer nicht beweist, dass sie schon vor zehn Jahren angepflanzt
-wurden. Sind die Bäume von selbst aufgewachsen, so kann der Nachbar
-verlangen, dass sie ausgerissen werden, solange sie noch verpflanzt
-werden können.
+Der Nachbar kann verlangen, dass Pflanzen, die in geringerer Entfernung
+gepflanzt wurden, innerhalb einer Frist von 10 Jahren ab Ende des Jahres,
+in dem die Pflanze die gesetzlich vorgeschriebene Grösse überschritten
+hat, beseitigt oder gekappt werden. Sind die Bäume von selbst
+aufgewachsen, so kann der Nachbar verlangen, dass sie ausgerissen
+werden, solange sie noch verpflanzt werden können.
 
 51
 
@@ -2798,6 +2797,32 @@ ZBG 795
 Art. 318 ZGB 799
 Der Vertrag auf Errichtung eines Grundpfandes bedarf des Abschlusses
 vor dem Notar.
+Art. 318bis ZGB 799
+1 Für die Bestellung von Grundpfandrechten zur Sicherung der Darlehen,
+die als Strukturhilfen für die Landwirtschaft (Investitionskredite des
+Bundes und Darlehen des Landwirtschaftsfonds) und als Betriebshilfen
+gewährt wurden, hat der Grundbuchverwalter die Eigenschaft einer
+öffentlichen Urkundsperson.
+2 Die öffentliche Urkunde wird in der vereinfachten Form errichtet.
+66
+
+210.1
+
+Zivilgesetzbuch – Einführungsgesetz
+
+3 Die Handlungen zur Bestellung dieser Grundpfandrechte in Form von
+
+Grundpfandverschreibungen
+befreit.
+
+sind
+
+von
+
+den
+
+Grundpfandrechtssteuern
+
 Art. 319 ZGB 808, 809, 810, 811, 822
 1 Der Bezirksgerichtspräsident ist zuständig, um dem Eigentümer der
 belasteten Liegenschaft jede schädliche Einwirkung zu untersagen, um den
@@ -2806,17 +2831,15 @@ und um dem Schuldner zum Vollzug eine Frist zu setzen.
 2 Der Bezirksgerichtspräsident ist, unter Vorbehalt der Berufung an das
 Kantonsgericht, zuständig, um über die Entlassung kleiner Parzellen aus
 der Pfandhaft, die vom Eigentümer der belasteten Liegenschaft zu
-66
-
-Zivilgesetzbuch – Einführungsgesetz
-
-210.1
-
 leistende Sicherheit, die Wiederherstellung des früheren Zustandes und die
 vom Gläubiger beanspruchte Abzahlung zu entscheiden.
 Die Grundpfandverschreibung
-Art. 320 ZGB 828, 829
+Art. 320
+
+ZGB 828, 829
+
 1 Ist eine Liegenschaft über ihren Wert belastet, so kann der Erwerber, der
+
 nicht persönlich für die Schulden haftet, durch den Grundbuchverwalter
 den Gläubigern dafür den Kaufpreis und, falls der Erwerb seinerseits
 unentgeltlich erfolgte, den Betrag, zu dem er die Liegenschaft einschätzt,
@@ -2839,7 +2862,16 @@ ZBG 828, 829
 
 wird der Verteilungsplan rechtskräftig und der Grundbuchverwalter
 verteilt die Summen unter sie, sobald sie ihm zugekommen sind.
-2 Wird aber innert der gesetzten Frist unter Hinterlegung der
+
+67
+
+Zivilgesetzbuch – Einführungsgesetz
+
+210.1
+
+2
+
+Wird aber innert der gesetzten Frist unter Hinterlegung der
 mutmasslichen Kosten die Versteigerung verlangt, so gibt der
 Grundbuchverwalter dem Friedensrichter des Ortes, wo sich die
 Liegenschaft befindet, davon Kenntnis. Der Friedensrichter schreitet zu
@@ -2850,13 +2882,6 @@ Verteilungsplan auf und vollzieht innert zwei Monaten die Auszahlung.
 3
 Nach Bezahlung der Beträge an die Gläubiger hat der
 Grundbuchverwalter die Löschung der Pfandrechte vorzunehmen.
-
-67
-
-Zivilgesetzbuch – Einführungsgesetz
-
-210.1
-
 Art. 322 ZGB 832–834
 Will bei der ganzen oder teilweisen Veräusserung eines verpfändeten
 Grundstücks der Gläubiger den ursprünglichen Schuldner nicht aus der
@@ -2883,6 +2908,13 @@ gegenüber dem Staat, den Gemeinden, den freien öffentlichen
 Schulkreisen und Pfarreien für zwei verflossene Jahre und das
 laufende;
 3. die Beiträge an die Gebäudeversicherung gegen Feuerschaden;
+
+68
+
+Zivilgesetzbuch – Einführungsgesetz
+
+210.1
+
 4. die Kosten der Einrichtung des Grundbuches;
 5. die verschiedenen Beiträge, die geschuldet werden für der Liegenschaft
 zugute gekommene oder durch die öffentliche Sicherheit gebotene
@@ -2891,13 +2923,6 @@ laufenden;
 6. der vom Staat geleistete Kostenvorschuss für die Ausführung von
 Massnahmen betreffend Kulturgüter, die in Anwendung der
 Gesetzgebung über den Schutz der Kulturgüter getroffen werden.
-
-68
-
-Zivilgesetzbuch – Einführungsgesetz
-
-210.1
-
 Art. 325 ZGB 836
 Die von einem Plan zur Erweiterung eines städtischen Quartiers
 betroffenen und die im Umkreis einer Unternehmung zur
@@ -2921,8 +2946,15 @@ Der Kanton ist unbeschränkt haftbar dafür, dass den nach den Vorschriften
 des Zivilgesetzbuches und den Ausführungsbestimmungen des Staatsrats
 mit Gülten belasteten Grundstücken der amtliche Schätzungswert
 zukomme.
+
+69
+
+Zivilgesetzbuch – Einführungsgesetz
+
 Art. 333
 …
+
+210.1
 
 ZGB 857
 
@@ -2932,13 +2964,6 @@ Mittelsperson zwischen Gläubiger und Schuldner bezeichneten Vertreters
 dahin, so hat auf Verlangen der Bezirksgerichtspräsident des Ortes, wo die
 Grundstücke liegen, an Stelle des Vertreters einen Nachfolger zu
 bezeichnen.
-
-69
-
-Zivilgesetzbuch – Einführungsgesetz
-
-210.1
-
 Art. 335 ZGB 861
 Ist der Wohnsitz des Gläubigers nicht bekannt oder zum Nachteil des
 Grundpfandschuldners
@@ -2970,6 +2995,12 @@ Gemeinden geschuldeten Eintragungsgebühren.
 Vor Errichtung des Pfandes kann der Friedensrichter die
 Fahrnisgegenstände der Erbschaft insgesamt oder teilweise bis zur
 Entrichtung der Eintragungsgebühren zurückbehalten.
+70
+
+Zivilgesetzbuch – Einführungsgesetz
+
+210.1
+
 Art. 339 ZGB 885
 1 Zuständig zur Ermächtigung von Geldinstituten und Genossenschaften
 zur Bestellung von Pfandrecht an Vieh ohne Besitzübertragung ist der
@@ -2978,13 +3009,6 @@ Staatsrat.
 einer regelmässigen Oberaufsicht unterworfen.
 3 Der Staatsrat setzt den Gebührentarif für die Eintragung und die daran
 gebundenen Geschäfte fest.
-
-70
-
-Zivilgesetzbuch – Einführungsgesetz
-
-210.1
-
 Art. 340 ZGB 907
 Die Bewilligung zur Ausübung des Pfandleihgewerbes wird durch den
 Staatsrat nur an öffentliche Anstalten des Kantons, an Gemeinden oder an
@@ -3012,6 +3036,13 @@ genügend erachteten Sicherheiten bieten.
 zehnfachen Betrag ihres Grundkapitals mit Ingriff der Reserven noch den
 Betrag ihrer Grundpfandtitel übersteigen.
 4 Der Staatsrat setzt alle andern Bedingungen der Pfandbriefausgabe fest.
+
+71
+
+Zivilgesetzbuch – Einführungsgesetz
+
+210.1
+
 Art. 343 SchlT 57
 Spareinlagen gegen Sparheft bis zum Gesamtbetrag von höchstens 5000
 Franken bei Sparkassen und ähnlichen Anstalten, für die weder der Staat
@@ -3021,12 +3052,6 @@ dass es eines besondern Verpfändungsvertrages und der Übergabe der Titel
 bedarf. Diese Wertpapiere und Forderungen bilden aber diese besondere
 Sicherheit nur, wenn sie in einer besondern, zu diesem Zweck eröffneten
 Rechnung aufgeführt sind.
-71
-
-Zivilgesetzbuch – Einführungsgesetz
-
-210.1
-
 Art. 344 SchlT 57
 1 Die Guthaben einer solchen Anstalt müssen jederzeit genügende
 Deckung zur Sicherung der Rückzahlung aller Spareinlagen bieten.
@@ -3054,6 +3079,12 @@ Obligationenrecht vorgesehenen Fällen:
 1. Ansetzung einer Frist zur Leistung von Sicherheiten (Art. 83);
 2. Bezeichnung des Ortes der Hinterlegung (Art. 92);
 3. Bewilligung, die geschuldete Sache zu verkaufen (Art. 93);
+72
+
+Zivilgesetzbuch – Einführungsgesetz
+
+210.1
+
 4. Ansetzung einer Frist für den im Verzug befindlichen Schuldner (Art.
 107);
 5. Feststellung des Tatbestandes und Verkauf der gekauften, von einem
@@ -3066,13 +3097,6 @@ bei
 Vorliegen
 eines
 Gesamtarbeitsvertrages (Art. 356b);
-
-72
-
-Zivilgesetzbuch – Einführungsgesetz
-
-210.1
-
 7. Ansetzung einer Frist für den im Verzug befindlichen Unternehmer
 (Art. 366);
 8. Bezeichnung von Sachverständigen bei Mängelrüge nach Ablieferung
@@ -3101,6 +3125,13 @@ Abs. 2 und Art. 697b Abs. 1);
 6. Einberufung der Generalversammlung einer Aktiengesellschaft, einer
 Gesellschaft mit beschränkter Haftung oder einer Genossenschaft (Art.
 699 Abs. 4, 809 Abs. 3 und 881 Abs. 3);
+
+73
+
+Zivilgesetzbuch – Einführungsgesetz
+
+210.1
+
 7. Abberufung eines Revisors einer Aktiengesellschaft (Art. 727e Abs. 3
 und 727f Abs. 4);
 8. Bezeichnung eines Revisors einer Aktiengesellschaft (Art. 727f Abs.
@@ -3114,12 +3145,6 @@ der
 Aktiengesellschaft (Art. 740 Abs. 3 und 741 Abs. 2);
 10. Anordnung, den Mitgliedern einer Genossenschaft Auskunft zu erteilen
 (Art. 857 Abs. 3);
-73
-
-Zivilgesetzbuch – Einführungsgesetz
-
-210.1
-
 11. Kraftloserklärung eines verloren gegangenen Wertpapiers (Art. 971,
 981, 1074);
 12. Ermächtigung zur Einberufung einer Gläubigerversammlung bei
@@ -3150,8 +3175,17 @@ Die öffentliche Versteigerung
 Art. 351 OR 236
 1 Die öffentlichen Versteigerungen sind Zwangsversteigerungen oder
 freiwillige.
+
+74
+
+Zivilgesetzbuch – Einführungsgesetz
+
+210.1
+
 2 Unter Vorbehalt entgegenstehender gesetzlicher Bestimmungen werden
+
 sie durch folgende Vorschriften geregelt.
+
 Art. 352
 
 OR 236
@@ -3162,15 +3196,9 @@ OR 236
 öffentlichen Anschlag in der Gemeinde, wo die Grundstücke gelegen sind,
 und durch Veröffentlichung im Amtsblatt. Handelt es sich um Fahrnis oder
 um Ernten, so erfolgt sie wenigstens durch Anschlag. Zwischen der letzten
-
-74
-
-Zivilgesetzbuch – Einführungsgesetz
-
-210.1
-
 Veröffentlichung und dem Versteigerungstage soll ein Zwischenraum von
 wenigstens acht Tagen liegen.
+
 Art. 353 OR 236
 Die Bekanntmachung freiwilliger Versteigerungen erfolgt nach dem
 Belieben der Beteiligten.
@@ -3199,6 +3227,13 @@ Der Ausruf der Angebote und der Übergebote erfolgt durch einen
 Gerichtsweibel. Die Gegenstände werden angerufen zum Schätzungspreis,
 wenn ein solcher besteht. Der Zuschlag darf erst nach dem dritten Aufruf
 des letzten Angebotes erfolgen.
+
+75
+
+Zivilgesetzbuch – Einführungsgesetz
+
+210.1
+
 Art. 358 OR 236
 1 Soll der Zuschlag der Genehmigung einer dafür zuständigen Behörde
 unterworfen sein, so ist dieser Vorbehalt sowie die Frist, innert deren die
@@ -3209,12 +3244,6 @@ Ablauf der vorgesehenen Frist.
 2 Hat sich bei Fahrnisversteigerungen der Verkäufer das Recht
 vorbehalten, unter den verschiedenen Bietern zu wählen, so muss in den
 Versteigerungsbedingungen die Frist genannt sein, innert deren das
-75
-
-Zivilgesetzbuch – Einführungsgesetz
-
-210.1
-
 Wahlrecht auszuüben ist. Infolge dieses Vorbehaltes bleiben die Bieter an
 ihr Gebot gebunden, bis sie durch eingeschriebenen Brief die Mitteilung
 der Wahl erhalten oder bis die Frist zur Ausübung des Wahlrechtes
@@ -3239,15 +3268,14 @@ an Personen aus dem Ausland bedarf der Bewilligung des Amtes für
 Gewerbepolizei, das ebenfalls die Aufsicht gewährleistet.
 2 Die Ausführungsbestimmungen werden in der Gesetzgebung über die
 Ausübung des Handels geregelt.
-Art. 359quinquies und 359sexies
-...
-
 76
 
 Zivilgesetzbuch – Einführungsgesetz
 
 210.1
 
+Art. 359quinquies und 359sexies
+...
 SCHLUSSTITEL
 Übergangsbestimmungen
 Art. 360 ZGB 59
@@ -3282,15 +3310,15 @@ Freiheitsentziehung gerichteten Verfahren sind unverzüglich den nach
 neuem Recht zuständigen Behörden zu überweisen.
 2 Die Akten betreffend Personen, denen am 1. Januar 1981 aus
 fürsorgerischen Gründen die Freiheit entzogen ist, sind von den nach altem
-Recht zuständigen Behörden bis am 31. Januar 1981 den Behörden zu
-überweisen, welche nach neuem Recht für die Unterbringung dieser
-Personen in geeigneten Anstalten zuständig sind.
 77
 
 Zivilgesetzbuch – Einführungsgesetz
 
 210.1
 
+Recht zuständigen Behörden bis am 31. Januar 1981 den Behörden zu
+überweisen, welche nach neuem Recht für die Unterbringung dieser
+Personen in geeigneten Anstalten zuständig sind.
 Art. 366ter
 1 Die betroffenen Anstalten unterrichten bis zum 31. Januar 1981 ihre
 Insassen und, je nach den Umständen, die ihnen nahestehenden Personen
@@ -3322,15 +3350,15 @@ Vom 1. Januar 1912 an sind unter Vorbehalt der in den
 Übergangsbestimmungen zum Zivilgesetzbuch noch vorgesehenen
 vorübergehenden Anwendbarkeit alle dem vorstehenden Gesetze
 entgegenstehenden Bestimmungen aufgehoben, namentlich:
-1. das Freiburger Zivilgesetzbuch, mit Ausnahme des zweiten Titels des
-fünften Buches über die Beweise und die gesetzlichen Vermutungen;
-2. die Feldpolizei-Ordnung vom 27. November 1879;
 78
 
 Zivilgesetzbuch – Einführungsgesetz
 
 210.1
 
+1. das Freiburger Zivilgesetzbuch, mit Ausnahme des zweiten Titels des
+fünften Buches über die Beweise und die gesetzlichen Vermutungen;
+2. die Feldpolizei-Ordnung vom 27. November 1879;
 3. das Gesetz vom 6. Juni 1834 über die Kundmachung der Gesetze und
 der Regierungsverordnungen;
 4. das Gesetz vom 28. Juni 1832 über das Pfandrecht;
@@ -3359,11 +3387,6 @@ Folgende Änderungen sind genehmigt worden:
 7. Gesetz vom 18.2.1986, vom Bundesrat genehmigt am 27.6.1986
 8. Gesetz vom 15.5.1986, vom Bundesrat genehmigt am 27.6.1986
 9. Gesetz vom 14.5.1987, vom Bundesrat genehmigt am 31.8.1987
-10. Gesetz vom 28.9.1993, vom Eidgenössischen JustizPolizeidepartement genehmigt am 3.6.1994
-11. Gesetz vom 4.10.1999, vom Eidgenössischen JustizPolizeidepartement genehmigt am 12.11.1999
-
-und
-und
 
 79
 
@@ -3371,12 +3394,24 @@ und
 
 Zivilgesetzbuch – Einführungsgesetz
 
+10. Gesetz vom 28.9.1993, vom Eidgenössischen
+Polizeidepartement genehmigt am 3.6.1994
+11. Gesetz vom 4.10.1999, vom Eidgenössischen
+Polizeidepartement genehmigt am 12.11.1999
 12. Gesetz vom 14.11.2002, vom Eidgenössischen
 Polizeidepartement genehmigt am 30.12.2002
 13. Gesetz vom 10.2.2004, vom Eidgenössischen
 Polizeidepartement genehmigt am 18.3.2004
 14. Gesetz vom 12.2.2004, vom Eidgenössischen
 Polizeidepartement genehmigt am 18.3.2004
+
+Justiz-
+
+und
+
+Justiz-
+
+und
 
 Justiz-
 

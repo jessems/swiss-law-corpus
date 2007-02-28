@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "210.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch für den Kanton Freiburg"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/26057/fr"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/26060/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5717"
 format: "pdf"
 ---
@@ -1885,7 +1885,7 @@ Code civil – Loi d'application
 210.1
 
 Restrictions dans les plantations
-Art. 232 CCS 688
+Art. 232 CCS 688 al. 3
 1 Les arbres de haute futaie qui ne sont pas des arbres fruitiers, les noyers
 et les châtaigniers ne peuvent être plantés à moins de 6 m ; les autres
 arbres fruitiers, si ce n’est en espalier, ainsi que les arbres forestiers de
@@ -1895,17 +1895,17 @@ saules, peupliers, bouleaux et autres, à moins de 60 cm de la ligne
 séparative de deux fonds.
 2 Ces prescriptions ne s’appliquent pas aux arbres situés au bord des forêts,
 des côtes, des ravins et sur la limite de deux pâturages alpestres.
-3 Si le fonds voisin est une vigne, les arbres de haute futaie qui ne sont pas
-des arbres fruitiers, les noyers et les châtaigniers ne peuvent être plantés
-qu’à 12 m, les autres arbres fruitiers et les arbres de taillis jusqu’à 6 m de
-la limite.
+3 Si le fonds voisin est une vigne, tout arbre et toute plante doivent être en
+principe d’une hauteur inférieure à la distance séparant ledit fonds du lieu
+de leur implantation.
 Art. 233 CCS 688
-Le voisin peut exiger la suppression des arbres placés à une moindre
-distance, si le propriétaire ne prouve qu’ils sont plantés depuis dix ans. Si
-les arbres ont crû spontanément, le voisin peut exiger qu’ils soient arrachés
-tant qu’ils sont encore susceptibles d’être transplantés.
+Le voisin peut exiger la suppression ou l’écimage des végétaux plantés à
+une moindre distance dans un délai de dix ans dès la fin de l’année où la
+plantation a dépassé la hauteur légale. Si les arbres ont crû spontanément,
+le voisin peut exiger qu’ils soient arrachés tant qu’ils sont encore
+susceptibles d’être transplantés.
 Art. 234 CCS 687, 688
-Les branches qui avanceraient sur le fonds du voisin doivent, à sa
+1 Les branches qui avanceraient sur le fonds du voisin doivent, à sa
 demande, être coupées à 4,50 m du sol s’il s’agit d’arbres fruitiers, à 6 m,
 s’il s’agit d’arbres de haute futaie autres que des arbres fruitiers et même à
 toute hauteur si le voisin veut bâtir à cet endroit. Il peut les couper luimême et les garder si, après réclamation, le propriétaire ne les a pas
@@ -1914,8 +1914,6 @@ enlevées dans un délai convenable.
 sur son fonds et lui portent préjudice.
 3 Le voisin peut cueillir tous les fruits des branches qui avancent sur son
 fonds et s’approprier tous ceux qui y tombent.
-1
-
 Art. 235 CCS 687, 688
 Les arbres ou branches coupés, arrachés ou brisés par le vent et projetés
 sur le fonds voisin, doivent être enlevés incessamment par le propriétaire.
@@ -2444,6 +2442,15 @@ CCS 795
 
 Art. 318 CCS 799
 Le contrat de gage immobilier doit être passé par devant notaire.
+Art. 318bis CCS 799
+1 La qualité d’officier public est conférée aux conservateurs des registres
+fonciers pour la constitution des droits de gages immobiliers destinés à
+garantir les prêts accordés au titre d’aides structurelles à l’agriculture
+(crédits d’investissements fédéraux et prêts du Fonds rural) et d’aides aux
+exploitations paysannes.
+2 L’acte authentique est reçu en la forme simplifiée.
+3 Les opérations relatives à la constitution de ces droits de gages, sous
+forme d’hypothèques, sont exemptées des droits sur les gages immobiliers.
 Art. 319 CCS 808, 809, 810, 811, 822
 1 Le président du tribunal d’arrondissement est compétent pour intimer au
 propriétaire de l’immeuble grevé l’ordre de cesser tous actes
@@ -2459,6 +2466,13 @@ Art. 320 CCS 828, 829
 1 Si un immeuble est grevé au-delà de sa valeur, l’acquéreur qui n’est pas
 personnellement tenu des dettes, peut offrir aux créanciers, par
 l’intermédiaire du conservateur du registre foncier, le prix d’achat ou, en
+
+62
+
+Code civil – Loi d'application
+
+210.1
+
 cas d’acquisition à titre gratuit, le montant de son évaluation de
 l’immeuble.
 2 Dès qu’elle est parvenue au conservateur, l’offre de l’acquéreur ne peut
@@ -2468,13 +2482,6 @@ transmet avec l’extrait de l’acte d’aliénation de l’immeuble aux créan
 les somme de déclarer dans le mois s’ils exigent la vente aux enchères
 publiques et fixe le montant des frais qu’ils doivent éventuellement
 avancer.
-
-62
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 321 CCS 828, 829
 1 Si les créanciers n’ont pas, dans le mois, requis la vente, l’état de
 répartition devient définitif et le conservateur distribue les fonds dès qu’ils
@@ -2502,6 +2509,13 @@ lettre recommandée.
 la communication, exiger le remboursement de la dette, par l’entremise du
 conservateur. Après l’expiration du délai, si le créancier a gardé le silence,
 la répartition est inscrite au registre foncier.
+
+63
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 324 CCS 836
 Sont garantis par une hypothèque légale, sans inscription, de même rang et
 primant tous les gages immobiliers inscrits :
@@ -2511,12 +2525,6 @@ communes, aux cercles scolaires libres publics et aux paroisses, pour
 les deux derniers exercices et pour l’année courante ;
 3. les cotisations d’assurance immobilière contre l’incendie ;
 4. les frais d’établissement du registre foncier ;
-63
-
-Code civil – Loi d'application
-
-210.1
-
 5. les diverses contributions dues en raison de travaux d’utilité et de
 sécurité publiques et échues depuis deux ans au plus ou dans l’année
 courante.
@@ -2540,6 +2548,13 @@ Art. 331 CCS 843–848
 L’estimation officielle des immeubles en vue de la constitution des lettres
 de rente a lieu sur les bases indiquées par le code civil et suivant les
 prescriptions fixées par le Conseil d’Etat.
+
+64
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 332 CCS 849
 Le canton est responsable, sans réserve, de l’estimation officielle des
 immeubles, dans la mesure où ils sont grevés en garantie de lettres de rente
@@ -2549,12 +2564,6 @@ Art. 333
 ...
 
 CCS 857
-
-64
-
-Code civil – Loi d'application
-
-210.1
 
 Art. 334 CCS 860 al. 3
 Le président du tribunal d’arrondissement du lieu où sont situés les
@@ -2577,6 +2586,13 @@ cantonal.
 Art. 337 CCS 882
 Le préfet contrôle le tirage au sort et l’annulation des lettres de rente
 émises en séries.
+
+65
+
+Code civil – Loi d'application
+
+210.1
+
 XXIII. Du gage mobilier
 Art. 338 CCS 884
 1 Les titres et autres objets mobiliers compris dans une succession doivent
@@ -2589,20 +2605,10 @@ Art. 339 CCS 885
 1 Le Conseil d’Etat désigne les établissements de crédit et sociétés
 coopératives qui sont autorisés à prêter sur engagement de bétail sans
 transfert de possession.
-65
-
-Code civil – Loi d'application
-
-210.1
-
 2 Le registre des inscriptions est tenu par l’inspecteur du bétail et soumis à
-
 un contrôle régulier.
-Le Conseil d’Etat arrête le tarif des émoluments perçus pour les
+3 Le Conseil d’Etat arrête le tarif des émoluments perçus pour les
 inscriptions et les opérations qui leur sont liées.
-
-3
-
 Art. 340 CCS 907
 L’autorisation d’exercer le métier de prêteur sur gage n’est accordée qu’à
 des établissements publics du canton, à des communes ou à des entreprises
@@ -2621,6 +2627,12 @@ règles concernant l’organisation, la comptabilité et le contrôle de ces
 Art. 342 CCS 916, 918
 1 Le Conseil d’Etat est compétent pour autoriser des établissements de
 crédit foncier à émettre des lettres de gage garanties sans contrat
+66
+
+Code civil – Loi d'application
+
+210.1
+
 d’engagement spécial et sans nantissement par leurs titres hypothécaires et
 par les créances résultant de leurs opérations ordinaires.
 2 L’autorisation n’est accordée qu’aux établissements qui, ayant leur siège
@@ -2634,12 +2646,6 @@ gage.
 Art. 343 Titre final 57
 Tous les dépôts, jusqu’à la somme totale de 5000 francs, au maximum,
 effectués sur carnets d’épargne dans les caisses d’épargne et
-66
-
-Code civil – Loi d'application
-
-210.1
-
 établissements analogues dont ni l’Etat, ni les communes ne sont
 responsables, sont garantis par un gage sur les papiers-valeurs et autres
 créances de ces établissements, sans contrat d’engagement spécial et sans
@@ -2659,6 +2665,13 @@ Art. 345
 Le registre foncier est régi par la législation spéciale.
 Art. 346 à 349bis
 ...
+
+67
+
+Code civil – Loi d'application
+
+210.1
+
 CHAPITRE V
 Du droit des obligations
 Art. 349ter CO 83, 92, 93, 107, 204, 322a, 322c, 356b, 366, 367, 383, 427,
@@ -2670,13 +2683,6 @@ dans les cas prévus par les dispositions suivantes du code des obligations :
 3. Autorisation de vendre la chose due (art. 93) ;
 4. Fixation d’un délai au débiteur en demeure (art. 107) ;
 5. Constatation de l’état et vente de la chose vendue à distance (art. 204) ;
-
-67
-
-Code civil – Loi d'application
-
-210.1
-
 6. Désignation d’un expert en cas de contrat de travail (art. 322a et 322c),
 et annulation ou réduction de conditions inéquitables en cas de
 convention collective de travail (art. 356b) ;
@@ -2700,6 +2706,13 @@ suivantes du code des obligations :
 2) ;
 2. Détermination du mode d’aliénation d’immeubles dans le cadre de la
 liquidation d’une société en nom collectif (art. 585 al. 3) ;
+
+68
+
+Code civil – Loi d'application
+
+210.1
+
 3. Désignation d’un expert pour le contrôle de la comptabilité d’une
 société en commandite (art. 600 al. 3) ;
 4. Injonction de renseigner les actionnaires ou les créanciers d’une société
@@ -2713,13 +2726,6 @@ al. 4, 809 al. 3 et 881 al. 3) ;
 al. 4) ;
 8. Désignation d’un organe de révision de la société anonyme (art. 727f
 al. 2) ;
-
-68
-
-Code civil – Loi d'application
-
-210.1
-
 9. Désignation ou révocation d’un liquidateur de la société anonyme (art.
 740 al. 3 et 741 al. 2) ;
 10. Injonction de renseigner les membres d’une société coopérative (art.
@@ -2739,6 +2745,13 @@ procédure préliminaire en cas de garantie dans le commerce du bétail.
 De la vente des immeubles agricoles
 Art. 350bis CO 218bis
 ...
+
+69
+
+Code civil – Loi d'application
+
+210.1
+
 Des enchères publiques
 Art. 351 CO 236
 1 Les ventes aux enchères publiques sont forcées ou volontaires.
@@ -2753,14 +2766,9 @@ CO 236
 
 communes où les immeubles sont situés et par insertion dans la Feuille
 officielle. Lorsqu’il s’agit de meubles ou de récoltes, elle se fait au moins
-69
-
-Code civil – Loi d'application
-
-210.1
-
 par affiche. Il doit y avoir un intervalle de huit jours au moins entre la
 dernière publication et le jour des enchères.
+
 Art. 353 CO 236
 La publication des enchères volontaires a lieu selon la convenance des
 intéressés.
@@ -2781,6 +2789,12 @@ La proclamation des offres et surenchères est faite par un huissier de
 l’autorité judiciaire. Les objets sont exposés au prix de l’estimation, s’il en
 a été fait une. L’adjudication ne peut avoir lieu qu’après la troisième
 proclamation de la dernière offre.
+70
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 358 CO 236
 1 Lorsque l’adjudication doit être soumise à une ratification, les conditions
 de mise mentionnent cette réserve en indiquant le délai dans lequel
@@ -2792,13 +2806,6 @@ enchérisseurs, les conditions de mise indiquent le délai dans lequel elle
 doit intervenir. Les enchérisseurs sont alors liés par leurs offres jusqu’à ce
 que l’option leur ait été communiquée par lettre recommandée ou jusqu’à
 expiration du délai.
-
-70
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 359 CO 236
 1 L’huissier dresse et signe le procès-verbal de toute enchère publique et
 des adjudications, à moins que le secrétaire du préposé aux enchères ou un
@@ -2820,6 +2827,13 @@ l’autorisation et à la surveillance du Service de la police du commerce
 lorsque cette activité concerne des personnes venant de l’étranger.
 2 La législation sur l’exercice du commerce règle les dispositions
 d’exécution nécessaires.
+
+71
+
+Code civil – Loi d'application
+
+210.1
+
 Art. 359quinquies et 359sexies
 ...
 TITRE FINAL
@@ -2829,19 +2843,13 @@ Les sociétés d’allmends et autres semblables existant au 1er janvier 1912
 sont tenues de soumettre leurs statuts à l’approbation du Conseil d’Etat
 dans le délai de deux ans. Si cette prescription n’est pas observée, des
 statuts leur sont octroyés par la même autorité.
-71
-
-Code civil – Loi d'application
-
 Art. 361
 ...
-
-210.1
 
 Titre final 8b
 
 Art. 362 Titre final 9 à 10b
-1 Les articles 59 à 67, dans leur teneur au 31 décembre 1987, restent
+Les articles 59 à 67, dans leur teneur au 31 décembre 1987, restent
 applicables aux causes soumises à l’ancien droit (cf. art. 9, 9a al. 2, 9c, 9d
 al. 2 et 3, 10 et 10b al. 2 T.f.CC), en particulier, le président du tribunal
 d’arrondissement est compétent, sous réserve du recours civil au Tribunal
@@ -2853,6 +2861,8 @@ prolongée (art. 234 CC 1907).
 prescriptions relatives au registre des régimes matrimoniaux ; ils
 enregistrent notamment les déclarations prévues aux articles 9e al. 1 et 10b
 alinéa 1 du Titre final.
+1
+
 Art. 363 à 366
 ...
 Art. 366bis Titre final 14a
@@ -2861,6 +2871,12 @@ fins d’assistance en cours au 1er janvier 1981 sont immédiatement transmis
 aux autorités compétentes selon le nouveau droit.
 2 Les dossiers des personnes privées de liberté à des fins d’assistance au 1er
 janvier 1981 sont transmis jusqu’au 31 janvier 1981 par les autorités qui en
+72
+
+Code civil – Loi d'application
+
+210.1
+
 ont décidé sous l’ancien droit aux autorités compétentes selon le nouveau
 droit pour placer ces personnes dans des établissements appropriés.
 Art. 366ter
@@ -2872,13 +2888,6 @@ autorités compétentes selon le nouveau droit un rapport écrit et
 circonstancié sur chaque personne privée de liberté à des fins d’assistance
 au 1er janvier 1981 ; ces autorités déterminent la fréquence des rapports
 subséquents.
-
-72
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 367 Titre final 17
 L’immeuble dont les divers étages appartiennent à différents propriétaires
 deviendra, à partir du 1er janvier 1912, leur copropriété
@@ -2902,6 +2911,12 @@ provisoire qui pourra en être faite à teneur des dispositions transitoires du
 code civil suisse, les prescriptions contraires à la présente loi, notamment :
 1. le code civil fribourgeois, sauf le Titre II du Livre V, relatif aux
 preuves et aux présomptions légales ;
+73
+
+Code civil – Loi d'application
+
+210.1
+
 2. le code rural ;
 3. la loi du 6 juin 1834 concernant le mode de promulgation des lois et
 des actes du gouvernement ;
@@ -2912,13 +2927,6 @@ constitution d’hypothèque ;
 relatives à la police des grossesses illégitimes ;
 7. la loi du 27 novembre 1875 sur le mariage civil et la procédure en cette
 matière.
-
-73
-
-Code civil – Loi d'application
-
-210.1
-
 Art. 373
 1 Le Conseil d’Etat est chargé de la publication de la présente loi, qui entre
 en vigueur le 1er janvier 1912, sous réserve des dispositions transitoires
@@ -2938,10 +2946,6 @@ Les modifications suivantes ont été approuvées :
 8.
 9.
 10.
-11.
-12.
-13.
-14.
 
 loi du 6.5.1970 : approuvée par le Conseil fédéral le 21.7.1970
 loi du 8.2.1973 : approuvée par le Conseil fédéral le 21.3.1973
@@ -2954,19 +2958,20 @@ loi du 15.5.1986 : approuvée par le Conseil fédéral le 27.6.1986
 loi du 14.5.1987 : approuvée par le Conseil fédéral le 31.8.1987
 loi du 28.9.1993 : approuvée par le Département fédéral de justice et
 police le 3.6.1994
-loi du 4.10.1999 : approuvée par le Département fédéral de justice et
-police le 12.11.1999
-loi du 14.11.2002 : approuvée par le Département fédéral de justice et
-police le 30.12.2002
-loi du 10.2.2004 : approuvée par le Département fédéral de justice et
-police le 18.3.2004
-loi du 12.2.2004 : approuvée par le Département fédéral de justice et
-police le 18.3.2004
 
 74
 
 Code civil – Loi d'application
 
 210.1
+
+11. loi du 4.10.1999 : approuvée par le Département fédéral de justice et
+police le 12.11.1999
+12. loi du 14.11.2002 : approuvée par le Département fédéral de justice et
+police le 30.12.2002
+13. loi du 10.2.2004 : approuvée par le Département fédéral de justice et
+police le 18.3.2004
+14. loi du 12.2.2004 : approuvée par le Département fédéral de justice et
+police le 18.3.2004
 
 75
