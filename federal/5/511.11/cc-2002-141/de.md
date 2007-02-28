@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/141"
 title: "Verordnung vom 10. April 2002 über die Rekrutierung (VREK)"
 short: "VREK"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/141/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-141-20070101-de-pdf-a.pdf"
+version: "2007-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/141/20070301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-141-20070301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 511.11
 
 (VREK)
-vom 10. April 2002 (Stand am 5. Dezember 2006)
+vom 10. April 2002 (Stand am 20. Februar 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 3, 8 Absätze 1 und 2, 16 Absatz 2, 41 Absatz 3,
@@ -290,23 +290,23 @@ Verschiebung der Teilnahme an den Rekrutierungstagen
 1 Gesuche um Verschiebung der Teilnahme an den Rekrutierungstagen sind an das
 
 Kreiskommando des Wohnortkantons zu richten.
-1bis Eine Verschiebung der Teilnahme an den Rekrutierungstagen ist längstens bis
+1bis Eine Verschiebung der Teilnahme an den Rekrutierungstagen ist grundsätzlich
 
-zur Vollendung des 22. Altersjahres möglich. Danach darf eine Verschiebung längstens für ein Jahr bewilligt werden und nur, wenn ein zwingender Grund im Sinne
-von Artikel 31 der Verordnung vom 19. November 20037 über die Militärdienstpflicht (MDV) vorliegt oder eine Teilnahme aus medizinischen Gründen unmöglich
-ist. Im Jahr, in dem der Stellungspflichtige das 25. Altersjahr vollendet, ist eine
-Verschiebung nur noch innerhalb dieses Jahres zulässig.8
+nur bis zur Vollendung des 22. Altersjahres möglich. Danach darf eine Verschiebung längstens für ein Jahr bewilligt werden und nur, wenn eine Teilnahme aus
+medizinischen Gründen unmöglich ist. Im Jahr, in dem der Stellungspflichtige das
+25. Altersjahr vollendet, ist eine Verschiebung nur noch innerhalb dieses Jahres
+zulässig.7
 2 Mit der Bewilligung eines Verschiebungsgesuches ist der neue Zeitpunkt der Teil-
 
 nahme festzulegen.
+
 7
-8
 
 4
 
-SR 512.21
 Eingefügt durch Art. 44 der V vom 10. Dez. 2004 über das militärische Kontrollwesen
-(SR 511.22).
+(SR 511.22). Fassung gemäss Ziff. I der V vom 31. Jan. 2007, in Kraft seit 1. März 2007
+(AS 2007 389).
 
 511.11
 
@@ -314,7 +314,7 @@ Rekrutierung
 
 3 Im Übrigen gelten für die Verschiebung der Teilnahme an den Rekrutierungstagen
 
-die Vorschriften der MDV.9
+die Vorschriften der MDV.8
 Art. 10
 
 Dauer und Anrechnung
@@ -336,15 +336,21 @@ die Anrechnung von zusätzlichen Reisetagen für die Anreise und Rückreise.
 
 4 Wer ohne vollständige Beurteilung der Diensttauglichkeit vorzeitig entlassen wird,
 
-muss die Rekrutierungstage in ihrer vollen Länge wiederholen.10
+muss die Rekrutierungstage in ihrer vollen Länge wiederholen.9
 5 Im Übrigen gelten für die Anrechnung der Rekrutierungstage die Vorschriften der
 
-MDV11.12
+MDV10.11
 Art. 11
 
 Gegenstand der Rekrutierungstage
 
 An den Rekrutierungstagen werden:
+
+8
+9
+10
+11
+
 a.
 
 das Leistungsprofil der Stellungspflichtigen beurteilt;
@@ -368,19 +374,6 @@ e.
 Beginn und Ort der militärischen Ausbildung, der Zivilschutzausbildung
 oder der Zivildienstleistung festgelegt.
 
-Art. 1213
-
-Leistungsprofil
-
-1 Zur Ermittlung ihres Leistungsprofils wird bei den Stellungspflichtigen in Testver-
-
-fahren Folgendes geprüft und untersucht:
-9
-10
-11
-12
-13
-
 Eingefügt durch Art. 44 der V vom 10. Dez. 2004 über das militärische Kontrollwesen
 (SR 511.22).
 Eingefügt durch Art. 44 der V vom 10. Dez. 2004 über das militärische Kontrollwesen
@@ -388,8 +381,6 @@ Eingefügt durch Art. 44 der V vom 10. Dez. 2004 über das militärische Kontrol
 SR 512.21
 Eingefügt durch Art. 44 der V vom 10. Dez. 2004 über das militärische Kontrollwesen
 (SR 511.22).
-Fassung gemäss Anhang 3 der V vom 24. Nov. 2004 über die medizinische Beurteilung
-der Diensttauglichkeit und der Dienstfähigkeit, in Kraft seit 1. Jan. 2005 (SR 511.12).
 
 5
 
@@ -397,6 +388,13 @@ der Diensttauglichkeit und der Dienstfähigkeit, in Kraft seit 1. Jan. 2005 (SR 
 
 Wehrpflicht
 
+Art. 1212
+
+Leistungsprofil
+
+1 Zur Ermittlung ihres Leistungsprofils wird bei den Stellungspflichtigen in Testver-
+
+fahren Folgendes geprüft und untersucht:
 a.
 
 ihr Gesundheitszustand;
@@ -436,13 +434,19 @@ ihr grundsätzliches Kaderpotenzial:
 hinsichtlich körperlicher, geistiger und psychischer Leistungsfähigkeit oder Vorbildung stellen, können weitere Eignungs- und Fachprüfungen durchgeführt werden.
 Die Prüfungen finden während der Rekrutierungstage statt, sofern dies die örtlichen
 und zeitlichen Verhältnisse zulassen.
-Art. 12a14
+Art. 12a13
 
 Untersuchungen, Prüfungen und Auswertungen
 
 1 In Zusammenarbeit mit den entsprechenden wissenschaftlichen Fachstellen legt
 
 der Führungsstab der Armee fest:
+
+12
+13
+
+6
+
 a.
 
 die Prüfungsanforderungen;
@@ -455,14 +459,8 @@ c.
 
 die Fachprüfungen.
 
-2 Alle Untersuchungen sind so anzulegen, dass für die zuständige Behörde eine
-
-Erkennung beziehungsweise Früherkennung eines allfälligen medizinischen Problems ermöglicht wird.
-
-14
-
-6
-
+Fassung gemäss Anhang 3 der V vom 24. Nov. 2004 über die medizinische Beurteilung
+der Diensttauglichkeit und der Dienstfähigkeit, in Kraft seit 1. Jan. 2005 (SR 511.12).
 Eingefügt durch Anhang 3 der V vom 24. Nov. 2004 über die medizinische Beurteilung
 der Diensttauglichkeit und der Dienstfähigkeit, in Kraft seit 1. Jan. 2005 (SR 511.12).
 
@@ -470,6 +468,9 @@ der Diensttauglichkeit und der Dienstfähigkeit, in Kraft seit 1. Jan. 2005 (SR 
 
 Rekrutierung
 
+2 Alle Untersuchungen sind so anzulegen, dass für die zuständige Behörde eine
+
+Erkennung beziehungsweise Früherkennung eines allfälligen medizinischen Problems ermöglicht wird.
 3 Bei Tests, deren Resultate anhand von Wertungstabellen in Form einer Gesamt-
 
 wertung zusammengefasst werden, wird nur die Gesamtwertung erfasst und bearbeitet.
@@ -484,7 +485,7 @@ b.
 
 die zu absolvierenden Prüfungen und die Wertungstabelle.
 
-Art. 12b15
+Art. 12b14
 
 Leistungsprofil für den Friedensförderungsdienst
 
@@ -505,7 +506,7 @@ dienst aber den Anforderungen an den Schutzdienst genügt, ist schutzdiensttaugl
 denjenigen an den Schutzdienst genügt.
 4 Die Beurteilung der medizinischen Tauglichkeit für den Militärdienst oder Schutz-
 
-dienst richtet sich nach der Verordnung vom 9. September 199816 über die medizinische Beurteilung der Diensttauglichkeit und Dienstfähigkeit bzw. nach der Verordnung vom 5. Dezember 200317 über die ärztliche Beurteilung der Schutzdienstpflichtigen.18
+dienst richtet sich nach der Verordnung vom 9. September 199815 über die medizinische Beurteilung der Diensttauglichkeit und Dienstfähigkeit bzw. nach der Verordnung vom 5. Dezember 200316 über die ärztliche Beurteilung der Schutzdienstpflichtigen.17
 Art. 14
 
 Zuteilung der Stellungspflichtigen
@@ -514,15 +515,12 @@ Zuteilung der Stellungspflichtigen
 
 Zulassung zum Zivildienst.
 2 Dem Zivilschutz wird zugeteilt, wer schutzdiensttauglich ist.
-3 Freiwillige werden jener Organisation zugeteilt, für die sie diensttauglich sind und
 
-sich angemeldet haben.
-
+14
 15
-16
 
+16
 17
-18
 
 Eingefügt durch Anhang 3 der V vom 24. Nov. 2004 über die medizinische Beurteilung
 der Diensttauglichkeit und der Dienstfähigkeit, in Kraft seit 1. Jan. 2005 (SR 511.12).
@@ -536,28 +534,38 @@ Schutzdienstpflichtigen (SR 520.15).
 7
 
 511.11
-Art. 15
 
 Wehrpflicht
+
+3 Freiwillige werden jener Organisation zugeteilt, für die sie diensttauglich sind und
+
+sich angemeldet haben.
+Art. 15
 
 Zuteilung in eine Funktion
 
 1 Stellungspflichtige, die der Armee oder dem Zivilschutz zugeteilt worden sind,
 
 werden zum Abschluss der Rekrutierung einer Funktion in der Armee bzw. im
-Zivilschutz zugeteilt. Für die Zuteilung werden berücksichtigt:19
+Zivilschutz zugeteilt. Für die Zuteilung werden berücksichtigt:18
 a.
 
 das Leistungsprofil der stellungspflichtigen Person;
 
-b.20 das Anforderungsprofil der einzelnen Funktionen in der Armee bzw. im
+b.19
+
+das Anforderungsprofil der einzelnen Funktionen in der Armee bzw. im
 Zivilschutz;
-c.21 der Bedarf der Armee bzw. des Zivilschutzes;
+
+c.20 der Bedarf der Armee bzw. des Zivilschutzes;
 d.
 
 die Interessen der stellungspflichtigen Person, soweit möglich;
 
-e.22 die Fähigkeiten, die die stellungspflichtige Person in Kursen der vordienstlichen Ausbildung erlangt hat, soweit möglich.
+e.21
+
+die Fähigkeiten, die die stellungspflichtige Person in Kursen der vordienstlichen Ausbildung erlangt hat, soweit möglich.
+
 2 Die Zuteilung erfolgt aufgrund eines Rekrutierungsgesprächs zwischen der stel-
 
 lungspflichtigen Person und einem Vertreter des Rekrutierungszentrums, in dem die
@@ -566,7 +574,7 @@ werden.
 3 Die Zuteilung sowie Beginn und Ort der Ausbildung werden der stellungspflichti-
 
 gen Person unmittelbar im Anschluss an das Rekrutierungsgespräch schriftlich mitgeteilt.
-4 ...23
+4 ...22
 
 4. Abschnitt: Aufgebot für die Rekrutenschule
 Art. 16
@@ -577,12 +585,11 @@ Wohnortkantons zu richten.
 3 Über die Bewilligung der Verschiebung entscheidet die UG Pers A. Mit der Bewil-
 
 ligung ist der neue Zeitpunkt der Rekrutenschule festzulegen.
-
+18
 19
 20
 21
 22
-23
 
 8
 
@@ -603,7 +610,7 @@ Rekrutierung
 
 4 Im Übrigen gelten für die Verschiebung der Rekrutenschule die Vorschriften der
 
-MDV24.25
+MDV23.24
 
 3. Kapitel: Waffenloser Militärdienst aus Gewissensgründen
 1. Abschnitt: Gesuchstellung
@@ -660,8 +667,8 @@ Wirkungen des Gesuchs
 von der ausserdienstlichen Schiesspflicht dispensiert, bis über das Gesuch rechtskräftig entschieden ist. Die Inspektionspflicht bleibt jedoch bestehen.
 2 Die kontrollführende Behörde ordnet die Dispensation von der Schiesspflicht an.
 
+23
 24
-25
 
 SR 512.21
 Fassung gemäss Art. 44 der V vom 10. Dez. 2004 über das militärische Kontrollwesen
@@ -706,7 +713,7 @@ Verfahren
 
 1 Das Verfahren richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. De-
 
-zember 196826, soweit diese Verordnung keine besonderen Bestimmungen enthält.
+zember 196825, soweit diese Verordnung keine besonderen Bestimmungen enthält.
 2 Die Bewilligungsinstanz hört die Gesuchsteller an. Sie kann zusätzliche Auskünfte,
 
 Unterlagen und Berichte einholen.
@@ -731,10 +738,10 @@ Beschwerde
 Entscheid kann innert 30 Tagen seit der schriftlichen Eröffnung mit
 Beschwerde an das VBS weitergezogen werden.
 
-2 Das VBS setzt Fachkommissionen zur Instruktion der Beschwerden ein.27
+2 Das VBS setzt Fachkommissionen zur Instruktion der Beschwerden ein.26
 
+25
 26
-27
 
 10
 
@@ -749,7 +756,7 @@ Rekrutierung
 3 Es ernennt die Mitglieder auf Vorschlag der kantonalen Militärbehörden auf eine
 
 Dauer von vier Jahren.
-4 ...28
+4 ...27
 
 3. Abschnitt: Wirkungen der Bewilligung
 Art. 23
@@ -784,7 +791,7 @@ Art. 26
 oder den Friedensförderungsdienst werden die Kandidaten und Kandidatinnen
 geprüft oder untersucht betreffend:
 
-28
+27
 
 a.
 
@@ -834,41 +841,41 @@ lichen Tage gelten nicht als Ausbildungsdienst oder Zivildienst.
 5. Kapitel: Datenbearbeitung
 Art. 27
 
-Kontrolldaten29
+Kontrolldaten28
 
 1 Die Datenbearbeitung für die Rekrutierung der Stellungspflichtigen und für Kader-
 
 funktionen der Armee stützt sich auf das Personal-Informations-System der Armee.
 2 Die Datenbearbeitung im Einzelnen wird in der Verordnung vom 7. Dezember
 
-199830 über das militärische Kontrollwesen und in der Verordnung vom 19. Oktober
-199431 über das Kontrollwesen im Zivilschutz geregelt.
+199829 über das militärische Kontrollwesen und in der Verordnung vom 19. Oktober
+199430 über das Kontrollwesen im Zivilschutz geregelt.
 3 Die Datenbearbeitung für die Rekrutierung für den Friedensförderungsdienst wird
 
 geregelt in der:
 a.
 
-Verordnung vom 24. April 199632 über den Einsatz von Personal bei friedenserhaltenden Aktionen und Guten Diensten;
+Verordnung vom 24. April 199631 über den Einsatz von Personal bei friedenserhaltenden Aktionen und Guten Diensten;
 
 b.
 
-Verordnung vom 26. Februar 199733 über den Friedensförderungsdienst.
+Verordnung vom 26. Februar 199732 über den Friedensförderungsdienst.
 
 4 Für
 
 die Bearbeitung der sanitätsdienstlichen Daten der Schutzdienstpflichtigen
-gelten die Bestimmungen in der Verordnung vom 9. September 199834 über die
-medizinische Beurteilung der Diensttauglichkeit und Dienstfähigkeit.35
+gelten die Bestimmungen in der Verordnung vom 9. September 199833 über die
+medizinische Beurteilung der Diensttauglichkeit und Dienstfähigkeit.34
 
+28
 29
 30
 31
+
 32
-
 33
-34
 
-35
+34
 
 12
 
@@ -877,9 +884,8 @@ der Diensttauglichkeit und der Dienstfähigkeit, in Kraft seit 1. Jan. 2005 (SR 
 [AS 1999 941 2903 Art. 121 Ziff. 1, 2001 190 Ziff. I Art. 121 Ziff. 1. AS 2004 5299
 Art. 43]. Siehe heute: die V vom 10. Dez. 2004 (SR 511.22).
 [AS 1994 2688, 1998 2678. AS 2003 5147 Art. 42 Bst. g]. Heute: die Zivilschutzverordnung vom 5. Dez. 2003 (SR 520.11).
-[AS 1996 1343, 1999 2449, 2001 121. AS 2005 5607 Art. 41]. Siehe heute die V vom 2.
-Dez. 2005 über das Personal für die Friedensförderung, die Stärkung der Menschenrechte
-und die humanitäre Hilfe (SR 172.220.111.9).
+[AS 1996 1343, 1999 2449, 2001 121. AS 2005 5607 Art. 41]. Siehe heute die V vom
+2. Dez. 2005 über das Personal für die Friedensförderung, die Stärkung der Menschenrechte und die humanitäre Hilfe (SR 172.220.111.9).
 SR 172.221.104.41
 [AS 1998 2656, 2002 723 Anhang 2 Ziff. 3. AS 2004 4955 Art. 17 Abs. 1]. Heute:
 die V vom 24. Nov. 2004 über die medizinische Beurteilung der Diensttauglichkeit und
@@ -891,13 +897,13 @@ Schutzdienstpflichtigen (SR 520.15).
 
 Rekrutierung
 
-Art. 27a36
+Art. 27a35
 
 Medizinische Rekrutierungsdaten
 
 1 Für die Bearbeitung der sanitätsdienstlichen Daten gelten die Bestimmungen der
 
-Verordnung vom 24. November 200437 über die medizinische Beurteilung der
+Verordnung vom 24. November 200436 über die medizinische Beurteilung der
 Diensttauglichkeit und der Dienstfähigkeit (VMBDD). Die angestellten Ärzte des
 Führungsstabes der Armee erheben und bearbeiten die sanitätsdienstlichen Daten für
 die Dauer der Rekrutierung (medizinische Rekrutierungsdaten). Inhaber der Datensammlung ist der Führungsstab der Armee.
@@ -934,18 +940,18 @@ Aufhebung und Änderung bisherigen Rechts
 
 a.
 
-die Verordnung vom 17. August 199438 über die Aushebung der Stellungspflichtigen;
+die Verordnung vom 17. August 199437 über die Aushebung der Stellungspflichtigen;
 
 b.
 
-die Verordnung vom 16. September 199639 über den waffenlosen Militärdienst aus Gewissensgründen.
+die Verordnung vom 16. September 199638 über den waffenlosen Militärdienst aus Gewissensgründen.
 
 2 Die Änderungen bisherigen Rechts finden sich im Anhang 2.
 
+35
 36
 37
 38
-39
 
 Eingefügt durch Anhang 3 der V vom 24. Nov. 2004 über die medizinische Beurteilung
 der Diensttauglichkeit und der Dienstfähigkeit, in Kraft seit 1. Jan. 2005 (SR 511.12).
@@ -970,8 +976,8 @@ Diese Verordnung tritt am 1. Mai 2002 in Kraft.
 
 Rekrutierung
 
-Anhang 1
-(Art. 3 Abs. 3)
+Anhang 139
+(Art. 3 Abs. 1)
 
 Standorte und Einzugsgebiete der Rekrutierungszentren
 Nr.
@@ -999,16 +1005,10 @@ Bern, Freiburg , Waadt, Wallis, Neuenburg, Genf und Jura
 
 3
 
-Steinen SZ /
-Nottwil LU
-und
-Losone TI
+Mt. Ceneri TI
 
-Deutsch
+Italienisch
 
-deutschsprachige Personen der Kantone
-Luzern, Uri, Schwyz, Obwalden,
-Nidwalden, Zug und Tessin
 alle italienischsprachigen Personen
 
 4
@@ -1018,8 +1018,9 @@ Windisch AG
 Deutsch
 
 deutschsprachige Personen der Kantone
-Solothurn, Basel-Stadt, Basel-Landschaft
-und Aargau
+Luzern, Uri, Obwalden, Nidwalden,
+Solothurn, Basel-Stadt, Basel-Landschaft,
+Aargau und Tessin
 
 5
 
@@ -1028,7 +1029,7 @@ Rüti ZH
 Deutsch
 
 deutschsprachige Personen der Kantone
-Zürich, Schaffhausen und Thurgau
+Zürich, Zug, Schaffhausen und Thurgau
 
 6
 
@@ -1037,11 +1038,16 @@ Mels SG
 Deutsch
 
 deutschsprachige Personen der Kantone
-Glarus, Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen, Graubünden
+Schwyz, Glarus, Appenzell Ausserrhoden,
+Appenzell Innerrhoden, St. Gallen,
+Graubünden
 
-Italienisch
+39
 
 Einzugsgebiet
+
+Fassung gemäss Ziff. II der V vom 31. Jan. 2007, in Kraft seit 1. März 2007
+(AS 2007 389).
 
 15
 
