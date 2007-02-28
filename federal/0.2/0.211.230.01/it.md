@@ -4,8 +4,8 @@ sr: "0.211.230.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1681_1681_1681"
 title: "Convenzione europea del 20 maggio 1980 sul riconoscimento e l'esecuzione delle decisioni in materia di affidamento di minori e sul ristabilimento dell'affidamento"
 lang: "it"
-version: "1994-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1681_1681_1681/19940801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1681_1681_1681-19940801-it-pdf-a.pdf"
+version: "2007-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1681_1681_1681/20070301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1681_1681_1681-20070301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,10 +22,12 @@ Approvata dall’Assemblea federale il 21 giugno 19832
 Strumento di ratificazione depositato dalla Svizzera il 27 settembre 1983
 Entrata in vigore per la Svizzera il 1° gennaio 1984
 
-(Stato 10 agosto 2004)
+(Stato 1° marzo 2007)
 
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Convenzione,
-Riconoscendo che negli Stati membri del Consiglio d’Europa la considerazione dell’interesse del minore è di importanza decisiva in materia di provvedimenti concernenti il suo affidamento;
+Riconoscendo che negli Stati membri del Consiglio d’Europa la considerazione
+dell’interesse del minore è di importanza decisiva in materia di provvedimenti
+concernenti il suo affidamento;
 Considerando che l’istituzione di misure destinate a facilitare il riconoscimento e
 l’esecuzione di provvedimenti riguardanti l’affidamento di un minore avrà l’effetto
 di assicurare la migliore protezione dell’interesse dei minori;
@@ -106,21 +108,20 @@ b.
 si comunicano reciprocamente su loro domanda informazioni concernenti la
 loro legislazione in materia di affidamento dei minori e relativa evoluzione;
 
-c.
-
-si tengono reciprocamente informate circa le difficoltà che possono nascere
-in occasione dell’applicazione della Convenzione e si adoperano, nella mas-
-
 Riconoscimento ed esecuzione delle decisioni in materia
 di affidamento di minori e ristabilimento dell'affidamento
 
+c.
+
 0.211.230.01
 
-sima misura possibile, per eliminare gli ostacoli che si frappongono alla sua
+si tengono reciprocamente informate circa le difficoltà che possono nascere
+in occasione dell’applicazione della Convenzione e si adoperano, nella massima misura possibile, per eliminare gli ostacoli che si frappongono alla sua
 applicazione.
+
 Art. 4
-1. Chiunque abbia ottenuto in uno Stato contraente un provvedimento relativo all’affidamento di un minore e desideri ottenere in un altro Stato contraente il riconoscimento o l’esecuzione di tale provvedimento può rivolgersi, a tale scopo, mediante
-ricorso, all’autorità centrale di ogni Stato contraente.
+1. Chiunque abbia ottenuto in uno Stato contraente un provvedimento relativo
+all’affidamento di un minore e desideri ottenere in un altro Stato contraente il riconoscimento o l’esecuzione di tale provvedimento può rivolgersi, a tale scopo, mediante ricorso, all’autorità centrale di ogni Stato contraente.
 2. Il ricorso deve essere accompagnato dai documenti di cui all’articolo 13.
 3. L’autorità centrale adita, nel caso in cui sia diversa dall’autorità centrale dello
 Stato richiesto, trasmette i documenti a questa ultima direttamente e senza indugio.
@@ -154,21 +155,21 @@ e.
 informare l’autorità richiedente sulle misure adottate e dei seguiti loro dati.
 
 2. Quando l’autorità centrale dello Stato richiesto ha delle ragioni per credere che il
-minore si trova nel territorio di un altro Stato contraente, trasmette i documenti all’autorità centrale di questo Stato, direttamente e senza indugio.
+minore si trova nel territorio di un altro Stato contraente, trasmette i documenti
+all’autorità centrale di questo Stato, direttamente e senza indugio.
 3. Ad eccezione delle spese di rimpatrio, ciascuno Stato contraente si impegna a non
 esigere dal ricorrente alcun pagamento per qualsiasi misura adottata per conto di
 quest’ultimo ai sensi del paragrafo 1 del presente articolo dall’autorità centrale di
 detto Stato, comprese le spese processuali e, ove del caso, le spese dovute alla partecipazione di un avvocato.
 4. Se il riconoscimento o l’esecuzione è rifiutato e se l’autorità centrale dello Stato
 richiesto ritiene di dover dar corso alla domanda del ricorrente di promuovere in tale
-Stato un’azione nel merito, detta autorità farà il possibile per assicurare la rappresentanza del ricorrente nel procedimento in condizioni non meno favorevoli di
-
-3
+Stato un’azione nel merito, detta autorità farà il possibile per assicurare la rappre3
 
 0.211.230.01
 
 Diritto delle persone, di famiglia e successorio. Diritti reali
 
+sentanza del ricorrente nel procedimento in condizioni non meno favorevoli di
 quelle di cui può beneficiare una persona che risiede e possiede la cittadinanza di
 detto Stato e, a tale scopo, può in particolare rivolgersi alle sue autorità competenti.
 Art. 6
@@ -198,6 +199,9 @@ ogni altro Stato contraente.
 Art. 8
 1. In caso di trasferimento illegittimo l’autorità centrale dello Stato richiesto farà
 procedere immediatamente alla restituzione del minore:
+
+4
+
 a.
 
 quando all’atto dell’introduzione dell’istanza nello Stato in cui il provvedimento è stato pronunciato o alla data del trasferimento illegittimo, se questo
@@ -209,15 +213,13 @@ b.
 se la domanda di restituzione è stata proposta ad un’autorità centrale entro
 un termine di sei mesi a partire dalla data del trasferimento illegittimo.
 
-2. Se, in conformità alla legge dello Stato richiesto, le disposizioni del paragrafo 1
-del presente articolo non possono essere soddisfatte senza l’intervento di un’autorità
-4
-
 Riconoscimento ed esecuzione delle decisioni in materia
 di affidamento di minori e ristabilimento dell'affidamento
 
 0.211.230.01
 
+2. Se, in conformità alla legge dello Stato richiesto, le disposizioni del paragrafo 1
+del presente articolo non possono essere soddisfatte senza l’intervento di un’autorità
 giudiziaria, nessuno fra i motivi di rifiuto previsti nella presente Convenzione si applicherà al procedimento giudiziario.
 3. Se tra la persona che ha in affidamento il minore e un’altra persona è intervenuto
 un accordo, omologato da un’autorità competente, per concedere alla seconda un
@@ -309,7 +311,9 @@ Art. 11
 1. I provvedimenti sul diritto di visita e le disposizioni dei provvedimenti relativi
 all’affidamento vertenti sul diritto di visita sono riconosciuti e posti ad esecuzione
 alle stesse condizioni previste per gli altri provvedimenti relativi all’affidamento.
-2. Tuttavia, l’autorità competente dello Stato richiesto può fissare le modalità dell’attuazione e dell’esercizio del diritto di visita tenuto conto in particolare degli impegni assunti dalle parti al riguardo.
+2. Tuttavia, l’autorità competente dello Stato richiesto può fissare le modalità
+dell’attuazione e dell’esercizio del diritto di visita tenuto conto in particolare degli
+impegni assunti dalle parti al riguardo.
 
 6
 
@@ -567,20 +571,21 @@ copia munita di certificazione di conformità a ciascuno degli Stati membri del 
 Riconoscimento ed esecuzione delle decisioni in materia
 di affidamento di minori e ristabilimento dell'affidamento
 
-Campo d’applicazione della convenzione l'11 maggio 2004
+Campo d’applicazione il 1° marzo 20074
 Stati partecipanti
 
-Ratificazione
+Ratifica
 Adesione (A)
 
-Austria*
+Austria
 Belgio*
 Bulgaria*
-Cipro*
-Danimarca*
+Ceca, Repubblica*
+Cipro
+Danimarcaa *
 Estonia*
 Finlandia*
-Francia*
+Francia
 Germania*
 Grecia*
 Irlanda*
@@ -589,32 +594,31 @@ Italia
 Lettonia*
 Liechtenstein*
 Lituania*
-Lussemburgo*
+Lussemburgo
 Macedonia*
 Malta*
 Moldova
+Montenegro
 Norvegia*
-Paesi Bassi*
-Aruba
+Paesi Bassib *
 Polonia*
-Portogallo*
+Portogallo
 Regno Unito*
+Isola di Man
 Isole Caimane
 Isole Falkland
-Isola di Man
+Jersey
 Montserrat
-Repubblica Ceca*
-Serbia e Montenegro
+Romania*
+Serbia
 Slovacchia*
 Spagna*
 Svezia*
-Svizzera*
-Turchia
-Ungheria*
 
 12 aprile
 1° ottobre
 5 giugno
+22 marzo
 13 giugno
 11 aprile
 17 maggio
@@ -632,30 +636,31 @@ Ungheria*
 29 novembre
 18 ottobre
 14 gennaio
+18 gennaio
 17 gennaio
 23 maggio
-1° gennaio
 13 novembre
 18 marzo
 21 aprile
+1° luglio
 6 maggio
 18 novembre
-1° luglio
+16 dicembre
 15 ottobre
-22 marzo
+12 maggio
 18 gennaio
 7 maggio
 30 maggio
 28 marzo
-27 settembre
-8 febbraio
-4 febbraio
+
+4
 
 Entrata in vigore
 
 1985
 1985
 2003
+2000
 1986
 1991
 2001
@@ -673,121 +678,133 @@ Entrata in vigore
 2002
 1999
 2004
+2002 A
 1989
 1990
-1986
 1995
 1983
 1986
-1998
-1996
 1991
 1998
-2000
+1996
+2005
+1998
+2004
 2002 A
 2001
 1984
 1989
-1983
-2000
-2004
 
 1° agosto
-1° febbraio
-1° ottobre
-1° ottobre
-1° agosto
-1° settembre
-1° agosto
-1° settembre
-1° febbraio
-1° luglio
-1° ottobre
-1° novembre
-1° giugno
-1° agosto
-1° agosto
-1° maggio
-1° settembre
-1° marzo
-1° febbraio
-1° maggio
-1° maggio
-1° settembre
-2 marzo
-1° marzo
-1° settembre
-1° agosto
-1° settembre
-1° marzo
-1° novembre
-1° febbraio
-1° luglio
-1° maggio
-1° settembre
-1° settembre
-1° luglio
-1° gennaio
-1° giugno
-1° giugno
-
 1985
-1986
+1° febbraio 1986
+1° ottobre
 2003
+1° luglio
+2000
+1° ottobre
 1986
+1° agosto
 1991
-2001
+1° settembre 2001
+1° agosto
 1994
-1983
-1991
+1° settembre 1983
+1° febbraio 1991
+1° luglio
 1993
+1° ottobre
 1991
-1996
+1° novembre 1996
+1° giugno
 1995
+1° agosto
 2002
+1° agosto
 1997
+1° maggio
 2003
-1983
+1° settembre 1983
+1° marzo
 2003
-2000
+1° febbraio 2000
+1° maggio
 2004
+6 giugno
+2006
+1° maggio
 1989
-1990
-1986
+1° settembre 1990
+1° marzo
 1996
-1983
+1° settembre 1983
+1° agosto
 1986
-1998
+1° novembre 1991
+1° settembre 1998
+1° marzo
 1997
-1991
-1999
-2000
+1° gennaio 2006
+1° febbraio 1999
+1° settembre 2004
+1° maggio
 2002
-2001
-1984
+1° settembre 2001
+1° settembre 1984
+1° luglio
 1989
-1984
-2000
-2004
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 13
 
 0.211.230.01
 
-*
-
 Diritto delle persone, di famiglia e successorio. Diritti reali
 
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Svizzera*
+Turchia
+Ungheria*
+
+27 settembre
+8 febbraio
+4 febbraio
+
+a
+b
+*
+
+Entrata in vigore
+
+1983
+2000
+2004
+
+1° gennaio
+1° giugno
+1° giugno
+
+1984
+2000
+2004
+
+La Conv. non s’applica alle Isole Feröe né alla Groenlandia.
+La Con. s’applica al Regno in Europa.
 Riserve e dichiarazioni (gli * del campo di applicazione qui sopra non includono le
-dichiarzioni degli Stati partecipanti riguardanti le autorità centrali di cui all’art. 2).
-Le riserve e dichiarazioni, a eccezione di quelle della Svizzera, non sono pubblicate nella
-RU. I testi in francese e in inglese possono essere consultati sul sito Internet del Consiglio
-d’Europa: http://conventions.coe.int/treaty/FR/cadreprincipal.htm oppure ottenuti presso
-la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
-3003 Berna.
+dichiarazioni degli Stati partecipanti riguardanti le autorità centrali di cui all’art. 2).
+Le riserve, dichiarazioni e autorità centrali non sono pubblicate nella RU, ad eccezione di
+quelle della Svizzera. I testi francesi e inglesi si possono consultare sul sito Internet del
+Consiglio d’Europa: http://conventions.coe.int od ottenere presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 
 Riserve e dichiarazioni
-Svizzera4
+Svizzera5
 Giusta l’articolo 27, la Svizzera si prevale della riserva, definita nell’articolo 17 in
 virtù della quale, nei casi previsti dagli articoli 8 e 9, la delibazione e l’esecuzione
 delle decisioni concernenti la custodia potranno venir rifiutate allegando il motivo
@@ -795,7 +812,7 @@ previsto nell’articolo 10 capoverso 1 lettera d della convenzione.
 In applicazione dell’articolo 2 della convenzione, la Svizzera designa come Autorità
 centrale l’Ufficio federale di giustizia.
 
-4
+5
 
 14
 
