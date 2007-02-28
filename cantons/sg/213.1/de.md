@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.1"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2006-12-05"
-source: "https://www.lexfind.ch/tolv/79857/de"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/79858/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16116"
 format: "pdf"
 ---
@@ -1232,22 +1232,22 @@ h) Disziplinarmassnahmen des Lehrers gegen Schüler;
 i) Besuch des Integrationskurses für fremdsprachige Jugendliche;
 j) Überspringen einer Klasse.
 b) zuständiges Departement
-1. Rekurse163
-Art. 129.
-1 Mit Rekurs beim zuständigen Departement 164 können angefochten werden
+1. Rekurse
+Art. 129.163
+1 Mit Rekurs beim zuständigen Departement können angefochten werden
 Verfügungen und Entscheide des Schulrates über:
 a) Unentgeltlichkeit des Unterrichts;
 b) Kostenbeteiligung der Eltern;
 c) Festsetzung und Übernahme des Schulgeldes für den auswärtigen
-Schulbesuch.
+Schulbesuch;
+d) Beiträge an den Besuch von Privatunterricht.
 2. Rechtsverweigerungsbeschwerden
-Art. 129bis.165
-1
-Wird gegen Entscheide der regionalen Schulaufsicht nach Art. 128 Abs. 2
+Art. 129bis.164
+1 Wird gegen Entscheide der regionalen Schulaufsicht nach Art. 128 Abs. 2
 dieses Gesetzes Rechtsverweigerungsbeschwerde erhoben, entscheidet das
-zuständige Departement166 endgültig.167
+zuständige Departement165 endgültig.166
 c) Erziehungsrat
-Art. 130.168
+Art. 130.167
 1 Mit Rekurs beim Erziehungsrat können angefochten werden:
 a) Verfügungen und Entscheide des Schulrates über:
 1. Vorverlegung und Aufschub des Beginns der Schulpflicht;
@@ -1257,35 +1257,34 @@ a) Verfügungen und Entscheide des Schulrates über:
 4. Anordnung des Besuchs einer Sonderschule;
 5. Rückversetzung aus Kleinklassen und Sonderschulen;
 6. Entlassung aus der Schulpflicht;
+6 bis. Disziplinarmassnahmen des Schulrates gegen Schüler;
+6 ter. Ordnungsstrafen gegen Eltern;
 7. Bewilligung des auswärtigen Schulbesuchs und Aufnahme auswärtiger
 Schüler;
-8. Dienstverhältnis der Lehrer, ausgenommen Klassenbildung und zuweisung;
+8. Dienstverhältnis der Lehrer.
 b) Verfügungen und Entscheide der regionalen Schulaufsicht.
-2 In Fällen nach Abs. 1 Bst. a Ziff. 1 bis 5 sind neben den Eltern die
+2
+In Fällen nach Abs. 1 Bst. a Ziff. 1 bis 5 sind neben den Eltern die
 Kindergärtnerin, der Lehrer, der Schulpsychologe und der Schularzt
 rekursberechtigt, soweit sie antragsberechtigt sind.
-3
-In Fällen nach Abs. 1 Bst. a Ziff. 1 bis 6 und Bst. b entscheidet der
-Erziehungsrat endgültig.
 
 X. Schlussbestimmungen
 Strafbestimmung
-Art. 131.169
+Art. 131.168
 1 Wer vorsätzlich oder fahrlässig ein Kind an der Erfüllung der Schulpflicht
 hindert oder nicht zum Schulbesuch oder zur Befolgung von Anordnungen
-nach Art. 34 dieses Gesetzes anhält, wird auf Anzeige des Schulrates in
 
+nach Art. 34 dieses Gesetzes anhält, wird auf Anzeige des Schulrates in
 schweren Fällen mit Busse von Fr. 1000.- bis Fr. 5000.- bestraft.
 
 Vollzugsvorschriften
-Art. 132.170
-1
-Die Regierung erlässt durch Verordnung die zum Vollzug dieses Gesetzes
+Art. 132.169
+1 Die Regierung erlässt durch Verordnung die zum Vollzug dieses Gesetzes
 erforderlichen Vorschriften.
 Änderung bisherigen Rechts
 a) Kindergartengesetz
 Art. 133.
-Das Kindergartengesetz vom 23. Juni 1974 171 wird wie folgt geändert:
+Das Kindergartengesetz vom 23. Juni 1974 170 wird wie folgt geändert:
 
 In Art. 20 und 30 Abs. 2 werden die Worte «nach den
 Vorschriften des Erziehungsgesetzes» ersetzt durch «nach den
@@ -1293,41 +1292,43 @@ Vorschriften des Volksschulgesetzes».
 b) G über die Kräftigung und Vereinigung von Schulverbänden
 Art. 134.
 Das Gesetz über die Kräftigung und Vereinigung von Schulverbänden vom 1.
-April 1970172 wird wie folgt geändert:
+April 1970171 wird wie folgt geändert:
 
 Art. 4 Abs. 3.
-1 Für die Katholische Kantonssekundarschule in St.Gallen gilt
+1
+Für die Katholische Kantonssekundarschule in St.Gallen gilt
 Art. 4 Abs. 3 des Volksschulgesetzes.
 c) G über die Besoldung der Volksschullehrer
 Art. 135.
 Das Gesetz über die Besoldung der Volksschullehrer vom 30. November
-1971173 wird wie folgt geändert:
+1971172 wird wie folgt geändert:
 
-Art. 3 Abs. 1. 174
+Art. 3 Abs. 1. 173
 1
 
-Art. 4 Abs. 4. 175
+Art. 4 Abs. 4. 174
 1
 
 Versicherungspflicht
 a) Pensionsversicherung
 
 Art. 10bis (neu).
-1 Der gewählte Lehrer hat sich der kantonalen
+1
+Der gewählte Lehrer hat sich der kantonalen
 Lehrerversicherungskasse anzuschliessen.
 2 Der Regierungsrat erlässt durch Verordnung Vorschriften über
-die kantonale Lehrerversicherungskasse176, insbesondere über
+die kantonale Lehrerversicherungskasse175, insbesondere über
 die vermögensrechtlichen Ansprüche bei Rücktritt,
 unverschuldeter Nichtwiederwahl und Entlassung.
 b) Unfallversicherung
 
 Art. 10ter (neu).
-1 Die Schulgemeinde versichert die Lehrer gegen Betriebs- und
+1
+Die Schulgemeinde versichert die Lehrer gegen Betriebs- und
 Nichtbetriebsunfälle.
 2 Sie übernimmt die Prämien für die Versicherung gegen
 Betriebsunfälle.
-3
-Sie kann die Prämien für die Versicherung gegen
+3 Sie kann die Prämien für die Versicherung gegen
 Nichtbetriebsunfälle übernehmen.
 Besoldung während Krankheit und Unfall
 a) im allgemeinen
@@ -1339,6 +1340,7 @@ für ein Jahr ausgerichtet.
 2 Die Sozialzulagen werden bis zur Wiederaufnahme des
 Dienstes oder bis zur Auflösung des Dienstverhältnisses voll
 ausgerichtet.
+
 b) Verhältnis zu Lohnersatzansprüchen
 
 Art. 11ter (neu).
@@ -1352,41 +1354,45 @@ Urlaub
 a) für die Ausübung eines öffentlichen Amtes
 
 Art. 14bis (neu).
-1 Für die Ausübung eines öffentlichen Amtes gewährt der
+1
+Für die Ausübung eines öffentlichen Amtes gewährt der
 Schulrat jährlich bis 15 Tage bezahlten Urlaub.
 b) übrige Fälle
 
-Art. 14ter (neu). 177
-1 Muss der Dienst aus anderen Gründen als Krankheit, Unfall,
+Art. 14ter (neu). 176
+1
+Muss der Dienst aus anderen Gründen als Krankheit, Unfall,
 Schwangerschaft und Niederkunft, Militär- und
 Zivilschutzdienst oder Ausübung eines öffentlichen Amtes
 ausgesetzt werden und können dazu nicht die Ferien benützt
 werden, so ist beim Schulrat um Urlaub nachzusuchen.
 2 Der Schulrat beschliesst über Gewährung und Dauer.
 Besoldeter Urlaub wird nur ausnahmsweise gewährt.
-Art. 16 Abs. 1. 178
-1 Die Ansätze gemäss Art. 2 und 5 dieses Gesetzes entsprechen
+Art. 16 Abs. 1. 177
+1
+Die Ansätze gemäss Art. 2 und 5 dieses Gesetzes entsprechen
 der Zahl der Pflichtlektionen für Lehrer mit vollem Lehrpensum.
-Art. 16bis Abs. 1 erster Satz. 179
+Art. 16bis Abs. 1 erster Satz. 178
 1
 
-d)180
-Art. 136.181
+d)179
+Art. 136.180
 1
 
-e)182
-Art. 137.183
+e)181
+Art. 137.182
 1
 
-f)184
-Art. 138.185
+f)183
+Art. 138.184
 1
 
 Aufhebung bisherigen Rechts
 Art. 139.
-1 Es werden aufgehoben:
-a) das Erziehungsgesetz vom 7. April 1952 186;
-b) das Gesetz über das Fortbildungsschulwesen vom 26. Februar 1945 187.
+1
+Es werden aufgehoben:
+a) das Erziehungsgesetz vom 7. April 1952 185;
+b) das Gesetz über das Fortbildungsschulwesen vom 26. Februar 1945 186.
 Übergangsbestimmungen
 a) Neuorganisation der Schulgemeinden
 Art. 140.
@@ -1403,19 +1409,22 @@ zu erlassen oder dem neuen Recht anzupassen.
 c) Amtsdauer der gewählten Lehrer
 Art. 142.
 1 Die Amtsdauer der vor Vollzugsbeginn dieses Gesetzes auf unbestimmte
+
 Zeit gewählten Lehrer endet am letzten Tag des Schuljahres 1985/86.
 
 d) Besitzstandwahrung für Lehrer
 Art. 143.
-1 Gewählte Lehrer, die vor Vollzugsbeginn dieses Gesetzes ohne die
+1
+Gewählte Lehrer, die vor Vollzugsbeginn dieses Gesetzes ohne die
 entsprechende Ausbildung Unterricht an Sonderklassen oder an Realklassen
 erteilen, dürfen weiterhin unterrichten.
-2 Sie können vom zuständigen Departement 188 zum Besuch besonderer Kurse
+2 Sie können vom zuständigen Departement 187 zum Besuch besonderer Kurse
 verpflichtet werden.
-3 ...189
+3 ...188
 e) Privatschulen
 Art. 144.
-1 Privatschulen, die der Erziehungsrat vor Vollzugsbeginn dieses Gesetzes
+1
+Privatschulen, die der Erziehungsrat vor Vollzugsbeginn dieses Gesetzes
 bewilligt hat, dürfen weitergeführt werden. Vorbehalten bleibt Art. 119 dieses
 Gesetzes.
 2 Art. 120 dieses Gesetzes wird ab Beginn des Schuljahres 1984/85
@@ -1423,7 +1432,7 @@ angewendet.
 Vollzugsbeginn
 Art. 145.
 1
-Die Regierung 190 bestimmt den Vollzugsbeginn dieses Gesetzes.
+Die Regierung 189 bestimmt den Vollzugsbeginn dieses Gesetzes.
 
 1 nGS 18-9; nGS 26-84; nGS 31-35; nGS 33-59. Vom Grossen Rat erlassen
 am 24. November 1982; nach unbenützter Referendumsfrist rechtsgültig
@@ -1440,7 +1449,8 @@ V. NG vom 8. November 2001, nGS 37-3; VI. Nachtrag vom 19. Juni 2003;
 des Kantons St.Gallen vom 19. April 2006, nGS 41-39 (sGS 216.0);
 Abschnitt II Ziff. 3 des III. Nachtrags zum Strafprozessgesetz vom
 21. November 2006, nGS 42-30 (sGS 962.1); IX. Nachtrag vom
-21. November 2006, nGS 42-6.
+21. November 2006, nGS 42-6; Abschnitt II Ziff. 4 des V. Nachtrags zur
+VRP vom 23. Januar 2007, nGS 42-55 (sGS 951.1).
 2 ABl 1981, 1073.
 3 Aufgehoben; siehe nunmehr Art. 2 Bst. m sowie Art. 3 Bst. a und b KV,
 sGS 111.1.
@@ -1471,10 +1481,10 @@ sGS 111.1.
 28 Fassung gemäss II. NG.
 29 Fassung gemäss III. NG.
 30 Fassung gemäss II. NG.
+
 31 Art. 2 Bst. m KV, sGS 111.1.
 32 Fassung gemäss II. NG.
 33 Fassung gemäss VIII. Nachtrag.
-
 34 Geändert durch III. NG zum VRP.
 35 Fassung gemäss II. NG.
 36 Fassung gemäss II. NG.
@@ -1544,10 +1554,10 @@ Pädagogische Hochschule (in St.Gallen; PHS).
 97 Fassung gemäss II. NG.
 98 Fassung gemäss III. NG.
 99 Geändert durch III. NG zum VRP.
+
 100 Fassung gemäss III. NG.
 101 Eingefügt durch II. NG.
 102 sGS 213.51.
-
 103 Zweiter Satz eingefügt durch II. NG.
 104 Eingefügt durch G über die Pädagogische Hochschule des Kantons
 St.Gallen.
@@ -1609,33 +1619,32 @@ St.Gallen.
 160 sGS 951.1.
 161 Fassung gemäss VII. Nachtrag.
 162 Fassung gemäss VII. Nachtrag.
-163 Geändert durch III. NG zum VRP.
-164 Erziehungsdepartement; Art. 23 lit. a GeschR, sGS 141.3.
-165 Eingefügt durch III. NG zum VRP; Fassung gemäss VII. Nachtrag.
-166 Erziehungsdepartement; Art. 23 .Bst a GeschR, sGS 141.3.
-167 Vgl. Art. 89 Abs. 1 Bst. b und Abs. 2 ersten Satz VRP, sGS 951.1.
-168 Fassung gemäss VII. Nachtrag.
-169 Geändert durch III. Nachtrag des StP.
-170 Fassung gemäss II. NG.
-171 sGS 212.1.
-172 sGS 213.31.
-173 sGS 213.51.
+163 Geändert durch V. Nachtrag zur VRP.
+164 Eingefügt durch III. NG zum VRP; Fassung gemäss VII. Nachtrag.
+165 Erziehungsdepartement; Art. 23 .Bst a GeschR, sGS 141.3.
+166 Vgl. Art. 89 Abs. 1 Bst. b und Abs. 2 ersten Satz VRP, sGS 951.1.
+167 Geändert durch V. Nachtrag zur VRP.
+168 Geändert durch III. Nachtrag des StP.
+169 Fassung gemäss II. NG.
+170 sGS 212.1.
 
-174 Überholt durch III. NG zum LBG, nGS 19-4.
-175 Überholt durch VI. NG zum LBG, nGS 25-71.
-176 VLVK, sGS 213.550.
-177 Nunmehr Art. 14quater LBG, sGS 213.51.
-178 Vgl. nunmehr auch zweiten Satz.
-179 Überholt durch Abschnitt I des VI. NG zum LBG, nGS 25-71 (sGS
+171 sGS 213.31.
+172 sGS 213.51.
+173 Überholt durch III. NG zum LBG, nGS 19-4.
+174 Überholt durch VI. NG zum LBG, nGS 25-71.
+175 VLVK, sGS 213.550.
+176 Nunmehr Art. 14quater LBG, sGS 213.51.
+177 Vgl. nunmehr auch zweiten Satz.
+178 Überholt durch Abschnitt I des VI. NG zum LBG, nGS 25-71 (sGS
 213.51).
+179 Überholt durch Art. 36 FAG, sGS 813.1; Randtitel siehe nGS 18-9.
 180 Überholt durch Art. 36 FAG, sGS 813.1; Randtitel siehe nGS 18-9.
-181 Überholt durch Art. 36 FAG, sGS 813.1; Randtitel siehe nGS 18-9.
+181 Überholt durch Art. 19 UeStG, sGS 921.1; Randtitel siehe nGS 18-9.
 182 Überholt durch Art. 19 UeStG, sGS 921.1; Randtitel siehe nGS 18-9.
-183 Überholt durch Art. 19 UeStG, sGS 921.1; Randtitel siehe nGS 18-9.
+183 Überholt durch III. NG zum VRP; Randtitel siehe nGS 26-84.
 184 Überholt durch III. NG zum VRP; Randtitel siehe nGS 26-84.
-185 Überholt durch III. NG zum VRP; Randtitel siehe nGS 26-84.
-186 nGS 8, 1; nGS 9, 859 (sGS 211.1).
-187 bGS 1, 462 (sGS 214.1).
-188 Erziehungsdepartement; Art. 23 lit. a GeschR, sGS 141.3.
-189 Abs. 3 überholt durch VI. NG zum LBG und II. NG.
-190 Fassung gemäss II. NG.
+185 nGS 8, 1; nGS 9, 859 (sGS 211.1).
+186 bGS 1, 462 (sGS 214.1).
+187 Erziehungsdepartement; Art. 23 lit. a GeschR, sGS 141.3.
+188 Abs. 3 überholt durch VI. NG zum LBG und II. NG.
+189 Fassung gemäss II. NG.
