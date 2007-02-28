@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "J 2 05.01"
 title: "Règlement d'exécution de la loi sur le service de l'emploi et la location de services"
 lang: "fr"
-version: "2006-07-06"
-source: "https://www.lexfind.ch/tolv/177357/fr"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/177360/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31594"
 format: "pdf"
 ---
 
 Règlement d'exécution de la loi sur le service de
 l'emploi et la location de services
+(RSELS)
 
 J 2 05.01
 
@@ -24,7 +25,7 @@ arrête :
 Chapitre I Dispositions générales
 Art. 1 Autorité cantonale compétente
 1 L'office cantonal de l'emploi (ci-après : l'office) est l'autorité cantonale compétente au sens de la législation fédérale et cantonale.
-2 L'office est rattaché au département de la solidarité et de l'emploi (12) (ci-après : le département). (4)
+2 L'office est rattaché au département de la solidarité et de l'emploi (12) (ci‑après : le département). (4)
 
 Chapitre II Placement privé et location de services
 Section 1 Procédure d'autorisation
@@ -150,20 +151,7 @@ soumis à l'approbation du conseil.
 Art. 23(13) Main-d'oeuvre étrangère
 Les compétences et la composition de la commission tripartite pour l'économie, dépendant du conseil de surveillance du marché de l'emploi, chargée de donner des préavis en matière
 de main-d'oeuvre étrangère, sont précisées dans le règlement d'application de l'ordonnance du Conseil fédéral limitant le nombre des étrangers, du 26 mai 2004.
-Art. 23A(5) Commission du bâtiment
-1 Il est constitué une commission du bâtiment, chargée notamment :
-a) de coordonner les actions des commissions paritaires et des services de l'Etat en matière de travail au noir dans la branche du bâtiment;
-b) de veiller au suivi des sanctions prononcées;
-c) de proposer au conseil des mesures tendant à l'information et à la prévention en la matière.
-2 Elle présente un rapport d'activité annuel au conseil, qui établit son cahier des charges pour l'année suivante.
-3 La commission comprend :
-a) 1 représentant du département, en qualité de président, ou son suppléant;
-b) 1 représentant de l'office de la main-d'œuvre étrangère, ou son suppléant; (7)
-c) 1 représentant de l'office cantonal de l'inspection et des relations du travail, ou son suppléant;
-d) 1 représentant de l'office cantonal de la population, ou son suppléant;
-e) 6 représentants des milieux professionnels du bâtiment (3 employeurs et 3 travailleurs), ou leurs suppléants, nommés sur proposition des associations d'employeurs et de
-travailleurs représentatives.
-4 Elle peut se faire assister d'experts, provenant notamment de l'administration fiscale cantonale et des assurances sociales obligatoires.
+Art. 23A(15)
 Art. 23B(10) Commission des mesures d'accompagnement
 1 Le conseil constitue en son sein une commission des mesures d'accompagnement, au sens de la loi fédérale sur les conditions minimales de travail et de salaire applicables aux
 travailleurs détachés en Suisse et sur les mesures d'accompagnement, du 8 octobre 1999 (ci-après : loi sur les travailleurs détachés).
@@ -173,7 +161,6 @@ leurs suppléants.
 notamment des secteurs en cause.
 4 La commission transmet ses constatations au conseil et rend des préavis techniques.
 5 Les compétences de la commission sont par ailleurs définies dans le règlement d'application de la loi sur l'inspection et les relations du travail, du 23 février 2005.
-
 Art. 24(2) Commission de réinsertion professionnelle
 1 En application de l'article 16, alinéa 2, lettre d, de la loi, le Conseil d'Etat nomme la commission de réinsertion professionnelle (ci-après : la commission).
 Mission
@@ -261,7 +248,6 @@ Art. 39 Placement
 1 Si des licenciements sont inévitables, l'office prend les mesures adéquates afin d'aider les personnes licenciées à retrouver un emploi.
 2 Les personnes licenciées sont inscrites au fichier de l'emploi.
 Art. 40(11) Recyclage
-
 L'office examine le cas des travailleurs pour lesquels une mesure de recyclage est nécessaire; il s'assure de la collaboration de l'office pour l'orientation, la formation professionnelle et
 continueet au besoin, d'autres départements concernés et des milieux professionnels.
 
@@ -277,7 +263,7 @@ Intitulé
 
 J 2 05.01
 
-R d'exécution de la loi sur le service de l'emploi et la location de services
+R d’exécution de la loi sur le service de l’emploi et la location de services
 
 Date d'adoption
 
@@ -314,6 +300,8 @@ Entrée en vigueur
 23.03.2005
 28.02.2006
 28.06.2006
+20.02.2007
+21.02.2007
 
 14.02.2002
 01.06.2002
@@ -322,10 +310,12 @@ Entrée en vigueur
 02.04.2005
 28.02.2006
 06.07.2006
+20.02.2007
+01.03.2007
 
 Modifications et commentaire :
-a. l'annulation de l'art. 8 de la loi J 2 05,
-(anc. J 4 1) a rendu l'art. 21 sans objet
+a. l’annulation de l’art. 8 de la loi J 2 05,
+(anc. J 4 1) a rendu l’art. 21 sans objet
 (ATF 120 Ia 89)
 1. n. : 24/3d; n.t. : 24/1, 24/3a-c, 24/4
 2. n.t. : 24
@@ -342,3 +332,5 @@ n.t. : 2/2, 6, 7/2, 11-20, 31
 11. n.t. : 40
 12. n.t. : rectification selon 7C/1, B 2 05 (1)
 13. n.t. : 23
+14. n.t. : 23A/3c; a. : 23A/3b
+15. a. : 23A
