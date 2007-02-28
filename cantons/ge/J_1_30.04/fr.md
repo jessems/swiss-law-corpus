@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "J 1 30.04"
 title: "Règlement de la commission consultative sur les conditions d'hygiène et de sécurité au travail"
 lang: "fr"
-version: "2005-03-03"
-source: "https://www.lexfind.ch/tolv/175799/fr"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/175802/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31454"
 format: "pdf"
 ---
 
 Règlement de la commission consultative sur les
 conditions d'hygiène et de sécurité au travail
+(RComHyg)
 
 J 1 30.04
 
@@ -36,13 +37,10 @@ entreprises.
 Chapitre II Organisation
 Art. 4 Composition
 1 La commission se compose :
-a) du directeur de l'office cantonal de l'inspection et des relations du travail et d'un suppléant;
-b) du médecin inspecteur du travail;
-c) d'un représentant de la direction générale de la santé; (5)
-d) du chef de l'inspection des chantiers;
-e) du directeur du service de santé du personnel de l'Etat;
-f) de 5 représentants des associations professionnelles d'employeurs et de 5 suppléants;
-g) de 5 représentants des associations professionnelles de salariés et de 5 suppléants. (4)
+a) du directeur de l'office cantonal de l'inspection et des relations du travail et d'un médecin-inspecteur du travail, en qualité de suppléant;
+b) d'un représentant du service de santé du personnel de l'Etat;
+c) de 2 représentants des associations professionnelles d'employeurs et de 2 suppléants;
+d) de 2 représentants des associations professionnelles de salariés et de 2 suppléants. (7)
 Suppléants
 
 2 Les suppléants ne siègent qu'en cas d'empêchement d'un titulaire.
@@ -99,6 +97,7 @@ Entrée en vigueur
 16.06.1997
 29.05.2002
 23.02.2005
+21.02.2007
 
 22.01.1987
 01.02.1990
@@ -106,6 +105,7 @@ Entrée en vigueur
 26.06.1997
 06.06.2002
 03.03.2005
+01.03.2007
 
 Modifications :
 1. n.t. : 4/1a-d, 5/1
@@ -114,5 +114,4 @@ Modifications :
 4. n.t. : 4/1
 5. n.t. : 4/1c
 6. n.t. : 5/1
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+7. n.t. : 4/1
