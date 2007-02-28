@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "731.0.21"
 title: "Verordnung betreffend die Richtlinien für die Gewährung von Beiträgen an die Kosten der Feuerschutz- und Feuerbekämpfungsmassnahmen"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/21309/fr"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/21310/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4863"
 format: "pdf"
 ---
@@ -80,13 +80,14 @@ subvention.
 pas respectées.
 Art. 5
 Reconnaissance par l’Etablissement
-1 L’Etablissement est compétent pour procéder à la reconnaissance des
+L’Etablissement est compétent pour procéder à la reconnaissance des
 travaux, à l’expertise d’installations de défense contre l’incendie, d’engins
 et de matériel.
 2 Il peut aussi faire appel à des experts n’appartenant pas à l’Etablissement.
 3 Il peut exiger la modification d’installations ou de travaux non conformes
 au projet approuvé ainsi que la réparation de toutes malfaçons constatées.
 Ces frais ne seront pas subventionnés.
+1
 
 2
 
@@ -296,8 +297,11 @@ des tuyaux.
 normalisé de 55 millimètres à baïonnette.
 C. Réservoirs couverts pour prise directe
 Art. 27
+
 Dossier à présenter
+
 1 La demande de subside doit être accompagnée d’un plan de situation à
+
 l’échelle du cadastre, des plans de construction émanant d’un ingénieur en
 génie civil et d’un devis détaillé.
 2 Le tableau comparatif des soumissions sera présenté avant d’entreprendre
@@ -332,8 +336,11 @@ pas inférieure à 100 m3. Dans ce cas, il peut exiger que les réservoirs
 soient reliés entre eux par une conduite d’au moins 100 millimètres de
 diamètre.
 Art. 30
+
 Amélioration d’anciens réservoirs
+
 1 Les travaux d’amélioration d’un ancien réservoir peuvent bénéficier d’un
+
 subside, s’il s’agit de l’augmentation de sa contenance, de la couverture
 par une dalle de béton armé ou de la modification de l’alimentation.
 2 Les travaux à but d’entretien, de réparation ou de réfection ne sont pas
@@ -528,8 +535,8 @@ Art. 46
 Pompes à moteur
 1 Les pompes à moteur doivent répondre aux normes et aux directives
 établies par la FSSP.
-2 L’Etablissement fixera, dans chaque cas, la force du moteur, le débit de la
-pompe et les accessoires nécessaires, en tenant compte des circonstances
+2 L’Etablissement fixera, dans chaque cas, la force du moteur, le débit de
+la pompe et les accessoires nécessaires, en tenant compte des circonstances
 locales. Les raccords des tuyaux d’aspiration seront à pas de vis.
 
 12
@@ -541,13 +548,14 @@ Mesures de prévention et de défense contre l'incendie, subsides – R
 3 L’octroi du subside peut être subordonné à l’acquisition de matériel qui
 
 fait encore défaut ou à la constitution de réserves d’eau suffisantes.
+
 Art. 47
 Refus du subside
 Le subside peut être refusé lorsque les réserves d’eau sont insuffisantes ou
 inexistantes. Il peut aussi être refusé si une ou plusieurs communes
 avoisinantes sont déjà pourvues d’une pompe à moteur ou si, dans le cadre
-d’une organisation en commun du service de défense contre l’incendie, une
-des communes possède déjà un engin en bon état.
+d’une organisation en commun du service de défense contre l’incendie,
+une des communes possède déjà un engin en bon état.
 Art. 48
 Révision périodique
 1 La révision périodique des pompes à moteur est obligatoire. A cet effet,
@@ -562,12 +570,14 @@ lorsque la totalité des organes est de fabrication suisse ou lorsque la pompe
 ou le moteur est de fabrication étrangère.
 Art. 50
 Véhicules automobiles
-1 L’octroi d’un subside pour l’achat de véhicules automobiles est
+L’octroi d’un subside pour l’achat de véhicules automobiles est
 subordonné à des conditions spéciales qui seront fixées dans chaque cas
 par l’Etablissement.
 2 Tout subside peut être refusé si l’Etablissement juge l’achat non justifié
 ou si le véhicule ne répond pas aux exigences d’un service du feu ou s’il
 n’est pas destiné uniquement à la défense contre l’incendie.
+1
+
 Art. 51
 Centres de renfort
 Un règlement spécial fixe les conditions d’achat et de subventionnement
@@ -703,8 +713,11 @@ La demande de subvention doit être adressée sur formule spéciale, fournie
 par l’Etablissement, accompagnée d’un devis détaillé et d’un croquis de
 l’installation projetée. D’autres documents peuvent être exigés.
 Art. 71
+
 Construction
+
 1 L’installation sera construite en conformité des directives établies par
+
 l’Association suisse des électriciens (ASE).
 
 16
@@ -716,8 +729,11 @@ Mesures de prévention et de défense contre l'incendie, subsides – R
 2 L’Etablissement peut exiger les compléments et les modifications qu’il
 
 juge nécessaires. Il peut aussi refuser les projets jugés insuffisants.
-3 L’exécution du travail ne peut être confiée qu’à un installateur
+L’exécution du travail ne peut être confiée qu’à un installateur
 concessionné par l’Etablissement.
+
+3
+
 Art. 72
 Travaux non subventionnés
 Il n’est pas accordé de subside pour des travaux d’entretien et de
@@ -744,8 +760,12 @@ les prescriptions du règlement en vigueur sur la police du feu ;
 2. pour les travaux exécutés afin de rendre un mur coupe-feu existant,
 mitoyen ou non, conforme aux prescriptions réglementaires.
 Art. 74
+
 Exclusion
-1 Ne sont pas subventionnés, les travaux de construction d’un mur coupefeu dans un bâtiment nouveau ou reconstruit ou dans un bâtiment qui fait
+
+1 Ne sont pas subventionnés, les travaux de construction d’un mur coupe-
+
+feu dans un bâtiment nouveau ou reconstruit ou dans un bâtiment qui fait
 l’objet de transformations majeures dans chacune de ses parties.
 2 La construction de dalles de béton au-dessus de l’habitation, en lieu et
 place du mur coupe-feu, n’est pas subventionnée.
@@ -781,7 +801,7 @@ conditions de subventionnement.
 maçon, du charpentier et du couvreur se rapportant uniquement à la
 construction du mur coupe-feu.
 4 Les parties de construction qui donnent droit à d’autres subventions
-allouées, notamment par le Service des améliorations foncières, ne sont pas
+allouées, notamment par le Service de l’agriculture, ne sont pas
 subventionnées par l’Etablissement.
 Prescriptions diverses
 Art. 78
