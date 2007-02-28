@@ -4,8 +4,8 @@ sr: "0.211.230.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1681_1681_1681"
 title: "Europäisches Übereinkommen vom 20. Mai 1980 über die Anerkennung und Vollstreckung von Entscheidungen über das Sorgerecht für Kinder und die Wiederherstellung des Sorgerechtes"
 lang: "de"
-version: "1994-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1681_1681_1681/19940801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1681_1681_1681-19940801-de-pdf-a.pdf"
+version: "2007-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1681_1681_1681/20070301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1681_1681_1681-20070301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 21. Juni 19832
 Schweizerische Ratifikationsurkunde hinterlegt am 27. September 1983
 In Kraft getreten für die Schweiz am 1. Januar 1984
 
-(Stand am 10. August 2004)
+(Stand am 1. März 2007)
 
 Mitgliedstaaten des Europarats, die dieses Übereinkommen unterzeichnen,
 in der Erkenntnis, dass in den Mitgliedstaaten des Europarats das Wohl des Kindes
@@ -559,7 +559,7 @@ Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats über
 Anerkennung und Vollstreckung von Entscheidungen
 über das Sorgerecht für Kinder
 
-Geltungsbereich des Übereinkommens am 11. Mai 2004
+Geltungsbereich am 1. März 20074
 Vertragsstaaten
 
 Ratifikation
@@ -568,7 +568,7 @@ Inkrafttreten
 
 Belgien
 Bulgarien*
-Dänemark*
+Dänemarka *
 Deutschland*
 Estland*
 Finnland*
@@ -584,25 +584,21 @@ Luxemburg
 Malta*
 Mazedonien*
 Moldau
-Niederlande*
+Montenegro
+Niederlandeb *
 Norwegen*
 Österreich
 Polen*
 Portugal
+Rumänien*
 Schweden*
 Schweiz*
-Serbien und Montenegro
+Serbien
 Slowakei*
 Spanien*
 Tschechische Republik*
 Türkei
 Ungarn*
-Vereinigtes Königreich*
-Falklandinseln
-Insel Man
-Kaimaninseln
-Montserrat
-Zypern
 
 1. Oktober
 1985
@@ -639,6 +635,8 @@ Zypern
 29. November 2002
 14. Januar
 2004
+6. Juni
+2006 N
 23. Mai
 1990
 17. Januar
@@ -648,6 +646,8 @@ Zypern
 13. November 1995
 18. März
 1983
+12. Mai
+2004
 28. März
 1989
 27. September 1983
@@ -663,17 +663,6 @@ Zypern
 2000
 4. Februar
 2004
-21. April
-1986
-18. November 1996
-01. Juli
-1991
-6. Mai
-1998
-15. Oktober
-1998
-13. Juni
-1986
 
 1. Februar
 1. Oktober
@@ -693,10 +682,12 @@ Zypern
 1. Februar
 1. März
 1. Mai
+6. Juni
 1. September
 1. Mai
 1. August
 1. März
+1. September
 1. September
 1. Juli
 1. Januar
@@ -706,14 +697,8 @@ Zypern
 1. Juli
 1. Juni
 1. Juni
-1. August
-1. März
-1. November
-1. September
-1. Februar
-1. Oktober
 
-*
+4
 
 1986
 2003
@@ -733,11 +718,13 @@ Zypern
 2000
 2003
 2004
+2006
 1990
 1989
 1985
 1996
 1983
+2004
 1989
 1984
 2002
@@ -746,9 +733,60 @@ Zypern
 2000
 2000
 2004
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
+13
+
+0.211.230.01
+
+Personen-, Familien-, Erb- und Sachenrecht
+
+Vertragsstaaten
+
+Ratifikation
+
+Inkrafttreten
+
+Vereinigtes Königreich*
+Falklandinseln
+Insel Man
+Jersey
+Kaimaninseln
+Montserrat
+Zypern
+
+21. April
+1986
+18. November 1996
+01. Juli
+1991
+16. Dezember 2005
+6. Mai
+1998
+15. Oktober
+1998
+13. Juni
+1986
+
+1. August
+1. März
+1. November
+1. April
+1. September
+1. Februar
+1. Oktober
+
+*
+
+a
+b
+
 1986
 1997
 1991
+2006
 1998
 1999
 1986
@@ -760,20 +798,16 @@ Die Vorbehalte und Erklärungen mit Ausnahme jener der Schweiz werden in der AS 
 veröffentlicht. Die französischen und englischen Texte können auf der Internet-Seite des
 Europarates: http://conventions.coe.int/treaty/FR/cadreprincipal.htm eingesehen oder bei
 der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-
-13
-
-0.211.230.01
-
-Personen-, Familien-, Erb- und Sachenrecht
+Das Übereinkommen gilt nicht für Färöer-Inseln und Grönland.
+Das Übereinkommen gilt nur für das Königreich in Europa.
 
 Vorbehalte und Erklärungen
-Schweiz4
+Schweiz5
 Gemäss Artikel 27 macht die Schweiz von dem in Artikel 17 vorgesehenen Vorbehalt Gebrauch und wird in den von den Artikeln 8 und 9 erfassten Fällen die Anerkennung und Vollstreckung von Sorgerechtsentscheidungen aus dem in Artikel 10
 Absatz 1 Buchstabe d des Übereinkommens vorgesehenen Grund verweigern.
 In Anwendung von Artikel 2 des Übereinkommens bezeichnet die Schweiz als zentrale Behörde das Bundesamt für Justiz.
 
-4
+5
 
 14
 

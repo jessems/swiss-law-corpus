@@ -4,8 +4,8 @@ sr: "0.211.230.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1681_1681_1681"
 title: "Convention européenne du 20 mai 1980 sur la reconnaissance et l'exécution des décisions en matière de garde des enfants et le rétablissement de la garde des enfants"
 lang: "fr"
-version: "1994-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1681_1681_1681/19940801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1681_1681_1681-19940801-fr-pdf-a.pdf"
+version: "2007-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1681_1681_1681/20070301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1681_1681_1681-20070301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 21 juin 19831
 Instrument de ratification déposé par la Suisse le 27 septembre 1983
 Entrée en vigueur pour la Suisse le 1er janvier 1984
 
-(Etat le 10 août 2004)
+(Etat le 1er mars 2007)
 
 Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
 Reconnaissant que dans les Etats membres du Conseil de l’Europe la prise en considération de l’intérêt de l’enfant est d’une importance décisive en matière de décisions concernant sa garde;
@@ -51,9 +51,9 @@ b.
 
 autorité: toute autorité judiciaire ou administrative;
 
-RO 1983 1681 ; FF 1983 I 101
+RO 1983 1681; FF 1983 I 101
 1
-Art. 1er let. a de l’AF du 21 juin 1983 (RO 1983 1680)
+Art. 1 let. a de l’AF du 21 juin 1983 (RO 1983 1680)
 
 1
 
@@ -562,17 +562,16 @@ l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera co
 
 12
 
-0.211.230.01
-
 Reconnaissance et exécution des décisions en matière de garde
 des enfants
 
-Champ d’application de la convention le 11 mai 2004
+0.211.230.01
+
+Champ d’application le 1er mars 20073
 Etats parties
 
 Ratification
-
-Entrée en vigueur
+Adhésion (A)
 
 Allemagne*
 Autriche*
@@ -596,19 +595,21 @@ Luxembourg*
 Macédoine*
 Malte*
 Moldova
+Monténégro
 Norvège*
 Pays-Bas*
 Pologne*
 Portugal*
 République tchèque*
+Roumanie*
 Royaume-Uni*
 Ile de Man
 Iles Cayman
 Iles Falkland
+Jersey
 Montserrat
-Serbie-et-Monténégro
+Serbie
 Slovaquie*
-Suède*
 
 5 octobre
 12 avril
@@ -632,11 +633,25 @@ Suède*
 29 novembre
 18 octobre
 14 janvier
+6 juin
 17 janvier
 23 mai
 13 novembre
 18 mars
 22 mars
+12 mai
+21 avril
+1er juillet
+6 mai
+18 novembre
+16 décembre
+15 octobre
+18 janvier
+7 mai
+
+3
+
+Entrée en vigueur
 
 1990
 1985
@@ -660,99 +675,85 @@ Suède*
 2002
 1999
 2004
+2006 S
 1989
 1990
 1995
 1983
 2000
-
-1er février
-1er août
-1er février
-1er octobre
-1er octobre
-1er août
-1er septembre
-1er septembre
-1er août
-1er septembre
-1er juillet
-1er juin
-1er octobre
-1er novembre
-1er juin
-1er août
-1er août
-1er mai
-1er septembre
-1er mars
-1er février
-1er mai
-1er mai
-1er septembre
-1er mars
-1er septembre
-1er juillet
-
-1991
-1985
-1986
-2003
-1986
-1991
-1984
-2001
-1994
-1983
-1993
 2004
-1991
-1996
-1995
-2002
-1997
-2003
-1983
-2003
-2000
-2004
-1989
-1990
-1996
-1983
-2000
-
-1er juillet
-6 mai
-18 novembre
-15 octobre
-18 janvier
-7 mai
-28 mars
-
+1986
 1991
 1998
 1996
+2005
 1998
 2002 A
 2001
-1989
 
-1er novembre
-1er septembre
-1er mars
 1er février
-1er mai
-1er septembre
-1er juillet
-
 1991
-1998
-1997
-1999
+1er août
+1985
+1er février
+1986
+1er octobre 2003
+1er octobre 1986
+1er août
+1991
+1er septembre 1984
+1er septembre 2001
+1er août
+1994
+1er septembre 1983
+1er juillet
+1993
+1er juin
+2004
+1er octobre 1991
+1er novembre 1996
+1995
+1er juin
+1er août
 2002
-2001
+1er août
+1997
+1er mai
+2003
+1er septembre 1983
+1er mars
+2003
+1er février
+2000
+1er mai
+2004
+6 juin
+2006
+1er mai
 1989
+1er septembre 1990
+1er mars
+1996
+1er septembre 1983
+1er juillet
+2000
+1er septembre 2004
+1er août
+1986
+1er novembre 1991
+1er septembre 1998
+1er mars
+1997
+1er avril
+2006
+1er février
+1999
+1er mai
+2002
+1er septembre 2001
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 13
 
@@ -763,44 +764,49 @@ Droit des personnes, de la famille et des successions. Droits réels
 Etats parties
 
 Ratification
-
-Suisse*
-Turquie
-
-27 septembre
-8 février
-
-*
+Adhésion (A)
 
 Entrée en vigueur
 
-1983
+Suède*
+Suisse*
+Turquie
+
+28 mars
+1989
+27 septembre 1983
+8 février
 2000
 
+1er juillet
 1er janvier
 1er juin
 
+*
+
+1989
 1984
 2000
 
-Réserves et déclarations
-(les * du champ d’application ci-dessus ne comprennent pas les déclarations des Etats
-parties concernant les autorités centrales, selon art. 2).
-Les réserves et déclarations, à l’exception de celles de la Suisse ne sont pas publiées au
-RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-du Conseil de l’Europe: http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou
-obtenus à la Direction du droit international public (DDIP), Section des traités
-internationaux, 3003 Berne.
+Réserves et déclarations (les * du champ d’application ci-dessus ne comprennent pas les
+déclarations des Etats parties concernant les autorités centrales, selon art. 2).
+Les réserves, déclarations et autorités centrales, à l’exception de celles de la Suisse, ne
+sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à
+l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus
+à la Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
 
 Réserves et déclarations
-Suisse3
-Conformément à l’article 27, la Suisse fait usage de la réserve mentionnée à l’article 17 selon laquelle, dans les cas prévus aux articles 8 et 9, la reconnaissance et
-l’exécution des décisions relatives à la garde pourront être refusées pour le motif
-prévu à l’article 10, 1er alinéa, lettre d, de la convention.
-En application de l’article 2 de la convention, la Suisse désigne comme autorité centrale l’Office fédéral de la justice.
+Suisse4
+Conformément à l’art. 27, la Suisse fait usage de la réserve mentionnée à l’art. 17
+selon laquelle, dans les cas prévus aux art. 8 et 9, la reconnaissance et l’exécution
+des décisions relatives à la garde pourront être refusées pour le motif prévu à l’art.
+10, al. 1, let. d, de la convention.
+En application de l’art. 2 de la convention, la Suisse désigne comme autorité centrale
+l’Office fédéral de la justice.
 
-3
+4
 
 14
 
-Art. 1er et 2 de l’AF du 21 juin 1983 (RO 1983 1680)
+Art. 1 et 2 de l’AF du 21 juin 1983 (RO 1983 1680)
