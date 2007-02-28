@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "215.1"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/72289/de"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/72291/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14310"
 format: "pdf"
 ---
@@ -84,7 +84,7 @@ die Abschlussprüfung und Dienstleistungen für die Schüler;
 b) das Schulgeld, das:
 1. Schüler ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen bezahlen;
 2. Schulgemeinden für Schüler bezahlen, die sich in ihrem Gebiet aufhalten und das
-Untergymnasium der Kantonsschule St.Gallen besuchen.
+Untergymnasium der Kantonsschule am Burggraben, St.Gallen, besuchen.
 3 Schulgelder und Gebühren müssen in einem angemessenen Verhältnis zur
 
 staatlichen Leistung stehen.
@@ -629,30 +629,29 @@ Verfügungen unterer Organe können mit Rekurs beim Rektor angefochten
 werden, soweit dieses Gesetz nicht den Weiterzug an Aufsichtskommission
 oder Erziehungsrat vorsieht.
 b) Aufsichtskommission
-Art. 79.
+Art. 79.78
 1
-Mit Rekurs bei der Aufsichtskommission können angefochten werden:
-a)78 Zeugnisnoten. Die Anfechtung von Betragensnoten richtet sich nach Art.
-78 und 80 dieses Gesetzes;
-b) Verfügungen über Beförderung.
-2 Die Aufsichtskommission kann einen Ausschuss als Rekurskommission
-einsetzen.
-3
-Der Entscheid von Aufsichtskommission oder Rekurskommission ist
-endgültig.
-c) Erziehungsrat
-Art. 80.
-1 Mit Rekurs beim Erziehungsrat können angefochten werden:
-a) Verfügungen und Rekursentscheide des Rektors;
-b) Verfügungen von Rektoratskommission und Aufsichtskommission;
-c) Verfügungen über Aufnahme, Übertritt und Abschluss.
+Verfügungen und Entscheide des Rektors können mit Rekurs bei der
+Aufsichtskommission angefochten werden, soweit dieses Gesetz nicht den
+Weiterzug an den Erziehungsrat vorsieht.
 2
-Rekurse gegen Rekursentscheide des Rektors und Rekurse gegen
-Verfügungen über Aufnahme, Übertritt und Abschluss behandelt der
-Erziehungsrat endgültig.79
+Die Aufsichtskommission entscheidet endgültig über:
+a) Zeugnisnoten;
+b) Disziplinarmassnahmen. Ausgenommen ist die befristete Androhung des
+Ausschlusses von der Schule;
+c) Schülerurlaub.
+3 Die Aufsichtskommission kann einen Ausschuss als Rekurskommission
+einsetzen.
+c) Erziehungsrat
+Art. 80.79
+1 Mit Rekurs beim Erziehungsrat können angefochten werden:
+a) ...
+b) Verfügungen der Rektoratskommission sowie Verfügungen und
+Entscheide der Aufsichtskommission;
+c) Verfügungen über Aufnahme, Beförderung, Übertritt und Abschluss;
+d) Verfügungen des Rektors über das Dienstverhältnis der Lehrer.
 
 VIII. Nichtstaatliche Mittelschulen
-
 Anerkennung von Abschlusszeugnissen
 Art. 81.
 1 Der Staat kann Abschlusszeugnisse nichtstaatlicher Mittelschulen
@@ -667,8 +666,7 @@ Schulträgers.
 Staatsbeiträge
 a) Mittelschulen
 Art. 82.
-1
-Der Staat kann Beiträge leisten an:
+1 Der Staat kann Beiträge leisten an:
 a) Mittelschulen, die von einem nichtstaatlichen Träger ohne
 Erwerbscharakter im Kanton St.Gallen geführt werden;
 b) Ausbildungsstätten für Berufe der Sonderpädagogik.
@@ -682,18 +680,19 @@ Art. 83.
 1
 Der Staat kann Beiträge an Maturitätsschulen gewähren, die Berufsleute auf
 das Hochschulstudium vorbereiten.
-2 Art. 82 Abs. 2 dieses Gesetzes wird sachgemäss angewendet.
+2
+Art. 82 Abs. 2 dieses Gesetzes wird sachgemäss angewendet.
 c) Kredite
 Art. 84.
-1
-Staatsbeiträge werden im Rahmen der vom Grossen Rat bewilligten Kredite
+1 Staatsbeiträge werden im Rahmen der vom Grossen Rat bewilligten Kredite
 ausgerichtet.
 
 VIIIbis. Mittelschulen im Grenzgebiet zum Kanton St.Gallen82
 Übernahme von Schulgeldern
 a) Voraussetzungen
 Art. 84bis.83
-1 Der Staat kann das Schulgeld für den Besuch ausserkantonaler staatlicher
+1
+Der Staat kann das Schulgeld für den Besuch ausserkantonaler staatlicher
 Mittelschulen im Grenzgebiet ganz oder teilweise übernehmen, wenn:
 a) der Schüler dauernden Aufenthalt in einer Randregion des Kantons
 St.Gallen hat;
@@ -707,20 +706,21 @@ e) der Schülerbestand die zweckmässige Weiterführung bestehender
 Abteilungen der staatlichen Mittelschule gewährleistet.
 b) Vereinbarung
 Art. 84ter. 84
-1
-Die Regierung 85 schliesst mit dem Standortkanton der ausserkantonalen
+1 Die Regierung 85 schliesst mit dem Standortkanton der ausserkantonalen
 Mittelschule eine Vereinbarung über den Schulbesuch ab.
-2 Die Vereinbarung regelt insbesondere die Höhe des Schulgeldes und die
+2
+Die Vereinbarung regelt insbesondere die Höhe des Schulgeldes und die
 Aufnahmebedingungen nach Art. 84bis lit. d dieses Gesetzes.
 c) Kredite
 Art. 84quater.86
-1 Art. 84 dieses Gesetzes wird sachgemäss angewendet.
+1
+Art. 84 dieses Gesetzes wird sachgemäss angewendet.
 
 IX. Schlussbestimmungen
 Vollzugsvorschriften
 Art. 85.
-1
-Die Regierung 87 erlässt durch Verordnung die zum Vollzug dieses Gesetzes
+
+1 Die Regierung 87 erlässt durch Verordnung die zum Vollzug dieses Gesetzes
 
 erforderlichen Vorschriften, insbesondere über:
 a) die Organisation und die Führung der staatlichen Mittelschulen;
@@ -734,7 +734,8 @@ Art. 86. 89
 
 Aufhebung bisherigen Rechts
 Art. 87.
-1 Es werden aufgehoben:
+1
+Es werden aufgehoben:
 a)90
 b)91
 c)92
@@ -745,13 +746,13 @@ g) Ziff. 1 des Grossratsbeschlusses über den Neubau des kantonalen Arbeitsund H
 197896.
 Übergangsbestimmung
 Art. 88.
-1 Die Amtsdauer der vor Vollzugsbeginn dieses Gesetzes gewählten
+1
+Die Amtsdauer der vor Vollzugsbeginn dieses Gesetzes gewählten
 Hauptlehrer und Hilfslehrer mit ständigem Lehrauftrag sowie Inhaber von
 Schulämtern endet spätestens am 15. April 1984.
 Vollzugsbeginn
 Art. 89.
-1
-Dieses Gesetz wird gleichzeitig mit dem Gesetz über die Pädagogische
+1 Dieses Gesetz wird gleichzeitig mit dem Gesetz über die Pädagogische
 Hochschule97 in Vollzug gesetzt. Die Regierung 98 bestimmt den
 Vollzugsbeginn.
 
@@ -798,9 +799,10 @@ VIII. NG vom 29. November 1998, nGS 34-6; IX. NG vom 17. Juni 1999,
 nGS 34-60; Art. 31 GPFR vom 17. Juni 1999, nGS 34-61 (sGS 216.1); X. NG
 vom 26. Mai 2000, nGS 37-55; Abschnitt II des II. Nachtragsgesetzes zum
 StipG vom 10. Januar 2002, nGS 38-40 (sGS 211.5); XI. Nachtrag vom
-29. Juni 2004, nGS 39-73.
+29. Juni 2004, nGS 39-73; Abschnitt II Ziff. 5 des V. Nachtrags zur VRP vom
+23. Januar 2007, nGS 42-55 (sGS 951.1).
 2 ABl 1979, 1537.
-3 sGS 111.1.
+3 nGS 25-61 (sGS 111.1).
 4 Eingefügt durch III. NG.
 5 Fassung gemäss IX. NG.
 6 Fassung gemäss IX. NG.
@@ -812,7 +814,7 @@ StipG vom 10. Januar 2002, nGS 38-40 (sGS 211.5); XI. Nachtrag vom
 12 Eingefügt durch V. NG; geändert durch GPFR.
 13 Eingefügt durch VI. NG.
 14 Fassung gemäss VII. NG.
-15 Fassung gemäss XI. Nachtrag.
+15 Geändert durch V. Nachtrag zur VRP.
 16 Fassung gemäss VII. NG.
 17 Geändert durch GPFR.
 18 Geändert durch GPFR.
@@ -850,8 +852,8 @@ StipG vom 10. Januar 2002, nGS 38-40 (sGS 211.5); XI. Nachtrag vom
 50 Fassung gemäss IX. NG.
 51 Fassung gemäss VII. NG.
 52 Aufgehoben durch IX. NG.
-53 Fassung gemäss IX. NG.
 
+53 Fassung gemäss IX. NG.
 54 Geändert durch III. NG zum VSG.
 55 Geändert durch III. NG zum VSG.
 56 Geändert durch III. NG zum VRP.
@@ -876,8 +878,8 @@ StipG vom 10. Januar 2002, nGS 38-40 (sGS 211.5); XI. Nachtrag vom
 75 Erziehungsdepartement, Art. 23 GeschR, sGS 141.3.
 76 Fassung gemäss VII. NG.
 77 sGS 951.1.
-78 Fassung gemäss IX. NG.
-79 Geändert durch III. NG zum VRP.
+78 Geändert durch V. Nachtrag zur VRP.
+79 Geändert durch V. Nachtrag zur VRP.
 80 Fassung gemäss VII. NG.
 81 Fassung gemäss VII. NG.
 82 Eingefügt durch III. NG.
