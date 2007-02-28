@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "961.2"
 title: "Zivilprozessgesetz"
 lang: "de"
-version: "2004-05-01"
-source: "https://www.lexfind.ch/tolv/73344/de"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/73350/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14506"
 format: "pdf"
 ---
@@ -96,119 +96,123 @@ Familienrichter
 Art. 8bis.20
 1
 Der Familienrichter21:
-a) spricht die Ehescheidung oder Ehetrennung aus und genehmigt die
-Vereinbarung über die Folgen, wenn sich die Ehegatten umfassend
+a) spricht die Ehescheidung, Ehetrennung oder Auflösung der eingetragenen
+Partnerschaft22 aus und genehmigt die Vereinbarung über die Folgen,
+wenn sich die Ehegatten oder die eingetragenen Partner umfassend
 geeinigt haben;
-b) leitet in Familiensachen den Instruktionsprozess;
-c) trifft Massnahmen zum Schutz der ehelichen Gemeinschaft;
-d) trifft vorsorgliche Massnahmen in Familiensachen.
+b) leitet in Familiensachen und bei eingetragener Partnerschaft den
+Instruktionsprozess;
+c) trifft Massnahmen zum Schutz der ehelichen Gemeinschaft und zum
+Schutz der eingetragenen Partner;
+d) trifft vorsorgliche Massnahmen in Familiensachen und bei eingetragener
+Partnerschaft.
 Präsident des zuständigen Gerichtes
 Art. 9.
 1
-Der Präsident des zuständigen Gerichtes 22 entscheidet im summarischen
+Der Präsident des zuständigen Gerichtes 23 entscheidet im summarischen
 Verfahren über:
 a) vorsorgliche Massnahmen;
 b) Sicherstellung von Beweisen;
 c) Festsetzung des Streitwertes.
-2
-Mit Einreichung der Berufungsschrift wird die Berufungsinstanz
+2 Mit Einreichung der Berufungsschrift wird die Berufungsinstanz
 zuständiges Gericht.
 Arbeitsgericht
-Art. 10.23
-1 Das Arbeitsgericht ist zuständig für Streitigkeiten aus dem Arbeitsverhältnis
+Art. 10.24
+1
+Das Arbeitsgericht ist zuständig für Streitigkeiten aus dem Arbeitsverhältnis
 bis zum Streitwert von Fr. 30 000.-.
-2
-Der Präsident entscheidet bis zum Streitwert von Fr. 10 000.-.
-Art. 11 und 12. 24
+2 Der Präsident entscheidet bis zum Streitwert von Fr. 10 000.-.
+Art. 11 und 12. 25
 1
 
 Kreisgericht
-Art. 13.25
-1
-Das Kreisgericht26 entscheidet, soweit dieser Erlass nichts anderes
+Art. 13.26
+1 Das Kreisgericht27 entscheidet, soweit dieser Erlass nichts anderes
 bestimmt.
 Handelsgericht
 a) allgemein
-Art. 14.27
+Art. 14.28
 1
-Das Handelsgericht 28 ist zuständig für Streitigkeiten zwischen Parteien, die
+Das Handelsgericht 29 ist zuständig für Streitigkeiten zwischen Parteien, die
 im schweizerischen Handelsregister oder in einem entsprechenden
 ausländischen Register eingetragen sind, wenn die Streitigkeit mit der
 gegenseitigen geschäftlichen Tätigkeit zusammenhängt und der Streitwert
 Fr. 30 000.- übersteigt.
-2
-Die Parteien können im gegenseitigen Einvernehmen anstelle des
-Handelsgerichtes das Kreisgericht oder bei einem Streitwert bis Fr. 30 000.anstelle des Kreisgerichtes das Handelsgericht anrufen.
+2 Die Parteien können im gegenseitigen Einvernehmen anstelle des
+Handelsgerichtes das Kreisgericht oder bei einem Streitwert bis Fr. 30 000.-
+
+anstelle des Kreisgerichtes das Handelsgericht anrufen.
+
 b) besondere Zuständigkeit
 Art. 15.
-
-1 Das Handelsgericht 29 ist ausschliesslich zuständig für Streitigkeiten über:
-
-a) Geschäftsfirmen;30
-b) Handelsgesellschaften und Genossenschaften; 31
-c) Fabrik- und Handelsmarken 32, gewerbliche Muster und Modelle33 sowie
-Erfindungspatente34;
-d) unlauteren Wettbewerb35, wenn nicht das Bundesrecht ein einfaches und
-rasches Verfahren 36 vorschreibt;
-e) Kartelle37 und Anlagefonds 38.
+1 Das Handelsgericht 30 ist ausschliesslich zuständig für Streitigkeiten über:
+a) Geschäftsfirmen;31
+b) Handelsgesellschaften und Genossenschaften; 32
+c) Fabrik- und Handelsmarken 33, gewerbliche Muster und Modelle34 sowie
+Erfindungspatente35;
+d) unlauteren Wettbewerb36, wenn nicht das Bundesrecht ein einfaches und
+rasches Verfahren 37 vorschreibt;
+e) Kartelle38 und Anlagefonds 39.
 2
 Das Handelsgericht kann eine Streitigkeit mitbeurteilen, die mit der zu
 beurteilenden Streitigkeit eng zusammenhängt.
 3 Das Handelsgericht ist:
 1. Stundungs- und Konkursgericht sowie Nachlassbehörde für Banken und
-Sparkassen;39
-2. Nachlassbehörde für Anleihensobligationen.40
-
+Sparkassen;40
+2. Nachlassbehörde für Anleihensobligationen.41
 Einzelrichter des Kantonsgerichtes
 a) allgemein
-Art. 16.41
-1 Ein Einzelrichter des Kantonsgerichtes 42 ist zuständig für Rekurse gegen:
+Art. 16.42
+1 Ein Einzelrichter des Kantonsgerichtes 43 ist zuständig für Rekurse gegen:
 a) Entscheide des Kreisgerichtspräsidenten, des Familienrichters, des
 Arbeitsgerichtes und des Kreisgerichtes;
 b) Verfügungen und Entscheide des zuständigen Departementes, soweit es
-das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch43 vorsieht.
+das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch44 vorsieht.
 b) Schiedsgerichtssachen
-Art. 17.44
+Art. 17.45
 1
-Ein Einzelrichter des Kantonsgerichtes 45 ist richterliche Behörde am Sitz
+Ein Einzelrichter des Kantonsgerichtes 46 ist richterliche Behörde am Sitz
 des privaten Schiedsgerichtes, soweit nicht das Kantonsgericht zuständig ist.
 2 Er kann die Mitwirkung bei Beweismassnahmen dem
 Kreisgerichtspräsidenten übertragen.
 c) Rechtshilfe
-Art. 18.46
+Art. 18.47
 1
-Ein Einzelrichter des Kantonsgerichtes 47:
+Ein Einzelrichter des Kantonsgerichtes 48:
 a) entscheidet über die Rechtshilfe gegenüber anderen Kantonen, wenn nicht
 der Kreisgerichtspräsident zuständig ist;
 b) erledigt Rechtshilfegesuche aus dem Ausland, soweit nicht eine
 Bundesbehörde oder der Kreisgerichtspräsident zuständig ist. Er kann
 diesem die Erledigung übertragen.
-2 Er befindet über die Gewährung von Gegenrecht als Voraussetzung der
+2
+Er befindet über die Gewährung von Gegenrecht als Voraussetzung der
 Rechtshilfe.
 Kantonsgericht
 a) erste Instanz
-Art. 19.48
-1 Das Kantonsgericht 49 in der Besetzung von drei Richtern ist zuständig für:
+Art. 19.49
+1
+Das Kantonsgericht 50 in der Besetzung von drei Richtern ist zuständig für:
 a) Streitigkeiten, die das Bundesrecht einer einzigen kantonalen Instanz und
 dieser Erlass nicht dem Handelsgericht zuweist;
 b) Streitigkeiten, die im Einvernehmen der Parteien beim Kantonsgericht
 anstelle des Kreisgerichtes anhängig gemacht werden.
 b) zweite Instanz
-Art. 20.50
+Art. 20.51
 1
-Das Kantonsgericht 51 in der Besetzung von drei Richtern ist zuständig für:
+Das Kantonsgericht 52 in der Besetzung von drei Richtern ist zuständig für:
 a) Berufungen gegen Entscheide des Arbeitsgerichtes und des
 Kreisgerichtes;
 b) Berufungen gegen Verfügungen und Entscheide des zuständigen
 Departementes, soweit es das Einführungsgesetz zum Schweizerischen
-Zivilgesetzbuch52 vorsieht;
+Zivilgesetzbuch53 vorsieht;
 c) Rechtsverweigerungsbeschwerden gegen die seiner Aufsicht unterstellten
 Behörden;
 d) Beschwerden und Revisionsgesuche in Streitigkeiten vor privaten
-Schiedsgerichten.53
+Schiedsgerichten.54
 2
 Der Präsident entscheidet über:
 1. Berufungen gegen Entscheide des Kreisgerichtspräsidenten und des
+
 Familienrichters;
 2. Rechtsverweigerungsbeschwerden gegen den Vermittler, die
 Schlichtungsstelle, den Kreisgerichtspräsidenten, den Familienrichter
@@ -217,7 +221,7 @@ sowie den Präsidenten des Arbeitsgerichtes.
 Kassationsgericht
 Art. 21.
 1
-Das Kassationsgericht 54 ist zuständig für Nichtigkeitsbeschwerden gegen:
+Das Kassationsgericht 55 ist zuständig für Nichtigkeitsbeschwerden gegen:
 a) Entscheide des Kantonsgerichtes und des Handelsgerichtes;
 b) Rekursentscheide des Einzelrichters des Kantonsgerichtes über die
 Mitwirkungspflicht Dritter;
@@ -232,31 +236,31 @@ entscheidet der Präsident.
 
 III. Örtliche Zuständigkeit
 Kantonales Recht
-Art. 22.55
+Art. 22.56
 1
 Soweit sich die Zuständigkeit nach kantonalem Recht bestimmt, wird das
-Bundesgesetz über den Gerichtsstand in Zivilsachen vom 24. März 200056
+Bundesgesetz über den Gerichtsstand in Zivilsachen vom 24. März 200057
 sachgemäss angewendet.
 2
 Den Sitz juristischer Personen des kantonalen öffentlichen Rechts bestimmt
 das Gesetz.
-Art. 23.57
+Art. 23.58
 Staat und staatliche Anstalten
 Art. 24.
 1
-Klagen gegen den Staat und seine Anstalten können am Kantonshauptort 58
-oder am Sitz der Anstalt59 erhoben werden.
-Art. 25.60
-Art. 26.61
-Art. 27.62
-Art. 28.63
-Art. 29.64
-Art. 30.65
-Art. 31.66
-Art. 32.67
-Art. 33.68
-Art. 34.69
-Art. 35.70
+Klagen gegen den Staat und seine Anstalten können am Kantonshauptort 59
+oder am Sitz der Anstalt60 erhoben werden.
+Art. 25.61
+Art. 26.62
+Art. 27.63
+Art. 28.64
+Art. 29.65
+Art. 30.66
+Art. 31.67
+Art. 32.68
+Art. 33.69
+Art. 34.70
+Art. 35.71
 Massgebender Zeitpunkt
 Art. 36.
 1 Die örtliche Zuständigkeit bestimmt sich nach den Verhältnissen im
@@ -264,40 +268,42 @@ Zeitpunkt der Klageerhebung.
 2
 Der Leitschein eines örtlich unzuständigen Vermittlers kann vom Richter
 zurückgewiesen werden, wenn die Unzuständigkeit offensichtlich war.
-Art. 37.71
+Art. 37.72
 
 IV. Parteien
 1. Allgemeine Bestimmungen
 Parteifähigkeit
 Art. 38.
-1
-Parteifähig ist, wer:
-a) rechtsfähig 72 ist;
-b) kraft gesetzlicher Vorschriften 73 in eigenem Namen Rechte geltend
-machen kann oder für Verpflichtungen einzustehen hat.
 
-2 Behörden sind parteifähig, soweit gesetzliche Vorschriften es vorsehen.
+1 Parteifähig ist, wer:
+
+a) rechtsfähig 73 ist;
+b) kraft gesetzlicher Vorschriften 74 in eigenem Namen Rechte geltend
+machen kann oder für Verpflichtungen einzustehen hat.
+2
+Behörden sind parteifähig, soweit gesetzliche Vorschriften es vorsehen.
 
 Prozessfähigkeit
 Art. 39.
-1 Eine Partei kann selbständig Prozesse führen, soweit sie handlungsfähig 74
+1 Eine Partei kann selbständig Prozesse führen, soweit sie handlungsfähig 75
 ist.
 2
-Für handlungsunfähige Personen handelt der gesetzliche Vertreter. 75
+Für handlungsunfähige Personen handelt der gesetzliche Vertreter. 76
 3
-Die handlungsunfähige, urteilsfähige Partei 76 kann vorläufig selber das
+Die handlungsunfähige, urteilsfähige Partei 77 kann vorläufig selber das
 Notwendige vorkehren, wenn die Rechtsverfolgung verzögert würde.
 Vertretung
 a) Grundsatz
 Art. 40.
-1 Die prozessfähige Partei kann sich vertreten lassen. Vorbehalten bleiben die
+1
+Die prozessfähige Partei kann sich vertreten lassen. Vorbehalten bleiben die
 Vorschriften dieses Gesetzes über das Schlichtungsverfahren.
 2
 Der Vertreter weist sich auf Begehren einer Partei oder auf Anordnung des
 Richters über die Vollmacht aus.
 3
 Die berufsmässige Vertretung richtet sich nach besonderen gesetzlichen
-Vorschriften.77
+Vorschriften.78
 b) Ausnahmen
 Art. 41.
 1
@@ -313,7 +319,8 @@ bestimmt der Richter, ob sie einen Vertreter abordnen kann. Vorbehalten
 bleiben die Vorschriften dieses Gesetzes über das Schlichtungsverfahren.
 Beheben von Mängeln
 Art. 42.
-1 Fehlt die Vollmacht oder ist sie ungenügend, so gibt der Richter dem
+1
+Fehlt die Vollmacht oder ist sie ungenügend, so gibt der Richter dem
 Vertreter oder der Partei Gelegenheit, den Mangel zu beheben.
 2
 Ist eine Partei nicht prozessfähig, so gibt der Richter dem gesetzlichen
@@ -329,8 +336,7 @@ so hält sie der Richter zur Bestellung eines geeigneten Vertreters an.
 2
 Leistet sie der Aufforderung keine Folge, so kann ihr der Richter auf ihre
 Kosten einen Vertreter bestellen.
-3
-Vorbehalten bleiben die Vorschriften über die unentgeltliche
+3 Vorbehalten bleiben die Vorschriften über die unentgeltliche
 Prozessführung.
 
 2. Streitgenossenschaft
@@ -340,38 +346,36 @@ Art. 44.
 1
 Mehrere Personen müssen als Streitgenossen gemeinsam klagen oder
 verklagt werden, wenn sie an einem Rechtsverhältnis beteiligt sind, über das
-für alle Beteiligten gemeinsam zu entscheiden78 ist.
+für alle Beteiligten gemeinsam zu entscheiden79 ist.
 b) Stellung des Streitgenossen
 Art. 45.
-1 Rechtzeitige Prozesshandlungen eines notwendigen Streitgenossen wirken
+1
+Rechtzeitige Prozesshandlungen eines notwendigen Streitgenossen wirken
 zugunsten säumiger Streitgenossen.
 2
 Die Klage wird abgewiesen, wenn sie nicht alle notwendigen Streitgenossen
 erfasst.
 Einfache Streitgenossenschaft
+
 a) Voraussetzungen
 Art. 46.
 1
 Mehrere Personen können als einfache Streitgenossen gemeinsam klagen
 oder verklagt werden, wenn der gleiche Richter zuständig ist, die gleiche
-
 Verfahrensart anwendbar ist und sich die Ansprüche im wesentlichen auf
 gleiche Tatsachen und Rechtsgründe stützen.
 2
 Der Richter kann den Rechtsstreit in mehrere Prozesse aufteilen oder
 getrennte Klagen zu einem Prozess vereinigen.
-
 b) Stellung des Streitgenossen
 Art. 47.
-1
-Der einfache Streitgenosse kann im Prozess selbständig handeln.
+1 Der einfache Streitgenosse kann im Prozess selbständig handeln.
 
 3. Nebenpartei
 Voraussetzungen
 a) Fälle
 Art. 48.
-1
-Ein Dritter kann sich als Nebenpartei am Prozess beteiligen, wenn er ein
+1 Ein Dritter kann sich als Nebenpartei am Prozess beteiligen, wenn er ein
 rechtliches Interesse am Obsiegen einer Partei glaubhaft macht oder wenn ihm
 der Streit verkündet worden ist.
 b) Streitverkündung
@@ -392,8 +396,7 @@ Stellung der Nebenpartei
 Art. 51.
 1 Die Nebenpartei kann die Vorbringen der unterstützten Partei ergänzen und
 Rechtsmittel einlegen.
-2
-Ihre Prozesshandlungen werden der unterstützten Partei zugerechnet, wenn
+2 Ihre Prozesshandlungen werden der unterstützten Partei zugerechnet, wenn
 sie nicht zu deren Handlungen im Widerspruch stehen oder von dieser
 ausdrücklich abgelehnt werden.
 3
@@ -401,7 +404,8 @@ Die Beteiligung gilt nicht als Anerkennung von Ansprüchen der
 unterstützten Partei.
 Überlassen des Prozesses
 Art. 52.
-1 Die unterstützte Partei kann der Nebenpartei die Weiterführung des
+1
+Die unterstützte Partei kann der Nebenpartei die Weiterführung des
 Prozesses überlassen.
 2 Der Endentscheid ergeht auf den Namen der unterstützten Partei.
 
@@ -415,7 +419,7 @@ Prozesses veräussert wird und der Erwerber in den Prozess eintritt. Die
 Gegenpartei kann verlangen, dass der Erwerber für den Vollzug des Urteils
 Sicherheit leistet.
 3
-Vorbehalten bleiben die Vorschriften über die Gesamtnachfolge. 79
+Vorbehalten bleiben die Vorschriften über die Gesamtnachfolge. 80
 Stellung der neuen Partei
 Art. 54.
 1 Die neue Partei nimmt den Prozess in der Lage auf, in der sie ihn vorfindet.
@@ -423,11 +427,12 @@ Art. 54.
 V. Prozessgrundsätze
 1. Grundlagen
 Rechtliches Gehör
+
 Art. 55.
-1 Die Parteien haben gleichmässig Anspruch auf rechtliches Gehör.
+1
+Die Parteien haben gleichmässig Anspruch auf rechtliches Gehör.
 2 Sie können im Rahmen des ordentlichen Geschäftsganges Protokolle und
 Akten einsehen sowie Kopien erstellen lassen.
-
 Verhandlungs- und Verfügungsgrundsatz
 Art. 56.
 1 Der Richter stützt seine Entscheidung in tatsächlicher Hinsicht
@@ -450,13 +455,13 @@ Art. 59.
 1 Der Richter sorgt dafür, dass der Prozess beförderlich erledigt wird.
 2
 Er beachtet insbesondere die Vorschriften des Bundesrechts über ein
-beschleunigtes80 oder ein rasches 81 Verfahren. 82
+beschleunigtes81 oder ein rasches 82 Verfahren. 83
 Säumnis
 a) Voraussetzungen
 Art. 60.
 1
 Die Partei ist säumig, wenn sie eine Frist oder eine Vorladung trotz
-Androhung der Säumnisfolge83 unentschuldigt nicht beachtet.
+Androhung der Säumnisfolge84 unentschuldigt nicht beachtet.
 2
 Vorbehalten bleibt die gesetzlich vorgesehene Ansetzung einer weiteren
 Frist oder eines zweiten Verhandlungstermins.
@@ -467,7 +472,7 @@ Gesetz nichts anderes bestimmt.
 Sistierung
 Art. 62.
 1 Der Richter sistiert den Prozess, wenn:
-a) das Gesetz es vorschreibt; 84
+a) das Gesetz es vorschreibt; 85
 b) das Urteil von der Entscheidung in einem anderen Verfahren abhängt.
 2 Er kann den Prozess sistieren, wenn beide Parteien es beantragen oder wenn
 es aus wichtigen Gründen geboten erscheint.
@@ -494,6 +499,7 @@ richterlichen Urteil erhoben werden kann.
 2
 Kann der Kläger zu Beginn des Prozesses die Höhe seiner Forderung nicht
 zahlenmässig angeben, weil sie vom Beweisergebnis abhängt, so fordert ihn
+
 der Richter nach Abschluss des Beweisverfahrens unter Fristansetzung auf,
 dies nachzuholen.
 3
@@ -502,8 +508,7 @@ durch den Vorbehalt einer Nachklage zum Ausdruck bringen.
 
 Nebenbegehren
 Art. 66.
-1
-Nebenbegehren, die mit dem Hauptbegehren eng zusammenhängen, können
+1 Nebenbegehren, die mit dem Hauptbegehren eng zusammenhängen, können
 in die Klage einbezogen werden, selbst wenn sie als selbständige Klagen
 nicht in die Zuständigkeit des gleichen Richters fallen würden.
 Mehrere Begehren
@@ -512,28 +517,28 @@ Art. 67.
 1
 Der Kläger kann im gleichen Prozess mehrere Rechtsbegehren gegen den
 Beklagten stellen.
-2
-Die Rechtsbegehren können unabhängig voneinander oder für den Fall, dass
+2 Die Rechtsbegehren können unabhängig voneinander oder für den Fall, dass
 ein anderes Rechtsbegehren abgewiesen wird, gestellt werden.
 b) Widerklage
 Art. 68.
 1 Der Beklagte kann dem Kläger durch Widerklage eigene Rechtsbegehren
 entgegensetzen.
-2 Hat der Kläger einen Teil seines Anspruchs eingeklagt, so kann der
+2
+Hat der Kläger einen Teil seines Anspruchs eingeklagt, so kann der
 Beklagte durch Widerklage die Beurteilung des ganzen Anspruchs verlangen.
-3
-Die Widerklage fällt durch Rückzug oder Anerkennung der Klage nicht
+3 Die Widerklage fällt durch Rückzug oder Anerkennung der Klage nicht
 dahin.
 c) Ausnahmen
 Art. 69.
 1 Klagenhäufung und Widerklage sind nicht zulässig, wenn ihnen:
-a)85 die Zuständigkeit des Arbeitsgerichtes oder des Handelsgerichtes
+a)86 die Zuständigkeit des Arbeitsgerichtes oder des Handelsgerichtes
 entgegensteht;
 b) die Anwendungsbereiche des ordentlichen oder des einfachen Prozesses
 und des Instruktionsprozesses entgegenstehen.
 Verrechnungseinrede
 Art. 70.
-1 Der Beklagte kann dem Kläger die Einrede der Verrechnung 86
+1
+Der Beklagte kann dem Kläger die Einrede der Verrechnung 87
 entgegenhalten, auch wenn der Richter zur Beurteilung der verrechneten
 Forderung nicht zuständig wäre.
 Trennung und Vereinigung
@@ -543,12 +548,12 @@ Der Richter kann nach Anhören der Parteien:
 a) Nebenbegehren, gehäufte Klagen und Widerklagen in getrennte Prozesse
 verweisen;
 b) verschiedene Klagen der gleichen Partei vereinigen.
-2 Die Trennung oder die Vereinigung von Prozessen verändert die
+2
+Die Trennung oder die Vereinigung von Prozessen verändert die
 Zuständigkeit und die Zulässigkeit von Rechtsmitteln nicht.
 Klageänderung
 Art. 72.
-1
-Die Partei kann während des Prozesses das Rechtsbegehren oder den
+1 Die Partei kann während des Prozesses das Rechtsbegehren oder den
 Klagegrund ändern oder ergänzen, vorausgesetzt, dass:
 a) das neue Rechtsbegehren oder der neue Klagegrund mit dem bisherigen in
 engem Zusammenhang steht;
@@ -557,21 +562,23 @@ sind;
 c) die Rechtsstellung der Gegenpartei ohne deren Zustimmung nicht
 beeinträchtigt und der Prozess nicht ungebührlich verzögert wird;
 d) der Anlass der Änderung sich erst im gerichtlichen Verfahren ergibt.
-2 Klageänderung ist unzulässig, wenn der Schriftenwechsel abgeschlossen ist.
+2
+Klageänderung ist unzulässig, wenn der Schriftenwechsel abgeschlossen ist.
 Streitwert
 a) allgemein
 Art. 73.
-1
-Der Streitwert richtet sich nach dem Rechtsbegehren des Klägers.
-2 Als Streitwert wiederkehrender Leistungen oder Nutzungen gilt der
+1 Der Streitwert richtet sich nach dem Rechtsbegehren des Klägers.
+2
+Als Streitwert wiederkehrender Leistungen oder Nutzungen gilt der
 mutmassliche Kapitalwert. Bei ungewisser oder unbeschränkter Dauer gilt als
 Kapitalwert:
 a) der zwanzigfache Betrag der einjährigen Leistung oder Nutzung;
+
 b) der doppelte Betrag des Jahreszinses des Miet- oder des
 Pachtverhältnisses;
 c) der Barwert der Leibrente.
-3 Laufende Zinsen, Früchte, Vorbehalte und Kosten des laufenden Prozesses
-
+3
+Laufende Zinsen, Früchte, Vorbehalte und Kosten des laufenden Prozesses
 werden nicht berücksichtigt.
 
 b) bei mehreren Rechtsbegehren
@@ -591,20 +598,21 @@ Stimmt die Wertung der Parteien nicht überein oder ist sie offensichtlich
 falsch, so setzt der Richter den Streitwert fest.
 d) nachträgliche Verminderung
 Art. 76.
-1 Eine nachträgliche Verminderung des Streitwertes ändert die Zuständigkeit
+1
+Eine nachträgliche Verminderung des Streitwertes ändert die Zuständigkeit
 nicht.
 2 Die Zulässigkeit eines Rechtsmittels richtet sich nach dem Streitwert, der
 bei Erlass des angefochtenen Entscheides massgebend war.
 Prozessüberweisung
 Art. 77.
-1
-Ist der angerufene Richter unzuständig, so wird der Prozess auf Antrag des
+1 Ist der angerufene Richter unzuständig, so wird der Prozess auf Antrag des
 Klägers ohne Unterbrechung der Rechtshängigkeit dem vom Kläger
 nachträglich als zuständig bezeichneten Richter überwiesen.
 2
 Der Richter, an den der Prozess überwiesen wird, entscheidet, in welchem
 Umfang das Verfahren zu wiederholen ist.
-3 Der Prozess wird nicht überwiesen, wenn der ursprünglich oder der
+3
+Der Prozess wird nicht überwiesen, wenn der ursprünglich oder der
 nachträglich angerufene Richter offensichtlich unzuständig ist.
 
 3. Beurteilung
@@ -626,7 +634,7 @@ Art. 80.
 Durch prozesshindernde Einrede wird geltend gemacht, dass der Prozess
 unzulässig sei, insbesondere weil:
 a) dieselbe Streitsache bereits gerichtlich anhängig oder entschieden sei;
-b) kraft Schiedsabrede 87 ein Schiedsgericht zuständig sei;
+b) kraft Schiedsabrede 88 ein Schiedsgericht zuständig sei;
 c) kraft Gerichtsstandsvereinbarung ein anderer Richter zuständig sei.
 Endentscheid
 a) Voraussetzungen
@@ -639,16 +647,15 @@ b) Urteil
 Art. 82.
 1
 Der Endentscheid in der Sache ergeht als Urteil.
+
 c) Erledigungsbeschluss
 Art. 83.
-1 Eines Erledigungsbeschlusses88 bedürfen:
-
+1 Eines Erledigungsbeschlusses89 bedürfen:
 a) Nichteintreten auf die Klage wegen mangelnder Prozessvoraussetzung
 oder wegen eines Prozesshindernisses;
 b) Abschreibung infolge Vergleichs, Rückzugs oder Anerkennung der Klage
 oder Rückzugs eines Rechtsmittels;
 c) Abschreibung infolge Gegenstandslosigkeit des Prozesses.
-
 Teilentscheid
 Art. 84.
 1
@@ -660,7 +667,7 @@ Bekanntgabe
 a) Mitteilung des Rechtsspruches
 Art. 85.
 1 Kann der Rechtsspruch nicht im Anschluss an die Verhandlung mündlich
-bekanntgegeben oder der Entscheid nicht innert zehn Tagen zugestellt89
+bekanntgegeben oder der Entscheid nicht innert zehn Tagen zugestellt90
 werden, so wird der Rechtsspruch den Parteien umgehend schriftlich
 mitgeteilt.
 2
@@ -684,7 +691,7 @@ d) die Rechtsbegehren der Parteien mit Angabe des Streitwertes;
 e) die Entscheidungsgründe mit gedrängter Darstellung der behaupteten
 Tatsachen und der Beweisergebnisse;
 f) den Rechtsspruch;
-g) die erforderlichen Unterschriften; 90
+g) die erforderlichen Unterschriften; 91
 h) die Rechtsmittelbelehrung.
 c) Verzicht auf Begründung
 Art. 87.
@@ -696,25 +703,25 @@ angenommen werden, wenn er später als zehn Tage nach der Mitteilung des
 Rechtsspruches erfolgt.
 2 Vorbehalten bleiben die unverzügliche Zustellung des begründeten
 Entscheides, die besonderen Vorschriften über die an das Bundesgericht
-weiterziehbaren Entscheide91 und die amtliche Veröffentlichung eines
+weiterziehbaren Entscheide und die amtliche Veröffentlichung eines
 Entscheides von grundsätzlicher Bedeutung92.
 Rechtskraft
 a) formelle
 Art. 88.
-1 Der Entscheid wird rechtskräftig, wenn ihm kein Rechtsmittel mehr
+1
+Der Entscheid wird rechtskräftig, wenn ihm kein Rechtsmittel mehr
 entgegensteht.
-2
-Laufen Fristen für ein Rechtsmittel mit gesetzlich vollzughemmender
+2 Laufen Fristen für ein Rechtsmittel mit gesetzlich vollzughemmender
 Wirkung, so tritt die Rechtskraft mit ihrem unbenützten Ablauf ein. Der
 Verzicht auf ein Rechtsmittel bewirkt Rechtskraft.
 b) materielle
 Art. 89.
-1
-Der Rechtsspruch eines Urteils bindet den Richter in einem späteren Prozess
+1 Der Rechtsspruch eines Urteils bindet den Richter in einem späteren Prozess
 zwischen den gleichen Parteien oder ihren Rechtsnachfolgern, soweit er
 Rechte und Pflichten der Parteien endgültig festlegt.
-2
-Gleiche Rechtskraft kommt Erledigungsbeschlüssen zu, die gestützt auf
+
+2 Gleiche Rechtskraft kommt Erledigungsbeschlüssen zu, die gestützt auf
+
 Klageverzicht, Klageanerkennung oder Vergleich ergehen.
 
 VI. Beweis
@@ -726,7 +733,8 @@ Art. 90.
 Der Richter erhebt Beweis über Tatsachen, die für das Urteil erheblich sind.
 2 Beweisgegenstand können auch ausländisches Recht 93, Gewohnheitsrecht,
 Handelsübung und Ortsgebrauch94 sein.
-3 Was allgemein offenkundig oder dem Richter amtlich bekannt ist, bedarf
+3
+Was allgemein offenkundig oder dem Richter amtlich bekannt ist, bedarf
 keines Beweises.
 b) streitige Tatsachen
 Art. 91.
@@ -739,16 +747,14 @@ Vorbringen der Partei und ihres Verhaltens.
 Beweiserhebung
 a) auf Antrag
 Art. 92.
-1
-Der Richter erhebt auf Antrag einer Partei Beweis.
-2 Die Gegenpartei wird zum Gegenbeweis zugelassen.
-3
-Der Verzicht einer Partei auf ein von ihr beantragtes Beweismittel ist
+1 Der Richter erhebt auf Antrag einer Partei Beweis.
+2
+Die Gegenpartei wird zum Gegenbeweis zugelassen.
+3 Der Verzicht einer Partei auf ein von ihr beantragtes Beweismittel ist
 wirksam, wenn die Gegenpartei zustimmt.
 b) von Amtes wegen
 Art. 93.
-1
-Der Richter erhebt von Amtes wegen Beweis, wenn das Gesetz ihn dazu
+1 Der Richter erhebt von Amtes wegen Beweis, wenn das Gesetz ihn dazu
 verpflichtet.95
 2 Er kann Augenscheine und Gutachten von Amtes wegen anordnen, wenn es
 der Würdigung des Sachverhaltes dient.
@@ -771,26 +777,28 @@ Art. 95.
 1 Die Parteien können bei der Beweiserhebung durch Anträge und Fragen
 mitwirken, soweit dieses Gesetz keine Ausnahme vorsieht. Der Richter
 entscheidet über die Zulässigkeit von Anträgen und Fragen.
-2 Die Parteien erhalten in jedem Fall Gelegenheit, die Beweiserhebung zu
+2
+Die Parteien erhalten in jedem Fall Gelegenheit, die Beweiserhebung zu
 würdigen.
 Schutz von Interessen
 a) Grundsatz
 Art. 96.
-1 Der Richter trifft bei der Beweiserhebung Massnahmen, wenn
+1
+Der Richter trifft bei der Beweiserhebung Massnahmen, wenn
 schutzwürdige Interessen einer Partei oder Dritter gefährdet erscheinen.
 2 Schutzwürdige Interessen sind namentlich das Wohl eines Kindes, die
 Gesundheit oder Geschäftsgeheimnisse.
 3 Der Richter wägt das Interesse an der Tatsachenfeststellung gegen das zu
+
 schützende Interesse ab.
+
 b) Verzicht auf Beweismittel
 Art. 97.
-
 1 Der Richter kann ausnahmsweise auf ein Beweismittel verzichten, wenn ein
-
 schützenswertes Interesse das Interesse an der Tatsachenfeststellung
 überwiegt.
-2 Er berücksichtigt in der Regel keine rechtswidrig beschafften Beweismittel.
-
+2
+Er berücksichtigt in der Regel keine rechtswidrig beschafften Beweismittel.
 Anordnungen des Richters
 a) Vorkehren
 Art. 98.
@@ -813,8 +821,7 @@ Art. 100.
 1 Über erhobene Beweise wird ein Protokoll aufgenommen, wenn das
 Ergebnis nicht im Urteil wiedergegeben wird. Dem Protokoll werden nach
 Bedarf Pläne oder bildliche Darstellungen beigegeben.
-2
-Das Protokoll wird vom Befragten und vom Einzelrichter, vom
+2 Das Protokoll wird vom Befragten und vom Einzelrichter, vom
 Instruktionsrichter oder vom Gerichtsschreiber unterzeichnet.
 3
 Vorbehalten bleibt die Verwendung von Tonaufnahmegeräten nach
@@ -827,8 +834,7 @@ Gesetz nichts anderes96 bestimmt.
 streitigen Sachverhalt zulassen.
 Strafanzeige
 Art. 102.
-1
-Besteht begründeter Verdacht, dass durch eine strafbare Handlung auf die
+1 Besteht begründeter Verdacht, dass durch eine strafbare Handlung auf die
 Beweiserhebung eingewirkt oder einzuwirken versucht wurde, so erstattet der
 Richter Strafanzeige.
 2 Äussert eine Partei Verdacht, so kann ihr der Richter Frist zur Strafanzeige
@@ -851,19 +857,22 @@ Art. 104.
 erhebt der Richter Beweis, namentlich durch Schriftprobe.
 Andere Gegenstände
 Art. 105.
-1
-Die Vorschriften über Urkunden werden auf Gegenstände, die eine Tatsache
+
+1 Die Vorschriften über Urkunden werden auf Gegenstände, die eine Tatsache
+
 in anderer Weise kundtun, sachgemäss angewendet.
 b) Augenschein
 
 Zweck
 Art. 106.
-1 Der Augenschein dient:
+1
+Der Augenschein dient:
 a) der unmittelbaren Wahrnehmung von Tatsachen;
 b) dem besseren Verständnis des Sachverhalts.
 Durchführung
 Art. 107.
-1 Der Richter kann die Durchführung des Augenscheins einer Abordnung des
+1
+Der Richter kann die Durchführung des Augenscheins einer Abordnung des
 Gerichtes oder einem Sachverständigen übertragen.
 c) Zeugen
 
@@ -876,12 +885,10 @@ hat.
 Tatsachen in Betracht.
 b) Durchführung
 Art. 109.
-1
-Der Richter ermahnt den Zeugen vor der Befragung zur Wahrheit und macht
+1 Der Richter ermahnt den Zeugen vor der Befragung zur Wahrheit und macht
 ihn aufmerksam auf die Straffolgen eines falschen Zeugnisses97 sowie
 gegebenenfalls auf das Recht, die Mitwirkung als Zeuge zu verweigern.
-2
-Der Zeuge wird zuerst über seine Person und über seine Beziehungen zu den
+2 Der Zeuge wird zuerst über seine Person und über seine Beziehungen zu den
 Parteien befragt. Er erhält Gelegenheit, über die streitigen Tatsachen
 zusammenhängend auszusagen. Bedient er sich Erinnerungshilfen, so ist dies
 im Protokoll festzuhalten.
@@ -890,11 +897,12 @@ aussagenden Partei gegenübergestellt werden. Sie sind erst nach der
 Entlassung berechtigt, der Gerichtsverhandlung zu folgen.
 Kinder und Jugendliche
 Art. 110.
-1 Kinder 98 und Jugendliche 99 können ohne Hinweis auf die Straffolgen einer
+1 Kinder und Jugendliche können ohne Hinweis auf die Straffolgen einer
 falschen Aussage befragt werden.
 Schriftliche Auskünfte
 Art. 111.
-1 Schriftliche, zu Prozesszwecken erteilte Auskünfte von Personen, die als
+1
+Schriftliche, zu Prozesszwecken erteilte Auskünfte von Personen, die als
 Zeugen befragt werden können, werden nicht berücksichtigt.
 2 Der Richter kann von Amtsstellen und ausnahmsweise von Privaten
 schriftliche Auskünfte einholen. Vorbehalten bleibt die nachträgliche
@@ -902,8 +910,7 @@ Zeugenbefragung.
 d) Gutachten
 
 Art. 112.
-1
-Verfügt der Richter nicht über die erforderlichen Kenntnisse, so holt er das
+1 Verfügt der Richter nicht über die erforderlichen Kenntnisse, so holt er das
 Gutachten eines Sachverständigen oder mehrerer Sachverständiger ein:
 a) zur Feststellung von Tatsachen;
 b) zur Würdigung des Sachverhalts.
@@ -911,30 +918,28 @@ Sachverständiger
 a) Ernennung
 Art. 113.
 1 Der Richter ernennt den Sachverständigen.
-2 Er gibt den Parteien Gelegenheit, Vorschläge zu machen und gegen den
+2
+Er gibt den Parteien Gelegenheit, Vorschläge zu machen und gegen den
 Vorgeschlagenen Einwendungen zu erheben.
-3 Die Ausstandsgründe für Richter 100 gelten sachgemäss.
+3 Die Ausstandsgründe für Richter 98 gelten sachgemäss.
 b) Pflichten
 Art. 114.
-1
-Der Sachverständige handelt nach bestem Wissen und Gewissen. Er ist zur
+1 Der Sachverständige handelt nach bestem Wissen und Gewissen. Er ist zur
 Verschwiegenheit verpflichtet.
 2 Der Richter macht ihn bei der Ernennung auf die Pflichten und die
-Straffolgen ihrer Verletzung101 aufmerksam.
+
+Straffolgen ihrer Verletzung99 aufmerksam.
 3 Er kann ihn ermächtigen, Auskünfte von Parteien und Dritter einzuholen.
+
 Form
 Art. 115.
-
 1
-
 Der Sachverständige erstattet ein schriftliches Gutachten, soweit nicht der
 Richter die mündliche Aussage für genügend hält.
-2
-Der Richter kann auf Antrag einer Partei oder von Amtes wegen ergänzende
+2 Der Richter kann auf Antrag einer Partei oder von Amtes wegen ergänzende
 Fragen stellen.
 3 Ist das Gutachten ungenügend, so bestellt der Richter einen neuen
 Sachverständigen.
-
 Sonderfälle
 a) sachverständiger Zeuge
 Art. 116.
@@ -947,7 +952,8 @@ Stützt sich ein Entscheid auf im Gericht vertretenen besonderen
 Sachverstand, so wird angegeben, wie die sachverständige Betrachtung zur
 Feststellung einer Tatsache oder zur Würdigung eines Sachverhalts geführt
 hat.
-2 Über entscheidtragende Äusserungen eines sachverständigen Richters der
+2
+Über entscheidtragende Äusserungen eines sachverständigen Richters der
 einzigen kantonalen oder der Berufungsinstanz wird ein Protokoll
 aufgenommen, zu dem die Parteien Stellung nehmen können.
 c) Privatgutachten
@@ -961,7 +967,7 @@ Art. 119.
 Ein von den Parteien zur Feststellung von Tatsachen vereinbartes
 Schiedsgutachten ist für den Richter verbindlich, vorausgesetzt, dass:
 a) die Parteien über das Rechtsverhältnis frei verfügen können;
-b) der Gutachter als Richter nicht hätte in den Ausstand 102 treten müssen;
+b) der Gutachter als Richter nicht hätte in den Ausstand 100 treten müssen;
 e) das Gutachten ordnungsgemäss, insbesondere ohne Bevorzugung einer
 Partei erstellt wurde;
 d) das Gutachten nicht offensichtlich unrichtig ist.
@@ -975,14 +981,15 @@ besseren Verständnis des Sachverhalts.
 Befragte Personen
 Art. 121.
 1
-Gesetzliche Vertreter 103, Gesellschafter 104 und Organe 105 einer Partei
-sowie Gemeinschuldner106 und Konkursverwalter 107 werden als Partei
+Gesetzliche Vertreter 101, Gesellschafter 102 und Organe 103 einer Partei
+sowie Gemeinschuldner104 und Konkursverwalter 105 werden als Partei
 befragt.
-2 Gesetzlich Vertretene können befragt werden, wenn sie urteilsfähig 108 sind.
+2
+Gesetzlich Vertretene können befragt werden, wenn sie urteilsfähig 106 sind.
 Durchführung
 Art. 122.
 1 Der Richter ermahnt die Partei vor der Befragung zur Wahrheit und macht
-auf die Straffolgen einer falschen Aussage109 aufmerksam.
+auf die Straffolgen einer falschen Aussage107 aufmerksam.
 2 Könnte die Partei als Drittperson die Aussage verweigern, so kann sie mit
 ihrem Einverständnis unter Strafdrohung befragt werden.
 
@@ -992,6 +999,7 @@ a) Parteien
 Grundsatz
 Art. 123.
 1 Der Richter kann die Partei verpflichten, eine Urkunde herauszugeben, eine
+
 Schriftprobe zur Überprüfung der Echtheit einer Urkunde abzugeben, einen
 Augenschein oder die Untersuchung Sachverständiger an Person und
 Eigentum zu dulden oder eine Parteiaussage zu machen.
@@ -1018,21 +1026,24 @@ und Eigentum zu dulden, wenn der Richter es anordnet.
 wenn besondere Umstände es erfordern.
 Recht zur Verweigerung
 a) jeder Mitwirkung
-Art. 126.
+Art. 126.108
 1 Die Mitwirkung können verweigern:
 a) Verwandte und Verschwägerte einer Partei in gerader Linie, voll- und
-halbbürtige Geschwister, Schwäger und Schwägerinnen110;
-b) Ehegatte und Verlobter111 einer Partei;
-c) geschiedener Ehegatte einer Partei für Tatsachen, die vor der Scheidung
-eingetreten sind;
-d) Stiefeltern112 und Stiefkinder sowie Pflegeeltern 113, Pflegekinder und
-Pflegegeschwister einer Partei;
+halbbürtige Geschwister, Schwäger und Schwägerinnen109;
+b) Ehegatte, Verlobter110 und eingetragener Partner 111 einer Partei;
+c) geschiedener Ehegatte oder früherer eingetragener Partner einer Partei für
+Tatsachen, die vor der Scheidung oder der Auflösung der eingetragenen
+Partnerschaft eingetreten sind;
+d) Stiefeltern112 und Stiefkinder, der eingetragene Partner eines Elternteils
+oder die Kinder des eingetragenen Partners sowie Pflegeeltern113,
+Pflegekinder und Pflegegeschwister einer Partei;
 e) Vormund und Beistand114 einer Partei.
-2 In familienrechtlichen Sachen können Kinder, Eltern und Grosseltern einer
-Partei die Mitwirkung verweigern.
+2 In familienrechtlichen Sachen und bei eingetragener Partnerschaft können
+Kinder, Eltern und Grosseltern einer Partei die Mitwirkung verweigern.
 b) für bestimmte Tatsachen
 Art. 127.
-1 Die Mitwirkung können verweigern:
+1
+Die Mitwirkung können verweigern:
 a) jedermann zur Feststellung von Tatsachen, die ihn oder ihm nach Art. 126
 dieses Gesetzes nahestehende Personen der Gefahr einer strafrechtlichen
 Verfolgung, einer schweren Beeinträchtigung der Ehre oder einem
@@ -1052,26 +1063,27 @@ c) Schutz
 Art. 128.
 1 Aus berechtigter Verweigerung der Mitwirkung kann nicht auf zu
 beweisende Tatsachen geschlossen werden.
-2 Aussagen, die ohne Kenntnis des Verweigerungsrechts gemacht und nach
+2
+Aussagen, die ohne Kenntnis des Verweigerungsrechts gemacht und nach
 Kenntnisnahme nicht bestätigt wurden, können nicht berücksichtigt werden.
 Verpflichtung zur Mitwirkung
 Art. 129.
-1
-Lehnt der Betroffene die Mitwirkung ab, so kann der Richter ihn durch
+
+1 Lehnt der Betroffene die Mitwirkung ab, so kann der Richter ihn durch
+
 begründeten Beweisbeschluss verpflichten.
+
 Verfahren bei Ungehorsam
 Art. 130.
-1 Wer auf Vorladung unentschuldigt ausbleibt, kann polizeilich 117 vorgeführt
+1
+Wer auf Vorladung unentschuldigt ausbleibt, kann polizeilich 117 vorgeführt
 werden. Vorbehalten bleibt die Ordnungsbusse118.
 2 Wer die vorgeschriebene Mitwirkung verweigert, wird vom Richter unter
-
 Androhung der Ungehorsamsstrafe nach Art. 292 des Schweizerischen
 Strafgesetzbuches119 zur Mitwirkung aufgefordert.
-
 Entschädigung
 Art. 131.
-1
-Dritte werden im Rahmen der Entschädigungsordnung 120 angemessen
+1 Dritte werden im Rahmen der Entschädigungsordnung 120 angemessen
 entschädigt.
 c) Behörden und Beamte
 
@@ -1099,21 +1111,22 @@ a) vor dem Vermittler
 
 Anwendung
 a) Grundsatz
-Art. 134.
+Art. 134.124
 1 Das Anhängigmachen der Klage setzt einen Versöhnungsversuch vor dem
 Vermittler voraus, wenn dieses Gesetz keine Ausnahme vorsieht.
-2 Die Widerklage wird vor dem Vermittler erhoben, wenn ein
+2
+Die Widerklage wird vor dem Vermittler erhoben, wenn ein
 Versöhnungsversuch stattfindet.
 b) Ausschluss
 Art. 135.
 1 Der Versöhnungsversuch entfällt:
-a)124 in Streitigkeiten, die in die Zuständigkeit des Arbeitsgerichtes fallen;
-b) bei Klagen auf Anfechtung der Vaterschaftsvermutung 125 oder der
-Kindesanerkennung126:
-127
+a)125 in Streitigkeiten, die in die Zuständigkeit des Arbeitsgerichtes fallen;
+b) bei Klagen auf Anfechtung der Vaterschaftsvermutung 126 oder der
+Kindesanerkennung127:
+128
 c)
-d)128 bei Begehren im summarischen oder beschleunigten Verfahren;
-e)129 im Verfahren der Grundbuchbereinigung130.
+d)129 bei Begehren im summarischen oder beschleunigten Verfahren;
+e)130 im Verfahren der Grundbuchbereinigung131.
 c) Freiwilligkeit
 Art. 136.
 1 Die Klage kann beim Vermittler oder unmittelbar beim Richter erhoben
@@ -1121,8 +1134,9 @@ werden, wenn:
 a) der Streitwert Fr. 30 000.- übersteigt;
 b) das Kantons- oder das Handelsgericht zuständig ist;
 c) die Klage auf Aufhebung oder Änderung einer behördlichen Verfügung
-gerichtet ist131 oder von einer Behörde erhoben wird.
+gerichtet ist132 oder von einer Behörde erhoben wird.
 Vermittlungsbegehren
+
 a) Einreichung
 Art. 137.
 1 Im Vermittlungsbegehren werden die Parteien und der Gegenstand der
@@ -1131,24 +1145,25 @@ Klage genannt.
 gegeben werden.
 b) Wirkung
 Art. 138.
-
-1 Die Klage gilt mit dem Vermittlungsbegehren als erhoben.
-
+1
+Die Klage gilt mit dem Vermittlungsbegehren als erhoben.
 Zuständigkeit
 Art. 139.
 1 Hält sich der Vermittler für unzuständig, so teilt er dies dem Kläger mit.
-2 Beharrt der Kläger auf dem Vermittlungsbegehren, so führt der Vermittler
+2
+Beharrt der Kläger auf dem Vermittlungsbegehren, so führt der Vermittler
 das Verfahren durch, wenn die Unzuständigkeit nicht offensichtlich ist.
 Vorladung
 Art. 140.
 1 Der Vermittler lädt die Parteien unverzüglich zum Vermittlungsvorstand
-vor.132 Dieser soll innert zwanzig Tagen stattfinden.
+vor.133 Dieser soll innert zwanzig Tagen stattfinden.
 Vermittlungsvorstand
 a) persönliche Anwesenheit der Parteien
-Art. 141.
+Art. 141.134, 135
 1 Die Partei führt die Sache selber.
 2 Sie kann einen Vertreter abordnen, wenn:
-a) sie nicht im Gerichtskreis 133 wohnt. Ehestreitigkeiten sind ausgenommen;
+a) sie nicht im Gerichtskreis 136 wohnt. Ehestreitigkeiten und Streitigkeiten
+betreffend eingetragene Partnerschaft137 sind ausgenommen;
 b) sie das siebzigste Altersjahr zurückgelegt hat;
 c) sie durch Krankheit oder aus einem anderen wichtigen Grund verhindert
 ist;
@@ -1164,7 +1179,8 @@ Vermittler rechtzeitig mit, damit diese entsprechende Vorkehren treffen kann.
 Verschiebung des Vermittlungsvorstandes.
 c) Versöhnungsversuch
 Art. 143.
-1 Der Vermittler prüft die Begehren der Parteien und dringt bei Unklarheit auf
+1
+Der Vermittler prüft die Begehren der Parteien und dringt bei Unklarheit auf
 eine Klärung.
 2 Er sucht die Parteien davon abzuhalten, auf offensichtlich unbegründeten
 Begehren zu beharren oder begründete Begehren zu bestreiten.
@@ -1173,8 +1189,7 @@ d) Urteilsvorschlag
 Art. 144.
 1 Der Vermittler unterbreitet den Parteien einen Urteilsvorschlag, wenn der
 Fall geeignet erscheint und der Streitwert Fr. 5000.- nicht übersteigt.
-2
-Der angenommene Urteilsvorschlag kommt einem rechtskräftigen Urteil
+2 Der angenommene Urteilsvorschlag kommt einem rechtskräftigen Urteil
 gleich.
 e) Ausschluss von Beweisen
 Art. 145.
@@ -1185,10 +1200,14 @@ Besichtigung vornehmen.
 Betracht fällt und das Verfahren nicht erheblich verzögert wird.
 f) Ausbleiben von Parteien
 Art. 146.
-1 Bleibt der Kläger unentschuldigt aus, 134 so gilt das Vermittlungsbegehren
+1
+Bleibt der Kläger unentschuldigt aus, 138 so gilt das Vermittlungsbegehren
 als zurückgezogen.
-2 Bleibt der Beklagte unentschuldigt aus, 135 so hört der Vermittler den Kläger
+
+2 Bleibt der Beklagte unentschuldigt aus, 139 so hört der Vermittler den Kläger
+
 an und erstellt das Vermittlungsprotokoll.
+
 Vermittlungsprotokoll
 a) Inhalt
 Art. 147.
@@ -1196,7 +1215,6 @@ Art. 147.
 a) die Daten der Einreichung des Vermittlungsbegehrens und der Abhaltung
 des Vermittlungsvorstandes;
 b) Namen, Wohnort und genaue Bezeichnung der Parteien sowie der
-
 Vertreter;
 c) die Rechtsbegehren der Klage und der Widerklage;
 d) die Angaben der Parteien über den Streitwert;
@@ -1216,7 +1234,6 @@ können tatsächliche Zugeständnisse festgehalten werden.
 3
 Eine Vereinbarung der Parteien über die Anrufung eines anderen als des
 zuständigen Gerichtes wird in das Protokoll aufgenommen.
-
 b) Offenhaltung
 Art. 148.
 1 Mit Zustimmung der Parteien kann der Vermittler während längstens eines
@@ -1235,8 +1252,7 @@ Urteilsvorschlag dahin. Der Vermittler ergänzt das Vermittlungsprotokoll
 durch die Frist zum Anhängigmachen der Streitsache beim Richter.
 d) Leitschein
 Art. 150.
-1
-Bleibt eine Streitsache unvermittelt, so gilt das Vermittlungsprotokoll als
+1 Bleibt eine Streitsache unvermittelt, so gilt das Vermittlungsprotokoll als
 Leitschein für die Einreichung der Klage beim Richter.
 2
 Wird die Klage dem Richter nicht innert zweier Monate nach dem
@@ -1251,29 +1267,27 @@ b) vor der Schlichtungsstelle
 Anwendung
 Art. 151.
 1 Das Anhängigmachen einer Klage aus Miete oder Pacht unbeweglicher
-Sachen136 setzt die Anrufung der Schlichtungsstelle voraus.
+Sachen140 setzt die Anrufung der Schlichtungsstelle voraus.
 Vorverfahren
-Art. 152.137
+Art. 152.141
 1 Nach Anrufung der Schlichtungsstelle versucht der Präsident unverzüglich
 eine Verständigung herbeizuführen.
 Verfahren
-Art. 153.138
+Art. 153.142
 1 Misslingt der Verständigungsversuch oder erscheint er von vornherein
+
 aussichtslos, so lädt der Präsident die Parteien vor die Schlichtungsstelle vor.
 2 Die Vorschriften über das Verfahren vor dem Vermittler werden
 sachgemäss angewendet, soweit das Bundesrecht nichts anderes bestimmt.
-3
-Entscheidet die Schlichtungsstelle, so erhebt sie die erforderlichen Beweise.
+3 Entscheidet die Schlichtungsstelle, so erhebt sie die erforderlichen Beweise.
 
 2. Verfahren zur Abgrenzung der Zuständigkeit des Handelsgerichtes
 Anrufung des Kassationsgerichtes
 Art. 154.
 1 Ist zu Beginn oder während eines Prozesses zweifelhaft oder umstritten, ob
-
 das Handelsgericht oder ein anderes Gericht zuständig sei, so kann eine Partei
 oder das Gericht, bei dem die Klage anhängig ist, durch schriftliche Eingabe
 das Kassationsgericht anrufen.
-
 Verfahren
 Art. 155.
 1 Das Kassationsgericht entscheidet, nachdem es den Parteien und den
@@ -1284,38 +1298,39 @@ a) Rechtshängigkeit
 
 Klage und Widerklage
 Art. 156.
-1
-Der Kläger macht die Streitsache durch Einreichung der Klage beim Gericht
+1 Der Kläger macht die Streitsache durch Einreichung der Klage beim Gericht
 anhängig.
-2 Im ordentlichen Prozess gilt nur die vollständige Klageschrift als Klage.
-3
-Der Beklagte macht die Widerklage mit der Klageantwort anhängig.
+2
+Im ordentlichen Prozess gilt nur die vollständige Klageschrift als Klage.
+3 Der Beklagte macht die Widerklage mit der Klageantwort anhängig.
 Leitschein
 Art. 157.
-1 Der Leitschein des Vermittlers oder der Schlichtungsstelle wird mit der
+1
+Der Leitschein des Vermittlers oder der Schlichtungsstelle wird mit der
 Klage oder innert der von der Gerichtskanzlei angesetzten Nachfrist
 eingereicht. Andernfalls gilt die Klage als nicht eingereicht.
 2 Weist der Leitschein Mängel auf, so kann ihn der Gerichtspräsident zur
 Änderung oder Ergänzung an den Vermittler oder an die Schlichtungsstelle
 zurückweisen.
 b) ordentlicher Prozess vor Kreisgericht, Kantonsgericht und
-Handelsgericht139
+Handelsgericht143
 
 Anwendungsbereich
-Art. 158.140
+Art. 158.144
 1 Die Vorschriften über den ordentlichen Prozess gelten vor:
 a) Kreisgericht, wenn nicht der Instruktionsprozess angewendet wird;
 b) Kantonsgericht als erster Instanz;
 c) Handelsgericht.
-Schriftenwechsel141
+Schriftenwechsel145
 a) Zweck
 Art. 159.
 1 Die Parteien bringen im Schriftenwechsel Begehren, Tatsachen und
 Beweisanträge vor.
-2 Sie sollen auf die Rechtssätze hinweisen, die sie für anwendbar halten. ... 142
+2 Sie sollen auf die Rechtssätze hinweisen, die sie für anwendbar halten. ... 146
 b) Umfang
 Art. 160.
-1 Dem Kläger stehen die Klageschrift und nach der Klageantwort die Replik,
+1
+Dem Kläger stehen die Klageschrift und nach der Klageantwort die Replik,
 dem Beklagten die Antwort und nach der Replik die Duplik zu. Reicht der
 Kläger keine Replik ein, so entfällt die Duplik.
 2 Der Schriftenwechsel zur Widerklage beginnt mit der Klageantwort und
@@ -1329,17 +1344,18 @@ c) Rechtsbegehren und Verfahrensanträge des Klägers;
 d) die Angabe des Streitwertes;
 e) die knapp und klar gefasste Darstellung des Sachverhaltes;
 f) die genaue Angabe der Beweismittel für die einzelnen Tatsachen unter
+
 Hinweis auf die Beilagen;
 g) den Hinweis auf die anwendbaren Rechtssätze;
 h) das Verzeichnis der Beilagen;
 i) Datum und Unterschrift des Klägers oder des Vertreters.
-2
-Der Klageschrift werden die Urkunden beigelegt, auf die sich der Kläger
+2 Der Klageschrift werden die Urkunden beigelegt, auf die sich der Kläger
 beruft und über die er verfügt.
+
 d) Klageantwort
 Art. 162.
-1 Die Klageantwort enthält:
-
+1
+Die Klageantwort enthält:
 a) prozesshindernde Einreden;
 b) Rechtsbegehren und Verfahrensanträge zur Klage;
 c) die Antwort auf die Ausführungen der Klageschrift;
@@ -1350,7 +1366,6 @@ g) Datum und Unterschrift des Beklagten oder des Vertreters.
 2 Der Klageantwort werden die Urkunden beigelegt, auf die sich der Beklagte
 beruft und über die er verfügt.
 3 Für die Widerklage gelten die Vorschriften über die Klageschrift.
-
 e) Vollständigkeit
 Art. 163.
 1
@@ -1366,14 +1381,13 @@ trotz zumutbarer Sorgfalt nicht früher vorgebracht werden konnten;
 b) das rechtliche Gehör es erfordert.
 2 Das Gesuch um Zulassung ist innert zehn Tagen, nachdem der Gesuchsteller
 vom Grund Kenntnis erhalten hat, einzureichen.
-3
-Die nachträgliche Eingabe wird ohne weiteres zugelassen, wenn die
+3 Die nachträgliche Eingabe wird ohne weiteres zugelassen, wenn die
 Gegenpartei ausdrücklich zustimmt.
-Vorkehren des Gerichtspräsidenten 143
+Vorkehren des Gerichtspräsidenten 147
 a) Leitung des Schriftenwechsels
 Art. 165.
 1 Der Gerichtspräsident stellt der Gegenpartei die Prozesseingaben zu, gibt
-Gelegenheit zur Akteneinsicht und setzt Frist144 für die folgende
+Gelegenheit zur Akteneinsicht und setzt Frist148 für die folgende
 Prozesseingabe.
 2 Ist die Eingabe mangelhaft oder wird die Frist nicht eingehalten, so setzt der
 Gerichtspräsident zur Behebung des Mangels oder zum Nachholen der
@@ -1396,58 +1410,56 @@ Art. 167.
 durchführen und weitere Richter und den Gerichtsschreiber zuziehen.
 2
 Die Verhandlung dient der Vereinfachung des Verfahrens, dem Versuch
-einer Verständigung145 oder der Vorbereitung der Hauptverhandlung,
+einer Verständigung oder der Vorbereitung der Hauptverhandlung,
 namentlich durch Einigung über Beweiserhebungen.
-3
-Der Gerichtspräsident kann die Parteien zur Klarstellung ihrer Vorbringen
+3 Der Gerichtspräsident kann die Parteien zur Klarstellung ihrer Vorbringen
 befragen, einen Augenschein durchführen und mit deren Zustimmung weitere
+
 Beweise erheben.
-Hauptverhandlung146
+
+Hauptverhandlung149
 a) Vorladung
 Art. 168.
-1 Der Gerichtspräsident gibt den Parteien mit der Vorladung 147 zur
+1 Der Gerichtspräsident gibt den Parteien mit der Vorladung 150 zur
 Hauptverhandlung die Zusammensetzung des Gerichtes bekannt.
-2
-Er teilt ihnen eine Änderung der Zusammensetzung unverzüglich mit. 148
+2 Er teilt ihnen eine Änderung der Zusammensetzung unverzüglich mit. 151
 b) Eröffnung
-
 Art. 169.
 1 Der Gerichtspräsident hält zu Beginn der Hauptverhandlung fest:
 a) wer als Richter, Partei oder Vertreter anwesend ist;
 b) die Rechtsbegehren;
 c) die besonderen Vorkehren zur Vorbereitung der Hauptverhandlung.
-2 Der Gerichtspräsident gibt den Verhandlungsablauf bekannt. Auf Einspruch
+2
+Der Gerichtspräsident gibt den Verhandlungsablauf bekannt. Auf Einspruch
 einer Partei entscheidet das Gericht.
 c) Vorfragen
 Art. 170.
-1
-Ausstandsbegehren 149, prozesshindernde Einreden 150, Anträge auf
-vorläufige Einstellung des Prozesses oder auf Verschiebung der Verhandlung
-sowie Anträge betreffend Teilentscheide werden spätestens zu Beginn der
+1 Ausstandsbegehren 152, prozesshindernde Einreden, Anträge auf vorläufige
+Einstellung des Prozesses oder auf Verschiebung der Verhandlung sowie
+Anträge betreffend Teilentscheide werden spätestens zu Beginn der
 Verhandlung vorgebracht und gesondert behandelt.
 d) Parteivorträge
 Art. 171.
 1 Im ersten Vortrag begründet der Kläger, im zweiten der Beklagte seine
 Anträge. Es folgen Replik und Duplik.
 2 Verzichtet der Kläger auf die Replik, so entfällt die Duplik.
-3 Die Vorträge zur Widerklage beginnen mit der Antwort auf die Klage.
+3
+Die Vorträge zur Widerklage beginnen mit der Antwort auf die Klage.
 e) Beweiserhebung
 Art. 172.
 1 Nach den Parteivorträgen fasst das Gericht den Beweisbeschluss und führt
 ihn unverzüglich aus, wenn die Voraussetzungen erfüllt sind.
 2 Mit Zustimmung der Parteien kann das Gericht schon vor den
 Parteivorträgen Beweis erheben.
-3
-Über Beweise, die nicht an der Hauptverhandlung erhoben werden können,
+3 Über Beweise, die nicht an der Hauptverhandlung erhoben werden können,
 stellt das Gericht einen schriftlichen Beweisbeschluss zu.
 f) Ausbleiben von Parteien
 Art. 173.
-1 Erscheint eine Partei unentschuldigt nicht zur Hauptverhandlung, 151 so setzt
+1 Erscheint eine Partei unentschuldigt nicht zur Hauptverhandlung, 153 so setzt
 der Gerichtspräsident einen zweiten Verhandlungstermin an.
 2 Bleibt der Kläger zum zweiten Mal unentschuldigt aus, so wird die Klage
 abgeschrieben.
-3
-Hat sich der Beklagte nicht am Schriftenwechsel beteiligt, so wird
+3 Hat sich der Beklagte nicht am Schriftenwechsel beteiligt, so wird
 seinetwegen kein zweiter Verhandlungstermin angesetzt.
 g) Verzicht
 Art. 174.
@@ -1463,29 +1475,28 @@ würdigen können. In der Regel steht ihnen je ein Vortrag zu.
 teilzunehmen. Sie können anstelle eines Parteivortrages eine schriftliche
 Eingabe einreichen.
 c) einfacher Prozess vor Kreisgerichtspräsident, Kreisgericht und
-Arbeitsgericht152
+Arbeitsgericht154
 
 Anwendungsbereich
-Art. 176.153
-1
-Die Vorschriften über den einfachen Prozess gelten vor:
+Art. 176.155
+1 Die Vorschriften über den einfachen Prozess gelten vor:
 a) Kreisgerichtspräsident, wenn nicht das summarische Verfahren
+
 angewendet wird;
 b) Kreisgericht, wenn das Bundesrecht ein einfaches oder ein rasches
 Verfahren vorschreibt sowie im Verfahren der Grundbuchbereinigung;
 c) Arbeitsgericht.
+
 Verhältnis zum ordentlichen Prozess
 Art. 177.
 1
 Die Vorschriften über den ordentlichen Prozess werden sachgemäss
 angewendet, wenn nichts anderes bestimmt ist.
 2 Vor Arbeitsgericht können für Klage und Klageantwort vom Kantonsgericht
-
 festgelegte Formulare verwendet werden.
-
 Klage
 Art. 178.
-1 Der Kläger reicht dem Gerichtspräsidenten 154 die Klage schriftlich 155 ein
+1 Der Kläger reicht dem Gerichtspräsidenten 156 die Klage schriftlich 157 ein
 oder gibt sie ihm oder dem Gerichtsschreiber zu Protokoll.
 2
 Die Klage enthält:
@@ -1495,12 +1506,12 @@ c) eine kurze Schilderung des Sachverhaltes und die Angabe der
 Beweismittel. Die Urkunden, auf die sich der Kläger beruft und über die er
 verfügt, werden beigelegt.
 3 Eine mangelhafte Klage kann an der Verhandlung ergänzt werden. Der
-Gerichtspräsident kann dem Kläger vor der Verhandlung Frist 156 zur
+Gerichtspräsident kann dem Kläger vor der Verhandlung Frist 158 zur
 Ergänzung setzen.
 Klageantwort
 Art. 179.
-1 Der Gerichtspräsident157 gibt dem Beklagten von der Klage Kenntnis und
-fordert ihn auf, innert Frist158 die Klageantwort einzureichen 159 oder zu
+1 Der Gerichtspräsident159 gibt dem Beklagten von der Klage Kenntnis und
+fordert ihn auf, innert Frist160 die Klageantwort einzureichen 161 oder zu
 Protokoll zu geben.
 2 Die Antwort enthält:
 a) prozesshindernde Einreden;
@@ -1511,16 +1522,16 @@ er verfügt, werden beigelegt.
 3
 Eine mangelhafte Antwort kann an der Verhandlung ergänzt werden. Der
 Gerichtspräsident kann dem Beklagten vor der Verhandlung eine zusätzliche
-Frist160 zur Einreichung der fehlenden oder zur Ergänzung der mangelhaften
+Frist162 zur Einreichung der fehlenden oder zur Ergänzung der mangelhaften
 Antwort setzen.
 Weiterer Schriftenwechsel
 Art. 180.
-1 Der Gerichtspräsident161 gibt dem Kläger von der Klageantwort Kenntnis.
+1 Der Gerichtspräsident163 gibt dem Kläger von der Klageantwort Kenntnis.
 Im Fall der Widerklage fordert er den Kläger zur Antwort auf. Er kann
 ausnahmsweise einen weiteren Schriftenwechsel anordnen.
 Verhandlung
 a) persönliche Anwesenheit
-Art. 181.162
+Art. 181.164
 1
 Die Parteien erscheinen persönlich vor:
 a) Arbeitsgericht;
@@ -1534,102 +1545,109 @@ Art. 182.
 c) Ausbleiben einer Partei
 Art. 183.
 1
-Bei Ausbleiben einer Partei 163 wird kein zweiter Verhandlungstermin
+Bei Ausbleiben einer Partei 165 wird kein zweiter Verhandlungstermin
 angesetzt, wenn:
-a) das Bundesrecht ein einfaches, ein rasches 164 oder ein beschleunigtes 165
+a) das Bundesrecht ein einfaches, ein rasches 166 oder ein beschleunigtes 167
 Verfahren vorschreibt;
 b) die Partei im Schlichtungsverfahren säumig war.
 d) Instruktionsprozess
 
 Anwendungsbereich
-Art. 184.166
-1 Die Vorschriften über den Instruktionsprozess gelten vor Kreisgericht in
-Streitigkeiten über den Personenstand sowie aus Ehe-, Verwandtschafts- und
-Vormundschaftsrecht.
+Art. 184.168
+1
+Die Vorschriften über den Instruktionsprozess gelten vor Kreisgericht in
+Streitigkeiten über den Personenstand, aus Ehe-, Verwandtschafts- und
+Vormundschaftsrecht sowie aus Partnerschaftsrecht169.
 Verhältnis zum ordentlichen Prozess
 a) Untersuchungsgrundsatz
 Art. 185.
-1
-Im Instruktionsprozess werden soweit notwendig von Amtes wegen die
-
+1 Im Instruktionsprozess werden soweit notwendig von Amtes wegen die
 Streitpunkte abgeklärt und der Sachverhalt festgestellt.
 2
 Widerklagen, Klageänderungen und neue Vorbringen sind bis zum
 Abschluss der letzten Verhandlung zulässig.
-3 Die Vorschriften über den ordentlichen Prozess gelten, soweit nichts
+3
+Die Vorschriften über den ordentlichen Prozess gelten, soweit nichts
 anderes bestimmt ist.
-
-b) güterrechtliche Auseinandersetzung 167
-Art. 186.168
-1 In der Auseinandersetzung über Ansprüche aus ehelichem Güterrecht kann
-der Gerichtspräsident169 von Amtes wegen oder auf Antrag einer Partei den
-Schriftenwechsel anordnen.
-2 Dem Richter bleibt vorbehalten, die Auseinandersetzung über Ansprüche
-aus ehelichem Güterrecht in einen getrennten Prozess zu verweisen, wenn
-nicht die Regelung der übrigen Nebenfolgen einer Ehestreitsache davon
-abhängt.
+b) güterrechtliche Auseinandersetzung
+Art. 186.170
+1
+In der Auseinandersetzung über Ansprüche aus ehelichem Güterrecht und
+Vermögensrecht nach Partnerschaftsgesetz171 kann der Gerichtspräsident von
+Amtes wegen oder auf Antrag einer Partei den Schriftenwechsel anordnen.
+2
+Dem Richter bleibt vorbehalten, die Auseinandersetzung über Ansprüche
+aus ehelichem Güterrecht und Vermögensrecht nach Partnerschaftsgesetz in
+einen getrennten Prozess zu verweisen, wenn nicht die Regelung der übrigen
+Nebenfolgen einer Ehestreitsache oder einer Streitsache betreffend
+eingetragene Partnerschaft davon abhängt.
 Klage
 Art. 187.
 1
 Im Instruktionsprozess ist keine Klageschrift notwendig. Die Klage kann
-dem Gerichtspräsidenten170 oder dem Gerichtsschreiber zu Protokoll gegeben
+dem Gerichtspräsidenten172 oder dem Gerichtsschreiber zu Protokoll gegeben
 werden.
 2
 Die erforderlichen Zivilstandsurkunden werden beigelegt.
 Verfahren vor dem Instruktionsrichter
 a) Zweck
 Art. 188.
-1 Das Verfahren vor dem Instruktionsrichter ersetzt den Schriftenwechsel und
+1
+Das Verfahren vor dem Instruktionsrichter ersetzt den Schriftenwechsel und
 dient der Beweiserhebung.
 b) Zuständigkeit
-Art. 189.171
-1 Instruktionsrichter ist der Präsident 172 oder das von ihm bezeichnete
+Art. 189.173
+1
+Instruktionsrichter ist der Präsident 174 oder das von ihm bezeichnete
 Mitglied des Gerichtes.
-2
-Vorbehalten bleibt die Zuständigkeit des Familienrichters. 173
+2 Vorbehalten bleibt die Zuständigkeit des Familienrichters. 175
 c) Abklären der Vorbringen
 Art. 190.
 1
-Der Instruktionsrichter klärt durch Befragen der Parteien die Vorbringen 174
+Der Instruktionsrichter klärt durch Befragen der Parteien die Vorbringen 176
 ab.
-2 Er gibt den Parteien die gegenseitigen Behauptungen bekannt.
+2
+Er gibt den Parteien die gegenseitigen Behauptungen bekannt.
 d) Beweiserhebung
-Art. 191.
-1
-Der Instruktionsrichter erhebt auf Antrag oder von Amtes wegen Beweis. 175
-2 In Vormundschaftssachen und in Ehestreitigkeiten, ausgenommen die
-güterrechtliche Auseinandersetzung, haben die Parteien bei den
-Beweiserhebungen keinen Anspruch auf Anwesenheit. Dieser steht ihnen zu,
-wenn eine Beweiserhebung vor Gericht nicht oder nur mit grossen
-Schwierigkeiten wiederholt werden kann.
+Art. 191.177
+1 Der Instruktionsrichter erhebt auf Antrag oder von Amtes wegen Beweis.
+2
+In Vormundschaftssachen, Ehestreitigkeiten und Streitigkeiten betreffend
+eingetragene Partnerschaft178, ausgenommen die Auseinandersetzung aus
+ehelichem Güterrecht oder Vermögensrecht nach Partnerschaftsgesetz, haben
+die Parteien bei den Beweiserhebungen keinen Anspruch auf Anwesenheit.
+Dieser steht ihnen zu, wenn eine Beweiserhebung vor Gericht nicht oder nur
+mit grossen Schwierigkeiten wiederholt werden kann.
 e) Beweisbeschluss
 Art. 192.
 1
 Lehnt ein Dritter die Mitwirkung ab oder ist die zwangsweise Begutachtung
 einer Partei zu verfügen, so entscheidet das Gericht, in dringlichen Fällen der
-Präsident176.
+Präsident179.
 f) Abschluss
 Art. 193.
+
 1
+
 Hält der Instruktionsrichter die Streitsache für spruchreif, so setzt er den
 Parteien Frist zur Akteneinsicht und zu Ergänzungsbegehren.
-2 Er beschliesst nach Anhören der Parteien über ergänzende
+2
+Er beschliesst nach Anhören der Parteien über ergänzende
 Beweiserhebungen.
+
 Hauptverhandlung
 a) Beweiserhebung
 Art. 194.
 1
 Das Gericht kann Beweiserhebungen wiederholen und ergänzende
 Beweiserhebungen durchführen oder anordnen.
-2
-Dem Antrag auf Wiederholung einer Befragung oder eines Augenscheins
+2 Dem Antrag auf Wiederholung einer Befragung oder eines Augenscheins
 wird entsprochen, wenn dieser Beweiserhebung für die Feststellung einer
 bestrittenen erheblichen Tatsache wesentliche Bedeutung zukommt.
-
 b) Anwesenheit der Parteien
-Art. 195.177
-1
-Die Parteien erscheinen im Ehescheidungs- oder Ehetrennungsprozess
+Art. 195.180
+1 Die Parteien erscheinen im Ehescheidungs- oder Ehetrennungsprozess und
+im Prozess betreffend Auflösung der eingetragenen Partnerschaft181
 persönlich an der Hauptverhandlung, wenn der Gerichtspräsident sie nicht
 davon befreit.
 
@@ -1647,46 +1665,52 @@ c) vorsorgliche Massnahmen;
 d) vorsorgliche Beweiserhebung;
 e) nichtstreitige Gerichtsbarkeit.
 Rascher Rechtsschutz
-Art. 197.
-1 Der Richter gewährt raschen Rechtsschutz:
+Art. 197.182
+1
+Der Richter gewährt raschen Rechtsschutz:
 a) für die schnelle Handhabung klaren Rechts und über den
-Besitzesschutz178, wenn der Sachverhalt nicht streitig oder sofort
+Besitzesschutz183, wenn der Sachverhalt nicht streitig oder sofort
 feststellbar ist. Der Prozess vor dem ordentlichen Richter bleibt
 vorbehalten;
-b) wo gesetzliche Vorschriften 179 zur Wahrung von Rechten ausserhalb eines
+b) wo gesetzliche Vorschriften zur Wahrung von Rechten ausserhalb eines
 Prozesses die Anordnung einer Frist, einer Hinterlegung oder einer
 Sicherstellung oder eine andere Anordnung erfordern;
-c) als Eheschutzrichter 180;
-d) für die Ausweisung eines Mieters oder Pächters 181;
-e)182 als Rechtsöffnungs-, Konkurs-, Arrest- 183 oder Nachlassrichter;
-f)184 für die Bewilligung des nachträglichen Rechtsvorschlages, des
+c) als Eheschutzrichter;
+cbis) zum Schutz der eingetragenen Partner 184;
+d) für die Ausweisung eines Mieters oder Pächters;
+e) als Rechtsöffnungs-, Konkurs-, Arrest- oder Nachlassrichter;
+f) für die Bewilligung des nachträglichen Rechtsvorschlages, des
 Rechtsvorschlages bei Bestreitung neuen Vermögens und in der
 Wechselbetreibung sowie für die Aufhebung oder die Einstellung der
-Betreibung 185.
+Betreibung.
 Vorsorgliche Massnahmen
-Art. 198.
-1 Der Richter verfügt vorsorgliche Massnahmen, wenn:
+Art. 198.185
+1
+Der Richter verfügt vorsorgliche Massnahmen, wenn:
 a) glaubhaft gemacht wird, dass sie zur Abwehr eines drohenden, nicht leicht
 wiedergutzumachenden Nachteils, namentlich zur Erhaltung eines
-tatsächlichen Zustandes, vor Beginn oder während eines Prozesses
+tatsächlichen Zustands, vor Beginn oder während eines Prozesses
 notwendig sind;
-b) ein gesetzlicher Anspruch 186 besteht. Unter diese Bestimmung fallen
+b) ein gesetzlicher Anspruch besteht. Unter diese Bestimmung fallen
 insbesondere:
 1. vorsorgliche Massregeln nach Anhängigmachen der Ehescheidungs-, der
-Ehetrennungs- und der Unterhaltsklage;
+Ehetrennungs- und der Klage auf Auflösung der eingetragenen
+Partnerschaft186 sowie der Unterhaltsklage;
 2. die vorläufige Eintragung eines Bauhandwerkerpfandrechts.
 Vorsorgliche Beweiserhebung
 Art. 199.
 1
 Der Richter ordnet eine vorsorgliche Beweiserhebung an, wenn:
 a) glaubhaft gemacht wird, dass eine spätere Beweiserhebung wesentlich
+
 erschwert oder unmöglich wäre;
 b) ein gesetzlicher Anspruch 187 besteht.
-2
-Der anordnende Richter führt die vorsorgliche Beweiserhebung durch.
+2 Der anordnende Richter führt die vorsorgliche Beweiserhebung durch.
+
 Nichtstreitige Gerichtsbarkeit
 Art. 200.
-1 Steht einem Gesuchsteller kein Gesuchsgegner gegenüber, so entscheidet
+1
+Steht einem Gesuchsteller kein Gesuchsgegner gegenüber, so entscheidet
 der Richter im summarischen Verfahren, insbesondere über:
 a) die Verschollenerklärung;
 b) die Kraftloserklärung von Wertpapieren.
@@ -1694,18 +1718,16 @@ b) allgemeine Verfahrensvorschriften
 
 Verhältnis zu anderen Vorschriften
 Art. 201.
-1 Die Abschnitte dieses Gesetzes über Parteien, Prozessgrundsätze und
+1
+Die Abschnitte dieses Gesetzes über Parteien, Prozessgrundsätze und
 Beweis werden auf das summarische Verfahren sachgemäss angewendet,
-
 soweit nicht besondere Vorschriften bestehen.
-
 Begehren
 Art. 202.
 1
 Das Begehren wird dem Richter schriftlich 188 eingereicht. Es kann diesem
 oder dem Gerichtsschreiber zu Protokoll gegeben werden.
-2
-Das Begehren enthält eine kurze Darstellung der tatsächlichen Verhältnisse
+2 Das Begehren enthält eine kurze Darstellung der tatsächlichen Verhältnisse
 und die Beweisanträge. Die Urkunden, auf die sich der Gesuchsteller beruft
 und über die er verfügt, werden beigelegt.
 3 Der Richter handelt von Amtes wegen, wenn ihm das Gesetz eine
@@ -1719,19 +1741,16 @@ Anordnungen treffen, wenn der Verfahrenszweck es erfordert.
 Er kann sie jederzeit aufheben oder ändern.
 Anhören des Gesuchsgegners
 Art. 204.
-1
-Der Richter gibt dem Gesuchsgegner spätestens an der Verhandlung
+1 Der Richter gibt dem Gesuchsgegner spätestens an der Verhandlung
 Gelegenheit, zum Begehren Stellung zu nehmen, Beweisanträge zu stellen
 und Urkunden einzulegen.
 Beweise
 Art. 205.
-1
-Der Richter erhebt Beweis, soweit der Verfahrenszweck es erfordert und
+1 Der Richter erhebt Beweis, soweit der Verfahrenszweck es erfordert und
 zulässt.
 Verhandlung
 Art. 206.
-1
-Der Richter setzt in der Regel eine Verhandlung an.
+1 Der Richter setzt in der Regel eine Verhandlung an.
 2
 Er kann von der Verhandlung absehen, insbesondere wenn vorsorgliche
 Massnahmen zu verfügen sind oder wenn kein Gesuchsgegner vorhanden ist.
@@ -1745,8 +1764,7 @@ Art. 207.
 Der Entscheid wird kurz begründet.
 b) Inhalt
 Art. 208.
-1
-Der Entscheid kann insbesondere enthalten:
+1 Der Entscheid kann insbesondere enthalten:
 a) den Befehl zur Vornahme, Unterlassung oder Duldung bestimmter
 Handlungen unter Androhung von Busse als Strafe für Nichtbeachtung
 oder für jeden Tag der Nichtbeachtung;
@@ -1755,6 +1773,7 @@ Beschlagnahme von Gegenständen oder Sperrung öffentlicher Register;
 c) die Anordnung der Vornahme von Handlungen oder Massnahmen durch
 einen Dritten.
 Vollzug
+
 Art. 209.
 1 Ist Gefahr im Verzug, so kann der Richter den Entscheid ohne Rücksicht
 auf Rechtsmittel unverzüglich vollziehen lassen.
@@ -1763,18 +1782,18 @@ Vorbehalten bleibt eine gegenteilige Anordnung im Rechtsmittelverfahren.
 c) Sondervorschriften
 
 Familienrechtssachen
-Art. 210.
-1 In Ehe-, Verwandtschafts- und Vormundschaftssachen erscheinen die
-Parteien persönlich vor dem Richter, wenn dieser sie nicht davon befreit.
+Art. 210.190
+1
+In Ehe-, Verwandtschafts- und Vormundschaftssachen sowie bei
+eingetragener Partnerschaft191 erscheinen die Parteien persönlich vor dem
+Richter, wenn dieser sie nicht davon befreit.
 2
 Der Richter kann von Amtes wegen Beweis erheben.
 Arrest
 Art. 211.
-1
-Im Verfahren der Arrestbewilligung 190 wird der Schuldner nicht angehört.
-
+1 Im Verfahren der Arrestbewilligung 192 wird der Schuldner nicht angehört.
 Feststellung des neuen Vermögens
-Art. 211bis. 191
+Art. 211bis. 193
 1
 Der Richter hört den Dritten an, dessen Vermögenswerte gegebenenfalls für
 pfändbar erklärt werden können.
@@ -1800,7 +1819,8 @@ Art. 214.
 Der Entscheid über die vorsorgliche Massnahme kann jederzeit aufgehoben
 oder geändert werden, wenn er sich nachträglich als ungerechtfertigt erweist
 oder wenn sich die Umstände wesentlich geändert haben.
-2 Er bindet den Richter im Prozess nicht.
+2
+Er bindet den Richter im Prozess nicht.
 Nichtstreitige Gerichtsbarkeit
 a) Verfahren
 Art. 215.
@@ -1808,8 +1828,8 @@ Art. 215.
 Behörde an.
 2
 Er erhebt von Amtes wegen Beweis.
-3 Er erlässt vor der Verschollenerklärung 192 oder der Kraftloserklärung von
-Wertpapieren 193 die erforderlichen Aufrufe.194
+3 Er erlässt vor der Verschollenerklärung 194 oder der Kraftloserklärung von
+Wertpapieren 195 die erforderlichen Aufrufe.196
 b) beschränkte Rechtskraft
 Art. 216.
 1 Fehlerhafte Anordnungen, die in einem Verfahren ohne Gesuchsgegner
@@ -1821,38 +1841,39 @@ VIII. Rechtsmittel
 1. Rekurs an den Einzelrichter des Kantonsgerichtes
 Zulässigkeit
 a) Grundsatz
-Art. 217.195
-1
-Der Rekurs an den Einzelrichter des Kantonsgerichtes ist zulässig gegen:
+Art. 217.197
+1 Der Rekurs an den Einzelrichter des Kantonsgerichtes ist zulässig gegen:
 a) den Entscheid des Einzelrichters und des Familienrichters im
 summarischen Verfahren;
+
 b) den Beweisbeschluss über die Begutachtung einer Partei in einer Anstalt
 und über die Mitwirkungspflicht Dritter;
 c) Verfügungen und Entscheide des zuständigen Departementes, soweit es
-das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch196 vorsieht;
+das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch198 vorsieht;
 d) die Vollstreckungsverfügung des Kreisgerichtspräsidenten.
-b) Ausnahmen
-Art. 218.
-1 Der Rekurs ist ausgeschlossen gegen:
-a)197 den definitiven Rechtsöffnungsentscheid, es sei denn, dieser beruht auf
-einem ausländischen Entscheid198;
-bis
-a )199 den provisorischen Rechtsöffnungsentscheid, wenn der Streitwert Fr.
-20 000.- nicht übersteigt;
-b) die Festsetzung des Streitwertes;
-c)200 vorsorgliche Massnahmen im Ehescheidungs-, Ehetrennungs- und
-Unterhaltsprozess201.
 
+b) Ausnahmen
+Art. 218.199,200
+1 Der Rekurs ist ausgeschlossen gegen:
+a) den definitiven Rechtsöffnungsentscheid, es sei denn, dieser beruht auf
+einem ausländischen Entscheid201;
+bis
+a ) den provisorischen Rechtsöffnungsentscheid, wenn der Streitwert
+Fr. 20 000.- nicht übersteigt;
+b) die Festsetzung des Streitwertes;
+c) vorsorgliche Massnahmen im Ehescheidungs-, Ehetrennungs- und
+Unterhaltsprozess202 sowie im Prozess betreffend Auflösung der
+eingetragenen Partnerschaft203.
 Einreichung
 Art. 219.
 1 Der Rekurs wird dem Einzelrichter des Kantonsgerichtes innert zehn
-Tagen202 nach Zustellung203 des angefochtenen Entscheides schriftlich 204
+Tagen204 nach Zustellung205 des angefochtenen Entscheides schriftlich 206
 eingereicht.
 2 Die Rekurseingabe enthält insbesondere:
 a) die Bezeichnung des angefochtenen Entscheides sowie die
 Änderungsbegehren;
 b) die tatsächliche und die rechtliche Begründung der Anträge;
-c) neue Tatsachenbehauptungen und Beweisanträge. ...205
+c) neue Tatsachenbehauptungen und Beweisanträge. ...207
 3
 Der angefochtene Entscheid und die Urkunden, auf die sich der Rekurrent
 beruft und über die er verfügt, werden der Rekurseingabe beigefügt oder
@@ -1861,15 +1882,14 @@ Hemmung des Vollzugs
 Art. 220.
 1
 Der Rekurs hemmt den Vollzug des angefochtenen Entscheides im Umfang
-der Anfechtung, wenn nicht das Bundesrecht etwas anderes206 bestimmt oder
+der Anfechtung, wenn nicht das Bundesrecht etwas anderes bestimmt oder
 der erstinstanzliche Richter den unverzüglichen Vollzug angeordnet hat.
-2
-Der Einzelrichter des Kantonsgerichtes kann die Vollzugsanordnung des
+2 Der Einzelrichter des Kantonsgerichtes kann die Vollzugsanordnung des
 erstinstanzlichen Richters aufheben.
 Anhören der Beteiligten
 Art. 221.
 1 Der Einzelrichter des Kantonsgerichtes gibt den Beteiligten Gelegenheit,
-sich innert zehn Tagen207 zur Rekurseingabe zu äussern sowie Beweisanträge
+sich innert zehn Tagen208 zur Rekurseingabe zu äussern sowie Beweisanträge
 zu stellen und Urkunden einzulegen.
 2 Weitere Eingaben sind zulässig, wenn neue Behauptungen und
 Beweisanträge Beteiligter oder eine von der bisherigen abweichende
@@ -1890,20 +1910,24 @@ Vorschriften über das summarische Verfahren sachgemäss angewendet.
 2. Berufung an das Kantonsgericht
 Zulässigkeit
 a) Grundsatz
-Art. 224.208
+Art. 224.209
 1
 Die Berufung an das Kantonsgericht ist zulässig gegen Urteile,
 Erledigungsbeschlüsse und Teilentscheide:
 a) des Kreisgerichtspräsidenten als Einzelrichter im einfachen Prozess;
 b) des Arbeitsgerichtes;
 c) ...
+
 d) des Kreisgerichtes.
-2 Sie ist zulässig gegen den Entscheid des Familienrichters über die
-Ehescheidung oder Ehetrennung auf gemeinsames Begehren sowie gegen
-Verfügungen und Entscheide des zuständigen Departementes, soweit es das
-Einführungsgesetz zum Schweizerischen Zivilgesetzbuch209 vorsieht.
+Sie ist zulässig gegen den Entscheid des Familienrichters über die
+Ehescheidung oder Ehetrennung und die Auflösung der eingetragenen
+Partnerschaft210 auf gemeinsames Begehren sowie gegen Verfügungen und
+Entscheide des zuständigen Departementes, soweit es das Einführungsgesetz
+zum Schweizerischen Zivilgesetzbuch211 vorsieht.
+2
+
 b) Ausnahmen
-Art. 225.210
+Art. 225.212
 1
 Die Berufung an das Kantonsgericht ist ausgeschlossen, wenn der Streitwert
 weniger als Fr. 8000.- beträgt.
@@ -1914,12 +1938,11 @@ Art. 226.
 Die Berufung hemmt Rechtskraft und Vollzug des angefochtenen
 Entscheides im Umfang der Anfechtung.
 b) Neubeurteilung
-
 Art. 227.
-1
-Die Berufung bewirkt, dass die Streitsache in den angefochtenen Punkten
+1 Die Berufung bewirkt, dass die Streitsache in den angefochtenen Punkten
 neu beurteilt wird.
-2 Die Parteien können neue Tatsachenbehauptungen, Beweisanträge,
+2
+Die Parteien können neue Tatsachenbehauptungen, Beweisanträge,
 Bestreitungen und Einreden vorbringen und beantragen, dass
 Beweiserhebungen wiederholt werden.
 3
@@ -1935,24 +1958,24 @@ zumutbar gewesen wäre, nicht zugelassen.
 Berufungsschrift
 a) Frist
 Art. 229.
-1 Die Berufung wird dem Kantonsgericht innert dreissig Tagen 211 nach
-Eröffnung 212 des angefochtenen Entscheides schriftlich 213 eingereicht.
+1
+Die Berufung wird dem Kantonsgericht innert dreissig Tagen 213 nach
+Eröffnung 214 des angefochtenen Entscheides schriftlich 215 eingereicht.
 b) Inhalt
 Art. 230.
-1 Die Berufungsschrift enthält insbesondere:
+1
+Die Berufungsschrift enthält insbesondere:
 a) die Bezeichnung des angefochtenen Entscheides und die
 Änderungsbegehren;
 b) die tatsächliche und die rechtliche Begründung der Berufungsbegehren;
 c) neue Tatsachenbehauptungen und Anträge auf Durchführung oder
 Wiederholung von Beweiserhebungen.
-2
-Der angefochtene Entscheid und die Urkunden, auf die sich der
+2 Der angefochtene Entscheid und die Urkunden, auf die sich der
 Berufungskläger beruft und über die er verfügt, werden der Berufungsschrift
 beigelegt oder innert gesetzter Frist nachgereicht.
 Berufungsantwort
 Art. 231.
-1
-Der Berufungsbeklagte erhält Gelegenheit, innert dreissig Tagen 214 auf die
+1 Der Berufungsbeklagte erhält Gelegenheit, innert dreissig Tagen 216 auf die
 Berufung zu antworten.
 Anschlussberufung
 Art. 232.
@@ -1963,34 +1986,36 @@ Der Berufungskläger kann auf die Anschlussberufung antworten.
 3 Diese fällt dahin, wenn die Berufung zurückgezogen oder unzulässig erklärt
 wird.
 Beweiserhebung
-Art. 233.215
+Art. 233.217
 1 Das Kantonsgericht kann die Beweiserhebung dem Präsidenten oder einem
 Richter übertragen:
 a) bei Berufung gegen den Entscheid des Arbeitsgerichtes;
-b) in Ehe-, Verwandtschafts- und Vormundschaftssachen;
+
+b) in Ehe-, Verwandtschafts- und Vormundschaftssachen sowie bei
+eingetragener Partnerschaft218;
 c) wenn das Bundesrecht ein einfaches oder ein rasches Verfahren
-vorschreibt216;
-d) im Verfahren der Grundbuchbereinigung 217.
+vorschreibt219;
+d) im Verfahren der Grundbuchbereinigung 220.
+
 Verhandlung
 Art. 234.
 1
 Das Kantonsgericht führt eine Verhandlung durch, wenn ihm dies
-zweckmässig oder zur Wahrung der Parteirechte geboten erscheint.218
-2 ...219
+zweckmässig oder zur Wahrung der Parteirechte geboten erscheint.221
+2 222
+...
 3
 Findet keine Verhandlung statt, führt der Präsident einen zweiten
 Schriftenwechsel durch, wenn:
 a) in Forderungsstreitigkeiten der Streitwert Fr. 20 000.- übersteigt;
-b) zum Beweisergebnis Stellung zu nehmen ist. 220
+b) zum Beweisergebnis Stellung zu nehmen ist. 223
 Ergänzende Vorschriften
 Art. 235.
 1 Soweit für das Berufungsverfahren nichts anderes bestimmt ist, werden die
 Vorschriften über den ordentlichen Prozess sachgemäss angewendet. Der
-
 Berufungskläger hat den ersten Vortrag.
-
-Untersuchungsgrundsatz221
-Art. 236.222
+Untersuchungsgrundsatz224
+Art. 236.225
 1
 In Streitigkeiten aus Eherecht wird der Sachverhalt von Amtes wegen
 festgestellt.
@@ -2010,48 +2035,53 @@ Sie ist in bezug auf die Mitwirkungspflicht Dritter zulässig gegen:
 1. Beweisbeschlüsse des Kantonsgerichtes und des Handelsgerichtes;
 2. Rekursentscheide des Einzelrichters des Kantonsgerichtes.
 b) Ausnahmen
-Art. 238.
+Art. 238.226
 1 Die Nichtigkeitsbeschwerde ist ausgeschlossen:
-a)223 bis zum Streitwert von Fr. 30 000.-;
-b) in Ehe-, Verwandtschafts- und Vormundschaftssachen;
-c) wenn das Bundesrecht ein einfaches, ein rasches224 oder ein
-beschleunigtes225 Verfahren vorschreibt.
+a) bis zum Streitwert von Fr. 30 000.-;
+b) in Ehe-, Verwandtschafts- und Vormundschaftssachen sowie bei
+eingetragener Partnerschaft227;
+c) wenn das Bundesrecht ein einfaches, ein rasches228 oder ein
+beschleunigtes229 Verfahren vorschreibt.
 c) Nichtigkeitsgründe
-Art. 239.
+Art. 239.230
 1
 Nichtigkeitsgründe sind:
 a) Verletzungen des kantonalen Rechts;
 b) tatsächliche Feststellungen, die dem Inhalt der Akten offensichtlich
 widersprechen oder sonst willkürlich sind.
 2
-Soweit der Entscheid nicht durch Berufung 226 oder
-Nichtigkeitsbeschwerde227 beim Bundesgericht angefochten werden kann,
-sind weitere Nichtigkeitsgründe:
+Soweit der Entscheid nicht durch Berufung oder Nichtigkeitsbeschwerde
+beim Bundesgericht angefochten werden kann, sind weitere
+Nichtigkeitsgründe:
 1. willkürliche Anwendung des Bundesrechts;
 2. Verletzungen verfassungsmässiger Rechte und von Staatsverträgen.
-3 Voraussetzung ist, dass die Rechtsverletzung oder die fehlerhafte
+3
+Voraussetzung ist, dass die Rechtsverletzung oder die fehlerhafte
 Feststellung von wesentlichem Einfluss auf den Entscheid ist.
 d) bei mehreren Begründungen
 Art. 240.
-1 Enthält der angefochtene Entscheid mehrere Begründungen, deren jede für
+1
+Enthält der angefochtene Entscheid mehrere Begründungen, deren jede für
 sich den Entscheid zu tragen vermag, so kann der in einer der Begründungen
 enthaltene Nichtigkeitsgrund geltend gemacht werden.
 Einreichung
+
 Art. 241.
-1 Die Nichtigkeitsbeschwerde wird dem Kassationsgericht innert dreissig
-Tagen228 nach Eröffnung 229 des angefochtenen Entscheides schriftlich 230
+1
+Die Nichtigkeitsbeschwerde wird dem Kassationsgericht innert dreissig
+Tagen231 nach Eröffnung 232 des angefochtenen Entscheides schriftlich 233
 eingereicht. Für Nichtigkeitsbeschwerden gegen Entscheide des
 Kantonsgerichts- und des Handelsgerichtspräsidenten beträgt die Frist zehn
 Tage.
 2
 Der Beschwerdeführer legt die Nichtigkeitsgründe dar. Neue Begehren,
 Tatsachenbehauptungen und Beweisanträge sind ausgeschlossen.
-3 Der angefochtene Entscheid und die Akten werden beigelegt oder innert
+3
+Der angefochtene Entscheid und die Akten werden beigelegt oder innert
 gesetzter Frist nachgereicht.
 Hemmung von Rechtskraft und Vollzug
 Art. 242.
-1
-Die Nichtigkeitsbeschwerde hemmt Rechtskraft und Vollzug des
+1 Die Nichtigkeitsbeschwerde hemmt Rechtskraft und Vollzug des
 angefochtenen Entscheides im Umfang der Anfechtung.
 2
 Die Nichtigkeitsbeschwerde gegen Entscheide der Präsidenten des
@@ -2059,42 +2089,43 @@ Kantonsgerichtes als erster Instanz und des Handelsgerichtes im
 summarischen Verfahren hemmt den Vollzug, wenn der
 Kassationsgerichtspräsident dies anordnet.
 Beschwerdeantwort
-
 Art. 243.
-1
-Die Gegenpartei erhält Gelegenheit, innert dreissig Tagen 231 auf die
+1 Die Gegenpartei erhält Gelegenheit, innert dreissig Tagen 234 auf die
 Nichtigkeitsbeschwerde zu antworten.
-2 Für Nichtigkeitsbeschwerden gegen Entscheide des Kantonsgerichts- und
+2
+Für Nichtigkeitsbeschwerden gegen Entscheide des Kantonsgerichts- und
 des Handelsgerichtspräsidenten beträgt die Frist zehn Tage.
 Entscheid
 Art. 244.
-1 Das Kassationsgericht entscheidet aufgrund der Prozessschriften und der
+1
+Das Kassationsgericht entscheidet aufgrund der Prozessschriften und der
 Akten.
-2
-Bejaht es den Nichtigkeitsgrund, so hebt es den angefochtenen Entscheid im
+2 Bejaht es den Nichtigkeitsgrund, so hebt es den angefochtenen Entscheid im
 entsprechenden Umfang auf.
-3 Es kann in der Sache neu entscheiden, wenn diese spruchreif ist.
+3
+Es kann in der Sache neu entscheiden, wenn diese spruchreif ist.
 Andernfalls weist es die Streitsache zu neuer Beurteilung an die zuständige
 Instanz zurück.
 
 4. Revision
 Zuständigkeit
 Art. 245.
-1 Durch Revision kann das Verfahren beim Richter, der es durch Entscheid
+1
+Durch Revision kann das Verfahren beim Richter, der es durch Entscheid
 abgeschlossen hat, wieder aufgenommen werden.
 2
 Hat eine Rechtsmittelinstanz teilweise in der Sache entschieden, so ist sie
 für die Revision zuständig.
 Zulässigkeit
 a) Entscheide
-Art. 246.
+Art. 246.235
 1
 Der Revision unterliegen Entscheide, die nach diesem Gesetz formell und
 materiell rechtskräftig sind.
-2
-Ist nach Scheidung oder Ungültigerklärung der Ehe ein Ehegatte gestorben
-oder hat er sich wiederverheiratet, so ist die Revision bezüglich der
-Nebenfolgen zulässig.
+2 Ist nach Scheidung oder Ungültigerklärung der Ehe ein Ehegatte gestorben
+oder hat er sich wiederverheiratet, ist die Revision bezüglich der Nebenfolgen
+zulässig. Diese Regelung wird sachgemäss bei der eingetragenen
+Partnerschaft236 angewendet.
 b) Revisionsgründe
 Art. 247.
 1
@@ -2110,18 +2141,19 @@ Strafverfahrens sei nicht mehr möglich;
 d) der Entscheid, soweit er aufgrund einer Klageanerkennung, eines
 Klageverzichtes oder eines Vergleichs erging, auf einer privatrechtlich
 unwirksamen Erklärung beruhte.
+
 Revisionsgesuch
 a) Frist
 Art. 248.
 1
-Das Revisionsgesuch wird innert dreier Monate 232, nachdem der
+Das Revisionsgesuch wird innert dreier Monate 237, nachdem der
 Gesuchsteller vom Revisionsgrund Kenntnis erhalten hat, schriftlich
 eingereicht.
 2 Findet über den Revisionsgrund ein Strafverfahren statt, so beginnt die Frist
 nach seinem rechtskräftigen Abschluss.
 b) Eingabe
 Art. 249.
-1 Der Gesuchsteller legt in der Eingabe 233 dar:
+1 Der Gesuchsteller legt in der Eingabe 238 dar:
 a) den Revisionsgrund;
 b) welche Änderung des Entscheides er verlangt;
 c) dass die Frist eingehalten ist.
@@ -2134,13 +2166,10 @@ Das Revisionsgesuch hemmt den Vollzug des Entscheides, wenn der
 Richter, bei einem Gericht der Präsident, es verfügt.
 2
 Dieser kann die Verfügung von einer Sicherheitsleistung abhängig machen
-
 und vorsorgliche Massnahmen treffen.
-
 Stellungnahme der Gegenpartei
 Art. 251.
-1
-Die Gegenpartei erhält Gelegenheit, schriftlich 234 Stellung zu nehmen.
+1 Die Gegenpartei erhält Gelegenheit, schriftlich 239 Stellung zu nehmen.
 Entscheid
 Art. 252.
 1 Der Richter entscheidet nach Durchführung einer Verhandlung, wenn diese
@@ -2162,7 +2191,7 @@ wiederholen und zu ergänzen ist.
 5. Rechtsverweigerungsbeschwerde an das Kantonsgericht
 Zulässigkeit
 a) allgemein
-Art. 254.235
+Art. 254.240
 1 Mit der Rechtsverweigerungsbeschwerde an das Kantonsgericht kann
 geltend gemacht werden, dass ein Vermittler, eine Schlichtungsstelle, ein
 Kreisgerichtspräsident, ein Familienrichter, ein Arbeitsgericht oder ein
@@ -2176,21 +2205,24 @@ c) bei Ausübung der Befugnisse willkürlich gehandelt habe.
 durch Berufung oder Rekurs behoben werden kann oder hätte behoben
 werden können.
 b) in Ehesachen
-Art. 254bis.236
+Art. 254bis.241
 1 In Ehesachen kann das urteilsfähige Kind mit der
 Rechtsverweigerungsbeschwerde geltend machen, dass sein Recht auf
 Anhörung oder sein Antrag auf Bestellung eines Beistands abgelehnt wurde.
 Einreichung
 Art. 255.
-1 Die Rechtsverweigerungsbeschwerde wird innert dreissig Tagen 237,
+
+1
+
+Die Rechtsverweigerungsbeschwerde wird innert dreissig Tagen 242,
 nachdem der Betroffene vom Beschwerdegrund Kenntnis erhalten hat, dem
-Kantonsgericht schriftlich238 eingereicht. Die ungerechtfertigte Verzögerung
+Kantonsgericht schriftlich243 eingereicht. Die ungerechtfertigte Verzögerung
 einer Amtshandlung kann geltend gemacht werden, solange sie andauert.
 2
 Der Beschwerdeführer legt den Beschwerdegrund dar.
-3
-Der angefochtene Entscheid und die dem Beschwerdeführer zur Verfügung
+3 Der angefochtene Entscheid und die dem Beschwerdeführer zur Verfügung
 stehenden Akten werden beigelegt oder innert gesetzter Frist nachgereicht.
+
 Hemmung des Vollzugs
 Art. 256.
 1
@@ -2203,14 +2235,13 @@ Die beschwerdebeklagte Instanz und die Gegenpartei erhalten Gelegenheit,
 schriftlich Stellung zu nehmen.
 Entscheid
 Art. 258.
-1 Das Kantonsgericht entscheidet aufgrund der Eingaben und der Akten.
-2
-Es kann folgende Massregeln treffen:
+1
+Das Kantonsgericht entscheidet aufgrund der Eingaben und der Akten.
+2 Es kann folgende Massregeln treffen:
 a) Ermahnung zur Erfüllung der Amtspflicht;
-
 b) Aufhebung des angefochtenen Entscheides und Erteilung verbindlicher
 Weisungen;
-c) Veranlassung eines Disziplinar- 239 oder eines Strafverfahrens 240;
+c) Veranlassung eines Disziplinar- 244 oder eines Strafverfahrens 245;
 d) Versetzung in den Ausstand.
 
 6. Wiederherstellung, Erläuterung und Berichtigung
@@ -2218,8 +2249,8 @@ Gerichtsgesetz
 Art. 259.
 1
 Nach dem Gerichtsgesetz richten sich:
-a) die Wiederherstellung eines Vorladungstermins oder einer Frist; 241
-b) die Erläuterung oder die Berichtigung eines Entscheides. 242
+a) die Wiederherstellung eines Vorladungstermins oder einer Frist; 246
+b) die Erläuterung oder die Berichtigung eines Entscheides. 247
 
 IX. Prozesskosten
 1. Allgemeine Bestimmungen
@@ -2234,7 +2265,7 @@ Gerichtskosten
 a) Zusammensetzung
 Art. 261.
 1
-Gerichtskosten sind: 243
+Gerichtskosten sind: 248
 a) Entscheidgebühren;
 b) Auslagen für Beweiserhebungen, namentlich für die Entschädigung von
 Zeugen und Sachverständigen, sowie für gerichtlich bestellte Übersetzer;
@@ -2256,29 +2287,31 @@ Die Partei erhält die Reiseauslagen und eine angemessene Entschädigung
 des Zeitaufwandes, wenn sie zum Erscheinen vor dem Richter verpflichtet
 war oder die Sache selber führte.
 3 Parteikosten werden auf Begehren zugesprochen.
+
 Kostentragung
 a) nach Prozessausgang
 Art. 264.
-1 Die Prozesskosten trägt, wer mit seinem Begehren unterliegt, soweit das
+1
+Die Prozesskosten trägt, wer mit seinem Begehren unterliegt, soweit das
 Gesetz nichts anderes bestimmt.
-2
-Unterliegen die Parteien teilweise, so werden die Prozesskosten
+2 Unterliegen die Parteien teilweise, so werden die Prozesskosten
 verhältnismässig verlegt.
-3 Behörden werden in der Regel keine Gerichtskosten auferlegt, wenn nicht
+3
+Behörden werden in der Regel keine Gerichtskosten auferlegt, wenn nicht
 ein vermögensrechtlicher Anspruch Streitgegenstand ist.
 b) durch Verursacher
 Art. 265.
-1 Verursacht eine Partei im Prozess oder ausserhalb des Prozesses unter
+1
+Verursacht eine Partei im Prozess oder ausserhalb des Prozesses unter
 Missachtung der zumutbaren Sorgfalt unnötige Prozesskosten, so kommt sie
 dafür auf. Unnötig sind insbesondere Kosten, die infolge versäumter,
 verspäteter oder fehlerhafter Prozesshandlungen entstanden sind.
-2 Hat ein Dritter im Prozess durch grobes Verschulden Prozesskosten
+2
+Hat ein Dritter im Prozess durch grobes Verschulden Prozesskosten
 verursacht, so werden ihm diese auferlegt. Er wird vorher angehört.
-3
-Gerichtskosten, die weder eine Partei noch ein Dritter veranlasst hat, trägt
+3 Gerichtskosten, die weder eine Partei noch ein Dritter veranlasst hat, trägt
 die Gerichtskasse.
 c) bei besonderen Umständen
-
 Art. 266.
 1 Rechtfertigen es besondere Umstände, so kann der Richter Prozesskosten
 nach Ermessen auferlegen.
@@ -2304,15 +2337,15 @@ Vermittler.
 2 Er kann die Gerichts- und die Parteikosten im folgenden Prozess als
 Parteikosten geltend machen. Folgt kein Prozess, so verlegt der Vermittler die
 Kosten auf Parteibegehren und nach Anhören der Gegenpartei. Das Begehren
-wird spätestens dreissig Tage244 nach Klagerückzug, Klageverzicht oder
+wird spätestens dreissig Tage249 nach Klagerückzug, Klageverzicht oder
 Klageanerkennung oder nach unbenütztem Ablauf der Einreichungsfrist
 gestellt.
 3
 Im Verfahren vor der Schlichtungsstelle werden Abs. 1 und 2 dieser
 Bestimmung sachgemäss angewendet, wenn das Bundesrecht nicht
-Kostenlosigkeit245 vorschreibt.
+Kostenlosigkeit250 vorschreibt.
 b) erstinstanzliche Prozesse aus Arbeits-, Miet- oder Pachtrecht
-Art. 269.246
+Art. 269.251
 1 In Prozessen vor Arbeitsgericht sowie in Prozessen vor
 Kreisgerichtspräsident oder Kreisgericht, welche den Kündigungsschutz eines
 Miet- oder eines Pachtverhältnisses oder missbräuchliche Forderungen eines
@@ -2328,26 +2361,27 @@ a) die Gerichtskosten in die Kosten des anhängigen Prozesses einbeziehen;
 b) die Gerichtskosten dem Gesuchsteller auferlegen und ihm das
 Rückgriffsrecht auf den unterliegenden Gesuchsgegner einräumen. Diese
 Kosten können im folgenden Prozess als Parteikosten geltend gemacht
+
 werden.
+
 d) gemeinsame Prozessführung
 Art. 271.
-1
-Sind am Prozess mehrere Parteien als Streitgenossen 247 oder als Haupt- und
-Nebenpartei248 beteiligt, so bestimmt der Richter ihren Anteil an den
+1 Sind am Prozess mehrere Parteien als Streitgenossen 252 oder als Haupt- und
+Nebenpartei253 beteiligt, so bestimmt der Richter ihren Anteil an den
 Prozesskosten.
-2
-Er kann auf subsidiäre oder auf solidarische 249 Haftung erkennen.
+2 Er kann auf subsidiäre oder auf solidarische 254 Haftung erkennen.
 e) Wechsel der Partei
 Art. 272.
 1
-Übernimmt eine Nebenpartei 250 den Prozess oder wechselt 251 die Partei, so
+Übernimmt eine Nebenpartei 255 den Prozess oder wechselt 256 die Partei, so
 haften für die aufgelaufenen Prozesskosten die bisherige und die neue Partei
-solidarisch.252
+solidarisch.257
 2
 In der Folge haftet die neue Partei.
 Stundung und Erlass
 Art. 273.
-1 Rechtfertigen es besondere Umstände, so können Gerichtskosten:
+1
+Rechtfertigen es besondere Umstände, so können Gerichtskosten:
 a) von der Gerichtskanzlei gestundet werden;
 b) vom Gerichtspräsidenten erlassen werden.
 
@@ -2357,14 +2391,15 @@ a) Pflicht
 Art. 274.
 1
 Als Vorschuss für die Gerichtskosten werden geleistet:
-a) bei Einreichung einer Klage die Einschreibgebühr 253;
+a) bei Einreichung einer Klage die Einschreibgebühr 258;
 b) bei Einreichung eines Rechtsmittels die Einschreibgebühr in der Höhe der
 Hälfte der vorinstanzlichen Entscheidgebühr;
 c) nach Anordnung des Gerichtspräsidenten die voraussichtlichen Auslagen
 für Beweiserhebungen und für gerichtlich bestellte Übersetzer.
 Vorschusspflichtig ist die Partei, in deren Interesse Beweiserhebungen
 oder Übersetzungen erfolgen.
-2 Der Vermittler kann vom Kläger, der Gerichtspräsident im summarischen
+2
+Der Vermittler kann vom Kläger, der Gerichtspräsident im summarischen
 Verfahren vom Gesuchsteller einen Vorschuss in der Höhe der
 voraussichtlichen Verfahrenskosten verlangen.
 b) Verfahren
@@ -2372,18 +2407,15 @@ Art. 275.
 1
 Die Einschreibgebühr wird ohne weiteres, der Vorschuss für Auslagen innert
 gesetzter Frist entrichtet.
-2
-Ist eine Partei säumig, so setzt ihr der Gerichtsschreiber eine Nachfrist mit
+2 Ist eine Partei säumig, so setzt ihr der Gerichtsschreiber eine Nachfrist mit
 der Androhung, dass bei Nichtbeachtung die Klage, das Begehren, das
 Rechtsmittel oder der Beweisantrag der Partei nicht berücksichtigt werde.
-3
-Vorbehalten bleiben Beweiserhebung und Übersetzung von Amtes
-wegen.254
+3 Vorbehalten bleiben Beweiserhebung und Übersetzung von Amtes
+wegen.259
 Sicherheitsleistung
 a) Pflicht
 Art. 276.
-1
-Der Kläger oder der Widerkläger leistet für die Prozesskosten Sicherheit,
+1 Der Kläger oder der Widerkläger leistet für die Prozesskosten Sicherheit,
 wenn:
 a) er in der Schweiz keinen Wohnsitz hat und kein Staatsvertrag ihn von der
 Pflicht zur Sicherheitsleistung befreit;
@@ -2392,114 +2424,113 @@ Verlustscheine bestehen oder er aus anderen Gründen zahlungsunfähig
 erscheint;
 c) er mit der Zahlung von Gerichtskosten oder gegenüber der gleichen Partei
 mit der Zahlung von Parteikosten im Rückstand ist.
-2
-Im Rechtsmittelverfahren leistet der Beklagte Sicherheit für die
+2 Im Rechtsmittelverfahren leistet der Beklagte Sicherheit für die
 Prozesskosten, wenn er das Rechtsmittel einlegt und die Voraussetzungen der
 Sicherheitsleistung erfüllt.
 b) Ausnahmen
-Art. 277.255
+Art. 277.260
 1 Keine Sicherheit wird geleistet:
 a) vor Vermittler, Schlichtungsstelle und Arbeitsgericht;
 b) in Streitigkeiten vor Kreisgerichtspräsident und Kreisgericht über die
 Erstreckung von Miet- oder Pachtverhältnissen oder missbräuchliche
+
 Forderungen des Vermieters oder des Verpächters;
-c) in Streitigkeiten aus Ehe-, Verwandtschafts- und Vormundschaftsrecht;
+c) in Streitigkeiten aus Ehe-, Verwandtschafts- und Vormundschaftsrecht
+sowie aus Partnerschaftsrecht261;
 d) im summarischen Verfahren.
-2
-Notwendige Streitgenossen leisten Sicherheit, wenn die Voraussetzungen
+2 Notwendige Streitgenossen leisten Sicherheit, wenn die Voraussetzungen
 für alle Streitgenossen erfüllt sind.
+
 c) Art der Sicherheit
 Art. 278.
-1
-Die Sicherheit kann durch Hinterlegung von Bargeld oder Wertpapieren
+1 Die Sicherheit kann durch Hinterlegung von Bargeld oder Wertpapieren
 oder in gleichwertiger Form geleistet werden.
 d) Verfahren
 Art. 279.
-1 Der Gerichtspräsident verfügt die Sicherheitsleistung für Gerichtskosten von
+1
+Der Gerichtspräsident verfügt die Sicherheitsleistung für Gerichtskosten von
 Amtes wegen, für Parteikosten auf Antrag der Gegenpartei.
 2
 Die Verfügung kann nach Eintreten, Änderung oder Wegfall der
 Voraussetzungen jederzeit erlassen, geändert oder aufgehoben werden.
-3
-Wird die Sicherheit nicht innert gesetzter Frist geleistet, so setzt der
+3 Wird die Sicherheit nicht innert gesetzter Frist geleistet, so setzt der
 Gerichtspräsident eine Nachfrist mit der Androhung, dass bei Nichtbeachtung
 auf Klage, Widerklage oder Rechtsmittel nicht eingetreten werde.
 Rückerstattung
-
 Art. 280.
-1
-Vorschuss und Sicherheitsleistung werden der Partei zurückerstattet, soweit
+1 Vorschuss und Sicherheitsleistung werden der Partei zurückerstattet, soweit
 ihr der Entscheid nicht entsprechende Kosten auferlegt.
 
 3. Unentgeltliche Prozessführung
 Anspruch
 Art. 281.
-1
-Eine Partei hat Anspruch auf Bewilligung der unentgeltlichen
+1 Eine Partei hat Anspruch auf Bewilligung der unentgeltlichen
 Prozessführung, wenn ihr die Mittel fehlen, um neben dem Lebensunterhalt
 für sich und die Familie die Prozesskosten aufzubringen.
-2 Die unentgeltliche Prozessführung wird nicht bewilligt:
+2
+Die unentgeltliche Prozessführung wird nicht bewilligt:
 a) wenn das Verfahren aussichtslos erscheint;
-b) juristischen Personen 256 und Handelsgesellschaften 257,
-Sondervermögen258 sowie Konkurs- und Nachlassmassen;
+b) juristischen Personen 262 und Handelsgesellschaften 263,
+Sondervermögen264 sowie Konkurs- und Nachlassmassen;
 c) für das Verfahren vor privaten Schiedsgerichten.
 Gegenstand
 Art. 282.
-1 Die unentgeltliche Prozessführung umfasst nach Bedarf:
+1
+Die unentgeltliche Prozessführung umfasst nach Bedarf:
 a) die Befreiung von Vorschüssen und Sicherheitsleistung;
 b) die Befreiung von den Gerichtskosten;
 c) die Bestellung eines Vertreters. Der Staat entschädigt den Vertreter. Er
 kann auf die Gegenpartei Rückgriff nehmen, soweit sie kostenpflichtig ist.
-2 ...259
+2 265
+...
 Wahl des Vertreters
 Art. 283.
 1
 Als Vertreter wird in der Regel ein im Kanton berufstätiger Rechtsanwalt
 oder Rechtsagent bestellt.
-2
-Die freie Anwaltswahl ist gewährleistet.
+2 Die freie Anwaltswahl ist gewährleistet.
 Bewilligung
 a) Zuständigkeit
 Art. 284.
-1 Der Gerichtspräsident bewilligt die unentgeltliche Prozessführung.
-2 260
-...
+1
+Der Gerichtspräsident bewilligt die unentgeltliche Prozessführung.
+2 ...266
 b) Verfahren
 Art. 285.
-1 Dem Gesuch werden die erforderlichen Angaben und Unterlagen
+1
+Dem Gesuch werden die erforderlichen Angaben und Unterlagen
 beigegeben.
 2
 Wird um Befreiung von der Pflicht zur Sicherheitsleistung für Parteikosten
 nachgesucht, so hört der Gerichtspräsident die Gegenpartei an.
 c) Entscheid
 Art. 286.
-1
-Der Gerichtspräsident bezeichnet in der Bewilligung Beginn, Umfang und
+1 Der Gerichtspräsident bezeichnet in der Bewilligung Beginn, Umfang und
 Dauer der unentgeltlichen Prozessführung.
-2 Die unentgeltliche Prozessführung wird ab Einreichung des Gesuchs
+
+2
+
+Die unentgeltliche Prozessführung wird ab Einreichung des Gesuchs
 bewilligt. Rückwirkung kann angeordnet werden, wenn es wegen zeitlicher
 Dringlichkeit nicht möglich oder nicht zumutbar war, das Gesuch vor den
-Prozesshandlungen einzureichen.261
+Prozesshandlungen einzureichen.267
+
 d) Entzug
 Art. 287.
-1
-Der Gerichtspräsident entzieht die Bewilligung, soweit die Voraussetzungen
+1 Der Gerichtspräsident entzieht die Bewilligung, soweit die Voraussetzungen
 nicht erfüllt waren oder im Lauf des Verfahrens dahinfallen.
 Nachforderung
-Art. 288.
-1
-Wenn die wirtschaftlichen Verhältnisse einer Partei, insbesondere bei
+Art. 288.268
+1 Wenn die wirtschaftlichen Verhältnisse einer Partei, insbesondere bei
 günstigem Prozessausgang, es gestatten, kann sie zur Nachzahlung der
 Gerichtskosten, der Auslagen für die Vertretung und der vom Staat
 entschädigten Parteikosten verpflichtet werden.
-2
-Zuständig ist der Gerichtspräsident, der die unentgeltliche Prozessführung
+2 Zuständig ist der Gerichtspräsident, der die unentgeltliche Prozessführung
 bewilligt hat.
 Ergänzendes Verfahrensrecht
 Art. 289.
 1 Auf Bewilligung und Entzug der unentgeltlichen Prozessführung sowie auf
 die Nachforderung werden die Vorschriften dieses Gesetzes über das
-
 summarische Verfahren und über die entsprechenden Rechtsmittel als
 ergänzendes Recht sachgemäss angewendet.
 
@@ -2513,22 +2544,23 @@ ist.
 2 Vermittlungsprotokoll und Erledigungsbeschluss, die eine
 Klageanerkennung, einen Vergleich oder einen Kostenentscheid enthalten,
 werden wie der richterliche Entscheid vollstreckt.
-3 Vorbehalten bleiben besondere Vorschriften für die Vollstreckbarkeit von
+3
+Vorbehalten bleiben besondere Vorschriften für die Vollstreckbarkeit von
 Entscheiden des summarischen Verfahrens.
 
 2. Besondere Vollstreckungsarten
 Verfahren nach SchKG
 Art. 291.
-1 Der Entscheid des Richters, der auf Geldzahlung oder auf
+1
+Der Entscheid des Richters, der auf Geldzahlung oder auf
 Sicherheitsleistung in Geld lautet, wird nach dem Bundesgesetz über
-Schuldbetreibung und Konkurs262 vollstreckt.
-Art. 292.263
+Schuldbetreibung und Konkurs269 vollstreckt.
+Art. 292.270
 Strafverfahren
 Art. 293.
-1
-Enthält der Entscheid des Richters die Androhung einer Busse und wird er
+1 Enthält der Entscheid des Richters die Androhung einer Busse und wird er
 nicht beachtet, so kann Strafklage nach dem Gesetz über die
-Strafrechtspflege264 erhoben werden.
+Strafrechtspflege271 erhoben werden.
 Unmittelbarer Vollzug
 Art. 294.
 1
@@ -2537,17 +2569,19 @@ unmittelbaren Vollzug zustellen.
 
 3. Ordentliches Vollstreckungsverfahren
 Zuständigkeit
-Art. 295.265
+Art. 295.272
 1
 Der Kreisgerichtspräsident vollstreckt den Entscheid, soweit nichts anderes
 bestimmt ist.
-2
-Für die Vollstreckung durch unmittelbaren Zwang oder für die
+2 Für die Vollstreckung durch unmittelbaren Zwang oder für die
 Ersatzvornahme ist der Kreisgerichtspräsident des Ortes zuständig, wo diese
 Massnahme durchzuführen ist.
-3 Er kann die Ersatzvornahme oder die Anwendung unmittelbaren Zwangs der
+3
+Er kann die Ersatzvornahme oder die Anwendung unmittelbaren Zwangs der
+
 politischen Gemeinde übertragen, wo die Massnahme zu treffen ist.
-Art. 296.266
+
+Art. 296.273
 Vollstreckungsbegehren
 Art. 297.
 1 Das Verfahren wird durch das Vollstreckungsbegehren eingeleitet.
@@ -2559,24 +2593,23 @@ Bedingung oder von einer Gegenleistung abhängig, so ist die Erfüllung
 nachzuweisen oder dafür Sicherheit zu leisten.
 Vollstreckungsverfügung
 a) Erlass
-Art. 298.267
+Art. 298.274
 1
 Der Kreisgerichtspräsident erlässt die Vollstreckungsverfügung.
-2 Vor dem Erlass hört der Kreisgerichtspräsident den Betroffenen an, wenn
+2
+Vor dem Erlass hört der Kreisgerichtspräsident den Betroffenen an, wenn
 keine Gefahr im Verzug ist.
 3
 Die Vollstreckungsverfügung wird dem Gesuchsteller, dem Gesuchsgegner
 und dem betroffenen Dritten zugestellt.
 b) Inhalt
 Art. 299.
-
-1
-
-Die Vollstreckungsverfügung enthält die Aufforderung, dem Entscheid des
+1 Die Vollstreckungsverfügung enthält die Aufforderung, dem Entscheid des
 Richters innert gesetzter Frist nachzukommen.
-2 Sie droht für den Fall der Nichtbeachtung an, dass:
+2
+Sie droht für den Fall der Nichtbeachtung an, dass:
 a) eine Busse, unter Umständen für jeden Tag der Nichtbeachtung, nach dem
-Gesetz über die Strafrechtspflege268 verhängt werde;
+Gesetz über die Strafrechtspflege275 verhängt werde;
 b) der Entscheid des Richters durch unmittelbaren Zwang vollstreckt werde
 oder die Ersatzvornahme erfolge;
 c) an die Stelle der verweigerten Willenserklärung die
@@ -2584,42 +2617,44 @@ Vollstreckungsverfügung trete.
 3
 Ist Gefahr im Verzug, so wird zum unmittelbaren Zwang oder zur
 Ersatzvornahme die Frist nicht abgewartet.
-
 c) Kosten
 Art. 300.
 1
 Die unterliegende Partei trägt die Kosten.
-2 Sie wird auf Antrag der obsiegenden Partei verpflichtet, dieser die
+2
+Sie wird auf Antrag der obsiegenden Partei verpflichtet, dieser die
 ausseramtlichen Kosten zu vergüten.
 Rekurs
 a) Erhebung
-Art. 301.269
+Art. 301.276
 1 Gegen die Vollstreckungsverfügung kann innert fünf Tagen beim
 Einzelrichter des Kantonsgerichtes Rekurs erhoben werden.
 b) Gründe
 Art. 302.
-1 Mit dem Rekurs kann geltend gemacht werden, dass:
+1
+Mit dem Rekurs kann geltend gemacht werden, dass:
 a) die Vollstreckbarkeit fehle;
 b) nach dem Entscheid des Richters Tatsachen eingetreten seien, die dem
 Vollzug entgegenstehen;
-c)270 beim ausserkantonalen Entscheid der Einsprecher nicht gehörig
-vorgeladen worden oder nicht gesetzlich vertreten gewesen sei271;
+c)277 beim ausserkantonalen Entscheid der Einsprecher nicht gehörig
+vorgeladen worden oder nicht gesetzlich vertreten gewesen sei278;
 d) beim ausländischen Entscheid die besonderen Voraussetzungen der
-Vollstreckung nicht erfüllt seien 272;
+Vollstreckung nicht erfüllt seien 279;
 e) die Vollstreckungsverfügung oder das Vollstreckungsverfahren
 mangelhaft sei.
 2
 Vorbehalten bleibt die Anfechtung des Kostenspruchs der
 Vollstreckungsverfügung.
 c) Hemmung des Vollzugs
-Art. 303.273
+Art. 303.280
 1
 Der Rekurs hemmt den Vollzug der Vollstreckungsverfügung, wenn nicht
 der Kreisgerichtspräsident den sofortigen Vollzug angeordnet hat.
 2 Der Einzelrichter des Kantonsgerichtes kann eine gegenteilige Verfügung
 treffen, Sicherheitsleistung verlangen oder vorsorgliche Massnahmen
 anordnen.
-Art. 304.274
+
+Art. 304.281
 Umwandlung in Geld
 Art. 305.
 1
@@ -2635,19 +2670,18 @@ vorbehalten.
 XI. Schlussbestimmungen
 Ergänzende Erlasse
 a) Verordnungen
-Art. 306.275
+Art. 306.282
 1 Die Regierung erlässt durch Verordnung Zuständigkeits- und
 Verfahrensvorschriften, deren unverzüglicher Erlass durch neues Bundesrecht
 notwendig wird.
-2 Sie bezeichnet durch Verordnung276 die Gesetzesvorschriften, deren
+2 Sie bezeichnet durch Verordnung283 die Gesetzesvorschriften, deren
 Anwendung nach Art. 197 Bst. b, c, d, e und f, Art. 198 Bst. b, Art. 199
 Abs. 1 Bst. b und Art. 200 dieses Erlasses im summarischen Verfahren
-
 erfolgt.
-3 Sie regelt durch Verordnung das Verfahren für die Ehescheidung und
-Ehetrennung bei umfassender und teilweiser Einigung sowie die Wahrung der
-Rechte des Kindes im Ehescheidungs- und Ehetrennungsverfahren.277
-
+3 Sie regelt durch Verordnung das Verfahren für die Ehescheidung,
+Ehetrennung und die Auflösung der eingetragenen Partnerschaft284 bei
+umfassender und teilweiser Einigung sowie die Wahrung der Rechte des
+Kindes im Ehescheidungs- und Ehetrennungsverfahren.285
 b) Reglement und Richtlinien
 Art. 307.
 1
@@ -2658,96 +2692,87 @@ b) von Richtlinien über die Feststellung des Anspruchs auf Bewilligung der
 unentgeltlichen Prozessführung.
 Änderung bisherigen Rechts
 a) Bürgerrechtsgesetz
-Art. 308.278
+Art. 308.286
 b) G über Referendum und Initiative
 Art. 309.
-Das Gesetz über Referendum und Initiative vom 27. November 1967 279 wird
+Das Gesetz über Referendum und Initiative vom 27. November 1967 287 wird
 wie folgt geändert:
 Fristen
 
 Art. 2.
-1 Für die Fristen gelten sachgemäss Art. 82 bis 84 des
-Gerichtsgesetzes280.
+1
+Für die Fristen gelten sachgemäss Art. 82 bis 84 des
+Gerichtsgesetzes288.
 c) Verantwortlichkeitsgesetz
 Art. 310.
 Das Gesetz über die Haftung öffentlich-rechtlicher Körperschaften und
 Anstalten und die Verantwortlichkeit der Behörden, Beamten und öffentlichen
-Angestellten (Verantwortlichkeitsgesetz) vom 7. Dezember 1959281 wird wie
+Angestellten (Verantwortlichkeitsgesetz) vom 7. Dezember 1959289 wird wie
 folgt geändert:
 
 Art. 5 Abs. 2 wird aufgehoben.
 Art. 8 Abs. 2 zweiter Satz.
 1
-Sie kann ihnen im Sinn des Zivilprozessgesetzes 282 den Streit
+Sie kann ihnen im Sinn des Zivilprozessgesetzes 290 den Streit
 verkünden.
 Art. 14 wird aufgehoben.
 d) EG zur Bundesgesetzgebung über die Berufsbildung
 Art. 311.
+
 Das Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung vom
-19. Juni 1983283 wird wie folgt geändert:
+19. Juni 1983291 wird wie folgt geändert:
 
 Art. 65 zweiter Satz wird aufgehoben.
 e) EG zum Schweizerischen Zivilgesetzbuch
 Art. 312.
 Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 3. Juli
-1911/22. Juni 1942284 wird wie folgt geändert:
+1911/22. Juni 1942292 wird wie folgt geändert:
 
 Art. 1 wird aufgehoben.
-Art. 2.285
-Art. 5.286
-Art. 7.287
-Art. 7bis 288
+Art. 2.293
+Art. 5.294
+Art. 7.295
+Art. 7bis 296
 Art. 14 wird aufgehoben.
 Die Überschrift nach Art. 14 wird ersetzt durch: «III. Öffentliche
 Beurkundung, Veröffentlichung, Inventar, Amtsanzeigen»
-Art. 15. 289
-
-Art. 18. 290
-Art. 28. 291
+Art. 15. 297
+Art. 18. 298
+Art. 28. 299
 Art. 29 bis 31 werden aufgehoben.
-Art. 35bis.292
-Art. 35ter. 293
+Art. 35bis.300
+Art. 35ter. 301
 Art. 38 bis 40 und 48 werden aufgehoben.
-Art. 57bis.294
-Art. 63 Abs. 2. 295
-Art. 68 Abs. 1 und 2. 296
-Art. 70 Abs. 3 (neu). 297
+Art. 57bis.302
+Art. 63 Abs. 2. 303
+Art. 68 Abs. 1 und 2. 304
+Art. 70 Abs. 3 (neu). 305
 Art. 92 bis 95, 102 Abs. 3, Art. 103 bis 109, 111 Abs. 3, 4 und 6,
 Art. 115 sowie 120 Abs. 3 werden aufgehoben.
 2. Folgen der Übertretung
 
-Art. 122.
-1 Rechtsgeschäfte über Liegenschaften, die in Verletzung oder
-Umgehung der Bestimmungen von Art. 121 dieses Gesetzes
-stattgefunden haben, werden auf Antrag des zuständigen
-Departementes vom Richter als ungültig erklärt.
-2 Sind diese Rechtsgeschäfte im Grundbuch eingetragen, so
-beantragt das zuständige Departement beim Richter die
-Berichtigung der Grundbucheinträge.
-3
-Die Übertretung von Art. 121 dieses Gesetzes wird mit Busse
-bestraft.
+Art. 122.306
 Art. 165, 166 und 189bis werden aufgehoben.
-Art. 189b. 298
+Art. 189b. 307
 f) G über die Verwaltungsrechtspflege
 Art. 313.
-Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965299 wird wie
+Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965308 wird wie
 folgt geändert:
 b) Aussagen
 
 Art. 13.
-1
-Für den Beweis durch Parteiaussagen und Zeugen gelten
+1 Für den Beweis durch Parteiaussagen und Zeugen gelten
 sachgemäss die Vorschriften des Zivilprozessgesetzes.
-Art. 74. 300
-Art. 75. 301
-Art. 87. 302
-Art. 93. 303
+Art. 74. 309
+Art. 75. 310
+Art. 87. 311
+
+Art. 93. 312
 c) ergänzende Vorschriften
 
 Art. 98ter.
 1
-Die Vorschriften des Zivilprozessgesetzes 304 über die
+Die Vorschriften des Zivilprozessgesetzes 313 über die
 Parteikosten finden sachgemässe Anwendung.
 Unentgeltliche Rechtspflege
 
@@ -2758,9 +2783,8 @@ Versicherungsgericht und vor Verwaltungsgericht sowie wenn
 das Bundesrecht es vorschreibt, werden die unentgeltliche
 Rechtspflege und die unentgeltliche Rechtsverbeiständung
 gewährt.
-
-2 Die Vorschriften des Zivilprozessgesetzes 305 über die
-
+2
+Die Vorschriften des Zivilprozessgesetzes 314 über die
 unentgeltliche Prozessführung finden sachgemässe Anwendung.
 3
 Im Verfahren vor Verwaltungsbehörden bewilligt das
@@ -2773,47 +2797,50 @@ Art. 107.
 In Klagefällen sowie in damit zusammenhängenden
 Wiederaufnahmeverfahren und Verfahren über
 Rechtsverweigerungsbeschwerden gelten für die Vollstreckung
-die Vorschriften des Zivilprozessgesetzes306.
+die Vorschriften des Zivilprozessgesetzes315.
 g) G über die Zivilrechtspflege
-Art. 314.307
+Art. 314.316
 1
 
 h) G über die Strafrechtspflege
-Art. 315.308
+Art. 315.317
 i) EG zum Bundesgesetz über Schuldbetreibung und Konkurs
 Art. 316.
 Das Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und
-Konkurs vom 10. April 1980309 wird wie folgt geändert:
+Konkurs vom 10. April 1980318 wird wie folgt geändert:
 
 Art. 16 bis 24 werden aufgehoben.
 Übergangsrecht
 a) Grundsatz
 Art. 317.
-1
-Soweit dieses Gesetz nichts anderes bestimmt, wird es auf Verfahren
+1 Soweit dieses Gesetz nichts anderes bestimmt, wird es auf Verfahren
 angewendet, die im Zeitpunkt seines Vollzugsbeginns anhängig sind.
-2 Prozesshandlungen und Verfahrensabschnitte, die vor dem Vollzugsbeginn
+2
+Prozesshandlungen und Verfahrensabschnitte, die vor dem Vollzugsbeginn
 nach bisherigem Recht abgeschlossen worden sind, behalten ihre Wirkung.
 Vorbehalten bleibt die sachgemässe Anwendung von Art. 164 dieses
 Gesetzes.
 b) Zuständigkeit
 Art. 318.
-1 Die Zuständigkeit der Instanz, bei der ein Verfahren im Zeitpunkt des
+1
+Die Zuständigkeit der Instanz, bei der ein Verfahren im Zeitpunkt des
 Vollzugsbeginns anhängig ist, dauert nach bisherigem Recht weiter.
 2
 An die Stelle des Kantonsgerichtspräsidenten, des Appellations- und des
 Rekursrichters tritt der vom Kantonsgericht bezeichnete Einzelrichter.
 c) Fristen
 Art. 319.
-1
-Fristen, die nach bisherigem Recht zu laufen begonnen haben, behalten ihre
+1 Fristen, die nach bisherigem Recht zu laufen begonnen haben, behalten ihre
 Dauer und ihre Wirkung.
-2 Für Entscheide, die vor Vollzugsbeginn dieses Gesetzes gefällt, aber erst
+2
+Für Entscheide, die vor Vollzugsbeginn dieses Gesetzes gefällt, aber erst
 nachher zugestellt werden, gelten die bisherigen Fristen.
 d) Verfahren nach bisherigem Recht
 Art. 320.
-1 Nach bisherigem Recht werden zu Ende geführt:
+1
+Nach bisherigem Recht werden zu Ende geführt:
 a) Verfahren vor dem Vermittler als Einzelrichter;
+
 b) Verfahren vor der Gerichtskommission;
 c) summarische Verfahren;
 d) Verfahren vor dem Gemeinderat;
@@ -2822,6 +2849,7 @@ Rechtsverbeiständung.
 2
 Die Anwendung des bisherigen Rechts erstreckt sich auf die Rechtsmittel.
 Ausgenommen ist die Revision.
+
 e) Revision
 Art. 321.
 1
@@ -2830,38 +2858,40 @@ gefällt worden ist, richtet sich nach diesem Gesetz.
 2 Beweismittel, die nach bisherigem Recht unzulässig waren, sind
 ausgeschlossen.
 Vollzugsbeginn
-
 Art. 322.
-1 Der Regierungsrat bestimmt den Vollzugsbeginn 310 dieses Gesetzes.
+1 Der Regierungsrat bestimmt den Vollzugsbeginn 319 dieses Gesetzes.
 
-Schlussbestimmungen des Nachtragsgesetzes vom 22. Juni 1995311
+Schlussbestimmungen des Nachtragsgesetzes vom 22. Juni 1995320
 II.
 Die Zuständigkeit der Instanz, bei der ein Verfahren im Zeitpunkt des
 Vollzugsbeginns dieses Nachtragsgesetzes anhängig ist, dauert nach
 bisherigem Recht weiter.
 
-Schlussbestimmungen des II. Nachtragsgesetzes vom 1. April 1999312
+Schlussbestimmungen des II. Nachtragsgesetzes vom 1. April 1999321
 IV.
 Verfahren, die zum Zeitpunkt des Vollzugsbeginns dieses Nachtragsgesetzes
 hängig sind, werden nach bisherigem Recht abgeschlossen.
 Rechtsmittelverfahren gegen Entscheide, die vor Vollzugsbeginn dieses
 Nachtragsgesetzes gefällt wurden, richten sich nach bisherigem Recht.
 
-1 nGS 26-39; nGS 34-98. Vom Grossen Rat erlassen am 27. September
-1990; nach unbenützter Referendumsfrist rechtsgültig geworden am 20.
-Dezember 1990; in Vollzug ab 1. Juli 1991. Geändert durch NG vom 22. Juni
-1995, nGS 30-86; Abschnitt II Ziff. 3 des VII. NG zum EG zum
-Schweizerischen Zivilgesetzbuch vom 11. Januar 1996, nGS 31-53 (sGS
+1 nGS 26-39; nGS 34-98; nGS 39-97. Vom Grossen Rat erlassen am
+27. September 1990; nach unbenützter Referendumsfrist rechtsgültig
+geworden am 20. Dezember 1990; in Vollzug ab 1. Juli 1991. Geändert durch
+NG vom 22. Juni 1995, nGS 30-86; Abschnitt II Ziff. 3 des VII. NG zum EG
+zum Schweizerischen Zivilgesetzbuch vom 11. Januar 1996, nGS 31-53 (sGS
 911.1); Abschnitt II Ziff. 4 des NG zum EG zum BG über Schuldbetreibung
 und Konkurs vom 7. November 1996, nGS 31-140 (sGS 971.1); II. NG vom
 1. April 1999, nGS 34-55; Abschnitt II Ziff. 9 des NG zum StVG vom 1. Juli
 1999, nGS 35-15 (sGS 140.1); III. Nachtrag vom 7. November 2002, nGS 37101; Abschnitt IX des III. Nachtrags zum GerG vom 7. November 2002, nGS
 38-54 (sGS 941.1); Abschnitt II des VIII. Nachtrags zum EG zum
-Schweizerischen Zivilgesetzbuch vom 1. April 2004, nGS 39-63 (sGS 911.1).
+Schweizerischen Zivilgesetzbuch vom 1. April 2004, nGS 39-63 (sGS 911.1);
+Abschnitt II Ziff. 27 des V. Nachtrags zum VRP vom 23. Januar 2007, nGS
+42-55 (sGS 951.1).
 2 ABl 1988, 1601; siehe ferner Berichte der vorberatenden Kommission
 vom 16. Juni 1989, ABl 1989, 1329, und vom 28. März 1990, ABl 1990,
 1065.
-3 sGS 111.1 (aufgehoben).
+3 nGS 25-61 (sGS 111.1); aufgehoben, siehe nunmehr Art. 4 und 77 der
+Kantonsverfassung vom 10. Juni 2001, sGS 111.1.
 4 Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210; BG
 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter
 Teil: Obligationenrecht) vom 30. März 1911, SR 220; BG über
@@ -2876,6 +2906,7 @@ unter SR 02 aufgeführten Staatsverträge.
 Art. 86 BauG, sGS 731.1; Art. 71a bis 71d VRP, sGS 951.1.
 7 sGS 961.71.
 8 Art. 4 Abs. 3 des Konk über die Schiedsgerichtsbarkeit, sGS 961.71.
+
 9 Art. 17 und 20 Abs. 1 lit. d dieses G.
 10 Siehe insbesondere Art. 176 ff. des BG über das Internationale
 Privatrecht vom 18. Dezember 1987, SR 291.
@@ -2891,64 +2922,65 @@ Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
 17 Art. 5 GerG, sGS 941.1.
 18 Geändert durch III. Nachtrag zum GerG.
 19 Art. 5 GerG, sGS 941.1.
-20 Eingefügt durch III. Nachtrag zum GerG.
+20 Eingefügt durch III. Nachtrag zum GerG; geändert durch V. Nachtrag zur
+VRP.
 21 Art. 5 und 33 GerG, sGS 941.1.
-22 Art. 64 GerG, sGS 941.1.
-23 Fassung gemäss III. Nachtrag.
-
-24 Aufgehoben durch II. NG.
-25 Geändert durch III. Nachtrag zum GerG.
-26 Art. 6 GerG, sGS 941.1.
-27 Geändert durch III. Nachtrag zum GerG.
-28 Art. 13 GerG, sGS 941.1.
+22 Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher
+Paare vom 18. Juni 2004, SR 211.231.
+23 Art. 64 GerG, sGS 941.1.
+24 Fassung gemäss III. Nachtrag.
+25 Aufgehoben durch II. NG.
+26 Geändert durch III. Nachtrag zum GerG.
+27 Art. 6 GerG, sGS 941.1.
+28 Geändert durch III. Nachtrag zum GerG.
 29 Art. 13 GerG, sGS 941.1.
-30 Art. 944 ff. des BG betreffend die Ergänzung des Schweizerischen
+30 Art. 13 GerG, sGS 941.1.
+31 Art. 944 ff. des BG betreffend die Ergänzung des Schweizerischen
 Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
 220.
-31 Art. 552 ff. des BG betreffend die Ergänzung des Schweizerischen
+32 Art. 552 ff. des BG betreffend die Ergänzung des Schweizerischen
 Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
 220.
-32 BG über den Schutz von Marken und Herkunftsangaben
+33 BG über den Schutz von Marken und Herkunftsangaben
 (Markenschutzgesetz) vom 28. August 1992, SR 232.11.
-33 BG über den Schutz von Design vom 5. Oktober 2001, SR 232.12.
-34 BG über die Erfindungspatente (Patentgesetz) vom 25. Juni 1954, SR
-232.14.
-35 Art. 2 ff. des BG gegen den unlauteren Wettbewerb vom 19. Dezember
+34 BG über den Schutz von Design vom 5. Oktober 2001, SR 232.12.
+35 BG über die Erfindungspatente vom 25. Juni 1954, SR 232.14.
+36 Art. 2 ff. des BG gegen den unlauteren Wettbewerb vom 19. Dezember
 1986, SR 241.
-36 Art. 13 BG gegen den unlauteren Wettbewerb vom 19. Dezember 1986,
-SR 241; siehe Art. 11 lit. b dieses G.
-37 BG über Kartelle und andere Wettbewerbsbeschränkungen
+37 Art. 13 BG gegen den unlauteren Wettbewerb vom 19. Dezember 1986,
+SR 241.
+38 BG über Kartelle und andere Wettbewerbsbeschränkungen
 (Kartellgesetz) vom 6. Oktober 1995, SR 251.
-38 BG über die Anlagefonds (Anlagefondsgesetz) vom 18. März 1994, SR
+39 BG über die Anlagefonds (Anlagefondsgesetz) vom 18. März 1994, SR
 951.31.
-39 Art. 29 ff. und 36 ff. des BG über die Banken und Sparkassen
+40 Art. 29 ff. und 36 ff. des BG über die Banken und Sparkassen
 (Bankgengesetz) vom 8. November 1934, SR 952.0.
-40 Art. 1176 ff. des BG betreffend die Ergänzung des Schweizerischen
+41 Art. 1176 ff. des BG betreffend die Ergänzung des Schweizerischen
 Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
 220.
-41 Geändert durch III. Nachtrag zum GerG.
-42 Art. 11 und 12 GerG, sGS 941.1.
-43 sGS 911.1.
-44 Geändert durch III. Nachtrag zum GerG.
-45 Art. 11 und 12 GerG, sGS 941.1.
-46 Geändert durch III. Nachtrag zum GerG.
-47 Art. 11 und 12 GerG, sGS 941.1.
-48 Geändert durch III. Nachtrag zum GerG.
-49 Art. 11 und 12 GerG, sGS 941.1.
-50 Geändert durch III. Nachtrag zum GerG.
-51 Art. 11 und 12 GerG, sGS 941.1.
-52 sGS 911.1.
-53 Art. 3 Bst. f, Art. 17 und 36 ff. des Konk über die Schiedsgerichtsbarkeit,
+42 Geändert durch III. Nachtrag zum GerG.
+43 Art. 11 und 12 GerG, sGS 941.1.
+44 sGS 911.1.
+45 Geändert durch III. Nachtrag zum GerG.
+46 Art. 11 und 12 GerG, sGS 941.1.
+47 Geändert durch III. Nachtrag zum GerG.
+48 Art. 11 und 12 GerG, sGS 941.1.
+49 Geändert durch III. Nachtrag zum GerG.
+50 Art. 11 und 12 GerG, sGS 941.1.
+51 Geändert durch III. Nachtrag zum GerG.
+52 Art. 11 und 12 GerG, sGS 941.1.
+53 sGS 911.1.
+54 Art. 3 Bst. f, Art. 17 und 36 ff. des Konk über die Schiedsgerichtsbarkeit,
 sGS 961.71; Art. 191 Abs. 2 des BG über das Internationale Privatrecht vom
 18. Dezember 1987, SR 291.
-54 Art. 14 GerG, sGS 941.1.
-55 Fassung gemäss III. Nachtrag.
-56 SR 272.
-57 Aufgehoben durch III. Nachtrag.
-58 Art. 1 Abs. 4 KV, sGS 111.1.
-59 Siehe unter anderem Art. 4 MSG, sGS 215.1, und Art. 29 GesG, sGS
+55 Art. 14 GerG, sGS 941.1.
+56 Fassung gemäss III. Nachtrag.
+57 SR 272.
+58 Aufgehoben durch III. Nachtrag.
+59 Art. 1 Abs. 4 KV, sGS 111.1.
+60 Siehe unter anderem Art. 4 MSG, sGS 215.1, und Art. 29 GesG, sGS
+
 311.1.
-60 Aufgehoben durch III. Nachtrag.
 61 Aufgehoben durch III. Nachtrag.
 62 Aufgehoben durch III. Nachtrag.
 63 Aufgehoben durch III. Nachtrag.
@@ -2960,30 +2992,30 @@ sGS 961.71; Art. 191 Abs. 2 des BG über das Internationale Privatrecht vom
 69 Aufgehoben durch III. Nachtrag.
 70 Aufgehoben durch III. Nachtrag.
 71 Aufgehoben durch III. Nachtrag.
-72 Art. 11 und 53 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
+72 Aufgehoben durch III. Nachtrag.
+73 Art. 11 und 53 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
 1907, SR 210.
-73 Siehe unter anderem Art. 7121 Abs. 2 des Schweizerischen
+74 Siehe unter anderem Art. 7121 Abs. 2 des Schweizerischen
 Zivilgesetzbuchs vom 10. Dezember 1907, SR 210 und Art. 562 des BG
 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs (Fünfter
 Teil: Obligationenrecht) vom 30. März 1911, SR 220.
-74 Art. 13 und 54 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
+75 Art. 13 und 54 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
 1907, SR 210.
-
-75 Art. 304 und 407 des Schweizerischen Zivilgesetzbuchs vom 10.
+76 Art. 304 und 407 des Schweizerischen Zivilgesetzbuchs vom 10.
 Dezember 1907, SR 210.
-76 Art. 19 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907,
+77 Art. 19 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907,
 SR 210.
-77 AnwG, sGS 963.70; BG über die Freizügigkeit der Anwältinnen und
+78 AnwG, sGS 963.70; BG über die Freizügigkeit der Anwältinnen und
 Anwälte vom 23. Juni 2000, SR 935.61.
-78 Siehe unter anderem Art. 602 ff. des Schweizerischen Zivilgesetzbuchs
+79 Siehe unter anderem Art. 602 ff. des Schweizerischen Zivilgesetzbuchs
 vom 10. Dezember 1907, SR 210.
-79 Siehe unter anderem Art. 560 und 602 des Schweizerischen
+80 Siehe unter anderem Art. 560 und 602 des Schweizerischen
 Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
-80 Art. 25, 111, 148, 157, 250, 265a, 279 und 284 des BG über
+81 Art. 25, 111, 148, 157, 250, 265a, 279 und 284 des BG über
 Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1; Art. 15 der
 eidgV betreffend das Verfahren bei der Gewährleistung im Viehhandel vom
 14. November 1911, SR 221.211.22.
-81 Art. 280 Abs. 1 und Art. 329 Abs. 3 des Schweizerischen
+82 Art. 280 Abs. 1 und Art. 329 Abs. 3 des Schweizerischen
 Zivilgesetzbuchs vom 10. Dezember 1907, SR 210; Art. 274d Abs. 1 und Art.
 343 Abs. 2 des BG betreffend die Ergänzung des Schweizerischen
 Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
@@ -2992,22 +3024,20 @@ Oktober 1985, SR 221.213.2; Art. 13 des BG gegen den unlauteren
 Wettbewerb vom 19. Dezember 1986, SR 241; eidgV über die
 Streitwertgrenzen im Verfahren des Konsumentenschutzes und des
 unlauteren Wettbewerbes vom 14. Dezember 1987, SR 944.8.
-82 Vgl. Art. 44 und 79 GerG, sGS 941.1.
-83 Art. 78 Abs. 2 GerG; vgl. Art. 77 Abs. 2 GerG, sGS 941.1.
-84 Art. 586 Abs. 3 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
+83 Vgl. Art. 44 und 79 GerG, sGS 941.1.
+84 Art. 78 Abs. 2 GerG; vgl. Art. 77 Abs. 2 GerG, sGS 941.1.
+85 Art. 586 Abs. 3 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
 1907, SR 210; Art. 207 des BG über Schuldbetreibung und Konkurs vom 11.
 April 1889, SR 281.1.
-85 Fassung gemäss II. NG.
-86 Art. 120 ff. des BG betreffend die Ergänzung des Schweizerischen
+86 Fassung gemäss II. NG.
+87 Art. 120 ff. des BG betreffend die Ergänzung des Schweizerischen
 Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
 220.
-87 Art. 4 des Konk über die Schiedsgerichtsbarkeit, sGS 961.71; Art. 178
+88 Art. 4 des Konk über die Schiedsgerichtsbarkeit, sGS 961.71; Art. 178
 des BG über das Internationale Privatrecht vom 18. Dezember 1987, SR 291.
-88 Vgl. Art. 66 GerG, sGS 941.1.
-89 Art. 73 ff. GerG, sGS 941.1.
-90 Art. 75 GerG, sGS 941.1.
-91 Art. 51 Abs. 1 lit. d des BG über die Organisation der Bundesrechtspflege
-vom 16. Dezember 1943, SR 173.110.
+89 Vgl. Art. 66 GerG, sGS 941.1.
+90 Art. 73 ff. GerG, sGS 941.1.
+91 Art. 75 GerG, sGS 941.1.
 92 Art. 63 Abs. 2 GerG, sGS 941.1.
 93 Art. 16 Abs. 1 des BG über das Internationale Privatrecht vom 18.
 Dezember 1987, SR 291.
@@ -3022,34 +3052,35 @@ landwirtschaftliche Pacht vom 4. Oktober 1985, SR 221.213.2.
 SR 210; Art. 97 Abs. 2 und Art. 128 dieses G.
 97 Art. 307 des Schweizerischen Strafgesetzbuches vom 21. Dezember
 1937, SR 311.0.
-98 Art. 82 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937,
-SR 311.0.
-99 Art. 89 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937,
-SR 311.0.
-100 Art. 55 GerG, sGS 941.1.
-101 Art. 307 des Schweizerischen Strafgesetzbuches vom 21. Dezember
+
+98 Art. 55 GerG, sGS 941.1.
+99 Art. 307 des Schweizerischen Strafgesetzbuches vom 21. Dezember
 1937, SR 311.0.
-102 Art. 55 GerG, sGS 941.1.
-103 Art. 304 und 407 des Schweizerischen Zivilgesetzbuchs vom 10.
+100 Art. 55 GerG, sGS 941.1.
+101 Art. 304 und 407 des Schweizerischen Zivilgesetzbuchs vom 10.
 Dezember 1907, SR 210.
-104 Art. 530 ff., 552 ff. und 594 ff. des BG betreffend die Ergänzung des
+102 Art. 530 ff., 552 ff. und 594 ff. des BG betreffend die Ergänzung des
 Schweizerischen Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30.
 März 1911, SR 220.
-105 Art. 55 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907,
+103 Art. 55 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907,
 SR 210.
-106 Art. 197 ff. des BG über Schuldbetreibung und Konkurs vom 11. April
+104 Art. 197 ff. des BG über Schuldbetreibung und Konkurs vom 11. April
 1889, SR 281.1.
-107 Art. 240 ff. des BG über Schuldbetreibung und Konkurs vom 11. April
+105 Art. 240 ff. des BG über Schuldbetreibung und Konkurs vom 11. April
 1889, SR 281.1.
-
-108 Art. 16 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907,
+106 Art. 16 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907,
 SR 210.
-109 Art. 306 des Schweizerischen Strafgesetzbuches vom 21. Dezember
+107 Art. 306 des Schweizerischen Strafgesetzbuches vom 21. Dezember
 1937, SR 311.0.
-110 Art. 20 und 21 des Schweizerischen Zivilgesetzbuchs vom 10.
-Dezember 1907, SR 210.
-111 Art. 90 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907,
+108 Geändert durch V. Nachtrag zum VRP.
+109 Art. 20 und 21 des Schweizerischen Zivilgesetzbuchs vom
+10. Dezember 1907, SR 210, in der Fassung von Ziff. 8 des Anhangs zum BG
+über die eingetragene Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni
+2004, SR 211.231.
+110 Art. 90 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907,
 SR 210.
+111 Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher
+Paare vom 18. Juni 2004, SR 211.231.
 112 Art. 299 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
 1907, SR 210.
 113 Art. 316 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
@@ -3069,54 +3100,65 @@ Dezember 1937, SR 311.0.
 121 Art. 162 StG, sGS 811.1; Art. 38 GerG, sGS 941.1.
 122 Justiz- und Polizeidepartement; Art. 26 lit. b GeschR, sGS 141.3.
 123 Geändert durch III. Nachtrag zum GerG.
-124 Fassung gemäss II. NG.
-125 Art. 256 ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
+124 Geändert durch Abschnitt II Ziffer 6 des IV. Nachtrags zum
+Gerichtsgesetz vom 2. Juni 2008, siehe Abstimmungsvorlage ABl 2008, 1745
+ff. Die ab 1. Oktober 2008 angewendete Änderung ist aus
+publikationstechnischen Gründen in der elektronischen Fassung der
+Gesetzessammlung noch nicht nachgeführt!
+125 Fassung gemäss II. NG.
+126 Art. 256 ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
 1907, SR 210.
-126 Art. 260a ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
+127 Art. 260a ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
 1907, SR 210.
-127 Aufgehoben durch NG zum EG zum BG über Schuldbetreibung und
+128 Aufgehoben durch NG zum EG zum BG über Schuldbetreibung und
 Konkurs.
-128 Fassung gemäss II. NG.
-129 Eingefügt durch II. NG.
-130 Art. 19 GBBV, sGS 914.31.
-131 Siehe unter anderem Art. 250 des BG über Schuldbetreibung und
+129 Fassung gemäss II. NG.
+130 Eingefügt durch II. NG.
+131 Art. 19 GBBV, sGS 914.31.
+132 Siehe unter anderem Art. 250 des BG über Schuldbetreibung und
 Konkurs vom 11. April 1889, SR 281.1.
-132 Art. 73, 74, 78 Abs. 2 und Art. 80 GerG, sGS 941.1.
-133 Art. 3 GerG, sGS 941.1.
-134 Art. 81 GerG, sGS 941.1.
-135 Art. 81 GerG, sGS 941.1.
-136 Art. 253 ff. des BG betreffend die Ergänzung des Schweizerischen
+133 Art. 73, 74, 78 Abs. 2 und Art. 80 GerG, sGS 941.1.
+134 Geändert durch V. Nachtrag zur VRP.
+135 Geändert durch Abschnitt II Ziffer 6 des IV. Nachtrags zum
+Gerichtsgesetz vom 2. Juni 2008, siehe Abstimmungsvorlage ABl 2008, 1745
+ff. Die ab 1. Oktober 2008 angewendete Änderung ist aus
+publikationstechnischen Gründen in der elektronischen Fassung der
+Gesetzessammlung noch nicht nachgeführt!
+136 Art. 3 GerG, sGS 941.1.
+
+137 Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher
+Paare vom 18. Juni 2004, SR 211.231.
+138 Art. 81 GerG, sGS 941.1.
+139 Art. 81 GerG, sGS 941.1.
+140 Art. 253 ff. des BG betreffend die Ergänzung des Schweizerischen
 Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
 220.
-137 Geändert durch III. Nachtrag zum GerG.
-138 Geändert durch III. Nachtrag zum GerG.
-139 Geändert durch III. Nachtrag zum GerG.
-140 Geändert durch III. Nachtrag zum GerG.
-141 Vgl. Art. 70 ff. GerG, sGS 941.1.
-142 Zweiter Satz aufgehoben durch II. NG.
-143 Art. 64 f. GerG, sGS 941.1.
-144 Art. 44 Abs. 2, Art. 78 und 79 GerG, sGS 941.1.
-145 Art. 58 dieses G.
-146 Vgl. Art. 60 ff. GerG, sGS 941.1.
-147 Art. 78 und 80 GerG, sGS 941.1.
-148 Art. 52 GerG, sGS 941.1.
-149 Art. 55 ff. GerG, sGS 941.1.
-150 Art. 80 dieses G.
-151 Art. 81 GerG, sGS 941.1.
-152 Geändert durch III. Nachtrag zum GerG.
-153 Geändert durch III. Nachtrag zum GerG.
-154 Vgl. Art. 64 und 65 GerG, sGS 941.1.
-155 Art. 70 ff. GerG, sGS 941.1.
-156 Art. 44 Abs. 2, Art. 78 und 79 GerG, sGS 941.1.
-157 Vgl. Art. 64 und 65 GerG, sGS 941.1.
+141 Geändert durch III. Nachtrag zum GerG.
+142 Geändert durch III. Nachtrag zum GerG.
+143 Geändert durch III. Nachtrag zum GerG.
+144 Geändert durch III. Nachtrag zum GerG.
+145 Vgl. Art. 70 ff. GerG, sGS 941.1.
+146 Zweiter Satz aufgehoben durch II. NG.
+147 Art. 64 f. GerG, sGS 941.1.
+148 Art. 44 Abs. 2, Art. 78 und 79 GerG, sGS 941.1.
+149 Vgl. Art. 60 ff. GerG, sGS 941.1.
+150 Art. 78 und 80 GerG, sGS 941.1.
+151 Art. 52 GerG, sGS 941.1.
+152 Art. 55 ff. GerG, sGS 941.1.
+153 Art. 81 GerG, sGS 941.1.
+154 Geändert durch III. Nachtrag zum GerG.
+155 Geändert durch III. Nachtrag zum GerG.
+156 Vgl. Art. 64 und 65 GerG, sGS 941.1.
+157 Art. 70 ff. GerG, sGS 941.1.
 158 Art. 44 Abs. 2, Art. 78 und 79 GerG, sGS 941.1.
-159 Art. 70 ff. GerG, sGS 941.1.
+159 Vgl. Art. 64 und 65 GerG, sGS 941.1.
 160 Art. 44 Abs. 2, Art. 78 und 79 GerG, sGS 941.1.
-161 Vgl. Art. 64 und 65 GerG, sGS 941.1.
-162 Geändert durch III. Nachtrag zum GerG.
-
-163 Art. 81 GerG, sGS 941.1.
-164 Art. 280 Abs. 1 und Art. 329 Abs. 3 des Schweizerischen
+161 Art. 70 ff. GerG, sGS 941.1.
+162 Art. 44 Abs. 2, Art. 78 und 79 GerG, sGS 941.1.
+163 Vgl. Art. 64 und 65 GerG, sGS 941.1.
+164 Geändert durch III. Nachtrag zum GerG.
+165 Art. 81 GerG, sGS 941.1.
+166 Art. 280 Abs. 1 und Art. 329 Abs. 3 des Schweizerischen
 Zivilgesetzbuchs vom 10. Dezember 1907, SR 210; Art. 274d Abs. 1 und
 Art. 343 Abs. 2 des BG betreffend die Ergänzung des Schweizerischen
 Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
@@ -3125,211 +3167,241 @@ Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
 Wettbewerb vom 19. Dezember 1986, SR 241; eidgV über die
 Streitwertgrenzen im Verfahren des Konsumentenschutzes und des
 unlauteren Wettbewerbs vom 14. Dezember 1987, SR 944.8.
-165 Art. 25, 111, 148, 157, 250, 265a, 279 und 284 des BG über
+167 Art. 25, 111, 148, 157, 250, 265a, 279 und 284 des BG über
 Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1; Art. 15 der
 eidgV betreffend das Verfahren bei der Gewährleistung im Viehhandel vom
 14. November 1911, SR 221.211.22.
-166 Geändert durch III. Nachtrag zum GerG.
-167 Fassung gemäss II. NG.
-168 Fassung gemäss II. NG.
-169 Art. 64 und 65 GerG, sGS 941.1.
-170 Art. 64 und 65 GerG, sGS 941.1.
-171 Geändert durch III. Nachtrag zum GerG.
+168 Geändert durch V. Nachtrag zur VRP.
+169 Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher
+Paare vom 18. Juni 2004, SR 211.231.
+170 Geändert durch V. Nachtrag zur VRP.
+171 Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher
+Paare vom 18. Juni 2004, SR 211.231.
 172 Art. 64 und 65 GerG, sGS 941.1.
-173 Art. 8bis dieses Erlasses.
-174 Art. 57, 159 und 163 dieses G.
-175 Art. 92 f. dieses G.
-176 Art. 64 und 65 GerG, sGS 941.1.
-177 Fassung gemäss II. NG.
-178 Art. 926 ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
+173 Geändert durch III. Nachtrag zum GerG.
+174 Art. 64 und 65 GerG, sGS 941.1.
+175 Art. 8bis dieses Erlasses.
+176 Art. 57, 159 und 163 dieses G.
+177 Geändert durch V. Nachtrag zur VRP.
+178 Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher
+Paare vom 18. Juni 2004, SR 211.231.
+179 Art. 64 und 65 GerG, sGS 941.1.
+180 Geändert durch V. Nachtrag zur VRP.
+181 Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher
+Paare vom 18. Juni 2004, SR 211.231.
+182 Geändert durch V. Nachtrag zur VRP.
+183 Art. 926 ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
 1907, SR 210.
-179 Art. 306 Abs. 2 dieses G.
-180 Art. 306 Abs. 2 dieses G.
-181 Art. 306 Abs. 2 dieses G.
-182 Geändert durch NG zum EG zum BG über Schuldbetreibung und
-Konkurs.
-183 Art. 306 Abs. 2 dieses G.
-184 Geändert durch NG zum EG zum BG über Schuldbetreibung und
-Konkurs.
-185 Art. 306 Abs. 2 dieses G.
-186 Art. 306 Abs. 2 dieses G.
+184 BG über die eingetragene Partnerschaft gleichgeschlechtlicher Paare
+vom 18. Juni 2004, SR 211.231.
+185 Geändert durch V. Nachtrag zur VRP.
+186 Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher
+Paare vom 18. Juni 2004, SR 211.231.
 187 Art. 306 Abs. 2 dieses G.
+
 188 Art. 70 ff. GerG, sGS 941.1.
 189 Art. 73 ff. GerG, sGS 941.1.
-190 Art. 272 des BG über Schuldbetreibung und Konkurs vom 11. April
-1889, SR 281.1; Ziff. 12 des Anhangs zur ZPV, sGS 961.21.
-191 Eingefügt durch NG zum EG zum BG über Schuldbetreibung und
+190 Geändert durch V. Nachtrag zur VRP.
+191 Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher
+Paare vom 18. Juni 2004, SR 211.231.
+192 Art. 272 des BG über Schuldbetreibung und Konkurs vom 11. April
+1889, SR 281.1; Ziff. 12 des Anhangs 1 zur ZPV, sGS 961.21.
+193 Eingefügt durch NG zum EG zum BG über Schuldbetreibung und
 Konkurs.
-192 Art. 35 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907,
-SR 210; Ziff. 15 des Anhangs zur ZPV, sGS 961.21.
-193 Art. 971, 978, 981 ff., 1072 ff., 1098 und 1143 des BG betreffend die
+194 Art. 35 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907,
+SR 210; Ziff. 15 des Anhangs 1 zur ZPV, sGS 961.21.
+195 Art. 971, 978, 981 ff., 1072 ff., 1098 und 1143 des BG betreffend die
 Ergänzung des Schweizerischen Zivilgesetzbuchs (Fünfter Teil:
-Obligationenrecht) vom 30. März 1911, SR 220; Ziff. 80 des Anhangs zur
+Obligationenrecht) vom 30. März 1911, SR 220; Ziff. 80 des Anhangs 1 zur
 ZPV, sGS 961.21.
-194 Art. 36 Abs. 2 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
+196 Art. 36 Abs. 2 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
 1907, SR 210; Art. 983, 984, 1075 ff., 1098 und 1143 Ziff. 19 des BG
 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs (Fünfter
 Teil: Obligationenrecht) vom 30. März 1911, SR 220.
-195 Geändert durch III. Nachtrag zum GerG.
-196 sGS 911.1.
-197 Fassung gemäss II. NG.
-198 Art. 80 ff. und 279 des BG über Schuldbetreibung und Konkurs vom 11.
-April 1889, SR 281.1; Ziff. 3 des Anhangs zur ZPV, sGS 961.21.
-199 Eingefügt durch II. NG.
-200 Eingefügt durch II. NG.
-201 Art. 276 ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
+197 Geändert durch III. Nachtrag zum GerG.
+198 sGS 911.1.
+199 Geändert durch V. Nachtrag zum VRP.
+200 Geändert durch Abschnitt II Ziffer 6 des IV. Nachtrags zum
+Gerichtsgesetz vom 2. Juni 2008, siehe Abstimmungsvorlage ABl 2008, 1745
+ff. Die ab 1. Oktober 2008 angewendete Änderung ist aus
+publikationstechnischen Gründen in der elektronischen Fassung der
+Gesetzessammlung noch nicht nachgeführt!
+201 Art. 80 ff. und 279 des BG über Schuldbetreibung und Konkurs vom
+11. April 1889, SR 281.1; Ziff. 3 des Anhangs 1 zur ZPV, sGS 961.21.
+202 Art. 276 ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
 1907, SR 210.
-202 Art. 77 ff. und 82 ff. GerG, sGS 941.1.
-203 Art. 73 ff. GerG, sGS 941.1.
-204 Art. 70 ff. GerG, sGS 941.1.
-205 Zweiter Satz aufgehoben durch NG zum EG zum BG über
+203 Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher
+Paare vom 18. Juni 2004, SR 211.231.
+204 Art. 77 ff. und 82 ff. GerG, sGS 941.1.
+205 Art. 73 ff. GerG, sGS 941.1.
+206 Art. 70 ff. GerG, sGS 941.1.
+207 Zweiter Satz aufgehoben durch NG zum EG zum BG über
 Schuldbetreibung und Konkurs.
-206 Art. 76 des BG über Schuldbetreibung und Konkurs vom 11. April
-1889, SR 281.1.
-207 Art. 77 ff. und 82 ff. GerG, sGS 941.1.
-
-208 Geändert durch III. Nachtrag zum GerG.
-209 sGS 911.1.
-210 Fassung gemäss II. NG.
-211 Art. 77 ff. und 82 ff. GerG, sGS 941.1.
-212 Art. 73 ff. GerG; Art. 86 dieses G.
-213 Art. 70 ff. GerG, sGS 941.1.
-214 Art. 77 ff. und 82 ff. GerG, sGS 941.1.
-215 Fassung gemäss II. NG.
-216 Art. 280 Abs. 1 und Art. 329 Abs. 3 des Schweizerischen
-Zivilgesetzbuchs vom 10. Dezember 1907, SR 210; Art.13 des BG gegen den
+208 Art. 77 ff. und 82 ff. GerG, sGS 941.1.
+209 Geändert durch V. Nachtrag zur VRP.
+210 Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher
+Paare vom 18. Juni 2004, SR 211.231.
+211 sGS 911.1.
+212 Fassung gemäss II. NG.
+213 Art. 77 ff. und 82 ff. GerG, sGS 941.1.
+214 Art. 73 ff. GerG; Art. 86 dieses G.
+215 Art. 70 ff. GerG, sGS 941.1.
+216 Art. 77 ff. und 82 ff. GerG, sGS 941.1.
+217 Geändert durch V. Nachtrag zur VRP.
+218 Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher
+Paare vom 18. Juni 2004, SR 211.231.
+219 Art. 280 Abs. 1 und Art. 329 Abs. 3 des Schweizerischen
+Zivilgesetzbuchs vom 10. Dezember 1907, SR 210; Art. 13 des BG gegen den
 unlauteren Wettbewerb vom 19. Dezember 1986, SR 241.
-217 Art. 19 GBBV, sGS 914.31.
-218 Fassung gemäss II. NG.
-219 Abs. 2 aufgehoben durch II. NG.
-220 Fassung gemäss II. NG.
+220 Art. 19 GBBV, sGS 914.31.
 221 Fassung gemäss II. NG.
-222 Fassung gemäss II. NG.
+222 Abs. 2 aufgehoben durch II. NG.
 223 Fassung gemäss II. NG.
-224 Art. 280 Abs. 1 und Art. 329 Abs. 3 des Schweizerischen
-Zivilgesetzbuchs vom 10. Dezember 1907, SR 210; Art. 274d Abs. 1 und Art.
-343 Abs. 2 des BG betreffend die Ergänzung des Schweizerischen
-Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
+224 Fassung gemäss II. NG.
+225 Fassung gemäss II. NG.
+226 Geändert durch V. Nachtrag zur VRP.
+227 Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher
+Paare vom 18. Juni 2004, SR 211.231.
+228 Art. 280 Abs. 1 und Art. 329 Abs. 3 des Schweizerischen
+Zivilgesetzbuches vom 10. Dezember 1907, SR 210; Art. 274 d Abs. 1 und
+Art. 343 Abs. 2 des BG betreffend die Ergänzung des Schweizerischen
+Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
 220; Art. 47 des BG über die landwirtschaftliche Pacht vom 4. Oktober 1985,
-SR 221.213.2; Art. 13 des BG gegen den unlauteren Wettbewerb vom 19.
-Dezember 1986, SR 241; eidgV über die Streitwertgrenzen im Verfahren des
-Konsumentenschutzes und des unlauteren Wettbewerbes vom 14. Dezember
-1987, SR 944.8.
-225 Art. 25, 111, 148, 157, 250, 265a, 279 und 284 des BG über
+SR 221.213.2; Art. 13 des BG gegen den unlauteren Wettbewerb vom
+19. Dezember 1986, SR 241; eidgV über die Streitwertgrenzen im Verfahren
+des Konsumentenschutzes und des unlauteren Wettbewerbs vom 7. März
+2003, SR 944.8.
+
+229 Art. 25, 111, 148, 157, 250, 265a, 279 und 284 des BG über
 Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1; Art. 15 der
 eidgV betreffend das Verfahren bei der Gewährleistung im Viehhandel vom
 14. November 1911, SR 221.211.22.
-226 Art. 43 ff. des BG über die Organisation der Bundesrechtspflege vom
-16. Dezember 1943, SR 173.110.
-227 Art. 68 ff. des BG über die Organisation der Bundesrechtspflege vom
-16. Dezember 1943, SR 173.110.
-228 Art. 77 ff. und 82 ff. GerG, sGS 941.1.
-229 Art. 73 ff. GerG, sGS 941.1.
-230 Art. 70 ff. GerG, sGS 941.1.
+230 Geändert durch Abschnitt II Ziffer 6 des IV. Nachtrags zum
+Gerichtsgesetz vom 2. Juni 2008, siehe Abstimmungsvorlage ABl 2008, 1745
+ff. Die ab 1. Oktober 2008 angewendete Änderung ist aus
+publikationstechnischen Gründen in der elektronischen Fassung der
+Gesetzessammlung noch nicht nachgeführt!
 231 Art. 77 ff. und 82 ff. GerG, sGS 941.1.
-232 Art. 77 ff. und 82 ff. GerG, sGS 941.1.
+232 Art. 73 ff. GerG, sGS 941.1.
 233 Art. 70 ff. GerG, sGS 941.1.
-234 Art. 70 ff. GerG, sGS 941.1.
-235 Geändert durch III. Nachtrag zum GerG.
-236 Eingefügt durch III. Nachtrag zum GerG.
+234 Art. 77 ff. und 82 ff. GerG, sGS 941.1.
+235 Geändert durch V. Nachtrag zur VRP.
+236 Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher
+Paare vom 18.Juni 2004, SR 211.231.
 237 Art. 77 ff. und 82 ff. GerG, sGS 941.1.
 238 Art. 70 ff. GerG, sGS 941.1.
-239 Art. 12 ff. DG, sGS 161.3.
-240 Art. 49 ff. StP, sGS 962.1.
-241 Art. 85 ff. GerG, sGS 941.1.
-242 Art. 93 ff. GerG, sGS 941.1.
-243 Vgl. GKT, sGS 941.12.
-244 Art. 77 ff. und 82 ff. GerG, sGS 941.1.
-245 Art. 274d Abs. 2 des BG betreffend die Ergänzung des Schweizerischen
+239 Art. 70 ff. GerG, sGS 941.1.
+240 Geändert durch III. Nachtrag zum GerG.
+241 Eingefügt durch III. Nachtrag zum GerG.
+242 Art. 77 ff. und 82 ff. GerG, sGS 941.1.
+243 Art. 70 ff. GerG, sGS 941.1.
+244 Art. 12 ff. DG, sGS 161.3.
+245 Art. 166 ff. StP, sGS 962.1.
+246 Art. 85 ff. GerG, sGS 941.1.
+247 Art. 93 ff. GerG, sGS 941.1.
+248 Vgl. GKT, sGS 941.12.
+249 Art. 77 ff. und 82 ff. GerG, sGS 941.1.
+250 Art. 274d Abs. 2 des BG betreffend die Ergänzung des Schweizerischen
 Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
 220.
-246 Geändert durch III. Nachtrag zum GerG.
-247 Art. 44 ff. dieses G.
-248 Art. 48 ff. dieses G.
-249 Vgl. Art. 143 ff. des BG betreffend die Ergänzung des Schweizerischen
+251 Geändert durch III. Nachtrag zum GerG.
+252 Art. 44 ff. dieses G.
+253 Art. 48 ff. dieses G.
+254 Vgl. Art. 143 ff. des BG betreffend die Ergänzung des Schweizerischen
 Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
 220.
-250 Art. 48 ff. dieses G.
-251 Art. 53 dieses G.
-252 Vgl. Art. 143 ff. des BG betreffend die Ergänzung des Schweizerischen
+255 Art. 48 ff. dieses G.
+256 Art. 53 dieses G.
+257 Vgl. Art. 143 ff. des BG betreffend die Ergänzung des Schweizerischen
 Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
 220.
-253 GKT, sGS 941.12.
-254 Art. 93 dieses G; Art. 59 GerG, sGS 941.1.
-255 Geändert durch III. Nachtrag zum GerG.
-256 Art. 52 ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
+258 GKT, sGS 941.12.
+259 Art. 93 dieses G; Art. 59 GerG, sGS 941.1.
+260 Geändert durch V. Nachtrag zur VRP.
+261 Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher
+Paare vom 18.Juni 2004, SR 211.231.
+262 Art. 52 ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
 1907, SR 210.
-257 Art. 552 ff. des BG betreffend die Ergänzung des Schweizerischen
-
+263 Art. 552 ff. des BG betreffend die Ergänzung des Schweizerischen
 Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
 220.
-258 Siehe unter anderem Art. 593 ff. des Schweizerischen Zivilgesetzbuchs
+264 Siehe unter anderem Art. 593 ff. des Schweizerischen Zivilgesetzbuchs
 vom 10. Dezember 1907, SR 210.
-259 Abs. 2 aufgehoben durch II. NG.
-260 Abs. 2 aufgehoben durch II. NG.
-261 Fassung gemäss II. NG.
-262 BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1.
-263 Aufgehoben durch VIII. Nachtrag zum EG zum Schweizerischen
+265 Abs. 2 aufgehoben durch II. NG.
+266 Abs. 2 aufgehoben durch II. NG.
+267 Fassung gemäss II. NG.
+268 Geändert durch Abschnitt II Ziffer 6 des IV. Nachtrags zum
+Gerichtsgesetz vom 2. Juni 2008, siehe Abstimmungsvorlage ABl 2008, 1745
+ff. Die ab 1. Oktober 2008 angewendete Änderung ist aus
+publikationstechnischen Gründen in der elektronischen Fassung der
+Gesetzessammlung noch nicht nachgeführt!
+269 BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1.
+270 Aufgehoben durch VIII. Nachtrag zum EG zum Schweizerischen
 Zivilgesetzbuch.
-264 sGS 962.1.
-265 Geändert durch III. Nachtrag zum GerG.
-266 Aufgehoben durch NG zum StVG.
-267 Geändert durch III. Nachtrag zum GerG.
-268 sGS 962.1.
-269 Geändert durch NG zum StVG.
-270 Fassung gemäss II. NG.
-271 Vgl. Art. 81 Abs. 2 des BG über Schuldbetreibung und Konkurs vom
+271 sGS 962.1.
+272 Geändert durch III. Nachtrag zum GerG.
+273 Aufgehoben durch NG zum StVG.
+274 Geändert durch III. Nachtrag zum GerG.
+275 sGS 962.1.
+276 Geändert durch NG zum StVG.
+
+277 Fassung gemäss II. NG.
+278 Vgl. Art. 81 Abs. 2 des BG über Schuldbetreibung und Konkurs vom
 11. April 1889, SR 281.1.
-272 Vgl. Art. 2 ZPV, sGS 961.21.
-273 Geändert durch III. Nachtrag zum GerG.
-274 Aufgehoben durch NG zum StVG.
-275 Geändert durch III. Nachtrag zum GerG.
-276 ZPV, sGS 961.21.
-277 VSch, sGS 961.22.
-278 Überholt durch II. NG zum BRG, nGS 27-75 (sGS 121.1).
-279 sGS 125.1.
-280 sGS 941.1.
-281 sGS 161.1.
-282 sGS 961.2.
-283 sGS 231.1.
-284 sGS 911.1.
-285 Überholt durch VIII. Nachtrag zum EG zum ZGB, nGS 39-63 (sGS
-911.1).
-286 Überholt durch VIII. Nachtrag zum EG zum ZGB, nGS 39-63 (sGS
-911.1).
-287 Überholt durch VIII. Nachtrag zum EG zum ZGB, nGS 39-63 (sGS
-911.1).
-288 Überholt durch NG zum GG, nGS 35-49 (sGS 151.2).
-289 Überholt durch VIII. Nachtrag zum EG zum ZGB, nGS 39-63 (sGS
-911.1).
-290 Überholt durch VIII. Nachtrag zum EG zum ZGB, nGS 39-63 (sGS
-911.1).
-291 Überholt durch VIII. Nachtrag zum EG zum ZGB, nGS 39-63 (sGS
-911.1).
-292 Überholt durch VIII. Nachtrag zum EG zum ZGB, nGS 39-63 (sGS
-911.1).
+279 Vgl. Art. 2 ZPV, sGS 961.21.
+280 Geändert durch III. Nachtrag zum GerG.
+281 Aufgehoben durch NG zum StVG.
+282 Geändert durch V. Nachtrag zur VRP.
+283 ZPV, sGS 961.21.
+284 Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher
+Paare vom 18.Juni 2004, SR 211.231.
+285 VSch, sGS 961.22.
+286 Überholt durch II. NG zum BRG, nGS 27-75 (sGS 121.1).
+287 sGS 125.1.
+288 sGS 941.1.
+289 sGS 161.1.
+290 sGS 961.2.
+291 sGS 231.1.
+292 sGS 911.1.
 293 Überholt durch VIII. Nachtrag zum EG zum ZGB, nGS 39-63 (sGS
 911.1).
 294 Überholt durch VIII. Nachtrag zum EG zum ZGB, nGS 39-63 (sGS
 911.1).
-295 Überholt durch Art. 102 StVG, sGS 140.1.
-296 Überholt durch VII. NG zum EG zum Schweizerischen Zivilgesetzbuch,
-nGS 31-53 (sGS 911.1).
-297 Überholt durch VII. NG zum EG zum Schweizerischen Zivilgesetzbuch,
-nGS 31-53 (sGS 911.1).
+295 Überholt durch VIII. Nachtrag zum EG zum ZGB, nGS 39-63 (sGS
+911.1).
+296 Überholt durch NG zum GG, nGS 35-49 (sGS 151.2).
+297 Überholt durch VIII. Nachtrag zum EG zum ZGB, nGS 39-63 (sGS
+911.1).
 298 Überholt durch VIII. Nachtrag zum EG zum ZGB, nGS 39-63 (sGS
 911.1).
-299 sGS 951.1.
-300 Überholt durch III. Nachtrag.
-301 Überholt durch II. NG zum VG, nGS 35-35 (sGS 161.1).
-302 Überholt durch II. NG zum VG, nGS 35-35 (sGS 161.1).
-303 Überholt durch III. Nachtrag.
-304 sGS 961.2.
-305 sGS 961.2.
-306 sGS 961.2.
-307 Überholt durch Art. 46 AnwG, sGS 963.70.
-308 Überholt durch Art. 346 StP, nGS 35-34 (sGS 962.1).
-309 sGS 971.1.
-310 1. Juli 1991.
-311 nGS 30-86.
-312 nGS 34-55.
+299 Überholt durch VIII. Nachtrag zum EG zum ZGB, nGS 39-63 (sGS
+911.1).
+300 Überholt durch VIII. Nachtrag zum EG zum ZGB, nGS 39-63 (sGS
+911.1).
+301 Überholt durch VIII. Nachtrag zum EG zum ZGB, nGS 39-63 (sGS
+911.1).
+302 Überholt durch VIII. Nachtrag zum EG zum ZGB, nGS 39-63 (sGS
+911.1).
+303 Überholt durch Art. 102 StVG, sGS 140.1.
+304 Überholt durch VII. NG zum EG zum Schweizerischen Zivilgesetzbuch,
+nGS 31-53 (sGS 911.1).
+305 Überholt durch VII. NG zum EG zum Schweizerischen Zivilgesetzbuch,
+nGS 31-53 (sGS 911.1).
+306 Überholt durch EG zum BG über das bäuerliche Bodenrecht, nGS 29-18
+(sGS 613.1).
+307 Überholt durch VIII. Nachtrag zum EG zum ZGB, nGS 39-63 (sGS
+911.1).
+308 sGS 951.1.
+309 Überholt durch III. Nachtrag.
+310 Überholt durch II. NG zum VG, nGS 35-35 (sGS 161.1).
+311 Überholt durch II. NG zum VG, nGS 35-35 (sGS 161.1).
+312 Überholt durch III. Nachtrag.
+313 sGS 961.2.
+314 sGS 961.2.
+315 sGS 961.2.
+316 Überholt durch Art. 46 AnwG, sGS 963.70.
+317 Überholt durch Art. 346 StP, nGS 35-34 (sGS 962.1).
+318 sGS 971.1.
+319 1. Juli 1991.
+320 nGS 30-86.
+321 nGS 34-55.
