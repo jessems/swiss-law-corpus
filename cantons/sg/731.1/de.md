@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "731.1"
 title: "Gesetz über die Raumplanung und das öffentliche Baurecht"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/76208/de"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/76209/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15243"
 format: "pdf"
 ---
@@ -488,15 +488,14 @@ c) zustimmende Entscheide der Bürgerschaft, wenn der Rekurrent im
 Auflageverfahren Einsprache erhoben hat;
 d) ablehnende Entscheide der Bürgerschaft, wenn eine Verletzung des
 Anspruches nach Art. 33 dieses Gesetzes geltend gemacht wird.
-2
-Die Regierung entscheidet Rekurse über Baureglement, Zonenplan und
-Schutzverordnung; im übrigen entscheidet das zuständige Departement.
 e) Genehmigung
-Art. 31. 65
-1
-Baureglement, Zonen-, Überbauungs-, Gestaltungs-, Deponie- und
+Art. 31.65
+1 Baureglement, Zonen-, Überbauungs-, Gestaltungs-, Deponie- und
 Abbaupläne sowie Schutzverordnungen bedürfen der Genehmigung des
 zuständigen Departementes.
+2
+Verfügungen des zuständigen Departementes können mit Rekurs bei der
+Regierung angefochten werden.
 f) Änderung
 Art. 32. 66
 1
@@ -1343,66 +1342,60 @@ Baugesuchsteller Gelegenheit, zu den Einsprachen Stellung zu nehmen.
 Die zuständige Gemeindebehörde entscheidet über öffentlich-rechtliche
 Einsprachen gleichzeitig mit der Erteilung oder Ablehnung der
 Baubewilligung.
-3 Bei privatrechtlichen Einsprachen 192 kann der Baugesuchsteller jederzeit
-das Verfahren auf dem Zivilrechtsweg einleiten. Ist dies nicht erfolgt, setzt
-die zuständige Gemeindebehörde im Einspracheentscheid dem Einsprecher
-eine Frist von vierzehn Tagen zur Einleitung dieses Verfahrens an. Verstreicht
-diese Frist unbenützt, so fällt die privatrechtliche Einsprache dahin.
-4
-Werden die Entscheidbefugnisse einer anderen Behörde als dem
-Gemeinderat übertragen, so kann das Baureglement bestimmen, dass ihre
-Entscheide unmittelbar an die kantonale Rekursinstanz weitergezogen werden
-können.
+3 Bei privatrechtlichen Einsprachen kann der Baugesuchsteller jederzeit das
+Verfahren auf dem Zivilrechtsweg einleiten. Ist dies nicht erfolgt, setzt die
+zuständige Gemeindebehörde im Einspracheentscheid dem Einsprecher eine
+Frist von vierzehn Tagen zur Einleitung dieses Verfahrens an. Verstreicht
+diese Frist unbenützt, fällt die privatrechtliche Einsprache dahin.
 c) Schadenersatzansprüche
 Art. 85.
-
-1 Über Schadenersatzansprüche 193 wegen offensichtlich unbegründeter oder
-
+1 Über Schadenersatzansprüche 192 wegen offensichtlich unbegründeter oder
 trölerischer Einsprachen wird im ordentlichen Gerichtsverfahren entschieden.
+Einsprachen gemäss Art. 684 ZGB 193
 
-Einsprachen gemäss Art. 684 ZGB 194
 Art. 86.
-1
-Privatrechtliche Einsprachen gegen die Erstellung von Bauten und Anlagen
+1 Privatrechtliche Einsprachen gegen die Erstellung von Bauten und Anlagen
 sind, soweit der Tatbestand einer übermässigen Einwirkung auf fremdes
-Eigentum gemäss Art. 684 des Schweizerischen Zivilgesetzbuches195 streitig
-ist, im öffentlich-rechtlichen Verfahren 196 zu entscheiden.
-2 Gleichzeitig mit dem Entscheid über die Baubewilligung ist in einer
+Eigentum gemäss Art. 684 des Schweizerischen Zivilgesetzbuches194 streitig
+ist, im öffentlich-rechtlichen Verfahren 195 zu entscheiden.
+2
+Gleichzeitig mit dem Entscheid über die Baubewilligung ist in einer
 gesonderten Verfügung über die privatrechtliche Einsprache gemäss Art. 684
-des Schweizerischen Zivilgesetzbuches197 zu entscheiden.
-3 Im Verfahren vor Verwaltungsgericht sind neue Rechtsbegehren,
+des Schweizerischen Zivilgesetzbuches196 zu entscheiden.
+3
+Im Verfahren vor Verwaltungsgericht sind neue Rechtsbegehren,
 Behauptungen und Beweisanträge, soweit sie den Tatbestand einer
-übermässigen Einwirkung betreffen, zulässig.198 Auf Begehren einer Partei
+übermässigen Einwirkung betreffen, zulässig.197 Auf Begehren einer Partei
 hat das Verwaltungsgericht eine mündliche Verhandlung durchzuführen.
-4
-Gegen die Entscheide des Verwaltungsgerichtes über die Anwendung von
-Art. 684 des Schweizerischen Zivilgesetzbuches199 sind die gleichen
+4 Gegen die Entscheide des Verwaltungsgerichtes über die Anwendung von
+Art. 684 des Schweizerischen Zivilgesetzbuches198 sind die gleichen
 Rechtsmittel an das Bundesgericht zulässig, die gegen privatrechtliche
-Entscheidungen des Kantonsgerichtes gegeben sind. 200
+Entscheidungen des Kantonsgerichtes gegeben sind. 199
 Baubewilligung
 a) im allgemeinen
-Art. 87.201
-1
-Die Baubewilligung ist zu erteilen, wenn keine im öffentlichen Recht
+Art. 87.200
+1 Die Baubewilligung ist zu erteilen, wenn keine im öffentlichen Recht
 begründeten Hindernisse vorliegen.
-2
-Die Baubewilligung kann mit einschränkenden Bedingungen und Auflagen
+2 Die Baubewilligung kann mit einschränkenden Bedingungen und Auflagen
 verbunden werden.
 3 Die zuständige Gemeindebehörde hat das Baugesuch ohne Verzug zu
 behandeln. Sie hat es mit andern Bewilligungsverfahren zu verbinden, wenn
 dadurch eine Vereinfachung erzielt werden kann.
 b) ausserhalb der Bauzonen
-Art. 87bis.202
-1 Vor Erteilung der Bewilligung für Bauten und Anlagen ausserhalb der
+Art. 87bis.201
+1
+Vor Erteilung der Bewilligung für Bauten und Anlagen ausserhalb der
 Bauzonen wird die von der Regierung bezeichnete kantonale Stelle angehört.
 Diese prüft, ob die Bauten und Anlagen dem Zweck der Nutzungszone
 entsprechen.
-2 Bewilligungen für Bauten und Anlagen, die dem Zweck der Nutzungszone
+2
+Bewilligungen für Bauten und Anlagen, die dem Zweck der Nutzungszone
 nicht entsprechen, werden nur mit Zustimmung der von der Regierung
 bezeichneten kantonalen Stelle erteilt.
 c) Geltungsdauer
 Art. 88.
-1 Die Baubewilligung erlischt, wenn die Bauarbeiten nicht innert Jahresfrist
+1
+Die Baubewilligung erlischt, wenn die Bauarbeiten nicht innert Jahresfrist
 nach Eintritt der Rechtskraft begonnen werden.
 2 Begonnene Arbeiten müssen ohne erhebliche Unterbrechung zu Ende
 geführt werden. Bleiben sie länger als ein Jahr eingestellt, so erlischt die
@@ -1416,88 +1409,89 @@ Art. 89.
 1 Mit den Bauarbeiten unter Einschluss von Grabarbeiten darf erst begonnen
 werden, wenn die Baubewilligung in Rechtskraft erwachsen ist. Vorbehalten
 bleiben die Erledigung privatrechtlicher Einsprachen und die Erteilung von
-Bewilligungen aufgrund besonderer Vorschriften.203
+Bewilligungen aufgrund besonderer Vorschriften.202
 Bauten und Anlagen im öffentlichen Interesse
-Art. 90. 204
+Art. 90. 203
 1 Besteht für eine Baute oder Anlage das Enteignungsrecht, so kann der
 Bauherr das Enteignungsverfahren einleiten, wenn er die Berechtigung einer
 privatrechtlichen Baueinsprache oder Klage auf Unterlassung eines solchen
 Bauvorhabens bestreitet.
 2 Wird die Zulässigkeit der Enteignung bejaht, so fällt die privatrechtliche
 Baueinsprache oder Klage auf Unterlassung dahin.
-
 Vorverfahren
 a) Grundsatz
-Art. 91. 205
-1 Wichtige Fragen im Zusammenhang mit Bauten oder Anlagen, die eine
+Art. 91. 204
+
+1
+
+Wichtige Fragen im Zusammenhang mit Bauten oder Anlagen, die eine
 Baubewilligung erfordern, können in einem Vorverfahren geklärt werden.
 2 Sind mehrere Behörden zuständig, richtet sich das Verfahren nach dem
-Gesetz über die Verfahrenskoordination in Bausachen206.
+Gesetz über die Verfahrenskoordination in Bausachen205.
+
 b) Wirkung
-Art. 92. 207
+Art. 92. 206
 1 Der Vorbescheid ist weder endgültig noch weiterziehbar.
-2
-Ist der Gesuchsteller mit dem ablehnenden Vorbescheid nicht
+2 Ist der Gesuchsteller mit dem ablehnenden Vorbescheid nicht
 einverstanden, kann er ein ordentliches Baugesuch einreichen.
 3 Treten im nachfolgenden Bewilligungsverfahren wesentliche Tatsachen
 oder Erwägungen auf, die im Vorverfahren nicht oder nicht in ihrer vollen
 Auswirkung bekannt waren, kann vom Vorbescheid abgewichen werden.
 
-VIERTER TEIL: NATUR- UND HEIMATSCHUTZ208
+VIERTER TEIL: NATUR- UND HEIMATSCHUTZ207
 Verunstaltungsverbot
 a) im allgemeinen
 Art. 93.
 1 Bauten und Anlagen, Ablagerungen und andere Eingriffe in das Gelände,
-die das Orts- oder Landschaftsbild verunstalten, sind untersagt.209
+die das Orts- oder Landschaftsbild verunstalten, sind untersagt.208
 2 Bei der Beurteilung ist dem Charakter der Gegend und der Art der Zone
 Rechnung zu tragen.
-3 Ausnahmen sind zulässig, soweit andere öffentliche Interessen,
-insbesondere die Förderung von Alternativenergieanlagen, überwiegen.210
-4
-Die Gemeinde kann für bestimmte Teile ihres Gebietes strengere
+3
+Ausnahmen sind zulässig, soweit andere öffentliche Interessen,
+insbesondere die Förderung von Alternativenergieanlagen, überwiegen.209
+4 Die Gemeinde kann für bestimmte Teile ihres Gebietes strengere
 Vorschriften aufstellen.
 b) Reklamen
 Art. 94.
 1 Reklamen haben sich in das Orts-, Strassen- oder Landschaftsbild so
 einzuordnen, dass eine befriedigende Gesamtwirkung erzielt wird. Die
-Gesetzgebung über den Strassenverkehr211 und über das Strassenwesen 212
+Gesetzgebung über den Strassenverkehr210 und über das Strassenwesen 211
 bleibt vorbehalten.
 c) Kies- und Lehmgruben, Steinbrüche und Deponien
-Art. 95.213
-1
-Bei Kies- und Lehmgruben, Steinbrüchen, Deponien sowie bei
+Art. 95.212
+1 Bei Kies- und Lehmgruben, Steinbrüchen, Deponien sowie bei
 Ablagerungen von Aushub- und Abräummaterial kann eine vorübergehende
 Verunstaltung des Orts- und Landschaftsbildes in Kauf genommen werden,
 wenn nach Durchführung des Abbaus oder des Deponievorgangs für die
 Schaffung einer befriedigenden Endgestaltung innert angemessener Frist
 Gewähr geboten ist.
-2 Auffüllungen werden innert angemessener Frist entweder vollendet oder in
+2
+Auffüllungen werden innert angemessener Frist entweder vollendet oder in
 einen ansprechenden Zustand versetzt.
 3 Die Endgestaltung wird vor Beginn der Ausbeutung oder des
 Deponievorgangs durch die Hinterlegung eines angemessenen Geldbetrages
 bei der zuständigen Gemeindebehörde oder durch Bürgschaftsleistung
 sichergestellt.
-Art. 95bis.214
+Art. 95bis.213
 1
 
 d) ausgediente Motorfahrzeuge
 Art. 96.
-1
-Das langfristige Abstellen ausgedienter Motorfahrzeuge im Freien ist
+1 Das langfristige Abstellen ausgedienter Motorfahrzeuge im Freien ist
 ausserhalb der hiefür bewilligten Ablagerungsplätze verboten.
-2
-Die Regierung 215 kann im Einvernehmen mit den politischen Gemeinden
+2 Die Regierung 214 kann im Einvernehmen mit den politischen Gemeinden
 regionale Sammelplätze bezeichnen und über die Beseitigung der darauf
 abgestellten ausgedienten Motorfahrzeuge die erforderlichen Vorschriften
-erlassen.216
+erlassen.215
 e) Antennenverbote
-Art. 97. 217
-1 Die politischen Gemeinden können im Baureglement, in Zonen-,
+Art. 97. 216
+1
+Die politischen Gemeinden können im Baureglement, in Zonen-,
 Überbauungs- und Gestaltungsplänen sowie durch Schutzverordnung für
-
 umgrenzte Gebiete das Errichten von Aussenantennen verbieten, wenn:
 a) dies für den Schutz bedeutender Orts- und Landschaftsbilder, von
 geschichtlichen Stätten oder von Natur- und Kunstdenkmälern notwendig
+
 ist, und
 b) der Empfang von Programmen, wie er mit durchschnittlichem
 Antennenaufwand möglich wäre, unter zumutbaren Bedingungen
@@ -1505,84 +1499,79 @@ gewährleistet bleibt.
 
 Besonderer Schutz
 a) Schutzgegenstände
-Art. 98. 218
-1
-Als Schutzgegenstände sind zu erhalten:
-a)219 Bäche, Flüsse, Seen und ihre Ufer;
-b)220 besonders schöne und naturkundlich oder kulturgeschichtlich wertvolle
+Art. 98. 217
+1 Als Schutzgegenstände sind zu erhalten:
+a)218 Bäche, Flüsse, Seen und ihre Ufer;
+b)219 besonders schöne und naturkundlich oder kulturgeschichtlich wertvolle
 Landschaften;
-c)221 bedeutende Ortsbilder, geschichtliche Stätten sowie Natur- und
+220
+c) bedeutende Ortsbilder, geschichtliche Stätten sowie Natur- und
 Kulturdenkmäler;
-222
-d) Lebensräume für schutzwürdige Tiere und Pflanzen;
+d)221 Lebensräume für schutzwürdige Tiere und Pflanzen;
 e) Aussichtspunkte von allgemeinem Interesse;
 f) künstlerisch oder geschichtlich wertvolle Bauten oder Bauteile;
 g) markante Einzelbäume und Gehölze.
-2
-Die Beseitigung oder die Beeinträchtigung von Schutzgegenständen darf nur
+2 Die Beseitigung oder die Beeinträchtigung von Schutzgegenständen darf nur
 bewilligt werden, wenn sich ein gewichtiges, das Interesse an der Erhaltung
 überwiegendes Bedürfnis nachweisen lässt. Für Lebensräume schutzwürdiger
 Tiere oder Pflanzen ist in der Regel Realersatz zu leisten.
 b) Schutzmassnahmen
 Art. 99.
-1
-Als Schutzmassnahmen sind Vereinbarungen mit dem Grundeigentümer
+1 Als Schutzmassnahmen sind Vereinbarungen mit dem Grundeigentümer
 oder die erforderlichen Verfügungen zu treffen. Der Gemeinderat kann die
 Schutzmassnahmen als öffentlich-rechtliche Eigentumsbeschränkung
-verfügen und im Grundbuch anmerken lassen.223, 224
-2 Wenn ein Bedürfnis besteht, sind Zonen-, Überbauungs- oder
+verfügen und im Grundbuch anmerken lassen.222, 223
+2
+Wenn ein Bedürfnis besteht, sind Zonen-, Überbauungs- oder
 Gestaltungspläne zu erlassen. Insbesondere sind Kernzonen nach Art. 15 und
-Grünzonen nach Art. 17 dieses Gesetzes vorzusehen.225
-3 Für grössere zusammenhängende Gebiete können die Schutzmassnahmen
-durch Verordnung226 festgelegt werden.
-4
-In Schutzverordnungen sowie in Zonen-, Überbauungs- oder
-Gestaltungsplänen können Eigentumsbeschränkungen227 aller Art, wie
+Grünzonen nach Art. 17 dieses Gesetzes vorzusehen.224
+3
+Für grössere zusammenhängende Gebiete können die Schutzmassnahmen
+durch Verordnung225 festgelegt werden.
+4 In Schutzverordnungen sowie in Zonen-, Überbauungs- oder
+Gestaltungsplänen können Eigentumsbeschränkungen226 aller Art, wie
 Bauverbote, Baubeschränkungen und Abbruchverbote, die zum Schutz
 erforderlich sind, angeordnet sowie Vorschriften über Bepflanzung, Nutzung
-und Zutritt erlassen werden.228
+und Zutritt erlassen werden.227
 c) Instandstellung
-Art. 100.229
-1
-Die politische Gemeinde kann auf ihre Kosten künstlerisch oder
+Art. 100.228
+1 Die politische Gemeinde kann auf ihre Kosten künstlerisch oder
 geschichtlich wertvolle Bauten oder Bauteile soweit instandstellen lassen, als
 es zur Sicherung des Fortbestandes der Bauten oder Bauteile erforderlich ist,
 wenn der Grundeigentümer dies nicht will oder dazu nicht in der Lage ist.
-2
-Der Eigentümer hat an diese Instandstellungskosten einen Beitrag zu leisten,
+2 Der Eigentümer hat an diese Instandstellungskosten einen Beitrag zu leisten,
 der dem wirtschaftlich nutzbaren Vorteil entspricht. Ist ihm das ohne
 erhebliche Beeinträchtigung seiner wirtschaftlichen Lage nicht möglich, so
 hat ihm die politische Gemeinde den Beitrag unter Aufrechnung der Zinsen
 angemessen zu stunden. Die Verfügung oder der Entscheid der politischen
 Gemeinde über die Beitragshöhe und über die Stundung kann durch Rekurs
-an die Verwaltungsrekurskommission230 weitergezogen werden.
+an die Verwaltungsrekurskommission229 weitergezogen werden.
 3
 Der Eigentümer kann innert dreissig Tagen seit der rechtskräftigen
-Festsetzung seines Beitrages die Enteignung231 des Schutzgegenstandes
+Festsetzung seines Beitrages die Enteignung230 des Schutzgegenstandes
 verlangen.
 d) Zuständigkeit
 Art. 101.
-1
-Die Schutzmassnahmen sind Sache des Gemeinderates. Wenn der
+1 Die Schutzmassnahmen sind Sache des Gemeinderates. Wenn der
 Schutzgegenstand auf dem Gebiete mehrerer Gemeinden liegt und diese sich
 nicht innert angemessener Frist auf ein gemeinsames Vorgehen einigen
 können, oder wenn eine Gemeinde ihre Aufgabe nicht erfüllt, ordnet die
-Regierung232 die Schutzmassnahmen an.
-2 Wird ein Zonen-, Überbauungs- oder Gestaltungsplan oder eine
+Regierung231 die Schutzmassnahmen an.
+2
+Wird ein Zonen-, Überbauungs- oder Gestaltungsplan oder eine
 Schutzverordnung erlassen, so ist das Auflageverfahren gemäss Art. 29 bis 33
-
 dieses Gesetzes durchzuführen.
-3
-Werden Schutzverordnungen durch die Regierung233 erlassen, so sind sie
+3 Werden Schutzverordnungen durch die Regierung232 erlassen, so sind sie
 den betroffenen Gemeinden zur Vernehmlassung zuzustellen und in diesen
-Gemeinden während dreissig Tagen öffentlich aufzulegen. Über Einsprachen
-entscheidet die Regierung234 abschliesslich.
 
-Art. 102.235
+Gemeinden während dreissig Tagen öffentlich aufzulegen. Über Einsprachen
+entscheidet die Regierung233 abschliesslich.
+
+Art. 102.234
 1
 
 Ökologischer Ausgleich
-Art. 102bis. 236
+Art. 102bis. 235
 1
 Die politische Gemeinde sorgt in intensiv genutzten Gebieten innerhalb und
 ausserhalb von Siedlungen für ökologischen Ausgleich mit Feldgehölzen,
@@ -1595,34 +1584,35 @@ Flächen zum ökologischen Ausgleich werden durch Vereinbarung gesichert.
 geschaffen wurden, können nach Ablauf der Vereinbarung rückgängig
 gemacht werden, soweit diese nichts anderes bestimmt.
 Staatsbeiträge
-Art. 103.237
-1 Der Staat richtet der politischen Gemeinde, der die Kosten nicht allein
-zugemutet werden können, Beiträge aus:238
+Art. 103.236
+1
+Der Staat richtet der politischen Gemeinde, der die Kosten nicht allein
+zugemutet werden können, Beiträge aus:237
 a) an die Kosten von Schutzmassnahmen für Natur- und Landschaftsschutz,
 wenn der Schutzgegenstand von wenigstens regionaler Bedeutung ist.
 Ausgenommen sind Beiträge an die Kosten nach dem Gesetz über die
-Abgeltung ökologischer Leistungen239;
+Abgeltung ökologischer Leistungen238;
 b) an die Kosten der Schaffung von Flächen zum ökologischen Ausgleich
 von wenigstens regionaler Bedeutung.
-2 240
+2 239
 ...
-Art. 104.241
+Art. 104.240
 1
 
 FÜNFTER TEIL: PLANUNGSZONE, LANDUMLEGUNG UND
-GRENZBEREINIGUNG242
-I. Planungszone243
+GRENZBEREINIGUNG241
+I. Planungszone242
 Voraussetzungen und Zuständigkeit
-Art. 105.244
-1 Ist der Erlass oder die Änderung eines Baureglementes, eines Zonen-,
+Art. 105.243
+1
+Ist der Erlass oder die Änderung eines Baureglementes, eines Zonen-,
 Überbauungs-, Gestaltungs-, Deponie- oder Abbauplanes oder einer
 Schutzverordnung oder ist eine Landumlegung angezeigt, kann die zuständige
 Gemeindebehörde das ganze Plangebiet oder Teile davon als Planungszone
 bestimmen.
 Wirkung
-Art. 106.245
-1
-Innerhalb der Planungszone darf nichts unternommen werden, was die
+Art. 106.244
+1 Innerhalb der Planungszone darf nichts unternommen werden, was die
 Nutzungsplanung erschweren könnte. Rechtskräftige Bewilligungen bleiben
 von der Planungszone unberührt.
 2
@@ -1630,30 +1620,32 @@ Bei Erlass der Planungszone legt die zuständige Gemeindebehörde deren
 Wirkungen im einzelnen fest. Sie kann Nutzungen, soweit sie nicht ohnehin
 eine Bewilligung erfordern, von einer Bewilligung abhängig machen.
 Dauer
-Art. 107.246
-1
-Planungszonen werden für längstens drei Jahre bestimmt.
-2 Die Frist kann um längstens zwei Jahre verlängert werden, wenn
+Art. 107.245
+1 Planungszonen werden für längstens drei Jahre bestimmt.
+2
+Die Frist kann um längstens zwei Jahre verlängert werden, wenn
 Rechtsmittelverfahren hängig sind oder andere triftige Gründe vorliegen.
 Verfahren und Rechtsschutz
-Art. 108.247
-1 Der Erlass und die Verlängerung der Frist einer Planungszone werden unter
+Art. 108.246
+1
+Der Erlass und die Verlängerung der Frist einer Planungszone werden unter
 Eröffnung einer Einsprachefrist von dreissig Tagen öffentlich bekannt
 gemacht und allen betroffenen Grundeigentümern mit eingeschriebenem
 Brief angezeigt. Die amtliche Bekanntmachung erfolgt auch im kantonalen
-
 Amtsblatt.
-2 Der Einspracheentscheid kann mit Rekurs an das zuständige Departement
+2
+Der Einspracheentscheid kann mit Rekurs an das zuständige Departement
 weitergezogen werden.
+
 3
+
 Einsprache, Rekurs und Beschwerde haben keine aufschiebende Wirkung.
 Einsprache-, Rekurs- und Beschwerdeinstanz können eine gegenteilige
 Verfügung treffen. Die Verfügung ist endgültig.
 
 Kantonale Planungszone
-Art. 108bis. 248
-1
-Das zuständige Departement kann umgrenzte Gebiete als Planungszone
+Art. 108bis. 247
+1 Das zuständige Departement kann umgrenzte Gebiete als Planungszone
 bezeichnen, wenn:
 a) kein kantonaler Richtplan vorliegt oder dieser geändert werden muss;
 b) keine genehmigten Regionalpläne vorliegen oder diese geändert werden
@@ -1665,7 +1657,7 @@ Gestaltungsplänen sowie Schutzverordnungen an genehmigte
 Regionalpläne erforderlich ist;
 e) ein Deponieplan im Verfahren nach Art. 28ter dieses Gesetzes erlassen
 werden soll;
-f) eine Schutzverordnung der Regierung 249 nach Art. 101 dieses Gesetzes
+f) eine Schutzverordnung der Regierung 248 nach Art. 101 dieses Gesetzes
 angezeigt ist.
 2 Wirkung und Dauer der Planungszone richten sich nach Art. 106 und 107
 dieses Gesetzes.
@@ -1677,15 +1669,15 @@ betroffenen politischen Gemeinden veröffentlicht sowie den betroffenen
 Grundeigentümern mit eingeschriebenem Brief angezeigt.
 4
 Der Einspracheentscheid des zuständigen Departementes kann mit Rekurs
-an die Regierung250 weitergezogen werden.
+an die Regierung249 weitergezogen werden.
 5
 Einsprache, Rekurs und Beschwerde haben keine aufschiebende Wirkung.
 Einsprache-, Rekurs- und Beschwerdeinstanz können eine gegenteilige
 Verfügung treffen. Die Verfügung ist endgültig.
 
-II. Landumlegung251
+II. Landumlegung250
 Voraussetzungen
-Art. 109.252
+Art. 109.251
 1 Eine Landumlegung kann zur Herbeiführung einer günstigen
 Parzelleneinteilung angeordnet werden, wenn:
 a) die zweckmässige Überbauung eines im wesentlichen unüberbauten oder
@@ -1696,20 +1688,20 @@ erfordert oder
 c) der Landerwerb für öffentliche Bauten und Anlagen sonst nicht oder nur
 mit grossen Schwierigkeiten möglich ist oder
 d) der geordnete und zweckmässige Abbau in Kies- und Lehmgruben sowie
-in Steinbrüchen oder ihre Wiederherstellung253 eine Landumlegung
+in Steinbrüchen oder ihre Wiederherstellung252 eine Landumlegung
 erfordert.
 2
 Zur Entflechtung von Nutzungen kann auch Land beigezogen werden, das
 ausserhalb der Bauzonen liegt.
-3 Überbaute Grundstücke können in die Landumlegung einbezogen werden,
+3
+Überbaute Grundstücke können in die Landumlegung einbezogen werden,
 wenn es im Interesse der Landumlegung notwendig ist. Ziehen die
 Eigentümer überbauter Grundstücke keinen Nutzen, so werden sie für
 Landabtretungen, bauliche Anpassungen oder andere Nachteile entschädigt.
 Einleitung des Verfahrens
 a) Zuständigkeit
-Art. 110.254
-1
-Die zuständige Gemeindebehörde leitet das Verfahren von sich aus oder auf
+Art. 110.253
+1 Die zuständige Gemeindebehörde leitet das Verfahren von sich aus oder auf
 Antrag von Grundeigentümern ein und bezeichnet das voraussichtliche
 Beizugsgebiet.
 2
@@ -1717,31 +1709,30 @@ Die Regierung leitet das Verfahren ein, wenn eine Landumlegung auf dem
 Gebiet mehrerer Gemeinden oder zugunsten öffentlicher Bauten und Anlagen
 des Staates durchzuführen ist. Sie regelt das Verfahren durch Verordnung.
 b) Grundeigentümerversammlung
+Art. 110bis.254
+1 Die zuständige Gemeindebehörde ordnet die Grundeigentümerversammlung
+an, macht sie amtlich bekannt255 und zeigt sie den Grundeigentümern im
 
-Art. 110bis.255
-1
-Die zuständige Gemeindebehörde ordnet die Grundeigentümerversammlung
-an, macht sie amtlich bekannt256 und zeigt sie den Grundeigentümern im
 Beizugsgebiet mit eingeschriebenem Brief an.
 2
 An der Grundeigentümerversammlung wird die geplante Landumlegung
 erläutert.
+
 c) Durchführungsbeschluss
-Art. 110ter. 257
+Art. 110ter. 256
 1
 Die zuständige Gemeindebehörde beschliesst nach der
 Grundeigentümerversammlung über die Durchführung der Landumlegung
 und über das Beizugsgebiet.
 2
-Sie legt den Beschluss öffentlich auf 258 und setzt eine Einsprachefrist von
+Sie legt den Beschluss öffentlich auf 257 und setzt eine Einsprachefrist von
 dreissig Tagen an. Die Grundeigentümer im Beizugsgebiet werden mit
 eingeschriebenem Brief benachrichtigt.
-3
-Der Einspracheentscheid der zuständigen Gemeindebehörde kann mit
+3 Der Einspracheentscheid der zuständigen Gemeindebehörde kann mit
 Rekurs an das zuständige Departement weitergezogen werden.
 Durchführung
 a) Zuständigkeit
-Art. 111.259
+Art. 111.258
 1
 Die Durchführung der Landumlegung obliegt der zuständigen
 Gemeindebehörde.
@@ -1750,42 +1741,38 @@ zugunsten öffentlicher Bauten und Anlagen des Staates durchgeführt, so
 obliegt die Durchführung der Regierung. Sie kann nach Anhören der
 beteiligten Gemeinden eine Umlegungskommission einsetzen.
 b) Bewilligungspflicht
-Art. 111bis. 260
+Art. 111bis. 259
 1
 Rechtliche und tatsächliche Änderungen an Grundstücken im Beizugsgebiet
 bedürfen ab Durchführungsbeschluss der Bewilligung der zuständigen
 Behörde oder der Umlegungskommission.
-2
-Die Bewilligung wird erteilt, wenn die Änderung die Durchführung der
+2 Die Bewilligung wird erteilt, wenn die Änderung die Durchführung der
 Landumlegung nicht beeinträchtigt.
 c) Abzug für Bedürfnisse des Beizugsgebietes
-Art. 111ter. 261
-1
-Für gemeinsame Bedürfnisse des Beizugsgebietes, wie Strassen, Wege,
+Art. 111ter. 260
+1 Für gemeinsame Bedürfnisse des Beizugsgebietes, wie Strassen, Wege,
 Plätze, Abstellflächen und andere öffentliche oder gemeinschaftliche Bauten
 und Anlagen wird das erforderliche Land ausgeschieden. Es wird durch einen
 prozentualen Abzug beschafft.
-2
-Das ausgeschiedene Land geht in das Eigentum des Trägers der Baute oder
+2 Das ausgeschiedene Land geht in das Eigentum des Trägers der Baute oder
 der Anlage über.
 d) Abzug für andere Bedürfnisse
-Art. 111quater. 262
-1
-Für öffentliche Bauten und Anlagen, die nicht nur Grundstücken innerhalb
+Art. 111quater. 261
+1 Für öffentliche Bauten und Anlagen, die nicht nur Grundstücken innerhalb
 des Beizugsgebietes dienen, kann für den Enteignungsberechtigten zusätzlich
 Land ausgeschieden werden. Ist Realersatz nicht möglich, so besteht
 Anspruch auf Entschädigung.
 e) Neuverteilung
-Art. 112.263
+Art. 112.262
 1
 Das verbleibende Land wird den Grundeigentümern im Verhältnis des
 Wertes ihrer alten Grundstücke zum Beizugsgebiet zugeteilt.
-2
-Die neuen Grundstücke sollen sich in möglichst gleicher Lage wie die alten
+2 Die neuen Grundstücke sollen sich in möglichst gleicher Lage wie die alten
 befinden und eine zweckmässige Überbauung ermöglichen.
-3 Wertunterschiede werden in Geld ausgeglichen.
+3
+Wertunterschiede werden in Geld ausgeglichen.
 f) Zuteilung ungenügend grosser Teile
-Art. 113.264
+Art. 113.263
 1
 Werden Anteile einzelner Grundeigentümer so klein, dass sie für eine
 Überbauung nicht ausreichen, so werden sie zusammengefasst und jenem
@@ -1795,32 +1782,32 @@ Zusammenfassung nicht möglich, so wird der Boden verhältnismässig auf die
 übrigen Grundeigentümer verteilt.
 2 Die Grundeigentümer zu kleiner Anteile, denen kein Boden zugeteilt wird,
 werden entschädigt.
-
-g) Lastenbereinigung265
+g) Lastenbereinigung264
 Art. 114.
-1
-Dienstbarkeiten, Grundlasten sowie vor- und angemerkte Rechte und Lasten
+
+1 Dienstbarkeiten, Grundlasten sowie vor- und angemerkte Rechte und Lasten
+
 werden aufgehoben, abgeändert oder neu begründet, soweit es die
-Neuverteilung erfordert.266
-2
-Vor- und Nachteile werden in Geld ausgeglichen. 267
-3 Die Ordnung der Grundpfandverhältnisse richtet sich nach Bundesrecht. 268
+Neuverteilung erfordert.265
+2 Vor- und Nachteile werden in Geld ausgeglichen. 266
+3
+Die Ordnung der Grundpfandverhältnisse richtet sich nach Bundesrecht. 267
+
 h) Bewertungszeitpunkt
-Art. 114bis. 269
-1
-Für die Bewertung ist der Zeitpunkt der Auflage des Umlegungsplanes
+Art. 114bis. 268
+1 Für die Bewertung ist der Zeitpunkt der Auflage des Umlegungsplanes
 massgebend.
 i) Kostenverlegung
-Art. 114ter. 270
-1
-Für die Kostenverlegung ist der Sondervorteil des einzelnen
+Art. 114ter. 269
+1 Für die Kostenverlegung ist der Sondervorteil des einzelnen
 Grundeigentümers massgebend.
 k) Umlegungsplan
 1. Begriff
-Art. 115.271
-1 Der Umlegungsplan enthält:
+Art. 115.270
+1
+Der Umlegungsplan enthält:
 a) Baulinienplan;
-b)272 Strassenprojekte und Strasseneinteilung;
+b)271 Strassenprojekte und Strasseneinteilung;
 c) Abzüge nach Art. 111ter und 111quater dieses Gesetzes;
 d) Neuverteilungsplan;
 e) Lastenbereinigung;
@@ -1828,62 +1815,59 @@ f) Wertausgleich und Entschädigungen;
 g) Schlüssel für die Verlegung der Kosten der Erschliessung und des
 Verfahrens.
 2. Auflage und Rechtsmittel
-Art. 116.273
-1
-Die zuständige Behörde oder die Umlegungskommission legt den
-Umlegungsplan öffentlich auf274 und setzt eine Einsprachefrist von dreissig
+Art. 116.272
+1 Die zuständige Behörde oder die Umlegungskommission legt den
+Umlegungsplan öffentlich auf273 und setzt eine Einsprachefrist von dreissig
 Tagen an. Auf das Auflageverfahren kann verzichtet werden, wenn nur
 einzelne Grundeigentümer betroffen sind, diese zustimmen und keine
 öffentlichen Interessen berührt werden.
-2 Die Grundeigentümer und die Grundpfandgläubiger sowie die Inhaber
+2
+Die Grundeigentümer und die Grundpfandgläubiger sowie die Inhaber
 aufgehobener oder abgeänderter Dienstbarkeiten und Grundlasten werden mit
 eingeschriebenem Brief benachrichtigt.
-3
-Der Einspracheentscheid kann mit Rekurs weitergezogen werden in
+3 Der Einspracheentscheid kann mit Rekurs weitergezogen werden in
 Angelegenheiten nach:
-a) Art. 115 lit. a bis c dieses Gesetzes an das zuständige Departement 275;
+a) Art. 115 lit. a bis c dieses Gesetzes an das zuständige Departement 274;
 b) Art. 115 lit. d bis g dieses Gesetzes an die
-Verwaltungsrekurskommission276.
+Verwaltungsrekurskommission275.
 3. vorzeitiger Besitzesantritt
-Art. 116bis. 277
-1
-Die zuständige Behörde oder die Umlegungskommission kann den
+Art. 116bis. 276
+1 Die zuständige Behörde oder die Umlegungskommission kann den
 vorzeitigen Besitzesantritt für das gesamte Beizugsgebiet oder Teile davon
 verfügen, wenn keine Verfahren nach Art. 116 Abs. 3 lit. a dieses Gesetzes
 hängig sind und der Stand der Verfahren nach Art. 116 Abs. 3 lit. b dieses
 Gesetzes es erlaubt.
-2 278
+2 277
 ...
 4. Eigentumsübergang
-Art. 117.279
-1
-Die zuständige Behörde oder die Umlegungskommission stellt nach
+Art. 117.278
+1 Die zuständige Behörde oder die Umlegungskommission stellt nach
 Rechtskraft des Umlegungsplanes den Zeitpunkt des Eigentumsübergangs fest
 und veranlasst die Grundbuchanmeldungen.
 
 III. Grenzbereinigung
 Voraussetzungen
 Art. 118.
-1
-Verhindert der Verlauf einer Grenze die zweckmässige Benützung oder
+1 Verhindert der Verlauf einer Grenze die zweckmässige Benützung oder
 Überbauung einer Liegenschaft, so kann die Grenze verlegt werden.
 Zuständigkeit
-
-Art.119.280
+Art.119.279
 1 Die Durchführung der Grenzbereinigung obliegt der zuständigen
+
 Gemeindebehörde.
+
 Durchführung
 Art. 120.
-1
-Die Grenzbereinigung erfolgt durch Flächenausgleich.
-2 Wertunterschiede zwischen den alten und neuen Parzellen sind in Geld
+1 Die Grenzbereinigung erfolgt durch Flächenausgleich.
+2
+Wertunterschiede zwischen den alten und neuen Parzellen sind in Geld
 auszugleichen.
 Verfahren
-Art. 121.281
-1 Die zuständige Gemeindebehörde bestimmt die auszutauschenden
+Art. 121.280
+1
+Die zuständige Gemeindebehörde bestimmt die auszutauschenden
 Bodenflächen.
-2
-Kann über die Entschädigung keine Einigung erzielt werden, so wird sie
+2 Kann über die Entschädigung keine Einigung erzielt werden, so wird sie
 durch die zuständige Gemeindebehörde festgesetzt. Sie kann damit die
 Schätzungskommission für Enteignungen beauftragen.
 3
@@ -1893,21 +1877,20 @@ die Neuverteilung und über die Entschädigung mit eingeschriebenem Brief in
 Kenntnis zu setzen.
 Rechtsschutz
 Art. 122.
-1
-Gegen die Durchführung der Grenzbereinigung und gegen die Festlegung
+1 Gegen die Durchführung der Grenzbereinigung und gegen die Festlegung
 der auszutauschenden Bodenflächen sowie gegen die Neuordnung von
 Dienstbarkeiten, Grundlasten und vor- und angemerkten Rechten kann Rekurs
-beim zuständigen Departement erhoben werden.282
+beim zuständigen Departement erhoben werden.281
 2 Gegen die Festlegung der Entschädigung kann bei der
-Verwaltungsrekurskommission283 Rekurs erhoben werden.
+Verwaltungsrekurskommission282 Rekurs erhoben werden.
 
 SECHSTER TEIL: SCHUTZ DES GRUNDEIGENTUMS
-Art. 123 bis 128. 284
+Art. 123 bis 128. 283
 1
 
 SIEBTER TEIL: VERWALTUNGSZWANG UND STRAFEN
 Baupolizeiliche Sicherheit
-Art. 129.285
+Art. 129.284
 1
 Gefährden Bauten und Anlagen die öffentliche Sicherheit und Ordnung
 sowie die Sicherheit von Personen oder Sachen, so sind sie durch den
@@ -1916,15 +1899,15 @@ Eigentümer instandzustellen oder zu beseitigen.
 Der Abbruch einer Baute oder Anlage kann verlangt werden, wenn sie nicht
 mehr benützt wird und wegen ihrer Baufälligkeit eine Gefährdung bewirkt
 oder verunstaltend wirkt.
-3 Die zuständige Gemeindebehörde erlässt die zur Beseitigung der Gefahr
+3
+Die zuständige Gemeindebehörde erlässt die zur Beseitigung der Gefahr
 nötigen Verfügungen. Vor der Anordnung des Abbruchs setzt die zuständige
 Gemeindebehörde dem Eigentümer eine angemessene Frist, um die Baute
 oder Anlage so instandzustellen, dass sie weder eine Gefährdung noch eine
 Verunstaltung bewirkt.
 Behebung des rechtswidrigen Zustandes
-Art. 130.286
-1
-Wenn unberechtigterweise mit der Errichtung von Bauten und Anlagen
+Art. 130.285
+1 Wenn unberechtigterweise mit der Errichtung von Bauten und Anlagen
 begonnen wird, kann die zuständige Gemeindebehörde die Einstellung der
 Arbeiten verfügen.
 2
@@ -1933,23 +1916,22 @@ Plänen nicht entspricht oder sonst ein unrechtmässiger Zustand geschaffen
 wird, kann die zuständige Gemeindebehörde die Entfernung oder die
 Abänderung rechtswidrig ausgeführter Bauten und Anlagen sowie die
 Wiederherstellung des früheren Zustandes verfügen.
-3
-Diese Vorschriften werden beim widerrechtlichen Abbruch von Bauten
+3 Diese Vorschriften werden beim widerrechtlichen Abbruch von Bauten
 sachgemäss angewendet.
-Ersatzvornahme287
-Art. 131.288
+Ersatzvornahme286
+Art. 131.287
 1 Kommt der Pflichtige der Aufforderung der zuständigen Behörde zur
 Einstellung der Arbeiten, zur Schaffung des rechtmässigen Zustandes oder
-
 zur Entfernung der Baute oder Anlage nicht nach, so kann diese die
 erforderlichen Massnahmen auf dessen Kosten ergreifen oder von einem
+
 Dritten durchführen lassen.
 2
 Wenn nicht Gefahr im Verzug liegt, muss die Ersatzvornahme unter
 Ansetzung einer angemessenen Frist angedroht werden.
 
 Strafbestimmung
-Art. 132.289
+Art. 132.288
 1
 Mit Busse bis Fr. 30 000.- wird bestraft, wer vorsätzlich oder fahrlässig:
 a) ohne Bewilligung der zuständigen Behörde bewilligungspflichtige Bauten
@@ -1964,21 +1946,22 @@ ACHTER TEIL: SCHLUSSBESTIMMUNGEN
 Aufhebung und Änderung bisherigen Rechts
 a) Organisationsgesetz
 Art. 133.
-1 Art. 54 des Gesetzes über die Organisation und die Verwaltung der
-Gemeinden und Bezirke (Organisationsgesetz) vom 29. Dezember 1947290
+1
+Art. 54 des Gesetzes über die Organisation und die Verwaltung der
+Gemeinden und Bezirke (Organisationsgesetz) vom 29. Dezember 1947289
 wird aufgehoben.
 b) Strassengesetz
-Art. 134.291
+Art. 134.290
 1
 
 c) Expropriationsgesetz
-Art. 135.292
+Art. 135.291
 1
 
 d) EG zum ZGB
 Art. 136.
 Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 3. Juli
-1911/22. Juni 1942293 wird wie folgt geändert:
+1911/22. Juni 1942292 wird wie folgt geändert:
 a) Art. 99 und 100 werden aufgehoben.
 b) In Art. 112 wird als Absatz 2 eingefügt (die bisherigen Absätze 2 bis 4
 werden zu den Absätzen 3 bis 5): «Sind Bauten oder Anlagen an der
@@ -1994,7 +1977,8 @@ d) Art. 124bis wird wie folgt geändert:
 1. Vorschriften
 
 Art. 124bis.
-1 Der Regierungsrat kann Verordnungsvorschriften erlassen zur
+1
+Der Regierungsrat kann Verordnungsvorschriften erlassen zur
 Sicherung von Naturkörpern, Altertümern und wertvollen
 Kunstgegenständen und zu ihrer Erhaltung im Kanton sowie
 zum Schutze wildlebender Tiere und wildwachsender Pflanzen.»
@@ -2002,71 +1986,70 @@ e)Art. 124ter wird wie folgt geändert:
 2. Rechtsmittel der Vereinigungen für Natur- und Heimatschutz
 
 Art. 124ter.
-1
-In den Angelegenheiten, die gemäss Art. 124bis dieses
+1 In den Angelegenheiten, die gemäss Art. 124bis dieses
 Gesetzes geregelt werden, stehen die Rechtsmittel auch den
 Vereinigungen zu, die sich in ideeller Weise dem Natur- und
 Heimatschutz widmen.
 f)Art. 149 bis 158 werden aufgehoben.
 
-f)Art. 149 bis 158 werden aufgehoben.
-
 e) Verwaltungsrechtspflegegesetz
 Art. 137.
-Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965295 wird wie
+Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965294 wird wie
 folgt geändert:
-a) 296
-b) 297
-c) 298
+a) 295
+b) 296
+c) 297
 d) Art. 122 lit. m und Art. 128 lit. d, h und i werden aufgehoben.
 
 f) Zivilrechtspflegegesetz
-Art. 138.299
+Art. 138.298
 1
 
 g) GRB über Massnahmen zur Förderung des Wohnungsbaues
 Art. 139.
 1
 Art. 1 des Grossratsbeschlusses über Massnahmen zur Förderung des
-Wohnungsbaues vom 16. April 1967300 wird aufgehoben.
+Wohnungsbaues vom 16. April 1967299 wird aufgehoben.
 Kommunale Vorschriften und Pläne
 a) Pflicht zum Erlass
 Art. 140.
-1
-Politische Gemeinden, die noch über kein Baureglement mit Zonenplan
+1 Politische Gemeinden, die noch über kein Baureglement mit Zonenplan
 verfügen, sind verpflichtet, innert drei Jahren ein solches dem zuständigen
-Departement301 zur Genehmigung vorzulegen.
-2
-Die Regierung 302 kann auf Gesuch hin diese Frist verlängern.
+Departement300 zur Genehmigung vorzulegen.
+2 Die Regierung 301 kann auf Gesuch hin diese Frist verlängern.
 b) Anpassung
 Art. 141.
-1 Mit dem Vollzugsbeginn dieses Gesetzes werden widersprechende
+1
+Mit dem Vollzugsbeginn dieses Gesetzes werden widersprechende
 Bestimmungen von Baureglementen aufgehoben. An ihre Stelle treten die
 entsprechenden Bestimmungen dieses Gesetzes. Bestehende Baureglemente
 sind innert längstens fünf Jahren anzupassen.
-2 Die vor Vollzugsbeginn dieses Gesetzes genehmigten Zonen- und
+2
+Die vor Vollzugsbeginn dieses Gesetzes genehmigten Zonen- und
 Überbauungspläne mit den dazugehörenden Vorschriften bleiben in Kraft. Sie
-sind innert längstens fünf Jahren anzupassen. Die Regierung303 kann auf
+sind innert längstens fünf Jahren anzupassen. Die Regierung302 kann auf
 Gesuch hin die Frist verlängern. Grundeigentümer, denen durch die
 Nichtanpassung unzumutbare Nachteile erwachsen, können beim
 Gemeinderat das Begehren um Anpassung stellen.
-3 304
-...
+3 ...303
 Vollzugsvorschriften und interkantonale Vereinbarungen
 Art. 142.
 1
-Die Regierung 305 erlässt die zum Vollzug dieses Gesetzes erforderlichen
-Vorschriften.306
-2 Solange eine Gemeinde kein Baureglement erlassen hat, gelten für sie die
-Vorschriften eines von der Regierung307 zu erlassenden
+Die Regierung 304 erlässt die zum Vollzug dieses Gesetzes erforderlichen
+Vorschriften.305
+2
+Solange eine Gemeinde kein Baureglement erlassen hat, gelten für sie die
+Vorschriften eines von der Regierung306 zu erlassenden
 Normalbaureglementes.
-3 Die Regierung 308 kann mit andern Kantonen und Staaten Vereinbarungen
+3
+Die Regierung 307 kann mit andern Kantonen und Staaten Vereinbarungen
 über die Durchführung gemeinsamer Raumplanungen abschliessen.
 Vollzugsbeginn
 Art. 143.
-1 Die Regierung 309 bestimmt, wann dieses Gesetz in Vollzug tritt.
+1
+Die Regierung 308 bestimmt, wann dieses Gesetz in Vollzug tritt.
 
-Schlussbestimmungen des Nachtragsgesetzes vom 6. Januar 1983310
+Schlussbestimmungen des Nachtragsgesetzes vom 6. Januar 1983309
 III.
 Mit dem Vollzugsbeginn dieses Nachtragsgesetzes werden widersprechende
 Vorschriften von Baureglementen aufgehoben. An ihre Stelle treten die
@@ -2074,11 +2057,11 @@ entsprechenden Vorschriften dieses Nachtragsgesetzes.
 Politische Gemeinden mit landwirtschaftlich nutzbarem Land, die keine
 Landwirtschaftszone ausgeschieden haben, sind verpflichtet, diese längstens
 innert fünf Jahren nach Vollzugsbeginn dieses Nachtragsgesetzes
-auszuscheiden. Die Regierung311 kann die Frist auf begründetes Gesuch hin
+auszuscheiden. Die Regierung310 kann die Frist auf begründetes Gesuch hin
 verlängern.
 
 Schlussbestimmungen des III. Nachtragsgesetzes vom 1. Dezember
-1996312
+1996311
 III.
 Mit dem Vollzugsbeginn dieses Nachtragsgesetzes werden widersprechende
 Vorschriften von Baureglementen aufgehoben. An ihre Stelle treten die
@@ -2098,10 +2081,10 @@ Im Baugesetz vom 6. Juni 1972 wird «Regierungsrat» unter Anpassung an
 den Text durch «Regierung» ersetzt.
 
 Schlussbestimmungen des VI. Nachtragsgesetzes vom 8. November
-2001313
+2001312
 II.
 Der Grossratsbeschluss über die Änderung des Baugesetzes vom 7. Mai
-1996314 wird aufgehoben.
+1996313 wird aufgehoben.
 
 1 nGS 8, 134; nGS 14-42; nGS 18-57; nGS 32-47. Vom Grossen Rat
 erlassen am 18. April 1972; nach unbenützter Referendumsfrist rechtsgültig
@@ -2118,13 +2101,14 @@ August 1993, nGS 28-99; Abschnitt II Ziff. 19 des III. NG zum VRP, nGS
 11 VKoG vom 18. Juni 1998, nGS 34-12 (sGS 731.2); Abschnitt II Ziff. 13
 des NG zum GG vom 1. Juni 2000, nGS 35-49 (sGS 151.2); VI. NG vom
 8. November 2001, nGS 36-89; Abschnitt II Ziff. 15 des III. Nachtrags zum
-StP vom 21. November 2006, nGS 42-30 (sGS 962.1).
+StP vom 21. November 2006, nGS 42-30 (sGS 962.1); Abschnitt II Ziff. 18
+des V. Nachtrags zur VRP vom 23. Januar 2007, nGS 42-55 (sGS 951.1).
 2 ABl 1970, 1273.
 3 Bundesverfassung der Schweizerischen Eidgenossenschaft vom 29. Mai
 1874, SR 101.
 4 SR 700.
 5 Fassung von Abs. 4 Ingress gemäss III. NG.
-6 sGS 111.1.
+6 nGS 25-61 (sGS 111.1).
 7 Fassung gemäss NG.
 8 Art. 43 EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
 9 Fassung gemäss NG.
@@ -2138,8 +2122,8 @@ sowie eidgV über den Natur- und Heimatschutz vom 16. Januar 1991, SR
 14 Fassung gemäss III. NG.
 15 Fassung gemäss NG.
 16 Fassung gemäss NG.
-17 Fassung gemäss III. NG.
 
+17 Fassung gemäss III. NG.
 18 Art. 105 ff. dieses G.
 19 Eingefügt durch III. NG.
 20 Eingefügt durch NG.
@@ -2191,8 +2175,8 @@ SR 700.
 61 Geändert durch NG zum GG.
 62 Fassung gemäss NG.
 63 Art. 7 GG, sGS 151.2.
-64 Geändert durch NG zum GG.
-65 Fassung gemäss III. NG.
+64 Geändert durch V. Nachtrag zur VRP.
+65 Geändert durch V. Nachtrag zur VRP.
 66 Fassung gemäss III. NG.
 67 Fassung gemäss NG.
 68 Fassung gemäss III. NG.
@@ -2211,8 +2195,8 @@ SR 700.
 79 Fassung gemäss III. NG.
 80 Fassung gemäss NG.
 81 Fassung gemäss III. NG.
-82 Fassung gemäss NG.
 
+82 Fassung gemäss NG.
 83 V über die kantonale Raumplanung, sGS 731.11.
 84 Fassung gemäss III. NG.
 85 BG über die Raumplanung (Raumplanungsgesetz) vom 22. Juni 1979, SR
@@ -2284,8 +2268,8 @@ Allgemeinverbindlicherklärung von Feuerschutzvorschriften, sGS 871.14.
 142 Vgl. Art. 2 ff. StrG, sGS 732.1.
 143 Abs. 3 aufgehoben durch NG.
 144 Eingefügt durch NG.
-145 Fassung gemäss III. NG.
 
+145 Fassung gemäss III. NG.
 146 Fassung gemäss NG.
 147 Eingefügt durch NG.
 148 Baudepartement; Art. 25 lit. b GeschR, sGS 141.3.
@@ -2337,82 +2321,80 @@ SR 700.1.
 188 Eingefügt durch III. NG.
 189 Geändert durch NG zum GG.
 190 Vgl. Art. 45 VRP, sGS 951.1.
-191 Geändert durch NG zum GG.
-192 Art. 684 ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
-1907, SR 210; Art. 96 ff. EG zum Schweizerischen Zivilgesetzbuch, sGS
-911.1.
-193 Vgl. Art. 41 ff. des BG betreffend die Ergänzung des Schweizerischen
+191 Geändert durch V. Nachtrag zur VRP.
+192 Vgl. Art. 41 ff. des BG betreffend die Ergänzung des Schweizerischen
 Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
 220.
-194 Art. 83 ff. dieses G; Art. 43 ff. und 59bis ff. VRP, sGS 951.1.
-195 SR 210.
-196 Art. 83 ff. dieses G; Art. 43 ff. und 59bis ff. VRP, sGS 951.1.
-197 Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
-198 Vgl. Art. 61 VRP, sGS 951.1.
-199 Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
-200 Vgl. Art. 43 ff. und 68 ff. des BG über die Organisation der
+193 Art. 83 ff. dieses G; Art. 43 ff. und 59bis ff. VRP, sGS 951.1.
+194 SR 210.
+195 Art. 83 ff. dieses G; Art. 43 ff. und 59bis ff. VRP, sGS 951.1.
+196 Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
+197 Vgl. Art. 61 VRP, sGS 951.1.
+198 Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
+199 Vgl. Art. 43 ff. und 68 ff. des BG über die Organisation der
 Bundesrechtspflege vom 16. Dezember 1943, SR 173.110.
-201 Geändert durch NG zum GG.
-202 Fassung gemäss III. NG.
-203 Vgl. Art. 15 ff. des BG über die Nationalstrassen vom 8. März 1960, SR
+200 Geändert durch NG zum GG.
+201 Fassung gemäss III. NG.
+202 Vgl. Art. 15 ff. des BG über die Nationalstrassen vom 8. März 1960, SR
 725.11; Art. 13 des BG über die baulichen Massnahmen im Zivilschutz
 (Schutzbautengesetz) vom 4. Oktober 1963, SR 520.2, in Verbindung mit Art.
 4 des EG zur Bundesgesetzgebung über den Zivilschutz, sGS 413.1; Art. 4
-
 FvG, sGS 554.1; Art. 15 ff. FSG, sGS 871.1.
-204 Geändert durch EntG.
-205 Geändert durch VKoG.
-206 sGS 731.2.
-207 Geändert durch VKoG.
-208 Vgl. BG über den Natur- und Heimatschutz vom 1. Juli 1966, SR 451.
-209 Art. 132 lit. c dieses G.
-210 Fassung gemäss III. NG.
-211 Vgl. insbesondere Art. 6 des eidg Strassenverkehrsgesetzes vom 19.
+203 Geändert durch EntG.
+
+204 Geändert durch VKoG.
+205 sGS 731.2.
+206 Geändert durch VKoG.
+207 Vgl. BG über den Natur- und Heimatschutz vom 1. Juli 1966, SR 451.
+208 Art. 132 lit. c dieses G.
+209 Fassung gemäss III. NG.
+210 Vgl. insbesondere Art. 6 des eidg Strassenverkehrsgesetzes vom 19.
 Dezember 1958, SR 741.01 (aufgehoben), nunmehr BG über den
 Strassenverkehr vom 16. März 1967, SR 741.01; Art. 95 ff. der eidg
 Signalisationsverordnung vom 5. September 1979, SR 741.21; Art. 32 f. EV
 zum eidg Strassenverkehrsgesetz, sGS 711.1.
-212 Vgl. Art. 100 ff. StrG, sGS 732.1.
-213 Geändert durch NG zum GG.
-214 Aufgehoben durch III. NG.
-215 Fassung gemäss III. NG.
-216 Altautoverordnung, sGS 731.15.
-217 Fassung gemäss III. NG.
-218 Fassung gemäss NG.
+211 Vgl. Art. 100 ff. StrG, sGS 732.1.
+212 Geändert durch NG zum GG.
+213 Aufgehoben durch III. NG.
+214 Fassung gemäss III. NG.
+215 Altautoverordnung, sGS 731.15.
+216 Fassung gemäss III. NG.
+217 Fassung gemäss NG.
+218 Vgl. Art. 17 Abs. 1 des BG über die Raumplanung
+(Raumplanungsgesetz) vom 22. Juni 1979, SR 700.
 219 Vgl. Art. 17 Abs. 1 des BG über die Raumplanung
 (Raumplanungsgesetz) vom 22. Juni 1979, SR 700.
 220 Vgl. Art. 17 Abs. 1 des BG über die Raumplanung
 (Raumplanungsgesetz) vom 22. Juni 1979, SR 700.
 221 Vgl. Art. 17 Abs. 1 des BG über die Raumplanung
 (Raumplanungsgesetz) vom 22. Juni 1979, SR 700.
-222 Vgl. Art. 17 Abs. 1 des BG über die Raumplanung
-(Raumplanungsgesetz) vom 22. Juni 1979, SR 700.
-223 Fassung gemäss NG.
-224 Art. 962 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
+222 Fassung gemäss NG.
+223 Art. 962 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
 1907, SR 210; Art. 108 Ziff. 4 EV zum Schweizerischen Zivilgesetzbuch,
 sGS 911.11.
-225 Eingefügt durch NG.
-226 Vgl. RRB über das Naturschutzgebiet Thurau bei Wil, sGS 671.511;
+224 Eingefügt durch NG.
+225 Vgl. RRB über das Naturschutzgebiet Thurau bei Wil, sGS 671.511;
 RRB über das Naturschutzgebiet Fleuben in Altstätten, sGS 671.512; RRB
 über das Pflanzenschutzgebiet Hoher Kasten-Kamor-Schwämme-Chienberg,
 sGS 671.513; RRB über das Naturschutzgebiet Dürrenmoos in Hemberg und
 St.Peterzell, sGS 671.514.
-227 Vgl. Art. 680 und 702 des Schweizerischen Zivilgesetzbuchs vom 10.
+226 Vgl. Art. 680 und 702 des Schweizerischen Zivilgesetzbuchs vom 10.
 Dezember 1907, SR 210.
-228 Fassung gemäss NG.
-229 Geändert durch NG zum GG.
-230 Art. 41 VRP, sGS 951.1.
-231 EntG, sGS 735.1.
+227 Fassung gemäss NG.
+228 Geändert durch NG zum GG.
+229 Art. 41 VRP, sGS 951.1.
+230 EntG, sGS 735.1.
+231 Fassung gemäss III. NG.
 232 Fassung gemäss III. NG.
 233 Fassung gemäss III. NG.
-234 Fassung gemäss III. NG.
-235 Aufgehoben durch EntG.
-236 Eingefügt durch GAöL.
-237 Geändert durch GAöL.
-238 Fassung des Ingresses gemäss III. NG.
-239 sGS 671.7.
-240 Aufgehoben durch IV. NG.
-241 Aufgehoben durch NG; siehe nunmehr Art. 45 Abs. 3 VRP, sGS 951.1.
+234 Aufgehoben durch EntG.
+235 Eingefügt durch GAöL.
+236 Geändert durch GAöL.
+237 Fassung des Ingresses gemäss III. NG.
+238 sGS 671.7.
+239 Aufgehoben durch IV. NG.
+240 Aufgehoben durch NG; siehe nunmehr Art. 45 Abs. 3 VRP, sGS 951.1.
+241 Fassung gemäss III. NG.
 242 Fassung gemäss III. NG.
 243 Fassung gemäss III. NG.
 244 Fassung gemäss III. NG.
@@ -2421,72 +2403,71 @@ Dezember 1907, SR 210.
 247 Fassung gemäss III. NG.
 248 Fassung gemäss III. NG.
 249 Fassung gemäss III. NG.
-250 Fassung gemäss III. NG.
-251 Siehe auch MelG, sGS 633.1, und VV dazu, sGS 633.11.
-252 Fassung gemäss NG.
-253 Art. 95 f. dieses G.
+250 Siehe auch MelG, sGS 633.1, und VV dazu, sGS 633.11.
+251 Fassung gemäss NG.
+252 Art. 95 f. dieses G.
+253 Geändert durch NG zum GG.
 254 Geändert durch NG zum GG.
-255 Geändert durch NG zum GG.
-256 Art. 7 GG, sGS 151.2.
-257 Geändert durch NG zum GG.
-258 Art. 9 GG, sGS 151.2.
-259 Geändert durch NG zum GG.
-
+255 Art. 7 GG, sGS 151.2.
+256 Geändert durch NG zum GG.
+257 Art. 9 GG, sGS 151.2.
+258 Geändert durch NG zum GG.
+259 Eingefügt durch NG.
 260 Eingefügt durch NG.
+
 261 Eingefügt durch NG.
-262 Eingefügt durch NG.
+262 Fassung gemäss NG.
 263 Fassung gemäss NG.
 264 Fassung gemäss NG.
 265 Fassung gemäss NG.
-266 Fassung gemäss NG.
-267 Eingefügt durch NG.
-268 Art. 802 bis 804 des Schweizerischen Zivilgesetzbuchs vom 10.
+266 Eingefügt durch NG.
+267 Art. 802 bis 804 des Schweizerischen Zivilgesetzbuchs vom 10.
 Dezember 1907, SR 210.
+268 Eingefügt durch NG.
 269 Eingefügt durch NG.
-270 Eingefügt durch NG.
-271 Fassung gemäss NG.
-272 Geändert durch StrG.
-273 Fassung gemäss NG.
-274 Art. 9 GG, sGS 151.2.
-275 Geändert durch III. NG zum VRP.
-276 Art. 41 VRP, sGS 951.1.
-277 Eingefügt durch NG.
-278 Abs. 2 aufgehoben durch III. NG zum VRP.
-279 Fassung gemäss NG.
+270 Fassung gemäss NG.
+271 Geändert durch StrG.
+272 Fassung gemäss NG.
+273 Art. 9 GG, sGS 151.2.
+274 Geändert durch III. NG zum VRP.
+275 Art. 41 VRP, sGS 951.1.
+276 Eingefügt durch NG.
+277 Abs. 2 aufgehoben durch III. NG zum VRP.
+278 Fassung gemäss NG.
+279 Geändert durch NG zum GG.
 280 Geändert durch NG zum GG.
-281 Geändert durch NG zum GG.
-282 Geändert durch III. NG zum VRP.
-283 Art. 41 VRP, sGS 951.1.
-284 Aufgehoben durch EntG.
+281 Geändert durch III. NG zum VRP.
+282 Art. 41 VRP, sGS 951.1.
+283 Aufgehoben durch EntG.
+284 Geändert durch NG zum GG.
 285 Geändert durch NG zum GG.
-286 Geändert durch NG zum GG.
-287 Vgl. Art. 105 VRP, sGS 951.1.
-288 Geändert durch NG zum GG.
-289 Geändert durch III. Nachtrag zum StP.
-290 sGS 151.1.
-291 Überholt durch Art. 120 lit. a StrG, sGS 732.1.
-292 Überholt durch Art. 71 EntG, sGS 735.1.
-293 sGS 911.1.
-294 Siehe auch BG über den Natur- und Heimatschutz vom 1. Juli 1966, SR
+286 Vgl. Art. 105 VRP, sGS 951.1.
+287 Geändert durch NG zum GG.
+288 Geändert durch III. Nachtrag zum StP.
+289 sGS 151.1.
+290 Überholt durch Art. 120 lit. a StrG, sGS 732.1.
+291 Überholt durch Art. 71 EntG, sGS 735.1.
+292 sGS 911.1.
+293 Siehe auch BG über den Natur- und Heimatschutz vom 1. Juli 1966, SR
 451.
-295 sGS 951.1.
-296 Überholt durch Art. 10 des Linthgesetzes, sGS 734.31.
-297 Überholt durch Abschnitt II Ziff. 3 NG.
-298 Überholt durch III. NG.
-299 Überholt durch Art. 46 AnwG, sGS 963.70.
-300 sGS 737.5.
-301 Baudepartement; Art. 25 lit. a bis, a ter und b GeschR, sGS 141.3.
+294 sGS 951.1.
+295 Überholt durch Art. 10 des Linthgesetzes, sGS 734.31.
+296 Überholt durch Abschnitt II Ziff. 3 NG.
+297 Überholt durch III. NG.
+298 Überholt durch Art. 46 AnwG, sGS 963.70.
+299 sGS 737.5.
+300 Baudepartement; Art. 25 lit. a bis, a ter und b GeschR, sGS 141.3.
+301 Fassung gemäss III. NG.
 302 Fassung gemäss III. NG.
-303 Fassung gemäss III. NG.
-304 Abs. 3 aufgehoben durch NG.
-305 Fassung gemäss III. NG.
-306 V über die kantonale Raumplanung, sGS 731.11; Altautoverordnung,
+303 Abs. 3 aufgehoben durch NG.
+304 Fassung gemäss III. NG.
+305 V über die kantonale Raumplanung, sGS 731.11; Altautoverordnung,
 sGS 731.15.
+306 Fassung gemäss III. NG.
 307 Fassung gemäss III. NG.
 308 Fassung gemäss III. NG.
-309 Fassung gemäss III. NG.
-310 nGS 18-57.
-311 Fassung gemäss III. NG.
-312 nGS 32-21.
-313 nGS 36-89.
-314 nGS 31-68 (sGS 731.100).
+309 nGS 18-57.
+310 Fassung gemäss III. NG.
+311 nGS 32-21.
+312 nGS 36-89.
+313 nGS 31-68 (sGS 731.100).
