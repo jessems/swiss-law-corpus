@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "911.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/80097/de"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/80098/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16181"
 format: "pdf"
 ---
@@ -225,9 +225,9 @@ Sachen, Familienschriften usw.),
 
 VIbis. Zuständigkeit des Departementes
 Art. 7bis.12
-1 Das von der Regierung bezeichnete Departement 13 ist in den folgenden
+1 Das von der Regierung bezeichnete Departement ist in den folgenden Fällen
 
-Fällen zuständig:
+zuständig:
 
 im Personenrecht:
 Abs. 1 und 2 (Bewilligung der Namensänderung),
@@ -236,6 +236,9 @@ Interesse),
 EG 45 (Aufsicht über privatrechtliche Korporationen des kantonalen Rechtes),
 im Familienrecht:
 ZGB 106 (Eheungültigkeitsklage von Amtes wegen),
+PartG 9
+Abs. 2 (Ungültigkeitsklage von Amtes wegen),
+ZGB 268 (Aussprechung der Adoption),
 "
 269c (Aufsicht über die Adoptivkindervermittlung),
 "
@@ -256,15 +259,16 @@ Ausgabe von Warenpapieren, Verhängung von Ordnungsbussen),
 "
 522 Abs. 2 (Genehmigung der Vertragsbedingungen einer staatlich anerkannten
 Pfrundanstalt),
-“
+"
 524 Abs. 3 (Genehmigung der Leistungen der Pfrundanstalt).
 ZGB 30
 "
 45
 
 VII. Zuständigkeit der Regierung
-Art. 8.14
-1 Die Regierung ist in folgenden Fällen die zuständige Behörde:
+Art. 8.13
+1
+Die Regierung ist in folgenden Fällen die zuständige Behörde:
 im Personenrecht:
 (Klage auf Auflösung eines Vereins im öffentlichen Interesse);
 im Sachenrecht:
@@ -274,16 +278,16 @@ OR 359 (Erlass von Normalarbeitsverträgen für Arbeitnehmer in der Landwirtscha
 und im Hausdienst);
 “
 360a (Erlass von befristeten Normalarbeitsverträgen auf Antrag der tripartiten
-Kommission15).
+Kommission14).
 ZGB 78
 
-VIII. Zuständigkeit von Gemeindebehörden und Regierung 16
+VIII. Zuständigkeit von Gemeindebehörden und Regierung 15
 Art. 9.
 1
 Die im öffentlichen Interesse liegende Vollziehung einer Auflage bei einer
 Schenkung nach Art. 246 Abs. 2 OR kann von der Verwaltungsbehörde der
 betreffenden Gemeinde verlangt werden; erstreckt sich das Interesse über das
-Gebiet einer politischen Gemeinde hinaus, so ist die Regierung17 zuständig.
+Gebiet einer politischen Gemeinde hinaus, so ist die Regierung16 zuständig.
 IX. Wechselnotar
 Art. 10.
 1
@@ -291,67 +295,65 @@ Für jede politische Gemeinde wird vom Gemeinderat auf Amtsdauer als
 amtliche Urkundsperson nach Art. 1035 OR ein Wechselnotar ernannt, dem
 die in Titel XXXIII Abschnitt 4, 5 und 6 OR genannten Aufgaben zukommen.
 X. Verfahren und Rechtsschutz
-1. Grundsatz18
-Art. 11. 19
+1. Grundsatz17
+Art. 11. 18
 1
 Für das Verfahren und den Rechtsschutz gelten, soweit eidgenössische
 Erlasse oder dieses Gesetz nicht abweichende Vorschriften enthalten, die
-Bestimmungen des Gesetzes über die Verwaltungsrechtspflege20.
+Bestimmungen des Gesetzes über die Verwaltungsrechtspflege19.
 2. Rechtsmittel
-Art. 12.21
-1
-Das zuständige Departement entscheidet über Rekurse und Beschwerden
+Art. 12.20
+1 Das zuständige Departement entscheidet über Rekurse und Beschwerden
 gegen Verfügungen und Entscheide des Gemeindepräsidenten, des
 Gemeinderates, der Vormundschaftsbehörde und des Amtsnotariates, soweit
 dieses Gesetz keine abweichenden Vorschriften enthält.
 2
 Gegen Verfügungen und Entscheide des zuständigen Departementes ist
 zulässig:
-a) Berufung an das Kantonsgericht 22 für Streitigkeiten betreffend Entstehung
 
+a) Berufung an das Kantonsgericht 21 für Streitigkeiten betreffend Entstehung
 und Wirkungen des Kindesverhältnisses sowie damit zusammenhängende
 vormundschaftliche Massnahmen;
-b) Rekurs an den Einzelrichter des Kantonsgerichtes 23 in den übrigen Fällen.
+b) Rekurs an den Einzelrichter des Kantonsgerichtes 22 in den übrigen Fällen.
 3
 Verfügungen über vorsorgliche Massnahmen und
 Vollstreckungsmassnahmen, eingeschlossen die Androhung des
 Vollstreckungszwanges, sind bei der in der Hauptsache zuständigen
 Rechtsmittelinstanz anfechtbar. In Streitigkeiten nach Abs. 2 Bst. a dieser
 Bestimmung kann beim Einzelrichter des Kantonsgerichtes Rekurs erhoben
-werden. Die Rechtsmittelinstanz entscheidet endgültig.
-4
-Gegen Verfügungen des zuständigen Departementes betreffend
+werden. Die Rechtsmittelinstanz entscheidet über Vollstreckungsmassnahmen
+endgültig.
+4 Gegen Verfügungen des zuständigen Departementes betreffend
 unentgeltliche Rechtspflege und Rechtsverbeiständung kann beim
-Einzelrichter des Kantonsgerichtes Rekurs24 erhoben werden.
+Einzelrichter des Kantonsgerichtes Rekurs23 erhoben werden.
 
 Beschwerde gegen Erbschaftsverwalter, Willensvollstrecker und
 Erbenvertreter
-Art. 13.25
+Art. 13.24
 1
 Gegen den Erbschaftsverwalter, den Willensvollstrecker und den amtlich
 eingesetzten Erbenvertreter kann beim Kreisgerichtspräsidenten Beschwerde
 erhoben werden.
-2
-Verfahren und Rechtsmittel richten sich sachgemäss nach den Vorschriften
-über das summarische Verfahren26.
-4. Zivilrechtliche Streitigkeiten27
-Art. 14. 28
+2 Verfahren und Rechtsmittel richten sich sachgemäss nach den Vorschriften
+über das summarische Verfahren25.
+4. Zivilrechtliche Streitigkeiten26
+Art. 14. 27
 1
 
 III. Öffentliche Beurkundung, Veröffentlichung, Inventar,
-Amtsanzeigen29
+Amtsanzeigen28
 I. Öffentliche Beurkundung
 1. Zuständigkeit
-Art. 15.30
+Art. 15.29
 1
 Für die öffentliche Beurkundung ist zuständig:
 a) das Amtsnotariat in allen Fällen im ganzen Kantonsgebiet sowohl im nationalen als
-auch im internationalen31 Verhältnis, ausgenommen Beurkundungen, für die der
+auch im internationalen30 Verhältnis, ausgenommen Beurkundungen, für die der
 Grundbuchverwalter zuständig ist. Die Urkundsperson wird in der Urkunde mit
 «Amtsnotar» bezeichnet;
 b) der Inhaber eines Anwaltspatents eines Kantons oder eines Staates, der Mitglied der
 Europäischen Union oder der Europäischen Freihandelsassoziation ist, mit Wohnoder Geschäftssitz im Kanton in allen Fällen sowohl im nationalen als auch im
-interna-tionalen32 Verhältnis, ausgenommen:
+interna-tionalen31 Verhältnis, ausgenommen:
 1. Beurkundungen, für die der Grundbuchverwalter zuständig ist;
 2. Errichtung des Inventars über Vermögenswerte (Art. 195a ZGB);
 3. Errichtung des Inventars über Eigengut (alt Art. 197 ZGB);
@@ -361,10 +363,10 @@ c) der Grundbuchverwalter in Grundbuchsachen einschliesslich Ersatz der Untersch
 ausgenommen im internationalen Verhältnis;
 d) der Handelsregisterführer in Handelsregistersachen und für Beschlüsse von
 Gläubigerversammlungen bei Anleihensobligationen;
-e) der Gemeindepräsident für den Ersatz der Unterschrift33.
+e) der Gemeindepräsident für den Ersatz der Unterschrift32.
 
 1bis. nicht vorgeschriebene Beurkundung
-Art. 15bis.34
+Art. 15bis.33
 1
 Die Urkundsperson nimmt im Rahmen ihrer Zuständigkeit nach Art. 15
 dieses Erlasses auf Begehren der Parteien eine nicht vorgeschriebene
@@ -374,21 +376,22 @@ Sie verweigert die Beurkundung insbesondere, wenn:
 a) eine missbräuchliche Verwendung der Urkunde zu befürchten ist;
 b) die Beurkundung lediglich zu Reklamezwecken erfolgen soll.
 2. Ausstand
-Art. 16.35
+Art. 16.34
 1
 Der Ausstand richtet sich sachgemäss nach den Vorschriften von Art. 7 des
-Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 196536.
+Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 196535.
 2
 Für Zeugen und die übrigen mitwirkenden Personen gelten die gleichen
 Ausstandsgründe wie für die Urkundsperson.
-3
-Büropartner- und Angestelltenverhältnis in der Kanzlei der Urkundsperson
-bildet keinen Ausstandsgrund nach Art. 7 Abs. 1 Bst. b des Gesetzes über die
-Vewaltungsrechtspflege vom 16. Mai 196537.
+3 Büropartner- und Angestelltenverhältnis in der Kanzlei der Urkundsperson
+
+sowie Anwaltsmandat zwischen einer Partei und der Urkundsperson bilden
+keinen Ausstandsgrund nach Art. 7 Abs. 1 Bst. b des Gesetzes über die
+Vewaltungsrechtspflege vom 16. Mai 196536.
 
 3. Verfahren
 a) Errichtung der Urkunde
-Art. 17.38
+Art. 17.37
 1
 Die Urkunde wird entweder von den Parteien vorgelegt oder auf deren
 Verlangen von der Urkundsperson selbst aufgesetzt.
@@ -398,8 +401,9 @@ durch die Urkundsperson mitzuwirken, dieser insbesondere die erforderlichen
 Auskünfte zu erteilen und Unterlagen vorzulegen. Kommen sie dieser Pflicht
 nicht nach, kann die Urkundsperson die Beurkundung verweigern.
 b) Rechte und Pflichten der Urkundsperson
-Art. 18.39
-1 Die Urkundsperson belehrt die Parteien nach bestem Wissen über den
+Art. 18.38
+1
+Die Urkundsperson belehrt die Parteien nach bestem Wissen über den
 rechtlichen Inhalt und die Bedeutung der Urkunde, macht sie auf Mängel,
 tatsächliche Unrichtigkeiten und Widersprüche mit gesetzlichen
 Bestimmungen aufmerksam.
@@ -409,9 +413,10 @@ Personen, die Vertretungsbefugnis von Vertretern und die Rechts- und
 Handlungsfähigkeit der beteiligten natürlichen und juristischen Personen
 sorgfältig und lässt sich die erforderlichen Ausweise vorlegen.
 3
-Soweit die Zustimmung eines Dritten, namentlich des Ehegatten einer
-Partei, oder die Bewilligung einer Behörde notwendig ist, achtet die
-Urkundsperson darauf, dass die Voraussetzungen erfüllt werden.
+Soweit die Zustimmung eines Dritten, namentlich des Ehegatten oder
+eingetragenen Partners einer Partei, oder die Bewilligung einer Behörde
+notwendig ist, achtet die Urkundsperson darauf, dass die Voraussetzungen
+erfüllt werden.
 4
 Sie verweigert die Beurkundung, wenn sie eine Partei als nicht urteilsfähig
 erachtet. Setzt sie in die Urteilsfähigkeit einer Partei Zweifel, verlangt sie von
@@ -419,9 +424,8 @@ der Partei, dass sie eine Erklärung eines Sachverständigen über ihre
 Urteilsfähigkeit beibringt. Die Erklärung des Sachverständigen wird in die
 Urkunde aufgenommen oder ihr beigelegt.
 c) Schrift und Inhalt der Urkunde
-Art. 19.40
-1
-Die Urkunde kann handschriftlich, in Maschinen- oder Druckschrift
+Art. 19.39
+1 Die Urkunde kann handschriftlich, in Maschinen- oder Druckschrift
 hergestellt werden.
 2
 Sie muss enthalten:
@@ -433,15 +437,14 @@ Zeugen, Sachverständige, Übersetzer,
 4. die Unterschriften der Parteien und der weiteren mitwirkenden Personen,
 es sei denn, es gelange ein Beurkundungsverfahren zur Anwendung, bei
 dem die Unterzeichnung nicht erforderlich ist oder die Unterschrift nach
-Art. 15 des Obligationenrechts41 ersetzt wird,
+Art. 15 des Obligationenrechts40 ersetzt wird,
 5. die öffentliche Beurkundung durch die Urkundsperson.
 3
 Wird in der Urkunde auf Belege Bezug genommen, sind diese der Urkunde
 beizulegen und mitzubeurkunden.
 d) Feststellung des Parteiwillens
-Art. 20.42
-1
-Die Urkundsperson legt den Parteien die Urkunde zum Lesen vor oder liest
+Art. 20.41
+1 Die Urkundsperson legt den Parteien die Urkunde zum Lesen vor oder liest
 sie ihnen vor. Sie lässt sich von ihnen bestätigen, dass die Urkunde ihren
 Parteiwillen enthalte.
 2
@@ -457,18 +460,18 @@ Parteiwillen enthalte und die Parteien:
 3. die Urkunde unterzeichnet haben. Ist keine Unterzeichnung erforderlich,
 gibt die Urkundsperson die Rechtsgrundlage an.
 e) Übersetzen, Verständlichmachen
-Art. 21.43
+Art. 21.42
+
 1
+
 Die Urkunde muss in einer Sprache abgefasst werden, welche die Parteien
 und mitwirkenden Personen verstehen.
 2
 Verstehen nicht alle Parteien und mitwirkenden Personen die Sprache, in
 der die Urkunde abgefasst ist, muss ein Übersetzer beigezogen werden.
 Dieser hat auf der Urkunde unterschriftlich zu bestätigen, dass die
-
 Übersetzung gewissenhaft erfolgte.
-3
-In der öffentlichen Beurkundung ist der Grund für den Beizug eines
+3 In der öffentlichen Beurkundung ist der Grund für den Beizug eines
 Übersetzers anzugeben.
 4
 Ist eine Partei stumm oder taub oder sonst in ihrer sinnlichen Wahrnehmung
@@ -476,7 +479,8 @@ oder in ihrer Ausdrucksfähigkeit behindert, darf die öffentliche Beurkundung
 nur vorgenommen werden, wenn sich die Urkundsperson überzeugt hat, dass
 die Partei den Inhalt der Urkunde zu erfassen vermag. Nötigenfalls ist ein
 Sachverständiger beizuziehen.
-5 In der öffentlichen Beurkundung ist festzuhalten, auf welche Weise und
+5
+In der öffentlichen Beurkundung ist festzuhalten, auf welche Weise und
 durch wen der Partei der Inhalt der Urkunde zur Kenntnis gebracht worden
 ist. Der Sachverständige hat unterschriftlich zu bestätigen, dass die von ihm
 vorgenommenen Handlungen gewissenhaft erfolgten.
@@ -491,13 +495,11 @@ Beurkundung ersetzen lassen (Art. 15 OR).
 Person nicht unterschreibt oder ihre Unterschrift durch die öffentliche
 Beurkundung ersetzen lässt.
 g) Anwesenheit der Parteien
-Art. 23.44
-1
-Die Parteien und die allfällig mitwirkenden Personen müssen während des
+Art. 23.43
+1 Die Parteien und die allfällig mitwirkenden Personen müssen während des
 ganzen Verfahrens nach Art. 20 dieses Erlasses zugegen sein, und das
 Verfahren ist ohne erhebliche Unterbrechung zu Ende zu führen.
-2
-Bei der öffentlichen Beurkundung in Grundbuchsachen ist die gleichzeitige
+2 Bei der öffentlichen Beurkundung in Grundbuchsachen ist die gleichzeitige
 Anwesenheit der Parteien nicht Gültigkeitserfordernis. Erscheinen die
 Parteien nicht gleichzeitig vor der Urkundsperson, ist das Verfahren durch die
 gleiche Urkundsperson mit jeder Partei gesondert durchzuführen und die
@@ -506,48 +508,53 @@ Beteiligten die Urkunde unterzeichnet haben, können die bereits
 Unterzeichneten ihre Erklärung bei der Urkundsperson schriftlich oder
 mündlich widerrufen. Der mündliche Widerruf ist sofort schriftlich zu
 bestätigen.
-3
-Für die Beurkundung von Verträgen über Errichtung oder Abänderung eines
+3 Für die Beurkundung von Verträgen über Errichtung oder Abänderung eines
 Grundpfandrechtes oder eines Nachrückungsrechtes genügt die Anwesenheit
 des Grundeigentümers. Die Mitwirkung des Gläubigers kann durch eine
 schriftliche Erklärung ersetzt werden.
 h) Vorbehalt besonderer Formen
 Art. 24.
-1 Vorbehalten bleiben die besonderen Formen für einzelne Rechtsgeschäfte. 45
-2 ...46
+1
+Vorbehalten bleiben die besonderen Formen für einzelne Rechtsgeschäfte. 44
+2 ...45
 i) Aufbewahrung der Urkunde
-Art. 25.47
-1 Die Urkundsperson bewahrt je eine Ausfertigung der von ihr erstellten
+Art. 25.46
+1
+Die Urkundsperson bewahrt je eine Ausfertigung der von ihr erstellten
 Urkunden geordnet auf. Sie führt ein Register, das es erlaubt, die Urkunden
 rasch aufzufinden.
-2 Vorbehalten bleiben die besonderen Bestimmungen über die Aufbewahrung
+2
+Vorbehalten bleiben die besonderen Bestimmungen über die Aufbewahrung
 der letztwilligen Verfügungen und Erbverträge sowie über die Ordnung und
 Aufbewahrung der Grundbuchbelege.
-3 Ausfertigungen von öffentlichen letztwilligen Verfügungen und
+3
+Ausfertigungen von öffentlichen letztwilligen Verfügungen und
 Erbverträgen sind den Parteien auf Verlangen herauszugeben. Mehrere
 Parteien stellen das Begehren gemeinsam.
 4. Verordnung
-Art. 25bis.48
-1 Die Regierung kann durch Verordnung ergänzende Bestimmungen erlassen.
+Art. 25bis.47
+1
+Die Regierung kann durch Verordnung ergänzende Bestimmungen erlassen.
 II. Veröffentlichung
 1. Im Amtsblatt
 a) Grundsatz
-Art. 26. 49
+
+Art. 26. 48
 1 Die im Zivilgesetzbuch vorgeschriebenen Veröffentlichungen, öffentlichen
 Aufforderungen und Auskündigungen erfolgen durch Bekanntmachung im
-Amtsblatt50.
-
+Amtsblatt49.
 b) Ausnahme
-Art. 26bis.51
+Art. 26bis.50
 1 Die politische Gemeinde veröffentlicht den Erwerb von Eigentum an
-Grundstücken52 im amtlichen Publikationsorgan oder im Amtsblatt 53.
+Grundstücken51 im amtlichen Publikationsorgan oder im Amtsblatt 52.
 2. In Zeitungen
 a) Fakultativ
 Art. 27.
-1 Wo es die Verhältnisse rechtfertigen, soll ausserdem eine angemessene
+1
+Wo es die Verhältnisse rechtfertigen, soll ausserdem eine angemessene
 Bekanntmachung in einer oder mehreren Zeitungen stattfinden.
 b) Obligatorisch
-Art. 28.54
+Art. 28.53
 1 In nachstehenden Fällen hat die Bekanntmachung ausser im Amtsblatt
 wenigstens zweimal in zweckdienlichen Publikationsorganen zu erfolgen:
 ZGB
@@ -569,18 +576,19 @@ Abs. 3 (Auskündigung vor der ausserordentlichen Ersitzung).
 Das zuständige Departement kann Ausnahmen gestatten.
 
 III. Sicherstellung
-Art. 29 bis 31. 55
+Art. 29 bis 31. 54
 1
 
 IV. Inventar
 1. Errichtung
 a) Zuständigkeit
-Art. 32. 56
-1 Wo die Aufnahme eines Inventars unter Beizug eines Beamten zu erfolgen
+Art. 32. 55
+1
+Wo die Aufnahme eines Inventars unter Beizug eines Beamten zu erfolgen
 hat, hat das Amtsnotariat, im Falle des Art. 398 Abs. 1 des Zivilgesetzbuches
 ein Vertreter der Vormundschaftsbehörde, mitzuwirken.
 b) Durchführung
-Art. 33.57
+Art. 33.56
 1
 Der Beamte ermahnt die beteiligten Personen zu vollständigen und
 wahrheitsgetreuen Angaben und vernimmt sie über sämtliche
@@ -591,8 +599,7 @@ Zweifel in die Angaben der Parteien oder verlangt es eine der beteiligten
 Personen, so hat der Beamte mittelst Augenscheines, Büchereinsicht und
 ähnlicher Massnahmen die Vollständigkeit und Richtigkeit der erhaltenen
 Aufschlüsse zu prüfen oder das Inventar selbst aufzunehmen.
-3
-Den Parteien ist bei diesen Massnahmen Gelegenheit zu geben, den
+3 Den Parteien ist bei diesen Massnahmen Gelegenheit zu geben, den
 Handlungen des Beamten beizuwohnen.
 4
 Der Beamte legt hierauf ein geordnetes Verzeichnis der Vermögenswerte
@@ -610,23 +617,23 @@ Zur Vornahme der Schätzung können Sachverständige beigezogen werden.
 2. Öffentliche Beurkundung und öffentliches Inventar
 Art. 35.
 1 Die Vorschriften über die öffentliche Beurkundung, wo solche für die
-Inventaraufnahme vorgesehen ist,58 sowie die Vorschriften über das
-öffentliche Inventar59 bleiben vorbehalten.
+Inventaraufnahme vorgesehen ist,57 sowie die Vorschriften über das
+öffentliche Inventar58 bleiben vorbehalten.
+
 V. Amtsanzeigen
-Art. 35bis.60
-1
-Willenserklärungen in privatrechtlichen Angelegenheiten (Kündigung,
+Art. 35bis.59
+1 Willenserklärungen in privatrechtlichen Angelegenheiten (Kündigung,
 Hausverbot und dergleichen) können durch den Gemeindepräsidenten am
 Wohnort des Begehrenden oder der anderen Partei amtlich zugestellt werden.
-
-2 Der Gemeindepräsident hat Gegenerklärungen der anderen Partei
-
+2
+Der Gemeindepräsident hat Gegenerklärungen der anderen Partei
 mitzuteilen.
 
-IIIbis. Beglaubigungen und Zeugnisse61
+IIIbis. Beglaubigungen und Zeugnisse60
 Zuständigkeit
-Art. 35ter.62
-1 Es sind zuständig:
+Art. 35ter.61
+1
+Es sind zuständig:
 a) für die Beglaubigung der Echtheit von Unterschriften, Handzeichen,
 Kopien, Abschriften, Kalenderdaten und anderen Dokumenten sowie für
 die Ausstellung von amtlichen Zeugnissen und Bescheinigungen die
@@ -639,68 +646,63 @@ eines Anwaltspatents eines Kantons oder eines Staates, der Mitglied der
 Europäischen Union oder der Europäischen Freihandelsassoziation ist, und
 der Rechtsagent, wenn sie Wohn- oder Geschäftssitz im Kanton haben.
 Verfahren
-Art. 35quater.63
+Art. 35quater.62
 1 Art. 16 dieses Erlasses wird sachgemäss angewendet. Im Übrigen regelt die
 Regierung das Verfahren durch Verordnung.
 
 IV. Abänderung der Zuständigkeit
 Reglement
-Art. 36.64
-1
-Die Gemeinde kann durch rechtsetzendes Reglement 65 die Zuständigkeiten
+Art. 36.63
+1 Die Gemeinde kann durch rechtsetzendes Reglement 64 die Zuständigkeiten
 abweichend von diesem Gesetz ordnen.
 
 B. BESONDERER TEIL
 I. Personenrecht
 I. Bürgerliche Ehrenfähigkeit
 Art. 37.
-1
-Die bürgerliche Ehrenfähigkeit, deren Wirkungen, Einschränkung und
+1 Die bürgerliche Ehrenfähigkeit, deren Wirkungen, Einschränkung und
 Verlust werden durch das öffentliche Recht geordnet.
-2
-Durch die Entmündigung nach Art. 369 des Zivilgesetzbuches wird der
+2 Durch die Entmündigung nach Art. 369 des Zivilgesetzbuches wird der
 Bevormundete während der Dauer der Bevormundung in den bürgerlichen
-Ehren eingestellt.66
+Ehren eingestellt.65
 II. Verschollenerklärung und Feststellung des Lebens oder Todes
 (ZGB 35, 49)
 1. Begehren
-Art. 38. 67
+Art. 38. 66
 1
 
 2. Beistandsernennung
-Art. 39. 68
+Art. 39. 67
 1
 
 3. Entscheid
-Art. 40. 69
+Art. 40. 68
 1
 
 4. Verwaltung des Erbvermögens Verschwundener
 (ZGB 548 bis 550)
 Art. 41.
-1
-Das Vermögen von Erben, deren Leben oder Tod nicht festgestellt werden
-kann, wird von der Vormundschaftsbehörde70 des letzten Wohnsitzes
+1 Das Vermögen von Erben, deren Leben oder Tod nicht festgestellt werden
+kann, wird von der Vormundschaftsbehörde69 des letzten Wohnsitzes
 verwaltet, bei Erben, die ihren Wohnsitz niemals in der Schweiz gehabt
 haben, von demjenigen des Heimatortes.
-2 Die Vormundschaftsbehörde 71 stellt das Begehren um
+2
+Die Vormundschaftsbehörde 70 stellt das Begehren um
 Verschollenerklärung.
+
 III. Zivilstandswesen
 I. Verordnung
 (ZGB 40, 119)
-Art. 42. 72
-
+Art. 42. 71
 1 Die Umschreibung der Zivilstandskreise, die Bestimmungen über die Wahl
-
 und die Besoldung der Zivilstandsbeamten und ihrer Stellvertreter, die
 Ordnung der Aufsicht über das Zivilstandswesen und die Regelung der im
 Umfange der kantonalen Zuständigkeit liegenden Vorschriften betreffend die
 Verkündigung, die Trauung und die Führung der Zivilstandsregister erfolgen
-auf dem Verordnungswege.73
-
+auf dem Verordnungswege.72
 2. Haftung
 (ZGB 46)
-Art. 42bis.74
+Art. 42bis.73
 1 Der Staat hat für den Schaden, den er wegen Verschuldens von Beamten
 oder Angestellten der Gemeindeverwaltung nach Art. 46 ZGB zu ersetzen
 hat, das Rückgriffsrecht auf die betreffende politische Gemeinde und im Fall
@@ -708,34 +710,32 @@ der Vereinigung mehrerer politischer Gemeinden zu einem Zivilstandskreis
 auf diese im Verhältnis ihrer Bevölkerungszahl.
 IV. Juristische Personen
 1. Öffentlich-rechtliche Körperschaften und Anstalten
-(ZGB 59 Abs. 1)75
-Art. 43. 76
+(ZGB 59 Abs. 1)74
+Art. 43. 75
 1
 Als öffentlich-rechtliche juristische Personen (Art. 59 Abs. 1 ZGB) gelten:
-1. der katholische und der evangelische Konfessionsteil; 77
-2.78 die politischen79, Schul-80 und Ortsgemeinden 81, die ortsbürgerlichen
-Korporationen82, die Kirchgemeinden 83, die nach der
+1. der katholische und der evangelische Konfessionsteil; 76
+2.77 die politischen78, Schul-79 und Ortsgemeinden 80, die ortsbürgerlichen
+Korporationen81, die Kirchgemeinden 82, die nach der
 Spezialgesetzgebung als öffentlich-rechtliche juristische Personen
-organisierten kirchlichen Korporationen und Anstalten84, ferner andere
-Körperschaften und Anstalten, die durch Gesetz85 oder von der
-Regierung86 oder vom zuständigen Departemente genehmigte
+organisierten kirchlichen Korporationen und Anstalten83, ferner andere
+Körperschaften und Anstalten, die durch Gesetz84 oder von der
+Regierung85 oder vom zuständigen Departemente genehmigte
 Gemeindeverordnungen oder Reglemente als öffentlich-rechtliche
 juristische Personen erklärt und organisiert sind;
-87
-3. die örtlichen Korporationen, die von der Regierung88 oder vom
+3.86 die örtlichen Korporationen, die von der Regierung87 oder vom
 zuständigen Departement anerkannt sind;
-4.89 die Zweckverbände und die Gemeindeverbände;
-5.90 die gemeinschaftlichen Unternehmen.
-2
-Im Streitfall entscheidet das zuständige Departement, ob es sich um eine
-juristische Person des öffentlichen Rechtes handelt und um welche Art.91
-3 92
+4.88 die Zweckverbände und die Gemeindeverbände;
+5.89 die gemeinschaftlichen Unternehmen.
+2 Im Streitfall entscheidet das zuständige Departement, ob es sich um eine
+juristische Person des öffentlichen Rechtes handelt und um welche Art.90
+3 91
 ...
 2. Privatrechtliche juristische Personen
 a) Privatrechtliche Korporationen kantonalen Rechtes
 (ZGB 59 Abs. 3)
-aa) Begriff, Entstehung, Änderung und Auflösung93
-Art. 44. 94
+aa) Begriff, Entstehung, Änderung und Auflösung92
+Art. 44. 93
 1 Geschlechter-, Hofstatt- und andere Korporationen, die für bleibende
 Zwecke gewidmetes, unteilbares Vermögen an Grundeigentum besitzen, z. B.
 Wald-, Torf-, Steinbruch-, Allmend- und Alpkorporationen, gelten als
@@ -743,44 +743,41 @@ privatrechtliche Korporationen des kantonalen Rechtes im Sinne von Art. 59
 Abs. 3 ZGB.
 2
 Diese Korporationen erhalten juristische Persönlichkeit mit der
-Genehmigung ihrer Statuten durch das zuständige Departement95.
+Genehmigung ihrer Statuten durch das zuständige Departement94.
 Korporationen dieser Art, die schon am 1. Januar 1912 bestanden haben,
 werden als juristische Personen ohne weiteres anerkannt. Sie haben jedoch
-ihre Statuten dem Departemente 96 zur Genehmigung einzureichen. Dieses
-kann ihnen dafür unter Strafandrohung97 Frist ansetzen.
-3
-Das zuständige Departement entscheidet im Einzelfall, ob es sich um eine
-privatrechtliche Korporation kantonalen Rechtes handelt.98
-4
-Die Änderung der Statuten und die Auflösung der Korporation bedürfen der
-Genehmigung des zuständigen Departementes.99
-bb) Organisation und Verwaltung 100
+ihre Statuten dem Departemente 95 zur Genehmigung einzureichen. Dieses
+kann ihnen dafür unter Strafandrohung96 Frist ansetzen.
+3 Das zuständige Departement entscheidet im Einzelfall, ob es sich um eine
+privatrechtliche Korporation kantonalen Rechtes handelt.97
+4 Die Änderung der Statuten und die Auflösung der Korporation bedürfen der
+Genehmigung des zuständigen Departementes.98
+bb) Organisation und Verwaltung 99
 Art. 45.
-1
-Die Vorschriften des Gemeindegesetzes über die Ortsgemeinden werden
-sachgemäss angewendet.101
+1 Die Vorschriften des Gemeindegesetzes über die Ortsgemeinden werden
+sachgemäss angewendet.100
+
 2
+
 Bei Abstimmungen in Korporationen mit selbständigen Anteilrechten
 entscheidet die Mehrheit der bei der Abstimmung vertretenen Anteilrechte.
 Auf jedes ganze Anteilrecht entfällt eine Stimme. Bruchteile eines
 Anteilrechtes haben ein entsprechend geringeres Stimmrecht. Kein
 Anteilrechtseigentümer darf mehr als ein Drittel der vertretenen Stimmrechte
-
 ausüben. Die Statuten können die Stimmrechte der Eigentümer mehrerer
 Anteilrechte noch weiter einschränken oder bestimmen, dass kein Eigentümer
-von Anteilrechten mehr als eine Stimme abgeben kann.102
-3 103
+von Anteilrechten mehr als eine Stimme abgeben kann.101
+3 102
 ...
 4 Die Korporation darf ihren Mitgliedern Leistungen zukommen lassen. Sie
 hat zudem für gemeinnützige, kulturelle und andere öffentliche Zwecke
 angemessene Aufwendungen zu erbringen, die nicht nur ihren Mitgliedern
-zukommen.104
+zukommen.103
 
 b) Beaufsichtigung, Umwandlung und Aufhebung von Stiftungen
 (ZGB 84 bis 89)
-Art. 46.105
-1
-Die zuständige Stelle des Staates:
+Art. 46.104
+1 Die zuständige Stelle des Staates:
 a) beaufsichtigt die Stiftungen mit Sitz im Kanton St.Gallen;
 b) ändert Organisation und Zweck von Stiftungen;
 c) stellt fest, wenn eine Stiftung von Gesetzes wegen aufgehoben ist;
@@ -789,66 +786,63 @@ unsittlich gewordenen Zweckes.
 
 II. Familienrecht
 I. Eheeinsprache und Nichtigkeitsklage
-Art. 47.106
+Art. 47.105
 II. Güterrechtsregister
 (ZGB 251)
-Art. 48. 107
+Art. 48. 106
 1
 
 III. Kinderschutz
 a) Organisation der Jugendschutzkommissionen
-Art. 49. 108
+Art. 49. 107
 1
 
 b) Anzeigepflicht
-Art. 50.109
+Art. 50.108
 1 Wer von Missbrauch der elterlichen Sorge, grober Vernachlässigung der
 elterlichen Pflichten oder sonstiger Verwahrlosung oder Gefährdung eines
 Kindes in seinem leiblichen oder geistigen Wohl zuverlässige Kenntnis erhält,
 ist zur Anzeige bei der Vormundschaftsbehörde verpflichtet.
-2 Diese Anzeigepflicht besteht insbesondere für Lehrer und Beamte, die in
+2
+Diese Anzeigepflicht besteht insbesondere für Lehrer und Beamte, die in
 Ausübung ihres Berufes oder Amtes von solchen Pflichtwidrigkeiten
 Kenntnis erhalten.
 c) Rechte und Pflichten der Jugendschutzkommissionen
-Art. 51. 110
+Art. 51. 109
 1
 
 d) Versorgung von Kindern
 aa) in Pflegefamilien
-Art. 52. 111
+Art. 52. 110
 1
 
 bb) in Heimen
-Art. 52bis.112
+Art. 52bis.111
 1
 
 cc) Aufsicht über Pflegeverhältnisse
-Art. 53. 113
-1
-Die Aufsicht über Pflegeverhältnisse richtet sich nach Bundesrecht. 114
-2 Die Regierung 115 kann durch Verordnung ergänzende Vorschriften
-erlassen.116
+Art. 53. 112
+1 Die Aufsicht über Pflegeverhältnisse richtet sich nach Bundesrecht. 113
+2
+Die Regierung 114 kann durch Verordnung ergänzende Vorschriften
+erlassen.115
 d bis) Inkassohilfe
 (ZGB 290)
-Art. 54. 117
+Art. 54. 116
 1
 
 e) Entziehung der elterlichen Sorge
 aa) durch die vormundschaftliche Aufsichtsbehörde
 (ZGB 311)
-Art. 55.118
-
+Art. 55.117
 1 Erscheinen der Vormundschaftsbehörde aus eigener Wahrnehmung oder auf
-
 Anzeige Dritter die Voraussetzungen für die Entziehung der elterlichen Sorge
 gegeben, ermittelt sie den Sachverhalt und stellt der vormundschaftlichen
 Aufsichtsbehörde Antrag.
-
 bb) durch die Vormundschaftsbehörde
 (ZGB 312)
-Art. 56.119
-1
-Ersuchen die Eltern um Entziehung der elterlichen Sorge, so ist das
+Art. 56.118
+1 Ersuchen die Eltern um Entziehung der elterlichen Sorge, so ist das
 Begehren zu Protokoll zu nehmen und von ihnen zu unterzeichnen.
 2
 Die Vormundschaftsbehörde prüft, ob die wichtigen Gründe gegeben sind.
@@ -857,130 +851,130 @@ Dritte eingewilligt, so entzieht ihnen die Vormundschaftsbehörde die
 elterliche Sorge ohne weiteres Verfahren.
 f) Wiederherstellung der elterlichen Sorge
 (ZGB 313)
-Art. 57.120
-1 Die Wiederherstellung der elterlichen Sorge steht der Behörde zu, die für
+Art. 57.119
+1
+Die Wiederherstellung der elterlichen Sorge steht der Behörde zu, die für
 die Entziehung zuständig ist.
 2 Entscheidet die vormundschaftliche Aufsichtsbehörde, ermittelt die
 Vormundschaftsbehörde den Sachverhalt und stellt Antrag.
 fbis) Rechtsschutz
-Art. 57bis.121
+Art. 57bis.120
 1
 
 g) Kosten der Unterbringung
 (ZGB 310)
-Art. 58.122
+Art. 58.121
 1 Die Kosten der Unterbringung von Kindern in den Fällen von Art. 310 ZGB
 sind, wenn weder die Eltern noch das Kind sie bezahlen können, unter
-Vorbehalt der Unterstützungspflicht der Verwandten123, nach den
-Vorschriften des Sozialhilfegesetzes vom 27. September 1998124 zu tragen.
+Vorbehalt der Unterstützungspflicht der Verwandten122, nach den
+Vorschriften des Sozialhilfegesetzes vom 27. September 1998123 zu tragen.
 IIIbis. Jugendhilfe
 (ZGB 302 Abs. 3, 317)
 1. Politische Gemeinde
-Art. 58bis.125
-1
-Die politische Gemeinde sorgt für eine ganzheitliche Jugendhilfe. Diese
+Art. 58bis.124
+1 Die politische Gemeinde sorgt für eine ganzheitliche Jugendhilfe. Diese
 umfasst Jugendarbeit, Jugendschutz und Jugendberatung.
 2
 Sie stellt die Zusammenarbeit in der Jugendhilfe nach den Bestimmungen
-des Schweizerischen Zivilgesetzbuches126 sicher.
+des Schweizerischen Zivilgesetzbuches125 sicher.
 2. Kontaktstelle
-Art. 58ter. 127
+Art. 58ter. 126
 1 Das zuständige Departement führt eine Kontaktstelle, die insbesondere die
 Zusammenarbeit zwischen öffentlichen und privaten Organisationen der
 Jugendhilfe sowie den zuständigen Stellen von Staat und Gemeinden
 koordiniert.
 3. Staatsbeiträge
-Art. 58quater.128
+Art. 58quater.127
 1 Der Staat kann im Rahmen der durch den Staatsvoranschlag zur Verfügung
 gestellten Mittel Staatsbeiträge an Vorhaben der Jugendhilfe und der
 ausserschulischen Jugendarbeit ausrichten. Ein Rechtsanspruch besteht nicht.
 2 Er kann Mittel aus dem Lotteriefond beiziehen.
 IV. Schwangerschaftsanzeige
-Art. 59. 129
+Art. 59. 128
 1
 
 V. Heimstätten
 (ZGB 349)
-Art. 60. 130
+Art. 60. 129
 1
 
 VI. Vormundschaft
 1. Vormundschaftsbehörde
 a) Zuständigkeit
-Art. 61. 131
-
+Art. 61. 130
 1
 
-b) Organisation132
-Art. 62. 133
-1 Der Gemeinderat wählt die Vormundschaftsbehörde.
-2
-Sie besteht aus mindestens drei Mitgliedern. Wenigstens ein Mitglied ist aus
-der Mitte der Wahlbehörde zu wählen.134
+b) Organisation131
+Art. 62. 132
+1
+Der Gemeinderat wählt die Vormundschaftsbehörde.
+2 Sie besteht aus mindestens drei Mitgliedern. Wenigstens ein Mitglied ist aus
+der Mitte der Wahlbehörde zu wählen.133
 3 Zählt sie weniger als fünf Mitglieder, so sind zwei Ersatzmitglieder zu
 wählen.
 4 Politische Gemeinden können durch rechtsetzende Vereinbarung eine
 gemeinsame Vormundschaftsbehörde bestellen. Jede politische Gemeinde
-stellt mindestens ein Mitglied aus der Mitte des Gemeinderates.135
+stellt mindestens ein Mitglied aus der Mitte des Gemeinderates.134
 2. Aufsichtsbehörde
 Art. 63.
 1
 Aufsichtsbehörde in Vormundschaftssachen ist das zuständige
-Departement136.137
-2 ...138
+Departement135.136
+2 ...137
 3. Bevormundung, Verbeiratung und Verbeiständung
 a) Zuständigkeit und Rechtsmittel
 (ZGB 308, 309, 325, 368 bis 372 und 392 bis 395)
-Art. 64. 139
+Art. 64. 138
 1
 Die Vormundschaftsbehörde ordnet die Vormundschaft, die Beiratschaft
 oder die Beistandschaft an.
 2 Die Verfügungen gegenüber Erwachsenen können innert zehn Tagen mit
-öffentlich-rechtlicher Klage140 bei der Verwaltungsrekurskommission
+öffentlich-rechtlicher Klage139 bei der Verwaltungsrekurskommission
 angefochten werden.
-b) Verfahren vor Vormundschaftsbehörde141
+b) Verfahren vor Vormundschaftsbehörde140
 aa) Bei eigenem Begehren
 (ZGB 372, 394)
 Art. 65.
 1 Im Falle der Bevormundung oder Verbeiständung auf eigenes Begehren hat
-die Vormundschaftsbehörde142 durch Einvernahme des Gesuchstellers und
+die Vormundschaftsbehörde141 durch Einvernahme des Gesuchstellers und
 allfällige Beweiserhebungen das Vorliegen der gesetzlichen Voraussetzungen
 zu prüfen.
-2 Das Begehren ist zu Protokoll zu nehmen und von dem Gesuchsteller zu
+2
+Das Begehren ist zu Protokoll zu nehmen und von dem Gesuchsteller zu
 unterzeichnen.
 bb) Bei Verschwendung und dergleichen
 (ZGB 370)
-Art. 66. 143
+Art. 66. 142
 1
 
 cc) bei Geisteskrankheit und dergleichen
 (ZGB 369, 374)
-Art. 67.144
+Art. 67.143
 1
 Im Fall der Bevormundung wegen Geisteskrankheit oder Geistesschwäche
 holt die Vormundschaftsbehörde ein schriftliches Gutachten darüber ein, ob
 der Geisteszustand des Leidenden Bevormundung erheische und ob seine
 persönliche Anhörung zulässig sei.
 2
-Die Begutachtung erfolgt durch zwei Sachverständige, unter welchen der
-Amtsarzt oder der Arzt einer staatlichen Heilanstalt sich befinden muss. Die
-Vormundschaftsbehörde kann nach den Vorschriften des Zivilgesetzbuches
-über die fürsorgerische Freiheitsentziehung die Begutachtung in einer
-psychiatrischen Klinik anordnen, wenn diese ambulant nicht möglich ist.
+Die Begutachtung erfolgt durch einen Amtsarzt oder durch den Arzt eines
+staatlichen psychiatrischen Dienstes. Die Vormundschaftsbehörde kann nach
+den Vorschriften des Zivilgesetzbuches über die fürsorgerische
+Freiheitsentziehung144 die Begutachtung in einer psychiatrischen Klinik
+anordnen, wenn diese ambulant nicht möglich ist.
 3 Bejaht das Gutachten die Notwendigkeit der Bevormundung und schliesst es
-die Zulässigkeit der Anhörung des zu Entmündigenden aus, so ordnet die
+die Zulässigkeit der Anhörung des zu Entmündigenden aus, ordnet die
 Vormundschaftsbehörde die Bevormundung ohne weiteres an.
 dd) Grundsätze des Verfahrens
 Art. 68. 145
 1
 
 c) Provisorische Verfügungen
+
 (ZGB 386)
 Art. 69. 146
 1
 
 4. Verfahren bei der Aufhebung
-
 (ZGB 433 bis 439)
 Art. 70. 147
 1
@@ -988,7 +982,8 @@ Art. 70. 147
 5. Ablehnung des Vormundschaftsamtes
 (ZGB 383 Ziff. 6)
 Art. 71. 148
-1 Die Übernahme des Vormundschaftsamtes kann von den Mitgliedern der
+1
+Die Übernahme des Vormundschaftsamtes kann von den Mitgliedern der
 Regierung und des Kantonsgerichtes, dem Staatsschreiber und dem Sekretär
 des Vormundschaftsdepartementes149 abgelehnt werden.
 6. Inventar
@@ -1018,15 +1013,15 @@ a) Zuständigkeit
 aa) im allgemeinen
 (ZGB 397b Abs. 1)
 Art. 75a.154
-1
-Die Vormundschaftsbehörde ordnet die fürsorgerische Freiheitsentziehung
+1 Die Vormundschaftsbehörde ordnet die fürsorgerische Freiheitsentziehung
 an.
 bb) bei psychisch Kranken
 (ZGB 314a Abs. 3, 397b Abs. 2)
 Art. 75b.155
-1 Bei psychisch Kranken ist neben der Vormundschaftsbehörde der Amtsarzt
+1
+Bei psychisch Kranken ist neben der Vormundschaftsbehörde der Amtsarzt
 zuständig.
-2 Ist Gefahr im Verzug, so sind überdies zuständig:
+2 Ist Gefahr im Verzug, sind überdies zuständig:
 a) die zur selbständigen Berufsausübung zugelassenen Ärzte für eine
 vorsorgliche Anstaltsunterbringung;
 b) die Chefärzte der kantonalen Spitäler und der Gemeindespitäler für eine
@@ -1042,16 +1037,14 @@ wenn eine fürsorgerische Freiheitsentziehung wegen Geisteskrankheit,
 Geistesschwäche, Trunksucht oder anderen Suchterkrankungen in Frage
 kommt.
 b bis) Zwangsbehandlung
+
 Art. 75cbis. 157
-1
-Eine Person, die nach den Vorschriften über die fürsorgerische
+1 Eine Person, die nach den Vorschriften über die fürsorgerische
 Freiheitsentziehung in eine Anstalt eingewiesen wurde, darf zwangsweise
 untersucht, behandelt und gepflegt werden.
-
 c) jährliche Prüfung
 Art. 75d.158
-1
-Die Stelle, welche die fürsorgerische Freiheitsentziehung angeordnet hat,
+1 Die Stelle, welche die fürsorgerische Freiheitsentziehung angeordnet hat,
 prüft wenigstens einmal jährlich, ob das Verbleiben in der Anstalt noch nötig
 ist.
 2 Sie hört die betroffene Person an.
@@ -1107,21 +1100,22 @@ st.gallischen Kreisgerichtspräsidenten abgegeben werden.
 bei mündlicher Eröffnung das darüber aufgenommene Protokoll in Abschrift
 dem nach Massgabe des Wohnsitzes des Erblassers zuständigen Amtsnotariat
 zu übermitteln.
+
 4. Vertrag über Änderung und Ausschluss des Ehegatten-Anspruchs
 (BGBB167 11)
 Art. 81bis.168
-1 Auf den Vertrag über Änderung und Ausschluss des Ehegatten-Anspruchs
-
+1
+Auf den Vertrag über Änderung und Ausschluss des Ehegatten-Anspruchs
 nach Art. 11 Abs. 3 des Bundesgesetzes über das bäuerliche Bodenrecht169
 finden die Bestimmungen der Art. 78 und 79 dieses Gesetzes Anwendung.
-
 IV. Sicherung des Erbganges
 (ZGB 551 ff.)
 1. Benachrichtigung
 a) durch den Gemeindepräsidenten
 Art. 82.170
-1 Der Zivilstandsbeamte gibt dem Gemeindepräsidenten und dem
-Amtsnotariat von jedem eingetretenen Todesfall Kenntnis 171.
+1
+Das Einwohneramt gibt dem Gemeindepräsidenten und dem Amtsnotariat
+von jedem eingetretenen Todesfall Kenntnis 171.
 2 Hält der Gemeindepräsident gesetzliche Sicherungsmassregeln für
 erforderlich oder werden solche anbegehrt, benachrichtigt er das Amtsnotariat
 und macht ihm die auf die Person der Erben und die besonderen Verhältnisse
@@ -1131,14 +1125,14 @@ Amtsnotariat bei gegebenen Voraussetzungen die gesetzlichen
 Sicherungsmassregeln für den Erbgang an.
 b) durch die Vormundschaftsbehörde
 Art. 82bis.172
-1 Erhält die Vormundschaftsbehörde Kenntnis vom Erbfall, benachrichtigt sie
+1
+Erhält die Vormundschaftsbehörde Kenntnis vom Erbfall, benachrichtigt sie
 die für die Anordnung des Inventars zuständige Behörde, wenn ein Erbe unter
 Vormundschaft steht173 oder zu bevormunden ist174.
 2. Siegelung
 (ZGB 552)
 Art. 83.
-1
-Die Siegelung der Erbschaft wird angeordnet:
+1 Die Siegelung der Erbschaft wird angeordnet:
 1. wenn ein Erbe dauernd ohne Vertretung abwesend ist;
 2. wenn ein Erbe die Siegelung begehrt.
 2 Das bei der Siegelung zu beobachtende Verfahren wird auf dem
@@ -1146,8 +1140,7 @@ Verordnungswege geregelt.
 3. Verzicht auf Eröffnung
 (ZGB 557)
 Art. 83bis.175
-1
-Das Amtsnotariat verzichtet auf die Eröffnung einer letztwilligen Verfügung
+1 Das Amtsnotariat verzichtet auf die Eröffnung einer letztwilligen Verfügung
 oder eines Erbvertrages, wenn alle darin getroffenen Anordnungen
 offensichtlich gegenstandslos oder unmöglich geworden sind.
 2 Der Verzicht bedarf der Zustimmung des zuständigen Departementes.
@@ -1155,13 +1148,11 @@ V. Öffentliches Inventar
 1. Begehren
 (ZGB 580 bis 592)
 Art. 84. 176
-1
-Das öffentliche Inventar ist mündlich oder schriftlich beim Amtsnotariat
+1 Das öffentliche Inventar ist mündlich oder schriftlich beim Amtsnotariat
 anzubegehren.
 2. Vorläufige Massnahmen
 Art. 85. 177
-1
-Das Amtsnotariat nimmt den Namen, Wohnort und Todestag des Erblassers
+1 Das Amtsnotariat nimmt den Namen, Wohnort und Todestag des Erblassers
 sowie Namen und Wohnort der Erben, die das öffentliche Inventar begehren,
 zu Protokoll.
 2 Es ordnet in den Fällen von Art. 83 dieses Gesetzes die Siegelung und
@@ -1175,11 +1166,12 @@ Art. 86. 178
 2 Die Eingaben sind dem das Inventar errichtenden Amtsnotariat
 einzureichen.
 4. Feststellung des Erbschaftsbestandes
+
 Art. 87. 179
-1 Das Amtsnotariat gibt, nachdem das Verzeichnis gemäss Art. 581 des
+1
+Das Amtsnotariat gibt, nachdem das Verzeichnis gemäss Art. 581 des
 Zivilgesetzbuches bereinigt ist, den Erben vom Abschluss des Inventars
 Kenntnis.
-
 VI. Amtliche Teilung
 (ZGB 609)
 Art. 88. 180
@@ -1189,7 +1181,8 @@ Teilung vorzunehmen.
 2 Ergeben sich bei der amtlichen Teilung Widersprüche, so trifft das
 Amtsnotariat die gutscheinende Entscheidung und setzt eine Frist an, innert
 welcher der Richter angerufen werden kann.
-3 Bleibt die Frist unbenützt, so nimmt die Teilung ihren Fortgang.
+3
+Bleibt die Frist unbenützt, so nimmt die Teilung ihren Fortgang.
 4 Die gerichtliche Anfechtung der abgeschlossenen Teilung bleibt
 vorbehalten.
 VIbis. Willensvollstreckung durch Mitarbeiter des Amtsnotariates
@@ -1243,18 +1236,16 @@ Grenze angebracht werden.
 2 Mauer- und Brettereinfriedigungen dürfen zudem die Höhe von einem
 Meter und achtzig Zentimeter nicht übersteigen.
 3. Bei Anpflanzungen
+
 (ZGB 688)
 Art. 98.185
 1 Lebhäge sollen wenigstens fünfundvierzig Zentimeter von der Grenzlinie
 angepflanzt und alljährlich gestutzt werden; sie dürfen nicht mehr als die
 Höhe von einem Meter und zwanzig Zentimeter erreichen.
-
 2 Wildlinge dürfen bei Rebgeländen nur auf wenigstens neun Meter,
-
 anderwärts nur auf wenigstens sechs Meter Entfernung von der Grenzlinie
 belassen oder bepflanzt werden.
-3
-Zierbäume und Gesträuche in Gärten und Parkanlagen sowie
+3 Zierbäume und Gesträuche in Gärten und Parkanlagen sowie
 Zwergobstbäume, letztere ohne Rücksicht auf die Kulturart ihres Standortes,
 sollen wenigstens fünfundvierzig Zentimeter von der Grenzlinie angepflanzt
 werden. Sie sind, wenn sie näher als einen Meter und fünfzig Zentimeter von
@@ -1272,7 +1263,6 @@ Obstbaum-Halbhochstämme vier Meter betragen.
 Meter oder, falls das angrenzende Land aus Reben besteht, weniger als neun
 Meter von der Grenze entfernt sind, so kann die betreffende Fläche innert fünf
 Jahren in den frühern Abständen wieder aufgeforstet werden.
-
 4. Bei Gebäuden
 (ZGB 686)
 Art. 99. 186
@@ -1286,16 +1276,14 @@ Art. 100.187
 
 2. Brandmauer
 Art. 101.
-1
-Brandmauern dürfen mit ihrer Mitte auf die Grenzlinie gesetzt werden, sind
+1 Brandmauern dürfen mit ihrer Mitte auf die Grenzlinie gesetzt werden, sind
 alsdann aber, anderweitige Verständigung der Nachbarn vorbehalten, so
 anzulegen, dass sie wenigstens zwei Meter und fünfzig Zentimeter unter der
 Niveaulinie der Strasse oder, wo das Terrain höher liegt als diese, unter die
 verglichene Terrainhöhe der Grenzlinie reichen und dass die Mitte der
 Brandmauer auf die ganze Höhe der letztern senkrecht über der Grenzlinie
 liegt.
-2
-Der Nachbar ist, wenn er an die Brandmauer anbaut, verpflichtet, dem
+2 Der Nachbar ist, wenn er an die Brandmauer anbaut, verpflichtet, dem
 Eigentümer die Hälfte der Erstellungskosten der Mauer zu ersetzen, wogegen
 die Mauer in das Miteigentum der beiden Anstösser übergeht.
 3 Die Berechtigung, eine Brandmauer auf der Grenzlinie aufzuführen, ist auch
@@ -1317,13 +1305,13 @@ nicht zulässig.
 Januar 1917 abzulösen.
 3 ...188
 VI. Durchleitung von Röhren, Leitungen usw.
+
 (ZGB 691)
 Art. 103 bis 106. 189
 1
 
 VII. Notweg und Notbrunnen
 (ZGB 694, 710)
-
 Art. 107 bis 109. 190
 1
 
@@ -1339,7 +1327,8 @@ dem anstossenden Grundstück zu fahren,
 3 Das Ausstreckrecht gestattet dem Berechtigten, an der Stirnseite seines
 Ackers mit dem Pfluggespann bis vier Meter weit auf das anstossende
 Grundstück hinauszufahren und den Pflug dort zu wenden.
-4 ...191
+4 191
+...
 5 Der Tretberechtigte kann Weidezäune entfernen, hat sie aber nach dem
 Pflügen wieder gleichwertig herzustellen.
 6
@@ -1355,8 +1344,7 @@ Tage vorher anzuzeigen.
 ...
 4 Der Berechtigte hat den bei Ausübung seines Rechtes im dienenden
 Grundstück verursachten Schaden zu ersetzen.
-5 193
-...
+5 ...193
 IX. Inanspruchnahme nachbarlichen Bodens
 (ZGB 695)194
 Art. 112.
@@ -1390,13 +1378,13 @@ verlangen.
 2 Mangels anderer Vereinbarung wird die Einfriedigung auf die Grenze
 gesetzt.
 3 Jeder Anstösser hat eine entsprechende Strecke der Einfriedigung zu
+
 erstellen und zu unterhalten.
-4
-Sind Grundstücke mit Weidebetrieb durch Fusswege oder Güterwege
+4 Sind Grundstücke mit Weidebetrieb durch Fusswege oder Güterwege
 voneinander getrennt, so besteht ohne besondere Vereinbarung keine
 Einfriedigungspflicht.
-2. Bedürfnis und Art
 
+2. Bedürfnis und Art
 Art. 115.199
 1
 
@@ -1459,18 +1447,16 @@ Art. 123 und 124. 217
 
 XVI. Naturschutz
 (ZGB 702)
+
 1. Vorschriften218
 Art. 124bis. 219
 1 Die Regierung 220 kann Verordnungsvorschriften erlassen zur Sicherung von
 Naturkörpern, Altertümern und wertvollen Kunstgegenständen und zu ihrer
 Erhaltung im Kanton 221 sowie zum Schutze wildlebender Tiere und
-
 wildwachsender Pflanzen.222
-
 2. Rechtsmittel der Vereinigungen für Natur- und Heimatschutz 223
 Art. 124ter. 224
-1
-In den Angelegenheiten, die gemäss Art. 124bis dieses Gesetzes geregelt
+1 In den Angelegenheiten, die gemäss Art. 124bis dieses Gesetzes geregelt
 werden, stehen die Rechtsmittel auch den Vereinigungen zu, die sich in
 ideeller Weise dem Natur- und Heimatschutz widmen.225
 XVII. Bodenverbesserungen
@@ -1484,12 +1470,10 @@ Art. 144 bis 147. 227
 
 XIX. Öffentliche Werke
 Art. 148.
-1
-Die Regelung der von öffentlichen Behörden auszuführenden Fluss- und
+1 Die Regelung der von öffentlichen Behörden auszuführenden Fluss- und
 Bachverbauungen, der damit zusammenhängenden Entsumpfungen und
 ähnlicher grosser Werke bleibt der Spezialgesetzgebung vorbehalten.228
-2
-Im Zweifelsfalle entscheidet die Regierung 229, ob ein geplantes
+2 Im Zweifelsfalle entscheidet die Regierung 229, ob ein geplantes
 Unternehmen dieser Spezialgesetzgebung zu unterstellen sei.
 XX. Umlegung von Baugebiet
 Art. 149 bis 157. 230
@@ -1529,15 +1513,15 @@ XXV. Öffentlich-rechtliche Grundlasten
 Gesetzliche Pfandrechte
 (ZGB 836)
 Art. 167.
-1 Die gemäss Gesetz 234 oder Gewohnheitsrecht bestehenden öffentlichen
+1
+Die gemäss Gesetz 234 oder Gewohnheitsrecht bestehenden öffentlichen
 Strassen-, Weg-, Brücken- und Wasserbaupflichten und dergleichen gelten als
+
 öffentlich-rechtliche Grundlasten.
-2
-Ein gesetzliches Grundpfandrecht, das allen eingetragenen Pfandrechten
+2 Ein gesetzliches Grundpfandrecht, das allen eingetragenen Pfandrechten
 vorgeht, besteht besonders für:235
 1.236 die nach dem Gesetz über die Gebäudeversicherung237 und dem Gesetz
 über den Feuerschutz auf den versicherten Gebäuden ruhenden
-
 Verpflichtungen,
 2. die Einkaufsforderungen nach Art. 101 Abs. 2,
 3.238 die durch die zuständigen Organe festgesetzten Beiträge für die Anlage,
@@ -1573,8 +1557,7 @@ Art. 170.250
 Art. 171.251
 XXVII. Gleichstellung altrechtlicher Pfandarten
 Art. 172.
-1
-Die Pfandbriefe, Versicherungsbriefe und Kaufschuldversicherungsbriefe
+1 Die Pfandbriefe, Versicherungsbriefe und Kaufschuldversicherungsbriefe
 des alten kantonalen Rechtes werden dem Schuldbriefe des
 Zivilgesetzbuches252 gleichgestellt. 253
 2 254
@@ -1597,30 +1580,29 @@ XXIX. Grundbuch
 a) Öffentliche Grundstücke
 (ZGB 944 Abs. 1)
 Art. 174.
-1 Die dem öffentlichen Gebrauche dienenden Grundstücke sind in das
+1
+Die dem öffentlichen Gebrauche dienenden Grundstücke sind in das
 Grundbuch aufzunehmen.
 b) Dingliche Rechte
 (ZGB 949)
 Art. 175.
+
 1 258
 
 2. Anlage des Grundbuches
 Art. 176.259
 1
 Die Anlage der Grundbücher erfolgt nach Grundbuchkreisen. Für jeden
-
 Grundbuchkreis wird ein Grundbuch geführt.
-
 3. Organisation
 (ZGB 951, 953)
 a) Grundbuchkreise
 Art. 177.260
-1
-Jede politische Gemeinde bildet einen Grundbuchkreis.
-2 Bei einer Vereinigung von politischen Gemeinden können deren
+1 Jede politische Gemeinde bildet einen Grundbuchkreis.
+2
+Bei einer Vereinigung von politischen Gemeinden können deren
 Grundbuchkreise beibehalten werden.261
-3
-Politische Gemeinden können durch rechtsetzende Vereinbarung einen
+3 Politische Gemeinden können durch rechtsetzende Vereinbarung einen
 gemeinsamen Grundbuchkreis bilden.
 b) Grundbuchverwalter
 aa) Wahlbehörde
@@ -1642,7 +1624,8 @@ Art. 180.264
 dd) Haftung der Gemeinde
 (ZGB 955)
 Art. 181.
-1 Der Kanton hat für den Schaden, den er gemäss Art. 955 des
+1
+Der Kanton hat für den Schaden, den er gemäss Art. 955 des
 Zivilgesetzbuches wegen Verschuldens des Grundbuchverwalters oder seiner
 Angestellten zu vergüten hat, ein Rückgriffsrecht auf die betreffende
 Gemeinde und im Falle der Vereinigung mehrerer Gemeinden zu einem
@@ -1650,15 +1633,16 @@ Grundbuchkreise auf diese Gemeinden im Verhältnis ihrer Bevölkerungszahl.
 c) Aufsicht
 (ZGB 956)
 Art. 182.265
-1 Das zuständige Departement266 übt die Aufsicht über die
+1
+Das zuständige Departement266 übt die Aufsicht über die
 Grundbuchführung aus.
 4. Einführung des Grundbuches
 a) Grundsätze der Durchführung
 Art. 183.
-1 Die Einführung des Grundbuches erfolgt aufgrund von amtlichen
+1
+Die Einführung des Grundbuches erfolgt aufgrund von amtlichen
 Vermessungen.267
-2
-Die Einführung kann gleichzeitig für das ganze Kantonsgebiet oder nach
+2 Die Einführung kann gleichzeitig für das ganze Kantonsgebiet oder nach
 und nach für bestimmte Teile desselben stattfinden.
 3
 Die Regierung 268 setzt den Zeitpunkt der Einführung des Grundbuches fest;
@@ -1676,12 +1660,12 @@ gemäss Art. 16 des Gesetzes über Benützung von Gewässern vom 1. Januar
 angeführten Artikels auf dem Verordnungswege abändern oder ergänzen.
 c) Verordnung
 Art. 185.
-1
-Die weiter erforderlichen Bestimmungen über das Grundbuchwesen,
+
+1 Die weiter erforderlichen Bestimmungen über das Grundbuchwesen,
+
 insbesondere über den zweckmässigen, sicheren und einheitlichen Einsatz der
 technischen Hilfsmittel für die Grundbuchführung274 und über die
 Stellvertretung des Grundbuchverwalters, werden auf dem Verordnungswege
-
 erlassen.275
 
 d) Einstweilige Grundbuchwirkung
@@ -1705,8 +1689,7 @@ Handänderungsprotokoll.
 XXX. Korporationsvermögen nach Art. 44 und 45
 1. Anteil- und Verfügungsrechte276
 Art. 187.
-1
-Bei privatrechtlichen Korporationen nach Art. 44 und 45 mit selbständigen
+1 Bei privatrechtlichen Korporationen nach Art. 44 und 45 mit selbständigen
 Anteilrechten können diese wie Grundstücke veräussert und verpfändet
 werden.277 Doch kann ein kleinerer Teil als ein Viertel eines Anteilrechtes,
 besonders eines Alpstosses, weder veräussert oder verpfändet noch in das
@@ -1721,7 +1704,8 @@ mindestens fünf Prozent der eingetragenen Pfandsumme nach Anordnung des
 zuständigen Departementes278 zu tilgen. 279,280
 2. Alpbuch
 Art. 188.
-1 Für Alpen und Weiden, die im Eigentum von Alpkorporationen mit
+1
+Für Alpen und Weiden, die im Eigentum von Alpkorporationen mit
 selbständigen Anteilrechten stehen, wird vom Grundbuchamt ein Alpbuch
 geführt, das einen Bestandteil des Grundbuches bildet und in das alle
 Anteilrechte (Stösse usw.) aufzunehmen sind. Zum Erwerb der Anteilrechte
@@ -1731,11 +1715,13 @@ Eintragungen im Grundbuch. Waren Anteilrechte als Miteigentum
 eingetragen oder verpfändet worden, so sind sie als Anteilrechte im Sinne von
 Art. 187 von Amtes wegen samt ihrer Verpfändung in das Alpbuch
 einzutragen.
-2 Die Regierung 281 erlässt durch Verordnung über die Einrichtung und
+2
+Die Regierung 281 erlässt durch Verordnung über die Einrichtung und
 Führung des Alpbuches die weiter erforderlichen Bestimmungen. 282
 XXXI. Erlass provisorischer sachenrechtlicher Bestimmungen
 Art. 189.
-1 Bis zur Einführung des Grundbuches erlässt die Regierung 283 alle weitern
+1
+Bis zur Einführung des Grundbuches erlässt die Regierung 283 alle weitern
 zur Anwendung der sachenrechtlichen Bestimmungen des Zivilgesetzbuches
 erforderlichen Vorschriften.284
 
@@ -1747,16 +1733,15 @@ Art. 189bis. 287
 
 Freiwillige Versteigerungen
 (OR 236)
+
 Art. 189a. 288
 1 Der Gemeinderat ordnet die Durchführung freiwilliger Versteigerungen.
 2
 Der Verwaltungsrat einer Ortsgemeinde oder einer öffentlich-rechtlichen
 Korporation kann Versteigerungen, die er im eigenen Bereich der Gemeinde
-
 oder der Korporation veranstaltet und die nicht Grundeigentum betreffen,
 ohne Bewilligung des Gemeinderates selbst leiten. Die Regierung289 kann
 durch Verordnung nähere Vorschriften erlassen.
-
 Art. 189b.290
 Werbung für Rechtsberatung
 Art. 189c.291
@@ -1764,7 +1749,8 @@ Art. 189c.291
 Für berufsmässige Beratung in Rechtsfragen darf Werbung gemacht
 werden, solange diese objektiv bleibt und dem Informationsbedürfnis der
 Öffentlichkeit entspricht.
-2 Art. 10 Abs. 2, Art. 37, 39 und 40 des Anwaltsgesetzes vom 11. November
+2
+Art. 10 Abs. 2, Art. 37, 39 und 40 des Anwaltsgesetzes vom 11. November
 1993292 werden sachgemäss angewendet.
 Art. 189d.293
 Art. 189e.294
@@ -1785,7 +1771,8 @@ Art. 193.297
 
 4. Weitere Vollzugsvorschriften
 Art. 194.
-1 Die Regierung 298 erlässt durch Verordnung die zur Anwendung des
+1
+Die Regierung 298 erlässt durch Verordnung die zur Anwendung des
 eidgenössischen Zivilrechtes weiter erforderlichen Bestimmungen, soweit
 nicht gesetzliche Vorschriften bestehen.299
 5. Aufhebung bestehenden Rechts
@@ -1811,11 +1798,11 @@ Schlussbestimmungen des IV. Nachtragsgesetzes vom 20. Juni 1974310
 II.
 In Art. 47 des Gesetzes über die öffentliche Fürsorge vom 18. Mai 1964 311
 wird das Wort «Blutsverwandten» durch «Verwandten» ersetzt.
+
 Das III. Nachtragsgesetz zum Einführungsgesetz zum Schweizerischen
 Zivilgesetzbuch vom 15. Juni 1971312 wird aufgehoben.
 
 Schlussbestimmung des V. Nachtragsgesetzes vom 5. Januar 1978313
-
 II.
 Das Bürgerrechtsgesetz vom 5. Dezember 1955 314 wird wie folgt geändert:
 
@@ -1841,19 +1828,16 @@ vom 18. Juni 1968318 wird wie folgt geändert:
 Einweisung in eine Anstalt
 
 Art. 12.
-1
-Der Alkoholgefährdete kann nach den Vorschriften des
+1 Der Alkoholgefährdete kann nach den Vorschriften des
 Zivilgesetzbuches über die fürsorgerische Freiheitsentziehung319
 in eine geeignete Anstalt eingewiesen werden.
 Art. 13 bis 19 werden aufgehoben.
 Rechtsschutz
 
 Art. 22.
-1
-Der Rechtsschutz richtet sich nach dem Gesetz über die
+1 Der Rechtsschutz richtet sich nach dem Gesetz über die
 Verwaltungsrechtspflege320.
-2
-Vorbehalten bleiben die Vorschriften des Gesetzes über die
+2 Vorbehalten bleiben die Vorschriften des Gesetzes über die
 Zivilrechtspflege über die Anfechtung der fürsorgerischen
 Freiheitsentziehung.
 
@@ -1867,28 +1851,27 @@ geändert:
 Versorgung Minderjähriger
 
 Art. 25.
-1
-Die Versorgung Minderjähriger richtet sich nach den
+1 Die Versorgung Minderjähriger richtet sich nach den
 Vorschriften des Schweizerischen Zivilgesetzbuches323, auch
 wenn die öffentliche Fürsorge die Kosten zu tragen hat.
 2.
+
 Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 324 wird wie
 folgt geändert:
 Klagefälle
 
 Art. 71a.
-
-1 Die Verwaltungsrekurskommission beurteilt Anfechtungen:
-
+1
+Die Verwaltungsrekurskommission beurteilt Anfechtungen:
 a)der fürsorgerischen Freiheitsentziehung gemäss Art. 314a,
 397a bis 397f, 405a und 406 des Schweizerischen
 Zivilgesetzbuches325;
 b)der Bevormundung, Verbeiratung und Verbeiständung von
 Erwachsenen gemäss Art. 369 bis 372 und 392 bis 395 des
 Schweizerischen Zivilgesetzbuches326.
-
 Art. 71c Abs. 1.
-1 Die Klage gegen die fürsorgerische Freiheitsentziehung muss
+1
+Die Klage gegen die fürsorgerische Freiheitsentziehung muss
 keine Begründung enthalten.
 Art. 71c Abs. 2.
 1
@@ -1896,8 +1879,7 @@ Wird die fürsorgerische Freiheitsentziehung angefochten,
 veranlasst der Präsident unverzüglich eine richterliche
 Einvernahme.
 Art. 71d erster Satz.
-1
-Soweit dieser Abschnitt nichts anderes bestimmt, richtet sich
+1 Soweit dieser Abschnitt nichts anderes bestimmt, richtet sich
 die richterliche Beurteilung sachgemäss nach den Vorschriften
 über den Rekurs und ergänzend nach den Vorschriften des
 zweiten Teils dieses Gesetzes über das Verfahren vor den
@@ -1908,8 +1890,7 @@ Einzelrichter des Kantonsgerichtes
 a) allgemein
 
 Art. 16.
-1
-Ein Einzelrichter des Kantonsgerichtes ist zuständig für
+1 Ein Einzelrichter des Kantonsgerichtes ist zuständig für
 Rekurse gegen:
 a)Entscheide des Bezirksgerichtspräsidenten, des
 Arbeitsgerichtes, der Gerichtskommission und des
@@ -1918,8 +1899,7 @@ b)Verfügungen und Entscheide des zuständigen Departementes,
 soweit es das Einführungsgesetz zum Schweizerischen
 Zivilgesetzbuch328 vorsieht.
 Art. 20 Abs. 1 lit. b.
-1
-Das Kantonsgericht in der Besetzung von drei Richtern ist
+1 Das Kantonsgericht in der Besetzung von drei Richtern ist
 zuständig für:
 b)Berufungen gegen Verfügungen und Entscheide des
 zuständigen Departementes, soweit es das Einführungsgesetz
@@ -1939,12 +1919,12 @@ IV.
 Die Zuständigkeit der Instanz, bei der ein Verfahren im Zeitpunkt des
 Vollzugsbeginns dieses Nachtragsgesetzes anhängig ist, dauert nach
 bisherigem Recht weiter.
+
 Entscheide des Bezirksgerichtes und des zuständigen Departementes über die
 Bevormundung, Verbeiratung und Verbeiständung sind nach bisherigem
 Recht weiterziehbar.
 
 Schlussbestimmungen des VIII. Nachtragsgesetzes vom 1. April 2004332
-
 III.
 Die nach bisherigem Recht zuständige Instanz schliesst Verfahren, die bei
 Vollzugsbeginn dieses Erlasses bei ihr hängig sind, nach bisherigem Recht ab.
@@ -1997,108 +1977,106 @@ GGS vom 9. November 2000, nGS 35-64 (sGS 814.1); Abschnitt II des
 II. NG zum AnwG vom 7. November 2002, nGS 37-102 (sGS 963.70);
 Abschnitt VI des III. Nachtrags zum GerG vom 7. November 2002, nGS 3854 (sGS 941.1); VIII. Nachtrag vom 1. April 2004, nGS 39-63; Abschnitt II
 Ziff. 2 der V über die Änderung des Gesundheitsgesetzes vom 6. Dezember
-2005, nGS 41-5 (sGS 311.110).
-2 Art. 52 Schlusstitel zum Schweizerischen Zivilgesetzbuch vom 10.
-Dezember 1907, SR 210.
-3 ABl 1910II, 353.
+2005, nGS 41-5 (sGS 311.110); Abschnitt II Ziff. 24 des V. Nachtrags zur
+VRP vom 23. Januar 2007, nGS 42-55 (sGS 951.1).
+2 Art. 52 Schlusstitel zum Schweizerischen Zivilgesetzbuch vom
+10. Dezember 1907, SR 210.
+3 ABl 1910 II, 353.
 4 ABl 1942, 385.
 5 Aufgehoben durch Art. 312 ZPG.
 6 Fassung gemäss VIII. Nachtrag.
 7 Aufgehoben durch NG zum StVG.
+
 8 Fassung gemäss VIII. Nachtrag.
 9 Fassung gemäss VIII. Nachtrag.
 10 Geändert durch NG zum GG.
 11 Fassung gemäss VIII. Nachtrag.
-12 Geändert durch NG zum GG.
-13 Departement für Inneres und Militär oder Justiz- und Polizeidepartement;
-siehe EV zum Schweizerischen Zivilgesetzbuch, sGS 911.11, ZStV, sGS
-912.1, und GBBV, sGS 914.31, sowie Art. 22 und 26 GeschR, sGS 141.3.
-
-14 Fassung gemäss VIII. Nachtrag.
-15 Art. 360b des BG betreffend die Ergänzung des Schweizerischen
+12 Geändert durch V. Nachtrag zur VRP.
+13 Fassung gemäss VIII. Nachtrag.
+14 Art. 360b des BG betreffend die Ergänzung des Schweizerischen
 Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
 220.
+15 Fassung gemäss VII. NG.
 16 Fassung gemäss VII. NG.
-17 Fassung gemäss VII. NG.
+17 Fassung gemäss IV. NG.
 18 Fassung gemäss IV. NG.
-19 Fassung gemäss IV. NG.
-20 sGS 951.1.
-21 Fassung gemäss VIII. Nachtrag.
-22 Art. 224 ff. ZPG, sGS 961.2.
+19 sGS 951.1.
+20 Geändert durch V. Nachtrag zur VRP.
+21 Art. 224 ff. ZPG, sGS 961.2.
+22 Art. 217 ff. ZPG, sGS 961.2.
 23 Art. 217 ff. ZPG, sGS 961.2.
-24 Art. 217 ff. ZPG, sGS 961.2.
-25 Fassung gemäss VIII. Nachtrag.
-26 Art. 196 ff. ZPG, sGS 961.2.
-27 Fassung gemäss IV. NG.
-28 Aufgehoben durch Art. 312 ZPG.
-29 Fassung gemäss Art. 312 ZPG.
-30 Fassung gemäss VIII. Nachtrag.
+24 Fassung gemäss VIII. Nachtrag.
+25 Art. 196 ff. ZPG, sGS 961.2.
+26 Fassung gemäss IV. NG.
+27 Aufgehoben durch Art. 312 ZPG.
+28 Fassung gemäss Art. 312 ZPG.
+29 Fassung gemäss VIII. Nachtrag.
+30 Art. 11 Abs. 3 des BG über das Internationale Privatrecht vom
+18. Dezember 1987, SR 291.
 31 Art. 11 Abs. 3 des BG über das Internationale Privatrecht vom
 18. Dezember 1987, SR 291.
-32 Art. 11 Abs. 3 des BG über das Internationale Privatrecht vom
-18. Dezember 1987, SR 291.
-33 Art. 15 des BG betreffend die Ergänzung des Schweizerischen
+32 Art. 15 des BG betreffend die Ergänzung des Schweizerischen
 Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
 220.
-34 Eingefügt durch VIII. Nachtrag.
-35 Fassung gemäss VIII. Nachtrag.
+33 Eingefügt durch VIII. Nachtrag.
+34 Geändert durch V. Nachtrag zur VRP.
+35 sGS 951.1.
 36 sGS 951.1.
-37 sGS 951.1.
-38 Fassung gemäss VIII. Nachtrag.
+37 Fassung gemäss VIII. Nachtrag.
+38 Geändert durch V. Nachtrag zur VRP.
 39 Fassung gemäss VIII. Nachtrag.
-40 Fassung gemäss VIII. Nachtrag.
-41 SR 220.
+40 SR 220.
+41 Fassung gemäss VIII. Nachtrag.
 42 Fassung gemäss VIII. Nachtrag.
 43 Fassung gemäss VIII. Nachtrag.
-44 Fassung gemäss VIII. Nachtrag.
-45 Vgl. etwa Art. 337, 499 bis 502, 507, 512, 657 Abs. 2, Art. 712d Abs. 3
+44 Vgl. etwa Art. 337, 499 bis 502, 507, 512, 657 Abs. 2, Art. 712d Abs. 3
 und Art. 857 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907,
 SR 210.
-46 Abs. 2 aufgehoben durch Bereinigungsgesetz.
-47 Fassung gemäss VIII. Nachtrag.
-48 Eingefügt durch VIII. Nachtrag.
-49 Fassung gemäss VII. NG.
-50 Art. 7 GGA, sGS 0.1.
-51 Eingefügt durch VII. NG.
-52 Art. 970a des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
+45 Abs. 2 aufgehoben durch Bereinigungsgesetz.
+46 Fassung gemäss VIII. Nachtrag.
+47 Eingefügt durch VIII. Nachtrag.
+48 Fassung gemäss VII. NG.
+49 Art. 7 GGA, sGS 0.1.
+50 Eingefügt durch VII. NG.
+51 Art. 970a des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
 1907, SR 210.
-53 Art. 7 GGA, sGS 0.1.
-54 Fassung gemäss VIII. Nachtrag.
-55 Aufgehoben durch Art. 312 ZPG.
-56 Geändert durch NG zum StVG.
-57 Fassung gemäss VIII. Nachtrag.
-58 Art. 763 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907,
+52 Art. 7 GGA, sGS 0.1.
+53 Fassung gemäss VIII. Nachtrag.
+54 Aufgehoben durch Art. 312 ZPG.
+55 Geändert durch NG zum StVG.
+56 Fassung gemäss VIII. Nachtrag.
+57 Art. 763 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907,
 SR 210.
-59 Art. 580 ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
+58 Art. 580 ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
 1907, SR 210; Art. 84 ff. dieses G.
-60 Fassung gemäss VIII. Nachtrag.
-61 Eingefügt durch Art. 256 GG.
-62 Fassung gemäss VIII. Nachtrag.
-63 Eingefügt durch VIII. Nachtrag.
-64 Geändert durch NG zum GG.
-65 Art. 5 f. GG, sGS 151.2.
-66 Fassung gemäss V. NG.
+59 Fassung gemäss VIII. Nachtrag.
+60 Eingefügt durch Art. 256 GG.
+61 Fassung gemäss VIII. Nachtrag.
+62 Eingefügt durch VIII. Nachtrag.
+63 Geändert durch NG zum GG.
+64 Art. 5 f. GG, sGS 151.2.
+65 Fassung gemäss V. NG.
+66 Aufgehoben durch Art. 312 ZPG.
 67 Aufgehoben durch Art. 312 ZPG.
 68 Aufgehoben durch Art. 312 ZPG.
-69 Aufgehoben durch Art. 312 ZPG.
-70 Vgl. Abschnitt II des VI. NG.
-71 Vgl. Abschnitt II des VI. NG.
-72 Geändert durch II. NG zum VG.
-73 ZStV, sGS 912.1.
-74 Eingefügt durch II. NG zum VG.
 
+69 Vgl. Abschnitt II des VI. NG.
+70 Vgl. Abschnitt II des VI. NG.
+71 Geändert durch II. NG zum VG.
+72 ZStV, sGS 912.1.
+73 Eingefügt durch II. NG zum VG.
+74 Geändert durch Art. 219 OG.
 75 Geändert durch Art. 219 OG.
-76 Geändert durch Art. 219 OG.
-77 Art. 24 KV, sGS 111.1; KonfG, sGS 171.1; VKK, sGS 173.5; VERK,
+76 Art. 24 KV, sGS 111.1; KonfG, sGS 171.1; VKK, sGS 173.5; VERK,
 sGS 175.1.
-78 Geändert durch Bereinigungsgesetz.
-79 Art. 13 ff. GG, sGS 151.2.
-80 Art. 17 GG, sGS 151.2.
-81 Art. 18 ff. GG, sGS 151.2.
-82 Art. 22 ff. GG, sGS 151.2.
+77 Geändert durch Bereinigungsgesetz.
+78 Art. 13 ff. GG, sGS 151.2.
+79 Art. 17 GG, sGS 151.2.
+80 Art. 18 ff. GG, sGS 151.2.
+81 Art. 22 ff. GG, sGS 151.2.
+82 Art. 1 Abs. 2 GG, sGS 151.2.
 83 Art. 1 Abs. 2 GG, sGS 151.2.
-84 Art. 1 Abs. 2 GG, sGS 151.2.
-85 Universität St.Gallen, Art. 1 Abs. 2 UG (sGS 217.11);
+84 Universität St.Gallen, Art. 1 Abs. 2 UG (sGS 217.11);
 Familienausgleichskasse für Arbeitnehmer, Art. 18 Abs. 1 KZG (sGS 371.1),
 und Familienausgleichskasse für Selbständigerwerbende, Art. 26 Abs. 1 KZG
 (sGS 371.1); Melioration der Rheinebene, Art. 1 Abs. 1 des G über die
@@ -2106,70 +2084,72 @@ Melioration der Rheinebene und die Errichtung eines
 Arbeitsbeschaffungskontos (sGS 633.3); Art. 1 Abs. 1 des G über die
 St.Gallische Kantonalbank, sGS 861.1; Gebäudeversicherungsanstalt des
 Kantons St.Gallen, Art. 1 GVG (sGS 873.1).
-86 Fassung gemäss VII. NG.
-87 Geändert durch GG.
-88 Fassung gemäss VII. NG.
-89 Eingefügt durch Art. 256 GG.
-90 Eingefügt durch Art. 117 StrG.
-91 Geändert durch III. NG zum VRP.
-92 Abs. 3 aufgehoben durch Art. 117 StrG.
-93 Fassung gemäss VII. NG.
-94 Geändert durch OG.
+85 Fassung gemäss VII. NG.
+86 Geändert durch GG.
+87 Fassung gemäss VII. NG.
+88 Eingefügt durch Art. 256 GG.
+89 Eingefügt durch Art. 117 StrG.
+90 Geändert durch III. NG zum VRP.
+91 Abs. 3 aufgehoben durch Art. 117 StrG.
+92 Fassung gemäss VII. NG.
+93 Geändert durch OG.
+94 Departement des Innern; Art. 22 lit. c GeschR, sGS 141.3.
 95 Departement des Innern; Art. 22 lit. c GeschR, sGS 141.3.
-96 Departement des Innern; Art. 22 lit. c GeschR, sGS 141.3.
-97 Art. 292 des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937,
+96 Art. 292 des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937,
 SR 311.0.
-98 Geändert durch III. NG zum VRP.
-99 Eingefügt durch VII. NG.
-100 Geändert durch OG.
-101 Geändert durch GG.
-102 Geändert durch OG.
-103 Aufgehoben durch VII. NG.
-104 Abs. 4 geändert durch GG.
-105 Geändert durch NG zum GG.
-106 Aufgehoben durch NG zum GG.
-107 Aufgehoben durch ZPG.
-108 Aufgehoben durch SHG.
-109 Fassung gemäss VIII. Nachtrag.
-110 Aufgehoben durch SHG.
+97 Geändert durch III. NG zum VRP.
+98 Eingefügt durch VII. NG.
+99 Geändert durch OG.
+100 Geändert durch GG.
+101 Geändert durch OG.
+102 Aufgehoben durch VII. NG.
+103 Abs. 4 geändert durch GG.
+104 Geändert durch NG zum GG.
+105 Aufgehoben durch NG zum GG.
+106 Aufgehoben durch ZPG.
+107 Aufgehoben durch SHG.
+108 Fassung gemäss VIII. Nachtrag.
+109 Aufgehoben durch SHG.
+110 Aufgehoben durch VII. NG.
 111 Aufgehoben durch VII. NG.
-112 Aufgehoben durch VII. NG.
-113 Fassung gemäss V. NG.
-114 EidgV über die Aufnahme von Pflegekindern vom 19. Oktober 1977,
+112 Fassung gemäss V. NG.
+113 EidgV über die Aufnahme von Pflegekindern vom 19. Oktober 1977,
 SR 211.222.338.
-115 Fassung gemäss VII. NG.
-116 PKV, sGS 912.3.
-117 Aufgehoben durch Art. 8 GIVU.
+114 Fassung gemäss VII. NG.
+115 PKV, sGS 912.3.
+116 Aufgehoben durch Art. 8 GIVU.
+117 Fassung gemäss VIII. Nachtrag.
 118 Fassung gemäss VIII. Nachtrag.
 119 Fassung gemäss VIII. Nachtrag.
-120 Fassung gemäss VIII. Nachtrag.
-121 Aufgehoben durch VII. NG.
-122 Fassung gemäss VIII. Nachtrag..
-123 Art. 328 und 329 des Schweizerischen Zivilgesetzbuches vom
+120 Aufgehoben durch VII. NG.
+121 Fassung gemäss VIII. Nachtrag..
+122 Art. 328 und 329 des Schweizerischen Zivilgesetzbuches vom
 10. Dezember 1907, SR 210.
-124 sGS 381.1.
-125 Eingefügt durch SHG.
-126 Art. 317 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
+123 sGS 381.1.
+124 Eingefügt durch SHG.
+125 Art. 317 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
 1907, SR 210.
+126 Eingefügt durch SHG.
 127 Eingefügt durch SHG.
-128 Eingefügt durch SHG.
-129 Aufgehoben durch V. NG.
-130 Aufgehoben durch VII. NG.
-131 Aufgehoben durch VII. NG.
-132 Fassung gemäss VI. NG.
-133 Fassung gemäss VI. NG.
-134 Fassung gemäss VII. NG.
+128 Aufgehoben durch V. NG.
 
-135 Eingefügt durch VII. NG.
-136 Justiz- und Polizeidepartement; Art. 26 lit. b GeschR, sGS 141.3.
-137 Fassung gemäss VII. NG.
-138 Aufgehoben durch StVG.
-139 Fassung gemäss VII. NG.
-140 Art. 71a ff. VRP, sGS 951.1.
+129 Aufgehoben durch VII. NG.
+130 Aufgehoben durch VII. NG.
+131 Fassung gemäss VI. NG.
+132 Fassung gemäss VI. NG.
+133 Fassung gemäss VII. NG.
+134 Eingefügt durch VII. NG.
+135 Justiz- und Polizeidepartement; Art. 26 lit. b GeschR, sGS 141.3.
+136 Fassung gemäss VII. NG.
+137 Aufgehoben durch StVG.
+138 Fassung gemäss VII. NG.
+139 Art. 71a ff. VRP, sGS 951.1.
+140 Vgl. Abschnitt II des VI. NG.
 141 Vgl. Abschnitt II des VI. NG.
-142 Vgl. Abschnitt II des VI. NG.
-143 Aufgehoben durch VII. NG.
-144 Geändert durch V über die Änderung des Gesundheitsgesetzes.
+142 Aufgehoben durch VII. NG.
+143 Geändert durch V. Nachtrag zur VRP.
+144 Art. 397a ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember
+1907, SR 210.
 145 Aufgehoben durch VII. NG.
 146 Aufgehoben durch V. NG.
 147 Aufgehoben durch VII. NG.
@@ -2181,7 +2161,7 @@ SR 211.222.338.
 153 Abs. 2 aufgehoben durch Bereinigungsgesetz; Abs. 3 und 4 aufgehoben
 durch V. NG.
 154 Eingefügt durch VI. NG.
-155 Geändert durch V über die Änderung des Gesundheitsgesetzes.
+155 Geändert durch V. Nachtrag zur VRP.
 156 Eingefügt durch VI. NG.
 157 Eingefügt durch VII. NG.
 158 Eingefügt durch VI. NG.
@@ -2198,8 +2178,8 @@ durch V. NG.
 168 Eingefügt durch EG zum BG über das bäuerliche Bodenrecht.
 169 BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR
 211.412.11.
-170 Fassung gemäss VIII. Nachtrag.
-171 Art. 13 Abs. 1 Bst. c ZStV, sGS 912.1.
+170 Geändert durch V. Nachtrag zur VRP.
+171 Art. 49 der Zivilstandsverordnung, SR 211.112.2.
 172 Eingefügt durch VIII. Nachtrag.
 173 Art. 27 EV zum ZGB, sGS 911.11.
 174 Art. 553 Abs. 1 Ziff. 1 des Schweizerischen Zivilgesetzbuches vom
@@ -2225,6 +2205,7 @@ durch V. NG.
 191 Aufgehoben durch VII. NG.
 192 Abs. 3 und 4 aufgehoben durch ZPG.
 193 Abs. 6 aufgehoben durch ZPG.
+
 194 Geändert durch BauG.
 195 Eingefügt durch BauG.
 196 Geändert durch BauG.
@@ -2232,7 +2213,6 @@ durch V. NG.
 198 Eingefügt durch BauG.
 199 Aufgehoben durch ZPG.
 200 sGS 853.
-
 201 sGS 854.
 202 Fassung gemäss NG.
 203 sGS 731.
@@ -2298,6 +2278,7 @@ durch V. NG.
 259 Fassung gemäss Ziff. 30 lit. m des Bereinigungsgesetzes.
 260 Fassung gemäss VIII. Nachtrag.
 261 In der Stadt St.Gallen bestehen die Grundbuchkreise St.Gallen, St.Fiden
+
 und Bruggen.
 262 Fassung gemäss VII. NG.
 263 V über die Prüfung und den Fähigkeitsausweis der Grundbuchverwalter,
@@ -2305,7 +2286,6 @@ sGS 914.45.
 264 Aufgehoben durch NG zum VG.
 265 Geändert durch DelG.
 266 Justiz- und Polizeidepartement; Art. 26 lit. b GeschR, sGS 141.3.
-
 267 Geändert durch VermG.
 268 Fassung gemäss VII. NG.
 269 Geändert durch VermG.
@@ -2371,14 +2351,25 @@ Oktober 1949 (ABl 1945, 435; GS 19, 359; sGS 111.1).
 320 sGS 951.1.
 321 nGS 31-53.
 322 sGS 381.1.
-323 Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
-324 sGS 951.1.
-325 Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
-326 Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
-327 sGS 961.2.
-328 sGS 911.1.
-329 sGS 911.1.
 
-330 sGS 911.1.
-331 sGS 911.1.
-332 nGS 39-63.
+323
+324
+325
+326
+327
+328
+329
+330
+331
+332
+
+Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
+sGS 951.1.
+Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
+Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
+sGS 961.2.
+sGS 911.1.
+sGS 911.1.
+sGS 911.1.
+sGS 911.1.
+nGS 39-63.
