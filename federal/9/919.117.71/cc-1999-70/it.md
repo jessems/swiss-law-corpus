@@ -4,8 +4,8 @@ sr: "919.117.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/70"
 title: "Ordinanza del 7 dicembre 1998 concernente la rilevazione e il trattamento di dati agricoli (Ordinanza sui dati agricoli)"
 lang: "it"
-version: "2006-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/70/20060901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-70-20060901-it-pdf-a.pdf"
+version: "2007-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/70/20070301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-70-20070301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di dati agricoli
 919.117.71
 
 (Ordinanza sui dati agricoli)
-del 7 dicembre 1998 (Stato 21 marzo 2006)
+del 7 dicembre 1998 (Stato 23 gennaio 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 177 capoverso 1 e 185 capoversi 2 e 3 della legge federale del
@@ -61,14 +61,14 @@ Organi di rilevazione e dati raccolti
 
 a.
 
-1
-2
-
 designati dall’Ufficio federale dell’agricoltura (Ufficio federale) concernenti
 la superficie aziendale, l’effettivo del bestiame e la manodopera di aziende
 (dati della struttura aziendale) che adempiono la norma dell’Ufficio federale
 
+RU 1999 540
+1
 RS 910.1
+2
 RS 431.01
 
 1
@@ -79,8 +79,8 @@ Agricoltura
 
 di statistica relativa alla grandezza minima delle stesse; i dati sono elencati
 nell’allegato 2 (n. I–VI);
-b.3 che servono per l’esecuzione della legge sull’agricoltura, in particolare quelli per la concessione di contributi (allegato 2, n. I–VI, VIII–XVII) nonché
-per l’amministrazione del contingentamento lattiero (allegato 2, n. I–V);
+b.3 che servono per l’esecuzione della legge sull’agricoltura, in particolare quelli per la concessione di contributi (all. 2, n. I–VI, VIII–XVII) nonché per
+l’amministrazione del contingentamento lattiero (all. 2, n. I–V);
 c.
 
 per l’attuazione delle rilevazioni conformemente all’ordinanza del 30 giugno
@@ -88,27 +88,27 @@ per l’attuazione delle rilevazioni conformemente all’ordinanza del 30 giugno
 obbligo di collaborare;
 
 d.5 che servono per i miglioramenti strutturali e gli aiuti per la conduzione
-aziendale come misura sociale collaterale (allegato 2, n. XX e XXI);
+aziendale come misura sociale collaterale (all. 2, n. XX e XXI);
 e.6 relativi alle aziende detentrici di animali ad unghia fessa ai sensi dell’articolo 6 lettera o dell’ordinanza del 27 giugno 19957 sulle epizoozie, che servono per l’esecuzione della legge del 1° luglio 19668 sulle epizoozie, a condizione che non siano stati già registrati nel quadro del capoverso 1 lettere a
-e b (allegato 2, n. I e II).
+e b (all. 2, n. I e II).
 2 I dati della struttura aziendale sono rilevati presso i gestori delle aziende.
 3 L’Ufficio federale rileva i dati concernenti:
 
 a.
 
-la trasformazione e la contabilità nel settore della frutta (allegato 2, n. XVIII
-e XIX);
+la trasformazione e la contabilità nel settore della frutta (all. 2, n. XVIII e
+XIX);
 
 b.
 
 il rendimento delle colture di mele e pere in Svizzera secondo l’ordinanza
-sull’esecuzione di rilevazioni statistiche federali (allegato 2, n. XVIII).
+sull’esecuzione di rilevazioni statistiche federali (all. 2, n. XVIII).
 
 4I
 
 Servizi di amministrazione del contingentamento lattiero (SACL) rilevano e
 gestiscono i dati relativi al contingentamento lattiero dei produttori che sottostanno
-al contingentamento lattiero. I dati sono elencati nell’allegato 2 (n. VII).9
+al contingentamento lattiero. I dati sono elencati nell’all. 2 (n. VII).9
 
 5 Il Servizio di amministrazione degli aiuti nel settore lattiero (SAAL) rileva:
 
@@ -125,13 +125,12 @@ al contingentamento lattiero. I dati sono elencati nell’allegato 2 (n. VII).9
 
 a.
 
-i dati sulla valorizzazione del latte. I dati sono elencati nell’allegato 3 (n. I–
-VI);
+i dati sulla valorizzazione del latte. I dati sono elencati nell’all. 3 (n. I–VI);
 
 b.
 
-tutti i dati sulla produzione lattiera (allegato 2, n. VII) e i dati contrattuali
-riferiti ai produttori che sottostanno all’obbligo di notifica.10
+tutti i dati sulla produzione lattiera (all. 2, n. VII) e i dati contrattuali riferiti
+ai produttori che sottostanno all’obbligo di notifica.10
 
 Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° mag. 2006
 (RU 2006 897).
@@ -160,9 +159,9 @@ del 28 maggio 199713 sulle DOP e le IGP rilevano i dati concernenti le aziende d
 produzione, preparazione e perfezionamento. Gli articoli 4 e 7 non si applicano agli
 ECIPG.
 8 L’Ufficio federale può permettere ai competenti servizi cantonali preposti alla
-
 registrazione e alla gestione dei contratti sul concime aziendale, alla visualizzazione
-dei dati aziendali rilevanti correlati, nonché al controllo dei flussi di concime aziendale, di trattare i rispettivi dati nel suo sistema d’informazione (allegato 2, n. I–V).14
+dei dati aziendali rilevanti correlati, nonché al controllo dei flussi di concime aziendale, di trattare i rispettivi dati nel suo sistema d’informazione (all. 2, n. I–V).14
+
 Art. 3
 
 Delega
@@ -324,11 +323,9 @@ supporto elettronico per i dati di cui all’articolo 2 capoversi 1 lettere c–
 
 fissate dall’Ufficio federale di statistica e dal servizio competente in collaborazione
 con i Cantoni.
-4 In occasione della registrazione dei dati, l’Ufficio federale di statistica
-
-si mette a
-
+4 In occasione della registrazione dei dati, l’Ufficio federale di statistica si mette a
 disposizione come consulente.
+
 Art. 820
 
 Registri delle aziende
@@ -464,9 +461,7 @@ suoi
 
 sistemi
 
-2 Esso è responsabile delle modifiche dei dati inseriti e ne informa gli organi di rile-
-
-vazione competenti.
+2 Esso è responsabile delle modifiche dei dati inseriti e ne informa gli organi di rilevazione competenti.
 3 Dopo averli controllati, il SAAL introduce nel suo sistema d’informazione i dati
 
 rilevati ed è responsabile delle modifiche.
@@ -516,7 +511,6 @@ f.
 valutazione dei provvedimenti esistenti e preparazione di nuovi provvedimenti.
 
 2 Il SAAL utilizza i dati del sistema d’informazione per adempiere i compiti definiti
-
 nel mandato di prestazioni (art. 18 dell’O del 7 dic. 199834 concernente il prezzo
 d’obiettivo, i supplementi e gli aiuti nel settore lattiero).
 32
@@ -544,33 +538,36 @@ a.
 
 l’Ufficio federale di statistica: tutti i dati dei sistemi d’informazione, ad
 eccezione dei dati relativi ai provvedimenti di miglioramento strutturale e
-agli aiuti per la conduzione aziendale (allegato 2, n. XX e XXI) e i dati concernenti il rendimento e la valutazione del rendimento delle coltivazioni di
-mele e pere in Svizzera nonché i dati sulla contabilità relativa ai frutti a granelli (allegato 2, n. XVIII e XIX), per l’esecuzione del programma pluriennale delle attività statistiche;
+agli aiuti per la conduzione aziendale (all. 2, n. XX e XXI) e i dati concernenti il rendimento e la valutazione del rendimento delle coltivazioni di mele
+e pere in Svizzera nonché i dati sulla contabilità relativa ai frutti a granelli
+(all. 2, n. XVIII e XIX), per l’esecuzione del programma pluriennale delle
+attività statistiche;
 
 b.35 l’Ufficio federale per l’approvvigionamento economico del Paese: i dati
-relativi all’identificazione dell’azienda, all’effettivo del bestiame, all’estivazione, alle superfici coltivabili, alla manodopera e al contingentamento lattiero (allegato 2, n. I e III–VII) nonché i dati sugli aiuti nel settore lattiero
-(allegato 3, n. I–VI) e l’immagazzinamento della frutta e dei suoi derivati
-(allegato 2, n. XIX) per la pianificazione del fabbisogno alimentare;
+relativi all’identificazione dell’azienda, all’effettivo del bestiame, all’estivazione, alle superfici coltivabili, alla manodopera e al contingentamento lattiero (all. 2, n. I e III–VII) nonché i dati sugli aiuti nel settore lattiero (all. 3,
+n. I–VI) e l’immagazzinamento della frutta e dei suoi derivati (all. 2, n. XIX)
+per la pianificazione del fabbisogno alimentare;
 c.36 la Regìa federale degli alcool: i dati relativi all’identificazione dell’azienda,
 all’identificazione delle persone, all’effettivo del bestiame, alle superfici coltivabili compresi i vigneti in zone in forte pendenza e in zone terrazzate, gli
-alberi da frutto ad alto fusto e alla manodopera (allegato 2, n. I–III, V, VI e
-IX) per l’attribuzione e la sorveglianza del fabbisogno di acquavite esente da
+alberi da frutto ad alto fusto e alla manodopera (all. 2, n. I–III, V, VI e IX)
+per l’attribuzione e la sorveglianza del fabbisogno di acquavite esente da
 imposte;
 d.37 la Direzione generale delle dogane: i dati relativi all’identificazione
 dell’azienda, all’identificazione delle persone, all’effettivo del bestiame,
-all’estivazione e alle superfici coltivabili (allegato 2, n. I–V) per il rimborso
+all’estivazione e alle superfici coltivabili (all. 2, n. I–V) per il rimborso
 dell’imposta sugli oli minerali e i dati relativi al latte e ai latticini esportati
-(allegato 3, n. I–V) per l’applicazione di provvedimenti di aiuto nel settore
-lattiero;
-e.38 l’Ufficio federale dell’ambiente: i dati relativi all’identificazione dell’azienda, all’effettivo del bestiame, all’estivazione, alle superfici coltivabili e ai
-dati concernenti i versamenti (allegato 2, n. I, III–V, IX, XI, XIII–XVII)
-nonché alle scorte di frutta e di prodotti di frutta per la valutazione di provvedimenti esistenti e la preparazione di nuovi provvedimenti;
-f.39 l’Ufficio federale di veterinaria, l’Istituto di virologia e d’immunoprofilassi,
-gli Uffici cantonali di veterinaria, i gestori della BDTA e i Servizi d’ispezione e di consulenza per l’economia lattiera: i dati relativi all’identifica35
+(all. 3, n. I–V) per l’applicazione di provvedimenti di aiuto nel settore lattiero;
+e.38 l’Ufficio federale dell’ambiente: i dati relativi all’identificazione dell’azienda e delle persone, all’effettivo del bestiame, all’estivazione, alle superfici
+coltivabili e ai dati concernenti i versamenti (all. 2 n. I–V, IX, XI, XIII–
+XVII) nonché alle scorte di frutta e di prodotti di frutta per la valutazione di
+provvedimenti esistenti e la preparazione di nuovi provvedimenti come pure
+per il registro delle emissioni di sostanze inquinanti e dei trasferimenti di
+rifiuti e di sostanze inquinanti nelle acque di scarico;
+
+35
 36
 37
 38
-39
 
 8
 
@@ -580,42 +577,41 @@ Nuovo testo giusta il n. I dell’O del 7 nov. 2001, in vigore dal 1° gen. 2002
 (RU 2001 3554).
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4963).
-Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° mag. 2006
-(RU 2006 897).
-Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° mag. 2006
-(RU 2006 897).
+Nuovo testo giusta l’art. 12 dell’O del 15 dic. 2006 concernente il registro delle emissioni
+di sostanze inquinanti e dei trasferimenti di rifiuti e di sostanze inquinanti nelle acque di
+scarico, in vigore dal 1° mar. 2007 (RS 814.017).
 
 Dati agricoli
 
 919.117.71
 
-zione dell’azienda, all’identificazione delle persone, all’effettivo del bestiame, all’estivazione e i dati relativi alla quantità di latte valorizzato in azienda
-(allegato 2, n. I–IV e XVI; allegato 3, n. I–IV) per i provvedimenti di natura
-giuridico-veterinaria, l’aiuto all’esecuzione (BDTA) e l’assicurazione e il
-controllo della qualità (SICL) nonché i dati per l’esecuzione della legge del
-9 ottobre 199240 sulle derrate alimentari e dell’allegato 11 dell’accordo del
-21 giugno 199941 tra la Confederazione Svizzera e la Comunità europea sul
-commercio di prodotti agricoli (allegato 2, n. I–V, VII e XVI; allegato 3,
-n. I–VII);
+f.39 l’Ufficio federale di veterinaria, l’Istituto di virologia e d’immunoprofilassi,
+gli Uffici cantonali di veterinaria, i gestori della BDTA e i Servizi d’ispezione e di consulenza per l’economia lattiera: i dati relativi all’identificazione dell’azienda, all’identificazione delle persone, all’effettivo del bestiame, all’estivazione e i dati relativi alla quantità di latte valorizzato in azienda
+(all. 2, n. I–IV e XVI; all. 3, n. I–IV) per i provvedimenti di natura giuridicoveterinaria, l’aiuto all’esecuzione (BDTA) e l’assicurazione e il controllo
+della qualità (SICL) nonché i dati per l’esecuzione della legge del 9 ottobre
+199240 sulle derrate alimentari e dell’allegato 11 dell’accordo del 21 giugno
+199941 tra la Confederazione Svizzera e la Comunità europea sul commercio
+di prodotti agricoli (all. 2, n. I–V, VII e XVI; all. 3, n. I–VII);
 g.
 
 l’Ufficio federale delle assicurazioni sociali: dati relativi all’identificazione
-dell’azienda e all’identificazione delle persone (allegato 2, n. I e II) per
+dell’azienda e all’identificazione delle persone (all. 2, n. I e II) per
 l’esecuzione della legge federale del 20 giugno 195242 sugli assegni familiari nell’agricoltura;
 
 h.43 i SAAL: i dati relativi all’identificazione dell’azienda, all’identificazione
-delle persone, all’effettivo del bestiame, all’estivazione e alle superfici coltivabili (allegato 2, n. I–V) per l’esecuzione del contingentamento lattiero;
+delle persone, all’effettivo del bestiame, all’estivazione e alle superfici coltivabili (all. 2, n. I–V) per l’esecuzione del contingentamento lattiero;
 i.44 le Stazioni federali di ricerche e le scuole universitarie svizzere nonché
 l’Unione svizzera dei contadini: i dati dei sistemi d’informazione ai sensi
 degli allegati 2 e 3 in forma anonima, a scopo di ricerca e di studio;
-j.45 i servizi cantonali dell’agricoltura: i dati relativi all’identificazione dell’azienda e delle persone e relativi al contingentamento lattiero (allegato 2, parte 1, n. I, II e VII) per l’esecuzione dei pagamenti diretti nonché i dati relativi all’effettivo delle colture frutticole (allegato 2, parte 1, n. XVIII) per
-l’esecuzione dei provvedimenti legati alla frutticoltura;
+j.45 i servizi cantonali dell’agricoltura: i dati relativi all’identificazione dell’azienda e delle persone e relativi al contingentamento lattiero (all. 2, parte 1,
+n. I, II e VII) per l’esecuzione dei pagamenti diretti nonché i dati relativi
+all’effettivo delle colture frutticole (all. 2, parte 1, n. XVIII) per l’esecuzione
+dei provvedimenti legati alla frutticoltura;
 k.46 gli ECBIO: i dati relativi all’identificazione dell’azienda, all’identificazione
-delle persone, all’effettivo del bestiame, alle superfici coltivabili, al contingentamento lattiero, alle superfici di compensazione ecologica e al versamento di contributi ecologici e contributi d’estivazione (allegato 2, parte 1,
-n. I–V, VII, IX, XI e XVI) per l’esecuzione dei controlli nelle aziende biologiche;
-l.47 le organizzazioni di produttori e di categoria indicate dai gestori: i dati relativi all’azienda, ai gestori, agli animali e alle superfici secondo l’allegato 2,
-numeri I–VI e IX–XVI. L’Ufficio federale stabilisce l’elenco delle organizzazioni di produttori e di categoria alle quali possono essere trasmessi i dati;
+delle persone, all’effettivo del bestiame, alle superfici coltivabili, al contingentamento lattiero, alle superfici di compensazione ecologica e al versamento di contributi ecologici e contributi d’estivazione (all. 2, parte 1, n. I–
+V, VII, IX, XI e XVI) per l’esecuzione dei controlli nelle aziende biologiche;
 
+39
 40
 41
 42
@@ -623,8 +619,9 @@ numeri I–VI e IX–XVI. L’Ufficio federale stabilisce l’elenco delle organ
 44
 45
 46
-47
 
+Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° mag. 2006
+(RU 2006 897).
 RS 817.0
 RS 0.916.026.81
 RS 836.1
@@ -634,8 +631,6 @@ Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° mag. 20
 (RU 2006 897).
 Introdotta dal n. I dell’O del 12 gen. 2000, in vigore dal 1° mar. 2000 (RU 2000 646).
 Introdotta dal n. I dell’O del 31 mag. 2000, in vigore dal 1° lug. 2000 (RU 2000 1492).
-Introdotta dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4963).
 
 9
 
@@ -643,12 +638,14 @@ Introdotta dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 
 Agricoltura
 
+l.47 le organizzazioni di produttori e di categoria indicate dai gestori: i dati relativi all’azienda, ai gestori, agli animali e alle superfici secondo l’allegato 2,
+numeri I–VI e IX–XVI. L’Ufficio federale stabilisce l’elenco delle organizzazioni di produttori e di categoria alle quali possono essere trasmessi i dati;
 m.48 l’Ufficio federale della sanità pubblica e i servizi cantonali competenti per
-l’esecuzione della legge sulle derrate alimentari: i dati del sistema d’informazione (allegato 3, n. I–VI) per l’esecuzione dell’ordinanza del 28 maggio
+l’esecuzione della legge sulle derrate alimentari: i dati del sistema d’informazione (all. 3, n. I–VI) per l’esecuzione dell’ordinanza del 28 maggio
 199749 DOP/IGP nonché i dati per l’esecuzione della legge del 9 ottobre
 1992 sulle derrate alimentari e dell’allegato 11 dell’accordo del 21 giugno
 1999 tra la Confederazione Svizzera e la Comunità europea sul commercio
-di prodotti agricoli (allegato 2, n. I–V, VII e XVI; allegato 3, n. I–VII);
+di prodotti agricoli (all. 2, n. I–V, VII e XVI; all. 3, n. I–VII);
 n.50 i competenti servizi cantonali e le organizzazioni di controllo da essi incaricate della vigilanza dei flussi di concime aziendale: i dati di cui all’allegato 2
 numeri I–IV.
 1bis L’Ufficio federale può concedere all’Ufficio federale di statistica e ai competenti
@@ -673,14 +670,7 @@ Archiviazione
 I dati dei sistemi d’informazione sono conservati dal servizio incaricato della loro
 elaborazione tecnica durante almeno cinque anni.
 
-Capitolo 4: Protezione e sicurezza dei dati
-Art. 18
-
-Rettifica dei dati inesatti
-
-Gli organi federali competenti o gli organi di rilevazione sono tenuti a rettificare i
-dati errati.
-
+47
 48
 49
 50
@@ -689,6 +679,8 @@ dati errati.
 
 10
 
+Introdotta dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4963).
 Introdotta dal n. I dell’O del 26 nov. 2003 (RU 2003 4963). Nuovo testo giusta il n. I
 dell’O del 1° mar. 2006, in vigore dal 1° mag. 2006 (RU 2006 897).
 RS 910.12
@@ -701,6 +693,13 @@ Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° mag. 20
 
 Dati agricoli
 
+Capitolo 4: Protezione e sicurezza dei dati
+Art. 18
+
+Rettifica dei dati inesatti
+
+Gli organi federali competenti o gli organi di rilevazione sono tenuti a rettificare i
+dati errati.
 Art. 1953
 
 Sicurezza dei dati
@@ -882,15 +881,6 @@ Zona di montagna
 
 59
 
-L
-L
-L
-
-L
-
-L
-L
-
 C
 C
 
@@ -898,7 +888,13 @@ A
 D
 A
 
-C
+L
+L
+L
+
+L
+
+L
 
 C
 
@@ -906,7 +902,6 @@ A
 
 L
 
-A
 A
 
 C
@@ -952,7 +947,6 @@ C
 C
 
 C
-C
 
 C
 C
@@ -964,57 +958,16 @@ C
 C
 
 C
+
+C
+C
+
 C
 
 C
 
 UFAE RFA UFAM
 
-Nuovo testo giusta il n. II dell’O del 1° mar. 2006, in vigore dal 1° mag. 2006 (RU 2006 897).
-
-– Numero personale cantonale
-– Nome, indirizzo e comune
-di domicilio della persona
-o comune d’ubicazione
-della società
-– Numero di telefono, e-mail
-– Anno di nascita del gestore
-o anno di costituzione
-dell’azienda
-
-II
-
-Osservazioni
-
-– Numero cantonale d’azienda
-– Numero del fornitore
-del latte
-– Ubicazione dell’azienda
-Comune d’ubicazione,
-casale, nome della
-proprietà, via,
-coordinate, ecc.
-– Tipo di azienda e di
-comunità
-– Appartenenza territoriale
-(regione di pianura,
-montagna o estivazione)
-– Zona aziendale
-– Orientamento aziendale
-Tipologia FAT
-– Numeri BDTA
-
-Descrizione del contenuto
-
-I
-
-N.
-
-Contenuto e modalità d’accesso ai sistemi d’informazione
-
-Agricoltura
-
-C
 C
 
 C
@@ -1033,7 +986,6 @@ C
 C
 
 C
-C
 
 C
 C
@@ -1061,9 +1013,7 @@ C
 C
 
 D, L C
-D, L C
 
-C
 C
 
 D, L C
@@ -1086,7 +1036,6 @@ C
 C
 C, D C
 
-C
 C
 
 C
@@ -1148,9 +1097,50 @@ Allegato 259
 
 919.117.71
 
+Nuovo testo giusta l’art. 12 dell’O del 15 dic. 2006 concernente il registro delle emissioni di sostanze inquinanti e dei trasferimenti di rifiuti e di sostanze
+inquinanti nelle acque di scarico, in vigore dal 1° mar. 2007 (RS 814.017).
+
+– Numero personale cantonale
+– Nome, indirizzo e comune
+di domicilio della persona
+o comune d’ubicazione
+della società
+– Numero di telefono, e-mail
+
+II
+
+Osservazioni
+
+– Numero cantonale d’azienda
+– Numero del fornitore
+del latte
+– Ubicazione dell’azienda
+Comune d’ubicazione,
+casale, nome della
+proprietà, via,
+coordinate, ecc.
+– Tipo di azienda e di
+comunità
+– Appartenenza territoriale
+(regione di pianura,
+montagna o estivazione)
+– Zona aziendale
+– Orientamento aziendale
+Tipologia FAT
+– Numeri BDTA
+
+Descrizione del contenuto
+
+I
+
+N.
+
+Contenuto e modalità d’accesso ai sistemi d’informazione
+
+Agricoltura
+
 – Superficie aziendale
 – Bosco
-– Superficie improduttiva
 
 V
 
@@ -1183,6 +1173,9 @@ foraggio grezzo
 Numero di animali delle
 seguenti categorie:
 
+– Anno di nascita del gestore
+o anno di costituzione
+dell’azienda
 – Attività professionale
 principale
 – Forma giuridica
@@ -1201,8 +1194,8 @@ Dati agricoli
 
 Categorie di animali e
 durata dell’estivazione
-conformemente
-al questionario
+conformemente al
+questionario
 
 Categorie di animali
 conformemente al
@@ -1214,12 +1207,10 @@ ESSA
 
 C
 C
-C
 
 C
 C
 
-A
 A
 A
 A
@@ -1249,7 +1240,6 @@ A
 A
 A
 
-C
 C
 C
 
@@ -1270,14 +1260,19 @@ C
 
 L
 
-A
-A
-
 C
 
+A
+A
+
 L
+L
+
+C
 
 UST
+
+A
 
 A
 
@@ -1289,7 +1284,6 @@ USC
 
 C
 C
-C
 
 C
 C
@@ -1323,6 +1317,7 @@ C
 C
 
 C
+
 C
 C
 
@@ -1366,6 +1361,8 @@ C
 C
 
 C
+
+C
 C
 C
 
@@ -1373,6 +1370,8 @@ C
 C
 C
 C
+C
+
 C
 
 C
@@ -1393,9 +1392,7 @@ C
 
 D
 D
-D
 
-C
 C
 C
 
@@ -1420,19 +1417,8 @@ D
 
 D, L C
 
-C
-C
+D, L C
 
-C
-C
-
-C
-
-C
-
-C
-
-C
 C
 C
 
@@ -1442,6 +1428,20 @@ C
 C
 
 C
+
+C
+
+C
+
+C
+C
+
+C
+C
+
+C
+
+C
 C
 C
 
@@ -1449,6 +1449,8 @@ C
 C
 C
 C
+C
+
 C
 
 C
@@ -1525,6 +1527,7 @@ all’estero
 per tradizione familiare
 all’estero
 
+– Superficie improduttiva
 – Superfici la cui destinazione principale non è
 l’utilizzazione agricola
 – Superficie agricola utile
@@ -1568,7 +1571,9 @@ A
 A
 
 C
+C
 
+A
 A
 
 Trasmis- UFAG SR
@@ -1594,6 +1599,7 @@ L
 C
 
 C
+C
 
 UST
 
@@ -1614,21 +1620,6 @@ C
 C
 
 C
-
-C
-
-C
-C
-
-C
-
-C
-
-C
-
-C
-
-C
 C
 
 C
@@ -1647,6 +1638,23 @@ C
 C
 C
 
+C
+
+C
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+C
+
+C
 C
 
 UFAE RFA UFAM
@@ -1663,6 +1671,7 @@ C
 
 C
 
+C
 C
 
 D
@@ -1696,6 +1705,7 @@ D
 C
 
 D
+D
 C
 
 C
@@ -1714,6 +1724,7 @@ C
 C
 C
 
+C
 C
 
 C
@@ -1764,21 +1775,29 @@ VI
 
 N.
 
+–
+–
+–
+–
+
 Manodopera conformemente al modulo
 di base e alla domanda
 di contributo
 
 Osservazioni
 
+Tipo di contingente
 Dati conformemente alla
+Contingente di base
 rilevazione annuale da
-– Contingente di base
-parte dei Servizi di
+Contingente supplementare parte dei Servizi di
+Adeguamenti di
 amministrazione del
-– Contingente supplementare contingentamento
-lattiero
-
-– Tipo di contingente
+contingente suddivisi
+contingentamento
+secondo i motivi
+lattiero e degli aiuti nel
+settore lattiero
 
 – Capiazienda (uomini)
 – Capiazienda (donne)
@@ -1816,30 +1835,26 @@ UST
 
 C
 
+C
+C
+
+A
+
+A
+A
+
+C
+C
+C
+C
+
+C
+
+A
+
+A
+A
 D
-
-C
-
-A
-
-C
-
-C
-
-A
-
-A
-
-C
-
-A
-
-C
-
-C
-
-A
-
 A
 
 C
@@ -1857,9 +1872,8 @@ altri sistemi
 USC
 
 C
-
 C
-
+C
 C
 
 L
@@ -1876,9 +1890,7 @@ L
 UST
 
 C
-
 C
-
 C
 
 C
@@ -1908,7 +1920,6 @@ C
 UFAE RFA UFAM
 
 C
-
 C
 
 D, L
@@ -1924,24 +1935,20 @@ D, L
 
 D
 
+D
+D
 C
-
 D
 
-D
-
+C
+C
+C
 C
 
 C
-
 C
 
 C
-
-C
-
-C
-
 C
 
 UFV
@@ -1954,11 +1961,19 @@ BDTA
 
 919.117.71
 
+Superfici di compensazione
+ecologica che danno diritto
+ai contributi:
+– prati sfruttati in modo
+estensivo suddivisi secondo
+le categorie di contributo
+– superfici da strame,
+suddivise secondo le
+categorie di contributo
+
+IX
+
 18
-
-VIII
-
-N.
 
 – Superfici utili che
 danno diritto ai contributi,
@@ -1969,9 +1984,6 @@ superamento del limite
 di reddito e di sostanza
 – Contributo di superficie
 
-– Adeguamenti di
-contingente suddivisi
-secondo i motivi
 – Latte commercializzato
 in kg
 – Tassa per superamento
@@ -1988,30 +2000,19 @@ con insilati
 
 Descrizione del contenuto
 
+VIII
+
+N.
+
 Agricoltura
 
 Dati relativi ai
 versamenti per i
 contributi di superficie
 
-e degli aiuti nel settore
-lattiero
-
 Osservazioni
 
 C
-
-A
-
-C
-
-C
-
-A
-
-A
-
-C
 C
 
 A
@@ -2021,6 +2022,20 @@ C
 
 C
 
+A
+
+A
+
+C
+
+A
+
+C
+
+C
+C
+
+A
 A
 
 A
@@ -2058,8 +2073,10 @@ C
 C
 
 C
+
 C
 
+C
 C
 
 C
@@ -2069,6 +2086,10 @@ C
 C
 
 UST
+
+C
+
+C
 
 C
 
@@ -2090,6 +2111,10 @@ D
 
 D
 
+D
+
+D
+
 C
 C
 
@@ -2108,8 +2133,6 @@ D
 
 C
 
-D
-
 C
 
 C
@@ -2122,6 +2145,8 @@ C
 C
 
 D
+
+C
 
 C
 
@@ -2145,28 +2170,10 @@ BDTA
 
 19
 
-IX
-
 N.
 
 Osservazioni
 
-Superfici di compensazione
-Superfici di compensaecologica computabili che non zione ecologica
-danno diritto ai contributi:
-– pascoli sfruttati in modo
-estensivo
-– pascoli boschivi
-
-Superfici di compensazione
-ecologica che danno diritto
-ai contributi:
-– prati sfruttati in modo
-estensivo suddivisi secondo
-le categorie di contributo
-– superfici da strame,
-suddivise secondo le
-categorie di contributo
 – siepi e boschetti campestri
 suddivisi secondo le
 categorie di contributo
@@ -2181,6 +2188,22 @@ nei campi (1 albero = 1 ara)
 – superficie totale degli
 elementi che danno diritto
 ai contributi (I)
+Superfici di compensazione
+Superfici di compensaecologica computabili che non zione ecologica
+danno diritto ai contributi:
+– pascoli sfruttati in modo
+estensivo
+– pascoli boschivi
+– alberi da frutto ad alto
+fusto nei campi
+(1 albero = 1 ara)
+– alberi indigeni isolati
+(1 albero = 1 ara)
+– siepi e boschetti campestri
+– fossati umidi, stagni, pozze
+– superfici ruderali, cumuli
+di pietra e affioramenti
+rocciosi
 
 Descrizione del contenuto
 
@@ -2191,35 +2214,31 @@ C
 C
 C
 C
-
-A
-A
-A
-A
-A
-
+C
 C
 
 C
-
-A
-
-A
-
+C
+C
+C
+C
+C
 C
 
 A
-
-C
-
-C
-
+A
+A
+A
+A
+A
 A
 
 A
-
-C
-
+A
+A
+A
+A
+A
 A
 
 Trasmis- UFAG SR
@@ -2229,6 +2248,13 @@ altri sistemi
 USC
 
 C
+C
+C
+
+C
+
+C
+C
 
 C
 
@@ -2237,10 +2263,6 @@ C
 C
 C
 C
-C
-
-C
-
 C
 
 C
@@ -2252,16 +2274,21 @@ UST
 C
 
 C
-
-C
-
-C
-C
 C
 C
 
 C
 
+C
+C
+
+C
+
+C
+
+C
+C
+C
 C
 
 C
@@ -2271,6 +2298,13 @@ C
 UFAE RFA UFAM
 
 D
+D
+D
+
+D
+
+D
+D
 
 D
 
@@ -2285,10 +2319,13 @@ D
 
 D
 
-D
+C
+C
+C
 
-D
+C
 
+C
 C
 
 C
@@ -2298,10 +2335,6 @@ C
 C
 C
 C
-C
-
-C
-
 C
 
 C
@@ -2320,23 +2353,22 @@ BDTA
 
 20
 
-X
+– Numero degli animali
+da reddito della specie
+bovina che dà diritto ai
+contributi, in UBG
 
-N.
+XI
+
+– Numero di capre e
+di conigli che dà diritto
+ai contributi, in UBG
+– Numero di suini che dà
+diritto ai contributi, in UBG
 
 – Contributo totale per
 l’agricoltura biologica
 
-– alberi da frutto ad alto
-fusto nei campi
-(1 albero = 1 ara)
-– alberi indigeni isolati
-(1 albero = 1 ara)
-– siepi e boschetti campestri
-– fossati umidi, stagni, pozze
-– superfici ruderali, cumuli
-di pietra e affioramenti
-rocciosi
 – muri a secco
 – sentieri e accessi naturali
 non consolidati
@@ -2352,7 +2384,16 @@ compensazione ecologica
 
 Descrizione del contenuto
 
+X
+
+N.
+
 Agricoltura
+
+Dati relativi ai versamenti per i contributi
+etologici: sistemi di
+stabulazione particolarmente rispettosi degli
+animali
 
 Dati relativi ai versamenti per i contributi
 ecologici (agricoltura
@@ -2363,24 +2404,15 @@ Osservazioni
 C
 C
 C
-C
-C
-C
-C
-C
-C
 
-A
-A
-A
-A
-A
-A
 A
 A
 A
 
 C
+C
+
+A
 
 C
 
@@ -2390,6 +2422,16 @@ A
 
 C
 
+C
+
+A
+
+A
+
+C
+C
+
+A
 A
 
 Trasmis- UFAG SR
@@ -2409,14 +2451,12 @@ C
 C
 
 C
-C
 
-C
-C
 C
 
 C
 
+C
 C
 
 UST
@@ -2432,14 +2472,10 @@ C
 C
 
 C
-C
-
-C
-C
-C
 
 C
 
+C
 C
 
 UFAE RFA UFAM
@@ -2455,16 +2491,20 @@ D
 D
 
 D
-D
-
-D
-D
-D
 
 D
 
 D
 
+D
+D
+
+C
+
+C
+
+C
+
 C
 
 C
@@ -2474,14 +2514,6 @@ C
 C
 
 C
-C
-
-C
-C
-C
-
-C
-
 C
 
 UFV
@@ -2494,25 +2526,23 @@ BDTA
 
 919.117.71
 
+– Importo totale versato
+
+– Numero di UBGFG
+
+XIII
+
 21
-
-– Numero degli animali
-da reddito della specie
-bovina che dà diritto ai
-contributi, in UBG
-
-XI
-
-Dati relativi ai versamenti per i contributi etologici: sistemi di stabulazione particolarmente
-rispettosi degli animali
 
 Osservazioni
 
-– Numero di capre e
-di conigli che dà diritto
-ai contributi, in UBG
-– Numero di suini che dà
-diritto ai contributi, in UBG
+Dati relativi ai versamenti per la tenuta di
+animali
+
+Importo totale dei
+contributi ecologici
+ed etologici
+
 – Numero di esemplari di
 pollame che dà diritto ai
 contributi, in UBG
@@ -2521,7 +2551,8 @@ sistemi di stabulazione
 particolarmente rispettosi
 degli animali
 – Numero degli animali da
-Dati relativi ai versamenreddito della specie bovina ti per i contributi etologiche dà diritto ai contributi, ci: uscita regolare
+Dati relativi ai versareddito della specie bovina menti per i contributi
+che dà diritto ai contributi, etologici: uscita regolare
 in UBG
 all’aperto
 – Numero degli altri animali
@@ -2538,26 +2569,19 @@ l’uscita regolare all’aperto
 
 Descrizione del contenuto
 
+XII
+
 N.
 
 Dati agricoli
 
 C
-C
-C
-C
-
-C
 
 C
 
 C
 C
 C
-
-A
-A
-A
 
 A
 
@@ -2567,9 +2591,19 @@ A
 A
 A
 
+A
+
+C
+
+C
+
 C
 
 A
+
+A
+
+C
 
 A
 
@@ -2578,8 +2612,6 @@ sione ad
 SU
 altri sistemi
 USC
-
-C
 
 C
 
@@ -2613,10 +2645,6 @@ C
 
 C
 
-C
-
-C
-
 UFAE RFA UFAM
 
 D
@@ -2636,14 +2664,6 @@ D
 D
 
 D
-
-D
-
-C
-
-C
-
-C
 
 C
 
@@ -2667,55 +2687,46 @@ BDTA
 
 22
 
-Dati relativi ai versamenti per la tenuta di animali
+XV
+
+Osservazioni
+
+– Campicoltura e
+Dati relativi ai versaforaggicoltura in pendenza, menti per i contributi di
+secondo le categorie
+declività alla campidi contributo
+coltura, alla foraggicoltura e alla viticoltura
+– Campicoltura e
+foraggicoltura in forte
+pendenza, secondo le
+categorie di contributo
 
 – Numero di UBGFG che
-in condizioni di produdà diritto ai contributi
-zione difficili
+dà diritto ai contributi
 – Importo lordo
 – Deduzione per superamento
 del limite di reddito e di
 sostanza
 – Importo versato
 
-XIV – Numero di UBGFG
+Dati relativi ai versamenti per la tenuta di
+animali
+in condizioni di
+produzione difficili
 
-–
-
-–
-–
-–
-
-–
-
-–
-
-– Numero di UBGFG
-
-XIII
-
-Importo totale dei
-contributi ecologici
-ed etologici
-
-Osservazioni
-
-Dati relativi ai versamenti per la tenuta di animali
-Numero di UBGFG che dà da reddito che consumadiritto ai contributi, secondo no foraggio grezzo
+– Numero di UBGFG che dà da reddito che consudiritto ai contributi, secondo mano foraggio grezzo
 le categorie di contributo
-Numero di UBGFG, secondo il limite di promozione
-Numero di UBGFG estivate
-Contingente lattiero
-Deduzione per superamento
+– Numero di UBGFG, secondo il limite di promozione
+– Numero di UBGFG estivate
+– Contingente lattiero
+– Deduzione per superamento
 del limite di reddito e di
 sostanza
-Importo versato
-
-– Importo totale versato
+– Importo versato
 
 Descrizione del contenuto
 
-XII
+XIV – Numero di UBGFG
 
 N.
 
@@ -2729,18 +2740,28 @@ C
 A
 A
 A
+A
 
 C
 
+A
+
+C
+
+A
 C
 
 C
 C
-C
+
+A
+A
+
+A
 
 C
 
-C
+A
 
 C
 
@@ -2750,17 +2771,7 @@ A
 
 A
 
-A
-
-A
-A
-A
-
-A
-
-A
-
-A
+C
 
 A
 
@@ -2773,6 +2784,10 @@ USC
 C
 
 C
+
+C
+
+C
 C
 
 C
@@ -2783,10 +2798,6 @@ C
 
 C
 C
-C
-
-C
-
 C
 
 C
@@ -2800,8 +2811,10 @@ C
 C
 
 C
+
 C
 
+C
 C
 
 C
@@ -2813,6 +2826,10 @@ UFAE RFA UFAM
 D
 
 D
+
+D
+
+D
 D
 
 D
@@ -2823,10 +2840,6 @@ D
 
 D
 D
-D
-
-D
-
 D
 
 D
@@ -2843,97 +2856,102 @@ BDTA
 
 919.117.71
 
-23
-
-Osservazioni
-
-– Deduzione per superamento
-del limite di reddito e di
-sostanza
-– Importo versato per i contributi di declività alla campicoltura e alla foraggicoltura
-– Importo versato per i
-contributi di declività alla
-viticoltura
-
-Dati relativi alla struttura
-e ai versamenti dei
-contributi d’estivazione
-
-– Campicoltura e
-Dati relativi ai versamenforaggicoltura in pendenza, ti per i contributi di
-secondo le categorie
-declività alla campicoltudi contributo
-ra, alla foraggicoltura e
-alla viticoltura
-– Campicoltura e
-foraggicoltura in forte
-pendenza, secondo le
-categorie di contributo
 – Viticoltura in zone in
 pendenza (30–50 %)
 – Viticoltura in zone in forte
 pendenza (50 % e oltre)
-– Viticoltura in zone terrazzate (dal 30 %)
+– Viticoltura in zone
+terrazzate (dal 30 %)
+– Deduzione per superamento
+del limite di reddito e di
+sostanza
+– Importo versato per i contributi di declività alla campicoltura e alla foraggicoltura
+– Importo versato per i contributi di declività alla viticoltura
 
 Descrizione del contenuto
 
+Osservazioni
+
+23
+
+C
+C
+C
+
+A
+A
+
+C
+
+A
+
+A
+
+C
+
+A
+
+C
+C
+
+C
+
+A
+
+A
+A
+
+C
+
+A
+
+C
+
+C
+
+A
+
+A
+
+C
+
+A
+
+Trasmis- UFAG SR
+sione ad
+SU
+altri sistemi
+USC
+
 XVI Per aziende d’estivazione,
+Dati relativi alla struttura
 pastorizie e con pascoli
+e ai versamenti dei
 comunitari:
+contributi d’estivazione
 – numero degli animali
 estivati, per categoria di
 animali
-
-XV
+– durata dell’estivazione
+– superficie dei pascoli
+ESSA
+d’estivazione
+– effettivo di bestiame usuale
+stabilito mediante decisione
+– effettivo di bestiame attuale
+– riduzioni secondo
+l’articolo 16 OCEst
 
 N.
 
 Dati agricoli
 
-A
-
+C
 C
 
 C
 
-A
-
 C
-
-A
-
-C
-
-C
-
-A
-
-A
-
-C
-
-A
-
-C
-
-C
-
-A
-
-A
-
-C
-
-A
-
-Trasmis- UFAG SR
-sione ad
-SU
-altri sistemi
-USC
-
-C
-
 C
 
 C
@@ -2955,6 +2973,7 @@ UST
 C
 
 C
+C
 
 C
 
@@ -2967,11 +2986,20 @@ C
 UFAE RFA UFAM
 
 C
+C
+
+C
+
+C
 
 C
 
 D
+D
 
+D
+
+D
 D
 
 D
@@ -2988,6 +3016,24 @@ D
 
 D
 
+C
+
+C
+
+C
+
+C
+
+C
+C
+
+C
+
+C
+
+C
+
+C
 C
 
 C
@@ -3002,14 +3048,6 @@ BDTA
 
 919.117.71
 
-– durata dell’estivazione
-– superficie dei pascoli
-d’estivazione
-– effettivo di bestiame usuale
-stabilito mediante decisione
-– effettivo di bestiame attuale
-– riduzioni secondo l’articolo
-16 OCEst
 – importo versato per i
 contributi d’estivazione
 
@@ -3019,223 +3057,26 @@ Osservazioni
 
 24
 
-– Importo versato per le
-leguminose a granelli
-– Importo versato per
-le piante da fibra
-– Superfici coltivate e
-colture all’estero
+– Prova per campionatura
+sulla produzione per
+varietà
 
-XVII – Superfici coltivate con
-Dati relativi ai
-colza, soia, girasoli,
-versamenti per i contrizucche per l’estrazione
-buti di coltivazione
-di olio, lino e canapa
-(semi oleosi)
-– Superfici coltivate con fave,
-lupini e piselli proteici per
-l’alimentazione di animali
-(leguminose a granelli)
-– Superfici coltivate con
-piante da fibra senza canapa,
-suddivise secondo le colture
-– Importo versato per i semi
-oleosi
+XVIII – Effettivo di colture
+frutticole
 
-N.
-
-Agricoltura
-
-ESSA
-
+C
+C
+C
+C
 C
 C
 
 A
 A
-
-C
-
-A
-C
-
-C
-
-A
-
-A
-
-C
-
-C
-
-A
-
-A
-
-C
-C
-
 A
 A
-
-C
-
-C
-
-A
-
-A
-
-C
-C
-
 A
 A
-
-Trasmis- UFAG SR
-sione ad
-SU
-altri sistemi
-USC
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-C
-
-C
-
-C
-C
-
-UST
-
-C
-
-C
-
-C
-
-C
-
-C
-C
-
-UFAE RFA UFAM
-
-C
-C
-
-C
-
-D
-
-D
-
-D
-
-D
-
-D
-
-D
-
-D
-
-D
-
-D
-D
-
-D
-
-D
-D
-C
-
-C
-
-C
-
-C
-
-C
-C
-
-C
-
-C
-
-C
-C
-
-UFV
-UFSP UCA SACL SAAL DGD ECBIO OPC
-IVI
-LC
-SCCA
-UCV
-BDTA
-
-919.117.71
-
-– Importo totale versato per i
-contributi di coltivazione
-
-Descrizione del contenuto
-
-25
-
-XX
-
-– Descrizione tecnica o
-genere di miglioramento
-
-– Dati aziendali
-
-– Entrata, valorizzazione,
-uscita e scorte di prodotti
-di mele e pere
-– Scorte di frutta e prodotti
-di frutta
-
-XIX Contabilità relativa alla
-frutta a granelli:
-– Provenienza, trasformazione e uscita di mele
-e pere
-
-Dati relativi ai miglioramenti strutturali
-
-Pianificazione dell’approvvigionamento di
-prodotti alimentari
-
-Scopi statistici e dati
-relativi ai versamenti per
-i contributi alla valorizzazione della frutta
-
-C
-
-A
-
-C, D
-
-C, D
 
 A
 
@@ -3252,10 +3093,6 @@ A
 C
 
 C
-
-C
-
-A
 
 A
 
@@ -3275,25 +3112,50 @@ UST
 Produzione e utilizzazione delle colture di mele
 e di pere in Svizzera
 
-Osservazioni
-
-– Prova per campionatura
-sulla produzione per
-varietà
-– Prova per campionatura
-sull’utilizzazione
-– Prova per campionatura
-Stima della produzione
-sul carico e sulla grandezza delle colture di mele e
-dei frutti
-di pere in Svizzera
-
-XVIII – Effettivo di colture
-frutticole
+XVII – Superfici coltivate con
+Dati relativi ai
+colza, soia, girasoli,
+versamenti per i contrizucche per l’estrazione
+buti di coltivazione
+di olio, lino e canapa
+(semi oleosi)
+– Superfici coltivate con fave,
+lupini e piselli proteici per
+l’alimentazione di animali
+(leguminose a granelli)
+– Superfici coltivate con
+piante da fibra senza canapa,
+suddivise secondo le colture
+– Importo versato per i semi
+oleosi
+– Importo versato per le
+leguminose a granelli
+– Importo versato per
+le piante da fibra
+– Superfici coltivate e
+colture all’estero
+– Importo totale versato per i
+contributi di coltivazione
 
 N.
 
-Dati agricoli
+Agricoltura
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
 
 C
 
@@ -3303,9 +3165,29 @@ UST
 
 C
 
+C
+
+C
+
 UFAE RFA UFAM
 
 C, D
+
+D
+
+D
+
+D
+
+D
+
+D
+
+D
+
+D
+
+D
 
 D
 
@@ -3319,26 +3201,60 @@ BDTA
 
 919.117.71
 
+– Descrizione tecnica o
+genere di miglioramento
 – Costi d’investimento totali
 – Costi che danno diritto
 ai contributi
 – Aiuti agli investimenti
 
-Descrizione del contenuto
+– Dati aziendali
 
-26
+– Entrata, valorizzazione,
+uscita e scorte di prodotti
+di mele e pere
+– Scorte di frutta e prodotti
+di frutta
+
+25
 
 XXI – Aiuti per la conduzione
 aziendale
 
-N.
+XX
 
-Agricoltura
+Osservazioni
 
 Dati relativi agli aiuti per
 la conduzione aziendale
 
-Osservazioni
+Dati relativi ai miglioramenti strutturali
+
+Pianificazione dell’approvvigionamento di
+prodotti alimentari
+
+Scopi statistici e dati
+relativi ai versamenti per
+i contributi alla valorizzazione della frutta
+
+– Prova per campionatura
+sull’utilizzazione
+– Prova per campionatura
+Stima della produzione
+sul carico e sulla grandezza delle colture di mele e
+dei frutti
+di pere in Svizzera
+
+Descrizione del contenuto
+
+XIX Contabilità relativa alla
+frutta a granelli:
+– Provenienza, trasformazione e uscita di mele
+e pere
+
+N.
+
+Dati agricoli
 
 C, D
 
@@ -3346,6 +3262,26 @@ C, D
 
 C, D
 C, D
+
+C, D
+
+C, D
+
+A
+
+C
+
+C
+
+C
+
+A
+
+A
+
+C
+
+A
 
 Trasmis- UFAG SR
 sione ad
@@ -3354,6 +3290,8 @@ altri sistemi
 USC
 
 UST
+
+C
 
 UFAE RFA UFAM
 
@@ -3367,7 +3305,7 @@ BDTA
 
 919.117.71
 
-27
+26
 
 60
 
@@ -3518,7 +3456,7 @@ N.
 
 Contenuto e modalità d’accesso ai sistemi d’informazione
 
-Dati agricoli
+Agricoltura
 
 C
 
@@ -3589,7 +3527,7 @@ Allegato 360
 
 919.117.71
 
-28
+27
 
 VI
 
@@ -3599,13 +3537,6 @@ utilizzati
 
 V
 
-Quantità, prodotto
-Denominazione del
-ESSA
-prodotto conformemente
-all’elenco dei prodotti
-SAAL (sito Internet
-UFAG)
 ESSA
 
 C
@@ -3648,10 +3579,19 @@ SU
 altri sistemi
 USC
 
-Latte scremato, burro, ESSA
+Quantità, prodotto
+Denominazione del
+ESSA
+prodotto conformemente
+all’elenco dei prodotti
+SAAL (sito Internet
+UFAG)
+ESSA
+
+Latte scremato, burro,
 panna di siero di latte,
-panna di latte centrifugato, succedanei del latte
-da foraggio
+panna di latte centrifugato, succedanei del
+latte da foraggio
 
 Quantità, prodotto
 
@@ -3682,7 +3622,7 @@ IV
 
 N.
 
-Agricoltura
+Dati agricoli
 
 C
 
@@ -3740,7 +3680,7 @@ UFSPLC UCA SACL SAAL DGD ECBIO SICL
 
 919.117.71
 
-29
+28
 
 VII
 
@@ -3758,7 +3698,7 @@ mezzi autorizzati
 
 Descrizione del contenuto
 
-Dati agricoli
+Agricoltura
 
 Osservazioni
 
@@ -3795,11 +3735,5 @@ D
 D
 
 UFSPLC UCA SACL SAAL DGD ECBIO SICL
-
-919.117.71
-
-30
-
-Agricoltura
 
 919.117.71
