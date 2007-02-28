@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.15"
 title: "Verordnung über die Umweltverträglichkeitsprüfungen und die massgeblichen Verfahren"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/25951/de"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/25952/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5701"
 format: "pdf"
 ---
@@ -133,8 +133,8 @@ Vorprojektes das massgebliche Verfahren (Art. 18a und 18b des Gesetzes
 über die Bodenverbesserungen).
 2 Die Direktion der Institutionen und der Land- und Forstwirtschaft ist die
 zuständige Behörde.
-3 Das Meliorationsamt ist die Koordinationsbehörde für Projekte gemäss
-Ziffer 80.1 des UVPV-Anhangs.
+3 Das Amt für Landwirtschaft ist die Koordinationsbehörde für Projekte
+gemäss Ziffer 80.1 des UVPV-Anhangs.
 4 Das Amt für Wald, Wild und Fischerei ist die Koordinationsbehörde für
 Projekte gemäss Ziffer 80.2 des UVPV-Anhangs.
 Art. 8
@@ -214,7 +214,6 @@ die
 Beurteilung
 des
 Umweltverträglichkeitsberichtes folgende Unterlagen:
-
 4
 
 Umweltverträglichkeitsprüfungen – V
@@ -280,6 +279,7 @@ Umweltverträglichkeitsprüfungen – V
 die die Behörde braucht, um die Auswirkungen eines Projekts auf die
 Umwelt beurteilen zu können. Die Artikel 13, 15, 18 und 20 UVPV sind
 auf Kurzberichte zur Umweltverträglichkeit nicht anwendbar.
+
 Art. 14
 
 Ökologische Baubegleitung
@@ -292,8 +292,8 @@ Baubegleitung verlangen.
 werden und dass die Anlage den im Entscheid festgelegten Zielsetzungen
 entspricht, indem sie eine ökologische Abnahme der Bauarbeiten
 durchführt.
-3 Die ökologische Bauabnahme wird vom Bauherrn in Zusammenarbeit mit
-der Koordinationsbehörde, dem AfU und, falls erforderlich, mit den
+3 Die ökologische Bauabnahme wird vom Bauherrn in Zusammenarbeit
+mit der Koordinationsbehörde, dem AfU und, falls erforderlich, mit den
 betroffenen Dienststellen durchgeführt.
 5. KAPITEL
 Schlussbestimmungen
@@ -420,6 +420,7 @@ Wasserbau 1)
 
 gemäss Art. 47 Bst. a und Art. 48 Abs. 1 des Gesetzes vom 26. November 1975
 über den Wasserbau verboten.
+
 Nr.
 
 Anlagetyp
