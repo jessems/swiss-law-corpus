@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "451.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/72846/de"
+version: "2007-03-01"
+source: "https://www.lexfind.ch/tolv/72847/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14416"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 22. Mai 1979 2 Kenntnis
 genommen und
 erlässt
-in Ausführung von Art. 30, 31, 60, 70 und 73 der Kantonsverfassung vom 16.
-November 18903
+in Ausführung von Art. 30, 31, 60, 70 und 73 der Kantonsverfassung vom
+16. November 1890 3
 als Gesetz:
 
 I. Allgemeine Bestimmungen
@@ -694,9 +694,10 @@ vom 3. August 2004, nGS 39-118; Art. 21 des Bevölkerungsschutzgesetzes
 vom 29. Juni 2004, nGS 39-117 (sGS 421.1); Abschnitt II Ziff. 1 der V über
 die Änderung des Gesundheitsgesetzes vom 6. Dezember 2005, nGS 41-5
 (sGS 311.110); Abschnitt II Ziff. 6 des III. Nachtrags zum StP vom
-21. November 2006, nGS 42-30 (sGS 962.1).
+21. November 2006, nGS 42-30 (sGS 962.1); Abschnitt II Ziff. 14 des
+V. Nachtrags zur VRP vom 23. Januar 2007, nGS 42-55 (sGS 951.1).
 2 ABl 1979, 855.
-3 sGS 111.1.
+3 nGS 25-61 (sGS 111.1).
 4 Fassung gemäss NG.
 5 Fassung gemäss NG.
 6 Geändert durch III. Nachtrag zum StP.
@@ -713,8 +714,8 @@ die Änderung des Gesundheitsgesetzes vom 6. Dezember 2005, nGS 41-5
 17 Justiz- und Polizeidepartement; Art. 26 lit. d GeschR, sGS 141.3.
 18 Fassung gemäss NG.
 19 Fassung gemäss NG.
-20 Fassung gemäss II. NG.
 
+20 Fassung gemäss II. NG.
 21 Justiz- und Polizeidepartement; Art. 26 lit. d GeschR, sGS 141.3.
 22 Eingefügt durch Bevölkerungsschutzgesetz, sGS 421.1.
 23 Eingefügt durch Bevölkerungsschutzgesetz, sGS 421.1.
@@ -743,8 +744,8 @@ die Änderung des Gesundheitsgesetzes vom 6. Dezember 2005, nGS 41-5
 45 Fassung gemäss NG.
 46 Eingefügt durch III. Nachtrag.
 47 Fassung gemäss II. NG.
-48 Geändert durch V über die Änderung des Gesundheitsgesetzes.
-49 Geändert durch V über die Änderung des Gesundheitsgesetzes.
+48 Geändert durch V. Nachtrag zur VRP.
+49 Geändert durch V. Nachtrag zur VRP.
 50 Eingefügt durch II. NG.
 51 Eingefügt durch II. NG.
 52 sGS 161.1.
