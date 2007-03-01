@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "121.2"
 title: "Geschäftsreglement des Kantonsrates von Solothurn"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/78313/de"
+version: "2007-03-02"
+source: "https://www.lexfind.ch/tolv/78318/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15713"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 121.2
 Geschäftsreglement des Kantonsrates
 von Solothurn
-KRB vom 10. September 1991 (Stand 1. August 2005)
+KRB vom 10. September 1991 (Stand 2. März 2007)
 
 Der Kantonsrat von Solothurn
 1
@@ -687,19 +687,11 @@ Entschuldigungen sind dem Ratssekretär mitzuteilen.
 § 41. Beratungs- und Beschlussfähigkeit
 Zur gültigen Beratung und Beschlussfassung muss die absolute Mehrheit
 der Mitglieder anwesend sein. Der Präsident kann jederzeit einen Namensaufruf anordnen.
-bis 1
+bis
 
-§ 41 . ) Ausstandspflicht
 1
-Die Ausstandspflicht besteht insbesondere
-a) in Besoldungsangelegenheiten für Ratsmitglieder, die in einem Dienstverhältnis des kantonalen öffentlichen Rechts stehen;
-b) bei der Behandlung von Honorar- und Tarifordnungen für Ratsmitglieder, die hauptberuflich praktizierende Angehörige der entsprechenden
-Berufsgruppen sind.
-2
-In den Ausstand treten muss auch, wer
-a) zur Wahrung der Interessen eines am Behandlungsgegenstand unmittelbar interessierten Dritten beauftragt oder bevollmächtigt ist;
-b) in Beschwerdefällen als Mitglied eines Organes oder Beauftragter
-einer Partei mit der Angelegenheit bereits befasst war.
+
+§ 41 . ... )
 § 42. Ratsweibel
 Im Ratssaal stehen die Ratsweibel für Dienstleistungen zur Verfügung.
 
@@ -726,20 +718,7 @@ Nach dem Eintretensbeschluss kann der Rat ein Geschäft zur Überarbeitung an ei
 1
 Ist Eintreten beschlossen und das Geschäft nicht zurückgewiesen worden,
 wird die Vorlage im einzelnen durchberaten.
-________________
-1
-
-)
-
-bis
-
-§ 41 eingefügt am 27. Juni 1995; GS 93, 597
-
-11
-
-121.2
 2
-
 In der Detailberatung können auch einzelne Teile der Vorlage zur Überarbeitung zurückgewiesen werden.
 3
 Die Ratsmitglieder konzentrieren sich in der Detailberatung auf den
@@ -751,6 +730,18 @@ auf bestimmte Teile einer Vorlage zurückzukommen. Der Rückkommensantrag ist ku
 Diskussion.
 2
 Wird der Antrag angenommen, findet über den betreffenden Gegenstand nochmals eine Detailberatung statt.
+________________
+1
+
+)
+
+bis
+
+§ 41 aufgehoben am 7. November 2006.
+
+11
+
+121.2
 § 46. Volksabstimmung über Einzelpunkte
 1
 Nach Abschluss der Detailberatung und der Behandlung allfälliger Rückkommensanträge entscheidet der Rat über Anträge, welche verlangen,
@@ -788,9 +779,6 @@ a) geheime Beratung (§ 10);
 b) Feststellung der Präsenz (§ 40);
 c) Befolgung der Ausstandspflicht;
 d) Rückweisung (§§ 43f.);
-12
-
-121.2
 e) zweite Lesung;
 f) Schluss der Diskussion zu einem bestimmten Gegenstand (§ 55 Abs.2);
 g) Unterbrechung der Verhandlung;
@@ -804,7 +792,12 @@ c) Voten
 Erteilung des Wortes
 1
 Wer zu einem Gegenstand sprechen oder einen Antrag stellen will, meldet sich beim Präsidenten. Will sich der Präsident an den Beratungen beteiligen, überlässt er den Vorsitz dem Vizepräsidenten.
+
+12
+
+121.2
 2
+
 Niemand darf mehr als zweimal zum gleichen Gegenstand sprechen.
 Davon ausgenommen sind die Sprecher der Kommissionen, des Regierungsrates und der Fraktionen.
 3
@@ -841,6 +834,12 @@ Ein Ratsmitglied, das gegen dieses Reglement verstösst oder den parlamentarisch
 Jedes Mitglied kann den Antrag auf Ordnungsruf oder Wortentzug stellen. Über einen solchen Antrag entscheidet der Präsident.
 3
 Wird der Entscheid des Präsidenten vom Antragsteller oder vom Betroffenen bestritten, wird ohne weitere Diskussion darüber abgestimmt.
+§ 55. Schluss der Beratung
+1
+Der Präsident schliesst die Beratung, wenn die Diskussion erschöpft ist.
+2
+Über einen Ordnungsantrag auf Schluss der Diskussion wird sofort abgestimmt. Der Antrag bedarf der Zustimmung von 2/3 der anwesenden Mitglieder. Mitglieder, die sich vorher zu Wort gemeldet haben, erhalten
+noch das Wort.
 
 ________________
 1
@@ -852,13 +851,6 @@ Bezeichnung gemäss Beschluss vom 19. Juni 2002 Parlamentsreform.
 13
 
 121.2
-§ 55. Schluss der Beratung
-1
-Der Präsident schliesst die Beratung, wenn die Diskussion erschöpft ist.
-2
-Über einen Ordnungsantrag auf Schluss der Diskussion wird sofort abgestimmt. Der Antrag bedarf der Zustimmung von 2/3 der anwesenden Mitglieder. Mitglieder, die sich vorher zu Wort gemeldet haben, erhalten
-noch das Wort.
-
 3. Abstimmungen
 § 56. Einleitung des Verfahrens
 1
@@ -899,14 +891,14 @@ a) Es werden nie mehr als zwei Anträge einander gegenübergestellt; der
 obsiegende Antrag wird den weiteren gegenübergestellt.
 b) Die Anträge kommen in folgender Reihenfolge zur Abstimmung: Anträge der Ratsmitglieder, Anträge des Regierungsrates, Anträge der
 Kommissionsminderheit, Anträge der Kommissionsmehrheit.
-
-14
-
-121.2
 c) Ist kein Streichungsantrag eingereicht worden, kann jedes Ratsmitglied
 verlangen, dass über den letzten verbleibenden Antrag eine Hauptabstimmung durchgeführt wird.
 § 60. Teilbare Anträge
 Ist ein Abstimmungsgegenstand teilbar, kann jedes Ratsmitglied verlangen, dass getrennt abgestimmt wird.
+
+14
+
+121.2
 § 61. Stimmabgabe
 1
 Grundsätzlich wird offen abgestimmt. Der Präsident kann mitstimmen.
@@ -1657,7 +1649,8 @@ bis
 bis
 - 3. September 2003 am 1. Januar 2005 (§§ 30 und 31 am 1. Juli 2004);
 - 19. Juni 2002 am 3. Mai 2005;
-- 5. November 2003 am 1. August 2005.
+- 5. November 2003 am 1. August 2005;
+- 7. November 2006 am 2. März 2007.
 GS 81, 333.
 § 98 eingefügt am 3. September 2003 WoV.
 
