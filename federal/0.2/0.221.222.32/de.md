@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/189"
 title: "Budapester Übereinkommen vom 22. Juni 2001 über den Vertrag über die Güterbeförderung in der Binnenschifffahrt (CMNI)"
 short: "CMNI"
 lang: "de"
-version: "2005-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/189/20050401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-189-20050401-de-pdf-a.pdf"
+version: "2007-03-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/189/20070302/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-189-20070302-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 19. Dezember 20031
 Ratifikationsurkunde von der Schweiz hinterlegt am 13. Mai 2004
 Inkrafttreten für die Schweiz am 1. April 2005
 
-(Stand am 15. März 2005)
+(Stand am 2. März 2007)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Erwägung der Empfehlungen der Schlussakte der Konferenz für die Sicherheit
@@ -1108,8 +1108,7 @@ ihm beigetreten sind, beglaubigte Abschriften des Übereinkommens;
 
 f)
 
-unterrichtet alle Staaten, die dieses Übereinkommen unterzeichnet haben
-oder ihm beigetreten sind,
+unterrichtet alle Staaten, die dieses Übereinkommen unterzeichnet haben oder ihm beigetreten sind,
 
 Budapester Übereink. über den Vertrag über die Güterbeförderung
 in der Binnenschifffahrt (CMNI)
@@ -1146,43 +1145,58 @@ SR 0.120
 
 Obligationenrecht
 
-Geltungsbereich des Übereinkommens am 23. Februar 2005
+Geltungsbereich des Übereinkommens am 2. März 20073
 Vertragsstaaten
 
 Ratifikation
 
+Bulgarien
 Kroatien
 Luxemburg
+Niederlande
 Rumänien
 Schweiz*
-Ungarn
+Tschechische Republik
+Ungarn*
 
+19. März
 7. Dezember
 25. Mai
+20. Juni
 3. April
 13. Mai
+7. November
 7. Mai
 
 *
 
 In-Kraft-Treten
 
+2006
 2004
 2004
+2006
 2004
 2004
+2005
 2002
 
+1. August
 1. April
 1. April
+1. Oktober
 1. April
 1. April
+1. März
 1. April
 
+2006
 2005
 2005
+2006
 2005
 2005
+2006
 2005
 
 Erklärungen siehe hiernach.
@@ -1196,4 +1210,9 @@ Erklärung nach Artikel 31 Buchstabe a
 Die Schweiz wendet das Übereinkommen auch auf Beförderungen von Gütern auf
 dem Rhein zwischen der Schweizergrenze und Rheinfelden an.
 
+3
+
 22
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/189"
 title: "Convention de Budapest du 22 juin 2001 relative au contrat de transport de marchandises en navigation intérieure (CMNI)"
 short: "CMNI"
 lang: "fr"
-version: "2005-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/189/20050401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-189-20050401-fr-pdf-a.pdf"
+version: "2007-03-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/189/20070302/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-189-20070302-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 19 décembre 20031
 Instrument de ratification déposé par la Suisse le 13 mai 2004
 Entrée en vigueur pour la Suisse le 1er avril 2005
 
-(Etat le 15 mars 2005)
+(Etat le 2 mars 2007)
 
 Les Etats Contractants à la présente Convention,
 considérant les recommandations de l’Acte final de la Conférence sur la Sécurité et
@@ -937,8 +937,8 @@ comportement téméraire avec conscience qu’un tel dommage en résulterait pro
 entre deux Etats contractants au moment de l’entrée en vigueur de la présente Convention dans le deuxième Etat ayant fait la même déclaration. Si un Etat fait cette
 déclaration après que la Convention est entrée en vigueur pour lui, la réglementation
 relative à la responsabilité visée au par. 1 entre en vigueur le premier jour du mois
-suivant l’expiration d’un délai de trois mois à compter de la notification de la
-déclaration au dépositaire. La réglementation relative à la responsabilité est uniquement applicable aux contrats de transport signés après son entrée en vigueur.
+suivant l’expiration d’un délai de trois mois à compter de la notification de la déclaration au dépositaire. La réglementation relative à la responsabilité est uniquement
+applicable aux contrats de transport signés après son entrée en vigueur.
 (3) Une déclaration faite conformément au par. 1 peut être retirée à tout moment par
 une notification au dépositaire. En cas de retrait, la réglementation relative à la
 responsabilité visée au par. 1 cessera d’avoir effet au premier jour du mois suivant la
@@ -1042,9 +1042,8 @@ ans à compter du jour de l’entrée en vigueur d’une modification intervenue
 antérieurement, conformément au présent article.
 b)
 
-Un montant ne peut être augmenté au point de dépasser le montant correspondant aux limites maximales de responsabilité fixées par la présente Convention, majorées de 6 pour cent par an, calculés suivant le principe des
-intérêts composés à partir du jour de l’ouverture de la présente Convention à
-la signature.
+Un montant ne peut être augmenté au point de dépasser le montant correspondant aux limites maximales de responsabilité fixées par la présente Convention, majorées de 6 pour cent par an, calculés suivant le principe des intérêts composés à partir du jour de l’ouverture de la présente Convention à la
+signature.
 
 c)
 
@@ -1146,20 +1145,26 @@ textes en allemand, anglais, français, néerlandais et russe font également fo
 
 Droit des obligations
 
-Champ d’application de la Convention le 23 février 2005
+Champ d'application le 2 mars 20073
 Etats parties
 
 Ratification
 
+Bulgarie
 Croatie
-Hongrie
+Hongrie*
 Luxembourg
+Pays-Bas
+République tchèque
 Roumanie
 Suisse*
 
+19 mars
 7 décembre
 7 mai
 25 mai
+20 juin
+7 novembre
 3 avril
 13 mai
 
@@ -1167,25 +1172,37 @@ Suisse*
 
 Entrée en vigueur
 
+2006
 2004
 2002
 2004
+2006
+2005
 2004
 2004
 
+1er août
 1er avril
 1er avril
 1er avril
+1er octobre
+1er mars
 1er avril
 1er avril
 
+2006
 2005
 2005
 2005
+2006
+2006
 2005
 2005
 
-Déclarations, voir ci-après.
+Réserves et déclarations
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en allemand, français et italien pourront être obtenus à la Direction du
+droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 Déclarations
 Suisse
@@ -1196,4 +1213,9 @@ Déclaration relative à l’art. 31 let. a
 La Suisse applique également la Convention aux transports de marchandises sur le
 Rhin entre la frontière suisse et Rheinfelden.
 
+3
+
 22
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
