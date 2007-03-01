@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "121.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/75571/de"
+version: "2007-03-02"
+source: "https://www.lexfind.ch/tolv/75573/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15058"
 format: "pdf"
 ---
 
 121.1
 Kantonsratsgesetz
-Vom 24. September 1989 (Stand 1. August 2005)
+Vom 24. September 1989 (Stand 2. März 2007)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 69 der Kantonsverfassung vom 8. Juni 1986 nach
@@ -77,12 +77,11 @@ hat für Geschäfte, welche die Staatskanzlei betreffen, die gleichen Befugnisse
 bis 1
 
 § 6 . ) Obergerichtspräsident
+1
 Der Obergerichtspräsident vertritt im Kantonsrat den Voranschlag, die
 Rechnung und den Rechenschaftsbericht der Gerichte.
 2
 Er hat beratende Stimme und kann Anträge stellen.
-1
-
 § 7.
 Öffentlichkeit
 1
@@ -353,25 +352,25 @@ Form publiziert werden. )
 4
 
 § 27. ) 5. Ausstandspflicht
-Wer am Beratungsgegenstand ein unmittelbares persönliches Interesse
-hat, muss in den Ausstand treten.
+Ratsmitglieder treten in den Ausstand, wenn sie vom Geschäft individuell
+in eigener Sache betroffen sind.
 2
+In Beschwerdeverfahren treten Ratsmitglieder überdies in den Ausstand,
+wenn sie als Mitglied eines Organes oder Beauftragter einer Partei mit der
+Angelegenheit bereits befasst waren.
+3
 Muss ein Ratsmitglied in den Ausstand treten, kann es weder in der vorberatenden Kommission noch im Ratsplenum mitberaten oder mitentscheiden. Es muss den Saal vor der Behandlung des betreffenden Geschäfts
 verlassen.
-3
-Im Streitfall entscheidet der Kantonsrat bzw. die vorberatende Kommission unter Ausschluss der Betroffenen.
 4
-Bei Geschäften, die den ganzen Kanton, Kantonsteile, Gemeinden, andere öffentlich-rechtliche Organisationen oder eine allgemein umschriebene
-Mehrzahl von Personen betreffen, besteht keine Ausstandspflicht, ausgenommen in Beschwerde-, Besoldungs- und Entschädigungsangelegenheiten.
-5
-Das Geschäftsreglement regelt die Einzelheiten.
+Im Streitfall entscheidet der Kantonsrat bzw. die vorberatende Kommission unter Ausschluss der Betroffenen.
 1
 
 § 28. 6. Entschädigungen
 1
 Für die Teilnahme an den Sitzungen des Kantonsrates und seiner Organe
 erhalten die Ratsmitglieder ein Taggeld sowie Spesenvergütungen. Der
-Kantonsratspräsident, die Kommissionspräsidenten und die Fraktionspräsi5
+Kantonsratspräsident, die Kommissionspräsidenten
+und die Fraktionspräsi5
 denten erhalten eine Zulage. )
 2
 Ratsmitgliedern, die besondere Aufgaben erfüllen, kann die Ratsleitung
@@ -379,8 +378,7 @@ Ratsmitgliedern, die besondere Aufgaben erfüllen, kann die Ratsleitung
 eine Sonderentschädigung ausrichten. )
 3
 Ratsmitglieder, welchen wegen des Kantonsratsmandates regelmässige
-finanzielle Einbussen oder Aufwendungen erwachsen, erhalten eine angemessene Entschädigung.
-Die Ratsleitung entscheidet endgültig über
+finanzielle Einbussen oder Aufwendungen erwachsen, erhalten eine angemessene Entschädigung. Die Ratsleitung entscheidet endgültig über
 7
 entsprechende Anträge. )
 4
@@ -411,7 +409,7 @@ ________________
 Fassung vom 3. September 2003 WoV-Kommission.
 Fassung vom 3. September 2003 WoV-Kommission.
 § 26 Absatz 2 Fassung vom 21. Februar 2001 Informations- und Datenschutzgesetz.
-§ 27 Fassung vom 26. November 1995; GS 93. 708.
+§ 27 Fassung vom 7. November 2006.
 § 28 Absatz 1 Fassung vom 19. Juni 2002 Parlamentsreform.
 § 28 Absatz 2 Fassung vom 19. Juni 2002 Parlamentsreform.
 § 28 Absatz 3 Fassung vom 19. Juni 2002 Parlamentsreform.
@@ -1223,6 +1221,7 @@ Inkrafttreten der Änderungen vom:
 - 19. Juni 2002 am 3. Mai 2005;
 - 3. September 2003 am 1. Januar 2005;
 - 23. Juni 2004 am 1. August 2005;
-- 2. Februar 2005 am 1. Mai 2005.
+- 2. Februar 2005 am 1. Mai 2005;
+- 7. November 2006 am 2. März 2007.
 
 19
