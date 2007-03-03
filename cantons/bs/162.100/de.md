@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.100"
 title: "Personalgesetz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/15245/de"
+version: "2007-03-04"
+source: "https://www.lexfind.ch/tolv/15247/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3603"
 format: "pdf"
 ---
@@ -24,6 +24,11 @@ zwischen dem Kanton als Arbeitgeber und seinem Personal.
 2
 Es gilt für alle Mitarbeiterinnen und Mitarbeiter des Kantons, soweit
 nicht das Bundesrecht oder das kantonale Recht spezielle Bestimmungen vorsehen.
+3
+Der Regierungsrat kann § 16 Abs. 2 und die §§ 40–43 dieses Gesetzes
+für selbstständige öffentlich-rechtliche Anstalten des Kantons BaselStadt für anwendbar erklären, sofern diese ihr Personal gemäss diesem
+Gesetz angestellt haben und über keine Regelung zum Rechtsschutz
+der Mitarbeiterinnen und Mitarbeiter verfügen1).
 Mitglieder des Regierungsrates und Nebenämter
 § 2. Unter Vorbehalt abweichender Regelungen gelten die §§ 14 bis
 25 dieses Gesetzes sinngemäss auch für die Mitglieder des Regierungsrates sowie für die Inhaberinnen und Inhaber von Nebenämtern.
@@ -39,16 +44,20 @@ Aus-, Weiter- und Fortbildung sowie für Berufslehrgänge und Berufslehren, im R
 2
 Das Appellationsgericht kann für das Personal der Gerichte eigene
 Ausführungsbestimmungen erlassen.
-Subsidiäre Anwendung des Obligationenrechts
-§ 4. Soweit dieses Gesetz nichts anderes bestimmt, gelten für das Arbeitsverhältnis die Artikel 319–362 des schweizerischen Obligationenrechts als kantonales öffentliches Recht.
+
+1)
+
+§ 1 Abs. 3 beigefügt durch GRB vom 17. 1. 2007 (wirksam seit 4. 3. 2007; Ratschlag Nr. 06.1796.01).
 
 1
-1. 1. 2006 72
+1. 5. 2007 76
 
 162.100
 
 Staatspersonal: Dienstverhältnis
 
+Subsidiäre Anwendung des Obligationenrechts
+§ 4. Soweit dieses Gesetz nichts anderes bestimmt, gelten für das Arbeitsverhältnis die Artikel 319–362 des schweizerischen Obligationenrechts als kantonales öffentliches Recht.
 Personalpolitik
 § 5. Der Regierungsrat definiert die Grundsätze der Personalpolitik
 und schafft die notwendigen Voraussetzungen zu deren Verwirklichung.
@@ -75,16 +84,15 @@ personalrechtlicher Erlasse sowie Fragen des Personalwesens. Die Einzelheiten we
 3
 Die Mitarbeiterinnen und Mitarbeiter haben das Recht, Personalausschüsse einzusetzen. Zusammensetzung, Wahlberechtigung, Wählbarkeit sowie Einzelheiten des Wahlverfahrens werden auf dem Verordnungsweg geregelt.
 
-ii. die entstehung des arbeitsverhältnisses
-Ausschreibung
-§ 7. Offene Stellen sind in der Regel auszuschreiben.
-
 2
 
 Personalgesetz
 
 162.100
 
+ii. die entstehung des arbeitsverhältnisses
+Ausschreibung
+§ 7. Offene Stellen sind in der Regel auszuschreiben.
 Anstellungsvoraussetzungen
 § 8. Voraussetzung für eine Anstellung ist die fachliche und persönliche Eignung der Bewerberin und des Bewerbers.
 2
@@ -121,7 +129,7 @@ Woche gekündigt werden. Danach beträgt die Kündigungsfrist 30 Tage
 jeweils auf das Ende eines Monats.
 
 3
-1. 1. 2006 72
+1. 5. 2007 76
 
 162.100
 
@@ -200,7 +208,7 @@ Diese Verpflichtung bleibt auch nach Beendigung des Arbeitsverhältnisses besteh
 Keine Geheimhaltungspflicht besteht in Fällen, in denen die Gesetzgebung die Aussage- oder Publikationspflicht vorsieht.
 
 5
-1. 1. 2006 72
+1. 5. 2007 76
 
 162.100
 
@@ -284,7 +292,7 @@ g) Tod
 h) Ablauf der Amtsdauer oder vorzeitige Auflösung des Arbeitsverhältnisses während der Amtsperiode.
 
 7
-1. 1. 2006 72
+1. 5. 2007 76
 
 162.100
 
@@ -368,7 +376,7 @@ Erfolgt die vorzeitige Pensionierung im gegenseitigen Einvernehmen, so kann der 
 gegenüber der Pensionskasse eine Einmaleinlage zugunsten der versicherten Person leisten. Die Zuständigkeit liegt beim Regierungsrat.
 
 9
-1. 1. 2006 72
+1. 5. 2007 76
 
 162.100
 
@@ -414,7 +422,7 @@ Personalgesetz
 
 vii. rechtsmittel, instanzen und verfahren
 Allgemeine Vorschriften
-§ 40.1) Verfügungen gemäss den §§ 24 und 25 sowie betreffend Kündigung, fristlose Auflösung des Arbeitsverhältnisses und Abfindungen
+§ 40.2) Verfügungen gemäss den §§ 24 und 25 sowie betreffend Kündigung, fristlose Auflösung des Arbeitsverhältnisses und Abfindungen
 nach § 36 Abs. 1 können mittels Rekurs bei der Personalrekurskommission und deren Entscheid nach den §§ 42 und 43 beim Regierungsrat
 oder beim Verwaltungsgericht angefochten werden. Der Rekurs ist vor
 allen Rekursinstanzen jeweils innert 10 Tagen nach der Zustellung der
@@ -433,7 +441,7 @@ kostenlos, ausser bei Mutwilligkeit.
 5
 Unter Vorbehalt der Regelungen in diesem Gesetz finden die Bestimmungen des Organisationsgesetzes und des Verwaltungsrechtspflegegesetzes Anwendung.
 Personalrekurskommission
-§ 41.2) Der Regierungsrat wählt auf seine Amtszeit eine weisungsunabhängige, paritätisch aus Vertreterinnen und Vertretern der Arbeitgeber- sowie der Arbeitnehmerschaft bestehende Personalrekurskommission, deren Präsidentin oder Präsidenten sowie mindestens zwei
+§ 41.3) Der Regierungsrat wählt auf seine Amtszeit eine weisungsunabhängige, paritätisch aus Vertreterinnen und Vertretern der Arbeitgeber- sowie der Arbeitnehmerschaft bestehende Personalrekurskommission, deren Präsidentin oder Präsidenten sowie mindestens zwei
 weitere Mitglieder als Stellvertretung. Die Mitglieder des Präsidiums
 verfügen über eine juristische Ausbildung.
 2
@@ -441,9 +449,9 @@ Die Präsidentin oder der Präsident der Personalrekurskommission
 trifft ohne Verzug die erforderlichen Anordnungen für die Durchführung des Verfahrens und stellt den Rekurs der Behörde, welche die angefochtene Verfügung erlassen hat, zur Stellungnahme zu. Bei komplizierten Sachverhalten kann ein weiterer Schriftenwechsel angeordnet
 werden.
 
-1)
-
 2)
+
+3)
 
 § 40 Abs. 1 und 3 in der Fassung des GRB vom 18. 1. 2006 (wirksam seit 1. 1.
 2006, publiziert am 21. 1. 2006; Ratschlag Nr. 04.0683.01).
@@ -451,7 +459,7 @@ werden.
 denselben GRB; dadurch wurden die bisherigen Abs. 6 und 7 zu Abs. 8 und 9.
 
 11
-1. 1. 2006 72
+1. 5. 2007 76
 
 162.100
 
@@ -485,9 +493,9 @@ Abs. 2 ist die Personalrekurskommission untersuchende Behörde.
 Nach Abschluss der Untersuchung erstattet sie der vorgesetzten Behörde der beschwerdeführenden Person Bericht und empfiehlt allfällige Massnahmen. Im Untersuchungsverfahren haben sowohl die beschwerdeführende Person wie auch diejenige Person, gegen welche
 sich die Beschwerde richtet, Parteistellung.
 Regierungsrat
-§ 42.3) Entscheide der Personalrekurskommission betreffend Verfügungen gemäss den §§ 24 und 25 sowie Entscheide im Beschwerdeverfahren gemäss § 16 Abs. 1 und 2 können mittels Rekurs beim Regierungsrat angefochten werden. Dessen Entscheid ist endgültig. Vorbehalten bleiben Streitigkeiten im Sinne von Art. 6 Ziff. 1 EMRK.
+§ 42.4) Entscheide der Personalrekurskommission betreffend Verfügungen gemäss den §§ 24 und 25 sowie Entscheide im Beschwerdeverfahren gemäss § 16 Abs. 1 und 2 können mittels Rekurs beim Regierungsrat angefochten werden. Dessen Entscheid ist endgültig. Vorbehalten bleiben Streitigkeiten im Sinne von Art. 6 Ziff. 1 EMRK.
 
-3)
+4)
 
 § 42 in der Fassung des GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2006, publiziert
 am 21. 1. 2006; Ratschlag Nr. 04.0683.01).
@@ -499,7 +507,7 @@ Personalgesetz
 162.100
 
 Verwaltungsgericht
-§ 43.4) Das Verwaltungsgericht ist zuständig zur Beurteilung von Rekursen gegen Entscheide der Personalrekurskommission betreffend
+§ 43.5) Das Verwaltungsgericht ist zuständig zur Beurteilung von Rekursen gegen Entscheide der Personalrekurskommission betreffend
 Kündigung, fristlose Auflösung des Anstellungsverhältnisses und Abfindung.
 2
 Das Verwaltungsgericht entscheidet mit drei Mitgliedern in einem
@@ -510,7 +518,7 @@ Fall auf eine Verhandlung verzichten.
 
 viii. änderungsbestimmungen
 Aufhebung und Änderung bisherigen Rechts
-§ 44.5)
+§ 44.6)
 a) Das Gesetz betreffend die Dienstverhältnisse der Beamten und
 Angestellten des Kantons Basel-Stadt sowie betreffend die Haftbarkeit von Behörden und Staat (Beamtengesetz) vom 25. April
 1968 wird aufgehoben.
@@ -528,17 +536,17 @@ Die Mitarbeiterinnen und Mitarbeiter erhalten öffentlich-rechtliche
 Arbeitsverträge. Der Regierungsrat kann eine Übergangsfrist vorsehen.
 Wirksamkeit
 § 47. Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum.
-Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit.6)
+Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit.7)
 
 2
 
-4)
+5)
 
 § 43 Abs. 1 in der Fassung des GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2006, publiziert am 21. 1. 2006; Ratschlag Nr. 04.0683.01).
 § 44 lit. b–p enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen und Ergänzungen anderer Erlasse.
-6)
+7)
 Wirksam seit 1. 7. 2000.
-5)
+6)
 
 13
-1. 1. 2006 72
+1. 5. 2007 76
