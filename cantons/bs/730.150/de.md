@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.150"
 title: "Spezielle Bauvorschriften / Bebauungspläne"
 lang: "de"
-version: "2006-12-10"
-source: "https://www.lexfind.ch/tolv/16791/de"
+version: "2007-03-04"
+source: "https://www.lexfind.ch/tolv/16794/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3877"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ sowie Bau- und Strassenlinien im Plan einzutragen sind.
 
 I
 
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -119,15 +119,16 @@ Systematischen Gesetzessammlung
 
 III
 
-1. 1. 2007 75
-
-leere Seite
+1. 5. 2007 76
 
 Spezielle Bauvorschriften / Bebauungspläne: Inhaltsverzeichnis
 
 730.150
 
-Inhaltsverzeichnis (Originaltitel der Erlasse)
+leere
+Inhaltsverzeichnis
+Seite
+(Originaltitel der Erlasse)
 Nr.
 
 7
@@ -205,7 +206,7 @@ Hardstrasse und der Sevogelstrasse (rote Punkte im Zonenplan). Vom 13. August 19
 
 V
 
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -358,7 +359,7 @@ Seite
 
 VII
 
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -407,7 +408,6 @@ Vom 9. April 1964 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 für den Chrischonaweg und den Leimgrubenweg in Riehen sowie Festsetzung der Zoneneinteilung und Erlass
 spezieller Bauvorschriften für das Gebiet «Auf dem
 Rücken». Vom 21. Mai 1964 . . . . . . . . . . . . . . . . . . . . . . . .
-
 1)
 
 Titel in der Fassung des GRB vom 22. 10. 1987.
@@ -494,7 +494,7 @@ Seite
 
 IX
 
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -663,7 +663,7 @@ Titel gekürzt.
 
 XI
 
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -836,7 +836,7 @@ Schwarzpark. Vom 5. Juni 1996 . . . . . . . . . . . . . . . . . . . . . .
 134
 XIII
 
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -1012,9 +1012,25 @@ Vom 25. Oktober 2006 . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 XV
 
-1. 1. 2007 75
+1. 5. 2007 76
 
-leer
+730.150
+
+Hochbauten
+
+Nr.
+
+178
+
+XVI
+
+Seite
+
+GRB betreffend Festsetzung eines Bebauungsplans für
+die Liegenschaft Zwingerstrasse 25.
+Vom 17. Januar 2007 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+187
 
 Spezielle Bauvorschriften / Bebauungspläne: Alphabetisches Register Basel
 
@@ -1079,7 +1095,7 @@ Nr.
 
 XVII
 
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -1218,7 +1234,7 @@ Nr.
 
 XIX
 
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -1357,7 +1373,7 @@ Nr.
 
 XXI
 
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -1494,9 +1510,10 @@ Nr.
 
 Umbenennung «Kantonsspital» in «Universitätsspital» durch RRB vom 1. 6.
 2004 (wirksam seit 24. 6. 2004).
+
 XXIII
 
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -1647,7 +1664,7 @@ Nr.
 157
 XXV
 
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -1791,7 +1808,7 @@ Nr.
 Siehe Fussnote 5.
 XXVII
 
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -1941,7 +1958,7 @@ Nr.
 Siehe Fussnote 5.
 XXIX
 
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -2052,7 +2069,6 @@ Wallstrasse / Bollwerk-Promenade / Steinentorstrasse . . . . . . . .
 Warteck (ehemalige Brauerei) / Grenzacherstrasse / Burgweg /
 Alemannengasse / Fischerweg . . . . . . . . . . . . . . . . . . . . . . . . . .
 Wasserstrasse / Elsässerstrasse / Mülhauserstrasse / Mülhauserweglein . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
 10)
 
 730.150
@@ -2087,9 +2103,10 @@ Nr.
 81
 
 Siehe Fussnote 5.
+
 XXXI
 
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -2113,6 +2130,7 @@ Zürcherstrasse / Farnsburgerstrasse / St. Alban-Rheinweg / Nationalstrasse N2 (
 Breite-Zentrum (Areal) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Zürcherstrasse / Lehenmattstrasse / St. Alban-Teich / Sevogelstrasse / Hardstrasse / St. Alban-Ring / Gellert . . . . . . . . . . . .
 Zürcherstrasse (Sägeberg) / Weidengasse / St. Alban-Teich . . . .
+Zwingerstrasse 25 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 XXXII
 
@@ -2130,6 +2148,7 @@ Nr.
 132
 18
 68
+178
 
 Spezielle Bauvorschriften / Bebauungspläne: Alphabet. Register Bettingen
 
@@ -2203,7 +2222,7 @@ Wyhlenweg / Fünfeichenweg / Lenzenweg / Baiergasse (südlich)
 
 XXXIII
 
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -2318,7 +2337,7 @@ Nr.
 
 XXXV
 
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -2431,7 +2450,7 @@ Nr.
 
 XXXVII
 
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -2552,7 +2571,7 @@ Nr.
 
 XXXIX
 
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -2667,7 +2686,7 @@ Nr.
 
 XLI
 
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -2769,7 +2788,7 @@ Nr.
 
 XLIII
 
-1. 1. 2007 75
+1. 5. 2007 76
 
 Spezielle Bauvorschriften
 
@@ -7401,7 +7420,7 @@ SG 730.100.
 Wirksam seit 7. 6. 1998.
 
 139
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -7433,16 +7452,16 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
-1571)
+157
 Basel
 Messe Basel (Areal Messeturm), Messeplatz, Riehenring,
 Riehenstrasse, Rosentalstrasse, Mattenstrasse
 GRB vom 16. Dezember 1999
 Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gestützt auf § 8 des Hochbautengesetzes vom 11. Mai
-19392), beschliesst:
-1.3) Der Bebauungsplan Nr. 12623 in der Fassung des Hochbau- und
+19391), beschliesst:
+1.2) Der Bebauungsplan Nr. 12623 in der Fassung des Hochbau- und
 Planungsamtes vom 27. August 2001 wird innerhalb des bezeichneten Perimeters festgesetzt.
-2.4) Zum Überbauungsplan werden folgende speziellen Bauvorschriften erlassen:
+2.3) Zum Überbauungsplan werden folgende speziellen Bauvorschriften erlassen:
 2.1. Im Baubereich A darf ein Gebäude für das Service Center der
 Messe Basel, Büro- und Hotelnutzung mit 31 Vollgeschossen und
 einer maximalen Gebäudehöhe von 105 m (inkl. sämtlicher Dachaufbauten) erstellt werden.
@@ -7456,23 +7475,22 @@ erstellt werden. Ein Dachgeschoss ist nicht zulässig. Das Erdgeschoss ist für 
 2.7. Das zuständige Departement wird ermächtigt, Abweichungen von
 den Bauvorschriften zuzulassen, sofern dadurch das Gesamtkonzept der Bebauung nicht beeinträchtigt wird.
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum
-und wird nach Eintritt der Rechtskraft wirksam.5)
+und wird nach Eintritt der Rechtskraft wirksam.4)
+
 1)
 
-Gegen den Bebauungsplan Nr. 157 ist beim Verwaltungsgericht ein Beschwerdeverfahren hängig.
-2)
 SG 730.100.
-3)
 Ziff. 1 in der Fassung des GRB vom 8. 5. 2002 (wirksam seit 27. 6. 2002).
-4)
 Ziff. 2.4 und 2.5 in der Fassung des GRB vom 8. 5. 2002 (wirksam seit 27. 6.
 2002); Ziff. 2.6 eingefügt durch denselben GRB; dadurch wurde die bisherige
 Ziff. 2.6 zu Ziff. 2.7.
-5)
+4)
 Wirksam seit 3. 2. 2000.
+2)
+3)
 
 141
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -7538,7 +7556,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum
 und wird nach Eintritt der Rechtskraft wirksam.2)
 
 143
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -7613,7 +7631,7 @@ SG 730.100.
 GRB Nr. 146.
 
 145
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -7687,7 +7705,7 @@ und wird nach Eintritt der Rechtskraft wirksam.3)
 Wirksam seit 4. 3. 2001.
 
 147
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -7752,7 +7770,7 @@ Referendum.2)
 Wirksam seit 26. 11. 2001.
 
 149
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -7842,7 +7860,7 @@ Nahwärmeverbundes ein Gesamtenergiekonzept einzureichen.
 SG 730.100.
 
 151
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -7899,7 +7917,7 @@ SG 730.100.
 SG 780.100.
 
 153
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -7964,7 +7982,7 @@ der mindestens ihrer Tiefe entspricht.
 SG 730.100.
 
 155
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -8042,7 +8060,7 @@ des zuständigen Departements nicht gelöscht werden darf, im
 Grundbuch einzutragen.
 
 157
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -8101,7 +8119,7 @@ brückenartigen Rampen zu erschliessen. Die Rampen dürfen maximal die Breite de
 SG 730.150.
 
 159
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -8167,7 +8185,7 @@ SG 730.100.
 Wirksam seit 9. 9. 2004.
 
 161
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -8255,7 +8273,7 @@ Referendum und wird nach Eintritt der Rechtskraft wirksam.2)
 Wirksam seit 5. 12. 2004.
 
 163
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -8322,7 +8340,7 @@ Referendum und wird nach Eintritt der Rechtskraft wirksam.3)
 Wirksam seit 23. 1. 2005.
 
 165
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -8380,7 +8398,7 @@ und wird nach Eintritt der Rechtskraft wirksam.2)
 Wirksam seit 6. 3. 2005.
 
 167
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -8456,7 +8474,7 @@ SG 730.100.
 SG 780.100.
 
 169
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -8523,7 +8541,7 @@ und 10 m Gebäudehöhe unter Einhaltung der übrigen Vorschriften des
 BPG zulässig. Ebenso darf im Bereich J4 das Erdgeschoss des Baubereichs J1 mit maximal 5 m Gebäudehöhe vergrössert werden.
 
 171
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -8594,7 +8612,7 @@ Zwischen den Baufeldern E und F ist ein öffentlicher Durchgang
 vom Stadtterminal zum Stadtpark anzuordnen und durch eine Dienstbarkeit zu sichern, welche ohne Zustimmung der Baubewilligungsbehörde weder geändert noch aufgehoben werden darf.
 
 173
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -8668,7 +8686,7 @@ Hochbau» sind einzuhalten.
 dem dannzumal aktuellen Stand des Wissens, des technisch Machbaren
 und des wirtschaftlich Zumutbaren im Rahmen eines Zielvereinbarungsprozesses festgelegt.
 175
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -8722,7 +8740,7 @@ Angenommen in der Volksabstimmung vom 27. Februar 2005.
 Wirksam seit 28. 2. 2005.
 
 177
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -8775,7 +8793,7 @@ unterliegt dem fakultativen Referendum.2)
 Wirksam seit 26. 6. 2005.
 
 179
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -8836,7 +8854,7 @@ und wird nach Eintritt der Rechtskraft wirksam.3)
 Wirksam seit 25. 12. 2005.
 
 181
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -8917,7 +8935,7 @@ Angenommen in der Volksabstimmung vom 24. 9. 2006; wirksam seit 25. 9.
 2006.
 
 183
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -8975,7 +8993,7 @@ Dieser Beschluss ist mit Rechtsmittelbelehrung zu publizieren.2)
 Wirksam seit 4. 6. 2006.
 
 185
-1. 1. 2007 75
+1. 5. 2007 76
 
 730.150
 
@@ -9018,3 +9036,46 @@ SG 730.100.
 Wirksam seit 10. 12. 2006.
 
 186
+
+730.150
+
+Hochbauten
+
+178
+Basel
+Zwingerstrasse 25
+GRB vom 17. Januar 2007
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 97, 101
+und 106 des Bau- und Planungsgesetzes (BPG) vom 17. November
+19991), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr.
+06.1493.01 vom 19. September 2006 und nach dem mündlichen Antrag
+der Bau- und Raumplanungskommission vom 17. Januar 2007, beschliesst:
+I. Bebauungsplan
+1. Der Bebauungsplan Nr. 13'189 des Hochbau- und Planungsamts
+vom 3. Mai 2006 wird verbindlich erklärt.
+2. Zum Bebauungsplan werden folgende Vorschriften erlassen:
+2.1 Bestandteil des Überbauungsplans bilden namentlich die dargestellten Mantellinien der Baubereiche A, B, und C und D sowie
+die Höhenkoten und die folgenden Bruttogeschossflächen
+(BGF).
+2.2 In den Baubereichen A, B, C und D sind zwei Gebäude mit höchstens 8'500 m2 BGF für Wohnnutzungen zulässig, wovon maximal 2'200 m2 BGF für Dienstleistungsnutzungen.
+2.3 Die Baubereiche A und B bezeichnen die bestehenden Gebäudehüllen. Der Baubereich C dient der Erschliessung und als
+privater Aussenraum (Balkone). Der Baubereich D hat eine maximale Gebäudehöhe von 286,85 m ü.M. und muss extensiv begrünt werden.
+2.4 Die Dachaufbauten entlang der Zwingerstrasse dürfen, sofern
+sie den übrigen baurechtlichen Vorgaben entsprechen, den erforderlichen Lichteinfallswinkel überschreiten.
+2.5 Die Dicke der durchwurzelbaren Erdschicht muss im Bereich
+der Baumpflanzungen mindestens 1,0 m betragen.
+3. Das zuständige Departement kann ausnahmsweise Abweichungen
+vom Bebauungsplan und von seinen Bauvorschriften zulassen, sofern die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.
+II. Publikation
+Dieser Beschluss ist mit Rechtsmittelbelehrung zu publizieren. Er
+unterliegt dem Referendum und wird nach Eintritt der Rechtskraft
+wirksam.2)
+
+1)
+2)
+
+SG 730.100.
+Wirksam seit 4. 3. 2007.
+
+187
+1. 5. 2007 76
