@@ -4,8 +4,8 @@ sr: "0.232.111.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/141_138_145"
 title: "Arrangement de Madrid concernant la répression des indications de provenance fausses ou fallacieuses, révisé à Lisbonne le 31 octobre 1958"
 lang: "fr"
-version: "2003-12-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/141_138_145/20031203/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1963-141_138_145-20031203-fr-pdf-a.pdf"
+version: "2007-03-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/141_138_145/20070305/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1963-141_138_145-20070305-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 7 décembre 19611
 Instrument de ratification déposé par la Suisse le 25 juin 1962
 Entré en vigueur pour la Suisse le 1er juin 19632
 
-(Etat le 13 avril 2004)
+(Etat le 5 mars 2007)
 
 Art. 1
 (1) Tout produit portant une indication fausse ou fallacieuse par laquelle un des
@@ -47,7 +47,7 @@ de la partie lésée, soit d’office; la procédure suivra alors son cours ordi
 
 RO 1963 138; FF 1961 I 1280
 1
-Art. 1er ch. 2 de l’AF du 7 déc. 1961 (RO 1963 117)
+Art. 1 ch. 2 de l’AF du 7 déc. 1961 (RO 1963 117)
 2
 RO 1963 602
 
@@ -138,7 +138,7 @@ RS 0.232.111.11
 
 Propriété industrielle
 
-Champ d’application de l’arrangement le 3 décembre 2003
+Champ d'application le 5 mars 200711
 Etats parties
 
 Ratification
@@ -147,59 +147,40 @@ Déclaration de
 succession (S)
 
 Algérie
-24 mars
 Allemagne
-28 juillet
 Bulgarie
-29 avril
 Cuba
-24 juillet
 Egypte
-3 décembre
 Espagne
-8 mai
 France
-24 mars
-Départements européens,
-départements et territoires
-d'outre-mer
-22 mars
+Départements d'outre-mer,
+territoires d'outre-mer
 Hongrie
-29 décembre
+Iran
 Irlande
-17 avril
 Israël
-9 mai
 Italie
-15 août
 Japon
-18 juin
 Liechtenstein
-17 février
 Maroc
-21 février
 Moldova
-5 janvier
 Monaco
-2 septembre
+Monténégro
 République tchèque
-18 décembre
 Royaume-Uni
-6 septembre
 Saint-Marin
-26 mars
-Serbie-et-Monténégro
-18 février
+Serbie
 Slovaquie
-30 décembre
 Suède
-14 août
 Suisse
-25 juin
 
-4
-
-Entrée en vigueur
+24 mars
+28 juillet
+29 avril
+24 juillet
+3 décembre
+8 mai
+24 mars
 
 1972 A
 1961
@@ -225,8 +206,29 @@ Entrée en vigueur
 1973
 1963
 
+22 mars
+29 décembre
+18 mars
+17 avril
+9 mai
+15 août
+18 juin
+17 février
+21 février
+5 janvier
+2 septembre
+18 mai
+18 décembre
+6 septembre
+26 mars
+18 février
+30 décembre
+14 août
+25 juin
+
 1961
 1966 A
+2004 A
 1967 A
 1967 A
 1968 A
@@ -235,6 +237,7 @@ Entrée en vigueur
 1967 A
 2001 A
 1961
+2000 A
 1992 S
 1961
 1991 A
@@ -244,6 +247,7 @@ Entrée en vigueur
 1962
 
 23 mars
+18 juin
 9 juin
 2 juillet
 29 décembre
@@ -252,6 +256,7 @@ Entrée en vigueur
 15 mai
 5 avril
 1er juin
+3 juin
 1er janvier
 1er juin
 26 juin
@@ -261,6 +266,7 @@ Entrée en vigueur
 1er juin
 
 1967
+2004
 1967
 1967
 1968
@@ -269,6 +275,7 @@ Entrée en vigueur
 1967
 2001
 1963
+2006
 1993
 1963
 1991
@@ -276,3 +283,12 @@ Entrée en vigueur
 1993
 1969
 1963
+
+11
+
+4
+
+Entrée en vigueur
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
