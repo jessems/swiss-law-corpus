@@ -4,8 +4,8 @@ sr: "0.230"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/602_603_603"
 title: "Übereinkommen vom 14. Juli 1967 zur Errichtung der Weltorganisation für geistiges Eigentum"
 lang: "de"
-version: "2003-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/602_603_603/20030825/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-602_603_603-20030825-de-pdf-a.pdf"
+version: "2007-03-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/602_603_603/20070305/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-602_603_603-20070305-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. Dezember 19692
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Januar 1970
 In Kraft getreten für die Schweiz am 26. April 1970
 
-(Stand am 18. November 2003)
+(Stand am 5. März 2007)
 
 Die Vertragsparteien –
 in dem Wunsch, zu einem besseren Verständnis und einer besseren Zusammenarbeit
@@ -197,9 +197,7 @@ c)
 Die Kosten jeder Delegation werden von der Regierung getragen, die sie
 entsandt hat.
 
-2)
-
-Die Generalversammlung
+2) Die Generalversammlung
 i)
 
 ernennt den Generaldirektor auf Vorschlag des Koordinierungsausschusses;
@@ -309,11 +307,9 @@ c)
 
 Die Sitzungen finden am Sitz der Organisation statt.
 
-5) Die Mitgliedstaaten dieses Übereinkommens, die nicht Mitglied eines Verbandes sind, werden zu den Sitzungen der Generalversammlung als Beobachter zugelassen.
-6)
-
-Die Generalversammlung gibt sich eine Geschäftsordnung.
-
+5) Die Mitgliedstaaten dieses Übereinkommens, die nicht Mitglied eines Verbandes
+sind, werden zu den Sitzungen der Generalversammlung als Beobachter zugelassen.
+6) Die Generalversammlung gibt sich eine Geschäftsordnung.
 Art. 7
 
 Konferenz
@@ -346,9 +342,7 @@ c)
 Die Kosten jeder Delegation werden von der Regierung getragen, die sie
 entsandt hat.
 
-2)
-
-Die Konferenz
+2) Die Konferenz
 i)
 
 erörtert Fragen von allgemeinem Interesse auf dem Gebiet des geistigen
@@ -405,17 +399,15 @@ b)
 Die Konferenz tritt nach Einberufung durch den Generaldirektor zu einer
 ausserordentlichen Tagung zusammen, wenn die Mehrheit der Mitgliedstaaten es verlangt.
 
-5)
-
-Die Konferenz gibt sich eine Geschäftsordnung.
+5) Die Konferenz gibt sich eine Geschäftsordnung.
 
 11
 12
 
-Geänderte Fassung, in Kraft getreten am 1. Juni 1984 (AS 1984 823 1452).
-Geänderte Fassung, in Kraft getreten am 1. Juni 1984 (AS 1984 823 1452).
-
 6
+
+Geänderte Fassung, in Kraft getreten am 1. Juni 1984 (AS 1984 823 1452).
+Geänderte Fassung, in Kraft getreten am 1. Juni 1984 (AS 1984 823 1452).
 
 0.230
 
@@ -453,12 +445,10 @@ d)
 Die Kosten jeder Delegation werden von der Regierung getragen, die sie
 entsandt hat.
 
-2) Wünschen die anderen Verbände, die von der Organisation verwaltet werden,
-als solche im Koordinierungsausschuss vertreten zu sein, so sind ihre Vertreter aus
-dem Kreis der Mitgliedstaaten des Koordinierungsausschusses zu bestimmen.
-3)
-
-Der Koordinierungsausschuss
+2) Wünschen die anderen Verbände, die von der Organisation verwaltet werden, als
+solche im Koordinierungsausschuss vertreten zu sein, so sind ihre Vertreter aus dem
+Kreis der Mitgliedstaaten des Koordinierungsausschusses zu bestimmen.
+3) Der Koordinierungsausschuss
 i)
 
 äussert sich den Organen der Verbände, der Generalversammlung, der Konferenz und dem Generaldirektor gegenüber zu allen Verwaltungs- und
@@ -498,9 +488,10 @@ b)
 
 Der Koordinierungsausschuss tritt nach Einberufung durch den Generaldirektor zu einer ausserordentlichen Tagung zusammen, entweder auf Initiative des Generaldirektors oder wenn der Vorsitzende oder ein Viertel der Mitglieder des Koordinierungsausschusses es verlangt.
 
-5)
+5) a)
 
-a) Jeder Staat, gleichgültig ob er Mitglied eines oder beider in Absatz 1) Buchstabe a) bezeichneten Exekutivausschüsse ist, verfügt im Koordinierungsausschuss über eine Stimme.
+Jeder Staat, gleichgültig ob er Mitglied eines oder beider in Absatz 1) Buchstabe a) bezeichneten Exekutivausschüsse ist, verfügt im Koordinierungsausschuss über eine Stimme.
+
 b)
 
 Die Hälfte der Mitglieder des Koordinierungsausschusses bildet das Quorum.
@@ -526,23 +517,19 @@ worden ist, so gilt der Vorschlag nicht als angenommen.
 7) Jeder Mitgliedstaat der Organisation, der nicht Mitglied des Koordinierungsausschusses ist, kann bei den Sitzungen dieses Ausschusses durch Beobachter vertreten
 sein; diese sind berechtigt, an den Beratungen teilzunehmen, haben jedoch kein
 Stimmrecht.
-8)
+8) Der Koordinierungsausschuss gibt sich eine Geschäftsordnung.
 
 8
-
-Der Koordinierungsausschuss gibt sich eine Geschäftsordnung.
 
 0.230
 
 Weltorganisation
 
 Art. 9
-1)
 
 Internationales Büro
 
-Das Internationale Büro ist das Sekretariat der Organisation.
-
+1) Das Internationale Büro ist das Sekretariat der Organisation.
 2) Das Internationale Büro wird von dem Generaldirektor geleitet, der von zwei
 oder mehreren Stellvertretenden Generaldirektoren unterstützt wird.
 3) Der Generaldirektor wird für einen bestimmten Zeitabschnitt von nicht weniger
@@ -559,10 +546,11 @@ c)
 
 Er legt der Generalversammlung Rechenschaft ab und befolgt ihre Weisungen in den inneren und äusseren Angelegenheiten der Organisation.
 
-5) Der Generaldirektor bereitet die Entwürfe der Haushaltspläne und der Programme sowie periodische Tätigkeitsberichte vor. Er übermittelt sie den Regierungen der beteiligten Staaten sowie den zuständigen Organen der Verbände und der
-Organisation.
-6) Der Generaldirektor und die von ihm bestimmten Mitglieder des Personals
-nehmen ohne Stimmrecht an allen Sitzungen der Generalversammlung, der Konferenz, des Koordinierungsausschusses sowie aller anderen Ausschüsse oder Arbeitsgruppen teil. Der Generaldirektor oder ein von ihm bestimmtes Mitglied des Personals ist von Amts wegen Sekretär dieser Organe.
+5) Der Generaldirektor bereitet die Entwürfe der Haushaltspläne und der Programme sowie periodische Tätigkeitsberichte vor. Er übermittelt sie den Regierungen der
+beteiligten Staaten sowie den zuständigen Organen der Verbände und der Organisation.
+6) Der Generaldirektor und die von ihm bestimmten Mitglieder des Personals nehmen ohne Stimmrecht an allen Sitzungen der Generalversammlung, der Konferenz,
+des Koordinierungsausschusses sowie aller anderen Ausschüsse oder Arbeitsgruppen teil. Der Generaldirektor oder ein von ihm bestimmtes Mitglied des Personals ist
+von Amts wegen Sekretär dieser Organe.
 7) Der Generaldirektor ernennt das für die ordnungsgemässe Erfüllung der Aufgaben des Internationalen Büros erforderliche Personal. Er ernennt nach Billigung
 durch den Koordinierungsausschuss die Stellvertretenden Generaldirektoren. Die
 Anstellungsbedingungen werden durch das Personalstatut festgelegt, das vom Generaldirektor vorgeschlagen wird und der Billigung durch den Koordinierungsausschuss bedarf. Der entscheidende Gesichtspunkt bei der Auswahl des Personals und
@@ -582,16 +570,14 @@ beeinflussen.
 
 0.230
 Art. 10
-1)
 
 Geistiges Eigentum
 
 Sitz
 
-Die Organisation hat ihren Sitz in Genf.
-
-2) Die Verlegung des Sitzes kann nach den Bestimmungen des Artikels 6 Absatz
-3) Buchstaben d) und g) beschlossen werden.
+1) Die Organisation hat ihren Sitz in Genf.
+2) Die Verlegung des Sitzes kann nach den Bestimmungen des Artikels 6 Absatz 3)
+Buchstaben d) und g) beschlossen werden.
 Art. 11
 
 Finanzen
@@ -689,9 +675,7 @@ Umstände ist.
 6) Die Höhe der Gebühren und Beträge für Dienstleistungen des Internationalen
 Büros auf dem Gebiet der juristisch-technischen Hilfe wird vom Generaldirektor
 festgesetzt, der dem Koordinierungsausschuss darüber berichtet.
-7) Die Organisation kann mit Billigung des Koordinierungsausschusses alle
-Schenkungen, Vermächtnisse und Zuwendungen annehmen, die unmittelbar von
-Regierungen, öffentlichen oder privaten Einrichtungen, Vereinigungen oder Privatpersonen stammen.
+7) Die Organisation kann mit Billigung des Koordinierungsausschusses alle Schenkungen, Vermächtnisse und Zuwendungen annehmen, die unmittelbar von Regierungen, öffentlichen oder privaten Einrichtungen, Vereinigungen oder Privatpersonen stammen.
 8) a)
 
 Die Organisation hat einen Betriebsmittelfonds, der durch eine einmalige
@@ -834,10 +818,9 @@ nicht Mitglied eines der Verbände sind, so nehmen diese Staaten auch an der Abs
 sind. Die Änderungen werden mit einfacher Mehrheit der abgegebenen Stimmen
 beschlossen unter der Voraussetzung, dass die Konferenz nur über solche Änderungsvorschläge abstimmt, die vorher von der Versammlung des Pariser Verbandes
 und von der Versammlung des Berner Verbandes nach den Bestimmungen beschlossen worden sind, die diese Übereinkünfte für die Änderung ihrer Verwaltungsvorschriften vorsehen.
-3) Jede Änderung tritt einen Monat nach dem Zeitpunkt in Kraft, zu dem die
-schriftlichen Notifikationen der verfassungsmässig zustandegekommenen Annahme
-des Änderungsvorschlags von drei Vierteln der Mitgliedstaaten der Organisation, die
-im Zeitpunkt der Beschlussfassung der Konferenz über die Änderung nach Absatz 2)
+3) Jede Änderung tritt einen Monat nach dem Zeitpunkt in Kraft, zu dem die schriftlichen Notifikationen der verfassungsmässig zustandegekommenen Annahme des
+Änderungsvorschlags von drei Vierteln der Mitgliedstaaten der Organisation, die im
+Zeitpunkt der Beschlussfassung der Konferenz über die Änderung nach Absatz 2)
 stimmberechtigt waren, beim Generaldirektor eingegangen sind. Jede auf diese
 Weise angenommene Änderung bindet alle Staaten, die im Zeitpunkt des Inkrafttretens der Änderung Mitglied der Organisation sind oder später Mitglied werden;
 jedoch bindet eine Änderung, die die finanziellen Verpflichtungen der Mitgliedstaaten erweitert, nur die Staaten, die die Annahme dieser Änderung notifiziert haben.
@@ -891,7 +874,8 @@ der Mitgliedstaaten des Pariser Verbandes und des Berner Verbandes sowie der
 Regierung jedes anderen Staates, wenn er diesem Übereinkommen beitritt, und der
 Regierung jedes anderen Staates, die es verlangt. Die Abschriften des unterzeichneten Textes des Übereinkommens, die den Regierungen übermittelt werden, werden
 von der schwedischen Regierung beglaubigt.
-4) Der Generaldirektor lässt dieses Übereinkommen beim Sekretariat der Vereinten Nationen registrieren.
+4) Der Generaldirektor lässt dieses Übereinkommen beim Sekretariat der Vereinten
+Nationen registrieren.
 Art. 21
 
 Übergangsbestimmungen
@@ -959,7 +943,7 @@ Geschehen zu Stockholm am 14. Juli 1967.
 
 Weltorganisation
 
-Geltungsbereich des Übereinkommens am 25. August 2003
+Geltungsbereich am 5. März 200716
 Vertragsstaaten
 
 Ratifikation
@@ -969,6 +953,7 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
+Afghanistan
 Ägypten
 Albanien
 Algerien
@@ -1001,15 +986,13 @@ Burundi
 Chile
 China
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Deutschland
 Dominica
 Dominikanische Republik
-Dschibuti
-Ekuador
-El Salvador
 
+13. September
 21. Januar
 31. März
 16. Januar
@@ -1047,12 +1030,12 @@ El Salvador
 19. Juni
 26. Juni
 27. März
-13. Februar
-22. Februar
-18. Juni
 
-In-Kraft-Treten
+16
 
+Inkrafttreten
+
+2005 B
 1975 B
 1992 B
 1975
@@ -1090,10 +1073,8 @@ In-Kraft-Treten
 1970
 1998 B
 2000 B
-2002 B
-1988
-1979 B
 
+13. Dezember
 21. April
 30. Juni
 16. April
@@ -1131,10 +1112,8 @@ In-Kraft-Treten
 19. September
 26. September
 27. Juni
-13. Mai
-22. Mai
-18. September
 
+2005
 1975
 1992
 1975
@@ -1172,9 +1151,10 @@ In-Kraft-Treten
 1970
 1998
 2000
-2002
-1988
-1979
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
 17
 
 0.230
@@ -1190,6 +1170,9 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
+Dschibuti
+Ecuador
+El Salvador
 Eritrea
 Estland
 Fidschi
@@ -1218,7 +1201,7 @@ Israel
 Italien
 Jamaika
 Japan
-Jemen
+Jemena
 Jordanien
 Kambodscha
 Kamerun
@@ -1229,10 +1212,10 @@ Katar
 Kenia
 Kirgisistan
 Kolumbien
-Kongo (Brazzaville)
-Kongo (Kinshasa)
-Korea (Nord-)
 
+13. Februar
+22. Februar
+18. Juni
 20. November
 5. November
 11. Dezember
@@ -1262,6 +1245,9 @@ Korea (Nord-)
 25. September
 20. Januar
 
+2002 B
+1988
+1979 B
 1996 B
 1993 B
 1971 B
@@ -1301,9 +1287,6 @@ Korea (Nord-)
 5. Juli
 14. Februar
 4. Februar
-2. September
-28. Oktober
-17. Mai
 
 1972 B
 1995 B
@@ -1315,14 +1298,14 @@ Korea (Nord-)
 1971
 1994 N
 1980 B
-1975 B
-1974
-1974 B
 
 18
 
-In-Kraft-Treten
+Inkrafttreten
 
+13. Mai
+22. Mai
+18. September
 20. Februar
 5. Februar
 11. März
@@ -1362,10 +1345,10 @@ In-Kraft-Treten
 5. Oktober
 25. Dezember
 4. Mai
-2. Dezember
-28. Januar
-17. August
 
+2002
+1988
+1979
 1997
 1994
 1972
@@ -1405,9 +1388,6 @@ In-Kraft-Treten
 1971
 1991
 1980
-1975
-1975
-1974
 
 0.230
 
@@ -1422,6 +1402,10 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
+Komoren
+Kongo (Brazzaville)
+Kongo (Kinshasa)
+Korea (Nord-)
 Korea (Süd-)
 Kroatien
 Kuba
@@ -1438,6 +1422,7 @@ Luxemburg
 Madagaskar
 Malawi
 Malaysia
+Malediven
 Mali
 Malta
 Marokko
@@ -1448,23 +1433,21 @@ Mexiko
 Moldau
 Monaco
 Mongolei
+Montenegro
 Mosambik
 Myanmar
 Namibia
 Nepal
-Neuseeland
+Neuseeland*
 Cook-Inseln
 Niue
 Tokelau
 Nicaragua
-Niederlande
-Aruba
-Niederländische Antillen
-Niger
-Nigeria
-Norwegen
-Oman
 
+3. Januar
+2. September
+28. Oktober
+17. Mai
 1. Dezember
 28. Juli
 27. Dezember
@@ -1481,6 +1464,7 @@ Oman
 22. September
 11. März
 1. Oktober
+12. Februar
 14. Mai
 7. September
 27. April
@@ -1491,6 +1475,7 @@ Oman
 3. Juni
 3. Dezember
 28. November
+14. Juni
 23. September
 15. Februar
 23. September
@@ -1500,16 +1485,13 @@ Oman
 14. März
 14. März
 5. Februar
-9. Oktober
-13. Dezember
-9. Oktober
-18. Februar
-9. Januar
-8. März
-19. November
 
-In-Kraft-Treten
+Inkrafttreten
 
+2005 B
+1975 B
+1974
+1974 B
 1978 B
 1992 N
 1974 B
@@ -1526,6 +1508,7 @@ In-Kraft-Treten
 1989
 1970 B
 1988 B
+2004 B
 1982 B
 1977 B
 1971
@@ -1536,6 +1519,7 @@ In-Kraft-Treten
 1993 N
 1974
 1978 B
+2001 N
 1996 B
 2001 B
 1991 B
@@ -1545,14 +1529,11 @@ In-Kraft-Treten
 1984
 1984
 1985 B
-1974
-1985
-1974 B
-1975
-1995 B
-1974
-1996 B
 
+3. April
+2. Dezember
+28. Januar
+17. August
 1. März
 8. Oktober
 27. März
@@ -1569,6 +1550,7 @@ In-Kraft-Treten
 22. Dezember
 11. Juni
 1. Januar
+12. Mai
 14. August
 7. Dezember
 27. Juli
@@ -1579,6 +1561,7 @@ In-Kraft-Treten
 25. Dezember
 3. März
 28. Februar
+3. Juni
 23. Dezember
 15. Mai
 23. Dezember
@@ -1588,14 +1571,11 @@ In-Kraft-Treten
 20. Juni
 20. Juni
 5. Mai
-9. Januar
-1. Januar
-9. Januar
-18. Mai
-9. April
-8. Juni
-19. Februar
 
+2005
+1975
+1975
+1974
 1979
 1991
 1975
@@ -1612,6 +1592,7 @@ In-Kraft-Treten
 1989
 1970
 1989
+2004
 1982
 1977
 1971
@@ -1622,6 +1603,7 @@ In-Kraft-Treten
 1991
 1975
 1979
+2006
 1996
 2001
 1991
@@ -1631,13 +1613,7 @@ In-Kraft-Treten
 1984
 1984
 1985
-1975
-1986
-1975
-1975
-1995
-1974
-1997
+
 19
 
 0.230
@@ -1653,6 +1629,20 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
+Niederlande*
+9. Oktober
+Aruba
+13. Dezember
+Niederländische Antillen
+9. Oktober
+Niger
+18. Februar
+Nigeria
+9. Januar
+Norwegen
+8. März
+Oman
+19. November
 Österreich
 11. Mai
 Pakistan
@@ -1698,7 +1688,7 @@ Schweiz
 26. Januar
 Senegal
 19. September
-Serbien und Montenegro
+Serbien
 14. Juni
 Seychellen
 16. Dezember
@@ -1722,24 +1712,17 @@ Südafrika
 23. Dezember
 Sudan
 15. November
-Suriname
-16. November
-Swasiland
-18. Mai
-Tadschikistan
-14. Februar
-Tansania
-30. September
-Thailand
-25. September
-Togo
-28. Januar
-Tonga
-14. März
 20
 
-In-Kraft-Treten
+Inkrafttreten
 
+1974
+1985
+1974 B
+1975
+1995 B
+1974
+1996 B
 1973
 1976 B
 1983 B
@@ -1775,14 +1758,14 @@ In-Kraft-Treten
 1978 B
 1974
 1973 B
-1976 N
-1988 B
-1994 N
-1983 B
-1989 B
-1975 B
-2001 B
 
+9. Januar
+1. Januar
+9. Januar
+18. Mai
+9. April
+8. Juni
+19. Februar
 11. August
 6. Januar
 17. September
@@ -1818,14 +1801,14 @@ In-Kraft-Treten
 20. September
 23. März
 15. Februar
-25. November
-18. August
-25. Dezember
-30. Dezember
-25. Dezember
-28. April
-14. Juni
 
+1975
+1986
+1975
+1975
+1995
+1974
+1997
 1973
 1977
 1983
@@ -1861,13 +1844,6 @@ In-Kraft-Treten
 1978
 1975
 1974
-1975
-1988
-1991
-1983
-1989
-1975
-2001
 
 0.230
 
@@ -1882,8 +1858,46 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Suriname
+16. November
+1976 N
+25. November
+1975
+Swasiland
+18. Mai
+1988 B
+18. August
+1988
+Syrien
+18. August
+2004 B
+18. November
+2004
+Tadschikistan
+14. Februar
+1994 N
+25. Dezember
+1991
+Tansania
+30. September 1983 B
+30. Dezember
+1983
+Thailand
+25. September 1989 B
+25. Dezember
+1989
+Togo
+28. Januar
+1975 B
+28. April
+1975
+Tonga
+14. März
+2001 B
+14. Juni
+2001
 Trinidad und Tobago
 16. Mai
 1988 B
@@ -1968,6 +1982,17 @@ Zypern
 1984 B
 26. Oktober
 1984
+*
+
+a
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internet-Seite der Weltorganisation für geistiges
+Eigentum : http://www.wipo.int/treaties/fr eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Jemen (Sanaa) ist am 29. Dez. 1978 und Jemen (Aden) am 27. Sept. 1989 dem Übereink.
+beigetreten. Diese beiden Staaten haben sich am 22. Mai 1990 in einem einzigen Staat
+"Jemen" vereint.
 
 21
 
