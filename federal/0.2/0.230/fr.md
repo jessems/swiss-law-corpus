@@ -4,8 +4,8 @@ sr: "0.230"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/602_603_603"
 title: "Convention du 14 juillet 1967 instituant l'Organisation Mondiale de la Propriété Intellectuelle"
 lang: "fr"
-version: "2003-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/602_603_603/20030825/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-602_603_603-20030825-fr-pdf-a.pdf"
+version: "2007-03-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/602_603_603/20070305/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-602_603_603-20070305-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 2 décembre 19691
 Instrument de ratification déposé par la Suisse le 26 janvier 1970
 Entrée en vigueur pour la Suisse le 26 avril 1970
 
-(Etat le 18 novembre 2003)
+(Etat le 5 mars 2007)
 
 Les Parties contractantes,
 Animées du désir de contribuer à une meilleure compréhension et collaboration entre les Etats, pour leur profit mutuel et sur la base du respect de leur souveraineté et
@@ -150,7 +150,8 @@ Membres
 
 1) Peut devenir membre de l’Organisation tout Etat qui est membre de l’une des
 Unions telles qu’elles sont définies à l’article 2.vii).
-2) Peut également devenir membre de l’Organisation tout Etat qui n’est pas membre de l’une des Unions, à la condition:
+2) Peut également devenir membre de l’Organisation tout Etat qui n’est pas membre
+de l’une des Unions, à la condition:
 i)
 
 qu’il soit membre de l’Organisation des Nations Unies, de l’une des Institutions spécialisées qui sont reliées à l’Organisation des Nations Unies ou de
@@ -180,9 +181,7 @@ c)
 Les dépenses de chaque délégation sont supportées par le Gouvernement qui
 l’a désignée.
 
-2)
-
-L’Assemblée générale:
+2) L’Assemblée générale:
 i)
 
 6
@@ -300,10 +299,7 @@ Les réunions se tiennent au siège de l’Organisation.
 
 5) Les Etats parties à la présente Convention qui ne sont pas membres de l’une des
 Unions sont admis aux réunions de l’Assemblée générale en qualité d’observateurs.
-6)
-
-L’Assemblée générale établit son règlement intérieur.
-
+6) L’Assemblée générale établit son règlement intérieur.
 Art. 7
 
 Conférence.
@@ -323,9 +319,7 @@ c)
 Les dépenses de chaque délégation sont supportées par le Gouvernement qui
 l’a désignée.
 
-2)
-
-La Conférence:
+2) La Conférence:
 i)
 
 discute des questions d’intérêt général dans le domaine de la propriété intellectuelle et peut adopter des recommandations relativement à ces questions,
@@ -397,10 +391,7 @@ b)
 
 La Conférence se réunit en session extraordinaire sur convocation du Directeur général à la demande de la majorité des Etats membres.
 
-5)
-
-La Conférence établit son règlement intérieur.
-
+5) La Conférence établit son règlement intérieur.
 Art. 8
 
 Comité de coordination
@@ -440,12 +431,10 @@ d)
 Les dépenses de chaque délégation sont supportées par le Gouvernement qui
 l’a désignée.
 
-2) Si les autres Unions administrées par l’Organisation désirent être représentées
-en tant que telles au sein du Comité de coordination, leurs représentants doivent être
+2) Si les autres Unions administrées par l’Organisation désirent être représentées en
+tant que telles au sein du Comité de coordination, leurs représentants doivent être
 désignés parmi les Etats membres du Comité de coordination.
-3)
-
-Le Comité de coordination:
+3) Le Comité de coordination:
 i)
 
 donne des avis aux organes des Unions, à l’Assemblée générale, à la Conférence et au Directeur général sur toutes les questions administratives et financières et sur toutes autres questions d’intérêt commun soit à deux ou plusieurs Unions, soit à une ou plusieurs Unions et à l’Organisation, et
@@ -525,19 +514,13 @@ chacune de ces listes, la proposition ne serait pas considérée comme adoptée.
 
 7) Tout Etat membre de l’Organisation qui n’est pas membre du Comité de coordination peut être représenté aux réunions de ce Comité par des observateurs, avec le
 droit de participer aux délibérations, mais sans droit de vote.
-8)
-
-Le Comité de coordination établit son règlement intérieur.
-
+8) Le Comité de coordination établit son règlement intérieur.
 Art. 9
-1)
 
 Bureau international
 
-Le Bureau international constitue le secrétariat de l’Organisation.
-
-2) Le Bureau international est dirigé par le Directeur général assisté de deux ou
-plusieurs Vice-directeurs généraux.
+1) Le Bureau international constitue le secrétariat de l’Organisation.
+2) Le Bureau international est dirigé par le Directeur général assisté de deux ou plusieurs Vice-directeurs généraux.
 3) Le Directeur général est nommé pour une période déterminée, qui ne peut être
 inférieure à six ans. Sa nomination peut être renouvelée pour des périodes déterminées. La durée de la première période et celle des périodes suivantes éventuelles,
 ainsi que toutes autres conditions de sa nomination, sont fixées par l’Assemblée générale.
@@ -554,9 +537,8 @@ c)
 Il rend compte à l’Assemblée générale et se conforme à ses directives en ce
 qui concerne les affaires intérieures et extérieures de l’Organisation.
 
-5) Le Directeur général prépare les projets de budget et de programme, ainsi que
-les rapports périodiques d’activité. Il les transmet aux Gouvernements des Etats
-intéressés, ainsi qu’aux organes compétents des Unions et de l’Organisation.
+5) Le Directeur général prépare les projets de budget et de programme, ainsi que les
+rapports périodiques d’activité. Il les transmet aux Gouvernements des Etats intéressés, ainsi qu’aux organes compétents des Unions et de l’Organisation.
 6) Le Directeur général et tout membre du personnel désigné par lui prennent part,
 sans droit de vote, à toutes les réunions de l’Assemblée générale, de la Conférence,
 du Comité de coordination, ainsi que de tout autre comité ou groupe de travail. Le
@@ -575,24 +557,17 @@ Comité de coordination. Les conditions d’emploi sont fixées par le Statut du
 raison de leur efficience, de leur compétence et de leur intégrité doit être la considération dominante dans le recrutement et la détermination des conditions d’emploi
 des membres du personnel. Il sera dûment tenu compte de l’importance d’assurer ce
 recrutement sur une base géographique aussi large que possible.
-8) Les fonctions du Directeur général et des membres du personnel sont de caractère strictement international. Dans l’exercice de leurs fonctions, ceux-ci ne doivent
-solliciter ou recevoir d’instructions d’aucun Gouvernement ou d’aucune autorité
-étrangère à l’Organisation. Ils doivent s’abstenir de tout acte de nature à compromettre leur situation de fonctionnaires internationaux. Chaque Etat membre s’engage à
-respecter le caractère exclusivement international des fonctions du Directeur général
-et des membres du personnel et à ne pas chercher à influencer ceux-ci dans
-l’exécution de leurs fonctions.
+8) Les fonctions du Directeur général et des membres du personnel sont de caractère
+strictement international. Dans l’exercice de leurs fonctions, ceux-ci ne doivent solliciter ou recevoir d’instructions d’aucun Gouvernement ou d’aucune autorité étrangère à l’Organisation. Ils doivent s’abstenir de tout acte de nature à compromettre
+leur situation de fonctionnaires internationaux. Chaque Etat membre s’engage à respecter le caractère exclusivement international des fonctions du Directeur général et
+des membres du personnel et à ne pas chercher à influencer ceux-ci dans l’exécution
+de leurs fonctions.
 Art. 10
 
 Siège
 
-1)
-
-Le siège de l’Organisation est fixé à Genève.
-
-2)
-
-Son transfert peut être décidé dans les conditions prévues à l’article 6.3) d) et g).
-
+1) Le siège de l’Organisation est fixé à Genève.
+2) Son transfert peut être décidé dans les conditions prévues à l’article 6.3) d) et g).
 Art. 11
 
 Finances
@@ -676,13 +651,10 @@ e)
 
 Dans le cas où le budget n’est pas adopté avant le début d’un nouvel exercice, le budget de l’année précédente est reconduit selon les modalités prévues par le règlement financier.
 
-5) Tout Etat partie à la présente Convention qui n’est membre d’aucune des
-Unions et qui est en retard dans le paiement de ses contributions compte tenu des
-dispositions du présent article, de même que tout Etat partie à la présente Convention qui est membre de l’une des Unions et qui est en retard dans le paiement de ses
-contributions au titre de cette Union, ne peut exercer son droit de vote dans aucun
-des organes de l’Organisation dont il est membre, si le montant de son arriéré est
-égal ou supérieur à celui des contributions dont il est redevable pour les deux années
-complètes écoulées. Cependant, un tel Etat peut être autorisé à conserver l’exercice
+5) Tout Etat partie à la présente Convention qui n’est membre d’aucune des Unions
+et qui est en retard dans le paiement de ses contributions compte tenu des dispositions du présent article, de même que tout Etat partie à la présente Convention qui
+est membre de l’une des Unions et qui est en retard dans le paiement de ses contributions au titre de cette Union, ne peut exercer son droit de vote dans aucun des organes de l’Organisation dont il est membre, si le montant de son arriéré est égal ou
+supérieur à celui des contributions dont il est redevable pour les deux années complètes écoulées. Cependant, un tel Etat peut être autorisé à conserver l’exercice de
 
 10
 
@@ -690,11 +662,12 @@ Organisation mondiale
 
 0.230
 
-de son droit de vote au sein dudit organe aussi longtemps que ce dernier estime que
-le retard résulte de circonstances exceptionnelles et inévitables.
+son droit de vote au sein dudit organe aussi longtemps que ce dernier estime que le
+retard résulte de circonstances exceptionnelles et inévitables.
 6) Le montant des taxes et sommes dues pour des services rendus par le Bureau international dans le domaine de l’assistance technico-juridique est fixé par le Directeur général, qui fait rapport au Comité de coordination.
-7) L’Organisation peut, avec l’approbation du Comité de coordination, recevoir
-tous dons, legs et subventions provenant directement de gouvernements, d’institutions publiques ou privées, d’associations ou de particuliers.
+7) L’Organisation peut, avec l’approbation du Comité de coordination, recevoir tous
+dons, legs et subventions provenant directement de gouvernements, d’institutions
+publiques ou privées, d’associations ou de particuliers.
 8) a)
 
 L’Organisation possède un fonds de roulement constitué par un versement
@@ -730,9 +703,9 @@ Art. 12
 
 Capacité juridique; privilèges et immunités
 
-1) L’Organisation jouit, sur le territoire de chaque Etat membre, conformément
-aux lois de cet Etat, de la capacité juridique nécessaire pour atteindre son but et
-exercer ses fonctions.
+1) L’Organisation jouit, sur le territoire de chaque Etat membre, conformément aux
+lois de cet Etat, de la capacité juridique nécessaire pour atteindre son but et exercer
+ses fonctions.
 2) L’Organisation conclut un accord de siège avec la Confédération suisse et avec
 tout autre Etat où le siège pourrait être fixé par la suite.
 
@@ -744,8 +717,7 @@ Propriété intellectuelle
 
 3) L’Organisation peut conclure des accords bilatéraux ou multilatéraux avec les
 autres Etats membres pour s’assurer, ainsi qu’à ses fonctionnaires et aux représentants de tous les Etats membres, la jouissance des privilèges et immunités nécessaires pour atteindre son but et exercer ses fonctions.
-4) Le Directeur général peut négocier, et après approbation du Comité de coordination, conclut et signe au nom de l’Organisation les accords visés aux alinéas 2) et
-3).
+4) Le Directeur général peut négocier, et après approbation du Comité de coordination, conclut et signe au nom de l’Organisation les accords visés aux alinéas 2) et 3).
 Art. 13
 
 Relations avec d’autres organisations
@@ -801,12 +773,12 @@ Art. 15
 
 Entrée en vigueur de la Convention
 
-1) La présente Convention entre en vigueur trois mois après que dix Etats membres de l’Union de Paris et sept Etats membres de l’Union de Berne ont accompli
-l’un des actes prévus à l’article 14.1), étant entendu que tout Etat membre des deux
-Unions est compté dans les deux groupes. A cette date, la présente Convention entre
-également en vigueur à l’égard des Etats qui, n’étant membres d’aucune des deux
-Unions, ont accompli, trois mois ou plus avant ladite date, l’un des actes prévus à
-l’article 14.1).
+1) La présente Convention entre en vigueur trois mois après que dix Etats membres
+de l’Union de Paris et sept Etats membres de l’Union de Berne ont accompli l’un des
+actes prévus à l’article 14.1), étant entendu que tout Etat membre des deux Unions
+est compté dans les deux groupes. A cette date, la présente Convention entre également en vigueur à l’égard des Etats qui, n’étant membres d’aucune des deux Unions,
+ont accompli, trois mois ou plus avant ladite date, l’un des actes prévus à l’article
+14.1).
 2) A l’égard de tout autre Etat, la présente Convention entre en vigueur trois mois
 après la date à laquelle cet Etat a accompli l’un des actes prévus à l’article 14.1).
 Art. 16
@@ -821,15 +793,13 @@ Modifications
 1) Des propositions de modification à la présente Convention peuvent être présentées par tout Etat membre, par le Comité de coordination ou par le Directeur général.
 Ces propositions sont communiquées par ce dernier aux Etats membres six mois au
 moins avant d’être soumises à l’examen de la Conférence.
-2) Toute modification est adoptée par la Conférence. S’il s’agit de modifications
-de nature à affecter les droits et obligations des Etats parties à la présente Convention qui ne sont membres d’aucune des Unions, ces Etats participent également au
-scrutin. Les Etats parties à la présente Convention qui sont membres de l’une au
-moins des Unions sont seuls habilités à voter sur toutes propositions relatives à
-d’autres modifications. Les modifications sont adoptées à la majorité simple des
-votes exprimés, étant entendu que la Conférence ne vote que sur les propositions de
-modification adoptées au préalable par l’Assemblée de l’Union de Paris et
-l’Assemblée de l’Union de Berne selon les règles applicables dans chacune d’elles à
-la modification des dispositions administratives de leurs Conventions respectives.
+2) Toute modification est adoptée par la Conférence. S’il s’agit de modifications de
+nature à affecter les droits et obligations des Etats parties à la présente Convention
+qui ne sont membres d’aucune des Unions, ces Etats participent également au scrutin. Les Etats parties à la présente Convention qui sont membres de l’une au moins
+des Unions sont seuls habilités à voter sur toutes propositions relatives à d’autres
+modifications. Les modifications sont adoptées à la majorité simple des votes exprimés, étant entendu que la Conférence ne vote que sur les propositions de modification adoptées au préalable par l’Assemblée de l’Union de Paris et l’Assemblée de
+l’Union de Berne selon les règles applicables dans chacune d’elles à la modification
+des dispositions administratives de leurs Conventions respectives.
 3) Toute modification entre en vigueur un mois après la réception par le Directeur
 général des notifications écrites d’acceptation, effectuée en conformité avec leurs
 règles constitutionnelles respectives, de la part des trois quarts des Etats qui étaient
@@ -848,8 +818,10 @@ Propriété intellectuelle
 
 Dénonciation
 
-1) Tout Etat membre peut dénoncer la présente Convention par notification adressée au Directeur général.
-2) La dénonciation prend effet six mois après la date à laquelle le Directeur général a reçu la notification.
+1) Tout Etat membre peut dénoncer la présente Convention par notification adressée
+au Directeur général.
+2) La dénonciation prend effet six mois après la date à laquelle le Directeur général
+a reçu la notification.
 Art. 19
 
 Notifications
@@ -887,14 +859,15 @@ Convention et de toute modification adoptée par la Conférence aux Gouvernement
 des Etats membres des Unions de Paris ou de Berne, au Gouvernement de tout autre
 Etat lorsqu’il adhère à la présente Convention et au Gouvernement de tout autre Etat
 qui en fait la demande. Les copies du texte signé de la Convention qui sont transmises aux Gouvernements sont certifiées conformes par le Gouvernement de la Suède.
-4) Le Directeur général fait enregistrer la présente Convention auprès du Secrétariat de l’Organisation des Nations Unies.
+4) Le Directeur général fait enregistrer la présente Convention auprès du Secrétariat
+de l’Organisation des Nations Unies.
 Art. 21
 
 Clauses transitoires
 
-1) Jusqu’à l’entrée en fonctions du premier Directeur général, les références, dans
-la présente Convention, au Bureau international ou au Directeur général sont considérées comme se rapportant respectivement aux Bureaux internationaux réunis pour
-la protection de la propriété industrielle, littéraire et artistique (également dénommés
+1) Jusqu’à l’entrée en fonctions du premier Directeur général, les références, dans la
+présente Convention, au Bureau international ou au Directeur général sont considérées comme se rapportant respectivement aux Bureaux internationaux réunis pour la
+protection de la propriété industrielle, littéraire et artistique (également dénommés
 Bureaux internationaux réunis pour la protection de la propriété intellectuelle
 (BIRPI), ou à leur Directeur.
 
@@ -959,16 +932,20 @@ Fait à Stockholm, le 14 juillet 1967.
 
 Propriété intellectuelle
 
-Champ d’application de la convention le 25 août 2003
+Champ d'application le 5 mars 200715
 Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de ratification
+(Si)
 
+Entrée en vigueur
+
+Afghanistan
 Afrique du Sud
 Albanie
 Algérie
@@ -1004,12 +981,8 @@ Cameroun
 Canada
 Cap-Vert
 Chili
-Chine
-Chypre
-Colombie
-Congo (Brazzaville)
-Congo (Kinshasa)
 
+13 septembre
 23 décembre
 31 mars
 16 janvier
@@ -1045,57 +1018,8 @@ Congo (Kinshasa)
 26 mars
 7 avril
 25 mars
-3 mars
-26 juillet
-4 février
-2 septembre
-28 octobre
 
-16
-
-Entrée en vigueur
-
-1974
-1992 A
-1975
-1970
-1994 A
-1985 A
-1999 A
-1982 A
-1980 A
-1993 A
-1972 A
-1973
-1995 A
-1976 A
-1995 A
-1985 A
-1979 A
-1969
-1974
-2000 A
-1974 A
-1993 A
-1993 A
-1993 S
-1998 A
-1974 A
-1994 A
-1970
-1975 A
-1976 A
-1995 A
-1973
-1970 A
-1997 A
-1975 A
-1980 A
-1984 A
-1980 A
-1975 A
-1974
-
+13 décembre
 23 mars
 30 juin
 16 avril
@@ -1131,12 +1055,49 @@ Entrée en vigueur
 26 juin
 7 juillet
 25 juin
-3 juin
-26 octobre
-4 mai
-2 décembre
-28 janvier
 
+15
+
+16
+
+2005 A
+1974
+1992 A
+1975
+1970
+1994 A
+1985 A
+1999 A
+1982 A
+1980 A
+1993 A
+1972 A
+1973
+1995 A
+1976 A
+1995 A
+1985 A
+1979 A
+1969
+1974
+2000 A
+1974 A
+1993 A
+1993 A
+1993 S
+1998 A
+1974 A
+1994 A
+1970
+1975 A
+1976 A
+1995 A
+1973
+1970 A
+1997 A
+1975 A
+
+2005
 1975
 1992
 1975
@@ -1172,11 +1133,9 @@ Entrée en vigueur
 1970
 1997
 1975
-1980
-1984
-1980
-1975
-1975
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 0.230
 
@@ -1188,9 +1147,18 @@ Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de ratification
+(Si)
 
+Entrée en vigueur
+
+Chine
+Chypre
+Colombie
+Comores
+Congo (Brazzaville)
+Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
 Costa Rica
@@ -1227,101 +1195,88 @@ Haïti
 Honduras
 Hongrie
 Inde
-Indonésie
-Iran
-Iraq
-Irlande
-Islande
-Israël
 
+3 mars
+1980 A
+26 juillet
+1984 A
+4 février
+1980 A
+3 janvier
+2005 A
+2 septembre 1975 A
+28 octobre
+1974
 17 mai
-1er décembre
+1974 A
+1er décembre 1978 A
 10 mars
-1er février
-28 juillet
-27 décembre
-26 janvier
-13 février
-26 juin
-21 janvier
-18 juin
-24 juin
-22 février
-20 novembre
-6 juin
-5 novembre
-25 mai
-19 novembre
-11 décembre
-8 juin
-18 juillet
-6 mars
-10 septembre
-18 janvier
-12 mars
-4 décembre
-22 juin
-31 janvier
-13 août
-26 mars
-28 mars
-25 juillet
-2 août
-15 août
-18 décembre
-31 janvier
-18 septembre
-14 décembre
-21 octobre
-12 janvier
-13 juin
-30 juillet
-
-Entrée en vigueur
-
-1974 A
-1978 A
 1981 A
+1er février
 1974
+28 juillet
 1992 S
-1974 A
+27 décembre 1974 A
+26 janvier
 1970
+13 février
 2002 A
+26 juin
 1998 A
+21 janvier
 1975 A
+18 juin
 1979 A
+24 juin
 1974 A
+22 février
 1988
-1996 A
+20 novembre 1996 A
+6 juin
 1969
-1993 A
+5 novembre 1993 A
+25 mai
 1970
-1997 A
-1971 A
+19 novembre 1997 A
+11 décembre 1971 A
+8 juin
 1970
+18 juillet
 1974
+6 mars
 1975
-1980 A
+10 septembre 1980 A
+18 janvier
 1994 S
+12 mars
 1976 A
-1975
+4 décembre 1975
+22 juin
 1998 A
+31 janvier
 1983 A
+13 août
 1980 A
+26 mars
 1997 A
+28 mars
 1988 A
+25 juillet
 1994 A
+2 août
 1983 A
+15 août
 1983 A
-1969
+18 décembre 1969
+31 janvier
 1975 A
-1979
-2001
-1975 A
-1968 Si
-1986
-1969
 
+3 juin
+26 octobre
+4 mai
+3 avril
+2 décembre
+28 janvier
 17 août
 1er mars
 10 juin
@@ -1358,13 +1313,13 @@ Entrée en vigueur
 15 novembre
 26 avril
 1er mai
-18 décembre
-14 mars
-21 janvier
-26 avril
-13 septembre
-26 avril
 
+1980
+1984
+1980
+2005
+1975
+1975
 1974
 1979
 1981
@@ -1401,12 +1356,6 @@ Entrée en vigueur
 1983
 1970
 1975
-1979
-2002
-1976
-1970
-1986
-1970
 17
 
 0.230
@@ -1419,9 +1368,16 @@ Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de ratification
+(Si)
 
+Indonésie
+Iran
+Iraq
+Irlande
+Islande
+Israël
 Italie
 Jamaïque
 Japon
@@ -1434,8 +1390,8 @@ Laos
 Lesotho
 Lettonie
 Liban
-Libye
 Libéria
+Libye
 Liechtenstein
 Lituanie
 Luxembourg
@@ -1443,6 +1399,7 @@ Macédoine
 Madagascar
 Malaisie
 Malawi
+Maldives
 Mali
 Malte
 Maroc
@@ -1452,19 +1409,18 @@ Mexique
 Moldova
 Monaco
 Mongolie
+Monténégro
 Mozambique
 Myanmar
 Namibie
 Népal
-Nicaragua
-Niger
-Nigéria
-Norvège
-Nouvelle-Zélande
-Iles Cook
-Nioué
-Tokelau
 
+18 septembre
+14 décembre
+21 octobre
+12 janvier
+13 juin
+30 juillet
 20 janvier
 25 septembre
 20 janvier
@@ -1477,8 +1433,8 @@ Tokelau
 18 août
 21 octobre
 30 septembre
-28 juin
 8 décembre
+28 juin
 21 février
 30 janvier
 19 décembre
@@ -1486,6 +1442,7 @@ Tokelau
 22 septembre
 1er octobre
 11 mars
+12 février
 14 mai
 7 septembre
 27 avril
@@ -1495,23 +1452,22 @@ Tokelau
 3 juin
 3 décembre
 28 novembre
+14 juin
 23 septembre
 15 février
 23 septembre
 4 novembre
-5 février
-18 février
-9 janvier
-8 mars
-14 mars
-14 mars
-14 mars
-14 mars
 
 18
 
 Entrée en vigueur
 
+1979
+2001
+1975 A
+1968 Si
+1986
+1969
 1977
 1978 A
 1975
@@ -1524,8 +1480,8 @@ Entrée en vigueur
 1986 A
 1992 A
 1986 A
-1976 A
 1988 A
+1976 A
 1972
 1992 A
 1974
@@ -1533,6 +1489,7 @@ Entrée en vigueur
 1989
 1988 A
 1970 A
+2004 A
 1982 A
 1977 A
 1971
@@ -1542,19 +1499,18 @@ Entrée en vigueur
 1993 S
 1974
 1978 A
+2001 S
 1996 A
 2001 A
 1991 A
 1996 A
-1985 A
-1975
-1995 A
-1974
-1984 A
-1984
-1984
-1984
 
+18 décembre
+14 mars
+21 janvier
+26 avril
+13 septembre
+26 avril
 20 avril
 25 décembre
 20 avril
@@ -1567,8 +1523,8 @@ Entrée en vigueur
 18 novembre
 21 janvier
 30 décembre
-28 septembre
 8 mars
+28 septembre
 21 mai
 30 avril
 19 mars
@@ -1576,6 +1532,7 @@ Entrée en vigueur
 22 décembre
 1er janvier
 11 juin
+12 mai
 14 août
 7 décembre
 27 juillet
@@ -1585,19 +1542,18 @@ Entrée en vigueur
 25 décembre
 3 mars
 28 février
+3 juin
 23 décembre
 15 mai
 23 décembre
 4 février
-5 mai
-18 mai
-9 avril
-8 juin
-20 juin
-20 juin
-20 juin
-20 juin
 
+1979
+2002
+1976
+1970
+1986
+1970
 1977
 1978
 1975
@@ -1610,8 +1566,8 @@ Entrée en vigueur
 1986
 1993
 1986
-1976
 1989
+1976
 1972
 1992
 1975
@@ -1619,6 +1575,7 @@ Entrée en vigueur
 1989
 1989
 1970
+2004
 1982
 1977
 1971
@@ -1628,18 +1585,11 @@ Entrée en vigueur
 1991
 1975
 1979
+2006
 1996
 2001
 1991
 1997
-1985
-1975
-1995
-1974
-1984
-1984
-1984
-1984
 
 0.230
 
@@ -1651,138 +1601,106 @@ Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans réserve
-de ratification (Si)
-
-Oman
-19 novembre
-Ouganda
-18 juillet
-Ouzbékistan
-5 mai
-Pakistan
-6 octobre
-Panama
-17 juin
-Papouasie-Nouvelle-Guinée
-10 avril
-Paraguay
-20 mars
-Pays-Bas
-9 octobre
-Antilles néerlandaises
-9 octobre
-Aruba
-23 décembre
-Pérou
-4 juin
-Philippines
-14 avril
-Pologne
-23 décembre
-Portugal
-27 janvier
-Qatar
-3 juin
-République centrafricaine
-23 mai
-République dominicaine
-27 mars
-République tchèque
-18 décembre
-Roumanie
-28 février
-Royaume-Uni
-26 février
-Russie
-4 décembre
-Rwanda
-3 novembre
-Saint-Kitts-et-Nevis
-16 août
-Saint-Marin
-26 mars
-Saint-Siège
-20 janvier
-Saint-Vincent-et-les Grenadines29 mai
-Sainte-Lucie
-21 mai
-Samoa
-11 juillet
-Sao Tomé-et-Principe
-12 février
-Sénégal
-19 septembre
-Serbie-et-Monténégro
-14 juin
-Seychelles
-16 décembre
-Sierra Leone
-18 février
-Singapour
-10 septembre
-Slovaquie
-30 décembre
-Slovénie
-12 juin
-Somalie
-18 août
-Soudan
-15 novembre
-Sri Lanka
-20 juin
-Suède
-12 août
-Suisse
-26 janvier
-Suriname
-16 novembre
+Signature sans
+réserve de ratification
+(Si)
 
 Entrée en vigueur
 
-1996 A
-1973 A
-1993 S
-1976 A
-1983 A
-1997 A
-1987 A
-1974
-1974 A
-1985
-1980
-1980
-1974
-1975
-1976 A
-1978
-2000 A
-1992 S
-1969
-1969
-1968
-1983 A
-1995 A
-1991 A
-1975
-1995 A
-1993 A
-1997 A
-1998 A
-1968
-2001 S
-1999 A
-1986 A
-1990 A
-1992 S
-1992 S
-1982 A
-1973 A
-1978 A
-1969
-1970
-1976 S
+Nicaragua
+Niger
+Nigéria
+Norvège
+Nouvelle-Zélande*
+Iles Cook
+Nioué
+Tokelau
+Oman
+Ouganda
+Ouzbékistan
+Pakistan
+Panama
+Papouasie-Nouvelle-Guinée
+Paraguay
+Pays-Bas*
+Antilles néerlandaises
+Aruba
+Pérou
+Philippines
+Pologne
+Portugal
+Qatar
+République centrafricaine
+République dominicaine
+République tchèque
+Roumanie
+Royaume-Uni
+Russie
+Rwanda
+Sainte-Lucie
+Saint-Kitts-et-Nevis
+Saint-Marin
+Saint-Siège
+Saint-Vincent-et-les Grenadines
+Samoa
+Sao Tomé-et-Principe
+Sénégal
+Serbie
+Seychelles
+Sierra Leone
+Singapour
 
+5 février
+18 février
+9 janvier
+8 mars
+14 mars
+14 mars
+14 mars
+14 mars
+19 novembre
+18 juillet
+5 mai
+6 octobre
+17 juin
+10 avril
+20 mars
+9 octobre
+9 octobre
+23 décembre
+4 juin
+14 avril
+23 décembre
+27 janvier
+3 juin
+23 mai
+27 mars
+18 décembre
+28 février
+26 février
+4 décembre
+3 novembre
+21 mai
+16 août
+26 mars
+20 janvier
+29 mai
+11 juillet
+12 février
+19 septembre
+14 juin
+16 décembre
+18 février
+10 septembre
+
+5 mai
+18 mai
+9 avril
+8 juin
+20 juin
+20 juin
+20 juin
+20 juin
 19 février
 18 octobre
 25 décembre
@@ -1805,11 +1723,11 @@ Entrée en vigueur
 26 avril
 26 avril
 3 février
+21 août
 16 novembre
 26 juin
 20 avril
 29 août
-21 août
 11 octobre
 12 mai
 26 avril
@@ -1817,15 +1735,58 @@ Entrée en vigueur
 16 mars
 18 mai
 10 décembre
-1er janvier
-25 juin
-18 novembre
-15 février
-20 septembre
-26 avril
-26 avril
-25 novembre
 
+1985 A
+1975
+1995 A
+1974
+1984 A
+1984
+1984
+1984
+1996 A
+1973 A
+1993 S
+1976 A
+1983 A
+1997 A
+1987 A
+1974
+1974 A
+1985
+1980
+1980
+1974
+1975
+1976 A
+1978
+2000 A
+1992 S
+1969
+1969
+1968
+1983 A
+1993 A
+1995 A
+1991 A
+1975
+1995 A
+1997 A
+1998 A
+1968
+2001 S
+1999 A
+1986 A
+1990 A
+
+1985
+1975
+1995
+1974
+1984
+1984
+1984
+1984
 1997
 1973
 1991
@@ -1848,11 +1809,11 @@ Entrée en vigueur
 1970
 1970
 1984
+1993
 1995
 1991
 1975
 1995
-1993
 1997
 1998
 1970
@@ -1860,14 +1821,6 @@ Entrée en vigueur
 2000
 1986
 1990
-1993
-1991
-1982
-1974
-1978
-1970
-1970
-1975
 19
 
 0.230
@@ -1880,12 +1833,22 @@ Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de ratification
+(Si)
 
 Entrée en vigueur
 
+Slovaquie
+Slovénie
+Somalie
+Soudan
+Sri Lanka
+Suède
+Suisse
+Suriname
 Swaziland
+Syrie
 Tadjikistan
 Tanzanie
 Tchad
@@ -1900,11 +1863,20 @@ Ukraine
 Uruguay
 Venezuela
 Vietnam
-Yémen*
+Yémena
 Zambie
 Zimbabwe
 
+30 décembre
+12 juin
+18 août
+15 novembre
+20 juin
+12 août
+26 janvier
+16 novembre
 18 mai
+18 août
 14 février
 30 septembre
 26 juin
@@ -1920,29 +1892,16 @@ Zimbabwe
 23 août
 7 avril
 
-1988 A
-1994 S
-1983 A
-1970 A
-1989 A
-1975 A
-2001 A
-1988 A
-1975
-1995 S
-1976 A
-1969
-1979 A
-1984 A
-1981 S
-
-14 février
-29 septembre
-
-1977 A
-1981 A
-
+1er janvier
+25 juin
+18 novembre
+15 février
+20 septembre
+26 avril
+26 avril
+25 novembre
 18 août
+18 novembre
 25 décembre
 30 décembre
 26 septembre
@@ -1961,7 +1920,51 @@ Zimbabwe
 14 mai
 29 décembre
 
+*
+
+a
+
+20
+
+1992 S
+1992 S
+1982 A
+1973 A
+1978 A
+1969
+1970
+1976 S
+1988 A
+2004 A
+1994 S
+1983 A
+1970 A
+1989 A
+1975 A
+2001 A
+1988 A
+1975
+1995 S
+1976 A
+1969
+1979 A
+1984 A
+1981 S
+
+14 février
+1977 A
+29 septembre 1981 A
+
+1993
+1991
+1982
+1974
+1978
+1970
+1970
+1975
 1988
+2004
 1991
 1983
 1970
@@ -1980,7 +1983,10 @@ Zimbabwe
 1977
 1981
 
-* Yémen (Sanaa) avait adhéré à la conv. le 29 déc. 1978 et Yémen (Aden) le 27 sept. 1989.
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de l’Organisation
+mondiale de la propriété intellectuelle: http://www.wipo.int/treaties/fr ou obtenus à la
+Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
+Yémen (Sanaa) avait adhéré à la conv. le 29 déc. 1978 et Yémen (Aden) le 27 sept. 1989.
 Ces deux Etats ont fusionné le 22 mai 1990 en un seul Etat appelé «Yémen».
-
-20

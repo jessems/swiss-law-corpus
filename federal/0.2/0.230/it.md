@@ -4,8 +4,8 @@ sr: "0.230"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/602_603_603"
 title: "Convenzione del 14 luglio 1967 istitutiva dell'Organizzazione Mondiale della proprietà Intellettuale"
 lang: "it"
-version: "2003-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/602_603_603/20030825/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-602_603_603-20030825-it-pdf-a.pdf"
+version: "2007-03-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/602_603_603/20070305/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-602_603_603-20070305-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 2 dicembre 19692
 Istrumento di ratificazione depositato dalla Svizzera il 26 gennaio 1970
 Entrata in vigore per la Svizzera il 26 aprile 1970
 
-(Stato 18 novembre 2003)
+(Stato 5 marzo 2007)
 
 Le Parti Contraenti,
 animate dal desiderio di contribuire a una migliore comprensione e collaborazione
@@ -152,12 +152,14 @@ Membri
 
 1) Può diventare membro dell’Organizzazione qualsiasi Stato membro di una delle
 Unioni definite nell’articolo 2.vii).
-2) Può parimente diventare membro dell’Organizzazione qualsiasi Stato che non
-sia membro di una Unione, purché:
+2) Può parimente diventare membro dell’Organizzazione qualsiasi Stato che non sia
+membro di una Unione, purché:
 i)
 
 sia membro dell’Organizzazione delle Nazioni Unite, di una delle Istituzioni
-specializzate connesse alla medesima o dell’Agenzia internazionale dell’Energia atomica, o partecipi allo Statuto della Corte internazionale di Giustizia7, oppure
+specializzate connesse alla medesima o dell’Agenzia internazionale
+dell’Energia atomica, o partecipi allo Statuto della Corte internazionale di
+Giustizia7, oppure
 
 ii)
 
@@ -188,11 +190,10 @@ RS 0.193.501
 3
 
 0.230
-2)
 
 Proprietà intellettuale
 
-L’Assemblea generale:
+2) L’Assemblea generale:
 i)
 
 nomina il Direttore generale su proposta del Comitato di coordinamento;
@@ -206,11 +207,14 @@ gli impartisce direttive;
 iv) adotta il bilancio preventivo biennale8 delle spese comuni alle Unioni;
 v)
 
-approva le disposizioni proposte dal Direttore generale per l’amministrazione relativa all’attuazione degli impegni internazionali contemplati nell’articolo 4.iii);
+approva le disposizioni proposte dal Direttore generale per l’amministrazione relativa all’attuazione degli impegni internazionali contemplati
+nell’articolo 4.iii);
 
 vi) adotta il regolamento finanziario dell’Organizzazione;
-vii) determina le lingue di lavoro della Segreteria, tenendo presente la prassi delle Nazioni Unite;
-viii) invita a partecipare alla presente Convenzione gli Stati contemplati nell’articolo 5.2)ii);
+vii) determina le lingue di lavoro della Segreteria, tenendo presente la prassi
+delle Nazioni Unite;
+viii) invita a partecipare alla presente Convenzione gli Stati contemplati
+nell’articolo 5.2)ii);
 ix) decide quali Stati non membri dell’Organizzazione, quali organizzazioni intergovernative e quali organizzazioni internazionali non governative possono
 essere ammessi alle sue riunioni come osservatori;
 x)
@@ -293,10 +297,7 @@ Le riunioni hanno luogo nella sede dell’Organizzazione.
 
 5) Gli Stati partecipi della presente Convenzione che non sono membri di una delle
 Unioni sono ammessi alle riunioni dell’Assemblea generale come osservatori.
-6)
-
-L’Assemblea generale stabilisce il suo regolamento interno.
-
+6) L’Assemblea generale stabilisce il suo regolamento interno.
 Art. 7
 
 Conferenza
@@ -314,13 +315,12 @@ c)
 
 Le spese di ciascuna delegazione sono a carico del Governo che l’ha designata.
 
-2)
+2) La Conferenza:
 
 9
 10
 11
 
-La Conferenza:
 i)
 
 discute le questioni d’interesse generale nel campo della proprietà intellettuale e può adottare raccomandazioni concernenti tali questioni, sempre rispettando la competenza e l’autonomia delle Unioni;
@@ -383,10 +383,7 @@ b)
 La Conferenza è convocata in sessione straordinaria dal Direttore generale a
 richiesta della maggioranza degli Stati membri.
 
-5)
-
-La Conferenza stabilisce il suo regolamento interno.
-
+5) La Conferenza stabilisce il suo regolamento interno.
 Art. 8
 
 Comitato di coordinamento
@@ -428,9 +425,7 @@ Le spese di ciascuna delegazione sono a carico del Governo che l’ha designata.
 
 2) Se le altre Unioni amministrate dall’Organizzazione desiderano essere rappresentate come tali in seno al Comitato di coordinamento, i loro rappresentanti devono
 venir designati fra gli Stati membri del Comitato di coordinamento.
-3)
-
-Il Comitato di coordinamento:
+3) Il Comitato di coordinamento:
 i)
 
 dà parere agli organi delle Unioni, all’Assemblea generale, alla Conferenza e
@@ -506,17 +501,12 @@ entrambe le liste, la proposta oggetto del voto non è considerata adottata.
 7) Ogni Stato membro dell’Organizzazione che non sia membro del Comitato di
 coordinamento può essere rappresentato alle riunioni di quest’ultimo da osservatori
 che partecipano alle deliberazioni ma senza diritto di voto.
-8)
-
-Il Comitato di coordinamento stabilisce il suo regolamento interno.
-
+8) Il Comitato di coordinamento stabilisce il suo regolamento interno.
 Art. 9
-1)
 
 Ufficio internazionale
 
-L’Ufficio internazionale costituisce la segreteria dell’Organizzazione.
-
+1) L’Ufficio internazionale costituisce la segreteria dell’Organizzazione.
 2) L’Ufficio internazionale è diretto dal Direttore generale assistito da due o più
 Vicedirettori generali.
 3) Il Direttore generale è nominato per un periodo determinato della durata minima
@@ -536,9 +526,9 @@ c)
 Egli rende conto all’Assemblea generale e si conforma alle sue direttive per
 quanto concerne gli affari interni ed esterni dell’Organizzazione.
 
-5) Il Direttore generale prepara i progetti del bilancio preventivo e del programma,
-e le relazioni periodiche d’attività. Egli li trasmette ai Governi degli Stati interessati
-e agli organi competenti delle Unioni e dell’Organizzazione.
+5) Il Direttore generale prepara i progetti del bilancio preventivo e del programma, e
+le relazioni periodiche d’attività. Egli li trasmette ai Governi degli Stati interessati e
+agli organi competenti delle Unioni e dell’Organizzazione.
 6) Il Direttore generale e i membri dei personale da lui designati intervengono,
 senza diritto di voto, a tutte le riunioni dell’Assemblea generale, della Conferenza,
 del Comitato di coordinamento e di qualsiasi altro comitato o gruppo di lavoro. Il
@@ -564,14 +554,12 @@ possa compromettere la loro posizione di funzionari internazionali. Ciascuno Sta
 membro s’impegna a rispettare il carattere esclusivamente internazionale delle
 funzioni del Direttore generale e dei membri del personale e a non cercare di influenzarli nell’adempimento dei loro compiti.
 Art. 10
-1)
 
 Sede
 
-La sede dell’Organizzazione è stabilita a Ginevra.
-
-2) Il suo trasferimento può essere deciso alle condizioni previste nell’articolo 6.3)
-d) e g).
+1) La sede dell’Organizzazione è stabilita a Ginevra.
+2) Il suo trasferimento può essere deciso alle condizioni previste nell’articolo 6.3) d)
+e g).
 Art. 11
 
 Finanze
@@ -590,7 +578,8 @@ i) i contributi delle Unioni, restando inteso che l’ammontare del contributo d
 Unione;
 ii) le tasse e somme dovute per i servizi resi dall’Ufficio internazionale che
 non sono direttamente in rapporto con una delle Unioni o che non sono
-riscosse per servigi resi dall’Ufficio internazionale nel settore dell’assistenza tecnico-giuridica;
+riscosse per servigi resi dall’Ufficio internazionale nel settore
+dell’assistenza tecnico-giuridica;
 iii) il ricavo della vendita di pubblicazioni dell’Ufficio internazionale che
 non concernono direttamente una delle Unioni, e i diritti inerenti a queste pubblicazioni;
 
@@ -720,8 +709,8 @@ scopo ed esercitare le sue funzioni.
 
 Proprietà intellettuale
 
-2) L’Organizzazione conclude un accordo di sede con la Confederazione svizzera
-e, successivamente, con qualsiasi altro Stato ove la sede fosse trasferita.
+2) L’Organizzazione conclude un accordo di sede con la Confederazione svizzera e,
+successivamente, con qualsiasi altro Stato ove la sede fosse trasferita.
 3) L’Organizzazione può concludere accordi bilaterali o multilaterali con gli altri
 Stati membri onde procurare per sé, per i suoi funzionari e per i rappresentanti di
 tutti gli Stati membri, il godimento dei privilegi e delle immunità necessari a conseguire il suo scopo ed esercitare le sue funzioni.
@@ -731,12 +720,14 @@ Art. 13
 
 Relazioni con altre organizzazioni
 
-1) L’Organizzazione, se lo ritiene opportuno, stabilisce relazioni di lavoro e coopera con altre organizzazioni intergovernative. Qualsiasi accordo generale, con esse
+1) L’Organizzazione, se lo ritiene opportuno, stabilisce relazioni di lavoro e coopera
+con altre organizzazioni intergovernative. Qualsiasi accordo generale, con esse
 stipulato a tale scopo, è concluso dal Direttore generale, previa approvazione del
 Comitato di coordinamento.
-2) L’Organizzazione può prendere, per le questioni di sua competenza, le opportune disposizioni sia per la consultazione delle organizzazioni internazionali non
-governative e, salvo il consenso dei Governi interessati, delle organizzazioni nazionali governative o non governative, sia per la cooperazione con le dette organizzazioni. Tali disposizioni sono prese dal Direttore generale, previa approvazione del
-Comitato di coordinamento.
+2) L’Organizzazione può prendere, per le questioni di sua competenza, le opportune
+disposizioni sia per la consultazione delle organizzazioni internazionali non governative e, salvo il consenso dei Governi interessati, delle organizzazioni nazionali
+governative o non governative, sia per la cooperazione con le dette organizzazioni.
+Tali disposizioni sono prese dal Direttore generale, previa approvazione del Comitato di coordinamento.
 Art. 14
 
 Modalità di accessione alla Convenzione
@@ -797,7 +788,8 @@ Art. 17
 
 Modificazioni
 
-1) Proposte di modificazione della presente Convenzione possono essere presentate da ogni Stato membro, dal Comitato di coordinamento o dal Direttore generale.
+1) Proposte di modificazione della presente Convenzione possono essere presentate
+da ogni Stato membro, dal Comitato di coordinamento o dal Direttore generale.
 Questi comunica le proposte agli Stati membri almeno sei mesi prima che vengano
 sottoposte all’esame della Conferenza.
 2) Le modificazioni sono adottate dalla Conferenza. Se si tratta di modificazioni
@@ -936,16 +928,17 @@ Fatto a Stoccolma, il 14 luglio 1967.
 
 Proprietà intellettuale
 
-Campo di applicazione della convenzione il 25 agosto 2003
+Campo d’applicazione il 5 marzo 200716
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
+Afghanistan
 Albania
 Algeria
 Andorra
@@ -978,15 +971,12 @@ Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
 Ciad
 Cile
 Cina
-Cipro
-Colombia
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corea (Nord)
 
+13 settembre
 31 marzo
 16 gennaio
 28 luglio
@@ -1019,19 +1009,18 @@ Corea (Nord)
 3 agosto
 26 marzo
 7 aprile
+18 dicembre
 26 giugno
 25 marzo
 3 marzo
-26 luglio
-4 febbraio
-2 settembre
-28 ottobre
-17 maggio
+
+16
 
 16
 
 Entrata in vigore
 
+2005 A
 1992 A
 1975
 1994 A
@@ -1064,15 +1053,12 @@ Entrata in vigore
 1973
 1970 A
 1997 A
+1992 S
 1970 A
 1975 A
 1980 A
-1984 A
-1980 A
-1975 A
-1974
-1974 A
 
+13 dicembre
 30 giugno
 16 aprile
 28 ottobre
@@ -1105,15 +1091,15 @@ Entrata in vigore
 3 novembre
 26 giugno
 7 luglio
+1° gennaio
 26 settembre
 25 giugno
 3 giugno
-26 ottobre
-4 maggio
-2 dicembre
-28 gennaio
-17 agosto
 
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
+2005
 1992
 1975
 1994
@@ -1146,14 +1132,10 @@ Entrata in vigore
 1973
 1970
 1997
+1993
 1970
 1975
 1980
-1984
-1980
-1975
-1975
-1974
 
 0.230
 
@@ -1165,16 +1147,23 @@ Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
+Cipro
+Colombia
+Comore
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corea (Nord)
 Corea (Sud)
 Costa Rica
+Côte d’Ivoire
 Croazia
 Cuba
-Côte d'Ivoire
 Danimarca
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
@@ -1203,22 +1192,21 @@ Guinea equatoriale
 Guinea-Bissau
 Guyana
 Haiti
-Honduras
-India
-Indonesia
-Iran
-Iraq
-Irlanda
-Islanda
-Israele
 
+26 luglio
+4 febbraio
+3 gennaio
+2 settembre
+28 ottobre
+17 maggio
 1° dicembre
 10 marzo
+1° febbraio
 28 luglio
 27 dicembre
-1° febbraio
 26 gennaio
 26 giugno
+27 marzo
 22 febbraio
 21 gennaio
 18 giugno
@@ -1247,24 +1235,23 @@ Israele
 28 marzo
 25 luglio
 2 agosto
-15 agosto
-31 gennaio
-18 settembre
-14 dicembre
-21 ottobre
-12 gennaio
-13 giugno
-30 luglio
 
 Entrata in vigore
 
+1984 A
+1980 A
+2005 A
+1975 A
+1974
+1974 A
 1978 A
 1981 A
+1974
 1992 S
 1974 A
-1974
 1970
 1998 A
+2000 A
 1988
 1975 A
 1979 A
@@ -1293,22 +1280,21 @@ Entrata in vigore
 1988 A
 1994 A
 1983 A
-1983 A
-1975 A
-1979
-2001
-1975 A
-1968 F
-1986
-1969
 
+26 ottobre
+4 maggio
+3 aprile
+2 dicembre
+28 gennaio
+17 agosto
 1° marzo
 10 giugno
+1° maggio
 8 ottobre
 27 marzo
-1° maggio
 26 aprile
 26 settembre
+27 giugno
 22 maggio
 21 aprile
 18 settembre
@@ -1337,22 +1323,21 @@ Entrata in vigore
 28 giugno
 25 ottobre
 2 novembre
-15 novembre
-1° maggio
-18 dicembre
-14 marzo
-21 gennaio
-26 aprile
-13 settembre
-26 aprile
 
-1979
-1981
-1991
+1984
+1980
+2005
+1975
 1975
 1974
+1979
+1981
+1974
+1991
+1975
 1970
 1998
+2000
 1988
 1975
 1979
@@ -1381,14 +1366,6 @@ Entrata in vigore
 1988
 1994
 1983
-1983
-1975
-1979
-2002
-1976
-1970
-1986
-1970
 17
 
 0.230
@@ -1401,9 +1378,17 @@ Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
+Honduras
+India
+Indonesia
+Iran
+Iraq
+Irlanda
+Islanda
+Israele
 Italia
 Kazakstan
 Kenya
@@ -1422,6 +1407,7 @@ Macedonia
 Madagascar
 Malawi
 Malaysia
+Maldive
 Mali
 Malta
 Marocco
@@ -1431,23 +1417,21 @@ Messico
 Moldova
 Monaco
 Mongolia
+Montenegro
 Mozambico
 Myanmar
 Namibia
 Nepal
 Nicaragua
-Niger
-Nigeria
-Norvegia
-Nuova Zelanda
-Isole Cook
-Niue
-Tokelau
-Oman
-Paesi Bassi
-Antille olandesi
-Aruba
 
+15 agosto
+31 gennaio
+18 settembre
+14 dicembre
+21 ottobre
+12 gennaio
+13 giugno
+30 luglio
 20 gennaio
 16 febbraio
 5 luglio
@@ -1466,6 +1450,7 @@ Aruba
 22 settembre
 11 marzo
 1° ottobre
+12 febbraio
 14 maggio
 7 settembre
 27 aprile
@@ -1475,27 +1460,25 @@ Aruba
 3 giugno
 3 dicembre
 28 novembre
+14 giugno
 23 settembre
 15 febbraio
 23 settembre
 4 novembre
 5 febbraio
-18 febbraio
-9 gennaio
-8 marzo
-14 marzo
-14 marzo
-14 marzo
-14 marzo
-19 novembre
-9 ottobre
-9 ottobre
-23 dicembre
 
 18
 
 Entrata in vigore
 
+1983 A
+1975 A
+1979
+2001
+1975 A
+1968 F
+1986
+1969
 1977
 1993 S
 1971
@@ -1514,6 +1497,7 @@ Entrata in vigore
 1989
 1970 A
 1988 A
+2004 A
 1982 A
 1977 A
 1971
@@ -1523,23 +1507,21 @@ Entrata in vigore
 1993 S
 1974
 1978 A
+2001 S
 1996 A
 2001 A
 1991 A
 1996 A
 1985 A
-1975
-1995 A
-1974
-1984 A
-1984
-1984
-1984
-1996 A
-1974
-1974 A
-1985
 
+15 novembre
+1° maggio
+18 dicembre
+14 marzo
+21 gennaio
+26 aprile
+13 settembre
+26 aprile
 20 aprile
 25 dicembre
 5 ottobre
@@ -1558,6 +1540,7 @@ Entrata in vigore
 22 dicembre
 11 giugno
 1° gennaio
+12 maggio
 14 agosto
 7 dicembre
 27 luglio
@@ -1567,23 +1550,21 @@ Entrata in vigore
 25 dicembre
 3 marzo
 28 febbraio
+3 giugno
 23 dicembre
 15 maggio
 23 dicembre
 4 febbraio
 5 maggio
-18 maggio
-9 aprile
-8 giugno
-20 giugno
-20 giugno
-20 giugno
-20 giugno
-19 febbraio
-9 gennaio
-9 gennaio
-1° gennaio
 
+1983
+1975
+1979
+2002
+1976
+1970
+1986
+1970
 1977
 1991
 1971
@@ -1602,6 +1583,7 @@ Entrata in vigore
 1989
 1970
 1989
+2004
 1982
 1977
 1971
@@ -1611,22 +1593,12 @@ Entrata in vigore
 1991
 1975
 1979
+2006
 1996
 2001
 1991
 1997
 1985
-1975
-1995
-1974
-1984
-1984
-1984
-1984
-1997
-1975
-1975
-1986
 
 0.230
 
@@ -1638,9 +1610,20 @@ Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
+Niger
+Nigeria
+Norvegia
+Nuova Zelanda*
+Isole Cook
+Niue
+Tokelau
+Oman
+Paesi Bassi*
+Antille olandesi
+Aruba
 Pakistan
 Panama
 Papua Nuova Guinea
@@ -1651,8 +1634,6 @@ Portogallo
 Qatar
 Regno Unito
 Rep. Centrafricana
-Repubblica Ceca
-Repubblica Dominicana
 Romania
 Ruanda
 Russia
@@ -1665,26 +1646,27 @@ Santa Sede
 São Tomé e Príncipe
 Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Sierra Leone
 Singapore
+Siria
 Slovacchia
 Slovenia
 Somalia
 Spagna
 Sri Lanka
-Stati Uniti
-Sudafrica
-Sudan
-Suriname
-Svezia
-Svizzera
-Swaziland
-Tagikistan
-Tanzania
-Thailandia
-Togo
 
+18 febbraio
+9 gennaio
+8 marzo
+14 marzo
+14 marzo
+14 marzo
+14 marzo
+19 novembre
+9 ottobre
+9 ottobre
+23 dicembre
 6 ottobre
 17 giugno
 10 aprile
@@ -1695,8 +1677,6 @@ Togo
 3 giugno
 26 febbraio
 23 maggio
-18 dicembre
-27 marzo
 28 febbraio
 3 novembre
 4 dicembre
@@ -1712,25 +1692,26 @@ Togo
 14 giugno
 18 febbraio
 10 settembre
+18 agosto
 30 dicembre
 12 giugno
 18 agosto
 6 giugno
 20 giugno
-25 maggio
-23 dicembre
-15 novembre
-16 novembre
-12 agosto
-26 gennaio
-18 maggio
-14 febbraio
-30 settembre
-25 settembre
-28 gennaio
 
 Entrata in vigore
 
+1975
+1995 A
+1974
+1984 A
+1984
+1984
+1984
+1996 A
+1974
+1974 A
+1985
 1976 A
 1983 A
 1997 A
@@ -1741,8 +1722,6 @@ Entrata in vigore
 1976 A
 1969
 1978
-1992 S
-2000 A
 1969
 1983 A
 1968
@@ -1758,23 +1737,24 @@ Entrata in vigore
 2001 S
 1986 A
 1990 A
+2004 A
 1992 S
 1992 S
 1982 A
 1969
 1978 A
-1970
-1974
-1973 A
-1976 S
-1969
-1970
-1988 A
-1994 S
-1983 A
-1989 A
-1975 A
 
+18 maggio
+9 aprile
+8 giugno
+20 giugno
+20 giugno
+20 giugno
+20 giugno
+19 febbraio
+9 gennaio
+9 gennaio
+1° gennaio
 6 gennaio
 17 settembre
 10 luglio
@@ -1785,8 +1765,6 @@ Entrata in vigore
 3 settembre
 26 aprile
 23 agosto
-1° gennaio
-27 giugno
 26 aprile
 3 febbraio
 26 aprile
@@ -1802,23 +1780,24 @@ Entrata in vigore
 27 aprile
 18 maggio
 10 dicembre
+18 novembre
 1° gennaio
 25 giugno
 18 novembre
 26 aprile
 20 settembre
-25 agosto
-23 marzo
-15 febbraio
-25 novembre
-26 aprile
-26 aprile
-18 agosto
-25 dicembre
-30 dicembre
-25 dicembre
-28 aprile
 
+1975
+1995
+1974
+1984
+1984
+1984
+1984
+1997
+1975
+1975
+1986
 1977
 1983
 1997
@@ -1829,8 +1808,6 @@ Entrata in vigore
 1976
 1970
 1978
-1993
-2000
 1970
 1984
 1970
@@ -1846,22 +1823,12 @@ Entrata in vigore
 1992
 1986
 1990
+2004
 1993
 1991
 1982
 1970
 1978
-1970
-1975
-1974
-1975
-1970
-1970
-1988
-1991
-1983
-1989
-1975
 19
 
 0.230
@@ -1874,9 +1841,20 @@ Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
+Stati Uniti
+Sudafrica
+Sudan
+Suriname
+Svezia
+Svizzera
+Swaziland
+Tagikistan
+Tanzania
+Thailandia
+Togo
 Tonga
 Trinidad e Tobago
 Tunisia
@@ -1893,6 +1871,17 @@ Yemena
 Zambia
 Zimbabwe
 
+25 maggio
+23 dicembre
+15 novembre
+16 novembre
+12 agosto
+26 gennaio
+18 maggio
+14 febbraio
+30 settembre
+25 settembre
+28 gennaio
 14 marzo
 16 maggio
 28 agosto
@@ -1906,6 +1895,17 @@ Zimbabwe
 23 agosto
 7 aprile
 
+1970
+1974
+1973 A
+1976 S
+1969
+1970
+1988 A
+1994 S
+1983 A
+1989 A
+1975 A
 2001 A
 1988 A
 1975
@@ -1926,9 +1926,21 @@ Zimbabwe
 1981 A
 
 a
+*
 
 Entrata in vigore
 
+25 agosto
+23 marzo
+15 febbraio
+25 novembre
+26 aprile
+26 aprile
+18 agosto
+25 dicembre
+30 dicembre
+25 dicembre
+28 aprile
 14 giugno
 16 agosto
 28 novembre
@@ -1945,11 +1957,17 @@ Entrata in vigore
 14 maggio
 29 dicembre
 
-Yemen(Sanaa) aveva aderito alla conv. il 29 dic. 1978 e Yemen (Aden) il 27 set. 1989.
-Questi due Stati si sono uniti, il 22 mag. 1990, in un solo Stato denominato "Yemen".
-
-20
-
+1970
+1975
+1974
+1975
+1970
+1970
+1988
+1991
+1983
+1989
+1975
 2001
 1988
 1975
@@ -1965,3 +1983,12 @@ Questi due Stati si sono uniti, il 22 mag. 1990, in un solo Stato denominato "Ye
 1990
 1977
 1981
+
+Yemen(Sanaa) aveva aderito alla Conv. il 29 dic. 1978 e Yemen (Aden) il 27 set. 1989.
+Questi due Stati si sono uniti, il 22 mag. 1990, in un solo Stato denominato: "Yemen".
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi francesi e
+inglesi si possono consultare sul sito Internet dell’Organizzazione mondiale della proprietà
+intellettuale: http://www.wipo.int/treaties/fr/ od ottenere presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+
+20
