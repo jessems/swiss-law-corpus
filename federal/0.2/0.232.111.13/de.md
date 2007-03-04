@@ -4,8 +4,8 @@ sr: "0.232.111.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/141_138_145"
 title: "Madrider Abkommen über die Unterdrückung falscher oder irreführender Herkunftsangaben, revidiert in Lissabon am 31. Oktober 1958"
 lang: "de"
-version: "2003-12-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/141_138_145/20031203/de/pdf-a/fedlex-data-admin-ch-eli-cc-1963-141_138_145-20031203-de-pdf-a.pdf"
+version: "2007-03-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/141_138_145/20070305/de/pdf-a/fedlex-data-admin-ch-eli-cc-1963-141_138_145-20070305-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 7. Dezember 19612
 Schweizerische Beitrittsurkunde hinterlegt am 25. Juni 1962
 In Kraft getreten für die Schweiz am 1. Juni 19633
 
-(Stand am 13. April 2004)
+(Stand am 5. März 2007)
 
 Art. 1
 (1) Jedes Erzeugnis, das eine falsche oder irreführende Angabe trägt, durch die
@@ -145,7 +145,7 @@ SR 0.232.111.11
 
 Gewerblicher Rechtsschutz
 
-Geltungsbereich des Abkommens am 3. Dezember 2003
+Geltungsbereich am 5. März 200712
 Vertragsstaaten
 
 Ratifikation
@@ -162,9 +162,11 @@ Deutschland
 28. Juli
 Frankreich
 24. März
-Europäische Departemente,
-Überseeische Departemente und Gebiete
-22. März
+Überseeische Departemente
+24. März
+und Gebiete
+Iran
+18. März
 Irland
 17. April
 Israel
@@ -183,13 +185,15 @@ Moldau
 5. Januar
 Monaco
 2. September
+Montenegro
+18. Mai
 San Marino
 26. März
 Schweden
 14. August
 Schweiz
 25. Juni
-Serbien und Montenegro
+Serbien
 18. Februar
 Slowakei
 30. Dezember
@@ -201,6 +205,8 @@ Ungarn
 29. Dezember
 Vereinigtes Königreich
 6. September
+
+12
 
 4
 
@@ -225,6 +231,7 @@ In-Kraft-Treten
 1963
 
 1961
+2004 B
 1967 B
 1967 B
 1968 B
@@ -234,6 +241,7 @@ In-Kraft-Treten
 1967 B
 2001 B
 1961
+2000 B
 1991 B
 1969 B
 1962
@@ -244,6 +252,8 @@ In-Kraft-Treten
 1966 B
 1961
 
+1. Juni
+18. Juni
 9. Juni
 2. Juli
 29. Dezember
@@ -253,6 +263,7 @@ In-Kraft-Treten
 15. Mai
 5. April
 1. Juni
+3. Juni
 26. Juni
 3. Oktober
 1. Juni
@@ -263,6 +274,8 @@ In-Kraft-Treten
 23. März
 1. Juni
 
+1963
+2004
 1967
 1967
 1968
@@ -272,6 +285,7 @@ In-Kraft-Treten
 1967
 2001
 1963
+2006
 1991
 1969
 1963
@@ -281,3 +295,6 @@ In-Kraft-Treten
 1993
 1967
 1963
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).

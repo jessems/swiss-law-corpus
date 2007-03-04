@@ -4,8 +4,8 @@ sr: "0.232.111.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/141_138_145"
 title: "Accordo di Madrid sulla repressione delle false o ingannevoli indicazioni di provenienza, riveduto a Lisbona il 31 ottobre 1958"
 lang: "it"
-version: "2003-12-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/141_138_145/20031203/it/pdf-a/fedlex-data-admin-ch-eli-cc-1963-141_138_145-20031203-it-pdf-a.pdf"
+version: "2007-03-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/141_138_145/20070305/it/pdf-a/fedlex-data-admin-ch-eli-cc-1963-141_138_145-20070305-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 7 dicembre 19612
 Istrumento di ratificazione depositato dalla Svizzera il 25 giugno 1962
 Entrato in vigore per la Svizzera il 1° giugno 19633
 
-(Stato 13 aprile 2004)
+(Stato 5 marzo 2007)
 
 Art. 1
 (1) Qualsiasi prodotto recante una falsa o ingannevole indicazione di provenienza,
@@ -107,8 +107,8 @@ False indicazioni di provenienza – Acc. di Madrid riveduto a Lisbona
 
 0.232.111.13
 
-(2) I paesi in nome dei quali l’istrumento di ratifica non sarà stato depositato entro il
-termine di cui al comma precedente, saranno ammessi ad aderirvi al sensi
+(2) I paesi in nome dei quali l’istrumento di ratifica non sarà stato depositato entro
+il termine di cui al comma precedente, saranno ammessi ad aderirvi al sensi
 dell’articolo 16 della Convenzione generale6.
 (3) Il presente Atto sostituirà, nei rapporti tra i paesi ai quali esso si applica,
 l’Accordo concluso a Madrid il 14 aprile 18917 e gli Atti successivi di revisione8.
@@ -145,22 +145,25 @@ RS 0.232.111.11
 
 Proprietà industriale
 
-Campo d’applicazione dell’accordo il 3 dicembre 2003
+Campo d’applicazione il 5 marzo 200712
 Stati partecipanti
 
-Ratificazione
+Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
 Algeria
 Bulgaria
+Ceca, Repubblica
 Cuba
 Egitto
 Francia
-Dipartimenti europei e
-d'oltremare e territori
-d'oltremare
+Dipartimenti e territori
+d’oltremare
 Germania
 Giappone
+Iran
 Irlanda
 Israele
 Italia
@@ -168,10 +171,10 @@ Liechtenstein
 Marocco
 Moldova
 Monaco
+Montenegro
 Regno Unito
-Repubblica Ceca
 San Marino
-Serbia e Montenegro
+Serbia
 Slovacchia
 Spagna
 Svezia
@@ -180,31 +183,36 @@ Ungheria
 
 24 marzo
 29 aprile
+18 dicembre
 24 luglio
 3 dicembre
 24 marzo
 
 1972 A
 1975 A
+1992 S
 1964 A
 1974 A
 1961
 
 5 luglio
 12 agosto
+1° gennaio
 11 ottobre
 6 marzo
 1° giugno
 
 1972
 1975
+1993
 1964
 1975
 1963
 
-22 mazo
+24 marzo
 28 luglio
 18 giugno
+18 marzo
 17 aprile
 9 maggio
 15 agosto
@@ -212,8 +220,8 @@ Ungheria
 21 febbraio
 5 gennaio
 2 settembre
+18 maggio
 6 settembre
-18 dicembre
 26 marzo
 18 febbraio
 30 dicembre
@@ -225,15 +233,16 @@ Ungheria
 1961
 1961
 1965 A
+2004 A
 1967 A
 1967 A
 1968 A
-1972
+1972 A
 1967 A
 2001 A
 1961
+2000 A
 1961
-1992 S
 1991 A
 2000 A
 1992 S
@@ -243,7 +252,9 @@ Ungheria
 1966 A
 
 1° giugno
+1° giugno
 21 agosto
+18 giugno
 9 giugno
 2 luglio
 29 dicembre
@@ -251,8 +262,8 @@ Ungheria
 15 maggio
 5 aprile
 1° giugno
+3 giugno
 1° giugno
-1° gennaio
 26 giugno
 18 maggio
 1° gennaio
@@ -262,7 +273,9 @@ Ungheria
 23 marzo
 
 1963
+1963
 1965
+2004
 1967
 1967
 1968
@@ -270,8 +283,8 @@ Ungheria
 1967
 2001
 1963
+2006
 1963
-1993
 1991
 2000
 1993
@@ -280,6 +293,11 @@ Ungheria
 1963
 1967
 
+12
+
 4
 
 Entrata in vigore
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
