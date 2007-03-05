@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/900_900_900"
 title: "Vertrag vom 19. Juni 1970 über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens (PCT)"
 short: "PCT"
 lang: "de"
-version: "2006-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/900_900_900/20060505/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-900_900_900-20060505-de-pdf-a.pdf"
+version: "2007-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/900_900_900/20070306/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-900_900_900-20070306-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 29. November 19762
 Schweizerische Ratifikationsurkunde hinterlegt am 14. September 1977
 In Kraft getreten für die Schweiz am 24. Januar 1978
 
-(Stand am 6. Juni 2006)
+(Stand am 18. März 2007)
 
 Die Vertragsstaaten,
 In dem Wunsch, einen Beitrag für den Fortschritt von Wissenschaft und Technik zu
@@ -2409,7 +2409,7 @@ Geschehen in Washington am neunzehnten Juni tausendneunhundertsiebzig.
 
 Gewerblicher Rechtsschutz
 
-Geltungsbereich am 5. Mai 200657
+Geltungsbereich am 18. März 200757
 Vertragsstaaten
 
 Ratifikation
@@ -2427,6 +2427,7 @@ Antigua und Barbuda
 Armenien*
 Aserbaidschan
 Australien
+Bahrain*
 Barbados
 Belarus*
 Belgien
@@ -2440,11 +2441,12 @@ Burkina Faso
 China
 Hongkong
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
-Deutschland*
+Deutschland
 Dominica
 Ecuador
+El Salvador
 Estland
 Finnland*
 Frankreich*
@@ -2456,8 +2458,6 @@ Georgien*
 Ghana
 Grenada
 Griechenland
-Guinea
-Guinea-Bissau
 
 6. Juni
 2003
@@ -2471,6 +2471,7 @@ Guinea-Bissau
 1994 N
 25. September 1995 B
 31. Dezember 1979 B
+18. Dezember 2006 B
 12. Dezember 1984 B
 14. April
 1993 N
@@ -2502,6 +2503,8 @@ Guinea-Bissau
 1999 B
 7. Februar
 2001 B
+17. Mai
+2006 B
 24. Mai
 1994 B
 1. Juli
@@ -2521,6 +2524,8 @@ Guinea-Bissau
 25. Dezember 1995
 31. März
 1980
+18. März
+2007
 12. März
 1985
 25. Dezember 1991
@@ -2553,6 +2558,8 @@ Guinea-Bissau
 1999
 7. Mai
 2001
+17. August
+2006
 24. August
 1994
 1. Oktober
@@ -2571,9 +2578,6 @@ Guinea-Bissau
 1998 B
 9. Juli
 1990 B
-27. Februar
-1991 B
-12. September 1997 B
 
 25. Februar
 1978
@@ -2586,16 +2590,13 @@ Guinea-Bissau
 22. September 1998
 9. Oktober
 1990
-27. Mai
-1991
-12. Dezember 1997
 
 57
 
 46
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.232.141.1
 
@@ -2610,6 +2611,9 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Guatemala
+Guinea
+Guinea-Bissau
 Honduras
 Indien*
 Indonesien*
@@ -2640,7 +2644,9 @@ Litauen
 Luxemburg
 Madagaskar
 Malawi
+Malaysia*
 Mali
+Malta*
 Marokko
 Mauretanien
 Mazedonien
@@ -2648,13 +2654,13 @@ Mexiko
 Moldau*
 Monaco
 Mongolei
-Mosambik*
-Namibia
-Neuseeland
-Nicaragua
-Niederlande
-Aruba
+Montenegro
 
+14. Juli
+2006 B
+27. Februar
+1991 B
+12. September 1997 B
 20. März
 2006 B
 7. September 1998 B
@@ -2710,8 +2716,11 @@ Aruba
 1972
 16. Mai
 1972 B
+16. Mai
+2006 B
 19. Juli
 1984 B
+1. Dezember 2006 B
 8. Juli
 1999 B
 13. Januar
@@ -2726,15 +2735,13 @@ Aruba
 1979
 27. Februar
 1991 B
-18. Februar
-2000 B
-1. Oktober
-2003 B
-1. September 1992 B
-6. Dezember 2002 B
-10. April
-1979
+1. November 1996 B
 
+14. Oktober
+2006
+27. Mai
+1991
+12. Dezember 1997
 20. Juni
 2006
 7. Dezember 1998
@@ -2789,8 +2796,12 @@ Aruba
 1978
 24. Januar
 1978
+16. August
+2006
 19. Oktober
 1984
+1. März
+2007
 8. Oktober
 1999
 13. April
@@ -2804,17 +2815,8 @@ Aruba
 1979
 27. Mai
 1991
-18. Mai
-2000
-1. Januar
-2004
-1. Dezember 1992
-6. März
-2003
-10. Juli
-1979
-1. Januar
-1986
+3. Juni
+2006
 47
 
 0.232.141.1
@@ -2830,6 +2832,12 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Mosambik*
+Namibia
+Neuseeland
+Nicaragua
+Niederlande
+Aruba
 Niederländische Antillen
 Niger
 Nigeria
@@ -2850,7 +2858,7 @@ San Marino
 Schweden*
 Schweiz
 Senegal
-Serbien und Montenegro
+Serbien
 Seychellen
 Sierra Leone
 Simbabwe
@@ -2868,86 +2876,27 @@ Tansania
 Togo
 Trinidad und Tobago
 Tschad
-Tschechische Republik
-Tunesien*
-Türkei
-Turkmenistan*
-Uganda
-Ukraine*
 
+18. Februar
+2000 B
+1. Oktober
+2003 B
+1. September 1992 B
+6. Dezember 2002 B
 10. April
 1979
-21. Dezember 1992 B
-8. Februar
-2005 B
-1. Oktober
-1979
-26. Juli
-2001 B
-23. Januar
-1979
-14. März
-2003 B
-17. Mai
-2001
-25. September 1990 B
-24. August
-1992 B
-23. April
-1979
-29. Dezember 1977
-27. Juli
-2005 B
-30. Mai
-1996 B
-6. Mai
-2002 B
-15. August
-2001 B
-14. September 2004 B
-17. Februar
-1978
-14. September 1977
-8. März
-1972
-1. November 1996
-7. August
-2002 B
-17. März
-1997 B
-11. März
-1997 B
-23. November 1994 B
-30. Dezember 1992 N
-1. Dezember 1993 B
-16. August
-1989 B
-26. November 1981 B
-16. Dezember 1998 B
-16. Januar
-1984 B
-20. Juni
-1994 B
-26. März
-2003
-14. Februar
-1994 N
-14. Juni
-1999 B
-28. Januar
-1975
-10. Dezember 1993 B
-12. Februar
-1974 B
-18. Dezember 1992 N
-10. September 2001 B
-1. Oktober
-1995 B
-1. März
-1995 N
-9. November 1994 B
-21. September 1992 N
 
+18. Mai
+2000
+1. Januar
+2004
+1. Dezember 1992
+6. März
+2003
+10. Juli
+1979
+1. Januar
+1986
 10. Juli
 1979
 21. März
@@ -3015,17 +2964,73 @@ Ukraine*
 1994
 24. Januar
 1978
-1. Januar
-1993
-10. Dezember 2001
-1. Januar
-1996
-25. Dezember 1991
-9. Februar
-1995
-25. Dezember 1991
 
 48
+
+10. April
+1979
+21. Dezember 1992 B
+8. Februar
+2005 B
+1. Oktober
+1979
+26. Juli
+2001 B
+23. Januar
+1979
+14. März
+2003 B
+17. Mai
+2001
+25. September 1990 B
+24. August
+1992 B
+23. April
+1979
+29. Dezember 1977
+27. Juli
+2005 B
+30. Mai
+1996 B
+6. Mai
+2002 B
+15. August
+2001 B
+14. September 2004 B
+17. Februar
+1978
+14. September 1977
+8. März
+1972
+1. November 1996
+7. August
+2002 B
+17. März
+1997 B
+11. März
+1997 B
+23. November 1994 B
+30. Dezember 1992 N
+1. Dezember 1993 B
+16. August
+1989 B
+26. November 1981 B
+16. Dezember 1998 B
+16. Januar
+1984 B
+20. Juni
+1994 B
+26. März
+2003
+14. Februar
+1994 N
+14. Juni
+1999 B
+28. Januar
+1975
+10. Dezember 1993 B
+12. Februar
+1974 B
 
 0.232.141.1
 
@@ -3040,6 +3045,12 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Tschechische Republik
+Tunesien*
+Türkei
+Turkmenistan*
+Uganda
+Ukraine*
 Ungarn*
 Usbekistan*
 Vereinigte Arabische Emirate
@@ -3050,6 +3061,14 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+18. Dezember 1992 N
+10. September 2001 B
+1. Oktober
+1995 B
+1. März
+1995 N
+9. November 1994 B
+21. September 1992 N
 27. März
 1980
 18. August
@@ -3065,6 +3084,15 @@ Zypern
 1. Januar
 1998 B
 
+1. Januar
+1993
+10. Dezember 2001
+1. Januar
+1996
+25. Dezember 1991
+9. Februar
+1995
+25. Dezember 1991
 27. Juni
 1980
 25. Dezember 1991

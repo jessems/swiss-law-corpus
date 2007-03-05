@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/900_900_900"
 title: "Trattato di cooperazione del 19 giugno 1970 in materia di brevetti (PCT)"
 short: "PCT"
 lang: "it"
-version: "2006-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/900_900_900/20060505/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-900_900_900-20060505-it-pdf-a.pdf"
+version: "2007-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/900_900_900/20070306/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-900_900_900-20070306-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 29 novembre 19762
 Istrumento di ratificazione depositato dalla Svizzera il 14 settembre 1977
 Entrato in vigore per la Svizzera il 24 gennaio 1978
 
-(Stato 6 giugno 2006)
+(Stato 18 marzo 2007)
 
 Gli Stati contraenti,
 Desiderosi di contribuire allo sviluppo della scienza e della tecnica,
@@ -46,7 +46,7 @@ Art. 1
 Costituzione di una unione
 
 1) Gli Stati che fanno parte del presente trattato (denominati in seguito «Stati contraenti») sono costituiti in unione per la cooperazione nell’ambito del deposito, della
-ricerca e dell’esame delle domande di protezione delle invenzioni, nonchè per la
+ricerca e dell’esame delle domande di protezione delle invenzioni, nonché per la
 prestazione di servizi tecnici speciali. Questa unione è denominata Unione internazionale per la cooperazione in materia di brevetti.
 
 RU 1978 900; FF 1976 II 1
@@ -140,18 +140,18 @@ un «ufficio nazionale» va pure inteso quale riferimento a ogni amministrazione
 che questi Stati abbiano autorizzato detta amministrazione ad assumere gli
 obblighi e a esercitare i poteri che il presente trattato e il regolamento
 d’esecuzione attribuiscono agli uffici nazionali;
-xiii) si deve intendere per «ufficio designato» l’ufficio nazionale dello Stato designato dal depositante conformemente al capitolo 1 del presente trattato, nonchè ogni ufficio che agisca per questo Stato;
+xiii) si deve intendere per «ufficio designato» l’ufficio nazionale dello Stato designato dal depositante conformemente al capitolo 1 del presente trattato, nonché ogni ufficio che agisca per questo Stato;
 viv) si deve intendere per «ufficio eletto» l’ufficio nazionale dello Stato eletto dal
-depositante conformemente al capitolo Il del presente trattato, nonchè ogni
+depositante conformemente al capitolo Il del presente trattato, nonché ogni
 ufficio che agisca per questo Stato;
 xv) si deve intendere per «ufficio ricevente» l’ufficio nazionale o l’organizzazione intergovernativa dove la domanda è stata depositata;
 xvi) si deve intendere per «Unione» l’Unione internazionale di cooperazione in
 materia di brevetti;
 xvii) si deve intendere per «Assemblea» l’Assemblea dell’Unione;
-xviii) si deve intendere per «Organizzazione» l’Organìzzazione mondiale della
+xviii) si deve intendere per «Organizzazione» l’Organizzazione mondiale della
 proprietà intellettuale;
 xix) si deve intendere per «Ufficio internazionale» l’Ufficio internazionale
-dell’Organizzazione e, finchè esisteranno, gli Uffici internazionali riuniti per
+dell’Organizzazione e, finché esisteranno, gli Uffici internazionali riuniti per
 la protezione della proprietà intellettuale (BIRPI);
 xx) si deve intendere per «Direttore generale» il Direttore generale dell’Organizzazione e, finché i BIRPI esisteranno, il Direttore generale dei BIRPI.
 
@@ -312,7 +312,7 @@ Ufficio ricevente
 
 La domanda internazionale deve essere depositata presso l’ufficio ricevente prescritto, che la controlla e la tratta conformemente al presente trattato e al regolamento
 d’esecuzione11.
-Art.11
+Art. 11
 
 Data del deposito ed effetti della domanda internazionale
 
@@ -382,7 +382,7 @@ e all’amministrazione incaricata della ricerca internazionale
 («copia per l’ufficio ricevente»), un esemplare («esemplare originale») è trasmesso
 all’Ufficio internazionale e un altro esemplare («copia di ricerca») è trasmesso
 all’amministrazione competente incaricata della ricerca internazionale di cui
-all’articolo 16, conformemente al’regolamento d’esecuzione14.
+all’articolo 16, conformemente al regolamento d’esecuzione14.
 2) L’esemplare originale è considerato come l’esemplare autentico della domanda
 internazionale.
 12
@@ -560,7 +560,7 @@ e)
 Prima di decidere in merito alla nomina di un ufficio nazionale o di una
 organizzazione intergovernativa o In merito al prolungamento o alla revoca
 della nomina, l’Assemblea sente l’ufficio o l’organizzazione interessati e
-domanda il parere del Comitato di cooperazione tec nica di cui all’articolo
+domanda il parere del Comitato di cooperazione tecnica di cui all’articolo
 56, non appena esso sia stato istituito.
 
 Art. 17
@@ -619,7 +619,7 @@ b)
 La legislazione nazionale di ogni Stato designato può prescrivere che, quando l’ufficio nazionale di questo Stato stima giustificato l’invito, menzionato
 nel comma a), dell’amministrazione incaricata della ricerca internazionale, e
 quando il depositante non ha versato tutte le tasse addizionali, le parti della
-domanda internazionale che non hanno formato oggetto di una ricerca son o
+domanda internazionale che non hanno formato oggetto di una ricerca sono
 considerate come ritirate per quanto concerne gli effetti in questo Stato, a
 meno che il depositante versi una tassa particolare all’ufficio nazionale di
 detto Stato.
@@ -1068,7 +1068,7 @@ Art. 32
 
 Amministrazione incaricata dell’esame preliminare internazionale
 
-1) Lesame preliminare internazionale è eseguito dall’amministrazione incaricata
+1) L’esame preliminare internazionale è eseguito dall’amministrazione incaricata
 dell’esame preliminare internazionale.
 2) Per le richieste di esame preliminare internazionale di cui all’articolo 31.2)a) e
 all’articolo 31.2)b), l’ufficio ricevente o l’Assemblea, rispettivamente, precisa, in
@@ -1181,7 +1181,7 @@ parti della domanda internazionale che riguardano ciò che sembra costituire
 l’invenzione principale e, su questo punto, fornisce indicazioni nel rapporto.
 La legislazione nazionale di ogni Stato eletto può prevedere che, quando il
 suo ufficio nazionale stimi giustificato l’invito dell’amministrazione incaricata dell’esame preliminare, le parti della domanda internazionale che non
-riguardano l’invenzione principale siano considerate come ritirate, per quanto concerne gli effetti in questo Stato, a meno che il depositante nnon versi
+riguardano l’invenzione principale siano considerate come ritirate, per quanto concerne gli effetti in questo Stato, a meno che il depositante non versi
 una tassa particolare a questo ufficio.
 
 4) a)
@@ -1621,7 +1621,8 @@ essere assistito da supplenti, da consiglieri e da esperti.
 2) a)
 
 L’Assemblea:
-i) tratta tutte le questioni concernenti il mantenimento e lo sviluppo dell’Unione e l’applicazione del presente trattato;
+i) tratta tutte le questioni concernenti il mantenimento e lo sviluppo
+dell’Unione e l’applicazione del presente trattato;
 ii) svolge i compiti che le sono esplicitamente attribuiti in altre disposizioni del presente trattato;
 iii) impartisce all’Ufficio internazionale le direttive concernenti la preparazione delle conferenze di revisione;
 
@@ -1753,7 +1754,7 @@ iii) ...43
 30
 
 Modificata il 3 mag. 1984 (RU 1984 566).
-Lett. c originaria.
+Originaria lett. c).
 Modificato il 3 mag. 1984 (RU 1984 566).
 Abrogata il 3 mag. 1984 (RU 1984 566).
 
@@ -1917,7 +1918,7 @@ di tutti i pareri e di tutte le raccomandazioni del Comitato. Egli può aggiunge
 
 b)
 
-Il Comitato esecutivo può esprimere le sue opinioini circa i pareri o le raccomandazioni o qualsiasi altra attività del Comitato e può invitare
+Il Comitato esecutivo può esprimere le sue opinioni circa i pareri o le raccomandazioni o qualsiasi altra attività del Comitato e può invitare
 quest’ultimo a studiare questioni rientranti nella sua competenza e a presentare una relazione in merito. Il Comitato esecutivo può sottoporre all’Assemblea, con adeguati commenti, i pareri, le raccomandazioni e le relazioni del
 Comitato.
 
@@ -2011,7 +2012,8 @@ in base ai principi simili a quelli previsti nel paragrafo 5)b).
 c)
 
 Le modalità di versamento sono stabilite dall’Assemblea su proposta del
-Direttore generale e dopo aver consultato il Comitato di coordinamento dell’organizzazione.
+Direttore generale e dopo aver consultato il Comitato di coordinamento
+dell’organizzazione.
 
 d)
 
@@ -2477,7 +2479,7 @@ Fatto a Washington il diciannove giugno millenovecentosettanta.
 
 Cooperazione in materia di brevetti – Trattato
 
-Campo d’applicazione il 5 maggio 200656
+Campo d’applicazione il 18 marzo 200756
 Stati partecipanti
 
 Ratifica
@@ -2492,6 +2494,7 @@ Armenia*
 Australia
 Austria
 Azerbaigian
+Bahrein*
 Barbados
 Belarus*
 Belgio
@@ -2504,6 +2507,7 @@ Bulgaria
 Burkina Faso
 Camerun
 Canada
+Ceca, Repubblica
 Ciad
 Cina
 Hong Kong
@@ -2520,8 +2524,6 @@ Côte d’Ivoire
 Danimarca
 Dominica
 Ecuador
-Egitto
-Emirati Arabi Uniti
 
 4 luglio
 8 dicembre
@@ -2530,6 +2532,7 @@ Emirati Arabi Uniti
 31 dicembre
 23 gennaio
 25 settembre
+18 dicembre
 12 dicembre
 14 aprile
 14 settembre
@@ -2542,6 +2545,7 @@ Emirati Arabi Uniti
 21 dicembre
 15 marzo
 2 ottobre
+18 dicembre
 12 febbraio
 1° ottobre
 6 giugno
@@ -2558,8 +2562,6 @@ Emirati Arabi Uniti
 1° settembre
 7 maggio
 7 febbraio
-6 giugno
-10 dicembre
 
 56
 
@@ -2572,6 +2574,7 @@ Entrata in vigore
 1979 A
 1979
 1995 A
+2006 A
 1984 A
 1993 S
 1981
@@ -2584,6 +2587,7 @@ Entrata in vigore
 1988 A
 1973 A
 1989
+1992 S
 1974 A
 1993 A
 1997
@@ -2600,8 +2604,6 @@ Entrata in vigore
 1978
 1999 A
 2001 A
-2003
-1998 A
 
 4 ottobre
 8 marzo
@@ -2610,6 +2612,7 @@ Entrata in vigore
 31 marzo
 23 aprile
 25 dicembre
+18 marzo
 12 marzo
 25 dicembre
 14 dicembre
@@ -2622,6 +2625,7 @@ Entrata in vigore
 21 marzo
 24 gennaio
 2 gennaio
+1° gennaio
 24 gennaio
 1° gennaio
 1° luglio
@@ -2638,8 +2642,6 @@ Entrata in vigore
 1° dicembre
 7 agosto
 7 maggio
-6 settembre
-10 marzo
 
 1995
 2000
@@ -2648,6 +2650,7 @@ Entrata in vigore
 1980
 1979
 1995
+2007
 1985
 1991
 1981
@@ -2660,6 +2663,7 @@ Entrata in vigore
 1989
 1978
 1990
+1993
 1978
 1994
 1997
@@ -2676,11 +2680,9 @@ Entrata in vigore
 1978
 1999
 2001
-2003
-1999
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 43
 
@@ -2695,6 +2697,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Egitto
+El Salvador
+Emirati Arabi Uniti
 Estonia
 Filippine
 Finlandia*
@@ -2709,6 +2714,7 @@ Ghana
 Giappone
 Grecia
 Grenada
+Guatemala
 Guinea
 Guinea equatoriale
 Guinea-Bissau
@@ -2733,26 +2739,34 @@ Lussemburgo
 Macedonia
 Madagascar
 Malawi
-Mali
-Marocco
-Mauritania
-Messico
 
+6 giugno
+17 maggio
+10 dicembre
 24 maggio
 17 maggio
 1° luglio
 25 novembre
 
+2003
+2006 A
+1998 A
 1994 A
 2001
 1980
 1977
 
+6 settembre
+17 agosto
+10 marzo
 24 agosto
 17 agosto
 1° ottobre
 25 febbraio
 
+2003
+2006
+1999
 1994
 2001
 1980
@@ -2767,6 +2781,7 @@ Messico
 1° luglio
 9 luglio
 22 giugno
+14 luglio
 27 febbraio
 17 aprile
 12 settembre
@@ -2791,10 +2806,6 @@ Messico
 10 maggio
 27 marzo
 16 maggio
-19 luglio
-8 luglio
-13 gennaio
-1° ottobre
 
 1977
 1975 A
@@ -2805,6 +2816,7 @@ Messico
 1978
 1990 A
 1998 A
+2006 A
 1991 A
 2001 A
 1997 A
@@ -2829,10 +2841,6 @@ Messico
 1995 A
 1972
 1972 A
-1984 A
-1999 A
-1983 A
-1994 A
 
 25 febbraio
 24 gennaio
@@ -2843,6 +2851,7 @@ Messico
 1° ottobre
 9 ottobre
 22 settembre
+14 ottobre
 27 maggio
 17 luglio
 12 dicembre
@@ -2867,10 +2876,6 @@ Messico
 10 agosto
 24 gennaio
 24 gennaio
-19 ottobre
-8 ottobre
-13 aprile
-1° gennaio
 
 1978
 1978
@@ -2881,6 +2886,7 @@ Messico
 1978
 1990
 1998
+2006
 1991
 2001
 1997
@@ -2905,10 +2911,6 @@ Messico
 1995
 1978
 1978
-1984
-1999
-1983
-1995
 
 44
 
@@ -2927,9 +2929,16 @@ successione (S)
 
 Entrata in vigore
 
+Malaysia*
+Mali
+Malta*
+Marocco
+Mauritania
+Messico
 Moldova*
 Monaco
 Mongolia
+Montenegro
 Mozambico*
 Namibia
 Nicaragua
@@ -2947,7 +2956,6 @@ Portogallo
 Regno Unito*
 Isola di Man
 Rep. Centrafricana
-Repubblica Ceca
 Romania*
 Russia*
 Saint Kitts e Nevis
@@ -2956,23 +2964,24 @@ Saint Vincent e Grenadine
 San Marino
 Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Sierra Leone
 Singapore
 Siria
 Slovacchia
 Slovenia
 Spagna
-Sri Lanka
-Stati Uniti* **
-Sudafrica*
-Sudan
-Svezia*
-Svizzera
 
+16 maggio
+19 luglio
+1° dicembre
+8 luglio
+13 gennaio
+1° ottobre
 14 febbraio
 22 marzo
 27 febbraio
+1° novembre
 18 febbraio
 1° ottobre
 6 dicembre
@@ -2984,9 +2993,16 @@ Svizzera
 10 aprile
 10 aprile
 
+2006 A
+1984 A
+2006 A
+1999 A
+1983 A
+1994 A
 1994 S
 1979
 1991 A
+1996 A
 2000 A
 2003 A
 2002 A
@@ -3004,7 +3020,6 @@ Svizzera
 24 ottobre
 27 luglio
 15 settembre
-18 dicembre
 23 aprile
 29 dicembre
 27 luglio
@@ -3019,13 +3034,7 @@ Svizzera
 26 marzo
 30 dicembre
 1° dicembre
-16 agonsto
-26 novembre
-26 novembre
-16 dicembre
-16 gennaio
-17 febbraio
-14 settembre
+16 agosto
 
 2003 A
 1990 A
@@ -3033,7 +3042,6 @@ Svizzera
 1977
 1983
 1971 A
-1992 S
 1979
 1977
 2005 A
@@ -3049,16 +3057,17 @@ Svizzera
 1992 S
 1993 A
 1989 A
-1981 A
-1975
-1998 A
-1984 A
-1978
-1977
 
+16 agosto
+19 ottobre
+1° marzo
+8 ottobre
+13 aprile
+1° gennaio
 25 dicembre
 22 giugno
 27 maggio
+3 giugno
 18 maggio
 1° gennaio
 6 marzo
@@ -3076,7 +3085,6 @@ Svizzera
 24 gennaio
 29 ottobre
 24 gennaio
-1° gennaio
 23 luglio
 29 marzo
 27 ottobre
@@ -3092,16 +3100,17 @@ Svizzera
 1° gennaio
 1° marzo
 16 novembre
-26 febbraio
-24 gennaio
-16 marzo
-16 aprile
-17 maggio
-24 gennaio
 
+2006
+1984
+2007
+1999
+1983
+1995
 1991
 1979
 1991
+2006
 2000
 2004
 2003
@@ -3119,7 +3128,6 @@ Svizzera
 1978
 1983
 1978
-1993
 1979
 1978
 2005
@@ -3135,12 +3143,6 @@ Svizzera
 1993
 1994
 1989
-1982
-1978
-1999
-1984
-1978
-1978
 
 45
 
@@ -3155,6 +3157,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Sri Lanka
+Stati Uniti* **
+Sudafrica*
+Sudan
+Svezia*
+Svizzera
 Swaziland
 Tagikistan*
 Tanzania
@@ -3171,6 +3179,12 @@ Vietnam
 Zambia
 Zimbabwe
 
+26 novembre
+26 novembre
+16 dicembre
+16 gennaio
+17 febbraio
+14 settembre
 20 giugno
 14 febbraio
 14 giugno
@@ -3194,6 +3208,12 @@ Zimbabwe
 
 Entrata in vigore
 
+1981 A
+1975
+1998 A
+1984 A
+1978
+1977
 1994 A
 1994 S
 1999 A
@@ -3210,6 +3230,12 @@ Entrata in vigore
 2001 A
 1997 A
 
+26 febbraio
+24 gennaio
+16 marzo
+16 aprile
+17 maggio
+24 gennaio
 20 settembre
 25 dicembre
 14 settembre
@@ -3226,6 +3252,12 @@ Entrata in vigore
 15 novembre
 11 giugno
 
+1982
+1978
+1999
+1984
+1978
+1978
 1994
 1991
 1999
@@ -3244,6 +3276,6 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi francese e
-inglese si possono consultare sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale: http://www.wipo.int/treaties/fr/ od ottenere presso la Direzione del diritto
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi francesi e
+inglesi si possono consultare sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale: http://www.wipo.int/treaties/fr/ od ottenere presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
