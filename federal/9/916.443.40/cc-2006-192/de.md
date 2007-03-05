@@ -4,8 +4,8 @@ sr: "916.443.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/192"
 title: "Verordnung des BVET (1/06) vom 16. März 2006 über vorübergehende Massnahmen an der Grenze zur Bekämpfung der Klassischen Geflügelpest"
 lang: "de"
-version: "2007-01-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/192/20070130/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-192-20070130-de-pdf-a.pdf"
+version: "2007-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/192/20070306/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-192-20070306-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des BVET (1/06)
 über vorübergehende Massnahmen an der Grenze
 zur Bekämpfung der Klassischen Geflügelpest
-vom 16. März 2006 (Stand am 6. Februar 2007)
+vom 16. März 2006 (Stand am 6. März 2007)
 
 Das Bundesamt für Veterinärwesen,
 gestützt auf Artikel 24 Absatz 2 des Tierseuchengesetzes vom 1. Juli 19661
@@ -207,13 +207,13 @@ Kasachstan
 Laos
 Liberia
 Malaysia
-
 8
 
 4
 
-Bereinigt gemäss Ziff. II der V des BVET vom 22. Aug. 2006 (AS 2006 3725) und vom
-18. Jan. 2007 (AS 2007 299).
+Bereinigt gemäss Ziff. II der V des BVET vom 22. Aug. 2006 (AS 2006 3725) , vom 18.
+Jan. 2007 (AS 2007 299) und Ziff. I der V des BVET vom 20. Febr. 2007
+(AS 2007 583).
 
 Vorübergehende Massnahmen an der Grenze zur Bekämpfung
 der Klassischen Geflügelpest
@@ -232,6 +232,7 @@ Pakistan
 Russland
 Senegal
 Sierra Leone
+Südkorea
 Syrien
 Thailand
 Togo

@@ -4,8 +4,8 @@ sr: "916.443.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/192"
 title: "Ordinanza dell'UFV (1/06) del 16 marzo 2006 concernente misure provvisorie al confine per la lotta contro la peste aviaria classica"
 lang: "it"
-version: "2007-01-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/192/20070130/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-192-20070130-it-pdf-a.pdf"
+version: "2007-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/192/20070306/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-192-20070306-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza dell’UFV (1/06)
 concernente misure provvisorie al confine per la lotta
 contro la peste aviaria classica
-del 16 marzo 2006 (Stato 6 febbraio 2007)
+del 16 marzo 2006 (Stato 6 marzo 2007)
 
 L’Ufficio federale di veterinaria,
 visto l’articolo 24 capoverso 2 della legge del 1° luglio 19661 sulle epizoozie;
@@ -52,12 +52,6 @@ Paesi che, secondo l’articolo 40 capoverso 3bis dell’OITE, informano regolar
 sui risultati dei loro esami dei residui contenuti nella carne e che sono registrati nel pertinente elenco4 di Paesi dell’Ufficio federale di veterinaria
 (UFV) per l’importazione dei relativi prodotti;
 
-b.
-
-sottoprodotti di origine animale, a eccezione di trofei di caccia non preparati
-e di carcasse destinate all’alimentazione degli animali da zoo, provenienti da
-Paesi che, secondo l’articolo 40 capoverso 3bis OITE, informano regolarmente sulla situazione epizootica, sulla comparsa di focolai epizootici e sui
-
 RU 2006 1081
 1
 RS 916.40
@@ -74,8 +68,14 @@ L’elenco dei Paesi è ottenibile al seguente indirizzo internet: www.bvet.admi
 
 Agricoltura
 
+b.
+
+sottoprodotti di origine animale, a eccezione di trofei di caccia non preparati
+e di carcasse destinate all’alimentazione degli animali da zoo, provenienti da
+Paesi che, secondo l’articolo 40 capoverso 3bis OITE, informano regolarmente sulla situazione epizootica, sulla comparsa di focolai epizootici e sui
 risultati dei loro esami dei residui contenuti nella carne e che sono registrati
 nel pertinente elenco di Paesi dell’UFV per l’importazione dei relativi prodotti;
+
 c.
 
 guano.
@@ -189,6 +189,7 @@ Burkina Faso
 Cambogia
 Camerun
 Capo verde
+Corea del Sud
 Costa d’avorio
 Egitto
 Gambia
@@ -206,18 +207,18 @@ La parte settentrionale dell’isola di Cipro sulla quale il governo della Repub
 Cipro non esercita un controllo effettivo
 Laos
 Liberia
-Malesia
 8
 
 4
 
-Aggiornato dai n. II delle O dell'UFV del 22 ago. 2006 (RU 2006 3725) e del
-18 gen. 2007 (RU 2007 299).
+Aggiornato dai n. II delle O dell’UFV del 22 ago. 2006 (RU 2006 3725), del 18 gen. 2007
+(RU 2007 299) e dal n. I dell'O dell'UFV del 20 feb. 2007 (RU 2007 583).
 
 Misure provvisorie al confine per la lotta contro la peste aviaria
 
 916.443.40
 
+Malesia
 Mali
 Moldavia
 Mongolia
