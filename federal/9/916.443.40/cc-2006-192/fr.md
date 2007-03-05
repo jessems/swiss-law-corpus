@@ -4,8 +4,8 @@ sr: "916.443.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/192"
 title: "Ordonnance de l'OVF (1/06) du 16 mars 2006 instituant des mesures temporaires à la frontière pour lutter contre la peste aviaire classique"
 lang: "fr"
-version: "2007-01-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/192/20070130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-192-20070130-fr-pdf-a.pdf"
+version: "2007-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/192/20070306/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-192-20070306-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ pour lutter contre la peste aviaire classique
 
 916.443.40
 
-du 16 mars 2006 (Etat le 6 février 2007)
+du 16 mars 2006 (Etat le 6 mars 2007)
 
 L’Office vétérinaire fédéral,
 vu l’art. 24, al. 2 de la loi du 1er juillet 1966 sur les épizooties1,
@@ -196,6 +196,7 @@ Burkina Faso
 Cambodge
 Cameroun
 Cap-Vert
+Corée du Sud
 Côte d’Ivoire
 Egypte
 Gambie
@@ -212,19 +213,19 @@ Kazakhstan
 Laos
 Libéria
 Malaisie
-Mali
 
 8
 
 4
 
-Mise à jour selon le ch. II des O de l’OVF du 22 août 2006 (RO 2006 3725) et du
-18 janv. 2007 (RO 2007 299).
+Mise à jour selon le ch. II des O de l’OVF du 22 août 2006 (RO 2006 3725), du
+18 janv. 2007 (RO 2007 299) et le ch. I de l'O de l’OVF du 20 fév. 2007 (RO 2007 583).
 
 Mesures temporaires à la frontière pour lutter contre la peste aviaire classique
 
 916.443.40
 
+Mali
 Moldova
 Mongolie
 Myanmar
