@@ -4,8 +4,8 @@ sr: "0.312.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1152_1152_1152"
 title: "Convenzione europea del 24 novembre 1983 relativa al risarcimento delle vittime di reati violenti"
 lang: "it"
-version: "2004-08-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1152_1152_1152/20040817/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1152_1152_1152-20040817-it-pdf-a.pdf"
+version: "2007-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1152_1152_1152/20070307/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1152_1152_1152-20070307-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 20 giugno 19912
 Istrumento di ratificazione depositato dalla Svizzera il 7 settembre 1992
 Entrata in vigore per la Svizzera il 1° gennaio 1993
 
-(Stato 1° marzo 2005)
+(Stato 7 marzo 2007)
 
 Gli Stati membri del Consiglio d’Europa,
 firmatari della presente Convenzione,
@@ -222,14 +222,13 @@ d)
 qualsiasi altro atto, notificazione o comunicazione concernente la presente
 Convenzione.
 
-In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato la presente Convenzione.
-
 5
 
 0.312.5
 
 Repressione di taluni reati
 
+In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato la presente Convenzione.
 Fatto a Strasburgo, il 24 novembre 1983, in francese e in inglese, entrambi i testi
 facenti ugualmente fede, in un solo esemplare che sarà depositato negli archivi del
 Consiglio d’Europa. Il Segretario Generale del Consiglio d’Europa ne comunicherà
@@ -243,34 +242,44 @@ invitati ad aderire alla presente Convenzione.
 
 Risarcimento delle vittime di reati violenti
 
-Campo d'applicazione della convenzione il 17 agosto 2004
+Campo d'applicazione il 7 marzo 20074
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Albania*
+Austria*
 Azerbaigian
 Belgio
+Bosnia e Erzegovina
+Ceca, Repubblica*
 Cipro*
-Danimarca*
+Danimarcaa
+Estonia
 Finlandia
 Francia*
 Germania*
 Lussemburgo
 Norvegia
-Paesi Bassi*
+Paesi Bassib
 Portogallo
 Regno Unito
 Isola di Man
-Repubblica Ceca*
+Romania
 Spagna
 Svezia
 Svizzera
 
+26 novembre
+30 agosto
 28 marzo
 23 marzo
+25 aprile
+8 settembre
 17 gennaio
 9 ottobre
+26 gennaio
 15 novembre
 1° febbraio
 27 novembre
@@ -280,19 +289,22 @@ Svizzera
 13 agosto
 7 febbraio
 1° giugno
-8 settembre
+15 febbraio
 31 ottobre
 30 settembre
 7 settembre
 
-*
-
 Entrata in vigore
 
+2004
+2006 A
 2000 A
 2004
+2005
+2000
 2001
 1987
+2006
 1990
 1990
 1996
@@ -302,15 +314,20 @@ Entrata in vigore
 2001
 1990
 1995
-2000
+2006
 2001
 1988
 1992
 
+1° marzo
+1° dicembre
 1° luglio
 1° luglio
+1° agosto
+1° gennaio
 1° maggio
 1° febbraio
+1° maggio
 1° marzo
 1° giugno
 1° marzo
@@ -320,15 +337,20 @@ Entrata in vigore
 1° dicembre
 1° giugno
 1° giugno
-1° gennaio
+1° giugno
 1° febbraio
 1° gennaio
 1° gennaio
 
+2005
+2006
 2000
 2004
+2005
+2001
 2001
 1988
+2006
 1991
 1990
 1997
@@ -338,17 +360,27 @@ Entrata in vigore
 2001
 1990
 1995
-2001
+2006
 2002
 1989
 1993
 
-Riserve e dichiarazioni (gli * del campo d’applicazione non comprendono le dichiarazioni di
-tutti gli Stati partecipanti relative alle autorità competenti conformemente all’art. 12).
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
-essere consultati sul sito internet del Consiglio d’Europa:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm oppure ottenuti presso la Direzione
-del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+La Conv. non s'applica alle Isole Faeröer né alla Groenlandia.
+La Conv. s'applica al Regno in Europa.
+* Riserve e dichiarazioni (gli * del campo d’applicazione non comprendono le dichiarazioni di
+tutti gli Stati partecipanti relative alle autorità competenti, conformemente all’art. 12).
+Le riserve, dichiarazioni e autorità competenti non sono pubblicate nella RU. I testi francesi e
+inglesi si possono consultare sul sito Internet del Consiglio d’Europa:
+http://conventions.coe.int od ottenere presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione trattati internazionali, 3003 Berna.
+a
+
+b
+
+4
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del DFAE
+(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 7
 

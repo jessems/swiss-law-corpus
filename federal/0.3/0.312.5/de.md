@@ -4,8 +4,8 @@ sr: "0.312.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1152_1152_1152"
 title: "Europäisches Übereinkommen vom 24. November 1983 über die Entschädigung für Opfer von Gewalttaten"
 lang: "de"
-version: "2004-08-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1152_1152_1152/20040817/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1152_1152_1152-20040817-de-pdf-a.pdf"
+version: "2007-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1152_1152_1152/20070307/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1152_1152_1152-20070307-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 20. Juni 19912
 Schweizerische Ratifikationsurkunde hinterlegt am 7. September 1992
 In Kraft getreten für die Schweiz am 1. Januar 1993
 
-(Stand am 1. März 2005)
+(Stand am 7. März 2007)
 
 Die Mitgliedstaaten des Europarats,
 die dieses Übereinkommen unterzeichnen –
@@ -233,22 +233,27 @@ im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats ü
 
 Entschädigung für Opfer von Gewalttaten – Europäisches Übereink.
 
-Geltungsbereich des Übereinkommens am 17. August 2004
+Geltungsbereich am 7. März 20074
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Albanien*
 Aserbaidschan
 Belgien
-Dänemark*
+Bosnien und Herzegowina
+Dänemarka
 Deutschland*
+Estland
 Finnland
 Frankreich*
 Luxemburg
-Niederlande*
+Niederlandeb
 Norwegen
+Österreich*
 Portugal
+Rumänien
 Schweden
 Schweiz
 Spanien
@@ -257,16 +262,21 @@ Vereinigtes Königreich
 Insel Man
 Zypern*
 
+26. November
 28. März
 23. März
+25. April
 9. Oktober
 27. November
+26. Januar
 15. November
 1. Februar
 21. Mai
 16. Juli
 22. Juni
+30. August
 13. August
+15. Februar
 30. September
 7. September
 31. Oktober
@@ -277,18 +287,28 @@ Zypern*
 
 *
 
-In-Kraft-Treten
+a
+b
 
+4
+
+Inkrafttreten
+
+2004
 2000 B
 2004
+2005
 1987
 1996
+2006
 1990
 1990
 1985
 1984
 1992
+2006 B
 2001
+2006
 1988
 1992
 2001
@@ -297,16 +317,21 @@ In-Kraft-Treten
 1995
 2001
 
+1. März
 1. Juli
 1. Juli
+1. August
 1. Februar
 1. März
+1. Mai
 1. März
 1. Juni
 1. Februar
 1. Februar
 1. Oktober
 1. Dezember
+1. Dezember
+1. Juni
 1. Januar
 1. Januar
 1. Februar
@@ -315,16 +340,21 @@ In-Kraft-Treten
 1. Juni
 1. Mai
 
+2005
 2000
 2004
+2005
 1988
 1997
+2006
 1991
 1990
 1988
 1988
 1992
+2006
 2001
+2006
 1989
 1993
 2002
@@ -340,6 +370,11 @@ Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die fran
 und englischen Texte können auf der Internet-Seite des Europarates:
 http://conventions.coe.int/treaty/FR/cadreprincipal htm eingesehen oder bei der Direktion
 für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Das Übereinkommen gilt nicht für die Färöer-Inseln und Grönland.
+Das Übereinkommen gilt nur für das Königreich in Europa.
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 7
 
