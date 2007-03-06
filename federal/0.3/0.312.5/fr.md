@@ -4,8 +4,8 @@ sr: "0.312.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1152_1152_1152"
 title: "Convention européenne du 24 novembre 1983 relative au dédommagement des victimes d'infractions violentes"
 lang: "fr"
-version: "2004-08-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1152_1152_1152/20040817/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1152_1152_1152-20040817-fr-pdf-a.pdf"
+version: "2007-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1152_1152_1152/20070307/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1152_1152_1152-20070307-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 20 juin 19911
 Instrument de ratification déposé par la Suisse le 7 septembre 1992
 Entrée en vigueur pour la Suisse le 1er janvier 1993
 
-(Etat le 1er mars 2005)
+(Etat le 7 mars 2007)
 
 Les Etats membres du Conseil de l’Europe,
 signataires de la présente Convention,
@@ -77,7 +77,7 @@ aux ressortissants des Etats Parties à la présente Convention;
 
 b.
 
-aux ressortissants de tous les Etats membres du Conseil de l'Europe qui résident en permanence dans l’Etat sur le territoire duquel l’infraction a été
+aux ressortissants de tous les Etats membres du Conseil de l’Europe qui résident en permanence dans l’Etat sur le territoire duquel l’infraction a été
 commise.
 
 Art. 4
@@ -182,8 +182,7 @@ Dédommagement des victimes d’infractions violentes
 
 3. Toute déclaration faite en vertu des deux paragraphes précédents pourra être
 retirée, en ce qui concerne tout territoire désigné dans cette déclaration, par notification adressée au Secrétaire Général. Le retrait prendra effet le premier jour du mois
-qui suit l’expiration d’une période de six mois après la date de réception de la
-notification par le Secrétaire Général.
+qui suit l’expiration d’une période de six mois après la date de réception de la notification par le Secrétaire Général.
 Art. 18
 1. Tout Etat peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, déclarer faire usage
 d’une ou de plusieurs réserves.
@@ -240,36 +239,45 @@ l’Europe et à tout Etat invité à adhérer à la présente Convention.
 
 Dédommagement des victimes d’infractions violentes
 
-Champ d’application de la convention le 17 août 2004
+Champ d'application le 7 mars 20073
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Albanie*
 Allemagne*
+Autriche*
 Azerbaïdjan
 Belgique
+Bosnie et Herzégovine
 Chypre*
-Danemark*
+Danemark a
 Espagne
+Estonie
 Finlande
 France*
 Luxembourg
 Norvège
-Pays-Bas*
+Pays-Bas b
 Portugal
 République tchèque*
 Royaume-Uni
 Ile de Man
+Roumanie
 Suède
 Suisse
 
+26 novembre
 27 novembre
+30 août
 28 mars
 23 mars
+25 avril
 17 janvier
 9 octobre
 31 octobre
+26 janvier
 15 novembre
 1er février
 21 mai
@@ -279,19 +287,29 @@ Suisse
 8 septembre
 7 février
 1er juin
+15 février
 30 septembre
 7 septembre
 
 *
 
+a
+b
+
+3
+
 Entrée en vigueur
 
+2004
 1996
+2006 A
 2000 A
 2004
+2005
 2001
 1987
 2001
+2006
 1990
 1990
 1985
@@ -301,52 +319,63 @@ Entrée en vigueur
 2000
 1990
 1995
+2006
 1988
 1992
 
 1er mars
-1er juillet
-1er juillet
-1er mai
-1er février
-1er février
+2005
 1er mars
-1er juin
-1er février
-1er octobre
-1er février
-1er décembre
-1er janvier
-1er juin
-1er juin
-1er janvier
-1er janvier
-
 1997
+1er décembre 2006
+1er juillet
 2000
+1er juillet
 2004
+2005
+1er août
+1er mai
 2001
+1er février
 1988
 2002
+1er février
+1er mai
+2006
+1er mars
 1991
+1er juin
 1990
+1er février
 1988
-1992
+1er octobre 1992
+1er février
 1988
-2001
+1er décembre 2001
+1er janvier
 2001
 1990
+1er juin
+1er juin
 1995
+1er juin
+2006
 1989
+1er janvier
+1er janvier
 1993
 
 Réserves et déclarations (les * du champ d’application ci-dessus ne comprennent pas les
-déclarations de tous les Etats parties concernant les autorités compétentes, selon l'art. 12).
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou obtenus
-à la Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
+déclarations de tous les Etats parties concernant les autorités compétentes, selon art. 12).
+Les réserves, déclarations et autorités compétentes ne sont pas publiées au RO.
+Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
+du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
+La convention ne s'applique pas aux Iles Féroé ni au Groenland.
+La convention ne s'applique qu'au Royaume en Europe.
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 7
 
