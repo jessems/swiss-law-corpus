@@ -4,8 +4,8 @@ sr: "0.351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/46"
 title: "Zweites Zusatzprotokoll vom 8. November 2001 zum Europäischen Übereinkommen über die Rechtshilfe in Strafsachen"
 lang: "de"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-46-20050201-de-pdf-a.pdf"
+version: "2007-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20070307/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-46-20070307-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 19. März 20042
 Ratifikationsurkunde von der Schweiz hinterlegt am 4. Oktober 2004
 Inkrafttreten für die Schweiz am 1. Februar 2005
 
-(Stand am 25. Januar 2005)
+(Stand am 1. Mai 2007)
 
 Die Mitgliedstaaten des Europarats,
 die dieses Protokoll unterzeichnen,
@@ -389,8 +389,7 @@ kann – sofern die zuständigen Behörden der betroffenen Vertragsparteien eine
 entsprechende Vereinbarung getroffen haben – die betreffende Person zeitweilig in
 das Hoheitsgebiet der Vertragspartei überstellen, in dem die Ermittlung stattfinden
 soll.
-2. Die Vereinbarung erstreckt sich auf die Einzelheiten für die zeitweilige Überstellung der betreffenden Person und die Frist für deren Rücküberstellung in das
-Hoheitsgebiet der ersuchenden Vertragspartei.
+2. Die Vereinbarung erstreckt sich auf die Einzelheiten für die zeitweilige Überstellung der betreffenden Person und die Frist für deren Rücküberstellung in das Hoheitsgebiet der ersuchenden Vertragspartei.
 3. Ist die Zustimmung der betreffenden Person zu ihrer Überstellung erforderlich, so
 wird der ersuchten Vertragspartei unverzüglich eine Zustimmungserklärung oder
 eine Abschrift dieser Erklärung übermittelt.
@@ -621,8 +620,8 @@ unter Beachtung ihres innerstaatlichen Rechts und ihrer innerstaatlichen Verfahr
 vereinbart.
 3. Die verdeckten Ermittlungen werden nach dem innerstaatlichen Recht und den
 innerstaatlichen Verfahren der Vertragspartei durchgeführt, in deren Hoheitsgebiet
-sie stattfinden. Die beteiligten Vertragsparteien arbeiten zusammen, um die Vorbereitung und Überwachung der verdeckten Ermittlung sicherzustellen und um Vorkehrungen für die Sicherheit der verdeckt oder unter falscher Identität handelnden
-Beamten zu treffen.
+sie stattfinden. Die beteiligten Vertragsparteien arbeiten zusammen, um die Vorbereitung und Überwachung der verdeckten Ermittlung sicherzustellen und um
+Vorkehrungen für die Sicherheit der verdeckt oder unter falscher Identität handelnden Beamten zu treffen.
 4. Jede Vertragspartei gibt bei der Unterzeichnung oder bei der Hinterlegung ihrer
 Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde durch eine an den
 Generalsekretär des Europarats gerichtete Erklärung die Behörden an, die sie für die
@@ -923,7 +922,8 @@ Kündigung
 
 1. Jede Vertragspartei kann dieses Protokoll durch eine an den Generalsekretär des
 Europarats gerichtete Notifikation für sich kündigen.
-2. Die Kündigung wird am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von drei Monaten nach Eingang der Notifikation beim Generalsekretär folgt.
+2. Die Kündigung wird am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von drei Monaten nach Eingang der Notifikation beim Generalsekretär
+folgt.
 3. Die Kündigung des Übereinkommens hat ohne weiteres auch die Kündigung
 dieses Protokolls zur Folge.
 Art. 35
@@ -950,21 +950,26 @@ im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats ü
 
 Zweites Zusatzprot. zum Europäischen Übereinkommen
 
-Geltungsbereich des Protokolls am 18. November 2004
+Geltungsbereich am 1. Mai 200712
 Vertragsstaaten
 
 Ratifikation
 
-In-Kraft-Treten
+Inkrafttreten
 
 Albanien
 Bulgarien*
 Dänemark*
 Estland*
+Israel*
 Lettland*
 Litauen*
 Polen*
+Portugal*
+Rumänien*
 Schweiz*
+Slowakei*
+Tschechische Republik*
 
 20. Juni
 2002
@@ -973,14 +978,23 @@ Schweiz*
 15. Januar
 2003
 9. September 2004
+20. März
+2006 B
 30. März
 2004
 6. April
 2004
 9. Oktober
 2003
+16. Januar
+2007
+29. November 2004
 4. Oktober
 2004
+11. Januar
+2005
+1. März
+2006
 
 1. Februar
 2004
@@ -990,13 +1004,23 @@ Schweiz*
 1. Januar
 2005
 1. Juli
+2006
+1. Juli
 2004
 1. August
 2004
 1. Februar
 2004
+1. Mai
+2007
+1. März
+2005
 1. Februar
 2005
+1. Mai
+2005
+1. Juli
+2006
 
 *
 
@@ -1028,10 +1052,11 @@ Ersuchen um Abgabe von Strafregisterauszügen nach Artikel 4 Absatz 5.
 Wird ein Rechtshilfeersuchen wegen Dringlichkeit unmittelbar der zuständigen
 Behörde im ersuchten Staat übermittelt, so ist eine Kopie des Ersuchens und der
 Antwort an das Bundesamt für Justiz zu richten.
-Um die genaue Adresse des Bundesamtes für Justiz zu erhalten und um die örtlich
-zuständige schweizerische Justizbehörde zu bestimmen, an welche Rechtshilfeersuchen direkt gesandt werden können, kann die Orts- und Gerichtsdatenbank der
-Schweiz unter folgender Internetadresse abgerufen werden:
-http://www.elorge.admin.ch/
+
+12
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 21
 
@@ -1039,6 +1064,10 @@ http://www.elorge.admin.ch/
 
 Rechtshilfe
 
+Um die genaue Adresse des Bundesamtes für Justiz zu erhalten und um die örtlich
+zuständige schweizerische Justizbehörde zu bestimmen, an welche Rechtshilfeersuchen direkt gesandt werden können, kann die Orts- und Gerichtsdatenbank der
+Schweiz unter folgender Internetadresse abgerufen werden:
+http://www.elorge.admin.ch/
 Art. 6 (Justizbehörden)
 Die Schweiz erklärt, dass als schweizerische Justizbehörden im Sinne des Übereinkommens und des Protokolls gelten:
 –
@@ -1065,7 +1094,7 @@ Entscheide in Verfahren strafrechtlicher Angelegenheiten fällenden Behörden.
 
 Das genaue Verzeichnis der schweizerischen Justizbehörden ist unter folgender
 Internetadresse abrufbar:
-http://www.ofj.admin.ch/rhf/d/service/recht/direktverkehr-d.pdf
+http://www.rhf.admin.ch/etc/medialib/data/rhf.Par.0002.File.tmp/direktverkehrd.pdf
 Art. 17 Abs. 4 (Grenzüberschreitende Observation)
 Die Schweiz erklärt, dass für die Erledigung von Ersuchen nach Artikel 17 folgende
 Behörden zuständig sind:
@@ -1084,8 +1113,7 @@ an die Strafverfolgungsbehörden des Bundes; oder
 
 –
 
-an die Strafverfolgungsbehörden des Kantons, auf dessen Gebiet der
-Grenzübertritt voraussichtlich erfolgen soll.
+an die Strafverfolgungsbehörden des Kantons, auf dessen Gebiet der Grenzübertritt voraussichtlich erfolgen soll.
 
 Im Zweifelsfall können Ersuchen nach Artikel 17 Absatz 1 an das Bundesamt für
 Justiz in Bern und Ersuchen nach Artikel 17 Absatz 2 an das Bundesamt für Polizei
