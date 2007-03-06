@@ -4,8 +4,8 @@ sr: "0.232.145.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262"
 title: "Traité de Budapest du 28 avril 1977 sur la reconnaissance internationale du dépôt des micro-organismes aux fins de la procédure en matière de brevets"
 lang: "fr"
-version: "2005-10-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20051012/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20051012-fr-pdf-a.pdf"
+version: "2007-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20070307/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20070307-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 10 mars 19811
 Instrument de ratification déposé par la Suisse le 19 mai 1981
 Entré en vigueur pour la Suisse le 19 août 1981
 
-(Etat le 8 novembre 2005)
+(Etat le 7 mars 2007)
 
 Dispositions introductives
 Art. 1
@@ -367,7 +367,7 @@ retirer sa déclaration visée à l’alinéa 1) a) par notification adressée a
 reçu la notification. Aucune notification de retrait selon le présent alinéa n’est recevable durant une période de cinq ans à compter de la date à laquelle la déclaration a
 pris effet.
 4) Le retrait, visé à l’alinéa 2) ou 3), par une organisation intergouvernementale de
-propriété industrielle dont la communication selon J'articule 7.1) a abouti à
+propriété industrielle dont la communication selon J’articule 7.1) a abouti à
 l’acquisition, par une institution de dépôt, du statut d’autorité de dépôt internationale
 entraîne la cessation de ce statut un an après la date à laquelle le Directeur général a
 reçu la notification de retrait.
@@ -574,7 +574,7 @@ Revision du Traité
 1) Le présent Traité peut être revisé périodiquement par des conférences des Etats
 contractants.
 2) La convocation des conférences de revision est décidée par l’Assemblée.
-3) Les articles 10 et Il peuvent être modifiés soit par une conférence de revision,
+3) Les articles 10 et 11 peuvent être modifiés soit par une conférence de revision,
 soit conformément à l’article 14.
 Art. 14
 
@@ -760,7 +760,7 @@ Fait à Budapest, le vingt-huit avril mil neuf cent soixante-dix-sept.
 
 Propriété industrielle
 
-Champ d’application le 12 octobre 2005
+Champ d’application le 7 mars 20075
 Etats parties
 
 Ratification
@@ -785,6 +785,7 @@ Corée (Sud)
 Croatie
 Cuba
 Danemark
+El Salvador
 Espagne
 Estonie
 Etats-Unis
@@ -792,6 +793,8 @@ Finlande
 France
 Géorgie
 Grèce
+Guatemala
+Honduras
 Hongrie
 Inde
 Irlande
@@ -803,12 +806,6 @@ Kazakhstan
 Kirghizistan
 Lettonie
 Liechtenstein
-Lituanie
-Macédoine
-Mexique
-Moldova
-Monaco
-Norvège
 
 14 avril
 19 juin
@@ -827,6 +824,7 @@ Norvège
 25 novembre
 19 novembre
 1er avril
+17 mai
 19 décembre
 14 juin
 24 septembre
@@ -834,6 +832,8 @@ Norvège
 21 février
 30 mai
 30 juillet
+14 juin
+20 mars
 11 juillet
 17 septembre
 15 septembre
@@ -845,12 +845,8 @@ Norvège
 17 février
 29 septembre
 19 mai
-9 février
-30 mai
-21 décembre
-14 février
-23 octobre
-1er octobre
+
+5
 
 14
 
@@ -873,6 +869,7 @@ Entrée en vigueur
 1999 A
 1993 A
 1985
+2006 A
 1980
 1996 A
 1979
@@ -880,6 +877,8 @@ Entrée en vigueur
 1980
 2005 A
 1993 A
+2006 A
+2006 A
 1978
 2001 A
 1999 A
@@ -891,12 +890,6 @@ Entrée en vigueur
 2003 A
 1994 A
 1981 A
-1998 A
-2002 A
-2000 A
-1994 S
-1998 A
-1985
 
 14 juillet
 19 septembre
@@ -915,6 +908,7 @@ Entrée en vigueur
 25 février
 19 février
 1er juillet
+17 août
 19 mars
 14 septembre
 19 août
@@ -922,6 +916,8 @@ Entrée en vigueur
 19 août
 30 septembre
 30 octobre
+14 octobre
+20 juin
 19 août
 17 décembre
 15 décembre
@@ -933,12 +929,9 @@ Entrée en vigueur
 17 mai
 29 décembre
 19 août
-9 mai
-30 août
-21 mars
-25 décembre
-23 janvier
-1er janvier
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 1997
 2003
@@ -957,6 +950,7 @@ Entrée en vigueur
 2000
 1994
 1985
+2006
 1981
 1996
 1980
@@ -964,6 +958,8 @@ Entrée en vigueur
 1980
 2005
 1993
+2006
+2006
 1980
 2001
 1999
@@ -975,12 +971,6 @@ Entrée en vigueur
 2003
 1994
 1981
-1998
-2002
-2001
-1991
-1999
-1986
 
 0.232.145.1
 
@@ -993,12 +983,28 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Lituanie
+9 février
+Macédoine
+30 mai
+Mexique
+21 décembre
+Moldova
+14 février
+Monaco
+23 octobre
+Monténégro
+25 novembre
+Nicaragua
+10 mai
+Norvège
+1er octobre
 Organisation eurasienne des
 brevets (OEAB)*
 5 janvier
 Organisation européenne des
-brevets (OEB)*
 26 août
+brevets (OEB)*
 Organisation régionale africaine
 de la propriété industrielle
 (ARIPO)*
@@ -1025,7 +1031,7 @@ Royaume-Uni
 29 septembre
 Russie
 22 janvier
-Serbie-et-Monténégro
+Serbie
 25 novembre
 Singapour
 23 novembre
@@ -1050,6 +1056,33 @@ Ukraine
 *
 
 Entrée en vigueur
+
+1998 A
+2002 A
+2000 A
+1994 S
+1998 A
+1993 A
+2006 A
+1985
+
+9 mai
+30 août
+21 mars
+25 décembre
+23 janvier
+3 juin
+10 août
+1er janvier
+
+1998
+2002
+2001
+1991
+1999
+2006
+2006
+1986
 
 2000
 
@@ -1137,17 +1170,17 @@ Entrée en vigueur
 
 Déclarations, voir ci-après.
 
-Déclarations
-Organisation eurasienne des brevets (OEAB)
-L’Organisation eurasienne des brevets a présenté, le 5 janvier 2000, une déclaration
-aux termes de laquelle, conformément à l’art. 9.1)a), elle accepte l’obligation de reconnaissance prévue à l’art. 3.1)a), l’obligation concernant les exigences visées à
-l’art. 3.2) et tous les effets des dispositions du Traité et de son Règlement d’exécution qui sont applicables aux organisations intergouvernementales de propriété industrielle.
 15
 
 0.232.145.1
 
 Propriété industrielle
 
+Déclarations
+Organisation eurasienne des brevets (OEAB)
+L’Organisation eurasienne des brevets a présenté, le 5 janvier 2000, une déclaration
+aux termes de laquelle, conformément à l’art. 9.1)a), elle accepte l’obligation de reconnaissance prévue à l’art. 3.1)a), l’obligation concernant les exigences visées à
+l’art. 3.2) et tous les effets des dispositions du Traité et de son Règlement d’exécution qui sont applicables aux organisations intergouvernementales de propriété industrielle.
 Organisation européenne des brevets (OEB)
 Même déclaration que celle de l’Organisation eurasienne des brevets, présentée le 10
 août 1998.

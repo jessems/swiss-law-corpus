@@ -4,8 +4,8 @@ sr: "0.232.145.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262"
 title: "Budapester Vertrag vom 28. April 1977 über die internationale Anerkennung der Hinterlegung von Mikroorganismen für die Zwecke von Patentverfahren"
 lang: "de"
-version: "2005-10-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20051012/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20051012-de-pdf-a.pdf"
+version: "2007-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20070307/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20070307-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 10. März 19812
 Schweizerische Ratifikationsurkunde hinterlegt am 19. Mai 1981
 In Kraft getreten für die Schweiz am 19. August 1981
 
-(Stand am 8. November 2005)
+(Stand am 7. März 2007)
 
 Einleitende Bestimmungen
 Art. 1
@@ -722,7 +722,7 @@ Geschehen zu Budapest am achtundzwanzigsten April neunzehnhundertsiebenundsiebzi
 
 Hinterlegung von Mikroorganismen – Budapester Vertrag
 
-Geltungsbereich am 12. Oktober 2005
+Geltungsbereich am 7. März 20076
 Vertragsstaaten
 
 Ratifikation
@@ -730,6 +730,10 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
+Afrikanische Regionale Organisation für geistiges Eigentum
+(ARIPO)*
+10. August
+1998
 Albanien
 19. Juni
 2003 B
@@ -758,9 +762,20 @@ Dänemark
 Deutschland
 20. Oktober
 1980
+El Salvador
+17. Mai
+2006 B
 Estland
 14. Juni
 1996 B
+Eurasische Patentorganisation
+5. Januar
+2000
+(EAPO)*
+Europäische Patentorganisation
+(EPO)*
+26. August
+1980
 Finnland
 1. Juni
 1985
@@ -773,6 +788,12 @@ Georgien
 Griechenland
 30. Juli
 1993 B
+Guatemala
+14. Juni
+2006 B
+Honduras
+20. März
+2006 B
 Indien
 17. September 2001 B
 Irland
@@ -804,44 +825,11 @@ Kroatien
 25. November 1999 B
 Kuba
 19. November 1993 B
-Lettland
-29. September 1994 B
-Liechtenstein
-19. Mai
-1981 B
-Litauen
-9. Februar
-1998 B
-Mazedonien
-30. Mai
-2002 B
-Mexiko
-21. Dezember 2000 B
-Moldau
-14. Februar
-1994 N
-Monaco
-23. Oktober
-1998 B
-Niederlande
-2. April
-1987
-Aruba
-2. April
-1987
-Niederländische Antillen
-2. April
-1987
-Norwegen
-1. Oktober
-1985
-Organisation eurasienne des brevets
-(OEAB)*
-5. Januar
-2000
+6
 
 In-Kraft-Treten
 
+10. November 1998
 19. September 2003
 6. März
 2005
@@ -860,13 +848,24 @@ In-Kraft-Treten
 1985
 20. Januar
 1981
+17. August
+2006
 14. September 1996
+5. April
+
+2000
+
+26. November 1980
 1. September 1985
 19. August
 1980
 30. September 2005
 30. Oktober
 1993
+14. Oktober
+2006
+20. Juni
+2006
 17. Dezember 2001
 15. Dezember 1999
 23. März
@@ -890,6 +889,126 @@ In-Kraft-Treten
 2000
 19. Februar
 1994
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
+15
+
+0.232.145.1
+
+Gewerblicher Rechtsschutz
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+In-Kraft-Treten
+
+Lettland
+Liechtenstein
+Litauen
+Mazedonien
+Mexiko
+Moldau
+Monaco
+Montenegro
+Nicaragua
+Niederlande
+Aruba
+Niederländische Antillen
+Norwegen
+Österreich
+Philippinen
+Polen
+Portugal
+Rumänien
+Russland*
+Schweden
+Schweiz
+Serbien
+Singapur
+Slowakei
+Slowenien
+Spanien
+Südafrika
+Tadschikistan
+Trinidad und Tobago
+Tschechische Republik
+Tunesien
+Türkei
+Ukraine
+Ungarn
+Usbekistan
+Vereinigte Staaten
+Vereinigtes Königreich
+
+29. September 1994 B
+19. Mai
+1981 B
+9. Februar
+1998 B
+30. Mai
+2002 B
+21. Dezember 2000 B
+14. Februar
+1994 N
+23. Oktober
+1998 B
+25. November 1993 B
+10. Mai
+2006 B
+2. April
+1987
+2. April
+1987
+2. April
+1987
+1. Oktober
+1985
+26. Januar
+1984
+21. Juli
+1981 B
+22. Juni
+1993 B
+16. Juli
+1997 B
+25. Juni
+1999 B
+22. Januar
+1981
+23. Juni
+1983
+19. Mai
+1981
+25. November 1993 B
+23. November 1994 B
+30. Dezember 1992 N
+12. Dezember 1997 B
+19. Dezember 1980
+14. April
+1997 B
+14. Februar
+1994 N
+10. Dezember 1993 B
+18. Dezember 1992 N
+23. Februar
+2004 B
+31. August
+1998 B
+2. April
+1997 B
+11. Juli
+1978
+12. Oktober
+2001 B
+24. September 1979
+29. September 1980
+
 29. Dezember 1994
 19. August
 1981
@@ -902,109 +1021,17 @@ In-Kraft-Treten
 25. Dezember 1991
 23. Januar
 1999
+3. Juni
+2006
+10. August
+2006
 2. Juli
 1987
 2. Juli
-1987
 2. Juli
 1987
 1. Januar
 1986
-5. April
-
-2000
-
-15
-
-0.232.145.1
-
-Vertragsstaaten
-
-Gewerblicher Rechtsschutz
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-
-Organisation européenne des brevets
-(OEB)*
-26. August
-1980
-Organisation régionale africaine
-de la propriété industrielle
-(ARIPO)*
-10. August
-1998
-Österreich
-26. Januar
-1984
-Philippinen
-21. Juli
-1981 B
-Polen
-22. Juni
-1993 B
-Portugal
-16. Juli
-1997 B
-Rumänien
-25. Juni
-1999 B
-Russland*
-22. Januar
-1981
-Schweden
-23. Juni
-1983
-Schweiz
-19. Mai
-1981
-Serbien und Montenegro
-25. November 1993 B
-Singapur
-23. November 1994 B
-Slowakei
-30. Dezember 1992 N
-Slowenien
-12. Dezember 1997 B
-Spanien
-19. Dezember 1980
-Südafrika
-14. April
-1997 B
-Tadschikistan
-14. Februar
-1994 N
-Trinidad und Tobago
-10. Dezember 1993 B
-Tschechische Republik
-18. Dezember 1992 N
-Tunesien
-23. Februar
-2004 B
-Türkei
-31. August
-1998 B
-Ukraine
-2. April
-1997 B
-Ungarn
-11. Juli
-1978
-Usbekistan
-12. Oktober
-2001 B
-Vereinigte Staaten
-24. September 1979
-Vereinigtes Königreich
-29. September 1980
-*
-
-In-Kraft-Treten
-
-26. November 1980
-10. November 1998
 26. April
 1984
 21. Oktober
@@ -1049,28 +1076,30 @@ In-Kraft-Treten
 1980
 29. Dezember 1980
 
-Vorbehalte und Erklärungen siehe hiernach
-
-Erklärungen
-Organisation eurasienne des brevets (OEAB)
-Die Organisation eurasienne des brevets (OEAB) hat am 5. Januar 2000 eine Erklärung eingereicht, wonach sie in Anwendung von Artikel 9. 1)a) die in Artikel 3. 1)a)
-vorgesehene Anerkennungsverpflichtung, die Verpflichtung betreffend die in Artikel
-3.2) vorgesehenen Erfordernisse sowie alle Wirkungen der auf zwischenstaatliche
-Organisationen für gewerbliches Eigentum anwendbaren Bestimmungen dieses
-Vertrags und der Ausführungsordnung anerkennt.
+*
 
 16
+
+Vorbehalte und Erklärungen siehe hiernach
 
 Hinterlegung von Mikroorganismen – Budapester Vertrag
 
 0.232.145.1
 
-Organisation européenne des brevets (OEB)
-Gleiche Erklärung wie die Organisation eurasienne des brevets, eingereicht am
-26. August 1980.
-Organisation régionale africaine de la propriété industrielle (ARIPO)
-Gleiche Erklärung wie die Organisation eurasienne des brevets, eingereicht am
-10. August 1998.
+Erklärungen
+Eurasische Patentorganisation (EAPO)
+Die Eurasische Patentorganisation (EAPO) hat am 5. Januar 2000 eine Erklärung
+eingereicht, wonach sie in Anwendung von Artikel 9. 1)a) die in Artikel 3. 1)a)
+vorgesehene Anerkennungsverpflichtung, die Verpflichtung betreffend die in Artikel
+3.2) vorgesehenen Erfordernisse sowie alle Wirkungen der auf zwischenstaatliche
+Organisationen für gewerbliches Eigentum anwendbaren Bestimmungen dieses
+Vertrags und der Ausführungsordnung anerkennt.
+Europäische Patentorganisation (EPO)
+Gleiche Erklärung wie die Eurasische Patentorganisation, eingereicht am 26. August
+1980.
+Afrikanische Regionale Organisation für geistiges Eigentum (ARIPO)
+Gleiche Erklärung wie die Eurasische Patentorganisation, eingereicht am 10. August
+1998.
 
 17
 
