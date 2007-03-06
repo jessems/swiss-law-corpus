@@ -4,8 +4,8 @@ sr: "0.632.208"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/568"
 title: "Übereinkommen vom 9. Dezember 2002 zur Gründung der Agentur für Internationale Handelsinformation und -kooperation (AITIC) als zwischenstaatliche Organisation (mit Anhang)"
 lang: "de"
-version: "2006-05-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/568/20060512/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-568-20060512-de-pdf-a.pdf"
+version: "2007-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/568/20070307/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-568-20070307-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 21. März 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 12. März 2004
 In Kraft getreten für die Schweiz am 30. April 2004
 
-(Stand am 22. August 2006)
+(Stand am 30. März 2007)
 
 Die Parteien an diesem Übereinkommen,
 in Anbetracht der zunehmenden Bedeutung des internationalen Handels als Motor
@@ -458,7 +458,7 @@ Wechselkursen vom 12. Sept. 2002. Es handelt sich ausschliesslich um Richtwerte.
 
 Gründung der AITIC als zwischenstaatliche Organisation - Übereink.
 
-Geltungsbereich am 12. Mai 20065
+Geltungsbereich am 30. März 20075
 Vertragsstaaten
 
 Ratifikation
@@ -496,16 +496,16 @@ Jemen
 Jordanien
 Kambodscha
 Kap Verde
+Kirgisistan
 Kongo (Brazzaville)
+Kongo (Kinshasa)
+Kuba
+Laos
+Madagaskar
 Mali
 Marokko
 Mauretanien
 Mauritius
-Moldau
-Mongolei
-Montenegro
-Mosambik
-Nicaragua
 
 22. Dezember 2004 U
 10. Januar
@@ -548,23 +548,21 @@ Nicaragua
 3. März
 2003 U
 12. November 2003 U
+21. September 2006 B
 3. Februar
 2003 U
+23. November 2006
+27. Februar
+2007
+28. November 2006 B
+3. Januar
+2007
 13. Dezember 2004 U
 14. Juni
 2005 B
 23. Juli
 2003 U
 24. März
-2003 U
-17. Dezember 2004
-18. März
-2005
-2. Juni
-2005 B
-11. März
-2004 U
-10. Oktober
 2003 U
 
 21. Januar
@@ -620,21 +618,19 @@ Nicaragua
 2004
 30. April
 2004
+21. Oktober
+2006
 30. April
 2004
+23. Dezember 2006
+29. März
+2007
+28. Dezember 2006
+2. Februar
+2007
 12. Januar
 2005
 14. Juli
-2005
-30. April
-2004
-30. April
-2004
-16. Januar
-2005
-17. April
-2005
-2. Juli
 2005
 30. April
 2004
@@ -644,7 +640,7 @@ Nicaragua
 5
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 11
 
@@ -661,29 +657,43 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Moldau
+Mongolei
+Montenegro
+Mosambik
+Nicaragua
 Niederlande
 Nigeria
 Ruanda
-St. Lucia
 Sambia
 Samoa
 Schweden
 Schweiz
 Sri Lanka
+St. Lucia
 Togo
+Trinidad und Tobago
 Tschad
+Tunesien
 Uganda
 Vanuatu
 Vereinigtes Königreich
 Zentralafrikanische Republik
 
+17. Dezember 2004
+18. März
+2005
+2. Juni
+2005 B
+11. März
+2004 U
+10. Oktober
+2003 U
 22. Januar
 2004
 31. Januar
 2003 U
 17. Dezember 2004 U
-21. Juni
-2005 B
 9. Dezember 2002 U
 17. Juni
 2005 B
@@ -692,9 +702,15 @@ Zentralafrikanische Republik
 2004
 20. Mai
 2003 U
+21. Juni
+2005 B
 9. Dezember 2002 U
+28. Februar
+2007 B
 28. April
 2004 U
+12. Juli
+2006
 13. Dezember 2004 U
 12. September 2003 U
 8. Februar
@@ -702,17 +718,24 @@ Zentralafrikanische Republik
 30. März
 2005 B
 
+16. Januar
+17. April
+2. Juli
+30. April
+30. April
 30. April
 30. April
 16. Januar
-21. Juli
 30. April
 17. Juli
 30. April
 30. April
 30. April
+21. Juli
 30. April
+30. März
 28. Mai
+11. August
 12. Januar
 30. April
 10. März
@@ -720,17 +743,24 @@ Zentralafrikanische Republik
 
 12
 
-2004
-2004
 2005
 2005
-2004
 2005
 2004
 2004
 2004
 2004
+2005
 2004
+2005
+2004
+2004
+2004
+2005
+2004
+2007
+2004
+2006
 2005
 2004
 2005
