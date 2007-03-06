@@ -4,8 +4,8 @@ sr: "0.351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/46"
 title: "Deuxième Protocole additionnel du 8 novembre 2001 à la Convention européenne d'entraide judiciaire en matière pénale"
 lang: "fr"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-46-20050201-fr-pdf-a.pdf"
+version: "2007-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20070307/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-46-20070307-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 19 mars 20041
 Instrument de ratification déposé par la Suisse le 4 octobre 2004
 Entré en vigueur pour la Suisse le 1er février 2005
 
-(Etat le 19 avril 2005)
+(Etat le 1er mai 2007)
 
 Les Etats membres du Conseil de l’Europe,
 signataires du présent Protocole,
@@ -431,8 +431,7 @@ Entraide judiciaire
 
 2. Les actes de procédure et les décisions judiciaires sont accompagnés d’une note
 indiquant que le destinataire peut obtenir de l’autorité identifiée dans la note des
-informations sur ses droits et obligations concernant la remise des pièces. Les
-dispositions du par. 3 de l’art. 15 du présent Protocole s’appliquent à cette note.
+informations sur ses droits et obligations concernant la remise des pièces. Les dispositions du par. 3 de l’art. 15 du présent Protocole s’appliquent à cette note.
 3. Les dispositions des art. 8, 9 et 12 de la Convention s’appliquent par analogie à la
 remise par voie postale.
 4. Les dispositions des par. 1, 2 et 3 de l’art. 15 du présent Protocole s’appliquent
@@ -904,27 +903,38 @@ ainsi qu’à tout Etat non membre ayant adhéré à la Convention.
 
 Entraide judiciaire
 
-Champ d’application du Protocole le 18 novembre 2004
+Champ d’application le 1er mai 20077
 Etats parties
 
 Ratification
+Adhésion (A)
 
 Albanie
 Bulgarie*
 Danemark*
 Estonie*
+Israël*
 Lettonie*
 Lituanie*
 Pologne*
+Portugal*
+République tchèque*
+Roumanie*
+Slovaquie*
 Suisse*
 
 20 juin
 11 mai
 15 janvier
 9 septembre
+20 mars
 30 mars
 6 avril
 9 octobre
+16 janvier
+1er mars
+29 novembre
+11 janvier
 4 octobre
 
 *
@@ -935,34 +945,47 @@ Entrée en vigueur
 2004
 2003
 2004
+2006 A
 2004
 2004
 2003
-2004
-
-1er février
-1er septembre
-1er février
-1er janvier
-1er juillet
-1er août
-1er février
-1er février
-
-2004
-2004
+2007
+2006
 2004
 2005
 2004
+
+1er février
+2004
+1er septembre 2004
+1er février
+2004
+1er janvier
+2005
+2006
+1er juillet
+1er juillet
+2004
+1er août
 2004
 2004
+1er février
+1er mai
+2007
+1er juillet
+2006
+2005
+1er mars
+1er mai
+2005
+1er février
 2005
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
 RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-du Conseil de l’Europe: http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou
-obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+du Conseil de l’Europe : http://conventions.coe.int ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 Réserves et déclarations
 Suisse
@@ -987,16 +1010,20 @@ Lorsqu’en cas d’urgence, une demande d’entraide judiciaire est présentée
 réponse doit être communiquée à l’Office fédéral de la justice.
 Pour obtenir les coordonnées de l’Office fédéral de la justice et pour déterminer
 l’autorité judiciaire suisse compétente à raison du lieu à laquelle les demandes
-d’entraide judiciaire peuvent être adressées directement, la banque de données des
-localités et tribunaux suisses peut être consultée en ligne à l’adresse suivante:
-http://www.elorge.admin.ch
+7
 
 20
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 Convention européenne d'entraide judiciaire en matière pénale - Prot. add.
 
 0.351.12
 
+d’entraide judiciaire peuvent être adressées directement, la banque de données des
+localités et tribunaux suisses peut être consultée en ligne à l’adresse suivante:
+http://www.elorge.admin.ch
 Art. 6 (Autorités judiciaires)
 La Suisse déclare que les autorités suivantes sont considérées comme autorités judiciaires suisses aux fins de la Convention et du Protocole:
 –
@@ -1022,7 +1049,8 @@ pénales, à décerner des mandats de répression et à prendre des décisions d
 une procédure liée à une cause pénale.
 
 La liste détaillée des autorités judiciaires suisses peut être consultée en ligne à
-l’adresse suivante: http://www.ofj.admin.ch/rhf/d/service/recht/direktverkehr-f.pdf
+l’adresse suivante:
+http://www.rhf.admin.ch/etc/medialib/data/rhf.Par.0003.File.tmp/direktverkehr-f.pdf
 Art. 17, par. 4 (Observation transfrontalière)
 La Suisse déclare que les autorités suivantes sont compétentes pour exécuter les
 demandes au titre de l’art. 17:
@@ -1062,6 +1090,12 @@ commence.
 Art. 19, par. 4 (Enquêtes discrètes)
 La Suisse déclare que les autorités suivantes sont compétentes pour exécuter les
 demandes au titre de l’art. 19:
+21
+
+0.351.12
+
+Entraide judiciaire
+
 –
 
 le Ministère public (Procureur général) de la Confédération et les juges
@@ -1071,11 +1105,6 @@ d’instruction fédéraux;
 
 les autorités de poursuite pénale du canton sur le territoire duquel l’enquête
 transfrontalière commence.
-21
-
-0.351.12
-
-Entraide judiciaire
 
 Art. 26, par. 5 (Protection des données)
 La Suisse exige que les données à caractère personnel qu’elle transmet à une autre
@@ -1084,12 +1113,12 @@ consentement de la personne concernée qu’avec l’accord de l’Office fédé
 justice aux fins d’une procédure pour laquelle la Suisse aurait pu, selon les termes de
 la Convention ou du Protocole, refuser ou limiter la transmission ou l’utilisation de
 données à caractère personnel.
-Art. 27 (Autorités administratives)7
+Art. 27 (Autorités administratives)8
 La Suisse déclare que sont considérées comme autorités administratives suisses au
 sens de l’art. 1, par. 3, de la Convention les services administratifs de la Confédération et des cantons qui, en vertu du droit fédéral ou cantonal, peuvent poursuivre des
 infractions et qui sont habilités, lorsque l’enquête est terminée, à demander l’ouverture d’une procédure judiciaire pouvant déboucher sur une condamnation pénale.
 
-7
+8
 
 22
 

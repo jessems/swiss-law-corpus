@@ -4,8 +4,8 @@ sr: "0.351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/46"
 title: "Secondo Protocollo addizionale dell' 8 novembre 2001 alla Convenzione europea di assistenza giudiziaria in materia penale"
 lang: "it"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-46-20050201-it-pdf-a.pdf"
+version: "2007-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20070307/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-46-20070307-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 19 marzo 20042
 Strumento di ratifica depositato dalla Svizzera il 4 ottobre 2004
 Entrato in vigore per la Svizzera il 1° febbraio 2005
 
-(Stato 25 gennaio 2005)
+(Stato 1° maggio 2007)
 
 Gli Stati membri del Consiglio d’Europa,
 firmatari del presente Protocollo,
@@ -364,7 +364,7 @@ Restituzione
 in buona fede, può mettere a disposizione della Parte richiedente, ai fini della restituzione al legittimo proprietario, i beni ottenuti attraverso reati.
 2. Nell’applicazione degli articoli 3 e 6 della Convenzione, la Parte richiesta può
 rinunciare alla restituzione dei beni prima o dopo la loro consegna alla Parte richiedente qualora ciò possa favorire la riconsegna di detti beni al legittimo proprietario.
-Restano impregiudicati i diritti dei terzi in buona fede.
+Restano pregiudicati i diritti dei terzi in buona fede.
 3. Nel caso di una rinuncia alla restituzione dei beni prima della loro consegna alla
 Parte richiedente, la Parte richiesta non fa valere alcun diritto di garanzia o alcun
 altro diritto all’impugnazione a norma delle disposizioni della legislazione fiscale o
@@ -679,14 +679,13 @@ ottenibili dalle autorità competenti delle Parti interessate possono essere uti
 (b) per l’individuazione, l’indagine e il perseguimento di altri reati, previo
 accordo della Parte in cui è stata ottenuta l’informazione. Detto consenso
 può essere negato soltanto qualora l’uso in questione mettesse a repentaglio
-le indagini penali nella Parte interessata o qualora quest’ultima potesse
-rifiutare l’assistenza giudiziaria;
+le indagini penali nella Parte interessata o qualora quest’ultima potesse rifiutare l’assistenza giudiziaria;
 (c) per scongiurare una minaccia immediata e grave alla sicurezza pubblica,
 impregiudicate le disposizioni del punto b in caso di successivo avvio di
 un’indagine penale;
 (d) per altri scopi entro i limiti convenuti dalle Parti che hanno costituito la
 squadra.
-11. Le disposizioni del presente articolo lasciano impregiudicata ogni altra vigente
+11. Le disposizioni del presente articolo lasciano pregiudicata ogni altra vigente
 disposizione o intesa concernente la costituzione o l’attività di squadre investigative
 comuni.
 12. Nella misura consentita dal diritto delle Parti interessate o dalle disposizioni di
@@ -923,27 +922,37 @@ d’Europa. Il Segretario Generale del Consiglio d’Europa ne trasmette copia c
 
 Assistenza giudiziaria
 
-Campo d’applicazione del protocollo il 18 novembre 2004
-Stati Parte
+Campo d'applicazione il 1° maggio 20078
+Stati partecipanti
 
 Ratifica
 
 Albania
 Bulgaria*
+Ceca, Repubblica*
 Danimarca*
 Estonia*
+Israele*
 Lettonia*
 Lituania*
 Polonia*
+Portogallo*
+Romania*
+Slovacchia*
 Svizzera*
 
 20 giugno
 11 maggio
+1° marzo
 15 gennaio
 9 settembre
+20 marzo
 30 marzo
 6 aprile
 9 ottobre
+16 gennaio
+29 novembre
+11 gennaio
 4 ottobre
 
 *
@@ -952,37 +961,51 @@ Entrata in vigore
 
 2002
 2004
+2006
 2003
 2004
+2006 A
 2004
 2004
 2003
+2007
+2004
+2005
 2004
 
 1° febbraio
 1° settembre
+1° luglio
 1° febbraio
 1° gennaio
 1° luglio
+1° luglio
 1° agosto
 1° febbraio
+1° maggio
+1° marzo
+1° maggio
 1° febbraio
 
 2004
 2004
+2006
 2004
 2005
+2006
 2004
 2004
 2004
+2007
+2005
+2005
 2005
 
-Riserve e dichiarazioni, vedi qui appresso.
+Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della
 Svizzera. I testi francesi e inglesi si possono consultare sul sito Internet del Consiglio
-d’Europa: http://conventions.coe.int/treaty/FR/cadreprincipal.htm od ottenere presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
-3003 Berna.
+d’Europa: http://conventions.coe.int od ottenere presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 
 Dichiarazioni
 Svizzera
@@ -1006,18 +1029,23 @@ le domande di estratti del casellario giudiziale, secondo l’articolo 4 paragra
 
 Se, in casi urgenti, una domanda di assistenza giudiziaria è presentata direttamente
 all’autorità competente dello Stato richiesto, una copia della domanda e della risposta dev’essere comunicata all’Ufficio federale di giustizia.
-Per ottenere le coordinate dell’Ufficio federale di giustizia e per determinare
-l’autorità giudiziaria svizzera territorialmente competente alla quale possono essere
-indirizzate direttamente le domande di assistenza giudiziaria, la banca dati delle
-località e dei tribunali svizzeri può essere consultata al seguente sito Internet:
-http://www.elorge.admin.ch
+
+8
 
 20
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 Assistenza giudiziaria in materia penale - Secondo protocollo addizionale
 
 0.351.12
 
+Per ottenere le coordinate dell’Ufficio federale di giustizia e per determinare
+l’autorità giudiziaria svizzera territorialmente competente alla quale possono essere
+indirizzate direttamente le domande di assistenza giudiziaria, la banca dati delle
+località e dei tribunali svizzeri può essere consultata al seguente sito Internet:
+http://www.elorge.admin.ch
 Art. 6 (Autorità giudiziarie)
 La Svizzera dichiara che le autorità seguenti sono considerate autorità giudiziarie
 svizzere ai fini della Convenzione e del Protocollo:
@@ -1042,8 +1070,9 @@ l’Ufficio federale di giustizia;
 le autorità abilitate dal diritto cantonale o federale a istruire cause penali, a
 emettere decreti d’accusa e a prendere decisioni in un procedimento connesso a una causa penale.
 
-L’elenco dettagliato delle autorità giudiziarie può essere consultato al seguente sito
-Internet: http://www.ofj.admin.ch/rhf/d/service/recht/direktverkehr-f.pdf
+L’elenco dettagliato delle autorità giudiziarie svizzere può essere consultato al
+seguente sito Internet:
+http://www.rhf.admin.ch/etc/medialib/data/rhf.Par.0004.File.tmp/direktverkehr-i.pdf
 Art. 17 par. 4 (Osservazione transfrontaliera)
 La Svizzera dichiara che le autorità seguenti sono competenti a dar seguito alle
 domande di cui all’articolo 17:
