@@ -4,8 +4,8 @@ sr: "0.632.208"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/568"
 title: "Accord du 9 décembre 2002 instituant l'Agence de coopération et d'information pour le commerce international (ACICI) en tant qu'organisation intergouvernementale (avec annexe)"
 lang: "fr"
-version: "2006-05-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/568/20060512/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-568-20060512-fr-pdf-a.pdf"
+version: "2007-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/568/20070307/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-568-20070307-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 21 mars 20031
 Instrument de ratification déposé par la Suisse le 12 mars 2004
 Entré en vigueur pour la Suisse le 30 avril 2004
 
-(Etat le 22 août 2006)
+(Etat le 30 mars 2007)
 
 Les Parties au présent Accord,
 prenant note de l’importance grandissante du commerce international en tant que
@@ -472,7 +472,7 @@ Agence de coopération et d'information pour le commerce international - Ac.
 
 0.632.208
 
-Champ d’application le 12 mai 20064
+Champ d’application le 30 mars 20074
 Etats parties
 
 Ratification
@@ -494,6 +494,8 @@ Burundi
 Cambodge
 Cap-Vert
 Congo (Brazzaville)
+Congo (Kinshasa)
+Cuba
 Danemark
 Dominique
 Equateur
@@ -510,17 +512,15 @@ Honduras
 Irlande
 Jamaïque
 Jordanie
+Kirghizistan
+Laos
+Madagascar
 Mali
 Maroc
 Maurice
 Mauritanie
 Moldova
 Mongolie
-Monténégro
-Mozambique
-Nicaragua
-Nigéria
-Ouganda
 
 22 décembre
 10 janvier
@@ -533,6 +533,8 @@ Ouganda
 3 mars
 12 novembre
 3 février
+23 novembre
+27 février
 9 décembre
 19 octobre
 11 novembre
@@ -549,17 +551,15 @@ Ouganda
 13 février
 23 décembre
 7 juillet
+21 septembre
+28 novembre
+3 janvier
 13 décembre
 14 juin
 24 mars
 23 juillet
 17 décembre
 18 mars
-2 juin
-11 mars
-10 octobre
-31 janvier
-13 décembre
 
 21 janvier
 30 avril
@@ -572,6 +572,8 @@ Ouganda
 30 avril
 30 avril
 30 avril
+23 décembre
+29 mars
 30 avril
 18 novembre
 11 décembre
@@ -588,17 +590,15 @@ Ouganda
 30 avril
 22 janvier
 30 avril
+21 octobre
+28 décembre
+2 février
 12 janvier
 14 juillet
 30 avril
 30 avril
 16 janvier
 17 avril
-2 juillet
-30 avril
-30 avril
-30 avril
-12 janvier
 
 4
 
@@ -613,6 +613,8 @@ Ouganda
 2003 Si
 2003 Si
 2003 Si
+2006
+2007
 2002 Si
 2005 A
 2005
@@ -629,17 +631,15 @@ Ouganda
 2004
 2004 Si
 2003 Si
+2006 A
+2006 A
+2007
 2004 Si
 2005 A
 2003 Si
 2003 Si
 2004
 2005
-2005 A
-2004 Si
-2003 Si
-2003 Si
-2004 Si
 
 2005
 2004
@@ -652,6 +652,8 @@ Ouganda
 2004
 2004
 2004
+2006
+2007
 2004
 2005
 2005
@@ -668,20 +670,18 @@ Ouganda
 2004
 2005
 2004
+2006
+2006
+2007
 2005
 2005
 2004
 2004
 2005
-2005
-2005
-2004
-2004
-2004
 2005
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 11
 
@@ -697,6 +697,11 @@ Signature sans
 réserve de ratification
 (Si)
 
+Monténégro
+Mozambique
+Nicaragua
+Nigéria
+Ouganda
 Pays-Bas
 République centrafricaine
 République dominicaine
@@ -709,10 +714,17 @@ Suède
 Suisse
 Tchad
 Togo
+Trinité-et-Tobago
+Tunisie
 Vanuatu
 Yémen
 Zambie
 
+2 juin
+11 mars
+10 octobre
+31 janvier
+13 décembre
 22 janvier
 30 mars
 9 décembre
@@ -725,6 +737,8 @@ Zambie
 12 mars
 28 avril
 9 décembre
+28 février
+12 juillet
 12 septembre
 25 mars
 9 décembre
@@ -733,6 +747,11 @@ Zambie
 
 Entrée en vigueur
 
+2005 A
+2004 Si
+2003 Si
+2003 Si
+2004 Si
 2004
 2005 A
 2002 Si
@@ -745,10 +764,17 @@ Entrée en vigueur
 2004
 2004 Si
 2002 Si
+2007 A
+2006
 2003 Si
 2003 Si
 2002 Si
 
+2 juillet
+30 avril
+30 avril
+30 avril
+12 janvier
 30 avril
 29 avril
 30 avril
@@ -761,22 +787,31 @@ Entrée en vigueur
 30 avril
 28 mai
 30 avril
+30 mars
+11 août
 30 avril
 30 avril
 30 avril
 
-2004
-2005
-2004
-2005
-2005
-2005
 2005
 2004
 2004
 2004
+2005
+2004
+2005
+2004
+2005
+2005
+2005
+2005
 2004
 2004
+2004
+2004
+2004
+2007
+2006
 2004
 2004
 2004
