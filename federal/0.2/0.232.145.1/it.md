@@ -4,8 +4,8 @@ sr: "0.232.145.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262"
 title: "Trattato di Budapest del 28 aprile 1977 sul riconoscimento internazionale del deposito dei microrganismi ai fini della procedura in materia di brevetti"
 lang: "it"
-version: "2005-10-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20051012/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20051012-it-pdf-a.pdf"
+version: "2007-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20070307/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20070307-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 10 marzo 19812
 Istrumento di ratificazione depositato dalla Svizzera il 19 maggio 1981
 Entrato in vigore per la Svizzera il 19 agosto 1981
 
-(Stato 8 novembre 2005)
+(Stato 7 marzo 2007)
 
 Disposizioni introduttive
 Art. 1
@@ -781,7 +781,7 @@ Fatto a Budapest, il ventotto aprile millenovecentosettantasette.
 
 Proprietà industriale
 
-Campo d'applicazione il 12 ottobre 2005
+Campo d’applicazione il 7 marzo 20076
 Stati partecipanti
 
 Ratifica
@@ -798,12 +798,14 @@ Belarus
 Belgio
 Bulgaria
 Canada
+Ceca, Repubblica
 Cina
 Corea (Nord)
 Corea (Sud)
 Croazia
 Cuba
 Danimarca
+El Salvador
 Estonia
 Filippine
 Finlandia
@@ -812,6 +814,8 @@ Georgia
 Germania
 Giappone
 Grecia
+Guatemala
+Honduras
 India
 Irlanda
 Islanda
@@ -824,9 +828,6 @@ Liechtenstein
 Lituania
 Macedonia
 Messico
-Moldova
-Monaco
-Norvegia
 
 19 giugno
 6 dicembre
@@ -837,12 +838,14 @@ Norvegia
 15 settembre
 19 luglio
 21 giugno
+18 dicembre
 1° aprile
 21 novembre
 28 dicembre
 25 novembre
 19 novembre
 1° aprile
+17 maggio
 14 giugno
 21 luglio
 1° giugno
@@ -851,6 +854,8 @@ Norvegia
 20 ottobre
 19 maggio
 30 luglio
+14 giugno
+20 marzo
 17 settembre
 15 settembre
 23 dicembre
@@ -863,9 +868,8 @@ Norvegia
 9 febbraio
 30 maggio
 21 dicembre
-14 febbraio
-23 ottobre
-1° ottobre
+
+6
 
 14
 
@@ -880,12 +884,14 @@ Entrata in vigore
 1983 A
 1978
 1996 A
+1992 S
 1995 A
 2001 A
 1987 A
 1999 A
 1993 A
 1985
+2006 A
 1996 A
 1981 A
 1985
@@ -894,6 +900,8 @@ Entrata in vigore
 1980
 1980 A
 1993 A
+2006 A
+2006 A
 2001 A
 1999 A
 1994 A
@@ -906,9 +914,6 @@ Entrata in vigore
 1998 A
 2002 A
 2000 A
-1994 S
-1998 A
-1985
 
 19 settembre
 6 marzo
@@ -919,12 +924,14 @@ Entrata in vigore
 15 dicembre
 19 agosto
 21 settembre
+1° gennaio
 1° luglio
 21 febbraio
 28 marzo
 25 febbraio
 19 febbraio
 1° luglio
+17 agosto
 14 settembre
 21 ottobre
 1° settembre
@@ -933,6 +940,8 @@ Entrata in vigore
 20 gennaio
 19 agosto
 30 ottobre
+14 ottobre
+20 giugno
 17 dicembre
 15 dicembre
 23 marzo
@@ -945,9 +954,9 @@ Entrata in vigore
 9 maggio
 30 agosto
 21 marzo
-25 dicembre
-23 gennaio
-1° gennaio
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 2003
 2005
@@ -958,12 +967,14 @@ Entrata in vigore
 1983
 1980
 1996
+1993
 1995
 2002
 1988
 2000
 1994
 1985
+2006
 1996
 1981
 1985
@@ -972,6 +983,8 @@ Entrata in vigore
 1981
 1980
 1993
+2006
+2006
 2001
 1999
 1995
@@ -984,9 +997,6 @@ Entrata in vigore
 1998
 2002
 2001
-1991
-1999
-1986
 
 0.232.145.1
 
@@ -999,14 +1009,22 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Organisation eurasienne des brevets
+Moldova
+14 febbraio
+Monaco
+23 ottobre
+Montenegro
+25 novembre
+Nicaragua
+10 maggio
+Norvegia
+1° ottobre
+Organisation eurasienne des brevets 5 gennaio
 (OEAB)*
-5 gennaio
-Organisation européenne des brevets
+Organisation européenne des brevets26 agosto
 (OEB)*
-26 agosto
-Organisation régionale africaine de
-la propriété industrielle (ARIPO)* 10 agosto
+Organisation régionale africaine de 10 agosto
+la propriété industrielle (ARIPO)*
 Paesi Bassi
 2 aprile
 Antille olandesi
@@ -1019,13 +1037,11 @@ Portogallo
 16 luglio
 Regno Unito
 29 settembre
-Repubblica Ceca
-18 dicembre
 Romania
 25 giugno
 Russia
 22 gennaio
-Serbia e Montenegro
+Serbia
 25 novembre
 Singapore
 23 novembre
@@ -1061,10 +1077,25 @@ Uzbekistan
 
 Entrata in vigore
 
+1994 S
+1998 A
+1993 A
+2006 A
+1985
 2000
 
+25 dicembre
+23 gennaio
+3 giugno
+10 agosto
+1° gennaio
 5 aprile
 
+1991
+1999
+2006
+2006
+1986
 2000
 
 1980
@@ -1074,13 +1105,17 @@ Entrata in vigore
 1980
 
 1998
+
+10 novembre
+
+1998
+
 1987
 1987
 1987
 1993 A
 1997 A
 1980
-1992 S
 1999 A
 1981
 1993 A
@@ -1100,14 +1135,12 @@ Entrata in vigore
 1978
 2001 A
 
-10 novembre
 2 luglio
 2 luglio
 2 luglio
 22 settembre
 16 ottobre
 29 dicembre
-1° gennaio
 25 settembre
 22 aprile
 25 febbraio
@@ -1127,14 +1160,12 @@ Entrata in vigore
 19 agosto
 12 gennaio
 
-1998
 1987
 1987
 1987
 1993
 1997
 1980
-1993
 1999
 1981
 1994
@@ -1156,18 +1187,18 @@ Entrata in vigore
 
 Riserve e dichiarazioni, vedi qui appresso.
 
-Dichiarazioni
-Organisation eurasienne des brevets (OEAB)
-L’Organisation eurasienne des brevets ha presentato, il 5 gennaio 2000, una dichiarazione ai termini della quale accetta, giusta l’articolo 9.1) a), l’obbligo di
-riconoscimento previsto all’articolo 3.1) a), l’obbligo concernente le esigenze di cui
-all’articolo 3.2) e tutti gli effetti delle disposizioni del Trattato e del Regolamento
-d’esecuzione applicabili alle organizzazioni intergovernative di proprietà industriale.
 15
 
 0.232.145.1
 
 Proprietà industriale
 
+Dichiarazioni
+Organisation eurasienne des brevets (OEAB)
+L’Organisation eurasienne des brevets ha presentato, il 5 gennaio 2000, una dichiarazione ai termini della quale accetta, giusta l’articolo 9.1) a), l’obbligo di
+riconoscimento previsto all’articolo 3.1) a), l’obbligo concernente le esigenze di cui
+all’articolo 3.2) e tutti gli effetti delle disposizioni del Trattato e del Regolamento
+d’esecuzione applicabili alle organizzazioni intergovernative di proprietà industriale.
 Organisation européenne des brevets (OEB)
 Medesima dichiarazione dell’Organisation eurasienne des brevets.
 Organisation régionale africaine de la propriété industrielle (ARIPO)
