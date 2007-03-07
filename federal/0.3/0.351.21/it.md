@@ -4,8 +4,8 @@ sr: "0.351.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/713_713_713"
 title: "Protocollo addizionale del 15 marzo 1978 alla Convenzione europea nel campo dell'informazione sul diritto estero"
 lang: "it"
-version: "2004-07-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/713_713_713/20040730/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-713_713_713-20040730-it-pdf-a.pdf"
+version: "2007-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/713_713_713/20070308/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-713_713_713-20070308-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 13 dicembre 19842
 Istrumento di ratificazione depositato dalla Svizzera l’11 marzo 1985
 Entrato in vigore per la Svizzera il 12 giugno 1985
 
-(Stato 21 dicembre 2004)
+(Stato 8 marzo 2007)
 
 Gli Stati membri del Consiglio d’Europa, firmatari del presente Protocollo,
 viste le disposizioni della Convenzione europea nel campo dell’informazione sul
@@ -241,18 +241,20 @@ conforme a ognuno degli Stati firmatari e aderenti.
 
 Assistenza giudiziaria
 
-Campo di applicazione del Protocollo addizionale il 30 luglio 2004
+Campo d’applicazione l’8 marzo 20075
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
+Albania
 Austria
 Belarus* a
 Belgio
 Bulgaria
+Ceca, Repubblica* a
 Cipro* a
 Danimarca
 Estonia* a
@@ -271,25 +273,26 @@ Macedonia* a
 Malta* a
 Messico
 Moldova* a
+Montenegro
 Norvegia
 Paesi Bassi* a
-Antille olandesi
 Aruba
 Polonia
 Portogallo
 Regno Unito* a
-Repubblica Ceca* a
 Romania
-Serbia e Montenegro
+Serbia
 Slovacchia* a
 Spagna
 Svezia
-Svizzera* a
+Svizzera* a b
 
+13 giugno
 25 febbraio
 2 luglio
 30 maggio
 31 gennaio
+24 giugno
 3 aprile
 11 ottobre
 28 aprile
@@ -308,14 +311,13 @@ Svizzera* a
 25 aprile
 21 febbraio
 14 marzo
+6 giugno
 2 novembre
 3 giugno
-1° gennaio
 1° gennaio
 14 settembre
 19 luglio
 2 settembre
-24 giugno
 26 aprile
 23 giugno
 5 dicembre
@@ -323,14 +325,18 @@ Svizzera* a
 2 marzo
 11 marzo
 
+5
+
 6
 
 Entrata in vigore
 
+2006
 1980
 1997 A
 1979
 1991 A
+1998
 1979
 1979
 1997
@@ -349,14 +355,13 @@ Entrata in vigore
 1989
 2003 A
 2002
+2006 S
 1978
 1980
-1986
 1986
 1992
 1984
 1981
-1998
 1991 A
 2003
 1996
@@ -364,10 +369,12 @@ Entrata in vigore
 1981 F
 1985
 
+14 settembre
 26 maggio
 3 ottobre
 31 agosto
 1° maggio
+25 settembre
 31 agosto
 12 gennaio
 29 luglio
@@ -386,14 +393,13 @@ Entrata in vigore
 26 luglio
 22 maggio
 15 giugno
+6 giugno
 31 agosto
 4 settembre
-1° gennaio
 1° gennaio
 15 dicembre
 20 ottobre
 3 dicembre
-25 settembre
 27 luglio
 24 settembre
 6 marzo
@@ -401,10 +407,12 @@ Entrata in vigore
 3 giugno
 12 giugno
 
+2006
 1980
 1997
 1979
 1991
+1998
 1979
 1980
 1997
@@ -423,20 +431,22 @@ Entrata in vigore
 1989
 2003
 2002
+2006
 1979
 1980
-1986
 1986
 1992
 1984
 1981
-1998
 1991
 2003
 1997
 1982
 1981
 1985
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del DFAE
+(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 0.351.21
 
@@ -446,42 +456,41 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
+Turchia
 Ucraina
 Ungheria
 
+1° dicembre
 13 giugno
 16 novembre
 
 Entrata in vigore
 
+2004
 1994 A
 1989 A
 
+2 marzo
 14 settembre
 17 febbraio
 
+2005
 1994
 1990
 
 *
 
 Riserve e dichiarazioni, vedi qui appresso.
-Le riserve e dichiarazione, ad eccezione di quelle della Svizzera, non sono pubblicate nella
-RU. I testi francesi e inglesi si possono consultare sul Sito Internet del Consiglio d’Europa:
+Le riserve e dichiarazione, non sono pubblicate nella RU. I testi francesi e inglesi si possono
+consultare sul Sito Internet del Consiglio d’Europa:
 http://conventions.coe.int/treaty/FR/cadreprincipal.htm od ottenere presso la Direzione del
 diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 a
-Questo Stato è vincolato solo dalle disposizioni del Capitolo I.
-
-Riserva e dichiarazione
-Svizzera5
-La Svizzera si dichiara vincolata solo dalle disposizioni del Capitolo I.
-
-5
-
+Questo Stato è vincolato solo dalle disposizioni del Cap. I.
+b
 Art. 1 cpv. 1 lett. c del DF del 13 dic. 1984 (RU 1985 712).
 
 7
