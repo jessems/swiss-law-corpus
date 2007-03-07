@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "413.101"
 title: "Verordnung des Erziehungsrates betreffend die Schulordnung der Kantonsschule Schaffhausen"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/70925/de"
+version: "2007-03-08"
+source: "https://www.lexfind.ch/tolv/70927/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14047"
 format: "pdf"
 ---
@@ -29,7 +29,10 @@ der Schulgemeinschaft festgelegt; sie sind im wesentlichen bestimmt von den Grun
 Menschen und Sachen.
 2 Diese Schulordnung wird jedem Schüler zuhanden der Inhaber der elterlichen Gewalt überreicht.
 
-II. Hausordnung
+II.
+
+Hausordnung
+
 § 2
 Arbeitsbedingungen
 
@@ -79,6 +82,12 @@ Dispensation
 Dispensation von einzelnen Fächern oder von Veranstaltungen der Schule kann von der Schulleitung auf begründetes Gesuch eines Inhabers der
 elterlichen Gewalt, des mündigen Schülers oder auf Antrag eines Fachlehrers erteilt werden. Gegebenenfalls ist dem Gesuch ein ärztliches
 Zeugnis oder eine Bescheinigung einer anderen Person beizulegen.
+§ 9a 9)
+Stützunterricht
+
+Für Absolvierende des Förderprogramms Sport und Kultur kann die Schulleitung bei vollständiger Dispensation von einzelnen Fächern oder bei
+Dispensation von einzelnen Lektionen eines Faches auf Antrag des Schulkoordinators Sport und Kultur Stützunterricht bewilligen. Das
+entsprechende Reglement der Schulleitung regelt das Nähere.
 § 107)
 Wahl- und Freifächer
 1 Für die Wahlfächer und die Freifachkurse haben sich die Schüler semester- oder jahresweise bzw. für die gesamte Kursdauer schriftlich
@@ -130,9 +139,10 @@ Urlaub
 von einem Inhaber der elterlichen Gewalt zu unterzeichnen. Die Schulleitung kann die Beibringung weiterer Belege für das geplante
 Schulversäumnis verlangen. Urlaub für einzelne Schüler kann vom Abteilungsleiter gewährt werden; Gesuche für Schülergruppen sind an den
 Rektor zu richten. 2)
-
-2 Gesuche um Ferienverlängerung werden nicht bewilligt. Zwingende Ausnahmen bleiben vorbehalten.
-3 Für die Orientierung der Fachlehrer ist der Beurlaubte verantwortlich.
+2 Längere Urlaube von Absolvierenden des Förderprogramms Sport und Kultur müssen in der Regel mindestens drei Monate im Voraus
+beantragt werden. Das entsprechende Reglement der Schulleitung regelt das Nähere. 10)
+3 Gesuche um Ferienverlängerung werden nicht bewilligt. Zwingende Ausnahmen bleiben vorbehalten. 10)
+4 Für die Orientierung der Fachlehrer ist der Beurlaubte verantwortlich. 9)
 
 § 16
 Längere Abwesenheit
@@ -183,6 +193,7 @@ Störung des Schulbetriebs führen kann.
 2 Bekanntmachungen anderer Art, Plakate, Flugblätter, Ankündigungen mit Megaphon oder Lautsprecher usw. sowie die Durchführung von
 
 Ausstellungen, Sammlungen und Verkaufsaktionen bedürfen der Bewilligung der Schulleitung.
+
 § 25
 Schülerzeitungen
 1 Die Schüler haben das Recht, unter den folgenden Bedingungen Schülerzeitungen herauszugeben:
@@ -193,7 +204,6 @@ Zeitung verantwortlich.
 
 journalistischen Anstandes einzuhalten.
 § 26
-
 Klassenvorstand
 
 Jede Klasse wählt einen Klassenvorstand, bestehend aus dem Klassenchef und seinem Stellvertreter.
@@ -219,7 +229,10 @@ Veranstaltungen auf dem Schulareal
 
 Veranstaltungen von Schülern auf dem Schulareal und in den Schulhäusern bedürfen der Bewilligung der Schulleitung.
 
-VII. Disziplinarische Massnahmen
+VII.
+
+Disziplinarische Massnahmen
+
 § 31
 Strafmassnahmen und -kompetenzen
 1 Verstösse gegen die Schulordnung können durch folgende Massnahmen geahndet werden:
@@ -244,6 +257,7 @@ entsprechenden Gebührentarif.8)
 Einspracherecht
 
 Der Schüler hat das Recht, beim betreffenden Lehrer, beim Abteilungsleiter oder beim Rektor vorstellig zu werden, wenn er eine
+
 Strafmassnahme als ungerecht empfindet.
 § 33
 Rechtliches Gehör
@@ -276,7 +290,6 @@ aufzunehmen.
 2 Sie ersetzt die Schulordnung des Kantonsschule vom 22. Dezember 1969 sowie die Absenzenordnung für die Maturitätsabteilungen der
 
 Kantonsschule, das Unterseminar und die Diplommittelschule Schaffhausen vom 16. Oktober 1978.
-
 Fussnoten:
 Amtsblatt 1985, S. 87; Rechtsbuch 1964, Nr. 102
 1) SHR 410.100.
@@ -288,5 +301,9 @@ Amtsblatt 1985, S. 87; Rechtsbuch 1964, Nr. 102
 6) Amtsblatt 1985, S. 87.
 7) Fassung gemäss ERB vom 24. Oktober 2000, in Kraft getreten am 1. Januar
 2001 (Amtsblatt 2000, S. 1607).
-8) Eingefügt durch RRB vom 24. Oktober 2000, in Kraft getreten am 1. Januar
+8) Eingefügt durch ERB vom 24. Oktober 2000, in Kraft getreten am 1. Januar
 2001 (Amtsblatt 2000, S. 1607).
+9) Eingefügt durch ERB vom 7. März 2007, in Kraft getreten am 8. März 2007,
+(Amtsblatt 2007, S. 395).
+10) Fassung gemäss ERB vom 7. März 2007, in Kraft getreten am 8. März 2007,
+(Amtsblatt 2007, S. 395).
