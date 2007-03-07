@@ -4,8 +4,8 @@ sr: "0.426.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/186"
 title: "Übereinkommen vom 8. Juli 1986 zum CAB International (mit Liste)"
 lang: "de"
-version: "2000-10-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/186/20001025/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-186-20001025-de-pdf-a.pdf"
+version: "2007-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/186/20070308/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-186-20070308-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 23. Juni 20002
 Ratifikationsurkunde von der Schweiz hinterlegt am 25. Oktober 2000
 In Kraft getreten für die Schweiz am 25. Oktober 2000
 
-(Stand am 13. Mai 2003)
+(Stand am 8. März 2007)
 
 Die Regierungen als Vertragsparteien haben
 im Wunsch, die Förderung der Landwirtschaft und verwandter Wissenschaften
@@ -40,7 +40,8 @@ Art. II
 Zweck und Aufgaben
 
 1. Zweck der Organisation ist es, Informationen, wissenschaftliche und ähnliche
-Dienstleistungen in Landwirtschaft und damit verwandten Wissenschaften auf weltweiter Basis zur Verfügung zu stellen.
+Dienstleistungen in Landwirtschaft und damit verwandten Wissenschaften auf
+weltweiter Basis zur Verfügung zu stellen.
 2. Unbeschadet der Allgemeingültigkeit von Paragraph 1 dieses Artikels wird die
 Organisation folgende Aufgaben haben:
 a)
@@ -65,8 +66,7 @@ Schulungen durchzuführen;
 e)
 
 für ihre Dienstleistungen mit anderen internationalen Organisationen sowie
-mit anderen internationalen und nationalen Einheiten, ob öffentlich oder
-privat, zusammenzuarbeiten, und
+mit anderen internationalen und nationalen Einheiten, ob öffentlich oder privat, zusammenzuarbeiten, und
 
 AS 2003 1059; BBl 2000 671
 1
@@ -77,7 +77,6 @@ AS 2003 1058
 1
 
 0.426.1
-
 f)
 
 Wissenschaft und Forschung
@@ -92,9 +91,8 @@ Mitgliedschaft
 Zu den Mitgliedern der Organisation gehören:
 a)
 
-die in der nachfolgenden Liste aufgezählten Regierungen, welche dieses
-Übereinkommen unterzeichnet und ratifiziert oder ihm zugestimmt haben,
-oder die Regierungen, für die eine Mitteilung hinterlegt wurde, wie in Artikel XVII dieses Übereinkommens festgehalten ist; und
+die in der nachfolgenden Liste aufgezählten Regierungen, welche dieses Übereinkommen unterzeichnet und ratifiziert oder ihm zugestimmt haben, oder die Regierungen, für die eine Mitteilung hinterlegt wurde, wie in Artikel
+XVII dieses Übereinkommens festgehalten ist; und
 
 b)
 
@@ -183,7 +181,8 @@ Art. VIII
 Exekutivrat
 
 1. Der Exekutivrat ist verantwortlich für die Leitung der allgemeinen Operationen
-der Organisation. Zwischen den Treffen der Review Conference überwacht der Exekutivrat die Umsetzung der Politiken und Beschlüsse der Review Conference.
+der Organisation. Zwischen den Treffen der Review Conference überwacht der
+Exekutivrat die Umsetzung der Politiken und Beschlüsse der Review Conference.
 2. Unbeschadet der Allgemeingültigkeit von Paragraph 1 dieses Artikels hat der
 Exekutivrat folgende Funktionen:
 a)
@@ -317,10 +316,9 @@ e)
 
 von Einkommen aus anderen Quellen.
 
-2. Die Review Conference empfiehlt unter Zustimmung von mindestens zwei Dritteln der Mitgliedsstaaten, welche nicht weniger als fünfzig Prozent der zu diesem
-Zeitpunkt aktuellen finanziellen Beiträge der Mitgliedsstaaten an die Organisation
-vertreten, den Mitgliedsstaaten den Prozentsatz ihrer Beiträge an die Ausgaben der
-Organisation.
+2. Die Review Conference empfiehlt unter Zustimmung von mindestens zwei
+Dritteln der Mitgliedsstaaten, welche nicht weniger als fünfzig Prozent der zu diesem Zeitpunkt aktuellen finanziellen Beiträge der Mitgliedsstaaten an die Organisation vertreten, den Mitgliedsstaaten den Prozentsatz ihrer Beiträge an die Ausgaben
+der Organisation.
 3. Ausser wenn es der Exekutivrat anders bestimmt, hat ein Mitgliedsstaat, welcher
 mit der Zahlung seiner Beiträge mehr als achtzehn (18) Monate im Rückstand ist, so
 lange kein Recht auf Mitgliedsleistungen, bis seine Beiträge bezahlt sind.
@@ -337,7 +335,6 @@ längeren, in der Kündigung aufgeführten Frist Gültigkeit.
 5
 
 0.426.1
-
 Art. XIV
 
 Wissenschaft und Forschung
@@ -377,7 +374,8 @@ Schlussverfügungen
 nachstehenden Liste aufgeführt sind.
 2. Dieses Übereinkommen wird von der Ratifizierung oder Zustimmung der Signatarstaaten abhängen. Ratifizierungs- und Zustimmungsurkunden werden beim Depositarstaat hinterlegt.
 3. Dieses Übereinkommen tritt an dem Datum in Kraft, an dem mindestens zwölf
-(12) der in der nachstehenden Liste aufgeführten Regierungen ihre Ratifizierungsoder Zustimmungsurkunden beim Depositarstaat hinterlegt haben. Für in der nachstehenden Liste aufgeführte Regierungen, welche dieses Übereinkommen nach seinem Inkrafttreten unterzeichnen und ratifizieren oder ihm zustimmen, tritt dieses
+(12) der in der nachstehenden Liste aufgeführten Regierungen ihre Ratifizierungsoder Zustimmungsurkunden beim Depositarstaat hinterlegt haben. Für in der nachstehenden Liste aufgeführte Regierungen, welche dieses Übereinkommen nach
+seinem Inkrafttreten unterzeichnen und ratifizieren oder ihm zustimmen, tritt dieses
 6
 
 Übereinkommen zum CAB International
@@ -391,16 +389,19 @@ welche in Übereinstimmung mit den Verfügungen von Artikel III, Paragraph (b)
 dieses Übereinkommens als Mitglieder zugelassen wurden. Für diese Regierungen
 tritt es an dem Datum in Kraft, an dem sie ihre Beitrittsurkunden beim Depositarstaat hinterlegt haben.
 5. Jede Regierung kann, wenn sie ihre Ratifizierungs-, Zustimmungs- oder Beitrittsurkunde hinterlegt, oder zu jedem späteren Zeitpunkt, durch Mitteilung an den
-Depositarstaat erklären, dass dieses Übereinkommen auch für selbstverwaltete Staaten gelten soll, welche mit ihr oder mit jedem ihrer Hoheitsgebiete frei verbunden
-sind, für deren internationale Beziehungen sie verantwortlich ist und deren Regierungen diese Regierung informiert haben, dass sie an diesem Übereinkommen teilhaben wollen. Die Regierungen solcher selbstverwalteter Staaten oder solcher Territorien, für die eine Mitteilung gemacht wurde, werden entweder individuell oder
-kollektiv Mitglieder der Organisation, so wie in der Mitteilung festgehalten. Für die
-Regierungen solcher selbstverwalteter Staaten oder solcher Territorien, für die eine
-Mitteilung nach Inkrafttreten dieses Übereinkommens gemacht wurde, tritt das
-Übereinkommen an dem Datum in Kraft, an dem die Mitteilung beim Depositarstaat
-eintrifft.
+Depositarstaat erklären, dass dieses Übereinkommen auch für selbstverwaltete
+Staaten gelten soll, welche mit ihr oder mit jedem ihrer Hoheitsgebiete frei verbunden sind, für deren internationale Beziehungen sie verantwortlich ist und deren
+Regierungen diese Regierung informiert haben, dass sie an diesem Übereinkommen
+teilhaben wollen. Die Regierungen solcher selbstverwalteter Staaten oder solcher
+Territorien, für die eine Mitteilung gemacht wurde, werden entweder individuell
+oder kollektiv Mitglieder der Organisation, so wie in der Mitteilung festgehalten.
+Für die Regierungen solcher selbstverwalteter Staaten oder solcher Territorien, für
+die eine Mitteilung nach Inkrafttreten dieses Übereinkommens gemacht wurde, tritt
+das Übereinkommen an dem Datum in Kraft, an dem die Mitteilung beim Depositarstaat eintrifft.
 6. Der Depositarstaat wird die in der nachstehenden Liste aufgeführten Regierungen
 und alle anderen Regierungen, welche diesem Übereinkommen beitreten, über alle
-Unterzeichnungen, Ratifizierungen, Zustimmungen, Beitritte und Mitteilungen sowie über das Inkrafttreten dieses Übereinkommens informieren.
+Unterzeichnungen, Ratifizierungen, Zustimmungen, Beitritte und Mitteilungen
+sowie über das Inkrafttreten dieses Übereinkommens informieren.
 Zu Urkund dessen, haben die unterzeichneten und ordnungsgemäss von ihren jeweiligen Regierungen dazu bevollmächtigten Vertreter dieses Übereinkommen unterzeichnet.
 So abgemacht in London am achten Juli eintausend-neunhundert-sechsundachzig.
 
@@ -427,6 +428,9 @@ Kenia
 Malawi
 Malaysia
 Mauritius
+(Es folgen die Unterschriften)
+
+8
 
 Neuseeland
 Nigeria
@@ -444,24 +448,28 @@ Sambia
 Simbabwe
 Die von Grossbritannien abhängigen Territorien
 
-(Es folgen die Unterschriften)
+0.426.1
 
-Geltungsbereich des Übereinkommens am 23. April 2003
+Übereinkommen zum CAB International
+
+Geltungsbereich am 8. März 20073
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Australien
 Bahamas
 Bangladesch
-Botswana
+Botsuana
 Burundi
 Brunei
 Chile
 China
+Hongkong
+Côte d’Ivoire
 Guyana
 Indien
 Jamaika
@@ -470,10 +478,19 @@ Kenia
 Kolumbien
 Malawi
 Malaysia
+Marokko
 Mauritius
 Myanmar
 Oman
 Pakistan
+Philippinen
+Salomon-Inseln
+Sambia
+Schweiz
+Simbabwe
+Sri Lanka
+Südafrika
+Trinidad und Tobago
 
 31. Juli
 1986
@@ -490,6 +507,10 @@ Pakistan
 1995 B
 21. August
 1995 B
+14. Mai
+1987
+23. Februar
+2004 B
 18. Dezember 1986
 22. Juli
 1988
@@ -504,6 +525,8 @@ Pakistan
 1987
 11. März
 1987
+10. Januar
+2005 B
 8. Januar
 1988
 28. Juni
@@ -512,70 +535,6 @@ Pakistan
 2000 B
 6. Mai
 1992 B
-
-4. September 1987
-18. Mai
-1989
-4. September 1987
-4. September 1987
-28. Februar
-2001
-17. November 1993
-5. Oktober 1995
-21. August
-1995
-4. September 1987
-22. Juli
-1988
-4. Mai
-1988
-29. Juli
-1991
-13. November 1987
-9. März
-1995
-4. September 1987
-4. September 1987
-8. Januar
-1988
-28. Juni
-1996
-2. Oktober 2000
-6. Mai
-1992
-
-8
-
-0.426.1
-
-Übereinkommen zum CAB International
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-In-Kraft-Treten
-
-Philippinen
-Salomon-Inseln
-Sambia
-Schweiz
-Simbabwe
-Sri Lanka
-Südafrika
-Trinidad und Tobago
-Vereinigtes Königreich
-Anguilla
-Bermudas
-Britische Jungferninseln
-Falklandinseln
-Kaimaninseln
-Montserrat
-St. Helena
-Vietnam
-Zypern
-
 16. November 1993 B
 10. November 1987
 5. Oktober
@@ -589,36 +548,109 @@ Zypern
 1997 B
 23. Juni
 1987
-14. Mai
-1987
-14. Mai
-1987
-3. August
-1987
-3. August
-1987
-3. August
-1987
-1. Juni
-1988
-14. Mai
-1987
-3. August
-1987
-26. August
-1992 B
-17. Juli
-1987
 
+4. September 1987
+18. Mai
+1989
+4. September 1987
+4. September 1987
+28. Februar
+2001
+17. November 1993
+5. Oktober
+1995
+21. August
+1995
+4. September 1987
+23. Februar
+2004
+4. September 1987
+22. Juli
+1988
+4. Mai
+1988
+29. Juli
+1991
+13. November 1987
+9. März
+1995
+4. September 1987
+4. September 1987
+10. Januar
+2005
+8. Januar
+1988
+28. Juni
+1996
+2. Oktober
+2000
+6. Mai
+1992
 16. November 1993
 10. November 1987
-5. Oktober 1988
-25. Oktober 2000
+5. Oktober
+1988
+25. Oktober
+2000
 27. November 1987
 4. September 1987
 13. Mai
 1997
 4. September 1987
+
+3
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
+9
+
+0.426.1
+
+Wissenschaft und Forschung
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Vereinigtes Königreich
+Anguilla
+Bermudas
+Britische Jungferninseln
+Falklandinseln
+Kaimaninseln
+Montserrat
+St. Helena
+Vietnam
+Zypern
+
+14. Mai
+14. Mai
+3. August
+3. August
+3. August
+1. Juni
+14. Mai
+3. August
+26. August
+17. Juli
+
+10
+
+Inkrafttreten
+
+1987
+1987
+1987
+1987
+1987
+1988
+1987
+1987
+1992 B
+1987
+
 4. September 1987
 4. September 1987
 4. September 1987
@@ -631,11 +663,3 @@ Zypern
 26. August
 1992
 4. September 1987
-
-9
-
-0.426.1
-
-10
-
-Wissenschaft und Forschung
