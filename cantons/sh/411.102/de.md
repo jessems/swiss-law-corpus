@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "411.102"
 title: "Verordnung des Erziehungsrates über Zeugnisse und Beförderung der Schülerinnen und Schüler an den Primar- und den Orientierungsschulen"
 lang: "de"
-version: "2006-11-01"
-source: "https://www.lexfind.ch/tolv/73082/de"
+version: "2007-03-08"
+source: "https://www.lexfind.ch/tolv/73084/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14458"
 format: "pdf"
 ---
@@ -27,6 +27,8 @@ Allgemeines und Beginn der Schulpflicht
 Geltungsbereich
 
 Diese Verordnung gilt für die Primar- und die Orientierungsschulen (Sekundar- und Realschulen).
+1/2007
+
 § 2 2)
 Beginn der Schulpflicht
 1 Kinder, die vor dem 1. Mai sechs Jahre alt sind, werden auf Beginn des neuen Schuljahres schulpflichtig (§ 3 Abs. 1 Schuldekret). Vor der
@@ -83,7 +85,6 @@ Beurteilung. Die Note 4 bedeutet, dass die Leistungen des Kindes die Grundanford
 3 Die Beurteilung der Sachkompetenz bemisst sich an den im Lehrplan vorgegebenen Lernzielen.
 
 § 6
-
 Beurteilungsgespräch
 1 Der Klassenlehrer bzw. die Klassenlehrerin führt einmal pro Schuljahr ein Beurteilungsgespräch mit den Erziehungsberechtigten durch.
 2 Dieses Gespräch basiert in der Regel auf dem Zeugnis des ersten Semesters und muss bis spätestens 15. März erfolgt sein. Der Schüler bzw.
@@ -115,6 +116,7 @@ zu senden.
 Archivierung
 
 Alle Zeugnisdaten sind zu archivieren.
+1/2007
 
 III.
 
@@ -148,11 +150,11 @@ Schüler und Schülerinnen der 1. und 2. Primarklasse, die am Ende des Schuljahr
 erreichen, werden befördert. Andernfalls werden sie in die vorangehende Klasse zurückversetzt. Eine Repetition kann auf Wunsch der
 Erziehungsberechtigten auch in einer entsprechenden Sonderklasse (Kleinklasse) erfolgen.
 § 14
+
 Beförderung und Repetition in der 3. bis 6. Primarklasse
 1 Schüler und Schülerinnen der 3. bis 6. Primarklasse, die am Ende des Schuljahres in den massgebenden Fachbereichen einen
 
 Notendurchschnitt von 4 oder mehr erreichen, werden definitiv befördert.
-
 2 Wer in den massgebenden Fachbereichen den Notendurchschnitt von 4 nicht erreicht, wird nicht befördert. Eine Repetition kann auf Wunsch
 
 der Erziehungsberechtigten auch in einer entsprechenden Sonderklasse (Kleinklasse) erfolgen.
@@ -188,6 +190,8 @@ Repetition einer Klasse
 
 Abklärung der Gründe des Schulversagens beim kantonalen schulpsychologischen Dienst anzumelden. Spätere Anmeldungen sind zu
 begründen.
+1/2007
+
 3 Abklärungen des kantonalen schulpsychologischen Dienstes dürfen im Zeugnis nicht erwähnt werden.
 
 B.
@@ -215,12 +219,12 @@ Provisorische Promotion
 
 Schüler oder Schülerinnen, die in den massgebenden Fachbereichen am Ende des Semesters einen Notendurchschnitt von 4 nicht erreichen,
 werden provisorisch befördert.
+
 § 22
 Repetition einer Klasse
 1 Schüler oder Schülerinnen, die in zwei aufeinanderfolgenden Semestern im Provisorium stehen, werden am Ende des Schuljahres nicht
 
 befördert bzw. nach dem ersten Semester eines Schuljahres in die vorangehende Klasse zurückversetzt.
-
 2 Eine Klasse kann höchstens einmal wiederholt werden.
 
 § 23
@@ -251,9 +255,9 @@ voraussichtlichen Entwicklung demjenigen Schultypus der Orientierungsschule zuzu
 
 Beurteilung der Schüler und Schülerinnen.
 3 Der Klassenlehrer bzw. die Klassenlehrerin erläutert den Erziehungsberechtigten in einem Gespräch seinen bzw. ihren Zuweisungsvorschlag.
-4 Es besteht zusätzlich die Möglichkeit, nach der 1. Realklasse in die Sekundarschule überzutreten. Es gilt sinngemäss das Übertrittsverfahren
+4 Es besteht zusätzlich die Möglichkeit, nach der 1. Realklasse in die Sekundarschule überzutreten. Es gilt unter Vorbehalt von § 31 Abs. 1
+sinngemäss das Übertrittsverfahren für Schüler und Schülerinnen aus der 6. Primarklasse. 6)
 
-für Schüler und Schülerinnen aus der 6. Primarklasse.
 § 26
 Entscheidungs-grundlagen
 1 Die Beurteilung richtet sich nach den Leistungen und der voraussichtlichen Entwicklung des Kindes.
@@ -265,6 +269,8 @@ Mitwelt sowie das Arbeitsverhalten des Kindes in allen Fachbereichen massgebend.
 § 27
 Übertrittskommission
 1 Der Erziehungsrat wählt eine Übertrittskommission.
+1/2008
+
 2 Die Übertrittskommission hat im Wesentlichen folgende Aufgaben:
 
 a) sie leitet und überwacht das Übertrittsverfahren;
@@ -288,6 +294,7 @@ g) Erziehungsberechtigte.
 § 28
 Spezialfälle
 1 Ergebnisse von Zuweisungsverfahren aus öffentlichen Schulen anderer Kantone werden für alle Klassen der Orientierungsschule anerkannt.
+
 2 Zuweisungsempfehlungen für die Sekundarschule betreffend Schüler oder Schülerinnen aus Privatschulen oder aus dem Ausland werden durch
 die Übertrittskommission geprüft. In jedem Fall ist eine Probezeit von 12 Wochen zu bestehen. 5)
 3 Bei der Beurteilung von Schülern oder Schülerinnen, die im Verlaufe der 5. und 6. Primarklasse einen Klassen- oder Schulwechsel vollzogen
@@ -314,9 +321,8 @@ Die Schulleiter und -leiterinnen bzw. Vorsteher und Vorsteherinnen der Primar- u
 bis Ende Januar die voraussichtliche zahlenmässige Verteilung der Schüler und Schülerinnen auf die Schultypen der Orientierungsschule.
 § 31
 Übertrittsgespräch
-1 Der Klassenlehrer bzw. die Klassenlehrerin der 6. Primarklasse führt mit den Erziehungsberechtigten bis spätestens 15. März ein
-
-Übertrittsgespräch und unterbreitet einen Zuweisungsvorschlag.
+1 Der Klassenlehrer bzw. die Klassenlehrerin der 6. Primarklasse führt bis spätestens 15. März, der Klassenlehrer bzw. die Klassenlehrerin der 1.
+Realklasse bis spätestens 31. März ein Übertrittsgespräch mit den Erziehungsberechtigten und unterbreitet einen Zuweisungsvorschlag. 6)
 2 Ziel des Übertrittsgespräches ist es, zu einem gemeinsamen Zuweisungsentscheid zu gelangen.
 3 In der Regel nimmt der Schüler bzw. die Schülerin am Übertrittsgespräch teil.
 
@@ -324,6 +330,7 @@ bis Ende Januar die voraussichtliche zahlenmässige Verteilung der Schüler und 
 Einigungsgespräch
 1 Kann beim Übertrittsgespräch kein gemeinsamer Zuweisungsentscheid getroffen werden, findet ein Einigungsgespräch statt.
 2 An diesem Gespräch nimmt eine Vertretung der lokalen Schulbehörde in beratendem Sinne teil.
+1/2008
 
 § 33
 Zuweisungsentscheid bei Nichteinigung
@@ -335,10 +342,10 @@ b) Zeugniskopie der 1. Realklasse für Schüler und Schülerinnen aus der Realsc
 c) einige relevante Schülerarbeiten;
 d) kurze schriftliche Begründung des Klassenlehrers bzw. der Klassenlehrerin, weshalb keine Einigung erzielt werden konnte;
 e) allfällige schriftliche Eingaben der Erziehungsberechtigten.
-§ 34
+§ 34 6)
 Meldung der Zuweisungsentscheide
-1 Alle Zuweisungsentscheide müssen nach Abschluss der Übertritts- und Einigungsgespräche bis spätestens 10. April vorliegen.
-2 Die Schulleiter und -leiterinnen bzw. Vorsteher und Vorsteherinnen melden dem Erziehungsdepartement bis 10. April die zahlenmässige
+1 Alle Zuweisungsentscheide müssen nach Abschluss der Übertritts- und Einigungsgespräche bis spätestens 20. April vorliegen.
+2 Die Schulleiter und -leiterinnen bzw. Vorsteher und Vorsteherinnen melden dem Erziehungsdepartement bis 20. April die zahlenmässige
 
 Verteilung der Schüler und Schülerinnen auf die Schularten der Orientierungsschule und informieren die Übertrittskommission über allfällig
 noch strittige Entscheide.
@@ -415,6 +422,7 @@ Eröffnung und Rechtsmittelbelehrung
 Sämtliche Entscheide über das Nichtbestehen der Probezeit, die Nichtbeförderung, die provisorische Beförderung, die Versetzung ins
 Provisorium sowie strittige Zuweisungsentscheide in die Orientierungsschule sind den Erziehungsberechtigten unter Bekanntgabe der Noten mit
 einer Rechtsmittelbelehrung zuzustellen.
+1/2008
 
 VI.
 
@@ -441,9 +449,10 @@ Amtsblatt 2003, S. 745
 2) Fassung gemäss ERB vom 23. Juni 2004, in Kraft getreten am 1. August 2004
 (Amtsblatt 2004, S. 937).
 3) Fassung gemäss ERB vom 8. September 2004, in Kraft getreten am 1.
-
 Oktober 2004 (Amtsblatt 2004, S. 1387).
 4) Fassung gemäss ERB vom 31. Mai 2006, in Kraft getreten am 1. August 2006
 (Amtsblatt 2006, S. 751).
 5) Fassung gemäss ERB vom 25. Oktober 2006, in Kraft getreten am 1.
 November 2006 (Amtsblatt 2006, S. 1489).
+6) Fassung gemäss ERB vom 7. März 2006, in Kraft getreten am 8. März 2007
+(Amtsblatt 2007, S. 397).
