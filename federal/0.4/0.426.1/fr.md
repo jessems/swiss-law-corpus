@@ -4,8 +4,8 @@ sr: "0.426.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/186"
 title: "Convention du 8 juillet 1986 sur CAB International (avec liste)"
 lang: "fr"
-version: "2000-10-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/186/20001025/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-186-20001025-fr-pdf-a.pdf"
+version: "2007-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/186/20070308/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-186-20070308-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approuvée par l’Assemblée fédérale le 23 juin 20002
 Instrument de ratification déposé par la Suisse le 25 octobre 2000
 Entrée en vigueur pour la Suisse le 25 octobre 2000
 
-(Etat le 13 mai 2003)
+(Etat le 8 mars 2007)
 
 Les Gouvernements parties au présent Accord,
 désireux de promouvoir le progrès de l’agriculture et des sciences agronomiques en
@@ -28,7 +28,6 @@ niveau mondial, et
 souhaitant reconstituer l’organisation connue sous le nom de Bureaux agricoles du
 Commonwealth, qui avait été fondée en 1928 et reconstituée en 1981,
 conviennent ce qui suit:
-
 Art. I
 
 Création
@@ -51,8 +50,7 @@ et d’autres médias;
 
 b)
 
-dispenser des services d’identification, de taxinomie et de contrôle
-biologique;
+dispenser des services d’identification, de taxinomie et de contrôle biologique;
 
 c)
 
@@ -167,8 +165,7 @@ conformément à une résolution du précédent Conseil;
 
 b)
 
-tous les cinq ans, moyennant un préavis de six mois communiqué par le
-Directeur général aux gouvernements membres, ou
+tous les cinq ans, moyennant un préavis de six mois communiqué par le Directeur général aux gouvernements membres, ou
 
 c)
 
@@ -274,14 +271,15 @@ Décisions
 1. Le Conseil d’Etude et le Conseil d’Administration s’efforcent, dans toute la mesure du possible, d’adopter des décisions par voie de consensus.
 2. En l’absence de consensus, les décisions sont prises à la majorité simple des
 gouvernements membres présents et votant, sauf disposition contraire prévue par le
-présent Accord ou le règlement intérieur. Si un article du règlement intérieur prévoit
 4
 
 CAB International - Conv.
 
 0.426.1
 
-une majorité qualifiée pour l’adoption d’une décision, cet article ne peut être modifié que par un vote représentant une telle majorité.
+présent Accord ou le règlement intérieur. Si un article du règlement intérieur prévoit
+une majorité qualifiée pour l’adoption d’une décision, cet article ne peut être modifié
+que par un vote représentant une telle majorité.
 3. Chaque gouvernement membre a droit à un suffrage.
 Art. XI
 
@@ -335,7 +333,6 @@ Dissolution de l’Organisation
 1. L’Organisation peut mettre fin à ses activités aux termes d’une résolution du
 Conseil d’Etude adoptée par un vote d’au moins deux tiers des gouvernements
 membres, représentant au moins la moitié des contributions financières des gouvernements membres aux dépenses de l’Organisation.
-
 5
 
 0.426.1
@@ -345,8 +342,8 @@ Science et recherche
 2. En cas de dissolution, le Conseil d’Administration nomme un liquidateur. Les
 avoirs de l’Organisation sont répartis, et ses engagements, dont le passif encouru au
 titre du régime de la caisse de pension du personnel de l’Organisation, sont honorés
-par les gouvernements membres dans des proportions correspondant au total de
-leurs contributions financières aux dépenses et aux avoirs de l’Organisation.
+par les gouvernements membres dans des proportions correspondant au total de leurs
+contributions financières aux dépenses et aux avoirs de l’Organisation.
 Art. XV
 
 Amendements
@@ -374,12 +371,9 @@ Dispositions finales
 1. L’original du présent Accord est conservé par le Dépositaire, à Londres, et demeure ouvert à la signature des gouvernements mentionnés dans la liste ci-jointe.
 2. Le présent Accord sera soumis à la ratification ou à l’acceptation des signataires.
 Les instruments de ratification et d’acceptation seront déposés auprès du Dépositaire.
-3. Le présent Accord entrera en vigueur lorsque au moins douze (12)
-gouvernements mentionnés dans la liste ci-jointe auront déposé leurs instruments de
-ratification ou d’acceptation auprès du Dépositaire. Si un gouvernement mentionné
-dans la liste ci-jointe signe et ratifie ou accepte le présent Accord après son entrée en
-vigueur, ledit Accord entrera en vigueur, pour ce gouvernement, à la date de dépôt
-de son instrument de ratification ou d’acceptation auprès du Dépositaire.
+3. Le présent Accord entrera en vigueur lorsque au moins douze (12) gouvernements mentionnés dans la liste ci-jointe auront déposé leurs instruments de ratification ou d’acceptation auprès du Dépositaire. Si un gouvernement mentionné dans
+la liste ci-jointe signe et ratifie ou accepte le présent Accord après son entrée en vigueur, ledit Accord entrera en vigueur, pour ce gouvernement, à la date de dépôt de
+son instrument de ratification ou d’acceptation auprès du Dépositaire.
 4. Le présent Accord est également ouvert à l’adhésion de tous les gouvernements
 qui ont été admis en qualité de membres, conformément aux dispositions de
 l’art. III, al. (b) dudit Accord. Pour un gouvernement entrant dans cette catégorie,
@@ -395,12 +389,17 @@ CAB International - Conv.
 5. Au moment où il dépose son instrument de ratification, d’acceptation ou
 d’adhésion ou à toute autre date ultérieure, un gouvernement peut, par le biais d’une
 notification au Dépositaire, déclarer que le présent Accord s’applique également à
-tout Etat autonome qui lui est librement associé ou à tout territoire dont il est
-responsable s’agissant des relations internationales, et dont le gouvernement l’a informé qu’il souhaitait participer au dit Accord. Les gouvernements de ces Etats autonomes ou de ces territoires pour lesquels une notification est adressée, sont membres de l’Organisation à titre individuel ou collectif, selon la teneur de la notification. Pour les gouvernements de ces Etats autonomes ou de ces territoires pour lesquels une notification est adressée après l’entrée en vigueur du présent Accord, celui-ci entrera en vigueur à la date de réception de la notification par le Dépositaire.
+tout Etat autonome qui lui est librement associé ou à tout territoire dont il est responsable s’agissant des relations internationales, et dont le gouvernement l’a informé
+qu’il souhaitait participer au dit Accord. Les gouvernements de ces Etats autonomes
+ou de ces territoires pour lesquels une notification est adressée, sont membres de
+l’Organisation à titre individuel ou collectif, selon la teneur de la notification. Pour
+les gouvernements de ces Etats autonomes ou de ces territoires pour lesquels une
+notification est adressée après l’entrée en vigueur du présent Accord, celui-ci entrera
+en vigueur à la date de réception de la notification par le Dépositaire.
 6. Le Dépositaire informe les gouvernements mentionnés dans la liste ci-jointe ainsi
 que tout autre gouvernement qui adhère au présent Accord de chaque signature, ratification, acceptation, adhésion et notification, ainsi que de l’entrée en vigueur de
 l’Accord.
-En foi de quoi les représentants soussignés, dûment habilités par leurs gouvernements respectifs, ont signé le présent Accord.
+En foi de quoi, les représentants soussignés, dûment habilités par leurs gouvernements respectifs, ont signé le présent Accord.
 Fait à Londres, en ce jour du huit juillet mil neuf cent quatre-vingt-six.
 
 Liste (selon l’art. III)
@@ -445,7 +444,7 @@ Territoires dépendants du Royaume-Uni
 
 Science et recherche
 
-Champ d’application de la convention le 23 avril 2003
+Champ d’application le 8 mars 20073
 Etats parties
 
 Ratification
@@ -456,25 +455,28 @@ Australie
 Bahamas
 Bangladesh
 Botswana
-Burundi
 Brunéi
+Burundi
 Canada
 Chili
 Chine
+Hong Kong
 Chypre
 Colombie
+Côte d’Ivoire
 Guyana
 Inde
 Jamaïque
 Kenya
 Malaisie
 Malawi
+Maroc
 Maurice
 Myanmar
 Oman
 Pakistan
 Philippines
-Royaume-Uni
+Royaume-Uni*
 Anguilla
 Bermudes
 Iles Cayman
@@ -486,28 +488,28 @@ Salomon, Iles
 Sri Lanka
 Suisse
 Trinité-et-Tobago
-Vietnam
-Zambie
-Zimbabwe
 
 13 mai
 31 juillet
 18 mai
 13 mai
 28 janvier
-28 février
 17 novembre
+28 février
 29 juillet
 5 octobre
 21 août
+14 mai
 17 juillet
 9 mars
+23 février
 18 décembre
 22 juillet
 4 mai
 13 novembre
 11 mars
 6 mars
+10 janvier
 8 janvier
 28 juin
 2 octobre
@@ -525,9 +527,8 @@ Zimbabwe
 27 février
 25 octobre
 23 juin
-26 août
-5 octobre
-27 novembre
+
+3
 
 8
 
@@ -538,19 +539,22 @@ Entrée en vigueur
 1989
 1987
 1987
-2001 A
 1993
+2001 A
 1991
 1995 A
 1995 A
 1987
+1987
 1995 A
+2004 A
 1986
 1988
 1988
 1987
 1987
 1987
+2005 A
 1988
 1993 A
 2000 A
@@ -567,9 +571,6 @@ Entrée en vigueur
 1987
 1987
 2000 A
-1987
-1992 A
-1988
 1987
 
 13 mai
@@ -577,19 +578,22 @@ Entrée en vigueur
 18 mai
 4 septembre
 4 septembre
-28 février
 17 novembre
+28 février
 29 juillet
 5 octobre
 21 août
 4 septembre
+4 septembre
 9 mars
+23 février
 4 septembre
 22 juillet
 4 mai
 13 novembre
 4 septembre
 4 septembre
+10 janvier
 8 janvier
 28 juin
 2 octobre
@@ -607,28 +611,28 @@ Entrée en vigueur
 4 septembre
 25 octobre
 4 septembre
-26 août
-5 octobre
-27 novembre
 
 1997
 1987
 1989
 1987
 1987
-2001
 1993
+2001
 1991
 1995
 1995
 1987
+1987
 1995
+2004
 1987
 1988
 1988
 1987
 1987
 1987
+2005
 1988
 1996
 2000
@@ -646,6 +650,45 @@ Entrée en vigueur
 1987
 2000
 1987
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+
+0.426.1
+
+CAB International - Conv.
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Vietnam
+Zambie
+Zimbabwe
+
+26 août
+5 octobre
+27 novembre
+
+Entrée en vigueur
+
+1992 A
+1988
+1987
+
+26 août
+5 octobre
+27 novembre
+
 1992
 1988
 1987
+
+9
+
+0.426.1
+
+10
+
+Science et recherche

@@ -4,8 +4,8 @@ sr: "0.426.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/186"
 title: "Convenzione dell' 8 luglio 1986 sul CAB International (con Elenco)"
 lang: "it"
-version: "2000-10-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/186/20001025/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-186-20001025-it-pdf-a.pdf"
+version: "2007-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/186/20070308/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-186-20070308-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 23 giugno 20002
 Strumenti di ratificazione depositati dalla Svizzera il 25 ottobre 2000
 Entrato in vigore per la Svizzera il 25 ottobre 2000
 
-(Stato 13 maggio 2003)
+(Stato 8 marzo 2007)
 
 I Governi Parti al presente Accordo,
 desiderosi di promuovere il progresso dell’agricoltura e delle scienze agronomiche
@@ -29,7 +29,6 @@ fornendo informazioni, nonché servizi scientifici e simili, a livello mondiale;
 auspicando di ricreare l’organizzazione conosciuta sotto il nome di «Uffici agricoli
 del Commonwealth», fondata nel 1928 e ricostituita nel 1981,
 convengono quanto segue:
-
 Art. I
 
 Creazione
@@ -72,7 +71,7 @@ far progredire i suoi obiettivi.
 
 RU 2003 1059; FF 2000 573
 1
-Dal testo originale inglese.
+Traduzione dal testo originale inglese.
 2
 RU 2003 1058
 
@@ -120,9 +119,10 @@ c)
 stare in giudizio.
 
 2. L’Organizzazione gode, sul territorio di ogni Stato membro, dei privilegi e delle
-immunità che le sono conferiti per permetterle di adempiere il mandato e di condurre a buon fine i compiti che le sono affidati. Le immunità e i privilegi particolari
-a cui si riferisce il presente capoverso sono oggetto di accordi separati conclusi tra
-l’Organizzazione e i Governi membri quando le prospettive di attività dell’Organizzazione sul territorio di questi Stati membri lo permettono.
+immunità che le sono conferiti per permetterle di adempiere il mandato e di condurre
+a buon fine i compiti che le sono affidati. Le immunità e i privilegi particolari a cui
+si riferisce il presente capoverso sono oggetto di accordi separati conclusi tra l’Organizzazione e i Governi membri quando le prospettive di attività dell’Organizzazione
+sul territorio di questi Stati membri lo permettono.
 Art. V
 
 Provvedimenti di facilitazione
@@ -152,13 +152,14 @@ Art. VII
 Consiglio di Studio
 
 1. Il Consiglio di Studio è incaricato di esaminare le attività e di determinare le politiche generali dell’Organizzazione.
-2. Il Consiglio di Studio è composto dei rappresentanti di ogni Governo membro.
+
 2
 
 CAB International – Conv.
 
 0.426.1
 
+2. Il Consiglio di Studio è composto dei rappresentanti di ogni Governo membro.
 3. Il Consiglio di Studio si riunisce:
 a)
 
@@ -219,8 +220,8 @@ d’Amministrazione può delegare ai comitati o al direttore generale una o pare
 delle sue funzioni e delle sue responsabilità. Il Consiglio d’Amministrazione agisce
 per il tramite del direttore generale che è responsabile dell’attuazione delle politiche
 e delle decisioni del Consiglio.
-4. Il Consiglio d’Amministrazione è composto di un rappresentante di ogni Governo membro. Elegge tra i suoi membri un presidente il cui mandato è fissato a un
-anno.
+4. Il Consiglio d’Amministrazione è composto di un rappresentante di ogni Governo
+membro. Elegge tra i suoi membri un presidente il cui mandato è fissato a un anno.
 5. Il Consiglio d’Amministrazione si riunisce almeno una volta all’anno ed eventualmente in qualsiasi altro momento, se lo ritiene opportuno. Qualsiasi membro del
 Consiglio d’Amministrazione può domandare al presidente di convocare una riunione che è allora convocata appena le condizioni lo permettono. Il direttore gene-
 
@@ -259,7 +260,8 @@ prepara i conti annui dell’Organizzazione che, previa verifica, sono sottopost
 
 e)
 
-informa periodicamente il Consiglio d’Amministrazione sulle attività dell’Organizzazione; e
+informa periodicamente il Consiglio d’Amministrazione sulle attività
+dell’Organizzazione; e
 
 f)
 
@@ -335,9 +337,11 @@ Dissoluzione dell’Organizzazione
 
 1. L’Organizzazione può metter fine alle sue attività in base a una risoluzione del
 Consiglio di Studio adottata da un voto di almeno due terzi dei Governi membri che
-rappresentano almeno la metà dei contributi finanziari dei Governi membri alle spese dell’Organizzazione.
+rappresentano almeno la metà dei contributi finanziari dei Governi membri alle
+spese dell’Organizzazione.
 2. In caso di dissoluzione, il Consiglio d’Amministrazione nomina un liquidatore.
-Gli averi dell’Organizzazione sono ripartiti e i suoi impegni, tra cui il passivo incorso a titolo del regime della cassa pensioni del personale dell’Organizzazione, sono onorati dai Governi membri nelle proporzioni corrispondenti al totale dei loro
+Gli averi dell’Organizzazione sono ripartiti e i suoi impegni, tra cui il passivo incorso a titolo del regime della cassa pensioni del personale dell’Organizzazione,
+sono onorati dai Governi membri nelle proporzioni corrispondenti al totale dei loro
 contributi finanziari alle spese e agli averi dell’Organizzazione.
 Art. XV
 
@@ -377,17 +381,20 @@ ratifica o accetta il presente Accordo dopo la sua entrata in vigore, detto Acco
 entra in vigore, per questo Governo, alla data del deposito del suo strumento di ratifica o d’accettazione presso il depositario.
 4. Il presente Accordo è pure aperto all’adesione di tutti i Governi che sono stati
 ammessi in qualità di membri, conformemente alle disposizioni dell’articolo III lettera b di detto Accordo. Per un Governo che rientra in questa categoria, l’Accordo
-entra in vigore alla data alla quale ha depositato il suo strumento d’adesione presso
-il depositario.
+entra in vigore alla data alla quale ha depositato il suo strumento d’adesione presso il
+depositario.
 5. Al momento in cui deposita il suo strumento di ratifica, di accettazione o di adesione o a qualsiasi data ulteriore, un Governo può, per il tramite di una notifica al
 depositario, dichiarare che il presente Accordo si applica pure a qualsiasi Stato autonomo che gli è liberamente associato o a qualsiasi territorio di cui è responsabile
 per quanto attiene alle relazioni internazionali e il cui Governo l’ha informato che
 auspicava partecipare a detto Accordo. I Governi di questi Stati autonomi o di questi
-territori per i quali è indirizzata una notifica, sono membri dell’Organizzazione a titolo individuale o collettivo, secondo il tenore della notifica. Per i Governi di detti
+territori per i quali è indirizzata una notifica, sono membri dell’Organizzazione a
+titolo individuale o collettivo, secondo il tenore della notifica. Per i Governi di detti
 Stati autonomi o di detti territori per i quali è indirizzata una notifica dopo la sua
 entrata in vigore, l’Accordo entra in vigore alla data di ricezione della notifica da
 parte del depositario.
-6. Il depositario informa i Governi menzionati nell’elenco allegato, nonché qualsiasi altro Governo che aderisce al presente Accordo, su ogni firma, ratifica, accettazione, adesione e notifica, nonché sull’entrata in vigore dell’Accordo.
+6. Il depositario informa i Governi menzionati nell’elenco allegato, nonché qualsiasi
+altro Governo che aderisce al presente Accordo, su ogni firma, ratifica, accettazione,
+adesione e notifica, nonché sull’entrata in vigore dell’Accordo.
 
 6
 
@@ -395,7 +402,8 @@ parte del depositario.
 
 CAB International – Conv.
 
-In fede di che, i rappresentanti sottoscritti, debitamente abilitati dai loro Governi rispettivi, hanno firmato il presente Accordo.
+In fede di che, i rappresentanti sottoscritti, debitamente abilitati dai loro Governi
+rispettivi, hanno firmato il presente Accordo.
 Fatto a Londra, l’otto luglio millenovecentoottantasei.
 
 Elenco (secondo l’art. III)
@@ -440,7 +448,7 @@ Territori dipendenti dal Regno Unito
 
 Scienza e ricerca
 
-Campo d’applicazione dell’accordo il 23 aprile 2003
+Campo d’applicazione l’8 marzo 20073
 Stati partecipanti
 
 Ratifica
@@ -455,35 +463,35 @@ Burundi
 Canada
 Cile
 Cina
+Hong Kong
 Cipro
 Colombia
+Côte d’Ivoire
 Filippine
 Giamaica
-Guiana
+Guyana
 India
-Isole Salomon
 Kenya
 Malawi
 Malaysia
-Mauritius
+Marocco
+Maurizio
 Myanmar
 Oman
 Pakistan
-Regno Unito*
+Regno Unito
 Anguilla
-Bermude
-Isole Caiman
+Bermuda
+Isole Caimane
 Isole Falkland
 Isole Vergini britanniche
-Monserrato
+Montserrat
 Sant’Elena
+Salomone, Isole
 Sri Lanka
 Sudafrica
 Svizzera
 Trinidad e Tobago
-Vietnam
-Zambia
-Zimbabwe
 
 31 luglio
 18 maggio
@@ -494,16 +502,18 @@ Zimbabwe
 29 luglio
 5 ottobre
 21 agosto
+14 maggio
 17 luglio
 9 marzo
+23 febbraio
 16 novembre
 4 maggio
-18 ottobre
+18 dicembre
 22 luglio
-10 novembre
 13 novembre
 6 marzo
 11 marzo
+10 gennaio
 8 gennaio
 28 giugno
 2 ottobre
@@ -511,18 +521,18 @@ Zimbabwe
 14 maggio
 14 maggio
 3 agosto
-1o giugno
+1° giugno
 3 agosto
 3 agosto
 14 maggio
 3 agosto
+10 novembre
 27 febbraio
 13 maggio
 25 ottobre
 23 giugno
-26 agosto
-5 ottobre
-27 novembre
+
+3
 
 8
 
@@ -538,7 +548,9 @@ Entrata in vigore
 1995 A
 1995 A
 1987
+1987
 1995 A
+2004 A
 1993 A
 1988
 1986
@@ -546,15 +558,16 @@ Entrata in vigore
 1987
 1987
 1987
-1987
+2005 A
 1988
 1993 A
 2000 A
-1991 A
+1992 A
 1987
 1987
 1987
 1988
+1987
 1987
 1987
 1987
@@ -562,9 +575,6 @@ Entrata in vigore
 1987
 1997 A
 2000 A
-1987
-1992 A
-1988
 1987
 
 4 settembre
@@ -577,15 +587,17 @@ Entrata in vigore
 5 ottobre
 21 agosto
 4 settembre
+4 settembre
 9 marzo
+23 febbraio
 16 novembre
 4 maggio
 4 settembre
 22 luglio
-10 novembre
 13 novembre
 4 settembre
 4 settembre
+10 gennaio
 8 gennaio
 28 giugno
 2 ottobre
@@ -593,18 +605,19 @@ Entrata in vigore
 4 settembre
 4 settembre
 4 settembre
-1 giugno
+1° giugno
 4 settembre
 4 settembre
 4 settembre
 4 settembre
+10 novembre
 4 settembre
 13 maggio
 25 ottobre
 4 settembre
-26 agosto
-5 ottobre
-27 novembre
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 1987
 1989
@@ -616,7 +629,9 @@ Entrata in vigore
 1995
 1995
 1987
+1987
 1995
+2004
 1993
 1988
 1987
@@ -624,7 +639,7 @@ Entrata in vigore
 1987
 1987
 1987
-1987
+2005
 1988
 1996
 2000
@@ -638,9 +653,46 @@ Entrata in vigore
 1987
 1987
 1987
+1987
 1997
 2000
 1987
+
+0.426.1
+
+CAB International – Conv.
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Vietnam
+Zambia
+Zimbabwe
+
+26 agosto
+5 ottobre
+27 novembre
+
+Entrata in vigore
+
+1992 A
+1988
+1987
+
+26 agosto
+5 ottobre
+27 novembre
+
 1992
 1988
 1987
+
+9
+
+0.426.1
+
+10
+
+Scienza e ricerca
