@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "413.201"
 title: "Verordnung des Erziehungsrates über Aufnahme, Promotionen und Zeugnisse der Schülerinnen und Schüler der Maturitätsschule sowie über die Maturitätsprüfungen an der Kantonsschule Schaffhausen"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/73173/de"
+version: "2007-03-08"
+source: "https://www.lexfind.ch/tolv/73174/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14473"
 format: "pdf"
 ---
@@ -64,9 +64,15 @@ Austritt
 Nach Erfüllung der obligatorischen Schulzeit ist ein Austritt aus der Schule jederzeit möglich. Er erfolgt gestützt auf die schriftliche Mitteilung
 eines Inhabers der elterlichen Gewalt, bzw. der mündigen Schülerin oder des mündigen Schülers. Besondere Austrittszeugnisse werden nicht
 ausgestellt.
+§ 6a 12)
+Förder-programm Sport und Kultur
+
+1 Über die Aufnahme in das Förderprogramm Sport und Kultur entscheidet die Rektoratskommission auf Antrag der Schulkoordinatorin bzw.
+
+des Schulkoordinators Sport und Kultur.
+2 Die Voraussetzungen für die Aufnahme sind im entsprechenden Reglement der Rektoratskommission geregelt.
 
 B. Aufnahme in die erste Klasse
-
 § 7
 Voraussetzungen
 1 Voraussetzung für den Eintritt in die erste Klasse ist die erfolgreiche Absolvierung der 2. Klasse der Sekundarschule. Für den Eintritt in das
@@ -141,6 +147,7 @@ Promotionskonferenz auf Antrag einer Fachlehrerin oder eines Fachlehrers jedoch 
 
 Promotionsbedingungen (§ 23 und § 24).
 4 In Berücksichtigung ausserordentlicher Umstände kann die Promotionskonferenz der Rektoratskommission empfehlen, die Probezeit für
+
 einzelne Schülerinnen und Schüler zu verlängern. Die Rektoratskommission entscheidet und bestimmt die Dauer der Verlängerung. 10)
 
 C. Aufnahme in die zweite Klasse
@@ -207,6 +214,7 @@ Wechsel des
 Ausbildungsprofils
 oder des
 Schwerpunktfaches
+
 1 Schülerinnen und Schüler, welche auf gleicher Stufe in ein anderes Ausbildungsprofil übertreten wollen, müssen in denjenigen
 
 Promotionsfächern, welche im zukünftigen Profil für sie neu sind oder wesentlich andere Anforderungen stellen, eine Prüfung ablegen. Dieselbe
@@ -264,6 +272,8 @@ die Leistungen auch nach Ablauf dieses Semesters nicht, erfolgt die Remotion.
 5 In Berücksichtigung ausserordentlicher Umstände kann die Promotionskonferenz der Rektoratskommission empfehlen, das Provisorium für
 einzelne Schülerinnen und Schüler zu verlängern. Die Rektoratskommission entscheidet und bestimmt die Dauer der Verlängerung. 10)
 6 Eine freiwillige Repetition zählt als Remotion. 6)
+7 Wird bei Absolvierenden des Förderprogramms Sport und Kultur ein Schuljahr auf zwei Jahre aufgeteilt, so erfolgt die Promotion nach den
+ordentlichen Promotionsbedingungen dann, wenn das ganze Schuljahr absolviert ist. 12)
 
 § 26
 Zwischenbericht
@@ -274,6 +284,7 @@ Zwischenbericht beurteilt.
 
 beurteilt.
 § 27
+
 Repetition
 
 Repetentinnen und Repetenten werden nur provisorisch in eine entsprechend tiefere Klasse aufgenommen.
@@ -290,6 +301,13 @@ gemacht werden.
 2 Ist das Betragen einer Schülerin oder eines Schülers zu beanstanden, können im Zeugnis die Bemerkungen "Betragen nicht immer
 
 befriedigend" oder "Betragen unbefriedigend" eingetragen werden. Diese Zensuren bedürfen eines Beschlusses der Promotionskonferenz.
+§ 29a 12)
+Ausschluss aus dem Förder-programm Sport und Kultur
+1 Insbesondere bei ungenügenden schulischen oder sportlichen bzw. kulturellen Leistungen oder bei Verletzung von Richtlinien können
+
+Schülerinnen und Schüler aus dem Förderprogramm Sport und Kultur ausgeschlossen werden. Die Rektoratskommission entscheidet auf Antrag
+der Schulkoordinatorin bzw. des Schulkoordinators Sport und Kultur.
+2 Näheres regelt das entsprechende Reglement der Rektoratskommission.
 
 IV. Beurteilung der Leistungen in der Maturaarbeit, in den kantonalen Wahlfächern und in den Freifächern
 § 30 8)
@@ -329,6 +347,7 @@ Maturitätsprüfungskommission
 der Rektor bzw. die Rektorin und ein weiteres Mitglied der Rektoratskommission.
 § 35
 Maturitätsfächer
+
 1 Sieben Grundlagenfächer, ein Schwerpunktfach und ein Ergänzungsfach bilden die Maturitätsfächer.
 2 Grundlagenfächer sind: Deutsch, Französisch, Latein, Englisch, Mathematik, Naturwissenschaften (bestehend aus Physik, Biologie und
 
@@ -395,6 +414,7 @@ muss ebenfalls wiederholt werden.
 Maturitätsausweis
 
 Der Maturitätsausweis enthält:
+
 a) die Aufschrift "Schweizerische Eidgenossenschaft" sowie den Untertitel "Kanton Schaffhausen"; darunter der Vermerk: "Maturitätsausweis,
 ausgestellt nach dem Erlass des Bundesrates und der EDK über die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar/17.
 Februar 1995";
@@ -408,7 +428,6 @@ g) die Note im Fach Sport;
 h) die Unterschrift des Rektors und des Vorstehers des Erziehungsdepartementes.
 
 Va. Besondere Fälle 6)
-
 § 44a 6)
 Nicht geregelte Fälle
 
@@ -455,6 +474,7 @@ Amtsblatt 1996, S. 185
 2002 (Amtsblatt 2001, S. 1635).
 7) Aufgehoben durch ERB vom 24. Oktober 2001, in Kraft getreten am 1. Januar
 2002 (Amtsblatt 2001, S. 1635).
+
 8) Fassung gemäss ERB vom 21. November 2001, in Kraft getreten am 1. Januar
 2002 (Amtsblatt 2001, S. 1789).
 9) Fassung gemäss ERB vom 17. Dezember 2003, in Kraft getreten am 1. Januar
@@ -463,3 +483,5 @@ Amtsblatt 1996, S. 185
 (Amtsblatt 2005, S. 678).
 11) Eingefügt durch ERB vom 11. Mai 2005, in Kraft getreten am 1. August 2005
 (Amtsblatt 2005, S. 678).
+12) Eingefügt durch ERB vom 7. März 2007, in Kraft getreten am 8. März 2007
+(Amtsblatt 2007, S. 399).
