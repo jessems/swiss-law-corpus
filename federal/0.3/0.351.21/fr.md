@@ -4,8 +4,8 @@ sr: "0.351.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/713_713_713"
 title: "Protocole additionnel du 15 mars 1978 à la Convention européenne dans le domaine de l'information sur le droit étranger"
 lang: "fr"
-version: "2004-07-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/713_713_713/20040730/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-713_713_713-20040730-fr-pdf-a.pdf"
+version: "2007-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/713_713_713/20070308/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-713_713_713-20070308-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 13 décembre 19841
 Instrument de ratification déposé par la Suisse le 11 mars 1985
 Entré en vigueur pour la Suisse le 12 juin 1985
 
-(Etat le 21 décembre 2004)
+(Etat le 8 mars 2007)
 
 Les Etats membres du Conseil de l’Europe, signataires du présent Protocole,
 Vu les dispositions de la Convention européenne dans le domaine de l’information
@@ -48,7 +48,7 @@ Chapitre I
 Art. 1
 Les Parties Contractantes s’engagent à se fournir, selon les dispositions de la Convention, des renseignements concernant leur droit matériel et procédural, leur orgaRO 1985 713; FF 1983 IV 129
 1
-Art. 1er al. 1 let. c de l’AF du 13 déc. 1984 (RO 1985 712)
+Art. 1 al. 1 let. c de l’AF du 13 déc. 1984 (RO 1985 712)
 2
 RS 0.274.161
 
@@ -58,11 +58,9 @@ RS 0.274.161
 
 Entraide judiciaire
 
-organisation judiciaire dans le domaine pénal, y compris le Ministère Public, ainsi
-que le droit relatif à l’exécution des mesures pénales. Cet engagement s’applique à
-toute procédure visant des infractions dont la répression est, au moment où les
-renseignements sont demandés, de la compétence des autorités judiciaires de la
-Partie requérante.
+nisation judiciaire dans le domaine pénal, y compris le Ministère Public, ainsi que le
+droit relatif à l’exécution des mesures pénales. Cet engagement s’applique à toute
+procédure visant des infractions dont la répression est, au moment où les renseignements sont demandés, de la compétence des autorités judiciaires de la Partie requérante.
 Art. 2
 Une demande de renseignements sur des points concernant les domaines visés à
 l’article 1 peut:
@@ -240,20 +238,24 @@ certifiée conforme à chacun des Etats signataires et adhérents.
 
 Entraide judiciaire
 
-Champ d’application du Protocole le 30 juillet 2004
+Champ d’application le 8 mars 20074
 Etats parties
 
 Ratification
 Adhésion (A)
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de ratification
+(Si)
 
-Allemagne a
+Entrée en vigueur
+
+Albanie
+Allemagne* a
 Autriche
 Bélarus* a
 Belgique
 Bulgarie
-Chypre a
+Chypre* a
 Danemark
 Espagne
 Estonie* a
@@ -269,20 +271,22 @@ Liechtenstein* a
 Lituanie* a
 Luxembourg
 Macédoine* a
-Malte a
+Malte*
 Mexique
 Moldova* a
+Monténégro
 Norvège
 Pays-Bas* a
-Antilles néerlandaises
 Aruba
 Pologne
 Portugal
 République tchèque* a
 Roumanie
-Royaume-Uni a
-Serbie-et-Monténégro
+Royaume-Uni* a
+Serbie
+Slovaquie* a
 
+13 juin
 23 juillet
 25 février
 2 juillet
@@ -307,9 +311,9 @@ Serbie-et-Monténégro
 25 avril
 21 février
 14 mars
+6 juin
 2 novembre
 3 juin
-1er janvier
 1er janvier
 14 septembre
 19 juillet
@@ -317,46 +321,9 @@ Serbie-et-Monténégro
 26 avril
 2 septembre
 23 juin
+5 décembre
 
-6
-
-Entrée en vigueur
-
-1987
-1980
-1997 A
-1979
-1991 A
-1979
-1979
-1982 Si
-1997
-1990
-1983
-2000
-1987
-1989 A
-1989
-1982
-1998
-2003
-2004
-1982
-2003
-1989
-2003 A
-2002
-1978
-1980
-1986
-1986
-1992
-1984
-1998
-1991 A
-1981
-2003
-
+14 septembre
 24 octobre
 26 mai
 3 octobre
@@ -381,9 +348,9 @@ Entrée en vigueur
 26 juillet
 22 mai
 15 juin
+6 juin
 31 août
 4 septembre
-1er janvier
 1er janvier
 15 décembre
 20 octobre
@@ -391,7 +358,50 @@ Entrée en vigueur
 27 juillet
 3 décembre
 24 septembre
+6 mars
 
+4
+
+6
+
+2006
+1987
+1980
+1997 A
+1979
+1991 A
+1979
+1979
+1982 Si
+1997
+1990
+1983
+2000
+1987
+1989 A
+1989
+1982
+1998
+2003
+2004
+1982
+2003
+1989
+2003 A
+2002
+2006 S
+1978
+1980
+1986
+1992
+1984
+1998
+1991 A
+1981
+2003
+1996
+
+2006
 1987
 1980
 1997
@@ -416,9 +426,9 @@ Entrée en vigueur
 1989
 2003
 2002
+2006
 1979
 1980
-1986
 1986
 1992
 1984
@@ -426,6 +436,10 @@ Entrée en vigueur
 1991
 1981
 2003
+1997
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 0.351.21
 
@@ -435,17 +449,18 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de ratification
+(Si)
 
-Slovaquie* a
 Suède
-Suisse a b
+Suisse* a b
+Turquie
 Ukraine
 
-5 décembre
 2 mars
 11 mars
+1er décembre
 13 juin
 
 *
@@ -455,28 +470,28 @@ b
 
 Entrée en vigueur
 
-1996
 1981 Si
 1985
+2004
 1994 A
 
-6 mars
 3 juin
 12 juin
+2 mars
 14 septembre
 
-1997
 1981
 1985
+2005
 1994
 
-Réserves et déclarations, voir ci-après.
+Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou obtenus à la Direction du
-droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-Cet Etat n'est lié que par les dispositions du chap. I
-Art. 1 al. 1 let. c de l'AF du 13 déc. 1984 (RO 1985 712)
+http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
+Cet Etat n’est lié que par les dispositions du chap. I.
+Art. 1 al. 1 let. c de l’AF du 13 déc. 1984 (RO 1985 712)
 
 7
 

@@ -4,8 +4,8 @@ sr: "0.351.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/713_713_713"
 title: "Zusatzprotokoll vom 15. März 1978 zum Europäischen Übereinkommen betreffend Auskünfte über ausländisches Recht"
 lang: "de"
-version: "2004-07-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/713_713_713/20040730/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-713_713_713-20040730-de-pdf-a.pdf"
+version: "2007-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/713_713_713/20070308/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-713_713_713-20070308-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 19842
 Schweizerische Ratifikationsurkunde hinterlegt am 11. März 1985
 In Kraft getreten für die Schweiz am 12. Juni 1985
 
-(Stand am 21. Dezember 2004)
+(Stand am 8. März 2007)
 
 Die Mitgliedstaaten des Europarats, die dieses Protokoll unterzeichnet haben,
 in Anbetracht der Bestimmungen des Europäischen Übereinkommens betreffend
@@ -194,9 +194,9 @@ e.
 
 jede nach Artikel 4 eingegangene Notifikation;
 
-0.351.21
-
 Auskünfte über ausländisches Recht – Zusatzprotokoll
+
+0.351.21
 
 f.
 
@@ -217,7 +217,13 @@ Geschehen zu Strassburg am 15. März 1978 in englischer und französischer Sprac
 Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen Unterzeichnerstaaten und allen beitretenden Staaten beglaubigte Abschriften.
 (Es folgen die Unterschriften)
 
-Geltungsbereich des Zusatzprotokolls am 30. Juli 2004
+5
+
+0.351.21
+
+Rechtshilfe
+
+Geltungsbereich am 8. März 20075
 Vertragsstaaten
 
 Ratifikation
@@ -226,6 +232,7 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
+Albanien
 Belarus* a
 Belgien
 Bulgarien
@@ -242,10 +249,27 @@ Lettland* a
 Liechtenstein* a
 Litauen* a
 Luxemburg
-Malta*
-Mazedonien* a
+Malta* a
+Mazedonien*a
 Mexiko
+Moldau*a
+Montenegro
+Niederlande* a
+Aruba
+Norwegen
+Österreich
+Polen
+Portugal
+Rumänien
+Schweden
+Schweiz* a b
+Serbien
+Slowakei* a
+Spanien
+Tschechische Republik* a
+Türkei
 
+13. Juni
 2. Juli
 30. Mai
 31. Januar
@@ -265,9 +289,30 @@ Mexiko
 25. April
 15. Januar
 21. Februar
+14. März
+6. Juni
+3. Juni
+1. Januar
+2. November
+25. Februar
+14. September
+19. Juli
+26. April
+2. März
+11. März
+23. Juni
+5. Dezember
+10. März
+24. Juni
+1. Dezember
 
-In-Kraft-Treten
+5
 
+6
+
+Inkrafttreten
+
+2006
 1997 B
 1979
 1991 B
@@ -287,7 +332,24 @@ In-Kraft-Treten
 1989
 2003
 2003 B
+2002
+2006 N
+1980
+1986
+1978
+1980
+1992
+1984
+1991 B
+1981 U
+1985
+2003
+1996
+1982 U
+1998
+2004
 
+14. September
 3. Oktober
 31. August
 1. Mai
@@ -307,7 +369,27 @@ In-Kraft-Treten
 26. Juli
 16. April
 22. Mai
+15. Juni
+6. Juni
+4. September
+1. Januar
+31. August
+26. Mai
+15. Dezember
+20. Oktober
+27. Juli
+3. Juni
+12. Juni
+24. September
+6. März
+11. Juni
+25. September
+2. März
 
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
+2006
 1997
 1979
 1991
@@ -327,126 +409,9 @@ In-Kraft-Treten
 1989
 2003
 2003
-5
-
-0.351.21
-
-Rechtshilfe
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
-
-Moldau* a
-Niederlande*
-Aruba
-Niederländische Antillen
-Norwegen
-Österreich
-Polen
-Portugal
-Rumänien
-Schweden
-Schweiz*
-Serbien und Montenegro
-Slowakei* a
-Spanien
-Tschechische Republik* a
-Ukraine
-Ungarn
-Vereinigtes Königreich*
-Zypern*
-
-14. März
-3. Juni
-1. Januar
-1. Januar
-2. November
-25. Februar
-14. September
-19. Juli
-26. April
-2. März
-11. März
-23. Juni
-5. Dezember
-10. März
-24. Juni
-13. Juni
-16. November
-2. September
-3. April
-
-*
-
-a
-
-In-Kraft-Treten
-
 2002
+2006
 1980
-1986
-1986
-1978
-1980
-1992
-1984
-1991 B
-1981 U
-1985
-2003
-1996
-1982 U
-1998
-1994 B
-1989 B
-1981
-1979
-
-15. Juni
-4. September
-1. Januar
-1. Januar
-31. August
-26. Mai
-15. Dezember
-20. Oktober
-27. Juli
-3. Juni
-12. Juni
-24. September
-6. März
-11. Juni
-25. September
-14. September
-17. Februar
-3. Dezember
-31. August
-
-Vorbehalte und Erklärungen siehe hiernach.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die
-französischen und englischen Texte können auf der Internet-Seite des Europarates:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Dieser Staat ist nur durch die Bestimmungen des Kapitels I gebunden.
-
-Vorbehalte und Erklärungen
-Schweiz5
-Die Schweiz ist nur durch die Bestimmungen des Kapitels I gebunden.
-
-5
-
-6
-
-Art. 1 Abs. 1 Bst. c des BB vom 13. Dez. 1984 (AS 1985 712)
-
-2002
-1980
-1986
 1986
 1979
 1980
@@ -459,7 +424,64 @@ Art. 1 Abs. 1 Bst. c des BB vom 13. Dez. 1984 (AS 1985 712)
 1997
 1982
 1998
+2005
+
+0.351.21
+
+Auskünfte über ausländisches Recht – Zusatzprotokoll
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Unterzeichnet ohne
+Ratifikationsvorbehalt
+(U)
+
+Ukraine
+Ungarn
+Vereinigtes Königreich* a
+Zypern* a
+
+13. Juni
+16. November
+2. September
+3. April
+
+*
+
+a
+b
+
+Inkrafttreten
+
+1994 B
+1989 B
+1981
+1979
+
+14. September
+17. Februar
+3. Dezember
+31. August
+
 1994
 1990
 1981
 1979
+
+Vorbehalte und Erklärungen siehe hiernach.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die
+französischen und englischen Texte können auf der Internet-Seite des Europarates:
+http://conventions.coe.int/treaty/FR/cadreprincipal.htm eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Dieser Staat ist nur durch die Bestimmungen des Kapitels I gebunden.
+Art. 1 Abs. 1 Bst. c des BB vom 13. Dez. 1984 (AS 1985 712).
+
+7
+
+0.351.21
+
+8
+
+Rechtshilfe
