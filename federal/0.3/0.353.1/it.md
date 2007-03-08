@@ -4,8 +4,8 @@ sr: "0.353.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/814_854_850"
 title: "Convenzione europea di estradizione del 13 dicembre 1957"
 lang: "it"
-version: "2004-06-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/814_854_850/20040616/it/pdf-a/fedlex-data-admin-ch-eli-cc-1967-814_854_850-20040616-it-pdf-a.pdf"
+version: "2007-03-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/814_854_850/20070309/it/pdf-a/fedlex-data-admin-ch-eli-cc-1967-814_854_850-20070309-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approvata dall’Assemblea federale il 27 settembre 19663
 Istrumento di ratificazione depositato dalla Svizzera il 20 dicembre 1966
 Entrata in vigore per la Svizzera il 20 marzo 1967
 
-(Stato 31 agosto 2004)
+(Stato 9 marzo 2007)
 
 I Governi firmatari, Membri del Consiglio d’Europa,
 considerato che lo scopo del Consiglio d’Europa è di attuare una unione più stretta fra
@@ -55,13 +55,13 @@ RU 1967 850; FF 1966 I 425
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolta.
 2
-Per gli Stati partecipanti al Secondo prot. add. del 17 mar. 1978 vedi anche gli art. 3 e 4 di
-detto prot. (RS 0.353.12).
+Per gli Stati partecipanti al Secondo Prot. add. del 17 mar. 1978 vedi anche gli art. 3 e 4 di
+detto Prot. (RS 0.353.12).
 3
 RU 1967 839
 4
-Per gli Stati partecipanti al Secondo prot. add. del 17 mar. 1978 vedi nondimeno l’art. 1 di
-detto prot. (RS 0.353.12).
+Per gli Stati partecipanti al Secondo Prot. add. del 17 mar. 1978 vedi nondimeno l’art. 1 di
+detto Prot. (RS 0.353.12).
 
 1
 
@@ -74,23 +74,24 @@ taluni reati indicati nel paragrafo 1 del presente articolo potrà, per quanto l
 escludere tali reati dal campo di applicazione della Convenzione.
 4. Ciascuna Parte Contraente che vorrà prevalersi della facoltà prevista nel paragrafo 3 del presente articolo notificherà al Segretario Generale del Consiglio d’Europa, al
 momento del deposito del suo strumento di ratificazione o di adesione, un elenco dei
-reati per i quali l’estradizione è autorizzata o un elenco dei reati per i quali l’estradizione è esclusa, indicando le disposizioni legali che autorizzano o escludono l’estradizione. Il Segretario Generale del Consiglio comunicherà gli elenchi agli altri
-firmatari.
-5. Se, successivamente, la legislazione di una Parte Contraente escludesse dall’estradizione altri reati, tale Parte notificherà l’esclusione al Segretario Generale del Consiglio, che ne informerà gli altri firmatari. La notificazione avrà effetto soltanto alla
-scadenza di un termine di tre mesi dalla data del suo ricevimento da parte del
+reati per i quali l’estradizione è autorizzata o un elenco dei reati per i quali l’estradizione è esclusa, indicando le disposizioni legali che autorizzano o escludono l’estradizione. Il Segretario Generale del Consiglio comunicherà gli elenchi agli altri firmatari.
+5. Se, successivamente, la legislazione di una Parte Contraente escludesse
+dall’estradizione altri reati, tale Parte notificherà l’esclusione al Segretario Generale
+del Consiglio, che ne informerà gli altri firmatari. La notificazione avrà effetto
+soltanto alla scadenza di un termine di tre mesi dalla data del suo ricevimento da parte
+del
 Segretario Generale.
 6. Ciascuna Parte, che avrà usato della facoltà prevista nei paragrafi 4 e 5 del presente
 articolo, potrà, in qualsiasi momento, sottoporre all’applicazione della presente
 Convenzione i reati che sono stati esclusi. Essa notificherà le modificazioni al
 Segretario Generale del Consiglio, che le comunicherà agli altri firmatari.
-7. Ciascuna Parte potrà applicare la regola della reciprocità per quanto concerne i reati
-esclusi dal campo di applicazione della Convenzione in virtù del presente articolo.
+7. Ciascuna Parte potrà applicare la regola della reciprocità per quanto concerne i
+reati esclusi dal campo di applicazione della Convenzione in virtù del presente articolo.
 Art. 35
 
 Reati politici
 
-1. L’estradizione non sarà concessa, se il reato, per il quale essa è domandata, è
-considerato dalla Parte richiesta come un reato politico o come un fatto connesso a un
+1. L’estradizione non sarà concessa, se il reato, per il quale essa è domandata, è considerato dalla Parte richiesta come un reato politico o come un fatto connesso a un
 siffatto reato.
 2. La stessa regola sarà applicata, se la Parte richiesta ha motivi seri per credere che la
 domanda d’estradizione motivata con un reato di diritto comune è stata presentata con
@@ -99,23 +100,24 @@ arrischi di essere aggravata per l’uno o l’altro di questi motivi.
 3. Per l’applicazione della presente Convenzione, l’attentato alla vita di un Capo di
 Stato o di un membro della sua famiglia non sarà considerato come reato politico.
 4. L’applicazione del presente articolo non concernerà gli obblighi che le Parti Contraenti avranno assunto o assumeranno in virtù di qualsiasi altra convenzione internazionale di natura multilaterale.
-Art. 4
 
-Reati militari
-
-L’estradizione per causa di reati militari che non costituiscono reati di diritto comune
-è esclusa dal campo di applicazione della presente Convenzione.
 5
 
 2
 
-Per gli Stati partecipanti al Prot. add. del 15 ott. 1975 vedi nondimeno l’art. 1 di detto prot.
+Per gli Stati partecipanti al Prot. add. del 15 ott. 1975 vedi nondimeno l’art. 1 di detto Prot.
 (RS 0.353.11).
 
 0.353.1
 
 Conv. europea
 
+Art. 4
+
+Reati militari
+
+L’estradizione per causa di reati militari che non costituiscono reati di diritto comune
+è esclusa dal campo di applicazione della presente Convenzione.
 Art. 56
 
 Reati fiscali
@@ -154,32 +156,31 @@ Art. 7
 
 Luogo del reato
 
-1. La Parte richiesta potrà rifiutarsi di estradare l’individuo richiesto per un reato, che,
-secondo la sua legislazione, è stato commesso in tutto o in parte sul suo territorio o in
-un luogo equiparato al suo territorio.
+1. La Parte richiesta potrà rifiutarsi di estradare l’individuo richiesto per un reato,
+che, secondo la sua legislazione, è stato commesso in tutto o in parte sul suo territorio
+o in un luogo equiparato al suo territorio.
 2. Qualora il reato motivante la domanda d’estradizione sia stato rimesso fuori del
 territorio della Parte richiedente, l’estradizione potrà essere rifiutata soltanto se la
 legislazione della Parte richiesta non autorizza il perseguimento di un reato dello
 stesso genere commesso fuori del suo territorio o non autorizza l’estradizione per il
 reato oggetto della domanda.
-Art. 8
-
-Perseguimenti in corso per gli stessi fatti
-
-Una Parte richiesta potrà rifiutare d’estradare un individuo reclamato, se egli è
-perseguito da essa per i fatti motivanti la domanda di estradizione.
 
 6
 
-Per gli Stati partecipanti al Secondo prot. add. del 17 mar. 1978 vedi nondimeno l’art. 2 di
-detto prot. (RS 0.353.12).
+Per gli Stati partecipanti al Secondo Prot. add. del 17 mar. 1978 vedi nondimeno l’art. 2 di
+detto Prot. (RS 0.353.12).
 
 3
 
 0.353.1
-Art. 97
+Art. 8
 
 Estradizione
+
+Perseguimenti in corso per gli stessi fatti
+
+Una Parte richiesta potrà rifiutare d’estradare un individuo reclamato, se egli è perseguito da essa per i fatti motivanti la domanda di estradizione.
+Art. 97
 
 Non bis in idem
 
@@ -228,14 +229,13 @@ del loro compimento, la loro qualificazione legale e il riferimento alle disposi
 c.
 
 una copia delle disposizioni legali applicabili o, se ciò fosse impossibile, una
-dichiarazione sul diritto applicabile, come anche il segnalamento il più
-preciso possibile dell’individuo reclamato e qualsiasi altra informazione atta a
+dichiarazione sul diritto applicabile, come anche il segnalamento il più preciso possibile dell’individuo reclamato e qualsiasi altra informazione atta a
 determinare la sua identità e la sua cittadinanza.
 
-Per gli Stati partecipanti al Prot. add. del 15 ott. 1975 vedi nondimeno l’art. 2 di detto prot.
+Per gli Stati partecipanti al Prot. add. del 15 ott. 1975 vedi nondimeno l’art. 2 di detto Prot.
 (RS 0.353.11).
-Per gli Stati partecipanti al Secondo prot. add. del 17 mar. 1978 vedi anche l’art. 5 di detto
-prot. (RS 0.353.12).
+Per gli Stati partecipanti al Secondo Prot. add. del 17 mar. 1978 vedi anche l’art. 5 di detto
+Prot. (RS 0.353.12).
 
 0.353.1
 
@@ -258,10 +258,8 @@ consegna che non sia quello avente motivato l’estradizione, salvo nei casi seg
 a.
 
 se la Parte che l’ha consegnato vi acconsente. Una domanda sarà presentata a
-tale scopo, corredata degli atti previsti nell’articolo 12 e di un processo
-verbale giudiziario contenente le dichiarazioni dell’estradato. Questo
-consenso sarà dato quando il reato per il quale è chiesto implica l’obbligo
-dell’estradizione conformemente alla presente Convenzione;
+tale scopo, corredata degli atti previsti nell’articolo 12 e di un processo verbale giudiziario contenente le dichiarazioni dell’estradato. Questo consenso
+sarà dato quando il reato per il quale è chiesto implica l’obbligo dell’estradizione conformemente alla presente Convenzione;
 
 b.
 
@@ -272,8 +270,7 @@ alla quale è stato rilasciato o se vi è ritornato dopo averlo lasciato.
 2. Tuttavia, la Parte richiedente potrà prendere le misure necessarie in vista, da un
 lato, di un eventuale rinvio dal territorio e, dall’altro lato, di una interruzione della
 prescrizione conformemente alla sua legislazione, compreso il ricorso a una procedura per contumacia.
-3. Se la qualificazione data al fatto incriminato è modificata nel corso della procedura,
-l’individuo estradato sarà perseguito e giudicato soltanto nella misura in cui gli
+3. Se la qualificazione data al fatto incriminato è modificata nel corso della procedura, l’individuo estradato sarà perseguito e giudicato soltanto nella misura in cui gli
 elementi costitutivi del reato nuovamente qualificato permettono l’estradizione.
 Art. 15
 
@@ -291,8 +288,8 @@ Arresto provvisorio
 
 1. In caso d’urgenza, le autorità competenti della Parte richiedente potranno domandare l’arresto provvisorio dell’individuo ricercato; le autorità competenti della Parte
 richiesta statuiranno sulla domanda conformemente alla loro legge.
-2. La domanda d’arresto provvisorio indicherà l’esistenza di uno degli atti previsti nel
-paragrafo 2, lettera a dell’articolo 12 e manifesterà l’intenzione di inviare una
+2. La domanda d’arresto provvisorio indicherà l’esistenza di uno degli atti previsti
+nel paragrafo 2, lettera a dell’articolo 12 e manifesterà l’intenzione di inviare una
 domanda d’estradizione; essa menzionerà il reato per il quale l’estradizione sarà
 
 5
@@ -304,12 +301,16 @@ Estradizione
 domandata, il tempo e il luogo ove è stato commesso e, nella misura del possibile, il
 segnalamento dell’individuo ricercato.
 3. La domanda di arresto provvisorio sarà trasmessa alle autorità competenti dalla
-Parte richiesta sia per via diplomatica, sia direttamente per posta o telegrafo, sia attraverso l’organizzazione internazionale di Polizia criminale (Interpol), sia per qualsiasi altro mezzo lasciante una traccia scritta o ammessa dalla Parte richiesta.
+Parte richiesta sia per via diplomatica, sia direttamente per posta o telegrafo, sia
+attraverso l’organizzazione internazionale di Polizia criminale (Interpol), sia per
+qualsiasi altro mezzo lasciante una traccia scritta o ammessa dalla Parte richiesta.
 L’autorità richiedente sarà informata senza indugio del seguito dato alla domanda.
-4. L’arresto provvisorio potrà cessare, se, entro 18 giorni dall’arresto, la Parte richiesta non dispone della domanda di estradizione e degli atti menzionati nell’articolo 12;
-esso non potrà, in alcun caso, superare 40 giorni dal momento dell’arresto. Tuttavia, la
-liberazione provvisoria è sempre possibile, in quanto la Parte richiesta prenda tutte le
-misure da essa ritenute necessarie per evitare la fuga dell’individuo richiesto.
+4. L’arresto provvisorio potrà cessare, se, entro 18 giorni dall’arresto, la Parte
+richiesta non dispone della domanda di estradizione e degli atti menzionati
+nell’articolo 12; esso non potrà, in alcun caso, superare 40 giorni dal momento
+dell’arresto. Tuttavia, la liberazione provvisoria è sempre possibile, in quanto la Parte
+richiesta prenda tutte le misure da essa ritenute necessarie per evitare la fuga
+dell’individuo richiesto.
 5. La liberazione provvisoria non impedisce un nuovo arresto né l’estradizione, se la
 domanda di estradizione perviene ulteriormente.
 Art. 17
@@ -391,8 +392,7 @@ a.
 
 se nessun atterraggio è previsto, la Parte richiedente avvertirà la Parte, di cui
 sarà sorvolato il territorio, e attesterà l’esistenza di uno degli atti previsti nel
-paragrafo 2, lettera a dell’articolo 12. Nel caso d’atterraggio fortuito, la
-notificazione conseguirà gli stessi effetti della domanda d’arresto provvisorio
+paragrafo 2, lettera a dell’articolo 12. Nel caso d’atterraggio fortuito, la notificazione conseguirà gli stessi effetti della domanda d’arresto provvisorio nel
 
 7
 
@@ -400,8 +400,8 @@ notificazione conseguirà gli stessi effetti della domanda d’arresto provvisor
 
 Estradizione
 
-nel senso dell’articolo 16 e la Parte richiedente trasmetterà una domanda
-regolare di transito;
+senso dell’articolo 16 e la Parte richiedente trasmetterà una domanda regolare
+di transito;
 b.
 
 se un atterraggio è previsto, la Parte richiedente trasmetterà una domanda
@@ -431,7 +431,8 @@ Spese
 
 1. Le spese cagionate dall’estradizione nel territorio della Parte richiesta saranno a
 carico di questa Parte.
-2. Le spese cagionate dal transito attraverso il territorio della Parte richiesta del transito saranno a carico della Parte richiedente.
+2. Le spese cagionate dal transito attraverso il territorio della Parte richiesta del
+transito saranno a carico della Parte richiedente.
 3. Nel caso di estradizione in provenienza da un territorio non metropolitano della
 Parte richiesta, le spese cagionate dal trasporto fra questo territorio e il territorio
 metropolitano della Parte richiedente saranno a carico di quest’ultima. La stessa
@@ -466,9 +467,8 @@ Art. 27
 
 Campo di applicazione territoriale
 
-1. La presente Convenzione si applicherà ai territori metropolitani delle Parti
-contraenti.
-2. Essa è parimente applicabile, per quanto concerne la Francia, all’Algeria 9 e ai
+1. La presente Convenzione si applicherà ai territori metropolitani delle Parti contraenti.
+2. Essa è parimente applicabile, per quanto concerne la Francia, all’Algeria9 e ai
 dipartimenti d’oltremare, e per quanto concerne il Regno Unito di Gran Bretagna e
 dell’Irlanda del nord, alle isole del canale e all’isola di Man.
 3. La Repubblica Federale di Germania potrà estendere l’applicazione della presente
@@ -540,10 +540,8 @@ Art. 31
 
 Disdetta
 
-Qualsiasi Parte Contraente potrà, per quanto la concerne, disdire la presente
-Convenzione mediante una notificazione al Segretario Generale del Consiglio
-d’Europa. La disdetta esplicherà effetto sei mesi dopo la data di ricevimento della sua
-notificazione da parte del Segretario Generale del Consiglio.
+Qualsiasi Parte Contraente potrà, per quanto la concerne, disdire la presente Convenzione mediante una notificazione al Segretario Generale del Consiglio d’Europa.
+La disdetta esplicherà effetto sei mesi dopo la data di ricevimento della sua notificazione da parte del Segretario Generale del Consiglio.
 Art. 32
 
 Notificazioni
@@ -600,7 +598,7 @@ governi firmatari.
 
 Estradizione
 
-Campo d'applicazione della convenzione il 16 giugno 2004
+Campo d’applicazione il 9 marzo 200712
 Stati partecipanti
 
 Ratifica
@@ -609,46 +607,40 @@ Adesione (A)
 Albania*
 Andorra*
 Armenia*
-Austria* **
+Austria* ** a
 Azerbaigian*
-Belgio*
+Belgio* a
+Bosnia e Erzegovina
 Bulgaria*
-Cipro*
+Ceca, Repubblica* a
+Cipro* a
 Croazia*
-Danimarca*
+Danimarca* a
 Estonia*
-Finlandia*
-Francia* a
+Finlandia* a
+Francia* a b
 Georgia*
-Germania* **
-Grecia*
-Irlanda*
+Germania* ** a
+Grecia* a
+Irlanda* a
 Islanda*
 Israele*
-Italia*
-Lettonia*
+Italia* a
+Lettonia* a
 Liechtenstein*
-Lituania*
-Lussemburgo*
+Lituania* a
+Lussemburgo* a
 Macedonia*
-Malta*
+Malta* a
 Moldova*
+Montenegro
 Norvegia*
-Paesi Bassi*
-Polonia*
-Portogallo*
-Regno Unitoa
+Paesi Bassi* a
+Polonia* a
+Portogallo* a
+Regno Unito* b
 Isola di Man
 Isole del Canale
-Repubblica Ceca*
-Romania*
-Russia* **
-Serbia e Montenegro*
-Slovacchia*
-Slovenia
-Spagna*
-Sudafrica*
-Svezia*
 
 19 maggio
 13 ottobre
@@ -656,7 +648,9 @@ Svezia*
 21 maggio
 28 giugno
 29 agosto
+25 aprile
 17 giugno
+15 aprile
 22 gennaio
 25 gennaio
 13 settembre
@@ -677,6 +671,7 @@ Svezia*
 28 luglio
 19 marzo
 2 ottobre
+6 giugno
 19 gennaio
 14 febbraio
 15 giugno
@@ -684,15 +679,8 @@ Svezia*
 13 febbraio
 13 febbraio
 13 febbraio
-15 aprile
-10 settembre
-10 dicembre
-30 settembre
-15 aprile
-16 febbraio
-7 maggio
-12 febbraio
-22 gennaio
+
+12
 
 12
 
@@ -704,7 +692,9 @@ Entrata in vigore
 1969
 2002
 1997
+2005
 1994
+1992
 1971
 1995 A
 1962
@@ -725,6 +715,7 @@ Entrata in vigore
 1999
 1996
 1997
+2006 S
 1960
 1969
 1993
@@ -732,15 +723,6 @@ Entrata in vigore
 1991
 1991
 1991
-1992
-1997
-1999
-2002 A
-1992
-1995
-1982
-2003 A
-1959
 
 17 agosto
 11 gennaio
@@ -748,7 +730,9 @@ Entrata in vigore
 19 agosto
 26 settembre
 27 novembre
+24 luglio
 14 settembre
+1° gennaio
 22 aprile
 25 aprile
 12 dicembre
@@ -769,6 +753,7 @@ Entrata in vigore
 26 ottobre
 17 giugno
 31 dicembre
+6 giugno
 18 aprile
 15 maggio
 13 settembre
@@ -776,15 +761,6 @@ Entrata in vigore
 14 maggio
 14 maggio
 14 maggio
-1° gennaio
-9 dicembre
-9 marzo
-29 dicembre
-1° gennaio
-17 maggio
-5 agosto
-13 maggio
-18 aprile
 
 1998
 2001
@@ -792,7 +768,9 @@ Entrata in vigore
 1969
 2002
 1997
+2005
 1994
+1993
 1971
 1995
 1962
@@ -813,6 +791,7 @@ Entrata in vigore
 1999
 1996
 1997
+2006
 1960
 1969
 1993
@@ -820,15 +799,9 @@ Entrata in vigore
 1991
 1991
 1991
-1993
-1997
-2000
-2002
-1993
-1995
-1982
-2003
-1960
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 0.353.1
 
@@ -839,73 +812,111 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Romania*
+Russia* **
+Serbia*
+Slovacchia* a
+Slovenia* a
+Spagna* a
+Sudafrica*
+Svezia* a
 Svizzera* **
 Turchia* **
 Ucraina*
-Ungheria*
+Ungheria* a
 
+10 settembre
+10 dicembre
+30 settembre
+15 aprile
+16 febbraio
+7 maggio
+12 febbraio
+22 gennaio
 20 dicembre
 7 gennaio
 11 marzo
 13 luglio
 
 *
+**
 
 Entrata in vigore
 
+1997
+1999
+2002 A
+1992
+1995
+1982
+2003 A
+1959
 1966
 1960
 1998
 1993
 
+9 dicembre
+9 marzo
+29 dicembre
+1° gennaio
+17 maggio
+5 agosto
+13 maggio
+18 aprile
 20 marzo
 18 aprile
 9 giugno
 11 ottobre
 
+1997
+2000
+2002
+1993
+1995
+1982
+2003
+1960
 1967
 1960
 1998
 1993
 
-Riserve e dichiarazioni, vedi qui appresso.
+Riserve e dichiarazioni.
+Obiezioni.
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, ad eccezione di quelle
+della Svizzera. I testi francese e inglese possono essere consultati sul sito Internet del
+Consiglio d’Europa: http://conventions.coe.int/Treaty/FR/v3DefaultFRE.asp oppure
+ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
+internazionali, 3003 Berna.
+Dichiarazione in virtù dell’art. 28 par. 3. (applicazione della D quadro del 13 giu. 2002
+relativa al mandato d’arresto europeo e alle procedure di estradizione tra gli Stati membri
+del UE).
+Vedi anche la nota all'art. 27 paragrafo 4.
 
-** Obiezioni, vedi qui appresso.
+a
 
-Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, ad eccezione delle riserve
-e dichiarazioni della Svizzera. I testi francese e inglese possono essere consultati sul sito
-internet del Consiglio d’Europa: http://conventions.coe.int/treaty/FR/cadreprincipal.htm
-oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
-Trattati internazionali, 3003 Berna.
-a Vedi anche la nota all'art. 27 n. 4.
+b
 
 Riserve e dichiarazioni
-Svizzera12
+Svizzera13
 Riserve
 Articolo 1. Il Consiglio federale svizzero dichiara che qualsiasi estradizione accordata
 dalla Svizzera soggiace alla condizione che il prevenuto non sia deferito a un tribunale
 d’eccezione. Di conseguenza, esso si riserva il diritto di rifiutare l’estradizione:
+
+13
+
 a.
 
 se vi è la possibilità che il prevenuto, in caso di estradizione, sia deferito a un
 tribunale di eccezione e se lo Stato richiedente non dia assicurazioni, ritenute
-sufficienti, che la sentenza sarà pronunciata da un tribunale, al quale le
-prescrizioni d’organizzazione giudiziaria attribuiscono in modo generale la
+sufficienti, che la sentenza sarà pronunciata da un tribunale, al quale le prescrizioni d’organizzazione giudiziaria attribuiscono in modo generale la
 competenza di pronunciarsi in materia penale;
 
 b.
 
 se l’estradizione deve servire all’esecuzione di una pena pronunciata da un tribunale di eccezione.
-
-Articolo 2 paragrafo 2. Il Consiglio federale dichiara che, se una estradizione è o è
-stata accordata per un reato passibile d’estradizione secondo il diritto svizzero, la
-Svizzera può estenderne gli effetti a qualsiasi altro fatto punibile secondo una disposizione di diritto comune della legislazione svizzera.
-Articolo 3 paragrafo 3. In derogazione all’articolo 3, paragrafo 3, della convenzione,
-la Svizzera si riserva il diritto di rifiutare anche l’estradizione fondandosi sull’articolo
-3, paragrafo 1, quando la stessa è domandata per attentato alla vita di un capo di Stato
-o di un membro della sua famiglia.
-
-12
 
 Art. 2 del DF del 27 set. 1966 (RU 1967 839), art. 1 del DF del 21 giu. 1979 (RU 1982 889),
 e RU 1983 165, 2004 3949.
@@ -916,49 +927,48 @@ e RU 1983 165, 2004 3949.
 
 Estradizione
 
+Articolo 2 paragrafo 2. Il Consiglio federale dichiara che, se una estradizione è o è
+stata accordata per un reato passibile d’estradizione secondo il diritto svizzero, la
+Svizzera può estenderne gli effetti a qualsiasi altro fatto punibile secondo una disposizione di diritto comune della legislazione svizzera.
+Articolo 3 paragrafo 3. In derogazione all’articolo 3, paragrafo 3, della convenzione,
+la Svizzera si riserva il diritto di rifiutare anche l’estradizione fondandosi sull’articolo 3, paragrafo 1, quando la stessa è domandata per attentato alla vita di un capo di
+Stato o di un membro della sua famiglia.
 Ad articolo 6
 Il Consiglio federale svizzero dichiara che il diritto svizzero autorizza l’estradizione
 di cittadini svizzeri soltanto alle condizioni restrittive previste nell’articolo 7 della
-legge federale del 20 marzo 198113 sull’assistenza internazionale in materia penale. I
+legge federale del 20 marzo 198114 sull’assistenza internazionale in materia penale. I
 reati commessi fuori della Svizzera e repressi secondo la legge svizzera come crimini
 o delitti possono essere perseguiti e giudicati dalle autorità svizzere se le condizioni
 legali sono adempiute,
 –
 
 quando essi sono stati commessi contro uno svizzero (art. 5 del Codice penale
-svizzero14;
+svizzero15;
 
 –
 
 quando, secondo il diritto svizzero, essi potrebbero dar luogo a estradizione e
-sono stati commessi da uno svizzero (art. 6 del CP);
+sono stati commessi da uno svizzero (art. 616 del CP);
 
 –
 
-quando essi sono stati commessi a bordo di una nave svizzera o di un aeromobile svizzero (art. 4 della LF del 23 set. 195315 sulla navigazione marittima
-sotto bandiera svizzera; art. 97 della LF del 21 dic. 194816 sulla navigazione
+quando essi sono stati commessi a bordo di una nave svizzera o di un aeromobile svizzero (art. 4 della LF del 23 set. 195317 sulla navigazione marittima
+sotto bandiera svizzera; art. 97 della LF del 21 dic. 194818 sulla navigazione
 aerea);
 
 –
 
-quando speciali disposizioni legali lo prevedano per certi reati (art. 20217 e
-240 del CP; art. 19 della LF del 3 ott. 195118 sugli stupefacenti; art. 101 della
-LF del 19 dic. 195819 sulla circolazione stradale; art. 16 della LF del 14 mar.
-195820 su la responsabilità della Confederazione, dei membri delle autorità
-federali e dei funzionari federali; art. 12 della LF del 26 set. 195821 concernente la garanzia dei rischi delle esportazioni).
+quando speciali disposizioni legali lo prevedano per certi reati (art. 20219 e
+240 del CP; art. 19 della LF del 3 ott. 195120 sugli stupefacenti; art. 101 della
+LF del 19 dic. 195821 sulla circolazione stradale; art. 16 della LF del 14 mar.
+195822 su la responsabilità della Confederazione, dei membri delle autorità
+federali e dei funzionari federali; art. 12 della LF del 26 set. 195823 concernente la garanzia dei rischi delle esportazioni).
 
-Conformemente alla legge del 20 marzo 1981 22 sull’assistenza internazionale in
+Conformemente alla legge del 20 marzo 1981 24 sull’assistenza internazionale in
 materia penale, altri reati commessi all’estero da uno svizzero possono essere repressi
 in Svizzera a domanda dello Stato in cui essi sono stati commessi, qualora la persona
 perseguita si trovi in Svizzera e debba quivi rispondere di infrazioni più gravi e la sua
-assoluzione o l’esecuzione penale in Svizzera escluda il suo ulteriore perseguimento
-per lo stesso atto nello Stato richiedente.
-Articolo 9. a. La Svizzera si riserva il diritto di rifiutare parimente l’estradizione, in
-derogazione all’articolo 9, se le decisioni motivanti il rifiuto dell’estradizione in virtù
-di tale articolo sono state pronunciate in uno Stato terzo sul cui territorio il reato è
-stato commesso;
-b. La Svizzera si riserva, inoltre, di consentire l’estradizione, contrariamente all’articolo 9, primo periodo, della convenzione, se essa l’ha consentita per altri reati e lo
-Stato richiedente ha dimostrato che fatti o mezzi di prova nuovi venuti a sua cono13
+
 14
 15
 16
@@ -968,11 +978,14 @@ Stato richiedente ha dimostrato che fatti o mezzi di prova nuovi venuti a sua co
 20
 21
 22
+23
+24
 
 14
 
 RS 351.1
-RS 311.0
+RS 311.0. Vedi ora l'art. 7.
+Ora: l'art. 7.
 RS 747.30
 RS 748.0
 Ora: l’art. 196.
@@ -986,15 +999,32 @@ Conv. europea
 
 0.353.1
 
-scenza giustificano una revisione della decisione motivante il rifiuto dell’estradizione
-secondo il detto articolo o se la persona ricercata non ha subìto tutta o parte della pena
-o della misura pronunciata contro di essa mediante tale decisione.
+assoluzione o l’esecuzione penale in Svizzera escluda il suo ulteriore perseguimento
+per lo stesso atto nello Stato richiedente.
+Articolo 9.
+a.
+
+La Svizzera si riserva il diritto di rifiutare parimente l’estradizione, in derogazione all’articolo 9, se le decisioni motivanti il rifiuto dell’estradizione in
+virtù di tale articolo sono state pronunciate in uno Stato terzo sul cui territorio
+il reato è stato commesso;
+
+b.
+
+La Svizzera si riserva, inoltre, di consentire l’estradizione, contrariamente
+all’articolo 9, primo periodo, della convenzione, se essa l’ha consentita per
+altri reati e lo Stato richiedente ha dimostrato che fatti o mezzi di prova nuovi
+venuti a sua conoscenza giustificano una revisione della decisione motivante
+il rifiuto dell’estradizione secondo il detto articolo o se la persona ricercata
+non ha subìto tutta o parte della pena o della misura pronunciata contro di essa
+mediante tale decisione.
+
 Articolo 11. La Svizzera si riserva il diritto di applicare l’articolo 11, per analogia,
 anche nei casi in cui il diritto della parte richiedente preveda che il prevenuto può, per
 il fatto che dà luogo all’estradizione, essere tenuto a subire una pena che colpisce la
 sua integrità corporale o essere sottoposto contro la sua volontà a una misura di questo
 genere.
-Articolo 14, paragrafo 1 lettera b. Il Consiglio federale svizzero dichiara che le autorità svizzere considerano la liberazione come definitiva nel senso dell’articolo 14
+Articolo 14, paragrafo 1 lettera b. Il Consiglio federale svizzero dichiara che le
+autorità svizzere considerano la liberazione come definitiva nel senso dell’articolo 14
 della convenzione, se essa permette alla persona estradata di circolare liberamente
 senza violare le regole di condotta e le altre condizioni imposte dall’autorità competente. Secondo le autorità svizzere, l’estradato è sempre ritenuto avere la possibilità di
 lasciare il territorio di uno Stato nel senso di questa disposizione, quando né una
@@ -1010,6 +1040,13 @@ merci o istituenti un ordinamento del mercato.
 Articolo 23. La Svizzera chiede che le domande in materia di estradizione trasmesse
 alle sue autorità e i loro allegati siano corredati di una traduzione in lingua tedesca,
 francese o italiana, se esse non sono redatte in una di queste lingue.
+
+15
+
+0.353.1
+
+Estradizione
+
 Dichiarazione
 Il 21 agosto 1991 la Svizzera ha notificato al Segretario generale quanto segue:
 In riferimento alla riserva formulata dal Portogallo nei confronti dell’articolo 1 della
@@ -1024,17 +1061,18 @@ ottenere, dopo aver scontato una parte determinata della pena o della misura, l�
 del condono da parte di un tribunale in caso di buona condotta durante il resto della
 pena. Entrata in vigore: 22 agosto 1991.
 
-15
+16
 
 0.353.1
 
-Estradizione
+Conv. europea
 
 Estensione della Convenzione
+
 Accordo previsto all’articolo 27 paragrafo 4 della Convenzione,
 relativo all’estensione della Convenzione alle Antille olandesi
 e ad Aruba
-L’accordo è stato concluso con scambio di note tra i Paesi Bassi 23 ed i seguenti Stati:
+L’accordo è stato concluso con scambio di note tra i Paesi Bassi 25 ed i seguenti Stati:
 Stati
 
 Scambio di note del
@@ -1061,9 +1099,7 @@ Turchia
 20/28 ottobre
 19 gennaio/3 febbraio
 
-23
-
-16
+25
 
 Entrata in vigore
 
@@ -1104,3 +1140,11 @@ La dichiarazione fatta dai Paesi Bassi relativa agli art. 6 e 21 della Conv. (RU
 applicherà, per quanto concerne l’estradizione dei cittadini olandesi, alle Antille olandesi e
 ad Aruba soltanto dal momento in cui la Conv. del 21 mar. 1983 sul trasferimento dei
 condannati (RS 0.343) sarà applicabile sia alle Antille olandesi che ad Aruba.
+
+17
+
+0.353.1
+
+18
+
+Estradizione
