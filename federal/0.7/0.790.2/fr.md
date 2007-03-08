@@ -4,8 +4,8 @@ sr: "0.790.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/784_784_784"
 title: "Convention du 29 mars 1972 sur la responsabilité internationale pour les dommages causés par des objets spatiaux"
 lang: "fr"
-version: "2005-04-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/784_784_784/20050421/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-784_784_784-20050421-fr-pdf-a.pdf"
+version: "2007-03-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/784_784_784/20070309/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-784_784_784-20070309-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 26 novembre 19731
 Instrument de ratification déposé par la Suisse le 22 janvier 1974
 Entrée en vigueur pour la Suisse le 22 janvier 1974
 
-(Etat le 10 mai 2005)
+(Etat le 9 mars 2007)
 
 Les Etats parties à la présente Convention,
 Reconnaissant qu’il est de l’intérêt commun de l’humanité tout entière de favoriser
@@ -373,7 +373,7 @@ Art. XXVIII
 La présente Convention, dont les textes anglais, russe, français, espagnol et chinois
 font également foi, sera déposée dans les archives des gouvernements dépositaires.
 Des copies dûment certifiées de la présente Convention seront adressées par les gouvernements dépositaires aux gouvernements des Etats qui auront signé la Convention ou qui y auront adhéré.
-En foi de quoi les soussignés, dûment habilités à cet effet, ont signé la présente
+En foi de quoi, les soussignés, dûment habilités à cet effet, ont signé la présente
 Convention.
 Fait en trois exemplaires, à Londres, Moscou et Washington, le 29 mars 1972.
 (Suivent les signatures)
@@ -384,10 +384,10 @@ Fait en trois exemplaires, à Londres, Moscou et Washington, le 29 mars 1972.
 
 Droit spatial
 
-Champ d’application le 21 avril 2005
+Champ d’application le 9 mars 20075
 Etats parties
 
-Ratification5
+Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
@@ -416,9 +416,11 @@ Chypre
 Corée (Sud) *
 Cuba
 Danemark*
+Emirats arabes unis
 Equateur
 Espagne
 Etats-Unis
+EUMETSAT
 Fidji
 Finlande*
 France
@@ -429,6 +431,7 @@ Inde
 Indonésie
 Iran
 Iraq
+Irlande*
 
 23 septembre 1976 A
 18 décembre 1975 A
@@ -465,12 +468,15 @@ Iraq
 25 novembre 1982 A
 1er avril
 1977
+4 octobre
+2000 A
 17 août
 1972
 2 janvier
 1980
 9 octobre
 1973
+29 septembre 2005
 4 avril
 1973 A
 1er février
@@ -489,6 +495,8 @@ Iraq
 1974
 4 octobre
 1972 A
+29 juin
+1972
 
 23 septembre 1976
 18 décembre 1975
@@ -524,11 +532,14 @@ Iraq
 25 novembre 1982
 1er avril
 1977
+4 octobre
+2000
 1er septembre 1972
 2 janvier
 1980
 9 octobre
 1973
+29 septembre 2005
 4 avril
 1973
 1er février
@@ -547,17 +558,14 @@ Iraq
 1974
 4 octobre
 1972
+1er septembre 1972
 
 5
 
 10
 
-Les instruments de ratification ou d’adhésion ou les déclarations de succession sont
-déposés auprès des Gouvernements des Etats-Unis, du Royaume-Uni et de la Fédération
-de Russie, soit simultanément, soit à des dates différentes, ou seulement auprès de l’un ou
-de plusieurs des Gouvernements précités. Les dates figurant dans la présente liste sont
-celles qui sont relatives à la première ratification, adhésion ou déclaration de succession
-intervenue.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 0.790.2
 
@@ -573,7 +581,6 @@ succession (S)
 
 Entrée en vigueur
 
-Irlande*
 Israël
 Italie
 Japon
@@ -588,7 +595,9 @@ Malte
 Maroc
 Mexique
 Mongolie
+Monténégro
 Niger
+Nigéria
 Norvège
 Nouvelle-Zélande*
 Organisation européenne de
@@ -608,17 +617,14 @@ Roumanie
 Royaume-Uni*
 Anguilla
 Territoires sous
-souveraineté britannique
+souveraineté territoriale du
+Royaume-Uni
 Russie**
 Saint-Vincent-et-les Grenadines
 Sénégal
-Serbie-et-Monténégro
+Serbie
 Seychelles
-Singapour
-Slovénie
 
-29 juin
-1972
 21 juin
 1977 A
 22 février
@@ -644,13 +650,15 @@ Slovénie
 8 avril
 1974
 5 septembre 1972
+9 janvier
+2007 S
 1er septembre 1972
+21 décembre 2005 A
 3 avril
 1995
 30 octobre
 1974
 
-1er septembre 1972
 21 juin
 1977
 22 février
@@ -675,7 +683,10 @@ Slovénie
 8 avril
 1974
 5 septembre 1972
+3 juin
+2006
 1er septembre 1972
+21 décembre 2005
 3 avril
 1995
 30 octobre
@@ -747,8 +758,6 @@ Slovénie
 26 mars
 20 octobre
 5 janvier
-19 août
-27 mai
 
 1973 A
 1973
@@ -756,8 +765,6 @@ Slovénie
 1975
 1975 A
 1978 A
-1975
-1992 S
 
 9 octobre
 9 octobre
@@ -765,8 +772,6 @@ Slovénie
 26 mars
 20 octobre
 5 janvier
-19 août
-25 juin
 
 1973
 1973
@@ -774,8 +779,6 @@ Slovénie
 1975
 1975
 1978
-1975
-1991
 11
 
 0.790.2
@@ -789,6 +792,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Singapour
+Slovaquie
+Slovénie
 Sri Lanka
 Suède*
 Suisse
@@ -796,11 +802,15 @@ Syrie
 Togo
 Trinité-et-Tobago
 Tunisie
+Turquie*
 Ukraine
 Uruguay
 Venezuela
 Zambie
 
+19 août
+7 avril
+27 mai
 9 avril
 14 juin
 22 janvier
@@ -808,6 +818,7 @@ Zambie
 26 avril
 8 février
 18 mai
+15 février
 16 octobre
 7 janvier
 1er août
@@ -818,6 +829,9 @@ Zambie
 
 Entrée en vigueur
 
+1975
+2006 S
+1992 S
 1973 A
 1976 A
 1974
@@ -825,11 +839,15 @@ Entrée en vigueur
 1976
 1980 A
 1973
+2007 A
 1973
 1977 A
 1978
 1973 A
 
+19 août
+1er janvier
+25 juin
 9 avril
 14 juin
 22 janvier
@@ -837,11 +855,15 @@ Entrée en vigueur
 26 avril
 8 février
 18 mai
+15 février
 16 octobre
 7 janvier
 1er août
 20 août
 
+1975
+1993
+1991
 1973
 1976
 1974
@@ -849,6 +871,7 @@ Entrée en vigueur
 1976
 1980
 1973
+2007
 1973
 1977
 1978
