@@ -4,8 +4,8 @@ sr: "0.353.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/719_719_719"
 title: "Zusatzprotokoll vom 15. Oktober 1975 zum Europäischen Auslieferungsübereinkommen"
 lang: "de"
-version: "2004-08-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/719_719_719/20040804/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-719_719_719-20040804-de-pdf-a.pdf"
+version: "2007-03-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/719_719_719/20070309/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-719_719_719-20070309-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 19842
 Schweizerische Ratifikationsurkunde hinterlegt am 11. März 1985
 In Kraft getreten für die Schweiz am 9. Juni 1985
 
-(Stand am 14. Dezember 2004)
+(Stand am 9. März 2007)
 
 Die Mitgliedstaaten des Europarats, die dieses Protokoll unterzeichnen,
 im Hinblick auf die Bestimmungen des am 13. Dezember 19573 in Paris zur Unterzeichnung aufgelegten Europäischen Auslieferungsübereinkommens (im folgenden
@@ -200,7 +200,7 @@ im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats ü
 
 Auslieferung
 
-Geltungsbereich des Protokolls am 4. August 2004
+Geltungsbereich am 9. März 20078
 Vertragsstaaten
 
 Ratifikation
@@ -211,6 +211,7 @@ Andorra
 Armenien
 Aserbaidschan*
 Belgien
+Bosnien und Herzegowina
 Bulgarien
 Dänemark*
 Estland
@@ -224,6 +225,7 @@ Luxemburg*
 Malta*
 Mazedonien
 Moldau
+Montenegro
 Niederlande*
 Aruba
 Niederländische Antillen
@@ -234,21 +236,19 @@ Rumänien
 Russland*
 Schweden*
 Schweiz
-Serbien und Montenegro
+Serbien
 Slowakei
 Slowenien
 Spanien
 Südafrika
 Tschechische Republik
-Ukraine*
-Ungarn*
-Zypern
 
 19. Mai
 13. Oktober
 18. Dezember
 28. Juni
 18. November
+25. April
 17. Juni
 13. September
 28. April
@@ -262,6 +262,7 @@ Zypern
 20. November
 28. Juli
 27. Juni
+6. Juni
 12. Januar
 12. Januar
 12. Januar
@@ -278,21 +279,19 @@ Zypern
 11. März
 12. Februar
 19. November
-11. März
-13. Juli
-22. Mai
 
-*
+8
 
 6
 
-In-Kraft-Treten
+Inkrafttreten
 
 1998
 2000
 2003
 2002
 1997
+2005
 1994
 1978
 1997
@@ -306,6 +305,7 @@ In-Kraft-Treten
 2000
 1999
 2001
+2006 N
 1982
 1984
 1982
@@ -322,15 +322,13 @@ In-Kraft-Treten
 1985
 2003 B
 1996
-1998
-1993
-1979
 
 17. August
 11. Januar
 17. März
 26. September
 16. Februar
+24. Juli
 14. September
 20. August
 27. Juli
@@ -344,6 +342,7 @@ In-Kraft-Treten
 18. Februar
 26. Oktober
 25. September
+6. Juni
 12. April
 12. April
 12. April
@@ -360,15 +359,16 @@ In-Kraft-Treten
 9. Juni
 13. Mai
 17. Februar
-9. Juni
-11. Oktober
-20. August
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 1998
 2001
 2004
 2002
 1998
+2005
 1994
 1979
 1997
@@ -382,6 +382,7 @@ In-Kraft-Treten
 2001
 1999
 2001
+2006
 1982
 1982
 1982
@@ -398,6 +399,36 @@ In-Kraft-Treten
 1985
 2003
 1997
+
+0.353.11
+
+Zusatzprotokoll
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Ukraine*
+Ungarn*
+Zypern
+
+11. März
+13. Juli
+22. Mai
+
+*
+
+Inkrafttreten
+
+1998
+1993
+1979
+
+9. Juni
+11. Oktober
+20. August
+
 1998
 1993
 1979
@@ -407,3 +438,11 @@ Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die fran
 und englischen Texte können auf der Internet-Seite des Europarates:
 http://conventions.coe.int/treaty/FR/cadreprincipal.htm eingesehen oder bei der Direktion
 für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+
+7
+
+0.353.11
+
+8
+
+Auslieferung

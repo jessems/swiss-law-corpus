@@ -4,8 +4,8 @@ sr: "0.353.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/719_719_719"
 title: "Protocole additionnel du 15 octobre 1975 à la Convention européenne d'extradition"
 lang: "fr"
-version: "2004-08-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/719_719_719/20040804/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-719_719_719-20040804-fr-pdf-a.pdf"
+version: "2007-03-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/719_719_719/20070309/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-719_719_719-20070309-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 13 décembre 19841
 Instrument de ratification déposé par la Suisse le 11 mars 1985
 Entré en vigueur pour la Suisse le 9 juin 1985
 
-(Etat le 14 décembre 2004)
+(Etat le 9 mars 2007)
 
 Les Etats membres du Conseil de l’Europe, signataires du présent Protocole,
 Vu les dispositions de la Convention européenne d’extradition ouverte à la signature
@@ -203,7 +203,7 @@ Fait à Strasbourg, le 15 octobre 1975, en français et en anglais, les deux tex
 Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des Etats signataires et adhérents.
 (Suivent les signatures)
 
-Champ d’application du protocole le 4 août 2004
+Champ d'application le 9 mars 20077
 Etats parties
 
 Ratification
@@ -215,6 +215,7 @@ Andorre
 Arménie
 Azerbaïdjan*
 Belgique
+Bosnie et Herzégovine
 Bulgarie
 Chypre
 Croatie
@@ -231,17 +232,13 @@ Luxembourg*
 Macédoine
 Malte*
 Moldova
+Monténégro
 Norvège*
 Pays-Bas*
 Antilles néerlandaises
 Aruba
 Pologne
 Portugal
-Roumanie
-Russie*
-République tchèque
-Serbie-et-Monténégro
-Slovaquie
 
 12 février
 19 mai
@@ -249,6 +246,7 @@ Slovaquie
 18 décembre
 28 juin
 18 novembre
+25 avril
 17 juin
 22 mai
 25 janvier
@@ -265,17 +263,15 @@ Slovaquie
 28 juillet
 20 novembre
 27 juin
+6 juin
 11 décembre
 12 janvier
 12 janvier
 12 janvier
 15 juin
 25 janvier
-10 septembre
-10 décembre
-19 novembre
-23 juin
-23 septembre
+
+7
 
 Entrée en vigueur
 
@@ -285,6 +281,7 @@ Entrée en vigueur
 2003
 2002
 1997
+2005
 1994
 1979
 1995 A
@@ -301,17 +298,13 @@ Entrée en vigueur
 1999
 2000
 2001
+2006 S
 1986
 1982
 1982
 1984
 1993
 1990
-1997
-1999
-1996
-2003 A
-1996
 
 13 mai
 17 août
@@ -319,6 +312,7 @@ Entrée en vigueur
 17 mars
 26 septembre
 16 février
+24 juillet
 14 septembre
 20 août
 25 avril
@@ -335,17 +329,13 @@ Entrée en vigueur
 26 octobre
 18 février
 25 septembre
+6 juin
 11 mars
 12 avril
 12 avril
 12 avril
 13 septembre
 25 avril
-9 décembre
-9 mars
-17 février
-21 septembre
-22 décembre
 
 2003
 1998
@@ -353,6 +343,7 @@ Entrée en vigueur
 2004
 2002
 1998
+2005
 1994
 1979
 1995
@@ -369,17 +360,17 @@ Entrée en vigueur
 1999
 2001
 2001
+2006
 1987
 1982
 1982
 1982
 1993
 1990
-1997
-2000
-1997
-2003
-1996
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+
 5
 
 0.353.11
@@ -391,11 +382,21 @@ Etats parties
 Ratification
 Adhésion (A)
 
+République tchèque
+Roumanie
+Russie*
+Serbie
+Slovaquie
 Slovénie
 Suède*
 Suisse
 Ukraine*
 
+19 novembre
+10 septembre
+10 décembre
+23 juin
+23 septembre
 16 février
 2 février
 11 mars
@@ -407,23 +408,38 @@ Ukraine*
 
 Entrée en vigueur
 
+1996
+1997
+1999
+2003 A
+1996
 1995
 1976
 1985
 1998
 
+17 février
+9 décembre
+9 mars
+21 septembre
+22 décembre
 17 mai
 20 août
 9 juin
 9 juin
 
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
+http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou obtenus à la Direction
+du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+
+1997
+1997
+2000
+2003
+1996
 1995
 1979
 1985
 1998
-
-Réserves et déclarations, voir ci-après.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
-pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou obtenus à la Direction
-du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
