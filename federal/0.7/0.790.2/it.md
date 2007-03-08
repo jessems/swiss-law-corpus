@@ -4,8 +4,8 @@ sr: "0.790.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/784_784_784"
 title: "Convenzione del 29 marzo 1972 sulla responsabilità internazionale per danni cagionati da oggetti spaziali"
 lang: "it"
-version: "2005-04-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/784_784_784/20050421/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-784_784_784-20050421-it-pdf-a.pdf"
+version: "2007-03-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/784_784_784/20070309/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-784_784_784-20070309-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 26 novembre 19732
 Ratificata dalla Svizzera con strumento depositato il 22 gennaio 1974
 Entrata in vigore per la Svizzera il 22 gennaio 1974
 
-(Stato 10 maggio 2005)
+(Stato 9 marzo 2007)
 
 Gli Stati partecipi della presente convenzione,
 Riconoscendo l’interesse comune dell’umanità intera di favorire l’esplorazione e
@@ -375,10 +375,10 @@ Fatto in tre esemplari a Londra, Mosca e Washington il 29 marzo 1972.
 
 Diritto spaziale
 
-Campo d'applicazione il 21 aprile 2005
+Campo d’applicazione il 9 marzo 20076
 Stati partecipanti
 
-Ratifica6
+Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
@@ -396,14 +396,18 @@ Botswana
 Brasile
 Bulgaria
 Canada*
+Ceca, Repubblica
 Cile
-Cina*
-Hong Kong a
+Cina (Taiwan)
+Hong Konga
 Cipro
-Corea (Sud)*
+Corea (Sud)
 Cuba
 Danimarca*
+Dominicana, Repubblica
 Ecuador
+Emirati Arabi Uniti
+EUMETSAT
 European Space Agency (ESA)
 European Telecommunications
 Satellite Organization
@@ -417,6 +421,7 @@ Giappone
 Grecia
 India
 Indonesia
+Iran
 
 26 dicembre
 17 dicembre
@@ -431,15 +436,20 @@ Indonesia
 9 marzo
 16 maggio
 20 febbraio
+24 settembre
 1° dicembre
-20 dicembre
+9 febbraio
 3 giugno
 15 maggio
 14 gennaio
 25 novembre
 1° aprile
+23 febbraio
 17 agosto
+4 ottobre
+29 settembre
 23 settembre
+13 novembre
 
 1988 S
 1976 A
@@ -454,15 +464,20 @@ Indonesia
 1973
 1972
 1975 A
+1993 S
 1976 A
-1988
+1973
 1997
 1973
 1980
 1982 A
 1977
+1973
 1972
+2000 A
+2005
 1976 A
+1987
 
 1° novembre 1981
 17 dicembre 1976
@@ -485,21 +500,32 @@ Indonesia
 1° settembre 1972
 20 febbraio
 1975
+1° gennaio 1993
 1° dicembre 1976
-20 dicembre 1988
 1° luglio
-1997
 15 maggio
-1973
 14 gennaio
-1980
-25 novembre 1982
+25 novembre
 1° aprile
-1977
-1° settembre 1972
-23 settembre 1976
-
+23 febbraio
+1° settembre
+4 ottobre
+29 settembre
+23 settembre
 30 novembre
+
+1997
+1973
+1980
+1982
+1977
+1973
+1972
+2000
+2005
+1976
+1987
+
 4 aprile
 1° febbraio
 31 dicembre
@@ -509,8 +535,8 @@ Indonesia
 27 aprile
 9 luglio
 18 giugno
+13 febbraio
 
-1987
 1973 A
 1977
 1975 A
@@ -520,8 +546,8 @@ Indonesia
 1977
 1979 A
 1996 A
+1974
 
-30 novembre
 4 aprile
 1° febbraio
 31 dicembre
@@ -531,14 +557,8 @@ Indonesia
 27 aprile
 9 luglio
 18 giugno
+13 febbraio
 
-6
-
-10
-
-Entrata in vigore
-
-1987
 1973
 1977
 1975
@@ -548,12 +568,16 @@ Entrata in vigore
 1977
 1979
 1996
+1974
 
-Gli strumenti di ratifica o di adesione o le dichiarazioni di successione sono stati
-depositati presso i Governi degli Stati Uniti, del Regno Unito e della Federazione Russa,
-sia simultaneamente, sia in date diverse, sia presso uno, sia presso alcuni dei Governi
-precitati. Le date si riferiscono alla prima ratifica, adesione o dichiarazione
-di successione.
+6
+
+10
+
+Entrata in vigore
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 0.790.2
 
@@ -561,101 +585,90 @@ Responsabilità internazionale per danni cagionati da oggetti spaziali
 
 Stati partecipanti
 
-Ratifica6
+Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
-Iran
-13 febbraio
-Iraq
-4 ottobre
-Irlanda*
-29 giugno
-Israele
-21 giugno
-Italia
-22 febbraio
-Kazakstan
-11 luglio
-Kenya
-25 settembre
-Kuwait*
-30 ottobre
-Laos
-20 marzo
-Liechtenstein
-24 dicembre
-Lussemburgo
-18 ottobre
-Mali
-9 giugno
-Malta
-13 gennaio
-Marocco
-15 marzo
-Messico
-8 aprile
-Mongolia
-5 settembre
-Niger
-1° settembre
-Norvegia
-3 aprile
-Nuova Zelanda*
-30 ottobre
-Paesi Bassi
-17 febbraio
-Antille olandesi
-17 febbraio
-Aruba b
-20 dicembre
-Pakistan
-4 aprile
-Panama
-5 giugno
-Papua Nuova Guinea
-27 ottobre
-Polonia
-25 gennaio
-Qatar
-11 gennaio
-Regno Unito*
-9 ottobre
-Anguilla
-9 ottobre
-Territori sotto la sovranità territoriale del Regno Unito
-9 ottobre
-Repubblica Ceca
-24 settembre
-Repubblica Dominicana
-23 febbraio
-Romania
-5 marzo
-Russia**
-9 ottobre
-Saint Vincent e Grenadine
-13 maggio
-Seicelle
-5 gennaio
-Senegal
-26 marzo
-Serbia e Montenegro
-20 ottobre
-Singapore
-19 agosto
-Siria
-6 febbraio
-Slovenia
-27 maggio
-Spagna
-2 gennaio
-Sri Lanka
-9 aprile
-
 Entrata in vigore
 
-1974
+Iraq
+Irlanda*
+Israele
+Italia
+Kazakstan
+Kenya
+Kuwait*
+Laos
+Liechtenstein
+Lussemburgo
+Mali
+Malta
+Marocco
+Messico
+Mongolia
+Montenegro
+Niger
+Nigeria
+Norvegia
+Nuova Zelanda*
+Paesi Bassi*
+Antille olandesi
+Arubab
+Pakistan
+Panama
+Papua Nuova Guinea
+Polonia
+Qatar
+Regno Unito*
+Anguilla
+Territori sotto la sovranità
+territoriale del Regno Unito
+Romania
+Russia**
+Saint Vincent e Grenadine
+Seicelle
+Senegal
+Serbia
+Singapore
+Siria
+Slovacchia
+Slovenia
+Spagna
+Sri Lanka
+
+4 ottobre
+29 giugno
+21 giugno
+22 febbraio
+11 luglio
+25 settembre
+30 ottobre
+20 marzo
+24 dicembre
+18 ottobre
+9 giugno
+13 gennaio
+15 marzo
+8 aprile
+5 settembre
+9 gennaio
+1° settembre
+21 dicembre
+3 aprile
+30 ottobre
+17 febbraio
+17 febbraio
+20 dicembre
+4 aprile
+5 giugno
+27 ottobre
+25 gennaio
+11 gennaio
+9 ottobre
+9 ottobre
+9 ottobre
+
 1972 A
 1972
 1977 A
@@ -671,7 +684,9 @@ Entrata in vigore
 1983
 1974
 1972
+2007 S
 1972
+2005 A
 1995
 1974
 1981 A
@@ -682,10 +697,10 @@ Entrata in vigore
 1980 S
 1973
 1974 A
-1973
+1973 A
+1973 A
 1973 A
 
-13 febbraio
 4 ottobre
 1° settembre
 21 giugno
@@ -701,7 +716,9 @@ Entrata in vigore
 15 marzo
 8 aprile
 5 settembre
+3 giugno
 1° settembre
+21 dicembre
 3 aprile
 30 ottobre
 17 febbraio
@@ -714,8 +731,8 @@ Entrata in vigore
 11 gennaio
 9 ottobre
 9 ottobre
+9 ottobre
 
-1974
 1972
 1972
 1977
@@ -731,7 +748,9 @@ Entrata in vigore
 1983
 1974
 1972
+2006
 1972
+2005
 1995
 1974
 1981
@@ -744,25 +763,8 @@ Entrata in vigore
 1974
 1973
 1973
+1973
 
-1973
-1993 S
-1973
-1980
-1973
-1999 A
-1978 A
-1975
-1975 A
-1975
-1980 A
-1992 S
-1980
-1973 A
-
-9 ottobre
-1° gennaio
-23 febbraio
 5 marzo
 9 ottobre
 13 maggio
@@ -771,13 +773,37 @@ Entrata in vigore
 20 ottobre
 19 agosto
 6 febbraio
+7 aprile
+27 maggio
+2 gennaio
+9 aprile
+
+1980
+1973
+1999 A
+1978 A
+1975
+1975 A
+1975
+1980 A
+2006 S
+1992 S
+1980
+1973 A
+
+5 marzo
+9 ottobre
+13 maggio
+5 gennaio
+26 marzo
+20 ottobre
+19 agosto
+6 febbraio
+1° gennaio
 25 giugno
 2 gennaio
 9 aprile
 
-1973
-1993
-1973
 1980
 1973
 1999
@@ -786,6 +812,7 @@ Entrata in vigore
 1975
 1975
 1980
+1993
 1991
 1980
 1973
@@ -797,7 +824,7 @@ Diritto spaziale
 
 Stati partecipanti
 
-Ratifica6
+Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
@@ -808,6 +835,7 @@ Svizzera
 Togo
 Trinidad e Tobago
 Tunisia
+Turchia*
 Ucraina
 Ungheria
 Uruguay
@@ -820,6 +848,7 @@ Zambia
 26 aprile
 8 febbraio
 18 maggio
+15 febbraio
 16 ottobre
 27 dicembre
 7 gennaio
@@ -834,6 +863,7 @@ Entrata in vigore
 1976
 1980 A
 1973
+2007 A
 1973
 1972
 1977 A
@@ -846,6 +876,7 @@ Entrata in vigore
 26 aprile
 8 febbraio
 18 maggio
+15 febbraio
 16 ottobre
 27 dicembre
 7 gennaio
@@ -858,6 +889,7 @@ Entrata in vigore
 1976
 1980
 1973
+2007
 1973
 1972
 1977
@@ -870,14 +902,15 @@ Riserve e dichiarazioni.
 
 ** Obiezioni.
 
-Riserve, dichiarazione ed obiezioni non sono pubblicate nella RU. I testi, in lingua inglese,
-delle stesse possono essere ottenuti presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione dei trattati internazionali, 3003 Berna.
+Riserve, dichiarazione ed obiezioni non sono pubblicate nella RU. I testi inglesi si possono
+ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
+internazionali, 3003 Berna.
 a Dal 9 ott. 1973 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata
 una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
 dichiarazione cinese dell’11 giugno 1997, la Convenzione è applicabile anche alla RAS
 Hong Kong dal 1° lug. 1997.
 b Il 1° gen. 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto
-l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti unicamente sulle relazioni di diritto costituzionale interne al Regno.
+l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti
+unicamente sulle relazioni di diritto costituzionale interne al Regno.
 
 12
