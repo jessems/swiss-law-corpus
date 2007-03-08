@@ -4,8 +4,8 @@ sr: "0.353.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/724_724_724"
 title: "Deuxième protocole additionnel du 17 mars 1978 à la Convention européenne d'extradition"
 lang: "fr"
-version: "2004-08-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/724_724_724/20040806/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-724_724_724-20040806-fr-pdf-a.pdf"
+version: "2007-03-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/724_724_724/20070309/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-724_724_724-20070309-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 13 décembre 19841
 Instrument de ratification déposé par la Suisse le 11 mars 1985
 Entré en vigueur pour la Suisse le 9 juin 1985
 
-(Etat le 14 décembre 2004)
+(Etat le 9 mars 2007)
 
 Les Etats membres du Conseil de l’Europe, signataires du présent Protocole,
 Désireux de faciliter l’application en matière d’infractions fiscales de la Convention
@@ -243,7 +243,7 @@ certifiée conforme à chacun des Etats signataires et adhérents.
 
 Extradition
 
-Champ d’application du protocole le 6 août 2004
+Champ d’application le 9 mars 20073
 Etats parties
 
 Ratification
@@ -256,6 +256,7 @@ Arménie
 Autriche*
 Azerbaïdjan*
 Belgique*
+Bosnie et Herzégovine
 Bulgarie*
 Chypre
 Croatie
@@ -272,22 +273,22 @@ Lituanie
 Macédoine
 Malte*
 Moldova
+Monténégro
 Norvège*
 Pays-Bas*
 Antilles néerlandaises
 Aruba
 Pologne
 Portugal
+République tchèque
 Roumanie
 Royaume-Uni*
 Guernesey*
 Ile de Man*
 Russie*
-République tchèque
-Serbie-et-Monténégro
+Serbie
 Slovaquie
 Slovénie
-Suède
 
 12 février
 19 mai
@@ -296,6 +297,7 @@ Suède
 2 mai
 28 juin
 18 novembre
+25 avril
 17 juin
 13 avril
 25 janvier
@@ -312,22 +314,24 @@ Suède
 28 juillet
 20 novembre
 27 juin
+6 juin
 11 décembre
 12 janvier
 12 janvier
 12 janvier
 15 juin
 25 janvier
+19 novembre
 10 septembre
 8 mars
 25 avril
 25 avril
 10 décembre
-19 novembre
 23 juin
 23 septembre
 16 février
-13 juin
+
+3
 
 6
 
@@ -340,6 +344,7 @@ Entrée en vigueur
 1983
 2002
 1997
+2005
 1994
 1984
 1995 A
@@ -356,22 +361,22 @@ Entrée en vigueur
 1999
 2000
 2001
+2006 S
 1986
 1982
 1982
 1982
 1993
 1990
+1996
 1997
 1994
 2003
 2003
 1999
-1996
 2003 A
 1996
 1995
-1979
 
 13 mai
 17 août
@@ -380,6 +385,7 @@ Entrée en vigueur
 31 juillet
 26 septembre
 16 février
+24 juillet
 14 septembre
 12 juillet
 25 avril
@@ -396,22 +402,22 @@ Entrée en vigueur
 26 octobre
 18 février
 25 septembre
+6 juin
 11 mars
 5 juin
 5 juin
 5 juin
 13 septembre
 25 avril
+17 février
 9 décembre
 6 juin
 25 avril
 25 avril
 9 mars
-17 février
 21 septembre
 22 décembre
 17 mai
-5 juin
 
 2003
 1998
@@ -420,6 +426,7 @@ Entrée en vigueur
 1983
 2002
 1998
+2005
 1994
 1984
 1995
@@ -436,6 +443,7 @@ Entrée en vigueur
 1999
 2001
 2001
+2006
 1987
 1983
 1983
@@ -443,15 +451,17 @@ Entrée en vigueur
 1993
 1990
 1997
+1997
 1994
 2003
 2003
 2000
-1997
 2003
 1996
 1995
-1983
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 0.353.12
 
@@ -462,10 +472,12 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Suède
 Suisse*
 Turquie*
 Ukraine*
 
+13 juin
 11 mars
 10 juillet
 11 mars
@@ -474,30 +486,32 @@ Ukraine*
 
 Entrée en vigueur
 
+1979
 1985
 1992
 1998
 
+5 juin
 9 juin
 8 octobre
 9 juin
 
+1983
 1985
 1992
 1998
 
-Réserves et déclarations, voir ci-après.
-Les réserves et déclarations, à l’exception de celles de la Suisse ne sont pas publiées au RO.
-Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du
-Conseil de l’Europe: http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou obtenus à la
-Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
+Réserves et déclarations.
+Les réserves et déclarations, à l’exception de celles de la Suisse ne sont pas publiées au
+RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
+du Conseil de l’Europe: http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou
+obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne
 
 Réserves et déclarations
-Suisse3
+Suisse4
 La Suisse déclare ne pas accepter le titre II.
 
-3
+4
 
 Art. 1 al. 1 let. b de l’AF du 13 déc. 1984 (RO 1985 712)
 
