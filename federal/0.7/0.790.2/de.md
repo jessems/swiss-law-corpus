@@ -4,8 +4,8 @@ sr: "0.790.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/784_784_784"
 title: "Übereinkommen vom 29. März 1972 über die völkerrechtliche Haftung für Schäden durch Weltraumgegenstände"
 lang: "de"
-version: "2005-04-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/784_784_784/20050421/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-784_784_784-20050421-de-pdf-a.pdf"
+version: "2007-03-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/784_784_784/20070309/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-784_784_784-20070309-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 26. November 19732
 Schweizerische Ratifikationsurkunde hinterlegt am 22. Januar 1974
 In Kraft getreten für die Schweiz am 22. Januar 1974
 
-(Stand am 10. Mai 2005)
+(Stand am 9. März 2007)
 
 Die Vertragsstaaten,
 in Anerkennung des gemeinsamen Interesses der gesamten Menschheit an der Förderung der Erforschung und Nutzung des Weltraums zu friedlichen Zwecken;
@@ -368,10 +368,10 @@ Geschehen zu London, Moskau und Washington am 29. März 1972 in drei Urschriften
 
 Weltraumrecht
 
-Geltungsbereich am 21. April 2005
+Geltungsbereich am 9. März 20076
 Vertragsstaaten
 
-Ratifikation6
+Ratifikation
 Beitritt (B)
 Nachfolgeerklärung
 (N)
@@ -410,9 +410,12 @@ China*
 Hongkonga
 3. Juni
 1997
-Dänemark*
+China (Taiwan)
+9. Februar
+1973
 1. April
 1977
+Dänemark*
 Deutschland
 18. Dezember 1975 B
 Dominikanische Republik
@@ -421,9 +424,11 @@ Dominikanische Republik
 Ecuador
 17. August
 1972
-Europäische FernmeldesatellitenOrganisation (EUTELSAT)
+EUMETSAT
+29. September 2005
+Europäische Fernmeldesatellitenorganisation (EUTELSAT)
 30. November 1987
-Europäische Weltraum-Organisation
+Europäische Weltraumorganisation
 (ESA)
 23. September 1976 B
 Fidschi
@@ -437,7 +442,7 @@ Frankreich
 Gabun
 5. Februar
 1982 B
-Griechenland
+Griechenland*
 27. April
 1977
 Indien
@@ -467,12 +472,14 @@ Japan
 Kanada*
 20. Februar
 1975 B
-
+Kasachstan
+11. Juli
+1998 B
 6
 
 10
 
-In-Kraft-Treten
+Inkrafttreten
 
 1. November 1981
 14. November 1986
@@ -500,6 +507,7 @@ In-Kraft-Treten
 23. Februar
 1973
 1. September 1972
+29. September 2005
 30. November 1987
 23. September 1976
 4. April
@@ -528,12 +536,11 @@ In-Kraft-Treten
 1983
 20. Februar
 1975
+11. Juli
+1998
 
-Die Ratifikations- oder Beitrittsurkunden oder die Nachfolgeerklärungen werden bei den
-Regierungen der Vereinigten Staaten, des Vereinigten Königreichs und der Russischen
-Föderation, sei es gleichzeitig oder zu verschiedenen Zeitpunkten oder nur bei einer oder
-mehreren dieser Regierungen, hinterlegt. Die in der Liste enthaltenen Daten betreffen die
-zuerst stattgefundene Hinterlegung.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.790.2
 
@@ -546,12 +553,11 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
-Kasachstan
 Katar
 Kenia
-Korea (Süd-)*
+Korea (Süd-)
 Kuba
 Kuwait*
 Laos
@@ -562,11 +568,13 @@ Malta
 Marokko
 Mexiko
 Mongolei
+Montenegro
 Neuseeland*
 Niederlande
 Arubab
 Niederländische Antillen
 Niger
+Nigeria
 Norwegen
 Österreich*
 Pakistan
@@ -580,9 +588,9 @@ Saudi-Arabien
 Schweden*
 Schweiz
 Senegal
-Serbien und Montenegro
 Seychellen
 Singapur
+Slowakei
 Slowenien
 Spanien
 Sri Lanka
@@ -590,9 +598,8 @@ St. Vincent und die Grenadinen
 Syrien
 Togo
 Trinidad und Tobago
+Tschechische Republik*
 
-11. Juli
-1998 B
 11. Januar
 1974 B
 25. September 1975 B
@@ -615,6 +622,8 @@ Trinidad und Tobago
 8. April
 1974
 5. September 1972
+9. Januar
+2007 N
 30. Oktober
 1974
 17. Februar
@@ -623,6 +632,7 @@ Trinidad und Tobago
 17. Februar
 1981
 1. September 1972
+21. Dezember 2005 B
 3. April
 1995
 10. Januar
@@ -648,12 +658,12 @@ Trinidad und Tobago
 1974
 26. März
 1975
-20. Oktober
-1975 B
 5. Januar
 1978 B
 19. August
 1975
+7. April
+2006 N
 27. Mai
 1992 N
 2. Januar
@@ -668,9 +678,8 @@ Trinidad und Tobago
 1976
 8. Februar
 1980 B
+24. September 1993 N
 
-11. Juli
-1998
 11. Januar
 1974
 25. September 1975
@@ -692,6 +701,8 @@ Trinidad und Tobago
 8. April
 1974
 5. September 1972
+3. Juni
+2006
 30. Oktober
 1974
 17. Februar
@@ -701,6 +712,7 @@ Trinidad und Tobago
 17. Februar
 1981
 1. September 1972
+21. Dezember 2005
 3. April
 1995
 10. Januar
@@ -725,12 +737,12 @@ Trinidad und Tobago
 1974
 26. März
 1975
-20. Oktober
-1975
 5. Januar
 1978
 19. August
 1975
+1. Januar
+1993
 25. Juni
 1991
 2. Januar
@@ -745,7 +757,8 @@ Trinidad und Tobago
 1976
 8. Februar
 1980
-
+1. Januar
+1993
 11
 
 0.790.2
@@ -759,24 +772,27 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
-Tschechische Republik
 Tunesien
+Türkei*
 Ukraine
 Ungarn
 Uruguay
 Venezuela
+Vereinigte Arabische Emirate
 Vereinigte Staaten
 Vereinigtes Königreich*
 Anguilla
-Gebiete unter britischer
-Oberhoheit
+Gebiete unter territorialer
+Souveräntiät des
+Vereinigten Königreichs
 Zypern
 
-24. September 1993 N
 18. Mai
 1973
+15. Februar
+2007 B
 16. Oktober
 1973
 27. Dezember 1972
@@ -784,29 +800,33 @@ Zypern
 1977 B
 1. August
 1978
-9. Oktober
-1973
+4. Oktober
+2000 B
 9. Oktober
 1973
 9. Oktober
 1973 B
+9. Oktober
+1973 B
 
-1. Januar
 18. Mai
+15. Februar
 16. Oktober
 27. Dezember
 7. Januar
 1. August
+4. Oktober
 9. Oktober
 9. Oktober
 9. Oktober
 
-1993
 1973
+2007
 1973
 1972
 1977
 1978
+2000
 1973
 1973
 1973
@@ -827,7 +847,7 @@ Zypern
 ** Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die
 englischen Texte können bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003
-Bern, bezogen werden.
+Bern, bezogen werden
 a Vom 9. Okt. 1973 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
 1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik
