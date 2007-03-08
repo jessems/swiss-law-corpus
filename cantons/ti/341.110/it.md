@@ -1,629 +1,789 @@
 ---
 jurisdiction: "TI"
 number: "341.110"
-title: "Regolamento sull’esecuzione delle pene e delle misure di sicurezza per gli adulti"
+title: "Regolamento sull’esecuzione delle pene e delle misure per gli adulti"
 lang: "it"
-version: "2005-12-13"
-source: "https://www.lexfind.ch/tolv/101572/it"
+version: "2007-03-09"
+source: "https://www.lexfind.ch/tolv/101576/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19782"
 format: "pdf"
 ---
 
 4.2.1.1.1
 Regolamento
-sull’esecuzione delle pene e delle misure di sicurezza
-per gli adulti
-(del 23 novembre 1978)
+sull’esecuzione delle pene e delle misure per gli adulti
+(del 6 marzo 2007)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-richiamati:
-l’art. 11 della Legge sull’esecuzione delle pene e delle misure di sicurezza per gli adulti del 2 luglio
-1974,
-l’art. 4 della Legge concernente le competenze organizzative del Consiglio di Stato e dei suoi
-Dipartimenti del 28 giugno 1928;1)
+richiamato l’art. 2 della Legge sull’esecuzione delle pene e delle misure per gli adulti del 27 novembre 2006;
 d e c r e t a :
-Capitolo I
+TITOLO I
 Disposizioni generali
 Oggetto
-1Il presente regolamento disciplina l’esecuzione delle pene privative della libertà personale e
 Art. 1
-delle misure di sicurezza per gli adulti (pene e misure), l’organizzazione degli stabilimenti di pena
-(stabilimenti) e il regime di esecuzione nel Cantone Ticino.
-2Sono riservate le disposizioni federali e concordatarie sull’esecuzione delle pene e delle misure.
+
+Il presente regolamento disciplina l’esecuzione delle sanzioni penali e l’assistenza riabilitativa.
+
 Campo d’applicazione
-1Il regolamento si applica:
 Art. 2
-a. alle persone condannate ad una pena e alle persone internate per una misura (internati giudiziari) negli
-stabilimenti di pena, ospedalieri o altri del Cantone;
-b. alle persone condannate o internate da Tribunali ticinesi e assegnate in stabilimenti di altri Cantoni;
-c. alle persone in carcere preventivo in attesa di giudizio ed a quelle in attesa di estradizione.
-2Sono riservate le decisioni di competenza delle autorità di un altro Cantone o della Confederazione.
-Scopo dell’esecuzione
-Art. 3
-Le pene e le misure devono essere eseguite conformemente alle norme del Codice penale
-svizzero (CPS) per portare il carcerato ad un’esistenza indipendente nell’ambito della legalità, tenuto conto
-delle esigenze della sicurezza pubblica e dell’ordine interno dello stabilimento.
+Il regolamento si applica:
+a) alle persone condannate dalle autorità ticinesi;
+b)
+alle persone condannate da autorità di altri Cantoni o da autorità penali della Confederazione, se
+l’esecuzione della pena è aﬃdata al Cantone Ticino; rimangono riservate le decisioni di competenza
+dei Cantoni che hanno emanato il giudizio o della Confederazione;
+c) alle persone condannate da autorità ticinesi, ma che eseguono la loro pena in un altro Cantone, nella
+misura in cui le competenze sono riservate al Cantone di giudizio e fatta riserva della delega di
+competenze;
+d) alle persone in carcere preventivo in attesa di giudizio ed a quelle in attesa di estradizione;
+e) all’esecuzione anticipata di una pena o di una misura.
+TITOLO II
+Competenze
 Autorità competenti
 1
-Art. 42)
+Art. 3
 Le Autorità competenti per l’esecuzione delle pene e delle misure sono il Dipartimento delle
-istituzioni (Dipartimento), la Sezione esecuzione delle pene e delle misure (Sezione) e il Consiglio di
-vigilanza in conformità delle competenze stabilite dalle leggi cantonali e dal presente regolamento.
+istituzioni (Dipartimento), la Sezione dell’esecuzione delle pene e delle misure (Sezione) e il Giudice
+dell’applicazione della pena (GIAP), in conformità alle leggi cantonali e al presente regolamento.
 2
 Il Dipartimento è autorizzato a stipulare contratti di prestazione, in base ai quali l’ente partner organizza dei
 programmi di occupazione, di inserimento professionale e di formazione a favore di persone in regime di
-esecuzione di pena; i crediti necessari sono esposti nel preventivo dello Stato.3)
-Competenze del Consiglio di vigilanza
+esecuzione di pena. Inoltre, può decidere di conﬁdare ad enti pubblici o privati compiti relativi all’esecuzione
+delle pene e delle misure.
+Dipartimento
+Art. 4
+Il Dipartimento è competente per:
+a) richiedere alla Confederazione le autorizzazioni in virtù del Codice penale e della relativa ordinanza di
+applicazione;
+b) approvare i regolamenti degli stabilimenti e degli enti incaricati dell’esecuzione delle sanzioni;
+c) designare gli stabilimenti pubblici e privati destinati all’esecuzione delle pene e delle misure privative di
+libertà;
+d) decidere l’interruzione di una pena o di una misura.
+Sezione
 1
-Art. 4a4)
-Oltre a quelle espressamente assegnate dall’art. 339 del Codice di procedura penale (CPP) e
-dall’art. 64a della legge organica giudiziaria civile e penale, al Consiglio di vigilanza spettano le seguenti
-competenze:
-a) esprimere il proprio preavviso sulle istanze di semilibertà per condannati a pene superiori a tre anni;
-b) esaminare annualmente i casi di condannati a pene superiori a tre anni o a una misura;
-c) ﬁssare la tassa di decisione, conformemente all’art. 40 bis della legge sulla tariﬀa giudiziaria, per i casi
-di revoca della liberazione condizionale o della liberazione a titolo di prova, di sospensione
-dell’espulsione a titolo di prova e di revoca di questo beneficio;
-d)
-esprimere il proprio parere su problemi particolari inerenti l’organizzazione delle strutture carcerarie
-cantonali e il regime di esecuzione delle pene e delle misure.
-2
-La procedura di fronte al Consiglio è retta dall’art. 340 cpv. 1, 2 e 3 CPP.
-Decisioni
-1
-
-1
-
-Art. 4b5)
-Le decisioni vengono prese a maggioranza e firmate dal Presidente.
-2
-Ogni decisione è motivata nella forma scritta, deve indicare i rimedi di diritto e viene intimata all’interessato
-a cura del segretariato.
-3
-In casi di urgenza, il Consiglio può emanare le sue decisioni per corrispondenza.
-Capitolo II
-Forme di esecuzione
-A. Regime ordinario
-Esecuzione
 Art. 5
-L’esecuzione della pena avviene ininterrottamente nello stabilimento. Il trattamento, che ha come
-scopo ﬁnale il reinserimento sociale, è basato su di una graduale concessione di libertà tendente alla
-responsabilizzazione progressiva del carcerato.
-Semilibertà (art. 37 cpv. 3 e )
-1
-Art. 66)
-Al detenuto o recluso di buona condotta e degno di ﬁducia, che ha scontato almeno la metà
-della pena e, trattandosi di reclusione perpetua, almeno dieci anni, il Dipartimento può concedere la
-semilibertà.
+La Sezione è, nel settore dell’esecuzione delle pene e delle misure, «l’autorità competente» o
+«l’autorità di esecuzione» a norma del diritto federale, salvo disposizione contraria della legge o del
+presente regolamento.
 2
-Per pene non superiori a tre anni, tale competenza spetta alla Sezione; contro la decisione della Sezione è
-dato ricorso entro 5 giorni dall’intimazione al Dipartimento.
+Essa si occupa inoltre:
+a) dell’esecuzione della detenzione preventiva;
+b) della pianificazione e della sorveglianza degli stabilimenti privativi di libertà cantonali;
+c) dell’assistenza riabilitativa, dell’assistenza sociale volontaria e delle norme di condotta;
+d) della collaborazione con gli altri Cantoni per l’esecuzione delle pene.
 3
-La semilibertà è concessa, di regola, negli ultimi sei mesi di esecuzione e dopo un periodo minimo in
-regime ordinario di:
-3 mesi per i condannati
-2 anni per gli internati giudiziari ai sensi dell’art. 42 CPS.
-4
-Il semilibero svolge un’attività lavorativa o segue una formazione scolastica o professionale fuori dallo
-stabilimento e vi trascorre il tempo libero e di riposo.
-5
-Il semilibero è tenuto a contribuire alle spese d’esecuzione con un importo di fr. 15. -- per giornata di
-carcerazione, salvo esonero da parte della Sezione, a dipendenza delle sue condizioni economiche.
-L’incasso è di competenza dell’Amministrazione dello stabilimento nel quale sconta la pena.7)
-B. Regime agevolato
-Semiprigionia
-art. 39 cpv. 3 CP, art. 4 OCP 1, art. 1 OCP 3 8)
+Riservate le competenze di altre autorità, la Sezione si occupa di:
+
+-
+
+pene privative di libertà;
+misure;
+pene pecunarie e multe;
+lavoro di utilità pubblica;
+liberazione condizionale;
+pene sospese condizionalmente.
+TITOLO III
+Stabilimenti di esecuzione, assistenza riabilitativa e servizio medico
+Capitolo primo
+Stabilimenti
+
+Stabilimenti cantonali
 1
-Art. 79)
-Al condannato ad una pena massima di sei mesi e degno di ﬁducia, la Sezione può concedere
-l’esecuzione in forma di semiprigionia se motivi personali, familiari, professionali o sociali lo giustiﬁcano;
-sono esclusi i residui di pena derivanti dal computo del carcere preventivo sofferto o da altre ragioni.
+Art. 6
+Il Cantone dispone dei seguenti stabilimenti in seno alla Sezione:
+«La Stampa» e «La Farera» a Cadro e
+«Naravazz» a Torricella.
 2
-Al condannato ad una pena da sei mesi ad un anno e degno di ﬁducia, la Sezione può concedere
-l’esecuzione in forma di semiprigionia se motivi personali, familiari, professionali o sociali lo giustiﬁcano;
-sono esclusi i residui di pena derivanti dal computo del carcere preventivo soﬀerto o da altre ragioni.
-Durante l’esecuzione l’Uﬃcio di patronato garantisce la necessaria assistenza al condannato in regime di
-semiprigionia.
+Gli stabilimenti servono all’esecuzione di:
+a) pene e misure privative di libertà in regime chiuso o aperto;
+b) detenzione preventiva (anche per minorenni), di sicurezza, in attesa di estradizione;
+c) pene privative di libertà sottoforma di: semiprigionia, giorni separati, lavoro esterno;
+d)
+pene e misure che per motivi di sicurezza, disciplinari o di collocamento, non possono essere
+temporaneamente eseguite altrove;
+e) detenzione in attesa di trasferimento.
 3
-Contro la decisione della Sezione è dato ricorso entro 5 giorni dall’intimazione al Dipartimento.
+Per le misure terapeutiche stazionarie (art. 59 CP) e per il trattamento della tossicodipendenza o di altre
+dipendenze (art. 60 CP), il Cantone dispone della Clinica Psichiatrica Cantonale e delle istituzioni
+specializzate anche di carattere privato, sulla base di speciali convenzioni.
 4
-Il condannato in regime di semiprigionia svolge un’attività lavorativa o segue una formazione scolastica o
-professionale fuori dallo stabilimento e trascorre il tempo libero e di riposo nello stabilimento.10)
-5
-Il condannato in regime di semiprigionia è tenuto a contribuire alle spese d’esecuzione con un importo di fr.
-20.-- per giornata di carcerazione, salvo esonero da parte della Sezione, a dipendenza delle sue condizioni
-economiche. L’incasso è di competenza dell’Amministrazione dello stabilimento nel quale sconta la
-pena.11)
-Giorni separati (art. 4 OCP 1)
-1Al condannato ad una pena massima di 14 giorni e degno di ﬁducia, la Sezione può
-Art. 812)
-concedere l’esecuzione in giorni separati, se motivi personali, familiari, professionali o sociali lo giustificano.
-2Contro la decisione della Sezione è dato ricorso entro 5 giorni dall’intimazione al Dipartimento.
-3L’esecuzione della pena in giorni separati consiste nel frazionare l’espiazione nei giorni di libero del
-condannato, di regola durante il fine settimana.
-C. Lavoro di utilità pubblica (art. 397bis cpv. 4 CP e 3a OCP3) 13)
+Il Dipartimento emana l’ordinamento interno degli stabilimenti.
+Capitolo secondo
+Assistenza riabilitativa
+Competenze
+1
+Art. 7
+L’Uﬃcio dell’assistenza riabilitativa dipende dalla Sezione e svolge in generale una funzione
+socio-educativa, operando nell’ambito penale e post-penale.
+2
+In particolare, l’Ufficio è competente per fornire l’assitenza riabilitativa e sociale volontaria.
+Organizzazione
+1
+Art. 8
+L’Ufficio designa un operatore sociale di riferimento per ogni persona che gli è affidata.
+2
+L’operatore sociale esegue, nell’interesse della persona aﬃdatagli, i compiti che gli sono assegnati
+dall’Ufficio.
+3
+L’operatore sociale amministra, con l’accordo dell’interessato, eventuali redditi da attività lucrativa, da
+assicurazioni sociali, da prestazioni assistenziali e la retribuzione ai sensi dell’art. 83 CP.
+Operatività
+1
+Art. 9
+L’Uﬃcio prende contatto con tutte le persone che ne fanno richiesta e con coloro il cui stato lo
+esige, siano esse in esecuzione di pena che in detenzione preventiva.
+2
+Durante la fase di inchiesta, il Magistrato competente può limitare quanto previsto al cpv. 1.
+Trasmissione degli atti
+Art. 10
+La trasmissione degli atti, alle Autorità che ne fanno motivata richiesta, può avvenire solo con il
+consenso della Sezione.
+Capitolo terzo
+Servizio medico
+Competenze
+1
+Art. 11
+Il medico incaricato sovrintende al servizio sanitario.
+2
+Egli è tenuto ad ispezionare periodicamente gli stabilimenti e a formulare le sue osservazioni e proposte
+alla Sezione per quel che attiene al servizio sanitario in genere.
+3
+Una volta l’anno rassegna una relazione scritta alla Sezione.
+4
+I costi per le cure sono regolati dalla legge federale sull’assicurazione malattie, per i detenuti ad essa
+
+sottomessi; per il resto sono valide le direttive ed i regolamenti del concordato latino in materia.
+TITOLO IV
+Forme di esecuzione
+Capitolo primo
+Pene pecuniarie e multe
+Procedura di incasso
+1
+Art. 12
+La Sezione può ordinare al condannato il pagamento rateale della pena pecuniaria o di una
+multa (art. 35 cpv. 1, 106 cpv. 5 CP), in funzione del numero delle aliquote e dell’ammontare della pena. Il
+termine massimo per il pagamento è di 12 mesi, termine che può essere prolungato sino al doppio per
+motivi seri di ordine professionale, familiare o personale.
+2
+In caso di mancato pagamento anche di un solo acconto, nei termini ﬁssati, la procedura di esecuzione
+della pena pecuniaria o della multa verte sulla totalità del dovuto.
+3
+Se vi sono seri motivi di pensare che il condannato vuole sottrarsi alla pena pecuniaria (art. 35 cpv. 2 CP),
+la Sezione può domandare il pagamento immediato o la prestazione di garanzie, sottoforma di pegno
+immobiliare gravante un immobile sito in Svizzera, di una ﬁdeiussione solidale sottoscritta da una persona
+solvibile domiciliata in Svizzera o di una garanzia bancaria rilasciata da un istituto con sede in Svizzera.
+4
+Se la Sezione ordina l’esecuzione della pena detentiva sostitutiva in caso di mancato pagamento della
+pena pecuniaria o della multa, il condannato ha la facoltà di formulare istanza al GIAP, che statuisce sulla
+sospensione della pena sostitutiva e sulla proroga del termine di pagamento, la riduzione dell’importo
+dell’aliquota giornaliera o della multa o la conversione in lavoro di utilità pubblica (art. 36 cpv. 3 e 106 cpv. 5
+CP).
+Capitolo secondo
+Lavoro di utilità pubblica
 Principio
 1
-
-1
-
-Art. 914)
-Al condannato ad una pena massima di tre mesi e degno di ﬁducia, la Sezione può concedere
-l’esecuzione in forma di lavoro di utilità pubblica (LUP) se motivi personali, familiari, professionali o sociali lo
-giustificano, su richiesta del condannato.
-2
-Egli lavora durante il suo tempo libero a proﬁtto di una collettività pubblica o di un organismo a scopo
-sociale o di utilità pubblica (in seguito beneficiari), designati dall’autorità competente.
-3
-il lavoro di utilità pubblica non è remunerato.
-Dichiarazione d’adesione e contratto
-1
-Art. 9a15) Il condannato firma una dichiarazione d’adesione alle direttive LUP.
-2
-La tassa d’adesione di fr. 100.-- dev’essere versata al più tardi entro un mese dalla ﬁrma della
-dichiarazione di adesione. II mancato pagamento implica l’interruzione della procedura.
-3
-Tra la Sezione, il beneﬁciario ed il condannato è concluso un contratto. Esso indica il lavoro da svolgere, la
-data d’inizio dell’esecuzione ed il responsabile che controlla la corretta esecuzione del lavoro.
-Interruzione
-1
-Art. 9b16)
-Se, durante la procedura che precede l’esecuzione eﬀettiva del lavoro, il condannato non si
-presenta o non dovesse più adempiere alle condizioni d’adesione, l’autorità competente può riesaminare la
-fattispecie o revocare la decisione.
-2
-Durante l’esecuzione del lavoro, il condannato può rinunciare al lavoro di utilità pubblica o la Sezione può
-interrompere l’esecuzione. In questi casi, la pena residua è eseguita secondo un regime da definire.
-3
-La giornata di lavoro di utilità pubblica, per essere computata, deve essere eseguita interamente.
-Responsabilità civile
-1
-Art. 9c17)
-La responsabilità civile delle persone messe a disposizione dei beneﬁciari di diritto pubblico è
-regolata dalla Legge sulla responsabilità civile degli enti pubblici e degli agenti pubblici, del 24 ottobre 1988.
-2
-La responsabilità civile delle persone messe a disposizione di beneﬁciari di diritto privato è regolata dal
-Codice delle obbligazioni, in particolare dagli articoli 55, 101 e 321e CO. Lo Stato risponde, a titolo
-suppletivo, per il danno che non è riparato o per gli infortuni accorsi ai condannati.
-D. Misure di sicurezza
-Esecuzione
-Art. 10
-Le misure per gli anormali mentali, il trattamento degli alcolizzati e dei tossicomani ed il
-collocamento in una casa di educazione al lavoro sono eseguiti d’intesa con i servizi specialistici.
-Modalità di trattamento
-Art. 11
-Gli internati in casa di salute o di custodia (art. 43 e 44 CPS) dipendono dalla Direzione medica
-dell’istituto per tutto quanto concerne le modalità di trattamento e d’esecuzione della misura.
-Capitolo III
-Norme generali e comuni sul regime di esecuzione delle pene e delle misure
-A. Principi direttivi e modalità di trattamento
-Esecuzione
-1Il regime di esecuzione deve essere attuato nel rispetto della dignità umana in modo da
-Art. 12
-esercitare un’influenza positiva sul carcerato.
-2A tale ﬁne si devono impiegare, nel limite del possibile, tutti i mezzi curativi, educativi e assistenziali
-adeguati e disponibili.
-3Devono essere limitati gli eﬀetti negativi della carcerazione e sono escluse misure non conformi ai principi
-della proporzionalità.
-Incarcerazione
 Art. 13
-autorità.
-
-Nessuno può essere incarcerato senza un ordine scritto, datato e ﬁrmato dalla competente
-
-Informazione
-1Ogni carcerato è informato sulle disposizioni generali e particolari attinenti ai suoi diritti e doveri,
+Il lavoro di utilità pubblica è compiuto a proﬁtto di istituzioni sociali, di enti di utilità pubblica, di
+persone bisognose o di un’amministrazione pubblica (beneficiario).
+2
+La Sezione conclude con il beneficiario ed il condannato un contratto che fissa le modalità di esecuzione.
+Regime giuridico
+1
 Art. 14
-alla disciplina e al trattamento.
-2I congiunti e le persone indicate dal carcerato sono informate del suo stato di carcerazione; il Direttore
-dello stabilimento (Direttore) provvede ad informare queste persone anche di altri avvenimenti importanti
-concernenti il carcerato e che hanno luogo durante l’esecuzione della pena.18)
-
+La persona condannata lavora durante il suo tempo libero, senza essere remunerata.
+2
+Il lavoro di utilità pubblica deve essere eﬀettuato nel periodo ﬁssato per ogni singolo caso dall’autorità
+competente, ma non può superare i due anni. In regola generale, almeno 10 ore di lavoro devono essere
+prestate settimanalmente. La sospensione provvisoria dell’esecuzione della pena può essere decisa per un
+motivo grave.
+3
+La durata del lavoro di utilità pubblica può essere cumulata con quella prevista nella legislazione sul
+lavoro. Tuttavia, la durata settimanale dell’attività professionale, comprensiva dell’attività professionale
+abituale e del lavoro di utilità pubblica, non deve privare la persona interessata del suo diritto al riposo
+quotidiano o settimanale.
+4
+La responsabilità civile delle persone messe a disposizione dei beneﬁciari di diritto pubblico è regolata
+dalla Legge sulla responsabilità civile degli enti pubblici e degli agenti pubblici, del 24 ottobre 1988.
+5
+La responsabilità civile delle persone messe a disposizione di beneﬁciari di diritto privato è regolata dal
+Codice delle obbligazioni. Lo Stato risponde, a titolo suppletivo, per il danno che non è riparato o per gli
+infortuni occorsi ai condannati.
+Procedura
+1
 Art. 15
+Al ﬁne di poter individuare il beneﬁciario adeguato, la Sezione assume informazioni sulla
+personalità del condannato e ne veriﬁca l’attitudine a compiere un lavoro determinato, sentendo pure
+l’interessato.
+2
+Determina la natura e la forma del lavoro da compiere, così come i giorni e le ore durante i quali lo stesso
+deve essere eseguito.
+3
+Prima di iniziare il proprio lavoro, la persona condannata firma una dichiarazione con la quale essa attesta:
+a) di non essere affetta, a sua conoscenza, di una malattia pericolosa per altri;
+b) di essere atta al lavoro che le viene assegnato;
+c) di impegnarsi ad un dovere di discrezionalità sui fatti di cui è venuta a conoscenza durante l’esecuzione
+della pena.
+Capitolo terzo
 
-…19)
-
-Relazione annuale20)
-1Il Direttore redige, per ogni condannato a una pena superiore a tre anni, una relazione scritta
+Pene privative di libertà
+Giorni separati
+1
 Art. 16
-annuale, che viene sottoposta al Consiglio di vigilanza.21)
-2...22)
-Scarcerazione
-1Nessuno può essere scarcerato senza ordine datato e firmato di una competente autorità.
+Al condannato ad una pena massima di quattro settimane e degno di ﬁducia, la Sezione può
+concedere l’esecuzione in giorni separati, se motivi personali, familiari, professionali o sociali lo giustificano.
+2
+L’esecuzione della pena in giorni separati consiste nel frazionare l’espiazione nei giorni di libero del
+condannato, di regola durante il fine settimana.
+Semiprigionia
+1
 Art. 17
-2Ogni scarcerazione deve essere notificata, per tempo, alla Sezione per le sue incombenze. 23)
-3La Sezione veglia in particolare sull’adozione dei provvedimenti necessari per l’esecuzione delle pene
-accessorie.24)
-Evasioni
-1In caso di evasione il Direttore comunica immediatamente il fatto alla polizia fornendo ogni utile
+Per le pene privative di libertà ed i residui di pena derivanti dal computo del carcere preventivo
+soﬀerto ﬁno al massimo di un anno, la Sezione può concedere l’esecuzione in forma di semiprigionia se le
+seguenti condizioni sono adempiute:
+a) non vi è da attendersi che la persona detenuta si dia alla fuga o commetta nuovi reati;
+b) la persona detenuta deve essere di principio in possesso di un’autorizzazione di soggiorno in Svizzera;
+c)
+la persona detenuta ha un’attività lucrativa regolare con un tasso d’occupazione minimo del 50%,
+oppure essa segue una formazione riconosciuta. Il lavoro domestico, gli stages e i programmi
+d’inserimento sociale e professionale sono assimilati ad un’attività lucrativa regolare.
+2
+La persona al beneﬁcio della semiprigionia, che percepisce uno stipendio, deve pagare una partecipazione
+alle spese di esecuzione della pena. La Sezione stabilisce l’ammontare della partecipazione sulla base
+delle norme concordatarie.
+3
+La Sezione, su richiesta del condannato, può liberare lo stesso dall’obbligo del pagamento della pensione,
+totalmente o parzialmente, nel caso che:
+a) le rimanenti entrate mensili del condannato scendono al di sotto del minimo vitale;
+b) il pagamento della pensione impedisce l’adempimento degli obblighi di mantenimento familiare.
+Modifiche del regime di semiprigionia
+1
 Art. 18
-e possibile informazione.
-2Se l’evaso è in attesa di giudizio o di estradizione, il caso deve essere tempestivamente segnalato alla
-Magistratura competente.
-3Di ogni evasione dovrà essere tempestivamente avvertito anche il Dipartimento al quale il fatto sarà
-confermato nella forma scritta.
-B. Assistenza
-Generica
+La semiprigionia è interrotta dalla Sezione e la pena è eseguita in regime ordinario qualora la
+persona detenuta:
+a) non adempie più alle condizioni secondo l’art. 77b CP;
+b) non rispetta, al momento dell’inizio della pena o durante l’esecuzione della stessa, le condizioni ﬁssate
+(per es. non rispetto degli orari, consumo di alcol o di droghe);
+c) rifiuta di pagare senza motivo valido l’anticipo in contanti o il prezzo della pensione.
+2
+La direzione dello stabilimento può sospendere provvisoriamente questo regime per motivi gravi o a titolo
+di misure conservatorie (per es. assenze ingiustiﬁcate sul luogo del lavoro, comportamento inammissibile,
+interruzione del contratto per colpa grave del condannato, grave abuso della ﬁducia accordata). La
+direzione informa immediatamente le autorità competenti.
+3
+La persona detenuta può fare richiesta di rinuncia del proseguimento del regime della semiprigionia. In
+questo caso, la pena residua è di principio scontata immediatamente in regime ordinario.
+4
+In casi di poca entità, la Sezione può pronunciare un ammonimento, conformemente al regolamento dello
+stabilimento.
+Regime ordinario
+1
 Art. 19
+L’esecuzione della pena in uno stabilimento chiuso, nel quale le misure di sicurezza sono
+elevate, è la forma di esecuzione ordinaria quando al detenuto non possono essere concesse altre forme
+di esecuzione, in grado di evitare in particolare la fuga o pericoli a terzi.
+2
+L’esecuzione della pena avviene ininterrottamente nello stabilimento. Il trattamento, che ha come scopo
+ﬁnale il reinserimento sociale, è fondato su una graduale concessione di libertà tendente alla
+responsabilizzazione progressiva del carcerato, sulla base di un piano individuale di esecuzione della pena.
+3
+Una persona condannata può scontare la pena privativa di libertà in maniera totale o parziale in uno
+stabilimento aperto, ossia in una struttura che dispone di misure di sicurezza ridotte per quanto concerne
+l’organizzazione, il personale e la costruzione, se questa sua collocazione non provoca pericoli alla
+comunità, evita il ripetersi di azioni delittuose e non vi è rischio di fuga.
+4
+Un trasferimento da un regime aperto ad un regime chiuso è possibile anche per motivi disciplinari.
+Lavoro e alloggio esterni
+1
+Art. 20
+Il lavoro esterno nonché il lavoro e l’alloggio esterni iniziano di regola a partire dalla metà-pena,
+fanno parte del piano d’esecuzione della sanzione penale e non superano in principio i 12 mesi.
+2
+In generale, questa fase è preceduta dall’esecuzione della sanzione privativa di libertà in un stabilimento
+aperto o in un reparto aperto di uno stabilimento chiuso.
+3
+Nel regime di lavoro esterno, la persona detenuta trascorre il suo tempo libero e le notti nello stabilimento.
+4
+Se la persona detenuta supera la fase di lavoro esterno con successo, può in seguito alloggiare fuori dallo
+
+stabilimento.
+5
+Essa riceve una rimunerazione adeguata al lavoro e alla qualità delle prestazioni fornite, in principio
+conformemente a un contratto di lavoro. La persona detenuta deve acconsentire all’occupazione esterna.
+6
+Durante l’occupazione fuori dallo stabilimento, la persona detenuta rimane sottomessa al regime
+d’esecuzione delle sanzioni penali e al potere disciplinare dello stabilimento.
+Condizioni della concessione
+1
+Art. 21
+Il lavoro esterno nonché il lavoro e l’alloggio esterni possono essere concessi a condizione che
+la persona detenuta:
+a) non presenti rischio di fuga o di commettere altri reati;
+b) non metta in pericolo il mantenimento della sicurezza e dell’ordine pubblico;
+c) abbia rispettato il piano d’esecuzione della sanzione;
+d) abbia partecipato in modo attivo agli sforzi di reinserimento;
+e) si sia dimostrata capace di rispettare i suoi impegni;
+f)
+sia capace di rispettare gli obblighi ﬁssati dal datore di lavoro oppure previsti sul luogo di lavoro,
+nonché quelli fissati dallo stabilimento o ancora per l’alloggio esterno.
+2
+La persona detenuta può essere collocata al lavoro esterno se:
+a)
+di regola, si è comportata in maniera soddisfacente durante almeno 6 mesi in regime aperto e se i
+diversi congedi hanno avuto buon esito;
+b) un posto è disponibile in un’istituzione riconosciuta per l’esecuzione del lavoro esterno;
+c) un lavoro appropriato fuori dallo stabilimento è garantito. Di regola, è richiesto un lavoro a tempo pieno.
+3
+La persona detenuta può essere collocata in alloggio esterno se:
+a) in generale, il suo comportamento è stato soddisfacente per almeno i due terzi della durata prevedibile
+del lavoro esterno (in funzione della liberazione condizionale e/o definitiva);
+b) essa dispone di una camera o di un appartamento adeguati;
+c) essa è in grado di pagare tutte le spese relative all’alloggio.
+Partecipazione alle spese
+1
+Art. 22
+La persona al beneﬁcio del lavoro esterno, che percepisce uno stipendio, deve pagare una
+partecipazione alle spese di esecuzione della pena. La Sezione stabilisce l’ammontare della partecipazione
+sulla base delle norme concordatarie.
+2
+La Sezione, su richiesta del condannato, può liberare lo stesso dall’obbligo del pagamento della pensione,
+totalmente o parzialmente, nel caso che:
+a) le rimanenti entrate mensili del condannato sono al di sotto del minimo vitale;
+b) il pagamento della pensione impedisce l’adempimento degli obblighi di mantenimento familiare.
+Revoca
+1
+Art. 23
+Se la persona detenuta al beneﬁcio di una simile concessione non adempie più alle condizioni,
+la Sezione può revocarla.
+2
+In casi urgenti, la Direzione dello stabilimento può sospendere provvisoriamente il beneﬁcio; in tal caso, la
+persona detenuta deve ritornare nello stabilimento.
+Capitolo quarto
+Misure
+Trattamento ambulatoriale
+Art. 24
+Il trattamento ambulatoriale, con sospensione dell’esecuzione di una pena, viene eseguito dalla
+Sezione in collaborazione con il terapeuta designato e con il condannato.
+Misure terapeutiche stazionarie
+1
+Art. 25
+Le misure terapeutiche stazionarie sono eseguite d’intesa con i servizi specialistici, sia pubblici
+che privati.
+2
+I collocati presso la Clinica Psichiatrica Cantonale o in istituzioni specializzate per il trattamento delle turbe
+psichiche (art. 59 CP) e delle tossicodipendenze (art. 60 CP) dipendono dalla Direzione medica dell’istituto
+per tutto quanto concerne le modalità di trattamento e d’esecuzione della misura, ritenuto che la Direzione
+medica deve agire nell’ambito del piano di esecuzione della misura, concertato con la Sezione.
+3
+La Direzione medica, su richiesta della Sezione o in base a termini prestabiliti, deve fornire un proprio
+rapporto all’indirizzo della Sezione, in merito all’andamento della terapia, la valutazione della recidiva ed il
+raggiungimento degli obiettivi terapeutici e la necessità di continuare la terapia stessa. Inoltre, deve
+segnalare eventi straordinari e il mancato rispetto degli accordi da parte del condannato.
+Internamento
+1
+
+1
+
+Art. 26
+L’internamento secondo l’art. 64 CP è eseguito presso la Clinica Psichiatrica Cantonale o
+presso il Penitenziario «La Stampa».
+2
+Nel primo caso, è applicabile l’art. 25.
+3
+Nel secondo caso, l’internato è sottoposto al regime ordinario del carcere chiuso, riservate le eccezioni
+richieste dalle circostanze.
+Capitolo quinto
+Esecuzione anticipata della pena o della misura
+Condizioni e modalità
+1
+Art. 27
+L’esecuzione anticipata di una pena o di una misura permette all’accusato di scontare
+anticipatamente pene detentive o misure privative di libertà, sempre che lo stato del procedimento lo
+consenta.
+2
+Autorizzata l’anticipazione di pena o di collocamento, la Sezione si occupa dell’esecuzione. L’esecuzione
+anticipata avviene in una struttura chiusa, secondo le regole previste per l’esecuzione di sentenze. Con
+l’entrata nello stabilimento di esecuzione, l’accusato inizia a scontare la pena o la misura. A partire da tale
+istante, sottostà al regime di esecuzione, eccetto che lo scopo della carcerazione preventiva o di sicurezza
+vi si opponga.
+3
+Una volta che la decisione penale diventa esecutiva, inizia l’esecuzione ordinaria.
+Capitolo sesto
+Trasferimento di condannati
+Principio e condizioni
+1
+Art. 28
+La Sezione può ordinare l’espiazione di una pena o l’esecuzione di una misura in uno
+stabilimento di un altro Cantone, quando ciò sia giustiﬁcato dalla personalità del condannato o da necessità
+di cura medica o di sicurezza.
+2
+La Sezione, su istanza dell’autorità competente, può autorizzare l’espiazione di una pena o l’esecuzione di
+una misura presso uno stabilimento ticinese di condannati di altro Cantone, in particolare se si tratta di
+domiciliati nel Ticino o di condannati di lingua italiana.
+TITOLO V
+Norme generali e comuni sulla detenzione
+Capitolo primo
+Principi direttivi e modalità di trattamento
+Obblighi del condannato
+Art. 29
+Le persone condannate devono rispettare le regole dell’esecuzione e gli ordinamenti degli
+stabilimenti di esecuzione.
+Incarcerazione
+1
+Art. 30
+Nessuna persona può essere incarcerata senza un titolo di detenzione valido.
+2
+La persona incarcerata è accolta dal funzionario incaricato e fornisce ogni informazione utile alla
+costituzione del fascicolo individuale.
+3
+Le informazioni devono comprendere:
+a) i dati sull’identità della persona incarcerata, e per i minorenni l’identità del rappresentante legale;
+b) il motivo dell’incarcerazione;
+c) l’Autorità che ha ordinato l’incarcerazione;
+d) la data e l’ora dell’incarcerazione;
+e) le informazioni su ferite visibili o denunce di maltrattamento;
+f) ogni informazione utile sullo stato di salute fisica o mentale della persona incarcerata.
+4
+All’incarcerazione la persona detenuta viene di regola sottoposta ai rilievi dattiloscopici.
+5
+La persona incarcerata ha il diritto di conservare i suoi eﬀetti personali e il suo abbigliamento, a condizione
+che sia pulito e decente.
+6
+La persona incarcerata in attesa di giudizio è ospitata, nel limite del possibile, in cella individuale e non è
+messa a contatto con i condannati contro la sua volontà.
+Informazione al detenuto
+1
+Art. 31
+La persona incarcerata deve essere informata sui suoi diritti, sulle leggi, le norme e le regole
+che reggono la privazione di libertà e la vita quotidiana nello stabilimento. Essa è accolta dal personale di
+sorveglianza che le fornisce le prime informazioni utili e riceve una copia del regolamento dello stabilimento,
+
+possibilmente in una lingua a lei nota.
+2
+Entro 7 giorni dall’incarcerazione, ha luogo un colloquio con un operatore sociale del servizio competente
+in seno alla Sezione, allo scopo di conoscere la personalità del nuovo arrivato, le sue attitudini,
+problematiche e bisogni al fine di organizzare la presa a carico.
+3
+La persona incarcerata può chiedere per iscritto un colloquio di Direzione.
+Informazione alla famiglia
+1
+Art. 32
+La persona incarcerata ha il diritto di far avvertire la famiglia, rispettivamente il rappresentante
+legale (genitore, tutore o curatore) dell’avvenuta incarcerazione, previa autorizzazione dell’Autorità
+competente nel caso di detenzione preventiva.
+2
+Successivamente, il ﬂusso di informazioni con la famiglia viene garantito dalla direzione o dal personale
+designato della struttura. E’ riservata l’autorizzazione dell’Autorità competente.
+Scarcerazione
+1
+Art. 33
+La scarcerazione avviene per ordine della Sezione, di un Giudice, o di un’altra Autorità.
+2
+Al momento della liberazione, al detenuto vengono restituiti il denaro e gli oggetti ancora depositati presso
+lo stabilimento. Il detenuto deve firmare una ricevuta di scarico per i beni restituiti.
+3
+Conferma della scarcerazione viene trasmessa alle Autorità interessate. Per le persone minorenni è pure
+trasmessa al rappresentante legale.
+Capitolo secondo
+Piano di esecuzione
+Pianificazione dell’esecuzione
+della sanzione penale
+1
+Art. 34
+La pianiﬁcazione dell’esecuzione della sanzione penale o a titolo anticipato è di competenza
+della Sezione.
+2
+Per decidere, essa si fonda in modo particolare su:
+a) la situazione della persona detenuta;
+b) i suoi precedenti;
+c) il suo stato di salute;
+d) il rapporto su eventuali collocamenti in altre prigioni o stabilimenti;
+e) il suo statuto di straniero o d’asilo;
+f) l’eventuale piano d’esecuzione della sanzione penale già in corso in un altro stabilimento.
+3
+Essa vigila sulla trasmissione delle diverse informazioni e decisioni tra le autorità coinvolte. Allo stesso
+modo, essa controlla la preparazione delle decisioni relative all’applicazione della pianiﬁcazione
+dell’esecuzione della sanzione penale o dell’esecuzione anticipata.
+Piano dell’esecuzione della sanzione
+penale o a titolo anticipato
+1
+Art. 35
+La direzione dello stabilimento stabilisce un piano, dopo l’entrata della persona detenuta per la
+quale è previsto un collocamento di almeno 6 mesi. Per la semiprigionia, e per le pene sino a 6 mesi, è
+previsto un piano semplificato.
+2
+Se il collocamento è inferiore a 6 mesi, l'Uﬃcio dell’assistenza riabilitativa si occupa di preparare la
+scarcerazione, in funzione dei bisogni (ricerca di un alloggio, di un posto di lavoro, creazione di una rete
+sociale, eventuale organizzazione di un seguito terapeutico).
+3
+La persona detenuta deve in tutti i casi partecipare o essere incitata a collaborare all’elaborazione del
+piano.
+4
+Il piano è sottoposto alla Sezione per l’approvazione.
+Capitolo terzo
+Assistenza
+Generica
+Art. 36
 Ogni membro del personale dello stabilimento qualunque sia la sua funzione e attività, deve
-assolvere, a favore dei carcerati, un preciso compito di assistenza morale e materiale e ciò conformemente
+assolvere, a favore dei carcerati, un preciso compito di assistenza morale e materiale, e ciò conformemente
 alle finalità del trattamento, collaborando in tal senso con gli specialisti incaricati.
 Sanitaria
-1Ogni carcerato deve essere visitato dal medico incaricato al più tardi entro sette giorni
-Art. 20
+1
+Art. 37
+Ogni carcerato deve essere visitato dal medico incaricato al più tardi entro 7 giorni
 dall’incarcerazione e nel corso dell’ultima settimana prima della scarcerazione.
-2Il carcerato ha diritto all’assistenza medica. I medici possono sottoporlo a visite di controllo e, d’intesa con
+2
+
+2
+
+Il carcerato ha diritto all’assistenza medica. I medici possono sottoporlo a visite di controllo e, d’intesa con
 la Direzione, prendere le misure che si impongono.
-3Il medico incaricato sovrintende al servizio sanitario.
-4Egli è tenuto ad ispezionare periodicamente gli stabilimenti e a formulare le sue osservazioni e proposte al
-Direttore per quel che attiene al servizio sanitario in genere.
-5Una volta all’anno dovrà rassegnare una relazione scritta al Dipartimento.
-Sociale
-Art. 2125) L'assistenza sociale è assicurata dall'Uﬃcio di patronato secondo le norme del Regolamento
-sul patronato nel Cantone Ticino del 20 novembre 1991.
 Religiosa
-Art. 22
+Art. 38
 Ogni carcerato può appagare le necessità della sua vita religiosa assistendo ai servizi previsti
 all’interno dello stabilimento e può tenere con sé i testi necessari.
-C. Relazioni con l’esterno
+Capitolo quarto
+Contatti con l’esterno
 Principio
-1Ogni carcerato deve essere incoraggiato e aiutato a mantenere o stabilire contatti con il mondo
-Art. 23
+1
+Art. 39
+Ogni carcerato deve essere incoraggiato e aiutato a mantenere o stabilire contatti con il mondo
 esterno che possano favorire il suo reinserimento nella vita sociale.
-2Sono riservate le restrizioni e i controlli resi necessari nell’interesse della sicurezza e della disciplina dello
-stabilimento.
+2
+Di principio i contatti sono garantiti e liberi con:
+a) le competenti Autorità penali;
+b) le Autorità di esecuzione delle pene e delle misure;
+c) le Commissioni europee, nazionali e cantonali di sorveglianza sui diritti dell’uomo e sulle condizioni di
+detenzione;
+d) le Rappresentanze consolari e diplomatiche del Paese di origine.
+3
+Sono riservate le restrizioni e i controlli resi necessari nell’interesse della sicurezza e della disciplina dello
+stabilimento e le limitazioni che, per ragioni di inchiesta, vengono ordinate dall’Autorità competente.
 Mezzi di informazione
-Art. 24
-I carcerati devono avere la possibilità di tenersi al corrente degli avvenimenti esterni mediante
-l’uso dei mezzi d’informazione autorizzati dal Direttore.
-Congedi e accompagnamenti
-
-1Il carcerato di buona condotta e meritevole, può ottenere un congedo secondo le condizioni e le
-Art. 25
-modalità di esecuzione stabilite dal Dipartimento, tenuto conto delle direttive concordatarie.26)
-2Il congedo ha per scopo di permettere al detenuto di mantenere o ristabilire relazioni normali con la
-società; esso non deve né togliere alla pena il suo carattere di prevenzione né nuocere alla sicurezza o
-all’ordine pubblico.
-3Riservate le competenze attribuite al Direttore dal regolamento dello stabilimento, il congedo è concesso:
-a. dalla Sezione ai condannati a pene non superiori a tre anni; contro la decisione della Sezione è dato
-ricorso entro 5 giorni dall’intimazione al Dipartimento;
-b. dal Dipartimento negli altri casi. 27)
-
-D. Attività nello stabilimento
+Art. 40
+I carcerati possono avere accesso ai mezzi d’informazione autorizzati dal responsabile dello
+stabilimento riservate le limitazioni che, per ragioni di inchiesta, vengono ordinate dall’Autorità competente.
+Capitolo quinto
+Attività nello stabilimento
 Principio
-1Tutti i carcerati prendono parte alla vita interna dello stabilimento secondo la loro situazione.
-Art. 26
-2Il Direttore provvede ad organizzare l’attività lavorativa e i corsi di istruzione, l’esercizio ﬁsico e sportivo, il
-tempo libero e ogni altra attività culturale o ricreativa in comune.
-Lavoro (art. 37 CPS)
-1Ogni carcerato sottoposto al regime ordinario è obbligato al lavoro.
-Art. 27
-2Il Direttore può esonerare dall’obbligo al lavoro un carcerato che segue dei corsi di istruzione, di
-formazione professionale o in altri casi motivati.
-Peculio (art. 376 CPS)
-1Ad ogni carcerato viene assegnata una parte del guadagno commisurata in particolare secondo
-Art. 28
-la sua applicazione al posto di lavoro.
-2La Sezione stabilisce il minimo e il massimo del peculio giornaliero. 28)
-3Il carcerato sottoposto a regime ordinario che senza sua colpa non può lavorare, riceve parte del peculio.
-Capitolo IV
-Ordine interno
-A. Sicurezza
-Ordine e disciplina
-1L’ordine e la disciplina devono essere mantenuti nell’interesse della sicurezza e della comunità
-Art. 29
-carceraria.
-2I carcerati devono osservare le norme e le disposizioni che regolano la vita dello stabilimento.
-3Essi sono responsabili dei danni causati con intenzione o per grave negligenza e sono tenuti a risarcirli
-senza pregiudizio dell’eventuale procedimento penale e disciplinare.
-Perquisizione
-1I carcerati e le loro celle possono essere sottoposti a perquisizione per motivi di sicurezza.
-Art. 30
-2La perquisizione deve essere effettuata nel rispetto della dignità umana del carcerato.
-B. Regime disciplinare
-Principio e condizioni
-1Può essere punito con sanzione disciplinare il carcerato che agisce intenzionalmente o per
-Art. 31
-grave negligenza contro le norme del presente regolamento e del regolamento interno dello stabilimento.
-2Il regime disciplinare è applicato in modo da stimolare il senso di responsabilità e la capacità di
-autocontrollo.
-Procedura
-1Nell’applicazione della sanzione si deve tenere conto del comportamento e delle condizioni
-Art. 32
-personali del carcerato.
-2Ogni sanzione deve essere motivata. L’interessato ha il diritto di presentare le sue osservazioni.
-3La decisione è comunicata verbalmente all’interessato con l’indicazione della possibilità di reclamo; la
-decisione scritta deve essergli intimata entro 24 ore e copia ne deve essere data alla Sezione.29)
-Sanzioni
-Art. 33
-
-1Le infrazioni disciplinari possono essere punite con le seguenti sanzioni che non sono
-
-cumulabili:
-a. il richiamo
-b. l’ammonizione scritta
-c. l’isolamento in cella individuale fino a dieci giorni durante il tempo libero
-d. l’isolamento in cella individuale fino a dieci giorni
-e. l’isolamento in cella di rigore fino a cinque giorni.
-2Il carcerato punito con l’isolamento in cella di rigore deve essere visitato dal medico incaricato il quale può,
-per ragioni mediche, interrompere l’esecuzione del provvedimento.
+1
+Art. 41
+Tutti i carcerati prendono parte alla vita interna dello stabilimento secondo la loro situazione.
+2
+La Sezione provvede ad organizzare l’attività lavorativa, i corsi di istruzione, l’esercizio ﬁsico e sportivo, il
+tempo libero ed ogni altra attività culturale o ricreativa in comune.
+Retribuzione
+1
+Art. 42
+Ogni persona detenuta riceve una retribuzione per il suo lavoro. Lo stesso vale nel caso in cui la
+persona detenuta esercita un’attività all’interno o all’esterno dello stabilimento, organizzata dalla Sezione.
+2
+Un congruo compenso è versato alla persona detenuta in caso di partecipazione ad un programma
+riconosciuto di formazione di base o di formazione continua, che il piano di esecuzione o la sanzione penale
+prevede al posto di un lavoro. La durata del tempo consacrato all’applicazione di tale programma di studio
+deve corrispondere almeno alla durata del lavoro quotidiano.
+Partecipazione alle spese
+Art. 43
+Ogni persona condannata è tenuta a partecipare alle spese in maniera adeguata.
+Formazione
+1
+Art. 44
+La persona detenuta è autorizzata ad intraprendere una formazione di base e continua, un
+apprendistato o una formazione professionale, a condizione che le circostanze lo permettano.
+2
+La partecipazione a tale formazione, rispettivamente ai corsi, deve essere autorizzata dalla Sezione. Se un
+contratto è necessario, è richiesta la firma della persona detenuta e/o del tutore, se del caso.
+Capitolo sesto
+Congedi e accompagnamenti
+Condizioni
+Art. 45
+Il carcerato di buona condotta e meritevole può ottenere un congedo, il quale ha per scopo di
+permettere al detenuto di mantenere o ristabilire relazioni normali con la società; esso non deve né togliere
+alla pena il suo carattere di prevenzione, né nuocere alla sicurezza o all’ordine pubblico.
 Competenze
-1Il Direttore dello stabilimento è competente a pronunciare le sanzioni disciplinari di cui all’art. 33.
-Art. 34
-2La Sezione può inﬂiggere le sanzioni disciplinari di isolamento per una durata massima doppia di quella
-prevista dall’art. 33.30)
-C. Impiego della forza fisica e uso dei mezzi di coercizione
+Art. 46
+
+Riservato il primo congedo, gli altri congedi e gli accompagnamenti sono concessi dalla Sezione.
+
+Capitolo settimo
+Regime disciplinare
+Principio e condizioni
+1
+Art. 47
+Può essere punito con sanzione disciplinare il carcerato che agisce intenzionalmente o per
+grave negligenza contro le norme del presente regolamento e del regolamento interno dello stabilimento.
+2
+Il regime disciplinare è applicato in modo da stimolare il senso di responsabilità e la capacità di
+autocontrollo.
+3
+Sono in particolare considerate infrazioni disciplinari:
+a) l’evasione e ogni atto teso manifestamente a preparare un’evasione;
+b) la perturbazione del lavoro e il rifiuto di lavorare;
+c) il danneggiamento del patrimonio altrui;
+d) l’insubordinazione e le offese nei confronti del personale dello stabilimento;
+e)
+le minacce pronunciate nei confronti del personale dello stabilimento o dei codetenuti e le lesioni
+portate alla loro integrità corporale;
+f) il fatto di intrattenere dei contatti vietati con codetenuti o persone esterne allo stabilimento;
+g) gli abusi nell’ambito dei congedi;
+h)
+l’entrata, l’uscita, l’acquisto, la trasmissione ed il possesso fraudolento di oggetti vietati come armi,
+documenti, denaro in contanti, mezzi di comunicazione non permessi;
+i) l’introduzione, il possesso, la consumazione ed il commercio di alcol o stupefacenti e di prodotti similari,
+così come l’abuso di medicamenti.
+4
+Il tentativo, la complicità e l’istigazione a commettere delle infrazioni disciplinari sono ugualmente punibili.
+5
+L’azione penale rimane riservata.
+Procedura
+1
+Art. 48
+Nell’applicazione della sanzione, si deve tenere conto del comportamento e delle condizioni
+personali del carcerato. La persona interessata è informata sui fatti che le sono imputati ed è invitata a
+pronunciarsi oralmente o per iscritto.
+2
+La Direzione procede, se del caso, ad effettuare gli accertamenti ed i confronti necessari.
+3
+Ogni sanzione deve essere motivata.
+4
+La decisione è comunicata verbalmente all’interessato con l’indicazione della possibilità di reclamo; la
+decisione scritta deve essergli intimata entro 24 ore e copia ne deve essere data alla Sezione.
+Sanzioni
+1
+Art. 49
+Le infrazioni disciplinari possono essere punite con le seguenti sanzioni, che non sono
+cumulabili:
+a) il richiamo;
+b) l’ammonizione scritta;
+c) la sospensione di benefici del regime di incarcerazione;
+d) la multa fino a fr. 200.--;
+e) l’isolamento in cella individuale fino a dieci giorni durante il tempo libero;
+f) l’isolamento in cella individuale fino a dieci giorni;
+g) l’isolamento in cella di rigore fino a cinque giorni.
+2
+Il carcerato punito con l’isolamento in cella di rigore deve essere visitato dal medico incaricato, il quale
+può, per ragioni mediche, interrompere l’esecuzione del provvedimento.
+Competenze
+1
+Art. 50
+Il Responsabile dello stabilimento è competente a pronunciare le sanzioni disciplinari di cui
+all’art. 49.
+2
+La Sezione può inﬂiggere le sanzioni disciplinari di isolamento per una durata massima doppia di quella
+prevista dall’art. 49.
+Comunicazioni
+1
+Art. 51
+La Sezione è informata di tutte le decisioni di sanzioni prese dalla Direzione dello stabilimento.
+2
+Un rapporto è inviato all’autorità competente nel caso di prevenuti o condannati.
+Risarcimento dei danni
+1
+Art. 52
+I carcerati sono responsabili dei danni causati con intenzione o per grave negligenza e sono
+tenuti a risarcirli, senza pregiudizio dell’eventuale procedimento penale e disciplinare.
+2
+La decisione in materia spetta alla Sezione.
+
+Perquisizione
+1
+Art. 53
+I carcerati e le loro celle possono essere sottoposti a perquisizione per motivi di sicurezza.
+2
+La perquisizione deve essere effettuata nel rispetto della dignità umana del carcerato.
+Capitolo ottavo
+Impiego della forza fisica e uso dei mezzi di coercizione
 Impiego della forza fisica
-1Nei confronti dei carcerati è vietato l’impiego della forza ﬁsica se non nei casi seguenti e nella
-Art. 35
+1
+Art. 54
+Nei confronti dei carcerati è vietato l’impiego della forza ﬁsica se non nei casi seguenti e nella
 misura strettamente necessaria:
-a. per impedire atti di violenza;
-b. per impedire tentativi di evasione;
-c. per vincere la resistenza all’esecuzione degli ordini impartiti.
-2I membri del personale che hanno dovuto far uso della forza ﬁsica hanno l’obbligo di immediata
-segnalazione e di rapporto al Direttore; questi procede agli accertamenti e prende le misure che il caso
-comporta, dandone comunicazione, per il tramite della Sezione, al Dipartimento.31)
+a) per impedire atti di violenza;
+b) per impedire tentativi di evasione;
+c) per vincere la resistenza all’esecuzione degli ordini impartiti.
+2
+I membri del personale che hanno dovuto far uso della forza ﬁsica hanno l’obbligo di immediata
+segnalazione e di rapporto alla Sezione.
 Uso dei mezzi di coercizione
-1Non può essere usato alcun mezzo coercitivo nei confronti di carcerati se non al ﬁne di evitare
-Art. 36
+1
+Art. 55
+Non può essere usato alcun mezzo coercitivo nei confronti di carcerati, se non al ﬁne di evitare
 danni alle persone o cose, di garantire la incolumità del soggetto o per misure di sicurezza.
-2L’uso di mezzi di coercizione deve essere limitato al tempo strettamente necessario e controllato, nel limite
+2
+L’uso di mezzi di coercizione deve essere limitato al tempo strettamente necessario e controllato, nel limite
 del possibile, dal medico incaricato.
-Capitolo V
-Diritto di ricorso e di reclamo32)
-Ricorso33)
-Art. 3734)
-
-I carcerati possono rivolgere istanze o ricorsi al Direttore e alla Sezione.
-
+Capitolo nono
+Diritto di reclamo
+Reclamo al Direttore e alla Sezione
+Art. 56
+I carcerati possono rivolgere istanze o reclami al Direttore e alla Sezione.
 Procedure e competenze
 1
-Art. 3835)
-I ricorsi devono essere indirizzati al Direttore, salvo quello contro il suo operato che sono
+Art. 57
+I reclami devono essere indirizzati al Direttore, salvo quelli contro il suo operato, che sono
 direttamente inviati alla Sezione.
 2
-Il ricorso è presentato entro cinque giorni dal momento della pretesa infrazione e non ha eﬀetto
+Il reclamo è presentato entro cinque giorni dal momento della pretesa infrazione e non ha eﬀetto
 sospensivo.
 3
 La Sezione può concedere, su istanza, l’effetto sospensivo.
-Reclamo
+Reclamo alla Commissione di sorveglianza
 1
-Art. 38a36)
+Art. 58
 I carcerati possono, in ogni tempo, rivolgere reclami sulle condizioni di detenzione alla
-Commissione delle petizioni e dei ricorsi del Gran Consiglio.
+Commissione di sorveglianza del Gran Consiglio.
 2
 Il reclamo, motivato, è trasmesso in forma scritta e in busta chiusa, per il tramite del Direttore, alla
-Commissione delle petizioni e dei ricorsi.
+Commissione di sorveglianza del Gran Consiglio.
 3
-I carcerati debbono essere informati di questo diritto.
-Capitolo VI
-Norme particolari per le persone in attesa di giudizio
-Art. 39
-
-…37)
-
+Il reclamo non è soggetto a censura.
+4
+I carcerati debbono essere informati, mediante consegna di un apposito documento, di questo diritto.
+TITOLO VI
+Disposizioni particolari
 Prevenuti
-1I prevenuti sono sottoposti alle restrizioni stabilite, riservati i casi d’urgenza, in forma scritta dal
-Art. 40
-Magistrato per esigenze d’inchiesta, e dal Direttore dello Stabilimento per motivi d’ordine interno, disciplina
+1
+Art. 59
+I prevenuti sono sottoposti alle restrizioni stabilite, riservati i casi d’urgenza, in forma scritta dal
+magistrato per esigenze d’inchiesta e dal Direttore dello stabilimento per motivi di ordine interno, disciplina
 e sicurezza.
-
-2Essi possono conservare i loro eﬀetti personali e il loro abbigliamento a condizione che sia pulito e
-
-decente.
-3Sono ospitati, nel limite del possibile, in celle individuali e non sono messi a contatto con i condannati
-contro la loro volontà.
-4Possono svolgere individualmente un’attività propria o attribuita.
+2
+Possono svolgere individualmente un’attività propria o attribuita.
 Relazioni con l’esterno e con il difensore
-1Le relazioni del prevenuto con l’esterno e con il difensore sono disciplinate dal Magistrato
-Art. 41
+1
+Art. 60
+Le relazioni del prevenuto con l’esterno e con il difensore sono disciplinate dal magistrato
 competente.
-2Le decisioni del Magistrato devono essere comunicate in forma scritta al Direttore dello stabilimento.
-Camere di sicurezza
-1Per il tempo strettamente necessario ai primi accertamenti e in attesa del trasferimento in un
-Art. 42
-carcere pretorile o al carcere giudiziario cantonale i fermati di polizia e i prevenuti possono essere accolti
-nelle camere di sicurezza.
-2Le camere di sicurezza dei posti di polizia sono sottoposte alla polizia cantonale.
-Art. 43
-
-…38)
-
+2
+Le decisioni del magistrato devono essere comunicate in forma scritta al Direttore dello stabilimento.
 Regime ordinario
-Art. 44
-Salvo disposizioni del Magistrato il prevenuto consenziente dopo 10 giorni di carcere è
+Art. 61
+Salvo disposizioni del magistrato, il prevenuto consenziente, dopo 10 giorni di carcere, è
 progressivamente posto in regime ordinario.
-Capitolo VII
-Sanzioni disciplinari39)
-Art. 45
 
-…40)
-
-Sanzioni disciplinari
-Art. 46
-Contro l’agente di custodia che si rende colpevole di trasgressione dei suoi doveri potrà essere
-pronunciata la riprensione del Direttore. Per ogni altra sanzione disciplinare l’autorità competente è il
-Consiglio di Stato.
-Art. 47
-
-…41)
-Capitolo VIII
-Disposizioni transitorie e finali
-
-Norma transitoria
-Art. 48
-Sino al momento della revisione delle norme sulla tutela contenute nel Codice civile svizzero, il
-presente regolamento si applica pure alle persone internate per decisione amministrativa (internati
-amministrativi) collocati al Penitenziario di Stato del Cantone Ticino.
-Abrogazioni
-Art. 49
-Il presente regolamento abroga:
-il Regolamento concernente l’esecuzione delle pene e delle misure di sicurezza durante il periodo
-transitorio del 30.12.1941
-Il Regolamento per le carceri pretorili e per le camere di sicurezza del 7.2.1969.
+TITOLO VII
+Disposizioni finali
+Diritto transitorio
+Art. 62
+L’esecuzione delle pene e delle misure, così come il regime della detenzione preventiva, sono
+sottomesse al presente regolamento dal momento della sua entrata in vigore, a meno che il diritto anteriore
+non sia più favorevole al condannato, all’internato o al prevenuto.
+Abrogazione
+1
+Art. 63
+Tutte le disposizioni contrarie al presente regolamento sono abrogate.
+2
+Sono in particolare abrogati:
+il regolamento sull’esecuzione delle pene e delle misure di sicurezza per gli adulti del 23 novembre
+1978;
+il regolamento sul patronato nel Cantone Ticino del 20 novembre 1991.
 Entrata in vigore
-Art. 50
-Il presente regolamento entra in vigore 42)con la pubblicazione sul Bollettino uﬃciale delle leggi
-ed atti esecutivi del Cantone Ticino.
+Art. 64
+Il presente regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed
+entra immediatamente in vigore.1)
 
-Pubblicato nel BU 1978, 183
+Pubblicato nel BU 2007, 83.
 
 Note:
 1)
 
-Ingresso modificato dal R 30.6.1994; in vigore dal 12.7.1994 - BU 1994, 263.
-
-2)
-
-Art. modificato dal R 30.6.1994; in vigore dal 12.7.1994 - BU 1994, 263.
-
-3)
-
-Cpv. introdotto dal R 7.12.2005; in vigore dal 13.12.2005 - BU 2005, 411.
-
-4)
-
-Art. introdotto dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 360.
-
-5)
-
-Art. introdotto dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 360.
-
-6)
-
-Art. modificato dal R 30.6.1994; in vigore dal 12.7.1994 - BU 1994, 263.
-
-7)
-
-Cpv. introdotto dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 360.
-
-8)
-Nota marginale modiﬁcata dal R 11.11.2003; in vigore dal 9.11.2003 - BU 2003, 360;
-precedente modifica BU 1996, 364.
-9)
-Art. modiﬁcato dal R 6.11.1996; in vigore dal 1.12.1996 - BU 1996, 364; precedenti modiﬁche:
-BU 1982, 213; BU 1986, 118; BU 1994, 263.
-10)
-
-Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 360.
-
-11)
-
-Cpv. introdotto dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 360.
-
-12)
-Art. modiﬁcato dal R 30.6.1994; in vigore dal 12.7.1994 - BU 1994, 263; precedente modiﬁca:
-BU 1982, 213.
-13)
-
-Sottotitolo modificato dal R 27.1.2004; in vigore dal 30.1.2004 - BU 2004, 44.
-
-14)
-Art. reintrodotto dal R 27.1.2004; in vigore dal 30.1.2004 - BU 2004, 44; precedente
-abrogazione: BU 1994, 263.
-15)
-
-Art. introdotti dal R 27.1.2004; in vigore dal 30.1.2004 - BU 2004, 44.
-
-16)
-
-Art. introdotti dal R 27.1.2004; in vigore dal 30.1.2004 - BU 2004, 44.
-
-17)
-
-Art. introdotti dal R 27.1.2004; in vigore dal 30.1.2004 - BU 2004, 44.
-
-18)
-
-Cpv. modificato dal R 30.6.1994; in vigore dal 12.7.1994 - BU 1994, 263.
-
-19)
-Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 360; precedente modiﬁca:
-BU 1994, 263.
-20)
-
-Nota marginale modificata dal R 30.6.1994; in vigore dal 12.7.1994 - BU 1994, 263.
-
-21)
-Cpv. modiﬁcato dal R 20.12.1995; in vigore dal 1.1.1996 - BU 1995, 592; precedenti modiﬁche:
-BU 1982, 213; BU 1994, 263.
-22)
-
-Cpv. abrogato dal R 30.6.1994; in vigore dal 12.7.1994 - BU 1994, 263.
-
-23)
-
-Cpv. modificato dal R 30.6.1994; in vigore dal 12.7.1994 - BU 1994, 263.
-
-24)
-
-Cpv. modificato dal R 30.6.1994; in vigore dal 12.7.1994 - BU 1994, 263.
-
-25)
-
-Art. modificato dal R 6.11.1996; in vigore dal 1.12.1996 - BU 1996, 364.
-
-26)
-
-Cpv. modificato dal R 30.6.1994; in vigore dal 12.7.1994 - BU 1994, 263.
-
-27)
-Cpv. modiﬁcato dal R 20.12.1995; in vigore dal 1.1.1996 - BU 1995, 592; precedente modiﬁca:
-BU 1994, 263.
-28)
-
-Cpv. modificato dal R 30.6.1994; in vigore dal 12.7.1994 - BU 1994, 263.
-
-29)
-
-Cpv. modificato dal R 30.6.1994; in vigore dal 12.7.1994 - BU 1994, 263.
-
-30)
-
-Cpv. modificato dal R 30.6.1994; in vigore dal 12.7.1994 - BU 1994, 263.
-
-31)
-
-Cpv. modificato dal R 30.6.1994; in vigore dal 12.7.1994 - BU 1994, 263.
-
-32)
-
-Titolo modificato dal R 19.12.2000; in vigore dal 1.1.2001 - BU 2000, 398.
-
-33)
-
-Nota marginale modificata dal R 19.12.2000; in vigore dal 1.1.2001 - BU 2000, 398.
-
-34)
-Art. modiﬁcato dal R 19.12.2000; in vigore dal 1.1.2001 - BU 2000, 398; precedente modiﬁca:
-BU 1994, 263.
-35)
-Art. modiﬁcato dal R 19.12.2000; in vigore dal 1.1.2001 - BU 2000, 398; precedente modiﬁca:
-BU 1994, 263.
-36)
-
-Art. introdotto dal R 19.12.2000; in vigore dal 1.1.2001 - BU 2000, 398.
-
-37)
-
-Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 360.
-
-38)
-
-Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 360.
-
-39)
-
-Titolo modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 360.
-
-40)
-
-Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 360.
-
-41)
-
-Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 360.
-
-42)
-
-Entrata in vigore: 28 novembre 1978 - BU 1978, 183.
+Entrata in vigore: 9 marzo 2007 - BU 2007, 83.
