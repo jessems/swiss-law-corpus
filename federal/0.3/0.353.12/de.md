@@ -4,8 +4,8 @@ sr: "0.353.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/724_724_724"
 title: "Zweites Zusatzprotokoll vom 17. März 1978 zum Europäischen Auslieferungsübereinkommen"
 lang: "de"
-version: "2004-08-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/724_724_724/20040806/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-724_724_724-20040806-de-pdf-a.pdf"
+version: "2007-03-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/724_724_724/20070309/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-724_724_724-20070309-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 19842
 Schweizerische Ratifikationsurkunde hinterlegt am 11. März 1985
 In Kraft getreten für die Schweiz am 9. Juni 1985
 
-(Stand am 14. Dezember 2004)
+(Stand am 9. März 2007)
 
 Die Mitgliedstaaten des Europarats, die dieses Protokoll unterzeichnen,
 von dem Wunsch geleitet, die Anwendung des am 13. Dezember 19573 in Paris zur
@@ -227,7 +227,7 @@ Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats über
 
 Auslieferung
 
-Geltungsbereich des Protokolls am 6. August 2004
+Geltungsbereich am 9. März 20074
 Vertragsstaaten
 
 Ratifikation
@@ -237,6 +237,7 @@ Albanien
 Armenien
 Aserbaidschan*
 Belgien*
+Bosnien und Herzegowina
 Bulgarien*
 Dänemark
 Deutschland
@@ -244,13 +245,14 @@ Estland
 Finnland
 Georgien*
 Island
-Italien*
+Italien
 Kroatien
 Lettland*
 Litauen
 Malta*
 Mazedonien
 Moldau
+Montenegro
 Niederlande*
 Aruba
 Niederländische Antillen
@@ -262,24 +264,21 @@ Rumänien
 Russland*
 Schweden
 Schweiz*
-Serbien und Montenegro
+Serbien
 Slowakei
 Slowenien
-Spanien*
+Spanien
 Südafrika
 Tschechische Republik
 Türkei*
 Ukraine*
 Ungarn
-Vereinigtes Königreich*
-Guernsey*
-Insel Man*
-Zypern
 
 19. Mai
 18. Dezember
 28. Juni
 18. November
+25. April
 17. Juni
 7. März
 8. März
@@ -294,6 +293,7 @@ Zypern
 20. November
 28. Juli
 27. Juni
+6. Juni
 12. Januar
 12. Januar
 12. Januar
@@ -314,19 +314,18 @@ Zypern
 10. Juli
 11. März
 13. Juli
-8. März
-25. April
-25. April
-13. April
+
+4
 
 6
 
-In-Kraft-Treten
+Inkrafttreten
 
 1998
 2003
 2002
 1997
+2005
 1994
 1983
 1991
@@ -341,6 +340,7 @@ In-Kraft-Treten
 2000
 1999
 2001
+2006 N
 1982
 1982
 1982
@@ -361,15 +361,12 @@ In-Kraft-Treten
 1992
 1998
 1993
-1994
-2003
-2003
-1984
 
 17. August
 17. März
 26. September
 16. Februar
+24. Juli
 14. September
 5. Juni
 6. Juni
@@ -384,6 +381,7 @@ In-Kraft-Treten
 18. Februar
 26. Oktober
 25. September
+6. Juni
 5. Juni
 5. Juni
 5. Juni
@@ -404,15 +402,15 @@ In-Kraft-Treten
 8. Oktober
 9. Juni
 11. Oktober
-6. Juni
-25. April
-25. April
-12. Juli
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 1998
 1004
 2002
 1998
+2005
 1994
 1983
 1991
@@ -427,6 +425,7 @@ In-Kraft-Treten
 2001
 1999
 2001
+2006
 1983
 1983
 1983
@@ -447,22 +446,44 @@ In-Kraft-Treten
 1992
 1998
 1993
-1994
-2003
-2003
-1984
 
 0.353.12
 
 Zweites Zusatzprotokoll
 
 Vertragsstaaten
-*
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Vereinigtes Königreich*
+Guernsey*
+Insel Man*
+Zypern
+
+8. März
+25. April
+25. April
+13. April
+
+*
+
+Inkrafttreten
+
+1994
+2003
+2003
+1984
+
+6. Juni
+25. April
+25. April
+12. Juli
+
+1994
+2003
+2003
+1984
 
 Vorbehalte und Erklärungen siehe hiernach.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
@@ -471,10 +492,10 @@ des Europarates: http://conventions.coe.int/treaty/FR/cadreprincipal.htm eingese
 bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Vorbehalte und Erklärungen
-Schweiz4
+Schweiz5
 Die Schweiz erklärt, Kapitel II nicht anzunehmen.
 
-4
+5
 
 Art. 1 Abs. 1 Bst. b des BB vom 13. Dez. 1984 (AS 1985 7l2)
 
