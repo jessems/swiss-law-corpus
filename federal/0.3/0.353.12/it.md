@@ -4,8 +4,8 @@ sr: "0.353.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/724_724_724"
 title: "Secondo protocollo addizionale del 17 marzo 1978 alla Convenzione europea di estradizione"
 lang: "it"
-version: "2004-08-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/724_724_724/20040806/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-724_724_724-20040806-it-pdf-a.pdf"
+version: "2007-03-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/724_724_724/20070309/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-724_724_724-20070309-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 13 dicembre 19842
 Istrumento di ratificazione depositato dalla Svizzera l’11 marzo 1985
 Entrato in vigore per la Svizzera il 9 giugno 1985
 
-(Stato 14 dicembre 2004)
+(Stato 9 marzo 2007)
 
 Gli Stati membri del Consiglio d’Europa, firmatari del presente Protocollo,
 nell’intento di facilitare l’applicazione nel campo dei reati fiscali della Convenzione
@@ -242,7 +242,7 @@ ugualmente fede, in un solo esemplare che sarà depositato negli archivi del Con
 
 Estradizione
 
-Campo di applicazione del protocollo il 6 agosto 2004
+Campo d’applicazione il 9 marzo 20074
 Stati partecipanti
 
 Ratifica
@@ -253,7 +253,9 @@ Armenia
 Austria*
 Azerbaigian*
 Belgio*
+Bosnia e Erzegovina
 Bulgaria*
+Ceca, Repubblica
 Cipro
 Croazia
 Danimarca
@@ -268,6 +270,7 @@ Lituania
 Macedonia
 Malta*
 Moldova
+Montenegro
 Norvegia*
 Paesi Bassi*
 Antille olandesi
@@ -277,24 +280,23 @@ Portogallo
 Regno Unito*
 Guernesey*
 Isola di Man*
-Repubblica Ceca
 Romania
 Russia*
-Serbia e Montenegro
+Serbia
 Slovacchia
 Slovenia
 Spagna*
 Sudafrica
 Svezia
-Svizzera*
-Turchia*
 
 19 maggio
 18 dicembre
 2 maggio
 28 giugno
 18 novembre
+25 aprile
 17 giugno
+19 novembre
 13 aprile
 25 gennaio
 7 marzo
@@ -309,6 +311,7 @@ Turchia*
 28 luglio
 20 novembre
 27 giugno
+6 giugno
 11 dicembre
 12 gennaio
 12 gennaio
@@ -318,7 +321,6 @@ Turchia*
 8 marzo
 25 aprile
 25 aprile
-19 novembre
 10 settembre
 10 dicembre
 23 giugno
@@ -327,8 +329,8 @@ Turchia*
 11 marzo
 12 febbraio
 13 giugno
-11 marzo
-10 luglio
+
+4
 
 6
 
@@ -339,7 +341,9 @@ Entrata in vigore
 1983
 2002
 1997
+2005
 1994
+1996
 1984
 1995 A
 1983
@@ -354,6 +358,7 @@ Entrata in vigore
 1999
 2000
 2001
+2006 S
 1986
 1982
 1982
@@ -363,7 +368,6 @@ Entrata in vigore
 1994
 2003
 2003
-1996
 1997
 1999
 2003 A
@@ -372,15 +376,15 @@ Entrata in vigore
 1985
 2003 A
 1979
-1985
-1992
 
 17 agosto
 17 marzo
 31 luglio
 26 settembre
 16 febbraio
+24 luglio
 14 settembre
+17 febbraio
 12 luglio
 25 aprile
 5 giugno
@@ -395,6 +399,7 @@ Entrata in vigore
 26 ottobre
 18 febbraio
 25 settembre
+6 giugno
 11 marzo
 5 giugno
 5 giugno
@@ -404,7 +409,6 @@ Entrata in vigore
 6 giugno
 25 aprile
 25 aprile
-17 febbraio
 9 dicembre
 9 marzo
 21 settembre
@@ -413,15 +417,18 @@ Entrata in vigore
 9 giugno
 13 maggio
 5 giugno
-9 giugno
-8 ottobre
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 1998
 1004
 1983
 2002
 1998
+2005
 1994
+1997
 1984
 1995
 1983
@@ -436,6 +443,7 @@ Entrata in vigore
 1999
 2001
 2001
+2006
 1987
 1983
 1983
@@ -446,7 +454,6 @@ Entrata in vigore
 2003
 2003
 1997
-1997
 2000
 2003
 1996
@@ -454,8 +461,6 @@ Entrata in vigore
 1985
 2003
 1983
-1985
-1992
 
 0.353.12
 
@@ -466,9 +471,13 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Svizzera*
+Turchia*
 Ucraina*
 Ungheria
 
+11 marzo
+10 luglio
 11 marzo
 13 luglio
 
@@ -476,16 +485,22 @@ Ungheria
 
 Entrata in vigore
 
+1985
+1992
 1998
 1993
 
 9 giugno
+8 ottobre
+9 giugno
 11 ottobre
 
+1985
+1992
 1998
 1993
 
-Riserve e dichiarazioni, vedi qui appresso.
+Riserve e dichiarazioni.
 Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate
 nella RU. I testi francesi e inglesi si possono consultare sul Sito Internet del Consiglio
 d’Europa: http://conventions.coe.int/treaty/FR/cadreprincipal.htm od ottenere presso la
@@ -493,10 +508,10 @@ Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazi
 3003 Berna.
 
 Riserve e dichiarazioni
-Svizzera4
+Svizzera5
 La Svizzera dichiara di non accettare il Titolo II.
 
-4
+5
 
 Art. 1 cpv. 1 lett. b del DF del 13 dic. 1984 (RU 1985 712).
 
