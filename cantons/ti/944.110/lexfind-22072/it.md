@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "944.110"
 title: "Regolamento concernente le lotterie e giochi d’azzardo"
 lang: "it"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/122338/it"
+version: "2007-03-09"
+source: "https://www.lexfind.ch/tolv/122340/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22072"
 format: "pdf"
 ---
@@ -42,16 +42,19 @@ I) Tombole a) autorizzate
 Art. 4
 Sono autorizzate unicamente tombole che vengono organizzate come trattenimento ricreativo e
 quale mezzo per finanziare l’attività sociale e nel contempo ossequiano la condizione di cui all’art. 1 cpv. 3.
-b) proibite
 Art. 5
-Sono proibite le tombole tenute per il solo scopo di lucro, in particolare quelle organizzate e
-tenute professionalmente.
+
+…3)
+
 c) organizzazione
-1Le società organizzano direttamente le tombole autorizzate. Esse possono far capo, anche
+1
 Art. 6
-dietro equo e prestabilito compenso, a persone che si assumono l’organizzazione concreta delle tombole
-stesse.
-2È vietato aﬃdare tutta l’organizzazione a persone che stabiliscono esse stesse la somma spettante alla
+Le società organizzano direttamente le tombole autorizzate. Esse possono far capo, allestendo
+un contratto scritto da depositare presso l'Uﬃcio, a persone che si assumono l’organizzazione concreta
+delle tombole stesse.
+Il Dipartimento stabilisce i contenuti del contratto. 4)
+2
+È vietato aﬃdare tutta l’organizzazione a persone che stabiliscono esse stesse la somma spettante alla
 società organizzatrice.
 d) cartelle
 1Nelle tombole non potranno essere messe in vendita cartelle di prezzo superiore a un franco.
@@ -61,7 +64,7 @@ Art. 7
 importanza.
 e) rendiconto finanziario
 1Le società devono allestire un rendiconto ﬁnanziario di ogni tombola, utilizzando il modulo
-Art. 83)
+Art. 85)
 fornito dall’Ufficio.
 2Il modulo compilato dev’essere ritornato all’Ufficio entro 10 giorni dallo svolgimento della tombola.
 II) Pesche di beneficenza
@@ -78,7 +81,7 @@ giorni, non potranno essere messi in vendita biglietti o raccolte sottoscrizioni
 franco.
 2Il ricavo totale lordo di ogni singolo gioco non può superare i fr. 3’000.-.
 b) incasso delle tasse
-Art. 114) All’incasso delle tasse provvederanno gli agenti di polizia cantonale o comunale, in base al 15%
+Art. 116) All’incasso delle tasse provvederanno gli agenti di polizia cantonale o comunale, in base al 15%
 dell’introito lordo calcolato sulle vendite dei biglietti o sull’importo complessivo delle liste di sottoscrizione.
 Delega al Dipartimento
 Art. 12
@@ -89,7 +92,7 @@ Art. 13
 Gli agenti di polizia cantonale e comunale autorizzati eserciteranno, d’intesa con l’Uﬃcio, la
 sorveglianza sulla regolare tenuta dei giochi di cui all’art. 1.
 Contravvenzioni
-Art. 145) Le contravvenzioni al presente regolamento sono punite conformemente all’art. 22 della legge 4
+Art. 147) Le contravvenzioni al presente regolamento sono punite conformemente all’art. 22 della legge 4
 novembre 1931 sulle lotterie e giochi d’azzardo.
 Abrogazione
 Art. 15
@@ -110,11 +113,19 @@ Cpv. modificato dal R 31.5.1989; in vigore dal 2.6.1989 - BU 1989, 163.
 
 3)
 
-Art. modificato dal R 30.11.1994; in vigore dal 1.1.1995 - BU 1994, 622.
+Art. abrogato dal R 6.3.2007; in vigore dal 9.3.2007 - BU 2007, 96.
 
 4)
+
+Cpv. modificato dal R 6.3.2007; in vigore dal 9.3.2007 - BU 2007, 96.
+
+5)
+
+Art. modificato dal R 30.11.1994; in vigore dal 1.1.1995 - BU 1994, 622.
+
+6)
 Art. modiﬁcato dal R 14.2.2005; in vigore dal 1.1.2005 - BU 2005, 67; precedente modiﬁca: BU
 1994, 622.
-5)
+7)
 
 Art. modificato dal R 30.11.1994; in vigore dal 1.1.1995 - BU 1994, 622.
