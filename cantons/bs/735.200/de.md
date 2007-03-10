@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "735.200"
 title: "Verordnung über den Brandschutz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/19116/de"
+version: "2007-03-11"
+source: "https://www.lexfind.ch/tolv/19117/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4434"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ SG 695.100.
 SG 730.100.
 
 1
-1. 1. 2005 69
+1. 5. 2007 76
 
 735.200
 
@@ -131,7 +131,7 @@ Bei Untervermietungen oder Änderungen der Schliessanlage hat die
 Eigentümerin oder der Eigentümer die unter § 7 Abs. 1 dieser Verordnung aufgeführten Brandschutzanforderungen sicherzustellen.
 
 3
-1. 1. 2005 69
+1. 5. 2007 76
 
 735.200
 
@@ -203,7 +203,7 @@ mehr als 100 Personen aufgestellt, muss dieselbe vor Beginn der Veranstaltung be
 § 16. Wird bei einer Kontrolle eine unmittelbar drohende Brandoder Explosionsgefahr festgestellt, erlässt die Feuerpolizei die zur Beseitigung der Gefahr nötigen Verfügungen.
 
 5
-1. 1. 2005 69
+1. 5. 2007 76
 
 735.200
 
@@ -293,7 +293,7 @@ bezeichnet, die für die Sicherheit während der Bauzeit verantwortlich
 ist.
 
 7
-1. 1. 2005 69
+1. 5. 2007 76
 
 735.200
 
@@ -312,18 +312,27 @@ sind. Dies gilt insbesondere für Verpackungsmaterial und für in Mulden auf der
 Ex-Schutz
 § 31. Die Feuerpolizei prüft im Einvernehmen mit dem Kantonalen
 Arbeitsinspektorat Basel-Stadt aufgrund der betriebsmässig zu erwartenden Bedingungen die erforderliche Ex-Zonen-Zuteilung.
-Blitz-Schutz
-§ 32. Die Feuerpolizei entscheidet, welche Gebäude mit Blitzschutzanlagen zu schützen sind.
+Blitzschutz
+§ 32.3) Die Feuerpolizei entscheidet, welche Gebäude und Anlagen
+mit Blitzschutzanlagen zu schützen sind.
 2
 Sie macht die entsprechenden Auflagen im Baubewilligungsverfahren.
-§ 33. Die Industriellen Werke Basel (IWB) betreiben eine Blitzschutzfachstelle.
-2
-Die Blitzschutzfachstelle berät interessierte Personen in Blitzschutzfragen.
-§ 34. Die Blitzschutzfachstelle kontrolliert die Blitzschutzanlagen innerhalb den erforderlichen Zeitintervallen.
-§ 35. Die Gebäudeeigentümerinnen und Gebäudeeigentümer sind
-dafür verantwortlich, dass die Blitzschutzanlagen immer in gutem Zustand sind.
-2
-Nach einem Blitzschlag ist die Blitzschutzfachstelle zu benachrichtigen.
+§ 33.4) Die Feuerpolizei organisiert die Abnahme von neu erstellten
+Blitzschutzanlagen.
+§ 34.5) Bei bestehenden Blitzschutzanlagen koordiniert die Feuerpolizei die periodischen Kontrollen innerhalb der erforderlichen Zeitintervalle.
+§ 35.6) Berechtigt zur Erstellung und Ausführung von Blitzschutzanlagen sind diejenigen Firmen, deren Inhaberin oder Inhaber oder die
+verantwortliche Fachperson sich über die Teilnahme eines anerkannten Instruktionskurses oder eine gleichberechtigte Ausbildung ausweisen können und bei der Feuerpolizei registriert sind.
+
+3)
+
+§§ 32–37 und 40 in der Fassung des RRB vom 6. 3. 2007 (wirksam seit 11. 3.
+2007).
+§ 33: Siehe Fussnote 3.
+5)
+§ 34: Siehe Fussnote 3.
+6)
+§ 35: Siehe Fussnote 3.
+4)
 
 8
 
@@ -331,14 +340,15 @@ BrandschutzV
 
 735.200
 
-§ 36. Berechtigt zur Erstellung und Ausführung von Blitzschutzanlagen sind diejenigen Firmen, deren Inhaberin oder Inhaber oder die verantwortliche Fachperson sich über die Teilnahme eines anerkannten
-Instruktionskurses oder eine gleichberechtigte Ausbildung ausweisen
-können und bei der Blitzschutzfachstelle registriert sind.
-§ 37. Neu erstellte oder geänderte Blitzschutzanlagen sind der Blitzschutzfachstelle durch die verantwortliche Fachperson oder durch die
-Bauherrschaft unaufgefordert zu melden, solange die wesentlichen
-Teile noch sichtbar sind. Nach der Fertigstellung ist die Anlage von der
-verantwortlichen Fachperson unaufgefordert der Blitzschutzfachstelle
-zur Prüfung anzumelden.
+§ 36.7) Die Gebäudeeigentümerin und der Gebäudeeigentümer sind
+dafür verantwortlich, dass die Blitzschutzanlagen immer in funktionstüchtigem Zustand sind.
+2
+Nach einem Blitzeinschlag ist die Feuerpolizei zu benachrichtigen.
+3
+Die Feuerpolizei veranlasst, zu Lasten der Gebäudeeigentümerin
+oder des Gebäudeeigentümers, nach erfolgter Meldung die Funktionskontrolle der Blitzschutzanlage durch eine befugte Fachperson.
+§ 37.8) Neu erstellte oder geänderte Blitzschutzanlagen sind der Feuerpolizei durch die verantwortliche Fachperson oder durch die Bauherrschaft unaufgefordert zu melden, solange die wesentlichen Teile
+noch sichtbar sind. Nach der Fertigstellung ist die Anlage von der verantwortlichen Fachperson unaufgefordert der Feuerpolizei zur Prüfung anzumelden.
 Aus-, Weiter- und Fortbildung, Instruktionen
 § 38. Die Gebäudeversicherung Basel-Stadt sorgt für die fachliche
 Aus-, Weiter- und Fortbildung der mit Brandschutzaufgaben betrauten
@@ -347,9 +357,8 @@ Mitarbeiterinnen und Mitarbeiter der Feuerpolizei.
 2
 Sie orientiert die Einwohnerinnen und Einwohner des Kantons Basel-Stadt in den Medien über mögliche Brandgefahren.
 Gebühren
-§ 40. Die Feuerpolizei und die Blitzschutzfachstelle erheben für ihre
-Tätigkeiten Gebühren gemäss der Verordnung über die Gebühren der
-Feuerpolizei.
+§ 40.9) Die Feuerpolizei erhebt für ihre Tätigkeiten Gebühren gemäss
+der Verordnung über die Gebühren der Feuerpolizei.
 2
 Im Zusammenhang mit dem Baubewilligungsverfahren richtet sich
 der Gebührenbezug und die -bemessung nach der Verordnung über die
@@ -363,8 +372,16 @@ v. rechtsmittel
 § 41. Verfügungen der Feuerpolizei, die sich auf Brandschutzvorschriften stützen, können nach den allgemeinen Bestimmungen bei der
 Baurekurskommission angefochten werden (§ 92 BPG).
 
+7)
+
+§ 36: Siehe Fussnote 3.
+§ 37: Siehe Fussnote 3.
+9)
+§ 40: Siehe Fussnote 3.
+8)
+
 9
-1. 1. 2005 69
+1. 5. 2007 76
 
 735.200
 
