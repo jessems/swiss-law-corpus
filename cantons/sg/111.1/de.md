@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "111.1"
 title: "Verfassung des Kantons St.Gallen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/73519/de"
+version: "2007-03-12"
+source: "https://www.lexfind.ch/tolv/73520/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14551"
 format: "pdf"
 ---
@@ -596,8 +596,9 @@ Fällen vor, in denen es die Billigkeit erfordert.
 
 2. Kantonsrat
 Bestand
-Art. 63.
-1 Der Kantonsrat besteht aus 180 Mitgliedern.
+Art. 63.2
+1
+Der Kantonsrat besteht aus 120 Mitgliedern.
 Zuständigkeit
 a) Wahlen
 Art. 64.
@@ -612,7 +613,8 @@ Kantonsgerichtes und des Verwaltungsgerichtes;
 f) weitere durch Gesetz bezeichnete Behörden und Organe.
 b) Sachgeschäfte
 Art. 65.
-1 Der Kantonsrat:
+1
+Der Kantonsrat:
 a) beschliesst Verfassungsänderungen;
 b) beschliesst Erlass, Änderung und Aufhebung von Gesetzen;
 c) genehmigt Abschluss und Kündigung zwischenstaatlicher Vereinbarungen
@@ -635,12 +637,12 @@ Abstimmungen
 Art. 66.
 1 In den Abstimmungen entscheidet die Mehrheit der stimmenden Mitglieder
 des Kantonsrates.
-2
-Das Geschäftsreglement kann für bestimmte Geschäfte die Zustimmung der
+2 Das Geschäftsreglement kann für bestimmte Geschäfte die Zustimmung der
 Mehrheit der Mitglieder des Kantonsrates vorsehen.
 Gesetzgebung
 Art. 67.
-1 Der Kantonsrat erlässt ein Gesetz mit ausdrücklicher oder stillschweigender
+1
+Der Kantonsrat erlässt ein Gesetz mit ausdrücklicher oder stillschweigender
 Zustimmung der Stimmberechtigten, wenn in allgemeiner Form insbesondere:
 a) Rechte und Pflichten von Privaten sowie von Kanton, Gemeinden und
 anderen öffentlich-rechtlichen Körperschaften festgelegt werden;
@@ -649,7 +651,8 @@ und anderen öffentlich-rechtlichen Körperschaften und Anstalten geordnet
 werden.
 Dringlichkeit
 Art. 68.
-1 Aus Gründen zeitlicher Dringlichkeit kann der Kantonsrat mit Zustimmung
+1
+Aus Gründen zeitlicher Dringlichkeit kann der Kantonsrat mit Zustimmung
 der Mehrheit seiner Mitglieder Gesetze oder Finanzbeschlüsse sofort in
 Vollzug setzen. Spätestens nach einem Jahr müssen diese dem Referendum
 unterstellt werden.
@@ -1093,12 +1096,12 @@ XII. Schlussbestimmungen
 Aufhebung bisherigen Rechts
 Art. 118.
 1 Es werden aufgehoben:
-a) die Verfassung des Kantons St.Gallen vom 16. November 18902;
+a) die Verfassung des Kantons St.Gallen vom 16. November 18903;
 b) der Grossratsbeschluss betreffend teilweise Änderung der
-Kantonsverfassung vom 4. Februar 19123;
+Kantonsverfassung vom 4. Februar 19124;
 c) der Grossratsbeschluss betreffend teilweise Änderung der
 Kantonsverfassung zwecks Ermöglichung des Finanzreferendums vom
-20. Januar 19244.
+20. Januar 19245.
 Anpassung bestehender Gesetze
 Art. 119.
 1 Der Kantonsrat passt bestehende Gesetze, die mit dieser Verfassung nicht
@@ -1147,7 +1150,7 @@ erklärt und angemeldet worden sind, wird für Unterschriftenzahlen und Frist
 für die Unterschriftensammlung das bisherige Recht angewendet.
 2 Die Behandlung von Einheitsinitiativen richtet sich sachgemäss nach den
 für die Gesetzesinitiative geltenden Bestimmungen des Gesetzes über
-Referendum und Initiative vom 27. November 19675.
+Referendum und Initiative vom 27. November 19676.
 3 Für Gesetze sowie Beschlüsse über zwischenstaatliche Vereinbarungen und
 neue Ausgaben, die dem fakultativen Referendum unterstehen, wird für die
 Frist für die Unterschriftensammlung das bisherige Recht angewendet, wenn
@@ -1180,10 +1183,10 @@ Dr. Claudia Friedl
 Der Staatssekretär:
 lic. iur. Martin Gehrer
 Die Regierung des Kantons St.Gallen
-erklärt:6
+erklärt:7
 Die Verfassung des Kantons St.Gallen ist in der Volksabstimmung vom
-10. Juni 20017 mit 81 983 Ja- gegen 32 253 Nein-Stimmen angenommen
-worden8 und demnach am 10. Juni 2001 rechtsgültig geworden.
+10. Juni 20018 mit 81 983 Ja- gegen 32 253 Nein-Stimmen angenommen
+worden9 und demnach am 10. Juni 2001 rechtsgültig geworden.
 Der Erlass wird ab 1. Januar 2003 angewendet.
 St.Gallen, 3. Juli 2001
 Die Präsidentin der Regierung:
@@ -1194,11 +1197,22 @@ lic. iur. Martin Gehrer
 1 Vom Grossen Rat erlassen am 27. November 2000; in der
 Volksabstimmung angenommen und rechtsgültig geworden am 10. Juni 2001;
 gewährleistet durch Bundesbeschlüsse vom 4. und 13. Juni 2002; in Vollzug
-ab 1. Januar 2003.
-2 nGS 25-61 (sGS 111.1).
-3 nGS 18-2 (sGS 111.11).
-4 nGS 18-3 (sGS 111.12).
-5 sGS 125.1.
-6 Siehe ABl 2001, 1639.
-7 Abstimmungsvorlage siehe ABl 2001, 1088 ff.
-8 Abstimmungsergebnisse siehe ABl 2001, 1338 ff.
+ab 1. Januar 2003. Geändert durch Verfassungsinitiative «Verkleinerung des
+Kantonsrates» vom 11. März 2007, Abstimmungsvorlage siehe ABl 2007,
+447 ff.
+2 Geändert durch Verfassungsinitiative «Verkleinerung des Kantonsrates»;
+in Vollzug im Hinblick auf die und ab der Amtsdauer 2008/2012 ab 12. März
+2007.
+3 nGS 25-61 (sGS 111.1).
+4 nGS 18-2 (sGS 111.11).
+5 nGS 18-3 (sGS 111.12).
+
+6
+7
+8
+9
+
+sGS 125.1.
+Siehe ABl 2001, 1639.
+Abstimmungsvorlage siehe ABl 2001, 1088 ff.
+Abstimmungsergebnisse siehe ABl 2001, 1338 ff.
