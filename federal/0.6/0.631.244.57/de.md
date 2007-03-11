@@ -4,8 +4,8 @@ sr: "0.631.244.57"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/479_476_493"
 title: "Zollabkommen vom 6. Dezember 1961 über das Carnet A.T.A für die vorübergehende Einfuhr von Waren (A.T.A.-Abkommen) (mit Anlage)"
 lang: "de"
-version: "2005-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/479_476_493/20050425/de/pdf-a/fedlex-data-admin-ch-eli-cc-1963-479_476_493-20050425-de-pdf-a.pdf"
+version: "2007-03-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/479_476_493/20070312/de/pdf-a/fedlex-data-admin-ch-eli-cc-1963-479_476_493-20070312-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 7. März 19632
 Schweizerische Ratifikationsurkunde hinterlegt am 30. April 1963
 In Kraft getreten für die Schweiz am 30. Juli 1963
 
-(Stand am 24. Mai 2005)
+(Stand am 12. März 2007)
 
 Präambel
 Die Signatarstaaten dieses Abkommens,
@@ -61,9 +61,12 @@ Zollordnung im allgemeinen
 
 unterliegen; ausgenommen davon sind jedoch die Gebühren und sonstigen
 Belastungen, die dem Betrag nach ungefähr auf die Kosten der erbrachten
-Dienstleistungen beschränkt sind und weder einen mittelbaren Schutz für inländische Waren noch eine Besteuerung der Einfuhr zur Erzielung von Einnahmen darstellen;
+Dienstleistungen beschränkt sind und weder einen mittelbaren Schutz für
+inländische Waren noch eine Besteuerung der Einfuhr zur Erzielung von
+Einnahmen darstellen;
 (b) «vorübergehende Einfuhr» das vorübergehende Einbringen ohne Entrichtung
-von Eingangsabgaben unter den Bedingungen, die in den in Artikel 3 genannten Abkommen oder in den Gesetzen und sonstigen Vorschriften des
+von Eingangsabgaben unter den Bedingungen, die in den in Artikel 3
+genannten Abkommen oder in den Gesetzen und sonstigen Vorschriften des
 Einfuhrlandes festgelegt sind;
 (c) «Transit» die Beförderung von Waren von einem Zollamt nach einem anderen Zollamt im Gebiet derselben Vertragspartei nach den in den Gesetzen
 und sonstigen Vorschriften dieser Vertragspartei festgelegten Bedingungen;
@@ -158,8 +161,8 @@ Kapitel V
 Bereinigung der Carnets A.T.A.
 Art. 7
 1. Die bürgenden Verbände können innerhalb einer Frist von sechs Monaten von
-dem Tag, an dem die Zollbehörden die Entrichtung der in Artikel 6 Absatz 1 genannten Beträge verlangen, nachweisen, dass die Waren gemäss diesem Abkommen
-wiederausgeführt worden sind oder das Carnet A.T.A. auf andere Weise ordnungsgemäss erledigt worden ist.
+dem Tag, an dem die Zollbehörden die Entrichtung der in Artikel 6 Absatz 1
+genannten Beträge verlangen, nachweisen, dass die Waren gemäss diesem Abkommen wiederausgeführt worden sind oder das Carnet A.T.A. auf andere Weise ordnungsgemäss erledigt worden ist.
 2. Wird dieser Nachweis innerhalb der vorgesehenen Frist nicht erbracht, so hat der
 bürgende Verband diese Beträge sofort zu hinterlegen oder vorläufig zu entrichten.
 Die hinterlegten oder vorläufig entrichteten Beträge werden nach Ablauf von drei
@@ -173,8 +176,9 @@ A.T.A.-Abkommen
 
 0.631.244.57
 
-3. In Ländern, deren Gesetze und sonstige Vorschriften die Hinterlegung oder vorläufige Entrichtung von Eingangsabgaben nicht vorsehen, gelten die nach Absatz 2
-entrichteten Beträge als endgültig vereinnahmt; sie werden jedoch zurückgezahlt,
+3. In Ländern, deren Gesetze und sonstige Vorschriften die Hinterlegung oder
+vorläufige Entrichtung von Eingangsabgaben nicht vorsehen, gelten die nach Absatz
+2 entrichteten Beträge als endgültig vereinnahmt; sie werden jedoch zurückgezahlt,
 wenn der Nachweis nach Absatz 1 innerhalb von drei Monaten vom Tag der Entrichtung an erbracht wird.
 Art. 8
 1. Die Wiederausfuhr der unter Verwendung eines Carnet A.T.A. eingeführten
@@ -189,9 +193,9 @@ Bescheinigung dieser Behörden auf Grund von Eintragungen in einem vom
 Carnet bei der Einfuhr oder Wiedereinfuhr in ihr Gebiet entnommenen
 Trennabschnitt, sofern sich diese Eintragungen auf eine Einfuhr oder Wiedereinfuhr beziehen, die feststellbar später als die nachzuweisende Wiederausfuhr stattgefunden hat;
 (b) jedes andere Beweismittel dafür, dass sich die Waren ausserhalb ihres Landes befinden.
-3. Verzichten die Zollbehörden einer Vertragspartei auf die Wiederausfuhr bestimmter, unter Verwendung eines Carnet A.T.A. in ihr Gebiet eingeführter Waren, so
-wird der bürgende Verband erst dann von seinen Verpflichtungen frei, wenn diese
-Behörden im Carnet bescheinigt haben, dass die Zollbehandlung dieser Waren
+3. Verzichten die Zollbehörden einer Vertragspartei auf die Wiederausfuhr
+bestimmter, unter Verwendung eines Carnet A.T.A. in ihr Gebiet eingeführter Waren, so wird der bürgende Verband erst dann von seinen Verpflichtungen frei, wenn
+diese Behörden im Carnet bescheinigt haben, dass die Zollbehandlung dieser Waren
 ordnungsgemäss erledigt worden ist.
 Art. 9
 In den Fällen des Artikels 8 Absatz 2 sind die Zollbehörden berechtigt, für die
@@ -237,15 +241,16 @@ Verhängung von Strafen zu treffen, die diese Personen verwirkt haben. In diesen
 Fällen müssen die Verbände den Zollbehörden ihre Unterstützung gewähren.
 Art. 16
 Die Anlage zu diesem Abkommen gilt als Bestandteil des Abkommens.
-Art. 17
-Die Bestimmungen dieses Abkommens setzen nur Mindesterleichterungen fest und
-hindern die Vertragsparteien nicht, gegenwärtig oder künftig auf Grund autonomer
+
 6
 
 A.T.A.-Abkommen
 
 0.631.244.57
 
+Art. 17
+Die Bestimmungen dieses Abkommens setzen nur Mindesterleichterungen fest und
+hindern die Vertragsparteien nicht, gegenwärtig oder künftig auf Grund autonomer
 Bestimmungen oder auf Grund zweiseitiger oder mehrseitiger Abkommen weitergehende Erleichterungen zu gewähren.
 
 Kapitel VII
@@ -255,10 +260,9 @@ Art. 18
 2. Diese Zusammenkünfte werden vom Generalsekretär des Rates auf Antrag einer
 Vertragspartei einberufen. Falls die Vertragsparteien nichts anderes beschliessen,
 finden die Zusammenkünfte am Sitz des Rates statt.
-3. Die Vertragsparteien geben sich für ihre Zusammenkünfte eine Geschäftsordnung.
-Zur Beschlussfassung bedarf es einer Zweidrittelmehrheit der bei der Zusammenkunft anwesenden und an der Abstimmung teilnehmenden Vertragsparteien.
-4. Die Vertragsparteien sind über eine Frage nur dann beschlussfähig, wenn mehr als
-die Hälfte von ihnen anwesend ist.
+3. Die Vertragsparteien geben sich für ihre Zusammenkünfte eine Geschäftsordnung. Zur Beschlussfassung bedarf es einer Zweidrittelmehrheit der bei der Zusammenkunft anwesenden und an der Abstimmung teilnehmenden Vertragsparteien.
+4. Die Vertragsparteien sind über eine Frage nur dann beschlussfähig, wenn mehr
+als die Hälfte von ihnen anwesend ist.
 Art. 19
 1. Jede Meinungsverschiedenheit zwischen Vertragsparteien über die Auslegung
 oder Anwendung dieses Abkommens wird, soweit möglich, durch Verhandlungen
@@ -273,15 +277,15 @@ oder ihrer Spezialorganisation können Vertragsparteien dieses Abkommens werden
 (b) durch Hinterlegung einer Ratifikationsurkunde, nachdem sie das Abkommen
 unter dem Vorbehalt der Ratifikation unterzeichnet haben;
 (c) durch Beitritt.
-2. Dieses Abkommen liegt bis einschliesslich 31. Juli 1962 in Brüssel am Sitz des
-Rates zur Unterzeichnung durch die in Absatz 1 bezeichneten Staaten auf. Nach
-diesem Tag steht es zum Beitritt offen.
 7
 
 0.631.244.57
 
 Zollordnung im allgemeinen
 
+2. Dieses Abkommen liegt bis einschliesslich 31. Juli 1962 in Brüssel am Sitz des
+Rates zur Unterzeichnung durch die in Absatz 1 bezeichneten Staaten auf. Nach
+diesem Tag steht es zum Beitritt offen.
 3. Im Fall des Absatzes 1 Buchstabe (b) bedarf dieses Abkommen der Ratifikation
 durch die Signatarstaaten gemäss ihren verfassungsrechtlichen Verfahren.
 4. Jeder Staat, der den in Absatz 1 bezeichneten Organisationen nicht als Mitglied
@@ -315,7 +319,6 @@ anzuerkennen, notifiziert im Zeitpunkt, in dem er dieses Abkommen unterzeichnet,
 ratifiziert oder ihm beitritt, oder danach dem Generalsekretär des Rates die Fälle, für
 die er sich zur Anerkennung von Carnets A.T.A. verpflichtet, und teilt gleichzeitig
 das Datum mit, von dem an diese Anerkennung wirksam wird.
-
 8
 
 A.T.A.-Abkommen
@@ -346,10 +349,13 @@ Einspruch erheben.
 erhoben, so gilt sie als nicht angenommen und bleibt ohne Wirkung.
 6. Ist gegen die empfohlene Änderung kein Einspruch nach den Absätzen 3 und 4
 erhoben worden, so gilt sie zu folgendem Zeitpunkt als angenommen:
-(a) wenn keine Vertragspartei eine Mitteilung nach Absatz 3 Buchstabe (b) gemacht hat, mit Ablauf der in Absatz 3 genannten Frist von sechs Monaten;
+(a) wenn keine Vertragspartei eine Mitteilung nach Absatz 3 Buchstabe (b)
+gemacht hat, mit Ablauf der in Absatz 3 genannten Frist von sechs Monaten;
 (b) wenn mindestens eine Vertragspartei eine Mitteilung nach Absatz 3 Buchstabe (b) gemacht hat, zu dem früheren der folgenden zwei Zeitpunkte:
 (i) an dem Tag, an dem alle Vertragsparteien, die eine derartige Mitteilung
-gemacht haben, dem Generalsekretär des Rates ihre Annahme der empfohlenen Änderung notifiziert haben, jedoch frühestens am Tag des Ablaufs der in Absatz 3 genannten Frist von sechs Monaten, auch wenn alle Annahmeerklärungen schon vor diesem Tag eingegangen sind;
+gemacht haben, dem Generalsekretär des Rates ihre Annahme der empfohlenen Änderung notifiziert haben, jedoch frühestens am Tag des
+Ablaufs der in Absatz 3 genannten Frist von sechs Monaten, auch wenn
+alle Annahmeerklärungen schon vor diesem Tag eingegangen sind;
 (ii) an dem Tag des Ablaufs der in Absatz 4 genannten Frist von neun
 Monaten.
 7. Jede Änderung tritt sechs Monate nach dem Zeitpunkt in Kraft, zu dem sie als
@@ -377,7 +383,8 @@ Abkommen für die in der Notifikation genannten Gebiete erst dann Anwendung
 findet, wenn es für den betreffenden Staat in Kraft getreten ist.
 2. Jeder Staat, der dieses Abkommen durch Notifikation nach Absatz 1 auf ein
 Gebiet ausgedehnt hat, dessen internationale Beziehungen er wahrnimmt, kann dem
-Generalsekretär des Rates nach Artikel 22 notifizieren, dass dieses Gebiet das Abkommen nicht mehr anwendet.
+Generalsekretär des Rates nach Artikel 22 notifizieren, dass dieses Gebiet das
+Abkommen nicht mehr anwendet.
 Art. 26
 1. Jeder Staat kann bei der Unterzeichnung oder Ratifikation dieses Abkommens
 oder beim Beitritt zu diesem Abkommen erklären oder, nachdem er Vertragspartei
@@ -414,7 +421,8 @@ registriert.
 Zu Urkund dessen haben die dazu gehörig Bevollmächtigten dieses Abkommen
 unterzeichnet.
 Geschehen zu Brüssel, am sechsten Dezember neunzehnhunderteinundsechzig, in
-französischer und englischer Sprache, wobei beide Texte in gleicher Weise authentisch sind, in einer einzigen Ausfertigung, die beim Generalsekretär des Rates hinterlegt wird; dieser übermittelt allen in Artikel 20 Absatz 1 bezeichneten Staaten beglaubigte Abschriften.
+französischer und englischer Sprache, wobei beide Texte in gleicher Weise authentisch sind, in einer einzigen Ausfertigung, die beim Generalsekretär des Rates hinterlegt wird; dieser übermittelt allen in Artikel 20 Absatz 1 bezeichneten Staaten
+beglaubigte Abschriften.
 (Es folgen die Unterschriften)
 
 11
@@ -444,7 +452,7 @@ Oberzolldirektion, Sektion Zollbefreiung und Transite, 3003 Bern, eingesehen wer
 
 A.T.A.-Abkommen
 
-Geltungsbereich am 25. April 2005
+Geltungsbereich am 12. März 20078
 Vertragsstaaten
 
 Ratifikation
@@ -454,7 +462,7 @@ Nachfolgeerklärung
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Ägypten
 Algerien
@@ -465,7 +473,7 @@ Belgien
 Bulgarien
 China
 Hongkonga
-Côte d’Ivoire
+Côte d'Ivoire
 Dänemark*
 Färöer
 Deutschland
@@ -492,8 +500,6 @@ Malta
 Marokko
 Mauritius
 Mazedonien
-Mexiko
-Neuseeland*
 
 11. Januar
 1968 B
@@ -529,7 +535,7 @@ Neuseeland*
 1989 B
 16. April
 1968 B
-16. April
+15. April
 1965 B
 16. Juni
 1970 B
@@ -560,8 +566,6 @@ Neuseeland*
 1982 B
 3. April
 1996 B
-13. November 2000 B
-28. November 1977 B
 
 11. April
 1968
@@ -622,10 +626,11 @@ Neuseeland*
 1982
 2. Juli
 1996
-14. Februar
-2001
-28. Februar
-1978
+
+8
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 13
 
@@ -642,8 +647,10 @@ Nachfolgeerklärung
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Mexiko
+Neuseeland*
 Niederlande
 Arubab
 Niederländische Antillen
@@ -654,10 +661,11 @@ Norwegen
 Polen*
 Portugal
 Rumänien
+Russland
 Schweden
 Schweiz*
 Senegal
-Serbien und Montenegro
+Serbien
 Singapur
 Slowakei
 Slowenien
@@ -665,6 +673,7 @@ Spanien
 Sri Lanka
 Südafrika*
 Thailand
+Trinidad und Tobago
 Tschechische Republik
 Tunesien
 Türkei*
@@ -677,6 +686,8 @@ Insel Man
 Jersey
 Zypern
 
+13. November 2000 B
+28. November 1977 B
 17. Januar
 1964 B
 19. Dezember 1985
@@ -695,6 +706,8 @@ Zypern
 1966
 7. März
 1967 B
+18. April
+1996 B
 19. März
 1964
 30. April
@@ -712,6 +725,8 @@ Zypern
 1981 B
 18. Dezember 1975 B
 30. September 1994 B
+5. Januar
+1981 B
 1. Januar
 1993 N
 10. März
@@ -732,6 +747,10 @@ Zypern
 25. Oktober
 1976 B
 
+14. Februar
+2001
+28. Februar
+1978
 18. April
 1964
 1. Januar
@@ -752,6 +771,8 @@ Zypern
 1966
 7. Juni
 1967
+18. Juli
+1996
 20. Juni
 1964
 30. Juli
@@ -773,6 +794,8 @@ Zypern
 18. März
 1976
 30. Dezember 1994
+5. April
+1981
 1. Januar
 1993
 10. Juni
@@ -796,26 +819,26 @@ Zypern
 1977
 
 *
-a
-
-b
-
-14
 
 Vorbehalte und Erklärungen siehe hiernach.
-Vom 20. Okt. 1963 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
-Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
-1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der
-Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das
-Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
-Am 1. Jan. 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war,
-die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änd. betrifft nur
-die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der
-Niederlande.
+
+a
+
+Vom 14. März 1974 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
+Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1.
+Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik
+
+14
 
 A.T.A.-Abkommen
 
 0.631.244.57
+
+China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit
+dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+b Am 1. Jan. 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war, die
+innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änd. betrifft nur die
+internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der Niederlande.
 
 Vorbehalte und Erklärungen
 Australien
@@ -830,7 +853,7 @@ folgendes gilt:
 a)
 
 in bezug auf Waren, die aufgrund anderer Übereinkommen über die vorübergehende Einfuhr vorübergehend eingeführt werden:
-das internationale Abkommen zur Erleichterung der Einfuhr von Handelsmustern und Werbematerial, abgeschlossen in Genf am 7. November 19528;
+das internationale Abkommen zur Erleichterung der Einfuhr von Handelsmustern und Werbematerial, abgeschlossen in Genf am 7. November 19529;
 
 b)
 
@@ -841,20 +864,15 @@ Filmaufnahmen vorübergehend benötigt werden;
 die vorübergehende Einfuhr von Motorfahrzeugen, die durch eine im Ausland wohnhafte Person vorübergehend eingeführt werden, um auf einer
 Rennbahn benützt zu werden;
 die vorübergehende Einfuhr von Waren, die zu Versuchen oder Vorführungen bestimmt sind, unter der Voraussetzung, dass es sich entweder um einen
-einzigen Artikel handelt oder um Waren, die nicht als zum Verkauf bestimmt betrachtet werden können.
+einzigen Artikel handelt oder um Waren, die nicht als zum Verkauf
+bestimmt betrachtet werden können.
 
 Gibraltar
 Die Handelskammer von Gibraltar ist als ausgebender und bürgender Verband im
 Sinne des Artikels 1 Buchstabe (e) und (f) zugelassen worden. In Anwendung des
 Artikels 3 des Abkommens werden in Gibraltar Carnets A.T.A. für folgende Verfahren der vorübergehenden Einfuhr anerkannt:
 1. Berufsausrüstung; 2. Waren, die auf Ausstellungen, Messen, Kongressen oder
-ähnlichen Veranstaltungen ausgestellt werden sollen; 3. Warenmuster; 4. Waren im
-Transit. Die Verwendung von Carnets A.T.A. im Postverkehr wird in Gibraltar nicht
-anerkannt.
-Irland
-Gestützt auf Artikel 26 Absatz 1 werden die Carnets A.T.A. nach diesem Abkommen im Postverkehr nicht anerkannt.
-
-8
+9
 
 SR 0.631.244.52
 
@@ -864,17 +882,22 @@ SR 0.631.244.52
 
 Zollordnung im allgemeinen
 
+ähnlichen Veranstaltungen ausgestellt werden sollen; 3. Warenmuster; 4. Waren im
+Transit. Die Verwendung von Carnets A.T.A. im Postverkehr wird in Gibraltar nicht
+anerkannt.
+Irland
+Gestützt auf Artikel 26 Absatz 1 werden die Carnets A.T.A. nach diesem Abkommen im Postverkehr nicht anerkannt.
 Neuseeland
 Neuseeland verpflichtet sich nach Artikel 23 des Abkommens die Carnets A.T.A. zu
 den Bedingungen und in den Fällen, die nachstehend aufgeführt sind, anzuerkennen:
 
-9
 10
 11
 12
 13
 14
 15
+16
 
 16
 
@@ -882,15 +905,15 @@ a)
 
 Waren, die aufgrund folgender Übereinkommen vorübergehend eingeführt
 werden:
-1. Zollabkommen über die vorübergehende Einfuhr von Berufsausrüstung9 (Brüssel, 8. Juni 1961)
+1. Zollabkommen über die vorübergehende Einfuhr von Berufsausrüstung10 (Brüssel, 8. Juni 1961)
 2. Zollabkommen über Erleichterungen für die Einfuhr von Waren, die auf
 Ausstellungen, Messen, Kongressen oder ähnlichen Veranstaltungen
-ausgestellt oder verwendet werden sollen10 (Brüssel, 8. Juni 1961)
-3. Zollübereinkommen über die vorübergehende Einfuhr von wissenschaftlichem Gerät11 (Brüssel, 11. Juni 1968)
-4. Zollübereinkommen über die vorübergehende Einfuhr von pädagogischem Material12 (Brüssel, 8. Juni 1970)
-5. Internationales Abkommen zur Erleichterung der Einfuhr von Handelsmustern und Werbematerial13 (Genf, 7. November 1952)
-6. Zollabkommen über die vorübergehende Einfuhr privater Strassenfahrzeuge14 (New York 4. Juni 1954)
-7. Zusatzprotokoll betreffend die Einfuhr von Werbeschriften und Werbematerial für den Fremdenverkehr15 (New York, 4. Juni 1954)
+ausgestellt oder verwendet werden sollen11 (Brüssel, 8. Juni 1961)
+3. Zollübereinkommen über die vorübergehende Einfuhr von wissenschaftlichem Gerät12 (Brüssel, 11. Juni 1968)
+4. Zollübereinkommen über die vorübergehende Einfuhr von pädagogischem Material13 (Brüssel, 8. Juni 1970)
+5. Internationales Abkommen zur Erleichterung der Einfuhr von Handelsmustern und Werbematerial14 (Genf, 7. November 1952)
+6. Zollabkommen über die vorübergehende Einfuhr privater Strassenfahrzeuge15 (New York 4. Juni 1954)
+7. Zusatzprotokoll betreffend die Einfuhr von Werbeschriften und Werbematerial für den Fremdenverkehr16 (New York, 4. Juni 1954)
 
 b)
 
@@ -902,11 +925,6 @@ ausgenommen:
 3. Werbe-Magnetaufzeichnungsbänder für das Fernsehen;
 4. Werbefilme für das Fernsehen.
 
-c)
-
-Transitbeförderungen nach Artikel 1c) des A.T.A.-Abkommens für die
-vorübergehende Einfuhr von Waren.
-
 SR 0.631.244.54
 SR 0.631.244.56
 SR 0.631.242.011
@@ -917,14 +935,19 @@ SR 631.250.211
 
 A.T.A.-Abkommen
 
+c)
+
 0.631.244.57
+
+Transitbeförderungen nach Artikel 1c) des A.T.A.-Abkommens für die
+vorübergehende Einfuhr von Waren.
 
 Polen
 Nach Artikel 3 Absätze 2 und 3 erklärt die Regierung Polens, dass sie mit dem Tag
 des Inkrafttretens des Abkommens für Polen:
 1.
 
-die Carnets A.T.A. gemäss dem in Genf am 7. November 195216 abgeschlossenen Internationalen Abkommen zur Erleichterung der Einfuhr von
+die Carnets A.T.A. gemäss dem in Genf am 7. November 195217 abgeschlossenen Internationalen Abkommen zur Erleichterung der Einfuhr von
 Handelsmustern und Werbematerial;
 
 2.
@@ -940,7 +963,8 @@ Carnets A.T.A. zu den Bedingungen und in den Fällen, die nachstehend aufgeführ
 sind, anzuerkennen:
 a)
 
-Die Carnets A.T.A. werden ab 1. April 1976 von der Republik Südafrika anerkannt.
+Die Carnets A.T.A. werden ab 1. April 1976 von der Republik Südafrika
+anerkannt.
 
 b)
 
@@ -948,28 +972,23 @@ Da die Organisation, die in Südafrika für die Carnets A.T.A. Bürgschaft leist
 nach Artikel 23 des Abkommens nur für die vorübergehende Einfuhr der
 folgenden Waren anerkannt:
 1. Waren, die nach dem «Zollabkommen über die vorübergehende Einfuhr
-von Berufsausrüstung»17 (Brüssel, 8. Juni 1961) zugelassen sind;
-2. Waren, die nach dem «Zollabkommen über Erleichterung für die Einfuhr von Waren, die auf Ausstellungen, Messen, Kongressen oder ähnlichen Veranstaltungen ausgestellt oder verwendet werden sollen»18
+von Berufsausrüstung»18 (Brüssel, 8. Juni 1961) zugelassen sind;
+2. Waren, die nach dem «Zollabkommen über Erleichterung für die Einfuhr von Waren, die auf Ausstellungen, Messen, Kongressen oder ähnlichen Veranstaltungen ausgestellt oder verwendet werden sollen»19
 (Brüssel, 8. Juni 1961) zugelassen sind;
 3. Handelsmuster, die einer im Ausland wohnhaften Person gehören und
 die in die Republik Südafrika zur Ausstellung oder Vorführung eingeführt werden, um Bestellungen von Waren aufzunehmen, die aus dem
 Ausland zugesandt werden.
 Die Republik Südafrika ist den in Absätzen b) 1 und 2 genannten Zollabkommen bereits beigetreten.
 
-16
+c)
+
 17
 18
-
-c)
+19
 
 Zugelassen zur Leistung der Bürgschaft für die Carnets A.T.A. und zu deren
 Ausgabe in die Republik Südafrika ist der Verband der südafrikanischen
 Handelskammern.
-
-d)
-
-Die Carnets A.T.A. werden im ganzen Zollgebiet anerkannt, d. h. in der Republik Südafrika, in der Republik Botswana, im Königreich Lesotho und im
-Königreich Swasiland.
 
 SR 0.631.244.52
 SR 0.631.244.54
@@ -978,8 +997,13 @@ SR 0.631.244.56
 17
 
 0.631.244.57
+d)
 
 Zollordnung im allgemeinen
+
+Die Carnets A.T.A. werden im ganzen Zollgebiet anerkannt, d. h. in der
+Republik Südafrika, in der Republik Botswana, im Königreich Lesotho und
+im Königreich Swasiland.
 
 Türkei
 Mit Bezug auf Artikel 26 des Abkommens sind die Carnets A.T.A. im Postverkehr
