@@ -4,8 +4,8 @@ sr: "0.353.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/303"
 title: "Convention internationale du 9 décembre 1999 pour la répression du financement du terrorisme (avec annexe)"
 lang: "fr"
-version: "2006-06-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20060622/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20060622-fr-pdf-a.pdf"
+version: "2007-03-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20070313/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20070313-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 12 mars 20031
 Instrument de ratification déposé par la Suisse le 23 septembre 2003
 Entrée en vigueur pour la Suisse le 23 octobre 2003
 
-(Etat le 15 août 2006)
+(Etat le 13 mars 2007)
 
 Préambule
 Les Etats parties à la présente Convention,
@@ -704,7 +704,7 @@ RS 0.353.21
 
 Extradition
 
-Champ d’application le 22 juin 200612
+Champ d’application le 13 mars 200712
 Etats parties
 
 Ratification
@@ -898,8 +898,8 @@ Costa Rica
 
 16
 
-Une version du champ d’application mise à jour est publiée sur le site web
-du DFAE (http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 0.353.22
 
@@ -937,7 +937,8 @@ Hongrie* **
 Iles Cook*
 Iles Marshall
 Inde
-Irlande
+Indonésie*
+Irlande**
 Islande*
 Israël*
 Italie**
@@ -954,7 +955,6 @@ Libéria
 Libye
 Liechtenstein
 Lituanie*
-Luxembourg*
 
 13 mars
 15 novembre
@@ -983,6 +983,7 @@ Luxembourg*
 4 mars
 27 janvier
 22 avril
+29 juin
 30 juin
 15 avril
 10 février
@@ -1000,7 +1001,6 @@ Luxembourg*
 9 juillet
 9 juillet
 20 février
-5 novembre
 
 Entrée en vigueur
 
@@ -1031,6 +1031,7 @@ Entrée en vigueur
 2004
 2003 A
 2003
+2006
 2005
 2002
 2003
@@ -1048,7 +1049,6 @@ Entrée en vigueur
 2002
 2003
 2003 A
-2003
 
 12 avril
 2002
@@ -1102,6 +1102,8 @@ Entrée en vigueur
 2003
 22 mai
 2003
+29 juillet
+2006
 30 juillet
 2005
 15 mai
@@ -1133,7 +1135,6 @@ Entrée en vigueur
 2003
 22 mars
 2003
-5 décembre 2003
 17
 
 0.353.22
@@ -1145,6 +1146,7 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Luxembourg*
 Macédoine*
 Madagascar
 Malawi
@@ -1159,7 +1161,9 @@ Micronésie
 Moldova*
 Monaco*
 Mongolie
+Monténégro
 Mozambique*
+Myanmar*
 Nauru
 Nicaragua*
 Niger
@@ -1176,7 +1180,7 @@ Pays-Bas* ** c
 Aruba
 Pérou
 Philippines*
-Pologne
+Pologne**
 Portugal**
 République tchèque
 Roumanie*
@@ -1187,10 +1191,8 @@ Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Vincent-et-les Grenadines*
 Samoa
-Sao Tomé-et-Principe
-Sénégal
-Serbie-et-Monténégro
 
+5 novembre
 30 août
 24 septembre
 11 août
@@ -1205,7 +1207,9 @@ Serbie-et-Monténégro
 10 octobre
 10 novembre
 25 février
+23 octobre
 14 janvier
+16 août
 24 mai
 14 novembre
 30 septembre
@@ -1233,14 +1237,12 @@ Serbie-et-Monténégro
 12 mars
 28 mars
 27 septembre
-12 avril
-24 septembre
-10 octobre
 
 18
 
 Entrée en vigueur
 
+2003
 2004
 2003
 2003 A
@@ -1255,7 +1257,9 @@ Entrée en vigueur
 2002
 2001
 2004
+2006 S
 2003
+2006
 2005
 2002
 2004 A
@@ -1283,10 +1287,8 @@ Entrée en vigueur
 2002
 2002
 2002
-2006 A
-2004 A
-2002
 
+5 décembre
 29 septembre
 24 octobre
 10 septembre
@@ -1301,7 +1303,9 @@ Entrée en vigueur
 9 novembre
 10 avril
 26 mars
+3 juin
 13 février
+15 septembre
 23 juin
 14 décembre
 30 octobre
@@ -1329,10 +1333,8 @@ Entrée en vigueur
 11 avril
 27 avril
 27 octobre
-12 mai
-24 octobre
-9 novembre
 
+2003
 2004
 2003
 2003
@@ -1347,7 +1349,9 @@ Entrée en vigueur
 2002
 2002
 2004
+2006
 2003
+2006
 2005
 2002
 2004
@@ -1374,9 +1378,6 @@ Entrée en vigueur
 2002
 2002
 2002
-2002
-2006
-2004
 2002
 
 0.353.22
@@ -1388,6 +1389,9 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Sao Tomé-et-Principe
+Sénégal
+Serbie
 Seychelles
 Sierra Leone
 Singapour*
@@ -1413,6 +1417,9 @@ Vanuatu
 Venezuela*
 Vietnam*
 
+12 avril
+24 septembre
+10 octobre
 30 mars
 26 septembre
 30 décembre
@@ -1447,6 +1454,9 @@ c
 
 Entrée en vigueur
 
+2006 A
+2004 A
+2002
 2004
 2003
 2002
@@ -1472,6 +1482,9 @@ Entrée en vigueur
 2003
 2002 A
 
+12 mai
+24 octobre
+9 novembre
 29 avril
 26 octobre
 29 janvier
@@ -1497,6 +1510,9 @@ Entrée en vigueur
 23 octobre
 25 octobre
 
+2006
+2004
+2002
 2004
 2003
 2003
