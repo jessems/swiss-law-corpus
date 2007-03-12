@@ -4,8 +4,8 @@ sr: "0.351.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/429_429_429"
 title: "Convention internationale du 17 décembre 1979 contre la prise d'otages"
 lang: "fr"
-version: "2005-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/429_429_429/20050914/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-429_429_429-20050914-fr-pdf-a.pdf"
+version: "2007-03-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/429_429_429/20070313/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-429_429_429-20070313-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 29 novembre 19841
 Instrument de ratification déposé par la Suisse le 5 mars 1985
 Entrée en vigueur pour la Suisse le 4 avril 1985
 
-(Etat le 18 octobre 2005)
+(Etat le 13 mars 2007)
 
 Les Etats parties à la présente Convention,
 Ayant présents à l’esprit les buts et principes de la Charte des Nations Unies2
@@ -334,7 +334,7 @@ York le 18 décembre 1979.
 
 Entraide judiciaire
 
-Champ d'application le 14 septembre 2005
+Champ d’application le 13 mars 20075
 Etats parties
 
 Ratification
@@ -348,7 +348,7 @@ Afghanistan
 Afrique du Sud
 Albanie
 Algérie*
-Allemagne
+Allemagne*
 Andorre
 Antigua-et-Barbuda
 Arabie Saoudite*
@@ -358,6 +358,7 @@ Australie
 Autriche
 Azerbaïdjan
 Bahamas
+Bahreïn
 Bangladesh
 Barbade
 Bélarus*
@@ -372,19 +373,15 @@ Brésil*
 Brunéi
 Bulgarie*
 Burkina Faso
+Cambodge
 Cameroun
 Canada
 Cap-Vert
+Chili*
 Chine*
 Hong Kong* a
-Macao b
-Chili*
+Macaob
 Chypre
-Colombie*
-Comores
-Corée (Nord)*
-Corée (Sud)
-Costa Rica
 
 24 septembre 2003 A
 23 septembre 2003 A
@@ -408,6 +405,7 @@ Costa Rica
 2000 A
 4 juin
 1981 A
+16 septembre 2005 A
 20 mai
 2005 A
 9 mars
@@ -432,25 +430,19 @@ Costa Rica
 10 mars
 1988 A
 1er octobre 2003 A
+27 juillet
+2006 A
 9 mars
 1988 A
 4 décembre 1985
 10 septembre 2002 A
+12 novembre 1981
 26 janvier
 1993 A
 6 juin
 1997
 3 décembre 1999
-12 novembre 1981
 13 septembre 1991 A
-14 avril
-2005 A
-25 septembre 2003 A
-12 novembre 2001 A
-4 mai
-1983 A
-24 janvier
-2003 A
 
 24 octobre
 23 octobre
@@ -466,6 +458,7 @@ Costa Rica
 21 septembre
 30 mars
 3 juin
+16 octobre
 19 juin
 3 juin
 31 juillet
@@ -480,19 +473,17 @@ Costa Rica
 17 novembre
 9 avril
 31 octobre
+26 août
 8 avril
 3 janvier
 10 octobre
+3 juin
 25 février
 1er juillet
 20 décembre
-3 juin
 13 octobre
-14 mai
-25 octobre
-12 décembre
-3 juin
-23 février
+
+5
 
 8
 
@@ -511,6 +502,7 @@ Costa Rica
 2000
 1983
 2005
+2005
 1983
 1987
 1999
@@ -524,19 +516,18 @@ Costa Rica
 1988
 1988
 2003
+2006
 1988
 1986
 2002
+1983
 1993
 1997
 1999
-1983
 1991
-2005
-2003
-2001
-1983
-2003
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 0.351.4
 
@@ -549,7 +540,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Côte d'Ivoire
+Colombie*
+Comores
+Corée (Nord)*
+Corée (Sud)
+Costa Rica
+Côte d’Ivoire
 Croatie
 Cuba*
 Danemark
@@ -578,22 +574,21 @@ Honduras
 Hongrie
 Iles Marshall
 Inde*
+Iran*
 Irlande
 Islande
-Italie*
+Italie
 Jamaïque
 Japon
-Jordanie*
+Jordanie
 Kazakhstan
 Kenya*
-Kirghizistan
-Koweït*
-Laos*
-Lesotho
-Lettonie
-Liban*
-Libéria
 
+14 avril
+25 septembre
+12 novembre
+4 mai
+24 janvier
 22 août
 23 septembre
 15 novembre
@@ -623,6 +618,7 @@ Libéria
 2 septembre
 27 janvier
 7 septembre
+20 novembre
 30 juin
 6 juillet
 20 mars
@@ -631,16 +627,14 @@ Libéria
 19 février
 21 février
 8 décembre
-2 octobre
-6 février
-22 août
-5 novembre
-14 novembre
-4 décembre
-5 mars
 
 Entrée en vigueur
 
+2005 A
+2003 A
+2001 A
+1983 A
+2003 A
 1989 A
 2003 S
 2001 A
@@ -670,6 +664,7 @@ Entrée en vigueur
 1987 A
 2003 A
 1994 A
+2006 A
 2005 A
 1981 A
 1986
@@ -678,94 +673,95 @@ Entrée en vigueur
 1986 A
 1996 A
 1981 A
-2003 A
-1989 A
-2002 A
-1980
-2002 A
-1997 A
-2003
 
-21 septembre 1989
+14 mai
+25 octobre
+12 décembre
+3 juin
+23 février
+21 septembre
 8 octobre
-1991
-15 décembre 2001
-10 septembre 1987
+15 décembre
+10 septembre
 1er juillet
-2004
 9 octobre
-1986
 3 juin
-1983
 3 juin
-1983
 24 octobre
-2003
 1er juin
-1988
 25 avril
-1984
 7 avril
-2002
 6 janvier
-1985
 16 mai
-2003
 3 juin
-1983
 9 juillet
-2000
 19 mai
-2005
 19 mars
-2004
-10 décembre 1987
+10 décembre
 18 juillet
-1987
 9 janvier
-1991
 3 juin
-1983
 21 janvier
-2005
 9 mars
-2003
 16 juin
-1989
 3 juin
-1983
 2 octobre
-1987
 26 février
-2003
 7 octobre
-1994
+20 décembre
 30 juillet
-2005
 3 juin
-1983
 19 avril
-1986
-8 septembre 2005
+8 septembre
 8 juillet
-1987
 21 mars
-1986
 22 mars
-1996
 3 juin
-1983
-1er novembre 2003
-8 mars
-1989
-21 septembre 2002
-3 juin
-1983
-14 décembre 2002
-3 janvier
-1998
-4 avril
+
+2005
 2003
+2001
+1983
+2003
+1989
+1991
+2001
+1987
+2004
+1986
+1983
+1983
+2003
+1988
+1984
+2002
+1985
+2003
+1983
+2000
+2005
+2004
+1987
+1987
+1991
+1983
+2005
+2003
+1989
+1983
+1987
+2003
+1994
+2006
+2005
+1983
+1986
+2005
+1987
+1986
+1996
+1983
+
 9
 
 0.351.4
@@ -779,6 +775,14 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Kirghizistan
+Kiribati
+Koweït*
+Laos*
+Lesotho
+Lettonie
+Liban*
+Libéria
 Libye
 Liechtenstein*
 Lituanie
@@ -795,6 +799,7 @@ Micronésie
 Moldova*
 Monaco
 Mongolie
+Monténégro*
 Mozambique*
 Myanmar*
 Nauru
@@ -813,16 +818,15 @@ Palaos
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
-Pays-Bas*
-Antilles néerlandaises
-Aruba
-Pérou
-Philippines
-Pologne
-Portugal
-République tchèque
-Roumanie
 
+2 octobre
+15 septembre
+6 février
+22 août
+5 novembre
+14 novembre
+4 décembre
+5 mars
 25 septembre
 28 novembre
 2 février
@@ -839,6 +843,7 @@ Roumanie
 10 octobre
 16 octobre
 9 juin
+23 octobre
 14 janvier
 4 juin
 2 août
@@ -857,20 +862,19 @@ Roumanie
 19 août
 30 septembre
 22 septembre
-6 décembre
-6 décembre
-6 décembre
-6 juillet
-14 octobre
-25 mai
-6 juillet
-22 février
-17 mai
 
 10
 
 Entrée en vigueur
 
+2003 A
+2005 A
+1989 A
+2002 A
+1980
+2002 A
+1997 A
+2003
 2000 A
 1994 A
 2001 A
@@ -887,6 +891,7 @@ Entrée en vigueur
 2002 A
 2001 A
 1992 A
+2006 S
 2003 A
 2004 A
 2005 A
@@ -905,16 +910,20 @@ Entrée en vigueur
 1982
 2003 A
 2004 A
-1988
-1988
-1988
-2001 A
-1980
-2000 A
-1984
-1993 S
-1990 A
 
+1er novembre 2003
+15 octobre
+2005
+8 mars
+1989
+21 septembre 2002
+3 juin
+1983
+14 décembre 2002
+3 janvier
+1998
+4 avril
+2003
 25 octobre
 2000
 28 décembre 1994
@@ -942,6 +951,8 @@ Entrée en vigueur
 15 novembre 2001
 9 juillet
 1992
+3 juin
+2006
 13 février
 2003
 4 juillet
@@ -971,24 +982,6 @@ Entrée en vigueur
 2003
 22 octobre
 2004
-5 janvier
-1989
-5 janvier
-1989
-5 janvier
-1989
-5 août
-2001
-3 juin
-1983
-24 juin
-2000
-5 août
-1984
-1er janvier
-1993
-16 juin
-1990
 
 0.351.4
 
@@ -1001,6 +994,17 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Pays-Bas*
+Antilles néerlandaises
+Aruba
+Pérou
+Philippines
+Pologne
+Portugal
+République tchèque
+Roumanie
 Royaume-Uni
 Territoires sous la souveraineté
 territoriale du Royaume-Uni
@@ -1008,8 +1012,9 @@ Russie*
 Rwanda
 Saint-Kitts-et-Nevis
 Saint-Vincent-et-les Grenadines
+Sao Tomé-et-Principe
 Sénégal
-Serbie-et-Monténégro*
+Serbie*
 Seychelles
 Sierra Leone
 Slovaquie
@@ -1022,6 +1027,7 @@ Suriname
 Swaziland
 Tadjikistan
 Tanzanie
+Tchad
 Togo
 Tonga
 Trinité-et-Tobago
@@ -1030,14 +1036,49 @@ Turkménistan
 Turquie*
 Ukraine*
 Uruguay
-Venezuela*
 
+6 décembre
+6 décembre
+6 décembre
+6 juillet
+14 octobre
+25 mai
+6 juillet
+22 février
+17 mai
 22 décembre
 
+1988
+1988
+1988
+2001 A
+1980
+2000 A
+1984
+1993 S
+1990 A
 1982
 
+5 janvier
+5 janvier
+5 janvier
+5 août
+3 juin
+24 juin
+5 août
+1er janvier
+16 juin
 3 juin
 
+1989
+1989
+1989
+2001
+1983
+2000
+1984
+1993
+1990
 1983
 
 22 décembre
@@ -1045,6 +1086,7 @@ Venezuela*
 13 mai
 17 janvier
 12 septembre
+23 août
 10 mars
 12 mars
 12 novembre
@@ -1059,6 +1101,7 @@ Venezuela*
 4 avril
 6 mai
 22 janvier
+1er novembre
 25 juillet
 9 décembre
 1er avril
@@ -1067,13 +1110,13 @@ Venezuela*
 15 août
 19 juin
 4 mars
-13 décembre
 
 1982
 1987 A
 2002 A
 1991 A
 2000 A
+2006 A
 1987
 2001 S
 2003 A
@@ -1088,6 +1131,7 @@ Venezuela*
 2003 A
 2002 A
 2003 A
+2006 A
 1986
 2002 A
 1981 A
@@ -1096,13 +1140,13 @@ Venezuela*
 1989 A
 1987 A
 2003 A
-1988 A
 
 3 juin
 11 juillet
 12 juin
 16 février
 12 octobre
+22 septembre
 9 avril
 27 avril
 12 décembre
@@ -1117,6 +1161,7 @@ Venezuela*
 4 mai
 5 juin
 21 février
+1er décembre
 24 août
 8 janvier
 3 juin
@@ -1125,13 +1170,13 @@ Venezuela*
 14 septembre
 19 juillet
 3 avril
-12 janvier
 
 1983
 1987
 2002
 1991
 2000
+2006
 1987
 1992
 2003
@@ -1146,6 +1191,7 @@ Venezuela*
 2003
 2002
 2003
+2006
 1986
 2003
 1983
@@ -1154,7 +1200,25 @@ Venezuela*
 1989
 1987
 2003
-1989
+
+11
+
+0.351.4
+
+Entraide judiciaire
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Venezuela*
+Yémen
+
+13 décembre
+14 juillet
 
 *
 
@@ -1163,6 +1227,15 @@ a
 b
 
 Entrée en vigueur
+
+1988 A
+2000 A
+
+12 janvier
+13 août
+
+1989
+2000
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
@@ -1177,22 +1250,15 @@ populaire de Chine. En vertu de la déclaration chinoise du 10 juin 1997, la Con
 Du 28 juin 1999 au 19 déc. 1999, la Convention était applicable à Macao sur la base
 d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
 devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
-En vertu de la déclaration chinoise du 3 décembre 1999, la Convention est également
-applicable à la RAS Macao à partir du 20 déc. 1999.
-
-11
-
-0.351.4
-
-Entraide judiciaire
+En vertu de la déclaration chinoise du 3 déc. 1999, la Convention est également applicable à la RAS Macao à partir du 20 déc. 1999.
 
 Réserves et déclarations
-Suisse5
+Suisse6
 Le Conseil fédéral suisse interprète l’article 4 de la convention dans le sens que la
 Suisse s’engage à remplir les obligations qui y sont contenues dans les conditions
 prévues par sa législation interne.
 
-5
+6
 
 12
 
