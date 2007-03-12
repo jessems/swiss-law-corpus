@@ -4,8 +4,8 @@ sr: "0.353.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/303"
 title: "Convenzione internazionale del 9 dicembre 1999 per la repressione del finanziamento del terrorismo (con all.)"
 lang: "it"
-version: "2006-06-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20060622/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20060622-it-pdf-a.pdf"
+version: "2007-03-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20070313/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20070313-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 12 marzo 20032
 Strumento di ratifica depositato dalla Svizzera il 23 settembre 2003
 Entrata in vigore per la Svizzera il 23 ottobre 2003
 
-(Stato 15 giugno 2006)
+(Stato 13 marzo 2007)
 
 Preambolo
 Gli Stati Parte della presente Convenzione,
@@ -725,7 +725,7 @@ RS 0.353.21
 
 Repressione del finanziamento del terrorismo
 
-Campo d’applicazione il 22 giugno 200613
+Campo d’applicazione il 13 marzo 200713
 Stati partecipanti
 
 Ratifica
@@ -759,6 +759,7 @@ Cambogia
 Camerun
 Canada**
 Capo Verde
+Ceca, Repubblica
 Cile*
 Cina*
 Hong Kong*
@@ -770,7 +771,6 @@ Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
 Côte d’Ivoire
-Cuba*
 
 24 settembre
 10 aprile
@@ -800,6 +800,7 @@ Cuba*
 6 febbraio
 19 febbraio
 10 maggio
+27 dicembre
 10 novembre
 19 aprile
 19 aprile
@@ -811,7 +812,6 @@ Cuba*
 17 febbraio
 24 gennaio
 13 marzo
-15 novembre
 
 13
 
@@ -845,6 +845,7 @@ Entrata in vigore
 2006 A
 2002
 2002
+2005
 2001
 2006
 2006
@@ -856,7 +857,6 @@ Entrata in vigore
 2004
 2003
 2002 A
-2001
 
 24 ottobre
 10 maggio
@@ -886,6 +886,7 @@ Entrata in vigore
 8 marzo
 10 aprile
 9 giugno
+26 gennaio
 10 aprile
 19 maggio
 19 maggio
@@ -897,7 +898,6 @@ Entrata in vigore
 18 marzo
 23 febbraio
 12 aprile
-10 aprile
 
 2003
 2002
@@ -927,6 +927,7 @@ Entrata in vigore
 2006
 2002
 2002
+2006
 2002
 2006
 2006
@@ -938,10 +939,9 @@ Entrata in vigore
 2004
 2003
 2002
-2002
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet
-del DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 15
 
@@ -954,6 +954,7 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Cuba*
 Danimarca* ** a
 Dominica
 Ecuador*
@@ -979,7 +980,8 @@ Guinea
 Guinea equatoriale
 Honduras
 India
-Irlanda
+Indonesia*
+Irlanda**
 Islanda*
 Isole Cook*
 Isole Marshall
@@ -997,9 +999,8 @@ Liechtenstein
 Lituania*
 Lussemburgo*
 Macedonia*
-Madagascar
-Malawi
 
+15 novembre
 27 agosto
 24 settembre
 9 dicembre
@@ -1025,6 +1026,7 @@ Malawi
 7 febbraio
 25 marzo
 22 aprile
+29 giugno
 30 giugno
 15 aprile
 4 marzo
@@ -1043,13 +1045,12 @@ Malawi
 20 febbraio
 5 novembre
 30 agosto
-24 settembre
-11 agosto
 
 16
 
 Entrata in vigore
 
+2001
 2002
 2004 A
 2003
@@ -1075,6 +1076,7 @@ Entrata in vigore
 2003 A
 2003
 2003
+2006
 2005
 2002
 2004
@@ -1093,9 +1095,8 @@ Entrata in vigore
 2003 A
 2003
 2004
-2003
-2003 A
 
+10 aprile
 26 settembre
 24 ottobre
 8 gennaio
@@ -1121,6 +1122,7 @@ Entrata in vigore
 9 marzo
 24 aprile
 22 maggio
+29 luglio
 30 luglio
 15 maggio
 3 aprile
@@ -1139,9 +1141,8 @@ Entrata in vigore
 22 marzo
 5 dicembre
 29 settembre
-24 ottobre
-10 settembre
 
+2002
 2002
 2004
 2004
@@ -1167,6 +1168,7 @@ Entrata in vigore
 2003
 2003
 2003
+2006
 2005
 2002
 2004
@@ -1185,8 +1187,6 @@ Entrata in vigore
 2003
 2003
 2004
-2003
-2003
 
 0.353.22
 
@@ -1197,6 +1197,8 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Madagascar
+Malawi
 Maldive
 Mali
 Malta
@@ -1208,7 +1210,9 @@ Micronesia
 Moldova*
 Monaco*
 Mongolia
+Montenegro
 Mozambico*
+Myanmar*
 Nauru
 Nicaragua*
 Niger
@@ -1222,10 +1226,9 @@ Panama
 Papua Nuova Guinea
 Paraguay
 Perù
-Polonia
+Polonia**
 Portogallo**
 Regno Unito**
-Repubblica Ceca
 Romania*
 Ruanda
 Russia*
@@ -1239,10 +1242,9 @@ Senegal
 Serbia
 Sierra Leone
 Singapore*
-Siria*
-Slovacchia*
-Slovenia
 
+24 settembre
+11 agosto
 20 aprile
 28 marzo
 11 novembre
@@ -1254,7 +1256,9 @@ Slovenia
 10 ottobre
 10 novembre
 25 febbraio
+23 ottobre
 14 gennaio
+16 agosto
 24 maggio
 14 novembre
 30 settembre
@@ -1271,7 +1275,6 @@ Slovenia
 26 settembre
 18 ottobre
 7 marzo
-27 dicembre
 9 gennaio
 13 maggio
 27 novembre
@@ -1285,12 +1288,11 @@ Slovenia
 10 ottobre
 26 settembre
 30 dicembre
-24 aprile
-13 settembre
-23 settembre
 
 Entrata in vigore
 
+2003
+2003 A
 2004 A
 2002
 2001
@@ -1302,7 +1304,9 @@ Entrata in vigore
 2002
 2001
 2004
+2006 S
 2003
+2006
 2005
 2002
 2004 A
@@ -1319,7 +1323,6 @@ Entrata in vigore
 2003
 2002
 2001
-2005
 2003
 2002
 2002
@@ -1333,10 +1336,9 @@ Entrata in vigore
 2002
 2003
 2002
-2005 A
-2002
-2004
 
+24 ottobre
+10 settembre
 20 maggio
 27 marzo
 10 aprile
@@ -1348,7 +1350,9 @@ Entrata in vigore
 9 novembre
 10 aprile
 26 marzo
+3 giugno
 13 febbraio
+15 settembre
 23 giugno
 14 dicembre
 30 ottobre
@@ -1365,7 +1369,6 @@ Entrata in vigore
 26 ottobre
 17 novembre
 10 aprile
-26 gennaio
 8 febbraio
 12 giugno
 27 dicembre
@@ -1379,10 +1382,9 @@ Entrata in vigore
 9 novembre
 26 ottobre
 29 gennaio
-24 maggio
-13 ottobre
-23 ottobre
 
+2003
+2003
 2004
 2002
 2002
@@ -1394,7 +1396,9 @@ Entrata in vigore
 2002
 2002
 2004
+2006
 2003
+2006
 2005
 2002
 2004
@@ -1409,25 +1413,21 @@ Entrata in vigore
 2004
 2002
 2003
+2002
+2002
+2003
+2002
+2002
+2002
+2002
 2002
 2002
 2006
-2003
-2002
-2002
-2002
-2002
-2002
-2002
-2006
 2004
 2004
 2002
 2003
 2003
-2005
-2002
-2004
 17
 
 0.353.22
@@ -1439,6 +1439,9 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Siria*
+Slovacchia*
+Slovenia
 Spagna* **
 Sri Lanka
 Stati Uniti* **
@@ -1464,6 +1467,9 @@ Vanuatu
 Venezuela*
 Vietnam*
 
+24 aprile
+13 settembre
+23 settembre
 9 aprile
 8 settembre
 26 giugno
@@ -1491,6 +1497,9 @@ Vietnam*
 
 Entrata in vigore
 
+2005 A
+2002
+2004
 2002
 2000
 2002
@@ -1516,6 +1525,9 @@ Entrata in vigore
 2003
 2002 A
 
+24 maggio
+13 ottobre
+23 ottobre
 9 maggio
 10 aprile
 26 luglio
@@ -1541,6 +1553,9 @@ Entrata in vigore
 23 ottobre
 25 ottobre
 
+2005
+2002
+2004
 2002
 2002
 2002
@@ -1567,9 +1582,9 @@ Entrata in vigore
 2002
 
 * Riserve e dichiarazioni.
-** Obiezione.
-Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi francese e
-inglese possono essere consultati sul sito internet dell’Organizzazione della Nazioni Unite:
+** Obiezioni.
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi francese e
+inglese possono essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite:
 http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 a
 La Conv. non s’applica né alle Isole Faeröer né alla Groenlandia.

@@ -4,8 +4,8 @@ sr: "0.353.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/303"
 title: "Internationales Übereinkommen vom 9. Dezember 1999 zur Bekämpfung der Finanzierung des Terrorismus (mit Anlage)"
 lang: "de"
-version: "2006-06-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20060622/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20060622-de-pdf-a.pdf"
+version: "2007-03-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20070313/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20070313-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 12. März 20032
 Schweizerische Ratifikationsurkunde hinterlegt am 23. September 2003
 Für die Schweiz in Kraft getreten am 23. Oktober 2003
 
-(Stand am 15. August 2006)
+(Stand am 13. März 2007)
 
 Präambel
 Die Vertragsstaaten dieses Übereinkommens,
@@ -727,7 +727,7 @@ SR 0.353.21
 
 Auslieferung
 
-Geltungsbereich am 22. Juni 200613
+Geltungsbereich am 13. März 200713
 Vertragsstaaten
 
 Ratifikation
@@ -766,7 +766,7 @@ Hongkong*
 Macau*
 Cook-Inseln*
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark* ** a
 Deutschland**
 Dominica
@@ -925,7 +925,7 @@ Finnland**
 16
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.353.22
 
@@ -1165,7 +1165,9 @@ Mikronesien
 Moldau*
 Monaco*
 Mongolei
+Montenegro
 Mosambik*
+Myanmar*
 Nauru
 Neuseeland* b
 Nicaragua*
@@ -1186,6 +1188,7 @@ Portugal**
 Ruanda
 Rumänien*
 Russland*
+São Tomé und Príncipe
 St. Kitts und Nevis
 St. Vincent und die Grenadinen*
 Samoa
@@ -1199,9 +1202,6 @@ Sierra Leone
 Singapur*
 Slowakei*
 Slowenien
-Spanien* **
-Sri Lanka
-Südafrika
 
 30. April
 2003 B
@@ -1216,8 +1216,12 @@ Südafrika
 10. November 2001
 25. Februar
 2004
+23. Oktober
+2006 N
 14. Januar
 2003
+16. August
+2006
 24. Mai
 2005
 4. November 2002
@@ -1249,6 +1253,8 @@ Südafrika
 9. Januar
 2003
 27. November 2002
+12. April
+2006 B
 16. November 2001
 28. März
 2002
@@ -1267,11 +1273,6 @@ Südafrika
 30. Dezember 2002
 13. September 2002
 23. September 2004
-9. April
-2002
-8. September 2000
-1. Mai
-2003
 
 30. Mai
 2003
@@ -1287,8 +1288,11 @@ Südafrika
 2002
 26. März
 2004
+3. Juni
+2006
 13. Februar
 2003
+15. September 2006
 23. Juni
 2005
 4. Dezember 2002
@@ -1324,6 +1328,8 @@ Südafrika
 8. Februar
 2003
 27. Dezember 2002
+12. Mai
+2006
 10. April
 2002
 27. April
@@ -1349,12 +1355,6 @@ Südafrika
 2002
 23. Oktober
 2004
-9. Mai
-2002
-10. April
-2002
-31. Mai
-2003
 
 18
 
@@ -1369,6 +1369,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Spanien* **
+Sri Lanka
+Südafrika
 Sudan
 Swasiland
 Syrien*
@@ -1394,6 +1397,11 @@ Vereinigtes Königreich**
 Vietnam*
 Zypern*
 
+9. April
+2002
+8. September 2000
+1. Mai
+2003
 5. Mai
 2003
 4. April
@@ -1434,6 +1442,12 @@ Zypern*
 25. September 2002 B
 30. November 2001
 
+9. Mai
+2002
+10. April
+2002
+31. Mai
+2003
 4. Juni
 2003
 4. Mai
@@ -1489,10 +1503,10 @@ c
 
 Vorbehalte und Erklärungen.
 Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
-Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
+mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
+Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereink. gilt nicht für die Färöer und für Grönland.
 Das Übereink. gilt nicht für Tokelau.
 Für das Königreich in Europa.
