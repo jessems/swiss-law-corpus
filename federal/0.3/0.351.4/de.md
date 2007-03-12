@@ -4,8 +4,8 @@ sr: "0.351.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/429_429_429"
 title: "Internationales Übereinkommen vom 17. Dezember 1979 gegen Geiselnahme"
 lang: "de"
-version: "2005-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/429_429_429/20050914/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-429_429_429-20050914-de-pdf-a.pdf"
+version: "2007-03-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/429_429_429/20070313/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-429_429_429-20070313-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 29. November 19842
 Schweizerische Ratifikationsurkunde hinterlegt am 5. März 1985
 In Kraft getreten für die Schweiz am 4. April 1985
 
-(Stand am 18. Oktober 2005)
+(Stand am 13. März 2007)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anbetracht der Ziele und Grundsätze der Charta der Vereinten Nationen3 betreffend die Wahrung des Weltfriedens und der internationalen Sicherheit sowie die
@@ -356,7 +356,7 @@ Unterzeichnung aufgelegt wurde, unterschrieben.
 
 Geiselnahme
 
-Geltungsbereich am 14. September 2005
+Geltungsbereich am 13. März 20076
 Vertragsstaaten
 
 Ratifikation
@@ -364,7 +364,7 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Afghanistan
 Ägypten
@@ -379,6 +379,7 @@ Aserbaidschan
 Äthiopien*
 Australien
 Bahamas
+Bahrain
 Bangladesch
 Barbados
 Belarus*
@@ -398,16 +399,12 @@ China*
 Hongkong* a
 Macaub
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Deutschland
 Dominica*
 Dschibuti
 Ecuador
-El Salvador*
-Estland
-Finnland
-Frankreich*
 
 24. September 2003 B
 2. Oktober
@@ -431,6 +428,7 @@ Frankreich*
 1990 B
 4. Juni
 1981 B
+16. September 2005 B
 20. Mai
 2005 B
 9. März
@@ -474,14 +472,6 @@ Frankreich*
 2004 B
 2. Mai
 1988 B
-12. Februar
-1981
-8. März
-2002 B
-14. April
-1983
-9. Juni
-2000 B
 
 24. Oktober
 2003
@@ -508,6 +498,8 @@ Frankreich*
 1990
 3. Juni
 1983
+16. Oktober
+2005
 19. Juni
 2005
 3. Juni
@@ -553,14 +545,12 @@ Frankreich*
 2004
 1. Juni
 1988
-3. Juni
-1983
-7. April
-2002
-3. Juni
-1983
-9. Juli
-2000
+
+6
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
 9
 
 0.351.4
@@ -574,8 +564,12 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+El Salvador*
+Estland
+Finnland
+Frankreich*
 Gabun
 Georgien
 Ghana
@@ -586,18 +580,22 @@ Guinea
 Haiti
 Honduras
 Indien*
+Iran*
 Irland
 Island
 Italien*
 Jamaika
 Japan
+Jemen
 Jordanien*
+Kambodscha
 Kamerun
 Kanada
 Kap Verde
 Kasachstan
 Kenia*
 Kirgisistan
+Kiribati
 Kolumbien*
 Komoren
 Korea (Nord-)*
@@ -612,15 +610,15 @@ Libanon*
 Liberia
 Libyen
 Liechtenstein*
-Litauen
-Luxemburg
-Madagaskar
-Malawi*
-Mali
-Malta
-Marshallinseln
-Mauretanien
 
+12. Februar
+1981
+8. März
+2002 B
+14. April
+1983
+9. Juni
+2000 B
 19. April
 2005
 18. Februar
@@ -637,6 +635,7 @@ Mauretanien
 1. Juni
 1981
 7. September 1994 B
+20. November 2006 B
 30. Juni
 2005 B
 6. Juli
@@ -647,8 +646,12 @@ Mauretanien
 2005
 8. Juni
 1987
+14. Juli
+2000 B
 19. Februar
 1986 B
+27. Juli
+2006 B
 9. März
 1988 B
 4. Dezember 1985
@@ -658,6 +661,7 @@ Mauretanien
 8. Dezember 1981 B
 2. Oktober
 2003 B
+15. September 2005 B
 14. April
 2005 B
 25. September 2003 B
@@ -677,21 +681,15 @@ Mauretanien
 2003
 25. September 2000 B
 28. November 1994 B
-2. Februar
-2001 B
-29. April
-1991
-24. September 2003 B
-17. März
-1986 B
-8. Februar
-1990 B
-11. Dezember 2001 B
-27. Januar
-2003 B
-13. März
-1998 B
 
+3. Juni
+1983
+7. April
+2002
+3. Juni
+1983
+9. Juli
+2000
 19. Mai
 2005
 19. März
@@ -711,6 +709,7 @@ Mauretanien
 1983
 7. Oktober
 1994
+20. Dezember 2006
 30. Juli
 2005
 3. Juni
@@ -720,8 +719,12 @@ Mauretanien
 8. September 2005
 8. Juli
 1987
+13. August
+2000
 21. März
 1986
+26. August
+2006
 8. April
 1988
 3. Januar
@@ -733,6 +736,8 @@ Mauretanien
 3. Juni
 1983
 1. November 2003
+15. Oktober
+2005
 14. Mai
 2005
 25. Oktober
@@ -756,21 +761,6 @@ Mauretanien
 25. Oktober
 2000
 28. Dezember 1994
-4. März
-2001
-29. Mai
-1991
-24. Oktober
-2003
-16. April
-1986
-10. März
-1990
-11. Dezember 2001
-26. Februar
-2003
-12. April
-1998
 
 10
 
@@ -785,8 +775,16 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Litauen
+Luxemburg
+Madagaskar
+Malawi*
+Mali
+Malta
+Marshallinseln
+Mauretanien
 Mauritius
 Mazedonien
 Mexiko*
@@ -794,6 +792,7 @@ Mikronesien
 Moldau*
 Monaco
 Mongolei
+Montenegro*
 Mosambik*
 Myanmar*
 Nauru
@@ -818,20 +817,25 @@ Peru
 Philippinen
 Polen
 Portugal
-Rumänien
 Ruanda
+Rumänien
 Russland*
-St. Kitts und Nevis
-St. Vincent und die Grenadinen
 Saudi-Arabien*
-Schweden
-Schweiz*
-Senegal
-Serbien und Montenegro*
-Seychellen
-Sierra Leone
-Slowakei
 
+2. Februar
+2001 B
+29. April
+1991
+24. September 2003 B
+17. März
+1986 B
+8. Februar
+1990 B
+11. Dezember 2001 B
+27. Januar
+2003 B
+13. März
+1998 B
 17. Oktober
 1980
 12. März
@@ -846,6 +850,8 @@ Slowakei
 2001 B
 9. Juni
 1992 B
+23. Oktober
+2006 N
 14. Januar
 2003 B
 4. Juni
@@ -883,30 +889,30 @@ Slowakei
 2000 B
 6. Juli
 1984
-17. Mai
-1990 B
 13. Mai
 2002 B
+17. Mai
+1990 B
 11. Juni
 1987 B
-17. Januar
-1991 B
-12. September 2000 B
 8. Januar
 1991 B
-15. Januar
-1981
-5. März
-1985
-10. März
-1987
-12. März
-2001 N
-12. November 2003 B
-26. September 2003 B
-28. Mai
-1993 N
 
+4. März
+2001
+29. Mai
+1991
+24. Oktober
+2003
+16. April
+1986
+10. März
+1990
+11. Dezember 2001
+26. Februar
+2003
+12. April
+1998
 3. Juni
 1983
 17. November 1991
@@ -918,6 +924,8 @@ Slowakei
 15. November 2001
 9. Juli
 1992
+3. Juni
+2006
 13. Februar
 2003
 4. Juli
@@ -959,31 +967,14 @@ Slowakei
 2000
 5. August
 1984
-16. Juni
-1990
 12. Juni
 2002
+16. Juni
+1990
 11. Juli
 1987
-16. Februar
-1991
-12. Oktober
-2000
 7. Februar
 1991
-3. Juni
-1983
-4. April
-1985
-9. April
-1987
-27. April
-1992
-12. Dezember 2003
-26. Oktober
-2003
-1. Januar
-1993
 11
 
 0.351.4
@@ -997,20 +988,31 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Schweden
+Schweiz*
+Senegal
+Serbien*
+Seychellen
+Sierra Leone
+Slowakei
 Slowenien
 Spanien
 Sri Lanka
+St. Kitts und Nevis
+St. Vincent und die Grenadinen
 Sudan
 Südafrika
 Suriname
 Swasiland
+São Tomé und Príncipe
 Tadschikistan
 Tansania
 Togo
 Tonga
 Trinidad und Tobago
+Tschad
 Tschechische Republik
 Tunesien*
 Türkei*
@@ -1023,23 +1025,35 @@ Usbekistan
 Venezuela*
 Vereinigte Arabische Emirate
 Vereinigte Staaten
-Vereinigtes Königreich
-Gebiete unter territorialer
-Souveränität des Vereinigten
-Königreichs
-Zypern
 
+15. Januar
+1981
+5. März
+1985
+10. März
+1987
+12. März
+2001 N
+12. November 2003 B
+26. September 2003 B
+28. Mai
+1993 N
 6. Juli
 1992 N
 26. März
 1984 B
 8. September 2000 B
+17. Januar
+1991 B
+12. September 2000 B
 19. Juni
 1990 B
 23. September 2003 B
 5. November 1981
 4. April
 2003 B
+23. August
+2006 B
 6. Mai
 2002 B
 22. Januar
@@ -1049,6 +1063,7 @@ Zypern
 9. Dezember 2002 B
 1. April
 1981 B
+1. November 2006 B
 22. Februar
 1993 N
 18. Juni
@@ -1068,13 +1083,29 @@ Zypern
 13. Dezember 1988 B
 24. September 2003 B
 7. Dezember 1984
-22. Dezember 1982
 
+3. Juni
+1983
+4. April
+1985
+9. April
+1987
+27. April
+1992
+12. Dezember 2003
+26. Oktober
+2003
+1. Januar
+1993
 25. Juni
 1991
 25. April
 1984
 8. Oktober
+2000
+16. Februar
+1991
+12. Oktober
 2000
 19. Juli
 1990
@@ -1084,6 +1115,7 @@ Zypern
 1983
 4. Mai
 2003
+22. September 2006
 5. Juni
 2002
 21. Februar
@@ -1094,6 +1126,7 @@ Zypern
 2003
 3. Juni
 1983
+1. Dezember 2006
 1. Januar
 1993
 18. Juli
@@ -1116,7 +1149,32 @@ Zypern
 2003
 6. Januar
 1985
+
+12
+
+0.351.4
+
+Geiselnahme
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
+
+Vereinigtes Königreich
+Gebiete unter territorialer
+Souveränität des Vereinigten
+Königreichs
+Zypern
+
+22. Dezember 1982
+
 3. Juni
+
 1983
 
 22. Dezember 1982
@@ -1125,16 +1183,14 @@ Zypern
 3. Juni
 13. Oktober
 
+1983
+1991
+
 *
 
 a
 
 b
-
-12
-
-1983
-1991
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
@@ -1151,17 +1207,13 @@ Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund
 der chinesischen Erklärung vom 3. Dez. 1997 ist das Übereink. seit dem 20. Dez. 1999
 auch in der SAR Macau anwendbar.
 
-Geiselnahme
-
-0.351.4
-
 Erklärungen
-Schweiz6
+Schweiz7
 Der Schweizerische Bundesrat interpretiert den Artikel 4 des Übereinkommens
 dahingehend, dass die Schweiz die in der betreffenden Bestimmung enthaltenen
 Verpflichtungen in dem vom Landesrecht gesetzten Rahmen erfüllt.
 
-6
+7
 
 Art. 1 Abs. 1 des BB vom 29. Nov. 1984 (AS 1985 428)
 

@@ -4,8 +4,8 @@ sr: "0.351.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/429_429_429"
 title: "Convenzione internazionale del 17 dicembre 1979 contro la presa d'ostaggi"
 lang: "it"
-version: "2005-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/429_429_429/20050914/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-429_429_429-20050914-it-pdf-a.pdf"
+version: "2007-03-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/429_429_429/20070313/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-429_429_429-20070313-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 29 novembre 19842
 Istrumento di ratificazione depositato dalla Svizzera il 5 marzo 1985
 Entrata in vigore per la Svizzera il 4 aprile 1985
 
-(Stato 18 ottobre 2005)
+(Stato 13 marzo 2007)
 
 Gli Stati contraenti la presente Convenzione,
 Avendo presenti gli scopi e i principi della Carta delle Nazioni Unite3 concernenti il
@@ -373,7 +373,7 @@ firmato la presente Convenzione, aperta alla firma a Nuova York il 18 dicembre
 
 Presa d’ostaggi
 
-Campo d'applicazione il 14 settembre 2005
+Campo d’applicazione il 13 marzo 20079
 Stati partecipanti
 
 Ratifica
@@ -389,10 +389,11 @@ Antigua e Barbuda
 Arabia Saudita*
 Argentina
 Armenia
-Australia
+Austria
 Austria
 Azerbaigian
 Bahamas
+Bahrein
 Bangladesh
 Barbados
 Belarus*
@@ -407,22 +408,16 @@ Brasile*
 Brunei
 Bulgaria*
 Burkina Faso
+Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
+Ciad
 Cile*
 Cina*
 Hong Kong* a
 Macaob
-Cipro
-Colombia*
-Comore
-Corea (Nord)*
-Corea (Sud)
-Costa Rica
-Côte d'Ivoire
-Croazia
-Cuba*
 
 24 settembre
 22 gennaio
@@ -432,10 +427,11 @@ Cuba*
 8 gennaio
 18 settembre
 16 marzo
-21 maggio
+22 agosto
 22 agosto
 29 febbraio
 4 giugno
+16 settembre
 20 maggio
 9 marzo
 1° luglio
@@ -450,22 +446,18 @@ Cuba*
 18 ottobre
 10 marzo
 1° ottobre
+27 luglio
 9 marzo
 4 dicembre
 10 settembre
+22 febbraio
+1° novembre
 12 novembre
 26 gennaio
 6 giugno
 3 dicembre
-13 settembre
-14 aprile
-25 settembre
-12 novembre
-4 maggio
-24 gennaio
-22 agosto
-23 settembre
-15 novembre
+
+9
 
 Entrata in vigore
 
@@ -477,10 +469,11 @@ Entrata in vigore
 1991 A
 1991 A
 2004 A
-1990 A
+1986
 1986
 2000 A
 1981 A
+2005 A
 2005 A
 1981 A
 1987 A
@@ -495,22 +488,16 @@ Entrata in vigore
 1988 A
 1988 A
 2003 A
+2006 A
 1988 A
 1985
 2002 A
+1993 S
+2006 A
 1981
 1993 A
 1997
 1999
-1991 A
-2005 A
-2003 A
-2001 A
-1983 A
-2003 A
-1989 A
-2003 S
-2001 A
 
 24 ottobre
 21 febbraio
@@ -520,10 +507,11 @@ Entrata in vigore
 7 febbraio
 18 ottobre
 15 aprile
-20 giugno
+21 settembre
 21 settembre
 30 marzo
 3 giugno
+16 ottobre
 19 giugno
 3 giugno
 31 luglio
@@ -538,22 +526,16 @@ Entrata in vigore
 17 novembre
 9 aprile
 31 ottobre
+26 agosto
 8 aprile
 3 gennaio
 10 ottobre
+1° gennaio
+1° dicembre
 3 giugno
 25 febbraio
 1° luglio
 20 dicembre
-13 ottobre
-14 maggio
-25 ottobre
-12 dicembre
-3 giugno
-23 febbraio
-21 settembre
-8 ottobre
-15 dicembre
 
 2003
 2002
@@ -563,10 +545,11 @@ Entrata in vigore
 1991
 1991
 2004
-1990
+1986
 1986
 2000
 1983
+2005
 2005
 1983
 1987
@@ -581,22 +564,20 @@ Entrata in vigore
 1988
 1988
 2003
+2006
 1988
 1986
 2002
+1993
+2006
 1983
 1993
 1997
 1999
-1991
-2005
-2003
-2001
-1983
-2003
-1989
-1991
-2001
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
 9
 
 0.351.4
@@ -610,6 +591,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Cipro
+Colombia*
+Comore
+Corea (Nord)*
+Corea (Sud)
+Costa Rica
+Côte d’Ivoire
+Croazia
+Cuba*
 Danimarca
 Dominica*
 Ecuador
@@ -637,24 +627,22 @@ Guinea equatoriale
 Haiti
 Honduras
 India*
+Iran*
 Irlanda
 Islanda
 Isole Marshall
-Italia*
+Italia
 Kazakstan
-Kenya*
-Kirghizistan
-Kuwait*
-Laos*
-Lesotho
-Lettonia
-Libano*
-Liberia
-Libia
-Liechtenstein*
-Lituania
-Lussemburgo
 
+13 settembre
+14 aprile
+25 settembre
+12 novembre
+4 maggio
+24 gennaio
+22 agosto
+23 settembre
+15 novembre
 11 agosto
 9 settembre
 2 maggio
@@ -682,28 +670,26 @@ Lussemburgo
 17 maggio
 1° giugno
 7 settembre
+20 novembre
 30 giugno
 6 luglio
 27 gennaio
 20 marzo
 21 febbraio
-8 dicembre
-2 ottobre
-6 febbraio
-22 agosto
-5 novembre
-14 novembre
-4 dicembre
-5 marzo
-25 settembre
-28 novembre
-2 febbraio
-29 aprile
 
 10
 
 Entrata in vigore
 
+1991 A
+2005 A
+2003 A
+2001 A
+1983 A
+2003 A
+1989 A
+2003 S
+2001 A
 1987 A
 1986 A
 1988 A
@@ -731,13 +717,201 @@ Entrata in vigore
 1989
 1981
 1994 A
+2006 A
 2005 A
 1981 A
 2003 A
 1986
 1996 A
+
+13 ottobre
+14 maggio
+25 ottobre
+12 dicembre
+3 giugno
+23 febbraio
+21 settembre
+8 ottobre
+15 dicembre
+10 settembre
+9 ottobre
+1° giugno
+3 giugno
+3 giugno
+24 ottobre
+7 aprile
+16 maggio
+3 giugno
+3 giugno
+9 luglio
+19 maggio
+19 marzo
+3 giugno
+10 dicembre
+8 settembre
+8 luglio
+1° luglio
+21 marzo
+18 luglio
+9 gennaio
+3 giugno
+21 gennaio
+9 marzo
+16 giugno
+3 giugno
+7 ottobre
+20 dicembre
+30 luglio
+3 giugno
+26 febbraio
+19 aprile
+22 marzo
+
+1991
+2005
+2003
+2001
+1983
+2003
+1989
+1991
+2001
+1987
+1986
+1988
+1983
+1983
+2003
+2002
+2003
+1983
+1983
+2000
+2005
+2004
+1983
+1987
+2005
+1987
+2004
+1986
+1987
+1991
+1983
+2005
+2003
+1989
+1983
+1994
+2006
+2005
+1983
+2003
+1986
+1996
+
+0.351.4
+
+Presa d’ostaggi
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Kenya*
+Kirghizistan
+Kiribati
+Kuwait*
+Laos*
+Lesotho
+Lettonia
+Libano*
+Liberia
+Libia
+Liechtenstein*
+Lituania
+Lussemburgo
+Macedonia
+Madagascar
+Malawi*
+Mali
+Malta
+Mauritania
+Maurizio
+Messico*
+Micronesia
+Moldova*
+Monaco
+Mongolia
+Montenegro*
+Mozambico*
+Myanmar*
+Nauru
+Nepal
+Nicaragua
+Niger
+Norvegia
+Nuova Zelanda
+Isole Cook
+Niue
+Oman
+Paesi Bassi*
+Antille olandesi
+Aruba
+Pakistan
+Palau
+
+8 dicembre
+2 ottobre
+15 settembre
+6 febbraio
+22 agosto
+5 novembre
+14 novembre
+4 dicembre
+5 marzo
+25 settembre
+28 novembre
+2 febbraio
+29 aprile
+12 marzo
+24 settembre
+17 marzo
+8 febbraio
+11 dicembre
+13 marzo
+17 ottobre
+28 aprile
+6 luglio
+10 ottobre
+16 ottobre
+9 giugno
+23 ottobre
+14 gennaio
+4 giugno
+2 agosto
+9 marzo
+24 settembre
+26 ottobre
+2 luglio
+12 novembre
+12 novembre
+12 novembre
+22 luglio
+6 dicembre
+6 dicembre
+6 dicembre
+8 settembre
+14 novembre
+
+Entrata in vigore
+
 1981 A
 2003 A
+2005 A
 1989 A
 2002 A
 1980
@@ -748,71 +922,41 @@ Entrata in vigore
 1994 A
 2001 A
 1991
-
-10 settembre 1987
-9 ottobre
-1986
-1° giugno
+1998 S
+2003 A
+1986 A
+1990 A
+2001 A
+1998 A
+1980
+1987 A
+2004 A
+2002 A
+2001 A
+1992 A
+2006 S
+2003 A
+2004 A
+2005 A
+1990 A
+2003 A
+2004 A
+1981
+1985
+1985
+1985
+1988 A
 1988
-3 giugno
-1983
-3 giugno
-1983
-24 ottobre
-2003
-7 aprile
-2002
-16 maggio
-2003
-3 giugno
-1983
-3 giugno
-1983
-9 luglio
-2000
-19 maggio
-2005
-19 marzo
-2004
-3 giugno
-1983
-10 dicembre 1987
-8 settembre 2005
-8 luglio
-1987
-1° luglio
-2004
-21 marzo
-1986
-18 luglio
-1987
-9 gennaio
-1991
-3 giugno
-1983
-21 gennaio
-2005
-9 marzo
-2003
-16 giugno
-1989
-3 giugno
-1983
-7 ottobre
-1994
-30 luglio
-2005
-3 giugno
-1983
-26 febbraio
-2003
-19 aprile
-1986
-22 marzo
-1996
+1988
+1988
+2000 A
+2001 A
+
 3 giugno
 1983
 1° novembre 2003
+15 ottobre
+2005
 8 marzo
 1989
 21 settembre 2002
@@ -830,74 +974,68 @@ Entrata in vigore
 2001
 29 maggio
 1991
+17 novembre 1991
+24 ottobre
+2003
+16 aprile
+1986
+10 marzo
+1990
+11 dicembre 2001
+12 aprile
+1998
+3 giugno
+1983
+28 maggio
+1987
+5 agosto
+2004
+9 novembre 2002
+15 novembre 2001
+9 luglio
+1992
+3 giugno
+2006
+13 febbraio
+2003
+4 luglio
+2004
+1° settembre 2005
+8 aprile
+1990
+24 ottobre
+2003
+25 novembre 2004
+3 giugno
+1983
+12 dicembre 1985
+12 dicembre 1985
+12 dicembre 1985
+21 agosto
+1988
+5 gennaio
+1989
+5 gennaio
+1989
+5 gennaio
+1989
+8 ottobre
+2000
+14 dicembre 2001
+
+11
 
 0.351.4
 
-Presa d’ostaggi
-
 Stati partecipanti
+
+Assistenza giudiziaria
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
-Macedonia
-12 marzo
-Madagascar
-24 settembre
-Malawi*
-17 marzo
-Mali
-8 febbraio
-Malta
-11 dicembre
-Mauritania
-13 marzo
-Maurizio
-17 ottobre
-Messico*
-28 aprile
-Micronesia
-6 luglio
-Moldova*
-10 ottobre
-Monaco
-16 ottobre
-Mongolia
-9 giugno
-Mozambico*
-14 gennaio
-Myanmar*
-4 giugno
-Nauru
-2 agosto
-Nepal
-9 marzo
-Nicaragua
-24 settembre
-Niger
-26 ottobre
-Norvegia
-2 luglio
-Nuova Zelanda
-12 novembre
-Isole Cook
-12 novembre
-Niue
-12 novembre
-Oman
-22 luglio
-Paesi Bassi*
-6 dicembre
-Antille olandesi
-6 dicembre
-Aruba
-6 dicembre
-Pakistan
-8 settembre
-Palau
-14 novembre
 Panama
 19 agosto
 Papua Nuova Guinea
@@ -912,10 +1050,8 @@ Portogallo
 6 luglio
 Regno Unito
 22 dicembre
-Territori sotto la sovranità territoriale del Regno Unito
-22 dicembre
-Repubblica Ceca
-22 febbraio
+Territori sotto la sovranità territo22 dicembre
+riale del Regno Unito
 Romania
 17 maggio
 Ruanda
@@ -926,39 +1062,69 @@ Saint Kitts e Nevis
 17 gennaio
 Saint Vincent e Grenadine
 12 settembre
+São Tomé e Príncipe
+23 agosto
 Seicelle
 12 novembre
+Senegal
+10 marzo
+Serbia*
+12 marzo
+Sierra Leone
+26 settembre
+Slovacchia
+28 maggio
+Slovenia
+6 luglio
+Spagna
+26 marzo
+Sri Lanka
+8 settembre
+Stati Uniti
+7 dicembre
+Sudafrica
+23 settembre
+Sudan
+19 giugno
+Suriname
+5 novembre
+Svezia
+15 gennaio
+Svizzera*
+5 marzo
+Swaziland
+4 aprile
+Tagikistan
+6 maggio
+Tanzania
+22 gennaio
+Togo
+25 luglio
+Tonga
+9 dicembre
+Trinidad e Tobago
+1° aprile
+Tunisia*
+18 giugno
+15 agosto
+Turchia*
+Turkmenistan
+25 giugno
+Ucraina*
+19 giugno
+Uganda
+5 novembre
+Ungheria
+2 settembre
+Uruguay
+4 marzo
+Uzbekistan
+19 gennaio
+
+12
 
 Entrata in vigore
 
-1998 S
-2003 A
-1986 A
-1990 A
-2001 A
-1998 A
-1980
-1987 A
-2004 A
-2002 A
-2001 A
-1992 A
-2003 A
-2004 A
-2005 A
-1990 A
-2003 A
-2004 A
-1981
-1985
-1985
-1985
-1988 A
-1988
-1988
-1988
-2000 A
-2001 A
 1982
 2003 A
 2004 A
@@ -967,34 +1133,6 @@ Entrata in vigore
 1984
 1982
 
-17 novembre
-24 ottobre
-16 aprile
-10 marzo
-11 dicembre
-12 aprile
-3 giugno
-28 maggio
-5 agosto
-9 novembre
-15 novembre
-9 luglio
-13 febbraio
-4 luglio
-1° settembre
-8 aprile
-24 ottobre
-25 novembre
-3 giugno
-12 dicembre
-12 dicembre
-12 dicembre
-21 agosto
-5 gennaio
-5 gennaio
-5 gennaio
-8 ottobre
-14 dicembre
 3 giugno
 30 ottobre
 22 ottobre
@@ -1003,34 +1141,6 @@ Entrata in vigore
 5 agosto
 3 giugno
 
-1991
-2003
-1986
-1990
-2001
-1998
-1983
-1987
-2004
-2002
-2001
-1992
-2003
-2004
-2005
-1990
-2003
-2004
-1983
-1985
-1985
-1985
-1988
-1989
-1989
-1989
-2000
-2001
 1983
 2003
 2004
@@ -1040,106 +1150,13 @@ Entrata in vigore
 1983
 
 1982
-1993 S
 1990 A
 2002 A
 1987 A
 1991 A
 2000 A
+2006 A
 2003 A
-
-3 giugno
-1° gennaio
-16 giugno
-12 giugno
-11 luglio
-16 febbraio
-12 ottobre
-12 dicembre
-
-1983
-1993
-1990
-2002
-1987
-1991
-2000
-2003
-11
-
-0.351.4
-
-Assistenza giudiziaria
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-
-Senegal
-Serbia e Montenegro*
-Sierra Leone
-Slovacchia
-Slovenia
-Spagna
-Sri Lanka
-Stati Uniti
-Sudafrica
-Sudan
-Suriname
-Svezia
-Svizzera*
-Swaziland
-Tagikistan
-Tanzania
-Togo
-Tonga
-Trinidad e Tobago
-Tunisia*
-Turchia*
-Turkmenistan
-Ucraina*
-Uganda
-Ungheria
-Uruguay
-Uzbekistan
-Venezuela*
-
-10 marzo
-12 marzo
-26 settembre
-28 maggio
-6 luglio
-26 marzo
-8 settembre
-7 dicembre
-23 settembre
-19 giugno
-5 novembre
-15 gennaio
-5 marzo
-4 aprile
-6 maggio
-22 gennaio
-25 luglio
-9 dicembre
-1° aprile
-18 giugno
-15 agosto
-25 giugno
-19 giugno
-5 novembre
-2 settembre
-4 marzo
-19 gennaio
-13 dicembre
-
-*
-
-Entrata in vigore
-
 1987
 2001 S
 2003 A
@@ -1167,8 +1184,15 @@ Entrata in vigore
 1987 A
 2003 A
 1998 A
-1988 A
 
+3 giugno
+16 giugno
+12 giugno
+11 luglio
+16 febbraio
+12 ottobre
+22 settembre
+12 dicembre
 9 aprile
 27 aprile
 26 ottobre
@@ -1196,8 +1220,15 @@ Entrata in vigore
 2 ottobre
 3 aprile
 18 febbraio
-12 gennaio
 
+1983
+1990
+2002
+1987
+1991
+2000
+2006
+2003
 1987
 1992
 2003
@@ -1225,31 +1256,63 @@ Entrata in vigore
 1987
 2003
 1998
-1989
-
-Riserve e dichiarazioni.
-Le riserve e le dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate
-nella RU. I testi francesi e inglesi si possono consultare sul Sito Internet
-dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-a Dal 3 giu. 1983 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997 Hong Kong è diventata
-una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
-dichiarazione cinese del 10 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal
-1° lug. 1997.
-b Dal 28 giu. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999 Macao è diventata una Regione
-amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 3 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.
-
-12
-
-Presa d’ostaggi
 
 0.351.4
 
+Presa d’ostaggi
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Venezuela*
+Yemen
+
+13 dicembre
+14 luglio
+
+*
+
+a
+
+b
+
+Entrata in vigore
+
+1988 A
+2000 A
+
+12 gennaio
+13 agosto
+
+1989
+2000
+
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate
+nella RU. I testi francesi e inglesi si possono consultare sul sito Internet
+dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ od ottenere presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
+3003 Berna.
+Dal 3 giu. 1983 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una
+dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997 Hong Kong è
+diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
+In virtù della dichiarazione cinese del 10 giu. 1997, la Conv. è applicabile anche alla RAS
+Hong Kong dal 1° lug. 1997.
+Dal 28 giu. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999 Macao è diventata una
+Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
+dichiarazione cinese del 3 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal 20
+dic. 1999.
+
 Dichiarazione
-Svizzera9
+Svizzera10
 Il Consiglio federale svizzero interpreta l’articolo 4 della Convenzione nel senso che
 la Svizzera si impegna ad adempiere gli obblighi ivi contenuti alle condizioni previste dalla sua legislazione interna.
 
-9
+10
 
 Art. 1 cpv. 1 del DF del 29 nov. 1984 (RU 1985 428).
 
