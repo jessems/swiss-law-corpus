@@ -4,8 +4,8 @@ sr: "0.443.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/794_794_794"
 title: "Convention européenne du 2 octobre 1992 sur la coproduction cinématographique (avec annexes)"
 lang: "fr"
-version: "2004-08-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/794_794_794/20040811/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-794_794_794-20040811-fr-pdf-a.pdf"
+version: "2007-03-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/794_794_794/20070314/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-794_794_794-20070314-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Conclue à Strasbourg le 2 octobre 1992
 Signée1 par la Suisse le 5 novembre 1992
 Entrée en vigueur pour la Suisse le 1er avril 1994
 
-(Etat le 1er mars 2005)
+(Etat le 14 mars 2007)
 
 Préambule
 Les Etats membres du Conseil de l’Europe et les autres Etats parties à la Convention
@@ -599,19 +599,23 @@ et de tournage».
 
 Arts. Culture
 
-Champ d’application de la convention le 11 août 2004
+Champ d’application le 14 mars 20074
 Etats parties
 
 Ratification
 Adhésion (A)
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de ratification
+(Si)
 
 Allemagne
+Arménie
 Autriche
 Azerbaïdjan
+Belgique*
 Bulgarie
 Chypre
+Croatie
 Danemark
 Espagne
 Estonie
@@ -620,7 +624,7 @@ France*
 Géorgie
 Grèce
 Hongrie
-Irlande
+Irlande*
 Islande
 Italie
 Lettonie
@@ -628,6 +632,7 @@ Lituanie*
 Luxembourg
 Macédoine
 Malte
+Monténégro
 Pays-Bas*
 Pologne*
 Portugal*
@@ -635,17 +640,19 @@ République tchèque
 Roumanie
 Royaume-Uni
 Russie
-Serbie-et-Monténégro
+Serbie
 Slovaquie
 Slovénie
 Suède
-Suisse
 
 24 mars
+17 décembre
 2 septembre
 28 mars
+25 août
 27 avril
 29 novembre
+6 août
 2 octobre
 7 octobre
 29 mai
@@ -662,6 +669,7 @@ Suisse
 21 juin
 3 juin
 17 septembre
+6 juin
 24 mars
 30 décembre
 13 décembre
@@ -673,19 +681,21 @@ Suisse
 23 janvier
 28 novembre
 10 juin
-5 novembre
 
-*
+4
 
 12
 
 Entrée en vigueur
 
 1995
+2004
 1994
 2000 A
 2004
+2004
 2000
+2004
 1992 Si
 1996
 1997
@@ -701,7 +711,8 @@ Entrée en vigueur
 1999
 1996
 2003
-2001 Si
+2001
+2006 S
 1995
 2002
 1996
@@ -713,80 +724,116 @@ Entrée en vigueur
 1995
 2003
 1993 Si
-1992 Si
 
 1er juillet
+1995
+1er avril
+2005
+1995
 1er janvier
 1er juillet
+2000
+1er décembre 2004
+2004
 1er août
 1er mars
+2001
+1er décembre 2004
+1994
 1er avril
 1er février
-1er septembre
-1er septembre
+1997
+1er septembre 1997
+1er septembre 1995
 1er mars
+2002
 1er février
-1er octobre
+2003
+1er octobre 2002
 1er février
+1997
 1er août
-1er septembre
+2000
+1er septembre 1997
 1er juin
+1997
 1er avril
-1er octobre
-1er octobre
-1er octobre
+1994
+1er octobre 1999
+1er octobre 1996
+1er octobre 2003
 1er janvier
+2002
+6 juin
+2006
 1er juillet
+1995
 1er avril
+2003
 1er avril
+1997
 1er juin
+1997
 1er juillet
+2002
 1er avril
+1994
 1er juillet
-1er octobre
+1994
+1er octobre 2004
+1995
 1er mai
 1er mars
+2004
 1er avril
-1er avril
+1994
 
-1995
-1995
-2000
-2004
-2001
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+
+0.443.2
+
+Coproduction cinématographique
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Signature sans
+réserve de ratification
+(Si)
+
+Suisse
+Turquie
+
+5 novembre
+9 mars
+
+*
+
+Entrée en vigueur
+
+1992 Si
+2005
+
+1er avril
+1er juillet
+
 1994
-1997
-1997
-1995
-2002
-2003
-2002
-1997
-2000
-1997
-1997
-1994
-1999
-1996
-2003
-2002
-1995
-2003
-1997
-1997
-2002
-1994
-1994
-2004
-1995
-2004
-1994
-1994
+2005
 
 Réserves et déclarations (les * du champ d’application ci-dessus ne comprennent pas les
 déclarations de tous les Etats parties concernant les autorités compétentes, selon art. 5,
 par. 5).
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
+http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+
+13
+
+0.443.2
+
+14
+
+Arts. Culture
