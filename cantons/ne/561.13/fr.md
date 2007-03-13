@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "561.13"
 title: "Arrêté concernant les dispositifs d'alarme contre les agressions, l'effraction et le vol"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/59219/fr"
+version: "2007-03-14"
+source: "https://www.lexfind.ch/tolv/59221/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11209"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les dispositifs d'alarme
 contre les agressions, l'effraction et le vol
 
 Etat au
-24 mai 2006
+14 mars 2007
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la police cantonale, du 23 mars 19881);
@@ -74,9 +74,9 @@ installations fixes placées à l'extérieur des bâtiments.
 
 FO 2004 No 21
 1)
-RSN 561.1
+RLN XII 373; actuellement L du 20 février 2007 (RSN 561.1)
 2)
-RSN 563.1
+RLN XIV 119
 
 1
 
@@ -136,15 +136,19 @@ dispositifs reliés à leur centre ainsi que tous renseignements et documents
 utiles, notamment en vue d'établir un plan d'intervention.
 Autorisation
 
-Art. 9 1Toutes les installations d'alarme acoustiques et optiques extérieures,
+Art. 93) 1Toutes les installations d'alarme acoustiques et optiques extérieures,
 celles reliées à une centrale de police ainsi que leurs modifications, doivent
 faire l'objet d'une autorisation. La demande est adressée par le requérant à
 l'autorité compétente, soit:
 a) au commandant de la police cantonale pour tout le canton, sous réserve de
 la lettre b ci-après;
-b) à la direction de la police locale pour les villes de Neuchâtel, de La Chauxde-Fonds et du Locle.
+b) à la direction de la police locale pour les villes de Neuchâtel et du Locle.
+
+3)
 
 2
+
+Teneur selon A du 14 mars 2007 (FO 2007 N° 21)
 
 561.13
 2
@@ -176,8 +180,8 @@ contrat d'entretien.
 
 Responsabilité
 
-Art. 13 1Les dispositifs d'alarme n'engagent pas la responsabilité de l'Etat ou
-des trois villes quant à la sauvegarde des personnes et des biens qu'ils
+Art. 134) 1Les dispositifs d'alarme n'engagent pas la responsabilité de l'Etat
+ou des deux villes quant à la sauvegarde des personnes et des biens qu'ils
 protègent.
 2
 
@@ -185,7 +189,7 @@ En cas d'alarme, la police intervient dans la mesure de ses possibilités.
 
 Directives
 
-Art. 143) Le Département de la justice, de la sécurité et des finances, sur
+Art. 145) Le Département de la justice, de la sécurité et des finances, sur
 proposition du commandant de la police cantonale, et les directions de police
 locale indiquées à l'article 9 peuvent émettre des directives concernant les
 mesures à prendre dans le cadre du présent arrêté.
@@ -219,8 +223,10 @@ c) 400 francs à partir de la troisième fois.
 L'émolument est perçu auprès du bénéficiaire dont l'installation est
 directement reliée à une centrale de police, ou auprès du centre collecteur
 d'alarme qui a demandé l'intervention de la police.
-3)
+4)
+5)
 
+Teneur selon A du 14 mars 2007 (FO 2007 N° 21)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 3
@@ -243,12 +249,12 @@ compétente au sens de l'article 9, alinéa 1, du présent arrêté.
 Recours:
 1. Procédure
 
-Art. 184) 1Les décisions prises en application du présent arrêté peuvent faire
+Art. 186) 1Les décisions prises en application du présent arrêté peuvent faire
 l'objet d'un recours:
 a) auprès du Département de la justice, de la sécurité et des finances, s'il
 s'agit d'une décision du commandant de la police cantonale;
 b) auprès du Conseil communal, s'il s'agit d'une décision de la direction de la
-police locale d'une des trois villes énumérées à l'article 9, alinéa 1.
+police locale d'une des deux villes énumérées à l'article 9, alinéa 1.
 2
 
 Les décisions du Département de la justice, de la sécurité et des finances et
@@ -257,18 +263,17 @@ administratif.
 3
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19795), est applicable.
+19797), est applicable.
 2. Emolument
 
 Art. 19 Toute décision peut être soumise à émolument, conformément à
-l'arrêté concernant le tarif des frais de procédure, du 10 août 19836).
+l'arrêté concernant le tarif des frais de procédure, du 10 août 19838).
 
 Exécution
 
-Art. 207) Le Département de la justice, de la sécurité et des finances est
-chargé de l'application du présent arrêté, sous réserve des villes de Neuchâtel,
-de La Chaux-de-Fonds et du Locle où la compétence appartient à la direction
-de la police locale.
+Art. 209) Le Département de la justice, de la sécurité et des finances est
+chargé de l'application du présent arrêté, sous réserve des villes de Neuchâtel
+et du Locle où la compétence appartient à la direction de la police locale.
 
 Disposition
 transitoire
@@ -281,7 +286,7 @@ vigueur du présent arrêté.
 Abrogation
 
 Art. 22 L'arrêté concernant les dispositifs d'alarme contre les agressions,
-l'effraction et le vol, du 1er octobre 19908), est abrogé.
+l'effraction et le vol, du 1er octobre 199010), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -297,16 +302,16 @@ Le présent arrêté entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-4)
-5)
 6)
-7)
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 14 mars 2007 (FO 2007 N° 21)
+RSN 152.130
 8)
+RSN 164.11
+9)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 14 mars 2007 (FO 2007 N° 21)
+10)
+RLN XV 165
+7)
 
 4
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-RSN 152.130
-RSN 164.11
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-RLN XV 165
