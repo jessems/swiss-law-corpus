@@ -4,8 +4,8 @@ sr: "0.107.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/824"
 title: "Protocollo facoltativo del 25 maggio 2000 alla Convenzione sui diritti del fanciullo concernente la vendita di fanciulli, la prostituzione infantile e la pedopornografia"
 lang: "it"
-version: "2006-10-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20061019/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20061019-it-pdf-a.pdf"
+version: "2007-03-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20070314/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20070314-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,11 +18,11 @@ alla Convenzione sui diritti del fanciullo
 concernente la vendita di fanciulli, la prostituzione
 infantile e la pedopornografia
 Concluso a New York il 25 maggio 2000
-Approvato dall'Assemblea federale il 24 marzo 20062
+Approvato dall’Assemblea federale il 24 marzo 20062
 Ratificato con strumenti depositati dalla Svizzera il 19 settembre 2006
 Entrato in vigore per la Svizzera il 19 ottobre 2006
 
-(Stato 19 dicembre 2006)
+(Stato 14 marzo 2007)
 
 Gli Stati parti al presente Protocollo,
 considerato che per proseguire nella realizzazione degli obiettivi della Convenzione
@@ -280,7 +280,7 @@ diritto interno;
 
 d)
 
-forniscono un'assistenza adeguata ai fanciulli vittime in tutte le fasi del procedimento giudiziario;
+forniscono un’assistenza adeguata ai fanciulli vittime in tutte le fasi del procedimento giudiziario;
 
 e)
 
@@ -427,30 +427,33 @@ Stati che l’hanno firmata.
 
 Diritto dell'uomo e libertà fondamentali
 
-Campo d’applicazione il 22 settembre 2006
+Campo d’applicazione il 14 marzo 20078
 Stati parte
 
 Ratifica
 Adesione (A)
 
 Afghanistan
+Algeria
 Andorra
 Angola
 Antigua e Barbuda
 Argentina*
 Armenia
+Australia
 Austria**
 Azerbaigian
 Bahrein
 Bangladesh
+Bielarus
 Belgioa*
 Belize
 Benin
-Bielorussia
 Bolivia
 Bosnia ed Erzegovina
 Botswana
 Brasile
+Brunei
 Bulgaria
 Burkina Faso
 Cambogia
@@ -462,39 +465,32 @@ Cinab
 Macao
 Cipro**
 Colombia*
+Comore
 Congo (Kinshasa)
 Corea (Sud)*
 Costa Rica
-Croazia
-Cuba
-Danimarcac*
-Dominica
-Ecuador
-Egitto
-El Salvador*
-Eritrea
-Estonia
-Filippine
-Francia**
 
 19 settembre
+27 dicembre
 30 aprile
 24 marzo
 30 aprile
 25 settembre
 30 giugno
+8 gennaio
 6 maggio
 3 luglio
 21 settembre
 6 settembre
+23 gennaio
 17 marzo
 1° dicembre
 31 gennaio
-23 gennaio
 3 giugno
 4 settembre
 24 settembre
 27 gennaio
+21 novembre
 12 febbraio
 31 marzo
 30 maggio
@@ -506,43 +502,38 @@ Francia**
 3 dicembre
 6 aprile
 11 novembre
+23 febbraio
 11 novembre
 24 settembre
 9 aprile
-13 maggio
-25 settembre
-24 luglio
-20 settembre
-30 gennaio
-12 luglio
-17 maggio
-16 febbraio
-3 agosto
-28 maggio
-5 febbraio
+
+8
 
 10
 
 Entrata in vigore
 
 2002 A
+2006 A
 2001
 2005 A
 2002
 2003
 2005
+2007
 2004
 2002
 2004 A
 2000
+2002 A
 2006
 2003
 2005
-2002 A
 2003
 2002
 2003 A
 2004
+2006 A
 2002
 2006
 2002
@@ -554,39 +545,32 @@ Entrata in vigore
 2002
 2006
 2003
+2007 A
 2001 A
 2004
 2002
-2002
-2001
-2003
-2002 A
-2004
-2002 A
-2004
-2005 A
-2004
-2002
-2003
 
 19 ottobre
+27 gennaio
 18 gennaio
 24 aprile
 30 maggio
 25 ottobre
 30 luglio
+8 febbraio
 6 giugno
 3 agosto
 21 ottobre
 18 gennaio
+23 febbraio
 17 aprile
 1° gennaio
 28 febbraio
-23 febbraio
 3 luglio
 4 ottobre
 24 ottobre
 27 febbraio
+21 dicembre
 12 marzo
 30 aprile
 30 giugno
@@ -598,39 +582,35 @@ Entrata in vigore
 3 gennaio
 6 maggio
 11 dicembre
+23 marzo
 18 gennaio
 24 ottobre
 9 maggio
-13 giugno
-18 gennaio
-24 agosto
-20 ottobre
-29 febbraio
-12 agosto
-17 giugno
-16 marzo
-3 settembre
-28 giugno
-5 marzo
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul Sito Internet del
+DFAE (http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 2002
+2007
 2002
 2005
 2002
 2003
 2005
+2007
 2004
 2002
 2004
+2002
 2002
 2006
 2004
 2005
-2002
 2003
 2002
 2003
 2004
+2006
 2002
 2006
 2002
@@ -642,20 +622,10 @@ Entrata in vigore
 2003
 2006
 2003
+2007
 2002
 2004
 2002
-2002
-2002
-2003
-2002
-2004
-2002
-2004
-2005
-2004
-2002
-2003
 
 0.107.2
 
@@ -667,8 +637,21 @@ Stati parte
 Ratifica
 Adesione (A)
 
+Croazia
+Cuba
+Danimarcac*
+Dominica
+Dominicana, Repubblica
+Ecuador
+Egitto
+El Salvador*
+Eritrea
+Estonia
+Filippine
+Francia**
 Georgia
 Giappone
+Giordania
 Guatemala
 Guinea equatoriale
 Honduras
@@ -691,29 +674,25 @@ Mali
 Marocco
 Messico
 Mongolia
+Montenegro
 Mozambico
 Namibia
-Nepal
-Nicaragua
-Niger
-Norvegia**
-Oman*
-Paesi Bassid
-Panama
-Paraguay
-Perù
-Polonia
-Portogallo
-Qatar*
-Romania
-Ruanda
-Saint Vincent e Grenadine
-Santa Sede
-Senegal
-Serbia
 
+13 maggio
+25 settembre
+24 luglio
+20 settembre
+6 dicembre
+30 gennaio
+12 luglio
+17 maggio
+16 febbraio
+3 agosto
+28 maggio
+5 febbraio
 28 giugno
 24 gennaio
+4 dicembre
 9 maggio
 7 febbraio
 8 maggio
@@ -736,31 +715,27 @@ Serbia
 2 ottobre
 15 marzo
 27 giugno
+23 ottobre
 6 marzo
 16 aprile
-20 gennaio
-2 dicembre
-26 ottobre
-2 ottobre
-17 settembre
-23 agosto
-9 febbraio
-18 agosto
-8 maggio
-4 febbraio
-16 maggio
-14 dicembre
-18 ottobre
-14 marzo
-15 settembre
-24 ottobre
-5 novembre
-10 ottobre
 
 Entrata in vigore
 
+2002
+2001
+2003
+2002 A
+2006 A
+2004
+2002 A
+2004
+2005 A
+2004
+2002
+2003
 2005 A
 2005
+2006
 2002
 2003 A
 2002 A
@@ -783,29 +758,25 @@ Entrata in vigore
 2001
 2002
 2003
+2006 S
 2003 A
 2002
-2006
-2004 A
-2004
-2001
-2004 A
-2005
-2001
-2003
-2002
-2005
-2003
-2001 A
-2001
-2002 A
-2005 A
-2001
-2003
-2002
 
+13 giugno
+18 gennaio
+24 agosto
+20 ottobre
+6 gennaio
+29 febbraio
+12 agosto
+17 giugno
+16 marzo
+3 settembre
+28 giugno
+5 marzo
 28 luglio
 24 febbraio
+4 gennaio
 9 giugno
 7 marzo
 8 giugno
@@ -825,32 +796,28 @@ Entrata in vigore
 22 ottobre
 10 giugno
 16 giugno
-18 febbraio
+18 gennaio
 15 aprile
 27 luglio
+3 giugno
 6 aprile
 16 maggio
-20 febbraio
-2 gennaio
-26 novembre
-18 gennaio
-17 ottobre
-23 settembre
-18 gennaio
-18 settembre
-8 giugno
-4 marzo
-16 giugno
-18 gennaio
-18 gennaio
-14 aprile
-15 ottobre
-18 gennaio
-5 dicembre
-10 novembre
 
+2002
+2002
+2003
+2002
+2007
+2004
+2002
+2004
+2005
+2004
+2002
+2003
 2005
 2005
+2007
 2002
 2003
 2002
@@ -873,26 +840,10 @@ Entrata in vigore
 2002
 2002
 2003
-2003
-2002
 2006
-2005
-2004
-2002
-2004
-2005
-2002
 2003
 2002
-2005
-2003
-2002
-2002
-2002
-2005
-2002
-2003
-2002
+
 11
 
 0.107.2
@@ -904,6 +855,25 @@ Stati parte
 Ratifica
 Adesione (A)
 
+Nepal
+Nicaragua
+Niger
+Norvegia**
+Oman*
+Paesi Bassid
+Aruba
+Panama
+Paraguay
+Perù
+Polonia
+Portogallo
+Qatar*
+Romania
+Ruanda
+Saint Vincent e Grenadine
+Santa Sede
+Senegal
+Serbia
 Sierra Leone
 Siria*
 Slovacchia
@@ -913,6 +883,7 @@ Sri Lanka
 Stati Uniti*
 Sudafrica
 Sudan
+Svezia* **
 Svizzera
 Tagikistan
 Tanzania
@@ -925,10 +896,26 @@ Turkmenistan
 Ucraina
 Uganda
 Uruguay
-Venezuela
-Vietnam*
-Yemen
 
+20 gennaio
+2 dicembre
+26 ottobre
+2 ottobre
+17 settembre
+23 agosto
+17 ottobre
+9 febbraio
+18 agosto
+8 maggio
+4 febbraio
+16 maggio
+14 dicembre
+18 ottobre
+14 marzo
+15 settembre
+24 ottobre
+5 novembre
+10 ottobre
 17 settembre
 15 maggio
 25 giugno
@@ -938,6 +925,7 @@ Yemen
 23 dicembre
 30 giugno
 2 novembre
+19 gennaio
 19 settembre
 5 agosto
 24 aprile
@@ -950,22 +938,30 @@ Yemen
 3 luglio
 30 novembre
 3 luglio
-8 maggio
-20 dicembre
-15 dicembre
-
-*
-**
-
-a
-b
-c
-d
 
 12
 
 Entrata in vigore
 
+2006
+2004 A
+2004
+2001
+2004 A
+2005
+2006
+2001
+2003
+2002
+2005
+2003
+2001 A
+2001
+2002 A
+2005 A
+2001
+2003
+2002
 2001
 2003 A
 2004
@@ -975,6 +971,7 @@ Entrata in vigore
 2002
 2003 A
 2004 A
+2007
 2006
 2002 A
 2003 A
@@ -987,10 +984,26 @@ Entrata in vigore
 2003
 2001 A
 2003
-2002
-2001
-2004 A
 
+20 febbraio
+2 gennaio
+26 novembre
+18 gennaio
+17 ottobre
+23 settembre
+17 ottobre
+18 gennaio
+18 settembre
+8 giugno
+4 marzo
+16 giugno
+18 gennaio
+18 gennaio
+14 aprile
+15 ottobre
+18 gennaio
+5 dicembre
+10 novembre
 18 gennaio
 15 giugno
 25 luglio
@@ -1000,6 +1013,7 @@ Entrata in vigore
 23 gennaio
 30 luglio
 2 dicembre
+19 febbraio
 19 ottobre
 5 settembre
 24 maggio
@@ -1012,10 +1026,26 @@ Entrata in vigore
 3 agosto
 18 gennaio
 3 agosto
-8 giugno
-18 gennaio
-15 gennaio
 
+2006
+2005
+2004
+2002
+2004
+2005
+2006
+2002
+2003
+2002
+2005
+2003
+2002
+2002
+2002
+2005
+2002
+2003
+2002
 2002
 2003
 2004
@@ -1025,6 +1055,7 @@ Entrata in vigore
 2003
 2003
 2004
+2007
 2006
 2002
 2003
@@ -1037,17 +1068,62 @@ Entrata in vigore
 2003
 2002
 2003
+
+0.107.2
+
+Diritti del fanciullo. Vendita di fanciulli, prostituzione infantile
+e pedopornografia – Prot. fac.
+
+Stati parte
+
+Ratifica
+Adesione (A)
+
+Venezuela
+Vietnam*
+Yemen
+
+8 maggio
+20 dicembre
+15 dicembre
+
+*
+**
+
+a
+b
+c
+d
+
+Entrata in vigore
+
+2002
+2001
+2004 A
+
+8 giugno
+18 gennaio
+15 gennaio
+
 2002
 2002
 2005
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, dichiarazioni e le obiezioni non sono pubblicate nella RU. I testi francesi e
-inglesi si possono consultare sul sito Internet della Organizzazione della Nazioni Unite:
-http://untreaty.un.org/ od ottenere alla Direzione del diritto internazionale pubblico
-(DDIP), Sezione trattati internazionali, 3003 Berna
+Le riserve, dichiarazioni e le obiezioni, non sono pubblicate nella RU. I testi francesi e
+inglesi si possono consultare sul sito Internet dell’Organizzazione della Nazioni Unite:
+http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione trattati internazionali, 3003 Berna.
 Per il Regno del Belgio.
 Il Prot. non si applica alla Regione amministrativa speciale (RAS) di Hong Kong.
 Il Prot. non si applica alle Isole Faroer alla Groenlandia.
 Per il Regno in Europa.
+
+13
+
+0.107.2
+
+14
+
+Diritto dell'uomo e libertà fondamentali

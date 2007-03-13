@@ -4,8 +4,8 @@ sr: "0.107.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/824"
 title: "Protocole facultatif du 25 mai 2000 à la Convention relative aux droits de l'enfant, concernant la vente d'enfants, la prostitution des enfants et la pornographie mettant en scène des enfants"
 lang: "fr"
-version: "2006-10-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20061019/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20061019-fr-pdf-a.pdf"
+version: "2007-03-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20070314/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20070314-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 24 mars 20061
 Instrument de ratification déposé par la Suisse le 19 septembre 2006
 Entré en vigueur pour la Suisse le 19 octobre 2006
 
-(Etat le 19 décembre 2006)
+(Etat le 14 mars 2007)
 
 Les Etats Parties au présent Protocole,
 considérant que, pour aller de l’avant dans la réalisation des buts de la Convention
@@ -52,7 +52,7 @@ impliquant des enfants sur l’Internet, tenue à Vienne en 1999, a notamment de
 
 RO 2006 5441; FF 2005 2639
 1
-Art. 1 al. 1 de l'AF du 24 mars 2006 (RO 2006 5437)
+Art. 1 al. 1 de l’AF du 24 mars 2006 (RO 2006 5437)
 2
 RS 0.107
 
@@ -441,7 +441,7 @@ tous les Etats qui l’ont signée.
 
 Droits de l'homme et libertés fondamentales
 
-Champ d’application le 22 septembre 2006
+Champ d’application le 14 mars 20077
 Etats parties
 
 Ratification
@@ -449,11 +449,13 @@ Adhésion (A)
 
 Afghanistan
 Afrique du Sud
+Algérie
 Andorre
 Angola
 Antigua-et-Barbuda
 Argentine*
 Arménie
+Australie
 Autriche**
 Azerbaïdjan
 Bahreïn
@@ -466,6 +468,7 @@ Bolivie
 Bosnie et Herzégovine
 Botswana
 Brésil
+Brunéi
 Bulgarie
 Burkina Faso
 Cambodge
@@ -476,6 +479,7 @@ Chineb
 Macao
 Chypre**
 Colombie*
+Comores
 Congo (Kinshasa)
 Corée (Sud)*
 Costa Rica
@@ -483,21 +487,16 @@ Croatie
 Cuba
 Danemark* c
 Dominique
-Egypte
-El Salvador*
-Equateur
-Erythrée
-Espagne**
-Estonie
-Etats-Unis*
 
 19 septembre
 30 juin
+27 décembre
 30 avril
 24 mars
 30 avril
 25 septembre
 30 juin
+8 janvier
 6 mai
 3 juillet
 21 septembre
@@ -510,6 +509,7 @@ Etats-Unis*
 4 septembre
 24 septembre
 27 janvier
+21 novembre
 12 février
 31 mars
 30 mai
@@ -520,6 +520,7 @@ Etats-Unis*
 3 décembre
 6 avril
 11 novembre
+23 février
 11 novembre
 24 septembre
 9 avril
@@ -527,13 +528,8 @@ Etats-Unis*
 25 septembre
 24 juillet
 20 septembre
-12 juillet
-17 mai
-30 janvier
-16 février
-18 décembre
-3 août
-23 décembre
+
+7
 
 10
 
@@ -541,11 +537,13 @@ Entrée en vigueur
 
 2002 A
 2003 A
+2006 A
 2001
 2005 A
 2002
 2003
 2005
+2007
 2004
 2002
 2004 A
@@ -558,6 +556,7 @@ Entrée en vigueur
 2002
 2003 A
 2004
+2006 A
 2002
 2006
 2002
@@ -568,6 +567,7 @@ Entrée en vigueur
 2002
 2006
 2003
+2007 A
 2001 A
 2004
 2002
@@ -575,21 +575,16 @@ Entrée en vigueur
 2001
 2003
 2002 A
-2002 A
-2004
-2004
-2005 A
-2001
-2004
-2002
 
 19 octobre
 30 juillet
+27 janvier
 18 janvier
 24 avril
 30 mai
 25 octobre
 30 juillet
+8 février
 6 juin
 3 août
 21 octobre
@@ -602,6 +597,7 @@ Entrée en vigueur
 4 octobre
 24 octobre
 27 février
+21 décembre
 12 mars
 30 avril
 30 juin
@@ -612,6 +608,7 @@ Entrée en vigueur
 3 janvier
 6 mai
 11 décembre
+23 mars
 18 janvier
 24 octobre
 9 mai
@@ -619,21 +616,16 @@ Entrée en vigueur
 18 janvier
 24 août
 20 octobre
-12 août
-17 juin
-29 février
-16 mars
-18 janvier
-3 septembre
-23 janvier
 
 2002
 2003
+2007
 2002
 2005
 2002
 2003
 2005
+2007
 2004
 2002
 2004
@@ -646,6 +638,7 @@ Entrée en vigueur
 2002
 2003
 2004
+2006
 2002
 2006
 2002
@@ -656,6 +649,7 @@ Entrée en vigueur
 2003
 2006
 2003
+2007
 2002
 2004
 2002
@@ -663,13 +657,9 @@ Entrée en vigueur
 2002
 2003
 2002
-2002
-2004
-2004
-2005
-2002
-2004
-2003
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 0.107.2
 
@@ -681,6 +671,13 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Egypte
+El Salvador*
+Equateur
+Erythrée
+Espagne**
+Estonie
+Etats-Unis*
 France**
 Géorgie
 Guatemala
@@ -690,6 +687,7 @@ Inde
 Islande
 Italie
 Japon
+Jordanie
 Kazakhstan
 Kirghizistan
 Koweït*
@@ -706,6 +704,7 @@ Mali
 Maroc
 Mexique
 Mongolie
+Monténégro
 Mozambique
 Namibie
 Népal
@@ -716,16 +715,14 @@ Oman*
 Ouganda
 Panama
 Paraguay
-Pays-Basd
-Pérou
-Philippines
-Pologne
-Portugal
-Qatar*
-Roumanie
-Rwanda
-Saint-Siège
 
+12 juillet
+17 mai
+30 janvier
+16 février
+18 décembre
+3 août
+23 décembre
 5 février
 28 juin
 9 mai
@@ -735,6 +732,7 @@ Saint-Siège
 9 juillet
 9 mai
 24 janvier
+4 décembre
 24 août
 12 février
 26 août
@@ -751,6 +749,7 @@ Saint-Siège
 2 octobre
 15 mars
 27 juin
+23 octobre
 6 mars
 16 avril
 20 janvier
@@ -761,18 +760,16 @@ Saint-Siège
 30 novembre
 9 février
 18 août
-23 août
-8 mai
-28 mai
-4 février
-16 mai
-14 décembre
-18 octobre
-14 mars
-24 octobre
 
 Entrée en vigueur
 
+2002 A
+2004
+2004
+2005 A
+2001
+2004
+2002
 2003
 2005 A
 2002
@@ -782,6 +779,7 @@ Entrée en vigueur
 2001
 2002
 2005
+2006
 2001
 2003 A
 2004 A
@@ -798,6 +796,7 @@ Entrée en vigueur
 2001
 2002
 2003
+2006 S
 2003 A
 2002
 2006
@@ -808,16 +807,14 @@ Entrée en vigueur
 2001 A
 2001
 2003
-2005
-2002
-2002
-2005
-2003
-2001 A
-2001
-2002 A
-2001
 
+12 août
+17 juin
+29 février
+16 mars
+18 janvier
+3 septembre
+23 janvier
 5 mars
 28 juillet
 9 juin
@@ -827,6 +824,7 @@ Entrée en vigueur
 18 janvier
 9 juin
 24 février
+4 janvier
 18 janvier
 12 mars
 26 septembre
@@ -840,9 +838,10 @@ Entrée en vigueur
 22 octobre
 10 juin
 16 juin
-18 février
+18 janvier
 15 avril
 27 juillet
+3 juin
 6 avril
 16 mai
 20 février
@@ -853,16 +852,14 @@ Entrée en vigueur
 18 janvier
 18 janvier
 18 septembre
-23 septembre
-8 juin
-28 juin
-4 mars
-16 juin
-18 janvier
-18 janvier
-14 avril
-18 janvier
 
+2002
+2004
+2004
+2005
+2002
+2004
+2003
 2003
 2005
 2002
@@ -872,6 +869,7 @@ Entrée en vigueur
 2002
 2002
 2005
+2007
 2002
 2003
 2004
@@ -888,6 +886,7 @@ Entrée en vigueur
 2002
 2002
 2003
+2006
 2003
 2002
 2006
@@ -898,15 +897,6 @@ Entrée en vigueur
 2002
 2002
 2003
-2005
-2002
-2002
-2005
-2003
-2002
-2002
-2002
-2002
 11
 
 0.107.2
@@ -918,6 +908,17 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Pays-Bas
+Aruba
+Pérou
+Philippines
+Pologne
+Portugal
+Qatar*
+République dominicaine
+Roumanie
+Rwanda
+Saint-Siège
 Saint-Vincent-et-les Grenadines
 Sénégal
 Serbie
@@ -926,6 +927,7 @@ Slovaquie
 Slovénie
 Soudan
 Sri Lanka
+Suède* **
 Suisse
 Syrie*
 Tadjikistan
@@ -940,9 +942,18 @@ Turquie*
 Ukraine
 Uruguay
 Venezuela
-Vietnam*
-Yémen
 
+23 août
+17 octobre
+8 mai
+28 mai
+4 février
+16 mai
+14 décembre
+6 décembre
+18 octobre
+14 mars
+24 octobre
 15 septembre
 5 novembre
 10 octobre
@@ -951,6 +962,7 @@ Yémen
 23 septembre
 2 novembre
 22 septembre
+19 janvier
 19 septembre
 15 mai
 5 août
@@ -965,21 +977,22 @@ Yémen
 3 juillet
 3 juillet
 8 mai
-20 décembre
-15 décembre
-
-*
-**
-
-a
-b
-c
-d
 
 12
 
 Entrée en vigueur
 
+2005
+2006
+2002
+2002
+2005
+2003
+2001 A
+2006 A
+2001
+2002 A
+2001
 2005 A
 2003
 2002
@@ -988,6 +1001,7 @@ Entrée en vigueur
 2004
 2004 A
 2006
+2007
 2006
 2003 A
 2002 A
@@ -1002,9 +1016,18 @@ Entrée en vigueur
 2003
 2003
 2002
-2001
-2004 A
 
+23 septembre
+17 octobre
+8 juin
+28 juin
+4 mars
+16 juin
+18 janvier
+6 janvier
+18 janvier
+14 avril
+18 janvier
 15 octobre
 5 décembre
 10 novembre
@@ -1013,6 +1036,7 @@ Entrée en vigueur
 23 octobre
 2 décembre
 22 octobre
+19 février
 19 octobre
 15 juin
 5 septembre
@@ -1027,31 +1051,73 @@ Entrée en vigueur
 3 août
 3 août
 8 juin
+
+2005
+2006
+2002
+2002
+2005
+2003
+2002
+2007
+2002
+2002
+2002
+2005
+2003
+2002
+2002
+2004
+2004
+2004
+2006
+2007
+2006
+2003
+2002
+2003
+2002
+2006
+2003
+2004
+2002
+2005
+2002
+2003
+2003
+2002
+
+0.107.2
+
+Vente d'enfants, prostitution des enfants et pornographie
+mettant en scène des enfants. Prot. facultatif
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Vietnam*
+Yémen
+
+20 décembre
+15 décembre
+
+*
+**
+
+a
+b
+c
+
+Entrée en vigueur
+
+2001
+2004 A
+
 18 janvier
 15 janvier
 
-2005
-2003
-2002
-2002
-2004
-2004
-2004
-2006
-2006
-2003
-2002
-2003
-2002
-2006
-2003
-2004
-2002
-2005
-2002
-2003
-2003
-2002
 2002
 2005
 
@@ -1064,4 +1130,11 @@ Section des traités internationaux, 3003 Berne.
 Pour le Royaume de Belgique.
 Le Protocole ne s’applique pas à la Région administrative spéciale (RAS) de Hong Kong.
 Le Protocole ne s’applique pas aux îles Féroé et au Groenland.
-Pour le Royaume en Europe.
+
+13
+
+0.107.2
+
+14
+
+Droits de l'homme et libertés fondamentales

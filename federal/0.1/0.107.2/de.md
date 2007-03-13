@@ -4,8 +4,8 @@ sr: "0.107.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/824"
 title: "Fakultativprotokoll vom 25. Mai 2000 zum Übereinkommen über die Rechte des Kindes betreffend den Verkauf von Kindern, die Kinderprostitution und die Kinderpornografie"
 lang: "de"
-version: "2006-10-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20061019/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20061019-de-pdf-a.pdf"
+version: "2007-03-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20070314/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20070314-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 24. März 20062
 Ratifikationsurkunde von der Schweiz hinterlegt am 19. September 2006
 In Kraft getreten für die Schweiz am 19. Oktober 2006
 
-(Stand am 19. Dezember 2006)
+(Stand am 14. März 2007)
 
 Die Vertragsstaaten dieses Protokolls,
 in der Erwägung, dass es zur weiteren Verwirklichung der Ziele des Übereinkommens
@@ -440,7 +440,7 @@ beglaubigte Abschriften dieses Protokolls.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 22. September 2006
+Geltungsbereich am 14. März 20079
 Vertragsstaaten
 
 Ratifikation
@@ -450,6 +450,7 @@ Inkrafttreten
 
 Afghanistan
 Ägypten
+Algerien
 Andorra
 Angola
 Antigua und Barbuda
@@ -457,6 +458,7 @@ Antigua und Barbuda
 Argentinien*
 Armenien
 Aserbaidschan
+Australien
 Bahrain
 Bangladesch
 Belarus
@@ -467,6 +469,7 @@ Bolivien
 Bosnien und Herzegowina
 Botsuana
 Brasilien
+Brunei
 Bulgarien
 Burkina Faso
 Chile
@@ -475,6 +478,7 @@ Macau
 Costa Rica
 Dänemark* c
 Dominica
+Dominikanische Republik
 Ecuador
 El Salvador*
 Eritrea
@@ -484,17 +488,11 @@ Georgien
 Guatemala
 Heiliger Stuhl
 Honduras
-Indien
-Island
-Italien
-Japan
-Jemen
-Kambodscha
-Kanada
 
 19. September 2002 B
 12. Juli
 2002 B
+27. Dezember 2006 B
 30. April
 2001
 24. März
@@ -508,6 +506,8 @@ Kanada
 2005
 3. Juli
 2002
+8. Januar
+2007
 21. September 2004 B
 6. September 2000
 23. Januar
@@ -523,6 +523,7 @@ Kanada
 24. September 2003 B
 27. Januar
 2004
+21. November 2006 B
 12. Februar
 2002
 31. März
@@ -536,6 +537,7 @@ Kanada
 24. Juli
 2003
 20. September 2002 B
+6. Dezember 2006 B
 30. Januar
 2004
 17. Mai
@@ -554,23 +556,13 @@ Kanada
 2001
 8. Mai
 2002 B
-16. August
-2005
-9. Juli
-2001
-9. Mai
-2002
-24. Januar
-2005
-15. Dezember 2004 B
-30. Mai
-2002
-14. September 2005
 
 19. Oktober
 2002
 12. August
 2002
+27. Januar
+2007
 18. Januar
 2002
 24. April
@@ -585,6 +577,8 @@ Kanada
 2005
 3. August
 2002
+8. Februar
+2007
 21. Oktober
 2004
 18. Januar
@@ -605,6 +599,7 @@ Kanada
 2003
 27. Februar
 2004
+21. Dezember 2006
 12. März
 2002
 30. April
@@ -621,6 +616,8 @@ Kanada
 2003
 20. Oktober
 2002
+6. Januar
+2007
 29. Februar
 2004
 17. Juni
@@ -638,21 +635,13 @@ Kanada
 2002
 8. Juni
 2002
-16. September 2005
-18. Januar
-2002
-9. Juni
-2002
-24. Februar
-2005
-15. Januar
-2005
-30. Juni
-2002
-14. Oktober
-2005
+
+9
 
 10
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 0.107.2
 
@@ -665,11 +654,20 @@ Beitritt (B)
 
 Inkrafttreten
 
+Indien
+Island
+Italien
+Japan
+Jemen
+Jordanien
+Kambodscha
+Kanada
 Kap Verde
 Kasachstan
 Katar*
 Kirgisistan
 Kolumbien*
+Komoren
 Kongo (Kinshasa)
 Korea (Süd-)*
 Kroatien
@@ -688,29 +686,33 @@ Marokko
 Mazedonien
 Mexiko
 Mongolei
+Montenegro
 Mosambik
 Namibia
 Nepal
 Nicaragua
 Niederlanded
+Aruba
 Niger
 Norwegen**
 Oman*
 Österreich**
 Panama
 Paraguay
-Peru
-Philippinen
-Polen
-Portugal
-Ruanda
-Rumänien
-Schweiz
-Senegal
-Serbien
-Sierra Leone
-Slowakei
 
+16. August
+2005
+9. Juli
+2001
+9. Mai
+2002
+24. Januar
+2005
+15. Dezember 2004 B
+4. Dezember 2006
+30. Mai
+2002
+14. September 2005
 10. Mai
 2002 B
 24. August
@@ -719,6 +721,8 @@ Slowakei
 12. Februar
 2003 B
 11. November 2003
+23. Februar
+2007 B
 11. November 2001 B
 24. September 2004
 13. Mai
@@ -748,6 +752,8 @@ Slowakei
 2002
 27. Juni
 2003
+23. Oktober
+2006 N
 6. März
 2003 B
 16. April
@@ -757,6 +763,8 @@ Slowakei
 2. Dezember 2004 B
 23. August
 2005
+17. Oktober
+2006
 26. Oktober
 2004
 2. Oktober
@@ -768,26 +776,22 @@ Slowakei
 2001
 18. August
 2003
-8. Mai
-2002
-28. Mai
-2002
-4. Februar
-2005
-16. Mai
-2003
-14. März
-2002 B
-18. Oktober
-2001
-19. September 2006
-5. November 2003
-10. Oktober
-2002
-17. September 2001
-25. Juni
-2004
 
+16. September 2005
+18. Januar
+2002
+9. Juni
+2002
+24. Februar
+2005
+15. Januar
+2005
+4. Januar
+2007
+30. Juni
+2002
+14. Oktober
+2005
 10. Juni
 2002
 18. Januar
@@ -797,6 +801,8 @@ Slowakei
 12. März
 2003
 11. Dezember 2003
+23. März
+2007
 18. Januar
 2002
 24. Oktober
@@ -822,13 +828,15 @@ Slowakei
 2002
 16. Juni
 2002
-18. Februar
+18. Januar
 2002
 17. November 2003
 15. April
 2002
 27. Juli
 2003
+3. Juni
+2006
 6. April
 2003
 16. Mai
@@ -838,6 +846,8 @@ Slowakei
 2. Januar
 2005
 23. September 2005
+17. Oktober
+2006
 26. November 2004
 18. Januar
 2002
@@ -848,26 +858,6 @@ Slowakei
 18. Januar
 2002
 18. September 2003
-8. Juni
-2002
-28. Juni
-2002
-4. März
-2005
-16. Juni
-2003
-14. April
-2002
-18. Januar
-2002
-19. Oktober
-2006
-5. Dezember 2003
-10. November 2002
-18. Januar
-2002
-25. Juli
-2004
 11
 
 0.107.2
@@ -881,6 +871,18 @@ Beitritt (B)
 
 Inkrafttreten
 
+Peru
+Philippinen
+Polen
+Portugal
+Ruanda
+Rumänien
+Schweden* **
+Schweiz
+Senegal
+Serbien
+Sierra Leone
+Slowakei
 Slowenien
 Spanien**
 Sri Lanka
@@ -905,6 +907,27 @@ Vereinigte Staaten*
 Vietnam*
 Zypern**
 
+8. Mai
+2002
+28. Mai
+2002
+4. Februar
+2005
+16. Mai
+2003
+14. März
+2002 B
+18. Oktober
+2001
+19. Januar
+2007
+19. September 2006
+5. November 2003
+10. Oktober
+2002
+17. September 2001
+25. Juni
+2004
 23. September 2004
 18. Dezember 2001
 22. September 2006
@@ -943,6 +966,28 @@ Zypern**
 6. April
 2006
 
+8. Juni
+2002
+28. Juni
+2002
+4. März
+2005
+16. Juni
+2003
+14. April
+2002
+18. Januar
+2002
+19. Februar
+2007
+19. Oktober
+2006
+5. Dezember 2003
+10. November 2002
+18. Januar
+2002
+25. Juli
+2004
 23. Oktober
 2004
 18. Januar
