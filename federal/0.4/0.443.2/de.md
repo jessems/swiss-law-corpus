@@ -4,8 +4,8 @@ sr: "0.443.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/794_794_794"
 title: "Europäisches Übereinkommen vom 2. Oktober 1992 über die Gemeinschaftsproduktion von Kinofilmen (mit Anhängen)"
 lang: "de"
-version: "2004-08-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/794_794_794/20040811/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-794_794_794-20040811-de-pdf-a.pdf"
+version: "2007-03-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/794_794_794/20070314/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-794_794_794-20070314-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen in Strassburg am 2. Oktober 1992
 Von der Schweiz unterzeichnet2 am 5. November 1992
 In Kraft getreten für die Schweiz am 1. April 1994
 
-(Stand am 1. März 2005)
+(Stand am 14. März 2007)
 
 Präambel
 Die Mitgliedstaaten des Europarats
@@ -117,8 +117,7 @@ Träger – einschliesslich Spielfilme, Zeichentrickfilme und Dokumentarfilme �
 
 b)
 
-der Begriff «Gemeinschaftsproduzenten» Filmproduktionsgesellschaften
-oder Produzenten, die in den Vertragsparteien dieses Übereinkommens niedergelassen und durch einen Gemeinschaftsproduktionsvertrag gebunden
+der Begriff «Gemeinschaftsproduzenten» Filmproduktionsgesellschaften oder Produzenten, die in den Vertragsparteien dieses Übereinkommens niedergelassen und durch einen Gemeinschaftsproduktionsvertrag gebunden
 sind;
 
 c)
@@ -556,7 +555,7 @@ technischen Bereich.
 
 Kunst. Kultur
 
-Geltungsbereich des Übereinkommens am 11. August 2004
+Geltungsbereich 14. März 20075
 Vertragsstaaten
 
 Ratifikation
@@ -565,7 +564,9 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
+Armenien
 Aserbaidschan*
+Belgien*
 Bulgarien
 Dänemark
 Deutschland
@@ -574,14 +575,16 @@ Finnland
 Frankreich*
 Georgien
 Griechenland
-Irland*
+Irland
 Island
 Italien
+Kroatien
 Lettland
 Litauen*
 Luxemburg
 Malta
 Mazedonien
+Montenegro
 Niederlande*
 Österreich
 Polen*
@@ -590,16 +593,16 @@ Rumänien
 Russland
 Schweden
 Schweiz
-Serbien und Montenegro
+Serbien
 Slowakei
 Slowenien
 Spanien
 Tschechische Republik
-Ungarn
-Vereinigtes Königreich
-Zypern
+Türkei
 
+17. Dezember
 28. März
+25. August
 27. April
 2. Oktober
 24. März
@@ -611,11 +614,13 @@ Zypern
 28. April
 30. Mai
 14. Februar
+6. August
 27. September
 22. Juni
 21. Juni
 17. September
 3. Juni
+6. Juni
 24. März
 2. September
 30. Dezember
@@ -629,17 +634,17 @@ Zypern
 28. November
 7. Oktober
 24. Februar
-24. Oktober
-9. Dezember
-29. November
+9. März
 
-*
+5
 
 12
 
-In-Kraft-Treten
+Inkrafttreten
 
+2004
 2000 B
+2004
 2004
 1992 U
 1995
@@ -651,11 +656,13 @@ In-Kraft-Treten
 2000 U
 1997 U
 1997
+2004
 1993 U
 1999
 1996
 2001 U
 2003
+2006 N
 1995
 1994
 2002
@@ -669,11 +676,11 @@ In-Kraft-Treten
 2003
 1996
 1997 U
-1996 U
-1993
-2000
+2005
 
+1. April
 1. Juli
+1. Dezember
 1. August
 1. April
 1. Juli
@@ -685,11 +692,13 @@ In-Kraft-Treten
 1. August
 1. September
 1. Juni
+1. Dezember
 1. April
 1. Oktober
 1. Oktober
 1. Januar
 1. Oktober
+6. Juni
 1. Juli
 1. Januar
 1. April
@@ -703,11 +712,14 @@ In-Kraft-Treten
 1. März
 1. Februar
 1. Juni
-1. Februar
-1. April
-1. März
+1. Juli
 
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
+2005
 2000
+2004
 2004
 1994
 1995
@@ -719,11 +731,13 @@ In-Kraft-Treten
 2000
 1997
 1997
+2004
 1994
 1999
 1996
 2002
 2003
+2006
 1995
 1995
 2003
@@ -737,14 +751,56 @@ In-Kraft-Treten
 2004
 1997
 1997
+2005
+
+0.443.2
+
+Gemeinschaftsproduktion von Kinofilmen – Europ. Übereink.
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Unterzeichnet ohne
+Ratifikationsvorbehalt
+(U)
+
+Ungarn
+Vereinigtes Königreich
+Zypern
+
+24. Oktober
+9. Dezember
+29. November
+
+*
+
+Inkrafttreten
+
+1996 U
+1993
+2000
+
+1. Februar
+1. April
+1. März
+
 1997
 1994
 2001
 
 Vorbehalte und Erklärungen (die Erklärungen aller Vertragsstaaten über die zuständigen
-Behörden, gemäss Art. 5, Abs. 5, sind im oben erwähnten Geltungsbereich nicht mit *
+Behörden, gemäss Art. 5 Abs. 5, sind im oben erwähnten Geltungsbereich nicht mit *
 aufgeführt).
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
-des Europarates: http://conventions.coe.int/treaty/FR/cadreprincipal htm eingesehen oder
-bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden
+
+13
+
+0.443.2
+
+14
+
+Kunst. Kultur

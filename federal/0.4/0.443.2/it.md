@@ -4,8 +4,8 @@ sr: "0.443.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/794_794_794"
 title: "Convenzione europea del 2 ottobre 1992 sulla coproduzione cinematografica (con Allegati)"
 lang: "it"
-version: "2004-08-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/794_794_794/20040811/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-794_794_794-20040811-it-pdf-a.pdf"
+version: "2007-03-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/794_794_794/20070314/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-794_794_794-20070314-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Conclusa a Strasburgo il 2 ottobre 1992
 Firmata2 dalla Svizzera il 5 novembre 1992
 Entrata in vigore per la Svizzera il 1° aprile 1994
 
-(Stato 1° marzo 2005)
+(Stato 14 marzo 2007) (Stato 14 marzo 2007)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa e gli altri Stati contraenti della Convenzione
@@ -610,18 +610,22 @@ e al gruppo interpreti, il termine tecnico al gruppo tecnica e ripresa.
 
 Coproduzione cinematografica
 
-Campo d'applicazione della convenzione l'11 agosto 2004
+Campo d’applicazione il 14 marzo 20075
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
+Armenia
 Austria
-Azerbaigian*
+Azerbaigian
+Belgio*
 Bulgaria
+Ceca, Repubblica
 Cipro
+Croazia
 Danimarca
 Estonia
 Finlandia
@@ -629,7 +633,7 @@ Francia*
 Georgia
 Germania
 Grecia
-Irlanda*
+Irlanda
 Islanda
 Italia
 Lettonia
@@ -637,25 +641,30 @@ Lituania*
 Lussemburgo
 Macedonia
 Malta
+Montenegro
 Paesi Bassi*
 Polonia*
 Portogallo*
 Regno Unito
-Repubblica Ceca
 Romania
 Russia
-Serbia e Montenegro
+Serbia
 Slovacchia
 Slovenia
 Spagna
 Svezia
 Svizzera
+Turchia
 Ungheria
 
+17 dicembre
 2 settembre
 28 marzo
+25 agosto
 27 aprile
+24 febbraio
 29 novembre
+6 agosto
 2 ottobre
 29 maggio
 9 maggio
@@ -671,11 +680,11 @@ Ungheria
 21 giugno
 3 giugno
 17 settembre
+6 giugno
 24 marzo
 30 dicembre
 13 dicembre
 9 dicembre
-24 febbraio
 28 marzo
 30 marzo
 2 giugno
@@ -684,16 +693,21 @@ Ungheria
 7 ottobre
 10 giugno
 5 novembre
+9 marzo
 24 ottobre
 
-*
+5
 
 Entrata in vigore
 
+2004
 1994
 2000 A
 2004
+2004
+1997 F
 2000
+2004
 1992 F
 1997
 1995
@@ -708,12 +722,12 @@ Entrata in vigore
 1999
 1996
 2003
-2001 F
+2001
+2006 S
 1995
 2002
 1996
 1993
-1997 F
 2002
 1994 F
 2004
@@ -722,12 +736,17 @@ Entrata in vigore
 1996
 1993 F
 1992 F
+2005
 1996 F
 
+1° aprile
 1° gennaio
 1° luglio
+1° dicembre
 1° agosto
+1° giugno
 1° marzo
+1° dicembre
 1° aprile
 1° settembre
 1° settembre
@@ -743,11 +762,11 @@ Entrata in vigore
 1° ottobre
 1° ottobre
 1° gennaio
+6 giugno
 1° luglio
 1° aprile
 1° aprile
 1° aprile
-1° giugno
 1° luglio
 1° luglio
 1° ottobre
@@ -756,12 +775,17 @@ Entrata in vigore
 1° febbraio
 1° aprile
 1° aprile
+1° luglio
 1° febbraio
 
+2005
 1995
 2000
 2004
+2004
+1997
 2001
+2004
 1994
 1997
 1995
@@ -777,11 +801,11 @@ Entrata in vigore
 1996
 2003
 2002
+2006
 1995
 2003
 1997
 1994
-1997
 2002
 1994
 2004
@@ -790,19 +814,35 @@ Entrata in vigore
 1997
 1994
 1994
+2005
 1997
 
-Riserve e dichiarazioni (gli * del campo d’applicazione qui sopra non comprendono le
-dichiarazioni di tutti gli Stati parte concernenti le autorità competenti, secondo l’art. 5 par. 5).
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
-consultare sul Sito Internet del Consiglio d’Europa:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm od ottenere presso la Direzione del
-diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del DFAE
+(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 11
 
 0.443.2
 
+Stati partecipanti
+
+*
+
 12
 
 Arti. Cultura
+
+Ratifica
+Adesione (A)
+Firmato senza riserva
+di ratificazione (F)
+
+Entrata in vigore
+
+Riserve e dichiarazioni (gli * del campo d’applicazione qui sopra non comprendono le
+dichiarazioni di tutti gli Stati parte concernenti le autorità competenti, secondo
+l’art. 5 par. 5).
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
+consultare sul sito Internet del Consiglio d’Europa: http://conventions.coe.int od ottenere
+presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
+internazionali, 3003 Berna.
