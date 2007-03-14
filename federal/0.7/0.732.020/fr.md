@@ -4,24 +4,23 @@ sr: "0.732.020"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380"
 title: "Convention du 17 juin 1994 sur la sûreté nucléaire"
 lang: "fr"
-version: "2003-08-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20030827/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20030827-fr-pdf-a.pdf"
+version: "2007-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20070315/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20070315-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Texte original
 
-Convention
-sur la sûreté nucléaire
-
 0.732.020
 
+Convention
+sur la sûreté nucléaire
 Conclue à Vienne le 17 juin 1994
 Approuvée par l’Assemblée fédérale le 20 juin 19961
 Instrument de ratification déposé par la Suisse le 12 septembre 1996
 Entrée en vigueur pour la Suisse le 11 décembre 1996
 
-(Etat le 16 septembre 2003)
+(Etat le 15 mars 2007)
 
 Préambule
 Les Parties contractantes,
@@ -35,25 +34,25 @@ ii)
 Réaffirmant la nécessité de continuer à promouvoir un haut niveau de sûreté
 nucléaire dans le monde entier;
 
-iii) Réaffirmant que la responsabilité de la sûreté nucléaire incombe à l’Etat
-sous la juridiction duquel se trouve une installation nucléaire;
+iii) Réaffirmant que la responsabilité de la sûreté nucléaire incombe à l’Etat sous
+la juridiction duquel se trouve une installation nucléaire;
 iv) Désireuses de promouvoir une véritable culture de sûreté nucléaire;
 v)
 
-Conscientes que les accidents survenant dans les installations nucléaires
-peuvent avoir des incidences transfrontières;
+Conscientes que les accidents survenant dans les installations nucléaires peuvent avoir des incidences transfrontières;
 
-vi) Ayant présentes à l’esprit la Convention sur la protection physique des matières nucléaires (1980)2, la Convention sur la notification rapide d’un accident nucléaire (1986)3 et la Convention sur l’assistance en cas d’accident
+vi) Ayant présentes à l’esprit la Convention sur la protection physique des
+matières nucléaires (1980)2, la Convention sur la notification rapide d’un
+accident nucléaire (1986)3 et la Convention sur l’assistance en cas d’accident
 nucléaire ou de situation d’urgence radiologique (1986)4;
-vii) Affirmant l’importance de la coopération internationale pour améliorer la sûreté nucléaire par le biais des mécanismes bilatéraux et multilatéraux existants et de l’élaboration de la présente Convention incitative;
+vii) Affirmant l’importance de la coopération internationale pour améliorer la
+sûreté nucléaire par le biais des mécanismes bilatéraux et multilatéraux existants et de l’élaboration de la présente Convention incitative;
 viii) Considérant que la présente Convention comporte l’engagement d’appliquer
 des principes fondamentaux de sûreté pour les installations nucléaires plutôt
 que des normes de sûreté détaillées et qu’il existe, en matière de sûreté, des
 orientations définies au niveau international qui sont actualisées de temps à
-autre et qui peuvent donc donner des indications sur les moyens les plus récents d’atteindre un haut niveau de sûreté;
-ix) Affirmant la nécessité d’entreprendre rapidement l’élaboration d’une convention internationale sur la sûreté de la gestion des déchets radioactifs dès
-que le processus d’élaboration des fondements de la sûreté de la gestion des
-déchets qui est en cours aura abouti à un large accord international;
+autre et qui peuvent donc donner des indications sur les moyens les plus
+récents d’atteindre un haut niveau de sûreté;
 
 RO 1997 2380; FF 1995 IV 1308
 1
@@ -71,10 +70,14 @@ RS 0.732.321.2
 
 Energie
 
+ix) Affirmant la nécessité d’entreprendre rapidement l’élaboration d’une convention internationale sur la sûreté de la gestion des déchets radioactifs dès
+que le processus d’élaboration des fondements de la sûreté de la gestion des
+déchets qui est en cours aura abouti à un large accord international;
 x)
 
 Considérant qu’il est utile de poursuivre les travaux techniques sur la sûreté
-d’autres parties du cycle du combustible nucléaire et que ces travaux pourraient, à terme, faciliter le développement des instruments internationaux actuels ou futurs;
+d’autres parties du cycle du combustible nucléaire et que ces travaux pourraient, à terme, faciliter le développement des instruments internationaux
+actuels ou futurs;
 Sont convenus de ce qui suit:
 
 Chapitre premier
@@ -86,8 +89,10 @@ Objectifs
 Les objectifs de la présente Convention sont les suivants:
 i)
 
-Atteindre et maintenir un haut niveau de sûreté nucléaire dans le monde entier grâce à l’amélioration des mesures nationales et de la coopération internationale, et notamment, s’il y a lieu, de la coopération technique en matière
-de sûreté;
+Atteindre et maintenir un haut niveau de sûreté nucléaire dans le monde
+entier grâce à l’amélioration des mesures nationales et de la coopération
+internationale, et notamment, s’il y a lieu, de la coopération technique en
+matière de sûreté;
 
 ii)
 
@@ -107,24 +112,25 @@ Aux fins de la présente Convention:
 
 i)
 
-Par «installation nucléaire», il faut entendre, pour chaque Partie contractante, toute centrale électronucléaire civile fixe relevant de sa juridiction, y
-compris les installations de stockage, de manutention et de traitement des
-matières radioactives qui se trouvent sur le même site et qui sont directement
-liées à l’exploitation de la centrale électronucléaire. Une telle centrale cesse
-d’être une installation nucléaire lorsque tous les éléments combustibles nucléaires ont été retirés définitivement du cœur du réacteur et stockés de façon
-sûre conformément aux procédures approuvées, et qu’un programme de déclassement a été approuvé par l’organisme de réglementation;
+Par «installation nucléaire», il faut entendre, pour chaque Partie contractante,
+toute centrale électronucléaire civile fixe relevant de sa juridiction, y compris les installations de stockage, de manutention et de traitement des matières radioactives qui se trouvent sur le même site et qui sont directement liées
+à l’exploitation de la centrale électronucléaire. Une telle centrale cesse d’être
+une installation nucléaire lorsque tous les éléments combustibles nucléaires
+ont été retirés définitivement du cœur du réacteur et stockés de façon sûre
+conformément aux procédures approuvées, et qu’un programme de déclassement a été approuvé par l’organisme de réglementation;
 
 ii)
 
 Par «organisme de réglementation», il faut entendre, pour chaque Partie contractante, un ou plusieurs organismes investis par celle-ci du pouvoir juridique de délivrer des autorisations et d’élaborer la réglementation en matière
-de choix de site, de conception, de construction, de mise en service,
-d’exploitation ou de déclassement des installations nucléaires;
 
 Sûreté nucléaire – Conv.
 
 0.732.020
 
-iii) Par «autorisation», il faut entendre toute autorisation que l’organisme de réglementation délivre au requérant et qui lui confère la responsabilité du
+de choix de site, de conception, de construction, de mise en service,
+d’exploitation ou de déclassement des installations nucléaires;
+iii) Par «autorisation», il faut entendre toute autorisation que l’organisme de
+réglementation délivre au requérant et qui lui confère la responsabilité du
 choix de site, de la conception, de la construction, de la mise en service, de
 l’exploitation ou du déclassement d’une installation nucléaire.
 Art. 3
@@ -146,7 +152,7 @@ Art. 5
 Présentation de rapports
 
 Chaque Partie contractante présente pour examen, avant chacune des réunions visées
-à l’article 20, un rapport sur les mesures qu’elle a prises pour remplir chacune des
+à l’art. 20, un rapport sur les mesures qu’elle a prises pour remplir chacune des
 obligations énoncées dans la présente Convention.
 Art. 6
 
@@ -163,6 +169,12 @@ cela est possible en pratique. Pour l’échéancier de mise à l’arrêt, il p
 compte de l’ensemble du contexte énergétique et des solutions de remplacement
 possibles, ainsi que des conséquences sociales, environnementales et économiques.
 
+3
+
+0.732.020
+
+Energie
+
 b) Législation et réglementation
 Art. 7
 
@@ -170,13 +182,6 @@ Cadre législatif et réglementaire
 
 1. Chaque Partie contractante établit et maintient en vigueur un cadre législatif et
 réglementaire pour régir la sûreté des installations nucléaires.
-
-3
-
-0.732.020
-
-Energie
-
 2. Le cadre législatif et réglementaire prévoit:
 i)
 
@@ -187,16 +192,17 @@ ii)
 Un système de délivrance d’autorisations pour les installations nucléaires et
 l’interdiction d’exploiter une installation nucléaire sans autorisation;
 
-iii) Un système d’inspection et d’évaluation réglementaires des installations nucléaires pour vérifier le respect des règlements applicables et des conditions
-des autorisations;
-iv) Des mesures destinées à faire respecter les règlements applicables et les conditions des autorisations, y compris la suspension, la modification ou le retrait de celles-ci.
+iii) Un système d’inspection et d’évaluation réglementaires des installations
+nucléaires pour vérifier le respect des règlements applicables et des conditions des autorisations;
+iv) Des mesures destinées à faire respecter les règlements applicables et les conditions des autorisations, y compris la suspension, la modification ou le
+retrait de celles-ci.
 Art. 8
 
 Organisme de réglementation
 
 1. Chaque Partie contractante crée ou désigne un organisme de réglementation
 chargé de mettre en œuvre les dispositions législatives et réglementaires visées à
-l’article 7, et doté des pouvoirs, de la compétence et des ressources financières et
+l’art. 7, et doté des pouvoirs, de la compétence et des ressources financières et
 humaines adéquats pour assumer les responsabilités qui lui sont assignées.
 2. Chaque Partie contractante prend les mesures appropriées pour assurer une séparation effective des fonctions de l’organisme de réglementation et de celles de tout
 autre organisme ou organisation chargé de la promotion ou de l’utilisation de l’énergie nucléaire.
@@ -214,19 +220,19 @@ Priorité à la sûreté
 
 Chaque Partie contractante prend les mesures appropriées pour que toutes les organisations qui mènent des activités concernant directement les installations nucléaires
 établissent des stratégies accordant la priorité requise à la sûreté nucléaire.
-Art. 11
-
-Ressources financières et humaines
-
-1. Chaque Partie contractante prend les mesures appropriées pour que des ressources financières adéquates soient disponibles pour les besoins de la sûreté de chaque
-installation nucléaire pendant toute la durée de sa vie.
 
 4
 
 Sûreté nucléaire – Conv.
 
+Art. 11
+
 0.732.020
 
+Ressources financières et humaines
+
+1. Chaque Partie contractante prend les mesures appropriées pour que des ressources financières adéquates soient disponibles pour les besoins de la sûreté de chaque
+installation nucléaire pendant toute la durée de sa vie.
 2. Chaque Partie contractante prend les mesures appropriées afin qu’un nombre suffisant d’agents qualifiés ayant été formés, entraînés et recyclés comme il convient
 soient disponibles pour toutes les activités liées à la sûreté qui sont menées dans ou
 pour chaque installation nucléaire pendant toute la durée de sa vie.
@@ -234,9 +240,9 @@ Art. 12
 
 Facteurs humains
 
-Chaque Partie contractante prend les mesures appropriées pour que les possibilités
-et les limites de l’action humaine soient prises en compte pendant toute la durée de
-la vie d’une installation nucléaire.
+Chaque Partie contractante prend les mesures appropriées pour que les possibilités et
+les limites de l’action humaine soient prises en compte pendant toute la durée de la
+vie d’une installation nucléaire.
 Art. 13
 
 Assurance de la qualité
@@ -250,7 +256,8 @@ Evaluation et vérification de la sûreté
 Chaque Partie contractante prend les mesures appropriées pour qu’il soit procédé à:
 i)
 
-Des évaluations de sûreté approfondies et systématiques avant la construction et la mise en service d’une installation nucléaire et pendant toute la durée se sa vie. Ces évaluations sont solidement étayées, actualisées ultérieurement compte tenu de l’expérience d’exploitation et d’informations nouvelles importantes concernant la sûreté, et examinées sous l’autorité de
+Des évaluations de sûreté approfondies et systématiques avant la construction et la mise en service d’une installation nucléaire et pendant toute la
+durée se sa vie. Ces évaluations sont solidement étayées, actualisées ultérieurement compte tenu de l’expérience d’exploitation et d’informations nouvelles importantes concernant la sûreté, et examinées sous l’autorité de
 l’organisme de réglementation;
 
 ii)
@@ -265,28 +272,34 @@ Art. 15
 Radioprotection
 
 Chaque Partie contractante prend les mesures appropriées pour que, dans toutes les
-conditions normales de fonctionnement, l’exposition aux rayonnements ionisants
-des travailleurs et du public due à une installation nucléaire soit maintenue au niveau le plus bas qu’il soit raisonnablement possible d’atteindre et qu’aucun individu
-ne soit exposé à des doses de rayonnement qui dépassent les limites de dose prescrites au niveau national.
+conditions normales de fonctionnement, l’exposition aux rayonnements ionisants des
+travailleurs et du public due à une installation nucléaire soit maintenue au niveau le
+plus bas qu’il soit raisonnablement possible d’atteindre et qu’aucun individu ne soit
+exposé à des doses de rayonnement qui dépassent les limites de dose prescrites au
+niveau national.
+
+5
+
+0.732.020
 Art. 16
+
+Energie
 
 Organisation pour les cas d’urgence
 
 1. Chaque Partie contractante prend les mesures appropriées afin qu’il existe, pour
 les installations nucléaires, des plans d’urgences internes et externes qui soient testés
 périodiquement et qui couvrent les actions à mener en cas de situation d’urgence.
-
-5
-
-0.732.020
-
-Energie
-
 Pour toute installation nucléaire nouvelle, de tels plans sont élaborés et testés avant
 qu’elle ne commence à fonctionner au-dessus d’un bas niveau de puissance approuvé par l’organisme de réglementation.
-2. Chaque Partie contractante prend les mesures appropriées pour que, dans la mesure où elles sont susceptibles d’être affectées par une situation d’urgence radiologique, sa propre population et les autorités compétentes des Etats avoisinant l’installation nucléaire reçoivent des informations appropriées aux fins des plans et des interventions d’urgence.
+2. Chaque Partie contractante prend les mesures appropriées pour que, dans la
+mesure où elles sont susceptibles d’être affectées par une situation d’urgence radiologique, sa propre population et les autorités compétentes des Etats avoisinant
+l’installation nucléaire reçoivent des informations appropriées aux fins des plans et
+des interventions d’urgence.
 3. Les Parties contractantes qui n’ont pas d’installation nucléaire sur leur territoire,
-dans la mesure où elles sont susceptibles d’être affectées en cas de situation d’urgence radiologique dans une installation nucléaire voisine, prennent les mesures appropriées afin d’élaborer et de tester des plans d’urgence pour leur territoire qui couvrent les actions à mener en cas de situation d’urgence de cette nature.
+dans la mesure où elles sont susceptibles d’être affectées en cas de situation d’urgence radiologique dans une installation nucléaire voisine, prennent les mesures
+appropriées afin d’élaborer et de tester des plans d’urgence pour leur territoire qui
+couvrent les actions à mener en cas de situation d’urgence de cette nature.
 
 d) Sûreté des installations
 Art. 17
@@ -307,32 +320,35 @@ D’évaluer les incidences qu’une installation nucléaire en projet est susce
 l’environnement;
 
 iii) De réévaluer, selon les besoins, tous les facteurs pertinents mentionnés aux
-alinéas i) et ii) de manière à garantir que l’installation nucléaire reste acceptable du point de vue de la sûreté;
+al. i) et ii) de manière à garantir que l’installation nucléaire reste acceptable
+du point de vue de la sûreté;
 iv) De consulter les Parties contractantes voisines d’une installation nucléaire en
 projet dans la mesure où cette installation est susceptible d’avoir des conséquences pour elles, et, à leur demande, de leur communiquer les informations nécessaires afin qu’elles puissent évaluer et apprécier elles-mêmes
 l’impact possible sur leur propre territoire de l’installation nucléaire du point
 de vue de la sûreté.
+
+6
+
+Sûreté nucléaire – Conv.
+
 Art. 18
+
+0.732.020
 
 Conception et construction
 
 Chaque Partie contractante prend les mesures appropriées pour que:
 i)
 
-6
-
 Lors de la conception et de la construction d’une installation nucléaire, plusieurs niveaux et méthodes de protection fiables (défense en profondeur)
 soient prévus contre le rejet de matières radioactives, en vue de prévenir les
 accidents et d’atténuer leurs conséquences radiologiques au cas où de tels
 accidents se produiraient;
 
-Sûreté nucléaire – Conv.
-
 ii)
 
-0.732.020
-
-Les technologies utilisées dans la conception et la construction d’une installation nucléaire soient éprouvées par l’expérience ou qualifiées par des essais ou des analyses;
+Les technologies utilisées dans la conception et la construction d’une installation nucléaire soient éprouvées par l’expérience ou qualifiées par des
+essais ou des analyses;
 
 iii) La conception d’une installation nucléaire permette un fonctionnement fiable, stable et facilement maîtrisable, les facteurs humains et l’interface
 homme-machine étant pris tout particulièrement en considération.
@@ -366,17 +382,18 @@ vi) Les incidents significatifs pour la sûreté soient notifiés en temps voulu
 titulaire de l’autorisation correspondante à l’organisme de réglementation;
 vii) Des programmes de collecte et d’analyse des données de l’expérience
 d’exploitation soient mis en place, qu’il soit donné suite aux résultats obtenus et aux conclusions tirées, et que les mécanismes existants soient utilisés
-pour mettre les données d’expérience importantes en commun avec des organismes internationaux et avec d’autres organismes exploitants et organismes de réglementation;
+pour mettre les données d’expérience importantes en commun avec des
+organismes internationaux et avec d’autres organismes exploitants et organismes de réglementation;
 viii) La production de déchets radioactifs résultant de l’exploitation d’une installation nucléaire soit aussi réduite que possible compte tenu du procédé considéré, du point de vue à la fois de l’activité et du volume, et que, pour toute
 opération nécessaire de traitement et de stockage provisoire de combustible
-irradié et de déchets directement liés à l’exploitation et se trouvant sur le
-même site que celui de l’installation nucléaire, il soit tenu compte du conditionnement et du stockage définitif.
-
 7
 
 0.732.020
 
 Energie
+
+irradié et de déchets directement liés à l’exploitation et se trouvant sur le
+même site que celui de l’installation nucléaire, il soit tenu compte du conditionnement et du stockage définitif.
 
 Chapitre 3
 Réunions des Parties contractantes
@@ -385,9 +402,8 @@ Art. 20
 Réunions d’examen
 
 1. Les Parties contractantes tiennent des réunions (ci-après dénommées «réunions
-d’examen») pour examiner les rapports présentés en application de l’article 5, conformément aux procédures adoptées en vertu de l’article 22.
-2. Sous réserve des dispositions de l’article 24, des sous-groupes composés de représentants des Parties contractantes peuvent être constitués et siéger pendant les
-réunions d’examen, lorsque cela est jugé nécessaire pour examiner des sujets particuliers traités dans les rapports.
+d’examen») pour examiner les rapports présentés en application de l’art. 5, conformément aux procédures adoptées en vertu de l’art. 22.
+2. Sous réserve des dispositions de l’art. 24, des sous-groupes composés de représentants des Parties contractantes peuvent être constitués et siéger pendant les réunions d’examen, lorsque cela est jugé nécessaire pour examiner des sujets particuliers traités dans les rapports.
 3. Chaque Partie contractante a une possibilité raisonnable de discuter les rapports
 présentés par les autres Parties contractantes et de demander des précisions à leur
 sujet.
@@ -406,30 +422,31 @@ Art. 22
 
 Arrangements relatifs à la procédure
 
-1. A la réunion préparatoire tenue en application de l’article 21, les Parties contractantes établissent et adoptent par consensus des Règles de procédure et des Règles
-financières. Les Parties contractantes fixent en particulier et conformément aux Règles de procédure:
+1. A la réunion préparatoire tenue en application de l’art. 21, les Parties contractantes établissent et adoptent par consensus des Règles de procédure et des Règles
+financières. Les Parties contractantes fixent en particulier et conformément aux
+Règles de procédure:
 i)
 
 Des principes directeurs concernant la forme et la structure des rapports à
-présenter en application de l’article 5;
+présenter en application de l’art. 5;
 
 ii)
 
 Une date pour la présentation des rapports en question;
 
 iii) La procédure d’examen de ces rapports.
-2. Aux réunions d’examen, les Parties contractantes peuvent, au besoin, réexaminer
-les arrangements pris en vertu des alinéa i) à iii) ci-dessus et adopter des révisions
-par consensus, sauf disposition contraire des Règles de procédure. Elles peuvent
-aussi amender les Règles de procédure et les Règles financières, par consensus.
 
 8
 
 Sûreté nucléaire – Conv.
 
-Art. 23
-
 0.732.020
+
+2. Aux réunions d’examen, les Parties contractantes peuvent, au besoin, réexaminer
+les arrangements pris en vertu des al. i) à iii) ci-dessus et adopter des révisions par
+consensus, sauf disposition contraire des Règles de procédure. Elles peuvent aussi
+amender les Règles de procédure et les Règles financières, par consensus.
+Art. 23
 
 Réunions extraordinaires
 
@@ -443,53 +460,56 @@ votes;
 ii)
 
 Sur demande écrite d’une Partie contractante, dans un délai de six mois à
-compter du moment où cette demande a été communiquée aux Parties contractantes et où le secrétariat visé à l’article 28 a reçu notification du fait que
-la demande a été appuyée par la majorité d’entre elles.
+compter du moment où cette demande a été communiquée aux Parties contractantes et où le secrétariat visé à l’art. 28 a reçu notification du fait que la
+demande a été appuyée par la majorité d’entre elles.
 
 Art. 24
 
 Participation
 
-1. Chaque Partie contractante participe aux réunions des Parties contractantes; elle
-y est représentée par un délégué et, dans la mesure où elle le juge nécessaire, par des
+1. Chaque Partie contractante participe aux réunions des Parties contractantes; elle y
+est représentée par un délégué et, dans la mesure où elle le juge nécessaire, par des
 suppléants, des experts et des conseillers.
 2. Les Parties contractantes peuvent inviter, par consensus, toute organisation intergouvernementale qui est compétente pour des questions régies par la présente Convention à assister, en qualité d’observateur, à toute réunion ou à certaines séances
-d’une réunion. Les observateurs sont tenus d’accepter par écrit et à l’avance les dispositions de l’article 27.
+d’une réunion. Les observateurs sont tenus d’accepter par écrit et à l’avance les dispositions de l’art. 27.
 Art. 25
 
 Rapports de synthèse
 
-Les Parties contractantes adoptent, par consensus, et mettent à la disposition du public un document consacré aux questions qui ont été examinées et aux conclusions
+Les Parties contractantes adoptent, par consensus, et mettent à la disposition du
+public un document consacré aux questions qui ont été examinées et aux conclusions
 qui ont été tirées au cours d’une réunion.
 Art. 26
 
 Langues
 
 1. Les langues des réunions des Parties contractantes sont l’anglais, l’arabe, le chinois, l’espagnol, le français et le russe, sauf disposition contraire des Règles de procédure.
-2. Tout rapport présenté en application de l’article 5 est établi dans la langue nationale de la Partie contractante qui le présente ou dans une langue désignée unique à
+2. Tout rapport présenté en application de l’art. 5 est établi dans la langue nationale
+de la Partie contractante qui le présente ou dans une langue désignée unique à
 déterminer dans les Règles de procédure. Au cas où le rapport est présenté dans une
 langue nationale autre que la langue désignée, une traduction du rapport dans la langue désignée est fournie par la Partie contractante.
-3. Nonobstant les dispositions du paragraphe 2, s’il est dédommagé, le secrétariat se
-charge de la traduction dans la langue désignée des rapports soumis dans toute autre
-langue de la réunion.
+3. Nonobstant les dispositions du par. 2, s’il est dédommagé, le secrétariat se charge
+de la traduction dans la langue désignée des rapports soumis dans toute autre langue
+de la réunion.
+9
+
+0.732.020
 Art. 27
+
+Energie
 
 Confidentialité
 
 1. Les dispositions de la présente Convention n’affectent pas les droits et obligations qu’ont les Parties contractantes, conformément à leur législation, de protéger
-des informations contre leur divulgation. Aux fins du présent article, le terme «in9
-
-0.732.020
-
-Energie
-
-formations» englobe notamment i) les données à caractère personnel; ii) les informations protégées par des droits de propriété intellectuelle ou par le secret industriel
+des informations contre leur divulgation. Aux fins du présent article, le terme
+«informations» englobe notamment i) les données à caractère personnel; ii) les informations protégées par des droits de propriété intellectuelle ou par le secret industriel
 ou commercial; et iii) les informations relatives à la sécurité nationale ou à la protection physique des matières ou des installations nucléaires.
 2. Lorsque, dans le cadre de la présente Convention, une Partie contractante fournit
-des informations en précisant qu’elles sont protégées comme indiqué au paragraphe
-1, ces informations ne sont utilisées qu’aux fins pour lesquelles elles ont été fournies
-et leur caractère confidentiel est respecté.
-3. La teneur des débats qui ont lieu au cours de l’examen des rapports par les Parties contractantes à chaque réunion est confidentielle.
+des informations en précisant qu’elles sont protégées comme indiqué au par. 1, ces
+informations ne sont utilisées qu’aux fins pour lesquelles elles ont été fournies et
+leur caractère confidentiel est respecté.
+3. La teneur des débats qui ont lieu au cours de l’examen des rapports par les Parties
+contractantes à chaque réunion est confidentielle.
 Art. 28
 
 Secrétariat
@@ -506,8 +526,8 @@ ii)
 
 Transmet aux Parties contractantes les informations reçues ou préparées conformément aux dispositions de la présente Convention.
 
-Les dépenses encourues par l’Agence pour s’acquitter des tâches prévues aux alinéas
-i) et ii) ci-dessus sont couvertes par elle au titre de son budget ordinaire.
+Les dépenses encourues par l’Agence pour s’acquitter des tâches prévues aux al. i) et
+ii) ci-dessus sont couvertes par elle au titre de son budget ordinaire.
 3. Les Parties contractantes peuvent, par consensus, demander à l’Agence de fournir
 d’autres services pour les réunions des Parties contractantes. L’Agence peut fournir
 ces services s’il est possible de les assurer dans le cadre de son programme et de son
@@ -522,7 +542,14 @@ Règlement des désaccords
 
 En cas de désaccord entre deux ou plusieurs Parties contractantes concernant l’interprétation ou l’application de la présente Convention, les Parties contractantes tiennent des consultations dans le cadre d’une réunion des Parties contractantes en vue
 de régler ce désaccord.
+
+10
+
+Sûreté nucléaire – Conv.
+
 Art. 30
+
+0.732.020
 
 Signature, ratification, acceptation, approbation, adhésion
 
@@ -530,28 +557,23 @@ Signature, ratification, acceptation, approbation, adhésion
 l’Agence, à Vienne, à partir du 20 septembre 1994 et jusqu’à son entrée en vigueur.
 2. La présente Convention est soumise à ratification, acceptation ou approbation par
 les Etats signataires.
-10
-
-Sûreté nucléaire – Conv.
-
-0.732.020
-
 3. Après son entrée en vigueur, la présente Convention est ouverte à l’adhésion de
 tous les Etats.
 4. i)
 
 La présente Convention est ouverte à la signature ou à l’adhésion d’organisations régionales ayant un caractère d’intégration ou un autre caractère, à
-condition que chacune de ces organisations soit constituée par des Etats
-souverains et ait compétence pour négocier, conclure et appliquer des accords internationaux portant sur des domaines couverts par la présente Convention.
+condition que chacune de ces organisations soit constituée par des Etats souverains et ait compétence pour négocier, conclure et appliquer des accords
+internationaux portant sur des domaines couverts par la présente Convention.
 
 ii)
 
 Dans leur domaine de compétence, ces organisations, en leur nom propre,
 exercent les droits et assument les responsabilités que la présente Convention attribue aux Etats parties.
 
-iii) En devenant Partie à la présente Convention, une telle organisation communique au dépositaire visé à l’article 34 une déclaration indiquant quels sont
-ses Etats membres, quels articles de la présente Convention lui sont applicables, et quelle est l’étendue de sa compétence dans le domaine couvert par
-ces articles.
+iii) En devenant Partie à la présente Convention, une telle organisation communique au dépositaire visé à l’art. 34 une déclaration indiquant quels sont ses
+Etats membres, quels articles de la présente Convention lui sont applicables,
+et quelle est l’étendue de sa compétence dans le domaine couvert par ces
+articles.
 iv) Une telle organisation ne dispose pas de voix propre en plus de celles de ses
 Etats membres.
 5. Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion sont
@@ -565,28 +587,27 @@ date de dépôt, auprès du dépositaire, du vingt-deuxième instrument de ratif
 d’acceptation ou d’approbation, sous réserve qu’un tel instrument ait été déposé par
 dix-sept Etats possédant chacun au moins une installation nucléaire dont un réacteur
 a divergé.
-2. Pour chaque Etat ou organisation régionale ayant un caractère d’intégration ou
-un autre caractère qui ratifie la présente Convention, l’accepte, l’approuve ou y
-adhère après la date de dépôt du dernier instrument requis pour que les conditions
-énoncées au paragraphe 1 soient remplies, la présente Convention entre en vigueur
-le quatre-vingt-dixième jour qui suit la date de dépôt, auprès du dépositaire, de
-l’instrument approprié par cet Etat ou cette organisation.
+2. Pour chaque Etat ou organisation régionale ayant un caractère d’intégration ou un
+autre caractère qui ratifie la présente Convention, l’accepte, l’approuve ou y adhère
+après la date de dépôt du dernier instrument requis pour que les conditions énoncées
+au paragraphe 1 soient remplies, la présente Convention entre en vigueur le quatrevingt-dixième jour qui suit la date de dépôt, auprès du dépositaire, de l’instrument
+approprié par cet Etat ou cette organisation.
 Art. 32
 
 Amendements à la Convention
 
-1. Toute Partie contractante peut proposer un amendement à la présente Convention. Les amendements proposés sont examinés lors d’une réunion d’examen ou
-d’une réunion extraordinaire.
-2. Le texte de tout amendement proposé et les motifs de cet amendement sont communiqués au dépositaire qui transmet la proposition aux Parties contractantes dans
-les meilleurs délais, mais au moins quatre-vingt-dix jours avant la réunion à laquelle
-l’amendement est soumis pour être examiné. Toutes les observations reçues au sujet
-
+1. Toute Partie contractante peut proposer un amendement à la présente Convention.
+Les amendements proposés sont examinés lors d’une réunion d’examen ou d’une
+réunion extraordinaire.
 11
 
 0.732.020
 
 Energie
 
+2. Le texte de tout amendement proposé et les motifs de cet amendement sont communiqués au dépositaire qui transmet la proposition aux Parties contractantes dans
+les meilleurs délais, mais au moins quatre-vingt-dix jours avant la réunion à laquelle
+l’amendement est soumis pour être examiné. Toutes les observations reçues au sujet
 de ladite proposition sont communiquées aux Parties contractantes par le dépositaire.
 3. Les Parties contractantes décident, après avoir examiné l’amendement proposé,
 s’il y a lieu de l’adopter par consensus ou, en l’absence de consensus, de le soumettre à une conférence diplomatique. Toute décision de soumettre un amendement proposé à une conférence diplomatique doit être prise à la majorité des deux tiers des
@@ -594,17 +615,17 @@ Parties contractantes présentes et votantes à la réunion, sous réserve qu’
 moitié des Parties contractantes soient présentes au moment du vote. Les abstentions
 sont considérées comme des votes.
 4. La conférence diplomatique chargée d’examiner et d’adopter des amendements à
-la présente Convention est convoquée par le dépositaire et se tient dans un délai
-d’un an après que la décision appropriée a été prise conformément au paragraphe 3
-du présent article. La conférence diplomatique déploie tous les efforts possibles pour
-que les amendements soient adoptés par consensus. Si cela n’est pas possible, les
-amendements sont adoptés à la majorité des deux tiers de l’ensemble des Parties
-contractantes.
+la présente Convention est convoquée par le dépositaire et se tient dans un délai d’un
+an après que la décision appropriée a été prise conformément au par. 3 du présent
+article. La conférence diplomatique déploie tous les efforts possibles pour que les
+amendements soient adoptés par consensus. Si cela n’est pas possible, les amendements sont adoptés à la majorité des deux tiers de l’ensemble des Parties contractantes.
 5. Les amendements à la présente Convention qui ont été adoptés conformément
-aux paragraphes 3 et 4 ci-dessus sont soumis à ratification, acceptation, approbation
-ou confirmation par les Parties contractantes et entrent en vigueur à l’égard des Parties contractantes qui les ont ratifiés, acceptés, approuvés ou confirmés le quatrevingt-dixième jour qui suit la réception, par le dépositaire, des instruments correspondants d’au moins les trois quarts desdites Parties contractantes. Pour une Partie
-contractante qui ratifie, accepte, approuve ou confirme ultérieurement lesdits amendements, ceux-ci entrent en vigueur le quatre-vingt-dixième jour qui suit le dépôt
-par cette Partie contractante de l’instrument correspondant.
+aux par. 3 et 4 ci-dessus sont soumis à ratification, acceptation, approbation ou
+confirmation par les Parties contractantes et entrent en vigueur à l’égard des Parties
+contractantes qui les ont ratifiés, acceptés, approuvés ou confirmés le quatre-vingtdixième jour qui suit la réception, par le dépositaire, des instruments correspondants
+d’au moins les trois quarts desdites Parties contractantes. Pour une Partie contractante qui ratifie, accepte, approuve ou confirme ultérieurement lesdits amendements,
+ceux-ci entrent en vigueur le quatre-vingt-dixième jour qui suit le dépôt par cette
+Partie contractante de l’instrument correspondant.
 Art. 33
 
 Dénonciation
@@ -618,33 +639,35 @@ Dépositaire
 
 1. Le Directeur général de l’Agence est le dépositaire de la présente Convention.
 2. Le dépositaire informe les Parties contractantes:
+
+12
+
 i)
 
-De la signature de la présente Convention et du dépôt d’instruments de ratification, d’acceptation, d’approbation ou d’adhésion, conformément à l’article 30;
+De la signature de la présente Convention et du dépôt d’instruments de ratification, d’acceptation, d’approbation ou d’adhésion, conformément à
+l’art. 30;
 
 ii)
 
 De la date à laquelle la Convention entre en vigueur, conformément à
-l’article 31;
-
-iii) Des notifications de dénonciation de la Convention faites conformément à
-l’article 33 et de la date de ces notifications;
-
-12
+l’art. 31;
 
 Sûreté nucléaire – Conv.
 
 0.732.020
 
+iii) Des notifications de dénonciation de la Convention faites conformément à
+l’art. 33 et de la date de ces notifications;
 iv) Des projets d’amendements à la présente Convention soumis par des Parties
 contractantes, des amendements adoptés par la conférence diplomatique correspondante ou la réunion des Parties contractantes et de la date d’entrée en
-vigueur desdits amendements, conformément à l’article 32.
+vigueur desdits amendements, conformément à l’art. 32.
 Art. 35
 
 Textes authentiques
 
-L’original de la présente Convention, dont les versions anglaise, arabe, chinoise, espagnole, française et russe font également foi, est déposé auprès du dépositaire, qui
-en adresse des copies certifiées conformes aux Parties contractantes.
+L’original de la présente Convention, dont les versions anglaise, arabe, chinoise,
+espagnole, française et russe font également foi, est déposé auprès du dépositaire,
+qui en adresse des copies certifiées conformes aux Parties contractantes.
 En foi de quoi, les soussignés, dûment habilités à cet effet, ont signé la présente
 Convention.
 Fait à Vienne, le 17 juin 1994.
@@ -656,7 +679,7 @@ Fait à Vienne, le 17 juin 1994.
 
 Energie
 
-Champ d'application de la Convention le 27 août 2003
+Champ d’application le 15 mars 20075
 Etats parties
 
 Ratification
@@ -677,34 +700,31 @@ Canada
 Chili
 Chine
 Chypre
-Communauté européenne de
-l'énergie atomique
-(CEEA/EURATOM)*
+Communauté européenne
+de l’énergie atomique
+(CEEA/EURATOM)
 Corée (Sud)
 Croatie
 Danemark*
 Espagne
+Estonie
 Etats-Unis
 Finlande
 France
 Grèce
 Hongrie
+Inde
 Indonésie
 Irlande
 Italie
 Japon
+Koweït
 Lettonie
 Liban
 Lituanie
 Luxembourg
+Macédoine
 Mali
-Mexique
-Moldova
-Norvège
-Pakistan
-Pays-Bas*
-Pérou
-Pologne
 
 24 décembre
 20 janvier
@@ -775,80 +795,71 @@ Pologne
 18 avril
 13 novembre
 4 juillet
+3 février
 11 avril
 22 janvier
 13 septembre
 20 juin
 18 mars
+31 mars
 12 avril
 11 juillet
 15 avril
 12 mai
+11 mai
 25 octobre
 5 juin
 12 juin
 7 avril
+15 mars
 13 mai
-26 juillet
-7 mai
-29 septembre
-30 septembre
-15 octobre
-1er juillet
-14 juin
 
 2000 A
 1995
 1996
 1998
 1995
+2006 A
 1999
 1996
 1995
 1997
 1996
+2005
 2002
 1996
 1998
 1995
+2006 A
 1996 A
 1996
 1996
 1997
+2006 A
 1996
-1996
-1998 A
-1994
-1997
-1996
-1997
-1995
 
 30 avril
 24 octobre
 24 octobre
 11 février
 24 octobre
+4 mai
 10 juillet
 24 octobre
 24 octobre
 18 septembre
 24 octobre
+29 juin
 11 juillet
 24 octobre
 14 juillet
 24 octobre
+9 août
 23 janvier
 24 octobre
 24 octobre
 6 juillet
-24 octobre
-24 octobre
-5 août
-24 octobre
-29 décembre
-13 janvier
-29 septembre
+13 juin
 24 octobre
 
 2000
@@ -856,31 +867,33 @@ Pologne
 1996
 1999
 1996
+2006
 1999
 1996
 1996
 1997
 1996
+2005
 2002
 1996
 1998
 1996
+2006
 1997
 1996
 1996
 1997
+2006
 1996
-1996
-1998
-1996
-1997
-1997
-1997
-1996
+
+5
 
 14
 
 Entrée en vigueur
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 0.732.020
 
@@ -891,10 +904,17 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Mexique
+Moldova
+Norvège
+Pakistan
+Pays-Bas*
+Pérou
+Pologne
 Portugal
 République tchèque
 Roumanie
-Royaume-Uni
+Royaume-Uni*
 Guernesey
 Ile de Man
 Jersey
@@ -907,7 +927,15 @@ Suède
 Suisse
 Turquie
 Ukraine*
+Uruguay
 
+26 juillet
+7 mai
+29 septembre
+30 septembre
+15 octobre
+1er juillet
+14 juin
 20 mai
 18 septembre
 1er juin
@@ -924,11 +952,20 @@ Ukraine*
 12 septembre
 8 mars
 8 avril
+3 septembre
 
 *
+**
 
 Entrée en vigueur
 
+1996
+1998 A
+1994
+1997
+1996
+1997
+1995
 1998
 1995
 1995
@@ -945,7 +982,15 @@ Entrée en vigueur
 1996
 1995
 1998
+2003
 
+24 octobre
+5 août
+24 octobre
+29 décembre
+13 janvier
+29 septembre
+24 octobre
 18 août
 24 octobre
 24 octobre
@@ -962,7 +1007,15 @@ Entrée en vigueur
 11 décembre
 24 octobre
 7 juillet
+2 décembre
 
+1996
+1998
+1996
+1997
+1997
+1997
+1996
 1998
 1996
 1996
@@ -979,58 +1032,19 @@ Entrée en vigueur
 1996
 1996
 1998
+2003
 
-Réserves et déclarations, voir ci-après.
-
-** Objections, voir ci-après.
-
-Réserves et déclarations
-Danemark
-«Jusqu’à nouvel ordre, la convention ne s’applique pas au Groenland ni aux îles Féroé».
-EURATOM
-Déclaration de la Communauté européenne de l’énergie atomique conformément à
-l’art. 30, par. 4, ch. iii, de la présente Convention: «actuellement sont membres de la
-Communauté européenne de l’énergie atomique: la République fédérale d’Allemagne, le Royaume de Belgique, le Royaume du Danemark, la République hellénique,
-le Royaume d’Espagne, la République de France, Irlande, la République d’Italie, le
-Grand-Duché de Luxembourg, le Royaume des Pays-Bas, la République d’Autriche,
-la République du Portugal, La République de Finlande, le Royaume de Suède et le
-Royaume-Uni de Grande-Bretagne et l’Irlande du Nord.
-La Communauté déclare que l’art. 15 et l’art. 16, par. 2, de la convention lui sont
-applicables. Les art. 1 à 5, l’art. 7, par. 1, l’art. 14, ch. ii, et les art. 20 à 35 lui sont
-également applicables, mais uniquement en ce qui concerne les domaines couverts
-par l’art. 15 et l’art. 16.
+Réserves et déclarations.
+Objections.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
+et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
 
 15
 
 0.732.020
 
-Energie
-
-La Communauté possède des compétences, partagées avec les Etats membres mentionnés ci-dessus, dans les domaines couverts par l’art. 15 et l’art. 16, par. 2, de la
-convention, comme le prévoit le traité instituant la Communauté européenne de
-l’énergie atomique dans son art. 2, let. b, et dans les articles pertinents du titre II,
-chap. 3 intitulé ‹La protection sanitaire›.»
-Pays-Bas
-La convention n’est applicable que pour le Royaume en Europe.
-Ukraine
-1. La Verkhovna Rada de l’Ukraine a pris en toute responsabilité la décision de ratifier la convention sur la sûreté nucléaire, confirmant ainsi son attachement aux principes qui fondent la culture de sûreté nucléaire et à leur mise en œuvre concrète, et
-croyant fermement que la communauté mondiale et les Etats Membres de l’AIEA
-sont conscients du caractère exceptionnel de la «structure de protection» qui demeure en Ukraine en raison des conséquences mondiales de la catastrophe de Tchernobyl.
-A l’heure actuelle, il n’existe pas de technologie capable de transformer la «structure
-de protection» en un ouvrage sûr du point de vue de l’environnement et l’ensemble
-de mesures nécessaires pour atteindre un haut niveau de sûreté nucléaire conformément aux prescriptions de la convention n’a pas été défini.
-Dans ces circonstances, l’Ukraine n’est pas en mesure de résoudre seule ce problème
-de grande envergure dans les délais les plus brefs et elle compte sur l’assistance de
-l’AIEA, des organisations internationales et des divers Etats pour résoudre les questions scientifiques et techniques qui se posent afin de garantir la sûreté de la «structure de protection», ce qui lui permettra alors d’atteindre les objectifs fixés par la
-convention sur la sûreté nucléaire.
-2. Les dispositions de l’art. 3 de la convention ne s’appliquent pas à la «structure de
-protection».
-
-Objection
-Autriche
-«L’Autriche a examiné la réserve émise par l’Ukraine lors de la ratification de la
-convention sur la sûreté nucléaire. Selon l’Autriche cette réserve compromet l’objet
-et le but de la convention. L’Autriche considère que l’applicabilité de la convention
-entre l’Autriche et l’Ukraine reste inchangée.»
-
 16
+
+Energie
