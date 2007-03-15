@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2007-02-09"
-source: "https://www.lexfind.ch/tolv/123284/it"
+version: "2007-03-16"
+source: "https://www.lexfind.ch/tolv/123287/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -3921,6 +3921,9 @@ NO
 
 19
 
+risposta a pretese di risarcimento danni
+ex art. 58 CO limitatamente alle strade
+
 CdS
 
 AISN sino a fr. 50'000.–;
@@ -3933,8 +3936,11 @@ L
 
 2.6.1.1
 
-risposta a pretese di risarcimento danni
-ex art. 58 CO limitatamente alle strade
+CdS
+
+DSTM
+
+NO
 
 NO
 
@@ -3943,13 +3949,9 @@ L
 
 7.1.1.1
 
-15 cpv. 2 delega ad altri enti per la consultazione CdS
+15 cpv. 2 delega ad altri enti per la consultazione
 nell’ambito dell’allestimento del progetto
 di piano direttore
-
-DSTM
-
-NO
 
 L
 
@@ -4000,8 +4002,7 @@ d’allestimento o di revisione dei piani
 regolatori e dei piani particolareggiati
 comunali e intercomunali
 
-SST sino a fr. 30’000.–
-DSTM sino a fr. 100’000.–
+SST sino a fr. 30’000.-DSTM sino a fr. 100’000.--
 
 NO
 
@@ -4062,11 +4063,8 @@ aggiudicazione dei lavori e forniture
 nell’ambito della sistemazione e della
 manutenzione delle strade cantonali
 
-CdS
-
-Sezioni sino a fr. 30'000.–
-per singola opera; DCostr.
-sino a fr. 100'000.– per
+Sezioni sino a fr. 30'000.-per singola opera; DCostr.
+sino a fr. 100'000.-- per
 singola opera nel rispetto
 della Lapp
 
@@ -4076,10 +4074,8 @@ L
 
 7.1.4.1
 
-26 lett. g ratifica delle delibere per opere
-sussidiate in materia forestale
-
-DT
+26 lett. g ratifica delle delibere per opere sussidiate DT
+in materia forestale
 
 Sezione forestale
 
@@ -4091,32 +4087,23 @@ L
 
 26 lett. g ratifica delibere per altre opere sussidiate DT
 
-Ufficio appalti e lavori
-sussidiati
-
 NO
 
 L
 
 7.1.4.1
 
-26 lett. g ratifica delle delibere per opere
-sussidiate in materia di arginatura
+26 lett. g ratifica delle delibere per opere sussidiate DT
+in materia di arginatura
 
-DT
-
+Ufficio appalti e lavori
+sussidiati
 Ufficio dei corsi d’acqua
-
-NO
 
 L
 
 7.2.1.2
 7.3.1.1
-
-12 e 22 pubblicazione piani generali e progetti
-8, 20 ss, definitivi e di espropriazione e relative
-50, 51 ss rappresentanze processuali dello Stato
 
 DT
 
@@ -4130,17 +4117,37 @@ L
 7.2.1.2
 7.3.1.1
 
-4, 22, 31 accordi bonali, RT ed espropriativi per
+12 e 22 pubblicazione piani generali e progetti
+8,
+definitivi e di espropriazione e relative
+20 ss,
+rappresentanze processuali dello Stato
+50, 51 ss
+4, 26, 31 accordi bonali, RT ed espropriativi per
 39, 43
 fondi e diritti strade cantonali
 
 CdS
 
-AISN sino a fr. 50'000.–
-Servizi generali
-sino a fr. 100'000.–
+AISN sino a fr. 50'000.-Servizi generali
+sino a fr. 100'000.--
 
 NO
+
+L
+
+7.2.1.2
+
+29
+
+concessione di sussidi per la costruzione CdS
+di passaggi pedonali, per l’esecuzione di
+impianti semaforici, per la realizzazione di
+piste ciclabili e per interventi di migliorie
+stradali da parte dei Comuni
+
+DCostr e/o DSTM
+sino a fr. 100’000.--
 
 L
 
@@ -4150,12 +4157,12 @@ L
 
 concessione di sussidi per la costruzione CdS
 di passaggi pedonali, per l’esecuzione di
-impianti semaforici, per la realizzazione
-di piste ciclabili e per interventi di
-migliorie stradali da parte dei Comuni
+impianti semaforici, per la realizzazione di
+piste ciclabili e per interventi di migliorie
+stradali da parte dei Comuni
 
 DCostr e/o DSTM
-sino a fr. 100’000.–
+sino a fr. 100’000.--
 
 NO
 
@@ -4167,9 +4174,8 @@ L
 
 autorizzazione al deposito e
 DT
-all’abbandono del materiale; per altri casi
+all’abbandono del materiale; per altri casi DT
 speciali
-DT
 
 Sezione esercizio e
 manutenzione;
@@ -4184,6 +4190,23 @@ L
 
 45
 
+autorizzazione al deposito e
+DT
+all’abbandono del materiale; per altri casi DT
+speciali
+
+Sezione esercizio e
+manutenzione;
+DCostr
+
+NO
+
+L
+
+7.2.1.2
+
+46
+
 chiusura strade periodo invernale
 
 CdS
@@ -4197,13 +4220,13 @@ L
 
 7.2.1.2
 
-46
+47
 
 chiusura strade per lavori
 
 DT
 
-DCostr
+Dcostr
 
 NO
 
@@ -4217,9 +4240,6 @@ autorizzazione per scavi e costruzioni
 
 DT
 
-Sezione esercizio e
-manutenzione
-
 NO
 
 L
@@ -4230,14 +4250,47 @@ L
 53
 
 ordine di rimozione, esecuzione
-sostitutiva e contravvenzioni di
-pertinenza strade cantonali
+DT
+sostitutiva e contravvenzioni di pertinenza
+strade cantonali
+
+Sezione esercizio e
+manutenzione
+AISN
+
+CdS
+
+NO
+
+NO
+
+L
+
+7.2.1.2
+
+49
+
+autorizzazione per scavi e costruzioni
 
 DT
 
+Sezione esercizio e
+manutenzione
 AISN
 
 NO
+
+L
+
+7.2.1.2
+
+49 ss e
+54
+
+ordine di rimozione, esecuzione
+DT
+sostitutiva e contravvenzioni di pertinenza
+strade cantonali
 
 L
 
@@ -4317,10 +4370,6 @@ L
 accordi per acquisizione fondi nell’ambito CdS
 del raggruppamento terreni
 
-AISN sino a fr. 50'000.–
-Servizi generali sino a fr.
-100'000.–
-
 NO
 
 L
@@ -4331,11 +4380,8 @@ L
 17 e 44 trasporto ed il progetto di Comunità
 tariffale
 
-CdS
-
-Sezione della mobilità
-
-NO
+AISN sino a fr. 50'000.-Servizi generali sino a fr.
+100'000.-Sezione della mobilità
 
 L
 
@@ -4373,20 +4419,18 @@ L
 
 CdS
 
-multe per infrazioni alla legge sulle funi CdS
-metalliche sino a fr. 500.– (1000.– per la
-recidiva)
-
-Sezione forestale
+CdS
 
 NO
 
-DA/DCostr sino a
-fr. 50'000.–
-DA/DCostr sino a
-fr. 100'000.–
-DA/DCostr sino a fr.
-100'000.–
+NO
+
+multe per infrazioni alla legge sulle funi
+CdS
+metalliche sino a fr. 500.-- (1000.-- per la
+recidiva)
+
+Sezione forestale
 
 NO
 
@@ -4401,6 +4445,11 @@ anticipo per spese di progettazione
 
 CdS
 
+DA/DCostr sino a
+fr. 50'000.–
+
+NO
+
 L
 
 8.4.1.1
@@ -4410,6 +4459,11 @@ L
 concessione sussidi per opere forestali
 
 CdS
+
+DA/DCostr sino a
+fr. 100'000.–
+
+NO
 
 L
 
@@ -4421,6 +4475,11 @@ concessione sussidi per opere di
 arginatura
 
 CdS
+
+DA/DCostr sino a fr.
+100'000.–
+
+NO
 
 L
 
@@ -4494,15 +4553,10 @@ L
 
 36 cpv. 1 corsi, formazione, ricerca
 
+CdS
+
 Ufficio caccia e pesca
 
-NO
-
-CdS
-
-CdS
-
-NO
 NO
 
 L
@@ -4550,6 +4604,10 @@ L
 40 cpv. 1 concessione contributi e sussidi dal fondo DT
 let. a, d, e d’intervento
 
+Ufficio caccia e pesca
+sino a fr. 10'000.–
+DA sino a fr. 50'000.–
+
 NO
 
 L
@@ -4559,12 +4617,11 @@ L
 41 e seg. ammonimenti o multe in materia di caccia DT
 sino a fr. 20'000.–
 
-Ufficio caccia e pesca
-sino a fr. 10'000.–
-DA sino a fr. 50'000.–
 DA
 
 NO
+
+CdS
 
 VOLUME 9
 L
@@ -4675,13 +4732,17 @@ L
 
 45-50
 
-ordini di allacciamento alla rete delle Dipartimento
-canalizzazioni o per sistemi speciali di
-evacuazione e depurazione
-
 Ufficio competente della
 Sezione protezione aria,
 acqua e suolo
+
+NO
+
+DT
+
+ordini di allacciamento alla rete delle Dipartimento
+canalizzazioni o per sistemi speciali di
+evacuazione e depurazione
 
 NO
 
@@ -4745,13 +4806,9 @@ L
 60 cpv. 3 decisioni riguardanti l’obbligo di
 tollerare un allacciamento
 
+DT
+
 Ufficio canalizzazioni
-
-NO
-
-DT
-
-DT
 
 NO
 
@@ -4774,6 +4831,10 @@ L
 
 9.1.1.2
 
+61 cpv.
+5,
+126
+
 DT
 
 DA
@@ -4784,10 +4845,6 @@ L
 
 9.1.1.2
 
-61 cpv. decisioni di sospensione attività o
-5,
-d’esecuzione sostitutiva
-126
 65 cpv. 3 ordine di rimozione discariche
 
 DT
@@ -4855,17 +4912,29 @@ L
 
 9.1.1.2
 
+112-120 concessione sussidi per le spese di
+allestimento PGS, piani di protezione
+delle captazioni di acqua potabile
+
 CdS
+
+Sez. protezione aria e acqua NO
+sino a fr. 30'000.–
+DA sino a fr. 100'000.–
 
 L
 
 9.1.1.2
 
-112-120 concessione sussidi per le spese di
-allestimento PGS, piani di protezione
-delle captazioni di acqua potabile
 126
+
 provvedimenti coattivi
+
+DT
+
+Sez. protezione aria e acqua NO
+sino a fr. 10'000.–
+DA sino a fr. 50'000.–
 
 L
 
@@ -4877,39 +4946,47 @@ esecuzione a spese dell’obbligato
 
 CdS
 
+Sez. protezione aria e acqua NO
+sino a fr. 10'000.–
+DA sino a fr. 50'000.–
+
 L
 DL
-L
 
 9.1.1.2
 9.2.1.7
-9.1.3.2
 
 130
 8
-16
 
 multe in materia di protezione aria e
 acqua
+
+DT
+
+Ufficio competente
+della Sezione aria e acqua
+
+SI
+
+L
+
+9.1.3.2
+
+16
+
 Concessione per captazione acque
 sotterranee
 
-DT
 CdS
 
-Sez. protezione aria e acqua NO
-sino a fr. 30'000.–
-DA sino a fr. 100'000.–
-Sez. protezione aria e acqua NO
-sino a fr. 10'000.–
-DA sino a fr. 50'000.–
-Sez. protezione aria e acqua NO
-sino a fr. 10'000.–
-DA sino a fr. 50'000.–
-Ufficio competente
-SI
-della Sezione aria e acqua
 DA
+
+NO
+
+decisioni di sospensione attività o
+d’esecuzione sostitutiva
+
 NO
 
 L
@@ -5009,12 +5086,6 @@ Sezione protezione aria,
 acqua e suolo fino a fr.
 30'000.–
 DA sino a fr. 100'000.–
-
-NO
-
-DT
-
-DT
 
 NO
 
@@ -5163,6 +5234,10 @@ enti di diritto pubblico o privato
 SST sino a fr. 30'000.–
 DSTM sino a fr. 100'000.–
 
+DT
+
+DT
+
 NO
 
 L
@@ -5175,8 +5250,6 @@ menzione di obbligo di restituzione dei
 sussidi
 
 Ufficio dei beni culturali
-
-NO
 
 L
 
@@ -5196,26 +5269,26 @@ L
 
 49
 
+DT
+
 SST
 
 L
 
 9.4.1.1
 
-3, 10 ss ordine di rimozione, esecuzione
-CdS/DT
-e 31
+26, 26a, ordine di rimozione, esecuzione
+DT
+27
 sostitutiva e contravvenzioni in materia
 di demanio pubblico
+
+AISN
 
 multe in materia di monumenti storici
 ed artistici sino a fr. 30'000.–
 
-DT
-
-DT
-
-AISN
+NO
 
 NO
 
@@ -5233,10 +5306,8 @@ BU 2002, 264; BU 2002, 363; BU 2002, 395; BU 2003, 3; BU 2003, 10; BU 2003, 112;
 2003, 187; BU 2003, 509; BU 2003, 510; BU 2003, 511; BU 2004, 152; BU 2004, 166; BU 2004, 404; BU
 2005, 44; BU 2005, 45; BU 2005, 72; BU 2005, 139; BU 2005, 262; BU 2005, 353; BU 2005, 449; BU 2005,
 452; BU 2006, 68; BU 2006, 78; BU 2006, 126; BU 2006, 211; BU 2006, 259; BU 2006, 308; BU 2006, 429;
-
-BU 2006, 498; BU 2007, 3; BU 2007, 43; BU 2007, 53.
-L’allegato è aggiornato al 9 febbraio 2007.
-
+BU 2006, 498; BU 2007, 3; BU 2007, 43; BU 2007, 53; BU 2007, 99.
+L’allegato è aggiornato al 16 marzo 2007.
 Note:
 1)
 
