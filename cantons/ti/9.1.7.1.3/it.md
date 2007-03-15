@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "9.1.7.1.3"
 title: "Decreto esecutivo concernente le condizioni per l’ottenimento dei sussidi per la promozione del risanamento e della costruzione di edifici secondo gli standard MINERGIE e dello sfruttamento delle energie rinnovabili indigene"
 lang: "it"
-version: "2006-08-25"
-source: "https://www.lexfind.ch/tolv/125273/it"
+version: "2007-03-16"
+source: "https://www.lexfind.ch/tolv/125276/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22455"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ Nell’applicazione del presente decreto, la SPAAS può avvalersi di enti e spec
 3
 La SPAAS è autorizzata a pubblicare, a scopo divulgativo, i dati tecnici degli oggetti e la loro ubicazione.
 Capitolo III
-Condizioni e ammontare dei sussidi
+Condizioni e ammontare del sussidio1)
 Condizioni per l’ottenimento dei sussidi
 1
 Art. 4
@@ -184,9 +184,10 @@ massimo
 massimo
 
 Cumulo dei sussidi
-Art. 6
-Ogni beneficiario, persona fisica o giuridica, può ricevere complessivamente, cumulando i sussidi
-e i contributi previsti all’art. 5, lettere da A a D, al massimo un importo di fr. 75'000.-Domanda
+Art. 62)
+Ogni beneﬁciario, persona ﬁsica o giuridica, può ricevere complessivamente, cumulando i
+sussidi e i contributi previsti all’art. 5, lettere da A a D, al massimo un importo di fr. 100’000.--.
+Domanda
 1
 Art. 7
 Le domande devono essere presentate utilizzando l’apposito modulo.
@@ -208,7 +209,7 @@ Entrata in vigore
 1
 Art. 9
 Il presente decreto esecutivo è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi
-ed entra immediatamente in vigore.1)
+ed entra immediatamente in vigore.3)
 2
 Esso decade con l’esaurimento del credito quadro o al più tardi il 31 dicembre 2009.
 
@@ -216,5 +217,13 @@ Pubblicato nel BU 2006, 305.
 
 Note:
 1)
+
+Titolo modificato dal DE 13.3.2007; in vigore dal 16.3.2007 - BU 2007, 98.
+
+2)
+
+Art. modificato dal DE 13.3.2007; in vigore dal 16.3.2007 - BU 2007, 98.
+
+3)
 
 Entrata in vigore: 25 agosto 2006 - BU 2006, 305.
