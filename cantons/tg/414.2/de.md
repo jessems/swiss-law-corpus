@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "414.2"
 title: "Gesetz über die tertiäre Bildung"
 lang: "de"
-version: "2002-03-01"
-source: "https://www.lexfind.ch/tolv/88047/de"
+version: "2007-03-17"
+source: "https://www.lexfind.ch/tolv/88050/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17844"
 format: "pdf"
 ---
@@ -58,7 +58,7 @@ Titelschutz
 
 1) In Kraft gesetzt auf den 1. März 2002 (§ 21 auf den 1. August 2003).
 
-1/2005
+2/2007
 
 1
 
@@ -112,7 +112,7 @@ Aufsicht
 § 10
 Die Pädagogische Hochschule untersteht der Aufsicht des Regierungsrates. Der Grosse Rat genehmigt den jährlichen Geschäftsbericht.
 
-1/2005
+2/2007
 
 Tertiärbildungsgesetz
 
@@ -160,7 +160,7 @@ Die Schulleitung sorgt insbesondere für die Erfüllung des Leistungsauftrages u
 3
 Die Schulleitung ist dem Schulrat gegenüber verantwortlich.
 
-1/2005
+2/2007
 
 Stellung und
 Aufgaben des
@@ -197,31 +197,34 @@ Zulassung
 Spezielle
 Zulassung
 
+Zulassung
+weiterer
+Ausbildungsabschlüsse
+
 § 18
-1
-Wer über eine Matura gemäss Maturitätsanerkennungsreglement
-(MAR) 1) oder einen gleichwertigen Abschluss verfügt, wird zum Studium
-zugelassen.
-2
-Zur Ausbildung für die Lehrtätigkeit auf der Vorschulstufe wird auch
-zugelassen, wer über ein Diplom einer dreijährigen Diplommittelschule
-verfügt.
+1)1 Wer über eine gymnasiale Matura verfügt, wird zum Studium zugelassen.
+1)2 Zur Ausbildung für die Lehrtätigkeit auf der Vorschulstufe wird auch
+zugelassen, wer über ein Diplom einer dreijährigen Diplom- oder Fachmittelschule verfügt.
 3
 Der Regierungsrat entscheidet über weitere generelle Zulassungsvoraussetzungen.
 § 19
-1
-Wer über eine der folgenden Vorbildungen verfügt, wird zu einem Aufnahmeverfahren zugelassen:
-1. Diplom einer dreijährigen Diplommittelschule oder Handelsmittelschule;
+1)1 Wer über eine der folgenden Vorbildungen verfügt, wird zu einem
+Aufnahmeverfahren zugelassen:
+1. Diplom einer dreijährigen Diplom-, Fach- oder Handelsmittelschule;
 2. Berufsmatura;
-3. mindestens dreijährige Berufslehre.
+3. mindestens dreijährige Berufslehre und mehrjährige Berufserfahrung.
 2
 Die Aufnahme kann an Bedingungen und Auflagen geknüpft werden.
+§ 19a 1)
+Der Regierungsrat kann Inhaberinnen und Inhaber weiterer Ausbildungsabschlüsse zum Studium zulassen, wenn die gesamtschweizerische Anerkennung des Diploms der Pädagogischen Hochschule sichergestellt ist.
 
-1) 413.284
+1) Fassung gemäss G vom 22. November 2006, in Kraft gesetzt auf den 17. März
+
+2007.
 
 4
 
-1/2005
+2/2007
 
 Tertiärbildungsgesetz
 
@@ -252,6 +255,6 @@ Inkrafttreten
 1) 170.1
 2) Änderung bisherigen Rechtes, ABl. 2001, Seite 2302 f.
 
-1/2005
+2/2007
 
 5
