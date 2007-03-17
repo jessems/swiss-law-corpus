@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "310.150"
 title: "Verordnung über die Ausübung nicht-ärztlicher Medizinalberufe"
 lang: "de"
-version: "2004-05-09"
-source: "https://www.lexfind.ch/tolv/15963/de"
+version: "2007-03-18"
+source: "https://www.lexfind.ch/tolv/15964/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3727"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ nach Diplomabschluss.
 SG 310.100.
 
 1
-1. 10. 2004 68
+1. 5. 2007 76
 
 310.150
 
@@ -130,7 +130,7 @@ den Gesundheitszustand;
 § 8 Abs. 1: Siehe Fussnote 2.
 
 3
-1. 10. 2004 68
+1. 5. 2007 76
 
 310.150
 
@@ -195,14 +195,13 @@ Dauer, Umfang und Erfolg der Behandlung enthalten. Die Aufzeichnungen sind währ
 elektronische Datenverarbeitung ist zulässig, wobei die Datensicherheit gewährleistet sein muss.
 Berufsankündigung und Werbung
 § 10. Die Ausübung der Berufstätigkeit darf nur öffentlich bekannt
-machen, wer im Besitze einer Bewilligung des Sanitätsdepartementes
-ist.
+machen, wer im Besitze einer Bewilligung des Gesundheitsdepartementes5) ist.
 2
 Die Ankündigung muss sachlich und darf nicht aufdringlich sein,
 nicht zu Täuschungen Anlass geben und keine Heilanpreisungen enthalten. Die Angabe von Spezialgebieten ist erlaubt.
 Bewilligungsentzug und Erlöschen einer Bewilligung
-§ 11. Das Sanitätsdepartement kann auf Antrag des Gesundheitsamtes (Kantonsarzt) eine erteilte Bewilligung dauernd oder für eine
-beschränkte Zeit entziehen, wenn
+§ 11. Das Gesundheitsdepartement6) kann auf Antrag des Gesundheitsamtes (Kantonsarzt) eine erteilte Bewilligung dauernd oder für
+eine beschränkte Zeit entziehen, wenn
 a) die Voraussetzungen zur Bewilligungserteilung nicht mehr erfüllt
 sind;
 b) schwerwiegende oder trotz schriftlicher Ermahnung wiederholte,
@@ -213,33 +212,37 @@ d) eine Verurteilung wegen eines Verbrechens oder Vergehens vorliegt, die eine w
 2
 Vor einem allfälligen Bewilligungsentzug ist die Ergreifung weniger
 weit gehender Massnahmen zu prüfen.
+
+5)
+
+§ 10 Abs. 1: Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in
+«Gesundheitsdepartement des Kantons Basel-Stadt» durch RRB vom 21. 6.
+2005 (wirksam seit 1. 7. 2005).
+6)
+§ 11 Abs. 1: Siehe Fussnote 5.
+
+5
+1. 5. 2007 76
+
+310.150
+
+Medizinalpersonen
+
 3
+
 Eine erteilte Bewilligung erlischt automatisch, wenn die Bewilligungsinhaberin oder der Bewilligungsinhaber
 a) stirbt;
 b) die Berufstätigkeit aufgibt;
 c) über 70 Jahre alt ist; in diesem Fall kann die Bewilligung ausnahmsweise für eine Dauer von jeweils zwei Jahren verlängert werden,
 wenn der Nachweis der physischen und psychischen Gesundheit
 zur Berufsausübung durch ein ärztliches Zeugnis erbracht wird.
-Dem Gesundheitsamt5) ist über den Eintritt des Ereignisses innert
+Dem Gesundheitsamt7) ist über den Eintritt des Ereignisses innert
 14 Tagen Meldung zu erstatten.
-
-5)
-
-§ 11 Abs. 3: Siehe Fussnote 2.
-
-5
-1. 10. 2004 68
-
-310.150
-
-Medizinalpersonen
-
 4
-
 Nimmt eine Person im erwerbsfähigen Alter eine früher ausgeübte
 Tätigkeit wieder auf und sind seit der Berufsaufgabe mehr als fünf
 Jahre verstrichen, ist der Nachweis zu erbringen, dass sie sich während
-dieser Zeit genügend fortgebildet hat. Das Gesundheitsamt6) kann vor
+dieser Zeit genügend fortgebildet hat. Das Gesundheitsamt8) kann vor
 Erteilung einer neuen Bewilligung den Nachweis einer erneuten Berufstätigkeit von mindestens 20% während drei Monaten in der entsprechenden Berufsart verlangen.
 
 C. Besondere Bestimmungen für einzelne Berufe
@@ -257,6 +260,19 @@ Die Bewilligung wird Inhaberinnen und Inhabern des eidgenössischen Fähigkeitsz
 sich über eine mindestens vierjährige Berufspraxis nach abgeschlossener Lehre ausweisen. Sie berechtigt zur Anfertigung und
 zum Verkauf von Brillen nach ärztlicher Verordnung und von Brillen nach bisheriger Verordnung sowie zum Verkauf von korrigierenden Fertig-Ganzglasbrillen. Die Anpassung und Abgabe von
 Kontaktlinsen und die Verwendung von ophthalmologischen Instrumenten ist nicht gestattet.
+
+7)
+8)
+
+6
+
+§ 11 Abs. 3: Siehe Fussnote 2.
+§ 11 Abs. 4: Siehe Fussnote 2.
+
+Nicht-ärztliche Medizinalberufe: V
+
+310.150
+
 Berufspflichten
 § 13. Inhaberinnen und Inhaber der Bewilligung A haben folgende
 Bedingungen einzuhalten:
@@ -266,16 +282,6 @@ b) bei Feststellung von Abnormitäten der Augen und bei Verdacht
 auf pathologische Veränderungen ist unverzüglich eine augenärztliche Untersuchung zu empfehlen;
 c) ohne augenärztliches Rezept ist bei Kindern die Refraktion ab
 12 Jahren und die Abgabe von Kontaktlinsen ab 14 Jahren gestattet;
-6)
-
-6
-
-§ 11 Abs. 4: Siehe Fussnote 2.
-
-Nicht-ärztliche Medizinalberufe: V
-
-310.150
-
 d) Augenoptikerinnen und Augenoptiker im Anstellungsverhältnis
 dürfen Refraktionsbestimmungen und Anpassungen von Kontaktlinsen nur unter Aufsicht und Verantwortung entsprechender
 Fachpersonen vornehmen;
@@ -299,20 +305,22 @@ Behandlungen durchführen, zu deren Vornahme sie gemäss den Ausbildungszielen b
 – Beratung und Unterricht in Mundhygiene und Prophylaxe der Zahnerkrankungen,
 – lokale Fluoridierung,
 – Zahnsteinentfernung, Reinigung und Politur der Zähne.
+
+7
+1. 5. 2007 76
+
+310.150
+
+Medizinalpersonen
+
 4
+
 Die Dentalhygienikerinnen und Dentalhygieniker sind sodann berechtigt, auf Verordnung einer Zahnärztin oder eines Zahnarztes paradontaltherapeutische Leistungen zu erbringen, soweit diese Behandlungen keine zahnärztlichen Fachkenntnisse voraussetzen. Es ist ihnen
 insbesondere untersagt, medizinische Risikopatientinnen und -patienten zu behandeln sowie Leitungs-, Lokal- und Oberflächenanästhesien
 durchzuführen. Sie dürfen für die Berufsausübung gebräuchliche, nicht
 rezeptpflichtige Arzneimittel anwenden und empfehlen. Bei Verdacht
 auf Komplikationen oder auf Erkrankungen der Zähne oder der
 Mundhöhle ist eine zahnärztliche Fachperson beizuziehen oder die Patientin oder der Patient an eine solche zu verweisen.
-
-7
-1. 10. 2004 68
-
-310.150
-
-Medizinalpersonen
 
 3. ergotherapeutinnen und ergotherapeuten
 
@@ -334,6 +342,12 @@ Patienten mit Stoffwechselkrankheiten, bei Adipositas und Folgeerkrankungen des 
 3
 Im Bereich der Gesundheitsvorsorge dürfen sie in eigener Kompetenz tätig sein.
 
+8
+
+Nicht-ärztliche Medizinalberufe: V
+
+310.150
+
 5. hebammen und wochenbettschwestern
 
 Fähigkeitsausweise
@@ -346,20 +360,13 @@ Zur Wochenbettpflege werden ausser Hebammen und diplomierten
 Kinderkrankenschwestern diplomierte Krankenschwestern und -pfleger AKP oder mit Diplom-Niveau II zugelassen, sofern sie sich über
 eine mindestens halbjährige praktische Tätigkeit in Wochenbettpflege
 in einer Geburtsabteilung eines Spitals ausweisen können.
-
-8
-
-Nicht-ärztliche Medizinalberufe: V
-
-310.150
-
 Berufspflichten und Inkonvenienzentschädigung
 § 18. Mit der Erteilung der Bewilligung erwirbt die Hebamme das
 Recht, selbständig und ohne ärztliche Verordnung Schwangere vor der
 Geburt zu betreuen, Geburten zu leiten sowie Mutter und Kind während des Wochenbettes zu betreuen. Sie ist nicht an eine Praxisörtlichkeit gebunden.
 2
 Die Hebamme trägt die volle Verantwortung für die von ihr geleiteten Geburten. Sie hat sich gegen Haftpflichtansprüche ausreichend zu
-versichern. Sie hat periodisch zu statistischen Zwecken dem Gesundheitsamt7) Meldung über durchgeführte Hausgeburten zu erstatten.
+versichern. Sie hat periodisch zu statistischen Zwecken dem Gesundheitsamt9) Meldung über durchgeführte Hausgeburten zu erstatten.
 3
 Die freiberuflich tätige Hebamme hat sich jährlich während mindestens dreier Tage fortzubilden.
 4
@@ -373,6 +380,18 @@ dem Zivilstandsamt zu melden ist.
 6
 Die Hebammen und Wochenbettschwestern haben für Einwohnerinnen des Kantons Basel-Stadt unter bestimmten Voraussetzungen Anspruch auf Ausrichtung einer Inkonvenienzentschädigung pro durchgeführte Geburt oder Wochenbettbetreuung. Das Nähere wird vom
 Regierungsrat in einem separaten Beschluss geregelt.
+
+9)
+
+§ 18 Abs. 2: Siehe Fussnote 2.
+
+9
+1. 5. 2007 76
+
+310.150
+
+Medizinalpersonen
+
 Beizug einer Ärztin oder eines Arztes und ärztliche Handlungen
 § 19. Bei Auftreten von Risikozeichen während Schwangerschaft,
 Geburt oder Wochenbett ist die Hebamme oder die Wochenbettschwester verpflichtet, die notwendigen Massnahmen zu ergreifen, insbesondere eine Ärztin oder einen Arzt nach Wahl der betreuten Frau beizuziehen und deren bzw. dessen Anordnungen zu befolgen. Sie hat ebenfalls eine Ärztin oder einen Arzt beizuziehen, wenn die Frau oder
@@ -381,17 +400,6 @@ deren Angehörige dies verlangen.
 Den Hebammen und Wochenbettschwestern sind Handlungen verboten, die Ärztinnen und Ärzten vorbehalten sind. Die Verabreichung
 von Medikamenten während Schwangerschaft, Geburt und Wochenbett ist ihnen nur auf ärztliche Anordnung hin gestattet. Davon ausgenommen sind Vitamine und Spurenelemente, die Schmerzmittelabgabe unter der Geburt und die Abgabe von Uterotonikas im Wochenbett. Die Hebammen führen die für einen Notfall erforderlichen Medikamente bei jedem beruflichen Einsatz mit und sind befugt, diese bis
 zum Eintreffen ärztlicher Hilfe fachkompetent anzuwenden.
-
-7)
-
-§ 18 Abs. 2: Siehe Fussnote 2.
-
-9
-1. 10. 2004 68
-
-310.150
-
-Medizinalpersonen
 
 6. logopädinnen und logopäden
 
@@ -409,28 +417,24 @@ die Beherrschung einer deutschschweizerischen Mundart oder derjenigen Sprache, i
 Die Tätigkeit der Logopädinnen und Logopäden besteht in Prävention, Beratung, Abklärung und Behandlung von Störungen der gesprochenen und der geschriebenen Sprache sowie der Stimme und des
 Schluckvorganges infolge Geburtsgebrechen, Entwicklungsauffälligkeiten, Krankheit oder Unfall.
 
+10
+
+Nicht-ärztliche Medizinalberufe: V
+
+310.150
+
 7. medizinische masseurinnen und masseure
 
 Fähigkeitsausweis und Befugnisse
 § 21. Als Fähigkeitsausweis gilt das Diplom in medizinischer Massage nach mindestens zwei Ausbildungsjahren gemäss den vom Schweizerischen Roten Kreuz erlassenen Ausbildungsbestimmungen oder ein
 vom SRK als gleichwertig anerkannter Ausbildungsausweis. Voraussetzung ist, dass die medizinische Masseurin oder der medizinische
-Masseur beim SRK registriert und im Besitze des Anerkennungsausweises ist.8)
+Masseur beim SRK registriert und im Besitze des Anerkennungsausweises ist.10)
 2
 Therapieanwendungen an akuterkrankten, chronischkranken, verletzten oder in Rehabilitation befindlichen Personen dürfen nur auf
 Zuweisung einer praxisberechtigten Ärztin oder eines praxisberechtigten Arztes, einer Spitalärztin oder eines Spitalarztes oder einer oder
 eines zur Praxisausübung berechtigten Chiropraktorin oder Chiropraktors vorgenommen werden. Die Planung der therapeutischen
 Massnahmen und die Auswahl der geeigneten Techniken und Mittel erfolgen aufgrund einer berufsbezogenen Befunderhebung gemäss der
 ärztlichen oder chiropraktorischen Zuweisung.
-
-8)
-
-§ 21 Abs. 1 in der Fassung des RRB vom 13. 11. 2001 (wirksam seit 18. 11. 2001).
-
-10
-
-Nicht-ärztliche Medizinalberufe: V
-
-310.150
 
 8. osteopathinnen und osteopathen
 
@@ -440,6 +444,18 @@ und Osteopathen anerkanntes Diplom, soweit es den bundesrechtlichen Vorschriften
 2
 Die Osteopathinnen und Osteopathen dürfen auf ihrem Fachgebiet
 Patientinnen und Patienten selbständig oder auf ärztliche Überweisung hin behandeln. Sie sind befugt, osteopathische Diagnosen zu stellen.
+
+10)
+
+§ 21 Abs. 1 in der Fassung des RRB vom 13. 11. 2001 (wirksam seit 18. 11.
+2001).
+
+11
+1. 5. 2007 76
+
+310.150
+
+Medizinalpersonen
 
 9. physiotherapeutinnen und physiotherapeuten
 
@@ -454,13 +470,6 @@ Zuweisung einer praxisberechtigten Ärztin oder eines praxisberechtigten Arztes,
 eines zur Praxisausübung berechtigten Chiropraktorin oder Chiropraktors vorgenommen werden. Die Planung der therapeutischen
 Massnahmen und die Auswahl der geeigneten Techniken und Mittel erfolgen aufgrund einer berufsbezogenen Befunderhebung gemäss der
 ärztlichen oder chiropraktorischen Zuweisung.
-
-11
-1. 10. 2004 68
-
-310.150
-
-Medizinalpersonen
 
 10. podologinnen und podologen
 (medizinische fusspflegerinnen und fusspfleger)
@@ -486,6 +495,12 @@ traumatischen Verletzungen;
 d) das Anbringen von Entlastungsorthesen und -verbänden;
 e) das Anwenden und Abgeben von Fussbandagen, -einlagen, -stützen und Kompressionsstrümpfen.
 
+12
+
+Nicht-ärztliche Medizinalberufe: V
+
+310.150
+
 11. zahntechnikerinnen und zahntechniker
 
 Fähigkeitsausweis und Tätigkeitsbereich
@@ -502,25 +517,40 @@ für konservierende, orthodontische, chirurgische und paradontale Behandlungen. 
 ausdrückliche Anweisung der behandelnden Zahnärztin oder des behandelnden Zahnarztes darf die Zahntechnikerin oder der Zahntechniker zahntechnische Aktivitäten wie Farbwahl, Farbkorrektur und
 Farbeinprobe an der Patientin oder am Patienten direkt vornehmen.
 
-12
-
-Nicht-ärztliche Medizinalberufe: V
-
-310.150
-
 D. Schlussbestimmungen
 Aufsicht, ergänzende Erlasse
-§ 26.9) Die Ausübenden von nicht-ärztlichen Medizinalberufen unterstehen der Aufsicht und Kontrolle der Gesundheitsdienste. Diese
+§ 26.11) Die Ausübenden von nicht-ärztlichen Medizinalberufen unterstehen der Aufsicht und Kontrolle der Gesundheitsdienste. Diese
 können zur Überprüfung einer einwandfreien Berufsausübung jederzeit Inspektionen in den Räumlichkeiten der Bewilligungsinhaberinnen und -inhaber durchführen und von diesen sowie von deren Personal Auskünfte über die Tätigkeit verlangen.
 2
 Die Gesundheitsdienste sind zudem befugt, im Rahmen dieser
-Inspektionen Patientendossiers (in der Regel mit Einverständnis der
-betroffenen Patientin oder des betroffenen Patienten), Geschäftsakten
-und andere Praxisunterlagen zur Klärung eines Sachverhaltes und/
-oder zur Beweissicherung einzusehen und vorübergehend zu beschlagnahmen. Zur Einsicht in Patientendossiers sind nur der kantonsärztliche Dienst und/oder das Institut für Rechtsmedizin befugt. Falls notwendig können die Organe der Polizei um Rechtshilfe angegangen
-werden.
+Inspektionen Patientendossiers (nur mit Einverständnis der betroffenen Patientin oder des betroffenen Patienten), Geschäftsakten und andere Praxisunterlagen zur Klärung eines Sachverhaltes und/oder zur
+Beweissicherung einzusehen und vorübergehend zu beschlagnahmen.
+Ohne Einverständnis der betroffenen Patientin oder des betroffenen
+Patienten sind zur Einsicht in das jeweilige Patientendossier nur der
+kantonsärztliche Dienst, die Direktorin oder der Direktor der Öffentlichen Zahnkliniken und/oder das Institut für Rechtsmedizin befugt.
+Falls notwendig können die Organe der Polizei um Rechtshilfe angegangen werden.
 3
-Das Sanitätsdepartement erlässt die notwendigen Ausführungsbestimmungen.
+Das
+Gesundheitsdepartement12)
+erlässt
+die
+notwendigen
+Ausführungsbestimmungen.
+11)
+
+§ 26: Abs. 1 und 3 in der Fassung des RRB vom 4. 5. 2004 (wirksam seit 9. 5.
+2004); Abs. 2 in der Fassung des RRB vom 13. 3. 2007 (wirksam seit 18. 3.
+2007).
+12)
+§ 26 Abs. 3: Siehe Fussnote 5.
+
+13
+1. 5. 2007 76
+
+310.150
+
+Medizinalpersonen
+
 Gebühren
 § 27. Für die Erteilung der Bewilligungen werden Gebühren erhoben.
 2
@@ -532,25 +562,11 @@ Strafbestimmung
 § 29. Bisher erteilte Bewilligungen zur Ausübung von Berufen gemäss § 3 lit. a, e–g und i–l dieser Verordnung behalten ihre Gültigkeit.
 2
 Inhaberinnen und Inhaber provisorisch erteilter Bewilligungen gemäss § 3 lit. c und d hievor haben innert einer Frist von drei Monaten
-nach Wirksamwerden dieser Verordnung beim Gesundheitsamt10) Antrag auf Erteilung einer definitiven Bewilligung zu stellen. Nach Ablauf
+nach Wirksamwerden dieser Verordnung beim Gesundheitsamt13) Antrag auf Erteilung einer definitiven Bewilligung zu stellen. Nach Ablauf
 dieser Frist nicht erneuerte Bewilligungen werden ungültig.
 3
 Für Bewilligungen gemäss Abs. 2 sind die ordentlichen Gebühren zu
 entrichten.
-
-9)
-10)
-
-§ 26 in der Fassung des RRB vom 4. 5. 2004 (wirksam seit 9. 5. 2004).
-§ 29: Siehe Fussnote 2.
-
-13
-1. 10. 2004 68
-
-310.150
-
-Medizinalpersonen
-
 Aufhebung bisherigen Rechts
 § 30. Mit dem Erlass dieser Verordnung werden folgende Erlasse aufgehoben:
 a) Verordnung betreffend verschiedene Arten niederer Heilpersonen vom 27. Juni 1945;
@@ -566,12 +582,24 @@ i) Verordnung betreffend die Fusspflege vom 12. Mai 1936;
 k) Verordnung betreffend die freiberufliche Tätigkeit als Hebamme
 und als Wochenbettschwester (Hebammenverordnung) vom
 5. Juni 1990.
-Inkrafttreten
-§ 31. Diese Verordnung ist zu publizieren; sie wird am 1. Januar 1999
-wirksam.11)
 
-11)
+13)
 
 14
 
+§ 29: Siehe Fussnote 2.
+
+Nicht-ärztliche Medizinalberufe: V
+
+310.150
+
+Inkrafttreten
+§ 31. Diese Verordnung ist zu publizieren; sie wird am 1. Januar 1999
+wirksam.14)
+
+14)
+
 Publiziert am 9. 1. 1999.
+
+15
+1. 5. 2007 76
