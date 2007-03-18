@@ -1,22 +1,22 @@
 ---
 jurisdiction: "FR"
 number: "431.62"
-title: "Verordnung über die Aufnahmekapazität der Sektion Human- und Zahnmedizin und die Einführung des Eignungstests für das Medizinstudium an der Universität Freiburg im akademischen Jahr 2006/07"
+title: "Verordnung über die Aufnahmekapazität der Sektion Human- und Zahnmedizin und die Einführung des Eignungstests für das Medizinstudium an der Universität Freiburg im akademischen Jahr 2007/08"
 lang: "fr"
-version: "2006-03-13"
-source: "https://www.lexfind.ch/tolv/19957/fr"
+version: "2007-03-19"
+source: "https://www.lexfind.ch/tolv/19958/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4606"
 format: "pdf"
 ---
 
 431.62
 Ordonnance
-du 13 mars 2006
+du 19 mars 2007
 
 concernant la capacité d’accueil en section de médecine
 humaine et dentaire et l’introduction du test d’aptitudes
 aux études de médecine à l’Université de Fribourg pour
-l’année académique 2006/07
+l’année académique 2007/08
 
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 19 novembre 1997 sur l’Université ;
@@ -31,17 +31,17 @@ mesures ont, par ailleurs, suscité des réactions négatives de la part des
 facultés de médecine qui se trouvent confrontées à un problème majeur
 d’encadrement et de formation, notamment sur le plan des capacités
 cliniques dès le cinquième semestre d’études.
-Dans sa séance du 7 mars 2006, la Conférence universitaire suisse, après
-avoir constaté que les valeurs limites des capacités d’accueil étaient
-dépassées de 20 % et que des transferts d’une université à l’autre ne
-parvenaient pas à résoudre les problèmes posés, a renouvelé sa
-recommandation d’introduire le test d’aptitudes aux études de médecine
-humaine et dentaire dans les cantons universitaires de Zurich, Berne, Bâle
-et Fribourg. L’introduction du test à Fribourg assure à ses étudiants et
-étudiantes la garantie de poursuite des études, au terme de la première ou
-de la deuxième année, dans d’autres universités, sachant que plus de 60 %
-des effectifs continuent leurs études dans les universités alémaniques,
-précisément celles qui ont introduit le test.
+Le 6 mars 2007, la Conférence universitaire suisse, après avoir constaté
+que les valeurs limites des capacités d’accueil étaient dépassées de 20 % et
+que des transferts d’une université à l’autre ne parvenaient pas à résoudre
+les problèmes posés, a renouvelé sa recommandation d’introduire le test
+d’aptitudes aux études de médecine humaine et dentaire dans les cantons
+universitaires de Zurich, Berne, Bâle et Fribourg. L’introduction du test à
+Fribourg assure à ses étudiants et étudiantes la garantie de poursuite des
+études, au terme de la première ou de la deuxième année, dans d’autres
+universités, sachant que plus de 60 % des effectifs continuent leurs études
+dans les universités alémaniques, précisément celles qui ont introduit le
+test.
 Le test d’aptitudes aux études de médecine humaine et dentaire ne sera pas
 organisé pour les personnes candidates qui se sont préinscrites dans les
 1
@@ -52,8 +52,8 @@ Université, capacité d'accueil en médecine humaine et dentaire – O
 
 Universités de Neuchâtel, Lausanne et Genève, lesquelles prennent des
 mesures de sélection intra-universitaire.
-Dans sa séance du 21 février 2006, le Rectorat de l’Université de Fribourg
-a préavisé favorablement l’introduction du test d’aptitudes aux études de
+Dans sa séance du 14 mars 2007, le Rectorat de l’Université de Fribourg a
+préavisé favorablement l’introduction du test d’aptitudes aux études de
 médecine.
 Sur la proposition de la Direction de l’instruction publique, de la culture et
 du sport,
@@ -62,23 +62,26 @@ Arrête :
 Art. 1
 Champ d’application et but
 1 La présente ordonnance s’applique aux études de médecine humaine et
-dentaire à l’Université de Fribourg pour l’année académique 2006/07.
+dentaire à l’Université de Fribourg pour l’année académique 2007/08.
 2 Elle règle la limitation de l’accès aux études de médecine humaine et
 dentaire, fondée sur un test d’aptitudes (ci-après : test).
 Art. 2
 Capacité d’accueil
 Après consultation de l’Université, la capacité d’accueil est fixée, pour
-l’année académique 2006/07, à 103 places en section de médecine humaine
+l’année académique 2007/08, à 103 places en section de médecine humaine
 et à 17 places en première année d’études en section de médecine dentaire.
 Art. 3
+
 Limitation de l’accès aux études
+
 1 Selon l’article 24 de la loi du 19 novembre 1997 sur l’Université, le
+
 Conseil d’Etat peut limiter, d’année en année, l’accès aux études pour
 certains domaines d’enseignement.
 2 Pour que le test soit mis en œuvre, il faut que, en dépit de transferts dans
 d’autres universités, le nombre de personnes candidates aux études de
 médecine humaine et dentaire dépasse la valeur limite de la capacité
-d’accueil. Dans sa séance du 28 octobre 2005, la Conférence universitaire
+d’accueil. Dans sa séance du 12 octobre 2006, la Conférence universitaire
 suisse a déterminé cette valeur limite à raison d’un taux de dépassement de
 la capacité de 20 %.
 Art. 4
@@ -94,24 +97,24 @@ Université, capacité d'accueil en médecine humaine et dentaire – O
 
 Art. 5
 Inscription au test d’aptitudes
-Les personnes candidates au test, préalablement inscrites pour les études de
-médecine humaine et dentaire jusqu’au 15 février 2006 au plus tard et
+Les personnes candidates au test, préalablement inscrites pour les études
+de médecine humaine et dentaire jusqu’au 15 février 2007 au plus tard et
 ayant mentionné l’Université de Fribourg en premier choix, doivent
 s’inscrire auprès du secrétariat général de la Conférence des recteurs des
-universités suisses jusqu’au 23 mai 2006.
+universités suisses jusqu’au 22 mai 2007.
 Art. 6
 Participation aux frais
 1 Les personnes candidates au test doivent s’acquitter d’une participation
 de 200 francs aux frais engagés pour l’organisation et la mise en œuvre du
 test.
 2 Cette participation est versée au secrétariat de la Conférence des recteurs
-des universités suisses, jusqu’au 23 mai 2006. Toute personne ne l’ayant
+des universités suisses, jusqu’au 22 mai 2007. Toute personne ne l’ayant
 pas acquittée dans le délai imparti n’est pas admise à passer le test. Son
 inscription est considérée comme retirée.
 Art. 7
 Date du passage du test d’aptitudes
-Pour l’année académique 2006/07, la date du passage du test est fixée au 7
-juillet 2006.
+Pour l’année académique 2007/08, la date du passage du test est fixée au 6
+juillet 2007.
 Art. 8
 Distribution des places d’études
 1 Le secrétariat général de la Conférence des recteurs des universités
@@ -141,6 +144,7 @@ Université, capacité d'accueil en médecine humaine et dentaire – O
 2 La décision prise au sens de l’alinéa 1 peut faire l’objet d’un recours
 
 auprès de la Commission de recours de l’Université de Fribourg.
+
 Art. 10
 Confirmation de l’inscription
 1 Les personnes candidates qui ont obtenu une place d’études doivent
@@ -151,11 +155,8 @@ d’inscription jusqu’au terme du délai fixé par le Rectorat.
 devient disponible pour les personnes candidates en attente de la même
 volée du test.
 Art. 11
-
 Irrégularités pendant le test
-
 1 Quiconque perturbe le bon déroulement du test peut se voir renvoyer
-
 avant la fin du test par la personne chargée de la surveillance. Le résultat
 du test pris en compte est celui qui est atteint au moment de l’exclusion.
 2 Quiconque essaie d’influer sur le résultat du test en usant de procédés
@@ -174,6 +175,6 @@ décision susceptible de recours auprès de la Commission de recours de
 l’Université.
 Art. 12
 Entrée en vigueur
-Cette ordonnance entre en vigueur le 13 mars 2006.
+Cette ordonnance entre en vigueur le 19 mars 2007.
 
 4
