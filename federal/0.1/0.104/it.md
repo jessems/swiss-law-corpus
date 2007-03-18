@@ -4,8 +4,8 @@ sr: "0.104"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164"
 title: "Convenzione internazionale del 21 dicembre 1965 sull'eliminazione di ogni forma di discriminazione razziale"
 lang: "it"
-version: "2003-06-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164/20030619/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1164_1164_1164-20030619-it-pdf-a.pdf"
+version: "2007-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164/20070319/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1164_1164_1164-20070319-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,13 +21,12 @@ Approvata dall’Assemblea federale il 9 marzo 19932
 Istrumento di adesione depositato dalla Svizzera il 29 novembre 1994
 Entrata in vigore per la Svizzera il 29 dicembre 1994
 
-(Stato 18 gennaio 2005)
+(Stato 19 marzo 2007)
 
 Gli Stati Parti della presente Convenzione,
 Considerando che lo Statuto delle Nazioni Unite3 è basato sui principi della dignità e
 dell’eguaglianza di tutti gli esseri umani, e che tutti gli Stati membri si sono impegnati
-ad agire, sia congiuntamente sia separatamente in collaborazione con
-l’Organizzazione, allo scopo di raggiungere uno degli obiettivi delle Nazioni Unite, e
+ad agire, sia congiuntamente sia separatamente in collaborazione con l’Organizzazione, allo scopo di raggiungere uno degli obiettivi delle Nazioni Unite, e
 precisamente: sviluppare ed incoraggiare il rispetto universale ed effettivo dei diritti
 dell’uomo e delle libertà fondamentali per tutti, senza distinzione di razza, sesso,
 lingua o religione,
@@ -73,7 +72,8 @@ razza, il colore o l’origine etnica costituisce un ostacolo alle amichevoli e 
 relazioni tra le Nazioni ed è suscettibile di turbare la pace e la sicurezza tra i popoli
 nonché la coesistenza armoniosa degli individui che vivono all’interno di uno stesso
 Stato,
-Convinti che l’esistenza di barriere razziali è incompatibile con gli ideali di ogni società umana,
+Convinti che l’esistenza di barriere razziali è incompatibile con gli ideali di ogni
+società umana,
 Allarmati dalle manifestazioni di discriminazione razziale che hanno ancora luogo in
 certe regioni del mondo e dalle politiche dei governi fondate sulla superiorità o
 sull’odio razziale, quali le politiche di «apartheid», di segregazione o di separazione,
@@ -114,8 +114,7 @@ si tratti dei propri cittadini o dei non-cittadini.
 contrastante con le disposizioni legislative degli Stati parti della Convenzione e che si
 riferiscono alla nazionalità, alla cittadinanza o alla naturalizzazione, a condizione che
 tali disposizioni non siano discriminatorie nei confronti di una particolare nazionalità.
-4. Le speciali misure adottate al solo scopo di assicurare convenientemente il
-progresso di alcuni gruppi razziali od etnici o di individui cui occorra la protezione
+4. Le speciali misure adottate al solo scopo di assicurare convenientemente il progresso di alcuni gruppi razziali od etnici o di individui cui occorra la protezione
 necessaria per permettere loro il godimento e l’esercizio dei diritti dell’uomo e delle
 libertà fondamentali in condizioni di eguaglianza non sono considerate misure di
 discriminazione razziale, a condizione tuttavia che tali misure non abbiano come
@@ -126,9 +125,9 @@ continuare, con tutti i mezzi adeguati e senza indugio, una politica tendente ad
 e, a tale scopo:
 a)
 
-ogni Stato contraente si impegna a non porre in opera atti o pratiche di discriminazione razziale verso individui, gruppi di individui od istituzioni ed a
-fare in modo che tutte le pubbliche attività e le pubbliche istituzioni, nazionali
-e locali, si uniformino a tale obbligo;
+ogni Stato contraente si impegna a non porre in opera atti o pratiche di
+discriminazione razziale verso individui, gruppi di individui od istituzioni ed
+a fare in modo che tutte le pubbliche attività e le pubbliche istituzioni, nazionali e locali, si uniformino a tale obbligo;
 
 h)
 
@@ -137,7 +136,8 @@ la discriminazione razziale praticata da qualsiasi individuo od organizzazione;
 
 c)
 
-ogni Stato contraente deve adottare delle efficaci misure per rivedere le politiche governative nazionali e locali e per modificare, abrogare o annullare
+ogni Stato contraente deve adottare delle efficaci misure per rivedere le
+politiche governative nazionali e locali e per modificare, abrogare o annullare
 ogni legge ed ogni disposizione regolamentare che abbia il risultato di creare
 la discriminazione o perpetuarla ove esista;
 
@@ -189,8 +189,8 @@ ogni aiuto apportato ad attività razzistiche, compreso il loro finanziamento;
 b)
 
 a dichiarare illegali ed a vietare le organizzazioni e le attività di propaganda
-organizzate ed ogni altro tipo di attività di propaganda che incitino alla discriminazione razziale e che l’incoraggino, nonché a dichiarare reato punibile
-dalla legge la partecipazione a tali organizzazioni od a tali attività;
+organizzate ed ogni altro tipo di attività di propaganda che incitino alla
+discriminazione razziale e che l’incoraggino, nonché a dichiarare reato punibile dalla legge la partecipazione a tali organizzazioni od a tali attività;
 
 c)
 
@@ -253,8 +253,7 @@ salario uguale a parità di lavoro uguale, ad una remunerazione equa e
 soddisfacente,
 ii) il diritto di fondare dei sindacati e di iscriversi a sindacati,
 iii) il diritto all’alloggio,
-iv) il diritto alla sanità, alle cure mediche, alla previdenza sociale ed ai
-servizi sociali,
+iv) il diritto alla sanità, alle cure mediche, alla previdenza sociale ed ai servizi sociali,
 v) il diritto all’educazione ed alla formazione professionale,
 vi) il diritto di partecipare in condizioni di parità alle attività culturali;
 
@@ -294,8 +293,7 @@ geografica e della rappresentanza delle varie forme di civiltà nonché dei più
 2. I membri del Comitato sono eletti a scrutinio segreto dalla lista di candidati designati dagli Stati contraenti. Ogni Stato contraente può designare un candidato scelto
 tra i propri cittadini.
 3. La prima elezione avrà luogo sei mesi dopo la data di entrata in vigore della presente Convenzione. Almeno tre mesi prima della data di ogni elezione, il Segretario
-generale dell’Organizzazione delle Nazioni Unite invia agli Stati contraenti una
-lettera per invitarli a presentare le proprie candidature entro un termine di due mesi. Il
+generale dell’Organizzazione delle Nazioni Unite invia agli Stati contraenti una lettera per invitarli a presentare le proprie candidature entro un termine di due mesi. Il
 Segretario generale compila una lista per ordine alfabetico di tutti i candidati così
 designati, con l’indicazione degli Stati contraenti che li hanno designati, e la comunica agli Stati contraenti.
 4. I membri del Comitato sono eletti nel corso di una riunione degli Stati contraenti,
@@ -307,8 +305,7 @@ voti e la maggioranza assoluta dei voti dei rappresentanti degli Stati contraent
 
 I membri del Comitato restano in carica quattro anni. Tuttavia, il mandato di
 nove tra i membri eletti nel corso della prima elezione avrà termine dopo due
-anni; subito dopo la prima elezione, il nome di questi nove membri sarà
-sorteggiato dal Presidente del Comitato.
+anni; subito dopo la prima elezione, il nome di questi nove membri sarà sorteggiato dal Presidente del Comitato.
 
 b)
 
@@ -431,8 +428,7 @@ questioni di fatto relative alla vertenza tra le parti e con le raccomandazioni 
 più opportune per giungere ad un’amichevole risoluzione della controversia.
 2. Il Presidente del Comitato trasmette il rapporto della Commissione a ciascuno
 degli Stati parti nella controversia. 1 detti Stati fanno conoscere al Presidente del
-Comitato, entro il termine di tre mesi, se accettano o meno le raccomandazioni
-contenute nel rapporto della Commissione.
+Comitato, entro il termine di tre mesi, se accettano o meno le raccomandazioni contenute nel rapporto della Commissione.
 3. Allo spirare dei termine di cui al paragrafo 2 del presente articolo, il Presidente del
 Comitato comunica il rapporto della Commissione nonché le dichiarazioni degli Stati
 parti interessati agli altri Stati parti della Convenzione.
@@ -455,8 +451,10 @@ dell’Organizzazione delle Nazioni Unite che ne invia copia agli altri Stati co
 La dichiarazione può essere ritirata in qualsiasi momento mediante notifica indirizzata
 al Segretario generale, ma tale ritiro non influisce in alcun modo sulle comunicazioni
 delle quali il Comitato è già investito.
-4. L’Organismo istituito o designato conformemente al paragrafo 2 del presente articolo dovrà tenere un registro delle petizioni e copie del registro certificate conformi
-saranno depositate ogni anno presso il Segretario generale per il tramite dei competenti canali, restando inteso che il contenuto delle dette copie non verrà reso pubblico.
+4. L’Organismo istituito o designato conformemente al paragrafo 2 del presente
+articolo dovrà tenere un registro delle petizioni e copie del registro certificate conformi saranno depositate ogni anno presso il Segretario generale per il tramite dei
+competenti canali, restando inteso che il contenuto delle dette copie non verrà reso
+pubblico.
 5. Chi abbia rivolto una petizione e non riesca ad avere soddisfazione dell’Organismo
 istituito o designato conformemente al paragrafo 2 del presente articolo, ha il diritto di
 inviare in merito, entro sei mesi, una comunicazione al Comitato.
@@ -470,15 +468,15 @@ Diritti dell’uomo e libertà fondamentali
 6. a)
 
 Il Comitato, sottopone a titolo confidenziale qualsiasi comunicazione che gli
-venga inviata all’attenzione dello Stato contraente che si suppone abbia
-violato una qualsiasi delle disposizioni della Convenzione, ma l’identità
+venga inviata all’attenzione dello Stato contraente che si suppone abbia violato una qualsiasi delle disposizioni della Convenzione, ma l’identità
 dell’individuo o dei gruppi di individui interessati non dovrà essere rivelata
 senza il consenso esplicito di detto individuo o dei detto gruppo di individui. Il
 Comitato non riceve comunicazioni anonime.
 
 b)
 
-Entro i tre mesi seguenti lo Stato in questione comunica per iscritto al Comitato le proprie giustificazioni o dichiarazioni a chiarimento del problema
+Entro i tre mesi seguenti lo Stato in questione comunica per iscritto al
+Comitato le proprie giustificazioni o dichiarazioni a chiarimento del problema
 con indicate, ove occorra, le misure eventualmente adottate per porre rimedio
 alla situazione.
 
@@ -503,9 +501,9 @@ fatte in conformità del paragrafo 1 del presente articolo.
 Art. 15
 1. In attesa che vengano realizzati gli obiettivi della Dichiarazione sulla concessione
 dell’indipendenza ai Paesi ed ai popoli coloniali, contenuta nella Risoluzione 1514
-(XV) dell’Assemblea generale dell’Organizzazione delle Nazioni Unite, in data 14
-dicembre 1960, le disposizioni della presente Convenzione non limitano per nulla il
-diritto di petizione accordato a tali popoli da altri strumenti internazionali o
+(XV) dell’Assemblea generale dell’Organizzazione delle Nazioni Unite, in data
+14 dicembre 1960, le disposizioni della presente Convenzione non limitano per nulla
+il diritto di petizione accordato a tali popoli da altri strumenti internazionali o
 dall’Organizzazione delle Nazioni Unite o dalle sue istituzioni specializzate.
 2. a)
 
@@ -595,8 +593,10 @@ inviata al Segretario generale dell’Organizzazione delle Nazioni Unite. La den
 avrà effetto un anno dopo la data in cui il Segretario generale ne avrà ricevuto notifica.
 Art. 22
 Ogni controversia tra due o più Stati contraenti in merito all’interpretazione o
-all’applicazione della presente Convenzione, che non sia stata definita mediante negoziati o a mezzo di procedure espressamente previste dalla detta Convenzione, sarà
-portata, a richiesta di una qualsiasi delle parti in controversia, dinanzi alla Corte internazionale dì giustizia perché essa decida in merito, a meno che le parti in controversia non convengano di definire la questione altrimenti.
+all’applicazione della presente Convenzione, che non sia stata definita mediante
+negoziati o a mezzo di procedure espressamente previste dalla detta Convenzione,
+sarà portata, a richiesta di una qualsiasi delle parti in controversia, dinanzi alla Corte
+internazionale dì giustizia perché essa decida in merito, a meno che le parti in controversia non convengano di definire la questione altrimenti.
 
 12
 
@@ -634,7 +634,8 @@ delle denunce notificate in base all’articolo 21.
 
 Art. 25
 1. La presente Convenzione, i cui testi inglese, cinese, spagnolo, francese e russo
-fanno egualmente fede, sarà depositata negli archivi dell’Organizzazione delle Nazioni Unite.
+fanno egualmente fede, sarà depositata negli archivi dell’Organizzazione delle
+Nazioni Unite.
 2. Il Segretario generale dell’Organizzazione delle Nazioni Unite farà avere una
 copia della presente Convenzione certificata conforme a tutti gli Stati appartenenti ad
 una qualsiasi delle categorie citate al paragrafo 1 dell’articolo 17 della Convenzione.
@@ -650,7 +651,7 @@ Fatto a New York, il ventun dicembre millenovecentosessantacinque.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo d'applicazione della convenzione il 12 ottobre 2004
+Campo d’applicazione della Convenzione il 19 marzo 20076
 Stati partecipanti
 
 Ratifica
@@ -660,7 +661,8 @@ successione (S)
 
 Afghanistan*
 Albania
-Algeria*
+Algeria
+Andorra
 Antigua e Barbuda*
 Arabia Saudita*
 Argentina
@@ -687,6 +689,7 @@ Cambogia
 Camerun
 Canada**
 Capo Verde
+Ceca, Repubblica
 Ciad
 Cile
 Cina*
@@ -695,12 +698,11 @@ Macao
 Cipro**
 Colombia
 Comore
-Congo (Brazzaville)
-Congo (Kinshasa)
 
 6 luglio
 11 maggio
 14 febbraio
+22 settembre
 25 ottobre
 23 settembre
 2 ottobre
@@ -727,6 +729,7 @@ Congo (Kinshasa)
 24 giugno
 14 ottobre
 3 ottobre
+22 febbraio
 17 agosto
 20 ottobre
 29 dicembre
@@ -735,8 +738,8 @@ Congo (Kinshasa)
 21 aprile
 2 settembre
 27 settembre
-11 luglio
-21 aprile
+
+6
 
 14
 
@@ -745,6 +748,7 @@ Entrata in vigore
 1983 A
 1994 A
 1972
+2006
 1988 S
 1997 A
 1968
@@ -771,6 +775,7 @@ Entrata in vigore
 1971
 1970
 1979 A
+1993 S
 1977 A
 1971
 1981 A
@@ -779,88 +784,74 @@ Entrata in vigore
 1967
 1981
 2004
-1988 A
-1976 A
 
 5 agosto
+1983
 10 giugno
-15 marzo
-1° novembre
-23 ottobre
-4 gennaio
-23 luglio
-30 ottobre
-8 giugno
-15 settembre
-10 luglio
-26 aprile
-11 luglio
-8 dicembre
-8 maggio
-6 settembre
-14 dicembre
-30 dicembre
-22 ottobre
-6 marzo
-22 marzo
-4 gennaio
-4 gennaio
-17 agosto
-26 novembre
-28 dicembre
-24 luglio
-13 novembre
-2 novembre
-16 settembre
-19 novembre
-28 gennaio
-1° luglio
-20 dicembre
-4 gennaio
-2 ottobre
-27 ottobre
-10 agosto
-21 maggio
-
-1983
 1994
+15 marzo
 1972
-1981
+22 ottobre
+2006
+1° novembre 1981
+23 ottobre
 1997
+4 gennaio
 1969
+23 luglio
 1993
+30 ottobre
 1975
+8 giugno
 1972
-1996
+15 settembre 1996
+10 luglio
 1973
+26 aprile
 1990
+11 luglio
 1979
-1972
+8 dicembre 1972
+8 maggio
 1969
-1975
-2001
-2001
+6 settembre 1975
+14 dicembre 2001
+30 dicembre 2001
+22 ottobre
 1970
+6 marzo
 1992
+22 marzo
 1974
+4 gennaio
 1969
+4 gennaio
 1969
+17 agosto
 1974
-1977
-1983
+26 novembre 1977
+28 dicembre 1983
+24 luglio
 1971
-1970
-1979
-1977
-1971
+13 novembre 1970
+2 novembre 1979
+1° gennaio 1993
+16 settembre 1977
+19 novembre 1971
+28 gennaio
 1982
+1° luglio
 1997
-1999
+20 dicembre 1999
+4 gennaio
 1969
+2 ottobre
 1981
+27 ottobre
 2004
-1988
-1976
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet
+del DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 0.104
 
@@ -873,12 +864,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Congo (Brazzaville)
+Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
+Côte d’Ivoire
 Croazia
 Cuba*
-Côte d'Ivoire
 Danimarca* **
+Dominicana, Repubblica
 Ecuador
 Egitto*
 El Salvador
@@ -893,7 +887,7 @@ Francia* **
 Gabon
 Gambia
 Georgia
-Germania* **
+Germania**
 Ghana
 Giamaica*
 Giappone*
@@ -902,7 +896,7 @@ Grecia
 Guatemala
 Guinea
 Guinea equatoriale*
-Guyana
+Guyana*
 Haiti
 Honduras
 India*
@@ -914,14 +908,16 @@ Islanda
 Israele*
 Italia* **
 Kazakstan
-Kenya
 
+11 luglio
+21 aprile
 5 dicembre
 16 gennaio
+4 gennaio
 12 ottobre
 15 febbraio
-4 gennaio
 9 dicembre
+25 maggio
 22 settembre
 1° maggio
 30 novembre
@@ -957,16 +953,18 @@ Kenya
 3 gennaio
 5 gennaio
 26 agosto
-13 settembre
 
 Entrata in vigore
 
+1988 A
+1976 A
 1978
 1967
+1973 A
 1992 S
 1972
-1973 A
 1971
+1983 A
 1966 A
 1967
 1979 A
@@ -1002,14 +1000,16 @@ Entrata in vigore
 1979
 1976
 1998 A
-2001 A
 
+10 agosto
+21 maggio
 4 gennaio
 4 gennaio
+3 febbraio
 8 ottobre
 16 marzo
-3 febbraio
 8 gennaio
+24 giugno
 4 gennaio
 4 gennaio
 30 dicembre
@@ -1045,14 +1045,16 @@ Entrata in vigore
 2 febbraio
 4 febbraio
 25 settembre
-13 ottobre
 
+1988
+1976
 1979
 1969
+1973
 1991
 1972
-1973
 1972
+1983
 1969
 1969
 1979
@@ -1088,8 +1090,6 @@ Entrata in vigore
 1979
 1976
 1998
-2001
-
 15
 
 0.104
@@ -1103,6 +1103,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Kenya
 Kirghizistan
 Kuwait*
 Laos
@@ -1127,6 +1128,7 @@ Messico**
 Moldova
 Monaco*
 Mongolia*
+Montenegro
 Mozambico*
 Namibia
 Nepal*
@@ -1140,11 +1142,13 @@ Paesi Bassi**
 Pakistan
 Panama
 Papua Nuova Guinea*
+Paraguay
 Perù
 Polonia*
 Portogallo
 Qatar
 
+13 settembre
 5 settembre
 15 ottobre
 22 febbraio
@@ -1169,6 +1173,7 @@ Qatar
 26 gennaio
 27 settembre
 6 agosto
+23 ottobre
 18 aprile
 11 novembre
 30 gennaio
@@ -1182,6 +1187,7 @@ Qatar
 21 settembre
 16 agosto
 27 gennaio
+18 agosto
 29 settembre
 5 dicembre
 24 agosto
@@ -1191,6 +1197,7 @@ Qatar
 
 Entrata in vigore
 
+2001 A
 1997 A
 1968 A
 1974 A
@@ -1215,6 +1222,7 @@ Entrata in vigore
 1993 A
 1995 A
 1969
+2006 S
 1983 A
 1982 A
 1971 A
@@ -1228,11 +1236,13 @@ Entrata in vigore
 1966
 1967
 1982 A
+2003
 1971
 1968
 1982 A
 1976 A
 
+13 ottobre
 5 ottobre
 4 gennaio
 24 marzo
@@ -1257,6 +1267,7 @@ Entrata in vigore
 25 febbraio
 27 ottobre
 5 settembre
+3 giugno
 18 maggio
 11 dicembre
 1° marzo
@@ -1270,11 +1281,13 @@ Entrata in vigore
 4 gennaio
 4 gennaio
 26 febbraio
+17 settembre
 29 ottobre
 4 gennaio
 23 settembre
 21 agosto
 
+2001
 1997
 1969
 1974
@@ -1299,6 +1312,7 @@ Entrata in vigore
 1993
 1995
 1969
+2006
 1983
 1982
 1971
@@ -1312,6 +1326,7 @@ Entrata in vigore
 1969
 1969
 1982
+2003
 1971
 1969
 1982
@@ -1331,11 +1346,10 @@ successione (S)
 Regno Unito* **
 Anguilla
 Rep. Centrafricana
-Repubblica Ceca
-Repubblica Dominicana
 Romania* **
 Ruanda*
 Russia*
+Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
 Salomone, Isole
@@ -1343,7 +1357,7 @@ San Marino
 Santa Sede
 Seicelle
 Senegal
-Serbia e Montenegro*
+Serbia
 Sierra Leone
 Siria*
 Slovacchia
@@ -1352,7 +1366,7 @@ Somalia
 Spagna**
 Sri Lanka
 Stati Uniti*
-Sudafrica*
+Sudafrica
 Sudan
 Suriname
 Svezia**
@@ -1361,6 +1375,7 @@ Swaziland
 Tagikistan
 Tanzania
 Thailandia*
+Timor–Leste
 Togo
 Tonga*
 Trinidad e Tobago
@@ -1370,15 +1385,16 @@ Turkmenistan
 Ucraina*
 Uganda
 Ungheria*
+Uruguay
+Uzbekistan
 
 7 marzo
 7 marzo
 16 marzo
-22 febbraio
-25 maggio
 15 settembre
 16 aprile
 4 febbraio
+13 ottobre
 14 febbraio
 9 novembre
 17 marzo
@@ -1404,6 +1420,7 @@ Ungheria*
 11 gennaio
 27 ottobre
 28 gennaio
+16 aprile
 1° settembre
 16 febbraio
 4 ottobre
@@ -1413,17 +1430,18 @@ Ungheria*
 7 marzo
 21 novembre
 4 maggio
+30 agosto
+28 settembre
 
 Entrata in vigore
 
 1969
 1969
 1971
-1993 S
-1983 A
 1970 A
 1975 A
 1969
+2006 A
 1990 S
 1981 A
 1982 S
@@ -1449,6 +1467,7 @@ Entrata in vigore
 1995 A
 1972 A
 2003 A
+2003 A
 1972 A
 1972 A
 1973
@@ -1458,15 +1477,16 @@ Entrata in vigore
 1969
 1980 A
 1967
+1968
+1995 A
 
 6 aprile
 6 aprile
 15 aprile
-1° gennaio
-24 giugno
 15 ottobre
 16 maggio
 6 marzo
+12 novembre
 22 febbraio
 9 dicembre
 7 luglio
@@ -1492,6 +1512,7 @@ Entrata in vigore
 10 febbraio
 26 novembre
 27 febbraio
+16 maggio
 1° ottobre
 17 marzo
 3 novembre
@@ -1501,15 +1522,16 @@ Entrata in vigore
 6 aprile
 21 dicembre
 4 gennaio
+4 gennaio
+28 ottobre
 
 1969
 1969
 1971
-1993
-1983
 1970
 1975
 1969
+2006
 1979
 1981
 1978
@@ -1535,6 +1557,7 @@ Entrata in vigore
 1995
 1972
 2003
+2003
 1972
 1972
 1973
@@ -1544,7 +1567,8 @@ Entrata in vigore
 1969
 1980
 1969
-
+1969
+1995
 17
 
 0.104
@@ -1558,16 +1582,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Uruguay
-Uzbekistan
 Venezuela
 Vietnam*
 Yemen*
 Zambia
 Zimbabwe
 
-30 agosto
-28 settembre
 10 ottobre
 9 giugno
 18 ottobre
@@ -1576,8 +1596,6 @@ Zimbabwe
 
 Entrata in vigore
 
-1968
-1995 A
 1967
 1982 A
 1972 A
@@ -1585,37 +1603,41 @@ Entrata in vigore
 1991 A
 
 4 gennaio
-28 ottobre
-4 gennaio
 9 luglio
 17 novembre
 5 marzo
 12 giugno
 
 1969
-1995
-1969
 1982
 1972
 1972
 1991
 
-* Riserve e dichiarazioni, vedi qui appresso.
-** Obiezioni, vedi qui appresso.
-Le riserve, dichiarazioni e obiezioni, ad eccezione della riserva e delle dichiarazioni della
-Svizzera, non sono pubblicate nella RU. I testi francesi e inglesi si possono consultare sul Sito
-Internet dell’Organizzazione della Nazioni Unite: http://untreaty.un.org/ od ottenere presso
-la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003
-Berna.
+* Riserve e dichiarazioni.
+** Obiezioni.
+Le riserve, dichiarazioni e obiezioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. I testi francesi e inglesi si possono consultare sul sito Internet
+dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ od ottenere presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
+3003 Berna.
+
+18
+
+Eliminazione d'ogni di discriminazione razziale
+
+0.104
 
 Stati che, conformemente all’articolo 14 della Convenzione,
 hanno riconosciuto la competenza del Comitato per l’eliminazione della
 discriminazione razziale
 Algeria
+Andorra
+Argentina
 Australia
 Austria
 Azerbaigian
 Belgio
+Bolivia
 Brasile
 Bulgaria
 Cile
@@ -1625,6 +1647,7 @@ Danimarca
 Ecuador
 Finlandia
 Francia
+Georgia
 Germania
 Irlanda
 Islanda
@@ -1633,11 +1656,11 @@ Liechtenstein
 Lussemburgo
 Macedonia
 Malta
+
+Marocco
 Messico
-
-18
-
 Monaco
+Montenegro
 Norvegia
 Paesi Bassi
 Perù
@@ -1648,7 +1671,7 @@ Repubblica di Corea
 Romania
 Russia
 Senegal
-Serbia e Montenegro
+Serbia
 Slovacchia
 Slovenia
 Spagna
@@ -1660,12 +1683,8 @@ Ungheria
 Uruguay
 Venezuela
 
-Eliminazione d'ogni di discriminazione razziale
-
-0.104
-
 Riserve e dichiarazioni
-Svizzera6
+Svizzera7
 a) Riserva all’articolo 4:
 La Svizzera si riserva il diritto di adottare le misure legislative necessarie
 all’applicazione dell’articolo 4 tenuto debitamente conto della libertà di opinione e di
@@ -1674,21 +1693,21 @@ dell’uomo.
 b) Riserva all’articolo 2 capoverso 1 lettera a:
 La Svizzera si riserva il diritto di applicare le proprie disposizioni legali concernenti
 l’ammissione degli stranieri sul mercato del lavoro svizzero.
-Dichiarazione in virtù dell'art. 14.
-La Svizzera riconosce, in applicazione dell’articolo 14 paragrafo 1 della Convenzione, la competenza del Comitato per l’eliminazione della discriminazione razziale
-(CERD) a ricevere ed esaminare le comunicazioni ai sensi della disposizione summenzionata, sempreché il Comitato esamini le comunicazioni che promanano da una
-persona o da un gruppo di persone unicamente qualora si sia assicurato che il medesimo oggetto non è esaminato o non è stato esaminato nel quadro di un’altra procedura
-d’inchiesta o di conciliazione internazionale.
+7
 
-6
-
-Art. 1 cpv. 1 let. a e b del DF del 9 mar. 1993 (RU 1995 1163; FF 1992 II 217) e DCF del 6
-mar. 2003 (RU 2005 87; FF 2001 5307).
+Art. 1 cpv. 1 let. a e b del DF del 9 mar. 1993 (RU 1995 1163; FF 1992 II 217) e DCF del
+6 mar. 2003 (RU 2005 87; FF 2001 5307).
 
 19
 
 0.104
 
-20
-
 Diritti dell’uomo e libertà fondamentali
+
+Dichiarazione in virtù dell’art. 14.
+La Svizzera riconosce, in applicazione dell’articolo 14 paragrafo 1 della Convenzione, la competenza del Comitato per l’eliminazione della discriminazione razziale
+(CERD) a ricevere ed esaminare le comunicazioni ai sensi della disposizione summenzionata, sempreché il Comitato esamini le comunicazioni che promanano da una
+persona o da un gruppo di persone unicamente qualora si sia assicurato che il medesimo oggetto non è esaminato o non è stato esaminato nel quadro di un’altra procedura
+d’inchiesta o di conciliazione internazionale.
+
+20
