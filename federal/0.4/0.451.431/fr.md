@@ -4,8 +4,8 @@ sr: "0.451.431"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/44"
 title: "Protocole de Cartagena du 29 janvier 2000 sur la prévention des risques biotechnologiques relatif à la Convention sur la diversité biologique (avec annexes)"
 lang: "fr"
-version: "2006-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20060914/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20060914-fr-pdf-a.pdf"
+version: "2007-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20070320/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20070320-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 4 mars 20021
 Instrument de ratification déposé par la Suisse le 26 mars 2003
 Entré en vigueur pour la Suisse le 11 septembre 2003
 
-(Etat le 14 novembre 2006)
+(Etat le 7 mai 2007)
 
 Les Parties au présent Protocole,
 étant Parties à la Convention du 5 juin 1992 sur la diversité biologique2, ci-après dénommée «la Convention»,
@@ -1333,7 +1333,7 @@ géographiques, climatiques et écologiques du milieu récepteur potentiel proba
 
 Prévention des risques biotechnologiques - Prot.
 
-Champ d’application le 14 septembre 20063
+Champ d’application le 7 mai 20073
 Etats parties
 
 Ratification
@@ -1373,6 +1373,7 @@ Communauté européenne
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
+Costa Rica
 Croatie
 Cuba
 Danemarkb
@@ -1380,7 +1381,6 @@ Djibouti
 Dominique
 Egypte
 El Salvador
-Equateur
 
 14 août
 2003 A
@@ -1490,6 +1490,7 @@ Equateur
 13 juillet
 23 mars
 29 juillet
+6 février
 29 août
 17 septembre
 27 août
@@ -1497,12 +1498,12 @@ Equateur
 13 juillet
 23 décembre
 26 septembre
-30 janvier
 
 11 septembre
 11 octobre
 21 juin
 27 octobre
+7 mai
 11 septembre
 11 septembre
 11 septembre
@@ -1510,19 +1511,18 @@ Equateur
 11 octobre
 22 mars
 25 décembre
-11 septembre
 
 2003
 2006
 2005
 2003
+2007
 2003
 2003
 2003
 2003
 2004
 2004
-2003
 2003
 
 3
@@ -1531,6 +1531,7 @@ Equateur
 2006
 2005 A
 2003
+2007
 2002
 2002
 2002
@@ -1538,10 +1539,9 @@ Equateur
 2004 A
 2003
 2003
-2003
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 27
 
@@ -1554,6 +1554,7 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Equateur
 Erythrée
 Espagne
 Estonie
@@ -1590,16 +1591,16 @@ Madagascar
 Malaisie
 Maldives
 Mali
+Malte
 Maurice
 Mauritanie
 Mexique
 Moldova
 Mongolie
+Monténégro
 Mozambique
-Namibie
-Nauru
-Nicaragua
 
+30 janvier
 10 mars
 16 janvier
 24 mars
@@ -1636,20 +1637,20 @@ Nicaragua
 9 septembre
 3 septembre
 28 août
+5 janvier
 11 avril
 22 juillet
 27 août
 4 mars
 22 juillet
+23 octobre
 21 octobre
-10 février
-12 novembre
-28 août
 
 28
 
 Entrée en vigueur
 
+2003
 2005 A
 2002
 2004
@@ -1686,16 +1687,16 @@ Entrée en vigueur
 2003
 2002 A
 2002
+2007 A
 2002 A
 2005 A
 2002
 2003
 2003 A
-2002
-2005
-2001 A
+2006 S
 2002
 
+11 septembre 2003
 8 juin
 2005
 11 septembre 2003
@@ -1751,6 +1752,8 @@ Entrée en vigueur
 2 décembre 2003
 11 septembre 2003
 11 septembre 2003
+5 avril
+2007
 11 septembre 2003
 20 octobre
 2005
@@ -1758,10 +1761,8 @@ Entrée en vigueur
 11 septembre 2003
 20 octobre
 2003
-11 septembre 2003
-11 mai
-2005
-11 septembre 2003
+3 juin
+2006
 11 septembre 2003
 
 0.451.431
@@ -1773,6 +1774,9 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Namibie
+Nauru
+Nicaragua
 Niger
 Nigéria
 Nioué
@@ -1786,6 +1790,7 @@ Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
 Pérou
+Philippines
 Pologne
 Portugal
 République dominicaine
@@ -1811,14 +1816,13 @@ Swaziland
 Syrie*
 Tadjikistan
 Tanzanie
+Tchad
 Thaïlande
 Togo
-Tonga
-Trinité-et-Tobago
-Tunisie
-Turquie
-Ukraine
 
+10 février
+12 novembre
+28 août
 30 septembre
 15 juillet
 8 juillet
@@ -1832,6 +1836,7 @@ Ukraine
 10 mars
 8 janvier
 14 avril
+5 octobre
 10 décembre
 30 septembre
 20 juin
@@ -1857,16 +1862,15 @@ Ukraine
 1er avril
 12 février
 24 avril
+1er novembre
 10 novembre
 2 juillet
-18 septembre
-5 octobre
-22 janvier
-24 octobre
-6 décembre
 
 Entrée en vigueur
 
+2005
+2001 A
+2002
 2004
 2003
 2002 A
@@ -1880,6 +1884,7 @@ Entrée en vigueur
 2004
 2002
 2004
+2006
 2003
 2004
 2006 A
@@ -1905,14 +1910,13 @@ Entrée en vigueur
 2004 A
 2004 A
 2003 A
+2006
 2005 A
 2004
-2003 A
-2000 A
-2003
-2003
-2002 A
 
+11 mai
+11 septembre
+11 septembre
 29 décembre
 13 octobre
 11 septembre
@@ -1926,6 +1930,7 @@ Entrée en vigueur
 8 juin
 11 septembre
 13 juillet
+3 janvier
 9 mars
 29 décembre
 18 septembre
@@ -1951,14 +1956,13 @@ Entrée en vigueur
 30 juin
 12 mai
 11 septembre
+30 janvier
 8 février
 30 septembre
-17 décembre
-11 septembre
-11 septembre
-24 janvier
-11 septembre
 
+2005
+2003
+2003
 2004
 2003
 2003
@@ -1972,6 +1976,7 @@ Entrée en vigueur
 2004
 2003
 2004
+2007
 2004
 2004
 2006
@@ -1997,13 +2002,9 @@ Entrée en vigueur
 2004
 2004
 2003
+2007
 2006
 2004
-2003
-2003
-2003
-2004
-2003
 29
 
 0.451.431
@@ -2015,12 +2016,22 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Tonga
+Trinité-et-Tobago
+Tunisie
+Turquie
+Ukraine
 Venezuela
 Vietnam
 Yémen
 Zambie
 Zimbabwe
 
+18 septembre
+5 octobre
+22 janvier
+24 octobre
+6 décembre
 13 mai
 21 janvier
 1er décembre
@@ -2029,18 +2040,33 @@ Zimbabwe
 
 Entrée en vigueur
 
+2003 A
+2000 A
+2003
+2003
+2002 A
 2002
 2004 A
 2005 A
 2004 A
 2005
 
+17 décembre
+11 septembre
+11 septembre
+24 janvier
+11 septembre
 11 septembre
 20 avril
 1er mars
 25 juillet
 26 mai
 
+2003
+2003
+2003
+2004
+2003
 2003
 2004
 2006
