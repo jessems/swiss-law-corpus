@@ -4,8 +4,8 @@ sr: "0.451.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/1408_1408_1408"
 title: "Übereinkommen vom 5. Juni 1992 über die Biologische Vielfalt (mit Anhängen)"
 lang: "de"
-version: "2003-07-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1408_1408_1408/20030723/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1408_1408_1408-20030723-de-pdf-a.pdf"
+version: "2007-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1408_1408_1408/20070320/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1408_1408_1408-20070320-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 28. September 19942
 Schweizerische Ratifikationsurkunde hinterlegt am 21. November 1994
 In Kraft getreten für die Schweiz am 19. Februar 1995
 
-(Stand am 28. Oktober 2003)
+(Stand am 20. März 2007)
 
 Präambel
 Die Vertragsparteien –
@@ -60,7 +60,8 @@ droht, das Fehlen einer völligen wissenschaftlichen Gewissheit nicht als Grund 
 das Aufschieben von Massnahmen zur Vermeidung oder weitestgehenden Verringerung einer solchen Bedrohung dienen sollte,
 ferner in Anbetracht dessen, dass die Grundvoraussetzung für die Erhaltung der
 biologischen Vielfalt darin besteht, die Ökosysteme und natürlichen Lebensräume in
-situ zu erhalten und lebensfähige Populationen von Arten in ihrer natürlichen Umgebung zu bewahren und wiederherzustellen,
+situ zu erhalten und lebensfähige Populationen von Arten in ihrer natürlichen
+Umgebung zu bewahren und wiederherzustellen,
 ferner in Anbetracht dessen, dass Ex-situ-Massnahmen, vorzugsweise im Ursprungsland, ebenfalls eine wichtige Rolle spielen,
 in Anerkennung der unmittelbaren und traditionellen Abhängigkeit vieler eingeborener und ortsansässiger Gemeinschaften mit traditionellen Lebensformen von biologischen Ressourcen sowie in Anerkennung dessen, dass eine gerechte Aufteilung der
 Vorteile aus der Anwendung traditioneller Kenntnisse, Innovationen und Gebräuche
@@ -70,7 +71,8 @@ sowie in Anerkennung der wichtigen Rolle der Frau bei der Erhaltung und nachhalt
 einer vollen Beteiligung der Frau auf allen Ebenen der politischen Entscheidung und
 Umsetzung im Bereich der Erhaltung der biologischen Vielfalt,
 unter Betonung dessen, wie wichtig und notwendig es ist, internationale, regionale
-und weltweite Zusammenarbeit zwischen Staaten und zwischenstaatlichen Organisationen und dem nichtstaatlichen Bereich bei der Erhaltung der biologischen Vielfalt und der nachhaltigen Nutzung ihrer Bestandteile zu fördern,
+und weltweite Zusammenarbeit zwischen Staaten und zwischenstaatlichen Organisationen und dem nichtstaatlichen Bereich bei der Erhaltung der biologischen Vielfalt
+und der nachhaltigen Nutzung ihrer Bestandteile zu fördern,
 in Anerkennung dessen, dass die Bereitstellung neuer und zusätzlicher finanzieller
 Mittel und ein angemessener Zugang zu einschlägigen Technologien für die Fähigkeit der Welt, dem Verlust an biologischer Vielfalt zu begegnen, von erheblicher
 Bedeutung sein dürfte,
@@ -105,7 +107,6 @@ biologischen Vielfalt und zur nachhaltigen Nutzung ihrer Bestandteile zu verbess
 und zu ergänzen,
 entschlossen, die biologische Vielfalt zum Nutzen heutiger und künftiger Generationen zu erhalten und nachhaltig zu nutzen –
 sind wie folgt übereingekommen:
-
 Art. 1
 
 Ziele
@@ -126,8 +127,8 @@ davon, Populationen oder einen anderen biotischen Bestandteil von Ökosystemen
 ein, die einen tatsächlichen oder potentiellen Nutzen oder Wert für die Menschheit
 haben;
 bedeutet «biologische Vielfalt» die Variabilität unter lebenden Organismen jeglicher
-Herkunft, darunter unter anderem Land-, Meeres- und sonstige aquatische Ökosysteme und die ökologischen Komplexe, zu denen sie gehören; dies umfasst
-die Vielfalt innerhalb der Arten und zwischen den Arten und die Vielfalt der Ökosysteme;
+Herkunft, darunter unter anderem Land-, Meeres- und sonstige aquatische Ökosysteme und die ökologischen Komplexe, zu denen sie gehören; dies umfasst die
+Vielfalt innerhalb der Arten und zwischen den Arten und die Vielfalt der Ökosysteme;
 bedeutet «Biotechnologie» jede technologische Anwendung, die biologische Systeme, lebende Organismen oder Produkte daraus benutzt, um Erzeugnisse oder Verfahren für eine bestimmte Nutzung herzustellen oder zu verändern;
 bedeutet «domestizierte oder gezüchtete Arten» Arten, deren Evolutionsprozess der
 Mensch beeinflusst hat, um sie seinen Bedürfnissen anzupassen;
@@ -144,13 +145,15 @@ bedeutet «genetische Ressourcen» genetisches Material von tatsächlichem oder
 potentiellem Wert;
 bedeutet «genetische Ressourcen zur Verfügung stellendes Land» das Land, das
 genetische Ressourcen bereitstellt, die aus In-situ-Quellen gewonnen werden, einschliesslich Populationen sowohl wildlebender als auch domestizierter Arten, oder
-die aus Ex-situ-Quellen entnommen werden, unabhängig davon, ob sie ihren Ursprung in diesem Land haben oder nicht;
+die aus Ex-situ-Quellen entnommen werden, unabhängig davon, ob sie ihren
+Ursprung in diesem Land haben oder nicht;
 bedeutet «genetisches Material» jedes Material pflanzlichen, tierischen, mikrobiellen
 oder sonstigen Ursprungs, das funktionale Erbeinheiten enthält;
 bedeutet «In-situ-Bedingungen» die Bedingungen, unter denen genetische Ressourcen in Ökosystemen und natürlichen Lebensräumen und – im Fall domestizierter
 oder gezüchteter Arten – in der Umgebung, in der sie ihre besonderen Eigenschaften
 entwickelt haben, leben,
-bedeutet «In-situ-Erhaltung» die Erhaltung von Ökosystemen und natürlichen Lebensräumen sowie die Bewahrung und Wiederherstellung lebensfähiger Populationen von Arten in ihrer natürlichen Umgebung und – im Fall domestizierter oder
+bedeutet «In-situ-Erhaltung» die Erhaltung von Ökosystemen und natürlichen
+Lebensräumen sowie die Bewahrung und Wiederherstellung lebensfähiger Populationen von Arten in ihrer natürlichen Umgebung und – im Fall domestizierter oder
 gezüchteter Arten – in der Umgebung, in der sie ihre besonderen Eigenschaften
 entwickelt haben;
 bedeutet «Lebensraum» den Ort oder den Gebietstyp, an beziehungsweise in dem
@@ -200,8 +203,9 @@ nationalen Hoheitsbereichs liegen;
 b)
 
 auf Verfahren und Tätigkeiten, die unter ihrer Hoheitsgewalt oder Kontrolle
-entweder innerhalb ihres nationalen Hoheitsbereichs oder ausserhalb der nationalen Hoheitsbereiche durchgeführt werden, unabhängig davon, wo diese
-Verfahren und Tätigkeiten sich auswirken.
+entweder innerhalb ihres nationalen Hoheitsbereichs oder ausserhalb der
+nationalen Hoheitsbereiche durchgeführt werden, unabhängig davon, wo
+diese Verfahren und Tätigkeiten sich auswirken.
 
 Art. 5
 
@@ -219,14 +223,14 @@ a)
 
 nationale Strategien, Pläne oder Programme zur Erhaltung und nachhaltigen
 Nutzung der biologischen Vielfalt entwickeln oder zu diesem Zweck ihre
-bestehenden Strategien, Pläne und Programme anpassen, in denen unter anderem die in diesem Übereinkommen vorgesehenen Massnahmen, die für
+bestehenden Strategien, Pläne und Programme anpassen, in denen unter
+anderem die in diesem Übereinkommen vorgesehenen Massnahmen, die für
 die jeweilige Vertragspartei von Belang sind, zum Ausdruck kommen;
 
 b)
 
 die Erhaltung und nachhaltige Nutzung der biologischen Vielfalt, soweit
-möglich und sofern angebracht, in ihre diesbezüglichen sektoralen oder
-sektorenübergreifenden Pläne, Programme und Politiken einbeziehen.
+möglich und sofern angebracht, in ihre diesbezüglichen sektoralen oder sektorenübergreifenden Pläne, Programme und Politiken einbeziehen.
 
 Art. 7
 
@@ -257,13 +261,14 @@ sind;
 
 c)
 
-Vorgänge und Kategorien von Tätigkeiten bestimmen, die erhebliche nachteilige Auswirkungen auf die Erhaltung und nachhaltige Nutzung der biologischen Vielfalt haben oder wahrscheinlich haben, und durch Probennahmen
-und andere Verfahren deren Wirkungen überwachen;
+Vorgänge und Kategorien von Tätigkeiten bestimmen, die erhebliche
+nachteilige Auswirkungen auf die Erhaltung und nachhaltige Nutzung der
+biologischen Vielfalt haben oder wahrscheinlich haben, und durch Probennahmen und andere Verfahren deren Wirkungen überwachen;
 
 d)
 
-mit Hilfe eines beliebigen Systems die aus den Bestimmungs- und Überwachungstätigkeiten nach den Buchstaben a, b und c gewonnenen Daten führen
-und organisieren.
+mit Hilfe eines beliebigen Systems die aus den Bestimmungs- und Überwachungstätigkeiten nach den Buchstaben a, b und c gewonnenen Daten
+führen und organisieren.
 
 Art. 8
 
@@ -280,7 +285,8 @@ ein System von Schutzgebieten oder Gebieten, in denen besondere Massnahmen zur E
 b)
 
 erforderlichenfalls Leitlinien für die Auswahl, Einrichtung und Verwaltung
-von Schutzgebieten oder Gebieten, in denen besondere Massnahmen zur Erhaltung der biologischen Vielfalt notwendig sind, entwickeln;
+von Schutzgebieten oder Gebieten, in denen besondere Massnahmen zur
+Erhaltung der biologischen Vielfalt notwendig sind, entwickeln;
 
 c)
 
@@ -290,7 +296,9 @@ verwalten, um ihre Erhaltung und nachhaltige Nutzung zu gewährleisten;
 
 d)
 
-den Schutz von Ökosystemen und natürlichen Lebensräumen sowie die Bewahrung lebensfähiger Populationen von Arten in ihrer natürlichen Umgebung fördern;
+den Schutz von Ökosystemen und natürlichen Lebensräumen sowie die
+Bewahrung lebensfähiger Populationen von Arten in ihrer natürlichen
+Umgebung fördern;
 
 e)
 
@@ -308,7 +316,8 @@ Mittel zur Regelung, Bewältigung oder Kontrolle der Risiken einführen oder
 beibehalten, die mit der Nutzung und Freisetzung der durch Biotechnologie
 hervorgebrachten lebenden modifizierten Organismen zusammenhängen, die
 nachteilige Umweltauswirkungen haben können, welche die Erhaltung und
-nachhaltige Nutzung der biologischen Vielfalt beeinträchtigen könnten, wobei auch die Risiken für die menschliche Gesundheit zu berücksichtigen
+nachhaltige Nutzung der biologischen Vielfalt beeinträchtigen könnten,
+wobei auch die Risiken für die menschliche Gesundheit zu berücksichtigen
 sind;
 
 Biologische Vielfalt
@@ -335,7 +344,8 @@ entstehenden Vorteile fördern;
 
 k)
 
-notwendige Rechtsvorschriften oder sonstige Regelungen zum Schutz bedrohter Arten und Populationen ausarbeiten oder beibehalten;
+notwendige Rechtsvorschriften oder sonstige Regelungen zum Schutz
+bedrohter Arten und Populationen ausarbeiten oder beibehalten;
 
 l)
 
@@ -383,7 +393,6 @@ den Buchstaben a bis d vorgesehene Ex-situ-Erhaltung sowie bei der Schaffung und
 7
 
 0.451.43
-
 Art. 10
 
 Natur- und Heimatschutz
@@ -435,7 +444,8 @@ a)
 
 Programme der wissenschaftlichen und technischen Bildung und Ausbildung
 in der Bestimmung, Erhaltung und nachhaltigen Nutzung der biologischen
-Vielfalt und ihrer Bestandteile einrichten beziehungsweise weiterführen sowie Unterstützung für solche Bildung und Ausbildung für die besonderen
+Vielfalt und ihrer Bestandteile einrichten beziehungsweise weiterführen
+sowie Unterstützung für solche Bildung und Ausbildung für die besonderen
 Bedürfnisse der Entwicklungsländer gewähren;
 
 b)
@@ -480,7 +490,8 @@ a)
 geeignete Verfahren einführen, die eine Umweltverträglichkeitsprüfung ihrer
 geplanten Vorhaben, die wahrscheinlich erhebliche nachteilige Auswirkungen auf die biologische Vielfalt haben, vorschreiben, mit dem Ziel, diese
 Auswirkungen zu vermeiden oder auf ein Mindestmass zu beschränken, und
-gegebenenfalls die Beteiligung der Öffentlichkeit an diesen Verfahren ermöglichen;
+gegebenenfalls die Beteiligung der Öffentlichkeit an diesen Verfahren
+ermöglichen;
 
 b)
 
@@ -501,8 +512,7 @@ d)
 
 im Fall einer akuten oder ernsthaften Gefahr oder eines unmittelbar drohenden oder schwerwiegenden Schadens, die ihren Ursprung in einem Gebiet
 unter ihrer Hoheitsgewalt oder Kontrolle haben, für die biologische Vielfalt
-im Hoheitsbereich anderer Staaten oder ausserhalb der nationalen Hoheitsbereiche die potentiell betroffenen Staaten sofort über diese Gefahr oder diesen
-Schaden unterrichten sowie Massnahmen zur Verhütung oder möglichst
+im Hoheitsbereich anderer Staaten oder ausserhalb der nationalen Hoheitsbereiche die potentiell betroffenen Staaten sofort über diese Gefahr oder diesen Schaden unterrichten sowie Massnahmen zur Verhütung oder möglichst
 weitgehenden Verringerung dieser Gefahr oder dieses Schadens ergreifen;
 
 e)
@@ -545,9 +555,8 @@ Bedingungen und vorbehaltlich dieses Artikels.
 (5) Der Zugang zu genetischen Ressourcen bedarf der auf Kenntnis der Sachlage
 gegründeten vorherigen Zustimmung der Vertragspartei, die diese Ressourcen zur
 Verfügung stellt, sofern diese Vertragspartei nichts anderes bestimmt hat.
-(6) Jede Vertragspartei bemüht sich, wissenschaftliche Forschung auf der Grundlage genetischer Ressourcen, die von anderen Vertragsparteien zur Verfügung gestellt
-wurden unter voller Beteiligung dieser Vertragsparteien und nach Möglichkeit in
-deren Hoheitsgebiet zu planen und durchzuführen.
+(6) Jede Vertragspartei bemüht sich, wissenschaftliche Forschung auf der Grundlage genetischer Ressourcen, die von anderen Vertragsparteien zur Verfügung
+gestellt wurden unter voller Beteiligung dieser Vertragsparteien und nach Möglichkeit in deren Hoheitsgebiet zu planen und durchzuführen.
 (7) Jede Vertragspartei ergreift, sofern angebracht, in Übereinstimmung mit den
 Artikeln 16 und 19 Gesetzgebungs-, Verwaltungs- oder politische Massnahmen,
 erforderlichenfalls durch den in den Artikeln 20 und 21 festgelegten Finanzierungsmechanismus, mit dem Ziel, die Ergebnisse der Forschung und Entwicklung und die
@@ -585,7 +594,8 @@ Weitergabe von Technologie, die diese Ressourcen nutzt, einschliesslich Technolo
 gewähren, erforderlichenfalls über die Bestimmungen der Artikel 20 und 21, und
 zwar in Übereinstimmung mit dem Völkerrecht und im Einklang mit den Absätzen 4
 und 5 dieses Artikels.
-(4) Jede Vertragspartei ergreift, sofern angebracht, Gesetzgebungs-, Verwaltungsoder politische Massnahmen, um dafür zu sorgen, dass der private Sektor den Zugang zu der in Absatz 1 bezeichneten Technologie, ihre gemeinsame Entwicklung
+(4) Jede Vertragspartei ergreift, sofern angebracht, Gesetzgebungs-, Verwaltungsoder politische Massnahmen, um dafür zu sorgen, dass der private Sektor den
+Zugang zu der in Absatz 1 bezeichneten Technologie, ihre gemeinsame Entwicklung
 sowie ihre Weitergabe zum Nutzen sowohl der Regierungsinstitutionen als auch des
 privaten Sektors von Entwicklungsländern erleichtert, und beachtet dabei die in den
 Absätzen 1, 2 und 3 enthaltenen Verpflichtungen.
@@ -627,7 +637,8 @@ Entwicklung und Nutzung von Technologien, einschliesslich indigener und traditio
 diesem Zweck fördern die Vertragsparteien auch die Zusammenarbeit bei der Ausbildung von Personal und dem Austausch von Sachverständigen.
 (5) Die Vertragsparteien fördern im gegenseitigen Einvernehmen die Einrichtung
 von gemeinsamen Forschungsprogrammen und Gemeinschaftsunternehmen zur
-Entwicklung der Technologien, die für die Ziele dieses Übereinkommens von Belang sind.
+Entwicklung der Technologien, die für die Ziele dieses Übereinkommens von
+Belang sind.
 Art. 19
 
 Umgang mit Biotechnologie und Verteilung der daraus entstehenden
@@ -655,10 +666,12 @@ Handhabung und Verwendung der durch Biotechnologie hervorgebrachten lebenden
 modifizierten Organismen, die nachteilige Auswirkungen auf die Erhaltung und
 nachhaltige Nutzung der biologischen Vielfalt haben können.
 (4) Jede Vertragspartei übermittelt selbst alle verfügbaren Informationen über die
-Nutzung und die von ihr vorgeschriebenen Sicherheitsbestimmungen für den Umgang mit diesen Organismen sowie alle verfügbaren Informationen über die möglichen nachteiligen Auswirkungen der einzelnen betroffenen Organismen für die
+Nutzung und die von ihr vorgeschriebenen Sicherheitsbestimmungen für den
+Umgang mit diesen Organismen sowie alle verfügbaren Informationen über die
+möglichen nachteiligen Auswirkungen der einzelnen betroffenen Organismen für die
 Vertragspartei, in die diese Organismen eingebracht werden sollen, oder verpflichtet
-jede natürliche oder juristische Person in ihrem Hoheitsbereich, welche die in Absatz
-3 bezeichneten Organismen zur Verfügung stellt, solche Informationen zu übermitteln.
+jede natürliche oder juristische Person in ihrem Hoheitsbereich, welche die in Absatz 3 bezeichneten Organismen zur Verfügung stellt, solche Informationen zu
+übermitteln.
 Art. 20
 
 Finanzielle Mittel
@@ -733,12 +746,12 @@ zum Zugang zu den finanziellen Mitteln und zu ihrer Verwendung, wozu auch eine
 regelmässige Überwachung und Bewertung dieser Verwendung gehört. Die Konferenz der Vertragsparteien beschliesst Vorkehrungen zur Durchführung des Absatzes
 1 nach Konsultationen mit der Einrichtung, der die Erfüllung der Aufgaben des
 Finanzierungsmechanismus anvertraut ist.
-(3) Die Konferenz der Vertragsparteien überprüft spätestens zwei Jahre nach Inkrafttreten dieses Übereinkommens und danach in regelmässigen Abständen die
+(3) Die Konferenz der Vertragsparteien überprüft spätestens zwei Jahre nach
+Inkrafttreten dieses Übereinkommens und danach in regelmässigen Abständen die
 Wirksamkeit des nach diesem Artikel eingerichteten Mechanismus einschliesslich
 der in Absatz 2 genannten Kriterien und Leitlinien. Auf der Grundlage dieser Überprüfung ergreift die Konferenz der Vertragsparteien erforderlichenfalls geeignete
 Massnahmen, um die Wirksamkeit des Mechanismus zu verbessern.
-(4) Die Vertragsparteien prüfen die Möglichkeit der Stärkung bestehender Finanzinstitutionen, damit diese finanzielle Mittel für die Erhaltung und nachhaltige Nutzung
-der biologischen Vielfalt zur Verfügung stellen.
+(4) Die Vertragsparteien prüfen die Möglichkeit der Stärkung bestehender Finanzinstitutionen, damit diese finanzielle Mittel für die Erhaltung und nachhaltige Nutzung der biologischen Vielfalt zur Verfügung stellen.
 Art. 22
 
 Verhältnis zu anderen völkerrechtlichen Übereinkünften
@@ -746,8 +759,7 @@ Verhältnis zu anderen völkerrechtlichen Übereinkünften
 (1) Dieses Übereinkommen lässt die Rechte und Pflichten einer Vertragspartei aus
 bestehenden völkerrechtlichen Übereinkünften unberührt, ausser wenn die Wahrnehmung dieser Rechte und Pflichten die biologische Vielfalt ernsthaft schädigen
 oder bedrohen würde.
-(2) Die Vertragsparteien führen dieses Übereinkommen hinsichtlich der Meeresumwelt im Einklang mit den Rechten und Pflichten der Staaten aufgrund des
-Seerechts durch.
+(2) Die Vertragsparteien führen dieses Übereinkommen hinsichtlich der Meeresumwelt im Einklang mit den Rechten und Pflichten der Staaten aufgrund des Seerechts durch.
 Art. 23
 
 Konferenz der Vertragsparteien
@@ -773,9 +785,8 @@ Natur- und Heimatschutz
 
 a)
 
-legt sie die Form und die Zeitabstände für die Übermittlung der nach Artikel
-26 vorzulegenden Informationen fest und prüft diese Informationen sowie
-die von Nebenorganen vorgelegten Berichte;
+legt sie die Form und die Zeitabstände für die Übermittlung der nach Artikel 26 vorzulegenden Informationen fest und prüft diese Informationen
+sowie die von Nebenorganen vorgelegten Berichte;
 
 b)
 
@@ -793,7 +804,8 @@ prüft sie und beschliesst gegebenenfalls nach den Artikeln 29 und 30 Änderunge
 e)
 
 prüft sie Änderungen von Protokollen sowie von Anlagen solcher Protokolle
-und empfiehlt, wenn sie sich dafür entscheidet, den Vertragsparteien des betreffenden Protokolls, die Änderungen zu beschliessen;
+und empfiehlt, wenn sie sich dafür entscheidet, den Vertragsparteien des
+betreffenden Protokolls, die Änderungen zu beschliessen;
 
 f)
 
@@ -806,8 +818,7 @@ setzt sie die zur Durchführung des Übereinkommens für notwendig erachteten Ne
 
 h)
 
-nimmt sie über das Sekretariat Verbindung zu den Exekutivorganen von
-Übereinkünften auf, die sich mit Angelegenheiten im Rahmen des Übereinkommens befassen, um geeignete Formen der Zusammenarbeit mit ihnen
+nimmt sie über das Sekretariat Verbindung zu den Exekutivorganen von Übereinkünften auf, die sich mit Angelegenheiten im Rahmen des Übereinkommens befassen, um geeignete Formen der Zusammenarbeit mit ihnen
 festzulegen;
 
 i)
@@ -819,8 +830,7 @@ Zwecke erforderlich sind.
 (5) Die Vereinten Nationen, ihre Sonderorganisationen und die Internationale
 Atomenergie-Organisation sowie jeder Staat, der nicht Vertragspartei dieses Übereinkommens ist, können als Beobachter auf den Tagungen der Konferenz der Vertragsparteien vertreten sein. Jede andere Stelle, ob staatlich oder nichtstaatlich, die
 auf Gebieten im Zusammenhang mit der Erhaltung und nachhaltigen Nutzung der
-biologischen Vielfalt fachlich befähigt ist und dem Sekretariat ihren Wunsch mitgeteilt hat, auf einer Tagung der Konferenz der Vertragsparteien als Beobachter vertreten zu sein, kann zugelassen werden, sofern nicht mindestens ein Drittel der
-anwesenden Vertragsparteien widerspricht. Die Zulassung und Teilnahme von
+biologischen Vielfalt fachlich befähigt ist und dem Sekretariat ihren Wunsch mitgeteilt hat, auf einer Tagung der Konferenz der Vertragsparteien als Beobachter vertreten zu sein, kann zugelassen werden, sofern nicht mindestens ein Drittel der anwesenden Vertragsparteien widerspricht. Die Zulassung und Teilnahme von
 Beobachtern unterliegen der von der Konferenz der Vertragsparteien beschlossenen
 Geschäftsordnung.
 Art. 24
@@ -884,18 +894,21 @@ diesem Übereinkommen ergriffenen verschiedenartigen Massnahmen ausarbeiten;
 
 c)
 
-innovative, leistungsfähige und dem Stand der Technik entsprechende Technologien und Know-how im Zusammenhang mit der Erhaltung und nachhaltigen Nutzung der biologischen Vielfalt bestimmen und Möglichkeiten
-zur Förderung der Entwicklung solcher Technologien oder zu ihrer Weitergabe aufzeigen;
+innovative, leistungsfähige und dem Stand der Technik entsprechende Technologien und Know-how im Zusammenhang mit der Erhaltung und nachhaltigen Nutzung der biologischen Vielfalt bestimmen und Möglichkeiten zur
+Förderung der Entwicklung solcher Technologien oder zu ihrer Weitergabe
+aufzeigen;
 
 d)
 
-Gutachten zu wissenschaftlichen Programmen und zur internationalen Zusammenarbeit bei der Forschung und Entwicklung im Zusammenhang mit
+Gutachten zu wissenschaftlichen Programmen und zur internationalen
+Zusammenarbeit bei der Forschung und Entwicklung im Zusammenhang mit
 der Erhaltung und nachhaltigen Nutzung der biologischen Vielfalt abgeben;
 
 e)
 
 wissenschaftliche, technische, technologische und methodologische Fragen
-beantworten, die ihm von der Konferenz der Vertragsparteien und ihren Nebenorganen vorgelegt werden.
+beantworten, die ihm von der Konferenz der Vertragsparteien und ihren
+Nebenorganen vorgelegt werden.
 
 (3) Die weiteren Einzelheiten der Aufgaben, des Mandats, der Organisation und der
 Arbeitsweise dieses Organs können von der Konferenz der Vertragsparteien festgelegt werden.
@@ -903,7 +916,6 @@ Arbeitsweise dieses Organs können von der Konferenz der Vertragsparteien festge
 17
 
 0.451.43
-
 Art. 26
 
 Natur- und Heimatschutz
@@ -921,7 +933,8 @@ Beilegung von Streitigkeiten
 Anwendung dieses Übereinkommens bemühen sich die betroffenen Parteien um eine
 Lösung durch Verhandlungen.
 (2) Können die betroffenen Parteien eine Einigung durch Verhandlungen nicht
-erreichen, so können sie gemeinsam die guten Dienste einer dritten Partei in Anspruch nehmen oder um deren Vermittlung ersuchen.
+erreichen, so können sie gemeinsam die guten Dienste einer dritten Partei in
+Anspruch nehmen oder um deren Vermittlung ersuchen.
 (3) Bei der Ratifikation, der Annahme oder der Genehmigung dieses Übereinkommens oder beim Beitritt zum Übereinkommen oder jederzeit danach können ein
 Staat oder eine Organisation der regionalen Wirtschaftsintegration gegenüber dem
 Depositar schriftlich erklären, dass sie für eine Streitigkeit, die nicht nach Absatz 1
@@ -944,7 +957,8 @@ Beschlussfassung über Protokolle
 
 (1) Die Vertragsparteien arbeiten bei der Ausarbeitung von Protokollen zu diesem
 Übereinkommen und der Beschlussfassung darüber zusammen.
-(2) Protokolle werden auf einer Tagung der Konferenz der Vertragsparteien beschlossen.
+(2) Protokolle werden auf einer Tagung der Konferenz der Vertragsparteien
+beschlossen.
 (3) Der Wortlaut eines vorgeschlagenen Protokolls wird den Vertragsparteien
 mindestens sechs Monate vor der betreffenden Tagung vom Sekretariat übermittelt.
 Art. 29
@@ -964,10 +978,12 @@ Biologische Vielfalt
 Tagung der Vertragsparteien des betreffenden Protokolls beschlossen. Der Wortlaut
 einer vorgeschlagenen Änderung des Übereinkommens oder, sofern in einem Protokoll nichts anderes vorgesehen ist, des betreffenden Protokolls wird den Vertragsparteien der betreffenden Übereinkunft mindestens sechs Monate vor der Tagung,
 auf der die Änderung zur Beschlussfassung vorgeschlagen wird, vom Sekretariat
-übermittelt. Das Sekretariat übermittelt vorgeschlagene Änderungen auch den Unterzeichnern des Übereinkommens zur Kenntnisnahme.
+übermittelt. Das Sekretariat übermittelt vorgeschlagene Änderungen auch den
+Unterzeichnern des Übereinkommens zur Kenntnisnahme.
 (3) Die Vertragsparteien bemühen sich nach Kräften um eine Einigung durch Konsens über eine vorgeschlagene Änderung dieses Übereinkommens oder eines Protokolls. Sind alle Bemühungen um einen Konsens erschöpft und wird keine Einigung
 erzielt, so wird als letztes Mittel die Änderung mit Zweidrittelmehrheit der auf der
-Sitzung anwesenden und abstimmenden Vertragsparteien der betreffenden Übereinkunft beschlossen und vom Depositar allen Vertragsparteien zur Ratifikation, Annahme oder Genehmigung vorgelegt.
+Sitzung anwesenden und abstimmenden Vertragsparteien der betreffenden Übereinkunft beschlossen und vom Depositar allen Vertragsparteien zur Ratifikation,
+Annahme oder Genehmigung vorgelegt.
 (4) Die Ratifikation, Annahme oder Genehmigung von Änderungen wird dem
 Depositar schriftlich notifiziert. Nach Absatz 3 beschlossene Änderungen treten
 zwischen den Vertragsparteien, die sie angenommen haben, am neunzigsten Tag
@@ -1184,7 +1200,6 @@ nachhaltigen Nutzung der biologischen Vielfalt, z. B. als Indikatorarten, von Be
 Biologische Vielfalt
 
 0.451.43
-
 Anlage II
 
 Teil 1
@@ -1210,7 +1225,8 @@ Weise besetzt.
 Art. 3
 (1) Ist der Präsident des Schiedsgerichts innerhalb von zwei Monaten nach der
 Bestellung des zweiten Schiedsrichters nicht ernannt, so ernennt ihn der Generalsekretär der Vereinten Nationen auf Ersuchen einer der Parteien innerhalb einer weiteren Frist von zwei Monaten.
-(2) Hat eine der Streitparteien innerhalb von zwei Monaten nach Eingang des Antrags einen Schiedsrichter nicht bestellt, so kann die andere Partei den Generalsekretär davon in Kenntnis setzen, der die Ernennung innerhalb einer weiteren Frist
+(2) Hat eine der Streitparteien innerhalb von zwei Monaten nach Eingang des
+Antrags einen Schiedsrichter nicht bestellt, so kann die andere Partei den Generalsekretär davon in Kenntnis setzen, der die Ernennung innerhalb einer weiteren Frist
 von zwei Monaten vornimmt.
 Art. 4
 Das Schiedsgericht fällt seine Entscheidungen in Übereinstimmung mit diesem
@@ -1288,7 +1304,9 @@ Durchführung der endgültigen Entscheidung können von jeder Partei dem Schieds
 Teil 2
 Vergleich
 Art. 1
-Auf Antrag einer der Streitparteien wird eine Vergleichskommission gebildet. Sofern die Parteien nichts anderes vereinbaren, besteht die Kommission aus fünf Mitgliedern, zwei von jeder beteiligten Partei bestellten Mitgliedern und einem von
+Auf Antrag einer der Streitparteien wird eine Vergleichskommission gebildet.
+Sofern die Parteien nichts anderes vereinbaren, besteht die Kommission aus fünf
+Mitgliedern, zwei von jeder beteiligten Partei bestellten Mitgliedern und einem von
 diesen Mitgliedern einvemehmlich gewählten Präsidenten.
 
 27
@@ -1299,7 +1317,8 @@ Natur- und Heimatschutz
 
 Art. 2
 Bei Streitigkeiten zwischen mehr als zwei Parteien bestellen die Parteien mit demselben Interesse ihre Mitglieder für die Kommission einvernehmlich. Sind zwei oder
-mehr Parteien mit unterschiedlichen Interessen vorhanden oder besteht Unstimmigkeit darüber, ob sie dasselbe Interesse haben, so bestellen sie ihre Mitglieder getrennt.
+mehr Parteien mit unterschiedlichen Interessen vorhanden oder besteht Unstimmigkeit darüber, ob sie dasselbe Interesse haben, so bestellen sie ihre Mitglieder
+getrennt.
 Art. 3
 Sind innerhalb von zwei Monaten nach dem Antrag auf Bildung einer Vergleichskommission nicht alle Mitglieder der Kommission von den Parteien bestellt worden,
 so nimmt der Generalsekretär der Vereinten Nationen auf Ersuchen der Partei, die
@@ -1325,7 +1344,7 @@ Kommission.
 
 Biologische Vielfalt
 
-Geltungsbereich des Übereinkommens am 23. Juli 2003
+Geltungsbereich am 20. März 20073
 Vertragsstaaten
 
 Ratifikation
@@ -1364,14 +1383,13 @@ China
 Macau
 Cook-Inseln
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Deutschland
 Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
-El Salvador
 
 19. September
 2. Juni
@@ -1413,9 +1431,10 @@ El Salvador
 25. November
 1. September
 23. Februar
-8. September
 
-In-Kraft-Treten
+3
+
+Inkrafttreten
 
 2002
 1994
@@ -1457,7 +1476,6 @@ In-Kraft-Treten
 1996
 1994
 1993
-1994
 
 18. Dezember
 31. August
@@ -1499,7 +1517,6 @@ In-Kraft-Treten
 23. Februar
 30. November
 29. Dezember
-7. Dezember
 
 2002
 1994
@@ -1541,7 +1558,10 @@ In-Kraft-Treten
 1997
 1994
 1993
-1994
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
 29
 
 0.451.43
@@ -1553,6 +1573,7 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+El Salvador
 Eritrea
 Estland
 Europäische Gemeinschaft
@@ -1597,17 +1618,20 @@ Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
-Korea (Süd-)
 
+8. September
 21. März
 27. Juli
 
+1994
 1996 B
 1994
 
+7. Dezember
 19. Juni
 25. Oktober
 
+1994
 1996
 1994
 
@@ -1652,7 +1676,6 @@ Korea (Süd-)
 1. August
 3. Dezember
 26. Oktober
-3. Oktober
 
 1993
 1993
@@ -1693,7 +1716,6 @@ Korea (Süd-)
 1994
 1994
 1996
-1994
 1994
 1994
 
@@ -1738,7 +1760,6 @@ Korea (Süd-)
 30. Oktober
 3. März
 24. Januar
-1. Januar
 
 1994
 1993
@@ -1781,11 +1802,10 @@ Korea (Süd-)
 1996
 1995
 1995
-1995
 
 30
 
-In-Kraft-Treten
+Inkrafttreten
 
 0.451.43
 
@@ -1796,6 +1816,7 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Korea (Süd-)
 Kroatien
 Kuba*
 Kuwait
@@ -1824,6 +1845,7 @@ Mikronesien
 Moldau
 Monaco
 Mongolei
+Montenegro
 Mosambik
 Myanmar
 Namibia
@@ -1839,9 +1861,8 @@ Nigeria
 Niue
 Norwegen
 Oman
-Österreich*
-Pakistan
 
+3. Oktober
 7. Oktober
 8. März
 2. August
@@ -1870,6 +1891,7 @@ Pakistan
 20. Oktober
 20. November
 30. September
+23. Oktober
 25. August
 25. November
 16. Mai
@@ -1885,11 +1907,10 @@ Pakistan
 28. Februar
 9. Juli
 8. Februar
-18. August
-26. Juli
 
-In-Kraft-Treten
+Inkrafttreten
 
+1994
 1996
 1994
 2002
@@ -1918,6 +1939,7 @@ In-Kraft-Treten
 1995
 1992
 1993
+2006 N
 1995
 1994
 1997
@@ -1933,9 +1955,8 @@ In-Kraft-Treten
 1996 B
 1993
 1995
-1994
-1994
 
+1. Januar
 5. Januar
 6. Juni
 31. Oktober
@@ -1964,6 +1985,7 @@ In-Kraft-Treten
 28. Januar
 29. Dezember
 29. Dezember
+3. Juni
 23. November
 23. Februar
 14. August
@@ -1979,9 +2001,8 @@ In-Kraft-Treten
 27. Mai
 29. Dezember
 9. Mai
-16. November
-24. Oktober
 
+1995
 1997
 1994
 2002
@@ -2010,6 +2031,7 @@ In-Kraft-Treten
 1996
 1993
 1993
+2006
 1995
 1995
 1997
@@ -2025,8 +2047,6 @@ In-Kraft-Treten
 1996
 1993
 1995
-1994
-1994
 31
 
 0.451.43
@@ -2038,12 +2058,16 @@ Natur- und Heimatschutz
 Ratifikation
 Beitritt (B)
 
+Österreich*
+18. August
+Pakistan
+26. Juli
 Palau
 6. Januar
 Panama
 17. Januar
-16. März
 Papua-Neuguinea*
+16. März
 Paraguay
 24. Februar
 Peru
@@ -2052,7 +2076,7 @@ Philippinen
 8. Oktober
 Polen
 18. Januar
-Portugal
+Portugal*
 21. Dezember
 Ruanda
 29. Mai
@@ -2074,11 +2098,11 @@ Saudi-Arabien
 3. Oktober
 Schweden
 16. Dezember
-21. November
 Schweiz*
+21. November
 Senegal
 17. Oktober
-Serbien und Montenegro
+Serbien
 1. März
 Seychellen
 22. September
@@ -2103,8 +2127,8 @@ St. Lucia
 St. Vincent und die Grenadinen 3. Juni
 Südafrika
 2. November
-30. Oktober
 Sudan*
+30. Oktober
 Suriname
 12. Januar
 Swasiland
@@ -2115,22 +2139,20 @@ Tadschikistan
 29. Oktober
 Tansania
 8. März
+Thailand
+31. Oktober
+Timor-Leste
+10. Oktober
 Togo
 4. Oktober
 Tonga
 19. Mai
-Trinidad und Tobago
-1. August
-Tschad
-7. Juni
-Tschechische Republik
-3. Dezember
-Tunesien
-15. Juli
 32
 
-In-Kraft-Treten
+Inkrafttreten
 
+1994
+1994
 1999 B
 1995
 1993
@@ -2170,13 +2192,13 @@ In-Kraft-Treten
 1996
 1997 B
 1996
+2003
+2006
 1995
 1998 B
-1996
-1994
-1993
-1993
 
+16. November
+24. Oktober
 6. April
 17. April
 29. Dezember
@@ -2216,13 +2238,13 @@ In-Kraft-Treten
 3. April
 27. Januar
 6. Juni
+29. Januar
+8. Januar
 2. Januar
 17. August
-30. Oktober
-5. September
-3. März
-29. Dezember
 
+1994
+1994
 1999
 1995
 1993
@@ -2262,12 +2284,10 @@ In-Kraft-Treten
 1996
 1998
 1996
+2004
+2007
 1996
 1998
-1996
-1994
-1994
-1993
 
 0.451.43
 
@@ -2278,6 +2298,14 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Trinidad und Tobago
+1. August
+Tschad
+7. Juni
+Tschechische Republik
+3. Dezember
+Tunesien
+15. Juli
 Türkei
 14. Februar
 Turkmenistan
@@ -2299,8 +2327,8 @@ Vanuatu
 Venezuela
 13. September
 Vereinigte Arabische Emirate 10. Februar
-3. Juni
 Vereinigtes Königreich*
+3. Juni
 Britische Jungferninseln
 3. Juni
 Gibraltar
@@ -2320,8 +2348,12 @@ Zypern
 10. Juli
 *
 
-In-Kraft-Treten
+Inkrafttreten
 
+1996
+1994
+1993
+1993
 1997
 1996 B
 2002
@@ -2339,6 +2371,10 @@ In-Kraft-Treten
 1994
 1994
 
+30. Oktober
+5. September
+3. März
+29. Dezember
 15. Mai
 17. Dezember
 20. März
@@ -2356,6 +2392,10 @@ In-Kraft-Treten
 1. September
 1. September
 
+1996
+1994
+1994
+1993
 1997
 1996
 2003
@@ -2388,21 +2428,11 @@ In-Kraft-Treten
 1995
 1996
 
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden.
-
-Erklärungen
-Schweiz3
-Die Schweiz möchte die Bedeutung bekräftigen, welche sie dem Technologietransfer und der Biotechnologie zur Sicherung der Erhaltung und der nachhaltigen Nutzung der biologischen Vielfalt beimisst. Die Achtung der Rechte des geistigen
-Eigentums stellt ein grundlegendes Element für die Durchführung von Massnahmen
-zur Weitergabe von Technologie und von Investitionsbeteiligungen (joint ventures)
-dar.
-Für die Schweiz erfolgt die Weitergabe von Technologie und der Zugang zur Biotechnologie, entsprechend der im Text des Übereinkommens über die biologische
-Vielfalt enthaltenen Definition, in Übereinstimmung mit Artikel 16 des Übereinkommens und unter Einhaltung der Grundsätze und Normen des Schutzes des geistigen Eigentums, insbesondere der multilateralen und bilateralen Vereinbarungen,
-3
-
-Art. 1 Abs. 2 des BB vom 28. Sept. 1994 (AS 1995 1407)
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz.
+Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
+Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 33
 
@@ -2410,6 +2440,14 @@ Art. 1 Abs. 2 des BB vom 28. Sept. 1994 (AS 1995 1407)
 
 Natur- und Heimatschutz
 
+Erklärungen
+Schweiz4
+Die Schweiz möchte die Bedeutung bekräftigen, welche sie dem Technologietransfer und der Biotechnologie zur Sicherung der Erhaltung und der nachhaltigen Nutzung der biologischen Vielfalt beimisst. Die Achtung der Rechte des geistigen
+Eigentums stellt ein grundlegendes Element für die Durchführung von Massnahmen
+zur Weitergabe von Technologie und von Investitionsbeteiligungen (joint ventures)
+dar.
+Für die Schweiz erfolgt die Weitergabe von Technologie und der Zugang zur Biotechnologie, entsprechend der im Text des Übereinkommens über die biologische
+Vielfalt enthaltenen Definition, in Übereinstimmung mit Artikel 16 des Übereinkommens und unter Einhaltung der Grundsätze und Normen des Schutzes des geistigen Eigentums, insbesondere der multilateralen und bilateralen Vereinbarungen,
 die von den Vertragsparteien dieses Übereinkommens unterzeichnet oder ausgehandelt worden sind.
 Die Schweiz ermutigt den Einsatz des im Rahmen des Übereinkommens eingerichteten Finanzierungsmechanismus zur Förderung der freiwilligen Weitergabe von
 Rechten des geistigen Eigentums, welche schweizerischen Betreibern zustehen,
@@ -2417,4 +2455,8 @@ insbesondere bei der Erteilung von Lizenzen durch die üblichen Handelsverfahren
 und -entscheidungen, bei gleichzeitiger Gewährleistung eines angemessenen und
 wirksamen Schutzes der Eigentumsrechte.
 
+4
+
 34
+
+Art. 1 Abs. 2 des BB vom 28. Sept. 1994 (AS 1995 1407)

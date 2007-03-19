@@ -4,8 +4,8 @@ sr: "0.451.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/1408_1408_1408"
 title: "Convention du 5 juin 1992 sur la diversité biologique (avec annexes)"
 lang: "fr"
-version: "2003-07-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1408_1408_1408/20030723/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1408_1408_1408-20030723-fr-pdf-a.pdf"
+version: "2007-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1408_1408_1408/20070320/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1408_1408_1408-20070320-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 28 septembre 19941
 Instrument de ratification déposé par la Suisse le 21 novembre 1994
 Entrée en vigueur pour la Suisse le 19 février 1995
 
-(Etat le 28 octobre 2003)
+(Etat le 20 mars 2007)
 
 Préambule
 Les Parties contractantes,
@@ -37,20 +37,17 @@ diversité biologique et de l’utilisation durable de leurs ressources biologiq
 Préoccupées par le fait que la diversité biologique s’appauvrit considérablement par
 suite de certaines des activités de l’homme,
 Conscientes du fait que les renseignements et les connaissances sur la diversité biologique font généralement défaut et qu’il est nécessaire de développer d’urgence les
-moyens scientifiques, techniques et institutionnels propres à assurer le savoir
-fondamental nécessaire à la conception des mesures appropriées et à leur mise en
-œuvre,
+moyens scientifiques, techniques et institutionnels propres à assurer le savoir fondamental nécessaire à la conception des mesures appropriées et à leur mise en œuvre,
 Notant qu’il importe au plus haut point d’anticiper et de prévenir les causes de la
 réduction ou de la perte sensible de la diversité biologique à la source et de s’y attaquer,
 Notant également que lorsqu’il existe une menace de réduction sensible ou de perte
 de la diversité biologique, l’absence de certitudes scientifiques totales ne doit pas
 être invoquée comme raison pour différer les mesures qui permettraient d’en éviter
 le danger ou d’en atténuer les effets,
-Notant en outre que des mesures ex situ, de préférence dans le pays d’origine, revêtent également une grande importance,
 
 RO 1995 1408; FF 1994 III 189
 1
-Art. 1er al. 1 de l’AF du 28 sept. 1994 (RO 1995 1407)
+Art. 1 al. 1 de l’AF du 28 sept. 1994 (RO 1995 1407)
 
 1
 
@@ -58,16 +55,17 @@ Art. 1er al. 1 de l’AF du 28 sept. 1994 (RO 1995 1407)
 
 Protection de la nature et du paysage
 
-Reconnaissant qu’un grand nombre de communautés locales et de populations autochtones dépendent étroitement et traditionnellement des ressources biologiques sur
-lesquelles sont fondées leurs traditions et qu’il est souhaitable d’assurer le partage
-équitable des avantages découlant de l’utilisation des connaissances, innovations et
-pratiques traditionnelles intéressant la conservation de la diversité biologique et
-l’utilisation durable de ses éléments,
+Notant en outre que des mesures ex situ, de préférence dans le pays d’origine, revêtent également une grande importance,
+Reconnaissant qu’un grand nombre de communautés locales et de populations
+autochtones dépendent étroitement et traditionnellement des ressources biologiques
+sur lesquelles sont fondées leurs traditions et qu’il est souhaitable d’assurer le partage équitable des avantages découlant de l’utilisation des connaissances, innovations et pratiques traditionnelles intéressant la conservation de la diversité biologique
+et l’utilisation durable de ses éléments,
 Reconnaissant également le rôle capital que jouent les femmes dans la conservation
 et l’utilisation durable de la diversité biologique et affirmant la nécessité d’assurer
 leur pleine participation à tous les niveaux aux décisions politiques concernant la
 conservation de la diversité biologique et à leur application,
-Soulignant qu’il importe et qu’il est nécessaire de favoriser la coopération internationale, régionale et mondiale entre les Etats et les organisations intergouvernementales et le secteur non gouvernemental aux fins de conservation de la diversité biologique et de l’utilisation durable de ses éléments,
+Soulignant qu’il importe et qu’il est nécessaire de favoriser la coopération internationale, régionale et mondiale entre les Etats et les organisations intergouvernementales et le secteur non gouvernemental aux fins de conservation de la diversité
+biologique et de l’utilisation durable de ses éléments,
 Reconnaissant que le fait d’assurer des ressources financières nouvelles et additionnelles ainsi qu’un accès satisfaisant aux techniques pertinentes devrait influer sensiblement sur la mesure dans laquelle le monde sera à même de s’attaquer à
 l’appauvrissement de la diversité biologique,
 Reconnaissant en outre que des moyens spéciaux sont nécessaires pour satisfaire les
@@ -80,25 +78,23 @@ pauvreté sont les premières priorités des pays en développement qui prennent
 sur toutes les autres,
 Conscientes du fait que la conservation et l’utilisation durable de la diversité biologique revêtent la plus haute importance pour la satisfaction des besoins alimentaires,
 sanitaires et autres de la population de la planète, qui ne cesse de croître, et que
-l’accès aux ressources génétiques et à la technologie ainsi que leur partage sont de
-ce fait indispensables,
+l’accès aux ressources génétiques et à la technologie ainsi que leur partage sont de ce
+fait indispensables,
 Notant qu’à terme la conservation et l’utilisation durable de la diversité biologique
 renforceront les relations amicales entre Etats et contribueront à la paix de
 l’humanité,
 Désireuses d’améliorer et de compléter les arrangements internationaux existant en
 matière de conservation de la diversité biologique et d’utilisation durable de ses
 éléments,
-Déterminées à conserver et à utiliser durablement la diversité biologique au profit
-des générations présentes et futures,
-
 2
 
 Diversité biologique
 
 0.451.43
 
+Déterminées à conserver et à utiliser durablement la diversité biologique au profit
+des générations présentes et futures,
 Sont convenues de ce qui suit:
-
 Art. 1
 
 Objectifs
@@ -107,7 +103,8 @@ Les objectifs de la présente Convention, dont la réalisation sera conforme à 
 durable de ses éléments et le partage juste et équitable des avantages découlant de
 l’exploitation des ressources génétiques, notamment grâce à un accès satisfaisant
 aux ressources génétiques et à un transfert approprié des techniques pertinentes,
-compte tenu de tous les droits sur ces ressources et aux techniques, et grâce à un financement adéquat.
+compte tenu de tous les droits sur ces ressources et aux techniques, et grâce à un
+financement adéquat.
 Art. 2
 
 Emploi des termes
@@ -127,16 +124,14 @@ entre autres, les écosystèmes terrestres, marins et autres écosystèmes aquat
 les complexes écologiques dont ils font partie; cela comprend la diversité au sein des
 espèces et entre espèces ainsi que celle des écosystèmes.
 Ecosystème: le complexe dynamique formé de communautés de plantes, d’animaux
-et de micro-organismes et de leur environnement non vivant qui, par leur interaction, forment une unité fonctionnelle.
+et de micro-organismes et de leur environnement non vivant qui, par leur interaction,
+forment une unité fonctionnelle.
 Espèce domestiquée ou cultivée: toute espèce dont le processus d’évolution a été
 influencé par l’homme pour répondre à ses besoins.
 Habitat: le lieu ou type de site dans lequel un organisme ou une population existe à
 l’état naturel.
 Matériel génétique: le matériel d’origine végétale, animale, microbienne ou autre,
 contenant des unités fonctionnelles de l’hérédité.
-Organisation régionale d’intégration économique: toute organisation constituée par
-des Etats souverains d’une région donnée, à laquelle ces Etats membres ont transféré
-des compétences en ce qui concerne les questions régies par la présente Convention
 
 3
 
@@ -144,10 +139,14 @@ des compétences en ce qui concerne les questions régies par la présente Conve
 
 Protection de la nature et du paysage
 
+Organisation régionale d’intégration économique: toute organisation constituée par
+des Etats souverains d’une région donnée, à laquelle ces Etats membres ont transféré
+des compétences en ce qui concerne les questions régies par la présente Convention
 et qui a été dûment mandatée, conformément à ses procédures internes, pour signer,
 ratifier, accepter, approuver ladite Convention ou y adhérer.
 Pays d’origine des ressources génétiques: pays qui possède ces ressources génétiques dans des conditions in situ.
-Pays fournisseur de ressources génétiques: tout pays qui fournit des ressources génétiques récoltées auprès de sources in situ, y compris les populations d’espèces
+Pays fournisseur de ressources génétiques: tout pays qui fournit des ressources
+génétiques récoltées auprès de sources in situ, y compris les populations d’espèces
 sauvages ou domestiquées, ou prélevées auprès de sources ex situ, qu’elles soient ou
 non originaires de ce pays.
 Ressources biologiques: les ressources génétiques, les organismes ou éléments de
@@ -226,7 +225,7 @@ Art. 7
 Identification et surveillance
 
 Chaque Partie contractante, dans la mesure du possible et selon qu’il conviendra,
-notamment aux fins des articles 8 à 10:
+notamment aux fins des art. 8 à 10:
 a)
 
 Identifie les éléments constitutifs de la diversité biologique importants pour
@@ -235,7 +234,7 @@ sa conservation et son utilisation durable, en tenant compte de la liste indicat
 b)
 
 Surveille par prélèvement d’échantillons et d’autres techniques, les éléments
-constitutifs de la diversité biologique identifiés en application de l’alinéa a)
+constitutifs de la diversité biologique identifiés en application de l’al. a)
 ci-dessus, et prête une attention particulière à ceux qui doivent d’urgence
 faire l’objet de mesures de conservation ainsi qu’à ceux qui offrent le plus de
 possibilités en matière d’utilisation durable;
@@ -244,18 +243,16 @@ c)
 
 Identifie les processus et catégories d’activités qui ont ou risquent d’avoir
 une influence défavorable sensible sur la conservation et l’utilisation durable
-de la diversité biologique et surveille leurs effets par prélèvement
-d’échantillons et d’autres techniques;
+de la diversité biologique et surveille leurs effets par prélèvement d’échantillons et d’autres techniques;
 
 d)
 
-Conserve et structure à l’aide d’un système les données résultant des activités d’identification et de surveillance entreprises conformément aux alinéas
-a), b) et c) ci-dessus.
+Conserve et structure à l’aide d’un système les données résultant des activités d’identification et de surveillance entreprises conformément aux al. a), b)
+et c) ci-dessus.
 
 5
 
 0.451.43
-
 Art. 8
 
 Protection de la nature et du paysage
@@ -274,14 +271,14 @@ doivent être prises pour conserver la diversité biologique;
 b)
 
 Elabore, si nécessaire, des lignes directrices pour le choix, la création et la
-gestion de zones protégées ou de zones où des mesures spéciales doivent
-être prises pour conserver la diversité biologique;
+gestion de zones protégées ou de zones où des mesures spéciales doivent être
+prises pour conserver la diversité biologique;
 
 c)
 
 Réglemente ou gère les ressources biologiques présentant une importance
-pour la conservation de la diversité biologique à l’intérieur comme à
-l’extérieur des zones protégées afin d’assurer leur conservation et leur utilisation durable;
+pour la conservation de la diversité biologique à l’intérieur comme à l’extérieur des zones protégées afin d’assurer leur conservation et leur utilisation
+durable;
 
 d)
 
@@ -290,8 +287,9 @@ maintien de populations viables d’espèces dans leur milieu naturel;
 
 e)
 
-Promeut un développement durable et écologiquement rationnel dans les zones adjacentes aux zones protégées en vue de renforcer la protection de ces
-dernières;
+Promeut un développement durable et écologiquement rationnel dans les
+zones adjacentes aux zones protégées en vue de renforcer la protection de
+ces dernières;
 
 f)
 
@@ -319,8 +317,7 @@ j)
 
 Sous réserve des dispositions de sa législation nationale, respecte, préserve
 et maintient les connaissances, innovations et pratiques des communautés
-autochtones et locales qui incarnent des modes de vie traditionnels présentant un intérêt pour la conservation et l’utilisation durable de la diversité
-biologique et en favorise l’application sur une plus grande échelle, avec
+autochtones et locales qui incarnent des modes de vie traditionnels présentant un intérêt pour la conservation et l’utilisation durable de la diversité biologique et en favorise l’application sur une plus grande échelle, avec
 l’accord et la participation des dépositaires de ces connaissances, innovations et pratiques et encourage le partage équitable des avantages découlant
 de l’utilisation de ces connaissances, innovations et pratiques;
 
@@ -335,10 +332,11 @@ l)
 
 0.451.43
 
-Lorsqu’un effet défavorable important sur la diversité biologique a été déterminé conformément à l’article 7, réglemente ou gère les processus pertinents ainsi que les catégories d’activités;
+Lorsqu’un effet défavorable important sur la diversité biologique a été
+déterminé conformément à l’art. 7, réglemente ou gère les processus pertinents ainsi que les catégories d’activités;
 
 m) Coopère à l’octroi d’un appui financier et autre pour la conservation in situ
-visée aux alinéas a) à 1) ci-dessus, notamment aux pays en développement.
+visée aux al. a) à 1) ci-dessus, notamment aux pays en développement.
 Art. 9
 
 Conservation ex situ
@@ -347,12 +345,13 @@ Chaque Partie contractante, dans la mesure du possible et selon qu’il conviend
 au premier chef afin de compléter les mesures de conservation in situ:
 a)
 
-Adopte des mesures pour conserver ex situ des éléments constitutifs de la diversité biologique, de préférence dans le pays d’origine de ces éléments;
+Adopte des mesures pour conserver ex situ des éléments constitutifs de la
+diversité biologique, de préférence dans le pays d’origine de ces éléments;
 
 b)
 
-Met en place et entretient des installations de conservation ex situ et de recherche pour les plantes, les animaux et les micro-organismes, de préférence
-dans le pays d’origine des ressources génétiques;
+Met en place et entretient des installations de conservation ex situ et de
+recherche pour les plantes, les animaux et les micro-organismes, de préférence dans le pays d’origine des ressources génétiques;
 
 c)
 
@@ -363,14 +362,14 @@ d)
 
 Réglemente et gère la collecte des ressources biologiques dans les habitats
 naturels aux fins de la conservation ex situ de manière à éviter que soient
-menacés les écosystèmes et les populations d’espèces in situ, excepté lorsque
-des mesures ex situ particulières sont temporairement nécessaires, conformément à l’alinéa c) ci-dessus;
+menacés les écosystèmes et les populations d’espèces in situ, excepté lorsque des mesures ex situ particulières sont temporairement nécessaires,
+conformément à l’al. c) ci-dessus;
 
 e)
 
 Coopère à l’octroi d’un appui financier et autre pour la conservation ex situ
-visée aux alinéas a) à d) ci-dessus, et à la création et au maintien de moyens
-de conservation ex situ dans les pays en développement.
+visée aux al. a) à d) ci-dessus, et à la création et au maintien de moyens de
+conservation ex situ dans les pays en développement.
 
 Art. 10
 
@@ -404,7 +403,6 @@ au point des méthodes favorisant l’utilisation durable des ressources biologi
 7
 
 0.451.43
-
 Art. 11
 
 Protection de la nature et du paysage
@@ -420,19 +418,23 @@ Les Parties contractantes, tenant compte des besoins particuliers des pays en d�
 a)
 
 Mettent en place et poursuivent des programmes d’éducation et de formation
-scientifiques et techniques pour identifier et conserver la diversité biologique et ses éléments constitutifs et en assurer l’utilisation durable, et apportent un appui à l’éducation et à la formation répondant aux besoins particuliers des pays en développement;
+scientifiques et techniques pour identifier et conserver la diversité biologique
+et ses éléments constitutifs et en assurer l’utilisation durable, et apportent un
+appui à l’éducation et à la formation répondant aux besoins particuliers des
+pays en développement;
 
 b)
 
 Favorisent et encouragent la recherche qui contribue à conserver la diversité
-biologique et à en assurer l’utilisation durable, en particulier dans les pays
-en développement, en se conformant entre autres aux décisions de la Conférence des Parties faisant suite aux recommandations de l’organe subsidiaire
+biologique et à en assurer l’utilisation durable, en particulier dans les pays en
+développement, en se conformant entre autres aux décisions de la Conférence des Parties faisant suite aux recommandations de l’organe subsidiaire
 chargé de fournir des avis scientifiques, techniques et technologiques;
 
 c)
 
-Conformément aux dispositions des articles 16, 18 et 20, encouragent
-l’exploitation des progrès de la recherche scientifique sur la diversité biologique pour mettre au point des méthodes de conservation et d’utilisation durable des ressources biologiques, et coopèrent à cet effet.
+Conformément aux dispositions des art. 16, 18 et 20, encouragent l’exploitation des progrès de la recherche scientifique sur la diversité biologique pour
+mettre au point des méthodes de conservation et d’utilisation durable des
+ressources biologiques, et coopèrent à cet effet.
 
 Art. 13
 
@@ -480,7 +482,8 @@ sensiblement à la diversité biologique;
 c)
 
 Encourage, sur une base de réciprocité, la notification, l’échange de renseignements et les consultations au sujet des activités relevant de sa juridiction
-ou de son autorité et susceptibles de nuire sensiblement à la diversité biologique d’autres Etats ou de zones situées hors des limites de la juridiction nationale, en encourageant la conclusion d’accords bilatéraux, régionaux ou
+ou de son autorité et susceptibles de nuire sensiblement à la diversité biologique d’autres Etats ou de zones situées hors des limites de la juridiction
+nationale, en encourageant la conclusion d’accords bilatéraux, régionaux ou
 multilatéraux, selon qu’il conviendra;
 
 d)
@@ -506,16 +509,17 @@ Art. 15
 
 Accès aux ressources génétiques
 
-1. Etant donné que les Etats ont droit de souveraineté sur leurs ressources naturelles, le pouvoir de déterminer l’accès aux ressources génétiques appartient aux gouvernements et est régi par la législation nationale.
+1. Etant donné que les Etats ont droit de souveraineté sur leurs ressources naturelles,
+le pouvoir de déterminer l’accès aux ressources génétiques appartient aux gouvernements et est régi par la législation nationale.
 2. Chaque Partie contractante s’efforce de créer les conditions propres à faciliter
 l’accès aux ressources génétiques aux fins d’utilisation écologiquement rationnelle
 par d’autres Parties contractantes et de ne pas imposer de restrictions allant à
 l’encontre des objectifs de la présente Convention.
 3. Aux fins de la présente Convention, on entend par ressources génétiques fournies
 par une Partie contractante, et dont il est fait mention dans le présent article et aux
-articles 16 et 19 ci-après, exclusivement les ressources qui sont fournies par des
-Parties contractantes qui sont des pays d’origine de ces ressources ou par des Parties
-qui les ont acquises conformément à la présente Convention.
+art. 16 et 19 ci-après, exclusivement les ressources qui sont fournies par des Parties
+contractantes qui sont des pays d’origine de ces ressources ou par des Parties qui les
+ont acquises conformément à la présente Convention.
 4. L’accès, lorsqu’il est accordé, est régi par des conditions convenues d’un commun accord et est soumis aux dispositions du présent article.
 
 9
@@ -531,12 +535,12 @@ sauf décision contraire de cette Partie.
 scientifiques fondées sur les ressources génétiques fournies par d’autres Parties contractantes avec la pleine participation de ces Parties et, dans la mesure du possible,
 sur leur territoire.
 7. Chaque Partie contractante prend les mesures législatives, administratives ou de
-politique générale appropriées, conformément aux articles 16 et 19 et, le cas
-échéant, par le biais du mécanisme de financement créé en vertu des articles 20 et
-21, pour assurer le partage juste et équitable des résultats de la recherche et de la
-mise en valeur ainsi que des avantages résultant de l’utilisation commerciale et autre
-des ressources génétiques avec la Partie contractante qui fournit ces ressources. Ce
-partage s’effectue selon des modalités mutuellement convenues.
+politique générale appropriées, conformément aux art. 16 et 19 et, le cas échéant, par
+le biais du mécanisme de financement créé en vertu des art. 20 et 21, pour assurer le
+partage juste et équitable des résultats de la recherche et de la mise en valeur ainsi
+que des avantages résultant de l’utilisation commerciale et autre des ressources
+génétiques avec la Partie contractante qui fournit ces ressources. Ce partage
+s’effectue selon des modalités mutuellement convenues.
 Art. 16
 
 Accès à la technologie et transfert de technologie
@@ -547,29 +551,35 @@ et/ou à faciliter à d’autres Parties contractantes l’accès aux technologi
 à la conservation et à l’utilisation durable de la diversité biologique, ou utilisant les
 ressources génétiques sans causer de dommages sensibles à l’environnement, et le
 transfert desdites technologies.
-2. L’accès à la technologie et le transfert de celle-ci, tels que visés au paragraphe 1
-ci-dessus, sont assurés et/ou facilités pour ce qui concerne les pays en développement à des conditions justes et les plus favorables, y compris à des conditions de
-faveur et préférentielles s’il en est ainsi mutuellement convenu, et selon que de besoin conformément aux mécanismes financiers établis aux termes des articles 20 et
-21. Lorsque les technologies font l’objet de brevets et autres droits de propriété intellectuelle, l’accès et le transfert sont assurés selon des modalités qui reconnaissent
-les droits de propriété intellectuelle et sont compatibles avec leur protection adéquate et effective. L’application du présent paragraphe sera conforme aux dispositions des paragraphes 3, 4 et 5 ci-après.
+2. L’accès à la technologie et le transfert de celle-ci, tels que visés au par. 1 cidessus, sont assurés et/ou facilités pour ce qui concerne les pays en développement à
+des conditions justes et les plus favorables, y compris à des conditions de faveur et
+préférentielles s’il en est ainsi mutuellement convenu, et selon que de besoin
+conformément aux mécanismes financiers établis aux termes des art. 20 et 21. Lorsque les technologies font l’objet de brevets et autres droits de propriété intellectuelle,
+l’accès et le transfert sont assurés selon des modalités qui reconnaissent les droits de
+propriété intellectuelle et sont compatibles avec leur protection adéquate et effective.
+L’application du présent paragraphe sera conforme aux dispositions des par. 3, 4 et 5
+ci-après.
 3. Chaque Partie contractante prend, comme il convient, les mesures législatives,
 administratives ou de politique générale voulues pour que soit assuré aux Parties
 contractantes qui fournissent des ressources génétiques, en particulier celles qui sont
 des pays en développement, l’accès à la technologie utilisant ces ressources et le
-transfert de ladite technologie selon des modalités mutuellement convenues, y compris à la technologie protégée par des brevets et autres droits de propriété intellectuelle, le cas échéant par le biais des dispositions des articles 20 et 21, dans le respect du droit international et conformément aux paragraphes 4 et 5 ci-après.
+transfert de ladite technologie selon des modalités mutuellement convenues, y compris à la technologie protégée par des brevets et autres droits de propriété intellectuelle, le cas échéant par le biais des dispositions des art. 20 et 21, dans le respect du
+droit international et conformément aux par. 4 et 5 ci-après.
 4. Chaque Partie contractante prend, comme il convient, les mesures législatives,
 administratives, ou de politique générale, voulues pour que le secteur privé facilite
-l’accès à la technologie visée au paragraphe 1 ci-dessus, sa mise au point conjointe
+l’accès à la technologie visée au par. 1 ci-dessus, sa mise au point conjointe et son
 10
 
 Diversité biologique
 
 0.451.43
 
-et son transfert au bénéfice tant des institutions gouvernementales que du secteur
-privé des pays en développement et, à cet égard, se conforme aux obligations énoncées aux paragraphes 1, 2 et 3 ci-dessus.
+transfert au bénéfice tant des institutions gouvernementales que du secteur privé des
+pays en développement et, à cet égard, se conforme aux obligations énoncées aux
+par. 1, 2 et 3 ci-dessus.
 5. Les Parties contractantes, reconnaissant que les brevets et autres droits de propriété intellectuelle peuvent avoir une influence sur l’application de la Convention,
-coopèrent à cet égard sans préjudice des législations nationales et du droit international pour assurer que ces droits s’exercent à l’appui et non à l’encontre de ses objectifs.
+coopèrent à cet égard sans préjudice des législations nationales et du droit international pour assurer que ces droits s’exercent à l’appui et non à l’encontre de ses
+objectifs.
 Art. 17
 
 Echange d’informations
@@ -579,8 +589,8 @@ les sources accessibles au public, intéressant la conservation et l’utilisati
 de la diversité biologique en tenant compte des besoins spéciaux des pays en développement.
 2. Cet échange comprend l’échange d’informations sur les résultats des recherches
 techniques, scientifiques et socio-économiques ainsi que d’informations sur les programmes de formation et d’études, les connaissances spécialisées et les connaissances autochtones et traditionnelles en tant que telles ou associées aux technologies
-visées au paragraphe 1 de l’article 16. Cet échange comprend aussi, lorsque c’est
-possible, le rapatriement des informations.
+visées au par. 1 de l’art. 16. Cet échange comprend aussi, lorsque c’est possible, le
+rapatriement des informations.
 Art. 18
 
 Coopération technique et scientifique
@@ -623,36 +633,42 @@ favoriser l’accès prioritaire, sur une base juste et équitable, des Parties 
 en particulier des pays en développement, aux résultats et aux avantages découlant
 des biotechnologies fondées sur les ressources génétiques fournies par ces Parties.
 Cet accès se fait à des conditions convenues d’un commun accord.
-3. Les Parties examinent s’il convient de prendre des mesures et d’en fixer les modalités, éventuellement sous forme d’un protocole, comprenant notamment un accord préalable donné en connaissance de cause définissant les procédures appropriées dans le domaine du transfert, de la manutention et de l’utilisation en toute sécurité de tout organisme vivant modifié résultant de la biotechnologie qui risquerait
-d’avoir des effets défavorables sur la conservation et l’utilisation durable de la diversité biologique.
-4. Chaque Partie contractante communique directement ou exige que soit communiquée par toute personne physique ou morale relevant de sa juridiction et fournissant des organismes visés au paragraphe 3 ci-dessus toute information disponible
-relative à l’utilisation et aux règlements de sécurité exigés par ladite Partie contractante en matière de manipulation de tels organismes, ainsi que tout renseignement
-disponible sur l’impact défavorable potentiel des organismes spécifiques en cause, à
-la Partie contractante sur le territoire de laquelle ces organismes doivent être introduits.
+3. Les Parties examinent s’il convient de prendre des mesures et d’en fixer les
+modalités, éventuellement sous forme d’un protocole, comprenant notamment un
+accord préalable donné en connaissance de cause définissant les procédures appropriées dans le domaine du transfert, de la manutention et de l’utilisation en toute
+sécurité de tout organisme vivant modifié résultant de la biotechnologie qui risquerait d’avoir des effets défavorables sur la conservation et l’utilisation durable de la
+diversité biologique.
+4. Chaque Partie contractante communique directement ou exige que soit communiquée par toute personne physique ou morale relevant de sa juridiction et fournissant des organismes visés au par. 3 ci-dessus toute information disponible relative à
+l’utilisation et aux règlements de sécurité exigés par ladite Partie contractante en
+matière de manipulation de tels organismes, ainsi que tout renseignement disponible
+sur l’impact défavorable potentiel des organismes spécifiques en cause, à la Partie
+contractante sur le territoire de laquelle ces organismes doivent être introduits.
 Art. 20
 
 Ressources financières
 
-1. Chaque Partie contractante s’engage à fournir, en fonction de ses moyens, un appui et des avantages financiers en ce qui concerne les activités nationales tendant à
+1. Chaque Partie contractante s’engage à fournir, en fonction de ses moyens, un
+appui et des avantages financiers en ce qui concerne les activités nationales tendant à
 la réalisation des objectifs de la présente Convention, conformément à ses plans,
 priorités et programmes nationaux.
 2. Les Parties qui sont des pays développés fournissent des ressources financières
 nouvelles et additionnelles pour permettre aux Parties qui sont des pays en développement de faire face à la totalité des surcoûts convenus que leur impose la mise en
 œuvre des mesures par lesquelles ils s’acquittent des obligations découlant de la présente Convention et de bénéficier de ses dispositions, ces surcoûts étant convenus
-entre une Partie qui est un pays en développement et la structure institutionnelle visée à l’article 21, selon la politique, la stratégie, les priorités du programme et les
-
+entre une Partie qui est un pays en développement et la structure institutionnelle
+visée à l’art. 21, selon la politique, la stratégie, les priorités du programme et les
+conditions d’attribution ainsi qu’une liste indicative des surcoûts établies par la
 12
 
 Diversité biologique
 
 0.451.43
 
-conditions d’attribution ainsi qu’une liste indicative des surcoûts établies par la
 Conférence des Parties. Les autres Parties, y compris les pays qui se trouvent dans
 une phase de transition vers l’économie de marché, peuvent assumer volontairement
 les obligations des Parties qui sont des pays développés. Aux fins du présent article,
 la Conférence des Parties dresse à sa première réunion la liste des Parties qui sont
-des pays développés et des autres Parties qui assument volontairement les obligations des Parties qui sont des pays développés. La Conférence des Parties revoit périodiquement cette liste et la modifie en cas de besoin. Les autres pays et sources
+des pays développés et des autres Parties qui assument volontairement les obligations des Parties qui sont des pays développés. La Conférence des Parties revoit
+périodiquement cette liste et la modifie en cas de besoin. Les autres pays et sources
 seraient également encouragés à fournir des contributions à titre volontaire. Pour
 traduire ces engagements en actes, on tiendra compte de la nécessité de faire en sorte
 que le flux des fonds soit adéquat, prévisible et ponctuel et du fait qu’il est important
@@ -687,31 +703,30 @@ exposés dans le présent article. Aux fins de la Convention, le mécanisme fonc
 sous l’autorité de la direction de la Conférence des Parties, envers laquelle il est
 comptable. Le fonctionnement du mécanisme est assuré par la structure institutionnelle dont pourrait décider la Conférence des Parties à sa première réunion. Aux fins
 de la présente Convention, la Conférence des Parties détermine la politique générale,
-13
+la stratégie et les priorités du programme ainsi que les critères définissant les condi13
 
 0.451.43
 
 Protection de la nature et du paysage
 
-la stratégie et les priorités du programme ainsi que les critères définissant les conditions d’attribution et d’utilisation de ces ressources. Les contributions seront telles
+tions d’attribution et d’utilisation de ces ressources. Les contributions seront telles
 qu’elles permettront de prendre en compte la nécessité de versements prévisibles,
-adéquats et ponctuels comme il est prévu à l’article 20, en rapport avec le montant
-des ressources nécessaires, dont la Conférence des Parties décidera périodiquement,
-et l’importance du partage du fardeau entre les Parties contribuantes figurant sur la
-liste mentionnée au paragraphe 2 de l’article 20. Les Parties qui sont des pays développés ainsi que d’autres pays et d’autres sources peuvent également verser des
-contributions volontaires. Le mécanisme fonctionne selon un système de gestion
-démocratique et transparent.
+adéquats et ponctuels comme il est prévu à l’art. 20, en rapport avec le montant des
+ressources nécessaires, dont la Conférence des Parties décidera périodiquement, et
+l’importance du partage du fardeau entre les Parties contribuantes figurant sur la liste
+mentionnée au par. 2 de l’art. 20. Les Parties qui sont des pays développés ainsi que
+d’autres pays et d’autres sources peuvent également verser des contributions volontaires. Le mécanisme fonctionne selon un système de gestion démocratique et transparent.
 2. Conformément aux objectifs de la présente Convention, la Conférence des Parties
 détermine, à sa première réunion, la politique générale, la stratégie et les priorités du
 programme, ainsi que des critères et des lignes directrices détaillés pour définir les
 conditions requises pour avoir accès aux ressources financières et les utiliser, y
 compris le contrôle et l’évaluation régulière de cette utilisation. La Conférence des
-Parties décide des dispositions nécessaires pour donner effet au paragraphe 1
-ci-dessus après consultation avec la structure institutionnelle à laquelle aura été
-confié le fonctionnement du mécanisme de financement.
+Parties décide des dispositions nécessaires pour donner effet au par. 1 ci-dessus
+après consultation avec la structure institutionnelle à laquelle aura été confié le
+fonctionnement du mécanisme de financement.
 3. La Conférence des Parties examine l’efficacité du mécanisme de financement
 créé par le présent article, notamment les critères et les lignes directrices visés au
-paragraphe 2 ci-dessus, au plus tôt deux ans après l’entrée en vigueur de la présente
+par. 2 ci-dessus, au plus tôt deux ans après l’entrée en vigueur de la présente
 Convention et ensuite de façon régulière. Sur la base de cet examen, elle prend des
 mesures appropriées pour rendre le mécanisme plus efficace si nécessaire.
 4. Les Parties contractantes envisagent de renforcer les institutions financières
@@ -755,23 +770,23 @@ cette fin:
 a)
 
 Etablit la forme et la fréquence de la communication des renseignements à
-présenter conformément à l’article 26 et examine ces renseignements ainsi
-que les rapports présentés par tout organe subsidiaire;
+présenter conformément à l’art. 26 et examine ces renseignements ainsi que
+les rapports présentés par tout organe subsidiaire;
 
 b)
 
 Etudie les avis techniques, technologiques et scientifiques sur la diversité
-biologique fournis conformément à l’article 25;
+biologique fournis conformément à l’art. 25;
 
 c)
 
 Examine et adopte, en tant que de besoin, des protocoles conformément à
-l’article 28;
+l’art. 28;
 
 d)
 
 Examine et adopte, selon qu’il convient, les amendements à la présente
-Convention et à ses annexes, conformément aux articles 29 et 30;
+Convention et à ses annexes, conformément aux art. 29 et 30;
 
 e)
 
@@ -781,7 +796,7 @@ au protocole considéré;
 
 f)
 
-Examine et adopte, en tant que de besoin, et conformément à l’article 30, les
+Examine et adopte, en tant que de besoin, et conformément à l’art. 30, les
 annexes supplémentaires à la présente Convention;
 
 g)
@@ -800,8 +815,8 @@ Examine et prend toutes autres mesures nécessaires à la poursuite des objectif
 application.
 
 5. L’Organisation des Nations Unies, ses institutions spécialisées et l’Agence internationale de l’énergie atomique, de même que tout Etat qui n’est pas Partie à la présente Convention, peuvent se faire représenter aux réunions de la Conférence des
-Parties en qualité d’observateurs. Tout organe ou organisme, gouvernemental ou
-non gouvernemental, qualifié dans les domaines se rapportant à la conservation et à
+Parties en qualité d’observateurs. Tout organe ou organisme, gouvernemental ou non
+gouvernemental, qualifié dans les domaines se rapportant à la conservation et à
 l’utilisation durable de la diversité biologique qui a informé le Secrétariat de son
 désir de se faire représenter à une réunion de la Conférence des Parties en qualité
 d’observateur peut être admis à y prendre part à moins qu’un tiers au moins des Parties présentes n’y fassent objection. L’admission et la participation des observateurs
@@ -820,8 +835,8 @@ Le Secrétariat
 1. Il est institué par les présentes un secrétariat. Ses fonctions sont les suivantes
 a)
 
-Organiser les réunions de la Conférence des Parties prévues à l’article 23 et
-en assurer le service;
+Organiser les réunions de la Conférence des Parties prévues à l’art. 23 et en
+assurer le service;
 
 b)
 
@@ -830,8 +845,7 @@ la présente Convention;
 
 c)
 
-Etablir des rapports sur l’exercice des fonctions qui lui sont assignées en
-vertu de la présente Convention et les présenter à la Conférence des Parties;
+Etablir des rapports sur l’exercice des fonctions qui lui sont assignées en vertu de la présente Convention et les présenter à la Conférence des Parties;
 
 d)
 
@@ -882,12 +896,13 @@ Diversité biologique
 
 d)
 
-Fournit des avis sur les programmes scientifiques et la coopération internationale en matière de recherche-développement concernant la conservation et
-l’utilisation durable de la diversité biologique;
+Fournit des avis sur les programmes scientifiques et la coopération internationale en matière de recherche-développement concernant la conservation
+et l’utilisation durable de la diversité biologique;
 
 e)
 
-Répond aux questions d’ordre scientifique, technique, technologique et méthodologique que la Conférence des Parties et ses organes subsidiaires lui
+Répond aux questions d’ordre scientifique, technique, technologique et
+méthodologique que la Conférence des Parties et ses organes subsidiaires lui
 adressent.
 
 3. Les attributions, le mandat, la structure et le fonctionnement de cet organe pourront être précisés par la Conférence des Parties.
@@ -903,13 +918,14 @@ Art. 27
 Règlement des différends
 
 1. En cas de différend entre Parties contractantes touchant l’interprétation ou
-l’application de la présente Convention, les Parties concernées recherchent une solution par voie de négociation.
+l’application de la présente Convention, les Parties concernées recherchent une
+solution par voie de négociation.
 2. Si les Parties concernées ne peuvent pas parvenir à un accord par voie de négociation, elles peuvent conjointement faire appel aux bons offices ou à la médiation
 d’une tierce Partie.
 3. Au moment de ratifier, d’accepter ou d’approuver la présente Convention ou d’y
 adhérer, et à tout moment par la suite, tout Etat ou organisation régionale d’intégration économique peut déclarer par écrit auprès du Dépositaire que, dans le cas d’un
-différend qui n’a pas été réglé conformément aux paragraphes 1 ou 2 ci-dessus, il ou
-elle accepte de considérer comme obligatoire l’un ou l’autre des modes de règlement
+différend qui n’a pas été réglé conformément aux par. 1 ou 2 ci-dessus, il ou elle
+accepte de considérer comme obligatoire l’un ou l’autre des modes de règlement
 ci-après, ou les deux:
 a)
 
@@ -921,8 +937,7 @@ b)
 La soumission du différend à la Cour internationale de Justice.
 
 4. Si les Parties n’ont pas accepté la même procédure ou une procédure quelconque,
-conformément au paragraphe 3 ci-dessus, le différend est soumis à la conciliation
-conformément à la deuxième partie de l’annexe II, à moins que les Parties n’en conviennent autrement.
+conformément au par. 3 ci-dessus, le différend est soumis à la conciliation conformément à la deuxième partie de l’annexe II, à moins que les Parties n’en conviennent autrement.
 5. Les dispositions du présent article s’appliquent aux différends touchant un protocole, sauf si celui-ci en dispose autrement.
 Art. 28
 
@@ -930,13 +945,14 @@ Adoption de protocoles
 
 1. Les Parties contractantes coopèrent pour formuler et adopter des protocoles à la
 présente Convention.
-2. Les protocoles sont adoptés à une réunion de la Conférence des Parties.
+
 17
 
 0.451.43
 
 Protection de la nature et du paysage
 
+2. Les protocoles sont adoptés à une réunion de la Conférence des Parties.
 3. Le Secrétariat communique aux Parties le texte de tout projet de protocole au
 moins six mois avant la réunion de la Conférence des Parties.
 Art. 29
@@ -955,33 +971,37 @@ sens ont été épuisés sans qu’un accord soit intervenu, l’amendement est 
 dernier recours par le vote à la majorité des deux tiers des Parties à l’instrument considéré, présentes à la réunion et exprimant leur vote; il est soumis par le Dépositaire
 à la ratification, l’acceptation ou l’approbation de toutes les Parties.
 4. La ratification, l’acceptation ou l’approbation des amendements est notifiée par
-écrit au Dépositaire. Les amendements adoptés conformément au paragraphe 3
-ci-dessus entrent en vigueur pour les Parties les ayant acceptés le quatrevingt-dixième jour après le dépôt des instruments de ratification, d’acceptation ou
-d’approbation par les deux tiers au moins des Parties à la présente Convention ou au
-protocole considéré, sauf disposition contraire du protocole en question. Par la suite,
-les amendements entrent en vigueur à l’égard de toute autre Partie le quatrevingt-dixième jour après le dépôt par cette Partie de son instrument de ratification,
-d’acceptation ou d’approbation des amendements.
-5. Aux fins du présent article, l’expression «Parties présentes à la réunion et exprimant leur vote» s’entend des Parties présentes à la réunion qui ont émis un vote affirmatif ou négatif.
+écrit au Dépositaire. Les amendements adoptés conformément au par. 3 ci-dessus
+entrent en vigueur pour les Parties les ayant acceptés le quatre-vingt-dixième jour
+après le dépôt des instruments de ratification, d’acceptation ou d’approbation par les
+deux tiers au moins des Parties à la présente Convention ou au protocole considéré,
+sauf disposition contraire du protocole en question. Par la suite, les amendements
+entrent en vigueur à l’égard de toute autre Partie le quatre-vingt-dixième jour après
+le dépôt par cette Partie de son instrument de ratification, d’acceptation ou
+d’approbation des amendements.
+5. Aux fins du présent article, l’expression «Parties présentes à la réunion et exprimant leur vote» s’entend des Parties présentes à la réunion qui ont émis un vote
+affirmatif ou négatif.
 Art. 30
 
 Adoption des annexes et des amendements aux annexes
 
-1. Les annexes à la présente Convention ou à ses protocoles font partie intégrante
-de la Convention ou de ses protocoles, selon le cas, et, sauf disposition contraire
+1. Les annexes à la présente Convention ou à ses protocoles font partie intégrante de
+la Convention ou de ses protocoles, selon le cas, et, sauf disposition contraire
 expresse, toute référence à la présente Convention ou à ses protocoles renvoie également à leurs annexes. Les annexes sont limitées aux questions de procédure et aux
 questions scientifiques, techniques et administratives.
 2. Sauf disposition contraire d’un protocole concernant ses propres annexes, la proposition, l’adoption et l’entrée en vigueur d’annexes supplémentaires à la présente
 Convention ou d’annexes à un protocole sont régies par la procédure suivante:
-a)
 
 18
-
-Les annexes à la présente Convention ou à ses protocoles sont proposées et
-adoptées selon la procédure fixée à l’article 29;
 
 Diversité biologique
 
 0.451.43
+
+a)
+
+Les annexes à la présente Convention ou à ses protocoles sont proposées et
+adoptées selon la procédure fixée à l’art. 29;
 
 b)
 
@@ -991,13 +1011,13 @@ donne par écrit notification au Dépositaire dans l’année qui suit la date d
 communication de l’adoption par le Dépositaire. Ce dernier informe sans
 délai toutes les Parties de toute notification reçue. Une partie peut à tout
 moment retirer une objection et l’annexe considérée entre alors en vigueur à
-l’égard de cette Partie sous réserve de l’alinéa c) ci-dessous;
+l’égard de cette Partie sous réserve de l’al. c) ci-dessous;
 
 c)
 
 Un an après la communication par le Dépositaire de l’adoption de l’annexe,
 celle-ci entre en vigueur à l’égard de toutes les Parties à la présente Convention ou au protocole considéré qui n’ont pas donné par écrit la notification
-prévue à l’alinéa b) ci-dessus.
+prévue à l’al. b) ci-dessus.
 
 3. La proposition, l’adoption et l’entrée en vigueur d’amendements aux annexes à la
 présente Convention ou à l’un de ses protocoles sont soumises à la même procédure
@@ -1011,7 +1031,8 @@ Art. 31
 
 Droit de vote
 
-1. Sous réserve des dispositions du paragraphe 2 ci-dessous, chaque Partie à la présente Convention ou à tout protocole dispose d’une voix.
+1. Sous réserve des dispositions du par. 2 ci-dessous, chaque Partie à la présente
+Convention ou à tout protocole dispose d’une voix.
 2. Les organisations régionales d’intégration économique disposent, pour exercer
 leur droit de vote dans les domaines qui relèvent de leur compétence, d’un nombre
 de voix égal au nombre de leurs Etats membres qui sont Parties à la Convention ou
@@ -1025,9 +1046,15 @@ Rapports entre la présente Convention et ses protocoles
 devenir Partie à un protocole sans être ou devenir simultanément Partie à la présente
 Convention.
 2. Les décisions prises en vertu d’un protocole sont prises par les seules Parties au
-protocole considéré. Toute Partie contractante qui n’a pas ratifié, accepté ou approuvé un protocole peut participer, en qualité d’observateur, à toute réunion des
-Parties à ce protocole.
+protocole considéré. Toute Partie contractante qui n’a pas ratifié, accepté ou approuvé un protocole peut participer, en qualité d’observateur, à toute réunion des Parties
+à ce protocole.
+
+19
+
+0.451.43
 Art. 33
+
+Protection de la nature et du paysage
 
 Signature
 
@@ -1035,26 +1062,21 @@ La présente Convention est ouverte à la signature de tous les Etats et organis
 régionales d’intégration économique à Rio de Janeiro, du 5 au 14 juin 1992, et au
 Siège de l’Organisation des Nations Unies à New York, du 15 juin 1992 au 4 juin
 1993.
-19
-
-0.451.43
-
 Art. 34
-
-Protection de la nature et du paysage
 
 Ratification, acceptation, approbation
 
 1. La présente Convention et ses protocoles sont soumis à la ratification, à l’acceptation ou à l’approbation des Etats et des organisations régionales d’intégration économique. Les instruments de ratification, d’acceptation ou d’approbation seront déposés auprès du Dépositaire.
-2. Toute organisation visée au paragraphe 1 ci-dessus qui devient Partie à la présente Convention ou à l’un quelconque de ses protocoles et dont aucun Etat membre
-n’est lui-même Partie contractante, est liée par toutes les obligations énoncées dans
-la Convention ou dans le protocole considéré, selon le cas. Lorsqu’un ou plusieurs
+2. Toute organisation visée au par. 1 ci-dessus qui devient Partie à la présente
+Convention ou à l’un quelconque de ses protocoles et dont aucun Etat membre n’est
+lui-même Partie contractante, est liée par toutes les obligations énoncées dans la
+Convention ou dans le protocole considéré, selon le cas. Lorsqu’un ou plusieurs
 Etats membres d’une de ces organisations sont Parties à la Convention ou à un protocole, l’organisation et ses Etats membres conviennent de leurs responsabilités respectives en ce qui concerne l’exécution de leurs obligations en vertu de la Convention ou du protocole, selon le cas. En tel cas, l’organisation et ses Etats membres ne
 sont pas habilités à exercer concurremment leurs droits au titre de la Convention ou
 du protocole.
-3. Dans leurs instruments de ratification, d’acceptation ou d’approbation, les organisations visées au paragraphe 1 ci-dessus indiquent l’étendue de leurs compétences
-dans les domaines régis par la Convention ou par le protocole considéré. Elles informent également le Dépositaire de toute modification pertinente de l’étendue de
-ces compétences.
+3. Dans leurs instruments de ratification, d’acceptation ou d’approbation, les organisations visées au par. 1 ci-dessus indiquent l’étendue de leurs compétences dans
+les domaines régis par la Convention ou par le protocole considéré. Elles informent
+également le Dépositaire de toute modification pertinente de l’étendue de ces compétences.
 Art. 35
 
 Adhésion
@@ -1063,40 +1085,41 @@ Adhésion
 Etats et des organisations régionales d’intégration économique à partir de la date à
 laquelle la Convention ou le protocole considéré ne sont plus ouverts à la signature.
 Les instruments d’adhésion seront déposés auprès du Dépositaire.
-2. Dans leurs instruments d’adhésion, les organisations visées au paragraphe 1
-ci-dessus indiquent l’étendue de leurs compétences dans les domaines régis par la
-Convention ou par le protocole considéré. Elles informent également le Dépositaire
-de toute modification pertinente de l’étendue de ces compétences.
-3. Les dispositions du paragraphe 2 de l’article 34 s’appliquent aux organisations
-régionales d’intégration économique qui adhèrent à la présente Convention ou à l’un
-quelconque de ses protocoles.
+2. Dans leurs instruments d’adhésion, les organisations visées au par. 1 ci-dessus
+indiquent l’étendue de leurs compétences dans les domaines régis par la Convention
+ou par le protocole considéré. Elles informent également le Dépositaire de toute
+modification pertinente de l’étendue de ces compétences.
+3. Les dispositions du par. 2 de l’art. 34 s’appliquent aux organisations régionales
+d’intégration économique qui adhèrent à la présente Convention ou à l’un quelconque de ses protocoles.
+
+20
+
+Diversité biologique
+
 Art. 36
+
+0.451.43
 
 Entrée en vigueur
 
 1. La présente Convention entrera en vigueur le quatre-vingt-dixième jour suivant la
 date du dépôt du trentième instrument de ratification, d’acceptation, d’approbation
 ou d’adhésion.
-2. Un protocole entre en vigueur le quatre-vingt-dixième jour suivant la date du dépôt du nombre d’instruments de ratification, d’acceptation, d’approbation ou
+2. Un protocole entre en vigueur le quatre-vingt-dixième jour suivant la date du
+dépôt du nombre d’instruments de ratification, d’acceptation, d’approbation ou
 d’adhésion précisé dans ledit protocole.
 3. A l’égard de chacune des Parties contractantes qui ratifie, accepte ou approuve la
-présente Convention, ou y adhère, après le dépôt du trentième instrument de ratifi-
-
-20
-
-Diversité biologique
-
-0.451.43
-
-cation, d’acceptation, d’approbation ou d’adhésion, la Convention entrera en vigueur le quatre-vingt-dixième jour suivant la date du dépôt, par ladite Partie contractante, de son instrument de ratification, d’acceptation, d’approbation ou
-d’adhésion.
+présente Convention, ou y adhère, après le dépôt du trentième instrument de ratification, d’acceptation, d’approbation ou d’adhésion, la Convention entrera en vigueur
+le quatre-vingt-dixième jour suivant la date du dépôt, par ladite Partie contractante,
+de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
 4. A moins qu’il n’en dispose autrement, un protocole entre en vigueur pour une
 Partie contractante qui le ratifie, l’accepte, l’approuve ou y adhère après son entrée
-en vigueur conformément au paragraphe 2 ci-dessus, soit le quatre-vingt-dixième
-jour après la date de dépôt par cette Partie contractante de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, soit au moment où la Convention entre en vigueur pour cette Partie, la dernière date étant retenue.
-5. Aux fins des paragraphes 1 et 2 ci-dessus, aucun des instruments déposés par une
-organisation régionale d’intégration économique n’est considéré comme un instrument venant s’ajouter aux instruments déjà déposés par les Etats membres de ladite
-organisation.
+en vigueur conformément au par. 2 ci-dessus, soit le quatre-vingt-dixième jour après
+la date de dépôt par cette Partie contractante de son instrument de ratification,
+d’acceptation, d’approbation ou d’adhésion, soit au moment où la Convention entre
+en vigueur pour cette Partie, la dernière date étant retenue.
+5. Aux fins des par. 1 et 2 ci-dessus, aucun des instruments déposés par une organisation régionale d’intégration économique n’est considéré comme un instrument
+venant s’ajouter aux instruments déjà déposés par les Etats membres de ladite organisation.
 Art. 37
 
 Réserves
@@ -1109,35 +1132,34 @@ Dénonciation
 1. A l’expiration d’un délai de deux ans à compter de la date d’entrée en vigueur de
 la présente Convention à l’égard d’une Partie contractante, cette Partie contractante
 peut à tout moment dénoncer la Convention par notification écrite au Dépositaire.
-2. Toute dénonciation prend effet à l’expiration d’un délai d’un an suivant la date
-de sa réception par le Dépositaire, ou à toute autre date ultérieure qui pourra être
-spécifiée dans la notification de dénonciation.
+2. Toute dénonciation prend effet à l’expiration d’un délai d’un an suivant la date de
+sa réception par le Dépositaire, ou à toute autre date ultérieure qui pourra être spécifiée dans la notification de dénonciation.
 3. Toute Partie contractante qui aura dénoncé la présente Convention sera considérée comme ayant également dénoncé les protocoles auxquels elle est Partie.
 Art. 39
 
 Arrangements financiers provisoires
 
 Sous réserve qu’il ait été intégralement restructuré, conformément aux dispositions
-de l’article 21, le Fonds pour l’environnement mondial du Programme des Nations
+de l’art. 21, le Fonds pour l’environnement mondial du Programme des Nations
 Unies pour le développement, du Programme des Nations Unies pour
-l’environnement et de la Banque internationale pour la reconstruction et le développement est, provisoirement, la structure institutionnelle prévue par l’article 21, pour
-la période allant de l’entrée en vigueur de la présente Convention à la première réunion de la Conférence des Parties ou jusqu’à ce que la Conférence des Parties ait
-désigné une structure institutionnelle conformément à l’article 21.
+l’environnement et de la Banque internationale pour la reconstruction et le développement est, provisoirement, la structure institutionnelle prévue par l’art. 21, pour la
+21
+
+0.451.43
+
+Protection de la nature et du paysage
+
+période allant de l’entrée en vigueur de la présente Convention à la première réunion
+de la Conférence des Parties ou jusqu’à ce que la Conférence des Parties ait désigné
+une structure institutionnelle conformément à l’art. 21.
 Art. 40
 
 Arrangements intérimaires pour le Secrétariat
 
 Le Secrétariat à fournir par le Directeur exécutif du Programme des Nations Unies
-pour l’environnement est le secrétariat prévu au paragraphe 2 de l’article 24, établi
-sur une base intérimaire pour la période allant de l’entrée en vigueur de la présente
-Convention à la première réunion de la Conférence des Parties.
-21
-
-0.451.43
-
+pour l’environnement est le secrétariat prévu au par. 2 de l’art. 24, établi sur une
+base intérimaire pour la période allant de l’entrée en vigueur de la présente Convention à la première réunion de la Conférence des Parties.
 Art. 41
-
-Protection de la nature et du paysage
 
 Dépositaire
 
@@ -1149,7 +1171,7 @@ Textes faisant foi
 
 L’original de la présente Convention, dont les textes anglais, arabe, chinois, espagnol, français et russe font également foi, sera déposé auprès du Secrétaire général
 de l’Organisation des Nations Unies.
-En foi de quoi les soussignés, à ce dûment habilités, ont signé la présente Convention.
+En foi de quoi, les soussignés, à ce dûment habilités, ont signé la présente Convention.
 Fait à Rio de Janeiro, le cinq juin mil neuf cent quatre-vingt-douze.
 (Suivent les signatures)
 
@@ -1158,7 +1180,6 @@ Fait à Rio de Janeiro, le cinq juin mil neuf cent quatre-vingt-douze.
 Diversité biologique
 
 0.451.43
-
 Annexe I
 
 Identification et surveillance
@@ -1185,8 +1206,8 @@ Première partie
 Arbitrage
 Art. 1
 La Partie requérante notifie au Secrétariat que les Parties renvoient un différend à
-l’arbitrage conformément à l’article 27. La notification indique l’objet de l’arbitrage
-et notamment les articles de la Convention ou du protocole dont l’interprétation ou
+l’arbitrage conformément à l’art. 27. La notification indique l’objet de l’arbitrage et
+notamment les articles de la Convention ou du protocole dont l’interprétation ou
 l’application font l’objet du litige. Si les Parties ne s’accordent pas sur l’objet du
 litige avant la désignation du Président du Tribunal arbitral, c’est ce dernier qui le
 détermine. Le Secrétariat communique les informations ainsi reçues à toutes les Parties à la Convention ou au protocole concerné.
@@ -1212,7 +1233,6 @@ Convention, à tout protocole concerné et au droit international.
 Art. 5
 Sauf si les Parties au différend en décident autrement, le Tribunal arbitral établit ses
 propres règles de procédure.
-
 24
 
 Diversité biologique
@@ -1284,7 +1304,8 @@ Art. 1
 Une Commission de conciliation est créée à la demande de l’une des Parties au différend. A moins que les Parties n’en conviennent autrement, la Commission se compose de cinq membres, chaque Partie concernée en désignant deux et le Président
 étant choisi d’un commun accord par les membres ainsi désignés.
 Art. 2
-En cas de différend entre plus de deux Parties, les Parties ayant le même intérêt désignent leurs membres de la Commission d’un commun accord. Lorsque deux Parties au moins ont des intérêts indépendants ou lorsqu’elles sont en désaccord sur la
+En cas de différend entre plus de deux Parties, les Parties ayant le même intérêt
+désignent leurs membres de la Commission d’un commun accord. Lorsque deux Parties au moins ont des intérêts indépendants ou lorsqu’elles sont en désaccord sur la
 question de savoir si elles ont le même intérêt, elles nomment leurs membres séparément.
 
 26
@@ -1315,7 +1336,7 @@ celle-ci décide si elle est ou non compétente.
 
 Protection de la nature et du paysage
 
-Champ d’application de la convention le 23 juillet 2003
+Champ d’application le 20 mars 20072
 Etats parties
 
 Ratification
@@ -1361,9 +1382,6 @@ Chypre
 Colombie
 Communauté européenne
 (CE/UE/CEE)*
-Comores
-Congo (Brazzaville)
-Congo (Kinshasa)
 
 19 septembre
 2 novembre
@@ -1443,107 +1461,81 @@ Congo (Kinshasa)
 1996
 1994
 
-18 décembre
+18 décembre 2002
 31 janvier
+1996
 5 avril
-12 novembre
+1994
+12 novembre 1995
 21 mars
+1994
 30 juin
-29 décembre
-1er janvier
-20 février
-29 décembre
-29 décembre
-16 novembre
-1er novembre
-29 décembre
-28 novembre
-1er août
-10 mars
-29 décembre
-20 février
-30 mars
-28 septembre
-23 novembre
-1er janvier
-24 novembre
-10 janvier
-29 mai
-16 juillet
-29 décembre
-14 juillet
-10 mai
-17 janvier
-29 décembre
-27 juin
-8 décembre
-29 décembre
-20 décembre
-8 octobre
-26 février
-
-2002
-1996
-1994
-1995
-1994
 1998
-1993
+29 décembre 1993
+1er janvier
 2002
+20 février
 1995
-1993
-1993
+29 décembre 1993
+29 décembre 1993
+16 novembre 1994
+1er novembre 2000
+29 décembre 1993
+28 novembre 1996
+1er août
 1994
-2000
-1993
-1996
+10 mars
 1994
-1994
-1993
+29 décembre 1993
+20 février
 1997
+30 mars
 1994
-1994
+28 septembre 1994
+23 novembre 1995
+1er janvier
 1995
-1995
-2002
+24 novembre 2002
+10 janvier
 1996
+29 mai
 1994
+16 juillet
 1996
-1993
+29 décembre 1993
+14 juillet
 1997
+10 mai
 1995
+17 janvier
 1995
-1993
+29 décembre 1993
+27 juin
 1995
-1994
-1993
-1999
+8 décembre 1994
+29 décembre 1993
+20 décembre 1999
+8 octobre
 1996
+26 février
 1995
 
 21 décembre
-29 septembre
-1er août
-3 décembre
 
 1993
-1994
-1996
-1994
 
 21 mars
-28 décembre
-30 octobre
-3 mars
 
-1994
-1994
-1996
-1995
+2
 
 28
 
 Entrée en vigueur
+
+1994
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 0.451.43
 
@@ -1554,11 +1546,15 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Cook, Iles
+Entrée en vigueur
+
+Comores
+Congo (Brazzaville)
+Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croatie
 Cuba*
 Danemark
@@ -1589,112 +1585,99 @@ Guyana
 Haïti
 Honduras
 Hongrie
+Iles Cook
+Iles Marshall
 Inde
 Indonésie
 Iran
 Irlande*
 Islande
 Israël
-Italie*
-Jamaïque
-Japon
-Jordanie
 
-20 avril
+29 septembre 1994
+1996
+1er août
+3 décembre 1994
 26 octobre
+1994
 3 octobre
+1994
 26 août
-29 novembre
+1994
+29 novembre 1994
 7 octobre
+1996
 8 mars
-21 décembre
-1er septembre
+1994
+21 décembre 1993
+1er septembre 1994
 6 avril
+1994 A
 2 juin
-8 septembre
+1994
+8 septembre 1994
 10 février
-23 février
-21 mars
-21 décembre
-27 juillet
-5 avril
-25 février
-27 juillet
-1er juillet
-14 mars
-10 juin
-2 juin
-29 août
-4 août
-11 août
-10 juillet
-7 mai
-6 décembre
-27 octobre
-29 août
-25 septembre
-31 juillet
-24 février
-18 février
-23 août
-6 août
-22 mars
-12 septembre
-7 août
-15 avril
-6 janvier
-28 mai
-12 novembre
-
-Entrée en vigueur
-
-1993
-1994
-1994
-1994
-1994
-1996
-1994
-1993
-1994
-1994 A
-1994
-1994
 2000
+23 février
 1993
+21 mars
 1996 A
+21 décembre 1993
+27 juillet
+1994
+5 avril
+1994
+25 février
 1993
+27 juillet
 1994
+1er juillet
 1994
-1993
-1994
-1994
+14 mars
 1997
+10 juin
 1994
+2 juin
 1994 A
+29 août
 1994
+4 août
 1994
+11 août
 1994
+10 juillet
 1995
+7 mai
 1993
-1994 A
+6 décembre 1994 A
+27 octobre
 1995
+29 août
 1994
-1996
+25 septembre 1996
+31 juillet
 1995
+24 février
 1994
-1994
-1994
-1996
-1996
-1994
-1995
-1994
-1995
+20 avril
 1993
-1993
+8 octobre
+1992
+18 février
+1994
+23 août
+1994
+6 août
+1996
+22 mars
+1996
+12 septembre 1994
+7 août
+1995
 
-29 décembre
+28 décembre
+30 octobre
+3 mars
 24 janvier
 1er janvier
 24 novembre
@@ -1729,18 +1712,18 @@ Entrée en vigueur
 24 décembre
 29 octobre
 25 mai
+29 décembre
+29 décembre
 19 mai
 21 novembre
 4 novembre
 20 juin
 11 décembre
 5 novembre
-14 juillet
-6 avril
-29 décembre
-29 décembre
 
-1993
+1994
+1996
+1995
 1995
 1995
 1994
@@ -1775,16 +1758,14 @@ Entrée en vigueur
 1996
 1995
 1994
+1993
+1993
 1994
 1994
 1996
 1996
 1994
 1995
-1994
-1995
-1993
-1993
 29
 
 0.451.43
@@ -1796,6 +1777,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Italie*
+Jamaïque
+Japon
+Jordanie
 Kazakhstan
 Kenya
 Kirghizistan
@@ -1818,7 +1803,6 @@ Maldives
 Mali
 Malte
 Maroc
-Marshall, Iles
 Maurice
 Mauritanie
 Mexique
@@ -1826,6 +1810,7 @@ Micronésie
 Moldova
 Monaco
 Mongolie
+Monténégro
 Mozambique
 Myanmar
 Namibie
@@ -1837,11 +1822,11 @@ Nigéria
 Nioué
 Norvège
 Nouvelle-Zélande
-Oman
-Ouganda
-Ouzbékistan
-Pakistan
 
+15 avril
+6 janvier
+28 mai
+12 novembre
 6 septembre
 26 juillet
 6 août
@@ -1864,7 +1849,6 @@ Pakistan
 29 mars
 29 décembre
 21 août
-8 octobre
 4 septembre
 16 août
 11 mars
@@ -1872,6 +1856,7 @@ Pakistan
 20 octobre
 20 novembre
 30 septembre
+23 octobre
 25 août
 25 novembre
 16 mai
@@ -1883,15 +1868,15 @@ Pakistan
 28 février
 9 juillet
 16 septembre
-8 février
-8 septembre
-19 juillet
-26 juillet
 
 30
 
 Entrée en vigueur
 
+1994
+1995
+1993
+1993
 1994
 1994
 1996 A
@@ -1915,13 +1900,13 @@ Entrée en vigueur
 2000
 1995
 1992
-1992
 1996
 1993
 1994
 1995
 1992
 1993
+2006 S
 1995
 1994
 1997
@@ -1933,11 +1918,11 @@ Entrée en vigueur
 1996 A
 1993
 1993
-1995
-1993
-1995 A
-1994
 
+14 juillet
+6 avril
+29 décembre
+29 décembre
 5 décembre
 24 octobre
 4 novembre
@@ -1961,13 +1946,13 @@ Entrée en vigueur
 29 mars
 19 novembre
 29 décembre
-29 décembre
 14 novembre
 29 décembre
 18 septembre
 28 janvier
 29 décembre
 29 décembre
+3 juin
 23 novembre
 23 février
 14 août
@@ -1979,11 +1964,11 @@ Entrée en vigueur
 27 mai
 29 décembre
 29 décembre
-9 mai
-29 décembre
-17 octobre
-24 octobre
 
+1994
+1995
+1993
+1993
 1994
 1994
 1996
@@ -2007,13 +1992,13 @@ Entrée en vigueur
 2001
 1995
 1993
-1993
 1996
 1993
 1994
 1996
 1993
 1993
+2006
 1995
 1995
 1997
@@ -2025,10 +2010,6 @@ Entrée en vigueur
 1996
 1993
 1993
-1995
-1993
-1995
-1994
 
 0.451.43
 
@@ -2041,6 +2022,10 @@ Adhésion (A)
 
 Entrée en vigueur
 
+Oman
+Ouganda
+Ouzbékistan
+Pakistan
 Palaos
 Panama
 Papouasie-Nouvelle-Guinée*
@@ -2062,31 +2047,31 @@ Gibraltar
 Iles Cayman
 Iles Vierges britanniques
 Jersey
-Sainte-Hélène et
-dépendances (Ascension
-et Tristan da Cunha)
+Sainte-Hélène et dépendances
+(Ascension et Tristan da
+Cunha)
 Russie
 Rwanda
-Saint-Kitts-et-Nevis
 Sainte-Lucie
+Saint-Kitts-et-Nevis
 Saint-Marin
-Saint-Vincent-et-les
-Grenadines
+Saint-Vincent-et-les Grenadines
 Salomon, Iles
 Samoa
 Sao Tomé-et-Principe
 Sénégal
-Serbie-et-Monténégro
+Serbie
 Seychelles
 Sierra Leone
 Singapour
 Slovaquie
 Slovénie
 Soudan*
-Sri Lanka
-Suède
-Suisse*
 
+8 février
+8 septembre
+19 juillet
+26 juillet
 6 janvier
 17 janvier
 16 mars
@@ -2109,6 +2094,10 @@ Suisse*
 3 juin
 3 juin
 
+1995
+1993
+1995 A
+1994
 1999 A
 1995
 1993
@@ -2131,78 +2120,53 @@ Suisse*
 1994
 1994
 
+9 mai
+1995
+29 décembre 1993
+17 octobre
+1995
+24 octobre
+1994
 6 avril
+1999
 17 avril
-29 décembre
+1995
+29 décembre 1993
 25 mai
+1994
 10 octobre
+1994
 4 juin
+1999
 4 juin
-29 décembre
+1999
+29 décembre 1993
 6 janvier
+1994
 17 avril
+1996
 21 mars
-19 novembre
+1994
+19 novembre 1996
 13 juillet
+1995
 23 février
-3 mars
-15 novembre
-1er septembre
-1er septembre
-1er septembre
-1er septembre
-1er septembre
-
-1999
-1995
-1993
-1994
-1994
-1999
-1999
-1993
-1994
-1996
-1994
-1996
-1995
 1997
+3 mars
 1994
-1994
-1994
-1994
-1994
-1994
-1994
+15 novembre 1994
+1er septembre 1994
+1er septembre 1994
+1er septembre 1994
+1er septembre 1994
+1er septembre 1994
 
 3 juin
 5 avril
 29 mai
-7 janvier
 28 juillet
+7 janvier
 28 octobre
-
-1994
-1995
-1996
-1993
-1993 A
-1994
-
-1er septembre
-4 juillet
-27 août
-29 décembre
-29 décembre
-26 janvier
-
-1994
-1995
-1996
-1993
-1993
-1995
-
 3 juin
 3 octobre
 9 février
@@ -2215,10 +2179,13 @@ Suisse*
 25 août
 9 juillet
 30 octobre
-23 mars
-16 décembre
-21 novembre
 
+1994
+1995
+1996
+1993 A
+1993
+1994
 1996 A
 1995
 1994
@@ -2231,41 +2198,36 @@ Suisse*
 1994
 1996
 1995
-1994
-1993
-1994
 
-1er septembre
+1er septembre 1994
+4 juillet
+1995
+27 août
+1996
+29 décembre 1993
+29 décembre 1993
+26 janvier
+1995
+1er septembre 1996
 1er janvier
+1996
 10 mai
-28 décembre
+1994
+28 décembre 1999
 15 janvier
+1995
 30 mai
-29 décembre
-12 mars
-20 mars
-23 novembre
-7 octobre
-28 janvier
-21 juin
-16 mars
-19 février
-
-1996
-1996
-1994
-1999
-1995
 2002
-1993
+29 décembre 1993
+12 mars
 1995
+20 mars
 1996
-1994
+23 novembre 1994
+7 octobre
 1996
+28 janvier
 1996
-1994
-1994
-1995
 31
 
 0.451.43
@@ -2277,12 +2239,17 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Sri Lanka
+Suède
+Suisse*
 Suriname
 Swaziland
 Syrie
 Tadjikistan
+Thaïlande
 Tanzanie
 Tchad
+Timor-Leste
 Togo
 Tonga
 Trinité-et-Tobago
@@ -2299,12 +2266,17 @@ Yémen
 Zambie
 Zimbabwe
 
+23 mars
+16 décembre
+21 novembre
 12 janvier
 9 novembre
 4 janvier
 29 octobre
+31 octobre
 8 mars
 7 juin
+10 octobre
 4 octobre
 19 mai
 1er août
@@ -2323,14 +2295,21 @@ Zimbabwe
 
 *
 
+32
+
 Entrée en vigueur
 
+1994
+1993
+1994
 1996
 1994
 1996
 1997 A
+2003
 1996
 1994
+2006
 1995
 1998 A
 1996
@@ -2347,12 +2326,17 @@ Entrée en vigueur
 1993
 1994
 
+21 juin
+16 mars
+19 février
 11 avril
 7 février
 3 avril
 27 janvier
+29 janvier
 6 juin
 5 septembre
+8 janvier
 2 janvier
 17 août
 30 octobre
@@ -2369,12 +2353,17 @@ Entrée en vigueur
 29 décembre
 9 février
 
+1994
+1994
+1995
 1996
 1995
 1996
 1998
+2004
 1996
 1994
+2007
 1996
 1998
 1996
@@ -2391,34 +2380,35 @@ Entrée en vigueur
 1993
 1995
 
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
-pourront être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/
-ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-
-Déclarations
-Suisse2
-La Suisse souhaite réaffirmer l’importance qu’elle attache au transfert de technologie et à la biotechnologie en vue de garantir la protection et l’utilisation durable de
-la diversité biologique. Le respect des droits de propriété intellectuelle constitue un
-élément essentiel à la mise en œuvre des politiques de transfert de technologie et de
-co-investissement.
-Pour la Suisse, le transfert de technologie et l’accès à la biotechnologie, tels que définis dans le texte de la convention sur la diversité biologique, s’effectueront en
-conformité avec l’article 16 de ladite convention et dans le respect des principes et
-des règles de protection de la propriété intellectuelle, et notamment des accords
-multilatéraux et bilatéraux signés ou négociés par les parties contractantes de la présente convention.
-2
-
-32
-
-Art. 1er al. 2 de l’AF du 28 sept. 1994 (RO 1995 1407)
+Réserves et déclarations.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
+des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit international
+public (DDIP), Section des traités internationaux, 3003 Berne.
 
 Diversité biologique
 
 0.451.43
 
+Déclarations
+Suisse3
+La Suisse souhaite réaffirmer l’importance qu’elle attache au transfert de technologie et à la biotechnologie en vue de garantir la protection et l’utilisation durable de la
+diversité biologique. Le respect des droits de propriété intellectuelle constitue un
+élément essentiel à la mise en œuvre des politiques de transfert de technologie et de
+co-investissement.
+Pour la Suisse, le transfert de technologie et l’accès à la biotechnologie, tels que
+définis dans le texte de la convention sur la diversité biologique, s’effectueront en
+conformité avec l’art. 16 de ladite convention et dans le respect des principes et des
+règles de protection de la propriété intellectuelle, et notamment des accords multilatéraux et bilatéraux signés ou négociés par les parties contractantes de la présente
+convention.
 La Suisse encourage le recours au mécanisme financier établi par la convention pour
 promouvoir le transfert volontaire des droits de propriété intellectuelle détenus par
 les opérateurs suisses, notamment en ce qui concerne l’octroi de licences, par des
 décisions et des mécanismes commerciaux classiques, tout en assurant une protection appropriée et efficace des droits de propriété.
+
+3
+
+Art. 1 al. 2 de l’AF du 28 sept. 1994 (RO 1995 1407)
 
 33
 
