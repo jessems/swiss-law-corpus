@@ -4,8 +4,8 @@ sr: "0.440.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2402_2402_2402"
 title: "Übereinkommen vom 3. Oktober 1985 zum Schutz des baugeschichtlichen Erbes in Europa"
 lang: "de"
-version: "2003-08-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2402_2402_2402/20030827/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2402_2402_2402-20030827-de-pdf-a.pdf"
+version: "2007-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2402_2402_2402/20070320/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2402_2402_2402-20070320-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 6. Dezember 19952
 Schweizerische Ratifikationsurkunde hinterlegt am 27. März 1996
 In Kraft getreten für die Schweiz am 1. Juli 1996
 
-(Stand am 30. September 2003)
+(Stand am 20. März 2007)
 
 Die unterzeichnenden Mitgliedstaaten des Europarates,
 In der Erwägung, dass es das Ziel des Europarates ist, eine engere Verbindung
@@ -350,13 +350,11 @@ SR 0.451.41
 7
 
 0.440.4
-
 –
 
 Kunst. Kultur
 
-im Europäischen Übereinkommen über den Schutz des archäologischen
-Kulturgutes vom 6. Mai 19696.
+im Europäischen Übereinkommen über den Schutz des archäologischen Kulturgutes vom 6. Mai 19696.
 
 Schlussbestimmungen
 Art. 22
@@ -444,8 +442,7 @@ Kunst. Kultur
 Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
 Geschehen zu Granada am 3. Oktober 1985 in englischer und französischer Sprache,
 wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im
-Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen Mitgliedstaaten des Europarats sowie jedem anderen Staat und der Europäischen Wirtschaftsgemeinschaft, die zum Beitritt zu diesem Übereinkommen
-eingeladen werden, beglaubigte Abschriften.
+Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen Mitgliedstaaten des Europarats sowie jedem anderen Staat und der Europäischen Wirtschaftsgemeinschaft, die zum Beitritt zu diesem Übereinkommen eingeladen werden, beglaubigte Abschriften.
 (Es folgen die Unterschriften)
 
 10
@@ -454,7 +451,7 @@ eingeladen werden, beglaubigte Abschriften.
 
 Schutz des baugeschichtlichen Erbes in Europa
 
-Geltungsbereich des Übereinkommens am 27. August 2003
+Geltungsbereich am 20. März 20078
 Vertragsstaaten
 
 Ratifikation
@@ -474,11 +471,13 @@ Griechenland
 Irland*
 Italien
 Kroatien
+Lettland
 Liechtenstein
 Litauen
 Malta
 Mazedonien
 Moldau
+Montenegro
 Niederlande*
 Norwegen
 Portugal
@@ -486,19 +485,14 @@ Rumänien
 Russland
 Schweden
 Schweiz
-Serbien und Montenegro
+Serbien
 Slowakei*
 Slowenien
 Spanien
 Tschechische Republik
 Türkei
+Ukraine
 Ungarn
-Vereinigtes Königreich*
-Gibraltar
-Guernsey
-Insel Man
-Jersey
-Zypern
 
 28. Juli
 17. September
@@ -514,11 +508,13 @@ Zypern
 20. Januar
 31. Mai
 27. Januar
+29. Juli
 11. Mai
 7. Dezember
 20. Juni
 30. März
 21. Dezember
+6. Juni
 15. Februar
 6. September
 27. März
@@ -532,17 +528,12 @@ Zypern
 27. April
 6. April
 11. Oktober
+21. Dezember
 18. April
-13. November
-31. Oktober
-13. November
-13. November
-13. November
-6. Januar
 
-*
+8
 
-In-Kraft-Treten
+Inkrafttreten
 
 1999
 1992
@@ -558,11 +549,13 @@ In-Kraft-Treten
 1997
 1989
 1993 B
+2003
 1988
 1999
 1990
 1994 B
 2001
+2006 N
 1994
 1996
 1991
@@ -576,13 +569,8 @@ In-Kraft-Treten
 1989
 2000
 1989
+2006
 1990 B
-1987
-1991
-1987
-1987
-1987
-1989
 
 1. November
 1. Januar
@@ -598,11 +586,13 @@ In-Kraft-Treten
 1. Mai
 1. September
 1. Mai
+1. November
 1. September
 1. April
 1. Oktober
 1. Juli
 1. April
+6. Juni
 1. Juni
 1. Januar
 1. Juli
@@ -616,13 +606,8 @@ In-Kraft-Treten
 1. August
 1. August
 1. Februar
+1. April
 1. August
-1. März
-1. Februar
-1. März
-1. März
-1. März
-1. Mai
 
 1999
 1993
@@ -638,11 +623,13 @@ In-Kraft-Treten
 1997
 1989
 1993
+2003
 1988
 2000
 1990
 1994
 2002
+2006
 1994
 1997
 1991
@@ -656,7 +643,55 @@ In-Kraft-Treten
 1989
 2000
 1990
+2007
 1990
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
+11
+
+0.440.4
+
+Kunst. Kultur
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Vereinigtes Königreich*
+Gibraltar
+Guernsey
+Insel Man
+Jersey
+Zypern
+
+13. November
+31. Oktober
+13. November
+13. November
+13. November
+6. Januar
+
+*
+
+Inkrafttreten
+
+1987
+1991
+1987
+1987
+1987
+1989
+
+1. März
+1. Februar
+1. März
+1. März
+1. März
+1. Mai
+
 1988
 1992
 1988
@@ -665,12 +700,6 @@ In-Kraft-Treten
 1989
 
 Vorbehalte und Erklärungen siehe hiernach.
-
-11
-
-0.440.4
-
-Kunst. Kultur
 
 Vorbehalte und Erklärungen
 Dänemark
