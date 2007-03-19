@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.111"
 title: "Verordnung über die kantonalen Naturschutzgebiete"
 lang: "de"
-version: "2006-11-28"
-source: "https://www.lexfind.ch/tolv/14875/de"
+version: "2007-03-20"
+source: "https://www.lexfind.ch/tolv/14877/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3541"
 format: "pdf"
 ---
@@ -67,10 +67,10 @@ Regierungsratsbeschluss betreffend Naturschutzreservat "In der Röthi", Gemeinde
 GS 33.1317 vom 8. August 2000
 Verordnung über das Naturschutzgebiet "Andil", Liesberg
 GS 30.464 vom 11. Dezember 1990
-Verordnung über das Naturschutzgebiet Chilpen in Diegten
+Verordnung über das Naturschutzgebiet “Chilpen”, Diegten
 GS 27.165 vom 18. September 1979
 Regierungsratsverordnung über den Naturschutzweiher Brunnmatt in Bubendorf
-78 - 1.9.2005
+79 - 1.9.2007
 
 GS 31.624 vom 12. April 1994
 Verordnung über das Naturschutzgebiet "Schöntal-Weiher", Langenbruck
@@ -133,7 +133,7 @@ Verordnung über das Naturschutzgebiet "Hinteri Egg", Waldenburg
 GS 33.569 vom 5. Januar 1999
 Verordnung über das Naturschutzgebiet "Rehhag", Waldenburg und Oberdorf
 GS 33.573 vom 5. Januar 1999
-78 - 1.9.2005
+79 - 1.9.2007
 
 GS 33.758 vom 17. August 1999
 Verordnung über das Naturschutzgebiet "Rutenrain", Diegten
@@ -252,7 +252,7 @@ Verordnung über das Naturschutzgebiet "Fieleten", Bubendorf
 GS 35.588 vom 5. Juli 2005
 Verordnung über das Naturschutzgebiet "Looch", Ramlinsburg
 
-78 - 1.9.2005
+79 - 1.9.2007
 
 7
 
@@ -265,5 +265,7 @@ Verordnung über das Naturschutzgebiet "Chienberg", Böckten, Gelterkinden,
 Rickenbach, Sissach und Wintersingen
 GS 35. 1036 vom 28. November 2006
 Verordnung über das Naturschutzgebiet "Farnsberg", Rickenbach und Ormalingen
+GS 36.52 vom 20. März 2007
+Verordnung über das Naturschutzgebiet “Rumpel-Chlapfen”, Oltingen
 
-78 - 1.9.2005
+79 - 1.9.2007
