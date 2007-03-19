@@ -4,8 +4,8 @@ sr: "0.451.431"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/44"
 title: "Protocollo di Cartagena del 29 gennaio 2000 sulla biosicurezza relativo alla Convenzione sulla diversità biologica (con all.)"
 lang: "it"
-version: "2006-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20060914/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20060914-it-pdf-a.pdf"
+version: "2007-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20070320/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20070320-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 4 marzo 20022
 Ratificato tramite strumenti depositati dalla Svizzera il 26 marzo 2003
 Entrato in vigore per la Svizzera l’11 settembre 2003
 
-(Stato 14 novembre 2006)
+(Stato 7 maggio 2007)
 
 Le Parti al presente Protocollo,
 essendo Parti alla Convenzione del 5 giugno 19923 sulla diversità biologica, qui di
@@ -1368,7 +1368,7 @@ all’interno dell’ambiente stesso.
 
 Protezione della natura e del paesaggio
 
-Campo d’applicazione il 14 novembre 20064
+Campo d’applicazione il 7 maggio 20074
 Stati partecipanti
 
 Ratifica
@@ -1396,6 +1396,7 @@ Burkina Faso
 Cambogia
 Camerun
 Capo Verde
+Ciad
 Cinaa
 Cipro
 Colombia
@@ -1404,6 +1405,7 @@ Comunità europea
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
+Costa Rica
 Croazia
 Cuba
 Danimarcab
@@ -1412,8 +1414,6 @@ Ecuador
 Egitto
 El Salvador
 Eritrea
-Estonia
-Etiopia
 
 8 febbraio
 5 agosto
@@ -1436,6 +1436,7 @@ Etiopia
 4 agosto
 17 settembre
 20 febbraio
+1° novembre
 1° novembre
 8 giugno
 5 dicembre
@@ -1464,6 +1465,7 @@ Etiopia
 2003 A
 2003
 2005 A
+2006
 2005
 2003 A
 2003
@@ -1490,6 +1492,7 @@ Etiopia
 2 novembre
 16 dicembre
 11 settembre
+30 gennaio
 30 gennaio
 6 settembre
 4 marzo
@@ -1518,6 +1521,7 @@ Etiopia
 2003
 2003
 2006
+2007
 2005
 2004
 2003
@@ -1526,6 +1530,7 @@ Etiopia
 13 luglio
 23 marzo
 29 luglio
+6 febbraio
 29 agosto
 17 settembre
 27 agosto
@@ -1534,12 +1539,11 @@ Etiopia
 23 dicembre
 26 settembre
 10 marzo
-24 marzo
-9 ottobre
 
 2006
 2005 A
 2003
+2007
 2002
 2002
 2002
@@ -1548,12 +1552,11 @@ Etiopia
 2003
 2003
 2005 A
-2004
-2003
 
 11 ottobre
 21 giugno
 27 ottobre
+7 maggio
 11 settembre
 11 settembre
 11 settembre
@@ -1562,12 +1565,11 @@ Etiopia
 22 marzo
 25 dicembre
 8 giugno
-22 giugno
-7 gennaio
 
 2006
 2005
 2003
+2007
 2003
 2003
 2003
@@ -1576,8 +1578,6 @@ Etiopia
 2004
 2003
 2005
-2004
-2004
 
 4
 
@@ -1597,7 +1597,10 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Estonia
+Etiopia
 Figi
+Filippine
 Finlandia
 Francia
 Gambia
@@ -1630,20 +1633,20 @@ Madagascar
 Malaysia
 Maldive
 Mali
+Malta
 Mauritania
 Maurizio
 Messico
 Moldova
 Mongolia
+Montenegro
 Mozambico
 Namibia
-Nauru
-Nicaragua
-Niger
-Nigeria
-Niue
 
+24 marzo
+9 ottobre
 5 giugno
+5 ottobre
 9 luglio
 7 aprile
 9 giugno
@@ -1676,22 +1679,22 @@ Niue
 9 settembre
 3 settembre
 28 agosto
+5 gennaio
 22 luglio
 11 aprile
 27 agosto
 4 marzo
 22 luglio
+23 ottobre
 21 ottobre
 10 febbraio
-12 novembre
-28 agosto
-30 settembre
-15 luglio
-8 luglio
 
 Entrata in vigore
 
+2004
+2003
 2001
+2006
 2004
 2003
 2004
@@ -1724,20 +1727,20 @@ Entrata in vigore
 2003
 2002 A
 2002
+2007 A
 2005 A
 2002 A
 2002
 2003
 2003 A
+2006 S
 2002
 2005
-2001 A
-2002
-2004
-2003
-2002 A
 
+22 giugno
+7 gennaio
 11 settembre
+3 gennaio
 7 ottobre
 11 settembre
 7 settembre
@@ -1770,20 +1773,20 @@ Entrata in vigore
 2 dicembre
 11 settembre
 11 settembre
+5 aprile
 20 ottobre
 11 settembre
 11 settembre
 11 settembre
 20 ottobre
+3 giugno
 11 settembre
 11 maggio
-11 settembre
-11 settembre
-29 dicembre
-13 ottobre
-11 settembre
 
+2004
+2004
 2003
+2007
 2004
 2003
 2004
@@ -1816,18 +1819,15 @@ Entrata in vigore
 2003
 2003
 2003
+2007
 2005
 2003
 2003
 2003
 2003
+2006
 2003
 2005
-2003
-2003
-2004
-2003
-2003
 27
 
 0.451.431
@@ -1839,6 +1839,11 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Nauru
+Nicaragua
+Niger
+Nigeria
+Niue
 Norvegia
 Nuova Zelandac
 Oman
@@ -1879,12 +1884,12 @@ Thailandia
 Togo
 Tonga
 Trinidad e Tobago
-Tunisia
-Turchia
-Ucraina
-Uganda
-Ungheria
 
+12 novembre
+28 agosto
+30 settembre
+15 luglio
+8 luglio
 10 maggio
 24 febbraio
 11 aprile
@@ -1925,16 +1930,16 @@ Ungheria
 2 luglio
 18 settembre
 5 ottobre
-22 gennaio
-24 ottobre
-6 dicembre
-30 novembre
-13 gennaio
 
 28
 
 Entrata in vigore
 
+2001 A
+2002
+2004
+2003
+2002 A
 2001
 2005
 2003 A
@@ -1975,12 +1980,12 @@ Entrata in vigore
 2004
 2003 A
 2000 A
-2003
-2003
-2002 A
-2001
-2004
 
+11 settembre
+11 settembre
+29 dicembre
+13 ottobre
+11 settembre
 11 settembre
 25 maggio
 11 settembre
@@ -2021,13 +2026,13 @@ Entrata in vigore
 30 settembre
 17 dicembre
 11 settembre
-11 settembre
-24 gennaio
-11 settembre
-11 settembre
-12 aprile
 
 2003
+2003
+2004
+2003
+2003
+2003
 2005
 2003
 2003
@@ -2067,11 +2072,6 @@ Entrata in vigore
 2004
 2003
 2003
-2003
-2004
-2003
-2003
-2004
 
 0.451.431
 
@@ -2082,12 +2082,22 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Tunisia
+Turchia
+Ucraina
+Uganda
+Ungheria
 Venezuela
 Vietnam
 Yemen
 Zambia
 Zimbabwe
 
+22 gennaio
+24 ottobre
+6 dicembre
+30 novembre
+13 gennaio
 13 maggio
 21 gennaio
 1° dicembre
@@ -2096,6 +2106,11 @@ Zimbabwe
 
 Entrata in vigore
 
+2003
+2003
+2002 A
+2001
+2004
 2002
 2004 A
 2005 A
@@ -2103,11 +2118,21 @@ Entrata in vigore
 2005
 
 11 settembre
+24 gennaio
+11 settembre
+11 settembre
+12 aprile
+11 settembre
 20 aprile
 1° marzo
 25 luglio
 26 maggio
 
+2003
+2004
+2003
+2003
+2004
 2003
 2004
 2006
@@ -2121,7 +2146,7 @@ http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internaz
 (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Il Prot. non s’applica a Macao e Hong Kong, Regioni amministrative speciali della
 Repubblica popolare di Cina.
-b Il Prot. non si applica alle Isole Feroe e alla Groenlandia.
+b Il Prot. non si applica alle Isole Faroer e alla Groenlandia.
 c Il Prot. non s’applica a Tokelau.
 
 29
