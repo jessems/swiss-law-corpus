@@ -4,8 +4,8 @@ sr: "0.440.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2402_2402_2402"
 title: "Convenzione europea del 3 ottobre 1985 per la salvaguardia del patrimonio architettonico"
 lang: "it"
-version: "2003-08-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2402_2402_2402/20030827/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2402_2402_2402-20030827-it-pdf-a.pdf"
+version: "2007-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2402_2402_2402/20070320/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2402_2402_2402-20070320-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 6 dicembre 19952
 Ratificata dalla Svizzera con strumento depositato il 27 marzo 1996
 Entrata in vigore per la Svizzera il 1° luglio 1996
 
-(Stato 30 settembre 2003)
+(Stato 20 marzo 2007)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Convenzione,
@@ -44,7 +44,7 @@ Ricordando che è importante tramandare alle generazioni future un sistema di ri
 contempo lo sviluppo economico, sociale e culturale dello Stato e delle Regioni;
 Affermando che è importante accordarsi sugli orientamenti essenziali di una politica
 comune che garantisca la salvaguardia e la valorizzazione del patrimonio architettonico,
-
+Convengono quanto segue:
 RU 1996 2402; FF 1995 III 429
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -59,8 +59,6 @@ RS 0.440.1
 0.440.4
 
 Arti. Cultura
-
-Convengono quanto segue:
 
 Definizione del patrimonio architettonico
 Art. 1
@@ -161,7 +159,6 @@ tale patrimonio;
 3
 
 0.440.4
-
 3.
 
 Arti. Cultura
@@ -183,8 +180,7 @@ questi effetti;
 
 2.
 
-a prendere in considerazione i problemi specifici della conservazione del
-patrimonio nelle politiche di lotta contro l’inquinamento.
+a prendere in considerazione i problemi specifici della conservazione del patrimonio nelle politiche di lotta contro l’inquinamento.
 
 Sanzioni
 Art. 9
@@ -223,10 +219,9 @@ Salvaguardia del patrimonio architettonico
 4.
 
 che favorisca quando è possibile, nell’ambito del processo di sistemazione
-del territorio e di urbanizzazione, la conservazione e l’utilizzazione degli
-edifici, la cui importanza di per sé non giustificherebbe una protezione ai
-sensi dell’articolo 3 paragrafo 1 della presente Convenzione, ma che considerati nell’insieme dell’ambiente urbano e rurale in cui si trovano, o dal
-punto di vista della qualità della vita, hanno una loro importanza;
+del territorio e di urbanizzazione, la conservazione e l’utilizzazione degli edifici, la cui importanza di per sé non giustificherebbe una protezione ai sensi dell’articolo 3 paragrafo 1 della presente Convenzione, ma che considerati
+nell’insieme dell’ambiente urbano e rurale in cui si trovano, o dal punto di
+vista della qualità della vita, hanno una loro importanza;
 
 5.
 
@@ -280,8 +275,8 @@ Art. 15
 Ogni Parte contraente s’impegna:
 1.
 
-a sviluppare la coscienza, nell’opinione pubblica, dell’importanza di conservare il patrimonio architettonico non soltanto quale elemento di identità
-culturale, ma anche come risorsa di ispirazione e di creatività per le generazioni presenti e future;
+a sviluppare la coscienza, nell’opinione pubblica, dell’importanza di conservare il patrimonio architettonico non soltanto quale elemento di identità culturale, ma anche come risorsa di ispirazione e di creatività per le generazioni
+presenti e future;
 
 2.
 
@@ -500,7 +495,13 @@ Stato e alla Comunità economica europea invitati a sottoscrivere la presente
 Convenzione.
 (Seguono le firme)
 
-Campo di applicazione dell’accordo il 27 agosto 2003
+10
+
+0.440.4
+
+Salvaguardia del patrimonio architettonico
+
+Campo d’applicazione il 20 marzo 20078
 Stati partecipanti
 
 Ratifica
@@ -510,55 +511,100 @@ Andorra
 Belgio
 Bosnia e Erzegovina
 Bulgaria
+Ceca, Repubblica
 Cipro
 Croazia
-Danimarca *
+Danimarca*
 Estonia
 Finlandia
-Francia *
+Francia
+Dipartimenti e territori d’oltre
+mare
 Georgia
 Germania
 Grecia
-Irlanda *
+Irlanda*
 Italia
+Lettonia
 Liechtenstein
 Lituania
 Macedonia
 Malta
 Moldova
+Montenegro
 Norvegia
-Paesi Bassi *
+Paesi Bassi*
 Portogallo
-Regno Unito *
+Regno Unito*
 Gibilterra
 Guernesey
 Isola di Man
 Jersey
-Repubblica Ceca
 Romania
 Russia
-Serbia e Montenegro
+Serbia
+Slovacchia*
+Slovenia
+Spagna
+Svezia
 
 28 luglio
 17 settembre
 29 dicembre
 31 gennaio
+6 aprile
 6 gennaio
 27 gennaio
 23 luglio
 15 novembre
 17 ottobre
 17 marzo
+17 marzo
+
+1999
+1992
+1994 A
+1991 A
+2000
+1989
+1993 A
+1987
+1996
+1991
+1987
+1987
+
+1° novembre 1999
+1° gennaio 1993
+1° aprile
+1995
+1° maggio
+1991
+1° agosto
+2000
+1° maggio
+1989
+1° maggio
+1993
+1° dicembre 1987
+1° marzo
+1997
+1° febbraio 1992
+1° dicembre 1987
+1° dicembre 1987
+
 13 aprile
 17 agosto
 27 maggio
 20 gennaio
 31 maggio
+29 luglio
 11 maggio
 7 dicembre
 30 marzo
 20 giugno
 21 dicembre
+6 giugno
 6 settembre
 15 febbraio
 27 marzo
@@ -567,35 +613,26 @@ Serbia e Montenegro
 13 novembre
 13 novembre
 13 novembre
-6 aprile
 20 novembre
 13 novembre
 28 febbraio
+7 marzo
+2 luglio
+27 aprile
+5 ottobre
 
-10
-
-Entrata in vigore
-
-1999
-1992
-1994 A
-1991 A
-1989
-1993 A
-1987
-1996
-1991
-1987
 2000
 1987
 1992
 1997
 1989
+2003
 1988
 1999
 1994 A
 1990
 2001
+2006 S
 1996
 1994
 1991
@@ -604,138 +641,112 @@ Entrata in vigore
 1987
 1987
 1987
-2000
 1997
 1990 A
 2001 A
-
-1° novembre
-1° gennaio
-1° aprile
-1° maggio
-1° maggio
-1° maggio
-1° dicembre
-1° marzo
-1° febbraio
-1° dicembre
-1° agosto
-1° dicembre
-1° settembre
-1° maggio
-1° settembre
-1° settembre
-1° aprile
-1° luglio
-1° ottobre
-1° aprile
-1° gennaio
-1° giugno
-1° luglio
-1° marzo
-1° febbraio
-1° marzo
-1° marzo
-1° marzo
-1° agosto
-1° marzo
-1° marzo
-1° giugno
-
-1999
-1993
-1995
-1991
-1989
-1993
-1987
-1997
-1992
-1987
-2000
-1987
-1992
-1997
-1989
-1988
-2000
-1994
-1990
-2002
-1997
-1994
-1991
-1988
-1992
-1988
-1988
-1988
-2000
-1998
-1991
 2001
+1992 A
+1989
+1990
+
+1° agosto
+2000
+1° dicembre 1987
+1° settembre 1992
+1° maggio
+1997
+1° settembre 1989
+1° novembre 2003
+1° settembre 1988
+1° aprile
+2000
+1° luglio
+1994
+1° ottobre
+1990
+1° aprile
+2002
+6 giugno
+2006
+1° gennaio 1997
+1° giugno
+1994
+1° luglio
+1991
+1° marzo
+1988
+1° febbraio 1992
+1° marzo
+1988
+1° marzo
+1988
+1° marzo
+1988
+1° marzo
+1998
+1° marzo
+1991
+1° giugno
+2001
+1° luglio
+2001
+1° novembre 1992
+1° agosto
+1989
+1° febbraio 1991
+
+8
+
+Entrata in vigore
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
+11
 
 0.440.4
 
-Salvaguardia del patrimonio architettonico
+Arti. Cultura
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Slovacchia *
-Slovenia
-Spagna
-Svezia
 Svizzera
 Turchia
+Ucraina
 Ungheria
 
-7 marzo
-2 luglio
-27 aprile
-5 ottobre
 27 marzo
 11 ottobre
+21 dicembre
 18 aprile
-
-*
 
 Entrata in vigore
 
-2001
-1992 A
-1989
-1990
 1996
 1989
+2006
 1990 A
 
 1° luglio
-1° novembre
-1° agosto
 1° febbraio
-1° luglio
-1° febbraio
+1° aprile
 1° agosto
 
-2001
-1992
-1989
-1991
 1996
 1990
+2007
 1990
 
-Riserve e dichiarazioni vedi qui appresso
+Riserve e dichiarazioni, vedi qui appresso.
+
+*
 
 Riserve e dichiarazioni
 Danimarca
-La Convenzione non s’applica alle Isole Feroe né alla Groenlandia.
-Francia
-La Convenzione s’applica ai Dipartimenti europei e ai Dipartimenti d’oltremare
-della Repubblica.
+La Convenzione non s’applica né alle isole Faröe, né alla Groenlandia.
 Irlanda
 Conformemente all’articolo 25 paragrafo 1 della convenzione, l’Irlanda dichiara che
 si riserva il diritto di non conformarsi, in tutto, alle disposizioni dell’articolo 4
@@ -753,10 +764,4 @@ Slovacchia
 Conformemente all’articolo 25 paragrafo 1 della convenzione, la Repubblica slovacca dichiara che si riserva il diritto di non conformarsi, in tutto, alle disposizioni
 dell’articolo 4 paragrafo 2 lettera d).
 
-11
-
-0.440.4
-
 12
-
-Arti. Cultura
