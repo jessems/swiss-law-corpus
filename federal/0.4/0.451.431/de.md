@@ -4,8 +4,8 @@ sr: "0.451.431"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/44"
 title: "Protokoll von Cartagena vom 29. Januar 2000 über die biologische Sicherheit zum Übereinkommen über die biologische Vielfalt (mit Anlagen)"
 lang: "de"
-version: "2006-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20060914/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20060914-de-pdf-a.pdf"
+version: "2007-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20070320/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20070320-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. März 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 26. März 2003
 In Kraft getreten für die Schweiz am 11. September 2003
 
-(Stand am 14. November 2006)
+(Stand am 7. Mai 2007)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des Übereinkommens vom 5. Juni 19923 über die biologische
@@ -1339,11 +1339,13 @@ klimatischen und ökologischen Merkmale, einschliesslich einschlägiger Angaben 
 
 Biologische Sicherheit - Prot.
 
-Geltungsbereich am 14. September 20064
+Geltungsbereich am 7. Mai 20074
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung
+(N)
 
 Inkrafttreten
 
@@ -1368,6 +1370,7 @@ Brasilien
 Bulgarien
 Burkina Faso
 Chinaa
+Costa Rica
 Dänemarkb
 Deutschland
 Dominica
@@ -1384,9 +1387,6 @@ Finnland
 Frankreich
 Gambia
 Ghana
-Grenada
-Griechenland
-Guatemala
 
 23. Dezember 2003
 8. Februar
@@ -1426,6 +1426,8 @@ Guatemala
 2003
 8. Juni
 2005
+6. Februar
+2007
 27. August
 2002
 20. November 2003
@@ -1475,6 +1477,8 @@ Guatemala
 11. September 2003
 2. November 2003
 6. September 2005
+7. Mai
+2007
 11. September 2003
 18. Februar
 2004
@@ -1495,9 +1499,6 @@ Guatemala
 7. April
 9. Juni
 30. Mai
-5. Februar
-21. Mai
-28. Oktober
 
 11. September 2003
 11. September 2003
@@ -1506,12 +1507,6 @@ Guatemala
 11. September 2003
 7. September 2004
 11. September 2003
-5. Mai
-2004
-19. August
-2004
-26. Januar
-2005
 
 4
 
@@ -1521,12 +1516,9 @@ Guatemala
 2003
 2004
 2003 B
-2004
-2004
-2004 B
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 29
 
@@ -1538,9 +1530,14 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung
+(N)
 
 Inkrafttreten
 
+Grenada
+Griechenland
+Guatemala
 Indien
 Indonesien
 Iran
@@ -1552,6 +1549,7 @@ Jordanien
 Kambodscha
 Kamerun
 Kap Verde
+Katar
 Kenia
 Kirgisistan
 Kiribati
@@ -1572,6 +1570,7 @@ Madagaskar
 Malaysia
 Malediven
 Mali
+Malta
 Marshallinseln
 Mauretanien
 Mauritius
@@ -1579,14 +1578,14 @@ Mazedonien
 Mexiko
 Moldau
 Mongolei
-Mosambik
-Namibia
-Nauru
-Neuseelandc
-Nicaragua
-Niederlande
-Niger
+Montenegro
 
+5. Februar
+2004
+21. Mai
+2004
+28. Oktober
+2004 B
 17. Januar
 2003
 3. Dezember 2004
@@ -1601,6 +1600,8 @@ Niger
 20. Februar
 2003
 1. November 2005 B
+14. März
+2007 B
 24. Januar
 2002
 5. Oktober
@@ -1635,6 +1636,8 @@ Niger
 3. September 2002 B
 28. August
 2002
+5. Januar
+2007 B
 27. Januar
 2003 B
 22. Juli
@@ -1649,19 +1652,15 @@ Niger
 2003
 22. Juli
 2003 B
-21. Oktober
-2002
-10. Februar
-2005
-12. November 2001 B
-24. Februar
-2005
-28. August
-2002
-8. Januar
-2002
-30. September 2004
+23. Oktober
+2006 N
 
+5. Mai
+2004
+19. August
+2004
+26. Januar
+2005
 11. September 2003
 3. März
 2005
@@ -1681,6 +1680,8 @@ Niger
 11. September 2003
 30. Januar
 2006
+12. Juni
+2007
 11. September 2003
 3. Januar
 2006
@@ -1709,6 +1710,8 @@ Niger
 2. Dezember 2003
 11. September 2003
 11. September 2003
+5. April
+2007
 11. September 2003
 20. Oktober
 2005
@@ -1718,15 +1721,8 @@ Niger
 11. September 2003
 20. Oktober
 2003
-11. September 2003
-11. Mai
-2005
-11. September 2003
-25. Mai
-2005
-11. September 2003
-11. September 2003
-29. Dezember 2004
+3. Juni
+2006
 
 30
 
@@ -1738,9 +1734,18 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung
+(N)
 
 Inkrafttreten
 
+Mosambik
+Namibia
+Nauru
+Neuseelandc
+Nicaragua
+Niederlande
+Niger
 Nigeria
 Niue
 Norwegen
@@ -1751,13 +1756,11 @@ Panama
 Papua-Neuguinea
 Paraguay
 Peru
+Philippinen
 Polen
 Portugal
 Ruanda
 Rumänien
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
 Salomoninseln
 Sambia
 Samoa
@@ -1771,22 +1774,28 @@ Slowakei
 Slowenien
 Spanien
 Sri Lanka
-Südafrika
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
 Sudan
+Südafrika
 Swasiland
 Syrien*
 Tadschikistan
 Tansania
-Thailand
-Togo
-Tonga
-Trinidad und Tobago
-Tschechische Republik
-Tunesien
-Türkei
-Uganda
-Ukraine
 
+21. Oktober
+2002
+10. Februar
+2005
+12. November 2001 B
+24. Februar
+2005
+28. August
+2002
+8. Januar
+2002
+30. September 2004
 15. Juli
 2003
 8. Juli
@@ -1807,18 +1816,14 @@ Ukraine
 2004
 14. April
 2004
+5. Oktober
+2006
 10. Dezember 2003
 30. September 2004
 22. Juli
 2004
 30. Juni
 2003
-23. Mai
-2001 B
-16. Juni
-2005 B
-27. August
-2003 B
 28. Juli
 2004 B
 27. April
@@ -1843,10 +1848,16 @@ Ukraine
 2002
 28. April
 2004
-14. August
+23. Mai
+2001 B
+16. Juni
+2005 B
+27. August
 2003 B
 13. Juni
 2005 B
+14. August
+2003 B
 13. Januar
 2006 B
 1. April
@@ -1855,21 +1866,16 @@ Ukraine
 2004 B
 24. April
 2003 B
-10. November 2005 B
-2. Juli
-2004
-18. September 2003 B
-5. Oktober
-2000 B
-8. Oktober
-2001
-22. Januar
-2003
-24. Oktober
-2003
-30. November 2001
-6. Dezember 2002 B
 
+11. September 2003
+11. Mai
+2005
+11. September 2003
+25. Mai
+2005
+11. September 2003
+11. September 2003
+29. Dezember 2004
 13. Oktober
 2003
 11. September 2003
@@ -1884,15 +1890,14 @@ Ukraine
 2004
 13. Juli
 2004
+3. Januar
+2007
 9. März
 2004
 29. Dezember 2004
 20. Oktober
 2004
 28. September 2003
-11. September 2003
-14. September 2005
-25. November 2003
 26. Oktober
 2004
 25. Juli
@@ -1914,25 +1919,17 @@ Ukraine
 11. September 2003
 26. Juli
 2004
-12. November 2003
+11. September 2003
+14. September 2005
+25. November 2003
 11. September 2005
+12. November 2003
 13. April
 2006
 30. Juni
 2004
 12. Mai
 2004
-11. September 2003
-8. Februar
-2006
-30. September 2004
-17. Dezember 2003
-11. September 2003
-11. September 2003
-11. September 2003
-24. Januar
-2004
-11. September 2003
 11. September 2003
 31
 
@@ -1944,15 +1941,42 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung
+(N)
 
 Inkrafttreten
 
+Thailand
+Togo
+Tonga
+Trinidad und Tobago
+Tschad
+Tschechische Republik
+Tunesien
+Türkei
+Uganda
+Ukraine
 Ungarn
 Venezuela
 Vereinigtes Königreich
 Vietnam
 Zypern
 
+10. November 2005 B
+2. Juli
+2004
+18. September 2003 B
+5. Oktober
+2000 B
+1. November 2006
+8. Oktober
+2001
+22. Januar
+2003
+24. Oktober
+2003
+30. November 2001
+6. Dezember 2002 B
 13. Januar
 2004
 13. Mai
@@ -1962,6 +1986,19 @@ Zypern
 2004 B
 5. Dezember 2003 B
 
+8. Februar
+2006
+30. September 2004
+17. Dezember 2003
+11. September 2003
+30. Januar
+2007
+11. September 2003
+11. September 2003
+24. Januar
+2004
+11. September 2003
+11. September 2003
 12. April
 2004
 11. September 2003
@@ -1984,7 +2021,7 @@ Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
 http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Das Protokoll gilt nicht für Macau und Hongkong, besondere Verwaltungsregionen der
-Volksrepublik China.
+Das Protokoll gilt nicht für Macau und Hongkong, besonderen Verwaltungsregionen der
+Volkrepublik China.
 Das Protokoll gilt nicht für die Färöer-Inseln und Grönland.
 Das Protokoll gilt nicht für Tokelau.
