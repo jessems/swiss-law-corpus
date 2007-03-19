@@ -4,8 +4,8 @@ sr: "0.440.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2402_2402_2402"
 title: "Convention du 3 octobre 1985 pour la sauvegarde du patrimoine architectural de l'Europe"
 lang: "fr"
-version: "2003-08-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2402_2402_2402/20030827/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2402_2402_2402-20030827-fr-pdf-a.pdf"
+version: "2007-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2402_2402_2402/20070320/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2402_2402_2402-20070320-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 6 décembre 19951
 Instrument de ratification déposé par la Suisse le 27 mars 1996
 Entrée en vigueur pour la Suisse le 1er juillet 1996
 
-(Etat le 30 septembre 2003)
+(Etat le 20 mars 2007)
 
 Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
 Considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
@@ -221,8 +221,7 @@ une valeur d’accompagnement du point de vue de l’environnement urbain ou
 rural ou du cadre de vie;
 5.
 
-favorisent l’application et le développement, indispensables à l’avenir du
-patrimoine, des techniques et matériaux traditionnels.
+favorisent l’application et le développement, indispensables à l’avenir du patrimoine, des techniques et matériaux traditionnels.
 
 Art. 11
 Chaque Partie s’engage à favoriser, tout en respectant le caractère architectural et
@@ -471,7 +470,7 @@ certifiée conforme à chacun des Etats membres du Conseil de l’Europe, ainsi 
 tout Etat ou à la Communauté Economique Européenne invités à adhérer à la présente Convention.
 (Suivent les signatures)
 
-Champ d’application de la convention le 27 août 2003
+Champ d’application le 20 mars 20077
 Etats parties
 
 Ratification
@@ -494,20 +493,17 @@ Grèce
 Hongrie
 Irlande*
 Italie
+Lettonie
 Liechtenstein
 Lituanie
 Macédoine
 Malte
 Moldova
+Monténégro
 Norvège
 Pays-Bas*
 Portugal
 République tchèque
-Roumanie
-Royaume-Uni*
-Gibraltar
-Guernesey
-Ile de Man
 
 17 août
 28 juillet
@@ -526,20 +522,19 @@ Ile de Man
 18 avril
 20 janvier
 31 mai
+29 juillet
 11 mai
 7 décembre
 30 mars
 20 juin
 21 décembre
+6 juin
 6 septembre
 15 février
 27 mars
 6 avril
-20 novembre
-13 novembre
-31 octobre
-13 novembre
-13 novembre
+
+7
 
 10
 
@@ -562,84 +557,68 @@ Entrée en vigueur
 1990 A
 1997
 1989
+2003
 1988
 1999
 1994 A
 1990
 2001
+2006 S
 1996
 1994
 1991
 2000
-1997
-1987
-1991
-1987
-1987
 
-1er décembre
-1er novembre
+1er décembre 1987
+1er novembre 1999
+1993
 1er janvier
 1er avril
+1995
+1er mai
+1991
+1989
 1er mai
 1er mai
-1er mai
-1er décembre
+1993
+1er décembre 1987
+1989
 1er août
 1er mars
+1997
 1er février
-1er décembre
+1992
+1er décembre 1987
 1er août
-1er septembre
+2000
+1er septembre 1992
 1er août
+1990
 1er mai
-1er septembre
-1er septembre
+1997
+1er septembre 1989
+1er novembre 2003
+1er septembre 1988
 1er avril
+2000
 1er juillet
-1er octobre
+1994
+1er octobre 1990
 1er avril
+2002
+6 juin
+2006
+1997
 1er janvier
 1er juin
+1994
 1er juillet
+1991
 1er août
-1er mars
-1er mars
-1er février
-1er mars
-1er mars
+2000
 
-1987
-1999
-1993
-1995
-1991
-1989
-1993
-1987
-1989
-1997
-1992
-1987
-2000
-1992
-1990
-1997
-1989
-1988
-2000
-1994
-1990
-2002
-1997
-1994
-1991
-2000
-1998
-1988
-1992
-1988
-1988
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 0.440.4
 
@@ -650,15 +629,26 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Roumanie
+Royaume-Uni*
+Gibraltar
+Guernesey
+Ile de Man
 Jersey
 Russie
-Serbie-et-Monténégro
+Serbie
 Slovaquie*
 Slovénie
 Suède
 Suisse
 Turquie
+Ukraine
 
+20 novembre
+13 novembre
+31 octobre
+13 novembre
+13 novembre
 13 novembre
 13 novembre
 28 février
@@ -667,11 +657,17 @@ Turquie
 5 octobre
 27 mars
 11 octobre
+21 décembre
 
 *
 
 Entrée en vigueur
 
+1997
+1987
+1991
+1987
+1987
 1987
 1990 A
 2001 A
@@ -680,24 +676,35 @@ Entrée en vigueur
 1990
 1996
 1989
+2006
 
 1er mars
+1998
 1er mars
+1988
+1er février
+1992
+1er mars
+1988
+1988
+1er mars
+1er mars
+1988
+1er mars
+1991
+2001
 1er juin
 1er juillet
-1er novembre
+2001
+1er novembre 1992
+1991
 1er février
 1er juillet
-1er février
-
-1988
-1991
-2001
-2001
-1992
-1991
 1996
+1er février
 1990
+2007
+1er avril
 
 Réserves et déclarations, voir ci-après.
 
@@ -717,14 +724,15 @@ Royaume-Uni
 Conformément aux dispositions de l’article 25, paragraphe 1, de la convention, le
 Royaume-Uni déclare que l’article 4, lettre c), de la convention ne peut pas
 s’appliquer actuellement à l’Irlande du Nord.
-Slovaquie
-La République slovaque, conformément à l’art. 25, par. 1, déclare qu’elle se réserve
-le droit de ne pas se conformer aux dispositions de l’art. 4, al. 2. let d) de la convention.
 
 11
 
 0.440.4
 
-12
-
 Arts. Culture
+
+Slovaquie
+La République slovaque, conformément à l’art. 25, par. 1, déclare qu’elle se réserve
+le droit de ne pas se conformer aux dispositions de l’art. 4, al. 2. let d) de la convention.
+
+12
