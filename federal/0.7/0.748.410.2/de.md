@@ -4,8 +4,8 @@ sr: "0.748.410.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/154_150_151"
 title: "Zusatzabkommen vom 18. September 1961 zum Warschauer Abkommen zur Vereinheitlichung von Regeln über die von einem andern als dem vertraglichen Luftfrachtführer ausgeführte Beförderung im internationalen Luftverkehr"
 lang: "de"
-version: "2004-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/154_150_151/20040708/de/pdf-a/fedlex-data-admin-ch-eli-cc-1964-154_150_151-20040708-de-pdf-a.pdf"
+version: "2007-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/154_150_151/20070321/de/pdf-a/fedlex-data-admin-ch-eli-cc-1964-154_150_151-20070321-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen in Guadalajara am 18. September 1961
 Von der Bundesversammlung genehmigt am 13. Dezember 19632
 In Kraft getreten für die Schweiz am 1. Mai 1964
 
-(Stand am 14. September 2004)
+(Stand am 21. März 2007)
 
 Die Unterzeichnerstaaten dieses Abkommens,
 in der Erwägung, dass das Warschauer Abkommen keine besonderen Bestimmungen
@@ -51,7 +51,8 @@ c.
 «ausführender Luftfrachtführer» eine andere Person als den vertraglichen
 Luftfrachtführer, die auf Grund einer von dem vertraglichen Luftfrachtführer
 erteilten Ermächtigung die nach Buchstabe b vorgesehene Beförderung ganz
-oder zum Teil ausführt, hinsichtlich dieses Teiles jedoch nicht ein nachfolgender Luftfrachtführer im Sinn des Warschauer Abkommens ist. Die Ermächtigung wird bis zum Beweis des Gegenteils vermutet.
+oder zum Teil ausführt, hinsichtlich dieses Teiles jedoch nicht ein nachfolgender Luftfrachtführer im Sinn des Warschauer Abkommens ist. Die
+Ermächtigung wird bis zum Beweis des Gegenteils vermutet.
 
 AS 1964 154; BBl 1963 II 213
 1
@@ -86,7 +87,9 @@ solche des vertraglichen Luftfrachtführers.
 seiner Leute, soweit diese in Ausführung ihrer Verrichtungen handeln, gelten bezüglich der von dem ausführenden Luftfrachtführer ausgeführten Beförderung auch als
 solche des ausführenden Luftfrachtführers. Der ausführende Luftfrachtführer kann
 jedoch durch solche Handlungen oder Unterlassungen keinesfalls einer Haftung
-unterworfen werden, welche die in Artikel 22 des Warschauer Abkommens festgesetzten Höchstbeträge übersteigt. Eine besondere Vereinbarung, durch die der vertragliche Luftfrachtführer durch das Warschauer Abkommen nicht auferlegte Verpflichtungen übernimmt, ein Verzicht auf Rechte aus dem genannten Abkommen
+unterworfen werden, welche die in Artikel 22 des Warschauer Abkommens festgesetzten Höchstbeträge übersteigt. Eine besondere Vereinbarung, durch die der
+vertragliche Luftfrachtführer durch das Warschauer Abkommen nicht auferlegte
+Verpflichtungen übernimmt, ein Verzicht auf Rechte aus dem genannten Abkommen
 oder eine besondere Erklärung des Interesses an der Lieferung nach Artikel 22 des
 genannten Abkommens hat gegenüber dem ausführenden Luftfrachtführer keine
 Wirkung, ausser er stimmt zu.
@@ -104,9 +107,9 @@ Berufung auf Haftungsbeschränkungen ausschliesst.
 
 2
 
-0.748.410.2
-Vereinheitlichung von Regeln über die von einem anderen als dem
-vertraglichen Luftfrachtführer ausgeführte Beförderung im internationalen Luftverkehr
+Vereinheitlichung von Regeln über die von einem anderen als dem vertraglichen 0.748.410.2
+Luftfrachtführer ausgeführte Beförderung im internationalen Luftverkehr
+
 Art. VI
 Bezüglich der von dem ausführenden Luftfrachtführer ausgeführten Beförderung
 darf der Gesamtbetrag, der von diesem Luftfrachtführer, von dem vertraglichen
@@ -127,15 +130,17 @@ den vertraglichen Luftfrachtführer nach Artikel 28 des Warschauer Abkommens erh
 Art. IX
 1. Jede vertragliche Bestimmung, durch welche die sich aus diesem Abkommen
 ergebende Haftung des vertraglichen Luftfrachtführers oder des ausführenden Luftfrachtführers ausgeschlossenen oder der nach diesem Abkommen massgebende Haftungshöchstbetrag herabgesetzt werden soll, ist nichtig; ihre Nichtigkeit hat nicht die
-Nichtigkeit des Vertrages zur Folge; dieser bleibt den Bestimmungen dieses Abkommens unterworfen.
+Nichtigkeit des Vertrages zur Folge; dieser bleibt den Bestimmungen dieses
+Abkommens unterworfen.
 2. Bezüglich der von dem ausführenden Luftfrachtführer ausgeführten Beförderung
 ist Absatz 1 auf vertragliche Bestimmungen über Verluste oder Beschädigungen
 nicht anzuwenden, die aus der Eigenart der beförderten Güter oder einem ihnen
 anhaftenden Mangel herrühren.
 3. Alle Bestimmungen des Beförderungsvertrages und alle vor Eintritt des Schadens
 getroffenen besonderen Vereinbarungen, worin die Parteien durch Bestimmung des
-anzuwendenden Rechtes oder durch Änderung der Bestimmungen über die Zuständigkeit von diesem Abkommen abweichende Regeln festsetzen, sind nichtig. Im
-Fall der Beförderung von Gütern sind jedoch Schiedsklauseln im Rahmen dieses
+anzuwendenden Rechtes oder durch Änderung der Bestimmungen über die
+Zuständigkeit von diesem Abkommen abweichende Regeln festsetzen, sind nichtig.
+Im Fall der Beförderung von Gütern sind jedoch Schiedsklauseln im Rahmen dieses
 
 3
 
@@ -174,17 +179,17 @@ Regierung der Vereinigten Staaten von Mexiko kündigen.
 
 4
 
-0.748.410.2
-Vereinheitlichung von Regeln über die von einem anderen als dem
-vertraglichen Luftfrachtführer ausgeführte Beförderung im internationalen Luftverkehr
+Vereinheitlichung von Regeln über die von einem anderen als dem vertraglichen 0.748.410.2
+Luftfrachtführer ausgeführte Beförderung im internationalen Luftverkehr
+
 Art. XVI
 1. Jeder Vertragsstaat kann bei der Ratifikation oder dem Beitritt oder jederzeit
 danach durch schriftliche Anzeige bei der Regierung der Vereinigten Staaten von
 Mexiko erklären, dass sich dieses Abkommen auf Gebiete erstreckt, für deren auswärtige Beziehungen er verantwortlich ist.
 2. Neunzig Tage nach Empfang der Anzeige durch die Regierung der Vereinigten
 Staaten von Mexiko erstreckt sich dieses Abkommen auf die in der Anzeige genannten Gebiete.
-3. Jeder Vertragsstaat kann dieses Abkommen, entsprechend den Bestimmungen des
-Artikels XV, für alle oder einzelne Gebiete, für deren auswärtige Beziehungen er
+3. Jeder Vertragsstaat kann dieses Abkommen, entsprechend den Bestimmungen
+des Artikels XV, für alle oder einzelne Gebiete, für deren auswärtige Beziehungen er
 verantwortlich ist, gesondert kündigen.
 Art. XVII
 Ein Vorbehalt zu diesem Abkommen ist nicht zulässig.
@@ -233,17 +238,20 @@ aufgelegt wird; diese Regierung übermittelt der Internationalen Zivilluftfahrto
 
 6
 
-0.748.410.2
-Vereinheitlichung von Regeln über die von einem anderen als dem
-vertraglichen Luftfrachtführer ausgeführte Beförderung im internationalen Luftverkehr
+Vereinheitlichung von Regeln über die von einem anderen als dem vertraglichen 0.748.410.2
+Luftfrachtführer ausgeführte Beförderung im internationalen Luftverkehr
 
-Geltungsbereich des Zusatzabkommens am 8. Juli 2004
+Geltungsbereich am 21. März 20075
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Aserbaidschan
 Australien
 Bahamas
 Bahrain
@@ -252,8 +260,10 @@ Belgien
 Bosnien und Herzegowina
 Brasilien
 Burkina Faso
+China
+Hongkonga
 Dänemark
-Deutschland
+Deutschland*
 El Salvador
 Estland
 Fidschi
@@ -269,187 +279,162 @@ Honduras
 Irak
 Iran
 Irland
+Island
 Israel
 Italien
 Jamaika
 Kanada
+Kap Verde
 Kolumbien
 Kroatien
 Kuwait
 Lesotho
-Libanon
-Libyen
-Litauen
-Luxemburg
-Malawi
-Mali
-Marokko
 
-1. November
-15. Mai
-12. März
-16. Oktober
-6. Mai
-21. März
-8. Februar
-2. Juli
 20. Januar
-2. März
-11. Januar
-21. April
-18. Januar
-26. Mai
-24. Januar
-18. Februar
-21. Juli
-30. August
-19. September
-24. Juni
-12. November
-12. November
-27. Juli
-17. Juli
-19. Januar
-27. November
+2000 B
+1. November 1962
 15. Mai
-3. Oktober
-30. August
-2. Mai
-7. Oktober
-10. August
-20. Oktober
-21. Februar
-22. Mai
-9. Dezember
-23. August
-28. Oktober
-3. Februar
-5. November
-
-In-Kraft-Treten
-
-1962
 1975 N
+12. März
 1998 B
+16. Oktober
 1983
+6. Mai
 1969
+21. März
 1995 N
+8. Februar
 1967
+2. Juli
 1992 B
-1967 B
-1964
-1979 B
-1998 B
-1972 N
-1977 B
-1964
-1971 B
-1997 B
-1985 B
-1973 B
-1971
-1998 B
-1998
-1972 B
-1975 B
-1966 B
-1980 B
-1968 B
-1964 B
-1999 B
-1966 B
-1993 N
-1975 B
-1975 B
-1967 B
-1969 B
-1996 B
-1968 B
-1977 B
-1999 B
-1975 B
 
-1. Mai
-10. Juli
-10. Juni
-14. Januar
-4. August
-6. März
-9. Mai
-30. September
-20. April
-31. Mai
-11. April
-20. Juli
-10. Oktober
-24. August
-1. Mai
-19. Mai
-19. Oktober
-28. November
-17. Dezember
-22. September
-11. Februar
-11. Februar
-25. Oktober
-15. Oktober
 19. April
-25. Februar
-13. August
-1. Januar
-30. November
-31. Juli
-8. Oktober
-8. November
-18. Januar
-22. Mai
-20. August
-9. März
-21. November
-26. Januar
-3. Mai
-3. Februar
-
+2000
+1. Mai
 1964
+10. Juli
 1973
+10. Juni
 1998
+14. Januar
 1984
+4. August
 1969
+6. März
 1992
+9. Mai
 1967
-1992
+30. September 1992
+1. Januar
+1000
+1. Juli
+1997
+20. April
 1967
+31. Mai
 1964
+11. April
 1979
+20. Juli
 1998
+10. Oktober
 1970
+24. August
 1977
+1. Mai
 1964
+19. Mai
 1971
+19. Oktober
 1997
-1985
-1973
-1971
+28. November 1985
+17. Dezember 1973
+22. September 1971
+11. Februar
 1999
+11. Februar
 1999
+25. Oktober
 1972
+15. Oktober
 1975
+19. April
 1966
+10. Oktober
+2004
+25. Februar
 1981
+13. August
 1968
+1. Januar
 1965
-1999
+30. November 1999
+14. November 2004
+31. Juli
 1966
+8. Oktober
 1991
-1975
+8. November 1975
+18. Januar
 1976
-1967
-1969
+
+5
+
+2. Juni
 1997
-1968
-1978
-1999
-1976
+20. Januar
+1967 B
+2. März
+1964
+11. Januar
+1979 B
+21. April
+1998 B
+18. Januar
+1972 N
+26. Mai
+1977 B
+24. Januar
+1964
+18. Februar
+1971 B
+21. Juli
+1997 B
+30. August
+1985 B
+19. September 1973 B
+24. Juni
+1971
+12. November 1998 B
+12. November 1998
+27. Juli
+1972 B
+17. Juli
+1975 B
+19. Januar
+1966 B
+12. Juli
+2004 B
+27. November 1980 B
+15. Mai
+1968 B
+3. Oktober
+1964 B
+30. August
+1999 B
+16. August
+2004 B
+2. Mai
+1966 B
+7. Oktober
+1993 N
+10. August
+1975 B
+20. Oktober
+1975 B
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 7
 
@@ -461,8 +446,18 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Libanon
+Libyen
+Litauen
+Luxemburg
+Malawi
+Mali
+Marokko
 Mauretanien
 Mauritius
 Mazedonien
@@ -473,6 +468,8 @@ Cook-Inseln
 Niue
 Tokelau
 Niederlande
+Aruba
+Niederländische Antillen
 Niger
 Nigeria
 Norwegen
@@ -491,13 +488,193 @@ Sambia
 Saudi-Arabien
 Schweden
 Schweiz
-Serbien und Montenegro
+Serbien
 Seychellen
 Simbabwe
 Slowakei
 Slowenien
 Südafrika
 Swasiland
+
+21. Februar
+1967 B
+22. Mai
+1969 B
+9. Dezember 1996 B
+23. August
+1968 B
+28. Oktober
+1977 B
+3. Februar
+1999 B
+5. November 1975 B
+27. März
+1979 B
+15. Oktober
+1990 B
+19. Juni
+1991 B
+16. Mai
+1962
+26. Mai
+1997 B
+19. Mai
+1969 B
+19. Mai
+1969
+19. Mai
+1969
+19. Mai
+1969
+1. Januar
+1986
+1. Januar
+1986
+1. Januar
+1986
+14. Juli
+1964 B
+16. Juli
+1969 B
+20. Januar
+1967
+21. Dezember 1965 B
+21. Juli
+1965 B
+3. Dezember 1975 B
+2. Oktober
+1969 B
+15. Juli
+1988 B
+5. April
+1966
+16. Dezember 1964
+11. Juni
+1971 B
+21. April
+1965 B
+21. September 1983
+17. September 1981 N
+1. März
+1971 B
+18. Mai
+1973 B
+20. Januar
+1967
+1. Februar
+1964
+17. Juli
+2001 N
+19. Juni
+1980 B
+27. April
+1982 N
+11. Juli
+1994 N
+19. August
+1998 N
+4. Januar
+1974 B
+12. Juli
+1971 B
+
+22. Mai
+1967
+20. August
+1969
+9. März
+1997
+21. November 1968
+26. Januar
+1978
+3. Mai
+1999
+3. Februar
+1976
+25. Juni
+1979
+13. Januar
+1991
+17. September 1991
+1. Mai
+1964
+24. August
+1997
+17. August
+1969
+17. August
+1969
+17. August
+1969
+17. August
+1969
+1. Januar
+1000
+1. Januar
+1986
+1. Januar
+1986
+12. Oktober
+1964
+14. Oktober
+1969
+20. April
+1967
+21. März
+1966
+19. Oktober
+1965
+3. März
+1976
+31. Dezember 1969
+12. Oktober
+1988
+4. Juli
+1966
+16. März
+1965
+9. September 1971
+20. Juli
+1965
+20. Dezember 1983
+7. Juli
+1978
+30. Mai
+1971
+16. August
+1973
+20. April
+1967
+1. Mai
+1964
+27. April
+1992
+17. September 1980
+18. August
+1980
+1. Januar
+1993
+25. Juni
+1991
+4. April
+1974
+10. Oktober
+1971
+
+8
+
+Vereinheitlichung von Regeln über die von einem anderen als dem vertraglichen 0.748.410.2
+Luftfrachtführer ausgeführte Beförderung im internationalen Luftverkehr
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
+
 Togo
 Tschad
 Tschechische Republik
@@ -506,207 +683,13 @@ Ukraine
 Ungarn
 Usbekistan
 Vereinigte Arabische Emirate
-
-27. März
-15. Oktober
-19. Juni
-16. Mai
-26. Mai
-19. Mai
-19. Mai
-19. Mai
-19. Mai
-25. Februar
-14. Juli
-16. Juli
-20. Januar
-21. Dezember
-21. Juli
-3. Dezember
-2. Oktober
-15. Juli
-5. April
-16. Dezember
-11. Juni
-21. April
-21. September
-17. September
-1. März
-18. Mai
-20. Januar
-1. Februar
-17. Juli
-19. Juni
-27. April
-11. Juli
-19. August
-4. Januar
-12. Juli
-27. Juni
-9. März
-5. Dezember
-6. Mai
-16. Oktober
-23. November
-26. Februar
-4. Mai
-
-8
-
-In-Kraft-Treten
-
-1979 B
-1990 B
-1991 B
-1962
-1997 B
-1969 B
-1969
-1969
-1969
-1964
-1964 B
-1969 B
-1967
-1965 B
-1965 B
-1975 B
-1969 B
-1988 B
-1966
-1964
-1971 B
-1965 B
-1983
-1981 N
-1971 B
-1973 B
-1967
-1964
-2001 N
-1980 B
-1982 N
-1994 N
-1998 N
-1974 B
-1971 B
-1980 B
-1971 B
-1994 N
-1970 B
-1983
-1964
-1997 B
-1964 B
-
-25. Juni
-13. Januar
-17. September
-1. Mai
-24. August
-17. August
-17. August
-17. August
-17. August
-25. Mai
-12. Oktober
-14. Oktober
-20. April
-21. März
-19. Oktober
-3. März
-31. Dezember
-12. Oktober
-4. Juli
-16. März
-9. September
-20. Juli
-20. Dezember
-7. Juli
-30. Mai
-16. August
-20. April
-1. Mai
-27. April
-17. September
-18. August
-1. Januar
-25. Juni
-4. April
-10. Oktober
-25. September
-7. Juni
-1. Januar
-4. August
-14. Januar
-21. Februar
-27. Mai
-2. August
-
-1979
-1991
-1991
-1964
-1997
-1969
-1969
-1969
-1969
-1964
-1964
-1969
-1967
-1966
-1965
-1976
-1969
-1988
-1966
-1965
-1971
-1965
-1983
-1978
-1971
-1973
-1967
-1964
-1992
-1980
-1980
-1993
-1991
-1974
-1971
-1980
-1971
-1993
-1970
-1984
-1965
-1997
-1964
-
-0.748.410.2
-Vereinheitlichung von Regeln über die von einem anderen als dem
-vertraglichen Luftfrachtführer ausgeführte Beförderung im internationalen Luftverkehr
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-In-Kraft-Treten
-
 Vereinigtes Königreich
 Akrotiri und Dhekelia
 Bermudas
 Britische Jungferninseln
-Britisches AntarktisTerritorium
+Britisches Antarktis-Territorium
 Falklandinseln
 Gibraltar
-Gilbert- und Ellice-Inseln
 Insel Man
 Kaimaninseln
 Kanalinseln
@@ -715,73 +698,97 @@ St. Helena (mit Ascension)
 Turks- und Caicosinseln
 Zypern
 
-4. September
+27. Juni
+1980 B
+9. März
+1971 B
+5. Dezember 1994 N
+6. Mai
+1970 B
+16. Oktober
+1983
+23. November 1964
+26. Februar
+1997 B
+4. Mai
+1964 B
+4. September 1962
 15. März
-15. März
-15. März
-
-1962
 1967 B
+15. März
 1967 B
+15. März
 1967 B
-
-1. Mai
-13. Juni
-13. Juni
-13. Juni
-
-1964
-1967
-1967
-1967
-
 15. März
+1967 B
 15. März
+1967 B
 15. März
+1967 B
 15. März
+1967 B
 15. März
+1967 B
 15. März
+1967 B
 15. März
+1967 B
 15. März
+1967 B
 15. März
-15. März
+1967 B
 31. August
-
-1967 B
-1967 B
-1967 B
-1967 B
-1967 B
-1967 B
-1967 B
-1967 B
-1967 B
-1967 B
 1970 B
 
-13. Juni
-13. Juni
-13. Juni
-13. Juni
-13. Juni
-13. Juni
-13. Juni
-13. Juni
-13. Juni
-13. Juni
-29. November
-
-1967
-1967
-1967
-1967
-1967
-1967
-1967
-1967
-1967
-1967
+25. September 1980
+7. Juni
+1971
+1. Januar
+1993
+4. August
 1970
+14. Januar
+1984
+21. Februar
+1965
+27. Mai
+1997
+2. August
+1964
+1. Mai
+1964
+13. Juni
+1967
+13. Juni
+1967
+13. Juni
+1967
+13. Juni
+1967
+13. Juni
+1967
+13. Juni
+1967
+13. Juni
+1967
+13. Juni
+1967
+13. Juni
+1967
+13. Juni
+1967
+13. Juni
+1967
+13. Juni
+1967
+29. November 1970
+
+a
+
+Vom 13. Juni 1967 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli
+1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China.
+Auf Grund der chinesischen Erklärung vom 2. Juni 1997 ist das Übereinkommen seit dem 1.
+Juli 1997 auch in der SAR Hongkong anwendbar.
 
 9
 

@@ -4,16 +4,13 @@ sr: "0.748.410.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/154_150_151"
 title: "Convenzione completiva del 18 settembre 1961 della convenzione per l'unificazione di alcune norme sul trasporto aereo internazionale eseguito da persona diversa dal vettore contrattuale"
 lang: "it"
-version: "2004-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/154_150_151/20040708/it/pdf-a/fedlex-data-admin-ch-eli-cc-1964-154_150_151-20040708-it-pdf-a.pdf"
+version: "2007-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/154_150_151/20070321/it/pdf-a/fedlex-data-admin-ch-eli-cc-1964-154_150_151-20070321-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-?
-
-Traduzione1
-
 0.748.410.2
+Traduzione1
 
 Convenzione completiva
 della convenzione per l’unificazione di alcune norme
@@ -23,7 +20,7 @@ Conchiusa a Guadalajara il 18 settembre 1961
 Approvata dall’Assemblea federale il 13 dicembre 19632
 Entrata in vigore per la Svizzera il 1° maggio 1964.
 
-(Stato 14 settembre 2004)
+(Stato 21 marzo 2007)
 
 Gli Stati firmatari della presente convezione
 considerato che la convenzione di Varsavia non contiene alcun disposto particolare
@@ -51,12 +48,12 @@ c.
 «Vettore effettivo» significa la persona diversa dal vettore contrattuale, che,
 per autorizzazione di quest’ultimo, eseguisce in tutto o in parte il trasporto,
 di cui alla lettera b, pur non essendo, rispettivamente a detta parte, un vettore
-successivo ai sensi della convenzione di Varsavia. L’autorizzazione è
-presunta sino a prova contraria.
+successivo ai sensi della convenzione di Varsavia. L’autorizzazione è presunta sino a prova contraria.
 
 RU 1964 151; FF 1963 II 193 ediz. franc. 1963 II 213 ediz. ted.
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta
 2
 RU 1964 150
 3
@@ -76,8 +73,9 @@ tutto o in parte, un trasporto che, in virtù del contratto di cui all’articol
 retto dalla convenzione di Varsavia, le regole di questa s’applicano sia al vettore
 contrattuale sia al vettore effettivo, al primo per l’intero trasporto stipulato, al secondo per la parte da lui eseguita.
 Art. III
-1. Le azioni ed omissioni del vettore effettivo o dei suoi preposti, nell’esercizio delle
-loro funzioni, concernenti il trasporto eseguito dal vettore effettivo, valgono parimenti come azioni ed omissioni del vettore contrattuale.
+1. Le azioni ed omissioni del vettore effettivo o dei suoi preposti, nell’esercizio
+delle loro funzioni, concernenti il trasporto eseguito dal vettore effettivo, valgono
+parimenti come azioni ed omissioni del vettore contrattuale.
 2. Le azioni ed omissioni del vettore contrattuale o dei suoi proposti, nell’esercizio
 delle loro funzioni, concernenti il trasporto eseguito dal vettore effettivo, valgono
 parimente come azione ed omissioni del vettore effettivo; tuttavia, per esse, il vettore
@@ -131,9 +129,8 @@ detta clausola non implica però la nullità del contratto, che rimane soggetto 
 disposizioni della presente convenzione.
 2. Nel trasporto eseguito dal vettore effettivo, il numero precedente non si applica
 alle clausole concernenti perdite o avarie cagionate dal genere o da un difetto proprio delle merci trasportate.
-3. Sono nulle le clausole del contratto di trasporto e ogni altra convenzione particolare anteriore al danno con cui le parti deroghino ai disposti della presente convenzione, sia determinando la legge applicabile sia modificando le norme di competenza.
-Tuttavia, nel trasporto merci, le clausole d’arbitrato sono ammesse nei limiti della
-presente convenzione, se la procedura ha luogo nella giurisdizione dei tribunali
+3. Sono nulle le clausole del contratto di trasporto e ogni altra convenzione particolare anteriore al danno con cui le parti deroghino ai disposti della presente convenzione, sia determinando la legge applicabile sia modificando le norme di competenza. Tuttavia, nel trasporto merci, le clausole d’arbitrato sono ammesse nei limiti
+della presente convenzione, se la procedura ha luogo nella giurisdizione dei tribunali
 previsti all’articolo VIII.
 Art. X
 Riservato l’articolo VII, nessun disposto della presente convenzione tocca i diritti e
@@ -168,8 +165,7 @@ deposito.
 Art. XV
 1. Ogni Stato contraente potrà recedere dalla presente convenzione, notificandone la
 disdetta al Governo degli Stati Uniti del Messico.
-2. La disdetta avrà effetto sei mesi dopo che il Governo degli Stati Uniti del Messico
-ne avrà ricevuto la notificazione.
+2. La disdetta avrà effetto sei mesi dopo che il Governo degli Stati Uniti del Messico ne avrà ricevuto la notificazione.
 Art. XVI
 1. Nel ratificare la presente convenzione, nell’aderirvi, od anche successivamente,
 ogni Stato contraente può mediante notifica al Governo degli Stati Uniti del Messico, dichiarare che essa si estenderà a uno qualsiasi dai territori da esso rappresentati
@@ -222,6 +218,7 @@ La presente convenzione sarà depositata presso il governo degli Stati Uniti del
 Messico, e vi rimarrà aperta alla firma, conformemente all’articolo XI, quel Governo
 ne trasmetterà copie certificate confermi all’OACI e a tutti gli Stati membri
 dell’ONU o di un’istituzione speciale.
+(Seguono le firme)
 
 5
 
@@ -229,7 +226,7 @@ dell’ONU o di un’istituzione speciale.
 
 Aviazione
 
-Campo d'applicazione della convenzione l'8 luglio 2004
+Campo d'applicazione il 21 marzo 20075
 Stati partecipanti
 
 Ratifica
@@ -237,9 +234,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
 Arabia Saudita
 Australia
 Austria
+Azerbaigian
 Bahamas
 Bahrein
 Belarus
@@ -248,11 +248,16 @@ Bosnia e Erzegovina
 Brasile
 Burkina Faso
 Canada
+Capo Verde
+Ceca, Repubblica
 Ciad
+Cina
+Hong Konga
 Cipro
 Colombia
 Croazia
 Danimarca
+Egitto
 El Salvador
 Emirati Arabi Uniti
 Estonia
@@ -270,106 +275,39 @@ Guatemala
 Guinea
 Honduras
 Iran
-Iraq
-Irlanda
-Israele
-Italia
-Kuwait
-Lesotho
-Libano
-Libia
 
 18 maggio
-1° novembre
-21 dicembre
-15 maggio
-12 marzo
-16 ottobre
-6 maggio
-21 marzo
-8 febbraio
-2 luglio
-30 agosto
-9 marzo
-31 agosto
-2 maggio
-7 ottobre
+1973 A
+1° novembre 1962
+21 dicembre 1965 A
 20 gennaio
-11 gennaio
-4 maggio
-21 aprile
-18 gennaio
-5 aprile
-26 maggio
-24 gennaio
-18 febbraio
-2 marzo
-21 luglio
-3 ottobre
-19 settembre
-30 agosto
-24 giugno
-12 novembre
-12 novembre
-17 luglio
-27 luglio
-19 gennaio
-27 novembre
+2000 A
 15 maggio
-10 agosto
-20 ottobre
-21 febbraio
-22 maggio
-
-6
-
-Entrata in vigore
-
-1973 A
-1962
-1965 A
 1975 S
+12 marzo
 1998 A
+16 ottobre
 1983
+6 maggio
 1969
+21 marzo
 1995 S
+8 febbraio
 1967
+2 luglio
 1992 A
+30 agosto
 1999 A
+16 agosto
+2004 A
+5 dicembre 1994 S
+9 marzo
 1971 A
-1970 A
-1966 A
-1993 S
-1967 A
-1979 A
-1964 A
-1998 A
-1972 S
-1966
-1977 A
-1964
-1971 A
-1964
-1997 A
-1964 A
-1973 A
-1985 A
-1971
-1998 A
-1998
-1975 A
-1972 A
-1966 A
-1980 A
-1968 A
-1975 A
-1975 A
-1967 A
-1969 A
 
 16 agosto
 1° maggio
 21 marzo
+19 aprile
 10 luglio
 10 giugno
 14 gennaio
@@ -378,11 +316,16 @@ Entrata in vigore
 9 maggio
 30 settembre
 30 novembre
+14 novembre
+1° gennaio
 7 giugno
+1° gennaio
+1° luglio
 29 novembre
 31 luglio
 8 ottobre
 20 aprile
+2 agosto
 11 aprile
 2 agosto
 20 luglio
@@ -400,18 +343,66 @@ Entrata in vigore
 11 febbraio
 11 febbraio
 15 ottobre
-25 ottobre
-19 aprile
-25 febbraio
-13 agosto
-8 novembre
+
+5
+
+6
+
+2 giugno
+31 agosto
+2 maggio
+7 ottobre
+20 gennaio
+4 maggio
+11 gennaio
+4 maggio
+21 aprile
 18 gennaio
-22 maggio
-20 agosto
+5 aprile
+26 maggio
+24 gennaio
+18 febbraio
+2 marzo
+21 luglio
+3 ottobre
+19 settembre
+30 agosto
+24 giugno
+12 novembre
+12 novembre
+17 luglio
+
+1997
+1970 A
+1966 A
+1993 S
+1967 A
+1964 A
+1979 A
+1964 A
+1998 A
+1972 S
+1966
+1977 A
+1964
+1971 A
+1964
+1997 A
+1964 A
+1973 A
+1985 A
+1971
+1998 A
+1998
+1975 A
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 1973
 1964
 1966
+2000
 1973
 1998
 1984
@@ -420,11 +411,16 @@ Entrata in vigore
 1967
 1992
 1999
+2004
+1993
 1971
+1000
+1997
 1970
 1966
 1991
 1967
+1964
 1979
 1964
 1998
@@ -442,14 +438,6 @@ Entrata in vigore
 1999
 1999
 1975
-1972
-1966
-1981
-1968
-1975
-1976
-1967
-1969
 
 Unificazione di alcune norme sul trasporto aereo internazionale
 eseguito da persona diversa dal vettore contrattuale
@@ -461,94 +449,86 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Iraq
+Irlanda
+Islanda
+Israele
+Italia
+Kuwait
+Lesotho
+Libano
+Libia
 Lituania
-9 dicembre
 Lussemburgo
-23 agosto
 Macedonia
-19 giugno
 Malawi
-28 ottobre
 Mali
-3 febbraio
 Marocco
-5 novembre
 Mauritania
-27 marzo
 Maurizio
-15 ottobre
 Messico
-16 maggio
 Moldova
-26 maggio
 Niger
-14 luglio
 Nigeria
-16 luglio
 Norvegia
-20 gennaio
 Nuova Zelanda
-19 maggio
 Isole Cook
-19 maggio
 Niue
-19 maggio
 Tokelau
-19 maggio
 Paesi Bassi
-25 febbraio
+Antille olandesi
+Aruba
 Pakistan
-21 luglio
 Papua Nuova Guinea
-3 dicembre
 Paraguay
-2 ottobre
 Perù
-15 luglio
 Polonia
-16 dicembre
 Regno Unito
-4 settembre
 Akrotiri e Dhekelia
-15 marzo
 Bermuda
-15 marzo
 Gibilterra
-15 marzo
 Isola di Man
-15 marzo
 Isole Caimane
-15 marzo
-Isole Falkland
-15 marzo
-Isole Gilbert e Ellice (Tuvalu)
-15 marzo
-Isole Turche e Caicos
-15 marzo
-Isole Vergini britanniche
-15 marzo
 Isole del Canale
-15 marzo
-Montserrat
-15 marzo
-Sant'Elena (con Ascension) 15 marzo
-Terra antartica britannica
-15 marzo
-Repubblica Ceca
-5 dicembre
-Romania
-21 aprile
-Ruanda
-11 giugno
-Russia
-21 settembre
-Salomone, Isole
-17 settembre
+Isole Falkland
+Isole Turche e Caicos
 
-0.748.410.2
+27 luglio
+19 gennaio
+12 luglio
+27 novembre
+15 maggio
+10 agosto
+20 ottobre
+21 febbraio
+22 maggio
+9 dicembre
+23 agosto
+19 giugno
+28 ottobre
+3 febbraio
+5 novembre
+27 marzo
+15 ottobre
+16 maggio
+26 maggio
+14 luglio
+16 luglio
+20 gennaio
+19 maggio
+19 maggio
+19 maggio
+19 maggio
 
-Entrata in vigore
-
+1972 A
+1966 A
+2004 A
+1980 A
+1968 A
+1975 A
+1975 A
+1967 A
+1969 A
 1996 A
 1968 A
 1991 A
@@ -566,7 +546,26 @@ Entrata in vigore
 1969
 1969
 1969
-1964
+
+1° gennaio
+1° gennaio
+21 luglio
+3 dicembre
+2 ottobre
+15 luglio
+16 dicembre
+4 settembre
+15 marzo
+15 marzo
+15 marzo
+15 marzo
+15 marzo
+15 marzo
+15 marzo
+15 marzo
+
+1986
+1986
 1965 A
 1975 A
 1969 A
@@ -579,7 +578,22 @@ Entrata in vigore
 1967 A
 1967 A
 1967 A
+1967 A
+1967 A
 
+0.748.410.2
+
+Entrata in vigore
+
+25 ottobre
+19 aprile
+10 ottobre
+25 febbraio
+13 agosto
+8 novembre
+18 gennaio
+22 maggio
+20 agosto
 9 marzo
 21 novembre
 17 settembre
@@ -597,7 +611,9 @@ Entrata in vigore
 17 agosto
 17 agosto
 17 agosto
-25 maggio
+1° gennaio
+1° gennaio
+1° gennaio
 19 ottobre
 3 marzo
 31 dicembre
@@ -610,7 +626,18 @@ Entrata in vigore
 13 giugno
 13 giugno
 13 giugno
+13 giugno
+13 giugno
 
+1972
+1966
+2004
+1981
+1968
+1975
+1976
+1967
+1969
 1997
 1968
 1991
@@ -628,7 +655,9 @@ Entrata in vigore
 1969
 1969
 1969
-1964
+1000
+1986
+1986
 1965
 1976
 1969
@@ -641,45 +670,8 @@ Entrata in vigore
 1967
 1967
 1967
-
-1967 A
-1967 A
-1967 A
-1967 A
-1967 A
-1967 A
-1967 A
-1994 S
-1965 A
-1971 A
-1983
-1981 S
-
-13 giugno
-13 giugno
-13 giugno
-13 giugno
-13 giugno
-13 giugno
-13 giugno
-1° gennaio
-20 luglio
-9 settembre
-20 dicembre
-7 luglio
-
 1967
 1967
-1967
-1967
-1967
-1967
-1967
-1993
-1965
-1971
-1983
-1978
 7
 
 0.748.410.2
@@ -693,8 +685,16 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Isole Vergini britanniche
+Montserrat
+Sant'Elena (con Ascension)
+Terra antartica britannica
+Romania
+Ruanda
+Russia
+Salomone, Isole
 Seicelle
-Serbia e Montenegro
+Serbia
 Slovacchia
 Slovenia
 Sudafrica
@@ -709,6 +709,14 @@ Uzbekistan
 Zambia
 Zimbabwe
 
+15 marzo
+15 marzo
+15 marzo
+15 marzo
+21 aprile
+11 giugno
+21 settembre
+17 settembre
 19 giugno
 17 luglio
 11 luglio
@@ -725,10 +733,20 @@ Zimbabwe
 1° marzo
 27 aprile
 
+a
+
 8
 
 Entrata in vigore
 
+1967 A
+1967 A
+1967 A
+1967 A
+1965 A
+1971 A
+1983
+1981 S
 1980 A
 2001 S
 1994 S
@@ -745,6 +763,14 @@ Entrata in vigore
 1971 A
 1982 S
 
+13 giugno
+13 giugno
+13 giugno
+13 giugno
+20 luglio
+9 settembre
+20 dicembre
+7 luglio
 17 settembre
 27 aprile
 1° gennaio
@@ -761,6 +787,14 @@ Entrata in vigore
 30 maggio
 18 agosto
 
+1967
+1967
+1967
+1967
+1965
+1971
+1983
+1978
 1980
 1992
 1993
@@ -776,3 +810,9 @@ Entrata in vigore
 1997
 1971
 1980
+
+Dal 13 giu. 1967 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
+dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è
+diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
+In virtù della dichiarazione cinese del 2 giu. 1997, la Conv. è applicabile dal 1° lug. 1997
+anche alla RAS Hong Kong.
