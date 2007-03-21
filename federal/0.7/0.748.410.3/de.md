@@ -4,8 +4,8 @@ sr: "0.748.410.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/20"
 title: "Zusatzprotokoll Nr. 1 vom 25. September 1975 zur Änderung des am 12. Oktober 1929 in Warschau unterzeichneten Abkommens zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr"
 lang: "de"
-version: "1996-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/20/19960215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-20-19960215-de-pdf-a.pdf"
+version: "2007-03-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/20/20070322/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-20-20070322-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 9. Juni 19872
 Schweizerische Ratifikationsurkunde hinterlegt am 9. Dezember 1987
 In Kraft getreten für die Schweiz am 15. Februar 1996
 
-(Stand am 21. Januar 2003)
+(Stand am 22. März 2007)
 
 Die Unterzeichnerregierungen,
 in der Erwägung, dass es wünschenswert ist, das am 12. Oktober 19293 in Warschau
@@ -39,11 +39,9 @@ Art. II
 Artikel 22 des Abkommens erhält folgende Fassung:
 «Art. 22
 1. Bei der Beförderung von Personen haftet der Luftfrachtführer jedem Reisenden
-gegenüber nur bis zu einem Betrag von 8300 Sonderziehungsrechten. Kann nach
-dem Recht des angerufenen Gerichts die Entschädigung in Form einer Geldrente
-festgesetzt werden, so darf der Kapitalwert der Rente diesen Höchstbetrag nicht
-übersteigen. Der Reisende kann jedoch mit dem Luftfrachtführer eine höhere
-Haftsumme besonders vereinbaren.
+gegenüber nur bis zu einem Betrag von 8300 Sonderziehungsrechten. Kann nach dem
+Recht des angerufenen Gerichts die Entschädigung in Form einer Geldrente festgesetzt werden, so darf der Kapitalwert der Rente diesen Höchstbetrag nicht übersteigen. Der Reisende kann jedoch mit dem Luftfrachtführer eine höhere Haftsumme
+besonders vereinbaren.
 
 AS 2003 157; BBl 1986 III 804
 1
@@ -63,9 +61,9 @@ Luftfahrt
 2. Bei der Beförderung von aufgegebenem Reisegepäck und von Gütern haftet der
 Luftfrachtführer nur bis zu einem Betrag von 17 Sonderziehungsrechten für das
 Kilogramm. Diese Beschränkung gilt nicht, wenn der Absender bei der Aufgabe des
-Stückes das Interesse an der Lieferung besonders deklariert und den etwa vereinbarten Zuschlag entrichtet hat. In diesem Fall hat der Luftfrachtführer bis zur Höhe
-des deklarierten Betrags Ersatz zu leisten, sofern er nicht beweist, dass dieser höher
-ist als das tatsächliche Interesse des Absenders an der Lieferung.
+Stückes das Interesse an der Lieferung besonders deklariert und den etwa vereinbarten Zuschlag entrichtet hat. In diesem Fall hat der Luftfrachtführer bis zur Höhe des
+deklarierten Betrags Ersatz zu leisten, sofern er nicht beweist, dass dieser höher ist als
+das tatsächliche Interesse des Absenders an der Lieferung.
 3. Die Haftung des Luftfrachtführers für Gegenstände, die der Reisende in seiner
 Obhut behält, ist auf einen Höchstbetrag von 332 Sonderziehungsrechten gegenüber
 jedem Reisenden beschränkt.
@@ -73,17 +71,19 @@ jedem Reisenden beschränkt.
 sich auf das vom Internationalen Währungsfonds festgelegte Sonderziehungsrecht.
 Die Umrechnung dieser Beträge in Landeswährungen erfolgt im Fall eines gerichtlichen Verfahrens nach dem Wert dieser Währungen in Sonderziehungsrechten im
 Zeitpunkt der Entscheidung. Der in Sonderziehungsrechten ausgedrückte Wert der
-Landeswährung eines Hohen Vertragschliessenden Teiles, der Mitglied des Internationalen Währungsfonds ist, wird nach der vom Internationalen Währungsfonds angewendeten Bewertungsmethode errechnet, die im Zeitpunkt der Entscheidung für
-seine Operationen und Transaktionen gilt. Der in Sonderziehungsrechten ausgedrückte Wert der Landeswährung eines Hohen Vertragschliessenden Teiles, der
-nicht Mitglied des Internationalen Währungsfonds ist, wird auf eine von diesem
+Landeswährung eines Hohen Vertragschliessenden Teiles, der Mitglied des Internationalen Währungsfonds ist, wird nach der vom Internationalen Währungsfonds
+angewendeten Bewertungsmethode errechnet, die im Zeitpunkt der Entscheidung für
+seine Operationen und Transaktionen gilt. Der in Sonderziehungsrechten ausgedrückte Wert der Landeswährung eines Hohen Vertragschliessenden Teiles, der nicht
+Mitglied des Internationalen Währungsfonds ist, wird auf eine von diesem
 Hohen Vertragschliessenden Teil bestimmte Weise errechnet.
 Dessen ungeachtet können Staaten, die nicht Mitglieder des Internationalen Währungsfonds sind und deren Recht die Anwendung des Artikels 22 Absätze 1, 2 und 3
 nicht zulässt, bei der Ratifikation oder dem Beitritt oder jederzeit danach erklären,
-dass die Haftung des Luftfrachtführers in gerichtlichen Verfahren in ihrem Gebiet
-im Fall des Artikels 22 Absatz 1 auf 125 000 Werteinheiten je Reisenden, im Fall
-des Artikels 22 Absatz 2 auf 250 Werteinheiten für das Kilogramm und im Fall des
+dass die Haftung des Luftfrachtführers in gerichtlichen Verfahren in ihrem Gebiet im
+Fall des Artikels 22 Absatz 1 auf 125 000 Werteinheiten je Reisenden, im Fall des
+Artikels 22 Absatz 2 auf 250 Werteinheiten für das Kilogramm und im Fall des
 Artikels 22 Absatz 3 auf 5000 Werteinheiten je Reisenden begrenzt ist. Diese Werteinheit entspricht 651/2 Milligramm Gold von 900/1000 Feingehalt. Diese Beträge
-können in abgerundete Beträge der Landeswährung umgerechnet werden. Die Umrechnung der Beträge in die Landeswährung erfolgt nach dem Recht des betreffenden Staates.»
+können in abgerundete Beträge der Landeswährung umgerechnet werden. Die Umrechnung der Beträge in die Landeswährung erfolgt nach dem Recht des betreffenden
+Staates.»
 
 Kapitel II
 Anwendungsbereich des geänderten Abkommens
@@ -104,15 +104,16 @@ Kapitel III
 Schlussbestimmungen
 Art. IV
 Zwischen den Vertragsparteien dieses Protokolls werden das Abkommen und das
-Protokoll als eine einheitliche Urkunde angesehen und ausgelegt und als Warschauer Abkommen in der Fassung des Zusatzprotokolls Nr. 1 von Montreal 1975
-bezeichnet.
+Protokoll als eine einheitliche Urkunde angesehen und ausgelegt und als Warschauer
+Abkommen in der Fassung des Zusatzprotokolls Nr. 1 von Montreal 1975 bezeichnet.
 Art. V
-Dieses Protokoll liegt bis zum Zeitpunkt seines Inkrafttretens nach Artikel VII für
-alle Staaten zur Unterzeichnung auf.
+Dieses Protokoll liegt bis zum Zeitpunkt seines Inkrafttretens nach Artikel VII für alle
+Staaten zur Unterzeichnung auf.
 Art. VI
 1. Dieses Protokoll bedarf der Ratifikation durch die Unterzeichnerstaaten.
 2. Die Ratifikation dieses Protokolls durch einen Staat, der nicht Vertragspartei des
-Warschauer Abkommens ist, bewirkt den Beitritt zu dem durch dieses Protokoll geänderten Abkommen.
+Warschauer Abkommens ist, bewirkt den Beitritt zu dem durch dieses Protokoll
+geänderten Abkommen.
 3. Die Ratifikationsurkunden werden bei der Regierung der Volksrepublik Polen
 hinterlegt.
 Art. VII
@@ -120,7 +121,8 @@ Art. VII
 zwischen diesen Staaten am neunzigsten Tag nach Hinterlegung der dreissigsten
 Ratifikationsurkunde in Kraft. Für jeden Staat, der es später ratifiziert, tritt es am
 neunzigsten Tag nach der Hinterlegung seiner Ratifikationsurkunde in Kraft.
-2. Die Regierung der Volksrepublik Polen lässt dieses Protokoll sogleich nach seinem Inkrafttreten bei den Vereinten Nationen registrieren.
+2. Die Regierung der Volksrepublik Polen lässt dieses Protokoll sogleich nach
+seinem Inkrafttreten bei den Vereinten Nationen registrieren.
 Art. VIII
 1. Nach seinem Inkrafttreten steht dieses Protokoll allen Nichtunterzeichnerstaaten
 zum Beitritt offen.
@@ -145,17 +147,20 @@ Art. X
 Ein Vorbehalt zu diesem Protokoll ist nicht zulässig.
 Art. XI
 Die Regierung der Volksrepublik Polen benachrichtigt umgehend alle Staaten, die
-Vertragsparteien des Warschauer Abkommens oder dieses Abkommens in seiner geänderten Fassung sind, alle Staaten, die dieses Protokoll unterzeichnen oder ihm
+Vertragsparteien des Warschauer Abkommens oder dieses Abkommens in seiner
+geänderten Fassung sind, alle Staaten, die dieses Protokoll unterzeichnen oder ihm
 beitreten, sowie die Internationale Zivilluftfahrt-Organisation vom Zeitpunkt jeder
-Unterzeichnung, vom Zeitpunkt der Hinterlegung jeder Ratifikations- oder Beitrittsurkunde sowie vom Zeitpunkt des Inkrafttretens dieses Protokolls und übermittelt
-die sonstigen zweckdienlichen Angaben.
+Unterzeichnung, vom Zeitpunkt der Hinterlegung jeder Ratifikations- oder Beitrittsurkunde sowie vom Zeitpunkt des Inkrafttretens dieses Protokolls und übermittelt die
+sonstigen zweckdienlichen Angaben.
 Art. XII
 Zwischen den Vertragsparteien dieses Protokolls, die auch Vertragsparteien des am
 18. September 19614 in Guadalajara unterzeichneten Zusatzabkommens zum Warschauer Abkommen zur Vereinheitlichung von Regeln über die von einem anderen
 als dem vertraglichen Luftfrachtführer ausgeführte Beförderung im internationalen
-Luftverkehr (im Folgenden als «Abkommen von Guadalajara» bezeichnet) sind, bedeutet jede in dem Abkommen von Guadalajara enthaltene Bezugnahme auf das
+Luftverkehr (im Folgenden als «Abkommen von Guadalajara» bezeichnet) sind,
+bedeutet jede in dem Abkommen von Guadalajara enthaltene Bezugnahme auf das
 «Warschauer Abkommen» eine Bezugnahme auf das Warschauer Abkommen in der
-Fassung des Zusatzprotokolls Nr. 1 von Montreal 1975, sofern die Beförderung aufgrund eines Vertrags im Sinne des Artikels 1 Buchstabe b) des Abkommens von
+Fassung des Zusatzprotokolls Nr. 1 von Montreal 1975, sofern die Beförderung
+aufgrund eines Vertrags im Sinne des Artikels 1 Buchstabe b) des Abkommens von
 Guadalajara unter dieses Protokoll fällt.
 Art. XIII
 Dieses Protokoll liegt bis zum 1. Januar 1976 am Sitz der Internationalen Zivilluftfahrt-Organisation zur Unterzeichnung auf; danach liegt es bis zu seinem Inkrafttreten nach Artikel VII im Ministerium der Auswärtigen Angelegenheiten der
@@ -173,7 +178,8 @@ im internationalen Luftverkehr – Zusatzprot. Nr. 1
 
 0.748.410.3
 
-innerhalb dessen das Protokoll am Sitz der Internationalen ZivilluftfahrtOrganisation zur Unterzeichnung aufliegt.
+innerhalb dessen das Protokoll am Sitz der Internationalen Zivilluftfahrt-Organisation
+zur Unterzeichnung aufliegt.
 Zu Urkund dessen haben die unterzeichneten gehörig befugten Bevollmächtigten
 dieses Protokoll unterschrieben.
 Geschehen zu Montreal am 25. September 1975 in vier verbindlichen Wortlauten in
@@ -188,9 +194,7 @@ der Wortlaut in französischer Sprache, in der auch das Warschauer Abkommen vom
 
 Luftfahrt
 
-I
-
-Geltungsbereich des Protokolls am 22. April 2002
+Geltungsbereich am 22. März 20075
 Vertragsstaaten
 
 Ratifikation
@@ -198,7 +202,7 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Ägypten
 Argentinien
@@ -217,11 +221,11 @@ Griechenland
 Guatemala
 Guinea
 Honduras
+Irak
 Irland
 Israel
 Italien
 Jordanien
-Jugoslawien
 Kanada
 Kenia
 Kolumbien
@@ -231,15 +235,14 @@ Kuwait
 Libanon
 Mazedonien
 Mexiko
-Neuseeland*
-Niederlande*
+Neuseeland
+Tokelau
+Niederlande
+Aruba
+Niederländische Antillen
 Niger
 Norwegen
 Peru
-Portugal
-Schweden
-Schweiz
-Slowenien
 
 17. November 1978
 14. März
@@ -273,6 +276,8 @@ Slowenien
 1999 B
 15. Februar
 1996 B
+18. Oktober
+2002 B
 27. Juni
 1989
 16. Februar
@@ -280,8 +285,6 @@ Slowenien
 2. April
 1985
 2. September 1999 B
-18. Juli
-2001 N
 17. November 1995
 6. Juli
 1999 B
@@ -298,6 +301,11 @@ Slowenien
 18. Mai
 1984
 3. Dezember 1999 B
+3. Dezember 1999 B
+7. Januar
+1983
+7. Januar
+1983
 7. Januar
 1983
 15. Februar
@@ -306,13 +314,6 @@ Slowenien
 1983
 4. Juli
 1997 B
-7. April
-1982
-28. Juni
-1978
-9. Dezember 1987
-7. August
-1998 N
 
 15. Februar
 1996
@@ -347,6 +348,8 @@ Slowenien
 1999
 15. Mai
 1996
+16. Januar
+2003
 15. Februar
 1996
 15. Februar
@@ -356,9 +359,8 @@ Slowenien
 1. Dezember 1999
 15. Februar
 1996
-15. Februar
-1996
-4. Oktober 1999
+4. Oktober
+1999
 15. Februar
 1996
 15. Februar
@@ -374,28 +376,32 @@ Slowenien
 1996
 2. März
 2000
+2. März
+2000
+15. Februar
+1996
+15. Februar
+1996
 15. Februar
 1996
 15. Mai
 1996
 15. Februar
 1996
-2. Oktober 1997
-15. Februar
-1996
-15. Februar
-1996
-15. Februar
-1996
-15. Februar
-1996
+2. Oktober
+1997
+
+5
 
 6
 
-Vereinheitlichung von Regeln über die Beförderung
-im internationalen Luftverkehr – Zusatzprot. Nr. 1
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.748.410.3
+
+Vereinheitlichung von Regeln über die Beförderung
+im internationalen Luftverkehr – Zusatzprot. Nr. 1
 
 Vertragsstaaten
 
@@ -404,30 +410,99 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
-
+Portugal
+7. April
+1982
+Schweden
+28. Juni
+1978
+Schweiz
+9. Dezember 1987
+Serbien
+18. Juli
+2001 N
+Slowenien
+7. August
+1998 N
 Spanien
-Togo
-Tunesien
-Usbekistan
-Venezuela
-Vereinigtes Königreich*
-Zypern
-
 8. Januar
 1985
+Togo
 5. Mai
 1987
+Tunesien
 28. Mai
 1985
+Usbekistan
 27. Februar
 1997 B
+Venezuela
 14. Juli
 1978
+Vereinigtes Königreich
 5. Juli
 1984
+Akrotiri und Dhekelia
+5. Juli
+1984
+Anguilla
+5. Juli
+1984
+Britisches Territorium im
+Indischen Ozean
+5. Juli
+1984
+Bermudas
+5. Juli
+1984
+Britisches Antarktis-Territorium 5. Juli
+1984
+Britische Jungferninseln
+5. Juli
+1984
+Kaimaninseln
+5. Juli
+1984
+Falklandinseln und abhängige
+Gebiete
+5. Juli
+1984
+Guernsey
+5. Juli
+1984
+Gibraltar
+5. Juli
+1984
+Pitcairninseln (Henderson, Ducie,
+Oeno und Pitcairn)
+5. Juli
+1984
+Jersey
+5. Juli
+1984
+Insel Man
+5. Juli
+1984
+Montserrat
+5. Juli
+1984
+St. Helena und Ascension
+5. Juli
+1984
+Turks- und Caicosinseln
+5. Juli
+1984
+Zypern
 10. November 1992
+*
 
+Inkrafttreten
+
+15. Februar
+15. Februar
+15. Februar
+15. Februar
+15. Februar
 15. Februar
 15. Februar
 15. Februar
@@ -435,9 +510,13 @@ Zypern
 15. Februar
 15. Februar
 15. Februar
+15. Februar
 
-*
-
+1996
+1996
+1996
+1996
+1996
 1996
 1996
 1996
@@ -445,34 +524,62 @@ Zypern
 1996
 1996
 1996
+1996
+
+15. Februar
+15. Februar
+15. Februar
+15. Februar
+15. Februar
+
+1996
+1996
+1996
+1996
+1996
+
+15. Februar
+15. Februar
+15. Februar
+
+1996
+1996
+1996
+
+15. Februar
+15. Februar
+15. Februar
+15. Februar
+15. Februar
+15. Februar
+15. Februar
+
+1996
+1996
+1996
+1996
+1996
+1996
+1996
 
 Vorbehalte und Erklärungen siehe hiernach.
-
-II
 
 Vorbehalte und Erklärungen
 Kuba
 Die Regierung der Republik Kuba erklärt in Übereinstimmung mit Absatz 4 des
 neuen Artikels 22 des Übereinkommens zur Vereinheitlichung bestimmter Vorschriften über die Beförderung im internationalen Luftverkehr, das am 12. Oktober
 1929 in Warschau unterzeichnet und durch das Zusatzprotokoll Nr. 1 von Montreal
-1975 abgeändert worden ist, dass angesichts der Tatsache, dass dieses Land nicht
-Mitglied des Internationalen Währungsfonds ist und dass sein Recht die Anwendung
-der Absätze 1, 2 und 3 in seinem Hoheitsgebiet nicht zulässt, die Haftung des Luftfrachtführers im Fall des Artikels 22 Absatz 1 auf 125 000 Rechnungseinheiten je
-Reisenden begrenzt ist; im Fall des Artikels 22 Absatz 2 auf 250 Rechnungseinheiten für das Kilogramm und im Fall des Artikels 22 Absatz 3 auf 5000 Rechnungseinheiten je Reisenden. Für diese Rechnungseinheit gilt der Inhalt des letzten
-Absatzes des Abschnitts Vier des Artikels II des Zusatzprotokolls Nr. 1.
-Neuseeland
-Die Beitrittsurkunde betrifft Neuseeland und Takelau.
-Niederlande
-Das Protokoll wird ratifiziert für das Königreich in Europa und für die Niederländischen Antillen.
-Vereinigtes Königreich
-Grossbritannien hat das Abkommen für die folgenden Gebiete ratifiziert: Akrotiri
-und Dhekelia, Anguilla, Britisches Territorium im Indischen Ozean, Bermudas, Britisches Antarktis-Territorium, Britische Jungferninseln, Kaimaninseln, Falklandinseln und abhängige Gebiete, Guernsey, Gibraltar, Pitcairninseln, Henderson (Ducie
-und Oeno), Jersey, Insel Man, Montserrat, St. Helena und Ascension, Turks- und
-Caicosinseln.
 7
 
 0.748.410.3
 
-8
-
 Luftfahrt
+
+1975 abgeändert worden ist, dass angesichts der Tatsache, dass dieses Land nicht
+Mitglied des Internationalen Währungsfonds ist und dass sein Recht die Anwendung
+der Absätze 1, 2 und 3 in seinem Hoheitsgebiet nicht zulässt, die Haftung des Luftfrachtführers im Fall des Artikels 22 Absatz 1 auf 125 000 Rechnungseinheiten je
+Reisenden begrenzt ist; im Fall des Artikels 22 Absatz 2 auf 250 Rechnungseinheiten
+für das Kilogramm und im Fall des Artikels 22 Absatz 3 auf 5000 Rechnungseinheiten je Reisenden. Für diese Rechnungseinheit gilt der Inhalt des letzten Absatzes
+des Abschnitts Vier des Artikels II des Zusatzprotokolls Nr. 1.
+
+8
