@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "C 1 30.01"
 title: "Règlement d'application de la loi sur l'université"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/172943/fr"
+version: "2007-03-22"
+source: "https://www.lexfind.ch/tolv/172946/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31191"
 format: "pdf"
 ---
 
 Règlement d'application de la loi sur l'université
+(RALU)
 
 C 1 30.01
 
@@ -43,7 +44,7 @@ statuer, les subdivisions de l'université énumérées à l'article 16 de la lo
 
 Section 2 Ressources
 Art. 5 (8) Subvention à l'université
-1 L'université gère elle-même la subvention qui lui est allouée par l'Etat au sens de l'article 11, alinéa 1 de la loi, cela conformément aux principes de gestion mentionnés aux articles 2
+1 L'université gère elle-même la subvention qui lui est allouée par l'Etat au sens de l'article 11, alinéa 1, de la loi, cela conformément aux principes de gestion mentionnés aux articles 2
 et 3 de la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993.
 2 La gestion des traitements du personnel soumis à la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements
 hospitaliers, du 21 décembre 1973, est assurée par le département.
@@ -86,9 +87,9 @@ Art. 12 Cumul des charges avec des employeurs hors de l'université de Genève
 1 Les enseignants à plein temps d'une autre université ou haute école ne peuvent être nommés pour un mandat supérieur à 2 heures de cours.
 2 Pour les enseignants dont la rémunération est à plein temps et provient d'une institution partiellement ou totalement financée par une collectivité publique genevoise, le mandat
 maximum qui puisse leur être confié est de 2 heures de cours en cumul. Sont réservées les dispositions des articles 16 à 20 du règlement sur les traitements du corps enseignant
+
 universitaire, du 10 mars 1986.
 3 Pour les remplacements ne dépassant pas une année, en dérogation à l'alinéa 1, le mandat peut aller jusqu'à 4 heures de cours.
-
 4 Dans les cas exceptionnels, et avec l'accord du département, la dérogation de l'alinéa 3 peut être prolongée.
 Art. 13(7)
 Art. 14 Suppléants
@@ -165,18 +166,24 @@ Le membre du corps enseignant qui n'a pas acquitté les montants dus dans les d�
 
 Section 2 Corps professoral
 Art. 21 Professeur honoraire
+
 1 Le rectorat propose au Conseil d'Etat la nomination au titre de professeur honoraire des professeurs qui prennent leur retraite ou quittent leurs fonctions à l'université et qui ont exercé
 au moins pendant 12 ans les fonctions de professeur ordinaire, professeur d'école, professeur adjoint, professeur associé ou professeur titulaire, dont au moins 6 ans en qualité de
-
 professeur ordinaire ou professeur d'école.(1)
 2 Sur proposition de la faculté, le rectorat peut proposer qu'un professeur ordinaire qui prend sa retraite ou quitte ses fonctions à l'université sans avoir été pendant 12 ans professeur
 soit proposé pour le titre de professeur honoraire, même s'il n'a pas été professeur ordinaire pendant 6 ans dans les cas où le professeur a apporté une contribution exceptionnelle au
 rayonnement de l'université.(1)
 3 Les facultés peuvent autoriser les professeurs honoraires à dispenser des enseignements, à diriger des thèses.
 4 Les professeurs honoraires ne peuvent recevoir de traitement sous aucune forme.
+Art. 21A(10) Activités de recherche au-delà de la limite d'âge
+1 Le rectorat peut autoriser, à titre exceptionnel, les professeurs ordinaires, les professeurs d'école, les professeurs adjoints et les professeurs titulaires de l'université qui ont atteint la
+limite d'âge de 65 ans à poursuivre des travaux de recherche d'envergure selon des modalités définies d'entente entre le rectorat et la faculté, l'école ou l'institut concerné. Cette
+disposition ne s'applique pas aux professeurs exerçant des travaux de recherche clinique ou épidémiologique englobant les patients des Hôpitaux universitaires de Genève.
+2 Les professeurs ordinaires, les professeurs d'école, les professeurs adjoints et les professeurs titulaires de l'université ayant obtenu du rectorat la possibilité de poursuivre leurs
+travaux ne peuvent recevoir de traitement de l'université sous aucune forme.
 Art. 22(4) Professeurs ordinaires et professeurs adjoints en médecine
-Pour autant que l'emploi combiné au département de l'économie et de la santé et à la faculté de médecine atteigne le plein temps, la fonction de professeur ordinaire correspond à un
-minimum de 4 /10 du temps plein à l'université et celle de professeur adjoint à un minimum de 3 /10 du temps plein.
+Pour autant que l'emploi combiné au département de l'économie et de la santé (9) et à la faculté de médecine atteigne le plein temps, la fonction de professeur ordinaire correspond à
+un minimum de 4 /10 du temps plein à l'université et celle de professeur adjoint à un minimum de 3 /10 du temps plein.
 Art. 22A(1) Professeurs titulaires
 1 Le chargé de cours, qui a exercé antérieurement la fonction de professeur assistant, peut faire valoir toute la durée de cette activité dans le calcul de l'ancienneté requise pour une
 nomination en qualité de professeur titulaire.
@@ -238,6 +245,7 @@ Section 1A (8) Composition des conseils délibératifs des subdivisions
 Art. 32A(8) Généralités
 1 Les conseils délibératifs des subdivisions sont composés conformément aux dispositions de l'article 72 de la loi.
 2 Sous réserve des dispositions de la loi, l'organisation, le mode de délibération, les modalités de fonctionnement de ces conseils sont déterminés par le règlement de l'université.
+
 Art. 33(8) Composition
 1 Les conseils de facultés, d'écoles et d'instituts directement rattachés à l'université sont composés selon les formules suivantes :
 A B C D
@@ -330,6 +338,7 @@ Art. 44 Electeurs
 et technique dûment nommés par l'autorité compétente et du corps des étudiants ont le droit de participer à l'élection de leurs représentants au conseil de l'université.
 2 Les membres du corps des collaborateurs de l'enseignement et de la recherche et du corps du personnel administratif et technique engagés en vertu d'un contrat de droit privé conclu
 avec le titulaire d'un crédit de recherche, par l'intermédiaire de l'université, jouissent également de ce droit.
+
 Art. 45(8) Eligibilité
 1 Sont éligibles tous les électeurs tels que définis à l'article 44, à l'exception des suppléants. Toutefois, les membres du corps enseignant et du corps du personnel administratif et
 technique ne sont éligibles que s'ils exercent leurs fonctions à l'université à 50 % au moins de leur temps (au moins 4 heures de cours pour les professeurs associés et les chargés de
@@ -337,7 +346,6 @@ cours). Pour les collaborateurs de l'enseignement et de la recherche de l'école
 2 Conformément à l'article 77, alinéa 4, de la loi, les responsables de subdivisions académiques ou administratives ne peuvent pas être membres du conseil de l'université.
 Art. 46(8) Collèges électoraux
 1 Pour l'élection des représentants du corps professoral, du corps des collaborateurs de l'enseignement et de la recherche, du corps des étudiants et du corps du personnel
-
 administratif et technique, chacun des corps forme un seul collège.
 2 Pour l'élection des sept membres du corps professoral, il ne peut y avoir plus de deux représentants par faculté, école, institut directement rattaché à l'université ou centre.
 
@@ -412,6 +420,7 @@ règlement, est éligible en qualité de membre de la commission de désignation
 membres du corps enseignant.
 2 L'appel aux candidats est largement diffusé au sein du corps enseignant de l'université, selon les modalités arrêtées par le bureau.
 3 Les candidatures écrites doivent parvenir au secrétariat du conseil de l'université 15 jours au moins avant la date de la séance d'élection fixée publiquement par le bureau du conseil
+
 de l'université.
 4 Les candidats sont entendus par le conseil de l'université. Les candidats qui ne se présentent pas sont réputés retirer leur candidature, sauf à être excusés par le conseil pour des
 motifs impérieux.
@@ -421,7 +430,6 @@ membres du conseil de l'université sont remplacés par leurs suppléants.
 jusqu'à l'élection de 5 personnes.
 7 L'élection a lieu au scrutin secret et plurinominal à plusieurs tours.
 8 A chaque tour, sont élus les candidats qui obtiennent le plus de suffrages, mais au moins la majorité des voix exprimées, les bulletins blancs et nuls n'étant pas comptés.
-
 9 Lorsque à l'issue d'un tour le nombre total des élus est inférieur à 5, un nouveau tour suit immédiatement, les candidats n'ayant obtenu aucun suffrage et le candidat le moins bien
 placé étant éliminés pour autant que le nombre de candidats reste supérieur à celui des sièges à pourvoir.
 10 Le cumul des suffrages est interdit. Les bulletins comprenant plus de noms que de sièges à repourvoir sont nuls. Les suffrages en cumul et ceux portant sur une autre personne
@@ -491,6 +499,7 @@ Art. 62C(2) Procédure
 Le rectorat constitue une commission conformément à l'article 44, alinéa 4, de la loi. Cette commission prend toutes les mesures nécessaires afin d'établir l'existence d'une violation de
 la règle de préférence. En particulier, elle doit entendre le plaignant et peut convoquer tout autre tiers intéressé.
 Art. 62D(2) Rapport final
+
 1 Au plus tard 30 jours après qu'elle ait été saisie, la commission soumet un rapport au rectorat.
 2 Le rectorat communique par écrit au plaignant les conclusions du rapport de la commission.
 3 Si la commission conclut au rejet de la plainte, la procédure de nomination se poursuit conformément aux articles 45 et suivants de la loi. Le rapport de la commission est annexé au
@@ -498,7 +507,6 @@ rapport de la faculté.
 4 Si la commission suggère d'accepter la plainte, le rectorat renvoie le dossier à la faculté afin qu'elle établisse un nouveau préavis conformément à l'article 43 de la loi.
 
 Section 2(2) Dénonciations
-
 Art. 62E (4) Compétence
 1 Conformément à l'article 74, alinéa 1, lettre i, de la loi, le rectorat peut être saisi par un membre de la communauté universitaire de toutes présomptions sérieuses et concordantes
 d'irrégularités graves d'ordre administratif ou de fraudes caractérisées d'ordre scientifique.
@@ -524,10 +532,9 @@ Art. 65(5) Montant et nature des taxes universitaires
 1 Le montant des taxes universitaires au sens de l'article 63 de la loi est fixé à 500 F par semestre et par étudiant.
 2 Les taxes universitaires se divisent en taxes fixes d'un montant de 65 F par semestre et par étudiant dont l'utilisation, destinée aux activités sociales de l'université, est déterminée par
 un règlement interne et en taxes d'encadrement d'un montant de 435 F par semestre et par étudiant destiné à l'encadrement des étudiants.
-3 Le montant du versement des taxes universitaires affecté à la bibliothèque publique universitaire, au sens de l'article 63 de la loi (dîme du livre), est calculé sur le produit des taxes
+3 Le montant du versement des taxes universitaires affecté à la bibliothèquede Genève, au sens de l'article 63 de la loi (dîme du livre), est calculé sur le produit des taxes
 d'encadrement.
-4 La dîme du livre définie à l'alinéa 3 est affectée à des dépenses d'acquisition d'ouvrages et à des frais de conservation de documents et archives par la bibliothèque publique et
-universitaire.
+4 La dîme du livre définie à l'alinéa 3 est affectée à des dépenses d'acquisition d'ouvrages et à des frais de conservation de documents et archives par la bibliothèque de Genève.
 Art. 65A(5) Exonération en raison des études suivies
 Les étudiants se trouvant dans les situations visées à l'article 65B, lettres b à i, bénéficient de l'exonération des taxes d'encadrement pour autant qu'ils satisfassent aux conditions de
 l'article 31, alinéa 1, du règlement d'application de la loi sur l'encouragement aux études.
@@ -577,29 +584,17 @@ RSG
 
 Intitulé
 
-Date d'adoption
-
 C 1 30.01
 
-R d'application de la loi sur l'université
+R d’application de la loi sur l’université
+
+Date d'adoption
+
+Entrée en vigueur
 
 10.03.1986
 
 15.03.1986
-
-Entrée en vigueur
-
-1. n. : (d. : 11/2-411/3-5) 11/2, 22A, 24A, chap. VA (62A-62E), 66/d;
-n.t. : 15/1, 21/1-2, 26;
-a. : 10, 27/2
-2. n. : (d. : 62A-62E62E-62I, constitués en section 2 du chap. VA) section 1 du chap. VA (62A-62D);
-n.t. : chap. VA
-3. n.t. : 37/3
-4. a. : 20, chap. V, 61 (d. : 6261), 62H-62I, 65;
-n. : section 8 du chap. IV, 54A, section 9 du chap. IV (54B-54C), section 10 du chap. IV, section 11 du chap. IV, 66/e;
-n.t. : 2/2, 4, 16, 22, chap. IV, 53/1, 55,
-59-60, 62E-62G, 63, 64/1, chap. VII;
-n. : 62
 
 25.09.1989
 
@@ -615,14 +610,6 @@ n. : 62
 11.02.1993
 17.12.1994
 
-5. n. : 65, 65A-65E
-6. n. : 11/6; n.t. : 11/3-5, 13/1, 55
-7. n. : section 1A du chap. III (20, 20A-20F), 68;
-a. : 13
-8. n. : 9A, 10, 16A, section 1A du chap. IV, 32A, section 1B du chap. IV, 33A-33B, 42A, 68/2;
-n.t. : 1-2, 5-9, 32, 33, section 2 du chap. IV, 36-37, 42, 45-46, section 4 du chap. IV, 48, section 6 du chap. IV, 51, 65B/h, chap. VII;
-a. : 64/1c
-
 26.06.1996
 30.07.1997
 14.12.1998
@@ -637,3 +624,34 @@ a. : 64/1c
 01.01.2003
 
 Modifications :
+
+1. n. : (d. : 11/2-4
+n.t. : 15/1, 21/1-2, 26;
+a. : 10, 27/2
+2. n. : (d. : 62A-62E
+n.t. : chap. VA
+3. n.t. : 37/3
+
+11/3-5) 11/2, 22A, 24A, chap. VA (62A-62E), 66/d;
+
+62E-62I, constitués en section 2 du chap. VA) section 1 du chap. VA (62A-62D);
+
+4. a. : 20, chap. V, 61 (d. : 62
+61), 62H-62I, 65;
+n. : section 8 du chap. IV, 54A, section 9 du chap. IV (54B-54C), section 10 du chap. IV, section 11 du chap. IV, 66/e;
+n.t. : 2/2, 4, 16, 22, chap. IV, 53/1, 55,
+59-60, 62E-62G, 63, 64/1, chap. VII;
+n. : 62
+
+5. n. : 65, 65A-65E
+6. n. : 11/6; n.t. : 11/3-5, 13/1, 55
+7. n. : section 1A du chap. III (20, 20A-20F), 68;
+a. : 13
+8. n. : 9A, 10, 16A, section 1A du chap. IV, 32A, section 1B du chap. IV, 33A-33B, 42A, 68/2;
+n.t. : 1-2, 5-9, 32, 33, section 2 du chap. IV, 36-37, 42, 45-46, section 4 du chap. IV, 48, section 6 du chap. IV, 51, 65B/h, chap. VII;
+a. : 64/1c
+9. n.t. : rectification selon 7C/1, B 2 05 (22)
+10. n. : 21A
+
+28.02.200628.02.2006
+14.03.200722.03.2007
