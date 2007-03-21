@@ -4,8 +4,8 @@ sr: "0.748.410.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/20"
 title: "Protocollo aggiuntivo n. 1 del 25 settembre 1975 che modifica la Convenzione per l'unificazione di alcune norme relative al trasporto aereo internazionale firmata a Varsavia il 12 ottobre 1929"
 lang: "it"
-version: "1996-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/20/19960215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-20-19960215-it-pdf-a.pdf"
+version: "2007-03-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/20/20070322/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-20-20070322-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 9 giugno 19872
 Ratificato dalla Svizzera con strumento depositato il 9 dicembre 1987
 Entrato in vigore per la Svizzera il 15 febbraio 1996
 
-(Stato 21 gennaio 2003)
+(Stato 22 marzo 2007)
 
 I Governi sottoscritti,
 considerando che è auspicabile emendare la Convenzione per l’unificazione di
@@ -43,7 +43,7 @@ fissare un limite di responsabilità più elevato.
 
 RU 2003 157; FF 1986 III 634
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell'ediz. franc. della
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
 Art. 1 cpv.1 lett. a del DF del 9 giu. 1987 (RU 2003 156).
@@ -85,9 +85,10 @@ effettuerà in conformità della legislazione dello Stato in questione.»
 Capitolo II
 Campo di applicazione della Convenzione emendata
 Art. III
-La Convenzione modificata dal presente Protocollo si applica al trasporto internazionale definito dall’articolo primo della Convenzione sia che i punti di partenza e
-di destinazione siano situati sul territorio di due Stati parti del presente Protocollo,
-sia che tali punti si trovino sul territorio di un solo Stato parte del presente Protocollo, se è previsto uno scalo sul territorio di un altro Stato.
+La Convenzione modificata dal presente Protocollo si applica al trasporto internazionale definito dall’articolo primo della Convenzione sia che i punti di partenza e di
+destinazione siano situati sul territorio di due Stati parti del presente Protocollo, sia
+che tali punti si trovino sul territorio di un solo Stato parte del presente Protocollo,
+se è previsto uno scalo sul territorio di un altro Stato.
 
 2
 
@@ -99,11 +100,13 @@ Prot. agg. n.1
 Capitolo III
 Disposizioni protocollari
 Art. IV
-La Convenzione e il Protocollo saranno considerati e interpretati, tra le Parti al presente Protocollo, come un unico e medesimo strumento e saranno denominati Convenzione di Varsavia modificata dal Protocollo aggiuntivo n. 1 di Montreal del
+La Convenzione e il Protocollo saranno considerati e interpretati, tra le Parti al
+presente Protocollo, come un unico e medesimo strumento e saranno denominati
+Convenzione di Varsavia modificata dal Protocollo aggiuntivo n. 1 di Montreal del
 1975.
 Art. V
-II presente Protocollo resterà aperto alla firma di tutti gli Stati fino alla data della
-sua entrata in vigore, in conformità delle disposizioni dell’articolo VII.
+II presente Protocollo resterà aperto alla firma di tutti gli Stati fino alla data della sua
+entrata in vigore, in conformità delle disposizioni dell’articolo VII.
 Art. VI
 1. II presente Protocollo sarà oggetto a ratifica da parte degli Stati firmatari.
 2. La ratifica del presente Protocollo da parte di uno Stato che non sia parte della
@@ -145,19 +148,27 @@ Non sarà ammessa alcuna riserva al presente Protocollo.
 Art. XI
 II Governo della Repubblica Popolare di Varsavia comunicherà sollecitamente a
 tutti gli Stati parti della Convenzione di Varsavia o della suddetta Convenzione
-emendata, a tutti gli Stati che firmeranno o aderiranno al presente Protocollo, nonché all’Organizzazione internazionale dell’Aviazione civile, data di firma, data del
-deposito di ogni strumento di ratifica o di adesione, data di entrata in vigore del presente Protocollo, nonché ogni altra informazione utile.
+emendata, a tutti gli Stati che firmeranno o aderiranno al presente Protocollo, nonché
+all’Organizzazione internazionale dell’Aviazione civile, data di firma, data del
+deposito di ogni strumento di ratifica o di adesione, data di entrata in vigore del
+presente Protocollo, nonché ogni altra informazione utile.
 Art. XII
 Tra le Parti del presente Protocollo che siano anche Parti della Convenzione, complementare alla Convenzione di Varsavia per l’unificazione di alcune norme relative
-al trasporto aereo internazionale effettuato da persona diversa dal trasportatore contrattuale, firmata a Guadalajara il 18 settembre 19614 (qui appresso denominata
+al trasporto aereo internazionale effettuato da persona diversa dal trasportatore
+contrattuale, firmata a Guadalajara il 18 settembre 19614 (qui appresso denominata
 «Convenzione di Guadalajara») qualsiasi riferimento alla «Convenzione di Varsavia» contenuto nella Convenzione di Guadalajara si applica alla Convenzione di
 Varsavia modificata dal Protocollo aggiuntivo n. 1 di Montreal del 1975, nel caso in
-cui il trasporto effettuato in virtù del contratto menzionato al paragrafo b) dell’articolo primo della Convenzione di Guadalajara sia regolato dal presente Protocollo.
+cui il trasporto effettuato in virtù del contratto menzionato al paragrafo b)
+dell’articolo primo della Convenzione di Guadalajara sia regolato dal presente
+Protocollo.
 Art. XIII
-Sino al 1o gennaio 1976, il presente Protocollo resterà aperto alla firma presso la sede dell’Organizzazione internazionale dell’Aviazione civile; successivamente e sino
-alla sua entrata in vigore in virtù dell’articolo VII, presso il Ministero degli Affari
-Esteri del Governo della Repubblica Popolare di Polonia. Durante il periodo in cui il
-Protocollo resterà aperto alla firma presso la sede dell’Organizzazione internazionale dell’Aviazione civile, questa comunicherà sollecitamente al Governo della Repubblica Popolare di Polonia ogni firma e la data di essa.
+Sino al 1o gennaio 1976, il presente Protocollo resterà aperto alla firma presso la
+sede dell’Organizzazione internazionale dell’Aviazione civile; successivamente e
+sino alla sua entrata in vigore in virtù dell’articolo VII, presso il Ministero degli
+Affari Esteri del Governo della Repubblica Popolare di Polonia. Durante il periodo
+in cui il Protocollo resterà aperto alla firma presso la sede dell’Organizzazione
+internazionale dell’Aviazione civile, questa comunicherà sollecitamente al Governo
+della Repubblica Popolare di Polonia ogni firma e la data di essa.
 
 4
 
@@ -182,15 +193,11 @@ francese, inglese, spagnola e russa. Nel caso di divergenze farà fede il teste 
 
 Aviazione
 
-I
-
-Campo di applicazione del Protocollo il 22 aprile 2002
+Campo d'applicazione il 22 marzo 20075
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-Dichiarazione di
-successione (S)
 
 Argentina
 Azerbaigian
@@ -215,10 +222,10 @@ Grecia
 Guatemala
 Guinea
 Honduras
+Iraq
 Irlanda
 Israele
 Italia
-Jugoslavia
 Kenya
 Kuwait
 Libano
@@ -226,12 +233,12 @@ Macedonia
 Messico
 Niger
 Norvegia
-Nuova Zelanda*
-Paesi Bassi*
+Nuova Zelanda
+Tokelau
+Paesi Bassi
+Antille olandesi
+Aruba
 Perù
-Portogallo
-Regno Unito*
-Slovenia
 
 14 marzo
 24 gennaio
@@ -256,10 +263,10 @@ Slovenia
 3 febbraio
 12 febbraio
 15 febbraio
+18 ottobre
 27 giugno
 16 febbraio
 2 aprile
-18 luglio
 6 luglio
 8 novembre
 4 agosto
@@ -268,11 +275,13 @@ Slovenia
 15 febbraio
 4 agosto
 3 dicembre
+3 dicembre
+7 gennaio
+7 gennaio
 7 gennaio
 4 luglio
-7 aprile
-5 luglio
-7 agosto
+
+5
 
 6
 
@@ -301,10 +310,10 @@ Entrata in vigore
 1997
 1999 A
 1996 A
+2002 A
 1989
 1979
 1985
-2001 S
 1999 A
 1996
 2000 A
@@ -313,11 +322,11 @@ Entrata in vigore
 1996 A
 1983
 1999 A
+1999
+1983
+1983
 1983
 1997 A
-1982
-1984
-1998 S
 
 15 febbraio
 23 aprile
@@ -342,7 +351,7 @@ Entrata in vigore
 4 maggio
 12 maggio
 15 maggio
-15 febbraio
+16 gennaio
 15 febbraio
 15 febbraio
 15 febbraio
@@ -354,11 +363,14 @@ Entrata in vigore
 15 maggio
 15 febbraio
 2 marzo
+2 marzo
+15 febbraio
+1° febbraio
 15 febbraio
 2 ottobre
-15 febbraio
-15 febbraio
-15 febbraio
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 1996
 2000
@@ -383,7 +395,7 @@ Entrata in vigore
 1997
 1999
 1996
-1996
+2003
 1996
 1996
 1996
@@ -395,11 +407,11 @@ Entrata in vigore
 1996
 1996
 2000
+2000
+1996
+1996
 1996
 1997
-1996
-1996
-1996
 
 Unificazione di alcune norme relative al trasporto aereo internazionale –
 Prot. agg. n.1
@@ -408,31 +420,136 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
-Dichiarazione di
-successione (S)
 
+Portogallo
+7 aprile
+Regno Unito
+5 luglio
+Akrotiri e Dhekelia
+5 luglio
+Anguilla
+5 luglio
+Bermuda
+5 luglio
+Gibilterra
+5 luglio
+gruppo Pitcairn (Ducie, Oeno,
+Henderson e Pitcairn)
+5 luglio
+Guernesey
+5 luglio
+Isola di Man
+5 luglio
+Isole Caimane
+5 luglio
+Isole Falkland e dipendenze (Georgia del Sud e Isole
+Sandwich del Sud)
+5 luglio
+Isole Turche e Caicos
+5 luglio
+Isole Vergini britanniche
+5 luglio
+Jersey
+5 luglio
+Montserrat
+5 luglio
+Sant'Elena e dipendenze
+(Ascension e Tristan da Cunha) 5 luglio
+Terra antartica britannica
+5 luglio
+Territorio britannico dell'Oceano
+Indiano
+5 luglio
+Serbia
+18 luglio
+Slovenia
+7 agosto
 Spagna
-Svezia
-Svizzera
-Togo
-Tunisia
-Uzbekistan
-Venezuela
-
 8 gennaio
+Svezia
 28 giugno
+Svizzera
 9 dicembre
+Togo
 5 maggio
+Tunisia
 28 maggio
+Uzbekistan
 27 febbraio
+Venezuela
 14 luglio
-
 *
 
 0.748.410.3
 
 Entrata in vigore
 
+1982
+1984
+1984
+1984
+1984
+1984
+
+15 febbraio
+15 febbraio
+15 febbraio
+15 febbraio
+15 febbraio
+15 febbraio
+
+1996
+1996
+1996
+1996
+1996
+1996
+
+1984
+1984
+1984
+1984
+
+15 febbraio
+15 febbraio
+15 febbraio
+15 febbraio
+
+1996
+1996
+1996
+1996
+
+1984
+1984
+1984
+1984
+1984
+
+15 febbraio
+15 febbraio
+15 febbraio
+15 febbraio
+15 febbraio
+
+1996
+1996
+1996
+1996
+1996
+
+1984
+1984
+
+15 febbraio
+15 febbraio
+
+1996
+1996
+
+1984
+2001 S
+1998 S
 1985
 1978
 1987
@@ -446,6 +563,9 @@ Entrata in vigore
 15 febbraio
 15 febbraio
 15 febbraio
+15 febbraio
+15 febbraio
+15 febbraio
 28 maggio
 15 febbraio
 
@@ -454,12 +574,13 @@ Entrata in vigore
 1996
 1996
 1996
+1996
+1996
+1996
 1997
 1996
 
-Riserve e dichiarazioni vedi qui appresso
-
-II
+Riserve e dichiarazioni vedi qui appresso.
 
 Riserve e dichiarazioni
 Cuba
@@ -467,26 +588,17 @@ Il Governo della Repubblica di Cuba dichiara, conformemente al paragrafo 4 del
 nuovo articolo 22 della Convenzione per l’unificazione di alcune norme relative al
 trasporto aereo internazionale, firmata a Varsavia il 12 ottobre 1929, modificata dal
 Protocollo aggiuntivo n. 1 di Montreal del 1975, che non essendo questo paese
+7
+
+0.748.410.3
+
+Aviazione
+
 membro del Fondo monetario internazionale, le disposizioni di cui ai paragrafi 1, 2 e
 3 non saranno applicate ai procedimenti giudiziari attuati sul suo territorio e che in
 loro vece un limite di responsabilità del vettore sarà fissato a 125 000 unità monetarie per passeggero in rapporto al paragrafo 1 dell’articolo 22; 250 unità monetarie
 per chilogrammo in rapporto al paragrafo 2 dell’articolo 22 e 5000 unità monetarie
 per passeggero in rapporto al paragrafo 3. L’ultimo paragrafo del numero 4
 dell’articolo II del Protocollo aggiuntivo n. 1 sarà applicato a questa unità monetaria.
-Nuova Zelanda
-Lo strumento di adesione concerne la Nuova Zelanda e il Takelau.
-Paesi Bassi
-Il Protocollo è ratificato per il Regno in Europa e per le Antille olandesi.
-Regno Unito
-Il Protocollo è ratificato in nome dei territori seguenti: Baliaggio di Jersey, Baliaggio di Guernesey, Isola di Man, Anguilla, Isole Vergini britanniche, Bermuda, territorio antartico britannico, Territorio britannico, Territorio britannico dell’Oceano
-Indiano, Isole Caïmanes, Isole Falkland e Dipendenze, Gibilterra, Hong Kong,
-Montserrat, Isole di Pitcairn (Henderson, Ducie e Oeno), Sant’Elena e Dipendenze,
-Isole Turche e Caïques, Akrotiri e Dhekelia sull’Isola di Cipro.
-
-7
-
-0.748.410.3
 
 8
-
-Aviazione
