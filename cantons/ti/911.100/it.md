@@ -1,139 +1,221 @@
 ---
 jurisdiction: "TI"
 number: "911.100"
-title: "Legge di applicazione della legge federale sul diritto fondiario rurale"
+title: "Legge sul diritto fondiario rurale e sull’affitto agricolo"
 lang: "it"
-version: "1997-02-21"
-source: "https://www.lexfind.ch/tolv/117335/it"
+version: "2007-03-23"
+source: "https://www.lexfind.ch/tolv/117346/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21353"
 format: "pdf"
 ---
 
 8.1.3.1
 Legge
-di applicazione della legge federale sul
-diritto fondiario rurale
-(del 2 dicembre 1996)
+sul diritto fondiario rurale e sull’affitto agricolo
+(del 30 gennaio 2007)
 IL GRAN CONSIGLIO
-DELLA REPUBBLICA E CANTONE DEL TICINO
+DELLA REPUBBLICA E CANTONE TICINO
 -
 
-vista la legge federale sul diritto fondiario rurale del 4 ottobre 1991 (LDFR);
-vista la legge federale concernente il promovimento dell' agricoltura e la conservazione del ceto rurale
-del 3 ottobre 1951 (legge sull' agricoltura);
-vista la legge federale sulle foreste del 4 ottobre 1991, in particolare l' art. 25 cpv. 2;
-visto il messaggio 16 novembre 1993 n. 4184 del Consiglio di Stato;
-visto il rapporto 25 ottobre 1996 n. 4184 R della Commissione della legislazione,
+richiamate la legge federale sul diritto fondiario rurale del 4 ottobre 1991 (LDFR) e la
+legge federale sull’affitto agricolo del 4 ottobre 1985 (LAAgr);
+visto il messaggio 21 dicembre 2004 n. 5613 del Consiglio di Stato;
+visto il rapporto 12 dicembre 2006 n. 5613 R della Commissione speciale delle boniﬁche
+fondiarie,
 d e c r e t a :
-CAPITOLO I
-Scopo e disposizioni di applicazione
+TITOLO I
+Diritto fondiario rurale
+Capitolo I
+Disposizioni di applicazione
 
-Scopo e campo di applicazione
-Art. 1
-La presente legge ha lo scopo di assicurare l' esecuzione della legislazione federale su diritto
-fondiario rurale.
 Fondi non sottoposti alla LDFR
-1L' autorità competente decide d' uﬃcio o su domanda degli interessati quali sono i fondi non
-Art. 2
-idonei allo sfruttamento agricolo siti all' esterno della zona edificabile e non sottoposti alla LDFR.
-2Per questi fondi essa provvede a richiedere l' iscrizione della menzione “fondo non assoggettato alla
-LDFR” a norma dell' art. 86 LDFR.
-3Per i fondi di cui all' art. 2 cpv. 2 lett. c) e d) LDFR l' autorità competente subordina la decisione di cui al
-capoverso precedente ad un frazionamento del fondo nella parte agricola e in quella non agricola.
-4In casi particolari l' autorità competente può derogare alle disposizioni di cui al capoverso precedente.
+1L’autorità competente decide d’uﬃcio o su domanda degli interessati quali sono i
+Art. 1
+fondi non idonei allo sfruttamento agricolo ubicati fuori zona ediﬁcabile e non sottoposti alla
+LDFR.
+2Per questi fondi essa provvede a richiedere l’iscrizione della menzione «fondo non
+assoggettato alla LDFR» a norma dell’art. 86 LDFR.
+3Per i fondi di cui all’art. 2 cpv. 2 lett. c) e d) LDFR l’autorità competente subordina la
+decisione di cui al capoverso precedente ad una suddivisione secondo le zone di utilizzazione,
+rispettivamente ad un frazionamento del fondo nella parte agricola e in quella non agricola.
 Azienda agricola
-Art. 3
-Per l' applicazione dell' art. 58 cpv. 1 LDFR sono considerate aziende quelle deﬁnite dall' art. 7
-LDFR, nonché quelle che gestiscono almeno 3 ettari di superficie agricola utile (SAU) in proprietà.
+Art. 2
+Le aziende agricole che non adempiono le condizioni dell’art. 7 LDFR in merito alle
+unità standard di manodopera, sono sottoposte alle disposizioni sulle aziende agricole, se per
+la loro gestione necessitano almeno 0.5 unità standard di manodopera.
 Registro delle aziende agricole
-Art. 4
-Il Consiglio di Stato più ordinare l' allestimento di un registro delle Aziende agricole nel territorio
-cantonale e regolarne la procedura.
-CAPITOLO II
+Art. 3
+Il Consiglio di Stato allestisce un registro delle Aziende agricole nel territorio
+cantonale entro 3 anni dall’entrata in vigore della legge. Inoltre ne regola la procedura.
+Capitolo II
 Diritti di prelazione
 Diritti di prelazione
 a) corporazioni per miglioramenti del suolo
-Art. 5
-È istituito un diritto di prelazione in applicazione dell' art. 56 LDFR lett. a) a favore di corporazioni
-o consorzi costituiti per l' esecuzione di miglioramenti del suolo.
+Art. 4
+È istituito un diritto di prelazione in applicazione dell’art. 56 LDFR cpv. 1 lett. a) a
+favore di corporazioni o consorzi costituiti per l’esecuzione di miglioramenti del suolo.
 b) altre corporazioni di diritto pubblico
+Art. 5
+Le persone giuridiche riconosciute ai sensi della legge organica patriziale hanno un
+diritto di prelazione sui diritti di godimento e di partecipazione su pascoli o alpi di loro
+proprietà, a norma dell’art. 56 cpv. 1 lett. c) LDFR.
+Capitolo III
+Procedura
+Procedura
+1La procedura necessaria per il rilascio delle autorizzazioni, per l’iscrizione di pegni
 Art. 6
-Le persone giuridiche riconosciute ai sensi della legge organica patriziale hanno un diritto di
-prelazione sui diritti di godimento e di partecipazione su pascoli o alpi di loro proprietà, a norma dell' art. 56
-lett. c) LDFR.
-CAPITOLO III
-Procedura
-Procedura
-1La procedura necessaria per il rilascio delle autorizzazioni, per l' iscrizione di pegni e il calcolo
+e il calcolo dei valori di reddito agricolo, nonché le condizioni per il pubblico bando di cui
+all’art. 64 cpv. 1 lett. f) LDFR sono stabilite dal Regolamento.
+2L’uﬃciale del Registro fondiario procede all’iscrizione dell’acquisto, dell’aggravio ipotecario,
+della divisione o del frazionamento di fondi, se è dimostrato da un’attestazione municipale che
+il fondo è sito in zona ediﬁcabile, se appare certo che esso non fa parte di un’azienda agricola
+
+e se tutte le altre condizioni necessarie per l’iscrizione sono adempiute.
+Atti d’alienazione
 Art. 7
-dei valori di reddito agricolo, nonché le condizioni per il pubblico bando di cui all' art. 64 cpv. 1 lett. f) LDFR
-sono stabilite dal Regolamento.
-
-2L' uﬃciale del RF procede all' iscrizione dell' acquisto, dell' aggravio ipotecario, della divisione o del
-
-frazionamento di fondi, se è dimostrato da un' attestazione municipale che il fondo è sito in zona ediﬁcabile,
-se appare certo che esso non fa parte di un' azienda agricola e se tutte le altre condizioni necessarie per l'
-iscrizione sono adempiute.
-Atti d' alienazione
+Le istanze di iscrizione concernenti l’alienazione di più fondi con un solo atto
+devono indicare il valore attribuito dalle parti ad ogni singolo fondo.
+TITOLO II
+Affitto agricolo
+Capitolo I
+Diritto preferenziale d’affitto dei discendenti
+Aventi diritto
+1In caso di aﬃtto di un’azienda i discendenti del locatore possono far valere un
 Art. 8
-Le istanze di iscrizione concernenti l' alienazione di più fondi con un solo atto, devono indicare il
-valore attribuito dalle parti ad ogni singolo fondo.
-CAPITOLO IV
-Autorità competenti, tasse e mezzi di ricorso
-Esecuzione e delega
-1Il Consiglio di Stato designa le autorità competenti per l' esecuzione della LDFR e della
+diritto preferenziale di aﬃtto qualora intendono gestire personalmente l’azienda e ne sono
+idonei.
+2Il diritto preferenziale di affitto decade qualora:
+a) il locatore affitta ad altro discendente l’azienda che la gestisce personalmente;
+b) l’affitto al discendente non può essere ragionevolmente preteso dal locatore.
+Esercizio
+1Il locatore deve notiﬁcare entro 30 giorni ai discendenti aventi diritto le condizioni
 Art. 9
-presente legge.
-2Egli è autorizzato a delegare le proprie competenze alle unità amministrative a lui subordinate come pure
-ad emanare le necessarie disposizioni in applicazione delle norme federali.
-Pretese civili
+e il contenuto del contratto.
+2L’avente diritto che intende assumere l’azienda deve far valere per iscritto il diritto
+preferenziale presso il locatore entro 30 giorni da quando è venuto a conoscenza della
+conclusione e contenuto del contratto, al più tardi però entro 3 mesi da quando il terzo ha
+iniziato la gestione dell’azienda.
+Riconoscimento
+1Il diritto preferenziale è ammesso se il locatore non vi si oppone per iscritto,
 Art. 10
-Per giudicare le pretese derivanti dal titolo secondo della LDFR, è competente il foro civile a
-norma del CPC.
-Collaborazione
+indicandone i motivi, entro 30 giorni da quando ha ricevuto la dichiarazione.
+2In caso di opposizione da parte del locatore il discendente può chiedere entro 30 giorni al
+giudice di pronunciarsi sul subingresso nel contratto d’affitto.
+3In caso di concorso di più aventi diritto il locatore può designare colui che può subentrare nel
+contratto.
+4Qualora il locatore non designa chi può subentrare nel contratto spetta al giudice decidere.
+Conseguenze
 Art. 11
-Gli enti e uﬃci delle amministrazioni cantonali e comunali sono tenuti a collaborare con le
-autorità preposte all' esecuzione della presente legge.
-Tasse e spese
-1Il Consiglio di Stato ﬁssa tasse e spese prelevate per gli accertamenti e per le decisioni prese in
+Se il discendente subentra nel contratto di aﬃtto, il terzo deve evacuare l’azienda
+con un preavviso di almeno 3 mesi entro il prossimo termine autunnale (11 novembre) qualora
+è già entrato nell’affitto.
+Capitolo II
+Diritto preferenziale per gli alpi di proprietà di enti di diritto pubblico
+Aventi diritto
 Art. 12
-applicazione della LDFR e della presente legge, secondo il principio di copertura delle spese.
-2Le tasse e spese sono a carico dei richiedenti.
-Ricorsi
-1Le decisioni prese in virtù della LDFR e della presente legge possono essere impugnate davanti
+Per l’aﬃtto degli alpi di proprietà di enti di diritto pubblico, a parità di condizioni e
+nei limiti del canone massimo precedentemente approvato è istituito un diritto preferenziale di
+affitto con le seguenti priorità:
+a)
+a favore dell’aﬃttuario precedente, domiciliato nella regione di montagna deﬁnita
+dall’Ordinanza federale sulle zone agricole e gestore di un’azienda agricola con bestiame,
+che non abbia mancato gravemente ai propri doveri di conduzione; o in caso di sua
+rinuncia a favore di un suo discendente, pure domiciliato nella regione di montagna e
+gestore di un’azienda agricola con bestiame, che risulti idoneo alla conduzione dell’alpe;
+b)
+a favore di singoli proprietari di bestiame che gestiscano un’azienda che si trova nel
+Comune di sede del proprietario dell’alpe o in Comuni viciniori.
+Messa a concorso
 Art. 13
-al Consiglio di Stato.
-2Le decisioni del Consiglio di Stato possono essere impugnate davanti al Tribunale cantonale
-amministrativo.
-3Il termine di ricorso è di 30 giorni.
-CAPITOLO V
-Disposizioni transitorie e finali
-Diritto applicabile, procedura
+Gli alpi di proprietà degli enti di diritto pubblico devono essere messi a pubblico
+concorso, indicandone le condizioni e il canone massimo approvato, entro il 31 dicembre
+dell’anno della scadenza del contratto.
+Comunicazione, ricorso
+1Il locatore comunica entro 15 giorni per iscritto agli interessati, l’esito della
 Art. 14
-Le cause pendenti al momento dell' entrata in vigore della presente legge e sottoposte alla
-legislazione previgente, rimangono di competenza delle autorità indicate dal vecchio diritto.
-Modifiche
+delibera.
+2Gli aventi diritto che hanno concorso possono appellarsi al Consiglio di Stato entro 30 giorni
+
+dalla comunicazione scritta del locatore sulla delibera, o da quando ne sono venuti a
+conoscenza.
+3Valgono per il resto le disposizioni sul pubblico concorso previste dalla Legge organica
+patriziale.
+Conseguenze
+1Qualora il Consiglio di Stato stabilisse il diritto dell’avente diritto preferenziale
 Art. 15
-La legge sulla conservazione del territorio agricolo, del 19 dicembre 1989, è modiﬁcata come
-segue:
-Art. 12
-Per la determinazione del valore di reddito agricolo è applicabile la legge federale sul diritto
-fondiario rurale del 4 ottobre 1991 (LDFR).
-Entrata in vigore
+sull’oggetto in aﬃtto, il terzo subentrato in aﬃtto deve lasciare all’avente diritto lo
+sfruttamento per il prossimo termine utile.
+2Il locatore deve risarcire al terzo i danni causati dal subingresso in affitto dell’avente diritto.
+Capitolo III
+Durata dell’affitto
+Colture speciali
 Art. 16
-Trascorsi i termini per l' esercizio del diritto di referendum e ottenuta l' approvazione dell' autorità
-1)
-federale, la presente legge è pubblicata sul Bollettino uﬃciale delle leggi e degli atti esecutivi del Cantone
-Ticino ed entra immediatamente in vigore2).
+La durata iniziale dell’aﬃtto per i vigneti e i frutteti intensivi di nuovo impianto non
+può essere inferiore a 15 anni.
+Capitolo IV
+Affitto complementare
+Opposizione
+Art. 17
+Contro l’aﬃtto complementare di un’azienda o di una particella possono fare
+opposizione:
+a) le persone che hanno un interesse degno di protezione;
+b) l’Unione contadini ticinesi.
+Capitolo V
+Controllo del canone d’affitto agricolo
+Opposizione
+Art. 18
+Contro il canone d’aﬃtto convenuto per singoli fondi non sottoposti ad
+autorizzazione può essere fatta opposizione dall’Unione contadini ticinesi.
+TITOLO III
+Applicazione della legge e disposizioni varie
+Esecuzione e delega
+1Il Consiglio di Stato designa le autorità competenti per l’esecuzione della LDFR,
+Art. 19
+della LAAgr e della presente legge.
+2Esso è autorizzato ad emanare le necessarie disposizioni in applicazione delle norme federali.
+3Esso può avvalersi di commissioni speciali indipendenti dall’amministrazione.
+Ricorsi
+1Contro le decisioni prese dall’autorità competente in virtù della LDFR, della LAAgr
+Art. 20
+e della presente legge è data facoltà di ricorso al Consiglio di Stato.
+2Contro le decisioni del Consiglio di Stato è data facoltà di ricorso al Tribunale cantonale
+amministrativo.
+3In entrambi i casi il termine di ricorso è di 30 giorni dall’intimazione della decisione.
+4Per il resto sono applicabili le norme della legge di procedura per le cause amministrative.
+Infrazioni
+Art. 21
+Le infrazioni alla LAAgr e alle norme cantonali di applicazione sono perseguite
+dall’autorità competente secondo la Legge di procedura per le contravvenzioni.
+Pretese civili
+Art. 22
+Per giudicare le pretese derivanti dal titolo secondo della LDFR, è competente il
+foro civile a norma del Codice di procedura civile.
+Procedura civile
+Art. 23
+Le controversie relative al contratto d’aﬃtto sono decise, salvo disposizioni
+contrarie, dal giudice civile competente (Legge organica giudiziaria civile e penale del 24
+novembre 1910[1] giusta agli articoli 389 e seguenti del CPC rispettivamente gli articoli 404 e
+seguenti per la protrazione del contratto d’affitto.
 
-Pubblicata nel BU 1997, 143.
+Tasse e spese
+1Il Consiglio di Stato ﬁssa tasse e spese prelevate per gli accertamenti e per le
+Art. 24
+decisioni prese in applicazione della LDFR, della LAAgr e della presente legge, secondo il
+principio di copertura delle spese.
+2Esse non possono essere inferiori a fr. 50.-- né superiori a fr. 2000.-- e sono a carico dei
+richiedenti.
+Abrogazione
+Art. 25
+Con l’entrata in vigore della presente Legge sono abrogate:
+la legge di applicazione della legge federale sul diritto fondiario rurale del 2 dicembre
+1996;
+la legge cantonale sull’affitto agricolo (LCAA) del 16 maggio 1988.
+Entrata in vigore
+Art. 26
+La presente Legge, trascorsi i termini per l’esercizio del diritto di referendum, è
+pubblicata nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed entra immediatamente in
+vigore.[2]
+Pubblicato nel BU 2007, 107 e 119.
 
-Note:
-
-1)
-
-Approvazione federale: 17 febbraio 1997 - BU 1997, 145.
-
-2)
-
-Entrata in vigore: 21 febbraio 1997 - BU 1997, 145.
+[1] Ora L sull’organizzazione giudiziaria del 10 maggio 2006.
+[2] Entrata in vigore: 23 marzo 2007 - BU 2007, 107.
