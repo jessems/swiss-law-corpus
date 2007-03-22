@@ -4,8 +4,8 @@ sr: "0.458"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/982_982_982"
 title: "Convention européenne du 10 mai 1979 sur la protection des animaux d'abattage"
 lang: "fr"
-version: "2004-08-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/982_982_982/20040804/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-982_982_982-20040804-fr-pdf-a.pdf"
+version: "2007-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/982_982_982/20070323/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-982_982_982-20070323-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 17 juin 19931
 Instrument de ratification déposé par la Suisse le 3 novembre 1993
 Entrée en vigueur pour la Suisse le 4 mai 1994
 
-(Etat le 14 décembre 2004)
+(Etat le 23 mars 2007)
 
 Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
 Considérant qu’il est opportun d’assurer la protection des animaux destinés à
@@ -223,8 +223,7 @@ Art. 17
 – abattages d’extrême urgence lorsque l’étourdissement n’est pas possible;
 – abattages de volailles et de lapins selon des procédés agréés provoquant une
 mort instantanée des animaux;
-– mise à mort d’animaux pour des raisons de police sanitaire, si des raisons
-particulières l’exigent.
+– mise à mort d’animaux pour des raisons de police sanitaire, si des raisons particulières l’exigent.
 2. Toute Partie Contractante qui fera usage des dérogations prévues au paragraphe 1
 du présent article devra toutefois veiller à ce que lors de tels abattages ou mises à
 mort, toute douleur ou souffrance évitable soit épargnée aux animaux.
@@ -268,7 +267,7 @@ Art. 22
 territoires auxquels s’appliquera la présente Convention.
 2. Tout Etat peut, au moment du dépôt de son instrument de ratification,
 d’acceptation, d’approbation ou d’adhésion, ou à tout autre moment par la suite,
-étendre l’application de la présente Convention, par déclaration adressée au Secrétaire Général du Conseil de l'Europe, à tout autre territoire désigné dans la déclaration et dont il assure les relations internationales ou pour lequel il est habilité à stipuler.
+étendre l’application de la présente Convention, par déclaration adressée au Secrétaire Général du Conseil de l’Europe, à tout autre territoire désigné dans la déclaration et dont il assure les relations internationales ou pour lequel il est habilité à stipuler.
 
 7
 
@@ -330,16 +329,20 @@ certifiée conforme à chacune des Parties signataires et adhérentes.
 
 Protection des animaux d’abattage
 
-Champ d’application de la convention le 4 août 2004
+Champ d'application le 23 mars 20072
 Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
 Allemagne
 Bosnie et Herzégovine
+Bulgarie
+Chypre
 Croatie
-Danemark*
+Danemarka
 Finlande
 Grèce
 Irlande
@@ -347,17 +350,22 @@ Italie
 Lituanie
 Luxembourg
 Macédoine
+Monténégro
 Norvège
-Pays-Bas*
+Pays-Bas
+Antilles néerlandaises
+Aruba
 Portugal
 République tchèque
-Serbie-et-Monténégro
+Serbie
 Slovénie
-Suisse
 Suède
+Suisse
 
 24 février
 29 décembre
+20 juillet
+23 juin
 14 septembre
 23 février
 2 décembre
@@ -367,21 +375,24 @@ Suède
 2 mars
 24 juillet
 30 mars
+6 juin
 12 mai
+27 juin
+27 juin
 27 juin
 3 novembre
 20 mars
 28 février
 20 octobre
-3 novembre
 26 février
-
-*
+3 novembre
 
 Entrée en vigueur
 
 1984
 1994 A
+2004
+2005
 1994 A
 1981
 1991
@@ -391,17 +402,22 @@ Entrée en vigueur
 2004
 1980
 1994 A
+2006 S
 1982
+1986
+1986
 1986
 1981
 2003
 2001 A
 1992 A
-1993
 1982
+1993
 
 25 août
 30 juin
+21 janvier
+24 décembre
 15 mars
 11 juin
 3 juin
@@ -411,17 +427,22 @@ Entrée en vigueur
 3 septembre
 11 juin
 1er octobre
+6 juin
 13 novembre
+28 décembre
+28 décembre
 28 décembre
 11 juin
 21 septembre
 29 août
 21 avril
-4 mai
 27 août
+4 mai
 
 1984
 1995
+2005
+2005
 1995
 1982
 1992
@@ -431,23 +452,26 @@ Entrée en vigueur
 2004
 1982
 1994
+2006
 1982
+1986
+1986
 1986
 1982
 2003
 2001
 1993
-1994
 1982
+1994
 
-Déclarations, voir ci-après.
+a
 
-Déclarations
-Danemark
 La convention n’est pas applicable au Groenland ni aux Iles Féroé.
-Pays-Bas
-La convention est applicable au Royaume en Europe, aux Antilles néerlandaises et à
-Aruba.
+
+2
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 9
 
