@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "951.100"
 title: "Legge sull’avvocatura"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/102338/it"
+version: "2007-03-23"
+source: "https://www.lexfind.ch/tolv/102340/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19843"
 format: "pdf"
 ---
@@ -125,11 +125,12 @@ a) è in possesso di un diploma di licenza, laurea o dottorato rilasciati da un�
 un diploma equivalente conferito da un’università di uno Stato cui la Svizzera è vincolata da un accordo
 sul riconoscimento reciproco dei diplomi oppure di un diploma estero equivalente alla licenza ottenuto
 dopo studi di giurisprudenza in lingua italiana;
-b)
-ha compiuto un periodo biennale di praticantato presso uno studio legale nel Cantone oppure ha
-prestato cumulativamente un’attività per almeno un anno presso uno studio legale nel Cantone e per il
-resto presso un’autorità giudiziaria o presso un’amministrazione pubblica nel Cantone, nel settore del
-contenzioso, sotto competente guida professionale;
+b) ha compiuto un periodo biennale di praticantato, di cui almeno uno in uno studio legale nel Cantone;
+egli può compiere la parte rimanente presso un’autorità giudiziaria cantonale, federale o di un altro
+Cantone o presso un’amministrazione pubblica del Cantone o della Confederazione, nel settore del
+contenzioso, sotto competente guida professionale o in uno studio legale in Svizzera; nel computo
+della pratica non sono considerati i periodi di pratica già considerati per l’ammissione all’esame di
+capacità in un altro Cantone;2)
 c) ha l’esercizio dei diritti civili;
 d) gode di ottima reputazione e garantisce un’attività irreprensibile;
 e) non è gravato da attestati di carenza di beni.
@@ -155,8 +156,8 @@ Denominazione professionale
 Art. 10
 Nell’esercizio della professione l’avvocato deve menzionare la sua iscrizione nel registro degli
 avvocati del Cantone Ticino.
-Capitolo III
 
+Capitolo III
 Doveri dell’avvocato
 In generale
 1
@@ -179,7 +180,7 @@ d’ufficio e accettare i mandati di gratuito patrocinio nel Cantone.
 2
 Il regolamento stabilisce le condizioni dell’affidamento di difese e patrocini d’ufficio a praticanti.
 3
-La rimunerazione è stabilita dalla Legge sul patrocinio d’ufficio e sull’assistenza giudiziaria. 2)
+La rimunerazione è stabilita dalla Legge sul patrocinio d’ufficio e sull’assistenza giudiziaria. 3)
 Valori e atti
 1
 Art. 14
@@ -228,12 +229,12 @@ L’Ordine degli avvocati promuove la dignità della professione e l’esercizio
 parte dei suoi membri, tutela gli interessi della corporazione e dei suoi membri, veglia all’osservanza della
 collegialità fra gli avvocati e presta concorso all’autorità circa i problemi della legislazione.
 2
+
+2
+
 L’Ordine degli avvocati esercita il potere disciplinare non espressamente assegnato dalla presente legge
 ad altra autorità.
 3
-
-3
-
 L’Ordine degli avvocati veriﬁca in prima istanza la conformità delle rimunerazioni richieste da parte dei suoi
 membri.
 Organi: in generale
@@ -308,12 +309,10 @@ E. Diritto suppletorio
 Art. 28
 Per tutto quanto non previsto dalla presente legge, l’Ordine degli avvocati si organizza
 liberamente e attribuisce liberamente le competenze nel proprio interno.
+
 II. Tribunale di appello
 Competenze
 1
-
-1
-
 Art. 29
 Il Tribunale di appello emana il regolamento di cui all’art. 50 e rilascia i certificati di capacità.
 2
@@ -386,13 +385,15 @@ Art. 35
 L’avvocato oggetto del procedimento deve essere sentito sugli addebiti che gli vengono mossi e
 deve essergli offerta la possibilità di prendere conoscenza degli atti.
 Prove e verbali
-1
 Art. 36
+
+1
+
 La Commissione di disciplina su richiesta o d’uﬃcio può ordinare la produzione d’incarti o di
+
 documenti e sentire testimoni.
 2
 Di tutti gli atti di procedura deve essere tenuto verbale.
-
 Decisione
 1
 Art. 37
@@ -472,10 +473,10 @@ La Camera per l’avvocatura e il notariato avoca a sé le competenze della Comm
 disciplina in caso di inazione di quest’ultima.
 2
 L’inazione è presunta se la Commissione di disciplina non procede ad atti istruttori entro sei mesi dalla
+
 denuncia.
 3
 Se la Camera per l’avvocatura e il notariato avoca a sé la competenza della Commissione di disciplina,
-
 quest’ultima è tenuta a trasmetterle immediatamente l’incarto.
 Capitolo VI
 Procedimento di verifica delle note professionali
@@ -505,7 +506,7 @@ Violazione del monopolio dell’avvocato
 1
 Art. 46
 Chi senza adempiere i requisiti della LLCA esercita la professione di avvocato nel Cantone
-Ticino è punito con la multa sino a fr. 20'000.--; in caso di recidiva la pena è la multa ﬁno a franchi 100'000.-.3)
+Ticino è punito con la multa sino a fr. 20'000.--; in caso di recidiva la pena è la multa ﬁno a franchi 100'000.-.4)
 2
 Allegati scritti che recano la ﬁrma di un rappresentante non autorizzato a svolgere la professione di
 avvocato secondo i dettami della LLCA o di un praticante non iscritto all’elenco dei praticanti sono stralciati
@@ -543,9 +544,9 @@ Art. 50
 Il Tribunale di appello emana il regolamento di applicazione della presente legge, che
 comprenderà segnatamente le disposizioni concernenti gli esami e l’autorità esaminatrice (art. 9 cpv. 4), le
 condizioni dell’aﬃdamento di difese e patrocini d’uﬃcio ai praticanti (art. 13 cpv. 2), ulteriori norme
+
 procedurali relative ai procedimenti disciplinari (art. 33 e seg.), di veriﬁca delle note professionali (art. 44 e
 seg.) e di iscrizione e radiazione dal registro cantonale e dall’albo degli avvocati e dall’elenco dei praticanti
-
 (art. 3 e seg.), le prestazioni minime dell’assicurazione per la responsabilità civile (art. 3 cpv. 1 lett. c), come
 pure la tariffa per gli atti e le prestazioni previste dalla presente legge (art. 48).
 Capitolo IX
@@ -570,7 +571,7 @@ Entrata in vigore
 Art. 52
 Trascorsi i termini per l’esercizio del diritto di referendum la presente legge, unitamente al suo
 allegato, è pubblicata nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed entra immediatamente in
-vigore.4)
+vigore.5)
 Pubblicata nel BU 2002, 365.
 Note:
 1)
@@ -578,13 +579,20 @@ Note:
 Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 18.
 
 2)
+Lett. modificata dalla L 30.1.2007; in vigore dal 23.3.2007 - BU 2007, 111.
+La Camera per l’avvocatura e il notariato ammette alla pratica legale o all’alunnato giudiziario o
+amministrativo chi, nell’anno precedente l’entrata in vigore della presente modiﬁca di legge, ha svolto un
+periodo di pratica computabile ai sensi del nuovo testo dell’articolo 8 lettera b) della legge sull’avvocatura
+del 16 settembre 2002. L’istanza deve essere presentata entro tre mesi dall’entrata in vigore della modiﬁca
+di legge.
+3)
 
 Cpv. modificato dalla L 3.11.2003; in vigore dal 30.12.2003 - BU 2003, 440.
 
-3)
+4)
 
 Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 18.
 
-4)
+5)
 
 Entrata in vigore: 8 novembre 2002 - BU 2002, 315.
