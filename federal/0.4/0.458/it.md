@@ -4,8 +4,8 @@ sr: "0.458"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/982_982_982"
 title: "Convenzione europea del 10 maggio 1979 sulla protezione degli animali da macello"
 lang: "it"
-version: "2004-08-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/982_982_982/20040804/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-982_982_982-20040804-it-pdf-a.pdf"
+version: "2007-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/982_982_982/20070323/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-982_982_982-20070323-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 17 giugno 19932
 Istrumento di ratificazione depositato dalla Svizzera il 3 novembre 1993
 Entrata in vigore per la Svizzera il 4 maggio 1994
 
-(Stato 14 dicembre 2004)
+(Stato 23 marzo 2007)
 
 Gli Stati Membri del Consiglio d’Europa, firmatari della presente Convenzione,
 tenuto conto dell’opportunità di assicurare la protezione degli animali destinati
@@ -368,15 +368,20 @@ conforme a ciascuna delle Parti firmatarie e aderenti.
 
 Protezione degli animali da macello – Conv. europea
 
-Campo d’applicazione della Convenzione il 4 agosto 2004
+Campo d'applicazione il 23 marzo 20073
 Stati partecipanti
 
-Ratificazione
+Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
 Bosnia e Erzegovina
+Bulgaria
+Ceca, Repubblica
+Cipro
 Croazia
-Danimarca*
+Danimarcaa
 Finlandia
 Germania
 Grecia
@@ -385,16 +390,21 @@ Italia
 Lituania
 Lussemburgo
 Macedonia
+Montenegro
 Norvegia
-Paesi Bassi*
+Paesi Bassi
+Antille olandesi
+Aruba
 Portogallo
-Repubblica Ceca
-Serbia e Montenegro
+Serbia
 Slovenia
 Svezia
 Svizzera
 
 29 dicembre
+20 luglio
+20 marzo
+23 giugno
 14 settembre
 23 febbraio
 2 dicembre
@@ -405,18 +415,27 @@ Svizzera
 2 marzo
 24 luglio
 30 marzo
+6 giugno
 12 maggio
 27 giugno
+27 giugno
+27 giugno
 3 novembre
-20 marzo
 28 febbraio
 20 ottobre
 26 febbraio
 3 novembre
 
+a
+
+3
+
 Entrata in vigore
 
 1994 A
+2004
+2003
+2005
 1994 A
 1981
 1991
@@ -427,16 +446,21 @@ Entrata in vigore
 2004
 1980
 1994 A
+2006 S
 1982
 1986
+1986
+1986
 1981
-2003
 2001 A
 1992 A
 1982
 1993
 
 30 giugno
+21 gennaio
+21 settembre
+24 dicembre
 15 marzo
 11 giugno
 3 giugno
@@ -447,16 +471,21 @@ Entrata in vigore
 3 settembre
 11 giugno
 1° ottobre
+6 giugno
 13 novembre
 28 dicembre
+28 dicembre
+28 dicembre
 11 giugno
-21 settembre
 29 agosto
 21 aprile
 27 agosto
 4 maggio
 
 1995
+2005
+2003
+2005
 1995
 1982
 1992
@@ -467,22 +496,21 @@ Entrata in vigore
 2004
 1982
 1994
+2006
 1982
 1986
+1986
+1986
 1982
-2003
 2001
 1993
 1982
 1994
 
-* Dichiarazioni, vedi qui appresso.
-
-Dichiarazioni
-Danimarca
 La Convenzione non si applica alla Groenlandia e alle Isole Färöer.
-Paesi Bassi
-La Convenzione si applica al Regno in Europa, alle Antille olandesi e ad Aruba.
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 9
 

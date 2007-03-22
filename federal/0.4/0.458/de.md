@@ -4,8 +4,8 @@ sr: "0.458"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/982_982_982"
 title: "Europäisches Übereinkommen vom 10. Mai 1979 über den Schutz von Schlachttieren"
 lang: "de"
-version: "2004-08-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/982_982_982/20040804/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-982_982_982-20040804-de-pdf-a.pdf"
+version: "2007-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/982_982_982/20070323/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-982_982_982-20070323-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 17. Juni 19932
 Schweizerische Ratifikationsurkunde hinterlegt am 3. November 1993
 Inkrafttreten für die Schweiz am 4. Mai 1994
 
-(Stand am 14. Dezember 2004)
+(Stand am 23. März 2007)
 
 Die Mitgliedstaaten des Europarats, die dieses Übereinkommen unterzeichnen –
 von der Erwägung geleitet, dass es wünschenswert ist, den Schutz der Schlachttiere
@@ -282,11 +282,8 @@ einladen, dem Übereinkommen beizutreten.
 Art. 22
 1. Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde einzelne oder mehrere
 Hoheitsgebiete bezeichnen, auf die dieses Übereinkommen Anwendung findet.
-2. Jeder Staat kann bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde oder jederzeit danach durch eine an den
-Generalsekretär des Europarats gerichtete Erklärung dieses Übereinkommen auf
-jedes weitere in der Erklärung bezeichnete Hoheitsgebiet erstrecken, dessen
-internationale Beziehungen er wahrnimmt oder für das er Vereinbarungen treffen
-kann.
+2. Jeder Staat kann bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde oder jederzeit danach durch eine an den Generalsekretär des Europarats gerichtete Erklärung dieses Übereinkommen auf jedes weitere
+in der Erklärung bezeichnete Hoheitsgebiet erstrecken, dessen internationale Beziehungen er wahrnimmt oder für das er Vereinbarungen treffen kann.
 3. Jede nach Absatz 2 abgegebene Erklärung kann in Bezug auf jedes darin genannte Hoheitsgebiet durch eine an den Generalsekretär gerichtete Notifikation zurückgenommen werden. Die Zurücknahme wird sechs Monate nach dem Eingang dieser
 Notifikation beim Generalsekretär wirksam.
 Art. 23
@@ -339,14 +336,19 @@ Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats über
 
 Schutz von Schlachttieren – Europäisches Übereink.
 
-Geltungsbereich des Übereinkommens am 4. August 2004
+Geltungsbereich am 23. März 20073
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Bosnien und Herzegowina
-Dänemark*
+Bulgarien
+Dänemarka
 Deutschland
 Finnland
 Griechenland
@@ -356,106 +358,111 @@ Kroatien
 Litauen
 Luxemburg
 Mazedonien
-Niederlande*
+Montenegro
+Niederlande
+Aruba
+Niederländische Antillen
 Norwegen
 Portugal
 Schweden
 Schweiz
-Serbien und Montenegro
+Serbien
 Slowenien
 Tschechische Republik
+Zypern
 
-29. Dezember
-23. Februar
-24. Februar
-2. Dezember
-12. November
-10. Dezember
-7. Februar
-14. September
-2. März
-24. Juli
-30. März
-27. Juni
-12. Mai
-3. November
-26. Februar
-3. November
-28. Februar
-20. Oktober
-20. März
-
-*
-
-In-Kraft-Treten
-
-1994 B
-1981
-1984
-1991
-1984
-1981
-1986
-1994 B
+29. Dezember 1994 B
+20. Juli
 2004
-1980
-1994 B
-1986
-1982
+23. Februar
 1981
+24. Februar
+1984
+2. Dezember 1991
+12. November 1984
+10. Dezember 1981
+7. Februar
+1986
+14. September 1994 B
+2. März
+2004
+24. Juli
+1980
+30. März
+1994 B
+6. Juni
+2006 N
+27. Juni
+1986
+27. Juni
+1986
+27. Juni
+1986
+12. Mai
 1982
-1993
+3. November 1981
+26. Februar
+1982
+3. November 1993
+28. Februar
 2001 B
+20. Oktober
 1992 B
+20. März
 2003
+23. Juni
+2005
 
 30. Juni
+1995
+21. Januar
+2005
 11. Juni
+1982
 25. August
-3. Juni
-13. Mai
-11. Juni
-8. August
-15. März
-3. September
-11. Juni
-1. Oktober
-28. Dezember
-13. November
-11. Juni
-27. August
-4. Mai
-29. August
-21. April
-21. September
-
-1995
-1982
 1984
+3. Juni
 1992
+13. Mai
 1985
+11. Juni
 1982
+8. August
 1986
+15. März
 1995
-2004
+3. September 2004
+11. Juni
 1982
+1. Oktober
 1994
-1986
+6. Juni
+2006
+28. Dezember 1986
+28. Dezember 1986
+28. Dezember 1986
+13. November 1982
+11. Juni
 1982
+27. August
 1982
-1982
+4. Mai
 1994
+29. August
 2001
+21. April
 1993
-2003
+21. September 2003
+24. Dezember 2005
 
-Erklärungen siehe hiernach.
+a
 
-Erklärungen
-Dänemark
+3
+
 Das Übereinkommen gilt weder für Grönland noch für die Färöer-Inseln.
-Niederlande
-Das Übereinkommen gilt für das Königreich in Europa, die Niederländischen Antillen und Aruba.
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 9
 
