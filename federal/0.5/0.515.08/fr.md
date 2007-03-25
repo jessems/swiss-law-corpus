@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/335_335_335"
 title: "Convention du 13 janvier 1993 sur l'interdiction de la mise au point, de la fabrication, du stockage et de l'emploi des armes chimiques et sur leur destruction (Convention sur les armes chimiques, CAC) (avec annexes)"
 short: "CAC"
 lang: "fr"
-version: "2006-01-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/335_335_335/20060105/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-335_335_335-20060105-fr-pdf-a.pdf"
+version: "2007-03-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/335_335_335/20070326/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-335_335_335-20070326-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvée par l’Assemblée fédérale le 7 octobre 19941
 Instrument de ratification déposé par la Suisse le 10 mars 1995
 Entrée en vigueur pour la Suisse le 29 avril 1997
 
-(Etat le 7 mars 2006)
+(Etat le 6 avril 2007)
 
 Préambule
 Les Etats parties à la présente Convention,
@@ -2212,7 +2212,8 @@ connue, et son numéro de fichier du Chemical Abstracts Service, s’il a été 
 
 7
 
-Mise à jour selon la modification entrée en vigueur le 9 mars 2000 (RO 2002 3836).
+Mise à jour selon les modifications entrées en vigueur le 9 mars 2000 (RO 2002 3836) et
+le 31 janv. 2005 (RO 2006 1879).
 
 41
 
@@ -4747,10 +4748,27 @@ critères de toxicité et de corrosivité et, le cas échéant, d’autres facte
 
 72. La conversion de l’installation de fabrication d’armes chimiques est achevée au
 plus tard six ans après l’entrée en vigueur de la Convention.
+72bis. Si un Etat ratifie la présente Convention ou y adhère après la période de six
+ans prévue pour la conversion aux termes du par. 72, le Conseil, à sa deuxième
+session ordinaire suivante, fixe une date limite pour la soumission d’une demande de
+conversion d’une installation de fabrication d’armes chimiques à des fins non interdites par la présente Convention. La Convention, dans la décision de faire droit à une
+demande de cet ordre, conformément au par. 75, fixe un délai le plus court possible
+pour l’achèvement de la conversion. La conversion est achevée dès que possible, et
+en tout état de cause au plus tard six ans après l’entrée en vigueur de la Convention à
+l’égard de l’Etat partie. A l’exception des modifications apportées par le présent
+paragraphe, toutes les dispositions de la section D de la présente partie de l’Annexe
+sur la vérification s’appliquent.
 Décisions du Conseil exécutif et de la Conférence
 73. Au plus tard 90 jours après que le Directeur général a reçu la demande, le Secrétariat technique procède à une inspection initiale de l’installation. Cette inspection a
 pour but de vérifier l’exactitude des renseignements fournis dans la demande,
 d’obtenir des renseignements sur les caractéristiques techniques de l’installation que
+
+90
+
+Convention sur les armes chimiques
+
+0.515.08
+
 l’Etat partie propose de convertir et de déterminer les conditions dans lesquelles son
 utilisation peut être autorisée à des fins non interdites par la présente Convention. Le
 Directeur général présente sans retard au Conseil exécutif, à la Conférence et à tous
@@ -4762,13 +4780,6 @@ exclusivement à de telles fins.
 que celle-ci n’entre en vigueur à l’égard de l’Etat partie et si elle continue à être
 exploitée sans qu’aient été prises les mesures au sujet desquelles une assurance est
 requise conformément au par. 68, le Directeur général en informe immédiatement le
-
-90
-
-Convention sur les armes chimiques
-
-0.515.08
-
 Conseil exécutif, qui peut exiger que soient appliquées les mesures qu’il considère
 appropriées, notamment que l’installation soit fermée, que le matériel spécialisé soit
 enlevé et que les bâtiments ou les structures soient transformés. Le Conseil exécutif
@@ -4799,6 +4810,12 @@ b)
 Les procédures de vérification des mesures à prendre pour chaque élément
 de l’inventaire déclaré.
 
+91
+
+0.515.08
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
+
 78. Les plans de conversion détaillés comportent les éléments suivants pour chaque
 installation de fabrication d’armes chimiques:
 a)
@@ -4821,12 +4838,6 @@ Inventaire détaillé du matériel, des bâtiments, des structures et d’autres
 e)
 
 Dispositions à prendre pour chaque élément de l’inventaire, s’il y a lieu;
-
-91
-
-0.515.08
-
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 f)
 
@@ -4865,6 +4876,13 @@ conversion ne devrait pas retarder l’exécution des autres parties du plan de 
 de la vérification, ou si le plan de vérification approuvé ne peut être mis à exécution,
 la vérification de la conversion est assurée par une surveillance continue au moyen
 d’instruments installés sur place et par la présence physique d’inspecteurs.
+
+92
+
+Convention sur les armes chimiques
+
+0.515.08
+
 84. La conversion et la vérification se déroulent conformément au plan approuvé.
 La vérification n’entrave pas indûment le processus de conversion et s’effectue en
 présence d’inspecteurs venus assister à la conversion.
@@ -4877,12 +4895,6 @@ la présente section par le Conseil exécutif et par la Conférence. Les inspect
 aussi le droit, conformément aux dispositions de la section E de la deuxième partie
 de la présente Annexe, de recevoir des échantillons prélevés dans toute zone de
 l’installation et de les analyser pour vérifier l’absence de produits chimiques du
-92
-
-Convention sur les armes chimiques
-
-0.515.08
-
 tableau 1, de leurs sous-produits stables et de leurs produits de décomposition, ainsi
 que de produits chimiques du tableau 2, et de s’assurer que les activités de
 l’installation remplissent toute autre condition concernant les activités chimiques
@@ -4916,6 +4928,12 @@ b)
 Les types et les quantités de produits chimiques sont strictement limités à ce
 que peuvent justifier de telles fins;
 
+93
+
+0.515.08
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
+
 c)
 
 La quantité globale des produits chimiques utilisés à tout moment à de telles
@@ -4933,13 +4951,6 @@ de son territoire qu’à un autre Etat partie et seulement à des fins de reche
 fins médicales ou pharmaceutiques ou à des fins de protection, conformément au
 par. 2.
 4. Les produits chimiques transférés ne doivent pas être retransférés à un Etat tiers.
-
-93
-
-0.515.08
-
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
-
 5. Les deux Etats parties intéressés avisent le Secrétariat technique d’un tel transfert
 au moins 30 jours avant que celui-ci n’ait lieu.
 5bis. Pour les quantités égales ou inférieures à 5 milligrammes, le saxitoxine, produit
@@ -4971,7 +4982,15 @@ recherche, à des fins médicales ou pharmaceutiques ou à des fins de protectio
 fait dans une installation unique à petite échelle approuvée par lui, les seules exceptions étant celles qui sont énoncées aux par. 10, 11 et 12.
 9. La fabrication dans une installation unique à petite échelle est effectuée dans des
 réacteurs incorporés à une chaîne de production qui n’est pas configurée pour la
-fabrication en continu. Le volume d’un réacteur ne dépasse pas 100 litres et le volume total de tous les réacteurs dont la contenance est supérieure à cinq litres ne
+fabrication en continu. Le volume d’un réacteur ne dépasse pas 100 litres et le vo-
+
+94
+
+Convention sur les armes chimiques
+
+0.515.08
+
+lume total de tous les réacteurs dont la contenance est supérieure à cinq litres ne
 dépasse pas 500 litres.
 Autres installations
 10. La fabrication de produits chimiques du tableau 1 dans des quantités globales ne
@@ -4982,13 +5001,6 @@ approuvée par l’Etat partie.
 à 100 g par an peut être effectuée à des fins de recherche ou à des fins médicales ou
 pharmaceutiques en dehors d’une installation unique à petite échelle dans des quantités globales ne dépassant pas 10 kg par an et par installation. Ces installations
 doivent être approuvées par l’Etat partie.
-
-94
-
-Convention sur les armes chimiques
-
-0.515.08
-
 12. La synthèse de produits chimiques du tableau 1 à des fins de recherche ou à des
 fins médicales ou pharmaceutiques – mais non à des fins de protection – peut être
 effectuée dans des laboratoires, dans des quantités globales inférieures à 100 g par
@@ -5020,24 +5032,24 @@ Abstracts Service, s’il a été attribué;
 ii) Méthodes employées et quantité fabriquée;
 iii) Nom et quantité des précurseurs du tableau 1, 2 ou 3 qui ont été utilisés
 pour la fabrication du produit chimique du tableau 1;
-iv) Quantité consommée dans l’installation et but(s) de la consommation;
-v) Quantité reçue d’autres installations ou livrée à d’autres installations situées sur le territoire de l’Etat partie. La quantité, le destinataire et le
-but de chaque livraison devraient être indiqués;
-vi) Quantité maximale stockée à tout moment au cours de l’année;
-vii) Quantité stockée à la fin de l’année;
-
-c)
-
-Des renseignements sur toutes modifications apportées à l’installation durant
-l’année par rapport aux descriptions techniques détaillées de l’installation
-fournies précédemment, y compris les inventaires du matériel et les schémas
-détaillés.
 
 95
 
 0.515.08
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
+
+iv) Quantité consommée dans l’installation et but(s) de la consommation;
+v) Quantité reçue d’autres installations ou livrée à d’autres installations situées sur le territoire de l’Etat partie. La quantité, le destinataire et le
+but de chaque livraison devraient être indiqués;
+vi) Quantité maximale stockée à tout moment au cours de l’année;
+vii) Quantité stockée à la fin de l’année;
+c)
+
+Des renseignements sur toutes modifications apportées à l’installation durant
+l’année par rapport aux descriptions techniques détaillées de l’installation
+fournies précédemment, y compris les inventaires du matériel et les schémas
+détaillés.
 
 16. Chaque Etat partie qui fabrique des produits chimiques du tableau 1 dans une
 installation unique à petite échelle fait une déclaration annuelle détaillée concernant
@@ -5085,7 +5097,14 @@ L’identification de l’installation;
 b)
 
 Les renseignements suivants pour chaque produit chimique du tableau 1:
-i) Nom chimique, formule développée et numéro de fichier du Chemical
+
+Convention sur les armes chimiques
+
+0.515.08
+
+i)
+
+Nom chimique, formule développée et numéro de fichier du Chemical
 Abstracts Service, s’il a été attribué;
 ii) Quantité fabriquée et, dans le cas d’une fabrication à des fins de protection, méthodes employées;
 iii) Nom et quantité des précurseurs du tableau 1, 2 ou 3 qui ont été utilisés
@@ -5093,11 +5112,6 @@ pour la fabrication du produit chimique du tableau 1;
 iv) Quantité consommée dans l’installation et but de la consommation;
 v) Quantité transférée à d’autres installations situées sur le territoire de
 l’Etat partie. La quantité, le destinataire et le but de chaque transfert devraient être indiqués;
-
-Convention sur les armes chimiques
-
-0.515.08
-
 vi) Quantité maximale stockée à tout moment au cours de l’année;
 vii) Quantité stockée à la fin de l’année;
 c)
@@ -5136,6 +5150,13 @@ place et une surveillance au moyen d’instruments installés sur place.
 23. Le nombre, l’ampleur, la durée, le calendrier et les modalités des inspections
 d’une installation donnée sont fondés sur le risque que constituent pour l’objet et le
 but de la présente Convention les produits chimiques pertinents, sur les caractéristiques de l’installation et sur la nature des activités qui y sont menées. La Conférence
+
+97
+
+0.515.08
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
+
 examinera et approuvera des principes directeurs appropriés, conformément au
 par. 21, al. i), de l’art. VIII.
 24. L’inspection initiale a pour but de vérifier les renseignements fournis sur
@@ -5145,12 +5166,6 @@ l’Etat partie conclut avec l’Organisation un accord d’installation s’ins
 accord type et établissant les procédures d’inspection détaillées concernant l’installation.
 26. Chaque Etat partie qui a l’intention de mettre en place une installation unique à
 petite échelle après l’entrée en vigueur de la Convention à son égard conclut avec
-97
-
-0.515.08
-
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
-
 l’Organisation un accord d’installation s’inspirant d’un accord type et établissant les
 procédures d’inspection détaillées concernant l’installation avant que celle-ci ne soit
 mise en service ou utilisée.
@@ -5189,6 +5204,12 @@ installation.
 après l’entrée en vigueur de la Convention conclut un accord d’installation avec
 l’Organisation avant que l’installation ne soit mise en service ou utilisée.
 
+98
+
+Convention sur les armes chimiques
+
+0.515.08
+
 Septième partie
 Activités non interdites par la Convention menées conformément
 à l’art. VI
@@ -5198,12 +5219,6 @@ A. Déclarations
 Déclarations de données nationales globales
 1. Les déclarations initiales et les déclarations annuelles que présente chaque Etat
 partie conformément aux par. 7 et 8 de l’art. VI contiennent les données nationales
-98
-
-Convention sur les armes chimiques
-
-0.515.08
-
 globales pour l’année civile écoulée sur les quantités fabriquées, traitées, consommées, importées et exportées de chaque produit chimique du tableau 2, ainsi qu’une
 spécification quantitative des importations et des exportations de chacun des pays
 intéressés.
@@ -5257,6 +5272,12 @@ plus tard cinq jours avant qu’elle ne commence.
 5. D’une manière générale, il n’est pas requis de déclarations au titre du par. 3 pour
 les mélanges qui ne contiennent qu’une faible concentration d’un produit du tableau
 2. De telles déclarations ne sont requises, conformément aux principes directeurs,
+99
+
+0.515.08
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
+
 que dans les cas où il est jugé que la facilité de récupération du produit du tableau 2
 à partir du mélange et la masse totale de ce produit constituent un risque pour l’objet
 et le but de la présente Convention. Les principes directeurs susmentionnés seront
@@ -5272,12 +5293,8 @@ gère;
 b)
 
 Emplacement précis du site d’usines, y compris son adresse;
-99
 
-0.515.08
 c)
-
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Nombre d’usines à l’intérieur du site qui sont déclarées conformément à la
 huitième partie de la présente Annexe.
@@ -5329,6 +5346,12 @@ c)
 S’il s’agit de la déclaration annuelle d’activités passées: quantité totale fabriquée, traitée, consommée, importée et exportée par le site d’usines au cours
 de l’année civile écoulée;
 
+100
+
+Convention sur les armes chimiques
+
+0.515.08
+
 d)
 
 S’il s’agit de la déclaration annuelle d’activités prévues: quantité totale qu’il
@@ -5342,15 +5365,9 @@ Fins auxquelles le produit chimique a été ou sera fabriqué, traité ou consom
 i) Traitement et consommation sur place - spécifier les types de produits;
 ii) Vente ou transfert sur le territoire ou à destination de tout autre lieu placé sous la juridiction ou le contrôle de l’Etat partie - préciser s’il s’agit
 d’une autre industrie, d’un négociant ou d’un autre destinataire en indiquant, si possible, les types de produits finals;
-
-100
-
-Convention sur les armes chimiques
-
-0.515.08
-
 iii) Exportation directe - indiquer les Etats visés; ou
 iv) Autres fins - préciser lesquelles.
+
 Déclarations de fabrication passée de produits chimiques du tableau 2
 à des fins d’armes chimiques
 9. Au plus tard 30 jours après l’entrée en vigueur de la Convention à son égard,
@@ -5386,11 +5403,6 @@ Renseignements à transmettre aux Etats parties
 que les renseignements fournis conformément au par. 6, aux al. a), c), d) i) et d) iii)
 du par. 7, à l’al. a) du par. 8 et au par. 10 sont transmis par le Secrétariat technique
 aux Etats parties qui en font la demande.
-B. Vérification
-Dispositions générales
-12. La vérification prévue au par. 4 de l’art. VI est effectuée au moyen d’une inspection sur place des sites d’usines déclarés comprenant une ou plusieurs usines qui
-ont fabriqué, traité ou consommé, au cours de l’une quelconque des trois années
-civiles précédentes, ou qui, selon les prévisions, fabriqueront, traiteront ou consommeront au cours de l’année civile suivante plus de:
 
 101
 
@@ -5398,6 +5410,11 @@ civiles précédentes, ou qui, selon les prévisions, fabriqueront, traiteront o
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
+B. Vérification
+Dispositions générales
+12. La vérification prévue au par. 4 de l’art. VI est effectuée au moyen d’une inspection sur place des sites d’usines déclarés comprenant une ou plusieurs usines qui
+ont fabriqué, traité ou consommé, au cours de l’une quelconque des trois années
+civiles précédentes, ou qui, selon les prévisions, fabriqueront, traiteront ou consommeront au cours de l’année civile suivante plus de:
 a)
 
 10 kg d’un produit chimique suivi du signe «*» dans la partie A du tableau 2;
@@ -5443,18 +5460,18 @@ après l’entrée en vigueur de la présente Convention. Les sites d’usines d
 cette période font l’objet d’une inspection initiale au plus tard un an après que les
 activités de fabrication, de traitement ou de consommation ont été déclarées pour la
 première fois. Le Secrétariat technique choisit les sites d’usines qui sont soumis à
-une inspection initiale de telle manière qu’il ne soit pas possible de prévoir exactement quand l’inspection aura lieu.
-17. Au cours de l’inspection initiale, il est établi un projet d’accord d’installation
-applicable au site d’usines, à moins que l’Etat partie inspecté et le Secrétariat technique ne conviennent que cela n’est pas nécessaire.
-18. En ce qui concerne la fréquence et l’ampleur des inspections ultérieures, les
-inspecteurs évaluent au cours de l’inspection initiale le risque que constituent pour
-l’objet et le but de la Convention les produits chimiques considérés, les caractéristi102
+102
 
 Convention sur les armes chimiques
 
 0.515.08
 
-ques du site d’usines et la nature des activités qui y sont menées, en tenant compte
+une inspection initiale de telle manière qu’il ne soit pas possible de prévoir exactement quand l’inspection aura lieu.
+17. Au cours de l’inspection initiale, il est établi un projet d’accord d’installation
+applicable au site d’usines, à moins que l’Etat partie inspecté et le Secrétariat technique ne conviennent que cela n’est pas nécessaire.
+18. En ce qui concerne la fréquence et l’ampleur des inspections ultérieures, les
+inspecteurs évaluent au cours de l’inspection initiale le risque que constituent pour
+l’objet et le but de la Convention les produits chimiques considérés, les caractéristiques du site d’usines et la nature des activités qui y sont menées, en tenant compte
 notamment des critères suivants:
 a)
 
@@ -5498,6 +5515,12 @@ confidentialité, ainsi qu’aux par. 24 à 30 ci-après.
 24. Pour le site d’usines déclaré, un accord d’installation est conclu entre l’Etat
 partie inspecté et l’Organisation au plus tard 90 jours après l’achèvement de
 l’inspection initiale, à moins que l’Etat partie inspecté et le Secrétariat technique ne
+103
+
+0.515.08
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
+
 conviennent que cela n’est pas nécessaire. Il s’inspire d’un accord type et régit la
 conduite des inspections sur le site d’usines déclaré. L’accord spécifie la fréquence
 et l’ampleur des inspections et énonce des procédures d’inspection détaillées, conformément aux dispositions des par. 25 à 29.
@@ -5505,13 +5528,6 @@ et l’ampleur des inspections et énonce des procédures d’inspection détail
 tableau 2 que l’Etat partie a déclarée(s) à l’intérieur du site d’usines déclaré. Si
 l’équipe d’inspection demande qu’il lui soit donné accès à d’autres parties du site
 d’usines, l’accès à ces parties lui est accordé conformément à l’obligation de fournir
-
-103
-
-0.515.08
-
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
-
 des éclaircissements qui est faite au par. 51 de la deuxième partie de la présente
 Annexe, et en application de l’accord d’installation, ou, faute d’un tel accord,
 conformément aux dispositions relatives à l’accès réglementé énoncées à la section
@@ -5564,18 +5580,19 @@ l’Etat partie inspecté peuvent convenir de la prolonger.
 Notification des inspections
 30. Le Secrétariat technique notifie l’inspection à l’Etat partie au moins 48 heures
 avant l’arrivée de l’équipe d’inspection sur le site d’usines à inspecter.
-C. Transferts à des Etats qui ne sont pas parties à la présente Convention
-31. Les produits chimiques du tableau 2 ne sont transférés qu’à des Etats parties ou
-reçus que de tels Etats. Cette obligation prend effet trois ans après l’entrée en vigueur de la présente Convention.
-32. Pendant cette période transitoire de trois ans, chaque Etat partie exige un certificat d’utilisation finale, comme précisé ci-après, pour transférer des produits chimiques du tableau 2 à des Etats qui ne sont pas parties à la présente Convention.
-S’agissant de tels transferts, chaque Etat partie prend les mesures nécessaires pour
-s’assurer que les produits chimiques transférés ne seront utilisés qu’à des fins non
+
 104
 
 Convention sur les armes chimiques
 
 0.515.08
 
+C. Transferts à des Etats qui ne sont pas parties à la présente Convention
+31. Les produits chimiques du tableau 2 ne sont transférés qu’à des Etats parties ou
+reçus que de tels Etats. Cette obligation prend effet trois ans après l’entrée en vigueur de la présente Convention.
+32. Pendant cette période transitoire de trois ans, chaque Etat partie exige un certificat d’utilisation finale, comme précisé ci-après, pour transférer des produits chimiques du tableau 2 à des Etats qui ne sont pas parties à la présente Convention.
+S’agissant de tels transferts, chaque Etat partie prend les mesures nécessaires pour
+s’assurer que les produits chimiques transférés ne seront utilisés qu’à des fins non
 interdites par la Convention. L’Etat partie demande notamment à l’Etat destinataire
 de lui fournir un certificat indiquant, pour ce qui est des produits chimiques transférés:
 a)
@@ -5623,6 +5640,13 @@ A compter de l’année civile suivante, des déclarations annuelles, au plus ta
 Déclarations de sites d’usines qui fabriquent des produits chimiques du tableau 3
 3. Des déclarations initiales et des déclarations annuelles sont requises pour tous les
 sites d’usines comprenant une ou plusieurs usines qui ont fabriqué plus de 30 tonnes
+
+105
+
+0.515.08
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
+
 d’un produit chimique du tableau 3 au cours de l’année civile écoulée, ou qui, selon
 les prévisions, en fabriqueront plus de 30 tonnes au cours de l’année suivante.
 4. Chaque Etat partie présente:
@@ -5636,12 +5660,7 @@ b)
 A compter de l’année civile suivante, des déclarations annuelles d’activités
 passées, au plus tard 90 jours après la fin de l’année civile écoulée;
 
-105
-
-0.515.08
 c)
-
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Les déclarations annuelles d’activités prévues, au plus tard 60 jours avant le
 début de l’année civile suivante. Toute activité supplémentaire de ce type qui
@@ -5697,19 +5716,19 @@ b)
 
 Quantité approximative de produit chimique fabriquée au cours de l’année
 civile écoulée ou, s’il s’agit de la déclaration d’activités prévues, pour
-l’année civile suivante, indiquée dans les fourchettes suivantes: de 30 à 200
-tonnes, de 200 à 1000 tonnes, de 1000 à 10 000 tonnes, de 10 000 à 100 000
-tonnes et en quantité supérieure à 100 000 tonnes;
-
-c)
-
-Fins auxquelles le produit chimique a été ou sera fabriqué.
 
 106
 
 Convention sur les armes chimiques
 
 0.515.08
+
+l’année civile suivante, indiquée dans les fourchettes suivantes: de 30 à 200
+tonnes, de 200 à 1000 tonnes, de 1000 à 10 000 tonnes, de 10 000 à 100 000
+tonnes et en quantité supérieure à 100 000 tonnes;
+c)
+
+Fins auxquelles le produit chimique a été ou sera fabriqué.
 
 Déclarations de fabrication passée de produits chimiques du tableau 3
 à des fins d’armes chimiques
@@ -5753,8 +5772,6 @@ sur place sur les sites d’usines déclarés qui ont fabriqué globalement, au 
 l’année civile écoulée, ou qui, selon les prévisions, fabriqueront globalement au
 cours de l’année civile suivante, plus de 200 tonnes de produits chimiques du tableau
 3 quels qu’ils soient, au-delà du seuil de déclaration de 30 tonnes.
-13. Le budget-programme de l’Organisation que la Conférence adopte conformément au par. 21, al. a), de l’art. VIII comprend, à titre d’élément distinct, un budgetprogramme pour les activités de vérification effectuées au titre de la présente section, qui tient compte des dispositions du par. 13 de la septième partie de la présente
-Annexe.
 
 107
 
@@ -5762,6 +5779,8 @@ Annexe.
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
+13. Le budget-programme de l’Organisation que la Conférence adopte conformément au par. 21, al. a), de l’art. VIII comprend, à titre d’élément distinct, un budgetprogramme pour les activités de vérification effectuées au titre de la présente section, qui tient compte des dispositions du par. 13 de la septième partie de la présente
+Annexe.
 14. Au titre de la présente section, le Secrétariat technique choisit de manière aléatoire les sites d’usines à inspecter en utilisant des mécanismes appropriés, notamment des programmes informatiques spécialement conçus à cet effet, et se fonde sur
 les facteurs de pondération suivants:
 a)
@@ -5799,16 +5818,15 @@ l’équipe demande, conformément au par. 51 de la deuxième partie de la prés
 Annexe, qu’il lui soit donné accès à d’autres parties du site d’usines afin de lever des
 ambiguïtés, l’étendue de l’accès à ces parties est déterminée d’un commun accord
 entre l’équipe et l’Etat partie inspecté.
-21. L’équipe d’inspection peut avoir accès aux relevés lorsqu’elle convient avec
-l’Etat partie inspecté que cet accès facilitera la réalisation des objectifs de
-l’inspection.
-
 108
 
 Convention sur les armes chimiques
 
 0.515.08
 
+21. L’équipe d’inspection peut avoir accès aux relevés lorsqu’elle convient avec
+l’Etat partie inspecté que cet accès facilitera la réalisation des objectifs de
+l’inspection.
 22. Des échantillons peuvent être prélevés et analysés sur place afin de vérifier
 l’absence de produits chimiques inscrits non déclarés. Si des ambiguïtés demeurent,
 les échantillons peuvent être analysés dans un laboratoire désigné hors site sous
@@ -5873,6 +5891,12 @@ c)
 
 Quels en sont le type et la quantité;
 
+109
+
+0.515.08
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
+
 d)
 
 Quelle(s) en est (sont) l’(les) utilisation(s) finale(s);
@@ -5880,12 +5904,6 @@ Quelle(s) en est (sont) l’(les) utilisation(s) finale(s);
 e)
 
 Quels sont le nom et l’adresse de l’(des) utilisateur(s) final(s).
-
-109
-
-0.515.08
-
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 27. Cinq ans après l’entrée en vigueur de la présente Convention, la Conférence
 examine la question de savoir s’il faut adopter d’autres mesures touchant les transferts de produits chimiques du tableau 3 aux Etats qui ne sont pas parties à la Convention.
@@ -5939,14 +5957,14 @@ d)
 
 Nombre approximatif d’usines sur le site qui fabriquent des produits chimiques tels que spécifiés au par. 1.
 
-5. En ce qui concerne les sites d’usines énumérés conformément à l’al. a) du par. 1,
-la liste contient aussi des renseignements sur la quantité globale approximative de
 110
 
 Convention sur les armes chimiques
 
 0.515.08
 
+5. En ce qui concerne les sites d’usines énumérés conformément à l’al. a) du par. 1,
+la liste contient aussi des renseignements sur la quantité globale approximative de
 produits chimiques organiques définis non inscrits qui ont été fabriqués au cours de
 l’année civile écoulée. Cette quantité est indiquée dans les fourchettes suivantes:
 moins de 1000 tonnes, de 1000 à 10 000 tonnes, et plus de 10 000 tonnes.
@@ -5986,18 +6004,19 @@ a)
 
 Répartition géographique équitable des inspections;
 
+111
+
+0.515.08
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
+
 b)
 
 Renseignements dont le Secrétariat technique dispose sur les sites d’usines
 figurant sur la liste, notamment sur les caractéristiques du site et sur la nature
 des activités qui y sont menées;
 
-111
-
-0.515.08
 c)
-
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Propositions faites par les Etats parties sur une base à convenir, conformément au par. 25.
 
@@ -6034,15 +6053,14 @@ l’Etat partie inspecté qu’un tel accès facilitera la réalisation des obje
 l’inspection.
 19. Des échantillons peuvent être prélevés et analysés sur place afin de vérifier
 l’absence de produits chimiques inscrits non déclarés. Si des ambiguïtés demeurent,
-les échantillons peuvent être analysés dans un laboratoire désigné hors site, sous
-réserve de l’accord de l’Etat partie inspecté.
-
 112
 
 Convention sur les armes chimiques
 
 0.515.08
 
+les échantillons peuvent être analysés dans un laboratoire désigné hors site, sous
+réserve de l’accord de l’Etat partie inspecté.
 20. L’inspection ne dure pas plus de 24 heures; toutefois, l’équipe d’inspection et
 l’Etat partie inspecté peuvent convenir de la prolonger.
 Notification des inspections
@@ -6995,12 +7013,13 @@ arrêtées par la Conférence à sa première session.
 
 Convention sur les armes chimiques
 
-Champ d’application le 5 janvier 20069
+Champ d’application le 6 avril 20079
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Afghanistan
 Afrique du Sud
 Albanie
 Algérie
@@ -7015,6 +7034,7 @@ Autriche*
 Azerbaïdjan
 Bahreïn
 Bangladesh
+Barbade
 Bélarus
 Belgique*
 Belize
@@ -7036,12 +7056,11 @@ Chili
 Chine*
 Chypre
 Colombie
+Comores
 Congo (Kinshasa)
 Corée (Sud)
-Costa Rica
-Côte d’Ivoire
-Croatie
 
+24 septembre
 13 septembre
 11 mai
 14 août
@@ -7056,6 +7075,7 @@ Croatie
 29 février
 28 avril
 25 avril
+7 mars
 11 juillet
 27 janvier
 1er décembre
@@ -7077,16 +7097,15 @@ Croatie
 25 avril
 28 août
 5 avril
+18 août
 12 octobre
 28 avril
-31 mai
-18 décembre
-23 mai
 
 9
 
 Entrée en vigueur
 
+2003
 1995
 1994
 1995
@@ -7101,6 +7120,7 @@ Entrée en vigueur
 2000
 1997
 1997
+2007 A
 1996
 1997
 2003 A
@@ -7122,12 +7142,11 @@ Entrée en vigueur
 1997
 1998
 2000
+2006
 2005
 1997
-1996
-1995
-1995
 
+24 octobre
 29 avril
 29 avril
 29 avril
@@ -7142,6 +7161,7 @@ Entrée en vigueur
 30 mars
 29 avril
 29 avril
+6 avril
 29 avril
 29 avril
 31 décembre
@@ -7163,12 +7183,11 @@ Entrée en vigueur
 29 avril
 27 septembre
 5 mai
+17 septembre
 11 novembre
 29 avril
-29 avril
-29 avril
-29 avril
 
+2003
 1997
 1997
 1997
@@ -7183,6 +7202,7 @@ Entrée en vigueur
 2000
 1997
 1997
+2007
 1997
 1997
 2003
@@ -7204,14 +7224,12 @@ Entrée en vigueur
 1997
 1998
 2000
+2006
 2005
 1997
-1997
-1997
-1997
 
-Une version du champ d’application mise à jour est publiée sur le site web
-du DFAE (http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 133
 
@@ -7224,8 +7242,12 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Costa Rica
+Côte d’Ivoire
+Croatie
 Cuba*
 Danemark
+Djibouti
 Dominique
 El Salvador
 Emirats arabes unis
@@ -7248,6 +7270,7 @@ Guatemala
 Guinée
 Guinée équatoriale
 Guyana
+Haïti
 Honduras
 Hongrie
 Iles Marshall
@@ -7264,14 +7287,13 @@ Kazakhstan
 Kenya
 Kirghizistan
 Kiribati
-Koweït
-Laos
-Lesotho
-Lettonie
-Libye
 
+31 mai
+18 décembre
+23 mai
 29 avril
 13 juillet
+25 janvier
 12 février
 30 octobre
 28 novembre
@@ -7294,6 +7316,7 @@ Libye
 9 juin
 25 avril
 12 septembre
+22 février
 29 août
 31 octobre
 19 mai
@@ -7310,18 +7333,17 @@ Libye
 25 avril
 29 septembre
 7 septembre
-29 mai
-25 février
-7 décembre
-23 juillet
-6 janvier
 
 134
 
 Entrée en vigueur
 
+1996
+1995
+1995
 1997
 1995
+2006
 2001
 1995
 2000
@@ -7344,6 +7366,7 @@ Entrée en vigueur
 1997
 1997
 1997
+2006
 2005
 1996
 2004
@@ -7360,14 +7383,13 @@ Entrée en vigueur
 1997
 2003
 2000 A
-1997
-1997
-1994
-1996
-2004 A
 
+29 avril
+29 avril
+29 avril
 29 mai
 29 avril
+24 février
 14 mars
 29 avril
 28 décembre
@@ -7390,6 +7412,7 @@ Entrée en vigueur
 9 juillet
 29 avril
 12 octobre
+24 mars
 28 septembre
 29 avril
 18 juin
@@ -7406,14 +7429,13 @@ Entrée en vigueur
 29 avril
 29 octobre
 7 octobre
-28 juin
-29 avril
-29 avril
-29 avril
-5 février
 
 1997
 1997
+1997
+1997
+1997
+2006
 2001
 1997
 2000
@@ -7436,6 +7458,7 @@ Entrée en vigueur
 1997
 1997
 1997
+2006
 2005
 1997
 2004
@@ -7452,11 +7475,6 @@ Entrée en vigueur
 1997
 2003
 2000
-1997
-1997
-1997
-1997
-2004
 
 0.515.08
 
@@ -7467,6 +7485,12 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Koweït
+Laos
+Lesotho
+Lettonie
+Libéria
+Libye
 Liechtenstein
 Lituanie
 Luxembourg*
@@ -7485,6 +7509,7 @@ Micronésie
 Moldova
 Monaco
 Mongolie
+Monténégro
 Mozambique
 Namibie
 Nauru
@@ -7504,15 +7529,13 @@ Palaos
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
-Pays-Bas
-Antilles néerlandaises
-Aruba
-Pérou
-Philippines
-Pologne
-Portugal*
-Qatar
 
+29 mai
+25 février
+7 décembre
+23 juillet
+23 février
+6 janvier
 24 novembre
 15 avril
 15 avril
@@ -7531,6 +7554,7 @@ Qatar
 8 juillet
 1er juin
 17 janvier
+23 octobre
 15 août
 24 novembre
 12 novembre
@@ -7550,17 +7574,15 @@ Qatar
 7 octobre
 17 avril
 1er décembre
-30 juin
-28 avril
-28 avril
-20 juillet
-11 décembre
-23 août
-10 septembre
-3 septembre
 
 Entrée en vigueur
 
+1997
+1997
+1994
+1996
+2006
+2004 A
 1999
 1998
 1997
@@ -7579,6 +7601,7 @@ Entrée en vigueur
 1996
 1995
 1995
+2006 S
 2000 A
 1995
 2001
@@ -7598,15 +7621,13 @@ Entrée en vigueur
 1998
 1996
 1994
-1995
-1997
-1997
-1995
-1996
-1995
-1996
-1997
 
+28 juin
+29 avril
+29 avril
+29 avril
+25 mars
+5 février
 24 décembre
 15 mai
 29 avril
@@ -7625,6 +7646,7 @@ Entrée en vigueur
 29 avril
 29 avril
 29 avril
+3 juin
 14 septembre
 29 avril
 12 décembre
@@ -7644,15 +7666,13 @@ Entrée en vigueur
 6 novembre
 29 avril
 29 avril
-29 avril
-29 avril
-29 avril
-29 avril
-29 avril
-29 avril
-29 avril
-3 octobre
 
+1997
+1997
+1997
+1997
+2006
+2004
 1999
 1998
 1997
@@ -7671,6 +7691,7 @@ Entrée en vigueur
 1997
 1997
 1997
+2006
 2000
 1997
 2001
@@ -7690,14 +7711,7 @@ Entrée en vigueur
 1998
 1997
 1997
-1997
-1997
-1997
-1997
-1997
-1997
-1997
-1997
+
 135
 
 0.515.08
@@ -7709,6 +7723,15 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Pays-Basa
+Antilles néerlandaises
+Aruba
+Pérou
+Philippines
+Pologne
+Portugal*
+Qatar
+République centrafricaine
 République tchèque
 Roumanie
 Royaume-Uni
@@ -7720,6 +7743,7 @@ Sandwich du Sud
 Guernesey
 Iles Cayman
 Iles Falkland
+Iles de Man
 Iles Pitcairn (Ducie, Oeno,
 Henderson et Pitcairn)
 Iles Turques et Caïques
@@ -7743,17 +7767,16 @@ Saint-Vincent-etles Grenadines
 Salomon, Iles
 Samoa
 Sao Tomé-et-Principe
-Sénégal
-Serbie et Monténégro
-Seychelles
-Sierra Leone
-Singapour
-Slovaquie
-Slovénie
-Soudan*
-Sri Lanka
-Suède
 
+30 juin
+28 avril
+28 avril
+20 juillet
+11 décembre
+23 août
+10 septembre
+3 septembre
+20 septembre
 6 mars
 15 février
 13 mai
@@ -7761,6 +7784,15 @@ Suède
 26 octobre
 26 octobre
 
+1995
+1997
+1997
+1995
+1996
+1995
+1996
+1997
+2006
 1996
 1995
 1996
@@ -7771,10 +7803,28 @@ Suède
 29 avril
 29 avril
 29 avril
+29 avril
+29 avril
+29 avril
+29 avril
+3 octobre
+20 octobre
+29 avril
+29 avril
+29 avril
 26 octobre
 26 octobre
 26 octobre
 
+1997
+1997
+1997
+1997
+1997
+1997
+1997
+1997
+2006
 1997
 1997
 1997
@@ -7786,17 +7836,21 @@ Suède
 26 octobre
 26 octobre
 26 octobre
-
-2005
-2005
-2005
-2005
-
-26 octobre
-26 octobre
-26 octobre
 26 octobre
 
+2005
+2005
+2005
+2005
+2005
+
+26 octobre
+26 octobre
+26 octobre
+26 octobre
+26 octobre
+
+2005
 2005
 2005
 2005
@@ -7878,61 +7932,21 @@ Suède
 23 septembre
 27 septembre
 9 septembre
-20 juillet
-20 avril
-7 avril
-30 septembre
-21 mai
-27 octobre
-11 juin
-24 mai
-19 août
-17 juin
 
 2002
 2004
 2002
 2003
-1998
-2000 A
-1993
-2004
-1997
-1995
-1997
-1999 A
-1994
-1993
 
 18 octobre
 23 octobre
 27 octobre
 9 octobre
-19 août
-20 mai
-29 avril
-30 octobre
-20 juin
-29 avril
-11 juillet
-23 juin
-29 avril
-29 avril
 
 2002
 2004
 2002
 2003
-1998
-2000
-1997
-2004
-1997
-1997
-1997
-1999
-1997
-1997
 
 136
 
@@ -7947,6 +7961,16 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Sénégal
+Serbie
+Seychelles
+Sierra Leone
+Singapour
+Slovaquie
+Slovénie
+Soudan*
+Sri Lanka
+Suède
 Suisse
 Suriname
 Swaziland
@@ -7966,10 +7990,21 @@ Ukraine
 Uruguay
 Vanuatu
 Venezuela
+Vietnam
 Yémen
 Zambie
 Zimbabwe
 
+20 juillet
+20 avril
+7 avril
+30 septembre
+21 mai
+27 octobre
+11 juin
+24 mai
+19 août
+17 juin
 10 mars
 28 avril
 20 novembre
@@ -7989,14 +8024,27 @@ Zimbabwe
 6 octobre
 16 septembre
 3 décembre
+30 septembre
 2 octobre
 9 février
 25 avril
 
 *
 
+a
+
 Entrée en vigueur
 
+1998
+2000 A
+1993
+2004
+1997
+1995
+1997
+1999 A
+1994
+1993
 1995
 1997
 1996
@@ -8016,10 +8064,21 @@ Entrée en vigueur
 1994
 2005 A
 1997
+1998
 2000
 2001
 1997
 
+19 août
+20 mai
+29 avril
+30 octobre
+20 juin
+29 avril
+11 juillet
+23 juin
+29 avril
+29 avril
 29 avril
 29 avril
 29 avril
@@ -8039,10 +8098,21 @@ Entrée en vigueur
 29 avril
 16 octobre
 2 janvier
+30 octobre
 1er novembre
 11 mars
 29 avril
 
+1998
+2000
+1997
+2004
+1997
+1997
+1997
+1999
+1997
+1997
 1997
 1997
 1997
@@ -8062,6 +8132,7 @@ Entrée en vigueur
 1997
 2005
 1998
+1998
 2000
 2001
 1997
@@ -8071,6 +8142,7 @@ Les réserves et déclarations ne sont pas publiées au RO. Les textes en franç
 anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
+Pour le Royaume en Europe.
 
 137
 
