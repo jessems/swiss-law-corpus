@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Accordo del 20 marzo 1958 concernente l'adozione di regolamenti tecnici armonizzati delle Nazioni Unite per i veicoli a ruote, gli equipaggiamenti e i pezzi che possono essere installati o usati in veicoli a ruote, nonché le condizioni per il riconoscimento reciproco di omologazioni concesse sulla base di tali regolamenti delle Nazioni Unite (con R e All.)"
 lang: "it"
-version: "2004-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20040706/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20040706-it-pdf-a.pdf"
+version: "2007-03-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20070326/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20070326-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -27,7 +27,7 @@ Entrato in vigore per la Svizzera il 28 agosto 1973
 Emendamenti adottati il 18 agosto 1994
 Entrata in vigore il 16 ottobre 1995
 
-(Stato 8 marzo 2005)
+(Stato 26 marzo 2007)
 
 Preambolo
 Le Parti contraenti,
@@ -44,10 +44,8 @@ desiderose di facilitare l’uso nel loro Paese di veicoli, equipaggiamenti e pe
 similmente omologati conformemente a dette prescrizioni dalle autorità competenti
 di un’altra Parte contraente, hanno convenuto quanto segue:
 Art. 1
-1. Le Parti contraenti stabiliscono, mediante un Comitato d’amministrazione
-composto da tutte le Parti contraenti conformemente al regolamento interno riprodotto nell’appendice 1, e sulla base delle disposizioni dei paragrafi e degli articoli
-seguenti, regolamenti concernenti i veicoli a ruote, gli equipaggiamenti e i pezzi che
-RU 1996 2158
+1. Le Parti contraenti stabiliscono, mediante un Comitato d’amministrazione composto da tutte le Parti contraenti conformemente al regolamento interno riprodotto
+nell’appendice 1, e sulla base delle disposizioni dei paragrafi e degli articoli seguenti, regolamenti concernenti i veicoli a ruote, gli equipaggiamenti e i pezzi che possoRU 1996 2158
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
@@ -66,12 +64,12 @@ RU 1973 1468; FF 1972 II 205
 
 Circolazione stradale
 
-possono essere installati o usati in veicoli a ruote. All’occorrenza, le prescrizioni
-tecniche comportano varianti e, nella misura del possibile, sono imperniate sulle
-prestazioni e prevedono metodi di prova. Condizioni concernenti la concessione di
-omologazioni di tipo e il loro riconoscimento reciproco sono previsti ad uso delle
-Parti contraenti che hanno deciso di applicare regolamenti mediante il sistema di
-omologazione di tipo.
+no essere installati o usati in veicoli a ruote. All’occorrenza, le prescrizioni tecniche
+comportano varianti e, nella misura del possibile, sono imperniate sulle prestazioni e
+prevedono metodi di prova. Condizioni concernenti la concessione di omologazioni
+di tipo e il loro riconoscimento reciproco sono previsti ad uso delle Parti contraenti
+che hanno deciso di applicare regolamenti mediante il sistema di omologazione di
+tipo.
 Ai sensi del presente Accordo,
 La dicitura «veicoli a ruote, equipaggiamenti e pezzi» comprende ogni veicolo a
 ruote, equipaggiamento e pezzo le cui caratteristiche siano in relazione con la sicurezza del traffico, la protezione dell’ambiente e il risparmio energetico;
@@ -137,8 +135,7 @@ Se una Parte contraente cessa di rilasciare omologazioni a titolo di un regolame
 ha i seguenti obblighi:
 mantenere adeguate condizioni per il controllo della fabbricazione di prodotti per i
 quali ha accordato omologazioni di tipo fino a quel momento;
-prendere i necessari provvedimenti enunciati nell’articolo 4 quando una Parte
-contraente che continua ad applicare il regolamento la avvisa di una non conformità;
+prendere i necessari provvedimenti enunciati nell’articolo 4 quando una Parte contraente che continua ad applicare il regolamento la avvisa di una non conformità;
 continuare a notificare alle autorità competenti delle altre Parti contraenti la revoca
 di omologazioni come indicato nell’articolo 5;
 continuare ad accordare estensioni per quel che riguarda le omologazioni già esistenti.
@@ -171,8 +168,7 @@ proceduto all’omologazione dei tipi di veicoli a ruote, di equipaggiamenti o d
 in questione, sono considerati conformi alla legislazione di tutte le Parti contraenti
 che applicano detto regolamento.
 Art. 4
-Se le autorità competenti di una Parte contraente che applica un regolamento
-mediante il sistema di omologazione di tipo constatano che alcuni veicoli a ruote,
+Se le autorità competenti di una Parte contraente che applica un regolamento mediante il sistema di omologazione di tipo constatano che alcuni veicoli a ruote,
 equipaggiamenti o pezzi portanti le marche di omologazione rilasciate in virtù di
 questo regolamento da una delle Parti contraenti non sono conformi al tipo omologato, esse ne informano le autorità competenti della Parte contraente che ha rilasciato
 l’omologazione. Questa Parte contraente prende allora i provvedimenti necessari per
@@ -270,7 +266,8 @@ riconoscimento reciproco di omologazioni – Acc.
 0.741.411
 
 Art. 11
-1. Ogni Parte contraente, al momento dell’adesione al presente Accordo, può dichiarare ch’essa non si considera vincolata dall’articolo 10 di detto documento. Le
+1. Ogni Parte contraente, al momento dell’adesione al presente Accordo, può
+dichiarare ch’essa non si considera vincolata dall’articolo 10 di detto documento. Le
 altre Parti contraenti non saranno vincolate dall’articolo 10 per rispetto alle Parti
 contraenti che avranno formulato una tale riserva.
 2. Ogni Parte contraente che ha formulato una riserva, conformemente al paragrafo 1 del presente articolo può, in ogni tempo, ritirare detta riserva mediante notificazione trasmessa al Segretario generale.
@@ -330,9 +327,9 @@ appendici è regolata dalle disposizioni seguenti:
 1.
 
 Ogni Parte contraente può proporre uno o più emendamenti al presente
-Accordo e alle sue appendici. Il testo di ogni progetto di emendamento
-concernente l’Accordo e le sue appendici sarà trasmesso al Segretario generale, che lo comunica a tutte le Parti contraenti e lo mette a conoscenza degli
-altri Stati entranti in linea di conto ai sensi dell’articolo 6 paragrafo 1.
+Accordo e alle sue appendici. Il testo di ogni progetto di emendamento concernente l’Accordo e le sue appendici sarà trasmesso al Segretario generale,
+che lo comunica a tutte le Parti contraenti e lo mette a conoscenza degli altri
+Stati entranti in linea di conto ai sensi dell’articolo 6 paragrafo 1.
 
 2.
 
@@ -491,6 +488,7 @@ L’autorità di omologazione di una Parte contraente che rilascia un’omologaz
 omologazione, affinché siano effettuati a intervalli prescritti le prove o i controlli connessi necessari per verificare se la produzione resta conforme al
 tipo omologato, ivi comprese, se occorre, le prove prescritte nel regolamento
 distinto.
+
 11
 
 0.741.411
@@ -551,15 +549,17 @@ riconoscimento reciproco di omologazioni – Acc.
 
 Circolazione stradale
 
-Campo d'applicazione dell'accordo il 6 luglio 2004
+Campo d'applicazione il 26 marzo 20075
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
+
+Entrata in vigore
 
 Australia*
 Austria*
@@ -568,8 +568,9 @@ Belarus
 Belgio*
 Bosnia e Erzegovina
 Bulgaria*
-Comunità europea
-(CE/UE/CEE)*
+Ceca, Repubblica*
+Comunità europea (CE/UE/CEE)*
+Corea (Sud)*
 Croazia
 Danimarca*
 Estonia*
@@ -583,38 +584,86 @@ Lettonia*
 Lituania
 Lussemburgo
 Macedonia
+Malaysia*
+Montenegro
 Norvegia
 Nuova Zelanda*
 Paesi Bassi
 Polonia*
-Portogallo
+Portogallo*
 Regno Unito
-Repubblica Ceca
 Romania*
 Russia*
-Serbia e Montenegro
+Serbia
 Slovacchia
 Slovenia
 Spagna*
-Sudafrica*
-Svezia*
-Svizzera
 
 25 febbraio
-12 marzo
-15 aprile
-3 maggio
-7 luglio
-12 gennaio
-22 novembre
-
 2000 A
+12 marzo
 1971 A
+15 aprile
 2002 A
+3 maggio
 1995 A
+7 luglio
 1959 A
+12 gennaio
 1994 S
-1999 A
+22 novembre 1999 A
+2 giugno
+1993 S
+23 gennaio
+1998 A
+1° novembre 2004 A
+17 marzo
+1994 S
+21 ottobre
+1976 A
+2 marzo
+1995 A
+19 luglio
+1976 A
+26 giugno
+1958 F
+29 novembre 1965
+25 settembre 1998 A
+6 ottobre
+1992 A
+25 febbraio
+1963
+19 novembre 1998 A
+28 gennaio
+2002 A
+13 ottobre
+1971 A
+1° aprile
+1998 S
+3 febbraio
+2006 A
+23 ottobre
+2006 S
+3 febbraio
+1975 A
+27 novembre 2001 A
+30 giugno
+1960
+12 gennaio
+1979 A
+29 gennaio
+1980 A
+15 gennaio
+1963 A
+23 dicembre 1976 A
+19 dicembre 1986 A
+12 marzo
+2001 S
+28 maggio
+1993 S
+3 novembre 1992 S
+11 agosto
+1961 A
 
 25 aprile
 11 maggio
@@ -623,78 +672,9 @@ Svizzera
 5 settembre
 6 marzo
 21 gennaio
-
-2000
-1971
-2002
-1995
-1959
-1992
-2000
-
-23 gennaio
-17 marzo
-21 ottobre
-2 marzo
-19 luglio
-26 giugno
-29 novembre
-25 settembre
-6 ottobre
-25 febbraio
-19 novembre
-28 gennaio
-13 ottobre
-1° aprile
-3 febbraio
-27 novembre
-30 giugno
-12 gennaio
-29 gennaio
-15 gennaio
-2 giugno
-23 dicembre
-19 dicembre
-12 marzo
-28 maggio
-3 novembre
-11 agosto
-18 aprile
-21 aprile
-29 giugno
-
-1998 A
-1994 S
-1976 A
-1995 A
-1976 A
-1958 F
-1965
-1998 A
-1992 A
-1963
-1998 A
-2002 A
-1971 A
-1998 S
-1975 A
-2001 A
-1960
-1979 A
-1980 A
-1963 A
-1993 S
-1976 A
-1986 A
-2001 S
-1993 S
-1992 S
-1961 A
-2001 A
-1959 A
-1973 A
-
+1° gennaio
 24 marzo
+31 dicembre
 8 ottobre
 20 dicembre
 1° maggio
@@ -709,23 +689,37 @@ Svizzera
 12 dicembre
 17 novembre
 4 aprile
+3 giugno
+4 aprile
 26 gennaio
 29 agosto
 13 marzo
 29 marzo
 16 marzo
-1° gennaio
 21 febbraio
 17 febbraio
 27 aprile
 1° gennaio
 25 giugno
 10 ottobre
-17 giugno
-20 giugno
-28 agosto
 
+5
+
+14
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
+2000
+1971
+2002
+1995
+1959
+1992
+2000
+1993
 1998
+2004
 1991
 1976
 1995
@@ -739,26 +733,20 @@ Svizzera
 2002
 1971
 1991
+2006
+2006
 1975
 2002
 1960
 1979
 1980
 1963
-1993
 1977
 1987
 1992
 1993
 1991
 1961
-2001
-1959
-1973
-
-14
-
-Entrata in vigore
 
 0.741.411
 
@@ -771,13 +759,21 @@ Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
+Sudafrica*
+Svezia
+Svizzera
+Thailandia*
 Turchia*
 Ucraina*
 Ungheria*
 
+18 aprile
+21 aprile
+29 giugno
+2 marzo
 29 dicembre
 1° maggio
 3 maggio
@@ -786,23 +782,35 @@ Ungheria*
 
 Entrata in vigore
 
+2001 A
+1959 A
+1973 A
+2006 A
 1995 A
 2000 A
 1960
 
+17 giugno
+20 giugno
+28 agosto
+1° maggio
 27 febbraio
 30 giugno
 2 luglio
 
+2001
+1959
+1973
+2006
 1996
 2000
 1960
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
-essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e in
+inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://untreaty.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 15
 
@@ -810,287 +818,117 @@ http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internaz
 
 Circolazione stradale
 
-Regolamento n. 1 allegato all’accordo*
+Regolamenti6
+
+Regolamento n. 1 allegato all’accordo
 Prescrizioni uniformi relative all’omologazione dei fari per veicoli a motore con
-lampadine a incandescenza della categoria R2 a luce anabbagliante asimmetrica
-e/o luce di profondità
+lampadine a incandescenza della categoria R2 a luce anabbagliante
+asimmetrica e/o luce di profondità
 Applicato dalla Svizzera dal 2 febbraio 1996
 
-Campo d’applicazione del regolamento n. 1 il 1° aprile 1996
-Stati partecipanti
+Regolamento n. 3 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei dispositivi catarifrangenti
+per veicoli a motore e i loro rimorchi
+Applicato dalla Svizzera dal 2 febbraio 1996
 
-Data d’applicazione
+Regolamento n. 4 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei dispositivi per illuminare la
+targa posteriore dei veicoli a motore (ad eccezione dei motoveicoli) e i loro
+rimorchi
+Applicato dalla Svizzera dal 2 febbraio 1996
 
-Austria
-Belgio
-Bielorussia
-Croazia
-Danimarca
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Grecia
-Italia
-Jugoslavia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Polonia
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Slovenia
-Spagna
-Svezia
-Svizzera
-Ungheria
+Regolamento n. 5 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei fari «Sealed Beam» per
+veicoli a motore a luce anabbagliante asimmetrica europea e/o luce di
+profondità o entrambe le luci
+Applicato dalla Svizzera dal 2 febbraio 1996
 
-30 aprile
-8 agosto
-2 luglio
-8 ottobre
-20 dicembre
-17 settembre
-8 agosto
-2 maggio
-30 giugno
-3 dicembre
-26 luglio
-15 aprile
-4 ottobre
-21 febbraio
-9 marzo
-1° agosto
-1° gennaio
-21 febbraio
-17 febbraio
-1° gennaio
-25 giugno
-10 ottobre
-8 agosto
-2 febbraio
-9 maggio
+Regolamento n. 6 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione degli indicatori di direzione per
+veicoli a motore e loro rimorchi
+Applicato dalla Svizzera dal 2 febbraio 1996
 
-1972
-1960
-1995
-1991
-1976
-1976
-1960
-1966
-1963
-1995
-1963
-1962
-1987
-1988
-1962
-1983
-1993
-1977
-1987
-1993
-1991
-1961
-1960
-1996
-1965
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
+6
 
 16
+
+I testi dei seguenti Reg., e dei loro campi d’applicazione, non sono pubblicati nella RU.
+Possono essere richiesti all’Ufficio federale delle strade (USTRA), 3003 Berna,
+rispettivamente consultati sul sito internet dell’Organizzazione delle Nazioni Unite:
+http://www.unece.org/trans/main/wp29/wp29wgs/wp29gen/wp29fdocstts.html
+(vedi RU 2005 3765).
 
 Prescrizioni tecniche uniformi per i veicoli a ruote,
 riconoscimento reciproco di omologazioni – Acc.
 
 0.741.411
 
-Regolamento n. 3 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione dei dispositivi catarifrangenti
-per veicoli a motore e i loro rimorchi
+Regolamento n. 7 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione delle luci di posizione, luci di
+coda, luci di fermata e luci di ingombro per veicoli a motore (ad eccezione dei
+motoveicoli) e i loro rimorchi
 Applicato dalla Svizzera dal 2 febbraio 1996
 
-Campo d’applicazione dei regolamento n. 3 il 1° aprile 1996
-Stati partecipanti
+Regolamento n. 8 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei fari allo iodio H1, H2, H3,
+HB3, HB4 e/o H7 a luce anabbagliante asimmetrica e/o luce di profondità per
+veicoli a motore
+Applicato dalla Svizzera dal 2 febbraio 1996
 
-Data d’applicazione
+Regolamento n. 12 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei veicoli a motore per quanto
+riguarda la protezione dei conducente dal dispositivo di guida in caso di urto
+Applicato dalla Svizzera dal 2 febbraio 1996
 
-Austria
-Belgio
-Bielorussia
-Croazia
-Danimarca
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Grecia
-Italia
-Jugoslavia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Polonia
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Slovenia
-Spagna
-Svezia
-Svizzera
-Ungheria
+Regolamento n. 13 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei veicoli delle categorie M, N
+e O per quanto riguarda la frenata
+Applicato dalla Svizzera dal 2 febbraio 1996
 
-30 aprile
-1972
-20 settembre 1969
-2 luglio
-1995
-8 ottobre
-1991
-20 dicembre 1976
-17 settembre 1976
-1° novembre 1963
-28 gennaio
-1966
-1° novembre 1963
-3 dicembre 1995
-21 giugno
-1964
-25 luglio
-1969
-4 ottobre
-1987
-21 febbraio
-1988
-11 marzo
-1966
-1° agosto
-1983
-1° gennaio 1993
-21 febbraio
-1977
-17 febbraio
-1987
-1° gennaio 1993
-25 giugno
-1991
-26 febbraio
-1966
-25 giugno
-1991
-2 febbraio
-1996
-9 maggio
-1965
+Regolamento n. 14 allegato all’accordo
+Prescrizioni uniformi sull’omologazione dei veicoli concernenti gli attacchi di
+cinture di sicurezza su automobili
+Applicato dalla Svizzera dal 2 luglio 1982
 
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
+Regolamento n. 16 allegato all’accordo
+Prescrizioni uniformi sull’omologazione delle cinture di sicurezza e sistemi di
+appoggio per gli occupanti adulti dei veicoli a motore
+Applicato dalla Svizzera dal 2 luglio 1982
 17
 
 0.741.411
 
 Circolazione stradale
 
-Regolamento n. 4 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione dei dispositivi per illuminare
-la targa posteriore dei veicoli a motore (ad eccezione dei motoveicoli) e i loro
-rimorchi
+Regolamento n. 17 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei sedili, loro ancoraggio e dei
+poggiatesta
 Applicato dalla Svizzera dal 2 febbraio 1996
 
-Campo d’applicazione del regolamento n. 4 il 1° aprile 1996
-Stati partecipanti
+Regolamento n. 19 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei fari fendinebbia per veicoli
+a motore
+Applicato dalla Svizzera dal 2 febbraio 1996
 
-Data d’applicazione
+Regolamento n. 20 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei fari allo iodio (H4) a luce
+anabbagliante asimmetrica e/o luce di profondità per veicoli a motore
+Applicato dalla Svizzera dal 2 febbraio 1996
 
-Austria
-Belgio
-Bielorussia
-Croazia
-Danimarca
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Grecia
-Italia
-Jugoslavia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Polonia
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Slovenia
-Spagna
-Svezia
-Svizzera
-Ungheria
+Regolamento n. 21 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei veicoli a motore per quanto
+riguarda il loro equipaggiamento interno
+Applicato dalla Svizzera dal 2 febbraio 1996
 
-30 aprile
-15 aprile
-2 luglio
-8 ottobre
-20 dicembre
-14 maggio
-6 luglio
-28 gennaio
-25 settembre
-3 dicembre
-15 aprile
-25 luglio
-4 ottobre
-21 febbraio
-10 gennaio
-1° agosto
-1° gennaio
-21 febbraio
-17 febbraio
-1° gennaio
-25 giugno
-26 febbraio
-6 luglio
-2 febbraio
-9 maggio
+Regolamento n. 22 allegato all’accordo
+Prescrizioni uniformi sull’omologazione dei caschi di protezione per conducenti
+e passeggeri di motocicli e ciclomotori
+Applicato dalla Svizzera dal 2 luglio 1982
 
-1972
-1964
-1995
-1991
-1976
-1977
-1964
-1966
-1967
-1995
-1964
-1969
-1987
-1988
-1971
-1983
-1993
-1977
-1987
-1993
-1991
-1966
-1971
-1996
-1965
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
+Regolamento n. 23 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione delle luci di retromarcia per
+veicoli a motore e i loro rimorchi
+Applicato dalla Svizzera dal 2 febbraio 1996
 
 18
 
@@ -1099,89 +937,36 @@ riconoscimento reciproco di omologazioni – Acc.
 
 0.741.411
 
-Regolamento n. 5 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione dei fari «Sealed Beam»
-per veicoli a motore a luce anabbagliante asimmetrica europea e/o luce
-di profondità o entrambe le luci
+Regolamento n. 24 allegato all’accordo
+Prescrizioni uniformi relative:
+I. all’omologazione dei motori ad accensione per compressione (motori Diesel)
+per quanto riguarda l’emissione di materie inquinanti l’aria visibili;
+II. all’omologazione dei veicoli a motore concernente l’installazione di un
+motore ad accensione per compressione (motore Diesel) di tipo omologato;
+III. all’omologazione dei veicoli a motore muniti di un motore ad accensione
+per compressione (motore Diesel) per quanto riguarda l’emissione di materie
+inquinanti dal motore (motori Diesel);
+IV. alla misurazione della potenza dei motori (motori Diesel).
 Applicato dalla Svizzera dal 2 febbraio 1996
 
-Campo d’applicazione del regolamento n. 5 il 1° aprile 1996
-Stati partecipanti
+Regolamento n. 25 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei poggiatesta integrati e non
+integrati nei sedili
+Applicato dalla Svizzera dal 2 febbraio 1996
 
-Data d’applicazione
+Regolamento n. 27 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei triangoli di veicolo fermo
+Applicato dalla Svizzera dal 2 febbraio 1996
 
-Austria
-Belgio
-Croazia
-Danimarca
-Finlandia
-Germania
-Gran Bretagna
-Grecia
-Italia
-Jugoslavia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Slovenia
-Spagna
-Svezia
-Svizzera
-Ungheria
+Regolamento n. 28 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione degli avvisatori acustici e dei
+veicoli a motore per quanto concerne i loro segnali acustici
+Applicato dalla Svizzera dal 2 febbraio 1996
 
-30 aprile
-19 marzo
-8 ottobre
-20 dicembre
-17 settembre
-30 settembre
-30 settembre
-3 dicembre
-8 febbraio
-25 luglio
-4 ottobre
-21 febbraio
-30 settembre
-1° gennaio
-21 febbraio
-8 aprile
-1° gennaio
-25 giugno
-20 ottobre
-30 settembre
-2 febbraio
-18 ottobre
-
-1972
-1972
-1991
-1976
-1976
-1967
-1967
-1995
-1969
-1969
-1987
-1988
-1967
-1993
-1977
-1966
-1993
-1991
-1969
-1967
-1996
-1976
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
+Regolamento n. 29 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione per quanto riguarda la
+protezione delle persone nella cabina di veicoli commerciali
+Applicato dalla Svizzera dal 2 febbraio 1996
 
 19
 
@@ -1189,98 +974,38 @@ stradale, 3003 Berna.
 
 Circolazione stradale
 
-Regolamento n. 6 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione degli indicatori di direzione
-per veicoli a motore e loro rimorchi
+Regolamento n. 30 allegato all’accordo
+Prescrizioni uniformi concernenti l’omologazione dei pneumatici per
+automobili e loro rimorchi
+Applicato dalla Svizzera dal 1° ottobre 1983
+
+Regolamento n. 31 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei fari «Sealed Beam-unit»
+(Blocco ottico SBH) a luce anabbagliante asimmetrica e/o luce di profondità per
+veicoli a motore
 Applicato dalla Svizzera dal 2 febbraio 1996
 
-Campo d’applicazione del regolamento n. 6 il 1° aprile 1996
-Stati partecipanti
+Regolamento n. 32 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei veicoli a motore
+concernente il comportamento della struttura dei veicolo in caso di urto dalla
+parte posteriore
+Applicato dalla Svizzera dal 2 febbraio 1996
 
-Data d’applicazione
+Regolamento n. 33 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei veicoli a motore
+concernente il comportamento della struttura del veicolo in caso di urto
+frontale
+Applicato dalla Svizzera dal 2 febbraio 1996
 
-Austria
-Belgio
-Bielorussia
-Croazia
-Danimarca
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Grecia
-Italia
-Jugoslavia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Polonia
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Slovenia
-Spagna
-Svezia
-Svizzera
-Ungheria
+Regolamento n. 37 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione delle lampadine
+a incandescenza per i fari omologati dei veicoli a motore e loro rimorchi
+Applicato dalla Svizzera dal 2 febbraio 1996
 
-30 aprile
-15 ottobre
-2 luglio
-8 ottobre
-18 novembre
-14 maggio
-15 ottobre
-15 ottobre
-15 ottobre
-3 dicembre
-12 aprile
-25 luglio
-4 ottobre
-21 febbraio
-15 ottobre
-1° agosto
-1° gennaio
-21 febbraio
-17 febbraio
-1° gennaio
-25 giugno
-20 febbraio
-6 luglio
-2 febbraio
-18 ottobre
-
-1972
-1967
-1995
-1991
-1979
-1977
-1967
-1967
-1967
-1995
-1968
-1969
-1987
-1988
-1967
-1983
-1993
-1977
-1987
-1993
-1991
-1971
-1971
-1996
-1976
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
+Regolamento n. 38 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei fari fendinebbia di coda per
+veicoli a motore e i loro rimorchi
+Applicato dalla Svizzera dal 2 febbraio 1996
 20
 
 Prescrizioni tecniche uniformi per i veicoli a ruote,
@@ -1288,98 +1013,33 @@ riconoscimento reciproco di omologazioni – Acc.
 
 0.741.411
 
-Regolamento n. 7 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione delle luci di posizione,
-luci di coda, luci di fermata e luci di ingombro per veicoli a motore
-(ad eccezione dei motoveicoli) e i loro rimorchi
+Regolamento n. 44 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei sistemi di ritenuta per
+bambini (seggiolini per bambini) a bordo dei veicoli a motore
 Applicato dalla Svizzera dal 2 febbraio 1996
 
-Campo d’applicazione del regolamento n. 7 il 1° aprile 1996
-Stati partecipanti
+Regolamento n. 49 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei motori ad accensione per
+compressione (motori Diesel) e dei veicoli muniti di un motore ad accensione
+per compressione per quanto riguarda l’emissione di materie inquinanti dal
+motore
+Applicato dalla Svizzera dal 2 febbraio 1996
 
-Data d’applicazione
+Regolamento n. 50 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione delle luci di posizione, luci di
+coda, luci di fermata, indicatori di direzione lampeggianti e dei dispositivi per
+illuminare la targa posteriore dei motoveicoli e veicoli assimilati
+Applicato dalla Svizzera dal 2 febbraio 1996
 
-Austria
-Belgio
-Bielorussia
-Croazia
-Danimarca
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Grecia
-Italia
-Jugoslavia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Polonia
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Slovenia
-Spagna
-Svezia
-Svizzera
-Ungheria
+Regolamento n. 54 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei pneumatici per autoveicoli
+leggeri e i rimorchi da essi trainati
+Applicato dalla Svizzera dal 4 ottobre 1988
 
-15 ottobre
-15 ottobre
-2 luglio
-8 ottobre
-20 dicembre
-14 maggio
-15 ottobre
-15 ottobre
-15 ottobre
-3 dicembre
-12 aprile
-25 luglio
-4 ottobre
-21 febbraio
-15 ottobre
-1° agosto
-1° gennaio
-21 febbraio
-17 febbraio
-1° gennaio
-25 giugno
-20 febbraio
-6 luglio
-2 febbraio
-18 ottobre
-
-1967
-1967
-1995
-1991
-1976
-1977
-1967
-1967
-1967
-1995
-1968
-1969
-1987
-1988
-1967
-1983
-1993
-1977
-1987
-1993
-1991
-1971
-1971
-1996
-1976
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
+Regolamento n. 55 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione delle parti meccaniche per
+veicoli collegati assieme
+Applicato dalla Svizzera dal 2 febbraio 1996
 
 21
 
@@ -1387,92 +1047,34 @@ stradale, 3003 Berna.
 
 Circolazione stradale
 
-Regolamento n. 8 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione dei fari allo iodio H1, H2,
-H3, HB3, HB4 e/o H7 a luce anabbagliante asimmetrica e/o luce di profondità
-per veicoli a motore
+Regolamento n. 56 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei fari per ciclomotori e veicoli
+assimilati
 Applicato dalla Svizzera dal 2 febbraio 1996
 
-Campo d’applicazione dei regolamento n. 8 il 1° aprile 1996
-Stati partecipanti
+Regolamento n. 57 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei fari per motoveicoli e veicoli
+assimilati
+Applicato dalla Svizzera dal 2 febbraio 1996
 
-Data d’applicazione
+Regolamento n. 58 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione:
+I. dei dispositivi per la protezione posteriore;
+II. dei veicoli concernente il montaggio di dispositivi per la protezione;
+posteriore di tipo omologato;
+III. dei veicoli concernenti la loro protezione posteriore.
+Applicato dalla Svizzera dal 2 febbraio 1996
 
-Austria
-Belgio
-Croazia
-Danimarca
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Italia
-Jugoslavia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Polonia
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Slovenia
-Spagna
-Svezia
-Svizzera
-Ungheria
+Regolamento n. 65 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione delle luci blu e delle luci gialle
+di pericolo
+Applicato dalla Svizzera dal 2 febbraio 1996
 
-30 aprile
-15 novembre
-8 ottobre
-20 dicembre
-17 settembre
-15 novembre
-15 novembre
-30 marzo
-26 marzo
-25 luglio
-1° ottobre
-21 febbraio
-15 novembre
-13 novembre
-1° gennaio
-21 febbraio
-8 aprile
-1° gennaio
-25 giugno
-15 novembre
-15 novembre
-2 febbraio
-18 ottobre
-
-1972
-1967
-1991
-1976
-1976
-1967
-1967
-1969
-1976
-1969
-1985
-1988
-1967
-1992
-1993
-1977
-1996
-1993
-1991
-1967
-1967
-1996
-1976
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
+Regolamento n. 66 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione della solidità meccanica dei
+veicoli a grande capienza per il trasporto delle persone e della loro
+superstruttura
+Applicato dalla Svizzera dal 2 febbraio 1996
 
 22
 
@@ -1481,82 +1083,35 @@ riconoscimento reciproco di omologazioni – Acc.
 
 0.741.411
 
-Regolamento n. 12 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione dei veicoli a motore per quanto
-riguarda la protezione dei conducente dal dispositivo di guida in caso di urto
+Regolamento n. 69 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei pannelli di contrassegno per
+veicoli lenti (a dipendenza della loro costruzione) e i loro rimorchi
 Applicato dalla Svizzera dal 2 febbraio 1996
 
-Campo d’applicazione del regolamento n. 12 il 1° aprile 1996
-Stati partecipanti
+Regolamento n. 70 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei pannelli di contrassegno per
+veicoli pesanti e lunghi
+Applicato dalla Svizzera dal 2 febbraio 1996
 
-Data d’applicazione
+Regolamento n. 72 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei fari allo iodio (HS1) per luce
+anabbagliante asimmetrica e luce di profondità per motoveicoli
+Applicato dalla Svizzera dal 2 febbraio 1996
 
-Belgio
-Bielorussia
-Danimarca
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Grecia
-Italia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Slovenia
-Spagna
-Svezia
-Svizzera
+Regolamento n. 73 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei veicoli commerciali,
+rimorchi e semirimorchi per quanto riguarda la loro protezione laterale
+Applicato dalla Svizzera dal 2 febbraio 1996
 
-19 marzo
-2 luglio
-20 dicembre
-13 febbraio
-1°luglio
-16 settembre
-1° luglio
-3 dicembre
-17 settembre
-1° ottobre
-21 febbraio
-1°luglio
-1° gennaio
-21 febbraio
-17 febbraio
-1° gennaio
-1° ottobre
-13 maggio
-26 dicembre
-2 febbraio
+Regolamento n. 76 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei fari a luce anabbagliante e
+luce di profondità per ciclomotori
+Applicato dalla Svizzera dal 2 febbraio 1996
 
-1972
-1995
-1976
-1978
-1969
-1972
-1969
-1995
-1975
-1983
-1988
-1969
-1993
-1977
-1987
-1993
-1994
-1991
-1969
-1996
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
+Regolamento n. 77 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione delle luci di posteggio
+per veicoli a motore
+Applicato dalla Svizzera dal 2 febbraio 1996
 
 23
 
@@ -1564,91 +1119,37 @@ stradale, 3003 Berna.
 
 Circolazione stradale
 
-Regolamento n. 13 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione dei veicoli delle categorie
-M, N e O per quanto riguarda la frenata
+Regolamento n. 79 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei veicoli per quanto riguarda
+il dispositivo di guida
 Applicato dalla Svizzera dal 2 febbraio 1996
 
-Campo d’applicazione del regolamento n. 13 il 1° aprile 1996
-Stati partecipanti
+Regolamento n. 82 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei fari con lampadina allo
+iodio (HS2) per ciclomotori
+Applicato dalla Svizzera dal 2 febbraio 1996
 
-Data d’applicazione
+Regolamento n. 83 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei veicoli per quanto riguarda
+l’emissione di materie inquinanti dal motore secondo le esigenze di consumo
+di carburante
+Applicato dalla Svizzera dal 2 febbraio 1996
 
-Belgio
-Bielorussia
-Croazia
-Danimarca
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Grecia
-Italia
-Jugoslavia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Polonia
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Slovenia
-Spagna
-Svizzera
-Ungheria
+Regolamento n. 84 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei veicoli muniti di un motore
+a combustione interna concernente la misurazione del consumo di carburante
+Applicato dalla Svizzera dal 2 febbraio 1996
 
-11 ottobre
-2 luglio
-8 ottobre
-2 aprile
-19 aprile
-21 luglio
-29 novembre
-30 novembre
-3 dicembre
-1° giugno
-5 gennaio
-1° ottobre
-24 maggio
-1° giugno
-13 novembre
-1° gennaio
-5 giugno
-17 febbraio
-1° gennaio
-25 giugno
-6 febbraio
-2 febbraio
-18 ottobre
+Regolamento n. 85 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei motori a combustione
+interna per la propulsione dei veicoli a motore delle classi M e N per quanto
+riguarda la misurazione della potenza utile
+Applicato dalla Svizzera dal 2 febbraio 1996
 
-1996
-1995
-1991
-1994
-1994
-1980
-1980
-1979
-1995
-1970
-1985
-1983
-1993
-1970
-1992
-1993
-1981
-1987
-1993
-1991
-1989
-1996
-1976
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
+Regolamento n. 88 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei pneumatici retroriflettenti
+per veicoli a due ruote
+Applicato dalla Svizzera dal 2 febbraio 1996
 
 24
 
@@ -1657,93 +1158,35 @@ riconoscimento reciproco di omologazioni – Acc.
 
 0.741.411
 
-Regolamento n. 14 allegato all’accordo*
-Prescrizioni uniformi sull’omologazione dei veicoli concernenti gli attacchi
-di cinture di sicurezza su automobili
-In applicazione per la Svizzera dal 2 luglio 1982
+Regolamento n. 91 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione delle luci d’ingombro laterali
+per veicoli a motore e loro rimorchi
+Applicato dalla Svizzera dal 2 febbraio 1996
 
-Campo d’applicazione il 1° aprile 1996
-Stati partecipanti
+Regolamento n. 100 allegato all’accordo
+Condizioni uniformi per l’omologazione dei veicoli elettrici a batteria per
+quanto concerne le condizioni applicabili alla costruzione e alla sicurezza
+funzionale
+Applicato dalla Svizzera dal 23 agosto 1996
 
-Data d’applicazione
+Regolamento n. 101 allegato all’accordo
+Condizioni uniformi per l’omologazione delle automobili con motore a
+combustione interna (M1) per quanto concerne la misurazione delle emissioni
+di diossido di carbonio e del consumo di carburante e dei veicoli delle categorie
+M1 e N1 equipaggiati di un dispositivo di trazione elettrica per quanto concerne
+la misura del consumo di energia elettrica e dell’autonomia
+Applicato dalla Svizzera dal 1° gennaio 1997
 
-Belgio
-Bielorussia
-Croazia
-Danimarca
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Grecia
-Italia
-Jugoslavia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Polonia
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Slovenia
-Spagna
-Svezia
-Svizzera
-Ungheria
+Regolamento n. 102 allegato all’accordo
+Condizioni uniformi per l’omologazione:
+I. di un dispositivo d’agganciamento corto (DAC);
+II. dei veicoli per quanto concerne l’installazione di un tipo omologato di DAC.
+Applicato dalla Svizzera dal 13 dicembre 1996
 
-11 dicembre
-2 luglio
-8 ottobre
-20 dicembre
-17 settembre
-1° aprile
-27 marzo
-8 novembre
-3 dicembre
-15 giugno
-17 dicembre
-1° maggio
-21 febbraio
-1° aprile
-3 giugno
-1° gennaio
-31 agosto
-17 febbraio
-1° gennaio
-25 giugno
-20 luglio
-11 marzo
-2 luglio
-18 ottobre
-
-1970
-1995
-1991
-1976
-1976
-1970
-1973
-1977
-1995
-1976
-1983
-1983
-1988
-1970
-1990
-1993
-1979
-1987
-1993
-1991
-1973
-1978
-1982
-1976
-
-* Il testo del Regolamento non è pubblicato nella RU. Esemplari possono venir chiesti
-all’Ufficio federale di polizia, Divisione principale della circolazione stradale, 3003 Berna.
+Regolamento n. 103 allegato all’accordo
+Condizioni uniformi per l’omologazione di catalizzatori di sostituzione
+per i veicoli a motore
+Applicato dalla Svizzera dal 23 febbraio 1997
 
 25
 
@@ -1751,3242 +1194,91 @@ all’Ufficio federale di polizia, Divisione principale della circolazione strad
 
 Circolazione stradale
 
-Regolamento n. 15 allegato all’Accordo 5
+Regolamento n. 104 allegato all’accordo
+Condizioni unitarie per l’omologazione delle demarcazioni retroriflettenti per
+veicoli pesanti e lunghi e loro rimorchi
+Applicato dalla Svizzera dal 15 gennaio 1998
 
-5
+Regolamento n. 105 allegato all’accordo
+Condizioni unitarie per l’omologazione per veicoli adibiti al trasporto di merci
+pericolose per quanto concerne le loro caratteristiche particolari di costruzione
+Applicato dalla Svizzera dal 7 maggio 1998
+
+Regolamento n. 106 allegato all’accordo
+Condizioni unitarie per l’omologazione degli pneumatici per veicoli agricoli e
+loro rimorchi
+Applicato dalla Svizzera dal 7 maggio 1998
+
+Regolamento n. 107 allegato all’accordo
+Condizioni unitarie per l’omologazione dei veicoli a due piani adibiti al
+trasporto di viaggiatori per quanto concerne le loro caratteristiche generali
+di costruzione
+Applicato dalla Svizzera dal 18 giugno 1998
+
+Regolamento n. 108 allegato all’accordo
+Condizioni uniformi per l’omologazione della fabbricazione di pneumatici
+rigommati per veicoli a motore e i loro rimorchi
+Applicato dalla Svizzera dal 23 giugno 1998
+
+Regolamento n. 109 allegato all’accordo
+Condizioni uniformi per l’omologazione della fabbricazione di pneumatici
+rigommati per veicoli da lavoro e i loro rimorchi
+Applicato dalla Svizzera dal 23 giugno 1998
 
 26
-
-Il 30 set. 1981, la Svizzera ha disdetto, per il 30 set. 1982, il Reg. n. 15 all. all’Acc.
-(RU 1982 1524).
 
 Prescrizioni tecniche uniformi per i veicoli a ruote,
 riconoscimento reciproco di omologazioni – Acc.
 
 0.741.411
 
-Regolamento n. 16 allegato all’accordo*
-Prescrizioni uniformi sull’omologazione delle cinture di sicurezza e sistemi
-di appoggio per gli occupanti adulti dei veicoli a motore
-In applicazione per la svizzera dal 2 luglio 1982
+Regolamento n. 110 allegato all’accordo
+Condizioni unitarie per l’omologazione di:
+I. parti di costruzione speciali per veicoli a motore nel cui sistema
+di propulsione viene impiegato gas naturale compresso (GNC);
+II. veicoli comprendenti l’installazione di parti di costruzione speciali di un tipo
+omologato per l’impiego di gas naturale compresso (GNC) nel suo sistema
+di propulsione.
+Applicato dalla Svizzera dal 28 dicembre 2000
 
-Campo d’applicazione il 1° aprile 1996
-Stati partecipanti
+Regolamento n. 111 allegato all’accordo
+Condizioni unitarie per l’omologazione dei veicoli-cisterna delle classi N e O
+per quanto concerne la sicurezza al travaso
+Applicato dalla Svizzera dal 28 dicembre 2000
 
-Data d’applicazione
+Regolamento n. 112 allegato all’accordo
+Condizioni unitarie per l’omologazione dei fari a luce anabbagliante
+asimmetrica o dei fari di profondità oppure di entrambi i tipi di fari su
+veicoli a motore equipaggiati con lampade a incandescenza
+Applicato dalla Svizzera dal 21 settembre 2001
 
-Austria
-Belgio
-Bielorussia
-Croazia
-Danimarca
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Grecia
-Italia
-Jugoslavia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Polonia
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Slovenia
-Spagna
-Svezia
-Svizzera
-Ungheria
+Regolamento n. 113 allegato all’accordo
+Condizioni unitarie per l’omologazione dei fari a luce anabbagliante
+asimmetrica o dei fari di profondità oppure di entrambi i tipi di fari su
+veicoli a motore equipaggiati con lampade a incandescenza
+Applicato dalla Svizzera dal 21 settembre 2001
 
-23 novembre
-1° dicembre
-2 luglio
-8 ottobre
-20 dicembre
-17 settembre
-1° dicembre
-14 maggio
-1° aprile
-3 dicembre
-15 giugno
-27 agosto
-1° maggio
-21 febbraio
-1° dicembre
-6 giugno
-1° gennaio
-31 agosto
-17 febbraio
-1° gennaio
-25 giugno
-6 maggio
-12 ottobre
-2 luglio
-14 novembre
-
-1980
-1970
-1995
-1991
-1976
-1976
-1970
-1973
-1980
-1995
-1976
-1976
-1984
-1988
-1970
-1992
-1993
-1979
-1987
-1993
-1991
-1973
-1980
-1982
-1988
-
-* Il testo del Regolamento non è pubblicato nella RU. Esemplari possono venir chiesti
-all’Ufficio federale di polizia, Divisione principale della circolazione stradale, 3003 Berna.
-
+Regolamento n. 114 allegato all’accordo
+Prescrizioni uniformi concernenti l’approvazione:
+I. del modulo airbag per la sostituzione di un sistema airbag;
+II. della sostituzione di volante equipaggiato con un airbag di tipo omologato;
+III. della sostituzione di un sistema airbag diverso da quello installato
+sul volante.
+Applicato dalla Svizzera dal 1° febbraio 2003
 27
 
 0.741.411
 
 Circolazione stradale
 
-Regolamento n. 17 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione dei sedili, loro ancoraggio
-e dei poggiatesta
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 17 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Belgio
-Bielorussia
-Croazia
-Danimarca
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Grecia
-Italia
-Jugoslavia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Polonia
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Slovenia
-Spagna
-Svezia
-Svizzera
-Ungheria
-
-23 marzo
-2 luglio
-8 ottobre
-20 dicembre
-13 febbraio
-1° dicembre
-27 marzo
-12 febbraio
-3 dicembre
-17 settembre
-27 agosto
-1° maggio
-21 febbraio
-1° dicembre
-3 giugno
-1° gennaio
-31 agosto
-17 febbraio
-1° gennaio
-25 giugno
-7 giugno
-6 luglio
-2 febbraio
-21 marzo
-
-1976
-1995
-1991
-1976
-1978
-1970
-1973
-1972
-1995
-1975
-1976
-1983
-1988
-1970
-1990
-1993
-1979
-1987
-1993
-1991
-1977
-1971
-1996
-1993
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
+Regolamento n. 115 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione di:
+I. impianti specifici di trasformazione a GPL (gas di petrolio liquefatti)
+destinati ad essere installati su veicoli a motore per consentire l’utilizzo di GPL
+nel sistema di propulsione;
+II. impianti specifici di trasformazione a GNC (gas naturale compresso)
+destinati ad essere installati su veicoli a motore per consentire l’utilizzo di GNC
+nel sistema di propulsione.
+Applicato dalla Svizzera dal 30 ottobre 2003
 
 28
-
-Prescrizioni tecniche uniformi per i veicoli a ruote,
-riconoscimento reciproco di omologazioni – Acc.
-
-0.741.411
-
-Regolamento n. 19 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione dei fari fendinebbia
-per veicoli a motore
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 19 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Austria
-Belgio
-Bielorussia
-Croazia
-Danimarca
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Grecia
-Italia
-Jugoslavia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Polonia
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Slovenia
-Spagna
-Svezia
-Svizzera
-Ungheria
-
-30 aprile
-1° marzo
-2 luglio
-8 ottobre
-20 dicembre
-17 settembre
-13 settembre
-27 marzo
-30 novembre
-3 dicembre
-4 luglio
-27 agosto
-1° ottobre
-4 aprile
-1°marzo
-6 giugno
-1°gennaio
-21 febbraio
-17 febbraio
-1° gennaio
-25 giugno
-7 aprile
-28 maggio
-2 febbraio
-18 ottobre
-
-1972
-1971
-1995
-1991
-1976
-1976
-1971
-1973
-1971
-1995
-1971
-1976
-1985
-1975
-1971
-1992
-1993
-1977
-1987
-1993
-1991
-1974
-1972
-1996
-1976
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-29
-
-0.741.411
-
-Circolazione stradale
-
-Regolamento n. 20 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione dei fari allo iodio (H4) a luce
-anabbagliante asimmetrica e/o luce di profondità per veicoli a motore
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 20 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Austria
-Belgio
-Croazia
-Danimarca
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Grecia
-Italia
-Jugoslavia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Polonia
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Slovenia
-Spagna
-Svezia
-Svizzera
-Ungheria
-
-30 aprile
-1° maggio
-8 ottobre
-20 dicembre
-17 settembre
-1° maggio
-16 settembre
-30 novembre
-3 dicembre
-4 luglio
-5 gennaio
-1° ottobre
-21 febbraio
-1° maggio
-6 giugno
-1° gennaio
-21 febbraio
-8 aprile
-1° gennaio
-25 giugno
-19 novembre
-1° maggio
-2 febbraio
-18 ottobre
-
-1972
-1971
-1991
-1976
-1976
-1971
-1972
-1971
-1995
-1971
-1985
-1985
-1988
-1971
-1992
-1993
-1977
-1996
-1993
-1991
-1973
-1971
-1996
-1976
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-30
-
-Prescrizioni tecniche uniformi per i veicoli a ruote,
-riconoscimento reciproco di omologazioni – Acc.
-
-0.741.411
-
-Regolamento n. 21 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione dei veicoli a motore per quanto
-riguarda il loro equipaggiamento interno
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 21 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Belgio
-Bielorussia
-Croazia
-Danimarca
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Grecia
-Italia
-Jugoslavia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Spagna
-Svezia
-Svizzera
-Ungheria
-
-1° dicembre
-2 luglio
-8 ottobre
-20 dicembre
-13 febbraio
-1°dicembre
-13 novembre
-11 febbraio
-3 dicembre
-17 settembre
-5 gennaio
-1° maggio
-21 febbraio
-16 giugno
-1° gennaio
-21 febbraio
-17 febbraio
-1° gennaio
-12 settembre
-1°dicembre
-2 febbraio
-21 marzo
-
-1971
-1995
-1991
-1976
-1978
-1971
-1973
-1973
-1995
-1975
-1985
-1983
-1988
-1981
-1993
-1977
-1987
-1993
-1978
-1971
-1996
-1993
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-31
-
-0.741.411
-
-Circolazione stradale
-
-Regolamento n. 22 allegato all’accordo*
-Prescrizioni uniformi sull’omologazione dei caschi di protezione per conducenti
-e passeggeri di motocicli e ciclomotori
-In applicazione per la Svizzera dal 2 luglio 1982
-
-Campo d’applicazione il 1° aprile 1993
-Stati partecipanti
-
-Data d’applicazione
-
-Austria
-Belgio
-Danimarca
-Finlandia
-Germania
-Italia
-Jugoslavia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Russia
-Spagna
-Svezia
-Svizzera
-Ungheria
-
-28 luglio
-1° giugno
-20 dicembre
-13 febbraio
-7 maggio
-3 giugno
-15 gennaio
-1° maggio
-21 febbraio
-1° giugno
-17 febbraio
-3 dicembre
-15 giugno
-2 luglio
-23 novembre
-
-1987
-1972
-1976
-1978
-1984
-1977
-1988
-1983
-1988
-1972
-1987
-1976
-1973
-1982
-1979
-
-* Il testo del Regolamento non è pubblicato nella RU. Esemplari possono venir chiesti
-all’Ufficio federale di polizia, Divisione principale della circolazione stradale, 3003 Berna.
-
-32
-
-Prescrizioni tecniche uniformi per i veicoli a ruote,
-riconoscimento reciproco di omologazioni – Acc.
-
-0.741.411
-
-Regolamento n. 23 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione delle luci di retromarcia
-per veicoli a motore e i loro rimorchi
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione dei regolamento n. 23 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Austria
-Belgio
-Bielorussia
-Croazia
-Danimarca
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Grecia
-Italia
-Jugoslavia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Polonia
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Slovenia
-Spagna
-Svezia
-Svizzera
-Ungheria
-
-23 luglio
-1°dicembre
-2 luglio
-8 ottobre
-22 marzo
-14 maggio
-28 ottobre
-13 novembre
-11 febbraio
-3 dicembre
-5 maggio
-24 luglio
-4 ottobre
-21 febbraio
-21 gennaio
-4 marzo
-1° gennaio
-1° luglio
-17 febbraio
-1° gennaio
-25 giugno
-1° dicembre
-1° dicembre
-2 febbraio
-18 ottobre
-
-1990
-1971
-1995
-1991
-1977
-1977
-1972
-1973
-1973
-1995
-1972
-1983
-1987
-1988
-1973
-1988
-1993
-1977
-1987
-1993
-1991
-1971
-1971
-1996
-1976
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-33
-
-0.741.411
-
-Circolazione stradale
-
-Regolamento n. 24 allegato all’accordo*
-Prescrizioni uniformi relative:
-I. all’omologazione dei motori ad accensione per compressione (motori Diesel) per quanto riguarda l’emissione di materie inquinanti l’aria visibili
-II. all’omologazione dei veicoli a motore concernente l’installazione di un
-motore ad accensione per compressione (motore Diesel) di tipo omologato
-III. all’omologazione dei veicoli a motore muniti di un motore ad accensione
-per compressione (motore Diesel) per quanto riguarda l’emissione
-di materie inquinanti dal motore (motori Diesel)
-IV. alla misurazione della potenza dei motori (motori Diesel)
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 24 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Belgio
-Bielorussia
-Croazia
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Grecia
-Italia
-Jugoslavia
-Lussemburgo
-Paesi Bassi
-Polonia
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Slovenia
-Spagna
-Svizzera
-Ungheria
-
-11 ottobre
-2 luglio
-8 ottobre
-13 febbraio
-15 settembre
-13 novembre
-13 dicembre
-3 dicembre
-6 aprile
-5 gennaio
-1° ottobre
-20 maggio
-13 novembre
-1° gennaio
-21 febbraio
-17 febbraio
-1° gennaio
-25 giugno
-15 settembre
-2 febbraio
-18 ottobre
-
-1976
-1995
-1991
-1978
-1972
-1973
-1975
-1995
-1974
-1985
-1983
-1975
-1992
-1993
-1977
-1987
-1993
-1991
-1972
-1996
-1976
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-34
-
-Prescrizioni tecniche uniformi per i veicoli a ruote,
-riconoscimento reciproco di omologazioni – Acc.
-
-0.741.411
-
-Regolamento n. 25 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione dei poggiatesta integrati
-e non integrati nei sedili
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 25 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Belgio
-Bielorussia
-Croazia
-Danimarca
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Grecia
-Italia
-Jugoslavia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Slovenia
-Spagna
-Svizzera
-Ungheria
-
-29 giugno
-2 luglio
-8 ottobre
-20 dicembre
-13 febbraio
-1° marzo
-13 novembre
-11 febbraio
-3 dicembre
-22 settembre
-17 dicembre
-1° maggio
-21 febbraio
-1° marzo
-1° gennaio
-21 febbraio
-17 febbraio
-1° gennaio
-25 giugno
-18 giugno
-2 febbraio
-21 marzo
-
-1979
-1995
-1991
-1976
-1978
-1972
-1973
-1973
-1995
-1978
-1983
-1984
-1988
-1972
-1993
-1977
-1987
-1993
-1991
-1984
-1996
-1993
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-35
-
-0.741.411
-
-Circolazione stradale
-
-Regolamento n. 27 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione dei triangoli di veicolo fermo
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione dei regolamento n. 27 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Austria
-Belgio
-Bielorussia
-Danimarca
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Italia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Polonia
-Repubblica ceca
-Romania
-Russia
-Slovenia
-Spagna
-Svezia
-Svizzera
-Ungheria
-
-19 novembre
-8 luglio
-2 luglio
-20 dicembre
-17 settembre
-15 settembre
-2 febbraio
-13 gennaio
-6 aprile
-28 agosto
-21 febbraio
-15 settembre
-13 novembre
-26 maggio
-1° luglio
-17 febbraio
-1° ottobre
-21 ottobre
-15 settembre
-2 febbraio
-18 ottobre
-
-1978
-1973
-1995
-1976
-1976
-1972
-1988
-1974
-1974
-1990
-1988
-1972
-1992
-1995
-1977
-1987
-1994
-1974
-1972
-1996
-1976
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-36
-
-Prescrizioni tecniche uniformi per i veicoli a ruote,
-riconoscimento reciproco di omologazioni – Acc.
-
-0.741.411
-
-Regolamento n. 28 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione degli avvisatori acustici
-e dei veicoli a motore per quanto concerne i loro segnali acustici
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 28 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Austria
-Belgio
-Bielorussia
-Croazia
-Danimarca
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Grecia
-Italia
-Jugoslavia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Polonia
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Slovenia
-Spagna
-Svezia
-Svizzera
-Ungheria
-
-30 maggio
-11 ottobre
-2 luglio
-8 ottobre
-20 dicembre
-5 luglio
-15 gennaio
-25 ottobre
-1° giugno
-3 dicembre
-26 agosto
-1° aprile
-1° maggio
-21 febbraio
-21 giugno
-13 novembre
-1° gennaio
-21 febbraio
-17 febbraio
-1° gennaio
-25 giugno
-15 gennaio
-8 giugno
-2 febbraio
-18 ottobre
-
-1981
-1976
-1995
-1991
-1976
-1988
-1973
-1975
-1975
-1995
-1973
-1985
-1984
-1988
-1985
-1992
-1993
-1977
-1987
-1993
-1991
-1973
-1973
-1996
-1976
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-37
-
-0.741.411
-
-Circolazione stradale
-
-Regolamento n. 29 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione per quanto riguarda
-la protezione delle persone nella cabina di veicoli commerciali
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 29 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Belgio
-Bielorussia
-Danimarca
-Finlandia
-Francia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Polonia
-Romania
-Russia
-Svizzera
-Ungheria
-
-15 giugno
-2 luglio
-20 dicembre
-13 febbraio
-22 ottobre
-28 agosto
-24 maggio
-15 giugno
-3 giugno
-24 settembre
-17 febbraio
-2 febbraio
-14 novembre
-
-1974
-1995
-1976
-1978
-1988
-1990
-1993
-1974
-1990
-1994
-1987
-1996
-1988
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-38
-
-Prescrizioni tecniche uniformi per i veicoli a ruote,
-riconoscimento reciproco di omologazioni – Acc.
-
-0.741.411
-
-Regolamento n. 30 allegato all’accordo*
-Prescrizioni uniformi concernenti l’omologazione dei pneumatici per automobili e loro rimorchi
-Applicazione per la Svizzera il 1° ottobre 1983
-
-Campo d’applicazione il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Austria
-Belgio
-Bielorussia
-Croazia
-Danimarca
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Grecia
-Italia
-Jugoslavia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Polonia
-Portogallo
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Slovenia
-Spagna
-Svezia
-Svizzera
-Ungheria
-
-25 dicembre
-16 ottobre
-2 luglio
-8 ottobre
-24 marzo
-25 settembre
-22 maggio
-3 giugno
-1° aprile
-3 dicembre
-5 aprile
-17 agosto
-25 settembre
-2 aprile
-1° aprile
-4 marzo
-28 marzo
-1° gennaio
-21 febbraio
-17 febbraio
-1° gennaio
-25 giugno
-3 settembre
-1° aprile
-1° ottobre
-26 marzo
-
-1979
-1982
-1995
-1991
-1981
-1977
-1977
-1977
-1975
-1995
-1977
-1979
-1977
-1978
-1975
-1988
-1980
-1993
-1977
-1987
-1993
-1991
-1983
-1975
-1983
-1984
-
-* Il testo del Regolamento non è pubblicato nella RU. I relativi estratti possono essere richiesti
-presso l’Ufficio federale di polizia, Divisione principale della circolazione stradale,
-3003 Berna.
-
-39
-
-0.741.411
-
-Circolazione stradale
-
-Regolamento n. 31 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione dei fari «Sealed Beam-unit»
-(Blocco ottico SBH) a luce anabbagliante asimmetrica e/o luce di profondità
-per veicoli a motore
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 31 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Danimarca
-Finlandia
-Gran Bretagna
-Norvegia
-Paesi Bassi
-Romania
-Russia
-Svezia
-Svizzera
-Ungheria
-
-20 dicembre
-17 settembre
-1° maggio
-24 maggio
-6 luglio
-21 febbraio
-8 aprile
-1° maggio
-2 febbraio
-23 novembre
-
-1976
-1976
-1975
-1993
-1975
-1977
-1996
-1975
-1996
-1979
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-40
-
-Prescrizioni tecniche uniformi per i veicoli a ruote,
-riconoscimento reciproco di omologazioni – Acc.
-
-0.741.411
-
-Regolamento n. 32 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione dei veicoli a motore
-concernente il comportamento della struttura dei veicolo in caso di urto
-dalla parte posteriore
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 32 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Belgio
-Bielorussia
-Danimarca
-Finlandia
-Francia
-Gran Bretagna
-Italia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Svezia
-Svizzera
-
-16 ottobre
-1982
-2 luglio
-1995
-18 novembre 1979
-13 febbraio
-1978
-10 settembre 1978
-1° luglio
-1975
-1° novembre 1976
-1° ottobre
-1985
-21 febbraio
-1988
-21 giugno
-1985
-1° gennaio 1993
-5 giugno
-1981
-17 febbraio
-1987
-1° gennaio 1993
-1° luglio
-1975
-2 febbraio
-1996
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-41
-
-0.741.411
-
-Circolazione stradale
-
-Regolamento n. 33 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione dei veicoli a motore concernente
-il comportamento della struttura del veicolo in caso di urto frontale
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 33 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Belgio
-Bielorussia
-Danimarca
-Finlandia
-Francia
-Gran Bretagna
-Italia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Svezia
-Svizzera
-
-16 ottobre
-1982
-2 luglio
-1995
-18 novembre 1979
-13 febbraio
-1978
-10 settembre 1978
-1° luglio
-1975
-1° novembre 1976
-1° ottobre
-1985
-21 febbraio
-1988
-21 giugno
-1985
-1° gennaio 1993
-5 giugno
-1981
-17 febbraio
-1987
-1° gennaio 1993
-1° luglio
-1975
-2 febbraio
-1996
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-42
-
-Prescrizioni tecniche uniformi per i veicoli a ruote,
-riconoscimento reciproco di omologazioni – Acc.
-
-0.741.411
-
-Regolamento n. 37 allegato all’accordo*
-Prescrizioni uniformi relative l’omologazione delle lampadine a incandescenza
-per i fari omologati dei veicoli a motore e loro rimorchi
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 37 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Austria
-Belgio
-Bielorussia
-Croazia
-Danimarca
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Grecia
-Italia
-Jugoslavia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Polonia
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Slovenia
-Spagna
-Svezia
-Svizzera
-Ungheria
-
-8 gennaio
-6 ottobre
-2 luglio
-8 ottobre
-24 marzo
-1° febbraio
-3 luglio
-1° febbraio
-2 aprile
-3 dicembre
-15 agosto
-14 giugno
-1° ottobre
-21 febbraio
-1° febbraio
-1° agosto
-1° gennaio
-31 agosto
-17 febbraio
-1° gennaio
-25 giugno
-26 gennaio
-2 novembre
-2 febbraio
-23 novembre
-
-1982
-1978
-1995
-1991
-1978
-1978
-1978
-1978
-1978
-1995
-1978
-1983
-1985
-1988
-1978
-1983
-1993
-1979
-1987
-1993
-1991
-1980
-1980
-1996
-1979
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-43
-
-0.741.411
-
-Circolazione stradale
-
-Regolamento n. 38 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione dei fari fendinebbia di coda
-per veicoli a motore e i loro rimorchi
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 38 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Austria
-Belgio
-Bielorussia
-Croazia
-Danimarca
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Grecia
-Italia
-Jugoslavia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Polonia
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Slovenia
-Spagna
-Svezia
-Svizzera
-Ungheria
-
-20 settembre
-29 giugno
-2 luglio
-8 ottobre
-1° agosto
-10 agosto
-1° agosto
-31 dicembre
-3 aprile
-3 dicembre
-15 gennaio
-24 luglio
-4 ottobre
-21 febbraio
-1° agosto
-4 marzo
-1° gennaio
-5 giugno
-17 febbraio
-1° gennaio
-25 giugno
-1° agosto
-2 novembre
-2 febbraio
-23 novembre
-
-1980
-1979
-1995
-1991
-1978
-1982
-1978
-1978
-1979
-1995
-1979
-1983
-1987
-1988
-1978
-1988
-1993
-1981
-1987
-1993
-1991
-1978
-1980
-1996
-1979
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-44
-
-Prescrizioni tecniche uniformi per i veicoli a ruote,
-riconoscimento reciproco di omologazioni – Acc.
-
-0.741.411
-
-Regolamento n. 44 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione dei sistemi di ritenuta
-per bambini (seggiolini per bambini) a bordo dei veicoli a motore
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 44 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Austria
-Belgio
-Danimarca
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Italia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Repubblica ceca
-Romania
-Slovacchia
-Spagna
-Svezia
-Svizzera
-Ungheria
-
-28 luglio
-17 novembre
-24 maggio
-12 aprile
-1° gennaio
-23 marzo
-1° febbraio
-29 gennaio
-1° maggio
-21 febbraio
-1° febbraio
-1° gennaio
-3 febbraio
-1° gennaio
-2 aprile
-13 giugno
-2 febbraio
-14 novembre
-
-1987
-1982
-1981
-1991
-1992
-1984
-1981
-1989
-1984
-1988
-1981
-1993
-1984
-1993
-1996
-1981
-1996
-1988
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-45
-
-0.741.411
-
-Circolazione stradale
-
-Regolamento n. 49 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione dei motori ad accensione per
-compressione (motori Diesel) e dei veicoli muniti di un motore ad accensione
-per compressione per quanto riguarda l’emissione di materie inquinanti dal
-motore
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 49 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Belgio
-Bielorussia
-Croazia
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Grecia
-Italia
-Jugoslavia
-Lussemburgo
-Paesi Bassi
-Polonia
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Slovenia
-Svizzera
-Ungheria
-
-16 ottobre
-2 luglio
-8 ottobre
-22 maggio
-15 aprile
-15 dicembre
-6 luglio
-3 dicembre
-22 marzo
-5 gennaio
-1° maggio
-28 ottobre
-13 novembre
-1° gennaio
-3 febbraio
-17 febbraio
-1° gennaio
-25 giugno
-2 febbraio
-26 marzo
-
-1982
-1995
-1991
-1989
-1982
-1985
-1987
-1995
-1985
-1985
-1984
-1983
-1992
-1993
-1984
-1987
-1993
-1991
-1996
-1984
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-46
-
-Prescrizioni tecniche uniformi per i veicoli a ruote,
-riconoscimento reciproco di omologazioni – Acc.
-
-0.741.411
-
-Regolamento n. 50 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione delle luci di posizione,
-luci di coda, luci di fermata, indicatori di direzione lampeggianti e dei dispositivi per illuminare la targa posteriore dei motoveicoli e veicoli assimilati
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 50 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Belgio
-Bielorussia
-Croazia
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Italia
-Jugoslavia
-Lussemburgo
-Paesi Bassi
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Slovenia
-Spagna
-Svezia
-Svizzera
-Ungheria
-
-5 luglio
-2 luglio
-8 ottobre
-12 settembre
-17 febbraio
-5 ottobre
-15 febbraio
-1° giugno
-5 maggio
-28 agosto
-1° giugno
-1° gennaio
-3 febbraio
-17 febbraio
-1° gennaio
-25 giugno
-9 giugno
-24 settembre
-2 febbraio
-14 novembre
-
-1983
-1995
-1991
-1988
-1987
-1986
-1983
-1982
-1985
-1990
-1982
-1993
-1984
-1987
-1993
-1991
-1992
-1982
-1996
-1988
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-47
-
-0.741.411
-
-Circolazione stradale
-
-Regolamento n. 54 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione dei pneumatici per autoveicoli
-leggeri e i rimorchi da essi trainati
-Applicato dalla Svizzera il 4 ottobre 1988
-
-Campo d’applicazione il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Austria
-Belgio
-Bielorussia
-Croazia
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Grecia
-Italia
-Jugoslavia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Polonia
-Portogallo
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Slovenia
-Spagna
-Svezia
-Svizzera
-Ungheria
-
-3 settembre
-5 luglio
-2 luglio
-8 ottobre
-12 luglio
-1° marzo
-19 maggio
-15 luglio
-3 dicembre
-6 aprile
-5 gennaio
-1° maggio
-21 febbraio
-1° marzo
-6 giugno
-11 agosto
-1° gennaio
-5 aprile
-17 febbraio
-1° gennaio
-25 giugno
-9 agosto
-7 ottobre
-4 ottobre
-26 marzo
-
-1983
-1983
-1995
-1991
-1987
-1983
-1986
-1983
-1995
-1984
-1985
-1983
-1988
-1983
-1992
-1989
-1993
-1985
-1987
-1993
-1991
-1987
-1983
-1988
-1984
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale. Gli estratti vanno
-richiesti all’Ufficio federale di polizia, Divisione principale della circolazione stradale,
-3003 Berna.
-
-48
-
-Prescrizioni tecniche uniformi per i veicoli a ruote,
-riconoscimento reciproco di omologazioni – Acc.
-
-0.741.411
-
-Regolamento n. 55 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione delle parti meccaniche
-per veicoli collegati assieme
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 55 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Belgio
-Bielorussia
-Croazia
-Finlandia
-Gran Bretagna
-Italia
-Jugoslavia
-Paesi Bassi
-Polonia
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Slovenia
-Svizzera
-Ungheria
-
-5 luglio
-2 luglio
-8 ottobre
-12 aprile
-27 aprile
-1°marzo
-28 gennaio
-1° marzo
-6 giugno
-1° gennaio
-3 febbraio
-1° gennaio
-1° gennaio
-25 giugno
-2 febbraio
-14 novembre
-
-1983
-1995
-1991
-1991
-1990
-1983
-1990
-1983
-1992
-1993
-1984
-1988
-1993
-1991
-1996
-1988
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-49
-
-0.741.411
-
-Circolazione stradale
-
-Regolamento n. 56 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione dei fari per ciclomotori
-e veicoli assimilati
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 56 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Belgio
-Bielorussia
-Croazia
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Italia
-Jugoslavia
-Lussemburgo
-Paesi Bassi
-Repubblica ceca
-Russia
-Slovacchia
-Slovenia
-Spagna
-Svezia
-Svizzera
-Ungheria
-
-7 agosto
-2 luglio
-8 ottobre
-12 settembre
-19 ottobre
-5 ottobre
-27 aprile
-15 gennaio
-1° aprile
-28 agosto
-15 giugno
-1° gennaio
-8 aprile
-1° gennaio
-25 giugno
-8 maggio
-7 ottobre
-2 febbraio
-14 novembre
-
-1990
-1995
-1991
-1988
-1986
-1986
-1990
-1983
-1985
-1990
-1983
-1993
-1996
-1993
-1991
-1993
-1983
-1996
-1988
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-50
-
-Prescrizioni tecniche uniformi per i veicoli a ruote,
-riconoscimento reciproco di omologazioni – Acc.
-
-0.741.411
-
-Regolamento n. 57 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione dei fari per motoveicoli
-e veicoli assimilati
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 57 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Belgio
-Bielorussia
-Croazia
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Italia
-Jugoslavia
-Lussemburgo
-Paesi Bassi
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Slovenia
-Svezia
-Svizzera
-Ungheria
-
-7 agosto
-2 luglio
-8 ottobre
-12 settembre
-19 ottobre
-5 ottobre
-27 aprile
-15 giugno
-1° aprile
-28 agosto
-15 giugno
-1° gennaio
-6 maggio
-8 aprile
-1° gennaio
-25 giugno
-28 dicembre
-2 febbraio
-14 novembre
-
-1990
-1995
-1991
-1988
-1986
-1986
-1990
-1983
-1985
-1990
-1983
-1993
-1996
-1996
-1993
-1991
-1983
-1996
-1988
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-51
-
-0.741.411
-
-Circolazione stradale
-
-Regolamento n. 58 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione:
-I. dei dispositivi per la protezione posteriore
-II. dei veicoli concernente il montaggio di dispositivi per la protezione
-posteriore di tipo omologato
-III. dei veicoli concernenti la loro protezione posteriore
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 58 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Belgio
-Bielorussia
-Croazia
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Grecia
-Italia
-Jugoslavia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Polonia
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Slovenia
-Svezia
-Svizzera
-Ungheria
-
-7 agosto
-2 luglio
-8 ottobre
-12 aprile
-1° luglio
-3 ottobre
-27 aprile
-3 dicembre
-1° luglio
-15 gennaio
-21 gennaio
-24 maggio
-2 maggio
-6 giugno
-1° gennaio
-5 aprile
-1° gennaio
-1° gennaio
-25 giugno
-28 dicembre
-2 febbraio
-14 novembre
-
-1990
-1995
-1991
-1991
-1983
-1990
-1990
-1995
-1983
-1988
-1994
-1993
-1988
-1992
-1993
-1985
-1988
-1993
-1991
-1983
-1996
-1988
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-52
-
-Prescrizioni tecniche uniformi per i veicoli a ruote,
-riconoscimento reciproco di omologazioni – Acc.
-
-0.741.411
-
-Regolamento n. 65 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione delle luci blu e delle luci gialle
-di pericolo
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 65 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Belgio
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Italia
-Norvegia
-Paesi Bassi
-Repubblica ceca
-Romania
-Russia
-Spagna
-Svezia
-Svizzera
-Ungheria
-
-7 agosto
-12 settembre
-15 giugno
-3 luglio
-27 aprile
-17 settembre
-21 febbraio
-15 giugno
-26 maggio
-24 settembre
-8 aprile
-29 maggio
-11 novembre
-2 febbraio
-14 novembre
-
-1990
-1988
-1986
-1994
-1990
-1991
-1988
-1986
-1995
-1994
-1996
-1992
-1988
-1996
-1988
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna
-
-53
-
-0.741.411
-
-Circolazione stradale
-
-Regolamento n. 66 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione della solidità meccanica
-dei veicoli a grande capienza per il trasporto delle persone e della loro
-superstruttura
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 66 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Belgio
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Lussemburgo
-Norvegia
-Paesi Bassi
-Repubblica ceca
-Romania
-Russia
-Spagna
-Svezia
-Svizzera
-Ungheria
-
-7 agosto
-29 dicembre
-17 dicembre
-16 luglio
-1° dicembre
-21 gennaio
-24 maggio
-2 maggio
-26 maggio
-24 settembre
-1° gennaio
-6 giugno
-21 settembre
-2 febbraio
-1° dicembre
-
-1990
-1995
-1994
-1988
-1987
-1994
-1993
-1988
-1995
-1994
-1998
-1992
-1990
-1996
-1986
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-54
-
-Prescrizioni tecniche uniformi per i veicoli a ruote,
-riconoscimento reciproco di omologazioni – Acc.
-
-0.741.411
-
-Regolamento n. 69 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione dei pannelli di contrassegno
-per veicoli lenti (a dipendenza della loro costruzione) e i loro rimorchi
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 69 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Belgio
-Croazia
-Danimarca
-Finlandia
-Germania
-Gran Bretagna
-Jugoslavia
-Norvegia
-Paesi Bassi
-Romania
-Russia
-Slovenia
-Svezia
-Svizzera
-
-15 maggio
-8 ottobre
-18 settembre
-12 settembre
-8 ottobre
-27 aprile
-18 agosto
-24 maggio
-15 maggio
-6 maggio
-8 aprile
-25 giugno
-11 novembre
-2 febbraio
-
-1987
-1991
-1987
-1988
-1993
-1990
-1990
-1993
-1987
-1996
-1996
-1991
-1988
-1996
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-55
-
-0.741.411
-
-Circolazione stradale
-
-Regolamento n. 70 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione dei pannelli di contrassegno
-per veicoli pesanti e lunghi
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 70 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Belgio
-Croazia
-Danimarca
-Finlandia
-Germania
-Gran Bretagna
-Italia
-Jugoslavia
-Paesi Bassi
-Romania
-Russia
-Slovenia
-Svezia
-Svizzera
-
-15 maggio
-8 ottobre
-6 agosto
-19 aprile
-26 settembre
-20 marzo
-21 agosto
-18 agosto
-15 maggio
-6 maggio
-8 aprile
-25 giugno
-11 novembre
-2 febbraio
-
-1987
-1991
-1990
-1994
-1993
-1990
-1988
-1990
-1987
-1996
-1996
-1991
-1988
-1996
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-56
-
-Prescrizioni tecniche uniformi per i veicoli a ruote,
-riconoscimento reciproco di omologazioni – Acc.
-
-0.741.411
-
-Regolamento n. 72 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione dei fari allo iodio (HS1) per luce
-anabbagliante asimmetrica e luce di profondità per motoveicoli
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione dei regolamento n. 72 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Belgio
-Finlandia
-Germania
-Gran Bretagna
-Italia
-Lussemburgo
-Paesi Bassi
-Romania
-Russia
-Svizzera
-
-7 agosto
-12 settembre
-19 aprile
-27 aprile
-15 febbraio
-28 agosto
-15 febbraio
-6 maggio
-8 aprile
-2 febbraio
-
-1990
-1988
-1994
-1990
-1988
-1990
-1988
-1996
-1996
-1996
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-57
-
-0.741.411
-
-Circolazione stradale
-
-Regolamento n. 73 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione dei veicoli commerciali, rimorchi e semirimorchi per quanto riguarda la loro protezione laterale
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 73 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Belgio
-Bielorussia
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Grecia
-Italia
-Jugoslavia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Svizzera
-Ungheria
-
-7 agosto
-2 luglio
-12 aprile
-23 luglio
-7 agosto
-1° gennaio
-3 dicembre
-3 luglio
-17 luglio
-21 gennaio
-24 maggio
-1° gennaio
-1° gennaio
-24 settembre
-8 aprile
-1° gennaio
-2 febbraio
-21 marzo
-
-1990
-1995
-1991
-1988
-1990
-1988
-1995
-1989
-1993
-1994
-1993
-1988
-1993
-1994
-1996
-1993
-1996
-1993
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-58
-
-Prescrizioni tecniche uniformi per i veicoli a ruote,
-riconoscimento reciproco di omologazioni – Acc.
-
-0.741.411
-
-Regolamento n. 76 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione dei fari a luce anabbagliante
-e luce di profondità per ciclomotori
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 76 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Belgio
-Finlandia
-Germania
-Gran Bretagna
-Paesi Bassi
-Romania
-Russia
-Svezia
-Svizzera
-Ungheria
-
-7 agosto
-12 settembre
-3 ottobre
-27 aprile
-4 luglio
-6 maggio
-8 aprile
-1° luglio
-2 febbraio
-6 gennaio
-
-1990
-1988
-1990
-1990
-1992
-1996
-1996
-1988
-1996
-1991
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-59
-
-0.741.411
-
-Circolazione stradale
-
-Regolamento n. 77 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione delle luci di posteggio
-per veicoli a motore
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 77 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Belgio
-Bielorussia
-Finlandia
-Francia
-Gran Bretagna
-Grecia
-Italia
-Lussemburgo
-Paesi Bassi
-Romania
-Russia
-Svizzera
-Ungheria
-
-19 dicembre
-2 luglio
-12 aprile
-30 settembre
-27 aprile
-3 dicembre
-17 settembre
-21 gennaio
-30 settembre
-24 settembre
-8 aprile
-2 febbraio
-6 gennaio
-
-1989
-1995
-1991
-1988
-1990
-1995
-1991
-1994
-1988
-1994
-1996
-1996
-1991
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-60
-
-Prescrizioni tecniche uniformi per i veicoli a ruote,
-riconoscimento reciproco di omologazioni – Acc.
-
-0.741.411
-
-Regolamento n. 79 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione dei veicoli per quanto riguarda
-il dispositivo di guida
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 79 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Belgio
-Bielorussia
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Grecia
-Italia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Svezia
-Svizzera
-Ungheria
-
-7 agosto
-2 luglio
-12 aprile
-1° dicembre
-9 febbraio
-1° dicembre
-3 dicembre
-3 luglio
-28 agosto
-24 maggio
-4 luglio
-1° gennaio
-24 settembre
-8 aprile
-1° gennaio
-16 agosto
-2 febbraio
-6 gennaio
-
-1990
-1995
-1991
-1988
-1992
-1988
-1995
-1989
-1990
-1993
-1992
-1993
-1994
-1996
-1993
-1993
-1996
-1991
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-61
-
-0.741.411
-
-Circolazione stradale
-
-Regolamento n. 82 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione dei fari con lampadina
-allo iodio (HS2) per ciclomotori
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 82 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Belgio
-Bielorussia
-Finlandia
-Gran Bretagna
-Lussemburgo
-Paesi Bassi
-Romania
-Russia
-Svezia
-Svizzera
-
-7 agosto
-2 luglio
-12 aprile
-3 settembre
-28 agosto
-17 marzo
-6 maggio
-8 aprile
-17 marzo
-2 febbraio
-
-1990
-1995
-1991
-1995
-1990
-1989
-1996
-1996
-1989
-1996
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-62
-
-Prescrizioni tecniche uniformi per i veicoli a ruote,
-riconoscimento reciproco di omologazioni – Acc.
-
-0.741.411
-
-Regolamento n. 83 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione dei veicoli per quanto
-riguarda l’emissione di materie inquinanti dal motore secondo le esigenze
-di consumo di carburante
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 83 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Belgio
-Bielorussia
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Grecia
-Italia
-Jugoslavia
-Lussemburgo
-Paesi Bassi
-Polonia
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Slovenia
-Spagna
-Svizzera
-Ungheria
-
-7 agosto
-2 luglio
-29 dicembre
-5 novembre
-5 novembre
-28 novembre
-3 dicembre
-18 dicembre
-20 luglio
-12 maggio
-5 novembre
-13 novembre
-1° gennaio
-24 settembre
-8 aprile
-1° gennaio
-1° ottobre
-23 luglio
-2 febbraio
-6 gennaio
-
-1990
-1995
-1995
-1989
-1989
-1989
-1995
-1989
-1991
-1991
-1989
-1992
-1993
-1994
-1996
-1993
-1994
-1991
-1996
-1991
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-63
-
-0.741.411
-
-Circolazione stradale
-
-Regolamento n. 84 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione dei veicoli muniti di un motore
-a combustione interna concernente la misurazione del consumo di carburante
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 84 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Austria
-Belgio
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Grecia
-Italia
-Jugoslavia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Polonia
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Slovenia
-Spagna
-Svizzera
-Ungheria
-
-29 dicembre
-17 maggio
-12 aprile
-15 luglio
-12 gennaio
-4 maggio
-3 dicembre
-15 luglio
-20 luglio
-25 agosto
-24 maggio
-4 luglio
-13 novembre
-1° gennaio
-24 settembre
-8 aprile
-1° gennaio
-1° ottobre
-21 gennaio
-2 febbraio
-21 marzo
-
-1990
-1992
-1991
-1990
-1992
-1991
-1995
-1990
-1991
-1992
-1993
-1992
-1992
-1993
-1994
-1996
-1993
-1994
-1995
-1996
-1993
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-64
-
-Prescrizioni tecniche uniformi per i veicoli a ruote,
-riconoscimento reciproco di omologazioni – Acc.
-
-0.741.411
-
-Regolamento n. 85 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione dei motori a combustione
-interna per la propulsione dei veicoli a motore delle classi M e N per quanto
-riguarda la misurazione della potenza utile
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 85 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Belgio
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Grecia
-Italia
-Jugoslavia
-Lussemburgo
-Norvegia
-Paesi Bassi
-Polonia
-Repubblica ceca
-Romania
-Russia
-Slovacchia
-Slovenia
-Spagna
-Svizzera
-Ungheria
-
-17 maggio
-12 aprile
-15 settembre
-15 giugno
-4 maggio
-3 dicembre
-15 settembre
-20 luglio
-8 marzo
-24 maggio
-4 luglio
-13 novembre
-1° gennaio
-24 settembre
-8 aprile
-1° gennaio
-1° ottobre
-21 gennaio
-2 febbraio
-21 marzo
-
-1992
-1991
-1990
-1992.
-1991
-1995
-1990
-1991
-1993
-1993
-1992
-1992
-1993
-1994
-1996
-1993
-1994
-1995
-1996
-1993
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-65
-
-0.741.411
-
-Circolazione stradale
-
-Regolamento n. 88 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione dei pneumatici retroriflettenti
-per veicoli a due ruote
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 88 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Belgio
-Finlandia
-Norvegia
-Paesi Bassi
-Svezia
-Svizzera
-
-10 aprile
-19 aprile
-24 maggio
-10 aprile
-16 agosto
-2 febbraio
-
-1991
-1994
-1993
-1991
-1993
-1996
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-66
-
-Prescrizioni tecniche uniformi per i veicoli a ruote,
-riconoscimento reciproco di omologazioni – Acc.
-
-0.741.411
-
-Regolamento n. 91 allegato all’accordo*
-Prescrizioni uniformi relative all’omologazione delle luci d’ingombro laterali
-per veicoli a motore e loro rimorchi
-Applicato dalla Svizzera dal 2 febbraio 1996
-
-Campo d’applicazione del regolamento n. 91 il 1° aprile 1996
-Stati partecipanti
-
-Data d’applicazione
-
-Finlandia
-Francia
-Germania
-Gran Bretagna
-Italia
-Paesi Bassi
-Repubblica ceca
-Russia
-Slovacchia
-Svezia
-Svizzera
-
-3 aprile
-13 dicembre
-3 luglio
-20 febbraio
-20 novembre
-15 ottobre
-26 maggio
-8 aprile
-15 ottobre
-15 ottobre
-2 febbraio
-
-1994
-1993
-1994
-1994
-1993
-1993
-1995
-1996
-1993
-1993
-1996
-
-* Il testo del Regolamento non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Può essere richiesto all’Ufficio federale di polizia, Divisione principale della circolazione
-stradale, 3003 Berna.
-
-67
-
-0.741.411
-
-68
-
-Circolazione stradale
