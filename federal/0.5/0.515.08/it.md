@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/335_335_335"
 title: "Convenzione del 13 gennaio 1993 sulla proibizione dello sviluppo, produzione, immagazzinaggio ed uso di armi chimiche e sulla loro distruzione (Convenzione sulle armi chimiche, CAC) (con allegati)"
 short: "CAC"
 lang: "it"
-version: "2006-01-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/335_335_335/20060105/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-335_335_335-20060105-it-pdf-a.pdf"
+version: "2007-03-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/335_335_335/20070326/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-335_335_335-20070326-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvata dall’Assemblea federale il 7 ottobre 19942
 Ratificata dalla Svizzera con strumento depositato il 10 marzo 1995
 Entrata in vigore per la Svizzera il 29 aprile 1997
 
-(Stato 7 marzo 2006)
+(Stato 6 aprile 2007)
 
 Preambolo
 Gli Stati Parti alla presente Convenzione,
@@ -2270,7 +2270,8 @@ il numero di registro del Chemical Abstracts Service, se attribuito.
 
 8
 
-Aggiornato dalla modifica entrata in vigore il 9 mar. 2000 (RU 2002 3836).
+Aggiornato dalle modificche entrate in vigore il 9 mar. 2000 (RU 2002 3836) e
+31 gen. 2005 (RU 2006 1879).
 
 41
 
@@ -4895,6 +4896,13 @@ distruzione ed uso di armi chimiche
 
 72. La conversione dell’impianto di produzione di armi chimiche dovrà essere
 terminata non oltre sei anni dopo l’entrata in vigore della presente Convenzione.
+72bis. Se uno Stato ratifica la presente Convenzione o vi aderisce dopo il periodo di
+sei anni previsto per la conversione ai sensi del paragrafo 72, il Consiglio, in occasione della sua seconda seduta ordinaria seguente, fissa una data limite per la presentazione di una domanda di conversione di un impianto di produzione di armi chimiche a scopi non proibiti dalla presente Convenzione. La Convenzione, nella
+decisione di approvazione di una tale domanda, conformemente al paragrafo 75,
+fissa il più breve termine possibile per la realizzazione della conversione. La conversione dovrà essere terminata il più presto possibile, e in ogni caso al più tardi sei
+anni dopo l’entrata in vigore della Convenzione per lo Stato parte interessato. Ad
+eccezione delle modifiche apportate dal presente paragrafo, si applicano tutte le
+disposizioni della sezione D della presente parte dell’Annesso sulla verifica.
 Decisioni del Consiglio Esecutivo e della Conferenza
 73. Al più tardi 90 giorni dopo che il Direttore Generale ha ricevuto la richiesta, il
 Segretariato Tecnico procede ad una ispezione iniziale dell’impianto. Lo scopo di
@@ -4919,6 +4927,12 @@ la richiesta, e determina le condizioni alle quali subordina la sua accettazione
 qualunque Stato Parte oppone obiezioni all’accettazione delle domande ed alle sue
 condizioni inerenti, saranno intraprese consultazioni tra gli Stati Parti aventi una
 durata non superiore a 90 giorni, al fine di ricercare una soluzione accettabile di
+91
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
 comune accordo. Al termine del suddetto periodo di consultazione, sarà adottata, il
 prima possibile, una decisione di merito riguardo alla richiesta, alle sue condizioni
 inerenti nonché ogni eventuale modifica proposta.
@@ -4927,13 +4941,6 @@ inerenti nonché ogni eventuale modifica proposta.
 alle quali la trasformazione e l’utilizzazione dell’impianto sono autorizzate, nonché
 le misure di verifica. La conversione non ha inizio fino a quando l’accordo
 d’impianto non è stato concluso.
-
-91
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
 Piani dettagliati di conversione
 77. Almeno 180 giorni prima della data alla quale si prevede che abbia inizio la
 conversione di un impianto di produzione di armi chimiche, lo Stato Parte fornirà al
@@ -4996,14 +5003,6 @@ per appropriata azione, in vista di agevolare la completa attuazione della prese
 Convenzione.
 80. Al fine di garantire che le disposizioni dell’Articolo V e della presente Parte
 siano attuate, saranno stabiliti di comune accordo piani combinati di conversione e
-di verifica tra il Consiglio Esecutivo e lo Stato Parte. La relativa approvazione dovrà
-essere fornita non meno di 60 giorni prima dell’inizio previsto della conversione.
-81. Ciascun membro del Consiglio Esecutivo può consultarsi con il Segretariato
-Tecnico su qualsiasi problema relativo alla pertinenza del piano combinato di conversione e di verifica. Se non vi sono obiezioni da parte di qualsiasi membro del
-Consiglio Esecutivo, il piano dovrà essere messo in azione.
-82. In caso di difficoltà, il Consiglio Esecutivo dovrà intraprendere consultazioni
-con lo Stato Parte per risolverle amichevolmente. Qualora le divergenze rimangano
-
 92
 
 Proibizione dello sviluppo, produzione, immagazzinaggio,
@@ -5011,6 +5010,13 @@ distruzione ed uso di armi chimiche
 
 0.515.08
 
+di verifica tra il Consiglio Esecutivo e lo Stato Parte. La relativa approvazione dovrà
+essere fornita non meno di 60 giorni prima dell’inizio previsto della conversione.
+81. Ciascun membro del Consiglio Esecutivo può consultarsi con il Segretariato
+Tecnico su qualsiasi problema relativo alla pertinenza del piano combinato di conversione e di verifica. Se non vi sono obiezioni da parte di qualsiasi membro del
+Consiglio Esecutivo, il piano dovrà essere messo in azione.
+82. In caso di difficoltà, il Consiglio Esecutivo dovrà intraprendere consultazioni
+con lo Stato Parte per risolverle amichevolmente. Qualora le divergenze rimangano
 irrisolte, esse dovranno essere deferite alla Conferenza. La soluzione di qualunque
 controversia relativa a metodi di conversione non dovrebbe ritardare l’attuazione di
 altri parti accettabili del piano di trasformazione.
@@ -7198,12 +7204,13 @@ sessione.
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-Campo d’applicazione il 5 gennaio 200610
+Campo d’applicazione il 6 aprile 200710
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Afghanistan
 Albania
 Algeria
 Andorra
@@ -7216,6 +7223,7 @@ Austria*
 Azerbaigian
 Bahrein
 Bangladesh
+Barbados
 Belarus
 Belgio*
 Belize
@@ -7233,15 +7241,13 @@ Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
+Centrafricana, Repubblica
 Ciad
 Cile
 Cina*
-Cipro
-Colombia
-Congo (Kinshasa)
-Corea (Sud)
-Costa Rica
 
+24 settembre
 11 maggio
 14 agosto
 27 febbraio
@@ -7254,6 +7260,7 @@ Costa Rica
 29 febbraio
 28 aprile
 25 aprile
+7 marzo
 11 luglio
 27 gennaio
 1° dicembre
@@ -7271,14 +7278,11 @@ Costa Rica
 16 settembre
 26 settembre
 10 ottobre
+6 marzo
+20 settembre
 13 febbraio
 12 luglio
 25 aprile
-28 agosto
-5 aprile
-12 ottobre
-28 aprile
-31 maggio
 
 10
 
@@ -7286,6 +7290,7 @@ Costa Rica
 
 Entrata in vigore
 
+2003
 1994
 1995
 2003 A
@@ -7298,6 +7303,7 @@ Entrata in vigore
 2000
 1997
 1997
+2007 A
 1996
 1997
 2003 A
@@ -7315,15 +7321,13 @@ Entrata in vigore
 1996
 1995
 2003
+1996
+2006
 2004
 1996
 1997
-1998
-2000
-2005
-1997
-1996
 
+24 ottobre
 29 aprile
 29 aprile
 29 marzo
@@ -7336,6 +7340,7 @@ Entrata in vigore
 30 marzo
 29 aprile
 29 aprile
+6 aprile
 29 aprile
 29 aprile
 31 dicembre
@@ -7353,15 +7358,16 @@ Entrata in vigore
 29 aprile
 29 aprile
 9 novembre
+29 aprile
+20 ottobre
 14 marzo
 29 aprile
 29 aprile
-27 settembre
-5 maggio
-11 novembre
-29 aprile
-29 aprile
 
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
+2003
 1997
 1997
 2003
@@ -7374,6 +7380,7 @@ Entrata in vigore
 2000
 1997
 1997
+2007
 1997
 1997
 2003
@@ -7391,17 +7398,11 @@ Entrata in vigore
 1997
 1997
 2003
+1997
+2006
 2004
 1997
 1997
-1998
-2000
-2005
-1997
-1997
-
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 0.515.08
 
@@ -7413,6 +7414,12 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Cipro
+Colombia
+Comore
+Congo (Kinshasa)
+Corea (Sud)
+Costa Rica
 Côte d’Ivoire
 Croazia
 Cuba*
@@ -7435,6 +7442,7 @@ Germania*
 Ghana
 Giamaica
 Giappone
+Gibuti
 Giordania
 Grecia*
 Grenada
@@ -7442,19 +7450,17 @@ Guatemala
 Guinea
 Guinea equatoriale
 Guyana
+Haiti
 Honduras
 India
 Indonesia
-Iran*
-Irlanda*
-Islanda
-Isole Marshall
-Italia*
-Kazakistan
-Kenya
-Kirghizistan
-Kiribati
 
+28 agosto
+5 aprile
+18 agosto
+12 ottobre
+28 aprile
+31 maggio
 18 dicembre
 23 maggio
 29 aprile
@@ -7477,6 +7483,7 @@ Kiribati
 9 luglio
 8 settembre
 15 settembre
+25 gennaio
 29 ottobre
 22 dicembre
 3 giugno
@@ -7484,21 +7491,19 @@ Kiribati
 9 giugno
 25 aprile
 12 settembre
+22 febbraio
 29 agosto
 3 settembre
 12 novembre
-3 novembre
-24 giugno
-28 aprile
-19 maggio
-8 dicembre
-23 marzo
-25 aprile
-29 settembre
-7 settembre
 
 Entrata in vigore
 
+1998
+2000
+2006
+2005
+1997
+1996
 1995
 1995
 1997
@@ -7521,6 +7526,7 @@ Entrata in vigore
 1997
 2000
 1995
+2006
 1997 A
 1994
 2005
@@ -7528,19 +7534,17 @@ Entrata in vigore
 1997
 1997
 1997
+2006
 2005
 1996
 1998
-1997
-1996
-1997
-2004
-1995
-2000
-1997
-2003
-2000 A
 
+27 settembre
+5 maggio
+17 settembre
+11 novembre
+29 aprile
+29 aprile
 29 aprile
 29 aprile
 29 maggio
@@ -7563,6 +7567,7 @@ Entrata in vigore
 8 agosto
 8 ottobre
 29 aprile
+24 febbraio
 28 novembre
 29 aprile
 3 luglio
@@ -7570,19 +7575,17 @@ Entrata in vigore
 9 luglio
 29 aprile
 12 ottobre
+24 marzo
 28 settembre
 29 aprile
 12 dicembre
-3 dicembre
-29 aprile
-29 aprile
-18 giugno
-29 aprile
-22 aprile
-29 aprile
-29 ottobre
-7 ottobre
 
+1998
+2000
+2006
+2005
+1997
+1997
 1997
 1997
 1997
@@ -7605,6 +7608,7 @@ Entrata in vigore
 1997
 2000
 1997
+2006
 1997
 1997
 2005
@@ -7612,18 +7616,10 @@ Entrata in vigore
 1997
 1997
 1997
+2006
 2005
 1997
 1998
-1997
-1997
-1997
-2004
-1997
-2000
-1997
-2003
-2000
 
 135
 
@@ -7636,10 +7632,20 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Iran*
+Irlanda*
+Islanda
+Isole Marshall
+Italia*
+Kazakistan
+Kenya
+Kirghizistan
+Kiribati
 Kuwait
 Laos
 Lesotho
 Lettonia
+Liberia
 Libia
 Liechtenstein
 Lituania
@@ -7659,6 +7665,7 @@ Micronesia
 Moldova
 Monaco
 Mongolia
+Montenegro
 Mozambico
 Namibia
 Nauru
@@ -7666,23 +7673,21 @@ Nepal
 Nicaragua
 Niger
 Nigeria
-Niue
-Norvegia
-Nuova Zelanda
-Isole Cook
-Oman
-Paesi Bassi
-Antille olandesi
-Aruba
-Pakistan*
-Palau
-Panama
-Papua Nuova Guinea
 
+3 novembre
+24 giugno
+28 aprile
+19 maggio
+8 dicembre
+23 marzo
+25 aprile
+29 settembre
+7 settembre
 29 maggio
 25 febbraio
 7 dicembre
 23 luglio
+23 febbraio
 6 gennaio
 24 novembre
 15 aprile
@@ -7702,6 +7707,7 @@ Papua Nuova Guinea
 8 luglio
 1° giugno
 17 gennaio
+23 ottobre
 15 agosto
 24 novembre
 12 novembre
@@ -7709,27 +7715,25 @@ Papua Nuova Guinea
 5 novembre
 9 aprile
 20 maggio
-21 aprile
-7 aprile
-15 luglio
-15 luglio
-8 febbraio
-30 giugno
-28 aprile
-28 aprile
-28 ottobre
-3 febbraio
-7 ottobre
-17 aprile
 
 136
 
 Entrata in vigore
 
 1997
+1996
+1997
+2004
+1995
+2000
+1997
+2003
+2000 A
+1997
 1997
 1994
 1996
+2006
 2004 A
 1999
 1998
@@ -7749,6 +7753,7 @@ Entrata in vigore
 1996
 1995
 1995
+2006 S
 2000 A
 1995
 2001
@@ -7756,23 +7761,21 @@ Entrata in vigore
 1999
 1997
 1999
-2005 A
-1994
-1996
-1994
-1995
-1995
-1997
-1997
-1997
-2003 A
-1998
-1996
 
+3 dicembre
+29 aprile
+29 aprile
+18 giugno
+29 aprile
+22 aprile
+29 aprile
+29 ottobre
+7 ottobre
 28 giugno
 29 aprile
 29 aprile
 29 aprile
+25 marzo
 5 febbraio
 24 dicembre
 15 maggio
@@ -7792,6 +7795,7 @@ Entrata in vigore
 29 aprile
 29 aprile
 29 aprile
+3 giugno
 14 settembre
 29 aprile
 12 dicembre
@@ -7799,23 +7803,21 @@ Entrata in vigore
 5 dicembre
 29 aprile
 19 giugno
-21 maggio
-29 aprile
-29 aprile
-29 aprile
-29 aprile
-29 aprile
-29 aprile
-29 aprile
-27 novembre
-5 marzo
-6 novembre
-29 aprile
 
 1997
 1997
 1997
+2004
 1997
+2000
+1997
+2003
+2000
+1997
+1997
+1997
+1997
+2006
 2004
 1999
 1998
@@ -7835,6 +7837,7 @@ Entrata in vigore
 1997
 1997
 1997
+2006
 2000
 1997
 2001
@@ -7842,18 +7845,6 @@ Entrata in vigore
 1999
 1997
 1999
-2005
-1997
-1997
-1997
-1997
-1997
-1997
-1997
-1997
-2003
-1998
-1997
 
 0.515.08
 
@@ -7867,6 +7858,18 @@ Adesione (A)
 
 Entrata in vigore
 
+Niue
+Norvegia
+Nuova Zelanda
+Isole Cook
+Oman
+Paesi Bassia
+Antille olandesi
+Aruba
+Pakistan*
+Palau
+Panama
+Papua Nuova Guinea
 Paraguay
 Perù
 Polonia
@@ -7882,6 +7885,7 @@ gruppo Pitcairn (Ducie,
 Oeno, Henderson e
 Pitcairn)
 Guernesey
+Isola di Man
 Isole Caimane
 Isole Falkland
 Isole Turche e Caicos
@@ -7894,7 +7898,174 @@ Cunha)
 Terra antartica britannica
 Territorio britannico
 dell’Oceano Indiano
-Repubblica Ceca
+
+21 aprile
+7 aprile
+15 luglio
+15 luglio
+8 febbraio
+30 giugno
+28 aprile
+28 aprile
+28 ottobre
+3 febbraio
+7 ottobre
+17 aprile
+1° dicembre
+20 luglio
+23 agosto
+10 settembre
+3 settembre
+13 maggio
+26 ottobre
+26 ottobre
+26 ottobre
+
+2005 A
+1994
+1996
+1994
+1995
+1995
+1997
+1997
+1997
+2003 A
+1998
+1996
+1994
+1995
+1995
+1996
+1997
+1996
+2005
+2005
+2005
+
+21 maggio
+29 aprile
+29 aprile
+29 aprile
+29 aprile
+29 aprile
+29 aprile
+29 aprile
+27 novembre
+5 marzo
+6 novembre
+29 aprile
+29 aprile
+29 aprile
+29 aprile
+29 aprile
+3 ottobre
+29 aprile
+26 ottobre
+26 ottobre
+26 ottobre
+
+2005
+1997
+1997
+1997
+1997
+1997
+1997
+1997
+1997
+2003
+1998
+1997
+1997
+1997
+1997
+1997
+1997
+1997
+2005
+2005
+2005
+
+26 ottobre
+
+2005
+
+26 ottobre
+
+2005
+
+26 ottobre
+26 ottobre
+26 ottobre
+26 ottobre
+26 ottobre
+26 ottobre
+26 ottobre
+26 ottobre
+26 ottobre
+
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+
+26 ottobre
+26 ottobre
+26 ottobre
+26 ottobre
+26 ottobre
+26 ottobre
+26 ottobre
+26 ottobre
+26 ottobre
+
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+
+26 ottobre
+26 ottobre
+
+2005
+2005
+
+26 ottobre
+26 ottobre
+
+2005
+2005
+
+26 ottobre
+
+2005
+
+26 ottobre
+
+2005
+
+137
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
 Romania
 Ruanda
 Russia
@@ -7908,179 +8079,7 @@ Santa Sede*
 São Tomé e Príncipe
 Seicelle
 Senegal
-
-1° dicembre
-20 luglio
-23 agosto
-10 settembre
-3 settembre
-13 maggio
-26 ottobre
-26 ottobre
-26 ottobre
-
-1994
-1995
-1995
-1996
-1997
-1996
-2005
-2005
-2005
-
-29 aprile
-29 aprile
-29 aprile
-29 aprile
-3 ottobre
-29 aprile
-26 ottobre
-26 ottobre
-26 ottobre
-
-1997
-1997
-1997
-1997
-1997
-1997
-2005
-2005
-2005
-
-26 ottobre
-
-2005
-
-26 ottobre
-
-2005
-
-26 ottobre
-26 ottobre
-26 ottobre
-26 ottobre
-26 ottobre
-26 ottobre
-26 ottobre
-26 ottobre
-
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-
-26 ottobre
-26 ottobre
-26 ottobre
-26 ottobre
-26 ottobre
-26 ottobre
-26 ottobre
-26 ottobre
-
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-
-26 ottobre
-26 ottobre
-
-2005
-2005
-
-26 ottobre
-26 ottobre
-
-2005
-2005
-
-26 ottobre
-6 marzo
-15 febbraio
-31 marzo
-5 novembre
-21 maggio
-9 aprile
-18 settembre
-23 settembre
-27 settembre
-10 dicembre
-12 maggio
-9 settembre
-7 aprile
-20 luglio
-
-2005
-1996
-1995
-2004
-1997
-2004
-1997
-2002
-2004
-2002
-1999
-1999
-2003
-1993
-1998
-
-26 ottobre
-29 aprile
-29 aprile
-30 aprile
-5 dicembre
-20 giugno
-29 aprile
-18 ottobre
-23 ottobre
-27 ottobre
-9 gennaio
-11 giugno
-9 ottobre
-29 aprile
-19 agosto
-
-2005
-1997
-1997
-2004
-1997
-2004
-1997
-2002
-2004
-2002
-2000
-1999
-2003
-1997
-1998
-
-137
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-
-Serbia e Montenegro
+Serbia
 Sierra Leone
 Singapore
 Slovacchia
@@ -8108,14 +8107,20 @@ Tuvalu
 Ucraina
 Uganda
 Ungheria
-Uruguay
-Uzbekistan
-Vanuatu
-Venezuela
-Yemen
-Zambia
-Zimbabwe
 
+15 febbraio
+31 marzo
+5 novembre
+21 maggio
+9 aprile
+18 settembre
+23 settembre
+27 settembre
+10 dicembre
+12 maggio
+9 settembre
+7 aprile
+20 luglio
 20 aprile
 30 settembre
 21 maggio
@@ -8144,20 +8149,24 @@ Zimbabwe
 16 ottobre
 30 novembre
 31 ottobre
-6 ottobre
-23 luglio
-16 settembre
-3 dicembre
-2 ottobre
-9 febbraio
-25 aprile
-
-*
 
 138
 
 Entrata in vigore
 
+1995
+2004
+1997
+2004
+1997
+2002
+2004
+2002
+1999
+1999
+2003
+1993
+1998
 2000 A
 2004
 1997
@@ -8186,14 +8195,20 @@ Entrata in vigore
 1998
 2001
 1996
-1994
-1996
-2005 A
-1997
-2000
-2001
-1997
 
+29 aprile
+30 aprile
+5 dicembre
+20 giugno
+29 aprile
+18 ottobre
+23 ottobre
+27 ottobre
+9 gennaio
+11 giugno
+9 ottobre
+29 aprile
+19 agosto
 20 maggio
 30 ottobre
 20 giugno
@@ -8222,14 +8237,20 @@ Entrata in vigore
 15 novembre
 30 dicembre
 29 aprile
-29 aprile
-29 aprile
-16 ottobre
-2 gennaio
-1° novembre
-11 marzo
-29 aprile
 
+1997
+2004
+1997
+2004
+1997
+2002
+2004
+2002
+2000
+1999
+2003
+1997
+1998
 2000
 2004
 1997
@@ -8258,9 +8279,63 @@ Entrata in vigore
 1998
 2001
 1997
+
+0.515.08
+
+Proibizione dello sviluppo, produzione, immagazzinaggio,
+distruzione ed uso di armi chimiche
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Uruguay
+Uzbekistan
+Vanuatu
+Venezuela
+Vietnam
+Yemen
+Zambia
+Zimbabwe
+
+6 ottobre
+23 luglio
+16 settembre
+3 dicembre
+30 settembre
+2 ottobre
+9 febbraio
+25 aprile
+
+*
+
+a
+
+Entrata in vigore
+
+1994
+1996
+2005 A
+1997
+1998
+2000
+2001
+1997
+
+29 aprile
+29 aprile
+16 ottobre
+2 gennaio
+30 ottobre
+1° novembre
+11 marzo
+29 aprile
+
 1997
 1997
 2005
+1998
 1998
 2000
 2001
@@ -8270,3 +8345,12 @@ Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono consultare sul sito internet dell’Organizzazione delle Nazioni Unite:
 http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico
 (DDIP), Sezione trattati internazionali, 3003 Berna.
+Al Regno in Europa.
+
+139
+
+0.515.08
+
+140
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
