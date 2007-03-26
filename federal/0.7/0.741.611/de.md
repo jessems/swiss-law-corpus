@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1970/851_851_851"
 title: "Übereinkommen vom 19. Mai 1956 über den Beförderungsvertrag im internationalen Strassengüterverkehr (CMR) (mit Unterzeichnungsprotokoll)"
 short: "CMR"
 lang: "de"
-version: "2005-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/851_851_851/20050420/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-851_851_851-20050420-de-pdf-a.pdf"
+version: "2007-03-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/851_851_851/20070327/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-851_851_851-20070327-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 4. Dezember 19692
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Februar 1970
 In Kraft getreten für die Schweiz am 28. Mai 1970
 
-(Stand am 24. Mai 2005)
+(Stand am 17. Mai 2007)
 
 Präambel
 Die Vertragsparteien
@@ -44,11 +44,11 @@ der Parteien.
 3. Dieses Übereinkommen gilt auch dann, wenn in seinen Geltungsbereich fallende
 Beförderungen von Staaten oder von staatlichen Einrichtungen oder Organisationen
 durchgeführt werden.
-4. Dieses Übereinkommen gilt nicht:
 
 AS 1970 851; BBl 1969 I 773
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der
+entsprechenden Ausgabe dieser Sammlung.
 2
 AS 1970 850
 
@@ -58,6 +58,7 @@ AS 1970 850
 
 Strassenverkehr
 
+4. Dieses Übereinkommen gilt nicht:
 a)
 
 für Beförderungen, die nach den Bestimmungen internationaler Postübereinkommen durchgeführt werden;
@@ -95,14 +96,17 @@ Kapitel II
 Haftung des Frachtführers für andere Personen
 Art. 3
 Der Frachtführer haftet, soweit dieses Übereinkommen anzuwenden ist, für Handlungen und Unterlassungen seiner Bediensteten und aller anderen Personen, deren er
-sich bei Ausführung der Beförderung bedient, wie für eigene Handlungen und Unterlassungen, wenn diese Bediensteten oder anderen Personen in Ausübung ihrer
-Verrichtungen handeln.
+sich bei Ausführung der Beförderung bedient, wie für eigene Handlungen und
+
 2
 
 Beförderungsvertrag
 im internationalen Strassengüterverkehr (CMR) – Übereink.
 
 0.741.611
+
+Unterlassungen, wenn diese Bediensteten oder anderen Personen in Ausübung ihrer
+Verrichtungen handeln.
 
 Kapitel III
 Abschluss und Ausführung des Beförderungsvertrages
@@ -159,6 +163,11 @@ i)
 
 die mit der Beförderung verbundenen Kosten (Fracht, Nebengebühren, Zölle
 und andere Kosten, die vom Vertragsabschluss bis zur Ablieferung anfallen);
+3
+
+0.741.611
+
+Strassenverkehr
 
 j)
 
@@ -168,11 +177,6 @@ k)
 
 die Angabe, dass die Beförderung trotz einer gegenteiligen Abmachung den
 Bestimmungen dieses Übereinkommens unterliegt.
-3
-
-0.741.611
-
-Strassenverkehr
 
 2. Zutreffendenfalls muss der Frachtbrief ferner folgende Angaben enthalten:
 a)
@@ -211,7 +215,8 @@ Art. 7
 entstehen, dass folgende Angaben unrichtig oder unvollständig sind:
 a)
 
-die in Artikel 6 Absatz 1 Buchstaben b, d, e, f, g, h und j bezeichneten Angaben;
+die in Artikel 6 Absatz 1 Buchstaben b, d, e, f, g, h und j bezeichneten
+Angaben;
 
 b)
 
@@ -242,10 +247,6 @@ den äusseren Zustand des Gutes und seiner Verpackung.
 2. Stehen dem Frachtführer keine angemessenen Mittel zur Verfügung, um die
 Richtigkeit der in Absatz 1 Buchstabe a bezeichneten Angaben zu überprüfen, so
 trägt er im Frachtbrief Vorbehalte ein, die zu begründen sind. Desgleichen hat er
-Vorbehalte zu begründen, die er hinsichtlich des äusseren Zustandes des Gutes und
-seiner Verpackung macht. Die Vorbehalte sind für den Absender nicht verbindlich,
-es sei denn, dass er sie im Frachtbrief ausdrücklich anerkannt hat.
-
 4
 
 Beförderungsvertrag
@@ -253,6 +254,9 @@ im internationalen Strassengüterverkehr (CMR) – Übereink.
 
 0.741.611
 
+Vorbehalte zu begründen, die er hinsichtlich des äusseren Zustandes des Gutes und
+seiner Verpackung macht. Die Vorbehalte sind für den Absender nicht verbindlich,
+es sei denn, dass er sie im Frachtbrief ausdrücklich anerkannt hat.
 3. Der Absender kann vom Frachtführer verlangen, dass dieser das Rohgewicht oder
 die anders angegebene Menge des Gutes überprüft. Er kann auch verlangen, dass der
 Frachtführer den Inhalt der Frachtstücke überprüft. Der Frachtführer hat Anspruch
@@ -280,16 +284,17 @@ und diesem alle erforderlichen Auskünfte zu erteilen.
 aus dem Fehlen, der Unvollständigkeit oder Unrichtigkeit der Urkunden und Angaben entstehenden Schäden, es sei denn, dass den Frachtführer ein Verschulden trifft.
 3. Der Frachtführer haftet wie ein Kommissionär für die Folgen des Verlustes oder
 der unrichtigen Verwendung der im Frachtbrief bezeichneten und diesem beigegebenen oder dem Frachtführer ausgehändigten Urkunden, er hat jedoch keinen höheren Schadenersatz zu leisten als bei Verlust des Gutes.
-Art. 12
-1. Der Absender ist berechtigt, über das Gut zu verfügen. Er kann insbesondere
-verlangen, dass der Frachtführer das Gut nicht weiterbefördert, den für die Ablieferung vorgesehenen Ort ändert oder das Gut einem anderen als dem im Frachtbrief
-angegebenen Empfänger abliefert.
+
 5
 
 0.741.611
 
 Strassenverkehr
 
+Art. 12
+1. Der Absender ist berechtigt, über das Gut zu verfügen. Er kann insbesondere
+verlangen, dass der Frachtführer das Gut nicht weiterbefördert, den für die Ablieferung vorgesehenen Ort ändert oder das Gut einem anderen als dem im Frachtbrief
+angegebenen Empfänger abliefert.
 2. Dieses Recht erlischt, sobald die zweite Ausfertigung des Frachtbriefes dem
 Empfänger übergeben ist oder dieser sein Recht nach Artikel 13 Absatz 1 geltend
 macht. Von diesem Zeitpunkt an hat der Frachtführer den Weisungen des Empfängers nachzukommen.
@@ -309,8 +314,9 @@ Schäden zu ersetzen, die durch die Ausführung der Weisungen entstehen;
 
 b)
 
-die Ausführung der Weisungen muss zu dem Zeitpunkt, in dem sie die Person erreichen, die sie ausführen soll, möglich sein und darf weder den gewöhnlichen Betrieb des Unternehmens des Frachtführers hemmen noch die
-Absender oder Empfänger anderer Sendungen schädigen;
+die Ausführung der Weisungen muss zu dem Zeitpunkt, in dem sie die Person erreichen, die sie ausführen soll, möglich sein und darf weder den
+gewöhnlichen Betrieb des Unternehmens des Frachtführers hemmen noch
+die Absender oder Empfänger anderer Sendungen schädigen;
 
 c)
 
@@ -328,9 +334,6 @@ Art. 13
 Empfänger berechtigt, vom Frachtführer zu verlangen, dass ihm gegen Empfangsbestätigung die zweite Ausfertigung des Frachtbriefes übergeben und das Gut abgeliefert wird. Ist der Verlust des Gutes festgestellt oder ist das Gut innerhalb der in
 Artikel 19 vorgesehenen Frist nicht angekommen, so kann der Empfänger die Rechte aus dem Beförderungsvertrage im eigenen Namen gegen den Frachtführer geltend
 machen.
-2. Der Empfänger, der die ihm nach Absatz 1 zustehenden Rechte geltend macht,
-hat den Gesamtbetrag der aus dem Frachtbrief hervorgehenden Kosten zu zahlen.
-Bei Streitigkeiten hierüber ist der Frachtführer zur Ablieferung des Gutes nur verpflichtet, wenn ihm der Empfänger Sicherheit leistet.
 
 6
 
@@ -339,6 +342,9 @@ im internationalen Strassengüterverkehr (CMR) – Übereink.
 
 0.741.611
 
+2. Der Empfänger, der die ihm nach Absatz 1 zustehenden Rechte geltend macht,
+hat den Gesamtbetrag der aus dem Frachtbrief hervorgehenden Kosten zu zahlen.
+Bei Streitigkeiten hierüber ist der Frachtführer zur Ablieferung des Gutes nur verpflichtet, wenn ihm der Empfänger Sicherheit leistet.
 Art. 14
 1. Wenn aus irgendeinem Grunde vor Ankunft des Gutes an dem für die Ablieferung vorgesehenen Ort die Erfüllung des Vertrages zu den im Frachtbrief festgelegten Bedingungen unmöglich ist oder unmöglich wird, hat der Frachtführer Weisungen des nach Artikel 12 über das Gut Verfügungsberechtigten einzuholen.
 2. Gestatten die Umstände jedoch eine von den im Frachtbrief festgelegten Bedingungen abweichende Ausführung der Beförderung und konnte der Frachtführer
@@ -368,18 +374,17 @@ bleibt mit den aus dem Frachtbrief hervorgehenden Ansprüchen sowie mit allen
 anderen Kosten belastet.
 3. Der Frachtführer kann, ohne Weisungen des Verfügungsberechtigten abzuwarten,
 den Verkauf des Gutes veranlassen, wenn es sich um verderbliche Waren handelt
-oder der Zustand des Gutes eine solche Massnahme rechtfertigt, oder wenn die
-Kosten der Verwahrung in keinem Verhältnis zum Wert des Gutes stehen. Er kann
-auch in anderen Fällen den Verkauf des Gutes veranlassen, wenn er innerhalb einer
-angemessenen Frist gegenteilige Weisungen des Verfügungsberechtigten, deren
-Ausführung ihm billigerweise zugemutet werden kann, nicht erhält.
-
 7
 
 0.741.611
 
 Strassenverkehr
 
+oder der Zustand des Gutes eine solche Massnahme rechtfertigt, oder wenn die
+Kosten der Verwahrung in keinem Verhältnis zum Wert des Gutes stehen. Er kann
+auch in anderen Fällen den Verkauf des Gutes veranlassen, wenn er innerhalb einer
+angemessenen Frist gegenteilige Weisungen des Verfügungsberechtigten, deren
+Ausführung ihm billigerweise zugemutet werden kann, nicht erhält.
 4. Wird das Gut auf Grund der Bestimmungen dieses Artikels verkauft, so ist der
 Erlös nach Abzug der auf dem Gut lastenden Kosten dem Verfügungsberechtigten
 zur Verfügung zu stellen. Wenn diese Kosten höher sind als der Erlös, kann der
@@ -415,20 +420,22 @@ Fehlen oder Mängel der Verpackung, wenn die Güter ihrer Natur nach bei
 fehlender oder mangelhafter Verpackung Verlusten oder Beschädigungen
 ausgesetzt sind;
 
+Beförderungsvertrag
+im internationalen Strassengüterverkehr (CMR) – Übereink.
+
+0.741.611
+
 c)
 
-Behandlung, Verladen, Verstauen oder Ausladen des Gutes durch den Absender, den Empfänger oder Dritte, die für den Absender oder Empfänger
+Behandlung, Verladen, Verstauen oder Ausladen des Gutes durch den
+Absender, den Empfänger oder Dritte, die für den Absender oder Empfänger
 handeln;
 
 d)
 
 natürliche Beschaffenheit gewisser Güter, derzufolge sie gänzlichem oder
-teilweisem Verlust oder Beschädigung, insbesondere durch Bruch, Rost, inneren Verderb, Austrocknen, Auslaufen, normalen Schwund oder Einwirkung von Ungeziefer oder Nagetieren, ausgesetzt sind;
-
-Beförderungsvertrag
-im internationalen Strassengüterverkehr (CMR) – Übereink.
-
-0.741.611
+teilweisem Verlust oder Beschädigung, insbesondere durch Bruch, Rost,
+inneren Verderb, Austrocknen, Auslaufen, normalen Schwund oder Einwirkung von Ungeziefer oder Nagetieren, ausgesetzt sind;
 
 e)
 
@@ -466,18 +473,18 @@ Eine Überschreitung der Lieferfrist liegt vor, wenn das Gut nicht innerhalb der
 vereinbarten Frist abgeliefert worden ist oder, falls keine Frist vereinbart worden ist,
 die tatsächliche Beförderungsdauer unter Berücksichtigung der Umstände, bei
 teilweiser Beladung insbesondere unter Berücksichtigung der unter gewöhnlichen
-Umständen für die Zusammenstellung von Gütern zwecks vollständiger Beladung
-benötigten Zeit, die Frist überschreitet, die vernünftigerweise einem sorgfältigen
-Frachtführer zuzubilligen ist.
-Art. 20
-1. Der Verfügungsberechtigte kann das Gut, ohne weitere Beweise erbringen zu
-müssen, als verloren betrachten, wenn es nicht binnen dreissig Tagen nach Ablauf
 9
 
 0.741.611
 
 Strassenverkehr
 
+Umständen für die Zusammenstellung von Gütern zwecks vollständiger Beladung
+benötigten Zeit, die Frist überschreitet, die vernünftigerweise einem sorgfältigen
+Frachtführer zuzubilligen ist.
+Art. 20
+1. Der Verfügungsberechtigte kann das Gut, ohne weitere Beweise erbringen zu
+müssen, als verloren betrachten, wenn es nicht binnen dreissig Tagen nach Ablauf
 der vereinbarten Lieferfrist oder, falls keine Frist vereinbart worden ist, nicht binnen
 sechzig Tagen nach der Übernahme des Gutes durch den Frachtführer abgeliefert
 worden ist.
@@ -508,11 +515,6 @@ anderen Mitteln zu beweisen, dass der Frachtführer die genaue Art der mit der
 Beförderung der Güter verbundenen Gefahren gekannt hat.
 2. Gefährliche Güter, deren Gefährlichkeit der Frachtführer nicht im Sinne des
 Absatzes 1 gekannt hat, kann der Frachtführer jederzeit und überall ohne Schadenersatzpflicht ausladen, vernichten oder unschädlich machen; der Absender haftet
-darüber hinaus für alle durch die Übergabe dieser Güter zur Beförderung oder durch
-ihre Beförderung entstehenden Kosten und Schäden.
-Art. 23
-1. Hat der Frachtführer auf Grund der Bestimmungen dieses Übereinkommens für
-gänzlichen oder teilweisen Verlust des Gutes Schadenersatz zu leisten, so wird die
 
 10
 
@@ -521,6 +523,11 @@ im internationalen Strassengüterverkehr (CMR) – Übereink.
 
 0.741.611
 
+darüber hinaus für alle durch die Übergabe dieser Güter zur Beförderung oder durch
+ihre Beförderung entstehenden Kosten und Schäden.
+Art. 23
+1. Hat der Frachtführer auf Grund der Bestimmungen dieses Übereinkommens für
+gänzlichen oder teilweisen Verlust des Gutes Schadenersatz zu leisten, so wird die
 Entschädigung nach dem Wert des Gutes am Ort und zur Zeit der Übernahme zur
 Beförderung berechnet.
 2. Der Wert des Gutes bestimmt sich nach dem Börsenpreis, mangels eines solchen
@@ -545,16 +552,10 @@ angewendeten Bewertungsmethode errechnet, die an dem betreffenden Tag für seine
 Operationen und Transaktionen gilt. Der in Sonderziehungsrechten ausgedrückte
 Wert der Landeswährung eines Staates, der nicht Mitglied des Internationalen Währungsfonds ist, wird auf eine von diesem Staat bestimmte Weise errechnet.
 8.5 Dessen ungeachtet kann ein Staat, der nicht Mitglied des Internationalen Währungsfonds ist und dessen Recht die Anwendung des Absatzes 7 nicht zulässt, bei
-der Ratifikation des Protokolls zum CMR6 oder dem Beitritt zu jenem Protokoll oder
-jederzeit danach erklären, dass sich der in seinem Hoheitsgebiet geltende Haftungshöchstbetrag des Absatzes 3 auf 25 Werteinheiten beläuft. Die in diesem Absatz
-genannte Werteinheit entspricht 10/31 Gramm Gold von 900/1000 Feingehalt. Die
-Umrechnung des Betrags nach diesem Absatz in die Landeswährung erfolgt nach
-dem Recht des betreffenden Staates.
 
 3
 4
 5
-6
 
 Fassung gemäss Art. 2 Ziff. 1 des Prot. zum CMR vom 5. Juli 1978, in Kraft für die
 Schweiz seit 8. Jan. 1984 (SR 0.741.611.1).
@@ -562,7 +563,6 @@ Eingefügt durch Art. 2 Ziff. 2 des Prot. zum CMR vom 5. Juli 1978, in Kraft fü
 Schweiz seit 8. Jan. 1984 (SR 0.741.611.1).
 Eingefügt durch Art. 2 Ziff. 2 des Prot. zum CMR vom 5. Juli 1978, in Kraft für die
 Schweiz seit 8. Jan. 1984 (SR 0.741.611.1).
-SR 0.741.611.1
 
 11
 
@@ -570,6 +570,11 @@ SR 0.741.611.1
 
 Strassenverkehr
 
+der Ratifikation des Protokolls zum CMR6 oder dem Beitritt zu jenem Protokoll oder
+jederzeit danach erklären, dass sich der in seinem Hoheitsgebiet geltende Haftungshöchstbetrag des Absatzes 3 auf 25 Werteinheiten beläuft. Die in diesem Absatz
+genannte Werteinheit entspricht 10/31 Gramm Gold von 900/1000 Feingehalt. Die
+Umrechnung des Betrags nach diesem Absatz in die Landeswährung erfolgt nach
+dem Recht des betreffenden Staates.
 9.7 Die in Absatz 7 letzter Satz genannte Berechnung und die in Absatz 8 genannte
 Umrechnung erfolgen in der Weise, dass der Betrag nach Absatz 3, in der Landeswährung des Staates ausgedrückt, soweit wie möglich dem dort in Rechnungseinheiten ausgedrückten tatsächlichen Wert entspricht. Die Staaten teilen dem Generalsekretär der Vereinten Nationen die Art der Berechnung nach Absatz 7 oder das
 Ergebnis der Umrechnung nach Absatz 8 bei der Hinterlegung einer der in Artikel 3
@@ -577,8 +582,9 @@ des Protokolls zum CMR genannten Urkunden sowie immer dann mit, wenn sich die
 Berechnungsart oder das Umrechnungsergebnis ändert.
 Art. 24
 Der Absender kann gegen Zahlung eines zu vereinbarenden Zuschlages zur Fracht
-einen Wert des Gutes im Frachtbrief angeben, der den in Artikel 23 Absatz 3 bestimmten Höchstbetrag übersteigt; in diesem Fall tritt der angegebene Betrag an die
-Stelle des Höchstbetrages.
+einen Wert des Gutes im Frachtbrief angeben, der den in Artikel 23 Absatz 3
+bestimmten Höchstbetrag übersteigt; in diesem Fall tritt der angegebene Betrag an
+die Stelle des Höchstbetrages.
 Art. 25
 1. Bei Beschädigung hat der Frachtführer den Betrag der Wertverminderung zu
 zahlen, die unter Zugrundelegung des nach Artikel 23 Absätze 1, 2 und 4 festgestellten Wertes des Gutes berechnet wird.
@@ -597,16 +603,13 @@ Art. 26
 1. Der Absender kann gegen Zahlung eines zu vereinbarenden Zuschlages zur
 Fracht für den Fall des Verlustes oder der Beschädigung und für den Fall der Überschreitung der vereinbarten Lieferfrist durch Eintragung in den Frachtbrief den
 Betrag eines besonderen Interesses an der Lieferung festlegen.
-2. Ist ein besonderes Interesse an der Lieferung angegeben worden, so kann unabhängig von der Entschädigung nach den Artikeln 23, 24 und 25 der Ersatz des Weiteren bewiesenen Schadens bis zur Höhe des als Interesse angegebenen Betrages
-beansprucht werden.
-Art. 27
-1. Der Verfügungsberechtigte kann auf die ihm gewährte Entschädigung Zinsen in
-Höhe von fünf Prozent jährlich verlangen. Die Zinsen laufen von dem Tage der
-schriftlichen Reklamationen gegenüber dem Frachtführer oder, wenn keine Reklamation vorausging, vom Tage der Klageerhebung an.
+
+6
 7
 
 12
 
+SR 0.741.611.1
 Eingefügt durch Art. 2 Ziff. 2 des Prot. zum CMR vom 5. Juli 1978, in Kraft für die
 Schweiz seit 8. Jan. 1984 (SR 0.741.611.1).
 
@@ -615,6 +618,12 @@ im internationalen Strassengüterverkehr (CMR) – Übereink.
 
 0.741.611
 
+2. Ist ein besonderes Interesse an der Lieferung angegeben worden, so kann unabhängig von der Entschädigung nach den Artikeln 23, 24 und 25 der Ersatz des Weiteren bewiesenen Schadens bis zur Höhe des als Interesse angegebenen Betrages
+beansprucht werden.
+Art. 27
+1. Der Verfügungsberechtigte kann auf die ihm gewährte Entschädigung Zinsen in
+Höhe von fünf Prozent jährlich verlangen. Die Zinsen laufen von dem Tage der
+schriftlichen Reklamationen gegenüber dem Frachtführer oder, wenn keine Reklamation vorausging, vom Tage der Klageerhebung an.
 2. Wird die Entschädigung auf Grund von Rechnungsgrössen ermittelt, die nicht in
 der Währung des Landes ausgedrückt sind, in dem die Zahlung beansprucht wird, so
 ist die Umrechnung nach dem Tageskurs am Zahlungsort der Entschädigung vorzunehmen.
@@ -625,7 +634,8 @@ dem anzuwendenden Recht zur Erhebung ausservertraglicher Ansprüche führen, so
 kann sich der Frachtführer demgegenüber auf die Bestimmungen dieses Übereinkommens berufen, die seine Haftung ausschliessen oder den Umfang der zu leistenden Entschädigung bestimmen oder begrenzen.
 2. Werden Ansprüche aus ausservertraglicher Haftung für Verlust, Beschädigung
 oder Überschreitung der Lieferfrist gegen eine der Personen erhoben, für die der
-Frachtführer nach Artikel 3 haftet, so kann sich auch diese Person auf die Bestimmungen dieses Übereinkommens berufen, die die Haftung des Frachtführers ausschliessen oder den Umfang der zu leistenden Entschädigung bestimmen oder begrenzen.
+Frachtführer nach Artikel 3 haftet, so kann sich auch diese Person auf die Bestimmungen dieses Übereinkommens berufen, die die Haftung des Frachtführers ausschliessen oder den Umfang der zu leistenden Entschädigung bestimmen oder
+begrenzen.
 Art. 29
 1. Der Frachtführer kann sich auf die Bestimmungen dieses Kapitels, die seine
 Haftung ausschliessen oder begrenzen oder die Beweislast umkehren, nicht berufen,
@@ -637,6 +647,12 @@ sich auch die Bediensteten oder sonstigen Personen hinsichtlich ihrer persönlic
 Haftung nicht auf die in Absatz 1 bezeichneten Bestimmungen dieses Kapitels
 berufen.
 
+13
+
+0.741.611
+
+Strassenverkehr
+
 Kapitel V
 Reklamationen und Klagen
 Art. 30
@@ -644,12 +660,6 @@ Art. 30
 Frachtführer zu überprüfen und ohne unter Angaben allgemeiner Art über den Verlust oder die Beschädigung an den Frachtführer Vorbehalte zu richten, so wird bis
 zum Beweise des Gegenteils vermutet, dass der Empfänger das Gut in dem im
 Frachtbrief beschriebenen Zustand erhalten hat; die Vorbehalte müssen, wenn es
-13
-
-0.741.611
-
-Strassenverkehr
-
 sich um äusserlich erkennbare Verluste oder Beschädigungen handelt, spätestens bei
 der Ablieferung des Gutes oder, wenn es sich um äusserlich nicht erkennbare Verluste oder Beschädigungen handelt, spätestens binnen sieben Tagen, Sonntage und
 gesetzliche Feiertage nicht mitgerechnet, nach der Ablieferung gemacht werden. Die
@@ -681,6 +691,14 @@ der Ort der Übernahme des Gutes oder der für die Ablieferung vorgesehene
 Ort liegt.
 
 Andere Gerichte können nicht angerufen werden.
+
+14
+
+Beförderungsvertrag
+im internationalen Strassengüterverkehr (CMR) – Übereink.
+
+0.741.611
+
 2. Ist ein Verfahren bei einem nach Absatz 1 zuständigen Gericht wegen einer
 Streitigkeit im Sinne des genannten Absatzes anhängig oder ist durch ein solches
 Gericht in einer solchen Streitsache ein Urteil erlassen worden, so kann eine neue
@@ -690,16 +708,7 @@ worden ist, in dem Staat nicht vollstreckt werden kann, in dem die neue Klage
 erhoben wird.
 3. Ist in einer Streitsache im Sinne des Absatzes 1 ein Urteil eines Gerichtes eines
 Vertragsstaates in diesem Staat vollstreckbar geworden, so wird es auch in allen
-anderen Vertragsstaaten vollstreckbar, sobald die in dem jeweils in Betracht kom-
-
-14
-
-Beförderungsvertrag
-im internationalen Strassengüterverkehr (CMR) – Übereink.
-
-0.741.611
-
-menden Staat hierfür vorgeschriebenen Formerfordernisse erfüllt sind. Diese Formerfordernisse dürfen zu keiner sachlichen Nachprüfung führen.
+anderen Vertragsstaaten vollstreckbar, sobald die in dem jeweils in Betracht kommenden Staat hierfür vorgeschriebenen Formerfordernisse erfüllt sind. Diese Formerfordernisse dürfen zu keiner sachlichen Nachprüfung führen.
 4. Die Bestimmungen des Absatzes 3 gelten für Urteile im kontradiktorischen
 Verfahren, für Versäumnisurteile und für gerichtliche Vergleiche, jedoch nicht für
 nur vorläufig vollstreckbare Urteile sowie nicht für Verurteilungen, durch die dem
@@ -728,15 +737,9 @@ dem Abschluss des Beförderungsvertrages.
 
 Der Tag, an dem die Verjährung beginnt, wird bei der Berechnung der Frist nicht
 mitgerechnet.
-2. Die Verjährung wird durch eine schriftliche Reklamation bis zu dem Tage gehemmt, an dem der Frachtführer die Reklamation schriftlich zurückweist und die
+2. Die Verjährung wird durch eine schriftliche Reklamation bis zu dem Tage
+gehemmt, an dem der Frachtführer die Reklamation schriftlich zurückweist und die
 beigefügten Belege zurücksendet. Wird die Reklamation teilweise anerkannt, so
-läuft die Verjährung nur für den noch streitigen Teil der Reklamation weiter. Der
-Beweis für den Empfang der Reklamation oder der Antwort sowie für die Rückgabe
-der Belege obliegt demjenigen, der sich darauf beruft. Weitere Reklamationen, die
-denselben Anspruch zum Gegenstand haben, hemmen die Verjährung nicht.
-3. Unbeschadet der Bestimmungen des Absatzes 2 gilt für die Hemmung der Verjährung das Recht des angerufenen Gerichtes. Dieses Recht gilt auch für die Unterbrechung der Verjährung.
-4. Verjährte Ansprüche können auch nicht im Wege der Widerklage oder der Einrede geltend gemacht werden.
-
 8
 
 Fassung für Österreich: «Ab- oder Zurückweisung».
@@ -747,6 +750,12 @@ Fassung für Österreich: «Ab- oder Zurückweisung».
 
 Strassenverkehr
 
+läuft die Verjährung nur für den noch streitigen Teil der Reklamation weiter. Der
+Beweis für den Empfang der Reklamation oder der Antwort sowie für die Rückgabe
+der Belege obliegt demjenigen, der sich darauf beruft. Weitere Reklamationen, die
+denselben Anspruch zum Gegenstand haben, hemmen die Verjährung nicht.
+3. Unbeschadet der Bestimmungen des Absatzes 2 gilt für die Hemmung der Verjährung das Recht des angerufenen Gerichtes. Dieses Recht gilt auch für die Unterbrechung der Verjährung.
+4. Verjährte Ansprüche können auch nicht im Wege der Widerklage oder der Einrede geltend gemacht werden.
 Art. 33
 Der Beförderungsvertrag kann eine Bestimmung enthalten, durch die die Zuständigkeit eines Schiedsgerichtes begründet wird, jedoch nur, wenn die Bestimmung
 vorsieht, dass das Schiedsgericht dieses Übereinkommen anzuwenden hat.
@@ -770,14 +779,6 @@ Ersatzansprüche wegen eines Verlustes, einer Beschädigung oder einer Überschr
 einem Verfahren wegen eines auf Grund desselben Beförderungsvertrages erhobenen Anspruches, nur gegen den ersten, den letzten oder denjenigen Frachtführer
 geltend gemacht werden, der den Teil der Beförderung ausgeführt hat, in dessen
 Verlauf das Ereignis eingetreten ist, das den Verlust, die Beschädigung oder die
-Überschreitung der Lieferfrist verursacht hat; ein und dieselbe Klage kann gegen
-mehrere Frachtführer gerichtet sein.
-Art. 37
-Einem Frachtführer, der auf Grund der Bestimmungen dieses Übereinkommens eine
-Entschädigung gezahlt hat, steht der Rückgriff hinsichtlich der Entschädigung, der
-Zinsen und der Kosten gegen die an der Beförderung beteiligten Frachtführer nach
-folgenden Bestimmungen zu:
-
 16
 
 Beförderungsvertrag
@@ -785,6 +786,13 @@ im internationalen Strassengüterverkehr (CMR) – Übereink.
 
 0.741.611
 
+Überschreitung der Lieferfrist verursacht hat; ein und dieselbe Klage kann gegen
+mehrere Frachtführer gerichtet sein.
+Art. 37
+Einem Frachtführer, der auf Grund der Bestimmungen dieses Übereinkommens eine
+Entschädigung gezahlt hat, steht der Rückgriff hinsichtlich der Entschädigung, der
+Zinsen und der Kosten gegen die an der Beförderung beteiligten Frachtführer nach
+folgenden Bestimmungen zu:
 a)
 
 der Frachtführer, der den Verlust oder die Beschädigung verursacht hat, hat
@@ -823,18 +831,18 @@ kann gegen alle beteiligten Frachtführer gerichtet sein.
 3. Die Bestimmungen des Artikels 31 Absätze 3 und 4 gelten auch für Urteile über
 die Rückgriffsansprüche nach den Artikeln 37 und 38.
 4. Die Bestimmungen des Artikels 32 gelten auch für Rückgriffsansprüche zwischen Frachtführern. Die Verjährung beginnt jedoch entweder mit dem Tage des
+17
+
+0.741.611
+
+Strassenverkehr
+
 Eintrittes der Rechtskraft eines Urteils über die nach den Bestimmungen dieses
 Übereinkommens zu zahlende Entschädigung oder, wenn ein solches rechtskräftiges
 Urteil nicht vorliegt, mit dem Tage der tatsächlichen Zahlung.
 Art. 40
 Den Frachtführern steht es frei, untereinander Vereinbarungen zu treffen, die von
 den Artikeln 37 und 38 abweichen.
-
-17
-
-0.741.611
-
-Strassenverkehr
 
 Kapitel VII
 Nichtigkeit von den Übereinkommen
@@ -860,10 +868,6 @@ Inkrafttreten werden.
 4. Dieses Übereinkommen ist zu ratifizieren.
 5. Die Ratifikation oder der Beitritt erfolgt durch Hinterlegung einer Urkunde beim
 Generalsekretär der Vereinten Nationen.
-Art. 43
-1. Dieses Übereinkommen tritt am neunzigsten Tage nach Hinterlegung der Ratifikations- oder Beitrittsurkunden durch fünf der in Artikel 42 Absatz 1 bezeichneten
-Staaten in Kraft.
-2. Dieses Übereinkommen tritt für jeden Staat, der nach Hinterlegung der Ratifikations- oder Beitrittsurkunden durch fünf Staaten ratifiziert oder beitritt, am neunzigsten Tage nach Hinterlegung seiner Ratifikations- oder Beitrittsurkunde in Kraft.
 
 18
 
@@ -872,6 +876,10 @@ im internationalen Strassengüterverkehr (CMR) – Übereink.
 
 0.741.611
 
+Art. 43
+1. Dieses Übereinkommen tritt am neunzigsten Tage nach Hinterlegung der Ratifikations- oder Beitrittsurkunden durch fünf der in Artikel 42 Absatz 1 bezeichneten
+Staaten in Kraft.
+2. Dieses Übereinkommen tritt für jeden Staat, der nach Hinterlegung der Ratifikations- oder Beitrittsurkunden durch fünf Staaten ratifiziert oder beitritt, am neunzigsten Tage nach Hinterlegung seiner Ratifikations- oder Beitrittsurkunde in Kraft.
 Art. 44
 1. Jede Vertragspartei kann dieses Übereinkommen durch Notifizierung an den
 Generalsekretär der Vereinten Nationen kündigen.
@@ -900,6 +908,13 @@ die Auslegung oder Anwendung dieses Übereinkommens, die von den Parteien
 durch Verhandlung oder auf anderem Wege nicht geregelt werden kann, wird auf
 Antrag einer der beteiligten Vertragsparteien dem Internationalen Gerichtshof zur
 Entscheidung vorgelegt.
+
+19
+
+0.741.611
+
+Strassenverkehr
+
 Art. 48
 1. Jede Vertragspartei kann bei der Unterzeichnung, bei der Ratifikation oder bei
 dem Beitritt zu diesem Übereinkommen erklären, dass sie sich durch den Artikel 47
@@ -908,13 +923,6 @@ sind gegenüber jeder Vertragspartei, die einen solchen Vorbehalt gemacht hat, d
 den Artikel 47 nicht gebunden.
 2. Jede Vertragspartei, die einen Vorbehalt nach Absatz 1 gemacht hat, kann diesen
 Vorbehalt jederzeit durch Notifizierung an den Generalsekretär der Vereinten Nationen zurückziehen.
-
-19
-
-0.741.611
-
-Strassenverkehr
-
 3. Andere Vorbehalte zu diesem Übereinkommen sind nicht zulässig.
 Art. 49
 1. Sobald dieses Übereinkommen drei Jahre lang in Kraft ist, kann jede Vertragspartei durch Notifizierung an den Generalsekretär der Vereinten Nationen die Einberufung einer Konferenz zur Revision des Übereinkommens verlangen. Der Generalsekretär wird dieses Verlangen allen Vertragsparteien mitteilen und eine
@@ -932,6 +940,9 @@ Art. 50
 Ausser den in Artikel 49 vorgesehenen Mitteilungen notifiziert der Generalsekretär
 der Vereinten Nationen den in Artikel 42 Absatz 1 bezeichneten Staaten sowie den
 Staaten, die auf Grund des Artikels 42 Absatz 2 Vertragsparteien geworden sind,
+
+20
+
 a)
 
 die Ratifikationen und Beitritte nach Artikel 42;
@@ -958,27 +969,31 @@ f)
 den Eingang der Erklärungen und Notifizierungen nach Artikel 48 Absätze 1
 und 2.
 
-Art. 51
-Nach dem 31. August 1956 wird die Urschrift dieses Übereinkommens beim Generalsekretär der Vereinten Nationen hinterlegt, der allen in Artikel 42 Absätze 1 und 2
-bezeichneten Staaten beglaubigte Abschriften übersendet.
-Zu Urkund dessen haben die hierzu gehörig bevollmächtigten Unterzeichneten
-dieses Übereinkommen unterschrieben.
-
-20
-
 Beförderungsvertrag
 im internationalen Strassengüterverkehr (CMR) – Übereink.
 
 0.741.611
 
+Art. 51
+Nach dem 31. August 1956 wird die Urschrift dieses Übereinkommens beim Generalsekretär der Vereinten Nationen hinterlegt, der allen in Artikel 42 Absätze 1 und 2
+bezeichneten Staaten beglaubigte Abschriften übersendet.
+Zu Urkund dessen haben die hierzu gehörig bevollmächtigten Unterzeichneten
+dieses Übereinkommen unterschrieben.
 Geschehen zu Genf am neunzehnten Mai neunzehnhundertsechsundfünfzig in einer
 einzigen Originalausfertigung in englischer und französischer Sprache, wobei jeder
 Wortlaut gleichermassen verbindlich ist.
 (Es folgen die Unterschriften)
 
+21
+
+0.741.611
+
+Strassenverkehr
+
 Unterzeichnungsprotokoll
 Bei der Unterzeichnung des Übereinkommens über den Beförderungsvertrag im
-internationalen Strassengüterverkehr haben sich die gehörig bevollmächtigten Unterzeichneten auf folgende Feststellung und Erklärung geeinigt:
+internationalen Strassengüterverkehr haben sich die gehörig bevollmächtigten
+Unterzeichneten auf folgende Feststellung und Erklärung geeinigt:
 1. Dieses Übereinkommen gilt nicht für Beförderungen zwischen dem Vereinigten
 Königreich von Grossbritannien und Nordirland einerseits und der Republik Irland
 andererseits.
@@ -992,13 +1007,14 @@ einzigen Originalausfertigung in englischer und französischer Sprache, wobei je
 Wortlaut gleichermassen verbindlich ist.
 (Es folgen die Unterschriften)
 
-21
+22
 
 0.741.611
 
-Strassenverkehr
+Beförderungsvertrag
+im internationalen Strassengüterverkehr (CMR) – Übereink.
 
-Geltungsbereich am 20. April 2005
+Geltungsbereich am 17. Mai 20079
 Vertragsstaaten
 
 Ratifikation
@@ -1006,8 +1022,11 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Albanien
+Armenien
+Aserbaidschan
 Belarus
 Belgien
 Bosnien und Herzegowina
@@ -1026,13 +1045,15 @@ Kasachstan
 Kirgisistan
 Kroatien
 Lettland
+Libanon
 Litauen
 Luxemburg
 Marokko*
 Mazedonien
 Moldau
 Mongolei
-Niederlande*
+Montenegro
+Niederlandea
 Norwegen
 Österreich
 Polen
@@ -1040,16 +1061,12 @@ Portugal
 Rumänien*
 Russland*
 Schweden
-Schweiz
-Serbien und Montenegro
-Slowakei
-Slowenien
-Spanien*
-Tadschikistan
-Tschechische Republik
-Tunesien
-Turkmenistan
 
+20. Juli
+2006 B
+9. Juni
+2006 B
+18. September 2006 B
 5. April
 1993 B
 18. September 1962
@@ -1082,6 +1099,8 @@ Turkmenistan
 1992 N
 14. Januar
 1994 B
+22. März
+2006 B
 17. März
 1993 B
 20. April
@@ -1093,6 +1112,8 @@ Turkmenistan
 26. Mai
 1993 B
 18. September 2003 B
+23. Oktober
+2006 N
 27. September 1960
 1. Juli
 1969 B
@@ -1106,23 +1127,11 @@ Turkmenistan
 2. September 1983 B
 2. April
 1969
-27. Februar
-1970
-12. März
-2001 N
-28. Mai
-1993 N
-6. Juli
-1992 N
-12. Februar
-1974 B
-11. September 1996 B
-2. Juni
-1993 N
-24. Januar
-1994 B
-18. September 1996 B
 
+18. Oktober
+2006
+7. September 2006
+17. Dezember 2006
 4. Juli
 1993
 17. Dezember 1962
@@ -1154,6 +1163,8 @@ Turkmenistan
 1991
 14. April
 1994
+20. Juni
+2006
 15. Juni
 1993
 19. Juli
@@ -1164,6 +1175,8 @@ Turkmenistan
 24. August
 1993
 17. Dezember 2003
+3. Juni
+2006
 2. Juli
 1961
 29. September 1969
@@ -1176,6 +1189,79 @@ Turkmenistan
 1. Dezember 1983
 1. Juli
 1969
+
+9
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
+23
+
+0.741.611
+
+Strassenverkehr
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
+
+Schweiz
+Serbien
+Slowakei
+Slowenien
+Spanien*
+Tadschikistan
+Tschechische Republik
+Tunesien
+Türkei*
+Turkmenistan
+Ukraine*
+Ungarn*
+Usbekistan
+Vereinigtes Königreich
+Gibraltar
+Guernsey
+Insel Man
+Zypern
+
+27. Februar
+1970
+12. März
+2001 N
+28. Mai
+1993 N
+6. Juli
+1992 N
+12. Februar
+1974 B
+11. September 1996 B
+2. Juni
+1993 N
+24. Januar
+1994 B
+2. August
+1995 B
+18. September 1996 B
+16. Februar
+2007 B
+29. April
+1970 B
+28. September 1995 B
+21. Juli
+1967 B
+31. Oktober
+1968
+3. März
+1972
+12. November 1969
+2. Juli
+2003 B
+
 28. Mai
 1970
 27. April
@@ -1191,50 +1277,11 @@ Turkmenistan
 1993
 24. April
 1994
-17. Dezember 1996
-
-22
-
-0.741.611
-
-Beförderungsvertrag
-im internationalen Strassengüterverkehr (CMR) – Übereink.
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-
-In-Kraft-Treten
-
-Türkei*
-Ungarn*
-Usbekistan
-Vereinigtes Königreich
-Gibraltar
-Guernsey
-Insel Man
-Zypern
-
-2. August
-1995 B
-29. April
-1970 B
-28. September 1995 B
-21. Juli
-1967 B
-31. Oktober
-1968
-3. März
-1972
-12. November 1969
-2. Juli
-2003 B
-
 31. Oktober
 1995
+17. Dezember 1996
+17. Mai
+2007
 28. Juli
 1970
 27. Dezember 1995
@@ -1248,17 +1295,15 @@ Zypern
 1970
 30. September 2003
 
+a
+
 *
-
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-
-23
-
-0.741.611
 
 24
 
-Strassenverkehr
+Für das Königreich in Europa.
+Vorbehalte und Erklärungen
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
