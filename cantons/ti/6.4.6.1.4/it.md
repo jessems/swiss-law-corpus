@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "6.4.6.1.4"
 title: "Decreti esecutivi in materia tariffale non inseriti nella Raccolta delle leggi"
 lang: "it"
-version: "2006-10-10"
-source: "https://www.lexfind.ch/tolv/123824/it"
+version: "2007-03-27"
+source: "https://www.lexfind.ch/tolv/123825/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22271"
 format: "pdf"
 ---
@@ -161,5 +161,22 @@ Bellinzona, l’Organizzazione sociopsichiatrica cantonale (OSC), Mendrisio e sa
 DE conc. la modiﬁca dell’Allegato 2 alla convenzione stipulata tra l’Ente ospedaliero cantonale (EOC) e
 santésuisse, per il sistema di fatturazione secondo APDRG e per le tariﬀe di riabilitazione - 10 ottobre 2006
 (BU 2006, 484).
+DE conc. il valore del punto TarMed ambulatoriale con gli Istituti di cura privati facenti parte
+dell’Associazione cliniche private ticinesi (ACPT) - 21 novembre 2006 (BU 2007, 63).
+DE conc. la convenzione sottoscritta tra il Servizio Unity Care, Ascona e santésuisse per la retribuzione
+delle prestazioni di assistenza e cura a domicilio riconosciute secondo LAMal - 27 marzo 2007 (BU 2007,
+148).
+DE conc. la convenzione sottoscritta tra il servizio Internursing SA; Lugano e santésuisse per la retribuzione
+delle prestazioni di assistenza e cura a domicilio riconosciute secondo LAMal - 27 marzo 2007 (BU 2007,
+160).
+DE conc. la convenzione sottoscritta tra il Servizio di assistenza a domicilio per città e campagna SA,
+Savosa e santésuisse per la retribuzione delle prestazioni di assistenza e cura a domicilio riconosciute
+secondo LAMal - 27 marzo 2007 (BU 2007, 172).
+DE conc. la convenzione sottoscritta tra il Servizio Sollievo Sagl, Odogno e santésuisse per la retribuzione
+delle prestazioni di assistenza e cura a domicilio riconosciute secondo LAMal - 27 marzo 2007 (BU 2007,
+184).
+DE conc. la convenzione sottoscritta tra il Servizio tiCure Sagl, Massagno e santésuisse per la retribuzione
+delle prestazioni di assistenza e cura a domicilio riconosciute secondo LAMal - 27 marzo 2007 (BU 2007,
+196).
 NB: I seguenti DE non sono inseriti nella Raccolta leggi, il testo completo può essere richiesto all’Uﬃcio
 della legislazione e delle pari opportunità a Bellinzona - tel. 091/814.30.10.
