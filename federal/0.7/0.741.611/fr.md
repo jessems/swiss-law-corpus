@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1970/851_851_851"
 title: "Convention du 19 mai 1956 relative au contrat de transport international de marchandises par route (CMR) (avec prot. de signature)"
 short: "CMR"
 lang: "fr"
-version: "2005-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/851_851_851/20050420/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-851_851_851-20050420-fr-pdf-a.pdf"
+version: "2007-03-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/851_851_851/20070327/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-851_851_851-20070327-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvée par l’Assemblée fédérale le 4 décembre 19691
 Instrument de ratification déposé par la Suisse le 27 février 1970
 Entrée en vigueur pour la Suisse le 28 mai 1970
 
-(Etat le 24 mai 2005)
+(Etat le 17 mai 2007)
 
 Préambule
 Les Parties contractantes,
@@ -38,12 +38,11 @@ Art. 1
 1. La présente Convention s’applique à tout contrat de transport de marchandises
 par route à titre onéreux au moyen de véhicules, lorsque le lieu de la prise en charge
 de la marchandise et le lieu prévu pour la livraison, tels qu’ils sont indiqués au
-contrat, sont situés dans deux pays différents dont l’un au moins est un pays
-contractant. Il en est ainsi quels que soient le domicile et la nationalité des parties.
+contrat, sont situés dans deux pays différents dont l’un au moins est un pays contractant. Il en est ainsi quels que soient le domicile et la nationalité des parties.
 2. Pour l’application de la présente Convention, il faut entendre par «véhicules» les
 automobiles, les véhicules articulés, les remorques et les semi-remorques, tels qu’ils
-sont définis par l’art. 4 de la Convention sur la circulation routière en date du 19
-septembre 1949.
+sont définis par l’art. 4 de la Convention sur la circulation routière en date du
+19 septembre 1949.
 3. La présente Convention s’applique même si les transports rentrant dans son
 champ d’application sont effectués par des Etats ou par des institutions ou organisations gouvernementales.
 
@@ -71,10 +70,8 @@ c)
 aux transports de déménagement.
 
 5. Les Parties contractantes s’interdisent d’apporter par voie d’accords particuliers
-conclus entre deux ou plusieurs d’entre elles toute modification à la présente
-Convention, sauf pour soustraire à son empire leur trafic frontalier ou pour autoriser
-dans les transports empruntant exclusivement leur territoire l’emploi de la lettre de
-voiture représentative de la marchandise.
+conclus entre deux ou plusieurs d’entre elles toute modification à la présente Convention, sauf pour soustraire à son empire leur trafic frontalier ou pour autoriser dans
+les transports empruntant exclusivement leur territoire l’emploi de la lettre de voiture représentative de la marchandise.
 Art. 2
 1. Si le véhicule contenant les marchandises est transporté par mer, chemin de fer,
 voie navigable intérieure ou air sur une partie du parcours, sans rupture de charge
@@ -114,9 +111,8 @@ transport qui reste soumis aux dispositions de la présente Convention.
 Art. 5
 1. La lettre de voiture est établie en trois exemplaires originaux signés par
 l’expéditeur et par le transporteur, ces signatures pouvant être imprimées ou remplacées par les timbres de l’expéditeur et du transporteur si la législation du pays où la
-lettre de voiture est établie le permet. Le premier exemplaire est remis à
-l’expéditeur, le deuxième accompagne la marchandise et le troisième est retenu par
-le transporteur.
+lettre de voiture est établie le permet. Le premier exemplaire est remis à l’expéditeur, le deuxième accompagne la marchandise et le troisième est retenu par le
+transporteur.
 2. Lorsque la marchandise à transporter doit être chargée dans des véhicules différents, ou lorsqu’il s’agit de différentes espèces de marchandises ou de lots distincts,
 l’expéditeur ou le transporteur a le droit d’exiger l’établissement d’autant de lettres
 de voiture qu’il doit être utilisé de véhicules ou qu’il y a d’espèces ou de lots de
@@ -147,7 +143,8 @@ le nom et l’adresse du destinataire;
 f)
 
 la dénomination courante de la nature de la marchandise et le mode
-d’emballage, et, pour les marchandises dangereuses, leur dénomination généralement reconnue;
+d’emballage, et, pour les marchandises dangereuses, leur dénomination
+généralement reconnue;
 
 g)
 
@@ -256,7 +253,8 @@ Contrat de transport international de marchandises – conv.
 n’engagent pas l’expéditeur, si celui-ci ne les a pas expressément acceptées sur la
 lettre de voiture.
 3. L’expéditeur a le droit d’exiger la vérification par le transporteur du poids brut ou
-de la quantité autrement exprimée de la marchandise. Il peut aussi exiger la vérification du contenu des colis. Le transporteur peut réclamer le paiement des frais de vérification. Le résultat des vérifications est consigné sur la lettre de voiture.
+de la quantité autrement exprimée de la marchandise. Il peut aussi exiger la vérification du contenu des colis. Le transporteur peut réclamer le paiement des frais de
+vérification. Le résultat des vérifications est consigné sur la lettre de voiture.
 Art. 9
 1. La lettre de voiture fait foi, jusqu’à preuve du contraire, des conditions du contrat
 et de la réception de la marchandise par le transporteur.
@@ -342,18 +340,16 @@ Art. 14
 à la lettre de voiture est ou devient impossible avant l’arrivée de la marchandise au
 lieu prévu pour la livraison, le transporteur est tenu de demander des instructions à la
 personne qui a le droit de disposer de la marchandise conformément à l’art. 12.
-2. Toutefois, si les circonstances permettent l’exécution du transport dans des
-conditions différentes de celles prévues à la lettre de voiture et si le transporteur n’a
-pu obtenir en temps utile les instructions de la personne qui a le droit de disposer de
-la marchandise conformément à l’art. 12, il prend les mesures qui lui paraissent les
+2. Toutefois, si les circonstances permettent l’exécution du transport dans des conditions différentes de celles prévues à la lettre de voiture et si le transporteur n’a pu
+obtenir en temps utile les instructions de la personne qui a le droit de disposer de la
+marchandise conformément à l’art. 12, il prend les mesures qui lui paraissent les
 meilleures dans l’intérêt de la personne ayant le droit de disposer de la marchandise.
 Art. 15
 1. Lorsque, après l’arrivée de la marchandise au lieu de destination, il se présente
 des empêchements à la livraison, le transporteur demande des instructions à
 l’expéditeur. Si le destinataire refuse la marchandise, l’expéditeur a le droit de disposer de celle-ci sans avoir à produire le premier exemplaire de la lettre de voiture.
 2. Même s’il a refusé la marchandise, le destinataire peut toujours en demander la
-livraison tant que le transporteur n’a pas reçu d’instructions contraires de
-l’expéditeur.
+livraison tant que le transporteur n’a pas reçu d’instructions contraires de l’expéditeur.
 3. Si l’empêchement à la livraison se présente après que, conformément au droit
 qu’il détient en vertu de l’art. 12, par. 3, le destinataire a donné l’ordre de livrer la
 marchandise à une autre personne, le destinataire est substitué à l’expéditeur, et cette
@@ -390,8 +386,10 @@ Chapitre IV
 Responsabilité du transporteur
 Art. 17
 1. Le transporteur est responsable de la perte totale ou partielle, ou de l’avarie, qui
-se produit entre le moment de la prise en charge de la marchandise et celui de la livraison, ainsi que du retard à la livraison.
-2. Le transporteur est déchargé de cette responsabilité si la perte, l’avarie ou le retard a eu pour cause une faute de l’ayant droit, un ordre de celui-ci ne résultant pas
+se produit entre le moment de la prise en charge de la marchandise et celui de la
+livraison, ainsi que du retard à la livraison.
+2. Le transporteur est déchargé de cette responsabilité si la perte, l’avarie ou le
+retard a eu pour cause une faute de l’ayant droit, un ordre de celui-ci ne résultant pas
 d’une faute du transporteur, un vice propre de la marchandise, ou des circonstances
 que le transporteur ne pouvait pas éviter et aux conséquences desquelles il ne pouvait pas obvier.
 3. Le transporteur ne peut exciper, pour se décharger de sa responsabilité, ni des
@@ -507,17 +505,22 @@ Art. 23
 perte totale ou partielle de la marchandise est mise à la charge du transporteur, cette
 indemnité est calculée d’après la valeur de la marchandise au lieu et à l’époque de la
 prise en charge.
-2. La valeur de la marchandise est déterminée d’après le cours en bourse ou, à défaut, d’après le prix courant sur le marché ou, à défaut de l’un et de l’autre, d’après
-la valeur usuelle des marchandises de même nature et qualité.
+2. La valeur de la marchandise est déterminée d’après le cours en bourse ou, à
+défaut, d’après le prix courant sur le marché ou, à défaut de l’un et de l’autre,
+d’après la valeur usuelle des marchandises de même nature et qualité.
+3.2 Toutefois, l’indemnité ne peut dépasser 8,33 unités de compte par kilogramme
+du poids brut manquant.
+2
 
 10
+
+Nouvelle teneur selon l’art. 2 ch. 1 du prot. du 5 juillet 1978, en vigueur pour la Suisse
+depuis le 8 janv. 1984 (RS 0.741.611.1).
 
 Contrat de transport international de marchandises – conv.
 
 0.741.611
 
-3.2 Toutefois, l’indemnité ne peut dépasser 8,33 unités de compte par kilogramme
-du poids brut manquant.
 4. Sont en outre remboursés le prix du transport, les droits de douane et les autres
 frais encourus à l’occasion du transport de la marchandise, en totalité en cas de perte
 totale, et au prorata en cas de perte partielle; d’autres dommages-intérêts ne sont pas
@@ -530,11 +533,11 @@ conformément aux art. 24 et 26.
 7.3 L’unité de compte mentionnée dans la présente Convention est le Droit de tirage
 spécial tel que défini par le Fonds monétaire international. Le montant visé au par. 3
 du présent article est converti dans la monnaie nationale de l’Etat dont relève le tribunal saisi du litige sur la base de la valeur de cette monnaie à la date du jugement
-ou à la date adoptée d’un commun accord par les parties. La valeur, en Droit de tirage spécial, de la monnaie nationale d’un Etat qui est membre du Fonds monétaire
-international, est calculée selon la méthode d’évaluation appliquée par le Fonds monétaire international à la date en question pour ses propres opérations et transactions.
-La valeur, en Droit de tirage spécial, de la monnaie nationale d’un Etat qui n’est pas
-membre du Fonds monétaire international, est calculée de la façon déterminée par
-cet Etat.
+ou à la date adoptée d’un commun accord par les parties. La valeur, en Droit de
+tirage spécial, de la monnaie nationale d’un Etat qui est membre du Fonds monétaire
+international, est calculée selon la méthode d’évaluation appliquée par le Fonds
+monétaire international à la date en question pour ses propres opérations et transactions. La valeur, en Droit de tirage spécial, de la monnaie nationale d’un Etat qui
+n’est pas membre du Fonds monétaire international, est calculée de la façon déterminée par cet Etat.
 8.4 Toutefois, un Etat qui n’est pas membre du Fonds monétaire international et
 dont la législation ne permet pas d’appliquer les dispositions du par. 7 du présent
 article peut, au moment de la ratification du Protocole à la CMR5 ou de l’adhésion à
@@ -543,14 +546,13 @@ monétaires. L’unité monétaire dont il est question dans le présent paragra
 en monnaie nationale du montant indiqué dans le présent paragraphe s’effectue
 conformément à la législation de l’Etat concerné.
 9.6 Le calcul mentionné à la dernière phrase du par. 7, et de la conversion mentionnée au par. 8, du présent article doivent être faits de façon à exprimer en monnaie
-nationale de l’Etat la même valeur réelle, dans la mesure du possible, que celle exprimée en unités de compte au par. 3 du présent article. Lors du dépôt d’un instrument visé à l’art. 3 du Protocole à la CMR et chaque fois qu’un changement se pro2
-3
+nationale de l’Etat la même valeur réelle, dans la mesure du possible, que celle
+exprimée en unités de compte au par. 3 du présent article. Lors du dépôt d’un instrument visé à l’art. 3 du Protocole à la CMR et chaque fois qu’un changement se produit dans leur méthode de calcul ou dans la valeur de leur monnaie nationale par
+rapport à l’unité de compte ou à l’unité monétaire, les Etats communiquent au Secrétaire général de l’Organisation des Nations Unies leur méthode de calcul confor3
 4
 5
 6
 
-Nouvelle teneur selon l’art. 2 ch. 1 du prot. du 5 juillet 1978, en vigueur pour la Suisse
-depuis le 8 janv. 1984 (RS 0.741.611.1).
 Introduit par l’art. 2 ch. du prot. du 5 juillet 1978, en vigueur pour la Suisse depuis le
 8 janv. 1984 (RS 0.741.611.1).
 Introduit par l’art. 2 ch. du prot. du 5 juillet 1978, en vigueur pour la Suisse depuis le
@@ -565,8 +567,7 @@ Introduit par l’art. 2 ch. du prot. du 5 juillet 1978, en vigueur pour la Suis
 
 Circulation routière
 
-duit dans leur méthode de calcul ou dans la valeur de leur monnaie nationale par
-rapport à l’unité de compte ou à l’unité monétaire, les Etats communiquent au Secrétaire général de l’Organisation des Nations Unies leur méthode de calcul conformément au par. 7, ou les résultats de la conversion conformément au par. 8, du présent article, selon le cas.
+mément au par. 7, ou les résultats de la conversion conformément au par. 8, du présent article, selon le cas.
 Art. 24
 L’expéditeur peut déclarer dans la lettre de voiture, contre paiement d’un supplément de prix à convenir, une valeur de la marchandise excédant la limite mentionnée
 au par. 3 de l’art. 23 et, dans ce cas, le montant déclaré se substitue à cette limite.
@@ -594,8 +595,14 @@ Art. 27
 1. L’ayant droit peut demander les intérêts de l’indemnité. Ces intérêts, calculés à
 raison de cinq pour cent l’an, courent du jour de la réclamation adressée par écrit au
 transporteur ou, s’il n’y a pas eu de réclamation, du jour de la demande en justice.
-2. Lorsque les éléments qui servent de base au calcul de l’indemnité ne sont pas exprimés dans la monnaie du pays où le paiement est réclamé, la conversion est faite
+2. Lorsque les éléments qui servent de base au calcul de l’indemnité ne sont pas
+exprimés dans la monnaie du pays où le paiement est réclamé, la conversion est faite
 d’après le cours du jour et du lieu du paiement de l’indemnité.
+Art. 28
+1. Lorsque, d’après la loi applicable, la perte, l’avarie ou le retard survenu au cours
+d’un transport soumis à la présente Convention peut donner lieu à une réclamation
+extra-contractuelle, le transporteur peut se prévaloir des dispositions de la présente
+Convention qui excluent sa responsabilité ou qui déterminent ou limitent les indemnités dues.
 
 12
 
@@ -603,11 +610,6 @@ Contrat de transport international de marchandises – conv.
 
 0.741.611
 
-Art. 28
-1. Lorsque, d’après la loi applicable, la perte, l’avarie ou le retard survenu au cours
-d’un transport soumis à la présente Convention peut donner lieu à une réclamation
-extra-contractuelle, le transporteur peut se prévaloir des dispositions de la présente
-Convention qui excluent sa responsabilité ou qui déterminent ou limitent les indemnités dues.
 2. Lorsque la responsabilité extra-contractuelle pour perte, avarie ou retard d’une
 des personnes dont le transporteur répond aux termes de l’art. 3 est mise en cause,
 cette personne peut également se prévaloir des dispositions de la présente Convention qui excluent la responsabilité du transporteur ou qui déterminent ou limitent les
@@ -629,25 +631,25 @@ Art. 30
 contradictoirement avec le transporteur ou sans qu’il ait, au plus tard au moment de
 la livraison s’il s’agit de pertes ou avaries apparentes, ou dans les sept jours à dater
 de la livraison, dimanche et jours fériés non compris, lorsqu’il s’agit de pertes ou
-avaries non apparentes, adressé des réserves au transporteur indiquant la nature générale de la perte ou de l’avarie, il est présumé, jusqu’à preuve contraire, avoir reçu
-la marchandise dans l’état décrit dans la lettre de voiture. Les réserves visées ci-dessus doivent être faites par écrit lorsqu’il s’agit de pertes ou avaries non apparentes.
+avaries non apparentes, adressé des réserves au transporteur indiquant la nature
+générale de la perte ou de l’avarie, il est présumé, jusqu’à preuve contraire, avoir
+reçu la marchandise dans l’état décrit dans la lettre de voiture. Les réserves visées cidessus doivent être faites par écrit lorsqu’il s’agit de pertes ou avaries non apparentes.
 2. Lorsque l’état de la marchandise a été constaté contradictoirement par le destinataire et le transporteur, la preuve contraire au résultat de cette constatation ne peut
 être faite que s’il s’agit de pertes ou avaries non apparentes et si le destinataire a
 adressé des réserves écrites au transporteur dans les sept jours, dimanche et jours
 fériés non compris, à dater de cette constatation.
-
-13
-
-0.741.611
-
-Circulation routière
-
 3. Un retard à la livraison ne peut donner lieu à indemnité que si une réserve a été
 adressée par écrit dans le délai de 21 jours à dater de la mise de la marchandise à la
 disposition du destinataire.
 4. La date de livraison ou, selon le cas, celle de la constatation ou celle de la mise à
 disposition n’est pas comptée dans les délais prévus au présent article.
 5. Le transporteur et le destinataire se donnent réciproquement toutes facilités raisonnables pour les constatations et vérifications utiles.
+13
+
+0.741.611
+
+Circulation routière
+
 Art. 31
 1. Pour tous litiges auxquels donnent lieu les transports soumis à la présente
 Convention, le demandeur peut saisir, en dehors des juridictions des pays contractants désignées d’un commun accord par les parties, les juridictions du pays sur le
@@ -676,20 +678,17 @@ s’appliquent ni aux jugements qui ne sont exécutoires que par provision, ni a
 condamnations en dommages et intérêts qui seraient prononcés en sus des dépens
 contre un demandeur en raison du rejet total ou partiel de sa demande.
 5. Il ne peut être exigé de caution de ressortissants de pays contractants, ayant leur
-domicile ou un établissement dans un de ces pays, pour assurer le paiement des dépens à l’occasion des actions en justice auxquelles donnent lieu les transports soumis
-à la présente Convention.
-
-14
-
-Contrat de transport international de marchandises – conv.
-
-0.741.611
-
+domicile ou un établissement dans un de ces pays, pour assurer le paiement des
+dépens à l’occasion des actions en justice auxquelles donnent lieu les transports
+soumis à la présente Convention.
 Art. 32
 1. Les actions auxquelles peuvent donner lieu les transports soumis à la présente
 Convention sont prescrites dans le délai d’un an. Toutefois, dans le cas de dol ou de
 faute considérée, d’après la loi de la juridiction saisie, comme équivalente au dol, la
 prescription est de trois ans. La prescription court
+
+14
+
 a)
 
 dans le cas de perte partielle, d’avarie ou de retard, à partir du jour où la
@@ -697,12 +696,18 @@ marchandise a été livrée;
 
 b)
 
-dans le cas de perte totale, à partir du trentième jour après l’expiration du délai convenu ou, s’il n’a pas été convenu de délai, à partir du soixantième jour
-après la prise en charge de la marchandise par le transporteur;
+dans le cas de perte totale, à partir du trentième jour après l’expiration du
+délai convenu ou, s’il n’a pas été convenu de délai, à partir du soixantième
+jour après la prise en charge de la marchandise par le transporteur;
 
 c)
 
-dans tous les autres cas, à partir de l’expiration d’un délai de trois mois à dater de la conclusion du contrat de transport.
+dans tous les autres cas, à partir de l’expiration d’un délai de trois mois à
+dater de la conclusion du contrat de transport.
+
+Contrat de transport international de marchandises – conv.
+
+0.741.611
 
 Le jour indiqué ci-dessus comme point de départ de la prescription n’est pas compris
 dans le délai.
@@ -716,7 +721,8 @@ pas la prescription.
 3. Sous réserve des dispositions du par. 2 ci-dessus, la suspension de la prescription
 est régie par la loi de la juridiction saisie. Il en est de même en ce qui concerne
 l’interruption de la prescription.
-4. L’action prescrite ne peut plus être exercée, même sous forme de demande reconventionnelle ou d’exception.
+4. L’action prescrite ne peut plus être exercée, même sous forme de demande
+reconventionnelle ou d’exception.
 Art. 33
 Le contrat de transport peut contenir une clause attribuant compétence à un tribunal
 arbitral à condition que cette clause prévoie que le tribunal arbitral appliquera la présente Convention.
@@ -729,6 +735,15 @@ successifs, chacun de ceux-ci assume la responsabilité de l’exécution du tra
 total, le second transporteur et chacun des transporteurs suivants devenant, de par
 leur acceptation de la marchandise et de la lettre de voiture, parties au contrat, aux
 conditions de la lettre de voiture.
+Art. 35
+1. Le transporteur qui accepte la marchandise du transporteur précédent remet à
+celui-ci un reçu daté et signé. Il doit porter son nom et son adresse sur le deuxième
+exemplaire de la lettre de voiture. S’il y a lieu, il appose sur cet exemplaire, ainsi
+que sur le reçu, des réserves analogues à celles qui sont prévues à l’art. 8, par. 2.
+2. Les dispositions de l’art. 9 s’appliquent aux relations entre transporteurs successifs.
+Art. 36
+A moins qu’il ne s’agisse d’une demande reconventionnelle ou d’une exception
+formulée dans une instance relative à une demande fondée sur le même contrat de
 
 15
 
@@ -736,14 +751,6 @@ conditions de la lettre de voiture.
 
 Circulation routière
 
-Art. 35
-1. Le transporteur qui accepte la marchandise du transporteur précédent remet à celui-ci un reçu daté et signé. Il doit porter son nom et son adresse sur le deuxième
-exemplaire de la lettre de voiture. S’il y a lieu, il appose sur cet exemplaire, ainsi
-que sur le reçu, des réserves analogues à celles qui sont prévues à l’art. 8, par. 2.
-2. Les dispositions de l’art. 9 s’appliquent aux relations entre transporteurs successifs.
-Art. 36
-A moins qu’il ne s’agisse d’une demande reconventionnelle ou d’une exception
-formulée dans une instance relative à une demande fondée sur le même contrat de
 transport, l’action en responsabilité pour perte, avarie ou retard ne peut être dirigée
 que contre le premier transporteur, le dernier transporteur, ou le transporteur qui
 exécutait la partie du transport au cours de laquelle s’est produit le fait ayant causé la
@@ -768,20 +775,12 @@ transport qui lui revient;
 
 c)
 
-si l’on ne peut déterminer quels sont ceux des transporteurs auxquels la
-responsabilité est imputable, la charge de l’indemnité due est répartie, dans
-la proportion fixée en b, entre tous les transporteurs.
+si l’on ne peut déterminer quels sont ceux des transporteurs auxquels la responsabilité est imputable, la charge de l’indemnité due est répartie, dans la
+proportion fixée en b, entre tous les transporteurs.
 
 Art. 38
 Si l’un des transporteurs est insolvable, la part lui incombant et qu’il n’a pas payée
 est répartie entre tous les autres transporteurs proportionnellement à leur rémunération.
-
-16
-
-Contrat de transport international de marchandises – conv.
-
-0.741.611
-
 Art. 39
 1. Le transporteur contre lequel est exercé un des recours prévus aux art. 37 et 38
 n’est pas recevable à contester le bien-fondé du paiement effectué par le transporteur
@@ -793,13 +792,20 @@ contrat de transport a été conclu. Le recours peut être dirigé dans une seul
 instance contre tous les transporteurs intéressés.
 3. Les dispositions de l’art. 31, par. 3 et 4, s’appliquent aux jugements rendus sur
 les recours prévus aux art. 37 et 38.
+
+16
+
+Contrat de transport international de marchandises – conv.
+
+0.741.611
+
 4. Les dispositions de l’art. 32 sont applicables aux recours entre transporteurs. La
 prescription court, toutefois, soit à partir du jour d’une décision de justice définitive
 fixant l’indemnité à payer en vertu des dispositions de la présente Convention, soit,
 au cas où il n’y aurait pas eu de telle décision, à partir du jour du paiement effectif.
 Art. 40
-Les transporteurs sont libres de convenir entre eux de dispositions dérogeant aux art.
-37 et 38.
+Les transporteurs sont libres de convenir entre eux de dispositions dérogeant aux
+art. 37 et 38.
 
 Chapitre VII
 Nullité des stipulations contraires à la convention
@@ -810,12 +816,6 @@ Convention. La nullité de telles stipulations n’entraîne pas la nullité des
 2. En particulier, seraient nulles toute clause par laquelle le transporteur se ferait
 céder le bénéfice de l’assurance de la marchandise ou toute autre clause analogue,
 ainsi que toute clause déplaçant le fardeau de la preuve.
-
-17
-
-0.741.611
-
-Circulation routière
 
 Chapitre VIII
 Dispositions finales
@@ -828,12 +828,19 @@ cette date, elle sera ouverte à l’adhésion.
 4. La présente Convention sera ratifiée.
 5. La ratification ou l’adhésion sera effectuée par le dépôt d’un instrument auprès
 du Secrétaire général de l’Organisation des Nations Unies.
+
+17
+
+0.741.611
+
+Circulation routière
+
 Art. 43
 1. La présente Convention entrera en vigueur le quatre-vingt-dixième jour après que
 cinq des pays mentionnés au par. 1 de l’art. 42 auront déposé leur instrument de ratification ou d’adhésion.
 2. Pour chaque pays qui la ratifiera ou y adhérera après que cinq pays auront déposé
-leur instrument de ratification ou d’adhésion, la présente Convention entrera en vigueur le quatre-vingt-dixième jour qui suivra le dépôt de l’instrument de ratification
-ou d’adhésion dudit pays.
+leur instrument de ratification ou d’adhésion, la présente Convention entrera en
+vigueur le quatre-vingt-dixième jour qui suivra le dépôt de l’instrument de ratification ou d’adhésion dudit pays.
 Art. 44
 1. Chaque Partie contractante pourra dénoncer la présente Convention par notification adressée au Secrétaire général de l’Organisation des Nations Unies.
 2. La dénonciation prendra effet douze mois après la date à laquelle le Secrétaire
@@ -842,13 +849,6 @@ Art. 45
 Si, après l’entrée en vigueur de la présente Convention, le nombre de Parties
 contractantes se trouve, par suite de dénonciations, ramené à moins de cinq, la présente Convention cessera d’être en vigueur à partir de la date à laquelle la dernière
 de ces dénonciations prendra effet.
-
-18
-
-Contrat de transport international de marchandises – conv.
-
-0.741.611
-
 Art. 46
 1. Tout pays pourra, lors du dépôt de son instrument de ratification ou d’adhésion
 ou à tout moment ultérieur, déclarer, par notification adressée au Secrétaire général
@@ -859,12 +859,21 @@ du quatre-vingt-dixième jour après réception de cette notification par le Sec
 général ou, si à ce jour la Convention n’est pas encore entrée en vigueur, à dater de
 son entrée en vigueur.
 2. Tout pays qui aura fait, conformément au paragraphe précédent, une déclaration
-ayant pour effet de rendre la présente Convention applicable à un territoire qu’il représente sur le plan international pourra, conformément à l’art. 44, dénoncer la
+ayant pour effet de rendre la présente Convention applicable à un territoire qu’il
+représente sur le plan international pourra, conformément à l’art. 44, dénoncer la
 Convention en ce qui concerne ledit territoire.
 Art. 47
 Tout différend entre deux ou plusieurs Parties contractantes touchant l’interprétation
 ou l’application de la présente Convention que les Parties n’auraient pu régler par
-voie de négociations ou par un autre mode de règlement pourra être porté, à la requête d’une quelconque des Parties contractantes intéressées, devant la Cour internationale de Justice, pour être tranché par elle.
+voie de négociations ou par un autre mode de règlement pourra être porté, à la
+requête d’une quelconque des Parties contractantes intéressées, devant la Cour internationale de Justice, pour être tranché par elle.
+
+18
+
+Contrat de transport international de marchandises – conv.
+
+0.741.611
+
 Art. 48
 1. Chaque Partie contractante pourra, au moment où elle signera ou ratifiera la présente Convention ou y adhérera, déclarer qu’elle ne se considère pas liée par l’art. 47
 de la Convention. Les autres Parties contractantes ne seront pas liées par l’art. 47
@@ -877,18 +886,14 @@ Art. 49
 1. Après que la présente Convention aura été en vigueur pendant trois ans, toute
 Partie contractante pourra, par notification adressée au Secrétaire général de
 l’Organisation des Nations Unies, demander la convocation d’une conférence à
-l’effet de reviser la présente Convention. Le Secrétaire général notifiera cette demande à toutes les Parties contractantes et convoquera une conférence de revision si,
-dans un délai de quatre mois à dater de la notification adressée par lui, le quart au
+l’effet de reviser la présente Convention. Le Secrétaire général notifiera cette
+demande à toutes les Parties contractantes et convoquera une conférence de revision
+si, dans un délai de quatre mois à dater de la notification adressée par lui, le quart au
 moins des Parties contractantes lui signifient leur assentiment à cette demande.
-2. Si une conférence est convoquée conformément au paragraphe précédent, le Secrétaire général en avisera toutes les Parties contractantes et les invitera à présenter,
-dans un délai de trois mois, les propositions qu’elles souhaiteraient voir examiner
-par la conférence. Le Secrétaire général communiquera à toutes les Parties contrac19
-
-0.741.611
-
-Circulation routière
-
-tantes l’ordre du jour provisoire de la conférence, ainsi que le texte de ces propositions, trois mois au moins avant la date d’ouverture de la conférence.
+2. Si une conférence est convoquée conformément au paragraphe précédent, le
+Secrétaire général en avisera toutes les Parties contractantes et les invitera à présenter, dans un délai de trois mois, les propositions qu’elles souhaiteraient voir examiner par la conférence. Le Secrétaire général communiquera à toutes les Parties
+contractantes l’ordre du jour provisoire de la conférence, ainsi que le texte de ces
+propositions, trois mois au moins avant la date d’ouverture de la conférence.
 3. Le Secrétaire général invitera à toute conférence convoquée conformément au
 présent article tous les pays visés au par. 1 de l’art. 42, ainsi que les pays devenus
 Parties contractantes en application du par. 2 de l’art. 42.
@@ -917,8 +922,14 @@ les notifications reçues conformément à l’art. 46;
 
 f)
 
-les déclarations et notifications reçues conformément aux par. 1 et 2 de l’art.
-48.
+les déclarations et notifications reçues conformément aux par. 1 et 2 de
+l’art. 48.
+
+19
+
+0.741.611
+
+Circulation routière
 
 Art. 51
 Après le 31 août 1956, l’original de la présente Convention sera déposé auprès du
@@ -953,7 +964,7 @@ langues anglaise et française, les deux textes faisant également foi.
 
 Circulation routière
 
-Champ d’application le 20 avril 2005
+Champ d'application le 17 mai 20077
 Etats parties
 
 Ratification
@@ -963,8 +974,11 @@ succession (S)
 
 Entrée en vigueur
 
+Albanie
 Allemagne
+Arménie
 Autriche
+Azerbaïdjan
 Bélarus
 Belgique
 Bosnie et Herzégovine
@@ -985,29 +999,28 @@ Italie
 Kazakhstan
 Kirghizistan
 Lettonie
+Liban
 Lituanie
 Luxembourg
 Macédoine
 Maroc*
 Moldova
 Mongolie
+Monténégro
 Norvège
 Ouzbékistan
-Pays-Bas*
+Pays-Bas
 Pologne
 Portugal
-République tchèque
-Roumanie*
-Royaume-Uni
-Gibraltar
-Guernesey
-Ile de Man
-Russie*
-Serbie-et-Monténégro
 
+20 juillet
+2006 A
 7 novembre 1961
+9 juin
+2006 A
 18 juillet
 1960
+18 septembre 2006 A
 5 avril
 1993 A
 18 septembre 1962
@@ -1045,6 +1058,8 @@ Serbie-et-Monténégro
 1998 A
 14 janvier
 1994 A
+22 mars
+2006 A
 17 mars
 1993 A
 20 avril
@@ -1056,6 +1071,8 @@ Serbie-et-Monténégro
 26 mai
 1993 A
 18 septembre 2003 A
+23 octobre
+2006 S
 1er juillet
 1969 A
 28 septembre 1995 A
@@ -1063,75 +1080,161 @@ Serbie-et-Monténégro
 13 juin
 1962
 22 septembre 1969 A
-2 juin
-1993 S
-23 janvier
-1973 A
-21 juillet
-1967 A
-31 octobre
-1968
-3 mars
-1972
-12 novembre 1969
-2 septembre 1983 A
-12 mars
-2001 S
 
+18 octobre
 5 février
-1962
+7 septembre
 2 juillet
-1961
+17 décembre
 4 juillet
-1993
-17 décembre 1962
+17 décembre
 6 mars
-1992
 18 janvier
-1978
-30 septembre 2003
+30 septembre
 8 octobre
-1991
-26 septembre 1965
+26 septembre
 13 mai
-1974
 1er août
-1993
-25 septembre 1973
+25 septembre
 2 juillet
-1961
-2 novembre 1999
+2 novembre
 22 août
-1977
 28 juillet
-1970
-16 décembre 1998
+16 décembre
 1er mai
-1991
 2 juillet
-1961
 15 octobre
-1995
 1er juillet
-1998
 14 avril
-1994
+20 juin
 15 juin
-1993
 19 juillet
-1964
-17 septembre 1991
+17 septembre
 24 mai
-1995
 24 août
-1993
-17 décembre 2003
-29 septembre 1969
-27 décembre 1995
+17 décembre
+3 juin
+29 septembre
+27 décembre
 2 juillet
+11 septembre
+21 décembre
+
+7
+
+22
+
+2006
+1962
+2006
 1961
-11 septembre 1962
-21 décembre 1969
+2006
+1993
+1962
+1992
+1978
+2003
+1991
+1965
+1974
+1993
+1973
+1961
+1999
+1977
+1970
+1998
+1991
+1961
+1995
+1998
+1994
+2006
+1993
+1964
+1991
+1995
+1993
+2003
+2006
+1969
+1995
+1961
+1962
+1969
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+
+0.741.611
+
+Contrat de transport international de marchandises – conv.
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+République tchèque
+Roumanie*
+Royaume-Uni
+Gibraltar
+Guernesey
+Ile de Man
+Russie*
+Serbie
+Slovaquie
+Slovénie
+Suède
+Suisse
+Tadjikistan
+Tunisie
+Turkménistan
+Turquie*
+Ukraine*
+
+2 juin
+23 janvier
+21 juillet
+31 octobre
+3 mars
+12 novembre
+2 septembre
+12 mars
+28 mai
+6 juillet
+2 avril
+27 février
+11 septembre
+24 janvier
+18 septembre
+2 août
+16 février
+
+*
+
+Entrée en vigueur
+
+1993 S
+1973 A
+1967 A
+1968
+1972
+1969
+1983 A
+2001 S
+1993 S
+1992 S
+1969
+1970
+1996 A
+1994 A
+1996 A
+1995 A
+2007 A
+
 1er janvier
 1993
 23 avril
@@ -1147,71 +1250,26 @@ Serbie-et-Monténégro
 1er décembre 1983
 27 avril
 1992
-
-22
-
-0.741.611
-
-Contrat de transport international de marchandises – conv.
-
-Etats parties
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
-Slovaquie
-Slovénie
-Suède
-Suisse
-Tadjikistan
-Tunisie
-Turkménistan
-Turquie*
-
-28 mai
-6 juillet
-2 avril
-27 février
-11 septembre
-24 janvier
-18 septembre
-2 août
-
-*
-
-Entrée en vigueur
-
-1993 S
-1992 S
-1969
-1970
-1996 A
-1994 A
-1996 A
-1995 A
-
 1er janvier
-25 juin
-1er juillet
-28 mai
-10 décembre
-24 avril
-17 décembre
-31 octobre
-
 1993
+25 juin
 1991
 1969
+1er juillet
+28 mai
 1970
-1996
+10 décembre 1996
+24 avril
 1994
-1996
+17 décembre 1996
+31 octobre
 1995
+17 mai
+2007
 
 Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 

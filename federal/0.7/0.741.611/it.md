@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1970/851_851_851"
 title: "Convenzione del 19 maggio 1956 concernente il contratto di trasporto internazionale di merci su strada (CMR) (con Protocollo di firma)"
 short: "CMR"
 lang: "it"
-version: "2005-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/851_851_851/20050420/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-851_851_851-20050420-it-pdf-a.pdf"
+version: "2007-03-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/851_851_851/20070327/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-851_851_851-20070327-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvata dall’Assemblea federale il 4 dicembre 19692
 Istrumento di ratificazione depositato dalla Svizzera il 27 febbraio 1970
 Entrata in vigore per la Svizzera il 28 maggio 1970
 
-(Stato 24 maggio 2005)
+(Stato 17 maggio 2007)
 
 Preambolo
 Le Parti contraenti,
@@ -43,10 +43,6 @@ autoveicoli, i veicoli articolati, i rimorchi ed i semi-rimorchi, quali sono def
 nell’articolo 4 della Convenzione per la circolazione stradale del 19 settembre 1949.
 3. La presente Convenzione si applica anche quando i trasporti da essa previsti sono
 effettuati dagli Stati o dalle istituzioni o dagli organismi governativi.
-4. La presente Convenzione non si applica:
-a.
-
-ai trasporti effettuati in base a convenzioni postali internazionali;
 
 RU 1970 851; FF 1969 I 545
 1
@@ -58,6 +54,14 @@ RU 1970 850
 1
 
 0.741.611
+
+Circolazione stradale
+
+4. La presente Convenzione non si applica:
+a.
+
+ai trasporti effettuati in base a convenzioni postali internazionali;
+
 b.
 
 ai trasporti funebri;
@@ -65,8 +69,6 @@ ai trasporti funebri;
 c.
 
 ai traslochi.
-
-Circolazione stradale
 
 5. I contraenti s’impegnano a non introdurre, mediante accordi particolari conclusi
 fra due o più parti, modifiche alla presente Convenzione salvo quelle intese a sottrarre alle sue disposizioni il traffico di frontiera o ad autorizzare, per i trasporti che
@@ -107,8 +109,7 @@ Capo III
 Conclusione ed esecuzione del contratto di trasporto
 Art. 4
 Il contratto di trasporto è stabilito dalla lettera di vettura. La mancanza, l’irregolarità
-o la perdita della lettera di vettura non pregiudica l’esistenza né la validità del
-contratto di trasporto, che rimane sottoposto alle disposizioni della presente Convenzione.
+o la perdita della lettera di vettura non pregiudica l’esistenza né la validità del contratto di trasporto, che rimane sottoposto alle disposizioni della presente Convenzione.
 Art. 5
 1. La lettera di vettura è compilata in tre esemplari originali, firmati dal mittente e
 dal vettore, le firme possono essere stampate o apposte mediante i bolli del mittente
@@ -166,16 +167,16 @@ k.
 indicazione che, nonostante qualsiasi clausola in senso contrario, il trasporto
 è disciplinato dalla presente Convenzione.;
 
-2. Se del caso, la lettera di vettura deve inoltre contenere le seguenti indicazioni:
-a.
-
-divieto di trasbordo;
-
 3
 
 0.741.611
 
 Circolazione stradale
+
+2. Se del caso, la lettera di vettura deve inoltre contenere le seguenti indicazioni:
+a.
+
+divieto di trasbordo;
 
 b.
 
@@ -242,10 +243,6 @@ delle indicazioni previste nel paragrafo 1 a del presente articolo, iscrive nell
 di vettura le sue riserve motivate. Egli deve pure motivare le riserve da lui fatte sullo
 stato apparente della merce e del suo imballaggio. Tali riserve non impegnano il
 mittente, se questi non le ha espressamente accettate sulla lettera di vettura.
-3. Il mittente ha il diritto di esigere che il vettore verifichi il peso lordo o la quantità
-altrimenti espressa della merce. Egli può inoltre esigere che il contenuto dei colli sia
-verificato. Il vettore può pretendere il pagamento delle spese di verifica. Il risultato
-delle verifiche deve figurare sulla lettera di vettura.
 
 4
 
@@ -253,6 +250,10 @@ Contratto di trasporto internazionale (CMR) – Conv.
 
 0.741.611
 
+3. Il mittente ha il diritto di esigere che il vettore verifichi il peso lordo o la quantità
+altrimenti espressa della merce. Egli può inoltre esigere che il contenuto dei colli sia
+verificato. Il vettore può pretendere il pagamento delle spese di verifica. Il risultato
+delle verifiche deve figurare sulla lettera di vettura.
 Art. 9
 1. Fino a prova contraria, la lettera di vettura fa fede delle condizioni del contratto e
 del ricevimento della merce da parte del vettore.
@@ -282,9 +283,6 @@ merce a un destinatario diverso da quello indicato nella lettera di vettura.
 consegnato al destinatario, o allorché questi faccia valere il diritto previsto
 nell’articolo 13 paragrafo 1; da questo momento, il vettore deve attenersi agli ordini
 del destinatario.
-3. Il diritto di disposizione spetta tuttavia al destinatario dal momento della compilazione della lettera di vettura, se il mittente ne ha fatto menzione sulla stessa.
-4. Se, valendosi del suo diritto di disposizione, il destinatario ordina di riconsegnare
-la merce a un’altra persona, questa non può designare altri destinatari.
 
 5
 
@@ -292,11 +290,15 @@ la merce a un’altra persona, questa non può designare altri destinatari.
 
 Circolazione stradale
 
+3. Il diritto di disposizione spetta tuttavia al destinatario dal momento della compilazione della lettera di vettura, se il mittente ne ha fatto menzione sulla stessa.
+4. Se, valendosi del suo diritto di disposizione, il destinatario ordina di riconsegnare
+la merce a un’altra persona, questa non può designare altri destinatari.
 5. L’esercizio del diritto di disposizione è subordinato alle seguenti condizioni:
 a.
 
 il mittente o, nel caso previsto nel paragrafo 3 del presente articolo, il destinatario che vuole esercitare tale diritto, deve presentare il primo esemplare
-della lettera di vettura sul quale devono essere iscritte le nuove istruzioni date al vettore e indennizzare il vettore delle spese e dei danni derivanti
+della lettera di vettura sul quale devono essere iscritte le nuove istruzioni
+date al vettore e indennizzare il vettore delle spese e dei danni derivanti
 dall’esecuzione di tali istruzioni;
 
 b.
@@ -331,11 +333,6 @@ Art. 14
 nella lettera di vettura è o diventa impossibile prima dell’arrivo della merce nel
 luogo previsto per la riconsegna, il vettore deve chiedere istruzioni alla persona cui
 spetta il diritto di disporre della merce conformemente all’articolo 12.
-2. Tuttavia, se le circostanze consentono l’esecuzione del trasporto a condizioni
-diverse da quelle previste nella lettera di vettura e se il vettore non ha potuto ottenere
-in tempo utile le istruzioni dalla persona cui spetta il diritto di disporre della merce
-in conformità dell’articolo 12, egli adotta i provvedimenti che ritiene più opportuni
-nell’interesse della persona medesima.
 
 6
 
@@ -343,17 +340,19 @@ Contratto di trasporto internazionale (CMR) – Conv.
 
 0.741.611
 
+2. Tuttavia, se le circostanze consentono l’esecuzione del trasporto a condizioni
+diverse da quelle previste nella lettera di vettura e se il vettore non ha potuto ottenere
+in tempo utile le istruzioni dalla persona cui spetta il diritto di disporre della merce
+in conformità dell’articolo 12, egli adotta i provvedimenti che ritiene più opportuni
+nell’interesse della persona medesima.
 Art. 15
 1. Qualora, dopo l’arrivo della merce al luogo di destinazione, sopravvengano
 impedimenti alla riconsegna, il vettore chiede istruzioni al mittente. Se il destinatario
 rifiuta la merce, il mittente ha il diritto di disporne senza dover produrre il primo
 esemplare della lettera di vettura.
 2. Anche dopo aver rifiutato la merce, il destinatario può sempre chiederne la riconsegna, purché il vettore non abbia ricevuto istruzioni contrarie dal mittente.
-3. Se l’impedimento alla riconsegna sopravviene dopo che il destinatario, in
-conformità del diritto conferitogli dall’articolo 12 paragrafo 3 ha dato ordine di
-riconsegnare la merce ad altra persona, il destinatario si sostituisce al mittente e tale
-altra persona si sostituisce al destinatario, agli effetti dell’applicazione dei paragrafi
-1 e 2.
+3. Se l’impedimento alla riconsegna sopravviene dopo che il destinatario, in conformità del diritto conferitogli dall’articolo 12 paragrafo 3 ha dato ordine di riconsegnare la merce ad altra persona, il destinatario si sostituisce al mittente e tale altra
+persona si sostituisce al destinatario, agli effetti dell’applicazione dei paragrafi 1 e 2.
 Art. 16
 1. Il vettore ha diritto al rimborso delle spese causate dalla sua domanda d’istruzioni
 o dall’esecuzione delle istruzioni ricevute, a meno che queste spese non dipendono
@@ -412,9 +411,7 @@ mittente o del destinatario o delle persone che agiscono per conto del mittente 
 d.
 
 natura di talune merci che, per cause inerenti alla loro stessa natura, sono
-soggette a perdita totale o parziale, ad avaria, specialmente per rottura,
-ruggine, deterioramento interno e spontaneo, essiccazione, colatura, calo
-normale o azione dei parassiti e dei roditori;
+soggette a perdita totale o parziale, ad avaria, specialmente per rottura, ruggine, deterioramento interno e spontaneo, essiccazione, colatura, calo normale o azione dei parassiti e dei roditori;
 
 e.
 
@@ -536,7 +533,7 @@ secondo il metodo di valutazione applicato dal Fondo monetario internazionale pe
 le sue operazioni e transazioni. Il valore, in diritto speciale di prelievo, della moneta
 nazionale, di uno Stato che non sia membro del Fondo monetario internazionale,
 viene calcolato secondo quanto stabilito da detto Stato.
-8 5 Tuttavia, uno Stato che non sia membro del Fondo monetario internazionale e la
+85 Tuttavia, uno Stato che non sia membro del Fondo monetario internazionale e la
 cui legislazione non permetta di applicare le disposizioni del paragrafo 7 del presente articolo può, al momento della ratifica del Protocollo alla CMR6 o dell’adesione a
 quest’ultima o in qualunque altro momento, dichiarare che il limite della responsabilità previsto al paragrafo 3 del presente articolo e applicabile sul suo territorio è
 fissato a 25 unità monetarie. L’unità monetaria di cui al presente paragrafo corrisponde a 10/31 di grammo oro al titolo di 900 millesimi di fino. La conversione
@@ -611,8 +608,8 @@ Convenzione, che escludono la sua responsabilità o che determinano o limitano l
 indennità dovute.
 2. Se è fatta valere la responsabilità extracontrattuale per perdita, avaria o ritardo nei
 confronti di una persona per la quale il vettore è responsabile, conformemente
-all’articolo 3, questa può parimenti avvalersi delle disposizioni della presente
-Convenzione che escludono la responsabilità del vettore o che determinano o limitano le indennità dovute.
+all’articolo 3, questa può parimenti avvalersi delle disposizioni della presente Convenzione che escludono la responsabilità del vettore o che determinano o limitano le
+indennità dovute.
 
 12
 
@@ -720,8 +717,7 @@ Contratto di trasporto internazionale (CMR) – Conv.
 
 mo rimasta in contestazione. La prova del ricevimento del reclamo o della risposta e
 quella della restituzione dei documenti incombono alla parte che afferma tali fatti. 1
-successivi reclami riguardanti lo stesso oggetto non sospendono il corso della
-prescrizione.
+successivi reclami riguardanti lo stesso oggetto non sospendono il corso della prescrizione.
 3. Con riserva delle disposizioni del precedente paragrafo 2, la sospensione della
 prescrizione è regolata dalla legge del giudice adito. Lo stesso vale per l’interruzione
 della prescrizione.
@@ -767,14 +763,12 @@ in proposito le seguenti disposizioni:
 a.
 
 il vettore cui è imputabile il danno risponde in via esclusiva dell’indennità,
-indipendentemente dal fatto che questa sia stata pagata da lui o da altro
-vettore;
+indipendentemente dal fatto che questa sia stata pagata da lui o da altro vettore;
 
 b.
 
 quando il danno è imputabile a due o più vettori, ognuno di essi deve pagare
-una somma proporzionale alla sua parte di responsabilità; ove non fosse
-possibile valutare la parte di responsabilità, ognuno di essi è responsabile in
+una somma proporzionale alla sua parte di responsabilità; ove non fosse possibile valutare la parte di responsabilità, ognuno di essi è responsabile in
 proporzione alla quota del corrispettivo spettantegli per il trasporto;
 
 c.
@@ -871,8 +865,7 @@ dalla stessa.
 Art. 48
 1. Al momento di firmare o di ratificare la presente Convenzione o di aderirvi, ogni
 Parte contraente può dichiarare di non considerarsi vincolata dall’articolo 47 della
-Convenzione. Le altre Parti contraenti non sono vincolate dall’articolo 47 nei
-confronti di una Parte contraente che abbia formulato tale riserva.
+Convenzione. Le altre Parti contraenti non sono vincolate dall’articolo 47 nei confronti di una Parte contraente che abbia formulato tale riserva.
 2. Ogni Parte contraente che abbia formulato una riserva conformemente al paragrafo 1, può, in qualsiasi momento, revocarla mediante notificazione indirizzata al
 Segretario generale dell’Organizzazione delle Nazioni Unite.
 3. Nessun’altra riserva alla presente Convenzione è ammessa.
@@ -935,8 +928,7 @@ copia autenticata a ognuno dei Paesi di cui ai paragrafi 1 e 2 dell’articolo 4
 
 Circolazione stradale
 
-In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato la presente
-Convenzione.
+In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato la presente Convenzione.
 Fatto a Ginevra il diciannove maggio millenovecentocinquantasei, in un solo esemplare, nelle lingue inglese e francese, i due testi facenti ugualmente fede.
 (Seguono le firme)
 
@@ -950,17 +942,11 @@ Protocollo di firma
 Al momento di procedere alla firma della Convenzione concernente il contratto di
 trasporto internazionale di merci su strada, i sottoscritti, debitamente autorizzati,
 hanno convenuto di formulare la dichiarazione e la precisazione seguenti:
-1.
-
-La presente Convenzione non si applica ai trasporti fra il Regno Unito di
-Gran Bretagna e d’Irlanda del Nord e la Repubblica d’Irlanda.
-
-2.
-
-Ad articolo primo, paragrafo 4
-I sottoscritti s’impegnano di condurre negoziati per concludere una convenzione sul contratto di trasloco e una convenzione sul contratto di trasporto
-combinato.
-
+1. La presente Convenzione non si applica ai trasporti fra il Regno Unito di Gran
+Bretagna e d’Irlanda del Nord e la Repubblica d’Irlanda.
+2. Ad articolo primo, paragrafo 4
+I sottoscritti s’impegnano di condurre negoziati per concludere una convenzione sul
+contratto di trasloco e una convenzione sul contratto di trasporto combinato.
 In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato il presente Protocollo.
 Fatto a Ginevra, il diciannove maggio millenovecentocinquantasei, in un solo esemplare, nelle lingue inglese e francese, i due testi facenti ugualmente fede.
 (Seguono le firme)
@@ -971,7 +957,7 @@ Fatto a Ginevra, il diciannove maggio millenovecentocinquantasei, in un solo ese
 
 Circolazione stradale
 
-Campo d'applicazione il 20 aprile 2005
+Campo d'applicazione il 17 maggio 20078
 Stati partecipanti
 
 Ratifica
@@ -979,11 +965,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Albania
+Armenia
 Austria
+Azerbaigian
 Belarus
 Belgio
 Bosnia e Erzegovina
 Bulgaria
+Ceca, Repubblica
 Cipro
 Croazia
 Danimarca
@@ -999,33 +989,28 @@ Italia
 Kazakstan
 Kirghizistan
 Lettonia
+Libano
 Lituania
 Lussemburgo
 Macedonia
 Marocco*
 Moldova
 Mongolia
+Montenegro
 Norvegia
-Paesi Bassi*
+Paesi Bassia
 Polonia
 Portogallo
-Regno Unito
-Gibilterra
-Guernesey
-Isola di Man
-Repubblica Ceca
-Romania*
-Russia*
-Serbia e Montenegro
-Slovacchia
-Slovenia
-Spagna*
 
+20 luglio
+9 giugno
 18 luglio
+18 settembre
 5 aprile
 18 settembre
 1° settembre
 20 ottobre
+2 giugno
 2 luglio
 3 agosto
 28 giugno
@@ -1041,37 +1026,34 @@ Spagna*
 17 luglio
 2 aprile
 14 gennaio
+22 marzo
 17 marzo
 20 aprile
 20 giugno
 23 febbraio
 26 maggio
 18 settembre
+23 ottobre
 1° luglio
 27 settembre
 13 giugno
 22 settembre
-21 luglio
-31 ottobre
-3 marzo
-12 novembre
-2 giugno
-23 gennaio
-2 settembre
-12 marzo
-28 maggio
-6 luglio
-12 febbraio
+
+8
 
 22
 
 Entrata in vigore
 
+2006 A
+2006 A
 1960
+2006 A
 1993 A
 1962
 1993 S
 1977 A
+1993 S
 2003 A
 1992 S
 1965 A
@@ -1087,33 +1069,28 @@ Entrata in vigore
 1995 A
 1998 A
 1994 A
+2006 A
 1993 A
 1964
 1997 S
 1995 A
 1993 A
 2003 A
+2006 S
 1969 A
 1960
 1962
 1969 A
-1967 A
-1968
-1972
-1969
-1993 S
-1973 A
-1983 A
-2001 S
-1993 S
-1992 S
-1974 A
 
+18 ottobre
+7 settembre
 2 luglio
+17 dicembre
 4 luglio
 17 dicembre
 6 marzo
 18 gennaio
+1° gennaio
 30 settembre
 8 ottobre
 26 settembre
@@ -1129,33 +1106,31 @@ Entrata in vigore
 15 ottobre
 1° luglio
 14 aprile
+20 giugno
 15 giugno
 19 luglio
 17 settembre
 24 maggio
 24 agosto
 17 dicembre
+3 giugno
 29 settembre
 2 luglio
 11 settembre
 21 dicembre
-19 ottobre
-29 gennaio
-1° giugno
-10 febbraio
-1° gennaio
-23 aprile
-1° dicembre
-27 aprile
-1° gennaio
-25 giugno
-13 maggio
 
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
+2006
+2006
 1961
+2006
 1993
 1962
 1992
 1978
+1993
 2003
 1991
 1965
@@ -1171,27 +1146,18 @@ Entrata in vigore
 1995
 1998
 1994
+2006
 1993
 1964
 1991
 1995
 1993
 2003
+2006
 1969
 1961
 1962
 1969
-1967
-1969
-1972
-1970
-1993
-1973
-1983
-1992
-1993
-1991
-1974
 
 0.741.611
 
@@ -1204,60 +1170,119 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Regno Unito
+Gibilterra
+Guernesey
+Isola di Man
+Romania*
+Russia*
+Serbia
+Slovacchia
+Slovenia
+Spagna*
 Svezia
 Svizzera
 Tagikistan
 Tunisia
 Turchia*
 Turkmenistan
+Ucraina*
 Ungheria*
 Uzbekistan
 
+21 luglio
+31 ottobre
+3 marzo
+12 novembre
+23 gennaio
+2 settembre
+12 marzo
+28 maggio
+6 luglio
+12 febbraio
 2 aprile
 27 febbraio
 11 settembre
 24 gennaio
 2 agosto
 18 settembre
+16 febbraio
 29 aprile
 28 settembre
 
 *
 
+a
+
 Entrata in vigore
 
+1967 A
+1968
+1972
+1969
+1973 A
+1983 A
+2001 S
+1993 S
+1992 S
+1974 A
 1969
 1970
 1996 A
 1994 A
 1995 A
 1996 A
+2007 A
 1970 A
 1995 A
 
+19 ottobre
+29 gennaio
+1° giugno
+10 febbraio
+23 aprile
+1° dicembre
+27 aprile
+1° gennaio
+25 giugno
+13 maggio
 1° luglio
 28 maggio
 10 dicembre
 24 aprile
 31 ottobre
 17 dicembre
+17 maggio
 28 luglio
 27 dicembre
 
+1967
+1969
+1972
+1970
+1973
+1983
+1992
+1993
+1991
+1974
 1969
 1970
 1996
 1994
 1995
 1996
+2007
 1970
 1995
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si
-possono consultare sul Sito Internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e in inglese, può essere consultato sul sito Internet
+dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuto presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
+3003 Berna.
+Al Regno in Europa.
 
 23
 
