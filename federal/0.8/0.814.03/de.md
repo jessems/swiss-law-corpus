@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Stockholmer Übereinkommen vom 22. Mai 2001 über persistente organische Schadstoffe (POP-Konvention) (mit Anlagen)"
 lang: "de"
-version: "2007-01-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20070118/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20070118-de-pdf-a.pdf"
+version: "2007-03-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20070327/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20070327-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. Juni 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 30. Juli 2003
 In Kraft getreten für die Schweiz am 17. Mai 2004
 
-(Stand am 5. März 2007)
+(Stand am 27. März 2007)
 
 Die Vertragsparteien dieses Übereinkommens,
 in der Erkenntnis, dass persistente organische Schadstoffe toxische Eigenschaften
@@ -70,8 +70,7 @@ in der Erkenntnis, dass sich dieses Übereinkommen und andere völkerrechtliche
 in Bekräftigung dessen, dass die Staaten nach der Charta der Vereinten Nationen5
 und den Grundsätzen des Völkerrechts das souveräne Recht haben, ihre eigenen
 Naturschätze gemäss ihrer eigenen Umwelt- und Entwicklungspolitik zu nutzen,
-sowie die Pflicht, dafür zu sorgen, dass durch Tätigkeiten, die innerhalb ihres
-Hoheitsbereichs oder unter ihrer Kontrolle ausgeübt werden, der Umwelt in anderen
+sowie die Pflicht, dafür zu sorgen, dass durch Tätigkeiten, die innerhalb ihres Hoheitsbereichs oder unter ihrer Kontrolle ausgeübt werden, der Umwelt in anderen
 Staaten oder in Gebieten ausserhalb der nationalen Hoheitsbereiche kein Schaden
 zugefügt wird,
 unter Berücksichtigung der Gegebenheiten und besonderen Bedürfnisse der Entwicklungsländer, vor allem der am wenigsten entwickelten Länder, sowie der Länder mit im Übergang befindlichen Wirtschaftssystemen, insbesondere der Notwendigkeit, ihre staatlichen Fähigkeiten im Bereich des Chemikalien-Managements,
@@ -134,10 +133,8 @@ Wirtschaftsintegration, der/die zugestimmt hat, durch dieses Übereinkommen gebu
 b.
 
 bedeutet «Organisation der regionalen Wirtschaftsintegration» eine von souveränen Staaten einer bestimmten Region gebildete Organisation, der ihre
-Mitgliedstaaten die Zuständigkeit für die durch dieses Übereinkommen
-erfassten Angelegenheiten übertragen haben und die im Einklang mit ihren
-internen Verfahren ordnungsgemäss ermächtigt ist, dieses Übereinkommen
-zu unterzeichnen, zu ratifizieren, anzunehmen, zu genehmigen oder ihm beizutreten;
+Mitgliedstaaten die Zuständigkeit für die durch dieses Übereinkommen erfassten Angelegenheiten übertragen haben und die im Einklang mit ihren internen Verfahren ordnungsgemäss ermächtigt ist, dieses Übereinkommen zu
+unterzeichnen, zu ratifizieren, anzunehmen, zu genehmigen oder ihm beizutreten;
 
 c.
 
@@ -185,8 +182,7 @@ für diese Vertragspartei zugelassen ist;
 
 b.
 
-dass die Ausfuhr einer in Anlage A aufgenommenen Chemikalie, für die
-eine produktions- oder verwendungsspezifische Ausnahmeregelung gilt,
+dass die Ausfuhr einer in Anlage A aufgenommenen Chemikalie, für die eine produktions- oder verwendungsspezifische Ausnahmeregelung gilt,
 oder einer in Anlage B aufgenommenen Chemikalie, für die eine produktions- oder verwendungsspezifische Ausnahmeregelung oder ein akzeptabler
 Zweck gilt, unter Berücksichtigung etwaiger einschlägiger Bestimmungen in
 geltenden völkerrechtlichen, auf dem Verfahren der vorherigen Zustimmung
@@ -195,8 +191,7 @@ i) zum Zweck einer umweltgerechten Entsorgung nach Artikel 6 Absatz 1
 Buchstabe d erfolgt;
 ii) an eine Vertragspartei erfolgt, welche diese Chemikalie nach Anlage A
 oder B verwenden darf, oder
-iii) an einen Staat, der nicht Vertragspartei dieses Übereinkommens ist,
-erfolgt, welcher der ausführenden Vertragspartei eine Jahresbescheinigung zur Verfügung gestellt hat. Diese Bescheinigung nennt die vorgesehene Verwendung der Chemikalie und enthält eine Erklärung, der
+iii) an einen Staat, der nicht Vertragspartei dieses Übereinkommens ist, erfolgt, welcher der ausführenden Vertragspartei eine Jahresbescheinigung zur Verfügung gestellt hat. Diese Bescheinigung nennt die vorgesehene Verwendung der Chemikalie und enthält eine Erklärung, der
 zufolge der einführende Staat in Bezug auf diese Chemikalie verpflichtet ist,
 a. die menschliche Gesundheit und die Umwelt zu schützen, indem
 er die notwendigen Massnahmen ergreift, um Freisetzungen auf
@@ -221,8 +216,7 @@ POP-Konvention
 
 d.
 
-im Sinne dieses Absatzes umfasst der Begriff «Staat, der nicht Vertragspartei dieses Übereinkommens ist» in Bezug auf eine bestimmte Chemikalie
-einen Staat oder eine Organisation der regionalen Wirtschaftsintegration,
+im Sinne dieses Absatzes umfasst der Begriff «Staat, der nicht Vertragspartei dieses Übereinkommens ist» in Bezug auf eine bestimmte Chemikalie einen Staat oder eine Organisation der regionalen Wirtschaftsintegration,
 der/die in Bezug auf diese Chemikalie nicht zugestimmt hat, durch das
 Übereinkommen gebunden zu sein.
 
@@ -289,8 +283,7 @@ an das Sekretariat für eine oder mehrere Arten spezifischer Ausnahmeregelungen,
 die in Anlage A oder Anlage B aufgenommen sind, registrieren lassen.
 4 Sofern in dem Register nicht durch eine Vertragspartei ein früherer Termin ange-
 
-geben ist oder sofern nicht nach Absatz 7 eine Verlängerung gewährt wird, erlöschen alle Registrierungen spezifischer Ausnahmeregelungen fünf Jahre nach
-Inkrafttreten dieses Übereinkommens in Bezug auf eine bestimmte Chemikalie.
+geben ist oder sofern nicht nach Absatz 7 eine Verlängerung gewährt wird, erlöschen alle Registrierungen spezifischer Ausnahmeregelungen fünf Jahre nach Inkrafttreten dieses Übereinkommens in Bezug auf eine bestimmte Chemikalie.
 5 Auf ihrer ersten Tagung entscheidet die Konferenz der Vertragsparteien über ihr
 
 Überprüfungsverfahren für die Registereinträge.
@@ -304,8 +297,7 @@ kann die Konferenz der Vertragsparteien gegenüber der betroffenen Vertragsparte
 die Empfehlungen aussprechen, die sie für angemessen hält.
 7 Die Konferenz der Vertragsparteien kann auf Ersuchen der betroffenen Vertrags-
 
-partei beschliessen, den Zeitpunkt des Erlöschens einer spezifischen Ausnahmeregelung um einen Zeitraum von bis zu fünf Jahren zu verschieben. Bei ihrem
-Beschluss berücksichtigt die Konferenz der Vertragsparteien die besonderen Gegebenheiten von Vertragsparteien, die Entwicklungsländer sind, sowie von Vertragsparteien mit im Übergang befindlichen Wirtschaftssystemen in angemessenem
+partei beschliessen, den Zeitpunkt des Erlöschens einer spezifischen Ausnahmeregelung um einen Zeitraum von bis zu fünf Jahren zu verschieben. Bei ihrem Beschluss berücksichtigt die Konferenz der Vertragsparteien die besonderen Gegebenheiten von Vertragsparteien, die Entwicklungsländer sind, sowie von Vertragsparteien mit im Übergang befindlichen Wirtschaftssystemen in angemessenem
 Umfang.
 8 Eine
 
@@ -347,8 +339,7 @@ iii) Strategien zur Erfüllung der in diesem Absatz enthaltenen Verpflichtungen 
 iv) Schritte zur Förderung von Ausbildungs- und Schulungsmassnahmen in
 Bezug auf diese Strategien und Aufklärung über sie;
 v) eine alle fünf Jahre erfolgende Überprüfung dieser Strategien und ihres
-Erfolgs bei der Erfüllung der Verpflichtungen aus diesem Absatz; derartige Überprüfungen sind in die nach Artikel 15 vorzulegenden
-Berichte einzubeziehen;
+Erfolgs bei der Erfüllung der Verpflichtungen aus diesem Absatz; derartige Überprüfungen sind in die nach Artikel 15 vorzulegenden Berichte einzubeziehen;
 vi) einen Zeitplan für die Durchführung des Aktionsplans und für die darin
 genannten Strategien und Massnahmen;
 b.
@@ -394,9 +385,10 @@ III der genannten Anlage beispielhaft genannt sind, sowie
 ii) für neue Quellen innerhalb von Quellkategorien, wie sie in Anlage C
 Teil III beispielhaft genannt sind, die eine Vertragspartei nicht unter
 Buchstabe d behandelt hat.
-Bei der Anwendung der besten verfügbaren Techniken und der besten
-Umweltschutzpraktiken sollen die Vertragsparteien die allgemeinen Leitlinien über Massnahmen zur Verhinderung und Verringerung von Freisetzungen in Anlage C sowie die Richtlinien zu den besten verfügbaren Techniken und besten Umweltschutzpraktiken, die durch die Konferenz der
-Vertragsparteien zu beschliessen sind, berücksichtigen;
+Bei der Anwendung der besten verfügbaren Techniken und der besten Umweltschutzpraktiken sollen die Vertragsparteien die allgemeinen Leitlinien
+über Massnahmen zur Verhinderung und Verringerung von Freisetzungen in
+Anlage C sowie die Richtlinien zu den besten verfügbaren Techniken und
+besten Umweltschutzpraktiken, die durch die Konferenz der Vertragsparteien zu beschliessen sind, berücksichtigen;
 
 f.
 
@@ -409,8 +401,7 @@ entsprechenden Verfahren, welche die praktische Eignung bestimmter
 Techniken für eine grundsätzliche Schaffung der Grundlage für Freisetzungsbegrenzungen anzeigen, mit denen die Freisetzung von Chemikalien, die in Anlage C Teil I aufgenommen sind, sowie deren Auswirkungen auf die Umwelt als Ganzes verhindert oder, wo dies nicht
 praktikabel ist, allgemein verringert werden sollen. In dieser Hinsicht
 ii) umfasst «Techniken» sowohl die eingesetzte Technologie als auch die
-Art und Weise, in der die Anlage geplant, gebaut, instand gehalten,
-betrieben und ausser Betrieb genommen wird;
+Art und Weise, in der die Anlage geplant, gebaut, instand gehalten, betrieben und ausser Betrieb genommen wird;
 iii) bedeutet «verfügbare» Techniken diejenigen Techniken, auf die der
 Betreiber zugreifen kann und die in einem Massstab entwickelt wurden,
 der ihre Realisierung in dem betreffenden Industriesektor unter wirtschaftlich und technisch tragfähigen Bedingungen bei Berücksichtigung
@@ -449,9 +440,8 @@ von Freisetzungen aus Lagerbeständen und Abfällen
 aufgenommenen Chemikalien bestehen oder diese enthalten, sowie Abfälle, die aus
 einer in Anlage A, B oder C aufgenommenen Chemikalie bestehen, diese enthalten
 oder mit dieser verunreinigt sind – darunter auch Produkte und Artikel, wenn diese
-zu derartigen Abfällen werden –, so behandelt werden, dass die menschliche
-Gesundheit und die Umwelt geschützt werden, verpflichtet sich jede Vertragspartei
-zu Folgendem:
+zu derartigen Abfällen werden –, so behandelt werden, dass die menschliche Gesundheit und die Umwelt geschützt werden, verpflichtet sich jede Vertragspartei zu
+Folgendem:
 a.
 
 Entwicklung geeigneter Strategien zur Feststellung von
@@ -492,8 +482,7 @@ Umweltgesichtspunkten vorzuziehende Möglichkeit darstellt oder ihr
 
 Schutz des ökologischen Gleichgewichts
 
-Gehalt an persistenten organischen Schadstoffen niedrig ist, wobei
-internationale Regeln, Normen und Richtlinien, auch solche, die nach
+Gehalt an persistenten organischen Schadstoffen niedrig ist, wobei internationale Regeln, Normen und Richtlinien, auch solche, die nach
 Absatz 2 gegebenenfalls erarbeitet werden, sowie einschlägige weltweite und regionale Regelungen zur Behandlung gefährlicher Abfälle
 zu berücksichtigen sind;
 iii) nicht für ein Entsorgungsverfahren zugelassen werden, das zur Wiedergewinnung, Verwertung, Rückgewinnung, unmittelbaren Wiederverwendung oder anderen Möglichkeiten der Weiterverwendung persistenter organischer Schadstoffe führen kann, und
@@ -510,8 +499,7 @@ gefährlicher Abfälle und ihrer Entsorgung zusammen, um unter anderem
 a.
 
 Grade der Zerstörung und unumkehrbaren Umwandlung festzulegen, die
-notwendig sind, um sicherzustellen, dass die Eigenschaften persistenter
-organischer Schadstoffe nach Anlage D Absatz 1 nicht auftreten;
+notwendig sind, um sicherzustellen, dass die Eigenschaften persistenter organischer Schadstoffe nach Anlage D Absatz 1 nicht auftreten;
 
 b.
 
@@ -519,9 +507,7 @@ die Methoden festzulegen, die nach ihrer Auffassung die genannte umweltgerechte 
 
 c.
 
-soweit angebracht, an der Festlegung der Konzentrationen der in die Anlagen A, B und C aufgenommenen Chemikalien zu arbeiten, um den in
-Absatz 1 Buchstabe d Ziffer ii genannten niedrigen Gehalt an persistenten
-organischen Schadstoffen festzusetzen.
+soweit angebracht, an der Festlegung der Konzentrationen der in die Anlagen A, B und C aufgenommenen Chemikalien zu arbeiten, um den in Absatz 1 Buchstabe d Ziffer ii genannten niedrigen Gehalt an persistenten organischen Schadstoffen festzusetzen.
 
 Art. 7
 
@@ -583,10 +569,8 @@ ausgewogener Berücksichtigung aller bereitgestellten Informationen an.
 
 a.
 
-dass die Prüfkriterien erfüllt wurden, so stellt er den Vorschlag und die
-Bewertung des Ausschusses allen Vertragsparteien und Beobachtern über
-das Sekretariat zur Verfügung und fordert sie zur Vorlage der in Anlage E
-angegebenen Informationen auf, oder
+dass die Prüfkriterien erfüllt wurden, so stellt er den Vorschlag und die Bewertung des Ausschusses allen Vertragsparteien und Beobachtern über das
+Sekretariat zur Verfügung und fordert sie zur Vorlage der in Anlage E angegebenen Informationen auf, oder
 
 b.
 
@@ -598,10 +582,9 @@ Vorschlag wird zurückgestellt.
 
 Vorschlag dem Ausschuss wieder vorlegen. Im Rahmen dieser Wiedervorlage
 können etwaige Belange der Vertragspartei sowie eine Begründung für eine weitere
-Prüfung durch den Ausschuss vorgebracht werden. Stellt der Ausschuss im
-Anschluss an dieses Verfahren den Vorschlag erneut zurück, so kann die Vertragspartei die Entscheidung des Ausschusses anfechten, woraufhin die Konferenz der
-Vertragsparteien die Angelegenheit auf ihrer nächsten Tagung prüft. Die Konferenz
-der Vertragsparteien kann auf der Grundlage der Prüfkriterien in Anlage D und unter
+Prüfung durch den Ausschuss vorgebracht werden. Stellt der Ausschuss im Anschluss an dieses Verfahren den Vorschlag erneut zurück, so kann die Vertragspartei
+die Entscheidung des Ausschusses anfechten, woraufhin die Konferenz der Vertragsparteien die Angelegenheit auf ihrer nächsten Tagung prüft. Die Konferenz der
+Vertragsparteien kann auf der Grundlage der Prüfkriterien in Anlage D und unter
 Berücksichtigung der Bewertung des Ausschusses sowie etwaiger zusätzlicher,
 seitens einer Vertragspartei oder eines Beobachters bereitgestellter Informationen
 beschliessen, dass der Vorschlag weiter behandelt werden soll.
@@ -625,11 +608,8 @@ Risikoprofils:
 a.
 
 dass die Chemikalie infolge ihres weiträumigen Transports in der Umwelt
-wahrscheinlich zu erheblichen schädlichen Auswirkungen auf die menschliche Gesundheit und/oder Umwelt führt, so dass weltweite Massnahmen
-erforderlich sind, so wird der Vorschlag weiter behandelt. Das Fehlen einer
-vollständigen wissenschaftlichen Sicherheit verhindert nicht die weitere
-Behandlung des Vorschlags. Der Ausschuss fordert über das Sekretariat von
-allen Vertragsparteien und Beobachtern Informationen zu den in Anlage F
+wahrscheinlich zu erheblichen schädlichen Auswirkungen auf die menschliche Gesundheit und/oder Umwelt führt, so dass weltweite Massnahmen erforderlich sind, so wird der Vorschlag weiter behandelt. Das Fehlen einer
+vollständigen wissenschaftlichen Sicherheit verhindert nicht die weitere Behandlung des Vorschlags. Der Ausschuss fordert über das Sekretariat von allen Vertragsparteien und Beobachtern Informationen zu den in Anlage F
 aufgeführten Überlegungen an. Daraufhin erstellt er eine Bewertung zum
 Risikomanagement, die eine Analyse möglicher Kontrollmassnahmen für
 die Chemikalie nach Massgabe der genannten Anlage enthält, oder
@@ -644,8 +624,7 @@ Sekretariat das Risikoprofil allen Vertragsparteien und Beobachtern zur Verfügu
 tragspartei die Konferenz der Vertragsparteien ersuchen, den Erlass einer Anweisung an den Ausschuss zu prüfen, der zufolge von der vorschlagenden Vertragspartei und von anderen Vertragsparteien während eines Zeitraums von höchstens einem
 Jahr zusätzliche Informationen anzufordern sind. Nach Ablauf dieses Zeitraums und
 auf der Grundlage gegebenenfalls erhaltener Informationen prüft der Ausschuss den
-Vorschlag nach Absatz 6 mit der von der Konferenz der Vertragsparteien zu
-beschliessenden Vorrangigkeit erneut. Stellt der Ausschuss im Anschluss an dieses
+Vorschlag nach Absatz 6 mit der von der Konferenz der Vertragsparteien zu beschliessenden Vorrangigkeit erneut. Stellt der Ausschuss im Anschluss an dieses
 Verfahren den Vorschlag erneut zurück, so kann die Vertragspartei die Entscheidung
 des Ausschusses anfechten, woraufhin die Konferenz der Vertragsparteien die
 Angelegenheit auf ihrer nächsten Tagung prüft. Die Konferenz der Vertragsparteien
@@ -832,19 +811,16 @@ deren Austausch zu fördern;
 c.
 
 die Belange und Bedürfnisse von Entwicklungsländern sowie Ländern mit
-im Übergang befindlichen Wirtschaftssystemen, insbesondere im Bereich
-finanzieller und technischer Mittel, zu berücksichtigen und bei der Verbesserung ihrer Möglichkeiten zur Beteiligung an den unter den Buchstaben a und
+im Übergang befindlichen Wirtschaftssystemen, insbesondere im Bereich finanzieller und technischer Mittel, zu berücksichtigen und bei der Verbesserung ihrer Möglichkeiten zur Beteiligung an den unter den Buchstaben a und
 b genannten Bemühungen zusammenzuarbeiten;
 
 d.
 
-Forschungsarbeiten durchzuführen, die auf die Minderung der Auswirkungen persistenter organischer Schadstoffe auf die Fortpflanzungsfähigkeit
-gerichtet sind;
+Forschungsarbeiten durchzuführen, die auf die Minderung der Auswirkungen persistenter organischer Schadstoffe auf die Fortpflanzungsfähigkeit gerichtet sind;
 
 e.
 
-die Ergebnisse ihrer in diesem Absatz genannten Forschungs-, Entwicklungs- und Überwachungstätigkeit der Öffentlichkeit rechtzeitig und
-regelmässig zur Verfügung zu stellen und
+die Ergebnisse ihrer in diesem Absatz genannten Forschungs-, Entwicklungs- und Überwachungstätigkeit der Öffentlichkeit rechtzeitig und regelmässig zur Verfügung zu stellen und
 
 f.
 
@@ -930,8 +906,7 @@ pflichtungen aus diesem Übereinkommen wirksam erfüllen, wird davon abhängen,
 inwieweit die Vertragsparteien, die entwickelte Länder sind, ihre Verpflichtungen
 aus dem Übereinkommen betreffend finanzielle Mittel, technische Hilfe und Technologietransfer wirksam erfüllen. Die Tatsache, dass die nachhaltige wirtschaftliche
 und soziale Entwicklung sowie die Beseitigung der Armut für Vertragsparteien, die
-Entwicklungsländer sind, erste und dringlichste Anliegen sind, wird unter angemessener Einbeziehung der Notwendigkeit, die menschliche Gesundheit und die
-Umwelt zu schützen, in vollem Umfang berücksichtigt.
+Entwicklungsländer sind, erste und dringlichste Anliegen sind, wird unter angemessener Einbeziehung der Notwendigkeit, die menschliche Gesundheit und die Umwelt zu schützen, in vollem Umfang berücksichtigt.
 5 Die Vertragsparteien tragen bei ihren Massnahmen hinsichtlich der Finanzierung
 
 den speziellen Bedürfnissen und der besonderen Lage der am wenigsten entwickelten Länder und der kleinen Inselstaaten, die Entwicklungsländer sind, voll Rechnung.
@@ -954,22 +929,17 @@ Mechanismus und einigt sich mit dem oder den an dem Finanzierungsmechanismus
 beteiligten Rechtsträger(n) auf die Regelungen zu dessen Durchführung. Die Leitlinien befassen sich unter anderem mit
 a.
 
-der Festlegung der Politik, der Strategien und der Programmprioritäten
-sowie eindeutiger und detaillierter Kriterien und Leitlinien für die Berechtigung zum Zugang zu finanziellen Mitteln und zu ihrer Verwendung, wozu
+der Festlegung der Politik, der Strategien und der Programmprioritäten sowie eindeutiger und detaillierter Kriterien und Leitlinien für die Berechtigung zum Zugang zu finanziellen Mitteln und zu ihrer Verwendung, wozu
 auch eine regelmässige Überwachung und Bewertung dieser Verwendung
 gehört;
 
 b.
 
-der von Seiten des oder der Rechtsträger zu erfolgenden Bereitstellung
-regelmässiger Berichte an die Konferenz der Vertragsparteien über die
-Angemessenheit und Nachhaltigkeit der Finanzierung von Tätigkeiten, die
-hinsichtlich der Durchführung dieses Übereinkommens von Belang sind;
+der von Seiten des oder der Rechtsträger zu erfolgenden Bereitstellung regelmässiger Berichte an die Konferenz der Vertragsparteien über die Angemessenheit und Nachhaltigkeit der Finanzierung von Tätigkeiten, die hinsichtlich der Durchführung dieses Übereinkommens von Belang sind;
 
 c.
 
-der Förderung von Vorgehensweisen, Mechanismen und Regelungen für
-eine Finanzierung aus mehreren Quellen;
+der Förderung von Vorgehensweisen, Mechanismen und Regelungen für eine Finanzierung aus mehreren Quellen;
 
 17
 
@@ -980,9 +950,7 @@ Schutz des ökologischen Gleichgewichts
 d.
 
 den näheren Einzelheiten einer berechenbaren und nachvollziehbaren Festlegung des Finanzierungsbetrags, der zur Durchführung dieses Übereinkommens notwendig und verfügbar ist, wobei die Möglichkeit, dass die allmähliche Abschaffung persistenter organischer Schadstoffe eine nachhaltige
-Finanzierung erforderlich machen könnte, sowie die Bedingungen, unter
-denen dieser Betrag in regelmässigen Abständen einer Überprüfung zu
-unterziehen ist, zu berücksichtigen sind, und
+Finanzierung erforderlich machen könnte, sowie die Bedingungen, unter denen dieser Betrag in regelmässigen Abständen einer Überprüfung zu unterziehen ist, zu berücksichtigen sind, und
 
 e.
 
@@ -1075,8 +1043,7 @@ in von der Konferenz der Vertragsparteien festzulegenden Abständen.
 wissenschaftlichen, umweltbezogenen, technischen und wirtschaftlichen Informationen durchgeführt; dazu gehören
 a.
 
-Berichte und sonstige Überwachungsinformationen, die nach Absatz 2
-bereitgestellt werden;
+Berichte und sonstige Überwachungsinformationen, die nach Absatz 2 bereitgestellt werden;
 
 b.
 
@@ -1128,13 +1095,9 @@ vorgesehenen Verfahren eine Erklärung mit gleicher Wirkung abgeben.
 
 nach den darin enthaltenen Bestimmungen erlischt, oder bis zum Ablauf von drei
 Monaten nach Hinterlegung einer schriftlichen Rücknahmenotifikation beim Verwahrer.
-5 Das
+5 Das Erlöschen einer Erklärung, eine Rücknahmenotifikation oder eine neue Erklä-
 
-Erlöschen einer Erklärung, eine Rücknahmenotifikation oder eine neue
-Erklärung berührt nicht die bei einem Schiedsgericht oder beim Internationalen
-Gerichtshof anhängigen Verfahren, es sei denn, die Streitparteien vereinbaren etwas
-anderes.
-
+rung berührt nicht die bei einem Schiedsgericht oder beim Internationalen Gerichtshof anhängigen Verfahren, es sei denn, die Streitparteien vereinbaren etwas anderes.
 6 Haben die Streitparteien nicht demselben oder keinem Verfahren nach Absatz 2
 
 zugestimmt und konnten sie ihre Streitigkeit nicht binnen zwölf Monaten, nachdem
@@ -1210,10 +1173,7 @@ c.
 Schutz des ökologischen Gleichgewichts
 
 bemüht sich der Ausschuss nach Kräften um eine Einigung durch Konsens
-über seine Empfehlungen. Sind alle Bemühungen um einen Konsens
-erschöpft und wird keine Einigung erzielt, so wird als letztes Mittel die
-Empfehlung mit Zweidrittelmehrheit der anwesenden und abstimmenden
-Mitglieder beschlossen.
+über seine Empfehlungen. Sind alle Bemühungen um einen Konsens erschöpft und wird keine Einigung erzielt, so wird als letztes Mittel die Empfehlung mit Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder beschlossen.
 
 7 Die Konferenz der Vertragsparteien bewertet auf ihrer dritten Tagung das Erfor-
 
@@ -1296,11 +1256,9 @@ Sekretariat übermittelt vorgeschlagene Änderungen auch den Unterzeichnern des
 um einen Konsens erschöpft und wird keine Einigung erzielt, so wird als letztes
 Mittel die Änderung mit Dreiviertelmehrheit der anwesenden und abstimmenden
 Vertragsparteien beschlossen.
-4 Die
+4 Die Änderung wird vom Verwahrer allen Vertragsparteien zur Ratifikation, An-
 
-Änderung wird vom Verwahrer allen Vertragsparteien zur Ratifikation,
-Annahme oder Genehmigung übermittelt.
-
+nahme oder Genehmigung übermittelt.
 5 Die Ratifikation, Annahme oder Genehmigung einer Änderung wird dem Verwah-
 
 rer schriftlich notifiziert. Eine nach Absatz 3 beschlossene Änderung tritt für die
@@ -1642,31 +1600,30 @@ Erzeugnisses bei dieser Vertragspartei weiterhin verwendet wird. Das Sekretariat
 iii) diese Anmerkung, die nicht für Chemikalien gilt, deren Name in der Spalte
 «Chemikalie» in Teil I dieser Anlage mit einem Sternchen versehen ist, gilt
 nicht als produktions- und verwendungsspezifische Ausnahmeregelung im
-Sinne des Artikels 3 Absatz 2. Da im Verlauf der Produktion und Verwendung eines auf geschlossene Systeme an bestimmten Standorten
-begrenzten Zwischenprodukts keine beträchtlichen Mengen der Chemikalie
+Sinne des Artikels 3 Absatz 2. Da im Verlauf der Produktion und Verwendung eines auf geschlossene Systeme an bestimmten Standorten begrenzten Zwischenprodukts keine beträchtlichen Mengen der Chemikalie
 den Menschen und die Umwelt erreichen dürften, kann eine Vertragspartei
 nach Notifikation an das Sekretariat die Produktion und Verwendung von
-Mengen einer Chemikalie gestatten, welche in diese Anlage als auf
-28
+Mengen einer Chemikalie gestatten, welche in diese Anlage als auf ge28
 
 POP-Konvention
 
 0.814.03
 
-geschlossene Systeme an bestimmten Standorten begrenzte Zwischenprodukte aufgenommen wurde, die im Verlauf der Herstellung anderer Chemikalien chemisch umgewandelt wird, welche unter Berücksichtigung der
-Kriterien der Anlage D Absatz 1 nicht die Eigenschaften von persistenten
-organischen Schadstoffen aufweisen. Diese Notifikation enthält Angaben
-zum Gesamtumfang von Produktion und Verwendung dieser Chemikalie
-oder eine realistische Schätzung dieser Daten sowie Angaben zur Art des auf
-geschlossene Systeme an bestimmten Standorten begrenzten Verfahrens,
-darunter auch zum Umfang einer etwaigen unbeabsichtigten Spurenverunreinigung des Endprodukts durch nicht umgewandeltes, einen persistenten
-organischen Schadstoff bildendes Ausgangsmaterial. Dieses Verfahren findet Anwendung, soweit in dieser Anlage nichts anderes angegeben ist. Das
-Sekretariat gibt diese Notifikationen der Konferenz der Vertragsparteien und
-der Öffentlichkeit bekannt. Eine derartige Produktion oder Verwendung gilt
-nicht als produktions- oder verwendungsspezifische Ausnahmeregelung.
-Eine derartige Produktion oder Verwendung wird nach Ablauf eines Zeitraums von zehn Jahren eingestellt, sofern die betroffene Vertragspartei dem
-Sekretariat nicht erneut eine Notifikation vorlegt; in diesem Fall wird der
-Zeitraum um weitere zehn Jahre verlängert, sofern die Konferenz der Vertragsparteien nach Überprüfung der Produktion und Verwendung nichts anderes beschliesst. Das Notifikationsverfahren kann wiederholt werden;
+schlossene Systeme an bestimmten Standorten begrenzte Zwischenprodukte
+aufgenommen wurde, die im Verlauf der Herstellung anderer Chemikalien
+chemisch umgewandelt wird, welche unter Berücksichtigung der Kriterien
+der Anlage D Absatz 1 nicht die Eigenschaften von persistenten organischen
+Schadstoffen aufweisen. Diese Notifikation enthält Angaben zum Gesamtumfang von Produktion und Verwendung dieser Chemikalie oder eine realistische Schätzung dieser Daten sowie Angaben zur Art des auf geschlossene
+Systeme an bestimmten Standorten begrenzten Verfahrens, darunter auch
+zum Umfang einer etwaigen unbeabsichtigten Spurenverunreinigung des
+Endprodukts durch nicht umgewandeltes, einen persistenten organischen
+Schadstoff bildendes Ausgangsmaterial. Dieses Verfahren findet Anwendung, soweit in dieser Anlage nichts anderes angegeben ist. Das Sekretariat
+gibt diese Notifikationen der Konferenz der Vertragsparteien und der Öffentlichkeit bekannt. Eine derartige Produktion oder Verwendung gilt nicht als
+produktions- oder verwendungsspezifische Ausnahmeregelung. Eine derartige Produktion oder Verwendung wird nach Ablauf eines Zeitraums von
+zehn Jahren eingestellt, sofern die betroffene Vertragspartei dem Sekretariat
+nicht erneut eine Notifikation vorlegt; in diesem Fall wird der Zeitraum um
+weitere zehn Jahre verlängert, sofern die Konferenz der Vertragsparteien
+nach Überprüfung der Produktion und Verwendung nichts anderes beschliesst. Das Notifikationsverfahren kann wiederholt werden;
 iv) alle spezifischen Ausnahmeregelungen in dieser Anlage können von Vertragsparteien in Anspruch genommen werden, die für sich Ausnahmeregelungen nach Artikel 4 haben registrieren lassen, mit Ausnahme der Verwendung polychlorierter Biphenyle in Produkten und Erzeugnissen, die nach
 Teil II dieser Anlage verwendet werden, bei denen eine Inanspruchnahme
 durch alle Vertragsparteien zulässig ist.
@@ -1676,9 +1633,10 @@ Polychlorierte Biphenyle
 Jede Vertragspartei ist verpflichtet,
 a.
 
-im Hinblick auf die bis 2025 vorgesehene Einstellung der Verwendung
-polychlorierter Biphenyle in technischen Einrichtungen (z.B. Transformatoren, Kondensatoren oder sonstigen Behältnissen, die Flüssigkeiten enthalten), vorbehaltlich der Überprüfung durch die Konferenz der Vertragsparteien, nach Massgabe der folgenden Prioritäten Massnahmen zu ergreifen
-und dabei
+im Hinblick auf die bis 2025 vorgesehene Einstellung der Verwendung polychlorierter Biphenyle in technischen Einrichtungen (z.B. Transformatoren,
+Kondensatoren oder sonstigen Behältnissen, die Flüssigkeiten enthalten),
+vorbehaltlich der Überprüfung durch die Konferenz der Vertragsparteien,
+nach Massgabe der folgenden Prioritäten Massnahmen zu ergreifen und dabei
 i) entschlossene Anstrengungen zu unternehmen, um technische Einrichtungen, die mehr als 10 v.H. polychlorierte Biphenyle und mehr als
 5 Liter enthalten, festzustellen, zu kennzeichnen und aus dem Verkehr
 zu ziehen;
@@ -1694,8 +1652,8 @@ ii)
 entschlossene Anstrengungen zu unternehmen, um technische Einrichtungen, die mehr als 0,05 v.H. polychlorierte Biphenyle und mehr als
 5 Liter enthalten, festzustellen, zu kennzeichnen und aus dem Verkehr
 zu ziehen;
-iii) sich zu bemühen, technische Einrichtungen, die mehr als 0,005 v.H.
-polychlorierte Biphenyle und mehr als 0,05 Liter enthalten, festzustellen und aus dem Verkehr zu ziehen;
+iii) sich zu bemühen, technische Einrichtungen, die mehr als 0,005 v.H. polychlorierte Biphenyle und mehr als 0,05 Liter enthalten, festzustellen
+und aus dem Verkehr zu ziehen;
 
 30
 
@@ -1705,9 +1663,7 @@ im Einklang mit den Prioritäten nach Buchstabe a folgende Massnahmen zur
 Verringerung der Exposition und Gefährdung zu fördern, um die Verwendung polychlorierter Biphenyle zu begrenzen:
 i) ausschliessliche Verwendung in intakten und dichten technischen Einrichtungen und nur in Bereichen, in denen die Gefahr einer Freisetzung
 in die Umwelt so gering wie möglich gehalten werden kann und gegebenenfalls rasche Abhilfe möglich ist;
-ii) keine Verwendung in technischen Einrichtungen in Bereichen, bei
-denen ein Zusammenhang mit der Produktion oder Verarbeitung von
-Lebens- oder Futtermitteln besteht;
+ii) keine Verwendung in technischen Einrichtungen in Bereichen, bei denen ein Zusammenhang mit der Produktion oder Verarbeitung von Lebens- oder Futtermitteln besteht;
 iii) Ergreifung aller zumutbaren Massnahmen bei einer Verwendung in
 bewohnten Gebieten, wozu auch Gebiete mit Schulen und Krankenhäusern zu zählen sind, um elektrotechnische Störfälle zu verhindern, die
 zu einem Brand führen könnten, sowie regelmässige Überprüfung der
@@ -1728,9 +1684,11 @@ e.
 
 entschlossene Anstrengungen mit dem Ziel einer in Übereinstimmung mit
 Artikel 6 Absatz 1 und so früh wie möglich, spätestens jedoch bis 2028
-durchzuführenden und unter dem Vorbehalt der Überprüfung durch die
-Konferenz der Vertragsparteien stehenden umweltgerechten Abfallbehandlung von Flüssigkeiten zu unternehmen, die polychlorierte Biphenyle enthalten, sowie von technischen Einrichtungen, die mit polychlorierten Biphenylen verunreinigt sind, wenn der Gehalt polychlorierter Biphenyle über
-0,005 v.H. liegt;
+durchzuführenden und unter dem Vorbehalt der Überprüfung durch die Konferenz der Vertragsparteien stehenden umweltgerechten Abfallbehandlung
+von Flüssigkeiten zu unternehmen, die polychlorierte Biphenyle enthalten,
+sowie von technischen Einrichtungen, die mit polychlorierten Biphenylen
+verunreinigt sind, wenn der Gehalt polychlorierter Biphenyle über 0,005
+v.H. liegt;
 
 f.
 
@@ -1805,8 +1763,7 @@ ii)
 diese Anmerkung gilt nicht als akzeptabler Produktions- und Verwendungszweck oder als Ausnahmeregelung im Sinne des Artikels 3 Absatz 2. Mengen einer Chemikalie, die Bestandteil von Artikeln sind, die bereits vor oder
 an dem Tag hergestellt oder verwendet wurden, an dem die betreffende Verpflichtung hinsichtlich dieser Chemikalie wirksam geworden ist, gelten nicht
 als in diese Anlage aufgenommen, sofern die jeweilige Vertragspartei dem
-Sekretariat notifiziert hat, dass ein bestimmter Typ eines Produkts oder
-Erzeugnisses bei dieser Vertragspartei weiterhin verwendet wird. Das Sekretariat macht derartige Notifikationen bekannt;
+Sekretariat notifiziert hat, dass ein bestimmter Typ eines Produkts oder Erzeugnisses bei dieser Vertragspartei weiterhin verwendet wird. Das Sekretariat macht derartige Notifikationen bekannt;
 
 iii) diese Anmerkung gilt nicht als produktions- und verwendungsspezifische
 Ausnahmeregelung im Sinne des Artikels 3 Absatz 2. Da im Verlauf der
@@ -1830,11 +1787,9 @@ darunter auch zum Umfang einer etwaigen unbeabsichtigten Spurenverunreinigung de
 organischen Schadstoff bildendes Ausgangsmaterial. Dieses Verfahren findet Anwendung, soweit in dieser Anlage nichts anderes angegeben ist. Das
 Sekretariat gibt diese Notifikationen der Konferenz der Vertragsparteien und
 der Öffentlichkeit bekannt. Eine derartige Produktion oder Verwendung gilt
-nicht als produktions- oder verwendungsspezifische Ausnahmeregelung.
-Eine derartige Produktion oder Verwendung wird nach Ablauf eines Zeitraums von zehn Jahren eingestellt, sofern die betroffene Vertragspartei dem
-Sekretariat nicht erneut eine Notifikation vorlegt; in diesem Fall wird der
-Zeitraum um weitere zehn Jahre verlängert, sofern die Konferenz der Vertragsparteien nach Überprüfung der Produktion und Verwendung nichts
-anderes beschliesst. Das Notifikationsverfahren kann wiederholt werden;
+nicht als produktions- oder verwendungsspezifische Ausnahmeregelung. Eine derartige Produktion oder Verwendung wird nach Ablauf eines Zeitraums
+von zehn Jahren eingestellt, sofern die betroffene Vertragspartei dem Sekretariat nicht erneut eine Notifikation vorlegt; in diesem Fall wird der Zeitraum um weitere zehn Jahre verlängert, sofern die Konferenz der Vertragsparteien nach Überprüfung der Produktion und Verwendung nichts anderes
+beschliesst. Das Notifikationsverfahren kann wiederholt werden;
 iv) alle spezifischen Ausnahmeregelungen in dieser Anlage können von Vertragsparteien in Anspruch genommen werden, die sich nach Artikel 4 haben
 registrieren lassen.
 
@@ -1874,8 +1829,7 @@ a.
 
 jede Vertragspartei, die DDT verwendet, zur Erarbeitung und Durchführung
 eines Aktionsplans im Rahmen des in Artikel 7 bezeichneten Durchführungsplans. Dieser Aktionsplan umfasst
-i) die Erarbeitung von regelnden und sonstigen Mechanismen, um zu
-gewährleisten, dass die Verwendung von DDT auf die Bekämpfung von
+i) die Erarbeitung von regelnden und sonstigen Mechanismen, um zu gewährleisten, dass die Verwendung von DDT auf die Bekämpfung von
 Krankheitsüberträgern beschränkt ist;
 ii) die Umsetzung geeigneter alternativer Produkte, Methoden und Strategien, darunter auch Resistenzmanagementstrategien, um die anhaltende
 Wirksamkeit dieser Alternativen sicherzustellen;
@@ -1901,8 +1855,7 @@ Krankheitsüberträgern erforderlich ist, was Folgendes umfasst:
 
 a.
 
-die Produktion und Verwendung von DDT und die Bedingungen in
-Absatz 2;
+die Produktion und Verwendung von DDT und die Bedingungen in Absatz 2;
 
 b.
 
@@ -2035,9 +1988,8 @@ Teil IV: Begriffsbestimmungen
 
 a.
 
-bedeutet «polychlorierte Biphenyle» aromatische Verbindungen, die so
-gebildet sind, dass die Wasserstoffatome des Biphenylmoleküls (zwei Benzolringe, die durch eine einzige Kohlenstoff-Kohlenstoff-Bindung aneinander gebunden sind) durch bis zu zehn Chloratome ersetzt werden können,
-und
+bedeutet «polychlorierte Biphenyle» aromatische Verbindungen, die so gebildet sind, dass die Wasserstoffatome des Biphenylmoleküls (zwei Benzolringe, die durch eine einzige Kohlenstoff-Kohlenstoff-Bindung aneinander
+gebunden sind) durch bis zu zehn Chloratome ersetzt werden können, und
 
 b.
 
@@ -2046,15 +1998,15 @@ gebildet werden, welche bei polychlorierten Dibenzo-p-dioxinen durch zwei
 Sauerstoffatome und bei polychlorierten Dibenzofuranen durch ein Sauerstoffatom und eine Kohlenstoff-Kohlenstoff-Bindung verbunden sind, wobei
 die Wasserstoffatome durch bis zu acht Chloratome ersetzt werden können.
 
-37
+2 In dieser Anlage wird die Toxizität polychlorierter Dibenzo-p-dioxine und Diben-
+
+zofurane durch den Begriff der Toxizitätsäquivalenz ausgedrückt, welcher die rela37
 
 0.814.03
 
 Schutz des ökologischen Gleichgewichts
 
-2 In dieser Anlage wird die Toxizität polychlorierter Dibenzo-p-dioxine und Diben-
-
-zofurane durch den Begriff der Toxizitätsäquivalenz ausgedrückt, welcher die relative dioxin-ähnliche toxische Aktivität unterschiedlicher Kongenere polychlorierter
+tive dioxin-ähnliche toxische Aktivität unterschiedlicher Kongenere polychlorierter
 Dibenzo-p-dioxine und Dibenzofurane und koplanarer polychlorierter Biphenyle im
 Vergleich zu 2,3,7,8-Tetrachlordibenzo-p-dioxin ausdrückt. Die für die Zwecke
 dieses Übereinkommens zu verwendenden Werte für den Toxizitätsäquivalenzfaktor
@@ -2099,27 +2051,24 @@ gute Betriebspraxis und Programme zur vorbeugenden Wartung;
 f.
 
 Verbesserungen bei der Abfallbehandlung mit dem Ziel der Einstellung offener und sonstiger unkontrollierter Abfallverbrennungen einschliesslich der
-Verbrennung auf Deponien. Bei der Prüfung von Vorschlägen zum Bau neuer Abfallentsorgungsanlagen sollen Alternativen wie Massnahmen zur
-Minimierung der Erzeugung von Siedlungsabfällen und Abfällen aus dem
-medizinischen Bereich in Betracht gezogen werden, darunter die Wiedergewinnung, Wiederverwendung und Verwertung von Ressourcen, die Abfalltrennung und die Förderung von Produkten, die weniger Abfall erzeugen.
+Verbrennung auf Deponien. Bei der Prüfung von Vorschlägen zum Bau neuer Abfallentsorgungsanlagen sollen Alternativen wie Massnahmen zur Minimierung der Erzeugung von Siedlungsabfällen und Abfällen aus dem medizinischen Bereich in Betracht gezogen werden, darunter die Wiedergewinnung, Wiederverwendung und Verwertung von Ressourcen, die Abfalltrennung und die Förderung von Produkten, die weniger Abfall erzeugen.
 Bei dieser Vorgehensweise sollen Belange der öffentlichen Gesundheit sorgfältig in Betracht gezogen werden;
-
-POP-Konvention
-
-0.814.03
 
 g.
 
 Minimierung dieser Chemikalien als Verunreinigungen in Produkten;
 
+POP-Konvention
+
 h.
+
+0.814.03
 
 Vermeidung von elementarem Chlor oder von Chemikalien, bei denen elementares Chlor erzeugt wird, für Bleichzwecke.
 
 B. Beste verfügbare Techniken
 Das Konzept der besten verfügbaren Techniken zielt nicht darauf ab, eine bestimmte
-Technik oder Technologie vorzuschreiben; es müssen auch die technischen Merkmale der betreffenden Anlage, ihr geographischer Standort und die örtlichen
-Umweltbedingungen berücksichtigt werden. Geeignete Begrenzungstechniken zur
+Technik oder Technologie vorzuschreiben; es müssen auch die technischen Merkmale der betreffenden Anlage, ihr geographischer Standort und die örtlichen Umweltbedingungen berücksichtigt werden. Geeignete Begrenzungstechniken zur
 Verringerung von Freisetzungen der in Teil I aufgenommenen Chemikalien sind im
 Allgemeinen gleich. Bei der Ermittlung der besten verfügbaren Techniken soll
 generell oder in spezifischen Fällen den nachstehenden Faktoren besondere Beachtung geschenkt werden unter Berücksichtigung der voraussichtlichen Kosten und des
@@ -2151,6 +2100,7 @@ und Freisetzung dieser Chemikalien vermieden wird. In Fällen, in denen diese An
 den in Teil V Abschnitt A umrissenen Vermeidungsmassnahmen folgende
 Verringerungsmassnahmen bei der Bestimmung der besten verfügbaren
 Techniken ebenfalls in Betracht gezogen werden:
+
 39
 
 0.814.03
@@ -2207,9 +2157,7 @@ Bioakkumulation
 i) Nachweis, dass der Biokonzentrationsfaktor oder Bioakkumulationsfaktor bei Wasserorganismen für die Chemikalie über 5000 beträgt oder –
 bei Fehlen solcher Daten – der log Kow-Wert den Wert 5 übersteigt,
 oder
-ii) Nachweis, dass eine Chemikalie aus anderen Gründen Anlass zur
-Besorgnis gibt, beispielsweise eine hohe Bioakkumulation in anderen
-Organismen, eine hohe Toxizität oder Ökotoxizität, oder
+ii) Nachweis, dass eine Chemikalie aus anderen Gründen Anlass zur Besorgnis gibt, beispielsweise eine hohe Bioakkumulation in anderen Organismen, eine hohe Toxizität oder Ökotoxizität, oder
 iii) Überwachungsdaten in Biota, aus denen hervorgeht, dass das Bioakkumulationspotential der Chemikalie ausreicht, um ihre Berücksichtigung
 im Rahmen dieses Übereinkommens zu rechtfertigen;
 
@@ -2227,8 +2175,7 @@ oder über wandernde Arten in ein aufnehmendes Kompartiment stattgefunden haben 
 
 Schutz des ökologischen Gleichgewichts
 
-iii) Eigenschaften hinsichtlich des Verhaltens in der Umwelt und/oder
-Modell-Ergebnisse, die belegen, dass die Chemikalie das Potential zum
+iii) Eigenschaften hinsichtlich des Verhaltens in der Umwelt und/oder Modell-Ergebnisse, die belegen, dass die Chemikalie das Potential zum
 weiträumigen Transport in der Umwelt über die Luft, durch das Wasser
 oder über wandernde Arten in ein aufnehmendes Kompartiment an
 weitab von den Quellen ihrer Freisetzung liegenden Orten aufweist. Bei
@@ -2384,7 +2331,177 @@ etwaige nationale oder regionale Kontrollmassnahmen, darunter Informationen zu A
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 5. März 20076
+Anlage G6
+
+Beilegung von Streitigkeiten
+I. Schiedsverfahren
+Für die Zwecke des Artikels 18 Absatz 2 (a) des Übereinkommens wird folgendes
+Schiedsverfahren beschlossen:
+Art. 1
+1. Gemäss Artikel 18 des Übereinkommens kann eine Vertragspartei durch schriftliche Notifikation an die andere Streitpartei das Schiedsverfahren in Anspruch
+nehmen. Die Notifikation ist durch eine Klageschrift sowie durch sachdienliche
+Unterlagen zu ergänzen und hat den Streitgegenstand einschliesslich und insbesondere der Artikel des Übereinkommens, deren Auslegung oder Anwendung strittig
+ist, zu bezeichnen.
+2. Die Antrag stellende Vertragspartei notifiziert dem Sekretariat, dass die Vertragsparteien sich darauf geeinigt haben, die Streitigkeit nach Artikel 18 einem
+Schiedsverfahren zu unterwerfen. Die schriftliche Notifikation ist durch die Klageschrift der Antrag stellenden Vertragspartei sowie durch die sachdienlichen Unterlagen im Sinne von Absatz 1 zu ergänzen. Das Sekretariat leitet die auf diesem Weg
+erhaltenen Informationen an alle Vertragsparteien des Übereinkommens weiter.
+Art. 2
+1. Bei Streitigkeiten gemäss Artikel 1 wird ein Schiedsgericht bestellt. Das Schiedsgericht besteht aus drei Mitgliedern.
+2. Jede an der Streitigkeit beteiligte Vertragspartei bestellt einen Schiedsrichter, und
+die beiden so bestellten Schiedsrichter ernennen einvernehmlich den dritten Schiedsrichter zum Vorsitzenden des Gerichts. Dieser darf nicht Staatsangehöriger einer der
+Streitparteien sein, nicht seinen ständigen Aufenthalt im Hoheitsgebiet einer dieser
+Parteien haben, nicht bei einer von ihnen im Dienst stehen und sich in keiner anderen Eigenschaft mit der Streitigkeit befasst haben.
+3. Bei Streitigkeiten zwischen mehr als zwei Vertragsparteien bestellen die Parteien
+derselben Interessensgruppe einvernehmlich einen Schiedsrichter.
+4. Vakanzen werden entsprechend dem Verfahren für die erste Bestellung neu
+besetzt.
+5. Ergibt sich zwischen den Parteien vor der Ernennung des Vorsitzenden des
+Schiedsgerichts keine Einigung über den Streitgegenstand, so wird der Streitgegenstand durch das Schiedsgericht festgelegt.
+
+6
+
+46
+
+Eingefügt durch Beschluss Nr. SC-1/2 der Vertragsparteienkonferenz vom 6. Mai 2005,
+in Kraft getreten für die Schweiz am 27. März 2007 (AS 2007 3715).
+
+POP-Konvention
+
+0.814.03
+
+Art. 3
+1. Hat eine der Streitparteien nicht binnen zwei Monaten, nachdem die Gegenpartei
+die Notifikation über das Schiedsverfahren erhalten hat, einen Schiedsrichter bestellt, so kann die andere Partei den Generalsekretär der Vereinten Nationen davon
+in Kenntnis setzen, der die Ernennung binnen einer weiteren Frist von zwei Monaten
+vornimmt.
+2. Ist der Vorsitzende des Schiedsgerichts nicht binnen zwei Monaten nach der
+Bestellung des zweiten Schiedsrichters ernannt, so ernennt der Generalsekretär der
+Vereinten Nationen auf Ersuchen einer der Parteien den Vorsitzenden binnen einer
+weiteren Frist von zwei Monaten.
+Art. 4
+Das Schiedsgericht trifft seine Entscheidungen in Übereinstimmung mit dem Übereinkommen und nach Massgabe des Völkerrechts.
+Art. 5
+Sofern die Streitparteien nichts anderes vereinbaren, legt das Schiedsgericht seine
+Verfahrensordnung selbst fest.
+Art. 6
+Auf Ersuchen einer der Streitparteien kann das Schiedsgericht dringende einstweilige Schutzmassnahmen empfehlen.
+Art. 7
+Die Streitparteien erleichtern die Arbeit des Schiedsgerichts und werden insbesondere mit allen ihnen zur Verfügung stehenden Mitteln
+(a) dem Schiedsgericht alle sachdienlichen Dokumente vorlegen, Auskünfte erteilen und Erleichterungen einräumen und
+(b) dem Schiedsgericht die Möglichkeit geben, soweit nötig Zeugen oder Sachverständige zu laden und ihre Aussagen einzuholen.
+Art. 8
+Die Streitparteien und Schiedsrichter sind verpflichtet, vertrauliche Informationen,
+von denen sie im Laufe des Schiedsverfahrens Kenntnis erhalten, vertraulich zu
+behandeln.
+Art. 9
+Sofern das Schiedsgericht nicht wegen der besonderen Umstände des Einzelfalls
+etwas anderes beschliesst, werden die Kosten des Gerichts von den Streitparteien zu
+gleichen Teilen getragen. Das Gericht verzeichnet alle seine Kosten und legt den
+Streitparteien eine Schlussabrechnung vor.
+47
+
+0.814.03
+
+Schutz des ökologischen Gleichgewichts
+
+Art. 10
+Hat eine Vertragspartei ein rechtliches Interesse an dem Streitgegenstand, das durch
+die Entscheidung des Falles berührt werden könnte, so kann sie mit Zustimmung des
+Schiedsgerichts dem Verfahren beitreten.
+Art. 11
+Das Schiedsgericht kann über Gegenklagen, die mit dem Streitgegenstand unmittelbar in Zusammenhang stehen, verhandeln und entscheiden.
+Art. 12
+Das Schiedsgericht entscheidet über Verfahren und Inhalt mit der Mehrheit seiner
+Mitglieder.
+Art. 13
+1. Versäumt es eine der Streitparteien, vor dem Schiedsgericht zu erscheinen oder
+sich in der Sache zu äussern, so kann die andere Streitpartei das Gericht ersuchen,
+das Verfahren fortzusetzen und seinen Schiedsspruch zu fällen. Die Abwesenheit
+oder das Versäumnis einer Partei, sich zu der Sache zu äussern, stellt kein Hindernis
+für das Verfahren dar.
+2. Bevor der Schiedsspruch gefällt wird, hat sich das Schiedsgericht davon zu
+überzeugen, dass die Klage inhaltlich und rechtlich wohl begründet ist.
+Art. 14
+Das Schiedsgericht fällt seinen Schiedsspruch binnen fünf Monaten nach dem Zeitpunkt, in dem es gebildet wurde; hält es jedoch eine Verlängerung dieser Frist für
+notwendig, so darf diese fünf Monate nicht überschreiten.
+Art. 15
+Der Schiedsspruch des Schiedsgerichts hat sich auf den Streitgegenstand zu beschränken und ist mit einer Begründung zu versehen. Die Namen der Mitglieder des
+Schiedsgerichts sowie das Datum, an dem der Schiedsspruch gefällt wurde, sind
+anzugeben. Jedes Mitglied des Schiedsgerichts kann dem Schiedsspruch eine eigene
+oder abweichende Stellungnahme beifügen.
+Art. 16
+Der Schiedsspruch ist für die Streitparteien bindend. Die im Schiedsspruch dargelegte Auslegung des Übereinkommens ist auch für Vertragsparteien bindend, die
+gemäss Artikel 10 dem Verfahren beigetreten sind, soweit der Schiedsspruch sich
+auf Interessen bezieht, derentwegen sich die betreffenden Vertragsparteien am
+Verfahren beteiligt haben. Der Schiedsspruch ist unanfechtbar, es sei denn, die
+Streitparteien haben sich vorgängig auf ein Berufungsverfahren geeinigt.
+
+48
+
+POP-Konvention
+
+0.814.03
+
+Art. 17
+Streitigkeiten zwischen den gemäss Artikel 16 an den Schiedsspruch gebundenen
+Parteien über die Auslegung oder die Vollstreckung des Schiedsspruchs können von
+jeder Partei dem Schiedsgericht, das den Spruch gefällt hat, unterbreitet werden.
+
+II. Vergleichsverfahren
+Für die Zwecke des Artikels 18 Absatz 6 des Übereinkommens wird folgendes
+Vergleichsverfahren beschlossen:
+Art. 1
+1. Das Ersuchen einer Streitpartei um Einsetzung einer Vergleichskommission im
+Sinne von Artikel 18 Absatz 6 ist schriftlich an das Sekretariat zu richten. Das
+Sekretariat setzt alle anderen Vertragsparteien unverzüglich davon in Kenntnis.
+2. Sofern zwischen den Parteien nichts anderes vereinbart wurde, setzt sich die
+Vergleichskommission aus drei Mitgliedern zusammen. Jede Partei bestellt ein
+Mitglied der Kommission, und die so bestellten Mitglieder ernennen einvernehmlich
+den Vorsitzenden der Kommission.
+Art. 2
+Bei Streitigkeiten zwischen mehr als zwei Vertragsparteien bestellen die Parteien
+derselben Interessensgruppe einvernehmlich die sie vertretenden Kommissionsmitglieder.
+Art. 3
+Hat eine der Parteien nicht binnen zwei Monaten, nachdem das Sekretariat das
+schriftliche Ersuchen gemäss Artikel 1 erhalten hat, ihre Kommissionsmitglieder
+bestellt, so nimmt der Generalsekretär der Vereinten Nationen auf Ersuchen einer
+der Parteien binnen einer weiteren Frist von zwei Monaten deren Ernennung vor.
+Art. 4
+Ist der Vorsitzende der Vergleichskommission nicht binnen zwei Monaten nach der
+Bestellung des zweiten Mitglieds der Kommission ernannt, so ernennt der Generalsekretär der Vereinten Nationen auf Ersuchen einer der Parteien den Vorsitzenden
+binnen einer weiteren Frist von zwei Monaten.
+Art. 5
+1. Sofern die Streitparteien nichts anderes vereinbaren, legt die Vergleichskommission ihre Verfahrensordnung selbst fest.
+
+49
+
+0.814.03
+
+Schutz des ökologischen Gleichgewichts
+
+2. Die Streitparteien und Mitglieder der Vergleichskommission sind verpflichtet,
+vertrauliche Informationen, von denen sie im Laufe des Vergleichsverfahrens
+Kenntnis erhalten, vertraulich zu behandeln.
+Art. 6
+Die Vergleichskommission entscheidet mit der Mehrheit ihrer Mitglieder.
+Art. 7
+Innerhalb von zwölf Monaten nach ihrer Einsetzung erstellt die Vergleichskommission einen Bericht mit Empfehlungen zur Beilegung der Streitigkeit, die von den
+Parteien nach Treu und Glauben in Erwägung zu ziehen sind.
+Art. 8
+Bei Meinungsverschiedenheiten über die Zuständigkeit der Vergleichskommission
+in einer Sache, die ihr vorgelegt wurde, entscheidet die Kommission.
+Art. 9
+Die Kosten der Vergleichskommission werden von den Streitparteien zu zwischen
+ihnen vereinbarten Teilen getragen. Die Kommission verzeichnet alle ihre Kosten
+und legt den Streitparteien eine Schlussabrechnung vor.
+
+50
+
+0.814.03
+
+POP-Konvention
+
+Geltungsbereich am 5. März 20077
 Vertragsstaaten
 
 Ratifikation
@@ -2572,9 +2689,7 @@ Gambia
 17. Mai
 27. Juli
 
-6
-
-46
+7
 
 2005
 2004
@@ -2585,9 +2700,11 @@ Gambia
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
+51
+
 0.814.03
 
-POP-Konvention
+Schutz des ökologischen Gleichgewichts
 
 Vertragsstaaten
 
@@ -2807,11 +2924,12 @@ Nauru
 22. September 2005
 17. Mai
 2004
-47
+
+52
 
 0.814.03
 
-Schutz des ökologischen Gleichgewichts
+POP-Konvention
 
 Vertragsstaaten
 
@@ -3031,12 +3149,11 @@ Tuvalu
 15. September 2004
 17. Mai
 2004
-
-48
+53
 
 0.814.03
 
-POP-Konvention
+Schutz des ökologischen Gleichgewichts
 
 Vertragsstaaten
 
@@ -3091,6 +3208,8 @@ Zypern
 a
 b
 
+54
+
 Vorbehalte und Erklärungen.
 Die Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz.
 Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
@@ -3098,11 +3217,3 @@ Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völker
 Sektion Staatsverträge, 3003 Bern, bezogen werden
 Das Übereink. ist nicht auf die Färöerinsel und Grönland anwendbar.
 Das Übereink. gilt nicht für Tokelau.
-
-49
-
-0.814.03
-
-50
-
-Schutz des ökologischen Gleichgewichts

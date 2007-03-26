@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Convenzione di Stoccolma del 22 maggio 2001 sugli inquinanti organici persistenti (Convenzione POP) (con allegati)"
 lang: "it"
-version: "2007-01-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20070118/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20070118-it-pdf-a.pdf"
+version: "2007-03-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20070327/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20070327-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 2 giugno 20032
 Ratificata con strumenti depositati dalla Svizzera il 30 luglio 2003
 Entrata in vigore per la Svizzera il 17 maggio 2004
 
-(Stato 18 gennaio 2007)
+(Stato 27 marzo 2007)
 
 Le Parti alla presente Convenzione,
 riconoscendo che gli inquinanti organici persistenti possiedono proprietà tossiche,
@@ -2256,11 +2256,184 @@ g)
 qualsiasi misura di controllo nazionale o regionale adottata, comprese informazioni sulle alternative e altre informazioni pertinenti concernenti la
 gestione dei rischi.
 
+Inquinanti organici persistenti
+
 0.814.03
+Allegato G6
+
+Composizione delle controversie
+I. Procedura di arbitrato
+La procedura di arbitrato prevista per gli scopi di cui all’articolo 18 paragrafo 2 (a)
+della Convenzione si svolge nel seguente modo:
+Art. 1
+1. Qualsiasi Parte può ricorrere all’arbitrato conformemente all’articolo 18 della
+Convenzione mediante notifica scritta indirizzata all’altra Parte in causa. La notifica
+è accompagnata dalla domanda corredata dai documenti giustificativi e indica
+l’oggetto dell’arbitrato, in particolare gli articoli della Convenzione la cui interpretazione o applicazione è controversa.
+2. La Parte richiedente notifica al Segretariato che le Parti in causa sottopongono la
+controversia ad arbitrato ai sensi dell’articolo 18. La notifica scritta della Parte
+richiedente è accompagnata dalla domanda corredata dai documenti giustificativi di
+cui al paragrafo 1. Il Segretariato comunica le informazioni così ricevute a tutte le
+Parti.
+Art. 2
+1. In caso di controversie fra due Parti ai sensi dell’articolo 1 viene istituito un
+tribunale arbitrale composto da tre membri.
+2. Ciascuna Parte in causa nomina un arbitro e i due arbitri così nominati designano
+a loro volta di comune accordo il terzo arbitro, il quale assume la presidenza del
+tribunale. Il presidente del tribunale non deve essere cittadino di una delle Parti in
+causa, né avere la sua dimora abituale sul territorio di una di tali Parti, né trovarsi al
+servizio di una di esse, né essersi già occupato della causa ad altro titolo.
+3. In caso di controversie tra più di due Parti, le Parti aventi lo stesso interesse
+nominano un arbitro di comune accordo.
+4. I posti vacanti sono coperti secondo le modalità previste per la nomina iniziale.
+5. Qualora le Parti non si accordino sull’oggetto della controversia prima che venga
+designato il presidente del tribunale arbitrale, sarà quest’ultimo a determinarlo.
+Art. 3
+1. Se entro due mesi dalla data in cui la Parte convenuta ha ricevuto la notifica
+dell’arbitrato una delle Parti in causa non ha nominato un arbitro, l’altra Parte può
+informare il Segretario Generale delle Nazioni Unite, che designerà un arbitro entro
+un nuovo termine di due mesi.
+
+6
+
+Introdotto dalla Dec. n. SC-1/2 della Conferenza delle Parti adottata il 6 mag. 2005, in
+vigore per la Svizzera dal 27 mar. 2007 (RU 2007 3715).
+
+41
+
+0.814.03
+
+Protezione dell'equilibrio ecologico
+
+2. Se entro due mesi dalla nomina del secondo arbitro non è stato designato il presidente del tribunale arbitrale, il Segretario Generale delle Nazioni Unite procede, su
+richiesta di una delle Parti, alla designazione del presidente entro un nuovo termine
+di due mesi.
+Art. 4
+Il tribunale arbitrale pronuncia le proprie decisioni conformemente alle disposizioni
+della presente Convenzione e al diritto internazionale.
+Art. 5
+A meno che le Parti non convengano diversamente, il tribunale arbitrale stabilisce le
+proprie norme di procedura.
+Art. 6
+Su richiesta di una delle Parti, il tribunale arbitrale può raccomandare le misure
+conservative indispensabili.
+Art. 7
+Le Parti in causa agevolano il compito del Tribunale arbitrale ed in particolare, con
+tutti i mezzi a loro disposizione, esse:
+a)
+
+forniscono al Tribunale tutti i documenti, le agevolazioni e le informazioni
+pertinenti; e
+
+b)
+
+lo mettono in grado, ove necessario, di citare testimoni o esperti e di raccogliere la loro testimonianza.
+
+Art. 8
+Le Parti e gli arbitri hanno l’obbligo di salvaguardare il carattere riservato di ogni
+informazione ottenuta in via confidenziale nel corso dei procedimenti del tribunale
+arbitrale.
+Art. 9
+A meno che il tribunale arbitrale non decida diversamente per via delle particolari
+circostanze del caso, le spese del tribunale sono suddivise in parti uguali tra le Parti.
+Il tribunale tiene un registro di tutte le proprie spese e ne fornisce un estratto finale
+alle Parti.
+Art. 10
+Ogni Parte avente, per quanto concerne l’oggetto della controversia, un interesse
+d’ordine giuridico suscettibile di essere leso, può intervenire nel procedimento
+previo consenso del tribunale.
+
+42
 
 Inquinanti organici persistenti
 
-Campo d'applicazione il 5 marzo 20076
+0.814.03
+
+Art. 11
+Il tribunale arbitrale può ascoltare e decidere delle domande riconvenzionali direttamente legate all’oggetto della controversia.
+Art. 12
+Le decisioni procedurali e di merito del tribunale arbitrale sono prese a maggioranza
+dei suoi membri.
+Art. 13
+1. Qualora una delle Parti non si presenti dinanzi al tribunale arbitrale o non difenda
+la sua causa, l’altra Parte può chiedere al tribunale di continuare il procedimento e di
+pronunciare la sua decisione. Il fatto che una delle Parti non sia presente dinanzi al
+tribunale o si astenga dal far valere i propri diritti non costituisce ostacolo al procedimento.
+2. Prima di pronunciare la sentenza definitiva, il Tribunale arbitrale accerta che la
+domanda sia fondata in fatto e in diritto.
+Art. 14
+Il tribunale arbitrale pronuncia la sua decisione definitiva entro cinque mesi dalla
+data in cui è stato costituito, a meno che non ritenga necessario prolungare tale
+termine per una durata non superiore a cinque mesi.
+Art. 15
+La decisione definitiva del tribunale arbitrale deve limitarsi all’oggetto della controversia e deve essere motivata. Essa contiene i nomi dei membri che hanno partecipato alla deliberazione e la data in cui è stata pronunciata. Ogni membro del tribunale può aggiungervi un parere distinto o un’opinione divergente.
+Art. 16
+La decisione è vincolante per le Parti in causa. L’interpretazione della Convenzione
+data nella decisione è vincolante anche per ogni Parte interveniente ai sensi
+dell’articolo 10, nella misura in cui la decisione riguarda questioni per le quali
+interviene la Parte. La decisione è inappellabile, a meno che le Parti in causa non
+abbiano previamente convenuto una procedura d’appello.
+Art. 17
+Qualsiasi controversia che potrebbe sorgere fra le Parti vincolate dalla decisione
+definitiva ai sensi dell’articolo 16 per quanto concerne l’interpretazione o l’esecuzione di detta decisione può essere sottoposta da una di tali Parti al tribunale arbitrale che ha pronunciato la decisione definitiva.
+
+43
+
+0.814.03
+
+Protezione dell'equilibrio ecologico
+
+II. Procedura di conciliazione
+La procedura di conciliazione prevista per gli scopi di cui all’articolo 18 paragrafo 6
+della Convenzione si svolge nel seguente modo:
+Art. 1
+1. Qualsiasi domanda di una Parte in causa di istituire una commissione di conciliazione conformemente all’articolo 18 paragrafo 6 deve essere indirizzata per iscritto
+al Segretariato, il quale provvederà di conseguenza a informare tutte le Parti.
+2. A meno che le Parti non convengano diversamente, la commissione di conciliazione è composta da tre membri, di cui uno nominato da ciascuna Parte coinvolta e
+un presidente nominato congiuntamente da tali membri.
+Art. 2
+In caso di controversie tra più di due Parti, le Parti aventi lo stesso interesse nominano i propri membri della commissione di comune accordo.
+Art. 3
+Se entro due mesi dalla ricezione da parte del Segretariato della richiesta scritta di
+cui all’articolo 1 le Parti non hanno nominato nessun membro, il Segretario Generale
+delle Nazioni Unite procede, su richiesta di una Parte, alla nomina dei membri entro
+un nuovo termine di due mesi.
+Art. 4
+Se entro due mesi dalla nomina del secondo membro della commissione di conciliazione non è stato designato il presidente della commissione, il Segretario Generale
+delle Nazioni Unite procede, su richiesta di una delle Parti, alla nomina del presidente entro un nuovo termine di due mesi.
+Art. 5
+1. A meno che le Parti in causa non convengano diversamente, la commissione di
+conciliazione stabilisce le proprie norme di procedura.
+2. Le Parti e i membri della commissione di conciliazione hanno l’obbligo di salvaguardare il carattere riservato di ogni informazione ottenuta in via confidenziale nel
+corso dei procedimenti della commissione.
+Art. 6
+Le decisioni della commissione di conciliazione sono prese a maggioranza dei suoi
+membri.
+
+44
+
+Inquinanti organici persistenti
+
+0.814.03
+
+Art. 7
+Entro dodici mesi dalla sua istituzione, la commissione di conciliazione presenta un
+rapporto con le sue raccomandazioni per la composizione della controversia, che le
+Parti esaminano in buona fede.
+Art. 8
+In caso di disaccordo sulla competenza della commissione di conciliazione, è la
+stessa commissione a decidere se è competente o meno.
+Art. 9
+Le spese della commissione sono sostenute dalle Parti in causa secondo le proporzioni da esse convenute. La commissione tiene un registro di tutte le proprie spese e
+ne fornisce un estratto finale alle.
+
+45
+
+0.814.03
+
+Protezione dell'equilibrio ecologico
+
+Campo d’applicazione il 5 marzo 20077
 Stati partecipanti
 
 Ratifica
@@ -2300,7 +2473,7 @@ Cipro
 Comunità europea (CE/UE/CEE)*
 Congo (Kinshasa)
 Corea (Nord)
-Côte d'Ivoire
+Côte d’Ivoire
 Danimarcaa
 Dominica
 Ecuador
@@ -2348,7 +2521,9 @@ Emirati Arabi Uniti
 2 maggio
 11 luglio
 
-6
+7
+
+46
 
 Entrata in vigore
 
@@ -2434,6 +2609,9 @@ Entrata in vigore
 17 maggio
 17 maggio
 
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
 2005
 2006
 2007
@@ -2475,14 +2653,9 @@ Entrata in vigore
 2004
 2004
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
-
-41
-
 0.814.03
 
-Protezione dell'equilibrio ecologico
+Inquinanti organici persistenti
 
 Stati partecipanti
 
@@ -2580,8 +2753,6 @@ Mozambico
 20 ottobre
 30 aprile
 31 ottobre
-
-42
 
 Entrata in vigore
 
@@ -2722,10 +2893,11 @@ Entrata in vigore
 2005
 2004
 2006
+47
 
 0.814.03
 
-Inquinanti organici persistenti
+Protezione dell'equilibrio ecologico
 
 Stati partecipanti
 
@@ -2823,6 +2995,8 @@ Tuvalu
 13 dicembre
 17 giugno
 19 gennaio
+
+48
 
 Entrata in vigore
 
@@ -2963,11 +3137,10 @@ Entrata in vigore
 2004
 2004
 2004
-43
 
 0.814.03
 
-Protezione dell'equilibrio ecologico
+Inquinanti organici persistenti
 
 Stati partecipanti
 
@@ -3023,4 +3196,10 @@ internazionali, 3003 Berna.
 a La Conv. non vale per le Isole Färoer e la Groenlandia.
 b La Conv. non vale per Tokelau.
 
-44
+49
+
+0.814.03
+
+50
+
+Protezione dell'equilibrio ecologico
