@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "E 4 30"
 title: "Loi sur les juridictions pour enfants et adolescents"
 lang: "fr"
-version: "2007-02-20"
-source: "https://www.lexfind.ch/tolv/173710/fr"
+version: "2007-03-27"
+source: "https://www.lexfind.ch/tolv/173711/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31268"
 format: "pdf"
 ---
 
 Loi sur les juridictions pour enfants et
 adolescents
+(LJEA)
 
 E 4 30
 
@@ -85,8 +86,8 @@ celle-ci n'est pas payée, l'un des juges instruit et statue.
 Chapitre II Instruction préparatoire(6)
 Section 1 Opérations d'enquête (6)
 Art. 13 Organisation
-1 L'un des juges procède à l'information.
 
+1 L'un des juges procède à l'information.
 2 Au besoin, il charge un juge assesseur d'instruire la cause en tout ou en partie.
 3 En règle générale, le juge est assisté d'un greffier.
 Art. 14 Procédure
@@ -164,9 +165,9 @@ Art. 29(6) Qualité pour recourir
 Art. 30(6) Procédure
 1 Le délai de recours est de 10 jours à compter de celui où connaissance a été prise de la décision.
 2 Le recours, sommairement motivé, est déposé ou adressé au greffe de la Cour de justice.
+
 3 Le président de la Chambre de recours avise le juge ou le tribunal, qui transmet son dossier avec ses observations.
 4 Si elles en font la demande, les personnes visées à l'article 29 sont entendues.
-
 5 Le recours n'a d'effet suspensif que si le président de la Chambre de recours le décide.
 
 Chapitre III Débats et jugement
@@ -238,9 +239,9 @@ Titre III Dispositions générales
 Art. 46 Saisine directe
 1 Les juridictions compétentes pour les enfants et les adolescents peuvent être saisies par un enfant ou un adolescent ayant commis une infraction, par ses parents, son représentant
 légal ou la personne sous l'autorité de laquelle il est placé, avant même qu'une enquête de police soit ouverte.
+
 2 Si leurs déclarations et celles de l'auteur de l'infraction sont suffisantes, la juridiction compétente procède elle-même à l'enquête conformément aux dispositions de la présente loi.
 Art. 47 Transmission, disjonction
-
 1 Le procureur général, les juges d'instruction, la Chambre d'accusation et la police saisissent immédiatement les juridictions compétentes des infractions commises par des enfants ou
 des adolescents.
 2 Les causes dans lesquelles des enfants ou des adolescents sont impliqués avec des adultes sont disjointes.
@@ -338,5 +339,3 @@ Modifications :
 6. n. : 5A, 10A, 10B, section 3 du chap. II du titre II, 44A, 58/3;
 n.t. : 1/2 phr. 1, 6/2, 11, chap. II du titre II, section 1 du chap. II du titre II, 22A, 28, 29, 30, 38, 39, 40, 41, 42 (note), 44, 45, 48, 51, 53, 54, 55
 7. n.t. : rectification selon 7C/1, B 2 05 (1/1, 38/2, 42/1, 43/1)
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
