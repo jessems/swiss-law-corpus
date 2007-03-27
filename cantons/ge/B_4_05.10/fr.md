@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/169755/fr"
+version: "2007-03-28"
+source: "https://www.lexfind.ch/tolv/169756/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -56,33 +56,41 @@ d) la direction de l'organisation, des systèmes d'information et du dépouillem
 2° le dépouillement centralisé des élections;
 e) le service des traducteurs-jurés;
 f) le contrôle de gestion.
-Art. 3 Finances
+Art. 3 (8) Finances
 1 Le département des finances comprend :
 a) le secrétariat général, dont dépendent :
-1° le service juridique,
-2° la communication,
-3° la direction des ressources humaines et de la logistique,
-4° le service financier;
-b) l'organisation et le système d'information;
-c) l'administration des finances de l'Etat;
-d) le budget et la planification financière;
-e) l'administration fiscale cantonale;
-f) l'office du personnel de l'Etat;
-g) la centrale commune d'achats;
-h) l'office cantonal de la statistique. (1)
+la direction administrative et organisationnelle,
+l'unité des systèmes d'information;
+b) la direction générale des finances de l'Etat dont dépendent :
+la direction de la comptabilité générale de l'Etat de Genève,
+la direction de la trésorerie générale de l'Etat de Genève,
+la direction du budget de l'Etat de Genève,
+la centrale commune d'achats;
+c) la direction générale de l'administration fiscale cantonale dont dépendent :
+la direction des personnes morales, des titres et de l'immobilier,
+la direction des personnes physiques,
+la direction de la perception,
+la direction du contrôle,
+la direction des impôts spéciaux;
+d) la direction générale de l'office du personnel de l'Etat dont dépendent :
+la direction financière,
+le service des ressources humaines,
+le centre de formation,
+le service de santé du personnel de l'Etat de Genève;
+e) l'office cantonal de la statistique.
 2 Les organismes suivants sont rattachés administrativement au département, soit pour lui au secrétariat général :
 a) l'inspection cantonale des finances;
 b) la commission externe d'évaluation des politiques publiques;
-c) le service de surveillance des fondations et des institutions de prévoyance; (3)
-d) la direction de projet Ge-pilote.
+c) le service de surveillance des fondations et des institutions de prévoyance.
 3 Les organismes suivants sont placés sous la surveillance du département :
-a) soit pour lui du service de surveillance des fondations et des institutions de prévoyance : (3)
+a) soit pour lui le service de surveillance des fondations et des institutions de prévoyance :
 1° les Rentes genevoises – assurances pour la vieillesse;
-b) soit pour lui de l'office du personnel de l'Etat :
+b) soit pour lui l'office du personnel de l'Etat :
 1° les caisses publiques de prévoyance professionnelle.
 4 L'office du personnel gère administrativement :
 a) le personnel du service du Grand Conseil sur délégation du bureau du Grand Conseil;
-b) les magistrats et le personnel du pouvoir judiciaire sur délégation de la commission de gestion du pouvoir judiciaire.
+b) les magistrats et le personnel du pouvoir judiciaire sur délégation de la commission de gestion du pouvoir judiciaire;
+c) les magistrats et le personnel de la cour des comptes sur délégation de la cour des comptes.
 Art. 4 Instruction publique
 1 Le département de l'instruction publique comprend :
 a) le secrétariat général, dont dépendent :
@@ -102,6 +110,7 @@ d) l'enseignement secondaire :
 2° l'enseignement secondaire postobligatoire ou secondaire II, comprenant :
 – la direction générale,
 – le collège de Genève et le collège pour adultes,
+
 – l'école de culture générale,
 – les écoles professionnelles :
 – l'école de commerce,
@@ -109,7 +118,6 @@ d) l'enseignement secondaire :
 – le centre d'enseignement professionnel technique et artisanal,
 – l'école d'arts appliqués de l'école des arts décoratifs,
 – l'école d'horticulteurs et l'école pour fleuristes du centre de Lullier;
-
 3° l'institut de formation des maîtres et maîtresses de l'enseignement secondaire qui dépend des deux directions générales de l'enseignement secondaire;
 e) le centre de formation professionnelle santé-social;
 f) l'office pour l'orientation, la formation professionnelle et continue, comprenant :
@@ -208,13 +216,13 @@ l) la commission de surveillance des agents en fonds de commerce. (1)
 4 Le département assure le secrétariat des organismes suivants :
 a) l'autorité de surveillance du patronage;
 b) la commission de libération conditionnelle;
+
 c) la commission de contrôle de l'informatique de l'Etat.
 Art. 6 Constructions et technologies de l'information
 1 Le département des constructions et des technologies de l'information comprend :
 a) le secrétariat général, dont dépendent :
 1° la division des systèmes d'information,
 2° la division des ressources humaines comprenant :
-
 – le service de la logistique;
 b) la direction des ressources financières, dont dépendent :
 1° le service du budget,
@@ -224,23 +232,20 @@ b) la direction des ressources financières, dont dépendent :
 3° le service des opérations foncières;
 c) la direction de la police des constructions, dont dépendent :
 1° la division juridique comprenant :
-– le service juridique,
+- le service juridique,
 2° la division autorisations comprenant :
-– le service production,
-– le service inspection de la construction,
-3° la division logistique,
-4° le service de l'inspection des chantiers,
-5° le service sécurité-salubrité;
+- le service production,
+- le service inspection de la construction,
+3° le service de l'inspection des chantiers; (6)
 d) la direction des bâtiments, dont dépendent :
 1° la division des études et constructions comprenant :
-– le service des constructions universitaires et hospitalières,
-– le service des constructions scolaires et diverses,
+- le service des constructions universitaires et hospitalières,
 2° la division de la maintenance comprenant :
-– le service entretien et transformations,
-– le service chauffage et ventilation,
+- le service entretien et transformations,
+- le service chauffage et ventilation,
 3° la division de la gérance et de la conciergerie comprenant :
-– le service de la gérance,
-– le service de la conciergerie,
+- le service de la gérance,
+- le service de la conciergerie; (6)
 e) la direction du génie civil, dont dépendent :
 1° la division des routes comprenant :
 – le service des routes cantonales,
@@ -265,7 +270,12 @@ g) la direction du logement, dont dépendent :
 5° le service locataires,
 6° le service information et logistique; (2)
 h) le centre des technologies de l'information;
-i) la sécurité civile;
+i) la sécurité civile, dont dépendent :
+1° la police du feu,
+2° le service formation,
+3° le service de la protection civile,
+4° le service logistique,
+5° le service administration et finances; (6)
 j) le registre foncier;
 k) le domaine du sport.
 2 Sont rattachées administrativement au département :
@@ -289,12 +299,11 @@ c) l'agriculture, comprenant :
 1° le service de l'agriculture,
 2° l'office vétérinaire cantonal;
 d) l'aménagement du territoire, comprenant :
-1° le service du plan directeur cantonal,
-2° le service de l'espace public et des infrastructures,
-3° le service des plans directeurs localisés,
-4° le service des plans d'affectation,
-5° le service de l'information du territoire,
-6° le service des préavis;
+1° les services généraux,
+2° la gestion juridique,
+3° la planification directrice cantonale et régionale,
+4° la planification directrice localisée et mise en œuvre des grands projets,
+5° les plans d'affectation et requêtes; (9)
 la nature et le paysage, comprenant :
 1° la conservation de la nature,
 2° l'inspection des forêts,
@@ -311,6 +320,7 @@ g) la protection de l'environnement, comprenant :
 6° le service cantonal de gestion des déchets,
 7° le service cantonal de l'énergie,
 8° le service cantonal d'étude de l'impact sur l'environnement,
+
 9° le service administratif,
 10° le service juridique; (5)
 h) le domaine de l'eau, comprenant :
@@ -320,7 +330,6 @@ h) le domaine de l'eau, comprenant :
 4° le service de l'évacuation de l'eau,
 5° le service des constructions environnementales,
 6° le site de Châtillon.
-
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) les Services industriels de Genève (SIG);
 b) la Fondation des terrains industriels de Genève (FTI);
@@ -330,26 +339,22 @@ e) les corps de musique d'Elite et de Landwehr;
 f) la commission cantonale de tir.
 Art. 8 Solidarité et emploi
 1 Le département de la solidarité et de l'emploi comprend :
-a) le secrétariat général, dont dépendent :
-1 o le service communication,
-2° le secrétariat du fonds de compensation de l'assurance-maternité,
-3° le secrétariat du fonds de compensation des allocations familiales;
-b) la direction départementale des finances et des services généraux, dont dépendent :
-1 o le service finances et comptabilité,
-2 o le service des systèmes d'information et d'organisation,
-3 o le service du contrôle de gestion,
-4 o le service des ressources humaines;
-c) la direction des affaires juridiques;
-d) la direction générale de l'action sociale, qui comprend :
+a) le secrétariat général dont dépendent :
+1° la direction des affaires juridiques,
+2° le service financier,
+3° le service des ressources humaines,
+4° le service des systèmes d'information et d'organisation,
+5° le service du contrôle interne, comprenant
+– le secrétariat du fonds de compensation de l'assurance-maternité,
+– le secrétariat du fonds de compensation des allocations familiales;
+b) la direction générale de l'action sociale, qui comprend :
 1° l'office cantonal des personnes âgées,
 2° le service de l'assurance-maladie,
 3° le service cantonal d'avances et de recouvrement des pensions alimentaires,
-4° le service des tutelles d'adultes; (4)
-e) la direction du marché du travail, dont dépendent :
-1° l'office cantonal de l'emploi, comprenant notamment :
-– la caisse cantonale genevoise de chômage, (1)
-2° l'office cantonal de l'inspection et des relations du travail,
-3° l'office de la main-d'oeuvre étrangère.
+4° le service des tutelles d'adultes;
+c) l'office cantonal de l'emploi, comprenant notamment :
+1° la caisse cantonale genevoise de chômage;
+l'office cantonal de l'inspection et des relations du travail. (7)
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) soit pour lui de la direction générale de l'action sociale :
 1° l'office cantonal des assurances sociales, comprenant :
@@ -418,7 +423,7 @@ Intitulé
 
 B 4 05.10
 
-R sur l'organisation de l'administration cantonale
+R sur l’organisation de l’administration cantonale
 
 Date d'adoption
 
@@ -433,12 +438,22 @@ Entrée en vigueur
 07.06.2006
 14.06.2006
 22.08.2006
+13.12.2006
 
 29.12.2005
 15.06.2006
 15.06.2006
 22.06.2006
 01.09.2006
+21.12.200601.01.2007
+
+10.01.2007
+14.03.2007
+28.03.2007
+
+18.01.2007
+22.03.2007
+01.04.2007
 
 Modifications :
 1. n. : 5/3 lettre l; n.t. : 3/1, 7, 8/1 e 1°, 9
@@ -446,3 +461,10 @@ Modifications :
 3. n.t. : 3/2c, 3/3a, 9/1b 2°
 4. n.t. : 4/1b, 4/1f, 4/1i, 8/1d
 5. n.t. : 7/b, 7/g
+6. n.t. : 6/1d;
+n.t. : 6/1c, 6/1i
+7. n.t. : 8/1
+8. n.t. : 3
+9. n.t. : 7/1d
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
