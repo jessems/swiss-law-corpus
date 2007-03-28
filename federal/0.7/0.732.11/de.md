@@ -4,8 +4,8 @@ sr: "0.732.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/12"
 title: "Gemeinsames Übereinkommen vom 5. September 1997 über die Sicherheit der Behandlung abgebrannter Brennelemente und über die Sicherheit der Behandlung radioaktiver Abfälle"
 lang: "de"
-version: "2001-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20010618/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-12-20010618-de-pdf-a.pdf"
+version: "2007-03-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20070329/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-12-20070329-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 14. Dezember 19992
 Schweizerische Ratifikationsurkunde hinterlegt am 5. April 2000
 In Kraft getreten für die Schweiz am 18. Juni 2001
 
-(Stand am 11. Januar 2005)
+(Stand am 3. Juli 2007)
 
 Präambel
 Die Vertragsparteien,
@@ -610,8 +610,7 @@ der von der staatlichen Stelle festgelegten Kriterien bewertet werden;
 
 iii) dass vor Inbetriebnahme einer Anlage zur Behandlung radioaktiver Abfälle
 auf den neuesten Stand gebrachte detaillierte Fassungen der Sicherheitsbewertung und der Bewertung der Auswirkungen auf die Umwelt erstellt
-werden, sofern dies zur Vervollständigung der unter Ziffer i genannten
-Bewertungen für notwendig erachtet wird.
+werden, sofern dies zur Vervollständigung der unter Ziffer i genannten Bewertungen für notwendig erachtet wird.
 Art. 16
 
 Betrieb von Anlagen
@@ -648,8 +647,7 @@ Grundlage des Handelns dienen;
 viii) dass für eine Anlage zur Behandlung radioaktiver Abfälle, ausgenommen
 Endlager, Stilllegungspläne ausgearbeitet und bei Bedarf unter Verwendung
 von Informationen, die während der Betriebsdauer dieser Anlage gesammelt
-wurden, auf den neuesten Stand gebracht und von der staatlichen Stelle
-überprüft werden;
+wurden, auf den neuesten Stand gebracht und von der staatlichen Stelle überprüft werden;
 ix) dass Pläne für den Verschluss eines Endlagers ausgearbeitet und bei Bedarf
 unter Verwendung von Informationen, die während der Betriebsdauer dieser
 Anlage gesammelt wurden, auf den neuesten Stand gebracht und von der
@@ -1260,8 +1258,7 @@ ii)
 
 von dem Inkrafttreten dieses Übereinkommens nach Artikel 40;
 
-iii) von den nach Artikel 42 erfolgten Notifikationen der Kündigung dieses
-Übereinkommens und dem Zeitpunkt der Kündigung;
+iii) von den nach Artikel 42 erfolgten Notifikationen der Kündigung dieses Übereinkommens und dem Zeitpunkt der Kündigung;
 iv) von den von Vertragsparteien vorgelegten Änderungsvorschlägen zu diesem
 Übereinkommen und den auf der entsprechenden diplomatischen Konferenz
 oder der Tagung der Vertragsparteien angenommenen Änderungen sowie
@@ -1291,204 +1288,264 @@ Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle
 
 0.732.11
 
-Geltungsbereich des Übereinkommens am 30. April 2004
+Geltungsbereich am 3. Juli 200711
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
 Argentinien
 Australien
 Belarus
 Belgien
+Brasilien
 Bulgarien
-Dänemark*
+China* a
+Dänemarkb
 Deutschland
+Estland
+Europäische Atomgemeinschaft
+(EURATOM)*
 Finnland
 Frankreich
 Griechenland
 Irland
+Island
+Italien
 Japan*
 Kanada
+Kirgisistan
 Korea (Süd-)
 Kroatien
 Lettland
 Litauen
 Luxemburg
 Marokko
-Niederlandea
+Niederlandec
+Nigeria
 Norwegen
 Österreich
 Polen
 Rumänien
+Russland
 Schweden
 Schweiz
 Slowakei
 Slowenien
 Spanien
-Tschechische Republik
-Ukraine
-Ungarn
-Vereinigte Staaten
-Vereinigtes Königreich
+Südafrika
 
-14. November
+14. November 2000
 5. Oktober
-26. November
-5. November
+2003
+26. November 2002
+5. November 2002
+17. Februar
+2006
 21. Juni
-3. September
+2000
+13. September 2006 B
+3. September 1999
 13. Oktober
-10. Februar
-27. April
-18. Juli
-20. März
-26. August
-7. Mai
-16. November
-10. Mai
-27. März
-16. März
-21. August
-23. Juli
-26. April
-12. Januar
-13. Juni
-5. Mai
-6. September
-29. Juli
-5. April
-6. Oktober
-25. Februar
-11. Mai
-25. März
-24. Juli
-2. Juni
-15. April
-12. März
-
-*
-
-a
-
-In-Kraft-Treten
-
-2000
-2003
-2002
-2002
-2000
-1999
 1998
-2000
-2000
-2000
-2001
-2003 B
-1998
-2002
-1999
-2000
-2004
-2001
-1999
-2000
-1998
-2001
-2000
-1999
-1999
-2000
-1998
-1999
-1999
-1999
-2000
-1998
-2003
-2001
+3. Februar
+2006
 
 18. Juni
-3. November
+2001
+3. November 2003
 24. Februar
-4. Dezember
+2003
+4. Dezember 2002
+18. Mai
+2006
 18. Juni
+2001
+12. Dezember 2006
 18. Juni
+2001
 18. Juni
-18. Juni
-18. Juni
-18. Juni
-18. Juni
-24. November
-18. Juni
-15. Dezember
-18. Juni
-18. Juni
-14. Juni
-19. November
-18. Juni
-18. Juni
-18. Juni
-11. September
-18. Juni
-18. Juni
-18. Juni
-18. Juni
-18. Juni
-18. Juni
-18. Juni
-18. Juni
-18. Juni
-18. Juni
-14. Juli
-18. Juni
+2001
+4. Mai
+2006
 
+4. Oktober
+2005 B
+10. Februar
+2000
+27. April
+2000
+18. Juli
+2000
+20. März
 2001
-2003
-2003
-2002
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2003
-2001
-2002
-2001
-2001
+27. Januar
+2006 B
+8. Februar
+2006
+26. August
+2003 B
+7. Mai
+1998
+18. Dezember 2006 B
+16. November 2002
+10. Mai
+1999
+27. März
+2000
+16. März
 2004
+21. August
 2001
+23. Juli
+1999
+26. April
+2000
+4. April
+2007 B
+12. Januar
+1998
+13. Juni
 2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2003
-2001
+5. Mai
+2000
+6. September 1999
+19. Januar
+2006
+29. Juli
+1999
+5. April
+2000
+6. Oktober
+1998
+25. Februar
+1999
+11. Mai
+1999
+15. November 2006 B
 
-Vorbehalte und Erklärungen siehe hiernach.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Der englische
-Text kann auf der Internet-Seite der Internationalen Atomenergie Agentur (IAEA):
-www.iaea.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge,
-3003 Bern, bezogen werden.
-Für das Königreich in Europa.
+2. Januar
+2006
+18. Juni
+2001
+18. Juni
+2001
+18. Juni
+2001
+18. Juni
+2001
+27. April
+2006
+9. Mai
+2006
+24. November 2003
+18. Juni
+2001
+18. März
+2007
+15. Dezember 2002
+18. Juni
+2001
+18. Juni
+2001
+14. Juni
+2004
+19. November 2001
+18. Juni
+2001
+18. Juni
+2001
+3. Juli
+2007
+18. Juni
+2001
+11. September 2001
+18. Juni
+2001
+18. Juni
+2001
+19. April
+2006
+18. Juni
+2001
+18. Juni
+2001
+18. Juni
+2001
+18. Juni
+2001
+18. Juni
+2001
+13. Februar
+2007
+
+11
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 25
 
 0.732.11
 
+Energie
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Tschechische Republik
+Ukraine
+Ungarn
+Uruguay
+Vereinigte Staaten
+Vereinigtes Königreich
+
+25. März
+1999
+24. Juli
+2000
+2. Juni
+1998
+28. Dezember 2005 B
+15. April
+2003
+12. März
+2001
+
+18. Juni
+18. Juni
+18. Juni
+28. März
+14. Juli
+18. Juni
+
+*
+
+a
+b
+c
+
 26
 
-Energie
+2001
+2001
+2001
+2006
+2003
+2001
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Der englische
+Text kann auf der Internet-Seite der Internationalen Atomenergie Agentur (IAEA):
+www.iaea.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge,
+3003 Bern, bezogen werden.
+Das Übereinkommen gilt nicht für die Besondere Verwaltungsregion (SAR) Macau der
+Volksrepublik China
+Das Übereinkommen gilt nicht für die Färöer und Grönland.
+Für das Königreich in Europa.
