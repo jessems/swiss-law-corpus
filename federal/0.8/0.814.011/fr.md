@@ -4,8 +4,8 @@ sr: "0.814.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/802"
 title: "Protocole de Kyoto du 11 décembre 1997 à la Convention-cadre des Nations Unies sur les changements climatiques (avec annexes)"
 lang: "fr"
-version: "2006-05-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20060516/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20060516-fr-pdf-a.pdf"
+version: "2007-03-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20070329/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20070329-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 2 juin 20031
 Instrument de ratification déposé par la Suisse le 9 juillet 2003
 Entré en vigueur pour la Suisse le 16 février 2005
 
-(Etat le 2 août 2006)
+(Etat le 2 septembre 2007)
 
 Les Parties au présent Protocole,
 Etant Parties à la Convention-cadre des Nations Unies sur les changements climatiques (ci-après dénommée la «Convention»),
@@ -1133,7 +1133,7 @@ Ukraine*
 
 Pays en transition vers une économie de marché.
 
-Champ d'application le 16 mai 20064
+Champ d’application le 2 septembre 20074
 Etats parties
 
 Ratification
@@ -1145,7 +1145,7 @@ Algérie
 Allemagne
 Antigua-et-Barbuda
 Arabie Saoudite
-Argentine
+Argentine**
 Arménie
 Autriche
 Azerbaïdjan
@@ -1159,12 +1159,12 @@ Belize
 Bénin
 Bhoutan
 Bolivie
+Bosnien und Herzegowina
 Botswana
 Brésil
 Bulgarie
 Burkina Faso
 Burundi
-Cambodge
 
 31 juillet
 1er avril
@@ -1186,12 +1186,12 @@ Cambodge
 25 février
 26 août
 30 novembre
+16. April
 8 août
 23 août
 15 août
 31 mars
 18 octobre
-22 août
 
 4
 
@@ -1217,12 +1217,12 @@ Entrée en vigueur
 2002 A
 2002 A
 1999
+2007 B
 2003 A
 2002
 2002
 2005 A
 2001 A
-2002 A
 
 16 février
 30 juin
@@ -1244,11 +1244,11 @@ Entrée en vigueur
 16 février
 16 février
 16 février
+15. Juli
 16 février
 16 février
 16 février
 29 juin
-16 février
 16 février
 
 2005
@@ -1271,7 +1271,7 @@ Entrée en vigueur
 2005
 2005
 2005
-2005
+2007
 2005
 2005
 2005
@@ -1279,7 +1279,7 @@ Entrée en vigueur
 2005
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 25
 
@@ -1292,6 +1292,7 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Cambodge
 Cameroun
 Canada
 Cap-Vert
@@ -1302,10 +1303,12 @@ Chypre
 Colombie
 Communauté européenne
 (CE/UE/CEE)*
+Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
 Costa Rica
+Croatie
 Cuba
 Danemarkb
 Djibouti
@@ -1321,6 +1324,7 @@ Ethiopie
 Fidji
 Finlande
 France*
+Gabon
 Gambie
 Géorgie
 Ghana
@@ -1333,11 +1337,8 @@ Guinée-Bissau
 Guyana
 Haïti
 Honduras
-Hongrie
-Iles Cook
-Iles Marshall
-Iles Salomon
 
+22 août
 28 août
 17 décembre
 10 février
@@ -1347,6 +1348,7 @@ Iles Salomon
 16 juillet
 30 novembre
 
+2002 A
 2002 A
 2002
 2006 A
@@ -1358,6 +1360,7 @@ Iles Salomon
 
 16 février
 16 février
+16 février
 11 mai
 16 février
 16 février
@@ -1365,6 +1368,7 @@ Iles Salomon
 16 février
 16 février
 
+2005
 2005
 2005
 2006
@@ -1375,10 +1379,12 @@ Iles Salomon
 2005
 
 31 mai
+12 février
 23 mars
 27 avril
 8 novembre
 9 août
+30 mai
 30 avril
 31 mai
 12 mars
@@ -1394,6 +1400,7 @@ Iles Salomon
 17 septembre
 31 mai
 31 mai
+12 décembre
 1er juin
 16 juin
 30 mai
@@ -1406,16 +1413,14 @@ Iles Salomon
 5 août
 6 juillet
 19 juillet
-21 août
-27 août
-11 août
-13 mars
 
 2002
+2007
 2005 A
 2005 A
 2002
 2002
+2007
 2002
 2002
 2002 A
@@ -1431,6 +1436,7 @@ Iles Salomon
 1998
 2002
 2002
+2006 A
 2001 A
 1999 A
 2003 A
@@ -1443,16 +1449,14 @@ Iles Salomon
 2003 A
 2005 A
 2000
-2002 A
-2001
-2003
-2003
 
 16 février
+13 mai
 21 juin
 26 juillet
 16 février
 16 février
+28 août
 16 février
 16 février
 16 février
@@ -1468,6 +1472,7 @@ Iles Salomon
 16 février
 16 février
 16 février
+12 mars
 16 février
 16 février
 16 février
@@ -1480,12 +1485,14 @@ Iles Salomon
 16 février
 4 octobre
 16 février
-16 février
-16 février
-16 février
-16 février
 
 2005
+2007
+2005
+2005
+2005
+2005
+2007
 2005
 2005
 2005
@@ -1501,10 +1508,7 @@ Iles Salomon
 2005
 2005
 2005
-2005
-2005
-2005
-2005
+2007
 2005
 2005
 2005
@@ -1514,10 +1518,6 @@ Iles Salomon
 2005
 2005
 2006
-2005
-2005
-2005
-2005
 2005
 2005
 2005
@@ -1535,6 +1535,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Hongrie
+Iles Cook
+Iles Marshall
+Iles Salomon
 Inde
 Indonésie
 Iran
@@ -1552,7 +1556,9 @@ Koweït
 Laos
 Lesotho
 Lettonie
+Liban
 Libéria
+Libye
 Liechtenstein
 Lituanie
 Luxembourg
@@ -1571,16 +1577,14 @@ Micronésie
 Moldova
 Monaco
 Mongolie
+Monténégro
 Mozambique
 Myanmar
-Namibie
-Nauru*
-Népal
-Nicaragua
-Niger
-Nigéria
-Nioué
 
+21 août
+27 août
+11 août
+13 mars
 26 août
 3 décembre
 22 août
@@ -1598,7 +1602,9 @@ Nioué
 6 février
 6 septembre
 5 juillet
+13 novembre
 5 novembre
+24 août
 3 décembre
 3 janvier
 31 mai
@@ -1617,18 +1623,16 @@ Nioué
 22 avril
 27 février
 15 décembre
+4 juin
 18 janvier
 13 août
-4 septembre
-16 août
-16 septembre
-18 novembre
-30 septembre
-10 décembre
-6 mai
 
 Entrée en vigueur
 
+2002 A
+2001
+2003
+2003
 2002 A
 2004
 2005 A
@@ -1646,7 +1650,9 @@ Entrée en vigueur
 2003 A
 2000 A
 2002
+2006 A
 2002 A
+2006 A
 2004
 2003
 2002
@@ -1665,16 +1671,14 @@ Entrée en vigueur
 2003 A
 2006
 1999 A
+2007 A
 2005 A
 2003 A
-2003 A
-2001 A
-2005 A
-1999
-2004
-2004 A
-1999
 
+16 février
+16 février
+16 février
+16 février
 16 février
 3 mars
 20 novembre
@@ -1692,7 +1696,9 @@ Entrée en vigueur
 16 février
 16 février
 16 février
+11 février
 16 février
+22 novembre
 3 mars
 16 février
 16 février
@@ -1711,14 +1717,8 @@ Entrée en vigueur
 16 février
 28 mai
 16 février
+2 septembre
 18 avril
-16 février
-16 février
-16 février
-15 décembre
-16 février
-16 février
-10 mars
 16 février
 
 2005
@@ -1739,6 +1739,12 @@ Entrée en vigueur
 2005
 2005
 2005
+2005
+2005
+2005
+2007
+2005
+2006
 2005
 2005
 2005
@@ -1757,13 +1763,7 @@ Entrée en vigueur
 2005
 2006
 2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
+2007
 2005
 2005
 27
@@ -1777,6 +1777,13 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Namibie
+Nauru*
+Népal
+Nicaragua
+Niger
+Nigéria
+Nioué
 Norvège
 Nouvelle-Zélandec
 Oman
@@ -1797,8 +1804,13 @@ République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni
+Bermudes
+Gibraltar
 Guernesey
+Iles Cayman
 Ile de Man
+Iles Falkland
+Jersey
 Russie*
 Rwanda
 Sainte-Lucie
@@ -1806,23 +1818,18 @@ Saint-Vincent-et-les Grenadines
 Samoa
 Sénégal
 Seychelles
+Sierra Leone
 Singapour
 Slovaquie
 Slovénie
-Soudan
-Sri Lanka
-Suède
-Suisse
-Swaziland
-Syrie
-Tanzanie
-Thaïlande
-Togo
-Trinité-et-Tobago
-Tunisie
-Turkménistan
-Tuvalu
 
+4 septembre
+16 août
+16 septembre
+18 novembre
+30 septembre
+10 décembre
+6 mai
 30 mai
 19 décembre
 19 janvier
@@ -1843,8 +1850,13 @@ Tuvalu
 15 novembre
 19 mars
 11 novembre
+7 mars
+2 janvier
 4 avril
+7 mars
 4 avril
+7 mars
+7 mars
 18 novembre
 22 juillet
 20 août
@@ -1852,27 +1864,22 @@ Tuvalu
 27 novembre
 20 juillet
 22 juillet
+10 novembre
 12 avril
 31 mai
 2 août
-2 novembre
-3 septembre
-31 mai
-9 juillet
-13 janvier
-27 janvier
-26 août
-28 août
-2 juillet
-28 janvier
-22 janvier
-11 janvier
-16 novembre
 
 28
 
 Entrée en vigueur
 
+2003 A
+2001 A
+2005 A
+1999
+2004
+2004 A
+1999
 2002
 2002
 2005 A
@@ -1893,8 +1900,13 @@ Entrée en vigueur
 2001
 2001
 1111
+2007
+2007
 2006
+2007
 2006
+2007
+2007
 2004
 2004 A
 2003
@@ -1903,22 +1915,17 @@ Entrée en vigueur
 2001 A
 2002
 2006 A
-2002
-2002
-2004 A
-2002 A
-2002
-2003
 2006 A
-2006 A
-2002 A
 2002
-2004 A
-1999
-2003 A
-1999
-1998
+2002
 
+16 février
+16 février
+15 décembre
+16 février
+16 février
+10 mars
+16 février
 16 février
 16 février
 19 avril
@@ -1939,8 +1946,13 @@ Entrée en vigueur
 16 février
 16 février
 11 novembre
+7 mars
+2 janvier
 4 avril
+7 mars
 4 avril
+7 mars
+7 mars
 16 février
 16 février
 16 février
@@ -1948,23 +1960,18 @@ Entrée en vigueur
 16 février
 16 février
 16 février
+8 février
 11 juillet
 16 février
 16 février
-16 février
-16 février
-16 février
-16 février
-13 avril
-27 avril
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
 
+2005
+2005
+2005
+2005
+2005
+2005
+2005
 2005
 2005
 2005
@@ -1985,8 +1992,13 @@ Entrée en vigueur
 2005
 2005
 1111
+2007
+2007
 2006
+2007
 2006
+2007
+2007
 2005
 2005
 2005
@@ -1994,20 +2006,8 @@ Entrée en vigueur
 2005
 2005
 2005
+2007
 2006
-2005
-2005
-2005
-2005
-2005
-2005
-2006
-2006
-2005
-2005
-2005
-2005
-2005
 2005
 2005
 
@@ -2020,60 +2020,135 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Soudan
+Sri Lanka
+Suède
+Suisse
+Zambie
+Swaziland
+Syrie
+Tanzanie
+Thaïlande
+Togo
+Trinité-et-Tobago
+Tunisie
+Turkménistan
+Tuvalu
 Ukraine
 Uruguay
 Vanuatu
 Venezuela
 Vietnam
 Yémen
+Suriname
 
+2 novembre
+3 septembre
+31 mai
+9 juillet
+7 juillet
+13 janvier
+27 janvier
+26 août
+28 août
+2 juillet
+28 janvier
+22 janvier
+11 janvier
+16 novembre
 12 avril
 5 février
 17 juillet
 18 février
 25 septembre
 15 septembre
-
-*
-
-a
-b
-c
-d
+25 septembre
 
 Entrée en vigueur
 
+2004 A
+2002 A
+2002
+2003
+2006
+2006 A
+2006 A
+2002 A
+2002
+2004 A
+1999
+2003 A
+1999
+1998
 2004
 2001
 2001 A
 2005 A
 2002
 2004 A
+2006 A
 
+16 février
+16 février
+16 février
+16 février
+5 octobre
+13 avril
+27 avril
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
 16 février
 16 février
 16 février
 19 mai
 16 février
 16 février
+24 décembre
 
 2005
 2005
 2005
 2005
+2006
+2006
+2006
 2005
 2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2006
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
-pourront être consultés à l’adresse du site Internet des Nations Unies:
+* Réserves et déclarations.
+** Objections
+
+a
+b
+c
+d
+
+Les réserves et déclarations et les objections ne sont pas publiées au RO. Les textes en
+français et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-Le Protocole ne s'applique pas à Macao, Région administrative spéciale (RAS) de la
+Le Protocole ne s’applique pas à Macao, Région administrative spéciale (RAS) de la
 République populaire de Chine.
-Le Protocole ne s'applique pas aux Iles Féroé.
-Le Protocole ne s'applique pas aux Tokélaou.
-Le Protocole s'applique au Royaume en Europe.
+Le Protocole ne s’applique pas aux Iles Féroé.
+Le Protocole ne s’applique pas aux Tokélaou.
+Le Protocole s’applique au Royaume en Europe.
 
 29
 

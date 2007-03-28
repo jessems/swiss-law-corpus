@@ -4,8 +4,8 @@ sr: "0.814.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/802"
 title: "Protocollo di Kyoto dell' 11 dicembre 1997 della Convenzione quadro delle Nazioni Unite sui cambiamenti climatici (con all.)"
 lang: "it"
-version: "2006-05-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20060516/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20060516-it-pdf-a.pdf"
+version: "2007-03-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20070329/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20070329-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 2 giugno 20032
 Ratificato con strumenti depositati dalla Svizzera il 9 luglio 2003
 Entrato in vigore per la Svizzera il 16 febbraio 2005
 
-(Stato 2 agosto 2006)
+(Stato 2 settembre 2007)
 
 Le Parti del presente Protocollo,
 in qualità di Parti della Convenzione quadro delle Nazioni Unite sui cambiamenti
@@ -1213,7 +1213,7 @@ Paesi in transizione verso un’economia di mercato.
 
 Cambiamenti climatici - Prot. di Kyoto
 
-Campo d'applicazione il 16 maggio 20065
+Campo d'applicazione il 2 settembre 20075
 Stati partecipanti
 
 Ratifica
@@ -1223,7 +1223,7 @@ Albania
 Algeria
 Antigua e Barbuda
 Arabia Saudita
-Argentina
+Argentina**
 Armenia
 Austria
 Azerbaigian
@@ -1237,6 +1237,7 @@ Belize
 Benin
 Bhutan
 Bolivia
+Bosnia e Erzegovina
 Botswana
 Brasile
 Bulgaria
@@ -1246,16 +1247,18 @@ Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
 Cile
 Cinaa
 Hong Kong
 Cipro
 Colombia
 Comunità europea (CE/UE/CEE)*
+Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
-Costa Rica
+Croazia
 
 1° aprile
 16 febbraio
@@ -1275,6 +1278,7 @@ Costa Rica
 25 febbraio
 26 agosto
 30 novembre
+16 aprile
 8 agosto
 23 agosto
 15 agosto
@@ -1284,16 +1288,18 @@ Costa Rica
 28 agosto
 17 dicembre
 10 febbraio
+15 novembre
 26 agosto
 30 agosto
 8 aprile
 16 luglio
 30 novembre
 31 maggio
+12 febbraio
 23 marzo
 27 aprile
 8 novembre
-9 agosto
+30 maggio
 
 5
 
@@ -1317,6 +1323,7 @@ Entrata in vigore
 2002 A
 2002 A
 1999
+2007 A
 2003 A
 2002
 2002
@@ -1326,16 +1333,18 @@ Entrata in vigore
 2002 A
 2002
 2006 A
+2001
 2002
 2002
 2003
 1999 A
 2001 A
 2002
+2007
 2005 A
 2005 A
 2002
-2002
+2007
 
 30 giugno
 17 maggio
@@ -1355,6 +1364,7 @@ Entrata in vigore
 16 febbraio
 16 febbraio
 16 febbraio
+15 luglio
 16 febbraio
 16 febbraio
 16 febbraio
@@ -1370,10 +1380,12 @@ Entrata in vigore
 16 febbraio
 16 febbraio
 16 febbraio
+16 febbraio
+13 maggio
 21 giugno
 26 luglio
 16 febbraio
-16 febbraio
+28 agosto
 
 2005
 2005
@@ -1393,6 +1405,7 @@ Entrata in vigore
 2005
 2005
 2005
+2007
 2005
 2005
 2005
@@ -1409,12 +1422,14 @@ Entrata in vigore
 2005
 2005
 2005
+2007
 2005
 2005
 2005
+2007
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 25
 
@@ -1427,9 +1442,11 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Costa Rica
 Cuba
 Danimarcab
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
@@ -1441,6 +1458,7 @@ Figi
 Filippine
 Finlandia
 Francia*
+Gabon
 Gambia
 Georgia
 Germania
@@ -1470,9 +1488,11 @@ Italia
 Kenya
 Kirghizistan
 
+9 agosto
 30 aprile
 31 maggio
 25 gennaio
+12 febbraio
 13 gennaio
 12 gennaio
 30 novembre
@@ -1484,6 +1504,7 @@ Kirghizistan
 20 novembre
 31 maggio
 31 maggio
+12 dicembre
 1° giugno
 16 giugno
 31 maggio
@@ -1519,7 +1540,9 @@ Entrata in vigore
 
 2002
 2002
+2002
 2005 A
+2002 A
 2000
 2005
 1998
@@ -1531,6 +1554,7 @@ Entrata in vigore
 2003
 2002
 2002
+2006 A
 2001 A
 1999 A
 2002
@@ -1562,7 +1586,9 @@ Entrata in vigore
 
 16 febbraio
 16 febbraio
+16 febbraio
 25 aprile
+16 febbraio
 16 febbraio
 12 aprile
 16 febbraio
@@ -1574,6 +1600,7 @@ Entrata in vigore
 16 febbraio
 16 febbraio
 16 febbraio
+12 marzo
 16 febbraio
 16 febbraio
 16 febbraio
@@ -1619,6 +1646,9 @@ Entrata in vigore
 2005
 2005
 2005
+2007
+2005
+2005
 2005
 2005
 2005
@@ -1660,7 +1690,9 @@ Kuwait
 Laos
 Lesotho
 Lettonia
+Libano
 Liberia
+Libia
 Liechtenstein
 Lituania
 Lussemburgo
@@ -1679,6 +1711,7 @@ Micronesia
 Moldova
 Monaco
 Mongolia
+Montenegro
 Mozambico
 Myanmar
 Namibia
@@ -1703,7 +1736,9 @@ Paraguay
 6 febbraio
 6 settembre
 5 luglio
+13 novembre
 5 novembre
+24 agosto
 3 dicembre
 3 gennaio
 31 maggio
@@ -1722,6 +1757,7 @@ Paraguay
 22 aprile
 27 febbraio
 15 dicembre
+4 giugno
 18 gennaio
 13 agosto
 4 settembre
@@ -1748,7 +1784,9 @@ Entrata in vigore
 2003 A
 2000 A
 2002
+2006 A
 2002 A
+2006 A
 2004
 2003
 2002
@@ -1767,6 +1805,7 @@ Entrata in vigore
 2003 A
 2006
 1999 A
+2007 A
 2005 A
 2003 A
 2003 A
@@ -1791,7 +1830,9 @@ Entrata in vigore
 16 febbraio
 16 febbraio
 16 febbraio
+11 febbraio
 16 febbraio
+22 novembre
 3 marzo
 16 febbraio
 16 febbraio
@@ -1810,6 +1851,7 @@ Entrata in vigore
 16 febbraio
 28 maggio
 16 febbraio
+2 settembre
 18 aprile
 16 febbraio
 16 febbraio
@@ -1834,22 +1876,7 @@ Entrata in vigore
 2005
 2005
 2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
+2007
 2005
 2006
 2005
@@ -1868,10 +1895,27 @@ Entrata in vigore
 2005
 2005
 2005
+2006
+2005
+2007
 2005
 2005
 2005
-
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
 27
 
 0.814.011
@@ -1888,10 +1932,13 @@ Polonia
 Portogallo
 Qatar
 Regno Unito
+Bermuda
+Gibilterra
 Guernesey
 Isola di Man
-Repubblica Ceca
-Repubblica Dominicana
+Isole Caimane
+Isole Falkland
+Jersey
 Romania
 Ruanda
 Russia*
@@ -1901,6 +1948,7 @@ Salomone, Isole
 Samoa
 Seicelle
 Senegal
+Sierra Leone
 Singapore
 Siria
 Slovacchia
@@ -1909,6 +1957,7 @@ Spagna
 Sri Lanka
 Sudafrica
 Sudan
+Suriname
 Svezia
 Svizzera
 Swaziland
@@ -1923,18 +1972,19 @@ Ucraina
 Uganda
 Ungheria
 Uruguay
-Uzbekistan
-Vanuatu
 
 12 settembre
 13 dicembre
 31 maggio
 11 gennaio
 11 novembre
+7 marzo
+2 gennaio
 4 aprile
 4 aprile
-15 novembre
-12 febbraio
+7 marzo
+7 marzo
+7 marzo
 19 marzo
 22 luglio
 18 novembre
@@ -1944,6 +1994,7 @@ Vanuatu
 27 novembre
 22 luglio
 20 luglio
+10 novembre
 12 aprile
 27 gennaio
 31 maggio
@@ -1952,6 +2003,7 @@ Vanuatu
 3 settembre
 31 luglio
 2 novembre
+25 settembre
 31 maggio
 9 luglio
 13 gennaio
@@ -1966,8 +2018,6 @@ Vanuatu
 25 marzo
 21 agosto
 5 febbraio
-12 ottobre
-17 luglio
 
 28
 
@@ -1978,10 +2028,13 @@ Entrata in vigore
 2002
 2005 A
 1111
+2007
+2007
 2006
 2006
-2001
-2002 A
+2007
+2007
+2007
 2001
 2004 A
 2004
@@ -1993,12 +2046,14 @@ Entrata in vigore
 2001 A
 2006 A
 2006 A
+2006 A
 2002
 2002
 2002
 2002 A
 2002 A
 2004 A
+2006 A
 2002
 2003
 2006 A
@@ -2013,18 +2068,19 @@ Entrata in vigore
 2002 A
 2002 A
 2001
-1999
-2001 A
 
 16 febbraio
 16 febbraio
 16 febbraio
 11 aprile
 11 novembre
+7 marzo
+2 gennaio
 4 aprile
 4 aprile
-16 febbraio
-16 febbraio
+7 marzo
+7 marzo
+7 marzo
 16 febbraio
 16 febbraio
 16 febbraio
@@ -2034,6 +2090,7 @@ Entrata in vigore
 16 febbraio
 16 febbraio
 16 febbraio
+8 febbraio
 11 luglio
 27 aprile
 16 febbraio
@@ -2042,11 +2099,10 @@ Entrata in vigore
 16 febbraio
 16 febbraio
 16 febbraio
+24 dicembre
 16 febbraio
 16 febbraio
 13 aprile
-16 febbraio
-16 febbraio
 16 febbraio
 16 febbraio
 16 febbraio
@@ -2064,6 +2120,23 @@ Entrata in vigore
 2005
 2005
 1111
+2007
+2007
+2006
+2006
+2007
+2007
+2007
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2007
 2006
 2006
 2005
@@ -2072,24 +2145,10 @@ Entrata in vigore
 2005
 2005
 2005
-2005
-2005
-2005
-2005
-2005
-2006
 2006
 2005
 2005
-2005
-2005
-2005
-2005
-2005
-2005
 2006
-2005
-2005
 2005
 2005
 2005
@@ -2111,34 +2170,51 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Uzbekistan
+Vanuatu
 Venezuela
 Vietnam
 Yemen
+Zambia
 
+12 ottobre
+17 luglio
 18 febbraio
 25 settembre
 15 settembre
+7 luglio
 
 Entrata in vigore
 
+1999
+2001 A
 2005 A
 2002
 2004 A
+2006
 
+16 febbraio
+16 febbraio
 19 maggio
 16 febbraio
 16 febbraio
+5 ottobre
 
 2005
 2005
 2005
+2005
+2005
+2006
 
 * Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi possono
-essere consultati sul sito internet delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuti
-presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a Il Prot. non s’applica a Macao, Regione amministrativa speciale (RAS) della
-Repubblica popolare di Cina.
+** Obiezioni.
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi francesi e inglesi
+possono essere consultati sul sito Internet delle Nazioni Unite: http://untreaty.un.org/ oppure
+ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
+internazionali, 3003 Berna.
+a Il Prot. non si applica a Macao, Regione amministrativa speciale (RAS) della Repubblica
+popolare di Cina.
 b Il Prot. non s’applica alle Isole Färöer.
 c Il Prot. non s’applica a Tokelau.
 d Il Prot. s’applica al Regno in Europa.
