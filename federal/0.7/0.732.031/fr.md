@@ -4,8 +4,8 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Convention du 26 octobre 1979 sur la protection physique des matières nucléaires et des installations nucléaires (avec annexes)"
 lang: "fr"
-version: "2004-08-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20040826/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20040826-fr-pdf-a.pdf"
+version: "2007-03-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20070329/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20070329-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,12 @@ Texte original
 
 Convention
 sur la protection physique des matières nucléaires
-Conclue à Vienne le 3 mars 1980
+Conclue à Vienne le 26 octobre 1979
 Approuvée par l’Assemblée fédérale le 30 septembre 19861
 Instrument de ratification déposé par la Suisse le 9 janvier 1987
 Entrée en vigueur pour la Suisse le 8 février 1987
 
-(Etat le 8 mars 2005)
+(Etat le 24 mai 2007)
 
 Les Etats parties à la présente Convention,
 reconnaissant le droit de tous les Etats à développer les applications de l’énergie
@@ -630,18 +630,19 @@ rads/h à 1 mètre de distance sans écran.
 
 Energie
 
-Champ d’application de la convention le 26 août 2004
+Champ d'application le 24 mai 20072
 Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration
-de succession (S)
+Déclaration de
+succession (S)
 
 Afghanistan
 Albanie
 Algérie*
 Allemagne**
+Andorre
 Antigua-et-Barbuda
 Arabie Saoudite
 Argentine*
@@ -649,6 +650,7 @@ Arménie
 Australie
 Autriche**
 Azerbaïdjan*
+Bangladesh
 Bélarus*
 Belgique**
 Bolivie
@@ -657,34 +659,29 @@ Botswana
 Brésil
 Bulgarie
 Burkina Faso
+Cambodge
 Cameroun
 Canada
+Cap-Vert
 Chili
 Chine*
 Chypre*
 Colombie
-Communauté européenne de
-l’énergie atomique
+Communauté européenne
+de l'énergie atomique
 (CEEA/EURATOM)* **
+Congo (Kinshasa)
 Corée (Sud)*
 Costa Rica
 Croatie
 Cuba*
 Danemark*
-Equateur
-Espagne* **
-Estonie
-Etats-Unis
-Finlande**
-France* **
-Ghana
-Grèce**
-Grenade
 
 12 septembre
 5 mars
 30 avril
 6 septembre
+27 juin
 4 août
 16 octobre
 6 avril
@@ -692,6 +689,7 @@ Grenade
 22 septembre
 22 décembre
 19 janvier
+11 mai
 9 septembre
 6 septembre
 24 janvier
@@ -700,8 +698,10 @@ Grenade
 17 octobre
 10 avril
 13 janvier
+4 août
 29 juin
 21 mars
+23 février
 27 avril
 10 janvier
 23 juillet
@@ -711,6 +711,7 @@ Grenade
 2002 A
 2003 A
 1991
+2006 A
 1993 A
 2003 A
 1989
@@ -718,6 +719,7 @@ Grenade
 1987
 1988
 2004 A
+2005 A
 1993 S
 1991
 2002 A
@@ -726,8 +728,10 @@ Grenade
 1985
 1984
 2004 A
+2006 A
 2004 A
 1986
+2007
 1994 A
 1989 A
 1998 A
@@ -737,6 +741,7 @@ Grenade
 4 avril
 30 mai
 6 octobre
+27 juillet
 3 septembre
 15 novembre
 6 mai
@@ -744,6 +749,7 @@ Grenade
 22 octobre
 21 janvier
 18 février
+10 juin
 14 juin
 6 octobre
 23 février
@@ -752,8 +758,10 @@ Grenade
 8 février
 8 février
 12 février
+3 septembre
 29 juillet
 8 février
+25 mars
 27 mai
 9 février
 22 août
@@ -763,6 +771,7 @@ Grenade
 2002
 2003
 1991
+2006
 1993
 2003
 1989
@@ -770,6 +779,7 @@ Grenade
 1987
 1989
 2004
+2005
 1993
 1991
 2002
@@ -778,80 +788,55 @@ Grenade
 1987
 1987
 2004
+2006
 2004
 1987
+2007
 1994
 1989
 1998
 2003
 
 6 septembre
+21 septembre
 7 avril
 2 mai
 29 septembre
 26 septembre
 6 septembre
-17 janvier
-6 septembre
-9 mai
-13 décembre
-22 septembre
-6 septembre
-16 octobre
-6 septembre
-9 janvier
 
 1991
+2004 A
 1982
 2003 A
 1992 S
 1997 A
 1991
-1996
-1991
-1994 A
-1982
-1989
-1991
-2002 A
-1991
-2002 A
 
 6 octobre
+21 octobre
 8 février
 1er juin
 8 octobre
 26 octobre
 6 octobre
-16 février
-6 octobre
-8 juin
-8 février
-22 octobre
-6 octobre
-15 novembre
-6 octobre
-8 février
 
 1991
+2004
 1987
 2003
 1991
 1997
 1991
-1996
-1991
-1994
-1987
-1989
-1991
-2002
-1991
-2002
+
+2
 
 12
 
 Entrée en vigueur
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 0.732.031
 
@@ -861,10 +846,25 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration
-de succession (S)
+Déclaration de
+succession (S)
 
+Djibouti
+Dominique
+El Salvador
+Emirats arabes unis
+Equateur
+Espagne* **
+Estonie
+Etats-Unis
+Finlande**
+France* **
+Géorgie
+Ghana
+Grèce**
+Grenade
 Guatemala*
+Guinée
 Guinée équatoriale
 Honduras
 Hongrie
@@ -875,7 +875,9 @@ Irlande**
 Islande
 Israël*
 Italie* **
+Jamaïque
 Japon
+Kazakhstan
 Kenya
 Koweït*
 Lettonie
@@ -888,28 +890,26 @@ Macédoine
 Madagascar
 Mali
 Malte
+Maroc
 Mexique
 Moldova
-Monaco
-Mongolie
-Mozambique*
-Namibie
-Norvège**
-Nouvelle-Zélande
-Oman*
-Ouzbékistan
-Pakistan*
-Panama
-Paraguay
-Pays-Bas* **
-Pérou*
-Philippines
-Pologne*
-Portugal**
-Qatar*
-République tchèque
 
+22 juin
+8 novembre
+15 décembre
+16 octobre
+17 janvier
+6 septembre
+9 mai
+13 décembre
+22 septembre
+6 septembre
+7 septembre
+16 octobre
+6 septembre
+9 janvier
 23 avril
+29 novembre
 24 novembre
 28 janvier
 4 mai
@@ -920,7 +920,9 @@ République tchèque
 18 juin
 22 janvier
 6 septembre
+16 août
 28 octobre
+2 septembre
 11 février
 23 avril
 6 novembre
@@ -933,30 +935,28 @@ République tchèque
 28 octobre
 7 mai
 16 octobre
+23 août
 4 avril
 7 mai
-9 août
-28 mai
-3 mars
-2 octobre
-15 août
-19 décembre
-11 juin
-9 février
-12 septembre
-1er avril
-6 février
-6 septembre
-11 janvier
-22 septembre
-5 octobre
-6 septembre
-9 mars
-24 mars
 
 Entrée en vigueur
 
+2004 A
+2004 A
+2006 A
+2003 A
+1996
+1991
+1994 A
+1982
+1989
+1991
+2006 A
+2002 A
+1991
+2002 A
 1985
+2005 A
 2003 A
 2004 A
 1984
@@ -967,7 +967,9 @@ Entrée en vigueur
 2002 A
 2002
 1991
+2005 A
 1988 A
+2005 A
 2002 A
 2004 A
 2002 A
@@ -980,28 +982,26 @@ Entrée en vigueur
 2003 A
 2002 A
 2003 A
+2002
 1988 A
 1998 A
-1996 A
-1986
-2003 A
-2002 A
-1985
-2003 A
-2003 A
-1998 A
-2000 A
-1999
-1985
-1991
-1995 A
-1981
-1983
-1991
-2004 A
-1993 S
 
+22 juillet
+8 décembre
+14 janvier
+15 novembre
+16 février
+6 octobre
+8 juin
 8 février
+22 octobre
+6 octobre
+7 octobre
+15 novembre
+6 octobre
+8 février
+8 février
+29 décembre
 24 décembre
 27 février
 8 février
@@ -1012,7 +1012,9 @@ Entrée en vigueur
 18 juillet
 21 février
 6 octobre
+15 septembre
 27 novembre
+2 octobre
 13 mars
 23 mai
 6 décembre
@@ -1025,28 +1027,26 @@ Entrée en vigueur
 27 novembre
 6 juin
 15 novembre
+22 septembre
 4 mai
 6 juin
-8 septembre
-8 février
-2 mars
-1er novembre
-8 février
-18 janvier
-11 juillet
-11 mars
-12 octobre
-1er mai
-8 février
-6 octobre
-10 février
-8 février
-8 février
-6 octobre
-8 avril
-1er janvier
 
+2004
+2004
+2007
+2003
+1996
+1991
+1994
 1987
+1989
+1991
+2006
+2002
+1991
+2002
+1987
+2005
 2003
 2004
 1987
@@ -1057,7 +1057,9 @@ Entrée en vigueur
 2002
 2002
 1991
+2005
 1988
+2005
 2002
 2004
 2002
@@ -1070,26 +1072,9 @@ Entrée en vigueur
 2003
 2002
 2003
+2002
 1988
 1998
-1996
-1987
-2003
-2002
-1987
-2004
-2003
-1998
-2000
-1999
-1987
-1991
-1995
-1987
-1987
-1991
-2004
-1993
 13
 
 0.732.031
@@ -1100,9 +1085,34 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration
-de succession (S)
+Déclaration de
+succession (S)
 
+Monaco
+Mongolie
+Monténégro
+Mozambique*
+Namibie
+Nauru
+Nicaragua
+Niger
+Nigéria
+Norvège**
+Nouvelle-Zélande
+Oman*
+Ouganda
+Ouzbékistan
+Pakistan*
+Palaos
+Panama
+Paraguay
+Pays-Bas* **
+Pérou*
+Philippines
+Pologne*
+Portugal**
+Qatar*
+République tchèque
 Roumanie*
 Royaume-Uni* **
 Guernesey
@@ -1110,7 +1120,7 @@ Ile de Man
 Jersey
 Russie*
 Sénégal
-Serbie-et-Monténégro
+Serbie
 Seychelles
 Slovaquie
 Slovénie
@@ -1119,13 +1129,35 @@ Suède**
 Suisse**
 Swaziland
 Tadjikistan
+Tanzanie
+Togo
 Tonga
-Trinité-et-Tobago
-Tunisie
-Turquie*
-Ukraine
-Uruguay
 
+9 août
+28 mai
+21 mars
+3 mars
+2 octobre
+12 août
+10 décembre
+19 août
+4 avril
+15 août
+19 décembre
+11 juin
+10 décembre
+9 février
+12 septembre
+24 avril
+1er avril
+6 février
+6 septembre
+11 janvier
+22 septembre
+5 octobre
+6 septembre
+9 mars
+24 mars
 23 novembre
 6 septembre
 11 décembre
@@ -1142,20 +1174,39 @@ Uruguay
 9 janvier
 17 avril
 11 juillet
+24 mai
+7 juin
 24 janvier
-25 avril
-8 avril
-27 février
-9 août
-24 octobre
-
-*
-**
 
 14
 
 Entrée en vigueur
 
+1996 A
+1986
+2007 S
+2003 A
+2002 A
+2005 A
+2004 A
+2004
+2007
+1985
+2003 A
+2003 A
+2003 A
+1998 A
+2000 A
+2007
+1999
+1985
+1991
+1995 A
+1981
+1983
+1991
+2004 A
+1993 S
 1993
 1991
 1991
@@ -1172,55 +1223,139 @@ Entrée en vigueur
 1987
 2003 A
 1996 A
+2006 A
+2006 A
 2003 A
+
+8 septembre 1996
+8 février
+1987
+3 juin
+2006
+2 mars
+2003
+1er novembre 2002
+11 septembre 2005
+9 janvier
+2005
+18 septembre 2004
+4 mai
+2007
+8 février
+1987
+18 janvier
+2004
+11 juillet
+2003
+10 janvier
+2004
+11 mars
+1998
+12 octobre
+2000
+24 mai
+2007
+1er mai
+1999
+8 février
+1987
+6 octobre
+1991
+10 février
+1995
+8 février
+1987
+8 février
+1987
+6 octobre
+1991
+8 avril
+2004
+1er janvier
+1993
+23 décembre 1993
+6 octobre
+1991
+6 octobre
+1991
+6 octobre
+1991
+6 octobre
+1991
+8 février
+1987
+3 décembre 2003
+27 avril
+1992
+12 septembre 2003
+1er janvier
+1993
+25 juin
+1991
+17 juin
+2000
+8 février
+1987
+8 février
+1987
+17 mai
+2003
+10 août
+1996
+23 juin
+2006
+7 juillet
+2006
+23 février
+2003
+
+0.732.031
+
+Protection physique des matières nucléaires – Conv.
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Trinité-et-Tobago
+Tunisie
+Turkménistan
+Turquie*
+Ukraine
+Uruguay
+
+25 avril
+8 avril
+7 janvier
+27 février
+9 août
+24 octobre
+
+*
+**
+
+Entrée en vigueur
+
 2001 A
 1993 A
+2005 A
 1985
 1996 A
 2003 A
 
-23 décembre
-6 octobre
-6 octobre
-6 octobre
-6 octobre
-8 février
-3 décembre
-27 avril
-12 septembre
-1er janvier
-25 juin
-17 juin
-8 février
-8 février
-17 mai
-10 août
-23 février
 25 mai
 8 mai
+6 février
 8 février
 8 septembre
 23 novembre
 
-1993
-1991
-1991
-1991
-1991
-1987
-2003
-1992
-2003
-1993
-1991
-2000
-1987
-1987
-2003
-1996
-2003
 2001
 1993
+2005
 1987
 1996
 2003
@@ -1232,10 +1367,6 @@ publiées au RO. Le texte en anglais peut être consulté à l’adresse du site
 l’Agence internationale de l’énergie atomique (AIEA): www.iaea.org ou obtenus à la
 Direction du droit international public (DDIP), Section des traités internationaux,
 3003 Berne.
-
-Protection physique des matières nucléaires – Conv.
-
-0.732.031
 
 Objections
 Suisse

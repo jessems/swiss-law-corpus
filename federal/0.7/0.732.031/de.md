@@ -4,8 +4,8 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Übereinkommen vom 26. Oktober 1979 über den physischen Schutz von Kernmaterial und Kernanlagen (mit Anhängen)"
 lang: "de"
-version: "2004-08-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20040826/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20040826-de-pdf-a.pdf"
+version: "2007-03-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20070329/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20070329-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,12 @@ format: "pdf"
 
 Übereinkommen
 über den physischen Schutz von Kernmaterial
-Abgeschlossen in Wien am 3. März 1980
+Abgeschlossen in Wien am 26. Oktober 1979
 Von der Bundesversammlung genehmigt am 30. September 19862
 Schweizerische Ratifikationsurkunde hinterlegt am 9. Januar 1987
 In Kraft getreten für die Schweiz am 8. Februar 1987
 
-(Stand am 8. März 2005)
+(Stand am 24. Mai 2007)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anerkennung des Rechts aller Staaten auf Entwicklung und Anwendung der
@@ -58,7 +58,7 @@ Energie
 a)
 
 «Kernmaterial» Plutonium mit Ausnahme von Plutonium mit einer mehr als
-80%igen Konzentration des Isotops Plutonium 238; Uran 233; mit den Isotopen 235 oder 233 angereichertes Uran; Uran, das die in der Natur vorkommende Isotopen-Mischung enthält, sofern es sich nicht um Erz oder Erzrückstände handelt; jedes Material, das einen oder mehrere der genannten
+80 %igen Konzentration des Isotops Plutonium 238; Uran 233; mit den Isotopen 235 oder 233 angereichertes Uran; Uran, das die in der Natur vorkommende Isotopen-Mischung enthält, sofern es sich nicht um Erz oder Erzrückstände handelt; jedes Material, das einen oder mehrere der genannten
 Stoffe enthält;
 
 b)
@@ -83,7 +83,7 @@ während des internationalen Nukleartransports Anwendung.
 Übereinkommen auch auf für friedliche Zwecke genutztes Kernmaterial während
 der innerstaatlichen Nutzung, Lagerung und Beförderung Anwendung.
 3. Abgesehen von den nach Massgabe des Absatzes 2, von den Vertragsstaaten
-ausdrücklich übernommenen Verpflichtungen in bezug auf für friedliche Zwecke
+ausdrücklich übernommenen Verpflichtungen in Bezug auf für friedliche Zwecke
 genutztes Kernmaterial während der innerstaatlichen Nutzung, Lagerung und Beförderung ist dieses Übereinkommen nicht so auszulegen, als berühre es die souveränen
 Rechte eines Staates hinsichtlich der innerstaatlichen Nutzung, Lagerung und Beförderung solchen Kernmaterials.
 Art. 3
@@ -256,7 +256,7 @@ Auslieferungsvertrag aufzunehmen.
 2. Erhält ein Vertragsstaat, der die Auslieferung vom Bestehen eines Vertrags
 abhängig macht, ein Auslieferungsersuchen von einem anderen Vertragsstaat, mit
 dem er keinen Auslieferungsvertrag hat, so steht es ihm frei, dieses Übereinkommen
-in bezug auf diese Straftaten als Rechtsgrundlage für die Auslieferung anzusehen.
+in Bezug auf diese Straftaten als Rechtsgrundlage für die Auslieferung anzusehen.
 Die Auslieferung unterliegt den übrigen im Recht des ersuchten Staates vorgesehenen Bedingungen.
 3. Vertragsstaaten, welche die Auslieferung nicht vom Bestehen eines Vertrags
 abhängig machen, erkennen unter sich diese Straftaten als der Auslieferung unterliegende Straftaten vorbehaltlich der im Recht des ersuchten Staates vorgesehenen
@@ -269,9 +269,9 @@ Jedem, gegen den ein Verfahren wegen einer der in Artikel 7 genannten Straftaten
 durchgeführt wird, ist während des gesamten Verfahrens eine gerechte Behandlung
 zu gewährleisten.
 Art. 13
-1. Die Vertragsstaaten gewähren einander die weitestgehende Hilfe im Zusammenhang mit Verfahren, die in bezug auf die in Artikel 7 genannten Straftaten eingeleitet
-werden, einschliesslich der Überlassung der ihnen zur Verfügung stehenden und für
-das Verfahren erforderlichen Beweismittel. In allen Fällen ist das Recht des ersuchten Staates anzuwenden.
+1. Die Vertragsstaaten gewähren einander die weitestgehende Hilfe im Zusammenhang mit Verfahren, die in Bezug auf die in Artikel 7 genannten Straftaten eingeleitet werden, einschliesslich der Überlassung der ihnen zur Verfügung stehenden und
+für das Verfahren erforderlichen Beweismittel. In allen Fällen ist das Recht des
+ersuchten Staates anzuwenden.
 2. Absatz 1 lässt Verpflichtungen aufgrund eines anderen zwei- oder mehrseitigen
 Vertrags unberührt, der ganz oder teilweise die Rechtshilfe in Strafsachen regelt
 oder regeln wird.
@@ -509,7 +509,7 @@ Unbestrahltb)
 
 Unbestrahltb)
 – Uran angereichert
-auf 20% 235 U und
+auf 20 % 235 U und
 mehr
 
 3. Uran 233
@@ -551,14 +551,14 @@ weniger als
 10 kg, jedoch
 mehr als 1 kg
 
-– Uran angereichert
 –
-auf 10% 235 U und
+– Uran angereichert
+auf 10 % 235 U und
 mehr, jedoch weniger
-als 20%
+als 20 %
 – Uran angereichert auf –
 mehr als den natürlichen Gehalt, jedoch
-weniger als 10% 235 U
+weniger als 10 % 235 U
 
 10 kg und mehr
 
@@ -583,7 +583,7 @@ mehr
 Abgereichertes
 Uran oder Natururan, Thorium oder
 schwach angereicherter Brennstoff
-(weniger als 10%
+(weniger als 10 %
 spaltbarer Anteil)
 d) e)
 
@@ -597,7 +597,7 @@ e)
 
 12
 
-Plutonioum mit Ausnahme von Plutonium mit einer mehr als 80prozentigen Konzentration
+Plutonium mit Ausnahme von Plutonium mit einer mehr als 80-prozentigen Konzentration
 des Isotops Plutonium 238.
 Material, das nicht in einem Reaktor bestrahlt wurde, oder in einem Reaktor bestrahltes
 Material, dessen Strahlung unabgeschirmt in einem Meter Abstand 100 rad/h oder weniger
@@ -616,227 +616,192 @@ als 100 rad/h beträgt.
 
 Physischer Schutz von Kernmaterial
 
-Geltungsbereich des Übereinkommens am 26. August 2004
+Geltungsbereich am 24. Mai 20073
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Afghanistan
-12. September
 Albanien
-5. März
 Algerien*
-30. April
+Andorra
 Antigua und Barbuda
-4. August
 Äquatorialguinea
-24. November
 Argentinien*
-6. April
 Armenien
-24. August
 Aserbaidschan*
-19. Januar
 Australien
-22. September
+Bangladesch
 Belarus*
-9. September
 Belgien**
-6. September
 Bolivien
-24. Januar
 Bosnien und Herzegowina
-30. Juni
 Botsuana
-19. September
 Brasilien
-17. Oktober
 Bulgarien
-10. April
 Burkina Faso
-13. Januar
 Chile
-27. April
 China*
-10. Januar
 Costa Rica
-2. Mai
 Dänemark*
-6. September
 Deutschland**
-6. September
+Dominica
+Dschibuti
 Ecuador
-17. Januar
+El Salvador
 Estland
-9. Mai
 Europäische Atomgemeinschaft
 (EURATOM)* **
-6. September
-22. September
 Finnland**
 Frankreich* **
-6. September
+Georgien
 Ghana
-16. Oktober
 Grenada
-9. Januar
 Griechenland**
-6. September
 Guatemala*
-23. April
-Honduras
-28. Januar
-Indien*
-12. März
-Indonesien*
-5. November
-6. September
-Irland**
-Island
-18. Juni
-Israel*
-22. Januar
-6. September
-Italien* **
-Japan
-28. Oktober
-Kamerun
-29. Juni
-Kanada
-21. März
 
-In-Kraft-Treten
-
-2003 B
+12. September 2003 B
+5. März
 2002 B
+30. April
 2003 B
+27. Juni
+2006 B
+4. August
 1993 B
-2003 B
+24. November 2003 B
+6. April
 1989
+24. August
 1993 B
+19. Januar
 2004 B
-1987
-1993 N
-1991
+22. September 1987
+11. Mai
+2005 B
+9. September 1993 N
+6. September 1991
+24. Januar
 2002 B
+30. Juni
 1998 N
-2000 B
+19. September 2000 B
+17. Oktober
 1985
+10. April
 1984
+13. Januar
 2004 B
+27. April
 1994 B
+10. Januar
 1989 B
+2. Mai
 2003 B
-1991
-1991
+6. September 1991
+6. September 1991
+8. November 2004 B
+22. Juni
+2004 B
+17. Januar
 1996
+15. Dezember 2006 B
+9. Mai
 1994 B
 
 12. Oktober
+2003
 4. April
+2002
 30. Mai
-3. September
-24. Dezember
+2003
+27. Juli
+2006
+3. September 1993
+24. Dezember 2003
 6. Mai
-23. September
+1989
+23. September 1993
 18. Februar
+2004
 22. Oktober
+1987
+10. Juni
+2005
 14. Juni
+1993
 6. Oktober
+1991
 23. Februar
+2002
 1. März
-19. Oktober
-8. Februar
-8. Februar
-12. Februar
-27. Mai
-9. Februar
-1. Juni
-6. Oktober
-6. Oktober
-16. Februar
-8. Juni
-
-2003
-2002
-2003
-1993
-2003
-1989
-1993
-2004
-1987
-1993
-1991
-2002
 1992
+19. Oktober
 2000
+8. Februar
 1987
+8. Februar
 1987
+12. Februar
 2004
+27. Mai
 1994
+9. Februar
 1989
+1. Juni
 2003
+6. Oktober
 1991
+6. Oktober
 1991
+8. Dezember 2004
+22. Juli
+2004
+16. Februar
 1996
+14. Januar
+2007
+8. Juni
 1994
 
-1991
-1989
-1991
+6. September 1991
+22. September 1989
+6. September 1991
+7. September 2006 B
+16. Oktober
 2002 B
+9. Januar
 2002 B
-1991
+6. September 1991
+23. April
 1985
-2004 B
-2002 B
-1986
-1991
-2002 B
-2002
-1991
-1988 B
-2004 B
-1986
 
 6. Oktober
+1991
 22. Oktober
-6. Oktober
-15. November
-8. Februar
-6. Oktober
-8. Februar
-27. Februar
-11. April
-8. Februar
-6. Oktober
-18. Juli
-21. Februar
-6. Oktober
-27. November
-29. Juli
-8. Februar
-
-1991
 1989
+6. Oktober
 1991
+7. Oktober
+2006
+15. November 2002
+8. Februar
 2002
-2002
+6. Oktober
 1991
+8. Februar
 1987
-2004
-2002
-1987
-1991
-2002
-2002
-1991
-1988
-2004
-1987
+
+3
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
 13
 
 0.732.031
@@ -847,11 +812,30 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Guinea
+Honduras
+Indien*
+Indonesien*
+Irland**
+Island
+Israel*
+Italien* **
+Jamaika
+Japan
+Kambodscha
+Kamerun
+Kanada
+Kap Verde
+Kasachstan
 Katar*
 Kenia
 Kolumbien
+Kongo (Kinshasa)
 Korea (Süd-)*
 Kroatien
 Kuba*
@@ -865,20 +849,193 @@ Luxemburg**
 Madagaskar
 Mali
 Malta
+Marokko
 Marshallinseln
 Mazedonien
 Mexiko
 Moldau
 Monaco
 Mongolei
+Montenegro
 Mosambik*
 Namibia
+Nauru
 Neuseeland
+
+29. November 2005 B
+28. Januar
+2004 B
+12. März
+2002 B
+5. November 1986
+6. September 1991
+18. Juni
+2002 B
+22. Januar
+2002
+6. September 1991
+16. August
+2005 B
+28. Oktober
+1988 B
+4. August
+2006 B
+29. Juni
+2004 B
+21. März
+1986
+23. Februar
+2007 B
+2. September 2005 B
+9. März
+2004 B
+11. Februar
+2002 B
+28. März
+2003 B
+21. September 2004 B
+7. April
+1982
+29. September 1992 N
+26. September 1997 B
+23. April
+2004 B
+6. November 2002 B
+16. Dezember 1997 B
+18. Oktober
+2000 B
+25. November 1986
+7. Dezember 1993 B
+6. September 1991
+28. Oktober
+2003 B
+7. Mai
+2002 B
+16. Oktober
+2003 B
+23. August
+2002
+7. Februar
+2003 B
+20. September 1996 N
+4. April
+1988 B
+7. Mai
+1998 B
+9. August
+1996 B
+28. Mai
+1986
+21. März
+2007 N
+3. März
+2003 B
+2. Oktober
+2002 B
+12. August
+2005 B
+19. Dezember 2003 B
+
+29. Dezember 2005
+27. Februar
+2004
+11. April
+2002
+8. Februar
+1987
+6. Oktober
+1991
+18. Juli
+2002
+21. Februar
+2002
+6. Oktober
+1991
+15. September 2005
+27. November 1988
+3. September 2006
+29. Juli
+2004
+8. Februar
+1987
+25. März
+2007
+2. Oktober
+2005
+8. April
+2004
+13. März
+2002
+27. April
+2003
+21. Oktober
+2004
+8. Februar
+1987
+8. Oktober
+1991
+26. Oktober
+1997
+23. Mai
+2004
+6. Dezember 2002
+15. Januar
+1998
+17. November 2000
+8. Februar
+1987
+6. Januar
+1994
+6. Oktober
+1991
+27. November 2003
+6. Juni
+2002
+15. November 2003
+22. September 2002
+9. März
+2003
+17. November 1991
+4. Mai
+1988
+6. Juni
+1998
+8. September 1996
+8. Februar
+1987
+3. Juni
+2007
+2. März
+2003
+1. November 2002
+11. September 2005
+18. Januar
+2004
+
+14
+
+0.732.031
+
+Physischer Schutz von Kernmaterial
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
+
+Nicaragua
 Niederlande* **
+Niger
+Nigeria
 Norwegen**
 Oman*
 Österreich**
 Pakistan*
+Palau
 Panama
 Paraguay
 Peru*
@@ -891,324 +1048,233 @@ Saudi-Arabien
 Schweden**
 Schweiz**
 Senegal
-Serbien und Montenegro
+Serbien
 Seychellen
-
-9. März
-11. Februar
-28. März
-7. April
-29. September
-26. September
-23. April
-6. November
-16. Dezember
-18. Oktober
-25. November
-7. Dezember
-6. September
-28. Oktober
-7. Mai
-16. Oktober
-7. Februar
-20. September
-4. April
-7. Mai
-9. August
-28. Mai
-3. März
-2. Oktober
-19. Dezember
-6. September
-15. August
-11. Juni
-22. Dezember
-12. September
-1. April
-6. Februar
-11. Januar
-22. September
-5. Oktober
-6. September
-23. November
-25. Mai
-16. Oktober
-1. August
-9. Januar
-3. November
-5. Februar
-13. August
-
-14
-
-In-Kraft-Treten
-
-2004 B
-2002 B
-2003 B
-1982
-1992 N
-1997 B
-2004 B
-2002 B
-1997 B
-2000 B
-1986
-1993 B
-1991
-2003 B
-2002 B
-2003 B
-2003 B
-1996 N
-1988 B
-1998 B
-1996 B
-1986
-2003 B
-2002 B
-2003 B
-1991
-1985
-2003 B
-1988
-2000 B
-1999
-1985
-1995 B
-1981
-1983
-1991
-1993
-1983
-2003 B
-1980
-1987
-2003 B
-2002 N
-2003 B
-
-8. April
-13. März
-27. April
-8. Februar
-8. Oktober
-26. Oktober
-23. Mai
-6. Dezember
-15. Januar
-17. November
-8. Februar
-6. Januar
-6. Oktober
-27. November
-6. Juni
-15. November
-9. März
-17. November
-4. Mai
-6. Juni
-8. September
-8. Februar
-2. März
-1. November
-18. Januar
-6. Oktober
-8. Februar
-11. Juli
-21. Januar
-12. Oktober
-1. Mai
-8. Februar
-10. Februar
-8. Februar
-8. Februar
-6. Oktober
-23. Dezember
-8. Februar
-15. November
-8. Februar
-8. Februar
-3. Dezember
-27. April
-12. September
-
-2004
-2002
-2003
-1987
-1991
-1997
-2004
-2002
-1998
-2000
-1987
-1994
-1991
-2003
-2002
-2003
-2003
-1991
-1988
-1998
-1996
-1987
-2003
-2002
-2004
-1991
-1987
-2003
-1989
-2000
-1999
-1987
-1995
-1987
-1987
-1991
-1993
-1987
-2003
-1987
-1987
-2003
-1992
-2003
-
-0.732.031
-
-Physischer Schutz von Kernmaterial
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
 Slowakei
 Slowenien
 Spanien* **
 Sudan
 Swasiland
 Tadschikistan
+Tansania
+Togo
 Tonga
 Trinidad und Tobago
 Tschechische Republik
 Tunesien
 Türkei*
+Turkmenistan
+Uganda
 Ukraine
 Ungarn
 Uruguay
 Usbekistan
+Vereinigte Arabische Emirate
 Vereinigte Staaten
+
+10. Dezember 2004 B
+6. September 1991
+19. August
+2004
+24. April
+2007
+15. August
+1985
+11. Juni
+2003 B
+22. Dezember 1988
+12. September 2000 B
+24. April
+2007
+1. April
+1999
+6. Februar
+1985
+11. Januar
+1995 B
+22. September 1981
+5. Oktober
+1983
+6. September 1991
+23. November 1993
+25. Mai
+1983
+16. Oktober
+2003 B
+1. August
+1980
+9. Januar
+1987
+3. November 2003 B
+5. Februar
+2002 N
+13. August
+2003 B
+10. Februar
+1993 N
+7. Juli
+1992 N
+6. September 1991
+18. Mai
+2000 B
+17. April
+2003 B
+11. Juli
+1996 B
+24. Mai
+2006 B
+7. Juni
+2006 B
+24. Januar
+2003 B
+25. April
+2001 B
+24. März
+1993 N
+8. April
+1993 B
+27. Februar
+1985
+7. Januar
+2005 B
+10. Dezember 2003 B
+9. August
+1996 B
+4. Mai
+1984
+24. Oktober
+2003 B
+9. Februar
+1998 B
+16. Oktober
+2003 B
+13. Dezember 1982
+
+9. Januar
+2005
+6. Oktober
+1991
+18. September 2004
+24. Mai
+2007
+8. Februar
+1987
+11. Juli
+2003
+21. Januar
+1989
+12. Oktober
+2000
+24. Mai
+2007
+1. Mai
+1999
+8. Februar
+1987
+10. Februar
+1995
+8. Februar
+1987
+8. Februar
+1987
+6. Oktober
+1991
+23. Dezember 1993
+8. Februar
+1987
+15. November 2003
+8. Februar
+1987
+8. Februar
+1987
+3. Dezember 2003
+27. April
+1992
+12. September 2003
+1. Januar
+1993
+25. Juni
+1991
+6. Oktober
+1991
+17. Juni
+2000
+17. Mai
+2003
+10. August
+1996
+23. Juni
+2006
+7. Juli
+2006
+23. Februar
+2003
+25. Mai
+2001
+1. Januar
+1993
+8. Mai
+1993
+8. Februar
+1987
+6. Februar
+2005
+10. Januar
+2004
+8. September 1996
+8. Februar
+1987
+23. November 2003
+11. März
+1998
+15. November 2003
+8. Februar
+1987
+15
+
+0.732.031
+
+Energie
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
+
 Vereinigtes Königreich* **
 Guernsey
 Insel Man
 Jersey
 Zypern*
 
-10. Februar
-7. Juli
-6. September
-18. Mai
-17. April
-11. Juli
-24. Januar
-25. April
-24. März
-8. April
-27. Februar
-9. August
-4. Mai
-24. Oktober
-9. Februar
-13. Dezember
-6. September
-11. Dezember
-11. Dezember
-11. Dezember
+6. September 1991
+11. Dezember 1991
+11. Dezember 1991
+11. Dezember 1991
 23. Juli
-
-*
-**
-
-In-Kraft-Treten
-
-1993 N
-1992 N
-1991
-2000 B
-2003 B
-1996 B
-2003 B
-2001 B
-1993 N
-1993 B
-1985
-1996 B
-1984
-2003 B
-1998 B
-1982
-1991
-1991
-1991
-1991
 1998 B
 
-1. Januar
-25. Juni
-6. Oktober
-17. Juni
-17. Mai
-10. August
-23. Februar
-25. Mai
-1. Januar
-8. Mai
-8. Februar
-8. September
-8. Februar
-23. November
-11. März
-8. Februar
 6. Oktober
 6. Oktober
 6. Oktober
 6. Oktober
 22. August
 
-1993
-1991
-1991
-2000
-2003
-1996
-2003
-2001
-1993
-1993
-1987
-1996
-1987
-2003
-1998
-1987
 1991
 1991
 1991
 1991
 1998
 
-Vorbehalte und Erklärungen.
-Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
-mit Ausnahme jener der Schweiz. Der englische Text kann auf der Internet-Seite der
-Internationalen Atomenergie Agentur (IAEA): www.iaea.org eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+* Vorbehalte und Erklärungen
+** Einwendungen
+
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit
+Ausnahme jener der Schweiz. Die Originaltexte können unter: www.untreaty.un.org/ eingesehen oder bei der DV/EDA, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Einwendung
 Schweiz
@@ -1218,13 +1284,6 @@ physischen Schutz von Kernmaterial zu dessen Artikel 2 Absatz 2 abgab.
 Die Bezeichnung einer Stellungnahme, durch die die Rechtswirkung gewisser Vertragsbestimmungen ausgeschlossen oder geändert wird, berührt ihre Eigenschaft als
 Vorbehalt zum Übereinkommen nicht. Die schweizerische Regierung ist der Auffassung, dass die Erklärung der Regierung der Islamischen Republik Pakistan ihrem
 Inhalt nach einen Vorbehalt darstellt.
-
-15
-
-0.732.031
-
-Energie
-
 Gemäss Völkerrecht sind Vorbehalte, die nicht mit Ziel und Zweck des Vertrags
 vereinbar sind, unzulässig. Nach Ansicht der schweizerischen Regierung lässt dieser
 Vorbehalt Zweifel an der Verpflichtung der Islamischen Republik Pakistan in Bezug
