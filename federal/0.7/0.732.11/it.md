@@ -4,8 +4,8 @@ sr: "0.732.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/12"
 title: "Convenzione comune del 5 settembre 1997 sulla sicurezza dello smaltimento di combustibile esaurito e sulla sicurezza dello smaltimento di rifiuti radioattivi"
 lang: "it"
-version: "2001-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20010618/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-12-20010618-it-pdf-a.pdf"
+version: "2007-03-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20070329/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-12-20070329-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 14 dicembre 19992
 Strumento di ratifica depositato dalla Svizzera il 5 aprile 2000
 Entrata in vigore per la Svizzera il 18 giugno 2001
 
-(Stato 11 gennaio 2005)
+(Stato 3 luglio 2007)
 
 Preambolo
 Le Parti contraenti,
@@ -1094,10 +1094,9 @@ Partecipazione
 1. Ciascuna Parte contraente partecipa alle riunioni delle Parti contraenti; essa vi è
 rappresentata da un delegato e, qualora lo ritenga necessario, da sostituti esperti e
 consiglieri.
-2. Le Parti contraenti, per consenso, possono invitare ogni organizzazione intergovernativa avente competenza per le questioni regolamentate dalla presente
-Commissione ad assistere in qualità di osservatore a qualsiasi riunione o ad alcune
-sedute di una riunione. Gli osservatori sono tenuti ad accettare per scritto e in anticipo
-le disposizioni dell’articolo 36.
+2. Le Parti contraenti, per consenso, possono invitare ogni organizzazione intergovernativa avente competenza per le questioni regolamentate dalla presente Commissione ad assistere in qualità di osservatore a qualsiasi riunione o ad alcune sedute
+di una riunione. Gli osservatori sono tenuti ad accettare per scritto e in anticipo le
+disposizioni dell’articolo 36.
 Art. 34
 
 Rapporti di sintesi
@@ -1340,86 +1339,87 @@ Fatto a Vienna il 5 settembre 1997.
 Sicurezza dello smaltimento
 di combustibile esaurito e dei rifiuti radioattivi
 
-Campo d’applicazione della convenzione il 30 aprile 2004
+Campo d’applicazione della convenzione il 3 luglio 20079
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Argentina
-Australia
-Austria
-Belarus
-Belgio
-Bulgaria
-Canada
-Corea (Sud)
-Croazia
-Danimarca*
-Finlandia
-Francia
-Germania
-Giappone*
-Grecia
-Irlanda
-Lettonia
-Lituania
-Lussemburgo
-Marocco
-Norvegia
-Paesi Bassia
-Polonia
-Regno Unito
-Repubblica Ceca
-Romania
-Slovacchia
-Slovenia
-Spagna
-Stati Uniti
-Svezia
-Svizzera
-Ucraina
-Ungheria
-
 14 novembre
+Australia
 5 ottobre
+Austria
 13 giugno
+Belarus
 26 novembre
+Belgio
 5 novembre
+Brasile
+17 febbraio
+Bulgaria
 21 giugno
+Canada
 7 maggio
+Cina* a
+13 settembre
+Corea (Sud)
 16 novembre
+Croazia
 10 maggio
+Danimarcab
 3 settembre
+Estonia
+3 febbraio
+Comunità europea dell’energia 4 ottobre
+atomica (EURATOM)*
+Finlandia
 10 febbraio
+Francia
 27 aprile
+Germania
 13 ottobre
+Giappone*
 26 agosto
+Grecia
 18 luglio
+Islanda
+27 gennaio
+Irlanda
 20 marzo
+Italia
+8 febbraio
+Kirghizistan
+18 dicembre
+Lettonia
 27 marzo
+Lituania
 16 marzo
+Lussemburgo
 21 agosto
+Marocco
 23 luglio
+Nigeria
+4 aprile
+Norvegia
 12 gennaio
+Paesi Bassic
 26 aprile
+Polonia
 5 maggio
+Regno Unito
 12 marzo
+Repubblica Ceca
 25 marzo
+Romania
 6 settembre
+Russia
+19 gennaio
+Slovacchia
 6 ottobre
+Slovenia
 25 febbraio
-11 maggio
-15 aprile
-29 luglio
-5 aprile
-24 luglio
-2 giugno
-
-*
-*
-
-a
+9
 
 Entrata in vigore
 
@@ -1428,117 +1428,194 @@ Entrata in vigore
 2001
 2002
 2002
+2006
 2000
 1998
+2006 A
 2002
 1999
 1999
-2000
-2000
-1998
-2003 A
-2000
-2001
-2000
-2004
-2001
-1999
-1998
-2000
-2000
-2001
-1999
-1999
-1998
-1999
-1999
-2003
-1999
-2000
-2000
-1998
+2006
+2005 A
 
 18 giugno
 3 novembre
 11 settembre
 24 febbraio
 4 dicembre
+18 maggio
 18 giugno
 18 giugno
+12 dicembre
 15 dicembre
 18 giugno
 18 giugno
+4 maggio
+2 gennaio
+
+2001
+2003
+2001
+2003
+2002
+2006
+2001
+2001
+2006
+2002
+2001
+2001
+2006
+2006
+
+2000
+2000
+1998
+2003 A
+2000
+2006 A
+2001
+2006
+2006 A
+2000
+2004
+2001
+1999
+2007 A
+1998
+2000
+2000
+2001
+1999
+1999
+2006
+1998
+1999
+
 18 giugno
 18 giugno
 18 giugno
 24 novembre
 18 giugno
+27 aprile
 18 giugno
+9 maggio
+18 marzo
 18 giugno
 14 giugno
 19 novembre
 18 giugno
+3 luglio
 18 giugno
 18 giugno
 18 giugno
 18 giugno
 18 giugno
 18 giugno
-18 giugno
-18 giugno
-18 giugno
-14 luglio
-18 giugno
-18 giugno
+19 aprile
 18 giugno
 18 giugno
 
 2001
-2003
-2001
-2003
-2002
-2001
-2001
-2002
-2001
-2001
-2001
 2001
 2001
 2003
 2001
+2006
 2001
+2006
+2007
 2001
 2004
 2001
 2001
+2007
 2001
 2001
 2001
 2001
 2001
 2001
-2001
-2001
-2001
-2003
-2001
-2001
+2006
 2001
 2001
 
-Riserve e dichiarazioni, vedi qui appresso.
-Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo in inglese può essere
-consultato sul sito Internet dell’Agenzia internazionale dell’energia atomica (AIEA):
-www.iaea.org oppure ottenuti presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione trattati internazionali, 3003 Berna.
-Per il Regno in Europa
+Completa quello in RU 2005 56.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 23
 
 0.732.11
 
+Energia
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Spagna
+Stati Uniti
+Sudafrica
+Svezia
+Svizzera
+Ucraina
+Ungheria
+Uruguay
+
+11 maggio
+15 aprile
+15 novembre
+29 luglio
+5 aprile
+24 luglio
+2 giugno
+28 dicembre
+
+*
+
+a
+b
+c
+
 24
 
-Energia
+Entrata in vigore
+
+1999
+2003
+2006 A
+1999
+2000
+2000
+1998
+2005 A
+
+18 giugno
+14 luglio
+13 febbraio
+18 giugno
+18 giugno
+18 giugno
+18 giugno
+28 marzo
+
+2001
+2003
+2007
+2001
+2001
+2001
+2001
+2006
+
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni, non sono pubblicate nella RU. Il testo, in inglese, può essere
+consultato sul sito Internet dell’Agenzia internazionale dell’energia atomica (AIEA):
+www.iaea.org oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
+La Conv. non è applicabile alla Regione amministrativa speciale (RAS) di Macao della
+Repubblica Popolare Cinese.
+La Conv. non è applicabile alle isole Färöer e Groenlandia.
+Per il Regno in Europa
