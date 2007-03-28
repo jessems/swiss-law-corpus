@@ -4,8 +4,8 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Convenzione del 26 ottobre 1979 sulla protezione fisica delle materie nucleari e degli impianti nucleari (con All.)"
 lang: "it"
-version: "2004-08-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20040826/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20040826-it-pdf-a.pdf"
+version: "2007-03-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20070329/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20070329-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,12 @@ Traduzione1
 
 Convenzione
 sulla protezione fisica delle materie nucleari
-Conclusa a Vienna il 3 marzo 1980
+Conclusa a Vienna il 26 ottobre 1979
 Approvata dall’Assemblea federale il 30 settembre 19862
 Istrumento di ratificazione depositato dalla Svizzera il 9 gennaio 1987
 Entrata in vigore per la Svizzera l’8 febbraio 1987
 
-(Stato 8 marzo 2005)
+(Stato 24 maggio 2007)
 
 Gli Stati partecipanti alla presente Convenzione,
 riconoscendo il diritto d’ogni Stato a sviluppare le applicazioni pacifiche dell’energia nucleare, nonché il loro legittimo interesse per i relativi vantaggi,
@@ -506,6 +506,12 @@ in 235 U
 4. Combustibile
 irradiato
 
+a)
+b)
+c)
+d)
+e)
+
 Non irradiato b)
 
 I
@@ -565,20 +571,17 @@ debolmente arricchito (meno
 del 10% in materie
 fissili) d) e)
 
-a)
-
 Tutto il plutonio tranne se in concentrazione isotopica superante 80 per cento di plutonio
 238.
 Materie non irradiate in un reattore o materie irradiate in un reattore con livello
 d’irraggiamento uguale o inferiore a 100 rads/h a 1 metro di distanza e senza schermo.
-c) Le quantità non rientranti sotto cat. III e l’uranio naturale dovrebbero venir protetti conformemente ad una prudente pratica gestionale.
-d) Si raccomanda questo livello di protezione, nondimeno gli Stati sono liberi d’assegnare una
+Le quantità non rientranti sotto cat. III e l’uranio naturale dovrebbero venir protetti conformemente ad una prudente pratica gestionale.
+Si raccomanda questo livello di protezione, nondimeno gli Stati sono liberi d’assegnare una
 categoria diversa dopo aver valutato circostanze particolari.
-e) Gli altri combustibili che, dato il loro tenore originario in materie fissili, sono classificati in
+Gli altri combustibili che, dato il loro tenore originario in materie fissili, sono classificati in
 categoria I o II prima dell’irradiazione possono passare nella categoria immediatamente
 inferiore qualora il livello d’irraggiamento del combustibile non superi 100 rads/h a 1 metro
 di distanza e senza schermo.
-b)
 
 11
 
@@ -586,7 +589,7 @@ b)
 
 Energia
 
-Campo d’applicazione della convenzione il 26 agosto 2004
+Campo d’applicazione il 24 maggio 20073
 Stati partecipanti
 
 Ratifica
@@ -595,88 +598,87 @@ Dichiarazione di
 successione (S)
 
 Afghanistan
-12 settembre
 Albania
-5 marzo
 Algeria*
-30 aprile
+Andorra
 Antigua e Barbuda
-4 agosto
 Arabia Saudita
-16 ottobre
 Argentina*
-6 aprile
 Armenia
-24 agosto
 Australia
-22 settembre
 Austria**
-22 dicembre
 Azerbaigian*
-19 gennaio
+Bangladesh
 Bielorussia*
-9 settembre
 Belgio**
-6 settembre
 Bolivia
-24 gennaio
 Bosnia-Erzegovina
-30 giugno
 Botswana
-19 settembre
 Brasile
-17 ottobre
 Bulgaria
-10 aprile
 Burkina Faso
-13 gennaio
+Cambogia
 Camerun
-29 giugno
 Canada
-21 marzo
+Capoverde
 Cile
-27 aprile
 Cina*
-10 gennaio
 Cipro*
-23 luglio
 Colombia
-28 marzo
+Congo (Kinshasa)
 Corea (Sud)*
-7 aprile
 Costa Rica
-2 maggio
 Croazia
-29 settembre
 Cuba*
-26 settembre
 Danimarca*
-6 settembre
+Dominica
 Ecuador
-17 gennaio
+El Salvador
+Emirati Arabi Uniti
 Estonia
-9 maggio
-Comunità europea dell’energia
-atomica (EURATOM)* **
-6 settembre
-Filippine
-22 settembre
-Finlandia**
-22 settembre
-Francia* **
-6 settembre
-Germania**
-6 settembre
-Ghana
+
+12 settembre
+5 marzo
+30 aprile
+27 giugno
+4 agosto
 16 ottobre
-Giappone
-28 ottobre
-Grecia**
+6 aprile
+24 agosto
+22 settembre
+22 dicembre
+19 gennaio
+11 maggio
+9 settembre
 6 settembre
-Grenada
-9 gennaio
-Guatemala*
-23 aprile
+24 gennaio
+30 giugno
+19 settembre
+17 ottobre
+10 aprile
+13 gennaio
+4 agosto
+29 giugno
+21 marzo
+23 febbraio
+27 aprile
+10 gennaio
+23 luglio
+28 marzo
+21 settembre
+7 aprile
+2 maggio
+29 settembre
+26 settembre
+6 settembre
+8 novembre
+17 gennaio
+15 dicembre
+16 ottobre
+9 maggio
+
+3
+
 12
 
 Entrata in vigore
@@ -684,6 +686,7 @@ Entrata in vigore
 2003 A
 2002 A
 2003 A
+2006 A
 1993 A
 2003 A
 1989
@@ -691,6 +694,7 @@ Entrata in vigore
 1987
 1988
 2004 A
+2005 A
 1993 S
 1991
 2002 A
@@ -699,23 +703,30 @@ Entrata in vigore
 1985
 1984
 2004 A
+2006 A
 2004 A
 1986
+2007
 1994 A
 1989 A
 1998 A
 2003 A
+2004 A
 1982
 2003 A
 1992 S
 1997 A
 1991
+2004 A
 1996
+2006 A
+2003 A
 1994 A
 
 12 ottobre
 4 aprile
 30 maggio
+27 luglio
 3 settembre
 15 novembre
 6 maggio
@@ -723,6 +734,7 @@ Entrata in vigore
 22 ottobre
 21 gennaio
 18 febbraio
+10 giugno
 14 giugno
 6 ottobre
 23 febbraio
@@ -731,23 +743,33 @@ Entrata in vigore
 8 febbraio
 8 febbraio
 12 febbraio
+3 settembre
 29 luglio
 8 febbraio
+25 marzo
 27 maggio
 9 febbraio
 22 agosto
 27 aprile
+21 ottobre
 8 febbraio
 1° giugno
 8 ottobre
 26 ottobre
 6 ottobre
+8 dicembre
 16 febbraio
+14 gennaio
+15 novembre
 8 giugno
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 2003
 2002
 2003
+2006
 1993
 2003
 1989
@@ -755,6 +777,7 @@ Entrata in vigore
 1987
 1989
 2004
+2005
 1993
 1991
 2002
@@ -763,52 +786,25 @@ Entrata in vigore
 1987
 1987
 2004
+2006
 2004
 1987
+2007
 1994
 1989
 1998
 2003
+2004
 1987
 2003
 1991
 1997
 1991
+2004
 1996
+2007
+2003
 1994
-
-1991
-1981
-1989
-1991
-1991
-2002 A
-1988 A
-1991
-2002 A
-1985
-
-6 ottobre
-8 febbraio
-22 ottobre
-6 ottobre
-6 ottobre
-15 novembre
-27 novembre
-6 ottobre
-8 febbraio
-8 febbraio
-
-1991
-1987
-1989
-1991
-1991
-2002
-1988
-1991
-2002
-1987
 
 0.732.031
 
@@ -821,98 +817,107 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Guinea equatoriale
-Honduras
-India*
-Indonesia*
-Irlanda**
-Islanda
-Isole Marshall
-Israele*
-Italia* **
-Kenya
-Kuwait*
-Lettonia
-Libano
-Libia
-Liechtenstein
-Lituania
-Lussemburgo**
-Macedonia
-Madagascar
-Mali
-Malta
-Messico
-Moldova
-Monaco
-Mongolia
-Mozambico*
-Namibia
-Norvegia**
-Nuova Zelanda
-Oman*
-Paesi Bassi* **
-Pakistan*
-Panama
-Paraguay
-Perù*
-Polonia*
-Portogallo**
-Qatar*
-Regno Unito* **
-Guernesey
-Isola di Man
-Jersey
-Repubblica Ceca
-Romania*
-
-24 novembre
-28 gennaio
-12 marzo
-5 novembre
+Comunità europea dell’energia
+atomica (EURATOM)* ** 6 settembre
+Filippine
+22 settembre
+Finlandia**
+22 settembre
+Francia* **
 6 settembre
-18 giugno
-7 febbraio
-22 gennaio
+Georgia
+7 settembre
+Germania**
 6 settembre
-11 febbraio
-23 aprile
-6 novembre
-16 dicembre
-18 ottobre
-25 novembre
-7 dicembre
-6 settembre
-20 settembre
-28 ottobre
-7 maggio
+Ghana
 16 ottobre
-4 aprile
+Giamaica
+16 agosto
+Giappone
+28 ottobre
+Gibuti
+22 giugno
+Grecia**
+6 settembre
+Grenada
+9 gennaio
+Guatemala*
+23 aprile
+Guinea
+29 novembre
+Guinea equatoriale
+24 novembre
+Honduras
+28 gennaio
+India*
+12 marzo
+Indonesia*
+5 novembre
+Irlanda**
+6 settembre
+Islanda
+18 giugno
+Isole Marshall
+7 febbraio
+Israele*
+22 gennaio
+Italia* **
+6 settembre
+Kazakistan
+2 settembre
+Kenya
+11 febbraio
+Kuwait*
+23 aprile
+Lettonia
+6 novembre
+Libano
+16 dicembre
+Libia
+18 ottobre
+Liechtenstein
+25 novembre
+Lituania
+7 dicembre
+Lussemburgo**
+6 settembre
+Macedonia
+20 settembre
+Madagascar
+28 ottobre
+Mali
 7 maggio
+Malta
+16 ottobre
+Marocco
+23 agosto
+Messico
+4 aprile
+Moldova
+7 maggio
+Monaco
 9 agosto
+Mongolia
 28 maggio
-3 marzo
-2 ottobre
-15 agosto
-19 dicembre
-11 giugno
-6 settembre
-12 settembre
-1° aprile
-6 febbraio
-11 gennaio
-5 ottobre
-6 settembre
-9 marzo
-6 settembre
-11 dicembre
-11 dicembre
-11 dicembre
-24 marzo
-23 novembre
+Montenegro
+21 marzo
 
 Entrata in vigore
 
+1991
+1981
+1989
+1991
+2006 A
+1991
+2002 A
+2005 A
+1988 A
+2004 A
+1991
+2002 A
+1985
+2005 A
 2003 A
 2004 A
 2002 A
@@ -922,6 +927,7 @@ Entrata in vigore
 2003 A
 2002
 1991
+2005 A
 2002 A
 2004 A
 2002 A
@@ -934,30 +940,27 @@ Entrata in vigore
 2003 A
 2002 A
 2003 A
+2002
 1988 A
 1998 A
 1996 A
 1986
-2003 A
-2002 A
-1985
-2003 A
-2003 A
-1991
-2000 A
-1999
-1985
-1995 A
-1983
-1991
-2004 A
-1991
-1991
-1991
-1991
-1993 S
-1993
+2007 S
 
+6 ottobre
+8 febbraio
+22 ottobre
+6 ottobre
+7 ottobre
+6 ottobre
+15 novembre
+15 settembre
+27 novembre
+22 luglio
+6 ottobre
+8 febbraio
+8 febbraio
+29 dicembre
 24 dicembre
 27 febbraio
 11 aprile
@@ -967,6 +970,7 @@ Entrata in vigore
 9 marzo
 21 febbraio
 6 ottobre
+2 ottobre
 13 marzo
 23 maggio
 6 dicembre
@@ -979,30 +983,27 @@ Entrata in vigore
 27 novembre
 6 giugno
 15 novembre
+22 settembre
 4 maggio
 6 giugno
 8 settembre
 8 febbraio
-2 marzo
-1° novembre
-8 febbraio
-18 gennaio
-11 luglio
-6 ottobre
-12 ottobre
-1° maggio
-8 febbraio
-10 febbraio
-8 febbraio
-6 ottobre
-8 aprile
-6 ottobre
-6 ottobre
-6 ottobre
-6 ottobre
-1° gennaio
-23 dicembre
+3 giugno
 
+1991
+1987
+1989
+1991
+2006
+1991
+2002
+2005
+1988
+2004
+1991
+2002
+1987
+2005
 2003
 2004
 2002
@@ -1012,6 +1013,7 @@ Entrata in vigore
 2003
 2002
 1991
+2005
 2002
 2004
 2002
@@ -1024,29 +1026,12 @@ Entrata in vigore
 2003
 2002
 2003
+2002
 1988
 1998
 1996
 1987
-2003
-2002
-1987
-2004
-2003
-1991
-2000
-1999
-1987
-1995
-1987
-1991
-2004
-1991
-1991
-1991
-1991
-1993
-1993
+2006
 13
 
 0.732.031
@@ -1060,10 +1045,34 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Mozambico*
+Namibia
+Nauru
+Nicaragua
+Niger
+Nigeria
+Norvegia**
+Nuova Zelanda
+Oman*
+Paesi Bassi* **
+Pakistan*
+Palau
+Panama
+Paraguay
+Perù*
+Polonia*
+Portogallo**
+Qatar*
+Regno Unito* **
+Guernesey
+Isola di Man
+Jersey
+Repubblica Ceca
+Romania*
 Russia*
 Seychelles
 Senegal
-Serbia e Montenegro
+Serbia
 Slovacchia
 Slovenia
 Spagna* **
@@ -1073,15 +1082,38 @@ Svezia**
 Svizzera**
 Swaziland
 Tagikistan
+Tanzania
+Togo
 Tonga
 Trinidad e Tobago
 Tunisia
 Turchia*
-Ucraina
-Ungheria
-Uruguay
-Uzbekistan
+Turkmenistan
 
+3 marzo
+2 ottobre
+12 agosto
+10 dicembre
+19 agosto
+4 aprile
+15 agosto
+19 dicembre
+11 giugno
+6 settembre
+12 settembre
+24 aprile
+1° aprile
+6 febbraio
+11 gennaio
+5 ottobre
+6 settembre
+9 marzo
+6 settembre
+11 dicembre
+11 dicembre
+11 dicembre
+24 marzo
+23 novembre
 25 maggio
 13 agosto
 3 novembre
@@ -1095,20 +1127,42 @@ Uzbekistan
 9 gennaio
 17 aprile
 11 luglio
+24 maggio
+7 giugno
 24 gennaio
 25 aprile
 8 aprile
 27 febbraio
-9 agosto
-4 maggio
-24 ottobre
-9 febbraio
+7 gennaio
 
-*
-**
+14
 
 Entrata in vigore
 
+2003 A
+2002 A
+2005 A
+2004 A
+2004
+2007
+1985
+2003 A
+2003 A
+1991
+2000 A
+2007
+1999
+1985
+1995 A
+1983
+1991
+2004 A
+1991
+1991
+1991
+1991
+1993 S
+1993
 1983
 2003 A
 2003 A
@@ -1122,15 +1176,38 @@ Entrata in vigore
 1987
 2003 A
 1996 A
+2006 A
+2006 A
 2003 A
 2001 A
 1993 A
 1985
-1996 A
-1984
-2003 A
-1998 A
+2005 A
 
+2 marzo
+1° novembre
+11 settembre
+9 gennaio
+18 settembre
+4 maggio
+8 febbraio
+18 gennaio
+11 luglio
+6 ottobre
+12 ottobre
+24 maggio
+1° maggio
+8 febbraio
+10 febbraio
+8 febbraio
+6 ottobre
+8 aprile
+6 ottobre
+6 ottobre
+6 ottobre
+6 ottobre
+1° gennaio
+23 dicembre
 8 febbraio
 12 settembre
 3 dicembre
@@ -1144,15 +1221,38 @@ Entrata in vigore
 8 febbraio
 17 maggio
 10 agosto
+23 giugno
+7 luglio
 23 febbraio
 25 maggio
 8 maggio
 8 febbraio
-8 settembre
-8 febbraio
-23 novembre
-11 marzo
+6 febbraio
 
+2003
+2002
+2005
+2005
+2004
+2007
+1987
+2004
+2003
+1991
+2000
+2007
+1999
+1987
+1995
+1987
+1991
+2004
+1991
+1991
+1991
+1991
+1993
+1993
 1987
 2003
 2003
@@ -1166,19 +1266,62 @@ Entrata in vigore
 1987
 2003
 1996
+2006
+2006
 2003
 2001
 1993
 1987
+2005
+
+0.732.031
+
+Protezione fiscia delle materie nucleari – Conv.
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Ucraina
+Uganda
+Ungheria
+Uruguay
+Uzbekistan
+
+9 agosto
+10 dicembre
+4 maggio
+24 ottobre
+9 febbraio
+
+Entrata in vigore
+
+1996 A
+2003 A
+1984
+2003 A
+1998 A
+
+8 settembre
+10 gennaio
+8 febbraio
+23 novembre
+11 marzo
+
 1996
+2004
 1987
 2003
 1998
 
-Riserve e dichiarazioni
-Obiezioni
-Le riserve e dichiarazioni, ad eccezione dell’obiezione della Svizzera, non sono pubblicate nella RU. Il testo inglese può essere consultato sul sito internet dell’Agenzia internazionale dell’energia atomica (AIEA): www.iaea.org oppure ottenuto presso la Direzione
-del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+* Riserve e dichiarazioni.
+** Obiezioni.
+Le riserve e dichiarazioni, ad eccezione dell’obiezione della Svizzera, non sono pubblicate
+nella RU. Il testo inglese può essere consultato sul sito internet dell’Agenzia internazionale dell’energia atomica (AIEA): www.iaea.org oppure ottenuto presso la Direzione del
+diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 Obiezione
 Svizzera
@@ -1189,12 +1332,6 @@ alcune disposizioni di un trattato è escluso o modificato, non ne determina la 
 Repubblica islamica del Pakistan come una riserva di fatto.
 Secondo il diritto internazionale non sono ammesse riserve incompatibili con
 l’oggetto e lo scopo di un trattato. Il Governo della Svizzera ritiene che la suddetta
-14
-
-Protezione fiscia delle materie nucleari – Conv.
-
-0.732.031
-
 riserva dia adito a dubbi circa l’impegno della Repubblica islamica del Pakistan
 rispetto all’oggetto e allo scopo della Convenzione. Di conseguenza, la Svizzera formula un’obiezione a tale riserva.
 Questa obiezione non esclude l’entrata in vigore della Convenzione tra la Svizzera e
