@@ -4,8 +4,8 @@ sr: "0.814.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/802"
 title: "Protokoll von Kyoto vom 11. Dezember 1997 zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen (mit Anhängen)"
 lang: "de"
-version: "2006-05-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20060516/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20060516-de-pdf-a.pdf"
+version: "2007-03-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20070329/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20070329-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. Juni 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 9. Juli 2003
 Inkrafttreten für die Schweiz am 16. Februar 2005
 
-(Stand am 2. August 2006)
+(Stand am 2. September 2007)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des Rahmenübereinkommens der Vereinten Nationen über
@@ -1137,20 +1137,20 @@ Länder, die sich im Übergang zur Marktwirtschaft befinden.
 
 Klimaänderungen - Prot. von Kyoto
 
-Geltungsbereich am 16. Mai 20065
+Geltungsbereich am 2. September 20075
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Ägypten
 Albanien
 Algerien
 Antigua und Barbuda
 Äquatorialguinea
-Argentinien
+Argentinien**
 Armenien
 Aserbaidschan
 Äthiopien
@@ -1164,6 +1164,7 @@ Belize
 Benin
 Bhutan
 Bolivien
+Bosnien und Herzegowina
 Botsuana
 Brasilien
 Bulgarien
@@ -1183,8 +1184,6 @@ Ecuador
 El Salvador
 Eritrea
 Estland
-Europäische Gemeinschaft
-(EG/EU/EWG)*
 
 12. Januar
 2005
@@ -1205,7 +1204,8 @@ Europäische Gemeinschaft
 1999 B
 31. Januar
 2006 B
-22. Oktober 2001 B
+22. Oktober
+2001 B
 7. August
 2000 B
 26. August
@@ -1213,10 +1213,13 @@ Europäische Gemeinschaft
 31. Mai
 2002
 26. September 2003 B
-25. Februar 2002 B
+25. Februar
+2002 B
 26. August
 2002 B
 30. November 1999
+16. April
+2007 B
 8. August
 2003 B
 23. August
@@ -1225,7 +1228,8 @@ Europäische Gemeinschaft
 2002
 31. März
 2005 B
-18. Oktober 2001 B
+18. Oktober
+2001 B
 26. August
 2002
 30. August
@@ -1242,7 +1246,8 @@ Europäische Gemeinschaft
 2002
 25. Januar
 2005 B
-12. Februar 2002 B
+12. Februar
+2002 B
 12. März
 2002 B
 13. Januar
@@ -1250,115 +1255,104 @@ Europäische Gemeinschaft
 30. November 1998
 28. Juli
 2005 B
-14. Oktober 2002
+14. Oktober
+2002
 
 12. April
+2005
 30. Juni
+2005
 17. Mai
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
-31. Juli
+2005
+13. Juli
+2005
 16. Februar
+2005
 1. Mai
-16. Februar
-16. Februar
-24. November
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-29. Juni
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-25. April
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-26. Oktober
-16. Februar
-
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
 2006
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-
-31. Mai
-
 16. Februar
-
+2005
+16. Februar
+2005
+24. November 2005
+16. Februar
+2005
+16. Februar
+2005
+16. Februar
+2005
+16. Februar
+2005
+16. Februar
+2005
+15. Juli
+2007
+16. Februar
+2005
+16. Februar
+2005
+16. Februar
+2005
+29. Juni
+2005
+16. Februar
+2005
+16. Februar
+2005
+16. Februar
+2005
+16. Februar
+2005
+16. Februar
+2005
+16. Februar
+2005
+16. Februar
+2005
+16. Februar
+2005
+25. April
+2005
+16. Februar
+2005
+16. Februar
+2005
+16. Februar
+2005
+16. Februar
+2005
+26. Oktober
+2005
+16. Februar
 2005
 
 5
 
-2002
-
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 27
 
 0.814.011
 
-Schutz des ökologischen Gleichgewichts
-
 Vertragsstaaten
 
-Ratifikation
-Beitritt (B)
-
-In-Kraft-Treten
-
+Europäische Gemeinschaft
+(EG/EU/EWG)*
 Fidschi
 Finnland
 Frankreich*
+Gabun
 Gambia
 Georgien
 Ghana
@@ -1390,23 +1384,31 @@ Kenia
 Kirgisistan
 Kiribati*
 Kolumbien
+Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
 Korea (Süd-)
+Kroatien
 Kuba
 Kuwait
 Laos
-Lesotho
-Lettland
-Liberia
-Liechtenstein
-Litauen
+28
 
+Schutz des ökologischen Gleichgewichts
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+31. Mai
+2002
 17. September 1998
 31. Mai
 2002
 31. Mai
 2002
+12. Dezember 2006 B
 1. Juni
 2001 B
 16. Juni
@@ -1417,7 +1419,8 @@ Litauen
 2002 B
 31. Mai
 2002
-5. Oktober 1999
+5. Oktober
+1999
 7. September 2000 B
 18. November 2005 B
 5. August
@@ -1461,24 +1464,21 @@ Litauen
 2003 B
 7. September 2000 B
 30. November 2001 B
+12. Februar
+2007
 23. März
 2005 B
 27. April
 2005 B
 8. November 2002
+30. Mai
+2007
 30. April
 2002
 11. März
 2005 B
 6. Februar
 2003 B
-6. September 2000 B
-5. Juli
-2002
-5. November 2002 B
-3. Dezember 2004
-3. Januar
-2003
 
 16. Februar
 2005
@@ -1486,6 +1486,10 @@ Litauen
 2005
 16. Februar
 2005
+16. Februar
+2005
+12. März
+2007
 16. Februar
 2005
 16. Februar
@@ -1547,30 +1551,22 @@ Litauen
 2005
 16. Februar
 2005
+13. Mai
+2007
 21. Juni
 2005
 26. Juli
 2005
 16. Februar
 2005
+28. August
+2007
 16. Februar
 2005
 9. Juni
 2005
 16. Februar
 2005
-16. Februar
-2005
-16. Februar
-2005
-16. Februar
-2005
-3. März
-2005
-16. Februar
-2005
-
-28
 
 0.814.011
 
@@ -1581,8 +1577,15 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Lesotho
+Lettland
+Libanon
+Liberia
+Libyen
+Liechtenstein
+Litauen
 Luxemburg
 Madagaskar
 Malawi
@@ -1600,6 +1603,7 @@ Mikronesien
 Moldau
 Monaco
 Mongolei
+Montenegro
 Mosambik
 Myanmar
 Namibia
@@ -1620,15 +1624,17 @@ Panama
 Papua-Neuguinea
 Paraguay
 Peru
-Philippinen
-Polen
-Portugal
-Ruanda
-Rumänien
-Russland*
-St. Lucia
-St. Vincent und die Grenadinen
 
+6. September 2000 B
+5. Juli
+2002
+13. November 2006 B
+5. November 2002 B
+24. August
+2006 B
+3. Dezember 2004
+3. Januar
+2003
 31. Mai
 2002
 24. September 2003 B
@@ -1656,6 +1662,8 @@ St. Vincent und die Grenadinen
 27. Februar
 2006
 15. Dezember 1999 B
+4. Juni
+2007 B
 18. Januar
 2005 B
 13. August
@@ -1688,109 +1696,93 @@ St. Vincent und die Grenadinen
 27. August
 1999
 12. September 2002
-20. November 2003
-13. Dezember 2002
-31. Mai
-2002
-22. Juli
-2004 B
-19. März
-2001
-18. November 2004
-20. August
-2003
-31. Dezember 2004
 
 16. Februar
+2005
 16. Februar
+2005
+11. Februar
+2007
 16. Februar
+2005
+22. November 2006
+3. März
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
+16. Februar
+2005
+16. Februar
+2005
+16. Februar
+2005
+16. Februar
+2005
 20. Oktober
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 28. Mai
-16. Februar
-18. April
-16. Februar
-16. Februar
-16. Februar
-15. Dezember
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-10. März
-16. Februar
-16. Februar
-19. April
-16. Februar
-11. April
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-31. März
-
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
 2006
+16. Februar
 2005
+2. September 2007
+18. April
 2005
+16. Februar
 2005
+16. Februar
 2005
+16. Februar
 2005
+15. Dezember 2005
+16. Februar
 2005
+16. Februar
 2005
+16. Februar
 2005
+16. Februar
 2005
+10. März
 2005
+16. Februar
 2005
+16. Februar
 2005
+19. April
 2005
+16. Februar
 2005
+11. April
 2005
+16. Februar
 2005
+16. Februar
 2005
+16. Februar
 2005
+16. Februar
 2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
+16. Februar
 2005
 29
 
@@ -1803,22 +1795,33 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Philippinen
+Polen
+Portugal
+Ruanda
+Rumänien
+Russland*
 Salomoninseln
+Sambia
 Samoa
 Saudi-Arabien
 Schweden
 Schweiz
 Senegal
 Seychellen
+Sierra Leone
 Singapur
 Slowakei
 Slowenien
 Spanien
 Sri Lanka
-Sudan
+St. Lucia
+St. Vincent und die Grenadinen
 Südafrika
+Sudan
+Suriname
 Swasiland
 Syrien
 Tansania
@@ -1837,13 +1840,20 @@ Usbekistan
 Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
-Vereinigtes Königreich
-Guernsey
-Insel Man
-Vietnam
 
+20. November 2003
+13. Dezember 2002
+31. Mai
+2002
+22. Juli
+2004 B
+19. März
+2001
+18. November 2004
 13. März
 2003
+7. Juli
+2006
 27. November 2000
 31. Januar
 2005 B
@@ -1855,6 +1865,7 @@ Vietnam
 2001 B
 22. Juli
 2002
+10. November 2006 B
 12. April
 2006 B
 31. Mai
@@ -1864,9 +1875,13 @@ Vietnam
 31. Mai
 2002
 3. September 2002 B
-2. November 2004 B
+20. August
+2003
+31. Dezember 2004
 31. Juli
 2002 B
+2. November 2004 B
+25. September 2006 B
 13. Januar
 2006 B
 27. Januar
@@ -1901,89 +1916,94 @@ Vietnam
 2005 B
 26. Januar
 2005 B
-31. Mai
-2002
-4. April
-2006
-4. April
-2006
-25. September 2002
 
 16. Februar
+2005
 16. Februar
+2005
+16. Februar
+2005
+16. Februar
+2005
+16. Februar
+2005
+16. Februar
+2005
+16. Februar
+2005
+5. Oktober
+2006
+16. Februar
+2005
 1. Mai
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
+8. Februar
+2007
 11. Juli
+2006
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
+31. März
+2005
 16. Februar
+2005
+16. Februar
+2005
+24. Dezember 2006
 13. April
+2006
 27. April
+2006
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 19. Mai
+2005
 26. April
-16. Februar
-4. April
-4. April
-16. Februar
+2005
 
 30
-
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2006
-2005
-2005
-2005
-2005
-2005
-2005
-2006
-2006
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2006
-2006
-2005
 
 0.814.011
 
@@ -1994,27 +2014,72 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+Vereinigtes Königreich
+Bermudas
+Falklandinseln
+Gibraltar
+Guernsey
+Insel Man
+Jersey
+Kaimaninseln
+Vietnam
 Zypern
 
+31. Mai
+2002
+7. März
+2007
+7. März
+2007
+2. Januar
+2007
+4. April
+2006
+4. April
+2006
+7. März
+2007
+7. März
+2007
+25. September 2002
 16. Juli
+1999 B
+
+16. Februar
+7. März
+7. März
+2. Januar
+4. April
+4. April
+7. März
+7. März
+16. Februar
+16. Februar
 
 *
+**
 
 a
 b
 c
 d
 
-In-Kraft-Treten
-
-1999 B
-
-16. Februar
-
+2005
+2007
+2007
+2007
+2006
+2006
+2007
+2007
+2005
 2005
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
+Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
 Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
