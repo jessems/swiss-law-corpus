@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.110"
 title: "Regolamento dei dipendenti dello Stato"
 lang: "it"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/106969/it"
+version: "2007-03-30"
+source: "https://www.lexfind.ch/tolv/106970/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20292"
 format: "pdf"
 ---
@@ -97,7 +97,8 @@ sede di servizio è presso l’Istituto ove prestano la maggior parte della prop
 agevolazioni.
 3La modiﬁcazione della sede di servizio è di competenza del funzionario dirigente riservate le disposizioni
 dell’art. 6 LORD.
-Deroghe alla pubblicazione del bando di concorso
+Deroghe alla pubblicazione del bando
+di concorso
 1Il Consiglio di Stato può prescindere dalla pubblicazione del concorso per le funzioni dirigenti
 Art. 8
 direttamente subordinate al collegio o ai singoli Consiglieri di Stato.
@@ -130,12 +131,13 @@ soprannumerario, nella forma dell’incarico ai sensi degli articoli 15 e 16 LOR
 2Trascorso un periodo di veriﬁca di quattro mesi, il funzionario dirigente preavvisa l’integrazione in un posto
 vacante della propria unità o il mancato rinnovo dell’incarico.
 Valutazione periodica
+
 1La valutazione periodica degli impiegati è applicata al personale nominato ed a quello
 Art. 13
-
 incaricato, nella misura in cui il posto occupato sia previsto nel Piano dei posti autorizzati (PPA).
 2Ai docenti si applicano le disposizioni per i loro rispettivi ordini di scuola.
 3Il personale ausiliario non è sottoposto alla valutazione periodica.
+
 Obbligo di notifica e d’informazione
 1Tutti i dipendenti sono tenuti a notiﬁcare e a documentare ai servizi centrali i fatti rilevanti per il
 Art. 14
@@ -193,10 +195,11 @@ Art. 205)
 Il dipendente, in caso di malattia o di infortunio:
 a) deve avvertire immediatamente e mantenere informato il funzionario dirigente;
 b) non può frequentare locali o manifestazioni pubbliche;
-c) non può uscire dall’abitazione o dall’istituto di cura tra le 21.00 e le 07.00;
 
+c)
 d)
 
+non può uscire dall’abitazione o dall’istituto di cura tra le 21.00 e le 07.00;
 deve, se l’assenza supera tre giorni continuati (festivi compresi), esibire un certiﬁcato d'inabilità
 lavorativa su modulo uﬃciale redatto da un medico autorizzato ad esercitare in Svizzera. Gli impiegati
 dello Stato devono far pervenire, entro una settimana dall'inizio dell'assenza, il modulo uﬃciale alla
@@ -236,8 +239,8 @@ abilità lavorativa.
 L’assenza per malattia del dipendente che per decisione del Medico cantonale o dei medici di ﬁducia non è
 giustiﬁcata, è considerata arbitraria. Resta riservata la procedura disciplinare ai sensi degli art. 32 e segg.
 LORD.
-Servizio militare, di protezione civile e G+S; indennità perdita
-di guadagno (IPG)
+Servizio militare, di protezione civile e G+S;
+indennità perdita di guadagno (IPG)
 1In caso di servizio militare o di protezione civile obbligatorio, il dipendente deve avvertire il
 Art. 21
 funzionario dirigente non appena gli è nota la chiamata, producendo su richiesta l’ordine di marcia.
@@ -265,8 +268,8 @@ flessibile.
 2Ai docenti delle scuole cantonali, in caso di assenza per aﬀari personali autorizzata dal rispettivo
 funzionario dirigente, non viene eﬀettuata alcuna riduzione sullo stipendio per le assenze ﬁno ad un
 massimo di tre giorni, se nel corso dell’anno scolastico recuperano le ore perse d’insegnamento.
-Assenze arbitrarie
 
+Assenze arbitrarie
 Art. 25
 Le assenze arbitrarie sono computate sullo stipendio del mese successivo all’accertamento;
 sono riservate le sanzioni disciplinari previste dagli art. 32 e segg. LORD.
@@ -327,11 +330,10 @@ Congedi pagati
 1I congedi previsti dagli art. 46, 47 e 48 LORD non possono essere diﬀeriti. Se il fatto che crea
 Art. 31
 questo diritto si veriﬁca quando il dipendente è già assente, non è ammesso il recupero. Fanno eccezione
-le circostanze di cui all’art. 46 LORD lett. g) e h).
 
+le circostanze di cui all’art. 46 LORD lett. g) e h).
 2L’assenza deve essere notificata tempestivamente ai servizi centrali.
 3Il dipendente ha inoltre il diritto di assentarsi dal posto di lavoro il tempo strettamente necessario per
-
 partecipare ai funerali di un collega di lavoro o di un parente, a ispezioni militari o a comparse davanti ad
 autorità. In questi casi il permesso va chiesto al rispettivo funzionario dirigente.
 Congedi non pagati
@@ -389,8 +391,8 @@ più presto all’Autorità di nomina se le parti hanno raggiunto un accordo.
 Durata del diritto allo stipendio
 1Il diritto allo stipendio e ad eventuali indennità decorre dal giorno dell’entrata in funzione e non
 Art. 38
-dalla nomina o dal conferimento dell’incarico. I giorni festivi ed i sabati all’inizio del mese sono considerati
 
+dalla nomina o dal conferimento dell’incarico. I giorni festivi ed i sabati all’inizio del mese sono considerati
 giorni di servizio eﬀettivo per il dipendente che inizia eﬀettivamente il servizio il giorno lavorativo successivo
 al giorno festivo.
 2Esso si estingue al momento della cessazione del rapporto di impiego secondo l’art. 58 LORD.
@@ -453,11 +455,9 @@ a) In generale
 1La promozione consiste nel passaggio da una funzione ad un’altra di grado superiore, ivi
 Art. 42
 compresi i casi di funzioni alternative o, nell’ambito della medesima funzione, il passaggio nelle classi
+
 indicate tra parentesi.
-
-2L’avanzamento
-
-consiste nel passaggio da una classe alternativa all’altra nell’ambito della medesima
+2L’avanzamento consiste nel passaggio da una classe alternativa all’altra nell’ambito della medesima
 funzione.
 3La riclassiﬁcazione consiste nell’assegnazione di una nuova classe di stipendio ad una determinata
 funzione.
@@ -475,8 +475,8 @@ Art. 44
 Le prestazioni che integrano lo stipendio o la previdenza professionale sono negoziate, di volta in
 volta, dai servizi centrali e dall’Amministrazione della cassa pensioni con il dipendente interessato, sentito il
 rispettivo funzionario dirigente.
-Diritto allo stipendio in caso di assenza per malattia o
-infortunio
+Diritto allo stipendio in caso di assenza
+per malattia o infortunio
 1Per inizio del periodo biennale di assenza ai sensi dell’art. 23 LStip, si intende l’assenza
 Art. 45
 superiore ai 15 giorni consecutivi. Durante il periodo biennale tutte le assenze sono computate per stabilire
@@ -516,8 +516,8 @@ un posto di lavoro adeguato nel settore pubblico o privato.
 oﬀerto un posto di lavoro parzialmente adeguato. La riduzione tiene conto della presumibile diﬀerenza
 rispetto al posto precedentemente occupato.
 5La rendita di cui all’art. 18 cpv. 3 LStip è ridotta proporzionalmente al guadagno conseguito o presumibile,
-ﬁno ad un massimo del 50% di riduzione, quando il posto di lavoro oﬀerto è a tempo parziale oppure
 
+ﬁno ad un massimo del 50% di riduzione, quando il posto di lavoro oﬀerto è a tempo parziale oppure
 quando il dipendente o beneficiario intraprende un’attività indipendente.
 6Per posto di lavoro adeguato ai sensi dell’art. 18a LStip si intende quello conforme alle capacità e/o alle
 qualifiche professionali del dipendente.
@@ -552,9 +552,12 @@ Art. 53
 Quando il cambiamento di domicilio è imposto da esigenze di servizio, è concessa un’indennità
 per le spese effettive di trasloco fino ad un massimo di fr. 1000.—.
 Fumo
-Art. 54
-Il fumo da tabacco è vietato negli spazi a contatto con il pubblico e in linea di principio in quelli
-comuni. In quest’ambito l’Amministrazione promuove e sostiene adeguate misure positive.
+1
+Art. 5410)
+All’interno dell’Amministrazione cantonale e nei veicoli dello Stato è vietato fumare.
+2
+È permesso fumare solo negli appositi spazi fumatori, separati ﬁsicamente dal resto dell’ambiente,
+debitamente contrassegnati e adeguatamente ventilati.
 Protezione giuridica
 1Nell’ambito di un procedimento penale aperto contro dipendenti dello Stato e magistrati a
 Art. 55
@@ -577,9 +580,9 @@ protezione giuridica fissate nel Regolamento sulla polizia del 6 marzo 1990.
 Abrogazione delle disposizioni precedenti
 Art. 56
 È abrogato il Regolamento dei dipendenti dello Stato del 16 dicembre 1987 e le risoluzioni
+
 governative n. 3634 dell’11.5.1993 (B17), 7409 del 30.8.78 (C1), 5937 del 7.10.80 (C1), 3028 del 23.5.80
 (C4), 2862 del 10.5.88 (C4), 2864 del 10.5.88 (C4), 2863 del 10.5.88 (C4), 7805 dell’11.10.89 (C6), 949 del
-
 10.2.93 (C7), 2063 del 22.4.86 (C8), 3374 del 31.5.88 (C12), 2514 del 9.4.91 (C12), 6430 del 5.9.90 (C12),
 3696 del 14.5.88 (C13), 1709 del 29.3.83 (C14), 3802 del 15.6.88 (C17), 7215 del 4.9.91 (C50), 7860 del
 16.12.86 (C51), 10703 del 19.12.78 (C55), 4172 del 27.6.88 (C57), 778 del 24.2.87 (C60), 1785 del 1.4.80
@@ -594,7 +597,7 @@ l’aggiornamento.
 Per l’anno scolastico 2002-2003 la graduatoria per il passaggio dall’incarico ai posti di nomina liberi dei
 docenti cantonali in possesso dei requisiti richiesti viene allestita sulla base dei risultati alle prove di
 abllitazione. A parità di risultato fa stato (di regola) l’anzianità di servizio. Gli organi di preavviso e l’autorità
-di nomina tengono adeguatamente conto delle condizioni personali e di altre fondate ragioni.10)
+di nomina tengono adeguatamente conto delle condizioni personali e di altre fondate ragioni.11)
 Entrata in vigore
 Art. 58
 Il presente Regolamento viene pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi
@@ -640,5 +643,9 @@ Cpv. modificato dal R 21.6.2005; in vigore dal 1.1.2005 - BU 2005, 200.
 Art. modificato dal R 23.2.1999; in vigore dal 1.1.1999 - BU 1999, 64.
 
 10)
+
+Art. modificato dal R 27.3.2007; in vigore dal 30.3.2007 - BU 2007, 129.
+
+11)
 
 Cpv. introdotto dal R 7.5.2002; in vigore dal 1.9.2002 - BU 2002, 105.
