@@ -1,134 +1,91 @@
 ---
 jurisdiction: "TI"
 number: "811.410"
-title: "Regolamento sull’ interruzione della gravidanza"
+title: "Regolamento sull’interruzione della gravidanza"
 lang: "it"
-version: "1995-03-15"
-source: "https://www.lexfind.ch/tolv/121716/it"
+version: "2007-03-30"
+source: "https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/322"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21990"
-format: "pdf"
+format: "portal-html"
 ---
 
-6.3.1.3
 Regolamento
-sull’ interruzione della gravidanza
-(del 27 settembre 1994)
+
+sull’interruzione della gravidanza
+
+(del 27 marzo 2007)
+
 IL CONSIGLIO DI STATO
-DELLA REPUBBLICA E CANTONE DEL TICINO
+
+DELLA REPUBBLICA E CANTONE TICINO
+
 richiamati:
-l’ art. 120 del Codice penale svizzero 1) (CPS);
-l’ art. 17 della Legge di applicazione e complemento del Codice penale svizzero del 28 maggio 1941,
-modificazione del 20 giugno 1994,
-d e c i d e :
-Principio
-Art. 1
-Il parere specialistico per l’ interruzione della gravidanza, previsto dall’ art. 120 cpv. 1 del CPS,
-può essere rilasciato esclusivamente da medici che ricevono una autorizzazione generale, o da medici
-autorizzati caso per caso.
-Autorizzazione generale
-Art. 2
-L’ autorizzazione generale per il rilascio di pareri specialistici può essere concessa:
-a. ai medici specialisti FMH,
-b. ai medici generici autorizzati al libero esercizio della professione nel Cantone da almeno dieci anni.
-Autorizzazione generale d’ ufficio
-Art. 3
-Sono autorizzati d’ uﬃcio i primari e i capoclinica degli ospedali dell’ Ente ospedaliero cantonale
-(EOC) e dell’ Organizzazione sociopsichiatrica cantonale (OSC).
-Autorizzazione caso per caso
-Art. 4
-Se circostanze particolari lo giustiﬁcano, ogni medico in possesso dell’ autorizzazione al libero
-esercizio della professione da almeno cinque anni, che ne fa richiesta, può essere autorizzato al rilascio di
-un parere specialistico in un singolo caso particolare.
-Autorità competente per la concessione dell’ autorizzazione
-1Su istanza del medico interessato, il Medico cantonale è competente per concedere l’
-Art. 5
-autorizzazione generale o caso per caso al rilascio dei pareri specialistici menzionati agli articoli precedenti.
-2Nei casi previsti dall’ art. 4, i medici interessati devono inviare l’ istanza, caso per caso, senza menzionare
-il nome della richiedente; l’ istanza deve essere brevemente motivata; il Medico cantonale esamina l’
-istanza, entro 7 giorni.
-Obbligo di comunicazione
-Art. 6
-Il Medico cantonale è anche l’ autorità alla quale devono essere annunciate le interruzioni di
-gravidanza eseguite in caso di pericolo imminente per la vita o la salute della madre, secondo l’ art. 120
-cpv. 2 CPS.
-Elenco dei medici autorizzati
-1Il Medico cantonale allestisce annualmente un elenco dei medici in possesso di un’
-Art. 7
-autorizzazione generale al rilascio di pareri specialistici.
-2L’ elenco:
-a. è inviato ad ogni medico in possesso dell’ autorizzazione al libero esercizio della professione;
-b. è pubblicato annualmente sul Foglio ufficiale;
-c. può essere consultato nei reparti di ginecologia degli ospedali dell’ EOC, presso i servizi psico-sociali
-dell’ OSC, nei Centri di consulenza e di pianiﬁcazione familiare e nei Consultori matrimoniali e familiari;
-d. può essere ottenuto gratuitamente presso la Sezione sanitaria a Bellinzona.
-Interruzione della gravidanza:
-a) vigilanza
-1Il Medico cantonale vigila sull’ esecuzione delle interruzioni di gravidanza e può emanare
-Art. 8
-direttive ai medici ed alle strutture sanitarie che le eseguono.
-2Egli può organizzare, apposite occasioni di formazione destinate ai medici autorizzati ai sensi dell’ art. 2 ed
-agli operatori dei centri di consulenza.
 
-b) informazione
-1Il medico a cui è richiesta l’ interruzione di gravidanza deve fornire alla richiedente le
-Art. 9
-informazioni necessarie sulle conseguenze dell’ intervento.
-2Ove possibile, prima della domanda del parere specialistico, egli deve invitare la richiedente a rivolgersi
-agli appositi consultori di gravidanza e di pianificazione familiare.
-c) rifiuto dell’ esecuzione
-1Il medico a cui è richiesta l’ esecuzione dell’ interruzione della gravidanza ha diritto di riﬁutarla,
-Art. 10
-nonostante il parere specialistico favorevole, entro 3 giorni dalla sua ricezione.
-2Egli deve darne immediata comunicazione scritta alla paziente interessata ed al medico autore del parere
-specialistico.
-3E’ riservato l’ art. 18 della legge sulla promozione della salute e il coordinamento sanitario del 18 aprile
-1989 (Legge sanitaria).
-d) tariffe
-1Le tariﬀe per il parere specialistico e per l’ intervento d’ interruzione della gravidanza sono
-Art. 11
-quelle riconosciute in base alle convenzioni collettive stipulate con la Federazione delle casse malati.
-2Non sono permesse richieste di pagamenti anticipati.
-e) comunicazione e statistica
-1I medici con un’ autorizzazione generale (artt. 2 e 3) sono tenuti a comunicare annualmente al
-Art. 12
-Medico cantonale il numero dei pareri specialistici rilasciati.
-2I medici che eseguono le interruzioni di gravidanza e gli ospedali e le cliniche dove esse vengono
-effettuate, sono tenuti a comunicare annualmente al Medico cantonale il numero degli interventi.
-3Le comunicazioni prescritte ai cpv. 1 e 2 devono essere fornite in modo anonimo mediante l’ apposito
-formulario allestito dal Medico cantonale.
-4Il Medico cantonale pubblica annualmente una statistica delle interruzioni di gravidanza nel rendiconto d’
-attività del suo Ufficio.
-Rinuncia
-1I medici, che sono stati autorizzati al rilascio di pareri specialistici (art. 2), possono in ogni
-Art. 13
-momento rinunciare all’ autorizzazione dandone tempestiva comunicazione al Medico cantonale.
-2Essi hanno diritto di essere stralciati dall’ apposito elenco (art. 7) con la prima pubblicazione successiva
-alla rinuncia.
-Revoca dell’ autorizzazione
-Art. 14
-Il Medico cantonale, sentita la Commissione di vigilanza, prevista dagli artt. 24 e 25 della Legge
-sanitaria, può revocare un’ autorizzazione concessa in base agli artt. 2, 3 e 4 in caso di abuso da parte del
-titolare.
-Ricorsi
-1Contro la decisione del Medico cantonale di diniego o di revoca dell’ autorizzazione può essere
-Art. 15
-interposto ricorso al Consiglio di Stato.
-2Contro la decisione del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo, Lugano.
-3La procedura è retta dalla legge di procedura per le cause amministrative.
-Abrogazione
-Art. 16
-Il presente regolamento abroga il regolamento di esecuzione dell’ art. 17, della Legge 28 maggio
-1941, riveduto il 2 febbraio 1945, circa la designazione del medico specialista, giusta l’ art. 120 CPS per l’
-interruzione della gravidanza, del 1° giugno 1945.
-Entrata in vigore
-1Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-Art. 17
-2Esso entra in vigore il 15 marzo 1995 unitamente all’ art. 17 della Legge di applicazione e complemento del
-CPS del 28 maggio 1941, modificazione del 20 giugno 1994.
+- gli art. 119 e 120 del Codice penale svizzero (CPS);
+- gli art. 22 e 26 della Legge sulla promozione della salute e il coordinamento sanitario del 18 aprile 1989;
+- la decisione presa dal Gran Consiglio il 24 gennaio 2005 con l’accoglimento della mozione «Consultori di gravidanza: uno strumento di prevenzione e di aiuto indispensabile»;
 
-Pubblicato nel BU 1995, 37.
+decreta:
 
-Note:
-1)
+###### Art. 1 Scopo
 
-RS 311.0
+Il presente Regolamento ha lo scopo di disciplinare le disposizioni del Codice Penale Svizzero relative all’interruzione non punibile della gravidanza. Esso definisce le autorità competenti in questa materia e precisa le procedure.
+
+###### Art. 2 Autorizzazione
+
+<sup>1</sup> Sono autorizzati d’ufficio a praticare l’interruzione della gravidanza e a fornire la relativa consulenza approfondita:
+
+- a) i medici in possesso del titolo federale di perfezionamento, o di quello estero riconosciuto, in ginecologia e ostetricia, autorizzati all’esercizio della professione nel Cantone, e
+- b) gli istituti di cura autorizzati a esercitare a carico dell’assicurazione obbligatoria contro le malattie (LAMal), con mandato di prestazione in ginecologia.
+
+<sup>2</sup> Il Medico cantonale può, in casi particolari, concedere autorizzazioni ad altri medici e istituti di cura, purché siano adempiti i requisiti di qualità necessari.
+
+###### Art. 3 Interruzione dopo la 12ma settimana
+
+<sup>1</sup> Il giudizio del medico che giustifica l’esecuzione di un’interruzione di gravidanza, al fine di evitare alla gestante un pericolo di un grave danno fisico o di una grave angustia psichica (art. 119 cpv. 1 CPS), è formulato per iscritto e dev’essere conservato quale parte della cartella sanitaria.
+
+<sup>2</sup> Solo i medici autorizzati in base all’articolo 2 possono emettere questo giudizio.
+
+###### Art. 4 Vigilanza e formazione
+
+<sup>1</sup> Il Medico cantonale vigila sull’esecuzione delle interruzioni di gravidanza e può emanare direttive ai medici ed agli istituti sanitari che le eseguono.
+
+<sup>2</sup> Egli può organizzare appositi corsi di formazione e aggiornamento destinati ai medici autorizzati ai sensi dell’ art. 2 ed agli operatori dei centri di consulenza.
+
+###### Art. 5 Informazione e consulenza
+
+<sup>1</sup> Il Dipartimento della sanità e della socialità assicura che alle gestanti sia garantita un’informazione scritta (opuscolo informativo) sulle pertinenti disposizioni legali, sui rischi medici dell’intervento, sulle alternative all’interruzione di gravidanza e sugli aiuti materiali e morali forniti da enti pubblici e privati.
+
+<sup>2</sup> Ogni medico autorizzato a praticare l’interruzione di gravidanza come pure le strutture socio-sanitarie pubbliche competenti, in particolare i Centri di pianificazione familiare, devono offrire alla gestante una consulenza adeguata a complemento e sostegno dell’opuscolo informativo.
+
+###### Art. 6 Opuscolo informativo (art. 120 cpv. 1 lett. b CPS)
+
+<sup>1</sup> Il Medico cantonale è responsabile per l’allestimento dell’opuscolo informativo.
+
+<sup>2</sup> Per la preparazione dello stesso egli si avvale della Commissione cantonale prevista dalla Legge d’applicazione della legge federale sui consultori di gravidanza.
+
+<sup>3</sup> L’opuscolo informativo deve essere redatto in una lingua comprensibile per le gestanti dei principali gruppi linguistici presenti sul territorio cantonale.
+
+###### Art. 7 Statistica
+
+<sup>1</sup> Il medico che esegue un’interruzione della gravidanza deve tempestivamente annunciarla al Medico cantonale, conformemente all’art. 119 cpv. 5 CPS e secondo le modalità stabilite tramite Direttiva.
+
+<sup>2</sup> Il Medico cantonale pubblica annualmente la statistica delle interruzioni di gravidanza nel rendiconto d’attività del suo Ufficio e ne promuove la diffusione.
+
+###### Art. 8 Revoca
+
+<sup>1</sup> In caso di grave o ripetuta inadempienza dei propri obblighi da parte del medico, il Medico cantonale, sentita la Commissione di vigilanza (art. 21 Legge sanitaria), può revocarne l’autorizzazione fondata sull’art. 2.
+
+<sup>2</sup> Contro la decisione di revoca è dato ricorso al Consiglio di Stato; contro le decisioni di quest’ultimo è dato ricorso al Tribunale cantonale amministrativo. Il ricorso non ha effetto sospensivo.
+
+###### Art. 9 Abrogazione
+
+Il Regolamento sull’interruzione della gravidanza del 27 settembre 1994 è abrogato.
+
+###### Art. 10 Entrata in vigore
+
+Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.[^1]
+
+[Bild]Pubblicato nel BU **2007**, 127 e 131.
+
+[^1]: Entrata in vigore: 30 marzo 2007 - BU 2007, 128.
