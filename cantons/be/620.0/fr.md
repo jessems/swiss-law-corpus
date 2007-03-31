@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "620.0"
 title: "Gesetz über die Steuerung von Finanzen und Leistungen"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/111228/fr"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/111233/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20711"
 format: "pdf"
 ---
@@ -1721,22 +1721,21 @@ financière dans les lois, décrets, ordonnances et autres actes législatifs av
 dispositions d'exécution.
 Art. 90
 Comptes rendus et évaluation
-1 Pendant cinq ans à compter de l'entrée en vigueur de la présente loi, le Conseil-exécutif présente au
+1 Le Conseil-exécutif présente au Grand Conseil, chaque année au plus tard jusqu’en 2013 inclus, un
 
-Grand Conseil un rapport annuel rendant compte de la progression de la généralisation de NOG 2000 et
-du montant des coûts directement imputables à cette dernière.
+rapport rendant compte de la progression de la généralisation de NOG 2000. [Teneur du 4. 9. 2006]
 2 Le dernier rapport contiendra une appréciation générale critique de la réforme de l'administration, du
 
 nouveau modèle de pilotage et des bases légales présentée sous l'angle des sciences administratives, de
 l'économie d'entreprise et du droit. Si nécessaire, le Conseil-exécutif présentera au Grand Conseil dans le
 même temps un projet de révision de la législation.
-3 Dans la cinquième année qui suit l'entrée en vigueur de la présente loi, le Bureau du Grand Conseil
+3 Le Bureau du Grand Conseil présente au Grand Conseil, au plus tard en 2013, un rapport dans lequel il
 
-présente au Grand Conseil un rapport dans lequel il se livre à l'analyse critique de l'ensemble des
-réformes parlementaires entraînées par NOG 2000 ainsi que des bases légales, sous l'angle des sciences
-administratives, de la gestion et du droit. Si nécessaire, le Bureau du Grand Conseil présente en même
-temps au Grand Conseil un projet de révision de la législation. Le rapport et les propositions sont
-harmonisés avec ce que présentera le Conseil-exécutif conformément à l'alinéa 2. [Introduit le 9. 2. 2004]
+se livre à l’analyse critique de l’ensemble des réformes parlementaires entraînées par NOG 2000 ainsi que
+des bases légales, sous l’angle des sciences administratives, de la gestion et du droit. Si nécessaire, le
+Bureau du Grand Conseil présente en même temps au Grand Conseil un projet de révision de la
+législation. Le rapport et les propositions sont harmonisés avec ce que présentera le Conseil-exécutif
+conformément à l’alinéa 2. [Teneur du 4. 9. 2006]
 8. Dispositions finales
 Art. 91
 Modification d'actes législatifs
@@ -1796,6 +1795,8 @@ au chiffre 3, toutes les autres dispositions de la LFP entreront en vigueur le 1
 Appendice
 26.3.2002 L
 ROB 03–115; en vigueur dès le 1. 1. 2004 et le 1. 1. 2005
-Modification
+Modifications
 9.2.2004 L
 ROB 04–48 (II.); L sur le Grand Conseil (LGC); en vigueur dès le 1. 1. 2005
+4.9.2006 L
+ROB 07–36 ; en vigueur dès le 1. 4. 2007
