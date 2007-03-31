@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "544.320"
 title: "Ausführungsbestimmungen zum kantonalen Gesetz über Ergänzungsleistungen"
 lang: "it"
-version: "1971-01-01"
-source: "https://www.lexfind.ch/tolv/44704/it"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/44709/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8308"
 format: "pdf"
 ---
@@ -14,12 +14,13 @@ emanate dal Governo il 15 marzo 1971
 ai sensi dell'art. 8 cpv. 2 della legge del 27 marzo 1966 1
 Art.
 
-1
+1 2
 
 Richiesta di una prestazione
 
 Hanno facoltà di presentare la richiesta di prestazione sull'apposito modulo l'avente diritto, il suo rappresentante legale, il
-coniuge, i parenti consanguinei in linea ascendente e discendente, i fratelli, le sorelle e le autorità pauperili e tutorie.
+coniuge, il partner registrato, i parenti consanguinei in linea ascendente e discendente, i fratelli, le sorelle e le autorità
+pauperili e tutorie.
 Art.
 
 2
@@ -81,8 +82,8 @@ Art.
 Entrata in vigore
 
 Le presenti disposizioni di attuazione entrano in vigore con effetto retroattivo il 1o gennaio 1971, una volta approvate
-dalla competente autorità federale. 2 Sono contemporaneamente abrogate le disposizioni di attuazione della legge
-cantonale sulle prestazioni complementari, emanate il 22 marzo 1966 3 e rivedute il 14 aprile 1969. 4
+dalla competente autorità federale. 3 Sono contemporaneamente abrogate le disposizioni di attuazione della legge
+cantonale sulle prestazioni complementari, emanate il 22 marzo 1966 4 e rivedute il 14 aprile 1969. 5
 Note finali
 1
 
@@ -90,12 +91,17 @@ CSC 544.300
 
 2
 
-Approvate dal Dipartimento federale dell'interno il 31 mar. 1971
+Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge federale sull'unione domestica registrata
+di coppie omosessuali, art. 1, n. 6, AGS 2007, 1032; entrato in vigore il 1° apr. 2007.
 
 3
 
-RC 1966, 154
+Approvate dal Dipartimento federale dell'interno il 31 mar. 1971
 
 4
+
+RC 1966, 154
+
+5
 
 RC 1970, 195 (art. 7)
