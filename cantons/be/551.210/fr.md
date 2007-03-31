@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "551.210"
 title: "Einführungsverordnung zum Bundesgesetz über Massnahmen zur Wahrung der inneren Sicherheit"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/130527/fr"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/130534/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23194"
 format: "pdf"
 ---
@@ -33,7 +33,7 @@ Autorité compétente
 
 a
 
-une interdiction de périmètre au sens de l’article 24b LMS [RS 120]I et de l’article 21c OMSI [RS
+une interdiction de périmètre au sens de l’article 24b LMSI [RS 120] et de l’article 21c OMSI [RS
 120.2],
 
 b
@@ -53,12 +53,16 @@ L’examen des décisions prises en vertu de l'article 2, alinéa 1, lettre c es
 juin 1997 sur la police (LPol) [RSB 551.1].
 Art. 4
 Entrée en vigueur et limitation
-La présente ordonnance entre en vigueur avec effet rétroactif au 1er janvier 2007. Sa validité est limitée
-au 31 décembre 2009.
+La présente ordonnance entre en vigueur avec effet rétroactif au 1er avril 2007 [Teneur du 16. 5. 2007] . Sa
+validité est limitée au 31 décembre 2009.
 Berne, le 24 janvier 2007
 Au nom du Conseil-exécutif,
 le président: Luginbühl
 le chancelier: Nuspliger
 Appendice
-24.1.2007 O
+24.1.2007 Oi
 ROB 07–28; en vigueur dès le 1. 1. 2007
+Modification
+
+16.5.2007 Oi
+ROB 07–66; en vigueur dès le 1. 4. 2007

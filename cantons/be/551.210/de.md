@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "551.210"
 title: "Einführungsverordnung zum Bundesgesetz über Massnahmen zur Wahrung der inneren Sicherheit"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/130527/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/130534/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23194"
 format: "pdf"
 ---
@@ -16,9 +16,9 @@ Einführungsverordnung
 zum Bundesgesetz über Massnahmen zur Wahrung der inneren
 Sicherheit (EV BWIS)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 88 Absatz 3 der Kantonsverfassung [BSG 101.1] und, auf das Bundesgesetz vom 21.
-März 1997 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS [SR 120]) sowie und die
-Verordnung vom 27. Juni 2001 über Massnahmen zur Wahrung der inneren Sicherheit (VWIS [SR 120.2]),
+gestützt auf Artikel 88 Absatz 3 der Kantonsverfassung [BSG 101.1], auf das Bundesgesetz vom 21. März
+1997 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS [SR 120]) und die Verordnung vom
+27. Juni 2001 über Massnahmen zur Wahrung der inneren Sicherheit (VWIS [SR 120.2]),
 auf Antrag der Polizei- und Militärdirektion,
 beschliesst:
 
@@ -58,4 +58,4 @@ Der Präsident: Luginbühl
 Der Staatsschreiber: Nuspliger
 Anhang
 24.1.2007 EV
-BAG 07–28, in Kraft am 1. 4. 2007
+BAG 07–28, in Kraft am 1. 1. 2007
