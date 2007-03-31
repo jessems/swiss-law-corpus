@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/556"
 title: "Ordonnance du 4 décembre 2000 sur la Commission nationale d'éthique dans le domaine de la médecine humaine (OCNE)"
 short: "OCNE"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/556/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-556-20010101-fr-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/556/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-556-20070401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ Ordonnance
 sur la Commission nationale d’éthique
 dans le domaine de la médecine humaine
 
-814.903
+810.113
 
 (OCNE)
-du 4 décembre 2000 (Etat le 28 décembre 2000)
+du 4 décembre 2000 (Etat le 1er avril 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 28 de la loi fédérale du 18 décembre 1998 sur la procréation médicalement
@@ -71,21 +71,22 @@ Collaboration
 1 La commission collabore, si nécessaire, avec d’autres commissions d’éthique, avec
 
 des offices, des organisations et des particuliers.
+
+RO 2000 3079
+1
+RS 810.11
+
+1
+
+810.113
+
+Médecine et dignité humaine
+
 2 Elle collabore de manière particulièrement étroite avec:
 
 a.
 
 la Commission fédérale d’experts pour la sécurité biologique;
-
-RO 2000 3079
-1
-RS 814.90
-
-1
-
-814.903
-
-Protection de l'équilibre écologique
 
 b.
 
@@ -94,8 +95,9 @@ non humain;
 
 c.
 
-la Commission fédérale des principes de l’assurance-maladie.
+la Commission fédérale des principes de l’assurance-maladie;
 
+d.2 la Commission d’experts pour l’analyse génétique humaine.
 Art. 3
 
 Rapport annuel
@@ -106,10 +108,14 @@ Art. 4
 Statut
 
 1 La commission s’acquitte de ses tâches de manière indépendante.
-2 Les membres de la commission exercent leur fonction personnellement et de manière indépendante.
-3 La commission est rattachée administrativement à l’Office fédéral de la santé pu-
+2 Les
 
-blique.
+membres de la commission exercent leur fonction personnellement et de
+manière indépendante.
+
+3 La commission est rattachée administrativement à l’Office fédéral de la santé
+
+publique.
 
 Section 2
 
@@ -141,9 +147,22 @@ des professionnels d’autres domaines (p. ex. des sciences naturelles, du
 droit, des sciences sociales, de l’économie).
 
 2 Divers courants éthiques doivent être représentés au sein de la commission.
-3 Les deux sexes, les langues et les groupes d’âge doivent être représentés équitablement au sein de la commission.
+3 Les deux sexes, les langues et les groupes d’âge doivent être représentés équita-
+
+blement au sein de la commission.
+
+2
+
+2
+
+Introduite par l’art. 37 ch. 1 de l’O du 14 fév. 2007 sur l’analyse génétique humaine,
+en vigueur depuis le 1er avril 2007 (RS 810.122.1).
+
+Commission nationale d’éthique dans le domaine de la médecine humaine
 
 Art. 7
+
+810.113
 
 Nomination et durée de la fonction
 
@@ -151,10 +170,6 @@ Nomination et durée de la fonction
 
 pour une durée de quatre ans.
 2 La durée totale de la fonction est limitée à 12 ans.
-
-2
-
-Commission nationale d’éthique dans le domaine de la médecine humaine
 
 Section 3
 
@@ -164,13 +179,11 @@ Art. 8
 
 Constitution et fonctionnement
 
-814.903
-
 1 La commission se constitue elle-même après son institution.
 2 Elle prévoit son organisation et sa méthode de travail dans un règlement.
 3 Elle peut, dans les limites du crédit octroyé, charger des personnes extérieures à la
-commission de l’élaboration d’expertises.
 
+commission de l’élaboration d’expertises.
 Art. 9
 
 Rapports avec des offices
@@ -184,9 +197,9 @@ Confidentialité
 
 décider de les rendre publics.
 2 Les membres de la commission et toutes les personnes auxquelles la commission
+
 fait appel pour accomplir sa tâche sont tenus au secret de fonction, sauf dans les cas
 où le Département fédéral de l’intérieur les en libère expressément.
-
 Art. 11
 
 Publications
@@ -208,17 +221,23 @@ Conseil fédéral et les services qui lui sont subordonnés sont autorisés, si
 l’intérêt des autorités l’exige, à utiliser les travaux réalisés par les membres de la
 commission dans le cadre des activités de cette dernière, même si ces travaux sont
 protégés par le droit d’auteur.
-2 Le droit d’utilisation comprend notamment la reproduction, la publication, la diffusion, la traduction ainsi que l’enregistrement sur support informatique et
+
+2 Le droit d’utilisation comprend notamment la reproduction, la publication, la dif-
+
+fusion, la traduction ainsi que l’enregistrement sur support informatique et
 l’archivage sur microfilm.
-3 L’auteur du document ne peut faire valoir son droit à une indemnité supplémentaire que si son document est utilisé à des fins commerciales.
 
 3
 
-814.903
+810.113
+
+Médecine et dignité humaine
+
+3 L’auteur du document ne peut faire valoir son droit à une indemnité supplémen-
+
+taire que si son document est utilisé à des fins commerciales.
 
 Section 4
-
-Protection de l'équilibre écologique
 
 Secrétariat
 
@@ -231,7 +250,9 @@ sur le plan administratif, il est subordonné à l’Office fédéral de la sant
 ces et avec des organisations suisses et étrangères et fait fonction de service de
 presse et d’information.
 3 Il accomplit les tâches administratives et apporte son soutien à la commission, en
-particulier pour l’organisation de manifestations publiques et l’information du public.
+
+particulier pour l’organisation de manifestations publiques et l’information du
+public.
 
 Section 5
 
@@ -243,7 +264,7 @@ Art. 14
 ral de l’intérieur.
 2 Les membres de la commission et les autres personnes perçoivent des indemnités
 
-calculées sur la base de l’ordonnance du 12 décembre 1996 sur les indemnités journalières et sur les autres indemnités versées aux membres des commissions extraparlementaires2.
+calculées sur la base de l’ordonnance du 12 décembre 1996 sur les indemnités journalières et sur les autres indemnités versées aux membres des commissions extraparlementaires3.
 
 Section 6
 
@@ -252,7 +273,7 @@ Entrée en vigueur
 Art. 15
 La présente ordonnance entre en vigueur le 1er janvier 2001.
 
-2
+3
 
 4
 
