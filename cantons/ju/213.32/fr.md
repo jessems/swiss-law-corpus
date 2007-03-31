@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "213.32"
 title: "Loi sur les mesures d'assistance et la privation de liberté"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/46319/fr"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/46321/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8668"
 format: "pdf"
 ---
@@ -750,24 +750,28 @@ fonctionnement, les droits et devoirs des pensionnaires et les mesures
 disciplinaires; ce règlement est soumis à l'approbation du Département de la
 Justice.
 
-Séjour en
-établissement
+But du séjour en
+établissement et
+mesures de
+contrainte15)
 
 Art. 69 1 Dans la mesure du possible, le séjour en établissement doit avoir
 pour effet d'aider la personne en cause à retrouver son indépendance.
 2
 
-La direction de l'établissement administre à la personne placée le traitement
-qu'elle juge adéquat.
+L'isolement, la contention, la limitation des contacts avec l'extérieur, de
+même que le traitement médicamenteux peuvent être ordonnés, à titre de
+mesures de contrainte, aux conditions des articles 28a et 28b de la loi
+sanitaire17).15)
+
+12
+
+213.32
 
 Congés
 
 Art. 70 La direction de l'établissement détermine librement si la personne
 placée peut bénéficier de congés.
-
-12
-
-213.32
 
 Réintégration
 
@@ -779,6 +783,16 @@ particulières si elle a lieu dans les trois semaines.
 Passé ce délai, la personne en cause ne peut être réadmise en
 établissement que si une telle décision privative de liberté est prise
 conformément à la présente loi.
+Mesures
+d'urgence
+ordonnées par
+le médecin
+
+Art. 71a16) Un médecin appelé à intervenir pour ordonner une mesure de
+privation de liberté à des fins d'assistance en cas de péril en la demeure peut
+imposer des mesures de contrainte au sens de l'article 69, alinéa 2, lorsque
+l'urgence l'exige, notamment aux fins du transfert du patient en établissement.
+
 Concours de la
 police
 
@@ -788,18 +802,10 @@ Art. 72 En cas de nécessité, l'exécution d'une mesure de privation de libert�
 Surveillance des
 établissements
 
-Art. 73 1 Le Gouvernement nomme une commission, composée notamment
-d'un médecin, d'un juriste et d'un travailleur social, en vue de la surveillance
-des établissements où sont exécutées des mesures privatives de liberté.
-2
+Art. 7315) La surveillance des établissements où sont exécutées des mesures
+de privation de liberté à des fins d'assistance incombe à la commission de
+surveillance des droits des patients.
 
-La commission veille notamment à ce que les droits reconnus aux
-personnes internées par la présente loi et les textes d'application soient
-respectés dans l'établissement.
-3
-
-Pour le surplus, la composition, le fonctionnement et les tâches de cette
-commission sont réglés par le Gouvernement.
 Registre
 
 Art. 74 1 L'autorité tutélaire et le Département de la Justice tiennent un
@@ -1027,6 +1033,14 @@ Texte inséré dans ledit décret
 14)
 Nouvelle teneur selon le ch. lX de la loi du 22 novembre 2006 modifiant les actes législatifs
 liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
+15)
+Nouvelle teneur selon la section 3 de la loi du 20 décembre 2006 sur les droits des
+patients (RSJU 810.02), en vigueur depuis le 1er avril 2007
+16)
+Introduit par la section 3 de la loi du 20 décembre 2006 sur les droits des patients (RSJU
+810.02), en vigueur depuis le 1er avril 2007
+17)
+RSJU 810.01
 2)
 
 17
