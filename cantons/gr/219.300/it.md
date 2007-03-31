@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "219.300"
 title: "Verordnung über die Gebühren für Verrichtungen beim Erbgang"
 lang: "it"
-version: "1997-08-26"
-source: "https://www.lexfind.ch/tolv/48746/it"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/48751/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9199"
 format: "pdf"
 ---
@@ -59,38 +59,49 @@ Art.
 6
 
 Testamenti:
-1.
-2.
 
 franchi
 
-Ricezione, registrazione e conservazione di un
-testamento
+1.
 
-da 35.– a 100.–
+Ricezione, registrazione e conservazione di
+un testamento da 35.– a 100.–
 
-Redazione per iscritto e registrazione a protocollo di un
-testamento orale
+2.
 
-da 180.– a 700.–
+Redazione per iscritto e registrazione a
+protocollo di un testamento orale da
 
 3.
 
-Comunicazione della nomina e esecutore testamentario 35.–
+Comunicazione della nomina e esecutore
+testamentario
+35.–
 
 4.
 
 Pubblicazione di un testamento
 
-da 20.– a 100.–
-
 5.
 
-Comunicazione scritta di un testamento ai beneficati
-
-da 180.– a 550.–
+Comunicazione scritta di un testamento ai
+beneficati da 180.– a 550.–
 
 Art.
+
+da
+
+180.–
+
+20.–
+
+a
+
+a
+
+700.–
+
+100.–
 
 7 5
 
@@ -102,91 +113,129 @@ franchi
 
 Ordine di apposizione dei sigilli
 
-35.–
-
 2.
 
 Apposizione dei sigilli
-
-da 100.– a 350.–
 
 3.
 
 Ordine di compilare l'inventario assicurativo
 
-da 100.– a 350.–
-
 4.
 
 Ordine di amministrazione dell'eredità
 
+da
+
 35.–
+
+100.–
+
+a
+
+350.–
+da
+35.–
+
+100.–
+
+a
+
+350.–
 
 5.
 
 Amministrazione dell'eredità, per ora di lavoro
 
-da 50.– a 110.–
+da
 
-In caso di un valore d'eredità superiore a 100 000
-franchi può essere chiesto oltre all'onorario 1/00 del
-valore in più, salvi l'articolo 4 capoverso 2 di
-quest'ordinanza e le tariffe delle categorie professionali.
+50.–
+
+In caso di un valore d'eredità superiore a
+100 000 franchi può essere chiesto oltre
+all'onorario 1/00 del valore in più, salvi
+l'articolo 4 capoverso 2 di quest'ordinanza
+e le tariffe delle categorie professionali.
 6.
 
 Diffida agli eredi di annunciarsi
 
-da 50.– a 550.–
+da
+
+50.–
 
 7.
 
-Ricezione e registrazione a protocollo della rinuncia
-
+Ricezione e registrazione a protocollo della
+rinuncia
 35.–
 
 8.
 
-Notificazione della rinuncia al coniuge superstite
+6 Notificazione della rinuncia al coniuge
 
-35.–
+a
 
+550.–
+
+superstite o al partner registrato superstite
 9.
 
-Interpellazione degli eredi del grado susseguente
-
-da 35.– a 180.–
+Interpellazione degli eredi del grado
+susseguente da 35.– a 180.–
 
 10.
 
 Proroga del termine
 
-da 35.– a 100.–
-
 11.
 
-Invito all'amministrazione dell'eredità di farne la
-consegna
-
+Invito all'amministrazione dell'eredità di
+farne la consegna
 35.–
+
+12.
 
 Dichiarazione di successione
 
-da 35.– a 900.–
+da
 
-12.
+35.–
+
+a
+
+da
+
+35.–
+
+100.–
+
+35.–
+
+a
+
+900.–
 
 (secondo le difficoltà di accertare gli eredi)
 Art.
 
-8 6
+8 7
 
 Beneficio d'inventario:
 1.
 
-Ricezione della domanda di beneficio d'inventario e
-ordine di compilare l'inventario (580, 581)
+Ricezione della domanda di beneficio
+d'inventario e ordine di compilare
+l'inventario (580, 581) da
+100.–
 
-da 100.– a 350.–
+a
+
+350.–
+
+100.–
+
+a
 
 2.
 
@@ -196,77 +245,103 @@ Grida (582)
 
 3.
 
-Deposito dell'inventario, per visione agli interessati
-
+Deposito dell'inventario, per visione agli
+interessati
 35.–
 
 4.
 
 Provvedimenti circa la garanzia
 
-da 100.– a 350.–
-
 5.
 
-Certificazione dell'avvenuta notifica di un creditore (CLI
-80 cpv. 3)
-
+Certificazione dell'avvenuta notifica di un
+creditore (CLI 80 cpv. 3)
 35.–
 
 6.
 
 Invito agli eredi a dichiararsi
 
-da 35.– a 100.–
-
 7.
 
 Proroga del termine
-
-da 35.– a 100.–
 
 8.
 
 Grida (592)
 
-50.–
-
 9.
 
-Ricezione e registrazione a protocollo della rinuncia
-
+Ricezione e registrazione a protocollo della
+rinuncia
 35.–
 
 10.
 
-Nomina dell'amministratore dell'eredità per l'inventario
-
+Nomina dell'amministratore dell'eredità
+per l'inventario
 35.–
 
 11.
 
-Rimozione dei sigilli (LI 77 cpv. 1) e presenza del
-presidente di circolo
+Rimozione dei sigilli (LI 77 cpv. 1) e
+presenza del presidente di circolo da
 
-da 35.– a 180.–
+da
 
-12.
+da
+
+da
+35.–
+
+35.–
+a
+
+a
+
+50.–
+
+35.–
+
+Amministrazione dell'eredità (LI 76
+cpv. 2, 78), come a rubrica articolo 7 cifra 5.
 
 Art.
 
-Amministrazione dell'eredità (LI 76 cpv. 2, 78), come a
-rubrica articolo 7 cifra 5.
-9 7
-
-Liquidazione d'ufficio:
-
-franchi
+9 8
 
 1.
 
+100.–
+
+100.–
+
+12.
+
+Liquidazione d'ufficio:
+
+350.–
+
+a
+
+180.–
+
+franchi
+
 Ordine di liquidazione d'ufficio
 
-da 35.– a 180.–
+da
+
+35.–
+
+a
+
+180.–
+
+a
+
+110.–
 
 2.
 
@@ -274,72 +349,91 @@ Inventario e grida
 
 50.–
 
-Art.
+10 9
 
-10 8
+Art.
 
 Intervento delle autorità nella divisione delle eredità:
 1.
 
-Nomina di un rappresentante della comunione
-ereditaria
+Nomina di un rappresentante della
+comunione ereditaria da 100.–
 
-da 100.– a 350.–
+a
+
+350.–
 
 2.
 
 Sospensione della divisione (604 cpv. 2)
 
-da 100.– a 350.–
+da
+
+100.–
+
+a
 
 3.
 
 Salvaguardia dei diritti dei coeredi
 
-da 100.– a 350.–
+da
+
+100.–
+
+a
+
+350.–
 
 4.
 
 Differimento della divisione (605)
 
-da 35.– a 180.–
+da
 
 5.
 
-Intervento delle autorità nella divisione su richiesta di un
-creditore
-da 100.– a 900.–
+Intervento delle autorità nella divisione su
+richiesta di un creditore da 100.– a
 
 6.
 
-Intervento delle autorità nella formazione dei lotti su
-richiesta di un erede
+35.–
 
-da 100.– a 350.–
+a
+
+350.–
+
+180.–
+
+900.–
+
+Intervento delle autorità nella formazione
+dei lotti su richiesta di un erede da 100.–
+
+a
+
+350.–
 
 7.
 
 Decisione circa la vendita all'asta
 
-da 100.– a 350.–
+a
+
+350.–
 
 8.
 
 Decisione circa l'alienazione o l'attribuzione
 
-da 100.– a 350.–
-
 9.
 
 Designazione dei periti
 
-da 100.– a 350.–
-
 10.
 
 Differimento della divisione (622)
-
-da 100.– a 350.–
 
 C.
 
@@ -347,15 +441,41 @@ Disposizione finale
 
 Art.
 
+da
+
+da
+
+100.–
+
+100.–
+
+a
+da
+
+da
+
+100.–
+
+a
+
+350.–
+
+350.–
+100.–
+
+a
+
+350.–
+
 11
 
 La presente ordinanza entra in vigore il 1o luglio 1978. A tal data è abrogata l'ordinanza sulle tasse concernenti la
 salvaguardia della successione, l'esecuzione dell'inventario e l'intervento delle autorità nella divisione dell'eredità del 9
-aprile 1962 9
+aprile 1962 10
 Note finali
 1
 
-Testo giusta DG dell‘11 apr. 1995; entrato in vigore il 1o giu. 1995
+Testo giusta DG dell'11 apr. 1995; entrato in vigore il 1o giu. 1995
 
 2
 
@@ -376,16 +496,21 @@ Testo giusta DG dell'11 apr. 1995
 
 6
 
-Testo giusta DG dell‘11 apr. 1995
+Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge federale sull'unione domestica registrata
+di coppie omosessuali, art. 1, n. 4, AGS 2007, 1032; entrato in vigore il 1° apr. 2007.
 
 7
 
-Testo giusta DG dell‘11apr. 1995
+Testo giusta DG dell'11 apr. 1995
 
 8
 
-Testo giusta DG dell‘11apr. 1995
+Testo giusta DG dell'11apr. 1995
 
 9
+
+Testo giusta DG dell'11apr. 1995
+
+10
 
 RC 1962, 110
