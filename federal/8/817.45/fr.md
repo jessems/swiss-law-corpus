@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/236_236_236"
 title: "Ordonnance du 8 décembre 1997 concernant le contrôle des denrées alimentaires à l'armée (OCDA)"
 short: "OCDA"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/236_236_236/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-236_236_236-20060101-fr-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/236_236_236/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-236_236_236-20070401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 concernant le contrôle des denrées alimentaires à l’armée
 (OCDA)
-du 8 décembre 1997 (Etat le 13 décembre 2005)
+du 8 décembre 1997 (Etat le 1er avril 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 35 et 37 de la loi du 9 octobre 1992 sur les denrées alimentaires (LDAl)1,
@@ -37,24 +37,16 @@ l’art. 16, al. 1, LDAl, l’autorité cantonale compétente peut déléguer à
 vétérinaire la responsabilité du contrôle des animaux avant et après l’abattage pour
 une partie ou toute la durée de l’engagement de la troupe.
 2 ...2
-3 L’officier vétérinaire doit remplir les exigences de l’ordonnance du 1er mars 1995
+3 L’officier vétérinaire doit remplir les exigences de l’ordonnance du 24 janvier
 
-sur la formation des organes chargés du contrôle de l’hygiène des viandes3, ou
-pouvoir démontrer qu’il possède les connaissances techniques nécessaires.
-4 ...4
+2007 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le Service vétérinaire public3 ou pouvoir démontrer qu’il possède les connaissances techniques nécessaires.4
+4 ...5
 
 Art. 3
 
 Contrôle personnel
 
 1 L’armée effectue le contrôle personnel.
-2 Le Département fédéral de la défense, de la protection de la population et des
-
-sports (DDPS) réglemente le contrôle personnel dans une ordonnance.
-3 Le
-
-Service vétérinaire de l’armée (S vét A) rédige un rapport annuel sur
-l’exécution du contrôle personnel à l’attention de l’Office fédéral de la santé publique (OFSP) et de l’Office vétérinaire fédéral (OVF).
 
 RO 1998 236
 1
@@ -63,8 +55,13 @@ RS 817.0
 Abrogé par le ch. II 2 de l’annexe à l’O du 23 nov. 2005 concernant l’abattage d’animaux
 et le contrôle des viandes, avec effet au 1er janv. 2006 (RS 817.190).
 3
-RS 817.191.54
+RS 916.402
 4
+Nouvelle teneur selon le ch. 4 de l’annexe 2 à l’O du 24 janv. 2007 concernant la
+formation de base, la formation qualifiante et la formation continue des personnes
+travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
+(RS 916.402).
+5
 Abrogé par le ch. II 2 de l’annexe à l’O du 23 nov. 2005 concernant l’abattage d’animaux
 et le contrôle des viandes, avec effet au 1er janv. 2006 (RS 817.190).
 
@@ -74,6 +71,13 @@ et le contrôle des viandes, avec effet au 1er janv. 2006 (RS 817.190).
 
 Police des denrées alimentaires et de divers objets usuels
 
+2 Le Département fédéral de la défense, de la protection de la population et des
+
+sports (DDPS) réglemente le contrôle personnel dans une ordonnance.
+3 Le
+
+Service vétérinaire de l’armée (S vét A) rédige un rapport annuel sur
+l’exécution du contrôle personnel à l’attention de l’Office fédéral de la santé publique (OFSP) et de l’Office vétérinaire fédéral (OVF).
 Art. 4
 
 Analyses de laboratoire
@@ -107,11 +111,11 @@ d’accès limité
 
 mentaires des ouvrages militaires d’accès limité. Celles-ci font l’objet d’un contrôle
 de sécurité par le DDPS selon l’ordonnance du 15 avril 1992 relative aux contrôles
-de sécurité dans l’Administration fédérale5.
+de sécurité dans l’Administration fédérale6.
 2 Les personnes qui ont fait l’objet d’un contrôle de sécurité reçoivent une autorisa-
 
 tion pour accéder aux ouvrages militaires conformément à l’ordonnance du 2 mai
-1990 concernant la protection des ouvrages militaires6.
+1990 concernant la protection des ouvrages militaires7.
 Art. 7
 
 Mesures
@@ -122,11 +126,17 @@ Mesures
 2 Si la Confédération suisse ou l’armée sont responsables de la cause faisant l’objet
 
 d’une décision, cette dernière est adressée:
-
-5
 6
+7
 
 2
+
+[RO 1992 1022, 1996 150. RO 1999 655 art. 23 let. a]
+RS 510.518.1
+
+Contrôle des denrées alimentaires à l’armée
+
+817.45
 
 a.
 
@@ -138,13 +148,6 @@ b.
 
 au commandant de troupe ou au commandant de place d’armes compétents,
 dans le cas d’avertissements fondés sur l’art. 31, al. 2, LDAl.
-
-[RO 1992 1022, 1996 150. RO 1999 655 art. 23 let. a]
-RS 510.518.1
-
-Contrôle des denrées alimentaires à l’armée
-
-817.45
 
 3 Selon l’art. 5, al. 1 et 2, les autorités d’exécution cantonales informent l’office
 
