@@ -4,8 +4,8 @@ sr: "0.232.112.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2810_2810_2810"
 title: "Regolamento di esecuzione comune del 18 gennaio 1996 all'Accordo di Madrid per la registrazione internazionale dei marchi ed al Protocollo relativo a tale Accordo (con Tabella e Istruzioni)"
 lang: "it"
-version: "2006-10-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2810_2810_2810/20061003/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2810_2810_2810-20061003-it-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2810_2810_2810/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2810_2810_2810-20070401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ relativo a tale Accordo
 Adottato dall’Assemblea dell’Unione di Madrid il 18 gennaio 1996
 Entrato in vigore il 1° aprile 1996
 
-(Stato 3 ottobre 2006)
+(Stato 1° aprile 2007)
 
 Indice2
 Capitolo 1: Disposizioni generali
@@ -130,7 +130,7 @@ Regola 41 Istruzioni amministrative
 
 2
 
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
 
 0.232.112.21
 
@@ -236,7 +236,7 @@ Introdotto dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 1° apr. 2002 (RU 2004 5131). Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di
 Madrid del 3 ott. 2006 (RU 2007 2865).
 
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
 
 0.232.112.21
 
@@ -318,20 +318,12 @@ Comunicazioni con l’Ufficio internazionale
 
 Le comunicazioni indirizzate all’Ufficio internazionale devono essere effettuate
 secondo le modalità specificate nelle istruzioni amministrative.
-Regola 3
-
-Rappresentanza dinnanzi all’Ufficio internazionale
-
-1) [Mandatario; indirizzo del mandatario; numero di mandatari]
-a)
 
 13
 14
 15
 
 6
-
-Il depositante o il titolare può avere un mandatario presso l’Ufficio internazionale.
 
 Introdotto dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001, in vigore dal
 1° apr. 2002 (RU 2004 5131).
@@ -340,31 +332,35 @@ Introdotto dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 1° apr. 2002 (RU 2004 5131).
 
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
+
+Regola 3
 
 0.232.112.21
 
+Rappresentanza dinnanzi all’Ufficio internazionale
+
+1) [Mandatario; numero di mandatari]
+a)
+
+Il depositante o il titolare può avere un mandatario presso l’Ufficio internazionale.
+
 b)
 
-Il mandatario deve avere il proprio indirizzo,
-i) per quanto riguarda una domanda internazionale dipendente esclusivamente dall’Accordo, sul territorio di una parte contraente vincolata dall’Accordo;
-ii) per quanto riguarda una domanda internazionale dipendente esclusivamente dal Protocollo, sul territorio di una parte contraente vincolata dal
-Protocollo;
-iii) per quanto riguarda una domanda internazionale dipendente sia
-dall’Accordo che dal Protocollo, sul territorio di una parte contraente;
-iv) per quanto riguarda una registrazione internazionale, sul territorio di
-una parte contraente.
+Il depositante o il titolare può avere un solo mandatario. Quando l’atto di
+costituzione indica più mandatari, soltanto quello che è indicato per primo è
+considerato mandatario ed iscritto come tale.
 
 c)
-
-Il depositante o il titolare può avere un solo mandatario. Quando una costituzione indica più mandatari, soltanto quello che è indicato per primo è considerato mandatario ed iscritto come tale.
-
-d)
 
 Quando uno studio od un ufficio legale, oppure un ufficio di consulenza per
 brevetti o marchi, è stato indicato all’Ufficio internazionale come mandatario, esso è considerato come unico mandatario.
 
-2 [Costituzione del mandatario]
+d)
+
+[abrogata]16
+
+2) [Costituzione del mandatario]
 a)
 
 La costituzione di un mandatario può essere fatta nella domanda internazionale o in una designazione successiva o una domanda di cui alla regola 25.
@@ -378,38 +374,44 @@ i) dal depositante, titolare o mandatario costituito, o
 ii) dall’Ufficio della parte contraente del titolare.
 
 La comunicazione deve essere firmata dal depositante o dal titolare, o dall’Ufficio
-tramite il quale è stata presentata.16
+tramite il quale è stata presentata.17
 3) [Costituzione irregolare]
-a) Quando l’indirizzo del mandatario presunto non è sul territorio pertinente in
-conformità dell’alinea 1)b, l’Ufficio internazionale tratta tale costituzione
-come se non fosse stata fatta e ne dà informazione al depositante o titolare, al
-mandatario presunto e, quando è stato un Ufficio ad inviare o trasmettere
-l’atto di costituzione, a tale Ufficio.
-b)
-
-16
+a)
 
 Quando l’Ufficio internazionale considera che la costituzione di un mandatario fatta in virtù dell’alinea 2) è irregolare, esso ne dà notifica al depositante
 o titolare, al mandatario presunto e, se è stato un Ufficio ad inviare o a trasmettere l’atto di costituzione, a tale Ufficio.
 
+b)
+
+Fintantoché i requisiti applicabili in conformità dell’alinea 2) non sono soddisfatti, l’Ufficio internazionale invia tutte le comunicazioni pertinenti al
+depositante od al titolare medesimo.
+
+c)
+
+[abrogata] 18
+
+4) [Iscrizione e notifica della costituzione di un mandatario; data di entrata in vigore
+della costituzione]
+
+16
+17
+18
+
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 3 ott. 2006,
+in vigore dal 1° apr. 2007 (RU 2009 279).
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 1° apr. 2002 (RU 2004 5131).
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 3 ott. 2006,
+in vigore dal 1° apr. 2007 (RU 2009 279).
 
 7
 
 0.232.112.21
-c)
-
-Proprietà industriale
-
-Fintantoché i requisiti applicabili in conformità degli alinea 1)b) e 2) non
-sono soddisfatti, l’Ufficio internazionale invia tutte le comunicazioni pertinenti al depositante od al titolare medesimo.
-
-4) [Iscrizione e notifica della costituzione di un mandatario; data di entrata in vigore
-della costituzione]
 a)
 
 b)
+
+Proprietà industriale
 
 Quando l’Ufficio internazionale constata che la costituzione di un mandatario soddisfa i requisiti stabiliti, esso iscrive nel registro internazionale il fatto
 che il depositante o titolare ha un mandatario, nonché il nome e l’indirizzo
@@ -459,19 +461,15 @@ c)
 
 Quando la radiazione è richiesta dal mandatario, essa entra in vigore alla
 data che sopravviene per prima, fra le date che seguono:
-
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
-
-i)
-ii)
-
-0.232.112.21
-
-la data in cui l’Ufficio internazionale riceve una comunicazione in cui è
+i) la data in cui l’Ufficio internazionale riceve una comunicazione in cui è
 costituito un nuovo mandatario;
-la data di scadenza di un periodo di due mesi a decorrere dalla ricezione
+ii) la data di scadenza di un periodo di due mesi a decorrere dalla ricezione
 della comunicazione con la quale il mandatario chiede la radiazione
 dell’iscrizione.
+
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
+
+0.232.112.21
 
 Fino alla data in cui la radiazione entra in vigore, l’Ufficio internazionale
 invia tutte le comunicazioni di cui all’alinea 5)b) sia al depositante o titolare
@@ -517,22 +515,21 @@ consegna della corrispondenza
 
 1) [Comunicazioni inviate tramite un servizio postale] L’inosservanza, effettuata da
 una parte interessata, di un termine di scadenza per una comunicazione inviata
-9
-
-0.232.112.21
-
-Proprietà industriale
-
 all’Ufficio internazionale e spedita per mezzo di un servizio postale è giustificata se
 la parte interessata fornisce la prova, tale da soddisfare l’Ufficio internazionale, che
 i)
 
 la comunicazione è stata inviata almeno cinque giorni prima della scadenza
 o, quando il servizio postale è stato interrotto durante uno qualsiasi dei dieci
-giorni che hanno preceduto la data di scadenza per cause di guerra, rivoluzione, disordini civili, scioperi, calamità naturali od altre cause simili, che la
+giorni che hanno preceduto la data di scadenza per cause di guerra, rivolu9
+
+0.232.112.21
+
+Proprietà industriale
+
+zione, disordini civili, scioperi, calamità naturali od altre cause simili, che la
 comunicazione è stata inviata al più tardi cinque giorni dopo la ripresa del
 servizio postale,
-
 ii)
 
 che l’invio della comunicazione è stato effettuato dal servizio postale in plico raccomandato o che i dati relativi all’invio sono stati registrati dal servizio postale al momento dell’invio, e che,
@@ -564,54 +561,54 @@ termine di scadenza di due mesi di cui all’articolo 3.4) dell’Accordo, all�
 del Protocollo ed alla regola 24.6)b), e l’Ufficio interessato indica che la ricezione
 tardiva risulta da circostanze di cui all’alinea 1) o 2), si applicano l’alinea 1) o 2) e
 l’alinea 3).
-
-10
-
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
-
 Regola 6
-
-0.232.112.21
 
 Lingue
 
 1) [Domanda internazionale]
 a)
 
+10
+
 Qualsiasi domanda internazionale dipendente esclusivamente dall’Accordo
 deve essere redatta in francese.
 
-b)17 Qualsiasi domanda internazionale dipendente esclusivamente dal Protocollo
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
+
+0.232.112.21
+
+b)19 Qualsiasi domanda internazionale dipendente esclusivamente dal Protocollo
 o dipendente sia dall’Accordo che dal Protocollo deve essere redatta in francese, in inglese o in spagnolo in conformità di ciò che è prescritto dall’Ufficio d’origine, essendo convenuto che l’Ufficio d’origine può offrire ai depositanti la scelta tra il francese, l’inglese e lo spagnolo.
 2) [Comunicazioni diverse dalla domanda internazionale]
-a)18 Qualsiasi comunicazione riguardante una domanda internazionale dipendente esclusivamente dall’Accordo o riguardante la registrazione internazionale che ne risulta deve, fatta salva la regola 17.2)v) e 3), essere redatta in
+a)20 Qualsiasi comunicazione riguardante una domanda internazionale dipendente esclusivamente dall’Accordo o riguardante la registrazione internazionale che ne risulta deve, fatta salva la regola 17.2)v) e 3), essere redatta in
 francese; tuttavia, quando la registrazione internazionale che risulta da una
 domanda internazionale dipendente esclusivamente dall’Accordo è o è stata
 oggetto di una designazione successiva in virtù del Protocollo si applicano le
 disposizioni del punto b).
 b)
 
-17
-18
 19
 20
 21
 22
+23
+24
 
 Qualsiasi comunicazione riguardante una domanda internazionale dipendente esclusivamente dal Protocollo o dipendente sia dall’Accordo che dal
 Protocollo, o riguardante la registrazione internazionale che ne è seguita
-deve, fatta salva la regola 17.2)v) e 3), essere redatta19
-i)20 in francese, in inglese o in spagnolo quando tale comunicazione è
+deve, fatta salva la regola 17.2)v) e 3), essere redatta21
+i)22 in francese, in inglese o in spagnolo quando tale comunicazione è
 inviata all’Ufficio internazionale dal depositante o dal titolare, o da un
 Ufficio;
-ii)21 nella lingua applicabile in conformità alla regola 7.2) quando la comunicazione consiste in una dichiarazione di intenzione di utilizzare il
+ii)23 nella lingua applicabile in conformità alla regola 7.2) quando la comunicazione consiste in una dichiarazione di intenzione di utilizzare il
 marchio annesso alla domanda internazionale in virtù della regola 9.5)f)
 o alla designazione successiva in conformità della regola 24.3)b)i);
-iii)22 nella lingua della domanda internazionale quando la comunicazione è
+iii)24 nella lingua della domanda internazionale quando la comunicazione è
 una notifica inviata dall’Ufficio internazionale ad un Ufficio, a meno
 che tale Ufficio non abbia notificato all’Ufficio internazionale che tutte
 queste notifiche devono essere redatte in francese, in inglese o in spagnolo; quando la notifica inviata dall’Ufficio internazionale riguarda
-l’iscrizione di una registrazione internazionale nel registro internaziona-
+l’iscrizione di una registrazione internazionale nel registro internazionale, essa deve indicare la lingua nella quale l’Ufficio internazionale ha
+ricevuto la domanda internazionale corrispondente;
 
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 1° ott. 2003,
 in vigore dal 1° apr. 2004 (RU 2005 111).
@@ -632,9 +629,7 @@ in vigore dal 1° apr. 2004 (RU 2005 111).
 
 Proprietà industriale
 
-le, essa deve indicare la lingua nella quale l’Ufficio internazionale ha
-ricevuto la domanda internazionale corrispondente;
-iv)23 nella lingua della domanda internazionale quando la comunicazione è
+iv)25 nella lingua della domanda internazionale quando la comunicazione è
 una notifica inviata dall’Ufficio internazionale al depositante od al titolare, a meno che tale depositante o titolare non abbia espresso il desiderio di ricevere tali notifiche in francese, in inglese o in spagnolo.
 3) [Iscrizione e pubblicazione]
 a)
@@ -644,12 +639,12 @@ l’iscrizione nel registro internazionale e la pubblicazione sul bollettino del
 registrazione internazionale che ne risulta e di qualsiasi dato che debba
 essere oggetto sia di una iscrizione che di una pubblicazione, in virtù di questo regolamento di esecuzione, per quanto riguarda tale registrazione internazionale sono effettuate in francese.
 
-b)24 Quando la domanda internazionale dipende esclusivamente dal Protocollo o
+b)26 Quando la domanda internazionale dipende esclusivamente dal Protocollo o
 dipende sia dall’Accordo che dal Protocollo, l’iscrizione nel registro internazionale e la pubblicazione sul bollettino della registrazione internazionale
 che ne risulta e di qualsiasi dato che debba essere oggetto sia di una iscrizione che di una pubblicazione, in virtù di questo regolamento di esecuzione,
 per quanto riguarda tale registrazione internazionale sono effettuate in francese, in inglese e in spagnolo. L’iscrizione e la pubblicazione della registrazione internazionale indicano la lingua nella quale l’Ufficio internazionale
 ha ricevuto la domanda internazionale.
-c)25 Se una designazione successiva fatta in virtù del Protocollo è la prima fatta
+c)27 Se una designazione successiva fatta in virtù del Protocollo è la prima fatta
 per quanto riguarda una registrazione internazionale pubblicata unicamente
 in francese, o unicamente in francese e in inglese, l’Ufficio internazionale
 effettua la pubblicazione di tale designazione successiva sul bollettino e,
@@ -660,9 +655,9 @@ spagnolo. L’iscrizione nel registro internazionale e la pubblicazione nel boll
 devono essere oggetto contemporaneamente di un’iscrizione e di una pubblicazione, in relazione alla registrazione internazionale in questione sono fatte
 in francese, in inglese e in spagnolo.
 
-23
-24
 25
+26
+27
 
 12
 
@@ -673,12 +668,12 @@ in vigore dal 1° apr. 2004 (RU 2005 111).
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 1° ott. 2003,
 in vigore dal 1° apr. 2004 (RU 2005 111).
 
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
 
 0.232.112.21
 
 4) [Traduzione]
-a)26 Le traduzioni necessarie per le notifiche in virtù dell’alinea 2)b)iii) e iv), e
+a)28 Le traduzioni necessarie per le notifiche in virtù dell’alinea 2)b)iii) e iv), e
 per le iscrizioni e le pubblicazioni effettuate in virtù dell’alinea 3)b) e c),
 sono redatte dall’Ufficio internazionale. Il depositante o il titolare, a seconda
 del caso, può allegare alla domanda internazionale, o ad una domanda di
@@ -698,17 +693,17 @@ Regola 7
 
 Notifica di talune esigenze particolari
 
-1) ...27
-2)28 [Intenzione di utilizzare il marchio] Quando una parte contraente pretende, in
+1) ...29
+2) [Intenzione di utilizzare il marchio] Quando una parte contraente pretende, in
 quanto parte contraente designata in virtù del Protocollo, una dichiarazione di intenzione di utilizzare il marchio, essa notifica tale esigenza al Direttore generale. Quando tale parte contraente esige che la dichiarazione sia firmata dal depositante medesimo e sia fatta su un modulo ufficiale separato allegato alla domanda internazionale, la notifica deve indicare tale esigenza e precisare la formulazione esatta
 della dichiarazione richiesta. Quando la parte contraente pretende, inoltre, che la
-dichiarazione sia redatta in francese, in inglese o in spagnolo, la notifica deve precisare la lingua richiesta.
+dichiarazione sia redatta in francese, in inglese o in spagnolo, la notifica deve precisare la lingua richiesta. 30
 3) [Notifica]
 a)
 
-26
-27
 28
+29
+30
 
 Qualsiasi notifica di cui all’alinea 2) può essere fatta dalla parte contraente al
 momento del deposito del proprio strumento di ratifica, accettazione o
@@ -738,7 +733,7 @@ Qualsiasi notifica fatta in virtù dell’alinea 1), così come era in vigore pr
 del 4 ottobre 2001, o dell’alinea 2) può essere ritirata in qualsiasi momento.
 L’avviso di ritiro deve essere comunicato al Direttore generale. Il ritiro
 diventa effettivo alla data in cui il Direttore generale riceve l’avviso di ritiro,
-o a qualsiasi data successiva indicata in tale avviso.29
+o a qualsiasi data successiva indicata in tale avviso.31
 
 Capitolo 2
 Domanda internazionale
@@ -775,36 +770,35 @@ depositante può firmare la domanda internazionale.
 
 3) [Emolumenti e tasse] Gli emolumenti e tasse prescritti che sono applicabili alla
 domanda internazionale devono essere pagati in conformità delle regole 10, 34 e 35.
-4) [Contenuto della domanda internazionale]30
-29
-30
+
+31
 
 14
 
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001
 (RU 2004 5131).
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
 
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
 
+0.232.112.21
+
+4) [Contenuto della domanda internazionale]32
 a)
 
-31
 32
 33
 34
 35
 36
+37
+38
 
-0.232.112.21
-
-La domanda internazionale deve contenere o indicare31
-i)32 il nome del depositante, indicato conformemente alle istruzioni amministrative,
-ii)33 l’indirizzo del depositante, indicato conformemente alle istruzioni
+La domanda internazionale deve contenere o indicare33
+i)34 il nome del depositante, indicato conformemente alle istruzioni amministrative,
+ii)35 l’indirizzo del depositante, indicato conformemente alle istruzioni
 amministrative,
-iii)34 il nome e l’indirizzo del mandatario, se ve ne è uno, indicati conformemente alle istruzioni amministrative,
-iv)35 quando il depositante desidera, in virtù della Convenzione di Parigi per
+iii)36 il nome e l’indirizzo del mandatario, se ve ne è uno, indicati conformemente alle istruzioni amministrative,
+iv)37 quando il depositante desidera, in virtù della Convenzione di Parigi per
 la protezione della proprietà industriale, beneficiare della priorità di un
 deposito precedente, una dichiarazione con la quale richieda la priorità
 di tale deposito, integrata dall’indicazione del nome dell’Ufficio presso
@@ -816,13 +810,15 @@ deve essere in bianco e nero od a colori a seconda che la riproduzione
 nella domanda di base o la registrazione di base sia in bianco e nero o a
 colori,
 vi) quando il depositante desidera che il marchio sia considerato come marchio a caratteri standard, una dichiarazione in tal senso,
-vii)36quando il colore è richiesto nella domanda di base o nella registrazione
+vii)38quando il colore è richiesto nella domanda di base o nella registrazione
 di base quale elemento distintivo del marchio, o quando il depositante
 desidera richiedere il colore quale elemento distintivo del marchio e il
 marchio contenuto nella domanda di base o la registrazione di base è a
 colori, un’indicazione che il colore è richiesto e un’indicazione, espressa in parole, del colore o della combinazione di colori richiesta e, quando la riproduzione fornita come stabilito al punto v) è in bianco e nero,
 una riproduzione a colori del marchio,
 
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 1° apr. 2002 (RU 2004 5131).
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
@@ -842,7 +838,7 @@ in vigore dal 1° apr. 2002 (RU 2004 5131).
 
 Proprietà industriale
 
-viibis)37 quando il marchio che è oggetto della domanda di base o della
+viibis)39 quando il marchio che è oggetto della domanda di base o della
 registrazione di base consiste in un colore o in una combinazione di
 colori in quanto tali, un’indicazione di questo fatto,
 viii) quando la domanda di base o la registrazione di base si riferisce ad un
@@ -852,7 +848,7 @@ marchio sonoro, l’indicazione «marchio sonoro»,
 x) quando la domanda di base o la registrazione di base si riferisce ad un
 marchio collettivo od a un marchio di garanzia, un’indicazione in tal
 senso,
-xi)38 quando la domanda di base o la registrazione di base contiene una
+xi)40 quando la domanda di base o la registrazione di base contiene una
 descrizione del marchio espressa in parole e il depositante desidera
 includere la descrizione o l’Ufficio d’origine esige l’inclusione della
 descrizione, la medesima descrizione; quando la suddetta descrizione è
@@ -862,19 +858,19 @@ xii) quando il marchio è formato, in tutto o in parte, da caratteri diversi dai
 caratteri latini o da cifre diverse dalle cifre arabe o romane, una traslitterazione di tali caratteri in caratteri latini o di tali cifre in cifre arabe; la
 traslitterazione in caratteri latini deve seguire la fonetica della lingua
 della domanda internazionale,
-xiii)39 i nomi dei prodotti e servizi per i quali è richiesta la registrazione
+xiii)41 i nomi dei prodotti e servizi per i quali è richiesta la registrazione
 internazionale del marchio, raggruppati secondo le classi appropriate
 della classificazione internazionale dei prodotti e dei servizi, ogni gruppo preceduto dal numero della classe e presentato nell’ordine delle classi di tale classificazione; i prodotti e servizi devono essere indicati con
 termini precisi, preferibilmente per mezzo di termini che figurano
 nell’elenco alfabetico della suddetta classificazione; la domanda internazionale può contenere una limitazione dell’elenco dei prodotti e servizi per quanto riguarda una o più o l’insieme delle parti contraenti
 designate; la limitazione può essere diversa per ciascuna parte contraente,
-xiv)40 l’ammontare degli emolumenti e tasse pagati e le modalità di pagamento, o le direttive per addebitare l’ammontare richiesto di emolumenti e tasse su un conto aperto presso l’Ufficio internazionale, e
+xiv)42 l’ammontare degli emolumenti e tasse pagati e le modalità di pagamento, o le direttive per addebitare l’ammontare richiesto di emolumenti e tasse su un conto aperto presso l’Ufficio internazionale, e
 l’identità di chi effettua il pagamento o dà le direttive, e
 
-37
-38
 39
 40
+41
+42
 
 16
 
@@ -887,11 +883,11 @@ in vigore dal 1° apr. 2002 (RU 2004 5131).
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 1° apr. 2002 (RU 2004 5131).
 
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
 
 0.232.112.21
 
-xv)41 le parti contraenti designate.
+xv)43 le parti contraenti designate.
 b)
 
 La domanda internazionale può contenere inoltre,
@@ -900,22 +896,21 @@ cui il depositante è cittadino;
 ii) quando il depositante è una persona giuridica, delle indicazioni relative
 alla forma giuridica di tale persona giuridica nonché relative allo Stato
 e, all’occorrenza, all’entità territoriale all’interno di tale Stato, in conformità della cui legislazione la suddetta persona giuridica è stata costituita;
-iii)42 quando il marchio è composto, in tutto o in parte, da una o più parole
+iii)44 quando il marchio è composto, in tutto o in parte, da una o più parole
 che possono essere tradotte, una traduzione di tale parola o di tali parole, in francese se la domanda internazionale dipende esclusivamente
 dall’Accordo o, se la domanda internazionale dipende esclusivamente
 dal Protocollo o dipende sia dall’Accordo che dal Protocollo, in francese, in inglese e/o in spagnolo;
 iv) quando il depositante richiede il colore quale elemento distintivo del
 marchio, un’indicazione, espressa in parole, per ciascun colore, delle
 parti principali del marchio che hanno tale colore;
-v)43 quando il depositante desidera rinunciare alla protezione di una parte
+v)45 quando il depositante desidera rinunciare alla protezione di una parte
 del marchio, un’indicazione di questo fatto e dell’elemento o degli elementi di cui non è richiesta la protezione.
 
-5)44 [Contenuto suppletivo di una domanda internazionale]
+5) [Contenuto suppletivo di una domanda internazionale]
 
-41
-42
 43
 44
+45
 
 a)
 
@@ -941,8 +936,6 @@ Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 1° ott.
 in vigore dal 1° apr. 2004 (RU 2005 111).
 Introdotto dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001, in vigore dal
 1° apr. 2002 (RU 2004 5131).
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
 
 17
 
@@ -999,7 +992,7 @@ e)
 Quando la domanda internazionale è fondata su più domande di base o registrazioni di base, la dichiarazione di cui al punto d) è considerata applicarsi a
 tutte queste domande di base ed a tutte queste registrazioni di base.
 
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
 
 f)
 
@@ -1014,7 +1007,7 @@ i) essere firmata dal depositante stesso ed essere redatta su un modulo
 ufficiale separato allegato alla domanda internazionale, oppure
 ii) essere compresa nella domanda internazionale.
 
-g)45 Quando una domanda internazionale contiene la designazione di una organizzazione contraente, può contenere inoltre le indicazioni seguenti:
+g)46 Quando una domanda internazionale contiene la designazione di una organizzazione contraente, può contenere inoltre le indicazioni seguenti:
 i) se il deposistante desidera rivendicare, in virtù della legislazione di questa organizzazione contraente, la preesistenza di uno o più marchi anteriori registrati in, o per, uno Stato membro di questa organizzazione,
 una dichiarazione in tal senso con l’indicazione dello Stato o degli Stati
 membri in cui, o per cui, è registrato il marchio anteriore, la data da cui
@@ -1024,8 +1017,8 @@ anteriore è registrato. Queste indicazioni sono fornite su un modulo
 ufficiale allegato alla domanda internazionale;
 ii) se, in virtù della legislazione di questa organizzazione contraente, il
 depositante deve indicare una seconda lingua di lavoro davanti all’Ufficio di questa organizzazione contraente, oltre a quella della domanda
-internazionale, un’indicazione di questa seconda lingua.
-6)–7) ...46
+internazionale, un’indicazione di questa seconda lingua. 47
+6)–7) ...48
 Regola 10
 
 Emolumenti e tasse relativi alla domanda internazionale
@@ -1035,12 +1028,14 @@ dell’emolumento suppletivo, indicati al punto 1 della tabella degli emolumenti
 di dieci anni l’uno. Per il pagamento del secondo versamento, si applica la regola 30.
 2) [Domanda internazionale dipendente esclusivamente dal Protocollo] Una domanda internazionale dipendente esclusivamente dal Protocollo è subordinata al pagamento dell’emolumento di base, dell’emolumento complementare o della tassa individuale o di entrambi e, all’occorrenza, dell’emolumento suppletivo, indicati o specificati al punto 2 della tabella degli emolumenti e tasse. Tali emolumenti e tasse
 sono pagati per un periodo di dieci anni.
-
-45
 46
+47
+48
 
 Introdotta dalla Dec. dell’Assemblea dell’Unione di Madrid del 1° ott. 2003, in vigore dal
 1° apr. 2004 (RU 2005 111).
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
 Abrogati dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001, con effetto
 dal 1° apr. 2002 (RU 2004 5131).
 
@@ -1102,7 +1097,7 @@ decorrere dalla data in cui sono state notificate dall’Ufficio internazionale.
 Se un’irregolarità non è corretta entro tre mesi a decorrere dalla data in cui è
 stata notificata dall’Ufficio internazionale, la domanda internazionale è con-
 
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
 
 0.232.112.21
 
@@ -1125,24 +1120,24 @@ all’Ufficio d’origine ed al depositante.
 4) [Irregolarità la cui correzione incombe all’Ufficio d’origine]
 a)
 
-47
-48
 49
 50
 51
+52
+53
 
 Se l’Ufficio internazionale
-i)47 constata che la domanda internazionale non soddisfa i requisiti di cui
+i)49 constata che la domanda internazionale non soddisfa i requisiti di cui
 alla regola 2 o non è stata presentata sul modulo ufficiale prescritto dalla regola 9.2)a),
-ii)48 constata che la domanda internazionale contiene una qualsiasi delle
+ii)50 constata che la domanda internazionale contiene una qualsiasi delle
 irregolarità di cui alla regola 15.1),
 iii) considera che la domanda internazionale contiene una qualsiasi delle
 irregolarità relative al diritto del depositante di depositare una domanda
 internazionale,
-iv)49 considera che la domanda internazionale contiene delle irregolarità relative alla dichiarazione dell’Ufficio d’origine di cui alla regola 9.5)d),
-v) ...50
-vi)51 constata che la domanda internazionale non è firmata dall’Ufficio d’origine,
-vii)52 constata che la domanda internazionale non contiene la data e il numero della domanda di base o della registrazione di base, a seconda del
+iv)51 considera che la domanda internazionale contiene delle irregolarità relative alla dichiarazione dell’Ufficio d’origine di cui alla regola 9.5)d),
+v) ...52
+vi)53 constata che la domanda internazionale non è firmata dall’Ufficio d’origine,
+vii)54 constata che la domanda internazionale non contiene la data e il numero della domanda di base o della registrazione di base, a seconda del
 caso,
 
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
@@ -1176,14 +1171,14 @@ domanda, dopo la deduzione di un ammontare corrispondente a metà dell’emolume
 tasse.
 6) [Altra irregolarità relativa alla designazione di una parte contraente in virtù del
 Protocollo]
-a)53 Quando, in conformità dell’articolo 3.4) del Protocollo, una domanda internazionale è ricevuta dall’Ufficio internazionale entro due mesi dalla data di
+a)55 Quando, in conformità dell’articolo 3.4) del Protocollo, una domanda internazionale è ricevuta dall’Ufficio internazionale entro due mesi dalla data di
 ricezione di tale domanda internazionale da parte dell’Ufficio d’origine e
 quando l’Ufficio internazionale considera che una dichiarazione di intenzione di utilizzare il marchio è richiesta in conformità della regola 9.5)f) ma che
 essa fa difetto o non soddisfa le prescrizioni applicabili, l’Ufficio internazionale notifica tale fatto senza indugio e contemporaneamente al depositante
 ed all’Ufficio d’origine.
 
-52
-53
+54
+55
 
 22
 
@@ -1210,7 +1205,7 @@ Introdotto dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 1° apr. 2002 (RU 2004 5131).
 
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
 
 0.232.112.21
 
@@ -1304,7 +1299,7 @@ della classificazione, o incomprensibile o scorretto dal punto di vista linguist
 dell’Ufficio d’origine, l’Ufficio internazionale sopprime d’ufficio il suddetto
 termine, notifica questo fatto all’Ufficio d’origine e ne informa contemporaneamente il depositante.
 
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
 
 0.232.112.21
 
@@ -1314,12 +1309,12 @@ Regola 14
 
 Registrazione del marchio nel registro internazionale
 
-1)54 [Registrazione del marchio nel registro internazionale] Quando l’Ufficio internazionale ritiene che la domanda internazionale soddisfi le condizioni richieste, esso
+1) [Registrazione del marchio nel registro internazionale] Quando l’Ufficio internazionale ritiene che la domanda internazionale soddisfi le condizioni richieste, esso
 registra il marchio nel registro internazionale, notifica la registrazione internazionale
 agli Uffici delle parti contraenti designate e ne informa l’Ufficio d’origine, e invia
 un certificato al titolare. Il certificato è inviato al titolare per il tramite dell’Ufficio
 d’origine quando questi lo desidera e quando ha informato l’Ufficio internazionale
-di questo fatto.
+di questo fatto. 56
 2) [Contenuto della registrazione] La registrazione internazionale contiene
 i)
 
@@ -1342,14 +1337,14 @@ v)
 per ogni parte contraente designata, un indicazione che precisi se si tratta di
 una parte contraente designata in virtù dell’Accordo o di una parte contraente designata in virtù del Protocollo,
 
-vi)55 le indicazioni allegate alla domanda internazionale, conformemente alla
+vi)57 le indicazioni allegate alla domanda internazionale, conformemente alla
 regola 9.5)g)i), relative allo Stato membro o agli Stati membri in cui o per
 cui è registrato un marchio anteriore di cui si rivendica la preesistenza, alla
 data da cui la registrazione di questo marchio anteriore è divenuta effettiva e
 al numero della registrazione corrispondente.
 
-54
-55
+56
+57
 
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 1° apr. 2002 (RU 2004 5131).
@@ -1363,20 +1358,20 @@ Regola 15
 
 Proprietà industriale
 
-Data della registrazione internazionale56
+Data della registrazione internazionale58
 
-1) [Irregolarità che incidono sulla data della registrazione internazionale]57
+1) [Irregolarità che incidono sulla data della registrazione internazionale]59
 a)
 
 Quando la domanda internazionale ricevuta dall’Ufficio internazionale non
 contiene tutti i seguenti elementi:
 i) le indicazioni che permettano di stabilire l’identità del depositante e che
 siano sufficienti per entrare in contatto con costui o con il suo mandatario, se ve ne è uno,
-ii)58 le parti contraenti designate,
-iii)59 una riproduzione del marchio,
-iv)60 l’indicazione dei prodotti e servizi per i quali è richiesta la registrazione
+ii)60 le parti contraenti designate,
+iii)61 una riproduzione del marchio,
+iv)62 l’indicazione dei prodotti e servizi per i quali è richiesta la registrazione
 del marchio,
-v) ... 61
+v) ... 63
 vi) una riproduzione del marchio,
 vii) l’indicazione dei prodotti e servizi per i quali è richiesta la registrazione
 del marchio,
@@ -1386,17 +1381,15 @@ elementi mancanti perviene all’Ufficio internazionale entro il termine di due
 mesi di cui all’articolo 3.4) dell’Accordo ed all’articolo 3.4) del Protocollo,
 la registrazione internazionale porta la data in cui la domanda internazionale
 in difetto è stata ricevuta o, conformemente alla regola 11.1), si ritiene che
-sia stata ricevuta dall’Ufficio d’origine.62
+sia stata ricevuta dall’Ufficio d’origine.64
 
 b)
 
-...63
+...65
 
-2)64 [Data della registrazione internazionale negli altri casi] In tutti gli altri casi, la
-registrazione internazionale porta la data che è stabilita conformemente all’articolo 3.4) dell’Accordo e all’articolo 3.4) del Protocollo.
+2) [Data della registrazione internazionale negli altri casi] In tutti gli altri casi, la
+registrazione internazionale porta la data che è stabilita conformemente all’articolo 3.4) dell’Accordo e all’articolo 3.4) del Protocollo. 66
 
-56
-57
 58
 59
 60
@@ -1404,6 +1397,8 @@ registrazione internazionale porta la data che è stabilita conformemente all’
 62
 63
 64
+65
+66
 
 26
 
@@ -1426,16 +1421,16 @@ dal 1° apr. 2002 (RU 2004 5131).
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 1° apr. 2002 (RU 2004 5131).
 
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
 
 0.232.112.21
 
 Capitolo 4
 Fatti sopravvenuti fra le parti contraenti che incidono
 sulle registrazioni internazionali
-Regola 1665
+Regola 1667
 
-Termine per notificare un rifiuto provvisorio in caso di opposizione66
+Termine per notificare un rifiuto provvisorio in caso di opposizione68
 
 1) [Informazioni relative ad eventuali opposizioni]
 a)
@@ -1463,10 +1458,23 @@ entro un mese a decorrere dalla data del deposito dell’opposizione.
 2) [Iscrizione e trasmissione delle informazioni] L’Ufficio internazionale iscrive sul
 registro internazionale le informazioni ricevute in conformità dell’alinea 1) e le
 trasmette al titolare.
+Regola 17
 
-65
-66
+Rifiuto provvisorio e dichiarazione di concessione della protezione69
 
+1) [Notifica di rifiuto provvisorio]
+a)
+
+67
+68
+69
+
+Una notifica di rifiuto provvisorio può comprendere una dichiarazione che
+indica i motivi per cui l’Ufficio che effettua la notifica considera che la protezione non può essere accordata nella parte contraente interessata («rifiuto
+provvisorio d’ufficio») o una dichiarazione secondo cui la protezione non
+
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 1° apr. 2002 (RU 2004 5131).
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
@@ -1475,39 +1483,29 @@ in vigore dal 1° apr. 2002 (RU 2004 5131).
 27
 
 0.232.112.21
-Regola 17
 
 Proprietà industriale
 
-Rifiuto provvisorio e dichiarazione di concessione della protezione67
-
-1)68 [Notifica di rifiuto provvisorio]
-a)
-
-Una notifica di rifiuto provvisorio può comprendere una dichiarazione che
-indica i motivi per cui l’Ufficio che effettua la notifica considera che la protezione non può essere accordata nella parte contraente interessata («rifiuto
-provvisorio d’ufficio») o una dichiarazione secondo cui la protezione non
 può essere accordata nella parte contraente interessata poiché è stata depositata un’opposizione oppure entrambe le dichiarazioni.
-
 b)
 
 Una notifica di rifiuto provvisorio deve riferirsi ad una sola registrazione
 internazionale, essere datata ed essere firmata dall’Ufficio che effettua tale
-notifica.
+notifica. 70
 
-2) [Contenuto della notifica] Una notifica di rifiuto provvisorio contiene o indica69
+2) [Contenuto della notifica] Una notifica di rifiuto provvisorio contiene o indica71
 i)
 
 l’Ufficio che effettua la notifica,
 
-ii)70 il numero della registrazione internazionale, accompagnato, di preferenza, da
+ii)72 il numero della registrazione internazionale, accompagnato, di preferenza, da
 altre indicazioni che permettono di confermare l’identità della registrazione
 internazionale, come gli elementi verbali della marca o il numero della
 domanda di base o della registrazione di base,
-iii) ...71
-iv)72 tutti i motivi sui quali è fondato il rifiuto provvisorio, accompagnati da un
+iii) ...73
+iv)74 tutti i motivi sui quali è fondato il rifiuto provvisorio, accompagnati da un
 rinvio alle corrispondenti disposizioni essenziali della legge,
-v)73 quando i motivi su cui si fonda il rifiuto provvisorio si riferiscono ad un
+v)75 quando i motivi su cui si fonda il rifiuto provvisorio si riferiscono ad un
 marchio che è stato oggetto di una domanda o di una registrazione e con cui
 il marchio che è oggetto della registrazione internazionale appare essere in
 conflitto, la data ed il numero di deposito, la data di priorità (all’occorrenza),
@@ -1515,19 +1513,21 @@ la data ed il numero di registrazione (se sono disponibili), il nome e
 l’indirizzo del titolare ed una riproduzione di questo primo marchio, nonché
 l’elenco di tutti i prodotti e servizi o dei prodotti e servizi pertinenti che figurano nella domanda o la registrazione riguardante questo primo marchio,
 essendo convenuto che il suddetto elenco può essere redatto nella lingua della suddetta domanda o della suddetta registrazione,
-
-67
-68
-69
+vi)76 sia che i motivi su cui è fondato il rifiuto provvisorio concernono la totalità
+dei prodotti e servizi, sia un’indicazione dei prodotti e servizi che sono interessati, o che non sono interessati, dal rifiuto provvisorio,
+vii)77il termine, ragionevole considerate le circostanze, per presentare una richiesta di riesame o un ricorso riferito al rifiuto provvisorio d’ufficio o al rifiuto
+provvisorio fondato su un’opposizione e, all’occorrenza, per presentare una
 70
 71
 72
 73
+74
+75
+76
+77
 
 28
 
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 1° apr. 2002 (RU 2004 5131).
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
@@ -1540,20 +1540,20 @@ Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 
 in vigore dal 1° apr. 2002 (RU 2004 5131).
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 1° apr. 2002 (RU 2004 5131).
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
 
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
 
 0.232.112.21
 
-vi)74 sia che i motivi su cui è fondato il rifiuto provvisorio concernono la totalità
-dei prodotti e servizi, sia un’indicazione dei prodotti e servizi che sono interessati, o che non sono interessati, dal rifiuto provvisorio,
-vii)75il termine, ragionevole considerate le circostanze, per presentare una richiesta di riesame o un ricorso riferito al rifiuto provvisorio d’ufficio o al rifiuto
-provvisorio fondato su un’opposizione e, all’occorrenza, per presentare una
 risposta all’opposizione, preferibilmente con un’indicazione della data in cui
 il suddetto termine spira, nonché l’autorità competente per giudicare tale
 richiesta di riesame, tale ricorso o tale risposta, con l’indicazione, all’occorrenza, dell’obbligo di presentare la richiesta di riesame, il ricorso o la risposta tramite un mandatario che ha l’indirizzo sul territorio della parte contraente il cui Ufficio ha pronunciato il rifiuto.
-viii) ...76
-3)77 [Condizioni supplementari riguardanti una notifica di rifiuto fondato su un’opposizione] Quando il rifiuto provvisorio è fondato su un’opposizione, o su
+viii) ...78
+3) [Condizioni supplementari riguardanti una notifica di rifiuto fondato su un’opposizione] Quando il rifiuto provvisorio è fondato su un’opposizione, o su
 un’opposizione ed altri motivi, la notifica deve non soltanto soddisfare le condizioni
 richieste all’alinea 2) ma altresì indicare questo fatto nonché il nome e l’indirizzo
 dell’oppositore; tuttavia, nonostante l’alinea 2)v), l’Ufficio che fa la notifica deve,
@@ -1562,33 +1562,36 @@ di una registrazione, comunicare l’elenco dei prodotti e servizi su cui si fon
 l’opposizione e può, inoltre, comunicare l’elenco completo dei prodotti e servizi di
 tale domanda precedente o di tale registrazione precedente, essendo convenuto che i
 suddetti elenchi possono essere redatti nella lingua della domanda precedente o della
-registrazione precedente.
-4)78 [Iscrizione; trasmissione di copie delle notifiche] L’Ufficio internazionale
-iscrive il rifiuto provvisorio sul registro internazionale insieme ai dati che figurano
-nella notifica e con un’indicazione della data in cui la notifica è stata inviata all’Ufficio internazionale o è considerata esserlo stata in virtù della regola 18.1)d) e ne
-trasmette una copia all’Ufficio d’origine, se quest’ultimo ha comunicato all’Ufficio
-internazionale che desidera ricevere tali copie nello stesso tempo del titolare.
-5)79 [Conferma o ritiro di un rifiuto provvisorio]
-a)
+registrazione precedente. 79
+4) [Iscrizione; trasmissione di copie delle notifiche] L’Ufficio internazionale iscrive
+il rifiuto provvisorio sul registro internazionale insieme ai dati che figurano nella
+notifica e con un’indicazione della data in cui la notifica è stata inviata all’Ufficio
+internazionale o è considerata esserlo stata in virtù della regola 18.1)d) e ne trasmette una copia all’Ufficio d’origine, se quest’ultimo ha comunicato all’Ufficio internazionale che desidera ricevere tali copie nello stesso tempo del titolare. 80
+5) [Conferma o ritiro di un rifiuto provvisorio]
 
-74
-75
-76
-77
 78
 79
+80
+
+a)
 
 Un Ufficio che ha notificato all’Ufficio internazionale un rifiuto provvisorio
 deve, una volta che le procedure davanti al suddetto Ufficio concernenti la
+protezione del marchio sono concluse, inviare all’Ufficio internazionale una
+dichiarazione indicante
+i) sia che la protezione del marchio è rifiutata nella parte contraente interessata per tutti i prodotti e servizi,
+ii) sia che il marchio è protetto nella parte contraente interessata per tutti i
+prodotti e servizi richiesti,
+iii) sia i prodotti e servizi per i quali il marchio è protetto nella parte contraente interessata.
 
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
+b)
+
+Quando, a seguito dell’invio di una dichiarazione fatta conformemente al
+punto a), una nuova decisione incide sulla protezione del marchio, l’Ufficio,
+a condizione che sia a conoscenza di tale decisione, invia all’Ufficio inter-
+
 Abrogato dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001, con effetto
 dal 1° apr. 2002 (RU 2004 5131).
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 1° apr. 2002 (RU 2004 5131).
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
@@ -1600,19 +1603,8 @@ in vigore dal 1° apr. 2002 (RU 2004 5131).
 
 Proprietà industriale
 
-protezione del marchio sono concluse, inviare all’Ufficio internazionale una
-dichiarazione indicante
-i) sia che la protezione del marchio è rifiutata nella parte contraente interessata per tutti i prodotti e servizi,
-ii) sia che il marchio è protetto nella parte contraente interessata per tutti i
-prodotti e servizi richiesti,
-iii) sia i prodotti e servizi per i quali il marchio è protetto nella parte contraente interessata.
-b)
-
-Quando, a seguito dell’invio di una dichiarazione fatta conformemente al
-punto a), una nuova decisione incide sulla protezione del marchio, l’Ufficio,
-a condizione che sia a conoscenza di tale decisione, invia all’Ufficio internazionale una nuova dichiarazione indicante i prodotti e servizi per i quali il
+nazionale una nuova dichiarazione indicante i prodotti e servizi per i quali il
 marchio è protetto nella parte contraente interessata.
-
 c)
 
 L’Ufficio internazionale iscrive sul registro internazionale ogni dichiarazione ricevuta in virtù del punto a) o b) e ne trasmette una copia al titolare.
@@ -1636,61 +1628,72 @@ e)
 L’Ufficio di una parte contraente può, in una dichiarazione, notificare al
 Direttore generale il fatto che, conformemente alla legislazione della suddetta parte contraente, un rifiuto provvisorio d’ufficio notificato all’Ufficio
 internazionale non è suscettibile di riesame davanti al suddetto Ufficio.
-Quando si applica questa dichiarazione, ogni notifica di un rifiuto provvisorio d’ufficio emessa dal suddetto Ufficio include una dichiarazione conformemente al punto a)i) o iii).
+Quando si applica questa dichiarazione, ogni notifica di un rifiuto provvisorio d’ufficio emessa dal suddetto Ufficio include una dichiarazione conformemente al punto a)i) o iii). 81
 
 6) [Dichiarazione di concessione della protezione]
+a)
+
+81
+82
+83
 
 30
 
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
-
-a)
-
-0.232.112.21
-
 Un Ufficio che non ha notificato alcun rifiuto provvisorio può, nel termine
-previsto dall’articolo 5.2) dell’Accordo o dall’articolo 5.2) a) o b) del Protocollo, inviare all’Ufficio internazionale uno dei seguenti documenti:80
+previsto dall’articolo 5.2) dell’Accordo o dall’articolo 5.2) a) o b) del Protocollo, inviare all’Ufficio internazionale uno dei seguenti documenti:82
 i) una dichiarazione indicante che tutte le procedure davanti all’Ufficio
 sono concluse e che l’Ufficio ha deciso di accordare la protezione al
 marchio oggetto della registrazione internazionale;
-ii)81 una dichiarazione indicante che l’esame d’ufficio è terminato e che
+ii)83 una dichiarazione indicante che l’esame d’ufficio è terminato e che
 l’Ufficio non ha rilevato alcun motivo di rifiuto ma che la protezione
-del marchio può ancora essere oggetto di un’opposizione o di osservazioni da parte di terzi; l’Ufficio indicherà fino a quale data possono
+del marchio può ancora essere oggetto di un’opposizione o di osserva-
+
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
+
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
+
+0.232.112.21
+
+zioni da parte di terzi; l’Ufficio indicherà fino a quale data possono
 essere presentate opposizioni;
-iii)82 se una dichiarazione di cui al punto ii) è stata inviata, una nuova dichiarazione che indica che il termine accordato per fare opposizione è scaduto senza che alcuna opposizione o osservazione sia stata presentata e
+iii)84 se una dichiarazione di cui al punto ii) è stata inviata, una nuova dichiarazione che indica che il termine accordato per fare opposizione è scaduto senza che alcuna opposizione o osservazione sia stata presentata e
 che l’Ufficio ha pertanto deciso di accordare la protezione al marchio
 oggetto della registrazione internazionale.
-
-b)83 L’Ufficio internazionale iscrive nel Registro internazionale ogni dichiarazione ricevuta in virtù del comma a) e ne trasmette una copia al titolare.
+b)85 L’Ufficio internazionale iscrive nel Registro internazionale ogni dichiarazione ricevuta in virtù del comma a) e ne trasmette una copia al titolare.
 Regola 18
 
-Notifiche irregolari di rifiuto provvisorio84
+Notifiche irregolari di rifiuto provvisorio86
 
 1) [Parte contraente designata in virtù dell’Accordo]
 a)
 
-80
-81
-82
-83
+Una notifica di rifiuto provvisorio comunicata dall’Ufficio di una parte contraente designata in virtù dell’Accordo non è considerata tale dall’Ufficio
+internazionale87
+i)88 se essa non contiene nessun numero di registrazione internazionale, a
+meno che altre indicazioni contenute nella notifica non permettano di
+identificare la registrazione internazionale alla quale si riferisce il rifiuto provvisorio,
+ii) se essa non indica alcun motivo di rifiuto, oppure
+iii)89 se essa è indirizzata tardivamente all’Ufficio internazionale, cioè dopo
+la scadenza di un anno a decorrere dalla data in cui è stata effettuata
+l’iscrizione della registrazione internazionale o l’iscrizione della designazione successiva alla registrazione internazionale, essendo convenuto che tale data è la medesima di quella dell’invio della notifica della
+registrazione internazionale o della designazione successiva.
+
+b)90 Quando si applica il punto a), l’Ufficio internazionale trasmette ciononostante una copia della notifica al titolare, informa contemporaneamente il titolare
+e l’Ufficio che ha inviato la notifica di rifiuto provvisorio del fatto che questa notifica non è considerata come tale dall’Ufficio internazionale e ne indica i motivi.
+
 84
 85
 86
 87
+88
+89
+90
 
-Una notifica di rifiuto provvisorio comunicata dall’Ufficio di una parte contraente designata in virtù dell’Accordo non è considerata tale dall’Ufficio
-internazionale85
-i)86 se essa non contiene nessun numero di registrazione internazionale, a
-meno che altre indicazioni contenute nella notifica non permettano di
-identificare la registrazione internazionale alla quale si riferisce il rifiuto provvisorio,
-ii) se essa non indica alcun motivo di rifiuto, oppure
-iii)87 se essa è indirizzata tardivamente all’Ufficio internazionale, cioè dopo
-la scadenza di un anno a decorrere dalla data in cui è stata effettuata
-
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 1° apr. 2002 (RU 2004 5131).
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2000,
@@ -1703,51 +1706,52 @@ Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 
 in vigore dal 1° apr. 2002 (RU 2004 5131).
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 1° apr. 2002 (RU 2004 5131).
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
 
 31
 
 0.232.112.21
+c)
 
 Proprietà industriale
 
-l’iscrizione della registrazione internazionale o l’iscrizione della designazione successiva alla registrazione internazionale, essendo convenuto che tale data è la medesima di quella dell’invio della notifica della
-registrazione internazionale o della designazione successiva.
-b)88 Quando si applica il punto a), l’Ufficio internazionale trasmette ciononostante una copia della notifica al titolare, informa contemporaneamente il titolare
-e l’Ufficio che ha inviato la notifica di rifiuto provvisorio del fatto che questa notifica non è considerata come tale dall’Ufficio internazionale e ne indica i motivi.
-c)
-
-Se la notifica89
-i)90 non è firmata a nome dell’Ufficio che l’ha comunicata, o non soddisfa
+Se la notifica91
+i)92 non è firmata a nome dell’Ufficio che l’ha comunicata, o non soddisfa
 le condizioni oggetto della regola 2 o la condizione stabilita dalla regola 6.2),
 ii) non contiene, all’occorrenza, indicazioni dettagliate sul marchio con cui
 il marchio oggetto della registrazione internazionale appare essere in
 conflitto (regola 17.2)v) e 3)),
-iii)91 non soddisfa le condizioni stabilite dalla regola 17.2)vi),
-iv)92 non soddisfa le condizioni stabilite dalla regola 17.2)vii), o,
-v) ...93
+iii)93 non soddisfa le condizioni stabilite dalla regola 17.2)vi),
+iv)94 non soddisfa le condizioni stabilite dalla regola 17.2)vii), o,
+v) ...95
 vi) non contiene, all’occorrenza, il nome e l’indirizzo dell’opponente e
 neppure l’indicazione dei prodotti e servizi su cui è fondata l’opposizione (regola 17.3),
 l’Ufficio internazionale, salvo quando si applica il punto d), iscrive ciononostante il rifiuto provvisorio nel registro internazionale. L’Ufficio internazionale invita l’Ufficio che ha comunicato il rifiuto provvisorio a inviare una
 notifica regolarizzata entro due mesi a decorrere dall’invito e trasmette al
 titolare una copia della notifica irregolare di rifiuto e dell’invito inviato
-all’Ufficio interessato.94
+all’Ufficio interessato.96
 
-d)95 Quando la notifica non soddisfa le condizioni stabilite dalla regola 17.2)vii),
+d)97 Quando la notifica non soddisfa le condizioni stabilite dalla regola 17.2)vii),
 il rifiuto provvisorio non è iscritto nel registro internazionale. Ciononostante,
 se una notifica regolarizzata è inviata entro il termine previsto al punto c),
-88
-89
-90
-91
+essa sarà considerata, ai sensi dell’articolo 5 dell’Accordo, essere stata inviata all’Ufficio internazionale alla data in cui la notifica irregolare gli era stata
+inviata. Se la notifica non è regolarizzata entro questi termini, essa non è
+considerata come notifica di rifiuto provvisorio. In quest’ultimo caso,
+l’Ufficio internazionale informa contemporaneamente il titolare e l’Ufficio
+che ha inviato la notifica del fatto che la notifica di rifiuto provvisorio non è
+considerata come tale dall’Ufficio internazionale e ne indica i motivi.
+e)98 Ogni notifica regolarizzata indica, quando lo permette la legislazione applicabile, un nuovo termine, ragionevole considerate le circostanze, per presen91
 92
 93
 94
 95
+96
+97
+98
 
 32
 
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 1° apr. 2002 (RU 2004 5131).
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
@@ -1762,56 +1766,32 @@ Nuovo testo del par. giusta la Dec. dell’Assemblea dell’Unione di Madrid del
 26 set. 2001, in vigore dal 1° apr. 2002 (RU 2004 5131).
 Introdotta dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001, in vigore dal
 1° apr. 2002 (RU 2004 5131).
+Introdotta dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001, in vigore dal
+1° apr. 2002 (RU 2004 5131).
 
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
 
 0.232.112.21
 
-essa sarà considerata, ai sensi dell’articolo 5 dell’Accordo, essere stata inviata all’Ufficio internazionale alla data in cui la notifica irregolare gli era stata
-inviata. Se la notifica non è regolarizzata entro questi termini, essa non è
-considerata come notifica di rifiuto provvisorio. In quest’ultimo caso,
-l’Ufficio internazionale informa contemporaneamente il titolare e l’Ufficio
-che ha inviato la notifica del fatto che la notifica di rifiuto provvisorio non è
-considerata come tale dall’Ufficio internazionale e ne indica i motivi.
-e)96 Ogni notifica regolarizzata indica, quando lo permette la legislazione applicabile, un nuovo termine, ragionevole considerate le circostanze, per presentare una richiesta di riesame o un ricorso in relazione al rifiuto provvisorio
+tare una richiesta di riesame o un ricorso in relazione al rifiuto provvisorio
 pronunciato d’ufficio o al rifiuto provvisorio fondato su un’opposizione e,
 all’occorrenza, per presentare una risposta all’opposizione, preferibilmente
 con un’indicazione della data di scadenza del termine.
-f)97 L’Ufficio internazionale trasmette una copia di ogni notifica regolarizzata al
+f)99 L’Ufficio internazionale trasmette una copia di ogni notifica regolarizzata al
 titolare.
 2) [Parte contraente designata in virtù del Protocollo]
-a)98 L’alinea 1) si applica anche nel caso di una notifica di rifiuto provvisorio
+a)100 L’alinea 1) si applica anche nel caso di una notifica di rifiuto provvisorio
 comunicata dall’Ufficio di una parte contraente designata in virtù del Protocollo, essendo convenuto che il termine di scadenza di cui all’alinea 1)a)iii) è
 il termine applicabile in conformità dell’articolo 5.2)a), b) oppure c)ii) del
 Protocollo.
 b) L’alinea 1)a) si applica per determinare se il termine prima della cui scadenza l’Ufficio della parte contraente interessata deve fornire all’Ufficio
 internazionale l’informazione oggetto dell’articolo 5.2)c)i) del Protocollo, è
 stato rispettato. Se tale informazione è fornita dopo la scadenza di tale termine, essa è considerata come se non fosse stata fornita e l’Ufficio internazionale ne informa l’Ufficio interessato.
-c)99 Quando la notifica di rifiuto provvisorio è fatta in virtù dell’articolo 5.2)c)ii)
+c)101 Quando la notifica di rifiuto provvisorio è fatta in virtù dell’articolo 5.2)c)ii)
 del Protocollo senza che le condizioni dell’articolo 5.2)c)i) siano state soddisfatte, tale notifica di rifiuto provvisorio non è considerata tale. In questo
 caso, l’Ufficio internazionale trasmette ciononostante una copia della notifica al titolare, informa contemporaneamente il titolare e l’Ufficio che ha
 inviato la notifica del fatto che la notifica di rifiuto provvisorio non è considerata tale dall’Ufficio internazionale e ne indica i motivi.
-
-96
-97
-98
-99
-
-Introdotta dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001, in vigore dal
-1° apr. 2002 (RU 2004 5131).
-Introdotta dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001, in vigore dal
-1° apr. 2002 (RU 2004 5131).
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
-
-33
-
-0.232.112.21
 Regola 19
-
-Proprietà industriale
 
 Invalidazioni in parti contraenti designate
 
@@ -1827,23 +1807,45 @@ il fatto che l’invalidazione non può più essere oggetto di ricorso,
 
 iii) il numero della registrazione internazionale,
 iv) il nome del titolare,
-v) se l’invalidazione non concerne la totalità dei prodotti e dei servizi, quei prodotti e servizi per i quali essa è stata pronunciata o quelli per i quali non è
+99
+
+Introdotta dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001, in vigore dal
+1° apr. 2002 (RU 2004 5131).
+100 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
+101 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 3 ott. 2006,
+in vigore dal 1° apr. 2007 (RU 2009 279).
+
+33
+
+0.232.112.21
+
+Proprietà industriale
+
+se l’invalidazione non concerne la totalità dei prodotti e dei servizi, quei prodotti e servizi per i quali essa è stata pronunciata o quelli per i quali non è
 stata pronunciata, e
 vi) la data in cui l’invalidazione è stata pronunciata nonché, se possibile, la data
 in cui essa entra in vigore.
-2)100 Iscrizione dell’invalidazione e informazione del titolare e dell’Ufficio interessato] L’Ufficio internazionale iscrive l’invalidazione nel registro internazionale con i
-dati che figurano nella notifica di invalidazione, e ne informa il titolare. L’Ufficio
-internazionale informa anche l’Ufficio che ha comunicato la notifica di invalidazione della data in cui l’invalidazione è stata iscritta nel registro internazionale se tale
-Ufficio ha chiesto di ricevere queste informazioni.
+v)
+
+2) [Iscrizione dell’invalidazione e informazione del titolare e dell’Ufficio interes
+sato]
+a)
+
+L’Ufficio internazionale iscrive l’invalidazione nel registro internazionale
+con i dati che figurano nella notifica di invalidazione, e ne informa il titolare.
+L’Ufficio internazionale informa anche l’Ufficio che ha comunicato la notifica di invalidazione della data in cui l’invalidazione è stata iscritta nel registro internazionale se tale Ufficio ha chiesto di ricevere queste informazioni.
+
+b)
+
+L’invalidazione è iscritta alla data di ricezione da parte dell’Ufficio internazionale di una notifica che soddisfi le condizioni richieste. 102
+
 Regola 20
 
 Restrizione del diritto del titolare a disporre della registrazione
 internazionale
 
-1)101 [Comunicazione dell’informazione]
-
-100
-
+1) [Comunicazione dell’informazione]
 a)
 
 Il titolare di una registrazione internazionale o l’Ufficio della parte contraente del titolare può informare l’Ufficio internazionale che il diritto del titolare
@@ -1857,29 +1859,44 @@ L’Ufficio di una parte contraente designata può informare l’Ufficio interna
 c)
 
 L’informazione data conformemente al punto a) o b) deve consistere in un
-compendio dei fatti principali riguardanti tale restrizione.
+compendio dei fatti principali riguardanti tale restrizione. 103
+
+2) [Ritiro parziale o totale della restrizione] Quando l’Ufficio internazionale è stato
+informato, in conformità dell’alinea 1), di una restrizione del diritto da parte del
+titolare di disporre della registrazione, la parte che ha comunicato tale informazione
+informa anche l’Ufficio internazionale di qualsiasi ritiro parziale o totale di tale
+restrizione. 104
+3) [Iscrizione]
+a)
+
+102
+
+L’Ufficio internazionale iscrive nel registro internazionale le informazioni
+comunicate in virtù degli alinea 1) e 2) e ne informa il titolare, l’Ufficio della
+parte contraente del titolare e gli Uffici delle parti contraenti designate
+interessate.
 
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 1° apr. 2002 (RU 2004 5131).
-101 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+103 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
+104 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 1° apr. 2002 (RU 2004 5131).
 
 34
 
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
+
+b)
 
 0.232.112.21
 
-2)102 [Ritiro parziale o totale della restrizione] Quando l’Ufficio internazionale è
-stato informato, in conformità dell’alinea 1), di una restrizione del diritto da parte
-del titolare di disporre della registrazione, la parte che ha comunicato tale informazione informa anche l’Ufficio internazionale di qualsiasi ritiro parziale o totale di
-tale restrizione.
-3)103 [Iscrizione] L’Ufficio internazionale iscrive nel registro internazionale le
-informazioni comunicate in virtù degli alinea 1) e 2) e ne informa il titolare, le parti
-contraenti designate interessate e, quando le informazioni sono state comunicate da
-un Ufficio, tale Ufficio.
-4) ...104
-Regola 20bis 105
+Le informazioni comunicate in virtù degli alinea 1) e 2) sono iscritte alla
+data di ricezione da parte dell’Ufficio internazionale, a condizione che la
+comunicazione soddisfi le condizioni richieste. 105
+
+4) ...106
+Regola 20bis 107
 
 Licenze
 
@@ -1907,24 +1924,6 @@ i) quando la persona cui è concessa la licenza è una persona fisica, lo Stato 
 ii) quando il titolare della licenza è una persona giuridica, la forma giuridica di tale persona giuridica nonché lo Stato e, all’occorrenza, l’entità
 territoriale all’interno di tale Stato, in conformità della cui legislazione
 la suddetta persona giuridica è stata costituita,
-
-102
-
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
-103 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
-104 Abrogato dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001, con effetto
-dal 1° apr. 2002 (RU 2004 5131).
-105 Introdotta dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001, in vigore dal
-1° apr. 2002 (RU 2004 5131).
-
-35
-
-0.232.112.21
-
-Proprietà industriale
-
 iii) il fatto che la licenza concerne solo una parte del territorio di una parte
 contraente determinata,
 iv) quando il titolare della licenza ha un mandatario, il nome e l’indirizzo
@@ -1932,7 +1931,22 @@ del mandatario, indicati conformemente alle istruzioni amministrative,
 v) quando la licenza è una licenza esclusiva o una licenza unica, questo
 fatto,
 vi) all’occorrenza, la durata della licenza.
+
+105
+
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 3 ott. 2006,
+in vigore dal 1° apr. 2007 (RU 2009 279).
+106 Abrogato dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001, con effetto
+dal 1° apr. 2002 (RU 2004 5131).
+107 Introdotta dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001, in vigore dal
+1° apr. 2002 (RU 2004 5131).
+
+35
+
+0.232.112.21
 d)
+
+Proprietà industriale
 
 La domanda deve essere firmata dal titolare o dall’Ufficio tramite il quale è
 stata presentata.
@@ -1952,13 +1966,25 @@ considerata abbandonata e l’Ufficio internazionale notifica tale fatto contemp
 queste tasse, dopo aver dedotto un importo corrispondente alla metà delle
 relative tasse di cui al punto 7 della tabella degli emolumenti e tasse.
 
-3) [Iscrizione e notifica] Quando la domanda soddisfa le condizioni previste
-all’alinea 1)a), b) e d), l’Ufficio internazionale iscrive la licenza nel registro internazionale, con le informazioni contenute nella domanda, notifica questo fatto
-all’Ufficio delle parti contraenti designate per le quali è accordata la licenza e informa contemporaneamente il titolare e, se la domanda è stata presentata da un Ufficio,
+3) [Iscrizione e notifica]
+a)
+
+Quando la domanda soddisfa le condizioni previste all’alinea 1) a), b) e d),
+l’Ufficio internazionale iscrive la licenza nel registro internazionale, con le
+informazioni contenute nella domanda, notifica questo fatto all’Ufficio delle
+parti contraenti designate per le quali è accordata la licenza e informa contemporaneamente il titolare e, se la domanda è stata presentata da un Ufficio,
 tale Ufficio.
+
+b)
+
+La licenza è iscritta alla data di ricezione da parte dell’Ufficio internazionale
+di una domanda che soddisfi le condizioni richieste. 108
+
 4) [Modifica o radiazione dell’iscrizione di una licenza] Gli alinea 1) a 3) si applicano mutatis mutandis a una domanda di modifica o di radiazione dell’iscrizione di
 una licenza.
 5) [Dichiarazione in base alla quale l’iscrizione di una data licenza è priva di effetto]
+
+108
 
 36
 
@@ -1977,21 +2003,23 @@ non sono considerati, dalla dichiarazione,
 iii) le disposizioni essenziali corrispondenti della legge, e
 iv) se questa dichiarazione può essere oggetto di riesame o di ricorso.
 
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 3 ott. 2006,
+in vigore dal 1° apr. 2007 (RU 2009 279).
 
-0.232.112.21
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
 
 c)
+
+0.232.112.21
 
 La dichiarazione di cui al punto a) è inviata all’Ufficio internazionale prima
 della scadenza di 18 mesi a decorrere dalla data in cui la notifica di cui all’alinea 3) è stata inviata all’Ufficio interessato.
 
-d)
-
-L’Ufficio internazionale iscrive sul registro internazionale qualsiasi dichiarazione fatta conformemente al punto c), e la notifica, a seconda che la
+d)109 L’Ufficio internazionale iscrive nel registro internazionale qualsiasi dichiarazione fatta conformemente al punto c), e la notifica, a seconda che la
 domanda d’iscrizione della licenza sia stata presentata dal titolare o
-dall’Ufficio, al suddetto titolare o al suddetto Ufficio.
-
+dall’Ufficio, al suddetto titolare o al suddetto Ufficio. La dichiarazione è
+iscritta alla data di ricezione da parte dell’Ufficio internazionale di una
+comunicazione che soddisfi le condizioni richieste.
 e)
 
 Qualsiasi decisione definitiva riguardante una dichiarazione fatta conformemente al punto a) è notificata all’Ufficio internazionale, il quale la iscrive nel
@@ -2037,7 +2065,10 @@ elencati nella registrazione internazionale, tali prodotti e servizi, e
 iii) la data ed il numero di deposito, la data ed il numero di registrazione e,
 all’occorrenza, la data di priorità della registrazione nazionale o regionale
 che è stata sostituita dalla registrazione internazionale.
-2) [Iscrizione] L’Ufficio internazionale iscrive nel registro internazionale le indicazioni notificate in virtù dell’alinea 1) e ne informa il titolare.
+109
+
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 3 ott. 2006,
+in vigore dal 1° apr. 2007 (RU 2009 279).
 
 37
 
@@ -2045,12 +2076,25 @@ che è stata sostituita dalla registrazione internazionale.
 
 Proprietà industriale
 
-Regola 21bis106 Altri fatti relativi a una rivendicazione di preesistenza
-(1) [Rifiuto definitivo di una rivendicazione di preesistenza] Quando una rivendicazione di preesistenza è stata iscritta sul registro internazionale nei confronti della
+La notifica può anche includere informazioni su qualsiasi altro diritto acquisito in
+seguito a questa registrazione nazionale o regionale, in una forma convenuta fra
+l’Ufficio internazionale e l’Ufficio interessato. 110
+2) [Iscrizione]
+a)
+
+L’Ufficio internazionale iscrive nel registro internazionale le indicazioni
+notificate in virtù dell’alinea 1) e ne informa il titolare.
+
+b)
+
+Le indicazioni notificate in virtù dell’alinea 1) sono iscritte alla data di ricezione da parte dell’Ufficio internazionale di una notifica che soddisfi le condizioni richieste. 111
+
+Regola 21bis112 Altri fatti relativi a una rivendicazione di preesistenza
+1) [Rifiuto definitivo di una rivendicazione di preesistenza] Quando una rivendicazione di preesistenza è stata iscritta sul registro internazionale nei confronti della
 designazione di un’organizzazione contraente, l’Ufficio di tale organizzazione
 notifica all’Ufficio internazionale qualsiasi decisione definitiva che rifiuta, in tutto o
 in parte, la validità di questa rivendicazione.
-(2) [Preesistenza rivendicata successivamente alla registrazione internazionale]
+2) [Preesistenza rivendicata successivamente alla registrazione internazionale]
 Quando il titolare di una registrazione internazionale che designa un’organizzazione
 contraente ha, in virtù della legislazione di tale organizzazione contraente, rivendicato direttamente presso l’Ufficio di tale organizzazione la preesistenza di uno o più
 marchi anteriori in, o per, uno Stato membro di questa organizzazione, e quando
@@ -2065,13 +2109,28 @@ lo Stato o gli Stati membri in cui, o per cui, è registrato il marchio anterior
 nonché la data da cui la registrazione di questo marchio è divenuta effettiva e
 il numero della registrazione corrispondente.
 
-(3) [Altre decisioni riguardanti una rivendicazione di preesistenza] L’Ufficio di
+3) [Altre decisioni riguardanti una rivendicazione di preesistenza] L’Ufficio di
 un’organizzazione contraente notifica all’Ufficio internazionale qualsiasi altra
 decisione definitiva riguardante una rivendicazione di preesistenza che è stata iscritta
 nel registro internazionale, compresi il suo ritiro o la sua radiazione.
-(4) [Iscrizione nel registro internazionale] L’Ufficio internazionale iscrive nel
-registro internazionale le informazioni notificate in virtù degli alinea 1) a 3).
+4) [Iscrizione nel registro internazionale] L’Ufficio internazionale iscrive nel registro internazionale le informazioni notificate in virtù degli alinea 1) a 3).
+
+110
+
+Par. introdotto dalla Dec. dell’Assemblea dell’Unione di Madrid del 3 ott. 2006,
+in vigore dal 1° apr. 2007 (RU 2009 279).
+111 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 3 ott. 2006,
+in vigore dal 1° apr. 2007 (RU 2009 279).
+112 Introdotta dalla Dec. dell’Assemblea dell’Unione di Madrid del 1° ott. 2003, in vigore dal
+1° apr. 2004 (RU 2005 111).
+
+38
+
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
+
 Regola 22
+
+0.232.112.21
 
 Cessazione degli effetti della domanda di base, della registrazione
 che ne risulta o della registrazione di base
@@ -2087,35 +2146,18 @@ registrazione internazionale considerata è fondata su una domanda di
 base che non ha dato luogo ad una registrazione, i fatti e le decisioni
 che incidono sulla domanda di base o, quando la registrazione internazionale si fonda su una domanda di base che ha dato luogo ad una
 registrazione, i fatti e le decisioni che incidono su tale registrazione,
-
-106
-
-38
-
-Introdotta dalla Dec. dell’Assemblea dell’Unione di Madrid del 1° ott. 2003, in vigore dal
-1° apr. 2004 (RU 2005 111).
-
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
-
-b)
-
-c)
-
-0.232.112.21
-
 nonché la data a decorrere dalla quale tali fatti e decisioni entrano in
 vigore, e
 iv) quando i suddetti fatti e decisioni incidono sulla registrazione internazionale soltanto nei confronti di taluni dei prodotti e servizi, i prodotti e
 servizi su cui tali fatti e decisioni incidono o quelli su cui tali fatti e
 decisioni non incidono.
-Quando un’azione giudiziaria oggetto dell’articolo 6.4) dell’Accordo, od una
+b) Quando un’azione giudiziaria oggetto dell’articolo 6.4) dell’Accordo, od una
 procedura oggetto del punto i), ii) oppure iii) dell’articolo 6.3) del Protocollo, ha avuto inizio prima della scadenza del periodo di cinque anni ma
 non si è conclusa, prima della scadenza di tale periodo, col giudizio definitivo oggetto dell’articolo 6.4) dell’Accordo, con la decisione finale oggetto
 della seconda frase dell’articolo 6.3) del Protocollo o con il ritiro o la rinuncia oggetto della terza frase dell’articolo 6.3) del Protocollo, l’Ufficio d’origine, quando ne è a conoscenza, notifica tale fatto all’Ufficio internazionale
 non appena possibile dopo la scadenza del suddetto periodo.
-Non appena l’azione giudiziaria o la procedura oggetto del punto b) si è conclusa con un giudizio definitivo oggetto dell’articolo 6.4) dell’Accordo, con
+c) Non appena l’azione giudiziaria o la procedura oggetto del punto b) si è conclusa con un giudizio definitivo oggetto dell’articolo 6.4) dell’Accordo, con
 la decisione finale oggetto della seconda frase dell’articolo 6.3) del Protocollo o col ritiro o la rinuncia oggetto della terza frase dell’articolo 6.3) del Protocollo, l’Ufficio d’origine, quando ne è a conoscenza, notifica tale fatto all’Ufficio internazionale e fornisce le indicazioni oggetto del punto a)i) a iv).
-
 2) [Iscrizione e trasmissione della notifica; radiazione della registrazione internazionale]
 a)
 
@@ -2125,8 +2167,15 @@ all’alinea 1) e trasmette una copia di tale notifica agli Uffici delle parti c
 b)
 
 Quando una notifica oggetto dell’alinea 1)a) oppure c) richiede la radiazione
-della registrazione internazionale e soddisfa le condizioni di tale alinea, l’Ufficio internazionale radia, nei limiti applicabili, la registrazione internazionale nel registro internazionale.
+della registrazione internazionale e soddisfa le condizioni di tale alinea, l’Uf-
 
+39
+
+0.232.112.21
+
+Proprietà industriale
+
+ficio internazionale radia, nei limiti applicabili, la registrazione internazionale nel registro internazionale.
 c)
 
 Quando la registrazione internazionale è stata radiata dal registro internazionale in conformità del punto b), l’Ufficio internazionale notifica agli Uffici
@@ -2138,20 +2187,15 @@ fatto;
 iii) quando la radiazione concerne soltanto taluni dei prodotti e dei servizi,
 quelli che sono stati indicati in virtù dell’alinea 1)a)iv).
 
-39
-
-0.232.112.21
 Regola 23
 
-Proprietà industriale
-
 Divisione o fusione delle domande di base, delle registrazioni che ne
-risultano o delle registrazioni di base 107
+risultano o delle registrazioni di base 113
 
 1) [ Notifica della divisione della domanda di base o della fusione delle domande di
 base] Quando, durante il periodo di cinque anni oggetto dell’articolo 6.3) del Protocollo, la domanda di base è divisa in più domande, o quando più domande di base
 sono fuse in una sola domanda, l’Ufficio d’origine notifica questo fatto all’Ufficio
-internazionale e indica108
+internazionale e indica114
 i)
 
 il numero della registrazione internazionale o, se la registrazione internazionale non è stata ancora effettuata, il numero della domanda di base,
@@ -2160,32 +2204,31 @@ ii)
 
 il nome del titolare o del depositante,
 
-iii)109 il numero di ogni domanda che risulta dalla divisione o il numero della
+iii)115 il numero di ogni domanda che risulta dalla divisione o il numero della
 domanda che risulta dalla fusione.
 2) [Iscrizione e notifica effettuate dall’Ufficio internazionale] L’Ufficio internazionale iscrive nel registro internazionale la notifica oggetto dell’alinea 1) e ne invia
 notifica contemporaneamente agli Uffici delle parti contraenti designate ed al titolare.
-3)110 [Divisione o fusione di registrazioni che risultano da domande di base o da
+3) [Divisione o fusione di registrazioni che risultano da domande di base o da
 registrazioni di base] Si applicano gli alinea 1) e 2), mutatis mutandis, alla divisione
 di qualsiasi registrazione che risulti dalla domanda di base o alla fusione di qualsiasi
 registrazione che risulti da domande di base se tale divisione o tale fusione è intervenuta durante il periodo di cinque anni oggetto dell’articolo 6.3) del Protocollo, ed
 alla divisione della registrazione di base o alla fusione di registrazioni di base se tale
 divisione o tale fusione è intervenuta durante il periodo di cinque anni oggetto
-dell’articolo 6.3) dell’Accordo e dell’articolo 6.3) del Protocollo.
-
-107
+dell’articolo 6.3) dell’Accordo e dell’articolo 6.3) del Protocollo. 116
+113
 
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 1° apr. 2002 (RU 2004 5131).
-108 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+114 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 1° apr. 2002 (RU 2004 5131).
-109 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+115 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 1° apr. 2002 (RU 2004 5131).
-110 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+116 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 1° apr. 2002 (RU 2004 5131).
 
 40
 
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
 
 0.232.112.21
 
@@ -2196,30 +2239,30 @@ Regola 24
 Designazione successiva alla registrazione internazionale
 
 1) [Capacità]
-a)111 Una parte contraente può essere oggetto di una designazione successiva alla
+a)117 Una parte contraente può essere oggetto di una designazione successiva alla
 registrazione internazionale (in seguito detta «designazione successiva»)
 quando, all’atto di tale designazione, il titolare soddisfa le condizioni previste agli articoli 1.2) e 2 dell’Accordo o all’articolo 2 del Protocollo per essere il titolare di una registrazione internazionale.
-b)112 Quando la parte contraente del titolare è vincolata dall’Accordo, il titolare
+b)118 Quando la parte contraente del titolare è vincolata dall’Accordo, il titolare
 può designare, in virtù dell’Accordo, qualsiasi parte contraente che è vincolata dall’Accordo.
-c)113 Quando la parte contraente del titolare è vincolata dal Protocollo, il titolare
+c)119 Quando la parte contraente del titolare è vincolata dal Protocollo, il titolare
 può designare, in virtù del Protocollo, qualsiasi parte contraente che è vincolata dal Protocollo, a condizione che le suddette parti contraenti non siano
 entrambe vincolate dall’Accordo.
 2) [Presentazione; modulo e firma]
-a)114 Una designazione successiva deve essere presentata all’Ufficio internazionale dal titolare o dall’Ufficio della parte contraente del titolare; tuttavia
+a)120 Una designazione successiva deve essere presentata all’Ufficio internazionale dal titolare o dall’Ufficio della parte contraente del titolare; tuttavia
 i) quando si applica la regola 7.1), così come era in vigore prima del 4 ottobre 2001, la designazione deve essere presentata dall’Ufficio
 d’origine;
 ii) quando una o più parti contraenti sono designate in virtù dell’Accordo,
 la designazione successiva deve essere presentata dall’Ufficio della parte contraente del titolare,
-iii)115quando si applica l’alinea 7), la designazione successiva risultante da
+iii)121quando si applica l’alinea 7), la designazione successiva risultante da
 una conversione deve essere presentata dall’Ufficio dell’organizzazione
 contraente.
 b)
 
-111
-112
-113
-114
-115
+117
+118
+119
+120
+121
 
 La designazione successiva deve essere presentata sul modulo ufficiale in un
 esemplare. Quando essa è presentata dal titolare, deve essere firmata dal
@@ -2247,7 +2290,7 @@ titolare, il titolare può firmare la designazione successiva.
 3) [Contenuto]
 a)
 
-Fatto salvo l’alinea 7)b), la designazione successiva deve contenere o indicare116
+Fatto salvo l’alinea 7)b), la designazione successiva deve contenere o indicare122
 i) il numero di registrazione internazionale considerata,
 ii) il nome e l’indirizzo del titolare,
 iii) la parte contraente che è designata,
@@ -2269,32 +2312,32 @@ ciò che è richiesto da tale parte contraente,
 i) essere firmata dal titolare stesso e redatta su un modulo ufficiale separato allegato alla designazione successiva, oppure
 ii) essere inclusa nella designazione successiva.
 
-c)117 La designazione successiva può anche contenere
+c)123 La designazione successiva può anche contenere
 i) le indicazioni e la o le traduzioni, secondo il caso, di cui nella regola
 9.4) b),
 ii) una richiesta intesa a far sì che la designazione successiva abbia effetto
 dopo l’iscrizione di una modifica o di una radiazione concernente la
 registrazione internazionale in questione o dopo il rinnovo della registrazione internazionale,
-iii)118quando la designazione successiva riguarda una parte contraente, le
+iii)124quando la designazione successiva riguarda una parte contraente, le
 indicazioni di cui alla regola 9.5)g)i), fornite su un modulo ufficiale
 allegato alla designazione successiva, e le indicazioni di cui alla regola
 9.5)g)ii).
-116
+122
 
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 1° ott. 2003,
 in vigore dal 1° apr. 2004 (RU 2005 111).
-117 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 sett. 1997,
+123 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 sett. 1997,
 in vigore dal 1° gen. 1998 (RU 2000 695).
-118 Introdotto dalla Dec. dell’Assemblea dell’Unione di Madrid del 1° ott. 2003, in vigore dal
+124 Introdotto dalla Dec. dell’Assemblea dell’Unione di Madrid del 1° ott. 2003, in vigore dal
 1° apr. 2004 (RU 2005 111).
 
 42
 
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
 
 0.232.112.21
 
-d)119 Quando la registrazione internazionale è fondata su una domanda di base,
+d)125 Quando la registrazione internazionale è fondata su una domanda di base,
 una designazione successiva fatta in virtù dell’Accordo deve essere accompagnata da una dichiarazione, firmata dall’Ufficio d’origine, certificante che
 questa domanda si è conclusa con una registrazione e indicante la data e il
 numero di questa registrazione, a meno che detta dichiarazione non sia già
@@ -2302,7 +2345,7 @@ stata ricevuta dall’Ufficio internazionale.
 4) [Emolumenti e tasse] La designazione successiva è subordinata al pagamento
 degli emolumenti e tasse precisati o previsti al punto 5 della tabella degli emolumenti e tasse.
 5) [Irregolarità]
-a)120 Se la designazione successiva non soddisfa le condizioni richieste, e fatto
+a)126 Se la designazione successiva non soddisfa le condizioni richieste, e fatto
 salvo l’alinea 10), l’Ufficio internazionale notifica tale fatto al titolare e, se
 la designazione successiva è stata presentata da un Ufficio, a tale Ufficio.
 b) Se l’irregolarità non è corretta entro tre mesi a decorrere dalla data della sua
@@ -2311,7 +2354,7 @@ abbandonata, e l’Ufficio internazionale notifica tale fatto contemporaneamente
 Ufficio, a tale Ufficio, e rimborsa all’autore del pagamento gli emolumenti e
 tasse pagati, dopo la deduzione di un ammontare corrispondente a metà dell’emolumento di base di cui al punto 5.1 della tabella degli emolumenti e
 tasse.
-c)121 Nonostante i punti a) e b), quando le condizioni stabilite all’alinea 1)b)
+c)127 Nonostante i punti a) e b), quando le condizioni stabilite all’alinea 1)b)
 oppure c) non sono soddisfatte nei confronti di una o più delle parti contraenti designate, la designazione successiva è considerata non contenere la
 designazione di tali parti contraenti, e tutti gli emolumenti complementari o
 le tasse individuali già pagati a nome di tali parti contraenti sono rimborsati.
@@ -2323,20 +2366,20 @@ a)
 Una designazione successiva presentata all’Ufficio internazionale direttamente dal titolare porta, fatto salvo il punto c)i), la data di ricezione da parte
 dell’Ufficio internazionale.
 
-b)122 Una designazione successiva presentata all’Ufficio internazionale da un
+b)128 Una designazione successiva presentata all’Ufficio internazionale da un
 Ufficio porta, fatto salvo il punto c)i), d) ed e), la data in cui essa è stata
 ricevuta da tale Ufficio, a condizione che la suddetta designazione sia stata
 ricevuta dall’Ufficio internazionale entro il termine di due mesi a decorrere
-119
+125
 
 Introdotta dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 sett. 1997
 (RU 2000 695). Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del
 26 set. 2001, in vigore dal 1° apr. 2002 (RU 2004 5131).
-120 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 1° ott. 2003,
+126 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 1° ott. 2003,
 in vigore dal 1° apr. 2004 (RU 2005 111).
-121 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+127 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 1° apr. 2002 (RU 2004 5131).
-122 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 1° ott. 2003,
+128 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 1° ott. 2003,
 in vigore dal 1° apr. 2004 (RU 2005 111).
 
 43
@@ -2364,14 +2407,14 @@ ii) una irregolarità che poggia su condizioni diverse da quelle oggetto degli
 alinea 3)a)i), iii) e iv) e b)i) non incide sulla data applicabile in virtù del
 punto a) o del punto b), a seconda del caso.
 
-d)123 Nonostante i punti a), b) e c), quando contiene una richiesta presentata conformemente al capoverso 3)c)ii), la designazione successiva può recare una
+d)129 Nonostante i punti a), b) e c), quando contiene una richiesta presentata conformemente al capoverso 3)c)ii), la designazione successiva può recare una
 data successiva a quella risultante dall’applicazione del punto a), b) o c).
-e)124 Quando una designazione successiva risulta da una conversione conformemente all’alinea 7), questa designazione successiva porta la data in cui la
+e)130 Quando una designazione successiva risulta da una conversione conformemente all’alinea 7), questa designazione successiva porta la data in cui la
 designazione dell’organizzazione contraente è stata iscritta nel registro
 internazionale.
-(7)125 [Designazione successiva risultante da una conversione]
+(7) [Designazione successiva risultante da una conversione]
 
-123
+129
 
 a)
 
@@ -2387,30 +2430,27 @@ Una domanda di conversione in virtù del punto a) indica gli elementi di cui
 all’alinea 3)a)i) a iii) e v), nonché:
 i) l’organizzazione contraente la cui designazione deve essere convertita,
 e
+ii) il fatto che la designazione successiva di uno Stato membro risultante
+dalla conversione concerne tutti i prodotti e servizi coperti dalla designazione dell’organizzazione contraente o, se la designazione successi-
 
 Introdotta dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 sett. 1997, in vigore
 dal 1° gen. 1998 (RU 2000 695).
-124 Introdotta dalla Dec. dell’Assemblea dell’Unione di Madrid del 1° ott. 2003, in vigore dal
+130 Introdotta dalla Dec. dell’Assemblea dell’Unione di Madrid del 1° ott. 2003, in vigore dal
 1° apr. 2004 (RU 2005 111).
-125 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 1° ott. 2003,
-in vigore dal 1° apr. 2004 (RU 2005 111).
 
 44
 
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
-
-ii)
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
 
 0.232.112.21
 
-il fatto che la designazione successiva di uno Stato membro risultante
-dalla conversione concerne tutti i prodotti e servizi coperti dalla designazione dell’organizzazione contraente o, se la designazione successiva di tale Stato membro riguarda solo una parte di questi prodotti e servizi, tali prodotti e servizi.
-
-(8)126 [Iscrizione e notifica] Quando l’Ufficio internazionale constata che la designazione successiva soddisfa le condizioni richieste, la iscrive sul registro internazionale e notifica questo fatto all’Ufficio della parte contraente che è stata designata nella designazione successiva, e ne informa contemporaneamente il titolare e,
-se la designazione successiva è stata presentata da un Ufficio, tale Ufficio.
-(9)127 [Rifiuto] Le regole 16 a 18 si applicano mutatis mutandis.
-(10)128 [Designazione successiva non considerata tale] Se le condizioni dell’alinea
-2)a) non sono soddisfatte, la designazione successiva non è considerata tale e l’Ufficio internazionale ne informa il mittente.
+va di tale Stato membro riguarda solo una parte di questi prodotti e servizi, tali prodotti e servizi. 131
+(8) [Iscrizione e notifica] Quando l’Ufficio internazionale constata che la designazione successiva soddisfa le condizioni richieste, la iscrive sul registro internazionale e notifica questo fatto all’Ufficio della parte contraente che è stata designata nella designazione successiva, e ne informa contemporaneamente il titolare e,
+se la designazione successiva è stata presentata da un Ufficio, tale Ufficio. 132
+(9) [Rifiuto] Le regole 16 a 18 si applicano mutatis mutandis. 133
+(10) [Designazione successiva non considerata tale] Se le condizioni dell’alinea 2)a)
+non sono soddisfatte, la designazione successiva non è considerata tale e l’Ufficio
+internazionale ne informa il mittente. 134
 Regola 25
 
 Domanda di iscrizione di una modifica; domanda di iscrizione di una
@@ -2428,20 +2468,34 @@ delle parti contraenti designate;
 ii) una limitazione dell’elenco dei prodotti e servizi riguardanti l’insieme o
 talune delle parti contraenti designate;
 iii) una rinuncia riguardante talune parti contraenti designate per tutti i prodotti e servizi;
-iv)129 una modifica del nome o dell’indirizzo del titolare;
+iv)135 una modifica del nome o dell’indirizzo del titolare;
 v) la radiazione della registrazione internazionale riguardante tutte le parti
 contraenti designate per la totalità o per una parte dei prodotti e servizi.
 
-126
+b)136 Fatto salvo il punto c), la domanda deve essere presentata dal titolare o
+dall’Ufficio della parte contraente del titolare; ciononostante, la domanda
+d’iscrizione di un cambiamento di titolare può essere presentata per il tramite
+dell’Ufficio della parte contraente o di una delle parti contraenti indicate in
+questa domanda conformemente all’alinea 2)a)iv).
+131
+132
+133
+134
+135
+136
 
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 1° ott. 2003,
 in vigore dal 1° apr. 2004 (RU 2005 111).
-127 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 1° ott. 2003,
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 1° ott. 2003,
 in vigore dal 1° apr. 2004 (RU 2005 111).
-128 Introdotto dalla Dec. dell’Assemblea dell’Unione di Madrid del 1° ott. 2003, in vigore dal
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 1° ott. 2003,
+in vigore dal 1° apr. 2004 (RU 2005 111).
+Introdotto dalla Dec. dell’Assemblea dell’Unione di Madrid del 1° ott. 2003, in vigore dal
 1° apr. 2004 (RU 2005 111).
-129 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 sett. 1997,
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 sett. 1997,
 in vigore dal 1° gen. 1998 (RU 2000 695).
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
 
 45
 
@@ -2449,15 +2503,10 @@ in vigore dal 1° gen. 1998 (RU 2000 695).
 
 Proprietà industriale
 
-b)130 Fatto salvo il punto c), la domanda deve essere presentata dal titolare o
-dall’Ufficio della parte contraente del titolare; ciononostante, la domanda
-d’iscrizione di un cambiamento di titolare può essere presentata per il tramite
-dell’Ufficio della parte contraente o di una delle parti contraenti indicate in
-questa domanda conformemente all’alinea 2)a)iv).
-c)131 La domanda d’iscrizione di una rinuncia o di una radiazione non può essere
+c)137 La domanda d’iscrizione di una rinuncia o di una radiazione non può essere
 presentata direttamente dal titolare se la rinuncia o la radiazione concerne
 una parte contraente la cui designazione dipende dall’Accordo.
-d)132 Quando la domanda è presentata dal titolare, essa deve essere firmata dal
+d)138 Quando la domanda è presentata dal titolare, essa deve essere firmata dal
 titolare. Quando è presentata da un Ufficio, deve essere firmata da questo
 Ufficio e, quando l’Ufficio lo pretende, anche dal titolare. Quando la
 domanda è presentata da un Ufficio e quando questo Ufficio, senza pretendere che la domanda sia firmata dal titolare, consente che sia firmata anche dal
@@ -2465,12 +2514,11 @@ titolare, il titolare può firmare la domanda.
 2) [Contenuto della domanda]
 a)
 
-130
-131
-132
-133
-134
-135
+137
+138
+139
+140
+141
 
 46
 
@@ -2479,16 +2527,17 @@ radiazione deve contenere o indicare, oltre la modifica o la radiazione richiest
 i) il numero della registrazione internazionale considerata,
 ii) il nome del titolare, salvo quando la modifica si riferisce al nome o
 all’indirizzo del mandatario,
-133
-iii) nel caso di un cambiamento di titolare della registrazione internazionale, il nome e l’indirizzo, indicati in conformità delle istruzioni amministrative, della persona fisica o giuridica indicata nella domanda come
+iii)139 nel caso di un cambiamento di titolare della registrazione internazionale, il nome e l’indirizzo, indicati in conformità delle istruzioni amministrative, della persona fisica o giuridica indicata nella domanda come
 nuovo titolare della registrazione internazionale (più avanti chiamato
 «nuovo titolare»),
-iv)134 nel caso di un cambiamento di titolare della registrazione internazionale, la parte contraente o le parti contraenti nei cui confronti il nuovo
+iv)140 nel caso di un cambiamento di titolare della registrazione internazionale, la parte contraente o le parti contraenti nei cui confronti il nuovo
 titolare soddisfa le condizioni previste negli articoli 1.2) e 2 dell’Accordo o nell’articolo 2.1) del Protocollo per essere il titolare di una registrazione internazionale,
-v)135 nel caso di un cambiamento di titolare della registrazione internazionale, quando l’indirizzo del nuovo titolare indicato in conformità del punto iii) non è sul territorio della parte contraente o di una delle parti con-
+v)141 nel caso di un cambiamento di titolare della registrazione internazionale, quando l’indirizzo del nuovo titolare indicato in conformità del punto iii) non è sul territorio della parte contraente o di una delle parti contraenti, indicata in conformità del punto iv), e a meno che il nuovo
+titolare non abbia indicato che è cittadino di uno Stato contraente o di
+uno Stato membro di un’organizzazione contraente, l’indirizzo dell’azienda, o il domicilio, del nuovo titolare nella parte contraente o in una
+delle parti contraenti nei confronti della quale o delle quali costui soddisfa le condizioni richieste per essere titolare della registrazione
+internazionale,
 
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 1° apr. 2002 (RU 2004 5131).
 Introdotta dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001, in vigore dal
@@ -2500,16 +2549,11 @@ in vigore dal 1° apr. 2002 (RU 2004 5131).
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 1° apr. 2002 (RU 2004 5131).
 
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
 
 0.232.112.21
 
-traenti, indicata in conformità del punto iv), e a meno che il nuovo titolare non abbia indicato che è cittadino di uno Stato contraente o di uno
-Stato membro di un’organizzazione contraente, l’indirizzo dell’azienda,
-o il domicilio, del nuovo titolare nella parte contraente o in una delle
-parti contraenti nei confronti della quale o delle quali costui soddisfa le
-condizioni richieste per essere titolare della registrazione internazionale,
-vi)136 nel caso di un cambiamento di titolare della registrazione internazionale che non riguarda tutti i prodotti e servizi e neppure tutte le parti contraenti designate, i prodotti e servizi e le parti contraenti designate che
+vi)142 nel caso di un cambiamento di titolare della registrazione internazionale che non riguarda tutti i prodotti e servizi e neppure tutte le parti contraenti designate, i prodotti e servizi e le parti contraenti designate che
 sono interessate dal cambiamento di titolare, e
 vii) l’ammontare delle tasse pagate e le modalità di pagamento, o le direttive per prelevare l’ammontare richiesto degli emolumenti e tasse da un
 conto aperto presso l’Ufficio internazionale, e l’identità dell’autore del
@@ -2524,7 +2568,7 @@ ii) quando il nuovo titolare è una persona giuridica, delle indicazioni relativ
 all’occorrenza, all’entità territoriale all’interno di questo Stato, in base
 alla cui legislazione la suddetta persona giuridica è stata costituita.
 
-c)137 La domanda di iscrizione di una modifica o di una radiazione può anche contenere una richiesta intesa a far sì che questa iscrizione sia effettuata prima o
+c)143 La domanda di iscrizione di una modifica o di una radiazione può anche contenere una richiesta intesa a far sì che questa iscrizione sia effettuata prima o
 dopo quella di un’altra modifica o radiazione o di una designazione successiva concernente la registrazione internazionale in questione o dopo il rinnovo della registrazione internazionale.
 3) [Irricevibilità della domanda] Un cambiamento di titolare di una registrazione
 internazionale non può essere iscritto per quanto riguarda una parte contraente designata quando tale parte contraente
@@ -2540,25 +2584,25 @@ ii)
 in virtù dell’alinea 2)a)iv) non è vincolata dal Protocollo o quando nessuna
 delle parti contraenti indicate in virtù di questo alinea è vincolata dal Protocollo.
 
-136
-
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
-137 Introdotta dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 sett. 1997, in vigore
-dal 1° gen. 1998 (RU 2000 695).
-
-47
-
-0.232.112.21
-
-Proprietà industriale
-
 4) [Pluralità di nuovi titolari] Quando la domanda di iscrizione di un cambiamento
 di titolare della registrazione internazionale indica una pluralità di nuovi titolari, tale
 cambiamento non può essere iscritto nei confronti di una parte contraente designata
 se uno o più dei nuovi titolari non soddisfa le condizioni richieste per essere titolari
 della registrazione internazionale nei confronti di questa parte contraente.
+
+142
+
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
+143 Introdotta dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 sett. 1997, in vigore
+dal 1° gen. 1998 (RU 2000 695).
+
+47
+
+0.232.112.21
 Regola 26
+
+Proprietà industriale
 
 Irregolarità nelle domande di iscrizione di una modifica
 o di iscrizione di una radiazione
@@ -2575,55 +2619,54 @@ contemporaneamente al titolare nonché, se la domanda di iscrizione di una modif
 o la domanda di iscrizione di una radiazione è stata presentata da un Ufficio, a questo Ufficio, e rimborsa tutte le tasse pagate all’autore del pagamento di tali tasse,
 dopo la deduzione di un ammontare corrispondente a metà delle tasse pertinenti
 oggetto del punto 7 della tabella degli emolumenti e tasse.
-3)138 [Domanda non considerata tale] Se le condizioni della regola 25.1)b) o c) non
+3) [Domanda non considerata tale] Se le condizioni della regola 25.1)b) o c) non
 sono soddisfatte, la domanda non è considerata tale e l’Ufficio internazionale ne
-informa il mittente.
+informa il mittente. 144
 Regola 27
 
 Iscrizione e notifica di una modifica o di una radiazione; fusione di
 registrazioni internazionali; dichiarazione per cui un cambiamento di
-titolare o una limitazione è privo di effetto139
+titolare o una limitazione è privo di effetto145
 
-1)140 [Iscrizione e notifica di una modifica o di una radiazione]
-a)141 A condizione che la domanda oggetto della regola 25.1)a) sia regolare, l’Ufficio internazionale iscrive senza indugio la modifica o la radiazione nel registro internazionale e notifica questo fatto agli Uffici delle parti contraenti
+1) [Iscrizione e notifica di una modifica o di una radiazione]
+a)146 A condizione che la domanda oggetto della regola 25.1)a) sia regolare, l’Ufficio internazionale iscrive senza indugio la modifica o la radiazione nel registro internazionale e notifica questo fatto agli Uffici delle parti contraenti
 designate nelle quali la modifica ha effetto o, nel caso di una radiazione, agli
 Uffici di tutte le parti contraenti designate, e ne informa contemporaneamente il titolare e, se la domanda è stata presentata da un Ufficio, tale Ufficio.
-Quando l’iscrizione riguarda un cambiamento di titolare, l’Ufficio inter138
-
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
-139 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
-140 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 sett. 1997,
-in vigore dal 1° gen. 1998 (RU 2000 695).
-141 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
-
-48
-
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
-
-0.232.112.21
-
-nazionale deve anche informare l’ex titolare, se si tratta di un cambiamento
+Quando l’iscrizione riguarda un cambiamento di titolare, l’Ufficio internazionale deve anche informare l’ex titolare, se si tratta di un cambiamento
 globale di titolare, e il titolare della parte della registrazione internazionale
 che è stata ceduta o trasmessa, se si tratta di un cambiamento parziale di titolare. Quando la domanda di iscrizione di una radiazione è stata presentata dal
 titolare o da un Ufficio che non sia l’Ufficio d’origine durante il periodo di
 cinque anni di cui all’articolo 6.3) dell’Accordo ed all’articolo 6.3) del Protocollo, l’Ufficio internazionale informa anche l’Ufficio d’origine.
+
+144
+
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
+145 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
+146 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
+
+48
+
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
+
 b)
 
-La modifica o la radiazione è iscritta alla data di ricezione da parte dell’Ufficio internazionale della domanda d’iscrizione che soddisfa le condizioni richieste; tuttavia, quando è stata presentata conformemente alla regola
-25.2)c), una richiesta può essere iscritta a una data ulteriore.
+0.232.112.21
 
-2) ...142
-3)143 [Iscrizione della fusione di registrazioni internazionali] Quando la medesima
+La modifica o la radiazione è iscritta alla data di ricezione da parte dell’Ufficio internazionale della domanda d’iscrizione che soddisfa le condizioni richieste; tuttavia, quando è stata presentata conformemente alla regola
+25.2)c), una richiesta può essere iscritta a una data ulteriore. 147
+
+2) ...148
+3) [Iscrizione della fusione di registrazioni internazionali] Quando la medesima
 persona fisica o giuridica è stata iscritta come titolare di due o più registrazioni
 internazionali che risultano da un cambiamento parziale di titolare, tali registrazioni
 sono fuse dietro richiesta della suddetta persona, presentata direttamente o per il
 tramite dell’Ufficio della parte contraente del titolare. L’Ufficio internazionale
 notifica questo fatto agli Uffici delle parti contraenti designate che sono interessate
 dalla modifica e ne informa contemporaneamente il titolare e, se la domanda è stata
-presentata da un Ufficio, detto Ufficio.
+presentata da un Ufficio, detto Ufficio. 149
 4) [Dichiarazione in base alla quale un cambiamento di titolare è privo di effetto]
 a)
 
@@ -2638,19 +2681,29 @@ i) i motivi per i quali il cambiamento di titolare è privo di effetto,
 ii) le disposizioni essenziali corrispondenti della legge e,
 iii) se questa dichiarazione può essere oggetto di riesame o di ricorso.
 
-c)144 La dichiarazione di cui al punto a) è inviata all’Ufficio internazionale prima
+c)150 La dichiarazione di cui al punto a) è inviata all’Ufficio internazionale prima
 della scadenza del termine di 18 mesi a decorrere dalla data in cui la notifica
 di cui al punto a) è stata inviata all’Ufficio interessato.
-d)145 L’Ufficio internazionale iscrive nel registro internazionale qualsiasi dichiarazione fatta conformemente al punto c) e, a seconda del caso, iscrive come
-142
+d)151 L’Ufficio internazionale iscrive nel registro internazionale qualsiasi dichiarazione fatta conformemente al punto c) e, a seconda del caso, iscrive come
+registrazione internazionale separata quella parte della registrazione internazionale che è stata oggetto della suddetta dichiarazione, e notifica questo
+fatto, a seconda che la domanda di iscrizione di un cambiamento di titolare
+sia stata presentata dal titolare o da un Ufficio al suddetto titolare o al suddetto Ufficio, nonché al nuovo titolare.
 
+147
+148
+149
+150
+151
+
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 sett. 1997,
+in vigore dal 1° gen. 1998 (RU 2000 695).
 Abrogato dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001, con effetto
 dal 1° apr. 2002 (RU 2004 5131).
-143 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 1° apr. 2002 (RU 2004 5131).
-144 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 1° apr. 2002 (RU 2004 5131).
-145 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 1° apr. 2002 (RU 2004 5131).
 
 49
@@ -2659,18 +2712,12 @@ in vigore dal 1° apr. 2002 (RU 2004 5131).
 
 Proprietà industriale
 
-registrazione internazionale separata quella parte della registrazione internazionale che è stata oggetto della suddetta dichiarazione, e notifica questo
-fatto, a seconda che la domanda di iscrizione di un cambiamento di titolare
-sia stata presentata dal titolare o da un Ufficio al suddetto titolare o al suddetto Ufficio, nonché al nuovo titolare.
-e)146 Qualsiasi decisione definitiva riguardante una dichiarazione fatta conformemente al punto c) è notificata all’Ufficio internazionale, il quale la iscrive nel
+e)152 Qualsiasi decisione definitiva riguardante una dichiarazione fatta conformemente al punto c) è notificata all’Ufficio internazionale, il quale la iscrive nel
 registro internazionale e, all’occorrenza, modifica il registro internazionale
 di conseguenza, e notifica questo fatto a seconda che la domanda di
 iscrizione di un cambiamento di titolare sia stata presentata dal titolare o da
 un Ufficio, al suddetto titolare o al suddetto Ufficio, nonché al nuovo titolare.
-5)147 [Dichiarazione in base alla quale una limitazione è priva di effetto]
-
-146
-
+5) [Dichiarazione in base alla quale una limitazione è priva di effetto]
 a)
 
 L’Ufficio di una parte contraente designata a cui l’Ufficio internazionale
@@ -2705,38 +2752,42 @@ e)
 Qualsiasi decisione definitiva riguardante una dichiarazione fatta conformemente al punto c) è notificata all’Ufficio internazionale, il quale la iscrive nel
 registro internazionale e la notifica, a seconda che la domanda di iscrizione
 della limitazione sia stata presentata dal titolare o da un Ufficio, al suddetto
-titolare o al suddetto Ufficio.
-
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
-147 Introdotto dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001, in vigore dal
-1° apr. 2002 (RU 2004 5131).
-
-50
-
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
+titolare o al suddetto Ufficio. 153
 
 Regola 28
-
-0.232.112.21
 
 Rettifiche apportate al registro internazionale
 
 1) [Rettifica] Se l’Ufficio internazionale, intervenendo d’ufficio o dietro richiesta
 del titolare o di un Ufficio, considera che in registro internazionale contiene un
 errore relativo ad una registrazione internazionale, esso modifica il registro di conseguenza.
+152
+
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
+153 Introdotto dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001, in vigore dal
+1° apr. 2002 (RU 2004 5131).
+
+50
+
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
+
+0.232.112.21
+
 2) [Notifica] L’Ufficio internazionale notifica questo fatto contemporaneamente al
 titolare e agli Uffici delle parti contraenti designate in cui tale rettifica ha effetto.
-3)148 [Rifiuto conseguente a una rettifica] Qualsiasi Ufficio di cui all’alinea 2) ha il
+Inoltre, nel caso in cui l’Ufficio che ha chiesto la rettifica non sia una parte contraente designata nella quale la rettifica ha effetto, l’Ufficio internazionale informa di
+questo fatto parimenti tale Ufficio. 154
+3) [Rifiuto conseguente a una rettifica] Qualsiasi Ufficio di cui all’alinea 2) ha il
 diritto di dichiarare, in una notifica indirizzata all’Ufficio internazionale, che considera che la protezione non può, o non può più, essere accordata alla registrazione
 internazionale così come rettificata. L’articolo 5 dell’Accordo o l’articolo 5 del
 Protocollo e le regole 16 a 18 si applicano mutatis mutandis, essendo convenuto che
 il termine per inviare la suddetta notifica è calcolato a decorrere dalla data dell’invio
-della notifica della rettifica all’Ufficio interessato.
-4)149 [Periodo di tempo concesso per una rettifica] Nonostante l’alinea 1), un errore
+della notifica della rettifica all’Ufficio interessato. 155
+4) [Periodo di tempo concesso per una rettifica] Nonostante l’alinea 1), un errore
 imputabile a un ufficio, la rettifica del quale inciderebbe sui diritti derivanti dalla
 registrazione internazionale, può essere rettificato solo se una domanda di rettifica è
-ricevuta dall’Ufficio internazionale entro nove mesi a decorrere dalla data di pubblicazione dell’iscrizione nel registro internazionale che è oggetto della rettifica.
+ricevuta dall’Ufficio internazionale entro nove mesi a decorrere dalla data di pubblicazione dell’iscrizione nel registro internazionale che è oggetto della rettifica. 156
 
 Capitolo 6
 Rinnovi
@@ -2759,12 +2810,17 @@ più tardi alla data in cui il rinnovo della registrazione internazionale deve
 essere effettuato,
 i) dell’emolumento di base,
 ii) all’occorrenza, dell’emolumento suppletivo, e
+iii) dell’emolumento complementare o della tassa individuale, a seconda
+del caso, per ciascuna parte contraente designata per la quale nessun
+rifiuto né invalidazione sono iscritti nel registro internazionale per l’insieme dei prodotti e servizi considerati,
 
-148
+154
 
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 3 ott. 2006,
+in vigore dal 1° apr. 2007 (RU 2009 279).
+155 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 1° apr. 2002 (RU 2004 5131).
-149 Introdotto dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001, in vigore dal
+156 Introdotto dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001, in vigore dal
 1° apr. 2002 (RU 2004 5131).
 
 51
@@ -2773,9 +2829,6 @@ in vigore dal 1° apr. 2002 (RU 2004 5131).
 
 Proprietà industriale
 
-iii) dell’emolumento complementare o della tassa individuale, a seconda
-del caso, per ciascuna parte contraente designata per la quale nessun
-rifiuto né invalidazione sono iscritti nel registro internazionale per l’insieme dei prodotti e servizi considerati,
 come specificati o elencati al punto 6 degli emolumenti e tasse. Tuttavia,
 questo pagamento può essere fatto entro un termine di sei mesi a decorrere
 dalla data in cui il rinnovo della registrazione deve essere effettuato, a condizione che la sovrattassa specificata al punto 6.5 della tabella degli emolumenti e tasse sia pagata contemporaneamente.
@@ -2825,21 +2878,21 @@ sensi dell’articolo 7.2) dell’Accordo o dell’articolo 7.2) del Protocollo.
 3) [Pagamento insufficiente]
 a) Se l’ammontare degli emolumenti e tasse ricevuto è inferiore all’ammontare
 degli emolumenti e tasse richiesto per il rinnovo, l’Ufficio internazionale
-52
-
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
-
-0.232.112.21
-
 notifica questo fatto senza indugio e contemporaneamente al titolare e all’eventuale mandatario. La notifica precisa l’ammontare ancora dovuto.
 b)
 
+52
+
 Se, alla scadenza del termine di sei mesi di cui all’alinea 1)a), l’ammontare
 degli emolumenti e tasse ricevuto è inferiore all’ammontare richiesto in virtù
+
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
+
+0.232.112.21
+
 dell’alinea 1), l’Ufficio internazionale, fatto salvo il punto c), non iscrive il
 rinnovo, notifica tale fatto al titolare e all’eventuale mandatario e rimborsa
 l’ammontare ricevuto all’autore del pagamento.
-
 c)
 
 Se la notifica di cui al punto a) è stata spedita entro i tre mesi che precedono
@@ -2875,16 +2928,17 @@ a)
 Quando una registrazione internazionale non è rinnovata, l’Ufficio internazionale notifica questo fatto agli Uffici di tutte le parti contraenti designate
 in questa registrazione internazionale.
 
-53
-
-0.232.112.21
 b)
-
-Proprietà industriale
 
 Quando una registrazione internazionale non è rinnovata nei confronti di una
 parte contraente designata, l’Ufficio internazionale notifica questo fatto
 all’Ufficio di questa parte contraente.
+
+53
+
+0.232.112.21
+
+Proprietà industriale
 
 Capitolo 7
 Bollettino e base dati
@@ -2893,29 +2947,26 @@ Regola 32
 Bollettino
 
 1) [Informazioni riguardanti le registrazioni internazionali]
-
-150
-
 a)
 
 L’Ufficio internazionale pubblica sul bollettino i dati pertinenti riguardanti
 i) registrazioni internazionali effettuate in virtù della regola 14;
 ii) informazioni comunicate in virtù della regola 16.1);
-iii)150 rifiuti provvisori iscritti in virtù della regola 17.4), indicando se il
+iii)157 rifiuti provvisori iscritti in virtù della regola 17.4), indicando se il
 rifiuto concerne tutti i prodotti e servizi o solo una parte di essi, ma senza l’indicazione dei prodotti e servizi interessati e senza l’indicazione
 dei motivi di rifiuto, delle dichiarazioni e delle informazioni iscritte in
 virtù della regola 17.5)c) e 6)b);
 iv) rinnovi iscritti in virtù della regola 31.1);
-v)151 designazioni successive iscritte in virtù della regola 24.8);
+v)158 designazioni successive iscritte in virtù della regola 24.8);
 vi) la continuazione degli effetti delle registrazioni internazionali in virtù
 della regola 39;
 vii) cambiamenti di titolare, limitazioni, rinunce e modifiche del nome o
 dell’indirizzo del titolare iscritti in virtù della regola 27;
-viii)152 radiazioni effettuate in virtù della regola 22.2) o iscritte in virtù della
+viii)159 radiazioni effettuate in virtù della regola 22.2) o iscritte in virtù della
 regola 27.1) o della regola 34.3)d);
 ix) rettifiche effettuate in virtù della regola 28;
 x) invalidazioni iscritte in virtù della regola 19.2);
-xi)153 informazioni iscritte in virtù delle regole 20, 20bis, 21, 21bis, 22.2)a),
+xi)160 informazioni iscritte in virtù delle regole 20, 20bis, 21, 21bis, 22.2)a),
 23, 27.3) e 4) e 40.3);
 xii) registrazioni internazionali non rinnovate.
 
@@ -2924,22 +2975,7 @@ b)
 La riproduzione del marchio è pubblicata come figura nella domanda internazionale. Quando il depositante ha fatto una dichiarazione di cui alla regola
 9.4)a)vi), la pubblicazione indica tale fatto.
 
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131)..
-151 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 1° ott. 2003,
-in vigore dal 1° apr. 2004 (RU 2005 111).
-152 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
-153 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 1° ott. 2003,
-in vigore dal 1° apr. 2004 (RU 2005 111).
-
-54
-
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
-
 c)
-
-0.232.112.21
 
 Quando una riproduzione a colori è fornita in virtù della regola 9.4)a)v) o
 vii), il bollettino contiene sia una riproduzione del marchio in bianco e nero
@@ -2948,50 +2984,50 @@ che la riproduzione a colori.
 2) [Informazioni riguardanti esigenze particolari e talune dichiarazioni di parti
 contraenti, nonché altre informazioni generali] L’Ufficio internazionale pubblica sul
 bollettino
-i)154 qualsiasi notifica fatta in virtù della regola 7 o della regola 20bis.6) e qualsiasi dichiarazione fatta in virtù della regola 17.5)d) od e);
+157
+
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131)..
+158 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 1° ott. 2003,
+in vigore dal 1° apr. 2004 (RU 2005 111).
+159 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
+160 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 1° ott. 2003,
+in vigore dal 1° apr. 2004 (RU 2005 111).
+
+54
+
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
+
+0.232.112.21
+
+i)161 qualsiasi notifica fatta in virtù della regola 7 o della regola 20bis.6) e qualsiasi dichiarazione fatta in virtù della regola 17.5)d) od e);
 ii)
 
 qualsiasi dichiarazione fatta in virtù dell’articolo 5.2)b) o dell’articolo 5.2)b)
 e c), prima frase, del Protocollo;
 
 iii) qualsiasi dichiarazione fatta in virtù dell’articolo 8.7) del Protocollo;
-iv)155 qualsiasi notifica fatta in virtù della regola 34.2)b) o 3)a);
-v)156 l’elenco dei giorni in cui è previsto che l’Ufficio internazionale non sarà
+iv)162 qualsiasi notifica fatta in virtù della regola 34.2)b) o 3)a);
+v)163 l’elenco dei giorni in cui è previsto che l’Ufficio internazionale non sarà
 aperto al pubblico durante l’anno civile in corso e l’anno civile successivo.
-3) [Indice annuale] L’Ufficio internazionale pubblica per ciascun anno un indice
-alfabetico dei nomi dei titolari delle registrazioni internazionali che sono state oggetto di una pubblicazione sul bollettino durante l’anno considerato. Il nome di ciascun
-titolare è accompagnato dal numero della registrazione internazionale, dall’indicazione della pagina del numero del bollettino su cui è stata effettuata la pubblicazione
-riguardante la registrazione internazionale e dall’indicazione della natura di tale
-pubblicazione, quale la registrazione, il rinnovo, il rifiuto, l’invalidazione, la radiazione o la modifica.
-4) [Numero di esemplari per gli Uffici delle parti contraenti]
+3) [Numero di esemplari per gli Uffici delle parti contraenti]
 a)
 
-L’Ufficio internazionale invia all’Ufficio di ciascuna parte contraente esemplari del bollettino. Ciascun Ufficio ha diritto, gratuitamente, a due esemplari e quando, durante un dato anno civile, il numero delle designazioni
-iscritte nei confronti della parte contraente considerata è superiore a 2000, ad
-un ulteriore esemplare l’anno successivo, più un esemplare supplementare
-ogni 1000 designazioni oltre le 2000. Ciascuna parte contraente può
-acquistare ogni anno, alla metà del prezzo d’abbonamento, un numero di
-esemplari pari a quello a cui ha diritto gratuitamente.
+L’Ufficio internazionale invia all’Ufficio di ciascuna parte contraente esemplari del bollettino. Ciascun Ufficio ha diritto, gratuitamente, a due esemplari e quando, durante un dato anno civile, il numero delle designazioni iscritte
+nei confronti della parte contraente considerata è superiore a 2000, ad un ulteriore esemplare l’anno successivo, più un esemplare supplementare ogni
+1000 designazioni oltre le 2000. Ciascuna parte contraente può acquistare
+ogni anno, alla metà del prezzo d’abbonamento, un numero di esemplari pari
+a quello a cui ha diritto gratuitamente.
 
 b)
 
-Se il bollettino è disponibile sotto più di una forma, ciascun Ufficio può scegliere la forma sotto cui desidera ricevere qualsiasi esemplare a cui ha diritto.
+Se il bollettino è disponibile sotto più di una forma, ciascun Ufficio può
+scegliere la forma sotto cui desidera ricevere qualsiasi esemplare a cui ha
+diritto. 164
 
-154
-
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
-155 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
-156 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
-
-55
-
-0.232.112.21
+4) ...165
 Regola 33
-
-Proprietà industriale
 
 Base dati informatizzata
 
@@ -3003,6 +3039,30 @@ iscritta nel registro internazionale entro un termine di tre giorni lavorativi a
 dalla sua ricezione da parte dell’Ufficio internazionale, questo Ufficio incorpora
 nella base dati informatizzata tutti i dati contenuti nella domanda internazionale o la
 designazione così come è stata ricevuta, nonostante le irregolarità che può presentare.
+
+161
+162
+163
+164
+165
+
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 3 ott. 2006,
+in vigore dal 1° apr. 2007 (RU 2009 279).
+Abrogato dalla Dec. dell’Assemblea dell’Unione di Madrid del 3 ott. 2006,
+con effetto dal 1° apr. 2007 (RU 2009 279).
+
+55
+
+0.232.112.21
+
+Proprietà industriale
+
 3) [Accesso alla base di dati informatizzata] La base dati informatizzata è messa a
 disposizione degli Uffici delle parti contraenti, e del pubblico tramite il pagamento
 della tassa prescritta all’occorrenza, sia attraverso l’accesso in linea sia attraverso
@@ -3015,53 +3075,50 @@ Capitolo 8
 Emolumenti e tasse
 Regola 34
 
-Importo e pagamento degli emolumenti e tasse157
+Importo e pagamento degli emolumenti e tasse166
 
-1)158 [Importo degli emolumenti e tasse] L’importo degli emolumenti e tasse dovuti
-in virtù dell’Accordo, del Protocollo o del presente regolamento di esecuzione, salvo
-le tasse individuali, sono indicati nella tabella degli emolumenti e tasse che figura in
-allegato al presente regolamento di esecuzione del quale è parte integrante.
-2) [Pagamenti]159
-a)160 Gli emolumenti e tasse che figurano nella tabella degli emolumenti e tasse
+1) [Importo degli emolumenti e tasse] L’importo degli emolumenti e tasse dovuti in
+virtù dell’Accordo, del Protocollo o del presente regolamento di esecuzione, salvo le
+tasse individuali, sono indicati nella tabella degli emolumenti e tasse che figura in
+allegato al presente regolamento di esecuzione del quale è parte integrante. 167
+2) [Pagamenti]168
+a)169 Gli emolumenti e tasse che figurano nella tabella degli emolumenti e tasse
 possono essere pagati all’Ufficio internazionale dal depositante o dal titolare
 o, quando l’Ufficio della parte contraente del titolare accetta di percepirli e
 trasferirli ed il depositante o il titolare lo desidera, da tale Ufficio.
 b) Gli emolumenti e tasse che figurano nella tabella degli emolumenti e tasse possono essere pagati all’Ufficio internazionale
-
-157
-
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
-158 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001
-(RU 2004 5131).
-159 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
-160 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
-
-56
-
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
-
-0.232.112.21
-
-i)
-
-per mezzo di un prelievo da un conto corrente aperto presso l’Ufficio
+i) per mezzo di un prelievo da un conto corrente aperto presso l’Ufficio
 internazionale,
 ii) per mezzo di un versamento sul conto corrente postale svizzero
 dell’Ufficio internazionale o su qualsiasi conto bancario dell’Ufficio
 internazionale indicato allo scopo,
 iii) per mezzo di assegno bancario,
 iv) per mezzo di un versamento in contanti all’Ufficio internazionale.
-3)161 [Tassa individuale pagabile in due rate]
+3) [Tassa individuale pagabile in due rate]
 a)
+
+166
 
 Una parte contraente che fa, o che ha fatto, una dichiarazione in virtù dell’articolo 8.7) del Protocollo può notificare al Direttore generale che la tassa individuale da pagare in relazione a una designazione di tale parte contraente
 comprende due rate, la prima delle quali deve essere pagata al momento del
+
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
+167 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001
+(RU 2004 5131).
+168 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
+169 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
+
+56
+
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
+
+0.232.112.21
+
 deposito della domanda internazionale o della designazione successiva della
 detta parte contraente e la seconda a una data successiva che è stabilita conformemente alla legislazione di tale parte contraente.
-
 b)
 
 In caso di applicazione del punto a), i riferimenti a una tassa individuale ai
@@ -3084,23 +3141,12 @@ della tassa individuale è pagata entro il termine applicabile, l’Ufficio inte
 all’Ufficio della parte contraente considerata. Se la seconda rata della tassa
 individuale non è pagata entro il termine applicabile, l’Ufficio internazionale
 notifica tale fatto all’Ufficio della parte contraente considerata, radia la registrazione internazionale dal registro internazionale in relazione alla parte
-contraente considerata e notifica questo fatto al titolare.
+contraente considerata e notifica questo fatto al titolare. 170
 
-4)162 [Modalità di pagamento degli emolumenti e delle tasse all’Ufficio internazionale] Gli emolumenti e tasse sono pagati all’Ufficio internazionale secondo le modalità specificate nelle istruzioni amministrative.
-161
-
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 4 ott. 2001 (RU 2004 5131).
-162 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
-
-57
-
-0.232.112.21
-
-Proprietà industriale
-
-5)163 [Indicazioni che corredano il pagamento] Al momento del pagamento di un
+4) [Modalità di pagamento degli emolumenti e delle tasse all’Ufficio internazionale]
+Gli emolumenti e tasse sono pagati all’Ufficio internazionale secondo le modalità
+specificate nelle istruzioni amministrative. 171
+5) [Indicazioni che corredano il pagamento] Al momento del pagamento di un
 emolumento o di una tassa all’Ufficio internazionale, occorre indicare
 i)
 
@@ -3110,25 +3156,39 @@ considerato e l’oggetto del pagamento;
 ii)
 
 dopo la registrazione internazionale, il nome del titolare, il numero della
-registrazione internazionale considerata e l’oggetto del pagamento.
+registrazione internazionale considerata e l’oggetto del pagamento. 172
 
-6)164 [Data del pagamento]
+6) [Data del pagamento]
 a)
 
 Fatte salve la regola 30.1)b) e il punto b), un emolumento o una tassa è considerato pagato all’Ufficio internazionale il giorno in cui l’Ufficio internazionale riceve l’importo dovuto.
 
+170
+
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 4 ott. 2001 (RU 2004 5131).
+171 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
+172 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
+
+57
+
+0.232.112.21
 b)
+
+Proprietà industriale
 
 Quando l’importo dovuto è disponibile su un conto aperto presso l’Ufficio
 internazionale e l’Ufficio ha ricevuto dal titolare del conto le istruzioni per
 operare il prelievo, l’emolumento o la tassa è considerato pagato all’Ufficio
 internazionale il giorno in cui l’Ufficio internazionale riceve una domanda
 internazionale, una designazione successiva, una domanda d’iscrizione di
-una modifica o l’istruzione di rinnovare una registrazione internazionale.
+una modifica o l’istruzione di rinnovare una registrazione internazionale. 173
 
-7)165 [Modifica dell’importo degli emolumenti e tasse]
+7) [Modifica dell’importo degli emolumenti e tasse]
 
-163
+173
 
 a)
 
@@ -3154,39 +3214,38 @@ d)
 
 Quando l’ammontare degli emolumenti e tasse che devono essere pagati per
 il rinnovo di una registrazione internazionale è modificato tra la data del
-
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
-164 Introdotto dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001, in vigore dal
-1° apr. 2002 (RU 2004 5131).
-165 Introdotto dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001
-(RU 2004 5131).
-
-58
-
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
-
-0.232.112.21
-
 pagamento e la data in cui il rinnovo deve essere effettuato, l’ammontare che
 è applicabile è quello che era in vigore alla data del pagamento, o alla data
 considerata essere quella del pagamento in conformità della regola 30.1)b).
 Quando il pagamento avviene dopo la data in cui il rinnovo doveva essere
 effettuato, l’ammontare che è applicabile è quello che era in vigore a tale
 data.
+
 e)
 
 Quando l’ammontare di qualsiasi emolumento o di qualsiasi tassa diversi
 dagli emolumenti e tasse di cui ai punti a), b), c) e d) è modificato, l’ammontare applicabile è quello che era in vigore alla data in cui l’emolumento
-o la tassa sono stati ricevuti dall’Ufficio internazionale.
+o la tassa sono stati ricevuti dall’Ufficio internazionale. 174
+
+Introdotto dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001, in vigore dal
+1° apr. 2002 (RU 2004 5131).
+174 Introdotto dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001
+(RU 2004 5131).
+
+58
+
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
 
 Regola 35
 
+0.232.112.21
+
 Valuta di pagamento
 
-1)166 [Obbligo di utilizzare la valuta svizzera] Tutti i pagamenti dovuti in conformità di questo regolamento di esecuzione devono essere fatti all’Ufficio internazionale
-in valuta svizzera nonostante il fatto che, se gli emolumenti e tasse sono pagati da un
-Ufficio, questo Ufficio abbia potuto percepirli in valuta diversa.
+1) [Obbligo di utilizzare la valuta svizzera] Tutti i pagamenti dovuti in conformità
+di questo regolamento di esecuzione devono essere fatti all’Ufficio internazionale in
+valuta svizzera nonostante il fatto che, se gli emolumenti e tasse sono pagati da un
+Ufficio, questo Ufficio abbia potuto percepirli in valuta diversa. 175
 2) [Determinazione dell’ammontare delle tasse individuali in valuta svizzera]
 a)
 
@@ -3203,7 +3262,7 @@ della tassa individuale in valuta svizzera, dopo una consultazione con
 l’Ufficio della parte contraente interessata, sulla base del tasso ufficiale di
 cambio delle Nazioni Unite.
 
-c)167 Quando, durante più di tre mesi consecutivi, il tasso ufficiale di cambio delle
+c)176 Quando, durante più di tre mesi consecutivi, il tasso ufficiale di cambio delle
 Nazioni Unite tra la valuta svizzera ed un’altra valuta nella quale l’ammontare di una tassa individuale è stato indicato da una parte contraente, è
 superiore o inferiore di almeno il 5 % in rapporto all’ultimo tasso di cambio
 applicato per la determinazione dell’ammontare della tassa individuale in
@@ -3215,11 +3274,20 @@ ammontare è applicabile a decorrere dalla data fissata dal Direttore generale,
 essendo convenuto che questa data è situata al più presto un mese ed al più
 tardi due mesi dopo la data della pubblicazione del suddetto ammontare sul
 bollettino.
-166
+d)177 Quando, durante più di tre mesi consecutivi, il tasso ufficiale di cambio delle
+Nazioni Unite tra la valuta svizzera ed un’altra valuta nella quale l’ammontare di una tassa individuale è stato indicato da una parte contraente, è inferiore di almeno il 10 % in rapporto all’ultimo tasso di cambio applicato per
+la determinazione dell’ammontare della tassa individuale in valuta svizzera,
+il Direttore generale stabilisce un nuovo ammontare della tassa individuale
+in valuta svizzera, sulla base del tasso attuale ufficiale di cambio delle
+Nazioni Unite. Il nuovo ammontare è applicabile a decorrere dalla data stabilita dal Direttore generale, essendo convenuto che tale data è situata al più
+
+175
 
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 1° apr. 2002 (RU 2004 5131).
-167 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 sett. 1997,
+176 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 sett. 1997,
+in vigore dal 1° gen. 1998 (RU 2000 695).
+177 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 sett. 1997,
 in vigore dal 1° gen. 1998 (RU 2000 695).
 
 59
@@ -3228,12 +3296,6 @@ in vigore dal 1° gen. 1998 (RU 2000 695).
 
 Proprietà industriale
 
-d)168 Quando, durante più di tre mesi consecutivi, il tasso ufficiale di cambio delle
-Nazioni Unite tra la valuta svizzera ed un’altra valuta nella quale l’ammontare di una tassa individuale è stato indicato da una parte contraente, è inferiore di almeno il 10 % in rapporto all’ultimo tasso di cambio applicato per
-la determinazione dell’ammontare della tassa individuale in valuta svizzera,
-il Direttore generale stabilisce un nuovo ammontare della tassa individuale
-in valuta svizzera, sulla base del tasso attuale ufficiale di cambio delle
-Nazioni Unite. Il nuovo ammontare è applicabile a decorrere dalla data stabilita dal Direttore generale, essendo convenuto che tale data è situata al più
 presto un mese e al più tardi due mesi dopo la data della pubblicazione del
 suddetto ammontare sul bollettino.
 Regola 36
@@ -3263,7 +3325,7 @@ vi) qualsiasi domanda fatta da un Ufficio in virtù della prima frase dell’art
 vii) l’esistenza di un’azione giudiziaria o di una sentenza definitiva che abbia
 un’incidenza sulla domanda di base, sulla registrazione che ne risulta o sulla
 registrazione di base,
-viii)169 qualsiasi rifiuto in conformità della regola 17, della regola 24.9) o della
+viii)178 qualsiasi rifiuto in conformità della regola 17, della regola 24.9) o della
 regola 28.3), o qualsiasi dichiarazione in conformità della regola 17.5) o 6),
 della regola 20bis.5) o della regola 27.4) o 5),
 ix) l’invalidazione della registrazione internazionale,
@@ -3273,21 +3335,7 @@ le informazioni comunicate in virtù della regola 20,
 
 xi) qualsiasi notifica in virtù della regola 21 e della regola 23,
 xii) qualsiasi rettifica del registro internazionale.
-
-168
-
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 sett. 1997,
-in vigore dal 1° gen. 1998 (RU 2000 695).
-169 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 1° ott. 2003,
-in vigore dal 1° apr. 2004 (RU 2005 111).
-
-60
-
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
-
 Regola 37
-
-0.232.112.21
 
 Ripartizione degli emolumenti suppletivi e degli emolumenti
 complementari
@@ -3301,6 +3349,16 @@ due
 
 per le parti contraenti che procedono, inoltre, ad un esame
 di anteriorità:
+
+178
+
+60
+
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 1° ott. 2003,
+in vigore dal 1° apr. 2004 (RU 2005 111).
+
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
+
 a)
 
 in seguito a opposizione di terzi
@@ -3309,11 +3367,13 @@ b)
 
 d’ufficio
 
+0.232.112.21
+
 tre
 
 quattro
 2) Il coefficiente quattro è applicato anche alle parti contraenti che procedono d’ufficio a ricerche di anteriorità con indicazione delle anteriorità più pertinenti.
-Regola 38170
+Regola 38179
 
 Iscrizione dell’ammontare delle tasse individuali portato a credito
 delle parti contraenti interessate
@@ -3338,76 +3398,60 @@ Intellettuale una dichiarazione di continuazione che ha come effetto l’applica
 dell’Accordo, del Protocollo o di entrambi da parte dello Stato successore, qualsiasi
 registrazione internazionale che era in vigore nella parte contraente predecessora alla
 data stabilita in conformità dell’alinea 2) produce i suoi effetti nello Stato successore
-se sono osservate le condizioni seguenti:171
-
-170
-
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
-171 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 3 ott. 2006
-(RU 2007 2865).
-
-61
-
-0.232.112.21
+se sono osservate le condizioni seguenti:180
 i)
-
-Proprietà industriale
 
 deposito presso l’Ufficio internazionale, entro i sei mesi che seguono un
 parere indirizzato in tal senso dall’Ufficio internazionale al titolare della
 registrazione considerata, di una domanda affinché tale registrazione internazionale continui ad avere effetto nello Stato successore, e
 
-ii)172pagamento all’Ufficio internazionale, entro i medesimi termini di scadenza,
+ii)181pagamento all’Ufficio internazionale, entro i medesimi termini di scadenza,
 di una tassa di 41 franchi svizzeri, che sarà trasferita dall’Ufficio internazionale all’Ufficio nazionale dello Stato successore, e di una tassa di 23 franchi
 svizzeri a profitto dell’Ufficio internazionale.
+179
+
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
+180 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 3 ott. 2006
+(RU 2007 2865).
+181 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 3 ott. 2006
+(RU 2007 2865).
+
+61
+
+0.232.112.21
+
+Proprietà industriale
+
 2) La data di cui all’alinea 1) è la data notificata dallo Stato successore all’Ufficio
 internazionale ai sensi di questa regola, a condizione che tale data non sia antecedente alla data dell’indipendenza dello Stato successore.
 3) L’Ufficio internazionale, a partire dalla ricezione della domanda e dell’ammontare delle tasse indicate all’alinea 1), notifica questo fatto all’Ufficio nazionale dello
 Stato successore e procede alla corrispondente iscrizione nel registro internazionale.
-4)173 Per quanto concerne qualsiasi registrazione internazionale per la quale
-l’Ufficio dello Stato successore ha ricevuto una notifica in virtù dell’alinea 3),
-questo Ufficio può rifiutare la protezione soltanto se il termine applicabile secondo
-l’articolo 5.2) dell’Accordo o secondo l’articolo 5.2) a), b) o c) del Protocollo non è
-scaduto nei confronti dell’estensione territoriale alla parte contraente predecessora e
-se la notifica del rifiuto è ricevuta dall’Ufficio internazionale entro tale termine.
-5)174 Questa regola non si applica alla Federazione russa, né a uno Stato che abbia
+4) Per quanto concerne qualsiasi registrazione internazionale per la quale l’Ufficio
+dello Stato successore ha ricevuto una notifica in virtù dell’alinea 3), questo Ufficio
+può rifiutare la protezione soltanto se il termine applicabile secondo l’articolo 5.2)
+dell’Accordo o secondo l’articolo 5.2) a), b) o c) del Protocollo non è scaduto nei
+confronti dell’estensione territoriale alla parte contraente predecessora e se la notifica del rifiuto è ricevuta dall’Ufficio internazionale entro tale termine. 182
+5) Questa regola non si applica alla Federazione russa, né a uno Stato che abbia
 depositato presso il Direttore generale una dichiarazione in cui affermi di essere il
-prosecutore della personalità giuridica di una parte contraente.
+prosecutore della personalità giuridica di una parte contraente. 183
 Regola 40
 
 Entrata in vigore; disposizioni transitorie
 
 1) [Entrata in vigore] Questo regolamento d’esecuzione entra in vigore il 1° aprile
-1996 e sostituisce, a decorrere da tale data, il regolamento d’esecuzione dell’Accordo175 così come era in vigore fino al 31 marzo 1996 (più avanti chiamato «regolamento d’esecuzione dell’Accordo»).
+1996 e sostituisce, a decorrere da tale data, il regolamento d’esecuzione dell’Accordo184 così come era in vigore fino al 31 marzo 1996 (più avanti chiamato «regolamento d’esecuzione dell’Accordo»).
 2) [Disposizioni transitorie generali]
 a)
 
-172
+182
 
 Nonostante l’alinea 1),
 i) una domanda internazionale di cui è stata ricevuta la richiesta di presentazione all’Ufficio internazionale, o è considerata essere stata ricevuta
 in virtù della regola 11.1)a) oppure c), dall’Ufficio d’origine prima del
 1° aprile 1996, è considerata, nei limiti in cui essa soddisfa le condizioni richieste dal regolamento d’esecuzione dell’Accordo, soddisfare
 le condizioni applicabili ai sensi della regola 14;
-
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 3 ott. 2006
-(RU 2007 2865).
-173 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 3 ott. 2006
-(RU 2007 2865).
-174 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 3 ott. 2006
-(RU 2007 2865).
-175 [RU 1989 102, 1994 834]
-
-62
-
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
-
-0.232.112.21
-
-ii)
-
-una domanda di iscrizione di una modifica in virtù della regola 20 del
+ii) una domanda di iscrizione di una modifica in virtù della regola 20 del
 regolamento d’esecuzione dell’Accordo inviata dall’Ufficio d’origine o
 da un altro Ufficio interessato all’Ufficio internazionale prima del
 1° aprile 1996, o la cui data di ricezione da parte dell’Ufficio d’origine
@@ -3416,6 +3460,19 @@ internazionale, quando tale data può esser stabilita, è precedente al
 1° aprile 1996, è considerata, nei limiti in cui essa soddisfa le condizioni richieste dal regolamento d’esecuzione dell’Accordo, soddisfare le
 condizioni applicabili ai sensi della regola 24.7) o essere regolare ai
 sensi della regola 27;
+
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 3 ott. 2006
+(RU 2007 2865).
+183 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 3 ott. 2006
+(RU 2007 2865).
+184 [RU 1989 102, 1994 834]
+
+62
+
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
+
+0.232.112.21
+
 iii) una domanda internazionale, o una domanda di iscrizione di una modifica in virtù della regola 20 del regolamento d’esecuzione dell’Accordo,
 la quale, prima del 1° aprile 1996, è stata oggetto di un provvedimento
 dell’Ufficio internazionale come stabilito dalle regole 11, 12, 13 oppure
@@ -3429,13 +3486,13 @@ di una parte contraente designata prima del 1° aprile 1996 è considerata,
 nei limiti in cui soddisfa le condizioni richieste dal regolamento
 d’esecuzione dell’Accordo, soddisfare le condizioni applicabili ai sensi
 della regola 17.4) e 5) o della regola 19.2).
-b)176 Ai sensi della regola 34.7), gli emolumenti e tasse in vigore a qualsiasi data
+b)185 Ai sensi della regola 34.7), gli emolumenti e tasse in vigore a qualsiasi data
 antecedente al 1° aprile 1996 sono gli emolumenti e tasse prescritti dalla
 regola 32 del regolamento di esecuzione dell’Accordo.
-c)177 Nonostante la regola 10.1), quando, in conformità della regola 34.7)a), gli
+c)186 Nonostante la regola 10.1), quando, in conformità della regola 34.7)a), gli
 emolumenti e tasse pagati per il deposito di una domanda internazionale
 sono gli emolumenti e tasse prescritti per 20 anni dalla regola 32 del regolamento di esecuzione dell’Accordo, non è dovuto un secondo versamento.
-d)178 Quando, in conformità della regola 34.7)b), gli emolumenti e tasse pagati per
+d)187 Quando, in conformità della regola 34.7)b), gli emolumenti e tasse pagati per
 una designazione successiva sono gli emolumenti e tasse prescritti dalla
 regola 32 del regolamento di esecuzione dell’Accordo, non si applica
 l’alinea 3).
@@ -3444,27 +3501,11 @@ gli emolumenti e tasse richiesti sono stati pagati per 20 anni]
 a)
 
 Quando una registrazione internazionale per la quale gli emolumenti e tasse
-richiesti erano stati pagati per 20 anni è oggetto di una designazione succes-
-
-176
-
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
-177 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
-178 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
-
-63
-
-0.232.112.21
-
-Proprietà industriale
-
-siva in virtù della regola 24 e quando il termine di protezione in corso di
+richiesti erano stati pagati per 20 anni è oggetto di una designazione successiva in virtù della regola 24 e quando il termine di protezione in corso di
 questa registrazione internazionale scade più di dieci anni dopo la data di
 entrata in vigore della designazione successiva quale era stata stabilita in
 conformità della regola 24.6), si applicano le disposizioni dei punti b) e c).
+
 b)
 
 Sei mesi prima della scadenza del primo periodo di dieci anni del termine di
@@ -3472,6 +3513,21 @@ protezione in corso della registrazione internazionale, l’Ufficio internaziona
 sono indicate la data esatta di scadenza del primo periodo di dieci anni e le
 parti contraenti che sono state oggetto di designazioni successive di cui al
 punto a). La regola 29 si applica mutatis mutandis.
+
+185
+
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
+186 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
+187 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
+
+63
+
+0.232.112.21
+
+Proprietà industriale
 
 c)
 
@@ -3494,37 +3550,24 @@ L’Ufficio internazionale notifica agli Uffici delle parti contraenti designate
 che sono interessate il fatto che il pagamento è stato effettuato o meno per il
 secondo periodo di dieci anni e informa contemporaneamente il titolare.
 
-(4)179 [Disposizioni transitorie riguardanti le lingue] La regola 6 così come era in
+(4) [Disposizioni transitorie riguardanti le lingue] La regola 6 così come era in
 vigore prima del 1° aprile 2004 continua ad applicarsi nei confronti di qualsiasi
 domanda internazionale ricevuta, o che si considera essere stata ricevuta conformemente alla regola 11.1)a) o c), dall’Ufficio d’origine prima di tale data, nonché nei
 confronti di qualsiasi registrazione internazionale che ne risulta e di qualsiasi comunicazione ad essa riferita. La regola 6 così come era in vigore prima del 1° aprile
 2004 cessa di applicarsi quando una designazione successiva fatta in virtù del Protocollo è la prima presentata direttamente all’Ufficio internazionale o è presentata
-all’Ufficio della parte contraente del titolare a partire o dopo questa data, a condizione che la suddetta designazione successiva sia iscritta nel registro internazionale.
-Regola 41180
+all’Ufficio della parte contraente del titolare a partire o dopo questa data, a condizione che la suddetta designazione successiva sia iscritta nel registro internazionale. 188
+Regola 41189
 
 Istruzioni amministrative
 
 1) [Istruzioni amministrative e materie trattate]
 a)
 
-179
-
 Il Direttore generale elabora istruzioni amministrative. Il Direttore generale
 può modificarle. Prima di stabilire o di modificare le istruzioni amministrative, il Direttore generale consulta gli Uffici che sono direttamente interessati
 dalle istruzioni amministrative o dalle modifiche proposte.
 
-Introdotto dalla Dec. dell’Assemblea dell’Unione di Madrid del 1° ott. 2003, in vigore dal
-1° apr. 2004 (RU 2005 111).
-180 Introdotta dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001, in vigore dal
-1° apr. 2002 (RU 2004 5131).
-
-64
-
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
-
 b)
-
-0.232.112.21
 
 Le istruzioni amministrative trattano questioni per le quali il presente regolamento di esecuzione rinvia esplicitamente a tali istruzioni e particolari
 relativi all’applicazione del presente regolamento di esecuzione.
@@ -3535,10 +3578,23 @@ generale agisce in conseguenza.
 3) [Pubblicazione ed entrata in vigore]
 a)
 
+188
+
 Le istruzioni amministrative e ogni modifica di cui sono oggetto vengono
 pubblicate nel bollettino.
 
+Introdotto dalla Dec. dell’Assemblea dell’Unione di Madrid del 1° ott. 2003, in vigore dal
+1° apr. 2004 (RU 2005 111).
+189 Introdotta dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001, in vigore dal
+1° apr. 2002 (RU 2004 5131).
+
+64
+
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
+
 b)
+
+0.232.112.21
 
 Ciascuna pubblicazione precisa la data in cui entrano in vigore le disposizioni pubblicate. Le date possono essere differenti per disposizioni diverse,
 fermo restando che nessuna disposizione può entrare in vigore prima della
@@ -3548,7 +3604,7 @@ sua pubblicazione nel bollettino.
 delle istruzioni amministrative, da un canto, e una disposizione dell’Accordo, del Protocollo o del presente regolamento di esecuzione, dall’altro,
 quest’ultima prevale.
 
-Gebührenverzeichnis
+Elenco delle tasse e degli emolumenti
 1. Domande internazionali assoggettate esclusivamente
 all’Accordo
 I seguenti emolumenti e tasse devono essere pagati e coprono
@@ -3596,17 +3652,7 @@ quando una riproduzione del marchio è a colori
 653
 903
 
-65
-
-0.232.112.21
-
 2.2
-
-2.3
-
-2.4
-
-Proprietà industriale
 
 Emolumento suppletivo per ogni classe di prodotti e
 servizi oltre la terza (articolo 8.2)ii) del Protocollo),
@@ -3617,6 +3663,8 @@ di seguito)
 
 73
 
+2.3
+
 Emolumento complementare per la designazione di ogni
 parte contraente designata (articolo 8.2)iii) del
 Protocollo), salvo quando la parte contraente designata è
@@ -3625,6 +3673,13 @@ tassa individuale (vedasi il punto 2.4 qui di seguito)
 (vedasi l’articolo 8.7)a)ii) del Protocollo)
 
 73
+65
+
+0.232.112.21
+
+2.4
+
+Proprietà industriale
 
 Tassa individuale per la designazione di ogni parte
 contraente designata per la quale una tassa individuale
@@ -3676,16 +3731,9 @@ l’Ufficio di uno Stato vincolato (anche) dall’Accordo
 complementare): l’ammontare della tassa individuale è
 stabilito da ciascuna parte contraente interessata
 
-4. n Irregolarità riguardanti la classificazione dei prodotti e
+4. Irregolarità riguardanti la classificazione dei prodotti e
 dei servizi
 Le seguenti tasse devono essere pagate (regola 12.1)b)):
-
-66
-
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
-
-0.232.112.21
-
 4.1
 
 Quando i prodotti e servizi non sono raggruppati per
@@ -3709,7 +3757,13 @@ essendo convenuto che, se l’ammontare totale dovuto in
 virtù di questo punto nei confronti di una domanda
 internazionale è inferiore a 150 franchi svizzeri, nessuna
 tassa dovrà essere pagata
-5. n Designazione successiva alla registrazione internazionale
+66
+
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
+
+0.232.112.21
+
+5. Designazione successiva alla registrazione internazionale
 I seguenti emolumenti e tasse devono essere pagati e coprono il
 periodo tra la data in cui la designazione entra in vigore e la
 scadenza del periodo per il quale la registrazione internazionale è
@@ -3743,7 +3797,7 @@ pagata (vedasi l’articolo 8.7)a) del Protocollo):
 l’ammontare della tassa individuale è stabilito da
 ciascuna parte contraente interessata
 
-6. n Rinnovo
+6. Rinnovo
 I seguenti emolumenti e tasse devono essere pagati e coprono
 10 anni:
 6.1
@@ -3760,17 +3814,13 @@ devono essere pagate tasse individuali
 
 73
 
+6.3
+
 Emolumento complementare per una parte contraente
 designata per la quale una tassa individuale non deve
 essere pagata
 
 73
-
-6.3
-
-67
-
-0.232.112.21
 
 6.4
 
@@ -3785,18 +3835,21 @@ stabilito da ciascuna parte contraente interessata
 
 Sovrattassa per l’uso del periodo di tolleranza
 
-Proprietà industriale
-
 50% dell’ammontare
 dell’emolumento dovuto in base
 al punto 6.1
 
-7. n Modifica
+7. Modifica
 7.1
 
 Trasmissione totale di una registrazione internazionale
 
 177
+67
+
+0.232.112.21
+
+Proprietà industriale
 
 7.2
 
@@ -3816,22 +3869,22 @@ più parti contraenti, essa sia la medesima per tutte
 
 177
 
+7.4
+
 Modifica del nome o dell’indirizzo del titolare di una
 o di più registrazioni internazionali per le quali è richiesta l’iscrizione di una medesima modifica nella
 medesima domanda
 
 150
 
-7.4
-
-8. n Informazioni riguardanti le registrazioni internazionali
+8. Informazioni riguardanti le registrazioni internazionali
 8.1
 
 8.2
 
 8.3
 
-68
+8.4
 
 Compilazione di un estratto autenticato del Registro
 internazionale consistente in un’analisi della situazione
@@ -3857,15 +3910,6 @@ per ogni pagina oltre la terza
 Dichiarazione singola o informazione singola fornita per
 iscritto
 per una sola registrazione internazionale
-
-77
-
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
-
-8.4
-
-0.232.112.21
-
 per ciascuna delle successive registrazioni internazionali, se la medesima informazione è richiesta nella
 medesima domanda
 
@@ -3876,15 +3920,23 @@ registrazione internazionale, per pagina
 
 5
 
-9. n Servizi speciali
+9. Servizi speciali
 L’Ufficio internazionale è autorizzato a percepire una tassa, il cui
 ammontare sarà fissato dall’Ufficio medesimo, per le operazioni
 che devono essere effettuate d’urgenza e per i servizi che non sono
 coperti da questa tabella degli emolumenti e tasse.
 
+68
+
+77
+
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
+
+0.232.112.21
+
 Istruzioni amministrative per l’applicazione
 dell’Accordo di Madrid per la registrazione internazionale dei marchi
-e del Protocollo relativo a tale Accordo181
+e del Protocollo relativo a tale Accordo190
 Elenco delle istruzioni
 Parte prima:
 Istruzione 1
@@ -3933,24 +3985,10 @@ Nomi e indirizzi
 Indirizzo per la corrispondenza
 
 Parte quinta:
-
-Notifica di rifiuti provvisori
-
-181
-
-Introdotte dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001
-(RU 2004 5131). Aggiornate dalla Dec. dell’Assemblea dell’Unione di Madrid il
-1° ott. 2003, in vigore dal 1° apr. 2004 (RU 2005 111).
-
-69
-
-0.232.112.21
-
-Proprietà industriale
-
 Istruzione 14
 Istruzione 15
 
+Notifica di rifiuti provvisori
 Data d’invio di una notifica di rifiuto provvisorio
 Contenuto di una notifica di rifiuto provvisorio fondato su
 un’opposizione
@@ -3969,8 +4007,20 @@ Istruzione 18
 Parte settima:
 Istruzione 19
 
+190
+
 Pagamento degli emolumenti e tasse
 Modalità di pagamento
+
+Introdotte dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001
+(RU 2004 5131). Aggiornate dalla Dec. dell’Assemblea dell’Unione di Madrid il
+1° ott. 2003, in vigore dal 1° apr. 2004 (RU 2005 111).
+
+69
+
+0.232.112.21
+
+Proprietà industriale
 
 Parte prima
 Definizioni
@@ -4017,14 +4067,9 @@ Istruzione 3
 Designazione successiva alla registrazione internazionale
 
 Una designazione successiva deve essere fatta sul modulo MM4.
-
-70
-
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
-
 Istruzione 4
 
-0.232.112.21
+70
 
 Altri moduli ufficiali
 
@@ -4056,6 +4101,10 @@ f)
 
 Una domanda d’iscrizione di una licenza deve essere fatta sul modulo
 MM13.
+
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
+
+0.232.112.21
 
 g)
 
@@ -4101,12 +4150,6 @@ c)
 La comunicazione separata riguardante la costituzione di un mandatario, di
 cui alla regola 3.2)b), può essere fatta sul modulo MM12.
 
-71
-
-0.232.112.21
-
-Proprietà industriale
-
 Parte terza
 Comunicazioni con l’Ufficio internazionale; firma
 Istruzione 6
@@ -4129,7 +4172,13 @@ Firma
 Una firma deve essere manoscritta, stampata od impressa per mezzo di un bollo;
 essa può essere sostituita dall’apposizione di un sigillo oppure, per quanto riguarda
 le comunicazioni elettroniche di cui all’istruzione 11.a), da un modo di identificazione convenuto tra l’Ufficio internazionale e l’Ufficio interessato.
+
+71
+
+0.232.112.21
 Istruzione 8
+
+Proprietà industriale
 
 Comunicazioni per telecopia
 
@@ -4158,17 +4207,11 @@ Istruzione 10 Ricevuta e data di ricezione da parte dell’Ufficio internazional
 comunicazioni per telecopia
 a)
 
-72
-
 L’Ufficio internazionale informa, senza indugio e per telecopia, il mittente di
 qualsiasi comunicazione per telecopia della ricezione di tale comunicazione
 e lo informa anche quando la telecopia ricevuta dall’Ufficio internazionale è
-
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
-
-0.232.112.21
-
 incompleta o illeggibile, a condizione che il mittente possa essere identificato e raggiunto per telecopia.
+
 b)
 
 Quando una comunicazione viene trasmessa per telecopia e, a causa della
@@ -4180,6 +4223,9 @@ da parte dell’Ufficio internazionale.
 
 Istruzione 11 Comunicazioni elettroniche; ricevuta e data di ricezione da parte
 dell’Ufficio internazionale di una trasmissione elettronica
+
+72
+
 a)
 
 Se un Ufficio lo desidera, le comunicazioni tra tale Ufficio e l’Ufficio internazionale, compresa la presentazione della domanda internazionale, saranno
@@ -4190,9 +4236,13 @@ b)
 
 L’Ufficio internazionale informa, senza indugio e tramite una trasmissione
 elettronica, il mittente di qualsiasi trasmissione elettronica della ricezione di
+
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
+
+0.232.112.21
+
 tale trasmissione e lo informa anche quando la trasmissione elettronica ricevuta è incompleta o inutilizzabile per qualsiasi altro motivo, a condizione
 che il mittente possa essere identificato e raggiunto.
-
 c)
 
 Quando una comunicazione è effettuata attraverso mezzi elettronici e, a causa della differenza di fuso orario tra la località da dove la comunicazione è
@@ -4223,12 +4273,7 @@ una persona giuridica il cui nome è in caratteri diversi dai caratteri latini, 
 traslitterazione può essere sostituita da una traduzione nella lingua della
 domanda internazionale.
 
-73
-
-0.232.112.21
 d)
-
-Proprietà industriale
 
 Un indirizzo deve essere formulato nel modo abitualmente richiesto per soddisfare una celere consegna postale e deve comprendere, per lo meno, tutte
 le unità amministrative pertinenti fino ad includere il numero civico, se questo esiste. Inoltre, possono essere indicati i numeri di telefono e di telecopia,
@@ -4239,6 +4284,12 @@ Quando vi sono più depositanti, più nuovi proprietari o più titolari di licen
 indirizzi diversi, deve essere indicato un indirizzo unico per la corrispondenza.
 Quando tale indirizzo non è indicato, l’indirizzo per la corrispondenza è l’indirizzo
 della persona che è nominata per prima.
+
+73
+
+0.232.112.21
+
+Proprietà industriale
 
 Parte quinta
 Notifica di rifiuti provvisori
@@ -4254,8 +4305,6 @@ Istruzione 15 Contenuto di una notifica di rifiuto provvisorio fondato su
 un’opposizione
 a)
 
-74
-
 Una notifica di rifiuto provvisorio fondato su un’opposizione deve limitarsi
 agli elementi di cui alla regola 17.2) e 3). L’indicazione dei motivi su cui è
 fondato il rifiuto provvisorio, conformemente alla regola 17.2)iv), deve, oltre
@@ -4268,11 +4317,7 @@ questo diritto, devono essere identificati nel modo più conciso possibile. La
 notifica non deve essere accompagnata da un memorandum o da documenti
 giustificativi.
 
-Registrazione internazionale dei marchi – RE dell’acc. di Madrid
-
 b)
-
-0.232.112.21
 
 Tutti i documenti che corredano la notifica che non sono su fogli separati di
 formato A4 o che non si prestano ad essere numerati, nonché tutti gli atti che
@@ -4282,6 +4327,9 @@ iscritti e l’Ufficio internazionale potrà disporne.
 Parte sesta
 Numerazione delle registrazioni internazionali
 Istruzione 16 Numerazione risultante da un cambiamento parziale di titolare
+
+74
+
 a)
 
 La cessione o qualsiasi altro trasferimento della registrazione internazionale
@@ -4291,10 +4339,15 @@ della registrazione internazionale di cui una parte è stata ceduta o trasferita
 
 b)
 
-Qualsiasi parte ceduta o trasferita è radiata sotto il numero di detta registrazione internazionale ed è oggetto di una registrazione internazionale separata. Tale registrazione internazionale separata porta il numero, unito ad una
+Qualsiasi parte ceduta o trasferita è radiata sotto il numero di detta registrazione internazionale ed è oggetto di una registrazione internazionale separa-
+
+Registrazione internazionale dei marchi. RE dell’Acc. di Madrid
+
+0.232.112.21
+
+ta. Tale registrazione internazionale separata porta il numero, unito ad una
 lettera maiuscola, della registrazione internazionale di cui una parte è stata
 ceduta o trasferita.
-
 Istruzione 17 Numerazione risultante dalla fusione di registrazioni
 internazionali
 La registrazione internazionale che risulta dalla fusione di registrazioni internazionali conformemente alla regola 27.3) porta il numero unito, all’occorrenza, ad una
@@ -4314,12 +4367,7 @@ i)
 
 per mezzo di un prelievo da un conto corrente aperto presso l’Ufficio internazionale,
 
-75
-
-0.232.112.21
 ii)
-
-Proprietà industriale
 
 per mezzo di un versamento sul conto corrente postale svizzero dell’Ufficio
 internazionale o su qualsiasi conto bancario dell’Ufficio internazionale indicato allo scopo,
@@ -4327,4 +4375,10 @@ internazionale o su qualsiasi conto bancario dell’Ufficio internazionale indic
 iii) per mezzo di assegno bancario,
 iv) per mezzo di un versamento in contanti all’Ufficio internazionale.
 
+75
+
+0.232.112.21
+
 76
+
+Proprietà industriale
