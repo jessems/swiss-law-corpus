@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.21"
 title: "Verordnung über Aufenthalt und Niederlassung der Ausländer"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/129414/fr"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/129430/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23037"
 format: "pdf"
 ---
@@ -242,17 +242,19 @@ Les autorités de police des étrangers ont la faculté de convoquer les étrang
 directement intéressés pour leur demander des renseignements.
 Art. 18a [Introduit le 21. 12. 1994]
 Mesures de contrainte en matière de droit des étrangers
-1. Détention en phase préparatoire ou en vue de refoulement
-a Ordre de détention
+1. Rétention de courte durée, détention en phase préparatoire ou en vue du refoulement, détention pour
+insoumission
+a Ordre de détention [Teneur du 24. 1. 2007]
 1 L'ordre de détention doit être motivé brièvement par écrit.
 2 Le ressortissant étranger est informé des motifs de sa détention et de ses droits dans une langue qu'il
 
 comprend. Il lui est en particulier indiqué qu'il a le droit d'être assisté par un conseil juridique.
 Art. 18b [Teneur du 27. 5. 1998]
 b Autorité judiciaire compétente
-L'autorité judiciaire compétente au sens des articles 13b, 2e alinéa et 13c, 2e , 3e et 4e alinéas de la loi
-fédérale du 26 mars 1931 sur le séjour et l'établissement des étrangers [RS 142.20] (LSEE) est le juge de
-l'arrestation de la région d'instruction Berne-Mittelland. Le juge de l'arrestation statue définitivement.
+L'autorité judiciaire compétente au sens des articles 3a, alinéa 5, 13b, alinéa 2, 13c, alinéas 2, 3 et 4,
+ainsi que 13g, alinéas 2 et 4 [Teneur du 24. 1. 2007] de la loi fédérale du 26 mars 1931 sur le séjour et
+l'établissement des étrangers (LSEE) [RS 142.20] est le juge de l'arrestation de la région d'instruction
+Berne-Mittelland. Le juge de l'arrestation statue définitivement.
 Art. 18c [Introduit le 21. 12. 1994]
 2. Assignation d'un lieu de séjour et interdiction de pénétrer dans une région déterminée; instance de
 recours
@@ -263,8 +265,8 @@ Tribunal administratif du canton de Berne.
 
 la procédure.
 Art. 18d [Teneur du 23. 10. 1996]
-3. Perquisition d'un appartement ou d'autres locaux
 
+3. Perquisition d'un appartement ou d'autres locaux
 L'autorité judiciaire compétente au sens de l'article 14, 4e alinéa LSEE [RS 142.20] est le juge de
 l'arrestation de la région d'instruction dans laquelle se trouvent l'appartement ou les locaux à
 perquisitionner.
@@ -275,9 +277,9 @@ Voies de droit
 fondées sur la présente ordonnance.
 2 Les décisions concernant un ordre de refoulement, une détention en phase préparatoire ou en vue du
 
-refoulement (art. 13 a et 13 b, 1er al. LSEE) [RS 142.20], une arrestation provisoire en vertu de l'article 47,
+refoulement (art. 13a et 13b, 1er al. LSEE) [RS 142.20], une arrestation provisoire en vertu de l'article 47,
 alinéa 2bis de la loi du 5 octobre 1979 sur l'asile [RS 142.31] ainsi qu'une prolongation de la détention en
-vue du refoulement (art. 13 b, 2e al. LSEE) ne peuvent pas faire l'objet d'un recours administratif.
+vue du refoulement (art. 13b, 2e al. LSEE) ne peuvent pas faire l'objet d'un recours administratif.
 3 Recours peut être formé contre les décisions sur recours de la Direction de la police et des affaires
 
 militaires conformément aux dispositions de la loi sur la procédure et la juridiction administratives [RSB
@@ -286,18 +288,6 @@ militaires conformément aux dispositions de la loi sur la procédure et la juri
 
 migrations [Teneur du 20. 12. 2000] doit être entendue dans la procédure de recours devant la première
 instance.
-Art. 19 [Teneur du 4. 11. 1998]
-Voies de droit
-1. Recours administratif
-1 Recours peut être formé auprès de la Direction de la police et des affaires militaires contre les décisions
-
-fondées sur la présente ordonnance.
-2 Les décisions sur recours de la Direction de la police et des affaires militaires peuvent être contestées
-
-conformément aux dispositions de la loi sur la procédure et la juridiction administratives.
-3 Lorsqu'une décision rendue en vertu de l'article 2 est contestée, la police cantonale des étrangers doit
-
-être entendue dans la procédure de recours devant la première instance.
 Art. 19a
 ... [Abrogé le 21. 12. 1994]
 Art. 20
@@ -319,7 +309,6 @@ Art. 23a
 ... [Abrogé le 21. 12. 1994]
 V. Dispositions pénales
 Art. 24 [Teneur du 26. 4. 2006]
-
 Poursuite pénale
 Les contrevenants à la présente ordonnance et aux décisions prises en vertu de cette dernière sont,
 conformément à l'article 23, alinéa 6 de la loi fédérale sur le séjour et l'établissement des étrangers [RS
@@ -328,6 +317,7 @@ punissables mentionnés à l'article 23, alinéas 1 à 5 de cette loi, ainsi que
 de l'autorité au sens de l'article 292 du CPS [RS 311.0].
 Art. 25
 Dénonciation
+
 Les autorités en matière de police des étrangers dénonceront au juge les étrangers et les Suisses qui se
 rendent coupables de contravention ou de délit en rapport avec les prescriptions de police des étrangers.
 On peut s'abstenir de dénoncer les étrangers qui sont l'objet de mesures spéciales en matière de police
@@ -368,7 +358,6 @@ ROB 96–22; en vigueur dès le 1. 4. 1996
 23.10.1996 O
 ROB 96–105; en vigueur dès le 1.1.1997
 29.10.1997 O
-
 ROB 97–97; en vigueur dès le 1. 1. 1998
 27.5.1998 O
 ROB 98–37; en vigueur dès le 1. 8. 1998
@@ -377,6 +366,7 @@ ROB 98–79; en vigueur dès le 1. 1. 1999
 16.12.1998 O
 ROB 99–6; en vigueur dès le 1. 1. 1999
 16.12.1998 O
+
 ROB 99–7 (art. 150); O sur les communes; en vigueur dès le 1. 1. 1999
 27.10.1999 O
 ROB 99–93 (art. 4); Oi de la loi fédérale sur le recensement fédéral de la population; en vigueur dès le 1.
@@ -386,3 +376,5 @@ ROB 01–9; O sur l'adaptation de la législation aux nouvelles structures dans 
 de la Direction de la police et des affaires militaires; en vigueur dès le 1. 1. 2001
 26.4.2006 O
 ROB 06–48; en vigueur dès le 1. 1. 2007
+24.1.2006 O
+ROB 07–27; en vigueur dès le 1. 4. 2007
