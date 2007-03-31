@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.100"
 title: "Gesetz über den Finanzhaushalt des Kantons Graubünden"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/43666/it"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/43674/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8140"
 format: "pdf"
 ---
@@ -23,11 +23,14 @@ Campo di validità e principi della gestione finanziaria
 
 Campo di validità
 
-1 La presente legge disciplina la conduzione della gestione finanziaria.
-2 Essa fa stato per l’Amministrazione cantonale, nonché per i suoi istituti dipendenti e i tribunali cantonali.
-3 Per i comuni e gli istituti indipendenti di diritto pubblico, nonché per la Cassa cantonale pensioni e la Cassa cantonale
+1 4 La presente legge disciplina in particolare la conduzione della gestione finanziaria e la gestione delle prestazioni
 
-di disoccupazione essa fa stato per analogia, nella misura in cui non vi siano disposizioni speciali.
+statali orientata ai risultati.
+2 Essa fa stato per l’Amministrazione cantonale, nonché per i suoi istituti dipendenti e i tribunali cantonali.
+3 5 Per i comuni e gli istituti indipendenti di diritto pubblico, nonché per la Cassa cantonale pensioni e la Cassa cantonale
+
+di disoccupazione fanno stato per analogia le direttive sulla conduzione della gestione finanziaria, nella misura in cui non
+ci si trovi in presenza di disposizioni e circostanze speciali.
 Art.
 
 2
@@ -81,9 +84,10 @@ Parsimonia, economicità, efficacia e finanziamento
 1 Sono consentite unicamente le spese necessarie e sopportabili. Per ogni progetto si deve optare per una soluzione la
 
 più efficace ed economica possibile.
-2 Per tutti i progetti finanziariamente efficaci all’indirizzo del Gran Consiglio il Governo indica le loro conseguenze
+2 Per tutti i progetti finanziariamente efficaci all’indirizzo del Gran Consiglio il Governo indica le loro conseguenze economiche e finanziarie. Esso enuncia il
 
-economiche e finanziarie. Esso enuncia il genere di finanziamento.
+genere di finanziamento.
+
 Art.
 
 5
@@ -96,9 +100,11 @@ le spese. In casi di rigore il Governo può autorizzare delle eccezioni.
 2 I vantaggi economici da istituzioni pubbliche o disposizioni devono essere compensati se esigibili.
 
 II.
-Art.
 
 Gestione e struttura della contabilità
+
+Art.
+
 6
 
 Principi
@@ -120,25 +126,24 @@ Art.
 Struttura
 
 1 Il Cantone tiene un conto amministrativo, delle giacenze, di finanziamento e del flusso di fondi.
-2 Il conto amministrativo è composto dal conto di gestione corrente e dal conto degli investimenti. Esso contiene tutte le
+2 Il conto amministrativo è composto dal conto di gestione corrente e dal conto degli investimenti. Esso contiene tutte le uscite e le entrate per l’adempimento
 
-uscite e le entrate per l’adempimento dei compiti pubblici, come pure il rimanente deprezzamento e l’afflusso di valore.
-3 Il conto delle giacenze contiene, fra gli attivi, i beni finanziari, i beni amministrativi, gli anticipi di finanziamenti speciali e
+dei compiti pubblici, come pure il rimanente deprezzamento e l’afflusso di valore.
+3 Il conto delle giacenze contiene, fra gli attivi, i beni finanziari, i beni amministrativi, gli anticipi di finanziamenti speciali e tutt'al più il disavanzo del bilancio. Fra i
 
-tutt'al più il disavanzo del bilancio. Fra i passivi sono riportati il capitale di terzi, gli impegni per finanziamenti speciali e il
-capitale proprio.
+passivi sono riportati il capitale di terzi, gli impegni per finanziamenti speciali e il capitale proprio.
 4 Il capitale di terzi comprende i debiti, gli accantonamenti ed i passivi transitori.
-5 Il capitale proprio è formato dalle eccedenze di proventi del conto di gestione corrente ed è utilizzato per coprire le
+5 Il capitale proprio è formato dalle eccedenze di proventi del conto di gestione corrente ed è utilizzato per coprire le eccedenze di spesa del conto di gestione
 
-eccedenze di spesa del conto di gestione corrente.
+corrente.
+
 Art.
 
-8
+8 6
 
 Conto delle spese e delle prestazioni
 
-Per l'accertamento di compensi per prestazioni o per l’adempimento economico dei compiti devono essere tenuti, per
-quanto necessari ed opportuni per il controllo gestionale, dei conti delle spese e delle prestazioni.
+I servizi tengono un conto adeguato delle spese e delle prestazioni.
 Art.
 
 9
@@ -176,9 +181,7 @@ Art.
 Valutazione
 
 1 I beni finanziari vengono valutati secondo principi commerciali.
-2 I beni amministrativi vengono inseriti nel bilancio al massimo al loro valore d’acquisto o al costo di produzione,
-
-deducendo adeguati ammortamenti.
+2 I beni amministrativi vengono inseriti nel bilancio al massimo al loro valore d’acquisto o al costo di produzione, deducendo adeguati ammortamenti.
 3 I trasferimenti dai beni finanziari ai beni amministrativi avvengono al valore commerciale.
 4 I trasferimenti dai beni amministrativi ai beni finanziari avvengono al valore contabile.
 
@@ -191,10 +194,10 @@ Finanziamenti speciali
 1 Sono considerati finanziamenti speciali i mezzi, la cui destinazione vincolata è prescritta dalla legge e che sono
 
 destinati all’adempimento di un determinato compito pubblico.
-
 2 Per gli anticipi a finanziamenti speciali vengono pagati interessi e sono consentiti solo temporaneamente, qualora la
 
 legge non disponga altrimenti.
+
 Art.
 
 13
@@ -255,9 +258,7 @@ Piano pluriennale, preventivo, crediti e consuntivo
 Compiti e piano finanziario
 
 1 Il Cantone provvede ad una pianificazione dei compiti e delle finanze integrata.
-2 Il programma di Governo e il piano finanziario devono essere allestiti ogni quattro anni. Essi servono al controllo a
-
-medio termine di prestazioni e finanze.
+2 Il programma di Governo e il piano finanziario devono essere allestiti ogni quattro anni. Essi servono al controllo a medio termine di prestazioni e finanze.
 3 Il Gran Consiglio fissa valori indicativi politico-finanziari per l’allestimento del preventivo annuo, tenendo conto dei
 
 principi della gestione finanziaria.
@@ -266,25 +267,36 @@ principi della gestione finanziaria.
 continua. I risultati devono essere resi noti al Gran Consiglio.
 Art.
 
-18
+18 7
 
 Preventivo
 
-1 Il preventivo deve essere strutturato secondo l’organizzazione dell’Amministrazione ed il piano contabile per il conto
+1 Il preventivo è strutturato secondo l'organizzazione dell'Amministrazione e la struttura dei gruppi di prodotti.
+2 Il Gran Consiglio fissa i preventivi globali per i servizi8 .
+3 Esso decide quali crediti separati:
 
-amministrativo.
-2 Se al momento dell’allestimento del preventivo per una spesa o un’entrata prevedibile manca ancora l’approvazione
+a)
+b)
+c)
+d)
+
+i contributi del conto di gestione corrente e del conto degli investimenti;
+particolari voci di spese ed entrate esterne ai servizi;
+spese d'investimento per opere di sovrastruttura di proprietà del Cantone e per la costruzione di strade;
+mutui e partecipazioni.
+
+4 Se al momento dell’allestimento del preventivo per una spesa o un’entrata prevedibile manca ancora l’approvazione
 
 cresciuta in giudicato del Popolo, del Parlamento o della Confederazione, i crediti previsti devono essere muniti di un
 blocco temporaneo. Essi rimangono bloccati finché la base giuridica non è entrata in vigore.
-3 Eventuali riduzioni globali dei crediti di determinati gruppi di spese, unità organizzative o campi di attività, effettuati dal
 
-Gran Consiglio, devono essere stabilite dal Governo in dettaglio. Questa concretizzazione necessita dell’approvazione
-della Commissione della gestione.
-4 Se fino al 31 dicembre dell’anno precedente il Gran Consiglio non approva parti del preventivo o il preventivo nella sua
+5 Eventuali riduzioni globali dei crediti di determinate unità organizzative o campi di attività, effettuati dal Gran Consiglio,
+
+devono essere stabilite dal Governo in riferimento ai crediti. Questa concretizzazione necessita dell'approvazione della
+Commissione della gestione.
+6 Se fino al 31 dicembre dell’anno precedente il Gran Consiglio non approva parti del preventivo o il preventivo nella sua
 
 totalità, per le parti non ancora approvate fa stato la proposta del Governo. Finché il preventivo non viene approvato
-
 nella sua totalità, possono venire effettuate soltanto spese necessarie e urgenti.
 Art.
 
@@ -292,9 +304,9 @@ Art.
 
 Crediti
 
-1 I crediti devono essere limitati allo stretto necessario e calcolati o stimati accuratamente. Essi non possono essere
+1 I crediti devono essere limitati allo stretto necessario e calcolati o stimati accuratamente. Essi non possono essere trasferiti da un anno all’altro e possono
 
-trasferiti da un anno all’altro e possono essere utilizzati unicamente allo scopo designato nel preventivo.
+essere utilizzati unicamente allo scopo designato nel preventivo.
 2 Il Governo è autorizzato a decidere in merito all’utilizzo dei crediti approvati. Esso può demandare questa competenza
 
 ai Dipartimenti e ai servizi.
@@ -345,30 +357,40 @@ per le spese supplementari annue fino al 20 percento di un credito d’impegno;
 
 h)
 
-4 per gli spostamenti di crediti nell'ambito delle spese per il personale dell'Amministrazione cantonale, nonché
+9 per le spese supplementari risultanti da un credito d'impegno per l'adempimento di mandati di prestazioni
 
-all'interno dei crediti per le spese per il materiale di un servizio e dei crediti di sviluppo delle singole categorie di
-strade;
+pluriennali della Confederazione o del Gran Consiglio;
+10 per gli spostamenti di crediti nell'ambito delle spese per il personale dell'Amministrazione cantonale, tra preventivi
+
 i)
 
-per le spese su cui il Governo può decidere di propria competenza.
+globali di un servizio, nonché nell'ambito dei crediti di sviluppo delle singole categorie di strade;
+k)
+3
 
-3 Per le spese di cui al capoverso 2 lettere da d) a i) il Governo stabilisce una procedura d’approvazione secondo le
+11 per le spese su cui il Governo può decidere di propria competenza.
+
+12 Per le spese di cui al capoverso 2 lettere da d) a k) il Governo stabilisce una procedura d'approvazione secondo le
 
 esigenze.
 Art.
 
-21
+21 13
 
-Tribunali cantonali
+Tribunale cantonale e Tribunale amministrativo
 
-I tribunali cantonali dispongono dei propri crediti. Essi sottopongono le loro istanze per crediti suppletivi alla
-Commissione della gestione del Gran Consiglio.
+1 Per quanto riguarda le competenze decisionali relative ai crediti, il Tribunale cantonale e il Tribunale amministrativo
+
+sono equiparati al Governo.
+2 Per quanto necessario per il settore giudiziario, essi possono, dopo aver sentito il Dipartimento competente per le
+
+finanze e il Controllo delle finanze, emanare tramite ordinanza disposizioni derogatorie di diritto finanziario.
 Art.
 
 22
 
-Spese vincolate e nuove
+Spese vincolate
+e nuove
 
 1 Una spesa viene considerata vincolata se:
 
@@ -400,7 +422,6 @@ f)
 concerne le spese di pianificazione e di progettazione per la preparazione di un progetto.
 
 Sono vincolati anche tutti gli ammortamenti e interessi.
-
 2 Una spesa viene considerata nuova, se per quanto riguarda la sua entità, il suo previsto effetto, la data della sua
 
 attuazione o altre modalità essenziali vi è una libertà d’azione relativamente grande.
@@ -408,9 +429,10 @@ Art.
 
 23
 
-Competenze di spesa
+Competenze
+di spesa
 
-1 Riguardo alla competenza per l’approvazione di nuove spese fanno stato le disposizioni sul referendum finanziario 5 .
+1 Riguardo alla competenza per l’approvazione di nuove spese fanno stato le disposizioni sul referendum finanziario 14 .
 
 Qualora vengano raggiunti i limiti del referendum finanziario facoltativo, deve essere allestito un messaggio speciale
 all’indirizzo del Gran Consiglio.
@@ -430,7 +452,12 @@ importo.
 
 l’ammontare dei contributi di terzi è stato garantito in modo giuridicamente valido oppure se il credito viene accordato
 con riserva di determinanti versamenti da parte di terzi.
-3 I versamenti annui si conformano ai mezzi stanziati nel preventivo.
+3
+
+15 I versamenti annui si conformano di principio ai mezzi stanziati nel preventivo. I crediti di preventivo vengono
+
+registrati in conti separati. In caso di mandato di prestazioni pluriennale della Confederazione o del Gran Consiglio il
+versamento annuo si conforma allo stato del mandato.
 4 Il credito d’impegno viene meno se non viene utilizzato oppure se il suo scopo è raggiunto.
 5 Se prima oppure durante l’esecuzione di un progetto risulta che il credito d’impegno accordato non è sufficiente, deve
 
@@ -474,6 +501,7 @@ Riduzioni lineari di sussidi
 1 Quale misura supplementare per il risanamento delle finanze cantonali, il Gran Consiglio può decidere, sulla base di
 
 un’ordinanza, di ridurre fino ad un massimo del 20 percento per la durata massima di tre anni le aliquote di sussidio
+
 stabilite negli atti normativi cantonali.
 2 Esso designa i sussidi soggetti alla riduzione e fissa l’ammontare della stessa.
 
@@ -481,7 +509,8 @@ Art.
 
 28
 
-Principi per il calcolo
+Principi per
+il calcolo
 
 1 Le aliquote per i sussidi cantonali devono essere mantenute flessibili entro un determinato margine di oscillazione.
 2 Per quanto sussista una libertà d’azione giuridica:
@@ -514,9 +543,10 @@ anticipo.
 3 Al posto di sussidi alle spese computabili risultanti, il Cantone può versare sussidi forfettari che si orientano alla
 
 prestazione da fornire, qualora questa forma si riveli più efficace e più economica.
-4 Per quanto attiene allo sviluppo delle spese, per le istituzioni, alle quali il Cantone versa sussidi che in gran parte
+4 Per quanto attiene allo sviluppo delle spese, per le istituzioni, alle quali il Cantone versa sussidi che in gran parte dipendono dalle spese o dai deficit, fanno
 
-dipendono dalle spese o dai deficit, fanno stato criteri analoghi a quelli vigenti per l’Amministrazione cantonale.
+stato criteri analoghi a quelli vigenti per l’Amministrazione cantonale.
+
 Art.
 
 30
@@ -599,28 +629,51 @@ Controllo dei sussidi
 
 Il Governo provvede ad un adeguato controllo dei sussidi. Il Gran Consiglio deve essere regolarmente informato sui
 risultati.
-
 V.
-Art.
 
 Nuova gestione pubblica
-35
 
-Progetti pilota
+Art.
 
-1 Allo scopo di sperimentare a tempo determinato nuovi modelli di gestione amministrativa (progetti pilota), il Gran
+35 16
 
-Consiglio può decidere deroghe alle disposizioni della presente legge per singoli servizi e stabilimenti sussidiati. I principi
-di cui agli articoli da 2 a 5 valgono illimitatamente.
-2 Il Gran Consiglio vincola la concessione di crediti per progetti pilota a prescrizioni di ordine superiore sulle prestazioni e
+Art.
 
-l’efficienza.
-3 Nel quadro di progetti pilota il Governo può affidare mandati di prestazioni. Questi contengono per lo meno obiettivi
+35a 17)
 
-relativi alla qualità, alla quantità e al tempo, i mezzi assegnati, i criteri per la misurazione delle prestazioni, nonché gli
-strumenti di controllo e di rendiconto.
-4 Il Governo informa annualmente il Gran Consiglio sull’andamento dei progetti pilota e sulle conoscenze acquisite.
+Principi del controllo di prestazioni e finanze
 
+Per il controllo di prestazioni e finanze a livello dell'Amministrazione fanno stato, oltre ai principi generali di gestione
+finanziaria, in particolare i seguenti principi economico-aziendali:
+a)
+
+orientamento ai risultati;
+
+b)
+
+determinazione delle prestazioni da fornire sotto forma di prodotti e gruppi di prodotti;
+
+c)
+
+union tra le prestazioni sotto forma di gruppi di prodotti e i mezzi finanziari.
+
+Art.
+
+35b 18
+
+Preventivo globale
+
+In considerazione delle proprie prescrizioni sui risultati il Gran Consiglio fissa preventivi globali per ogni gruppo di
+prodotti.
+Art.
+
+35c 19
+
+Accordi di prestazioni
+
+I Dipartimenti stipulano accordi di prestazioni con i servizi. Questi accordi includono almeno gli obiettivi relativi alla
+qualità, alla quantità e al tempo, i mezzi assegnati, i criteri per la misurazione delle prestazioni, nonché gli strumenti di
+controllo e di rendiconto.
 VI.
 Art.
 
@@ -685,7 +738,8 @@ Art.
 
 40
 
-4. Garanzia dello Stato e indipendenza
+4. Garanzia
+dello Stato e indipendenza
 
 1 Il Cantone garantisce le prestazioni assicurate fino al completo finanziamento residuo. A partire da questo momento,
 
@@ -730,7 +784,7 @@ il Governo nell’esercizio della vigilanza finanziaria sull'Amministrazione can
 
 delle finanze e dell’amministrazione.
 5 Dal punto di vista amministrativo esso è un servizio del Dipartimento delle finanze e militare.
-6 Il Gran Consiglio emana in un’ordinanza 6 le disposizioni dettagliate sul controllo delle finanze.
+6 Il Gran Consiglio emana in un’ordinanza 20 le disposizioni dettagliate sul controllo delle finanze.
 
 Art.
 
@@ -765,27 +819,25 @@ Art.
 
 Disposizioni esecutive
 
-Il Governo emana le disposizioni esecutive. 7
+Il Governo emana le disposizioni esecutive.21
 Art.
 
 45
 
 Abrogazioni
 
-Con l’entrata in vigore della presente legge viene abrogata la legge sulla gestione finanziaria del 7 giugno 1998 8 .
+Con l’entrata in vigore della presente legge viene abrogata la legge sulla gestione finanziaria del 7 giugno 1998 22 .
 Art.
 
 46
 
 Modifica di atti normativi
 
-La legge sui diritti d'acqua del 12 marzo 1995 9 viene modificata come segue:
+La legge sui diritti d'acqua del 12 marzo 1995 23 viene modificata come segue:
 
-Art. 13 Partecipazione del Cantone a società idroelettriche
+Art. 13
+Partecipazione del Cantone a società idroelettriche
 Sulla partecipazione del Cantone a società idroelettriche decide:
-
-Art.
-
 a)
 
 in caso di una prima partecipazione: il Gran Consiglio. Questa decisione è definitiva.
@@ -794,12 +846,25 @@ b)
 
 in caso di aumento di una partecipazione esistente: il Governo. Questa decisione è definitiva.
 
+Art.
+1
+
 47
 
 Diritto transitorio
 
-I trasferimenti di valori patrimoniali dai beni finanziari ai beni amministrativi, necessari con l’entrata in vigore della
-presente legge, vengono effettuati nel conto delle giacenze senza ulteriori procedure di approvazione di spese.
+24 La nuova gestione pubblica verrà introdotta a tappe entro al massimo cinque anni dall'entrata in vigore della
+
+presente revisione. I Dipartimenti stabiliscono quali servizi cambiano gestione in quale tappa.
+2
+
+25 Fino al cambiamento di gestione, per i servizi interessati continua a fare stato la legge sulla gestione finanziaria nella
+
+versione del 18 giugno 2004. Sono invece valide le revisioni attuate indipendentemente dalla nuova gestione pubblica.
+26 Il Tribunale cantonale e il Tribunale amministrativo introducono la nuova gestione pubblica secondo i principi di
+GRiforma entro cinque anni dall'entrata in vigore della presente revisione parziale.
+3
+
 Art.
 
 48
@@ -807,11 +872,10 @@ Art.
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà al referendum facoltativo.
-
-2 Il Governo stabilisce l’entrata in vigore della presente legge 10 .
+2 Il Governo stabilisce l’entrata in vigore della presente legge 27 .
 3 L’articolo 10 capoverso 2, l’articolo 18 capoverso 3, l’articolo 20 capoverso 1 e capoverso 2 lettera i), l’articolo 21 e
 
-l’articolo 46 entrano in vigore, soltanto se è stata approvata la revisione dell’articolo 35 della Costituzione cantonale 11 .
+l’articolo 46 entrano in vigore, soltanto se è stata approvata la revisione dell’articolo 35 della Costituzione cantonale 28 .
 4 Qualora la revisione dell’articolo 35 della Costituzione cantonale venga respinta, rimangono in vigore invariati l’articolo
 
 9 capoverso 3, l’articolo 18 capoverso 1 e l’articolo 20 della legge sulla gestione finanziaria del 7 giugno 1998.
@@ -830,32 +894,117 @@ PGC 2004/05, 137
 
 4
 
-Testo giusta art. 71 n. 2 della legge sul personale, CSC 170.400; entrato in vigore il 1° gen. 2007
+Testo giusta DGC del 17 ott. 2007; M del 12 giu. 2006, 995; PGC 2006/2007, 459; posto in vigore il 1° mag. 2007 con DG
+del 16 apr. 2007
 
 5
 
-Art. 16 n. 4 Cost. cant., CSC 110.100
+Testo giusta DGC del 17 ott. 2007; M del 12 giu. 2006, 995; PGC 2006/2007, 459; posto in vigore il 1° mag. 2007 con DG
+del 16 apr. 2007
 
 6
 
-CSC 710.300
+Testo giusta DGC del 17 ott. 2007; M del 12 giu. 2006, 995; PGC 2006/2007, 459; posto in vigore il 1° mag. 2007 con DG
+del 16 apr. 2007
 
 7
 
-CSC 710.110
+Testo giusta DGC del 17 ott. 2007; M del 12 giu. 2006, 995; PGC 2006/2007, 459; posto in vigore il 1° mag. 2007 con DG
+del 16 apr. 2007
 
 8
 
-AGS 1998, 4099
+Ai sensi dell'art. 35b
 
 9
 
-CSC 810.100
+Testo giusta DGC del 17 ott. 2007; M del 12 giu. 2006, 995; PGC 2006/2007, 459; posto in vigore il 1° mag. 2007 con DG
+del 16 apr. 2007
 
 10
 
-Posta in vigore il 1° gen. 2005 con DG del 14 dic. 2004.
+Testo giusta DGC del 17 ott. 2007; M del 12 giu. 2006, 995; PGC 2006/2007, 459; posto in vigore il 1° mag. 2007 con DG
+del 16 apr. 2007
 
 11
+
+Introduzione giusta DGC del 17 ott. 2007; M del 12 giu. 2006, 995; PGC 2006/2007, 459; posta in vigore il 1° mag. 2007
+con DG del 16 apr. 2007
+
+12
+
+Testo giusta DGC del 17 ott. 2007; M del 12 giu. 2006, 995; PGC 2006/2007, 459; posto in vigore il 1° mag. 2007 con DG
+del 16 apr. 2007
+
+13
+
+Testo giusta l'appendice alla legge sull'organizzazione giudiziaria art. 1, n. 11, AGS 2006, FUC 4647; entrato in vigore il
+1° apr. 2007
+
+14
+
+Art. 16 n. 4 Cost. cant., CSC 110.100
+
+15
+
+Testo giusta DGC del 17 ott. 2007; M del 12 giu. 2006, 995; PGC 2006/2007, 459; posto in vigore il 1° mag. 2007 con DG
+del 16 apr. 2007
+
+16
+
+Abrogazione giusta DGC del 17 ott. 2007; M del 12 giu. 2006, 995; PGC 2006/2007, 459; posta in vigore il 1° mag. 2007
+con DG del 16 apr. 2007
+
+17
+
+Introduzione giusta DGC del 17 ott. 2007; M del 12 giu. 2006, 995; PGC 2006/2007, 459; posta in vigore il 1° mag. 2007
+con DG del 16 apr. 2007
+
+18
+
+Introduzione giusta DGC del 17 ott. 2007; M del 12 giu. 2006, 995; PGC 2006/2007, 459; posta in vigore il 1° mag. 2007
+con DG del 16 apr. 2007
+
+19
+
+Introduzione giusta DGC del 17 ott. 2007; M del 12 giu. 2006, 995; PGC 2006/2007, 459; posta in vigore il 1° mag. 2007
+con DG del 16 apr. 2007
+
+20
+
+CSC 710.300
+
+21
+
+CSC 710.110
+
+22
+
+AGS 1998, 4099
+
+23
+
+CSC 810.100
+
+24
+
+Testo giusta DGC del 17 ott. 2007; M del 12 giu. 2006, 995; PGC 2006/2007, 459; posto in vigore il 1° mag. 2007 con DG
+del 16 apr. 2007
+
+25
+
+Introduzione giusta DGC del 17 ott. 2007; M del 12 giu. 2006, 995; PGC 2006/2007, 459; posta in vigore il 1° mag. 2007
+con DG del 16 apr. 2007
+
+26
+
+Introduzione giusta DGC del 17 ott. 2007; M del 12 giu. 2006, 995; PGC 2006/2007, 459; posta in vigore il 1° mag. 2007
+con DG del 16 apr. 2007
+
+27
+
+Posta in vigore il 1° gen. 2005 con DG del 14 dic. 2004.
+
+28
 
 La revisione dell'art. 35 Cost. cant. è stata accettata con decisione popolare del 26 set. 2004.
