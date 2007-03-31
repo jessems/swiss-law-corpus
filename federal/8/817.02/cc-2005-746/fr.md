@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/746"
 title: "Ordonnance du 23 novembre 2005 sur les denrées alimentaires et les objets usuels (ODAlOUs)"
 short: "ODAlOUs"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/746/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-746-20070101-fr-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/746/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-746-20070401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les denrées alimentaires et les objets usuels
 817.02
 
 (ODAlOUs)
-du 23 novembre 2005 (Etat le 12 décembre 2006)
+du 23 novembre 2005 (Etat le 1er avril 2007)
 
 Le Conseil fédéral suisse,
 vu la loi du 9 octobre 1992 sur les denrées alimentaires (LDAl)1,
@@ -2002,15 +2002,13 @@ tenues de se récuser lorsqu’elles se trouvent dans l’un des cas prévus à 
 al. 1, de la loi fédérale du 20 décembre 1968 sur la procédure administrative41.
 4 Les établissements de découpe soumis à une autorisation en vertu de l’art. 13
 
-doivent être contrôlés par des personnes titulaires d’un diplôme de contrôleur des
-viandes et au bénéfice d’une formation vétérinaire au sens de l’ordonnance du
-1er mars 1995 sur la formation des organes chargés du contrôle de l’hygiène des
-viandes42.
+doivent être contrôlés par des personnes titulaires d’un certificat de capacité de
+vétérinaire officiel au sens de l’ordonnance du 24 janvier 2007 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le Service vétérinaire public42.43
 5 L’OFSP et la Direction générale des douanes organisent un programme commun
 
 de formation et de perfectionnement pour les personnes chargées du contrôle officiel
 à la frontière.
-Art. 6443
+Art. 6444
 
 Programme de contrôle national pluriannuel
 
@@ -2022,7 +2020,6 @@ avoir entendu les autorités cantonales d’exécution compétentes, l’OFSP
 2 Le programme de contrôle peut aussi comporter des examens de surveillance des
 
 agents zoonotiques.
-
 39
 
 40
@@ -2030,12 +2027,16 @@ agents zoonotiques.
 42
 43
 
+44
+
 Le texte de cette norme peut être commandé au Centre suisse d’information pour les
 règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (téléphone: 052 224 54 54,
 fax: 052 224 54 74, Internet: www.snv.ch, courriel: verkauf@snv.ch).
 RS 946.512
 RS 172.021
-RS 817.191.54
+RS 916.402
+Nouvelle teneur selon le ch. 1 de l’annexe 2 à l’O du 24 janv. 2007 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant
+dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007 (RS 916.402).
 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4909).
 
@@ -2071,8 +2072,8 @@ organisations intervenant dans la gestion des crises.
 3 Au besoin, les plans d’urgence doivent être adaptés, en particulier en cas de réor-
 
 ganisation des autorités compétentes et sur la base des résultats d’exercices de
-préparation aux situations de crise.44
-Art. 65a45
+préparation aux situations de crise.45
+Art. 65a46
 
 Monitorage des agents zoonotiques
 
@@ -2084,7 +2085,7 @@ agents zoonotiques.
 la diffusion des agents zoonotiques au niveau des denrées alimentaires. Ce monitorage vise les agents zoonotiques pertinents du point de vue de l’épidémiologie
 humaine.
 
-Art. 65b46
+Art. 65b47
 
 Monitorage des résistances antimicrobiennes
 
@@ -2096,9 +2097,9 @@ Ordonnances départementales
 
 Le DFI règle:
 
-44
 45
 46
+47
 
 28
 
@@ -2160,7 +2161,7 @@ douanières en cas d’importation, de transit et d’exportation. Les dispositi
 3 Les bureaux de douane procèdent aux contrôles nécessaires. La répartition des
 
 compétences stipulée par l’ordonnance du 20 avril 1988 concernant l’importation, le
-transit et l’exportation d’animaux et de produits d’animaux47 est réservée.
+transit et l’exportation d’animaux et de produits d’animaux48 est réservée.
 4 Dans le cadre de leur activité de contrôle, les bureaux de douane peuvent demander
 le concours des autorités cantonales d’exécution.
 
@@ -2178,7 +2179,7 @@ législation suisse sur les denrées alimentaires.
 doivent être accompagnées d’un certificat de santé et de salubrité délivré par une
 autorité ou un organisme accrédité. Ce certificat doit comporter:
 
-47
+48
 
 a.
 
@@ -2207,7 +2208,7 @@ Denrées alimentaires et divers objets usuels
 
 l’attestation confirmant que la viande ou le produit à base de viande ne
 contient pas de matériel à risque spécifié au sens des art. 179d, al. 1, et 180c,
-al. 1, de l’ordonnance du 27 juin 1995 sur les épizooties48.
+al. 1, de l’ordonnance du 27 juin 1995 sur les épizooties49.
 
 3 Les importations pour lesquelles les documents requis font défaut seront refoulées
 
@@ -2224,11 +2225,12 @@ Exportation de denrées alimentaires et d’objets usuels
 
 1 Les denrées alimentaires et les objets usuels qui ne satisfont pas aux exigences des
 
-art. 13 ou 14 LDAl sont interdits d’exportation.49
+art. 13 ou 14 LDAl sont interdits d’exportation.50
 2 Les denrées alimentaires et les objets usuels destinés à l’exportation peuvent déro-
 
-ger aux prescriptions de la législation suisse sur les denrées alimentaires si les prescriptions du pays de destination l’exigent ou l’admettent. L’alinéa 3 demeure réservé. De telles marchandises doivent être clairement étiquetées comme étant destinées
-à l’exportation.
+ger aux prescriptions de la législation suisse sur les denrées alimentaires si les prescriptions du pays de destination l’exigent ou l’admettent. L’al. 3 demeure réservé.
+De telles marchandises doivent être clairement étiquetées comme étant destinées à
+l’exportation.
 3 Les produits d’exportation au bénéfice d’une indication de provenance géographi-
 
 que protégée en vertu de la législation suisse doivent satisfaire aux prescriptions
@@ -2259,8 +2261,8 @@ Ordonnances départementales
 Le DFI règle les modalités de contrôle, les mesures à prendre en cas de contestation
 ainsi que les autres modalités relatives à la procédure d’importation, de transit et
 d’exportation.
-48
 49
+50
 
 30
 
@@ -2294,7 +2296,7 @@ ayant donné lieu à contestation.
 les autorités communales et les autorités cantonales sont exonérées de tout émolument lorsqu’elles sollicitent des prestations en leur propre faveur.
 4 Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émolu-
 
-ments50 s’appliquent pour autant que la présente ordonnance n’en dispose autrement.
+ments51 s’appliquent pour autant que la présente ordonnance n’en dispose autrement.
 Art. 72
 
 Calcul des émoluments
@@ -2317,15 +2319,15 @@ Art. 73
 Débours
 
 Sont réputés débours les frais supplémentaires afférant à un contrôle ou à une prestation donnée; outre les frais visés à l’art. 6, al. 2, de l’ordonnance générale du
-8 septembre 2004 sur les émoluments51, il s’agit notamment:
+8 septembre 2004 sur les émoluments52, il s’agit notamment:
 
-50
 51
 52
+53
 
 a.
 
-des honoraires au sens de l’ordonnance du 12 décembre 1996 sur les indemnités journalières et sur les autres indemnités versées aux membres des commissions extraparlementaires52;
+des honoraires au sens de l’ordonnance du 12 décembre 1996 sur les indemnités journalières et sur les autres indemnités versées aux membres des commissions extraparlementaires53;
 
 b.
 
@@ -2400,17 +2402,16 @@ Procédure de décision
 
 usuels leur a été déléguée’, le DFI, respectivement l’OFSP, consulte les services
 fédéraux intéressés avant de procéder à la modification d’une ordonnance.
+2 Si le DFI, respectivement l’OFSP, ne parvient pas à un accord avec les services
 
-32
+fédéraux intéressés, il leur annonce officiellement la modification prévue. Chaque
+département peut, dans un délai de 30 jours, demander au Conseil fédéral de tran32
 
 817.02
 
 Ordonnance
 
-2 Si le DFI, respectivement l’OFSP, ne parvient pas à un accord avec les services
-
-fédéraux intéressés, il leur annonce officiellement la modification prévue. Chaque
-département peut, dans un délai de 30 jours, demander au Conseil fédéral de trancher. Celui-ci statue sur la modification et charge le DFI de modifier l’ordonnance
+cher. Celui-ci statue sur la modification et charge le DFI de modifier l’ordonnance
 en conséquence.
 
 Chapitre 9
@@ -2498,7 +2499,7 @@ Denrées alimentaires et divers objets usuels
 
 4 Le traitement des données est soumis à la loi fédérale du 19 juin 1992 sur la pro-
 
-tection des données53.
+tection des données54.
 
 Chapitre 10
 Art. 79
@@ -2522,7 +2523,7 @@ concrétiser les art. 49 à 55. L’al. 2 est réservé.
 transforment, traitent, entreposent ou remettent du lait de vache ou des produits à
 base de lait de vache doivent soumettre à l’autorité cantonale compétente une
 demande d’autorisation au plus tard le 30 juin 2006. Si de tels établissements sont,
-au 1er janvier 2006, déjà au bénéfice d’un agrément au sens de l’art. 5 de l’ordonnance du 7 décembre 1998 sur la qualité du lait54, celui-ci est vérifié d’office par
+au 1er janvier 2006, déjà au bénéfice d’un agrément au sens de l’art. 5 de l’ordonnance du 7 décembre 1998 sur la qualité du lait55, celui-ci est vérifié d’office par
 l’autorité cantonale d’exécution compétente d’ici au 30 juin 2006. Cette autorité
 peut exiger des adaptations et des preuves supplémentaires.
 3 L’autorité cantonale d’exécution examine, immédiatement après réception, chaque
@@ -2531,22 +2532,22 @@ demande d’autorisation soumise en vertu des al. 1 ou 2 pour déterminer si ell
 complète et formellement correcte. Elle délivre sans délai un numéro d’autorisation
 à l’établissement dans la mesure où aucun motif patent ne justifie le rejet de sa
 demande. Un établissement disposant d’un tel numéro d’autorisation peut poursuivre
-son activité après les délais fixés aux alinéas 1 respectivement 2 et ce jusqu’à ce que
-la demande fasse l’objet d’une décision définitive.
+son activité après les délais fixés aux al. 1 respectivement 2 et ce jusqu’à ce que la
+demande fasse l’objet d’une décision définitive.
 4 L’autorité d’exécution effectue aussitôt que possible une inspection sur site avant
 
 de statuer définitivement sur l’autorisation. Si des manquements sont constatés, elle
 peut octroyer l’autorisation en la liant à la condition que ceux-ci soient éliminés dans
 les six mois. Si aucune correction n’est apportée dans le délai prescrit, l’autorisation
-devient caduque.55
+devient caduque.56
 5 Les établissements soumis à l’obligation d’annoncer en vertu de l’art. 12 et qui ont
 
 commencé leur activité avant le 1er janvier 2006 doivent annoncer leur activité à
 l’autorité cantonale d’exécution compétente d’ici au 30 juin 2006.
 
-53
 54
 55
+56
 
 34
 
@@ -2561,7 +2562,7 @@ Ordonnance
 
 6 Jusqu’à l’entrée en vigueur de la loi fédérale du 17 juin 2005 sur le Tribunal admi-
 
-nistratif fédéral56, les décisions sur opposition des bureaux de douane peuvent faire
+nistratif fédéral57, les décisions sur opposition des bureaux de douane peuvent faire
 l’objet d’un recours auprès de l’OFSP. Le délai de recours est régi par l’art. 55, al. 2,
 LDAl.
 7 Nonobstant les dispositions de la présente ordonnance et des ordonnances qui lui
@@ -2569,7 +2570,7 @@ LDAl.
 sont afférentes, les denrées alimentaires et les objets usuels peuvent encore être
 importés, fabriqués et étiquetés selon l’ancien droit jusqu’au 31 décembre 2007. Ils
 peuvent être, selon l’ancien droit, remis au consommateur jusqu’à épuisement des
-stocks. L’al. 8 est réservé.57
+stocks. L’al. 8 est réservé.58
 8 En dérogation au délai visé à l’al. 7, les délais suivants s’appliquent:
 
 a.
@@ -2589,7 +2590,7 @@ pour toutes les denrées alimentaires d’origine animale: délai transitoire ju
 9 Dans
 
 des cas particuliers, le DFI peut prévoir d’autres exceptions en ce qui
-concerne les délais transitoires.58
+concerne les délais transitoires.59
 
 Art. 81
 
@@ -2597,9 +2598,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-56
 57
 58
+59
 
 RS 173.32
 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
@@ -2645,10 +2646,10 @@ Francs
 1.7
 1.8
 
-59
 60
 61
 62
+63
 
 36
 
@@ -2660,19 +2661,19 @@ Tests de marché visé à l’art. 7
 Traitement des denrées alimentaires visé à l’art. 20
 Autorisation de nouvelles adjonctions visées à l’art. 20, al. 10,
 de l’ordonnance du DFI du 23 novembre 2005 sur les aliments
-spéciaux59
+spéciaux60
 Examen de la composition, autorisation de mise sur le marché;
 appréciation et autorisation de la publicité
 Autorisation visée à l’art. 22, al. 1
 Autorisation visée à l’art. 6, al. 5, de l’ordonnance du DFI du
 23 novembre 2005 sur l’eau potable, l’eau de source et l’eau
-minérale60
+minérale61
 Autorisation visée à l’art. 7 de l’ordonnance du DFI du
 23 novembre 2005 sur l’addition de substances essentielles ou
-physiologiquement utiles aux denrées alimentaires61
+physiologiquement utiles aux denrées alimentaires62
 Autorisation visée à l’art. 3, al. 2, de l’ordonnance du DFI du
 23 novembre 2005 sur les champignons comestibles et la
-levure62
+levure63
 
 RS 817.022.104
 RS 817.022.102
@@ -2699,7 +2700,7 @@ Francs
 1.9
 
 Autorisations visée à l’art. 5, al. 2, de l’ordonnance du DFI
-du 23 novembre 2005 sur les boissons alcooliques63
+du 23 novembre 2005 sur les boissons alcooliques64
 
 2
 2.1
@@ -2725,26 +2726,26 @@ technologique et des méthodes d’analyse
 
 4
 
-63
 64
 65
 66
+67
 
 Objets usuels
 Autorisation des tests de marché visé à l’art. 32, al. 1
 Autorisation de substances ou de produits visés aux art. 8,
 al. 1, 10, al. 1, 17, al. 1, et 21, al. 3, de l’ordonnance du DFI
-du 23 novembre 2005 sur les objets et matériaux64
+du 23 novembre 2005 sur les objets et matériaux65
 Autorisation d’un gaz propulseur pour générateurs d’aérosols
 Autorisation d’un jouet contenant des substances ou
 des préparations en quantités non inoffensives pour la santé
 de l’enfant
 Autorisation d’une substance visée à l’art. 2, al. 6,
 de l’ordonnance du DFI du 23 novembre 2005 sur les
-cosmétiques65
+cosmétiques66
 Tabac et succédanés du tabac
 Autorisation des produits visés à l’art. 3, al. 1, de l’ordonnance
-du 27 octobre 2004 sur le tabac66
+du 27 octobre 2004 sur le tabac67
 
 200–3500
 
@@ -2808,54 +2809,53 @@ I
 Sont abrogés:
 1.
 
-l’ordonnance du 1er mars 1995 sur les denrées alimentaires67;
+l’ordonnance du 1er mars 1995 sur les denrées alimentaires68;
 
 2.
 
 l’arrêté fédéral du 6 juillet 1937 concernant le Manuel suisse des denrées
-alimentaires68;
+alimentaires69;
 
 3.
 
-l’arrêté fédéral du 14 décembre 1964 concernant le Manuel suisse des denrées alimentaires69;
+l’arrêté fédéral du 14 décembre 1964 concernant le Manuel suisse des denrées alimentaires70;
 
 4.
 
 l’arrêté fédéral du 29 septembre 1944 instituant une commission du Manuel
-des denrées alimentaires70;
+des denrées alimentaires71;
 
 5.
 
-l’ordonnance du 1er mars 1995 sur les objets usuels71;
+l’ordonnance du 1er mars 1995 sur les objets usuels72;
 
 6.
 
 l’ordonnance du 1er mars 1995 sur l’importation, le transit et l’exportation
-des denrées alimentaires et des objets usuels72;
+des denrées alimentaires et des objets usuels73;
 
 7.
 
 l’ordonnance du 1er mars 1995 sur les conditions minimales que doivent
-remplir les contrôleurs des denrées alimentaires73;
+remplir les contrôleurs des denrées alimentaires74;
 
 8.
 
 l’ordonnance du 1er mars 1995 concernant les émoluments perçus pour le
-contrôle des denrées alimentaires74;
+contrôle des denrées alimentaires75;
 
 9.
 
 l’ordonnance du 17 avril 1991 concernant le diplôme fédéral de chimiste en
-denrées alimentaires75;
+denrées alimentaires76;
 
 10. l’ordonnance du 17 avril 1991 concernant le diplôme fédéral d’inspecteur
-des denrées alimentaires76;
+des denrées alimentaires77;
 11. l’ordonnance du 4 juin 1984 sur le prélèvement d’échantillons de denrées
-alimentaires et d’objets usuels77.
-
-67
+alimentaires et d’objets usuels78.
 
 68
+
 69
 70
 71
@@ -2865,6 +2865,7 @@ alimentaires et d’objets usuels77.
 75
 76
 77
+78
 
 [RO 1995 1491, 1996 1211, 1997 292 1145 1198 art. 24, 1998 108, 1999 303
 ch. I 8 1848, 2002 573, 2003 4793 ch. I 4 4915 ch. II, 2004 457 3035 3065 ch. II 1,
@@ -2889,7 +2890,7 @@ Denrées alimentaires et divers objets usuels
 II
 Les ordonnances suivantes sont modifiées comme suit:
 
-1. Ordonnance du 18 août 2004 sur les médicaments vétérinaires78:
+1. Ordonnance du 18 août 2004 sur les médicaments vétérinaires79:
 Art. 3, al. 1, let. a
 ...
 Art. 8, al. 3, première phrase
@@ -2909,7 +2910,7 @@ Art. 26, let. c
 Art. 39, al. 1 et 3
 Abrogés
 
-78
+79
 
 40
 
@@ -2924,7 +2925,7 @@ Annexe 4
 ...
 
 2. Ordonnance du 18 mai 2005 sur la réduction des risques liés
-aux produits chimiques79:
+aux produits chimiques80:
 Annexe 1.3, ch. 2, let. b
 ...
 Annexe 1.7, ch. 3.1, al. 1, let. c
@@ -2936,7 +2937,7 @@ Annexe 1.10, ch. 3, al. 2
 Annexe 1.13, ch. 3, al. 2
 ...
 
-3. Ordonnance du 27 octobre 2004 sur le tabac80:
+3. Ordonnance du 27 octobre 2004 sur le tabac81:
 Art. 1
 ...
 Art. 6, al. 1, let. a, ch. 1 et 4
@@ -2944,8 +2945,8 @@ Art. 6, al. 1, let. a, ch. 1 et 4
 Art. 11, let. a
 ...
 
-79
 80
+81
 
 RS 814.81. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
