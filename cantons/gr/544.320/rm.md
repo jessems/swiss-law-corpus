@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "544.320"
 title: "Ausführungsbestimmungen zum kantonalen Gesetz über Ergänzungsleistungen"
 lang: "rm"
-version: "1971-01-01"
-source: "https://www.lexfind.ch/tolv/44704/rm"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/44709/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8308"
 format: "pdf"
 ---
@@ -14,13 +14,14 @@ sa basond sin l'art. 8 al. 2 da la lescha dals 27 da mars 1966 1
 relaschadas da la regenza ils 15 da mars 1971
 Art.
 
-1
+1 2
 
 Far valair il dretg da prestaziuns supplementaras
 
 Autorisads d'inoltrar il formular d'annunzia èn la persuna cun dretg da pretensiuns, sia represchentanta legala resp. ses
-represchentant legal, sia conjugala resp. ses conjugal, sias parentas consanguinas resp. ses parents consanguins en
-lingia ascendenta e descendenta, ses fragliuns sco er las autoritads poverilas e tutelaras.
+represchentant legal, sia conjugala resp. ses conjugal, sia partenaria registrada resp. ses partenari registrà, sias
+parentas consanguinas resp. ses parents consanguins en lingia ascendenta e descendenta, ses fragliuns sco er las
+autoritads poverilas e tutelaras.
 Art.
 
 2
@@ -57,8 +58,8 @@ retschavider da la prestaziun
 
 La persuna cun dretg da pretensiuns, sia represchentanta legala resp. ses represchentant legal u eventualmain la terza
 persuna u l'autoritad, a la quala vegn pajada la prestaziun supplementara, è obligada da communitgar immediatamain
-las midadas, che ston vegnir annunziadas obligatoriamain tenor l'artitgel 2 alinea 3, a l'agentura communala u a la cassa
-da cumpensaziun.
+las midadas, che ston vegnir annunziadas obligatoricamain tenor l'artitgel 2 alinea 3, a l'agentura communala u a la
+cassa da cumpensaziun.
 Art.
 
 4
@@ -85,9 +86,9 @@ Art.
 
 Entrada en vigur
 
-Suenter l'approvaziun tras l'autoritad federala cumpetenta 2 entran questas disposiziuns executivas retroactivamain en
+Suenter l'approvaziun tras l'autoritad federala cumpetenta 3 entran questas disposiziuns executivas retroactivamain en
 vigur per il 1. da schaner 1971. Il medem mument vegnan abolidas las disposiziuns executivas tar la lescha chantunala
-davart las prestaziuns supplementaras dals 22 da mars 1966 3 , revedidas ils 14 d'avrigl 1969 4 .
+davart las prestaziuns supplementaras dals 22 da mars 1966 4 , revedidas ils 14 d'avrigl 1969 5 .
 annotaziun finala
 1
 
@@ -95,12 +96,17 @@ DG 544.300
 
 2
 
-approvada dal departament federal da l'intern ils 31 da mars 1971
+versiun tenor l'art. 1 cifra 6 da l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza a la lescha federala davart il
+partenadi registrà da pèrs da la medema schlattaina, CUL 2007, 1032; entrà en vigur il 1. d'avrigl 2007
 
 3
 
-CUL 1966, 154
+approvada dal departament federal da l'intern ils 31 da mars 1971
 
 4
+
+CUL 1966, 154
+
+5
 
 CUL 1970, 195 (art. 7)
