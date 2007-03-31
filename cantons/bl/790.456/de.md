@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.456"
 title: "Verordnung über das Naturschutzgebiet «Grammel», Lausen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/17055/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/248693/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3927"
 format: "pdf"
 ---
@@ -15,22 +15,23 @@ format: "pdf"
 
 Verordnung
 über das Naturschutzgebiet «Grammel», Lausen
-Vom 13. August 2002 (Stand 1. Januar 2007)
-
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991 1) betreffend den Natur- und Landschaftsschutz,
+Vom 13. August 2002 (Stand 1. April 2007)
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 12 des Gesetzes vom 20. November 19911) betreffend den Natur- und Landschaftsschutz, *
 beschliesst:
 § 1
 Schutzgebiet
 1
-Das Gebiet «Grammel», Lausen, bestehend aus den Parzellen Nr. 395 - 407,
-409, 412 - 414, 416, 427, 429, 436, 488, 550, 551, 553 - 559, 603 und 1550,
-sowie aus einer Teilfläche von Parzelle Nr. 1007, wird als Objekt von regionaler
-Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen.
+Das Naturschutzgebiet «Grammel», Lausen, durch Regierungsratsbeschluss
+als Objekt von nationaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen, besteht aus den Parzellen
+Nr. 395 - 407, 409, 412 - 414, 416, 427, 429, 436, 488, 550, 551, 553 - 560,
+600, 603 und 1550, sowie Teilflächen der Parzellen Nr. 599 und 1007, alle im
+Grundbuch Lausen. *
 2
-Der Perimeter des Naturschutzgebietes ist in einem Plan eingetragen, der bei
-der kantonalen Naturschutzfachstelle eingesehen werden kann.
+Der Perimeter des Naturschutzgebietes ist in einem Plan eingetragen, welcher bei der kantonalen Naturschutzfachstelle eingesehen werden kann. Die
+Gesamtfläche des Naturschutzgebietes beträgt 24,89 ha. *
 3
-Die Gesamtfläche des Naturschutzgebietes beträgt 24,46 ha.
+…*
 § 2
 Schutzziel
 1
@@ -50,14 +51,7 @@ mit hohem Tot- und Altholzanteil;
 e.
 Erhaltung und Förderung ungenutzter und unerschlossener Waldgebiete
 als Lebensraum für störungsempfindliche sowie für Alt- und Totholz bewohnende Arten;
-f.
-Förderung von naturnahen, stufig aufgebauten Waldrändern sowie von
-Kleinstrukturen wie Trockenmauern, Ast- oder Lesesteinhaufen;
-g.
-Erhaltung und Förderung des Weiherbiotopes als Laichgewässer für Geburtshelferkröten;
-h.
-Erhaltung und Förderung der geschützten und der seltenen Arten, insbesondere der licht- und wärmeliebenden Arten.
-1) GS 31.59, SGS 790
+1) SGS 790, GS 31.59
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -66,6 +60,20 @@ GS 34.0593
 2
 
 790.456
+
+f.
+
+Förderung von naturnahen, stufig aufgebauten Waldrändern sowie von
+Kleinstrukturen wie Trockenmauern, Ast- oder Lesesteinhaufen;
+Erhaltung und Förderung des Weiherbiotopes als Laichgewässer für Geburtshelferkröten;
+Erhaltung und Förderung der offenen Grube mit ihren charakteristischen
+Lebensgemeinschaften, insbesondere den Ruderalstandorten, den Hochstaudenfluren und den Feldgehölzen als Lebensraum für Insekten, Reptilien und Vögel;
+Erhaltung und Förderung der geschützten und der seltenen Arten, insbesondere der Licht und Wärme liebenden Arten.
+
+g.
+h. *
+
+i. *
 
 § 3
 Schutzmassnahmen
@@ -101,15 +109,6 @@ l.
 Erstellen neuer Wald- und Maschinenwege, sofern diese im Nutzungsund Pflegeplan nicht enthalten sind;
 m. Veränderung der Wald-Offenland-Verteilung durch Aufforstungen, Neuanpflanzungen von Bäumen und Sträuchern oder Entfernen von Gehölzen,
 soweit dies im Nutzungs- und Pflegeplan nicht vorgesehen ist.
-3
-Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Pflegeund Nutzungsplan. Der Unterhalt bestehender Wald- und Maschinenwege, der
-Feuerstellen «Obere Grammelgrube» und «Antennenanlage Grossgrammel»,
-der bestehenden Wasserfassungen sowie der Infrastrukturen für Hangentwässerungen bleibt gewährleistet.
-4
-Nutzung und Unterhalt der bestehenden, rechtmässig erstellten Kleinbauten
-im bisherigen Rahmen sowie die Rechte der privaten Grundeigentümer bezüglich Eigengebrauch bleiben gewährleistet. Nutzungen, welche den Zielen des
-Magerwiesen-Schutzes widersprechen, wie Ackerbau, Rebbau ausserhalb der
-bestehenden Fläche, Niederstamm-Anlagen und dergleichen, sind nicht erlaubt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -119,17 +118,26 @@ GS 34.0593
 
 790.456
 
+Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Pflegeund Nutzungsplan. Der Unterhalt bestehender Wald- und Maschinenwege, der
+Feuerstellen «Obere Grammelgrube» und «Antennenanlage Grossgrammel»,
+der bestehenden Wasserfassungen sowie der Infrastrukturen für Hangentwässerungen bleibt gewährleistet.
+4
+Nutzung und Unterhalt der bestehenden, rechtmässig erstellten Kleinbauten
+im bisherigen Rahmen sowie die Rechte der privaten Grundeigentümer bezüglich Eigengebrauch bleiben gewährleistet. Nutzungen, welche den Zielen des
+Magerwiesen-Schutzes widersprechen, wie Ackerbau, Rebbau ausserhalb der
+bestehenden Fläche, Niederstamm-Anlagen und dergleichen, sind nicht erlaubt.
+3
+
 § 4
 Bewilligungen
 1
-Veranstaltungen unterliegen einer generellen Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden und soweit dadurch
-keine Beeinträchtigung des Naturschutzgebietes entsteht. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen.
+Veranstaltungen unterliegen einer generellen Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden und soweit dadurch keine Beeinträchtigung des Naturschutzgebietes entsteht. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen.
 § 5
 Aufsicht, Pflege und Unterhalt
 1
 Die kantonale Naturschutzfachstelle sorgt in enger Zusammenarbeit mit dem
 Forstamt beider Basel und den Grundeigentümern und Grundeigentümerinnen
-für die Betreuung des Naturschutzgebietes gemäss §§ 17, 27 und 28 des Gesetzes vom 20.November 19911) über den Natur- und Landschaftsschutz.
+für die Betreuung des Naturschutzgebietes gemäss §§ 17, 27 und 28 des Gesetzes vom 20.November 19912) über den Natur- und Landschaftsschutz.
 2
 In gegenseitigem Einverständnis können Pflege und Aufsicht auch geeigneten Dritten übertragen werden. Im Waldareal erfolgt die Aufsicht durch den
 Forstdienst.
@@ -145,19 +153,7 @@ zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen.
 Gleichzeitig ist die finanzielle Abgeltung allfälliger Mindererträge neu zu ermitteln und für die nächste Periode zu entrichten.
 5
 Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
-§ 6
-Haftung
-1
-Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
-sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
-2
-Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn ver ursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
-§ 7
-Waldareal
-1
-Bei der forstwirtschaftlichen Nutzung des Waldareales gelten die Grundsätze
-des naturnahen Waldbaus.
-1) GS 31.59, SGS 790
+2) GS 31.59, SGS 790
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -167,8 +163,19 @@ GS 34.0593
 
 790.456
 
+§ 6
+Haftung
+1
+Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
+sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
 2
-
+Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
+§ 7
+Waldareal
+1
+Bei der forstwirtschaftlichen Nutzung des Waldareales gelten die Grundsätze
+des naturnahen Waldbaus.
+2
 Die Naturschutzziele sowie die sich daraus ergebenden Massnahmen sind jeweils bei Revisionen des Betriebsplanes in die forstliche Planung zu integrieren.
 3
 Für sämtliche Massnahmen, insbesondere für die Holznutzung, gelten die Bestimmungen der Waldgesetzgebung.
@@ -182,20 +189,21 @@ verjüngt werden können.
 § 9
 Veränderungen im Schutzgebiet
 1
-Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
+Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
+Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
 § 10
 Übertretungen
 1
 Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft. *
 2
-Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen
+Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das
+Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen
 Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
 § 11
 Inkrafttreten
 1
-Diese Verordnung tritt nach Rechtskraft des begleitenden Regierungsratsbeschlusses in Kraft1).
-
-1) In Kraft seit 23. August 2002.
+Diese Verordnung tritt nach Rechtskraft des begleitenden Regierungsratsbeschlusses in Kraft3).
+3) In Kraft seit 23. August 2002.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -236,6 +244,66 @@ geändert
 
 GS 35.1119
 
+13.02.2007
+
+01.04.2007
+
+Ingress
+
+geändert
+
+GS 36.0022
+
+13.02.2007
+
+01.04.2007
+
+§ 1 Abs. 1
+
+geändert
+
+GS 36.0022
+
+13.02.2007
+
+01.04.2007
+
+§ 1 Abs. 2
+
+geändert
+
+GS 36.0022
+
+13.02.2007
+
+01.04.2007
+
+§ 1 Abs. 3
+
+aufgehoben
+
+GS 36.0022
+
+13.02.2007
+
+01.04.2007
+
+§ 2 Abs. 1, Bst. h.
+
+geändert
+
+GS 36.0022
+
+13.02.2007
+
+01.04.2007
+
+§ 2 Abs. 1, Bst. i.
+
+eingefügt
+
+GS 36.0022
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0593
@@ -264,6 +332,66 @@ Erlass
 Erstfassung
 
 GS 34.0593
+
+Ingress
+
+13.02.2007
+
+01.04.2007
+
+geändert
+
+GS 36.0022
+
+§ 1 Abs. 1
+
+13.02.2007
+
+01.04.2007
+
+geändert
+
+GS 36.0022
+
+§ 1 Abs. 2
+
+13.02.2007
+
+01.04.2007
+
+geändert
+
+GS 36.0022
+
+§ 1 Abs. 3
+
+13.02.2007
+
+01.04.2007
+
+aufgehoben
+
+GS 36.0022
+
+§ 2 Abs. 1, Bst. h.
+
+13.02.2007
+
+01.04.2007
+
+geändert
+
+GS 36.0022
+
+§ 2 Abs. 1, Bst. i.
+
+13.02.2007
+
+01.04.2007
+
+eingefügt
+
+GS 36.0022
 
 § 10 Abs. 1
 
