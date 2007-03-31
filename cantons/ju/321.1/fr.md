@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "321.1"
 title: "Code de procédure pénale de la République et Canton du Jura"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/48566/fr"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/48574/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9166"
 format: "pdf"
 ---
@@ -295,15 +295,10 @@ Compétence
 
 Le juge d'instruction est compétent pour statuer sur l'admission de l'entraide
 et pour exécuter les actes d'entraide.2)
-
-Autorité de
-recours
-
 3
 
-L'autorité de recours en matière d'entraide judiciaire internationale est la
-Chambre d'accusation du Tribunal cantonal conformément à la loi fédérale sur
-l'entraide internationale en matière pénale9).2)
+…40)
+
 4
 
 Le juge peut, sous sa responsabilité, déléguer l'exécution des commissions
@@ -4501,13 +4496,20 @@ préjudicielles
 ou incidentes
 
 Art. 279 1 Si le fond est susceptible d'appel, les jugements sur questions
-préjudicielles ou incidentes ne peuvent être attaqués par le même moyen de
-recours que lorsqu'ils ont terminé l'instance.
+préjudicielles ou incidentes qui sont notifiés séparément ne peuvent être
+attaqués par le même moyen de recours que :
+a) lorsqu'ils portent sur la compétence ou sur une demande de récusation;
+ces jugements ne peuvent plus être attaqués ultérieurement;
+b) lorsqu'ils peuvent causer un préjudice irréparable;
+c) lorsque l'admission du recours peut conduire immédiatement à une
+décision finale qui permet d'éviter une procédure probatoire longue et
+coûteuse;
+d) lorsqu'ils terminent l'instance à l'égard d'une partie.41)
 2
 
-Si le fond n'est pas susceptible d'appel, ces mêmes jugements, lorsqu'ils
-terminent l'instance, peuvent être attaqués en nullité; le mémoire de pourvoi
-est présenté dans un délai de 10 jours.
+Si le fond n'est pas susceptible d'appel, ces mêmes jugements peuvent être
+attaqués en nullité aux conditions de l'alinéa 1. Le mémoire de pourvoi est
+présenté dans un délai de 10 jours.41)
 3
 
 Le recours doit être déclaré immédiatement après le prononcé du jugement;
@@ -4536,13 +4538,13 @@ Le dénonciateur peut être entendu comme témoin avant le prévenu.
 Art. 281 1 Les témoins sont cités de telle manière que les débats puissent se
 dérouler sans interruption et qu'il en résulte pour les personnes citées une
 perte de temps aussi faible que possible.
-2
-
-Le président constate si les témoins cités sont présents.
 
 74
 
 321.1
+2
+
+Le président constate si les témoins cités sont présents.
 
 3
 
@@ -5289,30 +5291,29 @@ appartient l'appel
 
 Art. 326 L'appel appartient :
 1.
-2.34)
-
-3.
-
-4.
-
-5.
-Etendue de
-l'appel
 
 aux parties, sauf que la partie plaignante et la partie civile ne peuvent
 recourir en ce qui concerne la mesure de la peine;
+2.34)
 au ministère public; toutefois, en matière de contravention, il ne peut
 faire appel que si, à son avis, une mesure entraînant une privation de
-liberté (art. 59 à 61 et 64 CP), ou l'interdiction d'exercer une profession
-(art. 67 CP), ou la publication du jugement (art. 68 CP) aurait dû être
-ordonnée;
+liberté (art. 59 à 61 et 64 CP), ou l'interdiction d'exercer une
+profession (art. 67 CP), ou la publication du jugement (art. 68 CP)
+aurait dû être ordonnée;
+3.
 au dénonciateur rendu responsable d'une indemnité conformément à
 l'article 297 ou condamné aux frais par application des articles 299 et
 300;
+4.
 aux personnes que le dispositif du jugement de première instance
 désigne comme ayant été condamnées en qualité de partie ou de
 dénonciateur, bien qu'elles ne fussent ni l'un ni l'autre;
+4bis.42) au plaignant, pour autant que la contestation concerne le droit de
+porter plainte;
+5.
 aux tiers touchés par une autre mesure ordonnée dans le jugement.
+Etendue de
+l'appel
 
 Art. 327 1 L'appelant est tenu de préciser l'étendue de son recours en
 spécifiant s'il vise tout ou partie du jugement.
@@ -5338,16 +5339,16 @@ Lorsque l'appel a été interjeté par une partie au civil, la partie adverse pe
 s'y joindre dans le même délai.
 4
 
-Envoi du dossier
-
 L'appel-joint tombe lorsque l'appel principal est retiré.
-
-Art. 329 Dès l'expiration du délai pour former appel-joint, le juge envoie le
-dossier à la Cour pénale.
 
 87
 
 321.1
+
+Envoi du dossier
+
+Art. 329 Dès l'expiration du délai pour former appel-joint, le juge envoie le
+dossier à la Cour pénale.
 
 Appel de la
 partie plaignante
@@ -5410,7 +5411,6 @@ parmi les membres de la Cour.
 
 Le dossier est déposé 14 jours avant l'audience au greffe de la Cour pénale,
 à l'usage des parties.
-
 88
 
 321.1
@@ -6559,6 +6559,13 @@ application de la loi fédérale sur le partenariat enregistré entre personnes 
 RS 313.0
 39)
 RS 311.1
+40)
+Abrogé par le ch. l de la loi du 20 décembre 2006, en vigueur depuis le 1er avril 2007
+41)
+Nouvelle teneur selon le ch. l de la loi du 20 décembre 2006, en vigueur depuis le 1er avril
+2007
+42)
+Introduit par le ch. l de la loi du 20 décembre 2006, en vigueur depuis le 1er avril 2007
 
 107
 
@@ -8581,7 +8588,6 @@ b) En matière intercantonale; principe et procédure ..........................
 Article
 c) En matière internationale; principe........................................................................... 27
 Compétence................................................................................................................. 27
-Autorité de recours....................................................................................................... 27
 Commissions rogatoires de tribunaux suisses ou étrangers ........................................ 29
 Communication obligatoire........................................................................................... 30
 TITRE V : Les tribunaux répressifs
