@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.000"
 title: "Gesetz über die Strafrechtspflege"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/50936/rm"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/50960/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9629"
 format: "pdf"
 ---
@@ -124,7 +124,8 @@ Art.
 
 1
 
-Negligientscha da persunas affidadas
+Negligientscha
+da persunas affidadas
 
 10 Tgi che negligescha – cuntrari a sia obligaziun – persunas ch'èn affidadas ad el, vegn chastià cun multa, sch'il delict
 
@@ -231,7 +232,6 @@ Art.
 Diever malprecaut d'armas, da materia explosiva u da muniziun
 
 1 Tgi che dovra armas, materia explosiva u muniziun en moda malprecauta u da levsenn,
-
 2
 
 23 tgi che surlascha tals objects a persunas betg cumplainamain responsablas u a giuvenils sut 18 onns senza als
@@ -275,7 +275,10 @@ ladernitsch u durant ina rapina
 
 prescripziuns.
 4 Ils objects ston vegnir confiscads.
-5 ... 28
+
+... 28
+
+5
 
 Art.
 
@@ -330,6 +333,7 @@ quest connex,
 2 tgi che fa faussas indicaziuns davart sia persuna u davart ses accumpagnaders u refusa questas indicaziuns en il
 
 formular d'annunzia uffizial per la controlla poliziala da persunas alloschadas
+
 3
 
 34 vegn chastià cun multa.
@@ -410,7 +414,8 @@ Art.
 
 34 43
 
-Agid illegal a sasez
+Agid illegal
+a sasez
 
 Tgi che agescha illegalmain sur sasez, evitond l'agid uffizial, per far valair in dretg real u presumtiv, vegn – sin proposta
 – chastià cun multa.
@@ -497,15 +502,15 @@ A.
 Organisaziun da la giurisdicziun penala
 
 Art.
+1
 
 42
 
 Autoritads giudizialas
 
 51 La giurisdicziun penala chantunala vegn exequida da la dretgira chantunala e da sia giunta, da las dretgiras
-districtualas e da lur giuntas sco er dals presidents cirquitals.
-1
 
+districtualas e da lur giuntas sco er dals presidents cirquitals.
 2
 
 52 Disposiziuns spezialas valan per la procedura da mandat penal, per la procedura penala administrativa e per la
@@ -544,24 +549,26 @@ l'inquisiziun sto vegnir sistida 57 .
 4 La polizia chantunala collavura tar l'inquisiziun sco polizia giudiziala 58 .
 
 Art.
-B.
-Art.
 
 44 59
+
+B.
+Art.
+1
+
 Cumpetenza materiala e locala
 45
 
 Dretgira chantunala
 
-1
-
 60 La dretgira chantunala giuditgescha ils cas d'appellaziun che vegnan attribuids ad ella tras questa lescha en la
 
 procedura da meds legals.
-61 Per giuditgar recurs en il senn da l'artitgel 138, da l'artitgel 168 alinea 3 e da l'artitgel 176a nominescha la dretgira
-chantunala ina chombra da recurs che consista da trais da ses commembers.
 2
 
+61 Per giuditgar recurs en il senn da l'artitgel 138, da l'artitgel 168 alinea 3 e da l'artitgel 176a nominescha la dretgira
+
+chantunala ina chombra da recurs che consista da trais da ses commembers.
 Art.
 
 46 62
@@ -671,10 +678,11 @@ Art.
 
 Autoritads administrativas
 
-72 Las autoritads administrativas giuditgeschan ils causals penals che vegnan attribuids ad ellas tras la legislaziun
-speziala chantunala.
 1
 
+72 Las autoritads administrativas giuditgeschan ils causals penals che vegnan attribuids ad ellas tras la legislaziun
+
+speziala chantunala.
 2 Sche l'autoritad administrativa è da l'avis che las premissas per decretar in chasti che privescha da la libertad u in
 
 chasti pecuniar sajan dadas, assegna ella las actas a la procura publica per laschar introducir la procedura giudiziala.
@@ -761,9 +769,9 @@ Art.
 
 Assistenza giudiziala interchantunala
 
-1 En chaussas penalas dal dretg chantunal vegn prestada assistenza giudiziala ad auters chantuns, sche l'act respectiv
+1 En chaussas penalas dal dretg chantunal vegn prestada assistenza giudiziala ad auters chantuns, sche l'act
 
-è chastiabel er tenor il dretg grischun.
+respectiv è chastiabel er tenor il dretg grischun.
 2
 
 84 La procura publica è l'autoritad cumpetenta en il senn da l'artitgel 24 dal concordat davart l'assistenza giudiziala e la
@@ -779,6 +787,7 @@ Assistenza giudiziala internaziunala
 86 Uschenavant ch'il contact direct d'ina autoritad a l'autra n'è betg previs tras il dretg federal u tras in contract
 
 internaziunal, vegnan las dumondas internaziunalas per l'assistenza giudiziala intermediadas dal departament superiur
+
 che decida en cas da dubi er davart il tractament da quellas dumondas.
 2 Infurmaziuns da polizia vegnan intermediadas directamain dal commando da polizia.
 
@@ -853,12 +862,11 @@ Polizia da procedura
 1 Las persunas ch'èn participadas ad ina procedura civila e lur represchentants ston sa depurtar da buna maniera e
 
 correctamain en il contact en scrit ed a bucca cun ils organs da la procedura penala.
-2
-
 91 Cuntravenziuns cunter questa obligaziun pon vegnir chastiadas dal procuratur public en la procedura d'inquisiziun,
-
 dal president da la dretgira – cun resalva da l'artitgel 108 alinea 3 – en la procedura giudiziala, e quai cun ina reprimanda
 u cun ina multa disciplinara fin 1 000 francs.
+2
+
 3 L'inquisitur, il procuratur public u il president da la dretgira po – fixond in curt termin – refusar inoltraziuns en scrit d'in
 
 cuntegn maldeschent, illegibel u nunnecessariamain extendì per laschar repassar, e quai cun smanatschar che
@@ -894,21 +902,19 @@ prevesa naginas excepziuns.
 2 La cumpetenza per far l'inquisiziun penala sa drizza tenor l'artitgel 43 da questa lescha.
 
 Art.
-1
 
-67
+67 92
 
-Restricziuns da la persecuziun penala
+Restricziuns da
+la persecuziun penala
 
-92 Ils commembers dal cussegl grond e da la regenza na pon betg vegnir persequitads penalmain pervia da lur
+1 Ils commembers dal cussegl grond e da la regenza sco er ils presidents da las dretgiras chantunalas na pon betg
 
-remartgas en il cussegl ed en sias cumissiuns.
-2
+vegnir persequitads penalmain pervia da lur remartgas en il cussegl u en sias cumissiuns.
+2 Pervia da crims e pervia da delicts che sa refereschan a lur funcziuns uffizialas pon ils commembers da la regenza sco
 
-93 Pervia da crims e pervia da delicts che sa refereschan a lur funcziuns uffizialas pon ils commembers da la regenza,
-
-da la dretgira chantunala e da la dretgira administrativa mo vegnir persequitads penalmain cun l'autorisaziun dal cussegl
-grond.
+er ils derschaders ed ils actuars da la dretgira chantunala e da la dretgira administrativa vegnir persequitads penalmain
+mo cun l'autorisaziun dal cussegl grond.
 Art.
 
 68
@@ -918,22 +924,21 @@ Denunzia penala
 1 Mintgin po denunziar acts chastiabels. Las denunzias na suttastattan betg ad ina furma speziala.
 2
 
-94 Surpassaments ston vegnir denunziads a l'uffizi cirquital dal lieu, nua che tals èn vegnids commess, crims e delicts
+93 Surpassaments ston vegnir denunziads a l'uffizi cirquital dal lieu, nua che tals èn vegnids commess, crims e delicts
 
 a la procura publica.
+94 Ils organs da la procedura penala èn obligads d'acceptar tut las denunzias penalas e ston immediatamain trametter
+vinavant quellas a l'autoritad d'inquisiziun cumpetenta.
 3
 
-95 Ils organs da la procedura penala èn obligads d'acceptar tut las denunzias penalas e ston immediatamain trametter
-
-vinavant quellas a l'autoritad d'inquisiziun cumpetenta.
 Art.
 1
 
-69 96
+69 95
 
 Obligaziun da denunzia
 
-97 Per las persunas che lavuran en la procedura penala exista in'obligaziun da denunzia per tut ils acts chastiabels,
+96 Per las persunas che lavuran en la procedura penala exista in'obligaziun da denunzia per tut ils acts chastiabels,
 
 dals quals ellas survegnan enconuschientscha en lur posiziun uffiziala, per ulteriuras autoritads e per ulteriurs
 collavuraturs dal chantun, uschenavant che quella è prescritta en auters relaschs. L'obligaziun da denunzia croda
@@ -941,7 +946,7 @@ dentant per persunas che pon sa referir tenor l'artitgel 90 al dretg da refusar 
 2 L'obligaziun da denunzia han – tar mortoris – er medis e persunas ch'èn designadas uffizialmain per constatar la mort,
 
 sch'igl èn avant maun indizis per ina mort extraordinaria. Dal rest regla il cussegl grond il proceder per sclerir tals
-mortoris tras in'ordinaziun speziala 98 .
+mortoris tras in'ordinaziun speziala 97 .
 Art.
 1
 
@@ -949,9 +954,9 @@ Art.
 
 Plant penal
 
-99 Sch'in act è chastiabel mo sin proposta, vegn la persecuziun penala iniziada pir, cur ch'igl è avant maun in plant
+98 Sch'in act è chastiabel mo sin proposta, vegn la persecuziun penala iniziada pir, cur ch'igl è avant maun in plant
 
-penal formal da la persuna cun il dretg da purtar plant tenor l'artitgel 30 CP 100 . Tgi che inoltrescha ina denunzia penala,
+penal formal da la persuna cun il dretg da purtar plant tenor l'artitgel 30 CP 99 . Tgi che inoltrescha ina denunzia penala,
 sto – en cas da delicts persequitads sin proposta – vegnir rendì attent a questa pretensiun. En cas da dubi pon vegnir
 prendidas mesiras urgentas gia avant.
 2 Il plant penal sto vegnir purtà en scrit u mess a protocol tar in dals uffizis numnads en l'artitgel 68. L'artitgel 163 resta
@@ -959,15 +964,14 @@ prendidas mesiras urgentas gia avant.
 resalvà.
 3
 
-101 Cumpetents per purtar plant penal en il senn da l'artitgel 217 alinea 2 CP èn l'uffizi chantunal dal servetsch social,
+100 Cumpetents per purtar plant penal en il senn da l'artitgel 217 alinea 2 CP èn l'uffizi chantunal dal servetsch social,
 
 las autoritads tutelaras cirquitalas e l'assistenza communala dals povers.
-4
-
-102 Sch'in plant penal vegn retratg, sto ina disposiziun da sistida vegnir tramessa a tut ils inculpads, fixond in termin da
-
+101 Sch'in plant penal vegn retratg, sto ina disposiziun da sistida vegnir tramessa a tut ils inculpads, fixond in termin da
 20 dis, entaifer il qual ils inculpads pon far recurs cunter la retratga en il senn da l'artitgel 33 alinea 4 CP. Il recurs sto
 vegnir inoltrà en scrit tar quel uffizi che ha relaschà la disposiziun da sistida.
+4
+
 Art.
 
 71
@@ -978,28 +982,28 @@ Emprimas mesiras
 
 registrar e segirar ils fastizs da l'act sco er prender tut las mesiras urgentas per eruir l'autur dal delict e per segirar
 objects alienads. Ella instruescha la procura publica davart sias retschertgas e davart las mesiras prendidas. En cas
-grevs sto la procura publica vegnir infurmada immediatamain 103 .
+grevs sto la procura publica vegnir infurmada immediatamain 102 .
 2
 
-104 Uschenavant che questa lescha na cuntegna naginas atgnas prescripziuns, vegnan applitgadas confurm al senn
+103 Uschenavant che questa lescha na cuntegna naginas atgnas prescripziuns, vegnan applitgadas confurm al senn
 
 las disposiziuns davart las mesiras da polizia tenor ils artitgel 9 ss. da la lescha da polizia per l'activitad da la polizia
 chantunala en la procedura penala.
+
 3
 
-105 Empè da la polizia chantunala ston – sche quai è necessari – ils presidents da las dretgiras districtualas, ils
+104 Empè da la polizia chantunala ston – sche quai è necessari – ils presidents da las dretgiras districtualas, ils
 
 presidents cirquitals u ils organs da la polizia communala prender las mesiras las pli necessarias, fin che l'inquisitur
 cumpetent ha cumenzà sias funcziuns.
-
-72 106
+72 105
 
 Art.
 1
 
 Arrestaziun provisorica
 
-107 Sche necessari èn l'inquisitur e las persunas d'uffizi numnadas en l'artitgel 71 autorisads d'arrestar provisoricamain
+106 Sche necessari èn l'inquisitur e las persunas d'uffizi numnadas en l'artitgel 71 autorisads d'arrestar provisoricamain
 
 las persunas che vegnan suspectadas d'avair commess in crim u in delict, sch'i para d'esser avant maun in motiv d'arrest
 en il senn da l'artitgel 83 alinea 1. L'emploià che fa l'arrestaziun fa immediatamain in rapport en scrit davart l'arrestaziun.
@@ -1033,7 +1037,7 @@ persecuziun penala, pon vegnir segiradas parts da la facultad da l'autur dal del
 e dals custs da procedura gia a chaschun da las emprimas retschertgas.
 Art.
 
-74 108
+74 107
 
 Surpassaments
 
@@ -1047,13 +1051,13 @@ b)
 Art.
 
 Princips generals per l'inquisiziun
-74a 109
+74a 108
 
 Recusaziun
 
 1 Il procuratur public ed ils organs d'inquisiziun ston prender recusaziun:
 
-110 sch'els sezs, sche lur conjugal, sche lur partenari registrà, sche lur quinà u sche lur spus, sch'ina persuna, cun
+109 sch'els sezs, sche lur conjugal, sche lur partenari registrà, sche lur quinà u sche lur spus, sch'ina persuna, cun
 
 a)
 
@@ -1075,7 +1079,7 @@ resultat da quella.
 
 2
 
-111 Sch'igl existan dubis davart l'obligaziun da prender recusaziun, decida definitivamain il departament superiur en cas
+110 Sch'igl existan dubis davart l'obligaziun da prender recusaziun, decida definitivamain il departament superiur en cas
 
 dal procuratur public, il procuratur public en cas d'organs d'inquisiziun.
 3 Mesiras urgentas ston vegnir prendidas, er sch'in motiv da recusaziun è avant maun.
@@ -1091,12 +1095,12 @@ Intent da l'inquisiziun
 retschertgas davart sia persunalitad e davart sias relaziuns. En quest connex ston vegnir rimnadas tut las cumprovas
 essenzialas e ston vegnir fatgas tut las constataziuns che vegnan en consideraziun tant per la culpa sco er per
 l'innocenza da l'inculpà.
+
 2 L'inquisiziun sto vegnir fatga, uschenavant ch'ins po ubain far l'accusaziun ubain sistir l'inquisiziun.
 3 En mintga cas duain vegnir rimnads mo quels meds da cumprova che paran d'esser necessaris per far las tractativas
 
 principalas.
-
-76 112
+76 111
 
 Art.
 
@@ -1117,7 +1121,7 @@ vegnir desistì da rapports davart la reputaziun.
 4 L'inculpà dastga vegnir suttamess ad ina perquisiziun corporala ed ad in tractament dal servetsch d'identificaziun.
 
 Persunas femininas dastgan vegnir perquiridas mo da dunnas u da medis.
-76a 113
+76a 112
 
 Art.
 
@@ -1138,11 +1142,11 @@ c)
 
 la difficultad effectiva u giuridica da la chaussa penala giustifitgescha quai.
 
-3 ... 114
+3 ... 113
 
 Art.
 
-76b 115
+76b 114
 
 Instrucziun da l'inculpà
 
@@ -1150,7 +1154,7 @@ A chaschun da l'emprima interrogaziun infurmescha l'inquisitur l'inculpà davart
 pretender la nominaziun d'in defensur uffizial.
 Art.
 
-76c 116
+76c 115
 
 Dretgs da defensiun
 
@@ -1171,7 +1175,7 @@ L'inquisitur decida, sche quellas dumondas vegnan admessas.
 en arrest d'inquisiziun n'ha nagin dretg da prender part d'acts d'inquisiziun ordaifer il lieu d'arrest.
 Art.
 
-77 117
+77 116
 
 Obligaziun da discreziun
 
@@ -1187,14 +1191,13 @@ adattada davart ils fatgs e davart las mesiras prendidas, sche la communicaziun 
 ils interess protegids da l'obligaziun da discreziun; quai vala en spezial, sche infurmaziuns faussas e tunas ston vegnir
 curregidas, sch'igl è necessari d'avertir u da quietar la publicitad u sche la publicitad duai vegnir intimada da cooperar tar
 la scuvrida d'in act chastiabel.
-
 4
 
-118 L'orientaziun vegn fatga per regla tras ina communicaziun uffiziala en scrit.
+117 L'orientaziun vegn fatga per regla tras ina communicaziun uffiziala en scrit.
 
 5
 
-119 Sin dumonda sto il schef dal departament superiur vegnir infurmà davart il stadi d'ina inquisiziun.
+118 Sin dumonda sto il schef dal departament superiur vegnir infurmà davart il stadi d'ina inquisiziun.
 
 Art.
 
@@ -1205,7 +1208,7 @@ Register d'actas
 Per tut las inquisiziuns maina l'inquisitur in register d'actas exact e survesaivel.
 Art.
 
-79 120
+79 119
 
 Cooperaziun
 
@@ -1213,7 +1216,7 @@ Sche quai è necessari, ha il procuratur public il dretg da pretender er la coop
 districtualas, dals presidents cirquitals e da las suprastanzas communalas per far ina inquisiziun.
 Art.
 
-80 121
+80 120
 
 Citaziun, preschentaziun, accumpagnament liber
 
@@ -1224,7 +1227,7 @@ telegraf.
 
 supponer ch'i na vegniss betg dà suatientscha ad ina citaziun u sche quai è necessari per sclerir il causal. Il cumond da
 sa preschentar sto vegnir redigì en scrit. En cas urgents po el vegnir publitgà a bucca tras l'intermediaziun da la
-polizia 122 .
+polizia 121 .
 3 Sche l'absenza na po betg vegnir giustifitgada, adossescha l'inquisitur al cità ils custs ch'èn vegnids chaschunads tras
 
 l'absenza u tras la preschentaziun.
@@ -1243,18 +1246,18 @@ Denunzias senza motiv e desister da la persecuziun penala
 far l'inquisiziun communitgond quai al denunziant cun ina curta motivaziun.
 2
 
-123 Medemamain po il procuratur public refusar d'iniziar ina inquisiziun penala, sche las premissas dals artitgels 52, 53
+122 Medemamain po il procuratur public refusar d'iniziar ina inquisiziun penala, sche las premissas dals artitgels 52, 53
 
-u 54 CP 124 èn ademplidas.
+u 54 CP 123 èn ademplidas.
 Art.
 
-82 125
+82 124
 
 Sistida da l'inquisiziun
 
-126 Sche l'inquisitur vegn – sin basa da sias retschertgas – a la conclusiun ch'i na saja betg cumprovà suffizientamain
+125 Sche l'inquisitur vegn – sin basa da sias retschertgas – a la conclusiun ch'i na saja betg cumprovà suffizientamain
 ch'in causal penal saja avant maun u che la surannaziun da la persecuziun penala haja cumenzà, che l'inculpà saja mort
-u ch'i sajan ademplidas las premissas tenor ils artitgels 52, 53 u 54 CP 127 , relascha l'inquisitur ina disposiziun da sistida
+u ch'i sajan ademplidas las premissas tenor ils artitgels 52, 53 u 54 CP 126 , relascha l'inquisitur ina disposiziun da sistida
 motivada.
 1
 
@@ -1269,8 +1272,8 @@ donnegià ed al denunziant.
 c)
 Art.
 
-Arrest d'inquisiziun 128
-83 129
+Arrest d'inquisiziun 127
+83 128
 
 Premissas
 
@@ -1284,8 +1287,8 @@ sa retiria tras fugia da la persecuziun penala u da la sancziun previsa; u
 b)
 
 pericliteschia u allontaneschia fastizs u meds da cumprova, emprovia da surmanar terzas persunas da far faussas
-deposiziuns u impedeschia u pericliteschia en autra moda il scleriment dals fatgs; u
 
+deposiziuns u impedeschia u pericliteschia en autra moda il scleriment dals fatgs; u
 c)
 
 commettia ulteriurs crims u ulteriurs delicts u pericliteschia seriusamain ed en moda gravanta la segirezza d'autras
@@ -1296,7 +1299,7 @@ persunas.
 ditg ch'il chasti previs che privescha da la libertad.
 Art.
 
-83a 130 Mesiras substitutivas
+83a 129 Mesiras substitutivas
 a) en general
 
 1 Ins sto desister da l'arrest d'inquisiziun u sto l'abolir, sche ed uschè ditg che ses intent po vegnir cuntanschì tras
@@ -1330,7 +1333,7 @@ tar il derschader d'arrest per ordinar l'arrest d'inquisiziun.
 la chaussa penala è pendenta u è stada pendenta sco ultim.
 Art.
 
-83b 131
+83b 130
 
 b) prestaziun d'ina garanzia
 
@@ -1338,7 +1341,7 @@ b) prestaziun d'ina garanzia
 
 d'inquisiziun e davant dretgira sco er sa suttamettia a l'execuziun d'in eventual chasti u d'ina eventuala mesira. La
 prestaziun d'ina garanzia po vegnir cumbinada er cun in'autra mesira substitutiva.
-2 L'autezza da la prestaziun d'ina garanzia sa determinescha tenor la grevezza da l'act che vegn rinfatschà a l'inculpà e
+2 L'autezza da la prestaziun d'ina garanzia sa determinescha tenor la grevezza da l'act che vegn renfatschà a l'inculpà e
 
 tenor las relaziuns persunalas. La garanzia po vegnir prestada cun deponer daners, vaglias, objects da valur u tras ina
 garanzia d'ina banca ch'è domiciliada en il chantun.
@@ -1351,8 +1354,9 @@ pendenta sco ultim.
 in eventual donn da la victima. In surpli croda a la cassa chantunala.
 Art.
 
-84 132 Ordinaziun d'arrest
-a) cumond d'arrest, mandat d'arrest
+84 131 Ordinaziun d'arrest
+a) cumond d'arrest,
+mandat d'arrest
 
 1 Sch'ina da las premissas per l'arrest d'inquisiziun tenor l'artitgel 83 è avant maun, relascha l'inquisitur in cumond
 
@@ -1367,7 +1371,7 @@ persuna che vegn persequitada tras il mandat d'arrest.
 prestà per constatar e per tschiffar l'autur dal delict.
 Art.
 
-84a 133
+84a 132
 
 b) examinaziun preliminara
 
@@ -1377,12 +1381,13 @@ pli tard dentant entaifer 36 uras dapi l'arrestaziun tras l'inquisitur.
 2 En quest connex ston ils motivs per l'arrestaziun vegnir communitgads a l'inculpà ed i al sto vegnir dada la
 
 pussaivladad da sa deliberar dal suspect ch'è avant maun cunter el e da refutar l'existenza d'in motiv d'arrest. Meds da
+
 cumprova ch'èn adattads per quest intent e ch'èn disponibels immediatamain ston vegnir examinads senza retardar.
 3 Il procuratur public sto vegnir infurmà immediatamain davart il resultat.
 
 Art.
 
-84b 134
+84b 133
 
 c) ulteriur proceder
 
@@ -1397,7 +1402,7 @@ Eventualmain propona el mesiras substitutivas.
 agiuntadas. Ina copia da la dumonda cun la motivaziun sto vegnir tramessa a l'inculpà ed a ses eventual defensur.
 Art.
 
-84c 135 Derschader d'arrest
+84c 134 Derschader d'arrest
 a) en general
 
 1 Il chantun vegn dividì en quatter circuls d'arrest, numnadamain:
@@ -1415,7 +1420,7 @@ l'inculpà vegn manà l'emprim. La cumpetenza che vegn stabilida ina giada per i
 l'inquisiziun.
 Art.
 
-84d 136
+84d 135
 
 b) procedura
 
@@ -1433,7 +1438,7 @@ preschentaziun persunala e da l'audienza persunala, e quai tras in'explicaziun e
 sche la preschientscha persunala na para betg d'esser necessaria, ha lieu ina procedura en scrit.
 Art.
 
-84e 137
+84e 136
 
 c) decisiun
 
@@ -1452,18 +1457,18 @@ communitgada en mintga cas cun ina curta motivaziun da la procura publica a l'in
 
 Art.
 
-85 138
+85 137
 
 Execuziun
 
 1 La persuna arrestada na dastga betg vegnir restrenschida en sia libertad persunala pli fitg che quai che l'intent da
 
 l'inquisiziun, che la segirezza dal persunal e da la publicitad sco er che l'urden en il stabiliment d'arrest pretendan.
+
 2 L'inquisiziun cunter arrestads sto vegnir accelerada spezialmain.
 3 A chaschun da l'arrestaziun sto vegnir fatg in register dals objects ch'èn vegnids prendids davent da l'arrestà; quest
 
 register sto vegnir suttascrit er da l'arrestà.
-
 4 Sin dumonda da l'inculpà ston parents u autras persunas che vegnan designadas dad el vegnir infurmads davart
 
 l'arrestaziun immediatamain suenter l'arrestaziun, uschenavant che l'intent da l'inquisiziun na scumonda betg quai.
@@ -1472,7 +1477,7 @@ l'arrestaziun immediatamain suenter l'arrestaziun, uschenavant che l'intent da l
 necessari sut surveglianza.
 Art.
 
-86 139
+86 138
 
 Relaschada da l'arrest
 
@@ -1484,7 +1489,7 @@ po el proponer al derschader d'arrest d'ordinar mesiras substitutivas
 mesira avant la sentenzia, sche l'inculpà ch'è en arrest dumonda quai.
 Art.
 
-86a 140 Examinaziun d'arrest
+86a 139 Examinaziun d'arrest
 a) uffizialmain
 
 1 Sche l'arrest d'inquisiziun sto vegnir mantegnì pli ditg che 3 mais u pli ditg che la durada che vegn concedida tenor
@@ -1496,7 +1501,7 @@ mintgamai vegnir prolungà per maximalmain 3 mais.
 
 Art.
 
-86b 141
+86b 140
 
 b) sin dumonda
 
@@ -1510,29 +1515,29 @@ inclusiv las actas necessarias e la proposta da refusa motivada, al derschader d
 
 communitgescha sia decisiun motivada uschè svelt sco pussaivel als pertutgads.
 Art.
+1
 
 86c
 
 c) meds legals
 
-142 La decisiun davart l'examinaziun uffiziala da l'arrest po vegnir contestada da l'arrestà u da la procura publica cun il
-recurs tenor ils artitgels 137 s. tar la chombra da recurs da la dretgira chantunala.
-1
+141 La decisiun davart l'examinaziun uffiziala da l'arrest po vegnir contestada da l'arrestà u da la procura publica cun il
 
+recurs tenor ils artitgels 137 s. tar la chombra da recurs da la dretgira chantunala.
 2
 
-143 Decisiuns dal derschader d'arrest davart la relaschada da l'arrest u davart mesiras substitutivas pon vegnir
+142 Decisiuns dal derschader d'arrest davart la relaschada da l'arrest u davart mesiras substitutivas pon vegnir
 
 contestadas en la medema moda, sche l'arrest u sche la mesira ha durà passa 3 mais.
 3
 
-144 La chombra da recurs procura per las posiziuns necessarias e decida immediatamain en la procedura en scrit.
+143 La chombra da recurs procura per las posiziuns necessarias e decida immediatamain en la procedura en scrit.
 
 d)
 Art.
 
-Prescripziuns spezialas per l'inquisiziun 145
-87 146
+Prescripziuns spezialas per l'inquisiziun 144
+87 145
 
 Interrogaziun, prescripziuns formalas
 
@@ -1545,19 +1550,18 @@ deposiziuns relevantas – protocolladas da maniera exacta e cumpletta.
 inculpà, sco infurmatur u sco perditga.
 4
 
-147 Las deposiziuns ston per regla vegnir protocolladas en ina lingua naziunala che l'interrogà chapescha, confurm a
+146 Las deposiziuns ston per regla vegnir protocolladas en ina lingua naziunala che l'interrogà chapescha, confurm a
 
-l'artitgel 3 da la constituziun chantunala 148 . Per interrogar persunas da lingua estra po l'inquisitur procurar translaturs
-che ston vegnir admonids a la vardad en il senn da l'artitgel 307 CP 149 e che ston medemamain suttascriver il protocol
+l'artitgel 3 da la constituziun chantunala 147 . Per interrogar persunas da lingua estra po l'inquisitur procurar translaturs
+che ston vegnir admonids a la vardad en il senn da l'artitgel 307 CP 148 e che ston medemamain suttascriver il protocol
 per confermar la correctadad da la translaziun.
 5 Sch'i vegn fatga l'accusaziun, pon actas essenzialas che n'èn betg redigidas en la lingua da la dretgira vegnir
 
-translatadas sin donn e cust dal chantun 150 .
+translatadas sin donn e cust dal chantun 149 .
 6 L'inquisitur communitgescha il protocol a l'interrogà e sa lascha confermar la correctadad tras la suttascripziun da
 
 l'interrogà. Sche l'interrogà refusa da dar la conferma en scrit, vegnan quest fatgs ed il motiv da la refusa fixads en il
 protocol. Sche l'interrogà na sa betg scriver, sto ses segn a maun vegnir legalisà da l'inquisitur.
-
 7 Per interrogaziuns impurtantas engascha l'inquisitur in secretari che suttascriva medemamain il protocol. Per
 
 l'interrogaziun da dunnas duai per regla vegnir engaschà in secretari.
@@ -1573,13 +1577,13 @@ tras il protocol – er tras apparats da registraziun sonora; ina tala ordinaziu
 avant l'interrogaziun.
 Art.
 
-88 151
+88 150
 
 Interrogaziun da l'inculpà
 
-1 L'act chastiabel che vegn rinfatschà a l'inculpà, al vegn en general inditgà. El survegn la chaschun da s'exprimer davart
+1 L'act chastiabel che vegn renfatschà a l'inculpà, al vegn en general inditgà. El survegn la chaschun da s'exprimer
 
-ils fatgs, sin ils quals l'inculpaziun sa basa.
+davart ils fatgs, sin ils quals l'inculpaziun sa basa.
 2 A l'inculpà vegnan alura fatgas las dumondas cumplementaras ch'èn necessarias tenor las circumstanzas. El duai
 
 survegnir la chaschun da prender posiziun davart deposiziuns da perditgas, davart expertisas e davart ulteriuras actas
@@ -1607,15 +1611,15 @@ mo la vardad e da taschentar nagut che tutga tar la chaussa.
 4 Sch'ina perditga refusa da far la deposiziun senza in motiv legal, po ella – suenter ch'in avertiment n'ha betg gì success
 
 – vegnir prendida en arrest fin 24 uras. Sch'ella insista sin sia refusaziun er suenter ch'ella è vegnida rendida attenta a
-l'artitgel 292 CP, vegn ella assegnada al derschader penal 152 .
+l'artitgel 292 CP, vegn ella assegnada al derschader penal 151 .
 Art.
 1
 
-90 153
+90 152
 
 Refusa da dar perditga
 
-154 Il conjugal, il partenari registrà u il spus da l'inculpà, la persuna, cun la quala el maina facticamain ina communitad
+153 Il conjugal, il partenari registrà u il spus da l'inculpà, la persuna, cun la quala el maina facticamain ina communitad
 
 da vita, sco er ses parents consanguins, ses parents adoptivs, ses parents d'ina vart u ses quinads fin e cun il terz grad
 pon refusar da dar perditga.
@@ -1637,6 +1641,7 @@ Inspecziun al lieu
 
 Ina inspecziun al lieu vegn fatga, sch'ella po sclerir ina circumstanza ch'è relevanta per l'inquisiziun. L'execuziun ed il
 resultat da l'inspecziun al lieu ston vegnir protocollads. Sche necessari vegnan fatgs dissegns, fotografias e plans.
+
 Art.
 
 92
@@ -1644,9 +1649,9 @@ Art.
 Experts
 
 1 Sch'i dovra enconuschientschas u abilitads spezialas per constatar ils fatgs, procura l'inquisitur per in expert.
-2 Tgi che pudess vegnir refusà sco derschader, na dastga betg vegnir consultà sco expert 155 . Cun excepziun d'ina
+2 Tgi che pudess vegnir refusà sco derschader, na dastga betg vegnir consultà sco expert 154 . Cun excepziun d'ina
 
-funcziun uffiziala speziala n'è nagin obligà da surpigliar ina incumbensa sco expert 156 . Tgi che ha surpiglià ina tala
+funcziun uffiziala speziala n'è nagin obligà da surpigliar ina incumbensa sco expert 155 . Tgi che ha surpiglià ina tala
 incumbensa, è obligà da l'ademplir. L'artitgel 292 CP po vegnir applitgà.
 3 Renviond a las consequenzas penalas d'ina expertisa scientificamain faussa, vegn l'expert rendì attent a l'obligaziun da
 
@@ -1658,7 +1663,7 @@ actas u al surdat las actas e formulescha las dumondas che ston vegnir respundid
 
 Art.
 
-93 157
+93 156
 
 Controlla medicinal-giudiziala
 
@@ -1676,7 +1681,8 @@ Art.
 
 94
 
-Perquisiziun da la chasa
+Perquisiziun
+da la chasa
 
 1 La perquisiziun da la chasa dastga succeder mo sin basa da motivs da suspect precis che ston vegnir inditgads en il
 
@@ -1704,20 +1710,20 @@ l'inculpà.
 l'artitgel 90 alinea 3, n'èn betg permessas.
 4
 
-158 L'inquisitur è autorisà da laschar survegliar il traffic da banca, da posta e da telecommunicaziun, d'ordinar l'acziun
+157 L'inquisitur è autorisà da laschar survegliar il traffic da banca, da posta e da telecommunicaziun, d'ordinar l'acziun
 
-d'agents secrets e da mesiras da surveglianza tecnicas en il senn dals artitgels 179bis ss. CP 159 e d'ordinar
+d'agents secrets e da mesiras da surveglianza tecnicas en il senn dals artitgels 179bis ss. CP 158 e d'ordinar
 confiscaziuns. Las premissas e la procedura sa drizzan tenor il dretg federal. Il president da la dretgira chantunala è
 l'autoritad d'approvaziun en il senn dal dretg federal. El è er l'autoritad giudiziala en il senn da l'artitgel 7 alinea 3 da la
-lescha davart ils profils dal DNA 160 .
+lescha davart ils profils dal DNA 159 .
 5
 
-161 L'inquisitur po scumandar disposiziuns da l'inculpà en il register funsil, po bloccar ses dabun e confiscar valurs da
+160 L'inquisitur po scumandar disposiziuns da l'inculpà en il register funsil, po bloccar ses dabun e confiscar valurs da
 
 facultad. Per ils objects confiscads vegn emess ina quittanza.
 Art.
 
-95a 162
+95a 161
 
 Mesiras vers terzas persunas
 
@@ -1730,18 +1736,17 @@ medi, sco la prelevaziun da sang e.u.v., sche quella mesira è indispensabla per
 vardaivladad e sche lur deposiziuns han ina impurtanza decisiva per il giudicament.
 Art.
 
-95b 163
+95b 162
 
 Obligaziun da las autoritads da dar or actas
 
 Las autoritads administrativas e giudizialas dal chantun, dals districts, dals circuls e da las vischnancas èn obligadas da
 dar als organs da la procedura penala invista illimitada da las actas e d'als dar or actas, uschenavant che quellas èn
-
 necessarias per la procedura penala. Sche l'object da la procedura penala è in crim u in delict, vala questa obligaziun
 senza resguardar eventualas obligaziuns da discreziun.
 Art.
 
-95c 164
+95c 163
 
 Restituziun d'objects confiscads
 
@@ -1761,12 +1766,12 @@ Disposiziun davart baras
 
 Tar mortoris suspectus po l'inquisitur ordinar la suspensiun da la sepultura e l'autopsia da la bara. L'inquisitur dastga
 disponer l'exhumaziun d'ina bara mo cun il consentiment dal procuratur public.
-Fin da l'inquisiziun e da l'accusaziun 165
+Fin da l'inquisiziun e da l'accusaziun 164
 
 e)
 Art.
 
-97 166
+97 165
 
 Fin da l'inquisiziun
 
@@ -1780,19 +1785,19 @@ termin.
 invista da las actas sco er il dretg dal defensur da discurrer libramain cun l'inculpà betg pli vegnir restrenschids.
 4
 
-167 Il dretg dal donnegià da prender invista po vegnir restrenschì a quellas actas ch'èn impurtantas per far valair
+166 Il dretg dal donnegià da prender invista po vegnir restrenschì a quellas actas ch'èn impurtantas per far valair
 
-pretensiuns civilas u per far recurs cunter ina disposiziun da sistida. L'artitgel 171 PC 168 resta resalvà.
+pretensiuns civilas u per far recurs cunter ina disposiziun da sistida. L'artitgel 171 PC 167 resta resalvà.
 Art.
 
-98 169
+98 168
 
 Accusaziun
 
 1 Suenter ch'il termin per cumplettar las actas è scadì e suenter in'eventuala cumplettaziun da l'inquisiziun suttametta
 
 l'inquisitur las actas al procuratur public. Quel decida sch'i sto vegnir fatga l'accusaziun, sche l'inquisiziun sto vegnir
-sistida (art. 82) u sche l'inquisiziun sto vegnir cumplettada 170 .
+sistida (art. 82) u sche l'inquisiziun sto vegnir cumplettada 169 .
 2 Sch'i vegn fatga l'accusaziun, redigia la procura publica in'acta d'accusaziun che cuntegna:
 
 a)
@@ -1813,15 +1818,15 @@ las dumondas per citar perditgas ed experts;
 
 e)
 
-171 dumondas da recusaziun cunter derschaders; e
+170 dumondas da recusaziun cunter derschaders; e
 
 f)
 
-172 ils eventualas plants d'adesiun.
+171 ils eventualas plants d'adesiun.
 
 Art.
 
-99 173
+99 172
 
 Procedura en cas d'irresponsabladad penala da l'autur dal delict
 
@@ -1836,20 +1841,19 @@ a)
 Preparaziun da la tractativa principala
 
 Art.
+1
 
 100
 
 Represchentanza da l'accusaziun
 
-174 Il procuratur public ha il dretg da represchentar l'accusaziun davant tut las dretgiras. El po incumbensar in inquisitur
-per quest intent.
-1
+173 Il procuratur public ha il dretg da represchentar l'accusaziun davant tut las dretgiras. El po incumbensar in inquisitur
 
+per quest intent.
+174 L'accusaziun vegn represchentada a bucca, sche la procura publica u sch'il president da la dretgira considereschan
+quai sco necessari.
 2
 
-175 L'accusaziun vegn represchentada a bucca, sche la procura publica u sch'il president da la dretgira considereschan
-
-quai sco necessari.
 3 Sche l'accusaziun na vegn betg represchentada a bucca, cumplettescha la procura publica l'acta d'accusaziun tras ina
 
 proposta en scrit cun las ponderaziuns essenzialas.
@@ -1860,12 +1864,12 @@ Art.
 Direcziun dal process
 
 1 A partir da l'entrada da l'acta d'accusaziun è il president cumpetent per l'ulteriura procedura.
-
-176 El po cumplettar l'inquisiziun u incumbensar la procura publica per quest intent. El dispona er, sch'in arrest
-d'inquisiziun decretà duai vegnir abolì u sche l'accusà sto vegnir mess en arrest da segirezza. Empè da quai po el
-ordinar mesiras substitutivas. Ils artitgels 83a ed 83b pon vegnir applitgads confurm al senn.
 2
 
+175 El po cumplettar l'inquisiziun u incumbensar la procura publica per quest intent. El dispona er, sch'in arrest
+
+d'inquisiziun decretà duai vegnir abolì u sche l'accusà sto vegnir mess en arrest da segirezza. Empè da quai po el
+ordinar mesiras substitutivas. Ils artitgels 83a ed 83b pon vegnir applitgads confurm al senn.
 Art.
 
 102
@@ -1881,23 +1885,22 @@ sche l'accusaziun vegn represchentada a bucca davant dretgira;
 
 b)
 
-177 sche l'accusaziun propona in chasti che privescha da la libertad da passa 2 onns u ina mesira en il senn dals
+176 sche l'accusaziun propona in chasti che privescha da la libertad da passa 2 onns u ina mesira en il senn dals
 
-artitgels 59, 60, 61 e 64 CP 178 ; u
+artitgels 59, 60, 61 e 64 CP 177 ; u
 c)
-
-sche la difficultad effectiva u giuridica dal cas giustifitgescha quai.
-
-179 Sco defensurs uffizials pon vegnir nominads mo advocats ch'èn inscrits en il register chantunal dals advocats u che
-giaudan la libra circulaziun tenor la LLCA sco er lur praticants giuridics. Ils defensurs che vegnan elegids libramain ston
-esser abels d'agir, star en l'onur ed en il dretgs civics ed avair ina buna reputaziun.
 2
 
+sche la difficultad effectiva u giuridica dal cas giustifitgescha quai.
+178 Sco defensurs uffizials pon vegnir nominads mo advocats ch'èn inscrits en il register chantunal dals advocats u che
+
+giaudan la libra circulaziun tenor la LLCA sco er lur praticants giuridics. Ils defensurs che vegnan elegids libramain ston
+esser abels d'agir, star en l'onur ed en il dretgs civics ed avair ina buna reputaziun.
 3 Il defensur che vegn nominà uffizialmain po – per motivs impurtants – refusar il mandat che al vegn delegà.
 
 Art.
 
-103 180
+103 179
 
 Dumondas da cumplettar las actas
 
@@ -1948,7 +1951,6 @@ giuditgar dumondas da l'act ch'èn anc dispitaivlas u che n'èn betg anc sclerid
 3 La citaziun da perditgas e d'experts succeda en tut ils cas cun render attent a l'artitgel 292 CP. Absenzas per
 
 negligientscha pon vegnir chastiadas cun ina multa disciplinara.
-
 4 Cunter perditgas e cunter experts che na cumparan betg a la tractativa principala malgrà la citaziun, po vegnir relaschà
 
 in cumond da sa preschentar. Sche la tractativa sto vegnir suspendida pervia dad els, als pon vegnir adossads ils custs
@@ -1972,7 +1974,7 @@ Publicitad da la tractativa
 1 La tractativa principala è publica.
 2
 
-181 Sch'il dretg federal na cuntegna naginas prescripziuns, po il president da la dretgira excluder la publicitad, sch'ins
+180 Sch'il dretg federal na cuntegna naginas prescripziuns, po il president da la dretgira excluder la publicitad, sch'ins
 
 sto temair ina periclitaziun da la morala u da l'urden public u sche l'exclusiun è inditgada per proteger ils dretgs
 persunals da l'accusà u da terzas persunas.
@@ -1980,7 +1982,7 @@ persunals da l'accusà u da terzas persunas.
 
 Art.
 
-108 182
+108 181
 
 Direcziun da la tractativa, polizia da sesida
 
@@ -1996,7 +1998,7 @@ registraziuns da film dals inculpads e da las persunas ch'èn cumpigliadas en il
 da dretgira èn quellas en mintga cas scumandadas.
 3
 
-183 La dretgira po chastiar cuntravenziuns cunter questas prescripziuns cun ina multa disciplinara fin 1 000 francs.
+182 La dretgira po chastiar cuntravenziuns cunter questas prescripziuns cun ina multa disciplinara fin 1 000 francs.
 
 Art.
 1
@@ -2005,7 +2007,7 @@ Art.
 
 Recusaziun da derschaders, legitimaziun da persunas citadas
 
-184 Al cumenzament da las tractativas lascha il president decider davart dumondas da recusaziun suenter avair tadlà
+183 Al cumenzament da las tractativas lascha il president decider davart dumondas da recusaziun suenter avair tadlà
 
 las partidas.
 2 Alura constatescha il president, sche las persunas citadas èn cumparidas davant dretgira. Cunter absents po vegnir
@@ -2013,7 +2015,7 @@ las partidas.
 relaschà in cumond da sa preschentar.
 Art.
 
-110 185
+110 184
 
 Examinaziun da la cumpetenza
 
@@ -2050,11 +2052,10 @@ Interrogaziun da l'accusà
 1 Il president dumonda l'accusà davart la persuna e davart l'act chastiabel sin basa da las actas d'inquisiziun. En quest
 
 connex communitgescha el il cuntegn essenzial da las actas d'inquisiziun.
-2 Sche l'accusà confessa avertamain ils fatgs che al vegnan rinfatschads e sch'i na dat nagins dubis davart la
+2 Sche l'accusà confessa avertamain ils fatgs che al vegnan renfatschads e sch'i na dat nagins dubis davart la
 
 vardaivladad dal confess u sche l'accusà ha gia fatg in confess cumplain en la procedura d'inquisiziun e sch'el
 renconuscha il causal che vegn circumscrit en l'acta d'accusaziun, po la dretgira – cun il consentiment dal
-
 represchentant da l'accusaziun e dal defensur – desister da retschertgar ulteriuras cumprovas.
 3 Durant l'interrogaziun tras il president pon ils derschaders, ils represchentants da l'accusaziun ed ils defensurs far da
 
@@ -2103,7 +2104,7 @@ Uschenavant che actas n'èn betg vegnidas communitgadas u prelegidas durant las 
 il represchentant da l'accusaziun u il defensur pretender che quellas vegnian prelegidas.
 Art.
 
-117 186
+117 185
 
 Dumondas da cumplettar il material da cumprova
 
@@ -2136,13 +2137,14 @@ succeder sin dumonda da la defensiun, sche la tractativa principala suspendida n
 in mais.
 Art.
 
-119 187
+119 186
 
 Pleds da las partidas
 
 1 Suenter la tractativa da las cumprovas survegnan il represchentant da l'accusaziun ed il defensur il pled per motivar lur
 
 propostas. L'emprim pled ha il represchentant da l'accusaziun.
+
 2 Sche l'accusaziun na vegn betg represchentada a bucca, prelegia l'actuar l'acta d'accusaziun ch'è vegnida cumplettada
 
 en scrit.
@@ -2168,7 +2170,7 @@ Disposiziuns excepziunalas
 
 Art.
 
-121 188
+121 187
 
 Mesiras cunter persunas penalmain irresponsablas
 
@@ -2176,26 +2178,26 @@ Sch'il procuratur public propona mesiras cunter in autur dal delict penalmain ir
 per in defensur privat, al nominescha il president in defensur uffizial.
 Art.
 
-122 189
+122 188
 
 Dispensaziun da l'accusà
 
 1 A tgi ch'è accusà pervia d'in surpassament statti liber, sch'el vul cumparair persunalmain a la tractativa principala.
-2
 
-190 Sche l'accusaziun sa referescha ad in delict u ad in crim e sch'i vegn proponì in chasti che privescha da la libertad
-
+189 Sche l'accusaziun sa referescha ad in delict u ad in crim e sch'i vegn proponì in chasti che privescha da la libertad
 da main che 6 mais, in chasti pecuniar fin 180 taxas per di u lavur d'utilitad publica fin 720 uras u ina colliaziun da quests
 chastis, po l'accusà – sin dumonda en scrit – vegnir dispensà tras il president da la dretgira da sa preschentar
 persunalmain a la tractativa principala. Sch'in accusà ch'è vegnì cità correctamain na cumpara betg a la tractativa
 principala, senza ch'el saja vegnì dispensà, decida la dretgira, sch'il cas duaja tuttina vegnir giuditgà u sche l'accusà
 duaja vegnir preschentà.
+2
+
 3 La dretgira giuditgescha en quests cas sin basa da las actas e dals pleds da las partidas; la sentenzia na vala dentant
 
 betg sco sentenzia contumaziala.
 Art.
 
-123 191
+123 190
 
 Procedura cunter absents
 
@@ -2239,11 +2241,13 @@ Constataziun dal causal penal
 2 Considerond ils meds da cumprova decida la dretgira tenor libra persvasiun ch'ella ha acquistà durant la tractativa
 
 principala.
-192 Tgi che stat davant dretgira sco accusà, sto vegnir sentenzià u acquittà. Resalvada resta la suspensiun tenor
-l'artitgel 118 sco er la sistida da la procedura, sche la sentenzia sa mussa sco inadmissibla per motivs processuals u
-sche las premissas tenor ils artitgels 52, 53 u 54 CP 193 èn ademplidas.
+
 3
 
+191 Tgi che stat davant dretgira sco accusà, sto vegnir sentenzià u acquittà. Resalvada resta la suspensiun tenor
+
+l'artitgel 118 sco er la sistida da la procedura, sche la sentenzia sa mussa sco inadmissibla per motivs processuals u
+sche las premissas tenor ils artitgels 52, 53 u 54 CP 192 èn ademplidas.
 4 La dretgira n'è betg liada vi dal giudicament giuridic dal causal ch'è la basa da l'accusaziun. In giudicament da l'accusà
 
 sin basa da disposiziuns penalas pli rigurusas che quellas ch'èn cuntegnidas en l'accusaziun dastga dentant mo
@@ -2266,11 +2270,11 @@ motivs mitigiants ed ils motivs engrevgiants.
 Art.
 1
 
-127 194
+127 193
 
 Communicaziun da la sentenzia
 
-195 La sentenzia vegn communitgada a las persunas ch'èn participadas a la procedura, e quai en la sesida publica e
+194 La sentenzia vegn communitgada a las persunas ch'èn participadas a la procedura, e quai en la sesida publica e
 
 communitgond las ponderaziuns essenzialas a bucca. Da questa regla dastga vegnir divergià mo en cas excepziunals
 sin basa d'ina decisiun giudiziala suenter avair tadlà las persunas ch'èn participadas a la procedura. La sentenzia sto en
@@ -2281,7 +2285,7 @@ dapi ch'ella è vegnida communitgada a bucca.
 sch'el sto vegnir mess en arrest da segirezza.
 Art.
 
-128 196
+128 195
 
 Cuntegn da la sentenzia
 
@@ -2304,7 +2308,7 @@ decisiun;
 
 d)
 
-197 la sentenzia (sentenzia da culpaivladad e sentenzia penala respectivamain acquittament, eventualas mesiras,
+196 la sentenzia (sentenzia da culpaivladad e sentenzia penala respectivamain acquittament, eventualas mesiras,
 
 decisiun davart eventualas pretensiuns civilas, adossament dals custs da procedura e d'execuziun, indicaziun
 dals meds legals e communicaziun);
@@ -2320,20 +2324,22 @@ g)
 
 la data che la sentenzia è vegnida communitgada en scrit.
 
-198 Las dretgiras districtualas e lur giuntas pon pronunziar ina sentenzia preschentond ils fatgs senza ils motivs da la
-decisiun, sche l'accusà ha laschà valair ils fatgs che al vegnan rinfatschads en l'acta d'accusaziun e sch'i vegn decidì en
-il senn dals causals accusads. L'accusà, il procuratur public u l'accusader d'adesiun po pretender ina sentenzia ch'è
-motivada cumplettamain, e quai entaifer 20 dis dapi che la sentenzia è vegnida communitgada en scrit. Sch'i na vegn
-betg pretendida ina motivaziun en scrit entaifer quest termin, va la sentenzia en vigur legala.
 2
 
+197 Las dretgiras districtualas e lur giuntas pon pronunziar ina sentenzia preschentond ils fatgs senza ils motivs da la
+
+decisiun, sche l'accusà ha laschà valair ils fatgs che al vegnan renfatschads en l'acta d'accusaziun e sch'i vegn decidì en
+il senn dals causals accusads. Uschenavant ch'il dretg federal na prescriva betg in auter termin, pon l'accusà, il
+procuratur public u l'accusader d'adesiun pretender entaifer 10 dis dapi la communicaziun en scrit ina sentenzia ch'è
+motivada cumplettamain. Sch'i na vegn betg pretendida ina motivaziun en scrit entaifer quest termin, va la sentenzia en
+vigur legala.
 3 En la procedura cunter absents (art. 123) sto adina vegnir relaschada ina sentenzia ch'è motivada cumplettamain.
 4 Sche mo l'accusader d'adesiun pretenda ina motivaziun cumpletta, po la motivaziun sa restrenscher a las ponderaziuns
 
 che stattan en connex cun sias pretensiuns.
 Art.
 
-128a 199
+128a 198
 
 Communicaziun e vigur legala da la sentenzia
 
@@ -2343,7 +2349,7 @@ Sch'il sentenzià è vegnì mess en arrest da segirezza suenter che la sentenzia
 tramess a las partidas ed a l'autoritad executiva in dispositiv en scrit da la sentenzia entaifer 48 uras.
 2
 
-200 Ils termins per ils meds legals cumenzan pir a partir da la consegna da la sentenzia en scrit. Sch'i vegn pretendì ina
+199 Ils termins per ils meds legals cumenzan pir a partir da la consegna da la sentenzia en scrit. Sch'i vegn pretendì ina
 
 motivaziun en scrit tenor l'artitgel 128 alinea 2, vegn la vigur legala suspendida, ed il termin per ils meds legals cumenza
 pir a partir da la consegna da la sentenzia motivada.
@@ -2363,8 +2369,8 @@ Posiziun dal donnegià en la procedura d'inquisiziun
 
 1 A la persuna ch'è vegnida donnegiada tras in act chastiabel vegn dada – suenter la fin da l'inquisiziun – la chaschun da
 
-prender invista da las actas e da far propostas da cumprova entaifer 10 dis 201 . Per sa procurar il material da cumprova
-proponì sto il donnegià prestar pajaments anticipads dals custs, sche quai vegn dumandà 202 .
+prender invista da las actas e da far propostas da cumprova entaifer 10 dis 200 . Per sa procurar il material da cumprova
+proponì sto il donnegià prestar pajaments anticipads dals custs, sche quai vegn dumandà 201 .
 2 Sche l'inquisitur considerescha che las propostas giajan memia lunsch e na sajan betg cumpatiblas cun ils intents da
 
 l'inquisiziun penala, sch'el è da l'avis che las propostas impedeschian u retardeschian l'andament normal da l'inquisiziun,
@@ -2374,7 +2380,7 @@ ha el il dretg da refusar las propostas. Ina disposiziun correspundenta sto vegn
 L'inculpà na sto betg pajar ina cauziun.
 Art.
 
-130 203
+130 202
 
 Plant d'adesiun
 
@@ -2388,7 +2394,7 @@ trametta quel a la dretgira cumpetenta.
 procedura d'inquisiziun per mauns da la dretgira.
 4 Cun formular la pretensiun che remplazza l'acta da nunconciliaziun tenor la procedura civila cumenza la pendenza da
 
-la dispita en il senn da la procedura civila 204 .
+la dispita en il senn da la procedura civila 203 .
 Art.
 
 131
@@ -2420,21 +2426,21 @@ Retratga dal plant d'adesiun
 
 Il plant d'adesiun po vegnir retratg da tut temp senza renunziar a la pretensiun ch'è vegnida fatga valair.
 Art.
-1
 
 133
 
 Recurs dal plant d'adesiun
 
-205 Cunter decisiuns da las dretgiras districtualas e da lur giuntas davart plants d'adesiun po vegnir recurrì cun
+1
+
+204 Cunter decisiuns da las dretgiras districtualas e da lur giuntas davart plants d'adesiun po vegnir recurrì cun
 
 appellaziun (art. 141 – 146) tar l'instanza d'appellaziun che decida en chaussa senza che las partidas cumparian.
-2
-
-206 Sch'ina sentenzia vegn contestada dal puntg da vista penal, sto vegnir dada la pussaivladad a l'accusader civil da
-
+205 Sch'ina sentenzia vegn contestada dal puntg da vista penal, sto vegnir dada la pussaivladad a l'accusader civil da
 prender posiziun en scrit. El ha er il dretg da far in'appellaziun adesiva. Sch'igl ha lieu ina tractativa d'appellaziun a
 bucca (art. 144 al. 1), ha el ils medems dretgs sco en la procedura d'emprima instanza.
+2
+
 D.
 
 Ils meds legals
@@ -2458,7 +2464,7 @@ diever dal med legal.
 l'acta d'appellaziun (art. 142).
 Art.
 
-135 207
+135 206
 
 Mancanzas
 
@@ -2469,9 +2475,9 @@ Art.
 b)
 Art.
 
-136 208
+136 207
 Il recurs
-137 209
+137 208
 
 Recurs cunter organs d'inquisiziun
 
@@ -2479,7 +2485,7 @@ Cunter acts uffizials dals organs che lavuran en la procedura d'inquisiziun po v
 pervia dad illegalitad u pervia dad inadequatezza.
 Art.
 
-138 210
+138 209
 
 Recurs cunter il procuratur public
 
@@ -2489,7 +2495,7 @@ pervia dad illegalitad u pervia dad inadequatezza, uschenavant ch'il recurs n'è
 disposiziuns spezialas da questa lescha.
 Art.
 
-139 211
+139 210
 
 Legitimaziun e procedura
 
@@ -2500,15 +2506,14 @@ abolir u per midar la decisiun. Spezialmain po il donnegià far recurs cunter di
 2 Il recurs sto vegnir inoltrà en scrit entaifer 20 dis dapi ch'il pertutgà ha survegnì enconuschientscha da la decisiun
 
 contestada.
-3
-
-212 Dal rest sa drizzan la procedura, il pajament anticipà dals custs e la giurisdicziun gratuita tenor las prescripziuns da
-
+211 Dal rest sa drizzan la procedura, il pajament anticipà dals custs e la giurisdicziun gratuita tenor las prescripziuns da
 la lescha davart la giurisdicziun administrativa davart il recurs administrativ. Per surpigliar ils custs valan las disposiziuns
 da questa lescha (art. 154 – 161).
+3
+
 Art.
 
-140 213
+140 212
 
 c)
 
@@ -2516,7 +2521,7 @@ L'appellaziun
 
 Art.
 
-141 214
+141 213
 
 Admissibladad
 
@@ -2528,22 +2533,22 @@ appellar tar la dretgira chantunala.
 presidents da las dretgiras districtualas e dals presidents cirquitals (cun excepziun d'acts d'inquisiziun, da disposiziuns
 processualdirectivas e da mandats penals) pon il sentenzià, la victima ed il procuratur public appellar tar la giunta da la
 dretgira chantunala.
+
 3 Cunter conclus da la regenza, dals departaments chantunals e d'autras instanzas chantunalas sin il champ dal dretg
 
 penal, dal dretg penal accessoric e dal dretg penal administrativ pon il sentenzià, la victima ed il procuratur public
 appellar tar la giunta da la dretgira chantunala tenor ils artitgels 141 ss., sch'in giudicament en ultima instanza è
 necessari tras ina dretgira chantunala.
-
 4 Mintga persuna ch'è pertutgada directamain ha il dretg d'appellar cunter decisiuns davart custs da procedura, davart
 
 pretensiuns d'indemnisaziun u davart la confiscaziun.
 Art.
 
-142 215
+142 214
 
 Acta d'appellaziun
 
-216 L'appellaziun sto vegnir inoltrada a l'instanza d'appellaziun entaifer 20 dis dapi che la decisiun è vegnida
+215 L'appellaziun sto vegnir inoltrada a l'instanza d'appellaziun entaifer 20 dis dapi che la decisiun è vegnida
 communitgada en scrit, e quai en trais exemplars cun agiuntar la decisiun contestada. L'appellaziun sto vegnir motivada
 e sto cumprovar, tge mancanzas da la decisiun d'emprima instanza u da la procedura giudiziala che vegnan attatgadas e
 sche tut la sentenzia u mo parts da quella vegnan contestadas.
@@ -2557,7 +2562,7 @@ en l'appellaziun.
 
 Art.
 
-143 217
+143 216
 
 Correspundenza
 
@@ -2581,46 +2586,45 @@ Art.
 
 Procedura
 
-218 Il president da la dretgira chantunala fa uffizialmain u sin proposta ina tractativa d'appellaziun a bucca, sche
+217 Il president da la dretgira chantunala fa uffizialmain u sin proposta ina tractativa d'appellaziun a bucca, sche
 
 l'interrogaziun persunala da l'accusà è essenziala per giuditgar la chaussa en dispita.
 2
 
-219 Per la tractativa d'appellaziun vegnan applitgadas confurm al senn – cun resalva da las disposiziuns divergentas
+218 Per la tractativa d'appellaziun vegnan applitgadas confurm al senn – cun resalva da las disposiziuns divergentas
 
 qua sutvart – las prescripziuns da questa lescha concernent la procedura giudiziala (art. 100 ss.).
 3
 
-220 Sch'i n'ha betg lieu ina tractativa d'appellaziun a bucca, prenda l'instanza d'appellaziun sia decisiun sin basa da las
+219 Sch'i n'ha betg lieu ina tractativa d'appellaziun a bucca, prenda l'instanza d'appellaziun sia decisiun sin basa da las
 
 actas senza che las partidas cumparian.
 Art.
+1
 
 145
 
 Prescripziuns spezialas da procedura
 
-221 L'appellaziun u l'appellaziun adesiva po vegnir retratga fin la fin da la tractativa d'appellaziun (art. 144 al. 1 e 2)
+220 L'appellaziun u l'appellaziun adesiva po vegnir retratga fin la fin da la tractativa d'appellaziun (art. 144 al. 1 e 2)
+
 respectivamain fin al tractament da l'appellaziun tras l'instanza d'appellaziun (art. 144 al. 3). L'appellaziun adesiva
 scada, sche l'appellaziun vegn retratga u declerada sco inadmissibla.
-1
-
+221 Sch'il sentenzià u sche l'accusader d'adesiun fa novas propostas da cumprova che avessan gia pudì vegnir fatgas
+en la procedura d'emprima instanza, al ston per regla vegnir adossads ils custs supplementars che resultan.
 2
 
-222 Sch'il sentenzià u sche l'accusader d'adesiun fa novas propostas da cumprova che avessan gia pudì vegnir fatgas
-
-en la procedura d'emprima instanza, al ston per regla vegnir adossads ils custs supplementars che resultan.
 3
 
-223 L'instanza d'appellaziun po – sin proposta u uffizialmain – cumplettar u repeter la procedura da cumprova en tut ils
+222 L'instanza d'appellaziun po – sin proposta u uffizialmain – cumplettar u repeter la procedura da cumprova en tut ils
 
 cas. Sche necessari po ella er suspender la tractativa per laschar cumplettar la retschertga tras la procura publica
 respectivamain tras il president da la dretgira districtuala.
-4 ... 224
+4 ... 223
 
 Art.
 
-146 225
+146 224
 
 Decisiun
 
@@ -2628,12 +2632,12 @@ Decisiun
 
 dastga dentant betg engrevgiar ils chastis e las mesiras ch'èn vegnids pronunziads en la sentenzia contestada, sch'igl è
 vegnì appellà mo a favur dal sentenzià.
+
 2 La sentenzia contestada vegn confermada, midada u abolida da l'instanza d'appellaziun. Sch'i n'ha betg lieu ina
 
 tractativa d'appellaziun a bucca (art. 144 al. 3) e sche las actas na permettan betg ina nova sentenzia, vegn il cas renvià
 a l'instanza precedenta per giuditgar danovamain. En sia nova decisiun sto l'instanza precedenta sa basar sin las
 ponderaziuns giuridicas da l'instanza d'appellaziun.
-
 3 Sch'i ston vegnir eliminadas violaziuns da la lescha u sche l'egualitad giuridica pretenda quai, po l'instanza
 
 d'appellaziun midar la sentenzia contestada er areguard consentenziads che n'han betg appellà; ils chastis e las mesiras
@@ -2664,7 +2668,7 @@ Legitimaziun
 
 La revisiun po vegnir dumandada dal sentenzià, dal procuratur public e – suenter la mort dal sentenzià – dals ertavels
 legals.
-149 226
+149 225
 
 Art.
 
@@ -2672,7 +2676,7 @@ Dumonda
 
 La dumonda da revisiun sto vegnir inoltrada a l'autoritad che ha prendì en ultima instanza la decisiun penala contestada,
 e quai cun ina motivaziun en scrit ed inditgond ils fatgs ed ils meds da cumprova, sin ils quals la dumonda sa basa.
-150 227
+150 226
 
 Art.
 
@@ -2712,40 +2716,42 @@ Participants
 La procedura da revisiun s'extenda uffizialmain sin tut ils participants da l'act chastiabel ch'è stà l'object da la procedura
 ch'è vegnida revedida.
 Art.
+1
 
 153
 
 Indemnisaziun
 
-228 Sch'il sentenzià vegn acquittà u chastià considerablamain pli lev en la nova procedura, al sto vegnir attribuida ina
+227 Sch'il sentenzià vegn acquittà u chastià considerablamain pli lev en la nova procedura, al sto vegnir attribuida ina
+
 indemnisaziun adequata a quint dal chantun, da la cassa districtuala u da la cassa cirquitala. Sch'el giavischa quai, sto la
 sentenzia vegnir publitgada en moda adequata en l'extract.
-1
-
 2 Sch'il sentenzià è mort, han las persunas che han subì in donn tras la sentenzia in dretg da vegnir indemnisadas
 
 correspundentamain.
 E.
+
+Ils custs da procedura
+
 Art.
 1
 
-Ils custs da procedura
 154
 
 Cumposiziun dals custs
 
-229 Ils custs da procedura sa cumponan dals custs d'inquisiziun e dals custs da dretgira, cun excepziun da las spesas
+228 Ils custs da procedura sa cumponan dals custs d'inquisiziun e dals custs da dretgira, cun excepziun da las spesas
 
 da viadi da la procura publica en la procedura d'inquisiziun, las qualas van sin donn e cust dal chantun.
-
 2 En ina tariffa speziala fixescha la regenza l'indemnisaziun per las persunas giudizialas che coopereschan en la
 
 procedura penala, per ils organs d'inquisiziun, per las perditgas, per ils experts e per ils defensurs uffizials e regla la
-contabilitad 230 .
-231 Sch'i vegn desistì d'ina sentenzia motivada en scrit (art. 128) vegnan reducids adequatamain la taxa
-respectivamain ils custs da dretgira.
+contabilitad 229 .
 3
 
+230 Sch'i vegn desistì d'ina sentenzia motivada en scrit (art. 128) vegnan reducids adequatamain la taxa
+
+respectivamain ils custs da dretgira.
 Art.
 1
 
@@ -2753,37 +2759,39 @@ Art.
 
 Surpigliada provisorica dals custs
 
-232 Ils custs da procedura dals cas penals che tutgan a la cumpetenza da la dretgira chantunala u da sia giunta, ils
+231 Ils custs da procedura dals cas penals che tutgan a la cumpetenza da la dretgira chantunala u da sia giunta, ils
 
 custs d'inquisiziun da las inquisiziuns ch'èn vegnidas fatgas da la procura publica sco er ils custs da la defensiun uffiziala
 vegnan surpigliads anticipadamain dal chantun.
 2
 
-233 Ils districts surpiglian anticipadamain ils custs da la procedura giudiziala per ils cas che vegnan giuditgads da las
+232 Ils districts surpiglian anticipadamain ils custs da la procedura giudiziala per ils cas che vegnan giuditgads da las
 
 dretgiras districtualas e da las giuntas da las dretgiras districtualas; ils custs da procedura per ils cas penals che tutgan a
 la cumpetenza dals presidents cirquitals vegnan surpigliads anticipadamain dals circuls.
 3
 
-234 Resalvadas restan las disposiziuns spezialas davart ils pajaments anticipads dals custs (art. 123, 129, 167, 168).
+233 Resalvadas restan las disposiziuns spezialas davart ils pajaments anticipads dals custs (art. 123, 129, 167, 168).
 
-235 Ils ulteriurs uffizis ed organs d'inquisiziun che coopereschan a l'inquisiziun retiran lur indemnisaziun tras la dretgira
-sentenzianta u tras l'uffizi che finescha l'inquisiziun.
 4
 
-236 Custs che na vegnan betg adossads ad ina persuna ch'è participada a la procedura u che na pon betg vegnir
-incassads, vegnan surpigliads – confurm a l'obligaziun da pajament anticipà – dal chantun, da la cassa districtuala u da
-la cassa cirquitala.
+234 Ils ulteriurs uffizis ed organs d'inquisiziun che coopereschan a l'inquisiziun retiran lur indemnisaziun tras la dretgira
+
+sentenzianta u tras l'uffizi che finescha l'inquisiziun.
 5
 
+235 Custs che na vegnan betg adossads ad ina persuna ch'è participada a la procedura u che na pon betg vegnir
+
+incassads, vegnan surpigliads – confurm a l'obligaziun da pajament anticipà – dal chantun, da la cassa districtuala u da
+la cassa cirquitala.
 Art.
 1
 
-156 237
+156 236
 
 Surpigliar ils custs en cas da refusa u da sistida da l'inquisiziun
 
-238 En cas che l'inquisiziun vegn refusada u sistida, pon ils custs vegnir adossads dal tuttafatg u per part a l'inculpà,
+237 En cas che l'inquisiziun vegn refusada u sistida, pon ils custs vegnir adossads dal tuttafatg u per part a l'inculpà,
 
 sch'el ha chaschunà la procedura tras in cumportament illegal u culpaivel u sch'el ha engrevgià l'execuziun da la
 procedura.
@@ -2796,7 +2804,7 @@ defensiun pon vegnir adossads dal tuttafatg u per part a l'inculpà u a terzas p
 u 2 èn dadas.
 Art.
 
-157 239
+157 238
 
 Surpigliar ils custs en cas d'acquittament u da sistida da la procedura
 
@@ -2818,11 +2826,11 @@ dretgira mo pervia d'ina part dals causals accusads, al vegn per regla adossada 
 ch'èn s'accumulads.
 3
 
-240 Ils custs da l'arrest d'inquisiziun vegnan tractads en medema moda e maniera sco ils custs d'execuziun.
+239 Ils custs da l'arrest d'inquisiziun vegnan tractads en medema moda e maniera sco ils custs d'execuziun.
 
 Art.
 
-159 241
+159 240
 
 Cas spezials
 
@@ -2832,6 +2840,7 @@ avessan pudì vegnir adossads al defunct.
 2 Sch'in inculpà u sch'in accusà ha commess l'act sco organ, sco administratur u sco incumbensà d'ina firma singula,
 
 d'ina persuna giuridica u d'ina societad da persunas, po quella vegnir declerada dal tuttafatg u per part sco responsabla
+
 en moda solidara per ils custs da procedura ch'èn vegnids adossads a l'inculpà u a l'accusà:
 a)
 
@@ -2845,7 +2854,7 @@ singula, da la persuna giuridica u da la societad da persunas ha simplifitgà il
 
 Art.
 
-160 242
+160 241
 
 Custs en la procedura da meds legals
 
@@ -2853,34 +2862,34 @@ Custs en la procedura da meds legals
 
 meds legals.
 2 Per motivs da giustia po l'instanza da meds legals adossar ils custs dal tuttafatg u per part a la cassa chantunala.
+
+242 Sche l'inoltraziun d'in med legal vegn approvada, decida la dretgira davart la repartiziun dals custs tranter la partida
+gudagnanta, il chantun, l'emprima instanza e la partida perdenta.
 3
 
-243 Sche l'inoltraziun d'in med legal vegn approvada, decida la dretgira davart la repartiziun dals custs tranter la partida
-
-gudagnanta, il chantun, l'emprima instanza e la partida perdenta.
 4
 
-244 L'instanza da meds legals po attribuir ina indemnisaziun extragiudiziala a la partida gudagnanta sin donn e cust da
+243 L'instanza da meds legals po attribuir ina indemnisaziun extragiudiziala a la partida gudagnanta sin donn e cust da
 
 la partida perdenta, da l'instanza precedenta u dal chantun.
 Art.
-1
 
-161 245
+161 244
 
 Obligaziun d'indemnisaziun tras il chantun
 
-246 Sche l'inculpà vegn acquittà, sche la procedura cunter el vegn sistida u sch'i sa mussa ch'ina mesira repressiva
-
+245 Sche l'inculpà vegn acquittà, sche la procedura cunter el vegn sistida u sch'i sa mussa ch'ina mesira repressiva
 cunter el saja nungiustifitgada, al sto vegnir attribuì – sin sia dumonda – ina indemnisaziun che sto vegnir pajada dal
 chantun (indemnisaziun dal donn, satisfacziun) per dischavantatgs ch'el ha subì pervia da las mesiras d'inquisiziun.
 L'indemnisaziun po vegnir refusada u reducida, sch'el ha chaschunà u engrevgià l'inquisiziun tras in cumportament
 illegal u culpaivel.
+1
+
 2 Davart dumondas d'indemnisaziun decida quella instanza, tar la quala la procedura è stada pendenta sco ultim.
 3 Il chantun po prender regress sin terzas persunas che han chaschunà intenziunadamain u per greva negligientscha il
 
 cas d'indemnisaziun. Per prender regress sin las persunas che coopereschan en la procedura penala sco organs publics
-vegnan applitgadas las disposiziuns davart la responsabladad da las autoritads e dals funcziunaris 247 .
+vegnan applitgadas las disposiziuns davart la responsabladad da las autoritads e dals funcziunaris 246 .
 
 3.
 
@@ -2888,21 +2897,21 @@ PROCEDURAS SPEZIALAS
 
 A.
 
-La procedura en cas da violaziun da l'onur ed en cas da concurrenza illoiala 248)
+La procedura en cas da violaziun da l'onur ed en cas da concurrenza illoiala 247)
 
 Art.
 
-162 249
+162 248
 
 Champ d'applicaziun
 
-En cas da violaziun cunter l'onur (art. 173 – 177 CP 250 ) ed en cas da concurrenza illoiala (art. 23 ss. da la lescha
-federala davart la concurrenza illoiala 251 ) sa drizza la procedura – cun excepziun da la violaziun da l'onur vers
+En cas da violaziun cunter l'onur (art. 173 – 177 CP 249 ) ed en cas da concurrenza illoiala (art. 23 ss. da la lescha
+federala davart la concurrenza illoiala 250 ) sa drizza la procedura – cun excepziun da la violaziun da l'onur vers
 persunas d'uffizi (art. 169) – tenor las prescripziuns da questa part. Uschenavant che questa part na cuntegna naginas
 regulaziuns spezialas, vegnan applitgadas correspundentamain las disposiziuns davart la procedura ordinaria.
 Art.
 
-163 252
+163 251
 
 Plant
 
@@ -2911,7 +2920,7 @@ Plant
 cumprova essenzials.
 2
 
-253 Cun il plant sto vegnir pajada ina cauziun da 500 francs. L'obligaziun da cauziun croda en cas da proceduras tenor
+252 Cun il plant sto vegnir pajada ina cauziun da 500 francs. L'obligaziun da cauziun croda en cas da proceduras tenor
 
 l'artitgel 169.
 3 Sche l'autur dal delict è nunenconuschent, ordinescha il president cirquital ina procedura poliziala da retschertga per
@@ -2919,7 +2928,7 @@ l'artitgel 169.
 constatar l'autur dal delict u il responsabel tenor il dretg da pressa.
 4 Pretensiuns civilas ston vegnir fatgas valair cun ina pretensiun da dretg ch'è formulada en scrit e che remplazza l'acta
 
-da nunconciliaziun. Cun inoltrar il plant daventa la dispita pendenta en il senn da la procedura civila 254 .
+da nunconciliaziun. Cun inoltrar il plant daventa la dispita pendenta en il senn da la procedura civila 253 .
 Art.
 
 164
@@ -2930,6 +2939,7 @@ Emprova da reconciliaziun
 
 ina tractativa da mediaziun, a la quala las partidas ston per regla cumparair persunalmain. Davart l'andament da la
 tractativa da mediaziun sto vegnir fatg in protocol.
+
 2 Sche l'accusader na cumpara betg, e quai senza in motiv stringent, vegn sistida la procedura.
 
 Art.
@@ -2945,12 +2955,11 @@ cumplettar ses plant. A l'inculpà sto vegnir dada la pussaivladad da prender po
 
 d'esser impurtantas per giuditgar il cas, e las cumplettescha uffizialmain cun las ulteriuras retschertgas necessarias per
 sclerir il causal e la persuna da l'inculpà.
+254 Suenter la finiziun da l'inquisiziun decida il president cirquital, sch'i sto vegnir fatga l'accusaziun u sche l'inquisiziun
+sto vegnir sistida. La disposiziun d'accusaziun cuntegna il causal penal che vegn renfatschà a l'accusà e sto vegnir
+communitgada en scrit. Uschia vegn introducida la procedura giudiziala davant la giunta da la dretgira districtuala.
 3
 
-255 Suenter la finiziun da l'inquisiziun decida il president cirquital, sch'i sto vegnir fatga l'accusaziun u sche l'inquisiziun
-
-sto vegnir sistida. La disposiziun d'accusaziun cuntegna il causal penal che vegn rinfatschà a l'accusà e sto vegnir
-communitgada en scrit. Uschia vegn introducida la procedura giudiziala davant la giunta da la dretgira districtuala.
 Art.
 
 166
@@ -2963,7 +2972,7 @@ plant penal. A l'accusader vegn dada la pussaivladad da far in'objecziun motivad
 CP.
 2
 
-256 Sche l'admissiun a la cumprova da distgargia è dispitaivla, giuditgescha la giunta da la dretgira districtuala davart
+255 Sche l'admissiun a la cumprova da distgargia è dispitaivla, giuditgescha la giunta da la dretgira districtuala davart
 
 quai en ina procedura speziala sin basa da las inoltraziuns en scrit da las partidas.
 3 En la tractativa principala pon mo vegnir admess novs meds da cumprova per manar a la cumprova da distgargia,
@@ -2977,28 +2986,29 @@ Prescripziuns spezialas da procedura
 
 1
 
-257 I na vegn nominà ni in represchentant da l'accusaziun ni in defensur uffizial 258 .
+256 I na vegn nominà ni in represchentant da l'accusaziun ni in defensur uffizial 257 .
 
 2
 
-259 In plant pendent po vegnir retratg da tut temp fin la fin da la sentenzia. En quest cas è l'accusader obligà
+258 In plant pendent po vegnir retratg da tut temp fin la fin da la sentenzia. En quest cas è l'accusader obligà
 
 d'indemnisar cumplainamain ils custs giudizials ed extragiudizials ch'èn eventualmain resultads. L'import dals custs
 extragiudizials vegn fixà – en cas da dispita – da quel derschader, tar il qual la procedura era pendenta sco ultim.
 3
 
-260 Sche l'inculpà retira sia pretensiun sco faussa u sco nungiustifitgada pir suenter l'inoltraziun dal plant penal, al pon
+259 Sche l'inculpà retira sia pretensiun sco faussa u sco nungiustifitgada pir suenter l'inoltraziun dal plant penal, al pon
 
 ils custs vegnir adossads dal tuttafatg u per part.
-261 Il derschader ch'è mintgamai cumpetent po pretender da las partidas en mintga stadi da la procedura pajaments
-anticipads adequats areguard ils custs e fixar per quest intent in termin cun l'ordinaziun ch'il plant u che las propostas da
-l'inculpà vegnian stritgadas en cas ch'il termin scadia senza ch'i vegnia fatg diever da quel. Per persunas basegnusas
-vegnan applitgadas las disposiziuns da la procedura civila davart la giurisdicziun gratuita 262 .
 4
 
+260 Il derschader ch'è mintgamai cumpetent po pretender da las partidas en mintga stadi da la procedura pajaments
+
+anticipads adequats areguard ils custs e fixar per quest intent in termin cun l'ordinaziun ch'il plant u che las propostas da
+l'inculpà vegnian stritgadas en cas ch'il termin scadia senza ch'i vegnia fatg diever da quel. Per persunas basegnusas
+vegnan applitgadas las disposiziuns da la procedura civila davart la giurisdicziun gratuita 261 .
 5
 
-263 A la partida perdenta vegnan adossads ils custs da la procedura ed ina indemnisaziun da process per la
+262 A la partida perdenta vegnan adossads ils custs da la procedura ed ina indemnisaziun da process per la
 
 cuntrapartida. Da questa regla dastga vegnir divergià mo, sche relaziuns spezialas giustifitgeschan quai.
 Art.
@@ -3008,23 +3018,24 @@ Art.
 
 Meds legals
 
-264 Las partidas pon far appellaziun. L'appellaziun è admessa er cunter decisiuns da la giunta da la dretgira districtuala
+263 Las partidas pon far appellaziun. L'appellaziun è admessa er cunter decisiuns da la giunta da la dretgira districtuala
 
-davart l'admissiun a la cumprova da distgargia (art. 173 cifras 2 e 3 CP 265 ) sco er cunter disposiziuns da sistida dal
+davart l'admissiun a la cumprova da distgargia (art. 173 cifras 2 e 3 CP 264 ) sco er cunter disposiziuns da sistida dal
 president da la dretgira districtuala. Il president da la dretgira chantunala po pretender da las partidas pajaments
 anticipads adequats areguard ils custs; l'artitgel 167 alinea 4 po vegnir applitgà confurm al senn.
 2
 
-266 Las partidas na vegnan betg convocadas. Sche mo l'accusà fa appellaziun, na po il chasti ch'è vegnì pronunzià en
+265 Las partidas na vegnan betg convocadas. Sche mo l'accusà fa appellaziun, na po il chasti ch'è vegnì pronunzià en
 
 la sentenzia d'emprima instanza betg vegnir engrevgià.
-267 Cunter acts d'inquisiziun, cunter disposiziuns da refusa e da sistida sco er cunter disposiziuns da custs dal
-president cirquital po vegnir fatg recurs tar la chombra da recurs da la dretgira chantunala (art. 138 e 139).
 3
 
+266 Cunter acts d'inquisiziun, cunter disposiziuns da refusa e da sistida sco er cunter disposiziuns da custs dal
+
+president cirquital po vegnir fatg recurs tar la chombra da recurs da la dretgira chantunala (art. 138 e 139).
 Art.
 
-169 268
+169 267
 
 Violaziun da l'onur vers persunas d'uffizi
 
@@ -3060,7 +3071,7 @@ La procedura da mandat penal
 
 Art.
 
-170 269
+170 268
 
 Procedura en cas da surpassaments
 
@@ -3073,33 +3084,34 @@ Art.
 
 Refusa u sistida da l'inquisiziun
 
-270 Sch'il president cirquital refusa d'entrar en ina denunzia penala u en in plant penal u sch'el sistescha l'inquisiziun en
+269 Sch'il president cirquital refusa d'entrar en ina denunzia penala u en in plant penal u sch'el sistescha l'inquisiziun en
 
 cas da surpassaments, communitgescha el la disposiziun, che sto vegnir prendida tenor ils artitgels 81 u 82, a l'inculpà,
 al donnegià ed al procuratur public. Il procuratur public po abolir la decisiun dal president cirquital entaifer 10 dis e
 relaschar directivas per cumenzar respectivamain per cuntinuar cun l'inquisiziun.
 2
 
-271 Suenter che l'inquisiziun è vegnida cumplettada, decida il president cirquital, sch'el duai sistir il cas u relaschar in
+270 Suenter che l'inquisiziun è vegnida cumplettada, decida il president cirquital, sch'el duai sistir il cas u relaschar in
 
 mandat penal u sch'el duai assegnar il cas cun ina disposiziun d'accusaziun a la giunta da la dretgira districtuala per al
 laschar giuditgar.
 Art.
-1
 
 172
 
 Procedura en cas da delicts e da crims
 
-272 En ils cas tenor l'artitgel 49 alinea 1 litera a assegna la procura publica il cas cun ina proposta correspundenta a
-
+271 En ils cas tenor l'artitgel 49 alinea 1 litera a assegna la procura publica il cas cun ina proposta correspundenta a
 l'uffizi cirquital, uschespert ch'ella è da l'avis ch'il causal saja sclerì suffizientamain.
-273 Sch'il president cirquital è da l'avis ch'il causal na saja betg sclerì suffizientamain u ch'el n'adempleschia per auters
+1
+
+2
+
+272 Sch'il president cirquital è da l'avis ch'il causal na saja betg sclerì suffizientamain u ch'el n'adempleschia per auters
+
 motivs betg las premissas per relaschar in mandat penal, renviescha el las actas a la procura publica. Sche quella n'è
 betg d'accord cun il renviament, po ella suttametter las actas entaifer 10 dis a la chombra da recurs per laschar prender
 ina decisiun.
-2
-
 Art.
 1
 
@@ -3107,54 +3119,54 @@ Art.
 
 Mandat penal
 
-274 Sch'ina proposta da la procura publica tenor l'artitgel 172 è avant maun e sch'il president cirquital na pretenda betg
+273 Sch'ina proposta da la procura publica tenor l'artitgel 172 è avant maun e sch'il president cirquital na pretenda betg
 
 da far la procedura ordinaria u sch'el è da l'avis che la culpa saja cumprovada en cas da surpassaments, relascha el in
 mandat penal.
 2 Per il cuntegn dal mandat penal vala confurm al senn l'artitgel 128 cun las suandantas divergenzas:
 
-275 Pretensiuns d'indemnisaziun che na vegnan betg renconuschidas da l'inculpà, ston vegnir renviadas a la
+274 Pretensiuns d'indemnisaziun che na vegnan betg renconuschidas da l'inculpà, ston vegnir renviadas a la
 
 1.
 
-giurisdicziun civila. Resalvads restan l'artitgel 23 da la lescha federala da chatscha 276 e l'artitgel 52 da la lescha
-chantunala da chatscha 277 .
-278 L'indicaziun dals meds legals vegn remplazzada dal renviament a la pussaivladad da far protesta.
+giurisdicziun civila. Resalvads restan l'artitgel 23 da la lescha federala da chatscha 275 e l'artitgel 52 da la lescha
+chantunala da chatscha 276 .
+277 L'indicaziun dals meds legals vegn remplazzada dal renviament a la pussaivladad da far protesta.
 
 2.
 Art.
 
-174 279
+174 278
 
 Protesta
 
 Entaifer 10 dis dapi la consegna dal mandat penal pon l'inculpà ed il procuratur public far protesta en scrit tar il president
 cirquital. La protesta na basegna betg ina motivaziun.
 Art.
-1
 
 175
 
 Procedura en cas da protesta
 
-280 Sch'i vegn fatg protesta a temp, assegna il president cirquital – en cas da surpassaments – la chaussa al president
-
+279 Sch'i vegn fatg protesta a temp, assegna il president cirquital – en cas da surpassaments – la chaussa al president
 da la dretgira districtuala. El u in derschader districtual maina l'inquisiziun tenor las prescripziuns davart la procedura
 ordinaria e fa – suenter che quai è fatg – l'accusaziun u sistescha l'inquisiziun. La disposiziun d'accusaziun cuntegna il
-causal penal che vegn rinfatschà a l'accusà e sto vegnir communitgada en scrit. Uschia vegn introducida la procedura
+causal penal che vegn renfatschà a l'accusà e sto vegnir communitgada en scrit. Uschia vegn introducida la procedura
 giudiziala davant la giunta da la dretgira districtuala.
+1
+
 2
 
-281 En cas da crims e da delicts assegna il president cirquital las actas a la procura publica per far la procedura
+280 En cas da crims e da delicts assegna il president cirquital las actas a la procura publica per far la procedura
 
 ordinaria.
+
 3
 
-282 Sch'igl è vegnida fatga ina protesta, po quella vegnir retratga fin la fin da la tractativa principala. Ella scada, sch'il
+281 Sch'igl è vegnida fatga ina protesta, po quella vegnir retratga fin la fin da la tractativa principala. Ella scada, sch'il
 
 protestader na dat nunperstgisadamain betg suatientscha ad ina citaziun. En quest cas pon ils custs ch'èn vegnids
 chaschunads tras la protesta vegnir adossads al protestader.
-
 Art.
 1
 
@@ -3162,16 +3174,17 @@ Art.
 
 Vigur legala
 
-283 Sch'i na vegn betg fatg protesta, sche quella vegn retratga u sch'ella scada, va il mandat penal en vigur legala e po
+282 Sch'i na vegn betg fatg protesta, sche quella vegn retratga u sch'ella scada, va il mandat penal en vigur legala e po
 
 vegnir exequì sco ina sentenzia penala.
-284 Il president cirquital respectivamain il president da la dretgira districtuala attesta a la procura publica la vigur legala
-dal mandat penal.
 2
 
+283 Il president cirquital respectivamain il president da la dretgira districtuala attesta a la procura publica la vigur legala
+
+dal mandat penal.
 Art.
 
-176a 285
+176a 284
 
 Recurs
 
@@ -3186,20 +3199,20 @@ La procedura penala davant autoritads administrativas
 Princips generals
 
 1 La cumpetenza materiala e locala sa drizza tenor ils princips dals artitgels 50 fin 54 da questa lescha.
-
-286 Las prescripziuns da procedura davart la recusaziun (art. 17 ss. LCD 287 ), davart la polizia da procedura (art. 65b)
-e davart l'interrogaziun da las perditgas (art. 89 e 90) sco er las disposiziuns davart ils custs da procedura (art. 154 fin
-161) pon vegnir applitgadas confurm al senn.
 2
 
+285 Las prescripziuns da procedura davart la recusaziun (art. 17 ss. LCD 286 ), davart la polizia da procedura (art. 65b)
+
+e davart l'interrogaziun da las perditgas (art. 89 e 90) sco er las disposiziuns davart ils custs da procedura (art. 154 fin
+161) pon vegnir applitgadas confurm al senn.
 Art.
 1
 
-178 288
+178 287
 
 Procedura
 
-289 La procedura davant autoritads administrativas sa drizza tenor la lescha davart la giurisdicziun administrativa.
+288 La procedura davant autoritads administrativas sa drizza tenor la lescha davart la giurisdicziun administrativa.
 
 2 Il dretg d'attenziun giuridica è garantì, sche l'inculpà survegn la pussaivladad d'ina consultaziun en scrit u a bucca,
 
@@ -3212,35 +3225,36 @@ applitgablas sco er l'indicaziun dals meds legals.
 
 il traffic sin via. Ella po autorisar quels d'incassar multas al lieu cunter ina quittanza er en cas d'auters surpassaments,
 en cas ch'il giudicament da tals tutga al champ da cumpetenza d'ina autoritad administrativa, sch'il pertutgà è d'accord
-cun quai. Cas cuntrari giuditgescha l'uffizi cumpetent il cas en la procedura ordinaria 290 .
+cun quai. Cas cuntrari giuditgescha l'uffizi cumpetent il cas en la procedura ordinaria 289 .
 Art.
 
-179 291
+179 290
 
 Procedura da mandat penal da l'administraziun chantunala
 
 1 Per tut las disposiziuns penalas che tutgan a la cumpetenza da sentenzia d'in uffizi chantunal vegn applitgada la
 
 procedura da mandat penal tenor ils artitgels 170 ss. confurm al senn. Il cussegl grond regla la cumpetenza per
-relaschar ils mandats penals 292 .
+relaschar ils mandats penals 291 .
 2 Tut las protestas cunter mandats penals d'in uffizi chantunal vegnan tractadas dal departament superiur.
-3 La decisiun davart l'assegnaziun d'ina chaussa penala a la procura publica tenor l'artitgel 50 alinea 2 da questa lescha
+3 La decisiun davart l'assegnaziun d'ina chaussa penala a la procura publica tenor l'artitgel 50 alinea 2 da questa
 
-è chaussa dal schef dal departament respectiv.
+lescha è chaussa dal schef dal departament respectiv.
 Art.
 
-180 293
+180 292
 
 Meds legals
 
 1 Cunter disposiziuns penalas e cunter decisiuns da protesta dals departaments pon il pertutgà ed il procuratur public
 
 appellar tar la giunta da la dretgira chantunala tenor ils artitgels 141 ss.
-294 Cunter disposiziuns penalas en ultima instanza e cunter decisiuns da protesta da vischnancas, d'autras
-corporaziuns e d'instituts autonoms da dretg public chantunal po vegnir fatg recurs tar la dretgira administrativa. Quella
-examinescha libramain la decisiun en reguard effectiv e giuridic.
 2
 
+293 Cunter disposiziuns penalas en ultima instanza e cunter decisiuns da protesta da vischnancas, d'autras
+
+corporaziuns e d'instituts autonoms da dretg public chantunal po vegnir fatg recurs tar la dretgira administrativa. Quella
+examinescha libramain la decisiun en reguard effectiv e giuridic.
 3 Las disposiziuns davart la revisiun da la procedura valan er per ils acts chastiabels ch'èn vegnids giuditgads
 
 d'autoritads administrativas.
@@ -3251,11 +3265,11 @@ EXECUZIUN DA CHASTIS E DA MESIRAS
 
 A.
 
-Execuziun da las sentenzias 295)
+Execuziun da las sentenzias 294)
 
 Art.
 
-181 296
+181 295
 
 Lavur d'utilitad publica, chastis che priveschan da la libertad e mesiras
 
@@ -3269,7 +3283,7 @@ priveschan da la libertad e da mesiras, uschenavant ch'il cudesch penal u questa
 
 Art.
 
-182 297
+182 296
 
 Chastis pecuniars e multas
 
@@ -3282,11 +3296,11 @@ l'incassament.
 localmain cumpetent la transfurmaziun en lavur d'utilitad publica u en in chasti subsidiar che privescha da la libertad.
 Art.
 
-183 298
+183 297
 
 Art.
 
-183a 299
+183a 298
 
 Meds legals
 
@@ -3295,11 +3309,11 @@ appellar tenor ils artitgels 141 ss. tar la giunta da la dretgira chantunala, sc
 dretgira chantunala è necessari tenor il dretg surordinà.
 Art.
 
-184 300
+184 299
 
 Art.
 
-185 301
+185 300
 
 Reintegraziun sociala ed assistenza
 
@@ -3307,7 +3321,7 @@ La regenza fixescha ils detagls davart l'execuziun da la reintegraziun sociala, 
 facultativa durant la procedura penala e durant l'execuziun da chastis e da mesiras.
 Art.
 
-186 302
+186 301
 
 Instituziuns da l'execuziun da chastis e da mesiras
 
@@ -3315,14 +3329,15 @@ Instituziuns da l'execuziun da chastis e da mesiras
 
 cussegl grond procura en atgna cumpetenza per la construcziun e per il mantegniment da questas instituziuns tenor las
 prescripziuns dal cudesch penal e da las cunvegnas interchantunalas.
-303 Cun l'approvaziun dal cussegl grond fa la regenza las cunvegnas necessarias cun auters chantuns en il rom da la
-planisaziun interchantunala d'instituziuns per il cundiever da las atgnas instituziuns e per l'execuziun d'atgnas sentenzias
-en instituziuns extrachantunalas 304 .
 2
 
+302 Cun l'approvaziun dal cussegl grond fa la regenza las cunvegnas necessarias cun auters chantuns en il rom da la
+
+planisaziun interchantunala d'instituziuns per il cundiever da las atgnas instituziuns e per l'execuziun d'atgnas sentenzias
+en instituziuns extrachantunalas 303 .
 Art.
 
-187 305
+187 304
 
 Disposiziun davart objects confiscads
 
@@ -3332,7 +3347,7 @@ B.
 Art.
 
 Custs d'execuziun
-188 306
+188 305
 
 Chastis che priveschan da la libertad
 
@@ -3340,7 +3355,7 @@ Ils custs d'execuziun dals chastis che priveschan da la libertad van sin donn e 
 relaziuns finanzialas ston vegnir obligads en la sentenzia da sa participar als custs d'execuziun.
 Art.
 
-189 307
+189 306
 
 Mesiras
 
@@ -3356,45 +3371,45 @@ Disposiziuns posteriuras
 
 Art.
 
-190 308
+190 307
 
 Art.
 
-191 309
-
-192 310
+191 308
 
 Art.
+
+192 309
 
 Transfurmaziun da multas
 
-1 La transfurmaziun d'ina multa tenor l'artitgel 106 alinea 5 en colliaziun cun l'artitgel 36 alinea 2 CP 311 sto vegnir
+1 La transfurmaziun d'ina multa tenor l'artitgel 106 alinea 5 en colliaziun cun l'artitgel 36 alinea 2 CP 310 sto vegnir
 
 proponida da l'autoritad executiva. Al debitur da la multa sto vegnir dada la pussaivladad da prender posiziun davart la
 proposta da transfurmaziun. Il derschader al po citar a la tractativa.
 2 ...
 3 ...
 
-193 312
+193 311
 
 Art.
 D.
 
 Grazia
-194 313
+194 312
 
 Art.
-1
 
 Autoritads da grazia
 
-314 Il cussegl grond è cumpetent per far grazia en il senn da l'artitgel 381 CP 315 , sch'il sentenzià ha survegnì in chasti
-
+313 Il cussegl grond è cumpetent per far grazia en il senn da l'artitgel 381 CP 314 , sch'il sentenzià ha survegnì in chasti
 che privescha da la libertad da passa 2 onns. En ils ulteriurs cas ha la regenza il dretg da far grazia.
+1
+
 2 La regenza è er l'autoritad da grazia en cas d'ina sentenzia sin basa dal dretg chantunal.
 3
 
-316 La decisiun davart la grazia è definitiva.
+315 La decisiun davart la grazia è definitiva.
 
 Art.
 
@@ -3434,15 +3449,15 @@ Organisaziun
 La giurisdicziun penala per giuvenils vegn exequida:
 a)
 
-... 317
+... 316
 
 b)
 
-dal procuratur per giuvenils 318 ;
+dal procuratur per giuvenils 317 ;
 
 c)
 
-319 da las giuntas da las dretgiras districtualas sco dretgiras per giuvenils;
+318 da las giuntas da las dretgiras districtualas sco dretgiras per giuvenils;
 
 d)
 
@@ -3450,7 +3465,7 @@ da la chombra penala per giuvenils da la dretgira chantunala.
 
 Art.
 
-198 320
+198 319
 
 Art.
 
@@ -3458,39 +3473,39 @@ Art.
 
 Cumpetenza
 
-1 ... 321
+1 ... 320
 2
-
-322 Il procuratur per giuvenils è cumpetent per:
 
 a)
 
-giuditgar ils acts chastiabels commess da giuvenils, sch'ina reprimanda (art. 22 DPG 323 ), sch'ina prestaziun
-persunala (art. 23 DPG), sch'ina multa (art. 24 DPG), sch'ina privaziun da la libertad fin 3 mais (art. 25 DPG) u
-sch'ina colliaziun da quests chastis (art. 33 DPG) para adequata;
+321 Il procuratur per giuvenils è cumpetent per:
 
+giuditgar ils acts chastiabels commess da giuvenils, sch'ina reprimanda (art. 22 DPG 322 ), sch'ina prestaziun
+persunala (art. 23 DPG), sch'ina multa (art. 24 DPG), sch'ina privaziun da la libertad fin 3 mais (art. 25 DPG) u
+
+sch'ina colliaziun da quests chastis (art. 33 DPG) para adequata;
 b)
 
 ordinar la surveglianza (art. 12 DPG), l'assistenza persunala (art. 13 DPG) ed il tractament ambulant (art. 14 DPG);
 
 c)
 
-3
-
 liberar dal chasti (art. 21 DPG), sistir provisoricamain la procedura cun l'intent da la mediaziun, nominar in mediatur
 u sistir la procedura, suenter che la mediaziun ha gì success (art. 8 ed art. 21 al. 3 DPG).
-324 Uschenavant ch'il giudicament da giuvenils tenor il dretg penal per giuvenils n'è betg chaussa dal procuratur per
 
+323 Uschenavant ch'il giudicament da giuvenils tenor il dretg penal per giuvenils n'è betg chaussa dal procuratur per
 giuvenils tenor l'alinea 2, croda quel en la cumpetenza da la giunta da la dretgira districtuala sco dretgira per giuvenils.
+3
+
 4
 
-325 La chombra penala per giuvenils che vegn nominada da la dretgira chantunala e che sa cumpona da trais da ses
+324 La chombra penala per giuvenils che vegn nominada da la dretgira chantunala e che sa cumpona da trais da ses
 
 commembers, giuditgescha appellaziuns cunter decisiuns dal procuratur per giuvenils e da las giuntas da las dretgiras
 districtualas sco dretgiras per giuvenils.
 Art.
 
-199a 326
+199a 325
 
 Procedura en cas da mediaziun
 
@@ -3509,13 +3524,13 @@ obligà da surpigliar ina part adequata dals custs.
 penala, en la quala sto er vegnir decidì davart ils custs da la procedura da mediaziun betg reussida.
 Art.
 
-200 327
+200 326
 
 Surpassament da la vegliadetgna
 
 1 La cumpetenza e la procedura sa drizzan tenor la vegliadetgna il mument che l'act chastiabel è vegnì commess.
 
-Resalvà resta l'artitgel 3 alinea 2 DPG 328 .
+Resalvà resta l'artitgel 3 alinea 2 DPG 327 .
 2 ...
 3 ...
 
@@ -3537,14 +3552,14 @@ Uschenavant che las suandantas disposiziuns davart la procedura penala per giuve
 regulaziuns, vegnan applitgadas las prescripziuns davart la procedura penala ordinaria confurm al senn.
 Art.
 
-202 329
+202 328
 
 Separaziun da la procedura
 
 La procedura cunter giuvenils e la procedura penala cunter creschids ston vegnir fatgas en moda separada.
 Art.
 
-203 330
+203 329
 
 Represchentants legals
 
@@ -3553,28 +3568,27 @@ las disposiziuns spezialas ch'èn vegnidas relaschadas en il decurs da la proced
 vegnir suspendida, fin ch'il stadi da l'inquisiziun la permetta.
 Art.
 
-204 331
+204 330
 
 Ordinaziun preventiva da mesiras da protecziun e d'arrest d'inquisiziun
 
 1 L'arrest d'inquisiziun cunter giuvenils è admissibel mo excepziunalmain e mo alura, sche l'intent da l'arrest d'inquisiziun
 
-na po betg vegnir cuntanschì tras in'ordinaziun preventiva d'ina mesira da protecziun (art. 5 DPG 332 ).
+na po betg vegnir cuntanschì tras in'ordinaziun preventiva d'ina mesira da protecziun (art. 5 DPG 331 ).
 2 L'arrest d'inquisiziun (art. 6 DPG) vegn ordinà dal derschader d'arrest sin proposta dal procuratur per giuvenils. Las
 
 disposiziuns davart l'arrest d'inquisiziun tenor ils artitgels 83 ss. da questa lescha èn applitgablas confurm al senn.
 3 Il procuratur per giuvenils è cumpetent per l'ordinaziun preventiva da mesiras da protecziun.
 
-Art.
+205 332
 
-205 333
+Art.
 
 Cooperaziun dals servetschs socials
 
 Ils organs da la giurisdicziun penala per giuvenils pon engaschar ils servetschs socials dal chantun e da las vischnancas
 per laschar cooperar a l'inquisiziun e per sa laschar cussegliar.
-
-206 334
+206 333
 
 Art.
 
@@ -3590,20 +3604,20 @@ Art.
 
 Exclusiun da la publicitad
 
-335 Tractativas e communicaziuns da sentenzias en la procedura penala cunter giuvenils n'èn – cun resalva da l'artitgel
+334 Tractativas e communicaziuns da sentenzias en la procedura penala cunter giuvenils n'èn – cun resalva da l'artitgel
 
-39 al 2 DPG 336 – betg publicas.
+39 al 2 DPG 335 – betg publicas.
 2 Eventualmain fa il procuratur per giuvenils sez u la dretgira per giuvenils sezza in rapport da las tractativas per la
 
 pressa. La publicaziun da nums sto vegnir tralaschada.
-208 337
+208 336
 
 Art.
 
 Acceleraziun
 
 La procedura cunter giuvenils sto vegnir accelerada il pli pussaivel.
-209 338
+209 337
 
 Art.
 
@@ -3617,7 +3631,7 @@ surveglianza, als pon ils custs da procedura vegnir adossads dal tuttafatg u per
 B.
 
 Procedura cunter uffants
-210 – 214 339
+210 – 214 338
 
 Art.
 C.
@@ -3626,7 +3640,7 @@ Procedura cunter giuvenils
 
 Art.
 
-215 340
+215 339
 
 Cumpetenza
 
@@ -3637,7 +3651,7 @@ procuratur per giuvenils.
 
 Art.
 
-216 341
+216 340
 
 Inquisiziun
 
@@ -3647,24 +3661,24 @@ connex ston vegnir scleridas cunzunt las relaziuns persunalas dals giuvenils en 
 vegnan en dumonda. Tar ils geniturs, tar las autoritads da scola e tar ils magisters ston vegnir fatgas retschertgas; sche
 necessari ston vegnir procuradas expertisas d'experts medicinals e pedagogics. En l'interess dals giuvenils po il
 procuratur per giuvenils restrenscher lur dretg da cooperar a l'inquisiziun e lur dretg da prender invista da las actas.
-2 ... 342
+2 ... 341
+
+342 Cunter acts d'inquisiziun e cunter l'ordinaziun preventiva da mesiras da protecziun po vegnir fatg recurs en il senn
+dals artitgels 137 fin 140.
 3
 
-343 Cunter acts d'inquisiziun e cunter l'ordinaziun preventiva da mesiras da protecziun po vegnir fatg recurs en il senn
-
-dals artitgels 137 fin 140.
 Art.
 
-216a 344
+216a 343
 
 Defensiun
 
 Applitgond confurm al senn las disposiziuns davart la procedura ordinaria (art. 73a – 76c ed art. 102) e l'artitgel 40
-DPG 345 han l'inculpà e ses represchentants legals il dretg da procurar per ina persuna adattada sco defensur privat u
+DPG 344 han l'inculpà e ses represchentants legals il dretg da procurar per ina persuna adattada sco defensur privat u
 da pretender la nominaziun d'ina tala persuna sco defensur uffizial.
 Art.
 
-217 346
+217 345
 
 Giudicament tras il procuratur per giuvenils
 
@@ -3676,9 +3690,9 @@ procedura, sto la disposiziun da sistida vegnir approvada dal procuratur public.
 
 procuratur public. En cas da giuvenils sut 15 onns po il procuratur per giuvenils excepziunalmain delegar la
 communicaziun da la decisiun ad ina persuna adattada.
-Art.
+218 346
 
-218 347
+Art.
 
 Assegnaziun
 
@@ -3686,44 +3700,43 @@ Assegnaziun
 
 procuratur public. Quel decida, sch'il cas stoppia vegnir assegnà a la giunta da la dretgira districtuala cumpetenta sco
 dretgira per giuvenils per al laschar giuditgar u sche l'inquisiziun stoppia vegnir sistida.
-2
-
-348 Sin basa da la disposiziun d'assegnaziun dal procuratur public fa il procuratur per giuvenils sias propostas tar la
-
+347 Sin basa da la disposiziun d'assegnaziun dal procuratur public fa il procuratur per giuvenils sias propostas tar la
 giunta da la dretgira districtuala sco dretgira per giuvenils. Avant che questas propostas vegnan tractadas, sto la dretgira
 las communitgar als represchentants legals ed ad in eventual defensur.
+2
+
 Art.
+1
 
 219
 
 Tractativa principala davant la giunta da la dretgira districtuala sco dretgira per giuvenils
 
-349 A la tractativa principala davant la giunta da la dretgira districtuala vegn il giuvenil cità persunalmain e sche
-necessari preschentà.
-1
+348 A la tractativa principala davant la giunta da la dretgira districtuala vegn il giuvenil cità persunalmain e sche
 
-350 Il procuratur per giuvenils sto represchentar sias propostas a bucca davant dretgira u las motivar en scrit. Ils
-represchentants legals pon en mintga cas sa participar sezs a la tractativa principala.
+necessari preschentà.
 2
 
+349 Il procuratur per giuvenils sto represchentar sias propostas a bucca davant dretgira u las motivar en scrit. Ils
+
+represchentants legals pon en mintga cas sa participar sezs a la tractativa principala.
 3
 
-351 Il giuvenil po vegnir exclus da la tractativa, cur che las relaziuns persunalas vegnan scleridas e durant ils pleds da
+350 Il giuvenil po vegnir exclus da la tractativa, cur che las relaziuns persunalas vegnan scleridas e durant ils pleds da
 
 las partidas.
 4
 
-352 Dal rest pon vegnir applitgadas las disposiziuns dals artitgels 108 ss. davart la tractativa principala confurm al
+351 Dal rest pon vegnir applitgadas las disposiziuns dals artitgels 108 ss. davart la tractativa principala confurm al
 
 senn.
+352 Plants d'adesiun vegnan mo giuditgads a medem temp, sche la pretensiun è renconuschida dals represchentants
+legals.
 5
 
-353 Plants d'adesiun vegnan mo giuditgads a medem temp, sche la pretensiun è renconuschida dals represchentants
-
-legals.
 Art.
 
-220 354
+220 353
 
 Decisiun
 
@@ -3737,17 +3750,17 @@ Art.
 
 Meds legals
 
-355 Cunter decisiuns da la giunta da la dretgira districtuala sco dretgira per giuvenils pon il giuditgà, ses
+354 Cunter decisiuns da la giunta da la dretgira districtuala sco dretgira per giuvenils pon il giuditgà, ses
 
 represchentants legals, il defensur ed il procuratur per giuvenils appellar entaifer 20 dis dapi la communicaziun en scrit
 tar la chombra penala per giuvenils.
 2
 
-356 Cunter decisiuns dal procuratur per giuvenils po er il procuratur public recurrer.
+355 Cunter decisiuns dal procuratur per giuvenils po er il procuratur public recurrer.
 
 3
 
-357 Il president da la chombra penala per giuvenils po fixar ina tractativa d'appellaziun a bucca.
+356 Il president da la chombra penala per giuvenils po fixar ina tractativa d'appellaziun a bucca.
 
 Art.
 
@@ -3759,11 +3772,9 @@ Custs da procedura
 
 procedura giudiziala, per ils quals las disposiziuns dals artitgels 157 ss. da questa lescha valan – cun resalva da l'artitgel
 209 – confurm al senn.
-2
-
-358 Sch'il giuvenil dispona d'ina entrada da gudogn regulara u d'ina facultad, po el vegnir obligà da pajar ina
-
+357 Sch'il giuvenil dispona d'ina entrada da gudogn regulara u d'ina facultad, po el vegnir obligà da pajar ina
 contribuziun adequata als custs da la procedura d'inquisiziun.
+2
 
 3.
 
@@ -3771,11 +3782,11 @@ EXECUZIUN
 
 Art.
 
-223 359
+223 358
 
 Art.
 
-224 360
+224 359
 
 Giuvenils
 
@@ -3783,97 +3794,96 @@ Giuvenils
 
 protecziun e tut ils chastis cunter giuvenils. Per quest intent po el pretender la cooperaziun da l'uffizi chantunal dal
 servetsch social.
-2 Cun resalva da la 1 segunda frasa da l'artitgel 18 alinea DPG 361 è el er cumpetent per midar e per terminar las
+2 Cun resalva da la 1 segunda frasa da l'artitgel 18 alinea DPG 360 è el er cumpetent per midar e per terminar las
 
 mesiras tenor ils artitgels 18 e 19 DPG e per la relaschada cundiziunada da la privaziun da la libertad tenor ils artitgels
 28 ss. DPG.
 3
 
-362 Las multas crodan a la cassa chantunala. Igl è chaussa dal chantun d'exequir las multas e d'incassar ils custs
+361 Las multas crodan a la cassa chantunala. Igl è chaussa dal chantun d'exequir las multas e d'incassar ils custs
 
 adossads.
 Art.
 
-225 363
+225 362
 
 Dretgs dals geniturs
 
-1 Avant che ordinar mesiras preventivas da protecziun en il senn da l'artitgel 15 DPG 364 sto vegnir dada la pussaivladad
+1 Avant che ordinar mesiras preventivas da protecziun en il senn da l'artitgel 15 DPG 363 sto vegnir dada la pussaivladad
 
 als geniturs u a l'ulteriur represchentant legal da prender posiziun.
 2 L'educaziun religiusa na dastga betg vegnir restrenschida tras la collocaziun.
 
 Art.
 
-226 365
+226 364
 
 Disposiziuns generalas
 
-Per l'execuziun vegnan dal rest applitgads ils artitgels 181 ss. da questa lescha e l'artitgel 43 DPG 366 confurm al senn.
+Per l'execuziun vegnan dal rest applitgads ils artitgels 181 ss. da questa lescha e l'artitgel 43 DPG 365 confurm al senn.
 IV.
-
-Disposiziuns finalas
-
 Art.
 
-227 367
+Disposiziuns finalas
+227 366
 
 Prescripziuns executivas
 
 1 Il cussegl grond relascha las prescripziuns executivas ch'èn necessarias per l'execuziun da questa lescha,
 
 uschenavant che la lescha u ch'in relasch dal cussegl grond n'autorisescha betg la regenza da far quai.
-2 La regenza fixescha spezialmain prescripziuns davart l'organisaziun e davart la gestiun da la procura publica 368 ,
+2 La regenza fixescha spezialmain prescripziuns davart l'organisaziun e davart la gestiun da la procura publica 367 ,
 
-davart il register penal 369 sco er davart la communicaziun da sentenzias 370 .
+davart il register penal 368 sco er davart la communicaziun da sentenzias 369 .
 Art.
 
-228 371
+228 370
 
 Art.
 
 229
 
-Aboliziun da relaschs
+Aboliziun
+da relaschs
 
 Cun l'entrada en vigur da questa lescha vegnan abolidas:
 1.
 
 la lescha davart il tractament e la puniziun dals mediaturs che coopereschan tar acquists illegals da dretgs
-communals dals 10 da fanadur 1828 372 ;
+communals dals 10 da fanadur 1828 371 ;
 
 2.
 
-la lescha davart il forum e la procedura en cas da defraudaziun dals 18 da fanadur 1837 373 ;
+la lescha davart il forum e la procedura en cas da defraudaziun dals 18 da fanadur 1837 372 ;
 
 3.
 
 la lescha davart il giudicament da surpassaments da las leschas federalas fiscalas e polizialas dals 19 d'october
-1850 374 ;
+1850 373 ;
 
 4.
 
-la lescha davart cumpetenzas penalas en chaussas forestalas dals 22 da zercladur 1861 375 ;
+la lescha davart cumpetenzas penalas en chaussas forestalas dals 22 da zercladur 1861 374 ;
 
 5.
 
-la lescha davart la revisiun da sentenzias penalas dals 8 da november 1891 376 ;
+la lescha davart la revisiun da sentenzias penalas dals 8 da november 1891 375 ;
 
 6.
 
 la lescha davart las consequenzas da dretg public dal concurs e da la sequestraziun senza success dals 14
-d'october 1894/16 da november 1920 377 ;
+d'october 1894/16 da november 1920 376 ;
 
 7.
 
 la lescha davart l'introducziun dal cudesch penal svizzer e davart la procedura penala en il chantun Grischun dals 2
-da mars 1941 378 ;
+da mars 1941 377 ;
 
 8.
 
 l'ordinaziun dal cussegl grond davart la cumpetenza territoriala per plants civils e penals concernent il dretg d'autur
 tar ovras da la litteratura e da l'art, las patentas d'invenziun, ils musters e models commerzials e la protecziun da
-marcas da fabrica e da commerzi dals 22 da november 1924 379 .
+marcas da fabrica e da commerzi dals 22 da november 1924 378 .
 
 Art.
 
@@ -3889,21 +3899,22 @@ disposiziuns correspundentas da questa lescha.
 
 1.
 
-380 Ils relaschs qua sutvart vegnan midads sco suonda:
+379 Ils relaschs qua sutvart vegnan midads sco suonda:
 
-Lescha da taglia per il chantun Grischun 381
+Lescha da taglia per il chantun Grischun 380
+
 Art. 182a al. 1
+
 1 Tgi che dovra documents falsifitgads, sfalsifitgads u fauss areguard il cuntegn – sco cudeschs da fatschenta,
 
-bilantschas, quints da gudogn e perdita, attests da paja u autras attestaziuns da terzas persunas – per engianar
-cun l'intent da la defraudaziun da taglia en il senn dals artitgels 174 fin 176, vegn chastià cun in chasti che
-privescha da la libertad fin 3 onns u cun in chasti pecuniar.
-
+bilantschas, quints da gudogn e perdita, attests da paja u autras attestaziuns da terzas persunas – per engianar cun
+l'intent da la defraudaziun da taglia en il senn dals artitgels 174 fin 176, vegn chastià cun in chasti che privescha da la
+libertad fin 3 onns u cun in chasti pecuniar.
 Art. 183 al. 1
 1 Tgi ch'è obligà da far deducziuns da la taglia a la funtauna e dovra las taglias deducidas per ses avantatg u per
 
 l'avantatg d'in auter, vegn chastià cun in chasti che privescha da la libertad fin 3 onns u cun in chasti pecuniar.
-Lescha constituziunala da las dretgiras 382
+Lescha constituziunala da las dretgiras 381
 
 2.
 
@@ -3913,7 +3924,7 @@ Art. 43 al. 3
 cumpetenta en emprima instanza.
 Art.
 
-231 383
+231 382
 
 Art.
 
@@ -3925,11 +3936,11 @@ Per las proceduras penalas ch'èn pendentas il mument da sia entrada en vigur ve
 suonda:
 1.
 
-384 Ils cas che sa chattan en il stadi d'inquisiziun vegnan tractads vinavant tenor il dretg nov.
+383 Ils cas che sa chattan en il stadi d'inquisiziun vegnan tractads vinavant tenor il dretg nov.
 
 2.
 
-385 Ils cas ch'èn pendents tar las dretgiras e tar las autoritads da scola, inclusiv las proceduras da meds legals
+384 Ils cas ch'èn pendents tar las dretgiras e tar las autoritads da scola, inclusiv las proceduras da meds legals
 
 pendentas, vegnan manads a fin da l'instanza respectiva tenor il dretg vertent.
 3.
@@ -3943,7 +3954,7 @@ Art.
 
 Entrada en vigur
 
-La regenza fixescha il termin da l'entrada en vigur da questa lescha 386 .
+La regenza fixescha il termin da l'entrada en vigur da questa lescha 385 .
 annotaziun finala
 1
 
@@ -3951,9 +3962,9 @@ M dals 25 d'avrigl 1956, 237; PCG 1956, 435 e 438, 1957, 52, 64, 68, 89 e 92 (em
 (segunda lectura); abolì l'art. 230 al. 2 tras l'art. 7 da la lescha dals 5 da mars 1961 davart il regal da sal (text da l'al. 2
 abolì vesair CUL 1958, 141); midà l'art. 65 al. 4 tras il conclus dal pievel dals 24 d'avrigl 1966 (M dals 30 d'avust 1965,
 310; PCG 1965, 334; versiun oriunda da l'al. 4 midà vesair CUL 1958, 102); midà ils art. 67 al. 2 e 180 al. 1 – 3 tras l'art.
-83 cifra 4 da la lescha davart la dretgira administrativa (text oriund dals artitgels midads vesair CUL 1958, 103 resp.
-132); revedì differents artitgels tenor A tras il conclus dal pievel dals 7 d'avrigl 1974 (M dals 29 da mars 1973, 1, PCG
-1973/74, 53, 59, 67 e 99 (emprima lectura), 280 (segunda lectura)
+83 cifra 4 da la lescha davart la dretgira administrativa, CUL 1967, 339 (la LDA è vegnida abolida; text oriund dals
+artitgels midads vesair CUL 1958, 103 resp. 132); revedì differents artitgels tenor A tras il conclus dal pievel dals 7
+d'avrigl 1974 (M dals 29 da mars 1973, 1, PCG 1973/74, 53, 59, 67 e 99 (emprima lectura), 280 (segunda lectura)
 
 2
 
@@ -3967,9 +3978,9 @@ december 2006 per il 1. da schaner 2007
 
 4
 
-versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da referendum
-è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006 per il 1. da
-schaner 2007
+versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 5
 
@@ -3979,15 +3990,15 @@ schaner 2007
 
 6
 
-versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da referendum
-è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006 per il 1. da
-schaner 2007
+versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 7
 
-versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da referendum
-è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006 per il 1. da
-schaner 2007
+versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 8
 
@@ -4034,9 +4045,9 @@ per il 1. da schaner 2007
 
 16
 
-abolì tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da referendum
-è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006 per il 1. da
-schaner 2007
+abolì tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 17
 
@@ -4082,9 +4093,9 @@ per il 1. da schaner 2007
 
 25
 
-abolì tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da referendum
-è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006 per il 1. da
-schaner 2007
+abolì tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 26
 
@@ -4100,9 +4111,9 @@ per il 1. da schaner 2007
 
 28
 
-abolì tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da referendum
-è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006 per il 1. da
-schaner 2007
+abolì tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 29
 
@@ -4140,8 +4151,8 @@ per il 1. da schaner 2007
 
 versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
-
 per il 1. da schaner 2007
+
 36
 
 versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
@@ -4208,9 +4219,9 @@ per il 1. da schaner 2007
 
 47
 
-abolì tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da referendum
-è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006 per il 1. da
-schaner 2007
+abolì tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 48
 
@@ -4262,7 +4273,8 @@ cf. latiers l'ordinaziun davart l'organisaziun e la gestiun da la procura public
 
 58
 
-cf. latiers l'ordinaziun davart la polizia chantunala, DG 613.100
+cf. la lescha da polizia, DG 613.000, ils art. 66 ss. PP sco er l'art. 8 al. 4 e l'art. 14 da l'ordinaziun davart l'organisaziun e
+la gestiun da la procura publica, DG 350.050
 
 59
 
@@ -4272,8 +4284,8 @@ abolì tras l'art. 43 da la lescha constituziunala da las dretgiras, DG 310.000;
 
 versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
-
 per il 1. da schaner 2007
+
 61
 
 versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
@@ -4400,14 +4412,14 @@ DG 350.030
 86
 
 versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
-
 87
 
-abolì tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da referendum
-è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006 per il 1. da
-schaner 2007
+abolì tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 88
 
@@ -4429,13 +4441,12 @@ per il 1. da schaner 2007
 
 92
 
-versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
-referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
-per il 1. da schaner 2007
+versiun tenor l'art. 1 cifra 8 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4612; entrà en
+vigur il 1. d'avrigl 2007
 
 93
 
-l'al. 2 è vegnì midà tras l'art. 83 cifra 4 da la lescha davart la dretgira administrativa, DG 370.100; vesair A tar l'ingress
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
 94
 
@@ -4443,69 +4454,71 @@ versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
 95
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 96
 
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
-
-97
-
 versiun tenor l'art. 37 da la lescha da polizia, DG 613.000
 
-98
+97
 
 ordinaziun davart la collavuraziun da las persunas medicinalas en la procedura penala e davart il scleriment da
 mortoris extraordinaris, DG 350.070
 
-99
+98
 
 versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
 
-100
+99
 
 CS 311.0
 
-101
+100
 
 versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
-102
+101
 
 versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
 
+102
+
+cf. latiers l'art. 8 al. 3 e l'art. 14 al. 2 da l'ordinaziun davart l'organisaziun e la gestiun da la procura publica, DG
+350.050, sco er la lescha da polizia, DG 613.000
+
 103
-
-cf. latiers l'art. 8 al. 3 e l'art. 14 al 2 da l'ordinaziun davart l'organisaziun e la gestiun da la procura publica, DG
-350.050, sco er ils art. 4 – 8 da l'ordinaziun davart la polizia chantunala, DG 613.100
-
-104
 
 integrà tenor l'art. 37 da la lescha da polizia; DG 613.000
 
-105
+104
 
 versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
+
+105
+
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 106
 
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
 107
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 108
 
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+integrà tras l'art. 43 la lescha constituziunala da las dretgiras, DG 310.000
 
 109
 
-integrà tras l'art. 43 la lescha constituziunala da las dretgiras, DG 310.000
+versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 110
 
@@ -4515,21 +4528,19 @@ per il 1. da schaner 2007
 
 111
 
-versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
-referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
-per il 1. da schaner 2007
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 112
 
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+integrà tras il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 113
 
-integrà tras il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+abolì tenor l'art. 20 da la lescha davart las advocatas ed ils advocats, DG 310.100; entrà en vigur il 1. da fanadur 2006
 
 114
 
-abolì tenor l'art. 20 da la lescha davart las advocatas ed ils advocats, DG 310.100; entrà en vigur il 1. da fanadur 2006
+integrà tras il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 115
 
@@ -4537,59 +4548,59 @@ integrà tras il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 116
 
-integrà tras il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 117
 
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 118
 
 versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
-
 119
-
-versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
-referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
-per il 1. da schaner 2007
-
-120
 
 versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
-121
+120
 
 versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
-122
+121
 
 vesair latiers l'art. 9 al. 2 da l'ordinaziun davart l'organisaziun e la gestiun da la procura publica, DG350.050
 
-123
+122
 
 integrà tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
 
-124
+123
 
 CS 311.0
 
-125
+124
 
 versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
-126
+125
 
 versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
 
-127
+126
 
 CS 311.0
+
+127
+
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
 128
 
@@ -4597,7 +4608,7 @@ versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
 129
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
+integrà tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
 130
 
@@ -4605,11 +4616,11 @@ integrà tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7
 
 131
 
-integrà tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
 132
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
+integrà tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
 133
 
@@ -4629,7 +4640,7 @@ integrà tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7
 
 137
 
-integrà tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
 138
 
@@ -4637,7 +4648,7 @@ versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
 139
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
+integrà tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
 140
 
@@ -4645,98 +4656,98 @@ integrà tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7
 
 141
 
-integrà tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
-
-142
-
 versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
 
-143
+142
 
 integrà tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
 
-144
+143
 
 versiun tenor l'al. 2 da fin ussa; nova numeraziun tras l'integraziun da l'al. 2
 
-145
+144
 
 integrà tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
-146
+145
 
 versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+
+146
+
+versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 147
 
-versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
-referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
-per il 1. da schaner 2007
+DG 110.100
 
 148
 
-DG 110.100
+CS 311.0
 
 149
 
-CS 311.0
+cf. latiers l'art. 17 al. 1 da l'ordinaziun davart l'organisaziun e la gestiun da la procura publica, DG350.050
 
 150
 
-cf. latiers l'art. 17 al. 1 da l'ordinaziun davart l'organisaziun e la gestiun da la procura publica, DG350.050
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 151
 
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+cf. latiers l'art. 9 da l'ordinaziun davart l'organisaziun e la gestiun da la procura publica, DG350.050
 
 152
 
-cf. latiers l'art. 9 da l'ordinaziun davart l'organisaziun e la gestiun da la procura publica, DG350.050
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 153
 
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 154
 
-versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
-referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
-per il 1. da schaner 2007
+cf. latiers ils art. 17 e 18 da la lescha constituziunala da las dretgiras, DG 310.000
 
 155
 
-cf. latiers ils art. 55 e 56 da questa lescha
+cf. latiers l'art. 9 da la lescha da sanadad, DG 500.000, e l'ordinaziun davart la collavuraziun da las persunas
+medicinalas en la procedura penala e davart il scleriment da mortoris extraordinaris, DG 350.070
 
 156
 
-cf. latiers l'art. 8 da l'urden da sanitad, DG 500.000, e l'ordinaziun davart la collavuraziun da las persunas medicinalas
-en la procedura penala e davart il scleriment da mortoris extraordinaris, DG 350.070
-
-157
-
 versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
-158
+157
 
 versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
 
-159
+158
 
 CS 311.0
 
-160
+159
 
 CS 363
 
-161
+160
 
 versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
+
+161
+
+integrà tras il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 162
 
@@ -4748,43 +4759,45 @@ integrà tras il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 164
 
-integrà tras il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
 165
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
-
-166
-
 versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
-167
+166
 
 versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
 
-168
+167
 
 DG 320.000
 
-169
+168
 
 versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
-170
+169
 
 cf. latiers l'art. 15 da l'ordinaziun davart l'organisaziun e la gestiun da la procura publica, DG350.050
 
-171
+170
 
 versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
+
+171
+
+integrà tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
 
 172
 
-integrà tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
 
@@ -4802,50 +4815,48 @@ per il 1. da schaner 2007
 
 175
 
-versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
-referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
-per il 1. da schaner 2007
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
 176
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
-
-177
-
 versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
 
-178
+177
 
 CS 311.0
 
-179
+178
 
 versiun tenor l'art. 20 da la lescha davart las advocatas ed ils advocats, DG 310.100; entrà en vigur il 1. da fanadur
 2006
 
-180
+179
 
 versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
-181
+180
 
 versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
-182
+181
 
 versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
-183
+182
 
 versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
 
-184
+183
 
 versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
+
+184
+
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 185
 
@@ -4857,96 +4868,95 @@ versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 187
 
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 188
 
-versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
-referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
-per il 1. da schaner 2007
 189
 
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 190
 
-versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
-referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
-per il 1. da schaner 2007
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 191
 
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 192
 
-versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
-referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
-per il 1. da schaner 2007
+CS 311.0
 
 193
 
-CS 311.0
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 194
 
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 195
 
-versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
-referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
-per il 1. da schaner 2007
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 196
 
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 197
 
-versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
-referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
-per il 1. da schaner 2007
+versiun tenor l'art. 1 cifra 8 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4612; entrà en
+vigur il 1. d'avrigl 2007
 
 198
 
-integrà dals alineas 2 fin 4 tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il
-termin da referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da
-december 2006 per il 1. da schaner 2007
-
-199
-
 integrà tras il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
-200
+199
 
 versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
 
-201
+200
 
 frasa 2 abolida tenor l'art. 20 da la lescha davart las advocatas ed ils advocats, DG 310.100; entrà en vigur il 1. da
 fanadur 2006
 
-202
+201
 
 cf. latiers l'art. 9 da l'ordinaziun davart l'organisaziun e la gestiun da la procura publica, DG350.050
 
-203
+202
 
 versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
-204
+203
 
 art. 64 ss. PC, DG 320.000
 
-205
+204
 
 versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
+
+205
+
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 206
 
@@ -4954,11 +4964,11 @@ versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 207
 
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+abolì tras il conclus dal pievel dals 7 d'avrigl 1974, vesair A tar l'ingress
 
 208
 
-abolì tras il conclus dal pievel dals 7 d'avrigl 1974, vesair A tar l'ingress
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 209
 
@@ -4970,46 +4980,48 @@ versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 211
 
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
-
-212
-
 versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3313; entrà en vigur
 il 1. da schaner 2007
 
-213
+212
 
 abolì tras l'art. 43 da la lescha constituziunala da las dretgiras, DG 310.000; text da fin ussa vesair CUL 1974, 515
 
-214
+213
 
 versiun ed integraziun da l'alinea 4 tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006,
 1105; il termin da referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da
 december 2006 per il 1. da schaner 2007
 
-215
+214
 
 versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+
+215
+
+versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 216
 
-versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
-referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
-per il 1. da schaner 2007
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 217
 
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
-
-218
-
 versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
 
-219
+218
 
 versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+
+219
+
+versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 220
 
@@ -5019,31 +5031,29 @@ per il 1. da schaner 2007
 
 221
 
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+
+222
+
 versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
 
-222
-
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
-
 223
 
-versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+abolì tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
 
 224
 
-abolì tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da referendum
-è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006 per il 1. da
-schaner 2007
-
-225
-
 versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
+
+225
+
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 226
 
@@ -5051,36 +5061,36 @@ versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 227
 
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
-
-228
-
 versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
-229
+228
 
 versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
 
-230
+229
 
 ordinaziun davart las taxas e l'indemnisaziun da las persunas che coopereschan en la procedura penala sco er
 davart la contabilitad dals 16 da december 1974, DG 350.230
 
-231
+230
 
 integrà tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
 
-232
+231
 
 versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
-233
+232
 
 versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
+
+233
+
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 234
 
@@ -5088,15 +5098,17 @@ versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 235
 
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
 236
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 237
 
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 238
 
@@ -5112,9 +5124,7 @@ per il 1. da schaner 2007
 
 240
 
-versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
-referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
-per il 1. da schaner 2007
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 241
 
@@ -5122,7 +5132,9 @@ versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 242
 
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 243
 
@@ -5132,23 +5144,21 @@ per il 1. da schaner 2007
 
 244
 
-versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
-referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
-per il 1. da schaner 2007
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 245
 
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
-
-246
-
 versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
 
-247
+246
 
 vesair la lescha da responsabladad, DG 170.050
+
+247
+
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
 248
 
@@ -5156,29 +5166,29 @@ versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
 249
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
+CS 311.0
 
 250
 
-CS 311.0
+CS 241
 
 251
 
-CS 241
-
-252
-
 versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
-253
+252
 
 versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
 
-254
+253
 
 cf. latiers ils art. 64 ss. PC, DG 320.000
+
+254
+
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
 255
 
@@ -5186,44 +5196,44 @@ versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
 256
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
-
-257
-
 versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
-258
+257
 
 frasa 2 abolida tenor l'art. 20 da la lescha davart las advocatas ed ils advocats, DG 310.100; entrà en vigur il 1. da
 fanadur 2006
 
-259
+258
 
 versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
+
+259
+
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 260
 
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
 261
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
+art. 42 ss. PC, DG 320.000
 
 262
 
-art. 42 ss. PC, DG 320.000
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 263
 
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
 264
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
+CS 311.0
 
 265
 
-CS 311.0
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 266
 
@@ -5243,37 +5253,37 @@ versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 270
 
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
-
-271
-
 versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
 
-272
+271
 
 versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+
+272
+
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
 273
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 274
 
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
 275
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
+CS 922.0
 
 276
 
-CS 922.0
+DG 740.000
 
 277
 
-DG 740.000
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 278
 
@@ -5281,11 +5291,11 @@ versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 279
 
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
 280
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 281
 
@@ -5297,7 +5307,7 @@ versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 283
 
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
 284
 
@@ -5305,81 +5315,83 @@ versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
 285
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
+versiun tenor il conclus dal pievel dals 25 da zercladur 1995; vesair A tar l'art. 141
 
 286
 
-versiun tenor il conclus dal pievel dals 25 da zercladur 1995; vesair A tar l'art. 141
+DG 310.000
 
 287
 
-DG 310.000
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 288
 
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3314; entrà en vigur
+il 1. da schaner 2007
 
 289
 
-versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3314; entrà en vigur
-il 1. da schaner 2007
+vesair l'ordinaziun davart l'incassament da multas disciplinaras sin il lieu, DG 350.100
 
 290
 
-vesair l'ordinaziun davart l'incassament da multas disciplinaras sin il lieu, DG 350.100
+versiun tenor il conclus dal pievel dals 25 da zercladur 1995; vesair A tar l'art. 141
 
 291
 
-versiun tenor il conclus dal pievel dals 25 da zercladur 1995; vesair A tar l'art. 141
+vesair l'ordinaziun davart la procedura penala administrativa, DG 350.490
 
 292
 
-vesair l'ordinaziun davart la procedura penala administrativa, DG 350.490
-
-293
-
 versiun tenor il conclus dal pievel dals 25 da zercladur 1995; vesair A tar l'art. 141
 
-294
+293
 
 versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3314; entrà en vigur
 il 1. da schaner 2007
 
-295
+294
 
 versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
 
-296
+295
 
 versiun ed aboliziun da l'alinea 3 tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006,
 1105; il termin da referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da
 december 2006 per il 1. da schaner 2007
 
-297
+296
 
 versiun ed integraziun da l'alinea 2 tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006,
 1105; il termin da referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da
 december 2006 per il 1. da schaner 2007
 
+297
+
+abolì tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
+
 298
-
-abolì tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da referendum
-è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006 per il 1. da
-schaner 2007
-
-299
 
 versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
 
+299
+
+abolì tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
+
 300
 
-abolì tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da referendum
-è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006 per il 1. da
-schaner 2007
+versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 301
 
@@ -5389,19 +5401,18 @@ per il 1. da schaner 2007
 
 302
 
-versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
-referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
-per il 1. da schaner 2007
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 303
 
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+vesair concordat dals chantuns da la Svizra orientala davart l'execuziun da chastis e da mesiras dals 29 d'october
+2004, DG 350.400
 
 304
 
-vesair la cunvegna dals chantuns Turitg, Glaruna, Schaffusa, Appenzell dador, Appenzell dadens, Son Gagl,
-Grischun e Turgovia davart l'execuziun da chastis e da mesiras che priveschan da la libertad tenor il cudesch penal
-svizzer e davart collocaziuns tenor il dretg federal e chantunal, DG 350.400
+versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 305
 
@@ -5411,122 +5422,122 @@ per il 1. da schaner 2007
 
 306
 
-versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
-referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
-per il 1. da schaner 2007
-
-307
-
 versiun ed aboliziun da l'alinea 2 tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006,
 1105; il termin da referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da
 december 2006 per il 1. da schaner 2007
 
+307
+
+abolì tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
+
 308
 
-abolì tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da referendum
-è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006 per il 1. da
-schaner 2007
+abolì tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 309
-
-abolì tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da referendum
-è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006 per il 1. da
-schaner 2007
-
-310
 
 versiun ed aboliziun dals alineas 2 e 3 tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG
 2005/2006, 1105; il termin da referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR
 dals 12 da december 2006 per il 1. da schaner 2007
 
-311
+310
 
 CS 311.0
 
+311
+
+abolì tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
+
 312
-
-abolì tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da referendum
-è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006 per il 1. da
-schaner 2007
-
-313
 
 versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
-314
+313
 
 versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
 
-315
+314
 
 CS 311.0
 
-316
+315
 
 versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3314; entrà en vigur
 il 1. da schaner 2007
 
+316
+
+abolì tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
+
 317
-
-abolì tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da referendum
-è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006 per il 1. da
-schaner 2007
-
-318
 
 cf. latiers l'art. 10 da l'ordinaziun davart l'organisaziun e la gestiun da la procura publica, DG350.050
 
-319
+318
 
 versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
-320
+319
 
 abolì tras l'art. 43 da la lescha constituziunala da las dretgiras, DG 310.000; text da fin ussa vesair CUL 1974, 531
 
+320
+
+abolì tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
+
 321
 
-abolì tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da referendum
-è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006 per il 1. da
-schaner 2007
+versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 322
 
-versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
-referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
-per il 1. da schaner 2007
+CS 311.1
 
 323
 
-CS 311.1
-
-324
-
 versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
 
-325
+324
 
 versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
-326
+325
 
 integrà tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
 
-327
+326
 
 versiun ed aboliziun dals alineas 2 e 3 tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG
 2005/2006, 1105; il termin da referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR
 dals 12 da december 2006 per il 1. da schaner 2007
 
-328
+327
 
 CS 311.1
+
+328
+
+versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 329
 
@@ -5536,19 +5547,19 @@ per il 1. da schaner 2007
 
 330
 
-versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
-referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
-per il 1. da schaner 2007
-
-331
-
 versiun ed integraziun da l'alinea 3 tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006,
 1105; il termin da referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da
 december 2006 per il 1. da schaner 2007
 
-332
+331
 
 CS 311.1
+
+332
+
+versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 333
 
@@ -5564,14 +5575,14 @@ per il 1. da schaner 2007
 
 335
 
-versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
-referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
-per il 1. da schaner 2007
+CS 311.1
 
 336
 
-CS 311.1
+versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 337
 
 versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
@@ -5580,15 +5591,13 @@ per il 1. da schaner 2007
 
 338
 
-versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+abolì tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
 
 339
 
-abolì tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da referendum
-è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006 per il 1. da
-schaner 2007
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 340
 
@@ -5596,13 +5605,15 @@ versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 341
 
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+abolì tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 342
 
-abolì tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da referendum
-è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006 per il 1. da
-schaner 2007
+versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 343
 
@@ -5612,39 +5623,37 @@ per il 1. da schaner 2007
 
 344
 
-versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
-referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
-per il 1. da schaner 2007
+CS 311.1
 
 345
 
-CS 311.1
+versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 346
 
-versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
-referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
-per il 1. da schaner 2007
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
 347
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
+versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 348
 
-versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
-referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
-per il 1. da schaner 2007
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
 
 349
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 7a
-
-350
-
 versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
+
+350
+
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 351
 
@@ -5652,7 +5661,9 @@ versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 352
 
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 353
 
@@ -5668,9 +5679,7 @@ per il 1. da schaner 2007
 
 355
 
-versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
-referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
-per il 1. da schaner 2007
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 356
 
@@ -5678,125 +5687,127 @@ versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 357
 
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
+integrà tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 358
 
-integrà tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+abolì tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
 
 359
 
-abolì tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da referendum
-è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006 per il 1. da
-schaner 2007
+versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 360
 
-versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
-referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
-per il 1. da schaner 2007
+CS 311.1
 
 361
 
-CS 311.1
+versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
 362
 
-versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
-
-363
-
 versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
+363
+
+CS 311.1
 
 364
 
-CS 311.1
-
-365
-
 versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
 
-366
+365
 
 CS 311.1
 
-367
+366
 
 versiun tenor il conclus dal pievel dals 7 d'avrigl 1974; vesair A tar l'ingress
 
-368
+367
 
 vesair l'ordinaziun davart l'organisaziun e la gestiun da la procura publica, DG 350.050
 
-369
+368
 
 vesair l'ordinaziun davart il register penal ed ils attestats da buna conduita, DG 350.140
 
-370
+369
 
 vesair l'ordinaziun davart la communicaziun en scrit da decisiuns penalas, DG 350.250
 
-371
+370
 
 abolì tenor la lescha davart l'adattaziun da conclus e da disposiziuns da participaziun vi da concordats e vi da
 cunvegnas a la constituziun chantunala dals 18 da zercladur 2005; CUL 2005, FUC 2052 e FUC 3268; entrà en vigur il 1.
 da november 2005
 
-372
+371
 
 betg cuntegnida en il vDG; vesair "collecziun uffiziala da leschas per il chantun federal Grischun", 5. carnet 1829, 110
 
-373
+372
 
 betg cuntegnida en il vDG; vesair il tom cumpensatoric da la CUL 1,57
 
-374
+373
 
 per il text vesair l'art. 175 cifra 1 da la lescha introductiva abolida tar il CP, vDG 471
 
-375
+374
 
 vDG 490
 
-376
+375
 
 vDG 496
 
-377
+376
 
 vDG 415
 
-378
+377
 
 vDG 425
 
-379
+378
 
 vDG 573
 
-380
+379
 
 versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
 referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
 per il 1. da schaner 2007
 
-381
+380
 
 DG 720.000
 
-382
+381
 
 DG 310.000
 
-383
+382
 
 abolì tenor il conclus dal pievel dals 25 da zercladur 1995; vesair A tar l'art. 141
+
+383
+
+versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
+referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
+per il 1. da schaner 2007
 
 384
 
@@ -5805,12 +5816,6 @@ referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en 
 per il 1. da schaner 2007
 
 385
-
-versiun tenor CCG dals 24 d'avrigl 2006; M dals 10 da schaner 2006, 1623; PCG 2005/2006, 1105; il termin da
-referendum è scadì ils 9 d'avust 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 12 da december 2006
-per il 1. da schaner 2007
-
-386
 
 la lescha dals 8 da zercladur 1958 è vegnida messa en vigur da la regenza ils 20 da zercladur 1958 per il 1. da schaner
 1959; revisiun parziala dals 7 d'avrigl 1974, messa en vigur da la regenza ils 24 da zercladur 1974 sco suonda: art. 141

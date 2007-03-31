@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.000"
 title: "Gesetz über die Strafrechtspflege"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/50936/it"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/50960/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9629"
 format: "pdf"
 ---
@@ -309,8 +309,8 @@ Contravvenzioni concernenti le pubbliche autorità
 
 Disobbedienza nei confronti della polizia
 
-Chiunque intenzionalmente non ottempera a un ordine o invito di un agente di polizia nell'ambito delle sue competenze,
-è punito con la multa.
+Chiunque intenzionalmente non ottempera a un ordine o invito di un agente di polizia nell'ambito delle sue
+competenze, è punito con la multa.
 Art.
 
 26 33
@@ -383,7 +383,7 @@ Comportamento sconveniente, disturbi
 1 Chiunque offende gravemente in pubblico la moralità o il buon costume o provoca un baccano inutile, è punito con la
 
 multa.
-2
+2 …
 
 Art.
 1
@@ -455,8 +455,8 @@ Art.
 
 Insubordinazione di persone bisognose di assistenza
 
-La persona bisognosa di assistenza che non obbedisce a istruzioni dategli in virtù della legge cantonale sull'assistenza,
-è punita con la multa.
+La persona bisognosa di assistenza che non obbedisce a istruzioni dategli in virtù della legge cantonale
+sull'assistenza, è punita con la multa.
 Art.
 
 40 49
@@ -801,10 +801,10 @@ Computo dei termini
 2 I termini giudiziari decorrono dalla loro comunicazione qualora nell'ordinanza giudiziaria stessa non sia fissata un'altra
 
 data di decorrenza.
-3 Nel computo dei termini non si terrà conto del giorno in cui ha luogo il fatto da cui dipende l'inizio del termine. Il termine
+3 Nel computo dei termini non si terrà conto del giorno in cui ha luogo il fatto da cui dipende l'inizio del termine. Il
 
-è mantenuto se il rispettivo atto o deposito è stato rimesso l'ultimo giorno fissato dal termine a un ufficio postale o
-all'ufficio competente entro l'orario d'ufficio.
+termine è mantenuto se il rispettivo atto o deposito è stato rimesso l'ultimo giorno fissato dal termine a un ufficio postale
+o all'ufficio competente entro l'orario d'ufficio.
 4 87 Se l'ultimo giorno del termine è un sabato, una domenica o un giorno festivo riconosciuto dallo Stato, come ultimo
 
 giorno del termine vale il primo giorno feriale che segue.
@@ -868,17 +868,17 @@ Procedibilità d'ufficio
 
 Art.
 
-67
+67 91
 
-Restrizioni dell'azione penale
+Restrizioni all’azione penale
 
-91 I membri del Gran Consiglio e del Governo non sono perseguibili penalmente per le opinioni espresse in Gran
-Consiglio o nelle sue commissioni.
-1
+1 I membri del Gran Consiglio e del Governo, nonché i presidenti dei Tribunali cantonali non sono perseguibili
 
-2 92 I membri del Governo, del Tribunale cantonale e del Tribunale amministrativo possono essere perseguiti penalmente
+penalmente per le opinioni espresse in Gran Consiglio o nelle sue commissioni.
+2 I membri del Governo, nonché i giudici e gli attuari del Tribunale cantonale e del Tribunale amministrativo possono
 
-per crimini o delitti relativi alla loro attività ufficiale solo con l'autorizzazione del Gran Consiglio.
+essere perseguiti penalmente per crimini o delitti relativi alla loro attività ufficiale solo con l'autorizzazione del Gran
+Consiglio.
 Art.
 
 68
@@ -886,27 +886,27 @@ Art.
 Denuncia penale
 
 1 Chiunque può denunciare reati senza doversi attenere a speciali formalità.
-2 93 Le contravvenzioni vanno denunciate all'ufficio del circolo in cui sono avvenute, i crimini e i delitti alla Procura
+2 92 Le contravvenzioni vanno denunciate all'ufficio del circolo in cui sono avvenute, i crimini e i delitti alla Procura
 
 pubblica.
-3 94 Gli organi della giustizia penale sono tenuti ad accettare tutte le denunce penali presentate loro e devono
+3 93 Gli organi della giustizia penale sono tenuti ad accettare tutte le denunce penali presentate loro e devono
 
 immediatamente trasmetterle alla competente autorità inquirente.
 Art.
 1
 
-69 95
+69 94
 
 Obbligo di denuncia
 
-96 Per le persone attive nell'ambito della giustizia penale vi è un obbligo di denuncia per tutte le azioni punibili di cui
+95 Per le persone attive nell'ambito della giustizia penale vi è un obbligo di denuncia per tutte le azioni punibili di cui
 
 vengono a conoscenza nella loro attività d'ufficio, per altre autorità e collaboratrici e collaboratori cantonali se ciò è
 prescritto in altri atti normativi. Non vi è però obbligo di denuncia per persone che possono avvalersi del diritto di non
 deporre, ai sensi dell'articolo 90.
 2 Anche i medici e le persone ufficialmente incaricate della constatazione del decesso devono denunciare ogni indizio di
 
-morte fuori dell'ordinario. Del resto il Gran Consiglio regola in un'apposita ordinanza 97 il modo di procedere per chiarire
+morte fuori dell'ordinario. Del resto il Gran Consiglio regola in un'apposita ordinanza 96 il modo di procedere per chiarire
 decessi fuori dell'ordinario.
 Art.
 
@@ -914,7 +914,7 @@ Art.
 
 Querela della parte lesa
 
-98 Se un reato è punibile solo a querela di parte, il procedimento penale viene aperto soltanto nel caso che vi sia
+97 Se un reato è punibile solo a querela di parte, il procedimento penale viene aperto soltanto nel caso che vi sia
 formale querela di colui che è autorizzato a sporgerla ai sensi dell'articolo 30 CP. Di questo presupposto deve esser
 avvertito chi fa una denuncia, se si tratta di un fatto punibile solo a querela di parte. In casi dubbi si possono prendere
 misure urgenti anche prima della querela.
@@ -923,15 +923,15 @@ misure urgenti anche prima della querela.
 2 La querela va presentata per iscritto o dichiarata a verbale ad uno degli uffici menzionati nell'articolo 68. Resta riservato
 
 l'articolo 163.
-3 99 Sono competenti a sporgere querela ai sensi dell'articolo 217 capoverso 2 CP l'Ufficio cantonale del servizio sociale,
+3 98 Sono competenti a sporgere querela ai sensi dell'articolo 217 capoverso 2 CP l'Ufficio cantonale del servizio sociale,
 
 le autorità tutorie dei circoli e le autorità pauperili dei comuni.
 4
 
-100 In caso di desistenza dalla querela l'ordinanza di sospensione va comunicata a tutti gli imputati con intimazione di
+99 In caso di desistenza dalla querela l'ordinanza di sospensione va comunicata a tutti gli imputati con intimazione di un
 
-un termine di venti giorni entro il quale essi potranno fare opposizione alla desistenza ai sensi dell'articolo 33 capoverso
-4 CP. L'opposizione va presentata per iscritto all'ufficio che ha ordinato la sospensione.
+termine di venti giorni entro il quale essi potranno fare opposizione alla desistenza ai sensi dell'articolo 33 capoverso 4
+CP. L'opposizione va presentata per iscritto all'ufficio che ha ordinato la sospensione.
 Art.
 
 71
@@ -942,24 +942,24 @@ Prime misure
 
 tracce del reato nonché prendere tutte le altre misure urgenti allo scopo di accertare l'autore e di salvaguardare beni
 sottratti. Essa informa la Procura pubblica delle sue indagini e delle misure prese. Nei casi urgenti la Procura pubblica va
-informata immediatamente. 101
+informata immediatamente. 100
 2
 
-102 Nella misura in cui la presente legge non contenga disposizioni proprie, le disposizioni sulle misure di polizia giusta
+101 Nella misura in cui la presente legge non contenga disposizioni proprie, le disposizioni sulle misure di polizia giusta
 
 gli articoli 9 segg. della legge sulla polizia trovano applicazione per analogia all'attività della Polizia cantonale nella
 giustizia penale.
-3 103 Ove questo sia necessario, i presidenti di tribunale distrettuale, i presidenti di circolo o gli organi della polizia
+3 102 Ove questo sia necessario, i presidenti di tribunale distrettuale, i presidenti di circolo o gli organi della polizia
 
 comunale prenderanno, in luogo della Polizia cantonale, le misure più urgenti in attesa che il competente giudice
 istruttore abbia iniziato la sua opera.
 Art.
 
-72 104
+72 103
 
 Fermo provvisorio di polizia
 
-1 105 Il giudice istruttore e i funzionari menzionati all'articolo 71 sono autorizzati ad eseguire provvisoriamente il fermo,
+1 104 Il giudice istruttore e i funzionari menzionati all'articolo 71 sono autorizzati ad eseguire provvisoriamente il fermo,
 
 ove necessario, di persone sospette di un crimine o delitto, se sembra verificarsi un motivo d'incarcerazione ai sensi
 dell'articolo 83 capoverso 1. Il funzionario che ha effettuato il fermo compila immediatamente un rapporto scritto al
@@ -992,7 +992,7 @@ già in occasione delle prime indagini si possono sequestrare oggetti di sua pro
 di procedura, dell'importo presumibile di queste.
 Art.
 
-74 106
+74 105
 
 Contravvenzioni
 
@@ -1006,7 +1006,7 @@ b)
 Art.
 
 Principi generali dell'istruttoria
-74a 107
+74a 106
 
 Ricusa
 
@@ -1014,7 +1014,7 @@ Ricusa
 
 a)
 
-108 se essi stessi, il loro coniuge, il partner registrato, il cognato o il fidanzato, una persona con la quale vivono in
+107 se essi stessi, il loro coniuge, il partner registrato, il cognato o il fidanzato, una persona con la quale vivono in
 
 una convivenza di fatto, parenti o affini sino al terzo grado sono imputati o danneggiati;
 b)
@@ -1029,7 +1029,7 @@ d)
 
 se partecipano come testimoni o periti al procedimento o sono interessati personalmente al suo esito.
 
-109 Essendovi dubbi sull'obbligo di ricusa, il Dipartimento preposto decide definitivamente riguardo al Procuratore
+108 Essendovi dubbi sull'obbligo di ricusa, il Dipartimento preposto decide definitivamente riguardo al Procuratore
 pubblico e il Procuratore pubblico riguardo agli organi inquirenti.
 2
 
@@ -1050,7 +1050,7 @@ accertamenti che concernono tanto la colpa quanto l'innocenza dell'imputato.
 
 Art.
 
-76 110
+76 109
 
 Esecuzione dell'istruttoria
 
@@ -1071,7 +1071,7 @@ sulla condotta.
 sesso femminile possono venir perquisite solo da donne o da medici.
 Art.
 
-76a 111
+76a 110
 
 Difesa
 
@@ -1093,11 +1093,11 @@ le difficoltà di fatto e di diritto della causa giustificano una difesa d'uffic
 
 3
 
-112
+111
 
 Art.
 
-76b 113
+76b 112
 
 Orientamento dell'imputato
 
@@ -1105,7 +1105,7 @@ In occasione del primo interrogatorio il giudice istruttore informa l'imputato d
 privato o di chiedere la nomina di un difensore d'ufficio.
 Art.
 
-76c 114
+76c 113
 
 Diritti della difesa
 
@@ -1125,7 +1125,7 @@ istruttore decide se ammetterle.
 carcere preventivo non ha il diritto di assistere à operazioni d'istruttoria fuori dal luogo di incarcerazione.
 Art.
 
-77 115
+77 114
 
 Segreto d'ufficio
 
@@ -1142,11 +1142,11 @@ prevalenti sugli interessi da tener segreti e specialmente se si devono rettific
 ammonire il pubblico o calmarlo oppure se si chiede il suo aiuto per far luce su un reato.
 4
 
-116 Di solito il pubblico viene informato con un comunicato ufficiale scritto.
+115 Di solito il pubblico viene informato con un comunicato ufficiale scritto.
 
 5
 
-117 A richiesta si deve informare dello stato di un'istruttoria il capo del Dipartimento preposto.
+116 A richiesta si deve informare dello stato di un'istruttoria il capo del Dipartimento preposto.
 
 Art.
 
@@ -1157,7 +1157,7 @@ Elenco degli atti
 Per tutte le istruttorie il giudice istruttore tiene un elenco degli atti chiaro e preciso.
 Art.
 
-79 118
+79 117
 
 Cooperazione
 
@@ -1165,7 +1165,7 @@ Per effettuare un'istruttoria il procuratore pubblico ha diritto di valersi anch
 distrettuale, dei presidenti di circolo e delle sovrastanze comunali.
 Art.
 
-80 119
+80 118
 
 Citazione, mandato d'accompagnamento, salvacondotto
 
@@ -1175,7 +1175,7 @@ urgenti telefonicamente o con un telegramma.
 2 Può essere emesso un mandato d'accompagnamento se il citato non è comparso, se si deve pensare che non
 
 comparirebbe o se l'accertamento dei fatti rende necessario il mandato. Il mandato d'accompagnamento deve essere in
-forma scritta. In casi urgenti la polizia può presentarlo oralmente 120 .
+forma scritta. In casi urgenti la polizia può presentarlo oralmente 119 .
 3 Se il citato non può giustificare la sua assenza, il giudice istruttore gli addebiterà le spese causate dalla sua assenza o
 
 dall'accompagnamento.
@@ -1194,16 +1194,16 @@ Denuncie infondate e rinuncia al procedimento penale
 denunciante con breve motivazione.
 2
 
-121 Il Procuratore pubblico può inoltre rifiutare l'avvio di un'istruzione penale, se sono adempiuti i presupposti degli
+120 Il Procuratore pubblico può inoltre rifiutare l'avvio di un'istruzione penale, se sono adempiuti i presupposti degli
 
 articoli 52, 53 o 54 CP.
 Art.
 
-82 122
+82 121
 
 Sospensione dell'istruttoria
 
-123 Se il giudice istruttore fondandosi sulle sue indagini giunge alla conclusione che il reato non è sufficientemente
+122 Se il giudice istruttore fondandosi sulle sue indagini giunge alla conclusione che il reato non è sufficientemente
 dimostrato o che l'azione è prescritta, e così pure in caso di decesso dell'imputato o se sono adempiuti i presupposti
 giusta gli articoli 52, 53 o 54 CP, emanerà un'ordinanza di sospensione motivata.
 1
@@ -1219,8 +1219,8 @@ al danneggiato e al denunciante.
 c)
 Art.
 
-Carcere preventivo 124
-83 125
+Carcere preventivo 123
+83 124
 
 Presupposti
 
@@ -1245,7 +1245,7 @@ commetterà altri crimini o delitti oppure metterà seriamente in grave pericolo
 a lungo dell'attesa pena privativa della libertà.
 Art.
 
-83a 126 Misure sostitutive
+83a 125 Misure sostitutive
 a) In generale
 
 1 Si deve prescindere dal carcere preventivo o sospenderlo, se e fintantoché il suo scopo possa essere raggiunto con
@@ -1279,7 +1279,7 @@ competente per la carcerazione una domanda motivata per la disposizione del carc
 quale la causa penale è pendente o era pendente per ultimo.
 Art.
 
-83b 127
+83b 126
 
 b) Cauzione
 
@@ -1298,7 +1298,7 @@ della cauzione decide l'autorità presso la quale la causa penale è pendente o 
 procedimento ed in seguito per coprire un eventuale danno della vittima. Un avanzo spetta alla cassa di Stato.
 Art.
 
-84 128 Disposizione d'incarcerazione
+84 127 Disposizione d'incarcerazione
 a) Mandato d'arresto, mandato di cattura
 
 1 Se è dato uno dei requisiti del carcere preventivo giusta l'articolo 83 capoverso 1, il giudice istruttore emana un
@@ -1314,7 +1314,7 @@ polizia del ricercato.
 accertamenti e al fermo.
 Art.
 
-84a 129
+84a 128
 
 b) Essere preliminare
 
@@ -1329,7 +1329,7 @@ devono seduta stante raccogliere i mezzi di prova adeguati e immediatamente disp
 
 Art.
 
-84b 130
+84b 129
 
 c) Modo di procedere
 
@@ -1344,7 +1344,7 @@ sostitutive.
 Un duplicato della domanda munito di motivazione deve essere consegnato all'imputato e al suo eventuale patrocinatore.
 Art.
 
-84c 131 Giudice competente per la carcerazione
+84c 130 Giudice competente per la carcerazione
 a) In generale
 
 1 Il Cantone viene suddiviso in quattro circoli di carcerazione, vale a dire:
@@ -1362,7 +1362,7 @@ l'imputato viene dapprima condotto. Una volta stabilita la competenza a trattare
 per tutta la durata dell'istruttoria.
 Art.
 
-84d 132
+84d 131
 
 b) Procedura
 
@@ -1382,7 +1382,7 @@ comparizione e all'audizione personali tramite una dichiarazione scritta di fron
 nonché quando la presenza personale non risulta necessaria, ha luogo una procedura scritta.
 Art.
 
-84e 133
+84e 132
 
 c) Decisione
 
@@ -1404,7 +1404,7 @@ motivazione e comunicata alla Procura pubblica, all'imputato e al suo patrocinat
 
 Art.
 
-85 134
+85 133
 
 Esecuzione
 
@@ -1421,7 +1421,7 @@ per quanto lo scopo dell'istruttoria non lo vieti.
 del caso sotto sorveglianza.
 Art.
 
-86 135
+86 134
 
 Scarcerazione
 
@@ -1433,7 +1433,7 @@ egli può proporre al giudice competente per la carcerazione la disposizione di 
 che egli possa cominciare a scontare la pena o la misura prima della sentenza.
 Art.
 
-86a 136 Verifica dell'arresto
+86a 135 Verifica dell'arresto
 a) D'ufficio
 
 1 Qualora il carcere preventivo debba essere mantenuto per oltre tre mesi o oltre la durata consentita giusta l'articolo 84e
@@ -1445,7 +1445,7 @@ Esso può essere di volta in volta prolungato per tre mesi al massimo.
 
 Art.
 
-86b 137
+86b 136
 
 b) Su richiesta
 
@@ -1467,24 +1467,24 @@ Art.
 
 c) Rimedi legali
 
-138 La decisione circa la verifica d'ufficio dell'arresto può essere impugnata dal detenuto o dalla procura pubblica con
+137 La decisione circa la verifica d'ufficio dell'arresto può essere impugnata dal detenuto o dalla procura pubblica con
 
 gravame giusta l'articolo 137 seg. presso la Camera di gravame del Tribunale cantonale.
 2
 
-139 Le decisioni del giudice competente per la carcerazione circa la scarcerazione o le misure sostitutive possono
+138 Le decisioni del giudice competente per la carcerazione circa la scarcerazione o le misure sostitutive possono
 
 essere impugnate allo stesso modo, se l'arresto o le misure sono durate più di tre mesi.
 3
 
-140 La Camera di ricorso raccoglie le prese di posizione necessarie e decide seduta stante nell'ambito di una
+139 La Camera di ricorso raccoglie le prese di posizione necessarie e decide seduta stante nell'ambito di una
 
 procedura scritta.
 d)
 Art.
 
-Norme speciali dell'istruttoria 141
-87 142
+Norme speciali dell'istruttoria 140
+87 141
 
 Interrogatorio, norme formali
 
@@ -1497,14 +1497,14 @@ in modo preciso e completo.
 designazione quale imputato, informatore o testimonio.
 4
 
-143 Die Di regola le deposizioni sono da protocollare in una lingua nazionale familiare all'inquisito, a norma dell'articolo
+142 Die Di regola le deposizioni sono da protocollare in una lingua nazionale familiare all'inquisito, a norma dell'articolo
 
-3 della Costituzione cantonale 144 . Per interrogare persone di lingua straniera il giudice può valersi di traduttori che
-vanno esortati a tradurre fedelmente giusta l'articolo 307 CP 145 e firmeranno il verbale confermando l'esattezza della
+3 della Costituzione cantonale 143 . Per interrogare persone di lingua straniera il giudice può valersi di traduttori che
+vanno esortati a tradurre fedelmente giusta l'articolo 307 CP 144 e firmeranno il verbale confermando l'esattezza della
 traduzione.
 5 Se si decreta accusa, gli atti importanti che non siano compilati nella lingua del tribunale possono venir tradotti a spese
 
-dello Stato. 146
+dello Stato. 145
 6 Il giudice istruttore rende edotto l'inquisito del processo verbale e glielo fa firmare a conferma dell'esattezza. Se
 
 l'inquisito rifiuta di firmare, questo fatto e il motivo sono da mettere a verbale. Nel caso di una persona che non sa
@@ -1523,7 +1523,7 @@ confronto.
 anche registrata con un magnetofono. Tale ordine è da comunicare a tutti i partecipanti prima dell'interrogatorio.
 Art.
 
-88 147
+88 146
 
 Interrogatorio dell'imputato
 
@@ -1555,15 +1555,15 @@ ricordando loro che la falsa testimonianza è punibile.
 4 Se un testimonio nega senza motivo legale la deposizione, pub dopo ammonimento infruttuoso essere messo per 24
 
 ore agli arresti. Se anche dopo la comunicazione dell'articolo 292 CP egli insiste nel suo diniego, viene deferito al giudice
-penale. 148
+penale. 147
 Art.
 1
 
-90 149
+90 148
 
 Diritto di non deporre
 
-150 Non sono obbligati a deporre quali testimoni il coniuge, il partner registrato o il fidanzato dell'imputato, la persona
+149 Non sono obbligati a deporre quali testimoni il coniuge, il partner registrato o il fidanzato dell'imputato, la persona
 
 con la quale vivono in una convivenza di fatto, nonché i parenti consanguinei, adottivi, uterini e affini fino al terzo grado
 compreso.
@@ -1591,9 +1591,9 @@ Art.
 Periti
 
 1 Se per l'accertamento dei fatti occorrono delle cognizioni o abilità specifiche, il giudice istruttore chiama dei periti.
-2 Chi come giudice potrebbe essere ricusato non può essere chiamato come perito. 151 Prescindendo da speciali
+2 Chi come giudice potrebbe essere ricusato non può essere chiamato come perito. 150 Prescindendo da speciali
 
-funzioni ufficiali, nessuno è tenuto ad assumersi un incarico di perito. 152 Chi ha accettato un tale incarico è tenuto ad
+funzioni ufficiali, nessuno è tenuto ad assumersi un incarico di perito. 151 Chi ha accettato un tale incarico è tenuto ad
 assolverlo. È applicabile l'articolo 292 CP.
 3 Al perito si fa presente il dovere di compilare la sua perizia secondo scienza e coscienza, indicandogli le conseguenze
 
@@ -1605,7 +1605,7 @@ necessarie dagli atti oppure glieli consegna e formula le domande a cui deve ris
 
 Art.
 
-93 153
+93 152
 
 Visita medicolegale
 
@@ -1636,9 +1636,8 @@ curando lo scopo dell'istruttoria. Di regola la perquisizione domiciliare ha luo
 del locatario o del loro rappresentante.
 Art.
 
-95 154
-
-Sequestro di oggetti di prova e valori patrimoniali
+95 153 Sequestro di oggetti di prova
+e valori patrimoniali
 
 1 Il giudice istruttore sequestra tutti gli oggetti mobili che possono servire quali mezzi di prova.
 2 Carte che hanno riferimento al reato e registri o copie di registrazioni che riguardano conti controversi devono essere
@@ -1649,18 +1648,18 @@ poste negli atti. A questo scopo potranno essere esaminate tutte le carte in pos
 dell'articolo 90 capoverso 3.
 4
 
-155 Il giudice istruttore ha facoltà di far sorvegliare le operazioni bancarie, la posta e le telecomunicazioni dell'imputato,
+154 Il giudice istruttore ha facoltà di far sorvegliare le operazioni bancarie, la posta e le telecomunicazioni dell'imputato,
 
-di ordinare l'impiego di agenti infiltrati e misure tecniche di sorveglianza ai sensi degli articoli 179bis sgg. CP 156 e di
+di ordinare l'impiego di agenti infiltrati e misure tecniche di sorveglianza ai sensi degli articoli 179bis sgg. CP 155 e di
 ordinare sequestri. I presupposti e la procedura si conformano al diritto federale. Il presidente del Tribunale cantonale è
-l'autorità che rilascia le autorizzazioni ai sensi del diritto federale. Esso è anche l'autorità giudiziaria ai sensi dell'articolo 7
-capoverso 3 della legge sui profili del DNA 157 .
-5 158 Il giudice istruttore può vietare disposizioni fondiarie dell'imputato, sbarrare i suoi crediti e sequestrare i suoi beni
+l'autorità che rilascia le autorizzazioni ai sensi del diritto federale. Esso è anche l'autorità giudiziaria ai sensi dell'articolo
+7 capoverso 3 della legge sui profili del DNA 156 .
+5 157 Il giudice istruttore può vietare disposizioni fondiarie dell'imputato, sbarrare i suoi crediti e sequestrare i suoi beni
 
 patrimoniali. Per gli oggetti sequestrati si rilascia una ricevuta.
 Art.
 
-95a 159
+95a 158
 
 Misure concernenti terzi
 
@@ -1673,7 +1672,7 @@ prelievo di sangue e simili, solo se l'istruttoria di un crimine o delitto rende
 le loro deposizioni hanno importanza determinate per la decisione.
 Art.
 
-95b 160
+95b 159
 
 Obbligo di edizione degli atti di altre autorità
 
@@ -1682,7 +1681,7 @@ organi della giustizia penale visione illimitata nei loro atti e a consegnarli l
 Quando questo ha per oggetto un crimine o un delitto, l'obbligo di edizione prevale su eventuali obblighi di segretezza.
 Art.
 
-95c 161
+95c 160
 
 Restituzione di oggetti sequestrati
 
@@ -1705,8 +1704,8 @@ può ordinare l'esumazione di una salma solo col consenso del Procuratore pubbli
 e)
 Art.
 
-Conclusione dell'istruttoria e accusa 162
-97 163
+Conclusione dell'istruttoria e accusa 161
+97 162
 
 Conclusione dell'istruttoria
 
@@ -1719,20 +1718,19 @@ giorni per presentare richieste di complementi. Il giudice istruttore può su ri
 3 Quando sia stata emanata l'ordinanza di chiusura, il diritto dell'imputato e del difensore di prender visione degli atti e il
 
 diritto del difensore di intrattenersi liberamente con l'imputato non possono più essere limitati.
-4 164 Quanto al danneggiato, il suo diritto di prender visione degli atti può essere limitato a quelli che hanno importanza
+4 163 Quanto al danneggiato, il suo diritto di prender visione degli atti può essere limitato a quelli che hanno importanza
 
-per far valere pretese civili o per impugnare un'ordinanza di sospensione. È riservato l'articolo 171 CPC 165 .
-
+per far valere pretese civili o per impugnare un'ordinanza di sospensione. È riservato l'articolo 171 CPC 164 .
 Art.
 
-98 166
+98 165
 
 Atto d'accusa
 
 1 Scaduto il termine per il complemento degli atti o per un eventuale complemento d'istruttoria il giudice istruttore
 
 presenta gli atti al Procuratore pubblico, il quale decide se si debba emettere l'atto d'accusa o sospendere l'istruttoria
-(art. 82) o completarla. 167
+(art. 82) o completarla. 166
 2 Per mettere l'imputato in stato d'accusa la Procura pubblica redige un atto d'accusa contenente:
 
 a)
@@ -1753,15 +1751,15 @@ le proposte di citazione di testimoni e periti;
 
 e)
 
-168 le domande di ricusa concernenti giudici e
+167 le domande di ricusa concernenti giudici e
 
 f)
 
-169 le eventuali azioni adesive.
+168 le eventuali azioni adesive.
 
 Art.
 
-99 170
+99 169
 
 Procedimento concernente incapaci
 
@@ -1776,18 +1774,18 @@ a)
 Preparazione del dibattimento principale
 
 Art.
-1
 
 100
 
 Pubblici accusatori
 
-171 Il Procuratore pubblico è competente a sostenere l'accusa dinanzi a tutti i tribunali. Egli può incaricarne un giudice
-
+170 Il Procuratore pubblico è competente a sostenere l'accusa dinanzi a tutti i tribunali. Egli può incaricarne un giudice
 istruttore.
+1
+
 2
 
-172 L'accusa è sostenuta oralmente se la Procura pubblica o il presidente del tribunale lo ritengono necessario.
+171 L'accusa è sostenuta oralmente se la Procura pubblica o il presidente del tribunale lo ritengono necessario.
 
 3 L'accusa deve sempre essere sostenuta oralmente davanti al Tribunale cantonale: davanti agli altri tribunali soltanto se
 
@@ -1802,7 +1800,7 @@ Art.
 Direzione del procedimento
 
 1 Una volta ricevuto l'atto d'accusa, il presidente del tribunale è competente a stabilire l'ulteriore procedura.
-2 173 Egli può completare l'istruttoria o incaricarne la Procura pubblica. Il presidente dispone anche se l'eventuale carcere
+2 172 Egli può completare l'istruttoria o incaricarne la Procura pubblica. Il presidente dispone anche se l'eventuale carcere
 
 preventivo possa essere revocato o se l'accusato sia da tenere in carcere per ragioni di sicurezza. Al posto del carcere il
 presidente può ordinare misure sostitutive. Gli articoli 83a e 83b sono applicabili per analogia.
@@ -1821,14 +1819,14 @@ se l'accusa è sostenuta oralmente dinanzi al tribunale,
 
 b)
 
-174 se l'accusa propone una pena detentiva di oltre due anni o una misura ai sensi degli articoli 59, 60, 61 e 64
+173 se l'accusa propone una pena detentiva di oltre due anni o una misura ai sensi degli articoli 59, 60, 61 e 64
 
-CP 175 ,
+CP 174 ,
 c)
 2
 
 se le difficoltà di fatto e di diritto della causa giustificano la difesa d'ufficio.
-176 Possono essere nominati difensori d'ufficio solo gli avvocati iscritti nel registro cantonale degli avvocati o che
+175 Possono essere nominati difensori d'ufficio solo gli avvocati iscritti nel registro cantonale degli avvocati o che
 
 godono della libera circolazione secondo la LLCA, nonché i loro praticanti. I difensori designati dall'accusato devono
 avere l'esercizio della capacità civile, dei diritti civili e godere di buona reputazione.
@@ -1836,7 +1834,7 @@ avere l'esercizio della capacità civile, dei diritti civili e godere di buona r
 
 Art.
 
-103 177
+103 176
 
 Istanza di complemento degli atti
 
@@ -1869,7 +1867,8 @@ Art.
 
 105
 
-Istanza per citazione di testi e periti
+Istanza per citazione di testi
+e periti
 
 Entro il termine fissatogli dal presidente il difensore proporrà quali e quanti testimoni o periti debbano essere citati al
 dibattimento. Si applica l'articolo 103 capoverso 3.
@@ -1909,7 +1908,7 @@ Art.
 Carattere pubblico del dibattimento
 
 1 Il Dibattimento ha luogo a porte aperte.
-2 178 Qualora il diritto federale non contempli alcuna prescrizione, il pubblico può essere escluso per mano del presidente
+2 177 Qualora il diritto federale non contempli alcuna prescrizione, il pubblico può essere escluso per mano del presidente
 
 del tribunale se si teme che la moralità o l'ordine pubblico vengano pregiudicati oppure se l'esclusione è opportuna per
 salvaguardare i diritti della personalità dell'imputato o di terzi.
@@ -1917,7 +1916,7 @@ salvaguardare i diritti della personalità dell'imputato o di terzi.
 
 Art.
 
-108 179
+108 178
 
 Direzione del dibattimento, ordine nella sala
 
@@ -1930,13 +1929,14 @@ disturbano, facendole, se necessario, allontanare. Al fine di salvaguardare i di
 svolgimento regolare delle udienze egli stabilisce se e in qual misura si possano permettere registrazioni
 cinematografiche e sonore e fotografie degli imputati e dei partecipanti al processo. Durante il dibattimento in sala esse
 sono in ogni modo proibite.
+
 3
 
-180 Il tribunale può punire trasgressioni a queste norme con una multa disciplinare fino a 1 000 franchi.
+179 Il tribunale può punire trasgressioni a queste norme con una multa disciplinare fino a 1 000 franchi.
 
 Art.
 
-109 181
+109 180
 
 Ricusa dei giudici e legittimazione di persone citate
 
@@ -1946,7 +1946,7 @@ Ricusa dei giudici e legittimazione di persone citate
 accompagnamento.
 Art.
 
-110 182
+110 181
 
 Esame della competenza
 
@@ -2027,7 +2027,7 @@ I giudici, il pubblico accusatore e il difensore possono chiedere la lettura di 
 stata data notizia durante l'interrogatorio.
 Art.
 
-117 183
+117 182
 
 Istanze di complemento delle prove
 
@@ -2035,6 +2035,7 @@ Istanze di complemento delle prove
 
 complementi del materiale probatorio e sopralluoghi.
 2 Il tribunale decide al riguardo con libero apprezzamento.
+
 3 Complementi del materiale probatorio e sopralluoghi possono anche essere ordinati d'ufficio dal tribunale.
 
 Art.
@@ -2057,7 +2058,7 @@ precedenti, si ricomincerà da capo il dibattimento. La difesa può pure pretend
 dibattimento non è stato ripreso entro un mese dal rinvio.
 Art.
 
-119 184
+119 183
 
 Arringhe delle parti
 
@@ -2086,7 +2087,7 @@ Disposizioni speciali
 
 Art.
 
-121 185
+121 184
 
 Misure concernenti gli incapaci
 
@@ -2101,7 +2102,7 @@ Dispensa dell'imputato
 1 Chi è imputato di contravvenzione ha la libertà di decidere se voglia comparire al dibattimento principale.
 2
 
-186 Se l'accusa è di delitto o di crimine e si propongono una pena detentiva non superiore a sei mesi, una pena
+185 Se l'accusa è di delitto o di crimine e si propongono una pena detentiva non superiore a sei mesi, una pena
 
 pecuniaria fino a 180 aliquote giornaliere o lavori di pubblica utilità fino a 720 ore o una congiunzione di queste sanzioni,
 l'accusato a sua richiesta scritta può essere dispensato dal presidente del tribunale dal comparire personalmente al
@@ -2113,7 +2114,7 @@ essere tradotto dinanzi al tribunale.
 contumacia.
 Art.
 
-123 187
+123 186
 
 Procedura contro assenti (in contumacia)
 
@@ -2131,7 +2132,6 @@ un congruo anticipo per le spese di procedura intercorse se l'assenza è dovuta 
 4 Ove l'accusato non si presenti nemmeno al nuovo dibattimento principale e la sua assenza non sia giustificata, la sua
 
 richiesta di ripresa del procedimento verrà radiata dai ruoli.
-
 5 Appellandosi contro una sentenza in contumacia il giudicato può impugnare soltanto lo svolgimento della procedura
 
 contro assenti.
@@ -2159,10 +2159,10 @@ Constatazione dei fatti
 acquisita durante il dibattimento.
 3
 
-188 Colui che compare come accusato davanti al tribunale deve essere assolto o condannato. Sono riservati il rinvio ai
+187 Colui che compare come accusato davanti al tribunale deve essere assolto o condannato. Sono riservati il rinvio ai
 
 sensi dell'articolo 118 e la dichiarazione di non luogo a procedere, quando la condanna non è ammissibile per ragioni
-processuali o sono adempiuti i presupposti giusta gli articoli 52, 53 o 54 CP 189 .
+processuali o sono adempiuti i presupposti giusta gli articoli 52, 53 o 54 CP 188 .
 4 Il tribunale non è vincolato dalle conclusioni giuridiche contenute nell'accusa. Però una condanna dell'accusato in forza
 
 di disposizioni penali più severe di quelle contenute nell'accusa può avvenire solo se l'accusato stesso ne è stato
@@ -2184,11 +2184,11 @@ conto delle circostanze attenuanti e aggravanti.
 Art.
 1
 
-127 190
+127 189
 
 Comunicazione della sentenza
 
-191 La sentenza nel suo dispositivo e nei suoi considerandi principali è comunicata oralmente ai partecipanti alla
+190 La sentenza nel suo dispositivo e nei suoi considerandi principali è comunicata oralmente ai partecipanti alla
 
 procedura in seduta pubblica. Soltanto in casi eccezionali si può derogare a questa regola sulla base di una decisione
 del tribunale, dopo aver sentito i partecipanti alla procedura. La sentenza deve in ogni caso essere comunicata per
@@ -2198,7 +2198,7 @@ iscritto nel dispositivo entro 48 ore dall'emissione della stessa o dalla sua co
 a piede libero o sia da tenere in carcere per motivi di sicurezza.
 Art.
 
-128 192
+128 191
 
 Contenuto della sentenza
 
@@ -2221,7 +2221,7 @@ decisione,
 
 d)
 
-193 il verdetto (colpevolezza e pena o assoluzione, se del caso misure, decisione di eventuali pretese civili,
+192 il verdetto (colpevolezza e pena o assoluzione, se del caso misure, decisione di eventuali pretese civili,
 
 assegnazione delle spese di procedura e d'esecuzione, istruzione sui rimedi legali e comunicazioni),
 e)
@@ -2238,19 +2238,20 @@ la data della comunicazione scritta della sentenza.
 
 2
 
-194 I tribunali distrettuali e le loro commissioni possono emettere una sentenza dietro esposizione della fattispecie
+193 I tribunali distrettuali e le loro commissioni possono emettere una sentenza dietro esposizione della fattispecie
 
 senza addurre i motivi della decisione, se l'imputato ha ammesso la fattispecie imputatagli nell'atto d'accusa e se si
 decide in base ai fatti incriminati. L'imputato, il Procuratore pubblico o gli attori dell'azione adesiva possono richiedere
-una sentenza interamente motivata entro venti giorni dalla comunicazione scritta della stessa. Qualora entro tale termine
-non venga richiesta una motivazione scritta, la sentenza cresce in giudicato.
+una sentenza interamente motivata entro dieci giorni dalla comunicazione scritta della stessa, a meno che il diritto
+federale non preveda un termine diverso. Qualora entro tale termine non venga richiesta una motivazione scritta, la
+sentenza cresce in giudicato.
 3 Nella procedura contro assenti (art. 123) deve sempre essere emessa una sentenza interamente motivata.
 4 Se la motivazione completa è richiesta solo dall'attore dell'azione adesiva, essa può limitarsi ai considerandi riferiti alle
 
 sue richieste.
 Art.
 
-128a 195
+128a 194
 
 Comunicazione e forza legale della sentenza
 
@@ -2258,15 +2259,14 @@ Comunicazione e forza legale della sentenza
 
 sentenza è stato trattenuto in arresto di sicurezza, si dovrà inviare alle parti e all'autorità esecutiva entro 48 ore un
 dispositivo scritto della sentenza.
-2
-
-196 I termini per l'impugnazione decorrono solo dalla data di spedizione della sentenza scritta. Una domanda di
-
+195 I termini per l'impugnazione decorrono solo dalla data di spedizione della sentenza scritta. Una domanda di
 motivazione scritta giusta l'articolo 128 capoverso 2 sospende la crescita in giudicato e il termine d'impugnazione inizia
 soltanto al momento del recapito della sentenza motivata.
-3 Se contro la sentenza non si fanno valere rimedi legali o se questi vengono respinti, la sentenza passa in giudicato ed
+2
 
-è da eseguire. In questi casi è determinante per la forza legale di cosa giudicata la data d'invio della sentenza scritta.
+3 Se contro la sentenza non si fanno valere rimedi legali o se questi vengono respinti, la sentenza passa in giudicato
+
+ed è da eseguire. In questi casi è determinante per la forza legale di cosa giudicata la data d'invio della sentenza scritta.
 4 A richiesta il presidente del tribunale attesta la forza legale di una sentenza passata in giudicato e la data della sua
 
 entrata in vigore.
@@ -2278,8 +2278,8 @@ Situazione del danneggiato in istruttoria
 
 1 Ultimata l'istruttoria, si dà occasione a chi abbia subito danni in seguito al reato di prendere visione degli atti e di
 
-presentare proposte di prove entro dieci giorni. Egli 197 deve, a richiesta, fare anticipi sulle spese di assunzione delle
-prove proposte. 198
+presentare proposte di prove entro dieci giorni. Egli 196 deve, a richiesta, fare anticipi sulle spese di assunzione delle
+prove proposte. 197
 2 Se il giudice istruttore ritiene le proposte troppo ampie e non conciliabili con lo scopo dell'istruttoria penale o se esse
 
 sono a suo modo di vedere un ostacolo e un ritardo per l'andamento normale del procedimento, ha diritto di respingerle.
@@ -2289,7 +2289,7 @@ La relativa ordinanza va comunicata al danneggiato per iscritto.
 prestare un deposito legale.
 Art.
 
-130 199
+130 198
 
 Azione adesiva
 
@@ -2305,7 +2305,7 @@ competente.
 quale azione adesiva durante l'istruttoria per poi esser trattate dal tribunale.
 4 La precisazione delle pretese di natura civile sostituisce il libello richiesto dalla procedura civile e ha per conseguenza
 
-la pendenza della lite ai sensi di questa procedura. 200
+la pendenza della lite ai sensi di questa procedura. 199
 Art.
 
 131
@@ -2322,10 +2322,10 @@ dibattimento. Qualora il tribunale riconosca che il richiesto complemento degli 
 che gli atti penali non sono sufficienti per una sentenza civile, rinvierà le domande di natura civile al giudice ordinario. Se
 invece esso ritiene che gli atti siano sufficienti per un giudizio di natura civile, giudicherà anche le pretese civili senza
 tener conto del valore litigioso.
+
 4 Colui che intenta l'azione adesiva ha nel dibattimento gli stessi diritti che le altre parti riguardo alle pretese di natura
 
 civile (art. 112, 113, 115, 119). Egli ha diritto di parlare subito dopo il Procuratore pubblico per poter motivare l'azione
-
 adesiva. Deve però limitarsi a motivare le pretese civili.
 5 Nella deliberazione sulla sentenza l'azione adesiva é sbrigata dopo la questione penale.
 6 In caso di assoluzione il petito civile è sempre rinviato al tribunale civile competente.
@@ -2344,10 +2344,10 @@ Art.
 
 Proseguimento dell'azione adesiva
 
-201 Contro le decisioni dei tribunali distrettuali e delle loro commissioni su azioni adesive vi è la possibilità di appello
+200 Contro le decisioni dei tribunali distrettuali e delle loro commissioni su azioni adesive vi è la possibilità di appello
 
 (art. 141-146) all'istanza d'appello, che decide al riguardo senza intervento delle parti.
-2 202 Quando una sentenza viene impugnata dal punto di vista penale, si deve dar occasione di pronunciarsi per iscritto a
+2 201 Quando una sentenza viene impugnata dal punto di vista penale, si deve dar occasione di pronunciarsi per iscritto a
 
 chi ha intentato un'azione adesiva. Egli è autorizzato anche all'appello adesivo. Se ha luogo un dibattito d'appello orale
 (art. 144 cpv. 1), egli avrà gli stessi diritti che nel procedimento di prima istanza.
@@ -2372,7 +2372,7 @@ indicare nella sua comunicazione scritta presso quale autorità e entro quale te
 
 Art.
 
-135 203
+135 202
 
 Vizi delle istanze
 
@@ -2382,26 +2382,24 @@ Art.
 b)
 Art.
 
-136 204
+136 203
 Gravame e ricorso
-137 205
-
-Gravame contro gli organi inquirenti
+137 204 Gravame contro gli organi
+inquirenti
 
 Contro operazioni degli organi che partecipano all'istruttoria può esser presentato gravame al Procuratore pubblico
 causa illegalità o inadeguatezza.
 Art.
 
-138 206
-
-Gravame contro il Procuratore pubblico
+138 205 Gravame contro
+il Procuratore pubblico
 
 Contro ordinanze e decisioni di gravame del Procuratore pubblico e contro operazioni degli organi inquirenti da lui
 approvate in anticipo può esser presentato gravame causa illegalità o inadeguatezza alla Camera di gravame del
 Tribunale cantonale, salvo che il proseguimento sia esplicitamente negato da norme speciali della presente legge.
 Art.
 
-139 207
+139 206
 
 Legittimazione e procedura
 
@@ -2414,17 +2412,21 @@ di sospensione (art. 81 e 82).
 impugnata.
 3
 
-208 Del resto la procedura, l'anticipo delle spese e l'assistenza giudiziaria gratuita si conformano alle norme della legge
+207 Del resto la procedura, l'anticipo delle spese e l'assistenza giudiziaria gratuita si conformano alle norme della legge
 
-sulla giustizia amministrativa sul ricorso amministrativo. Für die Kostentragung gelten die Bestimmungen dieses
-Gesetzes (Art. 154–161).
+sulla giustizia amministrativa sul ricorso amministrativo. Per l'addebito delle spese fanno stato le disposizioni della
+presente legge (art. 154-161).
 Art.
+
+140 208
+
 c)
+
+Appello
+
 Art.
 
-140 209
-Appello
-141 210
+141 209
 
 Ammissibilità
 
@@ -2447,11 +2449,11 @@ chiunque ne sia direttamente interessato.
 Art.
 1
 
-142 211
+142 210
 
 Istanza
 
-212 L'appello va presentato entro venti giorni dalla comunicazione scritta della decisione all'istanza d'appello in tre
+211 L'appello va presentato entro venti giorni dalla comunicazione scritta della decisione all'istanza d'appello in tre
 
 esemplari e corredato della decisione impugnata. L'appello deve essere motivato e si deve indicare quali vizi della
 decisione o del procedimento giudiziario di prima istanza si vogliono attaccare e se si impugna tutta la sentenza o solo
@@ -2463,7 +2465,7 @@ termine per l'eliminazione del vizio minacciando che in caso di inadempienza non
 
 Art.
 
-143 213
+143 212
 
 Scambio di scritti
 
@@ -2481,21 +2483,21 @@ osservazioni a colui che ha intentato l'azione adesiva e all'autorità inferiore
 4 Se la decisione impugnata comprende una pretesa adesiva, si applica l'articolo 133 capoverso 2.
 
 Art.
-1
 
 144
 
 Procedura
 
-214 Il presidente del Tribunale cantonale esegue, d'ufficio o su proposta, un dibattimento d'appello orale, se
-
+213 Il presidente del Tribunale cantonale esegue, d'ufficio o su proposta, un dibattimento d'appello orale, se
 l'interrogatorio personale dell'imputato è essenziale per il giudizio della vertenza.
-2 215 Al dibattimento d'appello si applicano per analogia le disposizioni della presente legge sul giudizio (art. 100 sgg.),
+1
+
+2 214 Al dibattimento d'appello si applicano per analogia le disposizioni della presente legge sul giudizio (art. 100 sgg.),
 
 salve le eccezioni qui sotto indicate.
 3
 
-216 Se non ha luogo un dibattimento d'appello orale, l'istanza d'appello decide in base agli atti senza comparsa delle
+215 Se non ha luogo un dibattimento d'appello orale, l'istanza d'appello decide in base agli atti senza comparsa delle
 
 parti.
 Art.
@@ -2505,24 +2507,24 @@ Art.
 
 Norme speciali di procedura
 
-217 L'appello o l'appello adesivo possono ancora essere ritirati prima che finisca il dibattimento d'appello (art. 144 cpv.
+216 L'appello o l'appello adesivo possono ancora essere ritirati prima che finisca il dibattimento d'appello (art. 144 cpv.
 
 1 e 2) o prima che l'appello sia trattato dall'istanza d'appello (art. 144 cpv. 3). L'appello adesivo si estingue, se l'appello
 viene ritirato o dichiarato inammissibile.
-2 218 Se il condannato o colui che intenta l'azione adesiva (art. 129 sgg.) propongono nuove prove che avrebbero potuto
+2 217 Se il condannato o colui che intenta l'azione adesiva (art. 129 sgg.) propongono nuove prove che avrebbero potuto
 
 presentare nel procedimento di prima istanza, si addebiteranno loro di regola le maggiori spese risultanti.
 3
 
-219 In tutti i casi l'istanza d'appello può, su proposta o d'ufficio, completare o ripetere la procedura probatoria. Se
+218 In tutti i casi l'istanza d'appello può, su proposta o d'ufficio, completare o ripetere la procedura probatoria. Se
 
 necessario, essa ha anche facoltà di rinviare il dibattimento per dar modo alla Procura pubblica o al presidente del
 tribunale distrettuale di completare l'istruttoria.
-4 … 220
+4 … 219
 
 Art.
 
-146 221
+146 220
 
 Decisioni
 
@@ -2564,7 +2566,7 @@ Possono chiedere la revisione il condannato, il Procuratore pubblico e, dopo il 
 legittimi.
 Art.
 
-149 222
+149 221
 
 Domanda
 
@@ -2572,7 +2574,7 @@ La domanda di revisione va presentata per iscritto, debitamente motivata e con i
 su cui si basa all'autorità che ha preso la decisione penale in ultima istanza.
 Art.
 
-150 223
+150 222
 
 Ammissione
 
@@ -2610,7 +2612,7 @@ Partecipanti alla revisione
 Il procedimento si estende d'ufficio a tutti i partecipanti al reato che forma oggetto della revisione.
 Art.
 
-153 224
+153 223
 
 Risarcimento
 
@@ -2621,25 +2623,24 @@ congruo risarcimento da parte del Cantone, della cassa distrettuale o di circolo
 3 In caso di decesso del condannato le persone che abbiano subito danni in seguito alla condanna hanno diritto a un
 
 risarcimento adeguato.
-
 E.
 Art.
+1
 
 Le spese di procedura
 154
 
 Composizione
 
-225 Le spese di procedura comprendono le spese d'istruttoria e le spese giudiziarie, non però le spese di viaggio della
-Procura pubblica a scopo di istruttoria, che sono a carico del Cantone.
-1
+224 Le spese di procedura comprendono le spese d'istruttoria e le spese giudiziarie, non però le spese di viaggio della
 
+Procura pubblica a scopo di istruttoria, che sono a carico del Cantone.
 2 Il Governo emana una tariffa precisando le indennità spettanti alle persone giudiziarie che prendono parte al
 
-procedimento, agli organi inquirenti, ai testimoni e periti e al difensore d'ufficio, e regola la contabilità. 226
+procedimento, agli organi inquirenti, ai testimoni e periti e al difensore d'ufficio, e regola la contabilità. 225
 3
 
-227 In caso di rinuncia ad una sentenza scritta motivata (art. 128), le tasse rispettivamente le spese giudiziarie vengono
+226 In caso di rinuncia ad una sentenza scritta motivata (art. 128), le tasse rispettivamente le spese giudiziarie vengono
 
 adeguatamente ridotte.
 Art.
@@ -2648,29 +2649,28 @@ Art.
 
 Assunzione provvisoria di spese
 
-1 228 Le spese di procedura delle cause penali di competenza del Tribunale cantonale o della sua Commissione, le
+1 227 Le spese di procedura delle cause penali di competenza del Tribunale cantonale o della sua Commissione, le
 
 spese di istruttoria della Procura pubblica e quelle per il difensore d'ufficio vanno anticipate dal Cantone.
-2 229 I distretti anticipano le spese giudiziarie delle pratiche giudicate dai tribunali distrettuali e dalle loro commissioni, le
+2 228 I distretti anticipano le spese giudiziarie delle pratiche giudicate dai tribunali distrettuali e dalle loro commissioni, le
 
 spese procedurali per le pratiche di competenza del presidente di circolo vengono assunte anticipatamente dai circoli.
-3 230 Sono riservate le speciali disposizioni sul versamento di anticipi da parte dei richiedenti (art. 123, 129, 167, 168).
-4 231 Gli altri uffici e organi inquirenti che partecipano all'istruttoria sono indennizzati dal tribunale giudicante o dall'ufficio
+3 229 Sono riservate le speciali disposizioni sul versamento di anticipi da parte dei richiedenti (art. 123, 129, 167, 168).
+4 230 Gli altri uffici e organi inquirenti che partecipano all'istruttoria sono indennizzati dal tribunale giudicante o dall'ufficio
 
 che chiude l'istruttoria.
-5 232 Le spese non addebitate a uno dei partecipanti al procedimento o non incassatili vanno assunte dal Cantone, dalla
+5 231 Le spese non addebitate a uno dei partecipanti al procedimento o non incassatili vanno assunte dal Cantone, dalla
 
 cassa distrettuale o di circolo a seconda dell'obbligo di anticipazione.
 Art.
-
-156 233
-
-Spese in caso di rifiuto o sospensione dell'istruttoria
-
-234 In caso di rifiuto o sospensione dell'istruttoria le relative spese possono essere addebitate in tutto o in parte
-all'imputato, se egli con un contegno illecito e colpevole ha causato il procedimento o ne ha ostacolato l'esecuzione.
 1
 
+156 232 Spese in caso
+di rifiuto o sospensione dell'istruttoria
+
+233 In caso di rifiuto o sospensione dell'istruttoria le relative spese possono essere addebitate in tutto o in parte
+
+all'imputato, se egli con un contegno illecito e colpevole ha causato il procedimento o ne ha ostacolato l'esecuzione.
 2 Le spese possono essere addebitate a chi le abbia causate semplicemente per garantire pretese di diritto civile o
 
 dando indicazioni inesatte intenzionalmente o per grave negligenza.
@@ -2679,7 +2679,7 @@ dando indicazioni inesatte intenzionalmente o per grave negligenza.
 addebitate del tutto o in parte all'imputato o a terzi se si verificano i presupposti dei capoversi 1 e 2.
 Art.
 
-157 235
+157 234
 
 Spese in caso di assoluzione o non luogo a procedere
 
@@ -2700,17 +2700,18 @@ condannati eventualmente con garanzia solidale.
 incriminati, le spese di procedura gli sono di regola addebitate solo parzialmente.
 3
 
-236 Le spese del carcere preventivo vengono equiparate alle spese d'esecuzione.
+235 Le spese del carcere preventivo vengono equiparate alle spese d'esecuzione.
 
 Art.
 
-159 237
+159 236
 
 Casi speciali
 
 1 Nei casi di decesso dell'imputato o accusato le spese di procedura sono addebitate alla sua successione, in quanto si
 
 sarebbero potute addebitare a lui stesso.
+
 2 Se l'imputato o accusato ha commesso il reato quale organo, gerente o incaricato di una ditta individuale, di una
 
 persona giuridica o di una società di persone, questa può essere dichiarata responsabile in solido del tutto o in parte per
@@ -2727,7 +2728,7 @@ alla ditta individuale, alla persona giuridica o alla società di persone la chi
 
 Art.
 
-160 238
+160 237
 
 Spese per rimedi legali
 
@@ -2737,33 +2738,32 @@ che l'hanno ritirata.
 2 Per ragioni di equità l'autorità di impugnazione può decidere di addebitare interamente o parzialmente le spese alla
 
 Cassa cantonale.
+238 Quando il rimedio legale è coronato da successo, il tribunale decide della ripartizione delle spese fra la parte
+vincente, lo Stato, la prima istanza e la parte soccombente.
 3
 
-239 Quando il rimedio legale è coronato da successo, il tribunale decide della ripartizione delle spese fra la parte
-
-vincente, lo Stato, la prima istanza e la parte soccombente.
 4
 
-240 L'autorità di impugnazione può aggiudicare ripetibili alla parte vincente a carico della parte soccombente,
+239 L'autorità di impugnazione può aggiudicare ripetibili alla parte vincente a carico della parte soccombente,
 
 dell'istanza precedente o dello Stato.
 Art.
-1
 
-161 241
+161 240
 
 Risarcimento a carico delle Stato
 
-242 Se un accusato viene assolto o il procedimento contro di lui è sospeso oppure se una misura coercitiva eseguita
-
+241 Se un accusato viene assolto o il procedimento contro di lui è sospeso oppure se una misura coercitiva eseguita
 nei suoi confronti risulta ingiustificata, lo Stato deve a sua richiesta aggiudicargli un risarcimento (indennizzo,
 riparazione) per gli svantaggi che egli ha subito causa le misure d'istruttoria. Il risarcimento può essere negato o ridotto
 se egli non il suo comportamento illecito e colpevole ha provocato l'istruttoria o l'ha resa più difficile.
+1
+
 2 Le richieste di risarcimento sono decise dall'autorità presso cui il procedimento era in sospeso da ultimo.
 3 Lo Stato può esercitare il diritto di regresso verso quale persone che intenzionalmente o per grave negligenza abbiano
 
 provocato il suo obbligo di risarcimento. Per il regresso verso le persone che cooperano al procedimento penale come
-organi pubblici si applicano le disposizioni sulla responsabilità delle autorità e dei funzionari. 243
+organi pubblici si applicano le disposizioni sulla responsabilità delle autorità e dei funzionari. 242
 
 3.
 
@@ -2771,28 +2771,28 @@ PROCEDURE SPECIALI
 
 A.
 
-La procedura per i delitti contro l'onore e per la concorrenza sleale. 244)
+La procedura per i delitti contro l'onore e per la concorrenza sleale. 243)
 
 Art.
 
-162 245
+162 244
 
 Campo di validità
 
-Per la procedura concernente i delitti contro l'onore (art 173-177 CP 246 ) e la concorrenza sleale (art. 23 sgg. della legge
-federale sulla concorrenza sleale 247 ) la procedura si conforma, fatta eccezione per i delitti contro l'onore di funzionari
+Per la procedura concernente i delitti contro l'onore (art 173-177 CP 245 ) e la concorrenza sleale (art. 23 sgg. della legge
+federale sulla concorrenza sleale 246 ) la procedura si conforma, fatta eccezione per i delitti contro l'onore di funzionari
 pubblici (art. 169), alle norme di questo capitolo. Per quanto questo capitolo non contempli alcuna regolamentazione
 particolare, si applicano le disposizioni sulla procedura ordinaria.
 Art.
 
-163 248
+163 247
 
 Azione
 
 1 La querela va presentata all'ufficio di circolo in forma di azione scritta e deve precisare i mezzi probatori importanti.
 2
 
-249 All'azione si deve allegare un deposito legale di 500 franchi. Per i procedimenti ai sensi dell'articolo 169 non è
+248 All'azione si deve allegare un deposito legale di 500 franchi. Per i procedimenti ai sensi dell'articolo 169 non è
 
 richiesto un deposito legale.
 3 Se l'autore è ignoto, il presidente di circolo ordina i necessari accertamenti di polizia per identificare lo stesso o colui
@@ -2800,7 +2800,7 @@ richiesto un deposito legale.
 che è responsabile della pubblicazione.
 4 Le pretese di natura civile si fanno valere con un petito scritto, che sostituisce il libello. La presentazione dell'azione ha
 
-per conseguenza la pendenza della lite ai sensi della procedura civile. 250
+per conseguenza la pendenza della lite ai sensi della procedura civile. 249
 Art.
 
 164
@@ -2810,6 +2810,7 @@ Tentativo di conciliazione
 1 Quando l'azione sia stata intentata a norma di legge e l'autore sia conosciuto, il presidente di circolo fissa un tentativo
 
 di conciliazione al quale le parti devono di regola comparire personalmente. Si fa un verbale del dibattimento.
+
 2 Se l'attore senza speciale motivo non si presenta all'udienza, il procedimento viene sospeso.
 
 Art.
@@ -2821,11 +2822,10 @@ Istruttoria
 1 Se il tentativo di conciliazione riesce infruttuoso, il presidente di circolo fissa all'attore un termine per completare la sua
 
 istanza. Si dà al convenuto la possibilità di presentare osservazioni scritte riguardo all'azione.
-
 2 Il presidente di circolo assume le prove proposte dalle parti, se rilevanti per giudicare l'azione, e le completa d'ufficio
 
 con ulteriori indagini atte a mettere in luce i fatti della persona del convenuto.
-3 251 Conclusa l'istruttoria, il presidente di circolo decide se si debba emettere l'atto d'accusa o sospendere l'istruttoria.
+3 250 Conclusa l'istruttoria, il presidente di circolo decide se si debba emettere l'atto d'accusa o sospendere l'istruttoria.
 
 L'ordinanza di accusa contiene la fattispecie che viene rimproverata all'accusato ed è da comunicare per iscritto. In tal
 modo ha inizio il giudizio dinanzi alla commissione del tribunale distrettuale.
@@ -2838,7 +2838,7 @@ Prova della verità
 1 Il convenuto ha da proporre, se del caso, la prova della verità ai sensi dell'articolo 173 CP nelle sue osservazioni
 
 sull'azione. Si dà modo all'attore di sollevare eccezioni al riguardo a norma dell'articolo 173 numero 3 CP.
-2 252 Se l'ammissione a presentare la prova della verità è controversa la commissione del tribunale distrettuale giudica al
+2 251 Se l'ammissione a presentare la prova della verità è controversa la commissione del tribunale distrettuale giudica al
 
 riguardo in uno speciale procedimento in base alle istanze scritte delle parti.
 3 Si possono presentare al dibattimento principale nuovi mezzi probatori a favore della prova della verità solo se non è
@@ -2850,20 +2850,20 @@ Art.
 
 Norme speciali di procedura
 
-1 253 Non si nominano né un pubblico accusatore né un difensore d'ufficio. 254
-2 255 L'azione pendente può essere ritratta finché non sia pronunciata la sentenza. In questo caso l'attore è tenuto a
+1 252 Non si nominano né un pubblico accusatore né un difensore d'ufficio. 253
+2 254 L'azione pendente può essere ritratta finché non sia pronunciata la sentenza. In questo caso l'attore è tenuto a
 
 risarcire tutte le eventuali spese giudiziarie e ripetibili. Queste ultime saranno fissate in caso di controversia da quel
 giudice, presso il quale la procedura era pendente per ultimo.
-3 256 Se il convenuto ritratta la sua affermazione come non vera o ingiusta dopo la presentazione dell'azione, le spese
+3 255 Se il convenuto ritratta la sua affermazione come non vera o ingiusta dopo la presentazione dell'azione, le spese
 
 possono essergli addebitate in tutto o in parte.
-4 257 Il giudice di volta in volta competente può pretendere dalle parti, in ogni stadio del procedimento, anticipi adeguati di
+4 256 Il giudice di volta in volta competente può pretendere dalle parti, in ogni stadio del procedimento, anticipi adeguati di
 
 spese e fissare al riguardo termini con la minaccia che in caso d'inosservanza degli stessi l'azione o le proposte del
 convenuto verranno radiate dai ruoli. Per le persone prive di mezzi si applicano le disposizioni del codice di procedura
-civile sull'assistenza giudiziaria 258 .
-5 259 La parte soccombente sarà condannata alle spese del processo e a versare un risarcimento alla controparte. Si
+civile sull'assistenza giudiziaria 257 .
+5 258 La parte soccombente sarà condannata alle spese del processo e a versare un risarcimento alla controparte. Si
 
 potrà derogare da questo principio solo se circostanze speciali lo giustificassero.
 Art.
@@ -2872,20 +2872,20 @@ Art.
 
 Rimedi legali
 
-1 260 Le parti possono presentare appello. Questo è lecito anche contro decreti della commissione del tribunale
+1 259 Le parti possono presentare appello. Questo è lecito anche contro decreti della commissione del tribunale
 
-distrettuale relativi alla prova della verità (art. 173 numeri 2 e 3 CP 261 ) nonché contro decreti di abbandono del
+distrettuale relativi alla prova della verità (art. 173 numeri 2 e 3 CP 260 ) nonché contro decreti di abbandono del
 presidente di tribunale distrettuale. Il presidente del Tribunale cantonale può pretendere dalle parti adeguati anticipi di
 spese, l'articolo 167 capoverso 4 è applicabile per analogia.
-2 262 Le parti non vengono convocate. Se soltanto il convenuto presenta appello, non si può avere un aggravamento
+2 261 Le parti non vengono convocate. Se soltanto il convenuto presenta appello, non si può avere un aggravamento
 
 della sentenza pronunciata in prima istanza.
-3 263 Contro operazioni d'istruttoria, contro ordinanze di rifiuto e di sospensione e contro decreti di spese del presidente di
+3 262 Contro operazioni d'istruttoria, contro ordinanze di rifiuto e di sospensione e contro decreti di spese del presidente di
 
 circolo è possibile il gravame dinanzi alla Camera di gravame del tribunale cantonale (art. 138 e 139).
 Art.
 
-169 264
+169 263
 
 Delitti contro l'onore di pubblici funzionari o autorità
 
@@ -2903,8 +2903,8 @@ Ricevuta la querela, il giudice istruttore effettua un tentativo di conciliazion
 
 Se il tentativo di conciliazione fallisce, il giudice istruttore fissa al convenuto un termine per fornire la prova della
 verità secondo l'articolo 173 numero 2 CP. A colui che ha inoltrato querela si dà occasione di presentare
-eccezioni motivate giusta l'articolo 173 capoverso 3 CP.
 
+eccezioni motivate giusta l'articolo 173 capoverso 3 CP.
 4.
 
 Qualora l'ammissione della prove della verità sia contestata, il giudice istruttore presenta tale questione al tribunale
@@ -2915,12 +2915,13 @@ competente.
 Colui che ha inoltrato la querela ha diritti di parte nel dibattimento principale e in appello.
 
 B.
-Art.
 
 La procedura dei mandati penali
-170 265
 
-Procedura in caso di contravvenzione
+Art.
+
+170 264 Procedura
+in caso di contravvenzione
 
 Nei casi di contravvenzioni il cui giudizio non spetta a un'autorità amministrativa il presidente di circolo deve chiarire la
 fattispecie. L'imputato ha diritto di pronunciarsi per iscritto.
@@ -2930,25 +2931,26 @@ Art.
 
 Rifiuto o sospensione dell'istruttoria
 
-1 266 Se il presidente di circolo in materia di contravvenzioni non entra nel merito di una denuncia o querela o sospende
+1 265 Se il presidente di circolo in materia di contravvenzioni non entra nel merito di una denuncia o querela o sospende
 
 l'istruttoria, egli comunica l'ordinanza da prendere ai sensi degli articoli 81 e 82 all'imputato, al danneggiato e al
 Procuratore pubblico. Il Procuratore pubblico può revocare la decisione del presidente di circolo entro dieci giorni e
 impartire istruzioni per l'inizio o la continuazione dell'istruttoria.
-267 Completata l'istruttoria, il presidente di circolo decide se sospendere il caso, emanare un mandato penale o
-trasmettere la causa per il giudizio alla commissione del tribunale distrettuale con un'ordinanza d'accusa.
 2
 
+266 Completata l'istruttoria, il presidente di circolo decide se sospendere il caso, emanare un mandato penale o
+
+trasmettere la causa per il giudizio alla commissione del tribunale distrettuale con un'ordinanza d'accusa.
 Art.
 
 172
 
 Procedura in caso di delitti e crimini
 
-1 268 Nei casi di cui all'articolo 49 capoverso 1 lettera a) la Procura pubblica trasmette la causa con una proposta
+1 267 Nei casi di cui all'articolo 49 capoverso 1 lettera a) la Procura pubblica trasmette la causa con una proposta
 
 all'ufficio di circolo, non appena essa ritiene che la fattispecie sia sufficientemente chiarita.
-2 269 Se il presidente di circolo non giudica sufficientemente chiarita la fattispecie o non ritiene adempiuti per altri motivi i
+2 268 Se il presidente di circolo non giudica sufficientemente chiarita la fattispecie o non ritiene adempiuti per altri motivi i
 
 presupposti per l'emanazione di un mandato penale, egli rinvia gli atti alla Procura pubblica. Qualora la Procura pubblica
 non sia d'accordo con questo rinvio, essa può, entro dieci giorni, trasmettere gli atti alla Camera di gravame per una
@@ -2959,7 +2961,7 @@ Art.
 
 Mandato penale
 
-1 270 Se la Procura pubblica ha formulato una proposta ai sensi dell'articolo 172 e il presidente di circolo non pretende
+1 269 Se la Procura pubblica ha formulato una proposta ai sensi dell'articolo 172 e il presidente di circolo non pretende
 
 l'esecuzione della procedura ordinaria oppure ritiene provata la colpa in caso di contravvenzione, il presidente di circolo
 emana un mandato penale.
@@ -2967,15 +2969,15 @@ emana un mandato penale.
 
 1.
 
-271 Per le pretese di risarcimento non riconosciute dall'imputato si rinvia ai giudici civili. Sono riservati l'articolo 23
+270 Per le pretese di risarcimento non riconosciute dall'imputato si rinvia ai giudici civili. Sono riservati l'articolo 23
 
-della legge federale sulla caccia 272 e l'articolo 52 della legge cantonale sulla caccia 273 .
+della legge federale sulla caccia 271 e l'articolo 52 della legge cantonale sulla caccia 272 .
 2.
 Art.
 
-274 L'istruzione sui rimedi legali viene sostituita da un cenno alla possibilità di far opposizione.
+273 L'istruzione sui rimedi legali viene sostituita da un cenno alla possibilità di far opposizione.
 
-174 275
+174 274
 
 Opposizione
 
@@ -2987,35 +2989,35 @@ Art.
 
 Procedura per l'opposizione
 
-1 276 Se l'opposizione è presentata per tempo, in caso di contravvenzioni il presidente di circolo trasmette la causa al
+1 275 Se l'opposizione è presentata per tempo, in caso di contravvenzioni il presidente di circolo trasmette la causa al
 
 presidente del tribunale distrettuale. Il presidente del tribunale distrettuale o il giudice distrettuale conduce l'istruttoria
 secondo le norme della procedura ordinaria e dopo la conclusione dell'istruttoria, emette l'atto di accusa o sospende il
 procedimento. L'ordinanza d'accusa contiene la fattispecie, che viene rimproverata all'accusato, ed è da comunicare per
 iscritto. In tal modo viene avviato il giudizio dinanzi alla commissione del tribunale distrettuale.
-2 277 In caso di crimini e delitti il presidente di circolo trasmette gli atti alla Procura pubblica per l'esecuzione della
+2 276 In caso di crimini e delitti il presidente di circolo trasmette gli atti alla Procura pubblica per l'esecuzione della
 
 procedura ordinaria.
-3 278 Un'opposizione presentata può essere ritirata sino alla fine del dibattimento principale. Essa diviene caduca se
+3 277 Un'opposizione presentata può essere ritirata sino alla fine del dibattimento principale. Essa diviene caduca se
 
 l'opponente senza giustificazione non obbedisce a una citazione ricevuta. In tal caso le spese causate dall'opposizione
 possono venir addebitate all'opponente.
+
 Art.
 
 176
 
 Effetto esecutivo
 
-1 279 Se non vi è opposizione o se questa viene ritirata o diviene caduca, il mandato penale passa in giudicato ed è
+1 278 Se non vi è opposizione o se questa viene ritirata o diviene caduca, il mandato penale passa in giudicato ed è
 
 esecutorio come una sentenza penale.
-2 280 Il presidente di circolo rispettivamente il presidente del tribunale distrettuale conferma alla Procura pubblica l'effetto
+2 279 Il presidente di circolo rispettivamente il presidente del tribunale distrettuale conferma alla Procura pubblica l'effetto
 
 esecutivo del mandato penale.
-
 Art.
 
-176a 281
+176a 280
 
 Gravame
 
@@ -3025,23 +3027,23 @@ C.
 Art.
 
 La procedura penale dinanzi ad autorità amministrative
-177 282
+177 281
 
 Principi generali
 
 1 Per la competenza per materia e territorio si applicano i principi degli articoli 50-54 di questa legge.
-2 283 Le norme di procedura sulla ricusa (art. 17 sgg. LST) 284 , sulla polizia del procedimento (art. 65b) e
+2 282 Le norme di procedura sulla ricusa (art. 17 sgg. LST) 283 , sulla polizia del procedimento (art. 65b) e
 
 sull'interrogatorio dei testimoni (art. 89 e 90), nonché le disposizioni sulle spese di procedura (art. 154 a 161) sono
 applicabili per analogia.
 Art.
 1
 
-178 285
+178 284
 
 Procedura
 
-286 Per la procedura dinanzi ad autorità amministrative si applica la legge sulla giustizia amministrativa.
+285 Per la procedura dinanzi ad autorità amministrative si applica la legge sulla giustizia amministrativa.
 
 2 Il diritto di essere uditi è tutelato, se si dà modo all'imputato di presentare le sue osservazioni orali o per iscritto prima
 
@@ -3052,24 +3054,24 @@ visione degli atti.
 
 circolazione stradale. Esso può autorizzarli a riscuotere multe sul posto contro ricevuta, se il colpito è d'accordo, anche
 per altre contravvenzioni il cui giudizio rientri nella competenza di un'autorità amministrativa. Altrimenti la causa viene
-giudicata dal competente ufficio in un procedimento ordinario. 287
+giudicata dal competente ufficio in un procedimento ordinario. 286
 Art.
 
-179 288
+179 287
 
 Mandati penali dell'Amministrazione cantonale
 
 1 La procedura dei mandati penali ai sensi degli articoli 170 e sgg. si applica per analogia a tutte quelle decisioni penali
 
 che rientrano nella giurisdizione di un servizio cantonale. Il Gran Consiglio regola la competenza a emanare mandati
-penali. 289
+penali. 288
 2 Tutte le opposizioni contro i mandati penali di un servizio cantonale sono evase dal dipartimento preposto.
 3 Il capodipartimento competente decide circa la trasmissione di una pratica penale alla Procura pubblica ai sensi
 
 dell'articolo 50 capoverso 2 di questa legge.
 Art.
 
-180 290
+180 289
 
 Rimedi legali
 
@@ -3088,11 +3090,11 @@ L'ESECUZIONE DELLE PENE E DELLE MISURE
 
 A.
 
-Esecuzione delle sentenze 291)
+Esecuzione delle sentenze 290)
 
 Art.
 
-181 292
+181 291
 
 Lavoro di pubblica utilità, pene detentive e misure
 
@@ -3106,7 +3108,7 @@ misura in cui il codice penale o la presente legge non dispongano diversamente.
 
 Art.
 
-182 293
+182 292
 
 Pene pecuniarie e multe
 
@@ -3118,11 +3120,11 @@ di prima istanza, a cui compete pure la riscossione.
 compete al presidente di circolo locale.
 Art.
 
-183 294
+183 293
 
 Art.
 
-183a 295)
+183a 294)
 
 Rimedi legali
 
@@ -3131,11 +3133,11 @@ possono interporre appello alla Commissione del Tribunale cantonale conformement
 diritto superiore è necessario un giudizio di ultima istanza da parte di un Tribunale cantonale.
 Art.
 
-184 296
+184 295
 
 Art.
 
-185 297
+185 296
 
 Assistenza riabilitativa e assistenza sociale
 
@@ -3143,7 +3145,7 @@ Il Governo stabilisce norme più precise sull'esecuzione dell'assistenza riabili
 sociale volontaria durante il procedimento penale e durante l'esecuzione di pene e misure.
 Art.
 
-186 298
+186 297
 
 Istituzioni per l'esecuzione di pene e misure
 
@@ -3153,13 +3155,13 @@ costruzione e la manutenzione di questi stabilimenti secondo le norme del codice
 internazionali.
 2
 
-299 Col consenso del Gran Consiglio il Governo stipula accordi con altri Cantoni, nell'ambito della convenzione
+298 Col consenso del Gran Consiglio il Governo stipula accordi con altri Cantoni, nell'ambito della convenzione
 
 intercantonale sugli stabilimenti ai sensi del CP, circa l'accoglimento di persone di altri Cantoni nei propri stabilimenti e
-l'esecuzione di proprie sentenze in stabilimenti fuori Cantone. 300
+l'esecuzione di proprie sentenze in stabilimenti fuori Cantone. 299
 Art.
 
-187 301
+187 300
 
 Competenza sugli oggetti confiscati e devoluti allo Stato
 
@@ -3169,7 +3171,7 @@ B.
 Art.
 
 Spese dell'esecuzione della pena
-188 302
+188 301
 
 Pene detentive
 
@@ -3177,7 +3179,7 @@ Le spese dell'esecuzione delle pene detentive sono a carico del Cantone. I conda
 devono essere obbligati nella sentenza a versare contributi alle spese d'esecuzione.
 Art.
 
-189 303
+189 302
 
 Misure
 
@@ -3193,46 +3195,45 @@ Ordinanze posteriori alla sentenza
 
 Art.
 
-190 304
+190 303
 
 Art.
 
-191 305
+191 304
 
 Art.
 
-192 306
+192 305
 
 Commutazione di multe
 
 1 La commutazione di una multa ai sensi dell'articolo 106 capoverso 5 in combinazione con l'articolo 36 capoverso 2
 
-CP 307 va proposta dall'autorità competente per l'esecuzione. Si dà occasione al multato di fare osservazioni circa
+CP 306 va proposta dall'autorità competente per l'esecuzione. Si dà occasione al multato di fare osservazioni circa
 questa proposta. Il giudice può invitarlo a discutere la cosa.
 2 …
 3 …
 
+193 307
+
 Art.
-
-193 308
-
 D.
 
 Grazia
-194 309
+194 308
 
 Art.
 
 Autorità competenti
 
-310 Il Gran Consiglio è competente a pronunciare la grazia ai sensi dell'articolo 381 CP 311 per le pene detentive di più
+309 Il Gran Consiglio è competente a pronunciare la grazia ai sensi dell'articolo 381 CP 310 per le pene detentive di più
 di due anni. Negli altri casi il diritto di grazia spetta al Governo.
 1
 
 2 Il Governo è pure competente autorità di grazia per le condanne pronunciate in base al diritto cantonale.
 3
 
-312 La decisione sulla grazia è definitiva.
+311 La decisione sulla grazia è definitiva.
 
 Art.
 
@@ -3269,15 +3270,15 @@ Organizzazione
 Le autorità competenti a istruire e giudicare le cause penali concernenti i minori sono:
 a)
 
-… 313
+… 312
 
 b)
 
-il Magistrato dei minorenni; 314
+il Magistrato dei minorenni; 313
 
 c)
 
-315 le commissioni di tribunale distrettuale quali tribunali dei minorenni
+314 le commissioni di tribunale distrettuale quali tribunali dei minorenni
 
 d)
 
@@ -3285,7 +3286,7 @@ la Camera dei minorenni del Tribunale cantonale
 
 Art.
 
-198 316
+198 315
 
 Art.
 
@@ -3293,14 +3294,14 @@ Art.
 
 Competenza
 
-1 … 317
+1 … 316
 2
 
-318 Il Magistrato dei minorenni è competente:
+317 Il Magistrato dei minorenni è competente:
 
 a)
 
-per giudicare i reati commessi da minori, se appaiono adeguati un'ammonizione (art. 22 DPMin) 319 , una
+per giudicare i reati commessi da minori, se appaiono adeguati un'ammonizione (art. 22 DPMin) 318 , una
 prestazione personale (art. 23 DPMin), una multa (art. 24 DPMin), una pena detentiva fino a tre mesi (art. 25
 DPMin) o un cumulo di queste pene (art. 33 DPMin);
 
@@ -3317,16 +3318,16 @@ DPMin).
 
 3
 
-320 Ove il Magistrato dei minorenni non sia competente a giudicare minori giusta la legge sul diritto penale minorile nel
+319 Ove il Magistrato dei minorenni non sia competente a giudicare minori giusta la legge sul diritto penale minorile nel
 
 senso del capoverso 2, la competenza di giudizio spetta alla Commissione del tribunale distrettuale quale tribunale dei
 minorenni.
-4 321 La Camera dei minorenni, costituita dal Tribunale cantonale con tre dei suoi membri, giudica gli appelli contro
+4 320 La Camera dei minorenni, costituita dal Tribunale cantonale con tre dei suoi membri, giudica gli appelli contro
 
 decisioni del Magistrato dei minorenni e delle commissioni di tribunale distrettuale quali tribunali dei minorenni.
 Art.
 
-199a 322
+199a 321
 
 Procedura in caso di mediazione
 
@@ -3345,13 +3346,13 @@ di mediazione. Il minore può essere obbligato ad assumersi una parte adeguata d
 prosegue. Esso dovrà inoltre disporre in merito alle spese della procedura di mediazione fallita.
 Art.
 
-200 323
+200 322
 
 Limiti d'età
 
 1 Per la competenza e la procedura fa stato l'età in cui è stato commesso il reato, con riserva dell'articolo 3 capoverso 2
 
-DPMin 324 .
+DPMin 323 .
 2 …
 3 …
 
@@ -3373,14 +3374,14 @@ Per questioni non regolate nelle seguenti disposizioni sulla procedura penale co
 applicano per analogia le norme della procedura penale ordinaria.
 Art.
 
-202 325
+202 324
 
 Separazione dei procedimenti
 
 I procedimenti penali concernenti i minori vanno svolti separatamente da quelli per gli adulti.
 Art.
 
-203 326
+203 325
 
 Rappresentanti legali
 
@@ -3389,13 +3390,13 @@ delle speciali ordinanze prese nel corso del procedimento. Eccezionalmente la co
 essere rimandata finché lo stadio dell'istruttoria la permetta.
 Art.
 
-204 327
+204 326
 
 Misura protettiva cautelare e carcere preventivo
 
 1 Il carcere preventivo per minori è ammesso soltanto eccezionalmente e soltanto se lo scopo perseguito con il carcere
 
-preventivo non può essere raggiunto con la disposizione di una misura protettiva cautelare (art. 5 DPMin 328 ).
+preventivo non può essere raggiunto con la disposizione di una misura protettiva cautelare (art. 5 DPMin 327 ).
 2 Il carcere preventivo (art. 6 DPMin) viene ordinato dal giudice competente per la carcerazione su proposta del
 
 Magistrato dei minorenni. Sono applicabili per analogia le disposizioni sul carcere preventivo di cui all'articolo 83 sgg.
@@ -3404,7 +3405,7 @@ della presente legge.
 
 Art.
 
-205 329
+205 328
 
 Collaborazione dei servizi sociali
 
@@ -3412,7 +3413,7 @@ Gli organi della giurisdizione penale minorile possono rivolgersi ai servizi soc
 nell'istruttoria e per consigli.
 Art.
 
-206 330
+206 329
 
 Diritto di non deporre
 
@@ -3425,21 +3426,20 @@ Art.
 
 Esclusione del pubblico
 
-331 I dibattimenti e l'emanazione di sentenze penali concernenti i minori si svolgono a porte chiuse, con riserva
+330 I dibattimenti e l'emanazione di sentenze penali concernenti i minori si svolgono a porte chiuse, con riserva
 
-dell'articolo 39 capoverso 2 DPMin 332 .
-
+dell'articolo 39 capoverso 2 DPMin 331 .
 2 Un'eventuale relazione sul dibattimento destinata alla stampa viene redatta dal Magistrato dei minorenni o dal tribunale
 
 dei minorenni. Va tralasciata la pubblicazione di nomi.
-208 333
+208 332
 
 Art.
 
 Disbrigo rapido
 
 I procedimenti concernenti i minori vanno svolti il più rapidamente possibile.
-209 334
+209 333
 
 Art.
 
@@ -3454,14 +3454,14 @@ B.
 
 Procedura per i fanciulli
 
-Art. 210 fino ad art. 214 335)
+Art. 210 fino ad art. 214 334)
 C.
 
 Procedura per gli adolescenti
 
 Art.
 
-215 336
+215 335
 
 Competenza
 
@@ -3472,7 +3472,7 @@ Magistrato dei minorenni.
 
 Art.
 
-216 337
+216 336
 
 Istruttoria
 
@@ -3482,24 +3482,24 @@ necessarie e la pena, si chiarirà la situazione personale dell'adolescente. Si 
 autorità scolastiche e agli insegnanti e, se necessario, si ordineranno perizie mediche e pedagogiche. Nell'interesse
 degli adolescenti il Magistrato dei minorenni può limitare il loro diritto di collaborare all'istruttoria e di prendere visione
 degli atti.
-2 … 338
+2 … 337
 3
 
-339 Contro le misure d'istruttoria e la disposizione di misure protettive cautelari si può presentare gravame ai sensi degli
+338 Contro le misure d'istruttoria e la disposizione di misure protettive cautelari si può presentare gravame ai sensi degli
 
 articoli 137-140.
 Art.
 
-216a 340
+216a 339
 
 Difesa
 
 L'imputato ed i suoi rappresentanti legali hanno diritto, analogamente a quanto avviene nel procedimento ordinario (art.
-76 a - 76 e, art. 102) e nell'articolo 40 DPMin 341 , di designare una persona adatta quale difensore privato o di
+76 a - 76 e, art. 102) e nell'articolo 40 DPMin 340 , di designare una persona adatta quale difensore privato o di
 pretendere la nomina di una persona adatta a difensore d'ufficio.
 Art.
 
-217 342
+217 341
 
 Causa decisa dal Magistrato dei minorenni
 
@@ -3513,7 +3513,7 @@ Procuratore pubblico. In caso di minori sotto i 15 anni, il Magistrato dei minor
 persona idonea, della comunicazione orale della decisione.
 Art.
 
-218 343
+218 342
 
 Trasmissione
 
@@ -3521,9 +3521,10 @@ Trasmissione
 
 pubblico. Quest'ultimo decide se la causa sia da sottoporre al giudizio della competente commissione di tribunale
 distrettuale quale tribunale dei minorenni oppure se l'istruttoria debba essere sospesa.
+
 2
 
-344 Fondandosi sull'ordinanza di trasmissione del Procuratore pubblico, il Magistrato dei minorenni presenta proposte
+343 Fondandosi sull'ordinanza di trasmissione del Procuratore pubblico, il Magistrato dei minorenni presenta proposte
 
 alla commissione di tribunale distrettuale quale tribunale dei minorenni. Di queste proposte vanno informati i
 rappresentanti legali e l'eventuale difensore, prima che esse siano trattate dal tribunale.
@@ -3534,24 +3535,24 @@ Art.
 Dibattimento principale dinanzi alla commissione di tribunale distrettuale quale tribunale dei
 minorenni
 
-1 345 L'adolescente viene citato a comparire personalmente e, se necessario, tradotto per il dibattimento dinanzi alla
+1 344 L'adolescente viene citato a comparire personalmente e, se necessario, tradotto per il dibattimento dinanzi alla
 
 commissione di tribunale distrettuale quale tribunale dei minorenni.
-346 Il Magistrato dei minorenni deve sostenere oralmente le sue proposte davanti al tribunale o da motivarle per iscritto.
+345 Il Magistrato dei minorenni deve sostenere oralmente le sue proposte davanti al tribunale o da motivarle per iscritto.
 I rappresentanti legali possono in ogni caso partecipare al dibattimento.
 2
 
-3 347 L'adolescente può essere escluso dal dibattimento mentre si chiarisce la sua situazione personale e durante le
+3 346 L'adolescente può essere escluso dal dibattimento mentre si chiarisce la sua situazione personale e durante le
 
 arringhe delle parti.
-4 348 Del resto si applicano per analogia le disposizioni sul dibattimento degli articoli 108 sgg.
+4 347 Del resto si applicano per analogia le disposizioni sul dibattimento degli articoli 108 sgg.
 5
 
-349 Si giudicano contemporaneamente azioni adesive solo se la pretesa è riconosciuta dai rappresentanti legali.
+348 Si giudicano contemporaneamente azioni adesive solo se la pretesa è riconosciuta dai rappresentanti legali.
 
 Art.
 
-220 350
+220 349
 
 Decisione
 
@@ -3564,26 +3565,27 @@ Art.
 
 Rimedi legali
 
-351 Contro le decisioni della commissione di tribunale distrettuale quale tribunale dei minorenni, il giudicato, i suoi
+350 Contro le decisioni della commissione di tribunale distrettuale quale tribunale dei minorenni, il giudicato, i suoi
 rappresentanti legali, il difensore e il Magistrato dei minorenni possono presentare appello alla Camera dei minorenni
 entro 20 giorni dalla comunicazione scritta.
 1
 
-2 352 Le decisioni del Magistrato dei minorenni possono essere impugnate anche dal Procuratore pubblico.
-3 353 Il presidente della Camera dei minorenni può ordinare un dibattimento d'appello orale.
+2 351 Le decisioni del Magistrato dei minorenni possono essere impugnate anche dal Procuratore pubblico.
+3 352 Il presidente della Camera dei minorenni può ordinare un dibattimento d'appello orale.
 
 Art.
 
 222
 
-Spese del procedimento
+Spese del
+procedimento
 
 1 Le spese dell'istruttoria sono a carico del Cantone. Esso anticipa anche le spese del procedimento giudiziario, per le
 
 quali d'altra parte, riservato l'articolo 209, si applicano le disposizioni degli articoli 157 sgg. di questa legge.
 2
 
-354 Qualora il minore disponga di un regolare reddito da attività lucrativa o di un patrimonio, può essere obbligato a
+353 Qualora il minore disponga di un regolare reddito da attività lucrativa o di un patrimonio, può essere obbligato a
 
 versare un adeguato contributo alle spese della procedura istruttoria.
 
@@ -3593,11 +3595,11 @@ ESECUZIONE
 
 Art.
 
-223 355
+223 354
 
 Art.
 
-224 356
+224 355
 
 Adolescenti
 
@@ -3606,47 +3608,48 @@ Adolescenti
 nei riguardi di minori. Esso può valersi della collaborazione dell'Ufficio del servizio sociale cantonale.
 2 Con riserva dell'articolo 18bis capoverso 1 seconda frase DPMin, esso è inoltre competente per la sostituzione e la
 
-soppressione delle misure giusta gli articoli 18 e 19 DPMin 357 e per la liberazione condizionale dalla detenzione giusta
+soppressione delle misure giusta gli articoli 18 e 19 DPMin 356 e per la liberazione condizionale dalla detenzione giusta
 gli articoli 28 sgg. DPMin.
 3
 
-358 Le multe spettano alla Cassa di Stato. La riscossione delle multe e delle spese addebitate è compito del Cantone.
+357 Le multe spettano alla Cassa di Stato. La riscossione delle multe e delle spese addebitate è compito del Cantone.
 
 Art.
 
-225 359
+225 358
 
 Diritti dei genitori
 
-1 Prima di ordinare misure protettive cautelari ai sensi dell'articolo 15 DPMin 360 si darà occasione di pronunciarsi ai
+1 Prima di ordinare misure protettive cautelari ai sensi dell'articolo 15 DPMin 359 si darà occasione di pronunciarsi ai
 
 genitori o ad un altro rappresentante legale.
+
 2 Il collocamento non deve contrastare con l'educazione religiosa.
 
 Art.
 
-226 361
+226 360
 
 Disposizioni generali
 
-Del resto si applicano all'esecuzione per analogia gli articoli 181 sgg. della presente legge e l'articolo 43 DPMin 362 .
+Del resto si applicano all'esecuzione per analogia gli articoli 181 sgg. della presente legge e l'articolo 43 DPMin 361 .
 IV.
 Art.
 
 Disposizioni finali
-227 363
+227 362
 
 Norme d'applicazione
 
 1 Il Gran Consiglio emana le norme necessarie per l'applicazione della presente legge, salvo le competenze riservate al
 
 Governo dalla legge o da un atto legislativo del Gran Consiglio.
-2 Il Governo stabilisce in ispecie norme per l'organizzazione e la gestione della Procura pubblica 364 , il casellario
+2 Il Governo stabilisce in ispecie norme per l'organizzazione e la gestione della Procura pubblica 363 , il casellario
 
-giudiziale 365 e la comunicazione di sentenze. 366
+giudiziale 364 e la comunicazione di sentenze. 365
 Art.
 
-228 367
+228 366
 
 Art.
 
@@ -3657,39 +3660,39 @@ Abrogazioni
 All'entrata in vigore di questa legge si abrogano:
 1.
 
-la legge sul trattamento e la punizione dei mediatori di naturalizzazioni illegali nei comuni, del 10 luglio 1828; 368
+la legge sul trattamento e la punizione dei mediatori di naturalizzazioni illegali nei comuni, del 10 luglio 1828; 367
 
 2.
 
-la legge sul foro e procedura in casi di defraudazione, del 18 luglio 1837; 369
+la legge sul foro e procedura in casi di defraudazione, del 18 luglio 1837; 368
 
 3.
 
-la legge concernete la giudicatura di trasgressioni delle leggi federali fiscali e poliziesche, del 19 ottobre 1850; 370
+la legge concernete la giudicatura di trasgressioni delle leggi federali fiscali e poliziesche, del 19 ottobre 1850; 369
 
 4.
 
-la legge sulle competenze penali in affari forestali, del 22 giugno 1861; 371
+la legge sulle competenze penali in affari forestali, del 22 giugno 1861; 370
 
 5.
 
-la legge sulla revisione delle sentenze penali, dell'8 novembre 1891; 372
+la legge sulla revisione delle sentenze penali, dell'8 novembre 1891; 371
 
 6.
 
 la legge sulle conseguenze di diritto pubblico del fallimento e del pignoramento infruttuoso, del 14 ottobre 1894/16
-novembre 1920; 373
+novembre 1920; 372
 
 7.
 
 la legge d'introduzione al codice penale svizzero e sulla procedura penale del Cantone dei Grigioni, del 2 marzo
-1941; 374
+1941; 373
 
 8.
 
 l'ordinanza del Gran Consiglio sul foro giudiziario per querele civili e penali concernenti il diritto d'autore sulle opere
 di letteratura ed arte, le patenti d'invenzione, i campioni e modelli d'arte e mestieri e la protezione delle marche di
-fabbrica e di commercio, del 22 novembre 1924. 375
+fabbrica e di commercio, del 22 novembre 1924. 374
 
 Art.
 
@@ -3703,24 +3706,24 @@ competenza e di procedura in contraddizione con quelle della presente legge, si 
 legge.
 2
 
-376 I seguenti atti normativi sono modificati come segue:
-
-Legge sulle imposte per il Cantone dei Grigioni 377
-
 1.
+
+375 I seguenti atti normativi sono modificati come segue:
+
+Legge sulle imposte per il Cantone dei Grigioni 376
 
 Art. 182a cpv. 1:
 1 Chiunque per commettere una sottrazione d'imposta ai sensi degli articoli 174-176 fa uso, a scopo d'inganno, di
 
-documenti falsi, alterati o contenutisticamente inesatti, quali libri contabili, bilanci, conti economici o certificati di
-salario e altre attestazioni di terzi, è punito con la pena detentiva fino a tre anni o con la pena pecuniaria.
+documenti falsi, alterati o contenutisticamente inesatti, quali libri contabili, bilanci, conti economici o certificati di salario e
+altre attestazioni di terzi, è punito con la pena detentiva fino a tre anni o con la pena pecuniaria.
 Art. 183 cpv. 1
 1 Chiunque, tenuto a trattenere un'imposta alla fonte, impiega a profitto proprio o di un terzo la ritenuta d'imposta, è
 
 punito con la pena detentiva fino a tre anni o con la pena pecuniaria.
-Legge statutaria sui tribunali 378
-
 2.
+
+Legge statutaria sui tribunali 377
 
 Art. 43 cpv. 3:
 3 Le pene pecuniarie e le multe inflitte dalle autorità giudiziarie spettano alla cassa del tribunale competente di prima
@@ -3728,7 +3731,7 @@ Art. 43 cpv. 3:
 istanza.
 Art.
 
-231 379
+231 378
 
 Art.
 
@@ -3739,11 +3742,11 @@ Disposizioni transitorie
 Questa legge viene applicata nel modo seguente ai procedimenti penali in esame al momento della sua entrata in vigore:
 1.
 
-380 Si trattano a norma della nuova legge i casi che si trovano in fase di istruttoria.
-
-381 I casi in esame presso tribunali e autorità scolastiche, compresi i rimedi legali, vengono conclusi da queste
+379 Si trattano a norma della nuova legge i casi che si trovano in fase di istruttoria.
 
 2.
+
+380 I casi in esame presso tribunali e autorità scolastiche, compresi i rimedi legali, vengono conclusi da queste
 
 autorità secondo le norme di legge finora vigenti.
 3.
@@ -3756,7 +3759,7 @@ Art.
 
 Entrata in vigore
 
-Il Governo fissa la data di entrata in vigore di questa legge. 382
+Il Governo fissa la data di entrata in vigore di questa legge. 381
 Note finali
 1
 
@@ -3764,9 +3767,9 @@ M del 25 apr. 1956, 237; PGC 1956, 435 e 438, PGC 1957, 52, 64, 68, 89 e 92 (1a 
 lettura); art. 230 cpv. 2 abrogato dall'art. 7 legge sul monopolio del sale del 5 mar. 1961 (testo dell'abrogato cpv. 2 in
 RC 1958, 138); art. 65 cpv. 4 modificato con decreto popolare del 24 apr. 1966 (M del 30 ago. 1965, 310; PGC 1965, 334;
 testo originario del cpv. 4 in RC 1958, 102); art. 67 cpv. 2 e art. 180 cpv. 1-3 modificati dall'art. 83 numero 4 legge sul
-Tribunale amministrativo (testo originario degli art. modificati in RC 1958 102 e 128)); parecchihi art. (vedi note)
-modificati con decreto popolare del 7 apr. 1974: M del 29 mar. 1973, 1; PGC 1973/74, 53, 59, 67 e 99 (1a lettura), 280 (2a
-lettura)
+Tribunale amministrativo, RC 1967, 339 (la LTA è stata abrogata) (testo originario degli art. modificati in RC 1958 102 e
+128); parecchi art. (vedi note) modificati con decreto popolare del 7 apr. 1974: M del 29 mar. 1973, 1; PGC 1973/74, 53,
+59, 67 e 99 (1a lettura), 280 (2a lettura)
 
 2
 
@@ -3856,8 +3859,8 @@ Abrogazione giusta decreto popolare del 7 apr. 1974, vedi nota all'ingresso
 20
 
 Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
-inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
+inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 21
 
 Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
@@ -3875,8 +3878,8 @@ inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic.
 24
 
 Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
-
 inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+
 25
 
 Abrogazione giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è
@@ -4036,7 +4039,8 @@ Cfr. l'ordinanza governativa sull'organizzazione e la gestione della Procura pub
 
 58
 
-Cfr. l'ordinanza del Gran Consiglio sulla Polizia cantonale, CSC 613.100
+Cfr. la legge sulla polizia, CSC 613.000 e l'art. 66 e segg. LGP, nonché l'art. 8 cpv. 4 e l'art. 14 dell'ordinanza
+sull'organizzazione e la gestione della Procura pubblica, CSC 350.050
 
 59
 
@@ -4184,76 +4188,77 @@ inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic.
 
 91
 
-Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
-inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+Testo giusta l'appendice alla legge sull'organizzazione giudiziaria art. 1, n. 8, AGS 2006, FUC 4643; entrato in vigore il
+1° apr. 2007
 
 92
 
-Cpv. 2 modificato dall'art. 83 numero 4 legge sul Tribunale amministrativo, CSC 370.100, vedi nota all'ingresso
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
 93
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
+Testo giusta decreto popolare del 12 mar. 2000; vidi nota all'art. 7a
 
 94
 
-Testo giusta decreto popolare del 12 mar. 2000; vidi nota all'art. 7a
+Art. riveduto il 7 apr. 1974 secondo la nota 1 a pag. 1
 
 95
 
-Art. riveduto il 7 apr. 1974 secondo la nota 1 a pag. 1
-
-96
-
 Testo giusta art. 37 legge sulla polizia; CSC 613.000
 
-97
+96
 
 Ordinanza del Gran Consiglio sulla cooperazione di medici al procedimento penale e sull'accertamento delle cause di
 decessi fuori dell'ordinario, CSC 350.070
 
-98
+97
 
 Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
 inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+
+98
+
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
 99
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
-
-100
-
 Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
 inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-101
+100
 
 Cfr. gli art. 8 cpv. 3 e 14 cpv. 2 ordinanza governativa sull'organizzazione e la gestione della Procura pubblica, CSC
-350.050, e gli art. 4-8 ordinanza del Gran Consiglio sulla Polizia cantonale, CSC 613.100
+350.050, nonché la legge sulla polizia, CSC 613.000
 
-102
+101
 
 Introduzione giusta art. 37 legge sulla polizia; CSC 613.000
 
-103
+102
 
 Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
+
+103
+
+Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 104
 
-Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
 105
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
+Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 106
 
-Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
+Intoduzione giusta l'art. 43 della legge statutaria sui tribunali, CSC 310.000
 
 107
 
-Intoduzione giusta l'art. 43 della legge statutaria sui tribunali, CSC 310.000
+Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
+inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
 108
 
@@ -4262,20 +4267,19 @@ inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic.
 
 109
 
-Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
-inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 110
 
-Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
+Introduzione giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 111
 
-Introduzione giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
+Abrogazione giusta art. 20 della legge sugli avvocati, CSC 310.100; entrata in vigore il 1° lug. 2006
 
 112
 
-Abrogazione giusta art. 20 della legge sugli avvocati, CSC 310.100; entrata in vigore il 1° lug. 2006
+Introduzione giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 113
 
@@ -4283,11 +4287,12 @@ Introduzione giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 114
 
-Introduzione giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
+Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 115
 
-Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
+Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
+inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
 116
 
@@ -4296,34 +4301,33 @@ inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic.
 
 117
 
-Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
-inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
 118
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
+Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 119
 
-Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
-
-120
-
 Vedi l'art. 9 cpv. 2 ordinanza governativa sull'organizzazione e la gestione della Procura pubblica, CSC350.050
 
-121
+120
 
 Introduzione giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è
 scaduto inutilizzato il 9 ago. 2006; posta in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-122
+121
 
 Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
-123
+122
 
 Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
 inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+
+123
+
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
 124
 
@@ -4331,7 +4335,7 @@ Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
 125
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
+Introduzione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
 126
 
@@ -4351,11 +4355,11 @@ Introduzione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
 130
 
-Introduzione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
 131
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
+Introduzione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
 132
 
@@ -4363,7 +4367,7 @@ Introduzione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
 133
 
-Introduzione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
 134
 
@@ -4371,7 +4375,7 @@ Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
 135
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
+Introduzione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
 136
 
@@ -4379,97 +4383,97 @@ Introduzione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
 137
 
-Introduzione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
-
-138
-
 Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
 inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-139
+138
 
 Introduzione giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è
 scaduto inutilizzato il 9 ago. 2006; posta in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-140
+139
 
 Testo giusta precedente capoverso 2; nuova numerazione in seguito all'introduzione del capoverso 2
 
-141
+140
 
 Introduzione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
-142
+141
 
 Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
+
+142
+
+Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
+inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
 143
 
-Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
-inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+CSC 110.100
 
 144
 
-CSC 110.100
+RS 311.0
 
 145
 
-RS 311.0
+Cfr. art. 17 cpv. 1 ordinanza governativa sull'organizzazione e la gestione della Procura pubblica, CSC 350.050
 
 146
 
-Cfr. art. 17 cpv. 1 ordinanza governativa sull'organizzazione e la gestione della Procura pubblica, CSC 350.050
+Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 147
 
-Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
+Cfr. l'art. 9 ordinanza governativa sull'organizzazione e la gestione della Procura pubblica, CSC 350.050
 
 148
 
-Cfr. l'art. 9 ordinanza governativa sull'organizzazione e la gestione della Procura pubblica, CSC 350.050
+Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 149
 
-Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
+Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
+inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
 150
 
-Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
-inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+Cfr. gli art. 17 e 18 legge statutaria sui tribunali, CSC 310.000
 
 151
 
-Cfr. gli art. 55 e 56 della presente legge
+Cfr. l'art. 9 legge sull'igiene pubblica, CSC 500.000, e l'ordinanza del Gran Consiglio sulla cooperazione di medici al
+procedimento penale e sull'accertamento delle cause di decessi fuori dell'ordinario, CSC 350.070
 
 152
 
-Cfr. l'art. 8 regolamento sanitario, CSC 500.000, e l'ordinanza del Gran Consiglio sulla cooperazione di medici al
-procedimento penale e sull'accertamento delle cause di decessi fuori dell'ordinario, CSC 350.070
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
 153
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
-
-154
-
 Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
-155
+154
 
 Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
 inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-156
+155
 
 RS 311.0
 
-157
+156
 
 RS 363
 
-158
+157
 
 Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
+
+158
+
+Introduzione giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 159
 
@@ -4481,42 +4485,43 @@ Introduzione giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 161
 
-Introduzione giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
 162
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
+Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 163
 
-Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
+Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
+inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
 164
 
-Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
-inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+CSC 320.000
 
 165
 
-CSC 320.000
+Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 166
 
-Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
-
-167
-
 Cfr. l'art. 15 ordinanza governativa sull'organizzazione e la gestione della Procura pubblica, CSC 350.050
 
-168
+167
 
 Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
 inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-169
+168
 
 Introduzione giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è
 scaduto inutilizzato il 9 ago. 2006; posta in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+
+169
+
+Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
+inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
 170
 
@@ -4530,46 +4535,45 @@ inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic.
 
 172
 
-Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
-inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
 173
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
+Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
+inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
 174
 
-Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
-inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+RS 311.0
 
 175
 
-RS 311.0
+Testo giusta art. 20 della legge sugli avvocati, CSC 310.100; entrato in vigore il 1° lug. 2006
 
 176
 
-Testo giusta art. 20 della legge sugli avvocati, CSC 310.100; entrato in vigore il 1° lug. 2006
+Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 177
 
-Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
 178
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
-
-179
-
 Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
-180
+179
 
 Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
 inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-181
+180
 
 Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
+
+181
+
+Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 182
 
@@ -4581,7 +4585,8 @@ Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 184
 
-Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
+Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
+inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
 185
 
@@ -4590,75 +4595,74 @@ inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic.
 
 186
 
-Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
-inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 187
 
-Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
+Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
+inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
 188
 
-Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
-inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+RS 311.0
 
 189
 
-RS 311.0
+Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 190
 
-Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
+Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
+inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
 191
 
-Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
-inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 192
 
-Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
+Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
+inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
 193
 
-Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
-inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+Testo giusta l'appendice alla legge sull'organizzazione giudiziaria art. 1, n. 8, AGS 2006, FUC 4643; entrato in vigore il
+1° apr. 2007
 
 194
 
-Introduzione dei capoversi da 2 a 4 giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il
-termine di referendum è scaduto inutilizzato il 9 ago. 2006; posta in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
-
-195
-
 Introduzione giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
-196
+195
 
 Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
 inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-197
+196
 
 Abrogazione della prima parte della frase giusta art. 20 della legge sugli avvocati, CSC310.100; entrata in vigore il 1°
 lug. 2006
 
-198
+197
 
 Cfr. l'art. 9 ordinanza governativa sull'organizzazione e la gestione della Procura pubblica, CSC 350.050
 
-199
+198
 
 Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
-200
+199
 
 Art. 64 sgg. CPC, CSC 320.000
 
-201
+200
 
 Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
 inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+
+201
+
+Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 202
 
@@ -4666,11 +4670,11 @@ Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 203
 
-Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
+Abrogazione giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 204
 
-Abrogazione giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
+Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 205
 
@@ -4682,43 +4686,44 @@ Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 207
 
-Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
-
-208
-
 Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3407; entrato in vigore il
 1° gen. 2007
 
-209
+208
 
 Abrogazione giusta l'art 43 legge statuaria sui tribunali, CSC 370.500; testo precedente nella RC 1974, 487 sgg.
 
-210
+209
 
 Testo e introduzione del capoverso 4 giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il
 termine di referendum è scaduto inutilizzato il 9 ago. 2006; posti in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-211
+210
 
 Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
+
+211
+
+Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
+inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
 212
 
-Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
-inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 213
 
-Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
-
-214
-
 Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
 inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-215
+214
 
 Testo giusta decreto popolare del 7 apr. 1974, vedi nota all'ingresso
+
+215
+
+Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
+inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
 216
 
@@ -4727,27 +4732,26 @@ inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic.
 
 217
 
-Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
-inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+Testo giusta decreto popolare del 7 apr. 1974, vedi nota all'ingresso
 
 218
 
-Testo giusta decreto popolare del 7 apr. 1974, vedi nota all'ingresso
-
-219
-
 Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
 inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-220
+219
 
 Abrogazione giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è
 scaduto inutilizzato il 9 ago. 2006; posta in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-221
+220
 
 Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
 inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+
+221
+
+Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 222
 
@@ -4755,34 +4759,34 @@ Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 223
 
-Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
-
-224
-
 Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
-225
+224
 
 Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
 inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-226
+225
 
 Ordinanza governativa sulle tasse e indennità delle persone cooperanti al procedimento penale e la contabilità della
 procedura penale del 16 dic. 1974, CSC 350.230
 
-227
+226
 
 Introduzione giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è
 scaduto inutilizzato il 9 ago. 2006; posta in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-228
+227
 
 Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
-229
+228
 
 Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
+
+229
+
+Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 230
 
@@ -4790,15 +4794,16 @@ Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 231
 
-Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
 232
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
+Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 233
 
-Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
+Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
+inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
 234
 
@@ -4812,8 +4817,7 @@ inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic.
 
 236
 
-Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
-inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 237
 
@@ -4821,7 +4825,8 @@ Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 238
 
-Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
+Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
+inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
 239
 
@@ -4830,21 +4835,20 @@ inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic.
 
 240
 
-Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
-inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 241
 
-Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
-
-242
-
 Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
 inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-243
+242
 
 Vedi la legge sulla responsabilità, CSC 170.050
+
+243
+
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
 244
 
@@ -4852,28 +4856,28 @@ Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
 245
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
+RS 311.0
 
 246
 
-RS 311.0
+RS 241
 
 247
 
-RS 241
-
-248
-
 Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
-249
+248
 
 Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
 inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-250
+249
 
 Cfr. gli art. 64 sgg. CPC, CSC 320.000
+
+250
+
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
 251
 
@@ -4881,44 +4885,44 @@ Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
 252
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
-
-253
-
 Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
-254
+253
 
 Abrogazione della seconda parte della frase giusta art. 20 della legge sugli avvocati, CSC310.100; entrata in vigore il
 1° lug. 2006
 
-255
+254
 
 Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
+
+255
+
+Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 256
 
-Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
 257
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
+Art. 42 sgg.CPC, CSC 320.000
 
 258
 
-Art. 42 sgg.CPC, CSC 320.000
+Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 259
 
-Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
 260
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
+RS 311.0
 
 261
 
-RS 311.0
+Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 262
 
@@ -4938,36 +4942,36 @@ Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 266
 
-Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
-
-267
-
 Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
 inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-268
+267
 
 Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
+
+268
+
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
 269
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
+Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 270
 
-Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
 271
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
+RS 922.0
 
 272
 
-RS 922.0
+CSC 740.000
 
 273
 
-CSC 740.000
+Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 274
 
@@ -4975,11 +4979,11 @@ Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 275
 
-Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
 276
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
+Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 277
 
@@ -4991,7 +4995,7 @@ Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 279
 
-Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
 280
 
@@ -5003,70 +5007,71 @@ Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
 282
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
+Testo giusta decreto popolare del 25 giu. 1995; vedi nota all'art. 141
 
 283
 
-Testo giusta decreto popolare del 25 giu. 1995; vedi nota all'art. 141
+CSC 310.000
 
 284
 
-CSC 310.000
-
-285
-
 Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
-286
+285
 
 Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3407; entrato in vigore il
 1° gen. 2007.
 
-287
+286
 
 Vedi l'ordinanza governativa concernente la riscossione di multe regolamentari sul posto, CSC 350.100
 
-288
+287
 
 Testo giusta decreto popolare del 25 giu. 1995; vedi nota all'art. 141
 
-289
+288
 
 Vedi l'ordinanza dei Gran Consiglio sulla procedura penale amministrativa, CSC 350.490
 
-290
+289
 
 Testo giusta decreto popolare del 25 giu. 1995; vedi nota all'art. 141
 
-291
+290
 
 Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
 inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-292
+291
 
 Testo e abrogazione del capoverso 3 giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il
 termine di referendum è scaduto inutilizzato il 9 ago. 2006; posti in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-293
+292
 
 Testo e introduzione del capoverso 2 giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il
 termine di referendum è scaduto inutilizzato il 9 ago. 2006; posti in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-294
+293
 
 Abrogazione giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è
 scaduto inutilizzato il 9 ago. 2006; posta in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-295
+294
 
 Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
 inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-296
+295
 
 Abrogazione giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è
 scaduto inutilizzato il 9 ago. 2006; posta in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+
+296
+
+Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
+inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
 297
 
@@ -5075,18 +5080,17 @@ inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic.
 
 298
 
-Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
-inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+Testo giusta decreto popolare del 7 apr. 1974, vedi nota all'ingresso
 
 299
 
-Testo giusta decreto popolare del 7 apr. 1974, vedi nota all'ingresso
+Vedi Concordato del 29 ottobre 2004 dei Cantoni della Svizzera orientale sull'esecuzione delle pene e delle misure,
+CSC 350.400
 
 300
 
-Vedi la convenzione dei Cantoni di Zurigo, Glarona, Sciaffusa, Appenzello Interno, Appenzello Esterno, San Gallo,
-Grigioni e Turgovia concernente l'esecuzione delle pene privative della libertà personale, delle misure secondo il
-codice penale svizzero e dei ricoveri secondo il diritto federale e cantonale, CSC 350.400
+Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
+inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
 301
 
@@ -5095,13 +5099,13 @@ inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic.
 
 302
 
-Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
-inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+Testo e abrogazione del capoverso 2 giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il
+termine di referendum è scaduto inutilizzato il 9 ago. 2006; posti in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
 303
 
-Testo e abrogazione del capoverso 2 giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il
-termine di referendum è scaduto inutilizzato il 9 ago. 2006; posti in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+Abrogazione giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è
+scaduto inutilizzato il 9 ago. 2006; posta in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
 304
 
@@ -5110,94 +5114,94 @@ scaduto inutilizzato il 9 ago. 2006; posta in vigore il 1° gen. 2007 con DG del
 
 305
 
-Abrogazione giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è
-scaduto inutilizzato il 9 ago. 2006; posta in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
-
-306
-
 Testo e abrogazione dei capoversi 2 e 3 giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105;
 il termine di referendum è scaduto inutilizzato il 9 ago. 2006; posti in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-307
+306
 
 RS 311.0
 
-308
+307
 
 Abrogazione giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è
 scaduto inutilizzato il 9 ago. 2006; posta in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-309
+308
 
 Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
-310
+309
 
 Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
 inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-311
+310
 
 RS 311.0
 
-312
+311
 
 Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3407; entrato in vigore il
 1° gen. 2007.
 
-313
+312
 
 Abrogazione giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è
 scaduto inutilizzato il 9 ago. 2006; posta in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-314
+313
 
 Cfr. l'art. 10 ordinanza governativa sull'organizzazione e la gestione della Procura pubblica, CSC 350.050
 
-315
+314
 
 Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
-316
+315
 
 Abrogazione giusta l'art. 43 legge statutaria sui tribunali, CSC 310.000; testo precedente nella RC 1974, 531
 
-317
+316
 
 Abrogazione giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è
 scaduto inutilizzato il 9 ago. 2006; posta in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-318
+317
 
 Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
 inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-319
+318
 
 RS 311.1
 
-320
+319
 
 Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
 inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-321
+320
 
 Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
-322
+321
 
 Introduzione giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è
 scaduto inutilizzato il 9 ago. 2006; posta in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-323
+322
 
 Testo e abrogazione dei capoversi 2 e 3 giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105;
 il termine di referendum è scaduto inutilizzato il 9 ago. 2006; posti in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-324
+323
 
 RS 311.1
+
+324
+
+Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
+inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
 325
 
@@ -5206,17 +5210,17 @@ inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic.
 
 326
 
-Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
-inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
-
-327
-
 Testo e introduzione del capoverso 3 giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il
 termine di referendum è scaduto inutilizzato il 9 ago. 2006; posti in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-328
+327
 
 RS 311.1
+
+328
+
+Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
+inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
 329
 
@@ -5230,13 +5234,13 @@ inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic.
 
 331
 
-Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
-inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+RS 311.1
 
 332
 
-RS 311.1
+Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
 
+inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 333
 
 Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
@@ -5244,13 +5248,12 @@ inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic.
 
 334
 
-Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
-inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+Abrogazione giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è
+scaduto inutilizzato il 9 ago. 2006; posta in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
 335
 
-Abrogazione giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è
-scaduto inutilizzato il 9 ago. 2006; posta in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 336
 
@@ -5258,12 +5261,13 @@ Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 337
 
-Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
+Abrogazione giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è
+scaduto inutilizzato il 9 ago. 2006; posta in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
 338
 
-Abrogazione giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è
-scaduto inutilizzato il 9 ago. 2006; posta in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
+inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
 339
 
@@ -5272,35 +5276,34 @@ inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic.
 
 340
 
-Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
-inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+RS 311.1
 
 341
 
-RS 311.1
+Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
+inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
 342
 
-Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
-inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+Testo giusta decreto popolare del 12 mar. 2000; nota all'art. 7a
 
 343
 
-Testo giusta decreto popolare del 12 mar. 2000; nota all'art. 7a
+Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
+inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
 344
 
-Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
-inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
 
 345
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 7a
+Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
+inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
 346
 
-Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
-inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 347
 
@@ -5308,7 +5311,8 @@ Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 348
 
-Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
+Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
+inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
 349
 
@@ -5322,8 +5326,7 @@ inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic.
 
 351
 
-Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
-inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 352
 
@@ -5331,121 +5334,122 @@ Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
 353
 
-Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
-
-354
-
 Introduzione giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è
 scaduto inutilizzato il 9 ago. 2006; posta in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-355
+354
 
 Abrogazione giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è
 scaduto inutilizzato il 9 ago. 2006; posta in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-356
+355
 
 Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
 inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+
+356
+
+RS 311.1
 
 357
 
-RS 311.1
+Testo giusta decreto popolare del 7 apr. 1974, vedi nota all'ingresso
 
 358
 
-Testo giusta decreto popolare del 7 apr. 1974, vedi nota all'ingresso
+Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
+inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
 359
 
-Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
-inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
+RS 311.1
 
 360
 
-RS 311.1
-
-361
-
 Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
 inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-362
+361
 
 RS 311.1
 
-363
+362
 
 Testo giusta decreto popolare del 7 apr. 1974; vedi nota all'ingresso
 
-364
+363
 
 Vedi l'ordinanza governativa sull'organizzazione e la gestione della Procura pubblica, CSC 350.050
 
-365
+364
 
 Vedi l'ordinanza governativa sul casellario giudiziale, il controllo delle pene e i certificati di buona condotta, CSC
 350.140
 
-366
+365
 
 Vedi l'ordinanza governativa sulla comunicazione scritta delle decisioni penali, CSC 350.250
 
-367
+366
 
 Abrogazione giusta la legge sull'adeguamento alla Costituzione cantonale di decisioni e di disposizioni d'adesione a
 concordati e accordi del 18 giu. 2005; AGS 2005; FUC_2005 e FUC_3268; entrata in vigore il 1° nov. 2005
 
-368
+367
 
 Non accolta nell'aRB e nel PDG. Testo tedesco in «Amtliche Gesetzessammlung für den Eidgenössischen Stand
 Graubünden», 5° fascicolo 1829, 110
 
-369
+368
 
 Non accolta nell'aRB e nel PDG. Testo tedesco nella «Amtliche Gesetzessammlung», Ergänzungsband 1, 57
 
-370
+369
 
 RC IV, 88; testo modificato dall'art. 175 numero 1 della legge d'introduzione al codice penale svizzero, pubblicata in
 fascicolo e ora abrogata
 
-371
+370
 
 RC III, 81
 
-372
+371
 
 RC V, 368
 
-373
+372
 
 RC VII, 772
 
-374
+373
 
 Pubblicata in fascicolo
 
-375
+374
 
 RC VIII, 72
 
-376
+375
 
 Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
 inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-377
+376
 
 CSC 720.000
 
-378
+377
 
 CSC 310.000
 
-379
+378
 
 Abrogazione giusta decreto popolare del 25 giu. 1995; vedi nota all'art. 141
+
+379
+
+Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
+inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
 380
 
@@ -5453,11 +5457,6 @@ Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105
 inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
 381
-
-Testo giusta DGC del 24 apr. 2006; M del 10 gen. 2006, 1623; PGC 2005/2006, 1105; il termine di referendum è scaduto
-inutilizzato il 9 ago. 2006; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
-
-382
 
 La LGP è entrata in vigore il lo gen. 1959 giusta DG del 20 giu. 1958; la revisione parziale del 7 apr. 1974 è entrata in
 vigore giusta DG del 24 giu. 1974 come segue: art. 141-146 (Appello) il 1o lug. 1974; gli altri art. il lo gen. 1975

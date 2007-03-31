@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.000"
 title: "Gesetz über die Strafrechtspflege"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/50936/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/50960/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9629"
 format: "pdf"
 ---
@@ -727,7 +727,7 @@ für die Verfolgung der nach kantonalem Recht strafbaren Handlungen.
 den Kanton auch bei interkantonalen Gerichtsstandskonflikten vertritt. 78
 C.
 
-Ausstand 79
+Ausstand 79)
 
 Art.
 
@@ -896,21 +896,18 @@ Ausnahmen vorsieht.
 2 Die Zuständigkeit zur Durchführung der Strafuntersuchung richtet sich nach Artikel 43 dieses Gesetzes.
 
 Art.
-1
 
-67
+67 92
 
 Strafverfolgungsbeschränkungen
 
-92 Die Mitglieder des Grossen Rates und der Regierung sind für ihre Äusserungen im Rate oder in dessen
+1 Die Mitglieder des Grossen Rates und der Regierung sowie die Präsidenten der kantonalen Gerichte sind für
 
-Kommissionen strafrechtlich nicht verfolgbar.
-2
+ihre Äusserungen im Rate oder in dessen Kommissionen strafrechtlich nicht verfolgbar.
+2 Die Mitglieder der Regierung sowie die Richter und Aktuare des Kantonsgerichts und des Verwaltungsgerichts können
 
-93 Die Mitglieder der Regierung, des Kantonsgerichts und des Verwaltungsgerichtes können für Verbrechen oder
-
-Vergehen, welche sich auf ihre Amtstätigkeit beziehen, nur mit Ermächtigung des Grossen Rates strafrechtlich verfolgt
-werden.
+für Verbrechen oder Vergehen, welche sich auf ihre Amtstätigkeit beziehen, nur mit Ermächtigung des Grossen Rates
+strafrechtlich verfolgt werden.
 Art.
 
 68
@@ -918,28 +915,28 @@ Art.
 Strafanzeige
 
 1 Jedermann kann strafbare Handlungen zur Anzeige bringen. Die Anzeigen sind an keine Form gebunden.
-2 94 Übertretungen sind dem Kreisamt des Begehungsortes, Verbrechen und Vergehen der Staatsanwaltschaft zu
+2 93 Übertretungen sind dem Kreisamt des Begehungsortes, Verbrechen und Vergehen der Staatsanwaltschaft zu
 
 verzeigen.
-3 95 Die Organe der Strafrechtspflege sind zur Entgegennahme aller Strafanzeigen verpflichtet und haben diese
+3 94 Die Organe der Strafrechtspflege sind zur Entgegennahme aller Strafanzeigen verpflichtet und haben diese
 
 unverzüglich an die zuständige Untersuchungsbehörde weiterzuleiten.
 Art.
-1
 
-69 96
+69 95
 
 Anzeigepflicht
 
-97 Für die in der Strafrechtspflege tätigen Personen besteht eine Anzeigepflicht für alle strafbaren Handlungen, von
-
+96 Für die in der Strafrechtspflege tätigen Personen besteht eine Anzeigepflicht für alle strafbaren Handlungen, von
 denen sie in ihrer amtlichen Stellung Kenntnis erhalten, für sonstige Behörden und kantonale Mitarbeiterinnen und
 Mitarbeiter, soweit sie in anderen Erlassen vorgeschrieben ist. Die Anzeigepflicht entfällt jedoch für Personen, die sich
 gemäss Artikel 90 auf das Zeugnisverweigerungsrecht berufen können.
+1
+
 2 Anzeigepflichtig sind bei Todesfällen auch Ärzte und zur Feststellung des Todes amtlich bezeichnete Personen, wenn
 
 Anzeichen für einen aussergewöhnlichen Tod vorliegen. Im übrigen regelt der Grosse Rat das Vorgehen zur Abklärung
-solcher Todesfälle durch eine besondere Verordnung. 98
+solcher Todesfälle durch eine besondere Verordnung. 97
 Art.
 1
 
@@ -947,20 +944,20 @@ Art.
 
 Strafantrag
 
-99 Ist eine Tat nur auf Antrag strafbar, so wird die Strafverfolgung erst aufgenommen, wenn ein formeller Strafantrag
+98 Ist eine Tat nur auf Antrag strafbar, so wird die Strafverfolgung erst aufgenommen, wenn ein formeller Strafantrag
 
-des nach Artikel 30 StGB 100 Antragsberechtigten vorliegt. Wer eine Strafanzeige einreicht, ist bei Antragsdelikten auf
+des nach Artikel 30 StGB 99 Antragsberechtigten vorliegt. Wer eine Strafanzeige einreicht, ist bei Antragsdelikten auf
 dieses Erfordernis aufmerksam zu machen. In Zweifelsfällen können dringliche Massnahmen schon vorher getroffen
 werden.
 2 Der Strafantrag ist bei einer der in Artikel 68 genannten Amtsstellen schriftlich einzureichen oder zu Protokoll zu geben.
 
 Vorbehalten bleibt Artikel 163.
-3 101 Zur Einreichung des Strafantrages im Sinne von Artikel 217 Absatz 2 StGB sind das kantonale Sozialamt, die
+3 100 Zur Einreichung des Strafantrages im Sinne von Artikel 217 Absatz 2 StGB sind das kantonale Sozialamt, die
 
 Kreisvormundschaftsbehörden und die Gemeindearmenpflege zuständig.
 4
 
-102 Wird ein Strafantrag zurückgezogen, so ist die Einstellungsverfügung allen Beschuldigten zuzustellen unter
+101 Wird ein Strafantrag zurückgezogen, so ist die Einstellungsverfügung allen Beschuldigten zuzustellen unter
 
 Ansetzung einer Frist von zwanzig Tagen, innerhalb welcher die Beschuldigten gegen den Rückzug im Sinne von Artikel
 33 Absatz 4 StGB Einspruch erheben können. Der Einspruch ist schriftlich bei jener Amtsstelle einzureichen, welche die
@@ -975,24 +972,23 @@ Erste Massnahmen
 
 die Spuren der Tat festzustellen und zu sichern sowie alle dringlichen Massnahmen zu treffen, um den Täter zu ermitteln
 und entfremdetes Gut sicherzustellen. Sie unterrichtet die Staatsanwaltschaft über ihre Erhebungen und die getroffenen
-Massnahmen. In schweren Fällen ist die Staatsanwaltschaft unverzüglich zu benachrichtigen. 103
-2
-
-104 Soweit dieses Gesetz keine eigenen Vorschriften enthält, finden die Bestimmungen über die polizeilichen
-
+Massnahmen. In schweren Fällen ist die Staatsanwaltschaft unverzüglich zu benachrichtigen. 102
+103 Soweit dieses Gesetz keine eigenen Vorschriften enthält, finden die Bestimmungen über die polizeilichen
 Massnahmen gemäss Artikel 9ff. des Polizeigesetzes sinngemäss auf die Tätigkeit der Kantonspolizei in der
 Strafrechtspflege Anwendung.
-3 105 An Stelle der Kantonspolizei haben nötigenfalls die Bezirksgerichtspräsidenten, die Kreispräsidenten oder die
+2
+
+3 104 An Stelle der Kantonspolizei haben nötigenfalls die Bezirksgerichtspräsidenten, die Kreispräsidenten oder die
 
 Gemeindepolizeiorgane die dringlichsten Massnahmen zu treffen, bis der zuständige Untersuchungsrichter seine
 Funktionen aufgenommen hat.
 Art.
 
-72 106
+72 105
 
 Vorläufige Festnahme
 
-1 107 Die Untersuchungsrichter und die in Artikel 71 genannten Amtspersonen sind befugt, nötigenfalls die eines
+1 106 Die Untersuchungsrichter und die in Artikel 71 genannten Amtspersonen sind befugt, nötigenfalls die eines
 
 Verbrechens oder Vergehens verdächtigen Personen vorläufig festzunehmen, wenn ein Haftgrund im Sinne von Artikel
 83 Absatz 1 gegeben erscheint. Der festnehmende Beamte erstellt unverzüglich einen schriftlichen Bericht über die
@@ -1027,7 +1023,7 @@ entziehe, so können schon bei Vornahme der ersten Erhebungen Vermögensstücke 
 Umfang von Busse und Verfahrenskosten sichergestellt werden.
 Art.
 
-74 108
+74 107
 
 Übertretungen
 
@@ -1041,13 +1037,13 @@ b)
 Art.
 
 Allgemeine Grundsätze für die Untersuchung
-74a 109
+74a 108
 
 Ausstand
 
 1 Staatsanwalt und Untersuchungsorgane haben in Ausstand zu treten:
 
-110 wenn sie selbst, ihr Ehegatte, ihr eingetragener Partner, ihr Schwager oder Verlobter, eine Person, mit der sie
+109 wenn sie selbst, ihr Ehegatte, ihr eingetragener Partner, ihr Schwager oder Verlobter, eine Person, mit der sie
 
 a)
 
@@ -1068,7 +1064,7 @@ sind.
 
 2
 
-111 Bestehen Zweifel an der Ausstandspflicht, so entscheidet darüber endgültig beim Staatsanwalt das vorgesetzte
+110 Bestehen Zweifel an der Ausstandspflicht, so entscheidet darüber endgültig beim Staatsanwalt das vorgesetzte
 
 Departement, bei Untersuchungsorganen der Staatsanwalt.
 3 Dringliche Massnahmen sind zu treffen, auch wenn ein Ausstandsgrund vorliegt.
@@ -1089,7 +1085,7 @@ kann.
 3 Jedenfalls sollen Beweismittel nur soweit gesammelt werden, als es zur Durchführung der Hauptverhandlungen
 
 notwendig erscheint.
-76 112
+76 111
 
 Art.
 
@@ -1113,7 +1109,7 @@ Leumundsberichte verzichtet werden.
 4 Der Angeschuldigte darf einer körperlichen Durchsuchung und erkennungsdienstlichen Behandlung unterworfen
 
 werden. Personen weiblichen Geschlechts dürfen nur von Frauen oder Ärzten durchsucht werden.
-76a 113
+76a 112
 
 Art.
 
@@ -1135,11 +1131,11 @@ c)
 
 die tatsächliche oder rechtliche Schwierigkeit der Strafsache es rechtfertigt.
 
-3 … 114
+3 … 113
 
 Art.
 
-76b 115
+76b 114
 
 Belehrung des Angeschuldigten
 
@@ -1147,7 +1143,7 @@ Der Untersuchungsrichter klärt den Angeschuldigten bei der ersten Einvernahme �
 Verteidiger beizuziehen oder die Bestellung eines amtlichen Verteidigers zu verlangen.
 Art.
 
-76c 116
+76c 115
 
 Verteidigungsrechte
 
@@ -1169,7 +1165,7 @@ Vertreter zu. Der in Untersuchungshaft stehende Angeschuldigte hat keinen Anspru
 Untersuchungshandlungen ausserhalb des Haftortes beizuwohnen.
 Art.
 
-77 117
+77 116
 
 Schweigepflicht
 
@@ -1189,11 +1185,11 @@ insbesondere wenn falsche Meldungen oder Gerüchte zu berichtigen sind, wenn sic
 aufgefordert werden soll.
 4
 
-118 Die Orientierung erfolgt in der Regel durch eine amtliche schriftliche Verlautbarung.
+117 Die Orientierung erfolgt in der Regel durch eine amtliche schriftliche Verlautbarung.
 
 5
 
-119 Auf Verlangen ist dem Vorsteher des vorgesetzten Departements über den Stand einer Untersuchung Auskunft zu
+118 Auf Verlangen ist dem Vorsteher des vorgesetzten Departements über den Stand einer Untersuchung Auskunft zu
 
 geben.
 Art.
@@ -1205,7 +1201,7 @@ Aktenverzeichnis
 Der Untersuchungsrichter führt in allen Untersuchungen ein genaues und übersichtliches Aktenverzeichnis.
 Art.
 
-79 120
+79 119
 
 Mitwirkung
 
@@ -1213,7 +1209,7 @@ Der Staatsanwalt ist berechtigt, für die Durchführung einer Untersuchung nöti
 Bezirksgerichtspräsidenten, der Kreispräsidenten und der Gemeindevorstände in Anspruch zu nehmen.
 Art.
 
-80 121
+80 120
 
 Vorladung, Vorführung, freies Geleit
 
@@ -1224,7 +1220,7 @@ Fällen telefonisch oder telegrafisch, vor.
 
 dass einer Vorladung nicht Folge geleistet würde oder wenn die Abklärung des Tatbestandes es erfordert. Der
 Vorführungsbefehl ist schriftlich auszufertigen. In dringenden Fällen kann er durch Vermittlung der Polizei mündlich
-ergehen. 122
+ergehen. 121
 3 Wenn das Ausbleiben nicht gerechtfertigt werden kann, überbindet der Untersuchungsrichter dem Vorgeladenen die
 
 durch das Ausbleiben oder durch die Vorführung entstandenen Kosten.
@@ -1242,20 +1238,20 @@ Grundlose Anzeigen und Absehen von Strafverfolgung
 den Verzeiger mit kurzer Begründung die Durchführung einer Untersuchung ab.
 2
 
-123 Ebenso kann der Staatsanwalt die Eröffnung einer Strafuntersuchung ablehnen, wenn die Voraussetzungen von
+122 Ebenso kann der Staatsanwalt die Eröffnung einer Strafuntersuchung ablehnen, wenn die Voraussetzungen von
 
-Artikel 52, 53 oder 54 StGB 124 erfüllt sind.
+Artikel 52, 53 oder 54 StGB 123 erfüllt sind.
 Art.
 1
 
-82 125
+82 124
 
 Einstellung der Untersuchung
 
-126 Gelangt der Untersuchungsrichter auf Grund seiner Erhebungen zum Schluss, dass das Vorliegen eines
+125 Gelangt der Untersuchungsrichter auf Grund seiner Erhebungen zum Schluss, dass das Vorliegen eines
 
 Straftatbestandes nicht genügend dargetan oder die Verfolgungsverjährung eingetreten ist, der Angeschuldigte
-gestorben ist oder die Voraussetzungen gemäss Artikel 52, 53 oder 54 StGB 127 erfüllt sind, so erlässt der
+gestorben ist oder die Voraussetzungen gemäss Artikel 52, 53 oder 54 StGB 126 erfüllt sind, so erlässt der
 Untersuchungsrichter eine begründete Einstellungsverfügung.
 2 Die Einstellungsverfügung ist mit den Akten dem Staatsanwalt zur Genehmigung vorzulegen. Dieser kann sie aufheben
 
@@ -1269,8 +1265,8 @@ oder die Schuld ergeben.
 c)
 Art.
 
-Untersuchungshaft 128
-83 129
+Untersuchungshaft 127
+83 128
 
 Voraussetzungen
 
@@ -1296,9 +1292,9 @@ gefährden.
 als die zu erwartende Freiheitsstrafe.
 Art.
 
-83a 130
+83a 129
 
-Ersatzmassnahmen a) Allgemeines
+Ersatzmass-nahmen a) Allgemeines
 
 1 Von Untersuchungshaft ist abzusehen oder sie ist aufzuheben, wenn und solange sich deren Zweck durch mildere
 
@@ -1331,9 +1327,9 @@ begründeten Antrag auf Anordnung der Untersuchungshaft beim Haftrichter stellen
 Behörde, bei der die Strafsache hängig ist oder zuletzt hängig war.
 Art.
 
-83b 131
+83b 130
 
-b) Sicherheitsleistung
+b) Sicherheits-leistung
 
 1 Dem Angeschuldigten kann eine Sicherheitsleistung dafür auferlegt werden, dass er sich jederzeit vor der
 
@@ -1351,7 +1347,7 @@ und Verwendung der Sicherheit entscheidet die Behörde, bei der die Strafsache h
 Deckung eines allfälligen Schadens des Opfers verwendet. Ein Überschuss fällt in die Staatskasse.
 Art.
 
-84 132
+84 131
 
 Haftanordnung a) Haftbefehl, Steckbrief
 
@@ -1368,7 +1364,7 @@ Ergreifung und Einlieferung des steckbrieflich Verfolgten mitzuwirken.
 Feststellung und Ergreifung des Täters aussetzen.
 Art.
 
-84a 133
+84a 132
 
 b) Vorprüfung
 
@@ -1383,7 +1379,7 @@ geeignete und sofort verfügbare Beweismittel sind unverzüglich abzunehmen.
 
 Art.
 
-84b 134
+84b 133
 
 c) Weiteres Vorgehen
 
@@ -1398,7 +1394,7 @@ Ersatzmassnahmen.
 Doppel des Antrages mit Begründung ist dem Angeschuldigten und seinem allfälligen Verteidiger zuzustellen.
 Art.
 
-84c 135
+84c 134
 
 Haftrichter a) Allgemeines
 
@@ -1417,7 +1413,7 @@ Ort, wo der Angeschuldigte zuerst zugeführt wird. Die für einen Angeschuldigte
 für die ganze Dauer der Untersuchung bestehen.
 Art.
 
-84d 136
+84d 135
 
 b) Verfahren
 
@@ -1436,7 +1432,7 @@ verzichten. In diesem Fall sowie wenn die persönliche Anwesenheit nicht nötig 
 Verfahren statt.
 Art.
 
-84e 137
+84e 136
 
 c) Entscheid
 
@@ -1455,7 +1451,7 @@ Begründung der Staatsanwaltschaft, dem Angeschuldigten und seinem Verteidiger s
 
 Art.
 
-85 138
+85 137
 
 Vollzug
 
@@ -1474,7 +1470,7 @@ Personen über die Festnahme zu benachrichtigen, soweit der Zweck der Untersuchu
 Aufsicht, mündlich oder schriftlich zu verkehren.
 Art.
 
-86 139
+86 138
 
 Haftentlassung
 
@@ -1486,7 +1482,7 @@ statt dessen dem Haftrichter die Anordnung von Ersatzmassnahmen beantragen.
 auf dessen Verlangen die Strafe oder Massnahme vor dem Urteil antreten lassen.
 Art.
 
-86a 140 Haftüberprüfung
+86a 139 Haftüberprüfung
 a) von Amtes wegen
 
 1 Ist die Untersuchungshaft länger als drei Monate oder über die gemäss Artikel 84e Absatz 1 bewilligte Dauer aufrecht
@@ -1498,7 +1494,7 @@ Monate verlängert werden.
 
 Art.
 
-86b 141
+86b 140
 
 b) auf Gesuch
 
@@ -1518,24 +1514,24 @@ Art.
 
 c) Rechtsmittel
 
-142 Der Entscheid über die Haftüberprüfung von Amtes wegen kann vom Inhaftierten oder von der Staatsanwaltschaft
+141 Der Entscheid über die Haftüberprüfung von Amtes wegen kann vom Inhaftierten oder von der Staatsanwaltschaft
 
 mit der Beschwerde gemäss Artikel 137 f. bei der Beschwerdekammer des Kantonsgerichtes angefochten werden.
 2
 
-143 Entscheide des Haftrichters über die Haftentlassung oder Ersatzmassnahmen können in gleicher Weise
+142 Entscheide des Haftrichters über die Haftentlassung oder Ersatzmassnahmen können in gleicher Weise
 
 angefochten werden, wenn die Haft oder die Massnahme mehr als drei Monate gedauert hat.
 3
 
-144 Die Beschwerdekammer holt die erforderlichen Stellungnahmen ein und entscheidet unverzüglich im schriftlichen
+143 Die Beschwerdekammer holt die erforderlichen Stellungnahmen ein und entscheidet unverzüglich im schriftlichen
 
 Verfahren.
 d)
 Art.
 
-Besondere Vorschriften für die Untersuchung 145
-87 146
+Besondere Vorschriften für die Untersuchung144
+87 145
 
 Verhör, formelle Vorschriften
 
@@ -1550,15 +1546,15 @@ einzuvernehmen.
 Bezeichnung als Angeschuldigter, Auskunftsperson oder Zeuge.
 4
 
-147 Die Aussagen sind in der Regel in einer dem Einvernommenen geläufigen Landessprache gemäss Artikel 3 der
+146 Die Aussagen sind in der Regel in einer dem Einvernommenen geläufigen Landessprache gemäss Artikel 3 der
 
-Kantonsverfassung 148 zu protokollieren. Für die Einvernahme fremdsprachiger Personen kann der
+Kantonsverfassung 147 zu protokollieren. Für die Einvernahme fremdsprachiger Personen kann der
 
-Untersuchungsrichter Übersetzer beiziehen, die im Sinne von Artikel 307 StGB 149 zur Wahrheit zu ermahnen sind und
+Untersuchungsrichter Übersetzer beiziehen, die im Sinne von Artikel 307 StGB 148 zur Wahrheit zu ermahnen sind und
 das Protokoll für die Richtigkeit der Übersetzung zu unterzeichnen haben.
 5 Kommt es zur Erhebung der Anklage, so können wesentliche Akten, die nicht in der Sprache des Gerichts abgefasst
 
-sind, auf Kosten des Staates übersetzt werden. 150
+sind, auf Kosten des Staates übersetzt werden. 149
 6 Der Untersuchungsrichter bringt dem Einvernommenen das Protokoll zur Kenntnis und lässt sich von ihm die
 
 Richtigkeit unterschriftlich bestätigen. Verweigert der Einvernommene die schriftliche Bestätigung, so werden diese
@@ -1580,7 +1576,7 @@ dem Protokoll durch Tonaufnahmegeräte festgehalten werden; eine solche Anordnun
 Beteiligten bekanntzugeben.
 Art.
 
-88 151
+88 150
 
 Verhör des Angeschuldigten
 
@@ -1616,15 +1612,15 @@ Geschädigten.
 4 Verweigert ein Zeuge ohne gesetzlichen Grund das Zeugnis, so kann er nach fruchtloser Warnung bis zu 24 Stunden
 
 in Haft genommen werden. Beharrt er auch nach Hinweis auf Artikel 292 StGB auf seiner Weigerung, wird er dem
-Strafrichter überwiesen. 152
+Strafrichter überwiesen. 151
 Art.
 1
 
-90 153
+90 152
 
 Zeugnisverweigerung
 
-154 Der Ehegatte, der eingetragene Partner oder Verlobte des Angeschuldigten, die Person, mit der er eine faktische
+153 Der Ehegatte, der eingetragene Partner oder Verlobte des Angeschuldigten, die Person, mit der er eine faktische
 
 Lebensgemeinschaft führt, sowie seine Bluts-, Adoptiv- und Stiefverwandten oder Verschwägerten bis und mit dem
 dritten Grad können das Zeugnis verweigern.
@@ -1656,9 +1652,9 @@ Sachverständige
 1 Bedarf es zur Feststellung des Sachverhaltes besonderer Kenntnisse oder Fertigkeiten, so zieht der
 
 Untersuchungsrichter Sachverständige zu.
-2 Niemand darf als Sachverständiger zugezogen werden, der als Richter abgelehnt werden könnte. 155 Abgesehen von
+2 Niemand darf als Sachverständiger zugezogen werden, der als Richter abgelehnt werden könnte. 154 Abgesehen von
 
-besonderer amtlicher Stellung, ist niemand pflichtig, einen Auftrag als Sachverständiger zu übernehmen. 156 Wer einen
+besonderer amtlicher Stellung, ist niemand pflichtig, einen Auftrag als Sachverständiger zu übernehmen. 155 Wer einen
 solchen Auftrag übernommen hat, ist gehalten, ihn zu erfüllen. Artikel 292 StGB kann angewendet werden.
 3 Der Sachverständige wird unter Hinweis auf die strafrechtlichen Folgen eines wissenschaftlich falschen Gutachtens auf
 
@@ -1671,7 +1667,7 @@ beantwortenden Fragen.
 
 Art.
 
-93 157
+93 156
 
 Gerichtsärztliche Untersuchung
 
@@ -1713,19 +1709,19 @@ Angeschuldigten befindlichen Papiere durchsucht werden.
 3 Beschlagnahmen, die das Berufsgeheimnis einer nach Artikel 90 Absatz 3 zur Zeugnisverweigerung berechtigten
 
 Personen berühren, sind unzulässig.
-4 158 Der Untersuchungsrichter ist befugt, den Bank-, Post- und Fernmeldeverkehr überwachen zu lassen, den Einsatz
+4 157 Der Untersuchungsrichter ist befugt, den Bank-, Post- und Fernmeldeverkehr überwachen zu lassen, den Einsatz
 
-von verdeckten Ermittlern und technischen Überwachungsmassnahmen im Sinne von Artikel 179bis ff. StGB 159
+von verdeckten Ermittlern und technischen Überwachungsmassnahmen im Sinne von Artikel 179bis ff. StGB 158
 anzuordnen und Beschlagnahmen zu verfügen. Voraussetzungen und Verfahren richten sich nach Bundesrecht.
 Genehmigungsbehörde im Sinne des Bundesrechtes ist der Kantonsgerichtspräsident. Dieser ist auch richterliche
-Behörde im Sinne von Artikel 7 Absatz 3 des DNA-Profil-Gesetzes 160 .
-5 161 Der Untersuchungsrichter kann grundbuchliche Verfügungen des Angeschuldigten verbieten, dessen Guthaben
+Behörde im Sinne von Artikel 7 Absatz 3 des DNA-Profil-Gesetzes 159 .
+5 160 Der Untersuchungsrichter kann grundbuchliche Verfügungen des Angeschuldigten verbieten, dessen Guthaben
 
 sperren und Vermögenswerte beschlagnahmen. Über beschlagnahmte Gegenstände wird eine Empfangsbestätigung
 ausgestellt.
 Art.
 
-95a 162
+95a 161
 
 Massnahmen gegenüber Dritten
 
@@ -1739,7 +1735,7 @@ Verbrechens oder Vergehens die Massnahme unerlässlich macht.
 Glaubwürdigkeit bestehen und ihre Aussagen für die Beurteilung von entscheidender Bedeutung sind.
 Art.
 
-95b 163
+95b 162
 
 Editionspflicht von Behörden
 
@@ -1749,7 +1745,7 @@ diese für das Strafverfahren benötigt werden. Hat das Strafverfahren ein Verbr
 so besteht diese Pflicht ohne Rücksicht auf allfällige Geheimhaltungspflichten.
 Art.
 
-95c 164
+95c 163
 
 Rückgabe beschlagnahmter Gegenstände
 
@@ -1773,8 +1769,8 @@ verfügt werden.
 e)
 Art.
 
-Abschluss der Untersuchung und Anklage 165
-97 166
+Abschluss der Untersuchung und Anklage 164
+97 165
 
 Schluss der Untersuchung
 
@@ -1788,20 +1784,20 @@ Untersuchungsrichter kann die Frist auf begründetes Gesuch erstrecken.
 3 Vom Erlass der Schlussverfügung an dürfen das Akteneinsichtsrecht des Angeschuldigten und des Verteidigers sowie
 
 das Recht des Verteidigers auf freie Aussprache mit dem Angeschuldigten nicht mehr beschränkt werden.
-4 167 Das Einsichtsrecht des Geschädigten kann auf jene Akten beschränkt werden, die für die Geltendmachung von
+4 166 Das Einsichtsrecht des Geschädigten kann auf jene Akten beschränkt werden, die für die Geltendmachung von
 
 Zivilansprüchen oder für die Beschwerdeführung gegen eine Einstellungsverfügung von Bedeutung sind. Artikel 171
-ZPO 168 bleibt vorbehalten.
+ZPO 167 bleibt vorbehalten.
 Art.
 
-98 169
+98 168
 
 Anklageerhebung
 
 1 Nach Ablauf der Aktenergänzungsfrist und allfälliger Ergänzung der Untersuchung legt der Untersuchungsrichter die
 
 Akten dem Staatsanwalt vor. Dieser entscheidet, ob Anklage zu erheben, die Untersuchung einzustellen (Art. 82) oder
-eine Ergänzung der Untersuchung vorzunehmen ist. 170
+eine Ergänzung der Untersuchung vorzunehmen ist. 169
 2 Wird Anklage erhoben, so verfasst die Staatsanwaltschaft eine Anklageschrift, welche enthält:
 
 a)
@@ -1822,13 +1818,13 @@ die Anträge auf Vorladung von Zeugen und Sachverständigen;
 
 e)
 
-171 Ausstandsbegehren gegen Richter und;
+170 Ausstandsbegehren gegen Richter und;
 
 f)
 
-172 die allfälligen Adhäsionsklagen.
+171 die allfälligen Adhäsionsklagen.
 
-99 173
+99 172
 
 Art.
 
@@ -1851,12 +1847,12 @@ Art.
 
 Vertretung der Anklage
 
-174 Der Staatsanwalt ist befugt, die Anklage vor allen Gerichten zu vertreten. Er kann einen Untersuchungsrichter
+173 Der Staatsanwalt ist befugt, die Anklage vor allen Gerichten zu vertreten. Er kann einen Untersuchungsrichter
 
 damit beauftragen.
 2
 
-175 Die Anklage wird mündlich vertreten, wenn die Staatsanwaltschaft oder der Gerichtspräsident es für erforderlich
+174 Die Anklage wird mündlich vertreten, wenn die Staatsanwaltschaft oder der Gerichtspräsident es für erforderlich
 
 halten.
 3 Wird die Anklage nicht mündlich vertreten, so ergänzt die Staatsanwaltschaft die Anklageschrift durch einen
@@ -1869,7 +1865,7 @@ Art.
 Prozessleitung
 
 1 Der Präsident ist vom Eingang der Anklageschrift an für das weitere Verfahren zuständig.
-2 176 Er kann die Untersuchung ergänzen oder damit die Staatsanwaltschaft beauftragen. Er verfügt auch, ob eine
+2 175 Er kann die Untersuchung ergänzen oder damit die Staatsanwaltschaft beauftragen. Er verfügt auch, ob eine
 
 verhängte Untersuchungshaft aufgehoben werden soll oder ob der Angeklagte in Sicherheitshaft zu nehmen ist. Statt
 dessen kann er Ersatzmassnahmen anordnen. Artikel 83a und 83b sind sinngemäss anwendbar.
@@ -1888,14 +1884,14 @@ wenn die Anklage vor Gericht mündlich vertreten wird,
 
 b)
 
-177 wenn die Anklage eine Freiheitsstrafe von mehr als zwei Jahren oder eine Massnahme im Sinne der Artikel 59,
+176 wenn die Anklage eine Freiheitsstrafe von mehr als zwei Jahren oder eine Massnahme im Sinne der Artikel 59,
 
-60, 61 und 64 StGB 178 beantragt oder
+60, 61 und 64 StGB 177 beantragt oder
 c)
 2
 
 wenn die tatsächliche oder rechtliche Schwierigkeit des Falles es rechtfertigt.
-179 Als amtliche Verteidiger können nur Anwältinnen oder Anwälte, welche im kantonalen Anwaltsregister eingetragen
+178 Als amtliche Verteidiger können nur Anwältinnen oder Anwälte, welche im kantonalen Anwaltsregister eingetragen
 
 sind oder Freizügigkeit nach dem BGFA geniessen sowie deren Rechtspraktikantinnen und Rechtspraktikanten bestellt
 werden. Die freigewählten Verteidiger müssen handlungsfähig sein, in bürgerlichen Ehren und Rechten stehen und
@@ -1904,7 +1900,7 @@ einen guten Leumund geniessen.
 
 Art.
 
-103 180
+103 179
 
 Anträge auf Aktenergänzung
 
@@ -1976,7 +1972,7 @@ Art.
 Öffentlichkeit der Verhandlung
 
 1 Die Hauptverhandlung ist öffentlich.
-2 181 Enthält das Bundesrecht keine Vorschriften, so kann die Öffentlichkeit durch den Gerichtspräsidenten
+2 180 Enthält das Bundesrecht keine Vorschriften, so kann die Öffentlichkeit durch den Gerichtspräsidenten
 
 ausgeschlossen werden, wenn eine Gefährdung der Sittlichkeit oder der öffentlichen Ordnung zu befürchten oder der
 Ausschluss zur Wahrung der Persönlichkeitsrechte des Angeklagten oder Dritter geboten ist.
@@ -1984,7 +1980,7 @@ Ausschluss zur Wahrung der Persönlichkeitsrechte des Angeklagten oder Dritter g
 
 Art.
 
-108 182
+108 181
 
 Leitung der Verhandlung, Sitzungspolizei
 
@@ -1999,7 +1995,7 @@ geordneten Gerichtsbetriebes, ob und wieweit Ton-, Bild- und Filmaufnahmen von A
 Prozessbeteiligten zuzulassen sind. Während der Verhandlungen im Gerichtssaal sind sie auf jeden Fall verboten.
 3
 
-183 Das Gericht kann Verstösse gegen diese Vorschriften mit einer Ordnungsbusse bis zu 1 000 Franken bestrafen.
+182 Das Gericht kann Verstösse gegen diese Vorschriften mit einer Ordnungsbusse bis zu 1 000 Franken bestrafen.
 
 Art.
 
@@ -2007,7 +2003,7 @@ Art.
 
 Ausstand von Richtern, Legitimation vorgeladener Personen
 
-1 184 Der Präsident lässt zu Beginn der Verhandlungen über Ausstandsbegehren nach Anhörung der Parteien
+1 183 Der Präsident lässt zu Beginn der Verhandlungen über Ausstandsbegehren nach Anhörung der Parteien
 
 entscheiden.
 2 Sodann stellt der Präsident fest, ob die vorgeladenen Personen vor Gericht erschienen sind. Gegen Ausgebliebene
@@ -2015,7 +2011,7 @@ entscheiden.
 kann ein Vorführungsbefehl ergehen.
 Art.
 
-110 185
+110 184
 
 Prüfung der Zuständigkeit
 
@@ -2105,7 +2101,7 @@ Soweit Akten im Verlaufe der Verhöre nicht bekanntgegeben oder verlesen worden 
 Anklagevertreter und der Verteidiger verlangen, dass sie verlesen werden.
 Art.
 
-117 186
+117 185
 
 Anträge auf Ergänzung des Beweismaterials
 
@@ -2138,7 +2134,7 @@ Verlangen der Verteidigung auch zu geschehen, wenn die vertagte Hauptverhandlung
 aufgenommen worden ist.
 Art.
 
-119 187
+119 186
 
 Vorträge der Parteien
 
@@ -2168,7 +2164,7 @@ Ausnahmebestimmungen
 
 Art.
 
-121 188
+121 187
 
 Massnahmen gegen Schuldunfähige
 
@@ -2176,14 +2172,14 @@ Beantragt der Staatsanwalt Massnahmen gegenüber einem schuldunfähigen Täter u
 Verteidiger beigezogen, so bestellt ihm der Präsident einen amtlichen Verteidiger.
 Art.
 
-122 189
+122 188
 
 Dispensation des Angeklagten
 
 1 Dem einer Übertretung Angeklagten ist das persönliche Erscheinen zur Hauptverhandlung freigestellt.
 2
 
-190 Lautet die Anklage auf ein Vergehen oder ein Verbrechen und wird eine Freiheitsstrafe von nicht mehr als sechs
+189 Lautet die Anklage auf ein Vergehen oder ein Verbrechen und wird eine Freiheitsstrafe von nicht mehr als sechs
 
 Monaten, eine Geldstrafe bis zu 180 Tagessätzen oder gemeinnützige Arbeit bis zu 720 Stunden oder eine Verbindung
 dieser Strafen beantragt, so kann der Angeklagte auf schriftliches Gesuch durch den Gerichtspräsidenten vom
@@ -2195,7 +2191,7 @@ beurteilt oder ob der Angeklagte vorgeführt werden soll.
 Abwesenheitsurteil gilt.
 Art.
 
-123 191
+123 190
 
 Verfahren gegen Abwesende
 
@@ -2244,10 +2240,10 @@ schuldig sei.
 Überzeugung.
 3
 
-192 Wer als Angeklagter vor Gericht gestellt ist, muss entweder verurteilt oder freigesprochen werden. Vorbehalten
+191 Wer als Angeklagter vor Gericht gestellt ist, muss entweder verurteilt oder freigesprochen werden. Vorbehalten
 
 bleibt die Vertagung gemäss Artikel 118 sowie die Einstellung des Verfahrens, wenn sich die Verurteilung aus
-prozessrechtlichen Gründen als unzulässig erweist oder die Voraussetzungen gemäss Artikel 52, 53 oder 54 StGB 193
+prozessrechtlichen Gründen als unzulässig erweist oder die Voraussetzungen gemäss Artikel 52, 53 oder 54 StGB 192
 erfüllt sind.
 4 Das Gericht ist an die rechtliche Beurteilung des Tatbestandes, welcher der Anklage zugrunde liegt, nicht gebunden.
 
@@ -2270,11 +2266,11 @@ Berücksichtigung der Milderungs- und Schärfungsgründe zu bestimmen.
 
 Art.
 
-127 194
+127 193
 
 Urteilseröffnung
 
-195 Das Urteil wird den Verfahrensbeteiligten in öffentlicher Sitzung im Dispositiv und unter Mitteilung der wesentlichen
+194 Das Urteil wird den Verfahrensbeteiligten in öffentlicher Sitzung im Dispositiv und unter Mitteilung der wesentlichen
 Erwägungen mündlich eröffnet. Von dieser Regel darf nur in Ausnahmefällen nach Anhörung der Verfahrensbeteiligten
 auf Grund eines Gerichtsbeschlusses abgewichen werden. Das Urteil ist in jedem Fall innert 48 Stunden seit
 Urteilsfällung oder mündlicher Eröffnung im Dispositiv schriftlich mitzuteilen.
@@ -2285,7 +2281,7 @@ Urteilsfällung oder mündlicher Eröffnung im Dispositiv schriftlich mitzuteile
 werden kann oder ob er in Sicherheitshaft zu nehmen ist.
 Art.
 
-128 196
+128 195
 
 Inhalt des Urteils
 
@@ -2308,7 +2304,7 @@ Entscheidungsgründe;
 
 d)
 
-197 den Urteilsspruch (Schuld- und Straf- beziehungsweise Freispruch, gegebenenfalls Massnahmen, Entscheid
+196 den Urteilsspruch (Schuld- und Straf- beziehungsweise Freispruch, gegebenenfalls Massnahmen, Entscheid
 
 über allfällige Zivilansprüche, Zuteilung der Verfahrens- und Vollzugskosten, Rechtsmittelbelehrung und
 Mitteilung);
@@ -2324,19 +2320,21 @@ g)
 2
 
 das Datum der schriftlichen Urteilsmitteilung.
-198 Die Bezirksgerichte und ihre Ausschüsse können ein Urteil unter Darstellung des Sachverhaltes ohne die
+
+197 Die Bezirksgerichte und ihre Ausschüsse können ein Urteil unter Darstellung des Sachverhaltes ohne die
 
 Entscheidgründe erlassen, wenn der Angeklagte den ihm in der Anklageschrift vorgeworfenen Sachverhalt eingestanden
 hat und im Sinne der eingeklagten Tatbestände entschieden wird. Angeklagter, Staatsanwalt oder Adhäsionskläger
-können innert zwanzig Tagen seit der schriftlichen Mitteilung des Urteils ein vollständig begründetes Urteil verlangen.
-Wird innert dieser Frist keine schriftliche Begründung verlangt, erwächst das Urteil in Rechtskraft.
+können innert zehn Tagen seit der schriftlichen Mitteilung ein vollständig begründetes Urteil verlangen, soweit das
+Bundesrecht nicht eine andere Frist vorschreibt. Wird innert dieser Frist keine schriftliche Begründung verlangt, erwächst
+das Urteil in Rechtskraft.
 3 Im Verfahren gegen Abwesende (Art. 123) ist stets ein vollständig begründetes Urteil zu erlassen.
 4 Verlangt ausschliesslich der Adhäsionskläger eine vollständige Begründung, so kann sich diese auf die mit seinen
 
 Ansprüchen im Zusammenhang stehenden Erwägungen beschränken.
 Art.
 
-128a 199
+128a 198
 
 Mitteilung und Rechtskraft des Urteils
 
@@ -2346,7 +2344,7 @@ der Urteilsfällung in Sicherheitshaft genommen, so ist den Parteien und der Vol
 schriftliches Urteilsdispositiv zuzustellen.
 2
 
-200 Die Rechtsmittelfristen laufen erst von der Zustellung des schriftlichen Urteils an. Ein Begehren um schriftliche
+199 Die Rechtsmittelfristen laufen erst von der Zustellung des schriftlichen Urteils an. Ein Begehren um schriftliche
 
 Begründung gemäss Artikel 128 Absatz 2 hemmt die Rechtskraft und die Rechtsmittelfrist läuft erst von der Zustellung
 des begründeten Urteils an.
@@ -2365,8 +2363,8 @@ Stellung des Geschädigten im Untersuchungsverfahren
 
 1 Dem durch eine strafbare Handlung Geschädigten wird nach Schluss der Untersuchung Gelegenheit gegeben, in die
 
-Akten Einsicht zu nehmen und innert zehn Tagen Beweisanträge zu stellen. 201 Für die Beschaffung des beantragten
-Beweismaterials hat der Geschädigte auf Verlangen Kostenvorschüsse zu leisten. 202
+Akten Einsicht zu nehmen und innert zehn Tagen Beweisanträge zu stellen. 200 Für die Beschaffung des beantragten
+Beweismaterials hat der Geschädigte auf Verlangen Kostenvorschüsse zu leisten. 201
 2 Hält der Untersuchungsrichter die Anträge als zu weitgehend und mit den Zwecken der Strafuntersuchung nicht
 
 vereinbar, sind sie insbesondere nach seiner Auffassung für den normalen Gang der Untersuchung hindernd oder
@@ -2377,7 +2375,7 @@ schriftlich mitzuteilen.
 behandelt. Eine Vertröstung ist vom Angeschuldigten nicht zu leisten.
 Art.
 
-130 203
+130 202
 
 Adhäsionsklage
 
@@ -2393,7 +2391,7 @@ Staatsanwaltschaft einzureichen, die sie dem zuständigen Gericht übermittelt.
 des Gerichtes als Adhäsionsklage zu Protokoll gegeben werden.
 4 Mit der Formulierung des Anspruchs, welche den Leitschein gemäss Zivilprozessordnung ersetzt, tritt die
 
-Streitanhängigkeit im Sinne der Zivilprozessordnung ein. 204
+Streitanhängigkeit im Sinne der Zivilprozessordnung ein. 203
 Art.
 
 131
@@ -2407,7 +2405,6 @@ Frist, innert welcher er hiezu Stellung nehmen und Aktenergänzung beantragen ka
 3 Wird die Aktenergänzung vom Präsidenten abgelehnt, kann der Angeklagte bei der Hauptverhandlung seinen Antrag
 
 wieder aufnehmen. Erkennt das Gericht, dass die beantragte Aktenergänzung unerlässlich sei, oder kommt es zum
-
 Schluss, dass die Strafakten für die abschliessende Beurteilung des Zivilpunktes nicht ausreichen, wird die
 Adhäsionsklage an den ordentlichen Richter verwiesen. Hält dagegen das Gericht die Akten für die Beurteilung des
 Zivilpunktes als ausreichend, so entscheidet es auch über die Zivilforderung ohne Rücksicht auf den Streitwert.
@@ -2432,10 +2429,10 @@ Art.
 
 Weiterzug der Adhäsionsklage
 
-205 Entscheide der Bezirksgerichte und ihrer Ausschüsse über Adhäsionsklagen können durch Berufung (Art. 141-146)
+204 Entscheide der Bezirksgerichte und ihrer Ausschüsse über Adhäsionsklagen können durch Berufung (Art. 141-146)
 
 an die Berufungsinstanz weitergezogen werden, die darüber ohne Parteivortritt entscheidet.
-2 206 Wird ein Urteil im Strafpunkt angefochten, so ist dem Zivilkläger Gelegenheit zu einer schriftlichen Vernehmlassung
+2 205 Wird ein Urteil im Strafpunkt angefochten, so ist dem Zivilkläger Gelegenheit zu einer schriftlichen Vernehmlassung
 
 zu geben. Er ist auch zur Anschlussberufung berechtigt. Findet eine mündliche Berufungsverhandlung statt (Art. 144
 Abs. 1), so stehen ihm die gleichen Rechte wie im erstinstanzlichen Verfahren zu.
@@ -2462,7 +2459,7 @@ Frist das Rechtsmittel eingelegt werden kann.
 142) hinzuweisen.
 Art.
 
-135 207
+135 206
 
 Mängel
 
@@ -2472,9 +2469,9 @@ Art.
 b)
 Art.
 
-136 208
+136 207
 Die Beschwerde
-137 209
+137 208
 
 Beschwerde gegen Untersuchungsorgane
 
@@ -2482,7 +2479,7 @@ Gegen Amtshandlungen der im Untersuchungsverfahren tätigen Organe kann beim Sta
 Rechtswidrigkeit oder Unangemessenheit Beschwerde geführt werden.
 Art.
 
-138 210
+138 209
 
 Beschwerde gegen den Staatsanwalt
 
@@ -2492,7 +2489,7 @@ Beschwerdekammer des Kantonsgerichtes Beschwerde geführt werden, soweit der Wei
 Bestimmungen dieses Gesetzes ausdrücklich ausgeschlossen ist.
 Art.
 
-139 211
+139 210
 
 Legitimation und Verfahren
 
@@ -2503,15 +2500,16 @@ Ablehnungs- und Einstellungsverfügungen (Art. 81 und 82) beschweren.
 2 Die Beschwerde ist innert zwanzig Tagen, seit der Betroffene vom angefochtenen Entscheid Kenntnis erhalten hat,
 
 schriftlich einzureichen.
+
 3
 
-212 Im übrigen richtet sich das Verfahren, der Kostenvorschuss und die unentgeltliche Rechtspflege nach den
+211 Im übrigen richtet sich das Verfahren, der Kostenvorschuss und die unentgeltliche Rechtspflege nach den
 
 Vorschriften des Verwaltungsrechtspflegegesetzes über die Verwaltungsbeschwerde. Für die Kostentragung gelten die
 Bestimmungen dieses Gesetzes (Art. 154–161).
 Art.
 
-140 213
+140 212
 
 c)
 
@@ -2519,7 +2517,7 @@ Die Berufung
 
 Art.
 
-141 214
+141 213
 
 Zulässigkeit
 
@@ -2541,11 +2539,11 @@ unmittelbar Betroffene berechtigt.
 Art.
 1
 
-142 215
+142 214
 
 Berufungsschrift
 
-216 Die Berufung ist innert zwanzig Tagen seit der schriftlichen Eröffnung des Entscheides bei der Berufungsinstanz in
+215 Die Berufung ist innert zwanzig Tagen seit der schriftlichen Eröffnung des Entscheides bei der Berufungsinstanz in
 
 dreifacher Ausfertigung, unter Beilage des angefochtenen Entscheides, einzureichen. Sie ist zu begründen und hat
 darzutun, welche Mängel des erstinstanzlichen Entscheides oder Gerichtsverfahrens gerügt werden und ob das ganze
@@ -2557,7 +2555,7 @@ kurze Frist zur Behebung des Mangels mit der Androhung, dass sonst auf die Beruf
 
 Art.
 
-143 217
+143 216
 
 Schriftenwechsel
 
@@ -2575,48 +2573,47 @@ und der Vorinstanz zur Stellungnahme unterbreitet.
 4 Umfasst der angefochtene Entscheid einen Adhäsionsanspruch, so findet Artikel 133 Absatz 2 Anwendung.
 
 Art.
+1
 
 144
 
 Verfahren
 
-218 Der Kantonsgerichtspräsident führt von Amtes wegen oder auf Antrag eine mündliche Berufungsverhandlung
-durch, wenn die persönliche Befragung des Angeklagten für die Beurteilung der Streitsache wesentlich ist.
-1
+217 Der Kantonsgerichtspräsident führt von Amtes wegen oder auf Antrag eine mündliche Berufungsverhandlung
 
-2 219 Auf die Berufungsverhandlung finden unter Vorbehalt der nachfolgenden abweichenden Bestimmungen die
+durch, wenn die persönliche Befragung des Angeklagten für die Beurteilung der Streitsache wesentlich ist.
+2 218 Auf die Berufungsverhandlung finden unter Vorbehalt der nachfolgenden abweichenden Bestimmungen die
 
 Vorschriften dieses Gesetzes über das Gerichtsverfahren (Art. 100 ff.) sinngemäss Anwendung.
 3
 
-220 Findet keine mündliche Berufungsverhandlung statt, so trifft die Berufungsinstanz ihren Entscheid ohne
+219 Findet keine mündliche Berufungsverhandlung statt, so trifft die Berufungsinstanz ihren Entscheid ohne
 
 Parteivortritt auf Grund der Akten.
 Art.
-1
 
 145
 
 Besondere Verfahrensvorschriften
 
-221 Die Berufung oder die Anschlussberufung kann bis zum Schluss der Berufungsverhandlung (Art. 144 Abs. 1 und 2)
-
+220 Die Berufung oder die Anschlussberufung kann bis zum Schluss der Berufungsverhandlung (Art. 144 Abs. 1 und 2)
 beziehungsweise bis zur Behandlung der Berufung durch die Berufungsinstanz (Art. 144 Abs. 3) zurückgezogen werden.
 Die Anschlussberufung fällt dahin, wenn die Berufung zurückgezogen oder unzulässig erklärt wird.
+1
 
-2 222 Stellt der Verurteilte oder der Adhäsionskläger neue Beweisanträge, die schon im erstinstanzlichen Verfahren
+2 221 Stellt der Verurteilte oder der Adhäsionskläger neue Beweisanträge, die schon im erstinstanzlichen Verfahren
 
 hätten vorgebracht werden können, so sind ihm in der Regel die sich daraus ergebenden Mehrkosten aufzuerlegen.
-223 Die Berufungsinstanz kann in allen Fällen, auf Antrag oder von Amtes wegen, das Beweisverfahren ergänzen oder
+222 Die Berufungsinstanz kann in allen Fällen, auf Antrag oder von Amtes wegen, das Beweisverfahren ergänzen oder
 wiederholen. Sie kann nötigenfalls auch die Verhandlung vertagen, um die Untersuchung durch die Staatsanwaltschaft
 beziehungsweise den Bezirksgerichtspräsidenten ergänzen lassen.
 3
 
-4 … 224
+4 … 223
 
 Art.
 
-146 225
+146 224
 
 Entscheid
 
@@ -2659,7 +2656,7 @@ Die Wiederaufnahme kann vom Verurteilten, vom Staatsanwalt und nach dem Tode des
 gesetzlichen Erben verlangt werden.
 Art.
 
-149 226
+149 225
 
 Gesuch
 
@@ -2667,7 +2664,7 @@ Das Wiederaufnahmegesuch ist mit schriftlicher Begründung und unter Angabe der 
 sich das Gesuch stützt, der Behörde einzureichen, die den angefochtenen Strafentscheid in letzter Instanz gefällt hat.
 Art.
 
-150 227
+150 226
 
 Zulassung
 
@@ -2710,7 +2707,7 @@ Art.
 
 Entschädigung
 
-1 228 Wird der Verurteilte im neuen Verfahren freigesprochen oder erheblich milder bestraft, so ist ihm eine angemessene
+1 227 Wird der Verurteilte im neuen Verfahren freigesprochen oder erheblich milder bestraft, so ist ihm eine angemessene
 
 Entschädigung zu Lasten des Kantons, der Bezirks- oder Kreiskasse zuzusprechen. Das Urteil ist auf sein Verlangen in
 geeigneter Weise im Auszug zu veröffentlichen.
@@ -2726,16 +2723,16 @@ Die Verfahrenskosten
 
 Zusammensetzung der Kosten
 
-229 Die Verfahrenskosten setzen sich zusammen aus den Untersuchungs- und den Gerichtskosten. Ausgenommen
+228 Die Verfahrenskosten setzen sich zusammen aus den Untersuchungs- und den Gerichtskosten. Ausgenommen
 
 sind die Reisespesen der Staatsanwaltschaft im Untersuchungsverfahren, die zu Lasten des Kantons gehen.
 2 Die Regierung setzt in einem besonderen Tarif die Entschädigung für die im Strafverfahren mitwirkenden
 
 Gerichtspersonen, Untersuchungsorgane, Zeugen, Sachverständigen und amtlichen Verteidiger fest und regelt das
-Rechnungswesen. 230
+Rechnungswesen. 229
 3
 
-231 Bei Verzicht auf ein schriftliches begründetes Urteil (Art. 128) werden die Gerichtsgebühr beziehungsweise die -
+230 Bei Verzicht auf ein schriftliches begründetes Urteil (Art. 128) werden die Gerichtsgebühr beziehungsweise die -
 
 kosten angemessen reduziert.
 Art.
@@ -2744,31 +2741,31 @@ Art.
 
 Vorläufige Kostenübernahme
 
-1 232 Die Verfahrenskosten der in die Zuständigkeit des Kantonsgerichtes oder seines Ausschusses fallenden Straffälle,
+1 231 Die Verfahrenskosten der in die Zuständigkeit des Kantonsgerichtes oder seines Ausschusses fallenden Straffälle,
 
 die Untersuchungskosten der von der Staatsanwaltschaft geführten Untersuchungen sowie die Kosten der amtlichen
 Verteidigung übernimmt vorschussweise der Kanton.
-2 233 Die Bezirke übernehmen vorschussweise die Kosten des Gerichtsverfahrens für die von den Bezirksgerichten und
+2 232 Die Bezirke übernehmen vorschussweise die Kosten des Gerichtsverfahrens für die von den Bezirksgerichten und
 
 Bezirksgerichtsaus-schüssen beurteilten Straffälle, die Verfahrenskosten für die in die Zuständigkeit der
 Kreispräsidenten fallenden Straffälle tragen vorschussweise die Kreise.
-3 234 Vorbehalten bleiben die besonderen Bestimmungen über die Leistung von Kostenvorschüssen (Art. 123, 129, 167,
+3 233 Vorbehalten bleiben die besonderen Bestimmungen über die Leistung von Kostenvorschüssen (Art. 123, 129, 167,
 
 168).
-4 235 Die bei der Untersuchung mitwirkenden andern Ämter und Untersuchungsorgane beziehen ihre Entschädigung
+4 234 Die bei der Untersuchung mitwirkenden andern Ämter und Untersuchungsorgane beziehen ihre Entschädigung
 
 durch das urteilende Gericht oder das die Untersuchung abschliessende Amt.
-5 236 Kosten, welche nicht einem am Verfahren Beteiligten überbunden werden oder nicht erhältlich sind, trägt
+5 235 Kosten, welche nicht einem am Verfahren Beteiligten überbunden werden oder nicht erhältlich sind, trägt
 
 entsprechend der Vorschusspflicht der Kanton, die Bezirks- oder Kreiskasse.
 Art.
 1
 
-156 237
+156 236
 
 Kostentragung bei Ablehnung oder Einstellung der Untersuchung
 
-238 Bei Ablehnung oder Einstellung der Untersuchung können die Kosten dem Angeschuldigten ganz oder teilweise
+237 Bei Ablehnung oder Einstellung der Untersuchung können die Kosten dem Angeschuldigten ganz oder teilweise
 
 überbunden werden, wenn er durch ein rechtswidriges und schuldhaftes Benehmen das Verfahren verschuldet oder
 dessen Durchführung erschwert hat.
@@ -2781,7 +2778,7 @@ Kosten der Verteidigung können dem Angeschuldigten oder Dritten ganz oder teilw
 Voraussetzungen von Absatz 1 oder 2 gegeben sind.
 Art.
 
-157 239
+157 238
 
 Kostentragung bei Freispruch oder Einstellung des Verfahrens
 
@@ -2803,11 +2800,11 @@ vom Gericht nur wegen eines Teils der eingeklagten Tatbestände verurteilt, werd
 Verfahrenskosten in der Regel nur teilweise überbunden.
 3
 
-240 Die Kosten der Untersuchungshaft werden den Vollzugskosten gleichgestellt.
+239 Die Kosten der Untersuchungshaft werden den Vollzugskosten gleichgestellt.
 
 Art.
 
-159 241
+159 240
 
 Besondere Fälle
 
@@ -2831,7 +2828,7 @@ zivilrechtlicher Ansprüche erleichtert hat.
 
 Art.
 
-160 242
+160 241
 
 Kosten im Rechtsmittelverfahren
 
@@ -2841,21 +2838,21 @@ Rechtsmittelverfahrens.
 2 Die Rechtsmittelinstanz kann aus Billigkeitsgründen die Kosten ganz oder teilweise auf die Staatskasse nehmen.
 3
 
-243 Wird eine Rechtsmitteleingabe gutgeheissen, so entscheidet das Gericht über die Kostenverteilung zwischen dem
+242 Wird eine Rechtsmitteleingabe gutgeheissen, so entscheidet das Gericht über die Kostenverteilung zwischen dem
 
 Obsiegenden, dem Staat, der ersten Instanz und dem Unterliegenden.
-244 Die Rechtsmittelinstanz kann dem Obsiegenden eine aussergerichtliche Entschädigung zulasten des
+243 Die Rechtsmittelinstanz kann dem Obsiegenden eine aussergerichtliche Entschädigung zulasten des
 Unterliegenden, der Vorinstanz oder des Staates zusprechen.
 4
 
 Art.
 1
 
-161 245
+161 244
 
 Entschädigungspflicht des Staates
 
-246 Wird der Angeschuldigte freigesprochen, wird das gegen ihn geführte Verfahren eingestellt oder erweist sich eine
+245 Wird der Angeschuldigte freigesprochen, wird das gegen ihn geführte Verfahren eingestellt oder erweist sich eine
 
 ihm gegenüber durchgeführte Zwangsmassnahme als ungerechtfertigt, so ist ihm auf sein Begehren eine durch den
 Staat auszurichtende Entschädigung (Schadenersatz, Genugtuung) für Nachteile zuzusprechen, die er durch
@@ -2865,7 +2862,7 @@ rechtswidriges und schuldhaftes Verhalten die Untersuchung veranlasst oder ersch
 3 Der Staat kann auf Drittpersonen Rückgriff nehmen, die den Entschädigungsfall vorsätzlich oder grobfahrlässig
 
 verursacht haben. Für den Rückgriff auf die im Strafverfahren als öffentliche Organe mitwirkenden Personen finden die
-Bestimmungen über die Verantwortlichkeit der Behörden und Beamten Anwendung. 247
+Bestimmungen über die Verantwortlichkeit der Behörden und Beamten Anwendung. 246
 
 3.
 
@@ -2873,21 +2870,21 @@ BESONDERE VERFAHREN
 
 A.
 
-Das Verfahren bei Vergehen gegen die Ehre und unlauterem Wettbewerb 248
+Das Verfahren bei Vergehen gegen die Ehre und unlauterem Wettbewerb247 )
 
 Art.
 
-162 249
+162 248
 
 Geltungsbereich
 
-Bei Vergehen gegen die Ehre (Art. 173–177 StGB 250 ) und unlauterem Wettbewerb (Art. 23 ff. des Bundesgesetzes
-über den unlauteren Wettbewerb 251 ) richtet sich das Verfahren, mit Ausnahme der Ehrverletzung gegenüber
+Bei Vergehen gegen die Ehre (Art. 173–177 StGB 249 ) und unlauterem Wettbewerb (Art. 23 ff. des Bundesgesetzes
+über den unlauteren Wettbewerb 250 ) richtet sich das Verfahren, mit Ausnahme der Ehrverletzung gegenüber
 Amtspersonen (Art. 169), nach den Vorschriften dieses Abschnittes. Soweit dieser Abschnitt keine besondere Regelung
 enthält, finden die Bestimmungen über das ordentliche Verfahren entsprechende Anwendung.
 Art.
 
-163 252
+163 251
 
 Klage
 
@@ -2896,7 +2893,7 @@ Klage
 gemacht werden, einzureichen.
 2
 
-253 Mit der Klage ist eine Vertröstung von 500 Franken zu leisten. Die Vertröstungspflicht entfällt bei Verfahren gemäss
+252 Mit der Klage ist eine Vertröstung von 500 Franken zu leisten. Die Vertröstungspflicht entfällt bei Verfahren gemäss
 
 Artikel 169.
 3 Ist der Täter unbekannt, so ordnet der Kreispräsident ein polizeiliches Ermittlungsverfahren zur Feststellung des Täters
@@ -2904,7 +2901,7 @@ Artikel 169.
 oder des presserechtlich Verantwortlichen an.
 4 Zivilrechtliche Ansprüche sind mit einem schriftlich formulierten Rechtsbegehren, das an die Stelle des Leitscheins tritt,
 
-geltend zu machen. Mit der Klageeinreichung tritt die Streitanhängigkeit im Sinne der Zivilprozessordnung ein. 254
+geltend zu machen. Mit der Klageeinreichung tritt die Streitanhängigkeit im Sinne der Zivilprozessordnung ein. 253
 Art.
 
 164
@@ -2930,7 +2927,7 @@ ergänzen kann. Dem Angeschuldigten ist Gelegenheit zu geben, zur Klage schriftl
 
 Bedeutung erscheinen, und ergänzt sie von Amtes wegen durch die zur Abklärung des Tatbestandes und der Person
 des Angeschuldigten erforderlichen weiteren Erhebungen.
-3 255 Nach Abschluss der Untersuchung entscheidet der Kreispräsident, ob Anklage zu erheben oder die Untersuchung
+3 254 Nach Abschluss der Untersuchung entscheidet der Kreispräsident, ob Anklage zu erheben oder die Untersuchung
 
 einzustellen ist. Die Anklageverfügung enthält den Straftatbestand, der dem Angeklagten vorgeworfen wird, und ist
 schriftlich mitzuteilen. Damit wird das Gerichtsverfahren vor dem Bezirksgerichtsausschuss eingeleitet.
@@ -2944,7 +2941,7 @@ Entlastungsbeweis
 
 Strafklage zu beantragen. Dem Kläger wird Gelegenheit gegeben, hiegegen begründete Einrede gemäss Artikel 173
 Ziffer 3 StGB vorzubringen.
-2 256 Ist die Zulassung zum Entlastungsbeweis umstritten, so urteilt der Bezirksgerichtsausschuss hierüber in einem
+2 255 Ist die Zulassung zum Entlastungsbeweis umstritten, so urteilt der Bezirksgerichtsausschuss hierüber in einem
 
 besonderen Verfahren auf Grund der schriftlichen Parteieingaben.
 3 In der Hauptverhandlung können neue Beweismittel zur Führung des Entlastungsbeweises nur zugelassen werden,
@@ -2956,20 +2953,20 @@ Art.
 
 Besondere Verfahrensvorschriften
 
-1 257 Es wird weder ein Anklagevertreter noch ein amtlicher Verteidiger bestellt. 258
-2 259 Eine anhängige Klage kann bis zum Urteil jederzeit zurückgezogen werden. In diesem Falle ist der Kläger
+1 256 Es wird weder ein Anklagevertreter noch ein amtlicher Verteidiger bestellt. 257
+2 258 Eine anhängige Klage kann bis zum Urteil jederzeit zurückgezogen werden. In diesem Falle ist der Kläger
 
 verpflichtet, die allfällig ergangenen gerichtlichen und aussergerichtlichen Kosten vollständig zu vergüten. Den Betrag
 der letztern bestimmt im Streitfalle jener Richter, bei dem das Verfahren zuletzt hängig war.
-3 260 Zieht der Angeschuldigte seine Behauptung erst nach Einreichung der Strafklage als unwahr oder ungerechtfertigt
+3 259 Zieht der Angeschuldigte seine Behauptung erst nach Einreichung der Strafklage als unwahr oder ungerechtfertigt
 
 zurück, können ihm die Kosten ganz oder teilweise auferlegt werden.
-4 261 Der jeweils zuständige Richter kann von den Parteien in jedem Stadium des Verfahrens angemessene
+4 260 Der jeweils zuständige Richter kann von den Parteien in jedem Stadium des Verfahrens angemessene
 
 Kostenvorschüsse verlangen und dafür Frist ansetzen mit der Anordnung, dass bei deren unbenütztem Ablauf die Klage
 oder die Anträge des Angeschuldigten abgeschrieben werden. Für Unbemittelte finden die Bestimmungen der
-Zivilprozessordnung über die unentgeltliche Rechtspflege Anwendung. 262
-5 263 Der unterliegenden Partei werden die Kosten des Verfahrens und eine Prozessentschädigung an die Gegenpartei
+Zivilprozessordnung über die unentgeltliche Rechtspflege Anwendung. 261
+5 262 Der unterliegenden Partei werden die Kosten des Verfahrens und eine Prozessentschädigung an die Gegenpartei
 
 auferlegt. Von dieser Regel darf nur abgewichen werden, wenn besondere Verhältnisse dies rechtfertigen.
 Art.
@@ -2978,22 +2975,22 @@ Art.
 
 Rechtsmittel
 
-1 264 Zur Berufung sind die Parteien berechtigt. Die Berufung ist auch gegen Entscheide des Bezirksgerichtsausschusses
+1 263 Zur Berufung sind die Parteien berechtigt. Die Berufung ist auch gegen Entscheide des
 
-über die Zulassung zum Entlastungsbeweis (Art. 173 Ziff. 2 und 3 StGB 265 ) sowie gegen Einstellungsverfügungen des
-Bezirksgerichtspräsidenten gegeben. Der Kantonsgerichtspräsident kann von den Parteien angemessene
+Bezirksgerichtsausschusses über die Zulassung zum Entlastungsbeweis (Art. 173 Ziff. 2 und 3 StGB 264 ) sowie gegen
+Einstellungsverfügungen des Bezirksgerichtspräsidenten gegeben. Der Kantonsgerichtspräsident kann von den Parteien
 
-Kostenvorschüsse verlangen; Artikel 167 Absatz 4 ist sinngemäss anwendbar.
-2 266 Ein Parteienvortritt findet nicht statt. Reicht nur der Beklagte Berufung ein, so kann die im erstinstanzlichen Urteil
+angemessene Kostenvorschüsse verlangen; Artikel 167 Absatz 4 ist sinngemäss anwendbar.
+2 265 Ein Parteienvortritt findet nicht statt. Reicht nur der Beklagte Berufung ein, so kann die im erstinstanzlichen Urteil
 
 ausgefällte Strafe nicht verschärft werden.
-3 267 Gegen Untersuchungshandlungen, gegen Ablehnungs- und Einstellungsverfügungen sowie gegen Kostendekrete
+3 266 Gegen Untersuchungshandlungen, gegen Ablehnungs- und Einstellungsverfügungen sowie gegen Kostendekrete
 
 des Kreispräsidenten kann bei der Beschwerdekammer des Kantonsgerichtes Beschwerde geführt werden (Art. 138 und
 139).
 Art.
 
-169 268
+169 267
 
 Ehrverletzung gegenüber Amtspersonen
 
@@ -3030,7 +3027,7 @@ Das Strafmandatsverfahren
 
 Art.
 
-170 269
+170 268
 
 Verfahren bei Übertretungen
 
@@ -3042,14 +3039,14 @@ Art.
 
 Ablehnung oder Einstellung der Untersuchung
 
-1 270 Tritt der Kreispräsident bei Übertretungstatbeständen auf eine Strafanzeige oder einen Strafantrag nicht ein oder
+1 269 Tritt der Kreispräsident bei Übertretungstatbeständen auf eine Strafanzeige oder einen Strafantrag nicht ein oder
 
 stellt er die Untersuchung ein, so teilt er die gemäss Artikel 81 oder 82 zu treffende Verfügung dem Angeschuldigten,
 dem Geschädigten und dem Staatsanwalt mit. Der Staatsanwalt kann den Entscheid des Kreispräsidenten innert zehn
 Tagen aufheben und Weisungen für die Aufnahme beziehungsweise Fortsetzung der Untersuchung erteilen.
 2
 
-271 Nach durchgeführter Ergänzung der Untersuchung entscheidet der Kreispräsident, ob er den Fall einstellen oder
+270 Nach durchgeführter Ergänzung der Untersuchung entscheidet der Kreispräsident, ob er den Fall einstellen oder
 
 ein Strafmandat erlassen oder den Fall mit einer Anklageverfügung dem Bezirksgerichtsausschuss zur Beurteilung
 überweisen will.
@@ -3059,10 +3056,10 @@ Art.
 
 Verfahren bei Vergehen und Verbrechen
 
-1 272 In den Fällen gemäss Artikel 49 Absatz 1 litera a überweist die Staatsanwaltschaft den Fall mit einem
+1 271 In den Fällen gemäss Artikel 49 Absatz 1 litera a überweist die Staatsanwaltschaft den Fall mit einem
 
 entsprechenden Antrag dem Kreisamt, sobald sie den Tatbestand für hinreichend abgeklärt erachtet.
-2 273 Hält der Kreispräsident den Tatbestand nicht für hinreichend abgeklärt oder die Voraussetzungen zum Erlass eines
+2 272 Hält der Kreispräsident den Tatbestand nicht für hinreichend abgeklärt oder die Voraussetzungen zum Erlass eines
 
 Strafmandates aus anderen Gründen nicht für erfüllt, weist er die Akten an die Staatsanwaltschaft zurück. Ist diese mit
 der Rückweisung nicht einverstanden, kann sie die Akten innert zehn Tagen der Beschwerdekammer zum Entscheid
@@ -3073,7 +3070,7 @@ Art.
 
 Strafmandat
 
-1 274 Liegt ein Antrag der Staatsanwaltschaft gemäss Artikel 172 vor und verlangt der Kreispräsident nicht die
+1 273 Liegt ein Antrag der Staatsanwaltschaft gemäss Artikel 172 vor und verlangt der Kreispräsident nicht die
 
 Durchführung des ordentlichen Verfahrens oder erachtet er bei Übertretungen die Schuld als erwiesen, erlässt er ein
 Strafmandat.
@@ -3081,17 +3078,17 @@ Strafmandat.
 
 1.
 
-275 Schadenersatzansprüche, die vom Angeschuldigten nicht anerkannt werden, sind auf den Zivilweg zu
+274 Schadenersatzansprüche, die vom Angeschuldigten nicht anerkannt werden, sind auf den Zivilweg zu
 
-verweisen. Vorbehalten bleiben Artikel 23 des Bundesgesetzes über die Jagd 276 und Artikel 52 des kantonalen
+verweisen. Vorbehalten bleiben Artikel 23 des Bundesgesetzes über die Jagd 275 und Artikel 52 des kantonalen
 
-Jagdgesetzes 277 .
-278 An die Stelle der Rechtsmittelbelehrung tritt der Hinweis auf die Einsprachemöglichkeit.
+Jagdgesetzes 276 .
+277 An die Stelle der Rechtsmittelbelehrung tritt der Hinweis auf die Einsprachemöglichkeit.
 
 2.
 Art.
 
-174 279
+174 278
 
 Einsprache
 
@@ -3103,16 +3100,16 @@ Art.
 
 Verfahren bei Einsprache
 
-1 280 Wird fristgerecht Einsprache erhoben, so überweist der Kreispräsident bei Übertretungen die Sache dem
+1 279 Wird fristgerecht Einsprache erhoben, so überweist der Kreispräsident bei Übertretungen die Sache dem
 
 Bezirksgerichtspräsidenten. Dieser oder ein Bezirksrichter führt die Untersuchung nach den Vorschriften über das
 ordentliche Verfahren und erhebt nach deren Abschluss Anklage oder stellt das Verfahren ein. Die Anklageverfügung
 enthält den Straftatbestand, der dem Angeklagten vorgeworfen wird, und ist schriftlich mitzuteilen. Damit wird das
 Gerichtsverfahren vor dem Bezirksgerichtsausschuss eingeleitet.
-2 281 Bei Verbrechen und Vergehen überweist der Kreispräsident die Akten der Staatsanwaltschaft zur Durchführung des
+2 280 Bei Verbrechen und Vergehen überweist der Kreispräsident die Akten der Staatsanwaltschaft zur Durchführung des
 
 ordentlichen Verfahrens.
-3 282 Eine erhobene Einsprache kann bis zum Schluss der Hauptverhandlung zurückgezogen werden. Sie fällt dahin,
+3 281 Eine erhobene Einsprache kann bis zum Schluss der Hauptverhandlung zurückgezogen werden. Sie fällt dahin,
 
 wenn der Einsprecher einer Vorladung unentschuldigt keine Folge leistet. In diesem Falle können die durch die
 Einsprache verursachten Kosten dem Einsprecher überbunden werden.
@@ -3122,15 +3119,15 @@ Art.
 
 Rechtskraft
 
-1 283 Wird keine Einsprache erhoben, wird diese zurückgezogen oder fällt sie dahin, so erwächst das Strafmandat in
+1 282 Wird keine Einsprache erhoben, wird diese zurückgezogen oder fällt sie dahin, so erwächst das Strafmandat in
 
 Rechtskraft und ist gleich einem strafgerichtlichen Urteil vollziehbar.
-2 284 Der Kreispräsident beziehungsweise der Bezirksgerichtspräsident bestätigt der Staatsanwaltschaft die Rechtskraft
+2 283 Der Kreispräsident beziehungsweise der Bezirksgerichtspräsident bestätigt der Staatsanwaltschaft die Rechtskraft
 
 des Strafmandates.
 Art.
 
-176a 285
+176a 284
 
 Beschwerde
 
@@ -3147,7 +3144,7 @@ Allgemeine Grundsätze
 
 1 Die sachliche und örtliche Zuständigkeit richtet sich nach den Grundsätzen der Artikel 50 bis 54 dieses Gesetzes.
 
-286 Die Verfahrensvorschriften über den Ausstand (Art. 17 ff. GVG), 287 über die Verfahrenspolizei (Art. 65b) und über
+285 Die Verfahrensvorschriften über den Ausstand (Art. 17 ff. GVG), 286 über die Verfahrenspolizei (Art. 65b) und über
 das Zeugenverhör (Art. 89 und 90) sowie die Bestimmungen über die Verfahrenskosten (Art. 154 bis 161) sind
 sinngemäss anwendbar.
 2
@@ -3155,11 +3152,11 @@ sinngemäss anwendbar.
 Art.
 1
 
-178 288
+178 287
 
 Verfahren
 
-289 Das Verfahren vor Verwaltungsbehörden richtet sich nach dem Verwaltungsrechtspflegegesetz.
+288 Das Verfahren vor Verwaltungsbehörden richtet sich nach dem Verwaltungsrechtspflegegesetz.
 
 2 Der Anspruch auf rechtliches Gehör ist gewahrt, wenn der Angeschuldigte vor Ausfüllung einer Busse Gelegenheit zu
 
@@ -3172,10 +3169,10 @@ sowie die Rechtsmittelbelehrung enthalten.
 
 Polizeiorgane. Sie kann diese ermächtigen, auch bei anderen Übertretungen, deren Beurteilung in die Zuständigkeit
 einer Verwaltungsbehörde fällt, Bussen gegen Quittung auf der Stelle zu erheben, wenn der Betroffene damit
-einverstanden ist. Andernfalls beurteilt die zuständige Amtsstelle den Fall im ordentlichen Verfahren. 290
+einverstanden ist. Andernfalls beurteilt die zuständige Amtsstelle den Fall im ordentlichen Verfahren. 289
 Art.
 
-179 291
+179 290
 
 Strafmandatsverfahren der kantonalen Verwaltung
 
@@ -3183,14 +3180,14 @@ Strafmandatsverfahren der kantonalen Verwaltung
 
 Strafmandatsverfahren gemäss Artikel 170 ff. sinngemäss Anwendung. Der Grosse Rat regelt die Zuständigkeit zum
 
-Erlass der Strafmandate. 292
+Erlass der Strafmandate. 291
 2 Alle Einsprachen gegen Strafmandate einer kantonalen Amtsstelle behandelt das vorgesetzte Departement.
 3 Der Entscheid über die Überweisung einer Strafsache an die Staatsanwaltschaft gemäss Artikel 50 Absatz 2 dieses
 
 Gesetzes obliegt dem zuständigen Departementsvorsteher.
 Art.
 
-180 293
+180 292
 
 Rechtsmittel
 
@@ -3199,7 +3196,7 @@ Rechtsmittel
 beim Kantonsgerichtsausschuss Berufung gemäss Artikel 141 ff. einlegen.
 2
 
-294 Letztinstanzliche Strafverfügungen und Einspracheentscheide von Gemeinden, von anderen Körperschaften und
+293 Letztinstanzliche Strafverfügungen und Einspracheentscheide von Gemeinden, von anderen Körperschaften und
 
 von selbständigen Anstalten des kantonalen öffentlichen Rechtes können mit Beschwerde an das Verwaltungsgericht
 weitergezogen werden. Dieses überprüft den Entscheid in tatsächlicher und rechtlicher Hinsicht frei.
@@ -3213,11 +3210,11 @@ STRAF- UND MASSNAHMENVOLLZUG
 
 A.
 
-Vollzug der Urteile 295
+Vollzug der Urteile 294)
 
 Art.
 
-181 296
+181 295
 
 Gemeinnützige Arbeit, Freiheitsstrafen und Massnahmen
 
@@ -3231,7 +3228,7 @@ zuständigen Amtsstellen, soweit das Strafgesetzbuch oder dieses Gesetz nicht et
 
 Art.
 
-182 297
+182 296
 
 Geldstrafen und Bussen
 
@@ -3243,11 +3240,11 @@ zuständigen Gerichtsbehörden oder Verwaltungsinstanzen, denen auch der Einzug 
 oder eine Ersatzfreiheitsstrafe verfügt der örtlich zuständige Kreispräsident.
 Art.
 
-183 298
+183 297
 
 Art.
 
-183a 299
+183a 298
 
 Rechtsmittel
 
@@ -3256,11 +3253,11 @@ Staatsanwalt beim Kantonsgerichtsausschuss Berufung gemäss Artikel 141 ff. einl
 Recht eine letztinstanzliche Beurteilung durch ein kantonales Gericht erforderlich ist.
 Art.
 
-184 300
+184 299
 
 Art.
 
-185 301
+185 300
 
 Bewährungshilfe und Betreuung
 
@@ -3268,7 +3265,7 @@ Die Regierung bestimmt das Nähere über den Vollzug der Bewährungshilfe, der W
 Betreuung während des Strafverfahrens und des Straf- und Massnahmenvollzuges.
 Art.
 
-186 302
+186 301
 
 Institutionen des Straf- und Massnahmenvollzugs
 
@@ -3278,14 +3275,14 @@ Rat sorgt in eigener Kompetenz für den Bau und Unterhalt dieser Anstalten nach 
 Strafgesetzbuches und der interkantonalen Vereinbarungen.
 2
 
-303 Die Regierung trifft, mit Genehmigung des Grossen Rates, mit anderen Kantonen die im Rahmen der
+302 Die Regierung trifft, mit Genehmigung des Grossen Rates, mit anderen Kantonen die im Rahmen der
 
 interkantonalen Anstaltsplanung erforderlichen Vereinbarungen über die Mitbenützung der eigenen Anstalten und den
-Vollzug eigener Urteile in ausserkantonalen Anstalten. 304
+Vollzug eigener Urteile in ausserkantonalen Anstalten. 303
 
 Art.
 
-187 305
+187 304
 
 Verfügung über eingezogene und verfallene Gegenstände
 
@@ -3295,7 +3292,7 @@ B.
 Art.
 
 Vollzugskosten
-188 306
+188 305
 
 Freiheitsstrafen
 
@@ -3303,7 +3300,7 @@ Die Kosten des Vollzugs der Freiheitsstrafen gehen zu Lasten des Kantons. Verurt
 Verhältnissen sind im Urteil zu Beiträgen an die Vollzugskosten zu verpflichten.
 Art.
 
-189 307
+189 306
 
 Massnahmen
 
@@ -3319,19 +3316,19 @@ Nachträgliche Verfügungen
 
 Art.
 
-190 308
+190 307
 
 Art.
 
-191 309
+191 308
 
 Art.
 
-192 310
+192 309
 
 Umwandlung von Bussen
 
-1 Die Umwandlung einer Busse gemäss Artikel 106 Absatz 5 in Verbindung mit Artikel 36 Absatz 2 StGB 311 ist von der
+1 Die Umwandlung einer Busse gemäss Artikel 106 Absatz 5 in Verbindung mit Artikel 36 Absatz 2 StGB 310 ist von der
 
 Vollzugsbehörde zu beantragen. Dem Bussenschuldner ist Gelegenheit zu geben, zum Umwandlungsantrag Stellung zu
 nehmen. Der Richter kann ihn zur Verhandlung vorladen.
@@ -3340,7 +3337,7 @@ nehmen. Der Richter kann ihn zur Verhandlung vorladen.
 
 Art.
 
-193 312
+193 311
 
 D.
 
@@ -3348,20 +3345,20 @@ Begnadigung
 
 Art.
 
-194 313
+194 312
 
 1
 
 Begnadigungsbehörden
 
-314 Der Grosse Rat ist zuständig für die Begnadigung im Sinne von Artikel 381 StGB 315 , wenn der Verurteilte zu einer
+313 Der Grosse Rat ist zuständig für die Begnadigung im Sinne von Artikel 381 StGB 314 , wenn der Verurteilte zu einer
 
 Freiheitsstrafe von mehr als zwei Jahren verurteilt worden ist. In den übrigen Fällen steht das Begnadigungsrecht der
 Regierung zu.
 2 Die Regierung ist auch Begnadigungsbehörde bei Verurteilung auf Grund des kantonalen Rechtes.
 3
 
-316 Der Entscheid über die Begnadigung ist endgültig.
+315 Der Entscheid über die Begnadigung ist endgültig.
 
 Art.
 
@@ -3400,13 +3397,13 @@ Organisation
 Die Jugendstrafrechtspflege wird ausgeübt von:
 a)
 
-… 317
+… 316
 
 b)
 
-dem Jugendanwalt 318 ;
+dem Jugendanwalt 317 ;
 
-c) 319
+c) 318
 d)
 
 den Bezirksgerichtsausschüssen als Jugendgerichte;
@@ -3415,7 +3412,7 @@ der Jugendkammer des Kantonsgerichtes.
 
 Art.
 
-198 320
+198 319
 
 Art.
 
@@ -3423,14 +3420,14 @@ Art.
 
 Zuständigkeit
 
-1 … 321
+1 … 320
 2
 
-322 Der Jugendanwalt ist zuständig:
+321 Der Jugendanwalt ist zuständig:
 
 a)
 
-zur Beurteilung der von Jugendlichen begangenen strafbaren Handlungen, wenn ein Verweis (Art. 22 JStG) 323 ,
+zur Beurteilung der von Jugendlichen begangenen strafbaren Handlungen, wenn ein Verweis (Art. 22 JStG) 322 ,
 eine persönliche Leistung (Art. 23 JStG), eine Busse (Art. 24 JStG), ein Freiheitsentzug bis zu drei Monaten (Art.
 25 JStG) oder eine Verbindung dieser Strafen (Art. 33 JStG) angemessen erscheint;
 
@@ -3447,15 +3444,15 @@ die Einsetzung eines Mediators oder für die Einstellung des Verfahrens nach erf
 
 3
 
-324 Soweit die Beurteilung von Jugendlichen gemäss dem Jugendstrafgesetz nicht nach Absatz 2 dem Jugendanwalt
+323 Soweit die Beurteilung von Jugendlichen gemäss dem Jugendstrafgesetz nicht nach Absatz 2 dem Jugendanwalt
 
 obliegt, fällt sie in die Zuständigkeit des Bezirksgerichtsausschusses als Jugendgericht.
-4 325 Die vom Kantonsgericht aus drei seiner Mitglieder bestellte Jugendkammer beurteilt Berufungen gegen Entscheide
+4 324 Die vom Kantonsgericht aus drei seiner Mitglieder bestellte Jugendkammer beurteilt Berufungen gegen Entscheide
 
 des Jugendanwaltes und der Bezirksgerichtsausschüsse als Jugendgerichte.
 Art.
 
-199a 326
+199a 325
 
 Verfahren bei Mediation
 
@@ -3474,13 +3471,13 @@ Mediationsverfahrens zu befinden. Der Jugendliche kann zu einer angemessenen Kos
 Fortgang. In diesem ist auch über die Kosten des gescheiterten Mediationsverfahrens zu bestimmen.
 Art.
 
-200 327
+200 326
 
 Überschreitung der Altersgrenzen
 
 1 Zuständigkeit und Verfahren richten sich nach dem Alter zur Zeit der Begehung der strafbaren Handlung, Vorbehalten
 
-bleibt Artikel 3 Absatz 2 JStG 328 .
+bleibt Artikel 3 Absatz 2 JStG 327 .
 2 …
 3 …
 
@@ -3503,14 +3500,14 @@ Soweit die nachfolgenden Bestimmungen über das Jugendstrafverfahren keine Regel
 Vorschriften über das ordentliche Strafverfahren sinngemäss Anwendung.
 Art.
 
-202 329
+202 328
 
 Trennung des Verfahrens
 
 Das Verfahren gegen Jugendliche ist vom Strafverfahren gegen Erwachsene getrennt zu führen.
 Art.
 
-203 330
+203 329
 
 Gesetzliche Vertreter
 
@@ -3519,13 +3516,13 @@ des Verfahrens getroffenen besonderen Verfügungen zu unterrichten. Ausnahmsweis
 hinausgeschoben werden, bis der Stand der Untersuchung sie zulässt.
 Art.
 
-204 331
+204 330
 
 Vorsorgliche Anordnung von Schutzmassnahmen und Untersuchungshaft
 
 1 Die Untersuchungshaft gegenüber Jugendlichen ist nur ausnahmsweise und nur dann zulässig, wenn der Zweck der
 
-Untersuchungshaft nicht durch eine vorsorgliche Anordnung einer Schutzmassnahme (Art. 5 JStG) 332 erreicht werden
+Untersuchungshaft nicht durch eine vorsorgliche Anordnung einer Schutzmassnahme (Art. 5 JStG) 331 erreicht werden
 kann.
 2 Die Untersuchungshaft (Art. 6 JStG) wird vom Haftrichter auf Antrag des Jugendanwaltes angeordnet. Die
 
@@ -3534,7 +3531,7 @@ Bestimmungen über die Untersuchungshaft gemäss Artikel 83 ff. dieses Gesetzes 
 
 Art.
 
-205 333
+205 332
 
 Mitwirkung der Sozialdienste
 
@@ -3542,7 +3539,7 @@ Die Organe der Jugendstrafrechtspflege können die Sozialdienste des Kantons und
 der Untersuchung und zur Beratung beiziehen.
 Art.
 
-206 334
+206 333
 
 Zeugnisverweigerungsrecht
 
@@ -3556,22 +3553,22 @@ Art.
 
 Ausschluss der Öffentlichkeit
 
-335 Verhandlungen und Urteilseröffnungen im Strafverfahren gegen Jugendliche sind unter Vorbehalt von Artikel 39
+334 Verhandlungen und Urteilseröffnungen im Strafverfahren gegen Jugendliche sind unter Vorbehalt von Artikel 39
 
-Absatz 2 JStG 336 nicht öffentlich.
+Absatz 2 JStG 335 nicht öffentlich.
 2 Ein Verhandlungsbericht in der Presse wird gegebenenfalls vom Jugendanwalt oder Jugendgericht selbst erstattet. Die
 
 Veröffentlichung von Namen ist zu unterlassen.
 Art.
 
-208 337
+208 336
 
 Beschleunigung
 
 Das Verfahren gegen Jugendliche ist mit möglichster Beschleunigung durchzuführen.
 Art.
 
-209 338
+209 337
 
 Verfahrenskosten
 
@@ -3585,12 +3582,12 @@ B.
 
 Verfahren gegen Kinder
 
-Art. 210 bis Art. 214 339
+Art. 210 bis Art. 214 338
 C.
 Art.
 
 Verfahren gegen Jugendliche
-215 340
+215 339
 
 Zuständigkeit
 
@@ -3601,7 +3598,7 @@ Jugendanwalt.
 
 Art.
 
-216 341
+216 340
 
 Untersuchung
 
@@ -3611,24 +3608,24 @@ sind besonders die persönlichen Verhältnisse der Jugendlichen im Hinblick auf 
 und Strafen abzuklären. Bei den Eltern, Schulbehörden und Lehrern sind Erhebungen zu machen, wenn nötig sind
 Gutachten medizinischer und pädagogischer Sachverständiger einzuholen. Der Jugendanwalt kann im Interesse des
 Jugendlichen dessen Recht auf Mitwirkung bei der Untersuchung und auf Akteneinsicht beschränken.
-2 … 342
+2 … 341
 
-343 Gegen Untersuchungshandlungen und die vorsorgliche Anordnung von Schutzmassnahmen kann im Sinne der
+342 Gegen Untersuchungshandlungen und die vorsorgliche Anordnung von Schutzmassnahmen kann im Sinne der
 Artikel 137 bis 140 Beschwerde geführt werden.
 3
 
 Art.
 
-216a 344
+216a 343
 
 Verteidigung
 
 Der Angeschuldigte und seine gesetzlichen Vertreter sind in sinngemässer Anwendung der Bestimmungen über das
-ordentliche Verfahren (Art. 73a –76c und Art. 102) und von Artikel 40 JStG 345 berechtigt, eine geeignete Person als
+ordentliche Verfahren (Art. 73a –76c und Art. 102) und von Artikel 40 JStG 344 berechtigt, eine geeignete Person als
 privaten Verteidiger beizuziehen oder die Bestellung einer solchen als amtlichen Verteidiger zu verlangen.
 Art.
 
-217 346
+217 345
 
 Beurteilung durch den Jugendanwalt
 
@@ -3642,7 +3639,7 @@ Vertretern und dem Staatsanwalt. Bei Jugendlichen unter 15 Jahren kann der Jugen
 des Entscheides ausnahmsweise einer geeigneten Person übertragen.
 Art.
 
-218 347
+218 346
 
 Überweisung
 
@@ -3652,40 +3649,35 @@ dem Staatsanwalt. Dieser entscheidet, ob der Fall an den zuständigen Bezirksger
 Beurteilung zu überweisen oder ob die Untersuchung einzustellen ist.
 2
 
-348 Auf Grund der Überweisungsverfügung des Staatsanwalts stellt der Jugendanwalt seine Anträge beim
+347 Auf Grund der Überweisungsverfügung des Staatsanwalts stellt der Jugendanwalt seine Anträge beim
 
 Bezirksgerichtsausschuss als Jugendgericht. Den gesetzlichen Vertretern und einem allfälligen Verteidiger sind diese
 vor der Behandlung durch das Gericht zur Kenntnis zu bringen.
 Art.
-1
 
 219
 
-Hauptverhandlung vor dem Bezirksgerichtsausschuss als Jugendgericht
+Hauptverhand-lung vor dem Bezirksgerichts-ausschuss als Jugendgericht
 
-349 Zur Hauptverhandlung vor dem Bezirksgerichtsausschuss als Jugendgericht wird der Jugendliche persönlich
+1 348 Zur Hauptverhandlung vor dem Bezirksgerichtsausschuss als Jugendgericht wird der Jugendliche persönlich
 
 vorgeladen und nötigenfalls vorgeführt.
 2
 
-350 Der Jugendanwalt hat seine Anträge mündlich vor Gericht zu vertreten oder schriftlich zu begründen. Die
+349 Der Jugendanwalt hat seine Anträge mündlich vor Gericht zu vertreten oder schriftlich zu begründen. Die
 
 gesetzlichen Vertreter können in jedem Falle selbst an der Hauptverhandlung teilnehmen.
-351 Der Jugendliche kann bei der Abklärung der persönlichen Verhältnisse und während der Parteivorträge von der
+3 350 Der Jugendliche kann bei der Abklärung der persönlichen Verhältnisse und während der Parteivorträge von der
+
 Verhandlung ausgeschlossen werden.
-3
-
-4
-
-352 Im übrigen sind die Bestimmungen der Artikel 108 ff. über die Hauptverhandlung sinngemäss anwendbar.
-
+4 351 Im übrigen sind die Bestimmungen der Artikel 108 ff. über die Hauptverhandlung sinngemäss anwendbar.
 5
 
-353 Adhäsionsklagen werden nur mitbeurteilt, wenn die Forderung durch die gesetzlichen Vertreter anerkannt ist.
+352 Adhäsionsklagen werden nur mitbeurteilt, wenn die Forderung durch die gesetzlichen Vertreter anerkannt ist.
 
 Art.
 
-220 354
+220 353
 
 Entscheid
 
@@ -3699,12 +3691,12 @@ Art.
 
 Rechtsmittel
 
-355 Gegen Entscheide des Bezirksgerichtsausschusses als Jugendgericht können der Beurteilte, seine gesetzlichen
+354 Gegen Entscheide des Bezirksgerichtsausschusses als Jugendgericht können der Beurteilte, seine gesetzlichen
 
 Vertreter, der Verteidiger und der Jugendanwalt innert zwanzig Tagen seit der schriftlichen Mitteilung bei der
 Jugendkammer Berufung einlegen.
-2 356 Entscheide des Jugendanwaltes können auch vom Staatsanwalt weitergezogen werden.
-3 357 Der Präsident der Jugendkammer kann eine mündliche Berufungsverhandlung ansetzen.
+2 355 Entscheide des Jugendanwaltes können auch vom Staatsanwalt weitergezogen werden.
+3 356 Der Präsident der Jugendkammer kann eine mündliche Berufungsverhandlung ansetzen.
 
 Art.
 
@@ -3718,7 +3710,7 @@ Gerichtsverfahrens, für die im übrigen, unter Vorbehalt von Artikel 209, die B
 Gesetzes sinngemäss gelten.
 2
 
-358 Verfügt der Jugendliche über ein regelmässiges Erwerbseinkommen oder über Vermögen, kann er zu einem
+357 Verfügt der Jugendliche über ein regelmässiges Erwerbseinkommen oder über Vermögen, kann er zu einem
 
 angemessenen Beitrag an die Kosten des Untersuchungsverfahrens verpflichtet werden.
 
@@ -3728,49 +3720,49 @@ VOLLZUG
 
 Art.
 
-223 359
+223 358
 
 Art.
 
-224 360
+224 359
 
 Jugendliche
 
 1 Die von der Regierung bezeichnete Stelle vollzieht im Benehmen mit dem Jugendanwalt alle Schutzmassnahmen und
 
 Strafen gegenüber Jugendlichen. Sie kann hierfür die Mitwirkung des kantonalen Sozialamtes in Anspruch nehmen.
-2 Sie ist unter Vorbehalt von Artikel 18 Absatz 1 zweiter Satz JStG 361 auch für die Änderung und Beendigung der
+2 Sie ist unter Vorbehalt von Artikel 18 Absatz 1 zweiter Satz JStG 360 auch für die Änderung und Beendigung der
 
 Massnahmen gemäss Artikel 18 und 19 JStG und für die bedingte Entlassung aus dem Freiheitsentzug gemäss Artikel
 28 ff. JStG zuständig.
 3
 
-362 Die Bussen fallen in die Staatskasse. Der Vollzug der Bussen und der Einzug der auferlegten Kosten obliegen dem
+361 Die Bussen fallen in die Staatskasse. Der Vollzug der Bussen und der Einzug der auferlegten Kosten obliegen dem
 
 Kanton.
 Art.
 
-225 363
+225 362
 
 Elternrechte
 
-1 Vor der vorsorglichen Anordnung von Schutzmassnahmen im Sinne von Artikel 15 JStG 364 ist den Eltern oder dem
+1 Vor der vorsorglichen Anordnung von Schutzmassnahmen im Sinne von Artikel 15 JStG 363 ist den Eltern oder dem
 
 sonstigen gesetzlichen Vertreter Gelegenheit zur Vernehmlassung zu geben.
 2 Die religiöse Erziehung darf durch die Unterbringung nicht beeinträchtigt werden.
 
 Art.
 
-226 365
+226 364
 
 Allgemeine Bestimmungen
 
-Im Übrigen finden für den Vollzug die Artikel 181 ff. dieses Gesetzes und Artikel 43 JStG 366 sinngemäss Anwendung.
+Im Übrigen finden für den Vollzug die Artikel 181 ff. dieses Gesetzes und Artikel 43 JStG 365 sinngemäss Anwendung.
 IV.
 Art.
 
 Schlussbestimmungen
-227 367
+227 366
 
 Ausführungsvorschriften
 
@@ -3779,10 +3771,10 @@ Ausführungsvorschriften
 Gesetz oder ein grossrätlicher Erlass die Regierung dazu ermächtigt.
 2 Die Regierung stellt insbesondere Vorschriften über die Organisation und die Geschäftsführung der
 
-Staatsanwaltschaft, 368 das Strafregister 369 und die Mitteilung von Urteilen 370 auf.
+Staatsanwaltschaft, 367 das Strafregister 368 und die Mitteilung von Urteilen 369 auf.
 Art.
 
-228 371
+228 370
 
 Art.
 
@@ -3794,40 +3786,40 @@ Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 1.
 
 das Gesetz über Behandlung und Bestrafung der bei ordnungswidrigen Einkäufen in Gemeinderechte mitwirkenden
-Unterhändler vom 10. Juli 1828; 372
+Unterhändler vom 10. Juli 1828; 371
 
 2.
 
-das Gesetz über Forum und Prozedur in Defraudationsfällen vom 18. Juli 1837; 373
+das Gesetz über Forum und Prozedur in Defraudationsfällen vom 18. Juli 1837; 372
 
 3.
 
 das Gesetz betreffend die Beurteilung von Übertretungen der fiskalischen und polizeilichen Bundesgesetze vom 19.
-Oktober 1850; 374
+Oktober 1850; 373
 
 4.
 
-das Gesetz über Strafkompetenzen in Forstsachen vom 22. Juni 1861; 375
+das Gesetz über Strafkompetenzen in Forstsachen vom 22. Juni 1861; 374
 
 5.
 
-das Gesetz betreffend Revision von Strafurteilen vom 8. November 1891; 376
+das Gesetz betreffend Revision von Strafurteilen vom 8. November 1891; 375
 
 6.
 
 das Gesetz über die öffentlich-rechtlichen Folgen des Konkurses und der fruchtlosen Pfändung vom 14. Oktober
-1894/16. November 1920; 377
+1894/16. November 1920; 376
 
 7.
 
 das Gesetz über die Einführung des Schweizerischen Strafgesetzbuches und das Strafverfahren im Kanton
-Graubünden vom 2. März 1941; 378
+Graubünden vom 2. März 1941; 377
 
 8.
 
 die grossrätliche Verordnung über den Gerichtsstand für Zivil- und Strafklagen betreffend das Urheberrecht an
 Werken der Literatur und Kunst, die Erfindungspatente, die gewerblichen Muster und Modelle und den Schutz von
-Fabrik- und Handelsmarken vom 22. November 1924. 379
+Fabrik- und Handelsmarken vom 22. November 1924. 378
 
 Art.
 
@@ -3841,9 +3833,9 @@ Verfahrensvorschriften, welche mit diesem Gesetz im Widerspruch stehen, so finde
 dieses Gesetzes Anwendung.
 2
 
-380 Die nachfolgenden Erlasse werden wie folgt geändert:
+379 Die nachfolgenden Erlasse werden wie folgt geändert:
 
-Steuergesetz für den Kanton Graubünden 381
+Steuergesetz für den Kanton Graubünden 380
 
 1.
 
@@ -3856,7 +3848,7 @@ Art. 183 Abs. 1
 1 Wer zum Steuerabzug an der Quelle verpflichtet ist und abgezogene Steuern zu seinem oder eines andern Nutzen
 
 verwendet, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
-Gerichtsverfassungsgesetz 382
+Gerichtsverfassungsgesetz 381
 
 2.
 
@@ -3866,7 +3858,7 @@ Art. 43 Abs. 3:
 zuständigen Gerichts.
 Art.
 
-231 383
+231 382
 
 Art.
 
@@ -3877,11 +3869,11 @@ Art.
 Dieses Gesetz findet auf die im Zeitpunkt seines Inkrafttretens anhängigen Strafverfahren wie folgt Anwendung:
 1.
 
-384 Die im Untersuchungsstadium befindlichen Fälle werden nach neuem Recht weiter behandelt.
+383 Die im Untersuchungsstadium befindlichen Fälle werden nach neuem Recht weiter behandelt.
 
 2.
 
-385 Die bei den Gerichten und den Schulbehörden anhängigen Fälle, mit Einschluss der hängigen
+384 Die bei den Gerichten und den Schulbehörden anhängigen Fälle, mit Einschluss der hängigen
 
 Rechtsmittelverfahren, werden in der betreffenden Instanz nach bisherigem Recht zu Ende geführt.
 3.
@@ -3895,7 +3887,7 @@ Art.
 
 Inkrafttreten
 
-Die Regierung setzt den Zeitpunkt des Inkrafttretens des Gesetzes fest. 386
+Die Regierung setzt den Zeitpunkt des Inkrafttretens des Gesetzes fest. 385
 Endnoten
 1
 
@@ -4184,7 +4176,8 @@ Vgl. dazu RV über die Organisation und Geschäftsführung der Staatsanwaltschaf
 
 58
 
-Vgl. dazu GrV über die Kantonspolizei, BR 613.100
+Vgl. Polizeigesetz, BR 613.000 und Art. 66 ff. StPO sowie Art. 8 Abs. 4 und Art. 14 Verordnung über die Organisation
+und Geschäftsführung der Staatsanwaltschaft, BR 350.050
 
 59
 
@@ -4250,8 +4243,8 @@ ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den
 
 72
 
-Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3313, am 1. Januar 2007
-in Kraft getreten.
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3313, am 1. Januar
+2007 in Kraft getreten.
 
 73
 
@@ -4339,13 +4332,12 @@ ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den
 
 92
 
-Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
-ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+Fassung gemäss Anhang zum Gerichtsorganisationsgesetz Art. 1, Ziff. 8, AGS 2006, KA 4580; am 1. April 2007 in Kraft
+getreten.
 
 93
 
-Abs. 2 geändert durch Art. 83 Ziff. 4 des Verwaltungsgerichtsgesetzes, AGS 1967, 339 (das VGG ist aufgehoben
-worden), siehe FN zum Ingress
+Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 94
 
@@ -4353,67 +4345,68 @@ Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 95
 
-Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 96
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
-
-97
-
 Fassung gemäss Art. 37 Polizeigesetz; BR 613.000
 
-98
+97
 
 GrV über die Mitwirkung der Medizinalpersonen im Strafverfahren und über die Abklärung aussergewöhnlicher
 Todesfälle, BR 350.070
 
-99
+98
 
 Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
 ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
-100
+99
 
 SR 311.0
 
-101
+100
 
 Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
-102
+101
 
 Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
 ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
-103
+102
 
 Vgl. dazu Art. 8 Abs. 3 und 14 Abs. 2 RV über die Organisation und Geschäftsführung der Staatsanwaltschaft, BR
-350.050, sowie Art. 4–8 GrV über die Kantonspolizei, BR 613.100
+350.050, sowie Polizeigesetz, BR 613.000
 
-104
+103
 
 Einfügung gemäss Art. 37 Polizeigesetz; BR 613.000
 
-105
+104
 
 Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
+
+105
+
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 106
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 107
 
-Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 108
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Eingefügt durch Art. 43 Gerichtsverfassungsgesetz, BR 310.000
 
 109
 
-Eingefügt durch Art. 43 Gerichtsverfassungsgesetz, BR 310.000
+Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
+ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
 110
 
@@ -4422,20 +4415,19 @@ ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den
 
 111
 
-Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
-ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 112
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Eingefügt durch Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 113
 
-Eingefügt durch Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Aufgehoben gemäss Art. 20 Anwaltsgesetz, BR 310.100; am 1. Juli 2006 in Kraft getreten
 
 114
 
-Aufgehoben gemäss Art. 20 Anwaltsgesetz, BR 310.100; am 1. Juli 2006 in Kraft getreten
+Eingefügt durch Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 115
 
@@ -4443,11 +4435,12 @@ Eingefügt durch Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 116
 
-Eingefügt durch Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 117
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
+ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
 118
 
@@ -4456,42 +4449,41 @@ ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den
 
 119
 
-Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
-ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 120
 
-Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 121
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
-
-122
-
 Siehe dazu Art. 9 Abs. 2 RV über die Organisation und Geschäftsführung der Staatsanwaltschaft, BR 350.050
 
-123
+122
 
 Einfügung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
 ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
-124
+123
 
 SR 311.0
 
-125
+124
 
 Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
-126
+125
 
 Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
 ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
-127
+126
 
 SR 311.0
+
+127
+
+Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 128
 
@@ -4499,7 +4491,7 @@ Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 129
 
-Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
+Einfügung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 130
 
@@ -4507,11 +4499,11 @@ Einfügung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 131
 
-Einfügung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
+Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 132
 
-Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
+Einfügung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 133
 
@@ -4531,7 +4523,7 @@ Einfügung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 137
 
-Einfügung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
+Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 138
 
@@ -4539,7 +4531,7 @@ Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 139
 
-Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
+Einfügung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 140
 
@@ -4547,93 +4539,93 @@ Einfügung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 141
 
-Einfügung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
-
-142
-
 Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
 ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
-143
+142
 
 Einfügung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
 ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
-144
+143
 
 Fassung gemäss bisherigem Absatz 2; neue Nummerierung duch Einfügung des Absatz 2
 
-145
+144
 
 Einfügung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
-146
+145
 
 Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+
+146
+
+Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
+ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
 147
 
-Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
-ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+BR 110.100
 
 148
 
-BR 110.100
+SR 311.0
 
 149
 
-SR 311.0
+Vgl. dazu Art. 17 Abs. 1 RV über die Organisation und Geschäftsführung der Staatsanwaltschaft, BR 350.050
 
 150
 
-Vgl. dazu Art. 17 Abs. 1 RV über die Organisation und Geschäftsführung der Staatsanwaltschaft, BR 350.050
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 151
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Vgl. dazu Art. 9 RV über die Organisation und Geschäftsführung der Staatsanwaltschaft, BR 350.050
 
 152
 
-Vgl. dazu Art. 9 RV über die Organisation und Geschäftsführung der Staatsanwaltschaft, BR 350.050
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 153
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
+ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
 154
 
-Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
-ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+Vgl. dazu Art. 17 und 18 Gerichtsverfassungsgesetz, BR 310.000
 
 155
 
-Vgl. dazu Art. 55 und 56 dieses Gesetzes
+Vgl. dazu Art. 9 Gesundheitsgesetz, BR 500.000, und GrV über die Mitwirkung der Medizinalpersonen im
+Strafverfahren und über die Abklärung aussergewöhnlicher Todesfälle, BR 350.070
 
 156
 
-Vgl. dazu Art. 8 der Sanitätsordnung, BR 500.000, und GrV über die Mitwirkung der Medizinalpersonen im
-Strafverfahren und über die Abklärung aussergewöhnlicher Todesfälle, BR 350.070
-
-157
-
 Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
-158
+157
 
 Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
 ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
-159
+158
 
 SR 311.0
 
-160
+159
 
 SR 363
 
-161
+160
 
 Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
+
+161
+
+Eingefügt durch Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 162
 
@@ -4645,41 +4637,42 @@ Eingefügt durch Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 164
 
-Eingefügt durch Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 165
 
-Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 166
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
+ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
 167
 
-Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
-ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+BR 320.000
 
 168
 
-BR 320.000
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 169
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Vgl. hierzu Art. 15 RV über die Organisation und Geschäftsführung der Staatsanwaltschaft, BR 350.050
 
 170
 
-Vgl. hierzu Art. 15 RV über die Organisation und Geschäftsführung der Staatsanwaltschaft, BR 350.050
+Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
+ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
 171
 
-Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
-
+Einfügung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
 ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+
 172
 
-Einfügung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
+Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
 ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
 173
@@ -4694,46 +4687,45 @@ ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den
 
 175
 
-Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
-ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 176
 
-Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
+Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
+ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
 177
 
-Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
-ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+SR 311.0
 
 178
 
-SR 311.0
+Fassung gemäss Art. 20 Anwaltsgesetz, BR 310.100; am 1. Juli 2006 in Kraft getreten
 
 179
 
-Fassung gemäss Art. 20 Anwaltsgesetz, BR 310.100; am 1. Juli 2006 in Kraft getreten
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 180
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 181
 
-Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
-
-182
-
 Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
-183
+182
 
 Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
 ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
-184
+183
 
 Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
+
+184
+
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 185
 
@@ -4745,88 +4737,87 @@ Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 187
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
+ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
 188
 
-Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
-ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 189
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
+ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
 190
 
-Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
-ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 191
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
+ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
 192
 
-Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
-ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+SR 311.0
 
 193
 
-SR 311.0
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 194
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
+ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
 195
 
-Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
-ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 196
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
+ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
 197
 
-Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
-ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+Fassung gemäss Anhang zum Gerichtsorganisationsgesetz Art. 1, Ziff. 8, AGS 2006, KA 4581; am 1. April 2007 in
+Kraft getreten.
 
 198
 
-Einfügung der Absätze 2 bis 4 gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105;
-die Referendumsfrist ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar
-2007 in Kraft gesetzt.
+Eingefügt durch Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 199
 
-Eingefügt durch Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
+ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
 200
 
-Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
-ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+Satz 2 aufgehoben gemäss Art. 20 Anwaltsgesetz, BR 310.100; am 1. Juli 2006 in Kraft getreten
 
 201
 
-Satz 2 aufgehoben gemäss Art. 20 Anwaltsgesetz, BR 310.100; am 1. Juli 2006 in Kraft getreten
+Vgl. dazu Art. 9 RV über die Organisation und Geschäftsführung der Staatsanwaltschaft, BR 350.050
 
 202
 
-Vgl. dazu Art. 9 RV über die Organisation und Geschäftsführung der Staatsanwaltschaft, BR 350.050
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 203
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Art. 64 ff. ZPO, BR 320.000
 
 204
 
-Art. 64 ff. ZPO, BR 320.000
+Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
+ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
 205
 
-Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
-ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 206
 
@@ -4834,11 +4825,11 @@ Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 207
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Aufgehoben durch Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 208
 
-Aufgehoben durch Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 209
 
@@ -4850,44 +4841,45 @@ Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 211
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
-
-212
-
 Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3313, am 1. Januar
 2007 in Kraft getreten.
 
-213
+212
 
 Aufgehoben durch Art. 43 Gerichtsverfassungsgesetz, BR 310.000; bisheriger Wortlaut siehe AGS 1974, 515
 
-214
+213
 
 Fassung und Einfügung von Absatz 4 gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006,
 1105; die Referendumsfrist ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1.
 Januar 2007 in Kraft gesetzt.
 
-215
+214
 
 Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+
+215
+
+Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
+ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
 216
 
-Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
-ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 217
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
-
-218
-
 Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
 ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
-219
+218
 
 Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+
+219
+
+Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
+ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
 220
 
@@ -4896,28 +4888,27 @@ ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den
 
 221
 
-Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
-ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 222
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
-
-223
-
 Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
 ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
-224
+223
 
 Aufgehoben gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die
 Referendumsfrist ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007
 in Kraft gesetzt.
 
-225
+224
 
 Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
 ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+
+225
+
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 226
 
@@ -4925,34 +4916,34 @@ Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 227
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
-
-228
-
 Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
-229
+228
 
 Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
 ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
-230
+229
 
 RV über die Gebühren, und die Entschädigung der im Strafverfahren mitwirkenden Personen und das
 Rechnungswesen vom 16. Dezember 1974, BR 350.230
 
-231
+230
 
 Einfügung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
 ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
-232
+231
 
 Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
-233
+232
 
 Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
+
+233
+
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 234
 
@@ -4960,15 +4951,16 @@ Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 235
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 236
 
-Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 237
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
+ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
 238
 
@@ -4982,8 +4974,7 @@ ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den
 
 240
 
-Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
-ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 241
 
@@ -4991,7 +4982,8 @@ Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 242
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
+ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
 243
 
@@ -5000,21 +4992,20 @@ ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den
 
 244
 
-Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
-ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 245
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
-
-246
-
 Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
 ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
-247
+246
 
 Siehe Verantwortlichkeitsgesetz, BR 170.050
+
+247
+
+Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 248
 
@@ -5022,28 +5013,28 @@ Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 249
 
-Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
+SR 311.0
 
 250
 
-SR 311.0
+SR 241
 
 251
 
-SR 241
-
-252
-
 Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
-253
+252
 
 Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
 ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
-254
+253
 
 Vgl. dazu Art. 64 ff. ZPO, BR 320.000
+
+254
+
+Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 255
 
@@ -5051,43 +5042,43 @@ Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 256
 
-Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 257
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Satz 2 aufgehoben gemäss Art. 20 Anwaltsgesetz, BR 310.100; am 1. Juli 2006 in Kraft getreten
 
 258
 
-Satz 2 aufgehoben gemäss Art. 20 Anwaltsgesetz, BR 310.100; am 1. Juli 2006 in Kraft getreten
+Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 259
 
-Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 260
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 261
 
-Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
+Art. 42 ff. ZPO, BR 320.000
 
 262
 
-Art. 42 ff. ZPO, BR 320.000
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 263
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 264
 
-Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
+SR 311.0
 
 265
 
-SR 311.0
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 266
 
@@ -5107,36 +5098,36 @@ Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 270
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
-
-271
-
 Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
 ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
-272
+271
 
 Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+
+272
+
+Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 273
 
-Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 274
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 275
 
-Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
+SR 922.0
 
 276
 
-SR 922.0
+BR 740.000
 
 277
 
-BR 740.000
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 278
 
@@ -5144,11 +5135,11 @@ Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 279
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 280
 
-Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 281
 
@@ -5160,7 +5151,7 @@ Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 283
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 284
 
@@ -5168,79 +5159,80 @@ Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 285
 
-Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
+Fassung gemäss Volksbeschluss vom 25. Juni 1995, siehe FN zu Art. 141
 
 286
 
-Fassung gemäss Volksbeschluss vom 25. Juni 1995, siehe FN zu Art. 141
+BR 310.000
 
 287
 
-BR 310.000
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 288
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3314, am 1. Januar
+2007 in Kraft getreten.
 
 289
 
-Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3314, am 1. Januar
-2007 in Kraft getreten.
+Siehe RV über die Erhebung von Ordnungsbussen auf der Stelle, BR 350.100
 
 290
 
-Siehe RV über die Erhebung von Ordnungsbussen auf der Stelle, BR 350.100
+Fassung gemäss Volksbeschluss vom 25. Juni 1995, siehe FN zu Art. 141
 
 291
 
-Fassung gemäss Volksbeschluss vom 25. Juni 1995, siehe FN zu Art. 141
+Siehe GrV über das Verwaltungsstrafverfahren, BR 350.490
 
 292
 
-Siehe GrV über das Verwaltungsstrafverfahren, BR 350.490
-
-293
-
 Fassung gemäss Volksbeschluss vom 25. Juni 1995, siehe FN zu Art. 141
 
-294
+293
 
 Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3314, am 1. Januar
 2007 in Kraft getreten.
 
-295
+294
 
 Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
 ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
-296
+295
 
 Fassung und Aufhebung von Absatz 3 gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP
 2005/2006, 1105; die Referendumsfrist ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf
 den 1. Januar 2007 in Kraft gesetzt.
 
-297
+296
 
 Fassung und Einfügung von Absatz 2 gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006,
 1105; die Referendumsfrist ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1.
 Januar 2007 in Kraft gesetzt.
 
-298
+297
 
 Aufgehoben gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die
 Referendumsfrist ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007
 in Kraft gesetzt.
 
-299
+298
 
 Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
 ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
-300
+299
 
 Aufgehoben gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die
 Referendumsfrist ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007
 in Kraft gesetzt.
+
+300
+
+Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
+ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
 301
 
@@ -5249,18 +5241,17 @@ ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den
 
 302
 
-Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
-ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 303
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Siehe Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen vom 29. Oktober
+2004, BR 350.400
 
 304
 
-Siehe Vereinbarung der Kantone Zürich, Glarus, Schaffhausen, Appenzell I.–Rh., Appenzell A.–Rh., St. Gallen,
-Graubünden und Thurgau betreffend den Vollzug freiheitsentziehender Strafen, der Massnahmen gemäss
-Schweizerischem Strafgesetzbuch und Versorgungen gemäss eidgenössischem und kantonalem Recht, BR 350.400
+Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
+ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
 305
 
@@ -5269,14 +5260,15 @@ ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den
 
 306
 
-Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
-ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
-
-307
-
 Fassung und Aufhebung von Absatz 2 gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP
 2005/2006, 1105; die Referendumsfrist ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf
 den 1. Januar 2007 in Kraft gesetzt.
+
+307
+
+Aufgehoben gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die
+Referendumsfrist ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007
+in Kraft gesetzt.
 
 308
 
@@ -5286,100 +5278,99 @@ in Kraft gesetzt.
 
 309
 
-Aufgehoben gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die
-Referendumsfrist ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007
-in Kraft gesetzt.
-
-310
-
 Fassung und Aufhebung der Absätze 2 und 3 gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP
 2005/2006, 1105; die Referendumsfrist ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf
 den 1. Januar 2007 in Kraft gesetzt.
 
-311
+310
 
 SR 311.0
 
-312
+311
 
 Aufgehoben gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die
 Referendumsfrist ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007
 in Kraft gesetzt.
 
-313
+312
 
 Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
-314
+313
 
 Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
 ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
-315
+314
 
 SR 311.0
 
-316
+315
 
 Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3314, am 1. Januar
 2007 in Kraft getreten.
 
-317
+316
 
 Aufgehoben gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die
 Referendumsfrist ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007
 in Kraft gesetzt.
 
-318
+317
 
 Vgl. dazu Art. 10 RV über die Organisation und Geschäftsführung der Staatsanwaltschaft, BR 350.050
 
-319
+318
 
 Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
-320
+319
 
 Aufgehoben durch Art. 43 Gerichtsverfassungsgesetz, BR 310.000; bisheriger Wortlaut siehe AGS 1974, 531
 
-321
+320
 
 Aufgehoben gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die
 Referendumsfrist ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007
 in Kraft gesetzt.
 
-322
+321
 
 Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
 ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
-323
+322
 
 SR 311.1
 
-324
+323
 
 Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
 ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
-325
+324
 
 Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
-326
+325
 
 Einfügung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
 ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
-327
+326
 
 Fassung und Aufhebung der Absätze 2 und 3 gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP
 2005/2006, 1105; die Referendumsfrist ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf
 den 1. Januar 2007 in Kraft gesetzt.
 
-328
+327
 
 SR 311.1
+
+328
+
+Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
+ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
 329
 
@@ -5388,18 +5379,18 @@ ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den
 
 330
 
-Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
-ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
-
-331
-
 Fassung und Einfügung von Absatz 3 gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006,
 1105; die Referendumsfrist ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1.
 Januar 2007 in Kraft gesetzt.
 
-332
+331
 
 SR 311.1
+
+332
+
+Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
+ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
 333
 
@@ -5413,12 +5404,12 @@ ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den
 
 335
 
-Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
-ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+SR 311.1
 
 336
 
-SR 311.1
+Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
+ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
 337
 
@@ -5427,28 +5418,28 @@ ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den
 
 338
 
-Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
-ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+Aufgehoben gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die
+Referendumsfrist ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007
+in Kraft gesetzt.
 
 339
 
-Aufgehoben gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
-Referendumsfrist ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007
-in Kraft gesetzt.
 340
 
 Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 341
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
-
-342
-
 Aufgehoben gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die
 Referendumsfrist ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007
 in Kraft gesetzt.
+
+342
+
+Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
+ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt
 
 343
 
@@ -5457,35 +5448,34 @@ ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den
 
 344
 
-Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
-ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt
+SR 311.1
 
 345
 
-SR 311.1
+Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
+ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt
 
 346
 
-Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
-ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt
+Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 347
 
-Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
+Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
+ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt
 
 348
 
-Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
-ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt
+Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
 
 349
 
-Fassung gemäss Volksbeschluss vom 12. März 2000, siehe FN zu Art. 7a
+Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
+ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt
 
 350
 
-Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
-ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 351
 
@@ -5493,7 +5483,8 @@ Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 352
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
+ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt
 
 353
 
@@ -5507,8 +5498,7 @@ ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den
 
 355
 
-Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
-ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 356
 
@@ -5516,121 +5506,122 @@ Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 357
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
-
-358
-
 Einfügung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
 ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt
 
-359
+358
 
 Aufgehoben gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die
 Referendumsfrist ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007
 in Kraft gesetzt
 
-360
+359
 
 Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
 ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt
+
+360
+
+SR 311.1
 
 361
 
-SR 311.1
+Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
 362
 
-Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
+Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
+ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt
 
 363
 
-Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
-ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt
+SR 311.1
 
 364
 
-SR 311.1
-
-365
-
 Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
 ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt
 
-366
+365
 
 SR 311.1
 
-367
+366
 
 Fassung gemäss Volksbeschluss vom 7. April 1974, siehe FN zum Ingress
 
-368
+367
 
 Siehe RV über die Organisation und Geschäftsführung der Staatsanwaltschaft, BR 350.050
 
-369
+368
 
 Siehe RV über das Strafregister, die Strafkontrolle und die Leumundszeugnisse, BR 350.140
 
-370
+369
 
 Siehe RV über die schriftliche Mitteilung von Strafentscheiden, BR 350.250
 
-371
+370
 
 Aufgehoben gemäss Gesetz über die Anpassung von Beitrittsbeschlüssen und -bestimmungen zu Konkordaten und
 Vereinbarungen an die Kantonsverfassung vom 18. Juni 2005; AGS 2005, KA_2052 und KA_3268; am 1. November
-
 2005 in Kraft getreten
-372
+
+371
 
 Im aRB nicht enthalten; siehe «Amtliche Gesetzes-Sammlung für den Eidgenössischen Stand Graubünden», 5. Heft
 1829, 110
 
-373
+372
 
 Im aRB nicht enthalten; siehe AGS EB 1,57
 
-374
+373
 
 Wortlaut siehe Art. 175 Ziff. 1 des aufgehobenen EG zum StGB, aRB 471
 
-375
+374
 
 aRB 490
 
-376
+375
 
 aRB 496
 
-377
+376
 
 aRB 415
 
-378
+377
 
 aRB 425
 
-379
+378
 
 aRB 573
 
-380
+379
 
 Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
 ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt
 
-381
+380
 
 BR 720.000
 
-382
+381
 
 BR 310.000
 
-383
+382
 
 Aufhebung gemäss Volksbeschluss vom 25. Juni 1995; siehe FN zu Art. 141
+
+383
+
+Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
+ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt
 
 384
 
@@ -5638,11 +5629,6 @@ Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/20
 ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt
 
 385
-
-Fassung gemäss GRB vom 24. April 2006; B vom 10. Januar 2006, 1623; GRP 2005/2006, 1105; die Referendumsfrist
-ist am 9. August 2006 unbenutzt abgelaufen; Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt
-
-386
 
 Gesetz vom 8. Juni 1958 von der Regierung am 20. Juni 1958 auf den 1. Januar 1959 in Kraft gesetzt: Teilrevision
 vom 7. April 1974 von der Regierung am 24. Juni 1974 wie folgt in Kraft gesetzt: Art. 141–146 (Berufung) auf den 1. Juli
