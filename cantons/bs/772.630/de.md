@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.630"
 title: "Verordnung betreffend Fernwärmetarife"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/12154/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/12155/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3063"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ der Netzbelastung der angeschlossenen Apparate richtet.
 
 1.2.1.
 
-Einheitspreis . . . . . . . . . . . . . . . . . . . . . . . . . 8,15 Rp./kWh
+Einheitspreis . . . . . . . . . . . . . . . . . . . . . . . . . 8,05 Rp./kWh
 
 1.2.2.
 
@@ -62,11 +62,11 @@ Zusätzlich sind Akontozahlungen zu leisten.
 SG 772.300.
 § 1: Ziff. 1.2, 1.3.1 und 1.3.2 in der Fassung des RRB vom 13. 2. 1996 (wirksam
 seit 1. 1. 1996, publiziert am 24. 2. 1996). Abschn. II enthält folgende Übergangsbestimmung: Für die Aufteilung des Verbrauchs vor und nach dem Zeitpunkt der Tarifänderung wird ein gleichmässiger Verbrauch vorausgesetzt.
-Ziff. 1.2.1 in der Fassung des RRB vom 16. 1. 2007 (wirksam seit 1. 1. 2007,
-publiziert am 20. 1. 2007).
+Ziff. 1.2.1 in der Fassung des RRB vom 24. 4. 2007 (wirksam seit 1. 4. 2007,
+publiziert am 28. 4. 2007).
 
 1
-1. 1. 2007 75
+1. 5. 2007 76
 
 772.630
 
@@ -122,5 +122,3 @@ Mehrwertsteuer für Abrechnungsperioden, die früher begonnen haben, werden ermi
 einem Anteil vor dem 1. Januar 1995 und in einen Anteil nach dem 31. Dezember 1994 aufgeteilt wird.
 
 2
-
-1. 1. 2007 75
