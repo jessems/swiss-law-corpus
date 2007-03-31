@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Ordinanza del 30 ottobre 1985 sulle tasse dell'Ufficio federale della sicurezza alimentare e di veterinaria (Ordinanza sulle tasse dell'USAV)"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20070101-it-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20070401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulle tasse dell’Ufficio federale di veterinaria
 916.472
 
 (OT-UFV)1
-del 30 ottobre 1985 (Stato 2 agosto 2006)
+del 30 ottobre 1985 (Stato 1° aprile 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 5 della legge federale del 9 marzo 19782 sulla protezione
@@ -232,11 +232,11 @@ a 50 animali delle specie ovina, caprina e suina:
 gli stessi importi prelevati per gli esami al momento
 dell’importazione, al massimo però, per invio
 
-b.
-
 Fr.
 
 50.–
+
+b.
 
 più di 25 animali delle specie equina e bovina
 
@@ -391,7 +391,7 @@ sulla conservazione delle specie ammontano a:
 30.–32
 
 RS 453
-RS 632.10 all.
+RS 632.10, All.
 Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
 (RU 2002 1422).
 RS 453
@@ -500,28 +500,25 @@ Art. 20a
 1 Per l’approvazione dei progetti inerenti ai macelli, l’Ufficio federale riscuote le
 
 tasse e le spese seguenti:
+a.
+b.
+c.
 
 Fr.
-
-a.
 
 per l’esame di documenti riguardanti domande per
 nuove costruzioni, una tassa di base di
 
-b.
+200.– à 1000.–
 
 per l’esame di documenti riguardanti domande di
 trasformazione, una tassa di base di
 
 100.– à 1000.–
 
-c.
-
 per l’approvazione dei progetti
 
 100.– à 500.–
-
-200.– à 1000.–
 
 2 Per la consulenza che esula dalla procedura d’approvazione è riscossa una tassa in
 
@@ -541,19 +538,8 @@ a.
 
 una tassa di base per il riconoscimento
 
-100.– a
-
-300.–
-
-b.39
-
-una tassa di base per il controllo e il rinnovo del
+b.39 una tassa di base per il controllo e il rinnovo del
 riconoscimento
-
-50.– a
-
-150.–
-
 c.
 
 35
@@ -565,15 +551,26 @@ c.
 
 una tassa per visita in una
 1. azienda di mattazione, macellazione e di
-trasformazione
-2. azienda di mattazione e macellazione
-3. azienda di mattazione e trasformazione
-4. azienda di mattazione
+trasformazione:
+2. azienda di mattazione e macellazione:
+3. azienda di mattazione e trasformazione:
+4. azienda di mattazione:
+5. azienda di macellazione, di trasformazione o
+deposito frigorifero:
+
+100.– a
+
+300.–
+
+50.– a
+
+150.–
 
 300.–
 250.–
 200.–
 200.–
+150.–
 
 Introdotta dal n. 5 dell’all. 3 all’O del 17 mag. 1995 sull’igiene delle carni, in vigore dal
 1° lug. 1995 [RU 1995 1666].
@@ -596,23 +593,15 @@ Agricoltura
 
 Fr.
 
-5.
-
-azienda di macellazione, di trasformazione o
-deposito frigorifero
 6.40 azienda secondo l’articolo 297 capoverso 1 lettera a
 dell’ordinanza del 27 giugno 199541 sulle epizoozie
 (tenute di animali, stazioni d’inseminazione, aziende
 di eliminazione, mercati di bestiame e istituzioni
 simili):
-d.42
 
 150.–
 
-150.–
-
-le spese per il timbro ufficiale del veterinario di controllo delle esportazioni.
-
+d.42 le spese per il timbro ufficiale del veterinario di controllo delle esportazioni.
 2 Sono riscosse una tassa in base al tempo impiegato e spese per:
 
 a.
@@ -838,35 +827,91 @@ inoltre è fatturata una tassa di copiatura di 10 franchi alla pagina.
 ...
 Art. 2451
 
-Sezione 8:52 Esame degli organi di controllo dell’igiene delle carni
+Sezione 8:52
+Perfezionamento ed esami degli organi incaricati di assumere
+le varie funzioni nel Servizio veterinario pubblico
 Art. 24a
-L’Ufficio federale riscuote le tasse seguenti per l’esame degli organi di controllo
-dell’igiene delle carni:
+1 Per il perfezionamento degli organi incaricati di assumere le varie funzioni nel
+
+Servizio veterinario pubblico, l’Ufficio federale riscuote i seguenti importi massimi
+per coprire le spese dei corsi:
 Fr.
 
 a.
 
-per i veterinari dirigenti, una tassa di base di
+per i veterinari ufficiali
 
-700.–
+4000.–
 
 b.
 
-per gli ispettori delle carni, una tassa di base di
+per i veterinari ufficiali dirigenti
 
-800.–
+2500.–
 
 c.
 
-per i candidati con un diploma estero
+per gli esperti ufficiali
 
-100.–
+2500.–
 
 d.
 
-per il rilascio dei diplomi
+per gli assistenti specializzati ufficiali
 
-50.–
+1000.–
+
+2 Per l’esame, esso riscuote le tasse seguenti:
+
+51
+52
+
+10
+
+a.
+
+per i veterinari ufficiali
+
+800.–
+
+b.
+
+per i veterinari ufficiali dirigenti
+
+600.–
+
+c.
+
+per gli esperti ufficiali
+
+600.–
+
+Abrogato dal n. I dell’O dell’8 mar. 2002 (RU 2002 1422).
+Introdotta dal n. 5 dell’all. 3 all’O del 17 mag. 1995 sull’igiene delle carni, in vigore dal
+1° lug. 1995 [RU 1995 1666]. Nuovo testo giusta il n. 6 dell'all. 2 dell'O del 24 gen. 2007
+concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate
+nel Servizio veterinario pubblico, in vigore dal 1° apr. 2007 (RS 916.402).
+
+Tasse dell'Ufficio federale di veterinaria
+
+916.472
+
+d.
+
+per gli assistenti specializzati ufficiali (fatta salva la lettera e)
+
+400.–
+
+e.
+
+per gli assistenti specializzati ufficiali che effettuano soltanto
+gli esami trichinoscopici
+
+100.–
+
+3 Per il rilascio dell’attestato di capacità ai candidati che hanno superato l’esame,
+
+esso riscuote una tassa di 50 franchi.
 
 Capitolo 3: Disposizioni finali
 Art. 25
@@ -876,29 +921,15 @@ Diritto previgente: abrogazioni
 Sono abrogate:
 1.
 
-51
-52
-53
-
-10
-
 La tariffa del 13 giugno 197753 delle tasse dell’Ufficio federale di veterinaria;
-
-Abrogato dal n. I dell’O dell’8 mar. 2002 (RU 2002 1422).
-Introdotta dal n. 5 dell’all. 3 all’O del 17 mag. 1995 sull’igiene delle carni, in vigore dal
-1° lug. 1995 [RU 1995 1666].
-[RU 1977 1230, 1981 572 art. 72 n. 5 1248 art. 24 n. 2, 1979 2633 art. 2 n. 7]
-
-Tasse dell'Ufficio federale di veterinaria
 
 2.
 
-Art. 26
-
-916.472
-
 La tariffa delle tasse del 1° aprile 197254 per la visita veterinaria di confine
 del bestiame esportato temporaneamente nella Repubblica federale di Germania o in Austria a scopo d’alpeggio o di svernamento.
+
+Art. 26
+
 Disposizione transitoria
 
 La tariffa del 13 giugno 197755 è applicabile alle prestazioni fornite prima dell’entrata in vigore della presente ordinanza.
@@ -908,9 +939,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1986.
 
+53
 54
 55
 
+[RU 1977 1230, 1981 572 art. 72 n. 5 1248 art. 24 n. 2, 1979 2633 art. 2 n. 7]
 [RU 1972 715]
 [RU 1977 1230, 1981 572 art. 72 n. 5 1248 art. 24 n. 2, 1979 2633 art. 2 n. 7]
 

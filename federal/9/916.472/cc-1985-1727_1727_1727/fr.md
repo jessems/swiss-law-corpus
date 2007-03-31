@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Ordonnance du 30 octobre 1985 concernant les émoluments perçus par l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires (Ordonnance sur les émoluments de l'OSAV)"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20070101-fr-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20070401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ par l’Office vétérinaire fédéral
 916.472
 
 (OEmol-OVF)1
-du 30 octobre 1985 (Etat le 2 août 2006)
+du 30 octobre 1985 (Etat le 1er avril 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 5 de la loi fédérale du 9 mars 1978 sur la protection des animaux2,
-vu l’art. 45, al 2 de la loi du 9 octobre 1992 sur les denrées alimentaires3,
+vu l’art. 45, al. 2 de la loi du 9 octobre 1992 sur les denrées alimentaires3,
 vu l’art. 56 de la loi du 1er juillet 1966 sur les épizooties4,
 vu l’art. 46a de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement
 et de l’administration5,
@@ -40,12 +40,7 @@ Champ d’application
 La présente ordonnance régit les émoluments pour les décisions et les prestations de
 l’Office vétérinaire fédéral (Office fédéral) touchant la santé animale, les denrées
 alimentaires, la protection des animaux et la conservation des espèces dans le commerce international.
-Art. 210
 
-Applicabilité de l’ordonnance générale sur les émoluments
-
-L’ordonnance générale du 8 septembre 2004 sur les émoluments (OGEmol)11
-s’applique, sauf disposition particulière de la présente ordonnance.
 RO 1985 1727
 1
 Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
@@ -68,16 +63,19 @@ Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1e
 9
 Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
 (RO 2006 2709).
-10
-Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
-(RO 2006 2709).
 
 1
 
 916.472
-Art. 312
+Art. 210
 
 Agriculture
+
+Applicabilité de l’ordonnance générale sur les émoluments
+
+L’ordonnance générale du 8 septembre 2004 sur les émoluments (OGEmol)11
+s’applique, sauf disposition particulière de la présente ordonnance.
+Art. 312
 
 Calcul des émoluments
 
@@ -103,6 +101,17 @@ Art. 514
 Débours
 
 Les débours comprennent, outre les frais énumérés à l’art. 6 OGEmol15:
+
+10
+11
+12
+13
+14
+15
+16
+
+2
+
 a.
 
 les honoraires au sens de l’ordonnance du 12 décembre 1996 sur les indemnités journalières et sur les autres indemnités versées aux membres des
@@ -118,26 +127,8 @@ c.
 les coûts des examens exécutés dans les laboratoires de l’Office fédéral ou
 confiés à d’autres laboratoires.
 
-Art. 617
-
-Emoluments perçus pour les visites vétérinaires de frontière
-
-1 Le bureau de douane fixe les émoluments des visites vétérinaires de frontière
-
-(art. 15 à 18) selon les dispositions applicables aux douanes. Les art. 12 et 14
-OGEmol18 ne sont pas applicables.
-
-11
-12
-13
-14
-15
-16
-17
-18
-
-2
-
+Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
+(RO 2006 2709).
 RS 172.041.1
 Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
 (RO 2006 2709).
@@ -147,14 +138,19 @@ Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1e
 (RO 2006 2709).
 RS 172.041.1
 RS 172.311
-Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
-(RO 2006 2709).
-RS 172.041.1
 
 Emoluments perçus par l'Office vétérinaire fédéral
 
+Art. 617
+
 916.472
 
+Emoluments perçus pour les visites vétérinaires de frontière
+
+1 Le bureau de douane fixe les émoluments des visites vétérinaires de frontière
+
+(art. 15 à 18) selon les dispositions applicables aux douanes. Les art. 12 et 14
+OGEmol18 ne sont pas applicables.
 2 Des
 
 émoluments en fonction du temps consacré et les frais de déplacement
@@ -191,6 +187,29 @@ de calcul, la compétence et la procédure sont régies par l’art. 109 de la l
 du 1er octobre 1925 sur les douanes21.
 Art. 9 à 1422
 
+17
+18
+19
+20
+21
+22
+
+Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
+(RO 2006 2709).
+RS 172.041.1
+Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
+(RO 2006 2709).
+Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
+(RO 2006 2709).
+RS 631.0
+Abrogés par le ch. I de l’O du 16 juin 2006, avec effet au 1er août 2006 (RO 2006 2709).
+
+3
+
+916.472
+
+Agriculture
+
 Chapitre 2
 Section 1
 
@@ -203,28 +222,7 @@ Importation
 
 Les émoluments pour les visites vétérinaires de frontière lors de l’importation sont
 calculés d’après le tarif figurant dans l’annexe.
-
-19
-20
-21
-22
-23
-
-Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
-(RO 2006 2709).
-Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
-(RO 2006 2709).
-RS 631.0
-Abrogés par le ch. I de l’O du 16 juin 2006, avec effet au 1er août 2006 (RO 2006 2709).
-Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 1422).
-
-3
-
-916.472
 Art. 1624
-
-Agriculture
 
 Transit
 
@@ -236,15 +234,16 @@ sont soumis des animaux en transit en provenance ou à destination de la Communa
 les animaux en transit en provenance ou à destination d’autres pays sont fixés
 comme suit:
 Envois comprenant:
-
-Fr.
-
 a.
 
 jusqu’à 25 animaux des espèces équine et bovine ou
 jusqu’à 50 animaux des espèces ovine, caprine et porcine:
 les mêmes montants que pour les examens lors de
-l’importation, mais au plus par envoi:
+l’importation, mais au plus par envoi
+
+Fr.
+
+50.–
 
 b.
 
@@ -265,8 +264,6 @@ examens lors de l’importation, mais au plus
 
 par envoi 30.–
 
-50.–
-
 3 Pour la visite vétérinaire de frontière à laquelle sont soumis les animaux qui, pro-
 
 venant d’autres pays, entrent en Suisse par voie aérienne et sont ensuite transportés
@@ -275,7 +272,27 @@ par voie terrestre vers la Communauté européenne ou vers la Norvège, les émo
 
 laitiers conformément à l’art. 61, al. 1bis, de l’ordonnance du 20 avril 1988 concernant l’importation, le transit et l’exportation d’animaux et de produits animaux25, les
 émoluments fixés dans l’annexe sont applicables.26
+
+23
+24
+25
+26
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1422).
+Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1422).
+RS 916.443.11
+Introduit par le ch. II de l’O du 9 avril 2003, en vigueur depuis le 1er juillet 2003
+(RO 2003 1598).
+
+Emoluments perçus par l'Office vétérinaire fédéral
+
 Art. 1727
+
+916.472
 
 Exportation
 
@@ -285,33 +302,13 @@ sont soumis des animaux et des marchandises exportés vers la Communauté europ�
 2 Les émoluments pour la visite vétérinaire de frontière à laquelle sont soumis les
 
 animaux exportés vers d’autres pays sont fixés comme suit:
-
-24
-25
-26
-27
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 1422).
-RS 916.443.11
-Introduit par le ch. II de l’O du 9 avril 2003, en vigueur depuis le 1er juillet 2003
-(RO 2003 1598).
-Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 1422).
-
-Emoluments perçus par l'Office vétérinaire fédéral
-
-916.472
-
 Envois comprenant:
 a.
 
 jusqu’à 25 animaux des espèces équine et bovine ou
 jusqu’à 50 animaux des espèces ovine, caprine et porcine:
 les mêmes montants que pour les examens lors de
-l’importation, mais au plus par envoi:
+l’importation, mais au plus par envoi
 
 Fr.
 
@@ -356,6 +353,7 @@ des espèces bovine, ovine, caprine et porcine se montent à 16 francs par ensem
 d’1 à 9 animaux et à 1 fr. 60 par animal supplémentaire, mais à 160 francs au plus
 pour des troupeaux entiers:
 
+27
 28
 29
 30
@@ -373,7 +371,8 @@ c.
 
 par année pour le pacage journalier des animaux suisses et étrangers (à
 acquitter lors du premier passage de la frontière).
-
+Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1422).
 RS 453
 RS 632.10 annexe
 Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
@@ -545,13 +544,18 @@ Agrément d’entreprises d’exportation37
 1 L’Office fédéral perçoit les émoluments et débours ci-après pour l’agrément des
 
 entreprises d’exportation ainsi que pour leur contrôle:38
-un émolument de base pour l’agrément:
+
+Fr.
+
+a.
+
+un émolument de base pour l’agrément
 
 100.— à 300.—
 
 b.39
 
-un émolument de base pour le contrôle et le renouvellement de l’agrément:
+un émolument de base pour le contrôle et le renouvellement de l’agrément
 
 50.— à 150.—
 
@@ -559,19 +563,28 @@ c.
 
 un émolument par visite d’entreprise dans un
 1. abattoir avec établissement de découpe et de
-transformation:
-2. abattoir avec établissement de découpe:
-3. établissement de découpe et de transformation:
-4. abattoir:
+transformation
+2. abattoir avec établissement de découpe
+3. établissement de découpe et de transformation
+4. abattoir
 5. établissement de découpe, de transformation ou
-entrepôt frigorifique:
+entrepôt frigorifique
 6.40 entreprise au sens de l’art. 297, al. 1, let. a, de
 l’ordonnance du 27 juin 1995 sur les épizooties41
 (exploitations, centres d’insémination, entreprises
 d’élimination, marchés de bétail ou manifestations
-semblables):
+semblables)
 
-d.42
+300.—
+250.—
+200.—
+200.—
+150.—
+
+150.—
+
+d.42 les débours pour la confection du sceau officiel du vétérinaire de contrôle
+d’exportation.
 
 36
 37
@@ -584,21 +597,6 @@ d.42
 42
 
 8
-
-Fr.
-
-a.
-
-300.—
-250.—
-200.—
-200.—
-150.—
-
-150.—
-
-les débours pour la confection du sceau officiel du vétérinaire de contrôle
-d’exportation.
 
 Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 1422).
@@ -646,12 +644,12 @@ Fr.
 
 a.
 
-vérification de conditions d’importation et de textes de cer- 20.— à 100.—
-tificats:
+vérification de conditions d’importation et de textes de certificats
+20.— à 100.—
 
 b.
 
-légalisation de certificats:
+légalisation de certificats
 
 c.
 
@@ -675,17 +673,16 @@ Fr.
 45
 46
 47
-48
 
 a.
 
-établissement d’un certificat:
+établissement d’un certificat
 
 15.— à 30.—
 
 b.
 
-prélèvement d’échantillons:
+prélèvement d’échantillons
 
 10.— à 20.—
 
@@ -693,11 +690,10 @@ c.
 
 Emolument en fonction du temps consacré ainsi que les débours pour:
 1. les contrôles de matière première, de production et d’expédition, avec
-établissement de procès-verbaux ad hoc;
-2. la surveillance de l’hygiène dans l’exploitation;
-3.47 les prélèvements d’échantillons et les examens de laboratoire;
-4.48 les examens cliniques d’animaux et la récolte de données relatives à la
-situation épizootique.
+établissement de procès-verbaux ad hoc,
+2. la surveillance de l’hygiène dans l’exploitation,
+3.47 les prélèvements d’échantillons et les examens de laboratoire,
+
 Nouvelle teneur selon le ch. II de l’O du 15 août 1990, en vigueur depuis le 1er oct. 1990
 (RO 1990 1357).
 Introduit par l’art. 89 ch. 6 de l’O du 20 avril 1988 concernant l’importation, le transit et
@@ -709,8 +705,6 @@ Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er
 (RO 2002 1422).
 Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 1422).
-Introduit par le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 1422).
 
 9
 
@@ -718,6 +712,8 @@ Introduit par le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 20
 
 Agriculture
 
+4.48 les examens cliniques d’animaux et la récolte de données relatives à la
+situation épizootique.
 3 En cas d’exportation d’animaux, les vétérinaires de contrôle d’exportation prélè-
 
 vent les émoluments fixés à l’al. 2 directement auprès des détenteurs d’animaux.49
@@ -735,18 +731,16 @@ Fr.
 
 a.
 
-dans le cas d’une demande de nouvelle autorisation
-d’un produit
+dans le cas d’une demande de nouvelle
+autorisation d’un produit
 
-entre 1500.– et
-10 000.–
+entre 1500.– et 10 000.–
 
 b.
 
 dans le cas d’une demande de renouvellement
 périodique de l’autorisation ou d’une demande de
 modification d’une autorisation existante
-
 entre 200.– et 3000.–
 
 c.
@@ -766,6 +760,7 @@ Art. 23
 
 poissons se montent à:
 
+48
 49
 50
 
@@ -775,34 +770,42 @@ Fr.
 
 a.
 
-autopsie avec examen parasitologique:
+autopsie avec examen parasitologique
 
 25.—
 
 b.
 
-examen bactériologique:
+examen bactériologique
 
 15.—
 
 c.
 
-examen histologique:
+examen histologique
 
 15.—
 
 d.
 
-sérologie virale:
+sérologie virale
 
 30.—
 
 e.
 
-isolement du virus:
+isolement du virus
 
 80.—
 
+f.
+
+examen chimique d’échantillons d’eau
+
+10.—
+
+Introduit par le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1422).
 Introduit par le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 1422).
 Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
@@ -812,27 +815,21 @@ Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er
 
 Emoluments perçus par l'Office vétérinaire fédéral
 
-f.
-
-examen chimique d’échantillons d’eau:
-
-10.—
-
 g.
 
+h.
+
 examen d’échantillons d’eau avec test sur animaux:
-pour le premier échantillon:
-pour chacun des suivants:
+pour le premier échantillon
+pour chacun des suivants
 
 80.—
 40.—
 
 visites d’exploitations et de cours d’eau:
-par demi journée:
+par demi journée
 
 200.—
-
-h.
 
 2 Pour l’établissement de rapports et d’expertises, l’émolument est perçu en fonction
 
@@ -846,35 +843,92 @@ Section 7
 Art. 2451
 
 Section 852
-Examen des organes chargés du contrôle de l’hygiène des viandes
+Formation qualifiante et examens des organes chargés d’assumer
+des fonctions dans le Service vétérinaire public
 Art. 24a
-Pour les examens auxquels sont soumis les organes chargés du contrôle de l’hygiène
-des viandes, l’Office fédéral perçoit les émoluments suivants:
+1 Pour la formation qualifiante des organes chargés d’assumer des fonctions dans le
+
+Service vétérinaire public, l’Office fédéral prélève les montants maximaux suivants
+à titre de finance de cours:
 Fr.
 
 a.
 
-examen de vétérinaires dirigeants, un émolument de base de
-
-700.––
+formation de vétérinaire officiel
 
 b.
 
-examen d’inspecteurs des viandes, un émolument de base de
+formation de vétérinaire officiel dirigeant
 
-800.––
+2500.–
 
 c.
 
-examen de candidats avec un diplôme étranger
+formation d’expert officiel
 
-100.––
+2500.–
 
 d.
 
-délivrance des diplômes
+formation d’auxiliaire officiel
 
-50.––
+1000.–
+
+2 Pour l’examen, il prélève les taxes suivantes:
+
+51
+52
+
+4000.–
+
+Fr.
+
+a.
+
+examen de vétérinaire officiel
+
+800.–
+
+b.
+
+examen de vétérinaire officiel dirigeant
+
+600.–
+
+c.
+
+examen d’expert officiel
+
+600.–
+
+d.
+
+examen d’auxiliaire officiel (sous réserve de la let. e)
+
+400.–
+
+Abrogé par le ch. I de l’O du 8 mars 2002 (RO 2002 1422).
+Introduite par le ch. 5 de l’annexe 3 à l’O du 1er mars 1995 sur l’hygiène des viandes,
+[RO 1995 1666]. Nouvelle teneur selon le ch. 6 de l'annexe 2 à l'O du 24 janv. 2007
+concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
+(RS 916.402).
+
+11
+
+916.472
+
+e.
+
+Agriculture
+
+examen des auxiliaires officiels qui n’effectuent
+que l’examen de recherche des trichinelles
+
+100.–
+
+3 Pour la délivrance du certificat de capacité aux candidats qui ont réussi l’examen, il
+
+prélève un émolument de 50 francs.
 
 Chapitre 3
 
@@ -887,29 +941,16 @@ Abrogation du droit en vigueur
 Sont abrogés:
 1.
 
-51
-52
-53
-
 l’ordonnance du 13 juin 1977 concernant les taxes perçues par l’Office vétérinaire fédéral53;
 
-Abrogé par le ch. I de l’O du 8 mars 2002 (RO 2002 1422).
-Introduite par le ch. 5 de l’annexe 3 à l’O du 1er mars 1995 sur l’hygiène des viandes,
-en vigueur depuis le 1er juillet 1995 [RO 1995 1666].
-[RO 1977 1230, 1979 2634 art. 2 ch. 7, 1981 1248 art. 24 ch. 2, 1986 1408 art. 72 ch. 5]
-
-11
-
-916.472
 2.
-
-Art. 26
-
-Agriculture
 
 le tarif des taxes du 1er avril 1972 pour les visites vétérinaires à la frontière
 concernant le bétail d’estivage et d’hivernage exporté temporairement en
 République fédérale d’Allemagne ou en Autriche54.
+
+Art. 26
+
 Disposition transitoire
 
 L’ordonnance du 13 juin 197755 reste applicable aux prestations fournies avant l’entrée en vigueur de la présente ordonnance.
@@ -919,11 +960,13 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1986.
 
+53
 54
 55
 
 12
 
+[RO 1977 1230, 1979 2634 art. 2 ch. 7, 1981 1248 art. 24 ch. 2, 1986 1408 art. 72 ch. 5]
 [RO 1972 791]
 [RO 1977 1230, 1979 2634 art. 2 ch. 7, 1981 1248 art. 24 ch. 2, 1986 1408 art. 72 ch. 5]
 
@@ -931,7 +974,11 @@ La présente ordonnance entre en vigueur le 1er janvier 1986.
 
 56
 
-1100
+Autres animaux:
+– mammifères:
+– – primates
+
+0106.
 
 24.—
 
@@ -1023,15 +1070,12 @@ Provenance: Communauté européenne et Norvège
 Introduite par le ch. II de l’O du 8 mars 2002 (RO 2002 1422). Mise à jour selon le ch. II de l’O du 9 avril 2003 (RO 2003 1598), le ch. III de l’O
 du 23 juin 2004 (RO 2004 3113) et le ch. II 15 de l’annexe 4 à l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2995).
 
-0106.
+1100
 
 Coqs, poules, canards, oies, dindons, dindes et pintades
 des espèces domestiques:
 – destinées à la boucherie
 – autres
-Autres animaux:
-– mammifères:
-– – primates
 
 a. Animaux vivants
 Chevaux, ânes, mulets et bardots
@@ -1056,23 +1100,67 @@ Emoluments pour les visites vétérinaires de frontière lors de l’importation
 
 Emoluments perçus par l'Office vétérinaire fédéral
 
+24.—
+24.—
+24.—
+
+– – autres reptiles
+
+– oiseaux:
+– – oiseaux de proie
+– – psittaciformes (y compris les perroquets, perruches,
+aras et cacatoès)
+
+– – gibier à plumes
+
+3100
+3200
+
+3910
+
 14
 
 ex
 ex
+
+3990
+3990
+
+– – oiseaux chanteurs
+– – autres oiseaux
+
+—
+
+24.—
+24.—
+
+24.—
+
+—
+—
+
+280.—
+
+—
+—
+
+—
+
+280.—
+280.—
+—
+
+24.—
 
 1900
 2000
 
 ex
 
-3990
-3990
-
-3910
-
-3100
-3200
+24.—
+24.—
+24.—
+—
 
 1900
 1900
@@ -1081,72 +1169,6 @@ ex
 ex
 ex
 ex
-
-1200
-
-Numéro du tarif douanier
-
-Agriculture
-
-– – oiseaux chanteurs
-– – autres oiseaux
-
-– – gibier à plumes
-
-– – autres reptiles
-– oiseaux:
-– – oiseaux de proie
-– – psittaciformes (y compris les perroquets, perruches,
-aras et cacatoès)
-
-– – baleines, dauphins et marsouins (mammifères de
-l’ordre des cétacés), lamantins et dudongs
-(mammifères de l’ordre des siréniens)
-– – chiens et chats
-– – lapins
-– – rongeurs, à l’exclusion des souris et des rats
-destinés à des laboratoires ou à l’alimentation des
-animaux, des cobayes et des hamsters dorés
-– – autres mammifères
-– reptiles
-– – tortues, crocodiles et sphénodons
-
-Désignation de la marchandise
-
-24.—
-24.—
-
-24.—
-
-24.—
-24.—
-
-—
-—
-
-280.—
-
-—
-—
-
-—
-
-—
-
-24.—
-24.—
-
-—
-
-280.—
-280.—
-—
-
-24.—
-
-24.—
-24.—
-24.—
 
 —
 
@@ -1160,10 +1182,11 @@ par pièce
 par 100 kg
 brut
 
-50.—
 par pièce
 2.—
 5.—
+
+50.—
 
 par 100 kg
 brut
@@ -1208,10 +1231,11 @@ par pièce
 par 100 kg
 brut
 
-50.—
 par pièce
 2.—
 5.—
+
+50.—
 
 par 100 kg
 brut
@@ -1230,18 +1254,40 @@ Emolument
 Emolument par
 minimal par envoi unité
 
+24.—
+
+Provenance: autres pays
+
 Emolument
 Emolument
 Emolument par
 minimal par envoi maximal par envoi unité
 
-24.—
-
-Provenance: autres pays
+916.472
 
 Provenance: Communauté européenne et Norvège
 
-916.472
+24.—
+
+Désignation de la marchandise
+
+– – baleines, dauphins et marsouins (mammifères de
+l’ordre des cétacés), lamantins et dudongs
+(mammifères de l’ordre des siréniens)
+– – chiens et chats
+– – lapins
+– – rongeurs, à l’exclusion des souris et des rats
+destinés à des laboratoires ou à l’alimentation des
+animaux, des cobayes et des hamsters dorés
+– – autres mammifères
+– reptiles
+– – tortues, crocodiles et sphénodons
+
+1200
+
+Numéro du tarif douanier
+
+Agriculture
 
 15
 
@@ -2240,6 +2286,8 @@ Emoluments perçus par l'Office vétérinaire fédéral
 
 22
 
+ex 4102. 1000/2900
+
 ex 1521. 9010/9020
 ex 4101. 2000/9000
 
@@ -2248,13 +2296,22 @@ ex 1504. 3010/3099
 f. Contrôles de marchandises requis par la Convention
 sur la conservation des espèces
 Graisses et huiles et leurs fractions, de baleine, même
-24.—
 raffinées mais non chimiquement modifiées (à l’exclusion
 de l’huile de foie médicinale)
 Blanc de baleine (spermaceti)
-24.—
-Peaux brutes de bovins ou d’équidés, à l’exclusion de celles 24.—
+Peaux brutes de bovins ou d’équidés, à l’exclusion de celles
 d’animaux domestiques
+Peaux brutes d’ovins, à l’exclusion de celles d’animaux
+domestiques
+
+24.—
+
+24.—
+24.—
+
+24.—
+
+—
 
 —
 —
@@ -2281,6 +2338,8 @@ huiles, fractions et autres; résidus de la préparation de telles
 graisses, huiles, fractions et autres
 
 5.—
+
+5.—
 5.—
 
 5.—
@@ -2291,6 +2350,8 @@ graisses, huiles, fractions et autres
 —.25
 
 24.—
+
+24.—
 24.—
 
 24.—
@@ -2299,6 +2360,8 @@ graisses, huiles, fractions et autres
 
 24.—
 24.—
+
+5.—
 
 5.—
 5.—
@@ -2359,11 +2422,6 @@ RS 453.1
 
 ex 4301. 6000/9000
 
-ex 4103. 1000/9000
-
-Peaux brutes d’ovins, à l’exclusion de celles d’animaux
-24.—
-domestiques
 Autres peaux brutes, à l’exclusion de celles d’animaux
 24.—
 domestiques
@@ -2385,15 +2443,9 @@ vétérinaire à la frontière
 
 5.—
 
-5.—
-
 —
 
 —
-
-—
-
-24.—
 
 24.—
 
@@ -2407,13 +2459,11 @@ vétérinaire à la frontière
 
 5.—
 
-5.—
-
 Emolument
 Emolument par
 minimal par envoi unité
 
-ex 4102. 1000/2900
+ex 4103. 1000/9000
 
 Provenance: autres pays
 
@@ -2432,8 +2482,8 @@ Numéro du tarif douanier
 
 Emoluments perçus par l'Office vétérinaire fédéral
 
+916.472
+
 24
 
 Agriculture
-
-916.472
