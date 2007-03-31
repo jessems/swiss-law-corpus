@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "823.1"
-title: "Dekret betreffend die Bekämpfung der Schwarzarbeit"
+title: "Ausführungsgesetz zum Bundesgesetz über die minimalen Arbeits- und Lohnbedingungen für in die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen (EntsG) und zum Bundesgesetz über Massnahmen zur Bekämpfung der Schwarzarbeit (BGSA)"
 lang: "de"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/93855/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/93860/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18647"
 format: "pdf"
 ---
@@ -12,210 +12,293 @@ format: "pdf"
 823.1
 -1-
 
-Dekret
-betreffend die Bekämpfung der Schwarzarbeit
-vom 17. November 1999
-
+Ausführungsgesetz
+zum Bundesgesetz über die minimalen Arbeitsund Lohnbedingungen für in die Schweiz
+entsandte Arbeitnehmerinnen und Arbeitnehmer
+und flankierende Massnahmen (EntsG) und zum
+Bundesgesetz über Massnahmen zur Bekämpfung
+der Schwarzarbeit (BGSA)
+vom 14. März 2007
 Der Grosse Rat des Kantons Wallis
-eingesehen die Artikel 15 und 32, Absatz 2 der Kantonsverfassung;
+eingesehen das Bundesgesetz über die minimalen Arbeits- und
+Lohnbedingungen für in die Schweiz entsandte Arbeitnehmerinnen und
+Arbeitnehmer und flankierende Massnahmen vom 8. Oktober 1999
+(Bundesgesetz über die in die Schweiz entsandten Arbeitnehmerinnen und
+Arbeitnehmer; EntsG) und dessen Verordnung vom 21. Mai 2003 (EntsV);
+eingesehen das Bundesgesetz über Massnahmen zur Bekämpfung der
+Schwarzarbeit vom 17. Juni 2005 (Bundesgesetz gegen die Schwarzarbeit,
+BGSA) und dessen Verordnung vom 6. September 2006 (VOSA);
 auf Antrag des Staatsrates,
-beschliesst:
-
-1. Abschnitt: Allgemeine Bestimmungen
+verordnet:
 Art. 1
 Zweck
-Das vorliegende Dekret bezweckt die Bekämpfung der Schwarzarbeit, die
-Verbesserung der Prävention, die Verstärkung der Kontroll- und Sanktionsmöglichkeiten sowie die Koordination der verschiedenen Kontrollinstanzen,
-namentlich der staatlichen Dienststellen, der paritätischen Kommissionen und
-der Sozialversicherungen.
+1
+Dieses Gesetz bezweckt die Anwendung der Bundesvorschriften im Bereich
+der entsandten Arbeitnehmer und der Schwarzarbeit.
+2
+Es bezweckt im Besonderen:
+a) die Verbesserung der Prävention der Schwarzarbeit sowie des Lohn- und
+Sozialdumpings;
+b) die Bekämpfung der Schwarzarbeit sowie des Lohn- und Sozialdumpings;
+c) die Koordination der verschiedenen Aktivitäten der Kontrollorgane im
+Bereich des Arbeitsmarktes, namentlich durch den Abschluss von
+Leistungsvereinbarungen.
+3
+Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts oder
+der Funktion in gleicher Weise für Mann oder Frau.
+
+1. Abschnitt:
+
+Zuständige Organe
+
 Art. 2
-Grundsatz
-Unter Schwarzarbeit im Sinne des vorliegenden Dekrets versteht man gewisse
-Formen von Verletzungen des eidgenössischen und kantonalen Rechts, namentlich:
-– die Verstösse der Arbeitgeber gegen die Gesetzgebung über die ausländischen Arbeitskräfte, wie der heimliche Einsatz von Ausländern, die von
-ausländischen Unternehmen ohne Bewilligung ausgeführten Arbeiten;
-– die Missachtung der Bestimmungen der Sozialversicherungen, wie die der
-Arbeitslosenversicherung nicht angegebenen Einkommen (seitens der Arbeitgeber oder der Arbeitnehmer) oder das Unterlassen von Anzeigen an die
-obligatorischen Versicherungen;
-– die Arbeiten für Dritte, ob entgeltlich oder nicht, welche von Arbeitnehmern ausgeführt werden, die ihren Arbeitgeber während der Freizeit konkurrenzieren (Verstösse gegen die Gesamtarbeitsverträge und die Normalarbeitsverträge sowie gegen Art. 321 a, Abs. 3 OR) ;
-– die den Sozialversicherungen nicht angegebenen Arbeiten, welche durch
-Arbeitnehmer von Drittunternehmen (Industrie, grosser Regiebetrieb, Verwaltung) ausserhalb der Arbeitszeit ausgeführt werden (Verletzung des Arbeitsvertrages, unechte Selbständigerwerbende) ;
-– die Arbeiten von privaten Kommanditären, auf denen keine Sozialversicherungsbeiträge erhoben werden ;
+Staatsrat
+1
+Der Staatsrat übt die Oberaufsicht über den Vollzug der Bundesvorschriften
+im Bereich der entsandten Arbeitnehmer und der Schwarzarbeit aus.
+2
+Er erlässt die Vollzugsbestimmungen und übt im Besonderen folgende
+Kompetenzen aus:
 
 823.1
--2– all die anderen Verstösse, die geeignet sind, eine Verzerrung des Wettbewerbes zu bewirken, wie die Verletzung der Pflichten im Bereich des
-Schutzes der Gesundheit, der Sicherheit am Arbeitsplatz, der Umwelt und
-der Natur (Wasser- und Luftverschmutzung, Abfälle).
-
-2. Abschnitt: Organisation
-Art. 31
-Kontrollorgane
+-2a) er setzt eine tripartite Kommission ein und präzisiert deren
+Zusammensetzung, Organisation, Funktionsweise und Aufgaben;
+b) er bezeichnet die für die Anwendung des vorliegenden Gesetzes
+zuständigen Dienststellen;
+c) er bezeichnet das Organ, das für die Behandlung von Streitfällen, die sich
+aus dem Vollzug der Kontrollen durch die kantonale tripartite Kommission
+im Sinne von Artikel 360b Absatz 5 OR ergeben, zuständig ist;
+d) er genehmigt die von der kantonalen tripartiten Kommission festgesetzten
+Ziele und Prioritäten sowie die von dieser erarbeiteten Aktionspläne;
+e) er schliesst Leistungsvereinbarungen mit der Bundesbehörde ab;
+f) er regelt die Einzelheiten der Zusammenarbeit mit den Sozialpartnern und
+den paritätischen Organen.
+Art. 3
+Kantonale tripartite Kommission
 1
-Der Staatsrat ist die Vollzugsbehörde bezüglich der Kontrolle des vorliegenden Dekretes. Er übt diese Funktion durch eine tripartite Aufsichtskommission
-aus (nachfolgend: Aufsichtskommission), die sich aus der gleichen Anzahl
-von Vertretern der Arbeitnehmer, der Arbeitgeber und des Staates zusammensetzt. Sie kann auf andere interessierte Partner ausgeweitet werden.
+Die kantonale tripartite Kommission (nachfolgend Kommission) setzt sich
+aus einer gleichen Zahl von Arbeitgeber- und Arbeitnehmervertretern sowie
+Vertretern des Staates zusammen.
 2
-Die Aufsichtskommission wird in die kantonale tripartite Kommission eingegliedert, die in Ausführung des Bundesgesetzes über die in die Schweiz
-entsandten Arbeitnehmerinnen und Arbeitnehmer eingesetzt wurde.
+Die Kommission übt die Aufsicht im Bereich der Schwarzarbeit sowie die
+ihr durch das EntsG übertragenen Aufgaben aus. Im Besonderen erfüllt sie
+folgende Aufgaben:
+a) sie erarbeitet periodisch einen Aktionsplan und legt gestützt darauf die
+Ziele und Prioritäten im Bereich der Kontrollen fest;
+b) sie organisiert Sensibilisierungs- und Informationskampagnen;
+c) sie
+organisiert
+und
+koordiniert
+die
+Aktivitäten
+der
+Arbeitsmarktbeobachtung;
+d) sie erstattet periodisch dem Staatsrat und dem Bund Bericht über ihre
+Tätigkeiten.
 3
-Die Mitglieder der Aufsichtskommission setzen die Ausführungsmodalitäten
-der Kontrolle über die Schwarzarbeit und deren Finanzierung durch Vereinbarung fest; letztere muss vom Staatsrat genehmigt werden.
-Art. 41
-
-Arbeitskontrolleure
-
+Die Kommission ist mit einem Exekutivbüro ausgestattet, in dem die
+Parteien repräsentativ vertreten sind.
+Art. 4
+Kantonale Beschäftigungsinspektion
 1
-
-Zwecks Verstärkung der Mittel zur Bekämpfung der Schwarzarbeit werden
-spezialisierte "Arbeitskontrolleure" eingesetzt. Sie werden aufgrund eines
-privatrechtlichen Vertrages und gestützt auf die von den Konventionsparteien
-unterzeichneten Klauseln angestellt und vom Staatsrat vereidigt.
+Die
+kantonale
+Beschäftigungsinspektion
+(nachfolgend
+Beschäftigungsinspektion) wird in die Dienststelle, die mit der
+Arbeitsinspektion betraut ist (nachfolgend Dienststelle), eingegliedert.
 2
-Sie sind zuständig, Verstösse im Zusammenhang mit dem vom vorliegenden
-Dekret verfolgten Zweck zu ermitteln und diese in Protokollen, welche anschliessend an die zuständigen Behörden zur Zusatzuntersuchung und zum
-Entscheid übermittelt werden, festzuhalten.
+Sie führt die Kontrollen im Bereich der entsandten Arbeitnehmer und der
+Schwarzarbeit gemäss den von der Kommission festgelegten Zielen und
+Prioritäten durch.
 3
-In der Ausübung dieser Aufgabe sind die Arbeitskontrolleure namentlich
-ermächtigt:
-a) Einvernahmen vorzunehmen;
-b) Baustellen, Werkstätten und Arbeitsräume zu betreten;
-c) von den angehaltenen Personen zu verlangen, dass sie ihre Identität, Aufenthalts- oder Arbeitsbewilligung nachweisen;
-d) sich alle Dokumente der Unternehmen aushändigen zu lassen, die sie zur
-Erfüllung ihrer Aufgabe der Bekämpfung der Schwarzarbeit benötigen;
-e) alle Belege zu verlangen, die geeignet sind, die Zahlungen an die Sozialversicherungen zu bescheinigen.
+Sie führt Protokoll über die Verstösse, die sie im Rahmen ihrer Tätigkeiten
+feststellt und übermittelt diese an die für die Verfolgung und die Sanktionen
+zuständigen Organe.
+4
+Das Gesetz betreffend das Dienstverhältnis der Beamten und Angestellten
+des Staates Wallis regelt den Status der Beschäftigungsinspektoren. Diese
+werden vereidigt.
 Art. 5
-Aufsicht
-Die Kontrolle über die Tätigkeit der Arbeitskontrolleure obliegt der Aufsichtskommission.
+Paritätische Organe
+1
+Die paritätischen Organe sind zuständig für die Erfüllung der ihnen
+ausdrücklich durch die Bundesgesetzgebung übertragenen Aufgaben.
 
 823.1
--3-
-
-3. Abschnitt: Aufgaben
-Art. 6
-Prävention
-Es werden Sensibilisierungs- und Informationskampagnen über die schädlichen Folgen der Schwarzarbeit organisiert.
-Art. 71
-Kontrolle
-1
-Die Arbeitskontrolleure werden beauftragt, Verstösse im Zusammenhang mit
-der Schwarzarbeit auf dem Gebiete des Kantons Wallis festzustellen und den
-Sachverhalt zu ermitteln. Im Rahmen ihrer Untersuchungshandlungen sind sie
-den Beamten der gerichtlichen Polizei gleichgestellt und ihr Bericht gilt als
-Protokoll. Es können ihnen weitere vom Gesetz vorgesehene Aufsichtsaufgaben übertragen werden.
+-3Der Staatsrat regelt die Einzelheiten der Zusammenarbeit zwischen der
+Beschäftigungsinspektion und den paritätischen Organen.
 2
-Sie werden vereidigt und akkreditiert. Sie können nötigenfalls durch die
-Kantons- oder Gemeindepolizei unterstützt werden.
-3
-Verstösse werden mittels eines Protokolls festgehalten.
-Art. 8
+
+2. Abschnitt:
+
 Zusammenarbeit
-1
-Die Organe, welche die Schwarzarbeit kontrollieren, sorgen für eine wirksame Zusammenarbeit zwischen den Arbeitgeber- und Arbeitnehmervereinigungen sowie mit anderen Berufsorganisationen.
-2
-Die in Artikel 1 aufgezählten Instanzen koordinieren ihre Vorkehren und
-arbeiten mit allen Dienststellen der kantonalen Verwaltung zusammen, insbesondere mit der Dienststelle für Industrie, Handel und Arbeit, der Dienststelle
-für Zivilstandswesen und Fremdenkontrolle, der Dienststelle für Arbeitnehmerschutz und Dienstverhältnisse, der Dienststelle für Umweltschutz, dem
-Kantonalen Laboratorium, der Dienststelle für Wald und Landschaft, der
-Steuerverwaltung sowie mit den verschiedenen Organen der Sozialversicherungen. Letztere sind ebenfalls zur Mitarbeit an der Ausbildung der Arbeitskontrolleure verpflichtet, indem sie diese einarbeiten und mit den verschiedenen Gesetzgebungen sowie mit dem anwendbaren Verfahren vertraut machen,
-die in ihren Zuständigkeitsbereich fallen.
 
-4. Abschnitt: Verfahren
+Art. 6
+Die Kontrollorgane
+Die Kommission sorgt für die Koordination der Kontrollstellen untereinander,
+um Doppelspurigkeiten zu vermeiden und den Betriebsablauf weder zu
+belasten noch zu stören.
+Art. 7
+Weitere Zusammenarbeit
+Die Kontrollorgane arbeiten mit den zuständigen Behörden der Kantone und
+des
+Bundes
+in
+Sachen
+Arbeitsinspektion,
+Arbeitsmarkt
+und
+Arbeitslosenversicherung,
+Beschäftigung,
+Polizei,
+Flüchtlingswesen,
+Ausländerpolizei, Zivilstand sowie Steuerwesen zusammen wie auch mit den
+Behörden der Kantone und des Bundes und den privaten Organisationen, die
+für den Vollzug der Sozialversicherungsgesetzgebung zuständig sind.
+
+3. Abschnitt:
+
+Sanktionen und administrative Massnahmen
+
+Art. 8
+Bussen und Ausschluss
+1
+Die Dienststelle
+a) spricht Bussen bis zu 5'000 Franken gemäss Artikel 9 Absatz 2 Buchstabe
+a EntsG und Art. 18 BGSA sowie Bussen gemäss Artikel 12 Absatz 1
+EntsG aus;
+b) kann bei Verstössen gegen Artikel 2 EntsG, die nicht geringfügig sind, bei
+Verstössen im Sinne von Artikel 12 Absatz 1 EntsG oder bei
+Nichtbezahlung rechtskräftiger Bussen als Folge von Verstössen gegen das
+EntsG dem betreffenden Arbeitgeber verbieten, während ein bis fünf
+Jahren in der Schweiz seine Dienste anzubieten;
+c) auferlegt
+dem
+fehlbaren
+Arbeitgeber
+beziehungsweise
+Selbstständigerwerbenden die Kontrollkosten. Im Falle offensichtlicher
+Verletzung der Artikel 2 und 6 EntsG und handelt es sich dabei um
+geringfügige Verstösse, kassiert die Beschäftigungsinspektion eine
+Bussengarantie ein, die zur Deckung des mutmasslichen Bussenbetrags
+sowie der Kontrollkosten bestimmt ist.
+2
+Gegen den Bussenentscheid beziehungsweise die Verfügung kann innerhalb
+von 30 Tagen ab Eröffnung bei der Dienststelle Einsprache erhoben werden.
+3
+Das erstinstanzliche Verfahren und das Rechtsmittelverfahren richten sich
+nach den Bestimmungen des Gesetzes über das Verwaltungsverfahren und die
+Verwaltungsrechtspflege.
 Art. 9
-Behandlung der Akten
+Weitere Sanktionen und administrative Massnahmen
 1
-Die Arbeitskontrolleure übermitteln die Protokolle dem Sekretariat der Aufsichtskommission.
+Die in Anwendung von Artikel 13 BGSA ausgesprochenen Sanktionen sind
+gemäss den Bestimmungen des Gesetzes über das Verwaltungsverfahren und
+die Verwaltungsrechtspflege mit Beschwerde an den Staatsrat anfechtbar.
 2
-Diese sind bis zum Beweis des Gegenteils massgebend.
+Bei der Verfolgung und Beurteilung von strafbaren Handlungen finden das
+Einführungsgesetz zum schweizerischen Strafgesetzbuch und die
+
+823.1
+-4Strafprozessordnung des Kantons Wallis Anwendung. Vorbehalten bleibt die
+Zuständigkeit der Dienststelle zur Bestrafung von Übertretungen.
+3
+Im Übrigen wenden die zuständigen Verwaltungs- und Gerichtsbehörden
+jene Sanktionen und administrativen Massnahmen an, die sich aus den
+betroffenen Rechtsgebieten ergeben. Die entsprechenden Verfahrens- und
+Rechtsmittelverfahrensbestimmungen sind dabei anzuwenden.
 Art. 10
-Ahndung der Zuwiderhandlungen
+Feststellungsansprüche
 1
-Das Sekretariat übermittelt die Akten den für die Ahndung der festgestellten
-Zuwiderhandlungen zuständigen Instanzen.
+Die Organisationen, die nach ihren Statuten die sozialen und wirtschaftlichen
+Interessen der Arbeitnehmer oder der Arbeitgeber wahren, haben ein
+selbstständiges Klagerecht auf Feststellung einer Verletzung des EntsG.
 2
-Jede Instanz ergreift die Sanktionen und administrativen Massnahmen gemäss den Bestimmungen und der Gesetzgebung im betreffenden Bereich,
-ohne Präjudiz für die gerichtliche Verfolgung, die aufgenommen werden
-
-823.1
--4kann.
+Hat ein Arbeitnehmer die Schweiz wegen Verletzung des Ausländerrechts
+verlassen, hat die gewerkschaftliche Organisation, deren Mitglied der
+betreffende Arbeitnehmer ist, gestützt auf Artikel 15 BGSA ein Klagerecht
+auf Feststellung der Ansprüche, die der Arbeitnehmer aus einem
+Arbeitsverhältnis gegen den Arbeitgeber geltend machen könnte.
 3
-Die Instanzen informieren die Aufsichtskommission über ihre Entscheide.
+Die oben erwähnten Feststellungsklagen fallen nach Massgabe ihres
+Streitwerts entweder in die Zuständigkeit des Arbeitsgerichts oder der
+ordentlichen Gerichtsbarkeit. Je nach Zuständigkeit richtet sich das Verfahren
+nach dem kantonalen Arbeitsgesetz oder nach der Zivilprozessordnung.
+
+4. Abschnitt:
+
+Finanzierung
+
 Art. 11
-Amtsgeheimnis
-Die Arbeitskontrolleure, die Mitglieder der Aufsichtskommission und die
-anderen im Rahmen der Anwendung dieses Gesetzes geschaffenen Stellen
-sowie ihr Personal sind, unter Vorbehalt ihrer Informations- und Zusammenarbeitspflicht, der Geheimhaltungspflicht unterstellt.
-
-5. Abschnitt: Finanzierung
+Kosten
+1
+Der Kanton trägt die Betriebskosten der tripartiten Kommission. Der
+Staatsrat setzt den Betrag der Entschädigungen und der anrechenbaren
+Reisespesen fest.
+2
+Der Kanton trägt die Kosten der Beschäftigungsinspektion, sofern diese nicht
+durch die eingezogenen Bussen- und Kontrollkostenbeträge sowie durch die
+Bundessubventionen gedeckt sind. Der Staatsrat setzt den Tarif für die
+Tätigkeiten der mit den Kontrollen betrauten Personen fest.
 Art. 12
-Verwaltungskosten
+Entschädigung der Sozialpartner
 1
-Die Verwaltungskosten werden von den Konventionsparteien übernommen
-(Art. 3, Abs. 3).
+Die Sozialpartner, die Vertragspartei eines allgemeinverbindlich erklärten
+Gesamtarbeitsvertrags sind, haben Anspruch auf eine Entschädigung der
+Kosten, die ihnen aus dem Vollzug des EntsG zusätzlich zum üblichen
+Vollzug des Gesamtarbeitsvertrags entstehen.
 2
-Die finanzielle Beteiligung des Staates beträgt zwei Drittel dieser Kosten.
-Art. 13
-Verwaltung
-1
-Die Aufsichtskommission verwaltet die finanziellen Mittel, welche für die
-Organisation der Kontrollen und der Präventivmassnahmen nötig sind.
-2
-Die Abrechnungen werden dem kantonalen Finanzinspektorat unterbreitet.
+Im Falle einer Allgemeinverbindlicherklärung des Bundes kommt der Bund
+für die Entschädigung auf; im Falle einer Allgemeinverbindlicherklärung des
+Kantons Wallis kommt der Kanton Wallis dafür auf.
 3
-Die Aufsichtskommission legt jedes Jahr dem Staatsrat einen Geschäftsbericht vor.
-
-6. Abschnitt: Straf- und Schlussbestimmungen
-Art. 14
-Strafbestimmungen
-Jeder, der ohne hinreichenden Grund die Arbeitskontrolleure daran hindert,
-ihre Aufgabe korrekt zu erfüllen, indem er namentlich die Auskünfte, die Herausgabe von Dokumenten oder ihnen den Zutritt zu den Standorten und den
-kontrollierten Räumlichkeiten verweigert, wird mit einer Busse von 500 Franken bis 10 000 Franken bestraft. Vorbehalten bleibt die Anwendung von Artikel 292 des Schweizerischen Strafgesetzbuches.
-Art. 15
-In einem Unternehmen begangene Übertretungen
-Der Unternehmer oder Arbeitgeber, der Auftraggeber oder Vertretene sowie
-das Organ einer juristischen Person, der es vorsätzlich unterlassen hat, den
-Untergebenen, den Bevollmächtigten oder den Vertreter über seine Pflichten
-gegenüber dem Arbeitskontrolleur zu informieren oder das Hindernis zu beseitigen, ist für diese Übertretung persönlich verantwortlich.
-Art. 161
-Zuständige Behörde
-1
-Die Dienststelle für Arbeitnehmerschutz und Arbeitsverhältnisse ist zuständig für die Instruktion und das Aussprechen von Bussen gemäss Artikel 14.
-2
-Das anwendbare Verfahren richtet sich nach dem Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege.
+Der Betrag und die Modalitäten des Entschädigungsanspruchs werden von
+der Direktion für Arbeit des Seco beziehungsweise vom Staatsrat des Kantons
+Wallis festgelegt.
 
 823.1
--53
+-5-
 
-Der Ertrag der Bussen (Art. 14) ist für die Staatskasse bestimmt und der
-Staat ist mit dem Inkasso beauftragt. Der Ertrag wird prioritär zur Deckung
-der Lasten, die sich aus der Anwendung des vorliegenden Dekretes ergeben,
-verwendet.
-Art. 171
-Schlussbestimmungen
+5. Abschnitt:
+
+Übergangs- und Schlussbestimmungen
+
+Art. 13
+Vollzugs- und Übergangsbestimmungen
 1
-Das vorliegende Dekret unterliegt dem Resolutivreferendum.
+Der Staatsrat erlässt die zur Anwendung dieses Gesetzes notwendigen
+Bestimmungen.
 2
-Der Staatsrat setzt das vorliegende Dekret unverzüglich in Kraft. Es fällt mit
-dem Inkrafttreten eines Gesetzes über denselben Gegenstand dahin, spätestens
-aber am 31. Dezember 2008.
-So angenommen in zweiter Lesung im Grossen Rate, zu Sitten, den 17. November 1999.
-Die Präsidentin des Grossen Rates: Marie-Paule Zufferey-Ravaz
-Die Schriftführer: Hans-Peter Constantin, Madeleine Mayor
-Titel und Änderungen
-D betreffend die Bekämpfung der Schwarzarbeit
-vom 17. November 1999
+Er erlässt zudem alle notwendigen Übergangsbestimmungen, insbesondere
+jene betreffend die Übernahme der Ausstattung und der bestehenden
+Einrichtungen.
+Art. 14
+Aufhebung
+Sämtliche von diesem Gesetz abweichenden Bestimmungen sind aufgehoben,
+namentlich:
+a) das Einführungsgesetz zum Bundesgesetz über die in die Schweiz
+entsandten Arbeitnehmerinnen und Arbeitnehmer vom 6. März 2003;
+b) das Dekret betreffend die Bekämpfung der Schwarzarbeit vom 17.
+November 1999;
+c) das Reglement über die kantonale tripartite Kommission vom 7. April
+2004.
+Art. 15
+Inkrafttreten
 1
-Änderung vom 15. Dezember 2004: n.W.: Art. 3, 4
-7, 16, 17
-a.: aufgehoben; n.: neu; n. W.: neuer Wortlaut
+Das vorliegende Gesetz, erlassen in Ausführung von Bundesrecht, unterliegt
+nicht dem fakultativen Referendum.
+2
+Der Staatsrat setzt den Zeitpunkt des Inkrafttretens des vorliegenden
+Gesetzes fest.
+So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 14. März
+2007.
+Der Präsident des Grossen Rates: Albert Bétrisey
+Der Chef des Parlamentsdienstes: Claude Bumann
+Die Bestimmungen über die Anwendung des EntsG treten am 1. April 2007 in
+Kraft.
+Die Bestimmungen über die Anwendung des BGSA treten am 1. Januar 2008
+in Kraft.
 
-Publikation
-
-In Kraft
-
-GS/VS 1999, 61
-
-1.1.2000
-
-Abl. Nr. 2/2005
-
-1.1.2005
+Powered by TCPDF (www.tcpdf.org)
