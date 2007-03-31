@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
 title: "Loi fédérale du 19 décembre 1986 contre la concurrence déloyale (LCD)"
 short: "LCD"
 lang: "fr"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20060701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20060701-fr-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20070401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Loi fédérale
 contre la concurrence déloyale
 
-241.
+241
 
 (LCD)
-du 19 décembre 1986 (Etat le 20 juin 2006)
+du 19 décembre 1986 (Etat le 1er avril 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 31bis, al. 2, 31sexies, 64 et 64bis de la constitution fédérale1;2
@@ -67,7 +67,7 @@ FF 1983 II 1037
 
 1
 
-241.
+241
 
 Concurrence déloyale
 
@@ -117,19 +117,16 @@ claires sur le montant net du crédit, le coût total du crédit et le taux annu
 effectif global;
 l.6
 
+4
+5
+6
+
+2
+
 omet, dans des annonces publiques en matière de crédit à la consommation
 portant sur des marchandises ou des services, de désigner nettement sa raison de commerce, ou de donner des indications claires sur le prix de vente
 au comptant, le prix de vente résultant du contrat de crédit et le taux annuel
 effectif global;
-
-m.7 offre ou conclut, dans le cadre d’une activité professionnelle, un contrat de
-crédit à la consommation ou une vente avec paiements préalables en utilisant
-4
-5
-6
-7
-
-2
 
 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
 1er nov. 1995 (RO 1995 4086 4087; FF 1994 III 449).
@@ -137,20 +134,27 @@ Nouvelle teneur selon le ch. II 2 de l’annexe 2 à la LF du 23 mars 2001 sur l
 consommation, en vigueur depuis le 1er janv. 2003 (RS 221.214.1).
 Nouvelle teneur selon le ch. II 2 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la
 consommation, en vigueur depuis le 1er janv. 2003 (RS 221.214.1).
-Nouvelle teneur selon le ch. II 2 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la
-consommation, en vigueur depuis le 1er janv. 2003 (RS 221.214.1).
 
 Concurrence déloyale – LF
 
-241.
+241
 
+m.7 offre ou conclut, dans le cadre d’une activité professionnelle, un contrat de
+crédit à la consommation ou une vente avec paiements préalables en utilisant
 des formules de contrat qui contiennent des indications incomplètes ou
 inexactes sur l’objet du contrat, le prix, les conditions de paiement, la durée
 du contrat, le droit de révocation ou de dénonciation du client ou sur le droit
 qu’a celui-ci de payer le solde par anticipation;
 n.8 omet dans des annonces publiques en matière de crédit à la consommation
 (let. k) ou en matière de crédit à la consommation portant sur des marchandises ou des services (let. l) de signaler que l’octroi d’un crédit est interdit
-s’il occasionne le surendettement du consommateur.
+s’il occasionne le surendettement du consommateur;
+o.9 envoie ou fait envoyer, par voie de télécommunication, de la publicité de
+masse n’ayant aucun lien direct avec une information demandée et omet de
+requérir préalablement le consentement des clients, de mentionner correctement l’émetteur ou de les informer de leur droit à s’y opposer gratuitement
+et facilement; celui qui a obtenu les coordonnées de ses clients lors de la
+vente de marchandises, d’œuvres ou de prestations et leur a indiqué qu’ils
+pouvaient s’opposer à l’envoi de publicité de masse par voie de télécommunication n’agit pas de façon déloyale s’il leur adresse une telle publicité sans
+leur consentement, pour autant que cette publicité concerne des marchandises, œuvres et prestations propres analogues.
 Art. 4
 
 Incitation à violer ou à résilier un contrat
@@ -162,27 +166,47 @@ Incite un client à rompre un contrat en vue d’en conclure un autre avec lui;
 
 b.
 
-...9
+...10
 
 c.
 
 Incite des travailleurs, mandataires ou auxiliaires à trahir ou à surprendre des
 secrets de fabrication ou d’affaires de leur employeur ou mandant;
 
-d.10 incite un acheteur ou un preneur qui a conclu une vente avec paiements préalables ou un contrat de crédit à la consommation à révoquer ce contrat, ou
+d.11 incite un acheteur ou un preneur qui a conclu une vente avec paiements préalables ou un contrat de crédit à la consommation à révoquer ce contrat, ou
 un acheteur qui a conclu une vente avec paiements préalables à dénoncer
 celle-ci, pour conclure de son côté un tel contrat avec lui.
-Art. 4a11
+
+7
+8
+9
+10
+
+11
+
+Nouvelle teneur selon le ch. II 2 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la
+consommation, en vigueur depuis le 1er janv. 2003 (RS 221.214.1).
+Introduite par le ch. II 2 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la
+consommation, en vigueur depuis le 1er janv. 2003 (RS 221.214.1).
+Introduite par le ch. 1 de l'annexe à la loi du 24 mars 2006, en vigueur depuis le
+1er avril 2007 (RO 2007 921 940; FF 2003 7245).
+Abrogée l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de la
+conv. pénale du Conseil de l’Europe sur la corruption et du prot. add. à ladite conv.,
+avec effet au 1er juillet 2006 (RO 2006 2371 2374; FF 2004 6549).
+Nouvelle teneur selon le ch. II 2 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la
+consommation, en vigueur depuis le 1er janv. 2003 (RS 221.214.1).
+
+3
+
+241
+
+Concurrence déloyale
+
+Art. 4a12
 
 Corruption active et passive
 
 1 Agit de façon déloyale celui qui:
-
-8
-9
-
-10
-11
 
 a.
 
@@ -199,23 +223,6 @@ qu’autre auxiliaire d’un tiers du secteur privé, aura sollicité, se sera f
 indu pour l’exécution ou l’omission d’un acte en relation avec son activité
 professionnelle ou commerciale et qui soit contraire à ses devoirs ou
 dépende de son pouvoir d’appréciation.
-
-Introduite par le ch. II 2 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la
-consommation, en vigueur depuis le 1er janv. 2003 (RS 221.214.1).
-Abrogée l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de la
-conv. pénale du Conseil de l’Europe sur la corruption et du prot. add. à ladite conv.,
-avec effet au 1er juillet 2006 (RO 2006 2371 2374; FF 2004 6549).
-Nouvelle teneur selon le ch. II 2 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la
-consommation, en vigueur depuis le 1er janv. 2003 (RS 221.214.1).
-Introduit par l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de
-la conv. pénale du Conseil de l’Europe sur la corruption et du prot. add. à ladite conv.,
-en vigueur depuis le 1er juillet 2006 (RO 2006 2371 2374; FF 2004 6549).
-
-3
-
-241.
-
-Concurrence déloyale
 
 2 Ne constituent pas des avantages indus ceux qui sont convenus par contrat de
 
@@ -255,7 +262,20 @@ Inobservation des conditions de travail
 Agit de façon déloyale celui qui, notamment, n’observe pas les conditions de travail
 légales ou contractuelles qui sont également imposées à la concurrence ou qui sont
 conformes aux usages professionnels ou locaux.
+
+12
+
+4
+
+Introduit par l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de
+la conv. pénale du Conseil de l’Europe sur la corruption et du prot. add. à ladite conv.,
+en vigueur depuis le 1er juillet 2006 (RO 2006 2371 2374; FF 2004 6549).
+
+Concurrence déloyale – LF
+
 Art. 8
+
+241
 
 Utilisation de conditions commerciales abusives
 
@@ -282,11 +302,6 @@ Principe
 
 son crédit ou sa réputation professionnelle, ses affaires ou ses intérêts économiques
 en général ou celui qui en est menacé, peut demander au juge:
-
-4
-
-Concurrence déloyale – LF
-
 a.
 
 De l’interdire, si elle est imminente;
@@ -299,18 +314,16 @@ c.
 
 D’en constater le caractère illicite, si le trouble qu’elle a créé subsiste.
 
-241.
-
 2 Il peut en particulier demander qu’une rectification ou que le jugement soit com-
 
 muniqué à des tiers ou publié.
-3 Il peut en outre, conformément au code des obligations12, intenter des actions en
+3 Il peut en outre, conformément au code des obligations13, intenter des actions en
 
 dommages-intérêts et en réparation du tort moral, ainsi qu’exiger la remise du gain
 selon les dispositions sur la gestion d’affaires.
 Art. 10
 
-Actions de clients, d’organisations ainsi que de la Confédération13
+Actions de clients, d’organisations ainsi que de la Confédération14
 
 1 Les actions prévues à l’art. 9 peuvent aussi être intentées par les clients dont les
 
@@ -326,9 +339,25 @@ b.
 
 Les organisations d’importance nationale ou régionale qui se consacrent statutairement à la protection des consommateurs;
 
-c.14 La Confédération, lorsqu’elle le juge nécessaire pour protéger la réputation
+c.15 La Confédération, lorsqu’elle le juge nécessaire pour protéger la réputation
 de la Suisse à l’étranger et que les personnes qui ont le droit d’intenter action
 résident à l’étranger.
+13
+14
+15
+
+RS 220
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1992, en vigueur depuis le
+1er août 1992 (RO 1992 1514 1515; FF 1992 I 339).
+Introduite par le ch. I de la LF du 20 mars 1992, en vigueur depuis le 1er août 1992
+(RO 1992 1514 1515; FF 1992 I 339).
+
+5
+
+241
+
+Concurrence déloyale
+
 Art. 11
 
 Actions contre l’employeur
@@ -343,33 +372,12 @@ Dispositions de procédure
 
 Art. 12
 
-Connexité15
+Connexité16
 
-1 ...16
+1 ...17
 2 S’il y a une connexité avec un litige de droit civil découlant d’une loi fédérale qui
 
 prévoit une seule instance cantonale ou d’autres fors, l’action en matière de concurrence déloyale peut également être intentée devant cette juridiction ou à ces fors.
-12
-13
-14
-15
-16
-
-RS 220
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1992, en vigueur depuis le
-1er août 1992 (RO 1992 1514 1515; FF 1992 I 339).
-Introduite par le ch. I de la LF du 20 mars 1992, en vigueur depuis le 1er août 1992
-(RO 1992 1514 1515; FF 1992 I 339).
-Nouvelle teneur selon le ch. 14 de l’annexe à la loi du 24 mars 2000 sur les fors,
-en vigueur depuis le 1er janv. 2001 (RS 272).
-Abrogé par le ch. 14 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
-
-5
-
-241.
-
-Concurrence déloyale
-
 Lorsqu’une seule instance cantonale est prévue, le recours devant le Tribunal fédéral
 est recevable indépendamment de la valeur litigieuse.
 Art. 13
@@ -379,7 +387,7 @@ Procédure de conciliation ou procédure judiciaire simple et rapide
 Pour connaître des litiges en matière de concurrence déloyale, les cantons prévoient,
 jusqu’à concurrence d’une valeur litigieuse à fixer par le Conseil fédéral, une procédure de conciliation ou une procédure judiciaire simple et rapide. Cette procédure
 s’applique également aux contestations sans valeur litigieuse.
-Art. 13a17
+Art. 13a18
 
 Renversement du fardeau de la preuve
 
@@ -393,14 +401,33 @@ Art. 14
 
 Mesures provisionnelles
 
-Les art. 28c à 28f du code civil suisse18 s’appliquent par analogie aux mesures provisionnelles.
+Les art. 28c à 28f du code civil suisse19 s’appliquent par analogie aux mesures provisionnelles.
+
+16
+17
+18
+19
+
+6
+
+Nouvelle teneur selon le ch. 14 de l’annexe à la loi du 24 mars 2000 sur les fors,
+en vigueur depuis le 1er janv. 2001 (RS 272).
+Abrogé par le ch. 14 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
+Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er avril 1994
+(RO 1994 375 376; FF 1993 I 757).
+RS 210
+
+Concurrence déloyale – LF
+
 Art. 15
+
+241
 
 Sauvegarde des secrets de fabrication ou d’affaires
 
 1 Dans les litiges fondés sur l’art. 3, let. f, et dans le cas prévu à l’art. 13a, les secrets
 
-de fabrication ou d’affaires des parties seront sauvegardés.19
+de fabrication ou d’affaires des parties seront sauvegardés.20
 2 La partie adverse ne pourra avoir accès aux moyens de preuve propres à révéler de
 
 tels secrets que dans la mesure où cela est compatible avec leur sauvegarde.
@@ -419,25 +446,8 @@ Obligation d’indiquer les prix
 
 les marchandises offertes au consommateur doit être indiqué. Des exceptions sont
 notamment admissibles pour des raisons techniques ou de sécurité. La même obligation s’applique aux prestations de services désignées par le Conseil fédéral.
-
-17
-18
-19
-
-6
-
-Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er avril 1994
-(RO 1994 375 376; FF 1993 I 757).
-RS 210
-Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
-1er avril 1994 (RO 1994 375 376; FF 1993 I 757).
-
-Concurrence déloyale – LF
-
-241.
-
 2 Le Conseil fédéral règle l’indication des prix et des pourboires.
-3 En outre, les dispositions de l’art. 11 de la loi fédérale du 9 juin 197720 sur la
+3 En outre, les dispositions de l’art. 11 de la loi fédérale du 9 juin 197721 sur la
 
 métrologie s’appliquent aux biens et services mesurables.
 Art. 17
@@ -474,8 +484,21 @@ cantons peuvent demander des renseignements et requérir des documents.
 
 a.
 
+20
+21
+
 Les personnes et entreprises qui offrent des marchandises au consommateur,
 les produisent ou en font le commerce ou les achètent;
+
+Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
+1er avril 1994 (RO 1994 375 376; FF 1993 I 757).
+RS 941.20
+
+7
+
+241
+
+Concurrence déloyale
 
 b.
 
@@ -492,7 +515,7 @@ Les organisations d’importance nationale ou régionale qui se consacrent statu
 3 L’obligation de renseigner est levée si les déclarations peuvent être refusées en
 
 vertu de l’art. 42 de la loi fédérale de procédure civile fédérale du 4 décembre
-194721.
+194722.
 4 Les dispositions cantonales concernant la procédure administrative et la procédure
 
 pénale sont réservées.
@@ -503,29 +526,17 @@ Exécution
 1 L’exécution incombe aux cantons, la haute surveillance à la Confédération.
 2 Le Conseil fédéral édicte les dispositions d’exécution.
 
-20
-21
-
-RS 941.20
-RS 273
-
-7
-
-241.
-
-Concurrence déloyale
-
 Section 2
 
 Liquidations et opérations analogues
 
-Art. 21 et 2222
+Art. 21 et 2223
 
 Chapitre 4
 
-Dispositions pénales
+Dispositions pénales24
 
-Art. 2323
+Art. 2325
 
 Concurrence déloyale
 
@@ -544,9 +555,30 @@ Violation de l’obligation d’indiquer les prix au consommateur
 
 a.
 
+22
+23
+24
+
+25
+
+8
+
 Aura violé l’obligation d’indiquer les prix (art. 16);
 
+RS 273
+Abrogés par le ch. I de la LF du 24 mars 1995 (RO 1995 4086; FF 1994 III 449).
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
+Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise en
+oeuvre de la conv. pénale du Conseil de l’Europe sur la corruption et du prot. add. à ladite
+conv., en vigueur depuis le 1er juillet 2006 (RO 2006 2371 2374; FF 2004 6549).
+
+Concurrence déloyale – LF
+
 b.
+
+241
 
 Aura contrevenu aux prescriptions sur l’indication des prix dans la publicité
 (art. 17);
@@ -568,34 +600,14 @@ au sujet de l’indication des prix (art. 16 et 20),
 sera puni des arrêts ou de l’amende jusqu’à 20 000 francs.
 2 Si l’auteur a agi par négligence, la peine sera l’amende.
 
-Art. 2524
+Art. 2526
 Art. 26
 
 Infractions commises dans une entreprise
 
-Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif25
+Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif27
 s’appliquent aux infractions commises dans une entreprise, par un mandataire, etc.
-
-22
-23
-
-24
-25
-
-8
-
-Abrogés par le ch. I de la LF du 24 mars 1995 (RO 1995 4086; FF 1994 III 449).
-Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise en
-oeuvre de la conv. pénale du Conseil de l’Europe sur la corruption et du prot. add. à ladite
-conv., en vigueur depuis le 1er juillet 2006 (RO 2006 2371 2374; FF 2004 6549).
-Abrogé par le ch. I de la LF du 24 mars 1995 (RO 1995 4086; FF 1994 III 449).
-RS 313.0
-
-Concurrence déloyale – LF
-
 Art. 27
-
-241.
 
 Poursuite pénale
 
@@ -603,7 +615,7 @@ Poursuite pénale
 2 Les autorités cantonales communiquent en expédition intégrale, immédiatement et
 
 sans frais, les jugements, les prononcés administratifs et les ordonnances de non-lieu
-en matière d’indication des prix au consommateur au Ministère public de la Confédération, à l’intention du Département fédéral de l’économie26.27
+en matière d’indication des prix au consommateur au Ministère public de la Confédération, à l’intention du Département fédéral de l’économie28.29
 
 Chapitre 5
 
@@ -613,7 +625,27 @@ Art. 28
 
 Abrogation du droit fédéral
 
-La loi fédérale du 30 septembre 194328 sur la concurrence déloyale est abrogée.
+La loi fédérale du 30 septembre 194330 sur la concurrence déloyale est abrogée.
+
+26
+27
+28
+29
+30
+
+Abrogé par le ch. I de la LF du 24 mars 1995 (RO 1995 4086; FF 1994 III 449).
+RS 313.0
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er nov. 1995 (RO 1995 4086 4087; FF 1994 III 449).
+[RS 2 945; RO 1962 1082 art. 2, 1970 308, 1978 2057]
+
+9
+
+241
+
+Concurrence déloyale
+
 Art. 29
 
 Référendum et entrée en vigueur
@@ -621,23 +653,10 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er mars 198829
+Date de l’entrée en vigueur: 1er mars 198831
 
-26
-27
-28
-29
-
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
-1er nov. 1995 (RO 1995 4086 4087; FF 1994 III 449).
-[RS 2 945; RO 1962 1082 art. 2, 1970 308, 1978 2057]
-ACF du 14 décembre 1987 (RO 1988 231)
-
-9
-
-241.
+31
 
 10
 
-Concurrence déloyale
+ACF du 14 décembre 1987 (RO 1988 231)
