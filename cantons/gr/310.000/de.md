@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "310.000"
 title: "Gerichtsverfassungsgesetz"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/48625/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/48632/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9175"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Vom Volke angenommen am 24. September 1978 1
 I.
 
 Gerichtsbehörden
-1 2
+12
 
 Art.
 
@@ -22,7 +22,7 @@ Gleichstellung der Geschlechter
 
 Personen-, Funktions- und Berufsbezeichnungen in diesem Gesetz beziehen sich auf beide Geschlechter, soweit sich
 aus dem Sinn des Gesetzes nicht etwas anderes ergibt.
-2 3
+23
 
 Art.
 
@@ -34,7 +34,7 @@ Grossen Rat festgesetzten Zahl von Vizepräsidenten und weiteren Mitgliedern.
 2 Die Zahl der vollamtlichen und nebenamtlichen Vizepräsidenten und Richter wird vom Grossen Rat für jedes Gericht
 
 besonders festgelegt.
-3 4
+34
 
 Art.
 
@@ -43,14 +43,14 @@ Wahl
 Für das Kantonsgericht und das Verwaltungsgericht werden die Präsidenten, Vizepräsidenten und die weiteren
 Mitglieder in getrennten Wahlgängen durch den Grossen Rat, für die Bezirksgerichte die Präsidenten, die vollamtlichen
 Vizepräsidenten und die übrigen Mitglieder in getrennten Wahlgängen durch das Volk bestimmt.
-4 5
+45
 
 Art.
 
 Bezirk
 
 Der Bezirk ist im Bereiche seiner Rechtsprechungsbefugnisse und der ihm durch Gesetz übertragenen Aufgaben rechtsund handlungsfähig.
-5 6
+56
 
 Art.
 
@@ -61,7 +61,7 @@ kantonalen und dem Kreisrecht.
 II.
 
 Organisation und Geschäftsführung
-6 7
+67
 
 Art.
 
@@ -204,19 +204,21 @@ Kompetenzkonflikte zwischen Organen der Rechtsprechung, für deren Lösung das G
 vorsieht, werden durch eine Konfliktsbehörde entschieden, die aus dem Vorsteher des Justiz- und Polizeidepartementes
 als Vorsitzendem und den Präsidenten des Kantons- und des Verwaltungsgerichtes als Beisitzern besteht.
 IV.
-Art.
 
 Ausstand
-17
+
+Art.
+
+17 19
 
 Ausschlussgründe
 
-Ehegatten und Verlobte sowie Verwandte und Verschwägerte bis zum zweiten Grad dürfen nicht gleichzeitig als Richter
-oder Aktuar an einer Gerichtssitzung teilnehmen. Für den Vorrang ist die durch die Wahl bestimmte Reihenfolge
-massgebend.
+Ehegatten, eingetragene Partner, Verlobte, Verwandte und Verschwägerte bis zum zweiten Grad sowie Personen, die
+eine faktische Lebensgemeinschaft führen, dürfen nicht gleichzeitig als Richter oder Aktuar an einer Gerichtssitzung
+teilnehmen. Für den Vorrang ist die durch die Wahl bestimmte Reihenfolge massgebend.
 Art.
 
-17a 19
+17a 20
 
 Ausschluss von anwaltlicher Tätigkeit
 
@@ -231,11 +233,12 @@ Ausstandsgründe
 Ein Richter oder Aktuar hat in Ausstand zu treten:
 a)
 
-wenn er selbst, sein Ehegatte, sein Verlobter oder Personen, die mit ihm bis zum dritten Grad verwandt oder
-verschwägert sind, die zu ihm in einem Pflegeverhältnis stehen oder deren gesetzlicher oder vertraglicher
-Vertreter er ist, als Partei am Verfahren beteiligt, durch eine zu beurteilende Straftat geschädigt oder sonst am
-Ausgang des Verfahrens unmittelbar interessiert sind;
+21 wenn er selbst, sein Ehegatte, sein eingetragener Partner, sein Verlobter, eine Person, mit der er eine faktische
 
+Lebensgemeinschaft führt, oder Personen, die mit ihm bis zum dritten Grad verwandt oder verschwägert sind, die
+zu ihm in einem Pflegeverhältnis stehen oder deren gesetzlicher oder vertraglicher Vertreter er ist, als Partei am
+Verfahren beteiligt, durch eine zu beurteilende Straftat geschädigt oder sonst am Ausgang des Verfahrens
+unmittalbar interessiert sind;
 b)
 
 wenn er mit einer Partei oder einem Geschädigten besonders befreundet oder verfeindet ist;
@@ -250,7 +253,7 @@ wenn er einer Partei oder einem Geschädigten in gleicher Sache Rate erteilt hat
 
 e)
 
-20 wenn er in gleicher Sache bereits in unterer Instanz geurteilt, ein Strafmandat erlassen oder als Vermittler
+22 wenn er in gleicher Sache bereits in unterer Instanz geurteilt, ein Strafmandat erlassen oder als Vermittler
 
 geamtet hat;
 f)
@@ -299,7 +302,7 @@ beanstandeten Gerichtspersonen.
 2 Sofern in einem Fünfergericht nicht mindestens drei, in einem Dreiergericht nicht mindestens zwei Richter übrigbleiben,
 
 werden die erforderlichen Ersatzrichter einberufen.
-3 21 Bestrittene Ausstandsfragen, die einen Kreispräsidenten oder seinen Stellvertreter betreffen, werden durch das
+3 23 Bestrittene Ausstandsfragen, die einen Kreispräsidenten oder seinen Stellvertreter betreffen, werden durch das
 
 Kantonsgericht entschieden.
 Art.
@@ -320,7 +323,6 @@ Verfahrensvorschriften
 Besetzung
 
 1 Die Gerichte müssen vollzählig besetzt sein.
-
 2 Nur bei unvorhergesehenem Ausbleiben oder Ausscheiden einzelner Richter kann, sofern keine Partei die Ergänzung
 
 verlangt, vor Fünfergerichten gültig verhandelt werden, wenn wenigstens drei, vor Dreiergerichten, wenn wenigstens
@@ -335,10 +337,10 @@ Ausserordentliche Fälle
 
 Ausstandsgründen nicht vollzählig besetzt werden, so werden die Mitglieder des anderen Gerichtes und nötigenfalls die
 Bezirksgerichtspräsidenten als Ersatzrichter beigezogen.
-2 22 Erweist sich die Besetzung eines Bezirksgerichtes mit seinen eigenen Richtern als unmöglich, so kann das
+2 24 Erweist sich die Besetzung eines Bezirksgerichtes mit seinen eigenen Richtern als unmöglich, so kann das
 
 Kantonsgericht es durch Richter eines Nachbargerichtes ergänzen oder ein anderes Gericht als zuständig erklären.
-3 23 Kann der Kreispräsident nicht durch einen Stellvertreter ersetzt werden, so bezeichnet das Kantonsgericht einen
+3 25 Kann der Kreispräsident nicht durch einen Stellvertreter ersetzt werden, so bezeichnet das Kantonsgericht einen
 
 ausserordentlichen Stellvertreter.
 Art.
@@ -399,7 +401,7 @@ Oberaufsicht des Grossen Rates
 weiteren Organe der Rechtspflege.
 Art.
 
-32 24
+32 26
 
 Aufsicht des Kantonsgerichtes
 
@@ -420,11 +422,9 @@ bei wiederholter Pflichtverletzung oder Widersetzlichkeit eine andere Gerichtsbe
 der Erfüllung bestimmter Aufgaben betrauen;
 
 c)
-
-bei schuldhafter Pflichtverletzung gegenüber den verantwortlichen Organen Disziplinarmassnahmen anordnen.
-
 Art.
 
+bei schuldhafter Pflichtverletzung gegenüber den verantwortlichen Organen Disziplinarmassnahmen anordnen.
 33
 
 Disziplinarmassnahmen
@@ -456,7 +456,7 @@ Art.
 
 Beschwerde
 
-1 25 Wegen Rechtsverweigerung, Rechtsverzögerung oder anderweitiger Amtspflichtverletzung durch die
+1 27 Wegen Rechtsverweigerung, Rechtsverzögerung oder anderweitiger Amtspflichtverletzung durch die
 
 Bezirksgerichte und die Kreispräsidenten kann, soweit kein anderes Rechtsmittel gegeben ist, beim Kantonsgericht
 Beschwerde geführt werden.
@@ -464,7 +464,7 @@ Beschwerde geführt werden.
 
 zwanzig Tagen seit Mitteilung oder Kenntnis einzureichen. In anderen Fällen ist sie so lange zulässig, als ein
 Rechtsschutzinteresse besteht.
-3 Im übrigen gelten für das Beschwerdeverfahren die Bestimmungen des Verwaltungsgerichtsgesetzes. 26
+3 Im übrigen gelten für das Beschwerdeverfahren die Bestimmungen des Verwaltungsgerichtsgesetzes. 28
 
 Art.
 
@@ -479,35 +479,35 @@ Die Aufsicht über die Rechtsanwälte
 
 Art.
 
-36 27
+36 29
 
 Art.
 
-37 28
+37 30
 
 Art.
 
-38 29
+38 31
 
 Art.
 
-39 30
+39 32
 
 Art.
 
-40 31
+40 33
 
 Art.
 
-41 32
+41 34
 
 VIII.
 
-Rechnungswesen 33
+Rechnungswesen 35
 
 Art.
 
-42 34
+42 36
 
 Buchführung
 
@@ -515,7 +515,7 @@ Jedes Gericht führt eine Buchhaltung nach kaufmännischen Grundsätzen und den 
 Finanzkontrolle.
 Art.
 
-43 35
+43 37
 
 Gerichtskosten und Bussen
 
@@ -528,7 +528,7 @@ Verfahrensvorschriften und den vom Grossen Rat und der Regierung erlassenen Geb�
 zuständigen Gerichtes.
 Art.
 
-44 36
+44 38
 
 Besoldung
 
@@ -538,10 +538,9 @@ Verwaltungsgerichtes und der Bezirksgerichte.
 2 Die Kreise richten den Kreispräsidenten angemessene Entschädigungen aus. Das Kantonsgericht kann darüber
 
 einheitliche Richtlinien aufstellen.
-
 Art.
 
-45 37
+45 39
 
 Kostentragung
 
@@ -551,52 +550,56 @@ werden, gehen sie beim Kantons- und beim Verwaltungsgericht zu Lasten des Kanton
 Hälfte zu Lasten des Kantons und der Bezirksgemeinden.
 2 Die Gemeindeanteile richten sich nach der Einwohnerzahl gemäss Eidgenössischer Volkszählung.
 
-Übergangs- und Schlussbestimmungen 38
+Übergangs- und Schlussbestimmungen 40
 
 IX.
 Art.
 
-46 39
+46 41
 
 Inkrafttreten
 
-Die Regierung setzt dieses Gesetz nach der Annahme durch das Volk in Kraft. 40
+Die Regierung setzt dieses Gesetz nach der Annahme durch das Volk in Kraft. 42
 Art.
 
-47 41
+47 43
 
 Aufhebung und Anpassung bisherigen Rechtes
 
 1 Mit dem Inkrafttreten dieses Gesetzes werden alle damit im Widerspruch stehenden Bestimmungen aufgehoben,
 
-insbesondere das Gesetz über die Organisation der Bezirksgerichte vom 26. Juni 1848/5. Juni 1867. 42
+insbesondere das Gesetz über die Organisation der Bezirksgerichte vom 26. Juni 1848/5. Juni 1867. 44
 2 Die nachstehend aufgeführten Gesetze werden wie folgt geändert:
 
 1.
 
 Art. 7 Abs. 3 des Gesetzes über die Ausübung der politischen Rechte im Kanton Graubünden vom 7. Oktober
-1962 43 erhält folgenden Wortlaut:
+1962 45 erhält folgenden Wortlaut:
 Für die Bezirksgerichtswahlen gilt Artikel 2 des Gerichtsverfassungsgesetzes.
 
 2.
 
 Die Art. 4 bis und mit 7, 10 bis und mit 17, 29, 39 Abs. 1 Satz 2 und 266 der Zivilprozessordnung des Kantons
-Graubünden vom 20. Juni 1954 44 werden aufgehoben.
-Art. 184 Abs. 2 des gleichen Gesetzes erhält folgenden Wortlaut 45 :
+Graubünden vom 20. Juni 1954 46 werden aufgehoben.
+Art. 184 Abs. 2 des gleichen Gesetzes erhält folgenden Wortlaut 47 :
 Streitfragen betreffend die Rechtshilfe entscheidet der Kantonsgerichtspräsident.
 
 3.
 
-Die Art. 44, 55 bis und mit 57, 140 und 198 des Gesetzes über die Strafrechtspflege vom 8. Juni 1958 46 werden
+Die Art. 44, 55 bis und mit 57, 140 und 198 des Gesetzes über die Strafrechtspflege vom 8. Juni 1958 48 werden
 aufgehoben.
-Art. 60 Abs. 2 des gleichen Gesetzes erhält folgenden Wortlaut 47 :
+Art. 60 Abs. 2 des gleichen Gesetzes erhält folgenden Wortlaut 49 :
 Die Bewilligung zur Vornahme von Amtshandlungen auf dem Gebiet des Kantons Graubünden haben
 Gerichtsbehörden anderer Kantone beim Kantonsgerichtspräsidenten und Untersuchungsbehörden anderer
 Kantone beim Staatsanwalt einzuholen. Vorbehalten bleibt Artikel 355 StGB.
 
 3 Nach dem auf Artikel 74 folgenden Untertitel «II. Allgemeine Grundsätze für die Untersuchung» wird neu eingefügt:
 
-Art. 74a Ausstand
+Art.
+
+74a
+
+Ausstand
 1 Staatsanwalt und Untersuchungsorgane haben in Ausstand zu treten:
 
 a)
@@ -626,10 +629,9 @@ Polizeidepartement, bei Untersuchungsorganen der Staatsanwalt.
 4.
 
 Die Artikel 4, 6 bis und mit 12 sowie 16 bis und mit 18 des Gesetzes über die Verwaltungsgerichtsbarkeit im Kanton
-Graubünden (Verwaltungsgerichtsgesetz VGG) vom 9. April 1967 48 werden aufgehoben.
 
+Graubünden (Verwaltungsgerichtsgesetz VGG) vom 9. April 1967 50 werden aufgehoben.
 Endnoten
-
 1
 
 B vom 29. Juni 1976, 99; GRP 1976/77, 215, 241, 257, 269, 322, 327, 428 (Ergebnis 1. Lesung S. 467); zweite Lesung: B
@@ -695,8 +697,8 @@ Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1
 16
 
 GrV über die Organisation und Geschäftsführung des Kantonsgerichtes, BR 173.110; GrV über die Organisation,
-Geschäftsführung und Gebühren des Verwaltungsgerichtes, BR 173.300; GrV über die Bezirksgerichtswahlen, BR
-173.500
+Geschäftsführung und Gebühren des Verwaltungsgerichtes, BR 173.300; GrV über Organisation, Besoldung und
+Geschäftsführung der Bezirksgerichte, BR 310.050
 
 17
 
@@ -704,19 +706,16 @@ Zivilprozessordnung siehe BR 320.000; Strafprozessordnung siehe BR 350.000
 
 18
 
-BR 370.100
-
-19
-
-Einfügung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1
+Nunmehr Verwaltungsrechtspflegegesetz; BR 370.100
 
 20
 
-Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1
+Einfügung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1
 
 21
 
-Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1
+Fassung gemäss Gesetz über die Anpassung von Gesetzen an das Bundesgesetz über die eingetragene Partnerschaft
+gleichgeschlechtlicher Paare Art. 1, Ziffer 6, AGS 2006, KA 4886; am 1. April 2007 in Kraft getreten.
 
 22
 
@@ -736,15 +735,15 @@ Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1
 
 26
 
-BR 370.100
+Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1
 
 27
 
-Aufgehoben gemäss Art. 20 Anwaltsgesetz, BR 310.100; am 1. Juli 2006 in Kraft getreten
+Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1
 
 28
 
-Aufgehoben gemäss Art. 20 Anwaltsgesetz, BR 310.100; am 1. Juli 2006 in Kraft getreten
+Nunmehr Verwaltungsrechtspflegegesetz; BR 370.100
 
 29
 
@@ -764,11 +763,11 @@ Aufgehoben gemäss Art. 20 Anwaltsgesetz, BR 310.100; am 1. Juli 2006 in Kraft g
 
 33
 
-Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1
+Aufgehoben gemäss Art. 20 Anwaltsgesetz, BR 310.100; am 1. Juli 2006 in Kraft getreten
 
 34
 
-Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1
+Aufgehoben gemäss Art. 20 Anwaltsgesetz, BR 310.100; am 1. Juli 2006 in Kraft getreten
 
 35
 
@@ -776,23 +775,23 @@ Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1
 
 36
 
-Einfügung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1
+Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1
 
 37
 
-Einfügung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1
+Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1
 
 38
 
-Abschnittstitelnummerierung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1
+Einfügung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1
 
 39
 
-Artikelnummerierung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1
+Einfügung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1
 
 40
 
-Mit RB vom 23. Oktober 1978 auf den 1. Januar 1979 in Kraft gesetzt
+Abschnittstitelnummerierung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1
 
 41
 
@@ -800,28 +799,36 @@ Artikelnummerierung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 
 
 42
 
-Bisherigen Wortlaut siehe aRB 209
+Mit RB vom 23. Oktober 1978 auf den 1. Januar 1979 in Kraft gesetzt
 
 43
 
-Bisherigen Wortlaut siehe AGS 1962, 186
+Artikelnummerierung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1
 
 44
 
-Bisherigen Wortlaut siehe aRB 505 ff.; Art. 266 revidiert, Wortlaut siehe AGS 1976, 58
+Bisherigen Wortlaut siehe aRB 209
 
 45
 
-Bisherigen Wortlaut siehe aRB 505 ff.; Art. 266 revidiert, Wortlaut siehe AGS 1976, 58
+Bisherigen Wortlaut siehe AGS 1962, 186
 
 46
 
-Bisherigen Wortlaut siehe AGS 1974, 484 ff.
+Bisherigen Wortlaut siehe aRB 505 ff.; Art. 266 revidiert, Wortlaut siehe AGS 1976, 58
 
 47
 
-Bisherigen Wortlaut siehe AGS 1974, 484 ff.
+Bisherigen Wortlaut siehe aRB 505 ff.; Art. 266 revidiert, Wortlaut siehe AGS 1976, 58
 
 48
+
+Bisherigen Wortlaut siehe AGS 1974, 484 ff.
+
+49
+
+Bisherigen Wortlaut siehe AGS 1974, 484 ff.
+
+50
 
 Bisherigen Wortlaut siehe AGS 1967, 339 ff.

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "310.000"
 title: "Gerichtsverfassungsgesetz"
 lang: "it"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/48625/it"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/48632/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9175"
 format: "pdf"
 ---
@@ -209,15 +209,17 @@ Ricusa
 
 Art.
 
-17
+17 19
 
 Motivi di esclusione
 
-I coniugi e i fidanzati e così pure i parenti e gli affini sino al secondo grado non possono fungere contemporaneamente
-da giudici o attuari in una seduta di tribunale. Fa stato l'ordine di precedenza risultante della nomina.
+I coniugi, i partner registrati, i fidanzati, i parenti e gli affini sino al secondo grado, nonché le persone che vivono in una
+convivenza di fatto non possono fungere contemporaneamente da giudici o attuari in una seduta di tribunale. Fa stato
+l'ordine di precedenza risultante della nomina.
+
 Art.
 
-17a 19
+17a 20
 
 Astensione dall'attività di avvocato
 
@@ -230,13 +232,14 @@ Art.
 Motivi di ricusa
 
 Un giudice o attuario deve ricusarsi:
+21 se egli stesso, il suo coniuge, il suo partner registrato, il suo fidanzato, una persona con cui vive in una
+
 a)
 
-se egli stesso, il suo coniuge o fidanzato oppure persone che siano con lui imparentate o affini sino al terzo grado,
-abbiano con lui un rapporto di figlio o di padre elettivo o di rappresentanza legale o contrattuale, partecipano al
-procedimento come parte, sono danneggiati da un reato da giudicarsi o in altro modo interessati immediatamente
-all'esito del procedimento;
-
+convivenza di fatto oppure persone che siano con lui imparentate o affini sino al terzo grado, abbiano con lui un
+rapporto di figlio o di padre elettivo o di rappresentanza legale o contrattuale, partecipano al procedimento come
+parte, sono danneggiati da un reato da giudicarsi o in altro modo interessati immediatamente all'esito del
+procedimento.
 b)
 
 se egli ha rapporti particolari di amicizia o di inimicizia con una parte o un danneggiato;
@@ -251,7 +254,7 @@ se ha dato consigli a una parte o a un danneggiato per la stessa pratica;
 
 e)
 
-20 se ha già giudicato la stessa pratica come membro di un'autorità inferiore, ha emanato un mandato penale o è
+22 se ha già giudicato la stessa pratica come membro di un'autorità inferiore, ha emanato un mandato penale o è
 
 stato conciliatore in materia;
 f)
@@ -301,7 +304,7 @@ magistrato contestato.
 chiamati i necessari supplenti.
 3
 
-21 Le eccezioni di ricusa contestate, che riguardano un presidente di circolo o il suo supplente, sono decise dal
+23 Le eccezioni di ricusa contestate, che riguardano un presidente di circolo o il suo supplente, sono decise dal
 
 Tribunale cantonale.
 Art.
@@ -326,6 +329,7 @@ Presenza dei giudici
 
 collegio di cinque giudici può giudicare validamente se siedono almeno tre giudici e un collegio di tre giudici può
 giudicare validamente se siedono almeno due giudici.
+
 Art.
 
 25
@@ -337,12 +341,12 @@ Casi straordinari
 ricusa, subentrano come giudici sostituti i membri dell'altro tribunale o, se necessario, i presidenti dei tribunali distrettuali.
 2
 
-22 Qualora un tribunale distrettuale non possa sedere al completo con i suoi giudici, il Tribunale cantonale lo può
+24 Qualora un tribunale distrettuale non possa sedere al completo con i suoi giudici, il Tribunale cantonale lo può
 
 completare con giudici del tribunale confinante o può dichiarare competente un altro tribunale.
 3
 
-23 Quando il presidente di circolo non può essere rappresentato dal suo supplente, il Tribunale cantonale designa un
+25 Quando il presidente di circolo non può essere rappresentato dal suo supplente, il Tribunale cantonale designa un
 
 supplente straordinario.
 Art.
@@ -400,7 +404,7 @@ Alta vigilanza del Gran Consiglio
 
 Art.
 
-32 24
+32 26
 
 Vigilanza del Tribunale cantonale
 
@@ -452,7 +456,7 @@ destituzione.
 
 Art.
 
-34 25
+34 27
 
 Gravame
 
@@ -463,7 +467,7 @@ di circolo.
 2 Se il gravame è rivolto contro una determinata decisione o operazione ufficiale, dev'essere inoltrato entro 20 giorni
 
 dalla comunicazione o dalla cognizione. Negli altri casi esso e ammissibile finche esiste un interesse tutelabile.
-3 Del resto fanno stato per la procedura dei gravami le norme della legge sul Tribunale amministrativo. 26
+3 Del resto fanno stato per la procedura dei gravami le norme della legge sul Tribunale amministrativo. 28
 
 Art.
 
@@ -479,35 +483,35 @@ La vigilanza sugli avvocati
 
 Art.
 
-36 27
+36 29
 
 Art.
 
-37 28
+37 30
 
 Art.
 
-38 29
+38 31
 
 Art.
 
-39 30
+39 32
 
 Art.
 
-40 31
+40 33
 
 Art.
 
-41 32
+41 34
 
 VIII.
 
-Contabilità 33
+Contabilità 35
 
 Art.
 
-42 34
+42 36
 
 Tenuta della contabilità
 
@@ -515,7 +519,7 @@ Ogni tribunale tiene una contabilità giusta i principi della pratica commercial
 finanze.
 Art.
 
-43 35
+43 37
 
 Spese giudiziarie e multe
 
@@ -523,11 +527,12 @@ Spese giudiziarie e multe
 
 tariffari emanati dal Gran Consiglio e dal Governo.
 2 L'addebito delle spese viene assegnato nelle sentenze e nelle decisioni.
-3 Le multe inflitte dalle autorità giudiziarie spettano alla cassa del tribunale competente di prima istanza.
+3 Le pene pecuniarie e le multe inflitte dalle autorità giudiziarie spettano alla cassa del tribunale competente di prima
 
+istanza.
 Art.
 
-44 36
+44 38
 
 Remunerazione
 
@@ -539,7 +544,7 @@ Tribunale amministrativo e dei tribunali distrettuali.
 uniformi.
 Art.
 
-45 37
+45 39
 
 Assunzione delle spese
 
@@ -551,14 +556,16 @@ tribunali distrettuali.
 2 L'aliquota del comune si conforma al numero di abitanti giusta il censimento federale.
 
 IX.
+
+Disposizioni transitorie e finali 40
+
 Art.
 
-Disposizioni transitorie e finali 38
 46
 
 Entrata in vigore
 
-Il Governo dichiara in vigore la presente legge dopo l'accettazione da parte del Popolo. 39
+Il Governo dichiara in vigore la presente legge dopo l'accettazione da parte del Popolo. 41
 Art.
 
 47
@@ -567,20 +574,20 @@ Abrogazione e adeguamento di diritto precedente
 
 1 Con l'entrata in vigore della presente legge vengono abrogate tutte le disposizioni contrastanti e specialmente la legge
 
-sull'organizzazione dei tribunali di distretto, del 26 giugno 1848/5 giugno 1867. 40
+sull'organizzazione dei tribunali di distretto, del 26 giugno 1848/5 giugno 1867. 42
 2 Le leggi seguenti vengono così modificate:
 
 1.
 
-L'art. 7 cpv. 3 della legge sull'esercizio dei diritti politici nel Cantone dei Grigioni, del 7 ottobre 1962 41 , viene così
+L'art. 7 cpv. 3 della legge sull'esercizio dei diritti politici nel Cantone dei Grigioni, del 7 ottobre 1962 43 , viene così
 nuovamente formulato: Per l'elezione dei tribunali distrettuali vale l'art. 2 della legge statutaria sui tribunali.
 
 2.
 
 Si abrogano gli art. 4-7, 10-17, 29, 39 cpv. 1 frase 2 e 266 del codice di procedura civile del Cantone dei Grigioni,
-del 20 giugno 1954. 42 L'art. 184 cpv. 2 della stessa legge viene così nuovamente formulato: 43
+del 20 giugno 1954. 44 L'art. 184 cpv. 2 della stessa legge viene così nuovamente formulato: 45
 Le controversie concernenti l'assistenza legale sono decise dal presidente del Tribunale cantonale.
-Si abrogano gli art. 44, 55-57, 140 e 198 della legge sulla giustizia penale, dell'8 giugno 1958. 44
+Si abrogano gli art. 44, 55-57, 140 e 198 della legge sulla giustizia penale, dell'8 giugno 1958. 46
 
 3.
 
@@ -589,7 +596,10 @@ chiedere il permesso di eseguire operazioni ufficiali su territorio grigione al 
 autorità inquirenti di altri Cantoni al Procuratore pubblico. È riservato l'art. 355 CP:
 3 Dopo il sottotitolo seguente all'art. 74 «II. Principi generali d'istruttoria» viene inserito un:
 
-Art. 74a Ricusa
+Art. 74a
+
+Ricusa
+
 1 Il Procuratore pubblico e gli organi inquirenti hanno da ricusarsi:
 
 a)
@@ -617,7 +627,7 @@ Procuratore pubblico e il Procuratore pubblico riguardo agli organi inquirenti.
 4.
 
 Si abrogano gli art. 4, 6-12 e 16-18 della legge sulla giustizia amministrativa nel Cantone dei Grigioni (legge sul
-Tribunale amministrativo LTA) 45 del 9 aprile 1967.
+Tribunale amministrativo LTA) 47 del 9 aprile 1967.
 
 Note finali
 1
@@ -681,7 +691,7 @@ Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1
 
 Ordinanza del Gran Consiglio sull'organizzazione e la gestione del Tribunale cantonale, CSC 173.110; ordinanza del
 Gran Consiglio sull'organizzazione, la gestione e le tasse del Tribunale amministrativo, CSC 173.300; ordinanza del
-Gran Consiglio sulle elezioni dei tribunali distrettuali, CSC 173.500
+Gran Consiglio sull'organizzazione, la retribuzione e la gestione dei tribunali distrettuali, CSC 310.050
 
 16
 
@@ -693,47 +703,44 @@ CSC 350.000
 
 18
 
-CSC 370.100
-
-19
-
-Introduzione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1
+Ora legge sulla giustizia amministrativa; CSC 370.100
 
 20
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1
+Introduzione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1
 
 21
 
-Introduzione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1
+Testo giusta legge sull'adeguamento di leggi alla legge federale sull'unione domestica registrata di coppie
+omosessuali, art. 1, n. 6, AGS 2006, FUC 4898; entrato in vigore il 1° apr. 2007.
 
 22
 
-Testo giusta decreto popolare del 12 mar. 2000: vedi nota all'art. 1
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1
 
 23
 
-Testo giusta decreto popolare del 12 mar. 2000: vedi nota all'art. 1
+Introduzione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1
 
 24
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1
+Testo giusta decreto popolare del 12 mar. 2000: vedi nota all'art. 1
 
 25
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1
+Testo giusta decreto popolare del 12 mar. 2000: vedi nota all'art. 1
 
 26
 
-CSC 370.100
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1
 
 27
 
-Abrogazione giusta art. 20 della legge sugli avvocati, CSC 310.100; entrata in vigore il 1° lug. 2006
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1
 
 28
 
-Abrogazione giusta art. 20 della legge sugli avvocati, CSC 310.100; entrata in vigore il 1° lug. 2006
+Ora legge sulla giustizia amministrativa; CSC 370.100
 
 29
 
@@ -753,19 +760,19 @@ Abrogazione giusta art. 20 della legge sugli avvocati, CSC 310.100; entrata in v
 
 33
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1
+Abrogazione giusta art. 20 della legge sugli avvocati, CSC 310.100; entrata in vigore il 1° lug. 2006
 
 34
 
-Vedi la relativa ordinanza del Gran Consiglio, CSC 310.100
+Abrogazione giusta art. 20 della legge sugli avvocati, CSC 310.100; entrata in vigore il 1° lug. 2006
 
 35
 
-Nuova numerazione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1
 
 36
 
-Nuova numerazione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1
+Vedi la relativa ordinanza del Gran Consiglio, CSC 310.100
 
 37
 
@@ -777,28 +784,36 @@ Nuova numerazione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1
 
 39
 
-Entrata in vigore il 1° gen.1979 giusta DG del 23 ott. 1978
+Nuova numerazione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1
 
 40
 
-PDG, 96
+Nuova numerazione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1
 
 41
 
-Testo precedente nella RC 1962, 186
+Entrata in vigore il 1° gen.1979 giusta DG del 23 ott. 1978
 
 42
 
-Testo precedente nella aRB 505 sgg.; art. 266 riveduto, testo precedente nella RC 1976, 58
+PDG, 96
 
 43
 
-Testo precedente nella aRB 505 sgg.; art. 266 riveduto, testo precedente nella RC 1976, 58
+Testo precedente nella RC 1962, 186
 
 44
 
-Testo precedente nella RC 1974, 484 sgg.
+Testo precedente nella aRB 505 sgg.; art. 266 riveduto, testo precedente nella RC 1976, 58
 
 45
+
+Testo precedente nella aRB 505 sgg.; art. 266 riveduto, testo precedente nella RC 1976, 58
+
+46
+
+Testo precedente nella RC 1974, 484 sgg.
+
+47
 
 Testo precedente nella RC 1967, 339 sgg.
