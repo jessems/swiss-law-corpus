@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.21"
 title: "Verordnung über Aufenthalt und Niederlassung der Ausländer"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/129414/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/129430/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23037"
 format: "pdf"
 ---
@@ -244,20 +244,21 @@ Art. 18
 Vorladung
 Zur Auskunftserteilung können die Fremdenpolizeibehörden Ausländer und allenfalls mitinteressierte
 Schweizer einladen.
-Art. 18 a [Eingefügt am 21. 12. 1994]
+Art. 18a [Eingefügt am 21. 12. 1994]
 Zwangsmassnahmen im Ausländerrecht
-1. Vorbereitungs- und Ausschaffungshaft
-a Anordnung
+1. Kurzfristige Festhaltung, Vorbereitungs-, Ausschaffungs- und Durchsetzungshaft
+a Anordnung [Fassung vom 24. 1. 2007]
 1 Die Haftanordnung ist schriftlich kurz zu begründen.
 2 Der Ausländer ist in einer ihm verständlichen Sprache über die Gründe der Haft und über die ihm
 
 zustehenden Rechte zu unterrichten. Er ist insbesondere auf das Recht hinzuweisen, einen
 Rechtsbeistand beizuziehen.
 Art. 18b [Fassung vom 27. 5. 1998]
-b zuständige richterliche Behörde
-Zuständige richterliche Behörde gemäss Artikel 13b Absatz 2 und 13c Absätze 2, 3 und 4 des
-Bundesgesetzes vom 26. März 1931 über Aufenthalt und Niederlassung [SR 142.20](ANAG) ist das
-Haftgericht der Untersuchungsregion Bern-Mittelland. Das Haftgericht entscheidet endgültig.
+b Zuständige richterliche Behörde
+Zuständige richterliche Behörde gemäss Artikel 3a Absatz 5, Artikel 13b Absatz 2, Artikel 13c Absätze 2,
+3 und 4 sowie Artikel 13g Absätze 2 und 4 des Bundesgesetzes vom 26. März 1931 über Aufenthalt und
+Niederlassung (ANAG [SR 142.20]) ist das Haftgericht der Untersuchungsregion Bern-Mittelland. [Fassung
+vom 24. 1. 2007] Das Haftgericht entscheidet endgültig.
 Art. 18 c [Eingefügt am 21. 12. 1994]
 2. Eingrenzung und Ausgrenzung, Beschwerdeinstanz
 1 Zuständige kantonale richterliche Behörde gemäss Artikel 13e Absatz 3 ANAG [SR 142.20] ist das
@@ -375,3 +376,5 @@ zum BG über die eidgenössische Volkszählung, BAG 99–93 (Art. 4), in Kraft a
 BAG 01–9, in Kraft am 1. 1. 2001
 26.4.2006 V
 BAG 06–48, in Kraft am 1. 1. 2007
+24.1.2007 V
+BAG 07–27, in Kraft am 1. 4. 2007
