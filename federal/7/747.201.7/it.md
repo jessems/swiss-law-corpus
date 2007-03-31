@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011"
 title: "Ordinanza del 14 marzo 1994 concernente la costruzione e l'esercizio dei battelli e degli impianti per il trasporto professionale di viaggiatori (Ordinanza sulla costruzione dei battelli, OCB)"
 short: "OCB"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1011_1011_1011-20070101-it-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1011_1011_1011-20070401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ di navigazione
 747.201.7
 
 (Ordinanza sulla costruzione dei battelli, OCB)
-del 14 marzo 1994 (Stato 5 dicembre 2006)
+del 14 marzo 1994 (Stato 1° aprile 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 56 della legge federale del 3 ottobre 19751 sulla navigazione interna;
@@ -33,10 +33,10 @@ Oggetto
 1 La presente ordinanza disciplina la costruzione e l’esercizio di battelli e installa-
 
 zioni delle imprese pubbliche di navigazione.
-2 Per la costruzione, l’attrezzatura e l’esercizio di battelli adibiti al trasporto di pas-
+2 Per la costruzione, l’attrezzatura e l’esercizio di battelli adibiti al trasporto di
 
-seggeri di imprese di navigazione che non dispongono di concessione federale sono
-applicabili gli articoli 5–12, 17–19, 21–40, 43–49 e 57.
+passeggeri di imprese di navigazione che non dispongono di concessione federale si
+applicano gli articoli 5–12, 17–19, 21–40, 44, 46–49 e 57.3
 3 Sono salve le convenzioni internazionali e le prescrizioni che si fondano su di esse.
 
 Art. 2
@@ -45,7 +45,7 @@ Definizioni
 
 1 Sono considerate «imprese pubbliche di navigazione» le imprese di navigazione
 
-titolari di una concessione federale e quelle titolari di un’autorizzazione federale.3
+titolari di una concessione federale e quelle titolari di un’autorizzazione federale.4
 2 Sono considerate «installazioni» le costruzioni e gli impianti necessari per l’eser-
 
 cizio della navigazione, come ad esempio gli impianti d’approdo.
@@ -65,6 +65,8 @@ RS 747.201
 2
 RS 742.101
 3
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 911).
+4
 Nuovo testo giusta l’art. 52 n. 3 dell’O del 25 nov. 1998 sulla concessione per il trasporto
 di viaggiatori, in vigore dal 1° gen. 1999 (RS 744.11).
 
@@ -77,7 +79,7 @@ Navigazione interna
 
 Emolumenti
 
-L’Ufficio federale riscuote emolumenti giusta l’ordinanza del 1° luglio 19874 sugli
+L’Ufficio federale riscuote emolumenti giusta l’ordinanza del 1° luglio 19875 sugli
 emolumenti relativi ai compiti dell’Ufficio federale dei trasporti.
 Art. 5
 
@@ -112,23 +114,23 @@ Prescrizioni completive
 Per quanto la presente ordinanza e le sue disposizioni d’esecuzione non contemplino
 prescrizioni contrarie, sono applicabili:
 
-4
-
 5
 
 6
+
+7
 
 2
 
 a.
 
 per la costruzione, l’esercizio e la manutenzione delle parti elettriche dei battelli e delle installazioni, la legislazione federale sull’elettricità, in particolare
-l’ordinanza del 6 settembre 19895 concernente gli impianti elettrici a bassa
+l’ordinanza del 6 settembre 19896 concernente gli impianti elettrici a bassa
 tensione (O sugli impianti a bassa tensione OIBT);
 
 b.
 
-per le caldaie a vapore, per analogia l’ordinanza del 9 aprile 19256 concernente l’impianto e l’esercizio dei generatori di vapore e dei recipienti di
+per le caldaie a vapore, per analogia l’ordinanza del 9 aprile 19257 concernente l’impianto e l’esercizio dei generatori di vapore e dei recipienti di
 vapore;
 
 [RU 1987 1052 1795, 1992 573 art. 25 cpv. 3, 1993 1375 art. 7 2599, 1996 146 n. I 3 470
@@ -146,20 +148,20 @@ Costruzione dei battelli
 c.
 
 per le installazioni ad aria compressa, per analogia l’ordinanza del 19 marzo
-19387 concernente l’impianto e l’esercizio dei recipienti a pressione;
+19388 concernente l’impianto e l’esercizio dei recipienti a pressione;
 
 d.
 
-per gli impianti di propulsione, l’ordinanza del 13 dicembre 19938 concernente i gas di scarico dei motori di battelli sulle acque svizzere;
+per gli impianti di propulsione, l’ordinanza del 13 dicembre 19939 concernente i gas di scarico dei motori di battelli sulle acque svizzere;
 
 e.
 
-per le installazioni, l’ordinanza del 21 agosto 19629 sulle norme edilizie;
+per le installazioni, l’ordinanza del 21 agosto 196210 sulle norme edilizie;
 
 f.
 
 per l’equipaggiamento dei battelli con fanali e apparecchi sonori, l’ordinanza
-dell’8 novembre 197810 sulla navigazione nelle acque svizzere.
+dell’8 novembre 197811 sulla navigazione nelle acque svizzere.
 
 Art. 8
 
@@ -198,10 +200,10 @@ dell’autorità competente informazioni, a garantir loro il trasporto gratuito 
 accesso ai battelli e alle installazioni nonché a coadiuvarli gratuitamente nelle loro
 ispezioni.
 
-7
 8
 9
 10
+11
 
 RS 832.312.12
 RS 747.201.3
@@ -238,28 +240,28 @@ Obbligo di notifica delle imprese pubbliche di navigazione
 1 Le imprese pubbliche di navigazione presentano regolarmente all’Ufficio federale
 
 un rapporto sullo stato dei loro battelli e delle loro installazioni. Il Dipartimento
-federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni11 (Dipartimento) emana prescrizioni sul genere, sull’ampiezza e sullo scadenzario delle notificazioni da trasmettere.
-2 Per il rimanente si applica l’ordinanza del 28 giugno 200012 concernente le inchie-
+federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni12 (Dipartimento) emana prescrizioni sul genere, sull’ampiezza e sullo scadenzario delle notificazioni da trasmettere.
+2 Per il rimanente si applica l’ordinanza del 28 giugno 200013 concernente le inchie-
 
-ste sugli infortuni.13
+ste sugli infortuni.14
 
 Capitolo 2: Approvazione dei piani
-Art. 1614
+Art. 1615
 
 Installazioni per la navigazione
 
 Le disposizioni della legge federale del 20 dicembre 1957 sulle ferrovie e
-dell’ordinanza del 2 febbraio 200015 sulla procedura d’approvazione dei piani di
+dell’ordinanza del 2 febbraio 200016 sulla procedura d’approvazione dei piani di
 impianti ferroviari sono applicabili per analogia alla procedura d’approvazione dei
 piani relativi alle costruzioni e installazioni che servono esclusivamente o prevalentemente all’esercizio di un’impresa pubblica di navigazione e alle costruzioni e
 installazioni di terzi (impianti accessori).
 
-11
 12
 13
 14
-
 15
+
+16
 
 4
 
@@ -293,7 +295,7 @@ più volte nello stesso modo e per la medesima funzione l’autorità competente
 semplificare la procedura d’approvazione dei piani.
 
 Capitolo 3: Autorizzazione d’esercizio
-Art. 1816
+Art. 1817
 
 Principio
 
@@ -312,7 +314,7 @@ prova ad altre condizioni.
 3 L’ispezione
 
 d’ammissione, necessaria in virtù dell’articolo 96 dell’ordinanza
-dell’8 novembre 197817 sulla navigazione interna ai fini del rilascio della licenza di
+dell’8 novembre 197818 sulla navigazione interna ai fini del rilascio della licenza di
 navigazione, deve dimostrare che il battello soddisfa le esigenze della presente ordinanza e delle disposizioni d’esecuzione.
 Art. 20
 
@@ -322,9 +324,9 @@ Effettuato il collaudo delle installazioni, l’Ufficio federale rilascia l’au
 d’esercizio per le installazioni. Essa può essere vincolata a condizioni. Il collaudo
 può comprendere una prova pratica.
 
-16
-
 17
+
+18
 
 Nuovo testo giusta il n. II 5 dell’O del 2 feb. 2000 relativa alla legge federale sul
 coordinamento e la semplificazione delle procedure d’approvazione dei piani
@@ -582,18 +584,17 @@ cui sono adibiti.
 2 L’attrezzatura prescritta deve essere mantenuta pronta all’uso e sempre custodita a
 
 bordo in un luogo idoneo.
-Art. 38
-
-Dispositivo dell’ancora
-
-1 I battelli devono essere muniti di un’ancora di guardia.
 
 9
 
 747.201.7
+Art. 38
 
 Navigazione interna
 
+Dispositivo dell’ancora
+
+1 I battelli devono essere muniti di un’ancora di guardia.
 2 I battelli che navigano su fiumi devono essere inoltre equipaggiati di un’ancora di
 
 poppa. Si può rinunciare all’ancora di poppa se il battello, in caso di guasto di un
@@ -623,13 +624,12 @@ quantità sufficiente di mezzi di salvataggio per l’equipaggio e per i passegg
 
 necessità possano essere raggiunti facilmente e in modo sicuro e che la loro distribuzione sia possibile senza indugio. Gli attrezzi di salvataggio ed eventuali mezzi
 ausiliari vanno sottoposti regolarmente a lavori di manutenzione.
-3 L’effettivo minimo di mezzi di salvataggio sui battelli che navigano su laghi
-ammonta al 50 per cento del numero di passeggeri massimo iscritto nella licenza di
-navigazione. Per i battelli che navigano su fiumi, l’autorità competente può autorizzare un’adeguata riduzione dell’effettivo di mezzi di salvataggio. Almeno il 10 per
-cento dei mezzi di salvataggio prescritti devono essere adatti anche per bambini.
-4 Il Dipartimento emana prescrizioni più dettagliate sull’effettivo dei mezzi di salva-
+3 L’effettivo minimo di mezzi di salvataggio individuali sui battelli ammonta al
 
-taggio nonché sul tipo di mezzi autorizzati.
+100 per cento del numero di passeggeri massimo iscritto nella licenza di navigazione.19
+4 Il Dipartimento emana prescrizioni sul tipo di mezzi di salvataggio autorizzati e
+
+sulla composizione dell’effettivo totale.20
 
 Capitolo 5:
 Costruzione ed attrezzatura delle installazioni per la navigazione
@@ -639,7 +639,20 @@ Principio
 
 Le installazioni devono essere costruite in modo che quando sono usate correttamente e osservando la dovuta diligenza non mettano in pericolo la vita e la salute
 delle persone.
+
+19
+20
+
+10
+
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 911).
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 911).
+
+Costruzione dei battelli
+
 Art. 42
+
+747.201.7
 
 Impianti d’approdo
 
@@ -649,14 +662,8 @@ cadere in acqua involontariamente.
 2 Gli impianti d’approdo devono essere equipaggiati con materiale di salvataggio e
 
 di regola devono disporre d’illuminazione.
-
-10
-
-Costruzione dei battelli
-
-747.201.7
-
 3 Nelle grandi stazioni i passeggeri devono poter disporre, per quanto possibile, di
+
 una sala d’attesa protetta.
 
 Capitolo 6: Esercizio
@@ -704,7 +711,12 @@ sul servizio di salvataggio e di sicurezza, ad eseguire regolarmente esercitazio
 tenere un registro in merito.
 3 Il Dipartimento disciplina il servizio di salvataggio e di sicurezza.
 
+11
+
+747.201.7
 Art. 47
+
+Navigazione interna
 
 Impianti di segnalazione, di telecomunicazione e di navigazione
 
@@ -713,12 +725,7 @@ Impianti di segnalazione, di telecomunicazione e di navigazione
 installare impianti di segnalazione, di telecomunicazione e di navigazione per garantire il collegamento tra il battello e la terra ferma e tra i battelli stessi.
 2 Tali impianti soggiacciono all’approvazione dei piani (art. 16).
 
-11
-
-747.201.7
 Art. 48
-
-Navigazione interna
 
 Condizioni nautiche difficili
 
@@ -767,15 +774,15 @@ Costruzione dei battelli
 
 747.201.7
 
-Capitolo 8: Norme completive e disposizioni penali18
+Capitolo 8: Norme completive e disposizioni penali21
 Art. 52
 
 Contratto di trasporto
 
 Per il contratto di trasporto sono applicabili le prescrizioni della legge del 4 ottobre
-198519 sul trasporto pubblico e quelle della relativa ordinanza del 5 novembre
-198620.
-Art. 5321
+198522 sul trasporto pubblico e quelle della relativa ordinanza del 5 novembre
+198623.
+Art. 5324
 Art. 54
 
 Disposizioni penali
@@ -794,20 +801,20 @@ Art. 56
 
 Modificazione del diritto vigente
 
-1. L’ordinanza del 9 agosto 197222 concernente la navigazione sottoposta
+1. L’ordinanza del 9 agosto 197225 concernente la navigazione sottoposta
 a concessione o a permesso è modificata come segue:
 Art. 1 cpv. 1
 ...
 Art. 29 a 47 e 56 cpv. 2
 Abrogati
 
-18
-
-19
-20
 21
 
 22
+23
+24
+
+25
 
 Nuovo testo giusta il n. II 73 dell’O dell’8 nov. 2006 concernente l’adeguamento di
 ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
@@ -826,7 +833,7 @@ art. 56 cpv. 1, 1996 146 n. I 8. RU 1999 721 art. 52 cpv. 1 lett. b]
 
 Navigazione interna
 
-2. L’ordinanza dell’8 novembre 197823 sulla navigazione sulle acque svizzere
+2. L’ordinanza dell’8 novembre 197826 sulla navigazione sulle acque svizzere
 è modificata come segue:
 Art. 42 a Rotta
 ...
@@ -864,7 +871,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 1994.
 
-23
+26
 
 14
 
