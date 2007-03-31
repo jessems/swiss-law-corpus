@@ -4,8 +4,8 @@ sr: "817.45"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/236_236_236"
 title: "Ordinanza dell'8 dicembre 1997 sul controllo delle derrate alimentari nell'esercito (OCDAE)"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/236_236_236/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-236_236_236-20060101-it-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/236_236_236/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-236_236_236-20070401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul controllo delle derrate alimentari nell’esercito
 817.45
 
 (OCDAE)
-dell’8 dicembre 1997 (Stato 13 dicembre 2005)
+dell’8 dicembre 1997 (Stato 1° aprile 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 35 e 37 della legge sulle derrate alimentari del 9 ottobre 19921
@@ -41,18 +41,10 @@ dell’impiego di truppa o di parti di quest’ultimo, all’ufficiale veterinar
 2 ...2
 3 L’ufficiale veterinario deve in ogni caso soddisfare le esigenze dell’ordinanza del
 
-1° marzo 19953 sulla formazione degli organi di controllo dell’igiene delle carni
-oppure poter dimostrare di possedere le conoscenze tecniche richieste.
-4 ...4
-
-Art. 3
-
-Controllo autonomo
-
-1 L’esercito provvede al controllo autonomo.
-2 Il Dipartimento federale della difesa, della protezione della popolazione e dello
-
-sport (DDPS) regola il controllo autonomo in un’ordinanza.
+24 gennaio 20073 concernente la formazione, il perfezionamento e l’aggiornamento
+delle persone impiegate nel Servizio veterinario pubblico oppure poter dimostrare di
+possedere le conoscenze tecniche richieste.4
+4 ...5
 
 RU 1998 236
 1
@@ -61,17 +53,28 @@ RS 817.0
 Abrogato dal n. II 2 dell’all. all’O del 23 nov. 2005 concernente la macellazione e il
 controllo delle carni, con effetto dal 1° gen. 2006 (RS 817.190).
 3
-RS 817.191.54
+RS 916.402
 4
+Nuovo testo giusta il n. 4 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
+pubblico, in vigore dal 1° apr. 2007 (RS 916.402).
+5
 Abrogato dal n. II 2 dell’all. all’O del 23 nov. 2005 concernente la macellazione e il
 controllo delle carni, con effetto dal 1° gen. 2006 (RS 817.190).
 
 1
 
 817.45
+Art. 3
 
-Polizia degli alimenti e degli oggetti d’uso e consumo
+Alimenti e oggetti d'uso e consumo
 
+Controllo autonomo
+
+1 L’esercito provvede al controllo autonomo.
+2 Il Dipartimento federale della difesa, della protezione della popolazione e dello
+
+sport (DDPS) regola il controllo autonomo in un’ordinanza.
 3 Il
 
 Servizio veterinario dell’esercito (S vet Es) allestisce un rapporto annuale
@@ -110,10 +113,10 @@ con accesso limitato
 1 I Cantoni designano una o più persone per i controlli delle derrate alimentari negli
 
 impianti militari con accesso limitato. Il DDPS sottopone tali persone ai controlli di
-sicurezza secondo l’ordinanza del 15 aprile 19925 relativa ai controlli di sicurezza
+sicurezza secondo l’ordinanza del 15 aprile 19926 relativa ai controlli di sicurezza
 nell’amministrazione federale.
 2 Le persone controllate dal punto di vista della sicurezza ricevono l’autorizzazione
-di accedere agli impianti militari secondo l’ordinanza del 2 maggio 19906 concernente la protezione delle opere militari.
+di accedere agli impianti militari secondo l’ordinanza del 2 maggio 19907 concernente la protezione delle opere militari.
 
 Art. 7
 
@@ -122,11 +125,8 @@ Provvedimenti
 1 I provvedimenti nel senso degli articoli 28–31 LDerr sono ordinati dalle autorità
 
 cantonali d’esecuzione.
-2 Se la causa di un provvedimento è nell’ambito di competenza della Confederazione
-Svizzera o dell’esercito, la decisione è inviata:
-
-5
 6
+7
 
 2
 
@@ -136,6 +136,9 @@ RS 510.518.1
 Controllo delle derrate alimentari nell’esercito
 
 817.45
+
+2 Se la causa di un provvedimento è nell’ambito di competenza della Confederazione
+Svizzera o dell’esercito, la decisione è inviata:
 
 a.
 
@@ -182,4 +185,4 @@ La presente ordinanza entra in vigore il 1° gennaio 1998.
 
 4
 
-Polizia degli alimenti e degli oggetti d’uso e consumo
+Alimenti e oggetti d'uso e consumo
