@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.100"
 title: "Gesetz über den Finanzhaushalt des Kantons Graubünden"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/43666/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/43674/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8140"
 format: "pdf"
 ---
@@ -353,12 +353,16 @@ für Ausgaben, welche die Regierung in eigener Kompetenz beschliessen kann.
 
 Art.
 
-21
+21 5
 
-Kantonale Gerichte
+Kantons- und Verwaltungsgericht
 
-Die kantonalen Gerichte verfügen über ihre Kredite. Sie unterbreiten Anträge um Nachtragskredite der
-Geschäftsprüfungskommission des Grossen Rates.
+1 Das Kantons- und das Verwaltungsgericht sind bezüglich der kreditmässigen Entscheidkompetenzen der Regierung
+
+gleichgestellt.
+2 Soweit dies für den Justizbereich nötig ist, können sie nach Anhörung des für die Finanzen zuständigen Departements
+
+und der Finanzkontrolle durch Verordnung abweichende finanzrechtliche Bestimmungen erlassen.
 Art.
 
 22
@@ -396,7 +400,6 @@ f)
 die Planungs- und Projektierungskosten zur Vorbereitung eines Projekts betrifft.
 
 Gebunden sind auch sämtliche Abschreibungen und Zinsen.
-
 2 Eine Ausgabe gilt als neu, wenn in Bezug auf ihren Umfang, ihre beabsichtigte Wirkung, den Zeitpunkt ihrer Vornahme
 
 oder andere wesentliche Modalitäten eine verhältnismässig grosse Handlungsfreiheit besteht.
@@ -406,7 +409,7 @@ Art.
 
 Ausgabenkompetenzen
 
-1 Für die Kompetenz zur Bewilligung neuer Ausgaben gelten die Bestimmungen über das Finanzreferendum 5 . Werden
+1 Für die Kompetenz zur Bewilligung neuer Ausgaben gelten die Bestimmungen über das Finanzreferendum 6 . Werden
 
 die Grenzen des fakultativen Finanzreferendums erreicht, ist eine besondere Botschaft an den Grossen Rat zu richten.
 2 Gebundene Ausgaben bewilligt der Grosse Rat
@@ -493,11 +496,9 @@ b)
 ausreichende Eigenleistungen der Beitragsempfänger sicherzustellen;
 
 c)
-
-die Beitragszusicherungen oder die Leistungsaufträge zeitlich zu befristen.
-
 Art.
 
+die Beitragszusicherungen oder die Leistungsaufträge zeitlich zu befristen.
 29
 
 Anrechenbare Aufwendungen und Pauschalierung
@@ -595,11 +596,9 @@ Beitragscontrolling
 Die Regierung sorgt für ein zweckmässiges Beitragscontrolling. Der Grosse Rat ist regelmässig über die Ergebnisse zu
 orientieren.
 V.
-
-Wirkungsorientierte Verwaltungsführung
-
 Art.
 
+Wirkungsorientierte Verwaltungsführung
 35
 
 Pilotprojekte
@@ -686,11 +685,11 @@ Art.
 
 er der Kantonalen Pensionskasse zum Aufbau von Wertschwankungsreserven während längstens 10 Jahren eine
 Garantie von höchstens 15 Prozent des Deckungskapitals. Erreichen die kasseneigenen Reserven 15 Prozent des
+
 Deckungskapitals, entfällt die Staatsgarantie endgültig.
 2 Nach erfolgter Ausfinanzierung überführt der Grosse Rat die Kantonale Pensionskasse in eine selbständige öffentlich-
 
 rechtliche Anstalt mit eigener Rechtspersönlichkeit.
-
 Art.
 
 41
@@ -726,7 +725,7 @@ die Regierung bei ihrer Finanzaufsicht über die kantonale Verwaltung.
 
 Finanz- und Verwaltungskontrolle.
 5 Sie bildet administrativ eine Dienststelle des Finanz- und Militärdepartementes.
-6 Der Grosse Rat erlässt nähere Bestimmungen zur Finanzkontrolle in einer Verordnung. 6
+6 Der Grosse Rat erlässt nähere Bestimmungen zur Finanzkontrolle in einer Verordnung. 7
 
 Art.
 
@@ -762,26 +761,26 @@ Art.
 
 Ausführungsbestimmungen
 
-Die Regierung erlässt die Ausführungsbestimmungen. 7
+Die Regierung erlässt die Ausführungsbestimmungen. 8
 Art.
 
 45
 
 Aufhebung von Erlassen
 
-Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über den Finanzhaushalt vom 7. Juni 1998 8 aufgehoben.
+Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über den Finanzhaushalt vom 7. Juni 1998 9 aufgehoben.
 Art.
 
 46
 
 Änderung von Erlassen
 
-Das Wasserrechtsgesetz vom 12. März 1995 9 wird wie folgt geändert:
-Art. 13 Beteiligungen des Kantons an Kraftwerkunternehmen
+Das Wasserrechtsgesetz vom 12. März 1995 10 wird wie folgt geändert:
+Art. 13
+
+Beteiligungen des Kantons an Kraft-werkunternehmen
+
 Über die Beteiligung des Kantons an Kraftwerkunternehmen entscheidet:
-
-Art.
-
 a)
 
 im Falle der erstmaligen Beteiligung: der Grosse Rat. Dieser Entscheid ist endgültig.
@@ -790,11 +789,14 @@ b)
 
 Im Falle der Aufstockung einer bestehenden Beteiligung: die Regierung. Dieser Entscheid ist endgültig.
 
+Art.
+
 47
 
 Übergangsrecht
 
 Die mit In-Kraft-Treten dieses Gesetzes erforderlichen Überführungen von Vermögenswerten vom Finanz- ins
+
 Verwaltungsvermögen werden ohne weiteres Ausgabenbewilligungsverfahren über die Bestandesrechnung
 vorgenommen.
 Art.
@@ -804,10 +806,10 @@ Art.
 Referendum und In-Kraft-Treten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens dieses Gesetzes. 10
+2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens dieses Gesetzes. 11
 3 Artikel 10 Absatz 2, Artikel 18 Absatz 3, Artikel 20 Absatz 1 und Absatz 2 Buchstabe i), Artikel 21 und Artikel 46 treten
 
-nur in Kraft, wenn die Revision von Artikel 35 der Kantonsverfassung angenommen worden ist. 11
+nur in Kraft, wenn die Revision von Artikel 35 der Kantonsverfassung angenommen worden ist. 12
 4 Sofern die Revision von Artikel 35 der Kantonsverfassung abgelehnt wird, bleiben Artikel 9 Absatz 3, Artikel 18 Absatz
 
 1 und Artikel 20 des Finanzhaushaltsgesetzes vom 7. Juni 1998 unverändert in Kraft.
@@ -826,28 +828,33 @@ Fassung gemäss Art. 71, Ziff. 2 Personalgesetz, BR 170.400; am 1. Januar 2007 i
 
 5
 
-Art. 16 Ziff. 4 KV, BR 110.100
+Fassung gemäss Anhang zum Gerichtsorganisationsgesetz Art. 1, Ziff. 11, AGS 2006, KA 4584; am 1. April 2007 in Kraft
+getreten.
 
 6
 
-BR 710.300
+Art. 16 Ziff. 4 KV, BR 110.100
 
 7
 
-BR 710.110
+BR 710.300
 
 8
 
-AGS 1998, 4099
+BR 710.110
 
 9
 
-BR 810.100
+AGS 1998, 4099
 
 10
 
-Mit RB vom 14. Dezember 2004 auf den 1. Januar 2005 in Kraft gesetzt.
+BR 810.100
 
 11
+
+Mit RB vom 14. Dezember 2004 auf den 1. Januar 2005 in Kraft gesetzt.
+
+12
 
 Die Revision von Art. 35 KV wurde mit Volksbeschluss vom 26. September 2004 angenommen.
