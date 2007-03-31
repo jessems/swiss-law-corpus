@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111.1"
 title: "Direktionsverordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/114840/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/114866/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21090"
 format: "pdf"
 ---
@@ -619,17 +619,29 @@ Mathematik
 
 2 Die Eignungsprüfung im Fach Zeichnen/Gestalten für die gestalterische BMS dauert 360 Minuten.
 
-Art. 41
+Art. 41 [Fassung vom 6. 3. 2007]
 5. Notengewichtung
-1 Die Noten der Aufnahmeprüfungen werden wie folgt gewichtet:
+1 Die Noten der Aufnahmeprüfung werden wie folgt gewichtet:
 
 Fach
 
-kfm. BMS
+kfm.
+BMS
 
-techn. BMS gew. BMS gest. BMS GS BMS
+techn.
+BMS
 
-NBMS
+gew.
+BMS
+
+gest.
+BMS
+
+GS
+BMS
+
+N
+BMS
 
 Deutsch
 (Französischsprachige:
@@ -690,6 +702,20 @@ Mathematik
 
 2
 
+Zeichnen/Gestalten
+
+–
+
+–
+
+–
+
+3
+
+–
+
+–
+
 Art. 42
 6. Bestehensnorm
 1 Die Aufnahmeprüfung ist bestanden, wenn der Durchschnitt aller gewichteten Fachnoten mindestens 4,0
@@ -711,10 +737,9 @@ Ausserordentliche Aufnahmen
 
 die Schulleitung gestützt auf die Vorbildung über die teilweise oder ganze Dispensation von einer
 Aufnahmeprüfung. Die prüfungsfreie Aufnahme erfolgt provisorisch für ein Semester.
-2 Bei Kandidatinnen und Kandidaten aus anderen Ausbildungsgängen der Sekundarstufe II entscheidet
+2 Kandidatinnen und Kandidaten mit ausserkantonalem Wohnsitz, die in ihrem Wohnsitzkanton die
 
-die Schulleitung gestützt auf die Vorbildung über die teilweise oder ganze Dispensation von einer
-Aufnahmeprüfung. Die prüfungsfreie Aufnahme erfolgt provisorisch für ein Semester.
+Zulassungsbedingungen für einen Eintritt in eine BMS erfüllen, werden ohne Prüfung aufgenommen.
 Art. 45
 Aufnahmeentscheid
 1 Die Schulleitung verfügt über die Aufnahme und eröffnet den Entscheid mit dem Notenausweis und mit
@@ -753,27 +778,31 @@ Andere Richtungen
 
 abgeschlossen hat und spätestens drei Jahre danach den Unterricht aufnimmt, und wer prüfungsfrei in
 eine kaufmännische BMS 2 aufgenommen wird.
-2 Prüfungsfrei aufgenommen wird, wer den Kurs für erweiterte Allgemeinbildung erfolgreich
+2 Die Aufnahme in eine BMS 2 einer anderen Richtung erfolgt mit einer erfolgreich absolvierten
 
-abgeschlossen hat und spätestens drei Jahre danach den Unterricht aufnimmt, und wer prüfungsfrei in
-eine kaufmännische BMS 2 aufgenommen wird.
+Aufnahmeprüfung in den folgenden Fächern und Gewichtung: [Fassung vom 6. 3. 2007]
 Fach
 
-techn. BMS
+techn.
+BMS
 
-gew. BMS
+gew.
+BMS
 
-gest. BMS
+gest.
+BMS
 
-GS BMS
+GS
+BMS
 
-NBMS
+N
+BMS
 
 Deutsch
 (Französischsprachige:
 Französisch)
 
-1
+2
 
 1
 
@@ -821,12 +850,26 @@ Mathematik
 
 2
 
+Zeichnen/Gestalten
+
+–
+
+–
+
+3
+
+–
+
+–
+
+3 Für die Aufnahmeprüfung gilt Artikel 42. [Eingefügt am 6. 3. 2007]
+
 Art. 48
 Ausserordentliche Aufnahme
 1 Die Schulleitung kann gestützt auf die Vorbildung Kandidatinnen und Kandidaten ganz oder teilweise
 
 von der Aufnahmeprüfung befreien.
-2 Für die Aufnahme in die gestalterische BMS 2 muss zusätzlich die Eignungsprüfung bestanden werden.
+2 ... [Aufgehoben am 6. 3. 2007]
 
 Art. 49
 Aufnahme
@@ -840,6 +883,7 @@ An der BMS 1 und an Handelsmittelschulen gelten die Vorschriften gemäss Artikel
 der Verordnung vom 30. November 1998 über die Berufsmaturität (Berufsmaturitätsverordnung [SR
 412.103.1]).
 Art. 51
+
 2. BMS 2
 1 An der BMS 2 gilt Artikel 14 Absatz 1 der Berufsmaturitätsverordnung. Wer nach dem ersten Semester
 
@@ -847,7 +891,6 @@ die Promotionsbestimmungen nicht erfüllt, wird aus der BMS 2 ausgeschlossen.
 2 An der teilzeitlichen BMS 2 gilt ab dem zweiten Semester zusätzlich Artikel 14 Absatz 2 der
 
 Berufsmaturitätsverordnung.
-
 3 Die Präsenz im BM-Unterricht muss in jedem Semester je Fach mindestens 80 Prozent betragen. Das
 
 Nichterfüllen dieser Bedingung ist gleichbedeutend wie das Nichterfüllen der Promotionsbestimmungen.
@@ -859,7 +902,8 @@ Zulassung
 
 a
 
-bis zum Zeugnistermin in jedem Fach mindestens 80 Prozent des Unterrichts besucht und
+an der BMS 2 bis zum Zeugnistermin in jedem Fach mindestens 80 Prozent des Unterrichts
+besucht und [Fassung vom 6. 3. 2007]
 
 b
 
@@ -892,14 +936,18 @@ schriftliche Prüfung abgelegt, gilt die entsprechende Note als Prüfungsnote.
 einen Zehntel gerundet. Bei Fächern ohne Prüfung gilt die Erfahrungsnote als Fachnote.
 Art. 56
 Note der IDPA
-1 Die Note für die IDPA ist Teil der Zeugnisnote in einem der beteiligten Fächer oder im Ergänzungsfach
+1 Die Note für die interdisziplinäre Projektarbeit (IDPA) ist Teil der Zeugnisnote in mindestens einem der
 
-in jenem Semester, in dem die IDPA abgeschlossen wird.
-2 Die Schulleitung entscheidet, in welchem Fach die IDPA mit welcher Gewichtung berücksichtigt wird.
+beteiligten Fächer in jenem Semester, in dem die IDPA abgeschlossen wird. Bei der kaufmännischen BM
+bildet das arithmetische Mittel der Note für die IDPA und der Erfahrungsnote im Ergänzungsfach die BMZeugnisnote im Ergänzungsfach. [Fassung vom 6. 3. 2007]
+2 Die Schulleitung entscheidet, in welchen Fächern die IDPA mit welcher Gewichtung berücksichtigt wird.
+
+[Fassung vom 6. 3. 2007]
 3 Die Note der IDPA wird im Berufsmaturitätszeugnis ausgewiesen.
 
 Art. 57
 Internationale Sprachdiplome
+
 1 Die Schulleitung kann Kandidatinnen und Kandidaten, die in den Fächern zweite Landessprache oder
 
 Englisch im Besitze eines Internationalen Sprachdiploms sind, von der BMP dispensieren.
@@ -909,7 +957,6 @@ Berufsmaturitätskommission (Empfehlungen an die Schulen betreffend den Einbezug
 Sprachdiplome in den BM-Abschluss).
 Art. 58
 Prüfungssprache
-
 Die Prüfungssprache entspricht der Unterrichtssprache. Bei zweisprachigem Unterricht kann die oder der
 Prüfungsteilnehmende wählen, in welcher Sprache geprüft werden soll.
 Art. 59
@@ -956,6 +1003,7 @@ Die Berufsfachschulen stellen die Aufgaben für die schriftliche Aufnahmeprüfun
 Schulen nach der Prüfung zur Verfügung und orientieren diese nach dem ersten Semester über die
 Leistungen der aus ihren Klassen übergetretenen Schülerinnen und Schüler.
 2.8 Qualifikationsverfahren und Ausweise
+
 2.8.1 Lehrabschlussprüfungen und Attestprüfung
 Art. 65
 Prüfungsleitung
@@ -1020,7 +1068,8 @@ Art. 69
 Schriftliche Prüfung
 Die schriftliche Prüfung ist von zwei Expertinnen oder Experten zu bewerten.
 Art. 70
-Durchführung des Qualifikationsverfahrens in der Allgemeinbildung
+Qualifikationsverfahren in der Allgemeinbildung
+1. Durchführung [Fassung vom 6. 3. 2007]
 1 Die unterrichtenden Lehrkräfte sind verantwortlich für die Vorbereitung, die Durchführung und die
 
 Bewertung in der Allgemeinbildung (AB).
@@ -1032,11 +1081,99 @@ die Erfahrungsnote 4 oder tiefer ist,
 
 b
 
-die Vertiefungsarbeit (VA) mit einer Note 4 oder tiefer bewertet wird oder
+die selbstständige Vertiefungsarbeit (SVA) oder die Vertiefungsarbeit (VA) mit einer Note 4 oder
+tiefer bewertet wird oder [Fassung vom 6. 3. 2007]
 
 c
 
 Problemfälle zu beurteilen sind.
+
+Art. 70a [Eingefügt am 6. 3. 2007]
+2. Teilbereiche
+1 Der Qualifikationsbereich der Allgemeinbildung setzt sich bei der drei- und der vierjährigen beruflichen
+
+Grundbildung aus folgenden Teilbereichen zusammen:
+a
+
+der standardisierten Einzelprüfung (StEP),
+
+b
+
+der selbstständigen Vertiefungsarbeit (SVA) und
+
+c
+
+der Erfahrungsnote.
+
+2 Der Qualifikationsbereich der Allgemeinbildung setzt sich bei der zweijährigen beruflichen Grundbildung
+
+aus folgenden Teilbereichen zusammen:
+a
+
+der Vertiefungsarbeit (VA) und
+
+b
+
+der Erfahrungsnote.
+
+Art. 70b [Eingefügt am 6. 3. 2007]
+3. Abschlussnote
+Die Abschlussnote für den Qualifikationsbereich Allgemeinbildung ist das auf eine Dezimale gerundete
+arithmetische Mittel aus den Noten der Teilbereiche gemäss Artikel 70a.
+Art. 70c [Eingefügt am 6. 3. 2007]
+4. StEP
+1 In der StEP werden die Lernbereiche Gesellschaft und Sprache/Kommunikation geprüft.
+2 Die Schulleitung ist für die Validierung verantwortlich.
+
+Art. 70d [Eingefügt am 6. 3. 2007]
+5. SVA
+Die SVA wird im letzten Lehrjahr ausgeführt und ist bis Mitte Mai abzuschliessen. Die unterrichtenden
+Lehrkräfte legen Umfang und Thema fest. Bewertet werden Arbeitsprozess und Produkt, Präsentation und
+Prüfungsgespräch (mindestens 15 Minuten pro Kandidatin oder Kandidat). Die SVA kann als Gruppenoder als Einzelarbeit durchgeführt werden.
+Art. 70e [Eingefügt am 6. 3. 2007]
+6. Erfahrungsnote
+Die Erfahrungsnote wird aus dem arithmetischen Mittel aller Semesternoten der beiden Lernbereiche
+Gesellschaft und Sprache/Kommunikation ermittelt.
+Art. 70f [Eingefügt am 6. 3. 2007]
+7. Repetentinnen und Repetenten
+1 Besucht eine Repetentin oder ein Repetent während eines Jahres den AB-Unterricht, so sind die StEP
+
+und die SVA abzulegen. Als Erfahrungsnote gilt der Durchschnitt der im Wiederholungsjahr erzielten
+Jahresnoten.
+2 Repetentinnen und Repetenten ohne genügenden Schulbesuch legen eine mündliche Prüfung ab. Die
+
+Note dieser Einzelprüfung ist das Prüfungsergebnis im Fach AB.
+3 Die Chefexpertin bzw. der Chefexperte legt das Verfahren fest.
+
+Art. 70g [Eingefügt am 6. 3. 2007]
+8. Repetentinnen und Repetenten der zweijährigen beruflichen Grundbildung
+Wird für eine Wiederholung die Berufsfachschule nicht mehr besucht oder weniger als ein Jahr erneut
+besucht, so bleiben die Erfahrungsnote und die Note für die VA bestehen. Andernfalls zählen nur die neu
+erzielten Noten.
+Art. 70h [Eingefügt am 6. 3. 2007]
+
+9. Kandidatinnen und Kandidaten gemäss Art. 32 BBV
+1 Besucht eine Kandidatin oder ein Kandidat gemäss Art. 32 BBV während mindestens der Hälfte der
+
+gesetzlichen Lehrzeit, mindestens aber während drei Semestern, regelmässig den AB–Unterricht, so sind
+die StEP und die SVA abzulegen. Als Erfahrungsnote gilt der Durchschnitt der erzielten Semesternoten.
+2 Kandidatinnen oder Kandidaten ohne genügenden Schulbesuch legen eine mündliche oder eine
+
+mündliche und schriftliche Prüfung ab. Die Note bzw. der Notendurchschnitt dieser Einzelprüfung ist das
+Prüfungsergebnis im Fach AB.
+3 Die Chefexpertin bzw. der Chefexperte legt das Verfahren fest.
+
+Art. 70i [Eingefügt am 6. 3. 2007]
+10. Lernende mit BM-Unterricht
+1 Lernende mit BM-Unterricht, die nicht in das zweitletzte Semester promoviert wurden, haben die StEP
+
+und die SVA abzulegen. Als Erfahrungsnote gilt der Durchschnitt der im letzten Lehrjahr erzielten
+Semesternoten im Fach AB.
+2 Lernende mit BM-Unterricht, die nicht ins letzte Semester promoviert wurden, haben die StEP
+
+abzulegen. Die Note dieser Einzelprüfung ist das Prüfungsergebnis im Fach AB.
+3 Die Chefexpertin bzw. der Chefexperte legt das Verfahren fest.
+4 Wer die Berufsmaturitätsprüfung nicht bestanden hat, muss keine Prüfung im Fach AB ablegen.
 
 2.8.2 Qualifikationsverfahren bei nicht formal erworbener Bildung
 Art. 71
@@ -1044,7 +1181,6 @@ Anrechnung der Berufspraxis bei einem Lehrabschluss ohne Lehrvertrag
 1 Liegt bereits ein Lehrabschluss vor, so wird dies bei der Berechnung der geforderten Berufspraxis
 
 angemessen berücksichtigt.
-
 2 Eine allfällige Lehrzeit im gleichen Beruf wird als Berufspraxis angerechnet.
 3 In begründeten Fällen wird Teilzeitarbeit zu einem höheren als dem tatsächlich geleisteten
 
@@ -1053,7 +1189,7 @@ Beschäftigungsgrad als Berufspraxis angerechnet.
 
 Art. 72
 Kandidatinnen und Kandidaten gemäss Artikel 32 BBV
-1 Besucht eine Kandidatin oder ein Kandidat gemäss Arti-kel 32 BBV während mindestens der Hälfte der
+1 Besucht eine Kandidatin oder ein Kandidat gemäss Artikel 32 BBV während mindestens der Hälfte der
 
 gesetzlichen Lehrzeit, mindestens aber während drei Semestern, regelmässig den AB-Unterricht, so sind
 die Positionen 1 (VA) und 2 (Schlussprüfung) abzulegen. Als Erfahrungsnote gilt der Durchschnitt der
@@ -1135,7 +1271,6 @@ Revisionsbericht.
 
 2 Gemeinden reichen mindestens die Aufbau- und Ablauforganisation ein.
 3 Berufsfachschulen mit Leistungsvertrag oder Leistungsvereinbarung gelten als akkreditiert.
-
 4 Institutionen, welche im Bereich der arbeitsmarktlichen Massnahmen für den Kanton Bern tätig sind,
 
 gelten als akkreditiert.
@@ -1194,6 +1329,7 @@ werden. Die Kursgebühr muss auch einen Beitrag an die Kinderbetreuung beinhalte
 4 Der Nettoertragsüberschuss darf fünf Prozent der Gesamtkosten des geförderten Angebots nicht
 
 übersteigen. Er ist zweckgebunden für die Belange des geförderten Angebots einzusetzen. Die
+
 Anbieterorganisation legt über dessen Verwendung Rechenschaft ab.
 Art. 77
 Themenspezifische Angebote gemäss Artikel 104 Absatz 1 Buchstabe d BerV
@@ -1246,25 +1382,19 @@ Informatik und Sprachen, inkl. Mundartkurse für Französischsprachige.
 2 Es werden höchstens 40 Prozent an die Kosten oder folgende Pauschalbeiträge je Kursstunde zu 60
 
 Minuten geleistet:
-
 a
+b
+c
 
 bei einem Kursleitenden und mindestens acht
 Teilnehmenden
-
-Fr. 70
-
-b
-
 bei zwei Kursleitenden und mindestens 16
 Teilnehmenden
 bei drei Kursleitenden und mindestens 24
 Teilnehmenden
 
+Fr. 70
 Fr. 122.50
-
-c
-
 Fr. 175
 
 3 Die Abteilung Weiterbildung des Mittelschul- und Berufsbildungsamts kann begleitende Kinderbetreuung
@@ -1318,6 +1448,7 @@ Interlaken, La Neuveville, Moutier, Niedersimmental, Oberhasli, Obersimmental, S
 Signau und Trachselwald. Massgebend ist der Kursort.
 Art. 79
 1. Beiträge an Beratung von Fachgruppen und Organisationen
+
 1 An Institutionen und Fachgruppen aus Organisationen, die in der Weiterbildung tätig sind, können auf
 
 Gesuch hin für den Beizug von qualifizierten externen Beratungspersonen für die Qualitätsentwicklung
@@ -1435,9 +1566,6 @@ e
 die Beratung und Begleitung von Personen in wirtschaftlich schwierigen Verhältnissen mit
 erschwerten Bedingungen beim Einstieg ins Erwerbsleben.
 
-2
-3
-
 Art. 83
 Erweitertes Angebot
 Das erweiterte Angebot der Berufs-, Studien- und Laufbahnberatung gemäss Artikel 112 Absatz 1 BerV
@@ -1492,6 +1620,7 @@ Kontenplan, Bruttoprinzip
 Ertragskonto zu verbuchen. Aufwand- und Ertragsminderungen sind möglich, wenn die Korrekturen im
 selben Jahr erfolgen und denselben Gegenstand betreffen.
 Art. 86
+
 Mietverträge
 Die Mietkosten werden als Betriebskosten anerkannt, wenn sie vorgängig vom finanzkompetenten Organ
 des Kantons genehmigt worden sind. Folgende Angaben und Unterlagen sind einzureichen:
@@ -1523,7 +1652,6 @@ Spesen der Lehrkräfte
 Art. 88
 Akontozahlungen
 Das Mittelschul- und Berufsbildungsamt leistet Anbietern von subventionierten Angeboten
-
 Akontozahlungen.
 6.2 Mensen und Internate
 Art. 89
@@ -1603,7 +1731,7 @@ von dieser entschädigt. Andere Hauptexpertinnen und -experten erhalten eine Pau
 nach der Entschädigung der Berner Fachhochschule richtet.
 5 Bei Prüfungsbesuchen gelten für die Mitglieder der KBMK und für die BM-Hauptexpertinnen und -
 
-Hauptexperten die kantonalen Bestim¬mungen über die Taggelder und Reiseentschädigungen der
+Hauptexperten die kantonalen Bestimmungen über die Taggelder und Reiseentschädigungen der
 Mitglieder staatlicher Kommissionen.
 Art. 94
 4. Lehrkräfte
@@ -1638,6 +1766,7 @@ Art. 97
 Übergangsbestimmung
 Für die BM-Prüfungen des Schuljahres 2005/06 gelten die bisherigen Bestimmungen.
 Art. 98
+
 Inkrafttreten
 1 Der Entschädigungsansatz gemäss Artikel 91 und 92 gilt rückwirkend ab 1. Januar 2006.
 2 Die Aufnahmebestimmungen in die Berufsmaturitätsschulen gemäss Artikel 35 bis 49 gelten ab 1.
@@ -1654,3 +1783,6 @@ Prüfungsfächer und -dauer der BM-Prüfungen
 Anhang 2
 6.4.2006 DV
 BAG 06–45, in Kraft am 1. 1. 2006 bzw. 1. 6. 2006 und 1. 8. 2006
+Änderungen
+6.3.2007 DV
+BAG 07–38, in Kraft am 1. 4. 2007
