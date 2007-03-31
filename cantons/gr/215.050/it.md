@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "215.050"
 title: "Verordnung über die Bevorschussung von Unterhaltsbeiträgen für unterhaltsberechtigte Kinder"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/49043/it"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/49051/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9258"
 format: "pdf"
 ---
@@ -144,10 +144,11 @@ Art.
 
 b) Contenuto
 
-1 La domanda deve contenere le indicazioni sulle generalità, il reddito e la sostanza del figlio avente diritto al
+14 La domanda deve contenere le indicazioni sulle generalità, il reddito e la sostanza del figlio avente diritto al
+mantenimento, dei suoi genitori ed eventualmente della persona coniugata, che vive in unione domestica registrata o in
+una convivenza di fatto con il genitore non soggetto all'obbligo di contributo.
+1
 
-mantenimento, dei suoi genitori ed eventualmente della terza persona coniugata o convivente in un rapporto simile al
-matrimonio con il genitore non soggetto all'obbligo di contributo.
 2 Si devono allegare alla domanda:
 
 a)
@@ -190,7 +191,7 @@ contributi anticipati che non possono essere riscossi dall'altro genitore.
 ultimi 20 anni prima della successione, nella misura in cui egli si sia arricchito in seguito a tale eredità.
 Art.
 
-12 14
+12 15
 
 Consulenza
 
@@ -205,7 +206,7 @@ Entrata in vigore
 1 La presente ordinanza entra in vigore il 1o gennaio 1987.
 2 A tal data viene abrogata l'ordinanza del 27 settembre 1977 sull'anticipazione di contributi per il mantenimento di figli
 
-minorenni. 15
+minorenni. 16
 Note finali
 1
 
@@ -261,9 +262,14 @@ CSC 720.000
 
 14
 
+Testo giusta ordinanza sull'adeguamento di ordinanze del Gran Consiglio alla legge federale sull'unione domestica
+registrata di coppie omosessuali, art. 1, n. 1, AGS 2007, FUC 1028; entrato in vigore il 1° apr. 2007
+
+15
+
 Testo giusta ordinanza sull'abrogazione e sull'adeguamento di atti normativi del Gran Consiglio in relazione alla
 riorganizzazione dell'Amministrazione cantonale; AGS 2006, FUC 4266; entrato in vigore il 1° gen. 2007
 
-15
+16
 
 AGS 1977, 199 (non tradotto)
