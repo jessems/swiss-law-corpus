@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081"
 title: "Verordnung vom 11. Dezember 1978 über die Bekanntgabe von Preisen (Preisbekanntgabeverordnung, PBV)"
 short: "PBV"
 lang: "de"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20050601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20050601-de-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20070401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ Verordnung
 942.211
 
 (Preisbekanntgabeverordnung, PBV)1
-vom 11. Dezember 1978 (Stand am 17. Februar 2004)
+vom 11. Dezember 1978 (Stand am 1. April 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 16, 17 und 20 des Bundesgesetzes vom 19. Dezember 19862
-gegen den unlauteren Wettbewerb
-und Artikel 11 des Bundesgesetzes vom 9. Juni 19773 über das Messwesen,4
+gegen den unlauteren Wettbewerb,
+Artikel 12b des Fernmeldegesetzes vom 30. April 19973 und
+Artikel 11 des Bundesgesetzes vom 9. Juni 19774 über das Messwesen, 5
 verordnet:
 
 1. Kapitel: Zweck und Geltungsbereich
@@ -39,7 +40,7 @@ Geltungsbereich
 
 a.
 
-das Angebot von Waren zum Kauf an Konsumenten5
+das Angebot von Waren zum Kauf an Konsumenten6
 
 b.
 
@@ -54,10 +55,6 @@ d.
 
 die an Konsumenten gerichtete Werbung für sämtliche Waren und Dienstleistungen.
 
-2 Konsumenten sind Personen, die Waren oder Dienstleistungen für Zwecke kaufen,
-
-die nicht im Zusammenhang mit ihrer gewerblichen oder beruflichen Tätigkeit stehen.6
-
 AS 1978 2081
 1
 Abkürzung gemäss Ziff. I der V vom 14. Dez. 1987, in Kraft seit 1. März 1988
@@ -65,11 +62,13 @@ Abkürzung gemäss Ziff. I der V vom 14. Dez. 1987, in Kraft seit 1. März 1988
 2
 SR 241
 3
-SR 941.20
+SR 784.10
 4
-Fassung gemäss Ziff. I der V vom 14. Dez. 1987, in Kraft seit 1. März 1988
-(AS 1988 241).
+SR 941.20
 5
+Fassung gemäss Art. 107 der V vom 9. März 2007 über Fernmeldedienste
+(SR 784.101.1).
+6
 Ausdruck gemäss Ziff. I der V vom 14. Dez. 1987, in Kraft seit 1. März 1988
 (AS 1988 241). Diese Änderung ist im ganzen Erlass berücksichtigt.
 
@@ -78,6 +77,10 @@ Ausdruck gemäss Ziff. I der V vom 14. Dez. 1987, in Kraft seit 1. März 1988
 942.211
 
 Handel
+
+2 Konsumenten sind Personen, die Waren oder Dienstleistungen für Zwecke kaufen,
+
+die nicht im Zusammenhang mit ihrer gewerblichen oder beruflichen Tätigkeit stehen.7
 
 2. Kapitel: Waren
 1. Abschnitt: Bekanntgabe des Detailpreises
@@ -95,16 +98,16 @@ staltungen verkauft werden.
 Art. 4
 
 Öffentliche Abgaben, vorgezogene Entsorgungsbeiträge,
-Vergünstigungen7
+Vergünstigungen8
 
 1 Überwälzte öffentliche Abgaben sowie vorgezogene Entsorgungsbeiträge müssen
 
-im Detailpreis inbegriffen sein.8
+im Detailpreis inbegriffen sein.9
 1bis Bei Änderung des Mehrwertsteuersatzes muss innert drei Monaten nach deren
 
 Inkrafttreten die Preisanschrift angepasst werden. Die Konsumenten sind während
 dieser Frist mit einem gut sichtbaren Hinweis darüber in Kenntnis zu setzen, dass in
-der Preisanschrift die Steuersatzänderung noch nicht berücksichtigt ist.9
+der Preisanschrift die Steuersatzänderung noch nicht berücksichtigt ist.10
 2 Vergünstigungen wie Rabatte, Rabattmarken oder Rückvergütungen, die erst nach
 
 dem Kauf realisiert werden können, sind gesondert bekanntzugeben und zu beziffern.
@@ -120,12 +123,23 @@ Grundpreis bekanntzugeben.
 2 Für vorverpackte Ware sind Detail- und Grundpreis bekanntzugeben.
 3 Der Grundpreis muss nicht angegeben werden bei:
 
-6
 7
 8
 9
+10
 
 2
+
+Fassung gemäss Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999
+(AS 1999 1637).
+Fassung gemäss Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Juni 2005 (AS 2004 827).
+Fassung gemäss Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Juni 2005 (AS 2004 827).
+Eingefügt durch Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999
+(AS 1999 1637).
+
+Bekanntgabe von Preisen
+
+942.211
 
 a.
 
@@ -138,18 +152,8 @@ Verkauf von 1, 2 oder 5 Liter, Kilogramm, Meter, Quadratmeter oder Kubikmeter un
 c.
 
 Behältern mit einem Nenninhalt von 25, 35, 37,5, 70, 75 und 150 cl;
-Fassung gemäss Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999
-(AS 1999 1637).
-Fassung gemäss Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Juni 2005 (AS 2004 827).
-Fassung gemäss Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Juni 2005 (AS 2004 827).
-Eingefügt durch Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999
-(AS 1999 1637).
-
-Bekanntgabe von Preisen
 
 d.
-
-942.211
 
 Fertigpackungen mit einem Nettogewicht oder einem Abtropfgewicht von
 25, 125, 250 und 2500 g;
@@ -162,7 +166,7 @@ f.
 
 Lebensmittelkonserven, die aus einer Mischung von festen Produkten bestehen, sofern die Gewichte der Bestandteile angegeben werden;
 
-g.10 Waren in Fertigpackungen, deren Detailpreis nicht mehr als 2 Franken
+g.11 Waren in Fertigpackungen, deren Detailpreis nicht mehr als 2 Franken
 beträgt;
 h.
 
@@ -182,14 +186,13 @@ Messbare Waren und Grundpreis
 Waren sind solche, deren Detailpreis üblicherweise nach Volumen,
 Gewicht, Masse, Länge oder Fläche bestimmt wird.
 
-2 Als
+2 Als Grundpreis gilt der dem Detailpreis zugrundeliegende Preis je Liter, Kilo-
 
-Grundpreis gilt der dem Detailpreis zugrundeliegende Preis je Liter, Kilogramm, Meter, Quadratmeter, Kubikmeter oder eines dezimalen Vielfachen oder
+gramm, Meter, Quadratmeter, Kubikmeter oder eines dezimalen Vielfachen oder
 eines dezimalen Teiles davon.
-
 3 Wird bei Lebensmittelkonserven in Anwendung von Artikel 18 der Deklarations-
 
-verordnung vom 15. Juli 197011 das Abtropfgewicht angegeben, bezieht sich der
+verordnung vom 15. Juli 197012 das Abtropfgewicht angegeben, bezieht sich der
 Grundpreis auf das Abtropfgewicht.
 
 3. Abschnitt: Art und Weise der Bekanntgabe
@@ -205,11 +208,6 @@ bar daneben (Anschrift, Aufdruck, Etikette, Preisschild usw.) bekanntgegeben wer
 werden (Regalanschrift, Anschlag von Preislisten, Auflage von Katalogen usw.),
 wenn die Anschrift an der Ware selbst wegen der Vielzahl preisgleicher Waren oder
 aus technischen Gründen nicht zweckmässig ist.
-3 Die Bekanntgabe nach Absatz 2 ist auch zulässig für Antiquitäten, Kunstgegen-
-
-stände, Orientteppiche, Pelzwaren, Uhren, Schmuck und andere Gegenstände aus
-Edelmetallen, wenn der Preis 5000 Franken übersteigt.12
-10
 11
 12
 
@@ -217,15 +215,18 @@ Fassung gemäss Ziff. I der V vom 14. Dez. 1987, in Kraft seit 1. März 1988
 (AS 1988 241).
 [AS 1970 937, 1972 1723 2742, 1978 2074, 1986 1924; SR 817.02 Art. 440 Ziff. 3].
 Siehe heute die V vom 8. Juni 1998 (SR 941.281).
-Eingefügt durch Ziff. I der V vom 14. Dez. 1987, in Kraft seit 1. März 1988
-(AS 1988 241).
 
 3
 
 942.211
-Art. 8
 
 Handel
+
+3 Die Bekanntgabe nach Absatz 2 ist auch zulässig für Antiquitäten, Kunstgegen-
+
+stände, Orientteppiche, Pelzwaren, Uhren, Schmuck und andere Gegenstände aus
+Edelmetallen, wenn der Preis 5000 Franken übersteigt.13
+Art. 8
 
 Sichtbarkeit und Lesbarkeit
 
@@ -273,7 +274,13 @@ d.
 
 Kosmetische Institute und Fusspflege;
 
-e.13 Fitnessinstitute, Schwimmbäder, Eisbahnen und andere Sportanlagen;
+e.14 Fitnessinstitute, Schwimmbäder, Eisbahnen und andere Sportanlagen;
+
+13
+14
+
+4
+
 f.
 
 Taxigewerbe;
@@ -291,6 +298,15 @@ i.
 
 Wäschereien und chemische Reinigungsbetriebe (Hauptverfahren und Standardartikel);
 
+Eingefügt durch Ziff. I der V vom 14. Dez. 1987, in Kraft seit 1. März 1988
+(AS 1988 241).
+Fassung gemäss Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999
+(AS 1999 1637).
+
+Bekanntgabe von Preisen
+
+942.211
+
 k.
 
 Parkieren und Einstellen von Autos;
@@ -300,49 +316,26 @@ l.
 Fotobranche (standardisierte Leistungen in den Bereichen Entwickeln,
 Kopieren, Vergrössern);
 
-m.14 Kurswesen;
-13
-14
-
-4
-
-Fassung gemäss Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999
-(AS 1999 1637).
-Eingefügt durch Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999
-(AS 1999 1637).
-
-Bekanntgabe von Preisen
-
-942.211
-
-n.15 Pauschalreisen;
-o.16 die mit der Buchung einer Reise zusammenhängenden und gesondert in
+m.15 Kurswesen;
+n.16 Pauschalreisen;
+o.17 die mit der Buchung einer Reise zusammenhängenden und gesondert in
 Rechnung gestellten Leistungen (Buchung, Reservation, Vermittlung);
-p.17 Fernmeldedienste nach dem Fernmeldegesetz vom 30. April 199718, soweit
-im Mobilfunkbereich nicht Dienste von anderen Fernmeldedienstanbieterinnen im Ausland mitbenützt werden (Roaming);
-q.19 auf Fernmeldediensten aufbauende Mehrwertdienste wie Informations-,
-Beratungs-, Vermarktungs-, Gebührenteilungsdienste, soweit im Mobilfunkbereich nicht Dienste von anderen Fernmeldedienstanbieterinnen im Ausland
-mitbenützt werden (Roaming);
+p.18 Fernmeldedienste nach dem Fernmeldegesetz vom 30. April 1997, soweit im
+Mobilfunkbereich nicht Dienste von anderen Fernmeldedienstanbieterinnen
+im Ausland mitbenützt werden (Roaming);
+q.19 Dienstleistungen wie Informations-, Beratungs-, Vermarktungs-, Gebührenteilungsdienste, die über Fernmeldedienste erbracht oder angeboten werden,
+unabhängig davon, ob sie von einer Anbieterin von Fernmeldediensten verrechnet werden; im Mobilfunkbereich ist die Mitbenützung von Diensten anderer Anbieterinnen von Fernmeldediensten im Ausland (Roaming) ausgeschlossen;
 r.20 die Kontoeröffnung, -führung und -schliessung, den Zahlungsverkehr im
 Inland und grenzüberschreitend, Zahlungsmittel (Kreditkarten) sowie den
 Kauf und Verkauf ausländischer Währungen (Geldwechsel);
 s.21 Teilzeitnutzungsrechte an Immobilien;
 t.22 zahnärztliche Dienstleistungen.
 2 Überwälzte öffentliche Abgaben müssen im Preis enthalten sein.
-
 3 Bei Änderung des Mehrwertsteuersatzes muss innert drei Monaten nach deren
 
 Inkrafttreten die Preisanschrift angepasst werden. Die Konsumenten sind während
 dieser Frist mit einem gut sichtbaren Hinweis darüber in Kenntnis zu setzen, dass die
 Steuersatzänderung in der Preisanschrift noch nicht berücksichtigt ist.23
-Art. 11
-
-Art und Weise der Bekanntgabe
-
-1 Preisanschläge, Preislisten, Kataloge usw. müssen leicht zugänglich und gut lesbar
-
-sein.
-1bis ...24
 
 15
 16
@@ -353,7 +346,6 @@ sein.
 21
 22
 23
-24
 
 Eingefügt durch Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999
 (AS 1999 1637).
@@ -361,9 +353,10 @@ Eingefügt durch Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999
 (AS 1999 1637).
 Eingefügt durch Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999
 (AS 1999 1637).
-SR 784.10
 Eingefügt durch Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999
 (AS 1999 1637).
+Eingefügt durch Ziff. I der V vom 28. April 1999 (AS 1999 1637). Fassung gemäss Art.
+107 der V vom 9. März 2007 über Fernmeldedienste (SR 784.101.1).
 Eingefügt durch Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999
 (AS 1999 1637).
 Eingefügt durch Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999
@@ -371,15 +364,20 @@ Eingefügt durch Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999
 Eingefügt durch Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Juni 2004 (AS 2004 827).
 Eingefügt durch Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999
 (AS 1999 1637).
-Eingefügt durch Ziff. I der V vom 28. April 1999 (AS 1999 1637). Aufgehoben durch
-Ziff. I der V vom 21. Jan. 2004, mit Wirkung seit 1. Juni 2004 (AS 2004 827).
 
 5
 
 942.211
+Art. 11
 
 Handel
 
+Art und Weise der Bekanntgabe
+
+1 Preisanschläge, Preislisten, Kataloge usw. müssen leicht zugänglich und gut lesbar
+
+sein.
+1bis ...24
 2 Aus der Bekanntgabe muss hervorgehen, auf welche Art und Einheit der Dienst-
 
 leistung oder auf welche Verrechnungssätze sich der Preis bezieht.
@@ -397,12 +395,14 @@ Art. 11a25
 Art und Weise der Preisbekanntgabe für entgeltliche
 Mehrwertdienste
 
-1 Bei Mehrwertdiensten (Art. 10 Abs. 1 Bst. q), deren Grundgebühr oder deren Preis
+1 Bei Dienstleistungen nach Artikel 10 Absatz 1 Buchstabe q, deren Grundgebühr
 
-pro Minute zwei Franken übersteigt, darf dem Kunden nichts in Rechnung gestellt
-werden, dessen Preis ihm nicht zuvor zumindest in der Sprache des Dienstangebotes
-unmissverständlich und kostenlos angekündigt worden ist. Zwischengeschaltete Fixgebühren sowie die Kosten bei Einweisung in eine Warteschlaufe bei 090x-Nummern oder Kurznummern sind unabhängig von ihrer Höhe anzukündigen.
-2 Für die Dauer der Tarifansage dürfen dem Kunden jedoch belastet werden:
+oder deren Preis pro Minute zwei Franken übersteigt, darf dem Konsumenten nichts
+in Rechnung gestellt werden, dessen Preis ihm nicht zuvor zumindest in der Sprache
+des Dienstangebotes unmissverständlich und kostenlos angekündigt worden ist.
+Zwischengeschaltete Fixgebühren sowie die Kosten bei Einweisung in eine Warteschlaufe bei 090x-Nummern oder Kurznummern sind unabhängig von ihrer Höhe
+anzukündigen.26
+2 Für die Dauer der Tarifansage dürfen dem Konsumenten jedoch belastet werden:27
 
 a.
 
@@ -419,34 +419,45 @@ Minute dürfen erst fünf Sekunden nach Abschluss der Tarifansage ausgelöst wer
 
 4 Übersteigen die fixen Gebühren zehn Franken oder der Preis pro Minute fünf
 
-Franken, so darf der Mehrwertdienst dem Kunden nur belastet werden, wenn dieser
-die Annahme des Angebots durch ein besonderes Signal bestätigt hat.
-5 Bei Mehrwertdiensten, die über Internet- oder Datenverbindungen angeboten wer-
+Franken, so darf die Dienstleistung dem Konsumenten nur belastet werden, wenn
+dieser die Annahme des Angebots ausdrücklich bestätigt hat.28
+5 Bei Dienstleistungen, die über Internet- oder Datenverbindungen angeboten wer-
 
-den, darf dem Kunden nichts in Rechnung gestellt werden, dessen Preis ihm nicht
-zuvor in gut sichtbarer und deutlich lesbarer Schrift bekannt gegeben worden ist.
-Zusätzlich müssen die auflaufenden Gebühren in ständig gut sichtbarer und deutlich
-lesbarer Schrift bekannt gegeben werden. Absatz 4 ist sinngemäss anwendbar.
-Art. 11b26
+den, dürfen dem Konsumenten nur Leistungen in Rechnung gestellt werden, deren
+24
+25
+26
+27
+28
+
+6
+
+Eingefügt durch Ziff. I der V vom 28. April 1999 (AS 1999 1637). Aufgehoben durch
+Ziff. I der V vom 21. Jan. 2004, mit Wirkung seit 1. Juni 2004 (AS 2004 827).
+Eingefügt durch Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Juni 2004 (AS 2004 827).
+Fassung gemäss Art. 107 der V vom 9. März 2007 über Fernmeldedienste
+(SR 784.101.1).
+Fassung gemäss Art. 107 der V vom 9. März 2007 über Fernmeldedienste
+(SR 784.101.1).
+Fassung gemäss Art. 107 der V vom 9. März 2007 über Fernmeldedienste
+(SR 784.101.1).
+
+Bekanntgabe von Preisen
+
+942.211
+
+Preis ihm zuvor in gut sichtbarer und deutlich lesbarer Schrift bekannt gegeben
+worden ist und deren Angebot er ausdrücklich angenommen hat.29
+Art. 11b30
 
 Art und Weise der Preisbekanntgabe bei Mehrwertdiensten,
 die pro Einzelinformation abgerechnet werden
 
-Bei Mehrwertdiensten, die auf einer Anmeldung des Konsumenten beruhen und eine
-Mehrzahl von Einzelinformationen (wie Text- und Bildmittteilungen, Audio- oder
-Videosequenzen) auslösen können (sog. Push-Dienste), müssen dem Konsumenten
-vor der Aktivierung des Dienstes kostenlos und unmissverständlich bekannt gegeben
-werden:
-25
-26
+1 Bei Dienstleistungen nach Artikel 10 Absatz 1 Buchstabe q, die auf einer Anmel-
 
-6
-
-Eingefügt durch Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Juni 2004 (AS 2004 827).
-Eingefügt durch Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Juni 2004 (AS 2004 827).
-
-Bekanntgabe von Preisen
-
+dung des Konsumenten beruhen und eine Mehrzahl von Einzelinformationen (wie
+Text- und Bildmittteilungen, Audio- oder Videosequenzen) auslösen können (sog.
+Push-Dienste), müssen dem Konsumenten vor der Aktivierung des Dienstes kostenlos und unmissverständlich bekannt gegeben werden:31
 a.
 
 eine allfällige Grundgebühr;
@@ -457,22 +468,22 @@ der Preis pro Einzelinformation;
 
 c.
 
-das Vorgehen zur Deaktivierung des Dienstes.
+das Vorgehen zur Deaktivierung des Dienstes;
 
+d.32 die maximale Anzahl der Einzelinformationen pro Minute.
+2 Gebühren dürfen erst erhoben werden, nachdem der Konsument die Angaben nach
+
+Absatz 1 erhalten und die Annahme des Angebots ausdrücklich bestätigt hat.33
 Art. 12
-
-942.211
 
 Trinkgeld
 
 1 Das Trinkgeld muss im Preis inbegriffen oder deutlich als Trinkgeld bezeichnet
 
 und beziffert sein.
-2 Hinweise
+2 Hinweise wie «Trinkgeld inbegriffen» oder entsprechende Formulierungen sind
 
-wie «Trinkgeld inbegriffen» oder entsprechende Formulierungen sind
 zulässig. Hinweise wie «Trinkgeld nicht inbegriffen» oder entsprechende Formulierungen ohne ziffernmässige Bezeichnung sind unzulässig.
-
 3 Es ist unzulässig, Trinkgelder über den bekanntgegebenen Preis oder das ziffern-
 
 mässig bekanntgegebene Mass hinaus zu verlangen.
@@ -486,13 +497,33 @@ Preisbekanntgabe in der Werbung
 
 men oder Preisgrenzen gemacht, so sind die tatsächlich zu bezahlenden Preise
 bekanntzugeben.
-1bis Werden in der Werbung die Telefonnummer oder sonstige Zeichen- oder Buchstabenfolgen eines entgeltlichen Mehrwertdienstes (Art. 10 Abs. 1 Bst. q) publiziert,
-so sind dem Konsumenten die Grundgebühr und der Preis pro Minute bekannt zu
-geben. Kommt ein anderer Tarifablauf zur Anwendung, so muss die Taxierung
-unmissverständlich bekannt gegeben werden. Die Preisinformationen nach diesem
-Absatz müssen in mindestens der gleichen Schriftgrösse bekannt gegeben werden
-wie die beworbene Mehrwertdienstnummer.27
-2 Hersteller, Importeure und Grossisten können Richtpreise bekanntgeben.28
+29
+30
+31
+32
+33
+
+Fassung gemäss Art. 107 der V vom 9. März 2007 über Fernmeldedienste
+(SR 784.101.1).
+Eingefügt durch Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Juni 2004 (AS 2004 827).
+Fassung gemäss Art. 107 der V vom 9. März 2007 über Fernmeldedienste
+(SR 784.101.1).
+Eingefügt durch Art. 107 der V vom 9. März 2007 über Fernmeldedienste
+(SR 784.101.1).
+Eingefügt durch Art. 107 der V vom 9. März 2007 über Fernmeldedienste
+(SR 784.101.1).
+
+7
+
+942.211
+
+Handel
+
+1bis Werden in der Werbung die Telefonnummer oder sonstige Zeichen- oder Buchstabenfolgen einer entgeltlichen Dienstleistung nach Artikel 10 Absatz 1 Buchstabe q publiziert, so sind dem Konsumenten die Grundgebühr und der Preis pro
+Minute bekannt zu geben.34 Kommt ein anderer Tarifablauf zur Anwendung, so
+muss die Taxierung unmissverständlich bekannt gegeben werden. Die Preisinformationen nach diesem Absatz müssen in mindestens der gleichen Schriftgrösse bekannt
+gegeben werden wie die beworbene Mehrwertdienstnummer.35
+2 Hersteller, Importeure und Grossisten können Richtpreise bekanntgeben.36
 
 Art. 14
 
@@ -503,37 +534,22 @@ Spezifizierung
 kaufseinheit oder auf welche Art, Einheit und Verrechnungssätze von Dienstleistungen sich der Preis bezieht.
 2 Die Waren sind nach Marke, Typ, Sorte, Qualität und Eigenschaften zu umschrei-
 
-ben.29
-
-27
-28
-29
-
-Eingefügt durch Ziff. I der V vom 28. April 1999 (AS 1999 1637). Fassung gemäss Ziff. I
-der V vom 21. Jan. 2004, in Kraft seit 1. Juni 2004 (AS 2004 827).
-Fassung gemäss Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999
-(AS 1999 1637).
-Fassung gemäss Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999
-(AS 1999 1637).
-
-7
-
-942.211
-
-Handel
-
+ben.37
 3 Die Preisangabe muss sich auf die allenfalls abgebildete oder mit Worten bezeich-
 
 nete Ware beziehen.
 4 Weitergehende Bestimmungen über die Spezifizierung in anderen Erlassen bleiben
 
 vorbehalten.
-Art. 1530 Irreführende Preisbekanntgabe
+Art. 1538
+
+Irreführende Preisbekanntgabe
+
 Die Bestimmungen über die irreführende Preisbekanntgabe (Art. 16–18) gelten auch
 für die Werbung.
 
 5. Kapitel: Irreführende Preisbekanntgabe
-Art. 1631
+Art. 1639
 
 Bekanntgabe weiterer Preise
 
@@ -542,8 +558,33 @@ Bekanntgabe weiterer Preise
 preis bekanntgeben, wenn:
 a.
 
+34
+35
+36
+37
+38
+39
+
+8
+
 er die Ware oder die Dienstleistung unmittelbar vorher tatsächlich zu diesem
 Preis angeboten hat (Selbstvergleich);
+Fassung gemäss Art. 107 der V vom 9. März 2007 über Fernmeldedienste
+(SR 784.101.1).
+Eingefügt durch Ziff. I der V vom 28. April 1999 (AS 1999 1637). Fassung gemäss Ziff. I
+der V vom 21. Jan. 2004, in Kraft seit 1. Juni 2004 (AS 2004 827).
+Fassung gemäss Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999
+(AS 1999 1637).
+Fassung gemäss Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999
+(AS 1999 1637).
+Fassung gemäss Ziff. I der V vom 14. Dez. 1987, in Kraft seit 1. März 1988
+(AS 1988 241).
+Fassung gemäss Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999
+(AS 1999 1637).
+
+Bekanntgabe von Preisen
+
+942.211
 
 b.
 
@@ -572,37 +613,21 @@ bekanntgegeben werden.
 5 Katalog-, Richtpreise und dergleichen sind nur dann als Vergleichspreise zulässig,
 
 wenn die Voraussetzungen nach Absatz 1 Buchstabe c erfüllt sind.
-
-30
-31
-
-8
-
-Fassung gemäss Ziff. I der V vom 14. Dez. 1987, in Kraft seit 1. März 1988
-(AS 1988 241).
-Fassung gemäss Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999
-(AS 1999 1637).
-
-Bekanntgabe von Preisen
-
 Art. 17
-
-942.211
 
 Hinweise auf Preisreduktionen
 
 1 Bezifferte Hinweise auf Preisreduktionen, Zugaben, Eintausch- und Rücknahmean-
 
 gebote sowie auf Geschenke und dergleichen werden wie die Bekanntgabe weiterer
-Preise neben dem tatsächlich zu bezahlenden Preis beurteilt.32
+Preise neben dem tatsächlich zu bezahlenden Preis beurteilt.40
 2 Für solche Hinweise gilt die Pflicht zur Preisbekanntgabe sowie zur Spezifizierung
-
 im Sinne dieser Verordnung. Ausgenommen sind Hinweise auf mehrere Produkte,
 verschiedene Produkte, Produktegruppen oder Sortimente, soweit für sie der gleiche
 Reduktionssatz gilt.
-3 Absatz 2 gilt für Dienstleistungen sinngemäss.33
+3 Absatz 2 gilt für Dienstleistungen sinngemäss.41
 
-Art. 1834
+Art. 1842
 
 Hersteller, Importeure und Grossisten
 
@@ -612,17 +637,10 @@ steller, Importeure und Grossisten.
 2 Hersteller, Importeure und Grossisten dürfen Konsumenten Preise oder Richtpreise
 
 bekanntgeben oder für Konsumenten bestimmte Preislisten, Preiskataloge und dergleichen zur Verfügung stellen, sofern die betreffenden Preise im zu berücksichtigenden Marktgebiet für die überwiegende Menge tatsächlich gehandhabt werden.
-Art. 1935
 
-6. Kapitel: Bekanntgabepflichtige
-Art. 20
-Die Pflicht zur vorschriftsgemässen Bekanntgabe von Preisen und zur vorschriftsgemässen Werbung im Sinne dieser Verordnung obliegt dem Leiter von Geschäften
-aller Art.
-
-32
-33
-34
-35
+40
+41
+42
 
 Fassung gemäss Ziff. I der V vom 14. Dez. 1987, in Kraft seit 1. März 1988
 (AS 1988 241).
@@ -630,7 +648,6 @@ Eingefügt durch Ziff. I der V vom 14. Dez. 1987, in Kraft seit 1. März 1988
 (AS 1988 241).
 Fassung gemäss Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999
 (AS 1999 1637).
-Aufgehoben durch Ziff. I der V vom 23. Aug. 1995 (AS 1995 4186).
 
 9
 
@@ -638,8 +655,15 @@ Aufgehoben durch Ziff. I der V vom 23. Aug. 1995 (AS 1995 4186).
 
 Handel
 
+Art. 1943
+
+6. Kapitel: Bekanntgabepflichtige
+Art. 20
+Die Pflicht zur vorschriftsgemässen Bekanntgabe von Preisen und zur vorschriftsgemässen Werbung im Sinne dieser Verordnung obliegt dem Leiter von Geschäften
+aller Art.
+
 7. Kapitel: Strafbestimmungen
-Art. 2136
+Art. 2144
 Widerhandlungen gegen diese Verordnung werden nach den Bestimmungen des
 Bundesgesetzes vom 19. Dezember 1986 gegen den unlauteren Wettbewerb und des
 Bundesgesetzes vom 9. Juni 1977 über das Messwesen bestraft.
@@ -670,29 +694,30 @@ anzeigen.
 3 Das Eidgenössische Volkswirtschaftsdepartement kann mit den betroffenen Bran-
 
 chen und interessierten Organisationen Gespräche über die Preisbekanntgabe führen.
-Art. 24
 
-Änderung bisherigen Rechts
-
-1. Die Allgemeine Verordnung vom 11. April 196137 über geschützte Warenpreise
-wird wie folgt geändert:
-Art. 4
-...
-
-36
-37
+43
+44
 
 10
 
+Aufgehoben durch Ziff. I der V vom 23. Aug. 1995 (AS 1995 4186).
 Fassung gemäss Ziff. I der V vom 14. Dez. 1987, in Kraft seit 1. März 1988
 (AS 1988 241).
-[AS 1961 269. AS 1999 295 Art. 8 Bst. a]
 
 Bekanntgabe von Preisen
 
+Art. 24
+
 942.211
 
-2. Der Bundesratsbeschluss vom 24. Juli 195138 betreffend Überwälzung der Warenumsatzsteuer wird wie folgt geändert:
+Änderung bisherigen Rechts
+
+1. Die Allgemeine Verordnung vom 11. April 196145 über geschützte Warenpreise
+wird wie folgt geändert:
+Art. 4
+...
+2. Der Bundesratsbeschluss vom 24. Juli 195146 betreffend Überwälzung
+der Warenumsatzsteuer wird wie folgt geändert:
 Titel
 ...
 Art. 1
@@ -703,14 +728,16 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1979 in Kraft.
 
-Schlussbestimmung zur Änderung vom 21. Januar 200439
+Schlussbestimmung zur Änderung vom 21. Januar 200447
 Bis zum Inkrafttreten von Artikel 4 Absatz 1 sind vorgezogene Entsorgungsbeiträge,
 die nicht im Detailpreis inbegriffen sind, im Laden, im Schaufenster und in der
 Werbung gesondert und gut lesbar bekannt zu geben.
 
-38
-39
+45
+46
+47
 
+[AS 1961 269. AS 1999 295 Art. 8 Bst. a]
 [AS 1951 708]
 AS 2004 827
 
