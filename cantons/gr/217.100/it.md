@@ -3,14 +3,14 @@ jurisdiction: "GR"
 number: "217.100"
 title: "Verordnung betreffend das Grundbuch im Kanton Graubünden"
 lang: "it"
-version: "2000-03-29"
-source: "https://www.lexfind.ch/tolv/48943/it"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/48950/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9239"
 format: "pdf"
 ---
 
 217.100 Ordinanza concernente il registro fondiario nel Cantone dei Grigioni (Ordinanza cantonale sul registro
-fondiario/OCRF)
+fondiario / OCRF)
 emanata dal Gran Consiglio il 4 ottobre 1995 1
 in base all'art. 143 LICC 2
 I.
@@ -225,7 +225,8 @@ Art.
 
 17
 
-Determinazione del termine per il disbrigo giudiziario
+Determinazione del termine per
+il disbrigo giudiziario
 
 1 Assieme all'assegnazione del ruolo di parte attrice l'autorità di vigilanza fissa un termine di un mese per promuovere la
 
@@ -404,12 +405,12 @@ Principio
 dopo aver esaminato se il sistema è conforme ai requisiti legali.
 Art.
 
-32
+32 7
 
 Intavolazione dei dati
 
-Le quote che sono in comproprietà di coniugi nonché i posteggi e simili non devono venire intavolati a registro fondiario
-come fondi a sé stanti.
+Le quote che sono in comproprietà di persone coniugate o che vivono in unione domestica registrata, nonché quelle di
+posteggi e simili non devono venire intavolate a registro fondiario come fondi a sé stanti.
 Art.
 
 33
@@ -503,7 +504,7 @@ Art.
 
 1 Per l'ufficiale del registro fondiario e i supplenti valgono i motivi d'incompatibilità e di ricusa dell'ordinanza sul
 
-notariato 7 .
+notariato 8 .
 2 Se una parte vuole far valere un motivo di ricusa contro l'ufficiale del registro fondiario o un supplente, deve informare
 
 tempestivamente l'interessato. Se quest'ultimo non ammette il motivo di ricusa, emana immediatamente una decisione
@@ -557,11 +558,11 @@ mediante osservazioni marginali all'atto dell'iscrizione nel protocollo del rela
 emanare istruzioni complementari.
 Art.
 
-46a 8
+46a 9
 
 Pubblicazione
 
-1 La pubblicazione dei trapassi di proprietà fondiarie ai sensi dell'articolo 970a CC 9 avviene tramite affissione pubblica
+1 La pubblicazione dei trapassi di proprietà fondiarie ai sensi dell'articolo 970a CC 10 avviene tramite affissione pubblica
 
 nel comune in cui giace il fondo.
 2 La pubblicazione dura dieci giorni.
@@ -579,10 +580,10 @@ Abrogazione del diritto vigente
 
 1 Con l'entrata in vigore della presente ordinanza vengono abrogate le prescrizioni cantonali esecutive del regolamento
 
-federale per il registro fondiario del 22 febbraio 1910, emanate dal Gran Consiglio il 25 maggio 1912 10 .
+federale per il registro fondiario del 22 febbraio 1910, emanate dal Gran Consiglio il 25 maggio 1912 11 .
 2
 
-11 L'ordinanza d'esecuzione concernente la pubblicazione del trapasso di proprietà di fondi del 1o ottobre 1993 è
+12 L'ordinanza d'esecuzione concernente la pubblicazione del trapasso di proprietà di fondi del 1o ottobre 1993 è
 
 abrogata.
 Art.
@@ -599,8 +600,8 @@ Art.
 
 Entrata in vigore
 
-Il Governo stabilisce la data dell'entrata in vigore 12 della presente ordinanza dopo l'approvazione della
-Confederazione 13 .
+Il Governo stabilisce la data dell'entrata in vigore 13 della presente ordinanza dopo l'approvazione della
+Confederazione 14 .
 Note finali
 1
 
@@ -629,28 +630,33 @@ RS 211.432.1
 
 7
 
-CSC 210.350
+Testo giusta ordinanza sull'adeguamento di ordinanze del Gran Consiglio alla legge federale sull'unione domestica
+registrata di coppie omosessuali, art. 1, n. 2, AGS 2007, FUC 1028; entrato in vigore il 1° apr. 2007
 
 8
 
-Introduzione giusta DGC del 29 mar. 2000; M del 14 dic. 1999, 413; PGC 1999/2000, 939
+CSC 210.350
 
 9
 
-RS 210
+Introduzione giusta DGC del 29 mar. 2000; M del 14 dic. 1999, 413; PGC 1999/2000, 939
 
 10
 
-aRB 303; AGS 1958, 42; AGS 1985, 1573; AGS 1987, 1825; AGS 1994, 3004
+RS 210
 
 11
 
-Introduzione giusta DGC del 29 mar. 2000; M del 14 dic. 1999, 413; PGC 1999/2000, 939
+aRB 303; AGS 1958, 42; AGS 1985, 1573; AGS 1987, 1825; AGS 1994, 3004
 
 12
 
-Dichiarata in vigore il 1o feb. 1996 con DG del 15 gen. 1996
+Introduzione giusta DGC del 29 mar. 2000; M del 14 dic. 1999, 413; PGC 1999/2000, 939
 
 13
+
+Dichiarata in vigore il 1o feb. 1996 con DG del 15 gen. 1996
+
+14
 
 Approvata dal Dipartimento federale di giustizia e polizia con decisione del 3 gen. 1996
