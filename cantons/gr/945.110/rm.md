@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "945.110"
 title: "Ausführungsbestimmungen zum Gastwirtschaftsgesetz"
 lang: "rm"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/39484/rm"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/39487/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7720"
 format: "pdf"
 ---
@@ -13,9 +13,11 @@ format: "pdf"
 sa basond sin l'artitgel 24 da la lescha d'ustaria per il chantun Grischun dals 7 da zercladur 1998 1
 relaschadas da la regenza ils 22 da december 1998
 I.
-Art.
 
 Disposiziuns generalas
+
+Art.
+
 1
 
 Cuntegn da la permissiun
@@ -46,9 +48,11 @@ Manaschis accessorics
 Manaschis accessorics èn manaschis che sa chattan en il manaschi principal u en sia proxima vischinanza e che
 vegnan menziunads sco tals en la permissiun.
 II.
-Art.
 
 Alloschament da giasts
+
+Art.
+
 3
 
 Champ d'applicaziun
@@ -87,12 +91,14 @@ Obligaziun da sa legitimar
 Persunas alloschadas estras ston sa legitimar tar lur arrivada cun preschentar in document d'identitad valaivel
 (passaport, carta d'identitad u in auter document che remplazza il passaport).
 Art.
+1
 
 7
 
 Conjugals, uffants
 
-1 Conjugals ston emplenir mo in formular d'annunzia.
+2 Conjugals e pèrs che vivan en in partenadi registrà ston emplenir mo in formular d'annunzia.
+
 2 Uffants che vegnan accumpagnads d'ina persuna cun la pussanza dals geniturs pon vegnir registrads sin il formular
 
 d'annunzia da quella.
@@ -155,7 +161,7 @@ Formulars
 1 Il UET metta a disposiziun ils formulars uffizials a las vischnancas.
 2 Las vischnancas als transmettan il pli tard ensemen cun la permissiun ch'è vegnida concedida sin fundament da
 
-l'artitgel 3 alinea 1 da la lescha d'ustaria 2 a la persuna autorisada.
+l'artitgel 3 alinea 1 da la lescha d'ustaria 3 a la persuna autorisada.
 Art.
 
 14
@@ -217,7 +223,7 @@ Controlla
 1 Il UET è autorisà da far las controllas necessarias.
 2 En spezial po el prender invista da documents e controllar provisiuns, sche quellas èn impurtantas per fixar la vendita
 
-tenor l'artitgel 17 da la lescha d'ustaria 3 .
+tenor l'artitgel 17 da la lescha d'ustaria 4 .
 
 IV.
 
@@ -229,7 +235,7 @@ Art.
 
 Aboliziun dal dretg vertent
 
-L'ordinaziun davart l'annunzia poliziala da persunas alloschadas dals 20 d'avust 1979 4 vegn abolida.
+L'ordinaziun davart l'annunzia poliziala da persunas alloschadas dals 20 d'avust 1979 5 vegn abolida.
 Art.
 
 20
@@ -252,12 +258,17 @@ DG 945.100
 
 2
 
-DG 945.100
+versiun tenor l'art. 1 cifra 7 da l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza a la lescha federala davart il
+partenadi registrà da pèrs da la medema schlattaina, CUL 2007, 1033; entrà en vigur il 1. d'avrigl 2007
 
 3
 
 DG 945.100
 
 4
+
+DG 945.100
+
+5
 
 CUL 1979, 508
