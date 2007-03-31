@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/131"
 title: "Bundesgesetz vom 8. Oktober 2004 über genetische Untersuchungen beim Menschen (GUMG)"
 short: "GUMG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/131/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-131-20070101-de-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/131/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-131-20070401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -214,22 +214,24 @@ Bewilligung zur Durchführung genetischer Untersuchungen
 1 Wer zytogenetische oder molekulargenetische Untersuchungen durchführen will,
 
 benötigt eine Bewilligung der zuständigen Bundesstelle.
-2 Der Bundesrat:
-
-a.
 
 4
-
-bezeichnet die zuständige Bundesstelle;
 
 SR 311.0
 
 3
 
 810.12
-b.
 
 Medizin und Menschenwürde
+
+2 Der Bundesrat:
+
+a.
+
+bezeichnet die zuständige Bundesstelle;
+
+b.
 
 regelt die Voraussetzungen und das Verfahren für die Erteilung der Bewilligung;
 
@@ -291,16 +293,16 @@ sie einem medizinischen Zweck dienen und das Selbstbestimmungsrecht nach Artikel
 
 führt werden, wenn sie zum Schutz ihrer Gesundheit notwendig ist. Ausnahmsweise
 ist eine solche Untersuchung zulässig, wenn sich eine schwere Erbkrankheit in der
-Familie oder eine entsprechende Anlageträgerschaft auf andere Weise nicht abklären
-lässt und die Belastung der betroffenen Person geringfügig ist.
 
 4
 
 Genetische Untersuchungen beim Menschen – BG
 
-Art. 11
-
 810.12
+
+Familie oder eine entsprechende Anlageträgerschaft auf andere Weise nicht abklären
+lässt und die Belastung der betroffenen Person geringfügig ist.
+Art. 11
 
 Pränatale Untersuchungen
 
@@ -366,20 +368,19 @@ weitergebildet sind.
 3 Ärztinnen und Ärzte, die eine genetische Untersuchung nach Absatz 2 veranlassen,
 
 sorgen für die genetische Beratung.
+
+5
+
+810.12
 Art. 14
+
+Medizin und Menschenwürde
 
 Genetische Beratung im Allgemeinen
 
 1 Präsymptomatische und pränatale genetische Untersuchungen sowie Untersuchun-
 
 gen zur Familienplanung müssen vor und nach ihrer Durchführung von einer nichtdirektiven, fachkundigen genetischen Beratung begleitet sein. Das Beratungsgespräch ist zu dokumentieren.
-
-5
-
-810.12
-
-Medizin und Menschenwürde
-
 2 Die Beratung darf nur der individuellen und familiären Situation der betroffenen
 
 Person und nicht allgemeinen gesellschaftlichen Interessen Rechnung tragen. Sie
@@ -439,29 +440,24 @@ machen.
 4 Der Ehegatte oder der Partner der Frau ist nach Möglichkeit in die genetische
 
 Beratung einzubeziehen.
+
+6
+
+Genetische Untersuchungen beim Menschen – BG
+
 Art. 16
+
+810.12
 
 Information bei pränatalen Risikoabklärungen
 
 Vor der Durchführung einer Laboruntersuchung, die Hinweise auf das Risiko einer
 genetischen Anomalie des Embryos oder des Fötus gibt, oder einer pränatalen Untersuchung mit bildgebendem Verfahren muss die schwangere Frau informiert werden
 über:
-6
-
-Genetische Untersuchungen beim Menschen – BG
-
-a.
-b.
-c.
-d.
-
-810.12
-
-den Zweck und die Aussagekraft der Untersuchung;
-die Möglichkeit eines unerwarteten Untersuchungsergebnisses;
-mögliche Folgeuntersuchungen und -eingriffe; und
-Informations- und Beratungsstellen nach Artikel 17.
-
+a. den Zweck und die Aussagekraft der Untersuchung;
+b. die Möglichkeit eines unerwarteten Untersuchungsergebnisses;
+c. mögliche Folgeuntersuchungen und -eingriffe; und
+d. Informations- und Beratungsstellen nach Artikel 17.
 Art. 17
 
 Informations- und Beratungsstellen für pränatale Untersuchungen
@@ -507,6 +503,16 @@ Untersuchungen zur Familienplanung muss die Zustimmung schriftlich erteilt werde
 
 4 Ist die betroffene Person urteilsunfähig, so entscheidet der gesetzliche Vertreter.
 
+5
+
+SR 857.5
+
+7
+
+810.12
+
+Medizin und Menschenwürde
+
 Art. 19
 
 Mitteilung genetischer Daten
@@ -518,17 +524,6 @@ mitteilen.
 2 Mit ausdrücklicher Zustimmung der betroffenen Person darf die Ärztin oder der
 
 Arzt das Untersuchungsergebnis den Verwandten, der Ehegattin oder dem Ehegatten, der Partnerin oder dem Partner mitteilen.
-
-5
-
-SR 857.5
-
-7
-
-810.12
-
-Medizin und Menschenwürde
-
 3 Wird die Zustimmung verweigert, so kann die Ärztin oder der Arzt bei der zustän-
 
 digen kantonalen Behörde nach Artikel 321 Ziffer 2 des Strafgesetzbuchs6 die
@@ -557,6 +552,11 @@ Grundsatz
 
 Bei der Begründung oder während der Dauer des Arbeitsverhältnisses dürfen der
 Arbeitgeber und seine Vertrauensärztin oder sein Vertrauensarzt:
+
+6
+
+8
+
 a.
 
 keine präsymptomatischen genetischen Untersuchungen verlangen;
@@ -571,7 +571,13 @@ c.
 keine genetischen Untersuchungen verlangen, mit denen persönliche Eigenschaften einer Arbeitnehmerin oder eines Arbeitnehmers erkannt werden
 sollen, die nicht die Gesundheit betreffen.
 
+SR 311.0
+
+Genetische Untersuchungen beim Menschen – BG
+
 Art. 22
+
+810.12
 
 Ausnahmen für präsymptomatische genetische Untersuchungen
 zur Verhütung von Berufskrankheiten und Unfällen
@@ -581,23 +587,13 @@ die Arbeitsmedizinerin oder der Arbeitsmediziner als auch die beauftragte Ärzti
 oder der beauftragte Arzt eine präsymptomatische genetische Untersuchung veranlassen, wenn die folgenden Voraussetzungen erfüllt sind:
 a.
 
-6
-
-8
-
 Der Arbeitsplatz ist durch Verfügung der SUVA der arbeitsmedizinischen
 Vorsorge unterstellt, oder auf Grund anderer bundesrechtlicher Vorschriften
 muss für die betreffende Tätigkeit eine medizinische Eignungsuntersuchung
 durchgeführt werden, weil die Gefahr einer Berufskrankheit oder einer
-
-SR 311.0
-
-Genetische Untersuchungen beim Menschen – BG
-
-810.12
-
 schwerwiegenden Umweltschädigung oder schwerwiegende Unfall- oder
 Gesundheitsgefahren für Drittpersonen bestehen.
+
 b.
 
 Massnahmen am Arbeitsplatz im Sinne von Artikel 82 des Bundesgesetzes
@@ -644,20 +640,9 @@ die vorgesehene Tätigkeit in Frage kommt.
 2 Wird die arbeitsmedizinische Vorsorge gestützt auf eine Verfügung der SUVA
 
 durchgeführt, so trägt diese die Kosten, in den übrigen Fällen der Arbeitgeber.
-Art. 25
-
-Einschreiten von Amtes wegen
-
-Stellen die Durchführungsorgane des Arbeitsgesetzes vom 13. März 19648 oder des
-Bundesgesetzes vom 20. März 19819 über die Unfallversicherung Verstösse gegen
-die Artikel 21–24 fest, so müssen sie von Amtes wegen einschreiten.
 
 7
-8
-9
 
-SR 832.20
-SR 822.11
 SR 832.20
 
 9
@@ -665,6 +650,14 @@ SR 832.20
 810.12
 
 Medizin und Menschenwürde
+
+Art. 25
+
+Einschreiten von Amtes wegen
+
+Stellen die Durchführungsorgane des Arbeitsgesetzes vom 13. März 19648 oder des
+Bundesgesetzes vom 20. März 19819 über die Unfallversicherung Verstösse gegen
+die Artikel 21–24 fest, so müssen sie von Amtes wegen einschreiten.
 
 5. Abschnitt: Genetische Untersuchungen im Versicherungsbereich
 Art. 26
@@ -710,7 +703,22 @@ freiwillige Invaliditätsversicherungen mit einer Jahresrente von höchstens
 2 Schliesst eine Person mehrere Lebens- oder Invaliditätsversicherungen ab, so darf
 
 der Höchstbetrag nach Absatz 1 Buchstabe d oder e nur einmal ausgeschöpft werden. Die antragstellende Person muss der Versicherungseinrichtung die entsprechenden Auskünfte erteilen.
+
+8
+9
+10
+
+10
+
+SR 822.11
+SR 832.20
+SR 830.1
+
+Genetische Untersuchungen beim Menschen – BG
+
 Art. 28
+
+810.12
 
 Zulässige Nachforschung nach Ergebnissen früherer
 präsymptomatischer genetischer Untersuchungen
@@ -734,16 +742,6 @@ nachgewiesen ist.
 2 Die beauftragte Ärztin oder der beauftragte Arzt teilt der Versicherungseinrichtung
 
 lediglich mit, in welche Risikogruppe die antragstellende Person einzuteilen ist.
-10
-
-10
-
-SR 830.1
-
-Genetische Untersuchungen beim Menschen – BG
-
-810.12
-
 3 Die beauftragte Ärztin oder der beauftragte Arzt darf die Untersuchungsergebnisse
 
 nur aufbewahren, wenn diese für den Vertragsabschluss relevant sind.
@@ -777,6 +775,12 @@ genetische Untersuchungen zur Feststellung, ob eine Krankheit vorliegt oder nich
 nur mit schriftlicher Zustimmung der betroffenen Person oder auf Anordnung des
 Gerichts durchgeführt werden.
 
+11
+
+810.12
+
+Medizin und Menschenwürde
+
 7. Abschnitt:
 DNA-Profile zur Klärung der Abstammung oder zur Identifizierung
 Art. 31
@@ -803,12 +807,6 @@ Zivilverfahren
 
 auf Anordnung des Gerichts oder mit schriftlicher Zustimmung der betroffenen
 Person erstellt werden.
-11
-
-810.12
-
-Medizin und Menschenwürde
-
 2 Das Laboratorium muss die Proben, die im Rahmen des Verfahrens entnommen
 
 worden sind, aufbewahren. Das Gericht, das die Untersuchung angeordnet hat, sorgt
@@ -840,6 +838,13 @@ Klärung der Abstammung ausserhalb eines behördlichen Verfahrens
 Abstammung erstellt werden, sofern die betroffenen Personen schriftlich zustimmen;
 ein urteilsunfähiges Kind, dessen Abstammung von einer bestimmten Person geklärt
 werden soll, kann von dieser nicht vertreten werden.
+
+12
+
+Genetische Untersuchungen beim Menschen – BG
+
+810.12
+
 2 Das Laboratorium, das die DNA-Profile erstellt, muss die betroffenen Personen
 
 vor der Untersuchung schriftlich über die Bestimmungen des Zivilgesetzbuches11
@@ -856,16 +861,6 @@ veranlasst werden, nachdem ein eingehendes Beratungsgespräch mit der schwangere
 die Risiken, die mit der Entnahme der Probe verbunden sind, die psychischen,
 sozialen und rechtlichen Fragen im Zusammenhang mit der Schwangerschaft, allfällige Folgemassnahmen nach der Abklärung und die Möglichkeiten der Unterstützung besprochen worden sind. Das Beratungsgespräch ist zu dokumentieren.
 
-11
-
-12
-
-SR 210
-
-Genetische Untersuchungen beim Menschen – BG
-
-810.12
-
 8. Abschnitt:
 Expertenkommission für genetische Untersuchungen beim Menschen
 Art. 35
@@ -873,6 +868,8 @@ Art. 35
 
 beim Menschen.
 2 Die Expertenkommission hat insbesondere die Aufgabe:
+
+11
 
 a.
 
@@ -912,6 +909,14 @@ h.
 
 Bestätigungen nach Artikel 22 Buchstabe d abzugeben;
 
+SR 210
+
+13
+
+810.12
+
+Medizin und Menschenwürde
+
 i.
 
 Empfehlungen für die Erstellung von DNA-Profilen abzugeben;
@@ -929,25 +934,14 @@ Art. 36
 Genetische Untersuchungen ohne Zustimmung
 
 Wer vorsätzlich ohne die nach diesem Gesetz erforderliche Zustimmung der betroffenen Person eine genetische Untersuchung veranlasst oder durchführt, wird mit
-Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.12
-
-12
-
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-
-13
-
-810.12
+Gefängnis oder mit Busse bestraft.
 Art. 37
-
-Medizin und Menschenwürde
 
 Genetische Untersuchungen ohne Bewilligung
 
 Wer vorsätzlich eine genetische Untersuchung bei einer Drittperson durchführt,
-ohne über die nach Artikel 8 erforderliche Bewilligung zu verfügen, wird mit Busse
-bestraft.13
+ohne über die nach Artikel 8 erforderliche Bewilligung zu verfügen, wird mit Haft
+oder mit Busse bestraft.
 Art. 38
 
 Abgabe von genetischen In-vitro-Diagnostika
@@ -955,15 +949,19 @@ Abgabe von genetischen In-vitro-Diagnostika
 1 Wer vorsätzlich entgegen Artikel 9 Absatz 1 genetische In-vitro-Diagnostika an
 
 Personen für eine Verwendung abgibt, die nicht der beruflichen oder gewerblichen
-Tätigkeit dieser Personen zugerechnet werden kann, wird mit Busse bestraft.14
-2 Wird die Tat gewerbsmässig begangen, so ist die Strafe Freiheitsstrafe bis zu drei
+Tätigkeit dieser Personen zugerechnet werden kann, wird mit Haft oder mit Busse
+bestraft.
+2 Wird die Tat gewerbsmässig begangen, so ist die Strafe Gefängnis oder Busse bis
 
-Jahren oder Geldstrafe.15
+zu 100 000 Franken.
 Art. 39
 
 Missbräuche im Arbeitsbereich
 
-Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer im Arbeitsbereich entgegen Artikel 21 vorsätzlich:16
+Mit Gefängnis oder mit Busse wird bestraft, wer im Arbeitsbereich entgegen Artikel 21 vorsätzlich:
+
+14
+
 a.
 
 eine präsymptomatische genetische Untersuchung oder eine genetische
@@ -975,20 +973,15 @@ b.
 die Offenlegung von Ergebnissen aus früheren präsymptomatischen genetischen Untersuchungen verlangt oder im Rahmen einer vertrauensärztlichen
 Untersuchung danach fragt oder solche Ergebnisse verwertet.
 
+Genetische Untersuchungen beim Menschen – BG
+
 Art. 40
+
+810.12
 
 Missbräuche im Versicherungsbereich
 
-Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer im Versicherungsbereich vorsätzlich:17
-
-13
-14
-15
-16
-17
-
-14
-
+Mit Gefängnis oder mit Busse wird bestraft, wer im Versicherungsbereich vorsätzlich:
 a.
 
 entgegen Artikel 26 präsymptomatische oder pränatale genetische Untersuchungen verlangt; oder
@@ -998,22 +991,7 @@ b.
 entgegen Artikel 27 die Offenlegung von Ergebnissen aus früheren präsymptomatischen oder pränatalen genetischen Untersuchungen oder Untersuchungen zur Familienplanung verlangt oder im Rahmen einer ärztlichen
 Risikoabklärung danach fragt oder solche Ergebnisse verwertet.
 
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-
-Genetische Untersuchungen beim Menschen – BG
-
 Art. 41
-
-810.12
 
 Zuständige Behörde und Verwaltungsstrafrecht
 
@@ -1023,7 +1001,7 @@ den Kantonen.
 2 Die Artikel 6 und 7 (Widerhandlungen in Geschäftsbetrieben) sowie 15 (Urkun-
 
 denfälschung, Erschleichen einer falschen Beurkundung) des Bundesgesetzes vom
-22. März 197418 über das Verwaltungsstrafrecht sind anwendbar.
+22. März 197412 über das Verwaltungsstrafrecht sind anwendbar.
 
 10. Abschnitt: Schlussbestimmungen
 Art. 42
@@ -1048,13 +1026,13 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. April 200719
+Datum des Inkrafttretens: 1. April 200713
 
-18
-19
+12
+13
 
 SR 313.0
-BRB vom 14. Febr. 2007 (AS 2007 649).
+BRB vom 14. Febr. 2007 (AS 2007 649)
 
 15
 

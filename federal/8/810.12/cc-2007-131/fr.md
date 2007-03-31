@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/131"
 title: "Loi fédérale du 8 octobre 2004 sur l'analyse génétique humaine (LAGH)"
 short: "LAGH"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/131/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-131-20070101-fr-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/131/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-131-20070401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -939,45 +939,38 @@ Art. 36
 
 Analyses génétiques effectuées sans consentement
 
-Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque,12 intentionnellement, prescrit ou effectue une analyse génétique
-sans que la personne concernée ait donné le consentement prévu par la présente loi.
+Est puni de l’emprisonnement ou de l’amende quiconque, intentionnellement, prescrit ou effectue une analyse génétique sans que la personne concernée ait donné le
+consentement prévu par la présente loi.
 Art. 37
 
 Analyses génétiques non autorisées
 
-Est puni de l’amende quiconque,13 intentionnellement, effectue une analyse génétique sur un tiers sans avoir l’autorisation nécessaire selon l’art. 8.
+Est puni des arrêts ou de l’amende quiconque, intentionnellement, effectue une
+analyse génétique sur un tiers sans avoir l’autorisation nécessaire selon l’art. 8.
+Art. 38
 
-12
-13
+Remise de trousses de diagnostic génétique in vitro
 
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+1 Est puni des arrêts ou de l’amende quiconque, intentionnellement, remet, en viola-
 
+tion de l’art. 9, al. 1, des trousses de diagnostic génétique in vitro à une personne qui
+en fait une utilisation considérée comme étrangère à son activité professionnelle ou
+commerciale.
+2 La
+
+peine est l’emprisonnement ou une amende de 100 000 francs au plus si
+l’auteur agit par métier.
 13
 
 810.12
 
 Médecine et dignité humaine
 
-Art. 38
-
-Remise de trousses de diagnostic génétique in vitro
-
-1 Est puni de l’amende quiconque,14 intentionnellement, remet, en violation de l’art.
-
-9, al. 1, des trousses de diagnostic génétique in vitro à une personne qui en fait une
-utilisation considérée comme étrangère à son activité professionnelle ou commerciale.
-2 La peine est une peine privative de liberté de trois ans au plus ou une peine pécu-
-
-niaire si l’auteur agit par métier.15
 Art. 39
 
 Abus dans le domaine des rapports de travail
 
-Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque dans le domaine des rapports de travail, intentionnellement, en
-violation de l’art. 21:16
+Est puni de l’emprisonnement ou de l’amende quiconque dans le domaine des rapports de travail, intentionnellement, en violation de l’art. 21:
 a.
 
 exige une analyse génétique présymptomatique ou une analyse génétique
@@ -993,7 +986,7 @@ Art. 40
 
 Abus dans le domaine des assurances
 
-Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque dans le domaine des assurances, intentionnellement:17
+Est puni de l’emprisonnement ou de l’amende quiconque dans le domaine des assurances, intentionnellement:
 a.
 
 exige une analyse génétique présymptomatique ou une analyse génétique
@@ -1013,31 +1006,10 @@ Autorités compétentes et droit pénal administratif
 1 La poursuite et le jugement des infractions à la présente loi sont du ressort des
 
 cantons.
-
-14
-15
-16
-17
-
-14
-
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-
-Analyse génétique humaine – LF
-
-810.12
-
 2 Les art. 6 et 7 (infractions commises dans une entreprise) ainsi que 15 (faux dans
 
 les titres; obtention frauduleuse d’une constatation fausse) de la loi fédérale du
-22 mars 1974 sur le droit pénal administratif18 sont applicables.
+22 mars 1974 sur le droit pénal administratif12 sont applicables.
 
 Section 10
 
@@ -1054,7 +1026,18 @@ l’entrée en vigueur de la présente loi.
 2 Toute personne qui ne présente pas sa demande dans le délai prescrit doit suspen-
 
 dre son activité.
+
+12
+
+14
+
+RS 313.0
+
+Analyse génétique humaine – LF
+
 Art. 43
+
+810.12
 
 Dépistages
 
@@ -1067,12 +1050,10 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er avril 200719
+Date de l’entrée en vigueur: 1er avril 200713
 
-18
-19
+13
 
-RS 313.0
 ACF du 14 fév. 2007 (RO 2007 649).
 
 15
