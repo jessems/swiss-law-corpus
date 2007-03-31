@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.450"
 title: "Gesetz über die Kantonale Pensionskasse Graubünden"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/49712/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/49720/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9395"
 format: "pdf"
 ---
@@ -211,6 +211,7 @@ Invalidenleistungen
 
 mindestens zu 40 Prozent invalid sind und bei Eintritt der Arbeitsunfähigkeit, deren Ursache zur Invalidität geführt hat,
 bei der Kasse versichert waren.
+
 2 Die jährliche Invalidenrente beträgt temporär bis zur Vollendung des 65. Altersjahres 60 Prozent des versicherten
 
 Lohnes. Danach wird sie von der Altersrente abgelöst. Während der Dauer der Invalidität wird das Sparguthaben mit
@@ -256,6 +257,10 @@ mindestens zur Hälfte invalid ist.
 2 Erfüllt der überlebende Ehegatte keine dieser Voraussetzungen, besteht ein Anspruch auf eine einmalige Abfindung in
 
 der Höhe des dreifachen Jahresbetrages der Ehegattenrente.
+3
+
+4 Die Bestimmungen über die Ehegattenrente gelten auch für eingetragene Partnerschaften.
+
 Art.
 
 12
@@ -286,6 +291,10 @@ Leistungen an den geschiedenen Partner
 
 hat, nicht übersteigen. Versicherungsleistungen anderer Versicherungsträger im Sinne von Artikel 18 werden mit
 berücksichtigt.
+3
+
+5 Diese Bestimmungen gelten auch für gerichtlich aufgelöste eingetragene Partnerschaften.
+
 Art.
 
 14
@@ -313,7 +322,7 @@ d)
 die Erklärung betreffend gegenseitige Unterstützung wurde schriftlich und nachweislich zu Lebzeiten beider Partner
 eingereicht.
 
-2 Die Begünstigung eines gleichgeschlechtlichen Partners bedingt eine Registrierung der Partnerschaft.
+2 ... 6
 3 Die Partnerrente beträgt 75 Prozent der Ehegattenrente. Hinterlassenenleistungen anderer Sozialversicherungen und
 
 Unterhaltsleistungen aus Scheidungsverfahren werden angerechnet.
@@ -402,6 +411,7 @@ Verlust der Versicherungsansprüche
 
 Leistung kürzt, entzieht oder verweigert, weil der oder die Anspruchsberechtigte den Tod oder die Invalidität durch
 schweres Verschulden herbeigeführt hat oder sich einer Eingliederungsmassnahme widersetzt.
+
 2 Sie gleicht Leistungsverweigerungen oder Leistungskürzungen der UV oder der MV nicht aus, wenn die Invalidität oder
 
 der Tod schuldhaft herbeigeführt wurde.
@@ -412,7 +422,6 @@ Art.
 Austrittsleistung
 
 1 Wer die Kasse verlässt, bevor ein Vorsorgefall eintritt, hat Anspruch auf eine Austrittsleistung.
-
 2 Die Austrittsleistung entspricht dem Sparguthaben.
 3 Über 50-jährige Versicherte mit mindestens 10 Mitgliedschaftsjahren können ihre Mitgliedschaft nach Auflösung des
 
@@ -439,7 +448,7 @@ aus der Kasse austritt.
 4 Nach vollzogener Ausfinanzierung richten sich anteilsmässige Ansprüche auf freie Mittel, Rückstellungen und
 
 Schwankungsreserven sowie die Anrechnung versicherungstechnischer Fehlbeträge nach den Grundsätzen von Artikel
-27g und h BVV 2 4 .
+27g und h BVV 2 7 .
 5 Die Verwaltungskommission erlässt ein Reglement über die Durchführung einer Teilliquidation.
 
 V.
@@ -477,12 +486,11 @@ b)
 
 Gemeinden
 
-1 Mitglied
-
 c)
 
 Graubündner Kantonalbank
 
+1 Mitglied
 1 Mitglied
 
 3 Die Gemeinden und die Graubündner Kantonalbank haben ein Vorschlagsrecht.
@@ -498,12 +506,11 @@ b)
 
 Lehrerinnen und Lehrer Graubünden
 
-1 Mitglied
-
 c)
 
 Personalkommission der Graubündner Kantonalbank
 
+1 Mitglied
 1 Mitglied
 
 5 Die Verwaltungskommission wählt den Vorsitz. Sie ist beschlussfähig, wenn mindestens 5 Mitglieder anwesend sind.
@@ -574,16 +581,14 @@ Rechtsmittel
 
 erhoben werden.
 VI.
-
-Besondere Bestimmungen
-
 Art.
 
+Besondere Bestimmungen
 27
 
 Sanierungsmassnahmen
 
-1 Die Verwaltungskommission beschliesst über Sanierungsmassnahmen. Sämtliche im BVG 5 vorgesehenen
+1 Die Verwaltungskommission beschliesst über Sanierungsmassnahmen. Sämtliche im BVG 8 vorgesehenen
 
 Massnahmen können ausgeschöpft werden. Insbesondere können folgende Massnahmen beschlossen werden:
 a)
@@ -611,7 +616,7 @@ Art.
 Besitzstand
 
 1 Die nach altem Recht entstandenen Grundrenten bleiben unverändert.
-2 Die anlässlich der Totalrevision der Pensionskassenverordnung per 1.1.2001 6 zur Besitzstandswahrung eingeführten
+2 Die anlässlich der Totalrevision der Pensionskassenverordnung per 1.1.2001 9 zur Besitzstandswahrung eingeführten
 
 Zusatzgutschriften werden weitergeführt.
 Art.
@@ -624,7 +629,7 @@ Die in Artikel 8 Absatz 2 erwähnten Umwandlungssätze werden durch die Verwaltu
 bis 2009 schrittweise, jeweils auf Beginn eines Jahres, an die technischen Grundlagen angepasst.
 Art.
 
-30 7
+30 10
 
 Art.
 
@@ -633,9 +638,10 @@ Art.
 Referendum und In-Kraft-Treten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 8 dieses Gesetzes und der Teilrevision der
+2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 11 dieses Gesetzes und der Teilrevision der
 
 Personalverordnung.
+
 Endnoten
 1
 
@@ -651,21 +657,36 @@ Seite 197
 
 4
 
-SR 831.441.1
+Einfügung gemäss Gesetz über die Anpassung von Gesetzen an das Bundesgesetz über die eingetragene
+Partnerschaft gleichgeschlechtlicher Paare Art. 1, Ziff. 3, AGS 2006, KA 4883; am 1. April 2007 in Kraft getreten.
 
 5
 
-SR 831.40
+Einfügung gemäss Gesetz über die Anpassung von Gesetzen an das Bundesgesetz über die eingetragene
+Partnerschaft gleichgeschlechtlicher Paare Art. 1, Ziff. 3, AGS 2006, KA 4883; am 1. April 2007 in Kraft getreten.
 
 6
+
+Aufgehoben gemäss Gesetz über die Anpassung von Gesetzen an das Bundesgesetz über die eingetragene
+Partnerschaft gleichgeschlechtlicher Paare Art. 1, Ziff. 3, AGS 2006, KA 4883; am 1. April 2007 in Kraft getreten.
+
+7
+
+SR 831.441.1
+
+8
+
+SR 831.40
+
+9
 
 Vgl. Änderung der VV über die berufliche Vorsorge vom 1. Dezember 1993, Art. 45 in der Amtlichen Gesetzessammlung,
 KA 2001, 413
 
-7
+10
 
 Aufgehoben gemäss Art. 71, Ziff. 4 Personalgesetz; BR 170.400; am 1. Januar 2007 in Kraft getreten.
 
-8
+11
 
 Mit RB vom 27. September 2005 auf den 1. Januar 2006 in Kraft gesetzt

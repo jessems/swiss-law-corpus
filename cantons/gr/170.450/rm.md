@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.450"
 title: "Gesetz über die Kantonale Pensionskasse Graubünden"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/49712/rm"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/49720/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9395"
 format: "pdf"
 ---
@@ -180,7 +180,7 @@ Art.
 
 Apports facultativs
 
-Sche tut las prestaziuns da libra circulaziun èn vegnidas apportadas, pon persunas assicuradas pajar ina giada l'onn in
+Sche tut las prestaziuns da libra circulaziun èn vegnidas appurtadas, pon persunas assicuradas pajar ina giada l'onn in
 apport facultativ fin a l'import maximal dependent da la vegliadetgna. La cumissiun administrativa relascha ina tariffa
 tenor la basa tecnica renconuschida.
 IV.
@@ -214,6 +214,7 @@ Prestaziuns d'invaliditad
 
 federala d'invaliditad (AI) e che eran assicuradas tar la cassa il mument che l'incapacitad da lavurar, la quala ha
 chaschunà l'invaliditad, ha cumenzà.
+
 2 La renta d'invaliditad annuala importa – temporarmain fin a la cumplenida dal 65avel onn da vegliadetgna – 60
 
 pertschient dal salari assicurà. Suenter vegn ella remplazzada da la renta da vegliadetgna. Durant la durada da
@@ -242,7 +243,7 @@ Art.
 Renta per conjugals
 1. en general
 
-1 En cas da mort da la persuna assicurada ha la conugala surviventa u il conjugal survivent il dretg d'ina renta per
+1 En cas da mort da la persuna assicurada ha la conjugala surviventa u il conjugal survivent il dretg d'ina renta per
 
 conjugals, sch'ella u sch'el è – il mument da la mort:
 a)
@@ -260,6 +261,10 @@ c)
 2 Sche la conjugala surviventa u sch'il conjugal survivent n'ademplescha naginas da questas premissas, exista in dretg
 
 d'ina indemnisaziun unica en l'autezza dal traidubel import annual da la renta per conjugals.
+3
+
+4 Las disposiziuns davart la renta per conjugals valan er per partenadis registrads.
+
 Art.
 
 12
@@ -404,10 +409,10 @@ substitutivas che vegnan cuntanschidas vinavant u che pon pretendiblamain vegnir
 
 d'accidents.
 4 Sco salari brut vala l'ultim salari annual cun ils supplements socials, il qual è vegnì adattà a la chareschia.
-
 5 Prestaziuns da satisfacziun, indemnisaziuns a persunas dependentas d'agid ed indemnisaziuns d'integritad na vegnan
 
 betg messas a quint.
+
 Art.
 
 19
@@ -418,9 +423,9 @@ Perdita dal dretg da prestaziuns da l'assicuranza
 
 retira u refusescha ina prestaziun, perquai che la persuna cun dretg d'ina prestaziun ha chaschunà la mort u l'invaliditad
 tras greva culpa u sch'ella s'oppona ad ina mesira d'integraziun.
-2 Ella na cumpensescha betg refusas u reducziuns da prestaziuns da la AA u da la AMil, sche l'invaliditad u sche la mort
+2 Ella na cumpensescha betg refusas u reducziuns da prestaziuns da la AA u da la AMil, sche l'invaliditad u sche la
 
-è vegnida chaschunada culpaivlamain.
+mort è vegnida chaschunada culpaivlamain.
 Art.
 
 20
@@ -456,7 +461,7 @@ medem mument da la cassa.
 4 Suenter che la finanziaziun restanta è succedida, sa drizzan ils dretgs proporziunals da meds libers, da retenziuns e da
 
 reservas da fluctuaziun sco er l'imputaziun da deficits tecnics d'assicuranza tenor ils princips dals artitgels 27g e 27h
-OPP 2 4 .
+OPP 2 5 .
 5 La cumissiun administrativa relascha in reglament per far ina liquidaziun parziala.
 
 V.
@@ -475,7 +480,8 @@ Art.
 23
 
 Cumissiun administrativa
-1. cumposiziun e constituziun
+1. cumposiziun
+e constituziun
 
 1 La cumissiun administrativa consista da la scheffa u dal schef dal departament da finanzas e da nov ulteriuras
 
@@ -492,12 +498,11 @@ b)
 
 las vischnancas
 
-1 commembra/-ber
-
 c)
 
 la banca chantunala grischuna
 
+1 commembra/-ber
 1 commembra/-ber
 
 3 Las vischnancas e la banca chantunala grischuna han in dretg da proposta.
@@ -514,18 +519,16 @@ b)
 
 magistras e magisters dal Grischun
 
-1 commembra/-ber
-
 c)
 
-cumissiun dal persunal da la banca chantunala
-grischuna
+cumissiun dal persunal da la banca chantunala grischuna
 
 1 commembra/-ber
+1 commembra/-ber
 
-5 La cumissiun administrativa elegia il presidi. Ella è abla da decider, sche almain tschintg commembras u commembers
+5 La cumissiun administrativa elegia il presidi. Ella è abla da decider, sche almain tschintg commembras u
 
-èn preschents. Ella prenda ses conclus cun maioritad simpla da las vuschs.
+commembers èn preschents. Ella prenda ses conclus cun maioritad simpla da las vuschs.
 6 Sche las collavuraturas ed ils collavuraturs da la banca chantunala grischuna extreschan, scadan ils dretgs da la banca
 
 da far part da la cumissiun.
@@ -599,7 +602,7 @@ Disposiziuns spezialas
 
 Mesiras da sanaziun
 
-1 La cumissiun administrativa concluda mesiras da sanaziun. Tut las mesiras previsas en la LPP 5 pon vegnir exauridas.
+1 La cumissiun administrativa concluda mesiras da sanaziun. Tut las mesiras previsas en la LPP 6 pon vegnir exauridas.
 
 Spezialmain pon vegnir concludidas las suandantas mesiras:
 a)
@@ -629,7 +632,7 @@ Possess actual
 1 Las rentas fundamentalas ch'èn resultadas tenor il dretg vertent na vegnan betg midadas.
 2 Cun las bunificaziuns supplementaras per mantegnair il possess actual, las qualas eran vegnidas introducidas il 1. da
 
-schaner 2001 6 a chaschun da la revisiun totala da l'ordinaziun davart la cassa da pensiun, vegn cuntinuà.
+schaner 2001 7 a chaschun da la revisiun totala da l'ordinaziun davart la cassa da pensiun, vegn cuntinuà.
 Art.
 
 29
@@ -640,7 +643,7 @@ La cumissiun administrativa adatta las tariffas da conversiun menziunadas en l'a
 pass per pass a la basa tecnica, e quai mintgamai per il cumenzament da l'onn.
 Art.
 
-30 7
+30 8
 
 Art.
 
@@ -649,7 +652,7 @@ Art.
 Referendum ed entrada en vigur
 
 1 Questa lescha è suttamessa al referendum facultativ.
-2 La regenza fixescha il termin da l'entrada en vigur 8 da questa lescha e da la revisiun parziala da l'ordinaziun dal
+2 La regenza fixescha il termin da l'entrada en vigur 9 da questa lescha e da la revisiun parziala da l'ordinaziun dal
 
 persunal.
 annotaziun finala
@@ -667,21 +670,26 @@ pagina 197
 
 4
 
-CS 831.441.1
+integraziun tenor l'art. 1 cifra 3 da la lescha davart l'adattaziun da leschas a la lescha federala davart il partenadi
+registrà da pèrs da la medema schlattaina, CUL 2006, FUC 4889; entrà en vigur il 1. d'avrigl 2007
 
 5
 
-CS 831.40
+CS 831.441.1
 
 6
+
+CS 831.40
+
+7
 
 cf. midada da l'ordinaziun executiva davart la prevenziun professiunala dal 1. da december 1993, art. 45, en la
 collecziun uffiziala da leschas, FUC 2001, 413
 
-7
+8
 
 abolì tenor l'art. 71 cifra 4 da la lescha dal persunal, DG 170.400; entrà en vigur il 1. da schaner 2007
 
-8
+9
 
 messa en vigur cun CR dals 27 da settember 2005 per il 1. da schaner 2006
