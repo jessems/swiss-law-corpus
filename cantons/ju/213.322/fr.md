@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "213.322"
 title: "Décret sur l’admission et la sortie des patients en établissements psychiatriques"
 lang: "fr"
-version: "1986-01-01"
-source: "https://www.lexfind.ch/tolv/48883/fr"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/48885/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9224"
 format: "pdf"
 ---
@@ -124,11 +124,21 @@ personnes admises dans l'établissement.
 
 Ce registre contient pour chaque personne les indications suivantes :
 
-a) les nom, prénom(s), date de naissance, lieu d'origine, l'adresse et les
-dates d'admission et de sortie;
-b) le cas échéant, le nom et l'adresse du tuteur, curateur, conseil légal
+a)
+b)
+c)
+d)5)
+
+les nom, prénom(s), date de naissance, lieu d'origine, l'adresse et
+les dates d'admission et de sortie;
+le cas échéant, le nom et l'adresse du tuteur, curateur, conseil légal
 ou représentant de la personne;
-c) le titre en vertu duquel l'admission a été prononcée.
+le titre en vertu duquel l'admission a été prononcée;
+les mesures de contrainte ordonnées, au sens des articles 28a de la
+loi sanitaire3) et 69, alinéa 2, de la loi sur les mesures d'assistance
+et la privation de liberté1), avec l'indication des dates et heures du
+début et de la fin de la mesure.
+
 SECTION 2 : Sortie des malades
 Principe
 
@@ -169,6 +179,11 @@ Si les conditions de l'article 397a du Code civil suisse sont remplies, la
 direction de l'établissement peut ordonner le maintien provisoire en
 établissement conformément à l'article 43 de la loi sur les mesures
 d'assistance et la privation de liberté.
+
+3
+
+213.322
+
 Délai
 
 Art. 11 Les demandes de libération ou de sortie présentées par le
@@ -181,10 +196,6 @@ familial
 Art. 12 La personne qui n'a plus besoin de soins hospitaliers, mais de
 surveillance, peut être placée chez des particuliers, sous contrôle
 médical; le Gouvernement édicte les dispositions voulues à ce sujet.
-
-3
-
-213.322
 
 Malade
 dangereux
@@ -200,7 +211,7 @@ Abrogation du
 droit en vigueur
 
 Art. 14 Le décret du 6 décembre 1978 sur les établissements
-psychiatriques publics et privés3) est abrogé.
+psychiatriques publics et privés est abrogé.
 
 Entrée en
 vigueur
@@ -214,13 +225,16 @@ Le président : Martin Oeuvray
 Le secrétaire : Jean-Claude Montavon
 
 1)
+2)
+3)
+4)
+5)
 
 RSJU 213.32
 RS 210
-3)
-ROJU 1978 810.511
-4) er
-1 janvier 1986
-2)
+RSJU 810.01
+1er janvier 1986
+Introduite par la section 4 de la loi du 20 décembre 2006 sur les droits des patients
+(RSJU 810.02), en vigueur depuis le 1er avril 2007
 
 4
