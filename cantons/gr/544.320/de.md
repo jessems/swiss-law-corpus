@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "544.320"
 title: "Ausführungsbestimmungen zum kantonalen Gesetz über Ergänzungsleistungen"
 lang: "de"
-version: "1971-01-01"
-source: "https://www.lexfind.ch/tolv/44704/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/44709/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8308"
 format: "pdf"
 ---
@@ -14,13 +14,12 @@ Gestützt auf Art. 8 Abs. 2 des Gesetzes vom 27. März 1966 1
 von der Regierung erlassen am 15. März 1971
 Art.
 
-1
+1 2
 
 Erhebung des Anspruches auf Ergänzungsleistungen
 
 Zur Einreichung des Anmeldeformulars sind befugt der Anspruchsberechtigte, sein gesetzlicher Vertreter, sein Ehegatte,
-seine Blutsverwandten in auf- und absteigender Linie, seine Geschwister sowie die Armen- und
-Vormundschaftsbehörden.
+sein eingetragener Partner, seine Blutsverwandten in auf- und absteigender Linie, seine Geschwister sowie die Armenund Vormundschaftsbehörden.
 Art.
 
 2
@@ -82,9 +81,9 @@ Art.
 
 Inkrafttreten
 
-Diese Ausführungsbestimmungen treten nach ihrer Genehmigung durch die zuständige Bundesbehörde 2 rückwirkend
+Diese Ausführungsbestimmungen treten nach ihrer Genehmigung durch die zuständige Bundesbehörde 3 rückwirkend
 am 1. Januar 1971 in Kraft. Gleichzeitig werden die Ausführungsbestimmungen zum kantonalen Gesetz über
-Ergänzungsleistungen vom 22. März 1966, 3 revidiert am 14. April 1969, 4 aufgehoben.
+Ergänzungsleistungen vom 22. März 1966, 4 revidiert am 14. April 1969, 5 aufgehoben.
 Endnoten
 1
 
@@ -92,12 +91,18 @@ BR 544.300
 
 2
 
-Vom Eidgenössischen Departement des Innern genehmigt am 31. März 1971
+Fassung gemäss Verordnung über die Anpassung von regierungsrätlichen Verordnungen an das Bundesgesetz über
+die eingetragene Partnerschaft gleichgeschlechtlicher Paare Art.1, Ziff. 6, AGS 2007, 1032; am 1. April 2007 in Kraft
+getreten.
 
 3
 
-AGS 1966, 154
+Vom Eidgenössischen Departement des Innern genehmigt am 31. März 1971
 
 4
+
+AGS 1966, 154
+
+5
 
 AGS 1970, 195 (Art. 7)
