@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/469"
 title: "Ordinanza del 18 maggio 2005 sugli emolumenti per l'esecuzione della legislazione in materia di prodotti chimici da parte delle autorità federali (Ordinanza sugli emolumenti in materia di prodotti chimici, OEPChim)"
 short: "OEPChim"
 lang: "it"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20050801-it-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20070401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in materia di prodotti chimici da parte
 delle autorità federali
 (Ordinanza sugli emolumenti in materia di prodotti chimici,
 OEPChim)
-del 18 maggio 2005 (Stato 12 luglio 2005)
+del 18 maggio 2005 (Stato 1° aprile 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 47 della legge del 15 dicembre 20001 sui prodotti chimici (LPChim);
@@ -154,10 +154,10 @@ La presente ordinanza entra in vigore il 1° agosto 2005.
 
 Prodotti chimici
 
-Allegato
+Allegato6
 (art. 4 cpv. 1)
 
-I. Emolumenti secondo l’ordinanza del 18 maggio 20056 sui prodotti
+I. Emolumenti secondo l’ordinanza del 18 maggio 20057 sui prodotti
 chimici (OPChim)
 Fr.
 
@@ -238,6 +238,13 @@ di un preparato (art. 43 cpv. 2 OPChim)
 
 400
 
+4a
+
+Trattamento di una domanda di agevolazione per quanto
+riguarda l’etichettatura (art. 47 cpv. 1bis OPChim)
+
+200– 1 000
+
 5
 
 Disciplinamenti transitori
@@ -253,23 +260,26 @@ Esame di una comunicazione secondo l’articolo 108
 OPChim
 
 6
+7
 
 4
-
-RS 813.11
 
 1 000 –13 000
 
 500
 
 500– 2 500
+
+Aggiornato dal n. I dell’O del 28 feb. 2007, in vigore dal 1° apr. 2007 (RU 2007 857).
+RS 813.11
+
 500
 
 Emolumenti
 
 813.153.1
 
-II. Emolumenti secondo l’ordinanza del 18 maggio 20057 sui biocidi
+II. Emolumenti secondo l’ordinanza del 18 maggio 20058 sui biocidi
 (OBioc)
 Il quadro tariffario degli emolumenti di cui ai numeri 1.1, 1.2.1, 1.2.3, 1.5 e 1.6 si
 riferiscono a biocidi con un principio attivo. Per ogni principio attivo supplementare
@@ -387,7 +397,7 @@ Riconoscimento
 
 500–
 
-7
+8
 
 1 300– 32 000
 
@@ -450,7 +460,7 @@ OBioc
 200
 17 900– 71 600
 
-III. Emolumenti secondo l’ordinanza del 18 maggio 20058 sulla
+III. Emolumenti secondo l’ordinanza del 18 maggio 20059 sulla
 riduzione dei rischi inerenti ai prodotti chimici (ORRPChim)
 Fr.
 
@@ -459,7 +469,7 @@ l’articolo 4 lettera b ORRPChim
 
 500
 
-IV. Emolumenti secondo l’ordinanza del 18 maggio 20059 sulla buona
+IV. Emolumenti secondo l’ordinanza del 18 maggio 200510 sulla buona
 prassi di laboratorio (OBPL)
 Fr.
 
@@ -471,12 +481,12 @@ mezza giornata e per persona
 900
 
 Gli emolumenti riscossi dall’Istituto svizzero per gli agenti terapeutici sono definiti
-nel numero VI capoverso 3 dell’allegato all’ordinanza del 9 novembre 200110 sugli
+nel numero VI capoverso 3 dell’allegato all’ordinanza del 9 novembre 200111 sugli
 emolumenti dell’Istituto svizzero per gli agenti terapeutici.
 
-8
 9
 10
+11
 
 6
 

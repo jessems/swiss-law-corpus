@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/469"
 title: "Ordonnance du 18 mai 2005 sur les émoluments perçus en application de la législation sur les produits chimiques (Ordonnance sur les émoluments relatifs aux produits chimiques, OEChim)"
 short: "OEChim"
 lang: "fr"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20050801-fr-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20070401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ de la législation sur les produits chimiques
 
 (Ordonnance sur les émoluments relatifs aux produits chimiques,
 OEChim)
-du 18 mai 2005 (Etat le 12 juillet 2005)
+du 18 mai 2005 (Etat le 1er avril 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 47 de la loi du 15 décembre 2000 sur les produits chimiques (LChim)1,
@@ -144,11 +144,11 @@ RS 172.041.1
 Emoluments
 
 813.153.1
-Annexe
+Annexe6
 (art. 4, al. 1)
 
 I. Emoluments perçus en application de l’ordonnance du 18 mai 2005
-sur les produits chimiques (OChim)6
+sur les produits chimiques (OChim)7
 Francs
 
 1
@@ -224,6 +224,11 @@ la composition d’une préparation (art. 43, al. 2, OChim)
 
 400
 
+4a
+
+Traitement d’une demande de simplification de l’étiquetage
+(art. 47, al. 1bis, OChim)
+
 5
 
 Dispositions transitoires
@@ -238,14 +243,19 @@ selon art. 107 OChim
 Examen d’une déclaration selon art. 108 OChim
 
 6
+7
 
 1 000–13 000
 
 500
 
+200– 1 000
+
 500– 2 500
 500
 
+Mise à jour selon le ch. I de l'O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 857).
 RS 813.11
 
 3
@@ -255,10 +265,12 @@ RS 813.11
 Produits chimiques
 
 II. Emoluments perçus en application de l’ordonnance du 18 mai 2005
-sur les produits biocides (OPBio)7
+sur les produits biocides (OPBio)8
 Les fourchettes d’émolument fixées aux ch. 1.1, 1.2.1, 1.2.3, 1.5 et 1.6 s’entendent
 pour des produits biocides contenant une seule substance active. Chaque substance
-active supplémentaire donne lieu à un supplément d’émolument de 720 francs.
+active supplémentaire donne lieu à un supplément d’émolument de 720 francs. Les
+produits biocides contenant des microorganismes font l’objet d’un supplément de
+1000 à 5000 francs.
 Francs
 
 1
@@ -356,17 +368,7 @@ Enregistrement
 
 500– 5 000
 
-3.3
-
-Reconnaissance
-
-500– 1 300
-
-3.4
-
-Formulation-cadre
-
-7
+8
 
 4
 
@@ -383,13 +385,19 @@ RS 813.12
 
 1 300– 32 000
 
-500
-
 Emoluments
 
 813.153.1
 
 Francs
+
+3.3
+
+Reconnaissance
+
+3.4
+
+Formulation-cadre
 
 4
 
@@ -422,6 +430,8 @@ Autorisation AC selon art. 62, al. 2, et annexe 9 OPBio
 
 Autorisation AnL selon art. 62, al. 2 et 3, OPBio
 
+500– 1 300
+500
 500– 10 000
 1 600–
 
@@ -432,7 +442,7 @@ Autorisation AnL selon art. 62, al. 2 et 3, OPBio
 17 900– 71 600
 
 III. Emoluments perçus en application de l’ordonnance du 18 mai 2005
-sur la réduction des risques liés aux produits biocides (ORRChim)8
+sur la réduction des risques liés aux produits biocides (ORRChim)9
 Francs
 
 Autorisation des opérations de pulvérisation aérienne
@@ -441,7 +451,7 @@ selon art. 4, let. b, ORRChim
 500
 
 IV. Emoluments perçus en application de l’ordonnance du 18 mai 2005
-sur les bonnes pratiques de laboratoire (OBPL)9
+sur les bonnes pratiques de laboratoire (OBPL)10
 Francs
 
 Contrôle du respect des bonnes pratiques de laboratoire,
@@ -454,11 +464,11 @@ par demi-journée et par inspecteur
 
 Les émoluments perçus par l’Institut suisse des produits thérapeutiques sont fixés au
 ch. VI, al. 3, de l’annexe de l’ordonnance du 9 novembre 2001 sur les émoluments
-de l’Institut suisse des produits thérapeutiques10.
+de l’Institut suisse des produits thérapeutiques11.
 
-8
 9
 10
+11
 
 RS 814.81
 RS 813.116.5
