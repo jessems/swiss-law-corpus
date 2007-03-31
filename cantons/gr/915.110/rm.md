@@ -3,717 +3,341 @@ jurisdiction: "GR"
 number: "915.110"
 title: "Vollziehungsverordnung zum Meliorationsgesetz des Kantons Graubünden"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/40305/rm"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/263459/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7804"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-915.110 Ordinaziun executiva tar la lescha da meglieraziun dal chantun Grischun
-sa basond sin l'art. 54 da la lescha da meglieraziun dal chantun Grischun 1
-relaschada dal cussegl grond ils 19 da november 1980 2
-I.
-Art.
+Ordinaziun executiva tar la lescha da meglieraziun dal chantun Grischun
 
-Disposiziuns generalas
-1
+dals 19-11-1980 (versiun dals 01-04-2007)
 
-Uffizis chantunals cumpetents
+sa basond sin l'art. 54 da la lescha da meglieraziun dal chantun Grischun[^1]
 
-1 Il departament chantunal cumpetent è il departament da l'intern e da l'economia publica 3 .
-2 L'uffizi chantunal cumpetent è l'uffizi da meglieraziun e mesiraziun 4 .
-3 L'uffizi chantunal da meglieraziun e mesiraziun 5 relascha – suenter avair consultà ils ulteriurs uffizis participads – las
+relaschada dal cussegl grond ils 19 da november 1980[^2]
 
-directivas administrativas e tecnicas necessarias.
-Art.
+# 1. Disposiziuns generalas
 
-2
+###### Art. 1 Uffizis chantunals cumpetents
 
-Orientaziun da l'uffizi da meglieraziun e mesiraziun
+<sup>1</sup> Il departament chantunal cumpetent è il departament da l'intern e da l'economia publica[^3].
 
-Il president da l'associaziun respectivamain il president communal communitgescha a temp las radunanzas da
-l'associaziun e las sesidas da la federaziun a l'uffizi chantunal da meglieraziun e mesiraziun 6 ed agiunscha la glista da
-tractandas.
-Art.
+<sup>2</sup> L'uffizi chantunal cumpetent è l'uffizi da meglieraziun e mesiraziun[^4].
 
-3
+<sup>3</sup> L'uffizi chantunal da meglieraziun e mesiraziun[^5] relascha – suenter avair tadlà ils ulteriurs uffizis participads – las directivas administrativas e tecnicas necessarias.
 
-Remartga
+###### Art. 2 Orientaziun da l'uffizi da meglieraziun e mesiraziun
 
-1 La participaziun ad ina interpresa da meglieraziun sto vegnir remartgada – cun ils dretgs e las obligaziuns che resultan
+<sup>1</sup> Il president da l'associaziun respectivamain il president communal communitgescha a temp las radunanzas da l'associaziun e las sesidas da la suprastanza a l'uffizi chantunal da meglieraziun e mesiraziun[^6] ed agiunscha la glista da tractandas.
 
-da quella – immediatamain suenter il conclus da realisaziun ed inditgond l'interpresa en il register funsil.
-2 La remartga vegn ordinada d'uffizi da l'uffizi cumpetent.
-3 A l'uffizi dal register funsil ston vegnir inoltrads il plan dal territori cumpiglià sco er la glista dals proprietaris da bains
+###### Art. 3 Remartga
 
-immobigliars e quella dals bains immobigliars.
-Art.
+<sup>1</sup> La participaziun ad ina interpresa da meglieraziun sto vegnir remartgada – cun ils dretgs e las obligaziuns che resultan da quella – immediatamain suenter il conclus da realisaziun ed inditgond l'interpresa, en il register funsil.
 
-4
+<sup>2</sup> La remartga vegn ordinada d'uffizi da l'uffizi cumpetent.
 
-Andament
+<sup>3</sup> A l'uffizi dal register funsil ston vegnir inoltrads il plan dal territori cumpiglià sco er la glista dals proprietaris da bains immobigliars e quella dals bains immobigliars.
 
-Las arrundaziuns dal terren en il senn da l'artitgel 2 litera a e b da la lescha da meglieraziun 7 han per regla il suandant
-andament:
-a)
+###### Art. 4 Andament
 
-determinaziun dal territori cumpiglià
+<sup>1</sup> Las arrundaziuns dal terren en il senn da l'artitgel 2 litera a e b da la lescha da meglieraziun[^7] han per regla il suandant andament:
 
-b)
+- a) determinaziun dal territori cumpiglià
+- b) studi da planisaziun
+- c) conclus da realisaziun
+- d) project general
+- e) scleriment da las relaziuns da proprietad existentas
+- f) valitaziun
+- g) nova repartiziun
+- h) termaziun
+- i) acquist da proprietad
+- k) repartiziun dals custs
+- l) schliaziun da l'interpresa
 
-studi da planisaziun
+###### Art. 5 Territori cumpiglià
 
-c)
+<sup>1</sup> Il territori cumpiglià vegn designà tras in plan sco er tras in register dals proprietaris da bains immobigliars.
 
-conclus da realisaziun
+<sup>2</sup> Il register sto vegnir actualisà permanentamain.
 
-d)
+###### Art. 6 Cumpetenza fin a la fundaziun
 
-project general
+<sup>1</sup> Fin a la fundaziun d'ina associaziun agescha la suprastanza communala.
 
-e)
+###### Art. 7 Premissa per la schliaziun
 
-scleriment da las relaziuns da proprietad existentas
+<sup>1</sup> La schliaziun d'ina associaziun sto vegnir concludida, sche l'intent è cuntanschì, sch'il mantegniment è segirà, sche sia facultad è liquidada confurmamain a l'intent e sch'il rendaquint final è vegnì fatg.
 
-f)
+<sup>2</sup> La suprastanza da l'associaziun fixescha en il fegl uffizial dal chantun in ultim termin da 20 dis per annunziar eventualas pretensiuns.
 
-valitaziun
+###### Art. 8 Manar la contabilitad
 
-g)
+<sup>1</sup> Il purtader da l'interpresa è obligà da manar la contabilitad en urden. L'uffizi chantunal da meglieraziun e mesiraziun[^8] po dar las instrucziuns necessarias als organs incumbensads da manar la contabilitad per in urden cunvegnent e survesaivel dal quint e dal deposit dals mussaments.
 
-nova repartiziun
+<sup>2</sup> L'associaziun sto trametter senza vegnir intimada il quint annual ed in exemplar dal rapport da revisiun a l'uffizi chantunal da meglieraziun e mesiraziun, e quai entaifer 3 mais suenter la fin da l'onn da gestiun.
 
-h)
+###### Art. 9 Statuts
 
-termaziun
+<sup>1</sup> Ils statuts reglan l'organisaziun da l'associaziun e las cumpetenzas da ses organs.
 
-i)
+###### Art. 10 Radunanza da l'associaziun
 
-acquist da proprietad
+<sup>1</sup> La radunanza da l'associaziun
 
-k)
+- a) decida davart ils statuts;
+- b) elegia – cun excepziun dal parsura da la cumissiun da stimaziun – ils organs ed als relascha;
+- c) permetta il credit global sin fundament dal project general ed eventuals credits posteriurs;
+- d) approvescha il rapport da la suprastanza da l'associaziun ed il quint;
+- e) approvescha ils princips per la repartiziun dals custs.
 
-repartiziun dals custs
+###### Art. 11 Dretg da votar
 
-l)
+<sup>1</sup> Mintga commember ha il dretg da votar e dispona mo d'ina vusch.
 
-schliaziun da l'interpresa
+<sup>2</sup> Las societads da persunas e las persunas giuridicas dal dretg privat e public han medemamain il dretg da votar ed ina vusch.
 
-Art.
+<sup>3</sup> Ils cumproprietaris han ensemen ina vusch. Els designeschan in represchentant communabel. La medema regulaziun vala er per ils proprietaris communabels.
 
-5
+<sup>4</sup> Las parts da cumproprietad da persunas ch'èn er proprietarias sulettas da bains immobigliars en il territori cumpiglià, na vegnan betg prendidas en consideraziun a la radunanza da decisiun. La totalitad dals cumproprietaris restants dispona d'ina vusch.
 
-Territori cumpiglià
+###### Art. 12 Represchentanza
 
-1 Il territori cumpiglià vegn designà tras in plan sco er tras in register dals proprietaris da bains immobigliars.
-2 Il register sto vegnir actualisà permanentamain.
+<sup>1</sup> Ils commembers ch'èn impedids da cumparair persunalmain pon sa laschar represchentar d'ina persuna abla d'agir, la dond il plainpudair en scrit. La medema persuna na po betg dar giu dapli che duas vuschs. Exceptads da quai èn ils represchentants legals tenor il dretg civil.
 
-Art.
+###### Art. 13 Deliberaziun da la radunanza da l'associaziun
 
-6
+<sup>1</sup> Uschenavant ch'i n'è betg previs auter en la lescha[^9] u en ils statuts, deliberescha la radunanza da l'associaziun sias decisiuns cun la maioritad da las vuschs valaivlas dadas. Sin proposta d'in tschintgavel dals preschents po vegnir decidida ina votaziun per scrutini.
 
-Cumpetenza fin a la fundaziun
+<sup>2</sup> Avant las votaziuns sto vegnir sclerì – cun agid dal register cumpilà per la convocaziun – il dretg da votar dals preschents.
 
-Fin a la fundaziun d'ina associaziun agescha la suprastanza communala.
+###### Art. 14 Suprastanza da l'associaziun
 
-Art.
+<sup>1</sup> La suprastanza da l'associaziun
 
-7
+- a) maina l'interpresa;
+- b) elegia il spezialist responsabel;
+- c) prepara las fatschentas da la radunanza da l'associaziun, convochescha quella e realisescha sias decisiuns;
+- d) maina la contabilitad;
+- e) represchenta l'associaziun vers anora sco er davant autoritads e dretgiras;
+- f) decida davart permissiuns en connex cun il scumond da regruppament;
+- g) propona a l'uffizi chantunal da meglieraziun e mesiraziun[^10] midadas vi dal territori cumpiglià;
+- h) sclerescha il possess vegl ensemen cun il spezialist responsabel e cun l'uffizi dal register funsil;
+- i) fixescha il supplement da la valur commerziala per repartiziuns supplementaras e reducidas;
+- k) fixescha l'import da la deducziun generala;
+- l) fa la nova repartiziun e dispona las eventualas midadas;
+- m) propona a la radunanza da l'associaziun ils princips per la repartiziun dals custs;
+- n) dispona l'entrada en possess;
+- o) regla il mantegniment.
 
-Premissa per la schliaziun
+<sup>2</sup> La suprastanza da l'associaziun decida davart tut las fatschentas che n'èn betg vegnidas surdadas ad in auter organ.
 
-1 La schliaziun d'ina associaziun sto vegnir concludida, sche l'intent è cuntanschì, sch'il mantegniment è segirà, sche sia
+###### Art. 15 Cumissiun da stimaziun
 
-facultad è liquidada confurmamain a l'intent e sch'il rendaquint final è succedì.
-2 La suprastanza da l'associaziun fixescha en il fegl uffizial dal chantun in ultim termin da 20 dis per annunziar
+<sup>1</sup> La cumissiun da stimaziun
 
-eventualas pretensiuns.
-Art.
+- a) fa la valitaziun;
+- b) fixescha ils princips per la repartiziun dals custs da construcziun e da mantegniment, sch'ils participads na pon betg s'accordar da quai;
+- c) fa la repartiziun dals custs;
+- d) maina las tractativas da reconciliaziun e tira las decisiuns da protesta;
+- e) nominescha in protocollist.
 
-8
+###### Art. 16 Nominaziun da la cumissiun da stimaziun
 
-Manar la contabilitad
+<sup>1</sup> Il parsura da la cumissiun da stimaziun vegn numnà dal Departament d'economia publica e fatgs socials, ils ulteriurs dus commembers sco er ils dus substituts da la radunanza da l'associaziun.
 
-1 Il purtader da l'interpresa è obligà da manar la contabilitad en urden. L'uffizi chantunal da meglieraziun e mesiraziun 8
+<sup>2</sup> Ils proprietaris da bains immobigliars participads a l'arrundaziun dal terren e persunas che stattan en ina relaziun d'exclusiun cun quests proprietaris en il senn da la lescha da vischnancas, na dastgan betg far part da la cumissiun da stimaziun. \*
 
-po dar las instrucziuns necessarias als organs incumbensads da manar la contabilitad per in urden cunvegnent e
-survesaivel dal quint e dal deposit dals mussaments.
-2 L'associaziun sto trametter senza vegnir intimada il quint annual ed in exemplar dal rapport da revisiun a l'uffizi
+###### Art. 17 \* Revisurs da quint
 
-chantunal da meglieraziun e mesiraziun, e quai aifer 3 mais suenter la fin da l'onn da gestiun.
-Art.
+<sup>1</sup> Ils revisurs da quint controllan la contabilitad da la suprastanza da l'associaziun e fan in rapport en scrit per la radunanza da l'associaziun. Tranter ils revisiuns da quint ed ils commembers da l'associaziun valan confurm al senn las disposiziuns d'incumpatibilitad da la lescha da vischnancas[^11].
 
-9
+# 2. Arrundaziuns dal terren
 
-Statuts
+## 2.1. PREPARAZIUN
 
-Ils statuts reglan l'organisaziun da l'associaziun e las cumpetenzas da ses organs.
-Art.
+###### Art. 18 \* Convocaziun da la radunanza da decisiun
 
-10
+<sup>1</sup> La convocaziun dals proprietaris da bains immobigliars participads tenor il register sto vegnir fatga il pli tard 30 dis avant la radunanza da decisiun, e quai tras ina brev recumandada u tras in incumbensà cunter quittanza. En l'invit ston vegnir communitgadas la glista da tractandas sco er las prescripziuns davart la decisiun ed il dretg da votar. Spezialmain èsi da render attent ils proprietaris da bains immobigliars – renviond a l'artitgel 703 alinea 1 CCS[^12] – che sch'intgin na fa betg part da la decisiun vala sia absenza sco vusch approvanta.
 
-Radunanza da l'associaziun
+###### Art. 19 \* Exposiziun dal register da votar, di da referenza
 
-La radunanza da l'associaziun
-a)
+<sup>1</sup> Per la decisiun da realisaziun èn decisivas las relaziuns da proprietad che existan il di da l'emprima publicaziun da l'exposiziun dal register da votar. Il register dals proprietaris da bains immobigliars pertutgads (register da votar) sto vegnir exponì publicamain en la vischnanca, e quai durant 30 dis en la moda usitada al lieu. Rectificaziuns vi dal register sto il manader dal register funsil far avant la radunanza da decisiun.
 
-decida davart ils statuts;
+###### Art. 20 \* Exposiziun dal studi da planisaziun
 
-b)
+<sup>1</sup> Per orientaziun sto il studi da planisaziun vegnir exponì per l'invista durant 30 dis en quella vischnanca, sin il territori da la quala sa chatta la part la pli gronda da l'interpresa.
 
-elegia cun excepziun dal parsura da la cumissiun da stimaziun ils organs ed als relascha;
+###### Art. 21 Presidi da la radunanza da decisiun
 
-c)
+<sup>1</sup> Il president da quella vischnanca, sin il territori da la quala sa chatta la part la pli gronda dal territori cumpiglià, presidiescha la radunanza da decisiun; l'actuar respectiv scriva il protocol.
 
-permetta il credit global sin fundament dal project general ed eventuals credits posteriurs;
+###### Art. 22 Statuts ed elecziuns
 
-d)
+<sup>1</sup> Sche la radunanza ha approvà la realisaziun, sto ella
 
-approvescha il rapport da la suprastanza da l'associaziun ed il quint;
+- 1. discutar ed approvar ils statuts;
+- 2. far las elecziuns necessarias, numnadamain:
+  - a) l'elecziun dal president da l'associaziun,
+  - b) l'elecziun da 2 fin 6 commembers da la suprastanza che, sco il president da l'associaziun, na ston betg esser commembers,
+  - c) l'elecziun da 2 commembers e da 2 substituts da la cumissiun da stimaziun,
+  - d) l'elecziun da 2 revisurs da quint e d'in substitut.
 
-e)
+<sup>2</sup> La suprastanza da l'associaziun sa constituescha dal rest sezza.
 
-approvescha ils princips per la repartiziun dals custs.
+###### Art. 23 Communicaziun dal conclus da realisaziun
 
-Art.
+<sup>1</sup> Il president communal sto communitgar en scrit a l'uffizi chantunal da meglieraziun e mesiraziun[^13] ed a la suprastanza da l'associaziun che la decisiun saja vegnida prendida, e quai cun consegnar ils protocols da las radunanzas ed ils statuts.
 
-11
+<sup>2</sup> Suenter che l'associaziun è vegnida fundada surpiglia sia suprastanza la gestiun.
 
-Dretg da votar
+## 2.2. REALISAZIUN
 
-1 Mintga commember ha il dretg da votar e dispona mo d'ina vusch.
-2 Las societads da persunas e las persunas giuridicas dal dretg privat e public han medemamain il dretg da votar ed ina
+###### Art. 24 Tolerar las lavurs necessarias
 
-vusch.
-3 Ils cumproprietaris han ensemen ina vusch. Els designan in represchentant communabel. La medema regulaziun vala
+<sup>1</sup> Ils proprietaris da bains immobigliars ston tolerar, a partir da la decisiun da realisaziun, tut las lavurs ch'èn necessarias per l'arrundaziun dal terren sin lur territori.
 
-er per ils proprietaris communabels.
-4 Las parts da cumproprietad da persunas ch'èn er proprietarias sulettas da bains immobigliars en il territori cumpiglià,
+###### Art. 25 Communicaziun dals uffizis dal register funsil
 
-na vegnan betg prendidas en consideraziun a la radunanza da decisiun. La totalitad dals cumproprietaris restants
-dispona d'ina vusch.
-Art.
+<sup>1</sup> Suenter la decisiun da realisaziun ston ils uffizis dal register funsil communitgar constantamain a l'instanza incumbensada cun la realisaziun:
 
-12
+- a) las midadas da maun fin a la terminaziun da l'interpresa;
+- b) la constituziun da servituts e da grevezzas funsilas fin a l'acquist da proprietad vi dals bains immobigliars furmads da nov.
 
-Represchentanza
+<sup>2</sup> Il tractament en il register funsil dastga vegnir fatg pir suenter il consentiment da l'instanza surmenziunada.
 
-Ils commembers ch'èn impedids da cumparair persunalmain pon sa laschar represchentar d'ina persuna abla d'agir, la
-dond il plainpudair en scrit. La medema persuna na po betg dar giu dapli che duas vuschs. Excepids da quai èn ils
-represchentants legals tenor il dretg civil.
-Art.
+###### Art. 26 Inventarisaziun dal possess vegl
 
-13
+<sup>1</sup> Uschenavant ch'il register funsil federal n'è betg introducì, vegn fixà, cun la publicaziun uffiziala, in termin da 30 dis per annunziar tut las relaziuns giuridicas che n'èn betg inscrittas en il senn da l'artitgel 22 da la lescha da meglieraziun[^14]. En questa publicaziun sto vegnir integrada la remartga che annunzias posteriuras na vegnan betg pli inscrittas.
 
-Deliberaziun da la radunanza da l'associaziun
+###### Art. 27 Dispitas davart il possess vegl
 
-1 Uschenavant ch'i n'è betg previs auter en la lescha 9 u en ils statuts, deliberescha la radunanza da l'associaziun sias
+<sup>1</sup> Las dispitas davart il possess vegl renviadas a la giurisdicziun civila vegnan liquidadas en il senn da las disposiziuns executivas chantunalas tar l'ordinaziun federala concernent il register funsil[^15].
 
-decisiuns cun la maioritad da las vuschs valaivlas dadas. Sin proposta d'in tschintgavel dals preschents po vegnir
-decidida ina votaziun per scrutini.
-2 Avant las votaziuns sto vegnir sclerì – cun agid dal register cumpilà per la convocaziun – il dretg da votar dals
+###### Art. 28 Giavischs dals proprietaris da bains immobigliars
 
-preschents.
-Art.
+<sup>1</sup> Ils proprietaris da bains immobigliars ston survegnir a temp la pussaivladad d'exprimer giavischs areguard la nova repartiziun.
 
-14
+###### Art. 29 Extracts da las actas d'exposiziun
 
-Suprastanza da l'associaziun
+<sup>1</sup> Als proprietaris da bains immobigliars participads ston vegnir tramess, cun mintga avis davart in'exposiziun, er ils extracts essenzials da las actas d'exposiziun.
 
-1 La suprastanza da l'associaziun
+###### Art. 30 Mantegniment
 
-a)
+<sup>1</sup> Il mantegniment dals edifizis e dals stabiliments communabels sto vegnir ordinà tenor princips simpels, e quai per regla per l'entir territori cumpiglià.
 
-maina l'interpresa;
+###### Art. 31 Princips per la repartiziun dals custs
 
-b)
+<sup>1</sup> Per la repartiziun dals custs èn decisivas en emprima lingia l'avertura meglierada, la sminuziun dal dumber da parcellas e la furma dal bain immobigliar.
 
-elegia il spezialist responsabel;
+<sup>2</sup> Sch'i na vegn betg prendì in conclus davart ils princips per la repartiziun dals custs restants e dals custs da mantegniment, fixescha la cumissiun da stimaziun quests princips e suenter la repartiziun dals custs.
 
-c)
+###### Art. 32 Pajaments parzials
 
-prepara las fatschentas da la radunanza da l'associaziun, convochescha quella e realisescha sias decisiuns;
+<sup>1</sup> Al cumenzament da l'interpresa ston ils commembers prestar annualmain pajaments parzials. La suprastanza fixescha lur import.
 
-d)
+<sup>2</sup> Ils pajaments parzials vegnan fixads tenor ils probabels custs restants e daventan pajabels il mument da la facturaziun.
 
-maina la contabilitad;
+<sup>3</sup> Tar midadas da maun en il territori cumpiglià vegnan ils pajaments parzials ch'èn gia vegnids prestads quintads vitiers al nov proprietari dal bain immobigliar.
 
-e)
+###### Art. 33 Termaziun e mesiraziun
 
-represchenta l'associaziun vers anora sco er davant autoritads e dretgiras;
+<sup>1</sup> Suenter l'entrada en vigur da la nova repartiziun vegn termà il possess nov. Alura sto la vischnanca instradar la mesiraziun funsila.
 
-f)
+###### Art. 34 Custs da l'uffizi dal register funsil
 
-decida davart permissiuns en connex cun il scumond da regruppament;
+<sup>1</sup> Ils custs per ils acts da l'uffizi dal register funsil van sin donn e cust da la vischnanca. I n'è betg permess d'incassar taxas.
 
-g)
+###### Art. 35 Protocollaziun
 
-propona a l'uffizi chantunal da meglieraziun e mesiraziun 10 midadas vi dal territori cumpiglià;
+<sup>1</sup> Per far il protocol en la procedura da protesta è responsabel il parsura da la cumissiun da stimaziun. El po consultar in actuar.
 
-h)
+###### Art. 36 Scolaziun dals commembers da la cumissiun da stimaziun
 
-sclerescha il possess vegl ensemen cun il spezialist responsabel e cun l'uffizi dal register funsil;
+<sup>1</sup> Il chantun prepara ils commembers da la cumissiun da stimaziun per lur incumbensa. Ils commembers èn obligads da frequentar ils curs organisads per quest intent.
 
-i)
+# 3. Contribuziuns chantunalas
 
-fixescha il supplement da la valur commerziala per repartiziuns supplementaras e reducidas;
+###### Art. 37 Annunzia per il subvenziunament
 
-k)
+<sup>1</sup> Las dumondas da contribuziun sco er il project general cumplettà cun il rapport e cun il preventiv ston vegnir inoltrads en scrit a l'uffizi cumpetent.
 
-fixescha la summa da la deducziun generala;
+###### Art. 38 Acceptaziun da las cundiziuns da contribuziun
 
-l)
+<sup>1</sup> Entaifer 2 mais dapi la garanzia da contribuziun tras la confederaziun e tras il chantun sto consegnar il petent a l'uffizi cumpetent ina decleraziun en scrit ch'el acceptia las contribuziuns garantidas sco er las cundiziuns e pretensiuns che vegnan premessas per il pajament da las contribuziuns.
 
-fa la nova repartiziun e dispona las eventualas midadas;
+###### Art. 39 Cumenzament da las lavurs da construcziun
 
-m)
+<sup>1</sup> Las lavurs cun dretg da contribuziun dastgan vegnir cumenzadas pir, cur che l'uffizi chantunal cumpetent dat liber l'ovra per la realisaziun tenor il dretg da subvenziuns.
 
-propona a la radunanza da l'associaziun ils princips per la repartiziun dals custs;
+###### Art. 40 Surveglianza dal mantegniment
 
-n)
+<sup>1</sup> L'uffizi chantunal cumpetent surveglia il mantegniment da las meglieraziuns e la cultivaziun dals bains immobigliars meglierads e fa annualmain in rapport a la regenza.
 
-dispona l'entrada en possess;
+<sup>2</sup> Sche las persunas responsablas n'adempleschan betg lur obligaziuns, dat el las ordinaziuns necessarias.
 
-o)
+<sup>3</sup> Sch'er questas ordinaziuns na procuran betg per in mantegniment adequat, ordinescha la regenza – suenter avair tadlà las persunas responsablas – las mesiras substitutivas necessarias, e quai sin donn e cust dals pertutgads.
 
-regla il mantegniment.
+###### Art. 41 Utilisaziun per in auter intent
 
-2 La suprastanza da l'associaziun decida davart tut las fatschentas che n'èn betg vegnidas surdadas ad in auter organ.
+<sup>1</sup> Il departament da l'intern e da l'economia publica[^16] permetta las utilisaziuns per in auter intent ch'èn admissiblas en il rom dal dretg federal e fixescha l'import da las contribuziuns che ston vegnir restituidas.
 
-Art.
+<sup>2</sup> Ils donns ch'èn vegnids chaschunads da l'utilisaziun per in auter intent vi d'edifizis e vi da stabiliments communabels ston vegnir indemnisads.
 
-15
+<sup>3</sup> Ils uffizis dal register funsil annunzian a l'uffizi chantunal da meglieraziun e mesiraziun[^17] tut las midadas da maun da bains immobigliars, tar ils quals è menziunada l'obligaziun da restituziun tar in'alienaziun cun gudogn.
 
-Cumissiun da stimaziun
+###### Art. 41a \*…
 
-La cumissiun da stimaziun
-a)
+# 4. Disposiziuns finalas
 
-fa la valitaziun;
+###### Art. 42 Entrada en vigur, aboliziun dal dretg vertent
 
-b)
+<sup>1</sup> Questa ordinaziun entra en vigur ensemen cun la lescha da meglieraziun dal chantun Grischun[^18]. Il medem mument vegn abolida l'ordinaziun executiva tar la lescha da meglieraziun dals 28 da november 1956.
 
-fixescha ils princips per la repartiziun dals custs da construcziun e da mantegniment, sch'ils participads na pon betg
-s'accordar da quai;
+###### Art. 43 Disposiziuns executivas
 
-c)
+<sup>1</sup> La regenza relascha las disposiziuns executivas necessarias.[^19]
 
-fa la repartiziun dals custs;
+Tabella da las modificaziuns - tenor conclus
 
-d)
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 19-11-1980 | 01-07-1981 | relasch | emprima versiun | - |
+| 31-08-2006 | 01-01-2007 | Art. 18 | revisiun totala | 2006, 5023 |
+| 31-08-2006 | 01-01-2007 | Art. 19 | revisiun totala | 2006, 5023 |
+| 31-08-2006 | 01-01-2007 | Art. 20 | revisiun totala | 2006, 5023 |
+| 31-08-2006 | 01-01-2007 | Art. 41a | aboliziun | 2006, 5023 |
+| 06-12-2006 | 01-04-2007 | Art. 16 al. 2 | midada | 2007, 1029 |
+| 06-12-2006 | 01-04-2007 | Art. 17 | revisiun totala | 2007, 1029 |
 
-maina las tractativas da reconciliaziun e tira las decisiuns da protesta;
+Tabella da las modificaziuns - tenor element
 
-e)
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 19-11-1980 | 01-07-1981 | emprima versiun | - |
+| Art. 16 al. 2 | 06-12-2006 | 01-04-2007 | midada | 2007, 1029 |
+| Art. 17 | 06-12-2006 | 01-04-2007 | revisiun totala | 2007, 1029 |
+| Art. 18 | 31-08-2006 | 01-01-2007 | revisiun totala | 2006, 5023 |
+| Art. 19 | 31-08-2006 | 01-01-2007 | revisiun totala | 2006, 5023 |
+| Art. 20 | 31-08-2006 | 01-01-2007 | revisiun totala | 2006, 5023 |
+| Art. 41a | 31-08-2006 | 01-01-2007 | aboliziun | 2006, 5023 |
 
-nominescha in protocollist.
-
-Art.
-
-16
-
-Nominaziun da la cumissiun da stimaziun
-
-1 Il parsura da la cumissiun da stimaziun vegn designà dal departament da l'intern e da l'economia publica, ils ulteriurs
-
-dus commembers sco er ils dus substituts da la radunanza da l'associaziun.
-2 Ils proprietaris da bains immobigliars participads a l'arrundaziun dal terren na dastgan – tenor las disposiziuns
-
-d'exclusiun da la lescha da vischnancas – betg esser sezs commembers da la cumissiun da stimaziun e na dastgan betg
-esser parents u quinads dals commembers da quella.
-Art.
-
-17
-
-Revisurs da quint
-
-Ils revisurs da quint examineschan la contabilitad da la suprastanza da l'associaziun e fan in rapport en scrit per la
-radunanza da l'associaziun. Tenor las disposiziuns d'incumpatibilitad da la lescha da vischnancas 11 na dastgan els
-betg esser parents dals commembers da la suprastanza.
-II.
-
-Arrundaziuns dal terren
-
-1.
-
-PREPARAZIUN
-
-Art.
-
-18
-
-Convocaziun da la radunanza da decisiun
-
-La convocaziun dals proprietaris da bains immobigliars participads tenor il register sto succeder il pli tard 20 dis avant la
-radunanza da decisiun tras ina brev recumandada u tras in incumbensà cunter quittanza. En l'invitaziun ston vegnir
-communitgadas la glista da tractandas sco er las prescripziuns davart la deliberaziun ed il dretg da votar. Spezialmain
-èsi da render attent ils proprietaris da bains immobigliars – rinviond a l'artitgel 703 alinea 1 CCS 12 – che sch'intgin na fa
-betg part da la decisiun vala sia absenza sco vusch approvanta.
-Art.
-
-19
-
-Exposiziun dal register da votar, di da referenza
-
-Per la decisiun da realisaziun èn decisivas las relaziuns da proprietad ch'existan il di da l'emprima publicaziun da
-l'exposiziun dal register da votar. Il register dals proprietaris da bains immobigliars pertutgads (register da votar) sto
-vegnir exponì publicamain en la vischnanca, e quai durant 20 dis en la moda usitada al lieu. Rectificaziuns vi dal register
-sto il manader dal register funsil far avant la radunanza da decisiun.
-Art.
-
-20
-
-Exposiziun dal studi da planisaziun
-
-Per orientaziun sto il studi da planisaziun vegnir exponì per l'invista durant 20 dis en quella vischnanca, sin il territori da
-la quala sa chatta la part la pli gronda da l'interpresa.
-Art.
-
-21
-
-Presidi da la radunanza da decisiun
-
-Il president da quella vischnanca, sin il territori da la quala sa chatta la part la pli gronda dal territori cumpiglià,
-presidiescha la radunanza da decisiun; l'actuar communal scriva il protocol.
-Art.
-
-22
-
-Statuts ed elecziuns
-
-1 Sche la radunanza ha approvà la realisaziun, sto ella
-
-1.
-
-discutar ed approvar ils statuts;
-
-2.
-
-far las elecziuns necessarias, numnadamain:
-a)
-
-l'elecziun dal president da l'associaziun,
-
-b)
-
-l'elecziun da 2–6 commembers da la suprastanza che, sco il president da l'associaziun, na ston betg esser
-commembers,
-
-c)
-
-l'elecziun da 2 commembers e da 2 substituts da la cumissiun da stimaziun,
-
-d)
-
-l'elecziun da 2 revisurs da quint e d'in substitut.
-
-2 La suprastanza da l'associaziun sa constituescha dal rest sezza.
-
-Art.
-
-23
-
-Communicaziun dal conclus da realisaziun
-
-1 Il president communal sto communitgar en scrit a l'uffizi chantunal da meglieraziun e mesiraziun 13 ed a la suprastanza
-
-da l'associaziun ch'il conclus saja vegnì deliberà, e quai cun la consegna dals protocols da las radunanzas e dals
-statuts.
-2 Suenter che l'associaziun è vegnida fundada surpiglia sia suprastanza la gestiun.
-
-2.
-Art.
-
-REALISAZIUN
-24
-
-Tolerar las lavurs necessarias
-
-Ils proprietaris da bains immobigliars ston tolerar, a partir dal conclus da realisaziun, tut las lavurs ch'èn necessarias per
-l'arrundaziun dal terren sin lur territori.
-Art.
-
-25
-
-Communicaziun dals uffizis dal register funsil
-
-1 Suenter il conclus da realisaziun ston ils uffizis dal register funsil communitgar constantamain a l'instanza
-
-incumbensada cun la realisaziun:
-a)
-
-las midadas da maun fin a la terminaziun da l'interpresa;
-
-b)
-
-la constituziun da servituts e da grevezzas funsilas fin a l'acquist da proprietad vi dals bains immobigliars furmads
-da nov.
-
-2 Il tractament en il register funsil dastga succeder pir suenter il consentiment da l'instanza surmenziunada.
-
-Art.
-
-26
-
-Inventari dal possess vegl
-
-Uschenavant ch'il register funsil federal n'è betg introducì, vegn fixà, cun la publicaziun uffiziala, in termin da 30 dis per
-annunziar tut las relaziuns giuridicas che n'èn betg inscrittas en il senn da l'artitgel 22 da la lescha da meglieraziun 14 .
-En questa publicaziun sto vegnir integrà il rinviament ch'annunzias posteriuras na vegnan betg pli inscrittas.
-Art.
-
-27
-
-Dispitas davart il possess vegl
-
-Las dispitas davart il possess vegl rinviadas a la giurisdicziun civila vegnan liquidadas en il senn da las disposiziuns
-executivas chantunalas tar l'ordinaziun federala concernent il register funsil 15 .
-Art.
-
-28
-
-Giavischs dals proprietaris da bains immobigliars
-
-Ils proprietaris da bains immobigliars ston survegnir a temp la pussaivladad d'exprimer giavischs areguard la nova
-repartiziun.
-Art.
-
-29
-
-Extracts da las actas d'exposiziun
-
-Als proprietaris da bains immobigliars participads ston vegnir tramess, cun mintga avis davart l'exposiziun, er ils extracts
-essenzials da las actas d'exposiziun.
-Art.
-
-30
-
-Mantegniment
-
-Il mantegniment dals edifizis e stabiliments communabels sto vegnir ordinà tenor princips simpels per regla per l'entir
-territori cumpiglià.
-Art.
-
-31
-
-Princips per la repartiziun dals custs
-
-1 Per la repartiziun dals custs èn decisivas en emprima lingia l'avertura meglierada, la sminuziun dal dumber da parcellas
-
-e la furma dal bain immobigliar.
-2 Sch'i na vegn betg prendì in conclus davart ils princips per la repartiziun dals custs restants e dals custs da
-
-mantegniment, fixescha la cumissiun da stimaziun quests princips e finalmain la repartiziun dals custs.
-Art.
-
-32
-
-Pajaments parzials
-
-1 Al cumenzament da l'interpresa ston ils commembers prestar annualmain pajaments parzials. La suprastanza fixescha
-
-lur summa.
-2 Ils pajaments parzials vegnan fixads tenor ils probabels custs restants e daventan pajabels il mument da la facturaziun.
-3 Tar midadas da maun en il territori cumpiglià vegnan ils pajaments parzials ch'èn gia vegnids prestads quintads vitiers
-
-al nov proprietari dal bain immobigliar.
-Art.
-
-33
-
-Termaziun e mesiraziun
-
-Suenter l'entrada en vigur da la nova repartiziun vegn termà il possess nov. Alura sto la vischnanca instradar la
-mesiraziun funsila.
-Art.
-
-34
-
-Custs da l'uffizi dal register funsil
-
-Ils custs per ils acts da l'uffizi dal register funsil van sin donn e cust da la vischnanca. I n'è betg permess d'incassar
-taxas.
-Art.
-
-35
-
-Manar protocol
-
-Per manar protocol en la procedura da protesta è responsabel il parsura da la cumissiun da stimaziun. El po consultar in
-actuar.
-Art.
-
-36
-
-Scolaziun dals commembers da la cumissiun da stimaziun
-
-Il chantun prepara ils commembers da la cumissiun da stimaziun per lur incumbensa. Ils commembers èn obligads da
-frequentar ils curs organisads per quest intent.
-III.
-Art.
-
-Contribuziuns chantunalas
-37
-
-Annunzia per il subvenziunament
-
-Las dumondas da contribuziun sco er il project general cumplettà cun il rapport e cun il preventiv ston vegnir inoltrads en
-scrit a l'uffizi cumpetent.
-Art.
-
-38
-
-Acceptaziun da las cundiziuns da contribuziun
-
-Aifer 2 mais dapi la garanzia da contribuziun tras la confederaziun ed il chantun sto consegnar il petent a l'uffizi
-cumpetent ina decleraziun en scrit ch'el acceptia las contribuziuns garantidas sco er las cundiziuns e pretensiuns
-premessas per il pajament da las contribuziuns.
-Art.
-
-39
-
-Cumenzament da las lavurs da construcziun
-
-Las lavurs cun dretg da contribuziun dastgan vegnir cumenzadas pir, cur che l'uffizi chantunal cumpetent dat liber l'ovra
-
-per la realisaziun tenor il dretg da subvenziun.
-Art.
-
-40
-
-Surveglianza dal mantegniment
-
-1 L'uffizi chantunal cumpetent surveglia il mantegniment da las meglieraziuns e la cultivaziun dals bains immobigliars
-
-meglierads e fa annualmain in rapport a la regenza.
-2 Sche las persunas responsablas n'adempleschan betg lur obligaziuns, dat el las ordinaziuns necessarias.
-3 Sch'er questas ordinaziuns na procuran per in mantegniment adequat, ordinescha la regenza – suenter avair tadlà las
-
-persunas responsablas – las mesiras substitutivas necessarias, e quai sin donn e cust dals pertutgads.
-Art.
-
-41
-
-Utilisaziun per in auter intent
-
-1 Il departament da l'intern e da l'economia publica 16 permetta las utilisaziuns per in auter intent ch'èn admissiblas en il
-
-rom dal dretg federal e fixescha la summa da las contribuziuns che ston vegnir restituidas.
-2 Ils donns ch'èn vegnids chaschunads da l'utilisaziun per in auter intent vi d'edifizis e stabiliments communabels ston
-
-vegnir indemnisads.
-3 Ils uffizis dal register fusil annunzian a l'uffizi chantunal da meglieraziun e mesiraziun 17 tut las midadas da maun da
-
-bains immobigliars, tar ils quals è menziunada l'obligaziun da restituziun tar in'alienaziun cun gudogn.
-Art.
-
-41a 18
-
-Meds legals
-
-Cunter disposiziuns dal departament da l'intern e da l'economia publica 19 pon ins recurrer tenor l'artitgel 41 tar la
-dretgira administrativa.
-IV.
-
-Disposiziuns finalas
-
-Art.
-
-42
-
-Entrada en vigur, aboliziun dal dretg vertent
-
-Questa ordinaziun entra en vigur ensemen cun la lescha da meglieraziun dal chantun Grischun 20 . Il medem mument
-vegn abolida l'ordinaziun executiva tar la lescha da meglieraziun dals 28 da november 1956.
-Art.
-
-43
-
-Disposiziuns executivas
-
-La regenza relascha las disposiziuns executivas 21 necessarias.
-annotaziun finala
-1
-
-DG 915.100
-
-2
-
-M dals 30 da zercladur 1980, 169; PCG 1980/81, 205 (emprima lectura); PCG 1980/81, 449, 456, 511 (segunda lectura)
-
-3
-
-ussa departament d'economia publica e fatgs socials
-
-4
-
-ussa uffizi d'agricultura e da geoinfurmaziun
-
-5
-
-ussa uffizi d'agricultura e da geoinfurmaziun
-
-6
-
-ussa uffizi d'agricultura e da geoinfurmaziun
-
-7
-
-DG 915.100
-
-8
-
-ussa uffizi d'agricultura e da geoinfurmaziun
-
-9
-
-DG 915.100
-
-10
-
-ussa uffizi d'agricultura e da geoinfurmaziun
-
-11
-
-DG 175.050
-
-12
-
-CS 210
-
-13
-
-ussa uffizi d'agricultura e da geoinfurmaziun
-
-14
-
-DG 915.100
-
-15
-
-DG 217.100
-
-16
-
-ussa departament d'economia publica e fatgs socials
-
-17
-
-ussa uffizi d'agricultura e da geoinfurmaziun
-
-18
-
-integraziun tenor la revisiun tras l'art. 1 cifra 27 OCG davart l'adattaziun da decrets dal cussegl grond a l'art. 6 cifra 1
-
-CEDU ed a l'art. 98a OG; CUL 1995, 3424
-19
-
-ussa departament d'economia publica e fatgs socials
-
-20
-
-messa en vigur cun CR dals 15 da zercladur 1981 per il 1. da fanadur 1981
-
-21
-
-betg anc relaschadadas
+[^1]: DG 915.100
+[^2]: M dals 30 da zercladur 1980, 169; PCG 1980/81, 205, (1. lectura); PCG 1980/81, 449, 456, 511 (2. lectura)
+[^3]: ussa departament d'economia publica e fatgs socials
+[^4]: ussa uffizi d'agricultura e da geoinfurmaziun
+[^5]: ussa uffizi d'agricultura e da geoinfurmaziun
+[^6]: ussa uffizi d'agricultura e da geoinfurmaziun
+[^7]: DG 915.100
+[^8]: ussa uffizi d'agricultura e da geoinfurmaziun
+[^9]: DG 915.100
+[^10]: ussa uffizi d'agricultura e da geoinfurmaziun
+[^11]: DG 175.050
+[^12]: CS 210
+[^13]: ussa uffizi d'agricultura e da geoinfurmaziun
+[^14]: DG 915.100
+[^15]: DG 217.100
+[^16]: ussa departament d'economia publica e fatgs socials
+[^17]: ussa uffizi d'agricultura e da geoinfurmaziun
+[^18]: messa en vigur cun CR dals 15 da zercladur 1981 per il 1. da fanadur 1981
+[^19]: betg anc relaschadas
