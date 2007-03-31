@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/466"
 title: "Ordonnance du 18 mai 2005 sur la protection contre les substances et les préparations dangereuses (Ordonnance sur les produits chimiques, OChim)"
 short: "OChim"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/466/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-466-20060101-fr-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/466/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-466-20070401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ les préparations dangereuses
 813.11
 
 (Ordonnance sur les produits chimiques, OChim)
-du 18 mai 2005 (Etat le 23 août 2005)
+du 18 mai 2005 (Etat le 1er avril 2007)
 
 Le Conseil fédéral suisse,
 vu la loi du 15 décembre 2000 sur les produits chimiques (LChim)1,
@@ -84,8 +84,10 @@ Produits chimiques
 3 La présente ordonnance s’applique aux substances et préparations radioactives
 
 pour autant qu’il ne s’agisse pas d’effets imputables à la radioactivité de ces substances et préparations.
-4 Les art. 7 à 10, 13 à 15 et 95 de la présente ordonnance s’appliquent aux produits
-cosmétiques pour autant qu’il s’agisse des intérêts de la protection de l’environnement et de la classification ou de l’évaluation des substances et préparations.
+4 Seuls les art. 7 à 10, 13 à 15 et 95 de la présente ordonnance s’appliquent aux
+
+cosmétiques et pour autant qu’il s’agisse des intérêts de la protection de
+l’environnement et de la classification ou de l’évaluation des substances et préparations.7
 5 La présente ordonnance ne s’applique pas:
 
 a.
@@ -102,72 +104,85 @@ c.
 aux substances et préparations se présentant sous forme de produits finis
 destinés au consommateur final et appartenant aux catégories suivantes:
 1. les denrées alimentaires au sens de l’art. 3 de la loi du 9 octobre 1992
-sur les denrées alimentaires7,
+sur les denrées alimentaires8,
 2. les médicaments au sens de l’art. 4, al. 1, let. a, et les dispositifs médicaux au sens de l’art. 4, al. 1, let. b, de la loi du 15 décembre 2000 sur
-les produits thérapeutiques8,
+les produits thérapeutiques9,
 3. les aliments pour animaux au sens de l’art. 2, al. 1, de l’ordonnance du
-26 mai 1999 sur les aliments pour animaux9;
+26 mai 1999 sur les aliments pour animaux10;
 
 d.
 
 aux armes au sens de l’art. 4, al. 1, et aux munitions au sens de l’art. 4, al. 4,
-de la loi du 20 juin 1997 sur les armes10;
+de la loi du 20 juin 1997 sur les armes11;
 
 e.
 
 aux substances, aux préparations et aux objets considérés comme déchets au
 sens de l’art. 7, al. 6, LPE.
 
+6 Seul l’art. 49 s’applique aux substances et préparations importées et exportées
+
+après modification de leur étiquetage.12
 Art. 2
 
 Définitions
 
 1 A titre de précision par rapport à la LChim, on entend par:
 
+a.
+
 7
 8
 9
 10
+11
+12
 
 2
-
-a.
 
 substance: tout élément chimique et ses composés, à l’état naturel ou obtenus par procédé de production, y compris tout additif nécessaire pour préserver la stabilité du produit et toute impureté dérivant du procédé, à
 l’exception de tout solvant qui peut être séparé sans affecter la stabilité de la
 substance ni modifier sa composition;
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+RS 817.0
+RS 812.21
+RS 916.307
+RS 514.54
+Introduit par le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+
+Ordonnance
 
 b.
+
+813.11
 
 préparation: tout composé, mélange ou solution constitué de deux substances ou plus (composants); est également qualifié de préparation tout produit
 dont l’usage prévu entraîne la libération ou l’extraction des substances ou
 des préparations qu’il contient;
 
-RS 817.0
-RS 812.21
-RS 916.307
-RS 514.54
-
-Ordonnance
-
-c.
-
-813.11
-
-fabricant: toute personne physique ou morale ayant son domicile, son siège
-social ou une succursale en Suisse et qui, à titre professionnel ou commercial, fabrique, produit ou importe des substances, des préparations ou des
-objets; est également réputé fabricant quiconque se procure en Suisse des
-substances, des préparations ou des objets et qui, à titre professionnel ou
-commercial, les remet sans en modifier la composition, sous un autre nom
-commercial ou pour un usage différent; si une personne fait fabriquer en
-Suisse une substance, une préparation ou un objet par un tiers, elle est réputée fabricant à part entière si elle a son domicile ou son siège social en
-Suisse.
-
+c.13 fabricant:
+1. toute personne physique ou morale ayant son domicile, son siège social
+ou une succursale en Suisse et qui, à titre professionnel ou commercial,
+fabrique, produit ou importe des substances, des préparations ou des
+objets,
+2. est également réputé fabricant quiconque se procure en Suisse des substances, des préparations ou des objets et qui les remet à titre commercial, sans en modifier la composition:
+– sous son propre nom sans indication du nom du fabricant
+d’origine,
+– sous son propre nom commercial,
+– dans un emballage différent de celui prévu par le fabricant
+d’origine,
+– pour un usage différent;
+3. si une personne fait fabriquer en Suisse une substance, une préparation
+ou un objet par un tiers, elle est réputée fabricant à part entière si elle a
+son domicile, son siège social ou une succursale en Suisse.
 2 En outre, on entend par:
 
-11
+13
+14
 
-12
+15
 
 a.
 
@@ -180,7 +195,7 @@ tel les préparations au sens de l’al. 1, let. b;
 b.
 
 substance existante: toute substance figurant dans l’Inventaire européen des
-produits chimiques commercialisés, du 15 juin 199011 (EINECS)12;
+produits chimiques commercialisés, du 15 juin 199014 (EINECS)15;
 
 c.
 
@@ -191,25 +206,8 @@ moins trois unités monomères liées par liaison covalente à au moins
 une autre unité monomère ou une autre substance réactive, et
 2. contenant de moins qu’une simple majorité pondérale de molécules de
 même poids moléculaire; ces molécules doivent former une gamme de
-poids moléculaires au sein de laquelle les différences de poids moléculaire sont essentiellement attribuables à la différence dans le nombre
-d’unités monomères; au sens de la présente définition, on entend par
-unité monomère la forme réagie d’un monomère dans un polymère;
-
-d.
-
-produit intermédiaire: toute substance fabriquée et utilisée exclusivement
-pour des procédés de transformation chimique durant lesquels elle est transformée en une ou plusieurs substances chimiques;
-
-e.
-
-produit secondaire: toute substance qui se forme par transformation chimique ou biochimique durant le stockage, l’emploi ou l’élimination d’une
-substance ou d’une préparation;
-
-f.
-
-classification: classement des substances selon les propriétés dangereuses
-définies aux art. 4 à 6 et mention des risques particuliers (phrases R) selon
-l’annexe 1, ch. 2.1 et 2.2;
+poids moléculaires au sein de laquelle les différences de poids molécuNouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
 JOCE no C 146 A du 15.6.1990, rectifié par la Communication 2002/C 54/08 (JOCE
 no C 54 du 1.3.2002). L’Inventaire EINECS peut être commandé contre facture ou
 consulté gratuitement auprès de l’organe de réception des notifications pour les produits
@@ -222,6 +220,22 @@ European inventory of existing commercial chemical substances.
 813.11
 
 Produits chimiques
+
+laire sont essentiellement attribuables à la différence dans le nombre
+d’unités monomères; au sens de la présente définition, on entend par
+unité monomère la forme réagie d’un monomère dans un polymère;
+d.16 produit intermédiaire: toute substance fabriquée et utilisée exclusivement
+pour des procédés de transformation chimique durant lesquels elle est transformée en une ou plusieurs autres substances;
+e.
+
+produit secondaire: toute substance qui se forme par transformation chimique ou biochimique durant le stockage, l’emploi ou l’élimination d’une
+substance ou d’une préparation;
+
+f.
+
+classification: classement des substances selon les propriétés dangereuses
+définies aux art. 4 à 6 et mention des risques particuliers (phrases R) selon
+l’annexe 1, ch. 2.1 et 2.2;
 
 g.
 
@@ -253,18 +267,32 @@ Sont réputées dangereuses les substances et préparations qui présentent l’
 propriétés mentionnées aux art. 4 à 6 et spécifiées en détail dans l’annexe VI de la
 Directive 67/548/CEE du Conseil, du 27 juin 1967, concernant le rapprochement des
 dispositions législatives, réglementaires et administratives relatives à la classification, l’emballage et l’étiquetage des substances dangereuses (Directive
-67/548/CEE)13.
+67/548/CEE)17.
+
+16
+17
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+JOCE no L 196 du 16.8.1967, p. 1; modifiée en dernier lieu par la Directive 2004/73/CE
+(JOCE no L 152 du 30.4.2004, p. 1, rectifiée par JOCE no L 216 du 16.6.2004, p. 3 et
+JOCE no 236 du 7.7.2004, p. 18) . Les actes communautaires mentionnés dans la présente
+ordonnance peuvent être commandés contre facture ou consultés gratuitement auprès de
+l’organe de réception des notifications pour les produits chimiques, 3003 Berne;
+ils peuvent également être consultés à l’adresse suivante: www.cheminfo.ch.
+
+813.11
+
+Ordonnance
+
 Art. 4
 
 Propriétés physico-chimiques dangereuses
 
 Sont réputées présenter des propriétés physico-chimiques dangereuses les substances
 et préparations qui ont l’une des propriétés suivantes:
-
-13
-
-4
-
 a.
 
 explosibles: substances et préparations qui, même sans intervention d’oxygène atmosphérique, peuvent présenter une réaction exothermique avec
@@ -279,17 +307,6 @@ c.
 
 extrêmement inflammables: substances et préparations ayant un point
 d’éclair extrêmement bas et un point d’ébullition bas, ou dont les gaz, à température et pression ambiantes, sont inflammables à l’air;
-
-JOCE no L 196 du 16.8.1967, p. 1; modifiée en dernier lieu par la Directive 2004/73/CE
-(JOCE no L 152 du 30.4.2004, p. 1, rectifiée par JOCE no L 216 du 16.6.2004, p. 3 et
-JOCE no 236 du 7.7.2004, p. 18) . Les actes communautaires mentionnés dans la présente
-ordonnance peuvent être commandés contre facture ou consultés gratuitement auprès de
-l’organe de réception des notifications pour les produits chimiques, 3003 Berne;
-ils peuvent également être consultés à l’adresse suivante: www.cheminfo.ch.
-
-813.11
-
-Ordonnance
 
 d.
 
@@ -334,6 +351,12 @@ d.
 corrosives: substances et préparations qui, en contact avec des tissus vivants,
 peuvent exercer une action destructive sur ces derniers;
 
+5
+
+813.11
+
+Produits chimiques
+
 e.
 
 irritantes: substances et préparations non corrosives qui, par contact immédiat, prolongé ou répété avec la peau ou les muqueuses, peuvent provoquer
@@ -355,12 +378,7 @@ h.
 mutagènes: substances et préparations qui, par inhalation, ingestion ou pénétration cutanée, peuvent provoquer des défauts génétiques héréditaires ou en
 augmenter la fréquence;
 
-5
-
-813.11
 i.
-
-Produits chimiques
 
 toxiques pour la reproduction: substances et préparations qui, par inhalation,
 ingestion ou pénétration cutanée, peuvent produire ou augmenter la fréquence d’effets nocifs non héréditaires dans la progéniture ou porter atteinte
@@ -385,12 +403,24 @@ Obligations fondamentales
 Art. 7
 1 En vertu du contrôle autonome instauré par les art. 5 LChim et 26 LPE, le fabricant
 doit évaluer si les substances ou préparations peuvent mettre en danger la vie ou la
-santé humaines ou l’environnement. Il doit les classer, les emballer, les étiqueter et,
-le cas échéant, établir une fiche de données de sécurité, conformément aux dispositions de la présente ordonnance.
+santé humaines ou l’environnement. Il doit les classer, les emballer, les étiqueter et
+établir une fiche de données de sécurité conformément aux dispositions de la présente ordonnance .18
 2 Dans le cas d’objets contenant des substances dangereuses (composants dange-
 
 reux), le fabricant doit, en vertu du contrôle autonome instauré par l’art. 26 LPE,
 évaluer si les composants dangereux peuvent mettre en danger l’environnement ou
+
+18
+
+6
+
+Nouvelle teneur de la phrase selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 821).
+
+813.11
+
+Ordonnance
+
 indirectement l’être humain lorsque lesdits objets sont employés conformément à
 l’usage prévu ou à l’usage prévisible, ou lorsqu’ils sont éliminés conformément aux
 prescriptions en la matière.
@@ -413,13 +443,6 @@ Classification
 1 Le fabricant doit classer selon les critères fixés à l’annexe VI de la Directive
 
 67/548/CEE les substances qui ne font pas l’objet d’une classification officielle.
-
-6
-
-813.11
-
-Ordonnance
-
 2 La classification doit s’appuyer:
 
 a.
@@ -444,8 +467,8 @@ de certaines substances définies ainsi que leur étiquetage. Il peut par ailleu
 applicables les classifications européennes.
 2 L’Office fédéral de la santé publique (OFSP) peut, d’entente avec l’Office fédéral
 
-de l’environnement, des forêts et du paysage (OFEFP) et avec le Secrétariat d’Etat à
-l’économie (seco), procéder à la mise à jour des classifications européennes déclarées applicables.
+de l’environnement (OFEV)19 et avec le Secrétariat d’Etat à l’économie (SECO),
+procéder à la mise à jour des classifications européennes déclarées applicables.
 
 Section 3
 
@@ -457,8 +480,18 @@ Classification
 
 Le fabricant doit classer les préparations en fonction:
 a.
+19
 
 de leurs propriétés physico-chimiques dangereuses;
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette modification dans tout le présent texte.
+
+7
+
+813.11
+
+Produits chimiques
 
 b.
 
@@ -491,13 +524,6 @@ autre classification.
 4 La classification en fonction des propriétés physico-chimiques dangereuses n’est
 
 pas requise:
-
-7
-
-813.11
-
-Produits chimiques
-
 a.
 
 lorsque la préparation se compose exclusivement de substances qui ne sont
@@ -517,18 +543,32 @@ Classification en fonction des propriétés dangereuses pour la santé
 la classer à l’aide de la méthode de calcul décrite à l’annexe II de la Directive
 1999/45/CE du Parlement européen et du Conseil, du 31 mai 1999, concernant le
 rapprochement des dispositions législatives, réglementaires et administratives des
-Etats membres relatives à la classification, à l’emballage et à l’étiquetage des préparations dangereuses (Directive 1999/45/CE)14.
+Etats membres relatives à la classification, à l’emballage et à l’étiquetage des préparations dangereuses (Directive 1999/45/CE)20.
 2 La classification peut également être établie sur la base de résultats d’essais:
 
-a.
-
-pour autant qu’il ne s’agisse pas de propriétés cancérogènes, mutagènes ou
-toxiques pour la reproduction, et
-
+a.21 pour autant qu’il ne s’agisse pas de propriétés cancérogènes, mutagènes ou
+toxiques pour la reproduction;
 b.
+
+20
+
+21
+
+8
 
 pour autant qu’on puisse démontrer que la méthode de calcul visée à l’al. 1
 n’est pas appropriée pour classer la préparation, ou
+
+JOCE no L 200 du 30.7.1999, p. 1; modifiée en dernier lieu par la Directive 2006/8/CE
+(JOCE no L 19 du 24.01.2006, p. 12).*
+* Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 821).
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 821).
+
+813.11
+
+Ordonnance
 
 c.
 
@@ -566,17 +606,6 @@ la méthode de calcul visée à l’al. 1, que les propriétés dangereuses pour
 surestimées ou sous-estimées par rapport aux interactions entre les substances
 entrant dans la composition de la préparation, il y a lieu de tenir compte de ces
 interactions lors de la classification.
-14
-
-8
-
-JOCE no L 200 du 30.7.1999, p. 1; modifiée en dernier lieu par la Directive 2001/60/CE
-(JOCE no L 226 du 22.8.2001, p. 5).
-
-813.11
-
-Ordonnance
-
 Art. 13
 
 Classification en fonction des propriétés dangereuses
@@ -605,6 +634,13 @@ Si une préparation est classée à l’aide de la méthode de calcul, seuls doi
 en compte les composants dangereux pour la santé et les composants dangereux
 pour l’environnement dont la concentration dépasse les seuils fixés à l’art. 3, al. 3,
 de la Directive 1999/45/CE.
+
+9
+
+813.11
+
+Produits chimiques
+
 Art. 15
 
 Reclassification en fonction des propriétés dangereuses pour la santé
@@ -642,16 +678,13 @@ Le fabricant d’une nouvelle substance ou son représentant exclusif doit notif
 ladite nouvelle substance à l’organe de réception des notifications avant sa première
 mise sur le marché, en tant que telle ou contenue dans une préparation ou dans un
 objet dont l’emploi peut en entraîner la libération.
-9
-
-813.11
 Art. 17
-
-Produits chimiques
 
 Exceptions
 
 1 La notification n’est pas requise:
+
+10
 
 a.
 
@@ -677,6 +710,10 @@ pour les substances mises sur le marché par un fabricant:
 2. en quantités strictement limitées auxdites fins, et
 3. au plus pendant deux ans;
 
+813.11
+
+Ordonnance
+
 e.
 
 pour les substances qui sont exclusivement employées comme matières premières, principes actifs ou additifs dans les denrées alimentaires, les produits
@@ -694,7 +731,7 @@ pour les produits intermédiaires.
 
 vertu de l’al. 1, peut mettre en danger l’être humain ou l’environnement, l’organe de
 réception des notifications exige du fabricant, à la demande d’un organe d’évaluation, la présentation de rapports d’essais répondant à des exigences définies, qui ne
-doivent pas aller au-delà du dossier technique visé à l’art. 19, let. a ou d.
+doivent pas aller au-delà du dossier technique visé à l’art. 19, al. 1, let. a ou d. 22
 Art. 18
 
 Forme et contenu de la notification
@@ -706,7 +743,8 @@ Les données et les documents accompagnant la notification peuvent être rédig�
 anglais en lieu et place d’une des langues officielles et présentés sous forme imprimée ou électronique.
 2 Elle doit comporter les données et les documents suivants:
 
-10
+22
+23
 
 a.
 
@@ -717,16 +755,8 @@ b.
 en sus, si le notifiant est représentant exclusif:
 1. les nom et adresse du fabricant étranger,
 2. une procuration du fabricant étranger attestant qu’il a désigné le notifiant à titre de représentant exclusif,
-
-813.11
-
-Ordonnance
-
-3.
-4.
-
-les noms et adresses des importateurs représentés,
-les quantités annuelles que chaque importateur entend importer;
+3. les noms et adresses des importateurs représentés,
+4. les quantités annuelles que chaque importateur entend importer;
 
 c.
 
@@ -750,14 +780,21 @@ que le notifiant puisse se les procurer à des conditions raisonnables;
 
 g.
 
-une confirmation officielle attestant que la substance est autorisée sur le
-marché européen dans les cas où le notifiant exporte la substance dans
-l’Union européenne (UE) ou qu’il se procure une substance déjà notifiée
-dans l’UE auprès d’un fabricant étranger;
+...23
 
 h.
 
 une proposition de classification et d’étiquetage de la substance;
+
+Nouvelle teneur de la fin de la phrase selon le ch. I de l’O du 28 fév. 2007, en vigueur
+depuis le 1er avril 2007 (RO 2007 821).
+Abrogée par le ch. I de l’O du 28 fév. 2007, avec effet au 1er avril 2007 (RO 2007 821).
+
+11
+
+813.11
+
+Produits chimiques
 
 i.
 
@@ -773,11 +810,12 @@ le cas échéant, un rapport sur l’évaluation conformément à l’art. 7, al
 disponibles concernant les risques d’exposition et les effets nocifs de la substance
 sur l’être humain et l’environnement, dans la mesure où ces aspects ne sont pas déjà
 traités dans le dossier technique.
-Art. 19
+Art. 1924
 
 Dossier technique
 
-Selon la quantité annuelle totale de substance mise sur le marché en Suisse et dans
+1 Selon la quantité annuelle totale de substance mise sur le marché en Suisse et dans
+
 l’EEE par le fabricant suisse ou, en cas d’importation, par le fabricant étranger, le
 dossier technique doit comporter:
 a.
@@ -798,11 +836,18 @@ d.
 pour les polymères soumis à notification: les données mentionnées à
 l’annexe VII D de la Directive 67/548/CEE.
 
-11
+2 Lors de la première notification d’une nouvelle substance, l’organe de réception
 
-813.11
+des notifications peut, d’entente avec les organes d’évaluation, accepter un résumé
+du dossier technique si le notifiant est en mesure de prouver:
+a.
 
-Produits chimiques
+que la durée de protection des données est échue dans l’UE; et
+
+b.
+
+que l’identité de la substance ainsi que la teneur et l’identité des impuretés
+sont identiques à celles de la substance déjà notifiée dans l’UE.
 
 Section 2
 Recours aux dossiers de notifiants précédents et protection des données
@@ -813,6 +858,11 @@ Recours aux données de notifiants précédents
 1 L’organe de réception des notifications renonce aux données du notifiant et recourt
 
 aux données d’un notifiant précédent:
+
+24
+
+12
+
 a.
 
 lorsque le notifiant produit une lettre d’accès d’un notifiant précédent prouvant que celui-ci consent à ce que l’organe de réception des notifications se
@@ -821,6 +871,13 @@ réfère à ses données, ou
 b.
 
 lorsque la durée de protection des données est expirée.
+
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 821).
+
+813.11
+
+Ordonnance
 
 2 Le notifiant ne peut en aucun cas se référer aux données d’un notifiant précédent
 
@@ -875,12 +932,6 @@ Recours aux résultats d’essais précédents sur des vertébrés
 d’essais précédents sur des vertébrés, il signale au notifiant dans quelle mesure ces
 données permettent d’éviter de nouveaux essais sur des vertébrés pour la notification
 envisagée.
-12
-
-813.11
-
-Ordonnance
-
 2 Si ces résultats proviennent d’essais effectués par des notifiants précédents et que
 
 ces données sont encore protégées, l’organe de réception des notifications prend les
@@ -898,6 +949,13 @@ il communique au nouveau notifiant l’adresse des notifiants précédents.
 3 Les notifiants précédents peuvent s’opposer dans les 30 jours à la réutilisation
 
 immédiate de leurs données et demander que l’accès à ces données soit reporté.
+
+13
+
+813.11
+
+Produits chimiques
+
 4 Si aucune demande de report n’est déposée, l’organe de réception des notifications
 
 émet une décision validant la réutilisation des données.
@@ -945,12 +1003,6 @@ le nombre de notifiants ayant droit à une indemnité.
 tions d’interdire la mise sur le marché de la substance jusqu’à ce que le nouveau
 requérant leur ait versé l’indemnité due.
 
-13
-
-813.11
-
-Produits chimiques
-
 Section 3
 Déclaration des nouvelles substances destinées à la recherche et
 au développement de production
@@ -963,6 +1015,13 @@ l’art. 17, al. 1, let. d, ou son représentant exclusif, est tenu de déclarer
 réception des notifications ladite substance, en tant que telle ou contenue dans une
 préparation ou dans un objet dont l’utilisation peut en entraîner la libération, avant
 sa première mise sur le marché.
+
+14
+
+813.11
+
+Ordonnance
+
 Art. 26
 
 Forme et contenu de la déclaration
@@ -991,10 +1050,7 @@ d.
 
 l’usage prévu;
 
-e.
-
-la quantité annuelle de substance que le fabricant entend mettre sur le marché;
-
+e.25 la quantité annuelle de substance que le fabricant entend mettre sur le marché en Suisse;
 f.
 
 la classification et l’étiquetage prévus;
@@ -1015,12 +1071,6 @@ toxiques pour la reproduction, il y a lieu de déclarer, outre les données vis�
 l’al. 2, les méthodes et précautions recommandées conformément à l’annexe VII A,
 ch. 2.3 à 2.5, de la Directive 67/548/CEE.
 
-14
-
-813.11
-
-Ordonnance
-
 Section 4
 Procédure s’appliquant aux notifications et aux déclarations
 Art. 27
@@ -1033,6 +1083,18 @@ exclusif la date de réception de la notification ou de la déclaration.
 2 Si le dossier de notification ou de déclaration ne présente pas de lacunes manifes-
 
 tes, l’organe de réception des notifications le transmet aux organes d’évaluation.
+
+25
+
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 821).
+
+15
+
+813.11
+
+Produits chimiques
+
 Art. 28
 
 Examen du dossier de notification ou de déclaration
@@ -1080,12 +1142,6 @@ accepte par voie de décision la notification ou la déclaration si, après exam
 dossier s’avère complet et suffisant pour l’évaluation des dangers et des risques liés
 à la substance en question.
 
-15
-
-813.11
-
-Produits chimiques
-
 Section 5
 
 Autorisation de mise sur le marché
@@ -1110,14 +1166,21 @@ si l’organe de réception des notifications n’a pas émis d’avis dans les
 2 Le délai prévu à l’al. 1, let. b, est ramené à 30 jours si les documents suivants ont
 
 été présentés:
+
+16
+
+813.11
+
+Ordonnance
+
 a.
 
-une attestation officielle confirmant que la substance est autorisée dans l’UE
-(art. 18, al. 2, let. g), ou
+une attestation officielle confirmant que la substance est autorisée dans
+l’UE; ou
 
 b.
 
-un dossier technique au sens de l’art. 19, let. b ou c.
+un dossier technique au sens de l’art. 19, al. 1, let. b ou c.26
 
 Art. 32
 
@@ -1158,19 +1221,29 @@ Exigences
 être réalisés:
 a.
 
-16
-
 selon les méthodes d’essai définies à l’annexe V de la Directive
 67/548/CEE, ou
 
+b.27 selon les Lignes directrices de l’Organisation de coopération et de développement économiques (OCDE) pour les essais de produits chimiques, de janvier 2007 (lignes directrices de l’OCDE pour les essais)28.
+
+26
+27
+28
+
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 821).
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 821).
+OECD Guidelines for the Testing of Chemicals, janvier 2007. Ces lignes directrices
+peuvent être commandées contre facture ou consultées gratuitement auprès de l’Organe
+de réception des notifications pour les produits chimiques, 3003 Berne; elles peuvent
+également être consultées à l’adresse suivante: www.cheminfo.ch.
+
+17
+
 813.11
 
-Ordonnance
-
-b.
-
-selon les Lignes directrices de l’Organisation de coopération et de développement économiques (OCDE) pour les essais de produits chimiques, de
-novembre 2004 (lignes directrices de l’OCDE pour les essais)15.
+Produits chimiques
 
 2 D’autres méthodes d’essai peuvent être appliquées si, pour un essai donné, aucune
 
@@ -1191,7 +1264,7 @@ cas d’essai sur des animaux.
 4 Les essais doivent être réalisés en conformité avec les principes de bonnes prati-
 
 ques de laboratoire (BPL) conformément à l’ordonnance du 18 mai 2005 sur les
-bonnes pratiques de laboratoire16. Font exception:
+bonnes pratiques de laboratoire29. Font exception:
 a.
 
 les essais cliniques, et
@@ -1222,9 +1295,9 @@ tions dangereuses qu’ils contiennent ne puissent présenter aucun risque pour 
 humain ou l’environnement du fait du stockage, de l’entreposage ou du transport.
 2 Les emballages doivent en particulier satisfaire aux exigences suivantes:
 
-15
+29
 
-16
+18
 
 a.
 
@@ -1233,18 +1306,6 @@ ils doivent être fabriqués et constitués de manière à empêcher toute dépe
 b.
 
 ils ne doivent pas se détériorer par réaction avec le contenu;
-
-OECD Guidelines for the Testing of Chemicals, novembre 2004. Ces lignes directrices
-peuvent être commandées contre facture ou consultées gratuitement auprès de l’Organe
-de réception des notifications pour les produits chimiques, 3003 Berne; elles peuvent
-également être consultées à l’adresse suivante: www.cheminfo.ch.
-RS 813.112.1
-
-17
-
-813.11
-
-Produits chimiques
 
 c.
 
@@ -1256,11 +1317,16 @@ d.
 ils doivent résister de manière fiable aux contraintes prévisibles du fait de
 leur manutention; ils doivent en particulier être pourvus de fermetures résistantes.
 
+RS 813.112.1
+
+813.11
+
+Ordonnance
+
 3 Les exigences stipulées aux al. 1 et 2 sont considérées comme remplies lorsque
 
-l’emballage intérieur répond aux exigences de la présente ordonnance et que
-l’emballage extérieur est conforme aux dispositions régissant le transport par voie
-postale, ferrée, routière, aérienne, navigable et par conduite.
+l’emballage est conforme aux dispositions régissant les transports par voie postale,
+ferrée, routière, aérienne, navigable et par conduite.30
 Art. 36
 
 Conception des emballages
@@ -1277,16 +1343,15 @@ qu’ils ne puissent induire le consommateur en erreur;
 
 c.
 
-qu’ils ne puissent être confondus avec des denrées alimentaires, des produits
-cosmétiques, des produits thérapeutiques ou des aliments pour animaux.
+qu’ils ne puissent être confondus avec des denrées alimentaires, des cosmétiques31, des produits thérapeutiques ou des aliments pour animaux.
 
 Art. 37
 
 Dispositions particulières
 
-1 Les emballages de substances et de préparations accessibles au grand public doi-
+1 Les récipients contenant des substances et des préparations accessibles au grand
 
-vent être munis d’une fermeture de sécurité pour enfants:
+public doivent être munis d’une fermeture de sécurité pour enfants:32
 a.
 
 lorsqu’il s’agit de substances ou de préparations étiquetées «toxique» ou
@@ -1300,43 +1365,57 @@ que tout autre récipient muni d’un dispositif scellé de pulvérisation;
 c.
 
 lorsqu’il s’agit de préparations présentant une teneur en méthanol égale ou
-supérieure à 3 % (no CAS17 67-56-1), ou une teneur en dichlorométhane
+supérieure à 3 % (no CAS33 67-56-1), ou une teneur en dichlorométhane
 égale ou supérieure à 1 % (no CAS 75-09-2).
 
-2 Les emballages de substances et de préparations accessibles au grand public et éti-
+2 Les récipients contenant des substances et des préparations accessibles au grand
 
-quetées «toxique», «nocif», «corrosif», «extrêmement inflammable» ou «facilement
-inflammable» doivent porter une indication de danger décelable au toucher. Font
-exception les générateurs d’aérosol étiquetés seulement «extrêmement inflammable»
-ou «facilement inflammable».
+public et étiquetées «toxique», «nocif», «corrosif», «extrêmement inflammable» ou
+«facilement inflammable» doivent porter une indication de danger décelable au
+toucher. Font exception les générateurs d’aérosol étiquetés seulement «extrêmement
+inflammable» ou «facilement inflammable».34
 3 Les caractéristiques techniques des fermetures de sécurité pour enfants et des indi-
 
 cations de danger décelables au toucher doivent être conformes à l’annexe IX de la
 Directive 67/548/CEE.
 
-17
+30
+31
 
-18
+32
+33
+34
 
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 821).
+Nouvelle expression selon le ch. I al. 1 de l’O du 28 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 821). Il a été tenu compte de cette modification dans tout le
+présent texte.
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 821).
 Numéro fixé par le Chemical Abstract Service (CAS) pour simplifier l’identification de
 la substance.
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 821).
+
+19
 
 813.11
 
-Ordonnance
+Produits chimiques
 
 4 Les générateurs d’aérosol qui ne tombent pas sous le coup de la loi du 9 octobre
 
-1992 sur les denrées alimentaires18 sont régis, en sus des dispositions de la présente
-ordonnance, par les ch. 2.2 et 2.3 de l’annexe de la Directive 75/324/CEE du
-Conseil, du 20 mai 1975, concernant le rapprochement des législations des Etats
-membres relatives aux générateurs aérosols19.
+1992 sur les denrées alimentaires35 sont régis, en sus des dispositions de la présente
+ordonnance, par les art. 1 et 2 ainsi que par les ch. 2.1, 3, 4, 5 et 6 de l’annexe de la
+Directive 75/324/CEE du Conseil, du 20 mai 1975, concernant le rapprochement des
+législations des États membres relatives aux générateurs aérosols36.37
 Art. 38
 
 Exceptions
 
 Les art. 35 à 37 ne s’appliquent pas aux explosifs ni aux engins pyrotechniques au
-sens de la loi du 25 mars 1977 sur les explosifs20, à l’exception des engins pyrotechniques destinés à produire des substances toxiques sous forme de gaz, de brouillard
+sens de la loi du 25 mars 1977 sur les explosifs38, à l’exception des engins pyrotechniques destinés à produire des substances toxiques sous forme de gaz, de brouillard
 ou de mélanges pulvérulents.
 
 Section 2
@@ -1369,8 +1448,11 @@ Etiquetage des substances et des préparations dangereuses
 
 des données visées à l’art. 39:
 
-18
-19
+35
+36
+37
+38
+
 20
 
 a.
@@ -1397,16 +1479,16 @@ l’annexe 1, ch. 4;
 
 RS 817.0
 JOCE no L 147 du 9.6.1975, p. 40; modifiée en dernier lieu par la Directive 94/1/CE
-(JOCE no L 023 du 28.1.1994, p. 28).
+(JOCE no L 23 du 28.1.1994, p. 28).
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 821).
 RS 941.41
-
-19
 
 813.11
 
-Produits chimiques
+Ordonnance
 
-le no CE21 lorsqu’il s’agit de substances faisant l’objet d’une classification
+le no CE39 lorsqu’il s’agit de substances faisant l’objet d’une classification
 officielle.
 
 f.
@@ -1423,24 +1505,24 @@ b.
 à une nomenclature internationale reconnue lorsqu’il s’agit de substances ne
 faisant pas l’objet d’une classification officielle.
 
-Art. 41
+Art. 4140
 
-Etiquetage des nouvelles substances non encore testées
-complètement
+Etiquetage des nouvelles substances non encore
+complètement testées
 
 Les substances notifiées et accompagnées d’un dossier technique conformément à
-l’art. 19, let. b ou c, ainsi que les substances non soumises à notification en vertu de
-l’art. 17, al. 1, let. a à d, f et g, doivent porter en sus la mention suivante: «Attention:
-substance non encore testée complètement» tant que le dossier technique visé à
-l’art. 19, let. a, n’a pas encore été établi.
-Art. 42
+l’art. 19, al. 1, let. b ou c, ainsi que les substances non soumises à notification en
+vertu de l’art. 17, al. 1, let. a à d, f et g, doivent porter en sus la mention suivante:
+«Attention: substance non encore complètement testée» tant que le dossier technique
+visé à l’art. 19, al.1, let. a, n’a pas encore été établi.
+Art. 4241
 
-Etiquetage des préparations qui contiennent des substances
-non encore testées complètement
+Etiquetage des préparations qui contiennent des nouvelles substances
+non encore complètement testées
 
 Les préparations qui contiennent plus de 1 % d’une substance devant être étiquetée
-conformément à l’art. 41 doivent porter en sus la mention suivante: «Attention, cette
-préparation contient une substance non encore testée complètement».
+conformément à l’art. 41 doivent porter en sus la mention suivante: «Attention –
+Cette préparation contient une substance qui n’a pas encore été complètement testée».
 Art. 43
 
 Protection de la composition d’une préparation
@@ -1454,9 +1536,10 @@ dispositions de l’annexe VI, partie B, de la Directive 1999/45/CE, soit sous u
 exprimant les principaux groupes fonctionnels, soit sous un nom substitutif, pour
 autant que la substance soit étiquetée:
 
-21
-
-20
+39
+40
+41
+42
 
 a.
 
@@ -1464,9 +1547,24 @@ a.
 
 b.
 
-«irritant» et, simultanément, «explosible», «comburant», «facilement
-inflammable», «inflammable», «extrêmement inflammable» ou «dangereux
-pour l’environnement», sauf en cas de mention de la phrase R 41;
+«irritant» et, simultanément, «explosif42», «comburant», «facilement inflammable», «inflammable», «extrêmement inflammable» ou «dangereux pour
+l’environnement», sauf en cas de mention de la phrase R 41;
+
+Numéro fixé par la Commission CE pour toutes les substances anciennement ou
+nouvellement enregistrées.
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 821).
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 821).
+Nouvelle expression selon le ch. I al. 4 de l’O du 28 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 821). Il a été tenu compte de cette modification dans tout le
+présent texte.
+
+21
+
+813.11
+
+Produits chimiques
 
 c.
 
@@ -1474,14 +1572,8 @@ c.
 
 d.
 
-«nocif» et, simultanément, «explosible», «comburant», «facilement inflammable», «inflammable», «extrêmement inflammable», «irritant» ou «dangereux pour l’environnement».
-
-Numéro fixé par la Commission CE pour toutes les substances anciennement ou
-nouvellement enregistrées.
-
-813.11
-
-Ordonnance
+«nocif» et, simultanément, «explosif», «comburant», «facilement inflammable», «inflammable», «extrêmement inflammable», «irritant» ou «dangereux
+pour l’environnement».
 
 2 Si le fabricant entend mettre la composition d’une préparation sous protection, il
 
@@ -1559,36 +1651,76 @@ Etiquetage facultatif
 
 les dangers pour l’environnement et les mesures de protection visées à l’annexe 1,
 ch. 7, sur les emballages des substances, des préparations ou des objets.
+22
+
+813.11
+
+Ordonnance
+
 2 Si l’annexe 1, ch. 7, impose un pictogramme défini, le fabricant n’a pas le droit
 
 d’en faire figurer un autre, à moins qu’il ne démontre que celui-ci est usuel sur le
 plan international.
-
-21
-
-813.11
 Art. 47
-
-Produits chimiques
 
 Exécution de l’étiquetage
 
-1 L’étiquetage doit figurer sur l’emballage même ou sur une étiquette solidaire de
+1 L’étiquetage doit figurer sur tous les emballages, ou sur des étiquettes solidaires
 
-l’emballage; il doit être formulé dans au moins deux langues officielles et être clairement visible, facilement lisible et indélébile.
+desdits emballages; il doit être formulé dans au moins deux langues officielles et être
+clairement visible, facilement lisible et indélébile.43
+1bis L’organe de réception des notifications peut, d’entente avec les organes
+d’évaluation, accorder des dérogations pour certains produits ou groupes de produits, sur demande dûment motivée, lorsque ces derniers sont remis en si petite
+quantité qu’ils ne présentent aucun risque pour l’être humain ou l’environnement.
+L’organe de réception des notifications établit une liste des exceptions admises et la
+tient à disposition du public.44
 2 Les spécifications d’exécution sont réglées en détail par les dispositions de
 l’annexe 1, ch. 6.
-3 Le fabricant peut étiqueter une substance ou une préparation dans une seule langue
+3 Une substance ou une préparation peut être étiquetée dans une seule langue officielle ou en anglais pour la remise à un consommateur final industriel, d’entente
+avec celui-ci.45
 
-officielle pour la remise à un consommateur final industriel, d’entente avec celui-ci.
-Art. 48
+Art. 4846
 
 Emballage intérieur et emballage extérieur
 
-Les dispositions des art. 39 à 47 sont considérées comme remplies lorsque
-l’emballage intérieur répond aux exigences de la présente ordonnance et que
-l’emballage extérieur est conforme aux dispositions régissant le transport par voie
-postale, ferrée, routière, aérienne, navigable et par conduite.
+1 Les dispositions des art. 39 à 47 sont considérées comme remplies:
+
+a.
+
+si l’emballage extérieur est conforme aux dispositions régissant les transports par voie postale, ferrée, routière, aérienne, navigable et par conduite; et
+
+b.
+
+si les emballages intérieurs sont étiquetés conformément aux art. 39 à 47
+avant ou immédiatement après l’enlèvement de l’emballage extérieur. La
+responsabilité de l’emballage et de l’étiquetage incombe au fabricant.
+
+2 En cas d’emballage unique, les symboles et les indications de danger peuvent être
+
+omis si les prescriptions d’étiquetage visées à l’al. 1, let. a, sont respectées. Font
+exception, dans le cas des préparations, le symbole N et l’indication «dangereux
+pour l’environnement» s’ils ne figurent pas en tant que tel sur l’étiquette.
+
+43
+44
+45
+46
+
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 821).
+Introduit par le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 821).
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 821).
+
+23
+
+813.11
+
+Produits chimiques
+
 Art. 49
 
 Etiquetage des substances et des préparations destinées
@@ -1615,31 +1747,36 @@ les mesures de protection correspondantes.
 pays d’importation, dans la mesure où cela est raisonnablement réalisable. Dans les
 autres cas, il y a lieu de choisir la langue étrangère la plus répandue dans le pays
 d’importation.
-Art. 50
+Art. 5047
 
 Exceptions
 
-Les prescriptions d’étiquetage ne s’appliquent pas:
+1 Les art. 39 à 49 ne s’appliquent pas aux explosifs ni aux engins pyrotechniques
 
-22
+(art. 38), à l’exception des engins pyrotechniques destinés à produire des substances
+toxiques sous forme de gaz, de brouillard ou de mélanges pulvérulents.
+2 Les art. 40 à 42 ne s’appliquent pas aux substances et préparations dangereuses
 
+mentionnées ci-après pour autant qu’elles soient mises sur le marché sous une forme
+n’entraînant aucun risque pour la santé humaine – que ce soit par inhalation, par
+ingestion ou par contact avec la peau – ou pour les eaux:
 a.
 
-aux explosifs ni aux engins pyrotechniques (art. 38), à l’exception des engins
-pyrotechniques destinés à produire des substances toxiques sous forme de
-gaz, de brouillard ou de mélanges pulvérulents;
+les métaux massifs;
 
 b.
 
-aux métaux massifs, aux alliages ni aux préparations qui contiennent des
-polymères ou des élastomères, pour autant qu’ils soient mis sur le marché
-sous une forme n’entraînant aucun risque ni pour la santé humaine – que ce
-soit par inhalation, par ingestion ou par contact avec la peau –, ni pour les
-eaux.
+les alliages;
 
-813.11
+c.
 
-Ordonnance
+les préparations qui contiennent des polymères ou des élastomères.
+
+3 Pour les substances et les préparations classées nocives en raison du danger en cas
+
+d’aspiration, il n’est pas nécessaire de les étiqueter nocif avec la phrase R 65 si elles
+sont mises sur le marché sous forme d’aérosols ou dans des récipients munis d’un
+dispositif scellé de pulvérisation.
 
 Section 3
 
@@ -1652,6 +1789,18 @@ But
 La fiche de données de sécurité vise à renseigner les personnes qui, à titre professionnel ou commercial, utilisent des substances ou des préparations, afin qu’elles
 puissent prendre les mesures qui s’imposent sur le plan de la protection de la santé,
 de la sécurité au travail et de la protection de l’environnement.
+
+47
+
+24
+
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 821).
+
+813.11
+
+Ordonnance
+
 Art. 52
 
 Obligation d’établir une fiche de données de sécurité
@@ -1672,7 +1821,7 @@ préparations non gazeuses, et ≥ 0,2 % volume pour les préparations gazeuses:
 du 8 juin 2000, relative à l’établissement de valeurs limites d’exposition
 professionnelle de caractère indicatif, fixe une valeur limite d’exposition professionnelle, en application de la Directive 98/24/CE du Conseil
 concernant la protection de la santé et de la sécurité des travailleurs
-contre les risques liés à des agents chimiques sur le lieu de travail22.
+contre les risques liés à des agents chimiques sur le lieu de travail48.
 
 Art. 53
 
@@ -1693,8 +1842,6 @@ visées à l’art. 52 à des personnes qui les utilisent à titre professionnel
 doit remettre à celles-ci une fiche de données de sécurité.
 2 La fiche de données de sécurité doit être délivrée:
 
-22
-
 a.
 
 pour les substances et les préparations dangereuses: au plus tard lors de la
@@ -1704,14 +1851,6 @@ b.
 
 pour les préparations au sens de l’art. 52, let. b: sur demande lors de la
 remise.
-
-JOCE no L 142 du 16.6.2000, p. 47.
-
-23
-
-813.11
-
-Produits chimiques
 
 3 Si la remise de substances ou de préparations s’effectue par le biais du commerce
 
@@ -1724,7 +1863,16 @@ d’entente entre les deux parties.
 5 La fiche de données de sécurité est remise sous forme imprimée ou, d’entente entre
 
 les deux parties, sous forme électronique.
+48
+
+JOCE no L 142 du 16.6.2000, p. 47.
+
+25
+
+813.11
 Art. 55
+
+Produits chimiques
 
 Obligation de remise ultérieure
 
@@ -1755,9 +1903,6 @@ Réévaluation des substances, des préparations et des objets
 Le fabricant doit procéder à une nouvelle évaluation des substances, préparations et
 objets contenant des composants dangereux, ou compléter leur évaluation et, le cas
 échéant, procéder à leur reclassification:
-
-24
-
 a.
 
 lorsqu’ils sont destinés à être remis à d’autres fins;
@@ -1782,10 +1927,6 @@ lorsque les risques qu’ils représentent pour l’être humain ou l’environn
 doivent être réévalués à la lumière de la pratique, de nouvelles informations
 ou de nouveaux acquis.
 
-813.11
-
-Ordonnance
-
 Art. 58
 
 Mise à jour et conservation du dossier d’évaluation
@@ -1798,6 +1939,11 @@ l’environnement, aussi longtemps qu’il met sur le marché la substance, la p
 
 servi à l’évaluation et à la classification, y compris les résultats correspondants, pendant au moins dix ans après la dernière mise sur le marché. Il devra conserver les
 échantillons et les spécimens aussi longtemps que leur état en permet une évaluation.
+26
+
+813.11
+
+Ordonnance
 
 Chapitre 2
 Informations et rapports d’essais complémentaires concernant
@@ -1842,21 +1988,9 @@ f.
 s’il modifie la composition de la substance au sens du ch. 1.3 des annexes
 VII A, VII B ou VII C de la Directive 67/548/CEE;
 
-g.
-
-s’il établit ou fait établir, pour la substance en question, des rapports d’essais
-allant au-delà du dossier technique visé à l’art. 19;
-
-h.
-
-s’il est en mesure de se procurer, à des conditions raisonnables, d’autres rapports d’essais allant au-delà du dossier technique visé à l’art. 19.
-
-25
-
-813.11
-
-Produits chimiques
-
+g.49 s’il établit ou fait établir, pour la substance en question, des rapports d’essais
+allant au-delà du dossier technique visé à l’art. 19, al. 1;
+h.50 s’il est en mesure de se procurer, à des conditions raisonnables, d’autres rapports d’essais allant au-delà du dossier technique visé à l’art. 19, al. 1.
 2 Le représentant exclusif doit veiller à disposer de données à jour, en particulier en
 
 ce qui concerne les quantités de substance importées annuellement par les importateurs qu’il représente.
@@ -1864,7 +1998,21 @@ ce qui concerne les quantités de substance importées annuellement par les impo
 
 nouvelle substance doivent informer celui-ci des quantités de substance importées
 annuellement.
+
+49
+50
+
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 821).
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 821).
+
+27
+
+813.11
 Art. 60
+
+Produits chimiques
 
 Données et rapports d’essais complémentaires
 
@@ -1921,7 +2069,8 @@ marché la substance considérée.
 suffisante, l’organe de réception des notifications exige du notifiant, à la demande
 d’un organe d’évaluation, des renseignements ou des essais supplémentaires pour la
 substance considérée ou ses produits secondaires.
-26
+
+28
 
 813.11
 
@@ -1959,19 +2108,21 @@ Le fabricant d’une nouvelle substance classée très toxique, toxique, cancér
 mutagène ou toxique pour la reproduction et qui n’est pas soumise à notification en
 vertu de l’art. 17 doit la communiquer à l’organe de réception des notifications dans
 les trois mois après la première mise sur le marché.
-Art. 63
+Art. 6351
 
 Obligation de communiquer les préparations non dangereuses
 
 Le fabricant d’une préparation classée non dangereuse qui doit être accompagnée
 d’une fiche de données de sécurité et qui est accessible au grand public doit le communiquer à l’organe de réception des notifications dans un délai de six mois après la
-première mise sur le marché, s’il est prévisible que cette substance sera mise sur le
+première mise sur le marché, s’il est prévisible que cette préparation sera mise sur le
 marché en quantité supérieure à 100 kg par an.
 Art. 64
 
 Contenu de la communication
 
 1 La communication doit comporter les données suivantes:
+
+51
 
 a.
 
@@ -1990,19 +2141,22 @@ c.
 pour les préparations dangereuses au sens de l’art. 61 et les préparations non
 dangereuses au sens de l’art. 63:
 1. le nom commercial,
-2. les données relatives aux composants, conformément aux dispositions
-s’appliquant à la fiche de données de sécurité,
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 821).
 
-27
+29
 
 813.11
 
 Produits chimiques
 
+2.
 3.
 4.
 5.
 
+les données relatives aux composants, conformément aux dispositions
+s’appliquant à la fiche de données de sécurité,
 la classification et l’étiquetage,
 l’usage prévu,
 l’état physique.
@@ -2010,7 +2164,8 @@ l’état physique.
 2 S’agissant des préparations qui ont été notifiées ou déclarées avant l’entrée en
 
 vigueur de la présente ordonnance et conformément aux dispositions de l’ancien
-droit, il suffit de communiquer l’étiquetage et la quantité annuelle mise sur le marché selon les catégories définies à l’art. 65, al. 4.
+droit, il suffit de communiquer l’étiquetage et la quantité annuelle qu’il est prévu de
+mettre sur le marché selon les catégories définies à l’art. 65, al. 4.52
 Art. 65
 
 Communication élargie
@@ -2052,8 +2207,16 @@ dans l’une des langues officielles ou en anglais.
 2 Les informations et données complémentaires visées à l’art. 65, al. 2 à 4, doivent
 
 être transmises:
+52
 
-28
+30
+
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 821).
+
+813.11
+
+Ordonnance
 
 a.
 
@@ -2062,10 +2225,6 @@ sous forme imprimée ou électronique;
 b.
 
 dans l’une des langues officielles ou en anglais.
-
-813.11
-
-Ordonnance
 
 Art. 67
 
@@ -2093,22 +2252,13 @@ lorsqu’une demande de protection pour la composition d’une préparation a
 
 b.
 
-lorsque les données ont été transmises à l’organe de réception des notifications au moyen:
-1. de la fiche technique relative aux composants des lessives (annexe 2.1,
-ch. 5, de l’ordonnance du 18 mai 2005 sur la réduction des risques liés
-aux produits chimiques (ORRChim)23, ou
-2. de la fiche technique relative aux composants des produits de nettoyage
-(annexe 2.2, ch. 5, ORRChim).
+...53
 
 Art. 69
 
 Exceptions à l’obligation de communiquer
 
 Ne sont pas soumis au régime de la communication au sens du présent chapitre:
-
-23
-24
-
 a.
 
 les substances et préparations exclusivement classées facilement inflammables ou inflammables;
@@ -2122,26 +2272,44 @@ c.
 les substances et préparations exclusivement destinées à la recherche et au
 développement;
 
-d.
-
-les substances qui servent exclusivement de produits de base, de principes
-actifs ou d’additifs pour les denrées alimentaires, les produits thérapeutiques
-et les aliments pour animaux;
-
+d.54 les substances et préparations employées exclusivement pour les denrées
+alimentaires, les produits thérapeutiques ou les aliments pour animaux;
 e.
 
 les engrais qui doivent être autorisés par l’Office fédéral de l’agriculture
 (OFAG) ou annoncés à l’OFAG, en vertu de l’ordonnance du 10 janvier
-2001 sur les engrais24.
+2001 sur les engrais55;
 
-RS 814.81
+f.56 les explosifs et engins pyrotechniques qui sont soumis à une autorisation
+selon l’ordonnance du 27 novembre 2000 sur les explosifs57;
+
+53
+54
+55
+56
+57
+
+Abrogée par le ch. I de l’O du 28 fév. 2007, avec effet au 1er avril 2007 (RO 2007 821).
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 821).
 RS 916.171
+Introduite par le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+RS 914.411
 
-29
+31
 
 813.11
 
 Produits chimiques
+
+g.58 les substances acquises en Suisse;
+h.59 les préparations acquises en Suisse et remises dans un emballage différent de
+celui prévu par le fabricant d’origine, pour autant que:
+1. le nom commercial, la composition et l’usage prévu ne soient pas modifiés, et que
+2. le nom du fabricant d’origine soit également mentionné;
+i.60 les mélanges gazeux composés exclusivement de gaz ayant fait l’objet d’une
+communication.
 
 Titre 4
 Chapitre 1
@@ -2185,6 +2353,24 @@ leurs biocénoses et leurs biotopes ne soient pas menacés inutilement.
 3 La dispersion directe de préparations dans l’environnement n’est admise que pour
 
 les usages prévus par le fabricant.
+
+58
+59
+60
+
+32
+
+Introduite par le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+Introduite par le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+Introduite par le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+
+813.11
+
+Ordonnance
+
 Art. 72
 
 Entreposage
@@ -2204,12 +2390,22 @@ tions en quantités susceptibles de mettre en danger l’être humain ou l’env
 5 Les substances et préparations susceptibles d’interagir en provoquant des réactions
 
 dangereuses doivent être entreposées séparément les unes des autres.
+6 Les substances et préparations dangereuses qui ne sont pas destinées à être remises
 
-30
+à titre commercial, ne peuvent être transvasées et entreposées que dans des récipients conformes aux exigences suivantes:
+a.
 
-813.11
+leurs emballages ne doivent pas pouvoir être confondus avec des emballages
+de denrées alimentaires, de cosmétiques, de produits thérapeutiques ou
+d’aliments pour animaux;
 
-Ordonnance
+b.
+
+le nom de la substance ou de la préparation doit figurer sur l’étiquetage; et
+
+c.
+
+les caractéristiques de l’emballage doivent être conformes à l’art. 35.61
 
 Art. 73
 
@@ -2229,6 +2425,18 @@ tés cantonales d’exécution le nom de la personne de contact pour les produit
 2 Le DFI règle l’obligation d’annoncer stipulée à l’al. 1. Il fixe la forme et le contenu
 
 de l’annonce.
+
+61
+
+Introduit par le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+
+33
+
+813.11
+
+Produits chimiques
+
 3 Il fixe les exigences auxquelles la personne de contact pour les produits chimiques
 
 doit satisfaire, notamment en ce qui concerne les qualifications requises tant au
@@ -2246,8 +2454,7 @@ usage ni une élimination non conforme.
 
 «inoffensif pour les eaux» ne peuvent être utilisés en publicité que s’ils sont simultanément explicités.
 3 Toute personne qui fait de la publicité pour des substances ou des préparations
-dangereuses doit indiquer leurs propriétés dangereuses de manière compréhensible
-et clairement lisible ou audible.
+dangereuses que le grand public a la possibilité d’acheter sans avoir vu préalablement l’étiquetage doit indiquer leurs propriétés dangereuses de manière compréhensible et clairement lisible ou audible.62
 
 Chapitre 2
 Utilisation de substances et de préparations
@@ -2257,52 +2464,69 @@ Art. 76
 Substances et préparations particulièrement dangereuses
 
 Sont réputées particulièrement dangereuses les substances:
+
+62
+63
+
+34
+
 a.
 
 dont l’étiquetage porte l’une des mentions suivantes:
 1. très toxique,
 2. toxique,
 3. corrosif,
-4. explosible,
+4. explosif,
 5. facilement inflammable, avec les phrases R 15 ou R 17,
-31
-
-813.11
-
-Produits chimiques
-
-6.
-7.
-
-l’une des phrases R suivantes, indiquant d’autres dangers physicochimiques: R 1, R 4, R 5, R 6, R 16, R 19 ou R 44,
-dangereux pour l’environnement, avec la phrase R 50/53, ou
+6. l’une des phrases R suivantes, indiquant d’autres dangers physicochimiques: R 1, R 4, R 5, R 6, R 16, R 19 ou R 44,
+7.63 dangereux pour l’environnement, avec la phrase R 50/53, sur des
+emballages d’une contenance supérieure à 1 kg; ou
 
 b.
 
 destinées à l’autodéfense.
 
-Art. 77
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+
+813.11
+
+Ordonnance
+
+Art. 7764
 
 Entreposage
 
-1 Toute personne qui entrepose des substances ou des préparations particulièrement
+1 Les dispositions de l’art. 72 s’appliquent à l’entreposage de substances et de prépa-
 
-dangereuses doit veiller à ce qu’elles soient hors d’accès pour les personnes non
-autorisées.
-2 Dans les cas où de telles substances ou préparations ne sont pas entreposées dans
+rations particulièrement dangereuses.
+2 Toute personne qui entrepose de telles substances ou préparations doit veiller à ce
 
-les récipients d’origine, les emballages doivent satisfaire aux exigences visées aux
-art. 35 à 37 et l’étiquetage doit être conforme aux exigences visés à l’art. 39, al. 1,
-let. a.
+qu’elles soient hors d’accès pour les personnes non autorisées.
+3 Les substances et préparations particulièrement dangereuses qui ne sont pas desti-
+
+nées à être remises à titre commercial ne peuvent être transvasées et conservées que
+dans des récipients étiquetés à l’aide des symboles de danger adéquats.
 Art. 78
 
 Exclusion de la vente en libre service
 
-1 Les substances et préparations particulièrement dangereuses sont exclues de la
+1 Sont exclues de la vente en libre service:
 
-vente en libre service.
-2 L’al. 1 ne s’applique pas aux carburants à moteur.
+a.
 
+les substances et les préparations particulièrement dangereuses au sens de
+l’art. 76, let. a, lorsqu’elles sont remises au grand public;
+
+b.
+
+les substances et les préparations destinées à l’autodéfense.65
+
+2 Les substances et préparations particulièrement dangereuses ne peuvent être remi-
+
+ses à titre commercial qu’à des personnes majeures.
 Art. 79
 
 Restrictions à la remise
@@ -2312,7 +2536,7 @@ Restrictions à la remise
 au grand public.
 2 Les substances et préparations particulièrement dangereuses ne doivent pas être
 
-remises aux personnes mineures ou interdites.
+remises aux personnes mineures ou interdites.66
 3 L’al. 2 ne s’applique pas aux personnes mineures qui utilisent de telles substances,
 
 préparations ou produits à titre professionnel ou commercial.
@@ -2327,7 +2551,22 @@ Obligations particulières liées à la remise
 informer l’utilisateur en lui indiquant expressément les mesures de protection nécessaires et le mode d’élimination conforme aux prescriptions, lorsqu’il s’agit d’une
 substance ou d’une préparation étiquetée:
 
-32
+64
+65
+66
+
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+
+35
+
+813.11
+
+Produits chimiques
 
 a.
 
@@ -2339,20 +2578,17 @@ toxique, avec les phrases R 45, R 46, R 49, R 60 ou R 61, ou
 
 c.
 
-explosible.
+explosif.
 
-813.11
+2 Toute personne qui, à titre commercial, remet au grand public une substance ou
 
-Ordonnance
+une préparation particulièrement dangereuse est tenue d’informer l’utilisateur de
+manière appropriée sur les mesures de protection nécessaires et le mode d’élimination conforme aux prescriptions.67
+3 Toute personne qui, à titre commercial, remet au grand public une substance ou
 
-2 Toute personne qui, à titre commercial, remet à l’utilisateur une substance ou une
-
-préparation particulièrement dangereuse pour laquelle la remise d’une fiche de données de sécurité n’est pas obligatoire, doit l’informer de manière appropriée concernant les mesures de protection nécessaires et le mode d’élimination conforme aux
-prescriptions.
-3 Toute personne qui, à titre commercial, remet une substance ou une préparation
-
-étiquetée «toxique», «explosible» ou «corrosif» avec mention de la phrase R 35, ou
-une préparation destinée à l’autodéfense, doit, en sus des obligations visées à l’al. 2:
+une préparation étiquetée «toxique», «explosif» ou «corrosif» avec mention de la
+phrase R 35, ou une préparation destinée à l’autodéfense, doit, en sus des obligations
+visées à l’al. 2:68
 a.
 
 vérifier l’identité de l’utilisateur en exigeant la présentation d’un passeport
@@ -2367,6 +2603,9 @@ b.
 exiger de l’utilisateur une confirmation écrite attestant qu’il emploie la substance ou la préparation conformément à l’usage prévu et aux prescriptions de
 sécurité du fabricant.
 
+3bis Fait exception aux obligations visées à l’al. 3 la vente par correspondance de
+substances et de préparations destinées à l’autodéfense: dans ce cas, l’envoi doit être
+expédié en colis-signature, avec la mention suivante: «A remettre en mains propres».69
 4 Le remettant est tenu de conserver les données consignées en vertu de l’al. 3 pen-
 
 dant trois ans après la dernière remise.
@@ -2376,15 +2615,31 @@ l’utilisateur que si le remettant peut raisonnablement admettre que celui-ci e
 par l’art. 8 LChim ainsi qu’aux dispositions de l’art. 28 LPE.
 6 Les obligations visées aux al. 1 à 4 ne s’appliquent pas à la remise des carburants à
 moteur.
+
+67
+68
+69
+
+36
+
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+Introduit par le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+
+813.11
+
+Ordonnance
+
 Art. 81
 
 Connaissances techniques requises pour la remise
 
-1 Toute personne qui remet à l’utilisateur une substance ou une préparation particu-
+1 Toute personne qui, à titre commercial, remet au grand public une substance ou
 
-lièrement dangereuse pour laquelle la remise d’une fiche de données de sécurité
-n’est pas obligatoire doit posséder des connaissances techniques particulières. Le
-DFI peut prévoir des exceptions.
+une préparation particulièrement dangereuse doit posséder des connaissances techniques particulières. Le DFI peut prévoir des exceptions.70
 2 Le DFI peut préciser:
 
 a.
@@ -2405,12 +2660,6 @@ Vol, perte, mise sur le marché par erreur
 
 parations toxiques, très toxiques, corrosives ou explosibles, la victime du vol, la personne qui a subi la perte ou la personne responsable de la mise sur le marché est
 tenue d’avertir immédiatement la police.
-33
-
-813.11
-
-Produits chimiques
-
 2 La police en informe l’autorité cantonale chargée d’appliquer la présente ordon-
 
 nance ainsi que l’Office fédéral de la police.
@@ -2435,6 +2684,12 @@ Registre des produits
 1 L’organe de réception des notifications tient un registre des substances et des pré-
 
 parations qui tombent sous le coup des actes législatifs suivants:
+
+70
+71
+72
+73
+
 a.
 
 la présente ordonnance;
@@ -2442,15 +2697,27 @@ la présente ordonnance;
 b.
 
 l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits
-chimiques25;
+chimiques71;
 
 c.
 
-l’ordonnance du 18 mai 2005 sur les produits biocides26;
+l’ordonnance du 18 mai 2005 sur les produits biocides72;
 
 d.
 
-l’ordonnance du 18 mai 2005 sur les produits phytosanitaires27.
+l’ordonnance du 18 mai 2005 sur les produits phytosanitaires73.
+
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+RS 814.81
+RS 813.12
+RS 916.161
+
+37
+
+813.11
+
+Produits chimiques
 
 2 Le registre est établi en fonction des données:
 
@@ -2482,20 +2749,6 @@ autorités fédérales ou cantonales compétentes en vertu de l’art. 87, al. 2
 relatives au
 secret commercial et au secret de fabrication ou d’affaires, y compris la composition
 complète et les quantités mises sur le marché.
-
-25
-26
-27
-
-34
-
-RS 814.81
-RS 813.12
-RS 916.161
-
-813.11
-
-Ordonnance
 
 4 Si l’organe de réception des notifications apprend que des données réputées con-
 
@@ -2548,6 +2801,13 @@ l’être humain et le risque de dispersion dans l’environnement.
 
 publiques les données qui figurent dans le registre des produits et qui ne sont en
 aucun cas réputées confidentielles.
+
+38
+
+813.11
+
+Ordonnance
+
 Art. 86
 
 Transmission de données à l’organe de réception des notifications
@@ -2555,35 +2815,18 @@ et aux organes d’évaluation
 
 Si l’exécution de la présente ordonnance l’exige, l’organe de réception des notifications ou les organes d’évaluation peuvent demander la transmission des données
 suivantes sur les substances, les préparations et les objets:
-
-28
-29
-30
-31
-
 a.
 
 les données recueillies par l’OFAG en application de:
-1. l’ordonnance du 10 janvier 2001 sur les engrais28,
-2. l’ordonnance du 26 mai 1999 sur les aliments pour animaux29,
-3. l’ordonnance du 18 mai 2005 sur les produits phytosanitaires30;
+1. l’ordonnance du 10 janvier 2001 sur les engrais74,
+2. l’ordonnance du 26 mai 1999 sur les aliments pour animaux75,
+3. l’ordonnance du 18 mai 2005 sur les produits phytosanitaires76;
 
 b.
 
 les données sur les substances étrangères et les composants présents dans les
 denrées alimentaires ainsi que sur les substances présentes dans les objets
-usuels, recueillies par l’OFSP et par l’Office vétérinaire fédéral en application de l’ordonnance du 1er mars 1995 sur les denrées alimentaires31;
-
-RS 916.171
-RS 916.307
-RS 916.161
-RS 817.02
-
-35
-
-813.11
-
-Produits chimiques
+usuels, recueillies par l’OFSP et par l’Office vétérinaire fédéral en application de l’ordonnance du 1er mars 1995 sur les denrées alimentaires77;
 
 c.
 
@@ -2592,9 +2835,9 @@ des déclarations douanières;
 
 d.
 
-les données recueillies par le seco, par la Caisse nationale suisse d’assurance
-en cas d’accidents (CNA) ou par les inspectorats cantonaux du travail en
-application de la législation sur la protection des travailleurs;
+les données recueillies par le SECO, par la Caisse nationale suisse
+d’assurance en cas d’accidents (CNA) ou par les inspectorats cantonaux du
+travail en application de la législation sur la protection des travailleurs;
 
 e.
 
@@ -2602,7 +2845,7 @@ les données recueillies par le centre d’information toxicologique (art. 91);
 
 f.
 
-les données recueillies par les organes responsables des examens et des permis au sens de l’art. 12, al. 3, ORRChim 32;
+les données recueillies par les organes responsables des examens et des permis au sens de l’art. 12, al. 3, ORRChim 78;
 
 g.
 
@@ -2618,6 +2861,25 @@ Echanges de données
 mutuellement, dans la mesure où l’exercice de leurs fonctions le requiert, les données qu’ils recueillent ou font recueillir en application de la présente ordonnance ou
 de tout autre acte législatif régissant la protection de l’être humain ou de l’environnement contre les risques liés aux substances, aux préparations et aux objets. Ils
 peuvent instituer à cet effet des procédures d’accès automatisées.
+
+74
+75
+76
+77
+78
+
+RS 916.171
+RS 916.307
+RS 916.161
+RS 817.02
+RS 814.81
+
+39
+
+813.11
+
+Produits chimiques
+
 2 Ils mettent à la disposition des autorités cantonales et fédérales chargées de l’exé-
 
 cution d’actes législatifs régissant la protection de l’être humain ou de l’environnement contre les risques liés aux substances, aux préparations et aux objets, les
@@ -2636,17 +2898,6 @@ menaçant directement la vie et la santé humaines ou l’environnement.
 
 des relevés et des analyses portant sur la qualité de l’air ambiant des locaux et lui
 transmettent les données dont ils disposent à ce propos.
-
-32
-
-36
-
-RS 814.81
-
-813.11
-
-Ordonnance
-
 Art. 88
 
 Transmission de données aux autorités étrangères et aux organismes
@@ -2685,6 +2936,8 @@ Organe de réception des notifications et comité de direction
 composé des directeurs des offices suivants:
 a.
 
+40
+
 OFSP;
 
 b.
@@ -2693,11 +2946,15 @@ OFAG;
 
 c.
 
-OFEFP;
+OFEV;
 
 d.
 
-seco.
+SECO.
+
+813.11
+
+Ordonnance
 
 3 Le comité de direction a pour tâches et compétences:
 
@@ -2727,18 +2984,12 @@ humaines;
 
 b.
 
-l’OFEFP, pour les aspects relevant de la protection de l’environnement et,
+l’OFEV, pour les aspects relevant de la protection de l’environnement et,
 indirectement, de l’être humain;
 
 c.
 
-le seco, pour les aspects relevant de la protection des travailleurs.
-
-37
-
-813.11
-
-Produits chimiques
+le SECO, pour les aspects relevant de la protection des travailleurs.
 
 Art. 91
 
@@ -2778,7 +3029,14 @@ Commission d’experts en écotoxicologie
 
 fédéraux et cantonaux, des milieux scientifiques et économiques, des milieux de la
 protection de l’environnement ainsi que d’autres milieux intéressés.
-3 Elle conseille l’OFEFP dans toutes les questions en rapport avec la chimie envi-
+
+41
+
+813.11
+
+Produits chimiques
+
+3 Elle conseille l’OFEV dans toutes les questions en rapport avec la chimie envi-
 
 ronnementale et l’écotoxicologie.
 
@@ -2805,14 +3063,8 @@ tions exige, à la demande d’un organe d’évaluation, les informations suiva
 tous les fabricants concernés:
 a.
 
-38
-
 les nom et adresse du fabricant et, en cas d’importation, les nom et adresse
 du fabricant étranger;
-
-813.11
-
-Ordonnance
 
 b.
 
@@ -2853,6 +3105,8 @@ les informations figurant sur la fiche de données de sécurité.
 
 2 Ils peuvent charger l’organe de réception des notifications:
 
+42
+
 a.
 
 de vérifier la composition et les propriétés physico-chimiques des substances, des préparations et des objets;
@@ -2860,6 +3114,10 @@ de vérifier la composition et les propriétés physico-chimiques des substances
 b.
 
 de demander aux autorités cantonales d’exécution de prélever des échantillons.
+
+813.11
+
+Ordonnance
 
 3 S’il y a lieu de supposer que l’évaluation ou la classification font défaut ou qu’elles
 
@@ -2893,18 +3151,11 @@ l’art. 42 LChim et, en cas de danger pour l’environnement, l’art. 41 LChim
 
 des notifications lui interdit, à la demande d’un organe d’évaluation, de poursuivre
 la remise des substances, préparations ou objets concernés.
-39
+7 En ce qui concerne les cosmétiques ainsi que les matières premières et les additifs
 
-813.11
-
-Produits chimiques
-
-7 En ce qui concerne les produits cosmétiques ainsi que les matières premières et les
-
-additifs qui leur sont exclusivement destinés, le service compétent en la matière
-arrête les mesures à prendre. La collaboration de l’OFEFP est régie par les art. 62a
-et 62b de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de
-l’administration33.
+qui leur sont exclusivement destinés, le service compétent en la matière arrête les
+mesures à prendre. La collaboration de l’OFEV est régie par les art. 62a et 62b de la
+loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration79.
 Art. 96
 
 Surveillance dans le contexte de la défense nationale
@@ -2927,6 +3178,16 @@ tions de déposer une requête conformément à l’al. 1.
 
 la marchandise à la frontière et à faire appel aux autres autorités d’exécution mentionnées dans la présente ordonnance. Celles-ci procèdent aux démarches nécessaires et arrêtent les mesures à prendre.
 
+79
+
+RS 172.010
+
+43
+
+813.11
+
+Produits chimiques
+
 Section 4
 
 Délégation de tâches et de compétences à des tiers
@@ -2939,11 +3200,6 @@ conférées par la présente ordonnance.
 2 Pour ce qui est des dispositions sur la de protection de la santé, ils ne peuvent délé-
 
 guer que:
-
-33
-
-40
-
 a.
 
 la vérification du contrôle autonome;
@@ -2961,12 +3217,6 @@ d.
 
 l’estimation des risques au sens de l’art. 16 LChim.
 
-RS 172.010
-
-813.11
-
-Ordonnance
-
 Section 5
 
 Emoluments
@@ -2975,7 +3225,7 @@ Art. 99
 Le régime et le calcul des émoluments pour les actes administratifs auxquels les
 autorités fédérales d’exécution procèdent en vertu de la présente ordonnance sont
 régis par l’ordonnance du 18 mai 2005 sur les émoluments perçus en application de
-la législation sur les produits chimiques34.
+la législation sur les produits chimiques80.
 
 Chapitre 2
 Section 1
@@ -2992,6 +3242,10 @@ Tâches dévolues aux autorités cantonales d’exécution
 les préparations et les objets mis sur le marché.
 2 Dans le cadre de ces contrôles, elles vérifient:
 
+80
+
+44
+
 a.
 
 que l’obligation de notifier, de déclarer ou de communiquer (art. 16, 25, 61 à
@@ -3006,6 +3260,12 @@ c.
 
 que l’étiquetage est conforme aux dispositions applicables en la matière
 (art. 39 à 49 et annexe 1);
+
+RS 813.153.1
+
+813.11
+
+Ordonnance
 
 d.
 
@@ -3031,16 +3291,6 @@ l’art. 95, al. 1.
 autorités cantonales d’exécution prélèvent des échantillons sur requête de
 l’organe de réception des notifications.
 
-34
-
-RS 813.153.1
-
-41
-
-813.11
-
-Produits chimiques
-
 3 Si les contrôles donnent lieu à des contestations majeures, l’autorité qui a procédé
 
 au contrôle en informe l’organe de réception des notifications ainsi que les autorités
@@ -3048,13 +3298,13 @@ cantonales compétentes en matière de décisions en vertu de l’art. 102.
 4 En cas de soupçon fondé de classification incorrecte, l’autorité qui a procédé au
 
 contrôle en informe l’organe de réception des notifications.
-Art. 102
+Art. 10281
 
 Décisions des autorités cantonales d’exécution
 
-Si le contrôle révèle des infractions contre les dispositions de l’art. 100, al. 2,
-l’autorité du canton dans lequel la personne incriminée a son domicile ou son siège
-social arrête les mesures à prendre.
+Si le contrôle révèle des infractions contre les dispositions mentionnées aux art. 100,
+al. 2, et 101, al. 1, l’autorité du canton dans lequel la personne incriminée a son
+domicile ou son siège social arrête les mesures à prendre.
 
 Section 2
 Surveillance de l’utilisation et encouragement
@@ -3065,6 +3315,17 @@ Art. 103
 lières régissant l’utilisation des produits chimiques (art. 70 à 74 et 76 à 82).
 L’art. 25, al. 1, 2e phrase, LChim, s’applique par analogie.
 2 Les cantons encouragent les comportements écocompatibles.
+
+81
+
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+
+45
+
+813.11
+
+Produits chimiques
 
 Titre 7
 Chapitre 1
@@ -3095,13 +3356,6 @@ Fiche de données de sécurité
 L’établissement et la remise des fiches de données de sécurité pour les substances et
 les préparations qui sont mises sur le marché en vertu de l’art. 104 sont régis par
 l’ancien droit.
-
-42
-
-813.11
-
-Ordonnance
-
 Art. 106
 
 Utilisation des substances et des préparations régies
@@ -3129,7 +3383,7 @@ d.
 
 «très toxique» équivaut à la classe de toxicité 1.
 
-Art. 107
+Art. 10782
 
 Notification des nouvelles substances
 
@@ -3137,34 +3391,91 @@ Notification des nouvelles substances
 
 présente ordonnance et qui sont soumises à notification en vertu du nouveau droit
 doivent être notifiées par le fabricant à l’organe de réception des notifications dans
-un délai de deux ans à compter de l’entrée en vigueur de la présente ordonnance.
-2 La notification doit comporter:
+un délai de trois ans à compter de l’entrée en vigueur de la présente ordonnance.
+2 La forme de la notification doit être conforme à l’art. 18, al. 1.
+3 La notification doit comporter:
+
+82
+
+46
 
 a.
 
-les informations précisées à l’art. 18, al. 2, let. a à d et j;
+le nom et l’adresse du notifiant ainsi que, en cas d’importation de la substance par le notifiant, le nom et l’adresse du fabricant étranger;
 
 b.
 
-les informations relatives à l’usage prévu;
+en sus, si le notifiant est représentant exclusif:
 
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+
+Ordonnance
+
+813.11
+
+1.
+
+une procuration du fabricant étranger attestant qu’il a désigné le notifiant à titre de représentant exclusif,
+les noms et adresses des importateurs représentés,
+les quantités que chaque importateur a importées durant l’année civile
+où la notification a eu lieu;
+
+2.
+3.
 c.
 
-la liste et le résumé des essais effectués;
+les données sur l’identité de la substance mentionnées à l’annexe VII A de la
+Directive 67/548/CEE;
 
 d.
 
-s’il s’agit d’une nouvelle substance importée par le fabricant et déjà notifiée
-dans un Etat membre de l’UE:
-1. une copie de l’acceptation de la notification émanant dudit Etat,
-2. le résumé du dossier technique et, en particulier, des essais soumis dans
-le cadre de la procédure de notification européenne.
+la localisation des sites de production pour autant que la substance soit
+fabriquée en Suisse;
 
-3 Au
+e.
 
-surplus, l’organe de réception des notifications exige du fabricant, à la
-demande d’un organe d’évaluation, les rapports d’essais dans le cadre du dossier
-technique au sens de l’art. 18, al. 2, let. e ainsi que les rapports d’essais complémentaires visés à l’art. 18, al. 2, let. f.
+la quantité totale de substance mise sur le marché en Suisse et dans l’EEE
+durant l’année civile où a lieu la notification;
+
+f.
+
+les données actualisées relatives à l’usage prévu, à la classification et à
+l’étiquetage;
+
+g.
+
+la liste et le résumé ou les rapports des essais effectués;
+
+h.
+
+une proposition de fiche de données de sécurité dans le cas des substances
+dangereuses;
+
+i.
+
+le cas échéant, un rapport sur l’évaluation conformément à l’art. 7, al. 1 ou 2.
+
+4 Dans le cas où la substance a déjà été notifiée dans l’UE, le notifiant peut, en vue
+
+de remplir l’obligation de notifier en vertu de l’al. 3, présenter les documents suivants:
+a.
+
+une confirmation officielle attestant que la substance est autorisée sur le
+marché européen ou la preuve que la substance a été évaluée officiellement
+dans l’UE;
+
+b.
+
+le résumé du dossier technique présenté lors de la procédure de notification
+dans l’UE. Dans le cas où, en vertu de l’al. 3, les données contenues dans
+ledit résumé sont inexistantes ou ne sont pas à jour, le notifiant doit y
+annexer les données manquantes ou actualisées.
+
+5 A la demande d’un organe d’évaluation, l’organe de réception des modifications
+
+doit en outre exiger du fabricant les rapports sur les essais décrits dans le dossier
+technique au sens de l’art. 18, al. 2, let. e, ainsi que les rapports d’essais complémentaires au sens de l’art. 18, al. 2, let. f.
 Art. 108
 
 Obligation de déclarer les nouvelles substances non soumises
@@ -3175,7 +3486,7 @@ vigueur de la présente ordonnance et qui, selon le nouveau droit, sont soumises
 déclaration en vertu de l’art. 25, le fabricant doit déclarer les données visées à
 l’art. 26 à l’organe de réception des notifications dans un délai de deux ans à compter de l’entrée en vigueur de la présente ordonnance.
 
-43
+47
 
 813.11
 
@@ -3186,13 +3497,11 @@ Art. 109
 Obligation de communiquer les substances existantes et
 les préparations
 
-1 S’agissant
+1 S’agissant des substances existantes et des préparations qui sont déjà sur le marché
 
-des substances existantes qui sont déjà sur le marché en vertu de
-l’ancien droit au moment de l’entrée en vigueur de la présente ordonnance, le fabricant doit satisfaire à l’obligation de communiquer au sens des art. 61 et 64 à 67 dans
-un délai de six mois à compter de la première mise sur le marché sous le nouveau
-régime légal.
-
+en vertu de l’ancien droit au moment de l’entrée en vigueur de la présente ordonnance, le fabricant doit satisfaire à l’obligation de communiquer au sens des art. 61
+et 64 à 67 dans un délai de six mois à compter de la première mise sur le marché
+sous le nouveau régime légal.83
 2 S’agissant des substances existantes dangereuses pour l’environnement et des pré-
 
 parations dangereuses pour l’environnement qui sont déjà sur le marché au moment
@@ -3214,6 +3523,22 @@ b.
 
 aux dispositions concernant la personne de contact pour les produits chimiques.
 
+Art. 110a84
+
+Modification des critères de classification et d’étiquetage
+
+Si la révision du 28 février 2007 de la présente ordonnance implique une modification des critères de classification ou d’étiquetage, les substances et les préparations
+emballées et étiquetées conformément aux anciennes dispositions peuvent encore:
+a.
+
+être mises sur le marché par le fabricant pendant un an après l’entrée en
+vigueur de la présente modification;
+
+b.
+
+être remises au consommateur final pendant deux ans après l’entrée en
+vigueur de la présente modification.
+
 Chapitre 2
 
 Entrée en vigueur
@@ -3221,14 +3546,22 @@ Entrée en vigueur
 Art. 111
 La présente ordonnance entre en vigueur le 1er août 2005.
 
-44
+83
+84
+
+48
+
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+Introduit par le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
 
 813.11
 
 Ordonnance
 
-Annexe 1
-(art. 39 al. 2, 40 al. 1, 46, 47 al. 2, 100 al. 2 let. c)
+Annexe 185
+(art. 39, al. 2, 40, al. 1, 46, 47, al. 2, 100, al. 2, let. c)
 
 Etiquetage des substances et des préparations
 1
@@ -3237,7 +3570,7 @@ Etiquetage des substances et des préparations
 Dangers
 Symboles et indications de danger
 
-1 L’étiquetage des substances et préparations dangereuses doit être conforme aux
+1 L’étiquetage des substances et des préparations dangereuses doit être conforme aux
 
 symboles et indications de danger suivants:
 E
@@ -3246,7 +3579,7 @@ O
 
 F+
 
-Explosible
+Explosif
 
 Comburant
 
@@ -3277,18 +3610,23 @@ Nocif
 
 Corrosif
 
+85
+
+Nouvelle teneur selon le ch. II al. 1 de l’O du 28 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 821).
+
+49
+
+813.11
+
+Produits chimiques
+
 Xi
 
 Irritant
 2 Les symboles doivent être imprimés en noir sur fond orangé-jaune.
 
-45
-
-813.11
-
 1.2
-
-Produits chimiques
 
 Attribution des symboles et indications de danger
 
@@ -3311,7 +3649,7 @@ le symbole C rend facultatifs les symboles Xn et Xi;
 
 c.
 
-le symbole E rend facultatifs les symboles F et O;
+le symbole E rend facultatifs les symboles F, F+ et O;
 
 d.
 
@@ -3365,6 +3703,12 @@ R 10
 
 Inflammable.
 
+50
+
+813.11
+
+Ordonnance
+
 R 11
 
 Facilement inflammable.
@@ -3397,12 +3741,6 @@ inflammable/explosif.
 R 19
 
 Peut former des peroxydes explosifs.
-
-46
-
-813.11
-
-Ordonnance
 
 R 20
 
@@ -3503,6 +3841,11 @@ Peut entraîner une sensibilisation par contact avec la peau.
 R 44
 
 Risque d’explosion si chauffé en ambiance confinée.
+51
+
+813.11
+
+Produits chimiques
 
 R 45
 
@@ -3536,11 +3879,6 @@ R 53
 
 Peut entraîner des effets néfastes à long terme pour l’environnement
 aquatique.
-47
-
-813.11
-
-Produits chimiques
 
 R 54
 
@@ -3592,8 +3930,8 @@ Nocif: peut provoquer une atteinte des poumons en cas d’ingestion.
 
 R 66
 
-L’exposition répétée peut provoquer dessèchement ou gerçures de la
-peau.
+L’exposition répétée peut provoquer dessèchement ou gerçures de
+la peau.
 
 R 67
 
@@ -3609,11 +3947,13 @@ Combinaison des phrases R
 
 R 14/15
 
-Réagit violemment au contact de l’eau en dégageant des gaz extrêmement inflammables.
+Réagit violemment au contact de l’eau en dégageant des gaz
+extrêmement inflammables.
 
 R 15/29
 
-Au contact de l’eau, dégage des gaz toxiques et extrêmement inflammables.
+Au contact de l’eau, dégage des gaz toxiques et extrêmement
+inflammables.
 
 R 20/21
 
@@ -3626,6 +3966,12 @@ Nocif par inhalation et par ingestion.
 R 20/21/22
 
 Nocif par inhalation, par contact avec la peau et par ingestion.
+
+52
+
+813.11
+
+Ordonnance
 
 R 21/22
 
@@ -3663,12 +4009,6 @@ R 27/28
 
 Très toxique par contact avec la peau et par ingestion.
 
-48
-
-813.11
-
-Ordonnance
-
 R 36/37
 
 Irritant pour les yeux et les voies respiratoires.
@@ -3691,8 +4031,8 @@ Toxique: danger d’effets irréversibles très graves par inhalation.
 
 R 39/24
 
-Toxique: danger d’effets irréversibles très graves par contact avec la
-peau.
+Toxique: danger d’effets irréversibles très graves par contact avec
+la peau.
 
 R 39/25
 
@@ -3710,8 +4050,8 @@ par ingestion.
 
 R 39/24/25
 
-Toxique: danger d’effets irréversibles très graves par contact avec la
-peau et par ingestion.
+Toxique: danger d’effets irréversibles très graves par contact avec
+la peau et par ingestion.
 
 R 39/23/24/25 Toxique: danger d’effets irréversibles très graves par inhalation, par
 contact avec la peau et par ingestion.
@@ -3745,41 +4085,49 @@ avec la peau et par ingestion.
 
 R 39/26/27/28 Très toxique: danger d’effets irréversibles très graves par inhalation,
 par contact avec la peau et par ingestion.
-R 42/43
-
-Peut entraîner une sensibilisation par inhalation et par contact avec la
-peau.
-
-R 48/20
-
-Nocif: risque d’effets graves pour la santé en cas d’exposition prolongée par inhalation.
-
-R 48/21
-
-Nocif: risque d’effets graves pour la santé en cas d’exposition prolongée par contact avec la peau.
-
-R 48/22
-
-Nocif: risque d’effets graves pour la santé en cas d’exposition prolongée par ingestion.
-
-R 48/20/21
-
-Nocif: risque d’effets graves pour la santé en cas d’exposition prolongée par inhalation et par contact avec la peau.
-49
+53
 
 813.11
 
 Produits chimiques
 
+R 42/43
+
+Peut entraîner une sensibilisation par inhalation et par contact avec
+la peau.
+
+R 48/20
+
+Nocif: risque d’effets graves pour la santé en cas d’exposition
+prolongée par inhalation.
+
+R 48/21
+
+Nocif: risque d’effets graves pour la santé en cas d’exposition
+prolongée par contact avec la peau.
+
+R 48/22
+
+Nocif: risque d’effets graves pour la santé en cas d’exposition
+prolongée par ingestion.
+
+R 48/20/21
+
+Nocif: risque d’effets graves pour la santé en cas d’exposition
+prolongée par inhalation et par contact avec la peau.
+
 R 48/20/22
 
-Nocif: risque d’effets graves pour la santé en cas d’exposition prolongée par inhalation et par ingestion.
+Nocif: risque d’effets graves pour la santé en cas d’exposition
+prolongée par inhalation et par ingestion.
 
 R 48/21/22
 
-Nocif: risque d’effets graves pour la santé en cas d’exposition prolongée par contact avec la peau et par ingestion.
+Nocif: risque d’effets graves pour la santé en cas d’exposition
+prolongée par contact avec la peau et par ingestion.
 
-R 48/20/21/22 Nocif: risque d’effets graves pour la santé en cas d’exposition prolongée par inhalation, par contact avec la peau et par ingestion.
+R 48/20/21/22 Nocif: risque d’effets graves pour la santé en cas d’exposition
+prolongée par inhalation, par contact avec la peau et par ingestion.
 R 48/23
 
 Toxique: risque d’effets graves pour la santé en cas d’exposition
@@ -3839,6 +4187,12 @@ R 68/22
 
 Nocif: possibilité d’effets irréversibles par ingestion.
 
+54
+
+813.11
+
+Ordonnance
+
 R 68/20/21
 
 Nocif: possibilité d’effets irréversibles par inhalation et par contact
@@ -3846,7 +4200,8 @@ avec la peau.
 
 R 68/20/22
 
-Nocif: possibilité d’effets irréversibles par inhalation et par ingestion.
+Nocif: possibilité d’effets irréversibles par inhalation et par
+ingestion.
 
 R 68/21/22
 
@@ -3855,12 +4210,6 @@ par ingestion.
 
 R 68/20/21/22 Nocif: possibilité d’effets irréversibles par inhalation, par contact
 avec la peau et par ingestion.
-
-50
-
-813.11
-
-Ordonnance
 
 2.3
 
@@ -3880,26 +4229,68 @@ combinées sont considérées comme phrases uniques.
 
 2.4
 
-Succession des phrases R
+Choix des phrases R
 
-Les phrases R doivent figurer dans l’ordre suivant:
+1 Pour les substances, les phrases R sont attribuées selon les critères et priorités
+
+suivants:
 a.
 
-les phrases R qui indiquent des propriétés dangereuses pour la santé et qui
-sont illustrées par un symbole de danger;
+dans le cas de dangers engendrant des effets sur la santé:
+1. les phrases R correspondant à la catégorie de danger illustrée par un
+symbole,
+2. les phrases R correspondant aux autres catégories de danger qui ne sont
+pas illustrées par un symbole;
 
 b.
 
-les phrases R qui indiquent des propriétés dangereuses pour la santé et qui ne
-sont pas illustrées par un symbole de danger;
+dans le cas de dangers dérivant des propriétés physico-chimiques: les phrases R correspondant à la catégorie de danger illustrée par un symbole;
 
 c.
 
-les phrases R qui indiquent des propriétés physico-chimiques;
+dans le cas de dangers pour l’environnement: les phrases R correspondant à
+la catégorie «dangereux pour l’environnement»;
 
-d.
+2 Pour les préparations, les phrases R sont attribuées selon les critères et priorités
 
-les phrases R qui indiquent des propriétés dangereuses pour l’environnement.
+suivants:
+a.
+
+dans le cas de dangers engendrant des effets sur la santé:
+1. les phrases R correspondant à la catégorie de danger illustrée par un
+symbole. Dans certains cas, les phrases R doivent être adaptées conformément aux tableaux de l’annexe II, partie B de la Directive
+1999/45/CE. Plus spécifiquement, les phrases R des constituants qui
+55
+
+813.11
+
+Produits chimiques
+
+2.
+
+justifient le classement de la préparation dans une catégorie de danger
+doivent figurer sur l’étiquette,
+les phrases R correspondant aux autres catégories de danger qui ont été
+attribuées aux constituants mais qui ne sont pas illustrées par un symbole;
+
+b.
+
+dans le cas de dangers dérivant des propriétés physico-chimiques:
+1. les phrases R correspondant à la catégorie de danger illustrée par un
+symbole. Plus spécifiquement, les phrases R des constituants qui justifient le classement de la préparation dans une catégorie de danger doivent figurer sur l’étiquette,
+2. les phrases R correspondant aux autres catégories de danger qui ont été
+attribuées aux constituants mais qui ne sont pas illustrées par un symbole,
+3. les phrases R 11 et R 12 peuvent être omises lorsqu’elles constituent
+une répétition de la formulation de l’indication de danger, représentée
+au moyen d’un symbole;
+
+c.
+
+dans le cas de dangers pour l’environnement:
+1. les phrases R correspondant à la catégorie «dangereux pour l’environnement»,
+2. si la phrase R 50 a été attribuée en plus d’une phrase combinée R 51/53
+ou R 52/53 ou de la phrase R 53 seule, il y a lieu d’utiliser la phrase R
+combinée R 50/53.
 
 2.5
 
@@ -3910,36 +4301,35 @@ Exceptions
 marché en emballages n’excédant pas 125 ml et:
 a.
 
-qui sont exclusivement classées comme irritantes, facilement inflammables,
-inflammables ou comburantes, ou
+qui sont classées comme irritantes, facilement inflammables, inflammables
+ou comburantes; ou
 
 b.
 
-qui sont classées comme nocives et qui ne sont pas vendues au détail au
-grand public.
+qui sont classées comme nocives et qui ne sont pas vendues au grand public.
 
 2 Il n’est pas nécessaire d’indiquer les phrases R pour les préparations mises sur le
 
 marché en emballages n’excédant pas 125 ml et:
 a.
 
-qui sont exclusivement classées comme irritantes, facilement inflammables,
-comburantes ou dangereuses pour l’environnement, et
+qui sont classées comme facilement inflammables, comburantes ou irritantes
+sans la phrase R 41 «Risque de lésions oculaires graves»; ou
 
 b.
 
-qui ne doivent pas être étiquetées avec la phrase R 41 «Risque de lésions
-oculaires graves» ou avec le symbole N.
+qui sont classées comme dangereuses pour l’environnement et qui doivent
+être étiquetées avec le symbole N.
 
 3 Lorsque l’étiquetage comporte les symboles de danger F et F+, les phrases R 11 et
 
 R 12 ne doivent pas être indiquées.
 
-51
+56
 
 813.11
 
-Produits chimiques
+Ordonnance
 
 3
 3.1
@@ -3994,8 +4384,8 @@ animaux.
 
 S 14
 
-Conserver à l’écart des … (matières incompatibles à indiquer par le
-fabricant).
+Conserver à l’écart des … (matières incompatibles à indiquer par
+le fabricant).
 
 S 15
 
@@ -4028,7 +4418,8 @@ Ne pas respirer les poussières.
 
 S 23
 
-Ne pas respirer les gaz/fumées/vapeurs/aérosols [terme(s) approprié(s) à indiquer par le fabricant].
+Ne pas respirer les gaz/fumées/vapeurs/aérosols [terme(s)
+approprié(s) à indiquer par le fabricant].
 
 S 24
 
@@ -4040,7 +4431,8 @@ Eviter le contact avec les yeux.
 
 S 26
 
-En cas de contact avec les yeux, laver immédiatement et abondamment avec de l’eau et consulter un spécialiste.
+En cas de contact avec les yeux, laver immédiatement et
+abondamment avec de l’eau et consulter un spécialiste.
 
 S 27
 
@@ -4059,11 +4451,11 @@ S 30
 
 Ne jamais verser de l’eau dans ce produit.
 
-52
+57
 
 813.11
 
-Ordonnance
+Produits chimiques
 
 S 33
 
@@ -4072,7 +4464,7 @@ Eviter l’accumulation de charges électrostatiques.
 S 35
 
 Ne se débarrasser de ce produit et de son récipient qu’en prenant
-toutes précautions d’usage.
+toutes les précautions d’usage.
 
 S 36
 
@@ -4102,17 +4494,20 @@ En cas d’incendie et/ou d’explosion, ne pas respirer les fumées.
 
 S 42
 
-Pendant les fumigations/pulvérisations, porter un appareil respiratoire approprié [terme(s) approprié(s) à indiquer par le fabricant].
+Pendant les fumigations/pulvérisations, porter un appareil
+respiratoire approprié [terme(s) approprié(s) à indiquer par le
+fabricant].
 
 S 43
 
 En cas d’incendie, utiliser … (moyens d’extinction à préciser par le
 fabricant. Si l’eau augmente les risques, ajouter: «Ne jamais utiliser
-d’eau »).
+d’eau»).
 
 S 45
 
-En cas d’accident ou de malaise, consulter immédiatement un médecin (si possible lui montrer l’étiquette).
+En cas d’accident ou de malaise, consulter immédiatement un
+médecin (si possible, lui montrer l’étiquette).
 
 S 46
 
@@ -4126,7 +4521,8 @@ le fabricant).
 
 S 48
 
-Maintenir humide avec … (moyen approprié à préciser par le fabricant).
+Maintenir humide avec … (moyen approprié à préciser par le
+fabricant).
 
 S 49
 
@@ -4161,22 +4557,23 @@ milieu ambiant.
 
 S 59
 
-Consulter le fabricant/fournisseur pour des informations relatives à
-la récupération/au recyclage.
+Consulter le fabricant/fournisseur pour des informations relatives
+à la récupération/au recyclage.
 
 S 60
 
 Eliminer le produit et son récipient comme un déchet dangereux.
 
-53
+58
 
 813.11
 
-Produits chimiques
+Ordonnance
 
 S 61
 
-Eviter le rejet dans l’environnement. Consulter les instructions spéciales/la fiche de données de sécurité.
+Eviter le rejet dans l’environnement. Consulter les instructions
+spéciales/la fiche de données de sécurité.
 
 S 62
 
@@ -4185,13 +4582,13 @@ médecin et lui montrer l’emballage ou l’étiquette.
 
 S 63
 
-En cas d’accident par inhalation, transporter la victime hors de la
-zone contaminée et la garder au repos.
+En cas d’accident par inhalation, transporter la victime hors de
+la zone contaminée et la garder au repos.
 
 S 64
 
-En cas d’ingestion, rincer la bouche avec de l’eau (seulement si la
-personne est consciente).
+En cas d’ingestion, rincer la bouche avec de l’eau (seulement si
+la personne est consciente).
 
 3.2
 
@@ -4270,11 +4667,11 @@ S 36/37/39
 Porter un vêtement de protection approprié, des gants et un appareil
 de protection des yeux/du visage.
 
-54
+59
 
 813.11
 
-Ordonnance
+Produits chimiques
 
 S 36/39
 
@@ -4299,25 +4696,24 @@ Attribution des phrases S
 S correspondant à leur classification. L’attribution des phrases S est réglée à
 l’annexe VI de la Directive 67/548/CEE du Conseil, du 27 juin 1967, concernant le
 rapprochement des dispositions législatives, réglementaires et administratives relatives à la classification, l’emballage et l’étiquetage des substances dangereuses
-(Directive 67/548/CEE)35.
+(Directive 67/548/CEE)86.
 2 Les substances officiellement classées doivent être étiquetées avec les phrases S
 
 officiellement prescrites.
-3 Par principe, on ne mentionnera pas plus de six phrases S. Les phrases S combi-
+3 Par principe, on ne mentionnera pas plus de six phrases S. Les phrases S com-
 
-nées sont considérées comme phrases uniques.
+binées sont considérées comme phrases uniques.
 4 Pour chaque substance ou préparation, on doit indiquer une phrase S concernant
 
 l’élimination, sauf s’il est évident que l’élimination de la substance ou de la préparation ainsi que de son emballage ne présente aucun danger pour l’être humain ou
 l’environnement.
-5 Pour
+5 Pour les substances et préparations dangereuses accessibles au grand public, l’éti-
 
-les substances et préparations dangereuses accessibles au grand public,
-l’étiquetage sera conforme aux règles suivantes:
+quetage sera conforme aux règles suivantes:
 a.
 
 les phrases S 1, S 2 et S 45 sont obligatoires pour toutes les substances et
-préparations affectées des symboles T, T+ ou C.
+préparations affectées des symboles T, T+ ou C;
 
 b.
 
@@ -4332,7 +4728,9 @@ guïté.
 8 Si, pour des raisons techniques, les phrases S ne peuvent figurer sur l’étiquette ou
 
 sur l’emballage, elles peuvent faire l’objet d’une notice d’information remise à part.
-35
+86
+
+60
 
 JOCE no L 196 du 16.8.1967, p. 1; modifiée en dernier lieu par la Directive 2004/73/CE
 (JOCE no L 152 du 30.4.2004, p. 1, rectifiée par JOCE no L 216 du 16.6.2004, p. 3 et
@@ -4341,13 +4739,11 @@ ordonnance peuvent être commandés contre facture ou consultés gratuitement au
 l’organe de réception des notifications pour les produits chimiques, 3003 Berne;
 ils peuvent également être consultés à l’adresse suivante: www.cheminfo.ch.
 
-55
-
 813.11
 
-3.4
+Ordonnance
 
-Produits chimiques
+3.4
 
 Exceptions
 
@@ -4356,28 +4752,23 @@ Exceptions
 marché en emballages n’excédant pas 125 ml et:
 a.
 
-qui sont exclusivement classées comme irritantes, facilement inflammables,
-inflammables ou comburantes, ou
+qui sont classées comme irritantes, facilement inflammables, inflammables
+ou comburantes; ou
 
 b.
 
-qui sont classées comme nocives et qui ne sont pas vendues au détail au
-grand public.
+qui sont classées comme nocives et qui ne sont pas vendues au grand public.
 
 2 Il n’est pas nécessaire d’indiquer les phrases S pour les préparations mises sur le
 
 marché en emballages n’excédant pas 125 ml et:
 a.
 
-qui sont exclusivement classées comme irritantes, facilement inflammables,
-inflammables, comburantes ou dangereuses pour l’environnement, et qui ne
-sont pas affectées du symbole N, ou
+qui sont classées comme facilement inflammables, inflammables, comburantes ou irritantes sans la phrase R 41 «Risque de lésions oculaires graves»; ou
 
 b.
 
-qui sont exclusivement classées comme irritantes, facilement inflammables
-ou comburantes, et qui ne sont pas affectées de la phrase R 41 «Risque de
-lésions oculaires graves».
+qui sont classées comme dangereuses pour l’environnement.
 
 4
 
@@ -4416,12 +4807,9 @@ f.
 
 sensibilisant.
 
-3 Sous réserve de l’al. 2, il n’est pas nécessaire d’indiquer les substances dangereu-
+3 Sous réserve de l’al. 2, il n’est pas nécessaire d’indiquer les substances dange-
 
-ses conférant à la préparation l’une des classifications suivantes:
-
-56
-
+reuses conférant à la préparation l’une des classifications suivantes:
 a.
 
 explosible;
@@ -4442,10 +4830,6 @@ e.
 
 inflammable;
 
-813.11
-
-Ordonnance
-
 f.
 
 irritant;
@@ -4453,6 +4837,12 @@ irritant;
 g.
 
 dangereux pour l’environnement.
+
+61
+
+813.11
+
+Produits chimiques
 
 4 S’agissant des préparations affectées des symboles T+, T ou Xn, seules les substances classées T+, T ou Xn doivent être prises en compte, sous réserve de l’al. 3, et
 pour autant que leur concentration soit égale ou supérieure à la limite la plus basse
@@ -4465,9 +4855,9 @@ la limite Xn établie lors de la classification officielle;
 b.
 
 dans la mesure où il n’y a pas de limite établie au sens de la let. a: la limite
-Xn selon annexe II, partie B, de la Directive 1999/45/CE du Parlement européen et du Conseil, du 31 mai 1999, concernant le rapprochement des dispositions législatives, réglementaires et administratives des Etats membres
+Xn selon l’annexe II, partie B, de la Directive 1999/45/CE du Parlement européen et du Conseil, du 31 mai 1999, concernant le rapprochement des dispositions législatives, réglementaires et administratives des Etats membres
 relatives à la classification, à l’emballage et à l’étiquetage des préparations
-dangereuses (Directive 1999/45/CE)36.
+dangereuses (Directive 1999/45/CE)87.
 
 5 S’agissant des préparations affectées du symbole C, seules les substances affectées
 
@@ -4501,53 +4891,54 @@ Préparations contenant des isocyanates
 
 Les préparations contenant des isocyanates (monomère, oligomère, prépolymère,
 etc., en tant que tel ou en mélange) doivent porter l’indication suivante: «Contient
-des isocyanates. Consultez les directives du fabricant.»
-
-36
-
-JOCE no L 200 du 30.7.1999, p. 1; modifiée en dernier lieu par la Directive 2001/60/CE
-(JOCE no L 226 du 22.8.2001, p. 5).
-
-57
-
-813.11
+des isocyanates. Voir les informations fournies par le fabricant.»
 
 5.3
-
-Produits chimiques
 
 Préparations contenant des composés époxydiques
 de poids moléculaire moyen ≤ 700
 
 Les préparations contenant des composés époxydiques de poids moléculaire moyen
 ≤ 700 doivent porter l’indication suivante: «Contient des composés époxydiques.
-Consultez les directives du fabricant.»
+Voir les informations fournies par le fabricant.»
+87
+
+62
+
+JOCE no L 200 du 30.7.1999, p. 1; modifiée en dernier lieu par la Directive 2006/8/CE
+(JOCE no L 19 du 24.01.2006, p. 12).
+
+813.11
+
+Ordonnance
 
 5.4
 
 Préparations contenant du chlore actif
 
-Les préparations contenant plus de 1 % de chlore actif et vendues au détail au grand
-public doivent porter l’indication suivante: «Attention! Ne pas utiliser en combinaison avec d’autres produits, peut libérer des gaz dangereux (chlore).»
+Les préparations contenant plus de 1 % de chlore actif et vendues au grand public
+doivent porter l’indication suivante: «Attention! Ne pas utiliser en combinaison avec
+d’autres produits, peut libérer des gaz dangereux (chlore).»
 
 5.5
 
 Préparations contenant du cadmium (alliages) et
 destinées au brasage ou au soudage
 
-Les préparations contenant du cadmium (alliages) et destinées au brasage ou au soudage doivent porter l’indication suivante: «Attention! Contient du cadmium. Des
-fumées dangereuses se développent pendant l’utilisation. Consultez les directives du
-fabricant. Respectez les consignes de sécurité.»
+Les préparations contenant du cadmium (alliages) et destinées au brasage ou au
+soudage doivent porter l’indication suivante: «Attention! Contient du cadmium. Des
+fumées dangereuses se développent pendant l’utilisation. Voir les informations
+fournies par le fabricant. Respectez les consignes de sécurité.»
 
 5.6
 
 Préparations aérosols
 
 Les générateurs d’aérosol qui ne tombent pas sous le coup de la loi du 9 octobre
-1992 sur les denrées alimentaires37 sont régis, en sus des dispositions de la présente
-ordonnance, par les ch. 2.2 et 2.3 de l’annexe de la Directive 75/324/CEE du
-Conseil, du 20 mai 1975, concernant le rapprochement des législations des États
-membres relatives aux générateurs aérosols38.
+1992 sur les denrées alimentaires88 sont régis, en sus des dispositions de la présente
+ordonnance, par les art. 1, 2 et 9a ainsi que par les ch. 2.2 et 2.3 de l’annexe de la
+Directive 75/324/CEE du Conseil, du 20 mai 1975, concernant le rapprochement des
+législations des États membres relatives aux générateurs aérosols89.
 
 5.7
 
@@ -4555,23 +4946,10 @@ Préparations non classées comme sensibilisantes, mais
 contenant au moins une substance classée comme telle
 
 Les préparations non classées comme sensibilisantes, mais contenant au moins une
-substance classée comme telle et dont la teneur est égale ou supérieure à 0,1 % ou au
-moins aussi élevée que la concentration spécifiée pour ladite substance à l’annexe I
-de la Directive 67/548/CEE, doivent porter l’indication suivante: «Contient du/de la
-‹nom de la substance sensibilisante›. Peut déclencher une réaction allergique.»
-
-37
-38
-
-58
-
-RS 817.0
-JOCE no L 147 du 9.6.1975, p. 40; modifiée en dernier lieu par la directive 94/1/CE
-(JOCE no L 023 du 28.1.1994, p. 28).
-
-813.11
-
-Ordonnance
+substance classée comme telle dans une teneur égale ou supérieure à 0,1 %, ou au
+moins aussi élevée que la concentration spécifiée dans la classification officielle
+(art. 9), doivent porter l’indication suivante: «Contient du/de la ‹nom de la substance
+sensibilisante›. Peut déclencher une réaction allergique.»
 
 5.8
 
@@ -4584,7 +4962,20 @@ plus de 5 % de substances inflammables ou facilement inflammables, doivent porte
 selon le cas, l’une des indications suivantes: «Peut devenir inflammable en cours
 d’utilisation» ou «Peut devenir facilement inflammable en cours d’utilisation».
 
+88
+89
+
+RS 817.0
+JOCE no L 147 du 9.6.1975, p. 40; modifiée en dernier lieu par la directive 94/1/CE
+(JOCE no L 23 du 28.1.1994, p. 28).
+
+63
+
+813.11
+
 5.9
+
+Produits chimiques
 
 Préparations non classées comme dangereuses, mais
 contenant au moins une substance classée comme telle,
@@ -4600,15 +4991,16 @@ professionnels.»
 Préparations contenant une substance affectée de
 la phrase R 67
 
-1 Les préparations contenant une substance affectée de la phrase R 67 et dont la
+1 Les préparations contenant une ou plusieurs substances affectées de la phrase R 67
 
-teneur est égale ou supérieure à 15 % doivent être étiquetées avec la phrase R 67.
+et dont la teneur totale est égale ou supérieure à 15 % doivent être étiquetées avec la
+phrase R 67.
 2 L’indication exigée à l’al. 1 n’est pas requise:
 
 a.
 
 si la préparation porte déjà les phrases R 20, R 23, R 26, R 68/20, R 39/23
-ou R 39/26, ou
+ou R 39/26; ou
 
 b.
 
@@ -4618,28 +5010,31 @@ si l’emballage n’excède pas 125 ml.
 
 Préparations dangereuses accessibles au grand public
 
-1 Les préparations dangereuses accessibles au grand public doivent porter les con-
+1 Les préparations dangereuses accessibles au grand public doivent être étiquetées
 
-seils de prudence spécifiques exigés au ch. 3.3 et, en sus, les phrases S 1, S 2, S 45
-ou S 46.
-2 Les préparations accessibles au grand public et classées comme toxiques (T) ou
+avec les conseils de prudence exigés au ch. 3.3.
+2 Lorsque des préparations sont classées comme toxiques (T) ou corrosives (C) et
 
-corrosives (C) doivent être accompagnées, sur l’emballage ou dans le mode
-d’emploi, d’une indication relative à l’élimination dudit emballage.
+qu’il est matériellement impossible de donner une telle information sur l’emballage
+lui-même, l’emballage contenant de telles préparations doit être accompagné d’un
+mode d’emploi précis et compréhensible par tous et comprenant, si nécessaire, des
+informations relatives à la destruction de l’emballage vide.
 
 5.12
 
 Préparations destinées à être mises en œuvre
 par pulvérisation
 
-Les préparations destinées à être mises en œuvre par pulvérisation doivent être étiquetées avec la phrase S 23, accompagnée de l’une des phrases S 38 ou S 51.
-59
+Les préparations destinées à être mises en œuvre par pulvérisation doivent être
+étiquetées avec la phrase S 23, accompagnée de l’une des phrases S 38 ou S 51.
+
+64
 
 813.11
 
-5.13
+Ordonnance
 
-Produits chimiques
+5.13
 
 Préparations contenant une substance affectée de
 la phrase R 33
@@ -4652,22 +5047,18 @@ ou supérieure à 1 %, sauf si des valeurs limites différentes sont fixées par
 Préparations contenant une substance affectée de
 la phrase R 64
 
-Les préparations contenant au moins une substance affectée de la phrase R 64 doivent être étiquetées avec ladite phrase R 64 si la teneur de cette substance égale ou
-supérieure à 1 %, sauf si des valeurs limites différentes sont fixées par la classification officielle (art. 9).
+Les préparations contenant au moins une substance affectée de la phrase R 64 doivent être étiquetées avec ladite phrase R 64 si la teneur de cette substance est égale
+ou supérieure à 1 %, sauf si des valeurs limites différentes sont fixées par la classification officielle (art. 9).
 
 6
 
 Etiquetage
 
-1 Toute étiquette portant des symboles de danger, des indications de risque particu-
+1 L’étiquette doit être apposée sur l’emballage de telle manière que les indications
 
-lier (phrases R) et des conseils de prudence (phrases S) doit être fixée à l’emballage
-de telle manière que ces indications puissent être lues horizontalement lorsque
-l’emballage est posé de façon ordinaire.
-2 L’étiquette doit adhérer sur toute sa surface à l’emballage immédiat de la substance
-
-ou de la préparation.
-3 Elle doit être dimensionnée selon les formats suivants:
+requises puissent être lues horizontalement lorsque l’emballage est posé de façon
+ordinaire.
+2 Elle doit être dimensionnée selon les formats suivants:
 Capacité de l’emballage
 
 Format (en mm)
@@ -4683,33 +5074,33 @@ au moins 74×105
 au moins 105×148
 au moins 148×210
 
-4 L’étiquette est exclusivement réservée aux indications prescrites par la présente
+3 L’étiquette est exclusivement réservée aux indications prescrites par la présente
 
 ordonnance et, le cas échéant, aux indications complémentaires d’hygiène et de
 sécurité.
-5 Chaque symbole doit occuper au moins un dixième de la surface de l’étiquette sans
+4 Chaque symbole doit occuper au moins un dixième de la surface de l’étiquette sans
 
 toutefois être inférieur à 1 centimètre carré.
-6 On peut renoncer à l’étiquette si les symboles et les indications de risques particu-
+5 On peut renoncer à l’étiquette si les indications requises aux art. 39 à 46 sont
 
-liers (phrases R) sont clairement visibles sur l’emballage.
-7 La couleur et la présentation de l’étiquette ou, dans le cas de l’al. 6, de l’emballage
+clairement visibles sur l’emballage.
+6 La couleur et la présentation de l’étiquette ou, dans le cas de l’al. 5, de l’emballage
 
 doivent être telles que le symbole de danger se démarque clairement du support.
-60
-
-813.11
-
-Ordonnance
-
-8 S’agissant des bouteilles de gaz transportables, les prescriptions relatives à l’éti-
+7 S’agissant des bouteilles de gaz transportables, les prescriptions relatives à l’éti-
 
 quetage sont réputées remplies lorsque ces bouteilles sont étiquetées de manière
 conforme à l’annexe VI de la Directive 67/548/CEE.
 
+65
+
+813.11
+
 7
 7.1
 Chiffre
+
+Produits chimiques
 
 Etiquetage libre
 Indications de danger pour l’environnement
@@ -4722,8 +5113,7 @@ Toxique pour les abeilles
 Mise en danger des eaux
 souterraines
 
-7.2
-Chiffre
+66
 
 Exemples de mention
 
@@ -4747,23 +5137,23 @@ Entreposage interdit en zone de protection S
 (S 1, S 2 et S 3): zones de captage d’eaux de
 sources et d’eaux souterraines.
 
+813.11
+
+Ordonnance
+
+7.2
+Chiffre
+
 Indications de mesures de protection
 Pictogramme
+
+7.2.1
 
 Exemples de mention
 
 Peut être évacué avec les déchets urbains.
 
-7.2.1
-
 Déchets urbains
-
-61
-
-813.11
-
-Produits chimiques
-
 A confier à la maison … avec les déchets
 spéciaux.
 A rapporter au point de vente.
@@ -4774,6 +5164,8 @@ usées.
 7.2.2
 Déchets spéciaux
 
+Remarque: la mention doit faire apparaître
+clairement le mode d’élimination recommandé.
 Ne pas jeter les résidus dans l’évier ou dans
 les toilettes, mais les évacuer avec les déchets
 urbains.
@@ -4784,20 +5176,16 @@ vente ou les confier au centre de collecte.
 7.2.3
 Interdit de jeter à l’égout
 
-62
-
 Remarque: la mention doit faire apparaître
 clairement le mode d’élimination recommandé.
 
-Remarque: la mention doit faire apparaître
-clairement le mode d’élimination
-recommandé.
+67
 
 813.11
 
-Ordonnance
+Produits chimiques
 
-Annexe 239
+Annexe 290
 (art. 53)
 
 Exigences relatives à la fiche de données de sécurité
@@ -4822,7 +5210,9 @@ de l’entreprise
 
 Doivent figurer:
 
-39
+90
+
+68
 
 a.
 
@@ -4841,25 +5231,26 @@ devrait être brièvement décrit (par ex. agent ignifuge, antioxydant).
 
 c.
 
-l’identification de l’entreprise. Il convient d’indiquer ici la personne responsable de la mise sur le marché de la substance ou de la préparation, ainsi que
-l’adresse complète et le numéro de téléphone de ladite personne.
+l’identification de l’entreprise. Il convient d’indiquer ici le fabricant de la
+substance ou de la préparation, avec mention de son adresse complète et de
+son numéro de téléphone;
 
-Mise à jour selon le ch. II 1 de l’annexe 3 à l’O du 22 juin 2005 sur les mouvements de
-déchets, en vigueur depuis le 1er janv. 2006 (RS 814.610).
-
-63
-
-813.11
 d.
 
-2
-
-Produits chimiques
-
 le numéro de téléphone d’appel d’urgence. Il convient d’indiquer ici le
-numéro d’appel de la personne responsable en vertu de la let. c pour les cas
-d’urgence. Pour tout renseignement d’ordre médical, on peut indiquer le
-numéro d’urgence du centre d’information toxicologique (art. 91).
+numéro d’appel du fabricant pour les cas d’urgence. Pour tout renseignement
+
+Mise à jour selon le ch. II 1 de l’annexe 3 à l’O du 22 juin 2005 sur les mouvements de
+déchets (RS 814.610) et le ch. II al. 2 de l’O du 28 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 821).
+
+813.11
+
+Ordonnance
+
+d’ordre médical, on peut indiquer le numéro d’urgence du centre d’information toxicologique (art. 91).
+
+2
 
 Composition/Informations sur les composants
 
@@ -4879,7 +5270,7 @@ fixées à l’art. 3, al. 3, de la Directive 1999/45/CE du Parlement européen 
 du Conseil, du 31 mai 1999, concernant le rapprochement des dispositions
 législatives, réglementaires et administratives des Etats membres relatives à
 la classification, à l’emballage et à l’étiquetage des préparations dangereuses
-(Directive 1999/45/CE)40, sauf si des limites inférieures sont fixées par la
+(Directive 1999/45/CE)91, sauf si des limites inférieures sont fixées par la
 classification officielle (art. 9), par les annexes II, III ou V de la Directive
 1999/45/CE;
 
@@ -4890,7 +5281,7 @@ travail a été fixée dans la Directive 2000/39/CE de la Commission du 8 juin
 2000 relative à l’établissement de valeurs limites d’exposition professionnelle de caractère indicatif en application de la directive 98/24/CE du
 Conseil concernant la protection de la santé et de la sécurité des travailleurs
 contre les risques liés à des agents chimiques sur le lieu de travail (Directive
-2000/39/CE)41.
+2000/39/CE)92.
 
 3 Dans le cas des préparations non classées comme dangereuses, il faut indiquer les
 
@@ -4909,22 +5300,23 @@ travail est fixée par la Directive 2000/39/CE.
 4 Dans le cas des substances qui doivent figurer sur la fiche de données de sécurité
 
 en vertu des al. 2 et 3, il faut indiquer:
-40
 
-41
+91
 
-64
+92
 
-JOCE no L 200 du 30.7.1999, p. 1; modifiée en dernier lieu par la Directive 2001/60/CE
-(JOCE no L 226 du 22.8.2001, p. 5). Les actes communautaires mentionnés dans la
+JOCE no L 200 du 30.7.1999, p. 1; modifiée en dernier lieu par la Directive 2006/8/CE
+(JOCE no L 19 du 24.01.2006, p. 12). Les actes communautaires mentionnés dans la
 présente ordonnance peuvent être commandés contre facture ou consultés gratuitement
-auprès de l’organe de réception des notifications pour les produits chimiques,
-3003 Berne; ils peuvent également être consultés à l’adresse suivante: www.cheminfo.ch.
+auprès de l’organe de réception des notifications pour les produits chimiques, 3003 Berne;
+ils peuvent également être consultés à l’adresse suivante: www.cheminfo.ch.
 JOCE no L 142 du 16.6.2000, p. 47.
+
+69
 
 813.11
 
-Ordonnance
+Produits chimiques
 
 a.
 
@@ -4937,8 +5329,8 @@ les propriétés physico-chimiques dangereuses;
 
 c.
 
-le cas échéant, le numéro CAS42, EINECS43 ou ELINCS44 et la désignation
-IUPAC45.
+le cas échéant, le numéro CAS93, EINECS94 ou ELINCS95 et la désignation
+IUPAC96.
 
 5 Si la mention de la désignation chimique des substances devant figurer sur la fiche
 
@@ -4975,11 +5367,13 @@ Premiers secours
 
 dans quels cas un secours médical est requis.
 
-42
-43
+93
+94
 
-44
-45
+95
+96
+
+70
 
 Numéro attribué par le Chemical Abstract Service (CAS) pour faciliter l’identification des
 substances.
@@ -4993,11 +5387,9 @@ European List of Notified Chemical Substances (liste des substances chimiques no
 Cinquième publication. JOCE no C 72 du 11.3.2000, p. 1.
 International Union of Pure and Applied Chemistry.
 
-65
-
 813.11
 
-Produits chimiques
+Ordonnance
 
 2 Les indications quant aux premiers secours doivent être claires, succinctes et faci-
 
@@ -5068,14 +5460,14 @@ ajoutant des mentions telles que «ne jamais utiliser» ou «neutraliser avec».
 
 protection personnelle (ch. 8) ainsi que les méthodes d’élimination (ch. 13).
 
-66
+71
 
 813.11
 
-Ordonnance
-
 7
 7.1
+
+Produits chimiques
 
 Manipulation et stockage
 Manipulation
@@ -5120,18 +5512,18 @@ Contrôle de l’exposition et protection individuelle
 
 limites d’exposition sur le lieu de travail et les valeurs limites biologiques. Les
 valeurs limites des substances dangereuses pour la santé répertoriées dans la Liste
-des valeurs limites d’exposition46 publiée par la CNA doivent être indiquées. On
-46
+des valeurs limites d’exposition97 publiée par la CNA doivent être indiquées. On
+97
+
+72
 
 La brochure «Valeurs limites d’exposition aux postes de travail» est disponible contre
 facture auprès de la CNA, case postale, 6002 Lucerne; elle peut également être consultée
 à l’adresse suivante: www.suva.ch.
 
-67
-
 813.11
 
-Produits chimiques
+Ordonnance
 
 mentionnera également les procédés de contrôle et les méthodes d’observation
 recommandés. Dans le cas des préparations, il faut indiquer les valeurs des composants devant être mentionnés sur la fiche de données de sécurité en vertu du ch. 2, al.
@@ -5150,8 +5542,8 @@ viennent compléter les mesures déjà recommandées en vertu du ch. 7.1.
 
 manière précise l’équipement requis pour garantir une protection adéquate. A cet
 égard, on se référera à l’ordonnance du 12 juin 1995 sur la sécurité d’installations et
-d’appareils techniques (OSIT)47 et aux normes pertinentes du Comité européen de
-normalisation (CEN)48:
+d’appareils techniques (OSIT)98 et aux normes pertinentes du Comité européen de
+normalisation (CEN)99:
 a.
 
 protection respiratoire: dans le cas de vapeurs, poussières ou gaz dangereux,
@@ -5183,10 +5575,8 @@ Propriétés physico-chimiques
 
 physico-chimiques de la substance ou de la préparation de manière à ce que les précautions nécessaires puissent être prises, en particulier:
 
-47
-48
-
-68
+98
+99
 
 a.
 
@@ -5200,9 +5590,11 @@ odeur: si une odeur est perceptible, en donner une brève description;
 RS 819.11
 European Committee for Standardization.
 
+73
+
 813.11
 
-Ordonnance
+Produits chimiques
 
 c.
 
@@ -5284,13 +5676,13 @@ Il y a lieu d’énumérer les conditions telles que température, pression, lum
 etc., susceptibles de déclencher une réaction dangereuse et, si possible, d’expliciter
 brièvement ladite réaction.
 
-69
+74
 
 813.11
 
-10.2
+Ordonnance
 
-Produits chimiques
+10.2
 
 Matières à éviter
 
@@ -5348,13 +5740,13 @@ effets narcotiques, effets cancérogènes et mutagènes, toxicité pour la repro
 
 faire référence aux effets spécifiques que certains composants présents dans les préparations peuvent avoir sur la santé.
 
-70
+75
 
 813.11
 
-Ordonnance
-
 12
+
+Produits chimiques
 
 Informations écologiques
 
@@ -5368,6 +5760,9 @@ LC50 poisson ≤ 1 mg/l).
 l’environnement, par rapport à la nature et à l’usage probable de la substance ou de
 la préparation. Ces informations sont également requises pour les produits dangereux résultant de la dégradation de la substance ou de la préparation. Les principales
 propriétés sont les suivantes:
+
+76
+
 a.
 
 écotoxicité: on indiquera les données connues en matière de toxicité aiguë
@@ -5411,11 +5806,9 @@ potentiel d’appauvrissement de la couche d’ozone, potentiel de formation
 d’ozone photochimique, potentiel de réchauffement global (GWP, global
 warming potential).
 
-71
-
 813.11
 
-Produits chimiques
+Ordonnance
 
 3 On veillera à ce que les autres rubriques de la fiche de données de sécurité com-
 
@@ -5437,8 +5830,8 @@ que des informations sur la façon de les manipuler sans danger.
 ou de la préparation ainsi que des emballages contaminés (recyclage, incinération,
 mise à la décharge, etc.). On observera à cet égard les dispositions de la législation
 en matière de protection de l’environnement, notamment celles de l’ordonnance du
-10 décembre 1990 sur le traitement des déchets (OTD)49 et de l’ordonnance du
-22 juin 2005 sur les mouvements de déchets50.
+10 décembre 1990 sur le traitement des déchets (OTD)100 et de l’ordonnance du
+22 juin 2005 sur les mouvements de déchets101.
 
 14
 
@@ -5466,24 +5859,27 @@ santé et de l’environnement (par ex. restrictions d’usage et de mise sur le
 valeurs limites d’exposition sur le lieu de travail, valeurs limites d’émission) applicables aux substances et aux préparations devant figurer dans la fiche de données de
 sécurité.
 
-49
-50
-
-72
+100
+101
 
 RS 814.600
 RS 814.610
 
+77
+
 813.11
 
-Ordonnance
-
 16
+
+Produits chimiques
 
 Autres informations
 
 On indiquera tout autre renseignement d’importance pour la sécurité ainsi que pour
 la protection de la santé et de l’environnement, par exemple:
+
+78
+
 a.
 
 la liste des phrases R pertinentes; il y a lieu de citer intégralement toute
@@ -5505,11 +5901,3 @@ techniques);
 e.
 
 les références des principales données utilisées dans la fiche.
-
-73
-
-813.11
-
-74
-
-Produits chimiques
