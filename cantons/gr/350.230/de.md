@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.230"
 title: "Verordnung über Gebühren und Entschädigung der im Strafverfahren mitwirkenden Personen sowie das Rechnungswesen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/48173/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/48178/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9071"
 format: "pdf"
 ---
@@ -20,11 +20,8 @@ Art.
 Gebührenansätze
 1
 
-a)
-
 Strafmandatsverfahren
-3 Kompetenzentscheid der Staatsanwaltschaft in
-
+3)Kompetenzentscheid der Staatsanwaltschaft in
 Übertretungssachen
 
 Fr. 50.– bis 100.–
@@ -47,9 +44,11 @@ d)
 
 Fr. 50.– bis 500.–
 
+a)
+
 Art.
 
-2 7
+2 7)
 
 Untersuchungsverfahren
 
@@ -116,7 +115,7 @@ a)
 Jugendstrafverfahren
 
 Verfahren vor Schulbehörden nach Massgabe von Art.
-209 StPO 11
+209 StPO 11)
 
 Fr. 20.– bis 200.–
 
@@ -181,8 +180,8 @@ Art.
 Besondere Fälle
 
 In Straverfahren von ausserordentlichem Umfang, von besonderer Schwierigkeit oder mit mehreren Angeklagten können
-
 die Maximalgebühren entsprechend erhöht werden.
+
 Art.
 
 7 13
@@ -293,7 +292,6 @@ mutmassliche Höhe der Honoraransprüche einzuholen.
 21 Bevor der Untersuchungsrichter den Auftrag zu einem Gutachten erteilt, das voraussichtlich auf mehr als 5 000
 
 Franken zu stehen kommt, hat er, soweit die Umstände es erlauben, die Genehmigung des Staatsanwaltes einzuholen.
-
 IV.
 
 Entschädigung der nicht festbesoldeten Gerichtspersonen und Strafuntersuchungsorgane
@@ -344,7 +342,7 @@ Gericht weitergeleitet.
 
 3
 
-27 Sicherstellungen nach Artikel 73 StPO 28 und Sicherheitsleistungen nach Artikel 86 StPO sind unverzüglich der
+27 Sicherstellungen nach Artikel 73 StPO 28 und Sicherheitsleistungen nach Artikel 83b StPO sind unverzüglich der
 
 Finanzverwaltung zu überweisen. Nach Schluss der Untersuchungen macht ihr die Staatsanwaltschaft Mitteilung über
 die weitere Verwendung des sichergestellten Gutes.
@@ -373,14 +371,13 @@ Staats- und Bezirksgerichts- beziehungsweise Kreiskasse zu verteilen.
 Verlustanzeige unter Beilage der Eintreibungsdokumente oder einer begründeten Abschreibungsverfügung einzureichen.
 Die Abschreibung darf erst erfolgen, wenn der Schuldner erfolglos betrieben worden oder die Einleitung des
 Betreibungsverfahrens aussichtslos ist.
+32 Die Entschädigung für den amtlichen Verteidiger ist durch die Bezirksgerichts- beziehungsweise Kreiskasse
+auszuzahlen. Sind die Verfahrenskosten vom Staat zu übernehmen oder sind sie nicht innert 30 Tagen erhältlich, so
+kann das Bezirks- beziehungsweise Kreisamt dem Kanton für die Entschädigung des amtlichen Verteidigers Rechnung
+stellen. Werden die auferlegten Verfahrenskosten nachträglich ganz oder teilweise bezahlt, so ist die vergütete
+Entschädigung für den amtlichen Verteidiger dem Kanton anteilsmässig zu erstatten.
 4
 
-32 Die Entschädigung für den amtlichen Verteidiger ist durch die Bezirksgerichts- beziehungsweise Kreiskasse
-
-auszuzahlen. Sind die Verfahrenskosten vom Staat zu übernehmen oder sind sie nicht innert 30 Tagen erhältlich, so
-kann das Bezirks- beziehungsweise Kreisamt dem Departement für die Entschädigung des amtlichen Verteidigers
-Rechnung stellen. Werden die auferlegten Verfahrenskosten nachträglich ganz oder teilweise bezahlt, so ist die
-vergütete Entschädigung für den amtlichen Verteidiger dem Kanton anteilsmässig zu erstatten.
 5 Erbringt der Kanton Leistungen, deren Kosten entsprechend der Vorschusspflicht von der Bezirksgerichtskasse oder
 
 der Kreiskasse zu tragen sind, wird dem Bezirk beziehungsweise Kreis für diese Aufwendungen Rechnung gestellt.
@@ -398,7 +395,6 @@ Kantonsgericht
 
 Die Auszahlung der Entschädigungen veranlasst die Kantonsgerichtskanzlei, während der Einzug der Bussen, Kosten
 und andern Geldleistungen zugunsten der Staatskasse durch die Finanzverwaltung erfolgt.
-
 Art.
 
 24 35
@@ -411,11 +407,11 @@ Sicherheitsleistungen (Art. 83b StPO) nach Eintritt der Verfolgungsverjährung d
 Behandlung des Falles zuständigen Kreisamt.
 2 Die Abrechnung über Sicherheitsleistungen richtet sich in allen Fällen nach Artikel 83b StPO. Sicherstellungen gemäss
 
-Artikel 73 StPO 37 sind zur Bezahlung einer allfälligen Busse und sodann zur Bezahlung der Verfahrenskosten zu
+Artikel 73 StPO sind zur Bezahlung einer allfälligen Busse und sodann zur Bezahlung der Verfahrenskosten zu
 verwenden.
 Art.
 
-25 38
+25 37
 
 Zustellung der Entscheide
 
@@ -441,7 +437,7 @@ Art.
 Beschwerde
 
 Da Beschwerdeverfahren richtet sich nach den bezüglichen Bestimmungen von Artikel 7 der grossrätlichen Verordnung
-über die Kosten im Strafverfahren. 39
+über die Kosten im Strafverfahren. 38
 Art.
 
 28
@@ -449,8 +445,8 @@ Art.
 Inkrafttreten
 
 Diese Verordnung tritt auf den 1. Januar 1975 in Kraft. Sie ersetzt die Verordnung über die Entschädigung der im
-Strafverfahren mitwirkenden Personen und das Rechnungswesen im Strafverfahren vom 13. Dezember 1958 40 ,
-revidiert am 14. September 1964 41 und am 6. Dezember 1971. 42
+Strafverfahren mitwirkenden Personen und das Rechnungswesen im Strafverfahren vom 13. Dezember 1958 39 ,
+revidiert am 14. September 1964 40 und am 6. Dezember 1971. 41
 Endnoten
 1
 
@@ -530,7 +526,7 @@ Fassung gemäss RB vom 9. Dezember 1996
 
 20
 
-Art. 44 RAB zur PV, BR 170.410
+Art. 26 ff. Personalverordnung, BR 170.410
 
 21
 
@@ -558,7 +554,8 @@ Fassung gemäss RB vom 13. August 2002
 
 27
 
-Fassung gemäss RB vom 13. August 2002
+Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
+Gerichtsorganisationsgesetz Art. 1, Ziff. 5, AGS 2007, KA 1049; am 1. April 2007 in Kraft getreten.
 
 28
 
@@ -578,7 +575,8 @@ Fassung gemäss RB vom 13. August 2002
 
 32
 
-Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4283; am 1. Januar 2007 in Kraft getreten
+Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
+Gerichtsorganisationsgesetz Art. 1, Ziff. 5, AGS 2007, KA 1049; am 1. April 2007 in Kraft getreten.
 
 33
 
@@ -598,24 +596,20 @@ BR 350.000
 
 37
 
-BR 320.000
+Fassung gemäss RB vom 13. August 2002
 
 38
 
-Fassung gemäss RB vom 13. August 2002
+BR 350.200
 
 39
 
-BR 350.200
+AGS 1958, 208
 
 40
 
-AGS 1958, 208
-
-41
-
 AGS 1964, 523 (Art. 1 und 5)
 
-42
+41
 
 AGS 1971, 141 (Art. l, 4, 5, 7 und 8)
