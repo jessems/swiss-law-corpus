@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.230"
 title: "Verordnung über Gebühren und Entschädigung der im Strafverfahren mitwirkenden Personen sowie das Rechnungswesen"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/48173/it"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/48178/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9071"
 format: "pdf"
 ---
@@ -22,127 +22,154 @@ Aliquote di tasse
 1
 
 Mandati penali
-3 Decisione di competenza della Procura pubblica per
 
-contravvenzione
+3 Decisione di competenza della Procura
 
-da fr. 50.– a 100.–
+pubblica per contravvenzione
+
+da fr.
+
+50.– a
+
+100.–
 
 b)
 
 4 Istruttoria e decisione per contravvenzione
 
-da fr. 50.– a 750.–
-
 c)
 
 5 Istruttoria per crimini e delitti
 
-da fr. 50.– a 1 500.–
+da fr.
+
+50.– a
+
+1 500.–
 
 d)
 
 6 Decisione per crimini e delitti
 
-da fr. 50.– a 500.–
+da fr.
+
+50.– a
+
+500.–
 
 Art.
 
 2 7
 
-Istruttorie
-
-a)
-
 Istruttoria ad opera della Procura pubblica
-
-da fr. 80.– a 15 000.–
 
 b)
 
 Ricorso dinanzi al procuratore pubblico
-
-da fr. 120.– a 1 000.–
-
-Art.
-
 3 8
 
-Procedure giudiziarie, di ricorso e di appello
-
-a)
-
-Procedura dinanzi al Tribunale cantonale
-
-da fr. 150.– a 10 000.–
+da fr.
+da fr.
 
 b)
 
-Procedura dinanzi alla Commissione del Tribunale
-cantonale
-
-da fr. 80.– a 4 000.–
+Procedura dinanzi alla Commissione del
+Tribunale cantonale da fr. 80.– a 4 000.–
 
 c)
 
 Procedimento dinanzi alla Camera di ricorso
 
-da fr. 80.– a 5 000.–
-
 d)
 
 Procedura dinanzi al tribunale distrettuale
 
-da fr. 80.– a 8 000.–
+da fr.
 
 e)
 
-Procedura dinanzi alla commissione del tribunale
-distrettuale
+Procedura dinanzi alla commissione del
+tribunale distrettuale da fr. 80.– a
 
-da fr. 80.– a 5 000.–
-
-f)
-
-9 Procedura dinanzi al giudice competente per la
-
-carcerazione
-Art.
-a)
-
-4 10
-
-da fr. 80.– a 500.–
-
-Procedure penali concernenti i minorenni
-
-Procedura dinanzi alle autorità scolastiche giusta
-l'articolo 209 LGP 11
-
-da fr. 20.– a 200.–
-
-Decisioni del magistrato dei minorenni quale giudice
-unico
-
-da fr. 30.– a 300.–
-
-c)
-
-Procedura dinanzi al tribunale dei minorenni
-
-da fr. 80.– a 1 300.–
-
-d)
-
-Procedura dinanzi alla Camera dei minorenni
-
-da fr. 80.– a 2 000.–
+5 000.–
 
 b)
 
+4 10
+
+da fr.
+
+80.– a
+
+15 000.–
+1 000.–
+
+150.– a
+
+da fr.
+
+80.– a
+80.– a
+
+500.–
+
+Procedure penali concernenti i minorenni
+
+Procedura dinanzi alle autorità scolastiche
+giusta l'articolo 209 LGP 11 da fr. 20.– a
+Decisioni del magistrato dei minorenni
+quale giudice unico da fr. 30.– a
+
+c)
+
+Procedura dinanzi al tribunale dei
+minorenni da fr. 80.– a 1 300.–
+
+d)
+
+Procedura dinanzi alla Camera dei
+minorenni da fr. 80.– a 2 000.–
+
 Art.
 
+da fr.
+
+9 Procedura dinanzi al giudice competente
+
+per la carcerazione
+
+a)
+
+750.–
+
+Procedure giudiziarie, di ricorso e di appello
+
+Procedura dinanzi al Tribunale cantonale
+
+Art.
+
+80.– a
+120.– a
+
+a)
+
+f)
+
+50.– a
+
+Istruttorie
+
+a)
+
+Art.
+
+da fr.
+
 5 12
+
+200.–
+
+300.–
 
 Delitti contro l'onore e concorrenza sleale
 
@@ -150,35 +177,55 @@ a)
 
 Tentativo di conciliazione
 
-da fr. 50.– a 1 000.–
-
 b)
 
 Istruttoria
 
-da fr. 50.– a 2 000.–
-
 c)
 
-Ammissione a presentare la prova della verità
-
-da fr. 50.– a 2 000.–
+Ammissione a presentare la prova della
+verità da fr. 50.– a 2 000.–
 
 d)
 
 Procedura giudiziaria
 
-da fr. 80.– a 5 000.–
+da fr.
+
+da fr.
+
+50.– a
+
+da fr.
+
+50.– a
+
+1 000.–
+
+2 000.–
+
+80.– a
+
+5 000.–
+
+10 000.–
+
+5 000.–
+8 000.–
 
 e)
 
 Procedura d'appello
 
-da fr. 80.– a 6 000.–
-
 Art.
 
 6
+
+da fr.
+
+80.– a
+
+6 000.–
 
 Casi speciali
 
@@ -192,23 +239,33 @@ Tasse speciali non comprese nel procedimento penale
 
 Edizione di atti
 
-da fr. 10.– a 150.–
+da fr.
+
+10.– a
 
 Copie, per pagina
 
-fr. 5.–
+fr.
+
+5.–
 
 Copie fotostatiche, per foglio
-
-fr. 1.50
-
 Estratti e certificati
-
-da fr. 5.– a 20.–
-
 Art.
 
 8
+
+da fr.
+
+150.–
+
+fr.
+
+1.50
+
+5.– a
+
+20.–
 
 Procedimenti penali dinanzi ad autorità amministrative
 
@@ -287,6 +344,7 @@ Periti
 
 prima d'impartire l'incarico. Se ciò non è possibile data l'ampiezza delle indagini e delle perizie, si chiederà di regola un
 preventivo dell'onorario presumibile.
+
 2
 
 21 Prima di impartire l'incarico per una perizia che probabilmente costerà più di 5000 franchi il giudice istruttore deve
@@ -342,9 +400,9 @@ agli atti un conteggio delle spese di istruttoria.
 
 3
 
-27 Le garanzie ai sensi dell'articolo 73 LGP 28 e le cauzioni ai sensi dell'articolo 86 LGP sono da trasmettere senza
+27 Le garanzie ai sensi dell'articolo 73 LGP 28 e le cauzioni ai sensi dell'articolo 83b LGP sono da trasmettere senza
 
-indugio all’Amministrazione delle finanze. Conclusa l'istruttoria, la Procura pubblica comunica alla Ragioneria di Stato
+indugio all'Amministrazione delle finanze. Conclusa l'istruttoria, la Procura pubblica comunica alla Ragioneria di Stato
 cosa si debba fare di queste garanzie e cauzioni.
 4 La Procura pubblica conteggia direttamente con i danneggiati gli anticipi da essi versati per le spese giusta l'articolo
 
@@ -370,13 +428,13 @@ delle spese di istruttoria e difesa con le spese giudiziarie.
 
 allegando i documenti di incasso o un'ordinanza di radiazione motivata. La radiazione è ammessa solo dopo che il
 debitore sia stato escusso inutilmente o se è evidente che con l'esecuzione non si raggiungerebbe lo scopo.
-32 L'indennità del difensore d'ufficio deve essere versata dalla cassa di circolo rispettivamente di distretto. Se le spese
-di procedura vanno assunte dallo Stato o non sono incassabili entro 30 giorni, l'ufficio distrettuale rispettivamente di
-circolo potrà mettere in conto al Dipartimento l'indennità del difensore d'ufficio. Se in seguito le spese di procedura
-possono essere riscosse in tutto o in parte, si rimborserà al Cantone la quota spettantegli per l'indennità del difensore
-d'ufficio.
 4
 
+32 L'indennità del difensore d'ufficio deve essere versata dalla cassa di circolo rispettivamente di distretto. Se le spese
+
+di procedura vanno assunte dallo Stato o non sono incassabili entro 30 giorni, l'ufficio distrettuale rispettivamente di
+circolo potrà mettere in conto al Cantone l'indennità del difensore d'ufficio. Se in seguito le spese di procedura possono
+essere riscosse in tutto o in parte, si rimborserà al Cantone la quota spettantegli per l'indennità del difensore d'ufficio.
 5 Se il Cantone fa prestazioni le cui spese in base all'obbligo di anticipo sono a carico della cassa di circolo o della cassa
 
 di distretto, si addebitano al circolo rispettivamente al distretto queste spese. Le relative fatture sono poi da pagare
@@ -523,7 +581,7 @@ Testo giusta DG del 9 dic. 1996
 
 20
 
-Art. 44 disp. di attuazione OP, CSC 170.410
+Art. 26 e segg. dell'ordinanza sul personale, CSC 170.410
 
 21
 
@@ -551,7 +609,8 @@ Testo giusta DG del 13 ago. 2002
 
 27
 
-Testo giusta DG del 13 ago. 2002
+Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 5; AGS 2007, FUC 1049; entrato in vigore il 1° apr. 2007
 
 28
 
@@ -571,7 +630,8 @@ Testo giusta DG del 13 ago. 2002
 
 32
 
-Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4283; entrato in vigore il 1° gen. 2007
+Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 5; AGS 2007, FUC 1049; entrato in vigore il 1° apr. 2007
 
 33
 

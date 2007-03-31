@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.230"
 title: "Verordnung über Gebühren und Entschädigung der im Strafverfahren mitwirkenden Personen sowie das Rechnungswesen"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/48173/rm"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/48178/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9071"
 format: "pdf"
 ---
@@ -20,176 +20,285 @@ Art.
 Tariffas da taxas
 1
 
+Procedura da mandat penal
+
 a)
 
-Procedura da mandat penal
-3 Decisiun davart las cumpetenzas da la procura
-
-publica tar surpassaments
-
-fr. 50.– fin 100.–
+3)Decisiun davart las cumpetenzas da la procura publica tar surpassaments
 
 b)
 
 4 inquisiziun e decisiun tar surpassaments
 
-fr. 50.– fin 750.–
-
 c)
 
 5 inquisiziun tar crims e tar delicts
-
-fr. 50.– fin 1 500.–
 
 d)
 
 6 decisiun tar crims e tar delicts
 
-fr. 50.– fin 500.–
-
 Art.
 
-2 7
+2 7)
+
+fr.
+fr.
+
+fr.
+
+50.–
+50.–
+
+50.–
+fin
+
+fin
+
+fin
+
+fr.
+
+500.–
 
 Procedura d'inquisiziun
 
-a)
-
-Inquisiziun tras la procura publica
-
-fr. 80.– fin 15 000.–
-
 b)
 
-procedura da recurs davant la procuratura publica u
-davant il procuratur public
+procedura da recurs davant la procuratura publica u davant il procuratur public
 
-fr. 120.– fin 1 000.–
+fr.
 
-Art.
+80.–
 
-3 8
+fin
 
-Procedura giudiziala, procedura da recurs e d'appellaziun
+15 000.–
+fr.
 
-a)
+120.–
+
+fin
+
+500.–
 
 Procedura davant la dretgira chantunala
-
-fr. 150.– fin 10 000.–
 
 b)
 
 procedura davant la giunta da la dretgira chantunala
 
-fr. 80.– fin 4 000.–
+fr.
+
+80.–
 
 c)
 
 procedura davant la chombra da recurs
 
-fr. 80.– fin 5 000.–
+fr.
+
+80.–
+
+fin
+
+5 000.–
 
 d)
 
 procedura davant la dretgira districtuala
 
-fr. 80.– fin 8 000.–
+fr.
+
+80.–
+
+fin
+
+8 000.–
 
 e)
 
 procedura davant la giunta da la dretgira districtuala
 
-fr. 80.– fin 5 000.–
+fr.
+
+80.–
+
+fin
+
+5 000.–
 
 f)
 
-9 procedura davant la derschadra u davant il
+9 procedura davant la derschadra u davant il derschader d'arrest
 
-derschader d'arrest
-Art.
+fr.
+
+80.–
 
 4 10
 
-a)
+fin
 
-fr. 80.– fin 500.–
+fr.
+
+150.–
+
+fin
+
+10 000.–
+fin
+
+4 000.–
 
 Procedura penala per giuvenils
 
-Procedura davant autoritads da scola a norma da
-l'artitgel 209 PP 11
+a)
 
-fr. 20.– fin 200.–
+Procedura davant autoritads da scola a norma da l'artitgel 209 PP 11)
 
 b)
 
-decisiun da la procuratura u dal procuratur per giuvenils
-sco derschadra u sco derschader singul
-fr. 30.– fin 300.–
+decisiun da la procuratura u dal procuratur per giuvenils sco derschadra u sco derschader singul
+300.–
 
 c)
 
 procedura davant la dretgira per giuvenils
 
-fr. 80.– fin 1 300.–
-
 d)
 
 procedura davant la chombra penala per giuvenils
-
-fr. 80.– fin 2 000.–
 
 Art.
 
 5 12
 
-Procedura pervia da violaziun da l'onur e pervia da concurrenza illoiala
+fr.
 
-a)
+80.–
 
 Emprova da reconciliaziun
-
-fr. 50.– fin 1 000.–
 
 b)
 
 procedura d'inquisiziun
 
-fr. 50.– fin 2 000.–
-
 c)
 
 admissiun a la cumprova da distgargia
 
-fr. 50.– fin 2 000.–
+fr.
 
 d)
 
 procedura giudiziala
 
-fr. 80.– fin 5 000.–
+5 000.–
 
 e)
 
 procedura d'appellaziun
+6
 
-fr. 80.– fin 6 000.–
+fin
+
+fr.
+
+fr.
+
+20.–
+
+fin
+
+200.–
+fr.
+
+30.–
+
+1 300.–
+
+80.–
+
+fin
+
+2 000.–
+
+Procedura pervia da violaziun da l'onur e pervia
+da concurrenza illoiala
+
+a)
 
 Art.
 
-6
+1 000.–
 
-Cas spezials
+Procedura giudiziala, procedura da recurs e d'appellaziun
+
+a)
 
 Art.
 
-6
+100.–
+
+1 500.–
+
+Inquisiziun tras la procura publica
+
+3 8
+
+fin
+
+750.–
+
+a)
+
+Art.
+
+50.–
+
+fr.
+
+fr.
+
+fr.
+
+50.–
+
+50.–
+
+80.–
+fr.
+
+fin
+
+fin
+
+fin
+
+80.–
+
+1 000.–
+
+2 000.–
+
+fin
+
+50.–
+
+fin
+
+2 000.–
+
+6 000.–
 
 Cas spezials
 
 En proceduras penalas da dimensiun extraordinaria, da difficultad speziala u cun pliras atgisadas e cun plirs atgisads
 pon las taxas maximalas vegnir augmentadas correspundentamain.
+
+fin
+
 Art.
 
 7 13
@@ -198,7 +307,13 @@ Taxas spezialas ordaifer la procedura penala
 
 Ediziun d'actas
 
-fr. 10.– fin 150.–
+fr.
+
+10.–
+
+fin
+
+150.–
 
 duplicats, per pagina
 
@@ -209,12 +324,17 @@ fotocopias, per fegl
 1.50
 
 extracts ed attestaziuns
-
-fr. 5.– fin 20.–
-
 Art.
 
 8
+
+fr.
+
+5.–
+
+fin
+
+20.–
 
 Procedura penala davant autoritads administrativas
 
@@ -291,13 +411,13 @@ Art.
 
 14
 
-Expertas ed experts
+Expertas
+ed experts
 
 1 L'onurari da las expertas e dals experts sto per regla vegnir fixà da l'inquisitura u da l'inquisitur, da la procuratura u dal
 
 procuratur per giuvenils respectivamain da la presidenta u dal president da la dretgira, e quai avant che conceder
 l'incumbensa. Uschenavant che l'onurari na po betg vegnir fixà ordavant tar retschertgas e tar expertisas voluminusas,
-
 sto per regla vegnir procurà per in preventiv dals custs davart l'autezza probabla da las pretensiuns d'onurari.
 2
 
@@ -347,19 +467,20 @@ Art.
 
 Procura publica
 
-1 Las expensas ch'èn resultadas en la procedura d'inquisiziun vegnan surpigliadas anticipamain da la procura publica sin
+1 Las expensas ch'èn resultadas en la procedura d'inquisiziun vegnan surpigliadas anticipadamain da la procura publica
 
-donn e cust dal chantun. Ensemen cun las actas vegn tramessa vinavant a la dretgira ina communicaziun dals custs
+sin donn e cust dal chantun. Ensemen cun las actas vegn tramessa vinavant a la dretgira ina communicaziun dals custs
 davart ils custs d'inquisiziun resultads.
 2
 
 26 In exemplar da la communicaziun dals custs sto vegnir tramess a l'administraziun da finanzas.
 
-27 Garanzias tenor l'artitgel 73 PP 28 e prestaziuns da garanzia tenor l'artitgel 86 PP ston vegnir assegnadas
-immediatamain a l'administraziun da finanzas. Suenter che las inquisiziuns èn terminadas, communitgescha la procura
-publica a l'administraziun da finanzas l'ulteriur diever dals bains garantids.
 3
 
+27 Garanzias tenor l'artitgel 73 PP 28 e prestaziuns da garanzia tenor l'artitgel 83b PP ston vegnir assegnadas
+
+immediatamain a l'administraziun da finanzas. Suenter che las inquisiziuns èn terminadas, communitgescha la procura
+publica a l'administraziun da finanzas l'ulteriur diever dals bains segirads.
 4 Ils pajaments anticipads dals custs che vegnan prestads da persunas donnegiadas tenor l'artitgel 129 alinea 1 PP
 
 vegnan scuntrads directamain da la procura publica directamain.
@@ -392,15 +513,14 @@ sch'igl è invan d'iniziar la procedura da scussiun.
 32 L'indemnisaziun per la defensura uffiziala u per il defensur uffizial sto vegnir pajada or da la cassa da la dretgira
 
 districtuala respectivamain cirquitala. Sch'ils custs da procedura ston vegnir surpigliads dal stadi u sch'els n'èn betg
-cuntanschibels entaifer 30 dis, po l'uffizi districtual respectivamain l'uffizi cirquital metter quint al departament per
-l'indemnisaziun da la defensura uffiziala u dal defensur uffizial. Sch'ils custs da procedura vegnan pajads pli tard
-cumplainamain u parzialmain, sto l'indemnisaziun ch'è vegnida bunifitgada per la defensura uffiziala u per il defensur
-uffizial vegnir restituida proporziunalmain al chantun.
+obtegnibels entaifer 30 dis, po l'uffizi districtual respectivamain l'uffizi cirquital metter quint al chantun per l'indemnisaziun
+da la defensura uffiziala u dal defensur uffizial. Sch'ils custs da procedura vegnan pajads pli tard cumplainamain u
+parzialmain, sto l'indemnisaziun ch'è vegnida bunifitgada per la defensura uffiziala u per il defensur uffizial vegnir
+restituida proporziunalmain al chantun.
 5 Sch'il chantun furnescha prestaziuns, da las qualas ils custs ston – confurm a l'obligaziun da pajament anticipà – vegnir
 
 surpigliadas da la cassa da la dretgira districtuala u da la cassa cirquitala, vegn mess quint al district respectivamain al
 circul per questas expensas. Quests quints ston vegnir pajads er alura, sch'ils custs na pon betg vegnir adossads ad ina
-
 persuna ch'è cumpigliada en la procedura u sch'els n'èn betg cuntanschibels.
 Art.
 
@@ -545,7 +665,7 @@ versiun tenor CR dals 9 da december 1996
 
 20
 
-art. 44 DERtOP, DG 170.410
+art. 26 ss. da l'ordinaziun dal persunal, DG 170.410
 
 21
 
@@ -573,11 +693,12 @@ versiun tenor CR dals 13 d'avust 2002
 
 27
 
-DG 350.000
+versiun tenor l'art. 1 cifra 5 da l'ordinaziun da la regenza davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza a
+la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1049; entrà en vigur il 1. d'avrigl 2007
 
 28
 
-versiun tenor CR dals 13 d'avust 2002
+DG 350.000
 
 29
 
@@ -593,7 +714,8 @@ versiun tenor CR dals 13 d'avust 2002
 
 32
 
-versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4283; entrà en vigur il 1. da schaner 2007
+versiun tenor l'art. 1 cifra 5 da l'ordinaziun da la regenza davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza a
+la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1049; entrà en vigur il 1. d'avrigl 2007
 
 33
 
