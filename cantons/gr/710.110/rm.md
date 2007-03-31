@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.110"
 title: "Verordnung zum Finanzhaushaltsgesetz"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/43536/rm"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/43539/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8124"
 format: "pdf"
 ---
@@ -32,12 +32,12 @@ davart la structura e la gestiun da la contabilitad.
 lescha davart las finanzas 2 .
 Art.
 
-2
+2 3
 
 Legalitad
 
-Ils departaments ed ils posts da servetsch han da garantir sin lur champ da cumpetenza che las expensas e las
-entradas sco er las obligaziuns ed ils dretgs chantunals hajan ina basa legala suffizienta.
+Ils departaments ed ils posts da servetsch sco er las dretgiras ston garantir sin lur champ da cumpetenza che las
+expensas e che las entradas sco er che las obligaziuns e ch'ils dretgs chantunals hajan ina basa legala suffizienta.
 Art.
 
 3
@@ -144,13 +144,13 @@ Facultad finanziala e chapital ad emprest
 meds disponibels, da las provisiuns e dals dabuns.
 2
 
-3 Il departament da finanzas e vischnancas decida illimitadamain davart las fatschentas dal martgà monetar. En il rom
+4 Il departament da finanzas e vischnancas decida illimitadamain davart las fatschentas dal martgà monetar. En il rom
 
 da la gestiun da la tresoraria decida el davart las investiziuns sin il martgà da chapital e davart l'alienaziun d'investiziuns
 da facultad sco er davart l'emprest nov da chapital ester a lunga vista da mintgamai fin 10 milliuns francs.
 3
 
-4 Il departament da finanzas e vischnancas ha da procurar per in'administraziun segira ed uschè productiva sco
+5 Il departament da finanzas e vischnancas ha da procurar per in'administraziun segira ed uschè productiva sco
 
 pussaivel da la facultad da finanzas sco er per l'acquisiziun dals meds finanzials necessaris.
 Art.
@@ -229,11 +229,11 @@ b)
 
 c)
 
-5 100 pertschient sin contribuziuns d'investiziun;
+6 100 pertschient sin contribuziuns d'investiziun;
 
 d)
 
-6 100 pertschient sin contribuziuns d'investiziun;
+7 100 pertschient sin contribuziuns d'investiziun;
 
 e)
 
@@ -275,7 +275,7 @@ Finanziaziuns spezialas
 1 Las finanziaziuns spezialas vegnan alimentadas principalmain d'entradas liadas ad in intent. Ellas pon vegnir
 
 augmentadas cumplementarmain cun meds publics generals prescrits da la lescha.
-2 7 Sch'i dat in'obligaziun da pajar tschains, vegnan tschainsidas las obligaziuns ed ils pajaments anticipads da las
+2 8 Sch'i dat in'obligaziun da pajar tschains, vegnan tschainsidas las obligaziuns ed ils pajaments anticipads da las
 
 finanziaziuns spezialas a las tariffas da tschains fixadas dal departament da finanzas e vischnancas.
 3 La regenza liquidescha quellas finanziaziuns spezialas, da las qualas l'intent d'utilisaziun è scrudà u na po betg pli
@@ -363,7 +363,7 @@ Preventiv e program annual
 
 1 La regenza relascha annualmain las directivas e las finamiras per elavurar il preventiv.
 
-8 Il departament da finanzas e vischnancas coordinescha temporarmain e materialmain l'inoltraziun dal sboz dal
+9 Il departament da finanzas e vischnancas coordinescha temporarmain e materialmain l'inoltraziun dal sboz dal
 preventiv e relascha las directivas ch'èn necessarias per quai. El è autorisà d'examinar tut las dumondas e da repassar
 quellas en enclegientscha cun ils departaments e cun las dretgiras chantunalas.
 2
@@ -373,10 +373,11 @@ quellas en enclegientscha cun ils departaments e cun las dretgiras chantunalas.
 las entradas.
 4 La missiva da preventiv vegn cumplettada cun il program annual e cun las suandantas indicaziuns:
 
+10 rapport explicativ al cussegl grond cun las propostas da la regenza respectivamain da la dretgira chantunala e
+
 a)
 
-rapport explicativ al cussegl grond cun las propostas da prender in conclus;
-
+da la dretgira administrativa da prender in conclus;
 b)
 
 divergenzas essenzialas visavi il plan da finanzas;
@@ -404,7 +405,7 @@ Obligaziun quantitativa al preventiv
 
 1 Ils credits tenor preventiv ston da princip vegnir observads. Surpassaments dal credit vegnan admess mo en ils cas
 
-tenor l'artitgel 20 alinea 2 da la lescha davart las finanzas 9 .
+tenor l'artitgel 20 alinea 2 da la lescha davart las finanzas 11 .
 2 Da princip dastgan vegnir surpigliadas obligaziuns mo en il rom dals credits tenor preventiv. Obligaziuns che surpassan
 
 quest rom vegnan admessas mo cun la resalva da la concessiun da credit tras la cumissiun da gestiun dal cussegl
@@ -436,62 +437,65 @@ concedidas.
 pussaivel ston ils credits posteriurs vegnir cumpensads cun expensas pli pitschnas.
 3
 
-10 Expensas supplementaras en il senn da l'artitgel 20 alinea 2 litera d) da la lescha davart las finanzas ston vegnir
-
-gulivadas cumplettamain il medem onn da gestiun tras entradas supplementaras u expensas pli pitschnas che han in
-liom causal cun las expensas supplementaras u che pertutgan il medem object u il medem project. Ellas ston vegnir
-communitgadas ordavant al departament da finanzas e vischnancas cun il formular correspundent.
-4 La controlla da finanzas preschenta a la cumissiun da gestiun dal cussegl grond las dumondas da credits posteriurs da
-
-la regenza e quellas da las dretgiras chantunalas rimnadas en serias.
-Art.
-
-27
-
-Surpassaments da credits
-
-1 Sch'i vegnan fatgas senza credit expensas, per las qualas ins è obligà da dumandar in credit posteriur, suttametta la
-
-regenza quellas al cussegl grond ensemen cun il quint dal chantun per dar distgargia. Davart expensas supplementaras
-liberadas dal credit posteriur tenor l'artitgel 20 alinea 2 da la lescha davart las finanzas 11 sto el vegnir orientà a moda
-summara en il rom dal rendaquint.
-2 Expensas supplementaras da las dretgiras chantunalas tenor l'artitgel 20 alinea 2 litera c) da la lescha davart las
-
-finanzas ston vegnir communitgadas ordavant a la cumissiun da gestiun dal cussegl grond.
-3
-
 12 Expensas supplementaras en il senn da l'artitgel 20 alinea 2 litera d) da la lescha davart las finanzas ston vegnir
 
 gulivadas cumplettamain il medem onn da gestiun tras entradas supplementaras u expensas pli pitschnas che han in
 liom causal cun las expensas supplementaras u che pertutgan il medem object u il medem project. Ellas ston vegnir
 communitgadas ordavant al departament da finanzas e vischnancas cun il formular correspundent.
+
+4 La controlla da finanzas preschenta a la cumissiun da gestiun dal cussegl grond las dumondas da credits posteriurs da
+
+la regenza e quellas da las dretgiras chantunalas rimnadas en serias.
+Art.
+1
+
+27
+
+Surpassaments da credits
+
+13 Sch'i vegnan fatgas senza credit expensas, per las qualas ins è obligà da dumandar in credit posteriur, ston quellas
+
+vegnir suttamessas al cussegl grond ensemen cun il quint dal chantun per dar distgargia.
+2
+
+14 Davart expensas supplementaras liberadas dal credit posteriur sto il cussegl grond vegnir orientà a moda
+
+summarica en il rom dal rendaquint.
+15 Expensas supplementaras en il senn da l'artitgel 20 alinea 2 litera d) da la lescha davart las finanzas ston vegnir
+gulivadas cumplettamain il medem onn da gestiun tras entradas supplementaras u expensas pli pitschnas che han in
+liom causal cun las expensas supplementaras u che pertutgan il medem object u il medem project. Ellas ston vegnir
+communitgadas ordavant al departament da finanzas e vischnancas cun il formular correspundent.
+3
+
 4 Ils departaments decidan davart surpassaments da credits en il senn da l'artitgel 20 alinea 2 litera e) da la lescha
 
 davart las finanzas (defensiun cunter donns). La regenza sto vegnir orientada immediatamain da quai.
-5 Per expensas tenor l'artitgel 20 alinea 2 litera f) da la lescha davart las finanzas (cunfin da toleranza) valan las
+5 Per expensas tenor l'artitgel 20 alinea 2 litera f da la lescha davart las finanzas (cunfin da toleranza) valan las
 
 disposiziuns generalas davart credits posteriurs e las suandantas cumpetenzas e proceduras da concessiun:
+16 fin 3 000 francs u, sche las expensas surpassan quest import, fin 2 pertschient per credit tenor preventiv ils
+
 a)
 
-fin 3 000 francs u, sche las expensas surpassan quest import, fin 2 pertschient per credit tenor preventiv ils posts
-da servetsch senza procedura speziala. En cas da basegn pon ils departaments limitar questa cumpetenza;
-
+posts da servetsch respectivamain la dretgira chantunala e la dretgira administrativa senza procedura speziala.
+En cas da basegn pon ils departaments limitar questa cumpetenza;
 b)
 
 fin 20 000 francs per credit tenor preventiv il departament cumpetent cun in formular da dumonda spezial;
 
 c)
 
-fin 50 000 francs per credit tenor preventiv la regenza cun in formular da dumonda spezial.
+17 fin 50 000 francs per credit tenor preventiv la regenza respectivamain la dretgira chantunala e la dretgira
 
+administrativa cun in formular da dumonda spezial.
 6
 
-13 Expensas supplementaras en il rom da credits d'impegn tenor l'artitgel 20 alinea 2 litera g) da la lescha davart las
+18 Expensas supplementaras en il rom da credits d'impegn tenor l'artitgel 20 alinea 2 litera g) da la lescha davart las
 
 finanzas da passa 1 milliun francs basegnan il consentiment precedent dal departament da finanzas e vischnancas.
 Art.
 
-28 14
+28 19
 
 Diever dals credits en cas da posts vacants ed en cas d'absenzas da la lavur
 
@@ -503,7 +507,7 @@ Art.
 
 Spustaments dals credits per ils custs reals
 
-En il senn da l'artitgel 20 alinea 2 litera h) da la lescha davart las finanzas 15 pon vegnir permess spustaments da credits
+En il senn da l'artitgel 20 alinea 2 litera h) da la lescha davart las finanzas 20 pon vegnir permess spustaments da credits
 aifer ils contos dals custs reals (gruppa da contos 31) d'in post da servetsch – senza ch'ina necessitad u urgenza
 speziala saja cumprovada – fin 20 000 francs tras il departament e passa 20 000 francs tras la regenza.
 Art.
@@ -512,7 +516,7 @@ Art.
 
 Spustaments dals credits per la construcziun da las vias
 
-En il senn da l'artitgel 20 alinea 2 litera h) da la lescha davart las finanzas 16 pon vegnir permess spustaments da credits
+En il senn da l'artitgel 20 alinea 2 litera h) da la lescha davart las finanzas 21 pon vegnir permess spustaments da credits
 aifer ils credits d'investiziun per l'amplificaziun da las vias naziunalas, da las vias chantunalas e da las vias da colliaziun
 (gruppa da contos 501) – senza ch'ina necessitad u urgenza speziala saja cumprovada – fin 100 000 francs pro cas tras
 l'uffizi da construcziun bassa, fin 400 000 francs pro cas tras il departament e sur 400 000 francs tras la regenza.
@@ -540,7 +544,6 @@ decisiun per realisar il project.
 3 Sch'in project cuntegna tant expensas novas tenor il dretg da finanzas sco er expensas liadas, ston quellas vegnir
 
 eruidas e cumprovadas.
-
 4 La calculaziun dals custs sto vegnir fatga sin basa dal stadi dals pretschs il pli actual. Uschenavant ch'ina chareschia
 
 futura sto vegnir resguardada, sto il credit d'impegn vegnir provedì cun ina clausula da pretschs.
@@ -557,15 +560,16 @@ Art.
 
 quai èn spezialmain las acquisiziuns cumpensatorias en il rom da las prescripziuns dal plan da finanzas sco er ils
 projects da vias.
-2 17 Credits d'impegn e credits supplementars ston vegnir dumandads al cussegl grond cun ina missiva speziala, sch'els
+2 22 Credits d'impegn e credits supplementars ston vegnir dumandads al cussegl grond cun ina missiva speziala, sch'els
 
 èn suttamess al referendum da finanzas facultativ u obligatori. En ils ulteriurs cas pon els er vegnir dumandads cun la
 missiva tar il preventiv per il quint dal chantun, uschia che la regenza sto però approvar ordavant il project.
-18 En cas urgents po la regenza proponer credits supplementars che n'èn betg suttamess al referendum da finanzas, a
-la cumissiun da gestiun dal cussegl grond per mauns dal cussegl grond, e quai tras in conclus simpel da la regenza. La
-cumissiun da gestiun po suttametter la proposta da la regenza al cussegl grond en la proxima sessiun per la decisiun.
 3
 
+23 En cas urgents po la regenza proponer credits supplementars che n'èn betg suttamess al referendum da finanzas, a
+
+la cumissiun da gestiun dal cussegl grond per mauns dal cussegl grond, e quai tras in conclus simpel da la regenza. La
+cumissiun da gestiun po suttametter la proposta da la regenza al cussegl grond en la proxima sessiun per la decisiun.
 Art.
 
 34
@@ -590,13 +594,17 @@ Art.
 1 Per expensas supplementaras chaschunadas da la chareschia e da las leschas n'è betg necessari in credit
 
 supplementar.
-2 Dumondas da credits supplementars vegnan suttamessas dals departaments e da las dretgiras chantunalas a la
+2
 
-regenza. La regenza transmetta, cun resalva d'ina eventuala votaziun dal pievel, las dumondas concludidas da credits
-supplementars al cussegl grond per l'approvaziun.
-3 Credits supplementars ston vegnir dumandads dal cussegl grond cun ina missiva speziala, sche la regenza ha gia
+24 Dumondas da credits supplementars vegnan suttamessas dals departaments a la regenza. La regenza transmetta,
 
-dumandà il credit d'impegn correspundent cun ina missiva.
+cun resalva d'ina eventuala votaziun dal pievel, las dumondas da credits supplementars ch'èn vegnidas concludidas al
+cussegl grond per l'approvaziun.
+3
+
+25 Credits supplementars ston vegnir dumandads dal cussegl grond cun ina missiva speziala, sche er il credit d'impegn
+
+correspundent è vegnì dumandà cun ina missiva speziala.
 Art.
 
 36
@@ -627,15 +635,17 @@ quint da la circulaziun dals meds finanzials.
 
 chantun. Areguard il cuntegn s'orientescha el tenor las normas renconuschidas generalmain per il rendaquint da las
 finanzas publicas. Integradas ston vegnir spezialmain las suandantas indicaziuns:
+
 a)
 
-in rapport explicativ al cussegl grond cun las propostas da prender in conclus;
+26 in rapport explicativ al cussegl grond cun las propostas da la regenza respectivamain da la dretgira chantunala e
 
+da la dretgira administrativa da prender in conclus;
 b)
 
 la cumparegliaziun cun il preventiv e cun il quint da l'onn precedent sco er la motivaziun da divergenzas
-
 essenzialas visavi il preventiv;
+
 c)
 
 la structuraziun funcziunala da las expensas;
@@ -703,7 +713,7 @@ supplementarmain.
 e ston vegnir adattadas regularmain al svilup dals custs.
 Art.
 
-39 19
+39 27
 
 Exemziun da taxas
 
@@ -736,7 +746,7 @@ Art.
 Examinaziun periodica
 
 Ils departaments surveglian periodicamain las contribuziuns chantunalas sin fundament d'in urden da prioritads prescrit
-da la regenza tenor ils princips da la lescha davart las finanzas 20 .
+da la regenza tenor ils princips da la lescha davart las finanzas 28 .
 Art.
 
 43
@@ -744,6 +754,7 @@ Art.
 Obligaziuns da contribuziun pendentas
 
 Ils posts da servetsch annunzian a l'administraziun da finanzas il stadi da las contribuziuns concedidas, liberadas e anc
+
 pendentas, mintgamai suenter la scadenza d'in onn chalendar.
 Art.
 
@@ -795,9 +806,9 @@ Art.
 Cumpetenzas
 47
 
-Departament da finanzas e vischnancas 21
+Departament da finanzas e vischnancas 29
 
-22 Il departament da finanzas e vischnancas ha spezialmain:
+30 Il departament da finanzas e vischnancas ha spezialmain:
 
 a)
 
@@ -822,7 +833,7 @@ selvicultura.
 las taxas d'admoniziun e d'incassament sco er ils imports decisivs per las restituziuns.
 Art.
 
-48 23
+48 31
 
 Procedura da cunrapport
 
@@ -836,23 +847,32 @@ dal preventiv.
 vischnancas ed en connex cun missivas quatter emnas.
 Art.
 
-49
+48a 32
 
-Dretgiras chantunalas, chanzlia chantunala e departaments
+Dretgiras chantunalas
 
-1 Las dretgiras chantunalas han il medem status da credit sco la regenza.
-2
+1 Uschenavant che questa ordinaziun surdat las cumpetenzas da decisiun als departaments u als posts da servetsch,
 
-24 La cumissiun da surveglianza davart ils advocats e la cumissiun da notariat tutgan – areguard il credit – tar il champ
+vala questa surdada er per la dretgira chantunala e per la dretgira administrativa.
+2 Las incumbensas tenor l'artitgel 50 da questa ordinaziun ston vegnir liquidadas da la dretgira chantunala e da la
+
+dretgira administrativa.
+Art.
+
+49 33
+
+Departaments, chanzlia chantunala
+
+1 Per lur champ da finanzas pon ils departaments relaschar disposiziuns e directivas. Questas disposiziuns e directivas
+
+ston vegnir communitgadas al departament da finanzas e vischnancas, a l'administraziun da finanzas ed a la controlla da
+finanzas.
+2 La chanzlia chantunala ha il medem status da credit sco ils departaments.
+3
+
+34 La cumissiun da surveglianza davart ils advocats e la cumissiun da notariat tutgan – areguard il credit – tar il champ
 
 da cumpetenza dal departament da giustia, segirezza e sanadad.
-3 La chanzlia chantunala ha il medem status da credit sco ils departaments.
-
-25 Las dretgiras chantunalas ed ils departaments pon relaschar disposiziuns e directivas per lur sectur da finanzas.
-Questas disposiziuns e directivas ston vegnir communitgadas al departament da finanzas e vischnancas, a
-l'administraziun da finanzas ed a la controlla da finanzas.
-4
-
 Art.
 
 50
@@ -956,6 +976,7 @@ Vendita da bains materials e da locaziuns
 
 administrativa e per la locaziun d'immobiglias sa drizzan confurm al senn tenor l'artitgel 51 alineas 3 e 4 (delegaziun da
 las cumpetenzas d'expensas).
+
 2 La vendita u la locaziun sto succeder a cundiziuns confurmas al martgà.
 
 Art.
@@ -966,7 +987,7 @@ Renunzias d'entradas
 
 1 La renunzia d'entradas vala da princip sco expensa en il senn da l'artitgel 9 alinea 1 da la lescha davart las finanzas dal
 
-chantun Grischun 26 .
+chantun Grischun 35 .
 2 Da requirir dabuns dastgan ins renunziar dal tuttafatg u parzialmain mo, sche:
 
 a)
@@ -1002,7 +1023,7 @@ fin 5 000 francs il post da servetsch incumbensà cun l'incassament;
 
 b)
 
-27 en ils ulteriurs cas il departament da finanzas e vischnancas.
+36 en ils ulteriurs cas il departament da finanzas e vischnancas.
 
 Art.
 1
@@ -1011,7 +1032,7 @@ Art.
 
 Persunas cun dretg da far expensas
 
-28 Ils departaments pon designar en emprima lingia las manadras u ils manaders dals posts da servetsch respectivs e
+37 Ils departaments pon designar en emprima lingia las manadras u ils manaders dals posts da servetsch respectivs e
 
 lur substitutas u substituts sco persunas cun dretg da far expensas per lur champ specific. En posts da servetsch pli
 gronds po questa cumpetenza vegnir concedida, cun il consentiment dal departament da finanzas e vischnancas, er ad
@@ -1070,7 +1091,6 @@ Obligaziun da tegnair en salv
 
 Ils documents da la contabilitad ston vegnir tegnids en salv uschè ditg ch'els ston star a disposiziun sco meds da
 cumprova per constatar relaziuns da debit e da pretensiun, almain però durant 10 onns.
-
 IX.
 
 Disposiziuns finalas
@@ -1082,7 +1102,7 @@ Art.
 Aboliziun da relaschs
 
 Cun l'entrada en vigur da questa ordinaziun vegnan abolidas las disposiziuns executivas tar la lescha davart las finanzas
-dals 8 da december 1998 29 .
+dals 8 da december 1998 38 .
 Art.
 
 61
@@ -1101,7 +1121,8 @@ DG 710.100
 
 3
 
-versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
+versiun tenor l'art. 1 cifra 9 da l'ordinaziun da la regenza davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza a la
+lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1053; entrà en vigur il 1. d'avrigl 2007
 
 4
 
@@ -1109,7 +1130,7 @@ versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
 
 5
 
-versiun tenor CR dals 18 d'avrigl 2006; mess en vigur retroactivamain per ils 31 da december 2005
+versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
 
 6
 
@@ -1117,7 +1138,7 @@ versiun tenor CR dals 18 d'avrigl 2006; mess en vigur retroactivamain per ils 31
 
 7
 
-versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
+versiun tenor CR dals 18 d'avrigl 2006; mess en vigur retroactivamain per ils 31 da december 2005
 
 8
 
@@ -1125,11 +1146,12 @@ versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
 
 9
 
-DG 710.100
+versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
 
 10
 
-versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
+versiun tenor l'art. 1 cifra 9 da l'ordinaziun da la regenza davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza a
+la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1053; entrà en vigur il 1. d'avrigl 2007
 
 11
 
@@ -1141,28 +1163,35 @@ versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
 
 13
 
-versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
+versiun tenor l'art. 1 cifra 9 da l'ordinaziun da la regenza davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza a
+la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1053; entrà en vigur il 1. d'avrigl 2007
 
 14
 
-versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
+versiun tenor l'art. 1 cifra 9 da l'ordinaziun da la regenza davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza a
+la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1053; entrà en vigur il 1. d'avrigl 2007
 
 15
 
-DG 710.100
+versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
 
 16
 
-DG 710.100
+versiun tenor l'art. 1 cifra 9 da l'ordinaziun da la regenza davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza a
+la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1053; entrà en vigur il 1. d'avrigl 2007
 
 17
 
-versiun tenor CR dals 18 d'avrigl 2006; mess en vigur retroactivamain per ils 31 da december 2005
+versiun tenor l'art. 1 cifra 9 da l'ordinaziun da la regenza davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza a
+la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1053; entrà en vigur il 1. d'avrigl 2007
+
+18
+
+versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
 
 19
 
-versiun tenor l'art. 18 cifra 5 da l'ordinaziun davart ils custs en proceduras administrativas dals 12 da december 2006;
-entrà en vigur il 1. da schaner 2007
+versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
 
 20
 
@@ -1170,36 +1199,74 @@ DG 710.100
 
 21
 
-versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
+DG 710.100
 
 22
 
-versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
-
-23
-
-versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
+versiun tenor CR dals 18 d'avrigl 2006; mess en vigur retroactivamain per ils 31 da december 2005
 
 24
 
-versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
+versiun tenor l'art. 1 cifra 9 da l'ordinaziun da la regenza davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza a
+la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1054; entrà en vigur il 1. d'avrigl 2007
 
 25
 
-versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
+versiun tenor l'art. 1 cifra 9 da l'ordinaziun da la regenza davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza a
+la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1054; entrà en vigur il 1. d'avrigl 2007
 
 26
 
-DG 710.100
+versiun tenor l'art. 1 cifra 9 da l'ordinaziun da la regenza davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza a
 
+la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1054; entrà en vigur il 1. d'avrigl 2007
 27
 
-versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
+versiun tenor l'art. 18 cifra 5 da l'ordinaziun davart ils custs en proceduras administrativas dals 12 da december 2006;
+entrà en vigur il 1. da schaner 2007
 
 28
 
-versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
+DG 710.100
 
 29
+
+versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
+
+30
+
+versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
+
+31
+
+versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
+
+32
+
+integraziun tenor l'art. 1 cifra 9 da l'ordinaziun da la regenza davart l'adattaziun e l'aboliziun d'ordinaziuns da la
+regenza a la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1054; entrà en vigur il 1. d'avrigl 2007
+
+33
+
+versiun tenor l'art. 1 cifra 9 da l'ordinaziun da la regenza davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza a
+la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1054; entrà en vigur il 1. d'avrigl 2007
+
+34
+
+versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
+
+35
+
+DG 710.100
+
+36
+
+versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
+
+37
+
+versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
+
+38
 
 CUL 1998, 4409 e midadas tenor il register CUL
