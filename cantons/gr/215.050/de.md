@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "215.050"
 title: "Verordnung über die Bevorschussung von Unterhaltsbeiträgen für unterhaltsberechtigte Kinder"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/49043/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/49051/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9258"
 format: "pdf"
 ---
@@ -152,10 +152,11 @@ Art.
 
 b) Inhalt
 
-1 Im Gesuch sind Angaben zu machen über Personalien, Einkommens- und Vermögensverhältnisse des
+14 Im Gesuch sind Angaben zu machen über Personalien, Einkommens- und Vermögensverhältnisse des
+unterhaltsberechtigten Kindes, seiner Eltern und einer allenfalls mit dem nicht verpflichteten Elternteil verheirateten, in
+eingetragener Partnerschaft oder in faktischer Lebensgemeinschaft lebenden Person.
+1
 
-unterhaltsberechtigten Kindes, seiner Eltern und einer allenfalls mit dem nicht verpflichteten Elternteil verheirateten oder
-in eheähnlichem Verhältnis lebenden Drittperson.
 2 Dem Gesuch sind beizulegen:
 
 a)
@@ -197,11 +198,11 @@ Rückerstattung
 Nettobeiträge zurückzuerstatten, soweit es durch die Erbschaft bereichert ist.
 Art.
 
-12 14
+12 15
 
 Beratung
 
-Das Departement für Volkswirtschaft und Soziales erlässt Weisungen und berät die Gemeinden beim Vollzug dieser
+Das Departement für Volkswirtschaft und Soziales erlässt Wei-sungen und berät die Gemeinden beim Vollzug dieser
 Verordnung.
 Art.
 
@@ -212,7 +213,7 @@ Inkrafttreten
 1 Diese Verordnung tritt am 1. Januar 1987 in Kraft.
 2 Auf diesen Zeitpunkt wird die Verordnung über die Bevorschussung von Unterhaltsbeiträgen für unmündige Kinder vom
 
-27. September 1977 15 aufgehoben.
+27. September 1977 16 aufgehoben.
 Endnoten
 
 1
@@ -269,9 +270,15 @@ Fassung gemäss GRB vom 29. November 1995; siehe FN zu Art. 1
 
 14
 
+Fassung gemäss Verordnung über die Anpassung grossrätlicher Verordnungen an das Bundesgesetz über die
+eingetragene Partnerschaft gleichgeschlechtlicher Paare Art. 1, Ziff. 1, AGS 2007, KA 1028; am 1. April 2007 in Kraft
+getreten.
+
+15
+
 Fassung gemäss Verordnung über die Aufhebung und Anpassung grossrätlicher Erlasse im Zusammenhang mit der
 Reorganisation der kantonalen Verwaltung; AGS 2006, KA 4266; am 1. Januar 2007 in Kraft getreten
 
-15
+16
 
 AGS 1977, 199
