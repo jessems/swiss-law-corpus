@@ -4,8 +4,8 @@ sr: "414.132.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/652"
 title: "Ordonnance du 14 juin 2004 sur le contrôle des études menant au bachelor et au master à l'Ecole polytechnique fédérale de Lausanne (Ordonnance sur le contrôle des études à l'EPFL)"
 lang: "fr"
-version: "2006-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/652/20061023/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-652-20061023-fr-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/652/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-652-20070401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -106,9 +106,9 @@ Branches
 1 Une branche est une matière ou un ensemble de matières faisant l’objet d’un
 
 contrôle qui donne lieu à une note.
-2 Une branche dite de semestre est une branche notée exclusivement pendant le se-
+2 Une branche dite de semestre est une branche notée exclusivement pendant le
 
-mestre ou l’année.
+semestre ou l’année.
 3 Une branche dite d’examen est une branche notée exclusivement pendant une ses-
 
 sion d’examens.
@@ -131,19 +131,21 @@ Plans d’études et règlements d’application du contrôle des études
 
 Les plans d’études et les règlements d’application édictés par la direction de l’EPFL
 définissent pour chaque section:
-a.
+
 3
 
 2
 
-les branches de semestre et les branches d’examen;
+Nouvelle teneur selon le ch. I de l’O de la direction de l’EPFL du 22 mai 2006,
+en vigueur depuis le 23 oct. 2006 (RO 2006 4125).
 
-Nouvelle teneur selon le ch. I de l'O de la direction de l'EPFL du 22 mai 2006, en vigueur
-depuis le 23 oct. 2006 (RO 2006 4125).
-
-Ordonnance sur le contrôle des études à l'EPFL
+Ordonnance sur le contrôle des études à l’EPFL
 
 414.132.2
+
+a.
+
+les branches de semestre et les branches d’examen;
 
 b.
 
@@ -226,14 +228,13 @@ Sessions d’examens, inscription, régime applicable
 1 L’EPFL organise deux sessions d’examens par année académique: en hiver et en
 
 été. Ces sessions ont lieu à l’issue des périodes de cours semestrielles.4
-2 Le service académique organise les examens. Il fixe les dates des sessions, les mo-
+2 Le service académique organise les examens. Il fixe les dates des sessions, les
 
-dalités d’inscription et les horaires, qu’il porte à la connaissance des intéressés.
-3 Il communique la période d’inscription aux examens.
+modalités d’inscription et les horaires, qu’il porte à la connaissance des intéressés.
 4
 
-Nouvelle teneur selon le ch. I de l'O de la direction de l'EPFL du 22 mai 2006, en vigueur
-depuis le 23 oct. 2006 (RO 2006 4125).
+Nouvelle teneur selon le ch. I de l’O de la direction de l’EPFL du 22 mai 2006,
+en vigueur depuis le 23 oct. 2006 (RO 2006 4125).
 
 3
 
@@ -241,6 +242,7 @@ depuis le 23 oct. 2006 (RO 2006 4125).
 
 Haute école
 
+3 Il communique la période d’inscription aux examens.
 4 Les inscriptions aux diverses épreuves d’une session deviennent définitives dix
 
 jours avant le début de ladite session; dès lors qu’elles sont définitives, l’étudiant ne
@@ -256,14 +258,14 @@ Art. 10
 
 Interruption des examens et absence
 
-1 Lorsque la session a débuté, l’étudiant ne peut l’interrompre que pour un motif im-
+1 Lorsque la session a débuté, l’étudiant ne peut l’interrompre que pour un motif
 
-portant et dûment justifié, notamment une maladie ou un accident attesté par un certificat médical, ou une période de service militaire. Il doit aviser immédiatement le
-service académique et lui présenter les pièces justificatives nécessaires, au plus tard
-dans les trois jours qui suivent la survenance du motif d’interruption.
-2 Le vice-président pour les affaires académiques décide de la validité du motif in-
-
-voqué.
+important et dûment justifié, notamment une maladie ou un accident attesté par un
+certificat médical, ou une période de service militaire. Il doit aviser immédiatement
+le service académique et lui présenter les pièces justificatives nécessaires, au plus
+tard dans les trois jours qui suivent la survenance du motif d’interruption.
+2 Le vice-président pour les affaires académiques décide de la validité du motif
+invoqué.
 3 L’invocation de motifs personnels ou la présentation d’un certificat médical après
 
 l’épreuve ne justifient pas l’annulation d’une note.
@@ -297,10 +299,9 @@ ché, le directeur de section désigne un remplaçant.
 2 Si les règlements d’application du contrôle des études n’en disposent pas autre-
 
 ment, l’enseignant:
-
 4
 
-Ordonnance sur le contrôle des études à l'EPFL
+Ordonnance sur le contrôle des études à l’EPFL
 
 414.132.2
 
@@ -358,9 +359,9 @@ Art. 16
 
 Commissions d’examen
 
-1 Des commissions d’examen peuvent être mises sur pied pour les branches de se-
+1 Des commissions d’examen peuvent être mises sur pied pour les branches de
 
-mestre. L’évaluation se fait alors sur la base d’une présentation orale par l’étudiant.
+semestre. L’évaluation se fait alors sur la base d’une présentation orale par l’étudiant.
 2 Outre l’enseignant et l’expert, les commissions d’examen peuvent comprendre les
 
 assistants et les chargés de cours qui ont participé à l’enseignement, ainsi que
@@ -437,7 +438,7 @@ RS 414.138.2
 RS 414.132.3
 RS 172.021
 
-Ordonnance sur le contrôle des études à l'EPFL
+Ordonnance sur le contrôle des études à l’EPFL
 
 Chapitre 2
 
@@ -455,15 +456,12 @@ Examen9
 tique équivaut à un échec, sous réserve de l’al. 3.11
 3 Lorsque l’étudiant fait valoir un motif valable d’interruption de la session au sens
 
-de l’art. 10, le vice-président pour les affaires académiques peut l’autoriser à se présenter à une session extraordinaire organisée au printemps.
-4 Les notes des branches examinées restent acquises si le vice-président pour les af-
+de l’art. 10, le vice-président pour les affaires académiques peut l’autoriser à terminer l’examen à la session ordinaire correspondante de l’année suivante. 12
+4 Les notes des branches examinées restent acquises si le vice-président pour les
 
-faires académiques considère l’interruption justifiée.
-5 L’étudiant admis à se présenter à la session de printemps peut être autorisé à suivre
+affaires académiques considère l’interruption justifiée.
+5 ...13
 
-l’enseignement du semestre d’hiver supérieur sur décision du vice-président pour les
-affaires académiques. En cas d’échec à la session de printemps, l’étudiant reprend
-les études du cycle propédeutique.
 Art. 22
 
 Moyennes
@@ -484,9 +482,8 @@ Répétition
 
 1 Si un étudiant a échoué à l’examen propédeutique, il peut le présenter une seconde
 
-fois aux sessions ordinaires correspondantes de l’année qui suit l’échec.12
+fois aux sessions ordinaires correspondantes de l’année qui suit l’échec.14
 2 Un échec, au niveau du cycle propédeutique, subi dans une EPF ou dans une autre
-
 haute école, suisse ou étrangère, pour un même domaine d’études, équivaut à un
 échec à l’examen propédeutique à l’EPFL.
 
@@ -494,15 +491,21 @@ haute école, suisse ou étrangère, pour un même domaine d’études, équivau
 10
 11
 12
+13
+14
 
-Nouvelle teneur selon le ch. I de l'O de la direction de l'EPFL du 22 mai 2006, en vigueur
-depuis le 23 oct. 2006 (RO 2006 4125).
-Abrogé par le ch. I de l'O de la direction de l'EPFL du 22 mai 2006, avec effet au
+Nouvelle teneur selon le ch. I de l’O de la direction de l’EPFL du 22 mai 2006,
+en vigueur depuis le 23 oct. 2006 (RO 2006 4125).
+Abrogé par le ch. I de l’O de la direction de l’EPFL du 22 mai 2006, avec effet au
 23 oct. 2006 (RO 2006 4125).
-Nouvelle teneur selon le ch. I de l'O de la direction de l'EPFL du 22 mai 2006, en vigueur
-depuis le 23 oct. 2006 (RO 2006 4125).
-Nouvelle teneur selon le ch. I de l'O de la direction de l'EPFL du 22 mai 2006, en vigueur
-depuis le 23 oct. 2006 (RO 2006 4125).
+Nouvelle teneur selon le ch. I de l’O de la direction de l’EPFL du 22 mai 2006,
+en vigueur depuis le 23 oct. 2006 (RO 2006 4125).
+Nouvelle teneur selon le ch. I de l’O de la direction de l’EPFL du 22 mai 2006,
+en vigueur depuis le 1er avril 2007 (RO 2006 4125).
+Abrogé par le ch. I de l’O de la direction de l’EPFL du 22 mai 2006, avec effet au
+1er avril 2007 (RO 2006 4125).
+Nouvelle teneur selon le ch. I de l’O de la direction de l’EPFL du 22 mai 2006,
+en vigueur depuis le 23 oct. 2006 (RO 2006 4125).
 
 7
 
@@ -513,7 +516,7 @@ Haute école
 3 Une moyenne suffisante dans le bloc des branches d’examen ou dans celui des
 
 branches de semestre reste acquise en cas de répétition.
-4 ...13
+4 ...15
 5 Tout bloc devant être répété doit l’être dans son intégralité.
 
 Chapitre 3
@@ -558,18 +561,18 @@ Les préalables sont les branches pour lesquelles les crédits doivent être obt
 pouvoir suivre d’autres matières. Ils sont définis dans les règlements d’application
 du contrôle des études ou dans les livrets des cours.
 
-13
+15
 
 8
 
-Abrogé par le ch. I de l'O de la direction de l'EPFL du 22 mai 2006, avec effet au
+Abrogé par le ch. I de l’O de la direction de l’EPFL du 22 mai 2006, avec effet au
 23 oct. 2006 (RO 2006 4125).
 
-Ordonnance sur le contrôle des études à l'EPFL
+Ordonnance sur le contrôle des études à l’EPFL
 
 414.132.2
 
-Art. 2814
+Art. 2816
 Art. 29
 
 Conditions de réussite
@@ -584,7 +587,7 @@ mément à la présente ordonnance et au règlement d’application de la sectio
 4 L’étudiant qui n’a pas acquis les crédits requis dans le délai fixé à l’al. 3, soit dans
 
 les délais fixés aux art. 6, al. 2, 7, al. 3, 8, al. 3, 9, al. 2, et 10, al. 2, de l’ordonnance
-du 14 juin 2004 sur la formation à l’EPFL15, a définitivement échoué au cycle,
+du 14 juin 2004 sur la formation à l’EPFL17, a définitivement échoué au cycle,
 respectivement au bachelor ou au master.
 Art. 30
 
@@ -592,7 +595,7 @@ Répétition
 
 1 Une branche ne peut être répétée qu’une fois, l’année suivante, pendant la session
 
-ordinaire correspondante.16 Au surplus, une session de rattrapage peut être accordée
+ordinaire correspondante.18 Au surplus, une session de rattrapage peut être accordée
 en vertu de l’art. 31.
 2 Si l’étudiant a déjà subi un échec dans une ou plusieurs branches analogues dans
 
@@ -606,7 +609,7 @@ Rattrapage
 
 1 L’étudiant qui a échoué à l’examen dans deux branches au plus peut participer à
 
-une session de rattrapage, organisée par le directeur de la section concernée:17
+une session de rattrapage, organisée par le directeur de la section concernée:19
 a.
 
 à la fin du cycle bachelor, s’il n’a pas obtenu 120 crédits;
@@ -624,18 +627,18 @@ s’il n’a pas obtenu les 30 crédits dans les études prévues à l’art. 6,
 3 La conférence des notes fixe, sur proposition du directeur de section, les branches
 
 pouvant faire l’objet d’un rattrapage.
-14
-15
 16
 17
+18
+19
 
-Abrogé par le ch. I de l'O de la direction de l'EPFL du 22 mai 2006, avec effet au
+Abrogé par le ch. I de l’O de la direction de l’EPFL du 22 mai 2006, avec effet au
 23 oct. 2006 (RO 2006 4125).
 RS 414.132.3
-Nouvelle teneur selon le ch. I de l'O de la direction de l'EPFL du 22 mai 2006, en vigueur
-depuis le 23 oct. 2006 (RO 2006 4125).
-Nouvelle teneur selon le ch. I de l'O de la direction de l'EPFL du 22 mai 2006, en vigueur
-depuis le 23 oct. 2006 (RO 2006 4125).
+Nouvelle teneur selon le ch. I de l’O de la direction de l’EPFL du 22 mai 2006,
+en vigueur depuis le 23 oct. 2006 (RO 2006 4125).
+Nouvelle teneur selon le ch. I de l’O de la direction de l’EPFL du 22 mai 2006,
+en vigueur depuis le 23 oct. 2006 (RO 2006 4125).
 
 9
 
@@ -672,14 +675,15 @@ Art. 33
 Condition de réussite
 
 Le projet de master est réputé réussi lorsque l’étudiant a, d’une part, déposé son
-projet dans le délai imparti et, d’autre part, obtenu à l’examen une note égale ou supérieure à 4.
+projet dans le délai imparti et, d’autre part, obtenu à l’examen une note égale ou
+supérieure à 4.
 Art. 34
 
 Répétition
 
-1 En cas d’échec, un nouveau projet de master peut être présenté dans un délai d'un
+1 En cas d’échec, un nouveau projet de master peut être présenté dans un délai d’un
 
-an.18
+an.20
 2 Un second échec est éliminatoire.
 
 Art. 35
@@ -698,14 +702,14 @@ nombre de crédits correspondants.
 
 cycle master et pour moitié de la note du projet de master.
 
-18
+20
 
 10
 
-Nouvelle teneur selon le ch. I de l'O de la direction de l'EPFL du 22 mai 2006, en vigueur
-depuis le 23 oct. 2006 (RO 2006 4125).
+Nouvelle teneur selon le ch. I de l’O de la direction de l’EPFL du 22 mai 2006,
+en vigueur depuis le 23 oct. 2006 (RO 2006 4125).
 
-Ordonnance sur le contrôle des études à l'EPFL
+Ordonnance sur le contrôle des études à l’EPFL
 
 Chapitre 5
 
@@ -717,7 +721,7 @@ Abrogation du droit en vigueur
 
 414.132.2
 
-L’ordonnance générale du 10 août 1999 sur le contrôle des études à l’Ecole polytechnique fédérale de Lausanne19 est abrogée.
+L’ordonnance générale du 10 août 1999 sur le contrôle des études à l’Ecole polytechnique fédérale de Lausanne21 est abrogée.
 Art. 37
 
 Dispositions transitoires
@@ -742,7 +746,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 18 octobre 2004.
 
-19
+21
 
 [RO 1999 2023, 2000 2857, 2001 2408, 2002 310 2759 3628, 2003 3237]
 

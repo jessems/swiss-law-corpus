@@ -4,8 +4,8 @@ sr: "414.132.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/652"
 title: "Verordnung der ETH Lausanne vom 14. Juni 2004 über die Kontrolle des Bachelor- und Masterstudiums (Studienkontrollverordnung ETHL)"
 lang: "de"
-version: "2006-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/652/20061023/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-652-20061023-de-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/652/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-652-20070401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung der ETH Lausanne
 über die Kontrolle des Bachelor- und Masterstudiums
 (Studienkontrollverordnung ETHL)
-vom 14. Juni 2004 (Stand am 17. Oktober 2006)
+vom 14. Juni 2004 (Stand am 1. April 2007)
 
 Die Schulleitung der Eidgenössischen Technischen Hochschule Lausanne (ETHL),
 gestützt auf Artikel 3 Absatz 1 Buchstabe b der ETHZ-ETHL-Verordnung vom
@@ -156,8 +156,7 @@ die jedem Fach zugewiesenen Koeffizienten oder Kreditpunkte;
 
 f.
 
-die Anzahl der erforderlichen Kreditpunkte für jeden Block und jede
-Gruppe;
+die Anzahl der erforderlichen Kreditpunkte für jeden Block und jede Gruppe;
 
 g.
 
@@ -267,14 +266,7 @@ entscheidet über die Zulässigkeit der angeführten Gründe.
 3 Die Berufung auf persönliche Gründe oder die Einreichung eines Arztzeugnisses
 
 nach der Leistungskontrolle rechtfertigt die Annullierung einer Note nicht.
-Art. 11
 
-Prüfungssprache
-
-1 Die Prüfungen werden in der Unterrichtssprache des Fachs abgehalten.
-2 Auf englische Fragen dürfen die Studierenden auf Französisch antworten. Die
-
-ETHL kann den Studierenden erlauben, auf französische Fragen auf Englisch zu
 4
 
 4
@@ -284,8 +276,16 @@ in Kraft seit 23. Okt. 2006 (AS 2006 4125).
 
 Studienkontrollverordnung ETHL
 
+Art. 11
+
 414.132.2
 
+Prüfungssprache
+
+1 Die Prüfungen werden in der Unterrichtssprache des Fachs abgehalten.
+2 Auf englische Fragen dürfen die Studierenden auf Französisch antworten. Die
+
+ETHL kann den Studierenden erlauben, auf französische Fragen auf Englisch zu
 antworten. In beiden Fällen ist bei der Anmeldung zur Prüfung ein schriftliches
 Gesuch an den Dozenten oder die Dozentin zu richten.
 Art. 12
@@ -345,18 +345,20 @@ Experten und Expertinnen
 1 Für die mündliche Befragung in den Prüfungsfächern bestimmt der Vorsteher oder
 
 die Vorsteherin der Sektion einen Experten oder eine Expertin der ETHL.
+
+5
+
+414.132.2
+
+Hochschule
+
 2 Der Experte oder die Expertin achtet auf den ordnungsgemässen Ablauf der Befra-
 
 gung und amtet als Beobachter und Schlichter; er oder sie kann auf Verlangen des
 Dozenten oder der Dozentin an der Notengebung mitwirken.
 3 Artikel 13 Absatz 2 Buchstaben d und f gilt sinngemäss.
 
-5
-
-414.132.2
 Art. 15
-
-Hochschule
 
 Einsichtnahme in die Prüfungsarbeiten
 
@@ -404,14 +406,6 @@ eine unverdiente Bewertung zu erlangen.
 oder die Vizepräsidentin für akademische Angelegenheiten entscheiden, dass das
 betreffende Fach als nicht bestanden gilt und mit NB benotet wird. Überdies ist die
 Disziplinarordnung ETHL vom 17. September 19866 anwendbar.
-Art. 19
-
-Mitteilung der Prüfungsergebnisse und allgemeine Mitteilungen
-
-1 Der Vizepräsident oder die Vizepräsidentin für akademische Angelegenheiten teilt
-
-den Studierenden den Entscheid über Bestehen oder Nichtbestehen der Prüfungen
-oder der Masterarbeit mit.
 
 5
 6
@@ -423,8 +417,16 @@ SR 414.138.2
 
 Studienkontrollverordnung ETHL
 
+Art. 19
+
 414.132.2
 
+Mitteilung der Prüfungsergebnisse und allgemeine Mitteilungen
+
+1 Der Vizepräsident oder die Vizepräsidentin für akademische Angelegenheiten teilt
+
+den Studierenden den Entscheid über Bestehen oder Nichtbestehen der Prüfungen
+oder der Masterarbeit mit.
 2 Die Verfügung enthält die erzielten Noten und Kreditpunkte gemäss dem europäi-
 
 schen Kredittransfer- und Akkumulationssystem von Studienleistungen (European
@@ -459,21 +461,13 @@ gilt die Prüfung unter Vorbehalt von Absatz 3 als nicht bestanden.11
 3 Müssen Studierende aus wichtigen Gründen im Sinne von Artikel 10 die Prüfungs-
 
 session unterbrechen, so kann ihnen der Vizepräsident oder die Vizepräsidentin für
-akademische Angelegenheiten erlauben, die Prüfung in einer ausserordentliche
-Session im Frühjahr fortzusetzen.
-4 Erachtet der Vizepräsident oder die Vizepräsidentin für akademische Angelegen-
-
-heiten die Unterbrechung als gerechtfertigt, so bleiben die Noten der geprüften
-Fächer gültig.
-5 Die zur Frühjahrssession zugelassenen Studierenden können durch Entscheid des
-
-Vizepräsidenten oder die Vizepräsidentin für akademische Angelegenheiten im
-Wintersemester zum Studium im nächsthöheren Studienjahr zugelassen werden. Im
+akademische Angelegenheiten erlauben, die Prüfung in der entsprechenden ordentlichen Session des Folgejahres fortzusetzen.12
 7
 8
 9
 10
 11
+12
 
 SR 414.132.3
 SR 172.021
@@ -483,6 +477,8 @@ Aufgehoben durch Ziff. I der V der Schulleitung ETHL vom 22. Mai 2006,
 mit Wirkung seit 23. Okt. 2006 (AS 2006 4125).
 Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 22. Mai 2006,
 in Kraft seit 23. Okt. 2006 (AS 2006 4125).
+Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 22. Mai 2006,
+in Kraft seit 1. April 2007 (AS 2006 4125).
 
 7
 
@@ -490,8 +486,12 @@ in Kraft seit 23. Okt. 2006 (AS 2006 4125).
 
 Hochschule
 
-Falle eines Nichtbestehens in der Frühjahrssession müssen die Studierenden die
-Grundstufe wiederholen.
+4 Erachtet der Vizepräsident oder die Vizepräsidentin für akademische Angelegen-
+
+heiten die Unterbrechung als gerechtfertigt, so bleiben die Noten der geprüften
+Fächer gültig.
+5 ...13
+
 Art. 22
 
 Notendurchschnitt
@@ -515,7 +515,7 @@ Prüfungswiederholung
 1 Studierende, welche die Grundstufenprüfung nicht bestanden haben, können diese
 
 einmal, in den entsprechenden ordentlichen Prüfungssessionen des folgenden Jahres,
-wiederholen.12
+wiederholen.14
 2 Das Nichtbestehen einer Grundstufenprüfung auf dem gleichen Studiengebiet an
 
 einer ETH oder einer anderen Schweizerischen oder ausländischen Hochschule ist
@@ -523,7 +523,7 @@ einem Nichtbestehen der Grundstufenprüfung an der ETHL gleichgestellt.
 3 Im Falle einer Wiederholung bleibt eine genügende Durchschnittsnote in einem
 
 Prüfungsblock oder in einem Semesterfächerblock erhalten.
-4 ...13
+4 ...15
 5 Ein nicht bestandener Block muss gesamthaft wiederholt werden.
 
 3. Kapitel: Prüfungen der Bachelor- und der Masterstufe
@@ -535,15 +535,14 @@ Kreditpunkte
 
 te Note mindestens 4 beträgt, oder der Notendurchschnitt in dem Block, zu dem das
 Fach zählt, mindestens 4 beträgt.
-2 Sind die Bedingungen für das Bestehen nicht erfüllt, können die Fächer mit einer
-
-Note unter 4 nach Artikel 30 wiederholt werden.
-
-12
 13
+14
+15
 
 8
 
+Aufgehoben durch Ziff. I der V der Schulleitung ETHL vom 22. Mai 2006,
+mit Wirkung seit 1. April 2007 (AS 2006 4125).
 Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 22. Mai 2006,
 in Kraft seit 23. Okt. 2006 (AS 2006 4125).
 Aufgehoben durch Ziff. I der V der Schulleitung ETHL vom 22. Mai 2006,
@@ -551,9 +550,12 @@ mit Wirkung seit 23. Okt. 2006 (AS 2006 4125).
 
 Studienkontrollverordnung ETHL
 
-Art. 26
-
 414.132.2
+
+2 Sind die Bedingungen für das Bestehen nicht erfüllt, können die Fächer mit einer
+
+Note unter 4 nach Artikel 30 wiederholt werden.
+Art. 26
 
 Blöcke und Gruppen von Fächern
 
@@ -563,7 +565,7 @@ Kreditpunkte vergeben, wenn der Durchschnitt der nach ihrem Anteil an der Kredit
 2 Ein Fach kann nur einem einzigen Block angehören.
 3 Der Durchschnitt von 4 muss in jedem Block erreicht werden. Eine Kompensation
 
-zwischen den Notendurchschnitten der einzelnen Blöcken ist nicht zulässig.
+zwischen den Notendurchschnitten der einzelnen Blöcke ist nicht zulässig.
 4 Eine Gruppe umfasst mehrere Fächer. In einer Gruppe muss in jedem darin enthal-
 
 tenen Fach die erforderliche Anzahl Kreditpunkte erreicht werden. Eine Kompensation zwischen den Noten der einzelnen Fächer ist nicht zulässig.
@@ -577,7 +579,7 @@ Voraussetzungsfächer
 Voraussetzungsfächer sind Fächer, für die Kreditpunkte benötigt werden, bevor
 weitere Lehrveranstaltungen belegt werden können. Die Voraussetzungsfächer
 werden in den Vollzugsreglementen über die Studienkontrolle und in den Verzeichnissen der Lehrveranstaltungen bestimmt.
-Art. 2814
+Art. 2816
 Art. 29
 
 Voraussetzungen für das Bestehen von Prüfungen
@@ -595,12 +597,11 @@ tens 60 Kreditpunkte erzielen.
 4 Studierende, welche die notwendigen Kreditpunkte nicht innerhalb der in Absatz 3
 
 beziehungsweise innerhalb der in den Artikel 6 Absatz 2, 7 Absatz 3, 8 Absatz 3, 9
-Absatz 2 und 10 Absatz 2 der Ausbildungsverordnung ETHL vom 14. Juni 200415
+Absatz 2 und 10 Absatz 2 der Ausbildungsverordnung ETHL vom 14. Juni 200417
 festgesetzten Fristen erzielen, haben die Bachelor beziehungsweise Masterstufe
 definitiv nicht bestanden.
-
-14
-15
+16
+17
 
 Aufgehoben durch Ziff. I der V der Schulleitung ETHL vom 22. Mai 2006,
 mit Wirkung seit 23. Okt. 2006 (AS 2006 4125).
@@ -617,7 +618,7 @@ Wiederholung
 
 1 Ein Fach kann nur einmal, während der entsprechenden ordentlichen Session des
 
-Folgejahres, wiederholt werden.16 Gestützt auf Artikel 31 kann zudem eine Wiederholungssession gewährt werden.
+Folgejahres, wiederholt werden.18 Gestützt auf Artikel 31 kann zudem eine Wiederholungssession gewährt werden.
 2 Bei Studierenden, die bereits ein ähnliches Fach in einer anderen Hochschule in
 
 der Schweiz oder im Ausland nicht bestanden haben, kann der Vizepräsident oder
@@ -632,7 +633,7 @@ Nachholungssession
 
 1 Studierende, welche die Prüfungen in höchstens zwei Fächern nicht bestanden
 
-haben, können an einer vom Vorsteher oder der Vorsteherin der betreffenden Sektion organisierten Nachholungssession teilnehmen, falls sie:17
+haben, können an einer vom Vorsteher oder der Vorsteherin der betreffenden Sektion organisierten Nachholungssession teilnehmen, falls sie:19
 a.
 
 am Ende der Bachelorstufe nicht 120 Kreditpunkte erzielt haben;
@@ -666,8 +667,8 @@ Sektion die Leitung der Masterarbeit einem leitenden wissenschaftlichen Mitarbei
 oder einer leitenden wissenschaftlichen Mitarbeiterin einer anderen Sektion oder
 einem wissenschaftlichen Mitarbeiter oder einer wissenschaftlichen Mitarbeiterin
 übertragen.
-16
-17
+18
+19
 
 10
 
@@ -705,7 +706,7 @@ Wiederholung
 
 1 Bei Nichtbestehen kann innert Jahresfrist eine neue Masterarbeit vorgelegt wer-
 
-den.18
+den.20
 2 Ein erneutes Nichtbestehen führt zum Ausschluss.
 
 Art. 35
@@ -730,11 +731,11 @@ Art. 36
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 10. August 199919 über die Studienkontrolle an der ETHL
+Die Verordnung vom 10. August 199921 über die Studienkontrolle an der ETHL
 wird aufgehoben.
 
-18
-19
+20
+21
 
 Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 22. Mai 2006,
 in Kraft seit 23. Okt. 2006 (AS 2006 4125).
