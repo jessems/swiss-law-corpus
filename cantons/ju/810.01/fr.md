@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "810.01"
 title: "Loi sanitaire"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/48326/fr"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/48330/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9106"
 format: "pdf"
 ---
@@ -309,8 +309,8 @@ d) informer la population en cas de catastrophe.
 CHAPITRE IV : Soins
 SECTION 1 : Dispositions générales et droits des patients
 
-Dispensation des
-soins
+Dispensateurs
+de soins27)
 
 Art. 24 1 Les dispensateurs de soins relèvent du secteur public (art. 33 à
 41) ou du secteur privé (art. 42 à 58).
@@ -320,44 +320,145 @@ Ils dispensent les soins conformément aux règles qui suivent et veillent
 au respect et à la dignité de la personne soignée.
 3
 
-Au besoin, le Gouvernement nomme une commission d’éthique dont il
-fixe la composition et le mandat.
+…26)
 
 6
 
 810.01
 
+Médiateur
+
+Art. 24a25) 1 Le Gouvernement nomme un médiateur auquel les patients
+peuvent s'adresser pour se plaindre d'une violation des droits qui leur
+sont reconnus dans la présente section ou lui soumettre un litige relatif à
+ces droits les opposant à un établissement hospitalier ou médico-social.
+2
+
+Une ordonnance du Gouvernement fixe le détail de la procédure de
+médiation, le rôle du médiateur et son statut.
 Droit aux soins
 
 Art. 25 Dans les limites des moyens disponibles, chacun a droit aux
 soins qu’exige son état de santé.
 
-Consentement
-éclairé
+Droit à
+l'information
 
-Art. 26 1 Nul ne peut être contraint à recevoir des soins ou à subir des
-examens cliniques, sauf si des intérêts vitaux de la collectivité l’exigent.
+Art. 2627) 1 Afin de pouvoir donner son consentement aux soins de
+manière libre et éclairée et d'en faire un bon usage, chaque patient a le
+droit d'être informé de façon simple et compréhensible sur :
+a) son état de santé et le diagnostic médical;
+b) les examens, les traitements et les interventions possibles; leurs
+bienfaits et les risques éventuels;
+c) les moyens de conservation de la santé et de prévention des
+maladies;
+d) les conséquences économiques du traitement.
 2
 
-Avant qu’elle ne donne son consentement, la personne soignée doit
-être informée de façon simple, compréhensible et acceptable par elle
-sur :
-a) son état de santé et le diagnostic médical;
-b) les traitements et interventions possibles; leurs bienfaits et leurs
-risques éventuels;
-c) les moyens de conservation de la santé et de prévention des
-maladies.
+L'information peut exceptionnellement être soustraite au patient lorsqu'il
+y a de bonnes raisons de penser qu'elle lui causerait un dommage grave
+et que des effets positifs évidents ne peuvent en être attendus; en outre,
+sur leur demande expresse, les patients ont le droit de ne pas être
+informés.
 3
 
-Si la personne soignée est incapable de discernement, son
-représentant légal ou ses proches parents peuvent consentir à sa place;
-s’il y a urgence, le dispensateur de soins doit présumer le consentement
-tacite de ladite personne.
-4
+Chaque patient reçoit, lors de son admission dans un établissement
+hospitalier ou médico-social, une information écrite sur ses droits et ses
+devoirs, ainsi que sur les conditions de son séjour.
+Consentement
+libre et éclairé
+a) Personne
+capable de
+discernement
 
-La privation de liberté à des fins d’assistance demeure réservée,
-conformément à la loi sur les mesures d’assistance et la privation de
-liberté5).
+Art. 26a25) 1 Aucun soin ne peut être fourni et aucun examen clinique ne
+peut être subi sans le consentement libre et éclairé du patient concerné
+capable de discernement, qu’il soit majeur, mineur ou interdit, sauf si des
+intérêts vitaux de la collectivité l’exigent.
+2
+
+En cas de soins usuels et non invasifs, le consentement du patient peut
+être tacite.
+
+7
+
+810.01
+
+3
+
+Un patient capable de discernement peut à tout moment refuser ou
+interrompre des soins ou quitter un établissement. Le dispensateur de
+soins a alors le droit de lui demander de confirmer sa décision par écrit
+après l’avoir clairement informé des risques ainsi encourus. Sont
+réservées, les dispositions concernant la privation de liberté à des fins
+d’assistance.
+b) Directives
+anticipées et
+représentant
+thérapeutique
+1. Principe
+
+Art. 26b25) 1 Toute personne capable de discernement peut rédiger des
+directives anticipées sur le type de soins qu’elle désire recevoir ou non
+dans des situations données où elle ne serait plus en mesure d’exprimer
+sa volonté.
+2
+
+Toute personne qui n’a pas déjà un représentant légal peut, de la
+même manière, désigner un représentant thérapeutique chargé de se
+prononcer à sa place sur le choix des soins à lui prodiguer dans les
+circonstances décrites à l’alinéa premier. Les relations entre la personne
+concernée et son représentant thérapeutique sont régies par les règles
+du contrat de mandat gratuit.
+3
+
+Les directives anticipées peuvent être modifiées ou annulées à tout
+moment par leur auteur sans limitation de forme.
+2. Effets
+
+Art. 26c25) 1 Chaque dispensateur de soins doit respecter la volonté que
+le patient a exprimée dans des directives anticipées, si ce dernier se
+trouve dans une situation qu’elles prévoient.
+2
+
+Si le patient a désigné un représentant thérapeutique, le dispensateur
+de soins doit lui fournir les informations nécessaires conformément à
+l’article 26 et obtenir son accord.
+
+3
+
+Lorsque le dispensateur de soins est fondé à penser que les directives
+anticipées ne correspondent plus à la volonté actuelle du patient ou qu’il
+existe un conflit d’intérêts entre le patient et son représentant
+thérapeutique, il doit saisir l’autorité tutélaire. En cas d'urgence, le
+dispensateur de soins doit agir conformément aux intérêts objectifs du
+patient, en tenant compte de la volonté présumée de celui-ci.
+
+8
+
+810.01
+
+c) Personne
+incapable de
+discernement
+
+Art. 26d25) 1 Si le patient est incapable de discernement, le dispensateur
+de soins doit rechercher s’il a rédigé des directives anticipées ou désigné
+un représentant thérapeutique. En l’absence de ces directives ou de
+représentant thérapeutique, le dispensateur de soins doit obtenir l’accord
+de son représentant légal ou, à défaut, recueillir l’avis de ses proches
+après leur avoir fourni les informations nécessaires conformément à
+l’article 26.
+2
+
+Lorsque la décision du représentant thérapeutique ou du représentant
+légal met en danger la santé du patient, le dispensateur de soins doit
+saisir l’autorité tutélaire.
+3
+
+En cas d’urgence ou en l’absence d’un représentant légal, le
+dispensateur de soins doit agir conformément aux intérêts objectifs du
+patient, en tenant compte de la volonté présumée de celui-ci.
 Libre choix
 
 Art. 27 1 Chacun a le droit de s’adresser au dispensateur de soins de
@@ -381,9 +482,7 @@ protection des données à caractère personnel6).
 
 Sont exclues du dossier les pièces qui appartiennent à la sphère privée
 protégée des dispensateurs de soins.
-7
 
-810.01
 3
 
 La personne soignée peut exiger que soient transmises les données
@@ -394,6 +493,128 @@ soins, ou peut en interdire la transmission.
 Le cas échéant, le nouvel intervenant veille, dans la mesure du
 possible, à assurer la continuité du traitement et à éviter la répétition
 inutile d’examens.
+
+9
+
+810.01
+
+Mesures de
+contrainte
+
+Art. 28a25) 1 Toute mesure de contrainte à l’égard des patients est en
+principe interdite. Demeurent réservées les mesures du droit pénal et
+civil en matière de mesures de sûreté et de privation de liberté à des fins
+d’assistance.
+2
+
+A titre exceptionnel et, dans la mesure du possible après en avoir
+discuté avec le patient, son représentant thérapeutique, son représentant
+légal ou ses proches, le médecin responsable d’un établissement
+hospitalier ou médico-social peut, après consultation de l’équipe
+soignante, imposer pour une durée limitée des mesures de contrainte
+strictement nécessaires à la prise en charge d’un patient capable de
+discernement ou incapable de discernement lorsque ces mesures vont à
+l'encontre de sa volonté présumée :
+a) si le comportement du patient présente un danger grave pour sa
+sécurité ou sa santé ou pour celle d’autres personnes et
+b) si d’autres mesures moins restrictives de la liberté personnelle ont
+échoué ou n’existent pas.
+3
+
+On entend par mesure de contrainte, au sens de l’alinéa précédent,
+l’isolement, la contention et la limitation des contacts avec l’extérieur.
+4
+
+Le médecin responsable peut déléguer cette prérogative à un autre
+dispensateur de soins de l’établissement.
+Modalités et
+protection des
+patients
+
+Art 28b25) 1 Pendant toute la durée des mesures de contrainte, l’équipe
+soignante veille sur le patient d’une manière particulièrement attentive.
+La situation fait l’objet d’une réévaluation plusieurs fois par jour. Un
+protocole comprenant au moins le but, la durée et le type de chaque
+mesure utilisée, ainsi que le nom de la personne responsable et le
+résultat des réévaluations successives est inséré dans le dossier du
+patient et dans un registre mis à disposition de la commission de
+surveillance des droits des patients.
+2
+
+La personne concernée, son représentant thérapeutique, son
+représentant légal, ses proches ou un conseiller accompagnant peuvent
+s’adresser au médecin cantonal pour demander l’interdiction ou la levée
+des mesures de contrainte. Le médecin cantonal décide si la plainte a
+effet suspensif dès réception de celle-ci.
+
+10
+
+810.01
+
+3
+
+Le médecin cantonal rend sa décision dans les cinq jours ouvrables
+suivant le dépôt de la plainte; il en remet une copie à la commission de
+surveillance des droits des patients. La procédure d’opposition au sens
+des articles 94 et suivants du Code de procédure administrative n’est pas
+ouverte. La décision du médecin cantonal peut être portée par voie de
+recours, dans les dix jours auprès du président de la Chambre
+administrative du Tribunal cantonal.
+Commission de
+surveillance des
+droits des
+patients
+
+Art. 28c25) 1 Afin d’assurer le respect des dispositions légales relatives
+aux droits des patients, le Gouvernement nomme une commission ayant
+pour mandat de surveiller, sous cet angle, les établissements hospitaliers
+et médico-sociaux. Les tâches de la commission sont notamment les
+suivantes :
+a) émettre des directives et des instructions et, sur demande, prodiguer
+des conseils;
+b) veiller au respect des règles d’éthique médicale et des soins dans les
+établissements;
+c) instruire et statuer sur les cas de violation des dispositions des droits
+des patients dont elle prend connaissance par elle-même ou qui lui
+sont dénoncés sur plainte; demeure réservée la compétence du
+médecin cantonal de statuer sur les plaintes relatives aux mesures de
+contrainte (art. 28b, al. 2);
+d) procéder à des inspections et à des contrôles destinés à assurer le
+respect des dispositions générales relatives aux droits des patients.
+2
+
+Lorsqu'elle statue au sens de l'alinéa 1, lettre c, la commission constate
+l'existence ou l'inexistence d'une violation des dispositions légales
+conférant des droits au patient et propose aux autorités compétentes les
+mesures utiles propres à éviter de nouvelles infractions à ces
+dispositions.
+3
+
+Une ordonnance du Gouvernement règle la composition de la
+commission. Celle-ci comprend au moins une personne représentative
+des patients, un représentant des professions médicales, un
+représentant des professions de la santé et un juriste. Le Gouvernement
+règle en outre le détail de ses compétences et la procédure de plainte.
+Le médiateur nommé conformément à l’article 24a est membre de cette
+commission, avec voix consultative.
+
+11
+
+810.01
+
+Médiation et
+plainte à la
+commission de
+surveillance des
+droits des
+patients
+
+Art. 28d25) Toute personne séjournant en établissement hospitalier ou
+médico-social, son représentant légal ou thérapeutique ou ses proches
+peuvent s’adresser au médiateur ou déposer une plainte auprès du
+médecin cantonal (art. 28b, al. 2) ou de la commission de surveillance
+des droits des patients (art. 28c, al. 1, lettre c).
+
 Soins palliatifs
 
 Art. 29 La personne en fin de vie a droit à des soins spécifiques, de
@@ -405,15 +626,25 @@ Essais cliniques
 Art. 30
 Aucun essai clinique ne peut être effectué sans le
 consentement des personnes concernées. Le consentement est donné
-conformément à l’article 26.
+conformément aux articles 26a et suivants.27)
 2
 
 Si la personne concernée est incapable de discernement, un essai
 clinique ne peut être entrepris que s’il vise à produire un effet bénéfique
 sur son état de santé.
-Prélèvements de
-tissus et
-d'organes
+Prélèvement
+de matériel
+biologique
+
+Art. 30a25) Un échantillon de matériel biologique d'origine humaine ne
+peut être utilisé qu'aux fins approuvées par la personne concernée et
+dans le respect de ses droits de la personnalité. Il doit en principe être
+détruit après utilisation, sous réserve d'une décision contraire de la
+personne concernée et de la législation spéciale en la matière.
+
+Prélèvements
+et dons
+d'organes27)
 
 Art. 31 1 Les prélèvements de tissus et d’organes d’une personne
 décédée sont autorisés moyennant le consentement exprès du défunt ou
@@ -437,16 +668,15 @@ effet.
 
 La législation pénale demeure réservée.
 
+12
+
+810.01
 4
 
 Les proches parents peuvent obtenir le résultat de l’autopsie, sauf si le
 défunt s’y est opposé.
-
-8
-
-810.01
-
 SECTION 2 : Soins du secteur public
+
 1. Principes
 a) Autorisation
 
@@ -504,13 +734,13 @@ b) la promotion de la santé, notamment par des actions de prévention et
 d’éducation;
 c) l’engagement du personnel;
 d) la gestion administrative du service;
+
+13
+
+810.01
 e) la collaboration avec l’entourage du patient et les autres intervenants
 à domicile (médecins, aides familiales, aides de ménage, assistants
 sociaux, ligues de santé, etc.).
-9
-
-810.01
-
 Organisation
 cantonale
 a) Tâches du
@@ -562,17 +792,16 @@ services publics ou privés concernés.
 
 2
 
-3. Etablissements hospitaliers
-
 …7)
 
-Art. 41 1 La construction et l’exploitation des établissements hospitaliers
-sont régies par la loi sur les hôpitaux8).
-
-10
+14
 
 810.01
 
+3. Etablissements hospitaliers
+
+Art. 41 1 La construction et l’exploitation des établissements hospitaliers
+sont régies par la loi sur les hôpitaux8).
 2
 
 Les établissements hospitaliers comprennent notamment :
@@ -621,19 +850,26 @@ b) médecin-vétérinaire;
 c) médecin-dentiste;
 d) pharmacien.
 
+15
+
+810.01
+
 Professions de
 la santé
 
 Art. 46 1 Les professions réglementées de la santé sont les suivantes :
-a) ambulancier;
-b) chef de laboratoire d’analyses médicales;
-c) chiropraticien;
-d) diététicien;
-e) droguiste;
-f) ergothérapeute;
-11
-
-810.01
+a)
+ambulancier;
+b)
+chef de laboratoire d’analyses médicales;
+c)
+chiropraticien;
+d)
+diététicien;
+e)
+droguiste;
+f)
+ergothérapeute;
 g)
 infirmier;
 h)
@@ -652,7 +888,9 @@ n)
 sage-femme;
 o)
 technicien-dentiste;
-p)18) ostéopathe;
+18)
+p)
+ostéopathe;
 q)18) masseur médical;
 r)18) hygiéniste dentaire.
 2
@@ -684,6 +922,9 @@ Octroi
 
 Art. 48 1 L’autorisation d’exercer une profession médicale est délivrée
 par le Département.
+16
+
+810.01
 2
 
 Le Service de la santé délivre l’autorisation d’exercer une profession de
@@ -698,19 +939,19 @@ médicales
 Art. 49
 Peuvent exercer une profession médicale au sens de
 l’article 45 :
-a) les titulaires du diplôme fédéral;
-12
 
-810.01
-b) les titulaires d’un diplôme suisse ou étranger équivalent, afin
-d’assurer pleinement l’assistance médicale de la population; le
-Département statue après avoir pris l’avis de l’association
-professionnelle concernée.
 b) Professions
 de la santé
 
 Art. 50 1 Le Gouvernement définit, par voie d’ordonnance, le degré de
 formation nécessaire à l’exercice des professions de la santé.
+
+a) les titulaires du diplôme fédéral;
+b) les titulaires d’un diplôme suisse ou étranger équivalent, afin
+d’assurer pleinement l’assistance médicale de la population; le
+Département statue après avoir pris l’avis de l’association
+professionnelle concernée.
+
 2
 
 Le diplôme fédéral est exigé pour la pratique des professions de la
@@ -741,6 +982,11 @@ Elle peut aussi être retirée lorsque l’intéressé a fait preuve d’incapac
 ou de négligence grave dans l’exercice de sa profession; le retrait a lieu
 sans préjudice des sanctions pénales qui pourraient être éventuellement
 prises à l’encontre de l’intéressé.
+
+17
+
+810.01
+
 3
 
 Dans des cas de moindre gravité, le Département peut prononcer un
@@ -752,11 +998,6 @@ entend l’intéressé et prend l’avis de l’association professionnelle
 concernée, ainsi que des associations de patients, lorsque la mesure
 envisagée est motivée par des faits relevant de l’exercice de la
 profession.
-
-13
-
-810.01
-
 c) Exercice des
 professions
 sanitaires
@@ -805,6 +1046,10 @@ Art. 55 L’Etat favorise, par une information adéquate, le recours à des
 pratiques médicales naturelles, si elles sont exercées par des médecins
 jouissant d’une autorisation.
 
+18
+
+810.01
+
 Approvisionnement en
 médicaments
 
@@ -823,10 +1068,6 @@ En tant que titulaire d’une autorisation, les personnes exerçant une
 profession de la santé répondent, à l’égard de l’autorité qui a octroyé
 cette autorisation, de l’activité déployée par leur remplaçant et leur
 assistant.
-
-14
-
-810.01
 
 d) Libération du
 secret
@@ -865,9 +1106,13 @@ Art. 62
 II encourage les associations professionnelles et les
 établissements de soins à développer la formation continue et le
 perfectionnement de leurs membres ou collaborateurs.
+
+19
+
+810.01
+
 CHAPITRE V : Tâches et organes de I’Etat et des communes
 SECTION 1 : Participation des milieux intéressés
-
 Collaboration,
 consultation
 
@@ -879,10 +1124,6 @@ professionnelles.
 2
 
 Une loi spéciale institue le Conseil de la santé publique11).
-
-15
-
-810.01
 
 SECTION 2 : Répartition des tâches
 Tâches du
@@ -923,6 +1164,9 @@ clinique dentaire scolaire sont portés à la répartition des charges de
 l'action sociale, conformément à la loi concernant la péréquation
 financière12).19)
 
+20
+
+810.01
 9
 
 L’Etat peut créer, par voie de décret, d’autres institutions sanitaires
@@ -939,13 +1183,9 @@ avec des organismes et institutions de droit public ou privé.
 
 12
 
-L’Etat crée un organe de médiation susceptible de régler rapidement
-les litiges qui opposent les dispensateurs de soins et leurs patients.
-
-16
-
-810.01
-
+Le Gouvernement nomme un médiateur chargé de traiter les plaintes
+des patients en cas de violation de leurs droits découlant de la section 1
+du chapitre IV.27)
 Tâches des
 communes
 
@@ -982,6 +1222,10 @@ ou l’isolement des personnes âgées.
 
 …20)
 
+21
+
+810.01
+
 SECTION 3 : Organes de la santé publique
 Organes de l'Etat
 
@@ -998,10 +1242,6 @@ Le Service de la santé, le médecin cantonal, le pharmacien cantonal, le
 vétérinaire cantonal, le chimiste cantonal, le médecin du travail, ainsi que
 d’autres unités administratives créées par le Parlement, assument les
 tâches qui leur sont attribuées par la législation fédérale et cantonale.
-
-17
-
-810.01
 
 Organes de la
 commune
@@ -1027,8 +1267,12 @@ recours
 Art. 69 Les décisions prises sur la base de la présente loi sont
 susceptibles d’opposition et de recours conformément au Code de
 procédure administrative.
-SECTION 2 : Mesures répressives
 
+22
+
+810.01
+
+SECTION 2 : Mesures répressives
 Peines
 
 Art. 70 1 Celui qui exerce, sans autorisation et contre rémunération, une
@@ -1053,10 +1297,6 @@ II peut ordonner notamment la fermeture des locaux, le séquestre, la
 confiscation ou même la destruction des choses qui font l’objet de la
 contravention ou qui ont servi à la commettre.
 
-18
-
-810.01
-
 CHAPITRE VII : Dispositions transitoires et finales
 Exécution
 
@@ -1080,13 +1320,16 @@ a) la loi du 26 octobre 1978 concernant l’exercice des professions
 médicales;
 b) la loi du 26 octobre 1978 relative aux mesures à prendre contre la
 tuberculose;
+
+23
+
+810.01
 c) la loi du 26 octobre 1978 portant création de ressources financières
 pour lutter contre la tuberculose, la poliomyélite, les affections
 rhumatismales et d’autres maladies de longue durée;
 d) le décret du 6 décembre 1978 concernant les subsides de I’Etat en
 faveur de la lutte contre la poliomyélite, les affections rhumatismales
 et d’autres maladies de longue durée.
-
 Modification du
 droit en vigueur
 
@@ -1106,10 +1349,6 @@ obligatoire
 Art. 75 L’Etat rend l’assurance-maladie obligatoire. A cet effet, la loi du 9
 novembre 1978 concernant l’assurance en cas de maladie15) sera
 révisée durant la législature 1991-1994.
-
-19
-
-810.01
 
 Dispositions
 transitoires
@@ -1139,6 +1378,10 @@ Référendum
 
 Art. 78 La présente loi est soumise au référendum facultatif.
 
+24
+
+810.01
+
 Entrée en
 vigueur
 
@@ -1151,28 +1394,20 @@ La présidente : Mathilde Jolidon
 Le secrétaire : Jean-Claude Montavon
 
 1)
-2)
-3)
-
-4)
-5)
-6)
 
 RSJU 101
 Loi fédérale sur les épidémies (RS 818.101)
+3)
 Ordonnance fédérale concernant la préparation du service sanitaire coordonné
 (RS 501.31) et ordonnance fédérale sur l'organe de coordination sanitaire fédéral
 (RS 501.32)
+4)
 RSJU 175.1
+5)
 RSJU 213.32
+6)
 RSJU 170.41
-
-20
-
-810.01
-
 7)
-
 Les effets de l'art. 40, al. 2, ont été suspendus par la section 2 de la loi du 20 octobre
 1993 instituant des mesures d'économie 1994, en vigueur du 1er janvier 1994 au
 31 décembre 1994. Alinéa abrogé par la section 2 du chapitre II de la loi du 22 juin
@@ -1207,7 +1442,14 @@ péréquation financière (RSJU 651), en vigueur depuis le 1er janvier 2005
 20)
 Abrogé par l'article 43, alinéa 5, de la loi du 20 octobre 2004 concernant la
 péréquation financière (RSJU 651), en vigueur depuis le 1er janvier 2005
+2)
+
+25
+
+810.01
+
 21)
+
 Nouvelle teneur selon le ch. l de la loi du 17 décembre 2004, en vigueur depuis le
 1er mars 2005
 22)
@@ -1221,5 +1463,14 @@ Abrogé par le ch. l de la loi du 17 décembre 2004, en vigueur depuis le 1er ma
 Nouvelle teneur selon le ch. XlX de la loi du 22 novembre 2006 modifiant les actes
 législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier
 2007
+25)
+Introduit par la section 1 de la loi du 20 décembre 2006 sur les droits des patients
+(RSJU 810.02), en vigueur depuis le 1er avril 2007
+26)
+Abrogé par la section 1 de la loi du 20 décembre 2006 sur les droits des patients
+(RSJU 810.02), en vigueur depuis le 1er avril 2007
+27)
+Nouvelle teneur selon la section 1 de la loi du 20 décembre 2006 sur les droits des
+patients (RSJU 810.02), en vigueur depuis le 1er avril 2007
 
-21
+26
