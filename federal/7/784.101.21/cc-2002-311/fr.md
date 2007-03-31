@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordonnance de l'Office fédéral de la communication du 14 juin 2002 sur les installations de télécommunication"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20070101-fr-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20070401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,12 @@ sur les installations de télécommunication
 
 784.101.21
 
-du 14 juin 2002 (Etat le 28 novembre 2006)
+du 14 juin 2002 (Etat le 1er avril 2007)
 
 L’Office fédéral de la communication,
 vu l’art. 31, al. 2 et 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
-vu les art. 3, al. 1 et 2, 7, al. 4, 9, al. 4, 11, al. 3, et 31, al. 1, de l’ordonnance
-du 14 juin 2002 sur les installations de télécommunication (OIT)2,
+vu les art. 3, al. 1 et 2, 7, al. 4, 9, al. 4, 11, al. 3, 20a et 31, al. 1, de l’ordonnance
+du 14 juin 2002 sur les installations de télécommunication (OIT)2,3
 arrête:
 Art. 1
 
@@ -33,7 +33,7 @@ télécommunication ou catégories concernées figurent à l’annexe 1.
 3 Les prescriptions concernant l’emplacement des interfaces prescrites figurent à
 
 l’annexe 1 de l’ordonnance de l’OFCOM du 9 décembre 1997 sur les services de
-télécommunication et les ressources d’adressage3.
+télécommunication et les ressources d’adressage4.
 Art. 2
 
 Notification des installations de radiocommunication
@@ -73,6 +73,8 @@ RS 784.10
 2
 RS 784.101.2
 3
+Nouvelle teneur selon le ch. I de l'O de l'OFCOM du 9 mars 2007 (RO 2007 1001).
+4
 RS 784.101.113
 
 1
@@ -130,7 +132,7 @@ tions sur l’usage auquel elles sont destinées.
 2 Les informations accompagnant les installations de radiocommunication doivent
 
 en outre indiquer:
-a.4 sur l’emballage au moins, que l’installation peut être exploitée en Suisse,
+a.5 sur l’emballage au moins, que l’installation peut être exploitée en Suisse,
 sauf si l’installation concernée utilise des bandes de fréquences harmonisées
 au niveau international et que son exploitation n’est soumise à aucune restriction, concession ou autorisation; l’office détermine, en tenant compte de
 la pratique internationale, les installations de radiocommunication ne devant
@@ -146,7 +148,7 @@ communication à quelles interfaces des réseaux de télécommunication elles pe
 4 Les informations mentionnées aux al. 1, 2 et 3 doivent être mises en évidence.
 5 Elles doivent être rédigées dans les langues officielles de la Suisse.
 
-4
+5
 
 2
 
@@ -230,7 +232,7 @@ neuves ou usagées, peuvent être remises uniquement:
 a.
 
 aux titulaires d’une concession de radioamateur au sens de l’art. 23 de
-l’ordonnance du 6 octobre 1997 sur la gestion des fréquences et les concessions de radiocommunication5 contre quittance et présentation de ladite concession;
+l’ordonnance du 6 octobre 1997 sur la gestion des fréquences et les concessions de radiocommunication6 contre quittance et présentation de ladite concession;
 
 b.
 
@@ -244,10 +246,17 @@ poste.
 4 Quiconque remet une installation de télécommunication mentionnée aux al. 1 et 2
 
 doit conserver la quittance pendant deux années.
-5 Les installations de télécommunication visées à l’art. 6, al. 4, OIT peuvent uni-
+5 Quiconque remet des installations au sens de l’art. 6, al. 4, OIT doit conserver
 
-quement être offertes et remises à des autorités de poursuites pénales, à des autorités
-d’exécution des peines et des mesures ainsi qu’à des autorités de police.6
+pendant cinq ans les pièces justificatives concernant la mise sur le marché, en particulier le bulletin de livraison et la facture.7
+Art. 6a8
+
+Mise en place et exploitation d’installations de télécommunication
+usagées
+
+Les installations de télécommunication usagées pour lesquelles les normes techniques applicables ont été modifiées de manière substantielle (art. 20a OIT) ainsi
+que les prescriptions sur leur mise en place et leur exploitation sont énumérées dans
+l’annexe 3.
 Art. 7
 
 Disposition applicable en cas de modification des normes techniques
@@ -263,7 +272,23 @@ l’entrée en vigueur de la modification.
 l’objet d’une demande d’évaluation de la conformité pendante à l’échéance du délai
 prévu à l’al. 1 pourront encore être offertes et mises sur le marché si la demande
 déposée répond aux exigences légales et si l’installation satisfait aux normes appliquées.
+
+6
+7
+8
+
+4
+
+RS 784.102.1
+Introduit par le ch. I de l’O de l’OFCOM du 15 déc. 2003 (RO 2003 5193). Nouvelle
+teneur selon le ch. I de l'O de l'OFCOM du 9 mars 2007 (RO 2007 1001).
+Introduit par le ch. I de l'O de l'OFCOM du 9 mars 2007 (RO 2007 1001).
+
+Installations de télécommunication - O de l'OFCOM
+
 Art. 8
+
+784.101.21
 
 Disposition applicable en cas d’application d’exigences essentielles
 additionnelles
@@ -271,31 +296,18 @@ additionnelles
 Lorsque l’office décide que des exigences essentielles additionnelles au sens de
 l’art. 7, al. 4, OIT sont applicables, les installations de télécommunication concernées peuvent, sauf disposition contraire, encore être offertes et mises sur le marché
 sans satisfaire aux nouvelles exigences essentielles pendant un délai d’un an à compter de l’entrée en vigueur de la décision.
-
-5
-6
-
-4
-
-RS 784.102.1
-Introduit par le ch. I de l’O de l’OFCOM du 15 déc. 2003 (RO 2003 5193).
-
-Installations de télécommunication - O de l'OFCOM
-
 Art. 9
-
-784.101.21
 
 Abrogation du droit en vigueur
 
-L’ordonnance de l’OFCOM du 9 décembre 1997 sur les installations de télécommunication7 est abrogée.
+L’ordonnance de l’OFCOM du 9 décembre 1997 sur les installations de télécommunication9 est abrogée.
 Art. 10
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2002.
 
-7
+9
 
 [RO 1998 485, 2000 1077 3017, 2001 968 2881]
 
@@ -305,7 +317,7 @@ La présente ordonnance entre en vigueur le 1er juillet 2002.
 
 Télécommunications
 
-Annexe 18
+Annexe 110
 (art. 1, al. 1)
 
 Exigences essentielles applicables au sens de l’art. 7, al. 4, OIT
@@ -328,7 +340,7 @@ Prescriptions techniques et administratives concernant les équipements de radio
 mis à bord des navires non soumis à la SOLAS en
 vue de participer au système mondial de détresse et
 de sécurité en mer (SMDSM) et non visés par la
-directive 96/98/CE9 du Conseil relative aux
+directive 96/98/CE11 du Conseil relative aux
 équipements marins.
 Prescriptions techniques et administratives concernant les balises d’avalanche avec une fréquence de
 travail de 457 kHz.
@@ -355,9 +367,9 @@ PTA 04
 Ed. 2
 PTA 05
 
-8
+10
 
-9
+11
 
 6
 
@@ -380,7 +392,7 @@ fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne.
 Installations de télécommunication - O de l'OFCOM
 
 784.101.21
-Annexe 210
+Annexe 212
 (art. 1, al. 2)
 
 Interfaces prescrites selon l’art. 3, al. 1, OIT
@@ -464,7 +476,7 @@ Télématique des transports et du trafic routiers (SRD)
 5
 3
 
-10
+12
 
 2
 4
@@ -524,3 +536,34 @@ Radiolocalisation (civil)
 8
 
 Edition
+
+Installations de télécommunication - O de l'OFCOM
+
+784.101.21
+Annexe 313
+(art. 6a)
+
+Mise en place et exploitation d’installations de
+télécommunication usagées au sens de l’art. 20a OIT
+Installations/types d’installations
+
+Prescription
+
+UHF PMR écart entre les canaux
+de 25 kHz
+
+Sous réserve d’une concession
+appropriée, l’exploitation prendra fin au
+plus tard le 31 décembre 2007.
+
+13
+
+Introduite par le ch. II de l'O de l'OFCOM du 9 mars 2007 (RO 2007 1001).
+
+9
+
+784.101.21
+
+10
+
+Télécommunications
