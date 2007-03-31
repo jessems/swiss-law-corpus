@@ -1,0 +1,1934 @@
+---
+jurisdiction: "CH"
+sr: "784.102.11"
+eli: "https://fedlex.data.admin.ch/eli/cc/2007/173"
+title: "Ordinanza dell'UFCOM del 9 marzo 2007 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione (OOGC)"
+short: "OOGC"
+lang: "it"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20070401-it-pdf-a.pdf"
+format: "pdf"
+---
+
+Ordinanza
+dell’Ufficio federale delle comunicazioni
+sulla gestione delle frequenze e sulle concessioni
+di radiocomunicazione
+
+784.102.11
+
+del 9 marzo 2007 (Stato 1° aprile 2007)
+
+L’Ufficio federale delle comunicazioni,
+visti gli articoli 8 capoverso 2, 10 capoverso 4, 12, 16 capoverso 1, 32 e
+56 capoverso 2 dell’ordinanza del 9 marzo 20071 sulla gestione delle frequenze
+e sulle concessioni di radiocomunicazione (OGC),
+ordina:
+
+Capitolo 1: Utilizzazione delle frequenze
+Art. 1
+
+Eccezioni all’obbligo di concessione
+
+1 Le eccezioni all’obbligo di concessione giusta l’articolo 8 capoverso 1 lettere a–d
+
+OGC sono disciplinate nell’allegato 1 della presente ordinanza.
+2 Le utilizzazioni di frequenze ai sensi dell’articolo 8 capoverso 1 lettera e OGC
+
+sono utilizzazioni mediante impianti riceventi di radiocomunicazione impiegati
+esclusivamente per la ricezione:
+a.
+
+di segnali emessi dalle stazioni di radiofaro e dai satelliti di radionavigazione;
+
+b.
+
+di emissioni del servizio aeronautico sulle frequenze tra 108 e 137 MHz
+nonché sui 1090 MHz;
+
+c.
+
+di radiocomunicazioni dei radioamatori;
+
+d.
+
+di radiocomunicazioni ad uso generale;
+
+e.
+
+di bollettini meteorologici;
+
+f.
+
+di comunicazioni dei servizi per l’osservazione della Terra;
+
+g.
+
+di frequenze campione e di segnali orari.
+
+Art. 2
+
+Utilizzazione di impianti di radiocomunicazione a bordo
+di aeromobili
+
+1 A bordo di aeromobili gli impianti di radiocomunicazione possono essere esercitati
+a condizione che:
+
+RU 2007 1023
+1
+RS 784.102.1
+
+1
+
+784.102.11
+
+Telecomunicazioni
+
+a.
+
+gli impianti di radiocomunicazione e le frequenze usati non sottostanno ad
+alcuna restrizione d’uso; e
+
+b.
+
+l’utilizzazione avviene con il consenso del pilota dell’aeromobile.
+
+2 Per l’utilizzazione di impianti di radiocomunicazione non sottoposti all’obbligo di
+
+concessione non sussistono altre restrizioni.
+3 I dettagli concernenti l’utilizzazione di impianti di radiocomunicazione sottoposti
+
+all’obbligo di concessione sono disciplinati nelle disposizioni contenute nelle concessioni.
+Art. 3
+
+Identificazione dei posti di trasmissione e di ricezione
+
+1 Per ogni posto di trasmissione o di ricezione che partecipa al traffico di radioco-
+
+municazione il concessionario deve completare con un numero o un’altra aggiunta
+l’indicativo di chiamata o l’altro indicativo stabilito nella concessione.
+2 Egli deve trasmettere l’indicativo di chiamata o l’altro indicativo al momento di
+
+stabilire la comunicazione e, in seguito, ogni dieci minuti.
+3 I capoversi 1 e 2 non si applicano all’utilizzazione di impianti di radiocomunica-
+
+zione per la diffusione di programmi radiofonici e televisivi.
+Art. 4
+
+Canale di coordinamento
+
+1 Il canale di coordinamento (canale K) serve alla trasmissione di messaggi per
+
+coordinare l’intervento di organizzazioni che prestano soccorso in caso di sinistri o
+di incidenti.
+2 Una singola organizzazione non può svolgere il proprio traffico di radiocomunica-
+
+zione interno sul canale K.
+3 Durante le esercitazioni sul canale K bisogna aggiungere ad ogni chiamata il
+
+termine «esercitazione» o «controllo del collegamento». L’organizzazione che nel
+corso di un’esercitazione disturba le radiocomunicazioni di un’organizzazione che
+sta prestando soccorso deve sospendere immediatamente il proprio traffico di radiocomunicazione.
+
+Capitolo 2: Concessioni di radiocomunicazione
+Sezione 1: Domanda di concessione
+Art. 5
+La domanda di concessione per l’utilizzo dello spettro delle frequenze conformemente all’articolo 16 capoverso 1 OGC va inoltrata all’UFCOM per iscritto o per via
+elettronica.
+
+2
+
+Gestione delle frequenze e concessioni di radiocomunicazione –
+O dell'UFCOM
+
+784.102.11
+
+Sezione 2: Radioamatori
+Art. 6
+
+Bande di frequenze
+
+Per le radiocomunicazioni dei radioamatori sono previste le seguenti bande di frequenze:
+a.
+
+titolari di una concessione per radioamatori CEPT o di una concessione per
+radioamatori 1 o 2:
+
+Banda di frequenze
+
+Attribuzione per i
+collegamenti terrestri:
+
+Attribuzione per i
+collegamenti di
+radioamatori via satellite:
+
+Potenza massimaa
+
+135,700– 137,800 kHz
+1810,000– 1850,000 kHz
+1850,000– 2000,000 kHz
+3500,000– 3800,000 kHz
+7000,000– 7100,000 kHz
+7100,000– 7200,000 kHz
+10100,000– 10150,000 kHz
+14000,000– 14250,000 kHz
+14250,000– 14350,000 kHz
+18068,000– 18168,000 kHz
+21000,000– 21450,000 kHz
+24890,000– 24990,000 kHz
+28000,000– 29700,000 kHz
+50,000–
+52,000 MHz
+144,000– 146,000 MHz
+430,000– 435,000 MHz
+435,000– 438,000 MHz
+438,000– 440,000 MHz
+1240,000– 1260,000 MHz
+1260,000– 1270,000 MHz
+1270,000– 1300,000 MHz
+2300,000– 2308,000 MHz
+2308,000– 2312,000 MHz
+2312,000– 2400,000 MHz
+2400,000– 2450,000 MHz
+5650,000– 5670,000 MHz
+5670,000– 5725,000 MHz
+5725,000– 5850,000 MHz
+10000,000– 10450,000 MHz
+10450,000– 10500,000 MHz
+24000,000– 24050,000 MHz
+24050,000– 24250,000 MHz
+47,000–
+47,200 GHz
+76,000–
+77,500 GHz
+
+secondariab
+primaria
+secondariab
+secondariab
+primaria
+secondariab
+secondariab
+primaria
+primaria
+primaria
+primaria
+primaria
+primaria
+secondariac
+primaria
+secondariab
+primaria
+secondariab
+secondariac
+secondariab
+secondariab
+secondariac
+secondariab
+secondariac
+secondariac
+secondariac
+secondariac
+secondariab
+secondariab
+secondariab
+primaria
+secondariab
+primaria
+secondariab
+
+non ammessa
+non ammessa
+non ammessa
+non ammessa
+primaria
+secondariab
+non ammessa
+primaria
+non ammessa
+primaria
+primaria
+primaria
+primaria
+non ammessa
+primaria
+non ammessa
+secondariab
+non ammessa
+non ammessa
+secondariab, d
+non ammessa
+non ammessa
+non ammessa
+non ammessa
+secondariac
+secondariac, d
+non ammessa
+non ammessa
+non ammessa
+secondaria
+primaria
+non ammessa
+primaria
+secondariab
+
+1 W ERPe
+1000 W
+1000 W
+1000 W
+1000 W
+100 W ERPe
+1000 W
+1000 W
+1000 W
+1000 W
+1000 W
+1000 W
+1000 W
+25 W ERPe
+1000 W
+1000 W
+1000 W
+1000 W
+1000 W
+1000 W
+1000 W
+100 W
+100 W
+100 W
+100 W
+100 W
+100 W
+100 W
+100 W
+100 W
+10 W
+10 W
+10 W
+10 W
+3
+
+784.102.11
+
+Telecomunicazioni
+
+Banda di frequenze
+
+77,500–
+78,000–
+122,250–
+134,000–
+136,000–
+241,000–
+248,000–
+b.
+
+78,000 GHz
+81,500 GHz
+123,000 GHz
+136,000 GHz
+141,000 GHz
+248,000 GHz
+250,000 GHz
+
+144,000–
+430,000–
+435,000–
+438,000–
+
+b
+c
+d
+e
+
+Attribuzione per i
+collegamenti di
+radioamatori via satellite:
+
+primaria
+secondariab
+secondariab
+primaria
+secondariab
+secondariab
+primaria
+
+primaria
+secondariab
+non ammessa
+primaria
+secondariab
+secondariab
+primaria
+
+Potenza massimaa
+
+10 W
+10 W
+10 W
+10 W
+10 W
+10 W
+10 W
+
+titolari di una concessione per radioamatori 3:
+
+Banda di frequenze
+
+a
+
+Attribuzione per i
+collegamenti terrestri:
+
+146,000 MHz
+435,000 MHz
+438,000 MHz
+440,000 MHz
+
+Attribuzione per i
+collegamenti terrestri:
+
+Attribuzione per i
+collegamenti di
+radioamatori via satellite:
+
+primaria
+secondariab
+primaria
+secondariab
+
+primaria
+non ammessa
+secondariab
+non ammessa
+
+Potenza massimaa
+
+50 W
+50 W
+50 W
+50 W
+
+La potenza massima è la potenza media che un trasmettitore può erogare al massimo
+durante un periodo di oscillazione ad alta frequenza nel picco più elevato dell’inviluppo
+della modulazione (PEP).
+Secondaria significa che è una banda di frequenze a disposizione anche di altri utenti
+delle radiocomunicazioni che possono utilizzarla con priorità.
+Banda di frequenze che può essere utilizzata solo con l’autorizzazione dell’autorità
+concedente.
+Solo per collegamenti dalla Terra ai satelliti.
+ERP: Effective Radiated Power.
+
+Art. 7
+
+Aggiunte all’indicativo di chiamata
+
+1 Se esercita un impianto di radiocomunicazione mobile a bordo di un veicolo terre-
+
+stre o di un aeromobile, di un battello della navigazione interna, di una nave, o in
+altro luogo, il concessionario può completare il suo indicativo di chiamata con una
+delle seguenti aggiunte:
+Ubicazione
+
+Aggiunta per
+radiotelefonia
+
+Aggiunta per
+telegrafia Morse
+
+Veicolo terrestre o battello della navigazione
+interna
+Nave
+Aeromobile
+Altro luogo
+
+«mobile»
+
+«/M»
+
+«maritime mobile»
+«aeronautical mobile»
+«portable»
+
+«/MM»
+«/AM»
+«/P»
+
+2 Il concessionario può utilizzare altre aggiunte se sono necessarie per l’esercizio e
+
+se sono separate dall’indicativo di chiamata con un trattino o una barra.
+4
+
+Gestione delle frequenze e concessioni di radiocomunicazione –
+O dell'UFCOM
+
+784.102.11
+
+3 Se esercita il suo impianto di radiocomunicazione nel Principato del Liechtenstein,
+
+il concessionario titolare di una concessione per radioamatori CEPT o di una concessione per radioamatori 1 o 2 deve anteporre al suo indicativo di chiamata l’aggiunta « HBØ/» (HB zero barra).
+4 Se esercita il suo impianto di radiocomunicazione nel Principato del Liechtenstein,
+
+il concessionario titolare di una concessione per radioamatori 3 deve anteporre al
+suo indicativo di chiamata l’aggiunta « HBØY/» (HB zero Yankee barra).
+
+Capitolo 3: Esami per operatori delle radiocomunicazioni
+Art. 8
+
+Iscrizione all’esame
+
+1 Chi
+
+vuole sostenere l’esame deve annunciarsi per iscritto presso l’UFCOM.
+All’iscrizione devono essere allegate la copia di un documento d’identità ufficiale e
+una fotografia formato passaporto per i certificati di capacità di cui all’articolo 56
+capoverso 1 lettere a–c OGC.
+
+2 La domanda di esonero parziale dagli esami deve essere corredata dei certificati
+
+necessari.
+Art. 9
+
+Condizioni di ammissione
+
+1 Sono ammessi i candidati che hanno pagato le tasse prima dell’esame.
+2 L’età minima per sostenere l’esame per l’ottenimento del certificato di radiotelefo-
+
+nista OUC per la navigazione interna è di 15 anni.
+Art. 10
+
+Svolgimento degli esami
+
+1 Gli esami si svolgono, a scelta del candidato, in tedesco, francese o italiano.
+2 Il luogo e l’ora degli esami sono stabiliti dall’autorità esaminatrice.
+3 Gli apparecchi o i simulatori necessari per effettuare gli esami pratici per l’otteni-
+
+mento dei certificati di capacità di cui all’articolo 56 lettere a e b OGC sono messi a
+disposizione dai candidati stessi. Il tipo di apparecchio o di simulatore va indicato
+con precisione nell’iscrizione.
+4 Gli esami non sono pubblici.
+
+Art. 11
+
+Mezzi ausiliari
+
+I mezzi ausiliari ammessi sono elencati nelle prescrizioni d’esame. Chi utilizza
+mezzi ausiliari non ammessi è escluso dall’esame.
+Art. 12
+
+Condizione per superare l’esame
+
+1 Supera l’esame il candidato che ottiene un risultato sufficiente in ogni materia.
+2 Una prova superata con almeno 70 punti su 100 è considerata sufficiente.
+
+5
+
+784.102.11
+Art. 13
+
+Telecomunicazioni
+
+Prescrizioni d’esame
+
+L’allegato 2 disciplina i dettagli per l’ottenimento dei certificati di capacità giusta
+l’articolo 56 capoverso 1 OGC.
+Art. 14
+
+Esame di riparazione
+
+1 I candidati che non superano l’esame possono sostenere un esame di riparazione
+
+entro un anno. Essi sono esaminati nelle materie in cui non hanno ottenuto un risultato sufficiente.
+2 I candidati che non superano l’esame di riparazione possono ripetere l’esame. Essi
+
+sono esaminati in tutte le materie.
+Art. 15
+
+Certificato di capacità
+
+I candidati che superano l’esame ricevono un certificato di capacità.
+Art. 16
+
+Riscossione delle tasse
+
+1 Le tasse di cui agli articoli 6–9 dell’ordinanza dell’Ufficio federale delle comuni-
+
+cazioni del 22 dicembre 19972 sulle tasse nel settore delle telecomunicazioni devono
+essere versate al più tardi 8 giorni prima dell’esame.
+2 I candidati che non si presentano all’esame devono pagare la tassa di base se non
+
+comunicano per iscritto il loro ritiro al più tardi 8 giorni prima dell’esame.
+3 I candidati esclusi dall’esame o che si ritirano durante lo stesso non hanno diritto
+
+alla restituzione delle tasse.
+
+Capitolo 4: Disposizioni finali
+Art. 17
+
+Diritto previgente: abrogazione
+
+L’ordinanza dell’Ufficio federale delle comunicazioni del 9 dicembre 19973 sulla
+gestione delle frequenze e sulle concessioni di radiocomunicazione è abrogata.
+Art. 18
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° aprile 2007.
+
+2
+3
+
+6
+
+RS 784.106.11
+[RU 1998 494, 1999 602, 2000 1090 3021, 2001 3392, 2002 2122, 2003 5197, 2005 687
+4629 5143, 2006 2917 4667]
+
+9,000 –
+
+7
+
+4
+
+72 dBµA/m (10m)
+
+30,000 kHz
+
+315,000 kHz
+
+9,000 –
+
+72 dBµA/m (10m); 3dB/oct. a
+partire da 30 kHz)
+
+59,750 kHz
+
+60,250 kHz
+
+59,750 –
+
+–15 dBµA/m (10m)
+–5 dBµA/m (10m)
+
+140,000 kHz
+
+148,500 kHz
+
+135,000 –
+
+140,000 –
+
+148,500 – 5000,000 kHz
+
+315,000 –
+
+Vedi RS 784.101.21, Allegato 2
+
+600,000 kHz
+
+37.7 dBµA/m (10m)
+
+135,000 kHz
+
+119,000 –
+
+69 dBµA/m (10m)
+
+70,000 –
+
+42 dBµA/m (10m)
+
+66 dBµA/m (10m); riduzione
+3dB/oct. a partire da 30 kHz)
+
+42 dBµA/m (10m)
+
+70,000 kHz
+
+119,000 kHz
+
+60,250 –
+
+42 dBµA/m (10m)
+
+1 nW ERP
+
+9,000 – 1000,000 kHz
+
+30,000 –
+
+30 dBµA/m (10m)
+
+Potenza massima o valore
+di campo massimo
+
+Gamma di frequenze
+(frequenze collettive)
+
+Dispositivi medici impiantati
+
+Applicazioni induttive
+
+Applicazioni induttive
+
+Applicazioni induttive
+
+Applicazioni induttive
+
+Applicazioni induttive
+
+Applicazioni induttive
+
+Applicazioni induttive
+
+Applicazioni induttive
+
+Applicazioni induttive (non modulate)
+
+Dispositivi medici impiantati
+
+Applicazioni induttive
+
+Utilizzo
+
+Lista delle eccezioni all’obbligo di concessione secondo l’articolo 8 capoverso 1 lettere a–d OGC
+
+Gestione delle frequenze e concessioni di radiocomunicazione – O dell'UFCOM
+
+1006-03
+
+1005-09
+
+1005-08
+
+1005-07
+
+1005-01
+
+1005-01
+
+1005-01
+
+1005-01
+
+1005-01
+
+1005-06
+
+1006-01
+
+1005-01
+
+RIR4
+
+Allegato 1
+(art. 1 cpv. 1)
+
+784.102.11
+
+8
+
+Applicazioni non specifiche a corta portata
+Applicazioni induttive
+
+42 dBµA/m (10m)
+42 dBµA/m (10m)
+9 dBµA/m (10m)
+9 dBµA/m (10m)
+–7 dBµA/m (10m)
+42 dBµA/m (10m)
+42 dBµA/m (10m)
+100 mW ERP
+42 dBµA/m (10m)
+10 mW ERP
+100 mW ERP
+100 mW ERP
+42 dBµA/m (10m)
+
+6765,000 – 6795,000 kHz
+
+6765,000 – 6795,000 kHz
+
+7400,000 – 8800,000 kHz
+
+10200,000 – 11000,000 kHz
+
+12500,000 – 20000,000 kHz
+
+13553,000 – 13567,000 kHz
+
+13553,000 – 13567,000 kHz
+
+13553,000 – 13567,000 kHz
+
+26957,000 – 27283,000 kHz
+
+26957,000 – 27283,000 kHz
+
+26990,000 – 27760,000 kHz
+
+26990,000 – 27200,000 kHz
+
+27090,000 – 27100,000 kHz
+
+Applicazioni ferroviarie (Eurobalise, Euroloop)
+
+Telecomandi di modelli ridotti
+
+Telecomando, trasmissione di dati e telemetria
+
+Applicazioni non specifiche a corta portata
+
+Applicazioni induttive
+
+Telecomando, trasmissione di dati e telemetria
+
+Applicazioni non specifiche a corta portata
+
+Applicazioni induttive
+
+Dispositivi medici impiantati
+
+Applicazioni induttive
+
+Applicazioni induttive
+
+Applicazioni induttive
+
+Applicazioni induttive
+
+13.5 dBµA/m (10m)
+–20 dBµA/m (10m)
+
+Applicazioni ferroviarie (Eurobalise)
+
+Applicazioni ferroviarie (Euroloop)
+
+5000,000 – 30000,000 kHz
+
+9 dBµA/m (10m) @ 4234 kHz
+
+Apparecchi per la ricerca di vittime di valanghe
+
+Applicazioni induttive (RFID e EAS)
+
+Utilizzo
+
+3155,000 – 3400,000 kHz
+
+7 dBµA/m (10m) @ 4516 kHz
+
+7 dBµA/m (10m)
+
+8 dBµA/m (10m)
+
+1600,000 – 6700,000 kHz
+
+457,200 kHz
+
+456,800 –
+
+Potenza massima o valore
+di campo massimo
+
+1500,000 – 7000,000 kHz
+
+600,000 kHz
+
+400,000 –
+
+Gamma di frequenze
+(frequenze collettive)
+
+Telecomunicazioni
+
+1002-02
+
+1007-01
+
+1021-02
+
+1008-03
+
+1005-05
+
+1021-01
+
+1008-02
+
+1005-04
+
+1006-05
+
+1005-11
+
+1005-03
+
+1008-01
+
+1005-02
+
+1005-13
+
+1005-10
+
+1002-04
+
+1002-03
+
+1003-01
+
+1005-14
+
+RIR
+
+784.102.11
+
+9
+
+169,4875 MHz
+
+169,5875 MHz
+
+169,6000 MHz
+
+170,5125 MHz
+
+169,4750–
+
+169,4875–
+
+169,5875–
+
+170,4875–
+
+169,4750 MHz
+
+121,550 MHz
+
+121,450 –
+
+169,4000–
+
+108,000 MHz
+
+87,500 –
+
+148,775 MHz
+
+72,2625 MHz
+
+72,2375–
+
+161,3125 MHz
+
+40,990 MHz
+
+40,710 –
+
+161,2875–
+
+40,695 MHz
+
+40,665 –
+
+148,100 –
+
+40,700 MHz
+
+40,700 MHz
+
+40,660 –
+
+35,225 MHz
+
+34,995 –
+
+40,660 –
+
+39,600 MHz
+
+31,400 –
+
+27810,000 – 27880,000 kHz
+
+Gamma di frequenze
+(frequenze collettive)
+
+1 mW ERP
+
+10 mW ERP
+
+10 mW ERP
+
+10 mW ERP
+
+10 mW ERP
+
+2.5 W ERP
+
+1 mW ERP
+
+100 mW ERP
+
+50 nW ERP
+
+250 mW ERP
+
+100 mW ERP
+
+100 mW ERP
+
+100 mW ERP
+
+10 mW ERP
+
+100 mW ERP
+
+100 mW ERP
+
+100 mW ERP
+
+Potenza massima o valore
+di campo massimo
+
+Gestione delle frequenze e concessioni di radiocomunicazione – O dell'UFCOM
+
+Sistemi d’allarme
+
+Allarmi sociali
+
+Dispositivi per audiolesi
+
+Allarmi sociali
+
+Dispositivi per audiolesi
+
+Impianti di radiocomunicazione del servizio
+di emergenza
+
+Applicazioni di bio telemetria animale
+
+Impianti di radiocomunicazione del servizio
+di emergenza
+
+Impianti audio senza filo
+
+Applicazioni forestali
+
+Telecomandi di modelli ridotti (aeromodellismo)
+
+Telecomando, trasmissione di dati e telemetria
+
+Telecomandi di modelli ridotti
+
+Applicazioni non specifiche a corta portata
+
+Telecomandi di modelli ridotti (aeromodellismo)
+
+Microfoni senza filo
+
+Impianti audio senza filo (impianti di sorveglianza
+di bebè)
+
+Utilizzo
+
+1001-01
+
+1001-08
+
+1009-08
+
+1001-07
+
+1009-07
+
+0504-01
+
+1022-02
+
+0504-02
+
+1013-19
+
+1021-08
+
+1007-04
+
+1021-03
+
+1007-03
+
+1008-04
+
+1007-02
+
+1009-01
+
+1013-02
+
+RIR
+
+784.102.11
+
+10
+
+216,000 MHz
+
+243,050 MHz
+
+405,000 MHz
+
+406,100 MHz
+
+434,790 MHz
+
+434,790 MHz
+
+434,5125 MHz
+
+434,2125 MHz
+
+434,790 MHz
+
+446,100 MHz
+
+446,200 MHz
+
+865,000 MHz
+
+865,000 MHz
+
+242,950 –
+
+402,000 –
+
+406,000 –
+
+433,050 –
+
+433,050 –
+
+433,2375–
+
+433,6375–
+
+434,040 –
+
+446,000 –
+
+446,100 –
+
+863,000 –
+
+863,000 –
+
+173,100 –
+
+174,000 –
+
+173,0875 MHz
+
+173,350 MHz
+
+173,0875–
+
+Gamma di frequenze
+(frequenze collettive)
+
+Telecomunicazioni
+
+10 mW ERP
+
+10 mW ERP
+
+500 mW ERP
+
+500 mW ERP
+
+10 mW ERP
+
+2.5 W ERP
+
+500 mW ERP
+
+10 mW ERP
+
+1 mW ERP
+
+5 W ERP
+
+25 µW ERP
+
+100 mW ERP
+
+1 mW ERP
+
+100 mW ERP
+
+2.5 W ERP
+
+Potenza massima o valore
+di campo massimo
+
+Impianti audio senza filo
+
+Microfoni senza filo
+
+PMR 446 digitale
+
+PMR 446
+
+Applicazioni non specifiche a corta portata
+(esclusi voce e audio)
+
+Telecomando, trasmissione di dati e telemetria
+
+Telecomando, trasmissione di dati e telemetria
+
+Applicazioni non specifiche a corta portata
+(esclusi voce e audio)
+
+Applicazioni non specifiche a corta portata
+(esclusi voce e audio)
+
+Impianti di radiocomunicazione del servizio
+di emergenza
+
+Dispositivi medici impiantati
+
+Impianti di radiocomunicazione del servizio
+di emergenza
+
+Applicazioni di bio telemetria medica
+
+Telecomando, trasmissione di dati e telemetria
+
+Telecomando, trasmissione di dati e telemetria
+
+Utilizzo
+
+1013-01
+
+1009-05
+
+0507-25
+
+0507-07
+
+1008-19
+
+1021-06
+
+1021-05
+
+1008-05
+
+1008-18
+
+0504-02
+
+1006-02
+
+0504-02
+
+1022-01
+
+1021-04
+
+1021-09
+
+RIR
+
+784.102.11
+
+11
+
+870,000 MHz
+
+870,000 MHz
+
+868,100 MHz
+
+865,000 MHz
+
+868,000 MHz
+
+868,000 MHz
+
+868,000 MHz
+
+868,000 MHz
+
+868,000 MHz
+
+870,000 MHz
+
+867,500 MHz
+
+867,600 MHz
+
+868,000 MHz
+
+863,000 –
+
+863,000 –
+
+864,100 –
+
+864,800 –
+
+865,000 –
+
+865,000 –
+
+865,000 –
+
+865,000 –
+
+865,000 –
+
+865,000 –
+
+865,500 –
+
+865,600 –
+
+865,600 –
+
+Gamma di frequenze
+(frequenze collettive)
+
+500 mW ERP
+
+2 W ERP
+
+25 mW ERP
+
+25 mW ERP
+
+100 mW ERP
+
+10 mW ERP
+
+25 mW ERP
+
+25 mW ERP
+
+25 mW ERP
+
+10 mW ERP
+
+10 mW ERP
+
+25 mW ERP
+
+25 mW ERP
+
+Potenza massima o valore
+di campo massimo
+
+Gestione delle frequenze e concessioni di radiocomunicazione – O dell'UFCOM
+
+1008-28
+
+1008-25
+
+1008-23
+
+1008-21
+
+1013-17
+
+0503-03
+
+1008-22
+
+1008-20
+
+RIR
+
+1008-29
+
+1008-24
+
+Impianti d’identificazione per frequenze radio (RFID) 1011-04
+
+Impianti d’identificazione per frequenze radio (RFID) 1011-03
+
+Applicazioni non specifiche a corta portata
+(esclusi voce e audio)
+
+Applicazioni non specifiche a corta portata
+(DSSS / esclusi voce e audio)
+
+Impianti d’identificazione per frequenze radio (RFID) 1011-02
+
+Applicazioni non specifiche a corta portata
+(esclusi voce e audio)
+
+Applicazioni non specifiche a corta portata
+(DSSS / esclusi voce e audio)
+
+Applicazioni non specifiche a corta portata
+(FHSS / esclusi voce e audio)
+
+Applicazioni non specifiche a corta portata
+(FHSS / esclusi voce e audio)
+
+Impianti audio senza filo
+
+Telefoni senza filo (CT2)
+
+Applicazioni non specifiche a corta portata
+(DSSS / esclusi voce e audio)
+
+Applicazioni non specifiche a corta portata
+(FHSS / esclusi voce e audio)
+
+Utilizzo
+
+784.102.11
+
+12
+
+20 mW EIRP
+50 mW EIRP
+10 mW EIRP
+
+1785,000 – 1795,000 MHz
+
+1795,000 – 1800,000 MHz
+
+Impianti audio senza filo
+
+Microfoni senza filo portati a contatto con il corpo
+
+Microfoni senza filo
+
+Telefoni senza filo (CT1+)
+
+10 mW ERP
+
+932,000 MHz
+
+930,000 –
+
+1785,000 – 1795,000 MHz
+
+Applicazioni non specifiche a corta portata
+(esclusi voce e audio)
+
+Sistemi d’allarme
+
+Applicazioni non specifiche a corta portata
+(esclusi voce e audio)
+
+Sistemi d’allarme
+
+Sistemi d’allarme
+
+Allarmi sociali
+
+Applicazioni non specifiche a corta portata
+(esclusi voce e audio)
+
+Sistemi d’allarme
+
+Applicazioni non specifiche a corta portata
+(aeromobile)
+
+Applicazioni non specifiche a corta portata
+(esclusi voce e audio)
+
+Utilizzo
+
+Telefoni senza filo (CT1+)
+
+5 mW ERP
+
+25 mW ERP
+
+500 mW ERP
+
+10 mW ERP
+
+10 mW ERP
+
+10 mW ERP
+
+25 mW ERP
+
+10 mW ERP
+
+2.5 mW ERP
+
+25 mW ERP
+
+Potenza massima o valore
+di campo massimo
+
+10 mW ERP
+
+887,000 MHz
+
+885,000 –
+
+869,650 MHz
+
+869,400 –
+
+869,700 MHz
+
+869,400 MHz
+
+869,300 –
+
+870,000 MHz
+
+869,300 MHz
+
+869,250 –
+
+869,700 –
+
+869,250 MHz
+
+869,200 –
+
+869,650 –
+
+868,700 MHz
+
+869,200 MHz
+
+868,700 –
+
+868,600 MHz
+
+868,000 –
+
+868,600 –
+
+868,600 MHz
+
+868,000 –
+
+Gamma di frequenze
+(frequenze collettive)
+
+Telecomunicazioni
+
+1013-18
+
+1009-03
+
+1009-03
+
+0503-02
+
+0503-02
+
+1008-10
+
+1001-04
+
+1008-09
+
+1001-06
+
+1001-03
+
+1001-05
+
+1008-07
+
+1001-02
+
+1008-17
+
+1008-06
+
+RIR
+
+784.102.11
+
+13
+
+25 mW EIRP
+2 W EIRP
+–41.3 dBm EIRP
+25 mW EIRP
+25 mW EIRP
+
+8500,000 – 10600,000 MHz
+
+9200,000 – 9500,000 MHz
+
+9500,000 – 9975,000 MHz
+
+1 W EIRP
+
+5470,000 – 5725,000 MHz
+
+5795,000 – 5805,000 MHz
+
+200 mW EIRP
+
+5250,000 – 5350,000 MHz
+
+5725,000 – 5875,000 MHz
+
+–41.3 dBm EIRP
+
+500 mW EIRP
+
+2446,000 – 2454,000 MHz
+200 mW EIRP
+
+4 W EIRP
+
+2446,000 – 2454,000 MHz
+
+5150,000 – 5250,000 MHz
+
+500 mW EIRP
+
+2446,000 – 2454,000 MHz
+
+4500,000 – 7000,000 MHz
+
+25 mW EIRP
+100 mW EIRP
+
+2400,000 – 2483,500 MHz
+
+2400,000 – 2483,500 MHz
+
+2400,000 – 2483,500 MHz
+
+10 mW EIRP
+17 mW EIRP
+
+2400,000 – 2483,500 MHz
+
+20 mW EIRP
+250 mW peak EIRP
+
+1880,000 – 1900,000 MHz
+
+Potenza massima o valore
+di campo massimo
+
+1795,000 – 1800,000 MHz
+
+Gamma di frequenze
+(frequenze collettive)
+
+Gestione delle frequenze e concessioni di radiocomunicazione – O dell'UFCOM
+
+1010-01
+
+1004-01
+
+0503-04
+
+1008-11
+
+0503-01
+
+1009-06
+
+RIR
+
+Rilevamento di movimento
+
+Rilevamento di movimento
+
+Cisterna con rilevamento di livello via radio
+
+Telematica dei trasporti e del traffico stradali
+
+Applicazioni non specifiche a corta portata
+
+Reti locali senza filo
+
+Reti locali senza filo
+
+Reti locali senza filo (all’interno degli edifici)
+
+Cisterna con rilevamento di livello via radio
+
+Applicazioni ferroviarie (AVI)
+
+1004-03
+
+1004-02
+
+1004-10
+
+1012-01
+
+1008-12
+
+1010-04
+
+1010-06
+
+1010-05
+
+1004-09
+
+1002-01
+
+Impianti d’identificazione per frequenze radio (RFID) 1011-01
+(all’interno degli edifici)
+
+Impianti d’identificazione per frequenze radio (RFID) 1011-01
+
+Reti locali senza filo
+
+Rilevamento di movimento
+
+Telefoni senza filo (DECT)
+
+Applicazioni non specifiche a corta portata
+
+Telefoni senza filo (DECT)
+
+Microfoni senza filo
+
+Utilizzo
+
+784.102.11
+
+14
+
+246,000 GHz
+
+244,000 –
+
+–
+
+81,000 GHz
+
+123,000 GHz
+
+77,000 –
+
+77,000 GHz
+
+122,000 –
+
+85,000 GHz
+
+34,500 GHz
+
+34,200 –
+
+76,000 –
+
+27,000 GHz
+
+24,050 –
+
+75,000 –
+
+24,250 GHz
+
+24,000 –
+
+64,000 GHz
+
+24,250 GHz
+
+24,000 –
+
+61,500 GHz
+
+24,250 GHz
+
+24,000 –
+
+61,000 –
+
+26,650 GHz
+
+21,650 –
+
+57,000 –
+
+14,000 GHz
+
+17,300 GHz
+
+17,100 –
+
+10,600 GHz
+
+10,500 –
+
+13,400 –
+
+10,500 GHz
+
+10,450 –
+
+Gamma di frequenze
+(frequenze collettive)
+
+Telecomunicazioni
+
+100 mW EIRP
+
+100 mW EIRP
+
+316 W peak EIRP
+
+316 W peak EIRP
+
+–41.3 dBm EIRP
+
+100 mW EIRP
+
+–41.3 dBm EIRP
+
+500 mW EIRP
+
+–41.3 dBm EIRP
+
+500 mW EIRP
+
+100 mW EIRP
+
+100 mW EIRP
+
+100 mW peak EIRP
+
+100 mW EIRP
+
+25 mW EIRP
+
+500 mW EIRP
+
+500 mW EIRP
+
+Potenza massima o valore
+di campo massimo
+
+Applicazioni non specifiche a corta portata
+
+Applicazioni non specifiche a corta portata
+
+Telematica dei trasporti e del traffico stradali
+
+Telematica dei trasporti e del traffico stradali
+
+Cisterna con rilevamento di livello via radio
+
+Applicazioni non specifiche a corta portata
+
+Cisterna con rilevamento di livello via radio
+
+Radiolocalizzazione civile (sicurezza stradale)
+
+Cisterna con rilevamento di livello via radio
+
+Radiolocalizzazione civile (sicurezza stradale)
+
+Applicazioni non specifiche a corta portata
+
+Rilevamento di movimento
+
+Telematica dei trasporti e del traffico stradali
+
+Reti locali senza filo
+
+Rilevamento di movimento
+
+Rilevamento di movimento
+
+Rilevamento di movimento
+
+Utilizzo
+
+1008-16
+
+1008-15
+
+1012-04
+
+1012-03
+
+1004-13
+
+1008-14
+
+1004-12
+
+1108-02
+
+1004-11
+
+1108-01
+
+1008-13
+
+1004-07
+
+1012-05
+
+1010-03
+
+1004-06
+
+1004-05
+
+1004-04
+
+RIR
+
+784.102.11
+
+Gestione delle frequenze e concessioni di radiocomunicazione –
+O dell'UFCOM
+
+784.102.11
+
+Allegato 2
+(art. 13)
+
+Elenco delle prescrizioni d’esame5
+N.
+
+Titolo delle prescrizioni d’esame
+
+01
+
+Certificato limitato per la navigazione da diporto
+(Short Range Certificate)
+Certificato generale per la navigazione da diporto
+(Long Range Certificate)
+Certificato di radiotelefonista OUC per le
+radiocomunicazioni della navigazione interna
+Certificato di capacità per radioamatori e certificato
+per radioamatori principianti
+
+02
+03
+04
+
+5
+
+Il testo delle prescrizioni d’esame è ottenibile presso l’Ufficio federale delle
+comunicazioni, Rue de l’Avenir 44, Casella postale, 2501 Bienne oppure sul sito Internet
+www.ufcom.ch alla rubrica «Frequenze e antenne» poi «Esami di radiocomunicazione».
+
+15
+
+784.102.11
+
+16
+
+Telecomunicazioni
