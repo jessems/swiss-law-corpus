@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "130.110"
 title: "Verordnung zum BÜrgerrechtsgesetz des Kantons Graubünden"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/50489/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/50494/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9543"
 format: "pdf"
 ---
@@ -264,6 +264,7 @@ a)
 Zivilstandsdokumente:
 Ledige: Personenstandsausweis;
 Verheiratete, Verwitwete oder Geschiedene: Familienschein/Familienausweis;
+7 In eingetragener Partnerschaft Lebende: Partnerschaftsausweis;
 
 b)
 
@@ -299,8 +300,7 @@ Art.
 
 3. Ausländerinnen und Ausländer
 
-1 Das Einbürgerungsgesuch ist auf dem amtlichen Formular zu stellen und mit folgenden Unterlagen beim Amt
-
+Das Einbürgerungsgesuch ist auf dem amtlichen Formular zu stellen und mit folgenden Unterlagen beim Amt
 einzureichen:
 a)
 
@@ -308,9 +308,10 @@ Geburtsurkunden für sich, den Ehegatten und die miteinzubürgernden Kinder;
 
 b)
 
-Nachweis über alle bisherigen Zivilstandsänderungen (Ehescheine, Urteile über Scheidung, Ungültig- oder
-Verschollenerklärung, Todesurkunden früherer Ehepartner sowie Urkunden über die Änderung des Namens);
+8 Nachweis über alle bisherigen Zivilstandsänderungen (Ehescheine, Partnerschaftsausweise, Urteile über
 
+Scheidung, Ungültig- oder Verschollenerklärung, Todesurkunden früherer Ehegatten, eingetra-gener Partnerinnen
+oder Partner s sowie Urkunden über die Änderung des Namens);
 c)
 
 Nachweis des Besitzes der elterlichen Sorge, sofern diese nicht durch die Eltern gemeinsam ausgeübt wird;
@@ -360,7 +361,6 @@ Eintreten
 1 Auf das Gesuch kann eingetreten werden, wenn die Wohnsitzvoraussetzungen erfüllt sind und der strafrechtliche
 
 Leumund in Ordnung ist.
-
 2 Bei Ausländerinnen und Ausländern dürfen zudem keine fremdenpolizeiliche Gründe gegen eine Einbürgerung
 
 sprechen.
@@ -380,7 +380,7 @@ Geburten und Todesfälle in der Familie;
 
 b)
 
-Eingeleitete Strafuntersuchungen wegen eines Verbrechens oder Vergehens.
+9 Eingetretene Änderungen von Tatsachen, die für den Einbürgerungs-entscheid erheblich sind.
 
 2 Die Bürgergemeinde erstattet dem Amt bei Ausländerinnen und Ausländern sowie bei Personen, die das
 
@@ -452,6 +452,7 @@ Archivierung
 Schweizern.
 2 Das Amt archiviert die Einbürgerungsakten von Ausländerinnen und Ausländern.
 3 Einbürgerungsakten sind während mindestens 50 Jahren aufzubewahren.
+
 4 Durch Mikroverfilmung oder elektronische Speicherung gesicherte Akten können nach zehn Jahren vernichtet werden.
 
 III.
@@ -472,6 +473,7 @@ a)
 Zivilstandsdokumente:
 Ledige: Personenstandsausweis;
 Verheiratete, Verwitwete oder Geschiedene: Familienschein/Familienausweis;
+10 In eingetragener Partnerschaft Lebende: Partnerschaftsausweis;
 
 b)
 
@@ -505,10 +507,12 @@ Rechtswirksamkeit
 
 Der Verlust des Bürgerrechts tritt mit der Zustellung der Entlassungsurkunde ein.
 IV.
-Art.
 
 Gebühren
-24
+
+Art.
+
+24 11
 
 Einbürgerungsverfahren von Schweizerinnen und Schweizern
 
@@ -518,11 +522,12 @@ Erwachsene Einzelperson
 
 Fr. 100.– bis 400.–
 
-Ehepaar
+Ehepaar und in eingetragener Partnerschaft lebendes Paar
 
 Fr. 150.– bis 600.–
 
-Ehepaar mit Kindern
+Ehepaar und in eingetragener Partnerschaft lebendes Paar mit
+Kindern
 
 Fr. 150.– bis 700.–
 
@@ -536,7 +541,7 @@ Fr. 100.– bis 300.–
 
 Art.
 
-25
+25 12
 
 Einbürgerungsverfahren von Ausländerinnen und Ausländern
 
@@ -546,11 +551,12 @@ Erwachsene Einzelperson
 
 Fr. 100.– bis 800.–
 
-Ehepaar
+Ehepaar und in eingetragener Partnerschaft lebendes Paar
 
 Fr. 150.– bis 1 400.–
 
-Ehepaar mit Kindern
+Ehepaar und in eingetragener Partnerschaft lebendes Paar mit
+Kindern
 
 Fr. 150.– bis 1 600.–
 
@@ -559,12 +565,11 @@ Elternteil mit Kindern
 Fr. 100.– bis 1 000.–
 
 Unmündige Einzelperson
-
-Fr. 100.– bis 600.–
-
 Art.
 
 26
+
+Fr. 100.– bis 600.–
 
 Entlassung aus dem Bürgerrecht
 
@@ -578,7 +583,6 @@ Gebührenzuschlag
 
 Die Gebühr kann bis auf den doppelten Betrag erhöht werden, wenn die Behandlung des Gesuchs einen
 überdurchschnittlichen Arbeitsaufwand erfordert.
-
 Art.
 
 28
@@ -650,3 +654,40 @@ SR 141.0
 6
 
 BR 130.100
+
+7
+
+Einfügung gemäss Verordnung über die Anpassung von regierungsrätlichen Verordnungen an das Bundesgesetz über
+die eingetragene Partnerschaft gleichgeschlechtlicher Paare Art. 1, Ziff. 1; AGS 2007, 1030; am 1. April 2007 in Kraft
+getreten.
+
+8
+
+Fassung gemäss Verordnung über die Anpassung von regierungsrätlichen Verordnungen an das Bundesgesetz über
+die eingetragene Partnerschaft gleichgeschlechtlicher Paare Art. 1, Ziff. 1, AGS 2007, 1030; am 1. April 2007 in Kraft
+getreten.
+
+9
+
+Fassung gemäss Verordnung über die Anpassung von regierungsrätlichen Verordnungen an das Bundesgesetz über
+die eingetragene Partnerschaft gleichgeschlechtlicher Paare Art. 1, Ziff. 1, AGS 2007, 1030; am 1. April 2007 in Kraft
+getreten.
+
+10
+
+Einfügung gemäss Verordnung über die Anpassung von regierungsrätlichen Verordnungen an das Bundesgesetz
+über die eingetragene Partnerschaft gleichgeschlechtlicher Paare Art. 1, Ziff. 1, AGS 2007, 1031; am 1. April 2007 in
+Kraft getreten.
+
+11
+
+Fassung gemäss Verordnung über die Anpassung von regierungsrätlichen Verordnungen an das Bundesgesetz über
+die eingetragene Partnerschaft gleichgeschlechtlicher Paare Art. 1, Ziff. 1, AGS 2007, 1031; am 1. April 2007 in Kraft
+getreten.
+
+12
+
+Fassung gemäss Verordnung über die Anpassung von regierungsrätlichen Verordnungen an das Bundesgesetz über
+die eingetragene Partnerschaft gleichgeschlechtlicher Paare Art. 1, Ziff. 1, AGS 2007, 1031; am 1. April 2007 in Kraft
+
+getreten

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "130.110"
 title: "Verordnung zum BÜrgerrechtsgesetz des Kantons Graubünden"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/50489/rm"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/50494/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9543"
 format: "pdf"
 ---
@@ -263,6 +263,7 @@ a)
 documents dal stadi civil:
 persunas nubilas: attest da stadi civil;
 persunas maridadas, vaivas u divorziadas: attest da famiglia / certificat da famiglia;
+7 persunas che vivan en partenadi registrà: attest da partenadi;
 
 b)
 
@@ -308,10 +309,11 @@ attests da naschientscha per sasezza u per sasez, per il conjugal e per ils uffa
 
 b)
 
-cumprova davart tut las midadas dal stadi civil fin ussa (attests da lètg, sentenzias davart divorzis, davart
-decleraziuns da nunvalaivladad e da spariziun, documents da mort da conjugals precedents sco er documents
-davart la midada dal num);
+8 cumprova davart tut las midadas dal stadi civil fin ussa (attests da lètg, attests da partenadi, sentenzias davart
 
+divorzis, davart decleraziuns da nunvalaivladad e da spariziun, documents da mort da conjugals precedents, da
+partenarias registradas precedentas u da partenaris registrads precedents sco er documents davart la midada dal
+num);
 c)
 
 cumprova d'avair la tgira genituriala, uschenavant che quella na vegn betg exequida communablamain da domadus
@@ -351,11 +353,9 @@ k)
 curs da la vita;
 
 l)
-
-contract da lavur valaivel.
-
 Art.
 
+contract da lavur valaivel.
 14
 
 Entrada
@@ -378,11 +378,11 @@ sco er naschientschas e mortoris en famiglia;
 
 b)
 
-inquisiziuns penalas ch'èn vegnidas instradadas pervia d'in crim u d'in delict.
+9 midadas ch'èn succedidas tar fatgs ch'èn relevants per la decisiun da natiralisaziun.
 
 2 Tar persunas estras sco er tar persunas che n'han betg il dretg da burgais chantunal fa la vischnanca burgaisa – sche
 
-necessari – in'annunzia a l'uffizi tenor l'alinea 1 litera a e b.
+necessari – in'annunzia a l'uffizi tenor l'alinea 1 literas a e b.
 Art.
 
 16
@@ -448,6 +448,7 @@ Archivar
 persunas svizras.
 2 L'uffizi archivescha las actas da natiralisaziun da persunas estras.
 3 Actas da natiralisaziun ston vegnir conservadas durant almain 50 onns.
+
 4 Actas ch'èn vegnidas segiradas tras microfilms u en moda electronica pon vegnir destruidas suenter diesch onns.
 
 III.
@@ -468,6 +469,7 @@ a)
 documents dal stadi civil:
 persunas nubilas: attest da stadi civil;
 persunas maridadas, vaivas u divorziadas: attest da famiglia / certificat da famiglia;
+10 persunas che vivan en partenadi registrà: attest da partenadi;
 
 b)
 
@@ -509,7 +511,7 @@ Taxas
 
 Art.
 
-24
+24 11
 
 Procedura da natiralisaziun da persunas svizras
 
@@ -517,27 +519,34 @@ Per decisiuns en la procedura da natiralisaziun da persunas svizras incassescha 
 – las suandantas taxas:
 persuna singula creschida
 
-fr. 100.– fin fr. 400.–
+fr. 100.– fin
+400.–
 
-conjugals
+conjugals e pèrs che vivan en in partenadi
+registrà
 
-fr. 150.– fin fr. 600.–
+fr. 150.– fin
+600.–
 
-conjugals cun uffants
+conjugals e pèrs che vivan en in partenadi
+registrà cun uffants
 
-fr. 150.– fin fr. 700.–
+fr. 150.– fin
+700.–
 
 genitur cun uffants
 
-fr. 100.– fin fr. 500.–
+fr. 100.– fin
+500.–
 
 persuna singula minorenna
 
-fr. 100.– fin fr. 300.–
+fr. 100.– fin
+300.–
 
 Art.
 
-25
+25 12
 
 Procedura da natiralisaziun da persunas estras
 
@@ -545,23 +554,24 @@ Per decisiuns en la procedura da natiralisaziun da persunas estras incassescha i
 – las suandantas taxas:
 persuna singula creschida
 
-fr. 100.– fin fr. 800.–
+fr. 100.– fin
+800.–
 
-conjugals
-
-fr. 150.– fin fr. 1 400.–
-
-conjugals cun uffants
-
-fr. 150.– fin fr. 1 600.–
-
+conjugals e pèrs che vivan en in partenadi fr. 150.– fin
+registrà
+1 400.–
+conjugals e pèrs che vivan en in partenadi fr. 150.– fin
+registrà cun uffants
+1 600.–
 genitur cun uffants
 
-fr. 100.– fin fr. 1 000.–
+fr. 100.– fin
+1 000.–
 
 persuna singula minorenna
 
-fr. 100.– fin fr. 600.–
+fr. 100.– fin
+600.–
 
 Art.
 
@@ -571,7 +581,6 @@ Relaschada or dal dretg da burgais
 
 Per la decisiun davart la relaschada or dal dretg da burgais communal, chantunal ed eventualmain svizzer incassescha il
 chantun – tut tenor la lavur impundida – ina taxa da 100 francs fin 500 francs.
-
 Art.
 
 27
@@ -650,3 +659,33 @@ CS 141.0
 6
 
 DG 130.100
+
+7
+
+integraziun tenor l'art. 1 cifra 1 da l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza a la lescha federala davart
+il partenadi registrà da pèrs da la medema schlattaina, CUL 2007, 1030; entrà en vigur il 1. d'avrigl 2007
+
+8
+
+versiun tenor l'art. 1 cifra 1 da l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza a la lescha federala davart il
+partenadi registrà da pèrs da la medema schlattaina, CUL 2007, 1030; entrà en vigur il 1. d'avrigl 2007
+
+9
+
+versiun tenor l'art. 1 cifra 1 da l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza a la lescha federala davart il
+partenadi registrà da pèrs da la medema schlattaina, CUL 2007, 1030; entrà en vigur il 1. d'avrigl 2007
+
+10
+
+integraziun tenor l'art. 1 cifra 1 da l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza a la lescha federala
+davart il partenadi registrà da pèrs da la medema schlattaina, CUL 2007, 1031; entrà en vigur il 1. d'avrigl 2007
+
+11
+
+versiun tenor l'art. 1 cifra 1 da l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza a la lescha federala davart il
+
+partenadi registrà da pèrs da la medema schlattaina, CUL 2007, 1031; entrà en vigur il 1. d'avrigl 2007
+12
+
+versiun tenor l'art. 1 cifra 1 da l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza a la lescha federala davart il
+partenadi registrà da pèrs da la medema schlattaina, CUL 2007, 1031; entrà en vigur il 1. d'avrigl 2007
