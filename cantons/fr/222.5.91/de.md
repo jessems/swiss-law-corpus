@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "222.5.91"
 title: "Beschluss über die Festsetzung eines Normalarbeitsvertrages für die Mitarbeiter im Hausdienst"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/22821/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/22824/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5194"
 format: "pdf"
 ---
@@ -85,7 +85,9 @@ k) Artikel 21;
 l) Artikel 27 Absatz 1;
 m) Artikel 29 Absatz 3.
 Art. 3
+
 Vorbehalt zwingender Vorschriften
+
 1 Von den zwingenden Vorschriften des OR darf nicht abgewichen werden.
 2 Die nachfolgenden Bestimmungen des NAV umschreiben jedoch die
 zwingenden Vorschriften des OR genauer:
@@ -172,11 +174,10 @@ Art. 8
 1 Wenn Überstunden zwischen 20 Uhr abends und 6 Uhr morgens
 auszuführen sind, wird der Ausgleich der Überstunden zu 125 % der
 Arbeitsstunden und die Vergütung zu 150 % des Lohnes festgesetzt.
-2 Im allgemeinen beträgt die Ruhezeit zwischen zwei Arbeitstagen
-mindestens 10 aufeinanderfolgende Stunden. Für Mitarbeiter, die ihr
+2 Im Allgemeinen beträgt die Ruhezeit zwischen zwei Arbeitstagen
+mindestens elf aufeinander folgende Stunden. Für Mitarbeiter, die ihr
 20. Lebensjahr noch nicht vollendet haben, und für schwangere Frauen
 darf die Ruhezeit nicht weniger als zwölf Stunden betragen.
-
 4
 
 Normalarbeitsvertrag für die Mitarbeiter im Hausdienst – B
@@ -250,17 +251,17 @@ Bruttolöhne für:
 Fr.
 
 a) Arbeiter bis zum vollendeten 20. Lebensjahr
-1950.–
+2040.–
 b) Arbeiter ohne Ausbildung, älter als 20 Jahre
-2470.–
+2580.–
 c) qualifizierte Arbeiter
-2990.–
+3120.–
 2 Die Mindestlöhne sind am Anfang jedes Jahres dem Landesindex der
 Konsumentenpreise anzupassen (Basis: November des vorhergehenden
 Jahres; Indexstand 100: Dezember 1982).
 Art. 13
 Naturallöhne
-1 Der Naturallohn umfasst Unterkunft, Nahrung und Besorgung der
+Der Naturallohn umfasst Unterkunft, Nahrung und Besorgung der
 Wäsche.
 2 Der Arbeitgeber bringt die vorgesehenen Beträge der Alters- und
 Hinterlassenenversicherung (AHV) in Sachen Naturallöhne vom
@@ -268,6 +269,8 @@ Bruttolohn in Abzug.
 3 Wenn der Arbeitgeber nicht in der Lage ist, einen Naturallohn zu
 gewähren, ist ein Taggeldansatz gemäss Vorschriften der AHV zu
 entrichten.
+1
+
 6
 
 Normalarbeitsvertrag für die Mitarbeiter im Hausdienst – B
@@ -409,7 +412,7 @@ maximalen täglichen Dauer zu belasten.
 Art. 24
 Mindestlohn
 Für das gesamte Gebiet des Kantons wird der minimale Bruttolohn auf
-16 Franken pro Stunde festgesetzt.
+17 Franken pro Stunde festgesetzt.
 Art. 25
 Lohnzuschlag für Ferien
 Für jede geleistete Arbeitsstunde bezahlt der Arbeitgeber eine Zulage von
@@ -429,10 +432,13 @@ Arbeitszeit
 Die Arbeitszeit darf 5 Stunden pro Tag und 30 pro Woche nicht
 überschreiten.
 Art. 28
+
 Lohn
+
 1 Das Sackgeld beträgt mindestens:
-a) 520 Franken pro Monat bis zum 20. Lebensjahr;
-b) 650 Franken pro Monat nach dem 20. Lebensjahr.
+
+a) 700 Franken pro Monat bis zum 20. Lebensjahr;
+b) 880 Franken pro Monat nach dem 20. Lebensjahr.
 
 10
 
@@ -444,13 +450,20 @@ Normalarbeitsvertrag für die Mitarbeiter im Hausdienst – B
 
 sind diese durch einen monatlichen Pauschalbeitrag zu ersetzen, der sich
 gemäss Vorschriften der AHV bestimmt.
+
 Art. 29
+
 Ausbildung
+
 1 Der Mitarbeiter muss während mindestens 4 Stunden pro Woche einen
+
 Unterricht besuchen.
+
 2 Beim Festlegen des Arbeitsplanes achtet der Arbeitgeber darauf, ihm die
+
 nötige Freizeit zum Besuch des Lehrgangs und dessen Vorbereitung
 einzuräumen.
+
 C. Junge Freiwillige
 Art. 30
 1 Den nachfolgenden, von den Artikeln 26-28 NAV abweichenden
@@ -462,25 +475,31 @@ und sich die Lebensart und die Kultur des Aufenthaltsortes anzueignen.
 2 Die nachfolgenden Bestimmungen bleiben vorbehalten:
 a) Die tägliche Arbeitszeit beträgt 8 Stunden.
 b) Aufsichtsstunden können zweimal pro Woche bis höchstens 22 Uhr
-vorgeschrieben werden; wenn die Freiwillige hierbei nicht frei über
-ihre Zeit verfügen kann, ist Artikel 8 Absatz 1 anwendbar.
+vorgeschrieben werden; das gilt nicht für Freiwillige bis zum
+vollendeten 16. Altersjahr, die nur bis höchstens 20 Uhr beschäftigt
+werden dürfen.
 c) Die Bewilligung für die abendlichen Ausgänge ist im voraus zwischen
 dem Arbeitgeber und den Eltern der Freiwilligen zu vereinbaren.
+d) Jugendliche dürfen bis zum vollendeten 16. Altersjahr nicht zu
+Überzeitarbeit eingesetzt werden.
 ABSCHNITT VIII
 Schlussbestimmungen
 Art. 31
 Übergangsrecht
 1 Ab dem Inkrafttreten ist der vorliegende NAV auf die laufenden Verträge
 anwendbar.
-2 Die Arbeitgeber sind verpflichtet, die alten, weniger vorteilhaften
-Verträge bezüglich Arbeitszeit- und Mindestlohnvorschriften in den 12
-Monaten nach Inkrafttreten des NAV anzupassen.
 
 11
 
+Normalarbeitsvertrag für die Mitarbeiter im Hausdienst – B
+
 222.5.91
 
-Normalarbeitsvertrag für die Mitarbeiter im Hausdienst – B
+2
+
+Die Arbeitgeber sind verpflichtet, die alten, weniger vorteilhaften
+Verträge bezüglich Arbeitszeit- und Mindestlohnvorschriften in den 12
+Monaten nach Inkrafttreten des NAV anzupassen.
 
 Art. 32
 Überwachung
@@ -496,15 +515,23 @@ die Hausangestellten.
 3 Er ist im Amtsblatt zu veröffentlichen, in die amtliche Gesetzessammlung
 aufzunehmen und im Sonderdruck herauszugeben.
 
+12
+
+222.5.91
+
+Normalarbeitsvertrag für die Mitarbeiter im Hausdienst – B
+
 Beilage I
 zum Normalarbeitsvertrag für die Mitarbeiter im Hausdienst – Berechnung
 des Naturallohnes
 (Art. 13 und 28 des Normalarbeitsvertrages; Art. 11 des Reglementes der
 AHV)
 Ansätze
-%
 
 Betrag
+
+%
+
 Pro Tag
 Fr.
 
@@ -515,52 +542,52 @@ Frühstück
 
 15
 
-4.50
+3.50
 
-135.–
+105.–
 
 Mittagessen
 
 30
 
-9.–
+10.–
 
-270.–
+300.–
 
 Abendessen
 
 25
 
-7.50
+8.–
 
-225.–
+240.–
 
 Essen
 
 70
 
-21.–
+21.50
 
-630.–
+645.–
 
 Unterkunft
 
 30
 
-9.–
+11.50
 
-270.–
+345.–
 
-30.–
+33.–
 
-900.–
+990.–
 
 Essen und Unterkunft
 
 Leistungen anderer Art sind gemäss den Vorschriften der direkten
 Bundessteuer einzuschätzen.
 
-12
+13
 
 Normalarbeitsvertrag für die Mitarbeiter im Hausdienst – B
 
@@ -620,10 +647,10 @@ Alter
 7.0 7.0 7.0 7.0 8.0 8.0 8.0 8.0 8.0 8.0 8.0 8.0 8.0
 7.0 8.0 8.0 8.0 8.0 8.0 8.0 8.0 8.0 8.0 8.0 8.0
 
-13
+14
 
 Normalarbeitsvertrag für die Mitarbeiter im Hausdienst – B
 
 222.5.91
 
-14
+15
