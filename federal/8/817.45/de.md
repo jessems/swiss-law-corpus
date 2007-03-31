@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/236_236_236"
 title: "Verordnung vom 8. Dezember 1997 über die Lebensmittelkontrolle in der Armee (VLKA)"
 short: "VLKA"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/236_236_236/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-236_236_236-20060101-de-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/236_236_236/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-236_236_236-20070401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 817.45
 
 (VLKA)
-vom 8. Dezember 1997 (Stand am 13. Dezember 2005)
+vom 8. Dezember 1997 (Stand am 1. April 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 35 und 37 des Lebensmittelgesetzes vom 9. Oktober 19921
@@ -38,13 +38,34 @@ Metzgerzug eingesetzt, kann die zuständige kantonale Behörde die Verantwortung
 für die Schlachttier- und Fleischuntersuchung für die Dauer des Truppeneinsatzes
 oder Teilen davon dem Veterinäroffizier übertragen.
 2 ...2
-3 Der Veterinäroffizier muss in jedem Fall die Anforderungen der Verordnung vom
+3 Der Veterinäroffizier muss in jedem Fall die Anforderungen Verordnung vom
 
-1. März 19953 über die Ausbildung der Kontrollorgane für die Fleischhygiene
-erfüllen oder sich über die erforderlichen Fachkenntnisse ausweisen können.
-4 ...4
+24. Januar 20073 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärdienst erfüllen oder sich über die erforderlichen Fachkenntnisse
+ausweisen können.4
+4 ...5
 
+AS 1998 236
+1
+SR 817.0
+2
+Aufgehoben durch Anhang Ziff. II 2 der V vom 23. Nov. 2005 über das Schlachten und
+die Fleischkontrolle, mit Wirkung seit 1. Jan. 2006 (SR 817.190).
+3
+SR 916.402
+4
+Fassung gemäss Anhang 2 Ziff. 4 der V vom 24. Jan. 2007 über die Aus-, Weiter- und
+Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit 1. April 2007
+(SR 916.402).
+5
+Aufgehoben durch Anhang Ziff. II 2 der V vom 23. Nov. 2005 über das Schlachten und
+die Fleischkontrolle, mit Wirkung seit 1. Jan. 2006 (SR 817.190).
+
+1
+
+817.45
 Art. 3
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 Selbstkontrolle
 
@@ -52,25 +73,6 @@ Selbstkontrolle
 2 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 
 (VBS) regelt die Selbstkontrolle in einer Verordnung.
-
-AS 1998 236
-1
-SR 817.0
-2
-Aufgehoben durch Anhang Ziff II 2 der V vom 23. Nov. 2005 über das Schlachten und
-die Fleischkontrolle, mit Wirkung seit 1. Jan. 2006 (SR 817.190).
-3
-SR 817.191.54
-4
-Aufgehoben durch Anhang Ziff II 2 der V vom 23. Nov. 2005 über das Schlachten und
-die Fleischkontrolle, mit Wirkung seit 1. Jan. 2006 (SR 817.190).
-
-1
-
-817.45
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
 3 Über
 
 den Vollzug der Selbstkontrolle erstellt der Veterinärdienst der Armee
@@ -101,19 +103,32 @@ diese Liste jeweils per Ende November dem BVET und den kantonalen Vollzugsorgane
 gungsorte und Belegungsdaten.
 Art. 6
 
-Lebensmittelkontrolle in militärischen Anlagen mit beschränktem
-Zutritt
+Lebensmittelkontrolle in militärischen Anlagen
+mit beschränktem Zutritt
 
 1 Für
 
 Lebensmittelkontrollen in militärischen Anlagen mit beschränktem Zutritt
 bezeichnen die Kantone eine oder mehrere Personen. Diese werden vom VBS nach
-der Verordnung vom 15. April 19925 über die Sicherheitsüberprüfung in der Bundesverwaltung sicherheitsmässig überprüft.
+der Verordnung vom 15. April 19926 über die Sicherheitsüberprüfung in der Bundesverwaltung sicherheitsmässig überprüft.
 
 2 Den sicherheitsmässig überprüften Personen wird die Bewilligung zum Betreten
 
-militärischer Anlagen nach der Anlageschutzverordnung vom 2. Mai 19906 erteilt.
+militärischer Anlagen nach der Anlageschutzverordnung vom 2. Mai 19907 erteilt.
+
+6
+7
+
+2
+
+[AS 1992 1022, 1996 150. AS 1999 655 Art. 23 Bst. a]
+SR 510.518.1
+
+Lebensmittelkontrolle in der Armee
+
 Art. 7
+
+817.45
 
 Massnahmen
 
@@ -123,19 +138,6 @@ behörden an.
 2 Liegt die Ursache für eine zu verfügende Massnahme im Zuständigkeitsbereich der
 
 Schweizerischen Eidgenossenschaft beziehungsweise der Armee, so ist Verfügungsadressat:
-
-5
-6
-
-2
-
-[AS 1992 1022, 1996 150. AS 1999 655 Art. 23 Bst. a]
-SR 510.518.1
-
-Lebensmittelkontrolle in der Armee
-
-817.45
-
 a.
 
 die schweizerische Eidgenossenschaft, vertreten durch den Vet D A, bei
