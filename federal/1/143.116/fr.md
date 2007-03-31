@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/664"
 title: "Ordonnance du DFAE du 13 novembre 2002 concernant l'ordonnance sur les documents d'identité des ressortissants suisses (OOLDI)"
 short: "OOLDI"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/664/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-664-20030101-fr-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/664/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-664-20070401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFAE
 concernant l’ordonnance sur les documents d’identité
 des ressortissants suisses
 (OOLDI)
-du 13 novembre 2002 (Etat le 24 décembre 2002)
+du 13 novembre 2002 (Etat le 1er avril 2007)
 
 Le Département fédéral des affaires étrangères (DFAE),
 vu les art. 55, al. 3, et 56 de l’ordonnance du 20 septembre 2002 sur les documents
@@ -50,7 +50,7 @@ intérêts diplomatiques ou consulaires; des passeports de service sont remis da
 autres cas.
 Art. 2
 
-Passeports ordinaires et passeports provisoires
+Passeports ordinaires, provisoires et biométriques2
 
 1 Un passeport diplomatique ou un passeport de service ordinaire est délivré pour la
 
@@ -59,23 +59,37 @@ durée du mandat, de la charge, de la fonction ou d’une mission.
 
 quement en cas d’urgence, lorsqu’il n’est pas possible d’attendre l’établissement
 d’un passeport ordinaire.
-Art. 3
-
-Nationalité suisse
-
-Les passeports diplomatiques et les passeports de service peuvent être établis uniquement pour les personnes de nationalité suisse.
 
 RO 2002 4133
 1
 RS 143.11
+2
+Nouvelle teneur selon le ch. I de l'O du DFAE du 22 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 871).
 
 1
 
 143.116
 
-Art. 4
-
 Droit de cité. Etablissement. Séjour
+
+3 Un passeport diplomatique ou un passeport de service biométrique est délivré:
+
+a.
+
+lorsqu’un tel document est nécessaire pour l’admission dans l’Etat accréditaire; ou
+
+b.
+
+que, en son absence, le passage des frontières serait nettement plus difficile,
+voire impossible.3
+
+Art. 3
+
+Nationalité suisse
+
+Les passeports diplomatiques et les passeports de service peuvent être établis uniquement pour les personnes de nationalité suisse.
+Art. 4
 
 Employés accomplissant leur période d’essai
 
@@ -88,8 +102,11 @@ Autorité compétente
 
 Direction des ressources et du réseau extérieur du DFAE (Direction) est
 l’autorité chargée aussi bien de transmettre la demande que d’établir les documents
-au sens de la loi du 22 juin 2001 sur les documents d’identité (LDI) 2.
-2 Elle décide de l’établissement, de la restitution et du retrait d’un passeport diplomatique ou de service.
+au sens de la loi du 22 juin 2001 sur les documents d’identité (LDI)4.
+
+2 Elle décide de l’établissement, de la restitution et du retrait d’un passeport diplo-
+
+matique ou de service.
 3 Elle peut exceptionnellement déroger aux dispositions de la présente ordonnance:
 
 a.
@@ -116,6 +133,12 @@ Employés du DFAE
 
 Un passeport diplomatique peut être délivré et remis pour toute la durée des rapports
 de service:
+
+3
+4
+
+2
+
 a.
 
 aux employés du DFAE qui sont soumis à la discipline des transferts et qui
@@ -126,13 +149,22 @@ b.
 aux autres employés du DFAE qui assument des fonctions de défense des
 intérêts diplomatiques ou consulaires;
 
+Introduit par le ch. I de l'O du DFAE du 22 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 871).
+RS 143.1
+
+Documents d'identité des ressortissants suisses - O du DFAE
+
 c.
 
-aux autres employés du DFAE affectés à l’étranger ou chargés d’une mission
-à l’étranger pour autant que d’importantes raisons de service ou d’autres
-raisons l’exigent et que la Direction ait donné son accord après avoir entendu la division politique compétente dans le cas d’espèce ou pour des
-lieux de service déterminés.
+143.116
 
+aux autres employés du DFAE affectés à l’étranger ou chargés d’une mission à l’étranger pour autant que d’importantes raisons de service ou d’autres
+raisons l’exigent et que la Direction ait donné son accord après avoir entendu la division politique compétente dans le cas d’espèce ou pour des lieux
+de service déterminés;
+
+d.5 aux autres employés du DFAE, pour autant qu’ils assument une fonction
+correspondant aux classes de salaire 18 et au-delà et que d’importantes raisons de service ou d’autres raisons l’exigent.
 Art. 7
 
 Employés d’autres départements
@@ -141,25 +173,17 @@ Un passeport diplomatique peut être délivré et remis pour toute la durée des
 de service:
 a.
 
-2
-
-2
-
 aux employés des autres départements affectés à l’étranger qui sont détachés
 auprès du DFAE et assument des fonctions de défense des intérêts diplomatiques ou consulaires;
 
-RS 143.1
-
-Documents d'identité des ressortissants suisses - O du DFAE
-
 b.
 
+aux employés des autres départements ayant le rang de Secrétaire d’Etat,
+d’ambassadeur ou de ministre;
+
+c.6 aux directeurs des offices fédéraux.
 Art. 8
 
-143.116
-
-aux employés des autres départements ayant le rang de Secrétaire d’Etat,
-d’ambassadeur ou de ministre.
 Magistrats de la Confédération
 
 Un passeport diplomatique est délivré et remis pour une durée illimitée:
@@ -177,6 +201,10 @@ Autres personnes
 
 Un passeport diplomatique peut être délivré et remis pour la durée du mandat, de la
 charge, de la fonction ou d’une mission:
+
+5
+6
+
 a.
 
 au président du Conseil national;
@@ -203,6 +231,16 @@ f.
 
 aux membres des Chambres fédérales qui voyagent à l’étranger sur mandat
 parlementaire;
+Introduite par le ch. I de l'O du DFAE du 22 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 871).
+Introduite par le ch. I de l'O du DFAE du 22 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 871).
+
+3
+
+143.116
+
+Droit de cité. Etablissement. Séjour
 
 g.
 
@@ -242,12 +280,6 @@ n.
 
 aux collaborateurs du CICR de la catégorie hors classe II;
 
-3
-
-143.116
-
-Droit de cité. Etablissement. Séjour
-
 o.
 
 aux autres collaborateurs ainsi qu’aux délégués du CICR, si des raisons de
@@ -284,14 +316,19 @@ Un passeport de service peut être délivré et remis pour toute la durée des r
 de service aux employés des autres départements affectés à l’étranger pour autant
 qu’ils soient détachés auprès du DFAE et qu’ils ne reçoivent pas de passeport
 diplomatique.
+
+4
+
+Documents d'identité des ressortissants suisses - O du DFAE
+
 Art. 12
+
+143.116
 
 Autres personnes
 
 Un passeport de service peut être délivré et remis pour la durée de leur mission officielle à l’étranger:
 a.
-
-4
 
 aux personnes qui sont chargées, par le Conseil fédéral ou par le chef ou la
 cheffe du DFAE, d’une mission temporaire à l’étranger qui ne s’effectue pas
@@ -318,63 +355,79 @@ au président et au directeur de Suisse Tourisme, aux directeurs des agences
 de Suisse Tourisme à l’étranger ainsi qu’aux personnes employées par ces
 agences.
 
-Documents d'identité des ressortissants suisses - O du DFAE
-
 Section 3
 
 Passeports pour les proches
 
-Art. 13
+Art. 137
 
 Passeport diplomatique
-
-143.116
 
 Un passeport diplomatique peut être délivré et remis pour une durée illimitée:
 a.
 
-au conjoint de la personne titulaire du passeport au sens des art. 6 à 8;
+au conjoint de la personne titulaire du passeport au sens des art. 6, 7, let. a et
+b, et 8 ou à son partenaire enregistré;
 
 b.
 
-au partenaire de la personne titulaire du passeport au sens des art. 6 et 7,
-let. a, pour la durée de l’affectation à l’étranger de la ou du titulaire du passeport;
+au partenaire de la personne titulaire du passeport au sens des art. 6, let. a à
+c, et 7, let. a, pour la durée de l’affectation à l’étranger de la personne titulaire du passeport;
 
 c.
 
-aux enfants de la personne titulaire du passeport au sens des art. 6 à 8, jusqu’à 18 ans révolus;
+aux enfants de la personne titulaire du passeport au sens des art. 6, let. a à c,
+7, let. a, et 8, jusqu’à 18 ans révolus;
 
 d.
 
-aux enfants de la personne titulaire du passeport au sens des art. 6 et 7, qui
-ont de 18 à 25 ans et sont en formation, pour la durée de l’affectation à
-l’étranger du titulaire en vue de voyages de visite ou de voyages en commun.
+aux enfants de la personne titulaire du passeport au sens des art. 6, let. a à c,
+et 7, let. a, âgés de 18 à 25 ans et qui sont en formation, pour la durée de
+l’affectation à l’étranger de la personne titulaire en vue de voyages de visite
+ou de voyages en commun.
 
-Art. 14
+Art. 148
 
 Passeport de service
 
 Un passeport de service peut être délivré et remis pour une durée illimitée:
+
+7
+8
+
+Nouvelle teneur selon le ch. I de l'O du DFAE du 22 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 871).
+Nouvelle teneur selon le ch. I de l'O du DFAE du 22 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 871).
+
+5
+
+143.116
+
+Droit de cité. Etablissement. Séjour
+
 a.
 
-au conjoint de la personne titulaire du passeport au sens des art. 10 et 11;
+au conjoint de la personne titulaire du passeport au sens des art. 10, let. a, et
+11 ou à son partenaire enregistré;
 
 b.
 
-au partenaire de la personne titulaire du passeport au sens des art. 10 et 11,
-pour la durée de l’affectation à l’étranger de la ou du titulaire du passeport;
+au partenaire de la personne titulaire du passeport au sens des art. 10, let. a,
+et 11, pour la durée de l’affectation à l’étranger de la personne titulaire du
+passeport;
 
 c.
 
-aux enfants de la personne titulaire du passeport au sens des art. 10 et 11,
-jusqu’à 18 ans révolus;
+aux enfants de la personne titulaire du passeport au sens des art. 10, let. a, et
+11, jusqu’à 18 ans révolus;
 
 d.
 
-aux enfants de la personne titulaire du passeport au sens des art. 10 et 11 qui
-ont de 18 à 25 ans et sont en formation, pour la durée de l’affectation à
-l’étranger du ou de la titulaire en vue de voyages de visite ou de voyages en
-commun.
+aux enfants de la personne titulaire du passeport au sens des art. 10, let. a, et
+11, âgés de 18 à 25 ans et qui sont en formation, pour la durée de
+l’affectation à l’étranger de la personne titulaire en vue de voyages de visite
+ou de voyages en commun.
 
 Art. 15
 
@@ -394,16 +447,10 @@ b.
 
 le partenaire accompagne la personne titulaire du passeport dans son transfert à l’étranger;
 
-3 Le partenaire doit, s’il entend obtenir un passeport diplomatique ou un passeport
+3 Le partenaire doit, s’il entend obtenir un passeport diplomatique ou un passeport de
 
-de service, remettre à la Direction une déclaration écrite attestant de l’existence et de
-la durée de l’union stable analogue au mariage.
-
-5
-
-143.116
-
-Droit de cité. Etablissement. Séjour
+service, remettre à la Direction une déclaration écrite attestant de l’existence et de la
+durée de l’union stable analogue au mariage.
 
 Section 4
 Remise des passeports pour une durée illimitée à titre exceptionnel
@@ -420,7 +467,13 @@ Art. 17
 
 a.
 
+6
+
 pour les personnes de 18 ans révolus au moment de la demande: au maximum 10 ans;
+
+Documents d'identité des ressortissants suisses - O du DFAE
+
+143.116
 
 b.
 
@@ -432,12 +485,27 @@ c.
 pour les personnes de moins de 3 ans révolus au moment de la demande: au
 maximum 3 ans.
 
+1bis Les passeports diplomatiques et les passeports de service biométriques sont
+valables:
+
+a.
+
+pour les personnes de plus de 3 ans au moment de la demande: au maximum
+5 ans;
+
+b.
+
+pour les personnes de moins de 3 ans révolus au moment de la demande: au
+maximum 3 ans.9
+
 2 Les passeports diplomatiques et les passeports de service provisoires sont valables
 au maximum 12 mois.
 3 La Direction détermine la durée de validité du passeport lors de son établissement.
 4 La durée de validité se compte en mois et se calcule à partir de la date d’émission.
 5 Un passeport diplomatique ou un passeport de service ne peut pas être prolongé.
-6 Si la production des passeports diplomatiques et des passeports de service est impossible pendant un certain temps, les passeports existants peuvent être prolongés
+6 Si la production des passeports diplomatiques et des passeports de service est im-
+
+possible pendant un certain temps, les passeports existants peuvent être prolongés
 d’une durée de 3 ans au maximum et les passeports provisoires peuvent être délivrés
 pour une durée de 3 ans.
 
@@ -466,18 +534,27 @@ c.
 
 une photo de la ou du futur titulaire du passeport.
 
+1bis La demande d’établissement d’un passeport diplomatique ou d’un passeport de
+
+service biométrique requiert en outre la saisie des données biométriques nécessaires.10
 2 Les exigences relatives à la photo se conforment à l’art. 9 OLDI.
-
-6
-
-Documents d'identité des ressortissants suisses - O du DFAE
-
-143.116
-
 3 La Direction peut mettre à disposition des formulaires auxiliaires qui lui servent de
 
 base pour établir le formulaire ordinaire de demande.
+9
+10
+
+Introduit par le ch. I de l'O du DFAE du 22 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 871).
+Introduit par le ch. I de l'O du DFAE du 22 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 871).
+
+7
+
+143.116
 Art. 19
+
+Droit de cité. Etablissement. Séjour
 
 Remplissage du formulaire de demande
 
@@ -488,8 +565,8 @@ a.
 pour les personnes domiciliées en Suisse, sur la base:
 1. du formulaire auxiliaire que la commune de domicile a rempli et signé
 en se fondant sur le registre des familles, ou
-2. d’un passeport diplomatique ou de service existant pour autant qu’il n’y
-ait aucun doute sur l’actualité des données;
+2.11 d’un passeport diplomatique, de service ou ordinaire, pour autant qu’il
+n’y ait aucun doute sur l’actualité des données;
 
 b.
 
@@ -501,23 +578,24 @@ signé en se fondant sur le rôle d’immatriculation, et
 2 La personne requérante confirme par sa signature l’exactitude des indications figu-
 
 rant dans le formulaire de demande.
-Art. 20
+Art. 2012
 
 Obligation de se présenter en personne
 
-Dans le but de contrôler l’identité et la signature de la personne requérante, la
-Direction peut obliger celle-ci à se présenter.
+Dans le but de contrôler l’identité et la signature de la personne requérante, la Direction peut obliger celle-ci à se présenter. En cas de demande d’établissement d’un
+passeport biométrique, l’auteur de la demande doit, dans tous les cas, se présenter à
+la Direction.
 Art. 21
 
 Vérification et saisie des données du document d’identité
 
 1 La Direction vérifie les demandes.
 2 En cas de doute sur l’exhaustivité ou sur l’exactitude des données, elle les compare
-
 avec celles de la commune de domicile ou de la représentation auprès de laquelle la
 personne requérante est officiellement déclarée.
-3 La Direction saisit les données dans le système d’information relatif aux documents d’identité (ISA).
+3 La Direction saisit les données dans le système d’information relatif aux docu-
 
+ments d’identité (ISA).
 Art. 22
 
 Contenu des passeports
@@ -525,7 +603,22 @@ Contenu des passeports
 Outre les données nécessaires en vertu de l’art. 14 OLDI, il est possible de faire figurer dans les passeports diplomatiques et les passeports de service la désignation
 des fonctions et d’autres indications nécessaires à l’exercice d’une mission, d’une
 charge, d’un mandat ou d’une activité.
+
+11
+12
+
+8
+
+Nouvelle teneur selon le ch. I de l'O du DFAE du 22 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 871).
+Nouvelle teneur selon le ch. I de l'O du DFAE du 22 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 871).
+
+Documents d'identité des ressortissants suisses - O du DFAE
+
 Art. 23
+
+143.116
 
 Passeports remis en échange
 
@@ -533,26 +626,19 @@ Passeports remis en échange
 
 plémentaires (passeports remis en échange) à la personne titulaire d’un passeport
 diplomatique ou d’un passeport de service.
-
-7
-
-143.116
-
-Droit de cité. Etablissement. Séjour
-
 2 Lorsque ces raisons n’existent plus, les passeports remis en échange doivent être
-restitués spontanément et sans délai à la Direction.
 
+restitués spontanément et sans délai à la Direction.
 Art. 24
 
 Dépôt des passeports suisses ordinaires
 
 1 Lors de la remise d’un passeport diplomatique ou d’un passeport de service, le
 
-passeport suisse ordinaire déjà émis doit être déposé auprès de la Direction.
-2 La Direction peut autoriser d’autres services de dépôt à condition que tout abus
+passeport suisse valable déjà émis doit être déposé auprès de la Direction.13
+2 La Direction peut autoriser d’autres services de dépôt à condition que tout abus soit
 
-soit exclu.
+exclu.
 Art. 25
 
 Dépôt des passeports diplomatiques et passeports de service
@@ -577,17 +663,28 @@ Art. 27
 
 Avis de perte
 
-1 La personne titulaire d’un passeport diplomatique ou d’un passeport de service
+1 La personne titulaire d’un passeport diplomatique ou d’un passeport de service doit
 
-doit en signaler la perte à la Direction dans les délais les plus brefs.
+en signaler la perte à la Direction dans les délais les plus brefs.
 2 La Direction met à disposition un formulaire pour annoncer une perte.
-3 Un rapport de l’autorité de police locale compétente doit, dans la mesure du pos-
+3 Un rapport de l’autorité de police locale compétente doit, dans la mesure du possi-
 
-sible, être joint à l’avis de perte.
+ble, être joint à l’avis de perte.
 4 La Direction signale à l’Office fédéral de la police, aux fins d’inscription dans la
 
 recherche d’objets RIPOL, les passeports dont la perte a été annoncée.
+
+13
+
+Nouvelle teneur selon le ch. I de l'O du DFAE du 22 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 871).
+
+9
+
+143.116
 Art. 28
+
+Droit de cité. Etablissement. Séjour
 
 Documents d’identité perdus et retrouvés
 
@@ -595,11 +692,8 @@ Documents d’identité perdus et retrouvés
 
 service dont la perte a été annoncée.
 2 Les documents d’identité retrouvés doivent être remis à la Direction. Celle-ci en
+
 informe l’Office fédéral de la police.
-
-8
-
-Documents d'identité des ressortissants suisses - O du DFAE
 
 Section 3
 
@@ -609,15 +703,13 @@ Art. 29
 
 Restitution et retrait
 
-143.116
-
 1 Un passeport diplomatique ou un passeport de service doit être restitué ou est retiré
 
 par la Direction:
 a.
 
 lorsque les conditions relatives à son établissement ne sont pas ou ne sont
-plus remplies (art. 7, al. 1, let. a, LDI3);
+plus remplies (art. 7, al. 1, let. a, LDI14);
 
 b.
 
@@ -641,13 +733,18 @@ de service;
 
 f.
 
-lorsque son titulaire prend un congé non payé de plus de 30 jours calendaires; si son titulaire est employé par le DFAE et qu’il est détaché auprès
-d’un autre département pendant le congé, la Direction peut renoncer au
-retrait pour la durée du détachement.
+lorsque son titulaire prend un congé non payé de plus de 30 jours calendaires; si son titulaire est employé par le DFAE et qu’il est détaché auprès d’un
+autre département pendant le congé, la Direction peut renoncer au retrait
+pour la durée du détachement.
 
-2 Un passeport diplomatique ou un passeport de service doit être restitué ou peut
+2 Un passeport diplomatique ou un passeport de service doit être restitué ou peut être
 
-être retiré par la Direction:
+retiré par la Direction:
+
+14
+
+10
+
 a.
 
 lorsque son titulaire fait l’objet d’une procédure pénale en Suisse pour un
@@ -664,7 +761,13 @@ c.
 lorsque son titulaire exerce à l’étranger une activité rémunérée qui pourrait
 porter préjudice aux intérêts de la Confédération suisse.
 
+RS 143.1
+
+Documents d'identité des ressortissants suisses - O du DFAE
+
 Art. 30
+
+143.116
 
 Déclaration de nullité
 
@@ -672,16 +775,6 @@ Si la personne titulaire d’un passeport diplomatique ou d’un passeport de se
 n’obtempère pas à l’ordre de restituer le passeport ou s’oppose à son retrait, la
 Direction peut déclarer le passeport invalide et le faire inscrire dans la recherche
 d’objets RIPOL.
-
-3
-
-RS 143.1
-
-9
-
-143.116
-
-Droit de cité. Etablissement. Séjour
 
 Chapitre 5
 
@@ -711,22 +804,36 @@ Art. 33
 Abrogation du droit en vigueur
 
 Le règlement du DFAE du 28 octobre 1998 sur les passeports diplomatiques, les
-passeports de service et les passeports spéciaux4 est abrogé.
-Art. 34
+passeports de service et les passeports spéciaux15 est abrogé.
+Art. 3416
 
-Dispositions transitoires
+Dispositions transitoires de la modification du 22 février 2007
 
-Les passeports diplomatiques, les passeports de service et les passeports spéciaux
-établis avant le 1er janvier 2003 sont valables jusqu’à leur date d’expiration, mais au
-plus tard jusqu’au 31 décembre 2007. Une fois périmés ou si les conditions de délivrance ne sont plus remplies, ils doivent être restitués ou sont retirés.
+1 Les passeports diplomatiques, les passeports de service et les passeports spéciaux
+
+établis avant l'entrée en vigueur de la présente modification sont valables jusqu’à
+leur date d’expiration, mais au plus tard jusqu’au 31 décembre 2007. Une fois périmés ou si les conditions de délivrance ne sont plus remplies, ils doivent être restitués
+ou sont retirés.
+2 Les dispositions de la présente ordonnance relatives aux passeports biométriques
+
+sont appliquées dans le cadre d’un projet pilote. L’art. 58a OOLDI est réservé.
 Art. 35
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2003.
 
-4
-
-10
+15
+16
 
 Non publié dans le RO.
+Nouvelle teneur selon le ch. I de l'O du DFAE du 22 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 871).
+
+11
+
+143.116
+
+12
+
+Droit de cité. Etablissement. Séjour
