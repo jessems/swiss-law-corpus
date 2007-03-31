@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "222.5.91"
 title: "Beschluss über die Festsetzung eines Normalarbeitsvertrages für die Mitarbeiter im Hausdienst"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/22821/fr"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/22824/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5194"
 format: "pdf"
 ---
@@ -114,14 +114,10 @@ se présente personnellement avant l’engagement.
 SECTION II
 Obligations générales
 Art. 5
-
 Devoir de diligence et de fidélité (art. 321a CO)
-
 1 Le collaborateur est tenu d’exécuter personnellement et avec soin la tâche
-
 qui lui est confiée et d’observer les instructions de l’employeur.
 2 Il doit respecter l’ordre de la maison, présenter une attitude convenable et
-
 faire preuve de discrétion.
 3 Pendant la durée du contrat, il lui est interdit de travailler pour un tiers
 dans la mesure où il lèse les intérêts de l’employeur.
@@ -162,7 +158,7 @@ Travail supplémentaire (art. 321c CO)
 1 Lorsque des heures supplémentaires sont accomplies entre 20 heures du
 soir et 6 heures du matin, la compensation des heures supplémentaires est
 fixée à 125% des heures de travail, et la rémunération à 150% du salaire.
-2 En général, le repos entre deux journées de travail dure au moins dix
+2 En général, le repos entre deux journées de travail dure au moins onze
 heures consécutives ; pour les collaborateurs n’ayant pas accompli leur
 vingtième année et les femmes enceintes, il ne peut être inférieur à douze
 heures.
@@ -239,19 +235,24 @@ s’élèvent, par mois, à:
 Fr.
 
 a) travailleur jusqu’à 20 ans révolus
-1950.–
+2040.–
 b) travailleur de plus de 20 ans sans formation
-2470.–
+2580.–
 c) travailleur qualifié
-2990.–
+3120.–
 2 Les salaires minimaux sont adaptés chaque début d’année à l’indice
-suisse des prix à la consommation (base : novembre de l’année précédente ;
-indice 100 : décembre 1982).
+suisse des prix à la consommation (base : novembre de l’année
+précédente ; indice 100 : décembre 1982).
 Art. 13
+
 Prestations en nature
+
 1 Le salaire en nature comprend notamment la nourriture, le logement et le
+
 blanchissage.
+
 2 L’employeur déduit du salaire brut le montant prévu par les normes de
+
 l’assurance-vieillesse et survivants (AVS) en matière de prestations en
 nature.
 3 Lorsque l’employeur n’est pas en mesure d’octroyer les prestations en
@@ -341,19 +342,23 @@ Obligations générales
 1 Il est rappelé qu’avec la fin du contrat, toutes les créances en découlant
 
 deviennent exigibles conformément à l’article 339 CO.
+
 8
 
 Contrat-type de travail pour les collaborateurs du service de maison – A
 
 222.5.91
 
-2 Une fois le contrat dénoncé, l’employeur doit accorder au collaborateur le
+2 Une fois le contrat dénoncé, l’employeur doit accorder au collaborateur
 
-temps nécessaire en vue de la recherche d’un emploi.
+le temps nécessaire en vue de la recherche d’un emploi.
+
 3 L’employeur est tenu de délivrer un certificat portant sur la nature et la
+
 durée des rapports de travail, ainsi que sur la qualité du travail et la
 conduite du collaborateur. A la demande de ce dernier, le certificat ne
 porte que sur la nature et la durée des rapports de travail.
+
 Art. 21
 Indemnité pour longs rapports de service (art. 339c CO)
 L’indemnité pour longs rapports de service se détermine sur la base du
@@ -378,7 +383,7 @@ imputé également sur la durée journalière maximale susmentionnée.
 Art. 24
 Salaire minimal
 Pour l’ensemble du territoire cantonal, le salaire minimal brut est fixé à
-16 francs l’heure.
+17 francs l’heure.
 Art. 25
 Salaire afférent aux vacances
 Pour chaque heure de travail, l’employeur verse un supplément de 8,33%
@@ -406,8 +411,8 @@ semaine.
 Art. 28
 Salaire
 1 L’argent de poche s’élève au moins à :
-a) 520 francs par mois jusqu’à l’âge de 20 ans ;
-b) 650 francs par mois après 20 ans.
+a) 700 francs par mois jusqu’à l’âge de 20 ans ;
+b) 880 francs par mois après 20 ans.
 2 Si, exceptionnellement, l’employeur n’accorde pas de prestations en
 nature, celles-ci sont remplacées par une indemnité forfaitaire mensuelle
 fixée selon les normes de l’AVS.
@@ -434,52 +439,49 @@ Contrat-type de travail pour les collaborateurs du service de maison – A
 222.5.91
 
 b) Des heures de garde peuvent être imposées deux fois par semaine
-jusqu’à 22 heures au maximum ; si la volontaire ne peut occuper son
-temps librement, l’article 8 premier alinéa est applicable.
+jusqu’à 22 heures au maximum, sauf aux volontaires de moins de 16
+ans révolus qui ne peuvent travailler que jusqu’à 20 heures au
+maximum.
 c) L’autorisation pour les sorties du soir est convenue à l’avance entre
 l’employeur et les parents de la volontaire.
+d) Les jeunes gens de moins de 16 ans révolus ne peuvent être affectés à
+un travail supplémentaire.
 SECTION VIII
 Dispositions finales
 Art. 31
 Droit transitoire
-1 Le présent CTT s’applique aux contrats en cours dès son entrée en
+Le présent CTT s’applique aux contrats en cours dès son entrée en
 vigueur.
 2 Les employeurs sont tenus d’adapter les anciens contrats, moins
 favorables, aux prescriptions relatives à la durée du travail et aux normes
 minimales de salaire, dans les douze mois qui suivent l’entrée en vigueur
 du CTT.
+1
+
 Art. 32
-
 Surveillance
-
 1 Le Service public de l’emploi surveille l’évolution de l’emploi et des
-
 salaires, et informe les organisations concernées.
 2 Il veille à la publication des normes minimales de salaire, ainsi que des
-
 taux d’indemnisation forfaitaire des prestations en nature.
 Art. 33
-
 Entrée en vigueur
-
 1 Le présent contrat-type de travail entre en vigueur le 1er juillet 1989.
-2
-
-Il remplace le contrat-type de travail pour les employés de maison,
+2 Il remplace le contrat-type de travail pour les employés de maison,
 promulgué le 7 mai 1973.
 3 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
 imprimé en livrets.
 
-Annexe I
-du contrat-type de travail pour les collaborateurs du
-service de maison – Estimation des prestations en nature
-(art. 13 et 28 du contrat-type de travail ; art. 11 du règlement sur l'AVS)
 11
 
 222.5.91
 
 Contrat-type de travail pour les collaborateurs du service de maison – A
 
+Annexe I
+du contrat-type de travail pour les collaborateurs du
+service de maison – Estimation des prestations en nature
+(art. 13 et 28 du contrat-type de travail ; art. 11 du règlement sur l'AVS)
 Taux
 
 Montant
@@ -496,50 +498,56 @@ Petit déjeuner
 
 15
 
-4.50
+3.50
 
-135.–
+105.–
 
 Repas de midi
 
 30
 
-9.–
+10.–
 
-270.–
+300.–
 
 Repas du soir
 
 25
 
-7.50
+8.–
 
-225.–
+240.–
 
 Nourriture
 
 70
 
-21.–
+21.50
 
-630.–
+645.–
 
 Logement
 
 30
 
-9.–
+11.50
 
-270.–
+345.–
 
-30.–
+33.–
 
-900.–
+990.–
 
 Nourriture et logement
 
 Les prestations d'un autre genre sont estimées selon les normes de l'impôt
 fédéral direct.
+
+12
+
+Contrat-type de travail pour les collaborateurs du service de maison – A
+
+222.5.91
 
 Annexe II
 du contrat-type de travail pour les collaborateurs du
@@ -554,28 +562,6 @@ de service
 21
 22
 23
-
-50
-2,0
-2,0
-2,0
-2,0
-
-Age
-
-51 52 53 54 55 56 57 58 59 60 61 62 63 64 65
-2,0 2,0 2,0 2,0 2,0 2,0 2,0 2,0 2,0 3,0 3,0 3,0 3,0 3,0 3,0
-2,0 2,0 2,0 2,0 2,0 2,0 2,0 3,0 3,0 3,0 3,0 3,0 3,0 3,0 3,0
-2,0 2,0 2,0 2,0 3,0 3,0 3,0 3,0 3,0 3,0 3,0 3,0 3,0 4,0 4,0
-2,0 2,0 3,0 3,0 3,0 3,0 3,0 3,0 3,0 3,0 4,0 4,0 4,0 4,0 4,0
-
-12
-
-Contrat-type de travail pour les collaborateurs du service de maison – A
-
-Années
-de service
-
 24
 25
 26
@@ -592,8 +578,12 @@ de service
 37
 38
 39
-40
 
+50
+2,0
+2,0
+2,0
+2,0
 3,0
 3,0
 3,0
@@ -607,11 +597,14 @@ de service
 5,0
 5,0
 5,0
-
-222.5.91
 
 Age
 
+51 52 53 54 55 56 57 58 59 60 61 62 63 64 65
+2,0 2,0 2,0 2,0 2,0 2,0 2,0 2,0 2,0 3,0 3,0 3,0 3,0 3,0 3,0
+2,0 2,0 2,0 2,0 2,0 2,0 2,0 3,0 3,0 3,0 3,0 3,0 3,0 3,0 3,0
+2,0 2,0 2,0 2,0 3,0 3,0 3,0 3,0 3,0 3,0 3,0 3,0 3,0 4,0 4,0
+2,0 2,0 3,0 3,0 3,0 3,0 3,0 3,0 3,0 3,0 4,0 4,0 4,0 4,0 4,0
 3,0 3,0 3,0 3,0 3,0 3,0 3,0 3,0 4,0 4,0 4,0 4,0 4,0 4,0 4,0
 3,0 3,0 3,0 3,0 3,0 4,0 4,0 4,0 4,0 4,0 4,0 4,0 4,0 5,0 5,0
 3,0 3,0 3,0 4,0 4,0 4,0 4,0 4,0 4,0 4,0 4,0 5,0 5,0 5,0 5,0
@@ -628,6 +621,19 @@ Age
 6,0 6,0 6,0 6,0 7,0 7,0 7,0 7,0 7,0 8,0 8,0 8,0 8,0 8,0 8,0
 6,0 7,0 7,0 7,0 7,0 7,0 8,0 8,0 8,0 8,0 8,0 8,0 8,0 8,0
 7,0 7,0 7,0 7,0 8,0 8,0 8,0 8,0 8,0 8,0 8,0 8,0 8,0
-7,0 8,0 8,0 8,0 8,0 8,0 8,0 8,0 8,0 8,0 8,0 8,0
 
 13
+
+Contrat-type de travail pour les collaborateurs du service de maison – A
+Années
+de service
+
+40
+
+222.5.91
+
+Age
+
+7,0 8,0 8,0 8,0 8,0 8,0 8,0 8,0 8,0 8,0 8,0 8,0
+
+14
