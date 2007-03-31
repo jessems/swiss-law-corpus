@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/101955/fr"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/101961/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -128,9 +128,10 @@ Les concepts et normes de calcul de l’aide sociale édictées par la Conféren
 d’action sociale (normes CSIAS, 4e édition d’avril 2005) [Les normes CSIAS peuvent être obtenues auprès de
 la Conférence suisse des institutions d’action sociale, Mühleplatz 3, case postale, 3000 Berne 13.] ont force
 obligatoire, pour autant que la LASoc et la présente ordonnance n’en disposent pas autrement.
-Art. 8a [Introduit le 21. 9. 2005]
+Art. 8a [Teneur du 17. 1. 2007]
 Suppléments d’intégration
-Un supplément d’intégration est accordé aux personnes dans le besoin sans activité lucrative ayant
+1 Un supplément d’intégration est accordé aux personnes dans le besoin sans activité lucrative ayant
+
 achevé l’école obligatoire ou ayant 16 ans révolus. Ce supplément s’élève à
 a
 
@@ -155,6 +156,9 @@ d
 150 à 300 francs par mois selon le taux d’occupation ou l’importance de la prestation pour les
 personnes qui exercent une activité d’intégration au sens du chapitre C.2 des normes CSIAS.
 
+2 Si les conditions de l’alinéa 1 sont réunies, les suppléments d’intégration sont inclus dans le calcul opéré
+
+pour déterminer le besoin d’aide sociale en tant que dépenses à prendre en compte.
 Art. 8b [Introduit le 21. 9. 2005]
 Réduction des prestations
 1 Le service social décide si les conditions d’octroi d’un supplément d’intégration sont remplies en principe
@@ -178,13 +182,16 @@ fournis diffère du précédent.
 Art. 8d [Introduit le 21. 9. 2005]
 Franchise sur les revenus
 1. Principe
-1 Toute personne bénéficiant de l’aide sociale matérielle ayant achevé l’école obligatoire ou ayant 16 ans
+1 Toute personne dans le besoin ayant achevé l’école obligatoire ou ayant 16 ans révolus qui exerce ou
 
-révolus qui exerce ou prend un emploi ou qui élargit son activité professionnelle a droit à une franchise sur
-les revenus provenant de son activité lucrative.
+prend un emploi ou qui élargit son activité professionnelle a droit à une franchise sur les revenus
+provenant de son activité lucrative. [Teneur du 17. 1. 2007]
 2 Les personnes en formation ont droit, en lieu et place de la franchise sur les revenus, à un supplément
 
 d’intégration au sens de l’article 8a, lettre d.
+3 Dans le calcul opéré pour déterminer le besoin d’aide sociale, la franchise sur les revenus est déduite du
+
+revenu à prendre en compte. [Introduit le 17. 1. 2007]
 Art. 8e [Introduit le 21. 9. 2005]
 2. Montant
 1 La franchise s’élève à 200 francs par mois jusqu’à un taux d’occupation de 20 pour cent et augmente de
@@ -208,12 +215,12 @@ Les suppléments d’intégration et franchises cu-mulés ne doivent pas dépass
 un ménage comptant jusqu’à cinq personnes et 1000 francs par mois pour un ménage de six personnes et
 plus.
 Art. 8g [Introduit le 21. 9. 2005]
+
 Travail convenable
 1 Les personnes sans activité lucrative sollicitant l’aide matérielle sont tenues, conformément aux
 
 dispositions de la LASoc, de chercher et d’accepter un travail convenable, même dans une profession
 autre que la leur.
-
 2 La participation à un programme de qualification, d’occupation ou d’insertion cofinancé par le canton ou
 
 par des communes peut être exigée dès lors qu’aucune raison de santé ni aucune tâche de soins ou
@@ -267,11 +274,11 @@ Exécution de la LAS
 L'aide matérielle au sens des articles 30ss LASoc [RSB 860.1] est considérée comme assistance au sens
 de la LAS.
 Art. 14
+
 2. Avis d'assistance
 1 Les communes chargées de l'assistance sont tenues de notifier un avis d'assistance à l'OAS dans les
 
 30 jours suivant la décision.
-
 2 Dans les cas d'urgence au sens de l'article 13 LAS [RS 851.1], l'avis d'assistance doit être notifié à
 
 l'OAS aussi rapidement que possible.
@@ -328,10 +335,10 @@ corporations bourgeoises tenues à contribution durant les quatre années de la 
 2 Les contributions se montent à 3,3474 pour cent du revenu imposable moyen déterminant et à 0,0554
 
 pour cent de la fortune imposable moyenne.
+
 3 Les contributions inférieures à 200 francs ne sont pas perçues.
 
 Art. 22 [Teneur du 21. 9. 2005]
-
 1 Les contributions sont fixées sur la base des taxations fiscales de la période de calcul entrées en force.
 2 Si ces données ne sont pas disponibles, le calcul se fonde sur les chiffres provisoires. L’OAS adapte le
 
@@ -390,7 +397,6 @@ d'exploitation et de construction effectifs.
 3 La SAP est habilitée à limiter uniformément les coûts imputables pour la fixation du montant des
 
 contributions et à déterminer des coûts plafonds d'entente avec la Direction des finances.
-
 Art. 28
 Subsidiarité
 1 Les coûts d'exploitation et de construction sont pris en charge par le canton et les communes
@@ -532,10 +538,10 @@ Personnel spécialisé
 1 Sont considérées comme personnel spécialisé les personnes qui, dans un service social, conseillent ou
 
 encadrent la clientèle et disposent d'une formation en travail social ou en pédagogie sociale accomplie
+
 dans une université, une école spécialisée, une école supérieure spécialisée ou une haute école
 spécialisée, ainsi que les personnes qui suivent une telle formation en cours d'emploi. Le personnel
 spécialisé d'un service de tutelle est assimilé à celui d'un service social.
-
 2 Sont également considérées comme personnel spécialisé les personnes ne bénéficiant pas de la
 
 formation requise qui
@@ -608,7 +614,6 @@ Autres charges
 institutionnelle sont admises à la compensation des charges pour autant qu'elles soient octroyées
 conformément aux dispositions sur la rétribution des prestations de la présente ordonnance (art. 25ss) et
 avec l'autorisation de la SAP.
-
 2 Les communes peuvent porter à la compensation des charges les dépenses découlant de la
 
 planification des prestations de l'aide sociale institutionnelle pour autant qu'elle soit réalisée sur mandat de
@@ -667,8 +672,8 @@ qu'un relevé de leurs bouclements semestriels.
 
 statistiques en dépit de rappels peuvent être exclues de la compensation des charges.
 5. Dispositions transitoires et dispositions finales (art. 84 à 90 LASoc)
-Art. 45
 
+Art. 45
 Délais d'introduction
 1 Les communes doivent adapter leur organisation stratégique et opérationnelle (autorité sociale et
 
@@ -723,8 +728,8 @@ charges (RSB 865.2),
 l'étranger et rapatriés (RSB 868.11).
 Art. 50
 Entrée en vigueur
-1 La présente ordonnance entre en vigueur le 1er janvier 2002.
 
+1 La présente ordonnance entre en vigueur le 1er janvier 2002.
 2 L'article 47 est applicable jusqu'à l'entrée en vigueur de la modification de l'article 59 de la loi du 6
 
 novembre 1996 sur les hautes écoles spécialisées (LCHES) [Abrogée par L du 19. 6. 2003 sur la Haute école
@@ -755,3 +760,5 @@ droit pour la période 2007 à 2010, sur la base des données de la période de 
 dispositions actuelles de l’article 22, sur la base des montants fixés pour la période 2002 à 2005.
 15.1.2007 O
 ROB 07–25; en vigueur dès le 1. 1. 2007
+17.1.2007 O
+ROB 07–26; en vigueur dès le 1. 4. 2007

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/101955/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/101961/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -128,20 +128,21 @@ Bemessung der Sozialhilfe (SKOS-Richtlinien [Die SKOS-Richtlinien können bei de
 Konferenz für Sozialhilfe, Mühleplatz 3, Postfach, 3000 Bern 13, bezogen werden.]) in der Fassung der vierten
 überarbeiteten Ausgabe vom April 2005 sind verbindlich, soweit das Sozialhilfegesetz und diese
 Verordnung keine andere Regelung vorsehen.
-Art. 8a [Eingefügt am 21. 9. 2005]
+Art. 8a [Fassung vom 17. 1. 2007]
 Integrationszulagen
-Jede bedürftige Person, welche die obligatorische Schulzeit oder das 16. Lebensjahr vollendet hat und
+1 Jede bedürftige Person, welche die obligatorische Schulzeit oder das 16. Lebensjahr vollendet hat und
+
 nicht erwerbstätig ist, hat Anspruch auf eine Integrationszulage von
 a
 
-100 Franken pro Monat, wenn sie nicht in der Lage ist eine Eigenleistung zu erbringen (minimale
+100 Franken pro Monat, wenn sie nicht in der Lage ist, eine Eigenleistung zu erbringen (minimale
 Integrationszulage, MIZ),
 
 b
 
 100 Franken pro Monat, wenn sie sich nachweislich angemessen um ihre soziale und berufliche
 Integration bemüht oder im Rahmen einer Ehe oder einer Partnerschaft Betreuungsaufgaben
-übernimmt (Integrationszulage für Nicht- Erwerbstätige, IZU),
+übernimmt (Integrationszulage für Nicht-Erwerbstätige, IZU),
 
 c
 
@@ -154,6 +155,9 @@ d
 150 bis 300 Franken pro Monat je nach Pensum oder Bedeutung der Leistung, wenn sie eine
 Integrationsleistung gemäss Kapitel C.2 der SKOS-Richtlinien erbringt.
 
+2 Sofern die Voraussetzungen von Absatz 1 gegeben sind, werden die Integrationszulagen bei der
+
+Berechnung, ob eine Bedürftigkeit vorliegt, als anrechenbarer Aufwand berücksichtigt.
 Art. 8b [Eingefügt am 21. 9. 2005]
 Kürzung
 1 Der Sozialdienst entscheidet in der Regel innerhalb von drei Monaten, in begründeten Ausnahmefällen
@@ -174,16 +178,19 @@ höchstens sechs Monaten jedoch von Amtes wegen zu überprüfen.
 2 Der Sozialdienst verfügt neu, wenn die Beurteilung der Integrationsbemühungen zu einem neuen
 
 Ergebnis führt.
-Art. 8d [Eingefügt am 21. 9. 2005]
+Art. 8d
 Einkommensfreibetrag bei Erwerbstätigkeit
 1. Grundsatz
-1 Jede Person, welche die obligatorische Schulzeit oder das 16. Lebensjahr vollendet hat und eine
+1 Jede bedürftige Person, welche die obligatorische Schulzeit oder das 16. Lebensjahr vollendet hat und
 
-Erwerbstätigkeit ausübt, aufnimmt oder ausweitet, hat Anspruch auf Anrechnung eines Freibetrags auf
-ihrem Erwerbseinkommen, sofern sie wirtschaftliche Hilfe erhält.
+eine Erwerbstätigkeit ausübt, aufnimmt oder ausweitet, hat Anspruch auf Anrechnung eines Freibetrags
+auf ihrem Erwerbseinkommen. [Fassung vom 17. 1. 2007]
 2 Personen, die in einem Ausbildungsverhältnis stehen, haben an Stelle eines Einkommensfreibetrags
 
-Anspruch auf eine Integrationszulage gemäss Artikel 8a Buchstabe d.
+Anspruch auf eine Integrationszulage gemäss Artikel 8a Buchstabe d. [Fassung vom 21. 9. 2005]
+3 Der Einkommensfreibetrag wird bei der Berechnung, ob eine Bedürftigkeit vorliegt, als Abzug vom
+
+anrechenbaren Einkommen berücksichtigt. [Eingefügt am 17. 1. 2007]
 Art. 8e [Eingefügt am 21. 9. 2005]
 2. Bemessung
 1 Der Freibetrag beträgt bis zu einem Beschäftigungsgrad von 20 Prozent 200 Franken pro Monat und
@@ -207,12 +214,12 @@ Höchstgrenze
 Integrationszulagen und Einkommensfreibeträge dürfen pro Haushalt bis zu fünf Personen 850 Franken
 und pro Haushalt mit sechs und mehr Personen 1000 Franken pro Monat nicht übersteigen.
 Art. 8g [Eingefügt am 21. 9. 2005]
+
 Zumutbare Arbeit
 1 Erwerbslose Personen, die wirtschaftliche Hilfe beanspruchen, sind verpflichtet, im Rahmen der
 
 Bestimmungen des SHG auch ausserhalb des erlernten Berufs Erwerbsarbeit zu suchen und
 anzunehmen.
-
 2 Die Teilnahme an von Gemeinden oder vom Kanton mitfinanzierten Qualifizierungs-, Beschäftigungs-
 
 und Integrationsmassnahmen gilt grundsätzlich als zumutbar, sofern eine Person nicht aus
@@ -266,11 +273,11 @@ Vollzug ZUG
 1. Unterstützung
 Die wirtschaftliche Hilfe gemäss Artikel 30ff. SHG [BSG 860.1] gilt als Unterstützung im Sinne des ZUG.
 Art. 14
+
 2. Unterstützungsanzeigen
 1 Unterstützungspflichtige Gemeinden haben dem SOA binnen 30 Tagen seit dem
 
 Unterstützungsbeschluss Unterstützungsanzeige zu erstatten.
-
 2 In Notfällen gemäss Artikel 13 ZUG [SR 851.1] ist die Unterstützungsanzeige dem SOA so rasch als
 
 möglich zu erstatten.
@@ -327,6 +334,7 @@ Art. 21 [Fassung vom 21. 9. 2005]
 
 Vermögen der beitragspflichtigen Burgergemeinden und burgerlichen Korporationen während der
 vierjährigen Bemessungsperiode.
+
 2 Die Beiträge betragen 3,3474 Prozent des massgebenden durchschnittlichen steuerbaren Einkommens
 
 und 0,0554 Prozent des durchschnittlichen steuerbaren Vermögens.
@@ -384,6 +392,7 @@ der Verordnung vom 3. Dezember 2003 über die Steuerung von Finanzen und Leistun
 
 Gemeindeorgan bewilligt.
 Art. 27
+
 Festsetzung der Beiträge
 1 Die Beiträge an die Leistungserbringer werden grundsätzlich leistungsorientiert und soweit möglich
 
@@ -448,6 +457,7 @@ Aufwendungen im Rahmen der kantonalen Sozialhilfezuständigkeit gemäss Artikel 
 abzüglich allfälliger Kostenvergütungen Dritter.
 4.2 Aufwand der Gemeinden
 Art. 33
+
 Wirtschaftliche Hilfe
 1 Die Leistungen der wirtschaftlichen Hilfe für bedürftige Personen sind lastenausgleichsberechtigt, soweit
 
@@ -529,6 +539,7 @@ Lastenausgleichsberechtigt sind auch die effektiven Besoldungsaufwendungen für 
 einer Fachausbildung im Sozialbereich stehen und bei einem Sozialdienst ein Praktikum absolvieren.
 Art. 36
 Fachpersonal
+
 1 Als Fachpersonal gelten Personen, welche in einem Sozialdienst Klienten beraten oder betreuen und
 
 über eine abgeschlossene Ausbildung in Sozialarbeit oder Sozialpädagogik an einer Hochschule,
@@ -602,6 +613,7 @@ Art. 41
 1 Die Beiträge der Gemeinden an die Leistungserbringer im Bereich der institutionellen Sozialhilfe sind
 
 lastenausgleichsberechtigt, soweit sie im Rahmen der vorstehenden Bestimmungen über die
+
 Leistungsabgeltung (Art. 25ff.) und der Ermächtigung der GEF gewährt werden.
 2 Die Aufwendungen der Gemeinden für die Planung der institutionellen Leistungsangebote sind
 
@@ -610,7 +622,6 @@ lastenausgleichsberechtigt, sofern die Planung im Auftrag oder mit Zustimmung de
 
 Besoldungsaufwendungen für Personen, die in der entsprechenden Institution für die Erlangung einer
 Fachausbildung Praktika absolvieren, zu berücksichtigen. [Fassung vom 20. 10. 2004]
-
 Art. 41a [Eingefügt am 20. 10. 2004]
 2. Ohne Ermächtigung
 Als lastenausgleichsberechtigte Aufwendungen gemäss besonderer Gesetzgebung gelten die
@@ -719,12 +730,13 @@ Inkrafttreten
 2 Artikel 47 gilt bis zum Inkrafttreten der Änderung von Artikel 59 des Gesetzes vom 6. November 1996
 
 über die Fachhochschulen [Aufgehoben durch G vom 19. 6. 2003 über die Berner Fachhochschule, BSG
+
 435.411] (FaG).
+
 Bern, 24. Oktober 2001
 Im Namen des Regierungsrates
 Der Präsident: Luginbühl
 Der Staatsschreiber: Nuspliger
-
 Anhang
 24.10.2001 V
 BAG 01–77, in Kraft am 1. 1. 2002
@@ -747,3 +759,5 @@ bis spätestens 30. Juni 2006 neu fest.
 Fassung festgesetzten Ansätzen für die Periode 2002-2005 erhoben.
 15.1.2007 V
 BAG 07–25, in Kraft am 1. 1. 2007
+17.1.2007 V
+BAG 07–26, in Kraft am 1. 4. 2007
