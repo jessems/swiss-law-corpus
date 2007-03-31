@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.300"
 title: "Notariatsgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/49172/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/49178/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9281"
 format: "pdf"
 ---
@@ -16,9 +16,11 @@ gestützt auf Art. 31 der Kantonsverfassung, 1
 nach Einsicht in die Botschaft der Regierung vom 18. Mai 2004 2
 beschliesst:
 I.
-Art.
 
 Allgemeine Bestimmungen
+
+Art.
+
 1
 
 Notariatspersonen
@@ -53,11 +55,13 @@ ganzen Kantonsgebiet aus.
 
 Rechtsgeschäfte über Grundstücke, die ganz oder teilweise in ihrem Kreis liegen, und für andere Geschäfte, sofern
 mindestens eine Urkundspartei im Kreis wohnhaft ist oder ihren Sitz hat. Sie üben ihre Funktionen in ihrem Kreis aus.
+3
+
 3 Grundbuchverwalterinnen und Grundbuchverwalter sind zuständig für Beurkundungen von Rechtsgeschäften
 
-betreffend Grundstücke in ihrem Grundbuchkreis. Sind diese Geschäfte mit solchen aus dem Personen-, Ehe-, Familien, Erb-, Gesellschaftsrecht oder mit einem Verpfründungsvertrag verbunden, entfällt ihre Zuständigkeit, ausser bei
-Verträgen über Abtretung auf Rechnung künftiger Erbschaft und über die Einbringung von Grundstücken in
-Personengesellschaften.
+betreffend Grundstücke in ihrem Grundbuchkreis. Sind diese Geschäfte mit solchen aus dem Personen-, Ehe-, Familien, eingetragenen Partnerschafts-, Erb-, Gesellschaftsrecht oder mit einem Verpfründungsvertrag verbunden, entfällt ihre
+Zuständigkeit, ausser bei Verträgen über Abtretung auf Rechnung künftiger Erbschaft und über die Einbringung von
+Grundstücken in Personengesellschaften.
 4 Erstreckt sich ein Grundstück über mehrere Grundbuchkreise, ist die Grundbuchverwalterin oder der
 
 Grundbuchverwalter des Kreises zuständig, in welchem der grösste Teil des Grundstückes liegt.
@@ -204,33 +208,28 @@ Grundbuchverwaltern.
 
 Art.
 
-9 3
+9 4
 
 Verfahren, Rechtsmittel
 
-1 Soweit dieses Gesetz keine besonderen Bestimmungen enthält, gilt das Verwaltungsrechtspflegegesetz 4 sinngemäss.
+1 Soweit dieses Gesetz keine besonderen Bestimmungen enthält, gilt das Verwaltungsrechtspflegegesetz sinngemäss.
 2 Entscheide der Notariatskommission, ausser diejenigen gemäss Artikel 10 Absatz 2, können mit Beschwerde an das
 
 Verwaltungsgericht weitergezogen werden.
 II.
-
-Patentierte Notarinnen und Notare
-
 Art.
 
+Patentierte Notarinnen und Notare
 10
 
 Prüfung
 
 1 Zur Notariatsprüfung zugelassen wird, wer den Fähigkeitsausweis für Rechtsanwältinnen und Rechtsanwälte besitzt.
-2
+2 Die Prüfung besteht aus einem schriftlichen und einem mündlichen Teil. Sie wird von drei Mitgliedern der
 
-Die Prüfung besteht aus einem schriftlichen und einem mündlichen Teil. Sie wird von drei Mitgliedern der
 Notariatskommission, die über den Fähigkeitsausweis für Notariatspersonen verfügen müssen, durchgeführt und
 beurteilt.
-3
-
-Wer die Prüfung zum dritten Mal nicht besteht, kann nicht mehr zu einer weiteren Prüfung zugelassen werden.
+3 Wer die Prüfung zum dritten Mal nicht besteht, kann nicht mehr zu einer weiteren Prüfung zugelassen werden.
 
 Art.
 
@@ -323,6 +322,7 @@ Art.
 Wahl
 
 1 Jeder Kreisrat wählt für eine Amtsdauer von vier Jahren einen oder zwei Kreisnotare oder Kreisnotarinnen.
+
 2 Wählbar sind nur Personen, welche die Voraussetzungen von Artikel 12 litera b bis e erfüllen und die Amtssprachen
 
 ihres Kreises beherrschen. In der Regel sollen patentierte Notarinnen und patentierte Notare gewählt werden, die im
@@ -432,11 +432,9 @@ a)
 eine rechtzeitige Ausführung für sie erschwert ist und anderweitig gesichert werden kann;
 
 b)
-
-ein von ihr verlangter und gerechtfertigter Kostenvorschuss nicht geleistet wird.
-
 Art.
 
+ein von ihr verlangter und gerechtfertigter Kostenvorschuss nicht geleistet wird.
 22
 
 Ausstand
@@ -446,10 +444,11 @@ Ausstand
 beteiligt ist, insbesondere wenn:
 a)
 
-sie selber, ihr Ehegatte oder ihre Ehegattin, ihre Verwandten in gerader Linie, ihre Geschwister oder Ehegatten
-dieser Personen direkt oder als Vertreterin oder Vertreter beteiligt sind oder wenn eine Verfügung zu ihren oder
-deren Gunsten getroffen wird;
+6 sie selber, ihr Ehegatte, ihre Ehegattin, ihr eingetragener Partner, ihre eingetragene Partnerin oder eine Person,
 
+mit der sie eine faktische Lebensgemeinschaft führt, ihre Verwandten in gerader Linie, ihre Geschwister oder
+Ehegatten und eingetragene Partner oder Partnerinnen dieser Personen direkt oder als Vertreterin oder Vertreter
+beteiligt sind oder wenn eine Verfügung zu ihren oder deren Gunsten getroffen wird;
 b)
 
 eine Kollektiv- oder Kommanditgesellschaft, welcher sie als Mitglied angehört, beteiligt ist oder wenn eine
@@ -471,7 +470,7 @@ Beurkundungsgeschäft begründen oder eine objektive Amtsführung nicht mehr gew
 
 2 Für die Anrufung oder Bestreitung eines Ausstandsgrundes gelten sinngemäss die Verfahrensbestimmungen von
 
-Artikel 19 bis 21 des Gerichtsverfassungsgesetzes 6 .
+Artikel 19 bis 21 des Gerichtsverfassungsgesetzes 7 .
 Art.
 
 23
@@ -799,7 +798,7 @@ Art.
 Strafrecht
 
 Die strafrechtliche Verantwortlichkeit der Notariatsperson richtet sich nach den Vorschriften des Schweizerischen
-Strafgesetzbuches 7 .
+Strafgesetzbuches 8 .
 Art.
 
 43
@@ -809,7 +808,7 @@ Schadenersatz
 1 Die vermögensrechtliche Verantwortlichkeit der Notariatsperson und der Gemeinden für die Beglaubigungen ihrer
 
 Gemeindeschreiberinnen und Gemeindeschreiber richtet sich nach den Bestimmungen des kantonalen
-Verantwortlichkeitsgesetzes 8 .
+Verantwortlichkeitsgesetzes 9 .
 2 Der Kanton versichert sich gegen Schadenersatzansprüche, die gemäss kantonalem Verantwortlichkeitsgesetz gegen
 
 ihn erhoben werden wegen der Tätigkeit von Notariatspersonen. Die persönliche Haftpflicht der patentierten Notarinnen
@@ -818,7 +817,7 @@ wird mitversichert.
 3 Die Kreise sind verpflichtet, sich gegen Schadenersatzansprüche zu versichern, die gemäss kantonalem
 
 Verantwortlichkeitsgesetz gegen sie wegen der Tätigkeit der Kreisnotarinnen und Kreisnotare erhoben werden.
-4 Die Regierung setzt in der Ausführungsverordnung 9 die für alle Notariatspersonen massgeblichen
+4 Die Regierung setzt in der Ausführungsverordnung 10 die für alle Notariatspersonen massgeblichen
 
 Mindestanforderungen für die Versicherung fest.
 Art.
@@ -918,7 +917,7 @@ Die nachfolgenden Erlasse werden wie folgt geändert:
 1.
 
 Gesetz über die Verantwortlichkeit der Behörden und Beamten und die Haftung der öffentlich-rechtlichen
-Körperschaften 10
+Körperschaften 11
 Art. 5bis
 Die patentierten Notarinnen und Notare sowie die Grundbuchverwalterinnen und Grundbuchverwalter in ihrer
 Eigenschaft als Notariatspersonen haften gegenüber dem Kanton für jeden widerrechtlich und schuldhaft
@@ -933,7 +932,7 @@ widerrechtlich und schuldhaft verursacht haben.
 Gemeindeschreiber.
 2.
 
-Einführungsgesetz zum Zivilgesetzbuch 11
+Einführungsgesetz zum Zivilgesetzbuch 12
 Titel vor Art. 17
 2. Veröffentlichungen
 Art. 17
@@ -946,7 +945,7 @@ Art.
 Referendum, In-Kraft-Treten, Übergangsrecht
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 12 dieses Gesetzes.
+2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 13 dieses Gesetzes.
 3 Auf hängige Verfahren vor der Notariatskommission ist neues Recht anzuwenden. Davon ausgenommen sind
 
 Disziplinarverfahren, soweit das alte Recht für die Betroffenen günstiger ist.
@@ -961,12 +960,13 @@ Seite 671
 
 3
 
-Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3312, am 1. Januar 2007
-in Kraft getreten.
+Fassung gemäss Gesetz über die Anpassung von Gesetzen an das Bundesgesetz über die eingetragene Partnerschaft
+gleichgeschlechtlicher Paare Art. 1, Ziff. 5, AGS 2006, KA 4885; am 1. April 2007 in Kraft getreten.
 
 4
 
-BR 370.100
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3312, am 1. Januar 2007
+in Kraft getreten.
 
 5
 
@@ -974,29 +974,34 @@ SR 311.0
 
 6
 
-BR 310.000
+Fassung gemäss Gesetz über die Anpassung von Gesetzen an das Bundesgesetz über die eingetragene Partnerschaft
+gleichgeschlechtlicher Paare Art. 1, Ziff. 5, AGS 2006, KA 4885; am 1. April 2007 in Kraft getreten.
 
 7
 
-SR 311.0
+BR 310.000
 
 8
 
-BR 170.050
+SR 311.0
 
 9
 
-BR 210.350
+BR 170.050
 
 10
 
-BR 170.050
+BR 210.350
 
 11
 
-BR 210.100
+BR 170.050
 
 12
+
+BR 210.100
+
+13
 
 Die Referendumsfrist am 26. Januar 2005 unbenutzt abgelaufen. Mit RB vom 1. Februar 2005 rückwirkend auf den 1.
 Januar 2005 in Kraft gesetzt.
