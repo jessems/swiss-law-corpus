@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "945.110"
 title: "Ausführungsbestimmungen zum Gastwirtschaftsgesetz"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/39484/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/39487/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7720"
 format: "pdf"
 ---
@@ -13,9 +13,11 @@ format: "pdf"
 Gestützt auf Artikel 24 des Gastwirtschaftsgesetzes für den Kanton Graubünden vom 7. Juni 1998 1
 von der Regierung erlassen am 22. Dezember 1998
 I.
-Art.
 
 Allgemeine Bestimmungen
+
+Art.
+
 1
 
 Inhalt der Bewilligung
@@ -46,9 +48,11 @@ Nebenbetriebe
 Als Nebenbetriebe gelten Betriebe, die sich im oder in unmittelbarer Nähe des Hauptbetriebes befinden und in der
 Bewilligung als solche aufgeführt sind.
 II.
-Art.
 
 Beherbergung von Gästen
+
+Art.
+
 3
 
 Geltungsbereich
@@ -87,12 +91,14 @@ Ausweispflicht
 Ausländische Beherbergte haben sich bei der Ankunft durch Vorlage eines gültigen Identitätsausweises (Pass,
 Personalausweis oder anderes Passersatzpapier) auszuweisen.
 Art.
+1
 
 7
 
 Ehepaare, Kinder
 
-1 Ehepaare müssen nur einen Meldeschein ausfüllen.
+2 Ehepaare und in eingetragener Partnerschaft lebende Paare müssen nur einen Meldeschein ausfüllen.
+
 2 Kinder in Begleitung einer erziehungsberechtigten Person können auf deren Meldeschein eingetragen werden.
 
 Art.
@@ -151,7 +157,7 @@ Art.
 Formulare
 
 1 Das AWT stellt den Gemeinden amtliche Formulare zur Verfügung.
-2 Diese händigen sie spätestens zusammen mit der gestützt auf Artikel 3 Absatz 1 Gastwirtschaftsgesetz 2 erteilten
+2 Diese händigen sie spätestens zusammen mit der gestützt auf Artikel 3 Absatz 1 Gastwirtschaftsgesetz 3 erteilten
 
 Bewillligung der berechtigten Person aus.
 Art.
@@ -211,7 +217,7 @@ Kontrolle
 1 Das AWT ist befugt, die erforderlichen Kontrollen durchzuführen.
 2 Es kann insbesondere in Unterlagen Einsicht nehmen und Vorräte prüfen, soweit diese für die Festsetzung der
 
-Abgaben gemäss Artikel 17 Gastwirtschaftsgesetz 3 von Bedeutung sind.
+Abgaben gemäss Artikel 17 Gastwirtschaftsgesetz 4 von Bedeutung sind.
 IV.
 
 Schlussbestimmungen
@@ -222,7 +228,7 @@ Art.
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung über die polizeiliche Meldung Beherbergter vom 20. August 19794 wird aufgehoben.
+Die Verordnung über die polizeiliche Meldung Beherbergter vom 20. August 19795 wird aufgehoben.
 Art.
 
 20
@@ -245,12 +251,18 @@ BR 945.100
 
 2
 
-BR 945.100
+Fassung gemäss Verordnung über die Anpassung von regierungsrätlichen Verordnungen an das Bundesgesetz über
+die eingetragene Partnerschaft gleichgeschlechtlicher Paare Art.1, Ziff. 7, AGS 2007, 1033; am 1. April 2007 in Kraft
+getreten.
 
 3
 
 BR 945.100
 
 4
+
+BR 945.100
+
+5
 
 AGS 1979, 508
