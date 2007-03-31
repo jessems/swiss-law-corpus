@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "217.100"
 title: "Verordnung betreffend das Grundbuch im Kanton Graubünden"
 lang: "de"
-version: "2000-03-29"
-source: "https://www.lexfind.ch/tolv/48943/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/48950/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9239"
 format: "pdf"
 ---
@@ -404,12 +404,13 @@ Grundsatz
 überprüft hat, ob das System den gesetzlichen Anforderungen entspricht.
 Art.
 
-32
+32 6
 
 Aufnahme von Grundstücken
 
-Miteigentumsanteile im Eigentum von Ehegatten sowie Miteigentumsanteile bei Autoabstellplätzen und dergleichen
-müssen nicht als eigene Grundstücke im Grundbuch aufgenommen werden.
+Miteigentumsanteile im Eigentum von verheiratetenen oder in eingetragener Partnerschaft lebenden Personen sowie
+Miteigentumsanteile bei Autoabstellplätzen und dergleichen müssen nicht als eigene Grundstücke im Grundbuch
+aufgenommen werden.
 Art.
 
 33
@@ -503,7 +504,7 @@ Art.
 
 1 Für den Grundbuchverwalter und die Stellvertreter gelten die Unvereinbarkeits- und Ausstandsgründe der
 
-Notariatsverordnung. 6
+Notariatsverordnung. 7
 2 Will eine Partei gegen den Grundbuchverwalter oder einen Stellvertreter einen Ausstandsgrund geltend machen, so hat
 
 sie ihm rechtzeitig davon Kenntnis zu gehen. Lässt dieser den Ausstandsgrund nicht gelten, erlässt er umgehend eine
@@ -557,11 +558,11 @@ gebucht.
 Aufsichtsbehörde kann ergänzende Weisungen erlassen.
 Art.
 
-46a 7
+46a 8
 
 Veröffentlichung
 
-1 Die Veröffentlichung von Eigentumsübertragungen an Grundstücken nach Artikel 970a ZGB 8 erfolgt durch öffentlichen
+1 Die Veröffentlichung von Eigentumsübertragungen an Grundstücken nach Artikel 970a ZGB 9 erfolgt durch öffentlichen
 
 Anschlag in der Gemeinde, in der sich das Grundstück befindet.
 2 Die Dauer der Veröffentlichung beträgt 10 Tage.
@@ -579,10 +580,10 @@ Art.
 Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieser Verordnung werden die Ausführungsbestimmungen zur eidgenössischen Verordnung vom
-22. Februar 1910 betreffend das Grundbuch, vom Grossen Rat erlassen am 25. Mai 1912 9 , aufgehoben.
+22. Februar 1910 betreffend das Grundbuch, vom Grossen Rat erlassen am 25. Mai 1912 10 , aufgehoben.
 2
 
-10 Die Vollziehungsverordnung betreffend Veröffentlichung der Eigentumsübertragungen von Grundstücken vom 1.
+11 Die Vollziehungsverordnung betreffend Veröffentlichung der Eigentumsübertragungen von Grundstücken vom 1.
 
 Oktober 1993 wird aufgehoben.
 Art.
@@ -598,7 +599,7 @@ Art.
 
 Inkrafttreten
 
-Die Regierung bestimmt nach der Genehmigung durch den Bund 11 den Zeitpunkt des Inkrafttretens 12 dieser
+Die Regierung bestimmt nach der Genehmigung durch den Bund 12 den Zeitpunkt des Inkrafttretens 13 dieser
 Verordnung.
 Endnoten
 1
@@ -623,28 +624,34 @@ SR 211.432.1
 
 6
 
-BR 210.350
+Fassung gemäss Verordnung über die Anpassung grossrätlicher Verordnungen an das Bundesgesetz über die
+eingetragene Partnerschaft gleichgeschlechtlicher Paare Art. 1, Ziff. 2, AGS 2007, KA 1028; am 1. April 2007 in Kraft
+getreten.
 
 7
 
-Einfügung gemäss GRB vom 29. März 2000; B vom 14. Dezember 1999, 413; GRP 1999/2000, 939
+BR 210.350
 
 8
 
-SR 220
+Einfügung gemäss GRB vom 29. März 2000; B vom 14. Dezember 1999, 413; GRP 1999/2000, 939
 
 9
 
-aRB 303; AGS 1958, 42; AGS 1985, 1573; AGS 1987, 1825; AGS 1994, 3004
+SR 220
 
 10
 
-Einfügung gemäss GRB vom 29. März 2000; siehe FN zu Art. 46a
+aRB 303; AGS 1958, 42; AGS 1985, 1573; AGS 1987, 1825; AGS 1994, 3004
 
 11
 
-Mit Verfügung vom 3. Januar 1996 durch das Eidg. Justiz- und Polizeidepartement genehmigt
+Einfügung gemäss GRB vom 29. März 2000; siehe FN zu Art. 46a
 
 12
+
+Mit Verfügung vom 3. Januar 1996 durch das Eidg. Justiz- und Polizeidepartement genehmigt
+
+13
 
 Mit RB vom 15. Januar 1996 auf den 1. Februar 1996 in Kraft gesetzt
