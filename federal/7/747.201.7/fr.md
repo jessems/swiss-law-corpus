@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011"
 title: "Ordonnance du 14 mars 1994 sur la construction et l'exploitation des bateaux et des installations pour le transport professionnel de voyageurs (Ordonnance sur la construction des bateaux, OCEB)"
 short: "OCEB"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1011_1011_1011-20070101-fr-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1011_1011_1011-20070401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ de navigation
 747.201.7
 
 (Ordonnance sur la construction des bateaux, OCB)
-du 14 mars 1994 (Etat le 5 décembre 2006)
+du 14 mars 1994 (Etat le 1er avril 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 56 de la loi fédérale du 3 octobre 19751 sur la navigation intérieure,
@@ -36,9 +36,10 @@ Objet
 1 La présente ordonnance régit la construction et l’exploitation des bateaux et des
 
 installations des entreprises publiques de navigation.
-2 Les art. 5 à 12, 17 à 19 et 21 à 40, 43 à 49 et 57 sont applicables à la construction, à
+2 Les art. 5 à 12, 17 à 19, 21 à 40, 44, 46 à 49 et 57 sont applicables à la construc-
 
-l’équipement et à l’exploitation des bateaux à passagers des entreprises de navigation qui ne sont pas au bénéfice d’une concession fédérale.
+tion, à l’équipement et à l’exploitation des bateaux à passagers des entreprises de
+navigation qui ne sont pas au bénéfice d’une concession fédérale.3
 3 Les conventions internationales et les prescriptions y relatives sont réservées.
 
 Art. 2
@@ -47,17 +48,10 @@ Notions
 
 1 Par «entreprises publiques de navigation», on entend les entreprises de navigation
 
-au bénéfice d’une concession ou d’une autorisation fédérale.3
+au bénéfice d’une concession ou d’une autorisation fédérale.4
 2 Sont réputés «installations» les constructions et équipements nécessaires à la navi-
 
 gation, tels que les débarcadères.
-Art. 3
-
-Surveillance
-
-1 L’Office fédéral des transports (office fédéral) est l’autorité de surveillance des
-
-entreprises publiques de navigation.
 
 RO 1994 1011
 1
@@ -65,15 +59,23 @@ RS 747.201
 2
 RS 742.101
 3
+Nouvelle teneur selon le ch. I de l'O du 9 mars 2007 (RO 2007 911).
+4
 Nouvelle teneur selon l’art. 52 al. 3 de l’O du 25 nov. 1998 sur les concessions pour le
 transport des voyageurs, en vigueur depuis le 1er janv. 1999 (RS 744.11).
 
 1
 
 747.201.7
+Art. 3
 
 Navigation intérieure
 
+Surveillance
+
+1 L’Office fédéral des transports (office fédéral) est l’autorité de surveillance des
+
+entreprises publiques de navigation.
 2 Les
 
 autorités cantonales compétentes surveillent les entreprises de navigation
@@ -83,7 +85,7 @@ Art. 4
 Emoluments
 
 L’office fédéral perçoit des émoluments conformément à l’ordonnance du 1er juillet
-19874 sur les émoluments relatifs aux tâches de l’Office fédéral des transports.
+19875 sur les émoluments relatifs aux tâches de l’Office fédéral des transports.
 Art. 5
 
 Devoirs de diligence
@@ -118,14 +120,10 @@ Art. 7
 Prescriptions complémentaires
 
 En l’absence de prescriptions contraires dans la présente ordonnance et ses dispositions d’exécution, sont applicables:
-a.
 
-4
+5
 
 2
-
-à la construction et à l’entretien des parties électriques des bateaux et des
-installations: la législation fédérale en matière d’électricité, notamment l’ordonnance du 6 septembre 19895 sur les installations à basse tension (OIBT);
 
 [RO 1987 1052 1462, 1992 573 art. 25 al. 3, 1993 1375 art. 7 2599, 1996 146 ch. I 3 470
 art. 55 al. 3. RO 1999 754 annexe ch. 1]. Voir actuellement l’O du 25 nov. 1998 sur les
@@ -135,27 +133,32 @@ Ordonnance sur la construction de bateaux
 
 747.201.7
 
+a.
+
+à la construction et à l’entretien des parties électriques des bateaux et des
+installations: la législation fédérale en matière d’électricité, notamment l’ordonnance du 6 septembre 19896 sur les installations à basse tension (OIBT);
+
 b.
 
-aux chaudières à vapeur: par analogie, l’ordonnance du 9 avril 19256 concernant l’établissement et l’exploitation des générateurs de vapeur et des récipients de vapeur;
+aux chaudières à vapeur: par analogie, l’ordonnance du 9 avril 19257 concernant l’établissement et l’exploitation des générateurs de vapeur et des récipients de vapeur;
 
 c.
 
-aux installations sous pression: par analogie, l’ordonnance du 19 mars 19387
+aux installations sous pression: par analogie, l’ordonnance du 19 mars 19388
 concernant l’installation et l’exploitation des récipients sous pression;
 
 d.
 
-aux moteurs: l’ordonnance du 13 décembre 19938 sur les prescriptions relatives aux gaz d’échappement des moteurs de bateaux dans les eaux suisses;
+aux moteurs: l’ordonnance du 13 décembre 19939 sur les prescriptions relatives aux gaz d’échappement des moteurs de bateaux dans les eaux suisses;
 
 e.
 
-aux installations: l’ordonnance du 21 août 19629 sur les normes de construction;
+aux installations: l’ordonnance du 21 août 196210 sur les normes de construction;
 
 f.
 
 à l’équipement des bateaux en feux et appareils sonores: l’ordonnance du
-8 novembre 197810 sur la navigation intérieure.
+8 novembre 197811 sur la navigation intérieure.
 
 Art. 8
 
@@ -180,16 +183,16 @@ Reconnaissances d’autres attestations
 L’autorité compétente peut renoncer, en partie ou en totalité, à inspecter des éléments de construction ou les matières utilisées si le requérant dispose d’une attestation valable, établie par une autorité suisse ou étrangère ou encore par un service
 d’homologation ou de certification reconnu.
 
-5
-
 6
+
 7
 8
 9
 10
+11
 
 [RO 1989 1834, 1992 2499 art. 15 ch. 1, 1997 1008 annexe ch. 3, 1998 54 annexe ch. 4,
-1999 704 ch. II 20, 2000 762 ch. I 4. RO 2002 128 art. 43]. Voir actuellement l'O du 7
+1999 704 ch. II 20, 2000 762 ch. I 4. RO 2002 128 art. 43]. Voir actuellement l’O du 7
 nov. 2001 sur les installations à basse tension (RS 734.27).
 RS 832.312.11
 RS 832.312.12
@@ -239,15 +242,15 @@ de navigation
 
 1 Les entreprises publiques de navigation renseignent régulièrement l’office fédéral
 
-sur l’état de leurs bateaux et installations. Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication11 (département) édicte des
+sur l’état de leurs bateaux et installations. Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication12 (département) édicte des
 prescriptions sur le genre, l’ampleur et le calendrier des renseignements à fournir.
 2 Pour le reste, l’ordonnance du 28 juin 2000 sur les enquêtes en cas d’accident des
 
-transports publics12 est applicable.13
+transports publics13 est applicable.14
 
-11
 12
 13
+14
 
 4
 
@@ -262,14 +265,14 @@ Chapitre 2
 
 Approbation des plans
 
-Art. 1614
+Art. 1615
 
 Installations destinées à la navigation
 
 747.201.7
 
 Les dispositions de la loi du 20 décembre 1957 sur les chemins de fer et de
-l’ordonnance du 2 février 2000 sur la procédure d’approbation des plans des installations ferroviaires15 s’appliquent par analogie à la procédure d’approbation des
+l’ordonnance du 2 février 2000 sur la procédure d’approbation des plans des installations ferroviaires16 s’appliquent par analogie à la procédure d’approbation des
 plans des constructions et installations servant exclusivement ou principalement à
 l’exploitation d’une entreprise publique de navigation ainsi qu’à la procédure applicable aux constructions et installations de tiers (installations annexes).
 Art. 17
@@ -290,7 +293,7 @@ Chapitre 3
 
 Autorisation d’exploiter
 
-Art. 1816
+Art. 1817
 
 Principe
 
@@ -307,9 +310,9 @@ Bateaux
 des courses d’essai. Ces courses d’essai doivent avoir été autorisées par l’autorité
 compétente. Les bateaux ne peuvent alors transporter que les personnes qui ont par-
 
-14
 15
 16
+17
 
 Nouvelle teneur selon le ch. II 5 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
 coordination et la simplification des procédures de décision (RO 2000 703).
@@ -326,7 +329,7 @@ Navigation intérieure
 ticipé directement à la construction ou qui participent directement aux essais. L’autorité compétente peut assortir l’autorisation des courses d’essai à d’autres obligations.
 3 L’inspection d’admission, condition sine qua non de la délivrance du permis de
 
-navigation selon l’art. 96 de l’ordonnance du 8 novembre 197817 sur la navigation
+navigation selon l’art. 96 de l’ordonnance du 8 novembre 197818 sur la navigation
 intérieure, doit montrer que le bateau satisfait aux exigences de la présente ordonnance et de ses dispositions d’exécution.
 Art. 20
 
@@ -366,7 +369,7 @@ locales et des conditions d’exploitation. Le département subdivise les surfac
 suffisante et que les éléments de construction et les engins d’équipement sont fiables. Elle peut réclamer des pièces attestant les caractéristiques et la qualité des
 matériaux utilisés.
 
-17
+18
 
 6
 
@@ -647,13 +650,12 @@ Ordonnance sur la construction de bateaux
 accessibles en toute sécurité en cas de besoin. Ils doivent pouvoir être distribués
 immédiatement. Les engins de sauvetage et les éventuels moyens auxiliaires doivent
 être régulièrement entretenus.
-3 Sur les bateaux naviguant sur les lacs, le nombre minimal d’engins de sauvetage
+3 Le nombre minimal d’engins de sauvetage individuels à bord des bateaux doit être
 
-est égal à la moitié du nombre maximal admissible des passagers inscrit dans le permis de navigation. Pour les bateaux naviguant sur des cours d’eau, l’autorité compétente peut approuver une réduction appropriée du nombre d’engins de sauvetage.
-Au moins dix pour cent des engins prescrits doivent convenir aux enfants.
-4 Le département édicte des prescriptions plus détaillées sur le nombre d’engins de
+égal au nombre maximal admissible de passagers inscrit dans le permis de navigation.19
+4 Le département édicte des prescriptions sur le genre d’engins de sauvetage qui sont
 
-sauvetage et sur le genre de ceux qui sont admis.
+admis ainsi que la composition de l’état complet.20
 
 Chapitre 5
 
@@ -694,20 +696,25 @@ et ayant réussi un examen.
 2 Le département réglemente la formation, l’examen et les conditions de travail du
 
 personnel des bateaux travaillant dans les entreprises publiques de navigation.
+
+19
+20
+
+Nouvelle teneur selon le ch. I de l'O du 9 mars 2007 (RO 2007 911).
+Nouvelle teneur selon le ch. I de l'O du 9 mars 2007 (RO 2007 911).
+
+11
+
+747.201.7
 Art. 44
+
+Navigation intérieure
 
 Equipage
 
 1 L’équipage des bateaux en service doit être composé d’agents formés à leurs tâches
 
 pouvant garantir la sécurité des personnes se trouvant à bord.
-
-11
-
-747.201.7
-
-Navigation intérieure
-
 2 L’équipage peut être réduit de manière appropriée sur les bateaux immobilisés à
 
 bord desquels se trouvent des passagers.
@@ -765,19 +772,20 @@ Principe
 
 Les entreprises de navigation doivent entretenir leurs bateaux et leurs installations, et
 les rénover de manière à garantir la sécurité de l’exploitation en tout temps.
+
+12
+
+Ordonnance sur la construction de bateaux
+
 Art. 50
+
+747.201.7
 
 Contrôles, inspections et journal de bord
 
 1 Les entreprises publiques de navigation doivent veiller à ce que les contrôles et les
 
 inspections prescrits soient effectués dans les délais, par des spécialistes.
-12
-
-Ordonnance sur la construction de bateaux
-
-747.201.7
-
 2 Un journal de bord doit être tenu pour chaque bateau. On y consignera les résultats
 
 des contrôles et des inspections et ceux des travaux d’entretien et de rénovation. On
@@ -794,14 +802,14 @@ répondent plus aux exigences de sécurité. L’office fédéral peut restreind
 sécurité suffisante. L’office fédéral peut fermer ces installations.
 
 Chapitre 8
-Droit complémentaire et dispositions pénales18
+Droit complémentaire et dispositions pénales21
 Art. 52
 
 Contrat de transport
 
-Les prescriptions de la loi fédérale du 4 octobre 198519 sur le transport public et
-l’ordonnance y relative du 5 novembre 198620 sont applicables au contrat de transport.
-Art. 5321
+Les prescriptions de la loi fédérale du 4 octobre 198522 sur le transport public et
+l’ordonnance y relative du 5 novembre 198623 sont applicables au contrat de transport.
+Art. 5324
 Art. 54
 
 Dispositions pénales
@@ -810,21 +818,11 @@ Les infractions aux prescriptions de la présente ordonnance et aux dispositions
 d’exécution et décisions y relatives sont réprimées en vertu de l’art. 48 de la loi
 fédérale du 3 octobre 1975 sur la navigation intérieure.
 
-Chapitre 9
-
-Dispositions finales
-
-Art. 55
-
-Dispositions d’exécution
-
-Le département édicte les dispositions d’exécution.
-
-18
-
-19
-20
 21
+
+22
+23
+24
 
 Nouvelle teneur selon le ch. II 73 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
 du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
@@ -837,19 +835,29 @@ Abrogé par le ch. II 73 de l’O du 8 nov. 2006 portant adaptation d’ordonnan
 13
 
 747.201.7
-Art. 56
 
 Navigation intérieure
 
+Chapitre 9
+
+Dispositions finales
+
+Art. 55
+
+Dispositions d’exécution
+
+Le département édicte les dispositions d’exécution.
+Art. 56
+
 Modification du droit en vigueur
 
-1. L’ordonnance du 9 août 197222 sur la navigation soumise à concession et
+1. L’ordonnance du 9 août 197225 sur la navigation soumise à concession et
 à autorisation est modifiée comme il suit:
 Art. 1, al. 1
 ...
 Art. 29 à 47 et 56, al. 2
 Abrogés
-2. L’ordonnance du 8 novembre 197823 sur la navigation intérieure est modifiée
+2. L’ordonnance du 8 novembre 197826 sur la navigation intérieure est modifiée
 comme il suit:
 Art. 42a
 ...
@@ -870,12 +878,9 @@ d’exécution. Le délai d’adaptation aux nouvelles prescriptions est de quat
 3 Le droit actuel reste applicable aux bateaux en construction dont la quille a été
 
 posée chez le constructeur au moment de l’entrée en vigueur de la présente ordonnance.
-4 Lorsqu’il s’agit de transformations de bateaux, seules les parties directement tou-
 
-chées par la transformation doivent être adaptées aux nouvelles prescriptions.
-
-22
-23
+25
+26
 
 14
 
@@ -888,6 +893,9 @@ Ordonnance sur la construction de bateaux
 
 747.201.7
 
+4 Lorsqu’il s’agit de transformations de bateaux, seules les parties directement tou-
+
+chées par la transformation doivent être adaptées aux nouvelles prescriptions.
 5 S’il est prévu d’augmenter la capacité d’un bateau, l’autorité compétente détermine
 
 les exigences auxquelles il doit satisfaire. Les inspections et les contrôles nécessaires

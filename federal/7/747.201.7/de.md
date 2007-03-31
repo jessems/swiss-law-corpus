@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011"
 title: "Verordnung vom 14. März 1994 über Bau und Betrieb von Schiffen und Anlagen für den gewerbsmässigen Personentransport (Schiffbauverordnung, SBV)"
 short: "SBV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1011_1011_1011-20070101-de-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1011_1011_1011-20070401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Verordnung
 747.201.7
 
 (Schiffbauverordnung, SBV)
-vom 14. März 1994 (Stand am 5. Dezember 2006)
+vom 14. März 1994 (Stand am 1. April 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 56 des Bundesgesetzes vom 3. Oktober 19751 über die
@@ -36,7 +36,7 @@ Schifffahrtsunternehmen.
 2 Für den Bau, die Ausrüstung und den Betrieb von Fahrgastschiffen von Schiff-
 
 fahrtsunternehmen ohne eidgenössische Konzession gelten die Artikel 5–12, 17–19,
-21–40, 43–49 und 57.
+21–40, 44, 46–49 und 57.3
 3 Vorbehalten
 
 bleiben internationale Vereinbarungen und die darauf beruhenden
@@ -48,11 +48,27 @@ Begriffe
 
 1 Als «öffentliche Schifffahrtsunternehmen» gelten die eidgenössisch konzessionier-
 
-ten und eidgenössisch bewilligten Schifffahrtsunternehmen.3
+ten und eidgenössisch bewilligten Schifffahrtsunternehmen.4
 2 Als «Anlagen» gelten Bauten und Einrichtungen, die für den Schiffsbetrieb not-
 
 wendig sind, wie beispielsweise Landungsanlagen.
+
+AS 1994 1011
+1
+SR 747.201
+2
+SR 742.101
+3
+Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 911).
+4
+Fassung gemäss Art. 52 Abs. 3 der V vom 25. Nov. 1998 über die Personenbeförderungskonzession, in Kraft seit 1. Jan. 1999 (SR 744.11).
+
+1
+
+747.201.7
 Art. 3
+
+Binnenschifffahrt
 
 Aufsicht
 
@@ -63,25 +79,11 @@ für Verkehr (Bundesamt).
 
 für Schifffahrtsunternehmen ohne eidgenössische Konzession
 sind die zuständigen kantonalen Behörden.
-
-AS 1994 1011
-1
-SR 747.201
-2
-SR 742.101
-3
-Fassung gemäss Art. 52 Abs. 3 der V vom 25. Nov. 1998 über die Personenbeförderungskonzession, in Kraft seit 1. Jan. 1999 (SR 744.11).
-
-1
-
-747.201.7
 Art. 4
-
-Binnenschifffahrt
 
 Gebühren
 
-Das Bundesamt erhebt Gebühren nach der Verordnung vom 1. Juli 19874 über die
+Das Bundesamt erhebt Gebühren nach der Verordnung vom 1. Juli 19875 über die
 Gebühren im Aufgabenbereich des Bundesamtes für Verkehr.
 Art. 5
 
@@ -115,55 +117,46 @@ Ergänzende Vorschriften
 
 Soweit diese Verordnung und ihre Ausführungsbestimmungen keine abweichenden
 Vorschriften enthalten, gilt:
-
-4
+a.
 
 5
 
-6
-7
-
 2
 
-a.
-
 für Bau, Betrieb und Instandhaltung der elektrischen Teile der Schiffe und
-Anlagen die Elektrizitätsgesetzgebung des Bundes, insbesondere die Verordnung vom 6. September 19895 über elektrische Niederspannungsinstallationen (Niederspannungs-Installationsverordnung, NIV);
+Anlagen die Elektrizitätsgesetzgebung des Bundes, insbesondere die Verord-
 
-b.
-
-für Dampfkesselanlagen sinngemäss die Verordnung vom 9. April 19256
-betreffend Aufstellung und Betrieb von Dampfkesseln und Dampfgefässen;
-
-c.
-
-für Druckluftanlagen sinngemäss die Verordnung vom 19. März 19387
-betreffend Aufstellung und Betrieb von Druckbehältern;
 [AS 1987 1052, 1992 573 Art. 25 Abs. 3, 1993 1375 Art. 7 2599, 1996 146 Ziff. I 3 470
 Art. 55 Abs. 3. AS 1999 754 Anhang Ziff. 1]. Siehe heute die Gebührenverordnung BAV
 vom 25. Nov. 1998 (SR 742.102).
-[AS 1989 1834, 1992 2499 Art. 15 Ziff. 1, 1997 1008 Anhang Ziff. 3, 1998 54 Anhang
-Ziff. 4, 1999 704 Ziff. II 20, 2000 762 Ziff. I 4. AS 2002 128 Art. 43]. Siehe heute: die V
-vom 7. Nov. 2001 (SR 734.27).
-SR 832.312.11
-SR 832.312.12
 
 Schiffbauverordnung
 
 747.201.7
 
+nung vom 6. September 19896 über elektrische Niederspannungsinstallationen (Niederspannungs-Installationsverordnung, NIV);
+b.
+
+für Dampfkesselanlagen sinngemäss die Verordnung vom 9. April 19257
+betreffend Aufstellung und Betrieb von Dampfkesseln und Dampfgefässen;
+
+c.
+
+für Druckluftanlagen sinngemäss die Verordnung vom 19. März 19388
+betreffend Aufstellung und Betrieb von Druckbehältern;
+
 d.
 
-für Antriebsanlagen die Verordnung vom 13. Dezember 19938 über die
+für Antriebsanlagen die Verordnung vom 13. Dezember 19939 über die
 Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern;
 
 e.
 
-für Anlagen die Baunormen-Verordnung vom 21. August 19629;
+für Anlagen die Baunormen-Verordnung vom 21. August 196210;
 
 f.
 
-für die Ausrüstung der Schiffe mit Lichtern und Schallgeräten die Verordnung vom 8. November 197810 über die Schifffahrt auf schweizerischen
+für die Ausrüstung der Schiffe mit Lichtern und Schallgeräten die Verordnung vom 8. November 197811 über die Schifffahrt auf schweizerischen
 Gewässern.
 
 Art. 8
@@ -197,7 +190,29 @@ Art. 10
 
 Die zuständige Behörde überwacht Bau, Betrieb und Instandhaltung der Schiffe und
 Anlagen.
+6
+
+7
+8
+9
+10
+11
+
+[AS 1989 1834, 1992 2499 Art. 15 Ziff. 1, 1997 1008 Anhang Ziff. 3, 1998 54 Anhang
+Ziff. 4, 1999 704 Ziff. II 20, 2000 762 Ziff. I 4. AS 2002 128 Art. 43]. Siehe heute: die V
+vom 7. Nov. 2001 (SR 734.27).
+SR 832.312.11
+SR 832.312.12
+SR 747.201.3
+[AS 1962 900, 1997 2779 Ziff. II 40. AS 2001 267 Art. 32 Bst. i]
+SR 747.201.1
+
+3
+
+747.201.7
 Art. 11
+
+Binnenschifffahrt
 
 Mitwirkung
 
@@ -209,21 +224,7 @@ Verantwortlichkeit der Schifffahrtsunternehmen
 
 Die Schifffahrtsunternehmen sorgen für den vorschriftsgemässen Bau der Schiffe
 und Anlagen sowie deren Betrieb und Instandhaltung.
-
-8
-9
-10
-
-SR 747.201.3
-[AS 1962 900, 1997 2779 Ziff. II 40. AS 2001 267 Art. 32 Bst. i]
-SR 747.201.1
-
-3
-
-747.201.7
 Art. 13
-
-Binnenschifffahrt
 
 Betriebsorganisation
 
@@ -240,20 +241,41 @@ Meldepflicht der öffentlichen Schifffahrtsunternehmen
 
 1 Die öffentlichen Schifffahrtsunternehmen erstatten dem Bundesamt regelmässig
 
-Bericht über den Zustand ihrer Schiffe und Anlagen. Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation11 (Departement) erlässt
+Bericht über den Zustand ihrer Schiffe und Anlagen. Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation12 (Departement) erlässt
 Vorschriften über Art, Umfang und Zeitpunkt der zu erstattenden Meldungen.
-2 Im Übrigen gilt die Unfalluntersuchungsverordnung vom 28. Juni 200012.13
+2 Im Übrigen gilt die Unfalluntersuchungsverordnung vom 28. Juni 200013.14
 
 2. Kapitel: Plangenehmigung
-Art. 1614
+Art. 1615
 
 Anlagen für die Schifffahrt
 
 Das Plangenehmigungsverfahren für Bauten und Anlagen, die ganz oder überwiegend dem Betrieb eines öffentlichen Schifffahrtsunternehmen dienen, sowie jenes
 für Bauten und Anlagen Dritter (Nebenanlagen) richten sich sinngemäss nach den
 Bestimmungen des Eisenbahngesetzes vom 20. Dezember 1957 und der Verordnung
-vom 2. Februar 200015 über das Plangenehmigungsverfahren für Eisenbahnanlagen.
+vom 2. Februar 200016 über das Plangenehmigungsverfahren für Eisenbahnanlagen.
+
+12
+13
+14
+15
+16
+
+4
+
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+SR 742.161
+Fassung gemäss Anhang Ziff. II 4 der Unfalluntersuchungsverordnung vom
+28. Juni 2000, in Kraft seit dem 1. Okt. 2000 (SR 742.161).
+Fassung gemäss Ziff. II 5 der V vom 2. Febr. 2000 zum Bundesgesetz über die
+Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+SR 742.142.1
+
+Schiffbauverordnung
+
 Art. 17
+
+747.201.7
 
 Schiffe
 
@@ -268,28 +290,9 @@ von der zuständigen Behörde zu genehmigen.
 
 Schiffe, Bauteile und Ausrüstungsgegenstände, die in genau gleicher Weise und in
 gleicher Funktion mehrfach Anwendung finden.
-11
-12
-13
-14
-15
-
-4
-
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-SR 742.161
-Fassung gemäss Anhang Ziff. II 4 der Unfalluntersuchungsverordnung vom
-28. Juni 2000, in Kraft seit dem 1. Okt. 2000 (SR 742.161).
-Fassung gemäss Ziff. II 5 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-SR 742.142.1
-
-Schiffbauverordnung
-
-747.201.7
 
 3. Kapitel: Betriebsbewilligung
-Art. 1816
+Art. 1817
 
 Grundsatz
 
@@ -310,7 +313,7 @@ sind. Die zuständige Behörde kann die Bewilligung von Probefahrten mit weitere
 Auflagen verbinden.
 3 Die für die Erteilung des Schiffsausweises nach Artikel 96 der Verordnung vom
 
-8. November 197817 über die Schifffahrt auf schweizerischen Gewässern erforderliche Abnahmeprüfung muss ergeben, dass das Schiff den Anforderungen dieser
+8. November 197818 über die Schifffahrt auf schweizerischen Gewässern erforderliche Abnahmeprüfung muss ergeben, dass das Schiff den Anforderungen dieser
 Verordnung und der Ausführungsbestimmungen genügt.
 Art. 20
 
@@ -318,7 +321,20 @@ Anlagen für die Schifffahrt
 
 Das Bundesamt stellt aufgrund der Abnahmeprüfung für Anlagen die Betriebsbewilligung aus. Sie kann mit Auflagen verbunden sein. Die Abnahmeprüfung kann
 eine praktische Erprobung beinhalten.
+
+17
+18
+
+Fassung gemäss Ziff. II 5 der V vom 2. Febr. 2000 zum Bundesgesetz über die
+Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+SR 747.201.1
+
+5
+
+747.201.7
 Art. 21
+
+Binnenschifffahrt
 
 Umbauten
 
@@ -336,19 +352,6 @@ Grundsatz
 1 Schiffe müssen nach den Regeln der Technik so gebaut sein, dass die Sicherheit
 
 der Fahrgäste und der Besatzung unter allen zu erwartenden Betriebsbedingungen
-16
-17
-
-Fassung gemäss Ziff. II 5 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-SR 747.201.1
-
-5
-
-747.201.7
-
-Binnenschifffahrt
-
 gewährleistet ist und die Bestimmungen des Umwelt- und Gewässerschutzes eingehalten werden.
 2 Sie sind in ihrer Art und Grösse auf die örtlichen und betrieblichen Verhältnisse
 
@@ -392,7 +395,14 @@ des krängenden Momentes aus der Zentrifugalkraft beim Ruderlegen.
 2 Die ausreichende Stabilität im Leckfall des Schiffes (Leckstabilität) ist für alle
 
 Phasen der Überflutung mit Einschluss des Endzustandes nachzuweisen.
+
+6
+
+Schiffbauverordnung
+
 Art. 25
+
+747.201.7
 
 Freibord und Sicherheitsabstand
 
@@ -410,14 +420,7 @@ mit vollständig oder teilweise fehlendem Deck grösser als 0,30 m sein.
 3 Mindestfreibord und Mindestsicherheitsabstand eines Schiffes richten sich nach
 
 dem Fahrgebiet (Zone), in dem das Schiff verkehrt.
-
-6
-
-Schiffbauverordnung
-
 Art. 26
-
-747.201.7
 
 Schwimmfähigkeit im Leckfall
 
@@ -455,6 +458,13 @@ Steuerstand
 Führen des Schiffes gewährleisten. Das Fahrwasser und die zum An- und Ablegen
 nötigen Einrichtungen müssen vom Steuerstand ausreichend überblickt werden
 können.
+
+7
+
+747.201.7
+
+Binnenschifffahrt
+
 2 Der Eigengeräuschpegel der Schiffe darf am Steuerstand in Kopfhöhe des Schiffs-
 
 führers oder der Schiffsführerin bei normalen Betriebsbedingungen 70 dB (A) nicht
@@ -475,12 +485,6 @@ sen sicherheitstechnisch einwandfrei ausgeführt und eingebaut sein.
 
 Flammpunkt unter 55 °C liegt, sind grundsätzlich verboten. Die zuständige Behörde
 kann für kleine Schiffe mit Aussenbordmotoren im Einzelfall Ausnahmen bewilligen, wenn die Sicherheit dadurch nicht beeinträchtigt wird.
-7
-
-747.201.7
-
-Binnenschifffahrt
-
 3 Der
 
 Schiffsantrieb (Propeller, Räder usw.) muss zuverlässig in Gang gesetzt,
@@ -518,7 +522,13 @@ Anzahl, Aufstellung und Antrieb der Lenzpumpen richtet sich nach der Schiffsgrö
 3 Lenzeinrichtungen müssen so eingebaut sein, dass sie bei einer Kollision oder im
 
 Leckfall einsatzfähig bleiben.
+8
+
+Schiffbauverordnung
+
 Art. 32
+
+747.201.7
 
 Andere Anlagen
 
@@ -532,14 +542,7 @@ Schiffskörper
 
 Der Schiffskörper muss eine ausreichende Festigkeit besitzen, um den im Betrieb zu
 erwartenden Beanspruchungen standzuhalten.
-
-8
-
-Schiffbauverordnung
-
 Art. 34
-
-747.201.7
 
 Notausstiege und Fluchtwege
 
@@ -576,6 +579,12 @@ gefährlichem Ausmass entstehen.
 
 unter 55° C zu Heiz-, Beleuchtungs- oder Kochzwecken ist verboten.
 
+9
+
+747.201.7
+
+Binnenschifffahrt
+
 4. Abschnitt: Ausrüstung
 Art. 37
 
@@ -597,13 +606,7 @@ Ankereinrichtung
 
 Auf den Heckanker kann verzichtet werden, wenn das Schiff bei Ausfall eines
 Hauptantriebes mit Maschinenkraft aufgedreht werden kann.
-
-9
-
-747.201.7
 Art. 39
-
-Binnenschifffahrt
 
 Einrichtungen zur Brandbekämpfung
 
@@ -627,14 +630,24 @@ die Besatzung und die Fahrgäste auszurüsten.
 
 sicher erreicht werden können und ihre Verteilung ohne Verzögerung möglich ist.
 Rettungsgeräte und allfällige Hilfsmittel müssen regelmässig gewartet werden.
-3 Der Minimalbestand an Rettungsmitteln auf Schiffen, die Seen befahren, beträgt
-50 Prozent der im Schiffsausweis eingetragenen höchstzulässigen Fahrgastzahl. Auf
-Schiffen, die auf Flüssen verkehren, kann die zuständige Behörde eine angemessene
-Reduktion des Rettungsmittelbestandes genehmigen. Mindestens 10 Prozent des
-vorgeschriebenen Rettungsmittelbestandes müssen auch für Kinder geeignet sein.
-4 Das
+3 Der Minimalbestand an Einzelrettungsmitteln auf Schiffen beträgt 100 Prozent der
 
-Departement erlässt weitergehende Vorschriften über den Rettungsmittelbestand sowie über die Art der zugelassenen Rettungsmittel.
+im Schiffsausweis eingetragenen höchstzulässigen Fahrgastzahl.19
+4 Das Departement erlässt Vorschriften über die Art der zugelassenen Rettungsmittel
+
+sowie die Zusammensetzung des Gesamtbestandes.20
+
+19
+20
+
+10
+
+Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 911).
+Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 911).
+
+Schiffbauverordnung
+
+747.201.7
 
 5. Kapitel: Bau und Ausrüstung von Anlagen für die Schifffahrt
 Art. 41
@@ -658,12 +671,6 @@ Beleuchtung auszurüsten.
 
 grösseren Stationen sollen die Fahrgäste nach Möglichkeit über einen
 geschützten Warteraum verfügen.
-
-10
-
-Schiffbauverordnung
-
-747.201.7
 
 6. Kapitel: Betrieb
 Art. 43
@@ -698,7 +705,13 @@ sorgt für Ruhe und Ordnung.
 2 Die zuständige Behörde stellt aufgrund einer theoretischen und praktischen Prü-
 
 fung den Führerausweis aus. Dieser kann mit Auflagen verbunden sein.
+
+11
+
+747.201.7
 Art. 46
+
+Binnenschifffahrt
 
 Rettungs- und Sicherheitsdienst
 
@@ -727,13 +740,6 @@ Schwierige nautische Verhältnisse
 1 Bei schwierigen nautischen Verhältnissen ist der Verkehr einzuschränken oder
 
 einzustellen.
-
-11
-
-747.201.7
-
-Binnenschifffahrt
-
 2 Die öffentlichen Schifffahrtsunternehmen stellen für die Begegnung ihrer Kurs-
 
 schiffe bei unsichtigem Wetter Regeln auf. Bei Meinungsverschiedenheiten entscheidet das Bundesamt endgültig.
@@ -765,43 +771,32 @@ Massnahmen bei Mängeln
 1 Die öffentlichen Schifffahrtunternehmen müssen Schiffe, die den Sicherheitsanfor-
 
 derungen nicht mehr genügen, aus dem Verkehr ziehen. Das Bundesamt kann den
-Betrieb solcher Schiffe beschränken oder verbieten und den Schiffsausweis einziehen.
-2 Die öffentlichen Schifffahrtsunternehmen dürfen Landungsanlagen, die keine aus-
-
-reichende Sicherheit mehr bieten, nicht weiter bedienen. Das Bundesamt kann solche Anlagen sperren.
-
-8. Kapitel:18 Ergänzendes Recht und Strafbestimmungen
-Art. 52
-
-Transportvertrag
-
-Für den Transportvertrag gelten die Vorschriften des Transportgesetzes vom
-4. Oktober 198519 sowie der Transportverordnung vom 5. November 198620.
-
-18
-
-19
-20
-
 12
-
-Fassung gemäss Ziff. II 73 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
-(AS 2006 4705).
-SR 742.40
-SR 742.401
 
 Schiffbauverordnung
 
 747.201.7
 
-Art. 5321
+Betrieb solcher Schiffe beschränken oder verbieten und den Schiffsausweis einziehen.
+2 Die öffentlichen Schifffahrtsunternehmen dürfen Landungsanlagen, die keine aus-
+
+reichende Sicherheit mehr bieten, nicht weiter bedienen. Das Bundesamt kann solche Anlagen sperren.
+
+8. Kapitel:21 Ergänzendes Recht und Strafbestimmungen
+Art. 52
+
+Transportvertrag
+
+Für den Transportvertrag gelten die Vorschriften des Transportgesetzes vom
+4. Oktober 198522 sowie der Transportverordnung vom 5. November 198623.
+Art. 5324
 Art. 54
 
 Strafbestimmungen
 
 Widerhandlungen gegen die Vorschriften dieser Verordnung und die gestützt darauf
 erlassenen Ausführungsbestimmungen und Verfügungen werden nach Artikel 48 des
-Bundesgesetzes vom 3. Oktober 197522 über die Binnenschifffahrt bestraft.
+Bundesgesetzes vom 3. Oktober 1975 über die Binnenschifffahrt bestraft.
 
 9. Kapitel: Schlussbestimmungen
 Art. 55
@@ -813,17 +808,9 @@ Art. 56
 
 Änderung bisherigen Rechts
 
-1. Die Verordnung vom 9. August 197223 über die konzessions- und
+1. Die Verordnung vom 9. August 197225 über die konzessions- und
 bewilligungspflichtige Schifffahrt wird wie folgt geändert:
 Art. 1 Abs. 1
-...
-Art. 29–47 und 56 Abs. 2
-Aufgehoben
-2. Die Verordnung vom 8. November 197824 über die Schifffahrt
-auf schweizerischen Gewässern wird wie folgt geändert:
-Art. 42a
-...
-Anhang 7, Muster 3 erhält die Fassung gemäss Beilage
 ...
 
 21
@@ -832,19 +819,32 @@ Anhang 7, Muster 3 erhält die Fassung gemäss Beilage
 23
 24
 
+25
+
+Fassung gemäss Ziff. II 73 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
+SR 742.40
+SR 742.401
 Aufgehoben durch Ziff. II 73 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan.
 2007 (AS 2006 4705).
-SR 747.201
 [AS 1972 1691, 1974 1976, 1987 1052 Art. 52 Bst. d, 1988 1223 Art. 42 Abs. 2,
 1996 146 Ziff. I 8. AS 1999 721 Art. 52 Abs. 1 Bst. b]
-SR 747.201.1. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
 13
 
 747.201.7
-Art. 57
 
 Binnenschifffahrt
+
+Art. 29–47 und 56 Abs. 2
+Aufgehoben
+2. Die Verordnung vom 8. November 197826 über die Schifffahrt
+auf schweizerischen Gewässern wird wie folgt geändert:
+Art. 42a
+...
+Anhang 7, Muster 3 erhält die Fassung gemäss Beilage
+...
+Art. 57
 
 Übergangsbestimmungen
 
@@ -875,4 +875,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 1994 in Kraft.
 
+26
+
 14
+
+SR 747.201.1. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
