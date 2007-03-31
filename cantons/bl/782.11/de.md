@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "782.11"
 title: "Kantonale Gewässerschutzverordnung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/15123/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/15126/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3585"
 format: "pdf"
 ---
@@ -103,7 +103,7 @@ b. die geeigneten und priorisierten ökologischen Ziele für die ober- und unter
 GS 29.276, SGS 100
 GS 35.375, SGS 782
 
-76 - 1.1.2006
+79 - 1.9.2007
 
 1
 2
@@ -111,14 +111,14 @@ GS 35.375, SGS 782
 GS 35.375, SGS 782
 http://www.baselland.ch/docs/recht/sgs_7/782.11_anh.pdf
 
-76 - 1.1.2006
+79 - 1.9.2007
 
 782.11
 
 3
-Bewilligungen und Aufsicht (§§ 4, 7,8,9, Art. 22 GSchG 1 )
-
 III.
+
+Bewilligungen und Aufsicht (§§ 4, 7,8,9, Art. 22 GSchG 1 )
 
 §6
 Zuständigkeit
@@ -149,96 +149,139 @@ C.
 
 Schadendienst
 
-§8
-Organisation und Zuständigkeit
-Der Schadendienst besteht aus:
-a. dem Gewässerschutzpikett des Amtes für Umweltschutz und Energie, zuständig für die fachtechnische Beratung und die technischen Anordnungen;
-b. den zentralen Ölwehrstützpunkten und den Ortsfeuerwehren, zuständig für
-operative Einsätze.
-§9
-Zentrale Stützpunkte
-Die zentralen Ölwehrstützpunkte für die Verhinderung und Bekämpfung von
-Gewässerverunreinigung befinden sich in den Gemeinden Birsfelden, Laufen und
-Sissach (Stützpunktgemeinden).
-
-1
-
-SR 814.20
-
-76 - 1.1.2006
+782.11
 
 4
 
-782.11
-
-§ 10
-Aufgaben des Kantons
-Innerhalb des Kantons werden die folgenden Aufgaben von der Bau- und Umweltschutzdirektion wahrgenommen:
-a. die Festlegung des Einsatzgebietes der Stützpunkte;
-b. die Organisation des Gewässerschutzpiketts und die Koordination der am
-Schadendienst beteiligten Stellen;
-c. die Erstellung der kantonalen Alarm- und Einsatzpläne;
-d. die Anordnung der im Schadenfall erforderlichen Massnahmen zum Gewässerschutz;
-e. die Ausrüstung der Stützpunkte und Ersatzbeschaffungen;
-f. die administrativen Aufgaben des Schadendienstes, insbesondere die Rechnungsstellung an die Verursacherinnen und Verursacher.
-§ 11
-Aufgaben der Stützpunktgemeinden
-Die Stützpunktgemeinden sind zuständig für:
-a. die Ausbildung des Stützpunktpersonals in Zusammenarbeit mit dem Feuerwehrinspektorat;
-b. die Planung und die Durchführung der Einsätze (Einsatzleitung) in Koordination mit dem Gewässerschutzpikett des Amtes für Umweltschutz und Energie;
-c. die Sicherstellung der Betriebsbereitschaft der Stützpunkte, den Unterhalt der
-Ausrüstung, die Unterbringung der Fahrzeuge und die Anschaffung des
-Verbrauchsmaterials;
-d. die Erstellung der Alarm- und Einsatzpläne für die Stützpunkte;
-e. die Pikettorganisation der Stützpunkte;
-f. die operationelle Leitung der Einsätze der Stützpunkte;
-g. das Erstellen von Einsatzrapporten sowie Einsatz- und Jahresabrechnungen.
-§ 12
-Alarmierung und Einsatz
-Die Alarmzentrale der Polizei Basel-Landschaft alarmiert den Schadendienst.
+b. die Anordnung der zur Verhinderung oder Eindämmung eines Schadens
+notwendigen Sofortmassnahmen gegenüber Behörden, Betrieben und Privatpersonen in Koordination mit der Einsatzleitung;
+c. die Einleitung der Beweissicherung unter Beizug der dafür erforderlichen
+Dienste sowie nach Möglichkeit die Abklärung der Schadenursache;
+d. die Vorbereitung von Sanierungsarbeiten und den Informationstransfer an die
+betroffenen Dienst- und Fachstellen.
+§ 10 1
+Ölwehr Basel-Landschaft
+1
+Der Kanton überträgt durch den Abschluss von Leistungsvereinbarungen
+Aufgaben der Ölwehr Basel-Landschaft an Gemeinden und/oder Betriebe.
 2
-Der Einsatz des Gewässerschutzpiketts des Amtes für Umweltschutz und
-Energie, der Ortsfeuerwehren und der Stützpunkte erfolgt stufengerecht entsprechend der Art und Schwere des Ereignisses.
+Die Ölwehr Basel-Landschaft ist zuständig für:
+a. die Bewältigung von Ereignissen, insbesondere die Durchführung von Sofortmassnahmen bei Havarien mit wassergefährdenden Stoffen, um die
+Oberflächengewässer und das Grundwasser vor Verunreinigungen zu schützen oder Verunreinigungen einzudämmen;
+b. die Ausbildung des Ölwehrpersonals;
+c. die Ölwehr-Pikettorganisation;
+d. die Sicherstellung der Betriebsbereitschaft, den Unterhalt der Ölwehrausrüstung, die Unterbringung der Fahrzeuge und die Anschaffung des Verbrauchsmaterials;
+e. das Erstellen der Inventare, der Einsatzrapporte sowie der Einsatz- und
+Jahresabrechnungen an das Amt für Militär und Bevölkerungsschutz.
+§ 112
+Zuständigkeiten innerhalb des Kantons
+Das Amt für Umweltschutz und Energie ist zuständig für:
+a. die Organisation, die Ausbildung und die Ausrüstung des Gewässerschutzpiketts;
+b. die Anordnung der im Nachgang zu einer Havarie mit wassergefährdenden
+Stoffen erforderlichen Sanierungsmassnahmen;
+c. die administrativen Aufgaben des Schadendienstes, insbesondere die Rechnungsstellung an die Verursacherinnen und Verursacher.
+
 1
 
-§ 13
-Ausbildung
+§ 82
+Organisation
+Der Schadendienst besteht aus:
+a. dem Gewässerschutzpikett des Amts für Umweltschutz und Energie und
+b. der Ölwehr Basel-Landschaft unter der Leitung des Amts für Militär und
+Bevölkerungsschutz sowie den Ortsfeuerwehren.
+§ 93
+Gewässerschutzpikett
+Das Gewässerschutzpikett ist im Ereignisfall zuständig für:
+a. die fachtechnische Beratung der in die Ereignisbewältigung involvierten
+Dienste;
+
 1
-Das Feuerwehrinspektorat und die örtlichen Feuerwehrkommandanten sorgen
-in Zusammenarbeit mit dem Feuerwehrverband und dem Amt für Umweltschutz
-und Energie für die Ausbildung des Personals der Stützpunkte.
 2
-Sie führen periodisch Einsatzübungen durch, bei denen das Funktionieren der
-Alarmorganisation, die Ausbildung der Mannschaft sowie die Tauglichkeit und
-76 - 1.1.2006
+3
+
+SR 814.20
+Fassung vom 20. März 2007 (GS 36.49), in Kraft seit 1. April 2007.
+Fassung vom 20. März 2007 (GS 36.49), in Kraft seit 1. April 2007.
+
+79 - 1.9.2007
+
+2
+
+Das Amt für Militär und Bevölkerungsschutz ist zuständig für:
+a. die Organisation, die Konzipierung der Ausbildung und der Ausrüstung der
+Ölwehr Basel-Landschaft in Zusammenarbeit mit dem Feuerwehrinspektorat;
+b. die Koordination der im Schadendienst beteiligten Stellen;
+
+1
+2
+
+Fassung vom 20. März 2007 (GS 36.49), in Kraft seit 1. April 2007.
+Fassung vom 20. März 2007 (GS 36.49), in Kraft seit 1. April 2007.
+
+79 - 1.9.2007
 
 782.11
-
-6
-
-Vollständigkeit der Ausrüstung überprüft werden.
-3
-Das Amt für Umweltschutz und Energie ist verantwortlich für die Aus- und
-Weiterbildung des Gewässerschutzpiketts.
-
-3
 
 5
 
-§ 14
-Kostentragung
+c. die Erstellung der Alarm- und Einsatzpläne im Zusammenhang mit der Ölwehr Basel-Landschaft;
+d. das Durchführen von Einsatzübungen, bei denen das Funktionieren der
+Alarmorganisation, die Ausbildung des Ölwehrpersonals sowie die Tauglichkeit und Vollständigkeit der Ausrüstung überprüft wird.
+§ 12 1
+Alarmierung und Einsatz
 1
-Die Kosten für den Schadendiensteinsatz werden den Verursacherinnen und
-Verursachern in Rechnung gestellt.
+Die Alarmzentrale der Polizei Basel-Landschaft alarmiert den Schadendienst.
 2
-Die nicht gedeckten Kosten des Schadendienstes inkl. der Ölwehrstützpunkte
-werden den Kläranlagebetreiberinnen im Verhältnis der in ihren Anlagen gereinigten Abwassermengen überbunden.
+Der Einsatz der Ortsfeuerwehren, der Ölwehr Basel-Landschaft und des Gewässerschutzpiketts erfolgt entsprechend der Art und Schwere des Ereignisses.
+
+6
 
 782.11
 
-meinden in Abzug gebracht werden.
+§ 16
+Kosten pro Abwasserart
+1
+Der Kostenanteil pro Abwasserart an den Gesamtkosten wird wie folgt festgelegt:
+a. Schmutzwasser
+60 - 80%
+b. Regenwasser
+10 - 30%
+c. Fremdwasser
+10 - 30%
+2
+
+Der Regierungsrat legt den Kostenanteil jährlich gemäss Absatz 1 und die sich
+daraus ergebenden Kostensätze (Fr./m 3 ) fest.
+
+§ 17
+Schmutzwasser
+Die massgebende Schmutzwassermenge für die Kostenüberbindung wird
+aufgrund der verbrauchten Wassermenge (Trink- und Brauchwasser) ermittelt.
+2
+Die in der Regel auf Grund von Messungen oder sonst nachvollziehbar nicht in
+die Schmutzwasserkanalisation abgeleitete Wassermenge kann von den Gemeinden in Abzug gebracht werden.
+3
 Die Gemeinden liefern den Kläranlagenbetreibern die Angaben über die jährlich
 verbrauchten, gebührenpflichtigen Wassermengen.
+1
+
+§ 132
+Kostentragung
+1
+Der Kanton vergütet den Gemeinden und/oder Betrieben die im Rahmen der
+Leistungsvereinbarung erbrachten Leistungen.
+2
+Die Aufwendungen für Einsätze des Schadendienstes werden gemäss Anhang
+3 dieser Verordnung den Verursacherinnen und Verursachern in Rechnung
+gestellt.
+3
+Die nicht gedeckten Kosten des Schadendienstes werden den Kläranlagenbetreiberinnen im Verhältnis der in ihren Anlagen gereinigten Abwassermengen
+überbunden.
+§ 143
+
+D.
+
+Kostentragung und Finanzierung der Abwasserentsorgung
 
 § 18
 Regenwasser
@@ -259,10 +302,8 @@ Die Ermittlung der Fremdwassermengen gemäss Absatz 1 werden pro Einzugsgebiet e
 
 1
 
-D.
 I.
 
-Kostentragung und Finanzierung der Abwasserentsorgung
 Überbindung der Kosten der Kläranlagenbetreiber auf die
 Gemeinden (§ 12 GSchG BL)
 
@@ -274,22 +315,16 @@ werden die in einem Jahr abgeleiteten Schmutz-, Regen- und Fremdwassermengen pro
 2
 Für den Abwasserzweckverband Laufental - Lüsseltal sind die Bestimmungen
 seines Organisationsreglements für die Kostenüberbindung an die Verbandsgemeinden massgebend.
-§ 16
-Kosten pro Abwasserart
-Der Kostenanteil pro Abwasserart an den Gesamtkosten wird wie folgt festgelegt:
-a. Schmutzwasser
-60 - 80%
-b. Regenwasser
-10 - 30%
-c. Fremdwasser
-10 - 30%
 
 1
-
 2
+3
 
-Der Regierungsrat legt den Kostenanteil jährlich gemäss Absatz 1 und die sich
-daraus ergebenden Kostensätze (Fr./m 3 ) fest.
+Fassung vom 20. März 2007 (GS 36.49), in Kraft seit 1. April 2007.
+Fassung vom 20. März 2007 (GS 36.49), in Kraft seit 1. April 2007.
+Aufgehoben am 20. März 2007 (GS 36.49), mit Wirkung ab 1. April 2007.
+
+79 - 1.9.2007
 
 § 20
 
@@ -300,7 +335,15 @@ Der Abwasserzweckverband Laufental-Lüsseltal überwälzt die Mehrkosten für
 die Abwasserreinigung von gewerblichem und industriellem Abwasser in seinem
 Einzugsgebiet gemäss den Bestimmungen seines Organisations-Reglements.
 2
-Die ARA Rhein AG überwälzt die Kosten den angeschlossenen Chemiebetrieben gemäss dem ARA-Betriebsreglement.
+Die ARA Rhein AG überwälzt die Kosten den angeschlossenen Chemiebetrie-
+
+79 - 1.9.2007
+
+782.11
+
+7
+
+ben gemäss dem ARA-Betriebsreglement.
 3
 Direkte Anlieferungen von Abwasser, Abfällen und Schlämmen können von den
 Kläranlagenbetreibern direkt in Rechnung gestellt werden.
@@ -313,35 +356,15 @@ kommunales Abwasser, so werden die Kosten für die Reinigung gemäss Anhang
 Das Amt für Umweltschutz und Energie prüft die Deklaration der Betriebe und
 stellt diese Grundlagen dem Amt für Industrielle Betriebe für die Kostenüberwälzung zur Verfügung.
 
-§ 17
-Schmutzwasser
-Die massgebende Schmutzwassermenge für die Kostenüberbindung wird
-aufgrund der verbrauchten Wassermenge (Trink- und Brauchwasser) ermittelt.
-2
-Die in der Regel auf Grund von Messungen oder sonst nachvollziehbar nicht in
-die Schmutzwasserkanalisation abgeleitete Wassermenge kann von den Ge-
-
 II.
 
 Kommunale Kostentragung (§ 13 GSchG BL)
 
 § 21
-
 Abwasserrechnungen der Gemeinden
-
-76 - 1.1.2006
-
-76 - 1.1.2006
-
 1
-
-782.11
-
-7
-1
-
 Weist eine Wasserbezügerin oder ein Wasserbezüger nach, dass mehr als 20%
-oder mehr als 500 m 3 /Jahr der verbrauchten Wassermenge nicht in die Schmutzoder Mischwasserkanalisation abgeleitet wurde, ist diese Menge bei der Gebührenerhebung in Abzug zu bringen.
+oder mehr als 500 m 3/Jahr der verbrauchten Wassermenge nicht in die Schmutzoder Mischwasserkanalisation abgeleitet wurde, ist diese Menge bei der Gebührenerhebung in Abzug zu bringen.
 2
 Regenwassernutzungen von mehr als 200 m 3 /Jahr sind bei der Gebührenerhebung zu berücksichtigen. Die Gemeinde ist für die Erhebung dieser Abwassermenge zuständig.
 3
@@ -351,37 +374,10 @@ Erhebung dieser Abwassermenge zuständig.
 
 III.
 
-§ 25
-Änderung und Erneuerung von Bewilligungen
-Für die Änderung bestehender Bewilligungen und für die Erneuerung befristeter
-Bewilligungen wird die Hälfte der ordentlichen Gebühr erhoben.
-§ 26
-Fälligkeit, Verzugszins, Mahngebühr
-1
-Die Fälligkeit zur Bezahlung der Gebühren tritt 30 Tage nach der Rechnungsstellung ein.
-2
-Nach Eintritt des Fälligkeitstermins wird ein Verzugszins von 5% erhoben,
-unabhängig davon, ob eine Gebührenrechnung rechtskräftig ist.
-3
-Die Mahngebühren betragen ab der zweiten und für jede weitere Mahnung
-60 Fr.
+782.11
 
-Gebühren für Dienstleistungen
+8
 
-§ 22
-Grundsatz
-1
-Soweit die Gebührensätze oder der Gebührenrahmen nicht in dieser Verordnung festgelegt sind, werden für die Aufwendungen der kantonalen Fachstellen
-kostendeckende Gebühren erhoben.
-2
-Die festgelegten Gebührensätze können bei ausserordentlich hohem Aufwand
-angemessen erhöht werden.
-3
-Sachauslagen und Laboruntersuchungen werden nach dem effektiven Aufwand
-in Rechnung gestellt.
-§ 23
-Gebühren
-Gebühren werden erhoben für:
 a. die Erteilung von Bewilligungen nach § 7 Absatz 2 und § 9 des Gesetzes
 über den Gewässerschutz 1 gemäss Anhang 1;
 b. die Erteilung von Bewilligungen für Anlagen nach Art. 22 des Bundesgesetzes über den Schutz der Gewässer2 gemäss Anhang 2;
@@ -394,22 +390,40 @@ Für abgelehnte Gesuche wird die ganze Gebühr erhoben.
 2
 Wird ein Gesuch vor Ablauf der Prüfung zurückgezogen, so werden die Kosten
 für den effektiven Aufwand in Rechnung gestellt.
-1
+§ 25
+Änderung und Erneuerung von Bewilligungen
+Für die Änderung bestehender Bewilligungen und für die Erneuerung befristeter
+Bewilligungen wird die Hälfte der ordentlichen Gebühr erhoben.
+§ 26
+Fälligkeit, Verzugszins, Mahngebühr
+Die Fälligkeit zur Bezahlung der Gebühren tritt 30 Tage nach der Rechnungsstellung ein.
 2
+Nach Eintritt des Fälligkeitstermins wird ein Verzugszins von 5% erhoben,
+unabhängig davon, ob eine Gebührenrechnung rechtskräftig ist.
+3
+Die Mahngebühren betragen ab der zweiten und für jede weitere Mahnung
+60 Fr.
 
-782.11
+1
 
-8
-
-GS 35.375, SGS 782
-SR 814.20
-
-76 - 1.1.2006
-
+Gebühren für Dienstleistungen
 IV.
+
+§ 22
+Grundsatz
+Soweit die Gebührensätze oder der Gebührenrahmen nicht in dieser Verordnung festgelegt sind, werden für die Aufwendungen der kantonalen Fachstellen
+kostendeckende Gebühren erhoben.
+2
+Die festgelegten Gebührensätze können bei ausserordentlich hohem Aufwand
+angemessen erhöht werden.
+3
+Sachauslagen und Laboruntersuchungen werden nach dem effektiven Aufwand
+in Rechnung gestellt.
 
 Beiträge an Abwasseranlagen ausserhalb des Bereichs der
 öffentlichen Kanalisation (§15 GSchG BL)
+
+1
 
 § 27
 Berechnung der Beiträge
@@ -417,7 +431,29 @@ Die Beiträge decken in der Regel die Hälfte der Mehrkosten einer angemessenen,
 2
 Für Lösungen mit einem besonders guten Kosten-/Nutzenverhältnis kann die
 zuständige Behörde höhere Beiträge bewilligen, für Lösungen mit einem unterdurchschnittlichen Verhältnis kürzt sie den Beitrag.
+
+1
+
+§ 23
+Gebühren
+Gebühren werden erhoben für:
+
+1
+2
+
+79 - 1.9.2007
+
+79 - 1.9.2007
+
+GS 35.375, SGS 782
+SR 814.20
+
+9
+
+782.11
+
 3
+
 Die zur Berechnung des Beitrags als Vergleich beigezogenen Anschlusskosten
 in der Bauzone setzen sich zusammen:
 a. aus den durchschnittlichen Kosten für den Anschlusskanal (inkl. Sammelschacht) an die öffentliche Kanalisation für eine vergleichbare Liegenschaft,
@@ -427,28 +463,32 @@ b. bei Kleinkläranlagen zusätzlich aus dem Beitrag für den Anschluss an die
 berechnet sich aus der überbauten Fläche der Gebäude (Grundriss), in
 welchen häusliches Abwasser anfällt, multipliziert mit dem Beitragssatz von
 80 Fr. /m 2 .
-
-1
-
 § 28
 Einreichung und Prüfung der Gesuche
 Beitragsgesuche sind rechtzeitig, spätestens aber einen Monat vor Baubeginn
 dem Amt für Umweltschutz und Energie zur Prüfung einzureichen. Dem Gesuch
 sind alle für die Prüfung notwendigen Unterlagen beizulegen.
 
+782.11
+
+10
+
+c. wichtige Bedingungen und Auflagen nicht eingehalten werden, insbesondere
+jene zur ordnungsgemässen Abwasserentsorgung.
+§ 32
+Verwendung der Daten
+Das Amt für Umweltschutz und Energie darf die Daten (Analysenresultate,
+Kosten, Betriebserfahrungen usw.) der vom Kanton unterstützten Abwasseranlagen nutzen. Es darf diese Daten auch Dritten zugänglich machen.
+§ 33
+Kostentragung
+Die ausgerichteten Beiträge werden den Kläranlagenbetreibern im Verhältnis zu
+den in ihren Anlagen gereinigten Abwassermengen überbunden.
+
 1
 
 § 29
-
 Zuständigkeit für Beitragsentscheide
-
-76 - 1.1.2006
-
-782.11
-
-9
 1
-
 Das Amt für Umweltschutz und Energie entscheidet über Beiträge von weniger
 als 30'000 Fr.
 2
@@ -471,48 +511,33 @@ erfüllt sind, soweit dies bereits möglich ist.
 
 Auf Gesuch hin kann das Amt für Umweltschutz und Energie Akontozahlungen
 leisten.
-
-10
-
-Die Kostenüberbindung an Gewerbe- und Industriebetriebe gemäss § 21 Absatz
-4 der vorliegenden Verordnung erfolgt spätestens 2 Jahre nach deren Inkrafttreten.
-§ 35
-Aufhebung bisherigen Rechts
-Durch diese Verordnung werden aufgehoben:
-a. die Verordnung vom 28. März 19951 über die Gebühren für den Vollzug des
-Gewässerschutzrechts;
-b. die Verordnung vom 28. März 1995 2 über den Schadendienst für Gewässerverunreinigungen ;
-c. die Verordnung vom 19. November 1996 3 über Beiträge an Abwasseranlagen
-ausserhalb der öffentlichen Kanalisation.
-§ 36
-Inkrafttreten
-Diese Verordnung tritt am 1. Januar 2006 in Kraft.
-
 § 31
 Rückerstattung von Beiträgen
 Beiträge sind teilweise oder ganz zurückzuerstatten, wenn:
 a. sie zu Unrecht bezogen wurden;
 b. ein erstellter Bau oder eine Anlage vor Ablauf von 2/3 der üblichen Nutzungsdauer aufgegeben oder ihrem Zweck entfremdet wird oder
-c. wichtige Bedingungen und Auflagen nicht eingehalten werden, insbesondere
-jene zur ordnungsgemässen Abwasserentsorgung.
-§ 32
-Verwendung der Daten
-Das Amt für Umweltschutz und Energie darf die Daten (Analysenresultate,
-Kosten, Betriebserfahrungen usw.) der vom Kanton unterstützten Abwasseranlagen nutzen. Es darf diese Daten auch Dritten zugänglich machen.
-§ 33
-Kostentragung
-Die ausgerichteten Beiträge werden den Kläranlagenbetreibern im Verhältnis zu
-den in ihren Anlagen gereinigten Abwassermengen überbunden.
+
+79 - 1.9.2007
 
 E.
-§ 34
 
 Schlussbestimmungen
+
+§ 34
 Übergangsbestimmungen
-
-76 - 1.1.2006
-
-782.11
+Die Kostenüberbindung an Gewerbe- und Industriebetriebe gemäss § 21 Absatz
+4 der vorliegenden Verordnung erfolgt spätestens 2 Jahre nach deren Inkrafttreten.
+§ 35
+Aufhebung bisherigen Rechts
+Durch diese Verordnung werden aufgehoben:
+a. die Verordnung vom 28. März 1995 1 über die Gebühren für den Vollzug des
+Gewässerschutzrechts;
+b. die Verordnung vom 28. März 1995 2 über den Schadendienst für Gewässerverunreinigungen ;
+c. die Verordnung vom 19. November 19963 über Beiträge an Abwasseranlagen
+ausserhalb der öffentlichen Kanalisation.
+§ 36
+Inkrafttreten
+Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
 1
 2
@@ -522,7 +547,7 @@ GS 32.154, SGS 782.11
 GS 32.151, SGS 782.22
 GS 32.664, SGS 782.41
 
-76 - 1.1.2006
+79 - 1.9.2007
 
 782.11
 
@@ -595,9 +620,9 @@ maximal 10'000 Fr.
 1.3 Die Gebühr für die Erteilung von Bewilligungen für die direkte Einleitung von
 Abwasser in eine Kläranlage beträgt maximal 50'000 Fr.
 
-76 - 1.1.2006
+79 - 1.9.2007
 
-76 - 1.1.2006
+79 - 1.9.2007
 
 13
 
@@ -671,7 +696,9 @@ pro Einsatz
 a. Feuerwehrmann/Frau:
 30 Fr. pro Einsatzstunde (Basis Landesindex der Konsumentenpreise [Mai
 2000]) zuzüglich der Entschädigung für den Lohnausfall.
-b. Personal des Amtes für Umweltschutz und Energie:
+1
+b. Personal des Amts für Umweltschutz und Energie und des Amts für Militär
+und Bevölkerungsschutz:
 Kostendeckende Gebühren gemäss § 22 Absatz 1.
 Die verrechenbare Einsatzzeit für das Feuerwehrpersonal dauert von der
 Alarmierung bis zur Entlassung, inkl. der Zeit für das Retablieren der Fahrzeuge
@@ -694,11 +721,15 @@ Gerätschaften sind in den Fahrzeugkosten inbegriffen.
 Feuerwehrfahrzeuge und Gerätschaften von Orts- resp. Stützpunktfeuerwehren,
 die für die Schadenbekämpfung eingesetzt werden, werden nach den Tarifen der
 Feuerwehrreglemente der jeweiligen Gemeinden verrechnet.
-76 - 1.1.2006
+1
+
+79 - 1.9.2007
 
 782.11
 
-76 - 1.1.2006
+Fassung vom 20. März 2007 (GS 36.49), in Kraft seit 1. April 2007.
+
+79 - 1.9.2007
 
 782.11
 
@@ -754,13 +785,13 @@ a. befestigte Beläge auf natürlichem Untergrund, wenn sie aus wasserdurchläss
 – mehr als 1/4 der Gesamtfläche Sickerflächen aus Sand oder natürlichem
 belebtem Boden sind
 
-76 - 1.1.2006
+79 - 1.9.2007
 
 Die Gemeinde liefert die durch Vermessungen parzellenweise ermittelten versiegelten Flächen, welche an die Mischwasserkanalisation angeschlossen sind. Die
 Vermessungen müssen flächendeckend alle durch die Misch- oder Trennkanalisation erschlossenen Parzellen erfassen. Die Ergebnisse sind numerisch und
 kartografisch darzustellen.
 
-76 - 1.1.2006
+79 - 1.9.2007
 
 782.11
 
@@ -828,6 +859,6 @@ Demzufolge ist TOC-Fracht über der Frachtgrenze von 10 kg/Tag.
 4. Berechnung der Frachtgebühr: 7'000 kg C/Jahr x 2.- Fr. /kg C = 14'000 Fr.
 /Jahr
 
-76 - 1.1.2006
+79 - 1.9.2007
 
-76 - 1.1.2006
+79 - 1.9.2007
