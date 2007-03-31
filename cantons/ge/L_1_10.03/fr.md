@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "L 1 10.03"
 title: "Règlement concernant la classification des voies publiques"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/171778/fr"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/171781/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31070"
 format: "pdf"
 ---
 
 Règlement concernant la classification des voies
 publiques
+(RCVP)
 
 L 1 10.03
 
@@ -19,7 +20,7 @@ du 27 octobre 1999
 (Entrée en vigueur : 4 novembre 1999)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
-vu les articles 2, alinéas 1 et 2, 3, alinéa 2, et 96, alinéa 2, de la loi sur les routes, du 28 avril 1967 (ci-après : loi);
+vu les articles 4, alinéas 1 et 2, 5, alinéa 2, et 96, alinéa 2, de la loi sur les routes, du 28 avril 1967 (ci-après : loi);
 vu la loi portant révision de la classification des voies publiques cantonales et communales, du 5 novembre 1998,
 arrête :
 Art. 1 Routes nationales
@@ -174,6 +175,7 @@ RC (Partie route de Prévessin), de la RC 31 à la frontière française (bornes
 89
 RC (Route de Satigny), de la RC 5 à la RC 31.
 91
+
 Art. 3 Routes communales principales
 Sont classées routes communales principales (ci-après : RCP), en vertu de la loi, les artères suivantes :
 Aire-la-Ville
@@ -1185,8 +1187,8 @@ Veyrier
 
 (Partie route de l'Uche), de la route de Veyrier (RC 26) au chemin des Marais (RCP 1).
 
-Art. 4 Carte
-La carte établie le 31 janvier 1997, annexe à la loi (art. 96, al. 2), peut être consultée et achetée au département du territoire (1), service de l'information du territoire.
+Art. 4 (2) Carte
+La carte établie le 31 janvier 1997, annexe à la loi (art. 96, al. 2), peut être consultée et achetée aux services généraux de l'aménagement du territoire.
 Art. 5 Clause abrogatoire
 Le règlement concernant la classification des voies publiques, du 13 avril 1988, est abrogé.
 
@@ -1207,8 +1209,11 @@ Entrée en vigueur
 04.11.1999
 
 30.05.2006
+28.03.2007
 
 30.05.2006
+01.04.2007
 
-Modification :
-1. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (4)
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (4)
+2. n.t. : 4
