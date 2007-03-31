@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "620.0"
 title: "Gesetz über die Steuerung von Finanzen und Leistungen"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/111228/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/111233/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20711"
 format: "pdf"
 ---
@@ -1709,23 +1709,21 @@ Dekreten, Verordnungen und anderen Erlassen mit diesem Gesetz und seinen Ausfüh
 in Übereinstimmung.
 Art. 90
 Berichterstattung und Evaluation
-1 Der Regierungsrat erstattet dem Grossen Rat während der fünf auf das Inkrafttreten dieses Gesetzes
+1 Der Regierungsrat erstattet dem Grossen Rat längstens bis und mit dem Jahr 2013 jährlich Bericht über
 
-folgenden Jahre jährlich Bericht über den Stand der Einführung von NEF 2000 und über die Höhe der
-direkt zurechenbaren Kosten.
+den Stand der Einführung von NEF 2000. [Fassung vom 4. 9. 2006]
 2 Der letzte Bericht enthält eine kritische Gesamtwürdigung der Verwaltungsreform, des neuen
 
 Steuerungsmodells sowie der gesetzlichen Grundlagen aus verwaltungswissenschaftlicher,
 betriebswirtschaftlicher und rechtlicher Sicht. Soweit erforderlich, legt der Regierungsrat dem Grossen Rat
 gleichzeitig eine Vorlage zu einer Revision der Gesetzgebung vor.
-3 Das Büro des Grossen Rates unterbreitet dem Grossen Rat im fünften auf das Inkrafttreten dieses
+3 Das Büro des Grossen Rates unterbreitet dem Grossen Rat spätestens im Jahr 2013 einen Bericht, der
 
-Gesetzes folgenden Jahr einen Bericht, der eine kritische Gesamtwürdigung der durch NEF 2000
-verursachten Reformen des Parlaments sowie der gesetzlichen Grundlagen aus
-verwaltungswissenschaftlicher, betriebswirtschaftlicher und rechtlicher Sicht enthält. Soweit erforderlich,
-legt das Büro des Grossen Rates dem Grossen Rat gleichzeitig eine Vorlage zu einer Revision der
-Gesetzgebung vor. Berichterstattung und Antragstellung sind mit derjenigen des Regierungsrates gemäss
-Absatz 2 abzustimmen. [Eingefügt am 9. 2. 2004]
+eine kritische Gesamtwürdigung der durch NEF 2000 verursachten Reformen des Parlaments sowie der
+gesetzlichen Grundlagen aus verwaltungswissenschaftlicher, betriebswirtschaftlicher und rechtlicher Sicht
+enthält. Soweit erforderlich, legt das Büro des Grossen Rates dem Grossen Rat gleichzeitig eine Vorlage
+zu einer Revision der Gesetzgebung vor. Berichterstattung und Antragstellung sind mit derjenigen des
+Regierungsrates gemäss Absatz 2 abzustimmen. [Fassung vom 4. 9. 2006]
 8. Schlussbestimmungen
 Art. 91
 Änderung von Erlassen
@@ -1736,7 +1734,8 @@ Folgende Erlasse werden geändert:
 3. Gesetz vom 5. November 1992 über das öffentliche Dienstrecht (Personalgesetz, PG)
 [Aufgehoben durch Personalgesetz vom 16. 9. 2004; BSG 153.01]
 
-4. Gesetz vom 21. Januar 1998 über die Berufsbildung und Berufsberatung [BSG 435.11] (BerG):
+4. Gesetz vom 21. Januar 1998 über die Berufsbildung und Berufsberatung [Aufgehoben durch G
+vom 14. 6. 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung, BSG 435.11] (BerG):
 5. Wirtschaftsförderungsgesetz vom 12. März 1997 [BSG 901.1] (WFG):
 Art. 92
 Aufhebung von Erlassen
@@ -1747,8 +1746,8 @@ Folgende Erlasse werden aufgehoben:
 620.0).
 Art. 93
 Inkrafttreten
-
 1 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+
 2 Er kann das Gesetz als Ganzes oder in Teilen zeitlich und nach Organisationseinheiten gestaffelt in
 
 Kraft setzen.
@@ -1783,6 +1782,8 @@ September 2004 in Kraft gesetzt.
 Anhang
 26.3.2002 V
 BAG 03–115, in Kraft am 1. 1. 2004 (Art. 36 und Art 91 Abs. 3) bzw. 1. 1. 2005
-Änderung
+Änderungen
 9.2.2004 G
 über den Grossen Rat, BAG 04–48 (II.), in Kraft am 1. 1. 2005
+4.9.2006 G
+BAG 07–36, in Kraft am 1. 4. 2007
