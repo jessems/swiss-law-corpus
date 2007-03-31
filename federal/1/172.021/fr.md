@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1969/737_757_755"
 title: "Loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)"
 short: "PA"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/737_757_755/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1969-737_757_755-20070101-fr-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/737_757_755/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1969-737_757_755-20070401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la procédure administrative
 
 172.021
 
-du 20 décembre 1968 (Etat le 13 juin 2006)
+du 20 décembre 1968 (Etat le 1er avril 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 103 de la constitution1,2
@@ -166,9 +166,7 @@ e.
 
 la procédure de dédouanement;
 
-e.bis20 la procédure relative aux plaintes portant sur des émissions de
-radio et de télévision déposées devant l’autorité indépendante
-d’examen des plaintes en matière de radio et de télévision;
+e.bis ...20
 f.
 
 la procédure de première instance dans d’autres affaires administratives dont la nature exige qu’elles soient tranchées sur-lechamp par décision immédiatement exécutoire.
@@ -212,9 +210,9 @@ Introduite par le ch. 2 de l’annexe à la LF du 6 oct. 2000 sur la partie gén
 assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
 RS 830.1
 Introduite par l’art. 26 de l’AF du 7 oct. 1983 sur l’autorité indépendante d’examen des
-plaintes en matière de radio-télévision [RO 1984 153]. Nouvelle teneur selon l’art. 75
-ch. 3 de la LF du 21 juin 1991 sur la radio et la télévision, en vigueur depuis le
-1er avril 1992 (RS 784.40).
+plaintes en matière de radio-télévision [RO 1984 153]. Abrogée par le ch. II 1 de l'annexe
+à la LF du 24 mars 2006 sur la radio et la télévision, avec effet au 1er avril 2007
+(RS 784.40).
 
 3
 
@@ -620,8 +618,11 @@ Art. 21a44
 communication
 électronique
 
-1 Les écrits peuvent être communiqués à l’autorité par voie électronique dans le format déterminé par le Conseil fédéral.
+1 Les écrits peuvent être communiqués à l’autorité par voie électroni-
+
+que dans le format déterminé par le Conseil fédéral.
 2 Le document contenant l’ensemble des écrits doit être certifié par la
+
 signature électronique reconnue de la partie ou de son mandataire; un
 écrit particulier doit également comporter cette signature lorsque le
 droit fédéral exige qu’il soit signé.
@@ -658,6 +659,7 @@ fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 Procédure administrative
 
 3 Le délai est observé si, avant son échéance, le système informatique
+
 correspondant à l’adresse électronique de l’autorité confirme la réception des écrits.
 Art. 22
 III. Prolongation
@@ -967,35 +969,46 @@ de la procédure
 1 La procédure est conduite dans l’une des quatre langues officielles;
 en règle générale, il s’agit de la langue dans laquelle les parties ont
 déposé ou déposeraient leurs conclusions.
-2 Dans la procédure de recours, la langue est celle de la décision
-attaquée. Si les parties utilisent une autre langue officielle, celle-ci
-peut être adoptée.
+2 Dans la procédure de recours, la langue est celle de la décision atta-
+
+quée. Si les parties utilisent une autre langue officielle, celle-ci peut
+être adoptée.
 3 Lorsqu’une partie produit des pièces qui ne sont pas rédigées dans
+
 une langue officielle, l’autorité peut, avec l’accord des autres parties,
 renoncer à en exiger la traduction.
 4 Si nécessaire, l’autorité ordonne une traduction.
-Art. 33b55
 
+Art. 33b55
 Hter. Accord
 amiable et
 médiation
 
 1 L’autorité peut suspendre la procédure, avec le consentement des
+
 parties, afin de permettre à celles-ci de se mettre d’accord sur le contenu de la décision. L’accord doit inclure une clause de renonciation des
 parties aux voies de droit ainsi qu’une clause réglant le partage des
 frais.
 2 Afin de favoriser la conclusion d’un accord, l’autorité peut désigner
+
 comme médiateur une personne physique neutre et expérimentée.
-3 Le médiateur est soumis uniquement à la loi et au mandat de
+3 Le
+
+médiateur est soumis uniquement à la loi et au mandat de
 l’autorité. Il peut administrer des preuves; il ne peut procéder à une
 inspection locale, demander une expertise ou entendre des témoins
 qu’après y avoir été habilité par l’autorité.
+
 4 L’autorité fait de l’accord le contenu de sa décision, sauf si l’accord
+
 comporte un vice au sens de l’art. 49.
 5 Si les parties parviennent à un accord, l’autorité ne prélève pas de
+
 frais de procédure. Si elles n’y parviennent pas, l’autorité peut renoncer à leur imposer des débours pour la médiation pour autant que les
 intérêts en cause le justifient.
-6 Chaque partie peut en tout temps demander la reprise de la procédure.
+6 Chaque partie peut en tout temps demander la reprise de la procédu-
+
+re.
 
 54
 55
@@ -1022,11 +1035,11 @@ ont accepté cette forme de communication. La décision comporte une
 signature électronique reconnue. Le Conseil fédéral règle les modalités
 de la notification électronique.56
 2 L’autorité peut notifier oralement aux parties présentes les décisions
+
 incidentes, mais doit les confirmer par écrit si une partie le requiert
 séance tenante; dans ce cas, le délai pour utiliser un moyen de droit ne
 commence à courir qu’à partir de la confirmation écrite.57
 Art. 35
-
 2. Motifs et
 indication
 des voies
@@ -1086,9 +1099,9 @@ Procédure administrative
 
 d.61 lorsque l’identification de toutes les parties exigerait des
 efforts disproportionnés et occasionnerait des frais excessifs.
+Art. 3762
 III. ...
 
-Art. 3762
 Art. 38
 IV. Notification
 irrégulière
@@ -1132,7 +1145,6 @@ de contrainte
 62
 63
 64
-65
 
 16
 
@@ -1153,12 +1165,6 @@ c.
 la poursuite pénale, dans la mesure où une autre loi fédérale le
 prévoit;
 
-d.
-
-la poursuite pénale pour insoumission au sens de l’art. 292 du
-code pénal suisse65 si aucune autre disposition pénale n’est
-applicable.
-
 Introduite par le ch. 3 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
 15 fév. 1992 (RO 1992 288 337 art. 2 al 1 let. b; FF 1991 II 461).
 Abrogé par le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
@@ -1166,11 +1172,16 @@ fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le
 1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
 RS 281.1
-RS 311.0
 
 172.021
 
 Loi fédérale
+
+d.
+
+la poursuite pénale pour insoumission au sens de l’art. 292 du
+code pénal suisse65 si aucune autre disposition pénale n’est
+applicable.
 
 2 Avant de recourir à un moyen de contrainte, l’autorité en menace
 
@@ -1204,13 +1215,6 @@ I. Décisions
 incidentes sur la
 compétence et la
 récusation
-II. Autres
-décisions
-incidentes
-
-66
-67
-68
 
 1 Les décisions incidentes qui sont notifiées séparément et qui portent
 
@@ -1219,19 +1223,20 @@ l’objet d’un recours.
 2 Ces décisions ne peuvent plus être attaquées ultérieurement.
 
 Art. 4668
+II. Autres
+décisions
+incidentes
+
+65
+66
+67
+68
+
 1 Les autres décisions incidentes notifiées séparément peuvent faire
 
 l’objet d’un recours:
-a.
 
-si elles peuvent causer un préjudice irréparable, ou
-
-b.
-
-si l’admission du recours peut conduire immédiatement à une
-décision finale qui permet d’éviter une procédure probatoire
-longue et coûteuse.
-
+RS 311.0
 Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
@@ -1244,6 +1249,16 @@ administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 172.021
 
 Procédure administrative
+
+a.
+
+si elles peuvent causer un préjudice irréparable, ou
+
+b.
+
+si l’admission du recours peut conduire immédiatement à une
+décision finale qui permet d’éviter une procédure probatoire
+longue et coûteuse.
 
 2 Si le recours n’est pas recevable en vertu de l’al. 1 ou qu’il n’a pas
 
@@ -1284,9 +1299,6 @@ décision ou lui a donné des instructions sur le contenu de cette décision, ce
 immédiatement supérieure; son attention doit être attirée sur ce point
 dans l’indication des voies de droit.74
 3 ...75
-4 Les instructions données par une autorité de recours lorsque celle-ci
-
-statue sur l’affaire et la renvoie à l’autorité inférieure ne sont pas assimilables à des instructions au sens de l’al. 2.
 
 69
 70
@@ -1316,6 +1328,9 @@ fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 
 Loi fédérale
 
+4 Les instructions données par une autorité de recours lorsque celle-ci
+
+statue sur l’affaire et la renvoie à l’autorité inférieure ne sont pas assimilables à des instructions au sens de l’al. 2.
 Art. 47a76
 Art. 4877
 D. Qualité
@@ -1369,7 +1384,6 @@ tout temps.
 G. Mémoire
 de recours
 I. ...
-
 76
 
 77
@@ -1835,8 +1849,8 @@ particuliers
 I. ...
 
 Art. 70102
-Art. 71
 
+Art. 71
 II. Dénonciation
 
 1 Chacun peut dénoncer en tout temps à l’autorité de surveillance les
@@ -1861,7 +1875,6 @@ Loi fédérale
 
 Chapitre IV Autorités spéciales103
 Art. 71a et 71d104
-
 A. ...
 
 Art. 72105
@@ -2103,6 +2116,7 @@ C. Entrée
 en vigueur
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
+
 Date de l’entrée en vigueur: 1er octobre 1969118.
 
 Disposition finale de la modification du 18 mars 1994119
