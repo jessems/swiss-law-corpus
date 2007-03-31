@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/108"
 title: "Ordinanza dell' 11 febbraio 2004 sulla circolazione stradale militare (OCSM)"
 short: "OCSM"
 lang: "it"
-version: "2004-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20040301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-108-20040301-it-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-108-20070401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla circolazione stradale militare
 510.710
 
 (OCSM)
-dell’11 febbraio 2004 (Stato 24 febbraio 2004)
+dell’11 febbraio 2004 (Stato 1° aprile 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2, 3, 8, 43, 57, 106 della legge federale del 19 dicembre 19581 sulla
@@ -63,7 +63,7 @@ RS 741.01
 2
 RS 510.10
 3
-Questo cap., al momento dell'elaborazione del progetto, comprendeva 6 articoli.
+Questo cap., al momento dell’elaborazione del progetto, comprendeva 6 articoli.
 
 1
 
@@ -180,54 +180,52 @@ a.
 
 LCStr:
 
-Legge federale del 19 dicembre 19584 sulla circolazione
-stradale;
+Legge federale del 19 dicembre 1958 sulla circolazione stradale;
 
 b.
 
 SDR:
 
-Ordinanza del 29 novembre 20025 concernente il trasporto di
+Ordinanza del 29 novembre 20024 concernente il trasporto di
 merci pericolose su strada;
 
 c.
 
 ADR:
 
-Accordo europeo del 30 settembre 19576 relativo al trasporto
+Accordo europeo del 30 settembre 19575 relativo al trasporto
 internazionale su strada delle merci pericolose;
 
 d.
 
 LM:
 
-Legge militare del 3 febbraio 19957;
+Legge militare del 3 febbraio 1995;
 
 e.
 
 CPM:
 
-Codice penale militare del 13 giugno 19278;
+Codice penale militare del 13 giugno 19276;
 
 f.
 
 LStup:
 
-Legge federale del 3 ottobre 19519 sugli stupefacenti e sulle
+Legge federale del 3 ottobre 19517 sugli stupefacenti e sulle
 sostanze psicotrope;
 
 g.
 
 OAE:
 
-Ordinanza del 29 novembre 199510 concernente l’amministrazione dell’esercito;
+Ordinanza del 29 novembre 19958 concernente l’amministrazione dell’esercito;
 
 h.
 
 OETV:
 
-Ordinanza del 19 giugno 199511 concernente le esigenze
-tecniche per i veicoli stradali.
+Ordinanza del 19 giugno 19959 concernente le esigenze tecniche per i veicoli stradali.
 
 Capitolo 2: Provvedimenti di circolazione
 Sezione 1: Provvedimenti per la circolazione stradale civile
@@ -243,16 +241,6 @@ strade pubbliche, eccettuate le autostrade e le semiautostrade.
 2 La polizia militare può inoltre ordinare provvedimenti di circolazione in occasione
 
 di spostamenti:
-
-4
-5
-6
-7
-8
-9
-10
-11
-
 a.
 
 su autostrade e semiautostrade;
@@ -265,10 +253,21 @@ c.
 
 di veicoli e di trasporti speciali.
 
-RS 741.01
+Art. 8
+
+Consultazione delle autorità civili
+
+Prima dell’esecuzione dei provvedimenti di circolazione, gli organi che dispongono
+tali provvedimenti consultano le autorità civili competenti dei Cantoni e dei Comuni.
+4
+5
+6
+7
+8
+9
+
 RS 741.621
 RS 0.741.621
-RS 510.10
 RS 321.0
 RS 812.121
 RS 510.301
@@ -277,15 +276,9 @@ RS 741.41
 3
 
 510.710
-Art. 8
+Art. 9
 
 Organizzazione e amministrazione
-
-Consultazione delle autorità civili
-
-Prima dell’esecuzione dei provvedimenti di circolazione, gli organi che dispongono
-tali provvedimenti consultano le autorità civili competenti dei Cantoni e dei Comuni.
-Art. 9
 
 Segnaletica, segni e istruzioni
 
@@ -328,12 +321,6 @@ dall’UCNEs.
 circolazione pubblica, la relativa decisione deve essere pubblicata nel Foglio federale e nel Foglio ufficiale cantonale. Sono fatte salve le disposizioni concernenti la
 tutela del segreto.
 
-4
-
-Circolazione stradale militare
-
-510.710
-
 Sezione 2: Provvedimenti per la circolazione stradale militare
 Art. 13
 
@@ -346,7 +333,13 @@ circolazione in generale.
 2 Il segnale civile di prescrizione «Larghezza massima 2,3 m» non si applica ai
 
 veicoli militari.
+4
+
+Circolazione stradale militare
+
 Art. 14
+
+510.710
 
 Competenza per i provvedimenti di circolazione temporanei
 
@@ -390,12 +383,6 @@ misure di sicurezza necessarie. Se le circostanze non lo consentono, gli ufficia
 della circolazione e dei trasporti o i comandanti di truppa possono rinunciare alla
 consultazione preliminare.
 
-5
-
-510.710
-
-Organizzazione e amministrazione
-
 2 L’UCNEs consulta l’USTRA prima di concedere deroghe a divieti riguardanti
 
 veicoli con carichi pericolosi o suscettibili d’inquinare le acque.
@@ -405,6 +392,12 @@ Segnaletica stradale militare
 
 I segnali stradali militari (gialli e neri) sono rivolti a tutti i conducenti di veicoli
 militari. Essi hanno la priorità sui segnali civili.
+
+5
+
+510.710
+
+Organizzazione e amministrazione
 
 Capitolo 3: Autorizzazioni a condurre militari
 Sezione 1: Disposizioni generali
@@ -442,8 +435,6 @@ Categorie di autorizzazioni a condurre
 
 1 L’autorizzazione a condurre è rilasciata per le seguenti categorie principali:
 Codice
-
-6
 
 a.
 
@@ -493,11 +484,9 @@ rimorchi.
 
 E
 
-Circolazione stradale militare
-
-510.710
-
 2 L’UCNEs può:
+
+6
 
 a.
 
@@ -508,7 +497,11 @@ b.
 estendere o limitare le autorizzazioni a condurre a determinate categorie o
 tipi di veicoli.
 
+Circolazione stradale militare
+
 Art. 20
+
+510.710
 
 Controllo dell’istruzione
 
@@ -524,7 +517,7 @@ Autobus e autogrù
 i militari trasportati siano in servizio di truppa con diritto al soldo.
 2 I conducenti di autogrù immatricolate militarmente non necessitano di una patente
 
-di gruista della categoria A ai sensi dell’ordinanza sulle gru del 27 settembre 199912.
+di gruista della categoria A ai sensi dell’ordinanza sulle gru del 27 settembre 199910.
 Art. 22
 
 Trasporti eseguiti da civili a favore della truppa
@@ -571,21 +564,20 @@ Esame d’idoneità
 1 Per condurre motociclette e veicoli con un peso superiore a 7,5 t è necessario
 
 superare l’esame d’idoneità A. Per condurre tutti i rimanenti veicoli, eccettuate le
-12
+automobili non fuoristrada fino a un peso totale massimo di 3,5 t, è necessario
+superare l’esame d’idoneità B.
+2 La FOA log 2 stabilisce i contenuti e le esigenze dell’esame d’idoneità.
+
+10
 
 RS 832.312.15
 
 7
 
 510.710
+Art. 25
 
 Organizzazione e amministrazione
-
-automobili non fuoristrada fino a un peso totale massimo di 3,5 t, è necessario
-superare l’esame d’idoneità B.
-2 La FOA log 2 stabilisce i contenuti e le esigenze dell’esame d’idoneità.
-
-Art. 25
 
 Licenza di condurre civile
 
@@ -635,20 +627,20 @@ fino al momento in cui il conducente è pronto a superare l’esame. A partire d
 momento, i periti della circolazione militare della pertinente categoria possono
 iscrivere nel controllo dell’istruzione per conducenti l’autorizzazione a effettuare
 trasporti di persone.
-
-8
-
-Circolazione stradale militare
-
 Art. 29
-
-510.710
 
 Periti della circolazione militare
 
 1 Chi procede a un esame militare di conducente deve essere titolare della pertinente
 
 licenza di perito della circolazione militare.
+
+8
+
+Circolazione stradale militare
+
+510.710
+
 2 L’UCNEs emana, d’intesa con l’USTRA, istruzioni concernenti l’istruzione e il
 
 perfezionamento nonché gli esami dei periti della circolazione militare e organizza
@@ -665,9 +657,9 @@ d’esame delle singole categorie nonché il relativo equipaggiamento.
 
 Sezione 3: Esame di conducente
 Art. 31
-1 Sulla base dell’ordinanza del 27 ottobre 197613 sull’ammissione alla circolazione
+1 Sulla base dell’ordinanza del 27 ottobre 197611 sull’ammissione alla circolazione
 
-di persone e veicoli (Ordinanza sull’ammissione alla circolazione (OAC), l’UCNEs
+di persone e veicoli (Ordinanza sull’ammissione alla circolazione, OAC), l’UCNEs
 stabilisce, d’intesa con l’USTRA, le esigenze dell’esame teorico e pratico.
 2 Gli esami di conducente sono svolti da periti della circolazione militare.
 Quest’ultimi sono nominati dall’UCNEs d’intesa con la FOA log 2.
@@ -684,7 +676,7 @@ pratico di conducente, il conducente è trasferito a un’altra funzione o è is
 un’altra categoria. Dopo il terzo insuccesso all’esame teorico di conducente, il
 conducente è trasferito a un’altra funzione.
 
-13
+11
 
 RS 741.51
 
@@ -811,10 +803,10 @@ Art. 39
 
 Principio
 
-L’UCNEs, d’intesa con l’USTRA, può, in singoli casi motivati, ordinare per i veicoli militari deroghe all’ OETV14 nonché alle prescrizioni concernenti le dimensioni e
+L’UCNEs, d’intesa con l’USTRA, può, in singoli casi motivati, ordinare per i veicoli militari deroghe all’ OETV12 nonché alle prescrizioni concernenti le dimensioni e
 il peso dei veicoli e del loro carico.
 
-14
+12
 
 RS 741.41
 
@@ -843,12 +835,12 @@ costruzione, l’equipaggiamento, le dimensioni e il peso dei veicoli (potenza d
 motore, valori limite di fumo, gas di scarico o rumore ecc.) valevoli all’atto del
 rilascio dell’approvazione del tipo del pertinente veicolo sono pure applicabili ai
 veicoli militari dello stesso tipo messi in circolazione per la prima volta ulteriormente.
-2 Le prescrizioni dell’ADR15 e della SDR16, riguardanti la costruzione e l’equipaggiamento di veicoli, non sono applicabili ai veicoli militari per il traffico di collettame che sono stati messi in circolazione prima del 1º gennaio 2000 e il cui uso rientra
+2 Le prescrizioni dell’ADR13 e della SDR14, riguardanti la costruzione e l’equipaggiamento di veicoli, non sono applicabili ai veicoli militari per il traffico di collettame che sono stati messi in circolazione prima del 1º gennaio 2000 e il cui uso rientra
 nel campo d’applicazione della presente ordinanza. Esse sono tuttavia applicabili ai
 veicoli provvisti di cisterne fisse o batterie di recipienti. Le eccezioni sono indicate
 nell’allegato 1.
 3 I veicoli blindati ruotati o cingolati muniti di un impianto antincendio di bordo o di
-un estintore di almeno 2,5 chilogrammi sono esentati dall’obbligo di essere equipaggiati con estintori ai sensi dell’articolo 114 OETV17.
+un estintore di almeno 2,5 chilogrammi sono esentati dall’obbligo di essere equipaggiati con estintori ai sensi dell’articolo 114 OETV15.
 4 Gli intervalli degli esami periodici dei veicoli militari sono stabiliti dall’UCNEs.
 
 Art. 42
@@ -872,9 +864,9 @@ l’indicazione della formazione.
 dei veicoli militari loro consegnati. In casi motivati, l’UCNEs può rinunciare, per 30
 giorni al massimo, a un’immatricolazione con targhe di controllo civili.
 
+13
+14
 15
-16
-17
 
 12
 
@@ -958,7 +950,7 @@ prestare soccorso nonché nel quadro di impieghi della truppa autorizzati confor
 
 Organizzazione e amministrazione
 
-mente all’ordinanza dell’8 dicembre 199718 concernente l’impiego di mezzi militari
+mente all’ordinanza dell’8 dicembre 199716 concernente l’impiego di mezzi militari
 a favore di attività civili e attività fuori del servizio (OIMC).
 Art. 48
 
@@ -974,7 +966,7 @@ Uso di veicoli civili per ragioni di servizio
 1 In casi particolari, può essere autorizzata l’utilizzazione temporanea, in servizio
 
 militare, di automobili civili. A tali automobili civili si applicano per il rimanente gli
-articoli 144 segg. OAE19.
+articoli 144 segg. OAE17.
 2 Le limitazioni prescritte per l’uso di veicoli da lavoro civili e di veicoli agricoli
 civili non sono valevoli quando tali veicoli sono impiegati dalla truppa.
 
@@ -1010,8 +1002,8 @@ sportelli chiusi, visori notturni e intensificatori della luce residua, possono 
 trasportati militari soltanto se sono state adottate le misure di sicurezza di cui
 all’articolo 67.
 
-18
-19
+16
+17
 
 14
 
@@ -1077,16 +1069,9 @@ Obbligo dell’autorizzazione
 1 Le corse con veicoli militari speciali e trasporti speciali fuori dei perimetri delle
 
 caserme, delle piazze d’esercitazione e simili possono essere effettuate senza autorizzazione se non sono superati le dimensioni e i limiti di peso seguenti:
-
 a.
 
 una lunghezza di 30 m;
-
-15
-
-510.710
-
-Organizzazione e amministrazione
 
 b.
 
@@ -1097,6 +1082,11 @@ punto di rotazione dell’asse posteriore;
 c.
 
 una larghezza di 3 m;
+15
+
+510.710
+
+Organizzazione e amministrazione
 
 d.
 
@@ -1153,9 +1143,6 @@ dell’UCNEs. Quest’ultimo consulta le autorità civili competenti e decide le
 2 Tranne che sulle semiautostrade e autostrade, possono circolare senza autorizza-
 
 zione:
-
-16
-
 a.
 
 i carri armati di ricupero, per prestare soccorso;
@@ -1173,11 +1160,7 @@ d.
 tutti i veicoli cingolati sulle strade della categoria P1 menzionate nelle carte
 stradali per carri armati.
 
-Circolazione stradale militare
-
 Art. 57
-
-510.710
 
 Misure di sicurezza in caso di corse con veicoli cingolati
 
@@ -1188,6 +1171,13 @@ deve essere riconosciuto immediatamente prima della corsa.
 2 Durante la corsa, la distanza tra i veicoli cingolati deve essere di almeno 50 metri,
 
 tranne durante le esercitazioni tattiche sul terreno.
+
+16
+
+Circolazione stradale militare
+
+510.710
+
 3 Gli equipaggi dei veicoli cingolati possono concedere agli altri utenti della strada il
 
 permesso di sorpassare soltanto nei casi in cui tale manovra è consentita dalle norme
@@ -1222,20 +1212,10 @@ al trasporto di merci pericolose soltanto i conducenti di veicoli delle categori
 930E che trasportano merci pericolose al di sopra del limite libero su o in veicoli
 conformi alla SDR/ADR. I conducenti delle rimanenti categorie non devono essere
 titolari di un certificato SDR/ADR per trasporti di merci pericolose. Essi ricevono
-tuttavia un’istruzione conformemente alle prescrizioni dell’ADR20.
+tuttavia un’istruzione conformemente alle prescrizioni dell’ADR18.
 3 Il certificato SDR/ADR concernente l’istruzione di conducenti per il trasporto di
 
 merci pericolose è rilasciato dall’UCNEs.
-
-20
-
-RS 0.741.621
-
-17
-
-510.710
-
-Organizzazione e amministrazione
 
 Sezione 6: Norme per la circolazione dei veicoli
 Sezione 1: Idoneità alla guida
@@ -1250,7 +1230,16 @@ inabile alla guida. L’inabilità alla guida è considerata in ogni caso provat
 conducente contravviene alle prescrizioni degli articoli 60 a 63.
 2 I superiori sorvegliano di massima l’idoneità dei conducenti alla guida.
 
+18
+
+RS 0.741.621
+
+17
+
+510.710
 Art. 61
+
+Organizzazione e amministrazione
 
 Durata del riposo e della guida
 
@@ -1287,20 +1276,10 @@ truppa deve astenersi dal consumo di bevande alcoliche nelle sei ore che precedo
 la corsa.
 2 L’inidoneità alla guida è considerata in ogni caso provata se il conducente ha
 
-consumato droghe o altre sostanze ai sensi della LStup21.
+consumato droghe o altre sostanze ai sensi della LStup19.
 3 Il conducente annuncia immediatamente al medico di truppa il consumo di medi-
 
 camenti e di altre sostanze che possono pregiudicare l’idoneità alla guida e informa
-21
-
-18
-
-RS 812.121 (art. 1, 3, 7, 8)
-
-Circolazione stradale militare
-
-510.710
-
 il superiore riguardo alle restrizioni all’idoneità alla guida. In tal caso il conducente
 non è autorizzato a mettersi alla guida di un veicolo.
 
@@ -1312,6 +1291,17 @@ Deroghe al diritto civile
 1 Per la circolazione stradale militare si applicano le norme della circolazione civile,
 
 sempre che la presente ordinanza non preveda deroghe o disposizioni complementari.
+
+19
+
+18
+
+RS 812.121 (art. 1, 3, 7, 8)
+
+Circolazione stradale militare
+
+510.710
+
 2 Le deroghe alle norme della circolazione civile possono essere ammesse soltanto
 
 quando le necessità militari lo esigono e sono stati presi le misure di sicurezza
@@ -1367,13 +1357,6 @@ di 50 m.
 2 Le soste di formazioni di veicoli sulle strade principali e secondarie sono consenti-
 
 te soltanto quando non esistono altre possibilità e se si provvede a un disciplinamento della circolazione e una segnaletica sufficienti.
-
-19
-
-510.710
-
-Organizzazione e amministrazione
-
 3 Il pubblico deve essere informato tempestivamente per il tramite dei mezzi di
 
 comunicazione di massa in merito agli spostamenti di grosse formazioni di veicoli
@@ -1388,6 +1371,12 @@ Illuminazione
 1 Di giorno i veicoli militari circolano con i fari a luce anabbagliante o le luci di
 
 circolazione diurna.
+19
+
+510.710
+
+Organizzazione e amministrazione
+
 2 Di notte i veicoli militari possono circolare senza luci soltanto dove non è ammessa
 
 la circolazione civile e se sono state adottate le necessarie misure di sicurezza.
@@ -1426,12 +1415,6 @@ portano le fasce riflettenti da applicare agli scarponi.
 strade pubbliche sono segnalate almeno all’inizio e alla fine con un’adeguata fonte
 luminosa anabbagliante (pila tascabile, torcia elettrica ecc.).
 
-20
-
-Circolazione stradale militare
-
-510.710
-
 Sezione 4: Lavori sulle strade
 Art. 73
 
@@ -1446,7 +1429,14 @@ deve essere disciplinata conformemente all’articolo 9.
 to retroriflettente e due gambali alti riflettenti, gli organi addetti al disciplinamento
 della circolazione sono inoltre equipaggiati di guanti bianchi con maniche o di
 soprammaniche e, di notte, con torce elettriche.
+
+20
+
+Circolazione stradale militare
+
 Art. 74
+
+510.710
 
 Posa di linee telefoniche e di condotte dell’acqua
 
@@ -1487,13 +1477,6 @@ Polizia militare
 1 La polizia militare provvede in generale alla sicurezza della circolazione stradale
 
 militare. Essa è segnatamente competente per:
-
-21
-
-510.710
-
-Organizzazione e amministrazione
-
 a.
 
 l’esecuzione di controlli in materia di polizia della circolazione;
@@ -1519,6 +1502,13 @@ Annunci
 
 Gli organi di polizia annunciano le infrazioni alle prescrizioni in materia di circolazione stradale commesse da utenti militari della strada al comandante della persona
 colpevole.
+
+21
+
+510.710
+
+Organizzazione e amministrazione
+
 Art. 78
 
 Constatazione dell’inidoneità alla guida, prelievi di sangue e delle
@@ -1550,14 +1540,7 @@ del veicolo.
 3 Prima della riutilizzazione dei veicolo, ma al più tardi dopo 48 ore, la truppa è
 
 responsabile del montaggio di un nuovo supporto di dati.
-
-22
-
-Circolazione stradale militare
-
 Art. 80
-
-510.710
 
 Ricorso al giudice istruttore militare e alla polizia
 
@@ -1579,6 +1562,12 @@ Responsabilità della Confederazione e partecipazione alle spese
 1 La Confederazione risponde conformemente all’articolo 58 LCStr e agli articoli
 
 135 segg. LM per i danni causati con veicoli militari.
+22
+
+Circolazione stradale militare
+
+510.710
+
 2 La liquidazione dei danni avviene esclusivamente per il tramite del Centro danni
 
 DDPS. Sono fatte salve le regolamentazioni contrattuali convenute con le assicurazioni.
@@ -1610,13 +1599,6 @@ ruotati o a oltre 2000 franchi nel caso di veicoli cingolati.
 3 Non è soggetto all’obbligo d’annuncio un danno a veicoli militari e a veicoli priva-
 
 ti utilizzati per ragioni di servizio, se la riparazione non supera l’importo di 1000
-
-23
-
-510.710
-
-Organizzazione e amministrazione
-
 franchi nel caso di veicoli ruotati o 2000 franchi nel caso di veicoli cingolati (danni
 di lieve entità).
 4 Gli incidenti, compresi i danni di lieve entità, sono in ogni caso soggetti all’obbligo
@@ -1654,8 +1636,12 @@ b.
 
 una copia al giudice istruttore militare competente nel caso sia ordinata
 l’assunzione preliminare delle prove o l’istruzione preparatoria;
+23
 
+510.710
 c.
+
+Organizzazione e amministrazione
 
 una copia all’Ufficio federale dell’assicurazione militare, se vi sono stati militari feriti o morti.
 
@@ -1684,14 +1670,7 @@ In caso di incidenti della circolazione con veicoli privati utilizzati per ragio
 servizio, occorre spedire il pertinente modulo entro cinque giorni al Centro danni
 DDPS. Inoltre, occorre informare in merito all’incidente o al danno la propria assicurazione di responsabilità civile per l’autoveicolo e l’eventuale assicurazione casco
 parziale o totale.
-
-24
-
-Circolazione stradale militare
-
 Art. 87
-
-510.710
 
 Riparazione
 
@@ -1713,21 +1692,28 @@ Esecuzione e applicazione della presente ordinanza
 La BLEs emana le istruzioni necessarie per l’esecuzione della presente ordinanza.
 Se hanno ripercussioni sulla circolazione civile, essa richiede il consenso
 dell’USTRA.
+
+24
+
+Circolazione stradale militare
+
 Art. 89
+
+510.710
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 17 agosto 199422 sulla circolazione stradale militare (OCSM) è
+L’ordinanza del 17 agosto 199420 sulla circolazione stradale militare (OCSM) è
 abrogata.
 Art. 90
 
 Modifica del diritto vigente
 
 Le ordinanze qui appresso sono modificate come segue:
-1. Odinanza del 5 settembre 197923 sulla segnaletica stradale (OSStr)
+1. Odinanza del 5 settembre 197921 sulla segnaletica stradale (OSStr)
 Art. 101 cpv. 8 primo periodo
 ...
-2. Ordinanza sull’ammissione alla circolazione del 27 ottobre 197624
+2. Ordinanza sull’ammissione alla circolazione del 27 ottobre 197622
 Art. 130 cpv. 1 secondo periodo
 …
 Art. 91
@@ -1738,23 +1724,9 @@ Disposizioni transitorie
 2 Tutti i veicoli blindati ruotati dell’esercito sono equipaggiati con un registratore di
 
 fine percorso e/o un odocronografo entro il 31 dicembre 2010.
-22
-23
-24
-
-[RU 1994 2211, 1996 158, 1997 2779 II 29, 1998 1796 art. 1 n. 1]
-RS 741.21. La modificazione qui appresso é stata inserita nell'O menzionata.
-RS 741.51. La modificazione qui appresso é stata inserita nell'O menzionata.
-
-25
-
-510.710
-
-Organizzazione e amministrazione
-
 3 I veicoli militari messi in circolazione prima del 1° gennaio 2000 non necessitano
 
-di alcun certificato d’ammissione conformemente all’ADR25, allegato B, capitolo
+di alcun certificato d’ammissione conformemente all’ADR23, allegato B, capitolo
 9.1 per il traffico di collettame nell’ambito del trasporti di merci pericolose.
 4 Salvo specificazione contraria nella licenza di circolazione, i veicoli militari con
 
@@ -1773,38 +1745,42 @@ anteriore mantengono la loro validità.
 lazione, sempre che i veicoli trattori ammessi e la velocità massima consentita siano
 indicati su un pannello applicato al rimorchio. La licenza è depositata presso il
 fornitore del rimorchio.
+
+20
+21
+22
+23
+
+[RU 1994 2211, 1996 158, 1997 2779 II 29, 1998 1796 art. 1 n. 1]
+RS 741.21. La modific qui appresso é inserita nell’O menzionata.
+RS 741.51. La modifica qui appresso é inserita nell’O menzionata.
+RS 0.741.621
+
+25
+
+510.710
 Art. 92
+
+Organizzazione e amministrazione
 
 Entrata in vigore
 
 La presente ordinanza entra il vigore il 1° marzo 2004.
 
-25
-
 26
 
-RS 0.741.621
+510.710
+Allegato 124
+(art. 41 cpv. 2, 58)
 
-Le disposizioni degli allegati 1 e 2 si applicano ai trasporti in seno alla truppa, ai trasporti eseguiti dalla truppa a favore degli
-esercizi logistici dell’esercito e ai trasporti in seno agli esercizi logistici dell’esercito eseguiti dalla BLEs. I trasporti eseguiti da
-fornitori civili di prestazioni sono assolutamente esclusi dalle disposizioni del presente allegato.
+Se sono trasportate merci pericolose non menzionate nell'allegato 2, si applica l’SDR/ADR (RS 741.621).
 
-Le merci della classe 1 che servono all’utilizzazione delle armi di bordo del veicolo sono considerate parte integrante del sistema
-d’arma e non sottostanno alle disposizioni degli allegati 1 e 2. Ciò vale anche per le merci della classe 1 di cui l’equipaggio del
-veicolo e i passeggeri sono equipaggiati in funzione dell’impiego.
-
-Se sono trasportate merci pericolose non menzionate nella tabella 10C dell’allegato 2, si applica l’SDR/ADR.
-
-I veicoli militari con cisterne fisse o mobili sono soggetti all’SDR/ADR.
+I veicoli militari con cisterne fisse (veicoli cisterna), cisterne smontabili, contenitori-cisterna, casse mobili cisterna, cisterne mobili
+nonché veicoli batteria e contenitori per gas ad elementi multipli (CGEM) sono soggetti all’SDR/ADR.
 
 L’Ufficio della circolazione e della navigazione dell’esercito (UCNEs) può, con il consenso dell’Ufficio federale delle strade,
-autorizzare deroghe, segnatamente alle prescrizioni concernenti il modo di trasportare la merce, i veicoli da utilizzare e la marcatura dei colli, dei contenitori, dei veicoli e dei gruppi elettrogeni.
-
-Esenzioni relative alla natura dell’operazione di trasporto
-
-Le disposizioni degli allegati 1 e 2 non si applicano:
-– ai trasporti di macchinari o dispositivi che possono contenere merci pericolose nel loro interno o nei loro circuiti di funzionamento, a condizione che siano adottate misure per impedire fughe del contenuto in condizioni di trasporto normali;
-– ai trasporti di emergenza destinati a salvare vite umane o a proteggere l’ambiente, a condizione che siano adottate tutte le misure necessarie a effettuare questi trasporti in tutta sicurezza.
+autorizzare deroghe, segnatamente alle prescrizioni concernenti le modalità di trasporto della merce, i veicoli da utilizzare e la
+marcatura dei colli, dei contenitori, dei veicoli e dei gruppi elettrogeni.
 
 1102
 
@@ -1814,514 +1790,597 @@ Le disposizioni degli allegati 1 e 2 non si applicano:
 
 1105
 
-1106
-
-1200
-
-1201
-
 27
 
-Campo d’applicazione e applicabilità
+Nuovo testo giusta il n. I dell’O del DDPS del 16 mar. 2007 (RU 2007 1081).
 
-La classificazione e il trasporto di merci pericolose si fondano di principio sulla SDR (stato il 24 dicembre 2002/RS 741.621).
+Le disposizioni degli allegati 1 e 2 non si applicano ai trasporti eseguiti da fornitori civili di prestazioni o nel quadro di attività
+fuori del servizio.
 
 1101
 
-Allegato 1
-(art. 41 cpv. 2, 58)
+24
 
-510.710
+Campo d’applicazione e applicabilità
+
+La classificazione e il trasporto di merci pericolose si fondano di principio sull’ordinanza del 29 novembre 2002 concernente il
+trasporto di merci pericolose su strada (SDR; RS 741.621).
 
 1100
 
 Parte 1
-Disposizioni generali
+Disposizioni generali concernenti il campo d’applicazione e restrizioni supplementari al trasporto
+
+Trasporto di merci pericolose: Disposizioni generali
 
 Circolazione stradale militare
 
-Esenzioni relative alle quantità trasportate per unità di trasporto
+28
 
-Salvo indicazione contraria, nella tabella 10C dell’allegato 2 sono utilizzate le seguenti unità di misura:
-– per gli oggetti, la massa lorda in kg (per gli oggetti della classe 1: la massa netta in kg della materia esplosiva);
-– per le materie solide, i gas liquefatti, i gas liquefatti refrigerati e i gas disciolti sotto pressione: la massa netta in kg;
-– per le materie liquide e i gas compressi, la capacità nominale (volume nominale) del recipiente in litri.
+carburante in serbatoi di veicoli, macchine da cantiere o altri mezzi di trasporto (quali le imbarcazioni) trasportati come
+carico, se il carburante è destinato alla loro propulsione o al funzionamento di uno dei loro equipaggiamenti, nonché del
+relativo carburante di riserva in recipienti portatili (quali le taniche) fissati agli appositi equipaggiamenti.
 
-Quando nella medesima unità di trasporto sono trasportate merci pericolose, la somma delle quantità di materie e di oggetti, moltiplicata per il rispettivo fattore della merce pericolosa menzionato nella colonna 8 della tabella 10C dell’allegato 2, non deve superare il valore 1000 (limite libero).
-
-Quando non sono superati i valori calcolati conformemente al numero 1502, le merci pericolose possono essere trasportate in colli
-nella medesima unità di trasporto, senza che si debbano applicare le seguenti disposizioni del presente allegato:
-– numeri 8103, 8104, 8105, 8109 e 8201;
-– parte 9.
+b.
 
 1401
 
-1500
+carburante che serve alla propulsione del veicolo o al funzionamento dei suoi equipaggiamenti, segnatamente in recipienti
+di carburante di riserva portatili (taniche) fissati sull’unità di trasporto agli appositi equipaggiamenti;
 
-1501
-
-1502
-
-1503
-
-28
-
-Esenzione relativa al trasporto di carburanti liquidi
+Esenzioni relative al trasporto di carburanti liquidi
 
 Le disposizioni degli allegati 1 e 2 non si applicano ai trasporti di:
-– carburante che serve alla propulsione del veicolo o al funzionamento dei suoi equipaggiamenti;
-– carburante in recipienti di carburante di riserva portatili (quali le taniche) fissati agli appositi equipaggiamenti. La quantità
-totale del carburante di riserva non può superare gli 80 litri per unità di trasporto;
-– carburante in serbatoi di veicoli, macchine da cantiere o altri mezzi di trasporto (quali le imbarcazioni) trasportati come carico, se il carburante è destinato alla loro propulsione o al funzionamento di uno dei loro equipaggiamenti.
 
 1400
 
-Esenzione relativa al trasporto di gas
+a.
+
+Esenzioni relative al trasporto di gas
+
+ai trasporti di merci della classe 1 di cui sono equipaggiati l’equipaggio del veicolo e i passeggeri.
+
+d.
 
 Le disposizioni degli allegati 1 e 2 non si applicano al trasporto di gas negli equipaggiamenti del veicolo o della sua soprastruttura.
 
+ai trasporti di merci della classe 1 che sono considerate parte integrante del sistema d’arma e che servono all’impiego delle
+armi di bordo;
+
+c.
+
 1301
 
-510.710
+ai trasporti di emergenza destinati a salvare vite umane o a proteggere l’ambiente, a condizione che siano adottate tutte le
+misure necessarie a effettuare questi trasporti in tutta sicurezza;
+
+b.
 
 1300
 
-Organizzazione e amministrazione
+ai trasporti di macchinari o dispositivi non ulteriormente precisati nell’allegato A dell’ADR che possono contenere merci
+pericolose nel loro interno o nei loro circuiti di funzionamento, a condizione che siano adottate misure per impedire fughe
+del contenuto in condizioni di trasporto normali;
 
-Dopo aver consultato le autorità civili competenti, l’UCNEs può rilasciare un’autorizzazione unica per attraversare una galleria
-con merci pericolose che eccedono i limiti prescritti.
-
-Il conducente del veicolo deve portare con sé l’autorizzazione rilasciata dall’UCNEs dal luogo di carico fino al luogo di destinazione.
-
-1603
-
-1604
-
-29
-
-26
-27
-
-Vedere la tabella 10C nella parte 10 dell’allegato 2.
-
-Parte 3
-Lista delle merci pericolose e delle disposizioni speciali
-
-La classificazione delle merci pericolose (attribuzione del numero UN) si fonda sull’Accordo europeo relativo al trasporto internazionale su strada delle merci pericolose (ADR)27.
-
-RS 741.21
-RS 0.741.621
-
-3100
-
-2100
-
-Per determinate gallerie e tratti stradali sono in vigore restrizioni particolari per quanto riguarda il trasporto di merci pericolose. I
-dettagli sono disciplinati dalle tabelle della parte 10 degli allegati 1 e 2.
-
-1602
-
-Parte 2
-Classificazione
-
-Restrizioni al trasporto emanate dalle autorità competenti
-
-Nelle gallerie contrassegnate con il segnale «Galleria» (4.07; art. 45 cpv. 3 OSStr26), i veicoli che trasportano merci pericolose
-oltre il limite libero possono circolare soltanto sulla corsia di destra.
-
-1601
+1201
 
 510.710
 
+a.
+
+Esenzioni relative alla natura dell’operazione di trasporto
+
+Le disposizioni degli allegati 1 e 2 non si applicano:
+
+1200
+
+Organizzazione e amministrazione
+
+Nelle gallerie contrassegnate con il segnale «Galleria» (4.07; art. 45 cpv. 3 OSStr – RS 741.21), i veicoli che trasportano merci
+pericolose oltre il limite libero possono circolare soltanto sulla corsia di destra.
+
+Per determinate gallerie e tratti stradali sono in vigore restrizioni particolari per quanto riguarda il trasporto di merci pericolose. I
+dettagli sono disciplinati dalle tabelle degli allegati 1 e 2.
+
+Le merci pericolose trasportate alle condizioni di esenzione di cui ai numeri 1501–1504 sono soggette, nelle gallerie secondo la
+tabella 10B, alle medesime restrizioni per unità di trasporto previste per le merci non esenti. Sono esentati da questa restrizione i
+trasporti secondo i numeri 1201 lettera b e 1401 lettera a.
+
+1601
+
+1602
+
+1603
+
+29
+
+Restrizioni al trasporto emanate dalle autorità competenti
+
 1600
+
+numeri 8103, 8104, 8105, 8109 e 8201;
+
+parte 9.
+
+b.
+
+Quando non sono superati i valori calcolati conformemente al numero 1502, le merci pericolose possono essere trasportate in colli
+nella medesima unità di trasporto, senza che si debbano applicare le seguenti disposizioni del presente allegato:
+
+1504
+
+a.
+
+Le merci pericolose esenti giusta i numeri 1200–1401 non sono considerate nel calcolo di cui al numero 1502.
+
+1503
+
+per le materie liquide e i gas compressi: la capacità nominale (volume nominale) del recipiente in litri.
+
+Quando nella medesima unità di trasporto sono trasportate merci pericolose, la somma delle quantità di materie e di oggetti, moltiplicata per il rispettivo fattore della merce pericolosa menzionato nella colonna 8 dell'allegato 2, non deve superare 1000 kg (limite
+libero).
+
+per le materie solide, i gas liquefatti, i gas liquefatti refrigerati e i gas disciolti sotto pressione: la massa netta in kg;
+
+b.
+
+c.
+
+510.710
+
+1502
+
+per gli oggetti: la massa lorda in kg; per gli oggetti della classe 1: la massa netta in kg della materia esplosiva;
+
+Salvo indicazione contraria, nell’allegato 2 sono utilizzate le seguenti unità di misura:
+
+1501
+
+a.
+
+Esenzioni relative alle quantità trasportate per unità di trasporto
+
+1500
 
 Circolazione stradale militare
 
 30
 
-5400
+3100
 
-Nell’esercito, le merci della classe 1 possono essere contrassegnate con le etichette di pericolo seguenti:
+2100
 
-5300
+1606
 
-L’etichettatura civile di merci pericolose della classe 1 conformemente al capitolo 5.2 SDR/ADR è pure ammessa nell’esercito.
+In tutti gli altri casi, segnatamente se il materiale è menzionato con la specificazione dei nuclidi in una licenza per l’impiego di radiazioni ionizzanti dell’UFSP, devono imperativamente essere osservate le disposizioni dell’SDR/ADR concernenti
+la classe 7. I trasporti di tale natura devono essere annunciati all’UCNEs con almeno 10 giorni di anticipo.
 
-1.2H
+b.
 
-per il gruppo di compatibilità B delle divisioni 1.1 e 1.2;
-per i gruppi di compatibilità C, D, E, G della divisione 1.1;
-per i gruppi di compatibilità C, D, E, G delle divisioni 1.2 e 1.4, i gruppi di compatibilità C e G della divisione 1.3 e il
-gruppo di compatibilità S della divisione 1.4;
-per il gruppo di compatibilità H delle divisioni 1.2 e 1.3.
+Le merci pericolose sono menzionate nell'allegato 2 unitamente alle pertinenti disposizioni speciali.
 
-Sono dispensate dall’etichettatura le taniche di carburante, i recipienti di latta, di alluminio o di materiale sintetico, le cassette e le
-casse da trasporto nonché le munizioni nell’imballaggio originale.
+Parte 3
+Lista delle merci pericolose e delle disposizioni speciali
 
-5200
+La classificazione delle merci pericolose (attribuzione del No ONU) si fonda sull’Accordo europeo relativo al trasporto internazionale su strada delle merci pericolose (ADR).
 
-1.1B
-1.1E
-1.2E
+Parte 2
+Classificazione delle merci pericolose
 
-Chi spedisce merci pericolose è tenuto ad assicurarsi che il trasporto sia eseguito conformemente alle condizioni imposte dalla
-presente ordinanza, segnatamente per quanto riguarda l’imballaggio, il divieto di carico in comune, la presenza delle istruzioni
-scritte da portare con sé ed eventualmente del documento di trasporto.
+Il conducente del veicolo deve portare con sé l’autorizzazione rilasciata dall’UCNEs (numeri 1604–1605) dal luogo di carico fino
+al luogo di destinazione.
 
-Parte 5
-Procedure di spedizione
+il materiale dell’esercito con materiale radioattivo che conformemente all’SDR/ADR può essere trasportato come collo
+esente e/o gli oggetti ammessi dall’Ufficio federale della sanità pubblica (UFSP) in virtù dell’articolo 128 dell’ordinanza
+del 22 giugno 1994 sulla radioprotezione (ORaP; RS 814.501) non sottostanno alle disposizioni di trasporto
+dell’SDR/ADR concernenti la classe 7.
+
+Regolamentazione derogatoria per i trasporti di materiale radioattivo con veicoli dell’esercito:
+
+1605
+
+a.
+
+Dopo aver consultato le autorità civili competenti, l’UCNEs può rilasciare un’autorizzazione unica per attraversare una galleria
+con merci pericolose che eccedono i limiti prescritti.
+
+510.710
+
+1604
+
+Organizzazione e amministrazione
+
+31
+
+durante il trasporto, tali raccordi sono chiusi ermeticamente con tappi di gomma oppure mediante appositi dispositivi di
+chiusura;
+
+i serbatoi sono trasportati in telai di legno impilabili, in modo da evitare spostamenti o danneggiamenti durante il trasporto;
+
+i serbatoi sono trasportati con le aperture chiuse ermeticamente oppure, se possibile, su veicoli chiusi o su veicoli telonati
+con sufficiente aerazione;
+
+sulle pareti esterne dei serbatoi o dei relativi telai di legno è affissa sulle due fiancate nonché davanti e dietro un’etichetta
+(placard) n. 3. Se i serbatoi sono trasportati su veicoli chiusi o telonati, l’etichetta va apposta sulle fiancate e dietro il
+veicolo;
+
+nel documento di trasporto sono riportate le seguenti informazioni:
+«Serbatoio di carburante per velivoli, vuoto, ultimo contenuto trasportato: No ONU 1223 cherosene, 3, III».
+
+c.
+
+d.
+
+e.
+
+f.
+
+g.
+
+Tutte le altre disposizioni dell’SDR/ADR rimangono applicabili.
+
+la capacità di ogni serbatoio non è superiore ai 1500 litri;
+
+i serbatoi sono fusti cilindrici in lega di alluminio (spessore della parete 2–3 mm), muniti di aperture di riempimento con
+dispositivi di chiusura e di raccordi di svuotamento nella parte superiore;
+
+b.
+
+In deroga alle disposizioni dell'SDR/ADR, i serbatoi di carburante vuoti, non ripuliti, per i velivoli delle Forze aeree, che hanno
+contenuto cherosene (No ONU 1223), possono essere trasportati come imballaggi vuoti, non ripuliti, della classe 3, se vengono
+rispettate le seguenti condizioni:
+
+4101
+
+a.
 
 Le merci pericolose possono essere trasportate unicamente in imballaggi omologati originali o d’ordinanza (taniche, fusti, casse,
 bottiglie, bombole di gas compresso ecc.) con cui sono state fornite o che sono stati messi a disposizione per tale scopo.
 
 510.710
 
-5100
-
 4100
 
 Parte 4
 Disposizioni relative all’utilizzazione degli imballaggi e delle cisterne
 
-Organizzazione e amministrazione
+Circolazione stradale militare
 
-Carico in comune
+32
 
-I colli muniti di etichette di pericolo differenti non possono essere caricati insieme sul medesimo veicolo, sempre che il carico in
-comune non sia ammesso dalla tabella qui di seguito sulla base delle etichette di pericolo (EP) di cui sono muniti.
+6100
 
-7200
+5400
 
-7201
+per i gruppi di compatibilità C, D, E, G della divisione 1.1;
 
-31
+per i gruppi di compatibilità C, D, E, G delle divisioni 1.2 e 1.4, i gruppi di compatibilità C e G della divisione 1.3 e il
+gruppo di compatibilità S della divisione 1.4;
 
-Le differenti parti di un carico di merci pericolose devono essere disposte in maniera tale da evitare qualsiasi spostamento durante
-il viaggio.
+per il gruppo di compatibilità H delle divisioni 1.2 e 1.3.
 
-Parte 7
-Disposizioni concernenti le condizioni di trasporto, carico, scarico e movimentazione
+1.2E
+
+1.2H
 
 Le prescrizioni SDR/ADR sull’imballaggio dei colli nonché su contenitori, cisterne, contenitori-cisterna e batterie di recipienti si
 applicano per analogia. L’Aggruppamento armasuisse verifica gli imballaggi dei colli. Esso può, con il consenso dell’Ispettorato
 federale delle merci pericolose (EGI), autorizzare deroghe all’SDR/ADR.
 
-510.710
-
-7100
-
-6100
-
 Parte 6
 Prescrizioni relative alla costruzione e alle prove di imballaggi e di cisterne
 
-Circolazione stradale militare
+Le merci pericolose della classe 1 possono recare anche nell’esercito le etichette di pericolo conformemente al capitolo 5.2
+SDR/ADR.
 
-32
+per il gruppo di compatibilità B delle divisioni 1.1, 1.2 e 1.4;
 
-a
+Nell’esercito, le merci della classe 1 possono essere contrassegnate con le etichette di pericolo seguenti:
 
-●
-●
+5300
 
-a
+1.1E
 
-●
-●
+Le taniche di carburante, i recipienti di latta, di alluminio o di materiale sintetico, le cassette e le casse da trasporto nonché le
+munizioni nell’imballaggio originale non devono recare etichette di pericolo.
 
-b
-c
+5200
 
-a
+1.1B
 
-●
-
-a
-
-EP
-1.2 H
-
-●
-●
-
-EP
-EP
-2a9
-5.2+1
-(compresa la
-gelatina
-incendiaria)
-
-●
-●
-
-b
-
-●
-●
-●
-●
-
-Alimenti,
-generi
-voluttuari e
-foraggi
-
-c
-
-c
-
-c
-
-c
-
-Trasporto di
-persone
-
-Carico in comune
-ammesso
-
-●
-
-●
-●
-●
-●
-●
-
-Materiale
+Chi spedisce merci pericolose è tenuto ad assicurarsi che il trasporto sia eseguito conformemente alle condizioni imposte dalla
+presente ordinanza, segnatamente per quanto riguarda l’imballaggio, il divieto di carico in comune, la presenza delle istruzioni
+scritte da portare con sé ed eventualmente del documento di trasporto.
 
 510.710
 
-I mezzi d’accensione e gli assortimenti di mezzi d’accensione della divisione 1.1 del gruppo di compatibilità B possono essere caricati insieme con merci della divisione 1.1 o 1.2 del gruppo di compatibilità E e H rispettando una distanza minima di 1 m tra tali merci.
-Valevole per merci pericolose della classe 3 (materie liquide infiammabili), classe 6.1 (materie tossiche) e classe 6.2 (materie infettanti).
-La munizione non palettizzata può essere trasportata insieme a persone sulla medesima superficie di carico.
+5100
 
-Carico in comune vietato
-
-EP
-1.1 B
-a
-EP
-1.1 E
-a
-EP
-1.2 E
-a
-EP
-1.2 H
-EP
-2a9
-(compresa la
-gelatina
-incendiaria)
-EP
-5.2+1
-
-●
-
-EP
-1.2 E
-
-EP
-1.1 E
-
-EP
-1.1 B
+Parte 5
+Procedure di spedizione
 
 Organizzazione e amministrazione
 
 33
 
-7302
+7202
 
-Per la descrizione dei veicoli EX/II e EX/III vedere la parte 9
+2–9
 
-1.1E
-1000 kg
-5000 kg
-16000 kg
+●
 
-1.2E
-3000 kg
-5000 kg
-16000 kg
+●
+●
 
-1.2H
-3000 kg
-5000 kg
-16000 kg
+●
+●
+
+●
+
+●
+
+3
+
+Carico in comune ammesso
+
+●
+
+3
+
+3
+
+3
+
+●
+
+●
+
+●
+
+●
+
+2
+
+●
+
+●
+
+2
+
+●
+
+Carico in comune ammesso, se è rispettata una distanza di sicurezza di almeno 1 m.
+Carico in comune ammesso. Eccezione: le merci della classe 3 (materie liquide infiammabili), della classe 6.1 (materie tossiche), della classe
+6.2 (materie infettanti) e della classe 9 non possono essere trasportate insieme ad alimenti, generi voluttuari e foraggi, anche se il pericolo è
+segnalato come rischio sussidiario.
+Carico in comune ammesso. Eccezione: la munizione palettizzata non può essere trasportata insieme a persone sulla medesima superficie di
+carico.
+
+Carico in comune vietato
+
+1
+
+●
+
+1
+
+Il divieto di carico in comune non si applica tra il veicolo trattore e il suo rimorchio.
+
+3
+
+1
+2
+
+S
+
+H
+
+1
+
+●
+
+1
+
+●
+
+C/D/E/G
+
+S
+
+B
+
+H
+
+C/D/E/G
+
+Gruppo di
+B
+compatibilità
+
+1
+
+Persone
+
+Classe
+
+Alimenti, generi
+Materiale
+voluttuari e foraggi
+
+1
+
+7201
+2–9
+
+Carico in comune
+
+I colli muniti di differenti tipi di etichette di pericolo non possono essere caricati insieme sul medesimo veicolo, sempre che il
+carico in comune non sia ammesso dalla tabella qui di seguito sulla base delle etichette di pericolo (EP) di cui sono muniti.
+
+7200
+
+Le differenti parti di un carico di merci pericolose devono essere disposte in maniera tale da evitare qualsiasi spostamento durante
+il viaggio.
+
+510.710
+
+7100
+
+Parte 7
+Disposizioni concernenti le condizioni di trasporto, carico, scarico e movimentazione
+
+Circolazione stradale militare
 
 illimitata
 illimitata
 illimitata
+
+illimitata
+illimitata
+illimitata
+
+Per il trasporto di merci pericolose in veicoli militari con cisterne fisse (veicoli cisterna), cisterne smontabili, contenitori-cisterna,
+casse mobili cisterna, cisterne mobili nonché veicoli batteria e contenitori per gas ad elementi multipli (CGEM) è sempre necessario il documento di trasporto conformemente alla sezione 5.4.1 SDR/ADR.
+
+8102
+
+34
+
+Prescrizioni generali relative alle unità di trasporto e al materiale di bordo
+
+Per il trasporto di merci pericolose in colli, il documento di trasporto conformemente alla sezione 5.4.1 SDR/ADR non è necessario se il mittente è la truppa in servizio con soldo.
+
+8101
+
+Parte 8
+Prescrizioni relative agli equipaggi, all’equipaggiamento, all’esercizio dei veicoli e alla documentazione
 
 Se materie e oggetti delle differenti divisioni della classe 1 sono caricati nella medesima unità di trasporto e sono rispettati i divieti
-di carico in comune dei numeri 7200 a 7203, l’intero carico deve essere trattato come se appartenesse alla divisione più pericolosa
-(nell’ordine 1.1, 1.2/colonna 6, tabella 10C dell’allegato 2).
+di carico in comune dei numeri 7200–7203, la massa netta delle materie esplosive del gruppo di compatibilità S non è considerata
+nella limitazione delle quantità di merci trasportate.
 
-a
+1 000 kg MEN
+5 000 kg MEN
+16 000 kg MEN
 
-1.1B
-1000 kg
-5000 kg
-16000 kg
+Imballaggi vuoti non ripuliti
 
-Gruppi di compatibilità
+8100
+
+7302
+
+Per la descrizione dei veicoli EX/II vedere la parte 9
+
 Unità di trasporto convenzionale
-Unità di trasporto EX/IIa
-Unità di trasporto EX/IIIa
+Unità di trasporto EX/II
+Unità di trasporto EX/III
 
-Imballaggi vuoti
-non ripuliti
+1.4 S
 
 La massa netta totale in kg di materia esplosiva (o, nel caso di oggetti esplosivi, la massa netta totale di materia esplosiva contenuta
 nell’insieme degli oggetti) che può essere trasportata nell’unità di trasporto è limitata conformemente alle indicazioni della tabella
 seguente:
-
-7301
-
-1.2
+1.1–1.4
+(eccetto 1.1A)
 
 Limitazioni relative a materie e oggetti esplosivi
 
-7300
-
-1.1
-
-Il divieto di carico in comune non si applica tra il veicolo trattore e il suo rimorchio.
-
-7203
-
-Divisione
-
-Se nel carico si trovano uno o più imballaggi non etichettati conformemente al numero 5300 del presente allegato, ma secondo le
-direttive civili (indicazione dell’etichetta di pericolo tra parentesi nella colonna 6 della tabella 10C dell’allegato 2), per l’intero
-carico si applicano le disposizioni civili concernenti il carico in comune conformemente alla sezione 7.5.2 SDR/ADR.
+7301
 
 510.710
 
-7202
+7300
 
-Circolazione stradale militare
+Organizzazione e amministrazione
 
-34
-
-I veicoli che trasportano taniche (depositi mobili di carburante) con oltre 500 litri di merci della classe 3 oppure oltre 25 taniche di
-carburante vuote non ripulite o parzialmente piene, devono essere muniti almeno di un estintore da 12 kg di polvere ABC, di un
-sacco di materiale assorbente, di una pala di materiale antiscintilla e di due segnali d’avvertimento autoportanti (per es. coni o
-triangoli riflettenti oppure luci lampeggianti di colore arancio indipendenti dall’equipaggiamento elettrico del veicolo).
-
-È necessario munire di etichette (placard) unicamente le unità di trasporto con cisterne fisse o mobili.
-
-8107
-
-8111
+Le istruzioni scritte vanno conservate nella cabina di guida in maniera tale da essere facilmente reperibili.
 
 Le istruzioni scritte che non riguardano merci che si trovano sul veicolo devono essere conservate separatamente dai documenti
 riguardanti le merci che si trovano sul veicolo al fine di evitare qualsiasi confusione.
 
-8106
+È necessario munire di etichette (placard) unicamente le unità di trasporto con cisterne fisse (veicoli cisterna), cisterne smontabili,
+contenitori-cisterna, casse mobili cisterna, cisterne mobili, veicoli batteria e contenitori per gas ad elementi multipli (CGEM)
+nonché con merci alla rinfusa.
 
-In situazione straordinaria è vietato apporre qualsiasi identificazione delle merci pericolose alle unità di trasporto. In situazione
-speciale la decisione incombe al comandante d’unità.
+Le unità di trasporto con cisterne fisse o mobili devono essere munite della segnalazione di colore arancio.
 
-Le istruzioni scritte vanno conservate nella cabina di guida in maniera tale da essere facilmente reperibili.
+Sempre che l'intera unità di trasporto ne sia dotata, in caso di trasporti di colli che eccedono il limite libero devono per principio
+essere esposti i pannelli di segnalazione di colore arancio. Le deroghe e le eccezioni sono disciplinate conformemente al numero 8110.
+
+In situazione straordinaria o in caso di trasporti di munizioni che soggiacciono a prescrizioni di sicurezza più restrittive (cfr. numero 8302 e merci contrassegnate con una stella nella colonna 3 dell'allegato 2), è vietato apporre qualsiasi identificazione delle merci
+pericolose alle unità di trasporto.
 
 8105
 
+8106
+
+8107
+
+8108
+
+8109
+
 8110
+
+35
 
 Il conducente del veicolo deve prendere conoscenza delle istruzioni scritte in vigore prima della partenza.
 
 8104
 
-Le unità di trasporto con cisterne fisse o mobili devono essere munite della segnalazione di colore arancio.
+In situazione normale, il settore «Protezione delle informazioni e delle opere (PIO)» può, in virtù della situazione di minaccia o
+di pericolo, vietare di apporre qualsiasi identificazione delle merci pericolose (capitolo 1.10 ADR; impedimento di furti e usi
+impropri).
+
+In situazione particolare la decisione incombe all'organo competente per l'impiego o al comandante, che stabilisce le pertinenti
+misure a livello temporale, spaziale e materiale nelle regole di impiego e di comportamento (Rules of Engagement [ROE]/Rules of
+Behavior [ROB]).
 
 In caso di trasporti di merci pericolose oltre i limiti liberi devono sempre essere portate con sé le pertinenti istruzioni scritte (promemoria in caso di incidente).
 
-8103
-
-Sempre che le unità di trasporto ne siano dotate, in caso di trasporto di colli che eccedono il limite libero devono essere esposti i
-pannelli di segnalazione di colore arancio.
-
-Per il trasporto di merci pericolose in cisterne fisse o mobili è sempre necessario il documento di trasporto conformemente alla
-sezione 5.4.1 SDR/ADR.
-
-8102
-
-8109
-
-Per il trasporto di merci pericolose in colli, il documento di trasporto conformemente alla sezione 5.4.1 SDR/ADR è necessario
-soltanto se il mittente è un esercizio logistico dell’esercito.
-
-8108
-
-Prescrizioni generali relative alle unità di trasporto e al materiale di bordo
-
-8101
-
 510.710
 
-8100
+8103
 
-Parte 8
-Prescrizioni relative agli equipaggi, all’equipaggiamento, all’esercizio dei veicoli e alla documentazione
+Circolazione stradale militare
 
-Organizzazione e amministrazione
+36
 
-I conducenti di veicoli con unità di trasporto munite di cisterne fisse o mobili nonché i conducenti della categoria 930/930E che
-eseguono trasporti di merci pericolose in colli oltre il limite libero e che hanno superato l’esame di conducente dopo il 1° gennaio
-2004 necessitano del certificato relativo alla formazione dei conducenti di veicoli per il trasporto di merci pericolose conformemente alla sottosezione 8.2.2.8 SDR/ADR (in seguito: certificato ADR).
+di veicoli con i quali sono trasportate merci pericolose in cisterne fisse o in cisterne smontabili di capacità superiore a 1 m3;
 
-I conducenti di unità di trasporto munite di cisterne fisse o mobili necessitano inoltre di una formazione tecnica per conducenti di
-autocisterne. La durata e il contenuto di questa formazione si fondano sulle direttive della Formazione d’addestramento della
-logistica 2.
+di veicoli batteria aventi una capacità totale superiore a 1 m3;
 
-I conducenti della categoria 930/930E che eseguono trasporti in colli e hanno superato l’esame di conducente prima del 1° gennaio
-2004, gli artigiani di truppa in possesso della licenza di condurre della categoria 930/930E nonché i conducenti della categoria 920
-e 931 non necessitano di alcun certificato ADR quando trasportano merci pericolose oltre il limite libero. Essi ricevono tuttavia
-una formazione fondata sulle prescrizioni del capitolo 8.2 SDR/ADR.
+di veicoli che trasportano merci pericolose in contenitori-cisterna, cisterne mobili o CGEM di capacità individuale superiore a 3 m3 su un'unità di trasporto;
 
-La Formazione d’addestramento della logistica 2 organizza tutti i corsi di specializzazione SDR/ADR, i corsi d’aggiornamento e i
-relativi esami per i conducenti della categoria 930/930E conformemente alle direttive dell’UCNEs.
+di veicoli di rifornimento leggeri;
 
-L’UCNEs rilascia i certificati ADR per i militari e gli impiegati del DDPS.
+di veicoli il cui peso totale non eccede 7,5 t (categoria di autorizzazione a condurre 931), se trasportano casse mobili
+(Wechselbehälter) contenenti materie della classe 2 oltre il limite libero;
 
-I certificati ADR civili rilasciati in Svizzera mantengono la loro integrale validità nell’esercito.
+della categoria 930/930E che eseguono trasporti di merci pericolose in colli oltre il limite libero e hanno superato l’esame
+di conducente dopo il 1° gennaio 2004;
 
-La durata di validità del certificato ADR è limitata a cinque anni; essa può essere prorogata prima della scadenza per altri cinque
-anni con un corso di perfezionamento della durata di un giorno e il successivo esame di controllo.
+della BLEs, delle Forze aeree e delle Forze terrestri che eseguono trasporti di merci pericolose in colli oltre il limite libero,
+indipendentemente dalla data in cui hanno superato l’esame di conducente.
 
-Se il corso d’aggiornamento non può essere assolto prima della scadenza, il titolare del certificato ADR deve frequentare un corso
-di specializzazione SDR/ADR completo.
+b.
 
-Prescrizioni varie da osservare da parte dell’equipaggio del veicolo
+c.
 
-È vietato fumare durante il trasporto (segnatamente durante il carico/lo scarico e nei veicoli), nonché nelle vicinanze di merci
-infiammabili o con pericolo d’esplosione.
+d.
+
+e.
+
+f.
+
+g.
+
+Necessitano del certificato relativo alla formazione dei conducenti di veicoli per il trasporto di merci pericolose conformemente
+alla sottosezione 8.2.2.8 SDR/ADR (in seguito: certificato ADR) i conducenti:
 
 8202
 
-8203
-
-8204
-
-8205
-
-8206
-
-8207
-
-8208
-
-8209
-
-8300
-
-8301
-
-35
+a.
 
 Prescrizioni relative alla formazione dei conducenti
 
@@ -2329,82 +2388,150 @@ Chi trasporta merci pericolose oltre il limite libero deve avere assolto la pert
 
 8201
 
-510.710
+La truppa in servizio con soldo che trasporta merci pericolose in colli oltre il limite libero non è tenuta a recare con sé l'equipaggiamento di protezione individuale menzionato nelle istruzioni scritte.
+
+8112
 
 8200
 
-Circolazione stradale militare
-
-Prescrizioni relative alla sorveglianza dei veicoli
-
-Le soste e il parcheggio volontari di un veicolo con merci pericolose su strade pubbliche sono vietati qualora non lo richieda il
-trasporto stesso (carico, scarico, controllo dei veicoli o del carico, ristorazione del conducente del veicolo, cattive condizioni
-meteorologiche). Se è necessario sostare e parcheggiare, deve essere assicurata la sorveglianza o la guardia del veicolo e del suo
-carico.
-
-8304
-
-8400
-
-8401
-
-Salvo specificazione contraria nella licenza di circolazione, gli autoveicoli militari con accensione per compressione (motori diesel) e un peso totale superiore a 3,5 t nonché i rimorchi per il trasporto di cose del tipo 85 e 87 telonati sono considerati come unità
-di trasporto EX/II e possono essere impiegati come tali.
-
-In Svizzera, le unità di trasporto dell’esercito non necessitano di alcun certificato di omologazione conformemente alla sezione
-9.1.2 SDR/ADR. La conformità dei veicoli EX/II, EX/III, FL, OX e AT a tali prescrizioni è iscritta nella licenza di circolazione.
-
-I veicoli con una cisterna fissa non beneficiano di tale esenzione e possono essere utilizzati soltanto se dispongono di un certificato
-di omologazione valido conformemente alla sezione 9.1.2 SDR/ADR.
-
-9200
-
-9300
-
-9400
-
-36
-
-I veicoli militari non hanno bisogno di alcuna iscrizione nella licenza di circolazione quale attestato di un’assicurazione di responsabilità civile aumentata.
-
-9100
-
-Parte 9
-Prescrizioni relative alla costruzione e all’approvazione dei veicoli
-
-Il conducente del veicolo deve inoltre prendere le misure prescritte dalle istruzioni scritte.
-
-I passeggeri sono tenuti a prestare aiuto.
-
-8303
-
-Se, in seguito a un incidente, vi sono rischi per le persone o l’ambiente, deve essere sbarrata la zona pericolosa e avvertita la polizia.
+I veicoli che trasportano taniche (depositi mobili di carburante) con oltre 500 litri di merci della classe 3 oppure oltre 25 taniche di
+carburante vuote non ripulite o parzialmente piene, devono essere muniti almeno di un estintore da 12 kg di polvere ABC, di un
+sacco di materiale assorbente, di una pala di materiale antiscintilla e di due segnali d’avvertimento autoportanti (per es. coni o
+triangoli riflettenti oppure luci lampeggianti di colore arancio indipendenti dall’equipaggiamento elettrico del veicolo).
 
 510.710
 
-8302
+8111
 
 Organizzazione e amministrazione
 
+i conducenti di veicoli batteria aventi una capacità totale superiore a 1 m3;
+
+i conducenti di veicoli che trasportano merci pericolose in contenitori-cisterna, cisterne mobili o CGEM aventi una capacità individuale superiore a 3 m3 su un'unità di trasporto;
+
+i conducenti di veicoli di rifornimento leggeri.
+
+b.
+
+c.
+
+d.
+
+La durata di validità del certificato ADR è limitata a cinque anni; essa può essere prorogata prima della scadenza per altri cinque
+anni con un corso di perfezionamento (aggiornamento della formazione) e il successivo esame di controllo.
+
+Se l’aggiornamento della formazione non può essere assolto prima della scadenza, il titolare del certificato ADR scaduto deve
+frequentare un corso di base completo ed eventuali corsi di specializzazione.
+
+8208
+
+8209
+
 37
 
-10A
+L’UCNEs rilascia i certificati ADR per i militari e gli impiegati del DDPS.
+
+I certificati ADR civili rilasciati in Svizzera mantengono la loro integrale validità nell'esercito.
+
+8207
+
+Le Formazioni d’addestramento (FOA) interessate organizzano tutti i corsi iniziali e di aggiornamento del corso di base e del corso
+di specializzazione nonché i relativi esami conformemente alle direttive dell’UCNEs.
+
+8205
+
+8206
+
+I conducenti della categoria 930/930E che eseguono trasporti in colli e hanno superato l’esame di conducente prima del 1° gennaio
+2004, gli artigiani di truppa in possesso della licenza di condurre della categoria 930/930E nonché i conducenti delle categorie 920
+e 931 non necessitano di alcun certificato ADR quando trasportano merci pericolose oltre il limite libero. Essi ricevono tuttavia
+una formazione corrispondente alle prescrizioni del capitolo 8.2 SDR/ADR.
+
+La durata e i contenuti di tale formazione sono definiti in base alle direttive dell’UCNEs
+
+i conducenti di veicoli con i quali sono trasportate merci pericolose in cisterne fisse o in cisterne smontabili di capacità
+superiore a 1 m3;
+
+a.
+
+Devono aver assolto un corso di specializzazione per il trasporto in cisterne i conducenti seguenti:
 
 510.710
 
-BS
-BS
-BS
-BL
-BL
-BL
-AG
-AG
-AG
-AG
-AG
-AG
+8204
 
+8203
+
+Circolazione stradale militare
+
+I conducenti di veicoli titolari di un’autorizzazione secondo il numero 8203 e che hanno beneficiato di un’istruzione tecnica al
+veicolo di rifornimento leggero possono, per il rifornimento, aprire i moduli cisterna (IBC).
+
+8402
+
+38
+
+Le soste e il parcheggio volontari di un veicolo con merci pericolose su strade pubbliche sono vietati qualora non lo richieda il
+trasporto stesso (carico, scarico, controllo dei veicoli o del carico, ristorazione del conducente del veicolo, cattive condizioni
+meteorologiche). Se è necessario sostare e parcheggiare, dev’essere assicurata la sorveglianza o la guardia del veicolo e del suo
+carico. Nel caso delle merci della classe 1 deve sempre essere assicurata la guardia.
+
+8401
+
+Il conducente del veicolo deve inoltre adottare le misure prescritte dalle istruzioni scritte.
+
+8305
+
+I passeggeri sono tenuti a prestare aiuto.
+
+Se, in seguito a un incidente, vi sono rischi per le persone o l’ambiente, dev’essere sbarrata la zona pericolosa e avvertita la polizia
+nonché, eventualmente, i pompieri.
+
+8304
+
+Prescrizioni relative alla sorveglianza dei veicoli
+
+È vietato fumare durante il trasporto (segnatamente durante il carico/lo scarico e nei veicoli), nonché nelle vicinanze di merci
+infiammabili o con pericolo d’esplosione.
+
+8303
+
+8400
+
+Per le munizioni soggette a prescrizioni di sicurezza più restrittive (contrassegnate con una stella nella colonna 3 dell'allegato 2) a
+causa del pericolo di abuso o furto, si applicano le disposizioni/prescrizioni di sicurezza potenziate stabilite nelle pertinenti istruzioni del capo dell’esercito. Deve inoltre essere considerato il numero 8110.
+
+8302
+
+8306
+
+Prescrizioni varie da osservare da parte dell’equipaggio del veicolo
+
+In caso di minacce o pericoli acuti, il settore «Protezione delle informazioni e delle opere (PIO)», Stato maggiore del capo dell’esercito (SM CEs), può emanare prescrizioni di sicurezza supplementari nel senso del capitolo 1.10 ADR/RID. Altrimenti devono
+essere applicate le misure di sicurezza prescritte nel piano di sicurezza del DDPS.
+
+8301
+
+510.710
+
+8300
+
+Organizzazione e amministrazione
+
+39
+
+10A
+
+Salvo specificazione contraria nella licenza di circolazione, gli autoveicoli militari con accensione per compressione (motori diesel) e un peso totale superiore a 3,5 tonnellate, i rimorchi per soprastrutture intercambiabili da 9,6 tonnellate a due assi Lanz+Marti
+con soprastruttura C625 e i rimorchi per il trasporto di cose del tipo 85 e 87 telonati sono considerati come unità di trasporto EX/II
+e possono essere impiegati come tali.
+
+9200
+
+BS
+BS
+
+BE
 BE
 BS
 
@@ -2415,9 +2542,58 @@ Belp, Gürbebrücke–biforcazione Auhaus/Giessenhof (lunghezza 1,3 km);
 Strada cantonale 1315, Gimmiz–Aarberg (lunghezza 3 km) compresa la biforcazione in direzione di Kappelen (lunghezza
 ca. 1 km);
 Seedorf, strada comunale Räbhalen–biforcazione Holteren/Ruchwil (lunghezza 300 m);
-Basilea e Riehen, Riehenstrasse–Äussere Baselstrasse (tratta tra Fasanenstrasse/Allmendstrasse e Rauracherstrasse, lunghezza ca. 1 km);
+Neuenegg, Süri–Matzenried (lunghezza 1,5 km);
+Basilea e Riehen, Riehenstrasse–Äussere Baselstrasse (tratta tra Fasanenstrasse/Allmendstrasse e Rauracherstrasse,
+lunghezza ca. 1 km);
 Riehen, Äussere Baselstrasse (tratta tra Rauracherstrasse e Bäumlihofstrasse, lunghezza ca. 200 m)1;
 Riehen, Rauracherstrasse (tratta tra Äussere Baselstrasse e Bäumlihofstrasse, lunghezza ca. 200 m)1;
+
+Elenco dei tratti stradali sui quali il trasporto di determinate merci pericolose è vietato oppure limitato (colonna 13 dell'allegato 2).
+
+Parte 10
+Elenco dei tratti stradali il cui transito con merci pericolose è sottoposto a restrizioni
+Tratti stradali in prossimità di acque protette
+
+I veicoli militari non hanno bisogno di alcuna iscrizione nella licenza di circolazione quale attestato di un’assicurazione di responsabilità civile aumentata.
+
+510.710
+
+9100
+
+Parte 9
+Prescrizioni relative alla costruzione e all’approvazione dei veicoli
+
+Circolazione stradale militare
+
+40
+
+GE
+GE
+GE
+GE
+
+BS
+BL
+BL
+BL
+AG
+AG
+AG
+AG
+AG
+AG
+VD
+VD
+NE
+NE
+GE
+GE
+GE
+GE
+GE
+
+510.710
+
 Riehen, Weilstrasse (tratta tra Lörracherstrasse e posto di dogana della Weilstrasse, lunghezza ca. 800 m);
 Muttenz, Rheinfelderstrasse (tratta tra lo sbocco Auhafen e il raccordo Hagnau, lunghezza 2,4 km);
 Sissach, Grienmattweg (tratta tra Stebligerweg e Icktenweg, lunghezza 800 m);
@@ -2427,97 +2603,37 @@ Frick–Oeschgen, Oeschgerstrasse (lunghezza ca. 600 m);
 Reinach, Brüggelmoosstrasse (lunghezza 400 m);
 Spreitenbach, strada comunale «Müslistrasse» (lunghezza 250 m);
 Strada cantonale 335, Brunnenrainstrasse, tratta tra Berghof (punto 663) e l’immobile del ristorante Waldegg;
-Strada cantonale 420, tratta tra Müllingen, lunghezza 400 m e Birmenstorf, lunghezza 500 m1;
-
-Elenco dei tratti stradali sui quali il trasporto di determinate merci pericolose è vietato oppure limitato (colonna 13 tabella 10C
-dell’allegato 2)
-
-Tratti stradali in prossimità di acque protette
-
-Parte 10
-Elenco dei tratti stradali il cui transito con merci pericolose è sottoposto a restrizioni
-
-Circolazione stradale militare
-
-38
-
-a
-b
-
-GE
-GE
-
-GE
-GE
-GE
-GE
-
-VD
-VD
-NE
-NE
-GE
-GE
-GE
-GE
-GE
-
-510.710
-
-Servizio a domicilio permesso.
-Su questi tratti stradali il trasporto di tali liquidi è vietato unicamente se è effettuato con autocisterne.
-
-Strada cantonale 26, Le Brassus–incrocio Grand-Fuey (lunghezza 11 km)a;
+Strada cantonale 420, tratta tra Mülligen, lunghezza 400 m e Birmenstorf, lunghezza 500 m1;
+Strada cantonale 26, Le Brassus–incrocio Grand-Fuey (lunghezza 11 km)1;
 Strada cantonale 289, Orny–Bavois, per Entreroches (lunghezza 2200 m);
 Strada cantonale 414, St-Martin–segheria Debrot (lunghezza 1 km);
-Strada cantonale 2233, strada a sud di Boveresse fino a nord di Môtiers, piazzale della stazione (lunghezza 950 m)a;
-Pont de la Fontenetteb;
-Pont du Val d’Arveb;
-Pont de Vessyb;
-Route du Bout du Monde (tratta tra il ponte e la frazione di Vessy, lunghezza 800 m)b;
-Strada che costeggia la riva sinistra del Rodano dal «Barrage de Verbois» in direzione «Moulin-de-Vert» (lunghezza 1,5
-km)b;
-Strada cantonale 75, Chemin du Bois de Bay–Peney-Dessous (lunghezza 1,4 km)b;
-Route du Bout du Monde (lunghezza 600 m)a, b;
-Strada cantonale 80, strada Veyrier–frazione di Vessy (lunghezza 1,1 km)a, b;
+Strada cantonale 2233, strada a sud di Boveresse fino a nord di Môtiers, piazzale della stazione (lunghezza 950 m)1;
+Pont de la Fontenette2;
+Pont du Val d’Arve2;
+Pont de Vessy2;
+Route du Bout du Monde (tratta tra il ponte e la frazione di Vessy, lunghezza 800 m)2;
+Strada che costeggia la riva sinistra del Rodano dal «Barrage de Verbois» in direzione «Moulin-de-Vert»
+(lunghezza 1,5 km)2;
+Strada cantonale 75, Chemin du Bois de Bay–Peney-Dessous (lunghezza 1,4 km)2;
+Route du Bout du Monde (lunghezza 600 m)1, 2;
+Strada cantonale 80, strada Veyrier fino alla frazione di Vessy (lunghezza 1,1 km)1, 2;
 Strada che costeggia la riva destra del Rodano dalla «Route de Verbois» all’officina di Verbois e alla cava di Russin
-(lunghezza 1 km)a, b;
-Strada cantonale 75, Chemin de la Greube–strada che conduce alla cava di «Bois de Bay» (lunghezza 1,3 km)a, b;
-Strada che dalla «Route de Peney» conduce alla cosiddetta «Maison Carrée» (lunghezza 1,2 km)a, b.
+(lunghezza 1 km)1, 2;
 
 Organizzazione e amministrazione
 
-39
+41
 
 10B
 
-b
-c
+Servizio a domicilio permesso.
+Su questi tratti stradali il trasporto di tali liquidi è vietato unicamente se è effettuato con veicoli cisterna.
 
-Seelisberga
-San Gottardo
-Costoni di Fieuda
-Kerenzer
-Via Mala
-Bärenburg
-Rofla
-San Bernardino
-Gran San Bernardob
-Rongellen II
-Solis
-Alvaschein
-Landwasser
-Mappo/Morettina
-Galerie du Marcoletc
+Strada cantonale 75, Chemin de la Greube fino alla cava di «Bois de Bay» (lunghezza 1,3 km)1, 2;
+Strada che dalla «Route de Peney» conduce alla cosiddetta «Maison Carrée» (lunghezza 1,2 km)1, 2.
 
-Galleria
-
-510.710
-
-In queste gallerie le restrizioni sono applicabili unicamente nei giorni seguenti: sabati, domeniche, Capodanno, Venerdì Santo, Lunedì di
-Pasqua, Ascensione, Lunedì di Pentecoste, Primo agosto, Natale e Santo Stefano nonché tra le ore 17.00 e le ore 07.00 nei rimanenti giorni.
-Tutti i trasporti di merci pericolose, indipendentemente dalla quantità trasportata, devono essere annunciati all’UCNEs.
-Sono ammesse soltanto le quantità esenti da autorizzazione conformemente all’elenco (colonna 10 tabella 10C dell’allegato 2).
+Strada nazionale = N
+Strada cantonale = SC
 
 N2 Stans–Flüelen
 N2 Göschenen–Airolo
@@ -2532,8 +2648,8 @@ SC Thusis–San Bernardino
 SC Thusis–Tiefencastel
 SC Thusis–Tiefencastel
 SC Tiefencastel–Davos
-SC Bellinzona–Brissago
-SC Crissier
+
+Cantone
 
 NW–UR
 UR–TI
@@ -2548,74 +2664,138 @@ GR
 GR
 GR
 GR
-TI
-VD
 
-a
+Seelisberga
+San Gottardo
+Costoni di Fieuda
+Kerenzer
+Via Mala
+Bärenburg
+Rofla
+San Bernardino
+Gran San Bernardob
+Rongellen II
+Solis
+Alvaschein
+Landwasser
 
-Strada nazionale = N
-Strada cantonale = SC
-
-Cantone
+Galleria
 
 Elenco delle gallerie nelle quali il transito con merci pericolose è vietato, soggetto ad autorizzazione oppure libero.
 
 Tratti stradali con gallerie
 
+1
+2
+
+GE
+GE
+
 Circolazione stradale militare
 
-40
+510.710
 
-10C
+42
 
-Allegato 2
+b
+c
+
+a
+
+TI
+VD
+
+SC Bellinzona–Brissago
+SC Crissier
+
+Mappo/Morettina
+Galerie du Marcoletc
+
+510.710
+
+Le limitazioni sono valevoli il sabato, la domenica e i giorni festivi menzionati all’art. 91 cpv. 1 dell'O sulle norme della circolazione stradale,
+ONC (RS 741.11). Per gli altri giorni, esse sono valevoli dalle ore 17.00 alle ore 07.00. Per queste gallerie decade l’obbligo di autorizzazione
+giusta la colonna 11 dell’all. 2.
+Tutti i trasporti di merci pericolose, indipendentemente dalla quantità trasportata, devono essere annunciati all’UCNEs.
+Sono ammesse soltanto le quantità esenti da autorizzazione giusta la colonna 10 dell’allegato 2.
+
+Organizzazione e amministrazione
+
+Allegato 225
 (art. 58)
 
 510.710
 
-2
-3
-4
-6
-7
-8
-9
-10
-13
-14
-18
-19
-21
-22
-31
+43
 
-In imballaggi interni ed esterni non metallici
-In imballaggi fino a 50 kg per collo
-Imballaggi vuoti non ripuliti: ammessi con autorizzazione
-In recipienti di al massimo 150 l
-Vietato in veicoli batteria
-Recipienti vuoti non ripuliti, veicoli batteria e contenitori per gas a elementi multipli (CGEM): ammessi
-Vietato in cisterne
-Recipienti vuoti non ripuliti, CGEM e cisterne: ammessi
-Recipienti vuoti non ripuliti e cisterne: ammessi con autorizzazione
+25
+
 In recipienti contenenti al massimo 50 l
+
 In recipienti di al massimo 50 kg
 In recipienti di al massimo 30 kg
 In recipienti di al massimo 250 l
+
+14
+
+18
+19
+21
+
+Nuovo testo giusta il n. I dell’O del DDPS del 16 mar. 2007 (RU 2007 1081).
+
+Recipienti vuoti non ripuliti e cisterne: ammessi con autorizzazione
+
+13
+
+Vietato in cisterne
+
+Recipienti vuoti non ripuliti, CGEM e cisterne: ammessi
+
+9
+
+10
+
+Vietato in veicoli batteria
+
+Recipienti vuoti non ripuliti, veicoli batteria e contenitori per gas ad elementi multipli (CGEM): ammessi
+
+In recipienti di al massimo 150 l
+
+6
+
+7
+
+Imballaggi vuoti non ripuliti: ammessi con autorizzazione
+
+4
+
+8
+
+In imballaggi interni ed esterni non metallici
+
+In imballaggi fino a 50 kg per collo
+
+2
+
+3
+
+I numeri indicati nella colonna 12 della tabella corrispondono alle disposizioni speciali seguenti:
+
+Spiegazioni
+
+Elenco delle merci e delle quantità il cui trasporto su determinati tratti stradali in prossimità di acque protette o
+attraverso determinate gallerie (cfr. allegato 1 parte 10) è libero, soggetto ad autorizzazione oppure vietato
+
+Circolazione stradale militare
+
+44
+
+510.710
+
 Imballaggi vuoti non ripuliti: ammessi
 Permesso in veicoli-cisterna con autorizzazione dell’UCNEs, se non sussiste alcun’altra possibilità di trasporto adeguata.
 La competente autorità di rilascio ordina le necessarie misure di sicurezza.
-
-I numeri indicati nella colonna 12 della tabella 10C corrispondono alle disposizioni speciali seguenti:
-
-Elenco delle merci e delle quantità il cui trasporto su determinati tratti stradali in prossimità di acque protette o attraverso
-determinate gallerie (vedere le tabelle 10A e 10B dell’allegato 1) è libero, soggetto ad autorizzazione oppure vietato
-
-Organizzazione e amministrazione
-
-41
-
-510.710
 
 Tel
 Fax
@@ -2629,36 +2809,31 @@ Al di fuori delle ore d’ufficio
 +41 (0)31 324 29 06
 
 Ufficio della circolazione e della navigazione dell’esercito
-Blumenbergstrasse 39
 CH-3003 Berna
 
-Autorità che rilascia il visto
+Autorità che rilascia il visto o l'autorizzazione
 
-oppure Natel
++41 (0)31 324 10 43
++41 (0)79 211 11 31
+
+oppure cellulare +41 (0)79 211 69 46
 
 oppure
 
-+41 (0)79 211 69 46
-
-+41 (0)31 324 05 68
-
 dove n1, n2 ecc. rappresentano le quantità delle differenti merci pericolose per unità di trasporto; M1, M2 ecc. le quantità massime
-indicate per tali merci pericolose.
+indicate per tali merci pericolose. Le merci ammesse in quantità illimitata non vengono considerate.
 
 Q = n1/M1 + n2/M2 + n3/M3 + … ≤ 1
 
-Le quantità delle differenti merci pericolose (eccettuate le merci ammesse in quantità illimitata) contenute in un’unità di trasporto
-devono essere limitate in modo tale che «Q» non superi il valore 1; «Q» è calcolato secondo la formula seguente:
+La quantità «Q» delle differenti merci pericolose contenute in una unità di trasporto non deve superare il valore 1; «Q» è calcolato
+secondo la formula seguente:
 
-Circolazione stradale militare
+Calcolo delle limitazioni delle quantità nel caso di più merci pericolose in una unità di trasporto
 
-(2)
+22
+31
 
-0012
-
-0012
-
-0012
+Organizzazione e amministrazione
 
 0012
 
@@ -2671,13 +2846,6 @@ Circolazione stradale militare
 0012
 
 0012
-0012
-0012
-0012
-
-(1)
-
-590-0440
 
 590-0510
 
@@ -2691,21 +2859,41 @@ Circolazione stradale militare
 
 590-0521
 
-590-0525
+45
 
-590-0530
-590-0531
-590-0532
-590-0533
+0012
 
-42
+0012
 
-No UN
+590-0445
+
+0012
+
+0012
+
+590-0440
+
+590-0509
+
+(2)
+
+(1)
+
+590-0500
+
+No
+ONU
 
 NDEs
 
-5,6MM MATCH TRAININGS
-PAT
+1
+
+1
+
+1
+
+(4)
+
 7,5MM MATCH PAT
 TOMBAK 11,4G KL W 1
 7,5MM MATCH PAT
@@ -2718,26 +2906,6 @@ TOMBAK 12,4G KL W 2
 TOMBAK 13,0G KL W 1
 7,5MM MATCH PAT
 TOMBAK 13,0G KL W 2
-7,5MM MATCH TRAININGS
-PAT
-7,5MM SWISS MATCH 9,7G
-7,5MM SWISS MATCH 10,9G
-7,5MM SWISS MATCH 12,3G
-7,5MM SWISS MATCH 13,0G
-
-(3)
-
-Nome e descrizione
-
-Specificazione della merce pericolosa
-
-Classe 1
-
-Organizzazione e amministrazione
-
-1
-1
-1
 1
 
 1
@@ -2749,18 +2917,9 @@ Organizzazione e amministrazione
 1
 
 1
-
-1
-
-1
-
-1
-
-(4)
 
 1.4S
-1.4S
-1.4S
+
 1.4S
 
 1.4S
@@ -2781,12 +2940,8 @@ Organizzazione e amministrazione
 
 (5)
 
-Classe Codice
-di classificazione
+1.2E
 
-1.2E
-1.2E
-1.2E
 1.2E
 
 1.2E
@@ -2808,8 +2963,7 @@ di classificazione
 (6)
 
 illimitata
-illimitata
-illimitata
+
 illimitata
 
 illimitata
@@ -2831,8 +2985,7 @@ illimitata
 (7)
 
 –
-–
-–
+
 –
 
 –
@@ -2853,17 +3006,6 @@ illimitata
 
 (8)
 
-Moltiplicatore
-
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
-
-0.0033
-0.0033
-0.0033
 0.0033
 
 0.0033
@@ -2878,19 +3020,46 @@ isolata (kg)
 
 0.0033
 
-0.0033
+0.0006
+
+0.0004
 
 0.0016
 
 (9)
 
-MEN per
-colpo o per
-pezzo in kg
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
+7,5MM MATCH TRAINING 11,3G 1
+
+6MM SWISS MATCH
+
+5,6MM MATCH TRAININGS
+PAT
+223 SWISS P 4,47G
+
+(3)
+
+Nome e descrizione
+
+Specificazione della merce pericolosa
+
+Materie e oggetti esplosivi
+
+Classe 1
+
+Circolazione stradale militare
 
 50
-50
-50
+
 50
 
 50
@@ -2912,8 +3081,7 @@ pezzo in kg
 (10)
 
 1000
-1000
-1000
+
 1000
 
 1000
@@ -2935,8 +3103,7 @@ pezzo in kg
 (11)
 
 –
-–
-–
+
 –
 
 –
@@ -2957,18 +3124,16 @@ pezzo in kg
 
 (12)
 
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
 
 Galleria
 
 –
-–
-–
+
 –
 
 –
@@ -2997,81 +3162,756 @@ protette
 
 510.710
 
-(2)
-
-0012
-0012
-0012
-0301
-
-0012
+0414
 
 0279
-0414
-0279
-0414
-0414
-0414
-0414
-0414
-0301
 
-inert
+0414
+
+590-0860
+
+590-0861
+
+590-0862
+
+590-0863
+
+46
+
+0009
+
+0279
+
+590-0765
+
 0012
 
-0301
-
-(1)
+0012
 
 590-0660
-590-0661
-590-0662
-590-0663
 
 590-0760
 
-590-0860
-590-0861
-590-0862
-590-0863
-590-0864
-590-0865
-590-0866
-590-0867
-590-0920
+0012
 
-590-0921
-590-0922
+590-0533
 
-590-0930
+0301
 
-43
+0012
 
-No UN
+590-0532
+
+590-0663
+
+0012
+
+590-0531
+
+0012
+
+0012
+
+590-0530
+
+0012
+
+0012
+
+590-0525
+
+590-0662
+
+(2)
+
+(1)
+
+590-0661
+
+No
+ONU
 
 NDEs
 
-MZGW 91 SCHROT PAT 00
-MZGW 91 SCHROT PAT 02
-MZGW 91 FLINTENLAUF PAT
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+(4)
+
+12CM MW TEIL LADG ENTS
+
+8,1CM MW TEIL LADG ENTS
+
+7,1CM W TEIL LADG ENTS
+
+6CM W TEIL LADG ENTS
+
+1
+
+1
+
+1
+
+1
+
+1.2C
+
+1.1C
+
+1.2C
+
+1.1C
+
+1.2G
+
+1.4S
+
+1.4G
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+(5)
+
+1.2E
+
+1.1E
+
+1.2E
+
+1.1E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+(6)
+
+20
+
+20
+
+20
+
+20
+
+20
+
+illimitata
+
+333
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+(7)
+
+50
+
+50
+
+50
+
+50
+
+50
+
+–
+
+3
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+(8)
+
+10.0000
+
+10.0000
+
+10.0000
+
+10.0000
+
+0.0432
+
+0.0033
+
+0.0182
+
+0.0018
+
+0.0020
+
+0.0020
+
+0.0030
+
+0.0030
+
+0.0030
+
+0.0030
+
+0.0033
+
+(9)
+
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
 MZGW 91 TRAENENGAS
+1
 PAT CS
 10,4X33MM GW PAT ZU
+1
 G 150
-6CM W TEIL LADG ENTS
-7,1CM W TEIL LADG ENTS
-8,1CM MW TEIL LADG ENTS
-12CM MW TEIL LADG ENTS
-10,5CM KAN TEIL LADG ENTS
-10,5CM HB TEIL LADG ENTS
-15CM KAN TEIL LADG ENTS
-15,5CM TEIL LADG ENTS
+20MM FLZ KAN 92 UPAT 92 LSP 1
+
+MZGW 91 FLINTENLAUF PAT
+
+MZGW 91 SCHROT PAT 02
+
+MZGW 91 SCHROT PAT 00
+
+7,5MM SWISS MATCH 13,0G
+
+7,5MM SWISS MATCH 12,3G
+
+7,5MM SWISS MATCH 10,9G
+
+7,5MM MATCH TRAININGS
+PAT
+7,5MM SWISS MATCH 9,7G
+
+(3)
+
+Nome e descrizione
+
+Specificazione della merce pericolosa
+
+Organizzazione e amministrazione
+
+50
+
+5
+
+50
+
+5
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+(10)
+
+1000
+
+100
+
+1000
+
+100
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+(11)
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+(12)
+
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
+
+Galleria
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+(13)
+
+Divieto
+di circolazione in
+prossimità
+di acque
+protette
+
+510.710
+
+0303
+
+0428
+
+0006
+
+590-0931
+
+590-0932
+
+590-0948
+
+47
+
+0303
+
+0301
+
+590-0924
+
+0301
+
+0454
+
+590-0924
+
+590-0930
+
+0358
+
+590-0923
+
+590-0927
+
+inert
+
+0012
+
+590-0922
+
+590-0920
+
+590-0921
+
+0414
+
+0301
+
+590-0867
+
+0414
+
+0414
+
+0414
+
+590-0864
+
+590-0866
+
+(2)
+
+(1)
+
+590-0865
+
+No
+ONU
+
+NDEs
+
+–
+
+1
+
+1
+
+1
+
+1
+
+1
+
+(4)
+
+12CM WG 68 MVZ 68 LADG 0-6
+LAW ABSCH
+
+KPET 77 EL ZUE
+
+RK 77 EL ZUE
+
+TRAENENGASK 77 EL ZUE
+
+TGW 73 NB G
+
+TGW 73 CS G
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1.1E
+
+1.1G
+
+1.4G
+
+1.4G
+
+1.4G
+
+1.4G
+
+1.4S
+
+1.4S
+
+1.4S
+
+–
+
+1.4G
+
+1.2C
+
+1.2C
+
+1.2C
+
+1.2C
+
+(5)
+
+1.1E
+
+1.1E
+
+1.2E
+
+1.2E
+
+1.4G
+
+1.4G
+
+1.4S
+
+1.4S
+
+1.2E
+
+–
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+(6)
+
+20
+
+20
+
+333
+
+333
+
+333
+
+333
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+333
+
+20
+
+20
+
+20
+
+20
+
+(7)
+
+50
+
+50
+
+3
+
+3
+
+3
+
+3
+
+–
+
+–
+
+–
+
+–
+
+3
+
+50
+
+50
+
+50
+
+50
+
+(8)
+
+3.7200
+
+0.0750
+
+0.0440
+
+0.0270
+
+0.1300
+
+0.1300
+
+0.0019
+
+0.0019
+
+0.0022
+
+–
+
+0.2843
+
+35.0000
+
+35.0000
+
+35.0000
+
+35.0000
+
+(9)
+
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
+PROIE GRANI CAUCC
+1
+TW 91 + CART PROP 44 F
+KIPPHEBELZÜNDER ZU
+1
+TRÄNENGAS PAT (TW 91)
+ZUE 00 ZU CS G U NB G (TGW 73) 1
+
 GRAN LACRIMOGENO TW 91+
 CART PROP 44 F
 GRAN ESER TW 91
-PROIE GRANI CAUCC
-TW 91 + CART PROP 44 F
-TRAENENGASK 77 EL ZUE
+
+15,5CM TEIL LADG ENTS
+
+15CM KAN TEIL LADG ENTS
+
+10,5CM HB TEIL LADG ENTS
+
+10,5CM KAN TEIL LADG ENTS
 
 (3)
 
@@ -3081,209 +3921,66 @@ Specificazione della merce pericolosa
 
 Circolazione stradale militare
 
-1
-
-–
-1
-
-1
-1
-1
-1
-1
-1
-1
-1
-1
-
-1
-
-1
-1
-1
-1
-
-(4)
-
-1.4G
-
-–
-1.4S
-
-1.1C
-1.2C
-1.1C
-1.2C
-1.2C
-1.2C
-1.2C
-1.2C
-1.4G
-
-1.4S
-
-1.4S
-1.4S
-1.4S
-1.4G
-
-(5)
-
-Classe Codice
-di classificazione
-
-1.2E
-
-–
-1.2E
-
-1.1E
-1.2E
-1.1E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-
-1.2E
-
-1.2E
-1.2E
-1.2E
-1.2E
-
-(6)
-
-333
-
-illimitata
-illimitata
-
-20
-20
-20
-20
-20
-20
-20
-20
-333
-
-illimitata
-
-illimitata
-illimitata
-illimitata
-333
-
-(7)
-
-3
-
-–
-–
-
-50
-50
-50
-50
-50
-50
-50
-50
-3
-
-–
-
-–
-–
-–
-3
-
-(8)
-
-Moltiplicatore
-
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
-
-0.0270
-
-–
-0.0022
-
-10.0000
-10.0000
-10.0000
-10.0000
-35.0000
-35.0000
-35.0000
-35.0000
-0.1322
-
-0.0033
-
-0.0014
-0.0014
-0.0014
-0.0182
-
-(9)
-
-MEN per
-colpo o per
-pezzo in kg
-
-50
-
-illimitata
-50
+5
 
 5
+
 50
-5
-50
-50
-50
-50
-50
+
 50
 
 50
 
 50
+
 50
+
 50
+
+50
+
+illimitata
+
+50
+
+50
+
+50
+
+50
+
 50
 
 (10)
 
+100
+
+100
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
 1000
 
 –
+
 1000
 
-100
-1000
-100
-1000
-1000
-1000
-1000
-1000
 1000
 
 1000
 
 1000
-1000
-1000
+
 1000
 
 (11)
@@ -3291,21 +3988,11 @@ illimitata
 –
 
 –
-–
-–
-–
-–
-–
-–
 
 –
 
 –
-–
-–
-–
-–
-–
+
 –
 
 –
@@ -3313,6 +4000,11 @@ illimitata
 –
 
 –
+
+–
+
+–
+
 –
 
 –
@@ -3320,13 +4012,47 @@ illimitata
 –
 
 –
+
+–
+
+(12)
+
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
+
+Galleria
+
+–
+
 –
 
 –
 
 –
+
 –
+
 –
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
 –
 
 (13)
@@ -3337,101 +4063,268 @@ prossimità
 di acque
 protette
 
-–
-
-–
-–
-–
-–
-
-(12)
-
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
-
-Galleria
-
 510.710
 
-(2)
-
-0303
-0428
-0006
-
-0131
-0012
-0012
 0012
 
 0012
+
+591-1108
+
+591-1115
+
+48
+
 0012
 
 0012
-0012
+
+591-1065
+
+591-1100
 
 0012
-0012
 
-0012
-0012
-0012
-
-(1)
-
-590-0931
-590-0932
-590-0948
-
-590-0950
-591-0311
-591-1050
-591-1050
-
-591-1055
 591-1060
 
 591-1100
-591-1100
 
-591-1108
-591-1115
+0012
 
-591-1172
-591-1232
-591-1240
+0012
 
-44
+591-1055
 
-No UN
+0012
+
+591-1050
+
+0408
+
+591-0235
+
+0012
+
+0414
+
+591-0109
+
+0012
+
+0131
+
+590-0950
+
+591-1050
+
+(2)
+
+(1)
+
+591-0311
+
+No
+ONU
 
 NDEs
 
-RK 77 EL ZUE
-KPET 77 EL ZUE
-12CM WG 68 MVZ 68 LADG 0-6
-LAW ABSCH
-EL ZUE KAP 77
-CART 6,45MM 80 F
-CART 5,6MM 90 F
-TASCHENMUNITION 5,6MM
-GW PAT 90
-CART LUM 5,6MM 90 F
-CART 5,6MM 90 F
-(MAG F ASS)
-CART 7,5MM 11 F
+1
+
+(4)
+
+CART 7,5MM 11 F E CART
+LUM 11 (5:1)
+
 TASCHENMUNITION 7,5MM
 GP 11
 CART LUM 7,5MM 11
-CART 7,5MM 11 F E CART
-LUM 11 (5:1)
-CART PROP 44 F
-CART 7,65MM 03 PIST
-CART 9MM 41 PIST
+
+CART 5,6MM 90 F
+(MAG F ASS)
+CART 5,6MM 90 F E CART LUM
+90 F (3:1)
+CART 7,5MM 11 F
+
+TASCHENMUNITION 5,6MM
+GW PAT 90
+CART LUM 5,6MM 90 F
+
+CART 5,6MM 90 F
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.1D
+
+1.2C
+
+1.4S
+
+(5)
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.1E
+
+1.2E
+
+1.2E
+
+(6)
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+20
+
+20
+
+illimitata
+
+(7)
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+–
+
+50
+
+50
+
+–
+
+(8)
+
+0.0038
+
+0.0038
+
+0.0800
+
+0.0033
+
+1.0016
+
+0.0016
+
+0.0019
+
+0.0800
+
+0.0016
+0.0016
+
+0.0085
+
+13.0000
+
+0.0001
+
+(9)
+
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
+15,5CM CAN CARICHE 7 A 9 PER 1
+BISON
+AMZ M9327A1 (LM 8,1CM, GRAN 1
+LANC 94 AMZ CRCA 0-6)
+CART 6,45MM 80 F
+1
+
+EL ZUE KAP 77
 
 (3)
 
@@ -3441,266 +4334,118 @@ Specificazione della merce pericolosa
 
 Organizzazione e amministrazione
 
-1
-1
-1
-
-1
-1
-
-1
-1
-
-1
-1
-
-1
-1
-1
-1
-
-1
-1
-1
-
-(4)
-
-1.4S
-1.4S
-1.4S
-
-1.4S
-1.4S
-
-1.4S
-1.4S
-
-1.4S
-1.4S
-
-1.4S
-1.4S
-1.4S
-1.4S
-
-1.4G
-1.1G
-1.1E
-
-(5)
-
-Classe Codice
-di classificazione
-
-1.2E
-1.2E
-1.2E
-
-1.2E
-1.2E
-
-1.2E
-1.2E
-
-1.2E
-1.2E
-
-1.2E
-1.2E
-1.2E
-1.2E
-
-1.2E
-1.1E
-1.1E
-
-(6)
-
-illimitata
-illimitata
-illimitata
-
-illimitata
-illimitata
-
-illimitata
-illimitata
-
-illimitata
-illimitata
-
-illimitata
-illimitata
-illimitata
-illimitata
-
-333
-20
-20
-
-(7)
-
-–
-–
-–
-
-–
-–
-
-–
-–
-
-–
-–
-
-–
-–
-–
-–
-
-3
-50
 50
 
-(8)
-
-Moltiplicatore
-
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
-
-0.0022
-0.0004
-0.0004
-
-0.0038
-0.0038
-
-0.0033
-0.0800
-
-0.0019
-0.0016
-
-0.0001
-0.0016
-0.0016
-0.0800
-
-0.0440
-0.0750
-3.7200
-
-(9)
-
-MEN per
-colpo o per
-pezzo in kg
+50
 
 50
+
 50
+
+50
+
+50
+
+50
+
 50
 
 50
 50
 
-50
-50
-
-50
-50
-
-50
-50
-50
-50
-
-50
 5
-5
+
+50
+
+50
 
 (10)
 
 1000
+
 1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
 1000
 
 1000
 1000
 
-1000
-1000
-
-1000
-1000
-
-1000
-1000
-1000
-1000
-
-1000
 100
-100
+
+1000
+
+1000
 
 (11)
 
 –
+
 –
+
+–
+
+–
+
+–
+
+–
+
+–
+
 –
 
 –
 –
 
 –
-–
 
 –
-–
 
-–
-–
-–
-–
-
-–
-–
 –
 
 (12)
 
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
 
 Galleria
 
 –
+
 –
+
+–
+
+–
+
+–
+
+–
+
+–
+
 –
 
 –
 –
 
 –
-–
 
 –
-–
 
-–
-–
-–
-–
-
-–
-–
 –
 
 (13)
@@ -3713,28 +4458,52 @@ protette
 
 510.710
 
-0339
-0339
+(2)
+
+0012
+
+0012
+
+0012
+
+0012
+
+0012
+
+0012
+
+0012
 
 0339
 
-0300
+0339
 
-0300
-
-0300
-
-0321
-
-0321
-
-0321
+0339
 
 0009
+
+0009
+
+0300
+
+(1)
+
+591-1172
+
+591-1220
+
+591-1232
+
+591-1235
+
+591-1236
+
+591-1240
 
 591-1240
 
 591-1262
+
 591-1269
 
 591-1270
@@ -3745,57 +4514,13 @@ protette
 
 591-1280
 
-591-1354
+49
 
-591-1362
-
-591-1363
-
-591-1364
-
-45
-
-(2)
-
-0012
-
-(1)
-
-No UN
+No
+ONU
 
 NDEs
 
-TASCHENMUNITION 9MM
-PIST PAT 41
-CART FUM 12,7MM 57 LUM
-MITR 12,7MM 64, CART
-PERF INC 65 LUM (NAS CARI)
-MITR 12,7MM 64, CART
-PERF INC 64 + CART PERF INC
-65 LUM
-MITR 12,7MM 64, CART AC
-ESP 92
-MITR 12,7MM 64, CART AC
-ESP 93 LUM
-MITR 12,7MM 64, CART AC
-ESP 92 + CART AC ESP 93 LUM
-CAN HISPANO 20MM, GRAN
-MI INC MZ HS 48
-CAN 48/73 20MM, CART
-MI INC 82 MZ
-CAN 48/73 20MM, CART
-MI INC 82 MZ LUM
-CAN 48/73 20MM, CART
-PERF NOCC 83 LUM
-
-(3)
-
-Nome e descrizione
-
-Specificazione della merce pericolosa
-
-Circolazione stradale militare
-
 1
 
 1
@@ -3808,16 +4533,43 @@ Circolazione stradale militare
 
 1
 
-1
-
-1
-
-1
 1
 
 1
 
 (4)
+
+1.4G
+
+1.2G
+
+1.2G
+
+1.4C
+
+1.4C
+
+1.4C
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+(5)
+
+1.2E
+
+1.2G
 
 1.2G
 
@@ -3827,54 +4579,23 @@ Circolazione stradale militare
 
 1.2E
 
-1.4G
+1.2E
 
-1.4G
-
-1.4G
-
-1.4C
-
-1.4C
-1.4C
+1.2E
 
 1.4S
 
-(5)
-
-Classe Codice
-di classificazione
+1.4S
 
 1.2E
 
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
 1.2E
 
 1.2E
 
 (6)
 
-20
-
-20
-
-20
-
-20
+333
 
 333
 
@@ -3885,19 +4606,24 @@ di classificazione
 333
 
 333
-333
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
 
 illimitata
 
 (7)
 
-50
-
-50
-
-50
-
-50
+3
 
 3
 
@@ -3908,46 +4634,101 @@ illimitata
 3
 
 3
-3
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
 
 –
 
 (8)
 
-Moltiplicatore
+0.0180
 
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
+0.0180
 
-0.0355
-
-0.0404
-
-0.0404
-
-0.0500
-
-0.0260
-
-0.0260
-
-0.0230
+0.0180
 
 0.0152
 
-0.0116
 0.0159
+
+0.0116
 
 0.0200
 
+0.0004
+
+0.0056
+
+0.0056
+
+0.0004
+
+0.0004
+
+0.0022
+
 (9)
 
-MEN per
-colpo o per
-pezzo in kg
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
+MITR 12,7MM 64, CART
+1
+PERF INC 65 LUM (NAS CARI)
+MITR 12,7MM 64, CART
+1
+PERF INC 64 + CART PERF INC 65
+LUM
+MITR 12,7MM 64, CART AC
+1
+ESP 92
+MITR 12,7MM 64, CART AC
+1
+ESP 93 LUM
+MITR 12,7MM 64, CART AC
+1
+ESP 92 + CART AC ESP 93 LUM
+
+TASCHENMUNITION 9MM
+PIST PAT 41
+CART FUM 12,7MM 57 LUM
+
+CART 9MM 41 PIST
+
+CART 8,6MM C P 05 F
+
+CART 8,6MM 04 F
+
+CART 7,65MM 03 PIST
+
+CART 326 7,65MM PIST
+
+CART PROP 44 F
+
+(3)
+
+Nome e descrizione
+
+Specificazione della merce pericolosa
+
+Circolazione stradale militare
 
 50
 
@@ -3966,6 +4747,11 @@ pezzo in kg
 50
 
 50
+
+50
+
+50
+
 50
 
 50
@@ -3989,6 +4775,11 @@ pezzo in kg
 1000
 
 1000
+
+1000
+
+1000
+
 1000
 
 1000
@@ -4012,18 +4803,22 @@ pezzo in kg
 –
 
 –
+
+–
+
+–
+
 –
 
 –
 
 (12)
 
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
 
 Galleria
 
@@ -4044,6 +4839,11 @@ Galleria
 –
 
 –
+
+–
+
+–
+
 –
 
 –
@@ -4066,6 +4866,14 @@ protette
 
 0321
 
+0009
+
+0321
+
+0321
+
+0321
+
 0339
 
 0009
@@ -4074,15 +4882,15 @@ protette
 
 0321
 
-0322
-
-0321
-
-0322
-
-0009
-
 (1)
+
+591-1354
+
+591-1362
+
+591-1363
+
+591-1364
 
 591-1370
 
@@ -4098,20 +4906,21 @@ protette
 
 591-1400
 
-591-1402
+50
 
-591-1403
-
-591-1404
-
-591-1405
-
-46
-
-No UN
+No
+ONU
 
 NDEs
 
+CAN HISPANO 20MM, GRAN
+MI INC MZ HS 48
+CAN 48/73 20MM, CART
+MI INC 82 MZ
+CAN 48/73 20MM, CART
+MI INC 82 MZ LUM
+CAN 48/73 20MM, CART
+PERF NOCC 83 LUM
 CAN 48/73 20MM, CART
 MI INC 82 MZ E CART
 MI INC 82 MZ LUM
@@ -4127,14 +4936,6 @@ CAN DCA 20MM 54,
 CART MI INC 90 BOZ
 CAN AV 20MM 76,
 CART MI INC MZ
-CAN AV 20MM 76,
-CART PERF INC
-CAN AV 20MM 76, CART
-MI INC MZ + CART PERF INC
-CAN AV 20MM 76, CART
-MI INC MZ + CART PERF INC
-20MM FLZ KAN 92 PZ
-SPR PAT 92
 
 (3)
 
@@ -4168,14 +4969,6 @@ Organizzazione e amministrazione
 
 (4)
 
-1.2G
-
-1.2E
-
-1.2E
-
-1.2E
-
 1.2E
 
 1.2E
@@ -4190,10 +4983,15 @@ Organizzazione e amministrazione
 
 1.2E
 
-(5)
+1.2G
 
-Classe Codice
-di classificazione
+1.2E
+
+1.2E
+
+1.2E
+
+(5)
 
 1.2E
 
@@ -4225,15 +5023,15 @@ di classificazione
 
 20
 
-20
-
-20
-
-20
-
-20
-
 333
+
+20
+
+20
+
+20
+
+20
 
 20
 
@@ -4249,15 +5047,15 @@ di classificazione
 
 50
 
-50
-
-50
-
-50
-
-50
-
 3
+
+50
+
+50
+
+50
+
+50
 
 50
 
@@ -4267,25 +5065,9 @@ di classificazione
 
 (8)
 
-Moltiplicatore
-
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
-
-0.0432
-
-0.0942
-
-0.0942
-
-0.0380
-
 0.0497
 
-0.0692
+0.0710
 
 0.0675
 
@@ -4297,11 +5079,25 @@ isolata (kg)
 
 0.0808
 
+0.0355
+
+0.0404
+
+0.0404
+
+0.0500
+
 (9)
 
-MEN per
-colpo o per
-pezzo in kg
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
 
 50
 
@@ -4375,12 +5171,11 @@ pezzo in kg
 
 (12)
 
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
 
 Galleria
 
@@ -4418,10 +5213,16 @@ protette
 
 (2)
 
+0322
+
 0321
+
+0322
 
 0009
 
+0339
+
 0321
 
 0321
@@ -4433,16 +5234,18 @@ protette
 0321
 
 0328
-
-0328
-
-0321
 
 (1)
 
-591-1406
+591-1402
+
+591-1403
+
+591-1404
 
 591-1420
+
+591-1430
 
 591-1470
 
@@ -4456,20 +5259,13 @@ protette
 
 591-1500
 
-591-1505
+51
 
-591-1540
-
-47
-
-No UN
+No
+ONU
 
 NDEs
 
-30MM FLZ KAN 65 MI BR G
-MZ U PZ BR G BOZ
-CAN AV 20MM 92, CART AC
-ESP 92
 CAN AV 30MM 58/89,
 CART MI INC MZ
 CAN AV 30MM 65, GRAN
@@ -4484,10 +5280,16 @@ CAN AV 30MM 58 E 65,
 GRAN PERF INC BOZ
 30MM CAN C ARM GRAN 00
 CART FRECCIA LUM
-30MM CAN C ARM GRAN 00
-CART POLI LUM
-CAN DCA 35MM 63,
-GRAN MI INC MZ
+
+CAN AV 20MM 76,
+CART PERF INC
+CAN AV 20MM 76, CART
+MI INC MZ + CART PERF INC
+CAN AV 20MM 76, CART
+MI INC MZ + CART PERF INC
+CAN AV 20MM 92, CART AC
+ESP 92
+CAN AV 20MM 92 CART POLI
 
 (3)
 
@@ -4517,12 +5319,10 @@ Circolazione stradale militare
 
 1
 
+1
+
 (4)
 
-1.2E
-
-1.2C
-
 1.2C
 
 1.2E
@@ -4534,38 +5334,19 @@ Circolazione stradale militare
 1.2E
 
 1.2E
+
+1.4C
 
 1.2G
 
 1.2E
 
+1.2E
+
+1.2E
+
 (5)
 
-Classe Codice
-di classificazione
-
-1.2E
-
-(1.2C)
-
-(1.2C)
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-(6)
-
 20
 
 20
@@ -4576,7 +5357,7 @@ di classificazione
 
 20
 
-20
+333
 
 20
 
@@ -4588,7 +5369,29 @@ di classificazione
 
 (7)
 
-50
+(1.2C) 20
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.4C
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+(6)
 
 50
 
@@ -4599,6 +5402,10 @@ di classificazione
 50
 
 50
+
+50
+
+3
 
 50
 
@@ -4610,19 +5417,7 @@ di classificazione
 
 (8)
 
-Moltiplicatore
-
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
-
-0.4550
-
-0.1820
-
-0.1870
+0.1860
 
 0.0650
 
@@ -4634,15 +5429,29 @@ isolata (kg)
 
 0.0732
 
+0.0400
+
 0.4320
 
-0.0890
+0.0942
+
+0.0942
+
+0.0380
 
 (9)
 
-MEN per
-colpo o per
-pezzo in kg
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
+50
 
 50
 
@@ -4686,7 +5495,11 @@ pezzo in kg
 
 1000
 
+1000
+
 (11)
+
+–
 
 –
 
@@ -4710,14 +5523,15 @@ pezzo in kg
 
 (12)
 
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
 
 Galleria
+
+–
 
 –
 
@@ -4755,26 +5569,29 @@ protette
 
 0321
 
+0328
+
+0321
+
 0321
 
 0321
 
 0171
-0171
-
-0321
 
 0171
 
-0015
-
 0321
 
-0321
+0171
 
-0169
+0242
 
 (1)
+
+591-1505
+
+591-1540
 
 591-1544
 
@@ -4785,26 +5602,38 @@ protette
 591-1560
 
 591-1570
+
 591-1601
 
 591-1823
 
 591-1831
 
-591-1837
+591-1833
 
-591-1840
+52
 
-591-1842
-
-591-2020
-
-48
-
-No UN
+No
+ONU
 
 NDEs
 
+LM 8,1CM, CRCA GRANDI DIST
+(GRAN LANC 66)
+
+TL 7,1CM, GRAN ILLUM
+74 ZZ
+LM 8,1CM, GRAN LANC
+66 + MVZ 55
+LM 8,1CM, GRAN ILLUM
+73 ZZ CRCA 0-6
+
+1
+
+30MM CAN C ARM GRAN 00
+CART POLI LUM
+CAN DCA 35MM 63,
+GRAN MI INC MZ
 CAN DCA 35MM 63,
 GRAN LUM
 CAN DCA 35MM 63/90,
@@ -4814,20 +5643,156 @@ CART MI INC 93 MZ LUM
 CART SCHEGGE 40MM
 97 MZ F
 TL 6CM GRAN ILLUM 87 ZZ
-TL 7,1CM, GRAN ILLUM
-74 ZZ
-LM 8,1CM, GRAN LANC
-66 + MVZ 55
-LM 8,1CM, GRAN ILLUM
-73 ZZ CRCA 0-6
-LM 8,1CM, GRAN LANC
-NEB 68 CRCA 0-6
-LM 8,1CM GRAN LANC 91
-MVZ CRCA 0-6
-LM 8,1CM, GRAN LANC 94
-AMZ CRCA 0-6
-CAN E OB 10,5CM,
-GRAN ACCI S SPO
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+(4)
+
+1.3C
+
+1.2G
+
+1.2E
+
+1.2G
+
+1.2G
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2C
+
+1.2E
+
+1.2C
+
+(5)
+
+(7)
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+(1.2C) 20
+
+(6)
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+(8)
+
+0.0600
+
+0.7260
+
+0.5640
+
+0.5520
+
+0.2528
+
+0.0384
+
+0.4450
+
+0.4450
+
+0.3540
+
+0.4550
+
+0.1820
+
+(9)
+
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
 
 (3)
 
@@ -4837,109 +5802,6 @@ Specificazione della merce pericolosa
 
 Organizzazione e amministrazione
 
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-1
-
-1
-
-1
-
-1
-
-1
-
-(4)
-
-1.2D
-
-1.2E
-
-1.2E
-
-1.2G
-
-1.2G
-
-1.2E
-
-1.2G
-1.2G
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2C
-
-(5)
-
-Classe Codice
-di classificazione
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-(6)
-
-20
-
-20
-
-20
-
-20
-
-20
-
-20
-
-20
-20
-
-20
-
-20
-
-20
-
-20
-
-(7)
-
 50
 
 50
@@ -4952,69 +5814,6 @@ di classificazione
 
 50
 
-50
-50
-
-50
-
-50
-
-50
-
-50
-
-(8)
-
-Moltiplicatore
-
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
-
-1.9800
-
-0.8760
-
-0.8760
-
-2.1200
-
-0.7260
-
-0.5640
-
-0.2528
-0.5520
-
-0.0411
-
-0.4550
-
-0.4450
-
-0.3540
-
-(9)
-
-MEN per
-colpo o per
-pezzo in kg
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
 50
 
 50
@@ -5040,7 +5839,6 @@ pezzo in kg
 1000
 
 1000
-1000
 
 1000
 
@@ -5065,7 +5863,6 @@ pezzo in kg
 –
 
 –
-–
 
 –
 
@@ -5077,12 +5874,11 @@ pezzo in kg
 
 (12)
 
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
 
 Galleria
 
@@ -5098,7 +5894,6 @@ Galleria
 
 –
 
-–
 –
 
 –
@@ -5121,77 +5916,266 @@ protette
 
 (2)
 
+0015
+
+0321
+
+0321
+
+0169
+
 0171
 
 0243
 
 0409
+
 0409
+
 0409
+
 0321
 
 0168
 
 0379
-0379
-0319
 
-0414
-0414
-0414
-0414
-0414
+0379
 
 (1)
+
+591-1837
+
+591-1840
+
+591-1842
+
+591-2020
 
 591-2023
 
 591-2024
 
 591-2040
+
 591-2042
+
 591-2046
+
 591-2058
 
 591-2059
 
 591-2060
+
 591-2062
-591-2064
 
-591-2066
-591-2068
-591-2074
-591-2076
-591-2084
+53
 
-49
-
-No UN
+No
+ONU
 
 NDEs
 
-CAN E OB 10,5CM,
-GRAN ILLUM 64 ZZ
-CAN E OB 10,5CM,
-GRAN FUM INC S SPO
-MZZ 44
+1
+1
+1
+1
+
+1
+1
+
 MZZ 47
+
 MVZ 46
+
 CAN 10,5CM, GRAN AFFUS
 MZ 63 + BOS, CRCA 5-6
 CAN 10,5CM, GRAN AFFUS
 MZ 63
 CAN 10,5CM, BOS
+
 CAN 10,5CM, BOS CORTO
-CAN 10,5CM, VITE INN,
-VITE INN AGG
-CAN 10,5CM, BOS, CRCA 1-4
-CAN 10,5CM, BOS, CRCA 4-6
-CAN 10,5CM, CRCA 1-4
-CAN 10,5CM, CRCA 4-6
-CAN 10,5CM, BOS, CRCA 5-6
-(GRAN AFFUS)
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+(4)
+
+1.4C
+
+1.4C
+
+1.1D
+
+1.2E
+
+1.2D
+
+1.2D
+
+1.2D
+
+1.2H
+
+1.2G
+
+1.2D
+
+1.2E
+
+1.2E
+
+1.2G
+
+(5)
+
+1.2E
+
+1.2E
+
+1.1E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2H
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+(6)
+
+333
+
+333
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+(7)
+
+3
+
+3
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+(8)
+
+0.0260
+
+0.0260
+
+2.1200
+
+7.0200
+
+0.0080
+
+0.0080
+
+0.0028
+
+2.0690
+
+0.5680
+
+1.9800
+
+0.8760
+
+0.8760
+
+1.4860
+
+(9)
+
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
+LM 8,1CM, GRAN LANC
+NEB 68 CRCA 0-6
+LM 8,1CM GRAN LANC 91
+MVZ CRCA 0-6
+LM 8,1CM, GRAN LANC 94
+AMZ CRCA 0-6
+CAN E OB 10,5CM,
+GRAN ACCI S SPO
+CAN E OB 10,5CM,
+GRAN ILLUM 64 ZZ
+CAN E OB 10,5CM,
+GRAN FUM INC S SPO
+MZZ 44
 
 (3)
 
@@ -5201,174 +6185,26 @@ Specificazione della merce pericolosa
 
 Circolazione stradale militare
 
-1
-1
-1
-1
-1
-
-1
-1
-1
-
-1
-
-1
-1
-1
-1
-
-1
-
-1
-
-(4)
-
-1.2C
-1.2C
-1.2C
-1.2C
-1.2C
-
-1.4C
-1.4C
-1.3G
-
-1.1D
-
-1.2D
-1.2D
-1.2D
-1.2E
-
-1.2H
-
-1.2G
-
-(5)
-
-Classe Codice
-di classificazione
-
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-
-1.2E
-1.2E
-1.2E
-
-1.1E
-
-1.2E
-1.2E
-1.2E
-1.2E
-
-1.2H
-
-1.2E
-
-(6)
-
-20
-20
-20
-20
-20
-
-333
-333
-20
-
-20
-
-20
-20
-20
-20
-
-20
-
-20
-
-(7)
-
-50
-50
-50
-50
 50
 
-3
-3
-50
-
-50
-
-50
-50
-50
-50
-
-50
-
-50
-
-(8)
-
-Moltiplicatore
-
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
-
-1.7000
-4.3000
-1.5050
-4.1000
-4.2500
-
-0.0260
-0.0260
-0.0260
-
-2.1200
-
-0.0028
-0.0080
-0.0080
-7.0200
-
-2.0690
-
-0.5680
-
-(9)
-
-MEN per
-colpo o per
-pezzo in kg
-
-50
-50
-50
-50
-50
-
-50
-50
 50
 
 5
 
 50
+
 50
+
 50
+
+50
+
+50
+
+50
+
+50
+
 50
 
 50
@@ -5378,20 +6214,25 @@ pezzo in kg
 (10)
 
 1000
-1000
-1000
-1000
-1000
 
-1000
-1000
 1000
 
 100
 
 1000
+
 1000
+
 1000
+
+1000
+
+1000
+
+1000
+
+1000
+
 1000
 
 1000
@@ -5401,20 +6242,25 @@ pezzo in kg
 (11)
 
 –
-–
-–
-–
-–
 
 –
-–
+
 –
 
 –
 
 –
+
 –
+
 –
+
+–
+
+–
+
+–
+
 –
 
 –
@@ -5423,30 +6269,34 @@ pezzo in kg
 
 (12)
 
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
 
 Galleria
 
 –
-–
-–
-–
-–
 
 –
-–
+
 –
 
 –
 
 –
+
 –
+
 –
+
+–
+
+–
+
+–
+
 –
 
 –
@@ -5465,6 +6315,18 @@ protette
 
 (2)
 
+0319
+
+0414
+
+0414
+
+0414
+
+0414
+
+0414
+
 0242
 
 0006
@@ -5474,20 +6336,24 @@ protette
 0328
 
 0242
+
 0242
+
 0006
-
-0414
-
-0409
-0409
-0243
-
-0409
-0414
-0242
 
 (1)
+
+591-2064
+
+591-2066
+
+591-2068
+
+591-2074
+
+591-2076
+
+591-2084
 
 591-2086
 
@@ -5498,25 +6364,41 @@ protette
 591-2115
 
 591-2124
+
 591-2130
+
 591-2200
 
-591-2201
+54
 
-591-2205
-591-2210
-591-2217
-
-591-2235
-591-2239
-591-2240
-
-50
-
-No UN
+No
+ONU
 
 NDEs
 
+1
+1
+1
+1
+1
+1
+
+1
+1
+1
+
+CAN 10,5CM, VITE INN,
+VITE INN AGG
+CAN 10,5CM, BOS, CRCA 1-4
+
+CAN 10,5CM, BOS, CRCA 4-6
+
+CAN 10,5CM, CRCA 1-4
+
+CAN 10,5CM, CRCA 4-6
+
+CAN 10,5CM, BOS, CRCA 5-6
+(GRAN AFFUS)
 CAN 10,5CM, CRCA SUPPL
 (GRAN AFFUS)
 CAN C ARM 10,5CM 60 E 61,
@@ -5526,41 +6408,11 @@ CART FRE LUM
 CAN C ARM 10,5CM 60 E 61,
 CART FRE 87 LUM
 OB 10,5CM, BOS, CRCA 1-5
+
 OB 10,5CM, BOS, CRCA 5-6
+
 LM 12CM, PROIE SUBMUN
 98 ZZ CRCA 0-5
-LM 12CM , CRCA SUPPL 6
-(LM 12CM, PROIE SUBMUN 98
-ZZ CRCA 0-5)
-MVZ 87
-AMZ 87
-LM 12CM, GRAN FUM INC
-61 S SPO
-MVZ 61 (LM 12CM)
-LM 12CM, CRCA 0
-LM 12CM, CRCA SUPPL 1-5
-
-(3)
-
-Nome e descrizione
-
-Specificazione della merce pericolosa
-
-Organizzazione e amministrazione
-
-1
-1
-1
-
-1
-1
-1
-
-1
-
-1
-1
-1
 
 1
 
@@ -5572,19 +6424,11 @@ Organizzazione e amministrazione
 
 (4)
 
-1.2D
-1.2C
-1.3C
-
-1.2D
-1.2D
-1.2H
-
-1.2C
-
-1.3C
-1.3C
 1.1E
+
+1.3C
+
+1.3C
 
 1.2C
 
@@ -5593,48 +6437,65 @@ Organizzazione e amministrazione
 1.1E
 
 1.3C
+
+1.2C
+
+1.2C
+
+1.2C
+
+1.2C
+
+1.2C
+
+1.3G
 
 (5)
 
-Classe Codice
-di classificazione
-
-1.2E
-1.2E
-1.2E
-
-1.2E
-1.2E
-1.2H
-
-1.2E
-
-1.2E
-1.2E
 1.1E
 
 1.2E
 
 1.2E
 
+1.2E
+
+1.2E
+
 1.1E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
 
 1.2E
 
 (6)
 
 20
-20
-20
 
-20
-20
 20
 
 20
 
 20
+
 20
+
+20
+
+20
+
+20
+
 20
 
 20
@@ -5648,17 +6509,21 @@ di classificazione
 (7)
 
 50
-50
-50
 
-50
-50
 50
 
 50
 
 50
+
 50
+
+50
+
+50
+
+50
+
 50
 
 50
@@ -5671,27 +6536,11 @@ di classificazione
 
 (8)
 
-Moltiplicatore
+1.6400
 
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
-
-0.0020
-0.0270
-0.4500
-
-0.0578
-0.0638
-3.0500
-
-0.1280
+2.2500
 
 1.3500
-2.2500
-1.0750
 
 5.8376
 
@@ -5701,72 +6550,110 @@ isolata (kg)
 
 0.1300
 
+4.2500
+
+4.1000
+
+1.5050
+
+4.3000
+
+1.7000
+
+0.0260
+
 (9)
 
-MEN per
-colpo o per
-pezzo in kg
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
+(3)
+
+Nome e descrizione
+
+Specificazione della merce pericolosa
+
+Organizzazione e amministrazione
+
+5
 
 50
-50
-50
 
-50
-50
 50
 
 50
 
 50
-50
+
 5
 
 50
 
 50
 
-5
+50
+
+50
+
+50
+
+50
 
 50
 
 (10)
 
-1000
-1000
-1000
-
-1000
-1000
-1000
-
-1000
-
-1000
-1000
 100
 
 1000
 
 1000
 
+1000
+
+1000
+
 100
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
 
 1000
 
 (11)
 
 –
-–
-–
 
-–
-–
 –
 
 –
 
 –
+
 –
+
+–
+
+–
+
+–
+
 –
 
 –
@@ -5779,27 +6666,428 @@ pezzo in kg
 
 (12)
 
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
 
 Galleria
 
 –
-–
-–
 
-–
-–
 –
 
 –
 
 –
+
 –
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+(13)
+
+Divieto
+di circolazione in
+prossimità
+di acque
+protette
+
+510.710
+
+0414
+
+0242
+
+0242
+
+591-2239
+
+591-2240
+
+591-2242
+
+55
+
+0409
+
+0409
+
+591-2235
+
+0171
+
+0243
+
+591-2217
+
+591-2252
+
+0243
+
+591-2215
+
+591-2250
+
+0409
+
+591-2210
+
+0242
+
+0409
+
+591-2205
+
+0321
+
+0414
+
+591-2201
+
+591-2248
+
+(2)
+
+(1)
+
+591-2243
+
+No
+ONU
+
+NDEs
+
+1
+1
+
+LM 12CM, CRCA SUPPL 1-5
+1
+
+MVZ 68
+LM 12CM, GRAN ILLUM
+74 ZZ CRCA 0-7
+
+LM 12CM, GRAN LANC 68
+MVZ 68 CRCA 0-7
+1
+
+1
+
+1
+
+LM 12CM, CRCA SUPPL 1-5 E 6-8 1
+
+LM 12CM, CRCA SUPPL 6-8
+
+1
+
+LM 12CM, CRCA 0
+
+1
+
+1.2G
+
+1.2D
+
+1.2E
+
+1.3C
+
+1.3C
+
+1.3C
+
+1.2C
+
+1.2D
+
+1.2H
+
+1.2H
+
+1.2D
+
+1
+
+LM 12CM, GRAN FUM INC 61 +
+MVZ 61 CRCA 0
+LM 12CM, GRAN FUM INC
+61 S SPO
+MVZ 61 (LM 12CM)
+
+1
+
+1.2D
+
+1.2C
+
+(5)
+
+AMZ 87
+
+(4)
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2H
+
+1.2H
+
+1.2E
+
+1.2E
+
+1.2E
+
+(6)
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+(7)
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+(8)
+
+2.6070
+
+0.0110
+
+3.8170
+
+1.3700
+
+0.9200
+
+0.4500
+
+0.0270
+
+0.0020
+
+3.0500
+
+3.0760
+
+0.0638
+
+0.0578
+
+2.3000
+
+(9)
+
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
+LM 12CM , CRCA SUPPL 6
+1
+(LM 12CM, PROIE SUBMUN 98 ZZ
+CRCA 0-5)
+MVZ 87
+1
+
+(3)
+
+Nome e descrizione
+
+Specificazione della merce pericolosa
+
+Circolazione stradale militare
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+(10)
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+(11)
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+(12)
+
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
+
+Galleria
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
 –
 
 –
@@ -5822,13 +7110,11 @@ protette
 
 (2)
 
-0242
-0321
-
 0171
 
-0171
 0169
+
+0321
 
 0321
 
@@ -5844,19 +7130,19 @@ protette
 
 0328
 
+0328
+
 (1)
 
-591-2242
-591-2248
-
-591-2252
-
 591-2253
+
 591-2255
 
 591-2256
 
 591-2257
+
+591-2258
 
 591-2260
 
@@ -5868,42 +7154,45 @@ protette
 
 591-2271
 
-51
+591-2272
 
-No UN
+56
+
+No
+ONU
 
 NDEs
 
-LM 12CM, CRCA SUPPL 6-8
-LM 12CM, GRAN LANC 68
-MVZ 68 CRCA 0-7
-LM 12CM, GRAN ILLUM
-74 ZZ CRCA 0-7
-LM 12CM, GRAN ILLUM 76 ZZ
+1
+
 LM 12CM, GRAN LANC
 87 S SPO
 LM 12CM, GRAN LANC
 88 AMZ CRCA 0-7
 LM 12CM, GRAN LANC
 95 MVZ CRCA 0-7
-LM 12CM, PROIE INT
-96 STRIX
-LM 12CM, SOSP CRCA
-96 STRIX
+
 LM 12CM, PROP SUPPL
-96 STRIX
+96 STRIX Ì;
 CAN C ARM 12CM,
 CART FRE 87 LUM
 CAN C ARM 12CM,
 CART FRE 90 LUM
+CAN C ARM 12CM,
+CART FRE 98 LUM
 
-(3)
+LM 12CM, SOSP CRCA
+96 STRIX Ì;
 
-Nome e descrizione
+LM 12CM, PROIE INT
+96 STRIX Ì;
 
-Specificazione della merce pericolosa
+LM 12CM, GRAN LANC 93 MVZ
+CRCA 0-7
 
-Circolazione stradale militare
+1
+
+LM 12CM, GRAN ILLUM 76 ZZ
 
 1
 
@@ -5920,14 +7209,12 @@ Circolazione stradale militare
 1
 
 1
-1
 
-1
-
-1
 1
 
 (4)
+
+1.2C
 
 1.2C
 
@@ -5943,26 +7230,41 @@ Circolazione stradale militare
 
 1.2E
 
-1.2G
+1.2E
+
 1.2D
 
 1.2G
 
-1.3C
-1.2E
-
 (5)
 
-Classe Codice
-di classificazione
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+(7)
+
+20
+
+20
+
+(1.2C) 20
 
 1.2E
 
 1.2E
 
-(1.2C)
+(1.2C) 20
 
-(1.1C)
+(1.1C) 20
 
 1.1E
 
@@ -5971,38 +7273,16 @@ di classificazione
 1.2E
 
 1.2E
-1.2E
 
 1.2E
 
-1.2E
 1.2E
 
 (6)
 
-20
+50
 
-20
-
-20
-
-20
-
-20
-
-20
-
-20
-
-20
-20
-
-20
-
-20
-20
-
-(7)
+50
 
 50
 
@@ -6019,50 +7299,54 @@ di classificazione
 50
 
 50
-50
 
-50
-
-50
 50
 
 (8)
 
-Moltiplicatore
-
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
+8.0660
 
 8.0660
 
 8.0660
 
-0.9230
+0.9850
 
-0.6500
+0.6550
 
-2.5000
+2.8300
+
+3.8250
 
 3.8200
 
 3.8200
 
-1.8000
 3.0000
 
-2.6070
-
-0.9200
-3.8170
+1.8000
 
 (9)
 
-MEN per
-colpo o per
-pezzo in kg
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
+(3)
+
+Nome e descrizione
+
+Specificazione della merce pericolosa
+
+Organizzazione e amministrazione
+
+50
 
 50
 
@@ -6079,11 +7363,9 @@ pezzo in kg
 50
 
 50
-50
 
 50
 
-50
 50
 
 (10)
@@ -6094,6 +7376,8 @@ pezzo in kg
 
 1000
 
+1000
+
 100
 
 100
@@ -6103,11 +7387,9 @@ pezzo in kg
 1000
 
 1000
-1000
 
 1000
 
-1000
 1000
 
 (11)
@@ -6127,21 +7409,20 @@ pezzo in kg
 –
 
 –
-–
 
 –
 
 –
+
 –
 
 (12)
 
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
 
 Galleria
 
@@ -6160,11 +7441,11 @@ Galleria
 –
 
 –
-–
 
 –
 
 –
+
 –
 
 (13)
@@ -6179,8 +7460,6 @@ protette
 
 (2)
 
-0328
-
 0006
 
 0320
@@ -6188,7 +7467,10 @@ protette
 0169
 
 0414
+
 0414
+
+0409
 
 0169
 
@@ -6197,13 +7479,14 @@ protette
 0414
 
 0379
+
 0414
+
 0414
+
 0168
 
 (1)
-
-591-2272
 
 591-2275
 
@@ -6212,7 +7495,10 @@ protette
 591-2450
 
 591-2454
+
 591-2456
+
+591-2472
 
 591-2480
 
@@ -6221,30 +7507,25 @@ protette
 591-2486
 
 591-2488
+
 591-2492
+
 591-2494
+
 591-2500
 
-52
+57
 
-No UN
+No
+ONU
 
 NDEs
 
-CAN TOR 15CM 58,
-GRAN ACCI S SPO
-CAN TOR 15CM 58, BOS,
-CRCA 1-3
-CAN TOR 15CM 58, BOS,
-CRCA 4-5
-CAN TOR 15CM 58, BOS
-CAN TOR 15CM 58, CRCA 1-3
-CAN TOR 15CM 58, CRCA 4-5
-OB 15,5CM 66, GRAN ACCI S
-SPO
+1
 
-CAN C ARM 12CM,
-CART FRE 98 LUM
+1
+1
+
 CAN C ARM 12CM,
 CART CRCA CAVA 87 LUM
 CAN E OB 15CM 42,
@@ -6252,20 +7533,19 @@ CART INN
 CAN 15CM 42,
 GRAN ACCI S SPO
 CAN 15CM 42, CRCA 1-3
+
 CAN 15CM 42, CRCA 4-5
 
-(3)
-
-Nome e descrizione
-
-Specificazione della merce pericolosa
-
-Organizzazione e amministrazione
+1
 
 1
+OB 15,5CM 66, GRAN ACCI S SPO 1
+
+CAN TOR 15CM 58, CRCA 4-5
+
 1
-1
-1
+
+CAN TOR 15CM 58, CRCA 1-3
 
 1
 
@@ -6274,11 +7554,15 @@ Organizzazione e amministrazione
 1
 
 1
-1
 
-1
-
-1
+AZ 58
+CAN TOR 15CM 58,
+GRAN ACCI S SPO
+CAN TOR 15CM 58, BOS,
+CRCA 1-3
+CAN TOR 15CM 58, BOS,
+CRCA 4-5
+CAN TOR 15CM 58, BOS
 
 1
 
@@ -6286,10 +7570,13 @@ Organizzazione e amministrazione
 
 (4)
 
-1.4C
-1.2C
-1.2C
 1.1D
+
+1.2C
+
+1.2C
+
+1.4C
 
 1.2C
 
@@ -6297,7 +7584,10 @@ Organizzazione e amministrazione
 
 1.2D
 
+1.2D
+
 1.2C
+
 1.2C
 
 1.2D
@@ -6306,16 +7596,8 @@ Organizzazione e amministrazione
 
 1.1E
 
-1.2C
-
 (5)
 
-Classe Codice
-di classificazione
-
-1.2E
-1.2E
-1.2E
 1.1E
 
 1.2E
@@ -6325,6 +7607,15 @@ di classificazione
 1.2E
 
 1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
 1.2E
 
 1.2E
@@ -6332,23 +7623,11 @@ di classificazione
 1.2E
 
 1.1E
-
-(1.2C)
 
 (6)
 
-333
-20
-20
 20
 
-20
-
-20
-
-20
-
-20
 20
 
 20
@@ -6356,23 +7635,27 @@ di classificazione
 333
 
 20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+333
 
 20
 
 (7)
 
-3
-50
-50
 50
 
-50
-
-50
-
-50
-
-50
 50
 
 50
@@ -6380,74 +7663,99 @@ di classificazione
 3
 
 50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+3
 
 50
 
 (8)
 
-Moltiplicatore
+6.7400
 
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
+11.4000
 
-0.0330
 3.9600
-11.4000
-13.7000
 
-11.4000
+0,0330
+
+11,4000
 
 4.0000
 
 5.6700
 
-4.0800
+0.0300
+
 11.4000
+
+4.0800
 
 5.6700
 
 0.0031
 
-8.2700
-
-9.5770
+8.1260
 
 (9)
 
-MEN per
-colpo o per
-pezzo in kg
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
 
-50
-50
-50
-5
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
 
-50
+(3)
 
-50
+Nome e descrizione
 
-50
+Specificazione della merce pericolosa
 
-50
-50
-
-50
-
-50
+Circolazione stradale militare
 
 5
 
 50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+5
 
 (10)
 
-1000
-1000
-1000
 100
 
 1000
@@ -6457,6 +7765,15 @@ pezzo in kg
 1000
 
 1000
+
+1000
+
+1000
+
+1000
+
+1000
+
 1000
 
 1000
@@ -6464,15 +7781,10 @@ pezzo in kg
 1000
 
 100
-
-1000
 
 (11)
 
 –
-–
-–
-–
 
 –
 
@@ -6481,6 +7793,13 @@ pezzo in kg
 –
 
 –
+
+–
+
+–
+
+–
+
 –
 
 –
@@ -6493,19 +7812,15 @@ pezzo in kg
 
 (12)
 
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
 
 Galleria
 
 –
-–
-–
-–
 
 –
 
@@ -6514,6 +7829,13 @@ Galleria
 –
 
 –
+
+–
+
+–
+
+–
+
 –
 
 –
@@ -6545,6 +7867,7 @@ protette
 0321
 
 0320
+
 0048
 
 0414
@@ -6552,12 +7875,14 @@ protette
 0414
 
 0409
+
 0409
+
 0409
+
 0410
+
 0409
-0410
-0414
 
 (1)
 
@@ -6570,6 +7895,7 @@ protette
 591-2504
 
 591-2505
+
 591-2506
 
 591-2508
@@ -6577,18 +7903,23 @@ protette
 591-2509
 
 591-2512
+
 591-2513
+
 591-2514
+
 591-2516
+
 591-2517
-591-2518
-591-2530
 
-53
+58
 
-No UN
+No
+ONU
 
 NDEs
+
+1
 
 OB 15,5CM 66, GRAN
 ILLUM S SPO
@@ -6599,44 +7930,35 @@ SUBMUN 88 S SPO
 OB 15,5CM, PROIE
 SUBMUN 90 S SPO (L DIST)
 OB 15,5CM 66, CART INN
+
+1
+1
+1
+1
+1
+1
+1
+1
+
+OB 15,5CM 66 E 74, CRCA 3-7
+
+MVZ 67
+
+MZZ 68
+
+ZZ 565
+
+ZZ 80
+
+ZZ 99
+
+MZZ 88
+
+1
+
 OB 15,5CM PROIE SUBMUN
 88 E 90 CESP SUPPL
-OB 15,5CM 74, CRCA
-SUPPL 8
-OB 15,5CM 66 E 74,
-CRCA 3-7
-MVZ 67
-MZZ 68
-ZZ 565
-ZZ 80
-ZZ 99
-MZZ 88
-CAN 15,5CM, CRCA 7-9
-
-(3)
-
-Nome e descrizione
-
-Specificazione della merce pericolosa
-
-Circolazione stradale militare
-
-1
-1
-1
-1
-1
-1
-1
-
-1
-
-1
-
-1
-1
-
-1
+OB 15,5CM 74, CRCA SUPPL 8
 
 1
 
@@ -6647,19 +7969,22 @@ Circolazione stradale militare
 (4)
 
 1.2D
-1.2D
-1.2D
+
 1.4D
+
 1.2D
-1.4D
-1.2C
+
+1.2D
+
+1.2D
 
 1.2C
 
 1.2C
+
+1.1D
 
 1.4G
-1.1D
 
 1.2E
 
@@ -6671,50 +7996,51 @@ Circolazione stradale militare
 
 (5)
 
-Classe Codice
-di classificazione
-
-20
-
-20
-
-333
-20
-
-20
-
-20
-
 20
 
 20
 
 (7)
 
-1.2E
 20
-1.2E
-20
-1.2E
-20
-1.2E
+
 333
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+333
+
 (1.2D) 20
-1.2E
-333
-1.2E
-20
 
 1.2E
 
 1.2E
 
 1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
 1.1E
 
 1.2E
 
-(1.1D)
+1.2E
+
+(1.1D) 20
 
 1.2H
 
@@ -6723,19 +8049,22 @@ di classificazione
 (6)
 
 50
-50
-50
+
 3
+
 50
-3
+
+50
+
 50
 
 50
 
 50
 
-3
 50
+
+3
 
 50
 
@@ -6747,28 +8076,23 @@ di classificazione
 
 (8)
 
-Moltiplicatore
+0.0007
 
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
+0.0002
+
+0.0005
+
+0.0150
 
 0.0200
-0.0150
-0.0005
-0.0002
-0.0007
-0.0004
-13.0000
 
 5.6000
 
 2.6000
 
-0.0020
 0.0600
+
+0.0020
 
 3.2100
 
@@ -6780,16 +8104,30 @@ isolata (kg)
 
 (9)
 
-MEN per
-colpo o per
-pezzo in kg
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
+(3)
+
+Nome e descrizione
+
+Specificazione della merce pericolosa
+
+Organizzazione e amministrazione
 
 50
+
 50
+
 50
-50
-50
-50
+
 50
 
 50
@@ -6797,7 +8135,10 @@ pezzo in kg
 50
 
 50
+
 5
+
+50
 
 50
 
@@ -6810,11 +8151,11 @@ pezzo in kg
 (10)
 
 1000
+
 1000
+
 1000
-1000
-1000
-1000
+
 1000
 
 1000
@@ -6822,7 +8163,10 @@ pezzo in kg
 1000
 
 1000
+
 100
+
+1000
 
 1000
 
@@ -6835,11 +8179,11 @@ pezzo in kg
 (11)
 
 –
+
 –
+
 –
-–
-–
-–
+
 –
 
 –
@@ -6847,6 +8191,9 @@ pezzo in kg
 –
 
 –
+
+–
+
 –
 
 –
@@ -6859,21 +8206,20 @@ pezzo in kg
 
 (12)
 
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
 
 Galleria
 
 –
+
 –
+
 –
-–
-–
-–
+
 –
 
 –
@@ -6881,6 +8227,9 @@ Galleria
 –
 
 –
+
+–
+
 –
 
 –
@@ -6901,144 +8250,147 @@ protette
 
 510.710
 
-(2)
+0276
 
-0414
-0414
+591-3241
 
-0409
-0181
-0181
-0181
+59
 
 0181
 
-0182
+591-3240
+
 0181
+
+591-3167
 
 inert
 
 0181
 
-0430
-
-0286
-0409
-
-(1)
-
-591-2531
-591-2535
-
-591-2550
-591-3150
 591-3151
-591-3166
-
-591-3167
-
-591-3210
-591-3220
 
 591-3235
 
-591-3240
+0409
 
-591-3241
+591-2550
 
-591-3242
-591-3243
+0181
 
-54
+0414
 
-No UN
+591-2535
+
+591-3220
+
+0414
+
+591-2531
+
+0182
+
+0414
+
+591-2530
+
+0182
+
+0410
+
+591-2518
+
+591-3211
+
+(2)
+
+(1)
+
+591-3210
+
+No
+ONU
 
 NDEs
 
+1
+1
+1
+1
+
+OB 15,5CM 66, GRAN
+FUM INC S SPO
 CAN 15,5CM CRCA CONT 10
-CAN 15,5CM CRCA
-CONT 7-9
+
+CAN 15,5CM CRCA CONT 7-9
+
 AMZ 91
-PZF, CART CRCA CAVA
-PZF, CART CRCA CAVA 95
-LR AC 8,3CM, R PERF
-CRCA CAVA 59
-LR AC 8,3CM, R PERF
-CRCA CAVA 89
-MIS DCA TA BL 84 RAPIER
+1
+
+MIS AV AA LL 63/91,
+TESTA GUID Ì;
+
+MIS AV AA LL 63/91
+PRONTO PER L’USO Ì;
+
 MIS DCA L TA BL 94
-STINGER
+STINGER Ì}
 MIS AV AA LL 63,
 IMPENNAGGIO
-MIS AV AA LL 63/91
-PRONTO PER L’USO
-MIS AV AA LL 63/91,
-TESTA GUID
-MIS AV AA LL 63/80, C ESP
-MIS AV AA LL 63/80, SPO
-AVVICI AZ 63/93
 
-(3)
-
-Nome e descrizione
-
-Specificazione della merce pericolosa
-
-Organizzazione e amministrazione
-
-1
-1
+MIS DCA TA 01 RAPIER Ì}
 
 1
 
-1
-
-–
-
-1
-1
-
-1
-
-1
-1
-1
-1
-
-1
-1
-
-(4)
-
-1.1D
-1.2D
-
-1.3G
+1.4C
 
 1.1E
 
 –
+
+–
+1
+
+1.1E
 
 1.2E
+
+1.2E
+
 1.1E
 
 1.1E
 
 1.2D
-1.1E
-1.1E
-1.1E
 
 1.2C
+
 1.2C
+
+1.2C
+
+1.4D
 
 (5)
 
-Classe Codice
-di classificazione
+1
 
-1.1E
-1.2E
+1
+
+MIS DCA TA BL 84 RAPIER Ì} 1
+
+LR AC 8,3CM, R PERF
+CRCA CAVA 89
+
+1
+
+1
+
+CAN 15,5CM, CRCA 7-9
+
+PZF, CART CRCA CAVA 95
+
+(4)
 
 1.2E
 
@@ -7046,79 +8398,83 @@ di classificazione
 
 –
 
-1.2E
-1.1E
-
 1.1E
 
 1.2E
+
+1.2E
+
 1.1E
-1.1E
+
 1.1E
 
 1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
 1.2E
 
 (6)
 
-20
-20
-
-20
+333
 
 20
 
 illimitata
 
 20
+
+20
+
 20
 
 20
 
 20
-20
-20
+
 20
 
 20
+
 20
+
+20
+
+333
 
 (7)
 
-50
-50
-
-50
+3
 
 50
 
 –
 
 50
+
+50
+
 50
 
 50
 
 50
-50
-50
+
 50
 
 50
+
 50
+
+50
+
+3
 
 (8)
-
-Moltiplicatore
-
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
-
-4.7500
-0.0360
 
 0.1340
 
@@ -7126,27 +8482,45 @@ isolata (kg)
 
 –
 
-17.5700
 4.9800
+
+19.2720
+
+17.5700
 
 0.7110
 
-0.0200
-1.7650
 1.6420
-0.6450
+
+0.0200
+
+13.5000
 
 14.0000
-11.7000
+
+13.0000
+
+0.0004
 
 (9)
 
-MEN per
-colpo o per
-pezzo in kg
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
 
-5
-50
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
+(3)
+
+Nome e descrizione
+
+Specificazione della merce pericolosa
+
+Circolazione stradale militare
 
 50
 
@@ -7154,23 +8528,27 @@ pezzo in kg
 
 illimitata
 
-50
-5
-
 5
 
 50
+
+50
+
 5
-5
+
 5
 
 50
+
+50
+
+50
+
+50
+
 50
 
 (10)
-
-100
-1000
 
 1000
 
@@ -7178,22 +8556,36 @@ illimitata
 
 –
 
-1000
-100
-
 100
 
 1000
+
+1000
+
 100
-100
+
 100
 
 1000
+
+1000
+
+1000
+
+1000
+
 1000
 
 (11)
 
 –
+
+–
+
+–
+
+–
+
 –
 
 –
@@ -7203,30 +8595,31 @@ illimitata
 –
 
 –
-–
 
 –
 
 –
-–
-–
-–
 
-–
 –
 
 (12)
 
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
 
 Galleria
 
 –
+
+–
+
+–
+
+–
+
 –
 
 –
@@ -7236,16 +8629,11 @@ Galleria
 –
 
 –
-–
 
 –
 
 –
-–
-–
-–
 
-–
 –
 
 (13)
@@ -7258,13 +8646,14 @@ protette
 
 510.710
 
-(2)
-
-0281
-inert
+0186
 
 inert
-0182
+
+591-3244
+
+591-3245
+
 0182
 
 0182
@@ -7272,67 +8661,227 @@ inert
 0182
 
 0181
-0182
-0182
-0293
-0467
 
-0034
-0137
-0137
-0463
-
-(1)
-
-591-3244
-591-3245
-
-591-3246
-591-3250
 591-3280
 
 591-3281
 
 591-3282
 
+591-3283
+
 591-3290
-591-3302
-591-3303
-591-3470
-591-3471
 
-591-3670
-591-3800
-591-3810
-591-3825
+60
 
-55
+0181
 
-No UN
+0182
+
+591-3255
+
+inert
+
+0409
+
+591-3243
+
+0182
+
+0286
+
+591-3242
+
+591-3250
+
+(2)
+
+(1)
+
+591-3246
+
+No
+ONU
 
 NDEs
 
-MIS AV AA LL 63/80 PROP R
+1
+
+(4)
+
+–
+
+–
+
+1
+
+MIS AV AT LB 82 MAVERICK
+Ì;
+
+1
+
+OGA TT BB 77, GRAN PERF CRCA1
+CAVA 00 Ì}
+
+OGA TT BB 77, GRAN PERF CRCA1
+CAVA 90 Ì}
+
+OGA TT BB 77 GRAN PERF CRCA 1
+CAVA 86 Ì}
+
+OGA TT BB 77 GRAN PERF CRCA 1
+CAVA Ì}
+
+MIS AA AIM-9X Ì;
+
+MIS AV AA LL 97 AMRAAM Ì; 1
+
 MIS AV AA LL 63/80,
 IMPENNAGGIO
 MIS AV AA LL 63/90, ALETTA
-MIS AV AA LL 97 AMRAAM
-OGA TT BB 77 GRAN PERF
-CRCA CAVA
-OGA TT BB 77 GRAN PERF
-CRCA CAVA 86
-OGA TT BB 77, GRAN PERF
-CRCA CAVA 90
-MIS AV AT LB 82 MAVERICK
-TOW, MIS CRCA CAVA 89
-TOW, MIS CRCA CAVA 96
-GRAN MANO 85
-ASSORT GRAN MANO 85
-(DIMO)
-BB AV 79 DA 300KG
-CRCA DIR 96 L COMPL
-CRCA DIR 96 PES COMPL
-CRCA CRAT 88 COMPL
+
+1.1E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.1E
+
+1.2E
+
+–
+
+–
+
+1.3C
+
+1.2D
+
+1.1D
+
+(5)
+
+1.1E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.1E
+
+1.2E
+
+–
+
+–
+
+1.2E
+
+1.2E
+
+1.1E
+
+(6)
+
+–
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+illimitata
+20
+
+50
+–
+
+50
+
+50
+
+(8)
+
+20
+illimitata
+
+20
+
+20
+
+(7)
+
+67.6320
+
+2.5750
+
+2.5750
+
+2.5620
+
+2.4270
+
+30.8000
+
+54.3000
+
+–
+
+19.8000
+–
+
+0.0360
+
+4.7500
+
+(9)
+
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
+MIS AV AA LL 63/80, SPO AVVICI 1
+AZ 63/93 Ì}
+MIS AV AA LL 63/80 PROP R
+1
+
+MIS AV AA LL 63/80, C ESP
 
 (3)
 
@@ -7340,224 +8889,496 @@ Nome e descrizione
 
 Specificazione della merce pericolosa
 
-Circolazione stradale militare
+Organizzazione e amministrazione
 
-1
-1
-1
-1
+5
 
-1
-1
-1
-1
-1
+50
 
-1
+50
 
-1
+50
+
+50
+
+5
+
+50
+
+illimitata
+
+50
+illimitata
+
+50
+
+5
+
+(10)
+
+100
+
+1000
+
+1000
+
+1000
+
+1000
+
+100
+
+1000
 
 –
-1
-1
 
-1
 –
+
+1000
+
+1000
+
+100
+
+(11)
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+(12)
+
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
+
+Galleria
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+(13)
+
+Divieto
+di circolazione in
+prossimità
+di acque
+protette
+
+510.710
+
+(2)
+
+0182
+
+0182
+
+0285
+
+0467
+
+0137
+
+0137
+
+0463
+
+0137
+
+0137
+
+0107
+
+0137
+
+0276
+
+0048
+
+0084
+
+0084
+
+(1)
+
+591-3302
+
+591-3303
+
+591-3470
+
+591-3471
+
+591-3800
+
+591-3810
+
+591-3825
+
+591-3864
+
+591-3865
+
+591-3866
+
+591-3890
+
+591-3891
+
+591-4010
+
+591-4020
+
+591-4030
+
+61
+
+No
+ONU
+
+NDEs
 
 (4)
 
-1.1D
-1.1D
-1.1D
+1
+
+1
+1
+
+MI AC 60 + DKZ 60 + PIAT
+PRES 60
+MI AC 60 S SPO
+
+1
+1
+1
+1
+1
+
+SERIE RIATT (MI AC 88)
+
+CART PRISM 200G, 3
+CANNELLI
+CART PRISM 1KG, PLASTITE
+
+CART CILI 100G, PLASTITE
+
+1
+
+DKZ 60 + PIAT PRES 60
+(MI AC 60)
+MI AC 88
+
+1
+
+1
+
+CRCA CRAT 88 COMPL
+
+1
+
+CRCA DIR 96 L COMPL
+CRCA DIR 96 PES COMPL
+
+ASSORT GRAN MANO 85 (DIMO) 1
+
+GRAN MANO 85
+
+TOW, MIS CRCA CAVA 96 Ì} 1
+
 1.1D
 
-1.1E
-1.2E
-1.2E
-1.2F
+1.1D
+
+1.1D
+
+1.4C
+
+1.1D
+
+1.2B
+
+1.1D
+
+1.1D
+
+1.1D
+
+1.1D
+
+1.1D
+
+1.2D
+
 1.2D
 
 1.2E
 
 1.2E
 
-–
-1.2E
-1.2E
-
-1.2C
-–
-
 (5)
 
-Classe Codice
-di classificazione
-
-1.1E
-1.1E
-1.1E
 1.1E
 
 1.1E
+
+1.1E
+
 1.2E
-1.2E
-1.2E
-1.2E
+
+1.1E
+
+1.1B
+
+1.1E
+
+1.1E
+
+1.1E
+
+1.1E
+
+1.1E
 
 1.2E
 
 1.2E
 
-–
-1.2E
 1.2E
 
 1.2E
-–
 
 (6)
 
 20
-20
-20
-20
-
-20
-20
-20
-20
-20
 
 20
 
 20
 
-illimitata
-20
+333
+
 20
 
 20
-illimitata
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
 
 (7)
 
 50
-50
-50
-50
-
-50
-50
-50
-50
-50
 
 50
 
 50
 
-–
-50
+3
+
 50
 
 50
-–
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
 
 (8)
 
-Moltiplicatore
+0.1000
 
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
+1.0000
 
-34.0600
-1.5000
-9.6000
+0.2030
+
+0.0200
+
+3.1525
+
+0.0010
+
+6.3600
+
+6.3600
+
 41.0000
 
-67.6320
-6.9500
-6.9500
-0.1668
+9.6000
+
+1.5000
+
 0.1745
 
-2.5750
+0.1668
 
-2.5620
+6.9500
 
-–
-54.3000
-2.4270
-
-19.8000
-–
+6.9500
 
 (9)
 
-MEN per
-colpo o per
-pezzo in kg
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
+TOW, MIS CRCA CAVA 89 Ì} 1
+
+(3)
+
+Nome e descrizione
+
+Specificazione della merce pericolosa
+
+Circolazione stradale militare
 
 5
-5
-5
-5
 
 5
+
+5
+
 50
+
+5
+
 50
-50
-50
+
+5
+
+5
+
+5
+
+5
+
+5
 
 50
 
 50
 
-illimitata
-50
 50
 
 50
-illimitata
 
 (10)
 
 100
-100
-100
-100
 
 100
+
+100
+
 1000
+
+100
+
 1000
-1000
-1000
+
+100
+
+100
+
+100
+
+100
+
+100
 
 1000
 
 1000
 
-–
-1000
 1000
 
 1000
-–
 
 (11)
 
 –
-–
-–
+
 –
 
 –
-–
-–
-–
+
 –
 
 –
@@ -7565,32 +9386,9 @@ illimitata
 –
 
 –
-–
-–
 
 –
-–
 
-(12)
-
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
-
-Galleria
-
-–
-–
-–
-–
-
-–
-–
-–
-–
 –
 
 –
@@ -7598,10 +9396,7 @@ Galleria
 –
 
 –
-–
-–
 
-–
 –
 
 (13)
@@ -7612,83 +9407,366 @@ prossimità
 di acque
 protette
 
+2+3+4–
+
+2+3+4–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+(12)
+
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
+
+Galleria
+
 510.710
 
 (2)
 
-0137
-
-0137
-0107
-
-0137
-0276
 0048
+
+0048
+
+0048
+
+0048
+
+0059
+
+0059
+
+0059
+
+0059
+
+0048
+
+0048
+
+0209
+
+0081
+
+0082
+
+0083
 
 0084
-0084
-0048
-0048
-0048
 
-0048
-0059
-0059
-0059
-0059
-0048
+0241
 
 (1)
 
-591-3864
-
-591-3865
-591-3866
-
-591-3890
-591-3891
-591-4010
-
-591-4020
-591-4030
 591-4034
+
 591-4036
+
 591-4038
 
 591-4056
+
 591-4091
+
 591-4093
+
 591-4095
+
 591-4096
+
 591-4098
 
-56
+591-4104
 
-No UN
+591-4120
+
+591-4140
+
+591-4141
+
+591-4142
+
+591-4143
+
+591-4144
+
+62
+
+No
+ONU
 
 NDEs
 
-MI AC 60 + DKZ 60 + PIAT
-PRES 60
-MI AC 60 S SPO
-DKZ 60 + PIAT PRES 60
-(MI AC 60)
-MI AC 88
-SERIE RIATT (MI AC 88)
-CART PRISM 200G, 3
-CANNELLI
-CART PRISM 1KG, PLASTITE
-CART CILI 100G, PLASTITE
-CART CILI 500G II
-CART CILI 2,5KG III
+1
+1
+
+ESP CIV TIPO D (DIV)
+
+ESP CIV TIPO E (DIV)
+
+1
+
+TUBO ESP
+
+1
+
+1
+
+CRCA V 20KG 56
+
+1
+
+1
+
+CRCA V 20KG 66
+
+ESP CIV TIPO C (DIV)
+
+1
+
+CRCA V 10KG 66
+
+ESP CIV TIPO B (DIV)
+
+1
+
+1
+
+1
+
+CRCA V 5KG 66
+
+1
+
+1
+
 CART CILI 500G IV,
 CANNELLO ACCEN
 PET 8KG
-CRCA V 5KG 66
-CRCA V 10KG 66
-CRCA V 20KG 66
-CRCA V 20KG 56
-TUBO ESP
+
+ESP CIV TIPO A (DIV)
+
+1
+
+CART CILI 2,5KG III
+
+1
+
+1
+
+CART CILI 500G II
+
+CILI DIROM 50KG 56
+TRITOLO GREGGIO
+
+(4)
+
+1.1D
+
+1.1D
+
+1.1D
+
+1.1D
+
+1.1D
+
+1.1D
+
+1.1D
+
+1.1D
+
+1.1D
+
+1.1D
+
+1.1D
+
+1.1D
+
+1.1D
+
+1.1D
+
+1.1D
+
+1.1D
+
+(5)
+
+1.1E
+
+1.1E
+
+1.1E
+
+1.1E
+
+1.1E
+
+1.1E
+
+1.1E
+
+1.1E
+
+1.1E
+
+1.1E
+
+1.1E
+
+1.1E
+
+1.1E
+
+1.1E
+
+1.1E
+
+1.1E
+
+(6)
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+(7)
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+(8)
+
+1.0000
+
+1.0000
+
+1.0000
+
+1.0000
+
+1.0000
+
+1.0000
+
+50.0000
+
+3.3200
+
+22.4000
+
+22.4000
+
+11.3000
+
+5.8500
+
+7.8000
+
+0.4750
+
+2.4000
+
+0.4750
+
+(9)
+
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
 
 (3)
 
@@ -7698,264 +9776,94 @@ Specificazione della merce pericolosa
 
 Organizzazione e amministrazione
 
-1
-1
-1
-1
-1
-1
-
-1
-1
-1
-1
-1
-
-1
-1
-1
-
-1
-1
-
-1
-
-(4)
-
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-
-1.1D
-1.4C
-1.1D
-
-1.1D
-1.2B
-
-1.1D
-
-(5)
-
-Classe Codice
-di classificazione
-
-1.1E
-1.1E
-1.1E
-1.1E
-1.1E
-1.1E
-
-1.1E
-1.1E
-1.1E
-1.1E
-1.1E
-
-1.1E
-1.2E
-1.1E
-
-1.1E
-1.1B
-
-1.1E
-
-(6)
-
-20
-20
-20
-20
-20
-20
-
-20
-20
-20
-20
-20
-
-20
-333
-20
-
-20
-20
-
-20
-
-(7)
-
-50
-50
-50
-50
-50
-50
-
-50
-50
-50
-50
-50
-
-50
-3
-50
-
-50
-50
-
-50
-
-(8)
-
-Moltiplicatore
-
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
-
-7.8000
-5.8500
-11.3000
-22.4000
-22.4000
-3.3200
-
-1.0000
-0.1000
-0.4750
-2.4000
-0.4750
-
-3.1525
-0.2000
-0.2030
-
-6.3600
-0.0010
-
-6.3600
-
-(9)
-
-MEN per
-colpo o per
-pezzo in kg
-
-5
-5
-5
-5
-5
 5
 
 5
-5
-5
-5
+
 5
 
 5
-50
+
 5
 
 5
-50
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
 
 5
 
 (10)
 
 100
-100
-100
-100
-100
+
 100
 
 100
-100
-100
-100
+
 100
 
 100
-1000
+
 100
 
 100
-1000
+
+100
+
+100
+
+100
+
+100
+
+100
+
+100
+
+100
+
+100
 
 100
 
 (11)
 
 –
-–
-–
-–
-–
-–
-
-2+3+4
-2+3+4
-–
-–
-–
 
 –
-–
-–
 
-–
 –
 
 –
 
-(12)
-
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
-
-Galleria
-
-–
-–
-–
-–
-–
 –
 
 –
-–
-–
-–
+
 –
 
 –
-–
+
 –
 
 –
+
 –
 
 –
@@ -7968,80 +9876,372 @@ prossimità
 di acque
 protette
 
+2+3+4–
+
+2+3+4–
+
+2+3+4–
+
+2+3+4–
+
+2+4
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+(12)
+
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
+
+Galleria
+
 510.710
 
 (2)
 
+inert
+
 0048
-0081
-0082
-0083
-0084
-0241
+
 0048
+
 0048
+
 0048
-0048
+
 0463
+
 0048
+
 0463
+
 0059
+
 0059
+
 0059
+
 0059
+
 0352
+
 0029
+
 0361
+
+0255
+
+0255
 
 (1)
 
-591-4104
-591-4140
-591-4141
-591-4142
-591-4143
-591-4144
+591-4145
+
 591-4160
+
 591-4162
+
 591-4164
+
 591-4168
+
 591-4180
+
 591-4181
+
 591-4200
+
 591-4201
+
 591-4202
+
 591-4203
+
 591-4204
+
 591-4405
+
 591-4410
+
 591-4415
 
-57
+591-4422
 
-No UN
+591-4430
+
+63
+
+No
+ONU
 
 NDEs
 
-CILI DIROM 50KG 56
-ESP CIV GAMSIT
-ESP CIV TIPO B
-ESP CIV TIPO C
-ESP CIV PLASTEX
-ESP CIV TOVEX
-C DIROM 75
-CART CILI 500G 75
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+
 CRCA TRM 35KG 75
+
 C CEMENTO 75
+
 ASSORT DISTR PROIE INESP
+
 ASSORT ESPLO (ISTR)
+
 ASSORT KMB 95
+
 CRCA KMB 33MM 95
+
 CRCA KMB 67MM 95
+
 CRCA KMB 21MM 96
+
 CRCA KMB 20MM 99
+
 DETO 82
+
 DETO 8
+
 DISP ACC 90 (TUBO ESP)
+
+SPO EL MI, 100CM
+
+DETO EL 56, 100CM
+
+–
+1
+
+ESP CIV TIPO E (DIV)
+
+C DIROM 75 Ì;
+CART CILI 500G 75
+
+(4)
+
+1.4B
+
+1.4B
+
+1.4B
+
+1.1B
+
+1.4D
+
+1.1D
+
+1.1D
+
+1.1D
+
+1.1D
+
+1.1D
+
+1.1D
+
+1.1D
+
+1.1D
+
+1.1D
+
+1.1D
+
+1.1D
+
+–
+
+(5)
+
+1.1B
+
+1.1B
+
+1.1B
+
+1.1B
+
+1.2E
+
+1.1E
+
+1.1E
+
+1.1E
+
+1.1E
+
+1.1E
+
+1.1E
+
+1.1E
+
+1.1E
+
+1.1E
+
+1.1E
+
+1.1E
+
+–
+
+(6)
+
+333
+
+333
+
+333
+
+20
+
+333
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+illimitata
+
+(7)
+
+3
+
+3
+
+3
+
+50
+
+3
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+–
+
+(8)
+
+0.0012
+
+0.0016
+
+0.0021
+
+0.0016
+
+0.0012
+
+0.0115
+
+0.0180
+
+0.4450
+
+0.0570
+
+0.8900
+
+13.1000
+
+4.9400
+
+0.4550
+
+31.0000
+
+0.5000
+
+0.5250
+
+–
+
+(9)
+
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
 
 (3)
 
@@ -8052,255 +10252,153 @@ Specificazione della merce pericolosa
 Circolazione stradale militare
 
 1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
+
 1
 
-(4)
-
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.4D
-1.1B
-1.4B
-
-(5)
-
-Classe Codice
-di classificazione
-
-1.1E
-1.1E
-1.1E
-1.1E
-1.1E
-1.1E
-1.1E
-1.1E
-1.1E
-1.1E
-1.1E
-1.1E
-1.1E
-1.1E
-1.1E
-1.1E
-1.1E
-1.2E
-1.1B
-1.1B
-
-(6)
-
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-333
-20
-333
-
-(7)
-
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-3
-50
-3
-
-(8)
-
-Moltiplicatore
-
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
-
-50.0000
-1.0000
-1.0000
-1.0000
-1.0000
-1.0000
-0.5250
-0.5000
-31.0000
-0.4550
-4.9400
-22.5000
-0.8900
-0.0570
-0.4450
-0.0180
-0.0500
-0.0012
-0.0016
-0.0021
-
-(9)
-
-MEN per
-colpo o per
-pezzo in kg
-
-5
-5
-5
-5
-5
-5
-5
-5
-5
-5
-5
-5
-5
-5
-5
-5
-5
-50
 1
+
 1
+
+50
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+illimitata
 
 (10)
 
-100
-100
-100
-100
-100
-100
-100
-100
-100
-100
-100
-100
-100
-100
-100
-100
-100
+20
+
+20
+
+20
+
+20
+
 1000
-20
-20
+
+100
+
+100
+
+100
+
+100
+
+100
+
+100
+
+100
+
+100
+
+100
+
+100
+
+100
+
+–
 
 (11)
 
 –
-2+4
-2+3+4
-2+3+4
-2+3+4
-2+3+4
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
+–
+
+–
+
 –
 
 (12)
 
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
 
 Galleria
 
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
-–
-–
-–
+
 –
 
 (13)
@@ -8313,81 +10411,289 @@ protette
 
 510.710
 
-(2)
+0255
 
 0255
-0255
-0463
-0255
+
 0350
 
 0065
+
 0065
-0361
 
 0361
 
+0361
+
 0255
+
 0255
+
 0255
+
 0255
+
 0255
+
 0360
-0361
 
-0350
-
-(1)
-
-591-4422
-591-4430
-591-4436
 591-4437
+
+591-4438
+
 591-4439
 
 591-4444
+
 591-4445
+
 591-4446
 
 591-4447
 
 591-4450
+
 591-4453
+
 591-4456
+
 591-4459
+
 591-4462
+
 591-4465
-591-4466
 
-591-4470
+64
 
-58
+0350
 
-No UN
+0463
+
+591-4436
+
+(2)
+
+(1)
+
+591-4435
+
+No
+ONU
 
 NDEs
 
-SPO EL MI, 100CM
-DETO EL 56, 100CM
-ASSORT ACCEN A (PIRO)
-ASSORT ACCEN B (EL HU)
-ASSORT ACCEN S VAL ES
-(PIRO)
-MIC DETO 74
-MIC DETO 96, 5G
+1
+
+1
+1
+1
+1
+1
+1
+
 MIC LENTA, 150, 3M CONFEZ
 DETO 8
 MIC LENTA,150, 2M, CONFEZ
 DETO 8 E ACCEN PERC 83
 DETO EL 66 HU, 0/30
+
 DETO EL 66 HU, 3/30
+
 DETO EL 66 HU, 6/30
+
 DETO EL 66 HU, 9/30
+
 DETO EL 66 HU, 12/30
+
 TUBO ACC 50M + 20M
-TUBO ACC 10M + DISPO
-PERC MECC
-ASSORT ACCEN O MI (PIRO)
+
+1
+
+1.1D
+
+1
+
+MIC DETO 96, 5G
+
+1.1B
+
+1.4B
+
+1.4B
+
+1.4B
+
+1.4B
+
+1.4B
+
+1.4B
+
+1.4B
+
+1.1D
+
+1
+
+MIC DETO 74
+
+1.4B
+
+1.4B
+1.4B
+
+1
+
+1.1D
+
+1.4B
+
+(5)
+
+ZUE SORT C (EL 56)
+1
+ASSORT ACCEN S VAL ES (PIRO) 1
+
+ASSORT ACCEN B (EL HU)
+
+1
+1
+
+(4)
+
+333
+
+333
+
+20
+
+333
+
+(7)
+
+20
+20
+
+1.1B
+
+1.1B
+
+1.1B
+
+1.1B
+
+1.1B
+
+1.1B
+
+20
+
+333
+
+333
+
+333
+
+333
+
+333
+
+(1.4B) 333
+
+(1.4B) 333
+
+1.1E
+
+1.1E
+
+(1.4B) 333
+
+1.1B
+
+1.1B
+
+1.1E
+
+1.4B
+
+(6)
+
+50
+
+3
+
+3
+
+3
+
+3
+
+3
+
+3
+
+3
+
+50
+
+50
+
+3
+
+3
+
+3
+
+50
+
+3
+
+(8)
+
+0.0500
+
+0.0007
+
+0.0007
+
+0.0007
+
+0.0007
+
+0.0007
+
+0.0118
+
+0.0185
+
+0.0050/m
+
+0.0120/m
+
+0.3530
+
+0.2400
+
+0.2100
+
+2.8050
+
+0.5410
+
+(9)
+
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
+ASSORT ACCEN (PIRO)
+ASSORT ACCEN A (PIRO)
 
 (3)
 
@@ -8400,181 +10706,63 @@ Organizzazione e amministrazione
 1
 
 1
+
 1
-1
-1
-1
-1
+
 1
 
 1
 
 1
-1
-1
 
 1
-1
-1
-1
-1
-
-(4)
-
-1.4B
-
-1.4B
-1.4B
-1.4B
-1.4B
-1.4B
-1.1B
-1.4B
-
-1.4B
-
-1.1D
-1.1D
-1.4B
-
-1.4B
-1.4B
-1.1D
-1.4B
-1.4B
-
-(5)
-
-Classe Codice
-di classificazione
-
-333
-333
-20
-333
-333
-
-(7)
-
-1.1B
-
-1.1B
-1.1B
-1.1B
-1.1B
-1.1B
-1.1B
-(1.4B)
-333
-
-333
-333
-333
-333
-333
-20
-333
-
-(1.4B) 333
-
-1.1E
-20
-1.1E
-20
-(1.4B) 333
-
-1.1B
-1.1B
-1.1E
-1.1B
-(1.4B)
-
-(6)
-
-3
-
-3
-3
-3
-3
-3
-50
-3
-
-3
-
-50
-50
-3
-
-3
-3
-50
-3
-3
-
-(8)
-
-Moltiplicatore
-
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
 
 1
-1
+
 5
+
+5
+
 1
+
+1
+
+1
+
+5
+
 1
 
 (10)
 
-0.1890
+20
 
-0.0007
-0.0007
-0.0007
-0.0007
-0.0007
-0.0500
-0.0500
-
-0.0135
-
-1
-
-1
-1
-1
-1
-1
-1
-1
-
-1
+20
 
 20
 
 20
+
 20
+
 20
-20
-20
-20
+
 20
 
 20
 
 100
+
 100
+
 20
 
 20
+
 20
+
 100
-20
+
 20
 
 (11)
@@ -8582,73 +10770,71 @@ isolata (kg)
 –
 
 –
+
 –
-–
-–
-–
-–
+
 –
 
 –
 
 –
-–
+
 –
 
 –
+
 –
+
 –
+
 –
+
+–
+
+–
+
+–
+
 –
 
 (12)
 
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
 
 Galleria
 
-0.0120/m 5
-0.0050/m 5
-0.0185
-1
-
-0.0016
-0.0012
-2.8050
-0.2100
-0.1240
-
-(9)
-
-MEN per
-colpo o per
-pezzo in kg
-
-–
-
-–
-–
-–
-–
-–
-–
 –
 
 –
 
 –
-–
+
 –
 
 –
+
 –
+
 –
+
 –
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
 –
 
 (13)
@@ -8663,34 +10849,44 @@ protette
 
 (2)
 
+0361
+
+0350
+
 0350
 
 0463
+
 0255
-0048
 
 0048
 
 0048
 
 0048
+
+0048
+
+1950
+
+1950
 
 0012
+
 0012
-0012
-
-0339
-
-0339
-
-0339
 
 (1)
+
+591-4466
+
+591-4470
 
 591-4472
 
 591-4475
+
 591-4476
+
 591-4650
 
 591-4651
@@ -8699,26 +10895,48 @@ protette
 
 591-4653
 
+591-4700
+
+591-4710
+
 592-5052
+
 592-5072
-592-5080
 
-592-5140
+65
 
-592-5141
-
-592-5142
-
-59
-
-No UN
+No
+ONU
 
 NDEs
 
-ASSORT ACCEN O MI
-(PIRO/EL HU)
-ASSORT ACCEN A (ISTR)
-ASSORT ACCEN B (ISTR)
+1
+
+TUBO ACC 10M + DISPO
+PERC MECC
+ASSORT ACCEN O MI (PIRO)
+
+1
+
+2
+1
+1
+
+CART LUM 7,5MM (TIRO AC)
+
+2
+
+1
+
+1
+
+ASI 2000
+CART PERC PERIF 5,6MM
+
+SPRAY IMPG ASI 2000
+
+1
+
 SERIE ELE REATT PROT
 CAN FORT 15,5CM 93
 ELE REATT PROT CAN
@@ -8727,16 +10945,164 @@ ELE REATT PROT SUP DR
 CAN FORT 15,5CM 93
 ELE REATT PROT SUP G
 CAN FORT 15,5CM 93
-CART PERC PERIF 5,6MM
-CART LUM 7,5MM (TIRO AC)
-CART ESER 7,5MM 92 LUM
-(TRID PZF)
-MITR 12,7MM 64,
-CART ESER S LUM
-MITR 12,7MM 64, CART
-ESER 76 + CART ESER 77 LUM
-MITR 12,7MM 64, CART
-ESER 77 LUM (NAS CARI)
+1
+
+1
+
+ASSORT ACCEN B (ISTR)
+
+1
+
+ASSORT ACCEN O MI
+(PIRO/EL HU)
+ASSORT ACCEN A (ISTR)
+
+1
+
+(4)
+
+1.4S
+
+–
+1.4S
+
+–
+
+1.1D
+
+1.1D
+
+1.1D
+
+1.1D
+
+1.4B
+
+1.1D
+
+1.4B
+
+1.4B
+
+1.4B
+
+(5)
+
+(7)
+
+20
+
+333
+
+333
+
+1.2E
+
+–
+1.2E
+
+–
+
+1.1E
+
+1.1E
+
+1.1E
+
+1.1E
+
+illimitata
+
+333
+illimitata
+
+333
+
+20
+
+20
+
+20
+
+20
+
+(1.4B) 333
+
+1.1E
+
+1.1B
+
+1.1B
+
+(1.4B) 333
+
+(6)
+
+–
+
+–
+
+3
+
+3
+
+50
+
+50
+
+50
+
+50
+
+3
+
+50
+
+3
+
+3
+
+3
+
+(8)
+
+0,0039
+
+0.0001
+
+0.0000
+
+0.0000
+
+0.5900
+
+0.5900
+
+0.3520
+
+6.3800
+
+0.1500
+
+1.2040
+
+0.1450
+
+0.1890
+
+0.0010
+
+(9)
+
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
 
 (3)
 
@@ -8746,171 +11112,12 @@ Specificazione della merce pericolosa
 
 Circolazione stradale militare
 
-1
-
-1
-
-1
-
-1
-1
-1
-
-1
-
-1
-
-1
-
-1
-1
-1
-
-1
-
-(4)
-
-1.4C
-
-1.4C
-
-1.4C
-
-1.4S
-1.4S
-1.4S
-
-1.1D
-
-1.1D
-
-1.1D
-
-1.1D
-1.4B
-1.1D
-
-1.4B
-
-(5)
-
-Classe Codice
-di classificazione
-
-333
-
-(7)
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-1.2E
-1.2E
-
-1.1E
-
-1.1E
-
-1.1E
-
-333
-
-333
-
-333
-
-illimitata
-illimitata
-illimitata
-
-20
-
-20
-
-20
-
-1.1E
-20
-(1.4B) 333
-1.1E
-20
-
-1.1B
-
-(6)
-
-3
-
-3
-
-3
-
-–
-–
-–
-
 50
 
 50
 
 50
 
-50
-3
-50
-
-3
-
-(8)
-
-Moltiplicatore
-
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
-
-0.0170
-
-0.0145
-
-0.0146
-
-0.0001
-0,0039
-0.0005
-
-0.5900
-
-0.5900
-
-0.3150
-
-1.2040
-0.1500
-6.3800
-
-0.1450
-
-(9)
-
-MEN per
-colpo o per
-pezzo in kg
-
-50
-
-50
-
-50
-
-50
-50
 50
 
 5
@@ -8920,8 +11127,14 @@ pezzo in kg
 5
 
 5
+
 1
+
 5
+
+1
+
+1
 
 1
 
@@ -8934,8 +11147,6 @@ pezzo in kg
 1000
 
 1000
-1000
-1000
 
 100
 
@@ -8944,8 +11155,14 @@ pezzo in kg
 100
 
 100
+
 20
+
 100
+
+20
+
+20
 
 20
 
@@ -8958,8 +11175,6 @@ pezzo in kg
 –
 
 –
-–
-–
 
 –
 
@@ -8968,19 +11183,24 @@ pezzo in kg
 –
 
 –
+
 –
+
+–
+
+–
+
 –
 
 –
 
 (12)
 
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
 
 Galleria
 
@@ -8991,8 +11211,6 @@ Galleria
 –
 
 –
-–
-–
 
 –
 
@@ -9001,7 +11219,13 @@ Galleria
 –
 
 –
+
 –
+
+–
+
+–
+
 –
 
 –
@@ -9018,7 +11242,17 @@ protette
 
 (2)
 
-0417
+0012
+
+0339
+
+0339
+
+0339
+
+0339
+
+0339
 
 0339
 
@@ -9027,22 +11261,22 @@ protette
 0339
 
 0321
-
-0339
-
-0339
-
-0321
-
-0339
-
-0339
 
 0339
 
 (1)
 
-592-5145
+592-5080
+
+592-5140
+
+592-5141
+
+592-5142
+
+592-5143
+
+592-5144
 
 592-5170
 
@@ -9054,6 +11288,330 @@ protette
 
 592-5180
 
+66
+
+No
+ONU
+
+NDEs
+
+(4)
+
+MITR 12,7MM 64, CART ESER 04
+(NAS CARI)
+CAN HISPANO 20MM,
+GRAN ESER LUM HS 48
+CAN 48/73 20MM, CART
+ESER 95 S LUM
+CAN 48/73 20MM, CART
+ESER 95 LUM
+CAN HISPANO 20MM,
+GRAN ESP ESER VZ LUM HS 48
+PROIE ESER 20MM 57
+LUM (TRID)
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+MITR 12,7MM 64, CART ESER 04 1
++ CART ESER
+
+1.4C
+
+1.2E
+
+1.4C
+
+1.4C
+
+1.4C
+
+1.4C
+
+1.4C
+
+1.4C
+
+1.4C
+
+1.4C
+
+1.4S
+
+(5)
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+(6)
+
+333
+
+20
+
+333
+
+333
+
+333
+
+333
+
+333
+
+333
+
+333
+
+333
+
+illimitata
+
+(7)
+
+3
+
+50
+
+3
+
+3
+
+3
+
+3
+
+3
+
+3
+
+3
+
+3
+
+–
+
+(8)
+
+0.0018
+
+0.0395
+
+0.0330
+
+0.0350
+
+0.0410
+
+0.0150
+
+0.0170
+
+0.0170
+
+0.0145
+
+0.0146
+
+0.0005
+
+(9)
+
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
+CART ESER 7,5MM 92 LUM (TRID 1
+PZF)
+MITR 12,7MM 64,
+1
+CART ESER S LUM
+MITR 12,7MM 64, CART
+1
+ESER 76 + CART ESER 77 LUM
+MITR 12,7MM 64, CART
+1
+ESER 77 LUM (NAS CARI)
+
+(3)
+
+Nome e descrizione
+
+Specificazione della merce pericolosa
+
+Organizzazione e amministrazione
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+(10)
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+(11)
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+(12)
+
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
+
+Galleria
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+(13)
+
+Divieto
+di circolazione in
+prossimità
+di acque
+protette
+
+510.710
+
+(2)
+
+0339
+
+0321
+
+0339
+
+0339
+
+0339
+
+0339
+
+0328
+
+0328
+
+0362
+
+0362
+
+0362
+
+(1)
+
 592-5182
 
 592-5188
@@ -9064,14 +11622,39 @@ protette
 
 592-5194
 
-60
+592-5195
 
-No UN
+592-5197
+
+592-5198
+
+592-5201
+
+592-5202
+
+592-5203
+
+67
+
+No
+ONU
 
 NDEs
 
 (4)
 
+1.4G
+
+1.4G
+
+1.4G
+
+1.2C
+
+1.2C
+
+1.4C
+
 1.4C
 
 1.4C
@@ -9081,42 +11664,115 @@ NDEs
 1.2E
 
 1.4C
-
-1.4C
-
-1.2E
-
-1.4C
-
-1.4C
-
-1.4C
-
-1.3C
 
 (5)
 
-Classe Codice
-di classificazione
+1.4G
 
-CART ESER 18MM
-1
-LUM + INN (TRID PZF)
-CAN HISPANO 20MM,
-1
-GRAN ESER LUM HS 48
-CAN 48/73 20MM, CART
-1
-ESER 95 S LUM
-CAN 48/73 20MM, CART
-1
-ESER 95 LUM
-CAN HISPANO 20MM,
-1
-GRAN ESP ESER VZ LUM HS 48
-PROIE ESER 20MM 57
-1
-LUM (TRID)
+1.4G
+
+1.4G
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+(6)
+
+333
+
+333
+
+333
+
+20
+
+20
+
+333
+
+333
+
+333
+
+333
+
+20
+
+333
+
+(7)
+
+3
+
+3
+
+3
+
+50
+
+50
+
+3
+
+3
+
+3
+
+3
+
+50
+
+3
+
+(8)
+
+0.0112
+
+0.0107
+
+0.0103
+
+0.0380
+
+0.0390
+
+0.0390
+
+0.0390
+
+0.0637
+
+0.0560
+
+0.0692
+
+0.0018
+
+(9)
+
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
 PROIE ESER 20MM 50
 1
 LUM (TRID LR AC 8,3CM)
@@ -9132,319 +11788,6 @@ CART ESER LUM
 CAN AV 20MM 76,
 1
 CART ESER
-
-(3)
-
-Nome e descrizione
-
-Specificazione della merce pericolosa
-
-Organizzazione e amministrazione
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-(6)
-
-333
-
-333
-
-333
-
-20
-
-333
-
-333
-
-20
-
-333
-
-333
-
-333
-
-20
-
-(7)
-
-3
-
-3
-
-3
-
-50
-
-3
-
-3
-
-50
-
-3
-
-3
-
-3
-
-50
-
-(8)
-
-Moltiplicatore
-
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
-
-0.0390
-
-0.0637
-
-0.0560
-
-0.0692
-
-0.0018
-
-0.0018
-
-0.0395
-
-0.0400
-
-0.0350
-
-0.0410
-
-0.0084
-
-(9)
-
-MEN per
-colpo o per
-pezzo in kg
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-(10)
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-(11)
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-(12)
-
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
-
-Galleria
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-(13)
-
-Divieto
-di circolazione in
-prossimità
-di acque
-protette
-
-510.710
-
-(2)
-
-0339
-
-0328
-
-0328
-
-0321
-
-0321
-
-0321
-
-0321
-
-0321
-
-0321
-
-0321
-
-0321
-
-(1)
-
-592-5195
-
-592-5197
-
-592-5198
-
-592-5201
-
-592-5202
-
-592-5203
-
-592-5204
-
-592-5205
-
-592-5206
-
-592-5207
-
-592-5208
-
-61
-
-No UN
-
-NDEs
-
-(4)
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2C
-
-1.2C
-
-1.4C
-
-(5)
-
-Classe Codice
-di classificazione
-
 CAN AV 20MM 76,
 1
 CART ESER (NAS CARI)
@@ -9460,16 +11803,6 @@ CART ESP ESER 22MM 73, CRCA 1
 2 (TRID LM 12CM)
 CART ESP ESER 22MM 73, CRCA 1
 3 (TRID LM 12CM)
-CART ESP ESER 22MM 73, CRCA 1
-4 (TRID LM 12CM)
-CART ESP ESER 22MM 86, CRCA 1
-1 (TRID LM 8,1CM)
-CART ESP ESER 22MM 86, CRCA 1
-2 (TRID LM 8,1CM)
-CART ESP ESER 22MM 86, CRCA 1
-3 (TRID LM 8,1CM)
-CART ESP ESER 22MM 86, CRCA 1
-4 (TRID LM 8,1CM)
 
 (3)
 
@@ -9478,114 +11811,6 @@ Nome e descrizione
 Specificazione della merce pericolosa
 
 Circolazione stradale militare
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-(6)
-
-20
-
-20
-
-20
-
-20
-
-20
-
-20
-
-20
-
-20
-
-20
-
-20
-
-333
-
-(7)
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-3
-
-(8)
-
-Moltiplicatore
-
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
-
-0.0101
-
-0.0097
-
-0.0093
-
-0.0091
-
-0.0116
-
-0.0112
-
-0.0107
-
-0.0103
-
-0.0390
-
-0.0390
-
-0.0390
-
-(9)
-
-MEN per
-colpo o per
-pezzo in kg
 
 50
 
@@ -9659,12 +11884,11 @@ pezzo in kg
 
 (12)
 
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
 
 Galleria
 
@@ -9702,30 +11926,39 @@ protette
 
 (2)
 
-0321
+0362
 
-0328
+0362
 
-0321
+0362
 
-0328
+0362
 
-0328
-
-0328
-
-0328
-
-0339
-0303
-
-0303
+0362
 
 0321
 
-0321
+0328
+
+0328
+
+0328
+
+0328
+
+0328
 
 (1)
+
+592-5204
+
+592-5205
+
+592-5206
+
+592-5207
+
+592-5208
 
 592-5212
 
@@ -9739,133 +11972,39 @@ protette
 
 592-5270
 
-592-5272
+68
 
-592-5280
-592-5350
-
-592-5355
-
-592-5361
-
-592-5363
-
-62
-
-No UN
+No
+ONU
 
 NDEs
 
-GRAN ESP ESER 24MM 55
-ACCEN EL VZ LUM
-CART ESER 27MM 90 LUM
-(TRID CAN C ARM)
-30MM CAN C ARM GRAN 00
-CART ESER LUM
-CAN AV 30MM 58/89,
-CART ESER
-CAN AV 30MM 58 E 65,
-GRAN ESER
-CAN DCA 35MM 63,
-GRAN ESER S LUM
-CAN DCA 35MM 63,
-GRAN ESER LUM
-CART ESER 40MM 97 F
-CART ESER NEB 7,6CM 90,
-ACCEN EL
-CART ESER NEB 7,6CM 97,
-ACCEN EL
-LM 8,1CM, GRAN ESP
-ESER 66 + MZ 55
-LM 8,1CM, GRAN ESP
-ESER 66 + MVZ 55
-
-(3)
-
-Nome e descrizione
-
-Specificazione della merce pericolosa
-
-Organizzazione e amministrazione
-
-1
-
-1
-
-1
-
-1
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
 (4)
 
-1.2E
+1.2C
+
+1.2C
+
+1.2C
+
+1.2C
+
+1.2C
 
 1.2E
 
 1.4G
 
-1.4C
 1.4G
 
-1.2C
+1.4G
 
-1.2C
+1.4G
 
-1.2C
-
-1.2C
-
-1.2C
-
-1.2C
-
-1.2E
+1.4G
 
 (5)
 
-Classe Codice
-di classificazione
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-(1.2C)
-
-1.2E
-
-1.2E
-
-(6)
-
 20
 
 20
@@ -9873,24 +12012,53 @@ di classificazione
 333
 
 333
+
 333
 
-20
+333
 
-20
-
-20
-
-20
-
-20
-
-20
-
-20
+333
 
 (7)
 
+1.2E
+
+1.2E
+
+1.2E
+
+20
+
+20
+
+20
+
+(1.2C) 20
+
+1.2E
+
+1.2E
+
+1.4G
+
+1.4G
+
+1.4G
+
+1.4G
+
+1.4G
+
+(6)
+
+50
+
+50
+
+50
+
+50
+
 50
 
 50
@@ -9898,42 +12066,14 @@ di classificazione
 3
 
 3
+
 3
 
-50
+3
 
-50
-
-50
-
-50
-
-50
-
-50
-
-50
+3
 
 (8)
-
-Moltiplicatore
-
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
-
-0.1970
-
-0.2290
-
-0.0820
-
-0.0005
-0.5650
-
-0.3540
 
 0.3400
 
@@ -9947,11 +12087,62 @@ isolata (kg)
 
 0.0823
 
+0.0101
+
+0.0097
+
+0.0093
+
+0.0091
+
+0.0116
+
 (9)
 
-MEN per
-colpo o per
-pezzo in kg
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
+CART ESP ESER 22MM 73, CRCA 1
+4 (TRID LM 12CM)
+CART ESP ESER 22MM 86, CRCA 1
+1 (TRID LM 8,1CM)
+CART ESP ESER 22MM 86, CRCA 1
+2 (TRID LM 8,1CM)
+CART ESP ESER 22MM 86, CRCA 1
+3 (TRID LM 8,1CM)
+CART ESP ESER 22MM 86, CRCA 1
+4 (TRID LM 8,1CM)
+GRAN ESP ESER 24MM 55 ACCEN1
+EL VZ LUM
+CART ESER 27MM 90 LUM (TRID 1
+CAN C ARM)
+30MM CAN C ARM GRAN 00
+1
+CART ESER LUM
+CAN AV 30MM 58/89,
+1
+CART ESER
+CAN AV 30MM 58 E 65,
+1
+GRAN ESER
+CAN DCA 35MM 63,
+1
+GRAN ESER S LUM
+
+(3)
+
+Nome e descrizione
+
+Specificazione della merce pericolosa
+
+Organizzazione e amministrazione
 
 50
 
@@ -9959,7 +12150,6 @@ pezzo in kg
 
 50
 
-50
 50
 
 50
@@ -9985,7 +12175,6 @@ pezzo in kg
 1000
 
 1000
-1000
 
 1000
 
@@ -10010,7 +12199,6 @@ pezzo in kg
 –
 
 –
-–
 
 –
 
@@ -10028,12 +12216,11 @@ pezzo in kg
 
 (12)
 
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
 
 Galleria
 
@@ -10043,7 +12230,6 @@ Galleria
 
 –
 
-–
 –
 
 –
@@ -10072,39 +12258,385 @@ protette
 
 (2)
 
-0321
-
-0321
-
-0169
-
-0321
-
-0321
-
-0169
-
-0321
-
-0321
-
 0328
 
-0328
+0339
+
+0303
+
+0303
+
+0321
+
+0321
+
+0321
+
+0321
 
 0169
+
+0321
+
+0321
 
 (1)
+
+592-5272
+
+592-5280
+
+592-5350
+
+592-5355
+
+592-5363
 
 592-5364
 
 592-5365
+
+592-5366
 
 592-5430
 
 592-5440
 
 592-5454
+
+69
+
+No
+ONU
+
+NDEs
+
+LM 8,1CM, GRAN ESP ESER 04
+MVZ CRCA 0-6
+CAN E OB 10,5CM, GRAN
+ESP ESER S SPO
+CAN C ARM 10,5CM 60 E 61,
+GRAN ESP ESER MZ 54 LUM
+LM 12CM, GRAN ESP
+ESER 61 + MVZ 61
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+CAN DCA 35MM 63,
+GRAN ESER LUM
+CART ESER 40MM 97 F
+
+CART ESER NEB 7,6CM 90,
+ACCEN EL
+CART ESER NEB 7,6CM 97,
+ACCEN EL
+LM 8,1CM, GRAN ESP
+ESER 66 + MVZ 55
+LM 8,1CM, GRAN ESP
+ESER LUM + MZ 55
+LM 8,1CM, GRAN ESP
+ESER 91 MVZ CRCA 0-6
+
+(4)
+
+1.2E
+
+1.2E
+
+1.2D
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.4G
+
+1.4G
+
+1.4C
+
+1.2C
+
+(5)
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+(6)
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+333
+
+333
+
+333
+
+20
+
+(7)
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+3
+
+3
+
+3
+
+50
+
+(8)
+
+1.8360
+
+2.5410
+
+0.3030
+
+0.2000
+
+0.1983
+
+0.1287
+
+0.1970
+
+0.0895
+
+0.5650
+
+0.0005
+
+0.3540
+
+(9)
+
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
+(3)
+
+Nome e descrizione
+
+Specificazione della merce pericolosa
+
+Circolazione stradale militare
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+(10)
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+(11)
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+(12)
+
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
+
+Galleria
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+(13)
+
+Divieto
+di circolazione in
+prossimità
+di acque
+protette
+
+510.710
+
+(2)
+
+0169
+
+0321
+
+0321
+
+0328
+
+0328
+
+0169
+
+0169
+
+0414
+
+0414
+
+0281
+
+0281
+
+0281
+
+0281
+
+(1)
 
 592-5455
 
@@ -10118,22 +12650,29 @@ protette
 
 592-5478
 
-63
+592-5485
 
-No UN
+592-5487
+
+592-5489
+
+592-5550
+
+592-5551
+
+592-5563
+
+592-5606
+
+70
+
+No
+ONU
 
 NDEs
 
-LM 8,1CM, GRAN ESP
-ESER LUM + MZ 55
-LM 8,1CM, GRAN ESP
-ESER 91 MVZ CRCA 0-6
-CAN E OB 10,5CM, GRAN
-ESP ESER S SPO
-CAN C ARM 10,5CM 60 E 61,
-GRAN ESP ESER MZ 54 LUM
-LM 12CM, GRAN ESP
-ESER 61 + MVZ 61
+1
+
 LM 12CM, GRAN ESP
 ESER 61 S SPO
 LM 12CM, GRAN ESP
@@ -10146,22 +12685,26 @@ CAN C ARM 12CM,
 CART FRE ESER 87 LUM
 CAN 15CM, 42,
 GRAN ESP ESER S SPO
+OB 15,5CM 74,
+GRAN ESP ESER S SPO
+OB 15,5CM 74, CRCA ESER 2
 
-(3)
+1
+1
 
-Nome e descrizione
+LR AC 8,3CM, R ESER 64
 
-Specificazione della merce pericolosa
-
-Circolazione stradale militare
+OGA TT BB 77 GRAN ESER Ì} 1
 
 1
 
-1
+PZF, CART ESER 95
 
 1
 
-1
+OB 15,5CM CRCA
+ESER 2 / L47
+PZF, CART ESER
 
 1
 
@@ -10179,6 +12722,20 @@ Circolazione stradale militare
 
 (4)
 
+1.2C
+
+1.2C
+
+1.2C
+
+1.2C
+
+1.2C
+
+1.2C
+
+1.2D
+
 1.2D
 
 1.2C
@@ -10190,21 +12747,12 @@ Circolazione stradale militare
 1.2E
 
 1.2D
-
-1.2E
-
-1.2E
-
-1.2D
-
-1.2E
-
-1.2E
 
 (5)
 
-Classe Codice
-di classificazione
+1.2E
+
+1.2E
 
 1.2E
 
@@ -10252,7 +12800,15 @@ di classificazione
 
 20
 
+20
+
+20
+
 (7)
+
+50
+
+50
 
 50
 
@@ -10278,13 +12834,19 @@ di classificazione
 
 (8)
 
-Moltiplicatore
+0.8270
 
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
+0.1720
+
+0.2560
+
+0.2550
+
+1.1700
+
+1.0500
+
+0.5230
 
 0.5330
 
@@ -10292,213 +12854,23 @@ isolata (kg)
 
 6.2160
 
-1.2060
+1.1730
 
-1.2350
+1.2060
 
 0.4840
 
-1.8360
-
-2.5410
-
-0.3030
-
-0.1983
-
-0.1287
-
 (9)
 
-MEN per
-colpo o per
-pezzo in kg
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-(10)
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-(11)
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-(12)
-
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
-
-Galleria
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-(13)
-
-Divieto
-di circolazione in
-prossimità
-di acque
-protette
-
-510.710
-
-(2)
-
-0169
-
-0414
-0414
-
-0281
-0281
-0281
-0281
-0281
-
-0281
-
-0281
-0293
-0283
-0378
-
-0323
-0276
-
-(1)
-
-592-5485
-
-592-5487
-592-5489
-
-592-5550
-592-5551
-592-5563
-592-5606
-592-5607
-
-592-5608
-
-592-5630
-592-5655
-592-5770
-592-5850
-
-593-6015
-593-6049
-
-64
-
-No UN
-
-NDEs
-
-OB 15,5CM 74,
-GRAN ESP ESER S SPO
-OB 15,5CM 74, CRCA ESER 2
-OB 15,5CM CRCA
-ESER 2 / L47
-PZF, CART ESER
-PZF, CART ESER 95
-LR AC 8,3CM, R ESER 64
-OGA TT BB 77 GRAN ESER
-OGA TT BB 77 GRAN
-ESER 86
-OGA TT BB 77, GRAN
-ESER 90
-TOW, MIS ESER
-GRAN MANO ESP ESER 85
-CRCA TRM 37 (DIMOSTR)
-INN (CART ESER 18MM
-LUM, TRID PZF)
-CART MAC 84
-CAN AV 65, CART RICA
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
 
 (3)
 
@@ -10508,176 +12880,28 @@ Specificazione della merce pericolosa
 
 Organizzazione e amministrazione
 
-1
-1
-
-1
-1
-1
-1
-
-1
-
-1
-1
-1
-1
-1
-
-1
-1
-
-1
-
-(4)
-
-1.4S
-1.4C
-
-1.2C
-1.2F
-1.2D
-1.4B
-
-1.2C
-
-1.2C
-1.2C
-1.2C
-1.2C
-1.2C
-
-1.2C
-1.2C
-
-1.2D
-
-(5)
-
-Classe Codice
-di classificazione
-
-1.2E
-1.2E
-
-1.2E
-1.2E
-1.2E
-1.1B
-
-1.2E
-
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-
-1.2E
-1.2E
-
-1.2E
-
-(6)
-
-illimitata
-333
-
-20
-20
-20
-333
-
-20
-
-20
-20
-20
-20
-20
-
-20
-20
-
-20
-
-(7)
-
-–
-3
-
-50
-50
-50
-3
-
-50
-
-50
-50
-50
-50
-50
-
-50
 50
 
 50
 
-(8)
-
-Moltiplicatore
-
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
-
-0.0003
-0.0015
-
-3.7400
-0.1420
-0.0270
-0.0003
-
-0.8640
-
-0.2550
-0.2560
-0.1720
-0.8270
-0.8640
-
-1.0500
-1.1700
-
-0.5230
-
-(9)
-
-MEN per
-colpo o per
-pezzo in kg
-
-50
 50
 
 50
-50
-50
-1
 
 50
 
 50
-50
-50
-50
+
 50
 
 50
+
+50
+
+50
+
+50
+
 50
 
 50
@@ -10685,22 +12909,27 @@ pezzo in kg
 (10)
 
 1000
-1000
-
-1000
-1000
-1000
-20
 
 1000
 
 1000
-1000
-1000
-1000
+
 1000
 
 1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
 1000
 
 1000
@@ -10708,54 +12937,63 @@ pezzo in kg
 (11)
 
 –
-–
 
-–
-–
-–
 –
 
 –
 
 –
-–
-–
-–
+
 –
 
 –
+
+–
+
+–
+
+–
+
+–
+
+–
+
 –
 
 –
 
 (12)
 
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
 
 Galleria
 
 –
-–
 
-–
-–
-–
 –
 
 –
 
 –
-–
-–
-–
+
 –
 
 –
+
+–
+
+–
+
+–
+
+–
+
+–
+
 –
 
 –
@@ -10770,84 +13008,299 @@ protette
 
 510.710
 
-(2)
-
-0015
-
-0016
-
-0281
-0314
-0238
+71
 
 0238
-
-0238
-
-0238
-
-0238
-
-0430
-
-0430
-0131
-0131
-0105
-
-(1)
-
-593-6066
-
-593-6067
-
-593-6100
-593-6101
-593-6150
-
-593-6152
 
 593-6153
 
-593-6155
+0016
 
-593-6156
+593-6067
 
-593-6404
+0238
 
-593-6405
-593-6406
-593-6413
-593-6414
+0015
 
-65
+593-6066
 
-No UN
+0238
+
+0276
+
+593-6049
+
+593-6152
+
+0323
+
+593-6015
+
+593-6150
+
+0283
+
+592-5770
+
+0314
+
+0285
+
+592-5655
+
+593-6101
+
+0281
+
+592-5630
+
+0015
+
+0281
+
+592-5608
+
+0281
+
+0281
+
+592-5607
+
+593-6100
+
+(2)
+
+(1)
+
+593-6070
+
+No
+ONU
 
 NDEs
 
-CART NEB 7,6CM 87,
-ACCEN EL
-CART NEB 7,6CM 95,
-ACCEN EL
-R AVVIAM AER 69 S SPO
+1
+1
+1
+1
+
 EZ 69 (R AVVIAM AER 69)
-EQPT LCORD 90, 250M
-(1 PAC)
-EQPT LCORD 90, 250M
-(4 PAC)
-EQPT LCORD 90, 400M
-(4 PAC)
-PAC R LCORD 90,
-CORD 250M
-PAC R LCORD 90,
-CORD 400M
-PLACCA INC ACCEND
-SFREG
-FOGLIO INC
-ACCEND SFREG 78 SPEC
-ACCEND PERC 83
-MIC LENTA, 150
+
+EQPT LCORD 90, 250M (1 PAC)
+
+EQPT LCORD 90, 250M (4 PAC)
+
+EQPT LCORD 90, 400M (4 PAC)
+
+CART NEB 7,6CM 87, ACCEN EL 1
+CART NEB 7,6CM 95, ACCEN EL 1
+1
+
+1
+
+CAN AV 65, CART RICA
+
+1
+
+1.2G
+
+1
+
+CART MAC 84
+
+8CM NB PAT 51 EL ZUE
+R AVVIAM AER 69 S SPO
+
+1.4C
+
+1
+
+CRCA TRM 37 (DIMOSTR)
+
+1.2G
+
+1.2G
+
+1.2G
+
+1.2G
+
+1.2C
+
+1.2G
+
+1.3G
+
+1.4S
+
+1.2D
+
+1.2D
+
+1.2C
+
+1.2C
+
+1.2C
+
+(5)
+
+1
+
+1
+
+1
+
+1
+
+(4)
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+(6)
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+333
+
+illimitata
+
+20
+
+20
+
+20
+
+20
+
+20
+
+(7)
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+3
+
+–
+
+50
+
+50
+
+50
+
+50
+
+50
+
+(8)
+
+0.9840
+
+0.4000
+
+0.1000
+
+0.0463
+
+32.6000
+
+1.6235
+
+0.8780
+
+0.6295
+
+0.0015
+
+0.0003
+
+0.0270
+
+0.1420
+
+3.7400
+
+0.8640
+
+0.8640
+
+(9)
+
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
+TOW, MIS ESER Ì}
+GRAN MANO ESP ESER 85
+
+OGA TT BB 77, GRAN
+ESER 90 Ì}
+
+OGA TT BB 77 GRAN ESER 86
+Ì}
 
 (3)
 
@@ -10857,113 +13310,17 @@ Specificazione della merce pericolosa
 
 Circolazione stradale militare
 
-1
-1
-1
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-1
-1
-
-1
-
-1
-
-(4)
-
-1.3G
-1.4S
-1.4S
-1.4S
-
-1.3G
-
-1.2G
-
-1.2G
-
-1.2G
-
-1.2G
-
-1.2C
-1.2G
-1.2G
-
-1.3G
-
-1.2G
-
-(5)
-
-Classe Codice
-di classificazione
-
-1.2E
-1.2E
-1.2E
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-1.2E
-1.2E
-
-1.2E
-
-1.2E
-
-(6)
-
-20
-illimitata
-illimitata
-illimitata
-
-20
-
-20
-
-20
-
-20
-
-20
-
-20
-20
-20
-
-20
-
-20
-
-(7)
+50
 
 50
-–
-–
-–
+
+50
+
+50
+
+50
+
+50
 
 50
 
@@ -10976,35 +13333,7 @@ illimitata
 50
 
 50
-50
-50
 
-50
-
-50
-
-(8)
-
-Moltiplicatore
-
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-50
 50
 
 50
@@ -11014,9 +13343,6 @@ isolata (kg)
 (10)
 
 1000
-1000
-1000
-1000
 
 1000
 
@@ -11029,7 +13355,17 @@ isolata (kg)
 1000
 
 1000
+
 1000
+
+1000
+
+1000
+
+1000
+
+1000
+
 1000
 
 1000
@@ -11039,9 +13375,6 @@ isolata (kg)
 (11)
 
 –
-–
-–
-–
 
 –
 
@@ -11054,7 +13387,17 @@ isolata (kg)
 –
 
 –
+
 –
+
+–
+
+–
+
+–
+
+–
+
 –
 
 –
@@ -11063,47 +13406,14 @@ isolata (kg)
 
 (12)
 
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
 
 Galleria
 
-0.0200 50
-0.0002 50
-0.0004 50
-0.0051/m 50
-
-0.2200
-
-0.2460
-
-0.1000
-
-0.9840
-
-0.4000
-
-32.6000
-0.0463
-0.1000
-
-0.3050
-
-0.6295
-
-(9)
-
-MEN per
-colpo o per
-pezzo in kg
-
-–
-–
-–
 –
 
 –
@@ -11117,7 +13427,17 @@ pezzo in kg
 –
 
 –
+
 –
+
+–
+
+–
+
+–
+
+–
+
 –
 
 –
@@ -11134,9 +13454,10 @@ protette
 
 510.710
 
-(2)
-
 0432
+
+0323
+
 0312
 
 0312
@@ -11145,24 +13466,9 @@ protette
 
 0171
 
-0312
-
-0191
-0054
-0191
-
-0191
-
-0367
-0367
-0367
-0367
-0367
-
-(1)
-
-593-6435
 593-6440
+
+593-6540
 
 593-6542
 
@@ -11170,41 +13476,104 @@ protette
 
 593-6548
 
-593-6550
+72
 
-593-6554
-593-6555
-593-6556
+0105
 
-593-6557
+0131
 
-593-6610
-593-6611
-593-6612
-593-6613
-593-6614
+593-6406
 
-66
+593-6435
 
-No UN
+0430
+
+593-6405
+
+593-6414
+
+0430
+
+593-6404
+
+0131
+
+0238
+
+593-6156
+
+0131
+
+0238
+
+593-6155
+
+593-6413
+
+(2)
+
+(1)
+
+593-6410
+
+No
+ONU
 
 NDEs
 
+1
+1
+
+PAC R LCORD 90, CORD 400M
+
+PLACCA INC ACCEND SFREG
+
+12,7MM CART EL IMPULSO
+(AP EOD)
+
+1
+
+1
+
+1
+
+1
+
+1
+
+ACCEN PIRO 74
+
+PLR 26,5MM 78, CART SEGN
+ROSSO
+PLR 26,5MM 78, CART
+SEGN VERDE
+PLR 26,5MM 78, CART
+SEGN ROSSO (GUARDIA PISTA)
+PLR 26,5MM 78, CART
+ILLUM GIALLO (PCT, 300M)
+
+1
+1
+
+MIC LENTA, 150
+
+1
+1
+
+ACCEND SFREG 43
+ACCEND PERC 83
+
+1
+1
+
+1
+
+PAC R LCORD 90, CORD 250M
+
+FOGLIO INC
+ACCEND SFREG 78 SPEC
+
 (4)
-
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-
-1.4G
-
-1.4G
-1.3G
-1.4G
-
-1.4G
 
 1.2G
 
@@ -11212,65 +13581,28 @@ NDEs
 
 1.4G
 
-1.4S
 1.4G
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+1.4S
+
+1.3G
+1.4S
+
+1.3G
+
+1.2G
+
+1.2G
 
 (5)
 
-Classe Codice
-di classificazione
-
-ACCEN PIRO 74
-1
-12,7MM CART EL IMPULSO
-1
-(AP EOD)
-PLR 26,5MM 78, CART
-1
-SEGN VERDE
-PLR 26,5MM 78, CART
-1
-SEGN ROSSO (GUARDIA PISTA)
-PLR 26,5MM 78, CART
-1
-ILLUM GIALLO (PCT, 300M)
-PLR 26,5MM 78, CART
-1
-ILLUM GIALLO
-SIGNAL KIT MK 79 MOD 2
-1
-R SEGN ROSSO PAR (MANO)
-1
-FIAC SEGN ARANC GIORNO
-1
-(MANO)
-FIAC SEGN ROSSO NOTTE
-1
-(MANO)
-F/A18 D SMDC (DODIC MH 03) 1
-F/A18 D SMDC (DODIC MH 07) 1
-F/A18 C SMDC (DODIC MH 32) 1
-F/A18 C SMDC (DODIC MH 33) 1
-F/A18 C SMDC (DODIC MH 34) 1
-
-(3)
-
-Nome e descrizione
-
-Specificazione della merce pericolosa
-
-Organizzazione e amministrazione
-
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-
-1.2E
-
-1.2E
-1.2E
 1.2E
 
 1.2E
@@ -11282,81 +13614,96 @@ Organizzazione e amministrazione
 1.2E
 
 1.2E
+
+1.2E
+
+1.2E
+1.2E
+
+1.2E
+1.2E
+
+1.2E
+
+1.2E
+
 1.2E
 
 (6)
 
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-
-333
-
-333
-20
-333
-
-333
-
 20
 
 333
 
 333
 
-illimitata
 333
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+illimitata
+
+20
+illimitata
+
+20
+
+20
+
+20
 
 (7)
 
-–
-–
-–
-–
-–
-
-3
-
-3
-50
-3
-
-3
-
 50
 
 3
 
 3
 
-–
 3
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+50
+
+50
+
+50
+
+50
 
 (8)
 
-Moltiplicatore
+50
 
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
+50
 
-0.0002
-0.0001
-0.0003
-0.0005
-0.0002
+50
 
-0.0730
+50
 
-0.0300
-0.0610
-0.0510
+50
 
-0.0215
+50
+
+50
+
+(10)
 
 0.0400
 
@@ -11364,25 +13711,12 @@ isolata (kg)
 
 0.0210
 
-0.0229
 0.0207
 
-(9)
+0.0105
 
-MEN per
-colpo o per
-pezzo in kg
+0.0229
 
-50
-50
-50
-50
-50
-
-50
-
-50
-50
 50
 
 50
@@ -11394,20 +13728,7 @@ pezzo in kg
 50
 
 50
-50
 
-(10)
-
-1000
-1000
-1000
-1000
-1000
-
-1000
-
-1000
-1000
 1000
 
 1000
@@ -11419,20 +13740,29 @@ pezzo in kg
 1000
 
 1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
 1000
 
 (11)
 
 –
-–
-–
-–
-–
 
 –
 
-–
-–
 –
 
 –
@@ -11444,467 +13774,56 @@ pezzo in kg
 –
 
 –
+
+–
+
+–
+
+–
+
+–
+
+–
+
 –
 
 (12)
 
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
 
 Galleria
 
-–
-–
-–
-–
-–
+0.0051 / m 50
 
-–
+0.0004
 
-–
-–
-–
+0.0002
 
-–
+0.0002
 
-–
+0.0200
 
-–
+0.2200
 
-–
+0.2460
 
-–
-–
+0.1000
 
-(13)
+(9)
 
-Divieto
-di circolazione in
-prossimità
-di acque
-protette
-
-510.710
-
-(2)
-
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-
-(1)
-
-593-6615
-593-6616
-593-6617
-593-6618
-593-6619
-593-6620
-593-6621
-593-6622
-593-6623
-593-6624
-593-6625
-593-6626
-593-6627
-593-6628
-593-6629
-593-6630
-593-6631
-593-6632
-593-6633
-593-6634
-
-67
-
-No UN
-
-NDEs
-
-F/A18 C SMDC (DODIC MH 35)
-F/A18 C SMDC (DODIC MH 36)
-F/A18 C SMDC (DODIC MH 37)
-F/A18 C SMDC (DODIC MH 38)
-F/A18 C SMDC (DODIC MH 39)
-F/A18 C SMDC (DODIC MH 41)
-F/A18 D SMDC (DODIC MH 23)
-F/A18 D SMDC (DODIC MH 24)
-F/A18 D SMDC (DODIC MH 25)
-F/A18 D SMDC (DODIC MH 26)
-F/A18 C SMDC (DODIC MH 42)
-F/A18 D SMDC (DODIC MG 83)
-F/A18 D SMDC (DODIC MG 84)
-F/A18 D SMDC (DODIC MG 85)
-F/A18 D SMDC (DODIC MG 87)
-F/A18 D SMDC (DODIC MG 92)
-F/A18 D SMDC (DODIC MG 93)
-F/A18 D SMDC (DODIC MG 94)
-F/A18 D SMDC (DODIC MH 71)
-F/A18 D SMDC (DODIC MG 95)
-
-(3)
-
-Nome e descrizione
-
-Specificazione della merce pericolosa
-
-Circolazione stradale militare
-
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-
-(4)
-
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-
-(5)
-
-Classe Codice
-di classificazione
-
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-
-(6)
-
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-
-(7)
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-(8)
-
-Moltiplicatore
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
 
 Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
 isolata (kg)
-
-0.0002
-0.0003
-0.0006
-0.0005
-0.0002
-0.0002
-0.0004
-0.0004
-0.0004
-0.0004
-0.0006
-0.0004
-0.0002
-0.0001
-0.0002
-0.0004
-0.0002
-0.0001
-0.0002
-0.0005
-
-(9)
-
-MEN per
-colpo o per
-pezzo in kg
-
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-
-(10)
-
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-
-(11)
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-(12)
-
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
-
-Galleria
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-(13)
-
-Divieto
-di circolazione in
-prossimità
-di acque
-protette
-
-510.710
-
-(2)
-
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-
-(1)
-
-593-6635
-593-6636
-593-6637
-593-6638
-593-6639
-593-6640
-593-6641
-593-6642
-593-6643
-593-6644
-593-6645
-593-6646
-593-6647
-593-6648
-593-6649
-593-6650
-593-6651
-593-6652
-593-6653
-593-6654
-
-68
-
-No UN
-
-NDEs
-
-F/A18 D SMDC (DODIC MG 98)
-F/A18 D SMDC (DODIC MH 04)
-F/A18 D SMDC (DODIC MH 08)
-F/A18 D SMDC (DODIC MH 10)
-F/A18 D SMDC (DODIC MH 11)
-F/A18 D SMDC (DODIC MG 96)
-F/A18 D SMDC (DODIC MH 30)
-F/A18 D SMDC (DODIC MG 97)
-F/A18 D SMDC (DODIC MH 12)
-F/A18 D SMDC (DODIC MH 13)
-F/A18 D SMDC (DODIC MH 14)
-F/A18 D SMDC (DODIC MH 15)
-F/A18 D SMDC (DODIC MH 19)
-F/A18 D SMDC (DODIC MH 20)
-F/A18 D SMDC (DODIC MH 22)
-F/A18 D SMDC (DODIC MH 28)
-F/A18 D SMDC (DODIC MH 21)
-F/A18 D SMDC (DODIC MH 06)
-F/A18 D SMDC (DODIC MH 29)
-F/A18 D SMDC (DODIC MS 71)
 
 (3)
 
@@ -11914,256 +13833,32 @@ Specificazione della merce pericolosa
 
 Organizzazione e amministrazione
 
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-
-(4)
-
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-
-(5)
-
-Classe Codice
-di classificazione
-
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-
-(6)
-
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-
-(7)
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 –
 
-(8)
-
-Moltiplicatore
-
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
-
-0.0002
-0.0005
-0.0004
-0.0002
-0.0002
-0.0003
-0.0006
-0.0002
-0.0004
-0.0003
-0.0003
-0.0005
-0.0006
-0.0008
-0.0005
-0.0004
-0.0003
-0.0010
-0.0002
-0.0006
-
-(9)
-
-MEN per
-colpo o per
-pezzo in kg
-
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-
-(10)
-
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-1000
-
-(11)
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 –
 
-(12)
-
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
-
-Galleria
+–
 
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
-–
-–
-–
-–
-–
-–
-–
-–
-–
+
 –
 
 (13)
@@ -12178,76 +13873,298 @@ protette
 
 (2)
 
+0312
+
+0191
+
+0054
+
+0191
+
+0191
+
 0367
 
 0367
+
 0367
+
 0367
+
 0367
+
 0367
+
 0367
+
 0367
+
 0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
+
 0367
 
 (1)
 
-593-6655
+593-6550
 
-593-6657
-593-6658
-593-6659
-593-6660
-593-6661
-593-6662
-593-6663
-593-6664
-593-6665
-593-6666
-593-6667
-593-6668
-593-6669
-593-6670
-593-6671
-593-6672
-593-6673
-593-6674
+593-6553
 
-69
+593-6555
 
-No UN
+593-6556
+
+593-6557
+
+593-6610
+
+593-6611
+
+593-6612
+
+593-6613
+
+593-6614
+
+593-6615
+
+593-6616
+
+593-6617
+
+593-6618
+
+593-6619
+
+73
+
+No
+ONU
 
 NDEs
 
-F/A18 C/D SMDC
-(DODIC MS 73)
-F/A18 D SMDC (DODIC MU 50)
-F/A18 D SMDC (DODIC MU 51)
-F/A18 D SMDC (DODIC MU 55)
-F/A18 D SMDC (DODIC MU 52)
-F/A18 D SMDC (DODIC MU 53)
-F/A18 D SMDC (DODIC MU 54)
-F/A18 D SMDC (DODIC MU 56)
-F/A18 D SMDC (DODIC MU 57)
-F/A18 C SMDC (DODIC MU 59)
-F/A18 D SMDC (DODIC MU 68)
-F/A18 D SMDC (DODIC MU 70)
-F/A18 D SMDC (DODIC MU 71)
-F/A18 D SMDC (DODIC MU 72)
-F/A18 C SMDC (DODIC MU 61)
-F/A18 C SMDC (DODIC MU 62)
-F/A18 C SMDC (DODIC MU 63)
-F/A18 D SMDC (DODIC MU 64)
-F/A18 D SMDC (DODIC MU 65)
+1
+1
+1
+1
+1
+1
+1
+1
+
+F/A18 C SMDC (DODIC MH 32)
+
+F/A18 C SMDC (DODIC MH 33)
+
+F/A18 C SMDC (DODIC MH 34)
+
+F/A18 C SMDC (DODIC MH 35)
+
+F/A18 C SMDC (DODIC MH 36)
+
+F/A18 C SMDC (DODIC MH 37)
+
+F/A18 C SMDC (DODIC MH 38)
+
+F/A18 C SMDC (DODIC MH 39)
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1
+1
+
+F/A18 D SMDC (DODIC MH 07)
+
+1.4G
+
+1.4G
+
+1.3G
+
+1.4G
+
+1.4G
+
+(5)
+
+1
+
+1
+
+FIAC SEGN ARANC GIORNO
+(MANO)
+FIAC SEGN ROSSO NOTTE
+(MANO)
+F/A18 D SMDC (DODIC MH 03)
+
+1
+
+1
+
+1
+
+PLR 26,5MM 78, CART
+ILLUM GIALLO
+
+SIG PAT 04
+R SEGN ROSSO PAR (MANO)
+
+(4)
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+(6)
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+333
+
+333
+
+20
+
+333
+
+333
+
+(7)
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+3
+
+3
+
+50
+
+3
+
+3
+
+(8)
+
+0.0002
+
+0.0005
+
+0.0006
+
+0.0003
+
+0.0002
+
+0.0002
+
+0.0005
+
+0.0003
+
+0.0010
+
+0.0002
+
+0.0730
+
+0.0518
+
+0.0610
+
+0.0300
+
+0.0215
+
+(9)
+
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
 
 (3)
 
@@ -12257,176 +14174,32 @@ Specificazione della merce pericolosa
 
 Circolazione stradale militare
 
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-
-1
-
-(4)
-
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-
-1.4S
-
-(5)
-
-Classe Codice
-di classificazione
-
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-
-1.2E
-
-(6)
-
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-illimitata
-
-illimitata
-
-(7)
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-(8)
-
-Moltiplicatore
-
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
-
-0.0005
-0.0006
-0.0004
-0.0004
-0.0007
-0.0006
-0.0003
-0.0003
-0.0004
-0.0003
-0.0003
-0.0003
-0.0003
-0.0006
-0.0003
-0.0002
-0.0006
-0.0005
-
-0.0007
-
-(9)
-
-MEN per
-colpo o per
-pezzo in kg
+50
 
 50
+
 50
+
 50
+
 50
+
 50
+
 50
+
 50
+
 50
+
 50
+
 50
+
 50
+
 50
-50
-50
-50
-50
-50
+
 50
 
 50
@@ -12434,22 +14207,31 @@ pezzo in kg
 (10)
 
 1000
+
 1000
+
 1000
+
 1000
+
 1000
+
 1000
+
 1000
+
 1000
+
 1000
+
 1000
+
 1000
+
 1000
+
 1000
-1000
-1000
-1000
-1000
+
 1000
 
 1000
@@ -12457,54 +14239,71 @@ pezzo in kg
 (11)
 
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
-–
-–
-–
-–
+
 –
 
 –
 
 (12)
 
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
 
 Galleria
 
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
+
 –
-–
-–
-–
-–
+
 –
 
 –
@@ -12522,79 +14321,1759 @@ protette
 (2)
 
 0367
+
 0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+(1)
+
+593-6620
+
+593-6621
+
+593-6622
+
+593-6623
+
+593-6624
+
+593-6625
+
+593-6626
+
+593-6627
+
+593-6628
+
+593-6629
+
+593-6630
+
+593-6631
+
+593-6632
+
+593-6633
+
+593-6634
+
+593-6635
+
+593-6636
+
+74
+
+No
+ONU
+
+NDEs
+
+(4)
+
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+
+F/A18 C SMDC (DODIC MH 41)
+
+F/A18 D SMDC (DODIC MH 23)
+
+F/A18 D SMDC (DODIC MH 24)
+
+F/A18 D SMDC (DODIC MH 25)
+
+F/A18 D SMDC (DODIC MH 26)
+
+F/A18 C SMDC (DODIC MH 42)
+
+F/A18 D SMDC (DODIC MG 83)
+
+F/A18 D SMDC (DODIC MG 84)
+
+F/A18 D SMDC (DODIC MG 85)
+
+F/A18 D SMDC (DODIC MG 87)
+
+F/A18 D SMDC (DODIC MG 92)
+
+F/A18 D SMDC (DODIC MG 93)
+
+F/A18 D SMDC (DODIC MG 94)
+
+F/A18 D SMDC (DODIC MH 71)
+
+F/A18 D SMDC (DODIC MG 95)
+
+F/A18 D SMDC (DODIC MG 98)
+
+F/A18 D SMDC (DODIC MH 04)
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+(5)
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+(6)
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+(7)
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+(8)
+
+0.0005
+
+0.0002
+
+0.0005
+
+0.0002
+
+0.0001
+
+0.0002
+
+0.0004
+
+0.0002
+
+0.0001
+
+0.0002
+
+0.0004
+
+0.0006
+
+0.0004
+
+0.0004
+
+0.0004
+
+0.0004
+
+0.0002
+
+(9)
+
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
+(3)
+
+Nome e descrizione
+
+Specificazione della merce pericolosa
+
+Organizzazione e amministrazione
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+(10)
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+(11)
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+(12)
+
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
+
+Galleria
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+(13)
+
+Divieto
+di circolazione in
+prossimità
+di acque
+protette
+
+510.710
+
+(2)
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+(1)
+
+593-6637
+
+593-6638
+
+593-6639
+
+593-6640
+
+593-6641
+
+593-6642
+
+593-6643
+
+593-6644
+
+593-6645
+
+593-6646
+
+593-6647
+
+593-6648
+
+593-6649
+
+593-6650
+
+593-6651
+
+593-6652
+
+593-6653
+
+75
+
+No
+ONU
+
+NDEs
+
+(4)
+
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+
+F/A18 D SMDC (DODIC MH 08)
+
+F/A18 D SMDC (DODIC MH 10)
+
+F/A18 D SMDC (DODIC MH 11)
+
+F/A18 D SMDC (DODIC MG 96)
+
+F/A18 D SMDC (DODIC MH 30)
+
+F/A18 D SMDC (DODIC MG 97)
+
+F/A18 D SMDC (DODIC MH 12)
+
+F/A18 D SMDC (DODIC MH 13)
+
+F/A18 D SMDC (DODIC MH 14)
+
+F/A18 D SMDC (DODIC MH 15)
+
+F/A18 D SMDC (DODIC MH 19)
+
+F/A18 D SMDC (DODIC MH 20)
+
+F/A18 D SMDC (DODIC MH 22)
+
+F/A18 D SMDC (DODIC MH 28)
+
+F/A18 D SMDC (DODIC MH 21)
+
+F/A18 D SMDC (DODIC MH 06)
+
+F/A18 D SMDC (DODIC MH 29)
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+(5)
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+(6)
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+(7)
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+(8)
+
+0.0002
+
+0.0010
+
+0.0003
+
+0.0004
+
+0.0004
+
+0.0008
+
+0.0006
+
+0.0005
+
+0.0003
+
+0.0003
+
+0.0004
+
+0.0002
+
+0.0006
+
+0.0003
+
+0.0002
+
+0.0002
+
+0.0004
+
+(9)
+
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
+(3)
+
+Nome e descrizione
+
+Specificazione della merce pericolosa
+
+Circolazione stradale militare
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+(10)
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+(11)
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+(12)
+
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
+
+Galleria
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+(13)
+
+Divieto
+di circolazione in
+prossimità
+di acque
+protette
+
+510.710
+
+(2)
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+(1)
+
+593-6654
+
+593-6655
+
+593-6657
+
+593-6658
+
+593-6659
+
+593-6660
+
+593-6661
+
+593-6662
+
+593-6663
+
+593-6664
+
+593-6665
+
+593-6666
+
+593-6667
+
+593-6668
+
+593-6669
+
+593-6670
+
+593-6671
+
+76
+
+No
+ONU
+
+NDEs
+
+1.4S
+1.4S
+
+F/A18 C/D SMDC (DODIC MS 73) 1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+
+F/A18 D SMDC (DODIC MU 50)
+
+F/A18 D SMDC (DODIC MU 51)
+
+F/A18 D SMDC (DODIC MU 55)
+
+F/A18 D SMDC (DODIC MU 52)
+
+F/A18 D SMDC (DODIC MU 53)
+
+F/A18 D SMDC (DODIC MU 54)
+
+F/A18 D SMDC (DODIC MU 56)
+
+F/A18 D SMDC (DODIC MU 57)
+
+F/A18 C SMDC (DODIC MU 59)
+
+F/A18 D SMDC (DODIC MU 68)
+
+F/A18 D SMDC (DODIC MU 70)
+
+F/A18 D SMDC (DODIC MU 71)
+
+F/A18 D SMDC (DODIC MU 72)
+
+F/A18 C SMDC (DODIC MU 61)
+
+F/A18 C SMDC (DODIC MU 62)
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1
+
+F/A18 D SMDC (DODIC MS 71)
+
+(5)
+
+(4)
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+(6)
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+(7)
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+(8)
+
+0.0003
+
+0.0006
+
+0.0003
+
+0.0003
+
+0.0003
+
+0.0003
+
+0.0004
+
+0.0003
+
+0.0003
+
+0.0006
+
+0.0007
+
+0.0004
+
+0.0004
+
+0.0006
+
+0.0005
+
+0.0007
+
+0.0006
+
+(9)
+
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
+(3)
+
+Nome e descrizione
+
+Specificazione della merce pericolosa
+
+Organizzazione e amministrazione
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+(10)
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+(11)
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+(12)
+
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
+
+Galleria
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+(13)
+
+Divieto
+di circolazione in
+prossimità
+di acque
+protette
+
+510.710
+
+(2)
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
 0197
 
 0431
+
 0431
+
 0431
+
 0301
+
 0303
+
 0303
-0276
 
 0276
 
 0173
 
-inert
-
-0186
-
-0276
+0173
 
 (1)
 
+593-6672
+
+593-6673
+
+593-6674
+
 593-6675
+
 593-6676
+
 593-6701
 
 593-6707
+
 593-6708
+
 593-6709
+
 593-6721
+
 593-6740
+
 593-6742
+
 593-6801
 
 593-6802
 
 593-6803
 
-593-6804
+77
 
-593-6805
-
-593-6806
-
-70
-
-No UN
+No
+ONU
 
 NDEs
 
+1.2E
+(1.4G) 333
+
+1.4S
+1.4G
+
+1
+1
+1
+
+F/A18 D SMDC (DODIC MU 65)
+
 F/A18 D SMDC (DODIC MU 66)
+
 F/A18 D SMDC (DODIC MU 67)
-C FUM 70 ACCEN EL (ELICO),
-DA SCOMPORRE
-PET DIVERSIONE 1 DETO
-PET DIVERSIONE 2 DETO
+
+1
+1
+1
+1
+1
+
 PET DIVERSIONE 9 DETO
+
 CAND LACRIMOGENO, 1G CS
+
 C NEB 300G
+
 C NEB 2KG
+
 F/A18 C/D INIT JAU-27/A
 (DODIC MF 72)
+
 EF/A18 C/D INIT JAU-25/A
 (DODIC XW 52)
 F/A18 C/D CART ACT INIT
 (DODIC MJ 98)
-F/A18 C/D SWITCH SWU-62A
-(DODIC XW 71)
-F/A18 C/D ROCK MK109
-MOD 0 (DODIC MF 56)
-F/A18 C CART CCU-71/A
-(DODIC XW 57)
+
+1.4G
+
+1
+
+PET DIVERSIONE 2 DETO
+
+1.4S
+1.4S
+
+1
+1
+
+1.4C
+
+1.4G
+
+1.4G
+
+1.4G
+
+1.4G
+
+1.4G
+
+C FUM 70 ACCEN EL (ELICO), DA 1
+SCOMPORRE
+PET DIVERSIONE 1 DETO
+1
+
+1.4S
+
+1.4S
+
+1.4S
+
+333
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+illimitata
+
+illimitata
+
+333
+
+333
+
+333
+
+333
+
+(1.4G) 333
+
+(1.4G) 333
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+illimitata
+
+1
+
+1.2E
+
+F/A18 D SMDC (DODIC MU 64)
+
+1.4S
+
+(7)
+
+1
+
+(6)
+
+F/A18 C SMDC (DODIC MU 63)
+
+(5)
+
+(4)
+
+–
+
+–
+
+3
+
+3
+
+3
+
+3
+
+3
+
+3
+
+3
+
+3
+
+–
+
+–
+
+–
+
+–
+
+–
+
+(8)
+
+0.0001
+
+0.0002
+
+0.0002
+
+1.9300
+
+0.2360
+
+0.0045
+
+0.0100
+
+0.0050
+
+0.0065
+
+0.1837
+
+0.0002
+
+0.0002
+
+0.0005
+
+0.0006
+
+0.0002
+
+(9)
+
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
 
 (3)
 
@@ -12602,187 +16081,36 @@ Nome e descrizione
 
 Specificazione della merce pericolosa
 
-Organizzazione e amministrazione
-
-1
-
-1
-
-–
-
-1
-
-1
-
-1
-1
-1
-1
-1
-1
-1
-
-1
-1
-1
-
-(4)
-
-1.4C
-
-1.3C
-
-–
-
-1.4S
-
-1.4C
-
-1.4G
-1.4G
-1.4G
-1.4G
-1.4G
-1.4G
-1.4C
-
-1.4S
-1.4S
-1.4G
-
-(5)
-
-Classe Codice
-di classificazione
-
-1.2E
-
-1.2E
-
-–
-
-1.2E
-
-1.2E
-
-(1.4G)
-(1.4G)
-(1.4G)
-1.2E
-1.2E
-1.2E
-1.2E
-
-1.2E
-1.2E
-1.2E
-
-(6)
-
-333
-
-20
-
-illimitata
-
-illimitata
-
-333
-
-333
-333
-333
-333
-333
-333
-333
-
-illimitata
-illimitata
-333
-
-(7)
-
-3
-
-50
-
-–
-
-–
-
-3
-
-3
-3
-3
-3
-3
-3
-3
-
-–
-–
-3
-
-(8)
-
-Moltiplicatore
-
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
-
-0.0030
-
-0.4536
-
-–
-
-0.0001
-
-0.0002
-
-0.0065
-0.0050
-0.0100
-0.0045
-0.2360
-1.9300
-0.0002
-
-0.0002
-0.0002
-0.1837
-
-(9)
-
-MEN per
-colpo o per
-pezzo in kg
-
-50
-
-50
-
-illimitata
+Circolazione stradale militare
 
 50
 
 50
 
 50
-50
-50
-50
-50
-50
+
 50
 
 50
+
 50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
 50
 
 (10)
@@ -12791,22 +16119,30 @@ illimitata
 
 1000
 
-–
+1000
+
+1000
+
+1000
 
 1000
 
 1000
 
 1000
-1000
-1000
-1000
-1000
-1000
+
 1000
 
 1000
+
 1000
+
+1000
+
+1000
+
+1000
+
 1000
 
 (11)
@@ -12822,25 +16158,32 @@ illimitata
 –
 
 –
-–
-–
-–
-–
-–
+
 –
 
 –
+
 –
+
+–
+
+–
+
+–
+
+–
+
+–
+
 –
 
 (12)
 
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
 
 Galleria
 
@@ -12855,15 +16198,23 @@ Galleria
 –
 
 –
-–
-–
-–
-–
-–
+
 –
 
 –
+
 –
+
+–
+
+–
+
+–
+
+–
+
+–
+
 –
 
 (13)
@@ -12877,6 +16228,10 @@ protette
 510.710
 
 (2)
+
+0186
+
+0276
 
 0276
 
@@ -12886,21 +16241,21 @@ protette
 
 0276
 
-0349
-
-0349
-
 0367
 
 0367
 
-0367
+0276
 
-0323
+0276
 
-0323
+0186
 
 (1)
+
+593-6805
+
+593-6806
 
 593-6807
 
@@ -12914,106 +16269,59 @@ protette
 
 593-6812
 
-593-6815
+593-6818
 
-593-6816
+593-6819
 
-593-6817
+593-6820
 
-593-6821
+78
 
-593-6822
-
-71
-
-No UN
+No
+ONU
 
 NDEs
 
 (4)
 
+1
+
+1
+
+F/A 18 C/D ROCK MK109 MOD 1 1
+(DODIC SS 67)
+
+F/A 18 C/D FIRE EXT CART
+(DODIC JL 44)
+
+F/A 18 C/D FIRE EXT CART
+(DODIC JL 43)
+
+1.2E
+1.2E
+1.2E
+1.2E
+
+1.4C
+1.4C
+1.4S
 1.4S
 
-1.4S
+1.3C
 
-1.4S
+1.4C
 
-1.4S
+1.2E
 
-1.4S
+1.2E
 
-1.4S
+1.2E
 
-1.4S
+1.2E
 
 1.4C
 
 1.4C
-
-1.4C
-
-1.4C
-
-(5)
-
-Classe Codice
-di classificazione
-
-F/A18 D CART CCU-72/A (DODIC 1
-XW 58)
-F/A18 D EXPL SEQ DCU-241/A 1
-(DODIC XW 53)
-F/A18 D EXPL INIT JAU-24/A
-1
-(DODIC XW 55)
-F/A18 D EXPL INIT JAU-23/A
-1
-(DODIC XW 54)
-F/A18 C DET CORD RAU-2/A
-1
-(DODIC SN 97)
-F/A18 D DET CORD RAU-2/A
-1
-(DODIC SN 98)
-F/A18CSMDC SET (DODIC,
-1
-AWAS)
-F/A18 C CORD SET RAU-2/A
-1
-(DODIC MU 73)
-F/A18 D CORD SET RAU-2/A
-1
-(DODIC MU 94)
-F/A18 C/D FIRE EXT CART
-1
-(DODIC MF 74)
-F/A18 C/D FIRE EXT CART
-1
-(DODIC MF 73)
-
-(3)
-
-Nome e descrizione
-
-Specificazione della merce pericolosa
-
-Circolazione stradale militare
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
 
 1.2E
 
@@ -13023,15 +16331,19 @@ Circolazione stradale militare
 
 (6)
 
-illimitata
+1.4C
 
-illimitata
+1.4C
 
-illimitata
+1.3C
 
-illimitata
+(5)
 
-illimitata
+20
+
+333
+
+333
 
 illimitata
 
@@ -13044,18 +16356,18 @@ illimitata
 333
 
 333
+
+333
+
+20
 
 (7)
 
-–
+50
 
-–
+3
 
-–
-
-–
-
-–
+3
 
 –
 
@@ -13068,26 +16380,18 @@ illimitata
 3
 
 3
+
+3
+
+50
 
 (8)
 
-Moltiplicatore
-
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
+0.4536
 
 0.0004
 
 0.0004
-
-0.0260
-
-0.0220
-
-0.0057
 
 0.0005
 
@@ -13101,11 +16405,53 @@ isolata (kg)
 
 0.0028
 
+0.0030
+
+0.4536
+
 (9)
 
-MEN per
-colpo o per
-pezzo in kg
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
+F/A18 C/D ROCK MK109
+1
+MOD 0 (DODIC MF 56)
+F/A18 C CART CCU-71/A
+1
+(DODIC XW 57)
+F/A18 D CART CCU-72/A (DODIC 1
+XW 58)
+F/A18 D EXPL SEQ DCU-241/A
+1
+(DODIC XW 53)
+F/A18 D EXPL INIT JAU-24/A
+1
+(DODIC XW 55)
+F/A18 D EXPL INIT JAU-23/A
+1
+(DODIC XW 54)
+F/A18 C DET CORD RAU-2/A
+1
+(DODIC SN 97)
+F/A18 D DET CORD RAU-2/A
+1
+(DODIC SN 98)
+
+(3)
+
+Nome e descrizione
+
+Specificazione della merce pericolosa
+
+Organizzazione e amministrazione
 
 50
 
@@ -13179,12 +16525,11 @@ pezzo in kg
 
 (12)
 
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
 
 Galleria
 
@@ -13220,27 +16565,39 @@ protette
 
 510.710
 
+(2)
+
+0323
+
+0323
+
+0323
+
+0276
+
 0191
 
 0276
 
-0351
-
 0276
 
 0276
 
 0276
 
-0276
+0323
 
 0276
 
-0276
+(1)
 
-0276
+593-6821
+
+593-6822
 
 593-6823
+
+593-6824
 
 593-6827
 
@@ -13256,26 +16613,54 @@ protette
 
 593-6836
 
-593-6837
+79
 
-593-6839
-
-593-6840
-
-72
-
-(2)
-
-0323
-
-(1)
-
-No UN
+No
+ONU
 
 NDEs
 
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1.4C
+
+1.4S
+
+1.4C
+
+1.4C
+
+1.4C
+
+1.4C
+
+1.4G
+
+1.4C
+
+1.4S
+
+1
+1
+
+1.4S
+
+1
+
 F/A18 C/D FIRE EXT CART
-(DODIC MF 75)
+(DODIC JL 42)
 F/A18C/D SIGNAL MK-124
 MOD 0
 F/A18 C/D CART CCU-99/A
@@ -13290,71 +16675,21 @@ F/A18 C/D CART CCU-102/A
 (DODIC MT 98)
 F/A18 C/D CART CCU-101/A
 (DODIC MT 89)
-F/A18 C/D CART CCU-100/A
-(DODIC MT 88)
-F/A18 C/D INIT 0.3 SEC DEL
-(DODIC MC 50)
-F/A18 C/D INIT JAU-56/A
-(DODIC MT 07)
-
-(3)
-
-Nome e descrizione
-
-Specificazione della merce pericolosa
-
-Organizzazione e amministrazione
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-(4)
-
-1.4C
-
-1.4C
-
-1.4C
-
-1.4C
-
-1.4C
-
-1.4C
-
-1.4C
-
-1.4C
-
-1.4C
-
-1.4G
 
 1.4S
 
+1
+
+F/A18 C/D FIRE EXT CART
+(DODIC MF 74)
+F/A18 C/D FIRE EXT CART
+(DODIC MF 73)
+F/A18 C/D FIRE EXT CART
+(DODIC MF 75)
+
 (5)
 
-Classe Codice
-di classificazione
+(4)
 
 1.2E
 
@@ -13382,11 +16717,7 @@ di classificazione
 
 333
 
-333
-
-333
-
-333
+illimitata
 
 333
 
@@ -13402,15 +16733,15 @@ di classificazione
 
 illimitata
 
+illimitata
+
+illimitata
+
 (7)
 
 3
 
-3
-
-3
-
-3
+–
 
 3
 
@@ -13426,21 +16757,11 @@ illimitata
 
 –
 
+–
+
+–
+
 (8)
-
-Moltiplicatore
-
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
-
-0.0415
-
-0.0022
-
-0.0728
 
 0.0248
 
@@ -13458,11 +16779,31 @@ isolata (kg)
 
 0.0004
 
+0.0004
+
+0.0004
+
+0.0004
+
 (9)
 
-MEN per
-colpo o per
-pezzo in kg
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
+(3)
+
+Nome e descrizione
+
+Specificazione della merce pericolosa
+
+Circolazione stradale militare
 
 50
 
@@ -13536,12 +16877,11 @@ pezzo in kg
 
 (12)
 
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
 
 Galleria
 
@@ -13579,7 +16919,15 @@ protette
 
 (2)
 
-0432
+0276
+
+0276
+
+0276
+
+0276
+
+0276
 
 0276
 
@@ -13591,18 +16939,17 @@ protette
 
 0186
 
-0323
 0276
-
-0276
-
-0367
-
-0367
-
-0367
 
 (1)
+
+593-6837
+
+593-6838
+
+593-6839
+
+593-6840
 
 593-6841
 
@@ -13616,22 +16963,22 @@ protette
 
 593-6846
 
-593-6850
-593-6851
+593-6848
 
-593-6852
+80
 
-593-6853
-
-593-6854
-
-593-6855
-
-73
-
-No UN
+No
+ONU
 
 NDEs
+
+1
+
+F/A18 C/D CART CCU-100/A
+(DODIC MT 88)
+
+F/A18 C/D T DELAY JAU-77/A
+(DODIC WB 55)
 
 F/A18 D INIT JAU-66/A
 (DODIC MT 16)
@@ -13645,35 +16992,6 @@ F/A18 C/D ROCK MK122
 MOD 0 (DODIC MT 29)
 F/A18 D ROCK MK123 MOD 0
 (DODIC MT 30)
-DISPO PIRO DI STACCO
-F/A18 C/D CART CCU-132/A
-(DODIC SR 94)
-F/A18 C/D INIT CCU-133/A
-(DODIC SQ 03)
-F/A18 C/D DET CORD RAU-2/A
-(DODIC SP 14)
-F/A18 C/D DET CORD RAU-2/A
-(DODIC SP 12)
-F/A18 C/D DET CORD RAU-2/A
-(DODIC SP 11)
-
-(3)
-
-Nome e descrizione
-
-Specificazione della merce pericolosa
-
-Circolazione stradale militare
-
-1
-
-1
-
-1
-
-1
-
-1
 1
 
 1
@@ -13687,18 +17005,18 @@ Circolazione stradale militare
 1
 
 1
+
+F/A18C/D IMPULSE CARTRIDGE 1
+(SEAWARS)
+F/A18 C/D INIT 0.3 SEC DEL
+1
+(DODIC MC 50)
+F/A18 C/D INIT JAU-56/A
+1
+(DODIC MT 07)
 
 (4)
 
-1.4S
-
-1.4S
-
-1.4S
-
-1.4C
-
-1.4S
 1.4C
 
 1.3C
@@ -13711,13 +17029,18 @@ Circolazione stradale militare
 
 1.4C
 
-1.4S
+1.4C
+
+1.4C
+
+1.4C
+
+1.4C
+
+1.4C
 
 (5)
 
-Classe Codice
-di classificazione
-
 1.2E
 
 1.2E
@@ -13726,7 +17049,6 @@ di classificazione
 
 1.2E
 
-1.2E
 1.2E
 
 1.2E
@@ -13743,16 +17065,7 @@ di classificazione
 
 (6)
 
-illimitata
-
-illimitata
-
-illimitata
-
-333
-
-illimitata
-333
+20
 
 20
 
@@ -13764,20 +17077,19 @@ illimitata
 
 333
 
-illimitata
+333
+
+333
+
+333
+
+333
+
+333
 
 (7)
 
-–
-
-–
-
-–
-
-3
-
-–
-3
+50
 
 50
 
@@ -13789,27 +17101,18 @@ illimitata
 
 3
 
-–
+3
+
+3
+
+3
+
+3
+
+3
 
 (8)
 
-Moltiplicatore
-
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
-
-0.0020
-
-0.0020
-
-0.0020
-
-0.0020
-
-0.0001
 0.0020
 
 3.0969
@@ -13818,17 +17121,39 @@ isolata (kg)
 
 3.0969
 
-0.0002
+0.0001
 
 0.0004
 
 0.0068
 
+0.0415
+
+0.0022
+
+0.0001
+
+0.0728
+
 (9)
 
-MEN per
-colpo o per
-pezzo in kg
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
+(3)
+
+Nome e descrizione
+
+Specificazione della merce pericolosa
+
+Organizzazione e amministrazione
 
 50
 
@@ -13838,7 +17163,6 @@ pezzo in kg
 
 50
 
-50
 50
 
 50
@@ -13864,6 +17188,357 @@ pezzo in kg
 1000
 
 1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+(11)
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+(12)
+
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
+
+Galleria
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+(13)
+
+Divieto
+di circolazione in
+prossimità
+di acque
+protette
+
+510.710
+
+(2)
+
+0276
+
+0323
+
+0276
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+0367
+
+(1)
+
+593-6849
+
+593-6850
+
+593-6851
+
+593-6852
+
+593-6853
+
+593-6854
+
+593-6855
+
+593-6856
+
+593-6857
+
+593-6858
+
+593-6859
+
+81
+
+No
+ONU
+
+NDEs
+
+F/A18 C/D CART CCU-132/A
+(DODIC SR 94)
+F/A18 C/D INIT CCU-133/A
+(DODIC SQ 03)
+F/A18 C/D DET CORD RAU-2/A
+(DODIC SP 14)
+F/A18 C/D DET CORD RAU-2/A
+(DODIC SP 12)
+F/A18 C/D DET CORD RAU-2/A
+(DODIC SP 11)
+F/A18 C/D DET CORD RAU-2/A
+(DODIC SP 07)
+F/A18 C/D DET CORD RAU-2/A
+(DODIC SP 10)
+F/A18 C/D DET CORD RAU-2/A
+(DODIC SP 08)
+F/A18 C/D DET CORD RAU-2/A
+(DODIC SP 17)
+
+F/A18 C/D T DELAY JAU-77/A
+(DODIC WB 56)
+DISPO PIRO DI STACCO
+
+(3)
+
+Nome e descrizione
+
+Specificazione della merce pericolosa
+
+Circolazione stradale militare
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+(4)
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4C
+
+1.4S
+
+1.4C
+
+(5)
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+(6)
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+333
+
+illimitata
+
+20
+
+(7)
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+3
+
+–
+
+50
+
+(8)
+
+0.0020
+
+0.0020
+
+0.0020
+
+0.0020
+
+0.0020
+
+0.0020
+
+0.0020
+
+0.0020
+
+0.0020
+
+0.0001
+
+0.0020
+
+(9)
+
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+(10)
+
+1000
+
+1000
+
+1000
+
+1000
+
 1000
 
 1000
@@ -13889,7 +17564,6 @@ pezzo in kg
 –
 
 –
-–
 
 –
 
@@ -13905,12 +17579,11 @@ pezzo in kg
 
 (12)
 
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
 
 Galleria
 
@@ -13922,7 +17595,6 @@ Galleria
 
 –
 
-–
 –
 
 –
@@ -13947,7 +17619,7 @@ protette
 
 510.710
 
-0367
+(2)
 
 0367
 
@@ -13965,15 +17637,13 @@ protette
 
 0367
 
-0367
+0237
 
-593-6856
+0173
 
-593-6857
+0432
 
-593-6858
-
-593-6859
+(1)
 
 593-6860
 
@@ -13989,26 +17659,23 @@ protette
 
 593-6866
 
-74
+593-6867
 
-(2)
+593-6869
 
-0367
+593-6870
 
-(1)
+593-6881
 
-No UN
+82
+
+No
+ONU
 
 NDEs
 
-F/A18 C/D DET CORD RAU-2/A
-(DODIC SP 07)
-F/A18 C/D DET CORD RAU-2/A
-(DODIC SP 10)
-F/A18 C/D DET CORD RAU-2/A
-(DODIC SP 08)
-F/A18 C/D DET CORD RAU-2/A
-(DODIC SP 17)
+1
+
 F/A18 C/D DET CORD RAU-2/A
 (DODIC SP 16)
 F/A18 C/D DET CORD RAU-2/A
@@ -14023,341 +17690,6 @@ F/A18 C DET CORD RAU-2/A
 (DODIC SP 09)
 F/A18 C DET CORD RAU-2/A
 (DODIC SP 05)
-
-(3)
-
-Nome e descrizione
-
-Specificazione della merce pericolosa
-
-Organizzazione e amministrazione
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-(4)
-
-1.4S
-
-1.4S
-
-1.4S
-
-1.4S
-
-1.4S
-
-1.4S
-
-1.4S
-
-1.4S
-
-1.4S
-
-1.4S
-
-1.4S
-
-(5)
-
-Classe Codice
-di classificazione
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-(6)
-
-illimitata
-
-illimitata
-
-illimitata
-
-illimitata
-
-illimitata
-
-illimitata
-
-illimitata
-
-illimitata
-
-illimitata
-
-illimitata
-
-illimitata
-
-(7)
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-(8)
-
-Moltiplicatore
-
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
-
-0.0020
-
-0.0020
-
-0.0020
-
-0.0020
-
-0.0020
-
-0.0020
-
-0.0020
-
-0.0020
-
-0.0020
-
-0.0020
-
-0.0020
-
-(9)
-
-MEN per
-colpo o per
-pezzo in kg
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-50
-
-(10)
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-1000
-
-(11)
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-(12)
-
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
-
-Galleria
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-(13)
-
-Divieto
-di circolazione in
-prossimità
-di acque
-protette
-
-510.710
-
-0237
-
-0276
-
-0432
-
-0276
-
-0093
-
-0093
-0276
-
-0276
-
-0276
-0323
-
-0276
-
-593-6867
-
-593-6869
-
-593-6870
-
-593-6881
-
-593-6882
-
-593-6883
-
-593-6884
-593-6891
-
-593-6892
-
-593-6900
-593-6902
-
-593-6904
-
-75
-
-(2)
-
-0367
-
-(1)
-
-No UN
-
-NDEs
-
 F/A18 C DET CORD RAU-2/A
 (DODIC SP 04)
 F/A18 C/D CUTTER BBU-57/A
@@ -14366,37 +17698,12 @@ F/A18 C/D CUTTER BBU-58/A
 (DODIC SQ 04)
 F/A18 C/D CART CCU-41/B
 (DODIC MF 60)
-F/A18 C/D CART CCU-63/B
-(DODIC MF 29)
-F/A18 C/D FLARE
-(DODIC 2W89)
-F/A18 C/D FLARE (KC-001)
-F/A18 C/D CART MK 19 MOD 0
-(DODIC MO 12)
-F/A18 C/D CART CCU-45/B
-(DODIC MD 65)
-CART EL RECI (ELICO)
-CART RECI ACCEN EL
-(TAA 76 LLS)
-CART EL 67 (MIRAGE BS/DS
-POST)
-
-(3)
-
-Nome e descrizione
-
-Specificazione della merce pericolosa
-
-Circolazione stradale militare
-
-1
-
-1
 1
 
 1
 
 1
+
 1
 
 1
@@ -14413,41 +17720,38 @@ Circolazione stradale militare
 
 (4)
 
-1.4C
-
-1.4C
 1.4S
 
-1.4C
-
-1.3G
-1.4C
-
-1.3G
-
-1.4C
-
 1.4S
-
-1.4C
 
 1.4D
 
 1.4S
 
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
+1.4S
+
 (5)
 
-Classe Codice
-di classificazione
-
-1.2E
-
-1.2E
 1.2E
 
 1.2E
 
 1.2E
+
+1.2E
+
 1.2E
 
 1.2E
@@ -14464,75 +17768,53 @@ di classificazione
 
 (6)
 
-333
-
-333
 illimitata
-
-333
-
-20
-333
-
-20
-
-333
 
 illimitata
 
 333
 
-333
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
 
 illimitata
 
 (7)
 
-3
-
-3
 –
-
-3
-
-50
-3
-
-50
-
-3
 
 –
 
 3
 
-3
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
 
 –
 
 (8)
-
-Moltiplicatore
-
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
-
-0.0003
-
-0.0007
-0.0004
-
-0.0088
-
-0.1650
-0.0010
-
-0.1650
-
-0.0001
 
 0.0002
 
@@ -14542,20 +17824,48 @@ isolata (kg)
 
 0.0020
 
+0.0020
+
+0.0020
+
+0.0020
+
+0.0020
+
+0.0020
+
+0.0020
+
+0.0020
+
 (9)
 
-MEN per
-colpo o per
-pezzo in kg
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
+(3)
+
+Nome e descrizione
+
+Specificazione della merce pericolosa
+
+Organizzazione e amministrazione
 
 50
 
 50
-50
 
 50
 
 50
+
 50
 
 50
@@ -14575,11 +17885,11 @@ pezzo in kg
 1000
 
 1000
-1000
 
 1000
 
 1000
+
 1000
 
 1000
@@ -14599,11 +17909,11 @@ pezzo in kg
 –
 
 –
-–
 
 –
 
 –
+
 –
 
 –
@@ -14620,23 +17930,22 @@ pezzo in kg
 
 (12)
 
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
 
 Galleria
 
 –
 
 –
-–
 
 –
 
 –
+
 –
 
 –
@@ -14665,8 +17974,377 @@ protette
 
 0276
 
-0381
+0093
+
+0093
+
 0276
+
+0276
+
+0276
+
+0276
+
+0276
+
+0323
+
+0276
+
+0381
+
+0276
+
+(1)
+
+593-6882
+
+593-6883
+
+593-6884
+
+593-6891
+
+593-6892
+
+593-6893
+
+593-6894
+
+593-6900
+
+593-6902
+
+593-6904
+
+593-6906
+
+593-6910
+
+83
+
+No
+ONU
+
+NDEs
+
+1
+
+1
+
+1
+
+1.2C
+
+1
+1
+
+CART 78 LCRCO ACCEN EL
+
+1.4C
+
+1.4C
+
+1
+
+1.4C
+1.4S
+
+1
+1
+
+1.4C
+
+1
+
+1.4C
+
+1.4C
+
+1.4C
+
+1.3G
+
+1.3G
+
+1.4C
+
+(5)
+
+CART RECI ACCEN EL
+(TAA 76 LLS)
+CART EL 67 (MIRAGE BS/DS
+POST)
+CART EL 69 (LCRCO, MIRAGE)
+
+F/A18 C/D CART CCU-146/A
+(DODIC WB 16)
+CART EL RECI (ELICO)
+
+F/A18 C/D INIT JAU-874/A (DODIC 1
+WB 15)
+
+F/A18 C/D CART MK 19 MOD 0
+(DODIC MO 12)
+F/A18 C/D CART CCU-45/B
+(DODIC MD 65)
+
+1
+
+F/A18 C/D CART CCU-63/B
+(DODIC MF 29)
+F/A18 C/D FLARE
+(DODIC 2W89)
+F/A18 C/D FLARE (KC-001)
+1
+
+(4)
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+(6)
+
+333
+
+20
+
+333
+
+illimitata
+
+333
+
+333
+
+333
+
+333
+
+333
+
+20
+
+20
+
+333
+
+(7)
+
+3
+
+50
+
+3
+
+–
+
+3
+
+3
+
+3
+
+3
+
+3
+
+50
+
+50
+
+3
+
+(8)
+
+0.0043
+
+0.0064
+
+0.0003
+
+0.0004
+
+0.0007
+
+0.0395
+
+0.0410
+
+0.0088
+
+0.0020
+
+0.1650
+
+0.1650
+
+0.0001
+
+(9)
+
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
+(3)
+
+Nome e descrizione
+
+Specificazione della merce pericolosa
+
+Circolazione stradale militare
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+(10)
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+100
+
+100
+
+1000
+
+1000
+
+1000
+
+1000
+
+1000
+
+(11)
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+(12)
+
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
+
+Galleria
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+(13)
+
+Divieto
+di circolazione in
+prossimità
+di acque
+protette
+
+510.710
+
+(2)
+
 0276
 
 0093
@@ -14674,7 +18352,9 @@ protette
 0093
 
 0240
+
 0070
+
 0276
 
 0281
@@ -14683,12 +18363,12 @@ protette
 
 0381
 
+0367
+
+0367
+
 (1)
 
-593-6905
-
-593-6906
-593-6910
 593-6911
 
 593-6916
@@ -14696,7 +18376,9 @@ protette
 593-6918
 
 593-6920
+
 593-6921
+
 593-6925
 
 593-6932
@@ -14705,56 +18387,35 @@ protette
 
 593-6934
 
-76
+593-6935
 
-No UN
+593-6936
+
+84
+
+No
+ONU
 
 NDEs
 
-(4)
+1.2E
+1.2E
+1.2E
 
-1.2C
-
-1.2C
-
-1.2C
-
+1.3G
 1.3G
 1.4S
 1.4C
-
-1.3G
-
-1.3G
-
 1.2C
-1.4C
-1.4C
+1.2C
+1.2C
 
-1.4C
+1
+1
+1
 
-(5)
+PARACHUTE COVER CUTTER
 
-Classe Codice
-di classificazione
-
-CART EL 68 (LFORZATO PROP 1
-SEPR, MIRAGE)
-CART EL 69 (LCRCO, MIRAGE) 1
-CART 78 LCRCO ACCEN EL
-1
-CART 79 LCRCO ACCEN EL
-1
-(MAU-50,TIGER)
-CART IR 80 ACCEN EL
-1
-(1«X1» AER)
-CART IR 79 ACCEN EL
-1
-(1«X2» TIGER)
-ADS 95 EJECTION ROCKET
-1
-PARACHUTE COVER CUTTER 1
 CART CATAP 79 ACCEN EL
 1
 (CART DIP ANTIRADAR)
@@ -14767,8 +18428,136 @@ CATAP SS SRM 6 (MIRAGE S/RS
 E BS/DS ANT)
 SERIE PARZ CART SED
 1
-CATAP SS SRM 6 (MIRAGE
-BS/DS POST)
+CATAP SS SRM 6 (MIRAGE BS/DS
+POST)
+SERIE PARZ CART STACCO SIST 1
+SEP RINF TCIO
+SERIE PARZ CART SEP
+1
+SIST SEP RINF TCIO
+1.4S
+
+1.4S
+
+1.2E
+
+1.3G
+
+1
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.4C
+
+1
+
+(6)
+
+CART 79 LCRCO ACCEN EL
+(MAU-50,TIGER)
+CART IR 80 ACCEN EL
+(1«X1» AER)
+CART IR 79 ACCEN EL
+(1«X2» TIGER)
+ADS 95 EJECTION ROCKET
+
+(5)
+
+(4)
+
+illimitata
+
+illimitata
+
+20
+
+20
+
+20
+
+333
+
+illimitata
+
+20
+
+20
+
+20
+
+333
+
+(7)
+
+–
+
+–
+
+50
+
+50
+
+50
+
+3
+
+–
+
+50
+
+50
+
+50
+
+3
+
+(8)
+
+0.0080
+
+0.0050
+
+0.1463
+
+0.1463
+
+2.6000
+
+0.0002
+
+0.0001
+
+0.0850
+
+0.2960
+
+0.1378
+
+0.0152
+
+(9)
+
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
 
 (3)
 
@@ -14778,49 +18567,13 @@ Specificazione della merce pericolosa
 
 Organizzazione e amministrazione
 
-1.2E
+50
 
-1.2E
+50
 
-1.2E
+50
 
-1.2E
-1.2E
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-1.2E
-1.2E
-
-1.2E
-
-(6)
-
-20
-
-20
-
-20
-
-20
-illimitata
-333
-
-20
-
-20
-
-20
-333
-333
-
-333
-
-(7)
+50
 
 50
 
@@ -14829,71 +18582,9 @@ illimitata
 50
 
 50
-–
-3
 
 50
 
-50
-
-50
-3
-3
-
-3
-
-(8)
-
-Moltiplicatore
-
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
-
-0.1463
-
-0.1463
-
-2.6000
-
-0.0850
-0.0001
-0.0002
-
-0.2960
-
-0.1378
-
-0.0064
-0.0043
-0.0152
-
-0.0100
-
-(9)
-
-MEN per
-colpo o per
-pezzo in kg
-
-50
-
-50
-
-50
-
-50
-50
-50
-
-50
-
-50
-
-50
-50
 50
 
 50
@@ -14907,15 +18598,17 @@ pezzo in kg
 1000
 
 1000
-1000
-1000
 
 1000
 
 1000
 
 1000
+
 1000
+
+1000
+
 1000
 
 1000
@@ -14929,27 +18622,28 @@ pezzo in kg
 –
 
 –
-–
-–
 
 –
 
 –
 
 –
+
 –
+
+–
+
 –
 
 –
 
 (12)
 
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
 
 Galleria
 
@@ -14960,15 +18654,17 @@ Galleria
 –
 
 –
-–
-–
 
 –
 
 –
 
 –
+
 –
+
+–
+
 –
 
 –
@@ -14983,64 +18679,74 @@ protette
 
 510.710
 
-(2)
-
-0367
-
-0367
-
-0381
-
-0381
-
 0276
 
-0276
+593-6964
 
-0381
-
-0276
-
-0381
+85
 
 0281
 
-0281
-
-(1)
-
-593-6935
-
-593-6936
-
-593-6942
-
-593-6943
-
-593-6951
-
-593-6952
-
-593-6955
+0276
 
 593-6956
 
-593-6961
+593-6963
+
+0381
+
+593-6955
+
+0281
+
+0323
+
+593-6952
 
 593-6962
 
-593-6963
+0323
 
-77
+593-6951
 
-No UN
+1268
+
+0381
+
+593-6943
+
+0381
+
+0381
+
+593-6942
+
+593-6961
+
+(2)
+
+(1)
+
+593-6960
+
+No
+ONU
 
 NDEs
 
-SERIE PARZ CART STACCO
-SIST SEP RINF TCIO
-SERIE PARZ CART SEP
-SIST SEP RINF TCIO
+GEL INC (DIMOSTR)
+SERIE CART SED CATAP
+SS MK 10 LH HAWK
+UNITA R SED CATAP SS
+MK 10 LH HAWK (ANT)
+UNITA R SED CATAP SS
+MK 10 LH HAWK (POST)
+SERIE CART SGAN SIST
+CDO SED CATAP SS MK 10 LH
+HAWK
+
+1
+
 SERIE CART SED CATAP
 (MIRAGE BS E DS ANT)
 SERIE CART SED CATAP
@@ -15053,20 +18759,31 @@ SERIE CART SED CATAP
 (MK CH11A PC9,ANT E POST)
 SERIE CART SGAN SIST
 CDO (SS MK CHllA PC9)
-SERIE CART SED CATAP
-SS MK 10 LH HAWK
-UNITA R SED CATAP SS
-MK 10 LH HAWK (ANT)
-UNITA R SED CATAP SS
-MK 10 LH HAWK (POST)
 
-(3)
+1.2C
+1.4C
 
-Nome e descrizione
+1
 
-Specificazione della merce pericolosa
+1.2C
 
-Circolazione stradale militare
+1.2C
+
+–
+
+1.4C
+
+1.2C
+
+1.4S
+
+1.4S
+
+1.2C
+
+1.2C
+
+(5)
 
 1
 
@@ -15074,11 +18791,7 @@ Circolazione stradale militare
 
 1
 
-1
-
-1
-
-1
+3
 
 1
 
@@ -15092,33 +18805,6 @@ Circolazione stradale militare
 
 (4)
 
-1.2C
-
-1.2C
-
-1.2C
-
-1.4C
-
-1.2C
-
-1.4C
-
-1.4C
-
-1.2C
-
-1.2C
-
-1.4S
-
-1.4S
-
-(5)
-
-Classe Codice
-di classificazione
-
 1.2E
 
 1.2E
@@ -15127,7 +18813,7 @@ di classificazione
 
 1.2E
 
-1.2E
+–
 
 1.2E
 
@@ -15143,67 +18829,63 @@ di classificazione
 
 (6)
 
-20
-
-20
-
-20
-
 333
 
 20
 
-333
-
-333
+20
 
 20
+
+1000
+
+333
 
 20
 
 illimitata
 
 illimitata
+
+20
+
+20
 
 (7)
 
-50
-
-50
-
-50
-
 3
 
 50
 
-3
-
-3
+50
 
 50
+
+1
+
+3
 
 50
 
 –
 
 –
+
+50
+
+50
 
 (8)
 
-Moltiplicatore
-
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
+0.0132
 
 2.8000
 
 2.8000
 
 0.1826
+
+15.0000
 
 0.0065
 
@@ -15213,19 +18895,29 @@ isolata (kg)
 
 0.0007
 
-0.1480
+0.1020
 
-0.1440
-
-0.0080
-
-0.0050
+0.0980
 
 (9)
 
-MEN per
-colpo o per
-pezzo in kg
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
+(3)
+
+Nome e descrizione
+
+Specificazione della merce pericolosa
+
+Circolazione stradale militare
 
 50
 
@@ -15235,7 +18927,7 @@ pezzo in kg
 
 50
 
-50
+150
 
 50
 
@@ -15259,7 +18951,7 @@ pezzo in kg
 
 1000
 
-1000
+illimitata
 
 1000
 
@@ -15283,7 +18975,7 @@ pezzo in kg
 
 –
 
-–
+21, 22
 
 –
 
@@ -15299,16 +18991,13 @@ pezzo in kg
 
 (12)
 
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
 
 Galleria
-
-–
 
 –
 
@@ -15342,8 +19031,6 @@ protette
 
 (2)
 
-0276
-
 0368
 
 0276
@@ -15355,17 +19042,20 @@ protette
 0276
 
 0276
-0276
 
 0276
 
 0276
 
 0276
+
+0276
+
+0276
+
+0381
 
 (1)
-
-593-6964
 
 593-6965
 
@@ -15378,6 +19068,7 @@ protette
 593-6982
 
 593-6983
+
 593-6984
 
 593-6985
@@ -15386,99 +19077,62 @@ protette
 
 593-6987
 
-78
+593-6988
 
-No UN
+593-6989
+
+86
+
+No
+ONU
 
 NDEs
 
-SS F-5 E/F CART SEP
-UOMO/SEDILE
-SS F-5 E/F CART PROP
-SS F-5 E/F CART BOOSTER
-(CART ESTRA PARCD PILOTA)
-SS F-5 E/F CART SGAN
-MANUALE
-SS F-5 F CART SGAN
-MANUALE
-SS F-5 E/F CART SGAN SED
-
-SERIE CART SGAN SIST
-CDO SED CATAP SS MK 10 LH
-HAWK
-CART SGAN SIST EMER
-IDR HAWK
-SERIE CART SGAN SIST
-FRAMM TET HAWK
-MIC DETO SIST FRAMM
-TET HAWK (ANT)
-MIC DETO SIST FRAMM
-TET HAWK (POST)
-
-(3)
-
-Nome e descrizione
-
-Specificazione della merce pericolosa
-
-Organizzazione e amministrazione
-
-1
-
-1
-
-1
-
-1
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
 (4)
 
-1.4C
+SS F-5 E/F CART
+RADDRIZZARE SED
+SS F-5 E/F CART ESTRA
+PARCD STABI
+1
 
-1.4C
+1
 
-1.4C
+SS F-5 E/F CART BOOSTER (CART1
+ESTRA PARCD PILOTA)
+SS F-5 E/F CART SGAN
+1
+MANUALE
+SS F-5 F CART SGAN
+1
+MANUALE
+SS F-5 E/F CART SGAN SED
+1
 
-1.4C
-1.4C
-
-1.4C
+1.2E
+1.2E
 
 1.4S
-
 1.4S
+
+1.2C
 
 1.4C
 
-1.4S
+1.4C
 
 1.4C
 
-(5)
+1.4C
 
-Classe Codice
-di classificazione
+1.4C
 
-1.2E
-
-1.2E
+1.4C
 
 1.2E
 
 1.2E
+
 1.2E
 
 1.2E
@@ -15490,18 +19144,33 @@ di classificazione
 1.2E
 
 1.2E
+
+1.2E
+
+1.4C
+
+1.4C
 
 1.2E
 
 (6)
 
-333
+1.4S
+
+(5)
+
+20
 
 333
 
 333
 
 333
+
+333
+
+333
+
 333
 
 333
@@ -15513,18 +19182,21 @@ illimitata
 333
 
 illimitata
-
-333
 
 (7)
 
-3
+50
 
 3
 
 3
 
 3
+
+3
+
+3
+
 3
 
 3
@@ -15536,18 +19208,12 @@ illimitata
 3
 
 –
-
-3
 
 (8)
 
-Moltiplicatore
+0.0035
 
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
+0.0040
 
 0.0027
 
@@ -15555,8 +19221,9 @@ isolata (kg)
 
 0.0035
 
-0.0020
 0.0001
+
+0.0020
 
 0.0030
 
@@ -15568,13 +19235,42 @@ isolata (kg)
 
 0.0001
 
-0.0132
-
 (9)
 
-MEN per
-colpo o per
-pezzo in kg
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
+CART SGAN SIST EMER
+1
+IDR HAWK
+SERIE CART SGAN SIST FRAMM 1
+TET HAWK
+MIC DETO SIST FRAMM
+1
+TET HAWK (ANT)
+MIC DETO SIST FRAMM
+1
+TET HAWK (POST)
+SS F-5 E/F CART SEP
+1
+UOMO/SEDILE
+SS F-5 E/F CART PROP
+1
+
+(3)
+
+Nome e descrizione
+
+Specificazione della merce pericolosa
+
+Organizzazione e amministrazione
 
 50
 
@@ -15583,6 +19279,9 @@ pezzo in kg
 50
 
 50
+
+50
+
 50
 
 50
@@ -15606,6 +19305,9 @@ pezzo in kg
 1000
 
 1000
+
+1000
+
 1000
 
 1000
@@ -15629,6 +19331,9 @@ pezzo in kg
 –
 
 –
+
+–
+
 –
 
 –
@@ -15645,12 +19350,11 @@ pezzo in kg
 
 (12)
 
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
 
 Galleria
 
@@ -15661,6 +19365,9 @@ Galleria
 –
 
 –
+
+–
+
 –
 
 –
@@ -15684,16 +19391,6 @@ di acque
 protette
 
 510.710
-
-0381
-
-0381
-0276
-0381
-
-0276
-
-0276
 
 0276
 
@@ -15707,18 +19404,6 @@ protette
 
 0014
 
-593-6988
-
-593-6989
-
-593-6990
-593-6991
-593-6992
-
-593-6993
-
-593-6994
-
 593-6995
 
 593-6996
@@ -15731,28 +19416,53 @@ protette
 
 594-7005
 
-79
+87
 
-(2)
+0014
 
 0276
 
+593-6994
+
+594-7036
+
+0276
+
+593-6993
+
+0014
+
+0381
+
+593-6992
+
+0014
+
+0381
+
+593-6990
+
+594-7010
+
+(2)
+
 (1)
 
-No UN
+594-7022
+
+No
+ONU
 
 NDEs
 
-SS F-5 E/F CART
-RADDRIZZARE SED
-SS F-5 E/F CART ESTRA
-PARCD STABI
-SS F-5 E/F CART CATAP SED
-SS F-5 E/F SEILZUG AUSL PAT
-SS F-5 F CART CINTURA
-ARROTOL
-SS F-5 F CART PROP
-ANTERIORE
+(4)
+
+CART MARC 7,5MM 85,
+F ASS E MC
+CART MARC 7,5MM MITR 51
+
+CART MARC 5,6MM (AP MM)
+
 SS F-5 F CART PROP
 POSTERIORE
 SS F-5 F CART RITARD CATAP
@@ -15766,41 +19476,12 @@ PARCD PILOTA
 SS F-5 E CART CINTURA
 ARROTOL
 CART MARC 5,6MM 90 F
-
-(3)
-
-Nome e descrizione
-
-Specificazione della merce pericolosa
-
-Circolazione stradale militare
+1.4S
+1.4S
 
 1
 
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-1
-1
-
-1
-
-1
-
-(4)
-
+1.4S
 1.4S
 
 1.2C
@@ -15817,18 +19498,35 @@ Circolazione stradale militare
 
 1.4C
 
-1.2C
-1.4C
-1.2C
+1
+
+1
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
 
 1.2C
 
-1.4C
+1.2C
 
 (5)
 
-Classe Codice
-di classificazione
+1.2E
+
+1.2E
+
+1.2E
+1.2E
 
 1.2E
 
@@ -15842,12 +19540,6 @@ di classificazione
 
 1.2E
 
-1.2E
-
-1.2E
-
-1.2E
-1.2E
 1.2E
 
 1.2E
@@ -15856,6 +19548,11 @@ di classificazione
 
 (6)
 
+illimitata
+
+illimitata
+
+illimitata
 illimitata
 
 20
@@ -15873,14 +19570,16 @@ illimitata
 333
 
 20
-333
-20
 
 20
-
-333
 
 (7)
+
+–
+
+–
+
+–
 
 –
 
@@ -15899,23 +19598,16 @@ illimitata
 3
 
 50
-3
-50
 
 50
-
-3
 
 (8)
 
-Moltiplicatore
+0.0007
 
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
+0.0003
 
+0.0004
 0.0004
 
 0.0081
@@ -15932,19 +19624,44 @@ isolata (kg)
 
 0.0031
 
-3.2330
-0.0058
 0.0081
 
-0.0035
-
-0.0040
+3.2330
 
 (9)
 
-MEN per
-colpo o per
-pezzo in kg
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
+1
+SS F-5 F CART CINTURA
+1
+ARROTOL
+SS F-5 F CART PROP ANTERIORE 1
+
+SS F-5 E/F CART CATAP SED
+
+(3)
+
+Nome e descrizione
+
+Specificazione della merce pericolosa
+
+Circolazione stradale militare
+
+50
+
+50
+
+50
+50
 
 50
 
@@ -15958,12 +19675,6 @@ pezzo in kg
 
 50
 
-50
-
-50
-
-50
-50
 50
 
 50
@@ -15989,7 +19700,9 @@ pezzo in kg
 1000
 
 1000
+
 1000
+
 1000
 
 1000
@@ -16015,7 +19728,9 @@ pezzo in kg
 –
 
 –
+
 –
+
 –
 
 –
@@ -16024,12 +19739,11 @@ pezzo in kg
 
 (12)
 
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
 
 Galleria
 
@@ -16050,7 +19764,9 @@ Galleria
 –
 
 –
+
 –
+
 –
 
 –
@@ -16067,68 +19783,113 @@ protette
 
 510.710
 
-(2)
-
-0014
-0014
-
-0014
-0014
-0413
-
-0413
-
 0312
 
-0405
-
-0312
-
-inert
-inert
-
-0373
-
-0373
-
-(1)
-
-594-7010
-594-7022
-
-594-7036
-594-7055
-594-7070
-
-594-7110
-
-594-7314
+0502
 
 594-7350
 
 594-7360
 
-594-7425
-594-7426
+0312
 
-594-7427
+inert
 
 594-7770
 
-80
+594-7812
 
-No UN
+594-7815
+
+88
+
+inert
+
+0373
+
+594-7710
+
+0373
+
+0312
+
+594-7314
+
+594-7427
+
+0413
+
+594-7110
+
+inert
+
+0413
+
+594-7070
+
+inert
+
+0014
+
+594-7055
+
+594-7425
+
+(2)
+
+(1)
+
+594-7426
+
+No
+ONU
 
 NDEs
 
-CART MARC 5,6MM (AP MM)
-CART MARC 7,5MM 85,
-F ASS E MC
-CART MARC 7,5MM MITR 51
-CART MARC 9MM 77 PIST
-CAN DCA 35MM 63, CART
-MARC
-CAN CAMP 7,5CM,
+1.2C
+–
+
+1
+–
+
+1
+–
+
+PET DIVERSIONE ESER
+
+–
+1
+
+TUBO ESP MARC
+DISP ACC 90 MARC (TUBO
+ESP MARC)
+PLR 26,5MM 78, CART DETO
+–
+
+1.4G
+
+–
+1.4S
+
+1.4S
+
+1.4G
+
+1
+
+1
+
+1.4G
+
+1
+
+–
+
+1.2C
+
+1
+
+CAN CAMP 7, 5CM,
 CART MARC
 CRCA MARC (LR AC 8,3CM,
 R MARC 50)
@@ -16137,12 +19898,146 @@ CART MARC 93 SIM TIR
 CART MARC 94 SIM TIR
 (SIM TIR STINGER)
 GRAN MANO 85 MARC
+–
+
+1.2C
+
+CAN DCA 35MM 63, CART MARC 1
+
 SPO COMPL (GRAN MANO 85
 MARC)
 CART DETO (GRAN MANO 85
 MARC)
-DISP ACC 90 MARC (TUBO
-ESP MARC)
+
+1.4S
+
+1
+
+CART MARC 9MM 77 PIST
+
+(5)
+
+(4)
+
+–
+
+1.2E
+
+–
+1.2E
+
+1.2E
+
+–
+
+–
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+(6)
+
+illimitata
+
+333
+
+illimitata
+illimitata
+
+illimitata
+
+illimitata
+
+illimitata
+
+20
+
+333
+
+333
+
+20
+
+20
+
+illimitata
+
+(7)
+
+–
+
+3
+
+–
+
+–
+
+–
+
+–
+
+–
+
+50
+
+3
+
+3
+
+50
+
+50
+
+–
+
+(8)
+
+–
+
+0.0097
+
+0.0004
+
+–
+
+0.0010
+
+–
+
+–
+
+0.2000
+
+0.0060
+
+0.0050
+
+0.0730
+
+0.3035
+
+0.0003
+
+(9)
+
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
 
 (3)
 
@@ -16152,209 +20047,58 @@ Specificazione della merce pericolosa
 
 Organizzazione e amministrazione
 
-1
-
-1
-
-–
-–
-
-1
-
-1
-
-1
-
-1
-
-1
-1
-1
-
-1
-1
-
-(4)
-
-1.4S
-
-1.4S
-
-–
-–
-
-1.4G
-
-1.4S
-
-1.4G
-
-1.2C
-
-1.4S
-1.4S
-1.2C
-
-1.4S
-1.4S
-
-(5)
-
-Classe Codice
-di classificazione
-
-1.2E
-
-1.2E
-
-–
-–
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-
-1.2E
-1.2E
-1.2E
-
-1.2E
-1.2E
-
-(6)
-
-illimitata
-
-illimitata
-
-illimitata
-illimitata
-
-333
-
-illimitata
-
-333
-
-20
-
-illimitata
-illimitata
-20
-
-illimitata
-illimitata
-
-(7)
-
-–
-
-–
-
-–
-–
-
-3
-
-–
-
-3
-
-50
-
-–
-–
-50
-
-–
-–
-
-(8)
-
-Moltiplicatore
-
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
-
-0.0004
-
-0.0010
-
-–
-–
-
-0.2000
-
-0.0060
-
-0.0050
-
-0.1350
-
-0.0007
-0.0003
-0.3035
-
-0.0004
-0.0003
-
-(9)
-
-MEN per
-colpo o per
-pezzo in kg
-
-50
-
-50
-
-illimitata
 illimitata
 
 50
 
 50
 
+illimitata
+
+50
+
+illimitata
+
+illimitata
+
+50
+
 50
 
 50
 
 50
-50
-50
 
 50
+
 50
 
 (10)
 
-1000
-
-1000
-
-–
 –
 
 1000
 
 1000
 
+–
+
+1000
+
+–
+
+–
+
+1000
+
 1000
 
 1000
 
 1000
-1000
-1000
 
 1000
+
 1000
 
 (11)
@@ -16364,7 +20108,6 @@ illimitata
 –
 
 –
-–
 
 –
 
@@ -16375,20 +20118,24 @@ illimitata
 –
 
 –
-–
+
 –
 
 –
+
+–
+
+–
+
 –
 
 (12)
 
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
 
 Galleria
 
@@ -16397,7 +20144,6 @@ Galleria
 –
 
 –
-–
 
 –
 
@@ -16408,10 +20154,15 @@ Galleria
 –
 
 –
-–
+
 –
 
 –
+
+–
+
+–
+
 –
 
 (13)
@@ -16426,38 +20177,44 @@ protette
 
 (2)
 
-0312
-inert
 0431
 
 0171
+
 0312
 
 0197
-0405
-
-0405
 
 0405
 
 0431
 
-0191
-0191
-0191
+0197
+
+0431
+
+0487
+
+0487
+
+0487
+
 0048
-0191
+
+0487
+
+0487
 
 (1)
 
-594-7812
-594-7815
 594-7816
 
 594-7825
+
 594-7840
 
 594-7842
+
 594-7845
 
 594-7846
@@ -16467,169 +20224,182 @@ inert
 594-7849
 
 594-7850
+
 594-7851
+
 594-7852
+
 594-7856
+
 594-7857
 
-81
+594-7858
 
-No UN
+89
+
+No
+ONU
 
 NDEs
 
 (4)
 
 1.4G
-1.4G
-1.4G
+1.3G
+
+1
+1
+1
+1
+1
+1
+
+PET URL ROSSO
+
+PET URL AZZURRO
+
+PET URL GIALLO
+
+PET ACCEN EL
+
+PET ROSSO
+
+PET AZZURRO
+
+1.3G
+
+1.3G
+
 1.1D
+
+1.3G
+
+1.3G
+
 1.4G
 
 1.4G
 
 1.4S
 
-1.4S
-
-1.4G
-1.4S
-
-1.2G
-1.4G
-
-1.4G
-–
-1.4G
-
-(5)
-
-Classe Codice
-di classificazione
-
-PLR 26,5MM 78, CART DETO
-1
-PET DIVERSIONE ESER
-–
-CART DETO PER PET
-1
-DIVERSIONE ESER
-MIS TA CART MARC 86 SIM TIR 1
-LP BOCCA 76 ACCEN EL
-1
-(SIM 74)
-C FUM 76 ACCEN EL (SIM 74) 1
 CART MARC 83 SIM TIR, 6
 1
 TIRI (SIST SIM 81)
 CART MARC 87 SIM TIR, 20 TIRI 1
 (SIST SIM 81)
-CART MARC 87 SIM COLP,
-1
-FUMO ARANC (SIM 81)
-CART MARC 03 BIANCO
-1
-(SIMUG)
-PET URL ROSSO
-1
-PET URL AZZURRO
-1
-PET URL GIALLO
-1
-PET ACCEN EL
-1
-PET ROSSO
-1
+CART MARC 87 SIM COLP, FUMO 1
+ARANC (SIM 81)
+CART MARC 03 BIANCO (SIMUG) 1
 
-(3)
+1.4G
 
-Nome e descrizione
+1.4G
 
-Specificazione della merce pericolosa
+1.2G
 
-Circolazione stradale militare
+1.4G
+
+(5)
 
 (7)
 
-illimitata
-
-illimitata
-
-333
-illimitata
-
-20
-333
+1.2E
 
 1.2E
-1.2E
-1.2E
+
 1.1E
+
 1.2E
 
-333
-333
-333
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
+1.2E
+
 20
+
+20
+
+20
+
+20
+
+20
+
+20
+
 333
 
-(1.4G) 333
-
-1.2E
-
-1.2E
-
-1.2E
-1.2E
-
-1.2E
-1.2E
-
-1.2E
 333
-–
+
+333
+
 illimitata
+
+333
+
+333
+
+20
+
 (1.4G) 333
 
 (6)
 
-3
-3
-3
 50
-3
-
-3
-
-–
-
-–
-
-3
-–
 
 50
+
+50
+
+50
+
+50
+
+50
+
 3
 
 3
+
+3
+
 –
+
+3
+
+3
+
+50
+
 3
 
 (8)
 
-Moltiplicatore
+0.0500
 
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
+0.0500
+
+0.1800
+
+0.0313
+
+0.0345
 
 0.0300
-0.0345
-0.0313
-0.1800
-0.0500
 
 0.0050
 
@@ -16637,26 +20407,58 @@ isolata (kg)
 
 0.0840
 
-0.1327
 0.0216
 
-0.5000
+0.1327
+
 0.0270
 
-0.0097
-–
-0.0030
+0.5000
+
+0.0003
 
 (9)
 
-MEN per
-colpo o per
-pezzo in kg
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
+CART DETO PER PET
+1
+DIVERSIONE ESER
+MIS TA CART MARC 86 SIM TIR 1
+LP BOCCA 76 ACCEN EL
+1
+(SIM 74)
+C FUM 76 ACCEN EL (SIM 74)
+1
+
+(3)
+
+Nome e descrizione
+
+Specificazione della merce pericolosa
+
+Circolazione stradale militare
 
 50
+
 50
-50
+
 5
+
+50
+
+50
+
+50
+
 50
 
 50
@@ -16666,21 +20468,27 @@ pezzo in kg
 50
 
 50
+
 50
 
 50
-50
 
-50
-illimitata
 50
 
 (10)
 
 1000
+
 1000
-1000
+
 100
+
+1000
+
+1000
+
+1000
+
 1000
 
 1000
@@ -16690,21 +20498,23 @@ illimitata
 1000
 
 1000
+
 1000
 
 1000
-1000
 
-1000
-–
 1000
 
 (11)
 
 –
+
 –
+
 –
+
 –
+
 –
 
 –
@@ -16714,30 +20524,35 @@ illimitata
 –
 
 –
+
 –
 
 –
+
 –
 
 –
-–
+
 –
 
 (12)
 
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
 
 Galleria
 
 –
+
 –
+
 –
+
 –
+
 –
 
 –
@@ -16747,13 +20562,15 @@ Galleria
 –
 
 –
+
 –
 
 –
+
 –
 
 –
-–
+
 –
 
 (13)
@@ -16768,144 +20585,344 @@ protette
 
 (2)
 
-0191
-0191
+0487
+
+0313
+
+1950
+
+1950
 
 (1)
 
-594-7858
 594-7859
 
-PET AZZURRO
-PET GIALLO
+594-7870
 
-(3)
+594-7900
 
-Nome e descrizione
+594-7910
 
-(2)
+90
 
-1001
-2031
-
-1950
-
-1950
-
-(1)
-
-–
-II
-
-–
-
-–
-
-82
-
-No UN
-
-Gruppo di
-imballaggio
-
-ACETILENE DISCIOLTO
-ACIDO NITRICO,
-ad esclusione dell’acido nitrico
-fumante rosso, non contenente
-più del 70 % di acido
-AEROSOL, asfissiante
-[p. es. ASI MARC 2000]
-AEROSOL, infiammabile
-[p. es. ASI 2000]
-
-(3)
-
-Nome e descrizione
-
-Specificazione della merce pericolosa
-
-Altre classi
-
-No UN
+No
+ONU
 
 NDEs
+
+SPRAY MARC ASI MARC 2000
+
+ASI MARC 2000
+
+2
+
+2
+
+1
+
+1
+
+PET GIALLO
+
+CART MARC (BB ESER 81 DA
+4KG)
+
+(4)
+
+–
+
+–
+
+1.2G
+
+1.3G
+
+(5)
+
+–
+
+–
+
+1.2E
+
+1.2E
+
+(6)
+
+20
+
+20
+
+20
+
+20
+
+(7)
+
+50
+
+50
+
+50
+
+50
+
+(8)
+
+0.0000
+
+0.0000
+
+0.0260
+
+0.0500
+
+(9)
+
+Mol- MEN per
+tipli- colpo o per
+catore pezzo in kg
+
+Calcolo del limite libero
+Classe Codice Etichette Limite libero
+di classi- di peri- della merce
+ficazione colo
+isolata (kg)
+
+(3)
+
+Nome e descrizione
 
 Specificazione della merce pericolosa
 
 Organizzazione e amministrazione
 
-1.4G
-1.4G
+50
 
-(5)
+50
 
+50
+
+50
+
+(10)
+
+1000
+
+1000
+
+1000
+
+1000
+
+(11)
+
+–
+
+–
+
+–
+
+–
+
+(12)
+
+Esente da autorizza- Soggetto ad
+Disposizione in quantità di autorizzazione zioni
+al massimo (kg)
+in quantità di speciali
+al massimo (kg) galleria
+
+Galleria
+
+–
+
+–
+
+–
+
+–
+
+(13)
+
+Divieto
+di circolazione in
+prossimità
+di acque
+protette
+
+510.710
+
+1001
+1002
+1006
+1011
+1013
+
+1049
+1066
+1070
+
+1072
+1090
+1139
+
+1139
+
+1139
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+
+–
+II
+l
+
+II
+
+lll
+
+91
+
+(2)
+
+(1)
+
+ACETILENE DISCIOLTO
+ARIA COMPRESSA
+ARGON COMPRESSO
+BUTANO [gas liquefatto]
+DIOSSIDO DI CARBONIO
+[anidride carbonica, liquefatta]
+IDROGENO COMPRESSO
+AZOTO COMPRESSO
+PROTOSSIDO DI AZOTO
+[gas esilarante, liquefatto]
+OSSIGENO COMPRESSO
+ACETONE
+SOLUZIONE PER
+RIVESTIMENTI
+SOLUZIONE PER
+RIVESTIMENTI
+SOLUZIONE PER
+RIVESTIMENTI
+
+(3)
+
+No ONU Nome e descrizione
+
+Gruppo di
+imballaggio
+
+Specificazione della merce pericolosa
+
+Altre classi
+
+Circolazione stradale militare
+
+3
+
+3
+
+2
+3
+3
+
+2
+2
 2
 
 2
-
 2
-8
+2
+2
+2
 
 (4)
 
-5F
+F1
 
-5A
+F1
+
+1O
+F1
+F1
+
+1F
+1A
+2O
 
 4F
-CO1
+1A
+1A
+2F
+2A
 
 (5)
 
 Classe Codice
 di classificazione
 
-1
-1
-
-(4)
-
-Classe Codice
-di classificazione
-
-2.1
-
-2.2
-
-2.1
-8
-
-(6)
-
-3
-3
-
-(8)
-
 333 kg
-
+1000 l
+1000 l
+333 kg
 1000 kg
-
-333 kg
-333 l
 
 (7)
 
-0.0500
-0.0500
-
-(9)
-
-MEN per
-colpo o per
-pezzo in kg
+3
 
 3
+
+1000 l
+
+333 l
+
+2.2+5.1 1000 l
+3
+333 l
+3
+20 l
+
+2.1
+333 l
+2.2
+1000 l
+2.2+5.1 1000 kg
+
+2.1
+2.2
+2.2
+2.1
+2.2
+
+(6)
 
 1
 
 3
+
+1
 3
+50
+
+3
+1
+1
+
+3
+1
+1
+3
+1
 
 (8)
 
@@ -16913,6 +20930,17 @@ pezzo in kg
 
 –
 
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
 –
 –
 
@@ -16924,36 +20952,28 @@ tore
 pezzo in kg
 
 Calcolo del limite libero
-
-333
-333
-
-(7)
-
 Etichette Limite libero
 di
 della merce
 pericolo isolata
 
-1.2E
-1.2E
+150 l
 
-(6)
+50 l
 
-Moltiplicatore
-
-Calcolo del limite libero
-Etichette Limite libero
-di peri- della merce
-colo
-isolata (kg)
-
-150 kg
-
-300 kg
+1000 l
+50 l
+5l
 
 150 l
-50 l
+1000 l
+1000 l
+
+150 l
+1000 l
+1000 l
+150 l
+1000 l
 
 (10)
 
@@ -16964,31 +20984,43 @@ al massimo
 
 Galleria
 
-50
-50
+illimitata
 
-(10)
+500 l
 
-–
-–
+3000 l
+500 l
+50 l
 
-(12)
-
-1000 kg
-
-2000 kg
+1000 l
+3000 l
+3000 l
 
 300 l
-500 l
+3000 l
+3000 l
+600 l
+3000 l
 
 (11)
 
-19
+21 + 22
 
-18
+4 + 21
+
+6+7+8
+4 + 21
+4
+
+6+7+8
+6+7+8
+6+9+10
 
 14
-22
+6+7+8
+6+7+8
+9+13
+6+9+10
 
 (12)
 
@@ -16998,25 +21030,22 @@ autorizzazione speciali
 in quantità di galleria
 al massimo
 
-1000
-1000
-
-(11)
-
-Esente da
-Soggetto ad
-Disposizioni
-autorizzazione autorizzazione speciali
-in quantità di in quantità di galleria
-al massimo (kg) al massimo (kg)
-
-Galleria
-
+–
+–
 –
 
 –
+–
+–
+–
+–
+
+1000 l
+
+100 l
 
 –
+100 l
 100 l
 
 (13)
@@ -17027,76 +21056,66 @@ prossimità
 di acque
 protette
 
-–
-–
-
-(13)
-
-Divieto
-di circolazione in
-prossimità
-di acque
-protette
-
 510.710
-
-1006
-1002
-1066
-1203
-1011
-1202
-
-1223
-
-2076
-1013
 
 1170
 
+1188
+
+1193
+
+1202
+
+1203
+1208
+1219
+
+1222
+1223
+
+1230
+1245
+
+II
+
 III
 
-–
-–
-–
 II
-–
-III
 
 III
 
 II
-–
-
+lll
 II
 
-83
+ll
+III
+
+II
+ll
+
+92
 
 (2)
 
-1987
-
 (1)
-
-No UN
-
-Gruppo di
-imballaggio
 
 (4)
 
+FT1
 F1
 
-TC1
-2A
+F1
+F1
+
+F1
+F1
+F1
 
 F1
 
-1A
-1A
-1A
 F1
-2F
+
 F1
 
 F1
@@ -17106,59 +21125,64 @@ F1
 Classe Codice
 di classificazione
 
-ALCOLI INFIAMMABILI,
-3
-N.A.S.
-[p. es. soluzione antiappannante]
-ARGON COMPRESSO
-2
-ARIA COMPRESSA
-2
-AZOTO COMPRESSO
-2
-BENZINA per motori di autoveicoli 3
-BUTANO [gas liquefatto]
-2
-CARBURANTE DIESEL o
-3
-GASOLIO o OLIO DA
-RISCALDAMENTO LEGGERO
-CHEROSENE
-3
-[p. es. petrolio per aerei e
-d’illuminazione]
-CRESOLI, LIQUIDI
-6.1
-DIOSSIDO DI CARBONIO
-2
-[anidride carbonica, liquefatta]
 ETANOLO (ALCOL ETILICO)
 3
 o ETANOLO IN SOLUZIONE
 (ALCOL ETILICO IN
 SOLUZIONE)
 [p. es. alketon o alcol denaturato]
+ETERE MONOMETILICO DEL 3
+GLICOLE ETILENICO
+ETILMETILCHETONE
+3
+(METILETILCHETONE)
+CARBURANTE DIESEL o
+3
+GASOLIO o OLIO DA
+RISCALDAMENTO LEGGERO
+BENZINA per motori di autoveicoli 3
+ESANI
+3
+ISOPROPANOLO (ALCOL
+3
+ISOPROPILICO)
+[p. es. liquido lavavetri]
+NITRATO DI ISOPROPILE
+3
+CHEROSENE
+3
+[p. es. petrolio per aerei e
+d’illuminazione]
+METANOLO
+3
+METILISOBUTILCHETONE
+3
 
 (3)
 
-Nome e descrizione
+No ONU Nome e descrizione
+
+Gruppo di
+imballaggio
 
 Specificazione della merce pericolosa
 
-Circolazione stradale militare
+Organizzazione e amministrazione
+
+3+6.1
+3
+
+2
+3
+
+3
+3
+3
 
 3
 
-6.1
-2.2
-
 3
 
-2.2
-2.2
-2.2
-3
-2.1
 3
 
 3
@@ -17166,53 +21190,59 @@ Circolazione stradale militare
 (6)
 
 333 l
+333 l
 
 333 l
-1000 kg
-
 1000 l
 
-1000 l
-1000 l
+333 l
 1000 l
 333 l
-333 kg
-1000 l
 
 1000 l
+
+333 l
+
+1000 l
+
+333 l
 
 (7)
 
 3
+3
 
 3
 1
 
-1
-
-1
-1
-1
-3
 3
 1
+3
 
 1
+
+3
+
+1
+
+3
 
 (8)
 
 –
-
-–
-–
-
 –
 
 –
 –
+
 –
 –
 –
+
+–
+
+–
+
 –
 
 –
@@ -17230,18 +21260,1222 @@ di
 della merce
 pericolo isolata
 
+5l
 50 l
+
+50 l
+150 l
+
+50 l
+50 l
+50 l
+
+150 l
+
+50 l
+
+150 l
+
+50 l
+
+(10)
+
+Esente da
+autorizzazione
+in quantità di
+al massimo
+
+Galleria
+
+50 l
+500 l
+
+500 l
+illimitata
+
+500 l
+500 l
+500 l
+
+illimitata
+
+500 l
+
+illimitata
+
+500 l
+
+(11)
+
+100 l
+
+1000 l
+
+500 l
+
+(13)
+
+Divieto di
+circolazione in
+prossimità
+di acque
+protette
+
+4
+4 + 21
+
+4 + 21
+21+22
+
+4+21
+4 + 21
+4+21
+
+100 l
+100 l
 
 100 l
 1000 l
 
+500 l
+100 l
+500 l
+
+22+21+31 1000 l
+
+4 + 21
+
+21 + 22
+
+4+21
+
+(12)
+
+Soggetto ad
+Disposizioni
+autorizzazione speciali
+in quantità di galleria
+al massimo
+
+510.710
+
+1261
+1263
+
+1263
+
+1268
+
+1268
+
+1294
+1299
+1300
+
+1306
+
+1307
+
+ll
+ll
+
+lll
+
+ll
+
+lll
+
+ll
+lll
+III
+
+lll
+
+lll
+
+93
+
+(2)
+
+(1)
+
+(4)
+
+F1
+
+F1
+
+3
+
+3
+
+3
+3
+3
+
+3
+
+F1
+F1
+F1
+F1
+
+3
+
+3
+
+3
+3
+
+(6)
+
+1000 l
+
+1000 l
+
+333 l
+1000 l
+1000 l
+
+1000 l
+
+333 l
+
+1000 l
+
+333 l
+333 l
+
+(7)
+
+1
+
+1
+
+3
+1
+1
+
+1
+
+3
+
+1
+
+3
+3
+
+(8)
+
+–
+
+–
+
+–
+–
+–
+
+–
+
+–
+
+–
+
+–
+–
+
+(9)
+
+Molti- MEN per
+plica- colpo o per
+tore
+pezzo in kg
+
+Calcolo del limite libero
+Etichette Limite libero
+di
+della merce
+pericolo isolata
+
+F1
+
+F1
+
+F1
+F1
+
+(5)
+
+Classe Codice
+di classificazione
+
+NITROMETANO
+3
+PITTURE o MATERIE SIMILI
+3
+ALLE PITTURE
+(per es. lacche, indurenti, primer)
+PITTURE o MATERIE SIMILI
+3
+ALLE PITTURE
+[per es. lacche di cellulosa, indurenti)
+DISTILLATI DI PETROLIO,
+3
+N.A.S [per es. benzina speciale,
+solventi e diluenti]
+3
+DISTILLATI DI PETROLIO,
+N.A.S (per es. olio di penetrazione
+polivalente)
+TOLUENE
+3
+ESSENZA DI TREMENTINA
+3
+SUCCEDANEO DELL’ESSENZA 3
+DI TREMENTINA
+[p. es. detergente di sicurezza]
+PRODOTTI PER LA
+3
+PRESERVAZIONE DEL LEGNO,
+liquidi
+XILENI
+3
+
+(3)
+
+No ONU Nome e descrizione
+
+Gruppo di
+imballaggio
+
+Specificazione della merce pericolosa
+
+Circolazione stradale militare
+
+150 l
+
+150 l
+
+50 l
+150 l
+150 l
+
+150 l
+
+50 l
+
+150 l
+
+50 l
+50 l
+
+(10)
+
+Esente da
+autorizzazione
+in quantità di
+al massimo
+
+Galleria
+
+illimitata
+
+illimitata
+
+500 l
+illimitata
+illimitata
+
+illimitata
+
+500 l
+
+illimitata
+
+500 l
+500 l
+
+(11)
+
+21 + 22
+
+21 + 22
+
+4 + 21
+21 + 22
+21+22
+
+21 + 22
+
+4 + 21
+
+21 + 22
+
+4 + 21
+4 + 21
+
+(12)
+
+Soggetto ad
+Disposizioni
+autorizzazione speciali
+in quantità di galleria
+al massimo
+
+1000 l
+
+1000 l
+
+100 l
+1000 l
+1000 l
+
+1000 l
+
+100 l
+
+1000 l
+
+100 l
+100 l
+
+(13)
+
+Divieto di
+circolazione in
+prossimità
+di acque
+protette
+
+510.710
+
+1332
+1710
+
+1719
+
+1748
+
+1760
+1779
+1789
+1791
+
+1805
+
+1813
+
+lll
+III
+
+lll
+
+ll
+
+lll
+ll
+ll
+lll
+
+lll
+
+II
+
+94
+
+(2)
+
+(1)
+
+(4)
+
+C6
+
+C1
+
+C9
+C3
+C1
+C9
+
+O2
+
+C5
+
+F1
+T1
+
+(5)
+
+Classe Codice
+di classificazione
+
+METALDEIDE
+4.1
+TRICLOROETILENE
+6.1
+[p. es. lubrificante per cavi metallici]
+LIQUIDO ALCALINO
+8
+CAUSTICO, N.A.S
+(per es. detergente di fondo)
+IPOCLORITO DI CALCIO
+5.1
+SECCO oppure
+IPOCLORITO DI CALCIO
+IN MISCELA SECCA
+LIQUIDO CORROSIVO, N.A.S. 8
+ACIDO FORMICO
+8
+ACIDO CLORIDRICO
+8
+IPOCLORITO IN SOLUZIONE
+8
+(per es. acqua di Javel)
+ACIDO FOSFORICO IN SOLU- 8
+ZIONE
+(per es. prodotti deossidanti, decalcificanti)
+IDROSSIDO DI POTASSIO
+8
+SOLIDO
+
+(3)
+
+No ONU Nome e descrizione
+
+Gruppo di
+imballaggio
+
+Specificazione della merce pericolosa
+
+Organizzazione e amministrazione
+
+8
+
+8
+
+8
+8
+8
+8
+
+5.1
+
+8
+
+4.1
+6.1
+
+(6)
+
+333 kg
+
+1000 l
+
+1000 l
+333 l
+333 l
+1000 l
+
+333 l
+
+1000 l
+
+1000 kg
+333 l
+
+(7)
+
+3
+
+1
+
+1
+3
+3
+1
+
+3
+
+1
+
+1
+3
+
+(8)
+
+–
+
+–
+
+–
+–
+–
+–
+
+–
+
+–
+
+–
+–
+
+(9)
+
+Molti- MEN per
+plica- colpo o per
+tore
+pezzo in kg
+
+Calcolo del limite libero
+Etichette Limite libero
+di
+della merce
+pericolo isolata
+
+100 kg
+
+300 l
+
+300 l
+100 l
+100 l
+300 l
+
+100 kg
+
+300 l
+
+300 kg
+300 l
+
+(10)
+
+Esente da
+autorizzazione
+in quantità di
+al massimo
+
+Galleria
+
+1000 kg
+
+illimitata
+
+illimitata
+1000 l
+1000 l
+illimitata
+
+500 kg
+
+illimitata
+
+illimitata
+illimitata
+
+(11)
+
+22
+
+22
+
+22
+22
+22
+22
+
+22
+
+22
+
+22
+22
+
+(12)
+
+Soggetto ad
+Disposizioni
+autorizzazione speciali
+in quantità di galleria
+al massimo
+
+100 kg
+
+1000 l
+
+100 l
+100 l
+1000 l
+
+1000 l
+
+100 l
+
+(13)
+
+Divieto di
+circolazione in
+prossimità
+di acque
+protette
+
+510.710
+
+(2)
+
+1814
+
+1814
+
+1823
+
+1824
+
+(1)
+
+ll
+
+lll
+
+II
+
+II
+
+GAS COMPRESSO
+INFIAMMABILE, N.A.S.
+
+GAS COMPRESSO, N.A.S.
+
+1950
+
+1954
+
+1956
+
+–
+
+95
+
+AEROSOL
+
+1950
+
+lll
+–
+
+ACIDO SOLFORICO
+
+TETRACLOROETILENE
+AEROSOL, asfissiante
+[p. es. ASI MARC 2000]
+AEROSOL, infiammabile
+[p. es. ASI 2000]
+
+1830
+
+1897
+1950
+
+ll
+
+IDROSSIDO DI POTASSIO IN
+SOLUZIONE
+IDROSSIDO DI SODIO
+SOLIDO [soda caustica]
+IDROSSIDO DI SODIO IN
+SOLUZIONE
+[lisciva di soda]
+
+IDROSSIDO DI POTASSIO IN
+SOLUZIONE
+
+(3)
+
+No ONU Nome e descrizione
+
+Gruppo di
+imballaggio
+
+Specificazione della merce pericolosa
+
+Circolazione stradale militare
+
+2
+
+2
+
+2
+
+2
+
+6.1
+2
+
+8
+
+8
+
+8
+
+8
+
+8
+
+(4)
+
+1A
+
+1F
+
+5 …
+
+5A
+
+T1
+5F
+
+C1
+
+C5
+
+C6
+
+C5
+
+C5
+
+(5)
+
+Classe Codice
+di classificazione
+
+2.2
+
+2.1
+
+2.2
+
+6.1
+2.1
+
+8
+
+8
+
+8
+
+8
+
+8
+
+(6)
+
+1000 l
+
+333 l
+
+1000 kg
+
+333 l
+333 kg
+
+333 l
+
+333 l
+
+333 kg
+
+1000 l
+
+333 l
+
+(7)
+
+1
+
+3
+
+1
+
+3
+3
+
+3
+
+3
+
+3
+
+1
+
+3
+
+(8)
+
+–
+
+–
+
+–
+
+–
+
+–
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+(9)
+
+Molti- MEN per
+plica- colpo o per
+tore
+pezzo in kg
+
+Calcolo del limite libero
+Etichette Limite libero
+di
+della merce
+pericolo isolata
+
+1000 l
+
+150 l
+
+150 kg
+
+300 kg
+
+300 l
+150 kg
+
+100 l
+
+100 l
+
+100 kg
+
+300 l
+
+100 l
+
+(10)
+
+Esente da
+autorizzazione
+in quantità di
+al massimo
+
+Galleria
+
+3000 l
+
+450 l
+
+1000 kg
+
+2000 kg
+
+illimitata
+1000 kg
+
+1000 l
+
+1000 l
+
+1000 kg
+
+illimitata
+
+1000 l
+
+(11)
+
+6+7+8
++ 11 + 12
+
+6+7+8
++ 11 + 12
+
+19
+
+18
+
+22
+19
+
+22
+
+22
+
+22
+
+22
+
+22
+
+(12)
+
+Soggetto ad
+Disposizioni
+autorizzazione speciali
+in quantità di galleria
+al massimo
+
+–
+
+100 l
+–
+
+100 l
+
+100 l
+
+100 kg
+
+1000 l
+
+100 l
+
+(13)
+
+Divieto di
+circolazione in
+prossimità
+di acque
+protette
+
+510.710
+
+1993
+
+2031
+
+2059
+
+2076
+
+III
+
+II
+
+l
+
+II
+
+96
+
+1987
+
+III
+
+1979
+
+1978
+
+AZOTO LIQUIDO
+REFRIGERATO
+PROPANO
+[gas liquefatto]
+
+1977
+
+–
+
+METANO COMPRESSO o
+2
+GAS NATURALE COMPRESSO
+(ad alto tenore in metano)
+
+1971
+
+NITROCELLULOSA IN
+SOLUZIONE, infiammabile
+CRESOLI, LIQUIDI
+
+GAS NOBILI IN MISCELA
+COMPRESSA
+ALCOLI INFIAMMABILI,
+N.A.S.
+[p. es. soluzione antiappannante]
+LIQUIDO INFIAMMABILE,
+N.A.S.
+[p. es. gelatina incendiaria]
+ACIDO NITRICO,
+ad esclusione dell’acido nitrico
+fumante rosso, non contenente
+più del 70 % di acido
+
+6.1
+
+3
+
+8
+
+3
+
+3
+
+2
+
+2
+
+2
+
+(4)
+
+–
+
+(3)
+
+(2)
+
+(1)
+
+TC1
+
+D
+
+CO1
+
+F1
+
+F1
+
+1A
+
+2F
+
+3A
+
+1F
+
+(5)
+
+Classe Codice
+di classificazione
+
+No ONU Nome e descrizione
+
+Gruppo di
+imballaggio
+
+Specificazione della merce pericolosa
+
+Organizzazione e amministrazione
+
+6.1
+
+3
+
+8
+
+3
+
+3
+
+2.2
+
+2.1
+
+2.2
+
+2.1
+
+(6)
+
+333 l
+
+20 l
+
+333 l
+
+1000 l
+
+1000 l
+
+1000 l
+
+333 kg
+
+1000 l
+
+333 l
+
+(7)
+
+3
+
+50
+
+3
+
+1
+
+1
+
+1
+
+3
+
+1
+
+3
+
+(8)
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+(9)
+
+Molti- MEN per
+plica- colpo o per
+tore
+pezzo in kg
+
+Calcolo del limite libero
+Etichette Limite libero
+di
+della merce
+pericolo isolata
+
+100 l
+
+5l
+
+50 l
+
+150 l
+
 150 l
 
 1000 l
-1000 l
-1000 l
-50 l
-150 l
+
 150 l
 
 150 l
@@ -17255,23 +22489,61 @@ al massimo
 
 Galleria
 
+1000 l
+
+50 l
+
 500 l
+
+illimitata
+
+illimitata
+
+3000 l
+
+600 l
 
 1000 l
-3000 l
-
-illimitata
-
-3000 l
-3000 l
-3000 l
-500 l
-600 l
-illimitata
-
-illimitata
 
 (11)
+
+22
+
+4
+
+22
+
+21+22
+
+21+22
+
+6+7+8
+
+9+13
+
+15 + 16
+
+6+7+8
+
+(12)
+
+Soggetto ad
+Disposizioni
+autorizzazione speciali
+in quantità di galleria
+al massimo
+
+–
+
+–
+
+50 l
+
+50 l
+
+100 l
+
+1000 l
 
 1000 l
 
@@ -17283,33 +22555,276 @@ prossimità
 di acque
 protette
 
-4+21
+510.710
 
-22
-6+9+10
+(2)
 
-21+22
+(1)
 
-500 l
+3084
 
-50 l
-–
+I
+
+97
+
+2923
+
+lll
+
+2794
+
+ll
+
+2837
+
+ACCUMULATORI elettrici
+RIEMPITI DI ELETTROLITA
+LIQUIDO ACIDO
+
+2672
+
+2789
+
+lll
+
+ll
+
+ACIDO ACETICO GLACIALE o 8
+ACIDO ACETICO IN
+SOLUZIONE
+
+2582
+
+8
+
+lll
+
+DIETILENTRIAMMINA
+
+8
+
+8
+
+8
+
+8
+
+SOLIDO CORROSIVO TOSSICO, 8
+N.A.S.
+SOLIDO CORROSIVO
+8
+COMBURENTE, N.A.S.
+[p. es. sostanza per depurare
+i gas GRM Heratol/Agatol]
+
+IDROGENOSOLFATI IN
+SOLUZIONE ACQUOSA
+
+AMMONIACA IN SOLUZIONE
+
+CLORURO FERRICO IN
+SOLUZIONE
+
+IPOCLORITO DI CALCIO SECCO5.1
+IN MISCELA
+
+2079
+
+2208
+
+lll
+
+(4)
+
+CO2
+
+CT2
+
+C1
+
+C11
+
+CF1
+
+C5
+
+C1
+
+O2
+
+C7
+
+(5)
+
+Classe Codice
+di classificazione
+
+ll
+
+(3)
+
+No ONU Nome e descrizione
+
+Gruppo di
+imballaggio
+
+Specificazione della merce pericolosa
+
+Circolazione stradale militare
+
+8+5.1
+
+8+6.1
+
+8
+
+8
+
+8+3
+
+8
+
+8
+
+5.1
+
+8
+
+(6)
+
+20 kg
+
+1000 kg
+
+333 l
+
+1000 kg
+
+333 l
 
 1000 l
 
-6+7+8
-–
-6+7+8
-–
-6+7+8
-–
-4+21
-500 l
-9+13
-–
-22+21+31 1000 l
+1000 l
 
-21+22
+1000 kg
+
+333 l
+
+(7)
+
+50
+
+1
+
+3
+
+1
+
+3
+
+1
+
+1
+
+1
+
+3
+
+(8)
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+(9)
+
+Molti- MEN per
+plica- colpo o per
+tore
+pezzo in kg
+
+Calcolo del limite libero
+Etichette Limite libero
+di
+della merce
+pericolo isolata
+
+0 kg
+
+100 kg
+
+100 l
+
+illimitata
+
+50 l
+
+300 l
+
+300 l
+
+300 kg
+
+100 l
+
+(10)
+
+Esente da
+autorizzazione
+in quantità di
+al massimo
+
+Galleria
+
+50 kg
+
+1000 kg
+
+1000 l
+
+500 l
+
+illimitata
+
+illimitata
+
+illimitata
+
+1000 l
+
+(11)
+
+9+13+14
+
+22
+
+22
+
+22
+
+4
+
+22
+
+22
+
+22
+
+22
 
 (12)
 
@@ -17319,84 +22834,121 @@ autorizzazione speciali
 in quantità di galleria
 al massimo
 
+100 kg
+
+500 kg
+
+1000 l
+
+500 l
+
+1000 l
+
+1000 l
+
+1000 l
+
+(13)
+
+Divieto di
+circolazione in
+prossimità
+di acque
+protette
+
 510.710
 
-3295
-
-1049
-1813
-
-1824
-
-1823
-
-1219
-
-1993
-
-1971
-
-1230
-
-II
-
-II
-
-–
-II
-
-II
-
-II
-
-II
-
-III
-
-–
-
-II
-
-84
-
-(2)
+3265
 
 3271
 
-(1)
+3295
 
-No UN
+lll
 
-Gruppo di
-imballaggio
+lll
 
+II
+
+II
+
+98
+
+3253
+
+3264
+
+lll
+
+2
+
+(4)
+
+LIQUIDO ORGANICO
+CORROSIVO, ACIDO, N.A.S.
 ETERI, N.A.S.
 [p. es. carburante d’avviamento]
 IDROCARBURI LIQUIDI,
 N.A.S.
 [p. es. additivo antistatico]
-IDROGENO COMPRESSO
-IDROSSIDO DI POTASSIO
-SOLIDO
-IDROSSIDO DI SODIO IN
-SOLUZIONE
-[lisciva di soda]
-IDROSSIDO DI SODIO
-SOLIDO [soda caustica]
-ISOPROPANOLO (ALCOL
-ISOPROPILICO)
-[p. es. liquido lavavetri]
-LIQUIDO INFIAMMABILE,
-N.A.S.
-[p. es. gelatina incendiaria]
-METANO COMPRESSO o
-GAS NATURALE COMPRESSO
-(ad alto tenore in metano)
-METANOLO
+3
+
+3
+
+8
+
+8
+
+TRIOSSISILICATO DI DISODIO 8
+
+LIQUIDO INORGANICO
+CORROSIVO, ACIDO, N.A.S.
+
+F1
+
+F1
+
+C3
+
+C1
+
+C6
+
+F1
+
+2A
+
+(5)
+
+Classe Codice
+di classificazione
+
+SOLIDI o miscele di solidi
+4.1
+CONTENENTI LIQUIDO
+INFIAMMABILE avente un punto
+d'infiammabilità inferiore o uguale a
+60°C, N.A.S.
+
+1,1,1,2-TETRAFLUOROETANO
+(gas refrigerante R 134a)
+
+3159
+
+3175
 
 (3)
 
-Nome e descrizione
+(2)
+
+(1)
+
+ll
+
+No ONU Nome e descrizione
+
+Gruppo di
+imballaggio
 
 Specificazione della merce pericolosa
 
@@ -17404,67 +22956,17 @@ Organizzazione e amministrazione
 
 3
 
-2
-
-3
-
 3
 
 8
 
 8
 
-2
 8
 
-3
+4.1
 
-3
-
-(4)
-
-FT1
-
-1F
-
-F1
-
-F1
-
-C6
-
-C5
-
-1F
-C6
-
-F1
-
-F1
-
-(5)
-
-Classe Codice
-di classificazione
-
-3+6.1
-
-2.1
-
-3
-
-3
-
-8
-
-8
-
-2.1
-8
-
-3
-
-3
+2.2
 
 (6)
 
@@ -17474,18 +22976,13 @@ di classificazione
 
 1000 l
 
-333 l
+1000 l
+
+1000 kg
 
 333 kg
 
-333 l
-
-333 l
-333 kg
-
-333 l
-
-333 l
+1000 l
 
 (7)
 
@@ -17495,18 +22992,13 @@ di classificazione
 
 1
 
-3
+1
+
+1
 
 3
 
-3
-
-3
-3
-
-3
-
-3
+1
 
 (8)
 
@@ -17518,11 +23010,6 @@ di classificazione
 
 –
 
-–
-
-–
-
-–
 –
 
 –
@@ -17544,275 +23031,17 @@ pericolo isolata
 
 5l
 
-150 l
-
-150 l
-
 50 l
-
-100 kg
-
-100 l
-
-150 l
-100 kg
-
-5l
-
-50 l
-
-(10)
-
-Esente da
-autorizzazione
-in quantità di
-al massimo
-
-Galleria
-
-50 l
-
-1000 l
-
-illimitata
-
-500 l
-
-1000 kg
-
-1000 l
-
-1000 l
-1000 kg
-
-50 l
-
-500 l
-
-(11)
-
-4
-
-6+7+8
-
-21+22
-
-4+21
-
-22
-
-22
-
-6+7+8
-22
-
-4
-
-4+21
-
-(12)
-
-Soggetto ad
-Disposizioni
-autorizzazione speciali
-in quantità di galleria
-al massimo
-
-100 l
-
-–
-
-1000 l
-
-500 l
-
-100 kg
-
-100 l
-
-–
-100 kg
-
-500 l
-
-500 l
-
-(13)
-
-Divieto di
-circolazione in
-prossimità
-di acque
-protette
-
-510.710
-
-1070
-
-3084
-
-1300
-
-1710
-
-1049
-
-–
-–
-
-–
-
-I
-
-III
-
-III
-
-–
-
-85
-
-(2)
-
-1072
-1978
-
-(1)
-
-No UN
-
-Gruppo di
-imballaggio
-
-(4)
-
-F1
-
-T1
-
-F1
-
-CO2
-
-2O
-
-1O
-2F
-
-(5)
-
-Classe Codice
-di classificazione
-
-OSSIGENO COMPRESSO
-2
-PROPANO
-2
-[gas liquefatto]
-PROTOSSIDO DI AZOTO
-2
-[gas esilarante, liquefatto]
-SOLIDO CORROSIVO
-8
-COMBURENTE, N.A.S.
-[p. es. sostanza per depurare
-i gas GRM Heratol/Agatol]
-SUCCEDANEO DELL’ESSENZA 3
-DI TREMENTINA
-[p. es. detergente di sicurezza]
-TRICLOROETILENE
-6.1
-[p. es. lubrificante per cavi metallici]
-IDROGENO; COMPRESSO
-2
-
-(3)
-
-Nome e descrizione
-
-Specificazione della merce pericolosa
-
-Circolazione stradale militare
-
-(7)
-
-2.1
-
-6.1
-
-3
-
-8+5.1
-
-333 l
-
-333 l
-
-1000 l
-
-20 kg
-
-2.2+5.1 1000 kg
-
-2.2+5.1 1000 l
-2.1
-333 kg
-
-(6)
-
-3
-
-3
-
-1
-
-50
-
-1
-
-1
-3
-
-(8)
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-–
-
-(9)
-
-Molti- MEN per
-plica- colpo o per
-tore
-pezzo in kg
-
-Calcolo del limite libero
-Etichette Limite libero
-di
-della merce
-pericolo isolata
-
-150 l
 
 300 l
 
-150 l
+300 l
 
-0 kg
+300 kg
+
+100
 
 1000 l
-
-1000 l
-150 l
 
 (10)
 
@@ -17823,33 +23052,35 @@ al massimo
 
 Galleria
 
-1000 l
+50 l
+
+500 l
 
 illimitata
 
 illimitata
 
-50 kg
+illimitata
+
+illimitata
 
 3000 l
-
-3000 l
-600 l
 
 (11)
 
-6+7+8
+4
+
+4+21
 
 22
 
-21+22
+22
 
-9+13+14
+22
 
-6+9+10
+22
 
-6+7+8
-9+13
+6 + 10
 
 (12)
 
@@ -17859,18 +23090,9 @@ autorizzazione speciali
 in quantità di galleria
 al massimo
 
-–
+500 l
 
-–
-–
-
-–
-
-100 l
-
-1000 l
-
-100 kg
+500 l
 
 (13)
 
@@ -17881,9 +23103,3 @@ di acque
 protette
 
 510.710
-
-510.710
-
-86
-
-Circolazione stradale militare
