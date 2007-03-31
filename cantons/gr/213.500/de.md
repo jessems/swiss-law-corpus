@@ -1,28 +1,32 @@
 ---
 jurisdiction: "GR"
 number: "213.500"
-title: "Verordnung über das Zivilstandswesen"
+title: "Zivilstandsverordnung des Kantons Graubünden"
 lang: "de"
-version: "2006-10-01"
-source: "https://www.lexfind.ch/tolv/48991/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/48997/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9247"
 format: "pdf"
 ---
 
-213.500 Verordnung über das Zivilstandswesen (kZStV)
+213.500 Zivilstandsverordnung des Kantons Graubünden (KZStV)
 Gestützt auf Art. 45 der Kantonsverfassung 1 und Art. 20 des Einführungsgesetzes zum Schweizerischen
 Zivilgesetzbuch 2
-von der Regierung erlassen am 1. Februar 2005
+von der Regierung erlassen am 20. März 2007
 I.
 Art.
 
-Organisation
+Allgemeine Bestimmungen
 1
 
 Zivilstandskreise
-1. Bezeichnung
 
-Als Zivilstandskreise werden bezeichnet: 3
+1 Die politischen Gemeinden und Kreise, die einen Zivilstandskreis bilden, regeln durch Verwaltungsvereinbarung
+
+Amtssitz, Namen, Organisation und Aufteilung der Verwaltungskosten. Die Vereinbarungen unterliegen der
+Genehmigung durch die Regierung.
+2 Als Zivilstandskreise werden bezeichnet:
+
 1.
 
 Albula mit Sitz in Filisur, umfassend die politischen Kreise Belfort und Bergün;
@@ -37,48 +41,48 @@ Avers-Rheinwald mit Sitz in Nufenen, umfassend die politischen Kreise Avers und 
 
 4.
 
-Brusio mit Sitz in Brusio, umfassend den politischen Kreis Brusio;
+Bregaglia mit Sitz in Vicosoprano, umfassend den politischen Kreis Bergell;
 
 5.
 
-Castels mit Sitz in Küblis, umfassend die politischen Kreise Jenaz, Küblis, Luzein und Klosters;
+Brusio mit Sitz in Brusio, umfassend den politischen Kreis Brusio;
 
 6.
 
-Cazis-Heinzenberg mit Sitz in Cazis, umfassend die Gemeinden Cazis, Präz, Portein, Sarn und Tartar;
+Castels mit Sitz in Küblis, umfassend die politischen Kreise Jenaz, Küblis, Luzein und Klosters;
 
 7.
 
-Chur mit Sitz in Chur, umfassend den politischen Kreis Chur;
+Cazis-Heinzenberg mit Sitz in Cazis, umfassend die Gemeinden Cazis, Präz, Portein, Sarn und Tartar;
 
 8.
 
-Circolo di Bregaglia mit Sitz in Vicosoprano, umfassend den politischen Kreis Bergell;
+Chur mit Sitz in Chur, umfassend den politischen Kreis Chur;
 
 9.
 
-Davos mit Sitz in Davos, umfassend den politischen Kreis Davos;
+Churwalden mit Sitz in Churwalden, umfassend den politischen Kreis Churwalden;
 
 10.
 
-Domleschg mit Sitz in Fürstenau, umfassend den politischen Kreis Domleschg;
+Davos mit Sitz in Davos, umfassend den politischen Kreis Davos;
 
 11.
 
-Engiadina Bassa-Samignung/Unterengadin-Samnaun mit Sitz in Ramosch, umfassend die politischen Kreise Sur
-Tasna, Suot Tasna und Ramosch;
+Domleschg mit Sitz in Fürstenau, umfassend den politischen Kreis Domleschg;
 
 12.
 
-Ilanz mit Sitz in Ilanz, umfassend die politischen Kreise Ilanz, Ruis und Safien;
+Engiadina Bassa-Samignun/Unterengadin-Samnaun mit Sitz in Ramosch, umfassend die politischen Kreise Sur
+Tasna, Suot Tasna und Ramosch;
 
 13.
 
-Imboden mit Sitz in Domat/Ems, umfassend den Bezirk Imboden;
+Ilanz mit Sitz in Ilanz, umfassend die politischen Kreise Ilanz, Ruis und Safien;
 
 14.
 
-Churwalden mit Sitz in Churwalden, umfassend den politischen Kreis Churwalden;
+Imboden mit Sitz in Domat/Ems, umfassend den Bezirk Imboden;
 
 15.
 
@@ -94,7 +98,7 @@ Moesano mit Sitz in Sta. Maria i.C., umfassend den Bezirk Moesa;
 
 18.
 
-Poschiavo mit Sitz in Poschiavo umfassend den politischen Kreis Poschiavo;
+Poschiavo mit Sitz in Poschiavo, umfassend den politischen Kreis Poschiavo;
 
 19.
 
@@ -144,114 +148,106 @@ Art.
 
 2
 
-2. Organisation
+Amtssprache
 
-Der Kreisrat regelt in einem besonderen Statut die Organisation seiner Zivilstandsämter und bringt dieses der
-Aufsichtsbehörde zur Kenntnis.
+1 Die Amtssprache entspricht der Sprache der angestammten Sprachgemeinschaft des Zivilstandskreises.
+
+Amtssprachen eines mehrsprachigen Zivilstandskreises entsprechen den Amtssprachen der den Zivilstandkreis
+bildenden politischen Gemeinden und Kreise.
+2 Auszüge aus den früheren Bürger-, Familien- und Einzelregistern werden in der Amtssprache des zuständigen
+
+Zivilstandsamtes erstellt. In mehrsprachigen Zivilstandskreisen sind die Auszüge entsprechend des Wunsches der
+ersuchenden Person in einer der Amtssprache auszufertigen.
+3 In einem einsprachigen Zivilstandskreis mit Rätoromanisch als Amtssprache sind auf Antrag der gesuchstellenden
+
+Person die Auszüge in Deutsch zu erstellen.
 Art.
 
 3
 
-Zivilstandsbeamtin oder –beamter
-1. Amtsalter
+Zivilstandsbeamtin und Zivilstandsbeamter
+1. Fachausweis
 
-1 Die Amtstätigkeit der Zivilstandsbeamtin oder des Zivilstandsbeamten endigt spätestens auf Ende des Monats, in dem
-
-sie oder er das ordentliche Pensionsalter erreicht hat.
-2 In begründeten Ausnahmefällen kann die Aufsichtsbehörde diesen Termin längstens um 1 Jahr aufschieben.
-
+Zivilstandsbeamtinnen oder Zivilstandsbeamte, die den nach Bundesrecht erforderlichen Fachausweis nicht besitzen,
+haben diesen innert dreier Jahre nach der Wahl zu erwerben. Die kantonale Aufsichtsbehörde kann diese Frist in
+begründeten Ausnahmefällen verlängern.
 Art.
 
 4
 
 2. Stellvertretung
 
-1 Zivilstandsbeamtinnen oder Zivilstandsbeamte haben ganzjährig die Funktionsfähigkeit des Amtes sicherzustellen.
-2 Bei Vorliegen besonderer Umstände bezeichnet die Aufsichtsbehörde eine ausserordentliche Stellvertreterin oder
+1 Mit Zustimmung der einen Zivilstandkreis bildenden politischen Gemeinden und Kreise kann eine Zivilstandsbeamtin
 
-einen ausserordentlichen Stellvertreter. Dabei kann der Aufgabenbereich den konkreten Umständen angepasst und
-eingeschränkt werden.
+oder ein Zivilstandsbeamter als Stellvertretung eines anderen Zivilstandskreises ernannt werden.
+2 Bei Vorliegen besonderer Umstände bezeichnet die kantonale Aufsichtsbehörde eine ausserordentliche Stellvertretung.
+
+Dabei kann der Aufgabenbereich den besonderen Umständen angepasst werden.
 Art.
 
 5
 
-Amtslokal, Material
+3. Weiterbildungs- und Instruktionskurse
 
-1 Der Kreis, in dessen Gebiet sich der Amtssitz befindet, sorgt dafür, dass der Zivilstandsbeamtin oder dem
+1 Die kantonale Aufsichtsbehörde führt nach Bedarf Weiterbildungs- und Instruktionskurse für Zivilstandsbeamtinnen und
 
-Zivilstandsbeamten die notwendigen Räume und Materialien zur Verfügung stehen.
-2 Die beteiligten Kreise können eine andere Zuständigkeit vorsehen.
+Zivilstandsbeamte durch. Sie kann diese Aufgabe auch einer andern Institution übertragen.
+2 Die Teilnahme ist für alle Zivilstandsbeamtinnen und Zivilstandsbeamten obligatorisch.
 
 Art.
 
 6
 
-Kosten
-1. Register-Überarbeitung
+Amtsräume und Öffnungszeiten
 
-Der Stundenansatz für die Überführung grob fehlerhafter Registereintragungen in das informatisierte Standesregister
-(Art. 20b Abs. 2 EGzZGB) 4 beträgt 40 Franken.
+1 Die einen Zivilstandskreis bildenden politischen Gemeinden und Kreise stellen dem Zivilstandsamt mindestens ein
+
+würdiges Lokal zur Vornahme der Trauungen und zur Beurkundung von eingetragenen Partnerschaften sowie
+zweckdienliche Räumlichkeiten für die übrigen zivilstandsamtlichen Tätigkeiten zur Verfügung.
+2 Sie legen die Öffnungszeiten des Zivilstandsamtes und die Zeiten fest, während denen Brautleute getraut und
+
+eingetragene Partnerschaften beurkundet werden.
 Art.
 
 7
 
-2. Betriebskosten Infostar
+Datensicherung
 
-1 Die vom Bund für die Benützung der Zivilstandsdatenbank verrechneten Betriebs- und Amortisationskosten werden
-
-vom Kanton vorfinanziert und den Zivilstandskreisen im Verhältnis ihrer Einwohnerzahl weiter belastet (Art. 20b Abs. 1
-EGzZGB) 5 .
-2 Die Aufsichtsbehörde besorgt die Administration.
-
-II.
+Die einen Zivilstandskreis bildenden politischen Gemeinden und Kreise sorgen für eine sichere Aufbewahrung der
+Register, Belege und elektronischen Datenträger.
 Art.
 
-Geschäftsführung
 8
 
-Im Allgemeinen
-1. Amtssprache
+Kosten
+1. Betriebskosten Infostar
 
-1 Auszüge aus den früheren Bürger-, Familien- und Einzelregistern werden in den politischen Kreisen Bergell, Brusio,
-
-Calanca, Mesocco, Poschiavo und Roveredo in italienischer Sprache erstellt.
-2 Auszüge aus Registern der Gemeinde Bivio können, je nach Wunsch des Adressaten, in deutscher oder italienischer
-
-Sprache erstellt werden.
-3 Stammen die Register aus romanischsprachigen Gemeinden, sind die Auszüge in der Regel, in jedem Falle aber auf
-
-Wunsch des Adressaten, entsprechend der Terminologie der romanischen Übersetzung der Zivilstandsverordnung zu
-erstellen.
-4 Wünscht eine Person die Erstellung eines Auszuges in deutscher Sprache, so ist diesem Wunsch zu entsprechen,
-
-auch wenn die Register aus einer romanischsprachigen Gemeinde stammen.
+Die vom Bund für die Benützung der Zivilstandsdatenbank verrechneten Betriebs- und Amortisationskosten werden vom
+Kanton vorfinanziert und den Zivilstandskreisen im Verhältnis ihrer Einwohnerzahl weiter belastet.
 Art.
 
 9
 
-2. Instruktionskurse
+2. Überführung von Registereintragungen
 
-1 Die Aufsichtsbehörde führt nach Bedarf Grundkurse zur Erlangung des Fachausweises und Instruktionskurse für
-
-Zivilstandsbeamtinnen und Zivilstandsbeamte durch (Art. 45 Abs. 2 Ziff. 5 ZGB) 6 . Sie kann diese Aufgabe auch einer
-andern Institution übertragen.2 Die Teilnahme ist für alle Zivilstandsbeamtinnen oder Zivilstandsbeamten obligatorisch.
-3 Die Zivilstandskreise entschädigen die Teilnehmerinnen und Teilnehmer und übernehmen die Kurskosten.
-
+Der Stundenansatz für die Überführung grob fehlerhafter Registereintragungen in das informatisierte Standesregister
+beträgt 60 Franken.
+II.
 Art.
 
+Amtstätigkeit
 10
 
-Informatisiertes Standesregister
-1. Beurkundung
+Beurkundung
+1. Zuständigkeit
 
-Zuständig zur Beurkundung von Zivilstandsereignissen im informatisierten Standesregister sind:
+Zuständig für die Beurkundung von Änderungen des Personenstandes sind:
 a)
+
+das für den Heimatort zuständige Zivilstandsamt für:
 
 b)
 
-c)
-
-das für den Heimatort zuständige Zivilstandsamt für:
 –
 
 Ausländische Entscheidungen,
@@ -270,34 +266,27 @@ Namensänderungen bei Wohnsitz im Ausland,
 
 –
 
-Einbürgerungen von Schweizern (am neuen Heimatort);
+Einbürgerungen (am neuen Heimatort),
+
+–
+
+Bürgerrechtsentlassungen (am bisherigen Heimatort),
+
+–
+
+Entmündigungen und deren Aufhebungen;
 
 das am Ort der Entscheidung zuständige Zivilstandsamt für:
-–
-
-Inländische Gerichtsurteile,
-
-–
-
-Entmündigungen und deren Aufhebung;
-
-das für den Wohnort zuständige Zivilstandsamt für:
-–
-
-d)
 
 Art.
 
-Namensänderungen bei Wohnsitz im Kanton;
-
-das kantonale Sonderzivilstandsamt für:
 –
 
-Ordentliche Einbürgerungen von Ausländerinnen und Ausländern,
+Inländische Gerichtsurteile (am Amtssitz des erstinstanzlichen Gerichtes),
 
 –
 
-Bürgerrechtsentlassungen,
+Namensänderungen bei Wohnsitz im Kanton,
 
 –
 
@@ -305,168 +294,77 @@ Testamentarische Anerkennungen von Kindern.
 
 11
 
-2. Rückerfassung
+2. Mitteilung von Gerichts- und Verwaltungsentscheiden
 
-1 Ist eine Person ins elektronische Standesregister zu überführen, so sind nach Möglichkeit auch alle übrigen Personen
-
-des entsprechenden Registerblattes zu überführen.
-2 Ebenso sind, soweit zumutbar, bis zum Jahre 2008 die Personen aller seit 1988 eröffneten Familienregisterblätter ins
-
-elektronische Standesregister zu überführen.
+Gerichte und Verwaltungsbehörden teilen ihre rechtskräftigen Entscheide unverzüglich dem gemäss Artikel 10
+zuständigen Zivilstandsamt mit (Art. 43 Abs. 5 ZStV 3 ).
 Art.
 
 12
 
-Sicherung von Dokumenten
-1. Im Allgemeinen
+Mitwirkung der kantonalen Aufsichtsbehörde
+1. Inländische Zivilstandsfälle mit Auslandberührung
 
-Sämtliche Register, Belege und elektronischen Datenträger sind so zu verwahren, dass sie vor Feuer, Wasser und
-Einbruch geschützt sind (Art. 31 und Art. 92 Abs. 2 Bst. c ZStV) 7 . Die Aufsichtsbehörde erlässt im Einzelfall konkrete
-Weisungen.
+1 Das Zivilstandsamt unterbreitet der kantonalen Aufsichtsbehörde die Akten zur Prüfung, wenn bei der Beurkundung
+
+des Personenstandes, in einem Eheschliessungsverfahren oder in einem Verfahren zur Eintragung einer Partnerschaft
+ein Bezug zum Ausland besteht.
+2 Die kantonale Aufsichtbehörde kann ein Zivilstandsamt von der Vorlegungspflicht ganz oder teilweise befreien.
+
 Art.
 
 13
 
-2. Belege zum Standesregister
+2. Ausländische Zivilstandsfälle
 
-Dokumente, die im Zusammenhang mit der Verarbeitung eines Geschäftsfalles stehen, sind unter der
-Geschäftsfallnummer fortlaufend in entsprechenden Ordnern abzulegen.
+1 Die kantonale Aufsichtsbehörde stellt die ausländischen Urkunden, welche Zivilstandstatsachen enthalten, versehen
+
+mit der Beurkundungsverfügung dem zuständigen Zivilstandsamt zu.
+2 Die Originalurkunden werden vom zuständigen Zivilstandsamt archiviert.
+
 Art.
 
 14
 
-3. Verfilmung
+Veröffentlichung von Zivilstandsfällen
 
-Die Aufsichtsbehörde ordnet die periodische Verfilmung der Zivilstandsregister zu Lasten der Zivilstandskreise an (Art.
-92 Abs. 4 ZStV) 8 . Die Filme und die früheren Einzelregisterdoppel werden im Staatsarchiv aufbewahrt.
+Die Veröffentlichung von Zivilstandsfällen ist im Rahmen von Artikel 57 ZStV 4 zulässig.
 Art.
 
 15
 
-Einziehung von Dokumenten
+Beschwerdeverfahren
 
-1 Besteht der begründete Verdacht, dass Dokumente gefälscht oder unrechtmässig verwendet worden sind, so werden
+Das Beschwerdeverfahren richtet sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes 5 über die
+Verwaltungsbeschwerde.
+III.
 
-sie von der Aufsichtsbehörde zuhanden der Strafverfolgungsbehörde eingezogen (Art. 16 Abs. 7 ZStV) 9 .
-2 Die Zivilstandsämter melden einen entsprechenden Verdacht sofort der Aufsichtsbehörde und sind ihr gegebenenfalls
+Schlussbestimmungen
 
-bei der Einziehung behilflich.
 Art.
 
 16
 
-Internationales Recht
-1. Inländische Zivilstandsfälle
+Änderung bisherigen Rechts
 
-1 Inländische Zivilstandsfälle mit Auslandberührung sind vor der Beurkundung samt den vorgelegten Urkunden der
-
-Aufsichtsbehörde zur Vorprüfung zu unterbreiten (Art. 16 Abs. 6 ZStV) 10 .
-2 Die Aufsichtsbehörde kann einzelne Zivilstandsämter von dieser Pflicht befreien.
-3 Vorbehalten bleibt Artikel 21.
-
+Die Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die Departemente vom 22. Dezember
+1969 6 wird wie folgt geändert:
+Titel
+Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die Departemente und Ämter
 Art.
 
-17
+1 Abs. 1
 
-2. Ausländische Zivilstandsfälle
+Folgende in Artikel 15 des Einführungsgesetzes vom 12. Juni 1994 zum Schweizerischen Zivilgesetzbuch aufgezählten
+Geschäfte werden dem Amt für Polizeiwesen und Zivilrecht zur Erledigung zugewiesen:
 
-1 Die Aufsichtsbehörde stellt die ausländischen Urkunden, welche Zivilstandstatsachen enthalten, versehen mit der
+Art. 17
 
-Beurkundungsverfügung (Art. 23 ZStV) 11 dem zuständigen Zivilstandsamt in Fotokopie zu.
-2 Die entsprechenden Originalurkunden überweist sie dem Staatsarchiv zur Aufbewahrung.
+Inkrafttreten, Aufhebung bisherigen Rechts
 
-Art.
+1 Diese Verordnung tritt am 1. April 2007 in Kraft.
+2 Auf diesen Zeitpunkt wird die Verordnung über das Zivilstandswesen (kZStV) vom 1. Februar 2005 7 aufgehoben.
 
-18
-
-Veröffentlichung von Zivilstandsfällen
-
-Die Veröffentlichung von Zivilstandsfällen ist im Rahmen von Artikel 57 ZStV 12 zulässig.
-Art.
-
-19
-
-Eheschliessung
-1. Bürgerrecht der Frau
-
-Eine Schweizerin behält bei Wiederverheiratung mit einem Schweizer die Bürgerrechte (Art. 161 ZGB) 13 ,
-a)
-
-die sie vor der ersten Ehe besass,
-
-b)
-
-die sie durch Einbürgerung als Witwe oder als geschiedene Frau erworben hat,
-
-c)
-
-die sie durch Einbürgerung während einer früheren Ehe vor 1992 erworben hat, sofern dadurch ihr lediges
-Bürgerrecht unterging oder sie vor der ersten Heirat Ausländerin war, oder
-
-d)
-
-die sie durch Einbürgerung während einer früheren Ehe nach 1991 erworben hat.
-
-Art.
-
-20
-
-2. Namensänderung von Brautleuten
-
-Die Zivilstandsbeamtin oder der Zivilstandsbeamte leitet ein allfälliges Gesuch der Brautleute, von der Trauung an den
-Namen der Ehefrau als Familiennamen zu führen (Art. 30 Abs. 2 ZGB) 14 , samt einer von ihr oder ihm beglaubigten
-Kopie des Formulars über die Bestätigung der Angaben unverzüglich an die Aufsichtsbehörde weiter.
-Art.
-
-21
-
-3. Trauung von Ausländern
-
-1 Besitzt einer der Verlobten das Schweizer Bürgerrecht nicht, so unterbreitet die Zivilstandsbeamtin oder der
-
-Zivilstandsbeamte die Akten des Vorbereitungsverfahrens der Aufsichtsbehörde (Art. 16 Abs.6 ZStV) 15 .
-2 Die Aufsichtsbehörde erteilt die Trauungsbewilligung, wenn die Voraussetzungen hierzu erfüllt sind (Art. 73 und 74
-
-ZStV).
-III.
-Art.
-
-Entschädigung und Gebühren
-22
-
-Zivilstandskreise
-
-1 Die Zivilstandsbeamtin oder der Zivilstandsbeamte werden von ihrem Zivilstandskreis in der kantonalen Gehaltsklasse
-
-14 bis 18 besoldet. Für die Vorsteherin beziehungsweise den Vorsteher oder in besonderen Fällen kann eine andere
-Einstufung erfolgen.
-2 Die Entschädigungen und Gebühren im Sinne der eidgenössischen Verordnung über die Gebühren im
-
-Zivilstandswesen (ZStGV) 16 und deren Anhang 1 sind zugunsten des Zivilstandskreises zu erheben.
-3 Die Gebühr für die Abgabe der Hülle mit dem Titel "Zivilstandsdokumente" beträgt 10 Franken.
-
-Art.
-
-23
-
-Aufsichtsbehörde
-
-1 Die Gebühren der kantonalen Aufsichtsbehörde bestimmen sich nach der Verordnung über die Gebühren im
-
-Zivilstandswesen (ZStGV) 17 und deren Anhang 2.
-2 DarÜber hinaus erhebt sie für die Feststellung des Bürgerrechts (Art. 27 Abs. 1 kBüG) 18 sowie für die Entlassung aus
-
-dem Bürgerrecht (Art. 29 ff. kBüG) eine Gebühr von 100 Franken.
-IV.
-Art.
-
-Schlussbestimmungen
-24
-
-Aufhebung bisherigen Rechts
-
-Auf den Zeitpunkt des In-Kraft-Tretens 19 dieser Verordnung werden die Ausführungsbestimmungen zur
-Vollziehungsverordnung vom 12. März 2002 20 aufgehoben.
 Endnoten
 1
 
@@ -478,74 +376,20 @@ BR 210.100
 
 3
 
-Fassung gemäss RB vom 12. September 2006; in Kraft getreten auf den 1. Oktober 2006
+SR 211.112.2
 
 4
 
-BR 210.100
+SR 211.112.2
 
 5
 
-BR 210.100
+BR 370.100
 
 6
 
-SR 210
+BR 170.340
 
 7
 
-SR 211.112.2
-
-8
-
-SR 211.112.2
-
-9
-
-SR 211.112.2
-
-10
-
-SR 211.112.2
-
-11
-
-SR 211.112.2
-
-12
-
-SR 211.112.2
-
-13
-
-SR 210
-
-14
-
-SR 210
-
-15
-
-SR 211.112.2
-
-16
-
-SR 172.042.110
-
-17
-
-SR 172.042.110
-
-18
-
-BR 130.100
-
-19
-
-Gemäss Verordnung über die Anpassung regierungsrätlicher Erlasse im Zusammenhang mit der Reorganisation und
-der Neuunterstellung des Amtes für Zivilrecht vom 1. Februar 2005 tritt die Verordnung rückwirkend auf den 1. Januar
-2005 in Kraft
-
-20
-
-AGS 2002, KA 2002, 982
+AGS 2005, KA 354

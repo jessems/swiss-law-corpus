@@ -1,30 +1,34 @@
 ---
 jurisdiction: "GR"
 number: "213.500"
-title: "Verordnung über das Zivilstandswesen"
+title: "Zivilstandsverordnung des Kantons Graubünden"
 lang: "rm"
-version: "2006-10-01"
-source: "https://www.lexfind.ch/tolv/48991/rm"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/48997/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9247"
 format: "pdf"
 ---
 
-213.500 Ordinaziun davart il stadi civil (OSCC)
+213.500 Ordinaziun davart il stadi civil dal chantun Grischun (OSCC)
 sa basond sin l'art. 45 da la constituziun chantunala 1 e sin l'art. 20 da la lescha introductiva tar il cudesch civil svizzer 2
-relaschada da la regenza il 1. da favrer 2005
+relaschada da la regenza ils 20 da mars 2007
 I.
 Art.
 
-Organisaziun
+Disposiziuns generalas
 1
 
 Circuls da stadi civil
-1. designaziun
 
-Sco circuls da stadi civil vegnan designads 3 :
+1 Cun ina cunvegna administrativa reglan las vischnancas politicas ed ils circuls politics, che furman in circul da stadi
+
+civil, la sedia uffiziala, il num, l'organisaziun e la repartiziun dals custs administrativs da tal. Questa cunvegna sto vegnir
+approvada da la regenza.
+2 Sco circuls da stadi civil vegnan designads:
+
 1.
 
-Alvra cun sedia a Filisur, cumpigliond ils circuls politics da Belfort e Bravuogn;
+Alvra cun sedia a Filisur, cumpigliond ils circuls politics da Belfort e da Bravuogn;
 
 2.
 
@@ -32,52 +36,53 @@ Alvaschagn cun sedia a Vaz, cumpigliond il circul politic d'Alvaschagn;
 
 3.
 
-Avras-Valragn cun sedia a Nufenen, cumpigliond ils circuls politics d'Avras e Valragn;
+Avras-Valragn cun sedia a Nufenen, cumpigliond ils circuls politics d'Avras e da Valragn;
 
 4.
 
-Brusio cun sedia a Brusio, cumpigliond il circul politic da Brusio;
+Bregaglia cun sedia a Vicosoprano, cumpigliond il circul politic da la Bregaglia;
 
 5.
 
-Castels cun sedia a Küblis, cumpigliond ils circuls politics da Claustra, Jenaz, Küblis e Luzein;
+Brusio cun sedia a Brusio, cumpigliond il circul politic da Brusio;
 
 6.
 
-Cazas-Mantogna cun sedia a Cazas, cumpigliond las vischnancas da Cazas, Preaz, Purtagn, Sarn e Tartar;
+Castels cun sedia a Küblis, cumpigliond ils circuls politics da Claustra, da Jenaz, da Küblis e da Luzein;
 
 7.
 
-Cuira cun sedia a Cuira, cumpigliond il circul politic da Cuira;
+Cazas-Mantogna cun sedia a Cazas, cumpigliond las vischnancas da Cazas, da Preaz, da Purtagn, da Sarn e da
+Tartar;
 
 8.
 
-Bregaglia cun sedia a Vicosoprano, cumpigliond il circul politic da la Bregaglia;
+Cuira cun sedia a Cuira, cumpigliond il circul politic da Cuira;
 
 9.
 
-Tavau cun sedia a Tavau, cumpigliond il circul politic da Tavau;
+Churwalden cun sedia a Churwalden, cumpigliond il circul politic da Churwalden;
 
 10.
 
-Tumleastga cun sedia a Farschno, cumpigliond il circul politic da la Tumleastga;
+Tavau cun sedia a Tavau, cumpigliond il circul politic da Tavau;
 
 11.
 
-Engiadina bassa-Samignun cun sedia a Ramosch, cumpigliond ils circuls politics da Suot Tasna, Sur Tasna e
-Ramosch;
+Tumleastga cun sedia a Farschno, cumpigliond il circul politic da la Tumleastga;
 
 12.
 
-Glion cun sedia a Glion, cumpigliond ils circuls politics da la Foppa, Rueun e Stussavgia;
+Engiadina bassa-Samignun cun sedia a Ramosch, cumpigliond ils circuls politics da Suot Tasna, da Sur Tasna e
+da Ramosch;
 
 13.
 
-Plaun cun sedia a Domat, cumpigliond il district dal Plaun;
+Glion cun sedia a Glion, cumpigliond ils circuls politics da la Foppa, da Rueun e da Stussavgia;
 
 14.
 
-Churwalden cun sedia a Churwalden, cumpigliond il circul politic da Churwalden;
+Plaun cun sedia a Domat, cumpigliond il district dal Plaun;
 
 15.
 
@@ -89,7 +94,7 @@ Lumnezia cun sedia a Camuns, cumpigliond il circul politic da la Lumnezia;
 
 17.
 
-Moesano cun sedia a Sta. Maria C., cumpigliond il district da la Moesa;
+Moesano cun sedia a Sta. Maria i.C., cumpigliond il district da la Moesa;
 
 18.
 
@@ -97,8 +102,8 @@ Puschlav cun sedia a Puschlav, cumpigliond il circul politic da Puschlav;
 
 19.
 
-Samedan cun sedia a Samedan, cumpigliond las vischnancas da Bever, La Punt-Chamues-ch, Madulain,
-Puntraschigna, Samedan, S-chanf e Zuoz;
+Samedan cun sedia a Samedan, cumpigliond las vischnancas da Bever, da La Punt-Chamues-ch, da Madulain,
+da Puntraschigna, da Samedan, da S-chanf e da Zuoz;
 
 20.
 
@@ -110,12 +115,12 @@ Scanvetg cun sedia ad Arosa, cumpigliond il circul politic dal Scanvetg;
 
 22.
 
-San Murezzan cun sedia a San Murezzan, cumpigliond las vischnancas da San Murezzan, Schlarigna, Segl e
-Silvaplauna;
+San Murezzan cun sedia a San Murezzan, cumpigliond las vischnancas da San Murezzan, da Schlarigna, da Segl
+e da Silvaplauna;
 
 23.
 
-Sursassiala cun sedia a Mustér, cumpigliond las vischnancas da Medel (Lucmagn), Mustér e Tujetsch;
+Sursassiala cun sedia a Mustér, cumpigliond las vischnancas da Medel (Lucmagn), da Mustér e da Tujetsch;
 
 24.
 
@@ -123,133 +128,125 @@ Surses cun sedia a Tinizong, cumpigliond il circul politic da Surses;
 
 25.
 
-Sutsassiala cun sedia a Trun, cumpigliond las vischnancas da Breil, Schlans, Sumvitg e Trun;
+Sutsassiala cun sedia a Trun, cumpigliond las vischnancas da Breil, da Schlans, da Sumvitg e da Trun;
 
 26.
 
-Tusaun-Mantogna cun sedia a Tusaun, cumpigliond las vischnancas da Flearda, Masagn, Tschappina, Tusaun ed
-Urmagn;
+Tusaun-Mantogna cun sedia a Tusaun, cumpigliond las vischnancas da Flearda, da Masagn, da Tschappina, da
 
+Tusaun e dad Urmagn;
 27.
 
 Val Müstair cun sedia a Müstair, cumpigliond il circul politic da la Val Müstair;
 
 28.
 
-Partenz davant cun sedia a Schiers, cumpigliond ils circuls politics da Schiers e Seewis.
+Partenz davant cun sedia a Schiers, cumpigliond ils circuls politics da Schiers e da Seewis.
 
 Art.
 
 2
 
-2. organisaziun
+Lingua uffiziala
 
-Il cussegl cirquital regla l'organisaziun da ses uffizis da stadi civil en in statut spezial e communitgescha quel a l'autoritad
-da surveglianza.
+1 La lingua uffiziala correspunda a la lingua da la cuminanza linguistica tradiziunala dal circul da stadi civil. Las linguas
+
+uffizialas d'in circul da stadi civil pluriling correspundan a las linguas uffizialas da las vischnancas politicas e dals circuls
+politics che furman quest circul da stadi civil.
+2 Extracts or dals registers da las burgaisas e dals burgais, or dals registers da famiglia ed or dals registers particulars
+
+vegnan fatgs en la lingua da l'uffizi da stadi civil cumpetent. En circuls da stadi civil plurilings vegnan ils extracts fatgs en
+ina da las linguas uffizialas, e quai tenor il giavisch da la persuna che fa la dumonda.
+3 En in circul da stadi civil monoling cun rumantsch sco lingua uffiziala vegnan – sin giavisch da la persuna che fa la
+
+dumonda – ils extracts fatgs en tudestg.
 Art.
 
 3
 
 Uffiziala u uffizial da stadi civil
-1. vegliadetgna d'uffizi
+1. certificat professiunal
 
-1 L'activitad uffiziala da l'uffiziala u da l'uffizial da stadi civil finescha il pli tard la fin dal mais ch'ella u ch'el ha cuntanschì
-
-la vegliadetgna da pensiun regulara.
-2 En cas excepziunals motivads po l'autoritad da surveglianza suspender quest termin per maximalmain in onn.
-
+Uffizialas ed uffizials da stadi civil che na possedan betg il certificat professiunal che vegn pretendì dal dretg federal, ston
+s'acquistar quel entaifer trais onns dapi lur elecziun. L'autoritad chantunala da surveglianza po prolungar quest termin en
+cas excepziunals motivads.
 Art.
 
 4
 
 2. substituziun
 
-1 Uffizialas u uffizials da stadi civil han da garantir che l'uffizi funcziuneschia durant l'entir onn.
-2 En cas da circumstanzas spezialas designescha l'autoritad da surveglianza ina substituta extraordinaria u in substitut
+1 Sche las vischnancas politicas ed ils circuls politics che furman in circul da stadi civil approveschan quai, po in'uffiziala
 
-extraordinari. En quest connex po il champ d'incumbensas vegnir adattà u restrenschì a las circumstanzas concretas.
+u in uffizial da stadi civil vegnir numnà sco substituziun d'in auter circul da stadi civil.
+2 En cas da circumstanzas spezialas designescha l'autoritad chantunala da surveglianza ina substituziun extraordinaria.
+
+En quest connex po il champ d'incumbensas vegnir adattà a las circumstanzas spezialas.
 Art.
 
 5
 
-Local d'uffizi, material
+3. curs da furmaziun supplementara e d'instrucziun
 
-1 Il circul, sin il territori dal qual sa chatta la sedia uffiziala, procura che l'uffiziala u che l'uffizial da stadi civil disponia da
+1 L'autoritad chantunala da surveglianza organisescha tenor basegn curs da furmaziun supplementara e d'instrucziun per
 
-las localitads e da las materialias necessarias.
-2 Ils circuls participads pon prevair in'autra cumpetenza.
+uffizialas e per uffizials da stadi civil. Questa incumbensa po ella delegar er ad in'autra instituziun.
+2 La participaziun è obligatorica per tut las uffizialas e per tut ils uffizials da stadi civil.
 
 Art.
 
 6
 
-Custs
-1. repassada dals registers
+Locals d'uffizi ed uras d'avertura
 
-La tariffa per ura per transferir inscripziuns ch'èn fermamain manglusas en il register dal stadi civil informatisà (art. 20b
-al. 2 LItCCS 4 ) importa 40 francs.
+1 Las vischnancas politicas ed ils circuls politics che furman in circul da stadi civil mettan a disposiziun a l'uffizi da stadi
+
+civil almain in local ch'è degn da vegnir duvrà per maridaglias e per la documentaziun da partenadis registrads sco er
+localitads utilas per las ulteriuras activitads da l'uffizi da stadi civil.
+2 Ellas ed els fixeschan las uras d'avertura da l'uffizi da stadi civil e las uras, durant las qualas ils spus vegnan maridads
+
+ed ils partenadis registrads vegnan documentads.
 Art.
 
 7
 
-2. custs da gestiun per l'infostar
+Segirada da datas
 
-1 Ils custs da gestiun e d'amortisaziun che vegnan mess a quint da la confederaziun per l'utilisaziun da la banca da datas
-
-per il stadi civil vegnan prefinanziads dal chantun ed alura mess a quint als circuls da stadi civil en la proporziun da lur
-dumber d'abitantas e d'abitants (art. 20b al. 1 LItCCS 5 ).
-2 L'autoritad da surveglianza procura per l'administraziun.
-
-II.
-
-Gestiun
-
+Las vischnancas politicas ed ils circuls politics che furman in circul da stadi civil procuran ch'ils registers, ch'ils
+mussaments e ch'ils purtaders da datas electronicas vegnian tegnids en salv en moda segira.
 Art.
 
 8
 
-En general
-1. lingua uffiziala
+Custs
+1. custs da gestiun per l'infostar
 
-1 En ils circuls politics da la Bregaglia, da Brusio, da Calanca, dal Mesauc, dal Puschlav e da Roveredo vegnan extracts
-
-or dals registers dals burgais, or dals registers da famiglia ed or dals registers particulars fatgs per talian.
-2 Extracts or da registers da la vischnanca da Beiva pon – tut tenor il giavisch da l'adressata u da l'adressat – vegnir
-
-fatgs per tudestg u per talian.
-3 Sch'ils registers derivan da vischnancas rumantschas, ston ils extracts vegnir fatgs per regla – en mintga cas dentant
-
-sin giavisch da l'adressata u da l'adressat – correspundentamain a la terminologia da la translaziun rumantscha da
-l'ordinaziun federala davart il stadi civil.
-4 Sch'ina persuna giavischa che l'extract vegnia fatg per tudestg, sto quest giavisch vegnir ademplì, er sch'ils registers
-
-derivan d'ina vischnanca rumantscha.
+Ils custs da gestiun e d'amortisaziun che vegnan mess a quint da la confederaziun per l'utilisaziun da la banca da datas
+per il stadi civil vegnan prefinanziads dal chantun ed alura mess a quint als circuls da stadi civil en la proporziun da lur
+dumber d'abitantas e d'abitants.
 Art.
 
 9
 
-2. curs d'instrucziun
+2. transferiment d'inscripziuns en registers
 
-1 L'autoritad da surveglianza organisescha tenor basegn curs fundamentals per acquistar il certificat professiunal e curs
-
-d'instrucziun per uffizialas e per uffizials da stadi civil (art. 45 al. 2 cifra 5 CCS 6 ). Questa incumbensa po ella er delegar
-ad in'autra instituziun.
-2 La participaziun è obligatoria per tut las uffizialas e per tut ils uffizials da stadi civil.
-3 Ils circuls da stadi civil indemniseschan las participantas ed ils participants e surpiglian ils custs dals curs.
-
+La tariffa per ura per transferir inscripziuns ch'èn fermamain manglusas en il register dal stadi civil informatisà importa 60
+francs.
+II.
 Art.
 
+Funcziun uffiziala
 10
 
-Register dal stadi civil informatisà
-1. documentaziun publica
+Documentaziun
+1. cumpetenza
 
-Cumpetent per far documentaziuns publicas d'eveniments da stadi civil en il register dal stadi civil informatisà è:
+Cumpetent per documentar publicamain midadas dal stadi civil d'ina persuna è:
 a)
 
 b)
 
-c)
+Art.
 
 l'uffizi da stadi civil ch'è cumpetent per il lieu d'origin per:
 –
@@ -270,203 +267,103 @@ midadas da num en cas da domicil a l'exteriur,
 
 –
 
-natiralisaziuns da Svizras e da Svizzers (al nov lieu d'origin):
+natiralisaziuns (en il lieu d'origin nov),
+
+–
+
+relaschadas or dal dretg da burgais (al lieu d'origin d'enfin ussa),
+
+–
+
+avugadaziuns e lur aboliziuns;
 
 l'uffizi da stadi civil ch'è cumpetent al lieu da la decisiun per:
 –
 
-sentenzias giudizialas svizras,
+sentenzias giudizialas svizras (a la sedia uffiziala da la dretgira d'emprima instanza),
 
 –
 
-avugadaziuns e lur aboliziun;
-
-l'uffizi da stadi civil ch'è cumpetent per il lieu da domicil per:
-–
-
-d)
-
-Art.
-
-midadas da num en cas da domicil en il chantun;
-
-l'uffizi da stadi civil spezial dal chantun per:
-–
-
-natiralisaziuns ordinarias da persunas estras,
+midadas da num en cas da domicil en il chantun,
 
 –
 
-relaschadas or dal dretg da burgais,
-
-–
-
-renconuschientscha testamentara d'uffants.
+renconuschientschas testamentaras d'uffants.
 
 11
 
-2. re-registraziun
+2. communicaziun da decisiuns da la dretgira e da l'administraziun
 
-1 Sch'ina persuna sto vegnir transferida en il register electronic dal stadi civil, ston – tenor pussaivladad – vegnir
-
-transferidas er tut las ulteriuras persunas dal fegl da register correspundent.
-2 Uschenavant che quai è raschunaivel ston medemamain vegnir transferidas en il register electronic dal stadi civil fin
-
-l'onn 2008 las persunas da tut ils fegls da register da famiglia cumenzads dapi l'onn 1988.
+Dretgiras ed autoritads administrativas communitgeschan lur decisiuns legalmain valaivlas immediatamain a l'uffizi da
+stadi civil ch'è cumpetent tenor l'artitgel 10 (art. 43 al. 5 OSC 3 ).
 Art.
 
 12
 
-Conservar documents
-1. en general
+Cooperaziun da l'autoritad chantunala da surveglianza
+1. cas da stadi civil en Svizra che tangheschan l'exteriur
 
-Tut ils registers, tut ils mussaments e tut ils purtaders da datas electronicas ston vegnir conservads uschia, ch'els en
-protegids cunter fieu, cunter aua e cunter infracziun (art. 31 ed art. 92 al. 2 cifra c OSC 7 ). L'autoritad da surveglianza
-relascha directivas concretas en il cas singul.
+1 L'uffizi da stadi civil suttametta a l'autoritad chantunala da surveglianza las actas per l'examinaziun, sch'ina
+
+documentaziun dal stadi civil d'ina persuna, sch'ina procedura da maridaglia u sch'ina procedura per registrar il
+partenadi tanghescha l'exteriur.
+2 L'autoritad chantunala da surveglianza po deliberar dal tuttafatg u per part in uffizi da stadi civil da l'obligaziun da
+
+suttametter las actas.
 Art.
 
 13
 
-2. mussaments tar il register dal stadi civil
+2. cas da stadi civil da l'exteriur
 
-Documents che stattan en connex cun l'elavuraziun d'ina fatschenta ston vegnir mess successivamain en ordinaturs
-correspundents sut il numer da la fatschenta.
+1 L'autoritad da surveglianza trametta ils documents esters che cuntegnan fatgs dal stadi civil – munids cun la
+
+disposiziun da documentaziun – a l'uffizi da stadi civil cumpetent.
+2 Ils documents originals vegnan archivads da l'uffizi da stadi civil cumpetent.
+
 Art.
 
 14
 
-3. registraziun sin film
+Publicaziun da cas da stadi civil
 
-L'autoritad da surveglianza ordinescha la registraziun periodica dals registers dal stadi civil sin film sin donn e cust dals
-circuls da stadi civil (art. 92 al. 4 OSC 8 ). Ils films e las copias anteriuras dal register particular vegnan conservadas en
-l'archiv dal stadi.
+La publicaziun da cas da stadi civil è admissibla en il rom da l'artitgel 57 OSC 4 .
 Art.
 
 15
 
-Confiscaziun da documents
+Procedura da recurs
 
-1 Sch'igl exista in suspect motivà che documents sajan vegnids falsifitgads u utilisads illegalmain, vegnan els confiscads
-
-da l'autoritad da surveglianza per mauns da l'autoritad da persecuziun penala (art. 16 al. 7 OSC 9 ).
-2 Ils uffizis da stadi civil annunzian immediatamain in suspect correspundent a l'autoritad da surveglianza e la gidan
-
-eventualmain tar la confiscaziun.
+La procedura da recurs sa drizza tenor las disposiziuns da la lescha davart la giurisdicziun administrativa 5 concernent il
+recurs administrativ.
+III.
 Art.
 
+Disposiziuns finalas
 16
 
-Dretg internaziunal
-1. cas da stadi civil en Svizra
+Midada dal dretg vertent
 
-1 Cas da stadi civil en Svizra che tangheschan l'exteriur ston vegnir suttamess a l'autoritad da surveglianza avant la
+L'ordinaziun davart la delegaziun da cumpetenzas da la regenza als departaments dals 22 da december 1969 6 vegn
+midada sco suonda:
+Titel
+Ordinaziun davart la delegaziun da cumpetenzas da la regenza als departaments ed als uffizis
+Art.
 
-documentaziun ensemen cun ils documents suttamess per l'examinaziun preliminara (art. 16 al. 6 OSC 10 ).
-2 L'autoritad da surveglianza po deliberar singuls uffizis da stadi civil da questa obligaziun.
-3 Resalvà resta l'artitgel 21.
+1 al. 1
 
+Las suandantas fatschentas ch'èn enumeradas en l'artitgel 15 da la lescha introductiva dals 12 da zercladur 1994 tar il
+
+cudesch civil svizzer vegnan assegnadas a l'uffizi da fatgs da polizia e da dretg civil per la liquidaziun:
 Art.
 
 17
 
-2. cas da stadi civil da l'exteriur
+Entrada en vigur, aboliziun dal dretg vertent
 
-1 L'autoritad da surveglianza trametta ils documents esters che cuntegnan fatgs dal stadi civil, munids cun la disposiziun
+1 Questa ordinaziun entra en vigur il 1. d'avrigl 2007.
+2 Cun quest termin vegn abolida l'ordinaziun davart il stadi civil (OSCC) dal 1. da favrer 2005 7 .
 
-da documentaziun (art. 23 OSC 11 ), sco fotocopia a l'uffizi da stadi civil cumpetent.
-2 Ils documents originals correspundents trametta ella a l'archiv dal stadi per als laschar conservar.
-
-Art.
-
-18
-
-Publicaziun da cas da stadi civil
-
-La publicaziun da cas da stadi civil è admissibla en il rom da l'artitgel 57 OSC 12 .
-Art.
-
-19
-
-Maridaglia
-1. dretg da burgais da la dunna
-
-En cas da remaridaglia cun in Svizzer salva ina Svizra ils dretgs da burgais (art. 161 CCS 13 ):
-a)
-
-ch'ella aveva avant l'emprima lètg;
-
-b)
-
-ch'ella ha acquistà tras natiralisaziun sco vaiva u sco dunna divorziada;
-
-c)
-
-ch'ella ha acquistà tras natiralisaziun durant ina lètg anteriura avant 1992, sch'ella ha pers tras quai ses dretg da
-burgais da nunmaridada u sch'ella era estra avant l'emprima maridaglia; u
-
-d)
-
-ch'ella ha acquistà tras natiralisaziun durant ina lètg anteriura suenter 1991.
-
-Art.
-
-20
-
-2. midada da num da la spusa e dal spus
-
-L'uffiziala u l'uffizial da stadi civil trametta immediatamain vinavant a l'autoritad da surveglianza in'eventuala dumonda da
-la spusa e dal spus da purtar il num da la dunna a partir da la maridaglia (art. 30 al. 2 CCS 14 ), e quai ensemen cun ina
-copia dal formular davart la conferma da las indicaziuns ch'ella u ch'el ha legalisà.
-Art.
-
-21
-
-3. maridaglia da persunas estras
-
-1 Sche la spusa u sch'il spus n'ha betg il dretg da burgais svizzer, suttametta l'uffiziala u l'uffizial da stadi civil las actas
-
-da la procedura da preparaziun a l'autoritad da surveglianza (art. 16 al. 6 OSC 15 ).
-2 L'autoritad da surveglianza dat l'autorisaziun da maridaglia, sche las premissas correspundentas èn ademplidas (art.
-
-73 e 74 OSC).
-III.
-Art.
-
-Indemnisaziun e taxas
-22
-
-Circuls da stadi civil
-
-1 L'uffiziala u l'uffizial da stadi civil vegn pajà da ses circul da stadi civil tenor las classas chantunalas da salari 14 fin 18.
-
-Per la parsura respectivamain per il parsura u en cas spezials po succeder in'autra classificaziun.
-2 Las indemnisaziuns e las taxas en il senn da l'ordinaziun federala davart las taxas concernent il stadi civil (OTSC) 16 e
-
-da sia agiunta 1 ston vegnir incassadas en favur dal circul da stadi civil.
-3 La taxa per la consegna da la cuverta cun il titel "Documents dal stadi civil" importa 10 francs.
-
-Art.
-
-23
-
-Autoritad da surveglianza
-
-1 Las taxas da l'autoritad chantunala da surveglianza sa drizzan tenor l'ordinaziun davart las taxas concernent il stadi
-
-civil (OTSC) 17 e tenor sia agiunta 2.
-2 Ultra da quai incassescha ella ina taxa da 100 francs per constatar il dretg da burgais (art. 27 al. 1 LDBchant 18 ) sco er
-
-per relaschar or dal dretg da burgais (art. 29 ss. LDBchant).
-IV.
-Art.
-
-Disposiziuns finalas
-24
-
-Aboliziun dal dretg vertent
-
-Il mument che questa ordinaziun entra en vigur 19 vegnan abolidas las disposiziuns executivas tar l'ordinaziun executiva
-dals 12 da mars 2002 20 .
 annotaziun finala
 1
 
@@ -478,74 +375,20 @@ DG 210.100
 
 3
 
-versiun tenor CR dals 12 da settember 2006, entrada en vigur il 1. d'october 2006
+CS 211.112.2
 
 4
 
-DG 210.100
+CS 211.112.2
 
 5
 
-DG 210.100
+DG 370.100
 
 6
 
-CS 210
+DG 170.340
 
 7
 
-CS 211.112.2
-
-8
-
-CS 211.112.2
-
-9
-
-CS 211.112.2
-
-10
-
-CS 211.112.2
-
-11
-
-CS 211.112.2
-
-12
-
-CS 211.112.2
-
-13
-
-CS 210
-
-14
-
-CS 210
-
-15
-
-CS 211.112.2
-
-16
-
-CS 172.042.110
-
-17
-
-CS 172.042.110
-
-18
-
-DG 130.100
-
-19
-
-tenor l'ordinaziun davart l'adattaziun da relaschs da la regenza en connex cun la reorganisaziun e la nova
-subordinaziun da l'uffizi da dretg civil dal 1. da favrer 2005 entra questa ordinaziun en vigur retroactivamain per il 1. da
-schaner 2005
-
-20
-
-CUL 2002; FUC 2002, 982
+CUL 2005, FUC 354
