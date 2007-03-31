@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "320.000"
 title: "Zivilprozessordnung des Kantons Graubünden"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/48488/it"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/48504/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9145"
 format: "pdf"
 ---
@@ -162,7 +162,8 @@ Art.
 
 12
 
-Azioni di esecuzione
+Azioni di
+esecuzione
 
 1 Le azioni attinenti al diritto di esecuzione e per le quali il diritto federale prescrive la procedura sommaria o accelerata,
 
@@ -195,7 +196,6 @@ invocato.
 3 Se l'azione è stata intentata presso il tribunale competente, l'azione riconvenzionale non diventa priva d'oggetto con il
 
 ritiro o il riconoscimento dell'azione principale.
-
 Art.
 
 15
@@ -286,7 +286,8 @@ Art.
 
 21
 
-Prorogazione di foro
+Prorogazione
+di foro
 
 1 Con il consenso di entrambe le parti qualsiasi causa patrimoniale sottostante al ricorso in appello al Tribunale
 
@@ -304,9 +305,9 @@ Accertamento dell'importo litigioso
 1 La competenza per materia riguardante controversie di carattere patrimoniale viene accertata facendo il totale delle
 
 pretese dell'attore con esclusione degli interessi e delle spese nonché delle pretese derivanti da un'eventuale azione
+
 riconvenzionale.
 2 Gli utili oppure le prestazioni periodiche vengono capitalizzati al 5 percento.
-
 3 Per gli oggetti litigiosi di valore indeterminato il tribunale invocato determina il valore litigioso in libero apprezzamento
 
 oppure in base a una stima. Se in base a detta stima risulta la non competenza del giudice adito, gli atti vengono
@@ -368,7 +369,8 @@ Art.
 
 25
 
-Autorizzazione a condurre un processo
+Autorizzazione
+a condurre un processo
 
 Sono autorizzati a condurre un processo:
 1.
@@ -424,7 +426,6 @@ Parcella del rappresentante legale
 Su domanda di una delle parti o del suo rappresentante legale il giudice unico o il presidente del tribunale che giudica in
 ultima istanza verifica la parcella del rappresentante e ne fissa l'ammontare. A tal fine deve essere prestato il deposito
 legale da lui fissato. Tali decisioni possono essere fatte proseguire entro dieci giorni al presidente del Tribunale
-
 cantonale.
 
 2.
@@ -517,11 +518,11 @@ Sospensione temporanea del processo
 
 eredi un termine adeguato per dichiarare se intendono proseguire la causa o meno. Gli eredi possono pretendere la
 sospensione del processo fino allo scadere del termine utile per la rinuncia all'eredità.
+
 2 Se nel corso di una controversia viene introdotta una procedura di interdizione a carico di una delle parti, il processo
 
 viene sospeso fino a quando non si sia deciso circa l'interdizione. Le cause che riguardano diritti altamente personali non
 sottostanno a questa regola.
-
 3 Se durante il processo una delle parti va in fallimento, vale l'articolo 207 della legge federale sulla esecuzione e sul
 
 fallimento. 8
@@ -615,9 +616,11 @@ garanzia non viene prestata entro il termine stabilito, esso deve essere proroga
 conseguenze di mora ai sensi dell'articolo 39.
 
 4.
-Art.
 
 ASSISTENZA GIUDIZIARIA
+
+Art.
+
 42 11
 
 Presupposti
@@ -707,6 +710,7 @@ accordata al patrocinatore legale.
 
 una volta conclusa la procedura e dopo aver ascoltato chi si assume i costi, l'indennizzo per le spese sostenute dal
 patrocinatore legale durante la sua parte di procedura. Nelle spese della procedura di prima istanza sono comprese le
+
 spese per la procedura dinanzi al presidente di circolo quale conciliatore.
 Art.
 
@@ -811,10 +815,10 @@ in caso contrario una della parti rischia un danno non facilmente riparabile.
 
 Insieme con il recapito può essere emanato un temporaneo decreto provvisionale, che rimane in vigore fino alla
 decisione della domanda.
+
 4 I decreti provvisionali possono essere uniti all'esplicita comminatoria delle conseguenze penali giusta l'articolo 292 del
 
 codice penale. 19 All'occorrenza si potrà far ricorso alle forze di polizia.
-
 5 Se la situazione muta oppure la misura provvisionale si rivela ingiustificata in un secondo tempo, essa può essere
 
 revocata o modificata.
@@ -908,11 +912,11 @@ un'altra data di decorrenza del termine.
 3 Calcolando il termine non viene computato il giorno nel quale ha luogo il fatto che causa la decorrenza del termine. Il
 
 termine è stato osservato, se la relativa istanza o il relativo deposito è stato consegnato a un ufficio postale oppure al
+
 competente ufficio pubblico durante l'orario d'ufficio l'ultimo giorno del termine.
 4 Se l'ultimo giorno del termine è un sabato, una domenica o un giorno festivo riconosciuto dallo Stato, vale come ultimo
 
 giorno del termine il giorno feriale successivo.
-
 5 Riservato l'articolo 62 della presente legge, un termine che decorre non subisce in alcun caso una sospensione o
 
 un'interruzione.
@@ -1020,21 +1024,19 @@ vengono citate per tempo e invitate a portare con sé i documenti di prova.
 2 Se all'istanza di conciliazione è stata unita la proposta di rinviare la procedura a una data successiva, si deve
 
 informarne la controparte, la quale ha il diritto di esigere in ogni momento lo svolgimento della procedura di conciliazione.
-
 Art.
 
 66 24
 
 Comparsa personale, rappresentanza
 
-1 Le parti domiciliate nel circolo devono di regola comparire personalmente per l'udienza di conciliazione, idem per le
+25 Le parti domiciliate nel circolo devono di regola comparire personalmente per l'udienza di conciliazione, idem per le
+parti di un processo per divorzio o di un processo riguardante l'unione domestica registrata.
+1
 
-parti di un processo per divorzio. Per motivi importanti il presidente di circolo può dispensare una parte dal comparire
-personalmente.
 2 Le parti che non compaiono di persona dinanzi all'ufficio di circolo, possono essere rappresentate soltanto da un
 
-rappresentante legale o da un avvocato in possesso della patente. Resta riservato l'articolo 23 capoverso 3 della
-presente legge.
+rappresentante legale o da un avvocato in possesso della patente. Resta riservato l'articolo 23 capoverso 3 26 .
 Art.
 
 67
@@ -1044,12 +1046,14 @@ Petito
 1 L'attore deve motivare oralmente la sua pretesa, presentando il proprio petito per iscritto oppure facendolo mettere a
 
 verbale, precisando l'importo nel caso di azioni creditorie.
-2 Un'eventuale azione riconvenzionale deve essere fatta valere allo stesso modo, pena la perenzione. Resta riservata
+27 Un'eventuale azione riconvenzionale deve essere fatta valere allo stesso modo, pena la perenzione. Resta riservata
+l'azione riconvenzionale successiva nelle cause di divorzio e di separazione, nonché nella procedura per lo scioglimento
+dell'unione domestica registrata in base alle norme del diritto federale.
+2
 
-l'azione riconvenzionale successiva nelle cause di divorzio e di separazione in base alle norme del diritto federale.
 Art.
 
-68 25
+68 28
 
 Udienza
 
@@ -1061,7 +1065,7 @@ egli può disporre una seconda udienza.
 
 Art.
 
-69 26
+69 29
 
 Tentativo di conciliazione
 
@@ -1070,7 +1074,7 @@ le parti ad intendersi in via amichevole e, qualora non si accordassero tra loro
 proposte di transazione, che egli considera consone al diritto e all'equità.
 Art.
 
-70 27
+70 30
 
 Messa a verbale e decreto di stralcio
 
@@ -1085,7 +1089,7 @@ sentenza passata in giudicato ai sensi degli articoli 252 sgg. della presente le
 
 Art.
 
-71 28
+71 31
 
 Stesura del verbale
 
@@ -1123,7 +1127,8 @@ le spese d'ufficio risp. il decreto sulle spese della procedura di conciliazione
 la data della stesura e della comunicazione del libello.
 
 2 Il verbale viene firmato e munito del timbro ufficiale. Non è consentito inserire altre indicazione nel verbale e nel libello.
-3 29 Nel caso di transazioni si accluderà agli atti una compilazione firmata dalle parti e dal presidente di circolo.
+
+3 32 Nel caso di transazioni si accluderà agli atti una compilazione firmata dalle parti e dal presidente di circolo.
 
 Art.
 
@@ -1145,7 +1150,7 @@ Se il tentativo di conciliazione è risultato infruttuoso, alle parti viene rime
 all'articolo 71.
 Art.
 
-74 30
+74 33
 
 Libello inesatto
 
@@ -1153,7 +1158,7 @@ Un libello compilato manifestamente in modo inesatto o incompleto dal punto di v
 la rettifica al presidente di circolo dal presidente del tribunale presso il quale esse viene depositato.
 Art.
 
-75 31
+75 34
 
 Carattere non vincolante delle concessioni fatte in caso di tentativo di conciliazione infruttuoso
 
@@ -1181,7 +1186,7 @@ Svizzera,
 se il convenuto contesta la competenza dei tribunali grigioni con la motivazione di essere domiciliato in un altro
 Cantone.
 
-3 32 La parte che non si presenta deve di regola assumersi le spese giudiziarie e i ripetibili causati dalla sua negligenza. Il
+3 35 La parte che non si presenta deve di regola assumersi le spese giudiziarie e i ripetibili causati dalla sua negligenza. Il
 
 presidente di circolo può inoltre punirla con una multa fino a 200 franchi.
 4 Se non ha luogo una seconda udienza oppure il convenuto non si presenta per due volte, viene rilasciato il libello.
@@ -1198,7 +1203,7 @@ C.
 Art.
 
 Procedura dinanzi al giudice unico
-78 33
+78 36
 
 Introduzione dell'azione
 
@@ -1223,6 +1228,7 @@ Disbrigo nella procedura dell'esame
 Se il giudice invocato non è territorialmente competente, non si entra nel merito dell'azione. Se l'azione risulta infondata
 a priori, deve essere respinta senza ulteriore procedura. In caso di non competenza per materia l'azione viene inoltrata
 all'autorità competente.
+
 Art.
 
 80
@@ -1232,7 +1238,6 @@ Procedura
 1 L'azione deve essere rimessa al convenuto per la presentazione di una risposta processuale scritta. Per quest'ultima
 
 valgono le stesse norme come per l'azione.
-
 2 Una volta concluso lo scambio degli scritti legali il giudice, d'ufficio o su proposta di una delle parti, assume le
 
 necessarie prove, tiene un'udienza principale, a meno che le parti non vi rinuncino, e indi pronuncia la sua sentenza.
@@ -1343,6 +1348,7 @@ Art.
 Decisione sulla procedura
 
 Dopo che è pervenuta la risposta processuale il presidente del tribunale decide:
+
 1.
 
 il termine per la rettifica di vizi formali, quali la procura processuale mancante o insufficiente, la mancata
@@ -1353,9 +1359,11 @@ cooperazione di un rappresentante legale, l'inesatta designazione delle parti ec
 l'effettuazione di un secondo scambio di scritti;
 
 3.
-Art.
 
 lo svolgimento di un dibattimento orale (art. 91).
+
+Art.
+
 86
 
 Altri scritti legali
@@ -1445,7 +1453,8 @@ dell'azione.
 3 Se la competenza viene ammessa e questa decisione non viene impugnata oppure viene confermata nella procedura
 
 di ricorso, essa è vincolante per tutte le istanze cantonali.
-4 34 Se si dichiarano competenti un'altra camera del tribunale invocato, il suo presidente oppure il presidente di circolo gli
+
+4 37 Se si dichiarano competenti un'altra camera del tribunale invocato, il suo presidente oppure il presidente di circolo gli
 
 atti vengono inoltrati a detta istanza per l'ulteriore disbrigo. Il giudice che è stato dichiarato competente decide anche la
 ripartizione delle spese.
@@ -1531,7 +1540,7 @@ pronte per l'udienza principale;
 in cause che vertono su conti nonché in controversie inerenti alla divisione di beni matrimoniali o di eredità,
 obbligare a sua discrezione le parti a presentare entro un termine adeguato una distinta dei conti chiara e munita
 delle spiegazioni necessarie oppure invitare le parti a un dibattimento dinanzi al presidente, allo scopo di chiarire
-ed epurare le divergenze. Restano riservati gli articoli 104 sgg. della legge d'introduzione al codice civile; 35
+ed epurare le divergenze. Restano riservati gli articoli 104 sgg. della legge d'introduzione al codice civile; 38
 
 8.
 
@@ -1550,8 +1559,8 @@ di fatto sostenute negli scritti legali e soltanto ai seguenti presupposti:
 
 è possibile presentare ancora nuovi documenti entro un termine fissato dal presidente del tribunale con la citazione
 per l'udienza principale, con contemporanea rimessa di copie alla controparte. Quest'ultima ha la facoltà di
-proporre il rinvio dell'udienza principale nonché controprove;
 
+proporre il rinvio dell'udienza principale nonché controprove;
 2.
 
 l'escussione dei testi e la disposizione di edizioni possono essere proposte, se il richiedente senza averne colpa è
@@ -1559,9 +1568,11 @@ venuto a conoscenza di questi mezzi di prova soltanto nella procedura per l'assu
 deve essere fatta entro 20 giorni dalla data in cui la parte è venuta a conoscenza del rispettivo mezzo di prova;
 
 3.
-Art.
 
 il tribunale può ordinare in ogni momento deposizioni delle parti, perizie e sopralluoghi.
+
+Art.
+
 99
 
 Giudice istruente
@@ -1576,9 +1587,11 @@ Procedura in caso di prorogazione
 Le presenti norme valgono anche per la procedura dinanzi al tribunale prorogato, per quanto la vertenza prorogata non
 sia già stata istruita in prima istanza.
 c)
-Art.
 
 Convocazione del tribunale
+
+Art.
+
 101
 
 Del fissare l'udienza principale
@@ -1593,10 +1606,13 @@ Citazione
 1 Le citazioni delle parti devono essere diramate per lo meno 20 giorni prima dell'udienza principale, informando sulla
 
 composizione del tribunale.
-2 Il presidente del tribunale può obbligare le parti a presentarsi di persona. In cause di separazione, di divorzio o di
+2
 
-annullamento di matrimonio le parti devono presentarsi di persona. Il presidente del tribunale decide le eccezioni. Il
-tribunale può condannare a una multa fino a 500 franchi le parti che non si presentano.
+39 Il presidente del tribunale può obbligare le parti a presentarsi di persona. In cause di separazione, di divorzio o di
+
+annullamento di matrimonio, nonché in cause di scioglimento o annullamento di un'unione domestica registrata le parti
+devono presentarsi di persona. Il presidente del tribunale decide le eccezioni. Il tribunale può condannare a una multa
+fino a 500 franchi le parti che non si presentano.
 3 All'udienza principale vengono invitati anche i periti, qualora siano tenuti a dare oralmente la loro perizia.
 
 Art.
@@ -1627,15 +1643,16 @@ disbrigo.
 eventualmente anche gli atti.
 d)
 Art.
+1
 
 Udienza principale
 105
 
 Dibattimento orale e pubblico
 
-1 I dibattimenti dinanzi al tribunale si svolgono oralmente e in linea di massima sono aperti al pubblico. I dibattimenti in
+40 I dibattimenti dinanzi al tribunale si svolgono oralmente e in linea di massima sono aperti al pubblico. I dibattimenti in
 
-cause matrimoniali, di parentela o di status si svolgono a porte chiuse.
+cause matrimoniali, di unione domestica registrata, di parentela o di status si svolgono a porte chiuse.
 2 Il tribunale può decidere di trattare a porte chiuse anche altre cause, se importanti interessi pubblici o privati lo esigono.
 3 Il presidente del tribunale decide sull'ammissione di registrazioni sonore e visive.
 
@@ -1647,6 +1664,7 @@ Diritto di essere trattati e ascoltati alla pari
 
 In base alle disposizioni qui di seguito elencate dinanzi al tribunale le parti hanno diritto di essere trattate e ascoltate alla
 pari.
+
 Art.
 
 107
@@ -1728,7 +1746,8 @@ Art.
 
 114
 
-Effetti del ritiro o del riconoscimento dell'azione, transazione
+Effetti del ritiro
+o del riconoscimento dell'azione, transazione
 
 1 Fino alla conclusione dell'udienza principale un'azione pendente può essere ritirata, riconosciuta o composta mediante
 
@@ -1843,7 +1862,8 @@ Art.
 
 Contenuto della sentenza
 
-Ogni sentenza deve contenere:
+1 Ogni sentenza deve contenere:
+
 1.
 
 il luogo e la data dell'udienza principale, la designazione dell'autorità giudiziaria e del personale giudiziario
@@ -1870,6 +1890,22 @@ il verdetto unitamente al decreto sulle spese (dispositivo);
 
 la data della comunicazione.
 
+2
+
+41 Il Tribunale può comunicare una sentenza nel dispositivo senza motivazione oppure con una breve motivazione.
+
+Ogni parte può richiedere per iscritto una sentenza interamente motivata entro dieci giorni dalla comunicazione della
+stessa, a meno che il diritto federale non preveda un termine diverso. Se entro tale termine nessuna delle parti richiede
+una motivazione, la sentenza cresce in giudicato.
+3
+
+42 Le parti devono essere rese attente alla possibilità della motivazione della sentenza e alle conseguenze giuridiche.
+
+4
+
+43 Se una parte richiede una motivazione, la sentenza viene motivata per iscritto e comunicata per intero alle parti. I
+
+termini d'impugnazione decorrono dal momento di questo recapito.
 Art.
 
 122
@@ -1879,7 +1915,6 @@ Ripartizione delle spese
 1 La parte soccombente di regola viene obbligata ad assumersi tutte le spese della procedura. Se nessuna delle parti ha
 
 vinto completamente, le spese possono essere ripartite in proporzione. Si può prescindere da queste regole soprattutto
-
 se la parte soccombente ha deciso in buona fede di intentare la causa oppure se l'attore per motivi oggettivi non aveva
 potuto rendersi canto pienamente dell'esatta estensione della pretesa.
 2 La parte soccombente di regola viene obbligata a rifondere alla parte vincente tutte le spese necessarie derivanti a
@@ -1936,7 +1971,7 @@ Mancata comparsa di una delle parti
 
 produce l'autorizzazione all'assistenza giudiziaria, l'altra parte verrà nondimeno ammessa a presentare le proprie istanze
 e indi verrà svolta una procedura contumaciale.
-2 Resta riservato l'articolo 15 della legge d'introduzione al codice civile. 36
+2 Resta riservato l'articolo 15 della legge d'introduzione al codice civile. 44
 
 Art.
 
@@ -1948,7 +1983,7 @@ Rinuncia alle arringhe delle parti
 
 procedura preliminare rinuncia alle arringhe delle parti. Il tribunale, sentita la parte presente, giudicherà in base agli atti.
 2 Allo stesso modo verrà trattata la parte che si allontana durante l'udienza principale.
-3 Resta riservato l'articolo 11 della legge d'introduzione al codice civile. 37
+3 Resta riservato l'articolo 11 della legge d'introduzione al codice civile. 45
 
 Art.
 
@@ -1973,7 +2008,6 @@ Art.
 Comunicazione della sentenza
 
 1 Ogni sentenza contumaciale viene comunicata alle parti per iscritto.
-
 2 In caso d'ignota dimora della parte non comparsa la sentenza viene comunicata mediante pubblicazione unica del
 
 dispositivo nel Foglio Ufficiale Cantonale e all'occorrenza in altri fogli che fanno al caso.
@@ -2040,26 +2074,29 @@ Per la procedura dinanzi al Tribunale cantonale quale istanza unica fanno stato 
 dinanzi al tribunale distrettuale.
 
 2.
-Art.
 
 PROCEDURA ACCELERATA
+
+Art.
+
 135
 
 Applicazione
 
 La procedura accelerata viene applicata a tutte le controversie per le quali le disposizioni del diritto federale o cantonale
 prevedono una procedura accelerata rispettivamente rapida, segnatamente nel caso di:
-1. 38
+1. 46
 
-le seguenti azioni promosse ai sensi della LEF: annullamento o sospensione dell'azione d'accertamento negativa
-(art. 85a), contestazioni giudiziarie e epurazione degli oneri (art. 107, 109 e 140), ammissione alla partecipazione
-al pignoramento (art. 111 ), graduazione nel caso di esecuzione per pignoramento e per la realizzazione del
-pegno nonché nel fallimento (art. 148, 157 e 250), contestazione o accertamento del ritorno a miglior fortuna (art.
-265a cpv. 4), convalida del sequestro (art. 279), reintegrazione di oggetti di ritenzione asportati (art. 284);
+le seguenti azioni promosse ai sensi della LEF 47 : annullamento o sospensione dell'azione d'accertamento
+negativa (art. 85a), contestazioni giudiziarie e epurazione degli oneri (art. 107, 109 e 140), ammissione alla
+partecipazione al pignoramento (art. 111 ), graduazione nel caso di esecuzione per pignoramento e per la
+realizzazione del pegno nonché nel fallimento (art. 148, 157 e 250), contestazione o accertamento del ritorno a
+miglior fortuna (art. 265a cpv. 4), convalida del sequestro (art. 279), reintegrazione di oggetti di ritenzione
+asportati (art. 284);
 
 2.
 
-azioni di garanzia ai sensi degli articoli 198, 202 e 237 CO 39 ;
+azioni di garanzia ai sensi degli articoli 198, 202 e 237 CO 48 ;
 
 3.
 
@@ -2073,8 +2110,8 @@ comodato;
 5.
 
 controversie derivanti da contratti tra consumatori finali e offerenti, per quanto il diritto federale prescriva una
-
 procedura giudiziaria rapida.
+
 Art.
 
 136
@@ -2119,63 +2156,63 @@ Applicazione
 La procedura sommaria deve essere applicata, se la legge lo prescrive, segnatamente nei seguenti casi:
 1.
 
-ammissione di un'opposizione successiva (art. 77 LEF) 40
+ammissione di un'opposizione successiva (art. 77 LEF); 49
 
-2. 41
+2. 50
 
-rigetto dell'opposizione (art. 80-84, 279 cpv. 2, 153a LEF) 42 ;
+rigetto dell'opposizione (art 80-84, 279 cpv. 2, 153a LEF);
 
 3.
 
-annullamento e sospensione di un'esecuzione (art. 85 LEF); 43
+annullamento e sospensione di un'esecuzione (art. 85 LEF);
 
 4.
 
-allestimento di un inventario e disposizione di provvedimenti conservativi (art. 83, 162, 170 e 183 LEF); 44
+allestimento di un inventario e disposizione di provvedimenti conservativi (art. 83, 162, 170 e 183 LEF);
 
-5. 45
+5. 51
 
-dichiarazione di fallimento (art. 166-169, 171-173, 188-189, 190-192 e 309 LEF) 46 ;
+dichiarazione di fallimento (art. 166-169, 171-173, 188-189, 190-192 e 309 LEF);
 
 6.
 
-ammissibilità dell'opposizione nell'esecuzione cambiaria (art. 181 LEF); 47
+ammissibilità dell'opposizione nell'esecuzione cambiaria (art. 181 LEF);
 
 7.
 
-disposizione e sospensione della liquidazione di un'eredità (art. 193 e 196 LEF); 48
+disposizione e sospensione della liquidazione di un'eredità (art. 193 e 196 LEF);
 
 8.
 
-revoca del fallimento (art. 195 e 317 LEF) 49 ;
+revoca del fallimento (art. 195 e 317 LEF);
 
-9. 50
+9. 52
 
 sospensione della procedura di fallimento per mancanza di motivi e comminatoria della procedura sommaria di
-fallimento (art. 230 e 231 LEF) 51 ;
+fallimento (art. 230 e 231 LEF);
 
-10. 52
+10. 53
 
 ritorno a miglior fortuna (art. 265a cpv. 1 3 LEF);
 
-11. 53
+11. 54
 
 chiusura del fallimento (art. 268 LEF),
 
-12. 54
+12. 55
 
 concessione di un sequestro (art. 272 LEF), opposizione al decreto di sequestro (art. 278 cpv. 1 e 2 LEF),
 imposizione o modifica di una cauzione di sequestro (art. 273 LEF);
 
-13. 55
+13. 56
 
 moratoria provvisoria (art. 293 sgg. LEF), concordato (art. 305 sgg. LEF), appuramento bonale dei debiti
 mediante trattative private (art. 333 sgg. LEF), moratoria straordinaria (art. 337 sgg. LEF);
 
-14. 56
+14. 57
 Art.
 
-precetto giudiziario ai sensi degli articoli 145 sgg. CPC.
+precetto giudiziario ai sensi degli articoli 145 sgg. CPC 58 .
 138
 
 Procedura
@@ -2191,9 +2228,9 @@ di prova devono essere allegati all'istanza;
 2.
 
 se l'istanza appare manifestamente infondata, essa può essere respinta senza ulteriore formalità. In caso contrario
-
 essa sarà comunicata immediatamente alla controparte, invitando la stessa a presentare entro breve termine le
 proposte e i mezzi di prova;
+
 3.
 
 l'udienza principale ha luogo immediatamente e senza precedente decreto sulle prove, di regola entro cinque giorni
@@ -2217,15 +2254,15 @@ sono escluse l'interpretazione e la revisione.
 
 4.
 
-PROCEDURA IN CASO DI GIURISDIZIONE FACOLTATIVA 57
+PROCEDURA IN CASO DI GIURISDIZIONE FACOLTATIVA 59
 
 Art.
 
-139 58
+139 60
 
 Competenza e procedura
 
-La competenza e la procedura si conformano alla legge d'introduzione al codice civile. 59
+La competenza e la procedura si conformano alla legge d'introduzione al codice civile. 61
 
 5.
 Art.
@@ -2306,7 +2343,6 @@ c) Presidente del Tribunale distrettuale
 
 Il presidente del tribunale distrettuale nella cui giurisdizione si trova il tribunale arbitrale è competente per la disposizione
 di misure provvisionali ai sensi dell'articolo 26 del concordato.
-
 Art.
 
 144
@@ -2343,14 +2379,14 @@ a) Pretese di diritto materiale
 
 1.
 
-per proteggere un possesso minacciato (art. 928 CC); 60
+per proteggere un possesso minacciato (art. 928 CC); 62
 
 2.
 
 per ricuperare un possesso, tolto o non restituito con illecita violenza, in modo particolare nei casi contemplati dagli
-articoli 716 e 927 CC; 61
+articoli 716 e 927 CC; 63
 
-3. 62
+3. 64
 
 per l'espulsione nei casi di pigione e affitto;
 
@@ -2369,7 +2405,8 @@ Art.
 
 147
 
-b) Misure provvisionali
+b) Misure
+provvisionali
 
 1 Mediante precetto giudiziario si possono adottare le seguenti misure provvisionali:
 
@@ -2425,7 +2462,7 @@ pubblici;
 
 3.
 
-annotazione di restrizioni della facoltà di disporre e di diritti reali ai sensi degli articoli 960 e 961 CC; 63
+annotazione di restrizioni della facoltà di disporre e di diritti reali ai sensi degli articoli 960 e 961 CC; 65
 
 4.
 
@@ -2462,12 +2499,12 @@ controparte; tale precetto diventa privo d'oggetto al più tardi con l'emanazion
 4.
 
 Se l'istanza appare sufficientemente fondata, il presidente di circolo emana un precetto giudiziario con l'esplicita
-comminatoria delle conseguenze penali di cui all'articolo 292 del codice penale, 64 eventualmente dell'esecuzione
+comminatoria delle conseguenze penali di cui all'articolo 292 del codice penale, 66 eventualmente dell'esecuzione
 d'ufficio.
 
 Art.
 
-152 65
+152 67
 
 Rimedi legali
 
@@ -2488,7 +2525,7 @@ Contravvenzione
 
 1 Chi non ottempera a un precetto giudiziario esecutorio, deve essere rinviato al giudice penale giusta l'articolo 292 del
 
-codice penale. 66
+codice penale. 68
 2 Il presidente di circolo può avvalersi delle forze di polizia per l'esecuzione di un precetto giudiziario oppure disporre
 
 l'esecuzione d'ufficio a spese dell'obbligato.
@@ -2499,6 +2536,7 @@ Art.
 Divieto ufficiale generale
 
 1 Contro asseriti atti illeciti d'uso comune si può esigere un divieto ufficiale generale.
+
 2 Il presidente di circolo comunica l'istanza al rispettivo comune territoriale e la fa pubblicare nel Foglio Ufficiale
 
 Cantonale, come pure negli usuali mezzi di pubblicazione del relativo comune, fissando un termine perentorio di 20
@@ -2509,12 +2547,12 @@ opposizioni nella procedura sommaria. A seconda delle circostanze egli può fiss
 oppure all'opponente. Se l'azione viene intentata entro termine utile, la procedura del divieto ufficiale viene sospesa per
 la durata del processo. Se il richiedente non osserva il termine per l'azione, l'istanza viene respinta; se il termine non
 viene rispettato dall'opponente, viene emanato il divieto ufficiale.
-4 67 Contro la decisione può essere presentato ricorso al presidente del tribunale cantonale giusta l'articolo 152 della
+4 69 Contro la decisione può essere presentato ricorso al presidente del tribunale cantonale giusta l'articolo 152 della
 
 presente legge.
 Art.
 
-155 68
+155 70
 
 Esecuzione del divieto ufficiale
 
@@ -2523,10 +2561,9 @@ Esecuzione del divieto ufficiale
 pubblicazione del comune e di un cartello di diffida, con la contemporanea comminatoria di una multa fino a 200 franchi,
 in caso di recidiva fino a 1000 franchi.
 2 Le contravvenzioni sono giudicate dal presidente di circolo.
-
 3 Se viene inflitta una multa, la procedura si conforma alle prescrizioni di procedura dei mandati penali giusta gli articoli
 
-170 e sgg. della legge sulla giustizia penale (LGP). 69
+170 e sgg. della legge sulla giustizia penale (LGP). 71
 I.
 
 Prove e mezzi di prova
@@ -2548,9 +2585,11 @@ per fatti contestati. Ciò che non viene ammesso, viene considerato contestato.
 3 Per giudicare se sussista o meno l'ammissione di un fatto, il giudice deve tener conto dell'intero contenuto delle
 
 allegazioni e del comportamento della parte nel processo.
-4 In cause matrimoniali, di parentela, di status e di divisioni ereditarie fa stato la massima officiale giusta le relative
+4
 
-disposizioni della legge d'introduzione al codice civile. 70
+72 In cause matrimoniali, di unione domestica registrata, di parentela, di status e di divisioni ereditarie fa stato la
+
+massima officiale giusta le relative disposizioni della legge d'introduzione al codice civile. 73
 Art.
 
 157
@@ -2703,7 +2742,7 @@ Mezzo di prova per l'autenticità o la falsità
 modo particolare mediante prove o confronti di scrittura; a tal fine il giudice può avvalersi dell'opera di periti.
 2 Se una delle parti rifiuta la prova di scrittura, il giudice valuta tale comportamento in libero apprezzamento; se la prova
 
-di scrittura viene rifiutata da terzi, si deve applicare l'articolo 292 del codice penale. 71
+di scrittura viene rifiutata da terzi, si deve applicare l'articolo 292 del codice penale. 74
 Art.
 
 168
@@ -2721,13 +2760,13 @@ Eccezioni
 1 I documenti di amministrazioni pubbliche concernenti gli affari di diritto privato e stipulati dalle stesse, sono soggetti
 
 all'obbligo di edizione.
-72 L'edizione di altri documenti di amministrazioni pubbliche può essere rifiutata soltanto se un interesse preponderante
-lo esige. In caso di contestazione decide il Governo in via definitiva, con riserva delle disposizioni divergenti della
-Confederazione o del Cantone.
 2
 
-3 In caso di contestazione il presidente del Tribunale cantonale decide sull'edizione di atti giudiziari di qualsiasi genere.
+75 L'edizione di altri documenti di amministrazioni pubbliche può essere rifiutata soltanto se un interesse preponderante
 
+lo esige. In caso di contestazione decide il Governo in via definitiva, con riserva delle disposizioni divergenti della
+Confederazione o del Cantone.
+3 In caso di contestazione il presidente del Tribunale cantonale decide sull'edizione di atti giudiziari di qualsiasi genere.
 4 Terzi non sono tenuti all'edizione, se in applicazione per analogia degli articoli 174 e 175 hanno il diritto di rifiutarsi.
 
 Art.
@@ -2740,7 +2779,7 @@ Rifiuto dell'edizione
 
 nell'apprezzare le prove valuta tale comportamento in libero convincimento. Esso può considerare dimostrata
 l'asserzione della parte da provarsi mediante l'edizione.
-2 Terzi vengono invitati all'edizione con la comminatoria delle conseguenze penali previste dall'articolo 292 CP 73 e
+2 Terzi vengono invitati all'edizione con la comminatoria delle conseguenze penali previste dall'articolo 292 CP 76 e
 
 possono essere rinviati al giudice penale, se rifiutano l'edizione.
 3 I decreti di edizione contro le parti e contro terzi all'occorrenza possono essere eseguiti dalla polizia.
@@ -2796,12 +2835,10 @@ le persone che al momento in cui devono testimoniare, a causa di infermità ment
 riferire in modo esatto e intellegibile ciò che precedentemente hanno percepito;
 
 3.
+Art.
 
 le persone che non hanno ancora compiuto 14 anni; il giudice decide secondo apprezzamento in quale misura le
 persone che non hanno 18 anni siano capaci e obbligate a testimoniare.
-
-Art.
-
 174
 
 Diritto di astenersi dalla testimonianza
@@ -2817,7 +2854,7 @@ affiliazione similari;
 
 2.
 
-il coniuge;
+77 il coniuge, il partner registrato o il partner che vive in una convivenza di fatto;
 
 3.
 
@@ -2835,8 +2872,8 @@ La testimonianza può inoltre essere rifiutata nel caso di:
 1.
 
 deposizioni che verrebbero fatte a disonore o a danno diretto del testimone o delle persone di cui all'articolo 174
-
 numeri 1 e 2;
+
 2.
 
 deposizioni su segreti d'ufficio, fintantoché l'autorità competente non abbia autorizzato il teste a deporre. Il
@@ -2879,7 +2916,7 @@ Citazione dei testimoni
 
 1 I testimoni vengono citati con l'esplicita comminatoria delle conseguenze penali previste dall'articolo 292 del codice
 
-penale. 74 La mancata comparsa per negligenza di un testimone può essere punita con multa disciplinare sino a 500
+penale. 78 La mancata comparsa per negligenza di un testimone può essere punita con multa disciplinare sino a 500
 franchi.
 2 I testimoni ripetutamente contumaci possono essere tradotti dalla polizia.
 3 Il testimone contumace è tenuto al risarcimento secondo l'apprezzamento del giudice di tutte le spese giudiziarie e di
@@ -2905,12 +2942,12 @@ Esortazione alla deposizione secondo verità
 
 1 I testimoni vengono dapprima resi attenti delle conseguenze penali della falsa testimonianza mediante rinvio all'articolo
 
-307 del codice penale 75 e, se del caso, del diritto di astenersi dalla testimonianza giusta gli articoli 174 sgg. della
+307 del codice penale 79 e, se del caso, del diritto di astenersi dalla testimonianza giusta gli articoli 174 sgg. della
 presente legge. Prima della loro escussione essi vengono invitati a deporre secondo verità e successivamente ammessi
 alla promessa solenne.
 2 Se il testimone rifiuta la deposizione senza motivo legale, egli viene reso attento delle conseguenze penali previste
 
-dall'articolo 292 CP 76 e, in caso di ulteriore rifiuto, rinviato al giudice penale.
+dall'articolo 292 CP 80 e, in caso di ulteriore rifiuto, rinviato al giudice penale.
 Art.
 
 181
@@ -2924,7 +2961,7 @@ generalità, sui suoi rapporti personali con le parti nonché su altre circostan
 
 che il teste ne sa per percezione propria. Sono vietate le domande capziose e suggestive.
 3 Se i testimoni si contraddicono a vicenda circa fatti giuridicamente rilevanti, essi possono essere messi a confronto.
-4 77 In casi di scarsa rilevanza il presidente del tribunale può delegare l'interrogatorio dei testimoni all'asttuario.
+4 81 In casi di scarsa rilevanza il presidente del tribunale può delegare l'interrogatorio dei testimoni all'asttuario.
 
 Art.
 
@@ -3004,6 +3041,7 @@ Art.
 Presupposti
 
 Se per chiarire una fattispecie occorrono cognizioni specifiche di cui non dispongono né il tribunale né singoli suoi
+
 membri, si possono consultare dei periti d'ufficio o su richiesta di una delle parti.
 Art.
 
@@ -3021,7 +3059,7 @@ Qualità e doveri del perito
 
 1 Oltre alle necessarie cognizioni specifiche i periti devono possedere le qualità previste per i giudici giusta gli articoli 17
 
-e 18 della legge statutaria sui tribunali. 78
+e 18 della legge statutaria sui tribunali. 82
 2 Fatta eccezione per chi occupa una particolare posizione ufficiale, nessuno è obbligato ad assumere il mandato di
 
 perito. Chi però ha accettato un tale incarico, è tenuto a svolgerlo.
@@ -3030,7 +3068,7 @@ perito. Chi però ha accettato un tale incarico, è tenuto a svolgerlo.
 falsa, del dovere di eseguire la sua perizia secondo scienza e conoscenza.
 4 Per la consegna della perizia può essere fissato un determinato termine con la comminatoria della conseguenza penale
 
-prevista dall'articolo 292 Codice penale. 79
+prevista dall'articolo 292 Codice penale. 83
 Art.
 
 191
@@ -3113,7 +3151,7 @@ rifiuto in virtù dell'articolo 158.
 2 Terzi hanno l'obbligo di tollerare il sopralluogo delle cose in loro custodia, per quanto in applicazione per analogia non
 
 spetti loro il diritto di rifiutare la deposizione. In caso di rifiuto illecito essi possono essere rinviati al giudice penale dopo
-essere stati avvertiti delle conseguenze penali previste dall'articolo 292 CP. 80 L'accesso a immobili a scopo di ispezione
+essere stati avvertiti delle conseguenze penali previste dall'articolo 292 CP. 84 L'accesso a immobili a scopo di ispezione
 può inoltre essere imposto con l'ausilio della polizia.
 3 Durante il sopralluogo alle parti è consentito unicamente far notare al giudice i punti da accertare con questo mezzo di
 
@@ -3151,7 +3189,7 @@ necessario in base all'esito del libero interrogatorio nonché della rimanente p
 persona interrogata appare insospettabile.
 2 Prima della deposizione la parte viene esortata alla verità e avvertita delle conseguenze penali previste dall'articolo 306
 
-CP. 81
+CP. 85
 Art.
 
 202
@@ -3260,7 +3298,7 @@ Ricorso
 1 I decreti circa la disposizione e l'esecuzione di prove a futura memoria in cause pendenti sottostanno al ricorso ai sensi
 
 dell'articolo 237.
-2 82 In cause non pendenti può essere presentato ricorso entro 20 giorni al presidente del Tribunale cantonale. Esso ha
+2 86 In cause non pendenti può essere presentato ricorso entro 20 giorni al presidente del Tribunale cantonale. Esso ha
 
 effetto sospensivo soltanto se il giudice competente dispone in tal senso.
 Art.
@@ -3343,17 +3381,17 @@ Oggetto dell'appello
 3 Se a un'azione creditoria si contrappone un'azione riconvenzionale, per l'appellabilità della sentenza è determinante il
 
 maggiore dei valori litigiosi.
-
 Art.
 
 219
 
 Termine e forma
 
-1 L'appello deve essere dichiarato in tre copie al presidente della prima istanza entro il termine perentorio di 20 giorni
+87 L'appello deve essere dichiarato in tre copie al presidente della prima istanza entro il termine perentorio di 20 giorni
+dalla comunicazione scritta della sentenza motivata. Esso deve contenere le proposte formulate a modifica della
+sentenza di prima istanza e le sentenze accessorie nonché le nuove eccezioni, per quanto ancora ammissibili.
+1
 
-dalla comunicazione scritta della sentenza. Esso deve contenere le proposte formulate a modifica della sentenza di
-prima istanza e le sentenze accessorie nonché le nuove eccezioni, per quanto ancora ammissibili.
 2 La dichiarazione d'appello deve essere notificata immediatamente alla controparte e al presidente del Tribunale
 
 cantonale da parte del presidente della prima istanza.
@@ -3446,7 +3484,6 @@ Art.
 Arringhe delle parti
 
 1 Le parti hanno diritto a due arringhe ciascuna. Queste non sono limitate a quanto esposto in prima istanza.
-
 2 Nel caso di assunzioni successive di prove giusta l'articolo precedente, l'istanza d'appello può, per quanto necessario,
 
 accordare un'ulteriore arringa per parte.
@@ -3454,7 +3491,8 @@ Art.
 
 228
 
-Mancata comparsa delle parti
+Mancata comparsa
+delle parti
 
 1 Se una delle parti non si presenta all'udienza principale malgrado regolare citazione, l'altra parte viene ugualmente
 
@@ -3478,7 +3516,8 @@ Art.
 
 230
 
-Restituzione degli atti
+Restituzione
+degli atti
 
 Dopo che la sentenza di seconda istanza è passata in giudicato, i documenti prodotti vengono restituiti. Gli originali dei
 verbali di prima istanza devono essere rispediti alla stessa, gli altri atti devono essere archiviati presso la seconda
@@ -3487,7 +3526,8 @@ Art.
 
 231
 
-Ritiro, riconoscimento, transazione
+Ritiro,
+riconoscimento, transazione
 
 Per il ritiro e il riconoscimento dell'appello nonché per la transazione fa stato per analogia l'articolo 114 della presente
 legge.
@@ -3509,6 +3549,7 @@ Applicazione
 Si può ricorrere alla Commissione del Tribunale cantonale per violazione di legge contro sentenze inappellabili nonché
 decisioni concludenti la causa dei giudici unici, della commissione del tribunale distrettuale e del tribunale distrettuale,
 come pure contro le seguenti decisioni delle istanze di cui sopra:
+
 1.
 
 decisioni concernenti i presupposti processuali (art. 93);
@@ -3537,7 +3578,7 @@ decreti concernenti l'esecutorietà e l'esecuzione di una sentenza (art. 263);
 
 decreti indipendenti sulle spese, segnatamente ai sensi degli articoli 76, 77, 83 e 178;
 
-8. 83
+8. 88
 
 decisioni circa l'assistenza giudiziaria (art. 47a)
 
@@ -3584,11 +3625,19 @@ basano su manifeste sviste devono essere rettificate d'ufficio.
 3 Se la causa è matura per essere decisa, la Commissione del Tribunale cantonale pronuncia senza meno la decisione;
 
 in caso contrario essa rimanda la causa all'istanza precedente.
+Art.
+
+235a 89
+
+Obbligo di motivazione
+
+La motivazione della sentenza si conforma alle disposizioni valide per la procedura ordinaria dinanzi al tribunale
+distrettuale.
 B.
 Art.
 
 Ricorso in materia di rigetto d'opposizione
-236 84
+236 90
 
 Procedura
 
@@ -3603,9 +3652,11 @@ respinge senza ulteriore procedura.
 
 fallimento.
 C.
-Art.
 
 Ricorso contro decreti presidenziali
+
+Art.
+
 237
 
 Presupposti e procedura
@@ -3697,8 +3748,8 @@ condanna penale; se la procedura penale non è possibile, la prova può essere p
 
 se il richiedente apprende nuovi fatti rilevanti o scopre prove decisive che non ha potuto fornire nella procedura
 precedente; riservato l'articolo 244 della presente legge, i fatti subentrati dopo la pronuncia della sentenza non
-possono tuttavia motivare una revisione.
 
+possono tuttavia motivare una revisione.
 2 L'attore della revisione deve essere rimasto all'oscuro dei motivi di revisione senza averne colpa oppure deve essersi
 
 trovato nell'effettiva impossibilità di farli valere. Se ciò non appare già provato da altre circostanze, egli può essere
@@ -3745,7 +3796,6 @@ Competenza requisiti formali
 proseguibili hanno giudicato entrambe le istanze, essa deve essere presentata al presidente della seconda istanza e in
 tutti gli altri casi a quello della prima. Essa deve contenere le richieste di modifica e la specificazione dei motivi di
 revisione invocati.
-
 2 Per quanto possibile i documenti devono essere allegati, gli altri mezzi di prova specificati.
 3 Se vengono offerti dei testimoni, occorre indicare l'argomento dell'interrogatorio come nella procedura ordinaria.
 4 L'istanza di revisione non ha effetto sospensivo. A tal fine occorre un decreto presidenziale.
@@ -3801,7 +3851,7 @@ Esecutorietà
 1 Ogni sentenza di un tribunale grigione, del Tribunale federale o di tribunali ad esso equiparati è immediatamente
 
 esecutiva dopo essere passata in giudicato.
-2 85 Ciò vale anche per transazioni giudiziarie, per il riconoscimento dell'azione e per sentenze arbitrali esecutorie giusta
+2 91 Ciò vale anche per transazioni giudiziarie, per il riconoscimento dell'azione e per sentenze arbitrali esecutorie giusta
 
 il concordato sull'arbitrato.
 Art.
@@ -3811,7 +3861,7 @@ Art.
 Sentenze concernenti prestazioni in denaro
 
 Se la sentenza condanna al pagamento in denaro o a una prestazione di garanzia, la sua esecuzione può aver luogo in
-conformità alla legge federale sulla esecuzione e sul fallimento. 86
+conformità alla legge federale sulla esecuzione e sul fallimento. 92
 Art.
 
 254
@@ -3837,7 +3887,7 @@ Intimazione di esecuzione
 
 Se la sentenza non fissa una data successiva per l'esecuzione, l'ufficio di circolo invocato invita il soccombente mediante
 precetto giudiziario e con la comminatoria dell'esecuzione con l'ausilio della polizia nonché della conseguenza penale
-prevista dall'articolo 292 del codice penale, 87 a ottemperare alla sentenza entro un termine perentorio da fissarsi in un
+prevista dall'articolo 292 del codice penale, 93 a ottemperare alla sentenza entro un termine perentorio da fissarsi in un
 tempo quanto mai breve.
 Art.
 
@@ -3847,7 +3897,6 @@ Opposizione di terzi
 
 L'opposizione di terzi che asseriscono di essere lesi nei loro diritti a causa dell'esecuzione, viene decisa nel precetto
 giudiziario.
-
 Art.
 
 258
@@ -3901,7 +3950,8 @@ Assunzione delle spese, conseguenze della renitenza
 
 In tutti i casi menzionati negli articoli 258 e 259 della presente legge il renitente viene condannato dall'autorità di
 esecuzione al pagamento delle spese giudiziarie e dei ripetibili e rinviato al giudice penale in base all'articolo 292 del
-Codice penale. 88
+Codice penale. 94
+
 Art.
 
 261
@@ -3914,9 +3964,9 @@ autorità extracantonale attesta che la sentenza è passata in giudicato ed è e
 2 La parte avversa all'istanza può tuttavia sollevare l'eccezione di essere stata giudicata da un tribunale non competente,
 
 di non essere stata convocata regolarmente o di non essere stata legalmente rappresentata.
-Art.
+262 95
 
-262 89
+Art.
 
 Sentenze estere
 
@@ -3926,9 +3976,9 @@ all'estero.
 2 Per l'esecuzione di una sentenza che non è pronunciata a una prestazione in denaro fanno stato le disposizioni sul
 
 precetto giudiziario.
-Art.
+263 96
 
-263 90
+Art.
 
 Rimedi legati
 
@@ -3945,11 +3995,17 @@ Art.
 
 Tariffa e disposizioni concernenti la contabilità
 
-Il Gran Consiglio è competente per emanare una tariffa giudiziaria riguardante la presente legge e disposizioni
-concernenti la contabilità. 91
+1 Il Gran Consiglio è competente per emanare una tariffa giudiziaria riguardante la presente legge e disposizioni
+
+concernenti la contabilità. 97
+2
+
+98 In caso di rinuncia ad una sentenza interamente motivata (art. 121 cpv. da 2 a 4), la tariffa viene adeguatamente
+
+ridotta.
 Art.
 
-265 92
+265 99
 
 Art.
 
@@ -3957,11 +4013,10 @@ Art.
 
 Entrata in vigore, abrogazione
 
-1 Dopo l'accettazione della presente legge da parte del Popolo il Governo stabilisce la data dell'entrata in vigore. 93
-
+1 Dopo l'accettazione della presente legge da parte del Popolo il Governo stabilisce la data dell'entrata in vigore. 100
 2 A tal data vengono abrogati gli atti legislativi in contraddizione con la presente legge, segnatamente il codice di
 
-procedura civile del 20 giugno 1954. 94
+procedura civile del 20 giugno 1954. 101
 3 Se atti legislativi vigenti rimandano a disposizioni che vengono abrogate tramite la presente legge oppure ai suoi atti
 
 legislativi di adeguamento e di esecuzione, vengono applicate le rispettive disposizioni della presente legge e delle
@@ -3994,6 +4049,18 @@ le nuove disposizioni sull'assistenza giudiziaria vengono applicate soltanto a q
 litispendenti dopo l'entrata in vigore della presente legge.
 
 Art.
+1
+
+267a 102
+
+Disposizioni transitorie relative alla revisione parziale del 31 agosto 2006
+
+...
+
+2 Le disposizioni concernenti la rinuncia alla motivazione si applicano soltanto alle procedure che vengono decise dopo
+
+l'entrata in vigore di questa revisione parziale.
+Art.
 
 268
 
@@ -4002,7 +4069,7 @@ Modifica di atti legislativi
 Con l'entrata in vigore della presente legge alcuni atti legislativi vengono modificati come segue:
 1.
 
-Legge sulla giustizia amministrativa del Cantone dei Grigioni (LTA) del 9 aprile 1967 95
+Legge sulla giustizia amministrativa del Cantone dei Grigioni (LTA) del 9 aprile 1967 103
 Art. 19 cpv. 1: Le ferie giudiziarie vanno dal settimo giorno prima di Pasqua fino al settimo giorno dopo Pasqua
 compreso, dal 15 luglio fino al 15 agosto compreso e dal 18 dicembre fino al 2 gennaio compreso. Durante questo
 periodo la decorrenza dei termini è sospesa e non si possono indire atti processuali giudiziari.
@@ -4011,16 +4078,16 @@ Art. 49: con multa fino a 5 000 franchi.
 
 2.
 
-Legge sulla giustizia penale (LGP) dell'8 giugno 1958 96
+Legge sulla giustizia penale (LGP) dell'8 giugno 1958 104
 Art. 167 cpv. 4, ultimo periodo: Per le persone prive di mezzi si applicano le disposizioni del codice di procedura civile
 sull'assistenza giudiziaria.
 
 3.
 
-Legge d'introduzione al codice civile svizzero del 5 marzo 1944 97
+Legge d'introduzione al codice civile svizzero del 5 marzo 1944 105
 Art. 4 cpv. 3: Per il resto fanno stato per analogia le norme del codice di procedura civile sulla procedura sommaria.
-Art. 7: Per le azioni possessorie (art. 927, 928) 98 e per le istanze richiedenti l'emissione di divieti concernenti boschi
-e pascoli che non appartengono al comune territoriale (art. 699) 99 valgono le norme del codice di procedura
+Art. 7: Per le azioni possessorie (art 927, 928) 106 e per le istanze richiedenti l'emissione di divieti concernenti boschi
+e pascoli che non appartengono al comune territoriale (art. 699) 107 valgono le norme del codice di procedura
 civile sul precetto giudiziario.
 Art. 13: cancellato.
 Art. 103 cpv. 3: La disposizione della stima e la nomina dei periti possono essere impugnate ai sensi dell'articolo 5
@@ -4028,13 +4095,16 @@ della presente legge.
 Art. 137 cpv. 4: La prosecutorietà ai sensi dell'articolo 5 della presente legge è data.
 
 Tabella delle concordanze
-versione nuova / versione
+versione nuova /
+versione
 precedente
 
-versione nuova / versione
+versione nuova /
+versione
 precedente
 
-versione nuova / versione
+versione nuova /
+versione
 precedente
 
 1
@@ -4649,6 +4719,14 @@ precedente
 
 113
 
+versione nuova /
+versione
+precedente
+
+versione nuova /
+versione
+precedente
+
 103
 
 =
@@ -4725,9 +4803,7 @@ precedente
 
 =
 
-119/120
-
-143
+119/120 143
 
 =
 
@@ -4743,9 +4819,7 @@ precedente
 
 =
 
-122/123
-
-144
+122/123 144
 
 =
 
@@ -4821,9 +4895,7 @@ precedente
 
 =
 
-170/171
-
-184
+170/171 184
 
 =
 
@@ -4965,9 +5037,7 @@ precedente
 
 =
 
-178/180
-
-192
+178/180 192
 
 =
 
@@ -5001,9 +5071,7 @@ precedente
 
 =
 
-132/178
-
-194
+132/178 194
 
 =
 
@@ -5237,10 +5305,7 @@ precedente
 
 194
 
-207
-
-=
-
+207 =
 231/232/234
 
 136
@@ -5271,9 +5336,7 @@ precedente
 
 =
 
-196/197
-
-209
+196/197 209
 
 =
 
@@ -5291,11 +5354,19 @@ precedente
 
 196
 
-210
-
 =
 
 238
+
+versione nuova /
+versione
+precedente
+
+210
+
+versione nuova /
+versione
+precedente
 
 211
 
@@ -5445,9 +5516,7 @@ precedente
 
 =
 
-247/248
-
-242
+247/248 242
 
 =
 
@@ -5745,15 +5814,17 @@ Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
 
 25
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
+Testo giusta legge sull'adeguamento di leggi alla legge federale sull'unione domestica registrata di coppie
+omosessuali, art. 1, n. 7, AGS 2006, FUC 4886; entrato in vigore il 1° apr. 2007.
 
 26
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
+Ora art. 4 legge sugli avvocati, CSC 310.100
 
 27
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
+Testo giusta legge sull'adeguamento di leggi alla legge federale sull'unione domestica registrata di coppie
+omosessuali, art. 1, n. 7, AGS 2006, FUC 4886; entrato in vigore il 1° apr. 2007.
 
 28
 
@@ -5781,55 +5852,60 @@ Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
 
 34
 
-Testo giusto decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
 
 35
 
-CSC 210.100
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
 
 36
 
-CSC 210.100
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
 
 37
 
-CSC 210.100
+Testo giusto decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
 
 38
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
+CSC 210.100
 
 39
 
-RS 220
+Testo giusta legge sull'adeguamento di leggi alla legge federale sull'unione domestica registrata di coppie
+omosessuali, art. 1, n. 7, AGS 2006, FUC 4886; entrato in vigore il 1° apr. 2007.
 
 40
 
-RS 281.1
+Testo giusta legge sull'adeguamento di leggi alla legge federale sull'unione domestica registrata di coppie
+omosessuali, art. 1, n. 7, AGS 2006, FUC 4899; entrato in vigore il 1° apr. 2007.
 
 41
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
+Introduzione giusta l'appendice alla legge sull'organizzazione giudiziaria n. 6, AGS 2006, FUC 4637; entrata in vigore il
+1° apr. 2007
 
 42
 
-RS 281.1
+Introduzione giusta l'appendice alla legge sull'organizzazione giudiziaria n. 6, AGS 2006, FUC 4637; entrata in vigore il
+1° apr. 2007
 
 43
 
-RS 281.1
+Introduzione giusta l'appendice alla legge sull'organizzazione giudiziaria n. 6, AGS 2006, FUC 4637; entrata in vigore il
+1° apr. 2007
 
 44
 
-RS 281.1
+CSC 210.100
 
 45
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
+CSC 210.100
 
 46
 
-RS 281.1
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
 
 47
 
@@ -5837,7 +5913,7 @@ RS 281.1
 
 48
 
-RS 281.1
+RS 220
 
 49
 
@@ -5849,7 +5925,7 @@ Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
 
 51
 
-RS 281.1
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
 
 52
 
@@ -5873,27 +5949,27 @@ Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
 
 57
 
-Titolo e art. 139 modificati con art. 163 numero 2 LICC, CSC 210.100
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
 
 58
 
-Titolo e art. 139 modificati con art. 163 numero 2 LICC, CSC 210.100
+CSC 320.000
 
 59
 
-CSC 210.100
+Titolo e art. 139 modificati con art. 163 numero 2 LICC, CSC 210.100
 
 60
 
-RS 210
+Titolo e art. 139 modificati con art. 163 numero 2 LICC, CSC 210.100
 
 61
 
-RS 210
+CSC 210.100
 
 62
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
+RS 210
 
 63
 
@@ -5901,11 +5977,11 @@ RS 210
 
 64
 
-RS 311.0
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
 
 65
 
-Testo giusta decreto popolare del 22 mar. 2000; vedi nota all'art. 1a
+RS 210
 
 66
 
@@ -5913,32 +5989,32 @@ RS 311.0
 
 67
 
-Testo giusta decreto popolare del 20 mar. 2000; vedi nota all'art. 1a
+Testo giusta decreto popolare del 22 mar. 2000; vedi nota all'art. 1a
 
 68
 
-Testo giusta revisione tramite art. 1 cif. 2 della legge sull'adeguamento di leggi all'art. 6 cif. 1 CEDU e art. 98a OG
+RS 311.0
 
 69
 
-CSC 350.000
+Testo giusta decreto popolare del 20 mar. 2000; vedi nota all'art. 1a
 
 70
 
-CSC 210.100
+Testo giusta revisione tramite art. 1 cif. 2 della legge sull'adeguamento di leggi all'art. 6 cif. 1 CEDU e art. 98a OG
 
 71
 
-RS 311.0
+CSC 350.000
 
 72
 
-Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3407; entrato in vigore il
-1° gen. 2007
+Testo giusta legge sull'adeguamento di leggi alla legge federale sull'unione domestica registrata di coppie
+omosessuali, art. 1, n. 7, AGS 2006, FUC 4899; entrato in vigore il 1° apr. 2007.
 
 73
 
-RS 311.0
+CSC 210.100
 
 74
 
@@ -5946,7 +6022,8 @@ RS 311.0
 
 75
 
-RS 311.0
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3407; entrato in vigore il
+1° gen. 2007
 
 76
 
@@ -5954,11 +6031,12 @@ RS 311.0
 
 77
 
-Introduzione giusta decreto popolare del 15 mar. 2000; vedi nota all'art. 1a
+Testo giusta legge sull'adeguamento di leggi alla legge federale sull'unione domestica registrata di coppie
+omosessuali, art. 1, n. 7, AGS 2006, FUC 4899; entrato in vigore il 1° apr. 2007.
 
 78
 
-CSC 310.000
+RS 311.0
 
 79
 
@@ -5970,39 +6048,41 @@ RS 311.0
 
 81
 
-RS 311.0
+Introduzione giusta decreto popolare del 15 mar. 2000; vedi nota all'art. 1a
 
 82
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
+CSC 310.000
 
 83
 
-Introduzione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
+RS 311.0
 
 84
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
+RS 311.0
 
 85
 
-Testo giusta decreto popolare dei 12 mar. 2000; vedi nota all'art. 1a
+RS 311.0
 
 86
 
-RS 281.1
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
 
 87
 
-RS 311.0
+Testo giusta l'appendice alla legge sull'organizzazione giudiziaria n. 6, AGS 2006, FUC 4639; entrato in vigore il 1° apr.
+2007
 
 88
 
-RS 311.0
+Introduzione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
 
 89
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
+Introduzione giusta l'appendice alla legge sull'organizzazione giudiziaria n. 6, AGS 2006, FUC 4640; entrata in vigore il
+1° apr. 2007
 
 90
 
@@ -6010,36 +6090,70 @@ Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
 
 91
 
-CSC 320.070
+Testo giusta decreto popolare dei 12 mar. 2000; vedi nota all'art. 1a
 
 92
 
-Abrogazione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
+RS 281.1
 
 93
 
-Dichiarata in vigore per il 1° gen. 1986 con DG del 9 dic. 1985
+RS 311.0
 
 94
 
-Pubblicato nel 1957 in edizione separata
+RS 311.0
 
 95
 
-CSC 370.100
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
 
 96
 
-CSC 350.000
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
 
 97
 
-CSC 210.100
+CSC 320.070
 
 98
 
-RS 210
+Introduzione giusta l'appendice alla legge sull'organizzazione giudiziaria n. 6, AGS 2006, FUC 4642; entrata in vigore il
+1° apr. 2007
 
 99
+
+Abrogazione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
+
+100
+
+Dichiarata in vigore per il 1° gen. 1986 con DG del 9 dic. 1985
+
+101
+
+Pubblicato nel 1957 in edizione separata
+
+102
+
+Introduzione giusta l'appendice alla legge sull'organizzazione giudiziaria n. 6, AGS 2006, FUC 4642; entrata in vigore
+il 1° apr. 2007 (il cpv. 1 entra in vigore soltanto il 1° gen. 2008).
+
+103
+
+CSC 370.100
+
+104
+
+CSC 350.000
+
+105
+
+CSC 210.100
+
+106
+
+RS 210
+
+107
 
 RS 210
