@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "810.11"
 title: "Loi sur les hôpitaux"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/47579/fr"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/47582/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8945"
 format: "pdf"
 ---
@@ -96,7 +96,6 @@ population font l'objet d'une planification hospitalière.
 Celle-ci fait partie intégrante de la planification sanitaire3) par laquelle l'Etat
 organise et coordonne l'ensemble du système des soins du secteur public tout
 en tenant compte des possibilités de soins du secteur privé.
-
 3
 
 L'activité des hôpitaux privés est prise en compte dans la planification des
@@ -115,8 +114,8 @@ d'aménagement du territoire.
 Contenu du plan
 hospitalier
 
-Art. 8 1 Le plan hospitalier constitue la mission des hôpitaux, l'activité, la taille
-et la localisation des différents services hospitaliers appelés à couvrir les
+Art. 8 1 Le plan hospitalier définit la mission des hôpitaux, l'activité, la taille et
+la localisation des différents services hospitaliers appelés à couvrir les
 besoins de la population.
 2
 
@@ -159,7 +158,6 @@ hôpital.
 
 Les modifications intermédiaires de moindre importance sont de la
 compétence du Gouvernement qui en informe le Parlement.
-
 Urgences,
 catastrophes
 
@@ -199,7 +197,6 @@ Art. 14 1 Le Département de la Santé et des Affaires sociales (dénommé ciapr
 Les établissements hospitaliers doivent accorder aux organes de
 surveillance et aux mandataires du Département libre accès à leurs locaux et
 documents pour leur permettre d'exercer leurs tâches.
-
 3
 
 L'autorité de surveillance invite les organes responsables des
@@ -270,7 +267,6 @@ bénéficier de subventions versées par les pouvoirs publics.
 
 Le Parlement arrête dans chaque cas le montant des subventions et les
 conditions liées à leur octroi.
-
 Retrait
 
 Art. 21 1 L'autorisation ou la reconnaissance peuvent être retirées en tout
@@ -285,7 +281,6 @@ avertissement ou une menace de retrait.
 
 Avant de prononcer le retrait temporaire ou définitif, l'autorité de surveillance
 entend les responsables de l'établissement hospitalier privé.
-
 CHAPITRE III : Etablissements hospitaliers publics
 SECTION 1 : Centre de gestion hospitalière
 Etablissement
@@ -333,28 +328,25 @@ d) un représentant du personnel.5)
 
 Le Gouvernement veille à ce que chaque district soit représenté; le
 président est choisi parmi les spécialistes en gestion.6)
-
 2
 
 A l'exception des représentants des organismes de financement, les
 membres sont nommés pour quatre ans et leur mandat est renouvelable deux
 fois.
-
 3
 
 Le directeur participe aux séances avec voix consultative; selon les besoins,
 le conseil d'administration invite les responsables de site, les médecins-chefs
 ou d'autres spécialistes à participer à ses séances à titre d'experts.21)
+
 4
 
 Le conseil d'administration détermine son mode de fonctionnement interne
 et les compétences de ses membres.
-
 5
 
 Le conseil d'administration arrête le règlement interne, les compétences et le
 cahier des charges du directeur et de l'administration.
-
 b) Tâches
 d'organisation
 
@@ -445,7 +437,6 @@ Le directeur est à la tête de la direction générale organisée en
 départements. Chaque département est doté d'un chef qui peut être appelé à
 assumer la fonction de responsable de site. Ensemble, ils forment le comité
 de direction.
-
 3
 
 Le directeur entend régulièrement les représentants du personnel.
@@ -455,7 +446,6 @@ Le directeur entend régulièrement les représentants du personnel.
 La direction générale exécute les décisions du conseil d'administration et
 assume les tâches qui lui sont confiées par le règlement interne et par le
 cahier des charges.
-
 Présentation et
 révision des
 comptes
@@ -476,7 +466,6 @@ succursales.
 
 Chaque site est doté du personnel et de l'équipement nécessaires à ses
 activités.
-
 3
 
 Chaque site héberge les services qui lui sont assignés par le conseil
@@ -485,6 +474,7 @@ d'administration dans le cadre du plan hospitalier.
 
 Dans les limites définies par l'Hôpital, les sites peuvent entretenir des
 relations directes avec des tiers.
+
 8
 
 810.11
@@ -501,7 +491,6 @@ Art. 30 1 …22)
 Chaque service de soins est placé sous la responsabilité médicale et
 professionnelle d'un médecin titulaire d'une autorisation de pratique dans le
 Canton.
-
 Participation
 
 Art. 31 1 Le personnel est associé à la gestion du site.21)
@@ -570,7 +559,6 @@ médico-sociaux21).
 
 Il veille en particulier à promouvoir la qualité de la prise en charge des
 patients.
-
 3
 
 Un représentant du Service de la santé siège d'office dans les commissions
@@ -581,16 +569,16 @@ Art. 41 1 Un décret7) précise l'organisation gérontologique cantonale.
 2
 
 Le Département détermine par voie de directives :
-
-− les critères minima de qualité de la prise en charge;
-− les rapports entre les homes et leurs usagers, en complément des
+les critères minima de qualité de la prise en charge;
+les rapports entre les homes et leurs usagers, en complément des
 dispositions de la présente loi (art. 46 et suivants);
-− la coordination entre les établissements médico-sociaux21);
-− la composition et les compétences des commissions de gestion;
-− les modalités de gestion;
-− le statut du personnel, après consultation de ses représentants;
-− la formation exigée du personnel et du directeur;
-− la dotation en personnel.
+la coordination entre les établissements médico-sociaux21);
+la composition et les compétences des commissions de gestion;
+les modalités de gestion;
+le statut du personnel, après consultation de ses représentants;
+la formation exigée du personnel et du directeur;
+la dotation en personnel.
+
 SECTION 6 : Ecoles et formation
 But et moyens
 
@@ -644,19 +632,23 @@ Art. 47 1 Les dispositions de la loi sanitaire relatives aux droits des patients
 sont applicables.
 2
 
-Les litiges opposant les patients aux établissements hospitaliers peuvent
-être déférés à l'organe de médiation prévu à l'article 64, alinéa 12, de la loi
-sanitaire.
+Les litiges relatifs aux droits des patients opposant ceux-ci aux
+établissements hospitaliers peuvent être soumis par les parties concernées
+au médiateur nommé par le Gouvernement (art. 24a de la loi sanitaire2)).
+Demeure réservé le droit pour le patient de déposer une plainte auprès du
+médecin cantonal ou de la commission de surveillance des droits des patients
+(art. 28d de la loi sanitaire2)).28)
+
+11
+
+810.11
+
 Responsabilité
 civile
 
 Art. 48 1 Les établissements hospitaliers répondent du dommage que les
 médecins et le personnel engagés causent illicitement dans l'exercice de leur
 profession.
-
-11
-
-810.11
 2
 
 Répondent des dommages causés illicitement :
@@ -688,6 +680,7 @@ patients assurés. L'Etat est associé à ces négociations.
 
 Les établissements hospitaliers publics facturent leurs prestations
 exclusivement sur la base des conventions tarifaires ou de leurs substituts.
+
 Patients non
 assurés
 
@@ -707,17 +700,15 @@ traitement, il peut faire appel à l'aide sociale.
 
 L'octroi en est réglé par la législation fédérale10) et cantonale11).
 
+12
+
+810.11
 3
 
 Les établissements hospitaliers publics peuvent solliciter directement le
 paiement des frais de traitements de patients indigents auprès des autorités
 responsables, selon les conditions fixées par la loi cantonale sur les œuvres
 sociales11).
-
-12
-
-810.11
-
 Dépôt en
 espèces
 
@@ -734,7 +725,6 @@ d'urgence.
 
 Un dépôt en espèces peut être exigé si un patient souhaite être hospitalisé
 en privé ou mi-privé sans posséder l'assurance nécessaire.
-
 Hospitalisations
 extérieures
 
@@ -774,13 +764,10 @@ Les projets définitifs sont approuvés par le Gouvernement.
 
 Les dépenses nécessaires sont arrêtées par l'autorité compétente.
 
-4
-
-Toute nouvelle construction doit être conforme au plan sanitaire.
-
 13
 
 810.11
+4
 
 Travaux de
 construction et
@@ -794,6 +781,8 @@ correspondent à une nouvelle construction.
 Couverture des
 frais
 d'investissement
+
+Toute nouvelle construction doit être conforme au plan sanitaire.
 
 L'équipement initial fait partie du crédit de construction.
 
@@ -819,7 +808,6 @@ b) lorsqu'il aliène tout ou partie des biens immobiliers ou des installations.
 
 La somme remboursable équivaut à la subvention versée, réduite de 4 %
 par année complète d'utilisation de la construction ou de l'installation.
-
 b) Prescription
 
 Art. 61 La créance de l'Etat, au titre de remboursement de la subvention, se
@@ -872,7 +860,6 @@ dépenses de fonctionnement affectées, le cas échéant, aux hôpitaux privés.
 
 L'Etat assume seul les dépenses d'investissement et de fonctionnement
 affectées aux hôpitaux publics et aux établissements médico-sociaux.24)
-
 3
 
 L'Etat et les communes versent des acomptes calculés sur la base des
@@ -955,6 +942,7 @@ Il est déterminé en fonction de la mission dévolue à l'Hôpital, de l'activi
 réelle des sites, des statistiques comparatives réalisées avec d'autres
 fournisseurs de soins et des possibilités de financement de l'Etat et des
 assurances sociales et privées.
+
 3
 
 L'enveloppe tient compte des ressources propres de l'Hôpital, en particulier
@@ -977,7 +965,6 @@ cafétéria, etc.).21)
 Ces exploitations annexes doivent être autofinancées, sous réserve de
 prestations sociales volontaires allouées au personnel, approuvées par le
 Département.
-
 f) Cas
 particuliers
 
@@ -1007,7 +994,6 @@ financement.
 L'Hôpital définit les règles qui déterminent la répartition de l'enveloppe
 budgétaire aux sites et aux autres unités qui lui sont rattachés, ainsi que
 l'affectation des montants non utilisés et le financement des dépassements.
-
 5
 
 Afin d'inciter les sites et les services hospitaliers qui lui sont rattachés à une
@@ -1045,6 +1031,7 @@ Art. 80 1 La construction et l'équipement des établissements médicosociaux21)
 Le taux de subventionnement varie de 25 % à 50 % en fonction de l'indice
 de ressources de la commune ou du syndicat de communes maître de
 l'ouvrage.27)
+
 3
 
 La subvention cantonale est accordée sous la forme d'une prise en charge
@@ -1053,12 +1040,12 @@ d'amortissements financiers.
 
 Ces amortissements financiers sont effectués sur l'emprunt équivalent au
 montant de la subvention cantonale.
-
 5
 
 Le montant de l'amortissement financier annuel, ainsi que les charges
 d'intérêt annuelles liées à ce mode de financement, sont imputés au Service
 de la santé.
+
 Charges
 d'investissement
 du maître de
@@ -1097,7 +1084,6 @@ formation aux professions de la santé sont pris en charge par l'Etat.
 
 Les frais découlant des conventions passées avec d'autres écoles ou
 cantons sont imputés au Service de la santé.
-
 SECTION 5 : Etablissements hospitaliers privés et sis hors du Canton
 Etablissements
 hospitaliers
@@ -1139,7 +1125,6 @@ décision.
 Il s'agit en particulier de prétentions fondées sur des rapports de travail régis
 par le droit public, de prétentions découlant de contrats de droit public et
 d'indemnités non contractuelles.
-
 3
 
 Pour le surplus, le Code de procédure administrative est applicable.
@@ -1151,8 +1136,9 @@ Pour le surplus, le Code de procédure administrative est applicable.
 Procédures
 spéciales
 
-Art. 89 Les voies de recours ouvertes en vertu de procédures spéciales,
-notamment en matière d'assurances sociales, demeurent réservées.
+Art. 8928) Demeurent réservées les voies de droit ouvertes en vertu de
+procédures spéciales, notamment en matière d'assurances sociales ou de
+droits des patients.
 CHAPITRE II : Procédure civile
 
 Litiges
@@ -1176,8 +1162,8 @@ pénale16).
 Les établissements hospitaliers publics lésés par des actes illicites sont
 habilités à porter plainte et à se constituer partie civile dans les procédures
 pénales consécutives à de tels actes.
-
 TITRE SIXIEME : Dispositions transitoires et finales
+
 CHAPITRE PREMIER : Transfert des syndicats de communes
 hospitaliers au Centre
 Transfert des
@@ -1238,7 +1224,6 @@ acquisitions réalisées avant la dissolution des syndicats hospitaliers sont
 financées selon l'ancien droit (Etat : 70 %, communes : 30 %), celles réalisées
 après la dissolution des syndicats hospitaliers selon la nouvelle répartition
 décidée (art. 67), sous réserve de l'article 99.
-
 Dettes des
 communes
 
@@ -1307,13 +1292,13 @@ CHAPITRE IV : Abrogations
 Abrogations
 
 Art. 102 Sont abrogés, sous réserve de l'article 99 :
-− la loi du 26 octobre 1978 sur les hôpitaux et les écoles préparant aux professions hospitalières;
+la loi du 26 octobre 1978 sur les hôpitaux et les écoles préparant aux professions hospitalières;
 22
 
 810.11
-− le décret du 30 juin 1988 sur les hôpitaux;
-− les articles 17 et 20, alinéa 2, du décret du 24 octobre 1985 relatif à l'organisation gérontologique cantonale17);
-− le décret du 30 juin 1983 relatif aux structures psychiatriques cantonales.
+le décret du 30 juin 1988 sur les hôpitaux;
+les articles 17 et 20, alinéa 2, du décret du 24 octobre 1985 relatif à l'organisation gérontologique cantonale17);
+le décret du 30 juin 1983 relatif aux structures psychiatriques cantonales.
 CHAPITRE V : Conseil de la santé publique
 Modification du
 droit en vigueur
@@ -1411,6 +1396,9 @@ RSJU 651
 27)
 Nouvelle teneur selon le ch. l de la loi du 20 octobre 2004, en vigueur depuis le 1er janvier
 2005
+28)
+Nouvelle teneur selon la section 2 de la loi du 20 décembre 2006 sur les droits des
+patients (RSJU 810.02), en vigueur depuis le 1er avril 2007
 2)
 
 24
