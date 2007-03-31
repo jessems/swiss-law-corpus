@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/747"
 title: "Ordonnance du 23 novembre 2005 concernant l'abattage d'animaux et le contrôle des viandes (OAbCV)"
 short: "OAbCV"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/747/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-747-20070101-fr-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/747/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-747-20070401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -613,9 +613,10 @@ pour les abats.
 2 Lors du processus de réfrigération, une ventilation adéquate doit être assurée afin
 
 d’empêcher toute condensation sur les viandes.
-3 Les carcasses d’animaux fraîchement abattus peuvent être transportées sans réfri-
+3 Les carcasses d’animaux fraîchement abattus peuvent être convoyées sans réfrigé-
 
-gération de l’abattoir jusqu’au lieu de transformation durant deux heures au maximum.13
+ration par le personnel de l’établissement pour transformations ultérieures durant
+deux heures au maximum.13
 Art. 19
 
 Traitements d’ordre chimique ou physique
@@ -657,7 +658,7 @@ l’enregistrement ininterrompu de la température dans les locaux de plus de
 200 m3 où sont entreposées des viandes réfrigérées ou surgelées.
 
 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4807, 2007 2269).
+(RO 2006 4807).
 RS 817.02
 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4807).
