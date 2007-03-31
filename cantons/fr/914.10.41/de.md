@@ -3,36 +3,32 @@ jurisdiction: "FR"
 number: "914.10.41"
 title: "Verordnung über die Sömmerungsbedingungen"
 lang: "de"
-version: "2006-04-01"
-source: "https://www.lexfind.ch/tolv/26422/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/26425/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5776"
 format: "pdf"
 ---
 
 914.10.41
 Verordnung
-vom 4. April 2006
+vom 27. März 2007
 
 über die Sömmerungsbedingungen
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Tierseuchengesetz des Bundes vom 1. Juli 1966 (TSG)
 und die dazugehörige Verordnung vom 27. Juni 1995 (TSV);
-gestützt auf das Gesetz vom 7. Februar 1996 über die örtlichen
-Landwirtschaftsverantwortlichen
-und
-das
-dazugehörige
-Ausführungsreglement vom 28. September 2004;
-gestützt auf die Empfehlungen des Bundesamtes für Veterinärwesen vom
-25. Januar 2006 zur Harmonisierung der Sömmerungsvorschriften der
-Kantone;
-gestützt auf die Weisungen des Bundesamtes für Veterinärwesen vom 5.
-Juni 2001 über die Kennzeichnung von Klauentieren;
 gestützt auf die Tierarzneimittelverordnung des Bundes vom 18. August
 2004 (TAMV);
 gestützt auf die Verordnung des Bundes vom 23. Juni 2004 über die
 Entsorgung von tierischen Nebenprodukten (VTNP);
+gestützt auf das Landwirtschaftsgesetz vom 3. Oktober 2006 (LandwG)
+und das dazugehörige Reglement vom 27. März 2007 (LandwR);
+gestützt auf die Weisungen des Bundesamtes für Veterinärwesen vom
+5. Juni 2001 über die Kennzeichnung von Klauentieren;
+gestützt auf die Empfehlungen des Bundesamtes für Veterinärwesen vom
+26. Januar 2007 über die Harmonisierung der kantonalen
+Sömmerungsvorschriften;
 gestützt auf die Stellungnahme des kantonalen Veterinäramtes;
 auf Antrag der Direktion der Institutionen und der Land- und
 Forstwirtschaft,
@@ -45,6 +41,7 @@ Allgemeine Massnahmen
 1 Alle Tiere, die zur Sömmerung auf Weiden oder Alpen des Kantons
 Freiburg gebracht werden, müssen gesund und frei von ansteckenden
 Seuchen sein.
+
 1
 
 Sömmerungsbedingungen – V
@@ -69,14 +66,13 @@ Kantonstierarzt.
 die Haltung, gelten auch während der Sömmerung.
 Art. 2
 Aufzeichnungspflicht für Tierarzneimittel
-1
 Gemäss
 der
 Tierarzneimittelverordnung
 (TAMV)
 gilt
 die
-Aufzeichnungspflicht für Tierarzneimittel, die bei den Nutztieren
+Aufzeichnungspflicht für fast alle Tierarzneimittel, die bei den Nutztieren
 angewendet werden (alle verschreibungspflichtigen Tierarzneimittel, alle
 Tierarzneimittel mit Absetzfristen, umgewidmete oder eingeführte
 Tierarzneimittel, nicht zulassungspflichtige, nach formula magistralis
@@ -102,6 +98,8 @@ h) der Name der abgabeberechtigten Person, die das Tierarzneimittel
 verschrieben, abgegeben oder verabreicht hat.
 2 Beziehen Nutztierhalterinnen oder -halter Medikamente auf Vorrat, so
 müssen sie mit dem Tierarzt eine Tierarzneimittelvereinbarung abschliessen.
+1
+
 2
 
 Sömmerungsbedingungen – V
@@ -138,12 +136,9 @@ Viehhalter, die Tiere auf ausserkantonalen Alpen und Weiden sömmern
 wollen, müssen sich selber nach den dort massgeblichen Bestimmungen
 erkundigen.
 Art. 5
-
 Weiden und Ställe
-
-1 Die Weiden müssen mit Zäunen versehen werden, die ein Ausbrechen der
-
-Tiere verunmöglichen.
+1 Die Weiden müssen mit Zäunen versehen werden, die ein Ausbrechen
+der Tiere verunmöglichen.
 2 Die Zäune müssen stets in Stand gehalten werden.
 3 Die Ställe müssen vor der Ankunft der Tiere gesäubert und desinfiziert
 werden.
@@ -176,16 +171,7 @@ keine verdächtigen Anzeichen von Krankheiten aufweisen.
 2
 Das Amt für Landwirtschaft entschädigt die örtlichen
 Landwirtschaftsverantwortlichen für die in Absatz 1 vorgesehenen
-Aufgaben nach Artikel 5 Abs. 1 Bst. d des Ausführungsreglements vom
-28.
-September
-2004
-zum
-Gesetz
-über
-die
-örtlichen
-Landwirtschaftsverantwortlichen.
+Aufgaben gemäss der Gesetzgebung in diesem Bereich.
 2. KAPITEL
 Tierverkehrskontrolle
 Art. 7
@@ -199,19 +185,18 @@ zugeteilt.
 2
 Jeder Sömmerungsbetrieb muss einen Verantwortlichen des
 Sömmerungsbetriebs bezeichnen, der Kontaktperson zur TVD AG ist.
-
-4
-
-Sömmerungsbedingungen – V
-
-914.10.41
-
 Art. 8
 
 Aufgaben des für den Sömmerungsbetrieb verantwortlichen
 Tierhalters
 Jeder Sömmerungsbetrieb muss einen verantwortlichen Tierhalter
 bezeichnen. Dieser hat folgende Aufgaben:
+4
+
+Sömmerungsbedingungen – V
+
+914.10.41
+
 a) Er muss am Tag der Auffuhr von den Tierhaltern die vorgeschriebenen
 Begleitdokumente, Tierlisten und Zeugnisse einziehen.
 b) Er muss ein Tierverzeichnis gemäss Artikel 8 der TSV erstellen. Das
@@ -245,22 +230,21 @@ anzukreuzen.
 Betriebes verstellt werden, müssen keine Begleitdokumente erstellt werden,
 sofern diese dabei nicht mit Klauentieren fremder Betriebe in Kontakt
 kommen.
+Art. 10
 
+Melden von Tierbewegungen an die TVD AG
+Markierung von neugeborenen Tieren
+1 In der Sömmerungsperiode 2007 müssen keine Tierbewegungen zum und
+vom Sömmerungsbetrieb an die Tierverkehrsdatenbank gemeldet werden.
 5
 
 Sömmerungsbedingungen – V
 
 914.10.41
 
-Art. 10
-
-Melden von Tierbewegungen an die TVD AG
-Markierung von neugeborenen Tieren
-1 In der Sömmerungsperiode 2006 müssen keine Tierbewegungen zum und
-vom Sömmerungsbetrieb an die Tierverkehrsdatenbank gemeldet werden.
 Als Sömmerungsbetriebe gelten Betriebe, die nur während der
 Sömmerungsperiode bewirtschaftet werden.
-2 Auch Tiere, die im Ausland gesömmert werden, müssen 2006 bei der
+2 Auch Tiere, die im Ausland gesömmert werden, müssen im 2007 bei der
 Tierverkehrsdatenbank nicht ab- und wieder angemeldet werden.
 3 Die Tierhalter müssen hingegen:
 a) die Klauentiere (Rinder, Schafe, Ziegen, Schweine), die während der
@@ -272,9 +256,8 @@ Schlachtungen oder Verenden der TVD AG melden.
 Schutzmassnahmen
 Art. 11
 Tiere der Rindergattung
-1 Die Schutzimpfung gegen den Rauschbrand (Milzbrand) ist für die Tiere
-der Rindergattung, die auf Weiden im Kanton gesömmert werden,
-fakultativ.
+1 Die Schutzimpfung gegen den Rauschbrand ist für die Tiere der
+Rindergattung, die auf Weiden im Kanton gesömmert werden, fakultativ.
 2 Die Impfung ist jedoch obligatorisch für die Tiere, die auf den folgenden
 Weiden gesömmert werden:
 a) Greyerzbezirk
@@ -290,16 +273,16 @@ Vacheresse;
 – Gruyères: Les Groins;
 – Haut-Intyamon: Fenil-Derrey, Tsuatsau-Dessous;
 – La Roche: Brunisholzena;
+– Villarvolard: La Guille;
+b) Sensebezirk
+– Plaffeien: Birchera, Oberer Krautboden, Mittlerer Krautboden,
+Unterer Krautboden, Blösch;
 6
 
 Sömmerungsbedingungen – V
 
 914.10.41
 
-– Villarvolard: La Guille;
-b) Sensebezirk
-– Plaffeien: Birchera, Oberer Krautboden, Mittlerer Krautboden,
-Unterer Krautboden, Blösch;
 – Plasselb: Bruch, Laupersbergli, Obere Klewena;
 c) Vivisbachbezirk
 – Châtel-Saint-Denis: Sciernes-à-Besson.
@@ -332,19 +315,12 @@ lange von der Herde abgesondert bleiben, bis die tierärztlichen
 Untersuchungen abgeschlossen sind. Das Alppersonal muss alle unter den
 gegebenen Umständen zumutbaren Vorsichtsmassnahmen gegen eine
 Weiterverbreitung treffen, insbesondere die Frucht und die Nachgeburt
-nach deren Untersuchung vorschriftsgemäss vergraben. Verunreinigte
-Gerätschaften müssen nach jedem Gebrauch gründlich gereinigt werden;
-auch das Tier selbst und dessen Standplatz müssen mehrmals gründlich
-gereinigt werden. Der Kontrolltierarzt überwacht die notwendigen
-Massnahmen, insbesondere die Laboruntersuchungen, die Vernichtung des
-Fötus und der Nachgeburt und die Desinfektion.
-
-7
-
-Sömmerungsbedingungen – V
-
-914.10.41
-
+nach deren Untersuchung vorschriftsgemäss entsorgen. Sie sorgen dafür,
+dass verunreinigte Gerätschaften nach jedem Gebrauch gründlich gereinigt
+werden; auch das Tier selbst und dessen Standplatz müssen mehrmals
+gründlich gereinigt werden. Der Kontrolltierarzt überwacht die
+notwendigen Massnahmen, insbesondere die Laboruntersuchungen, die
+Vernichtung des Fötus und der Nachgeburt und die Desinfektion.
 Art. 12
 Schafe
 1 Alle Schafe müssen vor der Sömmerung fachgerecht gegen Räude
@@ -352,6 +328,13 @@ behandelt werden. Die Behandlung wird vom behandelnden Tierarzt mit
 Unterschrift bestätigt. Die Bestätigung wird dem Begleitdokument
 beigelegt. Die Bäder werden vom kantonalen Veterinäramt in Charmey
 und in Zollhaus zu Lasten der Sanima organisiert. Das Alppersonal muss
+
+7
+
+Sömmerungsbedingungen – V
+
+914.10.41
+
 den geringsten Räudeverdacht (Juckreiz, Wollausfall) dem zuständigen
 Amtstierarzt melden; dieser nimmt eine Untersuchung vor.
 2 Es dürfen nur Tiere mit gesunden Klauen gesömmert werden. Werden
@@ -362,10 +345,10 @@ Herkunftsbestand zurückgewiesen.
 die klinische Anzeichen der infektiösen Augenentzündung aufweisen
 (stark gerötete Augen, eitrige Verklebungen, Augentrübungen). Den
 Schafen muss zudem eine tierärztliche Bescheinigung beigegeben werden,
-die bestätigt, dass die Tiere keine Anzeichen von Gämsblindheit
-aufweisen. Diese Bescheinigung darf frühestens fünfzehn Tage vor der
-Auffuhr ausgestellt werden. Nach Ausstellung der Bescheinigung ist jeder
-Kontakt mit infizierten Schafen untersagt.
+die bestätigt, dass die Tiere keine Anzeichen von infektiöser
+Augenentzündung aufweisen. Diese Bescheinigung darf frühestens
+fünfzehn Tage vor der Auffuhr ausgestellt werden. Nach Ausstellung der
+Bescheinigung ist jeder Kontakt mit infizierten Schafen untersagt.
 4 Jeder Abort ist dem Kontrolltierarzt zu melden, der die notwendigen
 Massnahmen
 trifft,
@@ -374,7 +357,7 @@ die
 Entnahmen
 für
 die
-Laboruntersuchungen anordnet.
+Laboruntersuchungen.
 Art. 13
 Ziegen
 1 Einzig Ziegen aus Beständen, die während drei aufeinander folgenden
@@ -382,27 +365,26 @@ Jahren amtlich als CAE-frei anerkannt wurden, dürfen gemeinsam
 gesömmert werden.
 2 Fehlgeburten müssen dem Kontrolltierarzt gemeldet werden, der die
 notwendigen Massnahmen trifft, insbesondere die Entnahmen für die
-Laboruntersuchungen anordnet.
+Laboruntersuchungen.
 4. KAPITEL
 Sömmerung im Ausland
 Art. 14
 Geltungsbereich
 Als Grenzweidegang gilt die Sömmerung von Tieren auf einem
 Gebietsstreifen von 10 km diesseits und jenseits der Grenze zwischen einem
-
-8
-
-Sömmerungsbedingungen – V
-
-914.10.41
-
-EU-Mitgliedstaat und der Schweiz. Die zuständigen Behörden können
+EU Mitgliedstaat und der Schweiz. Die zuständigen Behörden können
 ausnahmsweise einen breiteren Gebietsstreifen festlegen.
 Art. 15
 Massnahmen in der Schweiz vor Antritt der Sömmerung
 1 Die zur Sömmerung vorgesehenen Tiere müssen innerhalb von 48 Stunden
 vor Antritt des Grenzweidegangs am Herkunftsort vom Amtstierarzt
 untersucht werden. Der Amtstierarzt stellt ein Gesundheitszeugnis aus, das
+8
+
+Sömmerungsbedingungen – V
+
+914.10.41
+
 die Tiere an den Bestimmungsort begleitet. Für Tiere der Rindergattung ist
 dafür das in TRACES abgebildete Sömmerungszeugnis zu verwenden. Für
 andere Tiergattungen wurde bisher im Veterinärabkommen kein spezielles
@@ -426,16 +408,7 @@ e) Zulassungsnummer des Transportunternehmens (bei Transportstrecken
 f) Anschrift des Bestimmungsbetriebes inkl. Registriernummer des
 ausgeschiedenen Weideplatzes. Beim Grenzweidegang nach
 Deutschland ist dieses Feld nicht auszufüllen.
-
-9
-
-Sömmerungsbedingungen – V
-
-914.10.41
-
-2
-
-Zwischen dem Tierhalter und dem kantonalen Veterinäramt muss eine
+2 Zwischen dem Tierhalter und dem kantonalen Veterinäramt muss eine
 schriftliche Vereinbarung getroffen werden, in der sich der Tierhalter mit all
 den vorgesehenen Massnahmen sowie allen anderen auf lokaler Ebene des
 Bestimmungslandes eingeführten Maßnahmen einverstanden erklärt und sich
@@ -445,12 +418,18 @@ den ausländischen Behörden (rechtzeitige Meldung der Ankunft und der
 geplanten Rückkehr) festgehalten werden.
 3 Das kantonale Veterinäramt meldet den Veterinärbehörden des
 Nachbarlandes den Abgang der Tiere spätestens 24 Stunden vor Antritt des
-geplanten Grenzweideganges in Form einer TRACES – Meldung.
+geplanten Grenzweideganges in Form einer TRACES-Meldung.
 4 Die Tiere stehen während des gesamten Weideganges im Ausland unter
 zolltechnischer Kontrolle. Der Tierbesitzer muss sich beim Zoll über die
 entsprechenden Vorschriften und Abläufe orientieren.
 5 Bei der Ausfuhr erhebt der Zoll im Auftrag des Bundesamtes für
 Veterinärwesen die im bilateralen Abkommen vorgesehene Kontrollgebühr.
+9
+
+Sömmerungsbedingungen – V
+
+914.10.41
+
 Pro Sendung wird für jedes Tier eine Gebühr von 1.60 Franken erhoben,
 jedoch mindestens 16 Franken pro Sendung und maximal 160 Franken. Die
 ausländischen Behörden erheben zusätzlich eine Kontrollgebühr im gleichen
@@ -474,16 +453,10 @@ Sömmerungslandes aufzunehmen.
 innerhalb von 48 Stunden vor der Abreise die Tiere und stellt für die
 Rückkehr der Tiere aus dem Grenzweidgang eine Gesundheitsbescheinigung
 aus. Für Tiere der Rindergattung ist dafür das Sömmerungszeugnis gemäss
-TRACES zu verwenden. Der Tierhalter muss das verlangte Dokument
-
-10
-
-Sömmerungsbedingungen – V
-
-914.10.41
-
-rechtzeitig anfordern und die ausländischen Behörden rechtzeitig über die
-Rückkehr der Tiere in die Schweiz informieren.
+TRACES zu verwenden. Die Einforderung des entsprechenden Zeugnisses
+obliegt dem schweizerischen Tierhalter. Er ist dafür verantwortlich, die
+ausländischen Veterinärdienste rechtzeitig über die geplante Rückkehr zu
+informieren.
 4
 Die Gesundheitsbescheinigung für die vom Grenzweidegang
 zurückkehrenden Rinder muss folgende Angaben enthalten:
@@ -501,13 +474,20 @@ Stunden vor der Rückkehr in den Heimatbetrieb untersucht hat und
 dass sie frei von Anzeichen einer Infektionskrankheit sind;
 f) die Bestätigung des Amtstierarztes, dass die Sömmerungsweide nicht
 wegen einer Rinderkrankheit gesperrt werden musste oder während der
+
+10
+
+Sömmerungsbedingungen – V
+
+914.10.41
+
 Weidezeit ein Tuberkulose-, Brucellose- oder Leukosefall aufgetreten
 ist.
 5 Die zuständige Veterinärbehörde des Sömmerungslandes meldet die
 Rückkehr der Tiere spätestens 24 Stunden vor der Abreise dem kantonalen
 Veterinäramt in Form einer TRACES-Meldung. Der Halter der Tiere
-verpflichtet sich, die zuständige Veterinärbehörde über das Ende der
-Weidezeit zu unterrichten.
+verpflichtet sich, das Veterinäramt des Kantons Freiburg rechtzeitig über das
+Ende der Weidezeit zu unterrichten.
 Art. 17
 Massnahmen in der Schweiz nach der Rückkehr der Tiere
 Die Tiere und die von der ausländischen Behörde ausgestellte
@@ -520,13 +500,6 @@ Als Begleitdokument nach Artikel 12 TSV gilt für den Transport vom
 Herkunftsbetrieb an die Zollgrenze und von der Zollgrenze zurück zum
 Herkunftsbetrieb das amtstierärztliche Gesundheitszeugnis. Der Tierhalter
 muss daher kein Begleitdokument ausstellen.
-
-11
-
-Sömmerungsbedingungen – V
-
-914.10.41
-
 5. KAPITEL
 Straf- und Schlussbestimmungen
 Art. 19
@@ -541,12 +514,18 @@ Der Kantonstierarzt ist ermächtigt, im Notfall die Massnahmen zu
 ergreifen, die er für den Vollzug dieser Verordnung als nötig erachtet.
 Art. 21
 Aufhebung bisherigen Rechts
-Die Verordnung vom 18. Mai 2005 über die Bedingungen des
-Alpauftriebes (SGF 914.10.41) wird aufgehoben.
+Die Verordnung vom 4. April 2006 über die Sömmerungsbedingungen
+(SGF 914.10.41) wird aufgehoben.
+
+11
+
+Sömmerungsbedingungen – V
+
+914.10.41
+
 Art. 22
 Inkrafttreten
-1 Diese Verordnung wird rückwirkend auf den 1. April 2006 in Kraft
-gesetzt.
+1 Diese Verordnung tritt am 1. April 2007 in Kraft.
 2 Sie wird den Oberämtern, Tierärzten, dem Verantwortlichen des
 Sömmerungsgebiets, den für die Alpkreise zuständigen örtlichen
 Landwirtschaftsverantwortlichen,
