@@ -3,177 +3,136 @@ jurisdiction: "GR"
 number: "350.140"
 title: "Verordnung über das Strafregister und die Leumundszeugnisse"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/48221/it"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/48232/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9086"
 format: "pdf"
 ---
 
-350.140 Ordinanza sul casellario giudiziale e i certificati di buona condotta
+350.140
+
+Ordinanza sul casellario giudiziale e i certificati di
+buona condotta
 emanata dal Governo il 18 agosto 1992
-in base all'art. 359 lett. b) del codice penale (CP), 1 all'ordinanza del Consiglio federale sul casellario giudiziale del 21
-dicembre 1973 (OFCG) 2 e all'art. 227 cpv. 2 della legge sulla giustizia penale (LGP) 3
+1)visti l'art. 367 cpv. 5 del Codice penale 2), l'art. 14 dell'ordinanza del
+Consiglio federale sul casellario giudiziale del 29 settembre 2006 3) e l'art.
+227 cpv. 2 della legge sulla giustizia penale 4)
+
 I.
-Art.
 
 Casellario giudiziale
-1 4
 
-Tenuta del casellario, vigilanza
+Art. 1 5)
+1
+Ai sensi del diritto federale il servizio di coordinamento cantonale è di- Servizio di
+coordinamento
+retto dalla Polizia cantonale.
+cantonale
+2 6)
+Ad esso competono anche gli altri compiti secondo l'ordinanza del
+Consiglio federale sul casellario giudiziale.
 
-Il casellario giudiziale cantonale è parte integrante del casellario giudiziale svizzero. Esso viene tenuto dal Comando di
-polizia a norma dell'ordinanza del Consiglio federale sul casellario giudiziale (OFCG) 5 e comprende tutte le persone
-condannate dalle autorità del cantone nonché tutti i condannati attinenti del Cantone (art. 359 lett. b CP, art. 1 lett. b
-OFCG). Il Dipartimento esercita la vigilanza sul casellario giudiziale.
-Art.
+1) Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordi-
 
-2
+nanze governative alla legge sull'organizzazione giudiziaria art. 1, n. 4; AGS
+2007, FUC 1047; entrato in vigore il 1° apr. 2007
+2) RS 311.0
+3) RS 331
+4) CSC 350.000
+5) Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge sull'organizzazione giudiziaria art. 1, n. 4; AGS
+2007, FUC 1047; entrato in vigore il 1° apr. 2007
+6) Introduzione giusta ordinanza governativa sull'adeguamento e sull'abrogazione
+di ordinanze governative alla legge sull'organizzazione giudiziaria art. 1, n. 4;
+AGS 2007, FUC 1047; entrata in vigore il 1° apr. 2007
+1.7.2007
 
-Rilascio di informazioni
+1
 
-Oltre agli organi della giustizia penale giusta la LGP hanno diritto al rilascio di estratti del casellario giudiziale:
-a)
-
-le autorità cantonali amministrative aventi competenze penali, ad eccezione dell'Amministrazione cantonale delle
-imposte,
-
-b)
-
-l'Ufficio cantonale della circolazione a norma dell'articolo 15 capoverso 3 OFCG; 6
-
-c)
-
-gli uffici cantonali che devono rilasciare licenze per l'esercizio di una professione o di un'arte o mestiere,
-limitatamente al richiedente,
-
-d)
-
-le autorità tutorie;
-
-e)
-
-i comuni per il rilascio di certificati di buona condotta.
-
-Art.
-
-3
-
-Tasse
-
-La tassa di rilascio di un estratto del casellario giudiziale a privati e autorità nel caso di un processo civile oppure
-nell'interesse di un privato (art. 18 OFCG) 7 ammonta a 15 franchi. In caso di comprovata indigenza la tassa può essere
-condonata.
-Art.
-
-4 8
-
-Cancellazione di sentenze straniere
-
-Il Dipartimento è l'autorità competente a cancellare le sentenze di tribunali stranieri concernenti cittadini del Cantone (art.
-21 OFCG). 9
-Art.
-
-5
-
-Obbligo di comunicazione
-
-1 Le istanze cantonali comunicano le loro sentenze al funzionario del casellario giudiziale a norma dell'ordinanza del
-
-Governo sulla comunicazione scritta di sentenze penali.
-2 Per la comunicazione di sentenze allo scopo di iscriverle nel casellario giudiziale svizzero e cantonale devono essere
-
-usati i moduli ufficiali (art. 19 OFCG) 10 messi a disposizione dall'Ufficio centrale svizzero di polizia.
-3 Per la compilazione degli estratti delle sentenze per il casellario giudiziale sono competenti oltre al presidente del
-
-tribunale anche gli attuari del tribunale e i funzionari responsabili delle autorità amministrative con facoltà penali.
-II.
-Art.
-
-Certificati di buona condotta
-6
+350.140
 
 Competenza
 
-I comuni sono competenti per il rilascio di certificati di buona condotta alle persone residenti.
-Art.
-
-7
-
 Contenuto
-
-1 Il certificato di buona condotta può essere rilasciato solo sulla scorta di un estratto del casellario giudiziale richiesto al
-
-casellario centrale svizzero. In esso devono figurare le iscrizioni non cancellate che concernono la persona in parola
-oppure l'attestazione che non esistono iscrizioni del genere (art. 16 cpv. 3 e art. 17 cpv. 1 OFCG). 11
-2 I comuni devono chiedere al funzionario competente per il casellario giudiziale i moduli ufficiali necessari per ottenere
-
-un estratto del casellario.
-
-Art.
-
-8
 
 Tassa
 
-Le autorità comunali sono autorizzate a riscuotere una tassa di 25 franchi per il rilascio di un certificato di buona
-condotta. In questa somma sono comprese le tasse cantonali e federali.
-III.
-
-Disposizioni finali
+Ordinanza sul casellario giudiziale e i certificati di buona condotta
 
 Art.
 
-9
+2 1)
 
-Dichiarazione in vigore
+Art.
 
-La presente ordinanza entra in vigore il 1° settembre 1992. Essa sostituisce l'ordinanza del Governo sul casellario
-giudiziale, il controllo delle pene e i certificati di buona condotta dell'11 novembre 1974. 12
-Note finali
-1
+3 2)
 
-RS 311.0
+Art.
+
+4 3)
+
+Art.
+
+5 4)
+
+II.
+
+Certificati di buona condotta
+
+Art. 6
+I comuni sono competenti per il rilascio di certificati di buona condotta
+alle persone residenti.
+Art. 7
+1 5)
+Il certificato di buona condotta può essere rilasciato solo sulla scorta di
+di un estratto del casellario giudiziale. In esso devono figurare le iscrizioni
+non cancellate che concernono la persona in parola oppure l'attestazione
+che non esistono iscrizioni del genere.
+2
+… 6)
+Art. 8 7)
+Le autorità comunali sono autorizzate a riscuotere una tassa di 25 franchi
+per il rilascio di un certificato di buona condotta.
+1) Abrogazione giusta ordinanza governativa sull'adeguamento e sull'abrogazione
+
+di ordinanze governative alla legge sull'organizzazione giudiziaria art. 1, n. 4;
+AGS 2007, FUC 1047; entrata in vigore il 1° apr. 2007
+2) Abrogazione giusta ordinanza governativa sull'adeguamento e sull'abrogazione
+di ordinanze governative alla legge sull'organizzazione giudiziaria art. 1, n. 4;
+AGS 2007, FUC 1048; entrata in vigore il 1° apr. 2007
+3) Abrogazione giusta ordinanza governativa sull'adeguamento e sull'abrogazione
+di ordinanze governative alla legge sull'organizzazione giudiziaria art. 1, n. 4;
+AGS 2007, FUC 1048; entrata in vigore il 1° apr. 2007
+4) Abrogazione giusta ordinanza governativa sull'adeguamento e sull'abrogazione
+di ordinanze governative alla legge sull'organizzazione giudiziaria art. 1, n. 4;
+AGS 2007, FUC 1048; entrata in vigore il 1° apr. 2007
+5) Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di
+ordinanze governative alla legge sull'organizzazione giudiziaria art. 1, n. 4;
+AGS 2007, FUC 1048; entrato in vigore il 1° apr. 2007
+6) Abrogazione giusta ordinanza governativa sull'adeguamento e sull'abrogazione
+di ordinanze governative alla legge sull'organizzazione giudiziaria art. 1, n. 4;
+AGS 2007, FUC 1048; entrata in vigore il 1° apr. 2007
+7) Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge sull'organizzazione giudiziaria art. 1, n. 4; AGS
+2007, FUC 1048; entrato in vigore il 1° apr. 2007
 
 2
 
-RS 331
+1.7.2007
+
+Ordinanza sul casellario giudiziale e i certificati di buona condotta
+
+III.
+
+350.140
+
+Disposizioni finali
+
+Art. 9
+La presente ordinanza entra in vigore il 1° settembre 1992. Essa sostitui- Dichiarazione in
+sce l'ordinanza del Governo sul casellario giudiziale, il controllo delle pe- vigore
+ne e i certificati di buona condotta dell'11 novembre 1974 1).
+
+1) RC 1974, 630
+
+1.7.2007
 
 3
-
-CSC 350.000
-
-4
-
-Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4283; entrato in vigore il 1° gen. 2007
-
-5
-
-RS 331
-
-6
-
-RS 331
-
-7
-
-RS 331
-
-8
-
-Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4283; entrato in vigore il 1° gen. 2007
-
-9
-
-RS 331
-
-10
-
-RS 331
-
-11
-
-RS 331
-
-12
-
-RC 1974, 630
