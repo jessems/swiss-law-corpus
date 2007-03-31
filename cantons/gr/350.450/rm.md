@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.450"
 title: "Verordnung über die Unterbringung und Betreuung der Untersuchungsgefangenen"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/48013/rm"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/48021/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9041"
 format: "pdf"
 ---
@@ -13,9 +13,11 @@ format: "pdf"
 sa basond sin l'art. 185 da la lescha davart la procedura penala (PP) 1
 relaschada da la regenza ils 9 da december 1974
 I.
-Art.
 
 Lieu, subordinaziun ed administraziun da las praschuns d'inquisiziun
+
+Art.
+
 1 2
 
 1 Il chantun Grischun ha praschuns d'inquisiziun a Cuira, a Glion, a Tavau, a Tusaun, a Samedan ed a Scuol.
@@ -40,17 +42,20 @@ Art.
 las ulteriuras praschuns d'inquisiziun la polizia chantunala.
 1
 
-2 Per assister praschunieras d'inquisiziun ston vegnir engaschadas dunnas adattadas.
+2
+
+4 Per assister praschunieras d'inquisiziun ston vegnir engaschadas dunnas.
 
 II.
-Art.
 
 Urden da praschun
-5 4
+
+Art.
+
+5 5
 
 Cun resalva da las divergenzas numnadas qua sutvart èn las praschunieras ed ils praschuniers d'inquisiziun suttamess
-a l'urden da praschun dal stabiliment dal Sennhof 5 . L'urden da praschun sto vegnir approvà dal departament da giustia,
-segirezza e sanadad.
+a l'urden da praschun dal Sennhof 6 .
 Art.
 
 6
@@ -60,9 +65,9 @@ III.
 Art.
 
 Recepziun e relaschada da las praschunieras e dals praschuniers d'inquisiziun
-7
+7 7
 
-La recepziun dastga succeder mo sin basa d'ina disposiziun en il senn dals artitgels 72 ed 83 PP 6 .
+La recepziun dastga succeder mo sin basa d'ina disposiziun en il senn dals artitgels 72 ed 84e PP 8 .
 Art.
 
 8
@@ -86,23 +91,25 @@ Traffic cun il mund exteriur
 9
 
 1 A las praschunieras ed als praschuniers d'inquisiziun è da princip scumandà tut il traffic cun il mund exteriur.
-2 La posta che sorta e ch'entra sto vegnir controllada da l'inquisitura u da l'inquisitur. Per il traffic cun la defensura u cun il
+2
 
-defensur vala l'artitgel 85 alinea 5 litera a PP 7 .
+9 La posta che sorta e ch'entra sto vegnir controllada da l'inquisitura u da l'inquisitur. Per il traffic cun la defensura u
+
+cun il defensur vala l'artitgel 85 alinea 5 PP 10 .
+
+10 11
 
 Art.
-
-10
 
 Las praschunieras ed ils praschuniers d'inquisiziun dastgan retschaiver visitas mo en cas motivads e cun la permissiun
 da l'inquisitura u da l'inquisitur; las visitas ston vegnir reducidas ad in minimum. Ellas ston succeder en preschientscha
 d'ina persuna da controlla (cun excepziun da spiritualas e da spirituals sco er da medias e da medis). Per la defensura u
-per il defensur vala l'artitgel 85 alinea 5 litera a PP 8 . Las uras da visita han lieu da glindesdi fin venderdi da las 08.30 fin
-las 11.00 e da las 14.30 fin las 17.00.
+per il defensur vala l'artitgel 85 alinea 5 PP 12 . Las uras da visita han lieu da glindesdi fin venderdi da las 08.30 fin las
+11.00 e da las 14.30 fin las 17.00.
 V.
 
 Facilitaziuns da l'arrest
-11 9
+11 13
 
 Art.
 
@@ -130,7 +137,7 @@ praschuns d'inquisiziun sto la polizia chantunala procurar per in'alimentaziun s
 2 Cunter in pajament anticipà statti dentant liber a las praschunieras ed als praschuniers da retrair l'alimentaziun sin
 
 agens custs d'ordaifer.
-3 ... 10
+3 ... 14
 
 Art.
 
@@ -146,16 +153,16 @@ d'inquisiziun stoppia eventualmain vegnir transferì en in ospital u en ina clin
 dents na vegnan betg fatgs durant l'arrest d'inquisiziun, auter ch'en cas d'urgenza.
 Art.
 
-15 11
+15 15
 
 Art.
 
-16 12
+16 16
 
 Las praschunieras ed ils praschuniers d'inquisiziun survegnan mintga di la pussaivladad da sa trategnair en il liber.
 Art.
 
-17 13
+17 17
 
 Art.
 
@@ -204,10 +211,11 @@ Art.
 
 l'incumbensa da collocar e d'assister las praschunieras ed ils praschuniers d'inquisiziun ston vegnir inoltrads en scrit e
 ston vegnir tractads da l'inquisitura cumpetenta u da l'inquisitur cumpetent.
-2 La procuratura publica u il procuratur public decida davart recurs cunter disposiziuns da las inquisituras e dals
+2
 
-inquisiturs (art. 137 PP 14 ).
-3 ... 15
+18 Il recurs sa drizza tenor ils artitgels 137 e 138 PP 19 .
+
+3 ... 20
 
 VIII.
 
@@ -215,7 +223,7 @@ Differentas disposiziuns
 
 Art.
 
-21 16
+21 21
 
 Ils custs da l'arrest d'inquisiziun vegnan mess a quint da la procura publica. Per il di da dimora vala l'import che vegn fixà
 dal departament da giustia, segirezza e sanadad; in di cumenzà vegn quintà dal tuttafatg. Il departament da giustia,
@@ -226,7 +234,7 @@ Art.
 22
 
 Questa ordinaziun entra en vigur il 1. da schaner 1975. Ella remplazza l'ordinaziun dals 21 da november 1958 davart la
-collocaziun e la tgira dals praschuniers d'inquisiziun 17 .
+collocaziun e la tgira dals praschuniers d'inquisiziun 22 .
 annotaziun finala
 1
 
@@ -242,19 +250,22 @@ versiun tenor CR dals 27 da favrer 2001
 
 4
 
-versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4284; entrà en vigur il 1. da schaner 2007
+versiun tenor l'art. 1 cifra 7 da l'ordinaziun da la regenza davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza a la
+lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1052; entrà en vigur il 1. d'avrigl 2007
 
 5
 
-betg cuntegnì en il DG
+versiun tenor l'art. 1 cifra 7 da l'ordinaziun da la regenza davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza a la
+lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1052; entrà en vigur il 1. d'avrigl 2007
 
 6
 
-DG 350.000
+betg cuntegnì en il DG
 
 7
 
-DG 350.000
+versiun tenor l'art. 1 cifra 7 da l'ordinaziun da la regenza davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza a la
+lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1052; entrà en vigur il 1. d'avrigl 2007
 
 8
 
@@ -262,36 +273,59 @@ DG 350.000
 
 9
 
-versiun tenor CR dals 27 da favrer 2001
+versiun tenor l'art. 1 cifra 7 da l'ordinaziun da la regenza davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza a la
+lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1052; entrà en vigur il 1. d'avrigl 2007
 
 10
 
-abolì tenor CR dals 27 da favrer 2001
+DG 350.000
 
 11
 
-abolì tenor CR dals 27 da favrer 2001
+versiun tenor l'art. 1 cifra 7 da l'ordinaziun da la regenza davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza a
+la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1052; entrà en vigur il 1. d'avrigl 2007
 
 12
 
-versiun tenor CR dals 27 da favrer 2001
+DG 350.000
 
 13
 
-abolì tenor CR dals 27 da favrer 2001
+versiun tenor CR dals 27 da favrer 2001
 
 14
 
-DG 350.000
+abolì tenor CR dals 27 da favrer 2001
 
 15
 
-versiun tenor CR dals 27 da favrer 2001
+abolì tenor CR dals 27 da favrer 2001
 
 16
 
-versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4285; entrà en vigur il 1. da schaner 2007
+versiun tenor CR dals 27 da favrer 2001
 
 17
+
+abolì tenor CR dals 27 da favrer 2001
+
+18
+
+versiun tenor l'art. 1 cifra 7 da l'ordinaziun da la regenza davart l'adattaziun e l'aboliziun d'ordinaziuns da la regenza a
+la lescha davart la giurisdicziun administrativa; CUL 2007, FUC 1052; entrà en vigur il 1. d'avrigl 2007
+
+19
+
+DG 350.000
+
+20
+
+abolì tenor CR dals 27 da favrer 2001
+
+21
+
+versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4285; entrà en vigur il 1. da schaner 2007
+
+22
 
 CUL 1958, 187
