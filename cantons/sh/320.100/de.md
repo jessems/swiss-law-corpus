@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "320.100"
 title: "Strafprozessordnung für den Kanton Schaffhausen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/73251/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/73252/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14486"
 format: "pdf"
 ---
@@ -784,9 +784,9 @@ Zuständigkeit bei Verbrechen und Vergehen 34)
 2 Es übt die ihm zustehende Strafgerichtsbarkeit aus 6)
 
 a) durch Strafkammern, bestehend aus drei Richtern, sofern nicht der Einzelrichter zuständig ist,
-b) durch Einzelrichter, wenn nach den Umständen eine Freiheitsstrafe von höchstens sechs Monaten, eine Geldstrafe von höchstens 180
-Tagessätzen oder gemeinnützige Arbeit und keine freiheitsentziehende Massnahme gemäss Art. 59–61 und 64 StGB in Frage steht.
-Ausgenommen sind Tötungsdelikte. 47)
+b) durch Einzelrichter, wenn nach den Umständen eine Busse, eine Freiheitsstrafe von höchstens 12 Monaten, eine Geldstrafe von höchstens
+360 Tagessätzen oder gemeinnützige Arbeit und keine freiheitsentziehende Massnahme gemäss Art. 59 - 61 StGB in Frage steht.
+Ausgenommen sind Tötungsdelikte. 51)
 3 Werden mehrere demselben Angeklagten zur Last gelegte oder sonstwie in Zusammenhang stehende Strafsachen gemeinsam verfolgt und
 
 beurteilt, so bestimmt sich die sachliche Zuständigkeit nach dem schwersten Fall.
@@ -2875,8 +2875,8 @@ Voraus-setzungen
 Polizei den Tatbestand in hinreichender Weise festgestellt und dem Beschuldigten einen entsprechenden Vorhalt gemacht hat.
 2 Eine Strafverfügung kann ferner erlassen werden, wenn bei einem der Beurteilungskompetenz des Einzelrichters unterliegenden Vergehen
 
-lediglich eine Geldstrafe angemessen erscheint, sofern der Beschuldigte den wesentlichen Sachverhalt zu Protokoll anerkannt und auf eine
-untersuchungsrichterliche Anhörung ausdrücklich verzichtet hat. 47)
+lediglich eine Geldstrafe bis 180 Tagessätzen angemessen erscheint, sofern der Beschuldigte den wesentlichen Sachverhalt zu Protokoll
+anerkannt und auf eine untersuchungsrichterliche Anhörung ausdrücklich verzichtet hat. 51)
 3 Mit der Strafverfügung kann Einziehung nach Art. 69–72 StGB verbunden werden. 47)
 
 Art. 236
@@ -2943,9 +2943,11 @@ zur Abklärung nicht genügt.
 B. Strafbefehlsverfahren
 Art. 241
 Anwendungs-bereich
-1 Die zuständige Untersuchungsbehörde erlässt einen Strafbefehl, wenn sie auf Grund der Untersuchungsergebnisse eine in die
+1 Die zuständige Untersuchungsbehörde erlässt einen Strafbefehl, wenn sie auf Grund der Untersuchungsergebnisse eine strafbare Handlung für
 
-Beurteilungszuständigkeit eines Einzelrichters fallende strafbare Handlung für eindeutig gegeben erachtet.
+eindeutig gegeben erachtet und eine Busse, eine Freiheitsstrafe von höchstens sechs Monaten, eine Geldstrafe von höchstens 180 Tagessätzen
+oder gemeinnützige Arbeit und keine freiheitsentziehende Massnahme gemäss Art. 59 - 61 StGB in Frage steht. Ausgenommen sind
+Tötungsdelikte. 51)
 2 Soweit Zivilansprüche vom Angeschuldigten anerkannt worden sind, ist dies im Strafbefehl vorzumerken; andernfalls werden sie auf den
 
 Zivilweg verwiesen.
@@ -2959,7 +2961,10 @@ möglichst genauer Bezeichnung von Ort und Zeit sowie des Geschädigten,
 c) die anwendbaren Gesetzesbestimmungen,
 d) den Entscheid über Schuld, Strafen und Nebenpunkte im Sinne von Art. 277 Abs. 2,
 e) die Belehrung über das Recht zur Einsprache und über die Rechtskraft,
-f) eine kurze Begründung.
+
+f)
+
+eine kurze Begründung.
 
 2 ... 36)
 
@@ -3031,8 +3036,8 @@ Allgemeines
 
 Art. 249
 Anwendungs-bereich
-1 Die Bestimmungen dieses Abschnittes gelten für das Hauptverfahren vor den Strafkammern des Kantonsgerichtes und sinngemäss für das
 
+1 Die Bestimmungen dieses Abschnittes gelten für das Hauptverfahren vor den Strafkammern des Kantonsgerichtes und sinngemäss für das
 Hauptverfahren vor den Einzelrichtern. 34)
 2 Vorbehalten bleiben die besonderen Vorschriften für das Privatstrafklageverfahren.
 
@@ -3104,6 +3109,7 @@ Bestimmung der Zuständigkeit
 1 Der Präsident weist die Strafsache einer Kammer oder dem Einzelrichter zu nach den Vorschriften von Art. 20 und 21 auf Grund der Anklage
 
 und der Anträge der Parteien.
+
 2 Ist er der Auffassung, dass der Fall die von der Staatsanwaltschaft vorgesehene Beurteilungsbefugnis des Einzelrichters übersteigt, so weist er
 
 die Sache einer Strafkammer zu. Eine Rückweisung findet nicht statt.
@@ -3169,6 +3175,7 @@ den Vertreter der Anklage zum persönlichen Erscheinen verpflichten.
 Art. 263
 Privat- und Zivilkläger
 1 Dem Privat- und Zivilkläger ist Gelegenheit zu geben, an der Hauptverhandlung teilzunehmen, wenn er dies rechtzeitig verlangt hat.
+
 2 Der Vorsitzende bestimmt, ob einem Privat- oder Zivilkläger, der als Zeuge oder als Auskunftsperson einvernommen werden soll, die
 
 Anwesenheit gestattet ist.
@@ -3238,6 +3245,7 @@ Unmittelbarkeit
 1 Das Gericht hat Personen, deren Aussagen für das Urteil im Schuld- oder Strafpunkt von erheblicher Bedeutung sein können, im Rahmen der
 
 Hauptverhandlung einzuvernehmen. Vorbehalten bleiben die Bestimmungen von Art. 122 und 131 Abs. 2.
+
 2 Soweit diese Aussagen bereits nach den Vorschriften dieses Gesetzes zu den Akten erhoben worden sind, kann von der Einvernahme
 
 abgesehen werden,
@@ -3303,8 +3311,8 @@ Urteilsbildung
 
 Gericht sein Urteil im Schuld- oder Strafpunkt nicht auf die Protokolle einer früheren Einvernahme der einzuvernehmenden Person abstützen.
 Art. 276
-Gegenstand des Urteils
 
+Gegenstand des Urteils
 1 Gegenstand des Urteils ist die in der Anklageschrift umschriebene Tat. Das Gericht ist an die rechtliche Beurteilung, welche der
 
 Anklageschrift zugrunde liegt, nicht gebunden.
@@ -3472,9 +3480,9 @@ Verfahren bei unbekannter Täterschaft
 Einzelrichter 34) schriftlich ein Verfahren zur Ermittlung der Täterschaft beantragen. Der Einzelrichter 34) kann bei der Durchführung dieses
 
 Verfahrens die Hilfe der Polizei beanspruchen.
-2 Ist nach Abschluss des Verfahrens der Beschuldigte ermittelt, so setzt der Einzelrichter 34)javascript:MyDocumentNote()dem Antragsteller Frist
-zur Anrufung des Friedensrichters.
+2 Ist nach Abschluss des Verfahrens der Beschuldigte ermittelt, so setzt der Einzelrichter 34) dem Antragsteller Frist zur Anrufung des
 
+Friedensrichters.
 Art. 292
 Sühne-verhandlung
 1 Der Friedensrichter führt eine Sühneverhandlung durch, für welche sinngemäss die Vorschriften der Zivilprozessordnung 12) gelten.
@@ -4809,3 +4817,5 @@ S. 1675).
 (Amtsblatt 2006, S. 913, S. 1545).
 50) Fassung gemäss G vom 3. Juli 2006, in Kraft getreten am 1. Januar 2007
 (Amtsblatt 2006, S. 923, S. 1547).
+51) Fassung gemäss G vom 18. Dezember 2006, in Kraft getreten am 1. April
+2007 (Amtsblatt 2007, S. 503).
