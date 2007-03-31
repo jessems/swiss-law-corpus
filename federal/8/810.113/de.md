@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/556"
 title: "Verordnung vom 4. Dezember 2000 über die nationale Ethikkommission im Bereich der Humanmedizin (VNEK)"
 short: "VNEK"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/556/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-556-20010101-de-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/556/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-556-20070401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ Verordnung
 über die nationale Ethikkommission im Bereich
 der Humanmedizin
 
-814.903
+810.113
 
 (VNEK)
-vom 4. Dezember 2000 (Stand am 28. Dezember 2000)
+vom 4. Dezember 2000 (Stand am 1. April 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 28 des Fortpflanzungsmedizingesetzes vom 18. Dezember 19981
@@ -45,7 +45,8 @@ sie erarbeitet Empfehlungen für die medizinische Praxis;
 
 c.
 
-sie macht auf Lücken und gegebenenfalls auf Vollzugsprobleme in den Gesetzgebungen des Bundes und der Kantone aufmerksam;
+sie macht auf Lücken und gegebenenfalls auf Vollzugsprobleme in den
+Gesetzgebungen des Bundes und der Kantone aufmerksam;
 
 d.
 
@@ -65,21 +66,22 @@ Zusammenarbeit
 1 Die Kommission arbeitet nach Bedarf mit anderen Ethikkommissionen, Amtsstel-
 
 len, Organisationen und Privatpersonen zusammen.
+
+AS 2000 3079
+1
+SR 810.11
+
+1
+
+810.113
+
+Medizin und Menschenwürde
+
 2 Sie arbeitet besonders eng zusammen mit:
 
 a.
 
 der eidgenössischen Fachkommission für biologische Sicherheit;
-
-AS 2000 3079
-1
-SR 814.90
-
-1
-
-814.903
-
-Schutz des ökologischen Gleichgewichts
 
 b.
 
@@ -87,8 +89,9 @@ der Eidgenössischen Ethikkommission für die Gentechnik im ausserhumanen Bereic
 
 c.
 
-der eidgenössischen Kommission für Grundsatzfragen der Krankenversicherung.
+der eidgenössischen Kommission für Grundsatzfragen der Krankenversicherung;
 
+d.2 der Expertenkommission für genetische Untersuchungen beim Menschen.
 Art. 3
 
 Jahresbericht
@@ -107,7 +110,7 @@ Art. 5
 
 Anzahl der Mitglieder
 
-Die Kommission besteht aus 18 - 25 Mitgliedern.
+Die Kommission besteht aus 18–25 Mitgliedern.
 Art. 6
 
 Zusammensetzung
@@ -131,9 +134,21 @@ Sozialwissenschaften, Wirtschaftswissenschaften).
 
 2 In der Kommission sollen unterschiedliche ethische Ansätze vertreten sein.
 3 Die Kommission ist nach Geschlecht, Sprachen und Altersgruppen ausgewogen
+
 zusammenzusetzen.
 
+2
+
+2
+
+Eingefügt durch Art. 37 Ziff. 1 der V vom 14. Febr. 2007 über genetische
+Untersuchungen beim Menschen, in Kraft seit 1. April 2007 (SR 810.122.1).
+
+Nationale Ethikkommission im Bereich der Humanmedizin
+
 Art. 7
+
+810.113
 
 Wahl und Amtszeit
 
@@ -141,12 +156,6 @@ Wahl und Amtszeit
 
 glieder der Kommission für eine Amtsdauer von vier Jahren.
 2 Die Amtszeit ist auf insgesamt zwölf Jahre beschränkt.
-
-2
-
-Nationale Ethikkommission im Bereich der Humanmedizin
-
-814.903
 
 3. Abschnitt: Organisation
 Art. 8
@@ -180,9 +189,9 @@ Veröffentlichungen
 1 Die Kommission kann die Ergebnisse ihrer Tätigkeit selbständig veröffentlichen,
 
 sofern sie nicht im Rahmen eines Auftragsverhältnisses erarbeitet worden sind.
-2
+2 Können
 
-Können sich die Kommissionsmitglieder in wichtigen Fragen nicht auf eine
+sich die Kommissionsmitglieder in wichtigen Fragen nicht auf eine
 gemeinsame Stellungnahme einigen, so kann die Kommission die unterschiedlichen
 Meinungen samt deren Begründung aufführen und das Stimmenverhältnis angeben.
 Art. 12
@@ -199,12 +208,11 @@ und die Herstellung von Mikrofilmen.
 3 Die Urheberin oder der Urheber des Werkes hat nur Anspruch auf eine zusätzliche
 
 Entschädigung, wenn das Werk kommerziell verwertet wird.
-
 3
 
-814.903
+810.113
 
-Schutz des ökologischen Gleichgewichts
+Medizin und Menschenwürde
 
 4. Abschnitt: Sekretariat
 Art. 13
@@ -220,17 +228,20 @@ insbesondere bei der Durchführung öffentlicher Veranstaltungen und der Informa
 
 5. Abschnitt: Entschädigung
 Art. 14
-1
+1 Die
 
-Die Finanzierung der Kommissionstätigkeiten wird durch das Eidgenössische
+Finanzierung der Kommissionstätigkeiten wird durch das Eidgenössische
 Departement des Innern sichergestellt.
-2 Die Mitglieder der Kommission und die weiteren Personen werden nach der Verordnung vom 12. Dezember 19962 über die Taggelder und Vergütungen der Mitglieder ausserparlamentarischer Kommissionen entschädigt.
+
+2 Die Mitglieder der Kommission und die weiteren Personen werden nach der Ver-
+
+ordnung vom 12. Dezember 19963 über die Taggelder und Vergütungen der Mitglieder ausserparlamentarischer Kommissionen entschädigt.
 
 6. Abschnitt: Inkrafttreten
 Art. 15
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 
-2
+3
 
 4
 
