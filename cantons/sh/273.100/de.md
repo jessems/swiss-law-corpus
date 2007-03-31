@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "273.100"
 title: "Zivilprozessordnung für den Kanton Schaffhausen"
 lang: "de"
-version: "2007-02-01"
-source: "https://www.lexfind.ch/tolv/73678/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/73680/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14585"
 format: "pdf"
 ---
@@ -315,7 +315,7 @@ wenn sie mit einer Partei besonders befreundet oder wenn sie mit ihr verfeindet 
 wenn zwischen ihr und einer Partei Abhängigkeit besteht (Angestellte, Dienstboten usw.).
 
 Art. 14
-Ablehnungs und Ausstands gesuch
+Ablehnungs- und Ausstands gesuch
 
 Das Ablehnungs- und Ausstandsgesuch kann in jedem Zeitpunkt des Verfahrens gestellt werden; den Gesuchsteller treffen Ordnungsbusse und
 Entschädigungspflicht, wenn durch schuldhafte Versäumnis des Gesuches eine Tagfahrt vereitelt wird.
@@ -499,7 +499,7 @@ daraus keine Benachteiligung erwächst.
 3 Die Rückgabe ist zu bescheinigen.
 
 Art. 39
-Akteneinsicht und hinausgabe
+Akteneinsicht und -hinausgabe
 
 Die Prozessakten stehen den Parteien und deren Vertretern auf der Gerichtskanzlei zur Einsicht offen. Den Parteianwälten können sie auch für
 einige Zeit übergeben werden.
@@ -637,7 +637,7 @@ Art. 58 65)
 Art. 59 65)
 Art. 60 65)
 Art. 61
-Gerichtsstand des Kantons und öffentlichrechtlicher Körperschaften 63)
+Gerichtsstand des Kantons und öffentlichrecht-licher Körperschaften 63)
 1 Klagen gegen den Kanton sind am Sitz der Regierung anzubringen.
 2 Für zivilrechtliche Klagen gegen juristische Personen des kantonalen öffentlichen Rechts ist das Bundesgesetz über den Gerichtsstand in
 Zivilsachen sinngemäss anwendbar. 64)
@@ -645,7 +645,7 @@ Zivilsachen sinngemäss anwendbar. 64)
 Art. 62 12)
 Art. 63 12)
 Art. 64 13)
-Gerichtsstand des Betreibungs ortes 63)
+Gerichtsstand des Betreibungs- ortes 63)
 
 Am Betreibungsort sind anzubringen:
 1. Gesuche um Rechtsöffnung nach Art. 84 SchKG;
@@ -665,6 +665,8 @@ Gerichtsstand des Konkursortes 63)
 
 Klagen nach Art. 242, 250 und 251 SchKG betreffend die Geltendmachung von Eigentumsansprüchen gegenüber der Konkursmasse und die
 Anfechtung des Kollokationsplanes im Konkurse sind am Konkursort anzubringen.
+1/2007
+
 Art. 66 13)
 Gerichtsstand des Arrestortes 63)
 1 Klagen nach Art. 273 SchKG betreffend Schadenersatz aus ungerechtfertigtem Arrest können am Arrestort erhoben werden.
@@ -697,7 +699,7 @@ Art. 73a 58)
 Zuständigkeit
 des Kantonsgerichtes
 a) Kammern
-1 Die Kammern des Kantonsgerichtes beurteilen erstinstanzlich:
+1 Die Kammern des Kantonsgerichtes beurteilen erstinstanzlich die Streitigkeiten mit einem Streitwert von über 30'000 Fr. 74)
 
 a) Streitigkeiten mit einem Streitwert von über 20’000 Fr.;
 b) familienrechtliche Prozesse, soweit nicht der Einzelrichter zuständig ist. 61)
@@ -706,20 +708,14 @@ Art. 73b 58)
 b) Einzelrichter
 1 Die Einzelrichter beurteilen endgültig:
 
-a) Streitigkeiten im ordentlichen und beschleunigten Verfahren mit einem Streitwert bis zu 8’000 Fr.;
+a) Streitigkeiten im ordentlichen und beschleunigten Verfahren mit einem Streitwert bis zu 12'000 Fr.; 74)
 b) Streitigkeiten im summarischen Verfahren, soweit nicht der Rekurs gegen den Entscheid zulässig ist.
 2 Sie beurteilen erstinstanzlich:
 
-a)
-b)
-c)
-d)
-
-Streitigkeiten im ordentlichen und beschleunigten Verfahren mit einem Streitwert von über 8’000 Fr. bis zu 20’000 Fr.;
-Ehescheidungen und Ehetrennungen auf gemeinsames Begehren mit umfassender Einigung; 59)
-Streitigkeiten im summarischen Verfahren, soweit der Rekurs gegen den Entscheid zulässig ist; 61)
-ihnen zugewiesene Fälle der nichtstreitigen Gerichtsbarkeit. 61)
-
+a) Streitigkeiten im ordentlichen und beschleunigten Verfahren mit einem Streitwert von über 12'000 Fr. bis zu 30'000 Fr.; 74)
+b) familienrechtliche Prozesse; 74)
+c) Streitigkeiten im summarischen Verfahren, soweit der Rekurs gegen den Entscheid zulässig ist; 61)
+d) ihnen zugewiesene Fälle der nichtstreitigen Gerichtsbarkeit. 61)
 Art. 73c 58)
 Zuständigkeit des Obergerichtes
 
@@ -1136,7 +1132,8 @@ Ausnahmen
 Keine Sicherheitsleistungen werden auferlegt:
 1. im Verfahren vor Friedensrichter;
 2. im Eheschutzverfahren und im Verfahren zum Schutz der eingetragenen Partnerschaft; 70)
-3. bei Streitigkeiten aus dem Arbeitsverhältnis, der Anfechtung des Miet- und Pachtzinses, der Kündigung sowie der Erstreckung des Mietund Pachtverhältnisses von Wohn- und Geschäftsräumen;
+3. bei Streitigkeiten aus dem Arbeitsverhältnis nach Art. 343 Abs. 2 OR, der Anfechtung des Miet- und Pachtzinses, der Kündigung sowie der
+Erstreckung des Miet- und Pachtverhältnisses von Wohn- und Geschäftsräumen; 74)
 4. bei Streitigkeiten betreffend Gegendarstellung (Art. 28 g ff. ZGB).
 Art. 125
 Vorschusspflicht
@@ -2214,7 +2211,10 @@ unter Vorbehalt anderer Regelung das Obergericht zuständig.
 
 Familienrechtliche Verfahren 61)
 
-Art. 268 3)
+Art. 268 74)
+Zuständigkeit
+
+Der Einzelrichter entscheidet in familienrechtlichen Angelegenheiten sowie über die Änderung oder Ergänzung solcher Entscheide.
 Art. 268a 2)
 Androhung mit Fristansetzung zur Klageantwort
 
@@ -2240,22 +2240,9 @@ Zweiter Vermittlungsversuch
 2 ... 19)
 3 ... 32)
 
-Art. 270a 61)
+Art. 270a 75)
 Ehescheidung und Ehetrennung
-1 Der Einzelrichter behandelt Ehescheidungen oder Ehetrennungen auf gemeinsames Begehren.
-2 Er entscheidet über gemeinsame Begehren mit umfassender Einigung.
-3 Ergibt sich nach der Anhörung oder nach Ablauf der Bedenkfrist, dass die Voraussetzungen für eine Scheidung oder Trennung auf
 
-gemeinsames Begehren nicht erfüllt sind, so entscheidet der Einzelrichter hierüber und setzt den Ehegatten Frist an, um zu erklären, ob einer von
-ihnen das Scheidungs- oder Trennungsbegehren durch eine Klage ersetzen will. Ein Klageverfahren wird gegebenenfalls ohne Sühneverfahren
-direkt im Hauptverfahren weitergeführt. Der Einzelrichter kann dabei mitwirken.
-4 Steht nach Ablauf der Bedenkfrist fest, dass lediglich eine Teileinigung vorliegt, so überweist der Einzelrichter die Sache der Kammer zur
-
-weiteren Behandlung; er kann dabei mitwirken. Hierauf wird direkt zur Hauptverhandlung geladen. Ausnahmsweise kann stattdessen ein
-Schriftenwechsel durchgeführt werden.
-5 Stimmt der andere Ehegatte einer Klage auf Scheidung oder Trennung zu oder erhebt er eine Widerklage, so wird das Verfahren sinngemäss
-
-nach den Bestimmungen über die Scheidung oder Trennung auf gemeinsames Begehren von der Kammer oder vom Einzelrichter weitergeführt.
 Art. 271 61)
 Güterrechtliche Auseinandersetzung
 1 Mit dem Entscheid über Scheidung, Trennung oder Ungültigkeit der Ehe werden unter Vorbehalt des Bundesrechts auch die Folgen geregelt.
@@ -2295,7 +2282,6 @@ Verfahren bis zur Geburt eingestellt.
 ein.
 Art. 279 25)
 Parteibefragung
-
 1 In Abweichung von Art. 190 ist die persönliche Befragung einer Partei als Beweismittel über alle Tatsachen zulässig, die von Amtes wegen zu
 
 beachten sind.
@@ -2314,11 +2300,11 @@ Unterhalts- und Unterstützungsklagen 25)
 
 c)
 
-Art. 281 25)
+Art. 281 74)
 Zuständigkeit
 
-Über Unterhalts- und Unterstützungsklagen sowie über Klagen auf Änderung des Unterhaltsbeitrages entscheidet erstinstanzlich das
-Kantonsgericht ohne Rücksicht auf den Streitwert.
+Über Unterhalts- und Unterstützungsklagen sowie über Klagen auf Änderung des Unterhaltsbeitrages entscheidet erstinstanzlich der
+Einzelrichter des Kantonsgerichtes ohne Rücksicht auf den Streitwert.
 Art. 282 25)
 Verfahren
 1 Bei Streitigkeiten über die Unterhalts- und Unterstützungspflicht hat der Kläger beim Kantonsgericht ein Gesuch um Vorladung zu einem
@@ -2371,7 +2357,6 @@ c) aus landwirtschaftlicher Pacht, unter Vorbehalt von Ziff. 1 lit. e;
 d) wegen unlauteren Wettbewerbs 41).
 
 Art. 289 4)
-
 Verfahren, Grundsatz
 
 Prozesse im beschleunigten Verfahren sind besonders rasch und möglichst vorrangig zu behandeln.
@@ -2452,7 +2437,6 @@ Art. 291 58)
 Anweisung an Schuldner, Zahlungen an den gesetzlichen Vertreter des Kindes zu leisten;
 Art. 292 58)
 Sicherstellung des künftigen Unterhaltes;
-
 Art. 410
 Fristansetzung für die Genehmigung eines Rechtsgeschäftes des Bevormundeten durch den Vormund.
 Art. 507
@@ -2472,6 +2456,7 @@ Art. 760
 Anordnung von Sicherstellung bei der Nutzniessung.
 Art. 762
 Entziehung des Nutzniessungsgegenstandes bei Mangel von Sicherstellung oder bei widerrechtlichem Gebrauch der Sache.
+
 Art. 808–811: Sicherungsmassregeln bei Wertverminderung des Grundpfandes.
 Art. 839
 Sicherheitsleistung zur Verhütung der Eintragung eines Pfandrechtes von Handwerkern und Unternehmern.
@@ -2565,7 +2550,6 @@ Art. 383
 Art. 427
 
 Verordnung über das Handelsregister Art. 32 Abs. 2: Untersagung einer Eintragung ins Handelsregister.
-
 PartG 71)
 Art. 3 Abs. 2
 
@@ -2582,6 +2566,7 @@ Rechtsöffnungsbegehren.
 Art. 85
 Aufhebung oder Einstellung der Betreibung.
 Art. 83, 162, 170, 183: Aufnahme eines Güterverzeichnisses oder Anordnung vorsorglicher Massnahmen.
+
 Art. 166–169, 171–173a, 188/189, 190–192 und 309: Eröffnung des Konkurses.
 Art. 193, 196 Eröffnung der konkursamtlichen Liquidation einer ausgeschlagenen oder überschuldeten Erbschaft und Einstellung einer solchen
 Liquidation.
@@ -2644,7 +2629,6 @@ b)
 Das Befehlsverfahren
 
 Art. 297
-
 Zweck
 
 Das Befehlsverfahren dient im besonderen zur:
@@ -2656,6 +2640,7 @@ Anhängigmachung eines Rechtsstreites (vorsorgliche Massnahmen); 4)
 3. Erhaltung des tatsächlichen Zustandes gegen versuchte oder drohende unerlaubte Selbsthilfe oder sonstige eigenmächtige Eingriffe und
 Änderungen, namentlich zum Schutze des Besitzes;
 4. Wiedererlangung des verlorenen redlichen Besitzes;
+
 5. Geltendmachung von Begehren um Vorlegung von beweglichen Sachen.
 Art. 298
 Verfügungen
@@ -2713,7 +2698,6 @@ Stellung der Rechnung
 
 Ist die Rechnungstellungspflicht anerkannt oder richterlich festgestellt, so wird dem Beklagten eine angemessene Frist zur Stellung und
 Vorlegung einer vollständigen Rechnung unter der Androhung angesetzt, dass im Unterlassungsfalle die Rechnungstellung auf seine Kosten
-
 einem Dritten übertragen würde. Der Beklagte ist nötigenfalls anzuhalten, die Rechnungsbücher, Belege und dergleichen zuhanden des
 Sachverständigen vorzulegen und die nötigen Aufschlüsse zu erteilen.
 Art. 305
@@ -2725,6 +2709,7 @@ betrachtet würde.
 2 Bei einer auf Kosten des Rechnungspflichtigen gerichtlich hergestellten Rechnung hat jede Partei das Recht, zu verlangen, dass dem Gegner
 
 eine solche Frist angesetzt werde.
+
 Art. 306
 Anerkennung
 1 Verstreicht diese Frist unbenutzt, so ist die Rechnung als von dem, welchem die Frist gesetzt war, anerkannt zu erklären.
@@ -2785,7 +2770,6 @@ Begriff
 
 Das Verfahren in nichtstreitigen Rechtssachen umfasst das Verfahren der Gerichte bei der Begründung, Änderung oder Aufhebung von
 Privatrechten oder zur Erhebung und Feststellung eines Sachverhaltes auf einseitigen Antrag.
-
 Art. 313 65)
 Art. 314 60)
 Art. 315 61)
@@ -2793,6 +2777,7 @@ Verschollenerklärung
 
 Zuständig für die Verschollenerklärung ist der Einzelrichter des Kantonsgerichts.
 Art. 316
+
 Verfahren
 
 Das Verfahren ist schriftlich. Gesuche können mündlich anhängig gemacht werden. Kosten sind sicherzustellen. Im übrigen bestimmt das
@@ -2978,7 +2963,6 @@ Tatsachen oder Beweismittel veranlasst werden. 59)
 Art. 350
 Verhandlung
 1 Die Verhandlung über die Berufung ist mündlich.
-
 2 Dem Berufungskläger steht ein Vortrag zur rechtlichen Begründung der gestellten Anträge und der Aktenwürdigung und dem
 
 Berufungsbeklagten ein Vortrag zur Antwort zu. Wiederholungen rechtlicher und tatsächlicher Natur sind tunlichst zu vermeiden. Weitere
@@ -3053,6 +3037,7 @@ Inhalt der Rekursschrift
 2 Genügt die Rekursschrift diesen Anforderungen nicht, so wird dem Rekurrenten eine kurze Frist zur Behebung des Mangels angesetzt unter
 
 der Androhung, dass sonst darauf nicht eingetreten werde.
+
 3 Aus zureichenden Gründen kann die Rekursinstanz die Frist zur Ergänzung der Begründung einmal erstrecken.
 
 Art. 359
@@ -3116,10 +3101,7 @@ die Partei selbst das Verfahren genehmigt hat;
 ist, sofern der Partei hieraus ein Nachteil erwachsen ist;
 7. wenn einer Partie das rechtliche Gehör verweigert oder ein Berechtigter von der Führung seiner Sache ausgeschlossen worden ist;
 8. wenn das Gericht in den Akten liegende erhebliche Tatsachen ausser acht gelassen oder aktenwidrige tatsächliche Annahmen gemacht hat;
-
-9.
-
-wenn das Gericht einer Partei mehr oder anderes zugesprochen hat, als sie selbst verlangt hat, oder weniger, als die Gegenpartei anerkannt
+9. wenn das Gericht einer Partei mehr oder anderes zugesprochen hat, als sie selbst verlangt hat, oder weniger, als die Gegenpartei anerkannt
 hat;
 10. wenn der angefochtene Entscheid in materieller Beziehung mit einer klaren gesetzlichen Bestimmung unvereinbar ist.
 Art. 366 53)
@@ -3128,6 +3110,7 @@ Verfahren
 
 von der schriftlichen Mitteilung des angefochtenen Entscheides bzw. der Entdeckung des Nichtigkeitsgrundes an gerechnet, im Doppel beim
 Obergericht einzureichen.
+
 2 Nach Ablauf von 10 Jahren seit der Mitteilung des Entscheides ist die Beschwerde nicht mehr zulässig.
 
 Art. 367
@@ -3197,6 +3180,7 @@ Inhalt des Gesuches
 1. die genaue Bezeichnung der Revisionsgründe in tatsächlicher und rechtlicher Hinsicht unter Anführung der Beweismittel;
 2. den Nachweis, dass seit Entdeckung des Revisionsgrundes noch nicht 30 Tage verflossen sind;
 3. einen bestimmten Antrag, inwieweit das frühere Erkenntnis abzuändern oder aufzuheben ist.
+
 Das frühere Urteil ist beizulegen.
 2 Gesuche, die den Erfordernissen der Ziffern 1–3 nicht entsprechen, sind von der Hand zu weisen. Zur Beibringung von Beilagen ist
 
@@ -3297,7 +3281,7 @@ Achter Teil
 
 Die Vollstreckung
 Art. 390
-SchuldBetreibungs- und Konkursgesetz
+Schuld-Betreibungs- und Konkursgesetz
 
 Die Vollstreckung der rechtskräftig festgestellten Ansprüche auf Geldleistung oder Sicherheitsleistung erfolgt nach den bundesrechtlichen
 Vorschriften über Schuldbetreibung und Konkurs.
@@ -3317,7 +3301,6 @@ Wurde auf Teilung einer Sache oder auf Grenzscheidung erkannt, so bezeichnet der
 Partei je nach den Umständen einen oder mehrere Sachverständige, unter deren Leitung, nötigenfalls im Beisein des Richters, die Teilung oder
 die Ausmarkung nach Inhalt des Erkenntnisses vorgenommen wird.
 Art. 394
-
 Persönliche Leistung
 1 Ist jemand zu einer persönlichen Leistung verpflichtet, so setzt ihm der Einzelrichter 56) auf Verlangen eine möglichst kurze Frist zur
 
@@ -3326,6 +3309,7 @@ Erfüllung. Wird dem Befehl innerhalb der angesetzten Frist entweder gar nicht o
 2 Handelt es sich um Stellung einer Rechnung, so ist der Verpflichtete mit den geeigneten Mitteln anzuhalten, hierzu soviel als möglich
 
 behilflich zu sein.
+
 Art. 395
 Herausgabe beweglicher Sachen
 1 Zur Herausgabe beweglicher Sachen bestimmt der Einzelrichter 56) dem Pflichtigen auf Verlangen des Berechtigten eine kurze Frist. Läuft
@@ -3388,22 +3372,18 @@ Art. 2–11 des Einführungsgesetzes zum ZGB vom 27. Juni 1911;
 Art. 11, 17–21 und 23–31 des Gesetzes betreffend die Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs, vom 8. Juni
 1891,
 6. Beschluss des Obergerichts betreffend die Zuständigkeit für die Behandlung der Amortisationsbegehren und der Prozesse im beschleunigten
-
 Verfahren, vom 14. März 1930;
-das Gesetz über die Erhebung von Staatsgebühren und die Ausrichtung von Parteientschädigungen bei den Gerichten, vom 8. November
+7. das Gesetz über die Erhebung von Staatsgebühren und die Ausrichtung von Parteientschädigungen bei den Gerichten, vom 8. November
 1915;
 8. die Verordnung des Obergerichts über die Festsetzung des Streitwertes in Zivilfällen, vom 31. Mai 1929;
 9. die Verordnung des Obergerichts über den Schriftenwechsel, vom 15. November 1929;
 10. §§ 1–3 der Verordnung des Obergerichts und des Regierungsrates betreffend das Verfahren bei Vermögensausscheidungen zwischen
+
 Ehegatten, vom 14. März 1923;
 11. das Gesetz über die unentgeltliche Verbeiständung in Zivilprozessachen, vom 30. Dezember 1918;
 12. die Verordnung über die unentgeltliche Verbeiständung und Erlass von Prozesskosten in Haftpflichtprozessen Bedürftiger, vom 30.
 November 1887;
 13. §§ 8 und 9 der Verordnung des Regierungsrates betreffend den Vollzug des eidgenössischen Fabrikgesetzes, vom 24. März 1920.
-7.
-
-1/2005
-
 Fussnoten:
 Rechtsbuch 1964, Nr. 352
 1) Siehe Inhaltsverzeichnis AS und SR 0.274.
@@ -3418,8 +3398,8 @@ am 1. April 1992 (Amtsblatt 1991, S. 965; 1992, S. 221).
 6) Eingefügt durch G vom 21. August 1995, in Kraft getreten am 1. Januar
 1996 (Amtsblatt 1995, S. 1675).
 7) SHR 274.010.
-8) Fassung gemäss G vom 21. Juni 1976, in Kraft getreten am 1. Januar
-1977 (Amtsblatt 1976, S. 1593).
+8) Fassung gemäss G vom 21. Juni 1976, in Kraft getreten am 1. Januar 1977
+(Amtsblatt 1976, S. 1593).
 9) Fassung gemäss G vom 21. August 1995, in Kraft getreten am 1. Januar
 1996 (Amtsblatt 1995, S. 1675).
 10) Siehe Inhaltsverzeichnis AS und SR 0.275.
@@ -3456,7 +3436,6 @@ Januar 1988 (Amtsblatt 1987, S. 817, 1137).
 Januar 1977 (Amtsblatt 1976, S. 1593).
 30) Siehe Art. 144 ff. EG zum ZGB (SHR 210.100).
 31) SR 952.0.
-
 32) Aufgehoben durch G vom 5. Juni 1978, in Kraft getreten am 1. Januar
 1979 (Amtsblatt 1978, S. 751).
 33) Aufgehoben durch G vom 5. Juni 1978, in Kraft getreten am 1. Januar
@@ -3464,6 +3443,7 @@ Januar 1977 (Amtsblatt 1976, S. 1593).
 September 1978.
 34) Siehe Art. 293 ff. SchKG.
 35) Aufgehoben durch G vom 19. August 1996, in Kraft getreten am 1. Januar
+
 1997 (Amtsblatt 1996, S. 1171 und 1868).
 36) SR 823.11.
 37) SR 221.213.2.
@@ -3474,12 +3454,11 @@ September 1978.
 41) SR 241.
 42) Eingefügt durch G vom 7. September 1987, in Kraft getreten am 1. Januar
 1988 (Amtsblatt 1987, S. 817, 1137).
-43) Eingefügt durch G vom 21. Juni 1976, in Kraft getreten am 1. Januar
-1977 (Amtsblatt 1976, S. 1593). Vom Bundesrat genehmigt am 30.
-Dezember 1976. Durch das gleiche G wurde die Numerierung des
-Zuständigkeits-Kataloges in Art. 291 Abs. 2 mit Ziffern aufgehoben.
-44) Eingefügt durch G vom 21. Juni 1976, in Kraft getreten am 1. Januar
-1977 (Amtsblatt 1976, S. 1593).
+43) Eingefügt durch G vom 21. Juni 1976, in Kraft getreten am 1. Januar 1977
+(Amtsblatt 1976, S. 1593). Vom Bundesrat genehmigt am 30. Dezember
+1976. Durch das gleiche G wurde die Numerierung des ZuständigkeitsKataloges in Art. 291 Abs. 2 mit Ziffern aufgehoben.
+44) Eingefügt durch G vom 21. Juni 1976, in Kraft getreten am 1. Januar 1977
+(Amtsblatt 1976, S. 1593).
 45) Fassung gemäss V vom 7. Juli 1992, in Kraft getreten am 1. Juli 1992
 (Amtsblatt 1992, S. 761). Vom EJPD genehmigt am 4. September 1992.
 46) Fassung des Abschnittes „SchKG“ gemäss G vom 19. August 1996, in
@@ -3489,7 +3468,6 @@ getreten am 1. April 1992 (Amtsblatt 1991, S. 965; 1992, S. 221).
 48) Aufgehoben durch V vom 7. Juli 1992, in Kraft getreten auf den 1. Juli
 1992 (Amtsblatt 1992, S. 761). Vom EJPD genehmigt am 4. September
 1992.
-
 SHR 279.010.
 49)
 50) SR 291.
@@ -3523,7 +3501,6 @@ Januar 2000 (Amtsblatt 1999, S. 1341; 2000, S. 22). Vom EJPD
 genehmigt am 20. Oktober 1999.
 61) Fassung gemäss G vom 20. September 1999, in Kraft getreten am 1.
 Januar 2000 (Amtsblatt 1999, S. 1341; 2000, S. 22). Vom EJPD
-
 genehmigt am 20. Oktober 1999.
 62) Fassung gemäss G vom 21. Februar 2000, in Kraft getreten am 1. Januar
 2001 (Amtsblatt 2000, S. 1354, 1355).
@@ -3533,11 +3510,11 @@ genehmigt am 20. Oktober 1999.
 2001 (Amtsblatt 2000, S. 1785; 2001, S. 474).
 65) Aufgehoben durch G vom 4. Dezember 2000, in Kraft getreten am 1.
 April 2001 (Amtsblatt 2000, S. 1785; 2001, S. 474).
+
 66) Fassung gemäss G vom 17. Mai 2004, in Kraft getreten am 1. September
 2004 (Amtsblatt 2004, S. 725, S. 1263).
 67) Aufgehoben durch G vom 17. Mai 2004, in Kraft getreten am 1.
 September 2004 (Amtsblatt 2004, S. 725, S. 1263).
-
 68) Fassung gemäss G vom 17. Mai 2004, in Kraft getreten am 1. September
 2004 (Amtsblatt 2004, S. 707, S. 1263).
 69) Fassung gemäss G vom 3. Mai 2004, in Kraft getreten am 1. Januar 2005
@@ -3550,3 +3527,7 @@ September 2004 (Amtsblatt 2004, S. 725, S. 1263).
 (Amtsblatt 2006, S. 913, S. 1545).
 73) Fassung gemäss G vom 20. März 2006, in Kraft getreten am 1. Februar
 2007 (Amtsblatt 2006, S. 395, S. 848).
+74) Fassung gemäss G vom 18. Dezember 2006, in Kraft getreten am 1. April
+2007 (Amtsblatt 2007, S. 503).
+75) Aufgehoben durch G vom 18. Dezember 2006, in Kraft getreten am 1.
+April 2007 (Amtsblatt 2007, S. 503).
