@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Verordnung vom 30. Oktober 1985 über die Gebühren des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (Gebührenverordnung BLV)"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20070101-de-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20070401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für Veterinärwesen
 916.472
 
 (GebV-BVET)1
-vom 30. Oktober 1985 (Stand am 2. August 2006)
+vom 30. Oktober 1985 (Stand am 1. April 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 5 des Tierschutzgesetzes vom 9. März 19782,
@@ -645,7 +645,6 @@ c.
 Gebühr nach Zeitaufwand zuzüglich der Auslagen für:
 1. Rohmaterial-, Produktions- und Schlusskontrollen sowie Protokollführung darüber;
 2. Überwachung der Betriebshygiene;
-
 Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
 (AS 2002 1422).
 SR 916.401
@@ -783,35 +782,92 @@ wand erhoben; zusätzlich wird eine Schreibgebühr von 10 Franken je Seite in Re
 7. Abschnitt: ...
 Art. 2451
 
-8. Abschnitt:52 Prüfung von Kontrollorganen für die Fleischhygiene
+8. Abschnitt:52
+Weiterbildung und Prüfungen für Funktionen im öffentlichen
+Veterinärdienst
 Art. 24a
-Das Bundesamt erhebt für die Prüfung von Kontrollorganen für die Fleischhygiene
-folgende Gebühren:
+1 Das
+
+Bundesamt erhebt für die Weiterbildung im öffentlichen Veterinärdienst
+höchstens folgendes Kursgeld:
 Fr.
 
 a.
+
+für amtlichen Tierärztinnen und Tierärzte
+
+4000.–
+
 b.
+
+für leitende amtliche Tierärztinnen und Tierärzte
+
+2500.–
+
 c.
+
+für amtliche Fachexpertinnen und Fachexperten
+
+2500.–
+
 d.
 
-von leitenden Tierärztinnen
-und leitenden Tierärzten, eine Grundgebühr von
+für amtliche Fachassistentinnen und Fachassistenten
 
-700.—
+1000.–
 
-von Fleischinspektorinnen
-und Fleischinspektoren, eine Grundgebühr von
+2 Es erhebt für die Prüfung folgende Gebühren:
 
-800.—
+51
+52
 
-von Kandidatinnen und Kandidaten
-mit ausländischem Studienabschluss
+10
 
-100.—
+a.
 
-für das Ausstellen der Diplome
+für amtliche Tierärztinnen und Tierärzte
 
-50.—
+800.–
+
+b.
+
+für leitende amtliche Tierärztinnen und Tierärzte
+
+600.–
+
+c.
+
+für amtliche Fachexpertinnen und Fachexperten
+
+600.–
+
+d.
+
+für amtliche Fachassistentinnen und Fachassistenten
+(vorbehältlich Bst. e)
+
+400.–
+
+e.
+
+für amtliche Fachassistentinnen und Fachassistenten,
+die nur Trichinellenkontrollen machen
+
+100.–
+
+Aufgehoben durch Ziff. I der V vom 8. März 2002 (AS 2002 1422).
+Eingefügt durch Ziff. I der Fleischhygieneverordnung vom 1. März 1995 [AS 1995 1666].
+Fassung gemäss Anhang 2 Ziff. 6 der V vom 24. Jan. 2007 über die Aus-, Weiter- und
+Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit 1. April 2007
+(SR 916.402).
+
+Gebühren des Bundesamtes für Veterinärwesen
+
+916.472
+
+3 Es erhebt für das Ausstellen des Fähigkeitszeugnisses nach bestandener Prüfung
+
+eine Gebühr von 50 Franken.
 
 3. Kapitel: Schlussbestimmungen
 Art. 25
@@ -821,31 +877,16 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 1.
 
-51
-52
-53
-
-10
-
 die Gebührenverordnung des Bundesamtes für Veterinärwesen vom 13. Juni
 197753;
 
-Aufgehoben durch Ziff. I der V vom 8. März 2002 (AS 2002 1422).
-Eingefügt durch Ziff. I der Fleischhygieneverordnung vom 1. März 1995, in Kraft seit
-1. Juli 1995 [AS 1995 1666].
-[AS 1977 1230, 1979 2634 Art. 2 Ziff. 7, 1981 1248 Art. 24 Ziff. 2,
-1986 1408 Art. 72 Ziff. 5]
-
-Gebühren des Bundesamtes für Veterinärwesen
-
 2.
-
-Art. 26
-
-916.472
 
 der Gebührentarif vom 1. April 197254 für die grenztierärztliche Untersuchung von vorübergehend in die Bundesrepublik Deutschland oder nach
 Österreich ausgeführtem Sömmerungs- und Winterungsvieh
+
+Art. 26
+
 Übergangsbestimmung
 
 Für Dienstleistungen, die vor dem Inkrafttreten dieser Verordnung erbracht worden
@@ -856,9 +897,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1986 in Kraft.
 
+53
 54
 55
 
+[AS 1977 1230, 1979 2634 Art. 2 Ziff. 7, 1981 1248 Art. 24 Ziff. 2,
+1986 1408 Art. 72 Ziff. 5]
 [AS 1972 783]
 [AS 1977 1230, 1979 2634 Art. 2 Ziff. 7, 1981 1248 Art. 24 Ziff. 2,
 1986 1408 Art. 72 Ziff. 5]
