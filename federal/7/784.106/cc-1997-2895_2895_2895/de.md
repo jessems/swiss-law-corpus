@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2895_2895_2895"
 title: "Verordnung vom 6. Oktober 1997 über Gebühren im Fernmeldebereich (GFV)"
 short: "GFV"
 lang: "de"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2895_2895_2895/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2895_2895_2895-20050801-de-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2895_2895_2895/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2895_2895_2895-20070401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ Verordnung
 784.106
 
 (GFV)
-vom 6. Oktober 1997 (Stand am 26. Juli 2005)
+vom 6. Oktober 1997 (Stand am 1. April 2007)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 39 Absatz 4, 41 Absatz 1, 56 Absatz 4 und Artikel 62
-des Fernmeldegesetzes vom 30. April 19971,
+gestützt auf die Artikel 39 Absatz 5, 41 Absatz 1, 56 Absatz 4 und 62
+Absatz 1 des Fernmeldegesetzes vom 30. April 19971,2
 verordnet:
 
 1. Kapitel: Gegenstand
@@ -30,11 +30,14 @@ Art. 1
 gebühren im Bereich des Fernmelderechts sowie die Höhe der Konzessionsgebühren.
 2 Vorbehalten bleiben die besonderen Bestimmungen des Fernmeldegesetzes vom
 
-30. April 1997 und der Verordnung vom 31. Oktober 20012 über Fernmeldedienste
-über die Konzessionsgebühren für Fernmeldedienste und über die Konzessionsgebühren bei Versteigerung einer Funkkonzession.3
+30. April 1997 und der Verordnung vom 9. März 20073 über Frequenzmanagement
+und Funkkonzessionen.4
 3 Die Höhe der Verwaltungsgebühren wird vom Eidgenössischen Departement für
 
 Umwelt, Verkehr, Energie und Kommunikation (Departement) geregelt.
+4 Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestim-
+
+mungen der Allgemeinen Gebührenverordnung vom 8. September 20045.6
 
 2. Kapitel: Erhebung der Gebühren
 Art. 2
@@ -46,25 +49,32 @@ Erhebung
 sions- und Verwaltungsgebühren jährlich im Voraus.
 2 Sind für die Gebührenberechnung Angaben der Konzessionärin erforderlich, so
 
-können wiederkehrende Konzessions- und Verwaltungsgebühren jährlich im nachhinein erhoben werden. Die Konzessionärin hat die notwendigen Angaben bis spätestens 30 Tage nach Ablauf der Abrechnungsperiode dem Bundesamt zuzustellen.
-3 Die Zahlungsfrist beträgt 30 Tage nach Empfang der Rechnung.4
+können wiederkehrende Konzessions- und Verwaltungsgebühren jährlich im nach-
 
 AS 1997 2895
 1
 SR 784.10
 2
-SR 784.101.1
+Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 1047).
 3
-Fassung gemäss Art. 84 der V über Fernmeldedienste vom 31. Okt. 2001 (SR 784.101.1).
+SR 784.102.1
 4
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 4777).
+Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 1047).
+5
+SR 172.041.1
+6
+Eingefügt durch Ziff. I der V vom 9. März 2007 (AS 2007 1047).
 
 1
 
 784.106
-Art. 3
 
 Fernmeldeverkehr
+
+hinein erhoben werden. Die Konzessionärin hat die notwendigen Angaben bis spätestens 30 Tage nach Ablauf der Abrechnungsperiode dem Bundesamt zuzustellen.
+3 ... 7
+
+Art. 3
 
 Fehlende Angaben der Konzessionärin
 
@@ -95,7 +105,7 @@ Gebühr ab Beginn des nächsten Monats geschuldet.
 
 c.
 
-...5
+...8
 
 2 Bei einer Konzession, die auf weniger als einen Monat befristet ist, werden ge-
 
@@ -112,11 +122,11 @@ zwei Drittel der monatlichen Gebühren bei einer Befristung auf höchstens
 
 c.
 
-die monatlichen Gebühren bei einer Befristung auf mehr als 20 Tage.6
+die monatlichen Gebühren bei einer Befristung auf mehr als 20 Tage.9
 
 3 Die Gebührenpflicht endet am letzten Tag des Monats, in dem die Konzession er-
 
-lischt.7
+lischt.10
 Art. 5
 
 Änderung
@@ -124,29 +134,31 @@ Art. 5
 Bei einer Änderung, die Auswirkungen auf die Gebühren hat, beginnt die Pflicht zur
 Bezahlung der neuen Gebühren am ersten Tag des Monats, der auf die Änderung
 folgt.
-Art. 6
 
-Nachforderung und Rückerstattung
-
-Hat das Bundesamt eine Gebühr nicht oder zu Unrecht in Rechnung gestellt oder hat
-es eine Gebühr falsch berechnet, so fordert es den Fehlbetrag nach oder erstattet ihn
-zurück.
-
-5
-6
 7
+8
+9
+10
 
 2
 
+Aufgehoben durch Ziff. I der V vom 9. März 2007 (AS 2007 1047).
 Aufgehoben durch Ziff. I der V vom 5. April 2000 (AS 2000 1097).
 Fassung gemäss Ziff. I der V vom 5. April 2000 (AS 2000 1097).
 Eingefügt durch Ziff. I der V vom 5. April 2000 (AS 2000 1097).
 
 Gebühren im Fernmeldebereich
 
-Art. 7
+Art. 6
 
 784.106
+
+Nachforderung und Rückerstattung
+
+Hat das Bundesamt eine Gebühr nicht oder zu Unrecht in Rechnung gestellt oder hat
+es eine Gebühr falsch berechnet, so fordert es den Fehlbetrag nach oder erstattet ihn
+zurück.
+Art. 7
 
 Verjährung
 
@@ -165,71 +177,76 @@ Bundesamtes.
 3. Kapitel:
 Konzessionsgebühren für Fernmeldedienste mit Nutzung des
 Frequenzspektrums
-Art. 98
+Art. 911
 
-Mobilfunkdienste
+Konzessionen für Mobilfunk
 
-1 Für einen landesweit konzessionierten Dienst beträgt die Konzessionsgebühr pro
+1 Für eine landesweit konzessionierte Funknutzung beträgt die Konzessionsgebühr
 
-zugeteilte Hochfrequenzbandbreite bis zu 25 kHz jährlich 1560 Franken.
-2 Für
+pro zugeteilte Hochfrequenzbandbreite bis zu 25 kHz jährlich 1560 Franken.
+2 Für eine regional konzessionierte Funknutzung beträgt die Konzessionsgebühr pro
 
-einen regional konzessionierten Dienst beträgt die Konzessionsgebühr pro
 zugeteilte Hochfrequenzbandbreite bis zu 25 kHz pro Region jährlich 312 Franken.
-
 3 Für ein Vielfaches der zugeteilten Hochfrequenzbandbreite von 25 kHz werden die
 
 Konzessionsgebühren nach den Absätzen 1 und 2 mit demselben Vielfachen multipliziert.
-Art. 9a9
+Art. 9a12
 
-Funkdienst über autonome Umsetzer
+Konzessionen für die Funknutzung über autonome Umsetzer13
 
-1 Für einen konzessionierten Dienst über autonome Funkumsetzer beträgt die Kon-
+1 Für eine Konzession für die Funknutzung über autonome Umsetzer beträgt die
 
-zessionsgebühr pro zugeteilte Hochfrequenzbandbreite bis zu 25 kHz jährlich
-312 Franken.
+Konzessionsgebühr pro zugeteilte Hochfrequenzbandbreite bis zu 25 kHz jährlich
+312 Franken.14
 2 Für ein Vielfaches der zugeteilten Hochfrequenzbandbreite von 25 kHz wird die
 
 Konzessionsgebühr nach Absatz 1 mit demselben Vielfachen multipliziert.
-Art. 10
 
-Funkrufdienste
+11
+12
+13
+14
 
-1 Für einen landesweit konzessionierten Dienst beträgt die Konzessionsgebühr pro
-
-zugeteilten Funkfrequenzkanal mit einer Hochfrequenzbandbreite bis zu 25 kHz
-jährlich 5000 Franken.
-2 Für einen regional konzessionierten Dienst beträgt die Konzessionsgebühr pro zu-
-
-geteilten Funkfrequenzkanal mit einer Hochfrequenzbandbreite bis zu 25 kHz pro
-Region jährlich 1000 Franken.
-8
-9
-
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 4777).
+Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 1047).
 Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 4777).
+Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 1047).
+Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 1047).
 
 3
 
 784.106
+Art. 1015
 
 Fernmeldeverkehr
 
+Konzessionen für Funkruf
+
+1 Für eine landesweit konzessionierte Funknutzung beträgt die Konzessionsgebühr
+
+pro zugeteilten Funkfrequenzkanal mit einer Hochfrequenzbandbreite bis zu 25 kHz
+jährlich 5000 Franken.
+2 Für eine regional konzessionierte Funknutzung beträgt die Konzessionsgebühr pro
+
+zugeteilten Funkfrequenzkanal mit einer Hochfrequenzbandbreite bis zu 25 kHz pro
+Region jährlich 1000 Franken.
 3 Für Funkfrequenzkanäle mit einem Vielfachen der Hochfrequenzbandbreite von
 
 25 kHz werden die Konzessionsgebühren nach den Absätzen 1 und 2 mit demselben
 Vielfachen multipliziert.
-Art. 1110
+Art. 1116
 
-Feste Satellitenverbindungen (FSS)
+Konzessionen für mobilen Satellitenfunk17
 
-1 Für eine feste Satellitenverbindung, die von einer Weltraumfunkstelle zu einer oder
+1 Für
 
-mehreren Erdfunkstellen (Abwärtsstrecke/«downlink») oder von einer oder mehreren Erdfunkstellen zu einer Weltraumfunkstelle (Aufwärtsstrecke/«uplink») führt,
-wird je eine Konzessionsgebühr erhoben. Diese ergibt sich aus dem Frequenzgrundpreis multipliziert mit den Faktoren für den Frequenzbereich, die Bandbreite und den Raum.
-2 Der Frequenzgrundpreis beträgt für die Auf- wie für die Abwärtsstrecke jährlich
+eine landesweit konzessionierte Funknutzung wird die Konzessionsgebühr
+nach folgender Formel mit dem Einheitsansatz nach Absatz 2 und den Faktoren nach
+Absatz 3 berechnet:
+Bandbreitefaktor * Frequenzbereichsfaktor * Einheitsansatz
+Frequenzklassenfaktor
+.18
 
-jeweils 2 Franken.
+2 Der Einheitsansatz beträgt jährlich 15 Franken.19
 3 Der Bandbreitefaktor entspricht der zugeteilten Frequenzbandbreite, geteilt durch
 
 25 kHz. Bei Mehrkanalanlagen ergibt sich die massgebende Frequenzbandbreite aus
@@ -267,7 +284,25 @@ Non-GSO
 0,1
 1,0
 
-Art. 11a11
+15
+16
+17
+18
+19
+
+4
+
+Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 1047).
+Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 3030).
+Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 1047).
+Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 1047).
+Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 1047).
+
+784.106
+
+Gebühren im Fernmeldebereich
+
+Art. 11a20
 
 Mobile Satellitendienste
 
@@ -275,29 +310,14 @@ Mobile Satellitendienste
 
 folgender Formel mit dem Einheitsansatz nach Absatz 2 und den Faktoren nach
 Absatz 3 berechnet:
-
-10
-11
-
-4
-
-Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 3030).
-Eingefügt durch Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1998
-(AS 1999 381).
-
-784.106
-
-Gebühren im Fernmeldebereich
-
 Bandbreitefaktor * Frequenzbereichsfaktor * Einheitsansatz
 Frequenzklassenfaktor
-.12
-2 Für einen mobilen Satellitendienst beträgt der Einheitsansatz jährlich 15 Franken.13
+.21
+2 Für einen mobilen Satellitendienst beträgt der Einheitsansatz jährlich 15 Franken.22
 3 Faktoren zur Berechnung der Konzessionsgebühr:
 
-a.14 Bandbreitefaktor:
-Für ein Vielfaches der zugeteilten Hochfrequenzbandbreite von 25 kHz
-beträgt der Bandbreitefaktor das entsprechende Vielfache.
+a.23 Bandbreitefaktor:
+Für ein Vielfaches der zugeteilten Hochfrequenzbandbreite von 25 kHz beträgt der Bandbreitefaktor das entsprechende Vielfache.
 b.
 
 Frequenzbereichsfaktor:
@@ -322,7 +342,7 @@ grösser 40 GHz
 
 c.
 
-... 15
+... 24
 
 d.
 
@@ -342,16 +362,15 @@ Frequenzklasse 3
 5
 
 Solange die Bandbreite einem Satelliten-Netz zugeteilt ist, kommt die Frequenzklasse 1 zur Anwendung.
-Wird die Bandbreite zwei Satelliten-Netzen zugeteilt, kommt die Frequenzklasse 2
-zur Anwendung.
-Wird die Bandbreite drei und mehr Satelliten-Netzen zugeteilt, mit anderen terrestrischen Funknutzungen genutzt oder ist die Frequenzzuweisung im Internationalen
-Radioreglement auf sekundärer Basis, kommt die Frequenzklasse 3 zur Anwendung.
 
-12
-13
-14
-15
+20
+21
+22
+23
+24
 
+Eingefügt durch Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1998
+(AS 1999 381).
 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 4777).
 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 4777).
 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 4777).
@@ -360,22 +379,25 @@ Aufgehoben durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 4777).
 5
 
 784.106
-Art. 11b16
 
 Fernmeldeverkehr
 
-Kurzwellenfunkdienste
+Wird die Bandbreite zwei Satelliten-Netzen zugeteilt, kommt die Frequenzklasse 2
+zur Anwendung.
+Wird die Bandbreite drei und mehr Satelliten-Netzen zugeteilt, mit anderen terrestrischen Funknutzungen genutzt oder ist die Frequenzzuweisung im Internationalen
+Radioreglement auf sekundärer Basis, kommt die Frequenzklasse 3 zur Anwendung.
+Art. 11b25
 
-1 Für
+Konzessionen für Kurz- und Langwellenfunk
 
-den Kurzwellenfunkdienst beträgt die Konzessionsgebühr pro zugeteilten
-Funkfrequenzkanal mit einer Hochfrequenzbandbreite bis zu 1 kHz jährlich 150
-Franken.
+1 Die Konzessionsgebühr beträgt pro zugeteilten Funkfrequenzkanal mit einer Hoch-
 
-2 Für Dienste, die mit einem Kanal arbeiten, dessen Hochfrequenzbandbreite ein
-Vielfaches von 1 kHz ist, oder die mit mehreren Kanälen arbeiten, deren Summe ein
-Vielfaches von 1 kHz ist, wird die Gebühr nach Absatz 1 mit einem Faktor wie folgt
-multipliziert:
+frequenzbandbreite bis zu 1 kHz jährlich 150 Franken.
+2 Für Konzessionärinnen, die mit einem Kanal arbeiten, dessen Hochfrequenzband-
+
+breite ein Vielfaches von 1 kHz ist, oder die mit mehreren Kanälen arbeiten, deren
+Summe ein Vielfaches von 1 kHz ist, wird die Gebühr nach Absatz 1 mit einem
+Faktor wie folgt multipliziert:
 Vielfaches der normalen
 Hochfrequenzbandbreite
 
@@ -426,7 +448,7 @@ Mehr als 125 000fach
 18,8
 22,4
 
-Art. 1217
+Art. 1226
 
 Richtfunkverbindungen (FS)
 
@@ -439,24 +461,16 @@ macht, nur als eine Richtfunkverbindung. Ferner gilt die Hin- und Rückverbindun
 zwischen zwei Sende- und Empfangsanlagen, die zeitversetzt denselben Kanal
 belegen, ebenfalls als eine Verbindung. Die Konzessionsgebühr ergibt sich aus dem
 Frequenzgrundpreis, multipliziert mit den Faktoren für den Frequenzbereich, die
-Bandbreite und die Frequenzbandkategorie.18
-2 Der Frequenzgrundpreis beträgt jährlich jeweils 2 Franken. Für grenzüberschrei-
+Bandbreite und die Frequenzbandkategorie.27
 
-tende Verbindungen, bei denen nur ein Sende- oder Empfangsgerät in der Schweiz
-steht, beträgt der Frequenzgrundpreis die Hälfte.
-3 Der Bandbreitefaktor entspricht der zugeteilten Frequenzbandbreite, geteilt durch
-
-25 kHz. Bei Mehrkanalanlagen ergibt sich die Frequenzbandbreite aus der Summe
-der einzelnen Kanäle.
-
-16
-17
-18
+25
+26
+27
 
 6
 
-Eingefügt durch Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1998
-(AS 1999 381).
+Eingefügt durch Ziff. I der V vom 14. Dez. 1998 (AS 1999 381). Fassung gemäss Ziff. I
+der V vom 9. März 2007 (AS 2007 1047).
 Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 3030).
 Fassung gemäss Ziff. I der V vom 19. Dez. 2001, in Kraft seit 1. Febr. 2002
 (AS 2002 152).
@@ -465,6 +479,14 @@ Fassung gemäss Ziff. I der V vom 19. Dez. 2001, in Kraft seit 1. Febr. 2002
 
 Gebühren im Fernmeldebereich
 
+2 Der Frequenzgrundpreis beträgt jährlich jeweils 2 Franken. Für grenzüberschrei-
+
+tende Verbindungen, bei denen nur ein Sende- oder Empfangsgerät in der Schweiz
+steht, beträgt der Frequenzgrundpreis die Hälfte.
+3 Der Bandbreitefaktor entspricht der zugeteilten Frequenzbandbreite, geteilt durch
+
+25 kHz. Bei Mehrkanalanlagen ergibt sich die Frequenzbandbreite aus der Summe
+der einzelnen Kanäle.
 4 Der Frequenzbereichsfaktor ist abhängig vom Frequenzbereich, in welchem die
 
 Richtfunkverbindung betrieben wird. Es gilt folgende Tabelle:
@@ -486,7 +508,7 @@ von 40 bis weniger als 50 GHz
 1,0
 0,8
 0,6
-0,4.19
+0,4.28
 
 5 Der Faktor für die Kategorie des Frequenzbandes hängt vom Frequenzzuteilungs-
 
@@ -500,43 +522,36 @@ Koordinierte Frequenzzuteilung
 Unkoordinierte Frequenzzuteilung
 
 1,0
-0,3.20
+0,3.29
 
-Art. 13–1421
-Art. 1522
+Art. 13–1430
+Art. 1531
+Art. 15a32
 
-Digital European Cordless Telecommunications System (DECT)
-im Frequenzbereich 1880–1900 MHz
+Konzessionen für den drahtlosen Breitbandanschluss33
 
-Für das Digital European Cordless Telecommunications System (DECT) im Frequenzbereich 1880–1900 MHz beträgt die Konzessionsgebühr jährlich 50 Franken
-pro Basisstation.
-Art. 15a23
+1 Für eine Konzession für den drahtlosen Breitbandanschluss auf Exklusivfrequen-
 
-Drahtloser Breitbandanschluss24
-
-1 Für einen Dienst des drahtlosen Breitbandanschlusses auf Exklusivfrequenzen wird
-
-jährlich eine Konzessionsgebühr erhoben. Sie wird ermittelt, indem der Frequenzgrundpreis von 0,018 Franken mit den Faktoren für den Frequenzbereich, die Bandbreite und den Raum multipliziert wird.25
-19
-20
-21
-22
-23
-24
-25
+zen wird jährlich eine Konzessionsgebühr erhoben. Sie wird ermittelt, indem der
+Frequenzgrundpreis von 0,018 Franken mit den Faktoren für den Frequenzbereich,
+die Bandbreite und den Raum multipliziert wird.34
+28
+29
+30
+31
+32
+33
+34
 
 Fassung gemäss Ziff. I der V vom 19. Dez. 2001, in Kraft seit 1. Febr. 2002
 (AS 2002 152).
 Eingefügt durch Ziff. I der V vom 19. Dez. 2001, in Kraft seit 1. Febr. 2002
 (AS 2002 152).
 Aufgehoben durch Ziff. I der V vom 4. Dez. 2000 (AS 2000 3030).
-Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Febr. 1999
-(AS 1999 381).
+Aufgehoben durch Ziff. I der V vom 9. März 2007 (AS 2007 1047).
 Eingefügt durch Ziff. I der V vom 5. Mai 1999 (AS 1999 1695).
-Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
-(AS 2005 3387).
-Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
-(AS 2005 3387).
+Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 1047).
+Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 1047).
 
 7
 
@@ -560,12 +575,12 @@ in Bändern über 26 GHz: 0,2.
 
 3 Der Bandbreitenfaktor entspricht der zugeteilten Hochfrequenzbandbreite, geteilt
 
-durch 25 kHz, aufgerundet auf die nächste ganze Zahl.26
+durch 25 kHz, aufgerundet auf die nächste ganze Zahl.35
 4 Der Raumfaktor beträgt für nationale Konzessionen 42 000. Für regionale Konzes-
 
 sionen wird er durch das Produkt von Flächenfaktor und Attraktivitätsfaktor bestimmt:
 
-26
+35
 
 8
 
@@ -698,7 +713,7 @@ Fr.
 15.20
 
 5.40
-5.40. 27
+5.40. 36
 
 7.35
 7.60
@@ -756,14 +771,14 @@ mehr als 125 000fach
 13,4
 15,9
 18,8
-22,4.28
+22,4.37
 
 3 Für einen einzelnen Sender oder Empfänger beträgt die Konzessionsgebühr die
 
 Hälfte der Gebühren nach den Absätzen 1 und 2.
 
-27
-28
+36
+37
 
 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 4777).
 Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 3030).
@@ -808,13 +823,13 @@ ERP über 25 Watt
 2 Für eine Funkanlage mit einer ERP von 0,25 Watt oder weniger schuldet die Kon-
 
 zessionärin die Hälfte der Gebühren für den Nahbereich.
-Art. 18a29
+Art. 18a38
 
 Feste Satellitenverbindungen (FSS)
 
 Für feste Satellitenverbindungen, die nicht dem Angebot von Fernmeldediensten
 dienen, werden die Gebühren nach Artikel 11 berechnet.
-Art. 18b30
+Art. 18b39
 
 Richtfunkverbindungen (FS)
 
@@ -823,22 +838,22 @@ werden die Gebühren nach Artikel 12 berechnet.
 Art. 19
 
 Flug-, See- oder Rheinfunkanlagen sowie Funkortungsanlagen
-auf Binnenschiffen31
+auf Binnenschiffen40
 
 Die Konzessionsgebühr für eine Betriebsfunkkonzession für Frequenznutzungen mit
 beweglichen Flug-, See- oder Rheinfunkanlagen sowie für Funkortungsanlagen auf
 Binnenschiffen beträgt monatlich 4 Franken.
-Art. 2032
+Art. 2041
 
 Personenrufanlagen
 
 Die Konzessionsgebühr für eine Betriebsfunkkonzession für Frequenznutzungen mit
 Personenrufanlagen beträgt monatlich:
 
-29
-30
-31
-32
+38
+39
+40
+41
 
 10
 
@@ -866,7 +881,7 @@ für einen Sender, der unabhängig von einem Anruf betrieben werden kann
 (Rückrufsender), und einen entsprechenden Empfänger (Rückrufempfänger):
 je 65 Rappen.
 
-Art. 2133
+Art. 2142
 
 2. Abschnitt: Andere Frequenznutzungen
 Art. 22
@@ -902,15 +917,15 @@ Jedermannsfunk
 Die Konzessionsgebühr beträgt monatlich 1 Franken.
 
 3. Abschnitt: Gebührenbefreiung
-Art. 2634
+Art. 2643
 
 Behörden und private Körperschaften
 
 1 Behörden sowie öffentlichrechtliche Körperschaften und Anstalten des Bundes, der
 
 Kantone und der Gemeinden sind von den Konzessionsgebühren befreit, sofern sie
-33
-34
+42
+43
 
 Aufgehoben durch Ziff. I der V vom 5. April 2000 (AS 2000 1097).
 Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 3030).
@@ -936,9 +951,9 @@ Unternehmen des öffentlichen Verkehrs
 freit.
 2 Als Unternehmen des öffentlichen Verkehrs gelten Transportunternehmen, die dem
 
-Bundesgesetz vom 18. Juni 199335 über die Personenbeförderung und die Zulassung
+Bundesgesetz vom 18. Juni 199344 über die Personenbeförderung und die Zulassung
 als Strassentransportunternehmung unterstehen und mit einer eidgenössischen Konzession oder kantonalen Bewilligung Personen befördern sowie die Luftfahrtunternehmen, die über eine Betriebsbewilligung nach Artikel 27 des Luftfahrtgesetzes
-vom 21. Dezember 194836 verfügen.37
+vom 21. Dezember 194845 verfügen.46
 Art. 28
 
 Diplomatische Vertretungen
@@ -950,23 +965,21 @@ Art. 29
 Vollzug
 
 Das Bundesamt vollzieht diese Verordnung.
-Art. 30
-
-Übergangsbestimmung
-
-Das Bundesamt kann während längstens zwei Jahren anstelle der Konzessionsgebühr eine Akonto-Zahlung erheben. Nach der definitiven Bestimmung der geschuldeten Konzessionsgebühr werden die Akonto-Zahlungen mit der Konzessionsgebühr verrechnet und der Saldo nacherhoben oder zurückerstattet.
+Art. 3047
 Art. 31
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
-35
-36
-37
+44
+45
+46
+47
 
 12
 
 SR 744.10
 SR 748.0
 Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 3030).
+Aufgehoben durch Ziff. I der V vom 9. März 2007 (AS 2007 1047).
