@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.456"
 title: "Verordnung über das Naturschutzgebiet «Grammel», Lausen"
 lang: "de"
-version: "2007-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.456/versions/730/show_as_json"
+version: "2007-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/790.456/versions/1189/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3927"
 format: "lexwork"
 ---
@@ -13,17 +13,21 @@ format: "lexwork"
 
 Verordnung<br>über das Naturschutzgebiet «Grammel», Lausen
 
-Vom 13.08.2002 (Stand 01.01.2007)
+Vom 13.08.2002 (Stand 01.04.2007)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991[^1] betreffend den Natur- und Landschaftsschutz, beschliesst:
+Der Regierungsrat des Kantons Basel-Landschaft,
+
+gestützt auf § 12 des Gesetzes vom 20. November 1991[^1] betreffend den Natur- und Landschaftsschutz, \*
+
+beschliesst:
 
 ###### § 1 Schutzgebiet
 
-<sup>1</sup> Das Gebiet «Grammel», Lausen, bestehend aus den Parzellen Nr. 395 - 407, 409, 412 - 414, 416, 427, 429, 436, 488, 550, 551, 553 - 559, 603 und 1550, sowie aus einer Teilfläche von Parzelle Nr. 1007, wird als Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen.
+<sup>1</sup> Das Naturschutzgebiet «Grammel», Lausen, durch Regierungsratsbeschluss als Objekt von nationaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen, besteht aus den Parzellen Nr. 395 - 407, 409, 412 - 414, 416, 427, 429, 436, 488, 550, 551, 553 - 560, 600, 603 und 1550, sowie Teilflächen der Parzellen Nr. 599 und 1007, alle im Grundbuch Lausen. \*
 
-<sup>2</sup> Der Perimeter des Naturschutzgebietes ist in einem Plan eingetragen, der bei der kantonalen Naturschutzfachstelle eingesehen werden kann.
+<sup>2</sup> Der Perimeter des Naturschutzgebietes ist in einem Plan eingetragen, welcher bei der kantonalen Naturschutzfachstelle eingesehen werden kann. Die Gesamtfläche des Naturschutzgebietes beträgt 24,89 ha. \*
 
-<sup>3</sup> Die Gesamtfläche des Naturschutzgebietes beträgt 24,46 ha.
+<sup>3</sup> … \*
 
 ###### § 2 Schutzziel
 
@@ -36,7 +40,8 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes
 - e. Erhaltung und Förderung ungenutzter und unerschlossener Waldgebiete als Lebensraum für störungsempfindliche sowie für Alt- und Totholz bewohnende Arten;
 - f. Förderung von naturnahen, stufig aufgebauten Waldrändern sowie von Kleinstrukturen wie Trockenmauern, Ast- oder Lesesteinhaufen;
 - g. Erhaltung und Förderung des Weiherbiotopes als Laichgewässer für Geburtshelferkröten;
-- h. Erhaltung und Förderung der geschützten und der seltenen Arten, insbesondere der licht- und wärmeliebenden Arten.
+- h. \* Erhaltung und Förderung der offenen Grube mit ihren charakteristischen Lebensgemeinschaften, insbesondere den Ruderalstandorten, den Hochstaudenfluren und den Feldgehölzen als Lebensraum für Insekten, Reptilien und Vögel;
+- i. \* Erhaltung und Förderung der geschützten und der seltenen Arten, insbesondere der Licht und Wärme liebenden Arten.
 
 ###### § 3 Schutzmassnahmen
 
@@ -120,14 +125,26 @@ GS 34.0593
 |---|---|---|---|---|
 | 13.08.2002 | 23.08.2002 | Erlass | Erstfassung | GS 34.0593 |
 | 19.12.2006 | 01.01.2007 | § 10 Abs. 1 | geändert | GS 35.1119 |
+| 13.02.2007 | 01.04.2007 | Ingress | geändert | GS 36.0022 |
+| 13.02.2007 | 01.04.2007 | § 1 Abs. 1 | geändert | GS 36.0022 |
+| 13.02.2007 | 01.04.2007 | § 1 Abs. 2 | geändert | GS 36.0022 |
+| 13.02.2007 | 01.04.2007 | § 1 Abs. 3 | aufgehoben | GS 36.0022 |
+| 13.02.2007 | 01.04.2007 | § 2 Abs. 1, Bst. h. | geändert | GS 36.0022 |
+| 13.02.2007 | 01.04.2007 | § 2 Abs. 1, Bst. i. | eingefügt | GS 36.0022 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 13.08.2002 | 23.08.2002 | Erstfassung | GS 34.0593 |
+| Ingress | 13.02.2007 | 01.04.2007 | geändert | GS 36.0022 |
+| § 1 Abs. 1 | 13.02.2007 | 01.04.2007 | geändert | GS 36.0022 |
+| § 1 Abs. 2 | 13.02.2007 | 01.04.2007 | geändert | GS 36.0022 |
+| § 1 Abs. 3 | 13.02.2007 | 01.04.2007 | aufgehoben | GS 36.0022 |
+| § 2 Abs. 1, Bst. h. | 13.02.2007 | 01.04.2007 | geändert | GS 36.0022 |
+| § 2 Abs. 1, Bst. i. | 13.02.2007 | 01.04.2007 | eingefügt | GS 36.0022 |
 | § 10 Abs. 1 | 19.12.2006 | 01.01.2007 | geändert | GS 35.1119 |
 
-[^1]: GS 31.59, SGS 790
+[^1]: SGS 790, GS 31.59
 [^2]: GS 31.59, SGS 790
 [^3]: In Kraft seit 23. August 2002.
