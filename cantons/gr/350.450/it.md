@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.450"
 title: "Verordnung über die Unterbringung und Betreuung der Untersuchungsgefangenen"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/48013/it"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/48021/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9041"
 format: "pdf"
 ---
@@ -13,9 +13,11 @@ format: "pdf"
 emanata dal Governo il 9 dicembre 1974
 ai sensi dell'art. 185 della legge sulla giustizia penale (LGP) 1
 I.
-Art.
 
 Ubicazione, assoggettamento e amministrazione dei locali di carcere preventivo
+
+Art.
+
 1 2
 
 1 Il Cantone dei Grigioni ha locali per il carcere preventivo a Coira, Davos, Ilanz, Thusis, Samedan e Scuol.
@@ -39,16 +41,20 @@ Art.
 1 3 A Coira sono responsabili della custodia degli imputati in carcere preventivo (carcerati) il personale dello stabilimento
 
 e, negli altri carceri preventivi la Polizia cantonale.
-2 Le donne in carcere preventivo vanno affidate a personale femminile adatto.
+2
+
+4 Le donne in carcere preventivo vanno affidate a personale femminile.
 
 II.
-Art.
 
 Ordinamento carcerario
-5 4
 
-A parte le deroghe sottoindicate, gli imputati in carcere preventivo sono soggetti all'ordinamento interno dello
-Stabilimento del Sennhof. 5 Questo deve essere approvato dal Dipartimento di giustizia, sicurezza e sanità.
+Art.
+
+5 5
+
+A parte le deroghe sottoindicate, gli imputati in carcere preventivo sono soggetti all'ordinamento interno del Penitenziario
+Sennhof. 6
 Art.
 
 6
@@ -58,9 +64,9 @@ III.
 Art.
 
 Ammissione e liberazione degli imputati in carcere preventivo
-7
+7 7
 
-Per l'ammissione di carcerati occorre un'ordinanza ai sensi degli articoli 72 e 83 LGP. 6
+Per l'ammissione di carcerati occorre un'ordinanza ai sensi degli articoli 72 e 84e LGP 8 .
 Art.
 
 8
@@ -80,23 +86,27 @@ Art.
 Contatti col mondo esterno
 9
 
-Ai carcerati è vietato per principio ogni contatto con il mondo esterno. La loro corrispondenza in arrivo e in partenza va
-controllata dal giudice istruttore. Per i loro rapporti con il difensore fa stato l'articolo 85 capoverso 5 lettera a LGP. 7
+1 Ai carcerati è vietato per principio ogni contatto con il mondo esterno.
+2
+
+9 La loro corrispondenza in arrivo e in partenza va controllata dal giudice istruttore. Per i loro rapporti con il difensore fa
+
+stato l'articolo 85 capoverso 5 LGP 10 .
 Art.
 
-10
+10 11
 
 Solo in casi giustificati e col permesso del giudice istruttore i carcerati possono ricevere visite di durata minima. Le visite
-verranno controllate dal personale (eccetto la visite di religiosi e di medici). Per il difensore fa stato l'articolo 85
-capoverso 5 lettera a LGP. 8 Le visite sono permesse da lunedì a venerdì dalle 08.30 alle 11.00 e dalle 14.30 alle 17.00.
 
+verranno controllate dal personale (eccetto la visite di religiosi e di medici). Per il difensore fa stato l'articolo 85
+capoverso 5 LGP 12 . Le visite sono permesse da lunedì a venerdì dalle 08.30 alle 11.00 e dalle 14.30 alle 17.00.
 V.
 
 Mitigazioni
 
 Art.
 
-11 9
+11 13
 
 Il giudice istruttore può permettere ai carcerati un'occupazione adeguata nella loro cella e a Coira anche nell'esercizio
 dello Stabilimento del Sennhof. Per questi lavori viene versato l'usuale peculio.
@@ -119,7 +129,7 @@ Art.
 
 semplice.
 2 I carcerati sono però liberi di far venire il vitto da fuori a proprie spese versando un anticipo.
-3 ... 10
+3 ... 14
 
 Art.
 
@@ -133,16 +143,16 @@ carceri i medici del luogo.
 clinica psichiatrica. Operazioni e cure dentarie non saranno fatte durante il carcere preventivo se non in caso d'urgenza.
 Art.
 
-15 11
+15 15
 
 Art.
 
-16 12
+16 16
 
 Tutti i giorni i carcerati hanno la possibilità di stare all'aperto.
 Art.
 
-17 13
+17 17
 
 Art.
 
@@ -155,7 +165,7 @@ L'assistenza religiosa è regolata d'intesa col giudice istruttore.
 
 VII.
 
-Pene disciplinari e gravami
+Pene disciplinari e ricorsi 18
 
 Art.
 
@@ -180,14 +190,19 @@ c)
 l'isolamento in cella di rigore fino a dieci giorni.
 
 Art.
+1
 
 20
 
-1 I gravami contro le misure o contro il comportamento di funzionari e impiegati incaricati della custodia e del trattamento
+19 I ricorsi contro le misure o contro il comportamento di funzionari e impiegati incaricati della custodia e del
 
-dei carcerati sono da presentare per iscritto e vanno decisi dal giudice istruttore competente.
-2 I gravami contro le ordinanze del giudice istruttore sono decisi dal procuratore pubblico (art. 137 LGP 14 ).
-3 ... 15
+trattamento dei carcerati sono da presentare per iscritto e vanno decisi dal giudice istruttore competente.
+
+2
+
+20 L'impugnazione si conforma agli articoli 137 e 138 LGP 21 ).
+
+3 ... 22
 
 VIII.
 
@@ -195,7 +210,7 @@ Disposizioni diverse
 
 Art.
 
-21 16
+21 23
 
 Le spese del carcere preventivo vengono messe in conto dalla Procura pubblica. Si calcola l'importo giornaliero stabilito
 dal Dipartimento di giustizia, sicurezza e sanità. Le frazioni di giorno valgono come un giorno intero. Il Dipartimento di
@@ -206,7 +221,7 @@ Art.
 22
 
 La presente ordinanza entra in vigore il 1° gennaio 1975 e sostituisce l'ordinanza sulla custodia e il trattamento degli
-imputati in carcere preventivo del 21 novembre 1958. 17
+imputati in carcere preventivo del 21 novembre 1958. 24
 Note finali
 1
 
@@ -222,19 +237,22 @@ Testo giusta DG del 27 feb. 2001
 
 4
 
-Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4284; entrato in vigore il 1° gen. 2007
+Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 7; AGS 2007, FUC 1052; entrato in vigore il 1° apr. 2007
 
 5
 
-Non accolto nel BR e nella CSC
+Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 7; AGS 2007, FUC 1052; entrato in vigore il 1° apr. 2007
 
 6
 
-CSC 350.000
+Non contenuto nella CSC
 
 7
 
-CSC 350.000
+Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 7; AGS 2007, FUC 1052; entrato in vigore il 1° apr. 2007
 
 8
 
@@ -242,36 +260,69 @@ CSC 350.000
 
 9
 
-Testo giusta DG del 27 feb. 2001
+Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 7; AGS 2007, FUC 1052; entrato in vigore il 1° apr. 2007
 
 10
 
-Abrogato giusta DG del 27 feb. 2001
+CSC 350.000
 
 11
 
-Abrogato giusta DG del 27 feb. 2001
+Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 7; AGS 2007, FUC 1052; entrato in vigore il 1° apr. 2007
 
 12
 
-Testo giusta DG del 27 feb. 2001
+CSC 350.000
 
 13
 
-Abrogato giusta DG del 27 feb. 2001
+Testo giusta DG del 27 feb. 2001
 
 14
 
-CSC 350.000
+Abrogato giusta DG del 27 feb. 2001
 
 15
 
-Testo giusta DG del 27 feb. 2001
+Abrogato giusta DG del 27 feb. 2001
 
 16
 
-Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4285; entrato in vigore il 1° gen. 2007
+Testo giusta DG del 27 feb. 2001
 
 17
+
+Abrogato giusta DG del 27 feb. 2001
+
+18
+
+Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 7, AGS 2007, FUC 1052; entrato in vigore il 1° gen. 2008
+
+19
+
+Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 7, AGS 2007, FUC 1052; entrato in vigore il 1° gen. 2008
+
+20
+
+Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 7; AGS 2007, FUC 1052; entrato in vigore il 1° apr. 2007
+
+21
+
+CSC 350.000
+
+22
+
+Testo giusta DG del 27 feb. 2001
+
+23
+
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4285; entrato in vigore il 1° gen. 2007
+
+24
 
 RC 1958, 184

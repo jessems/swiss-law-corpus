@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.450"
 title: "Verordnung über die Unterbringung und Betreuung der Untersuchungsgefangenen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/48013/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/48021/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9041"
 format: "pdf"
 ---
@@ -13,9 +13,11 @@ format: "pdf"
 Gestützt auf Art. 185 des Gesetzes über die Strafrechtspflege (StPO) 1
 von der Regierung erlassen am 9. Dezember 1974
 I.
-Art.
 
 Standort, Unterstellung und Verwaltung der Untersuchungsgefängnisse
+
+Art.
+
 1 2
 
 1 Der Kanton Graubünden unterhält Untersuchungsgefängnisse in Chur, Davos, Ilanz, Thusis, Samedan und Scuol.
@@ -40,17 +42,20 @@ Art.
 Untersuchungsgefängnissen die Kantonspolizei verantwortlich.
 1
 
-2 Für die Betreuung weiblicher Untersuchungshäftlinge sind geeignete Frauen beizuziehen.
+2
+
+4 Für die Betreuung weiblicher Untersuchungshäftlinge sind Frauen beizuziehen.
 
 II.
-Art.
 
 Gefängnisordnung
-5 4
+
+Art.
+
+5 5
 
 Die Untersuchungshäftlinge unterstehen, unter Vorbehalt der nachstehend festgehaltenen Abweichungen, der
-Hausordnung der Anstalt Sennhof. 5 Die Hausordnung bedarf der Genehmigung des Departementes für Justiz,
-Sicherheit und Gesundheit.
+Hausordnung der Strafanstalt Sennhof. 6
 Art.
 
 6
@@ -60,9 +65,9 @@ III.
 Art.
 
 Aufnahme und Entlassung der Untersuchungsgefangenen
-7
+7 7
 
-Die Aufnahme darf nur auf Grund einer Verfügung im Sinne von Artikel 72 und 83 StPO 6 erfolgen.
+Die Aufnahme darf nur auf Grund einer Verfügung im Sinne von Artikel 72 und 84e StPO 8 erfolgen.
 Art.
 
 8
@@ -85,21 +90,23 @@ Verkehr mit der Aussenwelt
 9
 
 1 Den Untersuchungshäftlingen ist grundsätzlich jeder Verkehr mit der Aussenwelt untersagt.
-2 Die aus- und eingehende Post ist durch den Untersuchungsrichter zu kontrollieren. Für den Verkehr mit dem
+2
 
-Verteidiger gilt Artikel 85 Absatz 5 litera a StPO 7 .
+9 Die aus- und eingehende Post ist durch den Untersuchungsrichter zu kontrollieren. Für den Verkehr mit dem
+
+Verteidiger gilt Artikel 85 Absatz 5 StPO 10 .
 Art.
 
-10
+10 11
 
 Die Untersuchungshäftlinge dürfen nur in begründeten Fällen und mit Bewilligung des Untersuchungsrichters Besuche
 empfangen, die zeitlich auf ein Minimum zu beschränken sind. Die Besuche haben in Anwesenheit einer Kontrollperson
-zu erfolgen (ausgenommen Seelsorger und Ärzte). Für den Verteidiger gilt Artikel 85 Absatz 5 litera a StPO 8 .
-Besuchszeiten sind Montag bis Freitag von 08.30 bis 11.00 Uhr und von 14.30 bis 17.00 Uhr.
+zu erfolgen (ausgenommen Seelsorger und Ärzte). Für den Verteidiger gilt Artikel 85 Absatz 5 StPO 12 . Besuchszeiten
+sind Montag bis Freitag von 08.30 bis 11.00 Uhr und von 14.30 bis 17.00 Uhr.
 V.
 
 Hafterleichterungen
-11 9
+11 13
 
 Art.
 
@@ -126,7 +133,7 @@ Kantonspolizei eine einfache Verpflegung sicherzustellen.
 2 Es bleibt den Untersuchungshäftlingen jedoch unbenommen, gegen Vorschussleistung die Verpflegung auf eigene
 
 Kosten von auswärts zu beziehen.
-3 ... 10
+3 ... 14
 
 Art.
 
@@ -141,16 +148,16 @@ Untersuchungshäftlings in ein Krankenhaus oder eine psychiatrische Klinik. Aufs
 Zahnbehandlungen sind während der Untersuchungshaft nicht vorzunehmen.
 Art.
 
-15 11
+15 15
 
 Art.
 
-16 12
+16 16
 
 Die Untersuchungshäftlinge erhalten täglich die Möglichkeit, sich im Freien aufzuhalten.
 Art.
 
-17 13
+17 17
 
 Art.
 
@@ -197,8 +204,11 @@ Art.
 
 und Betreuung der Untersuchungshäftlinge obliegt, sind schriftlich einzureichen und vom zuständigen
 Untersuchungsrichter zu behandeln.
-2 Der Staatsanwalt entscheidet Beschwerden gegen Verfügungen der Untersuchungsrichter (Art. 137 StPO 14 ).
-3 ... 15
+2
+
+18 Der Weiterzug richtet sich nach Artikel 137 und 138 StPO. 19 ).
+
+3 ... 20
 
 VIII.
 
@@ -206,7 +216,7 @@ Verschiedene Bestimmungen
 
 Art.
 
-21 16
+21 21
 
 Die Kosten der Untersuchungshaft werden durch die Staatsanwaltschaft in Rechnung gestellt. Für den Aufenthaltstag gilt
 der vom Departement für Justiz, Sicherheit und Gesundheit festgelegte Betrag, wobei ein angebrochener Tag ganz
@@ -217,7 +227,7 @@ Art.
 22
 
 Diese Verordnung tritt am 1. Januar 1975 in Kraft. Sie ersetzt die Verordnung vom 21. November 1958 über die
-Unterbringung und Betreuung der Untersuchungsgefangenen. 17
+Unterbringung und Betreuung der Untersuchungsgefangenen. 22
 Endnoten
 1
 
@@ -233,19 +243,22 @@ Fassung gemäss RB vom 27. Februar 2001
 
 4
 
-Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4284; am 1. Januar 2007 in Kraft getreten
+Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
+Gerichtsorganisationsgesetz Art. 1, Ziff. 7, AGS 2007, KA 1052; am 1. April 2007 in Kraft getreten.
 
 5
 
-Im BR nicht enthalten
+Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
+Gerichtsorganisationsgesetz Art. 1, Ziff. 7, AGS 2007, KA 1052; am 1. April 2007 in Kraft getreten.
 
 6
 
-BR 350.000
+Im BR nicht enthalten
 
 7
 
-BR 350.000
+Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
+Gerichtsorganisationsgesetz Art. 1, Ziff. 7, AGS 2007, KA 1052; am 1. April 2007 in Kraft getreten.
 
 8
 
@@ -253,36 +266,59 @@ BR 350.000
 
 9
 
-Fassung gemäss RB vom 27. Februar 2001
+Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
+Gerichtsorganisationsgesetz Art. 1, Ziff. 7, AGS 2007, KA 1052; am 1. April 2007 in Kraft getreten.
 
 10
 
-Aufgehoben gemäss RB vom 27. Februar 2001
+BR 350.000
 
 11
 
-Aufgehoben gemäss RB vom 27. Februar 2001
+Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
+Gerichtsorganisationsgesetz Art. 1, Ziff. 7, AGS 2007, KA 1052; am 1. April 2007 in Kraft getreten.
 
 12
 
-Fassung gemäss RB vom 27. Februar 2001
+BR 350.000
 
 13
 
-Aufgehoben gemäss RB vom 27. Februar 2001
+Fassung gemäss RB vom 27. Februar 2001
 
 14
 
-BR 350.000
+Aufgehoben gemäss RB vom 27. Februar 2001
 
 15
 
-Fassung gemäss RB vom 27. Februar 2001
+Aufgehoben gemäss RB vom 27. Februar 2001
 
 16
 
-Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4285; am 1. Januar 2007 in Kraft getreten
+Fassung gemäss RB vom 27. Februar 2001
 
 17
+
+Aufgehoben gemäss RB vom 27. Februar 2001
+
+18
+
+Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
+Gerichtsorganisationsgesetz Art. 1, Ziff. 7, AGS 2007, KA 1052; am 1. April 2007 in Kraft getreten.
+
+19
+
+BR 350.000
+
+20
+
+Fassung gemäss RB vom 27. Februar 2001
+
+21
+
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4285; am 1. Januar 2007 in Kraft getreten
+
+22
 
 AGS 1958, 187
