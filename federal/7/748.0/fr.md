@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1950/471_491_479"
 title: "Loi fédérale du 21 décembre 1948 sur l'aviation (LA)"
 short: "LA"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20070101-fr-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20070401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’aviation
 748.0
 
 (LA)1 2
-du 21 décembre 1948 (Etat le 13 juin 2006)
+du 21 décembre 1948 (Etat le 1er avril 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 36 et 37ter de la constitution3,4
@@ -145,7 +145,7 @@ Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
 
 748.0
 
-Aviation - LF
+Aviation – LF
 
 Art. 3a11
 1a. Accords
@@ -297,7 +297,7 @@ RS 0.748.0
 
 748.0
 
-Aviation - LF
+Aviation – LF
 
 Art. 824
 2. Aérodromes,
@@ -439,7 +439,7 @@ Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
 
 748.0
 
-Aviation - LF
+Aviation – LF
 
 3 Les
 
@@ -563,19 +563,30 @@ Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 
 
 748.0
 
-Aviation - LF
+Aviation – LF
 
 Art. 2038
-VI. Incidents
+VI. Système de
+comptes rendus
+d'évènements
 particuliers
 
-Afin d’améliorer la sécurité de l’aviation, le Conseil fédéral arrête les
-prescriptions concernant l’obligation d’annoncer les incidents d’aviation particuliers; les dispositions de l’art. 23, al. 1, s’appliquent aux
-accidents d’aviation.
+1 Afin d’améliorer la sécurité de l’aviation, le Conseil fédéral instaure
+
+un système de comptes rendus d’événements particuliers. L’art. 23,
+al. 1, s’applique aux accidents d’aviation.
+2 A cet effet, le Conseil fédéral s’inspire de la directive 2003/42/CE du
+
+Parlement européen et du Conseil du 13 juin 2003 concernant les
+comptes rendus d’événements dans l’aviation civile39.
+3 Le
+
+Conseil fédéral peut prévoir de renoncer à l’ouverture d’une
+procédure pénale à l’encontre des auteurs des comptes rendus.
 Art. 21
 
 VII. Police
-aérienne39
+aérienne40
 
 1 L’exercice de la police aérienne ressortit aux organes désignés par le
 
@@ -587,7 +598,7 @@ Art. 22
 VIII. Accidents
 d’aviation
 1. Service de
-sauvetage40
+sauvetage41
 
 L’office peut arrêter des prescriptions sur l’organisation du service de
 sauvetage en cas d’accidents d’aéronefs.
@@ -597,7 +608,7 @@ mesures
 
 1 Les accidents d’aéronefs doivent être annoncés au département par la
 
-Art. 2341
+Art. 2342
 voie la plus rapide. Cette obligation incombe aux membres intéressés
 du personnel aéronautique, aux organes de la police aérienne et aux
 autorités locales.
@@ -605,7 +616,32 @@ autorités locales.
 
 de sauvetage, aucun changement de nature à entraver l’enquête ne soit
 apporté sur les lieux de l’accident.
-Art. 2442
+
+38
+
+39
+40
+41
+42
+
+Abrogé par le ch. I de la LF du 17 déc. 1971 (RO 1973 1738; FF 1971 I 287). Nouvelle
+teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er avril 2007
+(RO 2006 1989, 2007 915; FF 2005 3651).
+JOCE no L 167 du 4 juillet 2003, p. 23.
+Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
+1er janv. 1995 (RO 1994 3010 3027; FF 1992 I 587).
+Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
+1er janv. 1995 (RO 1994 3010 3027; FF 1992 I 587).
+Nouvelle teneur selon le ch. I de la LF du 2 oct. 1959, en vigueur depuis le 1er mai 1960
+(RO 1960 385 387; FF 1959 I 1372).
+
+9
+
+748.0
+
+Aviation
+
+Art. 2443
 3. Enquêtes sur
 les accidents
 d’aviation
@@ -617,31 +653,6 @@ de tout accident d’aviation; elle vise à empêcher que semblable accident ne 
 2 Le Conseil fédéral peut prévoir des exceptions, notamment pour les
 
 vols du trafic aérien non commercial.
-38
-
-39
-40
-41
-42
-
-Abrogé par le ch. I de la LF du 17 déc. 1971 (RO 1973 1738; FF 1971 I 287). Nouvelle
-teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995
-(RO 1994 3010 3027; FF 1992 I 587).
-Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
-1er janv. 1995 (RO 1994 3010 3027; FF 1992 I 587).
-Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
-1er janv. 1995 (RO 1994 3010 3027; FF 1992 I 587).
-Nouvelle teneur selon le ch. I de la LF du 2 oct. 1959, en vigueur depuis le 1er mai 1960
-(RO 1960 385 387; FF 1959 I 1372).
-Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
-1er janv. 1995 (RO 1994 3010 3027; FF 1992 I 587).
-
-9
-
-748.0
-
-Aviation
-
 3 Il peut prévoir des enquêtes pour les incidents qui ont considérable-
 
 ment affecté la sécurité de l’aviation sans avoir causé d’accident.
@@ -652,7 +663,7 @@ et les circonstances de l’accident.
 
 de consulter le dossier, pour autant que des intérêts publics ou privés
 importants n’exigent que des pièces soient gardées secrètes.
-Art. 2543
+Art. 2544
 b. Bureau
 d’enquête sur les
 accidents
@@ -668,7 +679,7 @@ judiciaires et administratives compétentes pour d’autres procédures; il
 3 Si l’examen du rapport d’enquête prévu à l’art. 26, al. 2, n’est pas
 
 requis, ledit rapport sera le rapport final.
-Art. 2644
+Art. 2645
 c. Commission
 sur les accidents
 d’aviation
@@ -683,7 +694,25 @@ le délai de trente jours suivant sa remise que le rapport d’enquête du
 bureau soit examiné par la commission afin qu’elle détermine s’il est
 complet et concluant; dans de tels cas, la commission établit un rapport
 final.
-Art. 26a45
+
+43
+44
+45
+
+10
+
+Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
+1er janv. 1995 (RO 1994 3010 3027; FF 1992 I 587).
+Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
+1er janv. 1995 (RO 1994 3010 3027; FF 1992 I 587).
+Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
+1er janv. 1995 (RO 1994 3010 3027; FF 1992 I 587).
+
+748.0
+
+Aviation – LF
+
+Art. 26a46
 d. Rapport final,
 réouverture de la
 procédure et
@@ -697,28 +726,10 @@ ne peut faire l’objet d’un recours.
 faits nouveaux essentiels apparaissent, le bureau procède, d’office ou
 sur demande, à la réouverture de la procédure. Tout refus peut être
 attaqué dans les trente jours devant la commission qui statue définitivement.
-
-43
-44
-45
-
-10
-
-Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
-1er janv. 1995 (RO 1994 3010 3027; FF 1992 I 587).
-Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
-1er janv. 1995 (RO 1994 3010 3027; FF 1992 I 587).
-Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995
-(RO 1994 3010 3027; FF 1992 I 587).
-
-748.0
-
-Aviation - LF
-
 3 La commission statue aussi définitivement sur les recours introduits
 
 contre les mesures d’enquête et sur les retards intervenus dans la conduite des enquêtes.
-Art. 26b46
+Art. 26b47
 e. Prescriptions
 d’exécution
 
@@ -731,7 +742,7 @@ commission.
 expertises, ainsi que des citations à comparaître, des mandats d’amener
 et des auditions de personnes entendues à titre de renseignements et de
 témoins.
-3 La loi fédérale du 15 juin 1934 sur la procédure pénale47 est en outre
+3 La loi fédérale du 15 juin 1934 sur la procédure pénale48 est en outre
 
 applicable pour autant que certaines particularités de la procédure
 d’enquête n’exigent pas de dérogation.
@@ -739,7 +750,7 @@ d’enquête n’exigent pas de dérogation.
 
 lieu de restreindre la consultation des pièces dans le cadre d’autres
 procédures.
-Art. 26c48
+Art. 26c49
 f. Frais
 
 1 La Confédération supporte les frais d’enquête; elle est subrogée au
@@ -752,16 +763,13 @@ charge de l’exploitant, même si la mesure a été ordonnée par l’enquêteu
 3 Le canton sur le territoire duquel l’accident s’est produit supporte les
 
 frais de surveillance des lieux.
-4 Le Conseil fédéral fixe les frais et les indemnités de la procédure
-
-devant la commission; il peut prévoir de les imputer, en tout ou en
-partie, aux personnes qui ont requis la procédure ou qui, dans le cadre
-de celle-ci, ont formulé des demandes.
-
 46
 47
 48
+49
 
+Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995
+(RO 1994 3010 3027; FF 1992 I 587).
 Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995
 (RO 1994 3010 3027; FF 1992 I 587).
 RS 312.0
@@ -774,7 +782,12 @@ Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 
 
 Aviation
 
-Art. 2749
+4 Le Conseil fédéral fixe les frais et les indemnités de la procédure
+
+devant la commission; il peut prévoir de les imputer, en tout ou en
+partie, aux personnes qui ont requis la procédure ou qui, dans le cadre
+de celle-ci, ont formulé des demandes.
+Art. 2750
 IX. Transports
 aériens
 commerciaux
@@ -821,23 +834,19 @@ renouvelée, modifiée ou annulée.
 4 Le Conseil fédéral fixe le genre d’exploitation et les conditions qui y
 
 sont rattachées. Dans les cas dûment motivés, il peut prévoir des dérogations aux conditions énumérées à l’al. 2, let. a.
-Art. 2850
+Art. 2851
 b. Concession de
 routes
+
+50
+51
+
+12
 
 1 Les entreprises sises en Suisse qui transportent régulièrement des
 
 personnes ou des marchandises sur des lignes aériennes doivent être
-titulaires d’une concession de routes. La concession est octroyée uniquement aux entreprises déjà titulaires de l’autorisation d’exploitation
-prévue à l’art. 27.
-2 Pour l’octroi d’une concession, le département examine notamment
-
-si les vols sont d’intérêt public et tient compte de la desserte des aéroports nationaux.
-
-49
-50
-
-12
+titulaires d’une concession de routes. La concession est octroyée uni-
 
 Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le 15 nov. 1998
 (RO 1998 2566 2569; FF 1997 III 1058).
@@ -846,8 +855,14 @@ Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le 15
 
 748.0
 
-Aviation - LF
+Aviation – LF
 
+quement aux entreprises déjà titulaires de l’autorisation d’exploitation
+prévue à l’art. 27.
+2 Avant d'accorder une concession, l'office examine notamment si les
+
+vols sont d’intérêt public et tient compte de la desserte des aéroports
+nationaux.52
 3 La concession peut être délivrée pour l’exploitation d’une ou de plu-
 
 sieurs lignes. Sa durée de validité est limitée. La concession peut être
@@ -866,7 +881,7 @@ d’horaire, d’exploitation, de transports et de tarifs.
 
 ques de transport dont les intérêts sont touchés doivent être consultés
 avant qu’une décision soit prise sur une demande de concession.
-Art. 2951
+Art. 2953
 2. Entreprises
 sises à l’étranger
 a. Autorisation
@@ -897,20 +912,11 @@ entreprises suisses à transporter à des conditions équivalentes des personnes
 4 L’autorisation est délivrée pour une durée déterminée. Elle peut être
 renouvelée, modifiée ou annulée.
 
-Art. 3052
-b. Concession de
-routes
-
-51
 52
+53
 
-1 Les entreprises sises à l’étranger qui transportent régulièrement des
-
-personnes ou des marchandises sur des lignes aériennes doivent être
-titulaires d’une concession de routes. La concession est octroyée uni-
-
-Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le 15 nov. 1998
-(RO 1998 2566 2569; FF 1997 III 1058).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er avril 2007
+(RO 2006 1989, 2007 915; FF 2005 3651).
 Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le 15 nov. 1998
 (RO 1998 2566 2569; FF 1997 III 1058).
 
@@ -920,7 +926,14 @@ Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le 15
 
 Aviation
 
-quement aux entreprises déjà titulaires de l’autorisation d’exploitation
+Art. 3054
+b. Concession de
+routes
+
+1 Les entreprises sises à l’étranger qui transportent régulièrement des
+
+personnes ou des marchandises sur des lignes aériennes doivent être
+titulaires d’une concession de routes. La concession est octroyée uniquement aux entreprises déjà titulaires de l’autorisation d’exploitation
 prévue à l’art. 29.
 2 L’office octroie la concession si les conditions fixées dans les traités
 
@@ -934,7 +947,7 @@ garantie.
 4 Pour la conclusion d’accords bilatéraux et multilatéraux, la Confédé-
 
 ration veille à l’emploi de «multiple désignations».
-Art. 3153
+Art. 3155
 3. Dispositions
 communes
 a. Délimitation
@@ -949,9 +962,9 @@ b. Cabotage
 Le transport commercial de personnes ou de marchandises entre deux
 points du territoire suisse est en principe réservé aux entreprises suisses à moins que les traités internationaux n’en disposent autrement.
 
-Art. 3254
+Art. 3256
 
-Art. 3355
+Art. 3357
 4. Ecoles
 
 1 Les entreprises qui instruisent le personnel aéronautique doivent être
@@ -964,10 +977,7 @@ s’il possède les droits d’usage requis sur un aérodrome adéquat.
 3 Le Conseil fédéral règle les modalités et la procédure d’octroi des
 
 autorisations.
-Art. 3456
-Art. 3557
 
-53
 54
 55
 56
@@ -981,15 +991,18 @@ Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le 15
 (RO 1998 2566 2569; FF 1997 III 1058).
 Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le 15 nov. 1998
 (RO 1998 2566 2569; FF 1997 III 1058).
-Abrogé par le ch. I de la LF du 18 juin 1993 (RO 1994 3010; FF 1992 I 587).
-Abrogé par le ch. I de la LF du 26 juin 1998 (RO 1998 2566; FF 1997 III 1058).
+Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le 15 nov. 1998
+(RO 1998 2566 2569; FF 1997 III 1058).
 
 748.0
 
-Aviation - LF
+Aviation – LF
+
+Art. 3458
+Art. 3559
 
 Chapitre III: L’infrastructure
-Art. 3658
+Art. 3660
 I. Aérodrome
 1. Compétence,
 hydro-aérodromes
@@ -1005,7 +1018,7 @@ d’exploitation
 tion et l’exploitation des aérodromes.
 2 Il peut limiter le nombre d’hydro-aérodromes.
 
-Art. 36a59
+Art. 36a61
 vert à l’aviation publique (aéroport). Cette concession est octroyée par
 le département.
 2 Le concessionnaire est autorisé à exploiter l’aéroport à titre commer-
@@ -1020,23 +1033,24 @@ concessionnaire continue de répondre envers la Confédération de
 l’exécution des obligations dérivant de la loi ou de la concession.
 4 Le concessionnaire dispose du droit d’expropriation.
 
-Art. 36b60
+Art. 36b62
 b. Autorisation
 d’exploitation
+
+58
+59
+60
+61
+
+62
 
 1 Pour l’exploitation des autres aérodromes (champs d’aviation), une
 
 autorisation d’exploitation est requise. Cette dernière est délivrée par
 l’office.
-2 L’autorisation d’exploitation fixe les droits et obligations inhérents à
 
-l’exploitation d’un champ d’aviation.
-
-58
-59
-
-60
-
+Abrogé par le ch. I de la LF du 18 juin 1993 (RO 1994 3010; FF 1992 I 587).
+Abrogé par le ch. I de la LF du 26 juin 1998 (RO 1998 2566; FF 1997 III 1058).
 Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er août 2001
 (RO 2001 1678 1679; FF 1998 4898).
 Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification
@@ -1052,7 +1066,10 @@ FF 1998 2221).
 
 Aviation
 
-Art. 36c61
+2 L’autorisation d’exploitation fixe les droits et obligations inhérents à
+
+l’exploitation d’un champ d’aviation.
+Art. 36c63
 c. Règlement
 d’exploitation
 
@@ -1077,7 +1094,7 @@ l’office.
 mise en place ou de la modification d’une installation d’aéroport,
 l’office approuve ce règlement au plus tôt lors de l’approbation des
 plans du projet.
-Art. 36d62
+Art. 36d64
 d. Modifications
 importantes du
 règlement
@@ -1092,20 +1109,13 @@ des communes concernés et mise à l’enquête pendant 30 jours.
 3 La procédure d’élimination des divergences au sein de l’administra-
 
 tion fédérale est régie par l’art. 62b de la loi fédérale du 21 mars 1997
-sur l’organisation du gouvernement et de l’administration63.
-4 Quiconque a qualité de partie en vertu de la loi fédérale du 20 dé-
-
-cembre 1968 sur la procédure administrative64 peut faire opposition
-auprès de l’office pendant le délai de mise à l’enquête. Toute personne
-qui n’a pas fait opposition est exclue de la suite de la procédure.
-5 Les communes font valoir leurs droits par voie d’opposition.
-
-61
-
-62
+sur l’organisation du gouvernement et de l’administration65.
 
 63
+
 64
+
+65
 
 16
 
@@ -1116,13 +1126,19 @@ Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la sim
 des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
 FF 1998 2221).
 RS 172.010
-RS 172.021
 
 748.0
 
-Aviation - LF
+Aviation – LF
 
-Art. 3765
+4 Quiconque a qualité de partie en vertu de la loi fédérale du 20 dé-
+
+cembre 1968 sur la procédure administrative66 peut faire opposition
+auprès de l’office pendant le délai de mise à l’enquête. Toute personne
+qui n’a pas fait opposition est exclue de la suite de la procédure.
+5 Les communes font valoir leurs droits par voie d’opposition.
+
+Art. 3767
 3. Procédure
 d’approbation
 des plans
@@ -1157,21 +1173,10 @@ de l’aérodrome.
 
 considérables sur l’aménagement du territoire et sur l’environnement
 présuppose qu’un plan sectoriel conforme à la loi du 22 juin 1979 sur
-l’aménagement du territoire66 ait été établi.
-Art. 37a67
+l’aménagement du territoire68 ait été établi.
+Art. 37a69
 b. Droit
 applicable
-
-La procédure d’approbation des plans est régie par la présente loi et,
-subsidiairement, pour les aéroports, par la loi fédérale du 20 juin 1930
-sur l’expropriation (LEx)68.
-Art. 37b69
-
-c. Procédure
-ordinaire;
-ouverture
-
-65
 
 66
 67
@@ -1179,8 +1184,13 @@ ouverture
 68
 69
 
-La demande d’approbation des plans doit être adressée avec les documents requis à l’autorité compétente. Cette dernière vérifie si le dossier est complet et, au besoin, le fait compléter.
+70
 
+La procédure d’approbation des plans est régie par la présente loi et,
+subsidiairement, pour les aéroports, par la loi fédérale du 20 juin 1930
+sur l’expropriation (LEx)70.
+
+RS 172.021
 Nouvelle teneur selon le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
 (RO 1999 3071 3124; FF 1998 2221).
@@ -1190,10 +1200,6 @@ teneur selon le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simp
 procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
 FF 1998 2221).
 RS 711
-Introduit par le ch. I de la LF du 18 juin 1993 (RO 1994 3010; FF 1992 I 587). Nouvelle
-teneur selon le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des
-procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
-FF 1998 2221).
 
 17
 
@@ -1201,7 +1207,14 @@ FF 1998 2221).
 
 Aviation
 
-Art. 37c70
+Art. 37b71
+c. Procédure
+ordinaire;
+ouverture
+
+La demande d’approbation des plans doit être adressée avec les documents requis à l’autorité compétente. Cette dernière vérifie si le dossier est complet et, au besoin, le fait compléter.
+Art. 37c72
+
 d. Piquetage
 
 1 Avant la mise à l’enquête de la demande, l’entreprise requérante doit
@@ -1218,7 +1231,7 @@ l’autorité chargée de l’approbation des plans peut accorder une dérogatio
 
 vent être adressées sans retard à l’autorité chargée de l’approbation des
 plans, mais au plus tard à l’expiration du délai de mise à l’enquête.
-Art. 37d71
+Art. 37d73
 e. Consultation;
 publication et
 mise à l’enquête
@@ -1232,15 +1245,14 @@ délai.
 des communes concernés et mise à l’enquête pendant 30 jours.
 3 Pour les aéroports, la mise à l’enquête institue le ban d’expropriation
 
-visé aux art. 42 à 44 LEx72.
-Art. 37e73
+visé aux art. 42 à 44 LEx74.
+Art. 37e75
 f. Avis personnel
-
-70
 
 71
 
 72
+
 73
 
 74
@@ -1248,15 +1260,15 @@ f. Avis personnel
 18
 
 L’entreprise requérante adresse aux intéressés, au plus tard lors de la
-mise à l’enquête, un avis personnel les informant des droits à exproprier conformément à l’art. 31 LEx74.
+mise à l’enquête, un avis personnel les informant des droits à exproprier conformément à l’art. 31 LEx76.
 
-Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification
-des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
+Introduit par le ch. I de la LF du 18 juin 1993 (RO 1994 3010; FF 1992 I 587). Nouvelle
+teneur selon le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des
+procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
 FF 1998 2221).
 Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification
 des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
 FF 1998 2221).
-RS 711
 Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification
 des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
 FF 1998 2221).
@@ -1264,14 +1276,14 @@ RS 711
 
 748.0
 
-Aviation - LF
+Aviation – LF
 
-Art. 37f75
+Art. 37f77
 g. Opposition
 
 1 Quiconque a qualité de partie en vertu de la loi fédérale du 20 dé-
 
-cembre 1968 sur la procédure administrative76 ou de la LEx77 peut
+cembre 1968 sur la procédure administrative78 ou de la LEx79 peut
 faire opposition auprès de l’autorité chargée de l’approbation des plans
 pendant le délai de mise à l’enquête. Toute personne qui n’a pas fait
 opposition est exclue de la suite de la procédure.
@@ -1282,7 +1294,7 @@ même délai pour les installations d’aéroport. Les oppositions et les
 demandes déposées ultérieurement en vertu des art. 39 à 41 LEx doivent être adressées au département.
 3 Les communes font valoir leurs droits par voie d’opposition.
 
-Art. 37g78
+Art. 37g80
 h. Elimination
 des divergences
 au sein de
@@ -1291,8 +1303,8 @@ fédérale
 
 La procédure d’élimination des divergences au sein de l’administration
 fédérale est régie par l’art. 62b de la loi fédérale du 21 mars 1997 sur
-l’organisation du gouvernement et de l’administration79.
-Art. 37h80
+l’organisation du gouvernement et de l’administration81.
+Art. 37h82
 
 4. Décision
 d’approbation
@@ -1316,11 +1328,18 @@ force de la décision.
 
 76
 77
-78
 
+78
 79
 80
 
+81
+82
+
+Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification
+des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
+FF 1998 2221).
+RS 711
 Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification
 des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
 FF 1998 2221).
@@ -1340,7 +1359,7 @@ FF 1998 2221).
 
 Aviation
 
-Art. 37i81
+Art. 37i83
 5. Procédure
 simplifiée
 
@@ -1378,7 +1397,7 @@ se prononcer.
 4 Au surplus, la procédure ordinaire est applicable. En cas de doute,
 
 cette dernière est appliquée.
-Art. 37k82
+Art. 37k84
 6. Procédure
 d’estimation;
 envoi en
@@ -1389,17 +1408,17 @@ anticipé
 
 tions d’aéroport, une procédure d’estimation est ouverte, au besoin,
 devant la commission d’estimation, conformément aux dispositions de
-la LEx83. Seules les prétentions qui ont été produites sont prises en
+la LEx85. Seules les prétentions qui ont été produites sont prises en
 considération.
 2 Le département transmet au président de la commission d’estimation
 les plans approuvés, le plan d’expropriation, le tableau des droits
 expropriés ainsi que les prétentions qui ont été produites.
 
-81
-
-82
-
 83
+
+84
+
+85
 
 20
 
@@ -1413,7 +1432,7 @@ RS 711
 
 748.0
 
-Aviation - LF
+Aviation – LF
 
 3 Le président de la commission d’estimation peut autoriser l’envoi en
 
@@ -1421,7 +1440,7 @@ possession anticipé lorsque l’approbation des plans est exécutoire.
 L’expropriant est présumé subir un préjudice sérieux s’il ne bénéficie
 pas de l’entrée en possession anticipée. Au surplus, l’art. 76 LEx est
 applicable.
-Art. 37l84
+Art. 37l86
 7. Remembrement; compétence
 
 1 Si les droits réels nécessaires à la réalisation d’un projet concernant
@@ -1471,7 +1490,7 @@ nécessaire à la construction de l’aéroport.
 truction de l’aéroport sont mis à la charge de ce dernier. Si le remembrement n’est nécessaire que pour les besoins de cette construction,
 l’entreprise requérante supporte la totalité des frais.
 
-84
+86
 
 Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification
 des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
@@ -1483,7 +1502,7 @@ FF 1998 2221).
 
 Aviation
 
-Art. 37m85
+Art. 37m87
 8. Installations
 annexes
 
@@ -1502,7 +1521,7 @@ l’aviation, ni entraver l’exploitation de l’aérodrome.
 
 le droit fédéral et le droit cantonal contre les décisions rendues par des
 autorités cantonales en application de la présente loi ou de ses dispositions d’exécution.
-Art. 37n86
+Art. 37n88
 9. Mise en
 réserve des
 terrains
@@ -1524,14 +1543,14 @@ et des propriétaires fonciers incombe aux cantons.
 
 publiées dans les communes concernées, avec indication du délai de
 recours. Le recours n’a pas d’effet suspensif.
-Art. 37o87
+Art. 37o89
 b. Effet
 
-85
-
-86
-
 87
+
+88
+
+89
 
 22
 
@@ -1553,9 +1572,9 @@ FF 1998 2221).
 
 748.0
 
-Aviation - LF
+Aviation – LF
 
-Art. 37p88
+Art. 37p90
 c. Suppression
 
 1 La décision définissant une zone réservée est caduque dès l’entrée en
@@ -1573,7 +1592,7 @@ que l’installation d’aéroport projetée ne sera pas réalisée.
 3 La décision doit être publiée dans les communes concernées, avec
 
 indication du délai de recours.
-Art. 37q89
+Art. 37q91
 B. Alignements
 a. Détermination
 
@@ -1592,15 +1611,15 @@ approuvés.
 
 décisions portant sur les alignements sont publiées dans les
 communes concernées, avec indication du délai de recours.
-Art. 37r90
+Art. 37r92
 
 b. Effets
 
-88
-
-89
-
 90
+
+91
+
+92
 
 A l’intérieur des alignements, toute transformation d’une construction
 et toute autre mesure contraire au but de l’alignement sont interdites.
@@ -1624,7 +1643,7 @@ FF 1998 2221).
 
 Aviation
 
-Art. 37s91
+Art. 37s93
 c. Suppression
 
 1 L’office supprime, d’office ou sur requête de l’exploitant de l’aéro-
@@ -1638,15 +1657,15 @@ recours.
 
 3 Les dispositions relatives à l’enrichissement illégitime s’appliquent
 
-par analogie si une indemnité a été versée. En cas de transfert de propriété, c’est le nouveau propriétaire qui est tenu à restitution. Les litiges sont tranchés par la commission d’estimation. ...92
-Art. 37t93
+par analogie si une indemnité a été versée. En cas de transfert de propriété, c’est le nouveau propriétaire qui est tenu à restitution. Les litiges sont tranchés par la commission d’estimation. ...94
+Art. 37t95
 C. Actes
 préparatoires
 
-A l’intérieur des alignements et des zones réservées dont l’emplacement a déjà été défini ou est en cours de définition, des actes préparatoires peuvent être entrepris. L’art. 15 LEx94 s’applique par analogie.
+A l’intérieur des alignements et des zones réservées dont l’emplacement a déjà été défini ou est en cours de définition, des actes préparatoires peuvent être entrepris. L’art. 15 LEx96 s’applique par analogie.
 Art. 38
 
-10.95 Droit
+10.97 Droit
 d’usage
 
 1 Dans la mesure où les intérêts militaires le permettent, les aérodro-
@@ -1662,13 +1681,13 @@ civile.
 
 et 2 sont réservés.
 
-91
-
-92
 93
 
 94
 95
+
+96
+97
 
 24
 
@@ -1685,10 +1704,10 @@ Anciennement ch. 3.
 
 748.0
 
-Aviation - LF
+Aviation – LF
 
-Art. 3996
-11.97 Tarifs des
+Art. 3998
+11.99 Tarifs des
 aérodromes
 
 1 L’office surveille les tarifs des aérodromes publics pour autant qu’ils
@@ -1698,7 +1717,7 @@ s’appliquent aux installations utilisées pour le trafic aérien.
 
 compte des différents degrés des émissions de bruit et de substances
 nocives des aéronefs.
-Art. 4098
+Art. 40100
 II. Service de la
 navigation
 aérienne
@@ -1711,30 +1730,30 @@ aérienne, en tout ou en partie, à une société anonyme d’économie
 mixte sans but lucratif (société) dont la majorité du capital appartient à
 la Confédération et dont les statuts sont approuvés par le Conseil fédéral. Le service civil et le service militaire de la navigation aérienne
 sont coordonnés en fonction des besoins. Toute activité relevant de la
-puissance publique reste réservée à la Confédération.99
+puissance publique reste réservée à la Confédération.101
 2bis La Confédération veille à ce que la société soit dotée d’un capital
 suffisant. Si la société réalise un bénéfice, elle peut l’utiliser à la constitution de réserves destinées au financement d’investissements ou, le
-cas échéant, à la couverture de pertes.100
+cas échéant, à la couverture de pertes.102
 2ter La Confédération peut financer initialement, en tout ou en partie,
 
 les obligations supplémentaires de la société envers ses institutions de
 prévoyance lorsque ces obligations découlent de l’établissement des
-comptes selon des normes internationalement reconnues.101
+comptes selon des normes internationalement reconnues.103
 2quater La Confédération finance, en tout ou en partie, le capital de couverture supplémentaire prévu par l’ancien droit pour les départs à la
 retraite anticipée des contrôleurs militaires de la circulation aérienne,
-en lieu et place des institutions de prévoyance de la société.102
+en lieu et place des institutions de prévoyance de la société.104
 2quinquies Le Conseil fédéral détermine le mode, le moment et le mon-
 
 tant du financement de la société et des paiements aux institutions de
-prévoyance de cette dernière.103
-96
-97
+prévoyance de cette dernière.105
 98
 99
 100
 101
 102
 103
+104
+105
 
 Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
 1er janv. 1995 (RO 1994 3010 3027; FF 1992 I 587).
@@ -1765,11 +1784,11 @@ communale.
 
 gation aérienne avec l’autorisation de l’office, lequel peut aussi l’y
 contraindre si la sécurité de l’aviation l’exige.
-5 ...104
+5 ...106
 6 L’activité des services de la navigation aérienne n’est pas limitée aux
 
 frontières nationales.
-Art. 40a105
+Art. 40a107
 2. Installations
 de navigation
 aérienne
@@ -1782,12 +1801,12 @@ l’office.
 3 L’entreprise qui demande l’approbation des plans pour des mesures
 
 de navigation aérienne dispose du droit d’expropriation.
-Art. 40b106
+Art. 40b108
 3. Usage de la
 propriété de tiers
 
 La Confédération et la société ont le droit d’user de la propriété publique ou privée pour y placer des installations de navigation aérienne.
-Art. 41107
+Art. 41109
 
 III. Obstacles
 à l’aviation
@@ -1800,26 +1819,26 @@ obstacles ou pour les adapter aux nécessités de la sécurité de l’aviation.
 
 sion totale ou partielle d’obstacles à la navigation aérienne.
 
-104
-105
+106
+107
 
 Abrogé par le ch. I de la LF du 21 mars 2003 (RO 2003 2179; FF 2002 4127).
 Introduit par le ch. I de la LF du 18 juin 1993 (RO 1994 3010; FF 1992 I 587). Nouvelle
 teneur selon le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification des
 procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
 FF 1998 2221).
-106 Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995
+108 Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995
 (RO 1994 3010 3027; FF 1992 I 587).
-107 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le
+109 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le
 1er janv. 1974 (RO 1973 1738 1750; FF 1971 I 287).
 
 26
 
 748.0
 
-Aviation - LF
+Aviation – LF
 
-Art. 42108
+Art. 42110
 IV. Restrictions
 de la propriété
 foncière
@@ -1831,7 +1850,7 @@ a.
 
 que des bâtiments ou autres obstacles ne peuvent être élevés
 dans un rayon déterminé autour d’aérodromes publics ou
-d’installations de navigation aérienne109 ou à une distance
+d’installations de navigation aérienne111 ou à une distance
 déterminée de routes aériennes que s’ils ne compromettent pas
 la sécurité de l’aviation (zone de sécurité);
 
@@ -1846,28 +1865,28 @@ bruit).
 2 Le Conseil fédéral peut prescrire que de telles zones de sécurité et de
 
 bruit doivent aussi être établies sur le territoire suisse pour des aérodromes publics, des installations de navigation aérienne ou des routes
-aériennes sis à l’étranger.110
+aériennes sis à l’étranger.112
 3 L’étendue territoriale et la nature des restrictions apportées à la pro-
 
 priété en faveur d’un aérodrome public sis en Suisse doivent être
 fixées dans des plans de zone par l’exploitant de l’aérodrome. Les gouvernements des cantons intéressés, l’office et l’Office fédéral de
-l’environnement111 seront entendus.112
+l’environnement113 seront entendus.114
 4 Pour les aérodromes publics sis à l’étranger, l’office se substitue dans
 
 les cas prévus à l’al. 3, à l’exploitant de l’aérodrome; il agit de concert
-avec les autres organes fédéraux intéressés.113
+avec les autres organes fédéraux intéressés.115
 5 Les prescriptions de la législation fédérale sur la protection de l’envi-
 
-ronnement relatives au bruit, sont réservées.114
-
-108
-109
+ronnement relatives au bruit, sont réservées.116
 
 110
 111
+
 112
 113
 114
+115
+116
 
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le
 1er janv. 1974 (RO 1973 1738 1750; FF 1971 I 287).
@@ -1891,7 +1910,7 @@ Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 
 
 Aviation
 
-Art. 43115
+Art. 43117
 b. Procédure
 
 1 Les plans de zone seront déposés publiquement dans les communes,
@@ -1902,7 +1921,7 @@ et par l’office s’ils sont établis au profit d’un aérodrome situé à
 l’étranger, d’une installation de navigation aérienne ou d’une route
 aérienne. Dès le dépôt, aucune disposition touchant un bien-fonds
 soumis à restriction, qui serait en opposition avec le plan de zone, ne
-doit plus être prise sans l’autorisation du déposant.116
+doit plus être prise sans l’autorisation du déposant.118
 2 S’il est formé opposition et qu’aucune entente ne soit possible,
 l’autorité cantonale compétente transmet l’opposition à l’office.
 3 Le département statue sur les oppositions et approuve les plans de
@@ -1911,7 +1930,7 @@ zone soumis par l’exploitant d’aérodrome ou par l’office.
 4 Après avoir été approuvé, le plan de zone acquiert force obligatoire
 
 par sa publication dans la feuille officielle cantonale.
-Art. 44117 118
+Art. 44119 120
 c. Indemnités
 
 1 La restriction de la propriété foncière par le plan de zone donne droit
@@ -1932,17 +1951,17 @@ est établi en faveur d’un aérodrome sis en Suisse;
 b.
 
 auprès de l’office, lorsque le plan de zone est établi en faveur
-d’un aérodrome sis à l’étranger, d’une installation de navigation aérienne ou d’une route aérienne.119
+d’un aérodrome sis à l’étranger, d’une installation de navigation aérienne ou d’une route aérienne.121
 
 4 Lorsque l’existence ou l’étendue des prétentions sont contestées, la
 
 procédure d’estimation prévue dans la législation fédérale sur l’expropriation est applicable par analogie.
 
-115
-116
 117
 118
 119
+120
+121
 
 28
 
@@ -1958,12 +1977,12 @@ Nouvelle teneur selon le ch. I de la LF du 24 juin 1977, en vigueur depuis le
 
 748.0
 
-Aviation - LF
+Aviation – LF
 
-Art. 44a120
+Art. 44a122
 d. ...
 
-Art. 44b121 122
+Art. 44b123 124
 e. Aérodromes
 privés
 
@@ -1977,7 +1996,7 @@ formes du droit privé.
 
 tions en la matière, l’autorisation d’exploiter l’aérodrome sera refusée
 ou retirée.
-Art. 45123
+Art. 45125
 V. Répartition
 des frais
 1. Exploitant
@@ -1997,9 +2016,9 @@ sis en Suisse;
 b.
 
 les indemnités dues selon l’art. 44, al. 1, lorsque l’aérodrome
-est situé en Suisse.124
+est situé en Suisse.126
 
-3 ...125
+3 ...127
 
 Art. 46
 2. Entreprises de
@@ -2009,19 +2028,19 @@ Les frais extraordinaires de la navigation aérienne occasionnés par
 l’exploitation de lignes aériennes déterminées peuvent aussi être mis à
 la charge des entreprises de transports aériens intéressées.
 
-120
-121
 122
+123
+124
 
 Anciennement art. 44 bis.
 Anciennement art. 44 ter.
 Introduit par le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 1er janv. 1974
 (RO 1973 1738 1750; FF 1971 I 287).
-123 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le
+125 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le
 1er janv. 1974 (RO 1973 1738 1750; FF 1971 I 287).
-124 Nouvelle teneur selon le ch. I de la LF du 24 juin 1977, en vigueur depuis le
+126 Nouvelle teneur selon le ch. I de la LF du 24 juin 1977, en vigueur depuis le
 1er janv. 1978 (RO 1977 2110 2115; FF 1976 III 1267).
-125 Abrogé par le ch. I 62 de la LF du 14 déc. 1984 relative aux mesures d’économie 1984
+127 Abrogé par le ch. I 62 de la LF du 14 déc. 1984 relative aux mesures d’économie 1984
 (RO 1985 660; FF 1984 I 1281).
 
 29
@@ -2030,7 +2049,7 @@ Introduit par le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 1er janv.
 
 Aviation
 
-Art. 47126
+Art. 47128
 3. Tiers
 
 1 Si des tiers construisent subséquemment des installations, ils supportent seuls les dépenses auxquelles ils doivent consentir pour adapter
@@ -2038,7 +2057,7 @@ ces installations aux nécessités de la sécurité de l’aviation.
 2 Si l’adaptation d’une nouvelle installation indispensable entraîne des
 
 frais excessivement élevés, la Confédération peut allouer une indemnité spéciale.
-Art. 48127
+Art. 48129
 4. Confédération
 
 1 Sous réserve des art. 45 à 47, la Confédération supporte les dépenses
@@ -2070,29 +2089,29 @@ selon des principes uniformes.
 4 Le tarif des redevances perçues par la société est soumis à l’approba-
 
 tion du département.
-Art. 49128
-Art. 50129
+Art. 49130
+Art. 50131
 
-126
+128
 
 Nouvelle teneur selon le ch. I 62 de la LF du 14 déc. 1984 relative aux mesures
 d’économie 1984, en vigueur depuis le 1er janv. 1986 (RO 1985 660; FF 1984 I 1281).
 Voir aussi la disp. trans. à la fin de ladite loi.
-127 Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
+129 Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
 1er janv. 1995 (RO 1994 3010 3027; FF 1992 I 587).
-128 Abrogé par le ch. I de la LF du 17 déc. 1971 (RO 1973 1738; FF 1971 I 287).
-129 Abrogé par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et simplification des
+130 Abrogé par le ch. I de la LF du 17 déc. 1971 (RO 1973 1738; FF 1971 I 287).
+131 Abrogé par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et simplification des
 procédures de décision (RO 1999 3071; FF 1998 2221).
 
 30
 
 748.0
 
-Aviation - LF
+Aviation – LF
 
 Titre deuxième: Aéronefs et personnel aéronautique
 Chapitre premier: Les aéronefs
-Art. 51130
+Art. 51132
 I. Classement
 
 1 Le Conseil fédéral arrête les prescriptions sur le classement des aéro-
@@ -2113,7 +2132,7 @@ particulières s’appliquent (art. 2 et 108).
 
 occupant, habiliter les cantons à prendre des mesures, notamment pour
 réduire les nuisances et le danger auquel personnes et biens sont exposés au sol.
-Art. 52131
+Art. 52133
 II. Registre
 matricule
 1. En général
@@ -2130,7 +2149,7 @@ b.
 
 s’il remplit les conditions d’admission aux examens prescrits;
 
-c.132 si, sous l’aspect des rapports de propriété, il satisfait aux conditions fixées par le Conseil fédéral. En ce qui concerne les
+c.134 si, sous l’aspect des rapports de propriété, il satisfait aux conditions fixées par le Conseil fédéral. En ce qui concerne les
 ressortissants d’Etats étrangers, le Conseil fédéral peut, pour
 autant qu’aucune obligation internationale ne s’y oppose, faire
 dépendre les conditions de la réciprocité que ces Etats accordent à la Suisse. Pour ce faire, il peut conclure des accords
@@ -2143,13 +2162,13 @@ de la propriété.
 
 le contenu, la modification et la radiation des immatriculations.
 
-130
+132
 
 Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
 1er janv. 1995 (RO 1994 3010 3027; FF 1992 I 587).
-131 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le
+133 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le
 1er janv. 1974 (RO 1973 1738 1750; FF 1971 I 287).
-132 Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er avril 1994
+134 Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er avril 1994
 (RO 1994 733 734; FF 1993 I 757).
 
 31
@@ -2158,7 +2177,7 @@ Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
 
 Aviation
 
-Art. 53 et 54133
+Art. 53 et 54135
 2. et 3. ...
 
 Art. 55
@@ -2166,13 +2185,13 @@ Art. 55
 juridiques
 
 Les aéronefs immatriculés dans le registre matricule suisse sont réputés suisses.
-Art. 56134
+Art. 56136
 
 III. Certificats
 
 1 L’office atteste pour les aéronefs immatriculés au registre matricule
 
-suisse:135
+suisse:137
 a.
 
 l’immatriculation, dans le certificat d’immatriculation;
@@ -2181,28 +2200,26 @@ b.
 
 la navigabilité, dans le certificat de navigabilité;
 
-c.136 l’émission de bruit et de substances nocives des aéronefs à
+c.138 l’émission de bruit et de substances nocives des aéronefs à
 moteur, dans le certificat de bruit et d’émission de substances
 nocives;
 d.
 
-...137
+...139
 
 2 Le Conseil fédéral peut prescrire la réunion des certificats de navi-
 
-gabilité, de bruit et d’émission de substances nocives.138
-3 ...139
+gabilité, de bruit et d’émission de substances nocives.140
+3 ...141
 4 Se fondant sur des accords internationaux, le Conseil fédéral édicte
 
 des prescriptions sur l’octroi, la durée de validité, le renouvellement et
-le retrait des licences et des certificats.140
-Art. 57141
+le retrait des licences et des certificats.142
+Art. 57143
 IV. Construction
 et exploitation
 des aéronefs
 
-133
-134
 135
 136
 137
@@ -2210,6 +2227,8 @@ des aéronefs
 139
 140
 141
+142
+143
 
 32
 
@@ -2236,7 +2255,7 @@ Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
 
 748.0
 
-Aviation - LF
+Aviation – LF
 
 2 Le département peut édicter des prescriptions sur la construction de
 
@@ -2244,7 +2263,7 @@ certaines parties d’aéronefs.
 3 Les entreprises de construction et les entreprises d’entretien d’aéro-
 
 nefs doivent être titulaires d’une licence de l’office.
-Art. 58142
+Art. 58144
 V. Examen
 des aéronefs
 et des appareils
@@ -2253,10 +2272,10 @@ aéronautiques
 1 La navigabilité des aéronefs immatriculés au registre matricule ainsi
 
 que l’émission de bruit et de substances nocives des aéronefs à moteur
-doivent être contrôlées.143
+doivent être contrôlées.145
 2 Le département édicte des prescriptions sur les exigences de naviga-
 
-bilité et sur la limitation des émissions sonores et polluantes des aéronefs à moteur.144
+bilité et sur la limitation des émissions sonores et polluantes des aéronefs à moteur.146
 3 L’office édicte un règlement concernant l’examen des aéronefs. Il
 
 désigne les appareils autres que des aéronefs qui sont soumis à un examen.
@@ -2282,13 +2301,13 @@ conduite d’un aéronef, spécialement les navigateurs, les radiotélégraphist
 former du personnel aéronautique doivent, pour exercer leur activité,
 être au bénéfice d’une licence de l’office, à renouveler périodiquement.
 
-142
+144
 
 Nouvelle teneur selon le ch I. de la LF du 17 déc. 1971, en vigueur depuis le
 1er janv. 1974 (RO 1973 1738 1750; FF 1971 I 287).
-143 Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
+145 Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
 1er janv. 1995 (RO 1994 3010 3027; FF 1992 I 587).
-144 Nouvelle teneur selon le ch. II 8 de l’annexe à la LF du 22 mars 2002 sur l’adaptation des
+146 Nouvelle teneur selon le ch. II 8 de l’annexe à la LF du 22 mars 2002 sur l’adaptation des
 dispositions du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003
 (RO 2003 187 188; FF 2001 3657)..
 
@@ -2309,7 +2328,7 @@ II. Cartes d’élève 1 Celui qui veut se former à une activité pour laquelle
 
 obligatoire en vertu de l’art. 60 doit avoir une carte d’élève délivrée
 par l’office.
-2 ...145
+2 ...147
 
 Art. 62
 III. Certificats
@@ -2350,7 +2369,7 @@ l’aéronef.
 
 a.
 
-145
+147
 
 34
 
@@ -2361,7 +2380,7 @@ Abrogé par le ch. I de la LF du 17 déc. 1971 (RO 1973 1738; FF 1971 I 287).
 
 748.0
 
-Aviation - LF
+Aviation – LF
 
 b.
 
@@ -2473,14 +2492,14 @@ prescriptions
 
 1 Le Conseil fédéral édicte des prescriptions sur l’obligation de fournir
 
-Art. 74146
+Art. 74148
 des garanties, en particulier sur leur montant et sur la délivrance d’attestations officielles relatives au genre, au montant et à la durée de
 validité des garanties fournies.
 2 Il peut étendre l’obligation de fournir des garanties à certaines caté-
 
 gories d’aéronefs suisses qui ne sont pas inscrites au registre matricule.
 
-146
+148
 
 36
 
@@ -2489,7 +2508,7 @@ Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
 
 748.0
 
-Aviation - LF
+Aviation – LF
 
 3 Par analogie à la législation sur la circulation routière, le Conseil
 
@@ -2497,7 +2516,7 @@ fédéral peut édicter des prescriptions relatives aux dommages causés
 par des aéronefs inconnus ou non assurés.
 
 Titre deuxième: Le droit de transport aérien
-Art. 75147
+Art. 75149
 I. Généralités
 
 1 Après avoir entendu la commission de l’aviation, le Conseil fédéral
@@ -2522,7 +2541,7 @@ montant plus élevé au titre de la responsabilité civile.
 5 Le Conseil fédéral peut édicter des prescriptions sur l’instauration
 
 d’un système d’indemnisation par une assurance qui, en cas de limitation de la somme de la responsabilité civile, assurerait, à titre complémentaire, la couverture totale ou partielle des droits à réparation à la
-suite d’un décès ou de lésions corporelles; il peut prévoir que des primes correspondantes soient perçues lors de la vente des billets de passage.148
+suite d’un décès ou de lésions corporelles; il peut prévoir que des primes correspondantes soient perçues lors de la vente des billets de passage.150
 Art. 76
 II. Réserve
 de la législation
@@ -2531,11 +2550,11 @@ postale
 Les dispositions spéciales de la législation postale sont réservées pour
 le transport des envois postaux par la voie aérienne.
 
-147
+149
 
 Nouvelle teneur selon le ch. I de la LF du 24 juin 1977, en vigueur depuis le
 1er janv. 1978 (RO 1977 2110 2115; FF 1976 III 1267).
-148 Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995
+150 Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995
 (RO 1994 3010 3027; FF 1992 I 587).
 
 37
@@ -2544,7 +2563,7 @@ Nouvelle teneur selon le ch. I de la LF du 24 juin 1977, en vigueur depuis le
 
 Aviation
 
-Art. 76a149
+Art. 76a151
 III. Couverture
 
 1 Les entreprises suisses de trafic aérien commercial sont tenues de
@@ -2568,9 +2587,9 @@ d’accidents
 1 Les droits découlant de la présente loi sont garantis aux lésés qui sont
 
 assurés conformément à la loi fédérale du 20 mars 1981 sur
-l’assurance-accidents150. Les assureurs sont subrogés aux droits des
+l’assurance-accidents152. Les assureurs sont subrogés aux droits des
 assurés, conformément aux art. 72 à 75 de la loi fédérale du 6 octobre
-2000 sur la partie générale du droit des assurances sociales151.152
+2000 sur la partie générale du droit des assurances sociales153.154
 2 Tous droits plus étendus de la victime ou de ses survivants provenant
 
 d’un accident causé par un aéronef restent acquis.
@@ -2586,17 +2605,17 @@ Art. 79
 III. Droit des
 obligations
 
-149
-150
 151
 152
 153
+154
+155
 
 38
 
 En tant que les art. 64 à 78 de même que les prescriptions édictées par
 le Conseil fédéral pour leur exécution n’en disposent pas autrement,
-les dispositions du code des obligations153 sont applicables.
+les dispositions du code des obligations155 sont applicables.
 
 Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995
 (RO 1994 3010 3027; FF 1992 I 587).
@@ -2608,7 +2627,7 @@ RS 220
 
 748.0
 
-Aviation - LF
+Aviation – LF
 
 Titre quatrième: La saisie conservatoire des aéronefs
 Art. 80
@@ -2669,9 +2688,9 @@ sur la demande en mainlevée de la saisie conservatoire.
 2 Les
 
 gouvernements cantonaux arrêteront par une ordonnance les
-prescriptions nécessaires en matière de procédure;..154
+prescriptions nécessaires en matière de procédure;..156
 
-154
+156
 
 2e membre de la phrase abrogé par le ch. II 33 de la LF du 15 déc. 1989 relative à
 l’approbation d’actes législatifs des cantons par la Confédération (RO 1991 362;
@@ -2693,7 +2712,7 @@ injustifiée
 
 1 S’il a été procédé à la saisie d’un aéronef insaisissable d’après les
 
-dispositions de la présente loi ou si le débiteur a dû fournir une garantie pour en empêcher la saisie ou pour en obtenir la mainlevée, le saisissant est responsable suivant le code des obligations155 du dommage
+dispositions de la présente loi ou si le débiteur a dû fournir une garantie pour en empêcher la saisie ou pour en obtenir la mainlevée, le saisissant est responsable suivant le code des obligations157 du dommage
 en résultant pour l’exploitant ou le propriétaire.
 2 La même règle s’applique en cas de saisie conservatoire opérée sans
 
@@ -2724,15 +2743,15 @@ industrielle
 Les accords internationaux sur la protection de la propriété industrielle
 sont réservés.
 
-Titre cinquième: Dispositions pénales156
+Titre cinquième: Dispositions pénales158
 Chapitre premier: Infractions
 Art. 88
 I. Délits
 1. Interdictions
 de circuler
 
-155
-156
+157
+158
 
 40
 
@@ -2750,7 +2769,7 @@ LF du 13 déc. 2002 (RO 2006 3459).
 
 748.0
 
-Aviation - LF
+Aviation – LF
 
 2 Si le délinquant a violé en outre les prescriptions de l’art. 18 sur
 l’obligation d’atterrir, la peine sera l’emprisonnement pour deux ans
@@ -2777,8 +2796,8 @@ pour six mois au plus ou une amende de 10 000 francs au plus.
 4 Est aussi punissable celui qui a piloté ou fait piloter en dehors de
 
 Suisse un aéronef portant sans droit des marques suisses. L’art. 4, al. 2,
-du code pénal suisse157 est applicable.
-Art. 89a158
+du code pénal suisse159 est applicable.
+Art. 89a160
 2a. Inobservation des instructions d’un aéronef
 intercepteur
 
@@ -2797,7 +2816,7 @@ b.
 d’un aéronef étranger utilisé par un exploitant dont le siège de
 l’entreprise se trouve en Suisse ou qui y a sa résidence permanente.
 
-3 L’art. 4, al. 2, du code pénal159 est applicable.
+3 L’art. 4, al. 2, du code pénal161 est applicable.
 
 Art. 90
 3. Mise en
@@ -2810,13 +2829,13 @@ bre de l’équipage ou passager aura violé intentionnellement les prescription
 en danger sciemment la personne ou les biens de tiers à la surface sera
 puni de l’emprisonnement pour trois ans au plus.
 
-157
-158
+159
+160
 
 RS 311.0
 Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995
 (RO 1994 3010 3027; FF 1992 I 587).
-159 RS 311.0
+161 RS 311.0
 
 41
 
@@ -2827,7 +2846,7 @@ Aviation
 2 Si le délinquant a agi par négligence, la peine sera l’emprisonnement
 
 pour six mois au plus ou une amende de 10 000 francs au plus.
-Art 90bis 160
+Art 90bis 162
 4. Diminution
 des facultés de
 membres
@@ -2842,7 +2861,7 @@ sang ou à un examen médical complémentaire ordonnés par l’autorité
 ou qui aura fait en sorte que des mesures de ce genre ne puissent
 atteindre leur but,
 sera puni de l’emprisonnement ou de l’amende.
-Art. 91161
+Art. 91163
 
 II. Contraventions
 
@@ -2852,28 +2871,28 @@ dispositions, sous la menace de la peine prévue au présent article,
 celui qui n’aura pas exécuté une obligation contenue dans une concession ou une autorisation accordée en vertu de la présente loi, de ses
 prescriptions d’exécution ou d’un accord international sur l’aviation,
 sera puni des arrêts ou d’une amende de 20 000 francs au plus.
-2.162 Dans les cas de très peu de gravité, il est possible de renoncer à
+2.164 Dans les cas de très peu de gravité, il est possible de renoncer à
 infliger une peine.
-Art. 91bis 163
+Art. 91bis 165
 
 IIa. Autres
 dispositions
 pénales
 
 Les dispositions spéciales de la loi fédérale du 22 mars 1974 sur le
-droit pénal administratif164 (art. 14 à 18) sont applicables.
+droit pénal administratif166 (art. 14 à 18) sont applicables.
 Art. 92
 
 III. Mesures
 administratives
 1. En général
 
-160
-161
 162
-
 163
 164
+
+165
+166
 
 42
 
@@ -2893,7 +2912,7 @@ RS 313.0
 
 748.0
 
-Aviation - LF
+Aviation – LF
 
 l’office peut, indépendamment de l’introduction et du résultat de toute
 procédure pénale, prononcer:
@@ -2909,41 +2928,41 @@ Art. 93
 2. Retrait de
 concession
 
-Une concession accordée en vertu des art. 28, 30 ou 37165 peut être
+Une concession accordée en vertu des art. 28, 30 ou 37167 peut être
 retirée en tout temps sans indemnité en cas d’infraction grave ou répétée aux obligations du concessionnaire.
-Art. 94166
+Art. 94168
 
 IV. ...
 
-Art. 95167
+Art. 95169
 V. Dispositions
 générales
 
 1 Les dispositions générales de la loi fédérale du 22 mars 1974 sur le
 
-droit pénal administratif168 sont applicables aux contraventions visées
+droit pénal administratif170 sont applicables aux contraventions visées
 par l’art. 91.
-2 Les dispositions générales du code pénal suisse169 sont applicables
+2 Les dispositions générales du code pénal suisse171 sont applicables
 aux autres infractions.
 
 Chapitre II: Champ d’application et poursuite pénale
-Art. 96170
+Art. 96172
 I. Applicabilité
 des dispositions
 pénales quant
 au lieu
 1. Principe
 
-165
-166
 167
 168
 169
 170
 171
+172
+173
 
 Sous réserve des art. 89, al. 4, 97 et 97bis de la présente loi ou des art 4
-à 6 du code pénal suisse171, les dispositions pénales ne s’appliquent
+à 6 du code pénal suisse173, les dispositions pénales ne s’appliquent
 qu’à celui qui a commis un acte punissable en Suisse.
 
 Nouvelle teneur du renvoi selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le
@@ -2963,7 +2982,7 @@ RS 311.0
 
 Aviation
 
-Art. 97172
+Art. 97174
 2. Actes punissables commis à
 bord d’aéronefs
 suisses
@@ -2981,7 +3000,7 @@ l’exercice de leurs fonctions professionnelles.
 
 Suisse et n’en est pas extradé ou s’il y a été extradé en raison de cet
 acte.
-4 L’art. 6, ch. 2, du code pénal suisse173 est applicable quelle que soit
+4 L’art. 6, ch. 2, du code pénal suisse175 est applicable quelle que soit
 la nationalité de l’auteur.
 
 Art. 98
@@ -2989,17 +3008,17 @@ II. Juridiction
 
 1 Sous réserve de l’al. 2, les infractions commises à bord d’un aéronef
 
-relèvent de la juridiction pénale fédérale.174
+relèvent de la juridiction pénale fédérale.176
 2 L’office est l’autorité administrative compétente pour poursuivre et
 
 juger, selon la procédure prévue par la loi fédérale du 22 mars 1974
-sur le droit pénal administratif175, les contraventions réprimées par
-l’art. 91.176
+sur le droit pénal administratif177, les contraventions réprimées par
+l’art. 91.178
 3 L’autorité suisse compétente pourra s’abstenir de poursuivre lors-
 
 qu’une infraction aura été commise à bord d’un aéronef étranger dans
 l’espace aérien suisse ou à bord d’un aéronef suisse hors de ce même
-espace aérien.177
+espace aérien.179
 Art. 99
 III. Attributions
 du commandant
@@ -3007,18 +3026,18 @@ du commandant
 1 Si une infraction est commise à bord d’un aéronef suisse, le comman-
 
 dant doit prendre toutes les mesures requises pour la conservation des
-preuves.178
+preuves.180
 2 Jusqu’à l’intervention de l’autorité compétente, il procède aux actes
 
-d’instruction qui ne souffrent aucun délai.179
-172
-173
+d’instruction qui ne souffrent aucun délai.181
 174
 175
 176
 177
 178
 179
+180
+181
 
 44
 
@@ -3039,24 +3058,24 @@ Nouvelle teneur selon le ch. 15 de l’annexe au DPA, en vigueur depuis le 1er j
 
 748.0
 
-Aviation - LF
+Aviation – LF
 
 3 Il est autorisé à fouiller les passagers et les membres de l’équipage
 
-ainsi qu’à séquestrer les objets pouvant servir de moyens de preuve.180
+ainsi qu’à séquestrer les objets pouvant servir de moyens de preuve.182
 4 S’il y a péril en la demeure, le commandant est en droit d’arrêter pro-
 
-visoirement les suspects.181
+visoirement les suspects.183
 5 Les art. 39, 40 et 45 à 52 de la loi fédérale du 22 mars 1974 sur le
 
-droit pénal administratif182 qui concernent l’interrogatoire de l’inculpé,
+droit pénal administratif184 qui concernent l’interrogatoire de l’inculpé,
 la réunion d’informations, l’exécution de mesures de contrainte, le
-séquestre, la perquisition et l’arrestation provisoires sont applicables.183
+séquestre, la perquisition et l’arrestation provisoires sont applicables.185
 Art. 100
 IV. Communication obligatoire
 
 Toutes les autorités de police ou de justice sont tenues de communiquer à l’office tout fait punissable qui pourrait entraîner le retrait d’autorisations, licences et certificats au sens de l’art. 92.
-Art. 100bis 184
+Art. 100bis 186
 
 V. Mesures de
 prévention des
@@ -3075,19 +3094,19 @@ au moyen d’envois postaux ou de fret aériens, le commandant de
 police mentionné à l’al. 1 est en droit d’ordonner un contrôle et, au
 besoin, la fouille des envois postaux et du fret en cause. La Poste
 Suisse et ses agents sont tenus de remettre les envois postaux suspects
-à la police cantonale.185
+à la police cantonale.187
 3 Lorsqu’il existe des soupçons qu’un attentat pourrait être commis à
 bord d’un aéronef en vol, le commandant de police mentionné à l’al. 1
 est en droit d’ordonner la fouille des passagers et des bagages à main,
 pour détecter les armes et les explosifs. Le passager qui s’y oppose
 peut être exclu du vol sans indemnité.
 
-180
-181
 182
 183
 184
 185
+186
+187
 
 Nouvelle teneur selon le ch. 15 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
 (RS 313.0).
@@ -3115,8 +3134,8 @@ intérêts du trafic aérien seront aussi pris en considération. Le traitement 
 
 contrôle est réglée par les dispositions de la loi fédérale du 14 mars
 1958 sur la responsabilité de la Confédération, des membres de ses
-autorités et de ses fonctionnaires186.
-Art. 100ter 187
+autorités et de ses fonctionnaires188.
+Art. 100ter 189
 VI. Constatation 1 Les membres de l’équipage de conduite seront soumis à un examen
 de l’ébriété et
 d’états analogues approprié lorsque des indices permettent de conclure qu’ils sont pris de
@@ -3134,18 +3153,18 @@ le sang et sur les autres mesures à prendre à l’endroit des usagers de la
 route sont applicables par analogie.
 
 Troisième partie: Développement de l’aviation
-Art. 101188
+Art. 101190
 I. Prestations de
 la Confédération
 1. Aux entreprises de
-ligne189
+ligne191
 
-186
-187
+188
+189
 
 1 La Confédération peut allouer des subventions ou des prêts à l’avia-
 
-tion pour l’exploitation des lignes aériennes régulières.190
+tion pour l’exploitation des lignes aériennes régulières.192
 2 Dans tous les cas, il sera tenu compte de la situation financière du
 
 bénéficiaire.
@@ -3153,21 +3172,21 @@ bénéficiaire.
 RS 170.32
 Introduit par le ch. I de la LF du 17 déc. 1971, en vigueur depuis le 1er janv. 1974
 (RO 1973 1738 1750; FF 1971 I 287).
-188 Nouvelle teneur selon le ch. I 62 de la LF du 14 déc. 1984 relative aux mesures
+190 Nouvelle teneur selon le ch. I 62 de la LF du 14 déc. 1984 relative aux mesures
 d’économie 1984, en vigueur depuis le 1er janv. 1986 (RO 1985 660; FF 1984 I 1281).
 Voir aussi la disp. trans. à la fin de ladite loi.
-189 Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
+191 Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
 1er janv. 1995 (RO 1994 3010 3027; FF 1992 I 587).
-190 Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
+192 Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
 1er janv. 1995 (RO 1994 3010 3027; FF 1992 I 587).
 
 46
 
 748.0
 
-Aviation - LF
+Aviation – LF
 
-Art. 101a191
+Art. 101a193
 2. Aux aérodromes
 
 1 La Confédération peut allouer des prêts assortis d’intérêts et de con-
@@ -3191,11 +3210,11 @@ b.
 
 des indemnités qui doivent être versées à la suite de restrictions de la propriété foncière selon l’art. 44, al. 1.
 
-Art. 102192
+Art. 102194
 II. Participations
 
 La Confédération peut participer à des entreprises exploitant des aérodromes et à des entreprises de transport aériens lorsque l’intérêt général le justifie.
-Art. 103193
+Art. 103195
 
 III. Examen de
 la compatibilité
@@ -3204,7 +3223,7 @@ des aides d’Etat
 1 La Commission de la concurrence examine la compatibilité avec
 
 l’art. 13 de l’Accord du 21 juin 1999 entre la Confédération suisse et la
-Communauté européenne sur le transport aérien194:
+Communauté européenne sur le transport aérien196:
 a.
 
 des projets de décisions du Conseil fédéral favorisant certaines
@@ -3221,16 +3240,16 @@ c.
 
 des mesures similaires de soutien de la Communauté européenne ou de ses Etats membres.
 
-191
+193
 
 Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995
 (RO 1994 3010 3027; FF 1992 I 587).
-192 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le
+194 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1971, en vigueur depuis le
 1er janv. 1974 (RO 1973 1738 1750; FF 1971 I 287).
-193 Abrogé par le ch. I de la LF du 26 juin 1998 (RO 1998 2566; FF 1997 III 1058).
+195 Abrogé par le ch. I de la LF du 26 juin 1998 (RO 1998 2566; FF 1997 III 1058).
 Nouvelle teneur selon le ch. I de la LF du 19 mars 2004, en vigueur depuis
 le 1er sept. 2004 (RO 2004 3867 3868; FF 2003 5688).
-194 RS 0.748.127.192.68
+196 RS 0.748.127.192.68
 
 47
 
@@ -3244,7 +3263,7 @@ ral et de l’administration lors de l’examen.
 3 Les autorités chargées de prendre une décision tiennent compte du
 
 résultat de l’examen.
-Art. 103a195
+Art. 103a197
 IV. Formation et
 perfectionnement aéronautiques
 
@@ -3259,7 +3278,7 @@ détails sont réglés par contrat.
 4 Le Conseil fédéral règle la surveillance et crée un organe chargé de
 
 concilier les intérêts des services concernés.
-Art. 103b196
+Art. 103b198
 V. Ecole suisse
 d’aviation de
 transport
@@ -3277,38 +3296,38 @@ licence personnelle de l’office.
 3 Le Conseil fédéral précise ses tâches, les conditions d’admission des
 
 élèves, l’exploitation et la répartition des frais.
-Art. 103c197
+Art. 103c199
 2. Surveillance
 
 L’école est placée sous la surveillance de l’office.
-Art. 103d198
+Art. 103d200
 
 3. Prestations
 financières
 
-195
+197
 
 Le département règle les prestations financières que les élèves et les
 entreprises de transport aérien versent à l’école.
 
 Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995
 (RO 1994 3010 3027; FF 1992 I 587).
-196 Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995
-(RO 1994 3010 3027; FF 1992 I 587).
-197 Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995
-(RO 1994 3010 3027; FF 1992 I 587).
 198 Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995
+(RO 1994 3010 3027; FF 1992 I 587).
+199 Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995
+(RO 1994 3010 3027; FF 1992 I 587).
+200 Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995
 (RO 1994 3010 3027; FF 1992 I 587).
 
 48
 
 748.0
 
-Aviation - LF
+Aviation – LF
 
 Quatrième partie:
 Champ d’application et dispositions finales
-Art. 104199
+Art. 104201
 I. Réserve de la
 législation sur le
 télécommunications
@@ -3357,18 +3376,18 @@ des données
 
 1 L’office traite les données personnelles nécessaires à l’application de
 
-Art. 107a200
+Art. 107a202
 la présente loi, y compris les données relatives:
 a.
 
 aux poursuites et aux sanctions pénales et administratives
 visées par la présente loi;
 
-199
+201
 
 Nouvelle teneur selon le ch. 18 de l’appendice à la loi du 30 avril 1997 sur l’organisation
 de la Poste, en vigueur depuis le 1er janv. 1998 (RS 783.1).
-200 Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification
+202 Introduit par le ch. I 13 de la LF du 18 juin 1999 sur la coordination et la simplification
 des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
 FF 1998 2221).
 
@@ -3380,7 +3399,7 @@ Aviation
 
 b.
 
-aux capacités (y compris le certificat de bonne vie et moeurs et
+aux capacités (y compris le certificat de bonne vie et mœurs et
 l’extrait de casier judiciaire), à la qualification et à la santé du
 personnel de l’aviation civile.
 
@@ -3413,7 +3432,7 @@ les aéronefs à moteur sans occupant;
 d.
 
 les aéronefs à moteur avec occupants et dont le poids ou la
-charge alaire sont minimes.201
+charge alaire sont minimes.203
 
 2 Il peut, le cas échéant, établir des règles spéciales pour ces catégories
 
@@ -3427,7 +3446,7 @@ adaptation au
 développement
 technique
 
-201
+203
 
 50
 
@@ -3453,7 +3472,7 @@ Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
 
 748.0
 
-Aviation - LF
+Aviation – LF
 
 Art. 110
 VI. Clause
@@ -3462,13 +3481,13 @@ abrogatoire
 Sont abrogées dès l’entrée en vigueur de la présente loi toutes les dispositions contraires, notamment:
 a.
 
-l’arrêté du Conseil fédéral du 27 janvier 1920202 concernant la
+l’arrêté du Conseil fédéral du 27 janvier 1920204 concernant la
 réglementation de la circulation aérienne en Suisse et les prescriptions d’exécution édictées par le Département fédéral de
 l’environnement, des transports, de l’énergie et de la communication et l’Office aérien;
 
 b.
 
-les prescriptions du Conseil fédéral du 24 janvier 1921203 concernant la circulation des aéronefs au-dessus des eaux et sur les
+les prescriptions du Conseil fédéral du 24 janvier 1921205 concernant la circulation des aéronefs au-dessus des eaux et sur les
 eaux.
 
 Art. 111
@@ -3478,10 +3497,10 @@ exécution
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi;
 il est chargé de son exécution.
-Date de l’entrée en vigueur: 15 juin 1950204
+Date de l’entrée en vigueur: 15 juin 1950206
 
 Dispositions finales de la modification
-du 17 décembre 1971205
+du 17 décembre 1971207
 1 Lors
 
 de l’application de l’art. 44, il y a lieu de tenir également
@@ -3491,15 +3510,15 @@ de zones de sécurité ou de zones de bruit.
 
 2 Les procédures au sens de l’art. 44 qui sont engagées selon le droit
 
-cantonal lors de l’entrée en vigueur de la présente loi206, aux fins de
+cantonal lors de l’entrée en vigueur de la présente loi208, aux fins de
 créer des zones de bruit, seront menées à chef selon le droit cantonal.
-IV et V207
+IV et V209
 
-202
-203
 204
 205
 206
+207
+208
 
 [RO 36 177]
 [RO 37 77]
@@ -3507,7 +3526,7 @@ ACF du 5 juin 1950 (RO 1950 I 516)
 RO 1973 1738; FF 1971 I 287
 Cette loi est entrée en vigueur le 1er janv. 1974, sauf l’art. 34 qui est entré en vigueur le
 23 nov. 1973 (RO 1973 1750).
-207 Abrogés par le ch. I de la LF du 18 juin 1993 (RO 1994 3010; FF 1992 I 587).
+209 Abrogés par le ch. I de la LF du 18 juin 1993 (RO 1994 3010; FF 1992 I 587).
 
 51
 
@@ -3515,7 +3534,7 @@ Cette loi est entrée en vigueur le 1er janv. 1974, sauf l’art. 34 qui est ent
 
 Aviation
 
-Dispositions finales de la modification du 26 juin 1998208
+Dispositions finales de la modification du 26 juin 1998210
 1 Les autorisations d’exploitation délivrées selon le droit en vigueur
 
 demeurent valables jusqu’à leur échéance. Elles ne peuvent plus être
@@ -3527,7 +3546,7 @@ vigueur de la présente modification. Ils sont repris dans les concessions de ro
 ultérieurs ne donnera droit à aucun dédommagement par la Confédération. Les droits concédés existants peuvent être retirés ou limités,
 sous réserve d’un éventuel dédommagement.
 
-Dispositions finales de la modification du 18 juin 1999209
+Dispositions finales de la modification du 18 juin 1999211
 1 Les demandes de concession et d’autorisation de construire en cours
 
 d’examen à l’entrée en vigueur de la présente modification sont régies
@@ -3537,8 +3556,8 @@ procédure d’opposition doit être au besoin mise en œuvre a posteriori.
 
 dure.
 
-208
-209
+210
+211
 
 52
 
