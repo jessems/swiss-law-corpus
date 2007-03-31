@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/218"
 title: "Bundesgesetz vom 17. Juni 2005 über das Bundesgericht (Bundesgerichtsgesetz, BGG)"
 short: "BGG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-218-20070101-de-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-218-20070401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 173.110
 
 (Bundesgerichtsgesetz, BGG)
-vom 17. Juni 2005 (Stand am 31. Oktober 2006)
+vom 17. Juni 2005 (Stand am 1. April 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 188–191c der Bundesverfassung1,
@@ -1628,22 +1628,19 @@ e.
 Entscheide über die Verweigerung der Ermächtigung zur Strafverfolgung
 von Behördenmitgliedern oder von Bundespersonal;
 
+Bundesgerichtsgesetz
+
+173.110
+
 f.
 
 Entscheide auf dem Gebiet der öffentlichen Beschaffungen:
 1. wenn der geschätzte Wert des zu vergebenden Auftrags den massgebenden Schwellenwert des Bundesgesetzes vom 16. Dezember
-
-Bundesgerichtsgesetz
-
-2.
-
-173.110
-
 199415 über das öffentliche Beschaffungswesen oder des Abkommens
 vom 21. Juni 199916 zwischen der Schweizerischen Eidgenossenschaft
 und der Europäischen Gemeinschaft über bestimmte Aspekte des
 öffentlichen Beschaffungswesens nicht erreicht,
-wenn sich keine Rechtsfrage von grundsätzlicher Bedeutung stellt;
+2. wenn sich keine Rechtsfrage von grundsätzlicher Bedeutung stellt;
 
 g.
 
@@ -1675,12 +1672,6 @@ Entscheide über die Zollveranlagung, wenn diese auf Grund der Tarifierung
 oder des Gewichts der Ware erfolgt;
 
 m. Entscheide über die Stundung oder den Erlass von Abgaben;
-
-15
-16
-17
-18
-
 n.
 
 Entscheide auf dem Gebiet der Kernenergie betreffend:
@@ -1694,42 +1685,51 @@ o.
 Entscheide über die Typengenehmigung von Fahrzeugen auf dem Gebiet des
 Strassenverkehrs;
 
-p.
-
-Entscheide des Bundesverwaltungsgerichts auf dem Gebiet des Fernmeldeverkehrs;
-
+p.17 Entscheide des Bundesverwaltungsgerichts auf dem Gebiet des Fernmeldeverkehrs und von Radio und Fernsehen betreffend:
+1. Konzessionen, die Gegenstand einer öffentlichen Ausschreibung waren,
+2. Streitigkeiten nach Artikel 11a des Fernmeldegesetzes vom 30. April
+199718;
 q.
+
+15
+16
+17
+18
 
 Entscheide auf dem Gebiet der Transplantationsmedizin betreffend:
 1. die Aufnahme in die Warteliste,
 2. die Zuteilung von Organen;
 
+SR 172.056.1
+SR 0.172.052.68
+Fassung gemäss Art. 106 Ziff. 3 des BG vom 24. März 2006 über Radio und Fernsehen,
+in Kraft seit 1. April 2007 (SR 784.40).
+SR 784.10
+
+25
+
+173.110
+
+Eidgenössische richterliche Behörden
+
 r.
 
-Entscheide auf dem Gebiet der Krankenversicherung, die das Bundesverwaltungsgericht gestützt auf Artikel 3417 des Verwaltungsgerichtsgesetzes vom
-17. Juni 200518 getroffen hat;
+Entscheide auf dem Gebiet der Krankenversicherung, die das Bundesverwaltungsgericht gestützt auf Artikel 3419 des Verwaltungsgerichtsgesetzes vom
+17. Juni 200520 getroffen hat;
 
 s.
 
 Entscheide auf dem Gebiet der Landwirtschaft betreffend:
 1. die Milchkontingentierung,
 2. die Abgrenzung der Zonen im Rahmen des Produktionskatasters;
-SR 172.056.1
-SR 0.172.052.68
-Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
-SR 173.32
 
-25
-
-173.110
 t.
-
-Art. 84
-
-Eidgenössische richterliche Behörden
 
 Entscheide über das Ergebnis von Prüfungen und anderen Fähigkeitsbewertungen, namentlich auf den Gebieten der Schule, der Weiterbildung und der
 Berufsausübung.
+
+Art. 84
+
 Internationale Rechtshilfe in Strafsachen
 
 1 Gegen einen Entscheid auf dem Gebiet der internationalen Rechtshilfe in Straf-
@@ -1768,6 +1768,11 @@ Vorinstanzen im Allgemeinen
 
 1 Die Beschwerde ist zulässig gegen Entscheide:
 
+19
+20
+
+26
+
 a.
 
 des Bundesverwaltungsgerichts;
@@ -1784,6 +1789,13 @@ d.
 
 letzter kantonaler Instanzen, sofern nicht die Beschwerde an das Bundesverwaltungsgericht zulässig ist.
 
+Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
+SR 173.32
+
+Bundesgerichtsgesetz
+
+173.110
+
 2 Die Kantone setzen als unmittelbare Vorinstanzen des Bundesgerichts obere
 Gerichte ein, soweit nicht nach einem anderen Bundesgesetz Entscheide anderer
 richterlicher Behörden der Beschwerde an das Bundesgericht unterliegen.
@@ -1791,14 +1803,7 @@ richterlicher Behörden der Beschwerde an das Bundesgericht unterliegen.
 
 eines Gerichts eine andere Behörde als unmittelbare Vorinstanz des Bundesgerichts
 einsetzen.
-
-26
-
-Bundesgerichtsgesetz
-
 Art. 87
-
-173.110
 
 Vorinstanzen bei Beschwerden gegen Erlasse
 
@@ -1866,16 +1871,15 @@ d.
 
 Personen, Organisationen und Behörden, denen ein anderes Bundesgesetz
 dieses Recht einräumt.
-
-3 In Stimmrechtssachen (Art. 82 Bst. c) steht das Beschwerderecht ausserdem jeder
-
-Person zu, die in der betreffenden Angelegenheit stimmberechtigt ist.
-
 27
 
 173.110
 
 Eidgenössische richterliche Behörden
+
+3 In Stimmrechtssachen (Art. 82 Bst. c) steht das Beschwerderecht ausserdem jeder
+
+Person zu, die in der betreffenden Angelegenheit stimmberechtigt ist.
 
 4. Kapitel: Beschwerdeverfahren
 1. Abschnitt: Anfechtbare Entscheide
@@ -1937,16 +1941,18 @@ sind.
 kein Gebrauch gemacht, so sind die betreffenden Vor- und Zwischenentscheide
 durch Beschwerde gegen den Endentscheid anfechtbar, soweit sie sich auf dessen
 Inhalt auswirken.
-Art. 94
 
-Rechtsverweigerung und Rechtsverzögerung
-
-Gegen das unrechtmässige Verweigern oder Verzögern eines anfechtbaren Entscheids kann Beschwerde geführt werden.
 28
 
 Bundesgerichtsgesetz
 
+Art. 94
+
 173.110
+
+Rechtsverweigerung und Rechtsverzögerung
+
+Gegen das unrechtmässige Verweigern oder Verzögern eines anfechtbaren Entscheids kann Beschwerde geführt werden.
 
 2. Abschnitt: Beschwerdegründe
 Art. 95
@@ -2000,15 +2006,14 @@ und wenn die Behebung des Mangels für den Ausgang des Verfahrens entscheidend s
 
 Verweigerung von Geldleistungen der Militär- oder Unfallversicherung, so kann
 jede unrichtige oder unvollständige Feststellung des rechtserheblichen Sachverhalts
-gerügt werden.19
+gerügt werden.21
 Art. 98
 
 Beschränkte Beschwerdegründe
 
 Mit der Beschwerde gegen Entscheide über vorsorgliche Massnahmen kann nur
 die Verletzung verfassungsmässiger Rechte gerügt werden.
-
-19
+21
 
 Fassung gemäss Ziff. IV 1 des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2007
 (AS 2006 2003; BBl 2005 3079).
@@ -2047,7 +2052,7 @@ bei Entscheiden auf dem Gebiet der internationalen Rechtshilfe in Strafsachen;
 c.
 
 bei Entscheiden über die Rückgabe eines Kindes nach dem Übereinkommen
-vom 25. Oktober 198020 über die zivilrechtlichen Aspekte internationaler
+vom 25. Oktober 198022 über die zivilrechtlichen Aspekte internationaler
 Kindesentführung.
 
 3 Die Beschwerdefrist beträgt fünf Tage:
@@ -2080,7 +2085,7 @@ Eröffnung des Entscheids dieser Instanz.
 das unrechtmässige Verweigern oder Verzögern eines Entscheids kann
 jederzeit Beschwerde geführt werden.
 
-20
+22
 
 30
 
@@ -2163,7 +2168,7 @@ im Sinne von Artikel 95 beruht.
 3 Richtet sich die Beschwerde gegen einen Entscheid über die Zusprechung oder
 
 Verweigerung von Geldleistungen der Militär- oder Unfallversicherung, so ist das
-Bundesgericht nicht an die Sachverhaltsfeststellung der Vorinstanz gebunden.21
+Bundesgericht nicht an die Sachverhaltsfeststellung der Vorinstanz gebunden.23
 Art. 106
 
 Rechtsanwendung
@@ -2213,7 +2218,7 @@ Nichteintreten auf querulatorische oder rechtmissbräuchliche Beschwerden.
 
 lässigkeitsgrundes.
 
-21
+23
 
 32
 
@@ -2411,13 +2416,13 @@ Kantonen oder zwischen Kantonen;
 c.
 
 Ansprüche auf Schadenersatz und Genugtuung aus der Amtstätigkeit von
-Personen im Sinne von Artikel 1 Absatz 1 Buchstaben a–c des Verantwortlichkeitsgesetzes vom 14. März 195822.
+Personen im Sinne von Artikel 1 Absatz 1 Buchstaben a–c des Verantwortlichkeitsgesetzes vom 14. März 195824.
 
 2 Die Klage ist unzulässig, wenn ein anderes Bundesgesetz eine Behörde zum Erlass
 
 einer Verfügung über solche Streitigkeiten ermächtigt. Gegen die Verfügung ist
 letztinstanzlich die Beschwerde an das Bundesgericht zulässig.
-3 Das Klageverfahren richtet sich nach dem BZP23.
+3 Das Klageverfahren richtet sich nach dem BZP25.
 
 7. Kapitel: Revision, Erläuterung und Berichtigung
 1. Abschnitt: Revision
@@ -2427,8 +2432,8 @@ Verletzung von Verfahrensvorschriften
 
 Die Revision eines Entscheids des Bundesgerichts kann verlangt werden, wenn:
 
-22
-23
+24
+25
 
 SR 170.32
 SR 273
@@ -2463,7 +2468,7 @@ Art. 122
 Verletzung der Europäischen Menschenrechtskonvention
 
 Die Revision wegen Verletzung der Europäischen Menschenrechtskonvention vom
-4. November 195024 (EMRK) kann verlangt werden, wenn:
+4. November 195026 (EMRK) kann verlangt werden, wenn:
 a.
 
 der Europäische Gerichtshof für Menschenrechte in einem endgültigen
@@ -2489,6 +2494,11 @@ das Strafverfahren nicht durchführbar, so kann der Beweis auf andere Weise
 erbracht werden.
 2 Die Revision kann zudem verlangt werden:
 
+26
+27
+
+36
+
 a.
 
 in Zivilsachen und öffentlich-rechtlichen Angelegenheiten, wenn die ersuchende Partei nachträglich erhebliche Tatsachen erfährt oder entscheidende
@@ -2497,26 +2507,21 @@ Beweismittel auffindet, die sie im früheren Verfahren nicht beibringen konnte, 
 b.
 
 in Strafsachen, wenn die Voraussetzungen von Artikel 229 Ziffer 1 oder 2
-des Bundesgesetzes vom 15. Juni 193425 über die Bundesstrafrechtspflege
+des Bundesgesetzes vom 15. Juni 193427 über die Bundesstrafrechtspflege
 erfüllt sind.
-
-Art. 124
-
-Frist
-
-1 Das Revisionsgesuch ist beim Bundesgericht einzureichen:
-
-24
-25
-
-36
 
 SR 0.101
 SR 312.0
 
 Bundesgerichtsgesetz
 
+Art. 124
+
 173.110
+
+Frist
+
+1 Das Revisionsgesuch ist beim Bundesgericht einzureichen:
 
 a.
 
@@ -2529,7 +2534,7 @@ Eröffnung der vollständigen Ausfertigung des Entscheids;
 
 c.
 
-wegen Verletzung der EMRK26: innert 90 Tagen, nachdem das Urteil des
+wegen Verletzung der EMRK28: innert 90 Tagen, nachdem das Urteil des
 Europäischen Gerichtshofs für Menschenrechte nach Artikel 44 EMRK endgültig geworden ist;
 
 d.
@@ -2575,11 +2580,8 @@ Entscheid
 1 Findet das Bundesgericht, dass der Revisionsgrund zutrifft, so hebt es den früheren
 
 Entscheid auf und entscheidet neu.
-2 Wenn das Gericht einen Rückweisungsentscheid aufhebt, bestimmt es gleichzeitig
 
-die Wirkung dieser Aufhebung auf einen neuen Entscheid der Vorinstanz, falls in
-der Zwischenzeit ein solcher ergangen ist.
-26
+28
 
 SR 0.101
 
@@ -2589,9 +2591,13 @@ SR 0.101
 
 Eidgenössische richterliche Behörden
 
+2 Wenn das Gericht einen Rückweisungsentscheid aufhebt, bestimmt es gleichzeitig
+
+die Wirkung dieser Aufhebung auf einen neuen Entscheid der Vorinstanz, falls in
+der Zwischenzeit ein solcher ergangen ist.
 3 Entscheidet das Bundesgericht in einer Strafsache neu, so ist Artikel 237 des
 
-Bundesgesetzes vom 15. Juni 193427 über die Bundesstrafrechtspflege sinngemäss
+Bundesgesetzes vom 15. Juni 193429 über die Bundesstrafrechtspflege sinngemäss
 anwendbar.
 
 2. Abschnitt: Erläuterung und Berichtigung
@@ -2606,7 +2612,7 @@ instanz nicht den neuen Entscheid getroffen hat.
 3 Die Artikel 126 und 127 sind sinngemäss anwendbar.
 
 8. Kapitel: Schlussbestimmungen
-Art. 13028
+Art. 13030
 
 Kantonale Ausführungsbestimmungen
 
@@ -2621,12 +2627,9 @@ Strafprozessordnung in Kraft, so legt der Bundesrat die Frist zum Erlass der Aus
 Zivilprozessordnung Ausführungsbestimmungen über die Zuständigkeit, die Organisation und das Verfahren der Vorinstanzen in Zivilsachen im Sinne der Artikel 75
 Absatz 2 und 111 Absatz 3, einschliesslich der Bestimmungen, die zur Gewährleistung der Rechtsweggarantie nach Artikel 29a der Bundesverfassung erforderlich
 sind. Ist sechs Jahre nach Inkrafttreten dieses Gesetzes noch keine schweizerische
-Zivilprozessordnung in Kraft, so legt der Bundesrat die Frist zum Erlass der Ausführungsbestimmungen nach Anhörung der Kantone fest.
-3 Innert zwei Jahren nach Inkrafttreten dieses Gesetzes erlassen die Kantone Aus-
 
-führungsbestimmungen über die Zuständigkeit, die Organisation und das Verfahren
-27
-28
+29
+30
 
 38
 
@@ -2638,6 +2641,10 @@ Bundesgerichtsgesetz
 
 173.110
 
+Zivilprozessordnung in Kraft, so legt der Bundesrat die Frist zum Erlass der Ausführungsbestimmungen nach Anhörung der Kantone fest.
+3 Innert zwei Jahren nach Inkrafttreten dieses Gesetzes erlassen die Kantone Aus-
+
+führungsbestimmungen über die Zuständigkeit, die Organisation und das Verfahren
 der Vorinstanzen im Sinne der Artikel 86 Absätze 2 und 3 und 88 Absatz 2, einschliesslich der Bestimmungen, die zur Gewährleistung der Rechtsweggarantie nach
 Artikel 29a der Bundesverfassung erforderlich sind.
 4 Bis zum Erlass der Ausführungsgesetzgebung können die Kantone die Ausfüh-
@@ -2648,7 +2655,7 @@ Art. 131
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Das Bundesgesetz vom 16. Dezember 194329 über die Organisation der Bundes-
+1 Das Bundesgesetz vom 16. Dezember 194331 über die Organisation der Bundes-
 
 rechtspflege wird aufgehoben.
 2 Die Änderung bisherigen Rechts wird im Anhang geregelt.
@@ -2667,19 +2674,12 @@ der angefochtene Entscheid nach dem Inkrafttreten dieses Gesetzes ergangen ist.
 
 Plangenehmigungsentscheide des Eidgenössischen Departements für
 Umwelt, Verkehr, Energie und Kommunikation betreffend die zweite Phase der
-NEAT (Art. 10bis Abs. 1 Bst. b des Alpentransit-Beschlusses vom 4. Okt. 199130)
+NEAT (Art. 10bis Abs. 1 Bst. b des Alpentransit-Beschlusses vom 4. Okt. 199132)
 kann in Abweichung von Artikel 86 Absatz 1 direkt beim Bundesgericht Beschwerde geführt werden. Das Bundesgericht kann in diesen Fällen den Sachverhalt frei
 prüfen.
 
-3 Die Amtsdauer der ordentlichen und nebenamtlichen Bundesrichter und Bundes-
-
-richterinnen, die gestützt auf das Bundesrechtspflegegesetz vom 16. Dezember
-194331 oder den Bundesbeschluss vom 23. März 198432 über die Erhöhung der Zahl
-
-29
-
-30
 31
+
 32
 
 [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
@@ -2696,8 +2696,6 @@ Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang 
 2003 2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1,
 2004 1985 Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7]
 SR 742.104
-[BS 3 531]
-[AS 1984 748, 1992 339, 1993 879 Anhang 3 Ziff. 3]
 
 39
 
@@ -2705,11 +2703,15 @@ SR 742.104
 
 Eidgenössische richterliche Behörden
 
+3 Die Amtsdauer der ordentlichen und nebenamtlichen Bundesrichter und Bundes-
+
+richterinnen, die gestützt auf das Bundesrechtspflegegesetz vom 16. Dezember
+194333 oder den Bundesbeschluss vom 23. März 198434 über die Erhöhung der Zahl
 der nebenamtlichen Richter des Bundesgerichts gewählt worden sind oder die in den
-Jahren 2007 und 2008 gewählt werden, endet am 31. Dezember 2008.33
+Jahren 2007 und 2008 gewählt werden, endet am 31. Dezember 2008.35
 4 Die zahlenmässige Begrenzung der nebenamtlichen Bundesrichter und Bundes-
 
-richterinnen gemäss Artikel 1 Absatz 4 gilt erst ab 2009.34
+richterinnen gemäss Artikel 1 Absatz 4 gilt erst ab 2009.36
 Art. 133
 
 Referendum und Inkrafttreten
@@ -2717,16 +2719,20 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200735
+Datum des Inkrafttretens: 1. Januar 200737
 
 33
-
 34
-
 35
+
+36
+
+37
 
 40
 
+[BS 3 531]
+[AS 1984 748, 1992 339, 1993 879 Anhang 3 Ziff. 3]
 Eingefügt durch Ziff. I 1 des BG vom 23. Juni 2006 über die Bereinigung und Aktualisierung der Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4213;
 BBl 2006 3067)
 Eingefügt durch Ziff. I 1 des BG vom 23. Juni 2006 über die Bereinigung und Aktualisierung der Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4213;
@@ -2743,7 +2749,7 @@ Anhang
 Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-1. Gleichstellungsgesetz vom 24. März 199536
+1. Gleichstellungsgesetz vom 24. März 199538
 Art. 12 Abs. 2
 ...
 Art. 13 Abs. 4 und 5 zweiter Satz
@@ -2751,7 +2757,7 @@ Art. 13 Abs. 4 und 5 zweiter Satz
 
 ...
 
-2. Bundesgesetz vom 17. Dezember 197637 über die politischen Rechte
+2. Bundesgesetz vom 17. Dezember 197639 über die politischen Rechte
 Art. 15 Abs. 1
 ...
 Art. 80
@@ -2761,8 +2767,8 @@ Aufgehoben
 Art. 86
 ...
 
-36
-37
+38
+39
 
 SR 151.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 161.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
@@ -2773,18 +2779,18 @@ SR 161.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Eidgenössische richterliche Behörden
 
-3. Bundesgesetz vom 6. Oktober 198938 über Besoldung und berufliche
+3. Bundesgesetz vom 6. Oktober 198940 über Besoldung und berufliche
 Vorsorge der Magistratspersonen
 Art. 1 Abs. 1
 ...
 Art. 2a
 ...
 
-4. Strafgerichtsgesetz vom 4. Oktober 200239
+4. Strafgerichtsgesetz vom 4. Oktober 200241
 Art. 31 Abs. 1
 ...
 
-5. Bundesgesetz vom 4. Dezember 194740 über den Bundeszivilprozess
+5. Bundesgesetz vom 4. Dezember 194742 über den Bundeszivilprozess
 Art. 1
 ...
 Art. 5 Abs. 2 erster Satz
@@ -2798,9 +2804,9 @@ Art. 28 Abs. 2 erster Satz
 Art. 31 Abs. 1 erster Satz
 ...
 
-38
-39
 40
+41
+42
 
 42
 
@@ -2821,7 +2827,7 @@ Art. 59 Abs. 2
 Art. 69 Abs. 1
 ...
 
-6. Bundesgesetz vom 11. April 188941 über Schuldbetreibung und
+6. Bundesgesetz vom 11. April 188943 über Schuldbetreibung und
 Konkurs
 Art. 15
 ...
@@ -2834,12 +2840,12 @@ Art. 20a Randtitel, Abs. 1 sowie 2 Einleitungssatz und Ziff. 5
 
 ...
 
-Schlussbestimmung zur Änderung vom 17. Juni 200542
+Schlussbestimmung zur Änderung vom 17. Juni 200544
 Die Ausführungsverordnungen des Bundesgerichts bleiben in Kraft, soweit sie dem
 neuen Recht inhaltlich nicht widersprechen und solange der Bundesrat nichts anderes bestimmt.
 
-41
-42
+43
+44
 
 SR 281.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG - SR 171.10).
@@ -2850,7 +2856,7 @@ Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG - SR 171
 
 Eidgenössische richterliche Behörden
 
-7. Bundesgesetz vom 4. Dezember 194743 über die Schuldbetreibung
+7. Bundesgesetz vom 4. Dezember 194745 über die Schuldbetreibung
 gegen Gemeinden und andere Körperschaften des kantonalen
 öffentlichen Rechts
 Ersatz eines Ausdrucks
@@ -2876,7 +2882,7 @@ Art. 46 Abs. 1 und 2
 ...
 2 Aufgehoben
 
-43
+45
 
 44
 
@@ -2890,16 +2896,16 @@ Schlussbestimmung zur Änderung vom 17. Juni 2005
 Die Ausführungsverordnungen des Bundesgerichts bleiben in Kraft, soweit sie dem
 neuen Recht inhaltlich nicht widersprechen und solange der Bundesrat nichts anderes bestimmt.
 
-8. Bundesgesetz vom 18. Dezember 198744 über das Internationale
+8. Bundesgesetz vom 18. Dezember 198746 über das Internationale
 Privatrecht
 Art. 191
 ...
 
-9. Strafgesetzbuch45
-Art. 365 Abs. 246
+9. Strafgesetzbuch47
+Art. 365 Abs. 248
 ...
 
-10. Bundesgesetz vom 15. Juni 193447 über die Bundesstrafrechtspflege
+10. Bundesgesetz vom 15. Juni 193449 über die Bundesstrafrechtspflege
 Art. 1 Abs. 1 Ziff. 2 und 5
 ...
 5.
@@ -2913,10 +2919,10 @@ Art. 99
 Art. 178 zweiter Satz
 …
 
-44
-45
 46
 47
+48
+49
 
 SR 291. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 311.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
@@ -2937,28 +2943,28 @@ Art. 245
 Ziff. V. (Art. 268–278bis)
 Aufgehoben
 
-11. Bundesgesetz vom 22. März 197448 über das Verwaltungsstrafrecht
+11. Bundesgesetz vom 22. März 197450 über das Verwaltungsstrafrecht
 Art. 25 Abs. 4
 ...
 
-12. Bundesgesetz vom 14. Dezember 199049 über die direkte
+12. Bundesgesetz vom 14. Dezember 199051 über die direkte
 Bundessteuer
 Art. 188 Abs. 3
 ...
 
-13. Bundesgesetz vom 14. Dezember 199050 über die Harmonisierung
+13. Bundesgesetz vom 14. Dezember 199052 über die Harmonisierung
 der direkten Steuern der Kantone und Gemeinden
 Art. 61 zweiter Satz
 ...
 
-14. Edelmetallkontrollgesetz vom 20. Juni 193351
+14. Edelmetallkontrollgesetz vom 20. Juni 193353
 Art. 54 Abs. 3 zweiter Satz
 ...
 
-48
-49
 50
 51
+52
+53
 
 46
 
