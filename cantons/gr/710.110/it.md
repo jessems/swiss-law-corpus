@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.110"
 title: "Verordnung zum Finanzhaushaltsgesetz"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/43536/it"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/43539/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8124"
 format: "pdf"
 ---
@@ -32,12 +32,12 @@ sulla gestione della contabilità.
 gestione finanziaria 2 .
 Art.
 
-2
+2 3
 
 Legalità
 
-I Dipartimenti e i servizi devono garantire nella loro sfera di competenza che le uscite e le entrate, nonché gli impegni e i
-crediti cantonali poggino su una base legale sufficiente.
+I Dipartimenti e i servizi, nonché i tribunali devono garantire nella loro sfera di competenza che le uscite e le entrate,
+nonché gli impegni e i crediti cantonali poggino su una base legale sufficiente.
 Art.
 
 3
@@ -144,13 +144,13 @@ Beni finanziari e fondi di terzi
 attivi liquidi, dalle giacenze e dagli averi.
 2
 
-3 Il Dipartimento delle finanze e dei comuni decide illimitatamente sulle transazioni sul mercato monetario. Esso decide,
+4 Il Dipartimento delle finanze e dei comuni decide illimitatamente sulle transazioni sul mercato monetario. Esso decide,
 
 nell'ambito della gestione di tesoreria, sugli investimenti del mercato dei capitali e sull'alienazione di immobilizzazioni
 finanziarie, nonché sulla nuova assunzione di capitale di terzi a lungo termine fino a dieci milioni di franchi.
 3
 
-4 Il Dipartimento delle finanze e dei comuni deve provvedere ad un'amministrazione sicura e la più redditizia possibile
+5 Il Dipartimento delle finanze e dei comuni deve provvedere ad un'amministrazione sicura e la più redditizia possibile
 
 dei beni finanziari, nonché procurare i mezzi finanziari necessari.
 Art.
@@ -227,7 +227,7 @@ al 40 percento su beni mobili, macchinari, attrezzature e veicoli;
 
 c)
 
-5 al 100 percento su sussidi agli investimenti;
+6 al 100 percento su sussidi agli investimenti;
 
 d)
 
@@ -275,10 +275,9 @@ Finanziamenti speciali
 1 I finanziamenti speciali sono alimentati principalmente da entrate a destinazione vincolata. Essi possono venire
 
 alimentati a titolo complementare da fondi pubblici generali previsti a norma di legge.
-6 Qualora sussista un obbligo di interessi, sugli impegni e sugli anticipi dei finanziamenti speciali devono essere pagati
-i tassi d'interesse stabiliti dal Dipartimento delle finanze e dei comuni.
-2
+2 7 Qualora sussista un obbligo di interessi, sugli impegni e sugli anticipi dei finanziamenti speciali devono essere pagati i
 
+tassi d'interesse stabiliti dal Dipartimento delle finanze e dei comuni.
 3 Il Governo annulla i finanziamenti speciali, il cui scopo di utilizzo è venuto meno o non può più essere perseguito in
 
 modo adeguato.
@@ -360,9 +359,7 @@ Art.
 Preventivo e programma annuale
 
 1 Il Governo emana annualmente le direttive e gli obiettivi per l'allestimento del preventivo.
-2
-
-7 Il Dipartimento delle finanze e dei comuni coordina dal profilo temporale e materiale l'inoltro del progetto di preventivo
+2 8 Il Dipartimento delle finanze e dei comuni coordina dal profilo temporale e materiale l'inoltro del progetto di preventivo
 
 ed emana le istruzioni necessarie. Esso è autorizzato a verificare tutte le proposte e a rettificarle d'intesa con i
 Dipartimenti e i Tribunali cantonali.
@@ -371,10 +368,11 @@ Dipartimenti e i Tribunali cantonali.
 delle entrate.
 4 Il messaggio sul preventivo è completato dal programma annuale e dai seguenti dati:
 
+9 rapporto esplicativo con le proposte di decisione del Governo rispettivamente del Tribunale cantonale e del
+
 a)
 
-rapporto esplicativo con le proposte di decisione a destinazione del Gran Consiglio;
-
+Tribunale amministrativo a destinazione del Gran Consiglio;
 b)
 
 divergenze sostanziali rispetto al piano finanziario;
@@ -402,7 +400,7 @@ Vincolo quantitativo dei crediti
 
 1 I crediti di preventivo devono essere in linea di principio rispettati. I sorpassi di credito sono ammessi unicamente nei
 
-casi riportati all'articolo 20 capoverso 2 della legge sulla gestione finanziaria 8 .
+casi riportati all'articolo 20 capoverso 2 della legge sulla gestione finanziaria 10 .
 2 In linea di principio possono essere contratti impegni soltanto nei limiti dei crediti di preventivo. Impegni eccedenti tali
 
 limiti sono consentiti unicamente con riserva dell'autorizzazione dei crediti da parte della Commissione della gestione del
@@ -431,31 +429,28 @@ crediti. Le relative spese possono essere effettuate soltanto dopo l'approvazion
 2 I crediti suppletivi vengono di regola richiesti soltanto se è dimostrata una particolare necessità ed urgenza. Se
 
 possibile i crediti suppletivi devono essere compensati con spese minori.
-9 Il Dipartimento delle finanze e dei comuni esamina le domande di credito suppletivo inoltrate dai Dipartimenti e le
-trasmette al Governo.
-3
+3 11 Il Dipartimento delle finanze e dei comuni esamina le domande di credito suppletivo inoltrate dai Dipartimenti e le
 
+trasmette al Governo.
 4 Il Controllo delle finanze raggruppa per serie le proposte di credito suppletivo del Governo e quelle dei Tribunali
 
 cantonali e le sottopone alla Commissione della gestione del Gran Consiglio.
 Art.
+1
 
 27
 
 Sorpassi di credito
 
-1 Qualora vengano effettuate, senza disponibilità di credito, spese per cui è necessario richiedere crediti suppletivi, il
+12 Qualora vengano effettuate, senza disponibilità di credito, spese per cui è necessario richiedere crediti suppletivi,
 
-Governo le sottopone al Gran Consiglio unitamente al consuntivo. Il Gran Consiglio deve essere informato
+esse devono essere sottoposte al Gran Consiglio unitamente al consuntivo.
+2
 
-sommariamente nell'ambito della stesura del rendiconto sulle spese supplementari per cui in base all'articolo 20
-capoverso 2 della legge sulla gestione finanziaria 10 non occorre un credito suppletivo.
-2 Le spese supplementari dei Tribunali cantonali secondo l'articolo 20 capoverso 2 lettera c della legge sulla gestione
+13 Il Gran Consiglio deve essere informato sommariamente nell'ambito della stesura del rendiconto sulle spese
 
-finanziaria devono essere previamente notificate alla Commissione della gestione del Gran Consiglio
-3
-
-11 Le spese supplementari ai sensi dell'articolo 20 capoverso 2 lettera d della legge sulla gestione finanziaria devono
+supplementari per cui non occorre un credito suppletivo.
+3 14 Le spese supplementari ai sensi dell'articolo 20 capoverso 2 lettera d della legge sulla gestione finanziaria devono
 
 venire completamente pareggiate nello stesso anno contabile con entrate supplementari o spese minori con vincolo
 causale concernenti il medesimo oggetto o progetto. Esse devono essere previamente notificate al Dipartimento delle
@@ -468,26 +463,26 @@ gestione finanziaria (tutela da danni). Il Governo deve esserne immediatamente i
 stato le disposizioni generali sui crediti suppletivi e le seguenti competenze e procedure di autorizzazione:
 a)
 
-fino a 3 000 franchi oppure, se superano tale importo, fino al 2 percento per ogni credito di preventivo i servizi
-senza una procedura particolare. All'occorrenza i Dipartimenti possono limitare questa competenza;
+15 fino a 3 000 franchi oppure, se superano tale importo, fino al 2 percento per ogni credito di preventivo i servizi
 
+rispettivamente il Tribunale cantonale e il Tribunale amministrativo senza una procedura particolare.
+All'occorrenza i Dipartimenti possono limitare questa competenza;
 b)
 
 fino a 20 000 franchi per ogni credito di preventivo il Dipartimento competente con uno speciale modulo di richiesta;
 
 c)
 
-fino a 50 000 franchi per ogni credito di preventivo il Governo con uno speciale modulo di richiesta.
+16 fino a 50 000 franchi per ogni credito di preventivo il Governo rispettivamente il Tribunale cantonale e il Tribunale
 
-6
-
-12 Le spese supplementari nei limiti dei crediti d'impegno secondo l'articolo 20 capoverso 2 lettera g della legge sulla
+amministrativo con uno speciale modulo di richiesta.
+6 17 Le spese supplementari nei limiti dei crediti d'impegno secondo l'articolo 20 capoverso 2 lettera g della legge sulla
 
 gestione finanziaria che superano il milione di franchi necessitano della previa approvazione del Dipartimento delle
 finanze e dei comuni.
 Art.
 
-28 13
+28 18
 
 Impiego dei crediti in caso di posti vacanti e assenze per ragioni di servizio
 
@@ -499,7 +494,7 @@ Art.
 
 Trasferimenti di crediti per spese materiali
 
-Ai sensi dell'articolo 20 capoverso 2 lettera h della legge sulla gestione finanziaria 14 , i trasferimenti di crediti all'interno
+Ai sensi dell'articolo 20 capoverso 2 lettera h della legge sulla gestione finanziaria19 , i trasferimenti di crediti all'interno
 dei conti per le spese materiali (gruppo di conto 31) di un servizio possono venire autorizzati, senza comprova di una
 particolare necessità o urgenza, dal Dipartimento per un importo fino a 20 000 franchi e dal Governo per un importo
 superiore a 20 000 franchi.
@@ -509,7 +504,7 @@ Art.
 
 Trasferimenti di crediti per costruzione di strade
 
-Ai sensi dell'articolo 20 capoverso 2 lettera h della legge sulla gestione finanziaria 15 , i trasferimenti all'interno dei crediti
+Ai sensi dell'articolo 20 capoverso 2 lettera h della legge sulla gestione finanziaria20 , i trasferimenti all'interno dei crediti
 d'investimento per lo sviluppo di strade nazionali, cantonali e strade di collegamento (gruppo di conto 501) possono
 venire autorizzati, senza comprova di una particolare necessità o urgenza, dall'Ufficio tecnico per un importo fino a
 100 000 franchi per caso, dal Dipartimento per un importo fino a 400 000 franchi per caso e dal Governo per un importo
@@ -540,6 +535,7 @@ credito.
 3 Se un progetto contiene dal punto di vista del diritto finanziario sia spese nuove che vincolate, esse devono essere
 
 determinate e dichiarate.
+
 4 I costi devono venire calcolati secondo lo stato dei prezzi più attuale. Qualora si debba tenere conto di un futuro
 
 rincaro, il credito d'impegno deve essere provvisto di una clausola sul prezzo.
@@ -556,13 +552,11 @@ Art.
 
 anni. Fanno eccezione in particolare acquisti di sostituzione nell'ambito delle direttive del piano finanziario e i progetti
 stradali.
-2
-
-16 Se sono soggetti al referendum finanziario facoltativo o obbligatorio, i crediti d'impegno e i crediti aggiuntivi devono
+2 21 Se sono soggetti al referendum finanziario facoltativo o obbligatorio, i crediti d'impegno e i crediti aggiuntivi devono
 
 essere richiesti al Gran Consiglio con un messaggio speciale. Negli altri casi possono anche essere richiesti con il
 messaggio sul preventivo o sul consuntivo; il Governo deve tuttavia prima approvare il progetto.
-17 In casi urgenti il Governo può richiedere alla Commissione della gestione del Gran Consiglio all'attenzione del Gran
+22 In casi urgenti il Governo può richiedere alla Commissione della gestione del Gran Consiglio all'attenzione del Gran
 Consiglio crediti aggiuntivi, non soggetti a referendum finanziario, con semplice decreto governativo. Nella sessione
 seguente la Commissione della gestione può sottoporre questa richiesta per decisione al Gran Consiglio.
 3
@@ -587,13 +581,16 @@ Art.
 5. Crediti aggiuntivi
 
 1 Per spese supplementari dovute al rincaro e alla legislazione non è necessario un credito aggiuntivo.
-2 I Dipartimenti e i Tribunali cantonali sottopongono al Governo le domande di credito aggiuntivo. Il Governo trasmette
+2
 
-per approvazione al Gran Consiglio, su riserva di un'eventuale votazione popolare, le richieste di credito aggiuntivo
-decretate.
-3 I crediti aggiuntivi devono essere richiesti al Gran Consiglio con un messaggio speciale, nella misura in cui anche il
+23 I Dipartimenti sottopongono al Governo le domande di credito aggiuntivo. Il Governo trasmette per approvazione al
 
-Governo abbia richiesto con un messaggio speciale il relativo credito d'impegno.
+Gran Consiglio, su riserva di un'eventuale votazione popolare, le richieste di credito aggiuntivo decretate.
+3
+
+24 I crediti aggiuntivi devono essere richiesti al Gran Consiglio con un messaggio speciale, nella misura in cui sia
+
+anche stato richiesto con un messaggio speciale il relativo credito d'impegno.
 Art.
 
 36
@@ -627,8 +624,9 @@ patrimoniale del Cantone. Dal punto di vista contenutistico esso si basa sulle n
 stesura del rendiconto delle gestioni finanziarie pubbliche. Esso deve contenere in particolare i seguenti dati:
 a)
 
-un rapporto esplicativo con le proposte di decisione a destinazione del Gran Consiglio;
+25 un rapporto esplicativo con le proposte di decisione del Governo rispettivamente del Tribunale cantonale e del
 
+Tribunale amministrativo a destinazione del Gran Consiglio;
 b)
 
 il confronto con il preventivo e il conto dell'anno precedente, nonché la motivazione per divergenze sostanziali
@@ -697,7 +695,7 @@ all'importanza dell'affare per le persone soggette alla tassa e al loro interess
 regolarmente adeguati allo sviluppo dei costi.
 Art.
 
-39 18
+39 26
 
 Esenzione dalle tasse
 
@@ -732,7 +730,7 @@ Art.
 Verifica periodica
 
 I Dipartimenti verificano periodicamente i sussidi cantonali sulla base di un ordine delle priorità stabilito dal Governo
-secondo i principi della legge sulla gestione finanziaria 19 .
+secondo i principi della legge sulla gestione finanziaria 27 .
 Art.
 
 43
@@ -757,7 +755,6 @@ Art.
 Competenze per la garanzia
 
 1 In linea di principio la competenza per la garanzia di sussidi si conforma alla legislazione speciale.
-
 2 In assenza di disposizioni legislative sulle competenze di garanzia o se sulla base della legislazione speciale per la
 
 concessione dei sussidi è competente il Cantone rispettivamente il Governo, questa competenza viene conferita ai
@@ -768,7 +765,7 @@ per sussidi una tantum fino a 5 000 franchi per caso i servizi e fino a 50 000 f
 
 b)
 
-per sussidi annuali fino a 20 000 franchi per caso i Dipartimenti.
+per sussidi annuali fino a 20 000 franchi per caso i Dipartimenti.f
 
 Art.
 
@@ -784,14 +781,13 @@ sono competenti i servizi.
 spesa).
 VI.
 Art.
-1
 
 Competenze
+Dipartimento delle finanze e dei comuni28
+
 47
 
-Dipartimento delle finanze e dei comuni 20
-
-21 Il Dipartimento delle finanze e dei comuni deve in particolare:
+1 29 Il Dipartimento delle finanze e dei comuni deve in particolare:
 
 a)
 
@@ -813,7 +809,7 @@ Questi vengono evasi dal Dipartimento costruzioni, trasporti e foreste.
 3 Esso stabilisce annualmente i tassi d'interesse per i capitali attivi e passivi, gli interessi di mora e di accredito, le tasse
 
 d'ingiunzione e di incasso, nonché gli importi determinanti per i rimborsi.
-Art. 48 22
+Art. 48 30
 
 Procedura di corapporto
 
@@ -826,30 +822,40 @@ Fanno eccezione affari nell'ambito dell'esecuzione ordinaria del preventivo.
 settimane, in combinazione con messaggi quattro settimane.
 Art.
 
-49
+48a 31
 
-Tribunali cantonali, Cancelleria dello Stato e Dipartimenti
+Tribunali cantonali
 
-1 Per quanto riguarda i crediti i Tribunali cantonali sono equiparati al Governo.
+1 Per quanto la presente ordinanza deleghi competenze decisionali ai Dipartimenti o ai servizi, la delega vale anche per il
 
-23 La Commissione di vigilanza sugli avvocati e la Commissione notarile rientrano, per quanto riguarda i crediti, nella
+Tribunale cantonale e per il Tribunale amministrativo.
+2 Al Tribunale cantonale e al Tribunale amministrativo spettano i compiti ai sensi dell'articolo 50 della presente ordinanza.
+
+Art.
+
+49 32
+
+Dipartimenti, Cancelleria dello Stato
+
+1 I Dipartimenti possono emanare decisioni e istruzioni per il loro settore finanziario. Queste devono essere comunicate
+
+al Dipartimento delle finanze e dei comuni, all'Amministrazione delle finanze e al Controllo delle finanze.
+2 Per quanto riguarda i crediti la Cancelleria di Stato è equiparata ai Dipartimenti.
+3 33 La Commissione di vigilanza sugli avvocati e la Commissione notarile rientrano, per quanto riguarda i crediti, nella
+
 sfera di competenze del Dipartimento di giustizia, sicurezza e sanità.
-2
-
-3 Per quanto riguarda i crediti la Cancelleria di Stato è equiparata ai Dipartimenti.
-
-24 I Tribunali cantonali e i Dipartimenti possono emanare decisioni e istruzioni per il loro settore finanziario. Queste
-devono essere comunicate al Dipartimento delle finanze e dei comuni, all'Amministrazione delle finanze e al Controllo
-delle finanze.
 4
+
+...
 
 Art.
 
 50
 
+I servizi:
+
 Servizi
 
-I servizi:
 a)
 
 controllano costantemente l'utilizzo dei crediti di preventivo e d'impegno approvati e provvedono a che vengano
@@ -893,8 +899,9 @@ Delega di competenze di spesa
 1 La competenza di spesa prevede il diritto di utilizzare crediti di preventivo approvati. Essa spetta al Governo, nella
 
 misura in cui non venga delegata.
-2 I Dipartimenti decidono spese una tantum (impegni o pagamenti) fino a 200 000 franchi per unità. Essi possono
+2
 
+I Dipartimenti decidono spese una tantum (impegni o pagamenti) fino a 200 000 franchi per unità. Essi possono
 contrarre impegni ricorrenti fino a 50 000 franchi per unità e anno.
 3 I servizi possono decidere spese una tantum fino a 50 000 franchi per unità e spese ricorrenti fino a 25 000 franchi per
 
@@ -956,7 +963,7 @@ Rinunce ad entrate
 
 1 La rinuncia ad entrate viene considerata in linea di principio come uscita ai sensi dell'articolo 9 capoverso 1 della legge
 
-sulla gestione finanziaria 25 .
+sulla gestione finanziaria 34 .
 2 Si può rinunciare totalmente o parzialmente alla riscossione di crediti se:
 
 a)
@@ -979,7 +986,9 @@ Art.
 
 Ammortamento di crediti
 
-1 Se la riscossione di un debito sembra impossibile già in precedenza, l'importo scoperto può venire ammortizzato dal
+1 Se la riscossione di un debito sembra impossibile già in precedenza,
+
+l'importo scoperto può venire ammortizzato dal
 
 punto di vista amministrativo.
 2 Per quanto possibile si deve ottenere un attestato di carenza di beni.
@@ -992,16 +1001,15 @@ fino a 5 000 il servizio incaricato dell'incasso;
 
 b)
 
-26 negli altri casi il Dipartimento delle finanze e dei comuni.
+35 negli altri casi il Dipartimento delle finanze e dei comuni.
 
 Art.
-1
 
 56
 
 Persone aventi diritto ad autorizzare spese
 
-27 I Dipartimenti possono in primo luogo accordare il diritto ad autorizzare spese ai capiservizio e ai loro vice per la loro
+1 36 I Dipartimenti possono in primo luogo accordare il diritto ad autorizzare spese ai capiservizio e ai loro vice per la loro
 
 sezione specifica. Nei servizi più grandi questa competenza può essere concessa, previa approvazione del Dipartimento
 delle finanze e dei comuni, anche ad altri collaboratori.
@@ -1066,7 +1074,8 @@ Disposizioni finali
 Abrogazioni
 
 Con l'entrata in vigore della presente ordinanza vengono abrogate le disposizioni di attuazione della legge sulla gestione
-finanziaria dell'8 dicembre 1998 28 .
+
+finanziaria dell'8 dicembre 1998 37 .
 Art.
 
 61
@@ -1075,7 +1084,6 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2005.
 Note finali
-
 1
 
 CSC 710.100
@@ -1086,7 +1094,8 @@ CSC 710.100
 
 3
 
-Testo giusta DG del 12. dic. 2006; entrato in vigore il 1° gen. 2007
+Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 9; AGS 2007, FUC 1053; entrato in vigore il 1° apr. 2007
 
 4
 
@@ -1094,11 +1103,11 @@ Testo giusta DG del 12. dic. 2006; entrato in vigore il 1° gen. 2007
 
 5
 
-Testo giusta DG del 18 apr. 2006; posto in vigore retroattivamente al 31 dic. 2005
+Testo giusta DG del 12. dic. 2006; entrato in vigore il 1° gen. 2007
 
 6
 
-Testo giusta DG del 12. dic. 2006; entrato in vigore il 1° gen. 2007
+Testo giusta DG del 18 apr. 2006; posto in vigore retroattivamente al 31 dic. 2005
 
 7
 
@@ -1106,11 +1115,12 @@ Testo giusta DG del 12. dic. 2006; entrato in vigore il 1° gen. 2007
 
 8
 
-CSC 710.100
+Testo giusta DG del 12. dic. 2006; entrato in vigore il 1° gen. 2007
 
 9
 
-Testo giusta DG del 12. dic. 2006; entrato in vigore il 1° gen. 2007
+Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 9; AGS 2007, FUC 1053; entrato in vigore il 1° apr. 2007
 
 10
 
@@ -1122,32 +1132,35 @@ Testo giusta DG del 12. dic. 2006; entrato in vigore il 1° gen. 2007
 
 12
 
-Testo giusta DG del 12. dic. 2006; entrato in vigore il 1° gen. 2007
+Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 9; AGS 2007, FUC 1053; entrato in vigore il 1° apr. 2007
 
 13
 
-Testo giusta DG del 12. dic. 2006; entrato in vigore il 1° gen. 2007
+Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 9; AGS 2007, FUC 1053; entrato in vigore il 1° apr. 2007
 
 14
 
-CSC 710.100
+Testo giusta DG del 12. dic. 2006; entrato in vigore il 1° gen. 2007
 
 15
 
-CSC 710.100
+Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 9; AGS 2007, FUC 1053; entrato in vigore il 1° apr. 2007
 
 16
 
-Testo giusta DG del 18 apr. 2006; posto in vigore retroattivamente al 31 dic. 2005
+Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 9; AGS 2007, FUC 1053; entrato in vigore il 1° apr. 2007
 
 17
 
-Introduzione giusta DG del 18 apr. 2006; posta in vigore retroattivamente al 31 dic. 2005
+Testo giusta DG del 12. dic. 2006; entrato in vigore il 1° gen. 2007
 
 18
 
-Testo giusta art. 18 n. 5 dell'ordinanza sulle spese nelle procedure amministrative del 12 dic. 2006; entrato in vigore il
-1° gen. 2007
+Testo giusta DG del 12. dic. 2006; entrato in vigore il 1° gen. 2007
 
 19
 
@@ -1155,36 +1168,79 @@ CSC 710.100
 
 20
 
-Testo giusta DG del 12. dic. 2006; entrato in vigore il 1° gen. 2007
+CSC 710.100
 
 21
 
-Testo giusta DG del 12. dic. 2006; entrato in vigore il 1° gen. 2007
+Testo giusta DG del 18 apr. 2006; posto in vigore retroattivamente al 31 dic. 2005
 
 22
 
-Testo giusta DG del 12. dic. 2006; entrato in vigore il 1° gen. 2007
+Introduzione giusta DG del 18 apr. 2006; posta in vigore retroattivamente al 31 dic. 2005
 
 23
 
-Testo giusta DG del 12. dic. 2006; entrato in vigore il 1° gen. 2007
+Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 9; AGS 2007, FUC 1054; entrato in vigore il 1° apr. 2007
 
 24
 
-Testo giusta DG del 12. dic. 2006; entrato in vigore il 1° gen. 2007
+Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 9; AGS 2007, FUC 1054; entrato in vigore il 1° apr. 2007
 
 25
 
-CSC 710.100
+Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 9; AGS 2007, FUC 1054; entrato in vigore il 1° apr. 2007
 
 26
 
-Testo giusta DG del 12. dic. 2006; entrato in vigore il 1° gen. 2007
+Testo giusta art. 18 n. 5 dell'ordinanza sulle spese nelle procedure amministrative del 12 dic. 2006; entrato in vigore il
+1° gen. 2007
 
 27
 
-Testo giusta DG del 12. dic. 2006; entrato in vigore il 1° gen. 2007
+CSC 710.100
 
 28
+
+Testo giusta DG del 12. dic. 2006; entrato in vigore il 1° gen. 2007
+
+29
+
+Testo giusta DG del 12. dic. 2006; entrato in vigore il 1° gen. 2007
+
+30
+
+Testo giusta DG del 12. dic. 2006; entrato in vigore il 1° gen. 2007
+
+31
+
+Introduzione giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 9; AGS 2007, FUC 1054; entrata in vigore il 1° apr. 2007
+
+32
+
+Testo e nuova numerazione dei capoversi 2 e 3, nonché abrogazione del capoverso 4 giusta ordinanza governativa
+sull'adeguamento e sull'abrogazione di ordinanze governative alla legge sull'organizzazione giudiziaria art. 1, n. 9;
+
+AGS 2007, FUC 1054; entrato in vigore il 1° apr. 2007
+33
+
+Testo giusta DG del 12. dic. 2006; entrato in vigore il 1° gen. 2007
+
+34
+
+CSC 710.100
+
+35
+
+Testo giusta DG del 12. dic. 2006; entrato in vigore il 1° gen. 2007
+
+36
+
+Testo giusta DG del 12. dic. 2006; entrato in vigore il 1° gen. 2007
+
+37
 
 AGS 1998, 4409 e modifiche secondo indice AGS
