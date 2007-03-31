@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordinanza dell'Ufficio federale delle comunicazioni del 14 giugno 2002 sugli impianti di telecomunicazione"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20070101-it-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20070401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,14 +15,12 @@ sugli impianti di telecomunicazione
 
 784.101.21
 
-del 14 giugno 2002 (Stato 28 novembre 2006)
+del 14 giugno 2002 (Stato 1° aprile 2007)
 
 L’Ufficio federale delle comunicazioni,
-visto l’articolo 31 capoversi 2 e 5 della legge del 30 aprile 19971
-sulle telecomunicazioni (LTC);
-visti gli articoli 3 capoversi 1 e 2, 7 capoverso 4, 9 capoverso 4, 11 capoverso 3 e 31
-capoverso 1 dell’ordinanza del 14 giugno 20022 sugli impianti di telecomunicazione
-(OIT),
+visto l’articolo 31 capoversi 2 e 5 della legge del 30 aprile 19971 sulle telecomunicazioni (LTC);
+visti gli articoli 3 capoversi 1 e 2, 7 capoverso 4, 9 capoverso 4, 11 capoverso 3,
+20a e 31 capoverso 1 dell’ordinanza del 14 giugno 20022 sugli impianti di telecomunicazione (OIT),3
 ordina:
 Art. 1
 
@@ -32,7 +30,7 @@ Esigenze fondamentali e interfacce
 
 telecomunicazione o categorie in questione figurano nell’allegato 1.
 2 Le interfacce prescritte giusta l’articolo 3 OIT figurano nell’allegato 2.
-3 Le prescrizioni relative all’ubicazione delle interfacce prescritte figurano nell’allegato 1 dell’ordinanza dell’UFCOM del 9 dicembre 19973 sui servizi di telecomunicazione e gli elementi d’indirizzo.
+3 Le prescrizioni relative all’ubicazione delle interfacce prescritte figurano nell’allegato 1 dell’ordinanza dell’UFCOM del 9 dicembre 19974 sui servizi di telecomunicazione e gli elementi d’indirizzo.
 
 Art. 2
 
@@ -71,6 +69,8 @@ RS 784.10
 2
 RS 784.101.2
 3
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 9 mar. 2007 (RU 2007 1001).
+4
 RS 784.101.113
 
 1
@@ -130,7 +130,7 @@ riguardanti l’uso cui essi sono destinati.
 2 Le informazioni che accompagnano gli impianti di radiocomunicazione devono
 
 inoltre indicare:
-a.4 almeno sull’imballaggio, che l’impianto può essere esercitato in Svizzera,
+a.5 almeno sull’imballaggio, che l’impianto può essere esercitato in Svizzera,
 salvo se l’impianto fa uso di bande di frequenze armonizzate al livello internazionale e che il suo uso non sottostà a nessuna restrizione, concessione o
 autorizzazione; l’ufficio stabilisce, tenendo conto della pratica internazionale, gli impianti di radiocomunicazione che non devono essere accompagnate
 da questa informazione e ne stabilisce l’elenco;
@@ -146,7 +146,7 @@ sono destinati ad essere collegati.
 4 Le informazioni di cui ai capoversi 1, 2 e 3 devono essere evidenziate.
 5 Esse devono essere redatte nelle lingue ufficiali della Svizzera.
 
-4
+5
 
 2
 
@@ -224,7 +224,7 @@ Telecomunicazioni
 a.
 
 ai titolari di una concessione per radioamatori ai sensi dell’articolo 23
-dell’ordinanza del 6 ottobre 19975 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione, dietro presentazione di una ricevuta e della
+dell’ordinanza del 6 ottobre 19976 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione, dietro presentazione di una ricevuta e della
 concessione stessa;
 
 b.
@@ -237,10 +237,15 @@ cazione ceduti, l’indirizzo e la firma della persona a cui essi sono stati ced
 4 Chiunque cede uno degli impianti di telecomunicazione elencati nei capoversi 1
 
 e 2 deve conservare la ricevuta per due anni.
-5 Gli impianti di telecomunicazione di cui all’articolo 6 capoverso 4 OIT possono
+5 Chiunque cede impianti di cui all’articolo 6 capoverso 4 OIT deve conservare per
 
-essere offerti e ceduti unicamente ad autorità di perseguimento penale, ad autorità
-preposte all’esecuzione di pene o di misure e ad autorità di polizia.6
+cinque anni le pezze giustificative dell’immissione in commercio, in particolare bolletta di consegna e fattura.7
+Art. 6a8
+
+Messa in servizio ed esercizio di impianti di telecomunicazione usati
+
+Gli impianti di telecomunicazione usati, per i quali sono state modificate sostanzialmente le norme tecniche applicabili (art. 20a OIT) e le prescrizioni sulla loro
+messa in servizio ed esercizio, sono elencati nell’allegato 3.
 Art. 7
 
 Disposizioni applicabili nel caso di modifica delle norme tecniche
@@ -265,32 +270,36 @@ Se l’Ufficio federale decide che le esigenze fondamentali supplementari di cui
 questione possono, salvo disposizioni contrarie, essere ancora offerti e immessi in
 commercio senza soddisfare le nuove esigenze fondamentali per un periodo di un
 anno a decorrere dall’entrata in vigore della decisione.
-Art. 9
-
-Diritto previgente: abrogazione
-
-L’ordinanza dell’Ufficio federale delle comunicazioni del 9 dicembre 19977 sugli
-impianti di telecomunicazione è abrogata.
-
-5
 6
 7
+8
 
 4
 
 RS 784.102.1
-Introdotto dal n. I dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5193).
-[RU 1998 485, 2000 1077 3017, 2001 968 2881]
+Introdotto dal n. I dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5193). Nuovo testo
+giusta il n. I dell’O dell’UFCOM del 9 mar. 2007 (RU 2007 1001).
+Introdotto dal n. I dell’O dell’UFCOM del 9 mar. 2007 (RU 2007 1001).
 
 Impianti di telecomunicazione - O dell’UFCOM
 
-Art 10
+Art. 9
 
 784.101.21
+
+Diritto previgente: abrogazione
+
+L’ordinanza dell’Ufficio federale delle comunicazioni del 9 dicembre 19979 sugli
+impianti di telecomunicazione è abrogata.
+Art 10
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2002.
+
+9
+
+[RU 1998 485, 2000 1077 3017, 2001 968 2881]
 
 5
 
@@ -298,7 +307,7 @@ La presente ordinanza entra in vigore il 1° luglio 2002.
 
 Telecomunicazioni
 
-Allegato 18
+Allegato 110
 (art. 1 cpv. 1)
 
 Esigenze fondamentali applicabili giusta l’articolo 7 capoverso 4
@@ -355,7 +364,7 @@ Ed. 2
 
 PTA 05
 
-8
+10
 
 9
 
@@ -382,7 +391,7 @@ delle comunicazioni, Rue de l’Avenir 44, casella postale, 2501 Bienne.
 
 Impianti di telecomunicazione - O dell’UFCOM
 
-Allegato 29
+Allegato 211
 (art. 1 cpv. 2)
 
 Interfacce prescritte giusta l’articolo 3 capoverso 1 OIT
@@ -454,7 +463,7 @@ Reti locali senza filo (SRD)
 Identificazione per frequenze radio (SRD)
 Telematica dei trasporti e del traffico stradali (SRD)
 
-9
+11
 
 Edizione
 
@@ -527,3 +536,35 @@ Edizione
 2
 3
 4
+
+Impianti di telecomunicazione - O dell’UFCOM
+
+784.101.21
+
+Allegato 312
+(art. 6a)
+
+Messa in servizio ed esercizio di impianti di telecomunicazione
+usati giusta l’art. 20a OIT
+Impianto/tipo di impianto
+
+Prescrizione
+
+UHF PMR spaziatura tra i canali
+25 kHz
+
+Fatta salva una concessione corrispondente,
+l’esercizio deve cessare al più tardi il
+31 dicembre 2007.
+
+12
+
+Introdotto dal n. II dell’O dell’UFCOM del 9 mar. 2007 (RU 2007 1001).
+
+9
+
+784.101.21
+
+10
+
+Telecomunicazioni
