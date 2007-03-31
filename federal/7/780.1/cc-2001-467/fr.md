@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/467"
 title: "Loi fédérale du 6 octobre 2000 sur la surveillance de la correspondance par poste et télécommunication (LSCPT)"
 short: "LSCPT"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/467/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-467-20070101-fr-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/467/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-467-20070401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et télécommunication
 780.1
 
 (LSCPT)
-du 6 octobre 2000 (Etat le 19 décembre 2006)
+du 6 octobre 2000 (Etat le 1er avril 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 92 et 123 de la Constitution1,
@@ -42,14 +42,15 @@ dans le cadre d’une procédure pénale fédérale ou cantonale;
 b.
 
 lors de l’exécution d’une demande d’entraide conforme à la loi du 20 mars
-1981 sur l’entraide pénale internationale3.
+1981 sur l’entraide pénale internationale3;
 
+c.4 dans le cadre de la recherche et du sauvetage de personnes disparues.
 2 Elle s’applique à tous les organismes étatiques, aux organismes soumis à conces-
 
 sion ou à l’obligation d’annoncer qui fournissent des services postaux ou de télécommunication ainsi qu’aux fournisseurs d’accès à Internet.
 3 Les renseignements sur les services de paiement soumis à la loi du 30 avril 1997
 
-sur la poste4 sont régis par les dispositions fédérales et cantonales sur l’obligation de
+sur la poste5 sont régis par les dispositions fédérales et cantonales sur l’obligation de
 témoigner et sur l’obligation de renseigner les autorités.
 4 Les exploitants de réseaux de télécommunication internes et de centraux domesti-
 
@@ -61,9 +62,6 @@ Organisation
 1 La Confédération exploite un service chargé de la surveillance de la correspon-
 
 dance par poste et télécommunication (service).
-2 Le service exécute ses tâches de manière autonome. Il n’est pas assujetti à des ins-
-
-tructions et il n’est subordonné au département compétent que sur le plan administratif.
 RO 2001 3096
 1
 RS 101
@@ -72,6 +70,9 @@ FF 1998 3689
 3
 RS 351.1
 4
+Introduite par le ch. 3 de l'annexe à la loi du 24 mars 2006, en vigueur depuis le
+1er avril 2007 (RO 2007 921 940; FF 2003 7245).
+5
 RS 783.0
 
 1
@@ -80,6 +81,9 @@ RS 783.0
 
 Mesures de surveillance
 
+2 Le service exécute ses tâches de manière autonome. Il n’est pas assujetti à des ins-
+
+tructions et il n’est subordonné au département compétent que sur le plan administratif.
 3 Dans l’exécution de ses tâches, il collabore avec les autorités concédantes et les
 
 autorités de surveillance compétentes en matière de services postaux et de télécommunications.
@@ -114,56 +118,54 @@ excessivement difficiles en l’absence de surveillance.
 2 Une surveillance peut être ordonnée aux fins de poursuivre les actes punissables
 
 visés par:
-a.5 les art. 111 à 113, 115, 118, al. 2, 122, 127, 138, 140, 143, 144bis, ch. 1, al. 2,
+a.6 les art. 111 à 113, 115, 118, al. 2, 122, 127, 138, 140, 143, 144bis, ch. 1, al. 2,
 146 à 148, 156, 160, 161, 180 à 183, 185, 187, ch. 1, 188, ch. 1, 189, al. 1 et
 3, 190, al. 1 et 3, 191, 192, al. 1, 195, 197, 221, al. 1 et 2, 223, ch. 1, 224,
 al. 1, 226, 227, ch. 1, al. 1, 228, ch. 1, al. 1 à 4, 231, ch. 1, 232, ch. 1, 233,
 ch. 1, 234, al. 1, 237, ch. 1, 238, al. 1, 240, al. 1, 241, al. 1, 244, 251, ch. 1,
 258, 259, al. 1, 260bis à 260quinquies, 264 à 266, 277, ch. 1, 285, 301, 310,
-312, 314, 322ter, 322quater et 322septies du code pénal6;
-b.7 les art. 62, al. 1 et 3, 63, ch. 1, al. 1 et 3, et ch. 2, 64, ch. 1, al. 1, et ch. 2, 74,
+312, 314, 322ter, 322quater et 322septies du code pénal7;
+b.8 les art. 62, al. 1 et 3, 63, ch. 1, al. 1 et 3, et ch. 2, 64, ch. 1, al. 1, et ch. 2, 74,
 86, 86a, 87, 89, al. 1, 91, 93, ch. 2, 102, 103, ch. 1, 104, al. 2, 105, 106, al. 1
 et 2, 108 à 113, 115 à 117, 119, 121, 130, ch. 1 et 2, 132, 135, al. 1, 2 et 4,
 137a, 137b, 139 à 142, 149, al. 1, 150, al. 1, 151a, 151c, 153 à 156, 160,
-al. 1 et 2, 161, ch. 1, al. 1 et 3, 162, al. 1 et 3, 164, 165, ch. 1, al. 1 et 3, 166,
-ch. 1, al. 1 à 4, 167, ch. 1, 168, ch. 1, 169, al. 1, 169a, ch. 1, al. 1, et ch. 2,
-170, al. 1, 171a, al. 1, 171b, 172, ch. 1, et 177 du code pénal militaire du
-13 juin 1927 (CPM)8;
-
-5
 
 6
+
 7
 8
 
 2
 
-Nouvelle teneur selon l'art. 2 ch. 3 de l'AF du 24 mars 2006 portant approbation et mise
+Nouvelle teneur selon l’art. 2 ch. 3 de l’AF du 24 mars 2006 portant approbation et mise
 en oeuvre du Protocole facultatif du 25 mai 2000 se rapportant à la Convention relative
-aux droits de l'enfant, concernant la vente d'enfants, la prostitution des enfants et la pornographie mettant en scène des enfants, en vigueur depuis le 1er déc. 2006
+aux droits de l’enfant, concernant la vente d’enfants, la prostitution des enfants et la pornographie mettant en scène des enfants, en vigueur depuis le 1er déc. 2006
 (RO 2006 5437 5440; FF 2005 2639).
 RS 311.0
 Nouvelle teneur selon le ch. I 2 de la LF du 21 mars 2003 (Financement du terrorisme),
 en vigueur depuis le 1er oct. 2003 (RO 2003 3043 3047; FF 2002 5014).
-RS 321.0
 
 Postes et télécommunications – LF
 
 780.1
 
+al. 1 et 2, 161, ch. 1, al. 1 et 3, 162, al. 1 et 3, 164, 165, ch. 1, al. 1 et 3, 166,
+ch. 1, al. 1 à 4, 167, ch. 1, 168, ch. 1, 169, al. 1, 169a, ch. 1, al. 1, et ch. 2,
+170, al. 1, 171a, al. 1, 171b, 172, ch. 1, et 177 du code pénal militaire du
+13 juin 1927 (CPM)9;
 c.
 
-les art. 34 et 35 de la loi du 13 décembre 1996 sur le matériel de guerre9;
+les art. 34 et 35 de la loi du 13 décembre 1996 sur le matériel de guerre10;
 
 d.
 
 les art. 29, al. 1, 30, al. 1, 31, al. 1 et 2, et 32 de la loi du 23 décembre 1959
-sur l’énergie atomique10;
+sur l’énergie atomique11;
 
 e.
 
 l’art. 60, al. 1, let. g à i, m et o, de la loi du 7 octobre 1983 sur la protection
-de l’environnement11;
+de l’environnement12;
 
 f.
 
@@ -187,7 +189,7 @@ l’art. 33, al. 2, de la loi du 13 décembre 1996 sur le matériel de guerre;
 
 d.
 
-l’art. 14, al. 2, de la loi du 13 décembre 1996 sur le contrôle des biens12;
+l’art. 14, al. 2, de la loi du 13 décembre 1996 sur le contrôle des biens13;
 
 e.
 
@@ -196,32 +198,27 @@ les art. 34, al. 1, deuxième phrase, et 34a, al. 2, de la loi du 23 décembre
 
 f.
 
-les art. 19, ch. 113, deuxième phrase, et ch. 214, et 20, ch. 115, 2e phrase, de la
-loi du 3 octobre 1951 sur les stupéfiants16.
+les art. 19, ch. 114, deuxième phrase, et ch. 215, et 20, ch. 116, 2e phrase, de la
+loi du 3 octobre 1951 sur les stupéfiants17.
 
 4 L’autorité habilitée à autoriser la surveillance peut autoriser le branchement direct
 
 lorsque, d’une part, il est probable qu’il ne portera pas atteinte à des intérêts privés
 prépondérants et que, d’autre part, la protection des données est garantie. Le branchement direct sur les lignes des personnes soumises au secret professionnel (art. 4,
 al. 3) est interdit.
-Art. 4
-
-Formes particulières de la surveillance
-
-1 La surveillance d’un tiers peut être ordonnée si des faits déterminés font présumer
-
-que le suspect utilise ou fait utiliser l’adresse postale ou le raccordement de télécommunication du tiers pour recevoir ou transmettre des envois ou des communications.
 
 9
 10
-
 11
+
 12
 13
 14
 15
 16
+17
 
+RS 321.0
 RS 514.51
 [RO 1960 585, 1983 1886 art. 36 ch. 2, 1987 544, 1993 901 annexe ch. 9,
 1994 1933 art. 48 ch. 1, 1995 4954, 2002 3673 art. 17 ch. 3, 2004 3503 annexe ch. 4.
@@ -240,6 +237,28 @@ RS 812.121
 
 Mesures de surveillance
 
+Art. 3a18
+
+Surveillance en dehors d’une procédure pénale
+
+1 En dehors de la poursuite d’actes punissables, une surveillance de la correspon-
+
+dance par télécommunication limitée à l’identification des usagers et aux données
+relatives au trafic peut être ordonnée pour retrouver une personne disparue.
+2 Est réputée disparue toute personne pour laquelle la police a constaté qu’il était
+
+impossible de la localiser, lorsque des indices sérieux donnent lieu de penser que la
+santé ou la vie de cette personne sont gravement menacées.
+3 Les données relatives à des tiers ne peuvent être consultées que si la gravité du
+
+danger qui menace la personne disparue le justifie.
+Art. 4
+
+Formes particulières de la surveillance
+
+1 La surveillance d’un tiers peut être ordonnée si des faits déterminés font présumer
+
+que le suspect utilise ou fait utiliser l’adresse postale ou le raccordement de télécommunication du tiers pour recevoir ou transmettre des envois ou des communications.
 2 La surveillance d’un poste public de télécommunication ou d’un raccordement qui
 
 ne peut pas être attribué à une personne connue peut être ordonnée si des faits déterminés font présumer que le suspect utilise ou fait utiliser ce raccordement pour
@@ -274,7 +293,18 @@ doit être exécuté sous la surveillance d’une autorité judiciaire qui n’e
 dossier d’enquête. Il y a lieu de veiller à ce que les autorités chargées de l’enquête
 n’aient connaissance d’aucun secret professionnel, sauf dans les cas prévus à l’art. 8,
 al. 4.
+18
+
+4
+
+Introduit par le ch. 3 de l'annexe à la loi du 24 mars 2006, en vigueur depuis le
+1er avril 2007 (RO 2007 921 940; FF 2003 7245).
+
+Postes et télécommunications – LF
+
 Art. 5
+
+780.1
 
 Renseignements sur la correspondance par poste et
 télécommunication
@@ -302,39 +332,35 @@ Autorités habilitées à ordonner une surveillance
 Une surveillance peut être ordonnée:
 a.
 
-4
-
 lorsqu’il s’agit de poursuivre un acte punissable:
 1. par le procureur général de la Confédération,
-
-Postes et télécommunications – LF
-
-2.
-3.
-4.
-
-780.1
-
-par les juges d’instruction fédéraux,
-par les juges d’instruction militaires,
-par les autorités compétentes en vertu du droit cantonal;
+2. par les juges d’instruction fédéraux,
+3. par les juges d’instruction militaires,
+4. par les autorités compétentes en vertu du droit cantonal;
 
 b.
 
-dans les cas d’extradition: par le directeur de l’Office fédéral de la justice17;
+dans les cas d’extradition: par le directeur de l’Office fédéral de la justice19;
 
 c.
 
-dans les autres cas d’entraide judiciaire: par les autorités fédérales ou cantonales qui traitent la demande d’entraide.
+dans les autres cas d’entraide judiciaire: par les autorités fédérales ou cantonales qui traitent la demande d’entraide;
 
+d.20 dans les cas visés à l’art. 3a: par les autorités compétentes en vertu du droit
+cantonal.
 Art. 7
 
 Autorisation de surveillance
 
 1 L’ordre de surveillance doit être transmis pour autorisation à l’autorité suivante:
 
-a.18 au président de la cour des plaintes du Tribunal pénal fédéral, s’il émane
+a.21 au président de la cour des plaintes du Tribunal pénal fédéral, s’il émane
 d’une autorité civile de la Confédération;
+
+19
+20
+21
+
 b.
 
 au président du Tribunal militaire de cassation, s’il émane d’un juge
@@ -343,6 +369,19 @@ d’instruction militaire;
 c.
 
 à l’autorité judiciaire désignée par le canton, s’il émane d’une autorité cantonale.
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Introduite par le ch. 3 de l'annexe à la loi du 24 mars 2006, en vigueur depuis le
+1er avril 2007 (RO 2007 921 940; FF 2003 7245).
+Nouvelle teneur selon le ch. 18 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
+fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+
+5
+
+780.1
+
+Mesures de surveillance
 
 2 L’autorité qui a ordonné la surveillance transmet dans les vingt-quatre heures à
 
@@ -372,21 +411,6 @@ pénale tous les supports de données et les documents et les détruire. Les env
 postaux doivent être acheminés immédiatement aux destinataires. Les informations
 qui ont été recueillies lors de la surveillance ne peuvent ni être utilisées dans le cadre
 de l’enquête, ni servir de moyens de preuve.
-
-17
-18
-
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-Nouvelle teneur selon le ch. 18 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
-
-5
-
-780.1
-
-Mesures de surveillance
-
 5 S’il est nécessaire de prolonger la surveillance, l’autorité qui l’a ordonnée en
 
 demande, avant l’expiration du délai, la prolongation pour une durée maximale
@@ -411,6 +435,18 @@ utilisés dans le cadre de la procédure pénale et doivent être détruits imm�
 habilitée à autoriser la surveillance peut autoriser l’utilisation
 d’informations relevant du secret professionnel si la personne concernée est gravement soupçonnée d’avoir commis, sous le couvert d’un tel secret, une des infractions
 mentionnées à l’art. 3, al. 2 ou 3.
+
+6
+
+Postes et télécommunications – LF
+
+780.1
+
+5 Les informations obtenues dans le cadre d’une surveillance ordonnée en applica-
+
+tion de l’art. 3a ne peuvent être utilisées que pour sauver la personne disparue et
+doivent être ensuite détruites. Est notamment interdite leur utilisation dans le but de
+poursuivre des actes punissables.22
 Art. 9
 
 Découvertes fortuites
@@ -426,6 +462,9 @@ b.
 
 remplissent les conditions requises pour une surveillance au sens de la présente loi.
 
+1bis Si des actes punissables sont découverts lors d’une surveillance ordonnée en
+vertu de l’art. 3a, les informations recueillies peuvent être utilisées aux conditions
+fixées à l’al. 2.23
 2 Si les informations concernent un acte punissable dont l’auteur soupçonné ne
 
 figure pas dans l’autorisation, une autorisation de l’autorité compétente doit être
@@ -437,14 +476,7 @@ les supports de données et les documents en question doivent être détruits im
 4 Toutes les informations recueillies lors d’une surveillance peuvent être utilisées
 
 pour rechercher une personne signalée.
-
-6
-
-Postes et télécommunications – LF
-
 Art. 10
-
-780.1
 
 Levée de la surveillance et voies de droit
 
@@ -456,6 +488,10 @@ refusées.
 
 procédure, l’autorité qui a ordonné la surveillance communique les motifs, le mode
 et la durée de la surveillance:
+
+22
+23
+
 a.
 
 aux suspects;
@@ -464,6 +500,17 @@ b.
 
 aux personnes dont l’adresse postale ou le raccordement ont fait l’objet
 d’une surveillance, à l’exception des postes publics de télécommunication.
+
+Introduit par le ch. 3 de l'annexe à la loi du 24 mars 2006, en vigueur depuis le
+1er avril 2007 (RO 2007 921 940; FF 2003 7245).
+Introduit par le ch. 3 de l'annexe à la loi du 24 mars 2006, en vigueur depuis le
+1er avril 2007 (RO 2007 921 940; FF 2003 7245).
+
+7
+
+780.1
+
+Mesures de surveillance
 
 3 Avec l’accord de l’autorité qui a autorisé la surveillance, il est possible de différer
 
@@ -490,7 +537,7 @@ ordonné la surveillance dirige la procédure, elle se charge aussi de la commun
 
 surveillance peut interjeter recours, en invoquant le caractère illicite et l’absence de
 proportionnalité de la surveillance:
-a.19 si l’ordre émanait d’une autorité civile de la Confédération: devant la cour
+a.24 si l’ordre émanait d’une autorité civile de la Confédération: devant la cour
 des plaintes du Tribunal pénal fédéral;
 b.
 
@@ -507,17 +554,6 @@ peuvent également interjeter recours. Elles ont le droit de consulter les infor
 qui concernent leur personne et ont été utilisées dans la procédure pénale et de
 demander l’élimination des informations qui ne sont pas nécessaires.
 
-19
-
-Nouvelle teneur selon le ch. 84 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-
-7
-
-780.1
-
-Mesures de surveillance
-
 Section 3
 
 Surveillance de la correspondance par poste
@@ -529,6 +565,11 @@ Tâches du service
 1 En cas de surveillance de la correspondance par poste, le service remplit les tâches
 
 suivantes:
+
+24
+
+8
+
 a.
 
 il vérifie que la surveillance concerne un acte punissable mentionné à
@@ -541,6 +582,13 @@ b.
 
 il donne aux fournisseurs de services postaux des directives sur la mise en
 œuvre de la surveillance;
+
+Nouvelle teneur selon le ch. 84 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+
+Postes et télécommunications – LF
+
+780.1
 
 c.
 
@@ -586,17 +634,7 @@ sont tenus de conserver durant au moins six mois les données permettant
 l’identification des usagers ainsi que les données relatives au trafic et à la facturation.
 
 3 A l’égard des tiers, la surveillance et toutes les informations qui s’y rapportent sont
-soumises au secret postal et au secret des télécommunications (art. 321ter CP20).
-
-20
-
-8
-
-RS 311.0
-
-Postes et télécommunications – LF
-
-780.1
+soumises au secret postal et au secret des télécommunications (art. 321ter CP25).
 
 Section 4
 Surveillance de la correspondance par télécommunication
@@ -607,6 +645,9 @@ Tâches du service
 1 En cas de surveillance de la correspondance par télécommunication, le service
 
 remplit les tâches suivantes:
+
+25
+
 a.
 
 il vérifie que la surveillance concerne un acte punissable mentionné à
@@ -618,6 +659,14 @@ b.
 
 il ordonne aux fournisseurs de services de télécommunication de prendre les
 mesures nécessaires à la mise en œuvre de la surveillance;
+
+RS 311.0
+
+9
+
+780.1
+
+Mesures de surveillance
 
 c.
 
@@ -681,12 +730,6 @@ d.
 
 trier les communications enregistrées;
 
-9
-
-780.1
-
-Mesures de surveillance
-
 e.
 
 fournir des conseils techniques en matière de surveillance de la correspondance par télécommunication aux autorités et aux fournisseurs de services de
@@ -703,12 +746,18 @@ Renseignements sur les raccordements de télécommunication
 nées suivantes sur des raccordements déterminés:
 a.
 
+10
+
 le nom, l’adresse et, si celle-ci est connue, la profession de l’usager;
+
+Postes et télécommunications – LF
+
+780.1
 
 b.
 
 les ressources d’adressage définies à l’art. 3, let. f, de la loi du 30 avril 1997
-sur les télécommunications21;
+sur les télécommunications26;
 
 c.
 
@@ -754,16 +803,6 @@ données permettant d’identifier les usagers et celles relatives au trafic et 
 télécommunication à surveiller, le service confie la surveillance à celui d’entre eux
 qui est préposé à la gestion du numéro d’appel ou à celui auquel l’exécution technique de la surveillance cause la moins grande charge. Tous les fournisseurs de service
 concernés sont tenus de fournir les données en leur possession au fournisseur de
-21
-
-10
-
-RS 784.10
-
-Postes et télécommunications – LF
-
-780.1
-
 service chargé de la surveillance. L’indemnité prévu à l’art. 16, al. 1, est versée au
 fournisseur de service chargé de la surveillance. Les fournisseurs de service
 s’entendent entre eux sur la répartition de l’indemnité.
@@ -774,18 +813,29 @@ des usagers ainsi que les données relatives au trafic et à la facturation.
 
 usagers qui leur ont été demandées, les données relatives au trafic et à la facturation
 et, si possible en temps réel, les communications de la personne surveillée. Ils suppriment les chiffrements qu’ils ont opérés.
+
+26
+
+RS 784.10
+
+11
+
+780.1
+
+Mesures de surveillance
+
 5 Ils garantissent la communication des données mentionnées à l’art. 14, al. 1. Ils
 
 peuvent également rendre ces données accessibles au service par une consultation en
 ligne.
 5bis Les fournisseurs de services doivent être en mesure de fournir durant au moins
-deux ans après l’ouverture d’une relation commerciale dans le domaine de la téléphonie mobile avec leurs clients n’ayant pas souscrit d’abonnement les renseignements relatifs à cette relation prévus à l’art. 14.22
+deux ans après l’ouverture d’une relation commerciale dans le domaine de la téléphonie mobile avec leurs clients n’ayant pas souscrit d’abonnement les renseignements relatifs à cette relation prévus à l’art. 14.27
 6 Le Conseil fédéral fixe les modalités d’application. Si nécessaire, il peut prévoir
 
 que la communication des données soit exécutée gratuitement et à n’importe quel
 moment.
 7 A l’égard des tiers, la surveillance et toutes les informations qui s’y rapportent sont
-soumises au secret postal et au secret des télécommunications (art. 321ter CP23).
+soumises au secret postal et au secret des télécommunications (art. 321ter CP28).
 8 Les propriétaires de réseaux de télécommunication internes et de centraux domes-
 
 tiques sont tenus d’en garantir l’accès aux personnes mandatées par le service et de
@@ -805,19 +855,6 @@ pour les frais occasionnés.
 
 du service.
 
-22
-23
-
-Introduit par le ch. I 2 de la LF du 21 mars 2003 (Financement du terrorisme), en vigueur
-depuis le 1er août 2004 (RO 2003 3043, 2004 3693; FF 2002 5014).
-RS 311.0
-
-11
-
-780.1
-
-Mesures de surveillance
-
 Section 6
 
 Dispositions finales
@@ -831,10 +868,30 @@ Art. 18
 
 Disposition transitoire
 
-Toute surveillance autorisée par une autorité judiciaire avant l’entrée en vigueur de
+1 Toute surveillance autorisée par une autorité judiciaire avant l’entrée en vigueur de
+
 la présente loi peut être achevée conformément au droit de procédure applicable.
 Une prolongation ne peut être ordonnée que si les conditions prévues par la présente
 loi sont remplies.
+
+27
+28
+
+12
+
+Introduit par le ch. I 2 de la LF du 21 mars 2003 (Financement du terrorisme), en vigueur
+depuis le 1er août 2004 (RO 2003 3043, 2004 3693; FF 2002 5014).
+RS 311.0
+
+Postes et télécommunications – LF
+
+780.1
+
+2 Les cantons désignent les autorités compétentes visées à l’art. 6, let. d, au plus tard
+
+une année après l’entrée en vigueur de la modification du 24 mars 200629. Tant que
+ces autorités n’ont pas été désignées, la surveillance peut être ordonnée par une
+autorité au sens de l’art. 6, let. a, ch. 4.30
 Art. 19
 
 Référendum et entrée en vigueur
@@ -842,23 +899,29 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200224
+Date de l’entrée en vigueur: 1er janvier 200231
 
-24
+29
+30
+31
 
-12
-
+RO 2007 942. Cette modification entre en vigueur le 1er avril 2007.
+Introduit par le ch. 3 de l'annexe à la loi du 24 mars 2006, en vigueur depuis le
+1er avril 2007 (RO 2007 921 940; FF 2003 7245).
 ACF du 31 oct. 2001 (RO 2001 3107)
 
-Postes et télécommunications – LF
+13
 
 780.1
+
+Mesures de surveillance
+
 Annexe
 
 Modification du droit en vigueur
 Les actes législatifs suivants sont modifiés comme suit:
 
-1. Code pénal25
+1. Code pénal32
 Préambule
 ...
 Art. 179octies
@@ -866,7 +929,7 @@ Art. 179octies
 Art. 400bis
 Abrogé
 
-2. Loi fédérale du 15 juin 1934 sur la procédure pénale26
+2. Loi fédérale du 15 juin 1934 sur la procédure pénale33
 Préambule
 ...
 Art. 66
@@ -876,19 +939,19 @@ Abrogés
 Art. 72
 Abrogé
 
-25
-26
+32
+33
+
+14
 
 RS 311.0. Les modifications mentionnées ci-dessous sont insérées dans ledit code
 RS 312.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
-13
+Postes et télécommunications – LF
 
 780.1
 
-Mesures de surveillance
-
-3. Procédure pénale militaire du 23 mars 197927
+3. Procédure pénale militaire du 23 mars 197934
 Préambule
 ...
 Art. 70
@@ -896,24 +959,30 @@ Art. 70
 Art. 71 à 73
 Abrogés
 
-4. Loi du 20 mars 1981 sur l’entraide pénale internationale28
+4. Loi du 20 mars 1981 sur l’entraide pénale internationale35
 Préambule
 ...
 Art. 18a
 ...
 
-5. Loi du 30 avril 1997 sur les télécommunications29
+5. Loi du 30 avril 1997 sur les télécommunications36
 Préambule
 ...
 Art. 44
 ...
 
-27
-28
-29
-
-14
+34
+35
+36
 
 RS 322.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 351.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 784.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+
+15
+
+780.1
+
+16
+
+Mesures de surveillance
