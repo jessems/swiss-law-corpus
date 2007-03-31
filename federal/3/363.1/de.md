@@ -4,8 +4,8 @@ sr: "363.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/812"
 title: "Verordnung vom 3. Dezember 2004 über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Verordnung)"
 lang: "de"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/812/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-812-20050801-de-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/812/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-812-20070401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von unbekannten oder vermissten Personen
 363.1
 
 (DNA-Profil-Verordnung)
-vom 3. Dezember 2004 (Stand am 26. Juli 2005)
+vom 3. Dezember 2004 (Stand am 1. April 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 22 des Bundesgesetzes vom 20. Juni 20031
@@ -182,12 +182,27 @@ ten.
 4 Es prüft mindestens alle drei Jahre, ob die Leistungs- und Qualitätsanforderungen
 
 eingehalten werden, und erstattet dem Departement Bericht.
-Art. 46
+Art. 3a6
+
+Beizug der Schweizerischen Akkreditierungsstelle
+
+Das Bundesamt kann zur Erfüllung seiner Aufgaben die Schweizerische Akkreditierungsstelle (SAS) beiziehen.
+Art. 47
 
 Entzug der Anerkennung
 
 Das Departement kann die Anerkennung jederzeit entziehen, falls das Labor die
 Voraussetzungen nicht mehr erfüllt.
+Art. 4a8
+
+Gebühren
+
+1 Die Gebühren für die Anerkennung und die Kontrolle (Art. 2–4) richten sich nach
+
+der Allgemeinen Gebührenverordnung vom 8. September 20049.
+2 Die Gebühren für die Tätigkeit der SAS im Rahmen dieser Verordnung richten
+
+sich nach der Verordnung vom 10. März 200610 über die Gebühren des Staatssekretariats für Wirtschaft im Bereich der Akkreditierung.
 Art. 5
 
 Meldepflicht
@@ -203,20 +218,39 @@ Aufbewahrung und Vernichtung des Analysematerials
 
 Profil-Gesetzes auch die aus der Probe extrahierte DNA und die Zwischenprodukte
 der Profilerstellung.
+
+6
+7
+8
+9
+10
+
+Eingefügt durch Art. 22 der V vom 14. Febr. 2007 über die Erstellung von DNA-Profilen
+im Zivil- und im Verwaltungsbereich, in Kraft seit 1. April 2007 (SR 810.122.2).
+Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
+(AS 2005 3337).
+Eingefügt durch Art. 22 der V vom 14. Febr. 2007 über die Erstellung von DNA-Profilen
+im Zivil- und im Verwaltungsbereich, in Kraft seit 1. April 2007 (SR 810.122.2).
+SR 172.041.1
+SR 946.513.7
+
+3
+
+363.1
+
+Polizeikoordination und Dienstleistungen
+
 2 Sie senden das Basismaterial einer Spur, das für die Erstellung des forensischen
 
 DNA-Profils (Profil) nicht benötigt wurde, umgehend an die auftraggebende Behörde zurück. Sie bewahren die aus der Spur extrahierte, bei der DNA-Analyse nicht
 verbrauchte DNA als Beweismittel während fünf Jahren auf, sofern das zuständige
-Gericht keine längere Aufbewahrungsfrist anordnet.7
+Gericht keine längere Aufbewahrungsfrist anordnet.11
 Art. 7
 
 Koordinationsstelle
 
 1 Das Departement bestimmt eines der anerkannten Labors als Koordinationsstelle.
 2 Die Koordinationsstelle hat folgende Aufgaben:
-
-6
-7
 
 a.
 
@@ -227,20 +261,9 @@ b.
 
 Sie gibt die Profile in das DNA-Profil-Informationssystem (Informationssystem) ein und prüft sie auf Übereinstimmung mit den im Informationssystem
 vorhandenen Profilen (Profilvergleich). Das Ergebnis leitet sie an den Dienst
-
-Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
-(AS 2005 3337).
-Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
-(AS 2005 3337).
-
-3
-
-363.1
-
-Polizeikoordination und Dienstleistungen
-
 für das Automatisierte Fingerabdruck-Identifizierungssystem (AFIS DNA
 Services) des Bundesamtes weiter.
+
 c.
 
 Sie arbeitet bei internationalen Ersuchen mit dem Bundesamt zusammen.
@@ -259,9 +282,11 @@ Art. 8
 
 Grundsatz
 
-1 Inhaber des Informationssystems im Sinne des Bundesgesetzes vom 19. Juni 19928
+1 Inhaber
 
-über den Datenschutz ist das Bundesamt.
+des Informationssystems im Sinne des Bundesgesetzes vom 19. Juni
+199212 über den Datenschutz ist das Bundesamt.
+
 2 Die AFIS DNA Services des Bundesamtes betreiben das Informationssystem.
 3 Das Bundesamt erlässt ein Bearbeitungsreglement.
 
@@ -270,6 +295,12 @@ Art. 9
 Im Informationssystem bearbeitete Daten
 
 Im Informationssystem werden Daten folgender Kategorien bearbeitet:
+
+11
+12
+
+4
+
 a.
 
 Prozesskontrollnummer;
@@ -285,6 +316,12 @@ Profil;
 d.
 
 Erfassungsdatum;
+
+Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
+(AS 2005 3337).
+SR 235.1
+
+DNA-Profil-Verordnung
 
 e.
 
@@ -310,6 +347,8 @@ Art. 10
 
 Verfahren
 
+363.1
+
 1 Die auftraggebende Behörde teilt die Prozesskontrollnummer mit den bekannten
 
 Personalien oder den Tatortangaben den AFIS DNA Services mit. Sie sendet das
@@ -319,21 +358,10 @@ Labor zur Analyse zu.
 
 oder Spurendaten und die Tatortangaben im informatisierten Personennachweis-,
 Aktennachweis- und Verwaltungssystem (IPAS).
-
-8
-
-4
-
-SR 235.1
-
-DNA-Profil-Verordnung
-
-363.1
-
 3 Das Labor erstellt das Profil und leitet es mit der Prozesskontrollnummer aus-
 
 schliesslich an die Koordinationsstelle zur Eingabe in das Informationssystem und
-zum Profilvergleich weiter.9
+zum Profilvergleich weiter.13
 4 Die Koordinationsstelle leitet das Ergebnis des Profilvergleichs den AFIS DNA
 
 Services weiter.
@@ -362,6 +390,17 @@ Identifikationsnummer. Die Personendaten werden nicht übermittelt.
 getrennten Index. Um Verunreinigungen von Profilen oder Spuren auszuschliessen,
 kann sie einen Profilvergleich zwischen den Profilen im Informationssystem und
 jenen im Index vornehmen.
+13
+
+Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
+(AS 2005 3337).
+
+5
+
+363.1
+
+Polizeikoordination und Dienstleistungen
+
 4 Die Behörden ordnen die Löschung des Profils im Index an, sobald die Tätigkeit
 
 der Person die Speicherung nicht mehr erfordert.
@@ -380,17 +419,6 @@ Voraussetzungen für die Löschung von Profilen nach den Artikeln 16–19 des DN
 
 Meldung hat elektronisch und innert 30 Tagen nach Eintritt des für die
 Löschung massgeblichen Ereignisses zu erfolgen.
-
-9
-
-Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
-(AS 2005 3337).
-
-5
-
-363.1
-
-Polizeikoordination und Dienstleistungen
 
 3 Folgende
 
@@ -419,9 +447,9 @@ Bearbeitung der Löschungsmeldungen
 
 Sind die gesetzlichen Voraussetzungen für die Löschung erfüllt, so löschen die
 AFIS DNA Services auf Grund der Meldung die Daten im IPAS gemäss Artikel 16
-Absatz 2 der IPAS-Verordnung vom 21. November 200110. Gleichzeitig lösen sie
+Absatz 2 der IPAS-Verordnung vom 21. November 200114. Gleichzeitig lösen sie
 die Löschung des Profils im Informationssystem aus.
-Art. 1411
+Art. 1415
 
 Fristenlauf
 
@@ -434,7 +462,21 @@ Zustimmungsbedürftige Löschungen
 Bei zustimmungsbedürftigen Löschungen nach Artikel 17 des DNA-Profil-Gesetzes
 beantragt die auftraggebende Behörde den AFIS DNA Services die Löschung erst,
 wenn ihr die erforderliche richterliche Zustimmung vorliegt.
+
+14
+15
+
+6
+
+SR 361.2
+Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
+(AS 2005 3337).
+
+DNA-Profil-Verordnung
+
 Art. 16
+
+363.1
 
 Löschung von ausländischen Profilen im Rahmen
 der internationalen Zusammenarbeit
@@ -449,34 +491,21 @@ anordnende Behörde nach Artikel 7 des DNA-Profil-Gesetzes.
 
 vermerkt.
 
-10
-11
-
-6
-
-SR 361.2
-Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
-(AS 2005 3337).
-
-DNA-Profil-Verordnung
-
-363.1
-
 4. Abschnitt: Datenschutz und Datensicherheit
 Art. 17
 
-Datenschutz und Geheimhaltung der Informationen12
+Datenschutz und Geheimhaltung der Informationen16
 
 1 Die Datenbearbeitung im Rahmen dieser Verordnung richtet sich nach dem Bun-
 
-desgesetz vom 19. Juni 199213 über den Datenschutz.
+desgesetz vom 19. Juni 199217 über den Datenschutz.
 2 Jede Person, die im Informationssystem Daten bearbeitet, vergewissert sich über
 
 deren Richtigkeit.
 3 Die Mitarbeiterinnen und Mitarbeiter der Labors sind zur Verschwiegenheit nach
 
 Artikel 35 des Bundesgesetzes vom 19. Juni 1992 über den Datenschutz verpflichtet.
-Sind sie in amtlicher Funktion tätig, so unterstehen sie zusätzlich dem Amtsgeheimnis nach Artikel 320 des Strafgesetzbuches14.15
+Sind sie in amtlicher Funktion tätig, so unterstehen sie zusätzlich dem Amtsgeheimnis nach Artikel 320 des Strafgesetzbuches18.19
 Art. 18
 
 Planung und Statistik
@@ -496,23 +525,14 @@ Datensicherheit
 
 1 Die Datensicherheit richtet sich nach den Artikeln 20–23 der Verordnung vom
 
-14. Juni 199316 zum Bundesgesetz über den Datenschutz, nach der Bundesinformatikverordnung vom 26. September 200317 und nach den Empfehlungen des Informatikstrategieorgans des Bundes.
-2 Die
+14. Juni 199320 zum Bundesgesetz über den Datenschutz, nach der Bundesinformatikverordnung vom 26. September 200321 und nach den Empfehlungen des Informatikstrategieorgans des Bundes.
 
-Kantone gewährleisten die Datensicherheit in ihrem Bereich gemäss den
-Vorgaben nach Absatz 1. Weitergehende kantonale Bestimmungen zur Datensicherheit bleiben vorbehalten.
-
-3 Die AFIS DNA Services und die Koordinationsstelle treffen in ihrem Bereich die
-
-erforderlichen organisatorischen und technischen Massnahmen zur Sicherung der
-Personendaten.
-
-12
-13
-14
-15
 16
 17
+18
+19
+20
+21
 
 Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
 (AS 2005 3337).
@@ -529,6 +549,16 @@ SR 172.010.58
 
 Polizeikoordination und Dienstleistungen
 
+2 Die
+
+Kantone gewährleisten die Datensicherheit in ihrem Bereich gemäss den
+Vorgaben nach Absatz 1. Weitergehende kantonale Bestimmungen zur Datensicherheit bleiben vorbehalten.
+
+3 Die AFIS DNA Services und die Koordinationsstelle treffen in ihrem Bereich die
+
+erforderlichen organisatorischen und technischen Massnahmen zur Sicherung der
+Personendaten.
+
 5. Abschnitt: Schlussbestimmungen
 Art. 20
 
@@ -540,7 +570,7 @@ Art. 21
 
 Änderung bisherigen Rechts
 
-Die IPAS-Verordnung vom 21. November 200118 wird wie folgt geändert:
+Die IPAS-Verordnung vom 21. November 200122 wird wie folgt geändert:
 Art. 16 Abs. 1
 ...
 Der Anhang 1 wird wie folgt geändert:
@@ -551,7 +581,7 @@ Art. 22
 
 1 Die Kantone melden dem Bundesamt bis zum 31. Dezember 2009 das Datum der
 
-Löschung für jedes DNA-Profil im Informationssystem, das gestützt auf die EDNAVerordnung vom 31. Mai 200019 erstellt worden ist.
+Löschung für jedes DNA-Profil im Informationssystem, das gestützt auf die EDNAVerordnung vom 31. Mai 200023 erstellt worden ist.
 2 In begründeten Fällen kann das Departement eine Fristverlängerung gewähren.
 
 Art. 23
@@ -560,8 +590,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 
-18
-19
+22
+23
 
 8
 
