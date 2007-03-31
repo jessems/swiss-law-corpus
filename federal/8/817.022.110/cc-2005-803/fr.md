@@ -4,8 +4,8 @@ sr: "817.022.110"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/803"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les boissons alcooliques"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/803/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-803-20070101-fr-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/803/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-803-20070401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur les boissons alcooliques1
 
 817.022.110
 
-du 23 novembre 2005 (Etat le 12 décembre 2006)
+du 23 novembre 2005 (Etat le 1er avril 2007)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 4, al. 2, 26, al. 2 et 5, et 27, al. 3, de l’ordonnance du 23 novembre 2005
@@ -2321,8 +2321,8 @@ a. gélatine alimentaire,
 b. colle de poisson,
 53
 
-Mise à jour selon le ch. II de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4967).
+Mise à jour selon le ch. II de l’O du DFI du 15 nov. 2006 (RO 2006 4967) et le ch. I de
+l'O du DFI du 16 mars 2007 (RO 2007 1067).
 
 31
 
@@ -2385,8 +2385,9 @@ II. Limites et conditions de certaines pratiques oenologiques
 doit pas contribuer à augmenter le volume initial de plus de 8 %.
 2 La teneur en alcool des vins suisses des catégories 2 et 3 ne doit pas, sous l’effet de
 
-l’enrichissement, dépasser 12 % volume pour les vins blancs et 12,5 % volume pour
-les vins rosés et rouges.
+l’enrichissement, dépasser 12 % en volume pour les vins blancs et 12,5 % volume
+pour les vins rosés et rouges. La teneur en alcool ne doit toutefois pas, sous l’effet de
+l’enrichissement, augmenter de plus de 2,5 % volume.
 3 L’enrichissement n’est pas considéré comme coupage.
 4 Chacune des opérations d’enrichissement exclut le recours aux autres.
 
