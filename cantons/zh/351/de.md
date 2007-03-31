@@ -1,0 +1,246 @@
+---
+jurisdiction: "ZH"
+number: "351"
+title: "Gewaltschutzgesetz"
+lang: "de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/131615/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/23422"
+format: "pdf"
+---
+
+Gewaltschutzgesetz (GSG)
+
+351
+
+Gewaltschutzgesetz (GSG)
+(vom 19. Juni 2006)1
+Der Kantonsrat,
+nach Einsichtnahme in die Anträge des Regierungsrates vom 6. Juli
+20052 und der Kommission für Justiz und öffentliche Sicherheit vom
+4. April 2006,
+beschliesst:
+
+A. Allgemeines
+§ 1. 1 Das Gesetz bezweckt den Schutz, die Sicherheit und die Zweck
+Unterstützung von Personen, die durch häusliche Gewalt betroffen
+sind.
+2 Der Kanton fördert vorbeugende Massnahmen zur Verminderung
+der häuslichen Gewalt und die Zusammenarbeit der damit befassten
+Stellen.
+§ 2. 1 Häusliche Gewalt liegt vor, wenn eine Person in einer Begriffe
+bestehenden oder einer aufgelösten familiären oder partnerschaftlichen Beziehung in ihrer körperlichen, sexuellen oder psychischen
+Integrität verletzt oder gefährdet wird
+a. durch Ausübung oder Androhung von Gewalt oder
+b. durch mehrmaliges Belästigen, Auflauern oder Nachstellen.
+2 Als gefährdende Person gilt, wer häusliche Gewalt ausübt oder
+androht.
+3 Als gefährdete Person gilt, wer von häuslicher Gewalt betroffen ist.
+
+B. Anordnung von Schutzmassnahmen
+§ 3. 1 Liegt ein Fall von häuslicher Gewalt vor, stellt die Polizei Polizeiliche
+den Sachverhalt fest und ordnet umgehend die zum Schutz der gefähr- Anordnung;
+Geltung
+deten Personen notwendigen Massnahmen an.
+
+1. 4. 07 - 56
+
+1
+
+351
+
+Gewaltschutzgesetz (GSG)
+
+2
+
+Die Polizei kann
+a. die gefährdende Person aus der Wohnung oder dem Haus weisen,
+b. ihr untersagen, von der Polizei bezeichnete, eng umgrenzte Gebiete
+zu betreten, und
+c. ihr verbieten, mit den gefährdeten und diesen nahe stehenden
+Personen in irgendeiner Form Kontakt aufzunehmen.
+3 Die Schutzmassnahmen gelten während 14 Tagen ab Mitteilung
+an die gefährdende Person. Sie ergehen unter der Strafandrohung
+gemäss Art. 292 StGB5.
+Mitteilung
+
+§ 4. 1 Die Polizei teilt die angeordneten Schutzmassnahmen
+schriftlich mit. In der Regel händigt sie die Verfügung der gefährdenden und der gefährdeten Person zusammen mit einer Information über
+das weitere Verfahren persönlich aus.
+2 Ist die persönliche Aushändigung an die gefährdende Person trotz
+sachdienlicher Nachforschungen nicht möglich, wird sie durch geeignete Bekanntmachung am Ort, wo sie wohnt oder sich gewöhnlich
+aufhält, aufgefordert, sich sofort bei der Polizei zu melden. Meldet sie
+sich innert drei Tagen nicht, wird die Verfügung zusammen mit einem
+Hinweis auf Abs. 3 Satz 2 im Amtsblatt veröffentlicht.
+3 Wurde eine gefährdende Person im Sinne von § 3 Abs. 2 lit. a aus
+der Wohnung oder aus dem Haus gewiesen, so hat sie eine Adresse für
+behördliche Mitteilungen zu bezeichnen. Unterlässt sie dies, können
+Vorladungen und Verfügungen nach diesem Gesetz während der
+Geltungsdauer der Schutzmassnahmen bei der Polizei hinterlegt werden und gelten als zugestellt.
+
+Gerichtliche
+Beurteilung
+
+§ 5. Innert fünf Tagen nach Geltungsbeginn der Schutzmassnahme
+kann die gefährdende Person das Gesuch um gerichtliche Beurteilung
+stellen. Dem Begehren kommt keine aufschiebende Wirkung zu.
+
+Verlängerung,
+Änderung und
+Aufhebung
+
+§ 6. 1 Die gefährdete Person kann innert acht Tagen nach Geltungsbeginn der Schutzmassnahmen beim Gericht um deren Verlängerung ersuchen.
+2 Ändern sich die Verhältnisse, so können die Parteien um Aufhebung, Änderung oder Verlängerung der haftrichterlichen Schutzmassnahmen ersuchen.
+3 Die gerichtlich verfügten Schutzmassnahmen dürfen insgesamt
+drei Monate nicht übersteigen.
+
+2
+
+Gewaltschutzgesetz (GSG)
+
+351
+
+§ 7. 1 Schutzmassnahmen fallen dahin, wenn entsprechende zivil- Verhältnis
+rechtliche Massnahmen rechtskräftig angeordnet und vollzogen sind. zu anderen
+In diesen Fällen teilen die Organe der Zivilrechtspflege ihre Entschei- Massnahmen
+dungen der Polizei mit.
+2 Schutzmassnahmen werden durch die Anordnung strafprozessualer
+Zwangsmassnahmen nicht aufgehoben.
+
+C. Gemeinsame Verfahrensbestimmungen
+§ 8. 1 Die Gesuche um gerichtliche Beurteilung einer polizei- Form der
+lichen Schutzmassnahme und um Verlängerung, Änderung oder Auf- Gesuche;
+hebung einer haftrichterlichen Schutzmassnahme müssen unter Bei- Zuständigkeit
+lage der Verfügung schriftlich begründet werden.
+2 Zuständiges Gericht ist die Haftrichterin oder der Haftrichter am
+Ort der Begehung der häuslichen Gewalt.
+§ 9. 1 Das zuständige Gericht entscheidet innert vier Arbeits- Verfahrensgrundsätze
+tagen über Gesuche nach den §§ 5 und 6.
+2 Es stellt den Sachverhalt von Amtes wegen fest und fordert
+unverzüglich die polizeilichen Akten und, sofern ein Strafverfahren
+eingeleitet wurde, jene der Strafuntersuchung an. Auf Verlangen des
+Gerichts nehmen die Polizei und die Staatsanwaltschaft zum Gesuch
+Stellung.
+3 Das Gericht hört die Gesuchsgegnerin oder den Gesuchsgegner
+nach Möglichkeit an. Es kann auch eine Anhörung der Gesuchstellerin
+oder des Gesuchstellers anordnen. Es sorgt dafür, dass sich die Parteien vor Gericht nicht begegnen, wenn die gefährdete Person darum
+ersucht und dem Anspruch der gefährdenden Person auf rechtliches
+Gehör in anderer Weise Rechnung getragen werden kann.
+4 Beweise können abgenommen werden, soweit sie das Verfahren
+nicht verzögern.
+§ 10. 1 Das zuständige Gericht weist das Gesuch um Aufhebung Haftrichterlicher
+der Schutzmassnahmen ab oder heisst das Gesuch um Verlängerung Entscheid
+der Massnahmen gut, wenn der Fortbestand der Gefährdung glaubhaft
+ist. Es kann eine andere Schutzmassnahme gemäss § 3 Abs. 2 anordnen.
+2 Es entscheidet endgültig. Bei Gesuchen um Verlängerung, Änderung oder Aufhebung von Schutzmassnahmen entscheidet es vorläufig, wenn die Gesuchsgegnerin oder der Gesuchsgegner nicht angehört
+worden ist.
+
+1. 4. 07 - 56
+
+3
+
+351
+
+Gewaltschutzgesetz (GSG)
+
+3 Es teilt den Entscheid den Parteien sowie der Polizei mit einer
+kurzen Begründung schriftlich mit, auch wenn der Entscheid mündlich
+eröffnet wurde.
+
+Einsprache
+gegen vorläufige
+Entscheide
+
+§ 11. 1 Entscheidet das zuständige Gericht vorläufig, so setzt es
+der Gesuchsgegnerin oder dem Gesuchsgegner eine Frist von fünf
+Tagen, um gegen den Entscheid Einsprache zu erheben. Die Fristansetzung erfolgt unter der Androhung, dass es im Säumnisfall beim
+vorläufigen Entscheid sein Bewenden habe.
+2 Die Einsprache ist schriftlich begründet zu erheben. Ihr kommt
+keine aufschiebende Wirkung zu.
+
+Kosten
+
+§ 12. 1 Wird das Gesuch um Aufhebung einer Schutzmassnahme
+gemäss § 5 gutgeheissen, so werden die Verfahrenskosten auf die
+Staatskasse genommen. In den übrigen Fällen werden die Kosten in
+der Regel der unterliegenden Partei auferlegt.
+2 Jede Partei hat die Gegenpartei nach Massgabe ihres Unterliegens für Kosten und Umtriebe zu entschädigen.
+
+D. Gewahrsam
+Anordnung
+
+§ 13. 1 Neben der Anordnung von Schutzmassnahmen kann die
+Polizei die gefährdende Person überdies in Gewahrsam nehmen, wenn
+a. die Gefährdung gemäss § 2 Abs. 1 schwer wiegend und unmittelbar
+ist und nicht auf andere Weise abgewendet werden kann oder
+b. dies zur Sicherung des Vollzugs einer Schutzmassnahme notwendig
+ist.
+2 Die Polizei darf eine Person nicht länger als notwendig, längstens
+aber 24 Stunden in Gewahrsam behalten.
+
+Verlängerung
+
+§ 14. 1 Ist ein Gewahrsam von mehr als 24 Stunden notwendig, so
+stellt die Polizei innert 24 Stunden ab Beginn des Gewahrsams dem
+zuständigen Gericht gemäss § 8 Abs. 2 einen begründeten Antrag auf
+Verlängerung.
+2 Das Gericht hört die gefährdende Person an und entscheidet innert
+zwei Arbeitstagen ab Antragseingang. Die Verlängerung erfolgt für
+längstens vier Tage. Die §§ 60 ff. StPO4 sind sinngemäss anzuwenden.
+3 Der Entscheid des Gerichts ist endgültig.
+
+4
+
+Gewaltschutzgesetz (GSG)
+
+351
+
+E. Flankierende Massnahmen
+§ 15. 1 Leben Unmündige im Haushalt der gefährdeten oder Informationsgefährdenden Person, so teilt die Polizei die angeordneten Schutz- und Mitteilungspflichten
+massnahmen der zuständigen Vormundschaftsbehörde mit.
+2 Die Polizei informiert die gefährdete und die gefährdende Person
+über das weitere Verfahren und die spezialisierten Beratungsstellen.
+Sie übermittelt die Verfügung, mit der die Schutzmassnahmen angeordnet worden sind, sowie allenfalls weitere notwendige Unterlagen je
+einer Beratungsstelle für gefährdete und gefährdende Personen.
+3 Die polizeilichen und haftrichterlichen Akten werden den Organen der Vormundschaftsbehörden und der Zivilrechtspflege auf Anfrage zugestellt.
+§ 16. 1 Der Kanton bezeichnet spezialisierte Beratungsstellen für Beratungsgefährdende und gefährdete Personen und unterstützt die Tätigkeit stellen
+dieser Organisationen.
+2 Nach einer Mitteilung gemäss § 15 Abs. 2 nimmt die Beratungsstelle mit den gefährdeten und den gefährdenden Personen umgehend
+Kontakt auf. Wünscht eine Person keine Beratung, werden die von der
+Polizei übermittelten Unterlagen von den Beratungsstellen vernichtet.
+§ 17. 1 Die kantonale Interventionsstelle gegen häusliche Gewalt Interventionsgewährleistet, steuert, koordiniert und überprüft die Zusammenarbeit stelle
+der mit häuslicher Gewalt befassten Behörden und Beratungsstellen.
+2 Die zuständige Direktion des Regierungsrates setzt eine fachübergreifende Arbeitsgruppe ein, welche die Arbeit der Interventionsstelle unterstützt und begleitet.
+§ 18. 1 Der Kanton sorgt für die fachliche Aus- und Weiterbildung Aus- und
+der mit häuslicher Gewalt befassten Behörden und Beratungsstellen. Weiterbildung
+2 Er fördert die regelmässige Information der Bevölkerung zu
+Fragen der häuslichen Gewalt.
+3 Er unterstützt die Tätigkeit entsprechender Organisationen, insbesondere für vorbeugende Massnahmen zur Verminderung der Gewalt.
+
+1. 4. 07 - 56
+
+5
+
+351
+
+Gewaltschutzgesetz (GSG)
+
+F. Schlussbestimmung
+Änderung des
+geltenden
+Rechts
+
+§ 19. Das Gerichtsverfassungsgesetz vom 13. Juni 19763 wird wie
+folgt geändert: . . .6
+
+1
+
+OS 61, 445. Inkrafttreten: 1. April 2007.
+ABl 2005, 762.
+3 LS 211.1.
+4 LS 321.
+5 SR 311.0.
+6 Text siehe OS 61, 445.
+2
+
+6
