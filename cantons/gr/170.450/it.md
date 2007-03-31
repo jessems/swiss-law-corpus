@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.450"
 title: "Gesetz über die Kantonale Pensionskasse Graubünden"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/49712/it"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/49720/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9395"
 format: "pdf"
 ---
@@ -23,7 +23,8 @@ Art.
 
 1
 
-Nome, forma giuridica, scopo
+Nome, forma
+giuridica, scopo
 
 1 La Cassa cantonale pensioni dei Grigioni è un istituto non autonomo di diritto pubblico del Cantone dei Grigioni.
 2 Essa offre ai suoi assicurati e ai loro superstiti protezione contro le conseguenze economiche di vecchiaia, invalidità e
@@ -112,8 +113,8 @@ Stipendio assicurato
 1 Viene assicurato lo stipendio annuo decurtato di una quota di coordinamento pari al 25 percento di questo stipendio
 
 annuo. La quota di coordinamento ammonta tuttavia almeno al 125 percento della rendita minima semplice di vecchiaia
-AVS.
 
+AVS.
 2 Lo stipendio annuo corrisponde allo stipendio base annuo presumibile compresa la 13a mensilità. Le indennità sociali e
 
 le indennità variabili o temporanee non vengono assicurate.
@@ -217,8 +218,8 @@ portato all'invalidità.
 2 La rendita d'invalidità annua ammonta, temporaneamente fino al compimento del 65° anno di età, al 60 percento dello
 
 stipendio assicurato. In seguito essa viene sostituita dalla rendita di vecchiaia. Durante il persistere dell'invalidità l'avere
-
 a risparmio, interessi compresi, continua ad essere alimentato, senza pagamento di contributi, fino al compimento del
+
 65° anno di età.
 3 La persona parzialmente invalida ha diritto ad una rendita corrispondente al suo grado d'invalidità, qualora il grado
 
@@ -261,6 +262,10 @@ c)
 2 Se il coniuge superstite non soddisfa nessuna di queste premesse, sussiste il diritto ad un'indennità unica pari al triplo
 
 dell'importo annuo della pensione vedovile.
+3
+
+4 Le disposizioni sulla pensione vedovile valgono anche per le unioni domestiche registrate.
+
 Art.
 
 12
@@ -291,6 +296,10 @@ Prestazioni al coniuge divorziato
 
 della persona assicurata. Le prestazioni assicurative di altri assicuratori ai sensi dell'articolo 18 vengono anch'esse
 tenute in considerazione.
+3
+
+5 Queste disposizioni valgono anche per le unione domestiche registrate sciolte con sentenza giudiziaria.
+
 Art.
 
 14
@@ -317,11 +326,10 @@ d)
 la dichiarazione riguardo al reciproco sostegno è stata inoltrata per iscritto e comprovatamente quando entrambi i
 partner erano ancora in vita.
 
-2 Per favorire un partner dello stesso sesso deve esservi stata una registrazione della coppia.
+2 ... 6
 3 La rendita per il convivente ammonta al 75 percento della pensione vedovile. Vengono computate prestazioni per
 
 superstiti di altre assicurazioni sociali e gli alimenti da procedure di divorzio.
-
 4 Il diritto ad una rendita per il convivente deve essere fatto valere per iscritto entro tre mesi dalla morte della persona
 
 assicurata deceduta.
@@ -406,6 +414,7 @@ Perdita dei diritti alle prestazioni assicurative
 
 una prestazione, poiché l'avente diritto ha provocato la morte o l'invalidità per grave colpa oppure si oppone a un
 provvedimento d'integrazione.
+
 2 Essa non compensa rifiuti delle prestazioni o riduzioni delle prestazioni dell'AINF o dell'AM, se l'invalidità o la morte
 
 sono state provocate in modo colpevole.
@@ -416,7 +425,6 @@ Art.
 Prestazione d'uscita
 
 1 Chi lascia la Cassa prima che subentri un caso di previdenza ha diritto ad una prestazione d'uscita.
-
 2 La prestazione d'uscita corrisponde all'avere a risparmio.
 3 Le persone assicurate che hanno più di 50 anni e che da almeno dieci anni sono membri della Cassa, dopo la
 
@@ -490,18 +498,18 @@ Banca cantonale grigione
 
 a)
 
-le associazioni del personale dei collaboratori cantonali 3 membri
+le associazioni del personale dei collaboratori cantonali
 
 b)
 
 la Federazione degli insegnanti grigioni
 
-1 membro
-
 c)
 
 la Commissione del personale della Banca cantonale
-grigione
+grigione 1 membro
+
+3 membri
 
 1 membro
 
@@ -518,6 +526,7 @@ Art.
 2. Compiti
 
 Oltre ai compiti indicati nella presente legge la Commissione amministrativa è competente per
+
 a)
 
 la gestione strategica della Cassa;
@@ -574,18 +583,16 @@ Rimedi giuridici
 
 dinanzi al Tribunale amministrativo.
 VI.
-
-Disposizioni particolari
-
 Art.
 
+Disposizioni particolari
 27
 
 Misure di risanamento
 
 1 La Commissione amministrativa decide in merito a misure di risanamento. Possono essere sfruttate tutte le misure
 
-previste dalla LPP 4 . In particolare possono essere decise le misure seguenti:
+previste dalla LPP 7 . In particolare possono essere decise le misure seguenti:
 a)
 
 un tasso inferiore al tasso minimo LPP per gli interessi sull'avere a risparmio;
@@ -611,20 +618,21 @@ Art.
 Garanzia della rendita precedente
 
 1 Le rendite di base costituitesi in base al vecchio diritto rimangono invariate.
-2 Gli accrediti supplementari a garanzia della rendita precedente, introdotti per l'1.1.2001 5 con la revisione totale
+2 Gli accrediti supplementari a garanzia della rendita precedente, introdotti per l'1.1.2001 8 con la revisione totale
 
 dell'ordinanza sulla Cassa cantonale pensioni, vengono mantenuti.
 Art.
 
 29
 
-Adeguamento dei tassi di conversione
+Adeguamento
+dei tassi di conversione
 
 Negli anni 2006-2009 la Commissione amministrativa adegua gradualmente all'inizio di ogni anno i tassi di conversione
 indicati nell'articolo 8 capoverso 2 alle basi tecniche.
 Art.
 
-30 6
+30 9
 
 Art.
 
@@ -636,6 +644,7 @@ Referendum ed entrata in vigore
 2 Il Governo stabilisce l'entrata in vigore della presente legge e della revisione parziale dell'ordinanza sul personale.
 
 Note finali
+
 1
 
 PGC 2005/2006, 128
@@ -650,13 +659,28 @@ Pagina 197
 
 4
 
-RS 831.40
+Introduzione giusta legge sull'adeguamento di leggi alla legge federale sull'unione domestica registrata di coppie
+omosessuali, art. 1, n. 3, AGS 2006, FUC 4895; entrata in vigore il 1° apr. 2007.
 
 5
 
-Cfr. la modifica dell'ordinanza d'esecuzione sulla previdenza professionale del 1° dicembre 1993, art. 45 nella
+Introduzione giusta legge sull'adeguamento di leggi alla legge federale sull'unione domestica registrata di coppie
+omosessuali, art. 1, n. 3, AGS 2006, FUC 4895; entrata in vigore il 1° apr. 2007.
 
-Collezione ufficiale delle leggi cantonali, FUC 2001, 413
 6
+
+Abrogazione giusta legge sull'adeguamento di leggi alla legge federale sull'unione domestica registrata di coppie
+omosessuali, art. 1, n. 3, AGS 2006, FUC 4895; entrata in vigore il 1° apr. 2007.
+
+7
+
+RS 831.40
+
+8
+
+Cfr. la modifica dell'ordinanza d'esecuzione sulla previdenza professionale del 1° dicembre 1993, art. 45 nella
+Collezione ufficiale delle leggi cantonali, FUC 2001, 413
+
+9
 
 Abrogazione giusta art. 71 n. 4 della legge sul personale, CSC 170.400; entrata in vigore il 1° gen. 2007
