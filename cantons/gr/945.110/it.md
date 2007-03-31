@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "945.110"
 title: "Ausführungsbestimmungen zum Gastwirtschaftsgesetz"
 lang: "it"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/39484/it"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/39487/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7720"
 format: "pdf"
 ---
@@ -13,9 +13,11 @@ format: "pdf"
 emanate dal Governo il 22 dicembre 1998
 sulla base dell'art. 24 della legge sugli esercizi pubblici e gli alberghi del Cantone dei Grigioni del 7 giugno 1998 1
 I.
-Art.
 
 Disposizioni generali
+
+Art.
+
 1
 
 Contenuto della patente
@@ -47,9 +49,11 @@ Esercizi accessori
 Vengono considerati esercizi accessori gli esercizi che si trovano nell'esercizio principale o nelle sue immediate
 vicinanze e che figurano nella patente come tali.
 II.
-Art.
 
 Alloggiamento di clienti
+
+Art.
+
 3
 
 Campo di validità
@@ -88,12 +92,14 @@ Obbligo d'identificazione
 Al loro arrivo gli alloggiati stranieri devono dichiarare la propria identità esibendo un documento d'identificazione valido
 (passaporto, documento d'identificazione o altro documento sostitutivo del passaporto).
 Art.
+1
 
 7
 
 Coniugi, figli
 
-1 I coniugi devono compilare una sola cedola di notifica.
+2 I coniugi e le coppie che vivono in unione domestica registrata devono compilare una sola cedola di notifica.
+
 2 I figli accompagnati da una persona responsabile della loro educazione possono essere registrati nella cedola di
 
 quest'ultima.
@@ -116,7 +122,6 @@ Obblighi della persona alloggiante
 1 La persona che dà alloggio provvede a che la cedola di notifica venga compilata per intero e firmata dalla persona
 
 alloggiata.
-
 2 Per gli alloggiati stranieri i dati devono essere verificati sulla scorta di un documento d'identificazione valido; genere e
 
 numero del documento d'identificazione devono essere annotati sulla cedola di notifica.
@@ -158,7 +163,7 @@ Moduli
 1 L'UET mette a disposizione dei comuni i moduli ufficiali.
 2 Questi li recapitano alla persona avente diritto al più tardi unitamente alla patente rilasciata sulla base dell'articolo 3
 
-capoverso 1 della legge sugli esercizi pubblici e gli alberghi.
+capoverso 1 della legge sugli esercizi pubblici e gli alberghi 3 .
 Art.
 
 14
@@ -217,6 +222,7 @@ Controlli
 2 Esso può prendere visione in modo particolare della documentazione ed esaminare le scorte, se queste sono
 
 importanti per la determinazione delle tasse ai sensi dell'articolo 17 della legge sugli esercizi pubblici e gli alberghi.
+
 IV.
 
 Disposizioni finali
@@ -227,7 +233,7 @@ Art.
 
 Abrogazione
 
-L'ordinanza concernente la notifica degli alloggiati alla polizia del 20 agosto 1979 2 viene abrogata.
+L'ordinanza concernente la notifica degli alloggiati alla polizia del 20 agosto 1979 4 viene abrogata.
 Art.
 
 20
@@ -249,5 +255,14 @@ Note finali
 CSC 945.100
 
 2
+
+Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge federale sull'unione domestica registrata
+di coppie omosessuali, art. 1, n. 7, AGS 2007, 1033; entrato in vigore il 1° apr. 2007
+
+3
+
+CSC 945.100
+
+4
 
 CSC 618.400
