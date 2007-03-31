@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856"
 title: "Ordonnance du 14 novembre 1973 sur l'aviation (OSAv)"
 short: "OSAv"
 lang: "fr"
-version: "2005-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856/20051001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1856_1856_1856-20051001-fr-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1856_1856_1856-20070401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,19 +16,19 @@ sur l’aviation
 748.01
 
 (OSAv)1
-du 14 novembre 1973 (Etat le 6 septembre 2005)
+du 14 novembre 1973 (Etat le 1er avril 2007)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 21 décembre 1948 sur l’aviation (loi sur l’aviation, LA)2,3
 arrête:
 
 1
-11
+114
 
 Aéronefs
-Définition
+...
 
-Art. 14
+Art. 1
 
 12
 
@@ -823,59 +823,267 @@ de l’école enfreint des prescriptions ou les devoirs découlant de l’autori
 l’école soient suspendus provisoirement ou pour une période indéterminée lorsque
 ces personnes enfreignent des prescriptions, contreviennent à leurs devoirs ou se révèlent inaptes, notamment en envoyant aux examens des élèves insuffisamment préparés.
 
-4
+459
 
-...59
+...
 
 Art. 30 à 76
 
 5
-51
+5160
 
 Circulation, exploitation et entretien
-Compétence
+Système de compte rendu d'événements dans l'aviation
 
-Art. 7760
+Art. 77
 
-52
+Principes
 
-Annonce obligatoire61
+1 Le système de compte rendu visé aux art. 77 à 77g a pour but d’améliorer la sécu-
 
-Art. 7862
-1 Il y a lieu d’annoncer à l’office les incidents particuliers qui compromettent ou
+rité aérienne.
+2 Sont réservées les autres obligations de déclarer prévues par le droit fédéral.
 
-pourraient compromettre la sécurité de l’aviation; en cas d’accidents d’aviation, les
-dispositions de l’art. 23, al. 1, de la loi sur l’aviation s’appliquent.
-2 Le département édicte les prescriptions de détail.
+Art. 77a
 
 58
 59
 60
-61
-62
 
 12
+
+Définitions
+
+a.
+
+Evénement: tout type d’interruption, d’anomalie ou de défaillance opérationnelles, ou autre circonstance inhabituelle, qui menace ou pourrait menacer la sécurité d’un aéronef, de ses occupants ou de tiers, et qui n’a pas
+donné lieu à un accident d’aviation ou à un incident grave;
+
+b.
+
+sécurité: la fiabilité technique et opérationnelle propre à protéger des accidents d’aviation les personnes à bord de l’avion et au sol;
+
+c.
+
+collecte: la réception et la désidentification d’un compte rendu ainsi que son
+enregistrement dans une banque de données;
 
 Introduit par le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1994 3028).
 Abrogé par le ch. I de l’O du 23 nov. 1994 (RO 1994 3028).
-Abrogé par le ch. I de l’O du 23 nov. 1994 (RO 1994 3028).
-Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
-(RO 1994 3028).
-Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
-(RO 1994 3028).
+Nouvelle teneur selon le ch. I de l'O du 9 mars 2007 (RO 2007 917).
 
 748.01
 
 Ordonnance
 
-53
+d.
 
-Restrictions relatives à certains aéronefs
+désidentification: la suppression, dans les comptes rendus soumis, de tous
+les détails personnels concernant le notifiant et des aspects techniques qui
+pourraient permettre d’identifier le notifiant ou des tiers à partir des informations;
 
-Art. 7963
+e.
+
+évaluation: le traitement des comptes rendus; cette activité recouvre en particulier des investigations supplémentaires destinées à établir les faits ainsi
+que la comparaison des comptes rendus avec des comptes rendus communiqués précédemment et leur analyse afin de détecter précocement les évolutions dangereuses.
+
+Art. 77b
+
+Evénements à déclarer
+
+1 Tous
+
+les événements, au sens des listes des annexes I et II de la directive
+2003/42/CE du Parlement européen et du Conseil du 13 juin 2003 concernant les
+comptes rendus d’événements dans l’aviation civile61, doivent être déclarés. A cet
+égard, la version la plus récente de la directive applicable en Suisse fait foi62.
+2 Les accidents d’aviation et les incidents graves sont exclusivement régis par les
+
+dispositions de l’ordonnance du 23 novembre 199463 relative aux enquêtes sur les
+accidents d’aviation et sur les incidents graves.
+Art. 77c
+
+Personnes soumises à l’obligation de compte rendu
+
+Sont tenus de déclarer des événements survenus dans leur domaine d’activité:
+
+61
+62
+
+63
+64
+
+a.
+
+l’exploitant et le commandant d’un aéronef à turbine ou d’un aéronef de
+transport public utilisé par un opérateur pour lequel la Suisse ou un Etat64
+assimilé à cet égard à la Suisse assure le contrôle de la sécurité;
+
+b.
+
+les personnes qui assurent les tâches de conception, de construction,
+d’entretien ou de modification d’aéronefs à turbine ou d’aéronefs de transport public ou de tout équipement ou pièce s’y rapportant, sous le contrôle
+de la Suisse ou d’un Etat assimilé à cet égard à la Suisse;
+
+c.
+
+les personnes qui signent une attestation d’entretien, ou un certificat
+d’approbation pour remise en service relatifs à un aéronef à turbine ou à un
+aéronef de transport public ou à tout équipement ou pièce s’y rapportant,
+sous le contrôle de la Suisse ou d’un Etat assimilé à cet égard à la Suisse;
+
+d.
+
+les personnes qui assument une fonction nécessitant l’agrément de la Suisse
+ou d’un Etat assimilé à cet égard à la Suisse en tant que collaborateur d’un
+service de la navigation aérienne;
+
+JO L 167 du 4.7.2003, p. 27 ss
+La version la plus récente de la directive applicable en Suisse est indiquée dans l’annexe
+de l’Accord entre la Confédération suisse et la Communauté européenne sur le transport
+aérien (RS 0.748.127.192.68)
+RS 748.126.3
+La liste de ces Etats peut être consultée à l’office.
+
+13
+
+748.01
+
+Aviation
+
+e.
+
+les personnes qui assument des fonctions liées à la collecte, au traitement et
+à la diffusion d’informations aéronautiques (y compris les informations
+météorologiques destinées à l’aviation);
+
+f.
+
+les chefs d’aérodromes civils à condition que l’événement survenu sur leur
+aérodrome soit en rapport avec l’exploitation d’un aéronef à turbine ou d’un
+aéronef de transport public;
+
+g.
+
+les personnes qui assument une fonction liée à l’installation, à l’entretien, à
+la modification, à la réparation, à la révision, à la vérification en vol ou à
+l’inspection d’installations de navigation aérienne dont la Suisse ou un Etat
+assimilé à cet égard à la Suisse assume la responsabilité;
+
+h.
+
+les personnes qui, sur un aérodrome suisse, assument une fonction liée à
+l’assistance au sol des aéronefs à turbine ou des aéronefs de transport public;
+en particulier le remplissage en carburant, l’avitaillement, la préparation du
+devis de masse, le chargement, le dégivrage et le tractage de l’aéronef.
+
+Art. 77d
+
+Centre de traitement
+
+1 L’office désigne un centre interne de traitement des comptes rendus, qui collecte et
+
+évalue les comptes rendus d’événements obligatoires et les comptes rendus volontaires qui lui sont communiqués.
+2 Sur le plan organisationnel, le centre de traitement est indépendant des unités de
+
+l’office chargées d’activités de surveillance.
+3 Il traite les comptes rendus d’événements de manière confidentielle.
+4 Les collaborateurs du centre de traitement chargés de réceptionner et d’évaluer les
+
+comptes rendus d’événements sont déliés, durant l’exercice de ces activités, de leurs
+obligations de dénonciation et de poursuite.
+Art. 77e
+
+Non-ouverture d’une procédure pénale
+
+Aucune procédure pénale n’est ouverte si:
+
+14
+
+a.
+
+l’événement ne constitue pas une violation intentionnelle ou par négligence
+grave des prescriptions légales;
+
+b.
+
+l’office a eu connaissance de l’événement par le biais d’un compte rendu
+communiqué dans le cadre du système de comptes rendus visé par la présente section;
+
+c.
+
+le compte rendu de l’événement a été établi:
+1. par la personne ayant causé l’événement,
+2. par un tiers, à l’exception des personnes dans l’exercice de leur activité
+de surveillance pour le compte de l’office, pour autant que la personne
+soumise à l’obligation de compte rendu communique également un
+compte rendu de l’événement dans les 96 heures suivant sa survenance,
+ou
+
+Ordonnance
+
+748.01
+
+3.
+
+dans le cas où plusieurs personnes soumises à l’obligation de compte
+rendu sont impliquées dans l’événement: par chacune d’elles ou sous
+forme d’un compte rendu commun, permettant d’identifier clairement
+le cercle des personnes soumises à l’obligation de compte rendu impliquées dans l’événement et d’attester par une déclaration individuelle ou
+une signature, la volonté de communiquer un compte rendu chez chaque personne soumise à l’obligation de compte rendu.
+
+Art. 77f
+
+Comptes rendus donnant lieu à l’ouverture d’une procédure pénale
+
+Si le centre de traitement conclut à l’existence d’une violation intentionnelle ou par
+négligence grave des prescriptions légales, il transmet le compte rendu désidentifié à
+l’unité organisationnelle de l’office compétente en matière de poursuite pénale.
+Art. 77g
+
+Protection et communication de données
+
+1 La base de données du centre de traitement ne contient que des informations dési-
+
+dentifiées.
+2 Le centre de traitement peut, en cas de demande précise, communiquer les infor-
+
+mations sauvegardées dans la base de données à toute entité suisse chargée du
+contrôle de la sécurité aérienne ou de l’enquête sur des accidents et des perturbations
+de l’aviation civile ou à toute entité étrangère assimilée à l’entité suisse en vertu
+d’un accord international65.
+3 Le centre de traitement ne communique que des données désidentifiées. Il se limite
+
+à cet effet aux données qui contribuent à améliorer la sécurité aérienne.
+
+5266
+
+...
+
+Art. 78
+
+5367
+
+...
+
+Art. 79
+
+65
+66
+67
+
+La liste de ces entités peut être consultée à l’office.
+Abrogé par le le ch. I de l'O du 9 mars 2007 (RO 2007 917).
+Abrogé par le ch. I de l’O du 27 janv. 1988 (RO 1988 534).
+
+15
+
+748.01
 
 54
+
+Aviation
 
 Prise de vues aériennes
 
@@ -900,11 +1108,11 @@ Sur des aéronefs
 
 1 La publicité au moyen d’inscriptions et d’images apposées sur des aéronefs est
 
-autorisée sous réserve des dispositions de la législation fédérale.64
+autorisée sous réserve des dispositions de la législation fédérale.68
 2 Les marques de nationalité et d’immatriculation doivent dans tous les cas rester
 
 aisément reconnaissables.
-3 ...65
+3 ...69
 
 Art. 83
 
@@ -913,21 +1121,6 @@ Au moyen d’aéronefs
 Toute autre forme de publicité au moyen d’aéronefs, notamment le jet de feuilles
 volantes, l’écriture céleste, l’utilisation de haut-parleurs, le remorquage de banderoles, est interdite.
 
-63
-64
-65
-
-Abrogé par le ch. I de l’O du 27 janv. 1988 (RO 1988 534).
-Nouvelle teneur selon le ch. I de l’O du 27 janv. 1988, en vigueur depuis le 1er avril 1988
-(RO 1988 534).
-Abrogé par le ch. I de l’O du 27 janv. 1988 (RO 1988 534).
-
-13
-
-748.01
-
-Aviation
-
 57
 
 Démonstrations d’acrobatie sur des aéronefs
@@ -935,6 +1128,19 @@ Démonstrations d’acrobatie sur des aéronefs
 Art. 84
 Les démonstrations d’acrobatie sur des aéronefs requièrent une autorisation de
 l’office. L’autorisation prescrit les conditions requises.
+
+68
+69
+
+16
+
+Nouvelle teneur selon le ch. I de l’O du 27 janv. 1988, en vigueur depuis le 1er avril 1988
+(RO 1988 534).
+Abrogé par le ch. I de l’O du 27 janv. 1988 (RO 1988 534).
+
+748.01
+
+Ordonnance
 
 58
 
@@ -953,7 +1159,7 @@ Autorisation obligatoire
 1 Les manifestations publiques d’aviation requièrent, sous réserve de l’al. 2, une
 
 autorisation de l’office. Avant d’autoriser de grandes manifestations, il y a lieu
-d’entendre l’Office fédéral de l’environnement, des forêts et du paysage66.
+d’entendre l’Office fédéral de l’environnement70.
 2 N’ont besoin d’aucune autorisation:
 
 a.
@@ -961,7 +1167,7 @@ a.
 les manifestations publiques d’aviation sur des aérodromes, si elles se réduisent à des vols de passagers et à des épreuves de concours entre les membres
 d’une organisation établie sur cet aérodrome, y compris des personnes invitées;
 
-b.67 les manifestations publiques d’aviation en dehors des aérodromes, si deux
+b.71 les manifestations publiques d’aviation en dehors des aérodromes, si deux
 ballons libres au plus y participent;
 c.
 
@@ -971,7 +1177,7 @@ communales;
 
 d.
 
-...68
+...72
 
 Art. 87
 
@@ -982,11 +1188,9 @@ Demande
 l’office au plus tard trois semaines avant la manifestation.
 2 Elle doit indiquer:
 
-66
-67
-68
-
-14
+70
+71
+72
 
 a.
 
@@ -995,15 +1199,6 @@ le lieu et la date;
 b.
 
 l’organisateur;
-
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-Nouvelle teneur selon le ch. I de l’O du 29 mai 1996, en vigueur depuis le 1er juillet 1996
-(RO 1996 1536).
-Abrogée par le ch. I de l’O du 25 août 1976 (RO 1976 1921).
-
-748.01
-
-Ordonnance
 
 c.
 
@@ -1022,6 +1217,17 @@ f.
 un résumé des dispositions prises en vue de la manifestation, notamment en
 ce qui concerne la sécurité des spectateurs, la circulation au sol et dans les
 airs, ainsi que le service sanitaire.
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Nouvelle teneur selon le ch. I de l’O du 29 mai 1996, en vigueur depuis le 1er juillet 1996
+(RO 1996 1536).
+Abrogée par le ch. I de l’O du 25 août 1976 (RO 1976 1921).
+
+17
+
+748.01
+
+Aviation
 
 3 S’il s’agit de manifestations sur des aérodromes, une déclaration de consentement
 
@@ -1082,12 +1288,6 @@ veiller à ce que le programme approuvé soit observé.
 2 Sur les aérodromes, ces droits et obligations incombent au chef d’aérodrome.
 
 Celui-ci peut les confier, sous sa surveillance, au chef de la manifestation.
-15
-
-748.01
-
-Aviation
-
 Art. 91
 
 Surveillance
@@ -1095,9 +1295,15 @@ Surveillance
 L’office peut faire surveiller la manifestation par un expert; les tâches de celui-ci
 sont fixées dans chaque cas particulier.
 
-59
+18
 
-...69
+748.01
+
+Ordonnance
+
+5973
+
+...
 
 Art. 92 à 98
 
@@ -1109,7 +1315,7 @@ Art. 99
 Les autorisations peuvent être retirées ou restreintes si les conditions dans lesquelles
 elles ont été accordées ne sont plus remplies.
 
-670
+674
 61
 
 Aviation commerciale
@@ -1143,24 +1349,15 @@ Durée de validité de l’autorisation
 
 L’autorisation est délivrée pour une durée de cinq ans au plus et peut être renouvelée
 sur demande.
-
-69
-70
-
-16
-
-Abrogé par le ch. I de l’O du 23 nov. 1994 (RO 1994 3028).
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 1998 (RO 1998 2570).
-
-748.01
-
-Ordonnance
-
 Art. 102
 
 Retrait de l’autorisation
 
 L’office peut retirer l’autorisation:
+
+73
+74
+
 a.
 
 si les conditions régissant l’octroi ne sont plus remplies;
@@ -1172,6 +1369,14 @@ si des prescriptions sont violées de façon grave ou répétée; ou
 c.
 
 si des obligations ne sont pas remplies.
+Abrogé par le ch. I de l’O du 23 nov. 1994 (RO 1994 3028).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 1998 (RO 1998 2570).
+
+19
+
+748.01
+
+Aviation
 
 611
 
@@ -1185,9 +1390,12 @@ Conditions générales d’octroi de l’autorisation
 
 chandises (art. 27 LA) est délivrée à une entreprise sise en Suisse:
 
-71
-72
-73
+75
+76
+77
+78
+
+20
 
 a.
 
@@ -1198,7 +1406,7 @@ b.
 
 lorsque l’entreprise est sous le contrôle effectif de citoyens suisses et majoritairement en mains suisses; est réservé le cas d’étrangers ou de sociétés
 étrangères assimilés à des citoyens ou à des sociétés suisses en vertu
-d’accords internationaux71;
+d’accords internationaux75;
 
 c.
 
@@ -1206,7 +1414,7 @@ lorsque de plus, s’agissant d’une société anonyme, plus de la moitié de s
 capital-actions consiste en actions nominatives et est la propriété de citoyens
 suisses ou de sociétés commerciales ou coopératives en mains suisses; est
 réservé le cas d’étrangers ou de sociétés étrangères assimilés à des citoyens
-ou à des sociétés suisses en vertu d’accords internationaux72;
+ou à des sociétés suisses en vertu d’accords internationaux76;
 
 d.
 
@@ -1218,7 +1426,7 @@ lorsque les aéronefs exploités par l’entreprise remplissent les exigences
 minimales fixées pour les services prévus et sont inscrits dans le registre
 matricule suisse; avec l’accord de la Direction générale des douanes, les
 aéronefs peuvent être inscrits dans le registre matricule d’un Etat avec lequel
-a été conclu un accord international prévoyant cette possibilité73;
+a été conclu un accord international prévoyant cette possibilité77;
 
 f.
 
@@ -1231,23 +1439,13 @@ g.
 lorsque l’entreprise dispose de ses propres équipages, qui sont titulaires des
 licences requises;
 
-La liste des accords peut être consultée à l’Office fédéral de l’aviation civile.
-La liste des accords peut être consultée à l’Office fédéral de l’aviation civile.
-La liste des accords peut être consultée à l’Office fédéral de l’aviation civile.
-
-17
-
-748.01
-
-Aviation
-
 h.
 
 lorsque l’entreprise dispose des droits d’usage nécessaires sur l’aérodrome
 suisse prévu comme point d’attache de l’exploitation. Les droits d’usage
 peuvent être accordés s’il s’agit d’un aérodrome étranger situé dans un Etat
 avec lequel un accord international prévoyant le libre établissement des
-entreprises de transport aérien a été conclu74;
+entreprises de transport aérien a été conclu78;
 
 i.
 
@@ -1255,9 +1453,18 @@ lorsque l’entreprise peut prouver de manière crédible qu’elle est en mesur
 de faire face en tout temps à ses obligations dans les 24 mois suivant le
 début de son activité et, sans tenir compte des recettes d’exploitation, de
 couvrir ses frais fixes et variables dans les trois mois suivant le début de son
+
+La liste des accords peut être consultée à l’Office fédéral de l’aviation civile.
+La liste des accords peut être consultée à l’Office fédéral de l’aviation civile.
+La liste des accords peut être consultée à l’Office fédéral de l’aviation civile.
+La liste des accords peut être consultée à l’Office fédéral de l’aviation civile.
+
+748.01
+
+Ordonnance
+
 activité, conformément à son plan de gestion. Les obligations et les coûts
 doivent être déterminés sur la base de prévisions objectives.
-
 2 Dans le but d’assurer que la majorité du capital de la société est en mains suisses,
 une entreprise titulaire d’une autorisation d’exploitation, ou une société de participations qui détient directement ou indirectement une participation majoritaire dans
 une autre entreprise, doit disposer d’un droit d’emption sur les parts de capital cotées
@@ -1266,12 +1473,12 @@ dix jours après la déclaration de l’acquéreur à l’entreprise, lorsque la
 étrangère au capital social inscrite au registre des actions a atteint 40 % de l’ensemble du capital social, ou que ladite participation a dépassé la participation suisse
 inscrite à ce registre. Le prix de reprise correspond au cours de la bourse au moment
 de l’exercice du droit d’emption. L’entreprise publie régulièrement le taux de participation étrangère au capital de la société. Est réservé le cas d’étrangers ou de sociétés étrangères assimilés à des citoyens ou à des sociétés suisses en vertu d’accords
-internationaux75.
+internationaux79.
 3 L’office peut, pour de justes motifs et en accord avec la Direction générale des
 
 douanes, autoriser pour une durée déterminée l’emploi d’un aéronef inscrit dans le
 registre matricule d’un Etat avec lequel aucun accord international prévoyant cette
-possibilité n’a été conclu76.
+possibilité n’a été conclu80.
 4 L’office peut, pour de justes motifs, autoriser des exceptions aux conditions pres-
 
 crites à l’al. 1, let. a, b, c et h. Il peut autoriser le transfert de certaines activités opérationnelles à d’autres entreprises suisses ou étrangères.
@@ -1287,21 +1494,6 @@ al. 1, let. a.
 2 L’autorisation d’exploitation n’est pas requise pour les entreprises exploitant des
 
 planeurs et des aéronefs de catégories spéciales.
-
-74
-75
-76
-
-18
-
-La liste des accords peut être consultée à l’Office fédéral de l’aviation civile.
-La liste des accords peut être consultée à l’Office fédéral de l’aviation civile.
-La liste des accords peut être consultée à l’Office fédéral de l’aviation civile.
-
-748.01
-
-Ordonnance
-
 Art. 105
 
 Autorisation spéciale
@@ -1309,6 +1501,19 @@ Autorisation spéciale
 Des autorisations peuvent être accordées sous forme d’une autorisation spéciale pour
 une brève durée ou pour un nombre restreint de vols s’il est prouvé que les conditions prescrites à l’art. 27, al. 2, let. b, de la loi sur l’aviation et à l’art. 103, al. 1,
 let. e, f et g, sont remplies.
+
+79
+80
+
+La liste des accords peut être consultée à l’Office fédéral de l’aviation civile.
+La liste des accords peut être consultée à l’Office fédéral de l’aviation civile.
+
+21
+
+748.01
+
+Aviation
+
 Art. 106
 
 Somme de la responsabilité civile et obligation de s’assurer
@@ -1338,7 +1543,7 @@ d.
 
 s’il prouve qu’il est assuré, jusqu’à concurrence de ces montants, contre les
 risques liés à sa responsabilité civile, auprès d’une compagnie d’assurance
-autorisée à exercer son activité en Suisse dans ce secteur.77
+autorisée à exercer son activité en Suisse dans ce secteur.81
 
 2 Le contrat d’assurance doit contenir la disposition suivante: Si le contrat prend fin
 
@@ -1359,24 +1564,23 @@ du trafic aérien.
 2 Elles doivent annoncer immédiatement à l’office les incidents particuliers survenus
 
 dans leur exploitation.
-
-77
-
-Nouvelle teneur selon le ch. II de l’annexe à l’O du 17 août 2005 sur le transport aérien
-(RS 748.411).
-
-19
-
-748.01
-
-Aviation
-
 3 Les entreprises informent préalablement l’office de leurs projets visant à desservir
 
 des continents ou des régions qu’elles ne desservaient pas jusqu’à présent. Elles lui
 annoncent aussi préalablement tout projet de fusion ou de rachat et, dans les quatorze jours, toute modification dans la détention de participations représentant dix
 pour cent ou plus de l’ensemble du capital de l’entreprise ou de celui de sa société
 mère ou de sa holding.
+
+81
+
+22
+
+Nouvelle teneur selon le ch. II de l’annexe à l’O du 17 août 2005 sur le transport aérien
+(RS 748.411).
+
+748.01
+
+Ordonnance
 
 612
 
@@ -1415,7 +1619,7 @@ e.
 lorsque la responsabilité civile envers les tiers au sol est couverte (art. 125);
 et
 
-f.78 si elle prouve qu’elle dispose, au titre de sa responsabilité civile, d’une couverture minimale identique à celle exigée à l’art. 106, al. 1, let. a à c.
+f.82 si elle prouve qu’elle dispose, au titre de sa responsabilité civile, d’une couverture minimale identique à celle exigée à l’art. 106, al. 1, let. a à c.
 2 Lorsqu’il n’existe aucun motif manifeste de supposer que les conditions prescrites
 
 à l’al. 1, let. a et b, ne sont pas remplies, on peut renoncer aux contrôles techniques
@@ -1423,23 +1627,15 @@ et opérationnels de l’entreprise. De tels contrôles peuvent toutefois être 
 tout temps.
 3 Pour de justes motifs, on peut renoncer à l’exigence formulée à l’al. 1, let. d.
 
-78
-
-20
-
-Nouvelle teneur selon le ch. II de l’annexe à l’O du 17 août 2005 sur le transport aérien
-(RS 748.411).
-
-748.01
-
-Ordonnance
-
 Art. 109
 
 Obligation de renseigner et d’annoncer
 
 Le titulaire d’une autorisation d’exploitation est tenu d’annoncer sans retard à
 l’office:
+
+82
+
 a.
 
 tous les horaires et les programmes des vols au départ de la Suisse et à destination de celle-ci;
@@ -1452,6 +1648,15 @@ départ de la Suisse et à destination de celle-ci, et
 c.
 
 les données nécessaires à l’établissement de la statistique du trafic aérien.
+
+Nouvelle teneur selon le ch. II de l’annexe à l’O du 17 août 2005 sur le transport aérien
+(RS 748.411).
+
+23
+
+748.01
+
+Aviation
 
 62
 
@@ -1488,31 +1693,35 @@ soumettre à l’office. Elle doit les rendre accessibles au public de manière 
 Elle est en outre tenue de s’assurer que les horaires et les tarifs ainsi rendus publics
 sont respectés. Le genre et la portée des obligations d’exploiter et de transporter sont
 réglés dans la concession.
-2 Le département peut, notamment en cas d’urgence ou de modification de la situa-
+2 L'office83 peut, notamment en cas d’urgence ou de modification de la situation,
+dispenser l’entreprise concessionnaire, sur sa demande dûment motivée, de toutes
+ses obligations ou de certaines d’entre elles, ou lui accorder d’autres facilités.
 
-tion, dispenser l’entreprise concessionnaire, sur sa demande dûment motivée, de
-toutes ses obligations ou de certaines d’entre elles, ou lui accorder d’autres facilités.
 Art. 112
 
 Retrait de la concession
 
-1 Le
+1 L'office peut en tout temps retirer la concession sans indemnité si l’entreprise
 
-département peut en tout temps retirer la concession sans indemnité si
-l’entreprise concessionnaire viole ses obligations de façon grave ou répétée (art. 93
-LA).
-
+concessionnaire viole ses obligations de façon grave ou répétée (art. 93 LA).
 2 Il peut en outre retirer la concession si les conditions requises pour l’octroi ne sont
 
 plus remplies.
+Art. 11384
 
-21
+83
+84
+
+24
+
+Nouvelle expression selon le ch. I de l'O du 9 mars 2007 (RO 2007 917). Il a été tenu
+compte de cette modification aux art. 112 al. 1, 115, 117 al. 1, 118 al. 2, 120 al. 2 et 3.
+Abrogé par l’art. 10 de l’O du 17 août 2005 sur la coordination des créneaux horaires,
+avec effet du 1er oct. 2005 au 31 déc. 2009 (RS 748.131.2).
 
 748.01
 
-Aviation
-
-Art. 11379
+Ordonnance
 
 621
 
@@ -1566,20 +1775,15 @@ Art. 115
 
 Décision
 
-1 Le département peut refuser d’octroyer la concession si la demande de transport
+1 L'office peut refuser d’octroyer la concession si la demande de transport peut être
 
-peut être satisfaite d’une autre manière équivalente ou que les aéroports qu’il est
-prévu de desservir ne disposent pas de l’infrastructure nécessaire pour les procédures
+satisfaite d’une autre manière équivalente ou que les aéroports qu’il est prévu de
+desservir ne disposent pas de l’infrastructure nécessaire pour les procédures
 d’approche aux instruments.
 2 Lorsque plusieurs demandes sont déposées pour la même ligne et que l’octroi de
 
-plusieurs concessions est exclu pour des raisons dûment motivées, le département
-prend sa décision en tenant compte des critères suivants:
-
-79
-
-22
-
+plusieurs concessions est exclu pour des raisons dûment motivées, l'office prend sa
+décision en tenant compte des critères suivants:
 a.
 
 la capacité de l’entreprise à assurer l’exploitation de la ligne pendant au
@@ -1588,13 +1792,6 @@ moins deux périodes d’horaire;
 b.
 
 les prestations que l’entreprise s’engage à offrir au public (qualité du produit, prix, avions, capacités, etc.);
-
-Abrogé par l’art. 10 de l’O du 17 août 2005 sur la coordination des créneaux horaires,
-avec effet du 1er oct. 2005 au 31 déc. 2009 (RS 748.131.2).
-
-748.01
-
-Ordonnance
 
 c.
 
@@ -1608,6 +1805,12 @@ e.
 
 l’usage économiquement judicieux des capacités et des droits de trafic existants;
 
+25
+
+748.01
+
+Aviation
+
 f.
 
 la date de l’ouverture à l’exploitation;
@@ -1620,7 +1823,7 @@ h.
 
 les prestations fournies à ce jour par l’entreprise concessionnaire pour développer le marché de la ligne en question.
 
-3 Le département peut inviter les entreprises intéressées à se prononcer.
+3 L'office peut inviter les entreprises intéressées à se prononcer.
 
 Art. 116
 
@@ -1636,9 +1839,11 @@ Art. 117
 Modification ou transfert des droits et obligations découlant
 d’une concession
 
-1 Le département peut modifier ou transférer des droits et obligations découlant
+1 L'office
 
-d’une concession.
+peut modifier ou transférer des droits et obligations découlant d’une
+concession.
+
 2 Il peut en particulier autoriser une entreprise concessionnaire à faire effectuer ses
 
 vols par d’autres entreprises, suisses ou étrangères:
@@ -1664,16 +1869,17 @@ Caducité de la concession
 1 Si une entreprise ne fait pas usage des droits de trafic qui lui ont été concédés,
 
 toute autre entreprise pourra les solliciter.
-2 Le département impartit à l’entreprise concessionnaire un délai maximal de trois
+2 L'office impartit à l’entreprise concessionnaire un délai maximal de trois mois dans
 
-mois dans lequel elle devra reprendre l’exploitation de la ligne. Ce délai peut être
-prolongé dans des cas dûment motivés. La concession devient caduque si l’exploitation n’est pas reprise dans le délai fixé.
+lequel elle devra reprendre l’exploitation de la ligne. Ce délai peut être prolongé
+dans des cas dûment motivés. La concession devient caduque si l’exploitation n’est
+pas reprise dans le délai fixé.
 
-23
+26
 
 748.01
 
-Aviation
+Ordonnance
 
 622
 
@@ -1715,16 +1921,16 @@ Procédure
 tional déterminant.
 2 Lorsqu’une réglementation internationale fait défaut ou qu’elle ne prévoit pas cer-
 
-tains droits de trafic, le département peut accorder une concession pour une ligne
-unique à une entreprise étrangère à la condition que celle-ci soit détentrice des droits
-de trafic nécessaires octroyés par son Etat d’origine.
-3 Lors de l’octroi de la concession, le département veille en particulier à ce que
+tains droits de trafic, l'office peut accorder une concession pour une ligne unique à
+une entreprise étrangère à la condition que celle-ci soit détentrice des droits de trafic
+nécessaires octroyés par son Etat d’origine.
+3 Lors de l’octroi de la concession, l'office veille en particulier à ce que l’Etat
 
-l’Etat d’origine de l’entreprise accorde la réciprocité.
+d’origine de l’entreprise accorde la réciprocité.
 Art. 121 et 122
-...
+Abrogés
 
-6a80
+6a85
 
 Mesures de sûreté
 
@@ -1742,16 +1948,16 @@ envois postaux et des aéronefs, ainsi que les procédures visant à garantir qu
 objet dangereux qui pourrait servir à perpétrer des actes illicites contre la sûreté de
 l’aviation civile ne puisse parvenir à bord des aéronefs.
 
-80
-
-24
+85
 
 Introduit par le ch. I de l’O du 27 janv. 1988, en vigueur depuis le 1er avril 1988
 (RO 1988 534).
 
+27
+
 748.01
 
-Ordonnance
+Aviation
 
 3 Les mesures sont ordonnées par le département en accord avec le Département
 
@@ -1789,35 +1995,37 @@ que des actes pénalement répréhensibles ne soient commis.
 bres des corps de police cantonale ou municipale ainsi que d’autres personnes qualifiées.
 3 En accord avec les entreprises suisses concernées, l’Office fédéral de la police
 
-décide cas par cas de l’affectation des gardes de sûreté et en informe l’office.81
+décide cas par cas de l’affectation des gardes de sûreté et en informe l’office.86
 4 La Confédération prend à sa charge les traitements ordinaires et l’indemnité pour
 
-les services extraordinaires des gardes de sûreté; elle les assure contre les conséquences économiques d’accidents professionnels.
+les services extraordinaires des gardes de sûreté.87
 Art. 122d
 
 Dispositions applicables
 
 1 Dans la mesure où elles lient la Suisse, les normes de l’annexe 17 à la convention
 
-du 7 décembre 1944 relative à l’aviation civile internationale82 s’applique pour
+du 7 décembre 1944 relative à l’aviation civile internationale88 s’applique pour
 autant qu’aucune disposition particulière ne soit prévue dans le présent chapitre concernant les mesures de sûreté ainsi que dans les prescriptions d’exécution.
-81
+86
 
-82
+87
+88
+
+28
 
 Nouvelle teneur selon le ch. II 7 de l’annexe à l’O du 17 nov. 1999 sur l’organisation du
 Département fédéral de justice et police, en vigueur depuis le 1er janv. 2000
 (RS 172.213.1).
+Nouvelle teneur selon le ch. I de l'O du 9 mars 2007 (RO 2007 917).
 RS 0.748.0. L’annexe 17 n’est pas publiée au RO. Elle peut être consultée auprès de
 l’Office fédéral de l’aviation civile ou obtenue auprès de l’Organisation de l’Aviation
 Civile Internationale, Groupe de la vente des documents, 999, rue de l’Université,
 Montréal, Québec, Canada H3C 5H7.
 
-25
-
 748.01
 
-Aviation
+Ordonnance
 
 2 Pour le reste, le niveau actuel de la technique, tel qu’il ressort notamment des
 
@@ -1830,7 +2038,7 @@ Exécution
 
 émet des prescriptions afin de préciser les mesures de sûreté ainsi que les modalités
 du concours des services intéressés et de la coopération avec les organes cantonaux
-chargés de l’exécution.83
+chargés de l’exécution.89
 2 Dans des cas particuliers, l’office peut, selon la gravité de la menace, ordonner
 
 d’autres mesures et fixer la répartition des frais en accord avec le Ministère public
@@ -1840,7 +2048,7 @@ que l’exploitant de l’aérodrome concerné.
 
 police cantonale sont réservées (art. 100bis).
 
-6b84
+6b90
 
 Facilitations
 
@@ -1850,22 +2058,20 @@ Mesures de facilitation
 
 1 Dans la mesure où elles lient la Suisse, les dispositions de l’annexe 9 à la conven-
 
-tion du 7 décembre 194485 relative à l’aviation civile internationale s’appliquent
+tion du 7 décembre 194491 relative à l’aviation civile internationale s’appliquent
 directement aux mesures de facilitation à mettre en œuvre dans le transport aérien.
 2 L’annexe mentionnée à l’al. 1 peut être consultée, en français et en anglais, à
 
 l’office ou aux services d’information des aéroports nationaux, ou obtenue contre
-paiement auprès de l’Organisation de l’aviation civile internationale (OACI)86.
+paiement auprès de l’Organisation de l’aviation civile internationale (OACI)92.
 3 Les modifications touchant l’annexe sont signalées dans la Publication d’informa-
 
 tion aéronautique (AIC) éditée par l’office et dans le cadre de communications techniques.
 
-83
-84
-85
-86
-
-26
+89
+90
+91
+92
 
 Nouvelle teneur selon le ch. I de l’O du 29 mai 1996, en vigueur depuis le 1er juillet 1996
 (RO 1996 1536).
@@ -1876,12 +2082,14 @@ Groupe de la vente des documents,
 999, rue University,
 Montréal, Québec, Canada H3C5H7
 
-748.01
+29
 
-Ordonnance
+748.01
 
 7
 71
+
+Aviation
 
 Responsabilité civile
 Responsabilité de l’exploitant d’un aéronef
@@ -1909,33 +2117,16 @@ nef doit produire une attestation d’assurance, un certificat de dépôt ou une
 2 L’office est en droit de demander à l’exploitant de l’aéronef, à l’assureur, au dépo-
 
 sitaire ou à la caution de plus amples informations sur la couverture. Il peut différer
-l’octroi du certificat de navigabilité jusqu’à réception de ces informations.87
+l’octroi du certificat de navigabilité jusqu’à réception de ces informations.93
 
 713
 
 Montant de la couverture
 
-Art. 12588
+Art. 12594
 1 En cas de sinistre, la responsabilité civile envers les tiers au sol doit être au moins
 
 couverte comme suit (dommages corporels et dommages matériels réunis):
-
-87
-88
-
-Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
-(RO 1994 3028).
-Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er avril 1995
-pour les nouvelles inscriptions au registre matricule suisse, le 1er avril 1996 pour les
-aéronefs qui y sont déjà inscrits à cette date, ainsi que pour les aéronefs étrangers et le
-1er janv. 1995 pour l’al. 2 (RO 1994 3028).
-
-27
-
-748.01
-
-Aviation
-
 Assurance minimale
 (millions de droits
 de tirage spéciaux)
@@ -1948,6 +2139,26 @@ b. aéronefs d’un poids au décollage égal ou supérieur à 500 kg
 mais inférieur à 1000 kg
 
 1,5
+
+93
+94
+
+30
+
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
+(RO 1994 3028).
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er avril 1995
+pour les nouvelles inscriptions au registre matricule suisse, le 1er avril 1996 pour les
+aéronefs qui y sont déjà inscrits à cette date, ainsi que pour les aéronefs étrangers et le
+1er janv. 1995 pour l’al. 2 (RO 1994 3028).
+
+748.01
+
+Ordonnance
+
+Assurance minimale
+(millions de droits
+de tirage spéciaux)
 
 c. aéronefs d’un poids au décollage égal ou supérieur à 1000 kg
 mais inférieur à 2700 kg
@@ -1987,28 +2198,12 @@ i. aéronefs d’un poids au décollage égal ou supérieur à
 j. aéronefs d’un poids au décollage égal ou supérieur à
 500 000 kg
 
-700. 89
+700. 95
 
-2 L’al. 1 ne s’applique pas aux ballons captifs, aux planeurs de pente, aux parachutes, aux cerfs-volants et aux parachutes ascensionnels. Pour ces aéronefs, le département fixe le montant de la couverture.90
+2 L’al. 1 ne s’applique pas aux ballons captifs, aux planeurs de pente, aux parachutes, aux cerfs-volants et aux parachutes ascensionnels. Pour ces aéronefs, le département fixe le montant de la couverture.96
 3 Pour les vols qui constituent un danger particulier, notamment en raison de la
 
-nature des marchandises transportées, l’office peut faire dépendre l’octroi de l’autorisation d’exploitation de la preuve d’une couverture supplémentaire de la responsabilité civile envers les tiers au sol.91
-
-89
-90
-91
-
-28
-
-Nouvelle teneur selon le ch. II de l’annexe à l’O du 17 août 2005 sur le transport aérien
-(RS 748.411).
-Nouvelle teneur selon le ch. II de l’annexe à l’O du 17 août 2005 sur le transport aérien
-(RS 748.411).
-Introduit par le ch. I de l’O du 28 oct. 1998 (RO 1998 2570).
-
-748.01
-
-Ordonnance
+nature des marchandises transportées, l’office peut faire dépendre l’octroi de l’autorisation d’exploitation de la preuve d’une couverture supplémentaire de la responsabilité civile envers les tiers au sol.97
 
 714
 
@@ -2022,7 +2217,23 @@ Changement de l’exploitant et retrait
 
 a.
 
+95
+96
+97
+
 qu’en cas de changement de l’exploitant pendant la durée du contrat, les prétentions pouvant être élevées contre le nouvel exploitant sont également couvertes;
+
+Nouvelle teneur selon le ch. II de l’annexe à l’O du 17 août 2005 sur le transport aérien
+(RS 748.411).
+Nouvelle teneur selon le ch. II de l’annexe à l’O du 17 août 2005 sur le transport aérien
+(RS 748.411).
+Introduit par le ch. I de l’O du 28 oct. 1998 (RO 1998 2570).
+
+31
+
+748.01
+
+Aviation
 
 b.
 
@@ -2041,12 +2252,11 @@ après qu’il a eu connaissance du changement d’exploitant.
 2 En cas de retrait, la couverture expire au moment indiqué à l’art. 128, let. b.
 3 Si, avant ce moment, la preuve d’une nouvelle couverture n’a pas été fournie à
 
-l’office, le certificat de navigabilité doit être retiré.92
-4 Si,
-
-dans les quatorze jours qui suivent le changement d’exploitant, le nouvel
+l’office, le certificat de navigabilité doit être retiré.98
+4 Si, dans les quatorze jours qui suivent le changement d’exploitant, le nouvel
 exploitant prouve qu’il a constitué une nouvelle couverture, le contrat d’assurance
 antérieur cesse d’être valable.
+
 Art. 127
 
 Etendue des prétentions couvertes
@@ -2054,11 +2264,11 @@ Etendue des prétentions couvertes
 1 La garantie doit couvrir, jusqu’aux limites indiquées à l’art. 125, les prétentions
 
 des tiers au sol qui peuvent être élevées contre l’exploitant d’après les dispositions
-de la loi sur la navigation aérienne93.
+de la loi sur la navigation aérienne99.
 2 Pour les dommages causés par une personne se trouvant à bord, l’exploitant ne
 
 répond que jusqu’à concurrence du montant de la garantie si cette personne ne fait
-pas partie de l’équipage (art. 64, al. 2, let. b LNA94).
+pas partie de l’équipage (art. 64, al. 2, let. b LNA100).
 3 Les dommages causés au sol par le bruit des aéronefs ne doivent pas être exclus du
 
 contrat d’assurance.
@@ -2069,27 +2279,30 @@ Durée de la couverture et limites géographiques
 Le contrat d’assurance doit contenir les dispositions suivantes:
 a.
 
-92
-93
-94
-
 si le contrat expire pendant que l’aéronef se trouve en vol, la responsabilité
 de l’assureur envers les tiers lésés au sol se prolonge jusqu’au prochain atterrissage permettant un contrôle officiel des papiers de bord, mais au plus pendant vingt-quatre heures;
-Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
-(RO 1994 3028).
-Actuellement «loi sur l’aviation».
-Actuellement «LA».
 
-29
-
-748.01
-
-Aviation
-
-b.95 si le contrat prend fin avant l’échéance indiquée dans l’attestation d’assurance, la compagnie d’assurance s’engage à couvrir les prétentions en dommages-intérêts dans les conditions définies par le contrat jusqu’au moment
+b.101 si le contrat prend fin avant l’échéance indiquée dans l’attestation d’assurance, la compagnie d’assurance s’engage à couvrir les prétentions en dommages-intérêts dans les conditions définies par le contrat jusqu’au moment
 du retrait du certificat de navigabilité, mais au plus pendant quinze jours
 après que l’office a été informé de l’expiration du contrat; est réputé moment
 du retrait le jour où la décision de retrait entre en vigueur.
+
+98
+
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
+(RO 1994 3028).
+99
+Actuellement «loi sur l’aviation».
+100 Actuellement «LA».
+101 Nouvelle teneur selon le ch. I de l’O du 29 mai 1996, en vigueur depuis le 1er juillet 1996
+(RO 1996 1536).
+
+32
+
+748.01
+
+Ordonnance
+
 c.
 
 si un aéronef franchit les limites géographiques de la couverture telles
@@ -2103,7 +2316,7 @@ Rapport entre l’attestation d’assurance et la couverture
 
 Le contrat d’assurance doit stipuler que les conditions dont les tiers lésés peuvent se
 prévaloir sont celles qu’énonce l’attestation d’assurance, même si elles ne concordent pas avec le contenu du contrat.
-Art. 13096
+Art. 130102
 
 715
 
@@ -2128,21 +2341,18 @@ Art. 132
 L’attestation de la couverture indique le montant de la couverture, la durée de la
 sûreté fournie et le rayon géographique de validité.
 
-95
-96
+102
 
-30
-
-Nouvelle teneur selon le ch. I de l’O du 29 mai 1996, en vigueur depuis le 1er juillet 1996
-(RO 1996 1536).
 Abrogé par le ch. II de l’annexe à l’O du 17 août 2005 sur le transport aérien
 (RS 748.411).
 
+33
+
 748.01
 
-Ordonnance
+Aviation
 
-71a97
+71a103
 
 Responsabilité de l’exploitant d’un aéronef
 envers les passagers
@@ -2175,17 +2385,11 @@ par l’office que si le requérant prouve que l’organisateur est couvert pour
 
 (dommages corporels et dommages matériels réunis):
 
-97
-
-Montant de
-la couverture
-Fr.
-
 a.
 
 lors de manifestations publiques d’aviation sans vols
-acrobatiques de patrouille et sans vols acrobatiques à basse
-altitude
+acrobatiques de patrouille et sans vols acrobatiques à
+basse altitude
 
 2 000 000
 
@@ -2205,22 +2409,30 @@ de patrouille
 
 4 000 000
 
+lors de manifestations publiques d’aviation avec vols
+acrobatiques de patrouille et avec vols acrobatiques à
+basse altitude.
+
+10 000 000.104
+
 d.
 
-lors de manifestations publiques d’aviation avec vols
-acrobatiques de patrouille et avec vols acrobatiques à basse
-altitude.
+103
 
-10 000 000.98
+Montant de
+la couverture
+Fr.
 
 Introduit par le ch. II de l’annexe à l’O du 17 août 2005 sur le transport aérien
 (RS 748.411).
+104 Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
+(RO 1994 3028).
 
-31
+34
 
 748.01
 
-Aviation
+Ordonnance
 
 3 Lors de manifestations publiques d’aviation présentant des dangers accrus, l’office
 
@@ -2230,7 +2442,7 @@ peut élever les montants de la couverture.
 
 Couverture des prétentions contre les exploitants
 
-Art. 13499
+Art. 134105
 La couverture prévue à l’art. 133 doit subsidiairement s’étendre aux prétentions de
 responsabilité civile qui peuvent être élevées contre les exploitants des aéronefs participant à la manifestation si la garantie prévue à l’art. 125 ne suffit pas à couvrir ces
 prétentions.
@@ -2239,9 +2451,9 @@ prétentions.
 731
 
 Aéronefs étrangers
-Couverture et preuve obligatoires100
+Couverture et preuve obligatoires106
 
-Art. 135101
+Art. 135107
 1 Avant de l’utiliser dans l’espace aérien suisse, l’exploitant d’un aéronef étranger
 
 doit s’assurer que les prétentions des tiers au titre de la responsabilité civile sont
@@ -2257,29 +2469,26 @@ par une contamination radioactive.
 4 Il peut renoncer à la couverture à l’égard des Etats qui sont exploitants d’aéronefs.
 5 Il peut exiger des intéressés qu’ils fournissent les informations nécessaires.
 
-98
+105
 
-Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
-(RO 1994 3028).
-99
 Nouvelle teneur selon le ch. I de l’O du 29 mai 1996, en vigueur depuis le 1er juillet 1996
 (RO 1996 1536).
-100 Nouvelle teneur selon le ch. I de l’O du 27 janv. 1988, en vigueur depuis le 1er avril 1988
+106 Nouvelle teneur selon le ch. I de l’O du 27 janv. 1988, en vigueur depuis le 1er avril 1988
 (RO 1988 534).
-101 Nouvelle teneur selon le ch. I de l’O du 27 janv. 1988, en vigueur depuis le 1er avril 1988
+107 Nouvelle teneur selon le ch. I de l’O du 27 janv. 1988, en vigueur depuis le 1er avril 1988
 (RO 1988 534).
 
-32
+35
 
 748.01
 
-Ordonnance
+Aviation
 
 732
 
-Décision102
+Décision108
 
-Art. 136103
+Art. 136109
 1 L’office décide si la couverture apportée est suffisante. Dans le trafic aérien non
 
 commercial, il n’examine la couverture que par sondages.
@@ -2298,11 +2507,11 @@ Art. 137
 
 gratuits effectués par une entreprise de transport aérien titulaire d’une autorisation
 d’exploiter sont régis par les dispositions spéciales sur la responsabilité figurant dans
-l’ordonnance du 17 août 2005 sur le transport aérien104 et par les conditions prévues
-aux art. 106 et 108.105
+l’ordonnance du 17 août 2005 sur le transport aérien110 et par les conditions prévues
+aux art. 106 et 108.111
 2 Les autres transports par aéronefs sont régis par les dispositions du droit suisse des
 
-obligations106 sur la responsabilité.
+obligations112 sur la responsabilité.
 
 8
 
@@ -2311,11 +2520,13 @@ Informations aéronautiques
 Art. 138
 L’office publie les informations aéronautiques ci-après:
 
-102
-103
-104
-105
-106
+108
+109
+110
+111
+112
+
+36
 
 a.
 
@@ -2326,7 +2537,6 @@ b.
 
 les avis au personnel chargé des opérations aériennes (NOTAM) et les circulaires d’information aéronautique (AIC), donnant sur l’établissement, l’état
 ou la modification d’installations pour la navigation aérienne, ainsi que sur
-les services de la circulation, les procédures et les dangers pour la navigation
 
 Nouvelle teneur selon le ch. I de l’O du 27 janv. 1988, en vigueur depuis le 1er avril 1988
 (RO 1988 534).
@@ -2337,15 +2547,14 @@ Nouvelle teneur selon le ch. II de l’annexe à l’O du 17 août 2005 sur le t
 (RS 748.411).
 RS 220
 
-33
-
 748.01
 
-Aviation
+Ordonnance
 
+les services de la circulation, les procédures et les dangers pour la navigation
 aérienne, des renseignements dont la communication, à temps, est importante pour le personnel aéronautique.
 
-8a107
+8a113
 
 Prescriptions techniques internationales
 
@@ -2354,7 +2563,7 @@ Art. 138a
 
 ment déclarer directement applicables certaines annexes, y compris les prescriptions
 techniques qui s’y rapportent, de la Convention du 7 décembre 1944 relative à
-l’aviation civile internationale108, ainsi que des prescriptions techniques qui sont
+l’aviation civile internationale114, ainsi que des prescriptions techniques qui sont
 arrêtées dans le cadre de la coopération entre autorités aéronautiques européennes.
 2 Avec l’accord de la Chancellerie fédérale, il peut prescrire un mode de publication
 
@@ -2362,7 +2571,7 @@ particulier et décider de renoncer en partie ou entièrement à la traduction d
 3 Il statue sur le rejet des annexes ou des amendements d’annexes visés à l’art. 90,
 
 let. a, deuxième phrase, de la Convention du 7 décembre 1944 relative à l’aviation
-civile internationale.109
+civile internationale.115
 
 9
 
@@ -2387,24 +2596,23 @@ Art. 140
 Taxes
 
 Pour les opérations officielles des autorités de surveillance, les taxes figurant dans le
-règlement des taxes perçues en application de la loi sur la navigation aérienne110
+règlement des taxes perçues en application de la loi sur la navigation aérienne116
 sont perçues.
-
-107
+113
 
 Introduit par le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1994 3028).
-108 RS 0.748.0. Les annexes ne sont pas publiées au RO.
-109 Introduit par le ch. I de l’O du 29 mai 1996, en vigueur depuis le 1er juillet 1996
+114 RS 0.748.0. Les annexes ne sont pas publiées au RO.
+115 Introduit par le ch. I de l’O du 29 mai 1996, en vigueur depuis le 1er juillet 1996
 (RO 1996 1536).
-110 [RO 1976 668, 1979 778. RO 1983 1526 art. 35 let. a]. Actuellement «dans l’O du 25
+116 [RO 1976 668, 1979 778. RO 1983 1526 art. 35 let. a]. Actuellement «dans l’O du 25
 sept. 1989 sur les taxes perçues par l’Office fédéral de l’aviation civile» (RS 748.112.11).
 
-34
+37
 
 748.01
 
-Ordonnance
+Aviation
 
 Art. 141
 
@@ -2419,7 +2627,7 @@ l’office les données nécessaires à l’établissement de la statistique.
 
 Dispositions transitoires et finales
 
-Art. 142111
+Art. 142117
 Art. 143
 
 Abrogation de dispositions antérieures
@@ -2428,11 +2636,11 @@ Sont abrogés:
 a.
 
 le règlement d’exécution de la loi sur la navigation aérienne, du 5 juin
-1950112;
+1950118;
 
 b.
 
-l’ordonnance du 22 novembre 1966 concernant la prise de vues aériennes113.
+l’ordonnance du 22 novembre 1966 concernant la prise de vues aériennes119.
 
 Art. 144
 
@@ -2440,20 +2648,20 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1974.
 
-111
-112
+117
+118
 
 Abrogé par le ch. I de l’O du 23 nov. 1994 (RO 1994 3028).
 [RO 1950 I 517, 1951 970 art. 15, 1958 720, 1960 388 art. 37 al. 2 1314 art. 45,
 1964 321, 1966 1556 art. 5 al. 2, 1967 915 941 art. 33 ch. 1, 1968 972 art. 8 al. 2 1389
 1632, 1969 1159]
-113 [RO 1966 1556]
+119 [RO 1966 1556]
 
-35
+38
 
-36
+39
 
-114
+120
 
 avions
 
@@ -2503,7 +2711,7 @@ civiles, p. ex.
 projectiles
 antigrêles)
 
-Annexe114
+Annexe120
 (art. 2, al. 1, et 23, al. 1)
 
 748.01
@@ -2534,5 +2742,11 @@ sans moteur
 autogires
 
 ballons captifs
+
+Ordonnance
+
+748.01
+
+40
 
 Aviation
