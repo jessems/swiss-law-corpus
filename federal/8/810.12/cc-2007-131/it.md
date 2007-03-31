@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/131"
 title: "Legge federale dell' 8 ottobre 2004 sugli esami genetici sull'essere umano (LEGU)"
 short: "LEGU"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/131/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-131-20070101-it-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/131/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-131-20070401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -898,13 +898,14 @@ Art. 36
 Esami genetici eseguiti senza consenso
 
 Chiunque, intenzionalmente, prescrive o esegue un esame genetico senza il necessario consenso della persona interessata conformemente alla presente legge è punito
-con una pena detentiva sino a tre anni o con una pena pecuniaria.12
+con la detenzione o con la multa.
 Art. 37
 
 Esami genetici eseguiti senza autorizzazione
 
 Chiunque, intenzionalmente, esegue un esame genetico su una terza persona senza
-possedere l’autorizzazione prescritta dall’articolo 8 è punito con la multa.13
+possedere l’autorizzazione prescritta dall’articolo 8 è punito con l’arresto o con la
+multa.
 Art. 38
 
 Consegna di dispositivi diagnostico-genetici in vitro
@@ -912,24 +913,17 @@ Consegna di dispositivi diagnostico-genetici in vitro
 1
 
 Chiunque, intenzionalmente, in violazione dell’articolo 9 capoverso 1, consegna
-dispositivi diagnostico-genetici in vitro a persone che ne fanno un uso non ascrivibile alla loro attività professionale o commerciale è punito con la multa.14
+dispositivi diagnostico-genetici in vitro a persone che ne fanno un uso non ascrivibile alla loro attività professionale o commerciale è punito con l’arresto o con la multa.
 2
 
-Se l’autore ha agito per mestiere, la pena è una pena detentiva sino a tre anni o una
-pena pecuniaria.15
+Se l’autore ha agito per mestiere, la pena è della detenzione o della multa fino a
+100 000 franchi.
 Art. 39
 
 Abusi nell’ambito dei rapporti di lavoro
 
-È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque,
-intenzionalmente, in violazione dell’articolo 21, nell’ambito dei rapporti di lavoro:16
-
-12
-13
-14
-15
-16
-
+È punito con la detenzione o con la multa chiunque, intenzionalmente, in violazione
+dell’articolo 21, nell’ambito dei rapporti di lavoro:
 a.
 
 esige un esame genetico presintomatico o un esame genetico volto a determinare le caratteristiche personali non legate alla salute; oppure
@@ -940,34 +934,22 @@ esige la rivelazione dei risultati di precedenti esami genetici presintomatici
 oppure chiede o utilizza tali risultati nell’ambito di un esame eseguito dal
 medico di fiducia.
 
-Nuovo testo giusta l'art. 333 del Codice penale (RS 311.0), nella versione della LF
-del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-Nuovo testo giusta l'art. 333 del Codice penale (RS 311.0), nella versione della LF
-del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-Nuovo testo giusta l'art. 333 del Codice penale (RS 311.0), nella versione della LF
-del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-Nuovo testo giusta l'art. 333 del Codice penale (RS 311.0), nella versione della LF
-del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-Nuovo testo giusta l'art. 333 del Codice penale (RS 311.0), nella versione della LF
-del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-
-13
-
-810.12
-
-Medicina e dignità umana
-
 Art. 40
 
 Abusi in ambito assicurativo
 
-È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque,
-intenzionalmente, in ambito assicurativo:17
+È punito con la detenzione o con la multa chiunque, intenzionalmente, in ambito
+assicurativo:
 a.
 
 in violazione dell’articolo 26, esige un esame genetico presintomatico o prenatale; oppure
 
+13
+
+810.12
 b.
+
+Medicina e dignità umana
 
 in violazione dell’articolo 27, esige la rivelazione dei risultati di precedenti
 esami genetici presintomatici o prenatali o di esami nell’ambito della pianificazione familiare oppure chiede o utilizza tali risultati nell’ambito di una
@@ -983,7 +965,7 @@ Cantoni.
 2 Sono applicabili gli articoli 6 e 7 (infrazioni commesse nell’azienda) nonché 15
 
 (falsità in documenti; conseguimento fraudolento di una falsa attestazione) della
-legge federale del 22 marzo 197418 sul diritto penale amministrativo.
+legge federale del 22 marzo 197412 sul diritto penale amministrativo.
 
 Sezione 10: Disposizioni finali
 Art. 42
@@ -1010,14 +992,12 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° aprile 200719
-17
-18
-19
+Data dell’entrata in vigore: 1° aprile 200713
+
+12
+13
 
 14
 
-Nuovo testo giusta l'art. 333 del Codice penale (RS 311.0), nella versione della LF
-del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
 RS 313.0
 DCF del 14 feb. 2007 (RU 2007 649).
