@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.1"
 title: "Gerichtsverfassungsgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/125428/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/125432/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22475"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Anstalten und Stiftungen des privaten und öffentlichen Rechts;
 3. dauernde Leitungs- und Beratungsfunktionen für kommunale,
 kantonale, schweizerische und ausländische Interessengruppen;
 4. die Mitwirkung in Kommissionen und anderen Organen des Bundes, des Kantons und der Gemeinden.
-1. 1. 07 - 55
+1. 4. 07 - 56
 
 1
 
@@ -132,7 +132,7 @@ Arbeitsverhältnis zwischen Arbeitgeber und Arbeitnehmer, zwischen
 Verleiher und Arbeitnehmer, Streitigkeiten aus dem Vermittlungsverhältnis zwischen Vermittler und Stellensuchendem sowie Klagen
 von Organisationen gemäss Art. 7 des Gleichstellungsgesetzes2. Ausgenommen sind Streitigkeiten zwischen dem Personal des Bundes, des
 Kantons und der Gemeinden und seinen Arbeitgebern.60
-1. 1. 07 - 55
+1. 4. 07 - 56
 
 3
 
@@ -217,7 +217,7 @@ einem oder mehreren Mitgliedern.
 
 * Der Streitwert für die Berufung ans Bundesgericht gilt als erreicht, wenn er
 Fr. 8000 beträgt (OS 61, 480).
-1. 1. 07 - 55
+1. 4. 07 - 56
 
 5
 
@@ -308,7 +308,7 @@ Art. 59 Abs. 3, Art. 61 und Art. 64 StGB25 anordnen.69
 3 Hält er eine Strafe oder Massnahme für angezeigt, die er nicht
 aussprechen darf, so überweist er die Akten dem Bezirksgericht. Eine
 Rückweisung findet nicht statt.
-1. 1. 07 - 55
+1. 4. 07 - 56
 
 7
 
@@ -321,12 +321,15 @@ des gleichen Geschlechts beurteilt wird.
 
 f. Haftsachen
 
-§ 24 a. 1 Als Haftrichter im Sinne der Strafprozessordnung11 amtet
-der Einzelrichter eines Bezirksgerichts im örtlichen Zuständigkeitsbereich der Staatsanwaltschaft oder der Jugendanwaltschaft. Das
-Obergericht regelt seinen Einsatz in einer Verordnung. Es kann den
-Einzelrichter in seiner Funktion als Haftrichter auch als Ersatzrichter
-für das ganze Kantonsgebiet einsetzen.70
-2 Der Haftrichter des Bezirksgerichts Zürich entscheidet, wo das
+§ 24 a.71 1 Der Einzelrichter amtet als Haftrichter im Sinne des
+Gewaltschutzgesetzes.
+2 Als Haftrichter im Sinne der Strafprozessordnung11 amtet der
+Einzelrichter eines Bezirksgerichts im örtlichen Zuständigkeitsbereich
+der Staatsanwaltschaft oder der Jugendanwaltschaft. Das Obergericht
+regelt seinen Einsatz in einer Verordnung.
+3 Das Obergericht kann den Einzelrichter in seiner Funktion als
+Haftrichter auch als Ersatzrichter für das ganze Kantonsgebiet einsetzen.
+4 Der Haftrichter des Bezirksgerichts Zürich entscheidet, wo das
 Bundesrecht13 die richterliche Anordnung oder Überprüfung ausländerrechtlicher Zwangsmassnahmen vorsieht.
 
 g. Friedensbürgschaft37
@@ -360,7 +363,6 @@ für den Rest des Kalenderjahres und sodann je am Jahresende für das
 folgende Jahr aus seiner Mitte in geheimer Wahl einen oder mehrere
 Vizepräsidenten, deren Zahl vom Obergericht festgesetzt wird, sowie
 die Einzelrichter.
-
 8
 
 Gerichtsverfassungsgesetz
@@ -403,7 +405,7 @@ festgesetzt wird.
 abzuordnenden Bezirksrichter und die erforderlichen Ersatzrichter.
 Die nebenamtlichen Jugendrichter werden durch die Stimmberechtigten des Bezirks gewählt.
 
-1. 1. 07 - 55
+1. 4. 07 - 56
 
 9
 
@@ -488,7 +490,7 @@ an deren Stelle das Obergericht als erste Instanz zu entscheiden hat.*
 
 * Der Streitwert für die Berufung ans Bundesgericht gilt als erreicht, wenn er
 Fr. 8000 beträgt (OS 61, 480).
-1. 1. 07 - 55
+1. 4. 07 - 56
 
 11
 
@@ -594,7 +596,7 @@ und Entführung gemäss . . . . . . . . . . . . . . . Art. 184
 9. Brandstiftung gemäss . . . . . . . . . . . . . . . . . Art. 221 Abs. 2
 10. Gefährdung durch Sprengstoffe
 oder giftige Gase gemäss . . . . . . . . . . . . . . Art. 224 Abs. 1
-1. 1. 07 - 55
+1. 4. 07 - 56
 
 13
 
@@ -684,7 +686,7 @@ sämtliche Streitgenossen zuständig ist.
 
 * Der Streitwert für die Berufung ans Bundesgericht gilt als erreicht, wenn er
 Fr. 30 000 beträgt (OS 61, 480).
-1. 1. 07 - 55
+1. 4. 07 - 56
 
 15
 
@@ -778,7 +780,7 @@ Erledigung zuweisen.
 damit im Zusammenhang stehenden Übertretung beschuldigt, so sind
 die zur Untersuchung und Beurteilung des Verbrechens oder Vergehens zuständigen Behörden auch zur Untersuchung und Beurteilung der Übertretung zuständig.
 
-1. 1. 07 - 55
+1. 4. 07 - 56
 
 17
 
@@ -873,7 +875,7 @@ einsetzen.
 § 89.63 1 Die Oberstaatsanwaltschaft erfüllt die Aufgaben, die ihr Zuständigkeit
 durch das Gesetz zugewiesen werden. Zudem überwacht sie die Tätigkeit der Staatsanwaltschaften.
 
-1. 1. 07 - 55
+1. 4. 07 - 56
 
 19
 
@@ -959,7 +961,7 @@ abgelehnt werden oder selbst den Ausstand verlangen
 nicht für die Zugehörigkeit zum Staat und zur Gemeinde;
 2. wenn er Rat gegeben, als Vermittler, Sachverständiger oder Zeuge
 gehandelt oder noch zu handeln hat;
-1. 1. 07 - 55
+1. 4. 07 - 56
 
 21
 
@@ -1054,7 +1056,7 @@ ten ihm jährlich Bericht.
 2 Der Rechenschaftsbericht des Obergerichts erstreckt sich auf die
 Tätigkeit der angegliederten Gerichte und Kommissionen, auf alle unter seiner mittelbaren und unmittelbaren Aufsicht stehenden Behörden und Ämter sowie auf den Gang der Rechtspflege im allgemeinen.
 
-1. 1. 07 - 55
+1. 4. 07 - 56
 
 23
 
@@ -1146,7 +1148,7 @@ Behörden gegenüber bleibt § 116 vorbehalten.
 oder einer Kostengutsprache abhängig gemacht werden. Vorbehalten
 bleibt Art. 354 StGB25.
 
-1. 1. 07 - 55
+1. 4. 07 - 56
 
 25
 
@@ -1245,7 +1247,7 @@ Gesamtbehörde vorbehalten49.
 und dieser durch das im Amt oder den Jahren nach älteste Mitglied des
 Gerichts vertreten. In dringenden Fällen kann bei Verhinderung des
 Präsidenten auch der Gerichtsschreiber handeln.
-1. 1. 07 - 55
+1. 4. 07 - 56
 
 27
 
@@ -1344,7 +1346,7 @@ der anschliessenden Umfrage wird das Wort zuerst den Richtern
 erteilt, welche Gegenanträge stellen wollen.
 2 Der Präsident eröffnet, wenn er nicht Referent ist oder einen
 Gegenantrag stellt, seine Ansicht zuletzt.
-1. 1. 07 - 55
+1. 4. 07 - 56
 
 29
 
@@ -1432,7 +1434,7 @@ genommen und auch nicht zugelassene Ergänzungsfragen protokolliert.
 mungen in Schriftform, als Zeichnung, fotografische Aufnahmen oder Protokollinhalt
 in anderer geeigneter Form aufgenommen.
 
-1. 1. 07 - 55
+1. 4. 07 - 56
 
 31
 
@@ -1528,7 +1530,7 @@ Entscheide
 2. das Datum der Sitzung, in welcher der Entscheid gefällt wurde;
 bei Zirkulationsbeschlüssen das Datum, an welchem die Zirkulation beendet war;
 
-1. 1. 07 - 55
+1. 4. 07 - 56
 
 33
 
@@ -1607,7 +1609,7 @@ c. als Dispositiv:
 des bedingten Vollzuges bzw. der bedingten Löschbarkeit des
 Strafregistereintrags sowie die anzuordnenden Massnahmen;
 
-1. 1. 07 - 55
+1. 4. 07 - 56
 
 35
 
@@ -1702,7 +1704,7 @@ Handlungen wiederholt.
 2 Die Kosten gehen zu Lasten dessen, der den Verlust verschuldet
 hat.
 
-1. 1. 07 - 55
+1. 4. 07 - 56
 
 37
 
@@ -1794,7 +1796,7 @@ entscheide in Zivilsachen werden den Parteien und unteren Instanzen
 auch nach mündlicher Eröffnung schriftlich mitgeteilt, im Erkenntnisverfahren vor Friedensrichter jedoch nur auf Verlangen. Endentscheide werden zudem der Schlichtungsstelle im Sinne des Gleichstellungsgesetzes2 mitgeteilt, wenn eine Schlichtungsverhandlung
 durchgeführt wurde.
 
-1. 1. 07 - 55
+1. 4. 07 - 56
 
 39
 
@@ -1890,7 +1892,7 @@ sich innert Frist nicht genügend zu entschuldigen vermag.
 Verschulden der Partei oder ihres Vertreters aber nur mit Einwilligung a. Allgemein
 der Gegenpartei.
 
-1. 1. 07 - 55
+1. 4. 07 - 56
 
 41
 
@@ -1978,7 +1980,7 @@ und des Obergerichts.
 Ersatzmitglieder
 des Kassationsund des Obergerichts
 
-1. 1. 07 - 55
+1. 4. 07 - 56
 
 43
 
@@ -2067,7 +2069,7 @@ zur Justizverwaltung vorbehalten.
 § 215.48 1 Der Plenarausschuss erlässt die ergänzenden Verord- b. Plenarnungen der obersten Gerichte im Sinne von § 56 Abs. 3 des Personal- ausschuss
 gesetzes.
 
-1. 1. 07 - 55
+1. 4. 07 - 56
 
 45
 
@@ -2163,7 +2165,7 @@ Kraft seit 1. Januar 1996 (OS 53, 251).
 1. Januar 1999 (OS 54, 912).
 23
 
-1. 1. 07 - 55
+1. 4. 07 - 56
 
 47
 
@@ -2234,7 +2236,9 @@ des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006
 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
 70 Fassung gemäss G über Änderungen im Strafverfahren vom 19. Juni 2006 (OS
 61, 421; ABl 2005, 1036). In Kraft seit 1. Januar 2007.
+71 Fassung gemäss Gewaltschutzgesetz vom 19. Juni 2006 (OS 61, 445; ABl 2005,
+762). In Kraft seit 1. April 2007.
 
-1. 1. 07 - 55
+1. 4. 07 - 56
 
 49
