@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "823.1"
-title: "Dekret betreffend die Bekämpfung der Schwarzarbeit"
+title: "Ausführungsgesetz zum Bundesgesetz über die minimalen Arbeits- und Lohnbedingungen für in die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen (EntsG) und zum Bundesgesetz über Massnahmen zur Bekämpfung der Schwarzarbeit (BGSA)"
 lang: "fr"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/93855/fr"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/93860/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18647"
 format: "pdf"
 ---
@@ -12,217 +12,256 @@ format: "pdf"
 823.1
 -1-
 
-Décret
-concernant la lutte contre le travail au noir
-du 17 novembre 1999
-
+Loi
+d'application de la loi fédérale sur les conditions
+minimales de travail et de salaire applicables aux
+travailleurs détachés en Suisse et sur les mesures
+d'accompagnement (Ldét) et de la loi fédérale
+concernant les mesures en matière de lutte contre
+le travail au noir (LTN)
+du 14 mars 2007
 Le Grand Conseil du canton du Valais
-vu les articles 15 et 32, alinéa 2 de la Constitution cantonale;
-sur la proposition du Conseil d’Etat,
+vu la loi fédérale sur les conditions minimales de travail et de salaire
+applicables aux travailleurs détachés en Suisse et sur les mesures
+d'accompagnement du 8 octobre 1999 (loi sur les travailleurs détachés; Ldét)
+et son ordonnance du 21 mai 2003 (Odét);
+vu la loi fédérale concernant des mesures en matière de lutte contre le travail
+au noir du 17 juin 2005 (loi sur le travail au noir; LTN) et son ordonnance du
+6 septembre 2006 (OTN);
+sur proposition du Conseil d'Etat,
 ordonne:
+Art. 1
+But
+1
+La présente loi a pour but l'application des prescriptions fédérales en matière
+de travailleurs détachés et de travail au noir.
+2
+Elle vise en particulier à:
+a) favoriser la prévention du travail au noir et du dumping salarial et social;
+b) lutter contre le travail au noir et le dumping salarial et social;
+c) coordonner les différentes activités des organes de contrôle dans le
+domaine du marché du travail, notamment par la conclusion d'accords de
+prestations.
+3
+Dans la présente loi, toute désignation de personne, de statut ou de fonction
+vise indifféremment l'homme ou la femme.
 
-Section 1: Dispositions générales
-Article premier But
-Le présent décret a pour but de lutter contre le travail au noir et vise à améliorer la prévention, à renforcer les moyens de contrôle et de sanctions ainsi que
-la coordination des différentes instances de contrôle, notamment les services
-de l’Etat, les commissions paritaires et les assurances sociales.
+Section 1:
+
+Organes compétents
+
 Art. 2
-Principe
-Par travail au noir au sens du présent décret on entend certaines formes de
-violation du droit fédéral et cantonal, notamment:
-– les infractions des employeurs à la réglementation sur la main-d’oeuvre
-étrangère, telles que l’emploi clandestin d’étrangers, les travaux exécutés
-par des entreprises étrangères sans autorisation;
-– les violations aux dispositions des assurances sociales, telles que les revenus
-non déclarés à l’assurance chômage (tant de la part des employeurs que des
-travailleurs), l’absence de déclarations aux assurances obligatoires ;
-– les travaux pour autrui, rémunérés ou non, exécutés par des travailleurs qui
-font concurrence à leur employeur durant leur temps libre (infractions aux
-conventions collectives de travail et contrats types de travail, ainsi qu’à
-l’art. 321 a, al. 3 CO);
-– les travaux non déclarés aux assurances sociales exécutés par des travailleurs d’entreprises tierces (industrie, grande régie, administration) en dehors
-de l’horaire de travail (infraction au contrat de travail, faux indépendants);
-– les travaux de commanditaires privés sur lesquels n’est opérée aucune retenue sociale;
-– toutes les autres infractions susceptibles d’entraîner des effets de distorsion
-de concurrence telles que la violation des obligations en matière de protection de la santé et de la sécurité au travail, de l’environnement et de la nature (pollution de l’eau, de l’air, déchets).
+Conseil d'Etat
+1
+Le Conseil d'Etat exerce la haute surveillance sur l'exécution des
+prescriptions fédérales en matière de travailleurs détachés et de travail au noir.
+2
+Il édicte les dispositions d'exécution et exerce en particulier les compétences
+suivantes:
+a) il institue une Commission tripartite cantonale, dont il précise la
+composition, l'organisation, le fonctionnement et les tâches;
+b) il désigne les services compétents pour l'application de la présente loi;
 
 823.1
--2-
-
-Section 2: Organisation
-Art. 31
-Organes de contrôle
+-2c) il désigne l'organe qui est compétent pour connaître des litiges découlant
+de l'exécution de contrôles par la Commission tripartite cantonale au sens
+de l'article 360b alinéa 5 CO;
+d) il approuve les objectifs et les priorités ainsi que les plans d'action définis
+par la-Commission tripartite cantonale;
+e) il conclut des accords de prestations avec l'autorité fédérale;
+f) il règle les modalités de collaboration avec les partenaires sociaux et les
+organes paritaires.
+Art. 3
+Commission tripartite cantonale
 1
-Le Conseil d’Etat est l’autorité d’exécution du contrôle du présent décret. Il
-exerce cette fonction par l’entremise d’une commission tripartite de surveillance (désignée ci-après Commission de surveillance), composée d’un nombre
-égal de représentants des travailleurs, des employeurs et de l’Etat. Elle peut
-être élargie à d’autres partenaires intéressés.
+La Commission tripartite cantonale (ci-après la Commission) est composée
+en nombre égal de représentants des employeurs et des travailleurs ainsi que
+de représentants de l'Etat.
 2
-La Commission de surveillance est intégrée à la Commission cantonale tripartite désignée dans le cadre de la mise en application de la loi fédérale sur
-les travailleurs détachés.
+La Commission exerce la surveillance en matière de lutte contre le travail au
+noir ainsi que les attributions découlant de la Ldét. En particulier, elle
+a) élabore périodiquement un plan d'action et en fixe les objectifs et les
+priorités en matière de contrôle;
+b) met sur pied des campagnes de sensibilisation et d'information;
+c) organise et coordonne les activités d'observation du marché du travail;
+d) rend compte périodiquement au Conseil d'Etat et à la Confédération de ses
+activités.
 3
-Les parties membres de la Commission de surveillance règlent les modalités
-d’exécution du contrôle du travail au noir et son financement par une convention qui doit être approuvée par le Conseil d’Etat.
-Art. 41
-Inspecteurs de l’emploi
+La Commission est dotée d'un bureau exécutif représentatif des parties y
+siégeant.
+Art. 4
+Inspection cantonale de l'emploi
 1
-Pour renforcer les moyens de lutte contre le travail au noir, il est fait appel à
-des agents spécialisés dénommés "inspecteurs de l’emploi". Engagés sous
-forme de contrats de droit privé et sur la base des clauses signées par les parties à la convention, ceux-ci sont assermentés par le Conseil d’Etat.
+L'Inspection cantonale de l'emploi (ci-après l'Inspection de l'emploi) est
+intégrée au Service chargé de l'inspection du travail (ci-après le Service).
 2
-Ils sont compétents pour rechercher et constater, au moyen de procèsverbaux, les infractions en relation avec les buts visés par le présent décret,
-afin de les transmettre aux instances compétentes pour instruction complémentaire ou décision.
+Elle exécute les contrôles en matière de travailleurs détachés et de lutte
+contre le travail au noir conformément aux objectifs et aux priorités arrêtés par
+la Commission.
 3
-Dans l’accomplissement de cette tâche, les inspecteurs de l’emploi peuvent
-notamment:
-a) procéder à des interrogatoires;
-b) avoir accès aux chantiers, ateliers et locaux de travail;
-c) exiger des personnes interpellées qu’elles justifient de leur identité, permis
-de séjour ou permis de travail;
-d) se faire remettre tous documents en possession des entreprises nécessaires
-à l’accomplissement de leur mission de lutte contre le travail au noir;
-e) demander toutes justifications de nature à établir le paiement auprès des
-assurances sociales.
+Elle dresse le procès-verbal des infractions qu'elle constate dans le cadre de
+ses activités et les transmet aux organes compétents en matière de poursuite et
+de sanctions.
+4
+La loi fixant le statut des fonctionnaires et employés de l'Etat du Valais régit
+le statut des inspecteurs de l'emploi. Ceux-ci sont assermentés.
 Art. 5
-Surveillance
-Le contrôle de l’activité des inspecteurs de l’emploi incombe à la Commission
-de surveillance.
+Organes paritaires
+1
+Les organes paritaires sont compétents pour l'exécution des tâches qui leur
+sont expressément dévolues par la législation fédérale.
+2
+Le Conseil d'Etat règle les modalités de la collaboration entre l'Inspection de
+l'emploi et les organes paritaires.
 
-Section 3: Tâches
+Section 2:
+
+Collaboration
+
 Art. 6
-Prévention
-Des campagnes de sensibilisation et d’information sur les conséquences néfastes du travail au noir seront organisées.
+Des organes de contrôle
+La Commission veille à la coordination des différents organes de contrôle afin
+d'éviter des doublons et de ne pas surcharger ni perturber le fonctionnement
 
 823.1
--3Art. 71
-Contrôle
-1
-Les inspecteurs de l'emploi sont chargés de constater sur tout le territoire
-cantonal les infractions en relation avec le travail au noir et d'établir les faits.
-Dans leurs opérations d’enquête, ils sont assimilés à des agents de police judiciaire et leur rapport vaut comme procès-verbal. D'autres tâches de surveillance prévues par la loi peuvent leur être confiées.
-2
-Ils sont assermentés et accrédités. Au besoin, ils peuvent se faire assister par
-des agents de la police cantonale ou communale.
-3
-Les infractions sont constatées au moyen d’un procès-verbal.
+-3des entreprises.
+Art. 7
+Autres collaborations
+Les organes de contrôle collaborent avec les autorités cantonales et fédérales
+compétentes en matière d'inspection du travail, de marché du travail et
+d'assurance-chômage, d'emploi, de police, d'asile, de police des étrangers,
+d'état-civil et en matière fiscale ainsi qu'avec les autorités cantonales et
+fédérales et les organisations privées chargées de l'exécution de la législation
+relative aux assurances sociales.
+
+Section 3:
+
+Sanctions et mesures administratives
+
 Art. 8
-Coopération
+Amendes et exclusion
 1
-Les organes de contrôle du travail au noir veillent à instaurer une coopération
-efficace entre les associations d’employeurs et de travailleurs, de même
-qu’avec d’autres organisations professionnelles.
+Le Service
+a) prononce des amendes de 5'000 francs au plus selon l'article 9 alinéa 2
+lettre a Ldét et l'article 18 LTN ainsi que des amendes selon l'article 12
+alinea 1 Ldét;
+b) peut en cas d'infractions plus graves à l'article 2 Ldét, en cas d'infractions
+visées à l'article 12 alinéa 1 Ldét ou en cas de non-paiement des amendes
+entrées en force à la suite d'infractions à la Ldét, interdire à l'employeur
+concerné d'offrir ses services en Suisse pour une période d'un à cinq ans;
+c) met les frais de contrôle à la charge de l'employeur respectivement de
+l'indépendant contrevenant. En cas de violation manifeste des articles 2 et
+6 Ldét, et s'il s'agit d'une infraction de peu de gravité, l'Inspection de
+l'emploi encaisse une garantie d'amende destinée à en couvrir le montant
+présumé ainsi que les frais de contrôle.
 2
-Les instances énumérées à l’article premier coordonnent leurs efforts et collaborent avec tous les services de l’administration, en particulier le service de
-l’industrie, du commerce et du travail, le service de l’état civil et des étrangers, le service de la protection des travailleurs et des relations du travail, le
-service de la protection de l’environnement, le Laboratoire cantonal, le service
-des forêts et paysage, le service des contributions ainsi que les divers organes
-des assurances sociales. Ces derniers sont également tenus de collaborer à la
-formation des inspecteurs de l'emploi en les initiant et en les familiarisant
-avec les différentes législations et procédures applicables qui ressortent de
-leur domaine de compétence.
-
-Section 4 : Procédure
+Le prononcé d'amende respectivement la décision peuvent être attaqués dans
+les 30 jours suivant la notification par voie d'opposition auprès du Service.
+3
+La procédure de première instance et la procédure de recours sont régies par
+la loi sur la procédure et la juridiction administratives.
 Art. 9
-Traitement des dossiers
+Autres sanctions et mesures administratives
 1
-Les inspecteurs de l’emploi transmettent les procès-verbaux au secrétariat de
-la Commission de surveillance.
+Les sanctions prononcées en application de l'article 13 LTN sont sujettes à
+recours auprès du Conseil d'Etat, conformément aux dispositions de la loi sur
+la procédure et la juridiction administratives.
 2
-Ils font foi jusqu’à preuve contraire.
+Sous réserve de la compétence du Service pour la répression des
+contraventions, la loi d'application du code pénal suisse et le code de
+procédure pénale du canton du Valais trouvent application en ce qui concerne
+la poursuite et le jugement d'infractions.
+3
+Par ailleurs, les autorités administratives et judiciaires compétentes
+appliquent les sanctions et mesures administratives découlant des domaines
+juridiques concernés. Elles appliquent dans ce cas les dispositions de
+procédure et de procédure de recours correspondantes.
 Art. 10
-Poursuite des infractions
+Droits de constatation
 1
-Le secrétariat transmet les dossiers aux instances compétentes dont relève la
-poursuite des infractions constatées.
+Les organisations qui ont pour tâche, en vertu de leurs statuts, de défendre les
+intérêts sociaux et économiques des travailleurs ou des employeurs ont qualité
+
+823.1
+-4pour agir en constatation d'une infraction à la Ldét.
 2
-Chaque instance applique les sanctions et mesures administratives selon les
-dispositions et la législation du domaine considéré, sans préjudice des
-poursuites judiciaires qui pourront être engagées.
+Lorsqu'un travailleur a quitté le territoire suisse suite à une violation du droit
+en matière d'étrangers, les organisations syndicales, dont le travailleur
+concerné est membre ont, en vertu de l'article 15 LTN, qualité pour agir en
+constatation des droits découlant du contrat de travail qu'un travailleur
+pourrait faire valoir à l'encontre de son employeur.
 3
-Les instances informent la Commission de surveillance de leurs décisions.
+Les actions en constatation de droit susmentionné relèvent selon la valeur
+litigieuse de la compétence, soit du Tribunal du travail, soit de la juridiction
+ordinaire. Selon la compétence, la procédure applicable est réglée par la loi
+cantonale sur le travail ou par le code de procédure civile.
+
+Section 4:
+
+Financement
+
 Art. 11
-Secret de fonction
-Les inspecteurs de l’emploi, les membres de la Commission de surveillance et
-autres bureaux institués dans le cadre de l’application du présent décret ainsi
-que leur personnel sont, sous réserve de leur devoir d’information et de coopération, tenus à la confidentialité.
-
-823.1
--4-
-
-Section 5 : Financement
+Frais
+1
+Le canton supporte les frais découlant du fonctionnement de la Commission
+tripartite. Le Conseil d'Etat fixe le montant des indemnités et des frais de
+déplacement pris en compte.
+2
+Le canton supporte les frais de l'Inspection de l'emploi dans la mesure où
+ceux-ci ne sont pas couverts par le produit des amendes et des frais de
+contrôle et par les subventions fédérales. Le Conseil d'Etat fixe le tarif pour
+les activités des personnes chargées des contrôles.
 Art. 12
-Frais de fonctionnement
+Indemnisation des partenaires sociaux
 1
-Les frais de fonctionnement sont pris en charge par les parties à la convention (art. 3, al. 3).
+Les partenaires sociaux parties à une convention collective de travail
+déclarée de force obligatoire ont droit à l'indemnisation des frais qu'entraîne
+pour eux l'application de la Ldét en sus de l'exécution habituelle de la
+convention collective de travail.
 2
-La participation financière de l’Etat se monte à deux tiers de ces frais.
-Art. 13
-Gestion
-1
-La commission de surveillance gère les moyens financiers nécessaires à
-l’organisation des contrôles et des mesures de prévention.
-2
-Les comptes sont soumis au contrôle de l’inspection cantonale des finances.
+L'indemnité est prise en charge par la Confédération s'il s'agit d'une
+déclaration de force obligatoire prononcée par la Confédération et par le
+canton du Valais s'il s'agit d'une déclaration de force obligatoire prononcée
+par le canton du Valais.
 3
-Un rapport de gestion est remis chaque année par la Commission de surveillance au Conseil d’Etat.
+Le montant et les modalités du droit à l'indemnité sont fixés respectivement
+par la Direction du travail du Seco, respectivement par le Conseil d'Etat du
+canton du Valais.
 
-Section 6 : Pénalité et dispositions finales
+Section 5:
+
+Dispositions transitoires et finales
+
+Art. 13
+Dispositions d'exécution et transitoires
+1
+Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la
+présente loi.
+2
+Il édicte également toutes les dispositions transitoires nécessaires,
+notamment celles concernant la reprise de l'équipement et des installations
+existantes.
 Art. 14
-Pénalité
-Quiconque aura, sans raisons valables, empêché les inspecteurs de l’emploi
-d’accomplir correctement leur mission en refusant notamment de donner des
-renseignements, de produire des documents ou en leur interdisant l’accès aux
-emplacements et locaux contrôlés est punissable d’une amende pouvant aller
-de 500 à 10 000 francs. Demeure réservée l’application de l’article 292 du
-Code pénal suisse.
-Art. 15
-Infractions commises dans une entreprise
-Le chef d’entreprise ou l’employeur, le mandant ou le représenté ainsi que
-l’organe d’une personne morale qui intentionnellement ne prend pas les dispositions nécessaires pour informer le subordonné, le mandataire ou le représentant de ses obligations envers les inspecteurs de l’emploi ou pour faire cesser
-l’empêchement répond personnellement de cette infraction.
-Art. 161
-Autorité compétente
-1
-Le Service de protection des travailleurs et des relations du travail est
-compétent pour l'instruction et le prononcé des amendes conformément à
-l'article 14.
-2
-La procédure applicable est celle prévue par la loi sur la procédure et la juridiction administratives.
-3
-Le produit des amendes (art. 14) est affecté à la caisse de l’Etat, lequel est
-chargé de son encaissement. Il est utilisé prioritairement pour la couverture
-des charges découlant de l'application du présent décret.
-Art. 171
-Dispositions finales
-1
-Le présent décret est soumis au référendum résolutoire.
-2
-Le Conseil d'Etat fixe immédiatement l'entrée en vigueur du présent décret
-qui deviendra caduc avec l'entrée en vigueur d'une loi sur le même objet, mais
-au plus tard le 31 décembre 2008.
+Abrogation
+Sont abrogées toutes les dispositions contraires à la présente loi, notamment:
 
 823.1
--5Ainsi adopté en deuxième lecture au Grand Conseil, à Sion, le 17 novembre
-1999.
-La présidente du Grand Conseil: Marie-Paule Zufferey-Ravaz
-Les secrétaires: Madeleine Mayor, Hans-Peter Constantin
-Intitulé et modification
-D concernant la lutte contre le travail au
-noir du 17 novembre 1999
+-5a) la loi d'application de la loi fédérale sur les travailleurs détachés du 6 mars
+2003;
+b) le décret concernant la lutte contre le travail au noir du 17 novembre 1999;
+c) le règlement sur la Commission tripartite cantonale du 7 avril 2004.
+Art. 15
+Entrée en vigueur
 1
-modification du 15 décembre 2004: n.t..: art.
-3, 4, 7, 16, 17
-a.: abrogé, n.: nouveau, n.t.: nouvelle teneur
+La présente loi, édictée en application du droit fédéral, n'est pas soumise au
+référendum facultatif.
+2
+Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
+Ainsi adopté en deuxième lecture en séance du Grand Conseil, à Sion, le 14
+mars 2007.
+Le président du Grand Conseil: Albert Bétrisey
+Le chef du Service parlementaire: Claude Bumann
+Les dispositions sur la Ldét entrent en vigueur le 1er avril 2007.
+Les dispositions sur la LTN entrent en vigueur le 1er janvier 2008.
 
-Publication
-
-Entrée
-en vigueur
-
-RO/VS 1999, 59
-
-1.1.2000
-
-BO No 2/2005
-
-1.1.2005
+Powered by TCPDF (www.tcpdf.org)
