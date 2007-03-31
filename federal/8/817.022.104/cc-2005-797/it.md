@@ -4,8 +4,8 @@ sr: "817.022.104"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/797"
 title: "Ordinanza del DFI del 23 novembre 2005 sugli alimenti speciali"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/797/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-797-20070101-it-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/797/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-797-20070401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sugli alimenti speciali
 
 817.022.104
 
-del 23 novembre 2005 (Stato 12 dicembre 2006)
+del 23 novembre 2005 (Stato 1° aprile 2007)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 4 capoverso 2, 26 capoversi 2 e 5, e 27 capoverso 3 dell’ordinanza
@@ -119,18 +119,21 @@ p.
 gli alimenti per persone con elevato fabbisogno nutritivo ed energetico
 (art. 20);
 
-q.
+q.2 gli alimenti dietetici a fini medici speciali (art. 20a);
+r.3
 
-gli alimenti contenenti estratto di malto (art. 21);
+gli alimenti contenenti estratti di malto (art. 21);
 
-r.
+s.4
 
 gli integratori alimentari (art. 22);
 
-s.
+t.5
 
-le bevande speciali contenenti caffeina (art. 23).
+il lievito alimentare (art. 22a);
 
+u.6 le microalghe (art. 22b);
+v.7 le bevande speciali contenenti caffeina (art. 23).
 Art. 3
 
 Requisiti
@@ -163,7 +166,29 @@ Caratterizzazione
 
 1 Oltre alle indicazioni secondo l’articolo 2 dell’ordinanza del DFI del 23 novembre
 
-20052 sulla caratterizzazione delle derrate alimentari (OCDerr) devono figurare:
+20058 sulla caratterizzazione delle derrate alimentari (OCDerr) devono figurare:
+2
+3
+4
+5
+6
+7
+8
+
+2
+
+Nuovo testo giusta il n. I dell'O del DFI del 16 mar. 2007 (RU 2007 1065).
+Nuovo testo giusta il n. I dell'O del DFI del 16 mar. 2007 (RU 2007 1065).
+Nuovo testo giusta il n. I dell'O del DFI del 16 mar. 2007 (RU 2007 1065).
+Introdotta dal n. I dell'O del DFI del 16 mar. 2007 (RU 2007 1065).
+Introdotta dal n. I dell'O del DFI del 16 mar. 2007 (RU 2007 1065).
+Introdotta dal n. I dell'O del DFI del 16 mar. 2007 (RU 2007 1065).
+RS 817.022.21
+
+817.022.104
+
+Alimenti speciali
+
 a.
 
 un cenno alle particolarità della composizione qualitativa e quantitativa
@@ -176,21 +201,7 @@ la dichiarazione del valore nutritivo secondo gli articoli 22–29 OCDerr.
 
 2 Oltre alle indicazioni secondo il capoverso 1, può figurare la menzione «10 g di
 
-carboidrati (compresi i polialcoli) sono contenuti in X g oppure ml».3
-
-2
-3
-
-2
-
-RS 817.022.21
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
-
-817.022.104
-
-Alimenti speciali
-
+carboidrati (compresi i polialcoli) sono contenuti in X g oppure ml».9
 3 Gli alimenti speciali possono essere caratterizzati con la menzione «dietetico». È
 
 fatta eccezione per gli alimenti per lattanti e gli alimenti di proseguimento nonché
@@ -227,7 +238,7 @@ al massimo di 2 g per 100 g di sostanza secca.
 
 2 Un alimento è considerato privo di lattosio, quando contiene meno dello 0,5 g di
 
-lattosio per 100 g o 100 ml di alimento pronto al consumo.4
+lattosio per 100 g o 100 ml di alimento pronto al consumo.10
 Art. 6
 
 Alimenti poveri di sodio o di sale da cucina e molto poveri di sodio o
@@ -237,6 +248,21 @@ di sale da cucina
 
 contiene più di 0,12 g di sodio o di sale da cucina per 100 g di alimento pronto al
 consumo.
+
+9
+10
+
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4919).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4919).
+
+3
+
+817.022.104
+
+Derrate alimentari e oggetti d'uso
+
 2 I condimenti in polvere, i condimenti e la senape da tavola sono considerati poveri
 
 di sodio o di sale da cucina quando il loro tenore di sodio o l’equivalente tenore di
@@ -249,21 +275,9 @@ pronto al consumo.
 
 poveri di sodio o di sale da cucina quando il loro tenore di sodio o l’equivalente
 tenore di sale da cucina non è superiore a 0,12 g per 100 g.
-
-4
-
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
-
-3
-
-817.022.104
-
-Derrate alimentari e oggetti d'uso
-
 5 Il tenore di sodio dell’alimento pronto al consumo deve essere indicato in grammi
 
-per 100 g o per 100 ml.5
+per 100 g o per 100 ml.11
 Art. 7
 
 Surrogati di sale commestibile, sale dietetico
@@ -293,9 +307,9 @@ non supera 1 g per 100 g di sostanza secca.
 
 2 Le paste alimentari povere di proteine possono, a differenza delle paste alimentari
 
-ai sensi dell’ordinanza del DFI del 23 novembre 20056 concernenti i cereali, le
+ai sensi dell’ordinanza del DFI del 23 novembre 200512 concernenti i cereali, le
 leguminose, le proteine vegetali e i loro derivati, contenere anche una percentuale
-variabile di amido o fecola.7
+variabile di amido o fecola.13
 Art. 9
 
 Alimenti privi di glutine
@@ -305,25 +319,13 @@ Alimenti privi di glutine
 glutine (frumento, segale, avena, orzo, ecc.) è stata sostituita con una materia prima
 per sua natura priva di glutine (mais, miglio, riso, patate, grano saraceno, soia, ecc.)
 oppure con una materia prima privata di glutine.
-2 Il contenuto di prolamina (gliadina) non deve superare 10 mg per 100 g di sostanza
-
-secca.
-3 Le paste alimentari prive di glutine possono, a differenza delle paste alimentari ai
-
-sensi dell’ordinanza del DFI del 23 novembre 20058 concernenti i cereali, le leguminose, le proteine vegetali e i loro derivati, essere fabbricate completamente o parzialmente con amido o fecola.9
-
-5
-6
-7
-8
-9
+11
+12
+13
 
 4
 
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
-RS 817.022.109
-Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4919).
 RS 817.022.109
 Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
@@ -333,10 +335,17 @@ Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 20
 
 Alimenti speciali
 
+2 Il contenuto di prolamina (gliadina) non deve superare 10 mg per 100 g di sostanza
+
+secca.
+3 Le paste alimentari prive di glutine possono, a differenza delle paste alimentari ai
+
+sensi dell’ordinanza del DFI del 23 novembre 200514 concernenti i cereali, le leguminose, le proteine vegetali e i loro derivati, essere fabbricate completamente o
+parzialmente con amido o fecola.15
 4
 
 Se le paste alimentari prive di glutine sono costituite prevalentemente da amido o
-fecola, ciò deve essere indicato nella denominazione specifica (ad es. pasta alimentare con amido).10
+fecola, ciò deve essere indicato nella denominazione specifica (ad es. pasta alimentare con amido).16
 
 Art. 10
 
@@ -368,7 +377,7 @@ Art. 11
 Alimenti a tenore ridotto di carboidrati
 
 Un alimento è considerato a tenore ridotto di carboidrati quando il tenore di carboidrati assimilabili (compresi i polialcoli) nel prodotto pronto al consumo è ridotto
-nella misura seguente rispetto all’alimento normale corrispondente:11
+nella misura seguente rispetto all’alimento normale corrispondente:17
 a.
 
 per il pane, i prodotti cotti al forno e quelli di biscotteria, nonché le paste
@@ -384,6 +393,25 @@ Alimenti privi di zucchero
 
 1 Un alimento è considerato privo di zucchero quando:
 
+14
+15
+16
+17
+
+RS 817.022.109
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4919).
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4919).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4919).
+
+5
+
+817.022.104
+
+Derrate alimentari e oggetti d'uso
+
 a.
 
 le sorte di zucchero, rispetto all’alimento normale corrispondente, sono state
@@ -397,21 +425,7 @@ a 1 g per 100 g di sostanza secca.
 2 Un’indicazione come «preserva i denti» o «amico dei denti» è ammessa solo
 
 quando la pertinente caratteristica è dimostrata mediante una perizia medico-dentaria.
-
-10
-11
-
-Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
-
-5
-
-817.022.104
 Art. 13
-
-Derrate alimentari e oggetti d'uso
 
 Alimenti adatti per diabetici
 
@@ -448,7 +462,7 @@ prodotto pronto al consumo è aumentato di almeno il 50 per cento rispetto all�
 2 Il tenore di proteine deve essere aumentato con almeno 10 g di proteine equivalenti
 
 dal punto di vista fisiologico-nutrizionale per 100 g di sostanza secca.
-Art. 1512
+Art. 1518
 
 Alimenti ricchi di fibre alimentari
 
@@ -465,6 +479,18 @@ nella razione giornaliera sono contenuti almeno 6 g di tali fibre alimentari.
 2 Per le bevande ricche di fibre alimentari è sufficiente un tenore di 6 g nella razione
 
 giornaliera.
+
+18
+
+6
+
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4919).
+
+817.022.104
+
+Alimenti speciali
+
 Art. 16
 
 Alimenti per un’alimentazione mirante al controllo del peso
@@ -477,17 +503,8 @@ sostituiscono completamente o parzialmente il fabbisogno alimentare quotidiano.
 
 due categorie:
 a.
-12
-
-6
 
 prodotti sostitutivi dell’intera razione giornaliera;
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
-
-817.022.104
-
-Alimenti speciali
 
 b.
 
@@ -509,7 +526,7 @@ b.
 per i prodotti sostitutivi di uno o più pasti: «pasto per un’alimentazione
 mirante al controllo del peso».
 
-6 In deroga all’articolo 29 OCDerr13, il valore energetico e il tenore di proteine,
+6 In deroga all’articolo 29 OCDerr19, il valore energetico e il tenore di proteine,
 
 carboidrati, lipidi e il tenore di ogni sale minerale e vitamina elencati nell’allegato 1
 vanno indicati in quantità specifica del prodotto pronto all’uso proposto per il consumo. Nel caso di prodotti sostitutivi di uno o più pasti, oltre all’indicazione del
@@ -517,6 +534,9 @@ tenore, l’indicazione relativa alle vitamine e ai sali minerali deve pure esse
 7 Oltre alle indicazioni specificate nell’articolo 4 capoverso 1, l’etichettatura dei
 
 prodotti in questione deve recare le menzioni seguenti:
+
+19
+
 a.
 
 se necessario, il modo d’uso corretto e una menzione sull’importanza della
@@ -545,6 +565,13 @@ e.
 per i prodotti sostitutivi di uno o più pasti, l’indicazione relativa al fatto che
 avranno l’effetto desiderato solo nell’ambito di una dieta ipocalorica e che,
 in tale ambito, vanno integrati con altri alimenti.
+RS 817.022.21
+
+7
+
+817.022.104
+
+Derrate alimentari e oggetti d'uso
 
 8 Sono vietati riferimenti a un lasso di tempo entro il quale ci si può attendere un
 
@@ -557,16 +584,6 @@ Alimenti per lattanti
 1 Gli alimenti per lattanti sono derrate alimentari destinate all’alimentazione speciale
 
 di lattanti sani (bambini di meno di 12 mesi) durante i primi da quattro a sei mesi di
-13
-
-RS 817.022.21
-
-7
-
-817.022.104
-
-Derrate alimentari e oggetti d'uso
-
 vita, che sono in grado di soddisfare da sole il fabbisogno nutritivo di tale categoria
 di persone.
 2 Agli alimenti per lattanti sono applicabili i seguenti requisiti:
@@ -614,10 +631,21 @@ b.
 per gli alimenti per lattanti non arricchiti con ferro, l’indicazione che il fabbisogno totale di ferro, nella somministrazione ai lattanti di oltre 4 mesi,
 deve essere coperto con altre fonti complementari;
 
-c.14 la quantità media di tutti i sali minerali e le vitamine dell’allegato 2 ed eventualmente di colina, inositolo, L-carnitina e taurina per 100 ml di preparazione pronta al consumo;
+c.20 la quantità media di tutti i sali minerali e le vitamine dell’allegato 2 ed eventualmente di colina, inositolo, L-carnitina e taurina per 100 ml di preparazione pronta al consumo;
 d.
 
+20
+
+8
+
 le istruzioni per la corretta preparazione dell’alimento, nonché un avvertimento sulle ripercussioni dannose alla salute di una preparazione inadeguata.
+
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4919).
+
+817.022.104
+
+Alimenti speciali
 
 5 Si può rinunciare all’indicazione della parte percentuale di vitamine e di sostanze
 
@@ -628,17 +656,6 @@ affermazioni pubblicitarie sulla particolare composizione di un alimento per lat
 unicamente nei casi contemplati dall’allegato 4 ed alle condizioni ivi fissate.
 7 L’imballaggio non deve recare né immagini né testi che idealizzano il prodotto; in
 particolare, non devono essere raffigurati bambini.
-
-14
-
-8
-
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
-
-817.022.104
-
-Alimenti speciali
 
 Art. 18
 
@@ -680,11 +697,22 @@ a.
 l’indicazione che l’alimento deve costituire solo parte di una nutrizione mista e che esso non deve venir usato in sostituzione del latte materno durante i
 primi quattro mesi di vita;
 
-b.15 la quantità media di ogni sale minerale e di ogni vitamina di cui all’allegato 5 ed eventualmente di colina, inositolo, L-carnitina e taurina per 100 ml di
+b.21 la quantità media di ogni sale minerale e di ogni vitamina di cui all’allegato 5 ed eventualmente di colina, inositolo, L-carnitina e taurina per 100 ml di
 preparato pronto al consumo;
 c.
 
+21
+
 le istruzioni per la corretta preparazione dell’alimento, nonché un avvertimento sulle ripercussioni dannose alla salute di una preparazione inadeguata.
+
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4919).
+
+9
+
+817.022.104
+
+Derrate alimentari e oggetti d'uso
 
 5 Oltre alle indicazioni relative al tenore in vitamine e sali minerali, possono figurare
 
@@ -699,17 +727,6 @@ di complemento per lattanti e bambini in tenera età
 
 per lattanti e bambini in tenera età sono alimenti che corrispondono alle particolari
 esigenze nutrizionali di lattanti e bambini sani in età compresa tra 4 mesi e 3 anni.
-15
-
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
-
-9
-
-817.022.104
-
-Derrate alimentari e oggetti d'uso
-
 2 Non è considerato pappa di complemento il latte destinato a lattanti e bambini in
 
 tenera età.
@@ -763,8 +780,14 @@ oligoelementi, valgono le quantità massime di cui all’allegato 10.
 laggio, l’etichetta o il prospetto allegato devono contenere le seguenti informazioni:
 a.
 
+10
+
 una menzione che indichi a partire da quale età è possibile usare il prodotto,
 tenuto conto della sua composizione, della costituzione o di altre caratteristiche particolari;
+
+817.022.104
+
+Alimenti speciali
 
 b.
 
@@ -786,13 +809,8 @@ quanto sia importante seguirle.
 8 Si può rinunciare all’indicazione della parte percentuale di vitamine e di sostanze
 
 minerali della dose giornaliera raccomandata.
-10
-
-817.022.104
-
-Alimenti speciali
-
 9 Le menzioni del tenore medio delle sostanze nutritive contenute nell’allegato 9
+
 sono permesse per ogni 100 g o 100 ml del prodotto in commercio e, se del caso, per
 ogni porzione del prodotto.
 10 Le menzioni di vitamine e sali minerali contenute nell’allegato 9, espresse in parte
@@ -840,19 +858,6 @@ importanti presenti nel sudore, come sodio, potassio, calcio o magnesio.
 animali o vegetali di alto valore biologico. Le miscele devono soddisfare i requisiti
 di cui all’allegato 11 numero II.
 6 I preparati combinati sono forme miste dei prodotti secondo i capoversi 3–5.
-7 L’ammissibilità degli additivi e le loro quantità massime sono disciplinate negli
-
-allegati 12, 13 e 14.
-8 Per rispondere ai bisogni fisiologico-nutrizionali specifici di determinati gruppi di
-
-popolazione, il tenore di vitamine nella razione giornaliera può ammontare fino al
-300 per cento del tenore secondo l’allegato 13. Per la vitamina A è permesso soltanto un iperdosaggio fino al 200 per cento, per la vitamina D fino al 150 per cento
-della dose giornaliera raccomandata.16
-
-16
-
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
 
 11
 
@@ -860,14 +865,21 @@ Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° 
 
 Derrate alimentari e oggetti d'uso
 
+7 L’ammissibilità degli additivi e le loro quantità massime sono disciplinate negli
+
+allegati 12, 13 e 14.
+8 Per rispondere ai bisogni fisiologico-nutrizionali specifici di determinati gruppi di
+
+popolazione, il tenore di vitamine nella razione giornaliera può ammontare fino al
+300 per cento del tenore secondo l’allegato 13. Per la vitamina A è permesso soltanto un iperdosaggio fino al 200 per cento, per la vitamina D fino al 150 per cento
+della dose giornaliera raccomandata.22
 9 Per la fabbricazione possono essere utilizzati soltanto i composti autorizzati delle
 
-sostanze nutritive, elencati nell’allegato 14.17
+sostanze nutritive, elencati nell’allegato 14.23
 10 L’Ufficio federale della sanità pubblica (UFSP) può autorizzare, su richiesta,
-
 ulteriori additivi. Esso verifica l’ineccepibilità per la salute, l’idoneità, la caratterizzazione e la pubblicità degli additivi in questione. L’articolo 6 capoversi 1 e 4 ODerr
-è applicabile per analogia.18
-11 La denominazione specifica è retta dall’articolo 3 capoverso 3 lettera a OCDerr19.
+è applicabile per analogia.24
+11 La denominazione specifica è retta dall’articolo 3 capoverso 3 lettera a OCDerr25.
 12 Oltre alle indicazioni di cui all’articolo 4 capoverso 1, gli alimenti per persone con
 
 un elevato fabbisogno nutritivo o energetico devono comprendere:
@@ -885,7 +897,7 @@ di conservabilità.
 15 Le bevande con un’osmolarità di 250–340 mOsmol per litro possono essere
 designate come isotoniche.
 
-Art. 20a20
+Art. 20a26
 
 Alimenti dietetici a fini medici speciali
 
@@ -895,23 +907,38 @@ alimenti dietetici destinati a fini medici speciali s’intendono alimenti che
 rispondono alle particolari esigenze nutrizionali delle persone seguenti:
 a.
 
+22
+23
+24
+25
+26
+
+12
+
 pazienti che presentano alterazioni, disturbi o disordini della capacità di
 assunzione, digestione, assorbimento, metabolismo o escrezione di alimenti
 comuni o di determinate sostanze nutritive ivi contenute (compresi i metaboliti);
 
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4919).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4919).
+Nuovo testo del per. 2 e 3 giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal
+1° gen. 2007 (RU 2006 4919).
+RS 817.022.21
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4919).
+
+Alimenti speciali
+
 b.
+
+817.022.104
 
 pazienti che hanno esigenze nutrizionali diverse dettate da motivi medici alle
 quali non è possibile rispondere con una modifica del normale regime alimentare, altri alimenti speciali o una combinazione di entrambi.
 
 2 Si distinguono in tre categorie:
-
-17
-18
-19
-20
-
-12
 
 a.
 
@@ -923,19 +950,7 @@ alimenti completi dal punto di vista nutrizionale con una formulazione di
 sostanze nutritive adattata specificatamente a una determinata malattia,
 disturbo o stato patologico che possono costituire l’unica fonte di nutrimento;
 
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
-Nuovo testo del per. 2 e 3 giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal
-1° gen. 2007 (RU 2006 4919).
-RS 817.022.21
-Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
-
-Alimenti speciali
-
 c.
-
-817.022.104
 
 alimenti incompleti dal punto di vista nutrizionale con una formulazione
 standard o adattata a una determinata malattia, disturbo o stato patologico
@@ -963,21 +978,25 @@ alimento dietetico destinato a fini medici speciali che non soddisfa i requisiti
 all’allegato 14a, necessita di un’autorizzazione dell’UFSP. Quest’ultimo ne verifica
 l’ineccepibilità per la salute, l’idoneità, la caratterizzazione e la pubblicità.
 7 La denominazione specifica è «alimento dietetico a fini medici speciali».
-8 Oltre alle indicazioni secondo l’articolo 2 dell’ordinanza del DFI del 23 novembre
-
-200521 sulla caratterizzazione e la pubblicità delle derrate alimentari (OCDerr) devono figurare:
-
-21
+8 Oltre alle indicazioni secondo l’articolo 2 dell’OCDerr 27 devono figurare:
 
 a.
+
+27
 
 l’indicazione del valore energetico disponibile, espresso in kJ e kcal, il tenore di proteine, carboidrati e lipidi, nonché l’indicazione del tenore medio di
 tutti i sali minerali e tutte le vitamine contenuti nel prodotto di cui
 all’allegato 14a, per 100 g o 100 ml di prodotto destinato alla vendita o, se
 del caso, per 100 g o 100 ml di prodotto pronto al consumo secondo le istruzioni del fabbricante; tale informazione può essere fornita anche per razione
 somministrata;
+RS 817.022.21
 
+13
+
+817.022.104
 b.
+
+Derrate alimentari e oggetti d'uso
 
 a scelta l’indicazione del tenore delle componenti di proteine, carboidrati e
 lipidi o di altre sostanze nutritive e dei relativi componenti, sempre che questa informazione sia necessaria per il corretto uso del prodotto, per 100 g o
@@ -994,19 +1013,8 @@ d.
 informazioni sull’origine e la natura delle proteine o degli idrolisati proteici
 presenti nel prodotto;
 
-RS 817.022.21
-
-13
-
-817.022.104
-
-Derrate alimentari e oggetti d'uso
-
-e.
-
-la menzione «per particolari esigenze nutrizionali in caso di...» completata
-dal nome della malattia, del disturbo o dello stato patologico ai quali il prodotto è destinato;
-
+e.28 la menzione «Indicato per il regime alimentare di…» completata dal nome
+della malattia, del disturbo o dello stato patologico ai quali il prodotto è destinato;
 f.
 
 se del caso, la menzione riguardante le precauzioni da prendere e le controindicazioni;
@@ -1057,27 +1065,25 @@ alla sostanza secca, e almeno 10 g di estratto di malto nella razione giornalier
 
 contengono latte e che devono essere mescolati con acqua, il tenore minimo di
 estratto di malto si riferisce alla sostanza secca senza i componenti del latte.
-4 Gli alimenti contenenti estratto di malto possono contenere le vitamine e i sali
-
-minerali menzionati nell’allegato 13 nelle quantità ivi descritte.
-5 Per la fabbricazione possono essere utilizzati soltanto i composti autorizzati delle
-
-sostanze nutritive, elencati nell’allegato 14.22
-6 Nel caso degli alimenti contenenti estratti di malto, la razione giornaliera deve
-
-essere indicata sull’imballaggio o sull’etichetta.
-
-22
+28
 
 14
 
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
+Nuovo testo giusta il n. I dell'O del DFI del 16 mar. 2007 (RU 2007 1065).
 
 817.022.104
 
 Alimenti speciali
 
+4 Gli alimenti contenenti estratto di malto possono contenere le vitamine e i sali
+
+minerali menzionati nell’allegato 13 nelle quantità ivi descritte.
+5 Per la fabbricazione possono essere utilizzati soltanto i composti autorizzati delle
+
+sostanze nutritive, elencati nell’allegato 14.29
+6 Nel caso degli alimenti contenenti estratti di malto, la razione giornaliera deve
+
+essere indicata sull’imballaggio o sull’etichetta.
 Art. 22
 
 Integratori alimentari
@@ -1088,7 +1094,7 @@ altre sostanze in forma concentrata e servono a integrare alimentiche già conte
 tali sostanze.
 2 Essi sono offerti al consumo in forme farmaceutiche quali capsule, pastiglie, liqui-
 
-di o polveri.23
+di o polveri.30
 3 Essi possono contenere soltanto le vitamine, i sali minerali e le altre sostanze
 
 menzionati nell’allegato 13.
@@ -1101,14 +1107,20 @@ aggiunti direttamente o provengano da ingredienti che li contengono naturalmente
 rispondere al fabbisogno fisiologico-nutrizionale specifico di determinati
 gruppi di popolazione, il tenore di vitamine nella razione giornaliera può raggiungere il 300 per cento di quanto indicato nell’allegato 13. Per la vitamina A è permesso
 soltanto un iperdosaggio fino al 200 per cento, per la vitamina D fino al 150 per
-cento della dose giornaliera raccomandata.24
+cento della dose giornaliera raccomandata.31
 
 6 Per la fabbricazione possono essere utilizzati soltanto i composti autorizzati delle
 
-sostanze nutritive, elencati nell’allegato 14.25
+sostanze nutritive, elencati nell’allegato 14.32
 7 Oltre alle indicazioni di cui all’articolo 4 capoverso 1, gli integratori alimentari
 
 devono presentare:
+
+29
+30
+31
+32
+
 a.
 
 una menzione secondo cui il prodotto in oggetto è un integratore alimentare,
@@ -1123,7 +1135,22 @@ c.
 negli integratori alimentari contenenti selenio, una menzione secondo cui la
 dose giornaliera raccomandata di 50 µg di selenio non deve essere superata.
 
-8 In deroga agli articoli 26 capoverso 4 e 29 capoverso 3 OCDerr26, per gli integrato-
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4919).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4919).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4919).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4919).
+
+15
+
+817.022.104
+
+Derrate alimentari e oggetti d'uso
+
+8 In deroga agli articoli 26 capoverso 4 e 29 capoverso 3 OCDerr33, per gli integrato-
 
 ri alimentari devono essere indicati, per una razione giornaliera, il valore energetico
 e il tenore di sostanze nutritive o componenti di sostanze nutritive, come pure le
@@ -1131,26 +1158,7 @@ percentuali della dose giornaliera raccomandata.
 9 Nella caratterizzazione si deve precisare il tenore di vitamine alla fine del termine
 
 di conservabilità.
-
-23
-24
-25
-26
-
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
-RS 817.022.21
-
-15
-
-817.022.104
-Art. 22a27
-
-Derrate alimentari e oggetti d'uso
+Art. 22a34
 
 Lievito alimentare
 
@@ -1174,7 +1182,7 @@ nutritive elencati nell’allegato 13 nelle quantità ivi indicate.
 
 Per la fabbricazione possono essere utilizzati soltanto i composti autorizzati delle
 sostanze nutritive, elencati nell’allegato 14.
-Art. 22b28
+Art. 22b35
 
 Microalghe
 
@@ -1192,6 +1200,22 @@ modo mirato con vitamine o sali minerali, devono essere caratterizzate di conseg
 5 Le microalghe possono contenere le vitamine, i sali minerali e altre sostanze nutri-
 
 tive elencati nell’allegato 13 nelle quantità ivi indicate.
+33
+34
+35
+
+16
+
+RS 817.022.21
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4919).
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4919).
+
+817.022.104
+
+Alimenti speciali
+
 6 Per la fabbricazione possono essere utilizzati soltanto i composti autorizzati delle
 
 sostanze nutritive, elencati nell’allegato 14.
@@ -1202,21 +1226,6 @@ Bevande speciali contenenti caffeina
 1 Le bevande speciali contenenti caffeina sono bevande analcoliche con le caratteri-
 
 stiche seguenti:
-
-27
-28
-
-16
-
-Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
-Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
-
-Alimenti speciali
-
-817.022.104
-
 a.
 
 presentano un valore energetico di almeno 190 kJ o di 45 kcal per 100 ml.
@@ -1255,7 +1264,7 @@ per 100 ml oppure la loro parte percentuale.
 
 5 Per quanto concerne le bevande speciali contenenti caffeina è permessa la deno-
 
-minazione specifica «energy drink».29
+minazione specifica «energy drink».36
 6 Nella caratterizzazione si deve precisare il tenore di vitamine alla fine del termine
 
 di conservabilità.
@@ -1266,11 +1275,7 @@ L’UFSP adegua regolarmente gli allegati della presente ordinanza allo stato at
 della scienza e della tecnica nonché al diritto dei più importanti partner commerciali
 della Svizzera.
 
-Sezione 4: Entrata in vigore
-Art. 25
-La presente ordinanza entra in vigore il 1° gennaio 2006.
-
-29
+36
 
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4919).
@@ -1281,11 +1286,15 @@ Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° 
 
 Derrate alimentari e oggetti d'uso
 
-Disposizione transitoria della modifica del 15 novembre 200630
+Sezione 4: Entrata in vigore
+Art. 25
+La presente ordinanza entra in vigore il 1° gennaio 2006.
+
+Disposizione transitoria della modifica del 15 novembre 200637
 Le derrate alimentari oggetto delle modifiche di cui alle cifre I e II possono essere
 importate, fabbricate e caratterizzate secondo il diritto previgente fino al 31 dicembre 2007. Possono essere consegnate ai consumatori fino a esaurimento delle scorte.
 
-30
+37
 
 18
 
@@ -1335,9 +1344,9 @@ Le prescrizioni al numero 21 si riferiscono a proteine il cui indice chimico
 corrisponde a quello delle seguenti proteine di riferimento della FAO/OMS
 (1985).
 
-31
+38
 
-Proteina di riferimento31
+Proteina di riferimento38
 
 g/100 g di proteina
 
@@ -1608,7 +1617,7 @@ necessaria a tale fine.
 26
 
 I tenori in aminoacidi delle proteine del latte materno sono i seguenti (in
-g/100g di proteina)32:
+g/100g di proteina)39:
 Arginina
 Cistina
 Istidina
@@ -1622,7 +1631,7 @@ Triptofano
 Tirosina
 Valina
 
-32
+39
 
 3,8
 1,3
@@ -1852,11 +1861,11 @@ Cloro (mg)
 Calcio (mg)
 Fosforo (mg)
 Magnesio (mg)
-Ferro (mg)33
+Ferro (mg)40
 Zinco (mg)
 Rame (μg)
 Iodio (μg)
-Selenio (μg)34
+Selenio (μg)41
 
 per 100 kcal
 
@@ -1927,8 +1936,8 @@ per 100 kJ
 Ferro (mg)
 Zinco (mg)
 
-33
-34
+40
+41
 
 26
 
@@ -1966,13 +1975,13 @@ Alimenti speciali
 Vitamine
 per 100 kJ
 
-Vitamina A (μg-ER)35
-Vitamina D (μg)36
+Vitamina A (μg-ER)42
+Vitamina D (μg)43
 
 Vitamina B1 (Tiamina) (μg)
 Vitamina B2 (Riboflavina)
 (μg)
-Niacina (mg-NE)37
+Niacina (mg-NE)44
 Acido pantotenico (μg)
 Vitamina B6 (μg)
 Biotina (μg)
@@ -1980,11 +1989,11 @@ Acido folico (μg)
 Vitamina B12 (μg)
 Vitamina C (mg)
 Vitamina K (μg)
-Vitamina E (mg-α-ET)38
+Vitamina E (mg-α-ET)45
 
 7
 
-40
+47
 
 almeno
 
@@ -2078,17 +2087,17 @@ adenosina-5’ monofosfato
 guanosina-5’ monofosfato
 inosina-5’ monofosfato
 
-35
-36
-37
-38
-39
+42
+43
+44
+45
+46
 
 per 100 kcal
 
-al massimo39
+al massimo46
 
-al massimo40
+al massimo47
 
 Mg/100 kJ
 
@@ -2353,7 +2362,7 @@ Inositolo
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 441
+Allegato 448
 (art. 17 cpv. 6)
 
 Criteri per la composizione di alimenti per lattanti
@@ -2393,7 +2402,7 @@ Il lattosio è l’unico glucide presente.
 
 Senza lattosio
 
-Assenza di lattosio42.
+Assenza di lattosio49.
 
 6.
 
@@ -2427,8 +2436,8 @@ dell’alimento per lattanti in almeno il
 confidenza 95 per cento) di lattanti ipersensibili alla proteina che compone
 l’idrolizzato.
 
-41
-42
+48
+49
 
 32
 
@@ -2490,7 +2499,7 @@ al massimo
 
 L’indice chimico delle proteine presenti non è inferiore all’80 per cento in
 massa di quello della proteina di riferimento (caseina o latte materno), i cui
-tenori in aminoacidi sono i seguenti (g/100g di proteina)43:
+tenori in aminoacidi sono i seguenti (g/100g di proteina)50:
 
 Arginina
 Cistina
@@ -2505,7 +2514,7 @@ Triptofano
 Tirosina
 Valina
 
-43
+50
 
 34
 
@@ -2765,15 +2774,15 @@ Vitamine
 per 100 kJ
 almeno
 
-Vitamina A (μg-ER)44
-Vitamina D (μg)45
+Vitamina A (μg-ER)51
+Vitamina D (μg)52
 
 Vitamina C (mg)
-Vitamina E (mg-α-ET)46
+Vitamina E (mg-α-ET)53
 
-44
-45
-46
+51
+52
+53
 
 per 100 kcal
 al massimo
@@ -2836,16 +2845,16 @@ adenosina-5’ monofosfato
 guanosina-5’ monofosfato
 inosina-5’ monofosfato
 
-47
-48
+54
+55
 
 38
 
 Derrate alimentari e oggetti d'uso
 
-al massimo47
+al massimo54
 
-al massimo48
+al massimo55
 
 (mg/100 kJ)
 
@@ -3282,7 +3291,7 @@ vitamina C del prodotto finito non deve essere inferiore a 6 mg/100 kJ
 
 Vitamina A
 Nel succo di verdura il tenore di vitamina A del prodotto finito non deve
-essere inferiore a 25 μg ER/100 kJ (100 μg ER/100 kcal)49. La vitamina A
+essere inferiore a 25 μg ER/100 kJ (100 μg ER/100 kcal)56. La vitamina A
 non può essere aggiunta ad altre pappe di complemento.
 
 53
@@ -3290,7 +3299,7 @@ non può essere aggiunta ad altre pappe di complemento.
 Vitamina D
 La vitamina D non può essere aggiunta ad altre pappe di complemento.
 
-49
+56
 
 ER = equivalente retinolo, tutti trans.
 
@@ -3609,7 +3618,7 @@ con la normale alimentazione.
 
 52
 
-50
+57
 
 Aumento delle prestazioni
 di corta durata in ambito
@@ -3684,7 +3693,7 @@ aumento di peso.
 
 Osservazioni
 
-Allegato 1250
+Allegato 1257
 (art. 20 cpv. 7 e 13)
 
 Non può essere
@@ -3786,7 +3795,7 @@ Osservazioni
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 1351
+Allegato 1358
 (art. 20 cpv. 7 e 8, 21 cpv. 4, 22 cpv. 3, 4 e 5, 22a cpv. 4 e 22b cpv. 5)
 
 Vitamine, sali minerali e altre sostanze nutritive
@@ -3860,15 +3869,15 @@ Cloro
 Altre sostanze nutritive
 Coenzima Q 10
 Isoflavoni
-51
+58
 
 54
 
 30 mg
 50 mg
 
-Nuovo testo giusta il n. II cpv. 2 dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen.
-2007 (RU 2006 4919).
+Nuovo testo giusta il n. II cpv. 2 dell’O del DFI del 15 nov. 2006, in vigore dal
+1° gen. 2007 (RU 2006 4919).
 
 817.022.104
 
@@ -3902,8 +3911,8 @@ EPA: acido eicosapentaenoico; DHA: acido docosaesaenoico
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 1452
-(art. 20 cpv. 7 e 9, 21 cpv. 5, 22 cpv. 6, 22a cpv. 5 e 22b cpv. 6)
+Allegato 1459
+(art. 20 cpv. 7 e 9, 20a cpv. 4, 21 cpv. 5, 22 cpv. 6, 22a cpv. 5 e 22b cpv. 6)
 
 Composti autorizzati delle sostanze nutritive
 Categoria 1: Vitamine
@@ -3934,12 +3943,12 @@ Niacina
 Acido nicotinico
 Nicotinamide
 
-52
+59
 
 56
 
-Nuovo testo giusta il n. II cpv. 2 dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen.
-2007 (RU 2006 4919).
+Nuovo testo giusta il n. II cpv. 2 dell’O del DFI del 15 nov. 2006 (RU 2006 4919).
+Aggiornato dal n. II dell'O del DFI del 16 mar. 2007 (RU 2007 1065).
 
 Alimenti speciali
 
@@ -4152,7 +4161,7 @@ DHA da olio di pesce od olio di alga
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 14a53
+Allegato 14a60
 (art. 20a)
 
 Composizione essenziale degli alimenti dietetici destinati a fini
@@ -4160,7 +4169,7 @@ medici speciali
 Le specificazioni riguardano i prodotti pronti per il consumo, commercializzati in
 quanto tali o ricostituiti secondo le istruzioni del fabbricante.
 
-53
+60
 
 62
 
