@@ -4,8 +4,8 @@ sr: "784.101.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029"
 title: "Ordinanza della Commissione federale delle comunicazioni del 17 novembre 1997 concernente la legge sulle telecomunicazioni"
 lang: "it"
-version: "2005-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20051201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20051201-it-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20070401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,32 +15,32 @@ concernente la legge sulle telecomunicazioni
 
 784.101.112
 
-del 17 novembre 1997 (Stato 22 novembre 2005)
+del 17 novembre 1997 (Stato 1° aprile 2007)
 
 La Commissione federale delle comunicazioni,
-visti gli articoli 5 capoverso 2 e 28 capoverso 4 della legge del 30 aprile 19971
-sulle telecomunicazioni (detta qui di seguito «legge»),
+visti gli articoli 11a capoverso 4, 24a capoverso 2 e 28 capoverso 4 della legge
+del 30 aprile 19971 sulle telecomunicazioni (LTC),2
 ordina:
 
 Sezione 1: Compiti delegati all’Ufficio federale
-Art. 1
-1 L’Ufficio federale delle comunicazioni (Ufficio federale) rilascia:
+Art. 13
+1 L’Ufficio federale delle comunicazioni (Ufficio federale) rilascia le concessioni di
+radiocomunicazione che:
 
 a.
 
-le concessioni per i servizi di telecomunicazione che non sono oggetto di una
-pubblica gara, ad eccezione delle concessioni previste dall’articolo 66 della
-legge;
+non sono oggetto di una pubblica gara;
 
 b.
 
-le concessioni di radiocomunicazione che non sono previste per la fornitura
-di servizi di telecomunicazione.
+hanno riservato almeno il 50 per cento della capacità trasmissiva disponibile
+alla diffusione di programmi radiotelevisivi con diritto d’accesso e almeno il
+75 per cento alla diffusione di programmi con e senza diritto d’accesso.
 
-2 Per quanto concerne le altre concessioni, l’Ufficio federale esamina le domande
-
-secondo le direttive della Commissione federale delle comunicazioni e trasmette a
-quest’ultima le sue proposte sul seguito da dare ad esse.
+2 Per quanto riguarda le altre concessioni di radiocomunicazione, l’Ufficio federale
+prepara le procedure di pubblica gara ed esamina le domande in base alle istruzioni
+della Commissione federale delle comunicazioni, sottoponendo a quest’ultima le
+proposte sul seguito da dare ad esse.
 
 Sezione 2: Portabilità dei numeri
 Art. 2
@@ -48,8 +48,27 @@ Art. 2
 Campo di applicazione
 
 Le disposizioni della presente sezione si applicano alla portabilità dei numeri di
-chiamata del piano di numerazione E. 1642, escluso il servizio di radiochiamata.
+chiamata del piano di numerazione E. 1644, escluso il servizio di radiochiamata.
+
+RU 1997 3029
+1
+RS 784.10
+2
+Nuovo testo giusta il n. I dell'O della Commissione federale delle comunicazioni del
+28 feb. 2007, in vigore dal 1° apr. 2007 (RU 2007 987).
+3
+Nuovo testo giusta il n. I dell'O della Commissione federale delle comunicazioni del
+28 feb. 2007, in vigore dal 1° apr. 2007 (RU 2007 987).
+4
+Raccomandazione dell’UIT-T. Può essere ottenuta presso l’Unione internazionale delle
+telecomunicazioni, Place des Nations, 1211 Ginevra.
+
+1
+
+784.101.112
 Art. 3
+
+Telecomunicazioni
 
 Portabilità tra fornitori di servizi di telecomunicazione
 
@@ -57,29 +76,15 @@ Portabilità tra fornitori di servizi di telecomunicazione
 
 di mantenere i loro numeri di chiamata, se essi vogliono cambiare fornitore di servizi
 all’interno della stessa categoria di servizi di telecomunicazione.
-
-RU 1997 3029
-1
-RS 784.10
-2
-Raccomandazione dell’UIT-T. Può essere ottenuta presso l’Unione internazionale delle
-telecomunicazioni, Place des Nations, 1211 Ginevra.
-
-1
-
-784.101.112
-
-Telecomunicazioni
-
 2 Sono considerati categorie di servizi:
 
 a.
 
 i servizi pubblici di telefonia vocale, esclusa la telefonia mobile;
 
-b.
+b.5
 
-la telefonia mobile, escluso il servizio Natel C;
+la telefonia mobile;
 
 c.
 
@@ -108,7 +113,7 @@ Costi
 portabilità dei numeri, si assumono i relativi costi.
 2 Essi possono esigere dal nuovo fornitore contributi finanziari a copertura dei costi
 
-amministrativi direttamente legati al trasferimento dei numeri.3 Le regole sull’interconnessione si applicano per analogia.
+amministrativi direttamente legati al trasferimento dei numeri.6 Le regole sull’interconnessione si applicano per analogia.
 3 La copertura dei costi derivanti dall’istradamento delle comunicazioni a destina-
 
 zione dei numeri trasferiti viene disciplinata dai fornitori di servizi di telecomunicazione nei loro contratti di interconnessione.
@@ -116,34 +121,32 @@ Art. 6
 
 Portabilità geografica
 
-1 I fornitori di servizi di telecomunicazione possono offrire ai loro utenti la possibi-
+1 I fornitori di servizi di telecomunicazione possono offrire ai loro utenti la possibili-
 
-lità di mantenere i loro numeri di chiamata, in caso di cambiamento dell’ubicazione
-del collegamento in un settore con lo stesso indicativo interurbano. Dopo l’introduzione di un piano di numerazione chiuso, questa possibilità è ampliata a tutta la
-Svizzera ad eccezione dei numeri telefonici con indicativo interurbano 01.4
-2 I fornitori di servizi di telecomunicazione regolano tra loro le questioni relative alla
+tà di mantenere il loro numero di chiamata, in caso di cambiamento dell’ubicazione
+del collegamento.7
 
-tariffazione e all’istradamento delle comunicazioni a destinazione dei numeri trasferiti geograficamente.5
-3
-4
 5
+6
+7
 
 2
 
+Nuovo testo giusta il n. I dell'O della Commissione federale delle comunicazioni del
+28 feb. 2007, in vigore dal 1° apr. 2007 (RU 2007 987).
 Nuovo testo giusta il n. I dell’O della Commissione federale delle comunicazioni del
 13 dic. 1999 (RU 1999 3588).
-Per. introdotto dal n. I dell’O della Commissione federale delle comunicazioni
-del 26 set. 2000, in vigore dal 1° nov. 2000 (RU 2000 2489).
-Abrogato dal n. I dell’O della Commissione federale delle comunicazioni del
-13 dic. 1999 (RU 1999 3588). Nuovo testo giusta il n. I dell’O della Commissione
-federale delle comunicazioni del 26 set. 2000, in vigore dal 1° nov. 2000
-(RU 2000 2489).
+Nuovo testo giusta il n. I dell'O della Commissione federale delle comunicazioni del
+28 feb. 2007, in vigore dal 1° apr. 2007 (RU 2007 987).
 
 O della Commissione concernente la LTC
 
-Art. 7
-
 784.101.112
+
+2 I fornitori di servizi di telecomunicazione regolano tra loro le questioni relative alla
+
+tariffazione e all’istradamento delle comunicazioni a destinazione dei numeri trasferiti geograficamente.8
+Art. 7
 
 Obblighi dei fornitori di servizi di telecomunicazione
 
@@ -163,7 +166,7 @@ dei numeri tra fornitori di servizi di telecomunicazione sono fissate nell’app
 
 Sezione 3:
 Libera scelta del fornitore di collegamenti nazionali e internazionali
-Art. 96
+Art. 99
 
 Principio
 
@@ -182,7 +185,24 @@ chiamata, il loro fornitore di collegamenti nazionali e internazionali.
 
 dei fornitori conformemente ai capoversi 1–3, tenendo conto degli sviluppi del
 mercato, della tecnica e dell’armonizzazione internazionale.
+
+8
+
+9
+
+Abrogato dal n. I dell’O della Commissione federale delle comunicazioni del
+13 dic. 1999 (RU 1999 3588). Nuovo testo giusta il n. I dell’O della Commissione
+federale delle comunicazioni del 26 set. 2000, in vigore dal 1° nov. 2000
+(RU 2000 2489).
+Nuovo testo giusta il n. I dell’O della Commissione federale delle comunicazioni
+dell’11 nov. 2005 (RU 2005 5029).
+
+3
+
+784.101.112
 Art. 10
+
+Telecomunicazioni
 
 Codici di selezione
 
@@ -195,18 +215,7 @@ nali che ne fanno richiesta fino a tre numeri brevi di cinque cifre per la loro 
 
 ra scelta del fornitore di collegamenti nazionali e internazionali, devono mettere in
 servizio i codici di selezione al più tardi entro 90 giorni dalla loro pubblicazione.
-
-6
-
-Nuovo testo giusta il n. I dell’O della Commissione federale delle comunicazioni
-dell’11 nov. 2005 (RU 2005 5029).
-
-3
-
-784.101.112
 Art. 11
-
-Telecomunicazioni
 
 Selezione non valida da parte dell’utilizzatore
 
@@ -224,68 +233,56 @@ Prescrizioni tecniche e amministrative
 Le modalità tecniche e amministrative necessarie alla realizzazione della libera
 scelta del fornitore di collegamenti nazionali e internazionali sono fissate nell’appendice 2.
 
+Sezione 3a:10
+Produzione e presentazione di informazioni contabili e finanziarie
+Art. 13a
+Il genere e la forma delle informazioni contabili e finanziarie che i fornitori di servizi di telecomunicazione che detengono una posizione dominante sul mercato devono
+presentare nell’ambito di una procedura di cui all’articolo 11a LTC sono definiti
+nell’appendice 3.
+
+10
+
+4
+
+Introdotta dal n. I dell'O della Commissione federale delle comunicazioni del
+28 feb. 2007, in vigore dal 1° apr. 2007 (RU 2007 987).
+
+O della Commissione concernente la LTC
+
+784.101.112
+
 Sezione 4: Disposizioni finali
-Art. 14
-
-Disposizioni transitorie
-
-1 I fornitori di servizi di telecomunicazione devono offrire la portabilità dei numeri
-
-ai sensi dell’articolo 3 al più tardi entro il 1° marzo 2000.7
-2 I fornitori di servizi di telecomunicazione devono offrire la libera scelta del forni-
-
-tore di collegamenti nazionali e internazionali secondo l’articolo 9:
-a.
-
-per ogni chiamata, non appena la presente ordinanza entra in vigore;
-
-b.8
-
-in modo prestabilito, per quanto concerne il servizio telefonico pubblico fisso, a partire dal 1° settembre 1998 per il 50 per cento dei loro utenti e a partire dal 1° gennaio 1999 per tutti i loro utenti, ad eccezione degli utenti della
-Swisscom collegati a un commutatore di tipo Alcatel S12, i quali dovranno
-disporre di questa funzione al più tardi entro il 1° aprile 1999.
-
-3 I fornitori di servizi di telecomunicazione, che hanno l’obbligo di assicurare la
-
-libera scelta dei fornitori di servizi secondo il capoverso 2 lettera b, devono informare entro il 31 marzo 1998 i fornitori di collegamenti nazionali e internazionali nonché l’Ufficio federale circa il loro piano di messa in servizio della libera scelta del
-fornitore di servizi. Tali informazioni contengono, per il primo giorno dei mesi di
-settembre a dicembre 1998, l’indicazione dei gruppi di utenti interessati.
+Art. 1411
 Art. 15
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1998.
-7
-8
 
-4
+11
 
-Nuovo testo giusta il n. I dell’O della Commissione federale delle comunicazioni del
-13 dic. 1999 (RU 1999 3588).
-Nuovo testo giusta il n. I dell’O della Commissione federale delle comunicazioni del
-9 nov. 1998, in vigore dal 1° gen. 1999 (RU 1998 3017).
-
-O della Commissione concernente la LTC
-
-784.101.112
-Appendici9
-
-Appendice 1: Prescrizioni tecniche e amministrative concernenti la portabilità dei
-numeri tra fornitori di servizi di telecomunicazione (6a edizione)
-Appendice 2: Prescrizioni tecniche e amministrative concernenti la libera scelta del
-fornitore di collegamenti nazionali e internazionali
-(5e edizione)
-
-9
-
-Il testo delle appendici 1 e 2, e le loro modificazioni, non sono pubblicati nella RU,
-né nella RS. Possono essere ottenuto presso l’Ufficio federale delle comunicazioni,
-rue de l’Avenir 44, casella postale, 2501 Bienne (vedi RU 2003 3244, 2005 5029).
+Abrogato dal dal n. I dell'O della Commissione federale delle comunicazioni del
+28 feb. 2007, con effetto dal 1° apr. 2007 (RU 2007 987).
 
 5
 
 784.101.112
 
+Telecomunicazioni
+
+Appendici12
+Appendice 1: Prescrizioni tecniche e amministrative concernenti la portabilità dei
+numeri tra fornitori di servizi di telecomunicazione (6a edizione)
+Appendice 2: Prescrizioni tecniche e amministrative concernenti la libera scelta del
+fornitore di collegamenti nazionali e internazionali (6a edizione)
+Appendice 3: Esigenze concernenti il genere e la forma delle informazioni
+contabili e finanziarie presentate dai fornitori di servizi di telecomunicazione che detengono una posizione dominante
+(1a edizione)
+
+12
+
 6
 
-Telecomunicazioni
+Le appendici non sono pubblicate nella RU. Possono essere ottenute presso l’Ufficio
+federale delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne oppure
+scaricate dal sito Internet www.ufcom.ch (vedi RU 2003 3244, 2005 5029, 2007 987).
