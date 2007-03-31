@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "890a"
 title: "Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/57970/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/57973/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10969"
 format: "pdf"
 ---
@@ -95,11 +95,11 @@ Hämikon, Hitzkirch, Hochdorf,
 Hohenrain, Inwil, Littau, Mosen,
 Müswangen, Rain, Retschwil,
 Römerswil, Rothenburg, Schongau,
-Sulz 7a
+Sulz 8
 bestehend aus den Gemeinden
 Adligenswil, Buchrain, Dierikon,
 Ebikon, Gisikon, Greppen, Honau,
-Horw, Kiens, Meggen,
+Horw, Kriens, Meggen,
 Meierskappel, Root, Udligenswil,
 Vitznau, Weggis 7
 bestehend aus den Gemeinden
@@ -113,7 +113,7 @@ Pfaffnau, Pfeffikon, Reiden,
 Rickenbach, Roggliswil, Schenkon,
 Schlierbach, Schötz, Sempach,
 Sursee, Triengen, Wauwil, Wikon,
-Winikon 7b
+Winikon 9
 bestehend aus den Gemeinden
 Alberswil, Altbüron, Buttisholz,
 Doppleschwand, Entlebuch,
@@ -124,14 +124,15 @@ Luthern, Malters, Marbach,
 Menznau, Ohmstal, Romoos,
 Ruswil, Schüpfheim,
 Schwarzenberg, Ufhusen,
-Werthenstein, Wolhusen, Willisau 7b
+Werthenstein, Wolhusen, Willisau,
+Zell 9
 
 Regionale Arbeitsvermittlungszentren
 
 Die regionalen Arbeitsvermittlungszentren sind Abteilungen der Dienststelle Wirtschaft und Arbeit.
 
 Die regionalen Arbeitsvermittlungszentren treffen in ihrem Zuständigkeitsbereich im Namen der
-Dienststelle Wirtschaft und Arbeit folgende Entscheide gemäss Artikel 85b AVIG: 8
+Dienststelle Wirtschaft und Arbeit folgende Entscheide gemäss Artikel 85b AVIG: 10
 2
 
 a.
@@ -171,7 +172,9 @@ um Pendlerkostenbeiträge und Beiträge an Wochenaufenthalter (Art. 68 Abs. 1 AV
 um vorübergehende Beschäftigung und Berufspraktika (Art. 72a AVIG).
 
 d. Sie treffen Anordnungen zur Erleichterung der Beratung und Kontrolle (Art. 25 der Verordnung über die
-obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 31. August 1983 9 [AVIV]). 8
+obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 31. August 1983 11 [AVIV]).
+10
+
 e. Sie sind zuständig für die monatliche Erhebung der Kontrolldaten gemäss Artikel 23 Absatz 1 AVIV
 und die Abmeldung der Versicherten von der Arbeitsvermittlung.
 §4
@@ -186,20 +189,20 @@ Tripartite Kommission
 
 Der Regierungsrat wählt die tripartite Kommission und ihre Präsidentin oder ihren Präsidenten auf die Dauer
 von vier Jahren und bezeichnet das Sekretariat.
-Zwischentitel 10
-§ 6 10
+Zwischentitel 12
+§ 6 12
 
 III. Schlussbestimmungen
 §7
 
 Aufhebung eines Erlasses
 
-Die Verordnung über die regionale Arbeitsvermittlung vom 2. Juli 1996 11 wird aufgehoben.
+Die Verordnung über die regionale Arbeitsvermittlung vom 2. Juli 1996 13 wird aufgehoben.
 §8
 
 Inkrafttreten
 
-Die Verordnung tritt vorbehältlich der Genehmigung des Bundes 12 am 1. Dezember 2002 in Kraft. Sie ist zu
+Die Verordnung tritt vorbehältlich der Genehmigung des Bundes 14 am 1. Dezember 2002 in Kraft. Sie ist zu
 veröffentlichen.
 
 Luzern, 5. November 2002
@@ -207,3 +210,101 @@ Luzern, 5. November 2002
 Im Namen des Regierungsrates
 Der Schultheiss: Ulrich Fässler
 Der Staatsschreiber: Viktor Baumeler
+
+* G 2002 548
+1 SRL Nr. 890
+2 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 250).
+3 SR 837.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+4 SRL Nr. 890
+5 SR 220
+6 Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
+Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde in den §§ 1 und 3 die Bezeichnung
+«Kantonales Arbeitsamt» durch «Dienststelle Wirtschaft und Arbeit» ersetzt.
+7 Fassung gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. April 2007 (G 2007 40).
+8 Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 404).
+9 Fassung gemäss Änderung vom 13. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 501).
+10 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 250).
+11 SR 837.02. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+12 Der Zwischentitel «II. Arbeitslosenhilfsfonds» und § 6 wurden durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G
+2004 250), aufgehoben.
+13 G 1996 157 (SRL Nr. 890a)
+14 Vom Bund genehmigt am 26. November 2002.
+
+Tabelle der Änderungen der Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds vom 5. November 2002 (G 2002 548)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+2.
+
+Änderung
+Änderung
+
+13. 1. 04
+23. 3. 04
+
+—
+—
+
+G 2004 15
+G 2004 250
+
+3.
+4.
+5.
+6.
+
+Änderung
+Änderung
+Änderung
+Änderung
+
+24. 8. 04
+13. 12. 05
+12. 12. 06
+16. 3. 07
+
+—
+—
+—
+K 2007 825
+
+G 2004 376
+G 2005 501
+G 2006 404
+G 2007 40
+
+§2
+Titel vor § 6; § 6
+§§ 1, 3
+§2
+§2
+§2
+§2
+
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+
+1
