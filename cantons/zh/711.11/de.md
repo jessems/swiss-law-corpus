@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "711.11"
 title: "Verordnung über den Gewässerschutz"
 lang: "de"
-version: "2006-03-01"
-source: "https://www.lexfind.ch/tolv/122381/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/122384/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22082"
 format: "pdf"
 ---
@@ -60,7 +60,7 @@ Bundesgesetzgebung über den Gewässerschutz8, im Einführungsgesetz zum Gewäss
 der Erlass organisatorischer und technischer Weisungen und Richtlinien,
 der Entscheid über die Pflicht zur Sicherheitsleistung,
 
-1. 4. 06 - 52
+1. 4. 07 - 56
 
 1
 
@@ -140,7 +140,7 @@ Massnahmen, Aufschüttungen und Abgrabungen an solchen,
 s. die Zustimmung zu Vorhaben, für die eine Subvention beantragt
 wird,
 
-1. 4. 06 - 52
+1. 4. 07 - 56
 
 3
 
@@ -216,7 +216,7 @@ Stellen sowie die naturwissenschaftliche Beratung in Fragen des
 Gewässerschutzes.
 § 7.18
 
-1. 4. 06 - 52
+1. 4. 07 - 56
 
 5
 
@@ -303,7 +303,7 @@ werden. Sie sind in geschlossenen Gruben zu sammeln und gemäss
 dem Gewässerschutzgesetz8 landwirtschaftlich so zu verwerten, dass
 öffentliche Interessen nicht beeinträchtigt werden.
 
-1. 4. 06 - 52
+1. 4. 07 - 56
 
 7
 
@@ -383,7 +383,7 @@ durchgeführt wird.
 2 Soll eine Anlage im Zusammenhang mit dem Neu- oder Umbau
 eines Gebäudes erstellt oder geändert werden, so erlischt die Bewilligung gleichzeitig mit der Baubewilligung.
 
-1. 4. 06 - 52
+1. 4. 07 - 56
 
 9
 
@@ -477,7 +477,7 @@ werden.
 – kein Tankkontrollheft vorliegt,
 – für das Auffüllen keine ausreichende Beleuchtung vorhanden ist,
 
-1. 4. 06 - 52
+1. 4. 07 - 56
 
 11
 
@@ -503,203 +503,53 @@ die folgenden Angaben einzutragen:
 – die Unterschrift des Überbringers des Lagergutes.
 
 IV. Schadendienste, insbesondere Öl-/Chemiewehr13
-Aufgabe
+§§ 34–49.20
 
-§ 34.13 Die Öl-/Chemiewehr hat bei Schadenereignissen Menschen,
-Tiere und Pflanzen sowie ihre Lebensräume und Lebensgrundlagen
-vor schädlichen Einwirkungen durch chemische Stoffe bestmöglich zu
-schützen.
+V. Subventionen17
+Grundsatz
 
-Organisation
-1. Stützpunkte
+§ 50.17 Gesuche um Subventionen an die Kosten der Erstellung
+von Anlagen zur Siedlungsentwässerung und Abwasserreinigung, an
+andere Massnahmen des Gewässerschutzes, wie Anschaffungen zur
+Bekämpfung von Gewässerverunreinigungen, Ausbildungskosten der
+mit der Siedlungswasserwirtschaft betrauten Personen und des gewässerschutzpolizeilichen Schadendienstes sind dem Amt für Abfall,
+Wasser, Energie und Luft einzureichen.
 
-§ 35.13 1 Als Öl-/Chemiewehrstützpunkte werden bezeichnet:
-a. Kantonaler Öl-/Chemiewehrstützpunkt und Rettungsdienst Flughafen Zürich
-b. Regionale Öl-/Chemiewehrstützpunkte für den Einsatz auf dem
-Lande und bei nicht schiffbaren Gewässern
-– Zürich, Berufsfeuerwehr
-– Winterthur, Berufsfeuerwehr
-– Uster
-– Kloten
-– Dietikon
-– Bülach
-– Affoltern a. A.
-– Horgen
-– Meilen
-– Hinwil
-– Dielsdorf
-– Weinland
-2 Das Amt für Abfall, Wasser, Energie und Luft17 und die Gebäudeversicherung bestimmen gemeinsam die Einsatzgebiete der Öl-/
-Chemiewehrstützpunkte.
+Anforderungen
+an Gesuche
+
+§ 51.17 1 Den Gesuchen sind die Beschreibung des Vorhabens mit
+einem Bericht samt den erforderlichen Berechnungen, das Terminprogramm, der Kostenvoranschlag, die für die Beurteilung des Vorhabens notwendigen Pläne und der Kreditbeschluss mit Angabe der
+Kostenträger beizulegen. Für UVP-pflichtige Anlagen sind überdies
+der Umweltverträglichkeitsbericht sowie der Prüfbericht und die
+Bewilligung im massgeblichen Verfahren beizufügen. Die Unterlagen
+sind im Doppel einzureichen.
+2 Für Ausbildungskurse ist das Kursprogramm im Doppel einzureichen.
+
 12
 
 Verordnung über den Gewässerschutz
 
 711.11
 
-§ 36.13 Die Kantonale Seepolizei und die Seepolizei der Stadt 2. Seepolizei
-Zürich erfüllen die Öl-/Chemiewehraufgaben auf den schiffbaren
-Gewässern.
-§ 37.13 Die Gemeinden rüsten ihre Feuerwehr für Öl-/Chemie- 3. Gemeinden
-wehreinsätze aus. Art und Umfang der Ausrüstung der Öl-/Chemiewehr werden gemeinsam durch das Amt für Abfall, Wasser, Energie
-und Luft17 und die Gebäudeversicherung festgelegt. In den Einsatzakten der Feuerwehr müssen insbesondere Kanalisationsübersichtspläne enthalten sein, welche jährlich nachzuführen sind.
-§ 38.13 1 Grössere öffentliche oder private Betriebe, bei denen ein 4. Betriebserhöhtes Risiko eines Chemieschadenereignisses besteht, organisieren feuerwehren;
-eine Betriebsfeuerwehr und rüsten diese mit chemiewehrtauglichem, Verkehrsanlagen
-betriebsspezifischem Material aus. Die Gebäudeversicherung bestimmt
-diese Betriebe.
-2 Für Autobahnen und andere Verkehrsanlagen können das Amt
-für Abfall, Wasser, Energie und Luft17 und die Gebäudeversicherung
-im Einvernehmen mit den zuständigen Gemeindebehörden sowie den
-Betriebsleitungen besondere Regelungen zur Bekämpfung von Öl-/
-Chemieschadenereignissen treffen.
-§ 39.13 Bei jedem Einsatz eines Öl-/Chemiewehrstützpunktes ist 5. Chemiezur Beratung des Schadenplatzkommandanten ein Chemiefachberater fachberater
-beizuziehen. Dieser wird vom Wissenschaftlichen Dienst der Stadtpolizei zur Verfügung gestellt. Der Schadenplatzkommandant kann
-weitere, durch die Gebäudeversicherung bestimmte, Chemiefachberater
-beiziehen.
-§ 40.13 Je nach Art der Gewässerverunreinigung oder bei Bedarf 6. Beizug
-können weitere Stellen der kantonalen Verwaltung, der Gemeinden weiterer Stellen
-sowie nötigenfalls private Unternehmungen zugezogen werden. Mit
-privaten Unternehmungen können Verträge über die Bereitstellung
-von Mannschaften, Maschinen, Transportfahrzeugen und Material für
-den jederzeitigen Ölwehreinsatz abgeschlossen werden.
-§ 41.13 1 Die Gebäudeversicherung und das Amt für Abfall, Wasser, Ausbildung
-Energie und Luft17 regeln gemeinsam die Ausbildung der Öl-/Chemiewehr.
-2 Die Feuerwehren sind verpflichtet, jährlich mindestens eine zusätzliche Übung in Öl-/Chemiewehr durchzuführen. Die Übungen können
-durch die Gebäudeversicherung und das Amt für Abfall, Wasser,
-Energie und Luft17 inspiziert werden.
-
-1. 4. 06 - 52
-
-13
-
-711.11
-
-Verordnung über den Gewässerschutz
-
-Vorgehen
-im Schadensfall
-1. Meldepflicht
-und Sofortmassnahmen
-
-§ 42.13 1 Wer Ereignisse beobachtet, die Gefährdungen und Verunreinigungen ober- oder unterirdischer Gewässer durch wassergefährdende Stoffe bewirken könnten, ist zu einer unverzüglichen
-Meldung an die Feuerwehr oder die Polizei verpflichtet.
-2 Der Verursacher ist verpflichtet, ohne Verzug alle zur Vermeidung,
-Eindämmung oder Behebung eines Schadens erforderlichen und
-zumutbaren Massnahmen zu treffen.
-
-2. Alarmierung
-und Aufgebote
-
-§ 43.13 Die Polizei bietet je nach Ereignis direkt oder auf Anforderung des Schadenplatzkommandanten die Sanität, den Chemiefachberater, das Amt für Abfall, Wasser, Energie und Luft17, das Kantonale
-Laboratorium und die Gemeindebehörden auf. Die Einzelheiten werden
-in einem Alarmplan geregelt.
-
-3. Interkantonale Hilfe
-
-§ 44.13 Interkantonale und internationale Vereinbarungen über die
-gegenseitige Hilfe bei Öl-/Chemieschadenereignissen bleiben vorbehalten.
-
-4. Schadenplatzkommando
-
-§ 45.13 Die Kommandoverhältnisse am Schadenplatz werden durch
-die Verordnung über die Feuerwehr geregelt.
-
-5. Sanierung
-
-§ 46.13 Die Sanierungsmassnahmen nach Öl-/Chemieschadenereignissen werden durch das Amt für Abfall, Wasser, Energie und Luft17
-angeordnet und geleitet. In den Städten Zürich und Winterthur werden
-diese Aufgaben in der Regel von den städtischen Gewässerschutzfachstellen durchgeführt. Bei schwer wiegenden Schadenereignissen obliegt
-die Entscheidungsbefugnis für Sanierungsmassnahmen dem Amt für
-Abfall, Wasser, Energie und Luft17.
-
-Kostentragung
-
-§ 47.13 Für die Kosten von Massnahmen zur Verhinderung oder
-Sanierung von Schäden hat der Pflichtige nach den Bestimmungen des
-Bundes und des Kantons aufzukommen.
-Vorbehalten bleibt die Haftung für Schädigung von Gewässern aus
-anderen öffentlichrechtlichen Vorschriften oder aus dem Zivilrecht.
-
-Massgebliche
-Kosten
-
-§ 48.13 1 Als massgebliche Kosten gelten sämtliche Aufwendungen für den Öl-/Chemiewehreinsatz und die nachfolgenden Sanierungsarbeiten, namentlich für
-– den Einsatz der Mannschaft,
-– den Einsatz der zuständigen Beamten,
-– Verbrauchsmaterial,
-– den Einsatz und die Instandstellung des Materials,
-– einen angemessenen Anteil an den Unterhalt und an die Amortisation des Materials und der übrigen für die Öl-/Chemiewehr
-erforderlichen Einrichtungen,
-14
-
-Verordnung über den Gewässerschutz
-
-711.11
-
-–
-
-Entschädigungsansprüche bei notwendigen Eingriffen in fremdes
-Eigentum,
-– beigezogene Unternehmungen und Hilfskräfte.
-2 Das Amt für Abfall, Wasser, Energie und Luft17 und die Gebäudeversicherung erlassen einen Tarif über die zu verrechnenden Kosten.
-§ 49.13 Das Amt für Abfall, Wasser, Energie und Luft17 und die Schadenkataster
-Gewässerschutzfachstellen der Städte Zürich und Winterthur führen
-für ihr Einsatzgebiet einen Schadenkataster im Sinne von Art. 43
-VWF9. Die Baudirektion erlässt die für eine einheitliche Erstellung
-dieses Katasters notwendigen Weisungen. Die Gewässerschutzfachstellen der Städte Zürich und Winterthur liefern dem Amt für Abfall,
-Wasser, Energie und Luft17 jeweils auf Jahresende die für die Schadenstatistik notwendigen Angaben.
-
-V. Subventionen17
-§ 50.17 Gesuche um Subventionen an die Kosten der Erstellung Grundsatz
-von Anlagen zur Siedlungsentwässerung und Abwasserreinigung, an
-andere Massnahmen des Gewässerschutzes, wie Anschaffungen zur
-Bekämpfung von Gewässerverunreinigungen, Ausbildungskosten der
-mit der Siedlungswasserwirtschaft betrauten Personen und des gewässerschutzpolizeilichen Schadendienstes sind dem Amt für Abfall,
-Wasser, Energie und Luft einzureichen.
-§ 51.17 1 Den Gesuchen sind die Beschreibung des Vorhabens mit Anforderungen
-einem Bericht samt den erforderlichen Berechnungen, das Termin- an Gesuche
-programm, der Kostenvoranschlag, die für die Beurteilung des Vorhabens notwendigen Pläne und der Kreditbeschluss mit Angabe der
-Kostenträger beizulegen. Für UVP-pflichtige Anlagen sind überdies
-der Umweltverträglichkeitsbericht sowie der Prüfbericht und die
-Bewilligung im massgeblichen Verfahren beizufügen. Die Unterlagen
-sind im Doppel einzureichen.
-2 Für Ausbildungskurse ist das Kursprogramm im Doppel einzureichen.
 3 Auf Subventionsgesuche für Anlagen zur Siedlungsentwässerung
 und Abwasserreinigung wird nur eingetreten, wenn ein aktueller genereller Entwässerungsplan vorliegt.
 
-1. 4. 06 - 52
-
-15
-
-711.11
-
-Verordnung über den Gewässerschutz
-
-Einreichung
-der Gesuche
-
-§ 52.17 1 Mit den Bauarbeiten und den anderen Massnahmen darf
-erst begonnen werden, wenn die Subvention zugesichert ist. Nachträglich gestellte Gesuche werden in der Regel abgelehnt.
+§ 52.17 1 Mit den Bauarbeiten und den anderen Massnahmen darf Einreichung
+erst begonnen werden, wenn die Subvention zugesichert ist. Nachträg- der Gesuche
+lich gestellte Gesuche werden in der Regel abgelehnt.
 2 Das Amt für Abfall, Wasser, Energie und Luft kann einem vorzeitigen Baubeginn oder einer vorzeitigen Anschaffung beim Vorliegen
 wichtiger Gründe ausnahmsweise zustimmen.
-
-Prüfung
-der Gesuche
-
-§ 53.17 1 Das Amt für Abfall, Wasser, Energie und Luft prüft die
-Eingaben auf Bedürfnis, Zweckmässigkeit und Wirtschaftlichkeit. Es
+§ 53.17 1 Das Amt für Abfall, Wasser, Energie und Luft prüft die Prüfung
+Eingaben auf Bedürfnis, Zweckmässigkeit und Wirtschaftlichkeit. Es der Gesuche
 stellt insbesondere fest, ob die geplante Anlage oder die anderen
 Massnahmen den in kantonalen Richtplänen, Planungskonzepten und
 Normalien festgelegten Grundsätzen entsprechen. Es veranlasst die
 nötigen Änderungen und Ergänzungen.
 2 Bei der Zusicherung wird in der Regel die voraussichtliche Höhe
 der Subvention bekannt gegeben.
-
-Öffentliches
-Interesse
-
-§ 54.17 Ein gewichtiges öffentliches Interesse im Sinne von § 46
-des Einführungsgesetzes zum Gewässerschutz5 liegt insbesondere dann
+§ 54.17 Ein gewichtiges öffentliches Interesse im Sinne von § 46 Öffentliches
+des Einführungsgesetzes zum Gewässerschutz5 liegt insbesondere dann Interesse
 vor, wenn
 a. hochrangige Rechtsgüter, wie öffentliche Gesundheit, Entsorgungssicherheit oder Umweltqualität gefährdet sind,
 b. aus politischen oder finanziellen Gründen keine Trägerschaft für
@@ -709,72 +559,53 @@ aufdrängt,
 d. die Gebühren im Vergleich mit anderen Gemeinden unverhältnismässig hoch ausfallen würden.
 § 55.18
 § 56.19
+§ 57.17 An die Kosten der Förderung der beruflichen Aus- und Aus- und
+Weiterbildung der mit der Siedlungswasserwirtschaft betrauten Perso- Weiterbildung
+nen können Subventionen bis zu 75% der beitragsberechtigten Ausgaben gewährt werden.
 
-Aus- und
-Weiterbildung
+1. 4. 07 - 56
 
-§ 57.17 An die Kosten der Förderung der beruflichen Aus- und
-Weiterbildung der mit der Siedlungswasserwirtschaft betrauten Personen können Subventionen bis zu 75% der beitragsberechtigten Ausgaben gewährt werden.
-§§ 58–60.18
-
-16
+13
 
 711.11
 
 Verordnung über den Gewässerschutz
 
-§ 61.17 Die Subventionen an die Gemeinden für die Öl- und Subventionsansätze für ÖlChemiewehr werden wie folgt bemessen:
-Finanzkraftindex
+§§ 58–60.18
+§ 61.20
+Beitragsbegrenzung
 
-Anschaffungen
-(bis zu)
-
-und ChemieBauten wehr
-(bis zu)
-
-Bis 108
-109–112
-113–116
-117–120
-121 und mehr
-
-75%
-70%
-65%
-60%
-55%
-
-25%
-20%
-15%
-10%
-5%
-
-§ 62.17 Übersteigt die Subvention zusammen mit weiteren Staats- Beitragsbeiträgen, die auf Grund von kantonalen Gesetzen oder Verordnun- begrenzung
-gen beansprucht werden können, 75% der anrechenbaren Kosten, so
+§ 62.17 Übersteigt die Subvention zusammen mit weiteren Staatsbeiträgen, die auf Grund von kantonalen Gesetzen oder Verordnungen beansprucht werden können, 75% der anrechenbaren Kosten, so
 wird sie entsprechend herabgesetzt.
 §§ 63–66.18
 § 67.14
 
 VI. Schlussbestimmungen
-§ 68. Übertretungen dieser Verordnung sowie der gestützt darauf Zuwidererlassenen Ausführungsvorschriften und Verfügungen werden nach den handlungen
+Zuwiderhandlungen
+
+§ 68. Übertretungen dieser Verordnung sowie der gestützt darauf
+erlassenen Ausführungsvorschriften und Verfügungen werden nach den
 Vorschriften des Einführungsgesetzes zum Gewässerschutzgesetz5 bestraft. Die Strafbestimmungen des Gewässerschutzgesetzes8, des Schweizerischen Strafgesetzbuches6 und des Einführungsgesetzes zum Gewässerschutzgesetz5 bleiben vorbehalten.
-§ 69.17 Für Bewilligungen und Kontrollen auf Grund dieser Ver- Gebühren
-ordnung werden Staatsgebühren nach Massgabe der Gebührenordnung zum Vollzug des Umweltrechts vom 3. November 19934 und
+
+Gebühren
+
+§ 69.17 Für Bewilligungen und Kontrollen auf Grund dieser Verordnung werden Staatsgebühren nach Massgabe der Gebührenordnung zum Vollzug des Umweltrechts vom 3. November 19934 und
 Schreibgebühren nach Massgabe der Gebührenordnung für die Verwaltungsbehörden vom 30. Juni 19663 bzw. der Verordnung über die
 Gebühren der Gemeindebehörden vom 8. Dezember 19662 erhoben.
-§ 70. Diese Verordnung tritt nach ihrer Veröffentlichung im Inkrafttreten
+
+Inkrafttreten
+
+§ 70. Diese Verordnung tritt nach ihrer Veröffentlichung im
 Amtsblatt und nach der Genehmigung durch den Bundesrat11 auf den
 vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft10. Auf den
 gleichen Zeitpunkt werden die Verordnung über Tankanlagen und Gebindelager vom 15. Oktober 1970, die Verordnung über die Organisation und die Obliegenheiten auf dem Gebiete des Gewässerschutzes
 vom 6. Juni 1968 und die Verordnung über Abwasser- und Kehrichtaufbereitungsanlagen vom 26. September 1968 aufgehoben.
-1. 4. 06 - 52
 
-17
-
-711.11
+14
 
 Verordnung über den Gewässerschutz
+
+711.11
 
 Anhang18
 
@@ -805,6 +636,10 @@ LS 681.
 2005.
 19 Aufgehoben durch RRB vom 1. Februar 2006 (OS 61, 66). In Kraft seit 1. März
 2006.
+20 Aufgehoben durch RRB vom 28. Februar 2007 (OS 62, 85; ABl 2007, 380). In
+Kraft seit 1. April 2007.
 2
 
-18
+1. 4. 07 - 56
+
+15
