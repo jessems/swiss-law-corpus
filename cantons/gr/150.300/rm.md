@@ -3,362 +3,370 @@ jurisdiction: "GR"
 number: "150.300"
 title: "Verordnung über die Nationalratswahlen"
 lang: "rm"
-version: "1994-11-15"
-source: "https://www.lexfind.ch/tolv/50355/rm"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/50371/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9517"
 format: "pdf"
 ---
 
-150.300 Ordinaziun davart las elecziuns dal cussegl naziunal
-sa basond sin l'art. 8 al 2 da la lescha davart il diever dals dretgs politics en il chantun Grischun 1
-relaschada da la regenza ils 18 da december 1978 2
+150.300
+
+Ordinaziun davart las elecziuns dal cussegl naziunal
+sa basond sin l'art. 8 al 2 da la lescha davart il diever dals dretgs politics
+en il chantun Grischun 1)
+relaschada da la regenza ils 18 da december 1978 2)
+
 I.
 
 Organs
 
-Art.
+Art. 1 3)
+La chanzlia chantunala è il biro electoral chantunal en il senn da l'artitgel Biro electoral
+chantunal
+7a da l'ordinaziun dal cussegl federal davart ils dretgs politics 4).
+a) chanzlia
+chantunala
+
+Art. 2 5)
+1
+La chanzlia chantunala ha l'incumbensa d'exequir e da survegliar las b) incumbensas
+elecziuns dal cussegl naziunal.
+2 6)
+Ella relascha en spezial las communicaziuns necessarias en il fegl uffizial dal chantun ed a la chanzlia federala, prenda encunter las propostas
+electoralas e repassa questas en il senn dals artitgels 21 ss. da la lescha federala davart ils dretgs politics 7), exequescha l'instrucziun da las vischnancas, trametta tut ils documents electorals a las vischnancas, organisescha la communicaziun dals resultats da las elecziuns e la respediziun da
+las actas electoralas da las vischnancas la dumengia d'elecziun, controlla
+ils resultats communals da las elecziuns e cumpilescha il resultat chantunal da las elecziuns.
+3
+La chanzlia chantunala fa ina instrucziun electorala cun ils exempels ils
+pli impurtants per mauns da las vischnancas.
+
+1) ussa art. 1 al. 2 en cumbinaziun cun l'art. 104 da la lescha davart ils dretgs poli-
+
+tics en il chantun Grischun (LDP), DG 150.100
+2) approvada dal cussegl federal ils 7 da favrer 1979
+3) versiun tenor CR dals 20 da favrer 2007; approvada da la chanzlia federala ils
+
+20 da mars 2007; entrada en vigur il 1. d'avrigl 2007
+4) CS 161.11
+5) versiun tenor CR dals 18 d'october 1994; approvada da la chanzlia federala ils 7
+
+da november 1994; entrada en vigur ils 15 da november 1994
+6) versiun tenor CR dals 20 da favrer 2007; approvada da la chanzlia federala ils
+
+20 da mars 2007; entrada en vigur il 1. d'avrigl 2007
+7) CS 161.1
+
+1-7-2008
 
 1
 
-Biro electoral chantunal
-a) chanzlia chantunala
+150.300
 
-La chanzlia chantunala è il biro electoral chantunal en il senn da l'artitgel 7 da l'ordinaziun dal cussegl federal davart ils
-dretgs politics. 3
-Art.
+c) forzas
+auxiliaras
 
-2 4
-
-b) incumbensas
-
-1 La chanzlia chantunala ha l'incumbensa d'exequir e survegliar las elecziuns dal cussegl naziunal.
-2 Ella relascha en spezial las communicaziuns necessarias en il fegl uffizial dal chantun ed a la chanzlia federala, prenda
-
-encunter las propostas electoralas e repassa questas en il senn da l'artitgel 21 ss. da la lescha federala davart ils dretgs
-politics 5 , exequescha l'instrucziun da las vischnancas, trametta tut ils documents electorals e formulars da dumbraziun
-a las vischnancas, organisescha la communicaziun telefonica dals resultats da las elecziuns e la respediziun da las
-actas electoralas da las vischnancas la dumengia d'elecziun, controlla ils resultats communals da las elecziuns e
-cumpilescha il resultat chantunal da las elecziuns.
-3 La chanzlia chantunala fa ina instrucziun electorala cun ils exempels ils pli impurtants per mauns da las vischnancas.
-
-Art.
-
-3
-
-c) forzas auxiliaras
-
-1 Per accumplir questas incumbensas stat a disposiziun al chancelier en emprima lingia il persunal da la chanzlia
-
-chantunala.
-2 El è autorisà d'engaschar forzas auxiliaras or da las partiziuns da l'administraziun per las lavurs da controlla e la
-
-cumpilaziun dal resultat chantunal da las elecziuns. Per la respediziun da las actas electoralas da las vischnancas la
-dumengia d'elecziun po el far diever dals servetschs da la polizia chantunala.
-3 La regenza regla l'indemnisaziun resp. la cumpensaziun da las sururas dal persunal da la chanzlia chantunala e da las
-
-forzas auxiliaras en connex cun las elecziuns dal cussegl naziunal.
-Art.
-
-4
-
-Biro electoral communal
+Biro electoral
+communal
 a) cumposiziun
-
-Avant mintga elecziun dal cussegl naziunal installescha mintga suprastanza communala ad ura in biro electoral. Il
-dumber da commembers da quest correspunda a la grondezza da la vischnanca e garantescha ina lavur da dumbraziun
-e da controlla exacta e speditiva.
-Art.
-
-5
 
 b) direcziun
 
-1 La suprastanza communala u il biro electoral communal fixescha in president, in vicepresident ed in actuar.
-2 Quests furman la suprastanza dal biro electoral che maina la lavur da dumbraziun e da controlla, che piglia las
+c) suprastanza
+communala sco
+biro electoral
 
-decisiuns necessarias e ch’è responsabla ch'ils resultats da la vischnanca vegnian communitgads a temp e che las actas
-communalas vegnian respedidas en urden.
-3 Il president e l’actuar suttascrivan ils formulars ed ils protocols.
+2
 
-Art.
+Ordinaziun davart las elecziuns dal cussegl naziunal
 
-6
+Art. 3
+1
+Per ademplir questas incumbensas stat a disposiziun a la chanceliera u al
+chancelier en emprima lingia il persunal da la chanzlia chantunala.
+2
+Ella u el è autorisà d'engaschar forzas auxiliaras or da las partiziuns da
+l'administraziun per las lavurs da controlla e per la cumpilaziun dal resultat chantunal da las elecziuns. Per la consegna da las actas electoralas da
+las vischnancas la dumengia d'elecziun po ella u el far diever dals servetschs da la polizia chantunala.
+3
+La regenza regla l'indemnisaziun respectivamain la cumpensaziun da las
+sururas dal persunal da la chanzlia chantunala e da las forzas auxiliaras en
+connex cun las elecziuns dal cussegl naziunal.
+Art. 4
+Avant mintga elecziun dal cussegl naziunal installescha mintga suprastanza communala a temp in biro electoral. Il dumber da commembras e da
+commembers da quest biro correspunda a la grondezza da la vischnanca e
+garantescha che la lavur da dumbraziun e da controlla vegnia exequida en
+moda exacta e speditiva.
+Art. 5
+1
+La suprastanza communala u il biro electoral communal fixescha ina
+presidenta u in president, ina vicepresidenta u in vicepresident ed
+in'actuara u in actuar.
+2
+Questas persunas furman la suprastanza dal biro electoral e mainan la lavur da dumbraziun e da controlla, prendan las decisiuns necessarias ed èn
+responsablas ch'ils resultats da la vischnanca vegnian communitgads a
+temp e che las actas communalas vegnian consegnadas en urden.
+3
+La presidenta u il president e l'actuara u l'actuar suttascrivan ils formulars ed ils protocols.
+Art. 6
+La suprastanza communala u il cussegl communal po sezza u sez sa constituir sco biro electoral. L'artitgel 5 vegn applitgà confurm al senn.
 
-c) suprastanza communala sco biro electoral
+1-7-2008
 
-La suprastanza communala u il cussegl communal po sezza u sez sa constituir sco biro electoral. L'artitgel 5 vegn
-applitgà confurm al senn.
+Ordinaziun davart las elecziuns dal cussegl naziunal
+
 II.
-Art.
 
 Propostas electoralas
+
+Art.
+
 7
 
-Termins
+1
 
-1 Las propostas electoralas ston vegnir inoltradas fin il pli tard il 48avel di (il settavel ultim glindesdi) avant il di da las
+150.300
 
-elecziuns 6 a la chanzlia chantunala. 7
-2 Suenter il 41avel di (il sisavel ultim glindesdi) avant il di da las elecziuns 8 na pon las propostas electoralas betg pli
+1)Las propostas electoralas ston vegnir inoltradas a la chanzlia chantuna- Termins
 
-vegnir midadas.
-3 Decleraziuns davart colliaziuns e sutcolliaziuns da glistas ston vegnir inoltradas fin il pli tard il 41avel di (il sisavel ultim
+la fin il pli tard il 48avel di (il settavel ultim glindesdi) avant il di da las
+elecziuns 2).
+2
+Suenter il 41avel di (il sisavel ultim glindesdi) avant il di da las elecziuns 3) na pon las propostas electoralas betg pli vegnir midadas.
+3
+Decleraziuns davart colliaziuns e davart sutcolliaziuns da glistas ston
+vegnir inoltradas en scrit a la chanzlia chantunala fin il pli tard il 41avel di
+(il sisavel ultim glindesdi) avant il di da las elecziuns 4).
+Art. 8
+1
+La chanzlia chantunala controlla las propostas electoralas en il senn dals Controlla,
+e
+artitgels 21 ss. da la lescha federala davart ils dretgs politics 5) per mauns numeraziun
+publicaziun
+da la regenza.
+2
+En il fegl uffizial dal chantun publitgescha ella uschè baud sco pussaivel
+las glistas definitivas cun lur denominaziuns e cun numers d'ordinaziun
+arabs sco er cun il renviament ad eventualas colliaziuns u sutcolliaziuns
+da glistas.
+3
+La successiun dals numers d'ordinaziun da las glistas sa drizza tenor la
+forza da las partidas u da las organisaziuns sin basa da las ultimas elecziuns dal cussegl naziunal. Suenter suondan partidas u organisaziuns che
+n'èn betg sa participadas a las ultimas elecziuns dal cussegl naziunal. Per
+lur numeraziun è decisiva la successiun da l'entrada da las glistas.
+4
+Per mauns dal biro electoral communal survegnan las suprastanzas communalas copias separadas da las propostas electoralas ch'èn vegnidas repassadas definitivamain e publitgadas en il fegl uffizial dal chantun.
 
-glindesdi) avant il di da las elecziuns 9 en scrit a la chanzlia chantunala.
-Art.
-
-8
-
-Controlla, numeraziun e publicaziun
-
-1 La chanzlia chantunala controlla las propostas electoralas en il senn dals artitgels 21 ss. da la lescha federala davart ils
-
-dretgs politics 10 per mauns da la regenza.
-2 Ella publitgescha las glistas definitivas cun lur denominaziuns e cun numers d'ordinaziun arabs sco er cun il rinviament
-
-ad eventualas colliaziuns u sutcolliaziuns da glistas en il fegl uffizial dal chantun uschè baud sco pussaivel.
-3 La successiun dals numers d'ordinaziun da las glistas sa drizza tenor la forza da las partidas u organisaziuns sin basa
-
-da las ultimas elecziuns dal cussegl naziunal. Suenter suondan las partidas u organisaziuns che n'èn betg sa
-participadas a las ultimas elecziuns dal cussegl naziunal. Per lur numeraziun è decisiva la successiun da l'entrada da las
-glistas.
-4 Las suprastanzas communalas survegnan per mauns dal biro electoral communal stampads separads da las propostas
-
-electoralas repassadas definitivamain e publitgadas en il fegl uffizial dal chantun.
 III.
-Art.
 
 Cedels electorals
-9
 
-Cedels electorals uffizials, sorts
+Art. 9
+1
+Sco cedels electorals valan mo ils cedels electorals uffizials che vegnan Cedels electorals
+fatgs da la chanzlia chantunala en furma da cedels electorals da glista per uffizials, geners
 
-1 Sco cedels electorals valan mo ils cedels electorals uffizials che vegnan fatgs da la chanzlia chantunala en furma da
+1) aboliziun da l'art. 7 al. 2 vertent tras CR dals 18 d'october 1994; vesair A tar
 
-cedels electorals cun la glista per tut las glistas e da cedels electorals betg prestampads. Cedels electorals inuffizials
-n'èn betg valaivels.
-2 Per bullar ils cedels electorals vegn applitgà confurm al senn l'artitgel 7 da l'ordinaziun da la regenza per manar ils
+l'art. 2
+2) art. 21 LF, CS 161.1
+3) art. 31 LF, CS 161.1
+4) art. 31 LF, CS 161.1
+5) CS 161.1
 
-registers electorals e la procedura da votaziun 11 .
-Art.
+1-7-2008
 
-10
+3
 
-Spediziun
+150.300
 
-1 La chanzlia chantunala metta a disposiziun a las vischnancas ils cedels electorals il pli tard duas emnas avant il di da
+Ordinaziun davart las elecziuns dal cussegl naziunal
+tut las glistas ed en furma da cedels electorals betg prestampads. Cedels
+electorals inuffizials n'èn betg valaivels.
+2 1)
+Per bullar ils cedels electorals vegn applitgà confurm al senn l'artitgel
+10 da l'ordinaziun da la regenza davart ils dretgs politics en il chantun
+Grischun (ODP) 2).
 
-las elecziuns, e quai en in dumber suffizient.
-2 La suprastanza communala trametta il pli tard diesch dis avant il da las elecziuns a mintga votant mintgamai in cedel
+Consegna
 
-electoral cun la glista ed in cedel electoral betg prestampà.
-3 Sch'ins na survegn betg ils cedels electorals, è quai in motiv da far recurs mo, sch'ins ha dumandà senza success
+Emplenir il cedel
+electoral
 
-cedels electorals uffizials a temp, q.v.d. avant che l'urna è vegnida serrada.
-4 Ils dis da las elecziuns sto vegnir mess a disposiziun in dumber adequat da cedels electorals uffizials en ils locals
+Art. 10
+1
+La chanzlia chantunala metta a disposiziun a las vischnancas ils cedels
+electorals il pli tard duas emnas avant il di da las elecziuns, e quai en in
+dumber suffizient.
+2
+Il pli tard diesch dis avant il da las elecziuns trametta la suprastanza
+communala a mintga electura ed a mintga electur mintgamai in cedel electoral da glista sco er in cedel electoral betg prestampà.
+3
+Sch'ins na survegn betg ils cedels electorals, è quai in motiv da far recurs
+mo, sch'ins ha dumandà senza success cedels electorals uffizials a temp,
+quai vul dir avant che l'urna è vegnida serrada.
+4
+Durant ils dis da las elecziuns sto vegnir mess a disposiziun in dumber
+adequat da cedels electorals uffizials en ils locals electorals.
+Art. 11
+Cedels electorals betg prestampads ston vegnir emplenids a maun. Stritgadas, midadas u cumplettaziuns sin ils cedels electorals da glista uffizials stampads èn permessas, dastgan dentant vegnir fatgas mo a maun.
+2
+Tras midadas, tras stritgadas u tras cumplettaziuns cun scrittira da maschina, cun buls e.u.v. daventa il cedel electoral nunvalaivel.
+3
+Nunvalaivels èn medemamain cedels electorals che cuntegnan la suttascripziun da l'electura u da electur ubain – sin la vart davant u sin la vart
+davos – ulteriurs segns d'enconuschientscha che han l'intent da violar il
+secret d'elecziun.
+1
 
-electorals.
-Art.
-
-11
-
-Emplenir il cedel electoral
-
-1 Cedels electorals betg prestampads ston vegnir emplenids a maun. Eliminaziuns, midadas u cumplettaziuns sin ils
-
-cedels electorals uffizials cun la glista èn permessas, dastgan però mo vegnir fatgas a maun.
-2 Midadas, eliminaziuns u cumplettaziuns cun scrittira da maschina, buls e chaussas sumegliantas fan che mintga cedel
-
-electoral è nunvalaivel.
-3 Nunvalaivels èn medemamain cedels electorals che cuntegnan la suttascripziun dal votant ubain sin la vart davant u
-
-sin la vart davos ulteriurs segns d'enconuschientscha che han l'intent da violar il secret da votaziun.
 IV.
-Art.
-
-Votaziun
-12
-
 Dretg applitgabel
 
-1 La votaziun è secreta. La substituziun n'è betg permessa.
-2 Areguard il certificat dal dretg da votar, il lieu, il temp e la controlla da la votaziun sco er la votaziun per
+Elecziun
 
-correspundenza, la votaziun ils dis precedents, la votaziun da persunas invalidas sco er la votaziun da schuldads, da
-persunas ch'èn obligadas al servetsch da protecziun civila e da Svizzers a l'exteriur valan las disposiziuns federalas,
-chantunalas e communalas respectivas.
+Art. 12
+1
+L'elecziun è secreta. La substituziun n'è betg permessa.
+2
+En quai che reguarda il certificat dal dretg d'elecziun, il lieu, il temp e la
+controlla da l'elecziun sco er l'elecziun per correspundenza, l'elecziun du-
+
+1) versiun tenor CR dals 20 da favrer 2007; approvada da la chanzlia federala ils
+
+20 da mars 2007; entrada en vigur il 1. d'avrigl 2007
+2) DG 150.200
+
+4
+
+1-7-2008
+
+Ordinaziun davart las elecziuns dal cussegl naziunal
+
+150.300
+
+rant ils dis precedents, l'elecziun tras persunas invalidas sco er l'elecziun
+tras schuldada, tras persunas ch'èn obligadas da far servetsch da protecziun civila sco er tras Svizras e tras Svizzers a l'exteriur valan las disposiziuns federalas, chantunalas e communalas respectivas.
+
 V.
 
 Eruida dals resultats communals
 
+Art. 13
+Per eruir ils resultats communals èn decisivs ils artitgels 35 – 38 da la le- Disposiziuns
+scha federala davart ils dretgs politics 1) sco er las instrucziuns da la decisivas
+chanzlia federala e da la chanzlia chantunala.
+Art. 14
+Las stritgadas u las midadas che vegnan fatgas en moda nunvalaivla tar la Stritgadas u
+lavur da dumbraziun e da controlla ston vegnir preschentadas a la supra- midadas
+uffizialas
+stanza dal biro electoral per laschar examinar. Sin il cedel electoral ston
+ellas vegnir segnadas cun colur cotschna sco er agiuntond las letras B.E.
+(biro electoral) ed il num da las dumbradras e dals dumbraders responsabels.
+Art. 15 2)
+Ils resultats da las elecziuns ston vegnir communitgads il da las elecziuns Communica3 )
+a la chanzlia chantunala tenor instrucziuns spezialas fin il pli tard las ziun
+19.00.
 Art.
-
-13
-
-Disposiziuns decisivas
-
-Per eruir ils resultats communals èn decisivs ils artitgels 35–38 da la lescha federala davart ils dretgs politics 12 sco er
-las instrucziuns da la chanzlia federala e da la chanzlia chantunala.
-Art.
-
-14
-
-Eliminaziuns u midadas uffizialas
-
-Las eliminaziuns u las midadas fatgas a moda nunvalaivla tar la lavur da dumbraziun e da controlla ston vegnir
-preschentadas a la suprastanza dal biro electoral per laschar examinar. Sin il cedel electoral ston ellas vegnir segnadas
-cun colur cotschna sco er agiuntond las letras B.E. (biro electoral) ed il num dals dumbraders responsabels.
-Art.
-
-15 13
-
-Communicaziun per telefon
-
-Ils resultats da las elecziuns ston vegnir communitgads il da las elecziuns a la chanzlia chantunala tenor instrucziuns
-spezialas fin il pli tard las 19.00.
-Art.
-
-16 14
-
-Respediziun dal material electoral
-
-1 Suenter avair dumbrà e controllà las vuschs e suenter ch'ils resultats èn vegnids communitgads per telefon a la
-
-chanzlia chantunala, ston ils formulars emplenids e suttascrits (formulars 1–3), ensemen cun il protocol suttascrit
-(formular 4) ed ils cedels electorals, vegnir surdads a la chanzlia chantunala u vegnir preparads per il servetsch da
-rimnada tenor las instrucziuns spezialas da la chanzlia chantunala.
-2 Avant ston ils cedels electorals vegnir zavrads exactamain, entitulads, sigillads e pachetads a moda adequata, e quai
-
-en il senn da l'instrucziun da la chanzlia chantunala.
-VI.
-
-Eruida e publicaziun dal resultat chantunal da las elecziuns
-
-Art.
-
-17
-
-Eruida e survista
-
-Per eruir e per far ina survista dal resultat chantunal da las elecziuns valan per la chanzlia chantunala ils artitgels 34–43
-da la lescha federala davart ils dretgs politics 15 sco er ils artitgels 7–13 da l'ordinaziun dal cussegl federal davart ils
-dretgs politics 16 .
-Art.
-
-18
-
-Decisiun tras la sort
-
-Sch'i sto eventualmain vegnir tratga la sort en il senn dals artitgels 41 e 43 da la lescha federala davart ils dretgs
-politics 17 , vegn quai fatg a chaschun d'ina sesida da la regenza tras il president da la regenza.
-Art.
-
-19
-
-Publicaziun, transmissiun
-
-1 La publicaziun dal resultat chantunal da las elecziuns e la transmissiun dals protocols electorals da la chanzlia
-
-chantunala al cussegl federal sa drizzan tenor l'artitgel 52 da la lescha federala davart ils dretgs politics 18 sco er tenor
-ils artitgels 13 e 14 da l'ordinaziun dal cussegl federal davart ils dretgs politics 19 .
-2 La publicaziun en il fegl uffizial dal chantun sto cuntegnair il rinviament a la pussaivladad da far recurs en il senn da
-
-l'artitgel 77 da la lescha federala davart ils dretgs politics 20 .
-VII.
-
-Disposiziuns finalas
-
-Art.
-
-20
-
-Entrada en vigur, aboliziun dal dretg vertent
-
-1 Questa ordinaziun entra en vigur il 1. da schaner 1979. A medem temp vegn abolida l'ordinaziun da la regenza dals 12
-
-da settember 1919 21 .
-annotaziun finala
 1
 
-BR 150.100
+16 4)
 
-2
+5)Suenter avair dumbrà e controllà las vuschs e suenter avair communi- Consegna dal
 
-approvada dal cussegl federal ils 7 da favrer 1979
+tgà ils resultats a la chanzlia chantunala, ston ils formulars emplenids e material electoral
+suttascrits (formulars 1 – 3, stampads cun agid dal computer) sco er il protocol suttascrit (formular 4, stampà cun agid dal computer) ed ils cedels
+electorals vegnir surdads a la chanzlia chantunala u vegnir preparads per il
+servetsch da rimnada tenor las instrucziuns spezialas da la chanzlia chantunala.
 
-3
+1) CS 161.1
+2) versiun tenor CR dals 18 da matg 1987; approvada dal cussegl federal ils 3 da
 
-CS 161.11
+fanadur 1987
+3) versiun tenor CR dals 20 da favrer 2007; approvada da la chanzlia federala ils
 
-4
+20 da mars 2007; entrada en vigur il 1. d'avrigl 2007
+4) CS 161.11
+5) versiun tenor CR dals 20 da favrer 2007; approvada da la chanzlia federala ils
 
-versiun tenor CR dals 18 d'october 1994; approvada da la chanzlia federala ils 7 da november 1994; entrada en vigur ils
-15 da november 1994
+20 da mars 2007; entrada en vigur il 1. d'avrigl 2007
+1-7-2008
 
 5
 
-CS 161.1
+150.300
+
+Ordinaziun davart las elecziuns dal cussegl naziunal
+Avant ston ils cedels electorals vegnir zavrads exactamain, entitulads, sigillads e pachetads en moda adequata, e quai en il senn da l'instrucziun da
+la chanzlia chantunala.
+
+2
+
+VI.
+
+Eruida e survista
+
+Decisiun
+tras la sort
+
+Publicaziun,
+transmissiun
+
+Eruida e publicaziun dal resultat chantunal da las elecziuns
+
+Art. 17 1)
+Per eruir e per far ina survista dal resultat chantunal da las elecziuns valan
+per la chanzlia chantunala ils artitgels 34 – 43 da la lescha federala davart
+ils dretgs politics 2) sco er ils artitgels 9 – 13 da l'ordinaziun dal cussegl
+federal davart ils dretgs politics 3).
+Art. 18
+Sch'i sto eventualmain vegnir tratga la sort en il senn dals artitgels 41 e 43
+da la lescha federala davart ils dretgs politics 4), vegn quai fatg a chaschun
+d'ina sesida da la regenza tras la presidenta u tras il president da la regenza.
+Art. 19
+1
+La publicaziun dal resultat chantunal da las elecziuns e la transmissiun
+dals protocols electorals da la chanzlia chantunala al cussegl federal sa
+drizzan tenor l'artitgel 52 da la lescha federala davart ils dretgs politics 5)
+sco er tenor ils artitgels 13 e 14 da l'ordinaziun dal cussegl federal davart
+ils dretgs politics 6).
+2
+La publicaziun en il fegl uffizial dal chantun sto cuntegnair il renviament
+a la pussaivladad da far recurs en il senn da l'artitgel 77 da la lescha federala davart ils dretgs politics 7).
+
+1) versiun tenor CR dals 20 da favrer 2007; approvada da la chanzlia federala ils
+
+20 da mars 2007; entrada en vigur il 1. d'avrigl 2007
+2) versiun tenor CR dals 18 da matg 1987; approvada dal cussegl federal ils 3 da
+
+fanadur 1987
+3) CS 161.11
+4) versiun tenor CR dals 18 da matg 1987; approvada dal cussegl federal ils 3 da
+
+fanadur 1987
+5) versiun tenor CR dals 18 da matg 1987; approvada dal cussegl federal ils 3 da
+
+fanadur 1987
+6) CS 161.11
+7) CS 161.1
 
 6
 
-art. 21 LF, CS 161.1
+1-7-2008
+
+Ordinaziun davart las elecziuns dal cussegl naziunal
+
+VII.
+
+150.300
+
+Disposiziuns finalas
+
+Art. 20
+Questa ordinaziun entra en vigur il 1. da schaner 1979. A medem temp Entrada en vigur,
+aboliziun dal
+vegn abolida l'ordinaziun da la regenza dals 12 da settember 1919 1).
+dretg vertent
+
+1) vDG 46 e CUL 1967, 417
+
+1-7-2008
 
 7
-
-aboliziun da l'art. 7 al. 2 vertent cun CR dals 18 d'october 1994; vesair A tar l'art. 2
-
-8
-
-art. 31 LF, CS 161.1
-
-9
-
-art. 31 LF, CS 161.1
-
-10
-
-CS 161.1
-
-11
-
-DG 150.200
-
-12
-
-CS 161.1
-
-13
-
-versiun tenor CR dals 18 da matg 1987; approvada dal cussegl federal ils 3 da fanadur 1987
-
-14
-
-CS 161.11
-
-15
-
-versiun tenor CR dals 18 da matg 1987; approvada dal cussegl federal ils 3 da fanadur 1987
-
-16
-
-CS 161.11
-
-17
-
-versiun tenor CR dals 18 da matg 1987; approvada dal cussegl federal ils 3 da fanadur 1987
-
-18
-
-versiun tenor CR dals 18 da matg 1987; approvada dal cussegl federal ils 3 da fanadur 1987
-
-19
-
-CS 161.11
-
-20
-
-CS 161.1
-
-21
-
-vDG 46 e CUL 1967, 417
