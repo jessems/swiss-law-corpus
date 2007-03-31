@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1969/737_757_755"
 title: "Legge federale del 20 dicembre 1968 sulla procedura amministrativa (PA)"
 short: "PA"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/737_757_755/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1969-737_757_755-20070101-it-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/737_757_755/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1969-737_757_755-20070401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla procedura amministrativa
 
 172.021
 
-del 20 dicembre 1968 (Stato 13 giugno 2006)
+del 20 dicembre 1968 (Stato 1° aprile 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 103 della Costituzione federale1;2
@@ -159,8 +159,7 @@ e.
 
 la procedura dello sdoganamento;
 
-ebis.19 la procedura di reclamo contro le emissioni radiotelevisive
-dinanzi all’autorità indipendente di ricorso in materia radiotelevisiva;
+ebis. ...19
 f.
 
 la procedura di prima istanza in altre cause amministrative,
@@ -211,8 +210,8 @@ Introdotta dal n. 2 dell’all. alla LF del 6 ott. 2000 sulla parte generale del
 assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 RS 830.1
 Introdotta dall’art. 26 del DF del 7 ott. 1983 sull’autorità indipendente di ricorso in materia
-radiotelevisiva [RU 1984 153]. Nuovo testo giusta l’art. 75 n. 3 della LF del 21 giu. 1991
-sulla radiotelevisione, in vigore dal 1° apr. 1992 (RS 784.40).
+radiotelevisiva [RU 1984 153]. Abrogata dal n. II 1 dell'all. alla LF del 24 mar. 2006 sulla
+radiotelevisione, con effetto dal 1° apr. 2007 (RS 784.40).
 
 3
 
@@ -1068,6 +1067,11 @@ Art. 39
 K. Esecuzione
 I. Condizioni
 
+57
+58
+59
+60
+
 L’autorità può eseguire la sua decisione se:
 a.
 
@@ -1083,6 +1087,21 @@ c.
 
 l’effetto sospensivo del rimedio è stato tolto.
 
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 15 feb. 1992
+(RU 1992 288 337 art. 2 cpv. 1 lett. b; FF 1991 II 413).
+Introdotta dal n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 15 feb. 1992
+(RU 1992 288 337 art. 2 cpv. 1 lett. b; FF 1991 II 413).
+Abrogato dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
+
+15
+
+172.021
+
+Procedura amministrativa
+
 Art. 4061
 II. Mezzi coattivi
 1. Esecuzione
@@ -1091,14 +1110,8 @@ per debiti
 Le decisioni che intimano il pagamento di denaro o la prestazione di
 garanzie sono eseguite in via di esecuzione conformemente alla legge
 federale dell’11 aprile 188962 sulla esecuzione e sul fallimento.
-
-15
-
-172.021
-
-Procedura amministrativa
-
 Art. 41
+
 2. Altri mezzi
 coattivi
 
@@ -1141,44 +1154,30 @@ Art. 43
 
 III. Assistenza
 
-I Cantoni assistono nell’esecuzione le autorità federali.
-
-Capo terzo: Della procedura di ricorso in generale
-Art. 44
-A. Principio64
-57
-58
-59
-60
 61
 62
 63
-64
 
 16
 
-La decisione soggiace a ricorso.
+I Cantoni assistono nell’esecuzione le autorità federali.
 
-Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Nuovo testo giusta il n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 15 feb. 1992
-(RU 1992 288 337 art. 2 cpv. 1 lett. b; FF 1991 II 413).
-Introdotta dal n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 15 feb. 1992
-(RU 1992 288 337 art. 2 cpv. 1 lett. b; FF 1991 II 413).
-Abrogato dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
 Nuovo testo giusta il n. 1 dell’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227 1307; FF 1991 III 1).
 RS 281.1
 RS 311.0
-Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 172.021
 
 Legge federale
 
+Capo terzo: Della procedura di ricorso in generale
+Art. 44
+A. Principio64
+
+La decisione soggiace a ricorso.
 Art. 4565
+
 B. Ricorso
 contro le
 decisioni
@@ -1194,15 +1193,15 @@ la ricusazione
 ammissibile il ricorso contro le decisioni incidentali notificate
 separatamente e concernenti la competenza o domande di ricusazione.
 
-2 Tali decisioni non possono più essere impugnate ulteriormente.
-
-Art. 4666
 II. Altre
 decisioni
 incidentali
 
 1 Il ricorso contro altre decisioni incidentali notificate separatamente è
 
+2 Tali decisioni non possono più essere impugnate ulteriormente.
+
+Art. 4666
 ammissibile se:
 a.
 
@@ -1223,9 +1222,29 @@ Bbis. D. Denegata
 e ritardata
 giustizia
 
-Può essere interposto ricorso se l’autorità adita nega o ritarda ingiustamente l’emanazione di una decisione impugnabile.
-Art. 47
+64
+65
+66
+67
 
+Può essere interposto ricorso se l’autorità adita nega o ritarda ingiustamente l’emanazione di una decisione impugnabile.
+
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Introdotto dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+in vigore dal 1° gen. 2007 (RS 173.32).
+
+17
+
+172.021
+
+Procedura amministrativa
+
+Art. 47
 C. Autorità di
 ricorso
 
@@ -1240,31 +1259,6 @@ della legge del 17 giugno 200569 sul Tribunale amministrativo
 federale;
 c.70 altre autorità che una legge federale designa come autorità di
 ricorso;
-65
-66
-67
-68
-69
-70
-
-Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Introdotto dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-in vigore dal 1° gen. 2007 (RS 173.32).
-Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-RS 173.32
-Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-
-17
-
-172.021
-
-Procedura amministrativa
-
 d.71 l’autorità di vigilanza, quando non è ammesso il ricorso al Tribunale amministrativo federale e il diritto federale non designa
 alcun’altra autorità di ricorso.
 2 Se un’autorità di ricorso che non giudica in via definitiva ha nel caso
@@ -1284,6 +1278,18 @@ Art. 4875
 D. Diritto di
 ricorrere
 
+68
+69
+70
+71
+72
+73
+74
+
+75
+
+18
+
 1 Ha diritto di ricorrere chi:
 
 a.
@@ -1295,38 +1301,11 @@ b.
 
 è particolarmente toccato dalla decisione impugnata; e
 
-c.
-
-ha un interesse degno di protezione all’annullamento o alla
-modificazione della stessa.
-
-2 Ha inoltre diritto di ricorrere ogni persona, organizzazione o autorità
-
-cui un’altra legge federale riconosce tale diritto.
-Art. 49
-E. Motivi di
-ricorso
-
-71
-72
-73
-74
-
-75
-
-18
-
-Il ricorrente può far valere:
-a.
-
-la violazione del diritto federale, compreso l’eccesso o l’abuso
-del potere di apprezzamento;
-
-b.
-
-l’accertamento inesatto o incompleto di fatti giuridicamente
-rilevanti;
-
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+RS 173.32
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 Introdotta dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
 in vigore dal 1° gen. 2007 (RS 173.32).
 Nuovo testo giusta l’art. 67 della L del 19 set. 1978 sull’organizzazione
@@ -1342,6 +1321,29 @@ federale, in vigore dal 1° gen. 2007 (RS 173.32).
 172.021
 
 Legge federale
+
+c.
+
+ha un interesse degno di protezione all’annullamento o alla
+modificazione della stessa.
+
+2 Ha inoltre diritto di ricorrere ogni persona, organizzazione o autorità
+
+cui un’altra legge federale riconosce tale diritto.
+Art. 49
+E. Motivi di
+ricorso
+
+Il ricorrente può far valere:
+a.
+
+la violazione del diritto federale, compreso l’eccesso o l’abuso
+del potere di apprezzamento;
+
+b.
+
+l’accertamento inesatto o incompleto di fatti giuridicamente
+rilevanti;
 
 c.
 
@@ -1377,6 +1379,21 @@ ricorrente un breve termine suppletorio per rimediarvi.
 3 Essa gli assegna questo termine con la comminatoria che, decorrendo
 
 infruttuoso, deciderà secondo l’inserto o, qualora manchino le conclusioni, i motivi oppure la firma, non entrerà nel merito del ricorso.
+
+76
+77
+
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Abrogato dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
+
+19
+
+172.021
+
+Procedura amministrativa
+
 Art. 53
 III. Complemento dei motivi
 
@@ -1392,29 +1409,16 @@ fino a decisione
 del ricorso
 I. Principio
 
-76
-77
-
 Con il deposito del ricorso, la trattazione della causa, oggetto della
 decisione impugnata, passa all’autorità di ricorso.
 
-Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Abrogato dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
-
-19
-
-172.021
-
-Procedura amministrativa
-
-Art. 55
 II. Provvedimenti d’urgenza
 1. Effetto
 sospensivo
 
 1 Il ricorso ha effetto sospensivo.
+
+Art. 55
 2 Nella decisione, se non ha per oggetto una prestazione pecuniaria,
 
 l’autorità inferiore può togliere l’effetto sospensivo a un eventuale
@@ -1434,12 +1438,32 @@ Art. 5681
 2. Altri provve
 dimenti
 
+78
+79
+80
+81
+
+20
+
 Dopo il deposito del ricorso, l’autorità adita, il suo presidente o il
 giudice dell’istruzione può prendere, d’ufficio o a domanda di una
 parte, altri provvedimenti d’urgenza per conservare uno stato di fatto o
 salvaguardare provvisoriamente interessi minacciati.
-Art. 57
 
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Introdotto dal n. 5 dell’all. alla L del 23 giu. 1978 sulla sorveglianza degli assicuratori,
+in vigore dal 1° gen. 1979 [RU 1978 1836].
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+
+172.021
+
+Legge federale
+
+Art. 57
 III. Scambio di
 scritti
 
@@ -1452,30 +1476,6 @@ produrre gli atti.82
 2 Essa può, in ogni stadio del procedimento, invitare le parti a un ulte-
 
 riore scambio di scritti o ordinare un dibattimento.
-
-78
-79
-80
-81
-82
-
-20
-
-Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Introdotto dal n. 5 dell’all. alla L del 23 giu. 1978 sulla sorveglianza degli assicuratori,
-in vigore dal 1° gen. 1979 [RU 1978 1836].
-Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-
-172.021
-
-Legge federale
-
 Art. 58
 IV. Nuova
 decisione
@@ -1500,13 +1500,13 @@ dell’autorità inferiore ne ad altre persone che abbiano avuto una parte
 nell’elaborazione della decisione impugnata; l’articolo 47 capoversi 2
 a 4 è inoltre applicabile se la decisione impugnata poggia su istruzioni
 dell’autorità di ricorso.
+Art. 6083
 
 VI. Provvedimenti
 disciplinari
 
 1 L’autorità di ricorso può punire con l’ammonimento o con la multa
 
-Art. 6083
 disciplinare fino a 500 franchi le parti o i loro rappresentanti che
 offendono le convenienze o turbano l’andamento della causa.
 2 In caso di malafede o temerarietà processuale, la parte e il suo rap-
@@ -1517,6 +1517,21 @@ franchi e, in caso di recidiva, fino a 3000 franchi.
 
 ottemperano ai suoi ordini e punirle con la multa disciplinare fino a
 500 franchi.
+
+82
+83
+
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+
+21
+
+172.021
+
+Procedura amministrativa
+
 Art. 61
 J. Decisione
 del ricorso
@@ -1534,21 +1549,10 @@ rilevanti, i motivi e il dispositivo.
 Art. 62
 II. Modificazione della decisione impugnata
 
-83
-
 1 L’autorità
 
 di ricorso può modificare la decisione impugnata a
 vantaggio di una parte.
-
-Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-
-21
-
-172.021
-
-Procedura amministrativa
 
 2 Essa può modificare a pregiudizio di una parte la decisione impu-
 
@@ -1582,6 +1586,17 @@ suali che abbia cagionato violando le regole di procedura.
 4 L’autorità di ricorso, il suo presidente o il giudice dell’istruzione
 
 esige dal ricorrente un anticipo equivalente alle presunte spese processuali. Stabilisce un congruo termine per il pagamento con la comminatoria che altrimenti non entrerà nel merito. Se sussistono motivi particolari, può rinunciare interamente o in parte a esigere l’anticipo.84
+84
+
+22
+
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+
+172.021
+
+Legge federale
+
 4bis La tassa di decisione è stabilita in funzione dell’ampiezza e della
 difficoltà della causa, del modo di condotta processuale e della situazione finanziaria delle parti. Il suo importo oscilla:
 
@@ -1597,13 +1612,6 @@ da 100 a 50 000 franchi nelle altre controversie.85
 
 delle tasse. Rimane salvo l’articolo 16 capoverso 1 lettera a della legge
 del 17 giugno 200586 sul Tribunale amministrativo federale.87
-
-22
-
-172.021
-
-Legge federale
-
 Art. 64
 IV. Spese
 ripetibili
@@ -1630,41 +1638,25 @@ Art. 65
 V. Patrocinio
 gratuito
 
-1 Se una parte non dispone dei mezzi necessari e le sue conclusioni
-
-non sembrano prive di probabilità di successo, l’autorità di ricorso, il
-suo presidente o il giudice dell’istruzione la dispensa, a domanda,
-dopo il deposito del ricorso, dal pagamento delle spese processuali.90
-2 Se è necessario per tutelare i diritti di tale parte, l’autorità di ricorso,
-
-il suo presidente o il giudice dell’istruzione le designa inoltre un
-avvocato.91
-3 L’onorario e le spese d’avvocato sono messi a carico conformemente
-
-all’articolo 64 capoversi 2 a 4.
-4 La parte, ove cessi d’essere nel bisogno, deve rimborsare l’onorario e
-
-le spese d’avvocato all’ente o all’istituto autonomo che li ha pagati.
-
-84
 85
 86
 87
 88
 89
 90
-91
 
-Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
+1 Se una parte non dispone dei mezzi necessari e le sue conclusioni
+
+non sembrano prive di probabilità di successo, l’autorità di ricorso, il
+suo presidente o il giudice dell’istruzione la dispensa, a domanda,
+dopo il deposito del ricorso, dal pagamento delle spese processuali.90
+
 Introdotto dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
 in vigore dal 1° gen. 2007 (RS 173.32).
 RS 173.32
 Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RS 173.32).
 RS 173.32
-Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
 Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RS 173.32).
 Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
@@ -1676,6 +1668,16 @@ federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 Procedura amministrativa
 
+2 Se è necessario per tutelare i diritti di tale parte, l’autorità di ricorso,
+
+il suo presidente o il giudice dell’istruzione le designa inoltre un
+avvocato.91
+3 L’onorario e le spese d’avvocato sono messi a carico conformemente
+
+all’articolo 64 capoversi 2 a 4.
+4 La parte, ove cessi d’essere nel bisogno, deve rimborsare l’onorario e
+
+le spese d’avvocato all’ente o all’istituto autonomo che li ha pagati.
 5 Il
 
 Consiglio federale disciplina la determinazione degli onorari e
@@ -1704,7 +1706,7 @@ fatti rilevanti che risultano dagli atti o di determinate conclusioni;
 
 c.
 
-la parte prova che l’autorità di ricorso ha violato gli articoli 10, 59 o 76 sulla ricusazione o l’astensione, gli artico-li 26–
+la parte prova che l’autorità di ricorso ha violato gli articoli 10, 59 o 76 sulla ricusazione o l’astensione, gli articoli 26–
 28 sull’esame degli atti o gli articoli 29–33 sul diritto di essere
 sentiti; oppure
 
@@ -1718,23 +1720,17 @@ quanto un indennizzo non sia atto a compensare le conseguenze della violazione e
 
 sione se la parte poteva invocarli nella procedura precedente la
 decisione del ricorso o mediante un ricorso contro quest’ultima.
-Art. 67
-II. Domanda
-
-1 La domanda di revisione dev’essere indirizzata per scritto all’autorità
-
-di ricorso entro 90 giorni dalla scoperta del motivo di revisione, ma, al
-più tardi, entro 10 anni dalla notificazione della decisione del ricorso.97
-
+91
 92
 93
 94
 95
 96
-97
 
 24
 
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 RS 173.32
 Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RS 173.32).
@@ -1742,13 +1738,18 @@ Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale am
 federale, in vigore dal 1° gen. 2007 (RS 173.32).
 RS 0.101
 RS 0.101.06/.093
-Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 172.021
 
 Legge federale
 
+Art. 67
+II. Domanda
+
+1 La domanda di revisione dev’essere indirizzata per scritto all’autorità
+
+di ricorso entro 90 giorni dalla scoperta del motivo di revisione, ma, al
+più tardi, entro 10 anni dalla notificazione della decisione del ricorso.97
 1bis Nel caso dell’articolo 66 capoverso 2 lettera b, la domanda di
 revisione dev’essere presentata entro 90 giorni da quello in cui la sentenza della Corte europea dei diritti dell’uomo secondo l’articolo 44
 CEDU98 è divenuta definitiva.99
@@ -1786,19 +1787,13 @@ M.Ricorsi
 speciali
 I. ...
 
-Art. 71
-II. Denunzia
+97
 
-1 Chiunque può denunziare, in ogni tempo, all’autorità di vigilanza i
-
-fatti che richiedono, nell’interesse pubblico, un intervento d’ufficio
-contro un’autorità.
-2 Il denunziante non ha i diritti di parte.
-
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 98
-99
-
 RS 0.101
+99
 Introdotto dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
 in vigore dal 1° gen. 2007 (RS 173.32).
 100 Abrogato dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
@@ -1809,6 +1804,15 @@ con effetto dal 1° gen. 2007 (RS 173.32).
 172.021
 
 Procedura amministrativa
+
+Art. 71
+II. Denunzia
+
+1 Chiunque può denunziare, in ogni tempo, all’autorità di vigilanza i
+
+fatti che richiedono, nell’interesse pubblico, un intervento d’ufficio
+contro un’autorità.
+2 Il denunziante non ha i diritti di parte.
 
 Capo quarto: Autorità speciali101
 Art. 71a a 71d102
@@ -1841,6 +1845,8 @@ Art. 73104
 b. Autorità
 inferiori
 
+101
+
 Il ricorso al Consiglio federale è inoltre ammissibile contro le decisioni:
 a.
 
@@ -1854,42 +1860,32 @@ c.
 
 delle autorità cantonali di ultima istanza.
 
-Art. 74105
-c. Sussidiarietà
-
-101
-102
-
-103
-104
-
-105
-
-26
-
-Il ricorso al Consiglio federale non è ammissibile contro le decisioni
-impugnabili mediante ricorso a un’altra autorità federale o mediante
-opposizione.
-
 Nuovo testo giusta il n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
 (RU 1992 288, 1993 877 art. 2 cpv. 1; FF 1991 II 413).
-Introdotti dal n. 3 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413). Abrogati
+102 Introdotti dal n. 3 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413). Abrogati
 dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto
 dal 1° gen. 2007 (RS 173.32).
-Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+103 Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Abrogato dal n. I 1 della LF dell’8 ott. 1999 concernente adeguamenti procedurali alla
+104 Abrogato dal n. I 1 della LF dell’8 ott. 1999 concernente adeguamenti procedurali alla
 nuova Cost. federale (RU 2000 416; FF 1999 6784). Nuovo testo giusta il n. 10 dell’all.
 alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007
 (RS 173.32).
-Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
+
+26
 
 172.021
 
 Legge federale
 
+Art. 74105
+c. Sussidiarietà
+
+Il ricorso al Consiglio federale non è ammissibile contro le decisioni
+impugnabili mediante ricorso a un’altra autorità federale o mediante
+opposizione.
 Art. 75
+
 2. Istruzione del
 ricorso106
 
@@ -1919,28 +1915,18 @@ Art. 77
 completive di
 procedura110
 
-Nel rimanente, sono applicabili gli articoli 45 a 70.
-
-II.111 Come
-giurisdizione
-unica o di prima
-istanza
-
-1 Se il Consiglio federale decide come giurisdizione unica o di prima
-
-Art. 78
-
+105
 106
 107
 108
 109
 
 110
-111
 
-istanza, il Dipartimento competente per materia gli presenta una
-proposta di decisione.
+Nel rimanente, sono applicabili gli articoli 45 a 70.
 
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RS 173.32).
 Nuovo testo giusta il n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 15 feb. 1992
@@ -1954,8 +1940,6 @@ all. n. 1. RU 1997 2022 art. 63]. Vedi ora la L del 21 mar. 1997 sull’organizz
 Governo e dell’Amministrazione (RS 172.010).
 Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Nuovo testo giusta il n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1992 288, 1993 877 art. 2 cpv. 1; FF 1991 II 413).
 
 27
 
@@ -1963,6 +1947,16 @@ Nuovo testo giusta il n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 1�
 
 Procedura amministrativa
 
+Art. 78
+II.111 Come
+giurisdizione
+unica o di prima
+istanza
+
+1 Se il Consiglio federale decide come giurisdizione unica o di prima
+
+istanza, il Dipartimento competente per materia gli presenta una
+proposta di decisione.
 2 Questo
 
 Dipartimento esercita fino alla decisione le competenze
@@ -1991,7 +1985,14 @@ A. Abrogazione
 e adattamento di
 disposizioni
 
+111
 112
+113
+
+114
+115
+
+28
 
 All’entrata in vigore della presente legge sono abrogati:
 a.
@@ -2003,18 +2004,15 @@ b.
 
 gli articoli 124 a 134, 158 e 164 della legge federale del 16 dicembre 1943115 sull’organizzazione giudiziaria (OG);
 
-c.
-
-le disposizioni contrarie del diritto federale, con riserva delle
-disposizioni completive di cui all’articolo 4.
-
 Nuovo testo giusta il n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
 (RU 1992 288, 1993 877 art. 2 cpv. 1; FF 1991 II 413).
-113 Nuovo testo giusta il n. I 1 della LF dell’8 ott. 1999 concernente adeguamenti procedurali
+Nuovo testo giusta il n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
+(RU 1992 288, 1993 877 art. 2 cpv. 1; FF 1991 II 413).
+Nuovo testo giusta il n. I 1 della LF dell’8 ott. 1999 concernente adeguamenti procedurali
 alla nuova Cost. federale, in vigore dal 1° mar. 2000 (RU 2000 416 418;
 FF 1999 6784).
-114 [CS 1 247. RU 1979 114 art. 72 lett. a]
-115 [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
+[CS 1 247. RU 1979 114 art. 72 lett. a]
+[CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42,
 1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36
 n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33
@@ -2027,11 +2025,14 @@ all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 
 all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del
 17 giu. 2005 sul Tribunale federale (RS 173.110).
 
-28
-
 172.021
 
 Legge federale
+
+c.
+
+le disposizioni contrarie del diritto federale, con riserva delle
+disposizioni completive di cui all’articolo 4.
 
 Art. 81
 B. Disposizione
