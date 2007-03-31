@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/469"
 title: "Verordnung vom 18. Mai 2005 über Gebühren für den Bundesvollzug der Chemikaliengesetzgebung (Chemikaliengebührenverordnung, ChemGebV)"
 short: "ChemGebV"
 lang: "de"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20050801-de-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20070401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der Chemikaliengesetzgebung
 813.153.1
 
 (Chemikaliengebührenverordnung, ChemGebV)
-vom 18. Mai 2005 (Stand am 12. Juli 2005)
+vom 18. Mai 2005 (Stand am 1. April 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 47 des Chemikaliengesetzes vom 15. Dezember 20001 (ChemG)
@@ -141,13 +141,14 @@ Diese Verordnung tritt am 1. August 2005 in Kraft.
 SR 172.041.1
 SR 172.041.1
 
+813.153.1
+
 Chemikaliengebührenverordnung
 
-813.153.1
-Anhang
+Anhang6
 (Art. 4 Abs. 1)
 
-I. Gebühren nach der Chemikalienverordnung vom 18. Mai 20056
+I. Gebühren nach der Chemikalienverordnung vom 18. Mai 20057
 (ChemV)
 Franken
 
@@ -230,6 +231,11 @@ Zubereitung (Art. 43 Abs. 2 ChemV)
 
 400
 
+4a
+
+Bearbeitung eines Antrages zur Erleichterung
+der Kennzeichnung (Art. 47 Abs. 1bis ChemV)
+
 5
 
 Übergangsregelungen
@@ -244,14 +250,19 @@ ChemV
 Prüfung einer Mitteilung nach Artikel 108 ChemV
 
 6
+7
 
 1 000–13 000
 
 500
 
+200– 1 000
+
 500– 2 500
 500
 
+Bereinigt gemäss Ziff. I der V vom 28. Feb. 2007, in Kraft seit 1. April 2007
+(AS 2007 857).
 SR 813.11
 
 3
@@ -260,10 +271,11 @@ SR 813.11
 
 Chemikalien
 
-II. Gebühren nach der Biozidprodukteverordnung vom 18. Mai 20057
+II. Gebühren nach der Biozidprodukteverordnung vom 18. Mai 20058
 (VBP)
 Die Gebührenrahmen in den Ziffern 1.1; 1.2.1; 1.2.3; 1.5 und 1.6 sind auf Biozidprodukte mit einem Wirkstoff ausgerichtet. Pro weiterer Wirkstoff werden
-zusätzliche 720 Fr. verrechnet.
+zusätzliche 720 Franken verrechnet. Für Biozidprodukte, die Mikroorganismen
+enthalten, wird ein Zuschlag von 1000–5000 Franken berechnet.
 Franken
 
 1
@@ -314,6 +326,13 @@ Registrierung nach Artikel 7 Buchstabe b VBP
 
 2 300–
 
+4 000– 11 500
+
+600–
+
+2 300
+4 800
+
 1.6
 
 Anerkennung nach Artikel 7 Buchstabe c VBP
@@ -353,8 +372,6 @@ VBP
 
 Zulassung ZL, ZnL, ZA
 
-500– 10 000
-
 3.2
 
 Registrierung
@@ -375,18 +392,13 @@ Anerkennung
 
 Rahmenformulierung
 
-7
+8
 
 4
 
 SR 813.12
 
-4 000– 11 500
-
-600–
-
-2 300
-4 800
+500– 10 000
 
 500
 
@@ -438,7 +450,7 @@ Zulassung ZnL nach Artikel 62 Absätze 2 und 3 VBP
 17 900– 71 600
 
 III. Gebühren nach der Chemikalien-Risikoreduktions-Verordnung
-vom 18. Mai 20058 (ChemRRV)
+vom 18. Mai 20059 (ChemRRV)
 Franken
 
 Bewilligung von Sprühflügen nach Artikel 4 Buchstabe b
@@ -447,7 +459,7 @@ ChemRRV
 500
 
 IV. Gebühren nach der Verordnung über die Gute Laborpraxis
-vom 18. Mai 20059 (GLPV)
+vom 18. Mai 200510 (GLPV)
 Franken
 
 Kontrolle betreffend Einhaltung der Guten Laborpraxis;
@@ -459,12 +471,12 @@ Tag und Person
 900
 
 Für die Gebührenerhebung durch das Schweizerische Heilmittelinstitut gilt Ziffer VI
-Absatz 3 des Anhangs der Verordnung vom 9. November 200110 über die Gebühren
+Absatz 3 des Anhangs der Verordnung vom 9. November 200111 über die Gebühren
 des Schweizerischen Heilmittelinstituts.
 
-8
 9
 10
+11
 
 SR 814.81
 SR 813.116.5
