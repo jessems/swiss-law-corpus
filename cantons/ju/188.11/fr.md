@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "188.11"
 title: "Loi concernant la profession d'avocat"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/50155/fr"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/50158/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9476"
 format: "pdf"
 ---
@@ -58,12 +58,9 @@ professionnelles.
 
 2
 
-Il assure de manière permanente sa responsabilité professionnelle pour un
-montant de deux millions de francs au moins par cas assuré. Le
-Gouvernement peut, par voie d'arrêté, adapter ce montant à l'évolution du
-coût de la vie et du besoin en couverture d'assurance.
-
 Association
+
+…12)
 
 Art. 6 1 Les avocats inscrits peuvent s'associer pour l'exercice de leur activité
 professionnelle en préservant l'indépendance de chacun.
@@ -77,16 +74,13 @@ associé de refuser un dossier ou une clientèle.
 Les associés s'interdisent toute intervention professionnelle quelconque en
 faveur d'une partie dont les intérêts seraient en opposition avec ceux d'un
 client d'un membre de l'association.
-
 4
 
 L'avocat peut exercer la profession de notaire; il peut s'associer avec un
 notaire.
-
 5
 
 L'avocat ne peut accepter un mandat en relation avec une affaire dont luimême ou l'un de ses associés s'est occupé en qualité de notaire.
-
 Ordre des
 avocats
 
@@ -95,12 +89,10 @@ Art. 7 1 L'Ordre des avocats est une collectivité de droit public.
 
 Les avocats inscrits au registre y sont affiliés d'office et sont tenus de
 s'acquitter des cotisations statutaires.
-
 3
 
 Tout avocat peut, sans donner de motif, par lettre adressée au Bâtonnier,
 déclarer sa sortie de l'Ordre des avocats.
-
 4
 
 L'Ordre des avocats assume la formation continue des avocats et collabore
@@ -195,12 +187,12 @@ documents requis par le droit fédéral3).
 
 La Chambre des avocats inscrit l’avocat au registre s’il remplit les conditions
 posées par le droit fédéral4).
+
 4
 
 Elle publie l’inscription au Journal officiel et la communique, le cas échéant,
 à l’autorité de surveillance dont relevait l’avocat avant son arrivée dans le
 Canton.
-
 5
 
 Radiation
@@ -214,7 +206,6 @@ de la radiation envisagée.
 
 La décision de radiation est sujette à recours à la Chambre administrative du
 Tribunal cantonal.
-
 3
 
 La décision de radiation entrée en force est publiée au Journal officiel.
@@ -223,6 +214,11 @@ La décision de radiation entrée en force est publiée au Journal officiel.
 
 188.11
 
+4
+
+Les autorités administratives et judiciaires signalent sans retard à la
+Chambre des avocats le défaut d'une condition personnelle posée par le droit
+fédéral.13)
 Consultation
 
 Art. 14 1 Le registre peut être consulté selon les règles du droit fédéral5).
@@ -265,16 +261,17 @@ arrivée dans le Canton.
 
 Après avoir inscrit l’avocat au tableau, la Chambre des avocats en informe
 l’autorité compétente de l’Etat de provenance.
-Renvoi
-
-Art. 16 Pour le surplus, la procédure d’inscription, de radiation et de
-consultation est celle applicable au registre des avocats.
 
 5
 
 188.11
 
+Renvoi
+
+Art. 16 Pour le surplus, la procédure d’inscription, de radiation et de
+consultation est celle applicable au registre des avocats.
 SECTION 4 : Procédure disciplinaire
+
 Autorité
 disciplinaire
 
@@ -295,7 +292,6 @@ Chambre des avocats peut, en outre, se saisir d'office.
 Après un examen préliminaire, la Chambre des avocats ordonne l’ouverture
 d’une procédure disciplinaire ou classe l’affaire. Elle communique les
 dispositions prises à l’avocat concerné ainsi qu’à l’auteur de la dénonciation.
-
 Interdiction
 provisoire de
 pratiquer et
@@ -325,15 +321,15 @@ dossier dès l’ouverture de la procédure disciplinaire.
 
 L’enquêteur établit un rapport d’enquête qui énonce les faits et les discute
 sous l’angle du respect des règles professionnelles.
+
+6
+
+188.11
 4
 
 Il invite l’avocat concerné à se déterminer. Il peut également soumettre le
 rapport à l’auteur de la dénonciation. Le cas échéant, il complète son rapport
 au vu des déterminations reçues.
-
-6
-
-188.11
 5
 
 L’enquêteur transmet son rapport final à la Chambre des avocats.
@@ -384,6 +380,11 @@ l’avocat est inscrit ou de l'Etat de provenance de l'avocat.
 
 Elle informe dans tous les cas l'auteur de la dénonciation de la manière dont
 l’affaire a été liquidée.
+
+7
+
+188.11
+
 Radiation des
 mesures
 disciplinaires
@@ -391,10 +392,6 @@ disciplinaires
 Art. 23 1 La Chambre des avocats procède d’office aux radiations des
 mesures disciplinaires inscrites au registre dans les délais fixés par le droit
 fédéral7).
-
-7
-
-188.11
 2
 
 Le refus de radiation d’une mesure disciplinaire prononcée par la Chambre
@@ -430,21 +427,20 @@ L'avocat délié du secret professionnel n'est pas tenu de divulguer de tels
 faits.
 CHAPITRE IV : Formation des avocats
 SECTION 1 : Tribunal cantonal et commission des examens d'avocat
-
 Compétences du
 Tribunal cantonal
 
 Art. 27 1 Le Tribunal cantonal est compétent pour la formation des avocats, la
 délivrance et le retrait du brevet cantonal d'avocat.
-2
-
-Le Tribunal cantonal constitue une commission des examens d'avocat,
-soumise à son autorité.
 
 8
 
 188.11
 
+2
+
+Le Tribunal cantonal constitue une commission des examens d'avocat,
+soumise à son autorité.
 Commission des
 examens
 d'avocat
@@ -487,18 +483,19 @@ d’avocat.
 
 Sont joints à la demande d’inscription :
 
-a) une pièce attestant que le candidat a accompli des études de droit
-complètes sanctionnées soit par une licence délivrée par une université
-suisse, soit par un brevet équivalent délivré par une université de l’un des
-Etats qui ont conclu avec la Suisse un accord de reconnaissance mutuelle
-des brevets;
-b) un extrait du casier judiciaire attestant que le candidat n’a pas fait l’objet
-d’une condamnation pénale pour des faits incompatibles avec l’exercice
-de la profession, dont l’inscription n’est pas radiée du casier judiciaire.
+a)14) une pièce attestant que le candidat a accompli des études de droit
+complètes sanctionnées soit par une licence, une maîtrise ou un
+baccalauréat universitaire délivré par une université suisse, soit par un
+diplôme équivalent délivré par une université de l’un des Etats qui ont
+conclu avec la Suisse un accord de reconnaissance mutuelle des
+diplômes;
 
 9
 
 188.11
+b) un extrait du casier judiciaire attestant que le candidat n’a pas fait l’objet
+d’une condamnation pénale pour des faits incompatibles avec l’exercice
+de la profession, dont l’inscription n’est pas radiée du casier judiciaire.
 3
 
 La commission des examens d’avocat refuse l’inscription de candidats qui
@@ -520,11 +517,11 @@ le surplus, le candidat peut effectuer une période de stage auprès d'un servic
 de l'administration cantonale, d'une banque ou d'une fiduciaire. Sur requête, il
 peut en outre être autorisé à faire une période de stage dans une étude d'avocat ou dans un tribunal d'un autre canton, dans l'administration fédérale, au
 Tribunal fédéral ou auprès d'une institution judiciaire à l'étranger.
+
 4
 
 Le Tribunal cantonal organise les cours de formation dispensés aux avocats
 stagiaires.
-
 Activités, devoirs
 
 Art. 34 1 L'avocat stagiaire agit sous la responsabilité de l'avocat chez lequel
@@ -535,7 +532,6 @@ Ce dernier doit signer les pièces de procédure rédigées par son stagiaire.
 
 L’avocat stagiaire ne peut pas être désigné en qualité de mandataire
 d’office.
-
 3
 
 L'avocat stagiaire est tenu au secret professionnel et au secret de fonction.
@@ -543,19 +539,21 @@ En cas d'infraction grave ou répétée, et après avertissement, la Chambre des
 avocats peut radier l'avocat stagiaire fautif du tableau des avocats stagiaires.
 La décision de radiation est sujette à recours à la Chambre administrative.
 
+10
+
+188.11
+
 Examens
 
 Art. 35 1 Tout candidat à l'examen d'avocat doit s'inscrire auprès de la
-commission des examens d'avocat. La demande d'inscription indique la durée
-et les stages accomplis.
+commission des examens d'avocat. Seul le candidat titulaire d'une licence ou
+d'une maîtrise en droit délivrées par une université suisse ou d'un diplôme
+jugé équivalent peut s'inscrire à l'examen. La demande d'inscription indique la
+durée et les stages accomplis.14)
 2
 
 L'examen d'avocat comprend des épreuves écrites et orales, ainsi qu'une
 épreuve de plaidoirie.
-
-10
-
-188.11
 3
 
 Les épreuves écrites comprennent la résolution d'un ou plusieurs cas
@@ -595,6 +593,11 @@ membres de l’UE ou de l’AELE souhaitant s’inscrire au registre des avocats
 
 Elle conduit les entretiens servant à évaluer les compétences
 professionnelles des avocats ayant pratiqué sous leur titre d'origine.
+
+11
+
+188.11
+
 Modalités
 
 Art. 38 1 La commission des examens d’avocat définit les exigences en
@@ -606,11 +609,6 @@ avant le début des épreuves d’aptitude.
 Pour le surplus, la procédure des épreuves d’aptitude et le déroulement des
 entretiens de vérification des compétences professionnelles sont régis par un
 règlement du Tribunal cantonal.
-
-11
-
-188.11
-
 CHAPITRE V : Voies de droit, émoluments
 Voies de droit
 
@@ -645,6 +643,10 @@ Art. 41 Après avoir consulté le Tribunal cantonal et l’Ordre des avocats, le
 Gouvernement fixe, par voie d’ordonnance, le tarif des honoraires d'avocat
 applicable par les autorités.
 
+12
+
+188.11
+
 Portée du tarif
 des honoraires
 
@@ -661,11 +663,6 @@ tableau
 Art. 43 1 Les avocats inscrits au tableau des avocats tenu par le Tribunal
 cantonal à la date de l’entrée en vigueur de la présente loi figurent d’office au
 registre des avocats tenu par la Chambre des avocats.
-
-12
-
-188.11
-
 2
 
 Ils doivent, sur requête, fournir toutes les données nécessaires à l’inscription
@@ -691,6 +688,10 @@ Référendum
 
 Art. 46 La présente loi est soumise au référendum facultatif.
 
+13
+
+188.11
+
 Entrée en
 vigueur
 
@@ -701,6 +702,7 @@ AU NOM DU PARLEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 La présidente : Madeleine Amgwerd
 Le vice-chancelier : Jean-Claude Montavon
+
 1)
 
 RS 935.61
@@ -723,6 +725,13 @@ RSJU 188.61
 RSJU 188.41
 11) er
 1 janvier 2004
+12)
+Abrogé par le ch. l de la loi du 20 décembre 2006, en vigueur depuis le 1er avril 2007
+13)
+Introduit par le ch. l de la loi du 20 décembre 2006, en vigueur depuis le 1er avril 2007
+14)
+Nouvelle teneur selon le ch. l de la loi du 20 décembre 2006, en vigueur depuis le 1er avril
+2007
 2)
 
-13
+14
