@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.050"
 title: "Verordnung über die Organisation und Geschäftsführung der Staatsanwaltschaft"
 lang: "it"
-version: "2000-03-27"
-source: "https://www.lexfind.ch/tolv/48263/it"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/48267/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9093"
 format: "pdf"
 ---
@@ -27,9 +27,11 @@ Art.
 
 1 Sono sottoposti alla Procura pubblica gli uffici dei giudici istruttori e il magistrato dei minorenni.
 2 4 Dipendono pure da essa i penitenziari preventivi. 5
-3 Per la collaborazione degli organi della Polizia cantonale fanno stato le relative norme della legge sulla giustizia
+3
 
-penale 6 e dell'ordinanza sulla Polizia cantonale (art. 8). 7
+6 Per la collaborazione degli organi della Polizia cantonale fanno stato le relative norme della legge sulla giustizia
+
+penale 7 e della legge sulla polizia 8 .
 Art.
 
 3
@@ -84,7 +86,7 @@ Art.
 nell'accusa, nei procedimenti giudiziari e di ricorso e gli affari loro specialmente affidati. Sono responsabili di un'evasione
 regolare e sollecita.
 2 Eccezionalmente un procuratore pubblico può essere incaricato dal I. procuratore pubblico di svolgere un'istruttoria.
-3 8 La Procura pubblica può dare direttive agli uffici di distretto e di circolo su questioni amministrative al fine di migliorare
+3 9 La Procura pubblica può dare direttive agli uffici di distretto e di circolo su questioni amministrative al fine di migliorare
 
 e semplificare l'istruttoria e la gestione.
 Art.
@@ -99,7 +101,7 @@ Chiedono rapporti sullo stato delle istruttorie.
 3 Se ciò sia richiesto dall'andamento degli affari o dagli interessi di una istruttoria, possono trasmettere questa a un altro
 
 giudice istruttore.
-4 ... 9
+4 ... 10
 
 Art.
 
@@ -108,11 +110,11 @@ Art.
 1 I giudici istruttori sbrigano i compiti loro assegnati dalla legge e dalle ordinanze e gli affari loro specialmente affidati.
 2 Essi sono in specie responsabili della direzione e dello svolgimento di istruttorie e del sostenimento dell'accusa
 
-nell'ambito dell'articolo 100 LGP. 10 Provvedono a una regolare e sollecita evasione degli affari loro affidati.
+nell'ambito dell'articolo 100 LGP. 11 Provvedono a una regolare e sollecita evasione degli affari loro affidati.
 Particolarmente sollecito dev'essere il disbrigo dei casi di arresto.
 3 Nella collaborazione con la Polizia la direzione del procedimento passa al giudice istruttore non appena egli abbia
 
-assunto le sue funzioni. 11
+assunto le sue funzioni.
 4 12 I giudici istruttori curano un impiego razionale del loro personale di segreteria e degli organi di polizia cooperanti a
 
 un'istruttoria penale.
@@ -187,11 +189,11 @@ Art.
 
 dell'istruttoria ha solo carattere amministrativo, potendo essere preceduto da accertamenti di polizia e da operazioni
 d'istruttoria della Procura pubblica.
-2 Gli organi della Polizia cantonale cooperanti alle istruttorie penali giusta l'articolo 8 dell'ordinanza sulla Polizia
+19 Gli organi della Polizia cantonale cooperanti alle istruttorie penali sono soggetti per questo lavoro direttamente agli
+organi della Procura pubblica e devono eseguire gli ordini loro affidati direttamente, mentre restano alla dipendenza dei
+loro superiori della Polizia per quanto concerne la disciplina e il servizio in generale. 20
+2
 
-cantonale 19 sono soggetti per questo lavoro direttamente agli organi della Procura pubblica e devono eseguire gli ordini
-loro affidati direttamente, mentre restano alla dipendenza dei loro superiori della Polizia per quanto concerne la disciplina
-e il servizio in generale. 20
 Art.
 
 15
@@ -254,27 +256,28 @@ Vedi l'ordinanza governativa sulla custodia e il trattamento degli imputati in c
 
 6
 
-CSC 350.000
+Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 3; AGS 2007, FUC 1047; entrato in vigore il 1° apr. 2007
 
 7
 
-CSC 613.100
+CSC 350.000
 
 8
 
-Testo giusta DG del 27 mar. 2000
+CSC 613.000
 
 9
 
-Abrogazione giusta DG del 27 ott. 1998
+Testo giusta DG del 27 mar. 2000
 
 10
 
-CSC 350.000
+Abrogazione giusta DG del 27 ott. 1998
 
 11
 
-Cfr. l'art. 8 ordinanza del Gran Consiglio sulla Polizia cantonale, CSC 613.100, e l'art. 71 LGP, CSC 350.000
+CSC 350.000
 
 12
 
@@ -306,7 +309,8 @@ Testo giusta DG del 27 ott. 1998
 
 19
 
-CSC 613.100
+Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 3; AGS 1, FUC 1047; entrato in vigore il 1° apr. 2007
 
 20
 
