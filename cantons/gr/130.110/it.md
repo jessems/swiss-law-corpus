@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "130.110"
 title: "Verordnung zum BÜrgerrechtsgesetz des Kantons Graubünden"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/50489/it"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/50494/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9543"
 format: "pdf"
 ---
@@ -262,6 +262,7 @@ a)
 documenti di stato civile:
 nubili/celibi: certificato di stato civile;
 coniugati, vedovi o divorziati: atto di famiglia/certificato di famiglia;
+7 persone che vivono in unione domestica registrata: certificato di unione domestica;
 
 b)
 
@@ -306,9 +307,10 @@ atti di nascita per sé stesso, il coniuge e i figli che si vogliono includere n
 
 b)
 
-comprova di tutti i cambiamenti avvenuti dello stato civile (atti di matrimonio, sentenze di divorzio, dichiarazione di
-annullamento o di scomparsa, atti di morte di coniugi precedenti e certificati di cambiamento del nome);
+8 comprova di tutti i cambiamenti avvenuti dello stato civile (atti di matrimonio, certificati di unione domestica,
 
+sentenze di divorzio, dichiarazione di annullamento o di scomparsa, atti di morte di coniugi o partner registrati
+precedenti e certificati di cambiamento del nome);
 c)
 
 comprova dell'autorità parentale, qualora essa non venga esercitata da entrambi i genitori;
@@ -356,6 +358,7 @@ Art.
 Entrata in materia
 
 1 Si può entrare in materia della domanda se i requisiti del domicilio sono soddisfatti e la fedina penale è pulita.
+
 2 In caso di cittadini stranieri non vi possono inoltre essere motivi di polizia degli stranieri contrari alla naturalizzazione.
 
 Art.
@@ -373,7 +376,7 @@ nascite e decessi in famiglia;
 
 b)
 
-azioni penali avviate per un crimine o un delitto.
+9 cambiamenti avvenuti di fatti rilevanti per la decisione di naturalizzazione.
 
 2 In caso di cittadini stranieri e di persone che non sono in possesso della cittadinanza cantonale, il comune patriziale fa
 
@@ -442,11 +445,9 @@ Archiviazione
 4 Gli atti assicurati mediante registrazione su microfilm o salvataggio elettronico possono essere distrutti dopo dieci anni.
 
 III.
-
-Svincolo dalla cittadinanza
-
 Art.
 
+Svincolo dalla cittadinanza
 21
 
 Domanda
@@ -457,8 +458,10 @@ all'Ufficio unitamente alla seguente documentazione:
 a)
 
 documenti di stato civile:
+
 nubili/celibi: certificato di stato civile;
 coniugati, vedovi o divorziati: atto di famiglia/certificato di famiglia;
+10 persone che vivono in unione domestica registrata: certificato di unione domestica;
 
 b)
 
@@ -497,7 +500,7 @@ Tasse
 
 Art.
 
-24
+24 11
 
 Procedura di naturalizzazione di cittadini svizzeri
 
@@ -505,27 +508,34 @@ Per decisioni in procedure di naturalizzazione di cittadini svizzeri il Cantone 
 seguenti tasse:
 Persona singola adulta
 
-da fr. 100.– a 400.–
+da fr. 100.– a
+400.–
 
-Coniugi
+Coniugi e coppia che vive in unione
+domestica registrata
 
-da fr. 150.– a 600.–
+da fr. 150.– a
+600.–
 
-Coniugi con figli
+Coniugi e coppia che vive in unione
+domestica registrata con figli
 
-da fr. 150.– a 700.–
+da fr. 150.– a
+700.–
 
 Genitore con figli
 
-da fr. 100.– a 500.–
+da fr. 100.– a
+500.–
 
 Persona singola minorenne
 
-da fr. 100.– a 300.–
+da fr. 100.– a
+300.–
 
 Art.
 
-25
+25 12
 
 Procedura di naturalizzazione di cittadini esteri
 
@@ -534,30 +544,33 @@ seguenti tasse:
 Persona singola adulta
 
 da fr. 100.– a
+800.–
 
-Coniugi
+Coniugi e coppia che vive in unione
+domestica registrata
 
-da fr. 150.– a 1'400.–
+da fr. 150.– a
+1'400.–
 
-Coniugi con figli
+Coniugi e coppia che vive in unione
+domestica registrata con figli
 
-da fr. 150.– a 1'600.–
+da fr. 150.– a
+1'600.–
 
 Genitore con figli
 
-da fr. 100.– a 1'000.–
+da fr. 100.– a
+1'000.–
 
 Persona singola minorenne
 
 da fr. 100.– a
+600.–
 
 Art.
 
 26
-
-800.–
-
-600.–
 
 Svincolo dalla cittadinanza
 
@@ -641,3 +654,33 @@ RS 141.0
 6
 
 CSC 130.100
+
+7
+
+Introduzione giusta ordinanza sull'adeguamento di ordinanze governative alla legge federale sull'unione domestica
+registrata di coppie omosessuali, art. 1, n. 1, AGS 2007, FUC 1030; entrata in vigore il 1° apr. 2007.
+
+8
+
+Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge federale sull'unione domestica registrata
+di coppie omosessuali, art. 1, n. 1, AGS 2007, FUC 1030; entrato in vigore il 1° apr. 2007.
+
+9
+
+Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge federale sull'unione domestica registrata
+di coppie omosessuali, art. 1, n. 1, AGS 2007, FUC 1030; entrato in vigore il 1° apr. 2007.
+
+10
+
+Introduzione giusta ordinanza sull'adeguamento di ordinanze governative alla legge federale sull'unione domestica
+registrata di coppie omosessuali, art. 1, n. 1, AGS 2007, FUC 1031; entrata in vigore il 1° apr. 2007.
+
+11
+
+Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge federale sull'unione domestica registrata
+di coppie omosessuali, art. 1, n. 1, AGS 2007, FUC 1031; entrato in vigore il 1° apr. 2007.
+
+12
+
+Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge federale sull'unione domestica registrata
+di coppie omosessuali, art. 1, n. 1, AGS 2007, FUC 1031; entrato in vigore il 1° apr. 2007.
