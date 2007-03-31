@@ -3,2585 +3,1204 @@ jurisdiction: "ZH"
 number: "415.439.5"
 title: "Gebührenordnung für das Zentrum für Zahn-, Mund- und Kieferheilkunde"
 lang: "de"
-version: "2002-08-01"
-source: "https://www.lexfind.ch/tolv/125238/de"
+version: "2007-04-01"
+source: "https://zh.odat.ch/cc/415.439.5-057.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22451"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Gebührenordn. f. Zentrum f. Zahn-, Mund- und Kieferheilkunde
+Gebührenordnung für das Zentrum für Zahn-, Mund- und Kieferheilkunde
 
-415.439.5
+(vom 28. September 1994)[^1]
 
-Gebührenordnung
-für das Zentrum für Zahn-, Mund- und
-Kieferheilkunde
-(vom 28. September 1994)1
 Der Regierungsrat beschliesst:
-§ 1. Für die im Zentrum für Zahn-, Mund- und Kieferheilkunde
-vorgenommenen Behandlungen werden Gebühren in UVG-Taxpunkten erhoben.
-Für Leistungen, die durch die UVG-Positionen nicht abgedeckt
-sind, wird die vierstellige Tarifziffer einer ähnlichen oder dem Aufwand entsprechenden Position verwendet und mit einem zusätzlichen
-Buchstaben oder einer zusätzlichen Ziffer versehen.
-Es gilt folgende Taxpunktregelung:
+
+###### § 1
+
+<sup>1</sup> Für die im Zentrum für Zahn-, Mund- und Kieferheilkunde vorgenommenen Behandlungen werden Gebühren in UVG-Taxpunkten erhoben.
+
+<sup>2</sup> Für Leistungen, die durch die UVG-Positionen nicht abgedeckt sind, wird die vierstellige Tarifziffer einer ähnlichen oder dem Aufwand entsprechenden Position verwendet und mit einem zusätzlichen Buchstaben oder einer zusätzlichen Ziffer versehen.
+
+<sup>3</sup> Es gilt folgende Taxpunktregelung: Taxpunkte
+
+# 1. Allgemeine Leistungen
+
+- 1.1 Befundaufnahme
+
+<sup>4000</sup> Befundaufnahme beim neuen Patienten 21
+
+<sup>4001</sup> Befundaufnahme beim Recallpatienten 14
+
+<sup>4002</sup> Befundaufnahme beim Akutpatienten 9,5 4003 Befundaufnahme bei
+
+DH-Behandlungen 10
+
+<sup>4004</sup> Befundaufnahme nachts 42
+
+<sup>4005</sup> Befundaufnahme Sonn- und Feiertage 35
+
+- 1.2 Patienteninformation
+
+<sup>4011</sup> Aufklärung über zahnärztliche Eingriffe 15
+
+4012 Auskunft/Besprechung Patient/Eltern 21
+
+- 1.3 Versäumte Sitzung
+
+<sup>4013</sup> Versäumte Sitzung, pro <sup>1</sup>⁄<sub>4</sub> h 24
+
+- 1.4 Auswärtige Behandlung
+
+<sup>4015</sup> Zuschlag Spital/Wohnung tags 7
+
+<sup>4016</sup> Zuschlag Spital/Wohnung nachts 9,5
+
+<sup>4017</sup> Dringliche Behandlung Spital/Wohnung 5,5
+
 Taxpunkte
 
-1.
+<sup>4018</sup> Zuschlag Spital/Wohnung sonntags 12
 
-Allgemeine Leistungen
+<sup>4019</sup> Wartezeit im Spital, pro <sup>1</sup>⁄<sub>4</sub> h 24
 
-1.1
+<sup>4020</sup> Spitalbesuch bei laufender Behandlung 8,5
 
-Befundaufnahme
-4000
-4001
-4002
-4003
-4004
-4005
+- 1.5 Honorierung nach Zeitaufwand
 
-1.2
+<sup>4025</sup> Honorierung nach Zeitaufwand, pro 5 Min. 9
 
-10
-42
-35
+- 1.6 Konsilium und konsiliarische Beratung
 
-Aufklärung über zahnärztliche Eingriffe
-Auskunft/Besprechung Patient/Eltern
+<sup>4026</sup> Konsiliartätigkeit 54
 
-15
-21
+<sup>4027</sup> Konsilium, Anteil behandelnder Zaz 21
 
-Versäumte Sitzung
-4013
+- 1.7 Wegentschädigung
 
-1.4
+<sup>4035</sup> Wegentschädigung tags pro km 1
 
-21
-14
-9,5
+<sup>4036</sup> Wegentschädigung nachts pro km 2
 
-Patienteninformation
-4011
-4012
+- 1.8 Zeugnis, Bericht
 
-1.3
+<sup>4040</sup> UVG/MV/Priv.-Vers.-Formular inkl. KV 22
 
-Befundaufnahme beim neuen Patienten
-Befundaufnahme beim Recallpatienten
-Befundaufnahme beim Akutpatienten
-Befundaufnahme bei
-DH-Behandlungen
-Befundaufnahme nachts
-Befundaufnahme Sonn- und Feiertage
+<sup>4041</sup> IV-Formular zahnärztl. Beurteilung 19
 
-Versäumte Sitzung, pro 1/4 h
+<sup>4042</sup> IV-Formular kieferorthop. Abklärung 27
 
-24
+<sup>4043</sup> Bericht über Befund und Therapie 32
 
-Auswärtige Behandlung
-4015
-4016
-4017
+<sup>4044</sup> Zwischen-/Ergänzungs-/Schlussbericht 24
 
-1. 10. 02 - 38
+<sup>4045</sup> Kurzattest Zahnpflegeversicherung 11
 
-Zuschlag Spital/Wohnung tags
-Zuschlag Spital/Wohnung nachts
-Dringliche Behandlung Spital/Wohnung
+<sup>4046</sup> Ausführlicher Attest Zahnpflege Vers. 22 4047 Gutachten 48–285
 
-7
-9,5
-5,5
-1
+- 1.9 Röntgen inkl. Beurteilung und Fotografie
 
-415.439.5
+<sup>4050</sup> Zahnröntgenaufnahme 5,5
 
-Gebührenordn. f. Zentrum f. Zahn-, Mund- und Kieferheilkunde
+<sup>4051</sup> Fernröntgenbild/Schädelübersicht 45
+
+<sup>4052</sup> Schädelteilaufnahme 35
+
+<sup>4053</sup> Panoramaröntgenbild 35
+
+<sup>4054</sup> Orthopantomographie 45
+
+<sup>4055</sup> Kongruenz-Orthopantomographie 75
+
+<sup>4056</sup> Handröntgenaufnahme 16
+
+<sup>4057</sup> Röntgenkopie 10
+
+<sup>4058</sup> Fotoaufnahme 3
+
+|  |  | Taxpunkte |
+|---|---|---|
+| 4065 | Infiltrationsanästhesie | 11 |
+| 4066 | Lachgasanalgesie pro Sitzung | 22 |
+| 4068 | Zaz. Zeitaufwand bei Narkose, pro <sup>1</sup>⁄<sub>4</sub> h | 24 |
+| 4075 L<sup>[^2]</sup> | Zentrikregistrat | 11 |
+| 4076 L | Registrat mit Schablone | 29 |
+| 4077 L | Registrat mit Pfeilwinkel | 62 |
+| 4078 L | Latero-/Protrusionsregistrat | 4,5 |
+| 4079 L | Functionaly-generated-path-Methode | 17 |
+| 4080 L | Schnellübertragung/Mittelwert | 17 |
+| 4081 L | Aufzeichnung sagittale Kondylenbahn | 22 |
+| 4082 L | Exakte Scharnierachsen-Lokalisation | 53–106 |
+| 4083 L | Remontage totale Prothese | 29 |
+| 4090 L | Kieferabformung | 12 |
+| 4091 | Vitalitätstest, 1–6 Zähne | 2,5 |
+| 4092 | Vitalitätstest, pro Kiefer | 7,5 |
+| 4093 | Desensibilisierung, pro Zahn | 3,5 |
+| 4094 | Anlegen Kofferdam, bis 3 Zähne | 6,5 |
+| 4095 | Anlegen Kofferdam, 4 und mehr Zähne | 11 |
+| 4096 | Schliffkorrektur/Slicen | 7 |
+
+- 1.10 Anästhesie
+- 1.11 Bissnahme/Übertragung
+- 1.12 Diverses
+
+# 2. Mundhygiene und Prophylaxe
+
+- 2.1 Befundaufnahme, Mundhygiene, Beratung und Motivation
+
+<sup>4100</sup> Mundhygiene/Motivation, pro 5 Min. 9
+
+<sup>4101</sup> Plaquefärbung, pro Sextant 2
+
+<sup>4102</sup> Plaqueindex, pro Sextant 1,5
+
+<sup>4103</sup> Gingival-Kurzindex/PBI., pro Sextant 2
+
+<sup>4105</sup> Speichelfliessrate, SM-/LB-Test usw., pro 5 Min. 9
+
+- 2.2 Fluor-/Chlorhexidin-Prophylaxe
+
+| 4107 | Fluoridierung Gelee/Fluid pro Gebiss | 3 |
+|---|---|---|
+| 4108 | Auftragung von F-Lack, bis 4 Zähne \* inkl. Plaqueentfernung | 7,5 |
+| 4109 | Auftragung von F-Lack, mehr als 4 Zähne \* inkl. Plaqueentfernung | 12 |
+
+- 2.3 Dentalhygiene-Behandlung
+
+<sup>4111</sup> DH-Behandlung, pro 5 Min. 3,5
+
+<sup>4112</sup> PA-Behandlung, pro 5 Min. 2,5
+
+# 3. Parodontologie
+
+- 3.1 Parodontale Befundaufnahme
+
+|  | 4120 | Parodontale Kurzuntersuchung | 7 |
+|---|---|---|---|
+|  | 4121 | Parodontale Befundaufnahme, einfach | 51 |
+|  | 4122 | Parodontale Befundaufnahme, mittel | 77 |
+|  | 4123 | Parodontale Befundaufnahme, schwer | 106 |
+| 4124 | Aufzeichnung des Attachmentniveaus | 24 |  |
+| 3.2 | Konservative Parodontaltherapie |  |  |
+|  | 4125 | Zahnreinigung, pro 5 Min. | 9 |
+|  | 4126 | Subging. Zahnsteinentfernung, 5 Min. | 9 |
+|  | 4127 | Überschussentfernung Füllung | 6,5 |
+| 4128 | Überschussentfernung Gussfüllung | 23 |  |
+| 3.3 | Chirurgische Parodontaltherapie |  |  |
+|  | 4135 | Gingivektomie, Einzelzahn | 16 |
+|  | 4136 | Gingivektomie, pro Sextant | 81 |
+|  | 4137 | Gingivatransplantat | 116 |
+|  | 4138 | Vestibulumplastik Mejchar, pro Sextant | 68 |
+|  | 4139 | Dreieckslappenoperation | 69 |
+|  | 4140 | Parodontaloperation, mittelschwer | 160 |
+|  | 4141 | Parodontaloperation, schwer | 186 |
+
 Taxpunkte
 
-4018
-4019
-4020
-1.5
+<sup>4142</sup> Parodontaloperation, Einzelzahn 83
 
-54
-21
+<sup>4143</sup> Paro-Op. in Kombination mit 4140/41 45
 
-Wegentschädigung tags pro km
-Wegentschädigung nachts pro km
+<sup>4144</sup> Attachmentgewinn, pro 5 Min.<sup>9</sup>
 
-1
-2
+<sup>4145</sup> Parodontalchir. Revision, pro Zahn 25
 
-UVG/MV/Priv.-Vers.-Formular inkl. KV
-IV-Formular zahnärztl. Beurteilung
-IV-Formular kieferorthop. Abklärung
-Bericht über Befund und Therapie
-Zwischen-/Ergänzungs-/Schlussbericht
-Kurzattest Zahnpflegeversicherung
-Ausführlicher Attest Zahnpflege Vers.
-Gutachten
+<sup>4146</sup> Parodontalabszessbehandlung 35
 
-22
-19
-27
-32
-24
-11
-22
-48–285
+<sup>4147</sup> Parodontalchirurg. Nachbehandlung 32
 
-Röntgen inkl. Beurteilung und Fotografie
-4050
-4051
-4052
-4053
-4054
-4055
-4056
-4057
-4058
+- 3.4 Parodontale Schienung 4150 Kompositschienung,
+- p. Zwischenraum 40
 
-2
+<sup>4151</sup> Hilfsteil in Kunststoffschienung 16
 
-Konsiliartätigkeit
-Konsilium, Anteil behandelnder Zaz
+<sup>4152</sup> Schienungsentfernung,
 
-Zeugnis, Bericht
-4040
-4041
-4042
-4043
-4044
-4045
-4046
-4047
+- p. Zwischen- 15 raum
+  - 3.5 Zahnfleischepithese 4155 L Zahnfleischepithese 105
 
-1.9
+# 4. Dysfunktionen und Myoarthropathien (MAP)
 
-9
+- 4.1 Befund
 
-Wegentschädigung
-4035
-4036
+<sup>4160</sup> MAP-Anamnese und Aufklärung, 9 pro 5 Min.
 
-1.8
+<sup>4161</sup> Befundaufnahme MAP-Recallpatient 9
 
-Honorierung nach Zeitaufwand,
-pro 5 Min.
+<sup>4162</sup> Funktionsbefund 13
 
-Konsilium und konsiliarische Beratung
-4026
-4027
+<sup>4163</sup> Provokationstest 16
 
-1.7
+<sup>4164</sup> Resilienztest 14
 
-12
-24
-8,5
+<sup>4165</sup> Muskelbefund 16
 
-Honorierung nach Zeitaufwand
-4025
+<sup>4166</sup> Kieferrelation und Okklusion 33
 
-1.6
+<sup>4167</sup> Diagnose Okklusionsstörungen 13
 
-Zuschlag Spital/Wohnung sonntags
-Wartezeit im Spital, pro 1/4 h
-Spitalbesuch bei laufender Behandlung
+<sup>4168</sup> Schlifffacette/Parafunktionen 9,5
 
-Zahnröntgenaufnahme
-Fernröntgenbild/Schädelübersicht
-Schädelteilaufnahme
-Panoramaröntgenbild
-Orthopantomographie
-Kongruenz-Orthopantomographie
-Handröntgenaufnahme
-Röntgenkopie
-Fotoaufnahme
+<sup>4169</sup> Kiefergelenksuntersuchung 5
 
-5,5
-45
-35
-35
-45
-75
-16
-10
-3
+- 4.2 Einschleiftherapie 4170 Okklusionsanalyse im Artikulator 23
 
-Gebührenordn. f. Zentrum f. Zahn-, Mund- und Kieferheilkunde
+<sup>4171</sup> Einschleifplan 34
 
-415.439.5
+<sup>4172</sup> Einschleifen, pro 5 Min. 9
+
 Taxpunkte
 
-1.10
+- 4.3 Schienentherapie 4175 L Tiefziehschiene 30 4176 L Kunststoffschiene, inkl. Einschleifen 79 4177 L Michiganschiene 87 4178 L Metallschiene 137 4179 L Pivotierungsschiene 35
 
-Anästhesie
-4065
-4066
-4068
+<sup>4180</sup> Frontzahn-Jig 36
 
-1.11
+<sup>4181</sup> Abänderung einer Schiene, einfach 34
 
-11
-22
-24
+<sup>4182</sup> Abänderung einer Schiene, aufwendig 56
 
-Bissnahme/Übertragung
-4075 L2
-4076 L
-4077 L
-4078 L
-4079 L
-4080 L
-4081 L
-4082 L
-4083 L
+- 4.4 Physio- und physikalische Therapie
 
-1.12
+<sup>4185</sup> Instruktion physikalische Therapie 14
 
-Infiltrationsanästhesie
-Lachgasanalgesie pro Sitzung
-Zaz. Zeitaufwand bei Narkose, pro 1/4 h
+<sup>4186</sup> Instruktion Physiotherapie 27
 
-Zentrikregistrat
-Registrat mit Schablone
-Registrat mit Pfeilwinkel
-Latero-/Protrusionsregistrat
-Functionaly-generated-path-Methode
-Schnellübertragung/Mittelwert
-Aufzeichnung sagittale Kondylenbahn
-Exakte Scharnierachsen-Lokalisation
-Remontage totale Prothese
+<sup>4187</sup> Physikalische Therapie 12
 
-11
-29
-62
-4,5
-17
-17
-22
-53–106
-29
+<sup>4188</sup> Myofunktionelle Therapie 9
 
-Kieferabformung
-Vitalitätstest, 1–6 Zähne
-Vitalitätstest, pro Kiefer
-Desensibilisierung, pro Zahn
-Anlegen Kofferdam, bis 3 Zähne
-Anlegen Kofferdam, 4 und mehr Zähne
-Schliffkorrektur/Slicen
+- 4.5 Nachkontrollen
 
-12
-2,5
-7,5
-3,5
-6,5
-11
-7
+<sup>4190</sup> MAP-Nachkontrolle 16
 
-Diverses
-4090 L
-4091
-4092
-4093
-4094
-4095
-4096
+<sup>4191</sup> Nachschleifen Schiene, pro 5 Min. 9
 
-2.
+# 5. Zahnärztliche Chirurgie/Oralchirurgie
 
-Mundhygiene und Prophylaxe
+- 5.1 Zahnentfernungen
 
-2.1
+<sup>4200</sup> Extraktion einwurzliger Zahn 8,5
 
-Befundaufnahme, Mundhygiene, Beratung und Motivation
-4100
-4101
-4102
-4103
-4105
+<sup>4201</sup> Extraktion mehrwurzliger Zahn 14
 
-1. 10. 02 - 38
+<sup>4202</sup> Extraktion mit Separieren 39
 
-Mundhygiene/Motivation, pro 5 Min.
-Plaquefärbung, pro Sextant
-Plaqueindex, pro Sextant
-Gingival-Kurzindex/PBI., pro Sextant
-Speichelfliessrate, SM-/LB-Test usw.,
-pro 5 Min.
+<sup>4203</sup> Extraktion unter Aufklappung 65
 
-9
-2
-1,5
-2
-9
+<sup>4204</sup> Extraktion, Aufklappung und Separieren 90
 
-3
+<sup>4205</sup> Hemisektion, Wurzelamputation 24
 
-415.439.5
+<sup>4206</sup> Entfernung retinierter Zahn, einfach 83
 
-Gebührenordn. f. Zentrum f. Zahn-, Mund- und Kieferheilkunde
+<sup>4207</sup> Entfernung retinierter Zahn, schwer 116
+
+<sup>4208</sup> Zahnentfernung zur Transplantation 116
+
+<sup>4209</sup> Entfernung ankylosierter Milchzahn 26
+
 Taxpunkte
 
-2.2
+- 5.2 Chirurgische Eingriffe an Weichteilen
 
-Fluor-/Chlorhexidin-Prophylaxe
-4107
-4108
-4109
+<sup>4210</sup> Kleine Exzision 14
 
-2.3
+<sup>4211</sup> Probeexzision 14
 
-Fluoridierung Gelee/Fluid pro Gebiss
-Auftragung von F-Lack, bis 4 Zähne
-* inkl. Plaqueentfernung
-Auftragung von F-Lack,
-mehr als 4 Zähne
-* inkl. Plaqueentfernung
+<sup>4212</sup> Mundschleimhautbehandlung 11
 
-DH-Behandlung, pro 5 Min.
-PA-Behandlung, pro 5 Min.
+<sup>4213</sup> Exzision Reizfibrom/Papillom usw. 58
 
-3.
+<sup>4214</sup> Exzision Epulis usw. 61
 
-Parodontologie
+<sup>4215</sup> Operation einer Ranula 92
 
-3.1
+<sup>4216</sup> Speichelsteinentfernung 50
 
-Parodontale Befundaufnahme
-4120
-4121
-4122
-4123
-4124
+<sup>4217</sup> Entfernung Fremdkörper aus Weichteilen 74
 
-7
-51
-77
-106
-24
+<sup>4218</sup> Lippenbandkorrektur usw. 35
 
-Zahnreinigung, pro 5 Min.
-Subging. Zahnsteinentfernung, 5 Min.
-Überschussentfernung Füllung
-Überschussentfernung Gussfüllung
+<sup>4219</sup> Schlotterkammexzision, pro Quadrant 72
 
-9
-9
-6,5
-23
+<sup>4220</sup> Vestibulumplastik, pro Kiefer 125
 
-Chirurgische Parodontaltherapie
-4135
-4136
-4137
-4138
-4139
-4140
-4141
+<sup>4221</sup> Mundbodenplastik 145
 
-4
+<sup>4223</sup> Schleimhautentnahme, Gaumen 110
 
-Parodontale Kurzuntersuchung
-Parodontale Befundaufnahme, einfach
-Parodontale Befundaufnahme, mittel
-Parodontale Befundaufnahme, schwer
-Aufzeichnung des Attachmentniveaus
+<sup>4224</sup> Schleimhautentnahme, Wange 90
 
-3,5
-2,5
+<sup>4225</sup> Unterfütterung einer Platte 11
 
-Konservative Parodontaltherapie
-4125
-4126
-4127
-4128
+<sup>4226</sup> Einbinden von Platte pro Stelle 11
 
-3.3
+<sup>4227</sup> Abszesseröffnung 21
 
-12
+<sup>4228</sup> Eröffnung eines Logenabszesses 45
 
-Dentalhygiene-Behandlung
-4111
-4112
+- 5.3 Chirurgische Eingriffe am Knochen
 
-3.2
+<sup>4230</sup> Apikale Lüftung 12
 
-3
-7,5
+<sup>4231</sup> Wurzelspitzenresektion 77
 
-Gingivektomie, Einzelzahn
-Gingivektomie, pro Sextant
-Gingivatransplantat
-Vestibulumplastik Mejchar, pro Sextant
-Dreieckslappenoperation
-Parodontaloperation, mittelschwer
-Parodontaloperation, schwer
+<sup>4232</sup> Jede weitere in gleicher Sitzung 56
 
-16
-81
-116
-68
-69
-160
-186
+<sup>4233</sup> Wurzelspitzenresektion mit Füllung 132
 
-Gebührenordn. f. Zentrum f. Zahn-, Mund- und Kieferheilkunde
+<sup>4234</sup> Jede weitere in gleicher Sitzung 96
 
-415.439.5
+<sup>4235</sup> Zystenoperation ohne Auffüllen 99
+
+<sup>4236</sup> Zystenoperation mit Auffüllen 115
+
+<sup>4237</sup> Zystenoperation zur Mundhöhle 110
+
+<sup>4238</sup> Zystenoperation Nasen-/Kieferhöhle 145
+
+<sup>4239</sup> L Eingliedern eines Obturators 34
+
+<sup>4240</sup> Anpassen Obturator, pro Sitzung 23
+
+<sup>4241</sup> Revision am Alveolarfortsatz 55
+
+| 4242 | Fremdkörperentfernung aus Knochen | 79 |
+|---|---|---|
+| 4243 | Abtragen von Spina nasalis usw. | 92 |
+| 4244 | Osteotomie am Alveolarfortsatz | 101 |
+| 4245 | Entfernung Tumor | 107 |
+| 4246 | Transplantation eines Zahnkeims | 95 |
+| 4250 | Erstbeurteilung und Aufklärung | 68 |
+| 4253 | Implantat | 192 |
+| 4254 | Weiteres Implantat, gl. Aufklappung | 115 |
+| 4257 | Wiedereröffnung Implantat | 34 |
+| 4258 | Montage und Demontage von Hilfsteilen | 23 |
+| 4259 | Entfernung eingeheiltes Implantat | 83 |
+
+- 5.4 Implantation
+
+<sup>4260</sup> Entfernung nicht eingeheiltes Implantat 8,5
+
+- 5.5 GTR (Guided Tissue Regeneration) – Chirurgie
+
+<sup>4261</sup> Knochenaugmentation mit Implantat 83
+
+<sup>4262</sup> Knochenaugmentation selbst. Eingriff 166
+
+<sup>4263</sup> Entfernung der Membran 25
+
+- 5.6 Behandlung der Kieferhöhle
+
+<sup>4265</sup> Spülung Kieferhöhle durch Alveole 23
+
+<sup>4266</sup> Spülung Kieferhöhle Fossa canina 29
+
+<sup>4267</sup> Kieferhöhlenverschluss vestibulär 123
+
+<sup>4268</sup> Kieferhöhlenverschluss palatinal 179
+
+<sup>4269</sup> Fremdkörperentfernung Kieferhöhle 56
+
+- 5.7 Traumatologie
+
+<sup>4270</sup> Replantation/Reposition Zahn 11
+
+<sup>4271</sup> Alveolarfortsatzreposition, einfach 23
+
+<sup>4272</sup> Alveolarfortsatzreposition, schwer 45
+
+- 5.8 Schienungen
+
+<sup>4275</sup> Drahtliguren, pro Quadrant 34
+
+<sup>4276</sup> Drahtschiene, direkt, pro Quadrant 45
+
+4277 L Drahtschiene, indirekt, pro Quadrant 40
+
+|  |  | Taxpunkte |
+|---|---|---|
+| 4278 L | Drahtkunststoffschiene, p. Quadrant | 40 |
+| 4279 | Jede weitere Ligatur | 5,5 |
+| 4280 | Schienen-Überzug m. Autoplymerisat | 45 |
+| 4281 | Kunststoffschiene direkt | 43 |
+| 4282 L | Schiene zementiert | 101 |
+| 4283 | Entfernen einzementierte Schiene | 68 |
+| 4284 | Entfernen einligierte Schiene | 34 |
+| 4285 | Wiedereinzementieren einer Schiene | 56 |
+| 4286 | Erneute Fixation Drahtschiene, p. Lig. | 5,5 |
+| 4287 L | Kinnkappenverband | 45 |
+| 4288 | Anlegen von intermaxillären Zügen | 36 |
+
+- 5.9 Diverse Leistungen
+
+<sup>4290</sup> Wundkontrolle 12
+
+<sup>4291</sup> Wundbehandlung 18
+
+<sup>4293</sup> Behandlung einer Nachblutung 28
+
+<sup>4294</sup> Massnahmen bei Gerinnungsstörungen 11
+
+<sup>4295</sup> Naht. pro Naht 4
+
+<sup>4297</sup> Wundverband 6,5
+
+<sup>4298</sup> L Verbandplatte 34
+
+<sup>4299</sup> Injektion ins Kiefergelenk 11
+
+# 6. Kieferchirurgie
+
+- 6.1 Sekundäre Spaltchirurgie
+
+<sup>4300</sup> Gaumen: Korrektur Knochen 498
+
+<sup>4301</sup> Osteoplastik 287
+
+<sup>4302</sup> Gaumen: Korrektur Weichteile 271
+
+<sup>4303</sup> Restlochverschl./Verschiebeplast. 158
+
+<sup>4304</sup> Velumplastik 479
+
+<sup>4305</sup> Pharynxplastik 399
+
+<sup>4306</sup> Pharynximplantat 80
+
+<sup>4307</sup> Lippe und Kiefer, einseitig 431
+
+<sup>4308</sup> Lippe, einseitig 382
+
+<sup>4309</sup> Stiellappen, erster Eingriff 332
+
+|  | 4310 | Stiellappen, zweiter Eingriff | 166 |
+|---|---|---|---|
+|  | 4311 | Lippenrotplastik | 58 |
+|  | 4312 | Whistling deformity, Amorbogen | 125 |
+|  | 4313 | Nasenstegverlängerung | 166 |
+| 4314 | Naseneingangskorrektur | 83 |  |
+| 6.2 | Kieferorthopädische Chirurgie |  |  |
+|  | 4320 | Alveolarforts. osteotomie horizontal | 432 |
+|  | 4321 | Alveolarforts. osteotomie vertikal | 125 |
+|  | 4322 | Alveolarforts. osteotomie isoliert | 150 |
+|  | 4323 | Kieferosteotomie vollst., pro Stelle | 365 |
+|  | 4324 | Kieferosteotomie unvollst. Durchtr. | 316 |
+|  | 4325 | Zungenreduktionsplastik | 199 |
+|  | 4326 L | Operationsplanung an Modellen | 80 |
+|  | 4327 L | Diagnostisches Set up | 125 |
+| 4328 L | Prediction planning, Simulografie | 69 |  |
+| 6.3 | Geschlossene Frakturbehandlung |  |  |
+|  | 4330 | Jochbein/-bogen, Maxilla lateral | 83 |
+| 4331 | Disimpaction Mittelgesicht | 166 |  |
+|  | 4332 | OK/UK, Distraktion und Stufenbildung | 25 |
+| 4333 | OK/UK, Stufenbildung und Verkeilung | 50 |  |
+| 4334 | OK/UK, starke Dislok. Stück/Trümmer | 83 |  |
+| 6.4 | Offene Frakturbehandlung |  |  |
+|  | 4335 | Zugang pro Etage und Seite, Maxilla | 80 |
+| 4336 | Transkonjunktivaler Zugang | 12 |  |
+| 4337 | Zugang pro Seite, Unterkiefer | 192 |  |
+| 6.5 | Zusätzliche Massnahmen |  |  |
+|  | 4340 | Dekompression der Orbita | 192 |
+| 4341 | Dekompression des Nervus opticus | 479 |  |
+|  | 4342 | Fixation kanthales Ligament | 216 |
+|  | 4343 | Drainage Sinus maxill. transnasal | 112 |
+|  | 4344 | Tamponade des Sinus maxillaris | 192 |
+| 4345 | Revision zur Stillung Nachblutung | 160 |  |
+
+- 6.6 Osteosynthese
+
+<sup>4350</sup> Perimand/transmax. Drahtung pro Stelle 33
+
+<sup>4351</sup> Interskelettale Drahtaufhängung 233
+
+<sup>4352</sup> Drahtosteosynthese 266
+
+<sup>4353</sup> Platten, Zugschrauben 332
+
+<sup>4354</sup> Fixateur externe/Craniofix, externe 120
+
+<sup>4355</sup> Pseudarthrosebeh. mit Osteosynthese 365
+
+<sup>4356</sup> L Modellplanung veraltete Fraktur 80
+
+<sup>4357</sup> Rekonstr. durchgehender UK-Defekt 665
+
+<sup>4358</sup> Entf. Osteosynthesematerial pro Stelle 83
+
+- 6.7 Transplantate
+
+<sup>4360</sup> Knochen/Knorpelentnahme zur Transpl. 83
+
+<sup>4361</sup> Konturaufbau, Formung Knochen 282
+
+- 6.8 Kiefergelenk
+
+<sup>4363</sup> Reposition Kiefergelenkluxation 12
+
+<sup>4364</sup> Exstirp. Discus/Köpfchen, pro Seite 282
+
+<sup>4365</sup> Resek. Proc. muscularis, pro Seite 216
+
+<sup>4366</sup> Ankyloseop./Arthroplastik, pro Seite 415
+
+<sup>4367</sup> Diagnostische Arthroskopie 80
+
+<sup>4368</sup> Therapeutische Arthroskopie 128
+
+- 6.9 Infektion, Fremdkörper
+
+<sup>4370</sup> Curettage osteomyelitischer Herd 100
+
+4371 Dekortikation Radio-/Osteomyelitis 365
+
+<sup>4375</sup> Dentogener Logenabszess, extraoral 112
+
+<sup>4376</sup> Op. Rev. dent. Gesichts-/Halsphlegm. 240
+
+- 6.10 Tumoren der Mundhöhle und Kiefer
+
+<sup>4380</sup> Entfernung Tumor über 1 cm 200
+
+<sup>4381</sup> Entfernung Tumor T1–T3 399
+
+<sup>4382</sup> Entfernung Tumor T4 479
+
+<sup>4383</sup> Entfernung Tumor mit Kieferresektion 639
+
+<sup>4384</sup> Unterkieferrekonstruktion 665
+
+<sup>4385</sup> L Resektionskloss 56
+
+- 6.11 Präprothetische Chirurgie
+
+<sup>4387</sup> Mundbodenplastik ausgedehnt 216
+
+<sup>4388</sup> Tuberplastik, pro Seite 91
+
+<sup>4389</sup> Aufbauende Kammplastik 166
+
+<sup>4390</sup> Hauttransplantation 133
+
+- 6.12 Kieferhöhle
+
+<sup>4393</sup> Sekundäre Deckung oroantr. Fistel 240
+
+- 6.13 Speicheldrüsen
+
+<sup>4394</sup> Entf. Speichelstein von Mundhöhle 128
+
+# 7. Endodontie
+
+- 7.1 Überkappung und Amputation, exkl. Verschluss 4440 Indirekte Überkappung 7,5
+
+<sup>4401</sup> Direkte Überkappung 10
+
+<sup>4402</sup> Vitalamputation 21
+
+<sup>4403</sup> Devitalisation der Pulpa 15
+
+- 7.2 Wurzelbehandlung in mehreren Sitzungen, mit Endometrie, exkl. Verschluss
+
+<sup>4440</sup> Pulpaexstirp. 1 Kanal mit Endometrie 52
+
+<sup>4441</sup> Pulpaexstirp. 2 Kanäle mit Endometrie 67
+
+<sup>4442</sup> Pulpaexstirp. 3 Kanäle mit Endometrie 83
+
+<sup>4450</sup> Einlage 1 Kanal mit Endometrie 39
+
+<sup>4451</sup> Einlage 2 Kanäle mit Endometrie 48
+
+<sup>4452</sup> Einlage 3 Kanäle mit Endometrie 59
+
+<sup>4455</sup> Wurzelfüllung 1 Kanal mit Endometrie 52
+
+<sup>4456</sup> Wurzelfüllung 2 Kanäle mit Endometrie 64
+
+<sup>4457</sup> Wurzelfüllung 3 Kanäle mit Endometrie 80
+
+- 7.3 Wurzelbehandlung in einer Sitzung, mit Endometrie, exkl. Verschluss
+
+<sup>4460</sup> WB 1 Sitzung 1 Kanal mit Endometrie 76
+
+<sup>4461</sup> WB 1 Sitzung 2 Kanäle mit Endometrie 101
+
+<sup>4462</sup> WB 1 Sitzung 3 Kanäle mit Endometrie 138
+
+- 7.4 Revision
+
+<sup>4465</sup> Revision Wurzelfüllung, pro 5 Min. 9
+
+- 7.5 Bleichen von Zähnen
+
+<sup>4470</sup> Zahnbleichung pro Zahn/Sitzung 32
+
+# 8. Konservierende Zahnheilkunde
+
+- 8.1 Provisorische Füllung
+
+<sup>4500</sup> Provisorische Füllung 11
+
+<sup>4501</sup> Zementfüllung einflächig 10
+
+<sup>4502</sup> Zementfüllung mehrflächig 18
+
+<sup>4503</sup> Glasionomerzementfüllung 25
+
+- 8.2 Amalgamfüllungen, exkl. Unterfüllungen und Politur
+
+<sup>4505</sup> Amalgam, 1-flächig 24
+
+<sup>4506</sup> Weiteres Amalgam, 1-flächig 11
+
+<sup>4507</sup> Amalgam, 2-flächig, Prämolar 36
+
+<sup>4508</sup> Weiteres Amalgam, 2-flächig, Prämolar 23
+
+<sup>4509</sup> Amalgam, 2-flächig, Molar 39
+
+<sup>4510</sup> Weiteres Amalgam, 2-flächig, Molar 26
+
+<sup>4511</sup> Amalgam, 3-flächig, Prämolar 45
+
+<sup>4512</sup> Weiteres Amalgam, 3-flächig, Prämolar 32
+
+<sup>4513</sup> Amalgam, 3-flächig, Molar 53
+
+<sup>4514</sup> Weiteres Amalgam, 3-flächig, Molar 40
+
+<sup>4515</sup> Amalgamaufbau, 1 Höcker, Prämolar 55
+
+<sup>4516</sup> Weiterer Amalgamaufbau, 1 Höcker, Prämolar 42
+
+<sup>4517</sup> Amalgamaufbau, 2 Höcker, Prämolar 62
+
+<sup>4518</sup> Weiterer Amalgamaufbau, 2 Höcker, Prämolar 49
+
+<sup>4519</sup> Amalgamaufbau, 1–2 Höcker, Molar 60
+
+<sup>4520</sup> Weiterer Amalgamaufbau, 1–2 Höcker, Molar 47
+
+<sup>4521</sup> Amalgamaufbau, 3–4 Höcker, Molar 81
+
+<sup>4522</sup> Weiterer Amalgamaufbau, 3–4 Höcker, Molar 68
+
 Taxpunkte
 
-4142
-4143
-4144
-4145
-4146
-4147
-3.4
+- 8.3 Amalgamfüllungen Milchzähne, inkl. Unterfüllung, inkl. Politur
 
-Kompositschienung, p. Zwischenraum
-Hilfsteil in Kunststoffschienung
-Schienungsentfernung, p. Zwischenraum
+<sup>4523</sup> Amalgam Milchzahn, 1-flächig 24
 
-40
-16
-15
+<sup>4524</sup> Weiteres Amalgam, Milchzahn, 1-flächig 11
 
-Zahnfleischepithese
-4155 L
+Amalgam Milchzahn, 2-flächig 36
 
-Zahnfleischepithese
+<sup>4526</sup> Weiteres Amalgam, Milchzahn, 2-flächig 23
 
-4.
+<sup>4527</sup> Amalgam Milchzahn, 3-flächig 45
 
-Dysfunktionen und Myoarthropathien (MAP)
+<sup>4528</sup> Weiteres Amalgam, Milchzahn, 3-flächig 32
 
-4.1
+<sup>4529</sup> Konturbandfüllung beim Milchzahn 55
 
-Befund
-4160
-4161
-4162
-4163
-4164
-4165
-4166
-4167
-4168
-4169
+- 8.4 Polieren von Amalgamfüllungen Politur Amalgamfüllung, 1–2-flächig 7
 
-4.2
+<sup>4531</sup> Politur Amalgamfüllung, 3- bis mehrflächig 12
 
-83
-45
-9
-25
-35
-32
+<sup>4532</sup> Aufpolieren alter Füllungen, pro Füllung 4
 
-Parodontale Schienung
-4150
-4151
-4152
+- 8.5 Kompositfüllungen, exkl. Bonding, exkl. Unterfüllung, inkl. Politur Kompositfüllung, 1-flächig 35
 
-3.5
+<sup>4536</sup> Weitere Kompositfüllung, 1-flächig 22
 
-Parodontaloperation, Einzelzahn
-Paro-Op. in Kombination mit 4140/41
-Attachmentgewinn, pro 5 Min.
-Parodontalchir. Revision, pro Zahn
-Parodontalabszessbehandlung
-Parodontalchirurg. Nachbehandlung
+<sup>4537</sup> Kompositfüllung, interdental, Front 41
 
-MAP-Anamnese und Aufklärung,
-pro 5 Min.
-Befundaufnahme MAP-Recallpatient
-Funktionsbefund
-Provokationstest
-Resilienztest
-Muskelbefund
-Kieferrelation und Okklusion
-Diagnose Okklusionsstörungen
-Schlifffacette/Parafunktionen
-Kiefergelenksuntersuchung
+<sup>4538</sup> Weiteres Komposit, interdental, Front 28
 
-105
+<sup>4539</sup> Kompositeckenaufbau 49
 
-9
-9
-13
-16
-14
-16
-33
-13
-9,5
-5
+Weiterer Kompositeckenaufbau 36
 
-Einschleiftherapie
-4170
-4171
-4172
+<sup>4541</sup> Kompositfüllung, 2-flächig, Prämolar 41
 
-1. 10. 02 - 38
+<sup>4542</sup> Weiteres Komposit, 2-flächig, Prämolar 28
 
-Okklusionsanalyse im Artikulator
-Einschleifplan
-Einschleifen, pro 5 Min.
+<sup>4543</sup> Kompositfüllung, 2-flächig, Molar 52
 
-23
-34
-9
+<sup>4544</sup> Weiteres Komposit, 2-flächig, Molar 39
 
-5
+Kompositfüllung, 3-flächig, Prämolar 62
 
-415.439.5
+<sup>4546</sup> Weiteres Komposit, 3-flächig, Prämolar 49
 
-Gebührenordn. f. Zentrum f. Zahn-, Mund- und Kieferheilkunde
-Taxpunkte
+<sup>4547</sup> Kompositfüllung, 3-flächig, Molar 67
 
-4.3
+<sup>4548</sup> Weiteres Komposit, 3-flächig, Molar 54
 
-Schienentherapie
-4175 L
-4176 L
-4177 L
-4178 L
-4179 L
-4180
-4181
-4182
+<sup>4549</sup> Kompositaufbau, 1 Höcker, Prämolar 60
 
-4.4
-
-Instruktion physikalische Therapie
-Instruktion Physiotherapie
-Physikalische Therapie
-Myofunktionelle Therapie
-
-14
-27
-12
-9
-
-Nachkontrollen
-4190
-4191
-
-MAP-Nachkontrolle
-Nachschleifen Schiene, pro 5 Min.
-
-5.
-
-Zahnärztliche Chirurgie/Oralchirurgie
-
-5.1
-
-Zahnentfernungen
-4200
-4201
-4202
-4203
-4204
-4205
-4206
-4207
-4208
-4209
-
-6
-
-30
-79
-87
-137
-35
-36
-34
-56
-
-Physio- und physikalische Therapie
-4185
-4186
-4187
-4188
-
-4.5
-
-Tiefziehschiene
-Kunststoffschiene, inkl. Einschleifen
-Michiganschiene
-Metallschiene
-Pivotierungsschiene
-Frontzahn-Jig
-Abänderung einer Schiene, einfach
-Abänderung einer Schiene, aufwendig
-
-Extraktion einwurzliger Zahn
-Extraktion mehrwurzliger Zahn
-Extraktion mit Separieren
-Extraktion unter Aufklappung
-Extraktion, Aufklappung
-und Separieren
-Hemisektion, Wurzelamputation
-Entfernung retinierter Zahn, einfach
-Entfernung retinierter Zahn, schwer
-Zahnentfernung zur Transplantation
-Entfernung ankylosierter Milchzahn
-
-16
-9
-
-8,5
-14
-39
-65
-90
-24
-83
-116
-116
-26
-
-Gebührenordn. f. Zentrum f. Zahn-, Mund- und Kieferheilkunde
-
-415.439.5
-Taxpunkte
-
-5.2
-
-Chirurgische Eingriffe an Weichteilen
-4210
-4211
-4212
-4213
-4214
-4215
-4216
-4217
-4218
-4219
-4220
-4221
-4223
-4224
-4225
-4226
-4227
-4228
-
-5.3
-
-Kleine Exzision
-Probeexzision
-Mundschleimhautbehandlung
-Exzision Reizfibrom/Papillom usw.
-Exzision Epulis usw.
-Operation einer Ranula
-Speichelsteinentfernung
-Entfernung Fremdkörper
-aus Weichteilen
-Lippenbandkorrektur usw.
-Schlotterkammexzision, pro Quadrant
-Vestibulumplastik, pro Kiefer
-Mundbodenplastik
-Schleimhautentnahme, Gaumen
-Schleimhautentnahme, Wange
-Unterfütterung einer Platte
-Einbinden von Platte pro Stelle
-Abszesseröffnung
-Eröffnung eines Logenabszesses
-
-14
-14
-11
-58
-61
-92
-50
-74
-35
-72
-125
-145
-110
-90
-11
-11
-21
-45
-
-Chirurgische Eingriffe am Knochen
-4230
-4231
-4232
-4233
-4234
-4235
-4236
-4237
-4238
-4239 L
-4240
-4241
-
-1. 10. 02 - 38
-
-Apikale Lüftung
-Wurzelspitzenresektion
-Jede weitere in gleicher Sitzung
-Wurzelspitzenresektion mit Füllung
-Jede weitere in gleicher Sitzung
-Zystenoperation ohne Auffüllen
-Zystenoperation mit Auffüllen
-Zystenoperation zur Mundhöhle
-Zystenoperation Nasen-/Kieferhöhle
-Eingliedern eines Obturators
-Anpassen Obturator, pro Sitzung
-Revision am Alveolarfortsatz
-
-12
-77
-56
-132
-96
-99
-115
-110
-145
-34
-23
-55
-
-7
-
-415.439.5
-
-Gebührenordn. f. Zentrum f. Zahn-, Mund- und Kieferheilkunde
-Taxpunkte
-
-4242
-4243
-4244
-4245
-4246
-5.4
-
-4259
-4260
-
-Knochenaugmentation mit Implantat
-Knochenaugmentation selbst. Eingriff
-Entfernung der Membran
-
-83
-166
-25
-
-Spülung Kieferhöhle durch Alveole
-Spülung Kieferhöhle Fossa canina
-Kieferhöhlenverschluss vestibulär
-Kieferhöhlenverschluss palatinal
-Fremdkörperentfernung Kieferhöhle
-
-23
-29
-123
-179
-56
-
-Replantation/Reposition Zahn
-Alveolarfortsatzreposition, einfach
-Alveolarfortsatzreposition, schwer
-
-11
-23
-45
-
-Schienungen
-4275
-4276
-4277 L
-
-8
-
-83
-8,5
-
-Traumatologie
-4270
-4271
-4272
-
-5.8
-
-68
-192
-115
-34
-23
-
-Behandlung der Kieferhöhle
-4265
-4266
-4267
-4268
-4269
-
-5.7
-
-Erstbeurteilung und Aufklärung
-Implantat
-Weiteres Implantat, gl. Aufklappung
-Wiedereröffnung Implantat
-Montage und Demontage
-von Hilfsteilen
-Entfernung eingeheiltes Implantat
-Entfernung nicht eingeheiltes Implantat
-
-GTR (Guided Tissue Regeneration) – Chirurgie
-4261
-4262
-4263
-
-5.6
-
-79
-92
-101
-107
-95
-
-Implantation
-4250
-4253
-4254
-4257
-4258
-
-5.5
-
-Fremdkörperentfernung aus Knochen
-Abtragen von Spina nasalis usw.
-Osteotomie am Alveolarfortsatz
-Entfernung Tumor
-Transplantation eines Zahnkeims
-
-Drahtliguren, pro Quadrant
-Drahtschiene, direkt, pro Quadrant
-Drahtschiene, indirekt, pro Quadrant
-
-34
-45
-40
-
-Gebührenordn. f. Zentrum f. Zahn-, Mund- und Kieferheilkunde
-
-415.439.5
-Taxpunkte
-
-4278 L
-4279
-4280
-4281
-4282 L
-4283
-4284
-4285
-4286
-4287 L
-4288
-5.9
-
-Drahtkunststoffschiene, p. Quadrant
-Jede weitere Ligatur
-Schienen-Überzug m. Autoplymerisat
-Kunststoffschiene direkt
-Schiene zementiert
-Entfernen einzementierte Schiene
-Entfernen einligierte Schiene
-Wiedereinzementieren einer Schiene
-Erneute Fixation Drahtschiene, p. Lig.
-Kinnkappenverband
-Anlegen von intermaxillären Zügen
-
-40
-5,5
-45
-43
-101
-68
-34
-56
-5,5
-45
-36
-
-Diverse Leistungen
-4290
-4291
-4293
-4294
-4295
-4297
-4298 L
-4299
-
-Wundkontrolle
-Wundbehandlung
-Behandlung einer Nachblutung
-Massnahmen bei Gerinnungsstörungen
-Naht. pro Naht
-Wundverband
-Verbandplatte
-Injektion ins Kiefergelenk
-
-6.
-
-Kieferchirurgie
-
-6.1
-
-Sekundäre Spaltchirurgie
-4300
-4301
-4302
-4303
-4304
-4305
-4306
-4307
-4308
-4309
-
-1. 10. 02 - 38
-
-Gaumen: Korrektur Knochen
-Osteoplastik
-Gaumen: Korrektur Weichteile
-Restlochverschl./Verschiebeplast.
-Velumplastik
-Pharynxplastik
-Pharynximplantat
-Lippe und Kiefer, einseitig
-Lippe, einseitig
-Stiellappen, erster Eingriff
-
-12
-18
-28
-11
-4
-6,5
-34
-11
-
-498
-287
-271
-158
-479
-399
-80
-431
-382
-332
-
-9
-
-415.439.5
-
-Gebührenordn. f. Zentrum f. Zahn-, Mund- und Kieferheilkunde
-Taxpunkte
-
-4310
-4311
-4312
-4313
-4314
-6.2
-
-Jochbein/-bogen, Maxilla lateral
-Disimpaction Mittelgesicht
-OK/UK, Distraktion und Stufenbildung
-OK/UK, Stufenbildung und Verkeilung
-OK/UK, starke Dislok. Stück/Trümmer
-
-83
-166
-25
-50
-83
-
-Zugang pro Etage und Seite, Maxilla
-Transkonjunktivaler Zugang
-Zugang pro Seite, Unterkiefer
-
-80
-12
-192
-
-Zusätzliche Massnahmen
-4340
-4341
-4342
-4343
-4344
-4345
-
-10
-
-432
-125
-150
-365
-316
-199
-80
-125
-69
-
-Offene Frakturbehandlung
-4335
-4336
-4337
-
-6.5
-
-Alveolarforts. osteotomie horizontal
-Alveolarforts. osteotomie vertikal
-Alveolarforts. osteotomie isoliert
-Kieferosteotomie vollst., pro Stelle
-Kieferosteotomie unvollst. Durchtr.
-Zungenreduktionsplastik
-Operationsplanung an Modellen
-Diagnostisches Set up
-Prediction planning, Simulografie
-
-Geschlossene Frakturbehandlung
-4330
-4331
-4332
-4333
-4334
-
-6.4
-
-166
-58
-125
-166
-83
-
-Kieferorthopädische Chirurgie
-4320
-4321
-4322
-4323
-4324
-4325
-4326 L
-4327 L
-4328 L
-
-6.3
-
-Stiellappen, zweiter Eingriff
-Lippenrotplastik
-Whistling deformity, Amorbogen
-Nasenstegverlängerung
-Naseneingangskorrektur
-
-Dekompression der Orbita
-Dekompression des Nervus opticus
-Fixation kanthales Ligament
-Drainage Sinus maxill. transnasal
-Tamponade des Sinus maxillaris
-Revision zur Stillung Nachblutung
-
-192
-479
-216
-112
-192
-160
-
-Gebührenordn. f. Zentrum f. Zahn-, Mund- und Kieferheilkunde
-
-415.439.5
-Taxpunkte
-
-6.6
-
-Osteosynthese
-4350
-4351
-4352
-4353
-4354
-4355
-4356 L
-4357
-4358
-
-6.7
-
-83
-282
-
-Reposition Kiefergelenkluxation
-Exstirp. Discus/Köpfchen, pro Seite
-Resek. Proc. muscularis, pro Seite
-Ankyloseop./Arthroplastik, pro Seite
-Diagnostische Arthroskopie
-Therapeutische Arthroskopie
-
-12
-282
-216
-415
-80
-128
-
-Infektion, Fremdkörper
-4370
-4371
-4375
-4376
-
-6.10
-
-Knochen/Knorpelentnahme zur Transpl.
-Konturaufbau, Formung Knochen
-
-Kiefergelenk
-4363
-4364
-4365
-4366
-4367
-4368
-
-6.9
-
-33
-233
-266
-332
-120
-365
-80
-665
-83
-
-Transplantate
-4360
-4361
-
-6.8
-
-Perimand/transmax. Drahtung pro Stelle
-Interskelettale Drahtaufhängung
-Drahtosteosynthese
-Platten, Zugschrauben
-Fixateur externe/Craniofix, externe
-Pseudarthrosebeh. mit Osteosynthese
-Modellplanung veraltete Fraktur
-Rekonstr. durchgehender UK-Defekt
-Entf. Osteosynthesematerial pro Stelle
-
-Curettage osteomyelitischer Herd
-Dekortikation Radio-/Osteomyelitis
-Dentogener Logenabszess, extraoral
-Op. Rev. dent. Gesichts-/Halsphlegm.
-
-100
-365
-112
-240
-
-Tumoren der Mundhöhle und Kiefer
-4380
-4381
-4382
-4383
-4384
-4385 L
-
-1. 10. 02 - 38
-
-Entfernung Tumor über 1 cm
-Entfernung Tumor T1–T3
-Entfernung Tumor T4
-Entfernung Tumor mit Kieferresektion
-Unterkieferrekonstruktion
-Resektionskloss
-
-200
-399
-479
-639
-665
-56
-
-11
-
-415.439.5
-
-Gebührenordn. f. Zentrum f. Zahn-, Mund- und Kieferheilkunde
-Taxpunkte
-
-6.11
-
-Präprothetische Chirurgie
-4387
-4388
-4389
-4390
-
-6.12
-
-Sekundäre Deckung oroantr. Fistel
-
-Entf. Speichelstein von Mundhöhle
-
-7.
-
-Endodontie
-
-7.1
-
-Überkappung und Amputation, exkl. Verschluss
-4440
-4401
-4402
-4403
-
-7,5
-10
-21
-15
-
-Pulpaexstirp. 1 Kanal mit Endometrie
-Pulpaexstirp. 2 Kanäle mit Endometrie
-Pulpaexstirp. 3 Kanäle mit Endometrie
-Einlage 1 Kanal mit Endometrie
-Einlage 2 Kanäle mit Endometrie
-Einlage 3 Kanäle mit Endometrie
-Wurzelfüllung 1 Kanal mit Endometrie
-Wurzelfüllung 2 Kanäle mit Endometrie
-Wurzelfüllung 3 Kanäle mit Endometrie
-
-52
-67
-83
-39
-48
-59
-52
-64
-80
-
-Wurzelbehandlung in einer Sitzung,
-mit Endometrie, exkl. Verschluss
-4460
-4461
-4462
-
-12
-
-Indirekte Überkappung
-Direkte Überkappung
-Vitalamputation
-Devitalisation der Pulpa
-
-128
-
-Wurzelbehandlung in mehreren Sitzungen,
-mit Endometrie, exkl. Verschluss
-4440
-4441
-4442
-4450
-4451
-4452
-4455
-4456
-4457
-
-7.3
-
-240
-
-Speicheldrüsen
-4394
-
-7.2
-
-216
-91
-166
-133
-
-Kieferhöhle
-4393
-
-6.13
-
-Mundbodenplastik ausgedehnt
-Tuberplastik, pro Seite
-Aufbauende Kammplastik
-Hauttransplantation
-
-WB 1 Sitzung 1 Kanal mit Endometrie
-WB 1 Sitzung 2 Kanäle mit Endometrie
-WB 1 Sitzung 3 Kanäle mit Endometrie
-
-76
-101
-138
-
-Gebührenordn. f. Zentrum f. Zahn-, Mund- und Kieferheilkunde
-
-415.439.5
-Taxpunkte
-
-7.4
-
-Revision
-4465
-
-7.5
-
-Revision Wurzelfüllung, pro 5 Min.
-
-Bleichen von Zähnen
-4470
-
-Zahnbleichung pro Zahn/Sitzung
-
-8.
-
-Konservierende Zahnheilkunde
-
-8.1
-
-Provisorische Füllung
-4500
-4501
-4502
-4503
-
-8.2
-
-9
-
-Provisorische Füllung
-Zementfüllung einflächig
-Zementfüllung mehrflächig
-Glasionomerzementfüllung
-
-32
-
-11
-10
-18
-25
-
-Amalgamfüllungen, exkl. Unterfüllungen und Politur
-4505
-4506
-4507
-4508
-4509
-4510
-4511
-4512
-4513
-4514
-4515
-4516
-4517
-4518
-4519
-4520
-4521
-4522
-
-1. 10. 02 - 38
-
-Amalgam, 1-flächig
-Weiteres Amalgam, 1-flächig
-Amalgam, 2-flächig, Prämolar
-Weiteres Amalgam, 2-flächig, Prämolar
-Amalgam, 2-flächig, Molar
-Weiteres Amalgam, 2-flächig, Molar
-Amalgam, 3-flächig, Prämolar
-Weiteres Amalgam, 3-flächig, Prämolar
-Amalgam, 3-flächig, Molar
-Weiteres Amalgam, 3-flächig, Molar
-Amalgamaufbau, 1 Höcker, Prämolar
-Weiterer Amalgamaufbau, 1 Höcker, Prämolar
-Amalgamaufbau, 2 Höcker, Prämolar
-Weiterer Amalgamaufbau, 2 Höcker, Prämolar
-Amalgamaufbau, 1–2 Höcker, Molar
-Weiterer Amalgamaufbau,
-1–2 Höcker, Molar
-Amalgamaufbau, 3–4 Höcker, Molar
-Weiterer Amalgamaufbau,
-3–4 Höcker, Molar
-
-24
-11
-36
-23
-39
-26
-45
-32
-53
-40
-55
-42
-62
-49
-60
-47
-81
-68
-
-13
-
-415.439.5
-
-Gebührenordn. f. Zentrum f. Zahn-, Mund- und Kieferheilkunde
-Taxpunkte
-
-8.3
-
-Amalgamfüllungen Milchzähne, inkl. Unterfüllung,
-inkl. Politur
-4523
-4524
-4525
-4526
-4527
-4528
-4529
-
-8.4
-
-Politur Amalgamfüllung, 1–2-flächig
-Politur Amalgamfüllung, 3- bis mehrflächig
-Aufpolieren alter Füllungen, pro Füllung
-
-7
-12
-4
-
-Kompositfüllungen, exkl. Bonding, exkl. Unterfüllung,
-inkl. Politur
-4535
-4536
-4537
-4538
-4539
-4540
-4541
-4542
-4543
-4544
-4545
-4546
-4547
-4548
-4549
-4550
-4551
-4552
-
-14
-
-24
-11
-36
-23
-45
-32
-55
-
-Polieren von Amalgamfüllungen
-4530
-4531
-4532
-
-8.5
-
-Amalgam Milchzahn, 1-flächig
-Weiteres Amalgam, Milchzahn, 1-flächig
-Amalgam Milchzahn, 2-flächig
-Weiteres Amalgam, Milchzahn, 2-flächig
-Amalgam Milchzahn, 3-flächig
-Weiteres Amalgam, Milchzahn, 3-flächig
-Konturbandfüllung beim Milchzahn
-
-Kompositfüllung, 1-flächig
-Weitere Kompositfüllung, 1-flächig
-Kompositfüllung, interdental, Front
-Weiteres Komposit, interdental, Front
-Kompositeckenaufbau
-Weiterer Kompositeckenaufbau
-Kompositfüllung, 2-flächig, Prämolar
-Weiteres Komposit, 2-flächig, Prämolar
-Kompositfüllung, 2-flächig, Molar
-Weiteres Komposit, 2-flächig, Molar
-Kompositfüllung, 3-flächig, Prämolar
-Weiteres Komposit, 3-flächig, Prämolar
-Kompositfüllung, 3-flächig, Molar
-Weiteres Komposit, 3-flächig, Molar
-Kompositaufbau, 1 Höcker, Prämolar
 Weiterer Kompositaufbau,
-1 Höcker, Prämolar
-Kompositaufbau, 2 Höcker, Prämolar
-Weiterer Kompositaufbau,
-2 Höcker, Prämolar
 
-35
-22
-41
-28
-49
-36
-41
-28
-52
-39
-62
-49
-67
-54
-60
-48
-69
-56
+1 Höcker, Prämolar 48
 
-Gebührenordn. f. Zentrum f. Zahn-, Mund- und Kieferheilkunde
+<sup>4551</sup> Kompositaufbau, 2 Höcker, Prämolar 69
 
-415.439.5
+<sup>4552</sup> Weiterer Kompositaufbau,
+
+2 Höcker, Prämolar 56
+
+| 4553 | Kompositaufbau, 1–2 Höcker, Molar | 74 |
+|---|---|---|
+| 4554 | Weiterer Kompositaufbau, 1–2 Höcker, Molar | 61 |
+| 4555 | Kompositaufbau, 3–4 Höcker, Molar | 82 |
+| 4556 | Weiterer Kompositaufbau, 3–4 Höcker, Molar | 69 |
+
+- 8.6 Kompositfüllungen Milchzähne, inkl. Unterfüllung, inkl. Politur
+
+<sup>4557</sup> Kompositaufbau, Milchzahn, 1-flächig 28
+
+<sup>4558</sup> Weiteres Komposit, Milchzahn, 1-flächig 15
+
+<sup>4559</sup> Komposit Milchzahn, interdental, Front 33
+
+<sup>4560</sup> Weiteres Komposit, Milchz., interdental, Front 20
+
+<sup>4561</sup> Komposit Milchzahn, 2-flächig 33
+
+<sup>4562</sup> Weiteres Komposit, Milchzahn, 2-flächig 20
+
+<sup>4563</sup> Komposit Milchzahn, 3-flächig 50
+
+<sup>4564</sup> Weiteres Komposit, Milchzahn, 3-flächig 37
+
+- 8.7 Keramik- und Kunststoffinlay, indirekt, exkl. Bonding
+
+<sup>4565</sup> L Keramik-/Kunststoffinlay, indirekt, 1-flächig 151
+
+<sup>4566</sup> L Keramik-/Kunststoffinlay, indirekt, 2-flächig 175
+
+<sup>4567</sup> L Keramik-/Kunststoffinlay, indirekt, 3-flächig 204
+
+- 8.8 Kunststoffinlay direkt, exkl. Bonding
+
+<sup>4570</sup> Kunststoffinlay, direkt, 1-flächig 105
+
+<sup>4571</sup> Kunststoffinlay, direkt, 2-flächig 145
+
+<sup>4572</sup> Kunststoffinlay, direkt, 3-flächig 175
+
+- 8.9 CEREC-Inlay direkt, inkl. Einsetzen, Nachbearbeiten und Politur
+
+| 4570 C | Cerec-Inlay, 1-flächig | 130 |
+|---|---|---|
+| 4571 C | Cerec-Inlay, 2-flächig | 175 |
+| 4572 C | Cerec-Inlay, 3-flächig | 215 |
+| 4573 C | Cerec-Onlay, 1 Höcker | 235 |
+| 4574 C | Cerec-Onlay, 2 und mehr Höcker | 255 |
+| 4575 C | Cerec-Schalenverblendung, int. charakt. | 190 |
+| 4576 C | Cerec-Schalenverblendung, ext. charakt. | 230 |
+
+- 8.10 Schalenverblendung, exkl. Bonding Kunststoffschale, konfektioniert 107
+
+<sup>4576</sup> Porzellanschale, konfektioniert 107
+
+4577 L Kunststoff-/Porzellanschale, indirekt 150
+
+<sup>4578</sup> Kunststoffüberzug, direkt 48
+
+- 8.11 Bondtechnik und Versiegelung
+
+|  | Schmelzätzung, inkl. Haftvermittler | 5,5 |
+|---|---|---|
+| 4581 | Dentinvorbehandlung, inkl. Haftvermittler | 4,5 |
+| 4582 | Fissurenversiegelung, pro Zahn | 8,5 |
+| 4583 | Erweiterte Fissurenversiegelung | 18 |
+
+- 8.12 Goldfüllung
+
+|  |  | Stopfgoldfüllung, 1-flächig | 86 |
+|---|---|---|---|
+|  | 4586 L | Goldgussfüllung, 1-flächig | 137 |
+| 4587 L | Goldgussfüllung, 2-flächig | 164 |  |
+| 4588 L | Goldgussfüllung, 3-flächig | 184 |  |
+| 8.13 | Setzen von Stiften und Schrauben |  |  |
+|  |  | Parapulpärer Stift/Schraube | 5 |
+| 4591 | Intrakanalärer Stift | 22 |  |
+| 4592 | Intrakanaläre Schraube | 16 |  |
+
+- 8.14 Unterfüllung
+
+<sup>4594</sup> Zement-Unterfüllung 4,5 Liner-, Lack-Unterlage 3
+
+# 9. Prothetik
+
+- 9.1 Totalprothetik L Totalprothese 266 4601 L Sofort-/Immediatprothese 119
+- 9.2 Teilprothetik 4610 L Provisorische Kunststoffprothese 63 4611 L Kunststoffprothese 152 4612 L Modellgussprothese 235
+- 9.3 Hybridprothetik 4615 L Hybridprothese 312
+- 9.4 Hilfsteile
+
+<sup>4620</sup> Fixation einer Retention, direkt 45
+
+<sup>4621</sup> Einbau Rentention/Geschiebe, direkt 45
+
+<sup>4622</sup> Weitere Retention/Geschiebe 23
+
+- 9.5 Diverses
+
+<sup>4630</sup> L Individ. Abformung, Totalprothese 41
+
+<sup>4631</sup> L Individ. Abformung, Teilprothese 28
+
+<sup>4632</sup> L Kompressionsabdruck 60
+
+<sup>4633</sup> Bestimmung der vertikalen Relation 22
+
+<sup>4634</sup> Farbe- und Formauswahl 9
+
+<sup>4635</sup> Diagnostisches Aufstellen 92
+
+<sup>4636</sup> Individuelles Aufstellen am Pat. 35
+
+<sup>4637</sup> Frontzahneinprobe Teilprothese 26
+
+<sup>4638</sup> Instruktion Handhabung Prothese 12
+
+<sup>4639</sup> Prothetische Nachsorge mit Retouche 22
+
+<sup>4640</sup> Prothetische Nachsorge ohne Retouche 14
+
+- 9.6 Reparaturen
+
+<sup>4650</sup> L Rep. ohne Abformung, ohne Inspektion 12
+
+<sup>4651</sup> L Rep. ohne Abformung, mit Inspektion 20
+
+<sup>4652</sup> L Reparatur mit Abformung 50
+
+<sup>4653</sup> L Reparatur mit Abformung, inkl. Gegenbiss 61
+
+<sup>4654</sup> LKlammer 9
+
+<sup>4655</sup> L Künstlicher Zahn 7
+
+- 9. 7 Unterfütterung
+
+<sup>4670</sup> L Unterfütterung Totalprothese, indirekt 74
+
+<sup>4671</sup> L Unterfütterung Teilprothese, indirekt 42
+
+<sup>4672</sup> Unterfütterung Totalprothese, direkt 51
+
+<sup>4673</sup> Unterfütterung Teilprothese, direkt 44
+
+- 9.8 Konditionieren oder provisorische Unterfütterung der Prothese
+
+<sup>4690</sup> Prov. Unterfütterung Prothese 46
+
+<sup>4691</sup> Prov. Unterfütterung mit Nachhärtung 69
+
+# 10. Kronen- und Brückenprothetik
+
+- 10.1 Kronen L Teilkrone 220 4701 L Vollgusskrone, -stiftkrone 183
+
+<sup>4702</sup> Verblendkrone 183
+
+4703 L Stiftkrone verblendet 182
+
+4704 L Teleskopkrone 232
+
+L Teleskopkrone verblendet 232
+
+4706 L Stiftkappe 130
+
+4707 L VMK mit Porzellanstufe/Jacketkrone 221
+
+4708 L VMK, VMK-Stiftkrone 187
+
+- 10.2 Zwischenglieder L Zwischenglied, unverblendet 30 4711 L Zwischenglied, kunststoffverblendet 55 4712 L Erstes VMK-Zwischenglied 118 4713 L Jedes weitere VMK-Zwischenglied 97
+- 10.3 Adhäsivbrücken L Adhäsivbrücke, 3-gliedrig 268 4716 L Zusätzlicher Pfeiler in Adhäsivbrücke 68
+- 10.4 Provisorien L Gegossene Schutzkappe 91
+
+<sup>4721</sup> Vorfabrizierte Stahlkrone 63
+
+<sup>4722</sup> Alu-Hülsen-Provisorium 16
+
+4723 Vorfabr. Kunststoffkronenprovisorium 24
+
+<sup>4724</sup> Prov. Kunststoffkrone, direkt 38
+
+L
+
+Prov. Kunststoffkrone, indirekt 20
+
+4726 L Prov. Brücke, 3-gliedrig, indirekt 44
+
+4727 L Weiteres Glied, indirekt 12
+
+<sup>4728</sup> Prov. Brücke, 3-gliedrig, direkt 60
+
+<sup>4729</sup> Weiteres Glied, direkt 18
+
+Reparatur eines Provisoriums 32
+
+4731 L Langfristige prov. Kunststoffkrone 132
+
+<sup>4732</sup> L Langfristige prov. Kunststoffbrücke, 152 3-gliedrig
+
+<sup>4733</sup> L Jeder weitere Pfeiler 23
+
+<sup>4734</sup> L Jedes weitere Zwischenglied 12
+
+- 10.5 Stumpfaufbau
+
+<sup>4750</sup> L Gegossener Stumpfaufbau, direkt 133
+
+<sup>4751</sup> L Gegossener Stumpfaufbau, indirekt 110
+
+4752 Schrauben-/Stiftaufbau plast. Mat. 91
+
+4753 Vorfabrizierter Aufbau 100
+
+- 10.6 Zementieren
+
+<sup>4755</sup> Provisorisches Zementieren Krone 15
+
+<sup>4756</sup> Rezementieren Krone 35
+
+<sup>4757</sup> Prov. Zementieren Brücke, 3-gliedrig 34
+
+<sup>4758</sup> Zementieren zusätzlicher Pfeiler 11
+
+<sup>4759</sup> Entfernen prov. zementierter Brücke 16
+
+<sup>4760</sup> Entfernen zusätzlicher Pfeiler 5,5
+
+<sup>4761</sup> Rezementieren Brücke, 3-gliedrig 52
+
+<sup>4762</sup> Rezementieren zusätzlicher Pfeiler 23
+
+- 10.7 Allgemeine Leistungen
+
+<sup>4765</sup> Überabformung 17
+
+<sup>4766</sup> L Übertragungskappeneinprobe 14
+
+<sup>4767</sup> L Zusätzliche Wurzelkappeneinprobe 23
+
+<sup>4768</sup> Behandlung des vitalen Stumpfes 5
+
+<sup>4769</sup> Auffüllen von Dentindefekten 12
+
+<sup>4770</sup> Farbbestimmung durch Zahnarzt 8
+
+<sup>4771</sup> L Charakterisierung inkl. Farbe 17
+
+<sup>4772</sup> L Lötfixation ohne Sägen 13
+
+<sup>4773</sup> L Lötfixation mit Sägen 23
+
+<sup>4774</sup> Retention mit parapulp. Stift 23
+
+<sup>4775</sup> L Geschiebe, Fräsung, Verschraubung 68
+
+<sup>4776</sup> L Krone unter Klammer, Mehraufwand 95
+
+<sup>4777</sup> Nachkontrolle Kr.-Br. ohne Korr. 15
+
+<sup>4778</sup> Nachkontrolle Kr.-Br. mit Korr. 28
+
 Taxpunkte
 
-4553
-4554
-4555
-4556
-8.6
-
-69
-
-Kompositaufbau, Milchzahn, 1-flächig
-Weiteres Komposit, Milchzahn, 1-flächig
-Komposit Milchzahn, interdental, Front
-Weiteres Komposit, Milchz., interdental, Front
-Komposit Milchzahn, 2-flächig
-Weiteres Komposit, Milchzahn, 2-flächig
-Komposit Milchzahn, 3-flächig
-Weiteres Komposit, Milchzahn, 3-flächig
-
-28
-15
-33
-20
-33
-20
-50
-37
-
-Keramik-/Kunststoffinlay, indirekt, 1-flächig
-Keramik-/Kunststoffinlay, indirekt, 2-flächig
-Keramik-/Kunststoffinlay, indirekt, 3-flächig
-
-151
-175
-204
-
-Kunststoffinlay direkt, exkl. Bonding
-4570
-4571
-4572
-
-8.9
-
-61
-82
-
-Keramik- und Kunststoffinlay, indirekt, exkl. Bonding
-4565 L
-4566 L
-4567 L
-
-8.8
-
-74
-
-Kompositfüllungen Milchzähne, inkl. Unterfüllung,
-inkl. Politur
-4557
-4558
-4559
-4560
-4561
-4562
-4563
-4564
-
-8.7
-
-Kompositaufbau, 1–2 Höcker, Molar
-Weiterer Kompositaufbau,
-1–2 Höcker, Molar
-Kompositaufbau, 3–4 Höcker, Molar
-Weiterer Kompositaufbau,
-3–4 Höcker, Molar
-
-Kunststoffinlay, direkt, 1-flächig
-Kunststoffinlay, direkt, 2-flächig
-Kunststoffinlay, direkt, 3-flächig
-
-105
-145
-175
-
-CEREC-Inlay direkt, inkl. Einsetzen,
-Nachbearbeiten und Politur
-4570 C
-4571 C
-4572 C
-4573 C
-4574 C
-4575 C
-4576 C
-
-1. 10. 02 - 38
-
-Cerec-Inlay, 1-flächig
-Cerec-Inlay, 2-flächig
-Cerec-Inlay, 3-flächig
-Cerec-Onlay, 1 Höcker
-Cerec-Onlay, 2 und mehr Höcker
-Cerec-Schalenverblendung, int. charakt.
-Cerec-Schalenverblendung, ext. charakt.
-
-130
-175
-215
-235
-255
-190
-230
+- 10.8 Reparaturen
 
-15
+| 4785 L | Ersatz einer Facette, indirekt | 109 |
+|---|---|---|
+| 4786 | Ersatz einer Kunststoff-Facette | 44 |
+| 4787 | Ersatz einer VMK-Facette Kunststoff | 74 |
+| 4788 L | Wiederbefestigen Adhäsivbrücke | 138 |
+| 4789 | Entfernen Gussfüllung, Krone/Trennen | 18 |
+| 4790 | Entfernen Stift oder Schraube | 24 |
 
-415.439.5
+# 11. Kieferorthopädie
 
-Gebührenordn. f. Zentrum f. Zahn-, Mund- und Kieferheilkunde
-Taxpunkte
+- 11.1 Kieferorthopädische Befundaufnahme und Behandlungsplan
 
-8.10
+| 4800 | Erste Beurteilung und Beratung | 30 |
+|---|---|---|
+| 4801 | Kieferorthopädische Anamnese | 15 |
+| 4802 | Status präsens mit Mundhygiene | 15 |
+| 4803 | Funktionsanalyse | 11 |
+| 4804 | Kooperationsdiagnostik | 11 |
+| 4805 | Besprechung Patient/Eltern | 46 |
+| 4806 | Platzanalyse | 42 |
+| 4806 L | Bearbeitung diagnostisches Set up | 76 |
+| 4808 | Durchzeichnung FR für IV | 45 |
+| 4809 | Komplizierte Fernröntgenanalyse | 62 |
+| 4810 | Planung für alle Apparatetypen | 36 |
+| 4811 | Instruktion Patient/Eltern | 17 |
+| 4815 L | Platte mit aktivierbaren Elementen | 79 |
+| 4816 L | Retentionsplatte | 75 |
+| 4817 L | Bimaxilläres Gerät | 132 |
+| 4818 L | Aufbissschiene | 79 |
+| 4819 L | Positioner individuell | 63 |
+| 4820 L | Vorhofplatte individuell | 61 |
+| 4821 | Schiefe Ebene im Munde hergestellt | 57 |
+| 4822 L | Kopf-Kinn-Kappe individuell | 54 |
+| 4823 | Kopf-Kinn-Kappe vorfabriziert | 52 |
+| 4824 | Headgear exklusiv Bänder | 56 |
 
-Schalenverblendung, exkl. Bonding
-4575
-4576
-4577 L
-4578
+- 11.2 Abnehmbare Apparaturen
 
-8.11
+<sup>4825</sup> Reverse Headgear (Hickham) 68
 
-Stopfgoldfüllung, 1-flächig
-Goldgussfüllung, 1-flächig
-Goldgussfüllung, 2-flächig
-Goldgussfüllung, 3-flächig
+<sup>4826</sup> Reverse Headgear (Delaire) 88
 
-Parapulpärer Stift/Schraube
-Intrakanalärer Stift
-Intrakanaläre Schraube
+- 11.3 Festsitzende Apparaturen
 
-Zement-Unterfüllung
-Liner-, Lack-Unterlage
+<sup>4830</sup> Separieren, pro Interdentalraum 6
 
-9.
+<sup>4832</sup> Hilfsteil aufschweissen/anlöten 8,5
 
-Prothetik
+<sup>4833</sup> Band anpassen und zementieren 40
 
-9.1
+<sup>4834</sup> Bracket, Hilfsteil kleben 13
 
-Totalprothetik
-4600 L
-4601 L
+<sup>4835</sup> Lingual- oder Palatinalbogen, direkt 53
 
-5
-22
-16
+<sup>4836</sup> L Lingual- oder Palatinalbogen, indirekt 83
 
-Totalprothese
-Sofort-/Immediatprothese
+<sup>4837</sup> Lip-bumper 30
 
-4,5
-3
+<sup>4838</sup> Expansionsbogen 44
 
-266
-119
+<sup>4839</sup> Nivellierungsbogen 39
 
-Teilprothetik
-4610 L
-4611 L
-4612 L
+<sup>4840</sup> Runder Bogen, vorfabriziert 45
 
-16
+<sup>4841</sup> Vierkantbogen, vorfabriziert 47
 
-86
-137
-164
-184
+<sup>4842</sup> Runder Bogen mit mindestens 3 Loops 85
 
-Unterfüllung
-4594
-4595
+<sup>4843</sup> Vierkantbogen mit Biegungen 63
 
-9.2
-
-5,5
-4,5
-8,5
-18
-
-Setzen von Stiften und Schrauben
-4590
-4591
-4592
+<sup>4844</sup> Torquing arch nach Begg 97
 
-8.14
-
-Schmelzätzung, inkl. Haftvermittler
-Dentinvorbehandlung, inkl. Haftvermittler
-Fissurenversiegelung, pro Zahn
-Erweiterte Fissurenversiegelung
-
-Goldfüllung
-4585
-4586 L
-4587 L
-4588 L
-
-8.13
-
-107
-107
-150
-48
-
-Bondtechnik und Versiegelung
-4580
-4581
-4582
-4583
-
-8.12
-
-Kunststoffschale, konfektioniert
-Porzellanschale, konfektioniert
-Kunststoff-/Porzellanschale, indirekt
-Kunststoffüberzug, direkt
-
-Provisorische Kunststoffprothese
-Kunststoffprothese
-Modellgussprothese
-
-63
-152
-235
-
-Gebührenordn. f. Zentrum f. Zahn-, Mund- und Kieferheilkunde
-
-415.439.5
-Taxpunkte
-
-9.3
-
-Hybridprothetik
-4615 L
-
-9.4
-
-Individ. Abformung, Totalprothese
-Individ. Abformung, Teilprothese
-Kompressionsabdruck
-Bestimmung der vertikalen Relation
-Farbe- und Formauswahl
-Diagnostisches Aufstellen
-Individuelles Aufstellen am Pat.
-Frontzahneinprobe Teilprothese
-Instruktion Handhabung Prothese
-Prothetische Nachsorge mit Retouche
-Prothetische Nachsorge ohne Retouche
-
-41
-28
-60
-22
-9
-92
-35
-26
-12
-22
-14
+<sup>4845</sup> Vierkantbogen mit Loops 93
 
-Rep. ohne Abformung, ohne Inspektion
-Rep. ohne Abformung, mit Inspektion
-Reparatur mit Abformung
-Reparatur mit Abformung, inkl. Gegenbiss
-Klammer
-Künstlicher Zahn
+<sup>4846</sup> Lückenöffner/-schliesser 40
 
-12
-20
-50
-61
-9
-7
+<sup>4847</sup> Lückenhalter 32
 
-Unterfütterung
-4670 L
-4671 L
-4672
-4673
-
-9.8
+<sup>4848</sup> Drahtretainer geklebt, direkt 53
 
-45
-45
-23
+<sup>4849</sup> L Drahtretainer geklebt, indirekt 70
 
-Reparaturen
-4650 L
-4651 L
-4652 L
-4653 L
-4654 L
-4655 L
-
-9. 7
-
-Fixation einer Retention, direkt
-Einbau Rentention/Geschiebe, direkt
-Weitere Retention/Geschiebe
-
-Diverses
-4630 L
-4631 L
-4632 L
-4633
-4634
-4635
-4636
-4637
-4638
-4639
-4640
-
-9.6
-
-312
-
-Hilfsteile
-4620
-4621
-4622
-
-9.5
-
-Hybridprothese
-
-Unterfütterung Totalprothese, indirekt
-Unterfütterung Teilprothese, indirekt
-Unterfütterung Totalprothese, direkt
-Unterfütterung Teilprothese, direkt
-
-74
-42
-51
-44
-
-Konditionieren oder provisorische Unterfütterung der Prothese
-4690
-4691
-
-1. 10. 02 - 38
-
-Prov. Unterfütterung Prothese
-Prov. Unterfütterung mit Nachhärtung
-
-46
-69
-17
-
-415.439.5
-
-Gebührenordn. f. Zentrum f. Zahn-, Mund- und Kieferheilkunde
-Taxpunkte
-
-10.
-
-Kronen- und Brückenprothetik
-
-10.1
-
-Kronen
-4700 L
-4701 L
-4702
-4703 L
-4704 L
-4705 L
-4706 L
-4707 L
-4708 L
-
-10.2
-
-30
-55
-118
-97
-
-Adhäsivbrücke, 3-gliedrig
-Zusätzlicher Pfeiler in Adhäsivbrücke
-
-268
-68
-
-Provisorien
-4720 L
-4721
-4722
-4723
-4724
-4725 L
-4726 L
-4727 L
-4728
-4729
-4730
-4731 L
-
-18
-
-Zwischenglied, unverblendet
-Zwischenglied, kunststoffverblendet
-Erstes VMK-Zwischenglied
-Jedes weitere VMK-Zwischenglied
-
-Adhäsivbrücken
-4715 L
-4716 L
-
-10.4
-
-220
-183
-183
-182
-232
-232
-130
-221
-187
-
-Zwischenglieder
-4710 L
-4711 L
-4712 L
-4713 L
-
-10.3
-
-Teilkrone
-Vollgusskrone, -stiftkrone
-Verblendkrone
-Stiftkrone verblendet
-Teleskopkrone
-Teleskopkrone verblendet
-Stiftkappe
-VMK mit Porzellanstufe/Jacketkrone
-VMK, VMK-Stiftkrone
-
-Gegossene Schutzkappe
-Vorfabrizierte Stahlkrone
-Alu-Hülsen-Provisorium
-Vorfabr. Kunststoffkronenprovisorium
-Prov. Kunststoffkrone, direkt
-Prov. Kunststoffkrone, indirekt
-Prov. Brücke, 3-gliedrig, indirekt
-Weiteres Glied, indirekt
-Prov. Brücke, 3-gliedrig, direkt
-Weiteres Glied, direkt
-Reparatur eines Provisoriums
-Langfristige prov. Kunststoffkrone
-
-91
-63
-16
-24
-38
-20
-44
-12
-60
-18
-32
-132
-
-Gebührenordn. f. Zentrum f. Zahn-, Mund- und Kieferheilkunde
-
-415.439.5
-Taxpunkte
-
-4732 L
-4733 L
-4734 L
-10.5
-
-23
-12
-
-Gegossener Stumpfaufbau, direkt
-Gegossener Stumpfaufbau, indirekt
-Schrauben-/Stiftaufbau plast. Mat.
-Vorfabrizierter Aufbau
-
-133
-110
-91
-100
-
-Zementieren
-4755
-4756
-4757
-4758
-4759
-4760
-4761
-4762
-
-10.7
-
-152
-
-Stumpfaufbau
-4750 L
-4751 L
-4752
-4753
-
-10.6
-
-Langfristige prov. Kunststoffbrücke,
-3-gliedrig
-Jeder weitere Pfeiler
-Jedes weitere Zwischenglied
-
-Provisorisches Zementieren Krone
-Rezementieren Krone
-Prov. Zementieren Brücke, 3-gliedrig
-Zementieren zusätzlicher Pfeiler
-Entfernen prov. zementierter Brücke
-Entfernen zusätzlicher Pfeiler
-Rezementieren Brücke, 3-gliedrig
-Rezementieren zusätzlicher Pfeiler
-
-15
-35
-34
-11
-16
-5,5
-52
-23
-
-Allgemeine Leistungen
-4765
-4766 L
-4767 L
-4768
-4769
-4770
-4771 L
-4772 L
-4773 L
-4774
-4775 L
-4776 L
-4777
-4778
-
-1. 10. 02 - 38
-
-Überabformung
-Übertragungskappeneinprobe
-Zusätzliche Wurzelkappeneinprobe
-Behandlung des vitalen Stumpfes
-Auffüllen von Dentindefekten
-Farbbestimmung durch Zahnarzt
-Charakterisierung inkl. Farbe
-Lötfixation ohne Sägen
-Lötfixation mit Sägen
-Retention mit parapulp. Stift
-Geschiebe, Fräsung, Verschraubung
-Krone unter Klammer, Mehraufwand
-Nachkontrolle Kr.-Br. ohne Korr.
-Nachkontrolle Kr.-Br. mit Korr.
-
-17
-14
-23
-5
-12
-8
-17
-13
-23
-23
-68
-95
-15
-28
-
-19
-
-415.439.5
-
-Gebührenordn. f. Zentrum f. Zahn-, Mund- und Kieferheilkunde
-Taxpunkte
-
-10.8
-
-Reparaturen
-4785 L
-4786
-4787
-4788 L
-4789
-4790
-
-Ersatz einer Facette, indirekt
-Ersatz einer Kunststoff-Facette
-Ersatz einer VMK-Facette Kunststoff
-Wiederbefestigen Adhäsivbrücke
-Entfernen Gussfüllung, Krone/Trennen
-Entfernen Stift oder Schraube
-
-109
-44
-74
-138
-18
-24
-
-11.
-
-Kieferorthopädie
-
-11.1
-
-Kieferorthopädische Befundaufnahme und Behandlungsplan
-4800
-4801
-4802
-4803
-4804
-4805
-4806
-4806 L
-4808
-4809
-4810
-4811
-
-11.2
-
-30
-15
-15
-11
-11
-46
-42
-76
-45
-62
-36
-17
-
-Abnehmbare Apparaturen
-4815 L
-4816 L
-4817 L
-4818 L
-4819 L
-4820 L
-4821
-4822 L
-4823
-4824
-
-20
-
-Erste Beurteilung und Beratung
-Kieferorthopädische Anamnese
-Status präsens mit Mundhygiene
-Funktionsanalyse
-Kooperationsdiagnostik
-Besprechung Patient/Eltern
-Platzanalyse
-Bearbeitung diagnostisches Set up
-Durchzeichnung FR für IV
-Komplizierte Fernröntgenanalyse
-Planung für alle Apparatetypen
-Instruktion Patient/Eltern
-
-Platte mit aktivierbaren Elementen
-Retentionsplatte
-Bimaxilläres Gerät
-Aufbissschiene
-Positioner individuell
-Vorhofplatte individuell
-Schiefe Ebene im Munde hergestellt
-Kopf-Kinn-Kappe individuell
-Kopf-Kinn-Kappe vorfabriziert
-Headgear exklusiv Bänder
-
-79
-75
-132
-79
-63
-61
-57
-54
-52
-56
-
-Gebührenordn. f. Zentrum f. Zahn-, Mund- und Kieferheilkunde
-
-415.439.5
-Taxpunkte
-
-4825
-4826
-11.3
-
-68
-88
-
-Festsitzende Apparaturen
-4830
-4832
-4833
-4834
-4835
-4836 L
-4837
-4838
-4839
-4840
-4841
-4842
-4843
-4844
-4845
-4846
-4847
-4848
-4849 L
-4850 L
-4851 L
-4852 L
-4853 L
-
-11.4
-
-Reverse Headgear (Hickham)
-Reverse Headgear (Delaire)
-
-Separieren, pro Interdentalraum
-Hilfsteil aufschweissen/anlöten
-Band anpassen und zementieren
-Bracket, Hilfsteil kleben
-Lingual- oder Palatinalbogen, direkt
-Lingual- oder Palatinalbogen, indirekt
-Lip-bumper
-Expansionsbogen
-Nivellierungsbogen
-Runder Bogen, vorfabriziert
-Vierkantbogen, vorfabriziert
-Runder Bogen mit mindestens 3 Loops
-Vierkantbogen mit Biegungen
-Torquing arch nach Begg
-Vierkantbogen mit Loops
-Lückenöffner/-schliesser
-Lückenhalter
-Drahtretainer geklebt, direkt
-Drahtretainer geklebt, indirekt
-Spring Retainer
-Apparatur für forcierte Dehnung
-App. für forcierte Dehnung, geklebt
-Herbstapparatur
-
-6
-8,5
-40
-13
-53
-83
-30
-44
-39
-45
-47
-85
-63
-97
-93
-40
-32
-53
-70
-64
-128
-82
-174
-
-Kontrollen, Änderungen, Reparaturen
-4860
-4861
-4862
-4863 L
-4864 L
-4865
-4866
-
-1. 10. 02 - 38
-
-Einfache Kontrollsitzung
-Aufwendige Kontrollsitzung
-Aus-/Einligieren bestehender Bogen
-Rep. und Änderung ohne Abformung
-Rep. und Änderung mit Abformung
-Direktes Unterfüttern Apparatur
-Anbringen eines Vorbisswalls
-
-14
-23
-30
-24
-56
-49
-57
-
-21
-
-415.439.5
-
-Gebührenordn. f. Zentrum f. Zahn-, Mund- und Kieferheilkunde
-Taxpunkte
-
-4867
-4868 L
-4869
-4870
-4871
-11.5
-
-Kiefermodelle bei Kleinkindern
-Individueller Löffel (LKG)
-Platte weich, unterfüttert
-Revisionsarbeiten an Platte
-Anpassen extraoraler Bandage
-
-Anschlingung retinierter Zahn
-Weitere Anschl. gl. Schnittführung
-
-12.
-
-Assistenz und Unkostengebühren
-
-12.1
-
-Assistenz bei Operationen
-4980
-4981
-
-Operationssaalbenützung
-
-Bettbenützung bei ambul. Eingriff
-Überwachung d. nichtärztl.
-Personal (pro Viertelstunde)
-
-Notfalldienst
-
-13.1–13.116
-
-22
-
-33% der Op.-Taxe
-50% der Op.-Taxe
-
-30% der Op.-Taxe
-
-Bettbenützung/Überwachung
-4985
-4986
-
-13.
-
-Assistenz durch
-dipl. Arzt/Zahnarzt
-Assistenz mehrere
-Ärzte/Zahnärzte
-
-140
-106
-
-Unkostengebühren für Benützung des Operationssales
-4983
-
-12.3
-
-68
-36
-101
-45
-29
-
-Operative Anschlingung eines retinierten Zahnes
-4890
-4891
-
-12.2
-
-91
-66
-25
-24
-6
-
-Kieferorthopädische Frühbehandlung bei LKG-Spalten
-4880 L
-4881 L
-4882 L
-4483
-4884
-
-11.6
-
-Voraktivieren bimax. App., direkt
-Voraktivieren bimax. App., indirekt
-Rezementieren eines Bandes
-Wiederaufkleben Bracket/Hilfsteil
-Band-/Hilfsteilentfernung
-
-18
-4
-
-Gebührenordn. f. Zentrum f. Zahn-, Mund- und Kieferheilkunde
-
-415.439.5
-
-§ 2. Die zu bezahlenden Gebühren werden wie folgt berechnet:
-a)7 Die Bewertung der zahnärztlichen und zahntechnischen Leistungen
-wird nach den UV/MV/IV-Taxpunkten vorgenommen. Der Taxpunktwert entspricht dem jeweils für Behandlungen von UV/MV/IVPatienten gültigen Ansatz (ab 1. April 1994: Fr. 3.10).
-b) Mit Ausnahme einiger Spezialfälle werden die Labor- und Materialkosten nach Effektivaufwand zu 100% weiterverrechnet.
-c)5 Für die besondere Berücksichtigung der Unterrichtsbedürfnisse
-für Studierende sowie für Arbeiten von Assistierenden, an denen
-ein wissenschaftliches Interesse besteht, werden auf die effektiv
-geleistete Arbeit (Taxpunkt 3 Taxpunktwert) die für die Patienten
-verrechenbaren Anteile wie folgt festgelegt:
-– auf den zahnärztlichen Leistungen der Assistierenden von
-wissenschaftlichem Interesse 75% verrechenbarer Anteil,
-– auf den zahnärztlichen Leistungen der Studierenden 25% verrechenbarer Anteil.
-d) Bei der Verrechnung von Röntgenbildern kommt der normale
-UVG-Taxpunktwert (100%) zur Anwendung (Ausnahme: Blockleistungen im Studentenkurs).
-3
-e) Der verrechenbare Anteil für die kieferorthopädischen Behandlungen im Postgraduate-Unterricht wird auf Grund des Reineinkommens ermittelt. Zu diesem Betrag werden vom Reinvermögen
-10% des Fr. 90 000 übersteigenden Teils hinzugerechnet. Der Ansatz für Eltern mit einem Kind berechnet sich wie folgt:
-– Einkommen bis Fr. 30 000
-40% verrechenbarer Anteil
-– Einkommen von Fr. 30 001
-bis Fr. 50 000
-60% verrechenbarer Anteil
-– Einkommen über Fr. 50 000 100% verrechenbarer Anteil
-Für jedes weitere Kind erhöhen sich die Einkommensgrenzen
-um Fr. 5000.
-f) Der UVG-Tarif zu 100% wird bei Untersuchungen, Beratungen
-und Behandlungen durch Oberassistenten, Oberärzte und Professoren (exkl. Privatpraxis) sowie bei Narkosebehandlungen, im
-Notfalldienst, bei Behandlungen auf der zahnärztlich-chirurgischen Poliklinik und bei Schnellbehandlungen für Tagdienstpatienten der Kliniken für Präventivzahnmedizin/Paradontologie/Kariologie, Kronen-Brücken und Kaufunktionsstörungen angewendet.
-
-1. 10. 02 - 38
-
-23
-
-415.439.5
-
-Gebührenordn. f. Zentrum f. Zahn-, Mund- und Kieferheilkunde
-
-Jeder Behandlung muss ein Kostenvoranschlag zu Grunde liegen.
-Dieser schliesst nach Möglichkeit alle voraussehbaren Kosten der
-Behandlung ein. Übersteigen die effektiven Behandlungskosten den
-Kostenvoranschlag um mehr als 15%, so ist neben dem Patienten auch
-der Klinikdirektor zu orientieren. Letzterer entscheidet, unter Berücksichtigung der Gründe der Kostenüberschreitung, wer diese Mehrkosten zu tragen hat.
-§ 3. Wenn besondere Härtefälle vorliegen oder wenn die Interessen des Zentrums, insbesondere des Unterrichts, dies rechtfertigen
-(z. B. Formulierung von Blockleistungen für Studentenkurse und Assistentenbetrieb zur Vereinfachung des Abrechnungswesens), können
-durch den Verwaltungsdirektor, die Klinikdirektoren oder deren für
-diesen Zweck bestimmte Stellvertreter zusätzliche Reduktionen gewährt werden.
-§ 4. Die vorliegende Gebührenordnung gilt nur dort, wo der
-Untersuchte und Behandelte persönlich und allein als Kostenträger
-auftritt.
-Treten Krankenkassen, Krankenversicherungen, Unfall-, Haftpflicht- oder Invaliden-Versicherungen als direkte oder indirekte oder
-Teil-Kostenträger in Erscheinung, so müssen die diesbezüglich anerkannten Tarife angewendet werden. Auf solche Behandlungen werden, unabhängig vom Erbringer, keine verrechenbaren Anteile ausgeschieden.
-Für Fürsorgeinstitutionen und für allfällige Pflichtleistungen der
-Krankenkassen gilt der UVG-Tarif mit dem Taxpunktwert gemäss
-dem mit den Sozialversicherungsträgern vereinbarten Ansatz.
-§ 5. Diese Gebührenordnung tritt auf den 1. Oktober 1994 in Kraft.
-Der Tarif vom 16. März 1988 wird auf den gleichen Zeitpunkt aufgehoben.
-§ 6.4 Bei Behandlungen durch Assistierende, die vor dem 1. Oktober 2001 begonnen wurden, beträgt der verrechenbare Anteil im
-Sinne von § 2 lit. c 50%.
-
-1
-
-OS 52, 827.
-L = zahntechnische Laborleistungen separat verrechenbar.
-3 Fassung gemäss URB vom 30. März 2000 (OS 56, 90). In Kraft seit 30. März
-2000.
-2
-
-24
-
-Gebührenordn. f. Zentrum f. Zahn-, Mund- und Kieferheilkunde
-
-415.439.5
-
-4
-
-Eingefügt durch URB vom 24. August 2001 (OS 56, 705). In Kraft seit 1. Oktober 2001.
-5 Fassung gemäss URB vom 24. August 2001 (OS 56, 705). In Kraft seit 1. Oktober 2001.
-6 Aufgehoben durch URB vom 8. Juli 2002 (OS 57, 267). In Kraft seit 1. August
-2002.
-7 Fassung gemäss URB vom 8. Juli 2002 (OS 57, 267). In Kraft seit 1. August
-2002.
-
-1. 10. 02 - 38
-
-25
+<sup>4850</sup> L Spring Retainer 64
+
+<sup>4851</sup> L Apparatur für forcierte Dehnung 128
+
+<sup>4852</sup> L App. für forcierte Dehnung, geklebt 82
+
+<sup>4853</sup> L Herbstapparatur 174
+
+- 11.4 Kontrollen, Änderungen, Reparaturen
+
+<sup>4860</sup> Einfache Kontrollsitzung 14
+
+<sup>4861</sup> Aufwendige Kontrollsitzung 23
+
+<sup>4862</sup> Aus-/Einligieren bestehender Bogen 30
+
+<sup>4863</sup> L Rep. und Änderung ohne Abformung 24
+
+4864 L Rep. und Änderung mit Abformung 56
+
+<sup>4865</sup> Direktes Unterfüttern Apparatur 49
+
+<sup>4866</sup> Anbringen eines Vorbisswalls 57
+
+|  | 4867 | Voraktivieren bimax. App., direkt | 91 |
+|---|---|---|---|
+|  | 4868 L | Voraktivieren bimax. App., indirekt | 66 |
+|  | 4869 | Rezementieren eines Bandes | 25 |
+|  | 4870 | Wiederaufkleben Bracket/Hilfsteil | 24 |
+| 4871 | Band-/Hilfsteilentfernung | 6 |  |
+| 11.5 | Kieferorthopädische Frühbehandlung bei LKG-Spalten |  |  |
+|  | 4880 L | Kiefermodelle bei Kleinkindern | 68 |
+|  | 4881 L | Individueller Löffel (LKG) | 36 |
+|  | 4882 L | Platte weich, unterfüttert | 101 |
+|  | 4483 | Revisionsarbeiten an Platte | 45 |
+| 4884 | Anpassen extraoraler Bandage | 29 |  |
+| 11.6 | Operative Anschlingung eines retinierten Zahnes |  |  |
+| 4890 | Anschlingung retinierter Zahn | 140 |  |
+| 4891 | Weitere Anschl. gl. Schnittführung | 106 |  |
+
+# 12. Assistenz und Unkostengebühren
+
+- 12.1 Assistenz bei Operationen
+
+|  | 4980 | Assistenz durch dipl. Arzt/Zahnarzt | 33% der Op.-Taxe |
+|---|---|---|---|
+| 4981 | Assistenz mehrere Ärzte/Zahnärzte | 50% der Op.-Taxe |  |
+| 12.2 | Unkostengebühren für Benützung des Operationssales |  |  |
+| 4983 | Operationssaalbenützung | 30% der Op.-Taxe |  |
+| 12.3 | Bettbenützung/Überwachung |  |  |
+| 4985 | Bettbenützung bei ambul. Eingriff | 18 |  |
+| 4986 | Überwachung d. nichtärztl. Personal (pro Viertelstunde) | 4 |  |
+
+# 13.[^3]
+
+- 13. 1–13.11[^4]
+
+###### § 2
+
+<sup>1</sup> Die zu bezahlenden Gebühren werden wie folgt berechnet:
+
+- a. [^5] Die Bewertung der zahnärztlichen und zahntechnischen Leistungen wird nach den UV/MV/IV-Taxpunkten vorgenommen. Der Taxpunktwert entspricht dem jeweils für Behandlungen von UV/MV/IV-Patienten gültigen Ansatz (ab 1. April 1994: Fr. 3.10).
+- b. Mit Ausnahme einiger Spezialfälle werden die Labor- und Materialkosten nach Effektivaufwand zu 100% weiterverrechnet.
+- c. [^6] Für die besondere Berücksichtigung der Unterrichtsbedürfnisse für Studierende sowie für Arbeiten von Assistierenden, an denen ein wissenschaftliches Interesse besteht, werden auf die effektiv geleistete Arbeit (Taxpunkt
+
+<sup>3</sup> Taxpunktwert) die für die Patienten verrechenbaren Anteile wie folgt festgelegt:
+
+- auf den zahnärztlichen Leistungen der Assistierenden von wissenschaftlichem Interesse 75% verrechenbarer Anteil,
+- auf den zahnärztlichen Leistungen der Studierenden 25% verrechenbarer Anteil.
+  - d. Bei der Verrechnung von Röntgenbildern kommt der normale UVG-Taxpunktwert (100%) zur Anwendung (Ausnahme: Blockleistungen im Studentenkurs).
+  - e. [^7] Der verrechenbare Anteil für die kieferorthopädischen Behandlungen im Postgraduate-Unterricht wird auf Grund des Reineinkommens ermittelt. Zu diesem Betrag werden vom Reinvermögen 10% des Fr. 90 000 übersteigenden Teils hinzugerechnet. Der Ansatz für Eltern mit einem Kind berechnet sich wie folgt:
+- Einkommen bis Fr. 30 000 40% verrechenbarer Anteil
+- Einkommen von Fr. 30 001 bis Fr. 50 000 60% verrechenbarer Anteil
+- Einkommen über Fr. 50 000 100% verrechenbarer Anteil Für jedes weitere Kind erhöhen sich die Einkommensgrenzen um Fr. 5000.
+  - f. Der UVG-Tarif zu 100% wird bei Untersuchungen, Beratungen und Behandlungen durch Oberassistenten, Oberärzte und Professoren (exkl. Privatpraxis) sowie bei Narkosebehandlungen, im Notfalldienst, bei Behandlungen auf der zahnärztlich-chirurgischen Poliklinik und bei Schnellbehandlungen für Tagdienstpatienten der Kliniken für Präventivzahnmedizin/Paradontologie/Kariologie, Kronen-Brücken und Kaufunktionsstörungen angewendet.
+
+<sup>2</sup> Jeder Behandlung muss ein Kostenvoranschlag zu Grunde liegen. Dieser schliesst nach Möglichkeit alle voraussehbaren Kosten der Behandlung ein. Übersteigen die effektiven Behandlungskosten den Kostenvoranschlag um mehr als 15%, so ist neben dem Patienten auch der Klinikdirektor zu orientieren. Letzterer entscheidet, unter Berücksichtigung der Gründe der Kostenüberschreitung, wer diese Mehrkosten zu tragen hat.
+
+###### § 3
+
+Wenn besondere Härtefälle vorliegen oder wenn die Interessen des Zentrums, insbesondere des Unterrichts, dies rechtfertigen (z. B. Formulierung von Blockleistungen für Studentenkurse und Assistentenbetrieb zur Vereinfachung des Abrechnungswesens), können durch den Verwaltungsdirektor, die Klinikdirektoren oder deren für diesen Zweck bestimmte Stellvertreter zusätzliche Reduktionen gewährt werden.
+
+###### § 4
+
+<sup>1</sup> Die vorliegende Gebührenordnung gilt nur dort, wo der Untersuchte und Behandelte persönlich und allein als Kostenträger auftritt.
+
+<sup>2</sup> Treten Krankenkassen, Krankenversicherungen, Unfall-, Haftpflicht- oder Invaliden-Versicherungen als direkte oder indirekte oder Teil-Kostenträger in Erscheinung, so müssen die diesbezüglich anerkannten Tarife angewendet werden. Auf solche Behandlungen werden, unabhängig vom Erbringer, keine verrechenbaren Anteile ausgeschieden.
+
+<sup>3</sup> Für Fürsorgeinstitutionen und für allfällige Pflichtleistungen der Krankenkassen gilt der UVG-Tarif mit dem Taxpunktwert gemäss dem mit den Sozialversicherungsträgern vereinbarten Ansatz.
+
+###### § 5
+
+<sup>1</sup> Diese Gebührenordnung tritt auf den 1. Oktober 1994 in Kraft.
+
+<sup>2</sup> Der Tarif vom 16. März 1988 wird auf den gleichen Zeitpunkt aufgehoben.
+
+###### § 6[^8]
+
+Bei Behandlungen durch Assistierende, die vor dem 1. Oktober 2001 begonnen wurden, beträgt der verrechenbare Anteil im Sinne von § 2 lit. c 50%.
+
+[^1]: OS 52, 827.
+[^2]: L = zahntechnische Laborleistungen separat verrechenbar.
+[^3]: Aufgehoben durch URB vom 5. März 2007 (OS 62, 92). In Kraft seit 1. April 2007.
+[^4]: Aufgehoben durch URB vom 8. Juli 2002 (OS 57, 267). In Kraft seit 1. August 2002.
+[^5]: Fassung gemäss URB vom 8. Juli 2002 (OS 57, 267). In Kraft seit 1. August 2002.
+[^6]: Fassung gemäss URB vom 24. August 2001 (OS 56, 705). In Kraft seit 1. Oktober 2001.
+[^7]: Fassung gemäss URB vom 30. März 2000 (OS 56, 90). In Kraft seit 30. März 2000.
+[^8]: Eingefügt durch URB vom 24. August 2001 (OS 56, 705). In Kraft seit 1. Oktober 2001.
