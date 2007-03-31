@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "180.110"
 title: "Dekret über die Besoldung der Richterinnen und Richter"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/71333/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/71335/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14121"
 format: "pdf"
 ---
@@ -34,39 +34,46 @@ b) Kantonsgericht
 2. vollamtliche Kantonsrichterinnen und -richter
 95 % bis Maximum des zweitobersten Lohnbandes
 3. nebenamtliche Kantonsrichterinnen und -richter
-95 % bis Maximum des viertobersten Lohnbandes
+95 % bis Maximum des drittobersten Lohnbandes 6)
 2 Bei Eintritt richtet sich die Besoldung nach dem niedrigsten Prozentwert. Danach erfolgt jährlich auf Beginn des Kalenderjahres eine
 
 Erhöhung um ein Prozent bis zum Erreichen des maximalen Wertes. Erfolgt der Eintritt in der zweiten Jahreshälfte, so tritt die erste Erhöhung
 auf Beginn des übernächsten Kalenderjahres ein.
-§ 2 3)
+§ 2 5)
 Ersatzrichterinnen und -richter
 
 Die fallweise beschäftigten Ersatzrichterinnen und -richter erhalten folgende Vergütungen:
-a) Obergericht
+a)
+
+Obergericht
+1. pro Sitzung (Aktenstudium und Referate
+inbegriffen)
+2. für ganztägige Sitzung
+3. die nicht eine ordentliche Sitzung beanspruchen
+
+b)
 
 Fr.
+346.50
+535.45
+178.45
 
-1. pro Sitzung (Aktenstudium und Referate inbegriffen) 342.40
+Kantonsgericht:
+1. pro Sitzung (Aktenstudium und Referate
+inbegriffen)
+
+325.45
+
 2. für ganztägige Sitzung
 
-529.10
+514.45
 
-3. für Vertretung/Teilnahme bei einzelnen Geschäften,
-die nicht eine ordentliche Sitzung beanspruchen
-176.35
-b) Kantonsgericht:
+3. für Vertretung/Teilnahme bei einzelnen
+Geschäften, die nicht eine ordentliche Sitzung
+beanspruchen
 
-Fr.
+168.00
 
-1. pro Sitzung (Aktenstudium und Referate inbegriffen) 321.60
-2. für ganztägige Sitzung
-
-508.35
-
-3. für Vertretung/Teilnahme bei einzelnen Geschäften,
-die nicht eine ordentliche Sitzung beanspruchen
-166.00
 § 3
 Teuerung
 
@@ -77,7 +84,6 @@ Weitere Richterfunktionen und Entschädigungen
 2 Für ausserordentliche richterliche Tätigkeit, die wesentlich über den nach Regelansätzen zu vergütenden Aufwand hinausgeht, setzt der
 
 Regierungsrat auf Vorschlag des Obergerichtes die Entschädigung fest.
-
 § 5
 In-Kraft-Treten
 1 Dieses Dekret tritt auf einen vom Regierungsrat festzulegenden Zeitpunkt in Kraft 1).
@@ -87,7 +93,9 @@ Fussnoten:
 Amtsblatt 2005, S. 1275
 1) In Kraft getreten am 1. November 2005 (Amtsblatt 2005, S. 1277).
 2) Amtsblatt 2005, S. 1275.
-3) Fassung gemäss RRB vom 20. Dezember 2005, in Kraft getreten am 1. Januar
-2006 (Amtsblatt 2005, S. 1777).
 4) Fassung gemäss D vom 20. März 2006, in Kraft getreten am 1. Juli 2006
 (Amtsblatt 2006, S. 849).
+5) Fassung gemäss RRB vom 19. Dezember 2006, in Kraft getreten am 1. Januar
+2007 (Amtsblatt 2006, S. 1801).
+6) Fassung gemäss D vom 18. Dezember 2006, in Kraft getreten am 1. April
+2007 (Amtsblatt 2006, S. 504)
