@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.300"
 title: "Notariatsgesetz"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/49172/rm"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/49178/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9281"
 format: "pdf"
 ---
@@ -13,12 +13,14 @@ format: "pdf"
 dals 18 d'october 2004
 Il cussegl grond dal chantun Grischun,
 sa basond sin l'art. 31 da la constituziun chantunala 1 ,
-suenter avair gì invista da la missiva da la regenza dals 18 da matg 2004 2 ,
+suenter avair gì invista da la missiva da la regenza dals 18 da matg 2004 + 2 ,
 concluda:
 I.
-Art.
 
 Disposiziuns generalas
+
+Art.
+
 1
 
 Persunas da notariat
@@ -53,12 +55,14 @@ lur activitad sin tut il territori chantunal.
 
 acts giuridics davart bains immobigliars che sa chattan totalmain e parzialmain en lur circul, e per autras fatschentas,
 sche almain ina part contrahenta viva u è domiciliada en il circul. Ellas ed els pratitgeschan lur activitad en lur circul.
-3 Administraturas ed administraturs dal register funsil èn cumpetents per documentaziuns d'acts giuridics che concernan
+3
 
-bains immobigliars da lur circul da register funsil. Sche quellas fatschentas èn colliadas cun talas dal dretg da persunas,
-dal dretg matrimonial, dal dretg da famiglia, dal dretg d'ierta, dal dretg da societads u cun in contract da vitalizi, scada lur
-cumpetenza, cun excepziun da contracts davart la cessiun sin quint d'ina ierta futura e davart l'apport da bains
-immobigliars en societads da persunas.
+3 Administraturas ed administraturs dal register funsil èn cumpetents per documentaziuns d'acts giuridics che
+
+concernan bains immobigliars da lur circul da register funsil. Sche quellas fatschentas èn colliadas cun talas dal dretg da
+persunas, dal dretg matrimonial, dal dretg da famiglia, dal dretg da partenadi registrà, dal dretg d'ierta, dal dretg da
+societads u cun in contract da vitalizi, scada lur cumpetenza, cun excepziun da contracts davart la cessiun sin quint d'ina
+ierta futura e davart l'apport da bains immobigliars en societads da persunas.
 4 Sch'in bain immobigliar s'extenda sur plirs circuls da register funsil, è cumpetent l'administratura u l'administratur dal
 
 register funsil da quel circul, en il qual sa chatta la part la pli gronda dal bain immobigliar.
@@ -204,9 +208,10 @@ funsil.
 
 Art.
 
-9 3
+9 4
 
-Procedura, meds legals
+Procedura,
+meds legals
 
 1 Uschenavant che questa lescha na cuntegna naginas disposiziuns spezialas, vala la lescha davart la giurisdicziun
 
@@ -296,7 +301,7 @@ Retratga da la patenta
 La patenta da notariat po vegnir retratga:
 a)
 
-tras in'ordinaziun d'ina derschadra u d'in derschader tenor il cudesch penal svizzer 4 ;
+tras in'ordinaziun d'ina derschadra u d'in derschader tenor il cudesch penal svizzer 5 ;
 
 b)
 
@@ -442,10 +447,11 @@ Recusaziun
 participada activamain u passivamain, spezialmain:
 a)
 
-sch'ella sezza, sche ses consort u sche sia consorta, sche sias parentas u sche ses parents en lingia directa, sche
-ses fragliuns u sche las conjugalas e sch'ils conjugals da questas persunas èn participads directamain ubain sco
-represchentantas u sco represchentants u sch'i vegn prendida ina disposiziun en lur favur;
+6 sch'ella sezza, sche ses consort, sche sia consorta, sche ses partenari registrà, sche sia partenaria registrada u
 
+sch'ina persuna, cun la quala ella maina facticamain ina communitad da vita, sche sias parentas u sche ses
+parents en lingia directa, sche ses fragliuns u sch'ils conjugals da questas persunas èn participads directamain
+ubain sco represchentantas u sco represchentants u sch'i vegn prendida ina disposiziun en lur favur;
 b)
 
 sch'ina societad collectiva u sch'ina societad commanditara, da la quala ella fa part sco commembra, è participada
@@ -468,7 +474,7 @@ fatschenta da documentaziun u che na garanteschan betg in'administraziun objecti
 
 2 Per far valair u per contestar in motiv da recusaziun valan las disposiziuns da procedura dals artitgels 19 fin 21 da la
 
-lescha constituziunala da las dretgiras 5 confurm al senn.
+lescha constituziunala da las dretgiras 7 confurm al senn.
 Art.
 
 23
@@ -532,6 +538,7 @@ Suttascripziun, segn a maun
 
 saja succedì u vegnia renconuschì en sia preschientscha u che l'autenticitad da quel saja cleramain avant maun per ella
 en autra moda.
+
 2 La persuna da notariat fixescha en la furmla da legalisaziun che la persuna pertutgada saja gia enconuschenta ad ella
 
 u che l'identitad saja vegnida constatada.
@@ -795,7 +802,7 @@ Art.
 Dretg penal
 
 La responsabladad da dretg penal da la persuna da notariat sa drizza tenor las prescripziuns dal cudesch penal
-svizzer 6 .
+svizzer 8 .
 Art.
 
 43
@@ -805,7 +812,7 @@ Indemnisaziun
 1 La responsabladad da dretg patrimonial da la persuna da notariat e da las vischnancas per las legalisaziuns da lur
 
 chanzlistas communalas e da lur chanzlists communals sa drizza tenor las prescripziuns da la lescha chantunala da
-responsabladad 7 .
+responsabladad 9 .
 2 Il chantun s'assicurescha cunter dretgs d'indemnisaziun che vegnan fatgs valair cunter el tenor la lescha chantunala da
 
 responsabladad pervia da l'activitad da las persunas da notariat. La responsabladad persunala da las notaras
@@ -814,7 +821,7 @@ substitutas e da lur substituts vegn conassicurada.
 3 Ils circuls èn obligads da s'assicurar cunter dretgs d'indemnisaziun che vegnan fatgs valair cunter els tenor la lescha
 
 chantunala da responsabladad pervia da l'activitad da las notaras cirquitalas e dals notars cirquitals.
-4 En l'ordinaziun executiva 8 fixescha la regenza las pretensiuns minimalas decisivas per l'assicuranza da tut las
+4 En l'ordinaziun executiva 10 fixescha la regenza las pretensiuns minimalas decisivas per l'assicuranza da tut las
 
 persunas da notariat.
 Art.
@@ -912,25 +919,24 @@ Art.
 Midada dal dretg vertent
 
 Ils relaschs qua sutvart vegnan midads sco suonda:
-1.
-
-Lescha davart la responsabladad da las autoritads, dals funcziunaris e da las corporaziuns da dretg
-public 9
+1. Lescha davart la responsabladad da las autoritads, dals funcziunaris e da las corporaziuns da dretg
+public 11
 Art. 5bis
-Ils notars patentads sco er ils administraturs dal register funsil en lur funcziun sco persunas da notariat èn
-responsabels envers il chantun per mintga donn chaschunà illegalmain e culpaivlamain.
+Ils notars patentads sco er ils administraturs dal register funsil en lur funcziun sco persunas da notariat èn responsabels
+envers il chantun per mintga donn chaschunà illegalmain e culpaivlamain.
 Art. 9bis al. 1 e 3 (nov)
 1 Il chantun è obligà d'indemnisar terzas persunas per donns che notars patentads sco er ils administraturs dal register
 
-funsil en lur funcziun sco persunas da notariat han chaschunà illegalmain e culpaivlamain cun far
-documentaziuns.
-3 Las vischnancas stattan bunas en la medema dimensiun per legalisaziuns da lur lur chanzlists communals.
+funsil en lur funcziun sco persunas da notariat han chaschunà illegalmain e culpaivlamain cun far documentaziuns.
+3 Las vischnancas stattan bunas en la medema dimensiun per legalisaziuns da lur chanzlists communals.
 
 2.
 
-Lescha introductiva tar il cudesch civil svizzer 10
+Lescha introductiva tar il cudesch civil svizzer 12
+
 Titel avant l'art. 17
-2. Publicaziuns
+
+2. PUBLICAZIUNS
 Art. 17
 
 abolì
@@ -941,7 +947,7 @@ Art.
 Referendum, entrada en vigur, dretg transitoric
 
 1 Questa lescha è suttamessa al referendum facultativ.
-2 La regenza fixescha il termin da l'entrada en vigur 11 da questa lescha.
+2 La regenza fixescha il termin da l'entrada en vigur 13 da questa lescha.
 3 Per proceduras pendentas davant la cumissiun da notariat sto vegnir applitgà il dretg nov. Exceptadas da quai èn
 
 proceduras disciplinaras, uschenavant ch'il dretg vegl è pli favuraivel per las persunas pertutgadas.
@@ -956,28 +962,30 @@ pagina 671
 
 3
 
-versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3312; entrà en vigur il
-1. da schaner 2007
+versiun tenor l'art. 1 cifra 5 da la lescha davart l'adattaziun da leschas a la lescha federala davart il partenadi registrà da
+pèrs da la medema schlattaina, CUL 2006, FUC 4891; entrà en vigur il 1. d'avrigl 2007
 
 4
 
-CS 311.0
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3312; entrà en vigur il
+1. da schaner 2007
 
 5
 
-DG 310.000
+CS 311.0
 
 6
 
-CS 311.0
+versiun tenor l'art. 1 cifra 5 da la lescha davart l'adattaziun da leschas a la lescha federala davart il partenadi registrà da
+pèrs da la medema schlattaina, CUL 2006, FUC 4891; entrà en vigur il 1. d'avrigl 2007
 
 7
 
-DG 170.050
+DG 310.000
 
 8
 
-DG 210.350
+CS 311.0
 
 9
 
@@ -985,9 +993,17 @@ DG 170.050
 
 10
 
-DG 210.100
+DG 210.350
 
 11
+
+DG 170.050
+
+12
+
+DG 210.100
+
+13
 
 il termin da referendum è scadì ils 26 da schaner 2005 senza esser vegnì duvrà; mess en vigur retroactivamain cun CR
 dal 1. da favrer 2005 per il 1. da schaner 2005

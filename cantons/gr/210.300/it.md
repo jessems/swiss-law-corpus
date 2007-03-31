@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.300"
 title: "Notariatsgesetz"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/49172/it"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/49178/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9281"
 format: "pdf"
 ---
@@ -16,9 +16,11 @@ visto l'art. 31 della Costituzione cantonale 1 ,
 visto il messaggio del Governo del 18 maggio 2004 2 ,
 decide:
 I.
-Art.
 
 Disposizioni generali
+
+Art.
+
 1
 
 Notaie e notai
@@ -54,11 +56,14 @@ attività su tutto il territorio cantonale.
 giuridici riguardanti fondi che si trovano totalmente o parzialmente nel loro circolo e per altri negozi nella misura in cui
 almeno una delle parti richiedenti l’atto sia residente oppure abbia la propria sede nel circolo. Esercitano le proprie
 funzioni nel loro circolo.
+3
+
 3 Le e gli ufficiali del registro fondiario sono competenti per le documentazioni pubbliche di negozi giuridici concernenti
 
 fondi nel loro circondario del registro fondiario. Se questi negozi sono legati a quelli del diritto delle persone,
-matrimoniale, di famiglia, successorio, delle società o ad un contratto di vitalizio, viene meno la loro competenza tranne
-che per i contratti sulla cessione a favore di una successione futura e sull’apporto di fondi in società di persone.
+matrimoniale, di famiglia, dell'unione domestica registrata, successorio, delle società o ad un contratto di vitalizio, viene
+meno la loro competenza tranne che per i contratti sulla cessione a favore di una successione futura e sull'apporto di
+fondi in società di persone.
 4 Se un fondo si estende su più circondari del registro fondiario, è competente l’ufficiale del registro fondiario del circolo
 
 in cui si trova la maggior parte del fondo.
@@ -66,7 +71,8 @@ Art.
 
 3
 
-Competenza per legalizzazioni
+Competenza per
+legalizzazioni
 
 1 Le notaie ed i notai con patente sono competenti per tutte le legalizzazioni in tutto il territorio cantonale.
 2 Le notaie ed i notai di circolo sono competenti per tutte le legalizzazioni nel loro circolo.
@@ -197,17 +203,15 @@ b)
 
 Art.
 
-9 3
+9 4
 
-Procedura, rimedi giuridici
+Procedura,
+rimedi giuridici
 
-1 Se la presente legge non prevede disposizioni particolari, si applica per analogia la legge sulla giustizia
-
-amministrativa 4 .
+1 Se la presente legge non prevede disposizioni particolari, si applica per analogia la legge sulla giustizia amministrativa.
 2 Le decisioni della Commissione notarile, salvo quelle ai sensi dell'articolo 10 capoverso 2, possono essere impugnate
 
 mediante ricorso al Tribunale amministrativo.
-
 II.
 Art.
 
@@ -318,8 +322,8 @@ Nomina
 2 Sono eleggibili solamente le persone che adempiono ai presupposti di cui all’articolo 12 lettere b – e e padroneggiano
 
 le lingue ufficiali del loro circolo. Di regola devono essere nominati le notaie e i notai con patente che sono domiciliati nel
-relativo circolo o che vi hanno la loro sede commerciale.
 
+relativo circolo o che vi hanno la loro sede commerciale.
 3 L’ufficio di circolo comunica per iscritto alla persona nominata e alla Commissione notarile la nomina operata dal
 
 consiglio di circolo.
@@ -439,9 +443,10 @@ Ricusa
 passivamente al medesimo, segnatamente se
 a)
 
-essa stessa risp. esso stesso, il coniuge, i parenti in linea diretta, fratelli e sorelle o i loro coniugi sono interessati
-direttamente o come rappresentanti oppure se viene presa una decisione in loro favore;
+6 essa stessa risp. esso stesso, il coniuge, il partner registrato o una persona con cui vive in una convivenza di
 
+fatto, i parenti in linea diretta, fratelli e sorelle o i loro coniugi e il partner registrato di queste persone sono
+interessati direttamente o come rappresentanti oppure se viene presa una decisione in loro favore;
 b)
 
 è interessata una società in nome collettivo o in accomandita di cui è membro oppure se viene presa una decisione
@@ -463,7 +468,7 @@ pubblica oppure sono tali da non garantire più un esercizio oggettivo delle fun
 
 2 Per invocare o contestare un motivo di ricusa fanno stato per analogia le disposizioni procedurali degli articoli 19 - 21
 
-della legge statutaria sui tribunali 6 .
+della legge statutaria sui tribunali 7 .
 Art.
 
 23
@@ -539,7 +544,6 @@ Copia, trascrizione, estratto
 1 Con la legalizzazione la notaia o il notaio attesta che una copia, una trascrizione o un determinato passaggio del testo
 
 riproduce interamente ed in modo esatto il contenuto di un documento sottopostole risp. sottopostogli.
-
 2 La trascrizione e l’estratto devono riprodurre gli errori di scrittura, le cancellazioni, le aggiunte e simili, contenuti nel
 
 documento sottoposto.
@@ -786,7 +790,7 @@ Art.
 
 Diritto penale
 
-La responsabilità di diritto penale della notaia o del notaio si conforma alle prescrizioni del Codice penale svizzero 7 .
+La responsabilità di diritto penale della notaia o del notaio si conforma alle prescrizioni del Codice penale svizzero 8 .
 Art.
 
 43
@@ -795,7 +799,7 @@ Risarcimento danni
 
 1 La responsabilità di diritto patrimoniale della notaia o del notaio e dei comuni per le legalizzazioni eseguite dai loro
 
-segretari comunali si conforma alle disposizioni della legge cantonale sulla responsabilità delle autorità 8 .
+segretari comunali si conforma alle disposizioni della legge cantonale sulla responsabilità delle autorità 9 .
 2 Il Cantone si assicura contro pretese di risarcimento danni sollevate nei suoi confronti secondo la legge cantonale sulla
 
 responsabilità delle autorità, a causa dell’attività delle notaie e dei notai. Viene coassicurata la responsabilità personale
@@ -803,9 +807,9 @@ delle notaie e dei notai con patente, delle e degli ufficiali del registro fondi
 3 I circoli sono tenuti ad assicurarsi contro le pretese di risarcimento danni che giusta la legge cantonale sulla
 
 responsabilità vengono sollevate nei loro confronti a causa dell’attività delle notaie e dei notai di circolo.
-4 Il Governo fissa nell’ordinanza d’esecuzione 9 le esigenze minime per l’assicurazione, determinanti per tutte le notaie e
+4 Il Governo fissa nell’ordinanza d’esecuzione 10 le esigenze minime per l’assicurazione, determinanti per tutte le notaie
 
-tutti i notai.
+e tutti i notai.
 Art.
 
 44
@@ -897,11 +901,13 @@ Art.
 Modifica del diritto previgente
 
 I seguenti atti normativi vengono modificati come segue:
-Legge sulla responsabilità delle autorità, dei funzionari e delle corporazioni di diritto pubblico 10
+Legge sulla responsabilità delle autorità, dei funzionari e delle corporazioni di diritto pubblico 11
 
 1.
+Art.
 
-Art. 5bis
+5bis
+
 Concerne solo il testo tedesco
 Art. 9bis cpv. 1 e 3 (nuovo)
 1 Il Cantone è tenuto a risarcire a terzi danni causati in modo abusivo e colposo da notai con patente e da ufficiali del
@@ -909,13 +915,17 @@ Art. 9bis cpv. 1 e 3 (nuovo)
 registro fondiario nella loro qualità di funzionari notarili all'atto di eseguire documentazioni pubbliche.
 3 I comuni sono responsabili in egual misura all'atto di far eseguire legalizzazioni da parte dei segretari comunali.
 
-Legge d’introduzione al Codice civile svizzero 11
+Legge d’introduzione al Codice civile svizzero 12
 
 2.
 
 Titolo prima dell’art. 17
-2. Pubblicazioni
-Art. 17
+
+2. PUBBLICAZIONI
+Art.
+
+17
+
 Abrogato
 Art.
 
@@ -924,7 +934,7 @@ Art.
 Referendum, entrata in vigore, diritto transitorio
 
 1 La presente legge è soggetta a referendum facoltativo.
-2 Il Governo stabilisce l'entrata in vigore 12 della presente legge.
+2 Il Governo stabilisce l'entrata in vigore 13 della presente legge.
 3 Alle procedure in sospeso dinanzi alla Commissione notarile deve essere applicato il nuovo diritto. Fanno eccezione le
 
 procedure disciplinari, se il vecchio diritto risulta più favorevole per gli interessati.
@@ -939,12 +949,13 @@ Pagina 671
 
 3
 
-Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3406; entrato in vigore il 1° gen.
-2007
+Testo giusta legge sull'adeguamento di leggi alla legge federale sull'unione domestica registrata di coppie
+omosessuali, art. 1, n. 5, AGS 2006, FUC 4897; entrato in vigore il 1° apr. 2007.
 
 4
 
-CSC 370.100
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3406; entrato in vigore il 1° gen.
+2007
 
 5
 
@@ -952,29 +963,34 @@ RS 311.0
 
 6
 
-CSC 310.000
+Testo giusta legge sull'adeguamento di leggi alla legge federale sull'unione domestica registrata di coppie
+omosessuali, art. 1, n. 5, AGS 2006, FUC 4897; entrato in vigore il 1° apr. 2007.
 
 7
 
-RS 311.0
+CSC 310.000
 
 8
 
-CSC 170.050
+RS 311.0
 
 9
 
-CSC 210.350
+CSC 170.050
 
 10
 
-CSC 170.050
+CSC 210.350
 
 11
 
-CSC 210.100
+CSC 170.050
 
 12
+
+CSC 210.100
+
+13
 
 Il termine di referendum è scaduto inutilizzato il 26 gen. 2005. Posta in vigore con DG del 1° feb. 2005 con effetto
 retroattivo al 1° gen. 2005.
