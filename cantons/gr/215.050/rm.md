@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "215.050"
 title: "Verordnung über die Bevorschussung von Unterhaltsbeiträgen für unterhaltsberechtigte Kinder"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/49043/rm"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/49051/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9258"
 format: "pdf"
 ---
@@ -64,12 +64,12 @@ supplementar cun dretg da mantegniment;
 b)
 
 tar il genitur senza obligaziun ch'è maridà u che viva en ina relaziun sumeglianta a la lètg in'entrada annuala netta
-da 57 474 francs inclusiv l'entrada dal partenari plus 7 191 francs per mintga uffant supplementar cun dretg da
-mantegniment;
+da 57 474 francs inclusiv l'entrada da la partenaria u dal partenari plus 7 191 francs per mintga uffant
+supplementar cun dretg da mantegniment;
 
 c)
 
-tar il mez orfan in'entrada annuala netta da 14 382 francs.
+tar la mesa orfna u tar il mez orfen in'entrada annuala netta da 14 382 francs.
 
 2 Sch'il genitur senza obligaziun u sche ses partenari sto procurar il mantegniment d'uffants che n'èn betg affidads a sia
 
@@ -152,10 +152,11 @@ Art.
 
 b) cuntegn
 
-1 En la dumonda ston vegnir fatgas indicaziuns davart las persunalias e davart las relaziuns d'entrada e da facultad da
+14 En la dumonda ston vegnir fatgas indicaziuns davart las persunalias, davart las relaziuns d'entrada e da facultad da
+l'uffant cun dretg da mantegniment, da ses geniturs ed eventualmain d'ina terza persuna ch'è maridada, che viva en
+partenadi registrà u che viva facticamain en ina communitad da vita cun il genitur senza obligaziun.
+1
 
-l'uffant cun dretg da mantegniment, da ses geniturs ed eventualmain d'ina terza persuna ch'è maridada cun il genitur
-senza obligaziun u che viva cun quel en ina relaziun sumeglianta a la lètg.
 2 A la dumonda ston vegnir agiuntads:
 
 a)
@@ -198,7 +199,7 @@ dastgan – cun la resalva dals alineas 2 e 3 – vegnir pretendidas enavos ni d
 ultims 20 onns avant l'ierta, uschenavant che l'uffant è s'enritgì tras l'ierta.
 Art.
 
-12 14
+12 15
 
 Cussegliaziun
 
@@ -213,7 +214,7 @@ Entrada en vigur
 1 Questa ordinaziun entra en vigur il 1. da schaner 1987.
 2 Cun quest termin vegn abolida l'ordinaziun davart il pajament anticipà da contribuziuns al mantegniment per uffants
 
-minorens dals 27 da settember 1977 15 .
+minorens dals 27 da settember 1977 16 .
 
 annotaziun finala
 1
@@ -270,9 +271,14 @@ versiun tenor CCG dals 29 da november 1995; vesair A tar l'art. 1
 
 14
 
+versiun tenor l'art. 1 cifra 1 da l'ordinaziun davart l'adattaziun d'ordinaziuns dal cussegl grond a la lescha federala
+davart il partenadi registrà da pèrs da la medema schlattaina, CUL 2007, 1028; entrà en vigur il 1. d'avrigl 2007
+
+15
+
 versiun tenor l'ordinaziun davart l'aboliziun e l'adattaziun da relaschs dal cussegl grond en connex cun la
 reorganisaziun da l'administraziun chantunala; CUL 2006, FUC 4266; entrà en vigur il 1. da schaner 2007
 
-15
+16
 
 CUL 1977, 199
