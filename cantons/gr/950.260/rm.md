@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "950.260"
 title: "Vollziehungsverordnung zum Gesetz über den sozialen Wohnungsbau und die Verbesserung der Wohnverhältnisse im Berggebiet"
 lang: "rm"
-version: "1993-11-16"
-source: "https://www.lexfind.ch/tolv/39291/rm"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/39296/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7708"
 format: "pdf"
 ---
@@ -133,10 +133,10 @@ la taglia federala directa da tut ils abitants na surpassa betg 50 000 francs ed
 pli auta che 144 000 francs.
 2
 
-7 Per mintga uffant minoren u en scolaziun e per mintga autra persuna, cun excepziun dal conjugal, per la quala la
+7 Per mintga uffant minoren u en scolaziun e per mintga autra persuna, cun excepziun dal conjugal, da la partenaria
 
-famiglia procura, s'augmenta la limita d'entrada admissibla per 2 500 francs e la limita da facultad admissibla per 16 900
-francs.
+registrada u dal partenari registrà, per ils quals la famiglia procura, s'augmenta la limita d'entrada admissibla per 2 500
+francs e la limita da facultad admissibla per 16 900 francs.
 3 L'entrada e la facultad dals uffants maiorens fin il 25avel onn da vegliadetgna accumplì che vivan ensemen cun ils
 
 geniturs, na vegnan betg resguardadas.
@@ -158,7 +158,7 @@ Tar las contribuziuns supplementaras sa tracti da prestaziuns betg restituiblas 
 emprests da daners.
 Art.
 
-10 8
+10 8)
 
 Circul da persunas autorisadas da far pretensiuns
 
@@ -276,7 +276,8 @@ Art.
 
 21
 
-Finanziaziun tras il chantun
+Finanziaziun
+tras il chantun
 
 1 Supplementarmain als meds per meglierar las relaziuns d'abitar en il territori da muntogna na dastgan ils custs dal
 
@@ -317,7 +318,6 @@ Art.
 Ulteriuras premissas
 
 La concessiun da prestaziuns premetta che:
-
 a)
 
 las renditas dal chapital previsas n'èn betg pli autas che las tariffas respectivas da la banca chantunala grischuna;
@@ -421,9 +421,9 @@ Tariffa da contribuziun
 
 La contribuziun chantunala sto vegnir calculada uschia ch'ella cumplettescha – ensemen cun la part che vegn permessa
 da la vischnanca dal lieu da construcziun – la contribuziun federala sin maximalmain 50 pertschient, en singuls cas
+
 excepziunals sin maximalmain 75 pertschient dals custs imputabels. Ella po vegnir graduada tenor la situaziun finanziala
 dal petent.
-
 Art.
 
 32
@@ -432,12 +432,8 @@ Contribuziun da la vischnanca
 
 1 La contribuziun da la vischnanca vegn graduada tenor sia forza finanziala sco suonda:
 
-categoria da la forza finaziala
-
-prestaziun da la vischnanca e prestaziuns
-imputablas da terzas persunas en
+categoria da la forza finaziala prestaziun da la vischnanca e prestaziuns imputablas da terzas persunas en
 pertschients dals custs imputabels
-
 I
 
 12
@@ -534,7 +530,8 @@ adattà las tariffas cun CR dals 16 da november 1993
 
 7
 
-adattà las tariffas cun CR dals 16 da november 1993
+versiun tenor l'art. 1 cifra 4 da l'ordinaziun davart l'adattaziun d'ordinaziuns dal cussegl grond a la lescha federala
+davart il partenadi registrà da pèrs da la medema schlattaina, CUL 2007, 1029; entrà en vigur il 1. d'avrigl 2007
 
 8
 
