@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081"
 title: "Ordonnance du 11 décembre 1978 sur l'indication des prix (OIP)"
 short: "OIP"
 lang: "fr"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20050601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20050601-fr-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20070401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ sur l’indication des prix
 942.211
 
 (OIP)1
-du 11 décembre 1978 (Etat le 17 février 2004)
+du 11 décembre 1978 (Etat le 1er avril 2007)
 
 Le Conseil fédéral suisse,
-vu les art. 16, 17 et 20 de la loi fédérale du 19 décembre 1986 contre la
-concurrence déloyale2,
-vu l’art. 11 de la loi fédérale du 9 juin 1977 sur la métrologie3,4
+vu les art. 16, 17 et 20 de la loi fédérale du 19 décembre 1986 contre la concurrence
+déloyale2,
+vu l’art. 12b de la loi du 30 avril 1997 sur les télécommunications3,
+vu l’art. 11 de la loi fédérale du 9 juin 1977 sur la métrologie4,5
 arrête:
 
 Chapitre 1
@@ -41,26 +42,21 @@ Champ d’application
 
 a.
 
-Aux marchandises offertes au consommateur;
+aux marchandises offertes au consommateur;
 
 b.
 
-Aux actes juridiques, conclus par les consommateurs, ayant des effets identiques ou semblables à ceux de l’achat, tels que ventes par acomptes, contrats
+aux actes juridiques, conclus par les consommateurs, ayant des effets identiques ou semblables à ceux de l’achat, tels que ventes par acomptes, contrats
 de location-vente et de prêt-bail (leasing) et offres de reprise liées à un achat
 (actes juridiques semblables à l’achat);
 
 c.
 
-A l’offre des prestations de services énumérées à l’art. 10;
+à l’offre des prestations de services énumérées à l’art. 10;
 
 d.
 
-A la publicité s’adressant aux consommateurs pour l’ensemble des marchandises et prestations de services.
-
-2 Est réputée consommateur toute personne qui achète une marchandise ou une pres-
-
-tation de service à des fins qui sont sans rapport avec son activité commerciale ou
-professionnelle.5
+à la publicité s’adressant aux consommateurs pour l’ensemble des marchandises et prestations de services.
 
 RO 1978 2081
 1
@@ -69,19 +65,22 @@ Nouvelle teneur selon le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1
 2
 RS 241
 3
-RS 941.20
+RS 784.10
 4
-Nouvelle teneur selon le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1er mars 1988
-(RO 1988 241).
+RS 941.20
 5
-Nouvelle teneur selon le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
-(RO 1999 1637).
+Nouvelle teneur selon l’art. 107 de l’O du 9 mars 2007 sur les services de télécommunication (RS 784.101.1).
 
 1
 
 942.211
 
 Commerce
+
+2 Est réputée consommateur toute personne qui achète une marchandise ou une pres-
+
+tation de service à des fins qui sont sans rapport avec son activité commerciale ou
+professionnelle.6
 
 Chapitre 2
 Section 1
@@ -104,16 +103,16 @@ l’achat.
 selon tout autre mode de vente analogue.
 Art. 4
 
-Taxes publiques, contributions anticipées à l’élimination, avantages6
+Taxes publiques, contributions anticipées à l’élimination, avantages7
 
 1 Les taxes publiques reportées sur le prix de détail et les contributions anticipées à
 
-l’élimination doivent être incluses dans ce prix.7
+l’élimination doivent être incluses dans ce prix.8
 1bis En cas de modification du taux de la taxe sur la valeur ajoutée, le nouveau prix
 
 doit être indiqué dans les trois mois qui suivent l’entrée en vigueur de cette modification. Durant ce délai, les consommateurs doivent être informés, par une mention
 bien visible, que le prix indiqué ne tient pas compte de la modification du taux de la
-taxe sur la valeur ajoutée.8
+taxe sur la valeur ajoutée.9
 2 Des avantages tels que rabais, timbres de rabais ou ristournes, qui ne peuvent être
 
 réalisés qu’après l’achat, seront désignés séparément et indiqués en chiffres.
@@ -132,23 +131,15 @@ offertes au consommateur.
 2 Lorsqu’il s’agit de marchandises préemballées, il y a lieu d’indiquer le prix de
 
 détail et le prix unitaire.
-3 Il n’est pas obligatoire d’indiquer le prix unitaire:
-
 6
 7
 8
+9
 
 2
 
-a.
-
-Lors de ventes facturées à la pièce ou d’après le nombre de pièces;
-
-b.
-
-Lors de ventes par 1, 2 ou 5 litres, kilogrammes, mètres, mètres carrés ou
-mètres cubes, ou par leurs multiples ou sous-multiples décimaux;
-
+Nouvelle teneur selon le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
+(RO 1999 1637).
 Nouvelle teneur selon le ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er juin 2005
 (RO 2004 827).
 Nouvelle teneur selon le ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er juin 2005
@@ -160,33 +151,42 @@ Indication des prix
 
 942.211
 
+3 Il n’est pas obligatoire d’indiquer le prix unitaire:
+
+a.
+
+lors de ventes facturées à la pièce ou d’après le nombre de pièces;
+
+b.
+
+lors de ventes par 1, 2 ou 5 litres, kilogrammes, mètres, mètres carrés ou mètres cubes, ou par leurs multiples ou sous-multiples décimaux;
+
 c.
 
-Pour les récipients d’une capacité nominale de 25, 35, 37,5, 70, 75 et 150 cl;
+pour les récipients d’une capacité nominale de 25, 35, 37,5, 70, 75 et 150 cl;
 
 d.
 
-Pour les emballages de conditionnement d’un poids net ou après égouttage
-de 25, 125, 250 et 2500 g;
+pour les emballages de conditionnement d’un poids net ou après égouttage de
+25, 125, 250 et 2500 g;
 
 e.
 
-Pour les emballages combinés, les emballages composés et les emballagescadeaux;
+pour les emballages combinés, les emballages composés et les emballagescadeaux;
 
 f.
 
-Pour les conserves alimentaires se composant d’un mélange de produits solides, à condition que le poids des constituants soit déclaré;
+pour les conserves alimentaires se composant d’un mélange de produits solides, à condition que le poids des constituants soit déclaré;
 
-g.9 Pour les marchandises en emballages de conditionnement dont le prix de
-détail n’excède pas 2 francs;
+g.10 pour les marchandises en emballages de conditionnement dont le prix de détail n’excède pas 2 francs;
 h.
 
-Pour les marchandises en emballages de conditionnement dont le prix unitaire par kilogramme ou litre est supérieur à 150 francs lorsqu’il s’agit de
+pour les marchandises en emballages de conditionnement dont le prix unitaire par kilogramme ou litre est supérieur à 150 francs lorsqu’il s’agit de
 denrées alimentaires et à 750 francs lorsqu’il s’agit d’autres marchandises;
 
 i.
 
-Dans les établissements publics.
+dans les établissements publics.
 
 Art. 6
 
@@ -201,7 +201,7 @@ litre, kilogramme, mètre, mètre carré, mètre cube ou par multiple ou sous-mu
 décimal de ces unités.
 3 Pour les conserves alimentaires dont le poids après égouttage est indiqué selon
 
-l’art. 18 de l’ordonnance du 15 juillet 1970 sur les déclarations10, le prix unitaire doit
+l’art. 18 de l’ordonnance du 15 juillet 1970 sur les déclarations11, le prix unitaire doit
 se rapporter au poids après égouttage.
 
 Section 3
@@ -216,15 +216,9 @@ Affichage
 
 marchandise elle-même ou à proximité (inscription, impression, étiquette, panneau,
 etc.).
-2 Lorsque l’affichage sur la marchandise elle-même ne convient pas en raison du
 
-grand nombre de produits à prix identique ou pour des raisons d’ordre technique, les
-prix peuvent être indiqués sous une autre forme, à condition que les indications
-soient faciles à consulter et aisément lisibles (écriteaux sur le rayonnage, affichage
-de prix courants, présentation de catalogues, etc.).
-
-9
 10
+11
 
 Nouvelle teneur selon le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1er mars 1988
 (RO 1988 241).
@@ -237,10 +231,16 @@ RO 1998 1614 art. 32]. Voir actuellement l’O du 8 juin 1998 (RS 941.281).
 
 Commerce
 
+2 Lorsque l’affichage sur la marchandise elle-même ne convient pas en raison du
+
+grand nombre de produits à prix identique ou pour des raisons d’ordre technique, les
+prix peuvent être indiqués sous une autre forme, à condition que les indications
+soient faciles à consulter et aisément lisibles (écriteaux sur le rayonnage, affichage
+de prix courants, présentation de catalogues, etc.).
 3 Il est également loisible de recourir au mode d’indication prévu à l’al. 2 pour les
 
 antiquités, objets d’art, tapis d’orient, fourrures, montres, bijoux et autres objets en
-métal précieux, si leur prix est supérieur à 5000 francs.11
+métal précieux, si leur prix est supérieur à 5000 francs.12
 Art. 8
 
 Indication visible et lisible
@@ -279,43 +279,28 @@ Obligation d’indiquer le prix
 domaines énumérés ci-après, sera indiqué en francs suisses:
 a.
 
-Salons de coiffure;
+salons de coiffure;
 
 b.
 
-Travaux courants dans les garages;
+travaux courants dans les garages;
 
 c.
 
-Restauration et hôtellerie;
+restauration et hôtellerie;
 
 d.
 
-Instituts de beauté et pédicures;
+instituts de beauté et pédicures;
 
-e.12 Centres de culture physique, piscines, patinoires et autres installations sportives;
-
-11
+e.13 centres de culture physique, piscines, patinoires et autres installations sportives;
+f.
 12
+13
 
 4
 
-f.
-
-Taxis;
-
-g.
-
-Distractions et divertissements (théâtres, concerts, cinémas, dancings, etc.),
-musées, expositions, foires ainsi que manifestations sportives;
-
-h.
-
-Location de véhicules, d’appareils et d’installations;
-
-i.
-
-Blanchissage et nettoyage chimique (principaux procédés et articles);
+taxis;
 Introduit par le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1er mars 1988
 (RO 1988 241).
 Nouvelle teneur selon le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
@@ -325,38 +310,48 @@ Indication des prix
 
 942.211
 
+g.
+
+distractions et divertissements (théâtres, concerts, cinémas, dancings, etc.),
+musées, expositions, foires ainsi que manifestations sportives;
+
+h.
+
+location de véhicules, d’appareils et d’installations;
+
+i.
+
+blanchissage et nettoyage chimique (principaux procédés et articles);
+
 k.
 
-Parcage de voitures;
+parcage de voitures;
 
 l.
 
-Branche de la photographie (services standardisés tels que développements,
+branche de la photographie (services standardisés tels que développements,
 copies, agrandissements);
 
-m.13 offres de cours;
-n.14 voyages à forfait;
-o.15 services afférents à la réservation d’un voyage et facturés séparément (réservation, intermédiaires);
-p.16 services de télécommunications au sens de la loi du 30 avril 1997 sur les
-télécommunications17, pour autant que, dans le domaine des télécommunications mobiles, on n’ait pas recours aux services d’autres prestataires de
-services de télécommunications à l’étranger (roaming);
-q.18 services à valeur ajoutée rattachés aux services de télécommunications,
-comme les services d’information, de conseil, de commercialisation, de
-répartition des frais de communication, pour autant que, dans le domaine des
-télécommunications mobiles, on n’ait pas recours aux services d’autres prestataires de services de télécommunications à l’étranger (roaming);
+m.14 offres de cours;
+n.15 voyages à forfait;
+o.16 services afférents à la réservation d’un voyage et facturés séparément (réservation, intermédiaires);
+p.17 services de télécommunications au sens de la loi du 30 avril 1997 sur les télécommunications, pour autant que, dans le domaine des télécommunications
+mobiles, on n’ait pas recours aux services d’autres prestataires de services de
+télécommunications à l’étranger (roaming);
+q.18 prestations de services comme les services d’information, de conseil, de
+commercialisation et de répartition des frais de communication, qui sont
+fournies ou offertes par le biais de services de télécommunication, qu’elles
+soient facturées par un fournisseur de services de télécommunication ou non;
+est exclu, dans le domaine des télécommunications mobiles, le recours aux
+services d’autres fournisseurs de services de télécommunication à l’étranger
+(roaming);
 r.19 ouverture, tenue et clôture de comptes, trafic national et international des
 paiements, moyens de paiement (cartes de crédit), achat et vente de monnaies
 étrangères (change);
 s.20 droit d’utilisation à temps partiel de biens immobiliers;
 t.21 prestations de services des médecins-dentistes.
 2 Les taxes publiques mises à la charge du client doivent être incluses dans le prix.
-3 En cas de modification du taux de la taxe sur la valeur ajoutée, le nouveau prix doit
 
-être indiqué dans les trois mois qui suivent l’entrée en vigueur de cette modification.
-Durant ce délai, les consommateurs doivent être informés, par une mention bien
-visible, que le prix indiqué ne tient pas compte de la modification du taux de la taxe
-sur la valeur ajoutée.22
-13
 14
 15
 16
@@ -365,7 +360,6 @@ sur la valeur ajoutée.22
 19
 20
 21
-22
 
 Introduite par le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
 (RO 1999 1637).
@@ -375,24 +369,28 @@ Introduite par le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov.
 (RO 1999 1637).
 Introduite par le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
 (RO 1999 1637).
-RS 784.10
-Introduite par le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
-(RO 1999 1637).
+Introduite par le ch. I de l’O du 28 avril 1999 (RO 1999 1637). Nouvelle teneur selon
+l’art. 107 de l’O du 9 mars 2007 sur les services de télécommunication (RS 784.101.1).
 Introduite par le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
 (RO 1999 1637).
 Introduite par le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
 (RO 1999 1637).
 Introduite par le ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er juin 2004
 (RO 2004 827).
-Introduit par le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
-(RO 1999 1637).
 
 5
 
 942.211
-Art. 11
 
 Commerce
+
+3 En cas de modification du taux de la taxe sur la valeur ajoutée, le nouveau prix doit
+
+être indiqué dans les trois mois qui suivent l’entrée en vigueur de cette modification.
+Durant ce délai, les consommateurs doivent être informés, par une mention bien
+visible, que le prix indiqué ne tient pas compte de la modification du taux de la taxe
+sur la valeur ajoutée.22
+Art. 11
 
 Mode d’indication
 
@@ -416,16 +414,25 @@ Art. 11a24
 
 Mode d’indication des prix des services à valeur ajoutée payants
 
-1 Pour un service à valeur ajoutée (art. 10, al. 1, let. q) dont la taxe de base ou le prix
+1 Aucune prestation de service au sens de l’art. 10, al. 1, let. q, dont la taxe de base
 
-par minute dépasse deux francs, aucune prestation ne peut être facturée au client sans
-qu’il ait été préalablement informé clairement et gratuitement de son prix, au moins
-dans la langue de l’offre. Les taxes fixes en cours de communication et les frais de
-mise en attente sur les numéros 090x ou les numéros courts doivent être indiqués
-quel que soit leur montant.
-2 Pour la durée de l’annonce tarifaire, les frais qui peuvent être facturés au client
+ou le prix par minute dépasse deux francs, ne peut être facturée au consommateur
+sans qu’il ait été préalablement informé clairement et gratuitement de son prix, au
+moins dans la langue de l’offre. Les taxes fixes en cours de communication et les
+frais de mise en attente sur les numéros 090x ou les numéros courts doivent être
+indiqués quel que soit leur montant.25
+2 Pour la durée de l’annonce tarifaire, les frais qui peuvent être facturés au consom-
 
-sont:
+mateur sont:26
+
+22
+23
+24
+25
+26
+
+6
+
 a.
 
 les taxes de communication pour l’appel d’un numéro d’abonné ordinaire;
@@ -435,41 +442,40 @@ b.
 les taxes éventuelles de radiocommunication s’appliquant à la téléphonie
 mobile.
 
+Introduit par le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
+(RO 1999 1637).
+Introduit par le ch. I de l’O du 28 avril 1999 (RO 1999 1637). Abrogé par le ch. I de l’O
+du 21 janv. 2004, avec effet au 1er juin 2004 (RO 2004 827).
+Introduit par le ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er juin 2004
+(RO 2004 827).
+Nouvelle teneur selon l’art. 107 de l’O du 9 mars 2007 sur les services de télécommunication (RS 784.101.1).
+Nouvelle teneur selon l’art. 107 de l’O du 9 mars 2007 sur les services de télécommunication (RS 784.101.1).
+
+Indication des prix
+
+942.211
+
 3 La taxe de base, les taxes fixes en cours de communication et le tarif par minute ne
 
 peuvent être appliqués qu’à l’échéance d’un délai de cinq secondes après la fin de
 l’annonce tarifaire.
 4 Lorsque les taxes fixes dépassent dix francs ou que le prix par minute est supérieur
 
-à cinq francs, le service à valeur ajoutée ne peut être facturé au client que si celui-ci a
-confirmé par un signal spécial qu’il acceptait l’offre.
-5 Pour les services à valeur ajoutée proposés par l’internet ou par communication de
+à cinq francs, la prestation de service ne peut être facturée au consommateur que si
+celui-ci a expressément confirmé qu’il acceptait l’offre.27
+5 Les prestations de services offertes par Internet ou par communication de données
 
-données, aucune prestation ne peut être facturée au client sans qu’il en ait été préalablement informé de son prix en caractères bien visibles et aisément lisibles. Les taxes
-cumulées doivent être également indiquées en caractères bien visibles et aisément
-lisibles. L’al. 4 s’applique par analogie.
-
-23
-24
-
-6
-
-Introduit par le ch. I de l’O du 28 avril 1999 (RO 1999 1637). Abrogé par le ch. I de l’O
-du 21 janv. 2004, avec effet au 1er juin 2004 (RO 2004 827).
-Introduit par le ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er juin 2004
-(RO 2004 827).
-
-Indication des prix
-
-Art. 11b25
-
-942.211
+ne peuvent être facturées au consommateur que si celui-ci a été préalablement informé de leur prix en caractères bien visibles et aisément lisibles, et qu’il a expressément accepté l’offre.28
+Art. 11b29
 
 Mode d’indication des prix des services à valeur ajoutée par
 unité d’information
 
-Lorsqu’un consommateur recourt à un service à valeur ajoutée qui exige son acceptation préalable et qui peut impliquer la transmission de plusieurs unités d’informations (push services), telles que textes, images ou séquences audio ou vidéo, il
-doit être informé gratuitement et clairement, avant l’activation du service:
+1 Lorsqu’un consommateur recourt à une prestation de service au sens de l’art. 10, al.
+1, let. q, qui exige son acceptation préalable et qui peut impliquer la transmission de
+plusieurs unités d’informations (push-services), telles que textes, images ou séquences audio ou vidéo, il doit être informé gratuitement et clairement, avant l’activation
+du service:30
+
 a.
 
 de la taxe de base qui sera éventuellement perçue;
@@ -480,8 +486,12 @@ du prix à payer par unité d’information;
 
 c.
 
-de la manière de procéder pour désactiver le service.
+de la manière de procéder pour désactiver le service;
 
+d.31 du nombre maximum d’unités d’informations par minute.
+2 Les taxes ne peuvent être prélevées qu’après que le consommateur a eu connais-
+
+sance des informations visées à l’al. 1 et qu’il a expressément confirmé qu’il acceptait l’offre.32
 Art. 12
 
 Pourboires
@@ -493,6 +503,29 @@ fres.
 
 En revanche, les mentions «pourboire non compris» ou les formulations similaires
 sans indication de chiffres, sont interdites.
+27
+28
+29
+30
+31
+32
+
+Nouvelle teneur selon l’art. 107 de l’O du 9 mars 2007 sur les services de télécommunication (RS 784.101.1).
+Nouvelle teneur selon l’art. 107 de l’O du 9 mars 2007 sur les services de télécommunication (RS 784.101.1).
+Introduit par le ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er juin 2004
+(RO 2004 827).
+Nouvelle teneur selon l’art. 107 de l’O du 9 mars 2007 sur les services de télécommunication (RS 784.101.1).
+Introduite par l’art. 107 de l’O du 9 mars 2007 sur les services de télécommunication
+(RS 784.101.1).
+Introduit par l’art. 107 de l’O du 9 mars 2007 sur les services de télécommunication
+(RS 784.101.1).
+
+7
+
+942.211
+
+Commerce
+
 3 Il est interdit de demander des pourboires en sus du prix indiqué ou du pourboire
 
 exprimé en chiffres.
@@ -508,34 +541,16 @@ Indication des prix dans la publicité
 1 Lorsque, dans la publicité, des prix sont mentionnés ou des échelons de prix ou des
 
 limites de prix sont donnés en chiffres, il y a lieu d’indiquer les prix à payer effectivement.
-1bis Lorsqu’une publicité mentionne le numéro de téléphone d’un service à valeur
-ajoutée payant ou d’autres séquences de signes ou de lettres s’y rapportant (art. 10,
-al. 1, let. q), elle doit également indiquer au consommateur la taxe de base et le prix à
-payer par minute. Si un autre mode de tarification est appliqué, il doit être annoncé
-clairement. L’information sur les prix, au sens du présent alinéa, doit être publiée en
-caractères d’imprimerie d’une taille au moins égale à ceux utilisés dans la publicité
-pour indiquer le numéro du service à valeur ajoutée. 26
+1bis Lorsqu’une publicité mentionne le numéro de téléphone d’une prestation de
+service payante au sens de l’art. 10, al. 1, let. q, ou d’autres séquences de signes ou
+de lettres s’y rapportant, elle doit également indiquer au consommateur la taxe de
+base et le prix à payer par minute.33 Si un autre mode de tarification est appliqué, il
+doit être annoncé clairement. L’information sur les prix, au sens du présent alinéa,
+doit être publiée en caractères d’imprimerie d’une taille au moins égale à ceux utilisés dans la publicité pour indiquer le numéro du service à valeur ajoutée. 34
 2 Les producteurs, les importateurs et les grossistes peuvent donner des prix indi-
 
-catifs.27
-
-25
-26
-27
-
-Introduit par le ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er juin 2004
-(RO 2004 827).
-Introduit par le ch. I de l’O du 28 avril 1999 (RO 1999 1637). Nouvelle teneur selon le
-ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er juin 2004 (RO 2004 827).
-Nouvelle teneur selon le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
-(RO 1999 1637).
-
-7
-
-942.211
+catifs.35
 Art. 14
-
-Commerce
 
 Spécification
 
@@ -545,7 +560,7 @@ l’unité de vente ou le genre et l’unité des prestations de services et les
 le prix se rapporte.
 2 Les marchandises doivent être désignées selon la marque, le type, la qualité et les
 
-caractéristiques.28
+caractéristiques.36
 3 L’indication des prix doit correspondre à l’illustration ou au texte se rapportant à la
 
 marchandise désignée.
@@ -553,20 +568,41 @@ marchandise désignée.
 
 prescriptions plus sévères s’appliquant à la spécification, que contiennent
 d’autres actes législatifs sont réservées.
-Art. 1529
+Art. 1537
 
 Indication fallacieuse de prix
 
 Les dispositions concernant l’indication fallacieuse de prix (art. 16 à 18) s’appliquent
 aussi à la publicité.
+33
+34
+35
+36
+37
+
+8
+
+Nouvelle teneur selon l’art. 107 de l’O du 9 mars 2007 sur les services de télécommunication (RS 784.101.1).
+Introduit par le ch. I de l’O du 28 avril 1999 (RO 1999 1637). Nouvelle teneur selon le
+ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er juin 2004 (RO 2004 827).
+Nouvelle teneur selon le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
+(RO 1999 1637).
+Nouvelle teneur selon le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
+(RO 1999 1637).
+Nouvelle teneur selon le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1er mars 1988
+(RO 1988 241).
+
+Indication des prix
 
 Chapitre 5
 
 Indication fallacieuse de prix
 
-Art. 1630
+Art. 1638
 
 Indication d’autres prix
+
+942.211
 
 1 Le vendeur peut indiquer un prix comparatif en sus du prix à payer effectivement:
 
@@ -595,24 +631,6 @@ comparatifs sont remplies.
 
 période durant laquelle il a été ou sera pratiqué, mais au maximum pendant deux
 mois.
-
-28
-29
-30
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
-(RO 1999 1637).
-Nouvelle teneur selon le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1er mars 1988
-(RO 1988 241).
-Nouvelle teneur selon le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
-(RO 1999 1637).
-
-Indication des prix
-
-942.211
-
 4 S’ils ont été pratiqués pendant un demi-jour, les prix de marchandises très péris-
 
 sables peuvent être donnés comme prix comparatifs pendant le jour suivant.
@@ -631,9 +649,22 @@ rés par des campagnes de reprise ou d’échange ainsi que de cadeaux, etc., es
 sente ordonnance, s’applique à de telles mentions. Sont exceptées les indications
 concernant plusieurs produits de même nature, des produits différents, des groupes
 de produits ou des assortiments, à condition que le taux de réduction soit le même.
-3 L’al. 2 s’applique par analogie aux prestations de services.31
+3 L’al. 2 s’applique par analogie aux prestations de services.39
 
-Art. 1832
+38
+39
+
+Nouvelle teneur selon le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
+(RO 1999 1637).
+Introduit par le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1er mars 1988
+(RO 1988 241).
+
+9
+
+942.211
+Art. 1840
+
+Commerce
 
 Producteurs, importateurs et grossistes
 
@@ -645,7 +676,7 @@ aux producteurs, aux importateurs et aux grossistes.
 mateurs des prix ou des prix indicatifs ou mettre à leur disposition des listes ou
 catalogues de prix à condition que les prix en question soient effectivement pratiqués
 dans le secteur du marché entrant en considération, et ce, pour une part prépondérante des marchandises ou des prestations de services.
-Art. 1933
+Art. 1941
 
 Chapitre 6
 
@@ -655,27 +686,11 @@ Art. 20
 L’obligation d’indiquer les prix et de faire de la publicité conformément aux prescriptions de la présente ordonnance incombe aux exploitants de fonds de commerce
 de tout genre.
 
-31
-32
-33
-
-Introduit par le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1er mars 1988
-(RO 1988 241).
-Nouvelle teneur selon le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
-(RO 1999 1637).
-Abrogé par le ch. I de l’O du 23 août 1995 (RO 1995 4186).
-
-9
-
-942.211
-
 Chapitre 7
-
-Commerce
 
 Dispositions pénales
 
-Art. 2134
+Art. 2142
 Les infractions à la présente ordonnance seront poursuivies conformément aux dispositions de la loi fédérale du 19 décembre 1986 contre la concurrence déloyale et de
 la loi fédérale du 9 juin 1977 sur la métrologie.
 
@@ -692,13 +707,29 @@ Exécution
 ordonnance et dénoncent les infractions aux autorités compétentes.
 2 La procédure est régie par le droit cantonal.
 
+40
+41
+42
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
+(RO 1999 1637).
+Abrogé par le ch. I de l’O du 23 août 1995 (RO 1995 4186).
+Nouvelle teneur selon le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1er mars 1988
+(RO 1988 241).
+
+Indication des prix
+
 Art. 23
+
+942.211
 
 Haute surveillance exercée par la Confédération
 
 1 La Confédération exerce la haute surveillance par l’intermédiaire du Département
 
-fédéral de l’économie35.
+fédéral de l’économie43.
 2 Le Département fédéral de l’économie peut établir des instructions à l’intention des
 
 cantons, leur adresser des circulaires, leur demander des informations et des documents et dénoncer les infractions aux autorités cantonales compétentes.
@@ -709,29 +740,12 @@ Art. 24
 
 Modification du droit en vigueur
 
-1. L’ordonnance générale du 11 avril 196136 sur les marchandises à prix protégés est
-modifiée comme il suit:
+1. L’ordonnance générale du 11 avril 196144 sur les marchandises à prix protégés
+est modifiée comme il suit:
 Art. 4
 ...
-
-34
-35
-36
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1er mars 1988
-(RO 1988 241).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
-cette modification dans tout le présent texte.
-[RO 1961 275. RO 1999 295 art. 8 let. a.]
-
-Indication des prix
-
-942.211
-
-2. L’arrêté du Conseil fédéral du 24 juillet 195137 concernant le transfert sur l’impôt
-sur le chiffre d’affaires est modifié comme il suit:
+2. L’arrêté du Conseil fédéral du 24 juillet 195145 concernant le transfert sur
+l’impôt sur le chiffre d’affaires est modifié comme il suit:
 Titre
 ...
 Art. 1
@@ -742,15 +756,20 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1979.
 
-Dispositions transitoires de la modification du 21 janvier 200438
-Jusqu’à l’entrée en vigueur de l’art. 4, al. 1,39 les contributions anticipées d’élimination qui ne sont pas incluses dans le prix de détail doivent, tant en magasin et en
+Dispositions transitoires de la modification du 21 janvier 200446
+Jusqu’à l’entrée en vigueur de l’art. 4, al. 1,47 les contributions anticipées d’élimination qui ne sont pas incluses dans le prix de détail doivent, tant en magasin et en
 vitrine que dans la publicité, être indiquées séparément et de manière aisément
 lisible.
 
-37
-38
-39
+43
+44
+45
+46
+47
 
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
+cette modification dans tout le présent texte.
+[RO 1961 275. RO 1999 295 art. 8 let. a.]
 [RO 1951 706]
 RO 2004 827
 Le 1er juin 2005.
