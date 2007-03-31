@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2895_2895_2895"
 title: "Ordinanza del 6 ottobre 1997 sulle tasse nel settore delle telecomunicazioni (OTST)"
 short: "OTST"
 lang: "it"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2895_2895_2895/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2895_2895_2895-20050801-it-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2895_2895_2895/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2895_2895_2895-20070401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sulle tasse nel settore delle telecomunicazioni
 784.106
 
 (OTST)
-del 6 ottobre 1997 (Stato 26 luglio 2005)
+del 6 ottobre 1997 (Stato 1° aprile 2007)
 
 Il Consiglio federale svizzero,
-visti gli articoli 39 capoverso 4, 41 capoverso 1, 56 capoverso 4 e 62 della legge del
-30 aprile 19971 sulle telecomunicazioni,
+visti gli articoli 39 capoverso 5, 41 capoverso 1, 56 capoverso 4 e 62 capoverso 1
+della legge del 30 aprile 19971 sulle telecomunicazioni,2
 ordina:
 
 Capitolo 1: Oggetto
@@ -29,16 +29,14 @@ Art. 1
 
 tasse amministrative nell’ambito del diritto delle telecomunicazioni, come pure
 l’importo delle tasse di concessione.
-2 Sono
-
-fatte salve le disposizioni speciali della legge sulle telecomunicazioni
-30 aprile 1997 e dell’ordinanza del 31 ottobre 20012 sui servizi di telecomunicazione
-concernenti le tasse di concessione per servizi di telecomunicazione e le tasse di
-concessione in caso di vendita all’asta di una concessione per i servizi di radiocomunicazione.3
-
+2 Sono fatte salve le disposizioni speciali della legge del 30 aprile 1997 sulle telecomunicazioni e dell’ordinanza del 9 marzo 20073 sulla gestione delle frequenze e
+sulle concessioni di radiocomunicazione.4
 3 L’importo delle tasse amministrative è fissato dal Dipartimento federale dell’am-
 
 biente, dei trasporti, dell’energia e delle comunicazioni (Dipartimento).
+4 Per quanto la presente ordinanza non disponga altrimenti, sono applicabili le dispo-
+
+sizioni dell’ordinanza generale dell’8 settembre 20045 sugli emolumenti.6
 
 Capitolo 2: Riscossione delle tasse
 Art. 2
@@ -50,20 +48,19 @@ Riscossione
 federale delle comunicazioni (Ufficio federale) riscuote le tasse di
 concessione e le tasse amministrative ricorrenti ogni anno anticipatamente.
 
-2 Se per il calcolo delle tasse sono necessarie indicazioni del concessionario, le tasse
-
-di concessione e le tasse amministrative ricorrenti possono essere riscosse ogni anno
-retroattivamente. Il concessionario deve fornire le indicazioni necessarie all’Ufficio
-federale al più tardi entro 30 giorni dalla scadenza del periodo di conteggio.
-
 RU 1997 2895
 1
 RS 784.10
 2
-RS 784.101.1
+Nuovo testo giusta il n. I dell'O del 9 mar. 2007 (RU 2007 1047).
 3
-Nuovo testo giusta l’art. 84 dell’O del 31 ott. 2001 sui servizi di telecomunicazione
-(RS 784.101.1).
+RS 784.102.1
+4
+Nuovo testo giusta il n. I dell'O del 9 mar. 2007 (RU 2007 1047).
+5
+RS 172.041.1
+6
+Introdotto dal n. I dell'O del 9 mar. 2007 (RU 2007 1047).
 
 1
 
@@ -71,7 +68,12 @@ Nuovo testo giusta l’art. 84 dell’O del 31 ott. 2001 sui servizi di telecomu
 
 Telecomunicazioni
 
-3 Il termine di pagamento è di 30 giorni dal ricevimento del conteggio.4
+2 Se per il calcolo delle tasse sono necessarie indicazioni del concessionario, le tasse
+
+di concessione e le tasse amministrative ricorrenti possono essere riscosse ogni anno
+retroattivamente. Il concessionario deve fornire le indicazioni necessarie all’Ufficio
+federale al più tardi entro 30 giorni dalla scadenza del periodo di conteggio.
+3 ...7
 
 Art. 3
 
@@ -103,7 +105,7 @@ tassa è dovuta a partire dall’inizio del mese seguente;
 
 c.
 
-...5
+...8
 
 2 Per una concessione valevole per un periodo inferiore ad un mese, la tassa da
 
@@ -118,33 +120,26 @@ due terzi della tassa mensile se la validità non supera 20 giorni;
 
 c.
 
-la tassa mensile se la validità supera 20 giorni.6
+la tassa mensile se la validità supera 20 giorni.9
 
 3 L’obbligo di pagare la tassa termina l’ultimo giorno del mese nel quale scade la
 
-concessione.7
+concessione.10
 Art. 5
 
 Modifica
 
 Se la modifica della concessione ha ripercussioni sulle tasse, l’obbligo di pagare le
 nuove tasse inizia il primo giorno del mese successivo alla modifica.
-Art. 6
 
-Recupero e restituzione
-
-Se non ha conteggiato una tassa, l’ha conteggiata indebitamente o l’ha conteggiata in
-modo errato, l’Ufficio federale esige l’importo mancante o restituisce quello riscosso
-in eccesso.
-
-4
-5
-6
 7
+8
+9
+10
 
 2
 
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 4777).
+Abrogato dal n. I dell'O del 9 mar. 2007 (RU 2007 1047).
 Abrogata dal n. I dell’O del 5 apr. 2000 (RU 2000 1097).
 Nuovo testo giusta il n. I dell’O del 5 apr. 2000 (RU 2000 1097).
 Introdotto dal n. I dell’O del 5 apr. 2000 (RU 2000 1097).
@@ -153,6 +148,13 @@ Introdotto dal n. I dell’O del 5 apr. 2000 (RU 2000 1097).
 
 Tasse
 
+Art. 6
+
+Recupero e restituzione
+
+Se non ha conteggiato una tassa, l’ha conteggiata indebitamente o l’ha conteggiata in
+modo errato, l’Ufficio federale esige l’importo mancante o restituisce quello riscosso
+in eccesso.
 Art. 7
 
 Prescrizione
@@ -171,61 +173,62 @@ le spese della Commissione e le attività corrispondenti dell’Ufficio federale
 Capitolo 3:
 Tasse di concessione per i servizi di telecomunicazione con utilizzazione
 dello spettro delle frequenze
-Art. 98
+Art. 911
 
-Servizi mobili di radiocomunicazione
+Concessioni per le radiocomunicazioni mobili
 
-1 Per un servizio in concessione a livello nazionale, la tassa di concessione ammonta
+1 Per l’utilizzo delle radiocomunicazioni con una concessione a livello nazionale, la
 
-a 1560 franchi l’anno per ogni larghezza di banda ad alta frequenza fino a 25 kHz.
-2 Per un servizio in concessione a livello regionale, la tassa di concessione ammonta,
+tassa di concessione ammonta a 1560 franchi l’anno per ogni larghezza di banda ad
+alta frequenza fino a 25 kHz.
+2 Per l’utilizzo delle radiocomunicazioni con una concessione a livello regionale, la
 
-per regione, a 312 franchi l’anno per ogni larghezza di banda ad alta frequenza fino a
-25 kHz.
+tassa di concessione ammonta, per regione, a 312 franchi l’anno per ogni larghezza
+di banda ad alta frequenza fino a 25 kHz.
 3 Per una larghezza di banda ad alta frequenza pari a un multiplo di 25 kHz, le tasse
 
 di concessione secondo i capoversi 1 e 2 sono moltiplicate per lo stesso fattore di
 moltiplicazione.
-Art. 9a9
+Art. 9a12
 
-Servizio di radiocomunicazione su ripetitori autonomi
+Concessioni per l’utilizzo radio su ripetitori autonomi13
 
-1 Per un servizio in concessione su ripetitori di radiocomunicazione autonomi, la
-
-tassa di concessione ammonta a 312 franchi l’anno per ogni larghezza di banda ad
-alta frequenza fino a 25 kHz.
+1 Per l’utilizzo radio su ripetitori autonomi, la tassa di concessione ammonta a 312
+franchi l’anno per ogni larghezza di banda ad alta frequenza fino a 25 kHz.14
 2 Per una larghezza di banda ad alta frequenza pari a un multiplo di 25 kHz, la tassa
 
 di concessione secondo il capoverso 1 è moltiplicata per lo stesso fattore di moltiplicazione.
-Art. 10
+11
+12
+13
+14
 
-Servizi di radiochiamata
-
-1 Per un servizio in concessione a livello nazionale, la tassa di concessione ammonta
-
-a 5000 franchi l’anno per ogni canale di radiofrequenza attribuito con una larghezza
-di banda ad alta frequenza fino a 25 kHz.
-
-8
-9
-
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 4777).
+Nuovo testo giusta il n. I dell'O del 9 mar. 2007 (RU 2007 1047).
 Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 4777).
+Nuovo testo giusta il n. I dell'O del 9 mar. 2007 (RU 2007 1047).
+Nuovo testo giusta il n. I dell'O del 9 mar. 2007 (RU 2007 1047).
 
 3
 
 784.106
+Art. 1015
 
 Telecomunicazioni
 
-2 Per un servizio in concessione a livello regionale, la tassa di concessione ammonta,
+Concessioni per radiochiamata
 
-per regione, a 1000 franchi l’anno per ogni canale di radiofrequenza attribuito con
-una larghezza di banda ad alta frequenza fino a 25 kHz.
+1 Per l’utilizzo delle radiocomunicazioni con una concessione a livello nazionale, la
+
+tassa di concessione ammonta a 5000 franchi l’anno per ogni canale di radiofrequenza attribuito con una larghezza di banda ad alta frequenza fino a 25 kHz.
+2 Per l’utilizzo delle radiocomunicazioni con una concessione a livello regionale, la
+
+tassa di concessione ammonta, per regione, a 1000 franchi l’anno per ogni canale di
+radiofrequenza attribuito con una larghezza di banda ad alta frequenza fino a
+25 kHz.
 3 Per i canali di radiofrequenza con una larghezza di banda ad alta frequenza pari a
 
 un multiplo di 25 kHz, le tasse di concessione secondo i capoversi 1 e 2 sono moltiplicate per lo stesso fattore di moltiplicazione.
-Art. 1110
+Art. 1116
 
 Collegamenti fissi via satellite (FSS)
 
@@ -273,31 +276,33 @@ Non-GSO
 0,1
 1,0
 
-10
+15
+16
 
 4
 
+Nuovo testo giusta il n. I dell'O del 9 mar. 2007 (RU 2007 1047).
 Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 3030).
 
 784.106
 
 Tasse
 
-Art. 11a11
+Art. 11a17
 
-Servizi mobili via satellite
+Concessioni per radiocomunicazioni mobili via satellite18
 
-1 Per un servizio in concessione a livello nazionale, la tassa di concessione è calcola-
+1 Per l’utilizzo delle radiocomunicazioni con una concessione a livello nazionale, la
 
-ta secondo la formula seguente in base al tasso unico di cui al capoverso 2 e ai
-coefficienti di cui al capoverso 3:
+tassa di concessione è calcolata secondo la formula seguente in base al tasso unico di
+cui al capoverso 2 e ai coefficienti di cui al capoverso 3:
 coefficiente larghezza di banda * coefficiente gamma delle frequenze * tasso unico
-12
+19
 coefficiente classi di frequenze
-2 Per un servizio mobile via satellite il tasso unico ammonta a 15 franchi l’anno.13
+2 Il tasso unico ammonta a 15 franchi l’anno.20
 3 Coefficienti per il calcolo della tassa di concessione:
 
-a.14 Coefficiente larghezza di banda:
+a.21 Coefficiente larghezza di banda:
 se la larghezza di banda ad alta frequenza attribuita è un multiplo di 25 kHz,
 il coefficiente larghezza di banda corrisponde a detto multiplo.
 b.
@@ -324,7 +329,7 @@ più di 40 GHz:
 
 c.
 
-...15
+...22
 
 d.
 
@@ -346,15 +351,17 @@ Classe delle frequenze 3:
 Se la larghezza di banda è attribuita a una rete satellitare, si applica la classe
 delle frequenze 1.
 
-11
-12
-13
-14
-15
+17
+18
+19
+20
+21
+22
 
 Introdotto dal n. I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1998 (RU 1999 381).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 4777).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 4777).
+Nuovo testo giusta il n. I dell'O del 9 mar. 2007 (RU 2007 1047).
+Nuovo testo giusta il n. I dell'O del 9 mar. 2007 (RU 2007 1047).
+Nuovo testo giusta il n. I dell'O del 9 mar. 2007 (RU 2007 1047).
 Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 4777).
 Abrogata dal n. I dell’O del 5 dic. 2003 (RU 2003 4777).
 
@@ -370,18 +377,17 @@ Se la larghezza di banda è attribuita a tre o più reti satellitari, se è util
 con altre funzioni di radiocomunicazione terrestre oppure se il Regolamento
 internazionale delle radiocomunicazioni viene utilizzato solo in seconda
 istanza per l’attribuzione delle frequenze, si applica la classe delle frequenze 3.
-Art. 11b16
+Art. 11b23
 
-Servizi di radiocomunicazione su onde corte
+Concessioni per radiocomunicazioni su onde corte e onde lunghe24
 
-1 Per un servizio di radiocomunicazione su onde corte, la tassa di concessione per
+1 La tassa di concessione per canale di radiofrequenza attribuito con una larghezza di
 
-canale di radiofrequenza attribuito con una larghezza di banda ad alta frequenza fino
-a 1 kHz ammonta a 150 franchi all’anno.
-2 Per servizi che lavorano su un canale la cui larghezza di banda ad alta frequenza è
+banda ad alta frequenza fino a 1 kHz ammonta a 150 franchi all’anno.
+2 I concessionari che lavorano su un canale la cui larghezza di banda ad alta frequen-
 
-un multiplo di 1 kHz, oppure che lavorano con più canali la cui somma è un multiplo
-di 1 kHz, la tassa di cui al capoverso 1 viene moltiplicata con un coefficiente secondo la tabella seguente:
+za è un multiplo di 1 kHz, oppure che lavorano con più canali la cui somma è un
+multiplo di 1 kHz, la tassa di cui al capoverso 1 viene moltiplicata con un coefficiente secondo la tabella seguente:
 Multiplo della larghezza di banda
 ad alta frequenza ordinaria
 
@@ -432,7 +438,7 @@ più di 125 000 volte
 18,8
 22,4
 
-Art. 1217
+Art. 1225
 
 Collegamenti in ponte radio (FS)
 
@@ -445,21 +451,26 @@ utilizzano uno o più ripetitori passivi, è considerato come un solo collegamen
 ponte radio. Inoltre viene considerato come un collegamento anche il collegamento
 nei due sensi tra due ricetrasmittenti che occupano in alternanza lo stesso canale. La
 tassa di concessione si calcola moltiplicando il prezzo di base per le frequenze per il
-
-16
-17
+coefficiente della gamma delle frequenze, della larghezza di banda e della categoria
+di banda delle frequenze.26
+23
+24
+25
+26
 
 6
 
-Introdotto dal n. I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1998 (RU 1999 381).
+Introdotto dal n. I dell’O del 14 dic. 1998 (RU 1999 381). Nuovo testo giusta il n. I dell'O
+del 9 mar. 2007 (RU 2007 1047).
+Nuovo testo giusta il n. I dell'O del 9 mar. 2007 (RU 2007 1047).
 Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 3030).
+Nuovo testo giusta il n. I dell’O del 19 dic. 2001, in vigore dal 1° feb. 2002
+(RU 2002 152).
 
 784.106
 
 Tasse
 
-coefficiente della gamma delle frequenze, della larghezza di banda e della categoria
-di banda delle frequenze.18
 2 Per un collegamento in ponte radio il prezzo di base per le frequenze ammonta a 2
 
 franchi l’anno. Per i collegamenti transfrontalieri in cui solo il trasmettitore o il ricevitore è situato in Svizzera il prezzo di base per le frequenze ammonta alla metà.
@@ -491,7 +502,7 @@ da 40 fino a meno di 50 GHz
 1,0
 0,8
 0,6
-0,419
+0,427
 
 5 Il coefficiente della categoria di banda delle frequenze dipende dal meccanismo
 
@@ -504,46 +515,42 @@ Attribuzione coordinata delle frequenze
 Attribuzione non coordinata delle frequenze
 
 1,0
-0,320
+0,328
 
-Art. 13 e 1421
-Art. 1522
+Art. 13 e 1429
+Art. 1530
+Art. 15a31
 
-Sistema Digital European Cordless Telecommunications (DECT)
-nella banda delle frequenze 1880–1900 MHz
+Concessioni per collegamento senza filo a banda larga32
 
-Per il sistema Digital European Cordless Telecommunications (DECT) nella banda
-delle frequenze 1880–1900 MHz, la tassa di concessione ammonta a 50 franchi
-all’anno per stazione di base.
+1 Per una concessione per un collegamento senza filo a banda larga sulle frequenze
 
-18
-19
-20
-21
-22
+esclusive viene riscossa annualmente una tassa di concessione. Essa viene calcolata
+moltiplicando il prezzo di base della frequenza, pari a 0,018 franchi, per i coefficienti di gamma di frequenza, di larghezza di banda e di territorio.33
 
-Nuovo testo giusta il n. I dell’O del 19 dic. 2001, in vigore dal 1° feb. 2002
-(RU 2002 152).
+27
+28
+29
+30
+31
+32
+33
+
 Nuovo testo giusta il n. I dell’O del 19 dic. 2001, in vigore dal 1° feb. 2002
 (RU 2002 152).
 Introdotto dal n. I dell’O del 19 dic. 2001, in vigore dal 1° feb. 2002 (RU 2002 152).
 Abrogati dal n. I dell’O del 4 dic. 2000 (RU 2000 3030).
-Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999
-(RU 1999 381).
+Abrogato dal n. I dell'O del 9 mar. 2007 (RU 2007 1047).
+Introdotto dal n. I dell’O del 5 mag. 1999 (RU 1999 1695).
+Nuovo testo giusta il n. I dell'O del 9 mar. 2007 (RU 2007 1047).
+Nuovo testo giusta il n. I dell'O del 9 mar. 2007 (RU 2007 1047).
 
 7
 
 784.106
-Art. 15a23
 
 Telecomunicazioni
 
-Collegamento senza filo a banda larga24
-
-1 Per un servizio di collegamento senza filo a banda larga sulle frequenze esclusive
-
-viene riscossa annualmente una tassa di concessione. Essa viene calcolata moltiplicando il prezzo di base della frequenza, pari a 0,018 franchi, per i coefficienti di
-gamma di frequenza, di larghezza di banda e di territorio.25
 2 Il coefficiente gamma delle frequenze è il seguente:
 
 a.
@@ -560,16 +567,13 @@ nelle bande superiori a 26 GHz: 0,2.
 
 3 Il coefficiente di larghezza di banda corrisponde alla larghezza di banda ad alta
 
-frequenza radio assegnata, diviso per 25 kHz, arrotondato al numero intero superiore. 26
+frequenza radio assegnata, diviso per 25 kHz, arrotondato al numero intero superiore. 34
 4 Il coefficiente territorio per concessioni nazionali è 42 000. Per le concessioni
 
 regionali esso corrisponde al prodotto del coefficiente superficie moltiplicato per il
 coefficiente attrattiva:
 
-23
-24
-25
-26
+34
 
 8
 
@@ -600,6 +604,17 @@ attrattiva
 1800
 2000
 2200
+2400
+2600
+2800
+3000
+3200
+3400
+3600
+3800
+4000
+4200
+4400
 
 1,0
 1,1
@@ -614,7 +629,29 @@ attrattiva
 14,6
 17,3
 20,1
+23,2
+26,4
+29,9
+33,4
+37,2
+41,1
+45,2
+49,5
+53,9
+58,5
+63,2
 
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 –
 –
 –
@@ -642,12 +679,18 @@ attrattiva
 1999
 2199
 2399
+2599
+2799
+2999
+3199
+3399
+3599
+3799
+3999
+4199
+4399
+4599
 
-Introdotto dal n. I dell’O del 5 mag. 1999 (RU 1999 1695).
-Nuovo testo giusta il n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005
-(RU 2005 3387).
-Nuovo testo giusta il n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005
-(RU 2005 3387).
 Nuovo testo giusta il n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005
 (RU 2005 3387).
 
@@ -660,60 +703,16 @@ Numero di abitanti nella zona di concessione per km2
 Coefficiente
 attrattiva
 
-2400
-–
-2600
-–
-2800
-–
-3000
-–
-3200
-–
-3400
-–
-3600
-–
-3800
-–
-4000
-–
-4200
-–
-4400
-–
 4600
 –
 4800
 –
 superiore a
 
-23,2
-26,4
-29,9
-33,4
-37,2
-41,1
-45,2
-49,5
-53,9
-58,5
-63,2
 68,1
 73,1
 80,0
 
-2599
-2799
-2999
-3199
-3399
-3599
-3799
-3999
-4199
-4399
-4599
 4799
 4999
 5000
@@ -764,7 +763,7 @@ Fr.
 
 Area
 distante
-Fr
+Fr.
 
 9.55
 10.80
@@ -782,23 +781,12 @@ Fr
 2.70
 
 5.40
-5.4027
+5.4035
 
 2 Per un trasmettitore/ricevitore la cui larghezza di banda ad alta frequenza è pari a
 
 un multiplo della larghezza di banda ad alta frequenza ordinaria, le tasse secondo il
 capoverso 1 sono moltiplicate per il coefficiente indicato nella tabella seguente:
-
-27
-
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 4777).
-
-9
-
-784.106
-
-Telecomunicazioni
-
 Multiplo
 
 Coefficiente
@@ -845,7 +833,19 @@ più di 125 000 volte
 13,4
 15,9
 18,8
-22,428
+22,436
+
+35
+36
+
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 4777).
+Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 3030).
+
+9
+
+784.106
+
+Telecomunicazioni
 
 3 La tassa di concessione per un solo trasmettitore o ricevitore ammonta alla metà
 
@@ -885,25 +885,12 @@ ERP oltre 25 Watt
 2 Per un impianto di radiocomunicazione con un ERP uguale o inferiore a 0,25 Watt,
 il concessionario deve pagare la metà delle tasse per l’area limitrofa.
 
-Art. 18a29
+Art. 18a37
 
 Collegamenti fissi via satellite (FSS)
 
 Per i collegamenti fissi via satellite che non servono a fornire servizi di telecomunicazione, le tasse sono calcolate in base all’articolo 11.
-
-28
-29
-
-10
-
-Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 3030).
-Introdotto dal n. I dell’O del 4 dic. 2000 (RU 2000 3030).
-
-784.106
-
-Tasse
-
-Art. 18b30
+Art. 18b38
 
 Collegamenti in ponte radio (FS)
 
@@ -912,12 +899,27 @@ Art. 19
 
 Impianti delle radiocomunicazioni aeronautiche, marittime o renane
 nonché impianti di radiolocalizzazione su battelli per la navigazione
-interna31
+interna39
 
 La tassa di concessione per le radiocomunicazioni a scopo professionale che autorizza l’utilizzazione delle frequenze mediante impianti delle radiocomunicazioni
 mobili aeronautiche, marittime o renane o mediante impianti di radiodeterminazione
 a bordo di battelli della navigazione interna ammonta a 4 franchi al mese.
-Art. 2032
+
+37
+38
+39
+
+10
+
+Introdotto dal n. I dell’O del 4 dic. 2000 (RU 2000 3030).
+Introdotto dal n. I dell’O del 4 dic. 2000 (RU 2000 3030).
+Nuovo testo giusta il n. I dell’O del 5 apr. 2000 (RU 2000 1097).
+
+784.106
+
+Tasse
+
+Art. 2040
 
 Impianti di ricerca persone
 
@@ -938,7 +940,7 @@ c.
 65 centesimi per ogni trasmettitore che può essere utilizzato indipendentemente da una chiamata (trasmettitore di richiamo) e relativo ricevitore
 (ricevitore di richiamo).
 
-Art. 2133
+Art. 2141
 
 Sezione 2: Altre utilizzazioni di frequenze
 Art. 22
@@ -955,22 +957,6 @@ Prove di impianti di radiocomunicazione
 1 La tassa di concessione per prove di impianti di radiocomunicazione ammonta a
 
 4 franchi al mese.
-30
-31
-32
-33
-
-Introdotto dal n. I dell’O del 4 dic. 2000 (RU 2000 3030).
-Nuovo testo giusta il n. I dell’O del 5 apr. 2000 (RU 2000 1097).
-Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 3030).
-Abrogato dal n. I dell’O del 5 apr. 2000 (RU 2000 1097).
-
-11
-
-784.106
-
-Telecomunicazioni
-
 2 Se la concessione per prove di impianti di radiocomunicazione serve a valutare
 
 servizi di telecomunicazione potenziali, deve essere pagata solo la tassa di concessione per un servizio di telecomunicazione con utilizzazione dello spettro delle
@@ -986,8 +972,20 @@ Radiocomunicazioni a uso generale
 
 La tassa di concessione ammonta a 1 franco al mese.
 
+40
+41
+
+Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 3030).
+Abrogato dal n. I dell’O del 5 apr. 2000 (RU 2000 1097).
+
+11
+
+784.106
+
+Telecomunicazioni
+
 Sezione 3: Esenzione dalle tasse
-Art. 2634
+Art. 2642
 
 Autorità e collettività di diritto privato
 
@@ -1006,10 +1004,10 @@ Imprese di trasporti pubblici
 
 1 Le imprese di trasporti pubblici sono esentate dalle tasse di concessione.
 2 Sono considerate imprese di trasporti pubblici le imprese di trasporto soggette alla
-legge federale del 18 giugno 199335 sul trasporto di viaggiatori che trasportano
+legge federale del 18 giugno 199343 sul trasporto di viaggiatori che trasportano
 viaggiatori beneficiando di una concessione federale o di un’autorizzazione cantonale come pure le imprese di trasporto aereo che dispongono di un’autorizzazione
-d’esercizio giusta l’articolo 27 della legge federale del 21 dicembre 194836 sulla
-navigazione aerea.37
+d’esercizio giusta l’articolo 27 della legge federale del 21 dicembre 194844 sulla
+navigazione aerea.45
 
 Art. 28
 
@@ -1018,10 +1016,24 @@ Rappresentanze diplomatiche
 Le rappresentanze diplomatiche, le missioni permanenti, le sedi consolari e le
 organizzazioni intergovernative sono esentate dalle tasse di concessione.
 
-34
-35
-36
-37
+Capitolo 5: Disposizioni finali
+Art. 29
+
+Esecuzione
+
+L’Ufficio federale è incaricato dell’esecuzione della presente ordinanza.
+Art. 3046
+Art. 31
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° gennaio 1998.
+
+42
+43
+44
+45
+46
 
 12
 
@@ -1029,34 +1041,4 @@ Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 3030).
 RS 744.10
 RS 748.0
 Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 3030).
-
-784.106
-
-Tasse
-
-Capitolo 5: Disposizioni finali
-Art. 29
-
-Esecuzione
-
-L’Ufficio federale è incaricato dell’esecuzione della presente ordinanza.
-Art. 30
-
-Disposizione transitoria
-
-L’Ufficio federale può riscuotere acconti per un massimo di due anni in luogo della
-tassa di concessione. Dopo aver fissato definitivamente la tassa di concessione
-dovuta, esso computa gli acconti e richiede o rimborsa il saldo rimanente.
-Art. 31
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° gennaio 1998.
-
-13
-
-784.106
-
-14
-
-Telecomunicazioni
+Abrogato dal n. I dell'O del 9 mar. 2007 (RU 2007 1047).
