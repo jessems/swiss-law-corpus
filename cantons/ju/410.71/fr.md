@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.71"
 title: "Ordonnance concernant le service de santé scolaire"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/50461/fr"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/50464/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9537"
 format: "pdf"
 ---
@@ -100,13 +100,13 @@ scolaire incombe à l'autorité scolaire.
 Sont réputés autorités scolaires :
 
 a) la commission d'école pour les écoles publiques;
-b) la commission de surveillance pour les foyers, internats et institutions
-spécialisées, les écoles professionnelles et l'Institut pédagogique;
-c) l'organe directeur pour les écoles privées.
 
 2
 
 410.71
+b) la commission de surveillance pour les foyers, internats et institutions
+spécialisées, les écoles professionnelles et l'Institut pédagogique;
+c) l'organe directeur pour les écoles privées.
 3
 
 Le directeur d'école veille à la bonne marche du service de santé scolaire.
@@ -122,20 +122,39 @@ scolaires dans leurs tâches.
 Commission
 cantonale de
 santé scolaire
+a) Période de
+fonction et
+constitution
 
-Art. 9 1 Le Gouvernement institue une commission cantonale de santé
-scolaire et définit son mandat.
+Art. 916) 1 Les membres de la commission cantonale de santé scolaire sont
+nommés pour une période de quatre ans. Ceux qui sont nommés en cours de
+période le sont pour la fin de celle-ci.
 2
 
-La commission préavise, à l'intention du Gouvernement, les questions
-concernant le service de santé scolaire et le service dentaire scolaire; elle
-peut proposer des mesures aux services compétents.
+Les membres de la commission sont rééligibles.
+
 3
 
-Elle se compose de sept à neuf membres représentant les différents milieux
-intéressés; elle est rattachée au Département de la Santé et des Affaires
-sociales (dénommé ci-après : "Département").
+Le Gouvernement nomme le président de la commission cantonale de santé
+scolaire. Pour le surplus, la commission se constitue elle-même.
+4
+
+Le Service de la santé assume le secrétariat de la commission de santé
+scolaire.
+b) Attributions
+
+Art. 9a17) La commission de santé scolaire a les attributions suivantes :
+a) elle préavise, à l'intention du Gouvernement, les questions concernant le
+service de santé scolaire et le service dentaire scolaire;
+b) elle formule les propositions de nomination des dentistes de confiance au
+Département de la Santé et des Affaires sociales (dénommé ci-après :
+"Département");
+c) elle peut proposer des mesures concernant le service de santé scolaire et
+le service dentaire scolaire aux services concernés;
+d) elle accomplit toute autre tâche qui lui est attribuée par la législation ou par
+le Gouvernement ou le Département.
 SECTION 2 : Organisation
+
 Principes
 
 Art. 10 1 Le service de santé scolaire est un service auxiliaire de l'école.
@@ -143,6 +162,10 @@ Art. 10 1 Le service de santé scolaire est un service auxiliaire de l'école.
 
 Son organisation est déterminée par la législation scolaire fédérale et
 cantonale.
+
+3
+
+410.71
 3
 
 Les autorités et personnes chargées du service de santé scolaire exercent
@@ -164,11 +187,6 @@ Des enseignants chargés d'une mission spéciale, notamment en qualité de
 médiateur ou d'animateur de santé, collaborent au service de santé scolaire
 par leur intervention, par exemple en matière de dépistage, de prévention et
 de promotion de la santé.
-
-3
-
-410.71
-
 4
 
 Les acteurs du service de santé scolaire ainsi que les milieux intéressés se
@@ -204,6 +222,11 @@ profession sur le territoire cantonal peuvent être engagées.
 
 Les infirmières et médecins scolaires sont rémunérés à l'heure, au mois ou à
 l'année selon les échelles fixées par le Gouvernement.
+
+4
+
+410.71
+
 5
 
 Pour le surplus, les rapports de service sont régis par le contrat de droit
@@ -230,9 +253,6 @@ f) assumer les premiers soins dans le cadre de l'activité scolaire.
 
 L'infirmière scolaire établit et gère les dossiers-santé des élèves; elle établit
 un rapport annuel qui résume ses activités.
-4
-
-410.71
 4
 
 Elle collabore avec la direction et les enseignants, en particulier les
@@ -262,11 +282,17 @@ scolaire.
 
 Il collabore aux actions de prévention et de promotion de la santé
 organisées par l'école.
+
+5
+
+410.71
+
 5
 
 Il s'occupe particulièrement des élèves victimes de troubles de santé, de
 développement ou de comportement, notamment en cas de maltraitance ou
 d'abus; il prend ou propose des mesures propres à y remédier.
+
 6
 
 Pour le surplus, les activités du médecin scolaire sont fixées dans un cahier
@@ -289,15 +315,12 @@ l'enseignement, des aspects relevant de l'éducation à la santé.
 
 Ils peuvent participer à des actions de promotion de la santé entreprises au
 sein de l'école.
+
 3
 
 Ils signalent au médecin scolaire et/ou à l'infirmière scolaire les élèves qui
 rencontrent, à leur avis, des problèmes de santé, de développement ou de
 comportement, ou qui sont victimes d'abus ou de maltraitance.
-
-5
-
-410.71
 Tâches du
 directeur d'école
 
@@ -319,6 +342,11 @@ personnel des écoles; il offre également des contacts et entretiens individuel
 Le Service de la santé, le Service de l'enseignement et le Service de la
 formation professionnelle encouragent des activités de promotion de santé et
 de prévention dans les écoles.
+
+6
+
+410.71
+
 Promotion de
 la santé
 
@@ -351,11 +379,6 @@ altérations posturales sur préavis du médecin scolaire.
 
 Le personnel des écoles assure l'hygiène dans les bâtiments scolaires. Il
 signale les carences constatées au directeur d'école.
-
-6
-
-410.71
-
 4
 
 Les enseignants organisent les cours dans de bonnes conditions sanitaires;
@@ -381,6 +404,11 @@ propositions qui en découlent.
 
 Pour le surplus, le Service de la santé règle, par voie de directives, la
 fréquence et la nature des contrôles.
+
+7
+
+410.71
+
 b) Caractère
 obligatoire
 
@@ -417,10 +445,6 @@ b) à l'élève s'il n'est plus inscrit dans un école publique ou privée.
 Dans les deux cas visés à l'alinéa 2, la transmission du dossier-santé
 incombe en principe à l'infirmière scolaire; la direction d'école lui fournit les
 indications nécessaires sur l'itinéraire des élèves qui quittent l'école.
-
-7
-
-410.71
 e) Appuis du
 médecin scolaire
 
@@ -445,6 +469,10 @@ Pour le traitement, le choix du médecin est libre.
 
 Les enseignants et les maîtres d'apprentissage sont tenus de collaborer au
 traitement si le médecin scolaire le demande.
+8
+
+410.71
+
 b) Protection de
 la santé
 
@@ -481,11 +509,6 @@ personnalité de l’élève.
 
 Le Service de la santé peut lever le secret de fonction si des intérêts publics
 ou privés prépondérants le justifient.
-
-8
-
-410.71
-
 4
 
 L'obligation des autorités scolaires, du médecin scolaire et des enseignants
@@ -502,6 +525,11 @@ santé.
 
 Ils comprennent en particulier les traitements et indemnités versés aux
 infirmières et médecins scolaires et les frais des produits de vaccination.
+
+9
+
+410.71
+
 3
 
 Ils englobent également les frais du matériel d'enseignement utilisé dans le
@@ -516,6 +544,7 @@ dépenses dites générales de l'école.
 
 Les frais du service de santé scolaire des écoles moyennes et
 professionnelles sont pris en charge par l'Etat.
+
 SECTION 5 : Voies de droit
 Renvoi au Cpa
 
@@ -536,9 +565,6 @@ Abrogation
 Art. 35 L'ordonnance du 10 janvier 1984 concernant la médecine scolaire est
 abrogée.
 
-9
-
-410.71
 Entrée en
 vigueur
 
@@ -549,6 +575,10 @@ AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 Le président : Pierre Kohler
 Le chancelier : Sigismond Jacquod
+
+10
+
+410.71
 
 1)
 
@@ -580,6 +610,12 @@ RSJU 175.1
 RSJU 410.111
 15)
 Texte inséré dans ladite ordonnance
+16)
+Nouvelle teneur selon l'art. 19 de l'ordonnance du 27 février 2007 concernant le service
+dentaire scolaire (RSJU 410.721), en vigueur depuis le 1er avril 2007
+17)
+Introduit par l'art. 19 de l'ordonnance du 27 février 2007 concernant le service dentaire
+scolaire (RSJU 410.721), en vigueur depuis le 1er avril 2007
 2)
 
-10
+11
