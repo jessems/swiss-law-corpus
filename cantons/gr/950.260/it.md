@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "950.260"
 title: "Vollziehungsverordnung zum Gesetz über den sozialen Wohnungsbau und die Verbesserung der Wohnverhältnisse im Berggebiet"
 lang: "it"
-version: "1993-11-16"
-source: "https://www.lexfind.ch/tolv/39291/it"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/39296/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7708"
 format: "pdf"
 ---
@@ -131,9 +131,10 @@ Limite reddituale e patrimoniale
 1 I mutui vengono concessi per quanto, dopo detrazione dell'imposta federale diretta, il reddito imponibile di tutte le
 
 persone non superi 50 000 franchi e il patrimonio netto non sia superiore a 144 000 franchi.
-2 Il limite reddituale aumenta di 2 500 franchi e quello patrimoniale di 16 900 franchi per ogni figlio minorenne o ancora in
+6 Il limite reddituale aumenta di 2 500 franchi e quello patrimoniale di 16 900 franchi per ogni figlio minorenne o ancora
+in formazione e per ogni altra persona a carico della famiglia, eccettuato il coniuge o il partner registrato.
+2
 
-formazione e per ogni altra persona a carico della famiglia, eccettuato il coniuge.
 3 Reddito e patrimoni dei figli maggiorenni che non hanno ancora raggiunto il 25° anno di età e vivono con i genitori non
 
 sono computati.
@@ -142,7 +143,7 @@ sono computati.
 consentito.
 5 Il Governo adegua le quote di cui ai capoversi 1 e 2 alle nuove situazioni e in casi di vigore può derogare dal limite
 
-reddituale e patrimoniale. 6
+reddituale e patrimoniale. 7
 C.
 Art.
 
@@ -155,7 +156,7 @@ I contributi suppletivi sono prestazioni non soggette all'obbligo di rimborso, c
 mutui.
 Art.
 
-10 7
+10 8
 
 Persone aventi diritto
 
@@ -171,17 +172,17 @@ Estensione e durata
 dell'impianto.
 2
 
-8 Essi vengono versati durante 10 anni.
+9 Essi vengono versati durante 10 anni.
 
 Art.
 
-12 9
+12 10
 
 Limite reddituale e patrimoniale
 
 1 I contributi suppletivi vengono concessi per quanto, dopo detrazione dell'imposta federale diretta, il reddito imponibile di
 
-tutte le persone non superi 50 000 franchi e il patrimonio netto non sia superiore a 144 000 franchi. 10
+tutte le persone non superi 50 000 franchi e il patrimonio netto non sia superiore a 144 000 franchi. 11
 2 Per il resto si applicano le disposizioni conformemente all'articolo 8.
 
 2.
@@ -267,7 +268,7 @@ Campo di validità
 
 I contributi per la costruzione, il rinnovo e l'accesso alla proprietà di appartamenti e case familiari ai sensi del presente
 capitolo primo vengono erogati soltanto se mancano i presupposti per contributi giusta le disposizioni per il
-miglioramento delle condizioni di abitazione nella regione di montagna. 11
+miglioramento delle condizioni di abitazione nella regione di montagna. 12
 Art.
 
 21
@@ -288,7 +289,7 @@ Partecipazione del comune o di terzi
 I contributi del Cantone vengono versati a condizione che il comune si assuma a seconda della capacità finanziaria dal
 40 al 70 percento delle prestazioni giusta la presente ordinanza. Il Governo stabilisce il contributo di terzi. Per i
 risanamenti igienico-edilizi fanno stato le disposizioni per il miglioramento delle condizioni di abitazione nella regione di
-montagna. 12
+montagna. 13
 Art.
 
 23
@@ -381,7 +382,7 @@ Art.
 
 Diritto di acquisto di prelazione
 
-Il Governo dispone l'esercizio del diritto di acquisto e di prelazione giusta l'articolo 9 della legge. 13
+Il Governo dispone l'esercizio del diritto di acquisto e di prelazione giusta l'articolo 9 della legge. 14
 Art.
 
 30
@@ -471,7 +472,7 @@ Art.
 
 Disposizioni di attuazione
 
-Il Governo emana le necessarie disposizioni di attuazione. 14
+Il Governo emana le necessarie disposizioni di attuazione. 15
 Art.
 
 36
@@ -480,7 +481,7 @@ Entrata in vigore
 
 1 La presente ordinanza entra in vigore insieme con la legge sulla costruzione di abitazioni a scopo sociale e sul
 
-miglioramento delle condizioni d'abitazione nella regione di montagna. 15
+miglioramento delle condizioni d'abitazione nella regione di montagna. 16
 2 Gli atti legislativi da essa divergenti sono considerati come abrogati.
 
 Art.
@@ -490,7 +491,7 @@ Art.
 Abrogazioni
 
 Con l'entrata in vigore della presente ordinanza viene abrogata l'ordinanza d'esecuzione della legge concernente il
-miglioramento delle condizioni d'abitazione nelle regioni di montagna del Cantone del Grigioni del 23 febbraio 1971. 16
+miglioramento delle condizioni d'abitazione nelle regioni di montagna del Cantone del Grigioni del 23 febbraio 1971. 17
 Note finali
 1
 
@@ -516,15 +517,16 @@ Testo giusta DGC del 2 ott. 1991; M del 17 giu. 1991, PGC 1991/92, 336, dichiara
 
 6
 
-Aliquote giusta il cpv. 1 e 2 adeguate con DG del 16 nov. 1993
+Testo giusta ordinanza sull'adeguamento di ordinanze del Gran Consiglio alla legge federale sull'unione domestica
+registrata di coppie omosessuali, art. 1, n. 4, AGS 2007, FUC 1029; entrato in vigore il 1° apr. 2007
 
 7
 
-Marginale giusta DGC del 20 ott. 1991; vedi nota all'art. 5
+Aliquote giusta il cpv. 1 e 2 adeguate con DG del 16 nov. 1993
 
 8
 
-Testo giusta DGC del 2 ott. 1991; vedi nota all'art. 5
+Marginale giusta DGC del 20 ott. 1991; vedi nota all'art. 5
 
 9
 
@@ -532,11 +534,11 @@ Testo giusta DGC del 2 ott. 1991; vedi nota all'art. 5
 
 10
 
-Aliquote adeguate con DG del 16 nov. 1993
+Testo giusta DGC del 2 ott. 1991; vedi nota all'art. 5
 
 11
 
-Art. 31 sgg.
+Aliquote adeguate con DG del 16 nov. 1993
 
 12
 
@@ -544,16 +546,20 @@ Art. 31 sgg.
 
 13
 
-CSC 950.250
+Art. 31 sgg.
 
 14
 
-CSC 950.270
+CSC 950.250
 
 15
 
-Legge dichiarata in vigore per il 1o gen. 1986 con DG 2868/85
+CSC 950.270
 
 16
+
+Legge dichiarata in vigore per il 1o gen. 1986 con DG 2868/85
+
+17
 
 RC 1971, 76

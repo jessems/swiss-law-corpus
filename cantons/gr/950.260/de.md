@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "950.260"
 title: "Vollziehungsverordnung zum Gesetz über den sozialen Wohnungsbau und die Verbesserung der Wohnverhältnisse im Berggebiet"
 lang: "de"
-version: "1993-11-16"
-source: "https://www.lexfind.ch/tolv/39291/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/39296/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7708"
 format: "pdf"
 ---
@@ -132,8 +132,8 @@ Bewohner Fr. 50 000.– nicht übersteigt und das Reinvermögen nicht höher ist
 
 7 Für jedes minderjährige oder sich noch in Ausbildung befindende Kind und für jede andere Person, mit Ausnahme
 
-des Ehegatten, für welche die Familie aufkommt, erhöht sich die zulässige Einkommensgrenze um Fr. 2 500.– und die
-zulässige Vermögensgrenze um Fr. 16 900.–.
+des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners, für welche die Familie aufkommt, erhöht
+sich die zulässige Einkommensgrenze um 2 500 Franken und die zulässige Vermögensgrenze um 16 900 Franken.
 3 Das Einkommen und das Vermögen von volljährigen Kindern bis zum 25. Altersjahr, die in Gemeinschaft mit den Eltern
 
 leben, bleiben unberücksichtigt.
@@ -274,8 +274,7 @@ Art.
 
 21
 
-Finanzierung
-Kanton
+Finanzierung Kanton
 
 1 Der Aufwand des Kantons für die Wohnbauförderung darf zusätzlich zu den Mitteln für die Verbesserung der
 
@@ -316,6 +315,7 @@ Art.
 Weitere Voraussetzungen
 
 Die Gewährung von Leistungen setzt voraus, dass
+
 a)
 
 die vorgesehenen Kapitalverzinsungen nicht höher sind als die jeweiligen Ansätze der Graubündner Kantonalbank;
@@ -412,15 +412,15 @@ erstrecken.
 II.
 Art.
 
-VERBESSERUNG DER WOHNVERHÄLTNISSE IM BERGGEBIET
+Verbesserung der Wohnverhältnisse im Berggebiet
 31
 
 Beitragsansatz
 
 Der Kantonsbeitrag ist so zu bemessen, dass er zusammen mit dem von der Gemeinde des Baustandortes zu
 bewilligenden Anteil den Beitrag des Bundes auf höchstens 50 Prozent, in einzelnen Ausnahmefällen auf höchstens 75
-
 Prozent der anrechenbaren Kosten ergänzt. Er kann nach der Finanzlage des Gesuchstellers abgestuft werden.
+
 Art.
 
 32
@@ -430,6 +430,12 @@ Beitrag der Gemeinde
 1 Der Gemeindebeitrag wird nach der Finanzkraft der Gemeinde wie folgt abgestuft:
 
 Finanzkraftkategorie
+
+Gemeindeleistung und
+anrechenbare Leistung Dritter
+in Prozenten der
+anrechenbaren Kosten
+
 I
 
 12
@@ -449,8 +455,6 @@ IV
 V
 
 4
-
-Gemeindeleistung und anrechenbare Leistung Dritter in Prozenten der anrechenbaren Kosten
 
 2 Der Beitrag der Gemeinde kann auch von Dritten übernommen werden. Diese Beitragsleistungen unterliegen den
 
@@ -472,7 +476,7 @@ Bedingungen und Auflagen
 Im übrigen gelten die vom Bund umschriebenen Bedingungen und Auflagen.
 III.
 
-AUSFÜHRUNGSBESTIMMUNGEN, INKRAFTTRETEN
+Ausführungsbestimmungen, Inkrafttreten
 
 Art.
 
@@ -528,7 +532,9 @@ Ansätze angepasst mit RB vom 16. November 1993
 
 7
 
-Ansätze angepasst mit RB vom 16. November 1993
+Fassung gemäss Verordnung über die Anpassung grossrätlicher Verordnungen an das Bundesgesetz über die
+eingetragene Partnerschaft gleichgeschlechtlicher Paare Art. 1, Ziff. 4, AGS 2007, KA 1029; am 1. April 2007 in Kraft
+getreten.
 
 8
 
