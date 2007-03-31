@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "615.11"
 title: "Gebührentarif"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/77010/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/77012/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15444"
 format: "pdf"
 ---
 
 615.11
 Gebührentarif
-KRB vom 24. Oktober 1979 (Stand 1. Januar 2007)
+KRB vom 24. Oktober 1979 (Stand 1. April 2007)
 
 Der Kantonsrat von Solothurn
 gestützt auf § 371 des Gesetzes über die Einführung des Schweizerischen
@@ -2028,27 +2028,112 @@ Franken
 1
 
 § 77. ... )
-§ 78. Die Gebühren für Verfügungen und Entscheide aufgrund der Ausländergesetzgebung richten sich nach dem
-Kantonalen Gebührentarif zum Bundesgesetz über Aufent2
-halt und Niederlassung der Ausländer vom 7. Juli 1987 ).
+2
+
+§ 78. ) Für die in Artikel 12 der Verordnung über die Gebühren zum Bundesgesetz über Aufenthalt und Niederlassung
+der Ausländer vom 20. Mai 1987 (Gebührenverordnung
+3
+ANAG) ) aufgeführten Bewilligungen und Amtshandlungen
+werden die darin enthaltenen Ansätze erhoben.
+bis 4
+
+§ 78 . ) Amtshandlungen im Migrationsbereich
+a) Verfügungen
+b) Stellungnahme zu Visumsantrag
+c) Kontrolle einer Garantieerklärung
+d) Bearbeitung von Anträgen für Reisedokumente
+e) Ausstellung einer Bestätigung
+f) Adressauskunft
+g) Vermittlung von Dolmetschern
+h) Für Verrichtungen in dringenden Fällen oder ausserhalb
+der Büroöffnungszeiten wird ein Zuschlag von 50 Prozent
+zur ordentlichen Gebühr erhoben.
+i) Für Annullationen und Ersatzgesuche für Tänzer, Künstler
+sowie für Musiker wird ein Zuschlag von 50 Franken erhoben.
+
+100 - 1'000
+100
+50
+20
+25
+20
+50
+
+ter 5
+
+§ 78 . ) Grenzkarten
+1
+Verlängerung von Grenzkarten auf die Dauer der Aufenthalts- oder Niederlassungsbewilligung, längstens aber für 5
+Jahre
+2
+Kinder bis zum zurückgelegten 16. Altersjahr können kostenlos in die Grenzkarte der Eltern einbezogen werden.
+3
+Kinder und Jugendliche bis zum zurückgelegten 18. Altersjahr zahlen für die eigene Grenzkarte die halbe Gebühr.
+quater 6
+
+50
+
+§ 78
+. ) Gebührenanteil der Gemeinden, Abrechnung
+a) Die Einwohnergemeinden beziehen die Gebühren für die Ausweise der
+ausländischen Staatsangehörigen.
+b) Ein Drittel der Gebührenerträge nach Buchstabe a fällt der Einwohnergemeinde und zwei Drittel dem Kanton zu.
+c) Die Einwohnergemeinden rechnen monatlich über die bezogenen
+Gebühren mit dem Kanton ab.
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+2
+3
+
+22
+
+§ 77 aufgehoben am 28. August 1996, GS 93, 1037.
+§ 78 Fassung vom 31. Oktober 2006.
+SR 142.241.
+bis
+§ 78 eingefügt am 31. Oktober 2006.
+ter
+§ 78 eingefügt am 31. Oktober 2006.
+quater
+§ 78
+eingefügt am 31. Oktober 2006.
+
+615.11
+quinquies 1
+
+.)
+Aufhebung bisherigen Rechts
+§ 78
+Der kantonale Gebührentarif zum Bundesgesetz über Aufenthalt und
+2
+Niederlassung der Ausländer vom 7. Juli 1987 ) ist aufgehoben.
 3
 
 § 79. ... )
-
-50
 4
 
-§ 80–82. ... )
+§§ 80–82. ... )
 § 83. Ausnahmebewilligung nach der Verordnung über den
 5
 Ladenschluss vom 25. Februar 1987 )
 
+Franken
 50–200
 
 1
 
-§ 84.
 Bewilligung eines Sonderverkaufs
+§ 84.
 a) Verwaltungsgebühr pro Verkaufsstelle
 b) zusätzlich pro Angestellten
 höchstens
@@ -2085,27 +2170,6 @@ höchstens
 4
 Bewilligung zum Aufstellen von Spielapparaten, pro Apparat und Jahr
 
-________________
-1
-
-)
-)
-)
-4
-)
-5
-)
-2
-3
-
-22
-
-§ 77 aufgehoben am 28. August 1996, GS 93, 1037.
-BGS 615.155.6.
-§ 79 aufgehoben am 16. Mai 2004 Ausweisverordnung.
-§ 80-82 aufgehoben am 25. Juni 1996; GS 93, 999.
-BGS 513.431.
-
 30
 300
 
@@ -2114,6 +2178,30 @@ BGS 513.431.
 200
 800
 25
+
+________________
+1
+
+)
+)
+3
+)
+4
+)
+5
+)
+2
+
+quinquies
+
+§ 78
+eingefügt am 31. Oktober 2006.
+GS 90, 899 (BGS 615.155.6).
+§ 79 aufgehoben am 16. Mai 2004 Ausweisverordnung.
+§ 80-82 aufgehoben am 25. Juni 1996; GS 93, 999.
+BGS 513.431.
+
+23
 
 615.11
 1
@@ -2166,8 +2254,6 @@ des Gesetzes über die Kantonspolizei vom 23. September
 10
 1990 )
 
-200–500
-
 ________________
 1
 
@@ -2191,6 +2277,8 @@ ________________
 2
 3
 
+24
+
 § 86 aufgehoben am 6. Mai 2003.
 bis
 § 86 eingefügt am 4. Dezember 1991; GS 92, 267.
@@ -2205,7 +2293,7 @@ bis
 § 91 eingefügt am 4. Dezember 1991.
 BGS 511.11.
 
-23
+200–500
 
 615.11
 11. Kantonspolizei
@@ -2290,6 +2378,9 @@ gemäss Gebührentarif verrechnet.
 6
 
 § 97. ) Fotoaufnahmen, Polaroidbilder, Videoprints, Spurenfotogramme, pro Bild
+
+5-50
+
 ________________
 1
 
@@ -2305,8 +2396,6 @@ ________________
 2
 3
 
-24
-
 § 92 Absatz 3 Fassung vom 8. September 1999.
 § 93 Fassung vom 8. September 1999.
 § 94 Fassung vom 8. September 1999.
@@ -2314,7 +2403,7 @@ ________________
 § 96 Fassung vom 8. September 1999.
 § 97 Fassung vom 8. September 1999.
 
-5-50
+25
 
 615.11
 § 98.
@@ -2379,8 +2468,6 @@ bot bei häuslicher Gewalt (§ 37 des Gesetzes über die Kan7
 tonspolizei vom 23. September 1990 ) )
 ter
 
-100-1'000
-
 8
 
 § 103 . ... )
@@ -2404,6 +2491,8 @@ ________________
 2
 3
 
+26
+
 § 99 Fassung vom 8. September 1999.
 § 100 Fassung vom 8. September 1999.
 § 101 Fassung vom 8. September 1999.
@@ -2415,7 +2504,7 @@ BGS 511.11.
 ter
 § 103 aufgehoben am 8. September 1999.
 
-25
+100-1'000
 
 615.11
 1
@@ -2477,6 +2566,8 @@ Lasten der obligatorischen Krankenversicherung
 Lebensmittelkontrolle nach Artikel 45 des Lebensmittelgeset5
 zes vom 9. Oktober 1992 )
 
+50–10'000
+
 ________________
 1
 
@@ -2490,15 +2581,13 @@ ________________
 2
 3
 
-26
-
 Ziff. 12 Fassung vom 8. September 1999.
 § 104 Fassung vom 8. September 1999.
 § 105 Fassung vom 17. März 2004.
 § 106 Fassung vom 30. August 1995; GS 93, 635.
 SR 8170.
 
-50–10'000
+27
 
 615.11
 2
@@ -2588,6 +2677,8 @@ ________________
 3
 4
 
+28
+
 Nicht abgedruckt. Kann beim Kantonalen Laboratorium eingesehen werden
 (genehmigt vom Bundesrat am 16. Januar 1991).
 bis
@@ -2596,8 +2687,6 @@ neue Departementsbezeichnung ab 1. August 2000.
 § 107 Fassung vom 5. Juli 1995.
 BGS 413.111.
 § 107 Absatz 2 eingefügt am 24. Oktober 1990; GS 91, 788.
-
-27
 
 615.11
 § 110. Bewilligung zur Eröffnung von Privatschulen
@@ -2660,6 +2749,11 @@ Ausweisung aus dem Mietobjekt infolge Kündigung
 von Hunden
 § 119. Bewilligung zur Heimpflege, einer Kinderkrippe, eines
 Kinderhortes oder einer Spielgruppe
+
+50–500
+
+50–200
+
 5
 
 §§ 120–134. ... )
@@ -2677,17 +2771,13 @@ ________________
 2
 3
 
-28
-
 Festlegung der Maximalgebühr am 4. Dezember 1991; GS 92, 267.
 BGS 413.111.
 § 113 aufgehoben am 25. Juni 1996; GS 93, 999.
 § 117 aufgehoben am 11. Mai 1999.
 §§ 120-134 aufgehoben am 26. April 1989; GS 91, 329.
 
-50–500
-
-50–200
+29
 
 615.11
 1
@@ -2773,12 +2863,12 @@ ________________
 2
 3
 
+30
+
 Abschnitt III. mit §§ 135-154 Fassung vom 22. Januar 1986; GS 90, 334.
 § 136 Absatz 5 aufgehoben am 26. April 1989.
 § 138 Absatz 1 Fassung vom 26. April 1989. Festlegung der Maximalgebühr am
 4. Dezember 1991; GS 92, 267.
-
-29
 
 615.11
 d) Sachenrecht
@@ -2852,6 +2942,10 @@ angerechnet:
 a) bei der Aufteilung eines Grundpfandrechtes;
 b) bei der Errichtung eines Ersatzpfandrechtes;
 c) bei der Errichtung eines Ersatzpfandrechtes und gleichzeitiger Erhöhung der Pfandsumme.
+
+100
+6'000
+
 ________________
 1
 
@@ -2873,8 +2967,6 @@ ________________
 2
 3
 
-30
-
 § 141. Festlegung der Maximalgebühr am 4. Dezember 1991; GS 92, 267.
 § 141. Absatz 2 Fassung vom 4. Dezember 1991.
 § 142. Absatz 2 Fassung vom 26. April 1989; GS 91, 329.
@@ -2886,8 +2978,7 @@ Festlegung der Maximalgebühr am 4. Dezember 1991.
 Festlegung der Maximalgebühr am 4. Dezember 1991.
 Fassung vom 24. Oktober 1990; GS 91, 788.
 
-100
-6'000
+31
 
 615.11
 3
@@ -2949,11 +3040,6 @@ f) Verschiedene Verrichtungen
 Amtsstelle oder ausserhalb der ordentlichen Arbeitszeit auf
 ausdrückliches Begehren einer Partei, zusätzlich zur ordentlichen Gebühr
 
-10
-100–2'000
-
-50–500
-
 ________________
 1
 
@@ -2962,10 +3048,15 @@ ________________
 
 2
 
+32
+
 Fassung vom 24. Oktober 1990; GS 91, 788.
 Festlegung der Maximalgebühr am 4. Dezember 1991; GS 92, 267.
 
-31
+10
+100–2'000
+
+50–500
 
 615.11
 1
@@ -2981,12 +3072,10 @@ oder Gegenständen
 einer Mitteilung nach § 18 EG ZGB
 1
 
-________________
-
-)
-
-32
-
+Franken
+3
+5
+2'000
 10–400
 30
 
@@ -3002,20 +3091,20 @@ Schriftliche oder mündliche Auskünfte aus Registern an
 Auskunftssuchende, welche sie regelmässig oder geschäftsmässig verlangen (Banken, Kreditauskunfteien, usw.), je
 Auskunft
 
-1
-
-Franken
-3
-5
-2'000
-
-§ 154 Fassung vom 4. Dezember 1991; GS 92, 267.
-
 20
 5
 20
 
 3–20
+
+________________
+1
+
+)
+
+§ 154 Fassung vom 4. Dezember 1991; GS 92, 267.
+
+33
 
 615.11
 III. Gerichte
@@ -3052,8 +3141,6 @@ B. Zivilsachen
 a) Allgemeine Gebühren
 7
 
-Franken
-
 1
 
 § 158. ) Allgemeine Bemühungen während der Prozesseinleitung (Instruktionsgebühr)
@@ -3066,14 +3153,6 @@ Entgegennahme, Aufbewahrung und Auszahlung von Geldern
 pro 1000 Franken oder Teile davon
 mindestens
 höchstens
-
-20–1'000
-30–200
-50–500
-
-3
-5
-2'000
 
 ________________
 1
@@ -3092,6 +3171,10 @@ ________________
 2
 3
 
+34
+
+Franken
+
 § 155 Fassung vom 29. April 1985; GS 90, 54.
 § 156 Fassung vom 29. April 1985.
 § 157 Fassung vom 29. April 1985.
@@ -3100,7 +3183,13 @@ ________________
 § 157 Absatz 2 Fassung vom 6. Juli 2005.
 § 158 Fassung vom 29. April 1985; GS 90, 54.
 
-33
+20–1'000
+30–200
+50–500
+
+3
+5
+2'000
 
 615.11
 Franken
@@ -3189,14 +3278,14 @@ ________________
 4
 5
 
-34
-
 § 159 Fassung vom 29. April 1985.
 § 160 Fassung vom 29. April 1985. Festlegung der Minimal- und Maximalgebühr
 am 7. Dezember 1994; GS 93, 394.
 § 161 Fassung vom 29. April 1985; GS 90, 54.
 § 162 Fassung vom 29. April 1985.
 § 162 Absatz 3 Fassung vom 7. Dezember 1994; GS 93, 394.
+
+35
 
 615.11
 Franken
@@ -3250,19 +3339,6 @@ richte, Vollzug von Massnahmen )
 3. Jugendgericht )
 10
 4. ... )
-
-30-10'000
-50-35'000
-50-50'000
-50-50'000
-
-50-5'000
-50-5'000
-
-30-2'000
-50-2'000
-50-5'000
-
 ________________
 1
 
@@ -3286,6 +3362,8 @@ ________________
 2
 3
 
+36
+
 § 163 Fassung vom 29. April 1985.
 § 164 Fassung vom 30. Juni 1998.
 § 164 Einleitungssatz Fassung vom 6. Juli 2005.
@@ -3297,7 +3375,17 @@ ________________
 § 164 Buchstabe f Ziffer 3 Fassung vom 6. Juli 2005.
 § 164 Buchstabe f Ziffer 4 aufgehoben am 6. Juli 2005.
 
-35
+30-10'000
+50-35'000
+50-50'000
+50-50'000
+
+50-5'000
+50-5'000
+
+30-2'000
+50-2'000
+50-5'000
 
 615.11
 b) Kosten der Untersuchungshaft
@@ -3360,6 +3448,8 @@ b) Zuschläge:
 - Vermögen und Kapital: 2 Promille des streitigen
 Vermögens/Kapitals
 
+50–500
+
 ________________
 1
 
@@ -3377,8 +3467,6 @@ ________________
 2
 3
 
-36
-
 § 166 Fassung vom 29. April 1985.
 BGS 125.12.
 § 167 Fassung vom 24. Oktober 1990; GS 91, 788.
@@ -3387,7 +3475,7 @@ Festlegung der Maximalgebühr am 4. Dezember 1991; GS 92, 267.
 § 169 Fassung vom 22. Januar 1986; GS 90, 334.
 § 169 lit. a) Fassung vom 4. Dezember 1991.
 
-50–500
+37
 
 615.11
 Franken
@@ -3430,8 +3518,6 @@ quater
 § 169
 Schiedsgerichtes in der Kranken- und Unfallversicherung
 
-500-10’000
-
 ________________
 1
 
@@ -3451,6 +3537,8 @@ ________________
 2
 3
 
+38
+
 § 169 lit. b) Ziff. 2 Fassung vom 4. Dezember 1991.
 BGS 125.12.
 BGS 614.11.
@@ -3464,7 +3552,7 @@ quater
 § 169
 Fassung vom 6. Juli 2005.
 
-37
+500-10’000
 
 615.11
 IV. Weitere Gebühren
@@ -3525,14 +3613,14 @@ ________________
 2
 3
 
-38
-
 § 170 Fassung vom 29. April 1985; GS 90, 54.
 BGS 321.1.
 § 170 Absatz 1 Buchstabe b Einleitungssatz Fassung vom 6. Juli 2005.
 § 170 lit. c) Fassung vom 4. Dezember 1991; GS 92, 267.
 SR 220.
 § 172 Fassung vom 23. Juni 2004.
+
+39
 
 615.11
 B. Zeugen, Sachverständige, Liquidatoren, Übersetzer,
@@ -3619,6 +3707,8 @@ ________________
 2
 3
 
+40
+
 § 173 Fassung vom 29. April 1985; GS 90, 54.
 § 173 Absatz 2 Fassung vom 6. Juli 2005.
 § 174 Fassung vom 29. April 1985.
@@ -3628,8 +3718,6 @@ ________________
 § 176 aufgehoben am 29. April 1985.
 § 177 Fassung vom 29. April 1985.
 § 177 Absatz 1 Buchstabe b Ziffer 1 Fassung vom 16. Mai 2006 Strafprozessordnung.
-
-39
 
 615.11
 1
@@ -3709,8 +3797,6 @@ ________________
 2
 3
 
-40
-
 § 177 Absatz 1 Buchstabe b Fassung vom 6. Juli 2005.
 § 177 Absatz 1 Buchstabe c aufgehoben am 6. Juli 2005.
 § 177 Absatz 4 aufgehoben am 6. Juli 2005.
@@ -3719,6 +3805,8 @@ ________________
 BGS 221.1.
 § 180 Fassung vom 29. April 1985.
 § 181 Fassung vom 29. April 1985.
+
+41
 
 615.11
 2
@@ -3756,8 +3844,8 @@ Streitwert von )
 4'500–21'000
 100'001–500'000 Franken
 6'000–35'000
-12’000–3% des Streitwertes
 über 500'000 Franken
+12’000–3% des Streitwertes
 2
 
 Bei Prozessen mit unbestimmtem Streitwert setzt der Richter die Prozesseinleitungsentschädigung nach dem Umfang der Bemühungen, der
@@ -3779,9 +3867,6 @@ die Prozesseinleitung nur in beschränktem Umfang erfolgt.
 a) vor Amtsgericht )
 b) vor Obergericht
 
-200–2'000
-200–5'000
-
 ________________
 1
 
@@ -3801,6 +3886,8 @@ ________________
 2
 3
 
+42
+
 § 181 Absatz 2 eingefügt am 7. Dezember 1994; GS 93, 394.
 § 182 Fassung vom 29. April 1985; GS 90, 54.
 § 183 Fassung vom 29. April 1985.
@@ -3810,7 +3897,8 @@ ________________
 § 186 Fassung vom 29. April 1985.
 § 186 lit. a) Festlegung der Maximalgebühr am 4. Dezember 1991.
 
-41
+200–2'000
+200–5'000
 
 615.11
 1
@@ -3872,12 +3960,12 @@ ________________
 2
 3
 
-42
-
 § 187 Fassung vom 29. April 1985; GS 90, 54.
 § 188 Fassung vom 29. April 1985.
 § 189 aufgehoben am 29. April 1985.
 § 190 Fassung vom 29. April 1985.
+
+43
 
 615.11
 G. Weibel usw.
@@ -3901,10 +3989,6 @@ a) Eintragung und Löschung im kantonalen Anwaltsregister
 oder in einer gesetzlich vorgesehenen Liste
 b) andere Entscheide
 
-Franken
-400
-100-10'000
-
 ________________
 1
 
@@ -3916,6 +4000,8 @@ ________________
 2
 3
 
+44
+
 BGS 126.1.
 Titel eingefügt am 3. April 1996.
 bis
@@ -3923,7 +4009,9 @@ bis
 ter
 § 193 eingefügt am 10. Mai 2000.
 
-43
+Franken
+400
+100-10'000
 
 615.11
 IV. Schlussbestimmungen
@@ -3983,8 +4071,6 @@ ________________
 2
 3
 
-44
-
 GS 85, 511.
 GS 85, 313.
 GS 87, 453.
@@ -3996,6 +4082,8 @@ GS 87, 87.
 GS 87, 36.
 GS 85, 174.
 
+45
+
 615.11
 1
 
@@ -4005,6 +4093,8 @@ ________________
 1
 
 )
+
+46
 
 Inkrafttreten der Änderungen vom:
 - 23. November 1983 am 1. Januar 1984;
@@ -4046,6 +4136,5 @@ Inkrafttreten der Änderungen vom:
 - 24. September 2006 am 1. Januar 2006;
 - 22. März 2006 am 1. Jui 2006;
 - 16. Mai 2006 am 1. Januar 2007;
-- 25. Januar 2006 am 1. Januar 2007.
-
-45
+- 25. Januar 2006 am 1. Januar 2007;
+- 31. Oktober 2006 am 1. April 2007.
