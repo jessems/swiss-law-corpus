@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879"
 title: "Ordinanza del 6 ottobre 1997 concernente gli elementi d'indirizzo nel settore delle telecomunicazioni (ORAT)"
 short: "ORAT"
 lang: "it"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20050801-it-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20070401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ nel settore delle telecomunicazioni
 784.104
 
 (ORAT)
-del 6 ottobre 1997 (Stato 26 luglio 2005)
+del 6 ottobre 1997 (Stato 1° aprile 2007)
 
 Il Consiglio federale svizzero,
-visti gli articoli 28 capoverso 2, 62 e 64 capoverso 2 della legge del 30 aprile 19971
-sulle telecomunicazioni (LTC),2
+visti gli articoli 12b, 28 capoverso 2 e 2bis, 59 capoverso 3, 62 e 64 capoverso 2 della
+legge del 30 aprile 19971 sulle telecomunicazioni (LTC),2
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -48,12 +48,13 @@ d’indirizzo. Sottopone la modifica dei piani nazionali di numerazione all’ap
 3 L’Ufficio federale informa i titolari degli elementi d’indirizzo almeno 24 mesi
 
 prima di una modifica importante dei piani di numerazione e almeno sei mesi prima
-di una modifica importante delle prescrizioni sulla gestione dei parametri di comuRU 1997 2879
+di una modifica importante delle prescrizioni sulla gestione dei parametri di comu-
+
+RU 1997 2879
 1
 RS 784.10
 2
-Nuovo testo giusta il n. I dell’O del 19 dic. 2001, in vigore dal 1° apr. 2002
-(RU 2002 273).
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
 
 1
 
@@ -105,20 +106,22 @@ fintantoché le tasse amministrative non sono pagate.
 4 I richiedenti residenti o con sede all’estero sono tenuti a comunicare un indirizzo
 
 postale in Svizzera per l’invio legalmente valido di comunicazioni, citazioni e decisioni.6
-5 Non sussiste alcun diritto all’attribuzione di un determinato elemento d’indirizzo.7
+5 ...7
 
-Art. 5
+Art. 4a8
 
-Uso in comune
+Diritto all’attribuzione di un determinato elemento d’indirizzo
 
-L’Ufficio federale può attribuire a diversi titolari elementi d’indirizzo da utilizzare
-in comune.
+1 In linea di principio, non sussiste alcun diritto all’attribuzione di un determinato
+
+elemento d’indirizzo.
 
 3
 4
 5
 6
 7
+8
 
 2
 
@@ -126,13 +129,27 @@ Introdotto dal n. I dell’O del 5 apr. 2000 (RU 2000 1093).
 Introdotto dal n. I dell’O del 5 apr. 2000 (RU 2000 1093).
 Introdotta dal n. I dell’O del 19 feb. 2003 (RU 2003 397).
 Nuovo testo giusta il n. I dell’O del 19 gen. 2005 (RU 2005 691).
-Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691).
+Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691). Abrogato dal n. I dell’O
+del 9 mar. 2007 (RU 2007 1039).
+Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
 
 Elementi d’indirizzo
 
-Art. 6
-
 784.104
+
+2 Il titolare di un numero telefonico a cui corrisponde un nome di dominio in virtù
+
+delle norme nazionali o internazionali può pretendere l’attribuzione del nome di
+dominio in questione.
+3 L’Ufficio federale emana le prescrizioni tecniche e amministrative necessarie.
+
+Art. 5
+
+Uso in comune
+
+L’Ufficio federale può attribuire a diversi titolari elementi d’indirizzo da utilizzare
+in comune.
+Art. 6
 
 Elementi d’indirizzo subordinati
 
@@ -148,6 +165,17 @@ Durata d’impiego e riattribuzione
 
 presto sei mesi dopo la scadenza del diritto d’uso. In via eccezionale, possono essere
 riattribuiti immediatamente.
+Art. 7a9
+
+Trasferimento in caso di fusione
+
+1 L’impresa nata da una fusione diventa titolare di tutti gli elementi d’indirizzo che
+
+erano attribuiti alle imprese preesistenti.
+2 Se la neocreata impresa diventa titolare di un numero di elementi d’indirizzo
+
+superiore al limite stabilito per ogni titolare, l’Ufficio federale stabilisce il termine
+entro cui l’impresa deve rinunciare agli elementi d’indirizzo in eccesso.
 Art. 8
 
 Destinazione
@@ -167,11 +195,21 @@ Informazioni sugli elementi d’indirizzo
 1 L’Ufficio federale rende pubblicamente accessibili le informazioni sugli elementi
 
 d’indirizzo attribuiti, sulla loro destinazione e sul nome e l’indirizzo del loro titolare,
+9
+
+Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+
+3
+
+784.104
+
+Telecomunicazioni
+
 nonché, se quest’ultimo risiede o ha sede all’estero, sull’indirizzo postale in Svizzera. Esso può rendere accessibili queste informazioni mediante una procedura di
-richiamo.8
+richiamo.10
 2 Il principio di accessibilità al pubblico non si applica ai numeri attribuiti indivi-
 
-dualmente della categoria 0878.9
+dualmente della categoria 0878.11
 Art. 10
 
 Decisioni dell’Ufficio federale
@@ -186,26 +224,13 @@ Revoca
 
 a.
 
-8
-9
-
 una modifica dei piani di numerazione o delle prescrizioni sulla gestione dei
 parametri di comunicazione lo richiede;
 
-Nuovo testo giusta il n. I dell’O del 19 gen. 2005 (RU 2005 691).
-Introdotto dal n. I dell’O del 5 apr. 2000 (RU 2000 1093). Nuovo testo giusta il n. I dell’O
-del 19 feb. 2003, in vigore dal 1° apr. 2003 (RU 2003 397).
-
-3
-
-784.104
-
-Telecomunicazioni
-
-b.10 il titolare degli elementi d’indirizzo viola il diritto applicabile, in particolare
+b.12 il titolare degli elementi d’indirizzo viola il diritto applicabile, in particolare
 le disposizioni della presente ordinanza, le prescrizioni dell’Ufficio federale
 o le disposizioni della decisione d’attribuzione;
-c.11 il titolare non utilizza più del tutto o se utilizza solo in parte gli elementi
+c.13 il titolare non utilizza più del tutto o se utilizza solo in parte gli elementi
 d’indirizzo attribuitigli o se non li usa principalmente in Svizzera;
 d.
 
@@ -219,21 +244,47 @@ o altre misure d’armonizzazione internazionali.
 2 Come misura preliminare, l’Ufficio federale può esigere la messa fuori servizio
 
 degli elementi d’indirizzo in questione.
+3 Un elemento d’indirizzo è considerato revocato se il titolare decede o è radiato dal
+
+registro di commercio a seguito di un fallimento o di una liquidazione.14
 Art. 12
 
 Conseguenze della revoca
 
-1 La revoca dell’attribuzione di elementi di numerazione passa in giudicato 18 mesi
+1 La revoca degli elementi d’indirizzo è immediatamente efficace.15
+1bis L’Ufficio federale può decidere di posticipare l’efficacia della revoca se questa
+tocca utenti di elementi d’indirizzo in servizio o se lo esigono importanti ragioni
+tecniche o economiche.16
 
-dopo la notifica della relativa decisione; la revoca dell’attribuzione di parametri di
-comunicazione, tre mesi dopo la notifica. Se nessun utente è interessato da tale
-revoca o se quest’ultima è stata decisa conformemente agli articoli 11 capoverso 1
-lettere b–e o 24g, detti termini possono essere ridotti o soppressi.12
+10
+11
+12
+13
+14
+15
+16
+
+4
+
+Nuovo testo giusta il n. I dell’O del 19 gen. 2005 (RU 2005 691).
+Introdotto dal n. I dell’O del 5 apr. 2000 (RU 2000 1093). Nuovo testo giusta il n. I dell’O
+del 19 feb. 2003, in vigore dal 1° apr. 2003 (RU 2003 397).
+Nuovo testo giusta il n. I dell’O del 19 dic. 2001, in vigore dal 1° apr. 2002
+(RU 2002 273).
+Nuovo testo giusta il n. I dell’O del 19 gen. 2005 (RU 2005 691).
+Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+
+Elementi d’indirizzo
+
+784.104
+
 2 La revoca degli elementi d’indirizzo comporta automaticamente la revoca degli
 
 elementi d’indirizzo subordinati.
 
-Capitolo 1a:13
+Capitolo 1a:17
 Delega della gestione e dell’attribuzione di elementi d’indirizzo a terzi
 Sezione 1: Regole generali
 Art. 13
@@ -250,26 +301,7 @@ citare l’attività delegata oppure indicendo una pubblica gara.
 
 conformi ai principi d’obiettività, di non discriminazione e di trasparenza e garantire
 la riservatezza dei dati forniti dai candidati.
-
-10
-11
-12
-13
-
-4
-
-Nuovo testo giusta il n. I dell’O del 19 dic. 2001, in vigore dal 1° apr. 2002
-(RU 2002 273).
-Nuovo testo giusta il n. I dell’O del 19 gen. 2005 (RU 2005 691).
-Nuovo testo giusta il n. I dell’O del 19 gen. 2005 (RU 2005 691).
-Nuovo testo giusta il n. I dell’O del 19 dic. 2001, in vigore dal 1° apr. 2002
-(RU 2002 273).
-
-Elementi d’indirizzo
-
 Art. 13a
-
-784.104
 
 Forma della delega
 
@@ -301,8 +333,21 @@ disposizioni dell’autorizzazione o del contratto alle mutate condizioni di fat
 diritto, se tale modifica è necessaria per tutelare interessi pubblici preponderanti.
 2 Il delegato riceve un indennizzo adeguato se la modifica dell’autorizzazione o del
 
-contratto gli causa un danno finanziario in relazione ai compiti a lui delegati di
-gestione e attribuzione di elementi d’indirizzo.
+contratto gli causa un danno finanziario in relazione ai compiti di gestione e attribu-
+
+17
+
+Nuovo testo giusta il n. I dell’O del 19 dic. 2001, in vigore dal 1° apr. 2002
+(RU 2002 273).
+
+5
+
+784.104
+
+Telecomunicazioni
+
+zione di elementi d’indirizzo a lui delegati. Questo indennizzo non comprende la
+compensazione del mancato guadagno.18
 Art. 13e
 
 Gestione e attribuzione di elementi d’indirizzo da parte dei delegati
@@ -326,13 +371,7 @@ zione di elementi d’indirizzo, alla loro revoca e alla loro messa fuori serviz
 2 Essi conservano i dati riportati nel giornale e i relativi giustificativi per un periodo
 
 di dieci anni.
-
-5
-
-784.104
 Art. 13g
-
-Telecomunicazioni
 
 Obbligo d’informare
 
@@ -344,23 +383,15 @@ d’indirizzo attribuiti e una copia del giornale delle attività.
 2 I delegati sono tenuti a trasmettere gratuitamente all’Ufficio federale le informa-
 
 zioni necessarie per allestire una statistica ufficiale. Per il rimanente sono applicabili
-per analogia gli articoli 73–80 dell’ordinanza del 31 ottobre 200114 sui servizi di
-telecomunicazione.
-Art. 13h
+per analogia gli articoli 97–103 dell’ordinanza del 9 marzo 200719 sui servizi di
+telecomunicazione.20
+Art. 13h21
 
-Prezzi
+Prezzo
 
-1 I delegati fissano liberamente il prezzo dei loro servizi di gestione e di attribuzione
-
-di elementi d’indirizzo purché esista una concorrenza efficace sul mercato interessato.
-2 Il prezzo di singoli servizi può essere sottoposto all’approvazione da parte dell’Uf-
-
-ficio federale, in particolare se per una determinata offerta di servizi non vi è alcuna
-concorrenza.
-3 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comu-
-
-nicazioni (dipartimento) può fissare limiti superiori dei prezzi, in particolare se il
-livello dei prezzi su un dato mercato lascia presumere la presenza di abusi.
+Fatto salvo l’articolo 40 capoversi 3 e 4 LTC, i delegati fissano liberamente il prezzo
+dei loro servizi di gestione e di attribuzione di elementi d’indirizzo purché esista una
+concorrenza efficace sul mercato interessato.
 Art. 13i
 
 Vigilanza
@@ -369,6 +400,22 @@ Vigilanza
 
 ticolare la presente ordinanza e le sue disposizioni d’esecuzione, come pure la loro
 autorizzazione o il loro contratto. Può delegare singoli compiti di vigilanza a organizzazioni di diritto privato e collaborare con esse.
+18
+19
+20
+21
+
+6
+
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+RS 784.101.1
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+
+Elementi d’indirizzo
+
+784.104
+
 2 Di regola esso controlla una volta l’anno il modo in cui i delegati gestiscono gli
 
 elementi d’indirizzo.
@@ -386,24 +433,12 @@ Misure di vigilanza
 
 a.
 
-14
-
-6
-
 intimargli di sanare il vizio o di adottare le misure necessarie per impedire la
 ripetizione della violazione; il delegato deve comunicare all’Ufficio federale
 quanto ha messo in atto;
-RS 784.101.1
 
-Elementi d’indirizzo
-
-b.
-
-784.104
-
-esigere da parte sua la consegna alla Confederazione degli introiti conseguiti
-illecitamente;
-
+b.22 esigere che gli introiti conseguiti illecitamente siano consegnati alla Confederazione o rimborsati alla comunità in questione di titolari di elementi
+d’indirizzo;
 c.
 
 completare con oneri suppletivi l’autorizzazione o il contratto;
@@ -415,32 +450,59 @@ effetto immediato, l’autorizzazione o disdire il contratto in virtù dell’ar
 
 2 L’Ufficio federale può emanare d’ufficio misure cautelari.
 
-Art. 13k
+Art. 13k23
 
 Fine dell’attività delegata
 
 1 L’Ufficio federale revoca l’autorizzazione o disdice il contratto senza indennizzo
 
-se un delegato non soddisfa più le condizioni per lo svolgimento dell’attività delegata, cessa ogni attività o va in fallimento. Può revocare l’autorizzazione o disdire il
-contratto versando un indennizzo appropriato al delegato se le condizioni di fatto o
-di diritto sono cambiate e se la revoca o la disdetta è necessaria per tutelare interessi
-pubblici preponderanti.
-2 L’Ufficio federale incarica un altro delegato della gestione e dell’attribuzione degli
-elementi d’indirizzo in questione. Assume questo compito se nessun candidato si è
-annunciato o soddisfa le condizioni per lo svolgimento dell’attività delegata.
-3 I titolari mantengono nei confronti del nuovo delegato o dell’Ufficio federale le
+se un delegato non soddisfa più le condizioni per lo svolgimento dell’attività delegata, cessa ogni attività o va in fallimento.
+2 Può revocare l’autorizzazione o disdire il contratto versando un indennizzo appro-
+
+priato al delegato se le condizioni di fatto o di diritto sono cambiate e se la revoca o
+la disdetta è necessaria per tutelare interessi pubblici preponderanti. Questo indennizzo non comprende la compensazione del mancato guadagno. Tiene conto dell’importo ricevuto da parte del delegato secondo il capoverso 5 lettera b per l’assistenza
+fornita.
+3 L’Ufficio federale può assumere il compito della gestione e dell’attribuzione degli
+
+elementi d’indirizzo in questione o incaricare un altro delegato di assumerlo. Assume tale compito se nessun candidato si è annunciato o soddisfa le condizioni per lo
+svolgimento dell’attività delegata.
+4 I titolari mantengono nei confronti del nuovo delegato o dell’Ufficio federale le
 
 loro pretese sugli elementi d’indirizzo che sono stati loro attribuiti.
-4 Il delegato, o in caso di fallimento la massa fallimentare, è tenuto a collaborare e a
+22
+23
+
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+
+7
+
+784.104
+
+Telecomunicazioni
+
+5 Il delegato, o in caso di fallimento la massa fallimentare, è tenuto a collaborare e a
 
 fornire al nuovo delegato o all’Ufficio federale tutto l’aiuto e l’assistenza tecnica e
 organizzativa necessaria a garantire la continuità e la sicurezza della gestione degli
-elementi d’indirizzo delegati. In particolare deve mettere a disposizione il suo giornale delle attività e gli altri dati o informazioni, le banche dati e l’infrastruttura tecnica o informatica indispensabile al proseguimento del compito delegato. Il delegato
-ha diritto ad un indennizzo basato sull’utilità della sua assistenza. L’indennizzo è
-fissato su richiesta dall’Ufficio federale.
-5 Il delegato, o in caso di fallimento la massa fallimentare, fa in modo che i titolari a
-cui ha attribuito degli elementi d’indirizzo siano messi al corrente della cessazione
-della sua attività e della procedura da seguire per salvaguardare le loro pretese.
+elementi d’indirizzo delegati. Hanno diritto a un indennizzo basato sull’utilità della
+loro assistenza. Su richiesta, l’indennizzo è fissato dall’Ufficio federale. Il delegato o
+la massa fallimentare devono mettere a disposizione:
+a.
+
+gratuitamente il loro giornale delle attività ai sensi dell’articolo 13f e tutti gli
+altri dati e informazioni conservati che riguardano i titolari degli elementi
+d’indirizzo attribuiti o che registrano le attività di gestione di tali elementi e
+le loro caratteristiche soprattutto tecniche;
+
+b.
+
+l’infrastruttura tecnica e informatica indispensabile al proseguimento del
+compito delegato.
+
+6 Il delegato, o in caso di fallimento la massa fallimentare, fa in modo che i titolari a
+cui ha attribuito elementi d’indirizzo siano messi al corrente della cessazione della
+sua attività e della procedura da seguire per salvaguardare le loro pretese.
 
 Art. 13l
 
@@ -453,17 +515,8 @@ all’ottenimento del pagamento dovuto per le loro prestazioni.
 2 Per il rimanente il trattamento delle informazioni da parte dei delegati e la vigi-
 
 lanza esercitata su di essi sono disciplinati dalle disposizioni applicabili agli organi
-federali della legge federale del 19 giugno 199215 sulla protezione dei dati.
-15
-
-RS 235.1
-
-7
-
-784.104
+federali della legge federale del 19 giugno 199224 sulla protezione dei dati.
 Art. 13m
-
-Telecomunicazioni
 
 Prescrizioni tecniche e amministrative
 
@@ -484,7 +537,17 @@ Le presenti disposizioni sui nomi di dominio disciplinano la gestione e l’attr
 dei domini Internet di secondo livello che dipendono dal dominio «.ch» (domini
 «.ch»). L’Ufficio federale può, se necessario, estendere l’applicazione di determinate
 regole a livelli inferiori.
+24
+
+8
+
+RS 235.1
+
+Elementi d’indirizzo
+
 Art. 14a
+
+784.104
 
 Gestore del registro
 
@@ -492,8 +555,6 @@ Gestore del registro
 
 diritto amministrativo.
 2 Il gestore del registro ha segnatamente i seguenti compiti:
-
-8
 
 a.
 
@@ -533,11 +594,7 @@ g.
 nell’ambito dei suoi compiti d’attribuzione e di gestione dei domini «.ch»,
 contribuire a garantire la stabilità del sistema dei nomi di dominio.
 
-Elementi d’indirizzo
-
 Art. 14b
-
-784.104
 
 Obblighi del gestore del registro
 
@@ -550,58 +607,137 @@ capoverso 2. Nomina un responsabile tecnico.
 tura sufficiente delle sue attività di gestione e di attribuzione di nomi di dominio.
 3 Fatti salvi i casi di mancato pagamento e di solvibilità dubbia, il gestore del regi-
 
-stro è tenuto a offrire i suoi servizi a tutti gli utenti Internet. In caso di mancato
-pagamento o di solvibilità dubbia, può esigere delle garanzie rimunerate al tasso
-d’interesse applicato ai conti di risparmio. L’importo di queste garanzie non può
-eccedere quello necessario alla copertura del rischio presumibile del gestore del
+stro è tenuto a offrire i suoi servizi a tutti gli utenti ai sensi dell’articolo 1 lettera a
+dell’ordinanza del 9 marzo 200725 sui servizi di telecomunicazione.26 In caso di
+mancato pagamento o di solvibilità dubbia, può esigere delle garanzie rimunerate al
+tasso d’interesse applicato ai conti di risparmio. L’importo di queste garanzie non
+può eccedere quello necessario alla copertura del rischio presumibile del gestore del
 registro.
-4 Il gestore del registro è tenuto a fornire un’offerta di servizi all’ingrosso a coloro
+4 Il gestore del registro può essere tenuto a concludere con un mandatario indipen-
 
-che intendono attribuire nomi di dominio a terzi e gestirli per conto di questi ultimi.16
-5 Fatte salve le disposizioni contrarie della legge federale del 18 dicembre 198717 sul
+dente con una stabile organizzazione sul territorio svizzero un contratto volto alla
+conservazione, a beneficio dell’Ufficio federale, del sistema di registrazione e di
+25
+26
 
-diritto internazionale privato e della convenzione del 16 settembre 198818 concernente la competenza giurisdizionale e l’esecuzione delle decisioni in materia civile e
-commerciale, il gestore del registro sottopone al diritto e alla giurisdizione svizzeri
-tutte le controversie relative ai compiti a lui delegati di gestione e d’attribuzione di
-nomi di dominio.
-Art. 14c
-
-Approvazione
-
-1 Il gestore del registro stabilisce le condizioni generali della sua offerta di servizi e
-
-le sottopone all’Ufficio federale per approvazione.
-2 Esso fissa i prezzi dei suoi servizi in funzione dei costi sostenuti e della necessità
-
-di realizzare utili equi. Li sottopone all’Ufficio federale per approvazione.
-3 L’Ufficio federale deve dare o negare la sua approvazione entro un periodo di
-
-90 giorni a decorrere dalla data di ricezione di tutte le informazioni richieste.
-Art. 14d
-
-Relazioni internazionali
-
-1 Il gestore del registro conclude un contratto con l’organizzazione mantello incari-
-
-cata della gestione dei nomi di dominio a livello internazionale. L’Ufficio federale
-approva il contratto prima della firma.
-2 Partecipa assieme all’Ufficio federale ai lavori dei forum e degli organismi internazionali esperti in materia che si occupano di questioni relative ai nomi di dominio
-e tutela gli interessi della Svizzera in questo settore.
-
-16
-17
-18
-
-Nuovo testo giusta il n. I dell’O del 19 gen. 2005 (RU 2005 691).
-RS 291
-RS 0.275.11
+RS 784.101.1
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
 
 9
 
 784.104
-Art. 14e
 
 Telecomunicazioni
+
+gestione dei nomi di dominio con tutti i dati e le informazioni relativi ai titolari dei
+nomi di dominio e le caratteristiche soprattutto tecniche dei nomi di dominio attribuiti. L’Ufficio federale è autorizzato a dare istruzioni al mandatario, esercitare o far
+esercitare il sistema nonché i dati e le informazioni conservati soltanto se:
+a.
+
+il gestore del registro va in fallimento;
+
+b.
+
+il gestore del registro cessa la sua attività ma non trasmette al nuovo gestore
+del registro o all’Ufficio federale i dati o le informazioni necessarie alla
+gestione del dominio «.ch»;
+
+c.
+
+il gestore del registro non è più in grado di adempiere i suoi compiti ai sensi
+dell’articolo 14a capoverso 2;
+
+d.
+
+lo esigono circostanze straordinarie.27
+
+4bis L’Ufficio federale disciplina le modalità tecniche e amministrative. Esso approva
+il contratto tra il gestore del registro e il suo mandatario prima che questo sia concluso.28
+5 Fatte salve le disposizioni contrarie della legge federale del 18 dicembre 198729 sul
+
+diritto internazionale privato e della convenzione del 16 settembre 198830 concernente la competenza giurisdizionale e l’esecuzione delle decisioni in materia civile e
+commerciale, il gestore del registro sottopone al diritto e alla giurisdizione svizzeri
+tutte le controversie relative ai compiti a lui delegati di gestione e d’attribuzione di
+nomi di dominio.
+Art. 14c31
+
+Relazioni giuridiche e approvazione delle condizioni generali
+
+1 Le relazioni giuridiche del gestore del registro con i richiedenti e i titolari di nume-
+
+ri di dominio sono disciplinate dalle disposizioni di diritto privato. Nelle sue relazioni contrattuali con i richiedenti e i titolari dei nomi di dominio, il gestore del registro, rispetta i principi e gli obblighi di diritto pubblico.
+2 Il gestore del registro stabilisce le condizioni generali della sua offerta di servizi,
+
+specialmente i prezzi, e le sottopone all’Ufficio federale per approvazione. Quest’ultimo deve pronunciarsi entro 90 giorni a decorrere dalla data di ricezione di tutte le
+informazioni richieste. Le condizioni generali del gestore del registro si applicano ai
+titolari e ai richiedenti di nomi di dominio soltanto se sono state approvate dall’Ufficio federale.
+3 Le modifiche delle condizioni generali che non riguardano gli interessi dei clienti
+
+non sottostanno ad approvazione. L’Ufficio federale disciplina le modalità amministrative.
+4 Il gestore del registro pubblica le condizioni generali della sua offerta di servizi.
+
+27
+28
+29
+30
+31
+
+10
+
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+RS 291
+RS 0.275.11
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+
+Elementi d’indirizzo
+
+Art. 14cbis 32
+
+784.104
+
+Prezzi dei servizi
+
+1 Il gestore del registro fissa i prezzi dei suoi servizi in funzione dei costi sostenuti e
+
+della necessità di realizzare utili equi. Sono considerati solo i costi di un fornitore
+efficace.
+2 Il gestore del registro esamina almeno ogni 18 mesi se il prezzo dei suoi servizi
+
+corrisponde ai costi sostenuti e alla necessità di realizzare utili equi. Comunica il
+risultato del suo esame all’Ufficio federale. Se i prezzi si sono rivelati troppo elevati
+nel corso di un dato periodo, l’importo cumulato percepito in eccesso dal gestore del
+registro viene impiegato nel periodo seguente per abbassare il prezzo della sua
+offerta di servizi.
+Art. 14cter 33
+
+Offerta di servizi all’ingrosso
+
+1 Il gestore del registro è tenuto a fornire un’offerta di servizi all’ingrosso a coloro
+
+che intendono attribuire nomi di dominio a terzi e gestirli per conto di questi ultimi
+se soddisfano le condizioni tecniche e amministrative previste a tale scopo. Questa
+offerta deve essere attrattiva sia sotto il profilo dei prezzi che dei servizi offerti.
+2 Il gestore del registro non può subordinare il trasferimento da parte di un titolare
+
+del suo nome di dominio a un terzo che beneficia di un’offerta di servizi all’ingrosso
+al pagamento di un prezzo, a condizioni amministrative o a un periodo di disdetta
+che rappresenterebbero un motivo d’impedimento per il trasferimento.34
+3 Il gestore del registro pubblica le condizioni generali e il prezzo della sua offerta di
+
+servizi all’ingrosso.35
+Art. 14d
+
+Relazioni internazionali
+
+1 Il gestore del registro può concludere un contratto con l’organizzazione mantello
+
+incaricata della gestione dei nomi di dominio a livello internazionale. L’Ufficio
+federale approva il contratto prima della firma.36
+2 Partecipa assieme all’Ufficio federale ai lavori dei forum e degli organismi internazionali esperti in materia che si occupano di questioni relative ai nomi di dominio
+e tutela gli interessi della Svizzera in questo settore.
+
+Art. 14e
 
 Contratto
 
@@ -611,12 +747,34 @@ registro fornisce all’Ufficio federale le indicazioni e i documenti necessari 
 2 Ogni cambiamento delle condizioni che hanno giustificato la conclusione del con-
 
 tratto deve essere comunicato all’Ufficio federale.
-3 Le domande di rinnovo del contratto devono essere presentate almeno tre mesi
+32
+33
+34
+35
+36
 
-prima della sua scadenza.
+Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+In vigore dal 1° gen. 2008.
+In vigore dal 1° gen. 2008.
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+
+11
+
+784.104
+
+Telecomunicazioni
+
+3 Le domande di rinnovo del contratto devono essere presentate almeno 18 mesi
+
+prima della sua scadenza.37
 4 L’Ufficio federale può disdire il contratto in ogni momento, con un termine di
 
 disdetta di almeno dodici mesi, se lo esigono bisogni di società e del mondo economico o lo stato della tecnica (art. 14i).
+5 L’Ufficio federale fornisce il contratto ai terzi che lo richiedono. Può anche render-
+
+lo accessibile mediante procedura di richiamo o pubblicarlo in un altro modo. Le
+clausole e gli allegati contenenti segreti commerciali non sono comunicati.38
 Art. 14f
 
 Gestione e attribuzione di nomi di dominio
@@ -624,16 +782,16 @@ Gestione e attribuzione di nomi di dominio
 1 Il gestore del registro attribuisce i nomi di dominio su richiesta e in funzione
 
 dell’ordine delle richieste.
-2 Esso non verifica se un richiedente ha il diritto di utilizzare le indicazioni alfanu-
+2 Esso non verifica la fondatezza dei diritti di utilizzare le indicazioni alfanumeriche
 
-meriche del nome di dominio che richiede. Le controversie relative ai diritti privati
-che terzi detengono sull’indicazione alfanumerica di un nome di dominio sono
-disciplinate dal diritto civile.
-3 Gli articoli 4 capoversi 2, 3 lettere a, abis e c e 5 e gli articoli 5, 7 capoverso 2, 8, 9
+del nome di dominio. Le controversie relative ai diritti privati che terzi detengono
+sull’indicazione alfanumerica di un nome di dominio sono disciplinate dal diritto
+civile.39
+3 L'articolo 4 capoversi 2 e 3 lettere a, abis e c nonché gli articoli 5, 7 capoverso 2, 8,
 
-e 11 capoverso 1 lettera c non si applicano alla gestione e all’attribuzione dei nomi
-di dominio. L’utilizzo da parte del titolare di elementi d’indirizzo subordinati ai
-sensi dell’articolo 6 non sottostà all’autorizzazione del gestore del registro.19
+9 e 11 capoversi 1 lettera c e 3 non si applicano alla gestione e all’attribuzione dei
+nomi di dominio. L’utilizzo da parte del titolare di elementi d’indirizzo subordinati
+ai sensi dell’articolo 6 non sottostà all’autorizzazione del gestore del registro.40
 4 L’Ufficio federale può riservare l’attribuzione di singole categorie di indicazioni se
 
 lo esige un interesse pubblico preponderante o se è necessario un adeguamento a
@@ -643,6 +801,11 @@ raccomandazioni internazionali.
 merito all’esistenza e ai mezzi d’accesso agli elenchi sui segni distintivi protetti in
 virtù della legislazione svizzera o di convenzioni internazionali oppure, in mancanza
 di simili elenchi accessibili al pubblico, in merito alle basi legali corrispondenti.
+6 Qualora il titolare di un nome di dominio rinuncia a questo nome e lo fa simultane-
+
+amente attribuire a un nuovo titolare (trasferimento), l’importo richiesto dal gestore
+del registro per la gestione annuale va accreditato al nuovo titolare al pro-rata del
+periodo d’abbonamento in corso non ancora scaduto.41
 Art. 14g
 
 Servizio per la composizione delle controversie
@@ -652,25 +815,33 @@ Servizio per la composizione delle controversie
 
 rapida e vantaggiosa. Le regole che disciplinano la composizione delle controversie
 devono ispirarsi alle pratiche convalidate in materia.
-3 La struttura dell’organizzazione, le regole che disciplinano la composizione delle
-controversie, le regole procedurali e la nomina dei membri chiamati a decidere
-devono essere approvate dall’Ufficio federale. Quest’ultimo si consulta previamente
-l’Istituto federale della proprietà intellettuale e l’Ufficio federale di giustizia.
-19
+37
+38
+39
+40
+41
 
-10
+12
 
-Nuovo testo giusta il n. I dell’O del 19 gen. 2005 (RU 2005 691).
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+In vigore dal 1° set. 2007.
 
 Elementi d’indirizzo
 
 784.104
 
+3 La struttura dell’organizzazione, le regole che disciplinano la composizione delle
+controversie, le regole procedurali e la nomina dei membri chiamati a decidere
+devono essere approvate dall’Ufficio federale. Quest’ultimo si consulta previamente
+l’Istituto federale della proprietà intellettuale e l’Ufficio federale di giustizia.
 4 È fatta salva un’azione legale dinanzi al giudice civile.
 5 Il gestore del registro è autorizzato a pubblicare o a far pubblicare le decisioni
 
 pronunciate dal servizio per la composizione delle controversie. La pubblicazione
-può avvenire mediante una procedura di richiamo.20
+può avvenire mediante una procedura di richiamo.42
 Art. 14h
 
 Dati messi a disposizione del pubblico
@@ -679,7 +850,7 @@ Dati messi a disposizione del pubblico
 
 seguenti dati devono figurare nella banca dati pubblica centralizzata di cui
 all’articolo 14a capoverso 2 lettera d:
-a.21 l’indicazione del nome di dominio attribuito e del corrispondente ACEstring;
+a.43 l’indicazione del nome di dominio attribuito e del corrispondente ACEstring;
 b.
 
 il nome completo del titolare del nome di dominio in questione;
@@ -694,31 +865,24 @@ d.
 se il titolare è una persona giuridica, una società in nome collettivo o in
 accomandita, il nome delle persone fisiche autorizzate a rappresentarlo;
 
-e.22 la lingua determinante per il contratto di attribuzione tra il gestore del registro e il titolare;
-f.23 il nome e l’indirizzo postale del responsabile tecnico, con l’indicazione del
+e.44 la lingua determinante per il contratto di attribuzione tra il gestore del registro e il titolare;
+f.45 il nome e l’indirizzo postale del responsabile tecnico, con l’indicazione del
 nome della via o del numero della casella postale, della località, del codice
 postale, dello Stato federale o della provincia (del Cantone per la Svizzera) e
 del Paese;
 g.
 
-le date dell’attribuzione del nome di dominio in questione e dell’ultima
-modifica di tale attribuzione.
+...46
 
 2 Il gestore del registro adotta le misure adeguate per impedire l’utilizzo abusivo dei
 
 dati messi a disposizione del pubblico, in particolare il loro utilizzo a scopi pubblicitari o di promozione commerciale.
-Art. 14i
 
-Verifica
-
-L’Ufficio federale verifica periodicamente se il sistema del gestore del registro unico
-previsto agli articoli 14 e seguenti è adatto alle esigenze della società, del mondo
-economico e allo stato della tecnica.
-
-20
-21
-22
-23
+42
+43
+44
+45
+46
 
 Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691).
 Nuovo testo giusta il n. I dell’O del 19 gen. 2005 (RU 2005 691).
@@ -726,17 +890,24 @@ Nuovo testo giusta il n. I dell’O del 19 gen. 2005, in vigore dal 1° ago. 200
 (RU 2005 691).
 Nuovo testo giusta il n. I dell’O del 19 gen. 2005, in vigore dal 1° ago. 2005
 (RU 2005 691).
+Abrogata dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
 
-11
+13
 
 784.104
+Art. 14i
 
 Telecomunicazioni
 
+Verifica
+
+L’Ufficio federale verifica periodicamente se il sistema del gestore del registro unico
+previsto agli articoli 14 e seguenti è adatto alle esigenze della società, del mondo
+economico e allo stato della tecnica.
 Art. 15
 Abrogato
 
-Sezione 3:24 Numeri brevi per servizi SMS e MMS
+Sezione 3:47 Numeri brevi per servizi SMS e MMS
 Art. 15a
 
 Campo d’applicazione
@@ -768,24 +939,29 @@ e MMS e che garantisce di adempiere gli obblighi che gli incombono.
 3 L’Ufficio federale pubblica la lista dei fornitori che hanno ottenuto l’autorizza-
 
 zione.
-Art. 15d25
+Art. 15d48
 
 Obblighi
 
 1 I titolari di un’autorizzazione per la gestione e l’attribuzione di numeri brevi per i
 
 servizi SMS e MMS sono tenuti a:
-
-24
-25
-
-12
-
 a.
+
+47
+48
+
+14
 
 mettere a punto procedure di gestione e d’attribuzione trasparenti, non
 discriminanti e coordinate con gli altri fornitori di numeri brevi per servizi
 SMS e MMS;
+Introdotta dal n. I dell’O del 19 gen. 2005 (RU 2005 691).
+Entrato in vigore il 1° ott. 2005.
+
+Elementi d’indirizzo
+
+784.104
 
 b.
 
@@ -796,22 +972,12 @@ c.
 
 garantire una gestione efficiente dei numeri brevi per i servizi SMS e MMS,
 in particolare prevedendo un dispositivo di riciclaggio dei numeri non utilizzati o non più utilizzati.
-Introdotta dal n. I dell’O del 19 gen. 2005 (RU 2005 691).
-Gli art. 15d - 15f entrano in vigore il 1° ott. 2005.
 
-Elementi d’indirizzo
+2 Determinano i gruppi di numeri brevi riservati esclusivamente all’offerta di servizi
+a contenuto erotico o pornografico e si assicurano che tali servizi siano offerti unicamente tramite i numeri di questo gruppo.49
+3 ...50
 
-784.104
-
-2 Determinano i gruppi di numeri riservati esclusivamente all’offerta di servizi di
-
-intrattenimento per adulti e si assicurano che tali servizi siano offerti unicamente
-tramite i numeri di questo gruppo.
-3 Danno gratuitamente ai loro abbonati la possibilità di bloccare l’accesso ai numeri
-
-brevi da loro attribuiti per tutti i servizi SMS e MMS a pagamento o soltanto per i
-servizi SMS e MMS per l’intrattenimento degli adulti. Questa possibilità deve comprendere anche il bloccaggio della ricezione dei servizi SMS e MMS corrispondenti.
-Art. 15e26
+Art. 15e51
 
 Attribuzione
 
@@ -824,7 +990,7 @@ SMS e MMS nell’ordine cronologico d’inoltro delle richieste.
 3 Coordinano tra di loro l’attribuzione in modo tale che tutti i fornitori possano
 
 attribuire lo stesso numero ai richiedenti.
-Art. 15f27
+Art. 15f52
 
 Dati messi a disposizione del pubblico
 
@@ -855,20 +1021,24 @@ in caso di offerte di servizi che esigono una previa accettazione e che possono 
 
 2 Questi dati devono essere accessibili mediante una procedura di richiamo.
 
-26
-27
+49
+50
+51
+52
 
-Gli art. 15d - 15f entrano in vigore il 1° ott. 2005.
-Gli art. 15d - 15f entrano in vigore il 1° ott. 2005.
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+Abrogato dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+Entrato in vigore il 1° ott. 2005.
+Entrato in vigore il 1° ott. 2005.
 
-13
+15
 
 784.104
 
 Telecomunicazioni
 
 Capitolo 2:
-Elementi d’indirizzo del piano di numerazione E.16428
+Elementi d’indirizzo del piano di numerazione E.16453
 Sezione 1: Indicativi
 Art. 16
 
@@ -887,15 +1057,15 @@ a.
 
 consentire il passaggio da una rete di telecomunicazione a un’altra;
 
-b.
+b.54
 
-consentire l’accesso a servizi speciali, come ad esempio il traffico frontaliero, o a servizi forniti ad almeno 400 000 clienti, come ad esempio la messaggeria vocale;
+consentire l’accesso a servizi speciali;
 
 c.
 
 assicurare l’esercizio interno della rete da parte del fornitore di servizi;
 
-d.29
+d.55
 
 indirizzi di istradamento (routing numbers).
 
@@ -909,28 +1079,35 @@ Impiego di indicativi senza attribuzione formale
 
 1 L’Ufficio federale stabilisce gli indicativi che i fornitori di servizi di telecomunica-
 
-zione possono o devono utilizzare senza attribuzione formale.30
-2 I fornitori di servizi di telecomunicazione devono annunciare ogni anno all’Ufficio
+zione possono o devono utilizzare senza attribuzione formale.56
+2 Non è riscossa alcuna tassa per la gestione degli indicativi utilizzati senza attribu-
 
-federale i servizi che forniscono tramite indicativi utilizzati senza attribuzione formale.
+zione formale.57
+3 L’Ufficio federale emana le relative prescrizioni tecniche e amministrative.58
 
-28
-29
-30
+53
+54
+55
+56
+57
+58
 
-14
+16
 
 Raccomandazione dell’UIT-T, che può essere ottenuta presso l’Unione internazionale
 delle telecomunicazioni, Place des Nations, 1211 Ginevra 20.
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
 Introdotta dal n. I dell’O del 5 apr. 2000 (RU 2000 1093).
 Nuovo testo giusta il n. I dell’O del 31 ott. 2001 (RU 2001 2726).
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
 
 Elementi d’indirizzo
 
 784.104
 
 Sezione 2:
-Numeri di chiamata attribuiti sotto forma di blocchi di numeri31
+Numeri di chiamata attribuiti sotto forma di blocchi di numeri59
 Art. 19
 
 Serie di numeri
@@ -938,7 +1115,7 @@ Serie di numeri
 1 I numeri di chiamata degli utenti finali sono attribuiti in serie di 10 000 numeri
 
 individuali consecutivi.
-2 ...32
+2 ...60
 
 Art. 20
 
@@ -995,8 +1172,8 @@ Obbligo d’informare
 
 anno civile, le seguenti informazioni su ogni serie di numeri:
 
-31
-32
+59
+60
 
 a.
 
@@ -1017,7 +1194,7 @@ la quantità di numeri liberi.
 Nuovo testo giusta il n. I dell’O del 19 ott. 2005 (RU 2005 691).
 Abrogato dal n. I dell’O del 22 giu. 2005, con effetto dal 1° ago. 2005 (RU 2005 3383).
 
-15
+17
 
 784.104
 
@@ -1025,7 +1202,7 @@ Telecomunicazioni
 
 1bis L’Ufficio federale può richiedere ulteriori informazioni oltre a quelle menzionate
 
-nel capoverso 1.33
+nel capoverso 1.61
 2 Queste informazioni devono essere rilevate il 20 novembre di ogni anno o l’ultimo
 
 giorno lavorativo che precede questa data.
@@ -1052,7 +1229,7 @@ gli forniscano le informazioni di cui all’articolo 22.
 
 numeri ai servizi prepagati, deve sorvegliare che tali numeri siano utilizzati. Se
 durante 24 mesi non vengono stabilite comunicazioni da e verso uno di questi numeri, il titolare deve mettere tale numero fuori servizio e, al più tardi 12 mesi dopo,
-metterlo a disposizione per l’attribuzione a un nuovo cliente.34
+metterlo a disposizione per l’attribuzione a un nuovo cliente.62
 Art. 24
 
 Revoca
@@ -1060,10 +1237,10 @@ Revoca
 L’Ufficio federale può revocare l’attribuzione di una serie di numeri se, per un
 periodo di due anni civili consecutivi, gli utenti del fornitore di servizi di telecomunicazione hanno utilizzato meno del 5 per cento dei numeri attribuiti.
 
-Sezione 2a: Numeri di chiamata utilizzati senza attribuzione formale35
-Art. 24a36
+Sezione 2a: Numeri di chiamata utilizzati senza attribuzione formale63
+Art. 24a64
 
-...37
+...65
 
 1 L’Ufficio federale stabilisce i numeri di chiamata che possono o devono essere
 
@@ -1073,13 +1250,13 @@ amministrative.
 
 buzione formale.
 
-33
-34
-35
-36
-37
+61
+62
+63
+64
+65
 
-16
+18
 
 Introdotto dal n. I dell’O del 5 apr. 2000 (RU 2000 1093).
 Introdotto dal n. I dell’O del 19 feb. 2003 (RU 2003 397).
@@ -1091,14 +1268,12 @@ Elementi d’indirizzo
 
 784.104
 
-Sezione 2b: Numeri di chiamata attribuiti individualmente38
-Art. 24b39
+Sezione 2b: Numeri di chiamata attribuiti individualmente66
+Art. 24b67
 
 Disposizioni generali
 
-1 I numeri di chiamata che servono a identificare i servizi e i numeri personali pos-
-
-sono essere attribuiti in modo individuale.40
+1 ...68
 2 L’Ufficio federale stabilisce i gruppi di numeri i cui numeri vengono attribuiti in
 
 modo individuale e ne determina l’uso.
@@ -1106,9 +1281,10 @@ modo individuale e ne determina l’uso.
 
 fornitori di servizi di telecomunicazione devono poter disporre delle informazioni
 che indichino presso quale fornitore di servizi di telecomunicazione è in servizio un
-numero attribuito e quali sono le modalità da rispettare per i relativi collegamenti.
-L’Ufficio federale emana le relative prescrizioni tecniche e amministrative.
-Art. 24c41
+numero attribuito e quali sono le modalità da rispettare per i relativi collegamenti.69
+4 L’Ufficio federale emana le prescrizioni tecniche e amministrative necessarie.70
+
+Art. 24c71
 
 Numeri gratuiti
 
@@ -1130,55 +1306,63 @@ c.
 
 numero desiderato.
 
-Art. 24d42
+3 Il titolare di un numero attribuito individualmente deve, su domanda, indicare
+
+all’Ufficio federale quali prestazioni forniva in un determinato momento.72
+Art. 24d73
 
 Indicazione alfanumerica
 
 1 Per le ultime sei cifre di un numero richiesto, i richiedenti possono richiedere
 
-un’indicazione alfanumerica conformemente alla raccomandazione UIT-T E.16143
+un’indicazione alfanumerica conformemente alla raccomandazione UIT-T E.16174
 Essi devono assicurarsi personalmente di avere il diritto di utilizzare l’indicazione
 alfanumerica di un numero. L’Ufficio federale non verifica se essi hanno il diritto di
 utilizzare l’indicazione alfanumerica di un numero. Le violazioni dei diritti privati di
 terzi inerenti all’utilizzo d’indicazioni alfanumeriche di un numero vengono trattate
 conformemente alle disposizioni del diritto civile.
-2 Per le ultime sei cifre, il titolare del numero può utilizzare unicamente l’indica-
-
-zione alfanumerica annunciata al momento dell’attribuzione. Per la pubblicazione
-del numero, il titolare può completare questa indicazione aggiungendo alla fine altri
-38
-39
-40
-41
-42
-43
+66
+67
+68
+69
+70
+71
+72
+73
+74
 
 Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691).
 Introdotto dal n. I dell’O del 5 apr. 2000 (RU 2000 1093). Nuovo testo giusta il n. I dell’O
 del 19 gen. 2005 (RU 2005 691).
-Nuovo testo giusta il n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005
-(RU 2005 3383).
+Abrogato dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
 Introdotto dal n. I dell’O del 31 ott. 2001 (RU 2001 2726). Nuovo testo giusta il n. I
 dell’O del 19 gen. 2005 (RU 2005 691).
+Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
 Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691).
 Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra.
 
-17
+19
 
 784.104
 
 Telecomunicazioni
 
+2 Per le ultime sei cifre, il titolare del numero può utilizzare unicamente l’indica-
+
+zione alfanumerica annunciata al momento dell’attribuzione. Per la pubblicazione
+del numero, il titolare può completare questa indicazione aggiungendo alla fine altri
 segni alfanumerici. Per lo stabilimento della comunicazione, i fornitori di servizi di
 telecomunicazione sono tenuti ad ignorare i segni aggiunti.
-Art. 24e44
+Art. 24e75
 
 Condizioni d’utilizzazione
 
 1 È vietato utilizzare con i numeri 090x programmi di tipo PC-dialer o web-dialer o
 
 programmi analoghi, che per il tramite di un numero di chiamata stabiliscono una
-connessione Internet allo scopo di fatturare beni e prestazioni.45
+connessione Internet allo scopo di fatturare beni e prestazioni.76
 2 Le chiamate verso i numeri nazionali del tipo 0800 e i numeri internazionali del
 
 tipo 00800 devono essere gratuite per chi chiama. Sono fatte salve le eventuali tasse
@@ -1187,7 +1371,7 @@ prepagati.
 3 L’Ufficio federale determina le altre condizioni d’utilizzazione dei numeri attribui-
 
 ti individualmente ed emana le prescrizioni tecniche e amministrative necessarie.
-Art. 24f46
+Art. 24f77
 
 Messa in servizio e messa fuori servizio
 
@@ -1204,24 +1388,21 @@ della messa fuori servizio. Se non è rimesso in servizio da un fornitore di ser
 telecomunicazione entro 30 giorni dalla messa fuori servizio, il numero attribuito
 individualmente viene considerato revocato e può essere riattribuito dall’Ufficio
 federale. Questa disposizione non si applica alla messa fuori servizio di cui all’articolo 11 capoverso 2.
-Art. 24g47
+Art. 24g78
 
 Revoca
 
 1 L’ufficio revoca i numeri attribuiti individualmente se un’altra autorità competente
 
-constata un’infrazione alla legge federale.48
-2 L’Ufficio federale può revocare un numero attribuito individualmente se ha motivi
+constata un’infrazione alla legge federale.79
 
-di credere che il titolare del numero lo utilizza a scopo o in modo illecito o ne ha
-chiesto l’attribuzione per impedirne l’attribuzione ad altri interessati.
-44
-45
-46
-47
-48
+75
+76
+77
+78
+79
 
-18
+20
 
 Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691).
 Nuovo testo giusta il n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005
@@ -1233,9 +1414,13 @@ Nuovo testo giusta il n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 200
 
 Elementi d’indirizzo
 
-Art. 24h49
-
 784.104
+
+2 L’Ufficio federale può revocare un numero attribuito individualmente se ha motivi
+
+di credere che il titolare del numero lo utilizza a scopo o in modo illecito o ne ha
+chiesto l’attribuzione per impedirne l’attribuzione ad altri interessati.
+Art. 24h80
 
 Bloccaggio da parte dei fornitori di servizi di telecomunicazioni
 
@@ -1248,7 +1433,7 @@ riparabile. Essi ne informano immediatamente l’Ufficio federale, motivando il 
 2 I fornitori di servizi di telecomunicazione possono parimenti bloccare l’accesso ai
 
 numeri internazionali composti automaticamente per il tramite di PC-dialer o webdialer. Essi devono verificare almeno ogni 30 giorni se il bloccaggio è ancora giustificato.
-Art. 24i50
+Art. 24i81
 
 Riattribuzione
 
@@ -1263,7 +1448,7 @@ Condizioni per l’attribuzione
 1 L’Ufficio federale può attribuire un numero breve per uno dei servizi menzionati
 
 negli articoli 28–31b, a condizione che il relativo servizio sia disponibile in qualsiasi
-momento in tutta la Svizzera e nelle tre lingue ufficiali.51
+momento in tutta la Svizzera e nelle tre lingue ufficiali.82
 2 Più fornitori di servizi devono utilizzare lo stesso numero breve se intendono
 
 offrire un servizio analogo.
@@ -1273,30 +1458,29 @@ può concedere eccezioni se l’obbligo di fornire il servizio in ogni
 momento in tutta la Svizzera oppure l’obbligo di utilizzare lo stesso numero breve
 costituiscono casi di rigore eccessivo.
 4 L’Ufficio federale può prevedere un termine per la messa in servizio dei numeri
-brevi attribuiti. Il termine è fissato nella decisione d’attribuzione.52
+brevi attribuiti. Il termine è fissato nella decisione d’attribuzione.83
 
-Art. 26
-
-Formato ed esigenze tecniche
-
-I numeri brevi constano di norma di tre cifre, di cui la prima è la cifra 1 (formato=1xx). L’Ufficio federale può aggiungere una o due cifre supplementari.
-
-49
-50
-51
-52
+80
+81
+82
+83
 
 Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691).
 Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691).
 Nuovo testo giusta il n. I dell’O del 19 gen. 2005 (RU 2005 691).
 Introdotto dal n. I dell’O del 19 feb. 2003 (RU 2003 397).
 
-19
+21
 
 784.104
-Art. 2753
+Art. 26
 
 Telecomunicazioni
+
+Formato ed esigenze tecniche
+
+I numeri brevi constano di norma di tre cifre, di cui la prima è la cifra 1 (formato=1xx). L’Ufficio federale può aggiungere una o due cifre supplementari.
+Art. 2784
 
 Capacità di comunicazione e messa a disposizione dei clienti
 
@@ -1313,7 +1497,7 @@ Servizi d’emergenza
 
 1 I seguenti numeri brevi sono a disposizione dei servizi d’emergenza; devono essere
 
-gestiti da organizzazioni riconosciute dalle autorità competenti54:
+gestiti da organizzazioni riconosciute dalle autorità competenti85:
 a.
 
 112: servizio d’emergenza europeo;
@@ -1334,11 +1518,11 @@ e.
 
 144: pronto soccorso autoambulanze;
 
-f.55 147: assistenza telefonica per bambini e giovani.
+f.86 147: assistenza telefonica per bambini e giovani.
 2 Per l’attribuzione e la gestione di questi numeri brevi non viene riscossa alcuna
 
 tassa amministrativa.
-Art. 2956
+Art. 2987
 
 Servizi di salvataggio e di soccorso stradale
 
@@ -1357,17 +1541,13 @@ tità di chiamate nell’ambito del servizio che intende fornire ammonta almeno 
 milione all’anno.
 3 Se tale limite non è raggiunto nel corso di due anni civili consecutivi, il numero
 breve è revocato.
-4 In via eccezionale e a condizione che il servizio previsto sia di utilità particolare
 
-per la sicurezza pubblica, l’Ufficio federale può accettare una quantità inferiore di
-chiamate.
+84
+85
+86
+87
 
-53
-54
-55
-56
-
-20
+22
 
 Nuovo testo giusta il n. I dell’O del 19 feb. 2003 (RU 2003 397).
 Nuovo testo giusta il n. I dell’O del 5 apr. 2000 (RU 2000 1093).
@@ -1378,22 +1558,31 @@ Elementi d’indirizzo
 
 784.104
 
-Art. 3157
-Art. 31a58
+4 In via eccezionale e a condizione che il servizio previsto sia di utilità particolare
+
+per la sicurezza pubblica, l’Ufficio federale può accettare una quantità inferiore di
+chiamate.
+Art. 3188
+Art. 31a89
 
 Servizi d’informazione sugli elenchi
 
 1 L’Ufficio federale può attribuire un numero breve a chiunque intende fornire ser-
 
 vizi d’informazione sugli elenchi svizzeri degli abbonati al servizio telefonico pubblico.
+1bis Il numero attribuito può essere utilizzato per la messa a disposizione di servizi
+d’informazione basati sui servizi a valore aggiunto (servizi connessi). L’Ufficio
+federale determina i servizi connessi autorizzati.90
 2 Presentando la domanda, il fornitore deve dimostrare in modo credibile che la
 quantità di chiamate nell’ambito del servizio che intende fornire ammonterà almeno
 a tre milioni l’anno.
 3 Se tale limite non è raggiunto nel corso di due anni civili consecutivi, il numero
-breve può essere revocato.59
+breve può essere revocato.91
+3bis Il prezzo deve essere indicato al cliente prima dell’utilizzo del servizio connesso.
+L’Ufficio federale può prevedere eccezioni.92
 4 L’Ufficio federale emana le necessarie prescrizioni tecniche e amministrative.
 
-Art. 31b60
+Art. 31b93
 
 Numeri brevi per i servizi armonizzati a livello europeo
 
@@ -1411,41 +1600,40 @@ livello europeo possono derogare dal formato previsto dall’articolo 26.
 
 federale può emanare condizioni d’utilizzazione per i numeri brevi
 utilizzati per fornire servizi armonizzati a livello europeo.
+
+88
+89
+90
+91
+92
+93
+
+Abrogato dal n. I dell’O del 5 dic. 2003 (RU 2003 4775).
+Introdotto dal n. I dell’O del 31 ott. 2001 (RU 2001 2726).
+Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+Nuovo testo giusta il n. I dell’O del 19 feb. 2003 (RU 2003 397).
+Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691).
+
+23
+
+784.104
 Art. 32
+
+Telecomunicazioni
 
 Impiego di numeri brevi senza attribuzione formale
 
 1 L’Ufficio federale stabilisce i numeri brevi che tutti i fornitori del servizio telefoni-
 
-co pubblico possono o devono utilizzare senza attribuzione formale.61
-2 e 3 ...62
+co pubblico possono o devono utilizzare senza attribuzione formale.94
+2 e 3 ...95
 4 Per la gestione dei numeri brevi utilizzati senza attribuzione formale non vengono
 
 riscosse tasse.
-5 L’Ufficio federale emana le prescrizioni tecniche e amministrative necessarie.63
+5 L’Ufficio federale emana le prescrizioni tecniche e amministrative necessarie.96
 
-57
-58
-59
-60
-61
-62
-63
-
-Abrogato dal n. I dell’O del 5 dic. 2003 (RU 2003 4775).
-Introdotto dal n. I dell’O del 31 ott. 2001 (RU 2001 2726).
-Nuovo testo giusta il n. I dell’O del 19 feb. 2003 (RU 2003 397).
-Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691).
-Nuovo testo giusta il n. I dell’O del 19 feb. 2003 (RU 2003 397).
-Abrogati dal n. I dell’O del 19 feb. 2003 (RU 2003 397).
-Nuovo testo giusta il n. I dell’O del 19 feb. 2003 (RU 2003 397).
-
-21
-
-784.104
 Art. 33
-
-Telecomunicazioni
 
 Libera scelta dei fornitori per le comunicazioni nazionali
 e internazionali
@@ -1459,14 +1647,14 @@ Obbligo d’informare
 1 I titolari di numeri brevi, eccetto i titolari di numeri brevi per l’identificazione del
 
 fornitore (codici di selezione), devono comunicare all’Ufficio federale, per la fine di
-ogni anno civile, il numero annuo di chiamate ricevute.64
+ogni anno civile, il numero annuo di chiamate ricevute.97
 2 L’Ufficio federale può esigere dal fornitore di servizi di telecomunicazione, grazie
 
 al cui supporto il titolare di un numero breve offre il proprio servizio, di certificare la
 quantità annua di chiamate ricevute.
 
 Capitolo 3:
-Elementi d’indirizzo del piano di numerazione X.12165 (DNIC)
+Elementi d’indirizzo del piano di numerazione X.12198 (DNIC)
 Art. 35
 
 Attribuzione
@@ -1476,6 +1664,14 @@ Attribuzione
 servizio di trasmissione dati a commutazione di pacchetto, nazionale o regionale,
 collegato con i corrispondenti servizi internazionali corrispondenti secondo la raccomandazione X.75 dell’UIT-T2.
 2 La richiesta deve contenere le seguenti indicazioni:
+
+94
+95
+96
+97
+98
+
+24
 
 a.
 
@@ -1489,7 +1685,18 @@ c.
 
 la quantità di abbonati effettivi e pianificati;
 
+Nuovo testo giusta il n. I dell’O del 19 feb. 2003 (RU 2003 397).
+Abrogati dal n. I dell’O del 19 feb. 2003 (RU 2003 397).
+Nuovo testo giusta il n. I dell’O del 19 feb. 2003 (RU 2003 397).
+Nuovo testo giusta il n. I dell’O del 19 feb. 2003 (RU 2003 397).
+Raccomandazione dell’UIT-T, che può essere ottenuta presso l’Unione internazionale
+delle telecomunicazioni, Place des Nations, 1211 Ginevra 20.
+
+Elementi d’indirizzo
+
 d.
+
+784.104
 
 i diversi servizi offerti.
 
@@ -1502,24 +1709,8 @@ momento in cui il 75 per cento dei DNIC attribuiti alla Svizzera è occupato.
 5 L’Ufficio federale esamina le domande di attribuzione di un decimo di DNIC
 
 nell’ordine cronologico di inoltro all’Ufficio e fintanto che vi sono DNIC attribuiti
-alla Svizzera.66
-
-64
-65
-66
-
-22
-
-Nuovo testo giusta il n. I dell’O del 19 feb. 2003 (RU 2003 397).
-Raccomandazione dell’UIT-T, che può essere ottenuta presso l’Unione internazionale
-delle telecomunicazioni, Place des Nations, 1211 Ginevra 20.
-Nuovo testo giusta il n. I dell’O del 5 apr. 2000 (RU 2000 1093).
-
-Elementi d’indirizzo
-
+alla Svizzera.99
 Art. 36
-
-784.104
 
 Riattribuzione
 
@@ -1562,6 +1753,15 @@ che questo nome non sia stato attribuito a nessun altro utente in Svizzera.
 
 DIT svizzero.
 4 Se intende esercitare un first level DSA, è tenuto a:
+99
+
+Nuovo testo giusta il n. I dell’O del 5 apr. 2000 (RU 2000 1093).
+
+25
+
+784.104
+
+Telecomunicazioni
 
 a.
 
@@ -1582,22 +1782,17 @@ d.
 fare in modo che si possa accedere in ogni momento in modo online ai dati
 relativi agli indirizzi aggiornati dei gestori di second level DSA.
 
-23
-
-784.104
 Art. 40
-
-Telecomunicazioni
 
 Attribuzione di indirizzi NSAP
 
 1 L’Ufficio federale può attribuire al richiedente un indirizzo NSAP nel formato
 
 ISO-DCC o nel formato ISP-ICD così come definiti nella raccomandazione UIT-T
-X.21367 ¦ norma ISO/IEC 834868.
+X.213100 ¦ norma ISO/IEC 8348101.
 2 L’attribuzione degli indirizzi NSAP nel formato ISO-DCC si basa sulla norma
 
-svizzera SN 074 02069.
+svizzera SN 074 020102.
 3 L’attribuzione degli indirizzi NSAP nel formato ISO-ICD si basa sulle prescrizioni
 
 tecniche e amministrative dell’Ufficio federale.
@@ -1615,28 +1810,16 @@ di indirizzi.
 3 Può comunicare unicamente con sistemi i cui indirizzi NSAP sono stati attribuiti
 
 secondo le prescrizioni all’interno della gerarchia di indirizzi NSAP descritta nella
-raccomandazione X.21370 dell’UIT-T norma ISO/IEC 834871, allegato A.72
-Art. 42
+raccomandazione X.213103 dell’UIT-T norma ISO/IEC 8348104, allegato A.105
 
-Attribuzione di un ICD
+100
+101
+102
+103
+104
+105
 
-1 Chiunque intende utilizzare un codice ICD secondo la norma ISO/IEC 652373 deve
-
-inoltrare una domanda all’Ufficio federale.74
-2 Se la domanda adempie le condizioni richieste, l’Ufficio federale la trasmette
-
-all’organismo internazionale competente per l’attribuzione.
-
-67
-68
-69
-70
-71
-72
-73
-74
-
-24
+26
 
 Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra 20.
 Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione internazionale di normalizzazione, rue de Varembé 1, 1211 Ginevra 20.
@@ -1646,15 +1829,22 @@ Questa raccomandazione può essere ottenuta presso l’Unione internazionale del
 Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione internazionale di normazione, 1, rue de Varembé, 1211 Ginevra 20.
 Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999
 (RU 1999 378).
-Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione internazionale di normazione, 1, rue de Varembé, 1211 Ginevra 20.
-Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999
-(RU 1999 378).
 
 Elementi d’indirizzo
 
-Art. 43
+Art. 42
 
 784.104
+
+Attribuzione di un ICD
+
+1 Chiunque intende utilizzare un codice ICD secondo la norma ISO/IEC 6523106
+
+deve inoltrare una domanda all’Ufficio federale.107
+2 Se la domanda adempie le condizioni richieste, l’Ufficio federale la trasmette
+
+all’organismo internazionale competente per l’attribuzione.
+Art. 43
 
 Attribuzione di un object identifier
 
@@ -1667,25 +1857,57 @@ esso è utilizzato conformemente alle norme internazionali;
 
 b.
 
-al richiedente non è già stato attribuito un altro object identifier svizzero delle stesso tipo.75
+al richiedente non è già stato attribuito un altro object identifier svizzero delle stesso tipo.108
 
 2 Definisce la struttura degli object identifier che dipendono dai nodi attribuiti alla
 
-Svizzera.76
-3 L’attribuzione degli object identifier si basa sulla raccomandazione UIT-T X.68077
+Svizzera.109
+3 L’attribuzione
 
-e sulla norma ISO/CEI 882478 nonché sulle prescrizioni dell’Ufficio federale.79
+degli object identifier si basa sulla raccomandazione UIT-T
+X.680110 e sulla norma ISO/CEI 8824111 nonché sulle prescrizioni dell’Ufficio
+federale.112
+
 Art. 44
 
 Attribuzione di un IIN
 
-1 Chiunque intende utilizzare un codice IIN secondo la raccomandazione E.11880
+1 Chiunque intende utilizzare un codice IIN secondo la raccomandazione E.118113
 
-dell’UIT-T deve inoltrare una domanda all’Ufficio federale.81
+dell’UIT-T deve inoltrare una domanda all’Ufficio federale.114
 2 Se la domanda adempie le condizioni richieste, l’Ufficio federale la trasmette
 
 all’organismo internazionale competente per l’attribuzione.
-Art. 4582
+
+106
+107
+108
+109
+110
+111
+112
+113
+114
+
+Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione internazionale di normazione, 1, rue de Varembé, 1211 Ginevra 20.
+Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999
+(RU 1999 378).
+Nuovo testo giusta il n. I dell’O del 31 ott. 2001 (RU 2001 2726).
+Nuovo testo giusta il n. I dell’O del 31 ott. 2001 (RU 2001 2726).
+Questa raccomandazione è ottenibile presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra 20.
+Questa norma è ottenibile presso il Segretariato dell’Organizzazione internazionale di
+normalizzazione, 1, Rue de Varembé, 1211 Ginevra 20.
+Nuovo testo giusta il n. I dell’O del 19 gen. 2005 (RU 2005 691).
+Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra 20.
+Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999
+(RU 1999 378).
+
+27
+
+784.104
+Art. 45115
+
+Telecomunicazioni
 
 Attribuzione di un ISPC
 
@@ -1696,44 +1918,13 @@ internazionali equivalenti.
 1bis Esso può attribuire un ISPC a un gestore di una rete privata di radiocomunica-
 
 zione GSM-R, se questi non fornisce servizi di telecomunicazione internazionali
-pubblici.83
+pubblici.116
 2 L’Ufficio federale esamina le domande d’attribuzione di ISPC in base alla succes-
 
 sione in cui sono state ricevute e fintanto che vi sono ISPC attribuiti alla Svizzera.
-3 L’attribuzione avviene conformemente alla raccomandazione Q.70884 dell’UIT-T.
+3 L’attribuzione avviene conformemente alla raccomandazione Q.708117 dell’UIT-T.
 
-75
-76
-77
-78
-79
-80
-81
-82
-83
-84
-
-Nuovo testo giusta il n. I dell’O del 31 ott. 2001 (RU 2001 2726).
-Nuovo testo giusta il n. I dell’O del 31 ott. 2001 (RU 2001 2726).
-Questa raccomandazione è ottenibile presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra 20.
-Questa norma è ottenibile presso il Segretariato dell’Organizzazione internazionale di
-normalizzazione, 1, Rue de Varembé, 1211 Ginevra 20.
-Nuovo testo giusta il n. I dell’O del 19 gen. 2005 (RU 2005 691).
-Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra 20.
-Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999
-(RU 1999 378).
-Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999
-(RU 1999 378).
-Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691).
-Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
-telecomunicazioni, Place des Nations, 1211 Ginevra 20.
-
-25
-
-784.104
 Art. 46
-
-Telecomunicazioni
 
 Attribuzione di un NSPC
 
@@ -1743,7 +1934,7 @@ della rete intermedia (NI=11).
 2 Il gestore di un impianto di telecomunicazione gestisce i punti di segnalazione
 
 della propria
-dell’UIT-T85.
+dell’UIT-T118.
 
 rete
 
@@ -1751,7 +1942,7 @@ rete
 
 conformemente
 
-Art. 4786
+Art. 47119
 
 Attribuzione di un MNC
 
@@ -1763,25 +1954,53 @@ Q.705
 
 1 Su richiesta, l’Ufficio federale attribuisce a un fornitore di servizi di telecomuni-
 
-cazione un Mobile Network Code conformemente alla raccomandazione E.21287
+cazione un Mobile Network Code conformemente alla raccomandazione E.212120
 dell’UIT-T.
 2 Esso può attribuire un MNC a un gestore di una rete privata di radiocomunicazione
-GSM-R, se questi non fornisce servizi di telecomunicazione.88
+GSM-R, se questi non fornisce servizi di telecomunicazione.121
 3 Esso esamina le domande d’attribuzione di un MNC in base alla successione in cui
 
-sono state ricevute e fintanto che vi sono MNC attribuiti alla Svizzera.89
-Art. 47a90
+sono state ricevute e fintanto che vi sono MNC attribuiti alla Svizzera.122
+
+115
+116
+117
+118
+119
+120
+121
+122
+
+28
+
+Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999
+(RU 1999 378).
+Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691).
+Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
+telecomunicazioni, Place des Nations, 1211 Ginevra 20.
+Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra 20.
+Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999
+(RU 1999 378).
+Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra 20.
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 4775).
+Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 4775).
+
+Elementi d’indirizzo
+
+Art. 47a123
+
+784.104
 
 Attribuzione di un sedicesimo del codice Interlock CUG
 
 1 Su richiesta, l’Ufficio federale attribuisce a un fornitore di servizi di telecomunica-
 
-zione un sedicesimo del codice Interlock CUG conformemente alla raccomandazione Q.76391 dell’UIT-T.
+zione un sedicesimo del codice Interlock CUG conformemente alla raccomandazione Q.763124 dell’UIT-T.
 2 L’Ufficio federale esamina le domande d’attribuzione di un sedicesimo del codice
 
 Interlock CUG in base alla successione in cui sono state ricevute e fintanto che vi
 sono codici Interlock CUG attribuiti alla Svizzera.
-Art. 47b92
+Art. 47b125
 
 Attribuzione di un T-MNC per le reti di radiocomunicazione
 PMR/PAMR
@@ -1789,36 +2008,7 @@ PMR/PAMR
 1 Su richiesta, l’Ufficio federale attribuisce a un fornitore di servizi di telecomunica-
 
 zione un Tetra Mobile Network Code conformemente alla norma ETS 300 392-1
-dell’ETSI93.
-
-85
-86
-87
-88
-89
-90
-91
-92
-93
-
-26
-
-Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra 20.
-Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999
-(RU 1999 378).
-Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra 20.
-Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 4775).
-Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 4775).
-Introdotto dal n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999 (RU 1999 378).
-Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra 20.
-Introdotto dal n. I dell’O del 31 ott. 2001 (RU 2001 2726).
-Questa norma è ottenibile presso l’Istituto europeo delle norme di telecomunicazione,
-650 route des Lucioles, 06921 Sophia Antipolis, Francia.
-
-Elementi d’indirizzo
-
-784.104
-
+dell’ETSI126.
 2 L’Ufficio
 
 federale esamina le domande d’attribuzione di un T-MNC in base
@@ -1829,14 +2019,14 @@ Art. 48
 Attribuzione di un codice del fabbricante
 
 Su richiesta, l’Ufficio federale attribuisce un codice del fabbricante conformemente
-alla raccomandazione T.35 dell’UIT-T94.
-Art. 4995
+alla raccomandazione T.35 dell’UIT-T127.
+Art. 49128
 
 Attribuzione di un codice di esercente
 
 1 Chiunque intende utilizzare un codice di esercente secondo la raccomandazione
 
-UIT-T M.140096, deve inoltrare una domanda all’Ufficio federale.
+UIT-T M.1400129, deve inoltrare una domanda all’Ufficio federale.
 2 Se la domanda adempie le condizioni richieste, l’Ufficio federale la trasmette
 
 all’organismo internazionale competente per l’attribuzione.
@@ -1846,7 +2036,30 @@ Riattribuzione
 
 Ogni parametro di comunicazione attribuito può essere riattribuito immediatamente
 dall’Ufficio federale a un altro titolare con l’accordo del titolare attuale.
+
+123
+124
+125
+126
+127
+128
+129
+
+Introdotto dal n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999 (RU 1999 378).
+Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra 20.
+Introdotto dal n. I dell’O del 31 ott. 2001 (RU 2001 2726).
+Questa norma è ottenibile presso l’Istituto europeo delle norme di telecomunicazione,
+650 route des Lucioles, 06921 Sophia Antipolis, Francia.
+Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra 20.
+Nuovo testo giusta il n. I dell’O del 5 apr. 2000 (RU 2000 1093).
+Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra 20.
+
+29
+
+784.104
 Art. 51
+
+Telecomunicazioni
 
 Obbligo di notifica
 
@@ -1867,203 +2080,80 @@ decide quale versione delle norme e delle raccomandazioni internazionali menzion
 2 Può concludere accordi internazionali di natura tecnica o amministrativa che rien-
 
 trano nel campo di applicazione della presente ordinanza.
-
-94
-95
-96
-
-Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra 20.
-Nuovo testo giusta il n. I dell’O del 5 apr. 2000 (RU 2000 1093).
-Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra 20.
-
-27
-
-784.104
-
-Telecomunicazioni
-
-3 Per tenere conto dell’utilizzo di nuovi elementi d’indirizzo, il Dipartimento fede-
-
-rale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni propone al Consiglio federale una modifica della presente ordinanza.97
+3 ...130
 
 Sezione 2: Disposizioni transitorie
-Art. 53
-
-Indicativi e serie di numeri
-
-1 Entro il 31 dicembre 1998, l’Azienda delle telecomunicazioni della Confedera-
-
-zione mette fuori servizio gli indicativi interurbani 040, 047, 085 e 048, ad eccezione
-dei numeri 048 50x xxxx.98
-2 ...99
-3 Entro il 31 dicembre 2000, l’azienda delle telecomunicazioni della Confederazione
-
-mette fuori servizio gli indicativi interurbani 020, 046, 049, 050, 059 e 077.100
-4bis Entro il 30 settembre 1999, l’Azienda delle telecomunicazioni della Confederazione mette fuori servizio il numero 0790 per l’accesso al COMBOX.101
-4 Entro il 31 dicembre 2000, l’azienda delle telecomunicazioni della Confederazione
-
-mette fuori servizio i numeri 077 5555, 079 5555 e 089 5555.
-5 Dopo che gli indicativi menzionati nei capoversi 1 e 3 sono messi fuori servizio,
-
-l’Ufficio federale può riattribuirli immediatamente insieme alle corrispondenti serie
-di numeri.102
+Art. 53131
 Art. 54
 
 Numeri brevi
 
-1 Entro il 31 dicembre 1999, l’azienda delle telecomunicazioni della Confederazione
+1 a 5 ...132
+6 Entro il 31 dicembre 2006, i fornitori di servizi di telecomunicazione mettono fuori
 
-mette fuori servizio il numero 110.
-2 Entro il 31 dicembre 2000, l’azienda delle telecomunicazioni della Confederazione
+servizio il numero 111 e i numeri 115x.133
+6bis Entro il 30 settembre 2007 i fornitori di servizi di telecomunicazione devono
+cessare l’esercizio dei numeri 1141 e 1144. Informano chi chiama questi numeri
+della loro messa fuori servizio, ma non possono indicare numeri sostitutivi determinati.134
+6ter Entro il 30 giugno 2008 i fornitori di servizi di telecomunicazione devono ces-
 
-mette fuori servizio il numero 150.
-3 L’azienda delle telecomunicazioni della Confederazione può continuare a utilizzare
+sare l’esercizio del numero 175.135
+7 I numeri 1600, 161, 162 e 164 possono rimanere in funzione fintanto che i titolari
 
-i numeri 151, 155, 156 e 157 per TeleVote, il numero verde e le prestazioni del
-Telechiosco fino al 31 dicembre 2000.
-4 I fornitori di servizi di radiochiamata possono ancora utilizzare il numero 152 fino
+non rinunciano all’esercizio. Fino a quel momento, devono essere utilizzati con130
+131
+132
+133
+134
+135
 
-al 31 dicembre 1999.
-5 Entro il 31 dicembre 1998 l’esercizio del numero 144 deve essere adattato alle
+30
 
-condizioni di attribuzione dei numeri valide per i servizi d’emergenza, in particolare
-
-97
-
-Nuovo testo giusta il n. I dell’O del 19 dic. 2001, in vigore dal 1° apr. 2002
-(RU 2002 273).
-98
-Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 378).
-99
-Abrogato dal n. I dell’O del 5 apr. 2000 (RU 2000 1093).
-100 Nuovo testo giusta il n. I dell’O del 5 apr. 2000 (RU 2000 1093).
-101 Introdotto dal n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999 (RU 1999 378).
-102 Nuovo testo giusta il n. I dell’O del 5 apr. 2000 (RU 2000 1093).
-
-28
+Abrogato dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+Abrogato dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+Abrogati dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+Nuovo testo giusta il n. I dell’O del 31 ott. 2001 (RU 2001 2726).
+Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
 
 Elementi d’indirizzo
 
 784.104
 
-per quanto riguarda la disponibilità nazionale delle prestazioni; in caso contrario
-questo numero è messo fuori servizio.
-6 Entro il 31 dicembre 2006, i fornitori di servizi di telecomunicazione mettono fuori
-
-servizio il numero 111 e i numeri 115x.103
-7 I numeri 1600, 161, 162 e 164 possono rimanere in funzione fintanto che i titolari
-
-non rinunciano all’esercizio. Fino a quel momento, devono essere utilizzati conformemente alla decisione di attribuzione. Se in un anno civile non è raggiunto il
-numero di 500 000 chiamate, il numero in questione è messo fuori servizio definitivamente entro il termine di un anno. Non è consentito rilevare i numeri né assegnarli ad altri titolari.104
-Art. 54a105
-
-Numeri individuali
-
-1 Le serie di numeri attribuite ai fornitori di servizi di telecomunicazione nei settori
-
-di numeri determinati conformemente all’articolo 24b capoverso 2, sono considerati
-revocati al momento dell’entrata in vigore dell’attribuzione di numeri individuali e
-ritornano, senza alcun indennizzo, all’Ufficio federale.
-2 I numeri utilizzati al momento dell’entrata in vigore dell’attribuzione di numeri
-
-individuali giusta l’articolo 24b sono considerati attribuiti agli utenti finali che li
-utilizzano al momento dell’entrata in vigore.
-3 I gruppi di numeri particolari definiti per l’attribuzione di numeri individuali non
-
-possono essere attribuiti conformemente all’articolo 19.
-Art. 55106
-
-Parametri di comunicazione
-
-I parametri di comunicazione attribuiti prima dell’entrata in vigore della presente
-ordinanza possono essere utilizzati dagli attuali titolari fino alla scadenza prevista
-alle condizioni valevoli al momento dell’attribuzione. Se non sono state fissate né
-scadenze né condizioni, tali parametri possono ancora essere utilizzati fino al
-31 dicembre 2002. Su richiesta, possono in seguito nuovamente essere attribuiti per
-una durata indeterminata.
-Art. 56
-
-DNIC
-
-I DNIC interi attribuiti prima dell’entrata in vigore della presente ordinanza possono
-essere utilizzati ancora per cinque anni.
-
-103
-104
-
-Nuovo testo giusta il n. I dell’O del 31 ott. 2001 (RU 2001 2726).
-Introdotto dal n. I dell’O del 31 ott. 2001 (RU 2001 2726). Nuovo testo giusta il n. I
-dell’O del 5 dic. 2003 (RU 2003 4775).
-105 Introdotto dal n. I dell’O del 5 apr. 2000, in vigore dal 1° set. 2001 (RU 2000 1093).
-L’Ufficio federale può modificare la data d’entrata in vigore in caso di ritardi giustificati
-nell’adattamento dell’infrastruttura della rete.
-106 Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999
-(RU 1999 378).
-
-29
-
-784.104
-Art. 56a107
-
-Telecomunicazioni
-
-Gestione e attribuzione di nomi di dominio
-
-1 Il gestore del registro sottopone per approvazione all’Ufficio federale un progetto
-
-di servizio per la composizione delle controversie ai sensi dell’articolo 14g entro sei
-mesi dalla data di entrata in vigore degli articoli 14 e seguenti. Il servizio deve essere
-operativo entro dodici mesi a decorrere da questa stessa data. In casi motivati,
-l’Ufficio federale può accordare una proroga di questi termini.
-2 Le condizioni generali dell’offerta di servizi del gestore del registro in vigore il
-
-1° aprile 2002 sono valide senza approvazione preliminare conformemente all’articolo 14c capoverso 1. Vanno sottoposte all’Ufficio federale per approvazione ulteriore.
-3 I prezzi dei servizi del gestore del registro che sono oggetto di un accordo concluso
-
-tra il gestore del registro e il Sorvegliante dei prezzi non devono essere approvati
-dall’Ufficio federale. Essi necessitano dell’approvazione dell’Ufficio federale ai
-sensi dell’articolo 14c capoverso 2 alla scadenza dell’accordo. Gli altri prezzi praticati dal gestore del registro dal 1° aprile 2002 sono validi senza approvazione
-preliminare conformemente all’articolo 14c capoverso 2. Essi vanno sottoposti
-all’Ufficio federale per approvazione ulteriore.
-Art. 56b108
-
-Indirizzo di corrispondenza in Svizzera
-
-I titolari degli elementi di indirizzo residenti o con sede all’estero al momento
-dell’entrata in vigore della modifica del 19 gennaio 2005109 della presente ordinanza
-sono tenuti a comunicare entro tre mesi un indirizzo postale in Svizzera ai sensi
-dell’articolo 4 capoverso 4. In caso di inottemperanza, l’Ufficio federale può revocare gli elementi d’indirizzo.
-Art. 56c110
-
-Autorizzazione per i servizi SMS e MMS
-
-I fornitori di servizi di telecomunicazione che, al momento dell’entrata in vigore
-della modifica del 19 gennaio 2005111 della presente ordinanza mettono a disposizione numeri brevi per servizi SMS e MMS devono inoltrare entro un termine di tre
-mesi una domanda d’autorizzazione per la gestione e l’attribuzione di questi numeri
-ai sensi dell’articolo 15c capoverso 1.
+formemente alla decisione di attribuzione. Se in un anno civile non è raggiunto il
+numero di 500 000 chiamate, il numero in questione è messo fuori servizio definitivamente entro il termine di un anno. Non è consentito rilevare i numeri né assegnarli ad altri titolari.136
+Art. 54a137
+Art. 55 e 56138
+Art. 56a139
+Art. 56b e 56c 140
 
 Sezione 3: Entrata in vigore
 Art. 57
 La presente ordinanza entra in vigore il 1° gennaio 1998.
 
-107
-108
-109
-110
-111
+136
+137
+138
+139
+140
 
-30
+Introdotto dal n. I dell’O del 31 ott. 2001 (RU 2001 2726). Nuovo testo giusta il n. I
+dell’O del 5 dic. 2003 (RU 2003 4775).
+Introdotto dal n. I dell’O del 5 apr. 2000 (RU 2000 1093). Abrogato dal n. I
+dell’O del 9 mar. 2007 (RU 2007 1039).
+Abrogati dal n. I dell’O del 9 mar. 2007 (RU 2007 1039).
+Introdotto dal n. I dell’O del 19 dic. 2001 (RU 2002 273). Abrogato dal n. I dell’O
+del 9 mar. 2007 (RU 2007 1039).
+Introdotti dal n. I dell’O del 19 gen. 2005 (RU 2005 691). Abrogati dal n. I dell’O
+del 9 mar. 2007 (RU 2007 1039).
 
-Introdotto dal n. I dell’O del 19 dic. 2001, in vigore dal 1° apr. 2002 (RU 2002 273).
-Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691).
-In vigore dal 1° feb. 2005.
-Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691).
-In vigore dal 1° feb. 2005.
-
-Elementi d’indirizzo
+31
 
 784.104
-Allegato112
+
+Telecomunicazioni
+
+Allegato141
 (art. 1)
 
 Termini e abbreviazioni
@@ -2101,16 +2191,16 @@ norme di telecomunicazione;
 fuori servizio: nell’ambito dei numeri attribuiti individualmente, quest’espressione
 significa che il numero non è attivo nella rete svizzera di telecomunicazione;
 gestore del registro: organo incaricato di garantire la gestione del servizio del sistema di nomi di dominio e di allestire l’infrastruttura, l’organizzazione, l’amministrazione e la gestione di domini «.ch»;
-112
+141
+
+32
 
 Nuovo testo giusta il n. II delle O del 19 feb. 2003 (RU 2003 397). Aggiornato dal n. II
 dell’O del 5 dic. 2003 (RU 2003 4775) e dell’O del 19 gen. 2005 (RU 2005 691).
 
-31
+Elementi d’indirizzo
 
 784.104
-
-Telecomunicazioni
 
 GSM-R (Global System for Mobile Communication Railway): sistema di radiocomunicazione mobile privato basato sulla norma GSM, utilizzato dalle imprese ferroviarie;
 ICD (International Code Designator): il formato dell’indirizzo NSAP per reti OSI
@@ -2141,11 +2231,11 @@ object identifier (identificateur d’objet, Objektbezeichner): il valore numeri
 permette di identificare chiaramente un elemento informativo in un processo comunicativo;
 OSI (Open System Interconnection): complesso di norme e modello per l’interconnessione di sistemi aperti;
 
-32
-
-Elementi d’indirizzo
+33
 
 784.104
+
+Telecomunicazioni
 
 PAMR (Public Access Mobile Radio): sistema radiomobile ad uso collettivo, come
 TETRA (Terrestrial Trunked Radio), che corrisponde a una norma stabilita dall’ETSI;
@@ -2162,15 +2252,9 @@ UIT-T: settore della standardizzazione dell’Unione internazionale delle teleco
 a
 b
 
+34
+
 Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
 telecomunicazioni, Place des Nations, 1211 Ginevra 20.
 Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione
 internazionale di normalizzazione, rue de Varembé 1, 1211 Ginevra 20.
-
-33
-
-784.104
-
-34
-
-Telecomunicazioni
