@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.72"
 title: "Décret concernant le service dentaire scolaire"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/46655/fr"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/46662/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8761"
 format: "pdf"
 ---
@@ -13,325 +13,458 @@ format: "pdf"
 
 Décret
 concernant le service dentaire scolaire
-du 6 décembre 1978
+du 13 décembre 2006
 
-L’Assemblée constituante de la République et Canton du Jura,
-vu l’article 3 des dispositions finales et transitoires de la Constitution
-cantonale1),
-vu l’article 86 de la loi du 9 novembre 1978 sur l’école primaire2),
-vu l’article 89, alinéa 1, de la loi du 9 novembre 1978 sur les écoles
-moyennes3),
+Le Parlement de la République et Canton du Jura,
+vu l'article 25 de la Constitution cantonale1),
+vu les articles 135 à 137 de la loi scolaire du 20 décembre 19902),
+vu l'article 89 de la loi du 9 novembre 1978 sur les écoles moyennes3),
 arrête :
 
-SECTION 1 : Les organes responsables et leurs tâches
-Organes
-responsables
+SECTION 1 : Dispositions générales
+Champ
+d'application
 
-Article premier 1 Les cercles scolaires organisent le service dentaire
-scolaire au profit des enfants soumis à la loi scolaire.4)
-2
+Article premier Le présent décret règle l’organisation et les prestations du
+service dentaire scolaire.
 
-Des mesures prophylactiques au sens de l’article 2, lettres a et e,
-peuvent aussi être appliquées par I’Etat sur ordonnance du
-Gouvernement.
-Tâches
+Terminologie
 
-Art. 2 Le service dentaire scolaire comprend :
-a) l’information des élèves et de leurs parents sur la denture et ses
+Art. 2 Les termes désignant des personnes s’appliquent indifféremment aux
+femmes et aux hommes.
+
+Service dentaire
+scolaire
+a) Buts
+
+Art. 3 Le service dentaire scolaire a pour buts de prévenir la détérioration de
+la denture et d'en assurer le traitement à des coûts avantageux.
+
+b) Tâches
+
+Art. 4 1 Le service dentaire scolaire comprend :
+a) l'information des élèves et de leurs parents sur la denture et ses
 détériorations, ainsi que sur les soins de la bouche et des dents;
-b) un examen dentaire, au moins une fois l’an, de chaque enfant d’âge
-scolaire;
+b) l'application de mesures prophylactiques pour la protection de la denture;
 c) la possibilité de traiter les dents malades;
-d) le traitement de la denture anomale, pour autant que l’on puisse
-envisager une amélioration durable; le Gouvernement arrête les
-détails par un règlement;
-e) l’application des mesures prophylactiques contre les détériorations de
-la denture; le Gouvernement peut édicter par voie d’ordonnance les
-dispositions d’exécution nécessaires; des mesures de caractère
-médical ne peuvent être prises que d’entente avec les parents.
+d) le traitement de la denture anomale;
+e) un examen dentaire, au moins une fois par année, de chaque enfant en
+âge scolaire;
+f) l'aide au financement des soins.
 
 1
 
 410.72
 
+2
+
+Le Gouvernement arrête, par voie d'ordonnance, les conditions relatives à
+l'application de mesures prophylactiques et au traitement de la denture
+anomale.
+3
+
+Les mesures de caractère médical ne peuvent être prises qu'avec l'accord
+du représentant légal de l'enfant.
+Bénéficiaires
+
+Art. 5 1 Les prestations du service dentaire scolaire sont destinées aux
+enfants soumis à la loi scolaire2) qui ont qualité de bénéficiaires directs. Leurs
+parents ou les personnes tenues de pourvoir à leur entretien ont qualité de
+bénéficiaires indirects.
+2
+
+L'aide au financement des soins dentaires est destinée aux enfants âgés de
+quatre ans révolus à seize ans révolus. La date des soins est déterminante à
+cet effet.
 SECTION 2 : Organisation
-Autorités
-communales
+Organisation
 
-Art. 3 1 La commission d’école pourvoit à l’installation du service
-dentaire scolaire et en surveille le fonctionnement.
+Art. 6 1 Les cercles scolaires organisent leur service dentaire scolaire.
 2
 
-Les communes peuvent, par règlement, déléguer cette tâche à une
-commission du service dentaire scolaire.
+Sauf disposition réglementaire contraire du cercle scolaire, la commission
+d'école pourvoit à l'installation du service dentaire scolaire et en surveille le
+fonctionnement.
 3
 
-Les communes ayant plusieurs commissions d’école peuvent confier
-cette tâche à une autorité centrale.
-Chef du service
+L'aide au financement des soins dentaires incombe à la commune de
+domicile de l'enfant.
 
-Art. 4 1 L’autorité communale désigne un chef du service dentaire
-scolaire.
-2
+Responsable du
+service dentaire
+scolaire
 
-Dans les communes ayant plusieurs maisons d’école, un chef du
-service dentaire peut être désigné pour chaque bâtiment.
-3
+Art. 7 L'autorité compétente du cercle scolaire désigne une personne
+responsable du service dentaire scolaire chargée de veiller à son bon
+fonctionnement, d'informer les élèves et les parents sur les soins de la bouche
+et des dents et d'organiser l'examen de dépistage.
 
-Le chef du service veille, sous la surveillance de l’autorité communale,
-au bon fonctionnement du service dentaire scolaire ainsi qu’à
-l’information des élèves et des parents sur les soins de la bouche et des
-dents.
-Dentiste scolaire
+Clinique dentaire
+scolaire
+ambulante
 
-Art. 5 1 L’autorité communale désigne un ou plusieurs dentistes
-scolaires, qui doivent être en possession du diplôme fédéral de
-médecine dentaire et de l’autorisation de pratiquer leur profession.
-2
-
-Si les circonstances le permettent, on désignera des dentistes scolaires
-en nombre suffisant pour assurer le traitement dentaire de tous les
-élèves examinés.
-3
-
-Le Département de la Santé et des Affaires sociales5) peut autoriser les
-communes à installer leur propre clinique dentaire.
-
-4
-
-L’Etat peut organiser la mise en service d’une clinique dentaire
-ambulante, au profit des communes ne disposant pas de dentiste
-pouvant assurer le service dentaire.
-Obligations du
-dentiste scolaire
-
-Art. 6 1 Le dentiste scolaire doit coopérer à l’information des élèves et
-des parents (art. 2, lettre a, et art. 12) et examiner les enfants attribués à
-son service.
+Art. 8 L'Etat organise une clinique dentaire scolaire ambulante.
 
 2
 
 410.72
+
+Dentiste de
+confiance
+
+Art. 9 1 Sur proposition de la commission cantonale de santé scolaire, le
+Département de la Santé et des Affaires sociales nomme un ou plusieurs
+dentistes de confiance qui ont pour tâches :
+a) d'examiner les propositions et les plans de traitement établis par les
+dentistes;
+b) de surveiller les progrès du traitement et de décider l'arrêt de l'aide au
+financement des soins dentaires lorsqu'une amélioration ne peut plus être
+espérée;
+c) de veiller à une application uniforme de la législation sur l'ensemble du
+Canton en matière de traitements orthodontiques et de traitements
+coûteux.
 2
 
-A la demande des parents ou des tuteurs, il soigne les enfants qu’il a
-examinés et dont la denture doit être soumise à un traitement. Le
-traitement ne peut être refusé que pour des raisons impérieuses,
-inhérentes à l’enfant même (par exemple conduite récalcitrante ou
-raisons médicales).
-3
+Les dentistes de confiance sont rémunérés par l'Etat. Le montant de la
+rémunération est fixé par le Gouvernement.
+Service de
+l'enseignement
 
-Le dentiste qui traite un enfant dans sa clinique privée établit sa note
-d’honoraires selon le tarif établi par le Gouvernement (art. 20).
-Corps
-enseignant
-
-Art. 7 A tous les degrés d’études, on enseignera les soins à donner à la
-bouche et aux dents.
-
-Inspecteurs
-
-Art. 8 Les inspecteurs veillent à ce que les autorités communales et le
-corps enseignant se conforment à leurs obligations.
+Art. 10 Le Service de l'enseignement veille à ce que les autorités
+communales et le corps enseignant se conforment à leurs obligations.
 
 Commission
-cantonale pour le
-service médical
-et dentaire
-scolaire
+cantonale de
+santé scolaire
 
-Art. 9 1 Le Gouvernement institue organe consultatif une commission
-cantonale pour le service médical et dentaire scolaire. Cette commission,
-composée de cinq à sept membres, est subordonnée au Département de
-la Santé et des Affaires sociales. Ce dernier, de même que le
-Département de I’Education, sont représentés dans la commission.4)
+Art. 11 1 Le Gouvernement institue une commission cantonale de santé
+scolaire et définit ses attributions.
 2
 
-Cette commission préavise les affaires que lui soumettent les services
-compétents.
+La commission est rattachée au Département de la Santé et des Affaires
+sociales. Elle se compose de sept à neuf membres nommés par le
+Gouvernement pour une période de quatre ans, représentant les milieux
+intéressés. Le Service de l'enseignement, le Service de la santé et le Service
+de l'action sociale disposent chacun d'un représentant.
 3
 
-Elle est aussi compétente pour examiner d’autres questions dans ce
-domaine et pour faire des propositions aux services compétents.
+Elle préavise, à l'intention du Gouvernement, les questions concernant le
+service de santé scolaire et le service dentaire scolaire; elle peut proposer
+des mesures aux services compétents.
 Département de
 la Santé et des
 Affaires sociales
 
-Art. 104) Le Département de la Santé et des Affaires sociales exerce la
-haute surveillance sur le service dentaire scolaire; il s’assure la
-collaboration du Département de I’Education.
-
-Recours
-
-Art. 11 En application des dispositions de la loi sur les communes6), il
-est possible de recourir contre les décisions prises par les organes
-communaux dans le domaine du service dentaire scolaire.
-SECTION 3 : Examen et traitement
-
-Examen
-
-Art. 12 1 Un examen obligatoire de chaque enfant a lieu, au moins une
-fois par an et par classe, en même temps qu’une information aux
-enfants, selon l’article 2, lettre a.4)
+Art. 12 Le Département de la Santé et des Affaires sociales exerce la haute
+surveillance sur le service dentaire scolaire. Il collabore avec le Département
+de l'Education.
 
 3
 
 410.72
+
+SECTION 3 : Activités
+Mesures de
+prophylaxie
+
+Art. 13 1 Le Service de la santé organise, en collaboration avec le Service de
+l'enseignement, l'information des élèves et des parents sur les risques
+menaçant la santé en matière bucco-dentaire et sur les soins à donner à la
+bouche et aux dents.
 2
 
-Les enfants qui peuvent présenter un certificat, datant de trois mois au
-plus et confirmant que des soins dentaires privés leur ont été donnés,
-sont dispensés de l’examen par le dentiste scolaire.
+Le corps enseignant participe aux mesures de prophylaxie.
 
+3
+
+L'Etat peut faire appel aux infirmières scolaires et à d'autres spécialistes
+pour les mesures de prophylaxie.
+Examen de
+dépistage
+
+Art. 14 1 Une fois par année et par classe a lieu un examen de dépistage
+auquel est soumis chaque enfant.
+2
+
+Les enfants qui présentent un certificat attestant que des soins dentaires
+privés leur ont été donnés durant les six mois précédant l'examen peuvent
+être dispensés de l'examen par la Clinique dentaire scolaire ambulante.
+
+3
+
+L’examen de dépistage est effectué par la Clinique dentaire scolaire
+ambulante, en principe durant les heures de classe.
+
+4
+
+Le résultat de l'examen est consigné dans le carnet de contrôle du service
+dentaire scolaire de l'élève.
 Traitement
+dentaire
 
-Art. 13 1 Le traitement peut se faire soit par le dentiste scolaire, soit par
-un dentiste privé.
+Art. 15 1 Le traitement est effectué, au choix du représentant légal de l'enfant,
+par un dentiste privé ou par la Clinique dentaire scolaire ambulante.
+Demeurent réservées les dispositions relatives à l'aide au financement des
+soins.
 2
 
-Carnet de
-contrôle
-
-II aura lieu autant que possible en dehors des heures de classe.
-
-Art. 14 1 Un carnet de contrôle sera tenu pour chaque élève.
-2
-
-Le Service de la santé5) peut déclarer obligatoire la formule cantonale
-du carnet de contrôle.
-Absences
-
-Art. 15 Les absences occasionnées par le traitement dentaire sont
-réputées excusées.
-SECTION 4 : Dispositions financières
-
-Frais
-d'information et
-d'examen
-
-Art. 16 Les communes, auxquelles incombe le service dentaire scolaire,
-prennent à leur charge les frais d’information et d’examen obligatoire (art.
-2, lettres a et b, art. 12, al. 1).
-
+Le traitement a lieu autant que possible en dehors des heures de classe. Les
+heures manquées à cet effet sont néanmoins réputées excusées.
+SECTION 4 : Aide au financement des soins dentaires
 Frais de
-traitement
+traitement et aide
+au financement
+des soins
 
-Art. 17 1 Les frais de traitement sont à la charge des parents
-conformément au Code civil suisse7) ou imputés sur la fortune de
-l’enfant.
-2
-
-La commune peut prévoir dans un règlement à quelles conditions et
-dans quelle mesure elle entend participer aux frais de traitement.
-3
-
-S’il s’agit d’orphelins indigents ou d’enfants de parents indigents, la
-commune doit garantir les frais de traitement dans la mesure nécessaire
-pour assurer ce traitement.
-4
-
-Sur demande, la commune verse au dentiste les honoraires auxquels il
-a droit pour le traitement (art. 20). Sous réserve des dispositions des
-alinéas 2 et 3 ci-dessus, elle en exige le remboursement conformément à
-l’alinéa 1 ci-dessus.
+Art. 16 1 Les frais de traitement de la denture de l'enfant sont supportés au
+premier chef par les personnes tenues de pourvoir à son entretien
+(dénommées ci-après : "les parents").
 
 4
 
 410.72
 
-Bonification de la
-commune
-
-Art. 18 Les communes municipales ou mixtes rembourseront aux
-communautés scolaires ou aux sections de commune qui sont chargées
-du service dentaire scolaire le montant des dépenses nettes, en tant
-qu’elles sont assujetties à la répartition des charges selon l’article 19.
-
-Répartition des
-charges
-
-Art. 19 1 Les dépenses suivantes pour le service dentaire scolaire sont
-assujetties, en tant que dépenses pour une institution d’oeuvres sociales
-et sous réserve de l’alinéa 3 ci-dessous, à la répartition des charges au
-sens de la loi sur les oeuvres sociales8) : frais d’information et d’examen,
-frais des mesures prophylactiques, participation aux frais de traitement et
-de voyage, bonification à des chefs du service dentaire, carnets de
-contrôle.
 2
 
-A cet effet, elles seront comptabilisées au titre des oeuvres sociales de
-la commune.
+Les parents peuvent bénéficier d'une aide au financement des soins
+dentaires conformément aux dispositions ci-après.
+Subsidiarité,
+complémentarité
+et interdiction de
+la surindemnisation
+
+Art. 17 1 L’aide au financement des soins dentaires est subsidiaire à toutes
+prestations auxquelles ont droit les bénéficiaires, provenant en particulier
+d'assurances sociales ou privées ou fondées sur la responsabilité d'un tiers.
+2
+
+Elle est accordée à titre de complément en cas d'insuffisance des autres
+catégories de prestations.
 3
 
-Si une commune ou une communauté scolaire contribue, non pas
-exclusivement au profit d’orphelins indigents ou d’enfants de parents
-indigents, à plus du cinquième des frais du traitement dentaire, les frais
-du service dentaire scolaire ne sont assujettis que pour une part aux
-dispositions concernant la répartition des charges des oeuvres sociales;
-cette part est fixée par le Gouvernement.
-4
+L'octroi d'une aide au financement des soins dentaires ne peut en aucun
+cas constituer une source de gain pour les bénéficiaires.
+Traitements pris
+en considération
 
-Les frais d’équipement et d’exploitation de la clinique dentaire scolaire
-et les honoraires et autres frais du médecin-dentiste de confiance sont
-portés à la répartition des charges de l'action sociale, conformément à la
-loi concernant la péréquation financière11).9)
-Tarif
-
-Art. 20 1 Le Gouvernement, sur préavis de la Société jurassienne
-d’odontostomatologie, établit un tarif d’honoraires des dentistes qui
-assurent le service dentaire scolaire dans leur propre cabinet.
+Art. 18 1 L'aide au financement des soins peut être accordée pour les soins
+dentaires ordinaires, pour les traitements orthodontiques et pour les frais
+d'hospitalisation indispensables pour prodiguer les soins.
 2
 
-Ce tarif est aussi valable pour le service dentaire ambulant.
+Les frais de traitement orthodontiques, de même que les frais de soins
+ordinaires coûteux, doivent obtenir l'accord préalable du dentiste de
+confiance.
+3
+
+Le Gouvernement arrête le montant au-delà duquel les soins sont
+considérés comme coûteux.
+Fournisseurs de
+soins
+
+Art. 19 1 Peuvent seuls bénéficier d'une aide au financement les soins
+prodigués sur territoire suisse par un dentiste au bénéfice d'une autorisation
+de pratique.
+2
+
+Demeurent réservés les traitements conservateurs d'urgence en cas de
+séjour à l'étranger.
+Conditions de
+revenus et de
+fortune
+
+Art. 20 1 L’aide au financement des soins est octroyée en fonction du revenu
+déterminant des parents.
+2
+
+Le revenu déterminant est calculé sur la base de la taxation définitive de
+l'avant-dernière année fiscale précédant la demande. En cas de modification
+notable de ce dernier durant le traitement dentaire, l'aide au financement des
+soins dentaires peut être adaptée en conséquence.
 
 5
 
 410.72
 
-SECTION 5 : Disposition finale
+3
+
+Le Gouvernement fixe, par voie d'ordonnance, les bases du calcul du revenu
+déterminant et arrête périodiquement le barème social et les déductions
+supplémentaires pour charge d'enfant. Il en va de même de l'imposition à la
+source.
+
+Montant de l'aide
+
+Art. 21 1 L'aide au financement des soins dentaires est allouée selon un
+barème dégressif tenant compte de la situation financière des bénéficiaires.
+Elle couvre au maximum la moitié des frais de traitement à prendre en
+considération.
+2
+
+Lorsque les bénéficiaires se trouvent dans le besoin au sens de l'article 5,
+alinéa 2, de la loi sur l'action sociale4), ils peuvent solliciter une aide matérielle
+pour la part non couverte, conformément à la loi précitée.
+3
+
+Le Gouvernement arrête, par voie d'ordonnance, le barème de l'aide au
+financement des soins dentaires. Il fixe le montant minimum au-dessous
+duquel il n'est pas octroyé d'aide.
+Demande
+
+Art. 22 1 Celui qui entend bénéficier d'une aide au financement des soins
+dentaires présente une demande dans ce sens à sa commune de domicile au
+plus tard dans le délai de trois mois à compter de la facture. Il est tenu de
+fournir des renseignements complets et véridiques sur sa situation et de
+donner la possibilité à l'autorité d'obtenir les informations nécessaires, sous
+peine de refus total ou partiel. Il est également tenu de signaler sans délai à
+l'autorité tout changement dans sa situation pouvant entraîner la réduction ou
+la suppression des prestations.
+2
+
+En cas de traitement orthodontique ou coûteux, il doit obtenir préalablement
+l'accord du dentiste de confiance.
+3
+
+Tarif des soins
+
+Le Gouvernement règle les détails.
+
+Art. 23 1 Les soins dispensés dans le cadre du service dentaire scolaire sont
+pris en compte sur la base d'un tarif établi en fonction d'un système de points.
+2
+
+Le Gouvernement établit la liste des prestations et leur valeur en points. Il
+fixe, par voie d'arrêté, la valeur du point.
+
+3
+
+Demeurent réservés les tarifs applicables aux soins pris en charge par les
+assureurs sociaux ou privés ou par des tiers.
+
+6
+
+410.72
+
+Facturation des
+frais de soins
+
+Art. 24 1 Le dentiste traitant, la Clinique dentaire scolaire ambulante ou
+l'établissement hospitalier adressent leur facture aux parents de l'enfant.
+2
+
+Faute de paiement, et si la poursuite exercée contre les débiteurs demeure
+infructueuse ou paraît d'emblée manifestement vaine, le dentiste, la Clinique
+dentaire scolaire ambulante ou l'établissement hospitalier peuvent faire valoir
+leur dû auprès de la commune du domicile des débiteurs. Cette dernière
+verse le montant des frais admis dans le cadre du service dentaire scolaire,
+sans égard au montant de l'aide au financement des soins dentaires à
+laquelle auraient eu droit les débiteurs.
+3
+
+La commune qui a payé le dentiste traitant, la Clinique dentaire scolaire
+ambulante ou l'établissement hospitalier est subrogée à ceux-ci jusqu'à
+concurrence des montants versés.
+Utilisation
+conforme au but
+
+Art. 25 L'autorité qui verse l'aide au financement des soins s'assure que cette
+dernière est utilisée conformément à son but. Elle vérifie que les frais pris en
+considération ont été payés au fournisseur de soins et, s'il y a lieu, verse les
+prestations dues directement à celui-ci.
+SECTION 5 : Dispositions financières
+
+Frais du service
+dentaire scolaire
+
+Art. 26 1 Les frais découlant de l'activité de la Clinique dentaire scolaire, des
+dentistes de confiance, des infirmières scolaires dans ce cadre et d'autres
+spécialistes sont pris en charge par l'Etat. Ils comprennent les frais du
+matériel d'enseignement et d'information, des carnets dentaires et des
+formules destinées aux dentistes de confiance.
+2
+
+L'aide au financement des soins dentaires est prise en charge par la
+commune de domicile des bénéficiaires.
+3
+
+Les frais de fonctionnement des services dentaires scolaires sont pris en
+charge par les cercles scolaires.
+Répartition des
+dépenses
+
+Art. 27 Les frais découlant de l'activité de la Clinique dentaire scolaire, du
+dentiste de confiance, ainsi que l'aide au financement des soins dentaires
+sont portés à la répartition des dépenses de l'action sociale à raison de la
+moitié à la charge de l'Etat et de la moitié à la charge de l'ensemble des
+communes, conformément à la législation en la matière.
+
+7
+
+410.72
+
+SECTION 6 : Voies de droit et dispositions pénales
+Voies de droit
+
+Art. 28 Les décisions prises en vertu du présent décret sont sujettes à
+opposition et à recours conformément au Code de procédure administrative5).
+
+Dispositions
+pénales
+
+Art. 29 Celui qui aura fait sciemment, oralement ou par écrit, une déclaration
+inexacte ou incomplète en vue d'obtenir ou de faire obtenir à un tiers une aide
+au financement des soins,
+ou qui, au bénéfice d'une telle aide, aura sciemment omis de signaler à
+l'autorité un changement de situation pouvant entraîner la modification de
+l'aide,
+sera puni de l'amende.
+SECTION 7 : Dispositions transitoires et finales
+
+Dispositions
+transitoires
+
+Art. 30 1 Sous réserve de dispositions plus favorables selon le présent
+décret, les traitements orthodontiques et coûteux commencés à l'entrée en
+vigueur du présent décret restent soumis, pour une période de deux ans, à
+l'ancien droit en ce qui concerne l'aide au financement des soins dentaires et
+leur admission à la répartition des dépenses.
+2
+
+Le Gouvernement règle les éventuels problèmes de transition.
+
+Clause
+abrogatoire
+
+Art 31 Le décret du 6 décembre 1978 concernant le service dentaire scolaire
+est abrogé.
+
 Entrée en
 vigueur
 
-Art. 21 Le Gouvernement fixe la date de l’entrée en vigueur10) du
-présent décret.
-Delémont, le 6 décembre 1978
+Art. 32 Le Gouvernement fixe l'entrée en vigueur6) du présent décret.
+Delémont, le 13 décembre 2006
 
-AU NOM DE L’ASSEMBLEE CONSTITUANTE
-DE LA REPUBLIQUE ET CANTON DU JURA
-Le président : François Lachat
-Le secrétaire général : Joseph Boinay
+AU NOM DU PARLEMENT DE LA
+REPUBLIQUE ET CANTON DU JURA
+Le président : Charles Juillard
+Le vice-chancelier : Jean-Claude Montavon
+
+8
+
+410.72
 
 1)
+2)
+3)
+4)
+5)
+6)
 
 RSJU 101
-Loi abrogée par l’art. 164, al. 2, ch. 5, de la loi scolaire du 20décembre 1990, en
-vigueur depuis le 1er août 1991 (RSJU 410.11)
-3)
+RSJU 410.11
 RSJU 412.11
-4)
-Nouvelle teneur selon l’art. 162 de la loi scolaire du 20 décembre 1990, en vigueur
-depuis le 1er août 1991 (RSJU 410.11)
-5)
-Nouvelle dénomination selon le décret d’organisation du Gouvernement et de
-l’administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991
-(RSJU 172.111). II a été tenu compte de cette modification dans tout le présent
-décret
-6)
-RSJU 190.11
-7)
-RS 210
-8)
 RSJU 850.1
-9)
-Introduit par la section 3 du décret du 14 décembre 1994 modifiant la répartition des
-tâches et des charges entre I’Etat et les communes, en vigueur depuis le 1er janvier
-1995. Nouvelle teneur selon l'article 43, alinéa 3, de la loi du 20 octobre 2004
-concernant la péréquation financière (RSJU 651), en vigueur depuis le 1er janvier
-2005
-10) er
-1 janvier 1979
-11)
-RSJU 651
-2)
+RSJU 175.1
+1er avril 2007
 
-6
+9
