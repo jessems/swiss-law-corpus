@@ -1,195 +1,197 @@
 ---
 jurisdiction: "AI"
 number: "817.211"
-title: "Standeskommissionsbeschluss über Entschädigungen und Gebühren zur Verordnung über die Fleischhygiene (VFH)"
+title: "Standeskommissionsbeschluss über Entschädigungen und Gebühren zur Verordnung über die Fleischhygiene"
 lang: "de"
-version: "2004-08-16"
-source: "https://www.lexfind.ch/tolv/187797/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/2183/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/773"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-
-824
-
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 1
+
+817.211
 
 Standeskommissionsbeschluss
 über Entschädigungen und Gebühren zur
-Verordnung über die Fleischhygiene (VFH)
-vom 28. April 19971
+Verordnung über die Fleischhygiene
+vom 20. März 2007
+
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf Art. 12 der Verordnung über die Fleischhygiene vom 24. Februar 1997
-(VFH),2
-beschliesst:
+(VFH),
+
 Art. 1
-Die Entschädigungen werden auf der Basis von Taxpunkten ausgerichtet. Der Taxpunktwert wird durch die Standeskommission festgesetzt.
+Die Entschädigung der vom Veterinäramt mit der Fleischkontrolle beauftragten Tierärzte * erfolgt nach Aufwand (Ziffer 11 und 13) oder pauschal (Ziffer 12).
 Ziffer
-
-Taxpunkte
-
 11
 
-Taxpunktwert3
-Ein Taxpunkt beträgt Fr. 1.—
+Entschädigung nach Zeitaufwand
 
-12
-
-Fleischinspektor und tierärztlicher Fleischkontrolleur4
-
-120 Allgemein
 .1
 
-Zeitaufwand für amtliche Verrichtungen, Kontrollen und administrative
-Arbeiten im Fleischhygienebereich, je Stunde
+Der Stundenansatz für amtliche Verrichtungen, Kontrollen und administrative
+Arbeiten (inkl. Dateneingabe) im Fleischhygienebereich, beinhaltend die Zeit
+der Arbeitsverrichtung am Einsatzort, abrechenbar in Schritten von 0.1 Std. (6
+Min.), beträgt:
+.11 an Werktagen zwischen 07.00 Uhr und 20.00 Uhr, je Stunde
+Fr. 130.-.12 an Werktagen zwischen 20.00 Uhr und 07.00 Uhr
+sowie an Sonn- und Feiertagen, je Stunde
+Fr. 195.-.2
 
-.11 an Werktagen zwischen 07.00 Uhr und 20.00 Uhr
-.12 an Werktagen zwischen 20.00 Uhr und 07.00 Uhr
-sowie an Sonn- und Feiertagen
-.13 Fahr- oder Marschzeit, je Stunde
-.2 Taggelder für Sitzungen, Spesen sowie Reiseentschädigungen
-werden gemäss Standeskommissionsbeschluss betreffend die
-Entschädigung von Behördemitgliedern
-ausgerichtet.
-.3
+Die Ansätze für Administration und den Besuch von Fortbildungskursen, beinhaltend die Zeit am Kursort, abrechenbar in Schritten von 0.1 Std. (6 Min.),
+betragen:
+.21 je Stunde
+Fr. 90.-.22 je Tag höchstens
+Fr. 450.-12
 
-Vergütung der dienstlich begründeten Telefon- und Portoauslagen
+Pauschalentschädigung
 
-1 Mit Revision vom 16. August 2004.
-2 Titel und Ingress abgeändert durch StKB vom 16. August 2004.
-3 Abgeändert durch StKB vom 16. August 2004.
-4 Abgeändert (Ziff 120.2 und 122.22) durch StKB vom 16. August 2004.
+.1
 
-130
-195
-80
+Wegentschädigung ab Wohnort und zurück, beinhaltend die Autospesen
+und die Zeitentschädigung, je km
+Fr. 2.--
+
+.2
+
+Untersuchung und Zeugnis für Krankschlachtungen, pro Zeugnis Fr. 20.-(die allfällige Wegentschädigung übernimmt der Tierhalter)
+
+13
+
+Übrige Bestimmungen zu den Entschädigungen
+
+.1 In den Ansätzen gemäss Ziffer 11 und 12 sind enthalten:
+.11 die Mehrwertsteuer
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Entschädigungen
-für Fleischinspektoren und
-Fleischkontrolleure
+für Fleischkontrolle
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
-824
+817.211
 
 2
 
-121 Kurse
-.1
+.12 eine Entschädigung für die notwendige Aus- und Weiterbildung
+.13 eine Entschädigung für die Bereitstellung und Nutzung des Internets, Telefons
+und anderer notwendiger Bürogeräte
 .2
+
+Sämtliche Sozialversicherungsabgaben gehen zu Lasten der beauftragten
+Person.
+
 .3
 
-je Stunde, ohne Fahrzeit
-je Halbtag höchstens
-je Tag höchstens
+Auslagen für Porto, Verbrauchsmaterial und andere Spesen werden nach
+Vorlage der Belege entschädigt. Nicht entschädigt wird insbesondere der
+Besuch von freiwilligen Informationsveranstaltungen des Veterinäramtes.
 
-90
-200
-400
+.4
 
-Ziffer
+Die obligatorische Fortbildung der beauftragten Tierärzte wird vom Veterinäramt übernommen. Werden die vorgeschriebenen Fortbildungskurse nicht besucht, kann das Veterinäramt die Aufträge entziehen.
 
-Taxpunkte
+.5
 
-122 Fleischhygiene
-.1 Fleischuntersuchung
-.11 Grundtaxe, je Gang einschliesslich Wegentschädigung
-25
-Mit der Grundtaxe werden auch die allgemeine Überwachung
-der Schlacht- und Personalhygiene, die stichprobenweise
-Schlachttieruntersuchung sowie die Überwachung der
-Ausschlachtung und Wägung abgegolten.
-.12 Grossvieh (Rinder über 6 Monate, Pferde), je Tier
-9
-.13 Kleinvieh (Kälber bis 6 Monate, Schweine, Schafe, Ziegen), je Tier
-4
-.14 anderes Schlachtvieh, je Tier
-8
-.15 Zuchtschalen- und anderes Wild, je Tier
-8
-.16 Hausgeflügel, Hauskaninchen, Fische
-nach Zeitaufwand
-.2 Mikrobiologische Fleischuntersuchung
-.21 Materialentnahme und Einsendung (ohne Porto)
-.22 Zweiter Gang und abschliessende Beurteilung
-.3
-
-Entnahme von Proben zur Rückstandsuntersuchung
-
-23
-25
-nach Bestimmung
-des Kantonstierarztes
+Der Standeskommissionsbeschluss über die Entschädigung von Behördenmitgliedern bleibt vorbehalten.
 
 Art. 2
 Gebühren
 
-Die Gebühren werden auf der Basis von fixen Beträgen erhoben.
+Die regulären Gebühren werden auf der Basis von fixen Beträgen erhoben.
 Ziffer
 21
 
-Franken
-Fleischhygiene
+Fleisch- und Schlachttieruntersuchung
 
-211 Fleisch- und Schlachttieruntersuchung
-.0 Grundtaxe, je Gang
-.1 Kleinbetriebe (Normaltaxe)
-.11 Grossvieh (Rinder über 6 Monate, Pferde), je Tier
-.12 Kleinvieh (Kälber bis 6 Monate, Schweine, Schafe, Ziegen), je Tier
-.13 anderes Schlachtvieh, je Tier
-.14 Zuchtschalenwild, je Tier
+.0
+
+Grundtaxe, je Gang
+
+Fr. 20.--
+
+.1 Einzelgebühren
+.11 Rinder ab 6 Wochen und Pferde, je Tier
+.12 Kälber bis 6 Wochen und Schweine, je Tier
+.13 Schafe und Ziegen, je Tier
+.131 mehr als 50 Gitzi oder Lämmer pro Schlachttag, je Tier
+.14 Zuchtschalenwild und anderes Wild, je Tier
+.15 Hausgeflügel und Hauskaninchen, je Tier
+.16 Federwild und Hasen, je Tier
+.17 anderes Schlachtvieh, je Tier
+
+Fr. 12.-Fr. 8.-Fr. 7.-Fr. 5.-Fr. 8.-Fr. -.20
+Fr. -.20
+Fr. 8.--
+
 .2 Spezielle Fleischuntersuchung
-.21 Wild (Trichinenuntersuchung), je Tier
+.21 Trichinellenuntersuchung, pro Probe
+(exkl. Versand- und Laborkosten)
 
-20.—
-9.—
-4.—
-8.—
-8.—
-45.—
+Fr.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+3.--
 
-824
+.3 Übrige Bestimmungen zur Gebührenerhebung
+.31 Wird der Fleischkontrolleur an Werktagen zwischen 20.00 Uhr und 07.00 Uhr,
+an Samstagen nach 12.00 Uhr oder an Sonn- und Feiertagen aufgeboten,
+erfolgt ein Zuschlag zu den fixen Gebühren von Fr. 120.-- pro Stunde;
+ausgenommen sind Krankschlachtungen.
+.32 Wird der Fleischkontrolleur ausserhalb der wöchentlich gemeinsam vereinbarten Schlacht-Programmzeiten aufgeboten, werden die vereinbarten Anlieferund Schlachtzeiten nicht eingehalten oder hat der Fleischkontrolleur übermäs-
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+
+817.211
 
 3
 
-.22 Hausgeflügel, Hauskaninchen, Fische, je Stunde
+sige Wartezeiten zu überbrücken, wird der Aufwand nach Art. 1 verrechnet;
+ausgenommen sind Krankschlachtungen.
+.33 Bei Schlachttieruntersuchungen im Herkunftsbetrieb gemäss Art. 28 der Verordnung des Bundes über das Schlachten und die Fleischkontrolle (VSFK; SR
+817.190) wird der Aufwand nach Art. 1 verrechnet.
+.34 Laborkosten, Spesen, Porti, Leistungen von Dritten, Verbrauchsmaterial und
+andere Auslagen werden gesondert nach belegtem Aufwand in Rechnung gestellt.
+22
 
-130.—
+Plangenehmigung, Betriebsbewilligung, Kontrollen, Untersuchungen und
+Zeugnisse
 
-.3 Schlachttieruntersuchung durch den Fleischkontrolleur, je Stunde
-130.—
-Ziffer
-Franken
-212 Zeugnis, Kontrollen und Untersuchungen, Plangenehmigung
-und Betriebsbewilligung
 .1
 
-Tierfutterzeugnis
+Plangenehmigung und Betriebsbewilligung,
+je Stunde
 
-5.—
-
-.2 Kontrollen und Untersuchungen
-.21 bei Beanstandungen
-.22 besondere Dienstleistungen und Kontrollen, die nicht
-von Amtes wegen durchgeführt worden sind und einen
-Aufwand verursacht haben, der über die übliche
-Kontrolltätigkeit hinausgeht, je Stunde
+.2
 .3
 
-Plangenehmigung, Betriebsbewilligung, je Stunde
+.4
 
-50.— bis 1’000.—
+Fr. 130.--, max. Fr. 1'000.--
 
-130.—
-130.— max. 1000.—
+Inspektionen, Kontrollen sowie andere
+Überprüfungen und Dienstleistungen, je Stunde
 
-Art. 31
-Dieser Beschluss tritt nach Annahme durch die Standeskommission auf den 1. Juni
-1997 in Kraft.
+Fr. 130.--
 
-1 Abgeändert durch StKB vom 16. August 2004.
+Schreibgrundgebühr für Verwarnungen, Ermahnungen
+und andere schriftliche Bescheinigungen (inkl. geringe
+Abklärungen)
+
+Fr.
+
+50.--
+
+Unterzeichnung von Zeugnissen und Beglaubigungen
+
+Fr.
+
+20.--
+
+Art. 3
+Dieser Beschluss tritt nach Annahme durch die Standeskommission am 1. April
+2007 in Kraft.
 
 Inkrafttreten
