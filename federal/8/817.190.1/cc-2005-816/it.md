@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/816"
 title: "Ordinanza del DFI del 23 novembre 2005 concernente l'igiene nella macellazione (OIgM)"
 short: "OIgM"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/816/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-816-20070101-it-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/816/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-816-20070401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’igiene nella macellazione
 817.190.1
 
 (OIgM)
-del 23 novembre 2005 (Stato 5 dicembre 2006)
+del 23 novembre 2005 (Stato 1° aprile 2007)
 
 Il Dipartimento federale dell’economia,
 visti gli articoli 4 capoverso 4, 6 capoverso 5, 17 capoverso 5, 27 capoverso 4,
@@ -66,17 +66,17 @@ le parti di carcassa soggette al controllo secondo l’allegato 5.
 2 Gli organi devono essere presentati con i rispettivi linfonodi, se questi sono sogget-
 
 ti al controllo.
-3 Per le specialità gastronomiche il controllore delle carni può, caso per caso, auto-
+3 Per le specialità gastronomiche il veterinario ufficiale2 può, caso per caso, autoriz-
 
-rizzare deroghe al modo di presentazione.
+zare deroghe al modo di presentazione.
 Art. 6
 
 Controllo
 
-1 Il controllore delle carni controlla la carcassa e le parti di carcassa conformemente
+1 Il veterinario ufficiale controlla la carcassa e le parti di carcassa conformemente
 
 alle prescrizioni di cui all’allegato 6.
-2 Se necessario, il controllore delle carni estende il controllo segnatamente:
+2 Se necessario, il veterinario ufficiale estende il controllo segnatamente:
 
 a.
 
@@ -94,46 +94,51 @@ applicare metodi di controllo scientificamente riconosciuti e sperimentati, in p
 il controllo vanno adottate le necessarie precauzioni per prevenire le
 contaminazioni.
 
-5 Qualora diversi controllori delle carni partecipino al controllo della carcassa e delle
+5 Qualora diversi veterinari ufficiali partecipino al controllo della carcassa e delle
 
 parti di un animale, tutti i risultati che differiscono dallo stato normale devono essere
 comunicati alla persona che prende la decisione finale.
-6 Per le specialità gastronomiche il controllore delle carni può, di caso in caso,
+6 Per le specialità gastronomiche il veterinario ufficiale può, di caso in caso, autoriz-
 
-autorizzare deroghe alle procedure di controllo.2
+zare deroghe alle procedure di controllo.3
 Art. 7
 
 Decisione
 
-1 Il controllore delle carni decide in merito all’idoneità al consumo delle carcasse e
+1 Il veterinario ufficiale decide in merito all’idoneità al consumo delle carcasse e dei
 
-dei prodotti della macellazione dopo aver esaminato tutte le informazioni utili e i
-motivi di contestazione secondo l’allegato 7.
-2 Il controllore delle carni può:
-
-2
-
-2
+prodotti della macellazione dopo aver esaminato tutte le informazioni utili e i motivi
+di contestazione secondo l’allegato 7.
+2 Il veterinario ufficiale può:
 
 a.
+
+2
+
+3
+
+2
 
 ordinare che, prima della loro eliminazione, le carcasse e le parti non idonee
 al consumo siano denaturate o contrassegnate in modo particolare;
 
-b.
-
-imporre condizioni per l’utilizzazione della carne di animali infortunati e
-macellati fuori dal macello.
-
+Nuova espr. giusta il n. 3 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
+pubblico, in vigore dal 1° apr. 2007 (RS 916.402). Di detta modifica é stato tenuto conto
+in tutto il presente testo.
 Introdotto dal n. I dell’O del DFE del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4811).
 
 Igiene nella macellazione
 
+b.
+
 Art. 8
 
 817.190.1
 
+imporre condizioni per l’utilizzazione della carne di animali infortunati e
+macellati fuori dal macello.
 Bollatura della carne
 
 1 L’idoneità al consumo è dichiarata:
@@ -155,14 +160,14 @@ volatili da cortile, conigli domestici, ratiti, lepri e selvaggina da penna.
 
 2 Il bollo di idoneità al consumo può essere apposto anche prima che i risultati degli
 
-esami siano disponibili, se il controllore delle carni ha la garanzia che la carne
+esami siano disponibili, se il veterinario ufficiale ha la garanzia che la carne
 dell’animale interessato sarà commercializzata soltanto in caso di risultati soddisfacenti.
 3 Il bollo di idoneità al consumo può essere impresso con l’inchiostro o a fuoco.
 
 Forma e testo sono stabiliti nell’allegato 9.
 4 Per il bollo di idoneità al consumo e per tutte le bollature non ufficiali sono utiliz-
 
-zabili solo coloranti indelebili e ben visibili, ammessi dall’ordinanza del 23 novembre 20053 sugli additivi.
+zabili solo coloranti indelebili e ben visibili, ammessi dall’ordinanza del 23 novembre 20054 sugli additivi.
 
 Sezione 5: Disposizioni di natura organizzativa e tecnica
 Art. 9
@@ -173,6 +178,9 @@ Tempo richiesto per il controllo delle carni
 
 in modo che per ogni carcassa e per le rispettive parti vi siano a disposizione almeno
 i seguenti intervalli di tempo per il controllo delle carni:
+
+4
+
 a.
 
 per gli animali della specie bovina di età superiore a sei
@@ -180,11 +188,9 @@ settimane:
 
 b.
 
-3
+per gli animali della specie bovina di età inferiore a sei
+settimane:
 
-4 minuti;
-
-per gli animali della specie bovina di età inferiore a sei settimane:
 2 minuti;
 
 c.
@@ -199,6 +205,16 @@ per gli animali della specie suina (senza campionamento ai
 fini dell’esame trichinoscopico):
 
 1 minuto;
+
+4 minuti;
+
+RS 817.022.31
+
+3
+
+817.190.1
+
+Derrate alimentari e oggetti d'uso
 
 e.
 
@@ -217,14 +233,6 @@ g.
 per le lepri e la selvaggina da penna:
 
 1 minuto;
-
-RS 817.022.31
-
-3
-
-817.190.1
-
-Derrate alimentari e oggetti d'uso
 
 h.
 
@@ -305,13 +313,13 @@ d.
 certificato di sanità per gli animali sottoposti al controllo degli animali da
 macello nell’effettivo di provenienza secondo l’allegato 13;
 
-e.
-
-certificato riguardante il controllo della selvaggina cacciata secondo l’allegato 14.
-
 Igiene nella macellazione
 
+e.
+
 817.190.1
+
+certificato riguardante il controllo della selvaggina cacciata secondo l’allegato 14.
 
 Sezione 6: Disposizioni finali
 Art. 12
@@ -325,20 +333,20 @@ to 6 numeri 1 e 2, il limite d’età per i bovini è fissato a 6 mesi fino al 3
 2 Fino al 31 dicembre 2006, al posto del bollo di idoneità al consumo (allegato 9)
 
 può essere utilizzato il bollo per il controllo delle carni di cui all’allegato 5
-dell’ordinanza del 3 marzo 19954 sul controllo delle carni.
+dell’ordinanza del 3 marzo 19955 sul controllo delle carni.
 Art. 13
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 3 marzo 19955 sul controllo delle carni è abrogata.
+L’ordinanza del 3 marzo 19956 sul controllo delle carni è abrogata.
 Art. 14
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-4
 5
+6
 
 [RU 1995 1703]
 [RU 1995 1703]
@@ -568,7 +576,7 @@ Igiene nella macellazione
 817.190.1
 
 mente. Per la loro identificazione fa stato l’allegato 1 numero 12 dell’ordinanza del
-23 giugno 20046 concernente l’eliminazione dei sottoprodotti di origine animale.
+23 giugno 20047 concernente l’eliminazione dei sottoprodotti di origine animale.
 5 Nell’area del macello deve essere disponibile un luogo recintato per l’immagazzi-
 
 namento temporaneo dei prodotti del metabolismo (letame, contenuti del rumine,
@@ -613,7 +621,7 @@ dei mezzi per il trasporto delle carni.
 
 disponibili installazioni separate:
 
-6
+7
 
 a.
 
@@ -1150,7 +1158,7 @@ devono essere presentate separatamente per il controllo delle carni;
 c.
 
 devono essere asportate, se del caso, conformemente alle disposizioni
-dell’ordinanza del 3 marzo 19957 sulla pesatura degli animali macellati.
+dell’ordinanza del 3 marzo 19958 sulla pesatura degli animali macellati.
 
 2.3
 
@@ -1162,9 +1170,9 @@ l’esofago devono rimanere intatti.
 2 Le carcasse devono essere scuoiate ad eccezione di quelle dei suini. Se non sono
 
 scuoiati, i suini devono essere liberati dalle setole. Per le specialità gastronomiche, il
-controllore delle carni può autorizzare deroghe caso per caso.
+veterinario ufficiale può autorizzare deroghe caso per caso.
 
-7
+8
 
 RS 817.190.4
 
@@ -1291,7 +1299,7 @@ lavorazione (macellazione), se ciò è possibile senza ritardi indebiti.
 lo consentono, la refrigerazione attiva non è necessaria.
 3 Per gli animali che devono essere sottoposti all’esame trichinoscopico, la carcassa
 
-va presentata al controllore delle carni con la testa ma senza le zanne e il diaframma.
+va presentata al veterinario ufficiale con la testa ma senza le zanne e il diaframma.
 
 3.2.2
 
@@ -1330,8 +1338,7 @@ se non è stato possibile eseguire il controllo di cui al capoverso 1, la testa,
 eccezione delle zanne, dei palchi e delle corna, e i visceri, eccetto lo stomaco
 e gli intestini, devono accompagnare la carcassa;
 
-4 La selvaggina consegnata al macello deve essere presentata al controllore delle
-carni.
+4 La selvaggina consegnata al macello deve essere presentata al veterinario ufficiale.
 
 3.3
 
@@ -1375,6 +1382,7 @@ Altri animali
 
 sito e al lavaggio delle rane vive, nonché alla loro macellazione e dissanguamento.
 Le rane e le lumache devono essere portate vive e successivamente uccise in uno
+
 20
 
 Igiene nella macellazione
@@ -1403,7 +1411,7 @@ del numero 3.3.
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 4
+Allegato 49
 (art. 4)
 
 Controllo del bestiame da macello
@@ -1449,10 +1457,9 @@ h.
 altre constatazioni lasciano supporre che la salute dell’uomo o dell’animale
 potrebbe essere pregiudicata.
 
-2 Oltre al controllo del bestiame da macello, il controllore delle carni con titolo di
-
-veterinario esegue un’ispezione clinica degli animali che il personale del macello o
-il controllore delle carni senza titolo di veterinario ha scartato.
+2 Oltre al controllo del bestiame da macello, il veterinario ufficiale esegue un’ispezione clinica degli animali che il personale del macello o gli assistenti specializzati
+ufficiali addetti al controllo degli animali da macello e al controllo delle carni hanno
+scartato.
 3 I sistemi di controllo della qualità delle aziende detentrici di animali che si riferi-
 
 scono ad animali chiaramente identificabili possono essere presi in considerazione.
@@ -1465,13 +1472,22 @@ za e nulla è emerso dal controllo visivo nonché dal controllo del certificato 
 
 Misure conseguenti al controllo degli animali da macello
 
-1 A seconda del risultato, il controllore delle carni dispone che l’animale:
-
-22
+1 A seconda del risultato, il veterinario ufficiale dispone che l’animale:
 
 a.
 
+9
+
+22
+
 sia contrassegnato ai fini di un esame più approfondito al momento del controllo delle carni;
+Aggiornato dal n. 3 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
+pubblico, in vigore dal 1° apr. 2007 (RS 916.402).
+
+Igiene nella macellazione
+
+817.190.1
 
 b.
 
@@ -1481,10 +1497,6 @@ c.
 
 sia macellato in un altro locale o nello stesso locale degli altri animali, ma in
 un momento diverso;
-
-Igiene nella macellazione
-
-817.190.1
 
 d.
 
@@ -1510,10 +1522,10 @@ sia pulito prima della macellazione.
 
 2 I cavalli possono essere macellati anche in assenza della dichiarazione sanitaria.
 
-Questa deve essere consegnata al controllore delle carni non appena possibile. In
-caso contrario, le carcasse e i prodotti della macellazione sono dichiarati non idonei
-al consumo. Questa prescrizione si applica anche alla macellazione di cavalli fuori
-dal macello.
+Questa deve essere consegnata al veterinario ufficiale non appena possibile. In caso
+contrario, le carcasse e i prodotti della macellazione sono dichiarati non idonei al
+consumo. Questa prescrizione si applica anche alla macellazione di cavalli fuori dal
+macello.
 
 23
 
@@ -1521,7 +1533,7 @@ dal macello.
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 58
+Allegato 510
 (art. 5 cpv. 1)
 
 Preparazione della carcassa per il controllo delle carni
@@ -1576,7 +1588,7 @@ gli organi genitali femminili.
 1.2.9
 1.2.10
 
-8
+10
 
 24
 
@@ -1594,8 +1606,10 @@ la cistifellea;
 la mammella: se non è destinata ad uso alimentare;
 gli organi genitali maschili.
 
-Aggiornato dal n. II dell’O del DFE del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4811).
+Aggiornato dal n. II dell’O del DFE del 15 nov. 2006 (RU 2006 4811) e dal n. 3 dell’all. 2
+dell’O del 24 gen. 2007 concernente la formazione, il perfezionamento e l’aggiornamento
+delle persone impiegate nel Servizio veterinario pubblico, in vigore dal 1° apr. 2007
+(RS 916.402).
 
 Igiene nella macellazione
 
@@ -1614,6 +1628,14 @@ adiposo, le membra sopra l’osso dello stinco (os metacarpale e os metatarsale)
 la testa: scuoiata o non scuoiata;
 la coda: con i muscoli dell’attaccatura;
 le zampe: solo se sono destinate all’uso alimentare;
+la trachea e l’esofago, i polmoni (non insufflati), il cuore non aperto e il
+diaframma;
+le animelle;
+il fegato;
+la milza;
+i reni: isolati dal tessuto adiposo e connettivo;
+il rumine e lo stomaco con il mesenterio;
+l’intestino con il mesenterio, nonché l’ano.
 
 2.1.2
 2.1.3
@@ -1634,14 +1656,6 @@ le zampe: solo se sono destinate all’uso alimentare;
 2.2.6
 2.2.7
 
-la trachea e l’esofago, i polmoni (non insufflati), il cuore non aperto e il
-diaframma;
-le animelle;
-il fegato;
-la milza;
-i reni: isolati dal tessuto adiposo e connettivo;
-il rumine e lo stomaco con il mesenterio;
-l’intestino con il mesenterio, nonché l’ano.
 Le seguenti parti della carcassa possono essere asportate prima del
 controllo delle carni:
 il sangue;
@@ -1664,11 +1678,14 @@ biungulata, altro bestiame da macello (non menzionato alle cifre 1, 2,
 La carcassa dev’essere presentata come segue:
 la carcassa: senza testa o con la testa negli animali di età inferiore a dodici
 mesi (se con la testa: senza occhi, palpebre, condotti uditivi esterni),
-scuoiata, eviscerata, con o senza reni isolati dal tessuto adiposo e connettivo, le membra sopra l’osso dello stinco (os metacarpale e os metatarsale) separate, con o senza coda; non divisa o in mezzene;
+scuoiata, eviscerata, con o senza reni isolati dal tessuto adiposo e
+connettivo, le membra sopra l’osso dello stinco (os metacarpale e os
+metatarsale) separate, con o senza coda; non divisa o in mezzene;
 la testa: se isolata, scuoiata o non scuoiata; con gli occhi, negli animali di
 età superiore a dodici mesi;
 se del caso la coda;
-la trachea e l’esofago, i polmoni, il cuore non aperto e il diaframma;
+la trachea e l’esofago, i polmoni (non gonfiati), il cuore non aperto e il
+diaframma;
 il fegato;
 la milza;
 i reni: isolati dal tessuto adiposo e connettivo, se sono stati asportati dalla
@@ -1710,7 +1727,8 @@ gli organi genitali femminili.
 Le seguenti parti della carcassa possono essere asportate prima del
 controllo delle carni:
 il sangue;
-gli occhi negli animali di età inferiore a dodici mesi, le palpebre e i condotti uditivi esterni;
+gli occhi negli animali di età inferiore a dodici mesi, le palpebre e i
+condotti uditivi esterni;
 la pelle;
 le corna o la corona;
 le zampe;
@@ -1729,8 +1747,9 @@ Animali della specie suina
 La carcassa dev’essere presentata come segue:
 la carcassa: con o senza testa, eviscerata, con o senza reni isolati dal
 tessuto adiposo e connettivo, senza setole o scotennata, senza unghioni,
-con la coda; in mezzene, in quarti o in sesti; scrofe madri: senza mammelle; scrofe madri e verri adulti: le membra sopra l’osso dello stinco
-(os metacarpale e os metatarsale) separate;
+con la coda; in mezzene, in quarti o in sesti; scrofe madri: senza
+mammelle; scrofe madri e verri adulti: le membra sopra l’osso dello
+stinco (os metacarpale e os metatarsale) separate;
 la testa: divisa o attaccata alla carcassa, senza occhi, palpebre e condotti
 uditivi esterni;
 la trachea e l’esofago, i polmoni, il cuore non aperto e il diaframma;
@@ -1851,10 +1870,6 @@ cavità e i visceri. Se i visceri devono essere asportati dalla carcassa, deve
 essere possibile risalire alla carcassa da cui provengono.
 
 6.2
-6.2.1
-6.2.2
-6.2.3
-6.2.4
 
 Le seguenti parti della carcassa possono essere asportate prima del
 controllo delle carni:
@@ -1862,6 +1877,17 @@ il sangue;
 la testa;
 la pelle, rispettivamente le piume;
 le zampe.
+
+6.2.1
+6.2.2
+6.2.3
+6.2.4
+
+27
+
+817.190.1
+
+Derrate alimentari e oggetti d'uso
 
 7
 
@@ -1874,22 +1900,10 @@ La carcassa dev’essere presentata come segue:
 la carcassa: spiumata, rispettivamente scuoiata, aperta per esaminare le
 cavità e i visceri. Se i visceri devono essere asportati dalla carcassa, deve
 essere possibile risalire alla carcassa da cui provengono. Su richiesta del
-27
+veterinario ufficiale, la testa e la colonna vertebrale devono essere divise a
+metà longitudinalmente.
 
-817.190.1
-
-Derrate alimentari e oggetti d'uso
-
-controllore delle carni, la testa e la colonna vertebrale devono essere
-divise a metà longitudinalmente.
 7.2
-7.2.1
-7.2.2
-7.2.3
-7.2.4
-7.2.5
-
-28
 
 Le seguenti parti della carcassa possono essere asportate prima del
 controllo delle carni:
@@ -1901,11 +1915,19 @@ i visceri della cavità toracica e addominale, sempre che sia stato effettuato
 un controllo secondo l’articolo 21 dell’ordinanza del 23 novembre 2005
 concernente la macellazione e il controllo delle carni.
 
+7.2.1
+7.2.2
+7.2.3
+7.2.4
+7.2.5
+
+28
+
 817.190.1
 
 Igiene nella macellazione
 
-Allegato 69
+Allegato 611
 (art. 6 cpv. 1)
 
 Prescrizioni per il controllo delle carni
@@ -1940,9 +1962,8 @@ polmoni
 
 linfonodi bronchiali
 (Lnn. bifurcationis, Lnn. eparteriales)
-linfonodi mediastinici
-(Lnn. mediastinales)
-9
+
+11
 
 esame visivo, due estese incisioni parallele alla mandibola
 esame visivo, incisione lungo
@@ -1957,8 +1978,9 @@ peso di macellazione fino a
 Si può prescindere da ulteriori
 controlli se nell’esame della
 carcassa e delle altre parti non
-sono state riscontrate alterazioni patologiche né la presenza di
-cisticerchi.
+sono state riscontrate
+alterazioni patologiche né la
+presenza di cisticerchi.
 esame visivo, palpazione, se
 destinati all’uso alimentare:
 incisione longitudinale dei rami
@@ -1967,20 +1989,15 @@ trasversale dei rami principali
 dei bronchi nel terzo posteriore
 dei polmoni;
 esame visivo, incisione
-esame visivo, incisione
 
-Aggiornato dal n. II dell’O del DFE del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4811).
+Aggiornato dal n. II dell’O del DFE del 15 nov. 2006 (RU 2006 4811) e dal n. 3 dell’all. 2
+dell’O del 24 gen. 2007 concernente la formazione, il perfezionamento e l’aggiornamento
+delle persone impiegate nel Servizio veterinario pubblico, in vigore dal 1° apr. 2007
+(RS 916.402).
 
 29
 
 817.190.1
-
-Derrate alimentari e oggetti d'uso
-
-Parti della carcassa
-
-trachea
 
 1.3
 
@@ -1996,11 +2013,20 @@ trachea
 1.11
 
 1.12
-1.13
 
 30
 
+Derrate alimentari e oggetti d'uso
+
+Parti della carcassa
+
 da effettuare:
+
+linfonodi mediastinici
+(Lnn. mediastinales)
+trachea
+
+esame visivo, incisione
 
 esame visivo; se il polmone è
 destinato all’uso alimentare:
@@ -2011,7 +2037,8 @@ pericardio
 apertura, esame visivo
 cuore e sangue
 esame visivo, estese incisioni
-longitudinali del cuore, apertura di entrambi i ventricoli
+longitudinali del cuore,
+apertura di entrambi i ventricoli
 diaframma
 esame visivo
 fegato
@@ -2055,21 +2082,26 @@ linfonodi della mammella (Lnn. supra- se la mammella è destinata
 mammari) nelle vacche:
 all’uso alimentare: esame
 visivo, incisione
-carne muscolare, tessuto adiposo e con- esame visivo
-nettivo
-ossa, articolazioni, guaine tendinee
+carne muscolare, tessuto adiposo e
 esame visivo
-superficie della sezione della colonna
-esame visivo
-vertebrale
+connettivo
 
 817.190.1
 
 Igiene nella macellazione
 
+1.13
+
 Parti della carcassa
 
 da effettuare:
+
+ossa, articolazioni, guaine tendinee
+superficie della sezione della colonna
+vertebrale
+
+esame visivo
+esame visivo
 
 2
 
@@ -2116,9 +2148,11 @@ Se per la testa non è previsto lo
 scuoiamento bensì la scottatura
 e la depilazione, l’esame visivo
 deve essere accurato. Si può
-prescindere da ulteriori controlli se nell’esame della carcassa e
-delle altre parti non sono state
-riscontrate alterazioni patologiche.
+prescindere da ulteriori
+controlli se nell’esame della
+carcassa e delle altre parti non
+sono state riscontrate
+alterazioni patologiche.
 esame visivo, palpazione
 se destinati all’uso alimentare:
 incisione longitudinale dei rami
@@ -2175,7 +2209,8 @@ esame visivo, se del caso,
 palpazione
 reni
 esame visivo, se del caso,
-incisione dei reni e dei linfonodi renali (Lnn. renales);
+incisione dei reni e dei
+linfonodi renali (Lnn. renales);
 pleura
 esame visivo
 peritoneo
@@ -2183,12 +2218,14 @@ esame visivo
 regione ombelicale
 esame visivo, palpazione e, in
 caso di dubbio, incisione
-carne muscolare, tessuto adiposo e con- esame visivo
-nettivo
+carne muscolare, tessuto adiposo e
+esame visivo
+connettivo
 ossa, articolazioni, guaine tendinee
 esame visivo
 articolazioni tarsali
-esame visivo, in caso di sospetto, incisione
+esame visivo, in caso di
+sospetto, incisione
 superficie della sezione della colonna
 esame visivo
 vertebrale
@@ -2226,18 +2263,23 @@ linfonodi periportali (Lnn. portales)
 32
 
 esame visivo (salvo se la testa
-– compresi la lingua e il cervello – è esclusa dall’uso alimentare)
+– compresi la lingua e il
+cervello – è esclusa dall’uso
+alimentare)
 esame visivo, palpazione,
 incisione
 esame visivo
 esame visivo
 esame visivo
-esame visivo, in caso di dubbio, incisione
-esame visivo, in caso di dubbio, incisione del cuore
+esame visivo, in caso di
+dubbio, incisione
+esame visivo, in caso di
+dubbio, incisione del cuore
 esame visivo
 esame visivo, palpazione,
 incisione sulla faccia gastrica
-(Lobus principalis) per esaminare i dotti biliari
+(Lobus principalis) per
+esaminare i dotti biliari
 esame visivo, palpazione
 
 817.190.1
@@ -2283,8 +2325,9 @@ animali adulti
 all’uso alimentare: esame
 visivo
 regione ombelicale nei giovani animali esame visivo, palpazione
-carne muscolare, tessuto adiposo e con- esame visivo
-nettivo
+carne muscolare, tessuto adiposo e
+esame visivo
+connettivo
 ossa, articolazioni, guaine tendinee
 esame visivo
 superficie della sezione della colonna
@@ -2514,8 +2557,9 @@ esame visivo
 (Lnn. supramammarii)
 regione ombelicale nei puledri
 esame visivo, palpazione
-carne muscolare, tessuto adiposo e con- esame visivo
-nettivo
+carne muscolare, tessuto adiposo e
+esame visivo
+connettivo
 muscolatura
 prelievo di campioni per
 l’esame trichinoscopico
@@ -2557,21 +2601,18 @@ Volatili da cortile, conigli selvatici
 
 tutte le carcasse e parti di esse
 esame visivo
-visceri e cavità di un campione rappresen- controllo quotidiano da parte di
-tativo di animali
-un controllore delle carni con
-titolo di veterinario
+visceri e cavità di un campione rappre- controllo quotidiano da parte di
+sentativo di animali
+un veterinario ufficiale
 per ciascuna partita della stessa origine, controllo approfondito da parte
-ispezione approfondita di un campione di un controllore delle carni
+ispezione approfondita di un campione di un veterinario ufficiale
 casuale di parti di volatili o di volatili
-con titolo di veterinario
 interi dichiarati non idonei al consumo in
 seguito al controllo delle carni
 controlli supplementari da parte
-del controllore delle carni con
-titolo di veterinario se esiste
-motivo di sospettare che le
-carni dei volatili in causa
+del veterinario ufficiale se
+esiste motivo di sospettare che
+le carni dei volatili in causa
 potrebbero non essere idonee al
 consumo
 
@@ -2589,6 +2630,7 @@ dell’animale prima dell’abbattimento.
 7.1
 
 7.2
+7.3
 
 36
 
@@ -2606,28 +2648,14 @@ risultati di laboratorio
 organi
 esame visivo e, se necessario,
 palpazione
-
-817.190.1
-
-Igiene nella macellazione
-
-7.3
-
-Parti della carcassa
-
-da effettuare:
-
 muscolatura
-
 prelievo di campioni per l’esame trichinoscopico su animali
 delle specie equina e suina, orsi
 e nutrie
 
-37
-
 817.190.1
 
-Derrate alimentari e oggetti d'uso
+Igiene nella macellazione
 
 Allegato 7
 (art. 7 cpv. 2)
@@ -2646,8 +2674,6 @@ Carcassa intera non idonea al consumo
 
 1.1.2
 
-38
-
 La carcassa e le sue parti, compreso il sangue, devono essere eliminate
 come sottoprodotti di origine animale se si costata quanto segue:
 epizoozie altamente contagiose (constatazione di tipo clinico o patologico-anatomico):
@@ -2664,7 +2690,8 @@ j. vaiolo ovino e caprino;
 k. peste equina;
 l. peste suina africana;
 m. peste suina classica;
-altre malattie infettive (constatazione di tipo clinico o patologico anatomico):
+altre malattie infettive (constatazione di tipo clinico o patologico
+anatomico):
 a. rabbia;
 b. encefalite equina (tutte le forme causate da Togaviridae);
 c. morva;
@@ -2684,7 +2711,9 @@ l. infiammazione generalizzata dei nodi linfatici;
 m. tetano;
 n. erisipela dei suini;
 
-Igiene nella macellazione
+37
+
+817.190.1
 
 1.1.3
 
@@ -2697,7 +2726,9 @@ Igiene nella macellazione
 1.1.7
 1.1.8
 
-817.190.1
+38
+
+Derrate alimentari e oggetti d'uso
 
 o. botulismo;
 p. listeriosi;
@@ -2729,7 +2760,7 @@ delle carni;
 f. animali macellati prima di aver raggiunto l’età di sette giorni;
 g. carcasse con materiale a rischio specificato di encefalopatie
 spongiformi trasmissibili (se non è asportato su istruzione del
-controllore delle carni e ad eccezione della colonna vertebrale);
+veterinario ufficiale e ad eccezione della colonna vertebrale);
 h. animali non dissanguati o dissanguati in modo insufficiente;
 i. carcasse che presentano forti insudiciamenti fecali o scottature
 eccessive o che contengono corpi estranei;
@@ -2743,9 +2774,7 @@ c. individuazione di una sostanza vietata;
 d. carcasse o loro parti, che hanno subito un trattamento fisico o a
 base di agenti decontaminanti inammissibile.
 
-39
-
-817.190.1
+Igiene nella macellazione
 
 1.2
 
@@ -2758,7 +2787,7 @@ base di agenti decontaminanti inammissibile.
 
 1.2.7
 
-Derrate alimentari e oggetti d'uso
+817.190.1
 
 Parti della carcassa non idonee al consumo
 Solo talune parti devono essere eliminate come sottoprodotti di origine
@@ -2804,9 +2833,11 @@ Carcasse colpite da cisticerchi (Cysticercus bovis e Cysticercus cellulosae; viv
 devono essere immagazzinate durante un giorno ad una temperatura da
 0 a 2 °C e in seguito durante 5 giorni ad una temperatura di –20 °C.
 
-40
+39
 
-Igiene nella macellazione
+817.190.1
+
+Derrate alimentari e oggetti d'uso
 
 2
 
@@ -2828,8 +2859,6 @@ Carcassa intera non idonea al consumo
 2.1.7
 
 2.2
-
-817.190.1
 
 La carcassa e le sue parti, compreso il sangue, devono essere eliminate
 come sottoprodotti di origine animale se si constata quanto segue:
@@ -2868,11 +2897,9 @@ Se non vi sono contestazioni secondo il numero 2.1 e se vengono constatate lesio
 l’utilizzabilità della carne rimanente, solo le parti in causa devono
 essere eliminate come sottoprodotti di origine animale.
 
-41
+40
 
-817.190.1
-
-Derrate alimentari e oggetti d'uso
+Igiene nella macellazione
 
 3
 
@@ -2881,6 +2908,8 @@ Selvaggina
 3.1
 
 Carcassa intera non idonea al consumo
+
+817.190.1
 
 3.1.10
 3.1.11
@@ -2923,39 +2952,38 @@ Se non vi sono contestazioni secondo il numero 3.1 e se vengono constatate lesio
 l’utilizzabilità della carne rimanente, solo le parti in causa devono
 essere eliminate come sottoprodotti di origine animale.
 
-42
-
-817.190.1
-
-Igiene nella macellazione
-
-Allegato 8
-(art. 8 cpv. 1 lett. b)
-
-Certificato di idoneità al consumo
-Controllore delle carni
-Macello
-Numero
-Specie animale
-Numero di carcasse
-Peso
-Il sottoscritto controllore delle carni dichiara che le carcasse sopraindicate sono
-idonee al consumo.
-Rilasciato a
-
-il
-
-Firma
-
-Riproduzione del bollo di idoneità al consumo
-
-43
+41
 
 817.190.1
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 910
+Allegato 8
+(art. 8 cpv. 1 lett. b)
+
+Certificato di idoneità al consumo
+Veterinario ufficiale
+Macello
+Numero
+Specie animale
+Numero di carcasse
+Peso
+Il sottoscritto veterinario ufficiale dichiara che le carcasse sopraindicate sono idonee
+al consumo.
+Rilasciato a
+
+il
+
+Riproduzione del bollo di idoneità al consumo
+
+42
+
+Firma
+
+Igiene nella macellazione
+
+817.190.1
+Allegato 912
 (art. 8)
 
 Bollo di idoneità al consumo
@@ -2979,7 +3007,7 @@ b. altezza: almeno 4,5 cm
 
 Indicazioni contenute nel bollo:
 combinazione di lettere e cifre indicante lo Stato, il numero di controllo del
-macello e, se del caso, il numero del controllore delle carni.
+macello e, se del caso, il numero del veterinario ufficiale.
 
 4.
 
@@ -2988,25 +3016,25 @@ a. altezza delle lettere: almeno 0,8 cm
 b. altezza delle cifre: almeno 1 cm
 
 Il bollo di idoneità al consumo per la carne di suini non sottoposti ad esame trichinoscopico e provenienti da aziende di cui all’articolo 31 capoverso 4 dell’ordinanza del
-23 novembre 200511 concernente la macellazione e il controllo delle carni è ovale,
+23 novembre 200513 concernente la macellazione e il controllo delle carni è ovale,
 ha una larghezza di 4,5 cm, un’altezza di 2,7 cm e riporta il numero di controllo del
 macello. Il bollo per il controllo delle carni di cui all’allegato 5 dell’ordinanza del
-3 marzo 199512 sul controllo delle carni resta valido.
+3 marzo 199514 sul controllo delle carni resta valido.
 
-10
-11
 12
-
-44
+13
+14
 
 Aggiornato dal n. II dell’O del DFE del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4811).
 RS 817.190
 [RU 1995 1703]
 
+43
+
 817.190.1
 
-Igiene nella macellazione
+Derrate alimentari e oggetti d'uso
 
 Allegato 10
 (art. 11 lett. a)
@@ -3050,9 +3078,11 @@ Luogo, data, ora:
 I campioni sono stati prelevati in presenza del sottoscritto, che conferma l’esattezza dei dati
 riguardanti il prelevamento:
 Per la direzione del macello:
-Il controllore delle carni:
+Il veterinario ufficiale:
 Altre osservazioni e indicazioni: vedi retro
 Indicazione dei rimedi giuridici, vedi retro
+
+44
 
 sì
 
@@ -3060,11 +3090,9 @@ no
 
 *Analisi microbiologica delle carni
 
-45
-
 817.190.1
 
-Derrate alimentari e oggetti d'uso
+Igiene nella macellazione
 
 Allegato 11
 (art. 11 lett. b)
@@ -3116,7 +3144,7 @@ Motivazione (vedi retro)
 Conferma di ricevuta:
 Per la direzione del macello:
 
-Il controllore delle carni:
+Il veterinario ufficiale:
 
 Luogo, data, ora:
 
@@ -3137,11 +3165,11 @@ no
 Indicazione dei rimedi giuridici, vedi retro
 (ricorso entro 5 giorni presso l’autorità designata dal Cantone)
 
-46
+45
 
 817.190.1
 
-Igiene nella macellazione
+Derrate alimentari e oggetti d'uso
 
 Allegato 12
 (art. 11 lett. c)
@@ -3152,25 +3180,25 @@ Cantone:
 Rapporto d’ispezione
 Comune
 Macello:
-Controllore delle carni:
+Veterinario ufficiale:
 N. di controllo (n. BDTA): _______________ Cognome: ____________________________
-Stabilimento: _________________________ Nome: _______________________________
-Indirizzo: ____________________________ Indirizzo: ____________________________
+Stabilimento: __________________________ Nome: _______________________________
+Indirizzo: _____________________________ Indirizzo: _____________________________
 NPA/Luogo: __________________________ NPA/Luogo: __________________________
-Telefono: ____________________________ Telefono: ____________________________
+Telefono: _____________________________ Telefono: _____________________________
 Approvazione dei piani
 Autorizzazione d’esercizio
+
 stordimento*
 frequenza **
-
-Revisioni
-Revisioni
 
 manzo
 
 * E = elettrico manuale
 ** Numero di animali all’ora
 
+Revisioni
+Revisioni
 vitello
 
 pecora
@@ -3229,57 +3257,69 @@ no
 
 ___________________________
 ___________________________
-____________________________
-____________________________
-
-sì
-sì
-sì
-sì
-sì
-sì
-sì
-sì
-sì
-sì
-sì
-
-no
-no
-no
-no
-no
-no
-no
-no
-no
-no
-no
-
-___________________________
-___________________________
-___________________________
-___________________________
-___________________________
-___________________________
-___________________________
-___________________________
-___________________________
 ___________________________
 ___________________________
 
 sì
+sì
+sì
+sì
+sì
+sì
+sì
+sì
+sì
+sì
+sì
+
+no
+no
+no
+no
+no
+no
+no
+no
+no
+no
+no
+
+___________________________
+___________________________
+___________________________
+___________________________
+___________________________
+___________________________
+___________________________
+___________________________
+___________________________
+___________________________
+___________________________
+
+sì
 
 no
 
 ___________________________
+
+46
+
+817.190.1
+
+Igiene nella macellazione
 
 Luogo, data, ora:
 Per la direzione del macello:
 Altre osservazioni: vedi retro
 
-L’ispettore delle carni:
+15
+
+Il veterinario ufficiale15:
 Lettera segue
+
+Nuova espr. giusta il n. 3 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
+pubblico, in vigore dal 1° apr. 2007 (RS 916.402).
 
 47
 
@@ -3321,7 +3361,8 @@ macellarli;
 
 –
 
-in caso di macellazione di un animale infortunato o di selvaggina d’allevamento biungulata13: l’uccisione e l’eviscerazione sono avvenute il … (data) alle ore … nel rispetto delle condizioni igieniche.
+in caso di macellazione di un animale infortunato o di selvaggina d’allevamento biungulata16: l’uccisione e l’eviscerazione sono avvenute il …
+(data) alle ore … nel rispetto delle condizioni igieniche.
 
 Rilasciato a
 
@@ -3331,7 +3372,7 @@ Firma
 
 Timbro ufficiale
 
-13
+16
 
 48
 
