@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.439.5"
 title: "Gebührenordnung für das Zentrum für Zahn-, Mund- und Kieferheilkunde"
 lang: "de"
-version: "2002-08-01"
-source: "https://www.lexfind.ch/tolv/125238/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/125241/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22451"
 format: "pdf"
 ---
@@ -18,12 +18,12 @@ für das Zentrum für Zahn-, Mund- und
 Kieferheilkunde
 (vom 28. September 1994)1
 Der Regierungsrat beschliesst:
-§ 1. Für die im Zentrum für Zahn-, Mund- und Kieferheilkunde
+§ 1. 1 Für die im Zentrum für Zahn-, Mund- und Kieferheilkunde
 vorgenommenen Behandlungen werden Gebühren in UVG-Taxpunkten erhoben.
-Für Leistungen, die durch die UVG-Positionen nicht abgedeckt
+2 Für Leistungen, die durch die UVG-Positionen nicht abgedeckt
 sind, wird die vierstellige Tarifziffer einer ähnlichen oder dem Aufwand entsprechenden Position verwendet und mit einem zusätzlichen
 Buchstaben oder einer zusätzlichen Ziffer versehen.
-Es gilt folgende Taxpunktregelung:
+3 Es gilt folgende Taxpunktregelung:
 Taxpunkte
 
 1.
@@ -84,7 +84,7 @@ Auswärtige Behandlung
 4016
 4017
 
-1. 10. 02 - 38
+1. 7. 07 - 57
 
 Zuschlag Spital/Wohnung tags
 Zuschlag Spital/Wohnung nachts
@@ -93,6 +93,7 @@ Dringliche Behandlung Spital/Wohnung
 7
 9,5
 5,5
+
 1
 
 415.439.5
@@ -303,7 +304,7 @@ Befundaufnahme, Mundhygiene, Beratung und Motivation
 4103
 4105
 
-1. 10. 02 - 38
+1. 7. 07 - 57
 
 Mundhygiene/Motivation, pro 5 Min.
 Plaquefärbung, pro Sextant
@@ -441,25 +442,17 @@ Taxpunkte
 4147
 3.4
 
-Kompositschienung, p. Zwischenraum
-Hilfsteil in Kunststoffschienung
-Schienungsentfernung, p. Zwischenraum
+4.1
 
 40
 16
 15
 
 Zahnfleischepithese
-4155 L
 
-Zahnfleischepithese
-
-4.
+105
 
 Dysfunktionen und Myoarthropathien (MAP)
-
-4.1
-
 Befund
 4160
 4161
@@ -473,6 +466,15 @@ Befund
 4169
 
 4.2
+
+Kompositschienung, p. Zwischenraum
+Hilfsteil in Kunststoffschienung
+Schienungsentfernung, p. Zwischenraum
+
+Zahnfleischepithese
+4155 L
+
+4.
 
 83
 45
@@ -507,8 +509,6 @@ Diagnose Okklusionsstörungen
 Schlifffacette/Parafunktionen
 Kiefergelenksuntersuchung
 
-105
-
 9
 9
 13
@@ -525,7 +525,7 @@ Einschleiftherapie
 4171
 4172
 
-1. 10. 02 - 38
+1. 7. 07 - 57
 
 Okklusionsanalyse im Artikulator
 Einschleifplan
@@ -727,7 +727,7 @@ Chirurgische Eingriffe am Knochen
 4240
 4241
 
-1. 10. 02 - 38
+1. 7. 07 - 57
 
 Apikale Lüftung
 Wurzelspitzenresektion
@@ -956,7 +956,7 @@ Sekundäre Spaltchirurgie
 4308
 4309
 
-1. 10. 02 - 38
+1. 7. 07 - 57
 
 Gaumen: Korrektur Knochen
 Osteoplastik
@@ -1210,7 +1210,7 @@ Tumoren der Mundhöhle und Kiefer
 4384
 4385 L
 
-1. 10. 02 - 38
+1. 7. 07 - 57
 
 Entfernung Tumor über 1 cm
 Entfernung Tumor T1–T3
@@ -1410,7 +1410,7 @@ Amalgamfüllungen, exkl. Unterfüllungen und Politur
 4521
 4522
 
-1. 10. 02 - 38
+1. 7. 07 - 57
 
 Amalgam, 1-flächig
 Weiteres Amalgam, 1-flächig
@@ -1663,7 +1663,7 @@ Nachbearbeiten und Politur
 4575 C
 4576 C
 
-1. 10. 02 - 38
+1. 7. 07 - 57
 
 Cerec-Inlay, 1-flächig
 Cerec-Inlay, 2-flächig
@@ -1918,7 +1918,7 @@ Konditionieren oder provisorische Unterfütterung der Prothese
 4690
 4691
 
-1. 10. 02 - 38
+1. 7. 07 - 57
 
 Prov. Unterfütterung Prothese
 Prov. Unterfütterung mit Nachhärtung
@@ -2127,7 +2127,7 @@ Allgemeine Leistungen
 4777
 4778
 
-1. 10. 02 - 38
+1. 7. 07 - 57
 
 Überabformung
 Übertragungskappeneinprobe
@@ -2373,7 +2373,7 @@ Kontrollen, Änderungen, Reparaturen
 4865
 4866
 
-1. 10. 02 - 38
+1. 7. 07 - 57
 
 Einfache Kontrollsitzung
 Aufwendige Kontrollsitzung
@@ -2424,20 +2424,10 @@ Assistenz bei Operationen
 4980
 4981
 
-Operationssaalbenützung
-
-Bettbenützung bei ambul. Eingriff
-Überwachung d. nichtärztl.
-Personal (pro Viertelstunde)
-
-Notfalldienst
-
-13.1–13.116
-
-22
-
 33% der Op.-Taxe
 50% der Op.-Taxe
+
+Operationssaalbenützung
 
 30% der Op.-Taxe
 
@@ -2445,7 +2435,10 @@ Bettbenützung/Überwachung
 4985
 4986
 
-13.
+13.8
+13.1–13.116
+
+22
 
 Assistenz durch
 dipl. Arzt/Zahnarzt
@@ -2493,6 +2486,10 @@ Rezementieren eines Bandes
 Wiederaufkleben Bracket/Hilfsteil
 Band-/Hilfsteilentfernung
 
+Bettbenützung bei ambul. Eingriff
+Überwachung d. nichtärztl.
+Personal (pro Viertelstunde)
+
 18
 4
 
@@ -2500,11 +2497,11 @@ Gebührenordn. f. Zentrum f. Zahn-, Mund- und Kieferheilkunde
 
 415.439.5
 
-§ 2. Die zu bezahlenden Gebühren werden wie folgt berechnet:
-a)7 Die Bewertung der zahnärztlichen und zahntechnischen Leistungen
+§ 2. 1 Die zu bezahlenden Gebühren werden wie folgt berechnet:
+a. Die Bewertung der zahnärztlichen und zahntechnischen Leistungen
 wird nach den UV/MV/IV-Taxpunkten vorgenommen. Der Taxpunktwert entspricht dem jeweils für Behandlungen von UV/MV/IVPatienten gültigen Ansatz (ab 1. April 1994: Fr. 3.10).
-b) Mit Ausnahme einiger Spezialfälle werden die Labor- und Materialkosten nach Effektivaufwand zu 100% weiterverrechnet.
-c)5 Für die besondere Berücksichtigung der Unterrichtsbedürfnisse
+b. Mit Ausnahme einiger Spezialfälle werden die Labor- und Materialkosten nach Effektivaufwand zu 100% weiterverrechnet.
+c.5 Für die besondere Berücksichtigung der Unterrichtsbedürfnisse
 für Studierende sowie für Arbeiten von Assistierenden, an denen
 ein wissenschaftliches Interesse besteht, werden auf die effektiv
 geleistete Arbeit (Taxpunkt 3 Taxpunktwert) die für die Patienten
@@ -2512,10 +2509,9 @@ verrechenbaren Anteile wie folgt festgelegt:
 – auf den zahnärztlichen Leistungen der Assistierenden von
 wissenschaftlichem Interesse 75% verrechenbarer Anteil,
 – auf den zahnärztlichen Leistungen der Studierenden 25% verrechenbarer Anteil.
-d) Bei der Verrechnung von Röntgenbildern kommt der normale
+d. Bei der Verrechnung von Röntgenbildern kommt der normale
 UVG-Taxpunktwert (100%) zur Anwendung (Ausnahme: Blockleistungen im Studentenkurs).
-3
-e) Der verrechenbare Anteil für die kieferorthopädischen Behandlungen im Postgraduate-Unterricht wird auf Grund des Reineinkommens ermittelt. Zu diesem Betrag werden vom Reinvermögen
+e.3 Der verrechenbare Anteil für die kieferorthopädischen Behandlungen im Postgraduate-Unterricht wird auf Grund des Reineinkommens ermittelt. Zu diesem Betrag werden vom Reinvermögen
 10% des Fr. 90 000 übersteigenden Teils hinzugerechnet. Der Ansatz für Eltern mit einem Kind berechnet sich wie folgt:
 – Einkommen bis Fr. 30 000
 40% verrechenbarer Anteil
@@ -2525,11 +2521,14 @@ bis Fr. 50 000
 – Einkommen über Fr. 50 000 100% verrechenbarer Anteil
 Für jedes weitere Kind erhöhen sich die Einkommensgrenzen
 um Fr. 5000.
-f) Der UVG-Tarif zu 100% wird bei Untersuchungen, Beratungen
+f. Der UVG-Tarif zu 100% wird bei Untersuchungen, Beratungen
 und Behandlungen durch Oberassistenten, Oberärzte und Professoren (exkl. Privatpraxis) sowie bei Narkosebehandlungen, im
-Notfalldienst, bei Behandlungen auf der zahnärztlich-chirurgischen Poliklinik und bei Schnellbehandlungen für Tagdienstpatienten der Kliniken für Präventivzahnmedizin/Paradontologie/Kariologie, Kronen-Brücken und Kaufunktionsstörungen angewendet.
+Notfalldienst, bei Behandlungen auf der zahnärztlich-chirurgischen
+Poliklinik und bei Schnellbehandlungen für Tagdienstpatienten der
+Kliniken für Präventivzahnmedizin/Paradontologie/Kariologie, Kronen-Brücken und Kaufunktionsstörungen angewendet.
+7
 
-1. 10. 02 - 38
+1. 7. 07 - 57
 
 23
 
@@ -2537,25 +2536,27 @@ Notfalldienst, bei Behandlungen auf der zahnärztlich-chirurgischen Poliklinik u
 
 Gebührenordn. f. Zentrum f. Zahn-, Mund- und Kieferheilkunde
 
-Jeder Behandlung muss ein Kostenvoranschlag zu Grunde liegen.
+2 Jeder Behandlung muss ein Kostenvoranschlag zu Grunde liegen.
 Dieser schliesst nach Möglichkeit alle voraussehbaren Kosten der
 Behandlung ein. Übersteigen die effektiven Behandlungskosten den
 Kostenvoranschlag um mehr als 15%, so ist neben dem Patienten auch
 der Klinikdirektor zu orientieren. Letzterer entscheidet, unter Berücksichtigung der Gründe der Kostenüberschreitung, wer diese Mehrkosten zu tragen hat.
+
 § 3. Wenn besondere Härtefälle vorliegen oder wenn die Interessen des Zentrums, insbesondere des Unterrichts, dies rechtfertigen
 (z. B. Formulierung von Blockleistungen für Studentenkurse und Assistentenbetrieb zur Vereinfachung des Abrechnungswesens), können
 durch den Verwaltungsdirektor, die Klinikdirektoren oder deren für
 diesen Zweck bestimmte Stellvertreter zusätzliche Reduktionen gewährt werden.
-§ 4. Die vorliegende Gebührenordnung gilt nur dort, wo der
+§ 4. 1 Die vorliegende Gebührenordnung gilt nur dort, wo der
 Untersuchte und Behandelte persönlich und allein als Kostenträger
 auftritt.
-Treten Krankenkassen, Krankenversicherungen, Unfall-, Haftpflicht- oder Invaliden-Versicherungen als direkte oder indirekte oder
+2 Treten Krankenkassen, Krankenversicherungen, Unfall-, Haftpflicht- oder Invaliden-Versicherungen als direkte oder indirekte oder
 Teil-Kostenträger in Erscheinung, so müssen die diesbezüglich anerkannten Tarife angewendet werden. Auf solche Behandlungen werden, unabhängig vom Erbringer, keine verrechenbaren Anteile ausgeschieden.
-Für Fürsorgeinstitutionen und für allfällige Pflichtleistungen der
+3 Für Fürsorgeinstitutionen und für allfällige Pflichtleistungen der
 Krankenkassen gilt der UVG-Tarif mit dem Taxpunktwert gemäss
 dem mit den Sozialversicherungsträgern vereinbarten Ansatz.
-§ 5. Diese Gebührenordnung tritt auf den 1. Oktober 1994 in Kraft.
-Der Tarif vom 16. März 1988 wird auf den gleichen Zeitpunkt aufgehoben.
+§ 5. 1 Diese Gebührenordnung tritt auf den 1. Oktober 1994 in
+Kraft.
+2 Der Tarif vom 16. März 1988 wird auf den gleichen Zeitpunkt aufgehoben.
 § 6.4 Bei Behandlungen durch Assistierende, die vor dem 1. Oktober 2001 begonnen wurden, beträgt der verrechenbare Anteil im
 Sinne von § 2 lit. c 50%.
 
@@ -2581,7 +2582,9 @@ Eingefügt durch URB vom 24. August 2001 (OS 56, 705). In Kraft seit 1. Oktober 
 2002.
 7 Fassung gemäss URB vom 8. Juli 2002 (OS 57, 267). In Kraft seit 1. August
 2002.
+8 Aufgehoben durch URB vom 5. März 2007 (OS 62, 92). In Kraft seit 1. April
+2007.
 
-1. 10. 02 - 38
+1. 7. 07 - 57
 
 25
