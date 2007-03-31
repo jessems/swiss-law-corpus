@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Verordnung des Bundesamtes für Kommunikation vom 14. Juni 2002 über Fernmeldeanlagen"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20070101-de-pdf-a.pdf"
+version: "2007-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20070401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,13 @@ des Bundesamtes für Kommunikation
 
 784.101.21
 
-vom 14. Juni 2002 (Stand am 28. November 2006)
+vom 14. Juni 2002 (Stand am 1. April 2007)
 
 Das Bundesamt für Kommunikation,
-gestützt auf Artikel 31 Absätze 2 und 5 des Fernmeldegesetzes vom
-30. April 19971 (FMG)
-und auf die Artikel 3 Absätze 1 und 2, 7 Absatz 4, 9 Absatz 4, 11 Absatz 3 und 31
-Absatz 1 der Verordnung vom 14. Juni 20022 über Fernmeldeanlagen (FAV),
+gestützt auf Artikel 31 Absätze 2 und 5 des Fernmeldegesetzes vom 30. April 19971
+(FMG)
+und auf die Artikel 3 Absätze 1 und 2, 7 Absatz 4, 9 Absatz 4, 11 Absatz 3, 20a und
+31 Absatz 1 der Verordnung vom 14. Juni 20022 über Fernmeldeanlagen (FAV),3
 verordnet:
 Art. 1
 
@@ -37,7 +37,7 @@ aufgeführt.
 
 3 Die Vorschriften betreffend die Lage der vorgeschriebenen Schnittstellen sind in
 
-Anhang 1 der Verordnung des BAKOM vom 9. Dezember 19973 über Fernmeldedienste und Adressierungselemente aufgeführt.
+Anhang 1 der Verordnung des BAKOM vom 9. Dezember 19974 über Fernmeldedienste und Adressierungselemente aufgeführt.
 Art. 2
 
 Notifikation der Funkanlagen
@@ -72,6 +72,8 @@ SR 784.10
 2
 SR 784.101.2
 3
+Fassung gemäss Ziff. I der V des BAKOM vom 9. März 2007 (AS 2007 1001).
+4
 SR 784.101.113
 
 1
@@ -136,7 +138,7 @@ Verwendung versehen sein.
 2 Die Informationen, mit denen die Funkanlagen versehen sind, müssen ausserdem
 
 angeben:
-a.4 mindestens auf der Verpackung, dass die Anlage in der Schweiz betrieben
+a.5 mindestens auf der Verpackung, dass die Anlage in der Schweiz betrieben
 werden darf, ausser wenn die Anlage international harmonisierte Frequenzen
 nutzt und das Betreiben weder Einschränkungen noch einer Konzessionsoder Bewilligungspflicht unterliegt; das Bundesamt bestimmt unter Berücksichtigung der internationalen Praxis die Anlagen, welche nicht mit dieser
 Information versehen werden müssen, und erstellt dafür eine Liste;
@@ -151,7 +153,7 @@ Fernmeldeendeinrichtungen müssen mit hinreichenden Informationen zur
 Identifizierung der Schnittstellen der Fernmeldenetze versehen sein, an die sie
 angeschlossen werden können.
 
-4
+5
 
 2
 
@@ -238,7 +240,7 @@ Fernmeldeverkehr
 nahme am Amateurfunk dürfen nur abgegeben werden an:
 a.
 
-Inhaberinnen und Inhaber einer Amateurfunkkonzession im Sinne von Artikel 23 der Verordnung vom 6. Oktober 19975 über Frequenzmanagement
+Inhaberinnen und Inhaber einer Amateurfunkkonzession im Sinne von Artikel 23 der Verordnung vom 6. Oktober 19976 über Frequenzmanagement
 und Funkkonzessionen gegen Quittung und Vorweisung dieser Konzession;
 
 b.
@@ -253,9 +255,15 @@ wenn die Anlagen per Post zugestellt werden.
 4 Wer eine der in den Absätzen 1 und 2 erwähnten Fernmeldeanlagen abgibt, muss
 
 die Quittung zwei Jahre aufbewahren.
-5 Die in Artikel 6 Absatz 4 FAV bezeichneten Fernmeldeanlagen dürfen lediglich
+5 Wer Anlagen nach Artikel 6 Absatz 4 FAV abgibt, muss die Belege zur Inver-
 
-Behörden der Strafverfolgung, des Straf- und Massnahmenvollzuges sowie Polizeibehörden angeboten und abgegeben werden.6
+kehrbringung, insbesondere Lieferschein und Rechnung, fünf Jahre aufbewahren.7
+Art. 6a8
+
+Inbetriebnahme und Betreiben von gebrauchten Fernmeldeanlagen
+
+Gebrauchte Fernmeldeanlagen, für welche die anwendbaren technischen Normen
+wesentlich geändert haben (Art. 20a FAV), sowie die Vorschriften über ihre Inbetriebnahme und ihr Betreiben sind im Anhang 3 aufgeführt.
 Art. 7
 
 Regelung bei Änderung der technischen Normen
@@ -280,26 +288,28 @@ Entscheidet das Bundesamt, dass zusätzliche grundlegende Anforderungen im Sinne
 von Artikel 7 Absatz 4 FAV zur Anwendung gelangen, so dürfen die betroffenen
 Fernmeldeanlagen, sofern keine gegenteilige Regelung vorliegt, innerhalb eines
 Jahres seit dem Inkrafttreten der Entscheidung noch angeboten und in Verkehr
-gebracht werden, auch wenn sie die neuen grundlegenden Anforderungen nicht
-erfüllen.
-
-5
 6
+7
+8
 
 4
 
 SR 784.102.1
-Eingefügt durch Ziff. I der V des BAKOM vom 15. Dez. 2003 (AS 2003 5193).
+Eingefügt durch Ziff. I der V des BAKOM vom 19. Mai 2003 (AS 2003 1490).Fassung
+gemäss Ziff. I der V des BAKOM vom 9. März 2007 (AS 2007 1001).
+Eingefügt durch Ziff. I der V des BAKOM vom 9. März 2007 (AS 2007 1001).
 
 Fernmeldeanlagen - V des BAKOM
 
-Art. 9
-
 784.101.21
+
+gebracht werden, auch wenn sie die neuen grundlegenden Anforderungen nicht
+erfüllen.
+Art. 9
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des Bundesamtes für Kommunikation vom 9. Dezember 19977 über
+Die Verordnung des Bundesamtes für Kommunikation vom 9. Dezember 19979 über
 Fernmeldeanlagen wird aufgehoben.
 Art. 10
 
@@ -307,7 +317,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2002 in Kraft.
 
-7
+9
 
 [AS 1998 485, 2000 1077 3017, 2001 968 2881]
 
@@ -317,7 +327,7 @@ Diese Verordnung tritt am 1. Juli 2002 in Kraft.
 
 Fernmeldeverkehr
 
-Anhang 18
+Anhang 110
 (Art. 1 Abs. 1)
 
 Im Sinne von Artikel 7 Absatz 4 FAV
@@ -339,10 +349,10 @@ betreffend die Funkanlagen, die der regionalen
 Vereinbarung über den Binnenschifffahrtsfunk
 unterliegen.
 Technische und administrative Anforderungen
-betreffend die Seefunkanlagen, die für die Ausrüstung von nicht dem SOLAS-Übereinkommen9
+betreffend die Seefunkanlagen, die für die Ausrüstung von nicht dem SOLAS-Übereinkommen11
 unterliegenden Seeschiffen zwecks Teilnahme am
 weltweiten Seenot- und Sicherheitsfunksystem
-(GMDSS) bestimmt sind und nicht unter die Richtlinie 96/98/EG10 des Rates über Schiffsausrüstung
+(GMDSS) bestimmt sind und nicht unter die Richtlinie 96/98/EG12 des Rates über Schiffsausrüstung
 fallen.
 Technische und administrative Anforderungen
 betreffend Lawinenverschüttetensuchgeräte mit
@@ -368,10 +378,10 @@ Ed. 2
 
 PTA 05
 
-8
-
-9
 10
+
+11
+12
 
 6
 
@@ -397,7 +407,7 @@ Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, bezogen werden.
 Fernmeldeanlagen - V des BAKOM
 
 784.101.21
-Anhang 211
+Anhang 213
 (Art. 1 Abs. 2)
 
 Vorgeschriebene Schnittstellen gemäss Artikel 3 Absatz 1 FAV
@@ -481,7 +491,7 @@ Strassentransport- und Verkehrstelematik (SRD)
 5
 3
 
-11
+13
 
 2
 4
@@ -536,3 +546,34 @@ Ausgabe
 2
 3
 4
+
+784.101.21
+
+Fernmeldeanlagen - V des BAKOM
+
+Anhang 314
+(Art. 6a)
+
+Inbetriebnahme und Betreiben von gebrauchten
+Fernmeldeanlagen nach Artikel 20a FAV
+Anlage/Anlagetypen
+
+Vorschrift
+
+UHF PMR 25 kHz-Kanalraster
+
+Unter Vorbehalt einer entsprechenden
+Konzession ist das Betreiben spätestens
+am 31. Dezember 2007 einzustellen.
+
+14
+
+Eingefügt durch Ziff. II der V des BAKOM vom 9. März 2007 (AS 2007 1001).
+
+9
+
+784.101.21
+
+10
+
+Fernmeldeverkehr
