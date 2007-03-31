@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.530"
 title: "Verordnung betreffend Gastarife"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/15470/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/15471/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3635"
 format: "pdf"
 ---
@@ -63,7 +63,7 @@ RRB enthält folgende Übergangsbestimmung: Für die Aufteilung des Verbrauchs v
 1996 (wirksam seit 1. 1. 1996, publiziert am 24. 2. 1996).
 
 1
-1. 1. 2007 75
+1. 5. 2007 76
 
 772.530
 
@@ -88,7 +88,7 @@ Dieser Tarif gilt für alle Benützer der Gasversorgung, die Geräte für die Ra
 Energiepreis
 Der Energiepreis besteht aus einem Einheitspreis pro bezogene Kilowattstunde und einem Grundpreis, der sich nach der
 Netzbelastung der angeschlossenen Apparate richtet.
-Einheitspreis . . . . . . . . . . . . . . . . . . . . . . . . . 6,75 Rp./kWh
+Einheitspreis . . . . . . . . . . . . . . . . . . . . . . . . . 6,60 Rp./kWh
 Grundpreis: . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 12.–/kW/Jahr
 im Minimum . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 144.–/Jahr
 
@@ -118,8 +118,8 @@ Der Vertrag unterliegt der Genehmigung durch das für die Industriellen Werke Ba
 3)
 
 § 2: Ziff. 2.1 in der Fassung des RRB vom 13. 8. 1991 (wirksam seit 1. 10. 1991);
-Ziff. 2.2 in der Fassung des RRB vom 13. 2. 1996 (wirksam seit 1. 1. 1996, publiziert am 24. 2. 1996); Ziff. 2.2.1. in der Fassung des RRB vom 16. 1. 2007
-(wirksam seit 1. 1. 2007, publiziert am 20. 1. 2007); Ziff. 2.3.1. und 2.3.2. in der
+Ziff. 2.2 in der Fassung des RRB vom 13. 2. 1996 (wirksam seit 1. 1. 1996, publiziert am 24. 2. 1996); Ziff. 2.2.1. in der Fassung des RRB vom 24. 4. 2007
+(wirksam seit 1. 4. 2007, publiziert am 28. 4. 2007); Ziff. 2.3.1. und 2.3.2. in der
 Fassung des vorgenannten RRB vom 13. 2. 1996; Ziff. 2.3.3 aufgehoben durch
 denselben RRB vom 13. 2. 1996. Abschn. II dieses letztgenannten RRB enthält
 folgende Übergangsbestimmung: Für die Aufteilung des Verbrauchs vor und
@@ -169,4 +169,4 @@ Mehrwertsteuer für Abrechnungsperioden, die früher begonnen haben, werden ermi
 einem Anteil vor dem 1. Januar 1995 und in einen Anteil nach dem 31. Dezember 1994 aufgeteilt wird.
 
 3
-1. 1. 2007 75
+1. 5. 2007 76
