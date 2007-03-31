@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150.1"
 title: "Dekret zum Personalgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/12038/de"
+version: "2007-04-01"
+source: "https://www.lexfind.ch/tolv/12039/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3057"
 format: "pdf"
 ---
@@ -460,73 +460,37 @@ Für Teilzeitarbeitende wird der Lohn im Verhältnis zum Beschäftigungsgrad
 ausgerichtet.
 
 III. Sozialzulagen
-§ 26
+
 1
 2
 
 79 - 1.9.2007
 
-Kinderzulagen
-
 Fassung vom 11. November 2004 (GS 35.310), in Kraft seit 1. August 2005.
 Fassung vom 11. November 2004 (GS 35.310), in Kraft seit 1. August 2005.
-
-9
-
-150.1
 
 150.1
 
 10
 
-1
-
-Der Anspruch auf Ausrichtung von Kinderzulagen besteht analog Kinderzulagengesetz.
-2
-Die Höhe der monatlichen Kinderzulage richtet sich nach Anhang II Ziffer 3
-Absatz 2.
-3
-Besteht das Arbeitsverhältnis während eines ganzen Monates und ist es für
-mindestens 80 Stunden abgeschlossen, besteht Anspruch auf volle Zulage. Bei
-weniger als 80 Stunden wird die Zulage im Verhältnis der tatsächlichen Arbeitszeit zu jener von 80 Stunden gekürzt. Bei Ein- und Austritt während des Monats
-ist die Zulage im Verhältnis der tatsächlichen Arbeitsstunden zur normalen Arbeitszeit zu berechnen.
-
-IV. Weitere Zulagen
-§ 30
-Zulagen für unregelmässige Arbeitszeit
-Der Regierungsrat legt für angeordnete Arbeit in der Nacht, an Samstagen,
-Sonntagen und Feiertagen sowie für Pikettdienste für Mitarbeiterinnen und Mitarbeiter in den Lohnklassen 28 bis 11 Zulagen fest.
+§ 261
+Familienzulagen
+Der Anspruch auf Ausrichtung von Familienzulagen (Kinder- und Ausbildungszulagen) und die Höhe der monatlichen Familienzulagen richten sich nach dem
+kantonalen Familienzulagengesetz vom 9. Juni 2005 2 .
 
 E.
-§ 27
-Anspruchskonkurrenz
-1
-Pro Kind darf höchstens eine Kinderzulage bezogen werden.
-2
-Sind beide Elternteile berufstätig und beziehen hierfür einen Lohn, hat Anspruch
-auf Kinderzulage:
-a. der von den Ehegatten bestimmte Elternteil;
-b. für Kinder nicht verheirateter Eltern sowie für Kinder aus getrennter oder
-geschiedener Ehe der Elternteil, welchem die Obhut des Kindes anvertraut
-ist, oder mit Zustimmung beider Eltern der andere Elternteil, sofern dieser an
-den Unterhalt des Kindes beiträgt;
-c. in allen anderen Fällen derjenige Elternteil, der überwiegend für den Unterhalt des Kindes aufkommt.
-§ 28
-Änderung der Verhältnisse
-1
-Tatsachen, die einen Anspruch auf Kinderzulagen begründen, verändern oder
-erlöschen lassen, werden im darauffolgenden Monat wirksam.
-2
-Sie sind der Anstellungsbehörde unverzüglich zu melden.
+
+9
+
+§§ 27 und 283
 § 29
 Erziehungszulage
 1
-Mitarbeiterinnen und Mitarbeiter, die einen Anspruch auf Kinderzulage gemäss
-§ 26 haben, erhalten eine Erziehungszulage gemäss Anhang II Ziffer 3 Absatz 1
-zu diesem Dekret.
+Mitarbeiterinnen und Mitarbeiter, die einen Anspruch auf Familienzulage gemäss § 26 haben, erhalten eine Erziehungszulage gemäss Anhang II Ziffer 3
+Absatz 1.4
 2
 Sie erhalten die Erziehungszulage unabhängig davon, ob sie den Anspruch auf
-Kinderzulage geltend machen oder nicht.
+Familienzulage geltend machen.5
 3
 Teilzeitarbeitenden wird die Erziehungszulage im Verhältnis zum Beschäftigungsgrad ausgerichtet.
 4
@@ -534,8 +498,39 @@ Richtet ein anderer Arbeitgeber als der Kanton Basel-Landschaft eine Erziehungsz
 Haushalt aus, entfällt der Anspruch gegenüber dem Kanton in jedem Falle. Dies
 gilt unabhängig von der Höhe des vom anderen Arbeitgeber geleisteten Betrags.
 5
-Die Bestimmungen der Paragraphen 27 und 28 sind sinngemäss anwendbar.
+Für den Zeitpunkt der Entstehung und Beendigung des Anspruchs sowie die
+Anspruchskonkurrenz gelten die Bestimmungen des kantonalen Familienzulagengesetzes vom 9. Juni 2005 6 .7
+§ 29a 8
+Meldepflicht
+Tatsachen, die einen Anspruch auf Familien- oder Erziehungszulagen begründen, verändern oder erlöschen lassen, sind der Anstellungsbehörde unverzüglich
+zu melden.
+
+IV. Weitere Zulagen
+§ 30
+Zulagen für unregelmässige Arbeitszeit
+Der Regierungsrat legt für angeordnete Arbeit in der Nacht, an Samstagen,
+Sonntagen und Feiertagen sowie für Pikettdienste für Mitarbeiterinnen und Mitarbeiter in den Lohnklassen 28 bis 11 Zulagen fest.
+1
+2
+3
+4
+5
+6
+7
+8
+
+Fassung vom 22. März 2007 (GS 36.68), in Kraft seit 1. April 2007.
+GS 35.689, SGS 838
+Aufgehoben am 22. März 2007 (GS 36.68), mit Wirkung ab 1. April 2007.
+Fassung vom 22. März 2007 (GS 36.68), in Kraft seit 1. April 2007.
+Fassung vom 22. März 2007 (GS 36.68), in Kraft seit 1. April 2007.
+GS 35.689, SGS 838
+Fassung vom 22. März 2007 (GS 36.68), in Kraft seit 1. April 2007.
+Ergänzng vom 22. März 2007 (GS 36.68), in Kraft seit 1. April 2007.
+
 79 - 1.9.2007
+
+150.1
 
 Ausnahm en
 
@@ -553,6 +548,7 @@ Den Mitgliedern des Regierungsrates wird zur Abgeltung der ordentlichen
 persönlichen Spesen eine nichtindexierte Jahrespauschale von 15'000 Fr. ausgerichtet.
 § 32
 Andere Sonderregelungen
+1
 Der Präsidentin oder dem Präsidenten des Kantonsgerichts werden 12 Monatslöhne ohne Anspruch auf das 13. Monatsgehalt gemäss Anhang II Ziffer 2,
 Ansatz A 4.1 ausgerichtet. Zur Abgeltung der ordentlichen persönlichen Spesen
 wird eine nichtindexierte Jahrespauschale von 5'000 Franken ausgerichtet.1
@@ -570,7 +566,15 @@ Den Chefärztinnen und Chefärzten der kantonalen Krankenanstalten werden 13
 Monatslöhne gemäss Anhang II Ziffer 2 ausgerichtet:
 a. operierende Chefärztinnen/Chefärzte Ansätze B 1,
 b. nichtoperierende Chefärztinnen/Chefärzte Ansätze B 2,
-1
+c. Institutsleiterinnen/Institutsleiter Ansätze B 3.
+Der Maximallohn wird in 5 einjährigen Stufen und einer vierjährigen Stufe erreicht.
+3
+Der Regierungsrat kann die Ansätze gemäss Anhang II Ziffer 2 um bis zu 20%
+reduzieren.
+4
+Die von den Chefärztinnen und Chefärzten im Zusammenhang mit ihrer privaten
+ärztlichen Tätigkeit zu erbringenden Gegenleistungen werden vom Regierungsrat
+festgesetzt.
 
 1
 2
@@ -583,21 +587,16 @@ Ergänzung vom 20. Februar 2003 (GS 34.871), rückwirkend in Kraft seit 1. April
 150.1
 
 11
-c.
-
-Institutsleiterinnen/Institutsleiter Ansätze B 3.
-
-Der Maximallohn wird in 5 einjährigen Stufen und einer vierjährigen Stufe erreicht.
-3
-Der Regierungsrat kann die Ansätze gemäss Anhang II Ziffer 2 um bis zu 20%
-reduzieren.
-4
-Die von den Chefärztinnen und Chefärzten im Zusammenhang mit ihrer privaten
-ärztlichen Tätigkeit zu erbringenden Gegenleistungen werden vom Regierungsrat
-festgesetzt.
 
 F.
 I.
+
+150.1
+
+b.
+
+Mitglieder und Ersatzmitglieder der Bezirksgerichte, des Strafgerichts, des
+Jugendgerichts, des Verfahrensgerichts in Strafsachen sowie des Steuerund Enteignungsgerichts, mit Ausnahme der Präsidentinnen und Präsidenten, Ansatz C 5.2.
 
 Inhaberinnen und Inhaber kantonaler Nebenämter
 Richterinnen und Richter
@@ -626,40 +625,41 @@ Die Mitglieder und die Ersatzmitglieder des Strafgerichts, des Jugendgerichts,
 der Bezirksgerichte, des Verfahrensgerichts in Strafsachen sowie des Steuerund Enteignungsgerichts, mit Ausnahme der Präsidentinnen und Präsidenten,
 erhalten für Sitzungen, Augenscheine und amtliche Verrichtungen ein Sitzungsgeld gemäss Anhang II Ziffer 2 Ansatz C 5.1 pro halben Tag (entsprechend 4
 Stunden) und gemäss Ansatz C 2 für jede weitere Stunde.
-1
-2
-3
-4
-
-Fassung vom 20. Februar 2003 (GS 34.871), rückwirkend in Kraft seit 1. April 2002.
-Fassung vom 20. Februar 2003 (GS 34.871), rückwirkend in Kraft seit 1. April 2002.
-Ergänzung vom 3. November 2005 (GS 35.882), in Kraft seit 1. Januar 2006.
-GS 32.581, SGS 112
-
-79 - 1.9.2007
-
-12
-
-150.1
-
-§ 351
+§ 355
 Aktenstudium
 Für das Aktenstudium wird pro Sitzung folgende Vergütung gemäss Anhang II
 Ziffer 2 ausgerichtet:
 a. Mitglieder und Ersatzmitglieder des Kantonsgerichts, mit Ausnahme der
 Präsidentinnen und Präsidenten, Ansatz C 7;
-b. Mitglieder und Ersatzmitglieder der Bezirksgerichte, des Strafgerichts, des
-Jugendgerichts, des Verfahrensgerichts in Strafsachen sowie des Steuerund Enteignungsgerichts, mit Ausnahme der Präsidentinnen und Präsidenten, Ansatz C 5.2.
+
+1
+2
+3
+4
+5
+
+12
+
+Fassung vom 20. Februar 2003 (GS 34.871), rückwirkend in Kraft seit 1. April 2002.
+Fassung vom 20. Februar 2003 (GS 34.871), rückwirkend in Kraft seit 1. April 2002.
+Ergänzung vom 3. November 2005 (GS 35.882), in Kraft seit 1. Januar 2006.
+GS 32.581, SGS 112
+Fassung vom 20. Februar 2003 (GS 34.871), rückwirkend in Kraft seit 1. April 2002.
+
+79 - 1.9.2007
+
 § 36
 Zuschlag für Sitzungspräsidium
-1
 Bei Übernahme des Präsidiums in einer Sitzung hat das betreffende Mitglied
-oder Ersatzmitglied des Gerichts, mit Ausnahme der Präsidentinnen und Präsidenten, Anspruch auf einen Zuschlag von 100% des Sitzungsgeldes.2
+oder Ersatzmitglied des Gerichts, mit Ausnahme der Präsidentinnen und Präsidenten, Anspruch auf einen Zuschlag von 100% des Sitzungsgeldes.1
 2
 Teilen sich mehrere Mitglieder in den Vorsitz einer Sitzung, ist der Zuschlag
 durch die Präsidentin bzw. den Präsidenten entsprechend der Inanspruchnahme
 aufzuteilen.
-§ 373
+
+1
+
+§ 372
 Zuschlag für Referat
 1
 Die Mitglieder und die Ersatzmitglieder des Kantonsgerichts, mit Ausnahme der
@@ -680,15 +680,19 @@ Für im Voraus angesetzte Kurzsitzungen bis 2 Stunden Dauer wird eine Vergütung
 Für Aktenstudium von geringfügigem oder überdurchschnittlichem Umfang kann
 die Vergütung gemäss § 35 durch die Präsidentin bzw. den Präsidenten herabgesetzt beziehungsweise erhöht werden.
 3
-Ebenso kann durch die Präsidentin bzw. den Präsidenten die Vergütung gemäss § 37 für das Referat entsprechend der Beanspruchung erhöht beziehungs-
+Ebenso kann durch die Präsidentin bzw. den Präsidenten die Vergütung gemäss § 37 für das Referat entsprechend der Beanspruchung erhöht beziehungsweise herabgesetzt werden.
+4
+Bei aussergewöhnlicher Inanspruchnahme eines Mitgliedes des Gerichtes kann
+die Präsidentin beziehungsweise der Präsident die Ausrichtung einer angemessenen zusätzlichen Pauschalvergütung anordnen.
 
 1
 
+§ 39
 1
 2
-3
 
-Fassung vom 20. Februar 2003 (GS 34.871), rückwirkend in Kraft seit 1. April 2002.
+Vergütungen für die Friedensrichterinnen und Friedensrichter
+
 Fassung vom 20. Februar 2003 (GS 34.871), rückwirkend in Kraft seit 1. April 2002.
 Fassung vom 20. Februar 2003 (GS 34.871), rückwirkend in Kraft seit 1. April 2002.
 
@@ -696,36 +700,16 @@ Fassung vom 20. Februar 2003 (GS 34.871), rückwirkend in Kraft seit 1. April 20
 
 13
 
-weise herabgesetzt werden.
-4
-Bei aussergewöhnlicher Inanspruchnahme eines Mitgliedes des Gerichtes kann
-die Präsidentin beziehungsweise der Präsident die Ausrichtung einer angemessenen zusätzlichen Pauschalvergütung anordnen.
-§ 39
-Vergütungen für die Friedensrichterinnen und Friedensrichter
+150.1
+
+14
+
 Friedensrichterinnen und Friedensrichter sowie ihre Stellvertreterinnen und
 Stellvertreter erhalten eine Jahresvergütung gemäss Ansatz C 8 und eine Vergütung:
 a. für jeden durch Akzessschein erledigten Fall gemäss Ansatz C 4.1 und
 b. für anderweitige Erledigung des Falles, namentlich Urteil, Vergleich oder
 Klageanerkennung gemäss Ansatz C 4.2.
 
-II.
-
-Kommissionen
-
-§ 40 1
-Vergütungen, Zuständigkeit
-Die Vergütungen für die Mitglieder und die Aktuarinnen oder Aktuare der von der
-Gesetzgebung vorgesehenen oder vom Regierungsrat eingesetzten Kommissionen, einschliesslich derjenigen mit richterlichen Funktionen, werden vom Regierungsrat festgesetzt.
-
-150.1
-
-14
-
-§ 43
-Abordnungen
-Mitarbeiterinnen und Mitarbeiter, die durch den Regierungsrat in einen Verwaltungsrat abgeordnet oder mit einer anderen Vertretung beauftragt werden,
-haben die ihnen aus dieser Tätigkeit zukommenden Verwaltungsratshonorare an
-die Staatskasse abzuliefern.
 § 44
 Beschränkungen und Vergütungen
 Mitarbeiterinnen und Mitarbeiter, die zugleich ein kantonales Nebenamt bekleiden, haben unter Vorbehalt der §§ 42 und 43 Anspruch auf die volle zusätzliche
@@ -734,23 +718,16 @@ Vergütung.
 Soweit die nebenamtliche Tätigkeit während der Arbeitszeit ausgeführt wird, ist
 die Vergütung für das Nebenamt auf die Hälfte zu reduzieren.
 
-1
+II.
 
 H.
 
-Andere Formen des Lohnes und spezielle Vergütungen 1
+Kommissionen
 
-§ 45
-Naturalleistungen
-Der Regierungsrat regelt die Gewährung und Anrechnung von Naturalleistungen
-in Form von Dienstwohnungen, Dienstkleidern, Verpflegung und dergleichen.
-§ 45a 2
-Lehrpersonen
-Der Regierungsrat regelt die Vergütung der Lehrpersonen für die Ausübung
-einer speziellen Funktion innerhalb des Schulbetriebs.
-2
-Die Vergütung kann in Form einer Barentschädigung oder Reduktion der Unterrichtsverpflichtung erfolgen.
-1
+§ 40 1
+Vergütungen, Zuständigkeit
+Die Vergütungen für die Mitglieder und die Aktuarinnen oder Aktuare der von der
+Gesetzgebung vorgesehenen oder vom Regierungsrat eingesetzten Kommissionen, einschliesslich derjenigen mit richterlichen Funktionen, werden vom Regierungsrat festgesetzt.
 
 III. Übrige Inhaberinnen und Inhaber kantonaler Nebenämter
 § 41
@@ -761,6 +738,22 @@ werden vom Regierungsrat festgesetzt, soweit sie in diesem Dekret nicht geregelt
 sind.
 2
 Grundlage bildet das in § 9 ff. festgelegte Lohnsystem.
+
+1
+
+Andere Formen des Lohnes und spezielle Vergütungen 1
+
+§ 45
+Naturalleistungen
+Der Regierungsrat regelt die Gewährung und Anrechnung von Naturalleistungen
+in Form von Dienstwohnungen, Dienstkleidern, Verpflegung und dergleichen.
+§ 45a 2
+Lehrpersonen
+1
+Der Regierungsrat regelt die Vergütung der Lehrpersonen für die Ausübung
+einer speziellen Funktion innerhalb des Schulbetriebs.
+2
+Die Vergütung kann in Form einer Barentschädigung oder Reduktion der Unterrichtsverpflichtung erfolgen.
 
 I.
 
@@ -776,6 +769,11 @@ Monaten werden bei der Ermittlung der anrechenbaren Jahre nicht mitgezählt.
 2bis
 Bei der Ermittlung der anrechenbaren Jahre werden alle im Geltungsbereich
 des Personalgesetzes stehenden Arbeitsverhältnisse berücksichtigt. Ein früherer
+Arbeitgeber kann entsprechend dem Beschäftigungsgrad und der Anstellungsdauer zu einer anteilsmässigen Beteiligung an der Treueprämie verpflichtet
+werden.4
+3
+Der Regierungsrat regelt die Abgabe von Treueprämien an Inhaberinnen und
+Inhaber eines Nebenamtes sowie die Ausrichtung eines Geschenkes an Mitarbeiterinnen und Mitarbeiter und Inhaberinnen und Inhaber eines Nebenamtes
 1
 
 G.
@@ -787,6 +785,11 @@ Nebenfunktionen
 Mitarbeiterinnen und Mitarbeiter, deren Nebenaufgaben oder Nebenämter bei der
 Funktionsbewertung ihrer Haupttätigkeit berücksichtigt worden sind, werden für
 diese Nebenfunktionen nicht zusätzlich entlöhnt.
+§ 43
+Abordnungen
+Mitarbeiterinnen und Mitarbeiter, die durch den Regierungsrat in einen Verwaltungsrat abgeordnet oder mit einer anderen Vertretung beauftragt werden,
+haben die ihnen aus dieser Tätigkeit zukommenden Verwaltungsratshonorare an
+die Staatskasse abzuliefern.
 
 1
 
@@ -797,22 +800,24 @@ Fassung vom 20. Februar 2003 (GS 34.871), rückwirkend in Kraft seit 1. April 20
 1
 2
 3
+4
 
 Fassung vom 11. November 2004 (GS 35.310), in Kraft seit 1. August 2005.
 Ergänzung vom 11. November 2004 (GS 35.310), in Kraft seit 1. August 2005.
 Fassung vom 14. Dezember 2005 (GS 35.818), in Kraft seit 1. Januar 2005.
+Ergänzung vom 14. Dezember 2005 (GS 35.818), in Kraft seit 1. Januar 2005.
 
 150.1
 
+16
+
+bei Beendigung einer langjährigen Amtstätigkeit bzw. eines langjährigen Arbeitsverhältnisses.
+
+L.
+
 15
 
-Arbeitgeber kann entsprechend dem Beschäftigungsgrad und der Anstellungsdauer zu einer anteilsmässigen Beteiligung an der Treueprämie verpflichtet
-werden.1
-3
-Der Regierungsrat regelt die Abgabe von Treueprämien an Inhaberinnen und
-Inhaber eines Nebenamtes sowie die Ausrichtung eines Geschenkes an Mitarbeiterinnen und Mitarbeiter und Inhaberinnen und Inhaber eines Nebenamtes
-bei Beendigung einer langjährigen Amtstätigkeit bzw. eines langjährigen Arbeitsverhältnisses.
-§ 472
+§ 471
 Umfang
 1
 Die Treueprämie beträgt bei einer Vollzeitbeschäftigung nach
@@ -842,30 +847,24 @@ Der Landrat beschliesst jährlich per 1. Januar über den Ausgleich der Teuerung
 Der Regierungsrat stellt dem Landrat nach Verhandlung mit der Arbeitsgemeinschaft der Personalverbände Antrag über die Höhe des Teuerungsausgleichs.
 Orientierungsgrösse für die Verhandlungen des Regierungsrats mit den Personalverbänden ist der Landesindex der Konsumentenpreise vom Oktober des Jahres,
 das dem Vollzug des Teuerungsausgleichs vorangeht. Als weitere Beurteilungsgrössen sind die finanzielle Situation des Kantons und die wirtschaftliche Entwicklung im Umfeld miteinzubeziehen.
+3
+Mit dem Beschluss über den Teuerungsausgleich ermächtigt der Landrat den
+Regierungsrat, die Lohntabellen im Anhang II des Personaldekretes entsprechend zu ändern und per 1. Januar des folgenden Jahres in Kraft zu setzen.
+4
+Bei den Vergütungen für die Inhaberinnen und Inhaber kantonaler Nebenämter
+findet kein Teuerungsausgleich statt. Es erfolgt eine periodische Überprüfung.2
 
 1
 
 1
 2
 
-Ergänzung vom 14. Dezember 2005 (GS 35.818), in Kraft seit 1. Januar 2005.
 Fassung vom 23. Juni 2005 (GS 35.665), in Kraft seit 1. Januar 2006.
+Ergänzung vom 20. Februar 2003 (GS 34.871), rückwirkend in Kraft seit 1. April 2002.
 
 79 - 1.9.2007
 
 150.1
-
-16
-3
-
-Mit dem Beschluss über den Teuerungsausgleich ermächtigt der Landrat den
-Regierungsrat, die Lohntabellen im Anhang II des Personaldekretes entsprechend zu ändern und per 1. Januar des folgenden Jahres in Kraft zu setzen.
-4
-Bei den Vergütungen für die Inhaberinnen und Inhaber kantonaler Nebenämter
-findet kein Teuerungsausgleich statt. Es erfolgt eine periodische Überprüfung.1
-
-L.
-
 Soziale Leistungen und Versicherungswesen
 
 § 50
@@ -873,10 +872,10 @@ Berufliche Vorsorge für die Mitarbeiterinnen und Mitarbeiter
 Die Sicherung der Mitarbeiterinnen und Mitarbeiter gegen die wirtschaftlichen
 Folgen von Alter, Invalidität und Tod wird in den Statuten der Vorsorgeeinrichtung
 geregelt.
-§ 50bis 2
+§ 50bis 1
 
 Spezielle Beiträge des Kantons an
-Sozialversicherungseinrichtungen3
+Sozialversicherungseinrichtungen2
 1
 Kündigt eine Mitarbeiterin oder ein Mitarbeiter des Kantons das Arbeitsverhältnis im Hinblick auf eine vorzeitige Pensionierung auf einen Zeitpunkt nach Vollendung des 60. Altersjahres, so leistet der Kanton an den Wegkauf gemäss § 17
 Abs. 3 der Statuten der Basellandschaftlichen Pensionskasse einen Beitrag.
@@ -894,48 +893,43 @@ Arbeitsverhältnisses das 60. Altersjahr vollendet haben, den vollen Wegkauf der
 Kürzung infolge vorzeitiger Pensionierung gemäss § 35 des BLPK Dekrets;
 ausgenommen hiervon ist in jedem Fall der fehlende oder ungenügende Einkauf,
 ein Kapitalvorbezug oder eine Verpfändung für den Erwerb von Wohneigentum
-sowie eine Kapitalauszahlung infolge Ehescheidung.4
+sowie eine Kapitalauszahlung infolge Ehescheidung.3
 5
 Darüber hinaus finanziert der Kanton vom Datum der vorzeitigen Pensionierung
 bis zur Vollendung des 64. Altersjahres die Lücke der Überbrückungsrente der
 Pensionskasse zu einer einfachen vollen AHV-Rente und übernimmt im gleichen
-1
-2
-3
-4
-
-Ergänzung vom 20. Februar 2003 (GS 34.871), rückwirkend in Kraft seit 1. April 2002.
-Ergänzung vom 25. Januar 2001 (GS 34.28), rückwirkend in Kraft seit 1. Januar 2001.
-Fassung vom 23. Juni 2005 (GS 35.650), in Kraft seit 1. Juli 2005.
-Ergänzung vom 23. Juni 2005 (GS 35.650), in Kraft seit 1. Juli 2005.
-
-17
-
-150.1
-
 Zeitraum den AHV-Nichterwerbsbeitrag in der Höhe von pauschal 3000 Franken
-brutto pro Person und Jahr.1
+brutto pro Person und Jahr.4
 § 51
 Berufliche Vorsorge für die Mitglieder des Regierungsrates
 Die Sicherung der Mitglieder des Regierungsrates gegen die wirtschaftlichen
 Folgen von Nichtwiederwahl, Alter, Invalidität und Tod wird in einem besonderen
 Dekret geregelt
 
-§ 55
-Rückerstattung zu Unrecht bezogener Leistungen
 1
-Zu Unrecht erhaltene Leistungen sind dem Arbeitgeber innert angemessener
-Frist zurückzuerstatten.
 2
-In Härtefällen kann der Regierungsrat die Rückerstattung reduzieren oder
-erlassen.
+3
+4
 
-M.
-§ 52
+Ergänzung vom 25. Januar 2001 (GS 34.28), rückwirkend in Kraft seit 1. Januar 2001.
+Fassung vom 23. Juni 2005 (GS 35.650), in Kraft seit 1. Juli 2005.
+Ergänzung vom 23. Juni 2005 (GS 35.650), in Kraft seit 1. Juli 2005.
+Ergänzung vom 23. Juni 2005 (GS 35.650), in Kraft seit 1. Juli 2005.
+
+150.1
+
+17
 
 Abgangsentschädigung für auf Amtsperiode gewählte
 Mitarbeiterinnen und Mitarbeiter
 Die Personalkommission des Landrates entscheidet endgültig über die Abgangsentschädigung im Einzelfall.
+
+18
+
+150.1
+
+§ 52
+
 § 53
 Lohnnachgenuss
 1
@@ -959,22 +953,8 @@ wird;
 c. Ansprüche aus der Militärversicherung, soweit es sich dabei um solche auf
 Erwerbsersatz handelt, und aus der eidgenössischen Erwerbsersatzordnung.
 
-1
-
-Ergänzung vom 23. Juni 2005 (GS 35.650), in Kraft seit 1. Juli 2005.
-
-79 - 1.9.2007
-
-150.1
-
-18
-
-Geltendmachung vermögensrechtlicher Ansprüche aus dem
-Arbeitsverhältnis
-
 § 56
 Verwirkung
-1
 Vermögensrechtliche Ansprüche der Mitarbeiterinnen und Mitarbeiter gegenüber dem Kanton aus dem Arbeitsverhältnis können innert eines Jahres, nachdem die Mitarbeiterin oder der Mitarbeiter von der Möglichkeit eines Anspruchs
 Kenntnis erhalten hat, spätestens aber vor Ablauf von 5 Jahren seit ihrer Entstehung geltend gemacht werden.
 2
@@ -987,6 +967,7 @@ vor Ablauf von 5 Jahren seit ihrer Entstehung geltend zu machen.
 Wird der Rückerstattungsanspruch aus einer strafbaren Handlung hergeleitet,
 für die das Strafrecht eine längere Verjährung vorschreibt, so gilt dies auch für
 diesen.
+1
 
 3. Teil: Disziplinarverfahren
 § 57
@@ -996,6 +977,16 @@ Die Disziplinarbehörden können spezielle Beauftragte oder spezielle Untersuchu
 2
 Das Untersuchungsorgan ermittelt den Sachverhalt und stellt der Disziplinarbehörde Antrag. Auf seinen Beizug kann in einfachen Fällen mit Zustimmung der
 bzw. des Betroffenen verzichtet werden.
+
+§ 55
+Rückerstattung zu Unrecht bezogener Leistungen
+1
+Zu Unrecht erhaltene Leistungen sind dem Arbeitgeber innert angemessener
+Frist zurückzuerstatten.
+2
+In Härtefällen kann der Regierungsrat die Rückerstattung reduzieren oder
+erlassen.
+
 § 58
 Untersuchung
 1
@@ -1005,11 +996,6 @@ Mitarbeitern die gleichen Befugnisse wie die Statthalterin bzw. der Statthalter
 jedoch keine Verhaftung anordnen.
 2
 Jede Person ist verpflichtet, einer Aufforderung des Untersuchungsorgans zur
-
-19
-
-150.1
-
 Zeugenaussage nachzukommen. Die Vorschriften der Strafprozessordnung
 gelten analog.
 3
@@ -1017,9 +1003,22 @@ Die Behörden und Amtsstellen leisten dem Untersuchungsorgan Rechtshilfe.
 4
 Die Untersuchung hat sich auch auf unverjährte Verstösse zu erstrecken, die
 nicht Gegenstand des Einleitungsbeschlusses waren.
+
+M.
+
 § 59
 Verteidigung und Verfahren
 Die bzw. der Beschuldigte hat Anrecht auf Anhörung und Verteidigung.
+
+Geltendmachung vermögensrechtlicher Ansprüche aus dem
+Arbeitsverhältnis
+
+79 - 1.9.2007
+
+19
+
+150.1
+
 § 60
 Rechtliches Gehör
 Der Mitarbeiterin bzw. dem Mitarbeiter sind alle ihr bzw. ihm zur Last gelegten
@@ -1054,22 +1053,23 @@ Die Aussagen der bzw. des Beschuldigten, der Zeuginnen bzw. Zeugen, Auskunftsper
 2
 Die betroffene Mitarbeiterin bzw. der betroffene Mitarbeiter und ihre Vertreterin
 bzw. sein Vertreter haben jederzeit das Recht, in die Untersuchungsakten Einsicht zu nehmen. Soweit sie nicht ohnehin dem Amtsgeheimnis unterstehen,
-kann ihnen verboten werden, bestimmte Aktenstellen Drittpersonen bekannt79 - 1.9.2007
-
-20
-
-150.1
-
-zugeben.
+kann ihnen verboten werden, bestimmte Aktenstellen Drittpersonen bekanntzugeben.
 3
 Vor dem Abschluss der Untersuchung ist der Mitarbeiterin bzw. dem Mitarbeiter
 und ihrer Vertreterin bzw. ihrem Vertreter Gelegenheit zu ergänzender Antragsstellung einzuräumen.
 § 64
 Verhältnis der Verantwortlichkeiten zueinander
+1
 Die Verhängung einer Disziplinarmassnahme berührt die Haftung für Schaden
 und die strafrechtliche Verantwortlichkeit nicht.
 2
 Wird wegen des gleichen Tatbestandes neben dem Disziplinarverfahren auch
+79 - 1.9.2007
+
+20
+
+150.1
+
 ein Strafverfahren durchgeführt, so kann der Entscheid über die disziplinarische
 Massnahme bis zur Beendigung des Strafverfahrens ausgesetzt werden.
 3
@@ -1078,8 +1078,6 @@ das Strafurteil erreicht, so ist auf sie zu verzichten.
 4
 Die Urteile der Straf- und Zivilgerichte sind für die Disziplinarbehörde nicht
 verbindlich.
-1
-
 § 65
 Verfahren nach Auflösung des Arbeitsverhältnisses
 Endet das Arbeitsverhältnis der Mitarbeiterin oder des Mitarbeiters, bevor ein in
@@ -1107,17 +1105,17 @@ Die Mitglieder der Betriebskommissionen werden in geheimer Wahl für vier
 Jahre bestimmt. Wählbar sind alle Mitarbeiterinnen und Mitarbeiter eines Organisationsbereiches.
 2
 Der Regierungsrat regelt das Verfahren.
-
-150.1
-
-21
-
 § 68
 Personalverbände
 Setzt der Regierungsrat eine Kommission oder eine Arbeitsgruppe zur Vorbereitung von personalrechtlichen Erlassen ein, ist die Arbeitsgemeinschaft der
 Personalverbände angemessen zu berücksichtigen.
 
 5. Teil: Übergangs- und Schlussbestimmungen
+
+150.1
+
+21
+
 A.
 
 Verfahren für die Überführung vom bestehenden in den neuen
@@ -1146,11 +1144,12 @@ nach der neuen Regelung mindestens dem Besitzstand entspricht.
 Aufholerinnen und Aufholer
 Sofern der bisherige Jahreslohn unter demjenigen gemäss neuer Lohntabelle
 (Anhang II) liegt, erfolgt die Anpassung in einem Schritt unmittelbar mit Inkraftsetzung dieses Dekrets.
+§ 73
 
-150.1
-
-22
-
+Änderung des Beschäftigungsgrades im Zusammenhang mit
+der Besitzstandsgarantie
+1
+Eine Erhöhung des Beschäftigungsgrades bei einer Besitzstandsgarantie des
 Lohnes führt zu keiner entsprechenden Erhöhung des Besitzstandsbetrages.
 2
 Eine Herabsetzung des Beschäftigungsgrades bei einer Besitzstandsgarantie
@@ -1158,6 +1157,17 @@ führt zu einer anteilmässigen Reduzierung des Besitzstandsbetrages. Eine
 Wiedererhöhung des Beschäftigungsgrades führt zu einer entsprechenden
 Erhöhung des Besitzstandsbetrages, jedoch höchstens bis zum Betrag, der zum
 Zeitpunkt der Inkraftsetzung des Dekrets massgebend war.
+
+1
+
+GS 33.17
+
+79 - 1.9.2007
+
+150.1
+
+22
+
 § 74
 Mitteilung an die Mitarbeiterinnen und Mitarbeiter
 Die Mitteilung über die neue Lohnklasseneinreihung und Erfahrungsstufenzuweisung erfolgt spätestens einen Monat vor Inkrafttreten des Dekrets.
@@ -1169,22 +1179,11 @@ Das Nähere regelt die Verordnung.
 
 1
 
-B.
+B.1
+§ 762
 
-Übergangsbestimmung zur Familienzulage
-
-§ 76
-Wahrung des Besitzstands
-Mitarbeiterinnen und Mitarbeitern, die eine Familienzulage ohne den Anspruch
-auf eine Kinderzulage beziehen, wird der Besitzstand bis zum 31. Dezember
-2005 gewahrt.
-2
-Bei Vorliegen eines Härtefalles kann der Regierungsrat die Frist gemäss Absatz
-1 verlängern.
-1
-
-C. 1
-§ 772
+C. 3
+§ 774
 
 D.
 
@@ -1192,57 +1191,50 @@ Schlussbestimmungen
 
 § 78
 Aufhebung bisherigen Rechtes
-Das Dekret vom 5. Februar 1998 3 zum Personalgesetz (Personaldekret) wird
+Das Dekret vom 5. Februar 1998 5 zum Personalgesetz (Personaldekret) wird
 unter Vorbehalt von § 78 Absatz 2 aufgehoben.
-
-1
-
-§ 73
-
-Änderung des Beschäftigungsgrades im Zusammenhang mit
-der Besitzstandsgarantie
-1
-Eine Erhöhung des Beschäftigungsgrades bei einer Besitzstandsgarantie des
-1
-
-GS 33.17
-
-79 - 1.9.2007
-
-1
 2
-3
-
-Aufgehoben am 11. November 2004 (GS 35.310), mit Wirkung ab 1. August 2005.
-Aufgehoben am 10. Dezember 2003 (GS 34.1302), mit Wirkung ab 1. Januar 2004.
-GS 33.17, SGS 150.1
-
-23
-
-150.1
-
-2
-
 Für Lehrpersonen bleiben die folgenden Paragraphen des Personaldekrets bis
 zum Schuljahresbeginn 2001/2002 in Kraft: § 8 Absätze 2 und 4, § 9, § 10, § 11
 und § 15.
 3
-§ 32 Absätze 1 bis 3 des Dekrets vom 3. Dezember 1979 1 zum Schulgesetz
+§ 32 Absätze 1 bis 3 des Dekrets vom 3. Dezember 19796 zum Schulgesetz
 werden per Schuljahresbeginn 2001/2002 unter dem Vorbehalt von § 79 Absätze
 2 bis 4 aufgehoben
+
+1
+
 § 79
 Inkrafttreten
 1
 Die Änderungen treten unter Vorbehalt von § 78 Absätze 2 und 3 am 1. Januar
 2001 in Kraft.
+1
 2
+3
+4
+5
+6
+
+Aufgehoben am 22. März 2007 (GS 36.68), mit Wirkung ab 1. April 2007.
+Aufgehoben am 22. März 2007 (GS 36.68), mit Wirkung ab 1. April 2007.
+Aufgehoben am 11. November 2004 (GS 35.310), mit Wirkung ab 1. August 2005.
+Aufgehoben am 10. Dezember 2003 (GS 34.1302), mit Wirkung ab 1. Januar 2004.
+GS 33.17, SGS 150.1
+GS 27.245, SGS 640.1
+
+23
+2
+
+150.1
+
 Für Lehrpersonen treten die folgenden Bestimmungen erst per Schuljahresbeginn 2001/2002 in Kraft: § 5 sowie die §§ 9 bis und mit 18 des Personaldekrets.
 3
 Die Bestimmungen von § 5 sind unter Vorbehalt von § 79 Absatz 5 längstens
-bis zum Schuljahresende 2005 befristet.2
+bis zum Schuljahresende 2005 befristet.1
 4
 Spätestens ab Schuljahresbeginn 2005/2006 wird § 5 durch eine umfassende
-Regelung der Erbringung der Jahresarbeitszeit durch die Lehrpersonen ersetzt.3
+Regelung der Erbringung der Jahresarbeitszeit durch die Lehrpersonen ersetzt.2
 5
 Erfolgt keine Neuregelung der in § 5 verankerten Bestimmungen, treten die in
 § 78 Absatz 3 angeführten Bestimmungen wieder in Kraft.
@@ -1251,21 +1243,19 @@ Die Bestimmung von § 54 Buchstabe b tritt am 1. Juli 2000 in Kraft.
 7
 Die Bestimmung von § 50 bis Absatz 4 ist bis zum 31. Dezember 2007 bzw. für
 Lehrpersonen bis zum 31. Januar 2008 befristet. Der Regierungsrat kann diese
-Frist um maximal ein Jahr verlängern.4
+Frist um maximal ein Jahr verlängern.3
 
 Anhang I – Einreihungsplan
 Vgl. http://www.bl.ch/docs/recht/sgs_1-2/150.1_anhang1.pdf
 
-Anhang II 5 – Lohntabelle und Ausnahm en
+Anhang II 4 – Lohntabelle und Ausnahm en
 Vgl. http://www.baselland.ch/docs/fkd/pa/lohntabellen.htm
 
 1
 2
 3
 4
-5
 
-GS 27.245, SGS 640.1
 Fassung vom 10. Juni 2004 (GS 35.168), in Kraft seit 1. August 2004.
 Fassung vom 10. Juni 2004 (GS 35.168), in Kraft seit 1. August 2004.
 Ergänzung vom 23. Juni 2005 (GS 35.650), in Kraft seit 1. Juli 2005.
